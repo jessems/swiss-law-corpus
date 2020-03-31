@@ -4,8 +4,8 @@ sr: "220"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
 title: "Bundesgesetz vom 30. März 1911 betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht)"
 lang: "en"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/27/317_321_377/20200101/en/pdf-a/fedlex-data-admin-ch-eli-cc-27-317_321_377-20200101-en-pdf-a.pdf"
+version: "2020-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/27/317_321_377/20200401/en/pdf-a/fedlex-data-admin-ch-eli-cc-27-317_321_377-20200401-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ provided for information purposes only and has no legal force.
 Federal Act
 on the Amendment of the Swiss Civil Code
 (Part Five: The Code of Obligations)
-of 30 March 1911 (Status as of 1 November 2019)
+of 30 March 1911 (Status as of 1 April 2020)
 
 The Federal Assembly of the Swiss Confederation,
 having considered the Dispatches of the Federal Council dated 3 March 1905 and
@@ -49,6 +49,7 @@ sumed that the contract will be binding notwithstanding any reservation on secon
 the court must determine them with due regard to the nature of the
 transaction.
 3 The foregoing is subject to the provisions governing the form of
+
 contracts.
 
 AS 27 317 and BS 2 199
@@ -71,6 +72,7 @@ to time limit
 
 sets a time limit for acceptance is bound by his offer until the time
 limit expires.
+
 2 He is no longer bound if no acceptance has reached him on expiry of
 the time limit.
 
@@ -115,7 +117,9 @@ goods
 
 1 The sending of unsolicited goods does not constitute an offer.
 2 The recipient is not obliged to return or keep such goods.
-3 Where unsolicited goods have obviously been sent in error, the
+3 Where
+
+unsolicited goods have obviously been sent in error, the
 recipient must inform the sender.
 
 2
@@ -142,8 +146,8 @@ or from the particular nature of the transaction.
 offer.
 
 3 By contrast, the display of merchandise with an indication of its price
-does generally constitute an offer.
 
+does generally constitute an offer.
 Art. 8
 5. Publicly
 promised
@@ -189,14 +193,10 @@ Art. 11
 1 The validity of a contract is not subject to compliance with any
 B. Form of
 contracts
-particular
-form unless a particular form is prescribed by law.
+particular form unless a particular form is prescribed by law.
 I. Formal
 requirements and 2
-In
-the
-absence
-of any provision to the contrary on the significance
+In the absence of any provision to the contrary on the significance
 significance in
 general
 and effect of formal requirements prescribed by law, the contract is
@@ -222,8 +222,9 @@ Art. 13
 b. Effect
 
 1 A contract required by law to be in writing must be signed by all
+
 persons on whom it imposes obligations.
-2 …3
+2 ...3
 
 Art. 14
 c. Signature
@@ -234,9 +235,7 @@ c. Signature
 cient only where such reproduction is customarily permitted, and in
 particular in the case of signatures on large numbers of issued securities.
 
-2bis An authenticated electronic signature combined with an authenti-
-
-cated time stamp within the meaning of the Federal Act of 18 March
+2bis An authenticated electronic signature combined with an authenticated time stamp within the meaning of the Federal Act of 18 March
 20164 on Electronic Signatures is deemed equivalent to a handwritten
 signature, subject to any statutory or contractual provision to the
 contrary.5
@@ -287,13 +286,15 @@ obligation
 
 An acknowledgment of debt is valid even if it does not state the cause
 of the obligation.
-Art. 18
 
 D. Interpretation
 of contracts,
 simulation
 
-1 When assessing the form and terms of a contract, the true and common intention of the parties must be ascertained without dwelling on
+1 When assessing the form and terms of a contract, the true and com-
+
+Art. 18
+mon intention of the parties must be ascertained without dwelling on
 any inexact expressions or designations they may have used either in
 error or by way of disguising the true nature of the agreement.
 2 A debtor may not plead simulation as a defence against a third party
@@ -308,6 +309,10 @@ terms
 
 1 The terms of a contract may be freely determined within the limits of
 
+II. Nullity
+
+1 A contract is void if its terms are impossible, unlawful or immoral.
+
 the law.
 2 Clauses that deviate from those prescribed by law are admissible
 only where the law does not prescribe mandatory forms of wording or
@@ -315,9 +320,6 @@ where deviation from the legally prescribed terms would contravene
 public policy, morality or rights of personal privacy.
 
 Art. 20
-II. Nullity
-
-1 A contract is void if its terms are impossible, unlawful or immoral.
 2 However, where the defect pertains only to certain terms of a con-
 
 tract, those terms alone are void unless there is cause to assume that
@@ -329,9 +331,8 @@ advantage
 
 1 Where there is a clear discrepancy between performance and consid-
 
-eration under a contract concluded as a result of one party’s exploitation of the other’s straitened circumstances, inexperience or thoughtlessness, the injured party may declare within one year that he will not
-honour the contract and demand restitution of any performance already
-made.
+eration under a contract concluded as a result of one party’s exploitation of the other’s straitened circumstances, inexperience or thoughtlessness, the person suffering damage may declare within one year that
+he will not honour the contract and demand restitution of any performance already made.
 2 The one-year period commences on conclusion of the contract.
 
 5
@@ -354,6 +355,7 @@ later date.
 contract conditional on observance of a particular form, the same
 applies to the agreement to conclude a contract.
 Art. 23
+
 F. Defect in
 consent
 I. Error
@@ -361,13 +363,13 @@ I. Error
 
 A party labouring under a fundamental error when entering into a
 contract is not bound by that contract.
-Art. 24
 
 2. Cases of
 mistake
 
 1 An error is fundamental in the following cases in particular:
 
+Art. 24
 1.
 
 where the party acting in error intended to conclude a contract
@@ -401,26 +403,29 @@ contrary to good
 faith
 
 1 A person may not invoke error in a manner contrary to good faith.
+
+4. Error by
+negligence
+
+1 A party acting in error and invoking that error to repudiate a contract
+
 2 In particular, the party acting in error remains bound by the contract
 he intended to conclude, provided the other party accepts that contract.
 
 Art. 26
-4. Error by
-negligence
 
 6
 
-1 A party acting in error and invoking that error to repudiate a contract
-
-is liable for any loss or damage arising from the nullity of the agreement where the error is attributable to his own negligence, unless the
-other party knew or should have known of the error.
+is liable for any damage arising from the nullity of the agreement
+where the error is attributable to his own negligence, unless the other
+party knew or should have known of the error.
 
 Federal Act on the Amendment of the Swiss Civil Code
 
 220
 
 2 In the interests of equity, the court may award further damages to the
-injured party.
+person suffering damage.
 
 Art. 27
 5. Incorrect
@@ -474,6 +479,7 @@ by ratification of
 the contract
 
 1 Where the party acting under error, fraud or duress neither declares
+
 to the other party that he intends not to honour the contract nor seeks
 restitution for the performance made within one year, the contract is
 deemed to have been ratified.
@@ -500,11 +506,11 @@ agency
 
 in the name of another person accrue to the person represented, and not
 to the agent.
-
 2 Where the agent did not make himself known as such when making
 the contract, the rights and obligations arising therefrom accrue directly to the person represented only if the other party must have inferred
 the agency relationship from the circumstances or did not care with
 whom the contract was made.
+
 3 Where this is not the case, the claim must be assigned or the debt
 
 assumed in accordance with the principles governing such measures.
@@ -563,6 +569,7 @@ Federal Act on the Amendment of the Swiss Civil Code
 sumed death of the principal or the agent, unless the contrary has been
 agreed or is implied by the nature of the transaction.7
 2 The same applies on the dissolution of a legal entity or a company or
+
 partnership entered in the commercial register.
 3 The mutual personal rights of the parties are unaffected.
 
@@ -575,10 +582,11 @@ authority
 1 Where an agent has been issued with an instrument setting out his
 
 authority, he must return it or deposit it with the court when that authority has ended.
+
 2 Where the principal or his legal successors have omitted to insist on
 
 the return of such instrument, they are liable to bona fide third parties
-for any loss or damage arising from that omission.
+for any damage arising from that omission.
 Art. 37
 d. Time from
 which end of
@@ -611,10 +619,12 @@ Art. 39
 ratify
 
 1 Where ratification is expressly or implicitly refused, action may be
+
 brought against the person who acted as agent for compensation in
 respect of any damage caused by the extinction of the contract unless
 he can prove that the other party knew or should have known that he
 lacked the proper authority.
+
 2 Where the agent is at fault, the court may order him to pay further
 
 damages on grounds of equity.
@@ -659,17 +669,21 @@ b.
 
 the consideration from the buyer exceeds 100 francs.
 
-2 These provisions do not apply to insurance policies.
+2 These provisions do not apply to insurance policies and to legal
+
+transactions that are entered into by financial institutions and banks
+within the framework of existing financial services contracts in accordance with the Federal Act of 15 June 20189.10
+
 3 In the event of significant change to the purchasing power of the
 
 national currency, the Federal Council shall adjust the sum indicated in
 para. 1 let. b accordingly.
-Art. 40b9
+Art. 40b11
 II. General
 principle
 
 A customer may revoke his offer to enter into a contract or his acceptance of such an offer if the transaction was proposed:
-a. 10 at his place of work, on residential premises or in their immediate vicinity;
+a. 12 at his place of work, on residential premises or in their immediate vicinity;
 b.
 
 on public transport or on a public thoroughfare;
@@ -678,46 +692,48 @@ c.
 
 during a promotional event held in connection with an excursion or similar event;
 
-d.11 by telephone or by a comparable means of simultaneous verbal
+d.13 by telephone or by a comparable means of simultaneous verbal
 communication.
-Art. 40c12
-III. Exceptions
-
-The customer has no right of revocation:
-a.
 
 8
 9
 10
 11
 12
+13
 
 10
 
-if he expressly requested the contractual negotiations;
-
 Inserted by No I of the FA of 5 Oct. 1990, in force since 1 July 1991
 (AS 1991 846; BBl 1986 II 354).
+SR 950.1
+Amended by Annex No 1 of the Financial Services Act of 15 June 2018, in force since
+1 Jan. 2020 (AS 2019 4417; BBl 2015 8901).
 Inserted by No I of the FA of 5 Oct. 1990, in force since 1 July 1991
 (AS 1991 846; BBl 1986 II 354).
 Amended by No I of the FA of 18 June 1993, in force since 1 Jan 1994
 (AS 1993 3120; BBl 1993 I 757).
 Inserted by No I of the FA of 19 June 2015 (Revision of the right of revocation), in force
 since 1 Jan 2016 (AS 2015 4107; BBl 2014 921 2993).
-Inserted by No I of the FA of 5 Oct. 1990 (AS 1991 846; BBl 1986 II 354). Amended by
-No I of the FA of 18 June 1993, in force since 1 Jan 1994
-(AS 1993 3120; BBl 1993 I 757).
 
 Federal Act on the Amendment of the Swiss Civil Code
 
-b.
-
 220
+
+Art. 40c14
+III. Exceptions
+
+The customer has no right of revocation:
+a.
+
+if he expressly requested the contractual negotiations;
+
+b.
 
 if he declared his offer or acceptance at a stand at a market or
 trade fair.
 
-Art. 40d13
+Art. 40d15
 IV. Duty to
 inform
 
@@ -725,7 +741,7 @@ inform
 
 that may be evidenced by text of the latter’s right of revocation and of
 the form and time limit to be observed when exercising such right, and
-must provide his address.14
+must provide his address.16
 2 Such
 
 information must be dated and permit identification of the
@@ -733,17 +749,17 @@ contract in question.
 
 3 The information must be transmitted in such a manner that the cus-
 
-tomer is aware of it when he proposes or accepts the contract.15
+tomer is aware of it when he proposes or accepts the contract.17
 
-Art. 40e16
+Art. 40e18
 1 Revocation need not be in any particular form. The onus is on the
 V. Revocation
 1. Form and time customer to prove that he has revoked the contract within the time
 limit
-limit.17
-2 The limitation period for revocation is 14 days and commences as
+limit.19
+2 The prescriptive period for revocation is 14 days and commences as
 
-soon as the customer:18
+soon as the customer:20
 a.
 
 has proposed or accepted the contract; and
@@ -755,21 +771,21 @@ has become aware of the information stipulated in Art. 40d.
 3 The onus is on the supplier to prove when the customer received the
 
 information stipulated in Art. 40d.
-4 The time limit is observed if, on the last day of the limitation period,
-
-the customer informs the supplier of revocation or posts his written
-notice of revocation.19
-
-13
 
 14
-15
-16
 
+15
+
+16
 17
 18
-19
 
+19
+20
+
+Inserted by No I of the FA of 5 Oct. 1990 (AS 1991 846; BBl 1986 II 354). Amended by
+No I of the FA of 18 June 1993, in force since 1 Jan 1994
+(AS 1993 3120; BBl 1993 I 757).
 Inserted by No I of the FA of 5 Oct. 1990 (AS 1991 846; BBl 1986 II 354). Amended by
 No I of the FA of 18 June 1993, in force since 1 Jan 1994
 (AS 1993 3120; BBl 1993 I 757).
@@ -784,8 +800,6 @@ Amended by No I of the FA of 19 June 2015 (Revision of the right of revocation),
 since 1 Jan 2016 (AS 2015 4107; BBl 2014 921 2993).
 Amended by No I of the FA of 19 June 2015 (Revision of the right of revocation), in force
 since 1 Jan 2016 (AS 2015 4107; BBl 2014 921 2993).
-Amended by No I of the FA of 19 June 2015 (Revision of the right of revocation), in force
-since 1 Jan 2016 (AS 2015 4107; BBl 2014 921 2993).
 
 11
 
@@ -793,22 +807,26 @@ since 1 Jan 2016 (AS 2015 4107; BBl 2014 921 2993).
 
 Code of Obligations
 
-Art. 40f20
+4 The time limit is observed if, on the last day of the prescriptive
+
+period, the customer informs the supplier of revocation or posts his
+written notice of revocation.21
+Art. 40f22
 2. Consequences
 
-1 Where the customer has revoked the contract, the parties must provide restitution for any performance already made.
+1 Where the customer has revoked the contract, the parties must pro-
+
+vide restitution for any performance already made.
 2 Where the customer has made use of the goods, he owes an appropri-
 
 ate rental payment to the supplier.
-
 3 Where the supplier has rendered services to him, the customer must
 
 reimburse the supplier for outlays and expenses incurred in accordance
 with the provisions governing agency (Art. 402).
-
 4 The customer does not owe the supplier any further compensation.
 
-Art. 40g21
+Art. 40g23
 
 Section Two: Obligations in Tort
 Art. 41
@@ -819,40 +837,37 @@ liability
 
 1 Any
 
-person who unlawfully causes loss or damage to another,
-whether wilfully or negligently, is obliged to provide compensation.
+person who unlawfully causes damage to another, whether
+wilfully or negligently, is obliged to provide compensation.
 
 II. Determining
-the loss or
-damage
+the damage
 
-1 A person claiming damages must prove that loss or damage occurred.
+1 A person claiming damages must prove that damage occurred.
 
-2 A person who wilfully causes loss or damage to another in an immoral manner is likewise obliged to provide compensation.
+2 A person who wilfully causes damage to another in an immoral
+manner is likewise obliged to provide compensation.
 
 Art. 42
-2 Where the exact value of the loss or damage cannot be quantified, the
-court shall estimate the value at its discretion in the light of the normal
-course of events and the steps taken by the injured party.
+2 Where the exact value of the damage cannot be quantified, the court
+
+shall estimate the value at its discretion in the light of the normal
+course of events and the steps taken by the person suffering damage.
+
 3 The costs of treating animals kept as pets rather than for investment
+
 or commercial purposes may be claimed within appropriate limits as a
-loss even if they exceed the value of the animal.22
-
-Art. 43
-III. Determining
-compensation
-
-20
+loss even if they exceed the value of the animal.24
 21
-
 22
+23
+
+24
 
 12
 
-1 The court determines the form and extent of the compensation pro-
-
-vided for loss or damage incurred, with due regard to the circumstances and the degree of culpability.
-
+Amended by No I of the FA of 19 June 2015 (Revision of the right of revocation), in force
+since 1 Jan 2016 (AS 2015 4107; BBl 2014 921 2993).
 Inserted by No I of the FA of 5 Oct. 1990, in force since 1 July 1991
 (AS 1991 846; BBl 1986 II 354).
 Inserted by No I of the FA of 5 Oct. 1990 (AS 1991 846; BBl 1986 II 354). Repealed by
@@ -865,9 +880,18 @@ Federal Act on the Amendment of the Swiss Civil Code
 
 220
 
+Art. 43
+III. Determining
+compensation
+
+1 The court determines the form and extent of the compensation pro-
+
+vided for damage incurred, with due regard to the circumstances and
+the degree of culpability.
+
 1bis Where an animal kept as a pet rather than for investment or com-
 
-mercial purposes has been injured or killed, the court may take appropriate account of its sentimental value to its owner or his dependants.23
+mercial purposes has been injured or killed, the court may take appropriate account of its sentimental value to its owner or his dependants.25
 2 Where damages are awarded in the form of periodic payments, the
 
 debtor must at the same time post security.
@@ -876,17 +900,17 @@ IV. Grounds for
 reducing
 compensation
 
-1 Where the injured party consented to the action which caused the
+1 Where the person suffering damage consented to the harmful act or
 
-loss or damage or circumstances attributable to him helped give rise to
-or compound the loss or damage or otherwise exacerbated the position
-of the party liable for it, the court may reduce the compensation due or
-even dispense with it entirely.
+circumstances attributable to him helped give rise to or compound the
+damage or otherwise exacerbated the position of the party liable for it,
+the court may reduce the compensation due or even dispense with it
+entirely.
 2 The court may also reduce the compensation award in cases in which
-the loss or damage was caused neither wilfully nor by gross negligence
-and where payment of such compensation would leave the liable party
-in financial hardship.
 
+the damage was caused neither wilfully nor by gross negligence and
+where payment of such compensation would leave the liable party in
+financial hardship.
 Art. 45
 V. Special cases
 1. Homicide and
@@ -894,14 +918,17 @@ personal injury
 a. Damages for
 homicide
 
-1 In the event of homicide, compensation must cover all expenses
+1 In
+
+the event of homicide, compensation must cover all expenses
 arising and in particular the funeral costs.
 2 Where death did not occur immediately, the compensation must also
 include the costs of medical treatment and losses arising from inability
 to work.
-3 Where others are deprived of their means of support as a result of
-homicide, they must also be compensated for that loss.
 
+3 Where others are deprived of their means of support as a result of
+
+homicide, they must also be compensated for that loss.
 Art. 46
 b. Damages for
 personal injury
@@ -915,13 +942,7 @@ with sufficient certainty at the time the award is made, the court may
 reserve the right to amend the award within two years of the date on
 which it was made.
 
-Art. 47
-c. Satisfaction
-
-23
-
-In cases of homicide or personal injury, the court may award the
-victim of personal injury or the dependants of the deceased an appropriate sum by way of satisfaction.
+25
 
 Inserted by No II of the FA of 4 Oct. 2002 (Animals), in force since 1 April 2003
 (AS 2003 463; BBl 2002 3885 5418).
@@ -932,10 +953,16 @@ Inserted by No II of the FA of 4 Oct. 2002 (Animals), in force since 1 April 200
 
 Code of Obligations
 
-Art. 4824
-2. …
+Art. 47
+c. Satisfaction
 
-Art. 4925
+In cases of homicide or personal injury, the court may award the
+victim of personal injury or the dependants of the deceased an appropriate sum by way of satisfaction.
+Art. 4826
+
+2. ...
+
+Art. 4927
 1 Any
 3. Injury to
 personality rights
@@ -946,52 +973,40 @@ justified by the seriousness of the infringement and no other amends
 have been made.
 
 2 The court may order that satisfaction be provided in another manner
-instead of or in addition to monetary compensation.
 
+instead of or in addition to monetary compensation.
 Art. 50
+
 VI. Multiple
 liable parties
 1. In tort
 
 1 Where two or more persons have together caused damage, whether as
+
 instigator, perpetrator or accomplice, they are jointly and severally
-liable to the injured party.
+liable to the person suffering damage.
+
 2 The court determines at its discretion whether and to what extent
 
 they have right of recourse against each other.
-
 3 Abettors are liable in damages only to the extent that they received a
 
-share in the gains or caused loss or damage due to their involvement.
+share in the gains or caused damage due to their involvement.
 Art. 51
 2. On different
 legal grounds
 
-1 Where two or more persons are liable for the same loss or damage on
-different legal grounds, whether under tort law, contract law or by
-statute, the provision governing recourse among persons who have
-jointly caused damage is applicable mutatis mutandis.
+1 Where two or more persons are liable for the same damage on differ-
+
+ent legal grounds, whether under tort law, contract law or by statute,
+the provision governing recourse among persons who have jointly
+caused damage is applicable mutatis mutandis.
 2 As a rule, compensation is provided first by those who are liable in
 tort and last by those who are deemed liable by statutory provision
 without being at fault or in breach of contractual obligation.
 
-Art. 52
-VII. Selfdefence,
-necessity,
-legitimate use of
-force
-
-1 Where a person has acted in self-defence, he is not liable to pay
-
-compensation for loss or damage caused to the person or property of
-the aggressor.
-
-2 A person who damages the property of another in order to protect
-himself or another person against imminent damage or danger must
-pay damages at the court’s discretion.
-
-24
-25
+26
+27
 
 14
 
@@ -1003,6 +1018,20 @@ Amended by No II 1 of the FA of 16 Dec 1983, in force since 1 July 1985
 Federal Act on the Amendment of the Swiss Civil Code
 
 220
+
+Art. 52
+VII. Selfdefence,
+necessity,
+legitimate use of
+force
+
+1 Where a person has acted in self-defence, he is not liable to pay
+
+compensation for damage caused to the person or property of the
+aggressor.
+2 A person who damages the property of another in order to protect
+himself or another person against imminent damage or danger must
+pay damages at the court’s discretion.
 
 3 A person who uses force to protect his rights is not liable in damages
 if in the circumstances the assistance of the authorities could not have
@@ -1022,6 +1051,7 @@ capacity nor by any acquittal in the criminal court.
 
 court when determining fault and assessing compensation.
 Art. 54
+
 B. Liability of
 persons lacking
 capacity to
@@ -1029,37 +1059,26 @@ consent
 
 1 On grounds of equity, the court may also order a person who lacks
 
-capacity to consent to provide total or partial compensation for the loss
-or damage he has caused.
+capacity to consent to provide total or partial compensation for the
+damage he has caused.
 2 A person who has temporarily lost his capacity to consent is liable
-for any loss or damage caused when in that state unless he can prove
-that said state arose through no fault of his own.
+for any damage caused when in that state unless he can prove that said
+state arose through no fault of his own.
 
 Art. 55
 C. Liability of
 employers
 
-1 An employer is liable for the loss or damage caused by his employ-
+1 An employer is liable for the damage caused by his employees or
 
-ees or ancillary staff in the performance of their work unless he proves
-that he took all due care to avoid a loss or damage of this type or that
-the loss or damage would have occurred even if all due care had been
-taken.26
+ancillary staff in the performance of their work unless he proves that
+he took all due care to avoid a damage of this type or that the damage
+would have occurred even if all due care had been taken.28
 2 The employer has a right of recourse against the person who caused
 
-the loss or damage to the extent that such person is liable in damages.
-Art. 56
-D. Liability for
-animals
-I. Damages
+the damage to the extent that such person is liable in damages.
 
-26
-
-1 In the event of loss or damage caused by an animal, its keeper is
-
-liable unless he proves that in keeping and supervising the animal he
-took all due care or that the damage would have occurred even if all
-due care had been taken.
+28
 
 Amended by No II Art. 1 No 2 of the FA of 25 June 1971, in force since 1 Jan 1972
 (AS 1971 1465; BBl 1967 II 241). See also the Final and Transitional Provisions of
@@ -1071,9 +1090,21 @@ Title X, at the end of this Code.
 
 Code of Obligations
 
+Art. 56
+D. Liability for
+animals
+I. Damages
+
+1 In the event of damage caused by an animal, its keeper is liable
+
+unless he proves that in keeping and supervising the animal he took all
+due care or that the damage would have occurred even if all due care
+had been taken.
+
 2 He has a right of recourse if the animal was provoked either by
+
 another person or by an animal belonging to another person.
-3 …27
+3 ...29
 
 Art. 57
 II. Seizure of
@@ -1084,7 +1115,6 @@ animals
 belonging to another which cause damage on that land and take them
 into his custody as security for his claim for compensation or even to
 kill them, where justified by the circumstances.
-
 2 He nonetheless has an obligation to notify the owner of such animals
 without delay or, if the owner is not known to him, to take the necessary steps to trace the owner.
 
@@ -1103,73 +1133,109 @@ Art. 59
 II. Safety
 measures
 
-1 A person who is at risk of suffering loss or damage due to a building
+1 A person who is at risk of suffering damage due to a building or
 
-or structure belonging to another may insist that the owner take the
+structure belonging to another may insist that the owner take the
 necessary steps to avert the danger.
 2 Orders given by the police for the protection of persons and property
-are unaffected.
 
-Art. 59a28
+are unaffected.
+Art. 59a30
+
 F. Liability in
 respect of
 cryptographic
 keys
 
-1 The owner of a cryptographic key used to generate electronic signa-
-
-tures or seals is liable to third parties for any loss or damage they have
-suffered as a result of relying on a valid certificate issued by a provider
-of certification services within the meaning of the Federal Act of 18
-March 201629 on Electronic Signatures.
-2 The owner is absolved of liability if he can satisfy the court that he
-
-took all the security precautions that could reasonably be expected in
-the circumstances to prevent misuse of the cryptographic key.
-27
-28
-
 29
+30
 
 16
+
+1 The owner of a cryptographic key used to generate electronic signa-
+
+tures or seals is liable to third parties for any damage they have suffered as a result of relying on a valid certificate issued by a provider of
 
 Repealed by Art. 27 No 3 of the FA of 20 June 1986 on Hunting, with effect from 1 April
 1988 (AS 1988 506; BBl 1983 II 1197).
 Inserted by Annex No 2 to the FA of 19 Dec 2003 on Electronic Signatures
 (AS 2004 5085; BBl 2001 5679). Amended by Annex No II 4 of the FA of 18 March 2016
 on Electronic Signatures, in force since 1 Jan 2017 (AS 2016 4651; BBl 2014 1001)
-SR 943.03
 
 Federal Act on the Amendment of the Swiss Civil Code
 
 220
 
+certification services within the meaning of the Federal Act of 18
+March 201631 on Electronic Signatures.
+2 The owner is absolved of liability if he can satisfy the court that he
+
+took all the security precautions that could reasonably be expected in
+the circumstances to prevent misuse of the cryptographic key.
 3 The Federal Council defines the security precautions to be taken
 
 pursuant to paragraph 2.
 Art. 60
-G. Time limits30
+G. Prescription32
 
-1 A claim for damages or satisfaction becomes time-barred one year
+1 The right to claim damages or satisfaction prescribes three years
 
-from the date on which the injured party became aware of the loss or
-damage and of the identity of the person liable for it but in any event
-ten years after the date on which the loss or damage was caused.
-2 However, if the action for damages is derived from an offence for
-which criminal law envisages a longer limitation period, that longer
-period also applies to the civil law claim.
-3 Where the tort has given rise to a claim against the injured party, he
-may refuse to satisfy the claim even if his own claim in tort is timebarred.
+from the date on which the person suffering damage became aware of
+the loss, damage or injury and of the identity of the person liable for it
+but in any event ten years after the date on which the harmful conduct
+took place or ceased.33.
+1bis In cases death or injury, the right to claim damages or satisfaction
+prescribes three years from the date on which the person suffering
+damage became aware of the damage and of the identity of person
+liable for it, but in any event twenty years after the date on which the
+harmful conduct took place or ceased.34
+2 If the person liable has committed a criminal offence through his or
+
+her harmful conduct, then notwithstanding the foregoing paragraphs
+the right to damages or satisfaction prescribes at the earliest when the
+right to prosecute the offence becomes time-barred. If the right to
+prosecute is no longer liable to become time-barred because a first
+instance criminal judgment has been issued, the right to claim damages
+or satisfaction prescribes at the earliest three years after notice of the
+judgment is given.35
+3 Where the tort has given rise to a claim against the person suffering
+
+damage, he may refuse to satisfy the claim even if his own claim in
+tort is time-barred.
+
+31
+32
+33
+34
+35
+
+SR 943.03
+Amended by Annex No 2 to the FA of 19 Dec 2003 on Electronic Signatures, in force
+since 1 Jan 2005 (AS 2004 5085; BBl 2001 5679.03).
+Amended by No I of the FA of 15 June 2018 (Revision of the Law on Prescription), in
+force since 1 Jan. 2020 (AS 2018 5343; BBl 2014 235).
+Inserted by No I of the FA of 15 June 2018 (Revision of the Law on Prescription), in force
+since 1 Jan. 2020 (AS 2018 5343; BBl 2014 235).
+Amended by No I of the FA of 15 June 2018 (Revision of the Law on Prescription), in
+force since 1 Jan. 2020 (AS 2018 5343; BBl 2014 235).
+
+17
+
+220
+
+Code of Obligations
 
 Art. 61
 H. Liability of
 civil servants
 and public
-officials31
+officials36
 
 1 The Confederation and the cantons may by way of legislation enact
+
 provisions that deviate from those of this Section to govern the liability of civil servants and public officials to pay damages or satisfaction
 for any damage they cause in the exercise of their duties.
+
 2 The provisions of this Section may not, however, be modified by
 
 cantonal legislation in the case of commercial duties performed by
@@ -1184,36 +1250,24 @@ I. In general
 1 A person who has enriched himself without just cause at the expense
 
 of another is obliged to make restitution.
+
 2 In particular, restitution is owed for money benefits obtained for no
 
 valid reason whatsoever, for a reason that did not transpire or for a
 reason that subsequently ceased to exist.
-
-30
-31
-
-Amended by Annex No 2 to the FA of 19 Dec 2003 on Electronic Signatures, in force
-since 1 Jan 2005 (AS 2004 5085; BBl 2001 5679.03).
-Amended by Annex No 2 to the FA of 19 Dec 2003 on Electronic Signatures, in force
-since 1 Jan 2005 (AS 2004 5085; BBl 2001 5679).
-
-17
-
-220
-
-Code of Obligations
-
 Art. 63
+
 II. Payment in
 satisfaction of a
 non-existent
 obligation
 
 1 A person who has voluntarily satisfied a non-existent debt has a right
+
 to restitution of the sum paid only if he can prove that he paid it in the
 erroneous belief that the debt was owed.
 2 Restitution is excluded where payment was made in satisfaction of a
-debt that has become time-barred or of a moral obligation.
+debt that has prescribe or of a moral obligation.
 3 The provisions of federal debt collection and bankruptcy law governing the right to the restitution of payments made in satisfaction of
 non-existent claims are unaffected.
 
@@ -1228,14 +1282,28 @@ There is no right of restitution where the recipient can show that he is
 no longer enriched at the time the claim for restitution is brought,
 unless he alienated the money benefits in bad faith or in the certain
 knowledge that he would be bound to return them.
-Art. 65
 
 II. Rights in
 respect of
 expenditures
 
 1 The recipient is entitled to reimbursement of necessary and useful
+
+Art. 65
+
+36
+
+18
+
 expenditures, although where the unjust enrichment was received in
+
+Amended by Annex No 2 to the FA of 19 Dec 2003 on Electronic Signatures, in force
+since 1 Jan 2005 (AS 2004 5085; BBl 2001 5679).
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
+
 bad faith, the reimbursement of useful expenditures must not exceed
 the amount of added value as at the time of restitution.
 2 He is not entitled to any compensation for other expenditures, but
@@ -1243,29 +1311,23 @@ the amount of added value as at the time of restitution.
 where no such compensation is offered to him, he may, before returning the property, remove anything he has added to it provided this is
 possible without damaging it.
 Art. 66
-
 C. Exclusion of
 restitution
 
 No right to restitution exists in respect of anything given with a view
 to producing an unlawful or immoral outcome.
 
-D. Time limits
+D. Prescription
 
-1 A claim for restitution for unjust enrichment becomes time-barred
+1 The right to claim restitution for unjust enrichment prescribes three
 
 Art. 67
-one year after the date on which the injured party learned of his claim
-and in any event ten years after the date on which the claim first arose.
-2 Where the unjust enrichment consists of a claim against the injured
-party, he may refuse to satisfy the claim even if his own claim for
-restitution is time-barred.
-
-18
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
+years after the date on which the person suffering damage learned of
+his or her claim and in any event ten years after the date on which the
+claim first arose.37
+2 Where the unjust enrichment consists of a claim against the person
+suffering damage, he or she may refuse to satisfy the claim even if his
+or her own claim for restitution has prescribed.
 
 Title Two: Effect of Obligations
 Section One: Performance of Obligations
@@ -1294,12 +1356,24 @@ Art. 70
 2. Indivisible
 performance
 
-1 Where an indivisible performance is owed to several obligees, the
+37
 
-obligor must make performance to all of them jointly, and each obligee
-may demand that performance be rendered to all of them jointly.
-2 Where an indivisible performance is owed by several obligors, each
-of them has an obligation to render performance in full.
+1 Where indivisible performance is due to several obligees, the obligor
+
+must make performance to all of them jointly, and each obligee may
+demand that performance be made to all of them jointly.
+
+Amended by No I of the FA of 15 June 2018 (Revision of the Law on Prescription), in
+force since 1 Jan. 2020 (AS 2018 5343; BBl 2014 235).
+
+19
+
+220
+
+Code of Obligations
+
+2 Where indivisible performance is due by several obligors, each of
+them has an obligation to make performance in full.
 3 Unless circumstances dictate otherwise, an obligor who has satisfied
 the obligee may then claim proportionate compensation from the other
 obligors and to that extent the claim of the satisfied obligee passes to
@@ -1313,9 +1387,10 @@ generic object
 
 choose what object is given in repayment unless otherwise stipulated
 under the legal relationship.
-2 However, the obligor must not offer an object of less-than-average
-quality.
 
+2 However, the obligor must not offer an object of less-than-average
+
+quality.
 Art. 72
 4. Obligations
 involving choice
@@ -1324,25 +1399,20 @@ of performance
 Where an obligation may be discharged by one of several alternative
 types of performance, the obligor may choose which performance to
 make unless otherwise stipulated under the legal relationship.
-Art. 73
 
 5. Interest
 
-19
-
-220
-
-Code of Obligations
-
 1 Where an obligation involves the payment of interest but the rate is
 
+Art. 73
 not set by contract, law or custom, interest is payable at the rate of 5%
 per annum.
 2 Public
 
+affected.
+
 law provisions governing abusive interest charges are not
 
-affected.
 Art. 74
 B. Place of
 performance
@@ -1350,6 +1420,7 @@ performance
 1 The place of performance is determined by the intention of the par-
 
 ties as stated expressly or evident from the circumstances.
+
 2 Except where otherwise stipulated, the following principles apply:
 
 1.
@@ -1371,6 +1442,13 @@ other obligations must be discharged at the place where the obligor was resident
 domicile but this has changed since the obligation arose, thereby
 significantly hindering performance by the obligor, the latter is entitled
 to render performance at the original domicile.
+
+20
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
+
 Art. 75
 C. Time of
 performance
@@ -1404,15 +1482,9 @@ accomplished within a certain time limit subsequent to conclusion of
 the contract, the time limit is defined as follows:
 1.
 
-20
-
 where the time limit is expressed as a number of days, performance falls due on the last thereof, not including the date on
 which the contract was concluded, and where the number stipulated is eight or fifteen days, this means not one or two weeks
 but a full eight or fifteen days;
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
 
 2.
 
@@ -1434,8 +1506,15 @@ plus one half-month, the fifteen days are counted last.
 
 running from a date other than the date on which the contract was
 concluded.
+
 3 Where an obligation must be discharged before a specified time
 limit, performance must occur before that time expires.
+
+21
+
+220
+
+Code of Obligations
 
 Art. 78
 3. Sundays and
@@ -1443,7 +1522,7 @@ public holidays
 
 1 Where the time of performance or the last day of a time limit falls on
 
-a Sunday or on a day officially recognised as a public holiday32 at the
+a Sunday or on a day officially recognised as a public holiday38 at the
 place of performance, the time of performance or the last day of a time
 limit is deemed to be the next working day.
 2 Any agreement to the contrary is unaffected.
@@ -1462,29 +1541,18 @@ the time limit
 
 Where the agreed time limit for performance is extended, in the absence of an agreement to the contrary, the new time limit runs from the
 first day following expiry of the previous time limit.
-Art. 81
 
 V. Early
 performance
 
-32
+1 Unless the terms or nature of the contract or the circumstances indi-
 
-In relation to the statutory time limits under federal law and the time limits fixed by
-authorities by virtue of federal law, Saturday is now regarded as equivalent to a public
-holiday (Art. 1 of the FA of 21 June 1963 on the Application of Limitation Periods to
-Saturdays; SR 173.110.3).
-
-21
-
-220
-
-Code of Obligations
-
-1 Unless the terms or nature of the contract or the circumstances indicate that the parties intended otherwise, performance may be rendered
+Art. 81
+cate that the parties intended otherwise, performance may be rendered
 before the date on which the time limit expires.
 2 However, the obligor is not entitled to apply a discount unless that
-
 discount has been agreed or is sanctioned by custom.
+
 Art. 82
 VI. In bilateral
 contracts
@@ -1494,6 +1562,7 @@ performance
 A party to a bilateral contract may not demand performance until he
 has discharged or offered to discharge his own obligation, unless the
 terms or nature of the contract allow him to do so at a later date.
+Art. 83
 
 2. Allowance for
 unilateral
@@ -1501,50 +1570,54 @@ insolvency
 
 1 Where one party to a bilateral contract has become insolvent, in
 
-Art. 83
 particular by virtue of bankruptcy proceedings or execution without
 satisfaction, and this deterioration in its financial position jeopardises
 the claim of the other party, the latter may withhold performance until
 security has been provided for the consideration.
-
 2 He may withdraw from the contract if, on request, no such security is
 provided within a reasonable time.
 
-Art. 8433
+38
+
+22
+
+In relation to the statutory time limits under federal law and the time limits fixed by
+authorities by virtue of federal law, Saturday is now regarded as equivalent to a public
+holiday (Art. 1 of the FA of 21 June 1963 on the Application of Limitation Periods to
+Saturdays; SR 173.110.3).
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
+
+Art. 8439
 D. Payment
 I. National
 currency
 
 1 Pecuniary debts must be discharged in legal tender of the currency in
+
 which the debt was incurred.
+
 2 A debt expressed in a currency other than the national currency of the
+
 place of payment may be discharged in that national currency at the
 rate of exchange that applies on the day it falls due, unless literal
 performance is required by inclusion in the contract of the expression
 ‘actual currency’ or words to that effect.
-
 Art. 85
 II. Allocation
 1. Of part
 payments
 
 1 A debtor may offset a part payment against the debt principal only if
+
 he is not in arrears with interest payments and expenses.
+
 2 Where a creditor has received guarantees, pledges or other security
 for a portion of his claim, the debtor may not offset a part payment
 against that portion in preference to less well secured portions of the
 claim.
-
-33
-
-22
-
-Amended by Annex No 2 to the FA of 22 Dec 1999 on Currency and Payment
-Instruments, in force since 1 May 2000 (AS 2002 1144; BBl 1999 7258).
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
 
 Art. 86
 2. In the case of
@@ -1561,7 +1634,6 @@ b. By law
 1 Where no valid debt redemption statement has been made and the
 
 the time of payment which debt he means to redeem.
-
 2 In the absence of any statement from the debtor, the payment will be
 allocated to the debt indicated by the creditor in his receipt, unless the
 debtor objects immediately.
@@ -1571,28 +1643,42 @@ receipt does not indicate how the payment has been allocated, it is
 allocated to whichever debt is due or, if several are due, to the debt
 that first gave rise to enforcement proceedings against the debtor or, in
 the absence of such proceedings, to the debt that fell due first.
+
 2 Where several debts fell due at the same time, the payment is offset
 
 against them proportionately.
+
 3 If none of the debts is yet due, the payment is allocated to the one
 
 offering the least security for the creditor.
 Art. 88
+
 III. Receipt and
 return of
 borrower’s note
 1. Right of the
 debtor
+39
 
 1 A debtor making a payment is entitled to demand a receipt and,
 
 provided the debt is fully redeemed, the return or annulment of the
 borrower’s note.
+
+Amended by Annex No 2 to the FA of 22 Dec 1999 on Currency and Payment
+Instruments, in force since 1 May 2000 (AS 2002 1144; BBl 1999 7258).
+
+23
+
+220
+
+Code of Obligations
+
 2 If the debt is not completely redeemed or the borrower’s note confers
+
 other rights on the creditor, the debtor is entitled to demand only a
 receipt and that a record of the payment be entered on the borrower’s
 note.
-
 Art. 89
 2. Effect
 
@@ -1600,6 +1686,7 @@ Art. 89
 
 servedly issuing a receipt for a later periodic payment is presumed to
 have received all previous periodic payments.
+
 2 If he issues a receipt for redemption of the debt principal, he is pre-
 
 sumed to have received the interest.
@@ -1615,12 +1702,6 @@ not possible
 the debt, the debtor may insist that the creditor declare by public deed
 or notarised document that the borrower’s note has been annulled and
 the debt redeemed.
-23
-
-220
-
-Code of Obligations
-
 2 The provisions governing annulment of securities are reserved.
 
 Art. 91
@@ -1641,12 +1722,11 @@ relating to
 objects
 obligation.
 a. Right to
-2
-The court decides which place should serve as depositary; however,
+2 The court decides which place should serve as depositary; however,
 deposit object
 
 merchandise may be deposited in a warehouse without need for a court
-decision.34
+decision.40
 
 Art. 93
 b. Right to sell
@@ -1654,6 +1734,18 @@ b. Right to sell
 1 Where the characteristics of the object or the nature of the business
 
 preclude a deposit or the object is perishable or gives rise to maintenance costs or substantial storage costs, after having given formal
+
+40
+
+24
+
+Amended by Annex No 5 to the Civil Jurisdiction Act of 24 March 2000, in force since
+1 Jan 2001 (AS 2000 2355; BBl 1999 2829).
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
+
 warning to the obligee and with the court’s permission, the obligor
 may dispose of the object by open sale and deposit the sale proceeds.
 2 Where the object has a quoted stock exchange or market price or its
@@ -1675,22 +1767,11 @@ Art. 95
 2. On other
 obligations
 
-34
-
-24
-
 Where the obligation does not relate to objects and the obligee is in
 default, the obligor may withdraw from the contract in accordance
 with the provisions governing default of the obligor.
-
-Amended by Annex No 5 to the Civil Jurisdiction Act of 24 March 2000, in force since
-1 Jan 2001 (AS 2000 2355; BBl 1999 2829).
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
-
 Art. 96
+
 F. Performance
 prevented for
 other reasons
@@ -1710,50 +1791,17 @@ I. Obligor’s duty
 to compensate
 1. In general
 
+41
+42
+43
+
 1 An obligor who fails to discharge an obligation at all or as required
 
-2. Obligation to
-act or refrain
-from action
-
-1 Where the obligation is to take certain action, the obligee may with-
-
-must make amends for the resulting loss or damage unless he can
-prove that he was not at fault.
+must make amends for the resulting damage unless he can prove that
+he was not at fault.
 2 The procedure for debt enforcement is governed by the provisions of
-the Federal Act of 11 April 188935 on Debt Collection and Bankruptcy
-and the Civil Procedure Code of 19 December 200836 (CPC).37
-
-Art. 98
-out prejudice to his claims for damages obtain authority to perform the
-obligation at the obligor’s expense.
-
-2 Where the obligation is to refrain from taking certain action, any
-
-breach of such obligation renders the obligor liable to make amends
-for the loss or damage caused.
-3 In addition, the obligee may request that the situation constituting a
-breach of the obligation be rectified and may obtain authority to rectify
-it at the obligor’s expense.
-
-Art. 99
-II. Scope of
-liability and
-compensation
-1. In general
-
-1 The obligor is generally liable for any fault attributable to him.
-2 The scope of such liability is determined by the particular nature of
-the transaction and in particular is judged more leniently where the
-obligor does not stand to gain from the transaction.
-3 In
-
-other respects, the provisions governing liability in tort apply
-mutatis mutandis to a breach of contract.
-
-35
-36
-37
+the Federal Act of 11 April 188941 on Debt Collection and Bankruptcy
+and the Civil Procedure Code of 19 December 200842 (CPC).43
 
 SR 281.1
 SR 272
@@ -1766,7 +1814,41 @@ Amended by Annex 1 No II 5 of the Civil Procedure Code of 19 Dec 2008, in force 
 
 Code of Obligations
 
+Art. 98
+2. Obligation to
+act or refrain
+from action
+
+1 Where the obligation is to take certain action, the obligee may with-
+
+out prejudice to his claims for damages obtain authority to perform the
+obligation at the obligor’s expense.
+
+2 Where the obligation is to refrain from taking certain action, any
+
+breach of such obligation renders the obligor liable to make amends
+for the damage caused.
+3 In addition, the obligee may request that the situation constituting a
+breach of the obligation be rectified and may obtain authority to rectify
+it at the obligor’s expense.
+
+Art. 99
+II. Scope of
+liability and
+compensation
+1. In general
+
+1 The obligor is generally liable for any fault attributable to him.
+2 The scope of such liability is determined by the particular nature of
+
+the transaction and in particular is judged more leniently where the
+obligor does not stand to gain from the transaction.
+3 In
+
+other respects, the provisions governing liability in tort apply
+mutatis mutandis to a breach of contract.
 Art. 100
+
 2. Exclusion of
 liability
 
@@ -1789,43 +1871,12 @@ associates
 
 exercise of a right arising from a contractual obligation to an associate,
 such as a member of his household or an employee is liable to the
-other party for any loss or damage the associate causes in carrying out
-such tasks, even if their delegation was entirely authorised.38
+other party for any damage the associate causes in carrying out such
+tasks, even if their delegation was entirely authorised.44
 2 This liability may be limited or excluded by prior agreement.
 3 If the obligee is in the obligor’s service or if the liability arises in
 
-connection with commercial activities conducted under official licence, any exclusion of liability by agreement may apply at most to
-minor negligence.
-Art. 102
-B. Default of
-obligor
-I. Requirement
-
-1 Where an obligation is due, the obligor is in default as soon as he
-
-receives a formal reminder from the obligee.
-
-2 Where a deadline for performance of the obligation has been set by
-
-agreement or as a result of a duly exercised right of termination reserved by one party, the obligor is automatically in default on expiry
-of the deadline.
-Art. 103
-
-II. Effect
-1. Liability for
-accidental
-damage
-
-1 An obligor in default is liable in damages for late performance and
-
-even for accidental loss or damage.
-2 He may discharge himself from such liability by proving that his
-
-default occurred through no fault of his own or that the object of
-performance would have suffered the accidental loss or damage to the
-detriment of the obligee even if performance had taken place promptly.
-
-38
+connection with commercial activities conducted under official li44
 
 26
 
@@ -1837,7 +1888,36 @@ Federal Act on the Amendment of the Swiss Civil Code
 
 220
 
+cence, any exclusion of liability by agreement may apply at most to
+minor negligence.
+Art. 102
+B. Default of
+obligor
+I. Requirement
+
+1 Where an obligation is due, the obligor is in default as soon as he
+
+receives a formal reminder from the obligee.
+2 Where a deadline for performance of the obligation has been set by
+
+agreement or as a result of a duly exercised right of termination reserved by one party, the obligor is automatically in default on expiry
+of the deadline.
+Art. 103
+II. Effect
+1. Liability for
+accidental
+damage
+
+1 An obligor in default is liable in damages for late performance and
+
+even for accidental damage.
+
+2 He may discharge himself from such liability by proving that his
+
+default occurred through no fault of his own or that the object of
+performance would have suffered the accidental damage to the detriment of the obligee even if performance had taken place promptly.
 Art. 104
+
 2. Default
 interest
 a. In general
@@ -1846,7 +1926,6 @@ a. In general
 
 interest of 5% per annum even where a lower rate of interest was
 stipulated by contract.
-
 2 Where
 
 the contract envisages a rate of interest higher than 5%,
@@ -1859,7 +1938,6 @@ default.
 place of payment is higher than 5%, default interest may be calculated
 at the higher rate.
 Art. 105
-
 b. Debtor in
 default on
 payments of
@@ -1870,19 +1948,26 @@ gifts
 1 A debtor in default on payment of interest, annuities or gifts is liable
 
 for default interest only as of the day on which enforcement proceedings are initiated or legal action is brought.
+
 2 Any agreement to the contrary is assessed by the court in accordance
 
 with the provisions governing penalty clauses.
 3 Default interest is never payable on default interest.
 
+27
+
+220
+
+Code of Obligations
+
 Art. 106
 3. Excess
 damage
 
-1 Where the value of the loss or damage suffered by the creditor ex-
+1 Where the value of the damage suffered by the creditor exceeds the
 
-ceeds the default interest, the debtor is liable also for this additional
-loss or damage unless he can prove that he is not at fault.
+default interest, the debtor is liable also for this additional damage
+unless he can prove that he is not at fault.
 2 Where the additional damage can be anticipated, the court may
 award compensation for such damage in its judgment on the main
 claim.
@@ -1897,18 +1982,11 @@ time limit
 
 is entitled to set an appropriate time limit for subsequent performance
 or to ask the court to set such time limit.
-
 2 If performance has not been rendered by the end of that time limit,
 the obligee may compel performance in addition to suing for damages
 in connection with the delay or, provided he makes an immediate
 declaration to this effect, he may instead forego subsequent performance and either claim damages for non-performance or withdraw
 from the contract altogether.
-
-27
-
-220
-
-Code of Obligations
 
 Art. 108
 b. Without time
@@ -1935,6 +2013,7 @@ c. Effect of
 withdrawal
 
 1 An obligee withdrawing from a contract may refuse the promised
+
 consideration and demand the return of any performance already
 made.
 2 In addition he may claim damages for the lapse of the contract,
@@ -1944,7 +2023,14 @@ Section Three: Obligations involving Third Parties
 Art. 110
 A. Subrogation
 
+28
+
 A third party who satisfies the creditor is by operation of law subrogated to his rights:
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
+
 1.
 
 if he redeems an object given in pledge for the debt of another
@@ -1962,6 +2048,7 @@ third party
 
 A person who gives an undertaking to ensure that a third party performs an obligation is liable in damages for non-performance by said
 third party.
+Art. 112
 
 C. Contracts
 conferring rights
@@ -1970,24 +2057,15 @@ I. In general
 
 1 A person who, acting in his own name, has entered into a contract
 
-Art. 112
 whereby performance is due to a third party is entitled to compel
 performance for the benefit of said third party.
-
 2 The third party or his legal successors have the right to compel
 performance where that was the intention of the contracting parties or
 is the customary practice.
-
-28
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
-
 3 In this case the obligee may no longer release the obligor from his
+
 obligations once the third party has notified the obligor of his intention
 to exercise that right.
-
 Art. 113
 II. In the case of
 liability insurance
@@ -2002,11 +2080,18 @@ A. Extinction of
 accessory rights
 
 1 Where a claim ceases to exist by virtue of being satisfied or in some
+
 other manner, all accessory rights such as guarantees and charges are
 likewise extinguished.
 2 Interest that has accrued may be reclaimed only if that right is conferred on the obligee by the contract or is evident from the circumstances.
 3 The specific provisions governing charges on immovable property,
 securities and composition agreements are unaffected.
+
+29
+
+220
+
+Code of Obligations
 
 Art. 115
 B. Extinction by
@@ -2015,22 +2100,20 @@ agreement
 No particular form is required for the extinction of a claim by agreement even where the obligation itself could not be assumed without
 satisfying certain formal requirements required by law or elected by
 the parties.
+Art. 116
 
 C. Novation
 I. In general
 
 1 Where a new debt relationship is contracted, there is no presumption
 
-Art. 116
 of novation in respect of an old one.
-
 2 In particular, in the absence of agreement to the contrary, novation
 
 does not result from signature of a bill of exchange in respect of an
 existing debt or from the issue of a new borrower’s note or contract of
 surety.
 Art. 117
-
 II. In relation to
 current accounts
 
@@ -2040,13 +2123,6 @@ result in novation.
 2 However, there is a presumption of novation if the balance on the
 
 account has been drawn and acknowledged.
-
-29
-
-220
-
-Code of Obligations
-
 3 Where special security exists for one of the account entries, unless
 otherwise agreed, such security is retained even if the balance on the
 account is drawn and acknowledged.
@@ -2075,6 +2151,12 @@ enrichment and loses his counter-claim to the extent it has not yet been
 satisfied.
 3 This does not apply to cases in which, by law or contractual agreement, the risk passes to the obligee prior to performance.
 
+30
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
+
 Art. 120
 F. Set-off
 I. Requirement
@@ -2084,9 +2166,9 @@ I. Requirement
 
 identical obligations, and provided that both claims have fallen due,
 each party may set off his debt against his claim.
+
 2 The debtor may assert his right of set-off even if the countervailing
 claim is contested.
-
 3 A time-barred claim may be set off provided that it was not timebarred at the time it became eligible for set-off.
 
 Art. 121
@@ -2099,29 +2181,23 @@ Art. 122
 conferring rights
 on third parties
 
-30
-
 A person who has undertaken an obligation in favour of a third party
 may not set off that obligation against his own claims against said
 party.
 
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
-
-Art. 123
 4. Where the
 debtor is
 bankrupt
 
 1 Where the debtor is bankrupt, his creditors may set off their claims,
 
+Art. 123
 even if they are not due, against the claims that the adjudicated bankrupt holds against them.
-
 2 The exclusion or challenge of set-off in the event of the debtor’s
-bankruptcy is governed by the provisions of debt collection and bankruptcy law.
 
+bankruptcy is governed by the provisions of debt collection and bankruptcy law.
 Art. 124
+
 II. Effect of
 set-off
 
@@ -2135,7 +2211,6 @@ as of the time they first became susceptible to set-off.
 
 unaffected.
 Art. 125
-
 III. Exceptions
 
 The following obligations may not be discharged by set-off except
@@ -2143,6 +2218,12 @@ with the creditor’s consent:
 1.
 
 obligations to restore or replace objects that have been deposited, unlawfully removed or retained in bad faith;
+
+31
+
+220
+
+Code of Obligations
 
 2.
 
@@ -2161,157 +2242,125 @@ IV. Waiver
 The debtor may waive his right of set-off in advance.
 Art. 127
 
-G. Time limits
-I. Time limits
+G. Prescription
+I. Periods
 1. Ten years
 
-All claims become time-barred after ten years unless otherwise provided by federal civil law.
+All claims prescribe after ten years unless otherwise provided by
+federal civil law.
 Art. 128
 
 2. Five years
 
-The following become time-barred after five years:
+The following prescribe after five years:
 1.
 
 claims for agricultural and commercial rent and other rent, interest on capital and all other periodic payments;
-
-31
-
-220
-
-Code of Obligations
 
 2.
 
 claims in connection with delivery of foodstuffs, payments for
 board and lodging and hotel expenses;
 
-3.39 claims in connection with work carried out by tradesmen and
+3.45 claims in connection with work carried out by tradesmen and
 craftsmen, purchases of retail goods, medical treatment, professional services provided by advocates, solicitors, legal representatives and notaries, and work performed by employees
 for their employers.
+Art. 128a46
+2a. Twenty years
+
+Claims for damages or satisfaction arising from an injury or death in
+breach of contract prescribe three years from the date on which the
+person suffering damage became aware of the damage, but in any
+event twenty years after the date on which the harmful conduct took
+place or ceased.
 Art. 129
+
 3. Mandatory
-limitation
+prescriptive
 periods
 
-The limitation periods laid down under this Title may not be altered by
-contract.
+45
 
-4. Start of
-limitation period
-a. In general
+46
 
-1 The limitation period commences as soon as the debt is due.
+32
+
+The prescriptive periods laid down under this Title may not be altered
+by contract.
+
+Amended by No II Art. 1 No 4 of the FA of 25 June 1971, in force since 1 Jan 1972
+(AS 1971 1465; BBl 1967 II 241). See also the Final and Transitional Provisions of
+Title X, at the end of this Code.
+Inserted by No I of the FA of 15 June 2018 (Revision of the Law on Prescription), in force
+since 1 Jan. 2020 (AS 2018 5343; BBl 2014 235).
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
 
 Art. 130
-2 Where a debt falls due on notification, the limitation period com-
+4. Start of
+prescriptive
+period
+a. In general
 
-mences on the first date on which such notice is admissible.
-Art. 131
+1 The prescriptive period commences as soon as the debt is due.
 
 b. For periodic
 obligations
 
 1 In the case of life annuities and similar periodic obligations, the
 
-limitation period for the principal claim commences on the date on
-which the first instalment in arrears was due.
+2 Where a debt falls due on notification, the prescriptive period com-
 
-2 When the principal claim becomes time-barred, so too do all claims
-in respect of individual payments.
+mences on the first date on which such notice is admissible.
+Art. 131
+prescriptive period for the principal claim commences on the date on
+which the first instalment in arrears was due.
+2 When the principal claim prescribes, so too do all claims in respect
+of individual payments.
 
 Art. 132
 5. Computation
-of limitation
+of prescriptive
 periods
 
-1 When computing limitation periods, the date on which the limitation
+1 When computing prescriptive periods, the date on which the pre-
 
-period commences is not included and the period is not deemed to
-have expired until the end of its last day.
+scriptive period commences is not included and the period is not
+deemed to have expired until the end of its last day.
 2 In other respects the provisions governing computation of time limits
-for performance also apply to the time limits.
+for performance also apply to prescription.
 
 Art. 133
 II. Effect on
 accessory claims
 
-39
+When the principal claim prescribes, so too do all claims for interest
+and other accessory claims.
 
-32
-
-When the principal claim becomes time-barred, so too do all claims for
-interest and other accessory claims.
-
-Amended by No II Art. 1 No 4 of the FA of 25 June 1971, in force since 1 Jan 1972
-(AS 1971 1465; BBl 1967 II 241). See also the Final and Transitional Provisions of
-Title X, at the end of this Code.
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
-
-Art. 134
 III. Prevention
 and suspension
-of the limitation
-period
+of the prescriptive period
 
-1 The limitation period does not commence and, if it has begun, is
+1 The prescriptive period does not commence and, if it has begun, is
 
+Art. 134
 suspended:
-
-1.40 in respect of the claims of children against their parents, until
+1.47 in respect of the claims of children against their parents, until
 the children reach the age of majority;
-2.41 in respect of the claim of person lacking capacity of judgement
+2.48 in respect of the claim of person lacking capacity of judgement
 against his or her carer, for the duration of the advance care directive;
 3.
 
 in respect of the claims of spouses against each other, for the
 duration of the marriage;
 
-3bis.42 in respect of the claims of registered partners against each
+3bis.49 in respect of the claims of registered partners against each
 other, for the duration of the registered partnership;
-4.43 in respect of the claim of an employee against his employer
-with whom he shares a household, for the duration of the employment relationship;
-5.
-
-for as long as the debtor has the usufruct of the claim;
-
-6.
-
-for as long as the claim cannot be brought before a Swiss
-court.
-
-2 The limitation period begins or resumes at the end of the day on
-
-which the cause of prevention or suspension ceases to obtain.
-3 The specific provisions of debt collection and bankruptcy law are
-
-unaffected.
-Art. 135
-IV. Interruption
-of limitation
-period
-1. Grounds for
-interruption
-
-The limitation period is interrupted:
-1.
-
-if the debtor acknowledges the claim and in particular if he
-makes interest payments or part payments, gives an item in
-pledge or provides surety;
-
-2.44 by debt enforcement proceedings, an application for conciliation, submission of a statement of claim or defence to a court
-or arbitral tribunal, or a petition for bankruptcy.
-
-40
-41
-42
-43
-
-44
+47
+48
+49
 
 Amended by Annex No 1 to the FA of 20 March 2015 (Child Maintenance), in force since
 1 Jan 2017 (AS 2015 4299; BBl 2014 529).
@@ -2319,11 +2368,6 @@ Amended by Annex No 10 of the FA of 19 Dec 2008 (Adult Protection, Law of Person
 and Law of Children), in force since 1 Jan 2013 (AS 2011 725; BBl 2006 7001).
 Inserted by Annex No 11 to the AS 2005 5097; BBl 2004 4955 4965 of 18 June 2004, in
 force since 1 Jan 2007 (AS 2005 5685; BBl 2003 1288).
-Amended by No II Art. 1 No 5 of the FA of 25 June 1971, in force since 1 Jan 1972
-(AS 1971 1465; BBl 1967 II 241). See also the Final and Transitional Provisions of
-Title X, at the end of this Code.
-Amended by Annex 1 No II 5 of the Civil Procedure Code of 19 Dec 2008, in force since
-1 Jan 2011 (AS 2010 1739; BBl 2006 7221).
 
 33
 
@@ -2331,85 +2375,183 @@ Amended by Annex 1 No II 5 of the Civil Procedure Code of 19 Dec 2008, in force 
 
 Code of Obligations
 
-Art. 136
+4.50 in respect of the claim of an employee against his employer
+with whom he shares a household, for the duration of the employment relationship;
+5.
+
+for as long as the debtor has the usufruct of the claim;
+
+6.51
+
+for as long as the claim cannot be brought before a court for
+objective reasons.
+
+7.52 for claims made by or against a testator, for the duration of the
+public inventory procedure;
+8.53 for the duration of settlement talks, mediation proceedings or
+any other extra-judicial dispute resolution procedure, provided
+the parties agree thereon in writing.
+2 The prescriptive period begins or resumes at the end of the day on
+
+which the cause of prevention or suspension ceases to apply.
+3 The specific provisions of debt collection and bankruptcy law are
+
+unaffected.
+Art. 135
+IV. Interruption
+of prescriptive
+period
+1. Grounds for
+interruption
+
+The prescriptive period is interrupted:
+1.
+
+if the debtor acknowledges the claim and in particular if he
+makes interest payments or part payments, gives an item in
+pledge or provides surety;
+
+2.54 by debt enforcement proceedings, an application for conciliation, submission of a statement of claim or defence to a court
+or arbitral tribunal, or a petition for bankruptcy.
+Art. 13655
 2. Effect of
 interruption on
 co-obligors
 
-1 Where the limitation period for one person who is jointly and sever-
+50
 
-ally liable for a debt or jointly liable in respect of an indivisible performance is interrupted, it is likewise interrupted for all other coobligors.
-
-2 Where the limitation period for the principal debtor is interrupted, it
-is likewise interrupted for the surety.
-3 However, where the limitation period for the guarantor is interrupted, it is not interrupted for the principal debtor.
-
-Art. 137
-3. Start of new
-limitation period
-a. In the event of
-acknowledgment
-or judgment
-
-1 A new limitation period commences as of the date of the interruption.
-
-b. By action of
-the creditor
-
-1 Where the limitation period has been interrupted by an application
-
-2 If the claim has been acknowledged by public deed or confirmed by
-
-court judgment, the new limitation period is always ten years.
-Art. 138
-for conciliation, or the submission of a statement of claim or defence, a
-new limitation period commences when the dispute is settled before
-the relevant court.45
-2 Where the limitation period has been interrupted by debt enforcement proceedings, a new limitation period commences as of each step
-taken in the proceedings.
-3 Where the limitation period has been interrupted by a petition for
-bankruptcy, a new limitation period commences as of the time specified by bankruptcy law at which it once again becomes possible to
-assert the claim.
-
-Art. 13946
-V. …
-
-Art. 140
-VI. Limitation of
-liens on chattels
-
-45
-46
+51
+52
+53
+54
+55
 
 34
 
-The existence of a charge on chattels does not prevent a claim from
-becoming time-barred, although the fact of its becoming time-barred
-does not prevent the creditor from asserting his right under the charge.
+1 Where the prescriptive period for one person who is jointly and
 
+severally liable for a debt or jointly liable for indivisible performance
+is interrupted, it is likewise interrupted for all other co-obligors, provided the interruption is due to an act by the creditor.
+
+Amended by No II Art. 1 No 5 of the FA of 25 June 1971, in force since 1 Jan 1972
+(AS 1971 1465; BBl 1967 II 241). See also the Final and Transitional Provisions of
+Title X, at the end of this Code.
+Amended by No I of the FA of 15 June 2018 (Revision of the Law on Prescription), in
+force since 1 Jan. 2020 (AS 2018 5343; BBl 2014 235).
+Inserted by No I of the FA of 15 June 2018 (Revision of the Law on Prescription), in force
+since 1 Jan. 2020 (AS 2018 5343; BBl 2014 235).
+Inserted by No I of the FA of 15 June 2018 (Revision of the Law on Prescription), in force
+since 1 Jan. 2020 (AS 2018 5343; BBl 2014 235).
 Amended by Annex 1 No II 5 of the Civil Procedure Code of 19 Dec 2008, in force since
 1 Jan 2011 (AS 2010 1739; BBl 2006 7221).
-Repealed by Annex 1 No II 5 of the Civil Procedure Code of 19 Dec 2008, with effect
-from 1 Jan 2011 (AS 2010 1739; BBl 2006 7221).
+Amended by No I of the FA of 15 June 2018 (Revision of the Law on Prescription), in
+force since 1 Jan. 2020 (AS 2018 5343; BBl 2014 235).
 
 Federal Act on the Amendment of the Swiss Civil Code
 
 220
 
+2 Where the prescriptive period for the principal debtor is interrupted,
+it is likewise interrupted for the surety, provided the interruption is due
+to an act by the creditor.
+3 However, where the prescriptive period for the guarantor is interrupted, it is not interrupted for the principal debtor.
+4 An interruption effective against an insurer is also effective against
+
+the debtor and vice-versa, provided there is a direct claim against the
+insurer.
+Art. 137
+3. Start of new
+prescriptive
+period
+a. In the event of
+acknowledgment
+or judgment
+
+1 A new prescriptive period commences as of the date of the interrup-
+
+b. By action of
+the creditor
+
+1 Where the prescriptive period has been interrupted by an application
+
+tion.
+
+2 If the claim has been acknowledged by public deed or confirmed by
+
+court judgment, the new prescriptive period is always ten years.
+Art. 138
+
+for conciliation, or the submission of a statement of claim or defence, a
+new prescriptive period commences when the dispute is settled before
+the relevant court.56
+
+2 Where the prescriptive period has been interrupted by debt enforce-
+
+ment proceedings, a new prescriptive period commences as of each
+step taken in the proceedings.
+3 Where the prescriptive period has been interrupted by a petition for
+bankruptcy, a new prescriptive period commences as of the time
+specified by bankruptcy law at which it once again becomes possible
+to assert the claim.
+
+Art. 13957
+V. Prescription
+of the right of
+recourse
+
+Where two or more debtors are jointly and severally liable, the right of
+recourse of each debtor who has satisfied the creditor prescribes three
+years from date on which he satisfies the creditor and is aware of his
+co-debtors.
+Art. 140
+
+VI. Prescription
+of a charge on
+chattels
+
+56
+57
+
+The existence of a charge on chattels does not prevent the prescription
+of a claim, although the fact of its prescription does not prevent the
+creditor from asserting his right under the charge.
+
+Amended by Annex 1 No II 5 of the Civil Procedure Code of 19 Dec 2008, in force since
+1 Jan 2011 (AS 2010 1739; BBl 2006 7221).
+Amended by No I of the FA of 15 June 2018 (Revision of the Law on Prescription), in
+force since 1 Jan. 2020 (AS 2018 5343; BBl 2014 235).
+
+35
+
+220
+
+Code of Obligations
+
 Art. 141
 VII. Waiver of
-time limits
+the prescription
+defence 58
 
-1 The time limits may not be waived in advance.
-2 A waiver of the time limits by one jointly and severally liable debtor
-may not be invoked against the others.
+1 The debtor may waive the right to object on the grounds of prescrip-
+
+tion, in each case for a maximum of ten years from the start of the
+prescriptive period.59
+
+1bis The waiver must be made in writing. Only the user of general
+terms and conditions of business may waive the defence of prescription in such terms and conditions.60
+2 A waiver granted by a joint and several debtor does not bind the
+
+other joint and several debtors.
 3 The same applies to co-obligors of an indivisible debt and to the
 
 surety in the event of waiver by the principal debtor.
-Art. 142
-VIII. Assertion
+4 A waiver granted by a debtor shall bind the debtor’s insurers and
 
-The court may not consider the time limits of its own accord.
+vice-versa, provided a direct claim exists against the insurer.61
+Art. 142
+VIII. Application
+
+A court may not apply the prescriptive defence of its own accord.
 
 Title Four: Special Relationships relating to Obligations
 Section One: Joint and Several Obligations
@@ -2438,8 +2580,28 @@ a. Liability of the
 debtors
 
 been redeemed.
-Art. 145
 
+58
+59
+60
+61
+
+36
+
+Amended by No I of the FA of 15 June 2018 (Revision of the Law on Prescription), in
+force since 1 Jan. 2020 (AS 2018 5343; BBl 2014 235).
+Amended by No I of the FA of 15 June 2018 (Revision of the Law on Prescription), in
+force since 1 Jan. 2020 (AS 2018 5343; BBl 2014 235).
+Inserted by No I of the FA of 15 June 2018 (Revision of the Law on Prescription), in force
+since 1 Jan. 2020 (AS 2018 5343; BBl 2014 235).
+Inserted by No I of the FA of 15 June 2018 (Revision of the Law on Prescription), in force
+since 1 Jan. 2020 (AS 2018 5343; BBl 2014 235).
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
+
+Art. 145
 b. Objections by
 the debtors
 
@@ -2447,9 +2609,10 @@ the debtors
 
 objections that are based either on his personal relationship with the
 creditor or on the nature of or collective reason for the joint and several obligation.
-2 Each joint and several debtor is liable to the others if he fails to raise
-the objections which all of them are entitled to raise.
 
+2 Each joint and several debtor is liable to the others if he fails to raise
+
+the objections which all of them are entitled to raise.
 Art. 146
 c. Action taken
 by individual
@@ -2458,19 +2621,11 @@ debtors
 Unless otherwise provided, a joint and several debtor must not take
 any action which might impair the position of his fellows.
 
-35
-
-220
-
-Code of Obligations
-
-Art. 147
 2. Extinction of
 the joint and
 several obligation
 
 1 Where one joint and several debtor satisfies the creditor by payment
-or set-off, the others are discharged to that extent.
 
 III. Relationship
 between joint
@@ -2480,6 +2635,8 @@ debtors
 
 1 Unless the legal relationship between the joint and several debtors
 
+Art. 147
+or set-off, the others are discharged to that extent.
 2 Where one joint and several debtor is released from liability without
 satisfaction of the creditor, such release does not benefit the others
 save to the extent justified by the circumstances or the nature of the
@@ -2488,6 +2645,7 @@ obligation.
 Art. 148
 indicates otherwise, each of them assumes an equal share of the payment made to the creditor.
 2 A joint and several debtor who pays more than his fair share has
+
 recourse against the others for the excess.
 3 Amounts that cannot be recovered from one joint and several debtor
 must be borne in equal shares by the others.
@@ -2499,11 +2657,11 @@ Art. 149
 
 debtors is subrogated to the rights of the creditor to the extent the latter
 has been satisfied.
-
 2 The creditor is liable if he favours the legal position of one joint and
-several debtor to the detriment of the others.
 
+several debtor to the detriment of the others.
 Art. 150
+
 B. Joint and
 several creditors
 
@@ -2512,6 +2670,12 @@ several creditors
 creditors become joint and several creditors where the
 debtor states that he wishes to grant each of them the right to receive
 full performance of the debt and in the cases prescribed by law.
+
+37
+
+220
+
+Code of Obligations
 
 2 Performance made to one joint and several creditor discharges the
 
@@ -2526,15 +2690,9 @@ A. Condition
 precedent
 I. In general
 
-36
-
 1 A contract is conditional if its binding nature is made dependent on
+
 the occurrence of an event that is not certain to happen.
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
-
 2 The contract takes effect as soon as this condition precedent occurs,
 unless the parties clearly intended otherwise.
 
@@ -2543,6 +2701,7 @@ II. Before the
 condition occurs
 
 1 Until such time as the condition precedent occurs, the conditional
+
 obligor must refrain from any act which might prevent the due performance of his obligation.
 2 A conditional obligee whose rights are jeopardised is entitled to
 apply for the same protective measures as if his claim were unconditional.
@@ -2559,8 +2718,8 @@ interim
 ered before the condition precedent occurred may, on fulfilment of the
 condition precedent, keep any benefits obtained from it in the interim.
 2 If the condition precedent fails to occur, he is obliged to return such
-benefits.
 
+benefits.
 Art. 154
 B. Condition
 subsequent
@@ -2569,6 +2728,12 @@ subsequent
 
 of an event that is not certain to happen lapses as soon as that condition is fulfilled.
 2 As a rule, there is no retroactive effect.
+
+38
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
 
 Art. 155
 C. Joint provisions
@@ -2593,12 +2758,6 @@ conditions
 Where a condition is attached with the intention of encouraging an
 unlawful or immoral act or omission, the conditional claim is void.
 
-37
-
-220
-
-Code of Obligations
-
 Section Three: Earnest Money, Forfeit Money, Salary
 Deductions and Contractual Penalties
 Art. 158
@@ -2614,8 +2773,8 @@ his claim.
 
 the sum may withdraw from the contract by relinquishing it and the
 party that received it by returning twice the amount.
-Art. 15947
-B. …
+Art. 15962
+B. ...
 
 Art. 160
 C. Contractual
@@ -2627,13 +2786,29 @@ between penalty
 and contractual
 performance
 
-1 Where a penalty is promised for non-performance or defective performance of a contract, unless otherwise agreed, the creditor may only
+62
+
+1 Where a penalty is promised for non-performance or defective per-
+
+formance of a contract, unless otherwise agreed, the creditor may only
 compel performance or claim the penalty.
+
 2 Where the penalty is promised for failure to comply with the stipu-
 
 lated time or place of performance, the creditor may claim the penalty
 in addition to performance provided he has not expressly waived such
 right or accepted performance without reservation.
+
+Repealed by No II Art. 6 No 1 of the FA of 25 June 1971, with effect from 1 Jan 1972
+(AS 1971 1465; BBl 1967 II 241). See also the Final and Transitional Provisions of
+Title X, at the end of this Code.
+
+39
+
+220
+
+Code of Obligations
+
 3 The foregoing does not apply if the debtor can prove that he has the
 right to withdraw from the contract by paying the penalty.
 
@@ -2642,36 +2817,22 @@ Art. 161
 between penalty
 and damage
 
-1 The penalty is payable even if the creditor has not suffered any loss
+1 The penalty is payable even if the creditor has not suffered any
 
-or damage.
+damage.
+2 Where the damage suffered exceeds the penalty amount, the creditor
 
-2 Where the loss or damage suffered exceeds the penalty amount, the
-creditor may claim further compensation only if he can prove that the
-debtor was at fault.
-
+may claim further compensation only if he can prove that the debtor
+was at fault.
 Art. 162
 3. Forfeiture of
 part payments
-
-47
-
-38
 
 1 Any agreement that part payments are forfeited to the creditor in the
 
 event the contract is terminated shall be determined in accordance with
 the provisions governing contractual penalties.
-
-Repealed by No II Art. 6 No 1 of the FA of 25 June 1971, with effect from 1 Jan 1972
-(AS 1971 1465; BBl 1967 II 241). See also the Final and Transitional Provisions of
-Title X, at the end of this Code.
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
-
-2 …48
+2 ...63
 
 Art. 163
 II. Amount,
@@ -2682,7 +2843,6 @@ penalty
 1 The parties are free to determine the amount of the contractual penal-
 
 ty.
-
 2 The penalty may not be claimed where its purpose is to reinforce an
 unlawful or immoral undertaking or, unless otherwise agreed, where
 performance has been prevented by circumstances beyond the debtor’s
@@ -2699,46 +2859,47 @@ I. Requirements
 assignment
 a. Admissibility
 
+63
+
+40
+
 1 A creditor may assign a claim to which he is entitled to a third party
-
-b. Form of the
-contract
-
-1 An assignment is valid only if done in writing.
 
 without the debtor’s consent unless the assignment is forbidden by law
 or contract or prevented by the nature of the legal relationship.
+
 2 The debtor may not object to the assignment on the grounds that it
 
 was excluded by agreement against any third party who acquires the
 claim in reliance on a written acknowledgement of debt in which there
 is no mention of any prohibition of assignment.
-Art. 165
-2 No particular form is required for an undertaking to enter into an
-assignment agreement.
 
+Repealed by Annex 2 No II 1 to the FA of 23 March 2001 on Consumer Credit, with effect
+from 1 Jan 2003 (AS 2002 3846; BBl 1999 3155).
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
+
+Art. 165
+b. Form of the
+contract
+
+1 An assignment is valid only if done in writing.
+2 No particular form is required for an undertaking to enter into an
+
+assignment agreement.
 Art. 166
 2. Assignment
 by law or court
 order
 
-48
-
 Where legal provisions or a court judgment require a claim to be
 assigned to another person, the assignment is effective towards third
 parties without need for any particular form or even for a statement of
 intent by the former creditor.
-
-Repealed by Annex 2 No II 1 to the FA of 23 March 2001 on Consumer Credit, with effect
-from 1 Jan 2003 (AS 2002 3846; BBl 1999 3155).
-
-39
-
-220
-
-Code of Obligations
-
 Art. 167
+
 II. Effect of
 assignment
 1. Position of the
@@ -2750,7 +2911,6 @@ Where, before the assignment has been brought to his attention by the
 assignor or the assignee, the debtor makes payment in good faith to his
 former creditor or, in the case of multiple assignments, to a subsequent
 assignee who acquired the claim, he is validly released from his obligation.
-Art. 168
 
 b. Refusal of
 payment and
@@ -2758,14 +2918,15 @@ deposit
 
 1 In the event of dispute as to entitlement, the debtor may refuse pay-
 
+Art. 168
 ment and discharge his obligation by depositing the payment with the
 court.
-
 2 He makes payment at his own risk if he does so with knowledge of
+
 the dispute.
 3 Where legal action is pending and the debt is due, each party may
-require the debtor to deposit the payment with the court.
 
+require the debtor to deposit the payment with the court.
 Art. 169
 c. Objections
 raised by the
@@ -2780,6 +2941,7 @@ learned of the assignment.
 time, he may nonetheless set it off against the assigned claim provided
 it did not fall due any later than the assigned claim.
 Art. 170
+
 2. Transfer of
 preferential and
 accessory rights,
@@ -2789,9 +2951,15 @@ evidence
 1 The assignment of a claim includes all preferential and accessory
 
 rights except those that are inseparable from the person of the assignor.
-
 2 The assignor is bound to surrender to the assignee the legal document pertaining to the debt together with all available evidence thereof
 and to furnish him with all information necessary to assert the claim.
+
+41
+
+220
+
+Code of Obligations
+
 3 Arrears of interest are presumed assigned with the main debt.
 
 Art. 171
@@ -2806,12 +2974,6 @@ warrants that the claim exists at the time of assignment.
 undertaken to do so.
 3 Where there is no valuable consideration for the assignment, the
 assignor does not even warrant that the claim exists.
-
-40
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
 
 Art. 172
 b. In the case of
@@ -2831,16 +2993,16 @@ liability
 Art. 173
 tion received plus interest and in addition for the costs of the assignment and of any unsuccessful proceedings against the debtor.
 2 Where a claim is assigned by operation of law, the previous creditor
+
 warrants neither the existence of the claim nor the solvency of the
 debtor.
-
 Art. 174
+
 III. Special
 provisions
 
 Where the law envisages special provisions governing the assignment
 of claims, these are unaffected.
-Art. 175
 
 B. Assumption
 of debt
@@ -2848,6 +3010,8 @@ I. Debtor and
 debt acquirer
 
 1 A person who promises to answer for the debt of another assumes an
+
+Art. 175
 obligation to release the debtor from his obligation either by satisfying
 the creditor or by taking the debtor’s place with the consent of the
 creditor.
@@ -2856,6 +3020,12 @@ party assuming the debt until the debtor has discharged his obligations
 under the debt assumption contract.
 3 If the previous debtor is not released from his debt, he may request
 that the new debtor furnish security.
+
+42
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
 
 Art. 176
 II. Contract
@@ -2869,18 +3039,14 @@ acceptance
 
 and with the release of the previous debtor is effected by means of a
 contract between the debt acquirer and the creditor.
+
 2 An offer to enter into the contract may consist of notification of the
 creditor that the debt is to be assumed. Notification must be made
 either by the debt acquirer or, on his authority, by the previous debtor.
-3 The creditor’s acceptance may be express or implied by the circumstances and is presumed once the creditor unreservedly takes receipt of
+3 The creditor’s acceptance may be express or implied by the circum-
+
+stances and is presumed once the creditor unreservedly takes receipt of
 a payment from the debt acquirer or consents to some other act performed by him in the capacity of debtor.
-
-41
-
-220
-
-Code of Obligations
-
 Art. 177
 2. Lapse of offer
 
@@ -2911,14 +3077,23 @@ Art. 179
 2. Objections
 
 1 Any defences arising from the debt relationship are available to the
+
 new debtor as they were to the former.
 2 The new debtor may not invoke the defences personally available to
+
 the old debtor against the creditor, unless otherwise provided in the
 contract with the creditor.
 3 Where the debt acquirer has defences arising against the debtor from
 
 the legal relationship underlying the assumption of debt, these may not
 be invoked against the creditor.
+
+43
+
+220
+
+Code of Obligations
+
 Art. 180
 IV. Failure of
 debt assumption
@@ -2928,42 +3103,35 @@ contract
 
 ous debtor’s obligation is revived with all accessory rights, subject to
 the rights of bona fide third parties.
+
 2 The creditor may also claim damages from the would-be debt acquir-
 
 er for any damage suffered as a result of the loss of security previously
 obtained or for similar reasons, unless the would-be debt acquirer can
 prove that he was in no way to blame for the failure of the debt assumption contract or the damage caused to the creditor.
 Art. 181
-
 V. Assignment
 of assets or a
 business with
 assets and
 liabilities
 
-42
-
 1 A person to whom assets or a business with assets and liabilities are
 
 assigned automatically becomes liable to the creditors of the debts
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
-
 encumbering such assets or business on notification of the assignment
 to the creditors by him or by publication in official journals.
 2 However, the previous debtor remains jointly and severally liable
 with the new debtor for three years, commencing on the date of notification or publication in the case of claims already due and on the
-maturity date in the case of claims falling due subsequently.49
+maturity date in the case of claims falling due subsequently.64
 3 In other respects, an assumption of debt of this kind has the same
+
 effect as the assumption of an individual debt.
 4 The takeover by assignment of assets or businesses of commercial
 
-enterprises, cooperatives, associations, foundations or sole proprietorships registered in the commercial register is governed by the provisions of the Mergers Act of 3 October 200350.51
-Art. 18252
-
-VI. …
+enterprises, cooperatives, associations, foundations or sole proprietorships registered in the commercial register is governed by the provisions of the Mergers Act of 3 October 200365.66
+Art. 18267
+VI. ...
 
 Art. 183
 VII. In relation
@@ -2971,8 +3139,31 @@ to division of
 estate and land
 purchase
 
+64
+65
+66
+
+67
+
+44
+
 The special provisions governing assumption of debt when dividing
 estates or disposing of pledged immovable property are unaffected.
+
+Amended by Annex No 2 to the Mergers Act of 3 Oct. 2003, in force since 1 July 2004
+(AS 2004 2617; BBl 2000 4337).
+SR 221.301
+Inserted by Annex No 2 to the Mergers Act of 3 Oct. 2003
+(AS 2004 2617; BBl 2000 4337). Amended by No I 3 of the FA of 16 Dec 2005 (Law on
+Limited Liability Companies and Amendments to the Law on Companies limited by
+Shares, Cooperatives, the Commercial Register and Business Names), in force since
+1 Jan 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+Repealed by Annex No 2 to the Mergers Act of 3 Oct. 2003, with effect from 1 July 2004
+(AS 2004 2617; BBl 2000 4337).
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
 
 Division Two: Types of Contractual Relationship
 Title Six: Sale and Exchange
@@ -2991,30 +3182,6 @@ for the sale price, which the buyer undertakes to pay to the seller.
 
 buyer are obliged to discharge their obligations simultaneously quid
 pro quo.
-
-49
-50
-51
-
-52
-
-Amended by Annex No 2 to the Mergers Act of 3 Oct. 2003, in force since 1 July 2004
-(AS 2004 2617; BBl 2000 4337).
-SR 221.301
-Inserted by Annex No 2 to the Mergers Act of 3 Oct. 2003
-(AS 2004 2617; BBl 2000 4337). Amended by No I 3 of the FA of 16 Dec 2005 (Law on
-Limited Liability Companies and Amendments to the Law on Companies limited by
-Shares, Cooperatives, the Commercial Register and Business Names), in force since
-1 Jan 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-Repealed by Annex No 2 to the Mergers Act of 3 Oct. 2003, with effect from 1 July 2004
-(AS 2004 2617; BBl 2000 4337).
-
-43
-
-220
-
-Code of Obligations
-
 3 The price is deemed sufficiently determined where it can be determined from the circumstances.
 
 Art. 185
@@ -3025,13 +3192,14 @@ risks
 
 the contract, except where otherwise agreed or dictated by special
 circumstance.
+
 2 Where the object sold is defined only in generic terms, the seller
 
 must select the particular item to be delivered and, if it is to be
 shipped, must hand it over for dispatch.
 3 In a contract subject to a condition precedent, benefit and risk of the
-object do not pass to the buyer until the condition has been fulfilled.
 
+object do not pass to the buyer until the condition has been fulfilled.
 Art. 186
 C. Reservation
 of cantonal law
@@ -3049,6 +3217,13 @@ entered in the land register is a chattel sale.
 
 materials or quarry products, are separated therefrom for transfer to the
 acquirer, their sale constitutes a chattel sale.
+
+45
+
+220
+
+Code of Obligations
+
 Art. 188
 B. Seller’s
 obligations
@@ -3064,24 +3239,17 @@ Art. 189
 costs
 
 1 Unless otherwise provided by agreement or custom, if the object sold
+
 must be transported to a place other than the place of performance, the
 buyer bears the costs of such transport.
-
 2 The seller is presumed to have borne the transport costs where free
 
 delivery has been agreed.
-
 3 Where delivery free of shipping costs and duties has been agreed, the
 seller is deemed to have assumed the export, transit and import duties
-
-44
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
-
 payable during transport but not the consumer tax levied on receipt of
 the object.
+
 Art. 190
 1 Where in commercial transactions the contract specifies a time limit
 3. Delivery
@@ -3101,7 +3269,7 @@ of damages
 
 1 A seller who fails to discharge his contractual obligation is liable for
 
-the resultant loss or damage to the buyer.
+the resultant damage to the buyer.
 2 The buyer in a commercial transaction is entitled to compensation of
 
 the difference between the sale price and the price he has paid in good
@@ -3123,38 +3291,33 @@ obligation
 from any rights enforceable by third parties against the buyer that
 already exist at the time the contract is concluded.
 2 Where on conclusion of the contract the buyer was aware of the
+
 existence of such rights, the seller is not bound unless by any express
 warranty given.
-3 Any agreement to exclude or limit the warranty obligation is void if
-the seller has intentionally omitted to mention the right of a third party.
 
-Art. 19353
+46
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
+
+3 Any agreement to exclude or limit the warranty obligation is void if
+
+the seller has intentionally omitted to mention the right of a third party.
+Art. 19368
 2. Procedure
 a. Third-party
 notice
 
 1 The requirements for and effects of the third-party notice are gov-
 
-erned by the CPC54.
+erned by the CPC69.
 2 In the event of failure to serve the third-party notice for reasons not
 attributable to the seller, he is released from his warranty obligation to
 the extent that he can prove that the outcome would have been more
 favourable had the third-party notice been served promptly.
-
-53
-54
-
-Amended by Annex 1 No II 5 of the Civil Procedure Code of 19 Dec 2008, in force since
-1 Jan 2011 (AS 2010 1739; BBl 2006 7221).
-SR 272
-
-45
-
-220
-
-Code of Obligations
-
 Art. 194
+
 b. Surrender of
 object without
 court decision
@@ -3173,8 +3336,7 @@ Art. 195
 
 1 In the case of full dispossession, the contract of sale is deemed ter3. Rights of the
 buyer
-minated
-and the buyer has the right to claim:
+minated and the buyer has the right to claim:
 a. Full dispossession
 
 1.
@@ -3191,7 +3353,7 @@ right;
 
 3.
 
-reimbursement of all judicial and extrajudicial costs arising
+reimbursement of all judicial and extra-judicial costs arising
 from the proceedings, apart from those he would have avoided
 by serving third-party notice on the seller;
 
@@ -3202,8 +3364,21 @@ compensation for all other damage directly caused by the dispossession.
 2 The seller is also obliged to make good any further loss suffered by
 
 the buyer unless the seller can prove that he is not at fault.
-Art. 196
 
+68
+69
+
+Amended by Annex 1 No II 5 of the Civil Procedure Code of 19 Dec 2008, in force since
+1 Jan 2011 (AS 2010 1739; BBl 2006 7221).
+SR 272
+
+47
+
+220
+
+Code of Obligations
+
+Art. 196
 b. Partial
 dispossession
 
@@ -3217,24 +3392,20 @@ only claim damages for being thus dispossessed.
 he would not have entered into the contract if he had foreseen such a
 partial dispossession, he has the right to request its termination.
 3 In this case, he must return to the seller that part of the item of which
+
 he has not been dispossessed together with the benefits he obtained
 from it in the interim.
+Art. 196a70
 
-46
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
-
-Art. 196a55
 c. Objects of
 cultural heritage
 
 In the case of objects of cultural heritage within the meaning of Article
-2 paragraph 1 of the Cultural Property Transfer Act of 20 June 200356,
-actions for breach of warranty of title become time-barred one year
-after the buyer discovered the defect of title but in any event 30 years
-after the contract was concluded.
+2 paragraph 1 of the Cultural Property Transfer Act of 20 June 200371,
+actions for breach of warranty of title prescribe one year after the
+buyer discovered the defect of title but in any event 30 years after the
+contract was concluded.
+Art. 197
 
 III. Warranty of
 quality and
@@ -3245,10 +3416,8 @@ a. In general
 
 1The seller is liable to the buyer for any breach of warranty of quality
 
-Art. 197
 and for any defects that would materially or legally negate or substantially reduce the value of the object or its fitness for the designated
 purpose.
-
 2 He is liable even if he was not aware of the defects.
 
 Art. 198
@@ -3263,16 +3432,29 @@ Art. 199
 2. Exclusion of
 warranty
 
+70
+71
+
+48
+
 Any agreement to exclude or limit the warranty obligation is void if
 the seller has fraudulently concealed the failure to comply with warranty from the buyer.
 
+Inserted by Art. 32 No 2 of the Cultural Property Transfer Act of 20 June 2003, in force
+since 1 June 2005 (AS 2005 1869; BBl 2002 535).
+SR 444.1
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
+
+Art. 200
 3. Defects
 known to the
 buyer
 
 1 The seller is not liable for defects known to the buyer at the time of
 
-Art. 200
 purchase.
 
 2 He is not liable for defects that any normally attentive buyer should
@@ -3293,24 +3475,12 @@ delay.
 2 Should he fail to do so, the purchased object is deemed accepted
 
 except in the case of defects that would not be revealed by the customary inspection.
-55
-56
-
-Inserted by Art. 32 No 2 of the Cultural Property Transfer Act of 20 June 2003, in force
-since 1 June 2005 (AS 2005 1869; BBl 2002 535).
-SR 444.1
-
-47
-
-220
-
-Code of Obligations
-
 3 Where such defects come to light subsequently, the seller must be
+
 notified immediately, failing which the object will be deemed accepted
 even in respect of such defects.
-
 Art. 202
+
 b. In livestock
 trading
 
@@ -3332,20 +3502,25 @@ deceit
 Where the seller has wilfully misled the buyer, liability for breach of
 warranty is not limited by any failure on the buyer’s part to give
 prompt notice of defects.
-Art. 204
 
 6. Remote sale
 and purchase
 
 1 A buyer who complains that an object sent from another place is
 
+Art. 204
 defective is obliged to place it in temporary storage, provided the seller
 has no representative in the place in which it was received, and cannot
 simply return it to the seller.
-
 2 The buyer is obliged to have the condition of the object duly and
 
 promptly witnessed, failing which he will bear the burden of proving
+49
+
+220
+
+Code of Obligations
+
 that the alleged defects already existed when he took receipt of the
 object.
 3 Where there is a risk that the object will rapidly deteriorate, the
@@ -3361,18 +3536,11 @@ action
 a. Rescission or
 reduction
 
-48
-
 1 In claims for breach of warranty of quality and fitness, the buyer may
 
 sue either to rescind the contract of sale for breach of warranty or to
 have the sale price reduced by way of compensation for the decrease in
 the object’s value.
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
-
 2 Even where the buyer has brought action for rescission the court is
 free to order a reduction in the price of the object if it does not consider rescission justified by the circumstances.
 3 If the decrease in the object’s value is equal to the sale price, the
@@ -3390,7 +3558,7 @@ the same kind.
 2 Where the purchased objects have not been sent from another place,
 the seller may discharge his obligation to the buyer by immediately
 delivering acceptable items of the same kind and making good any
-loss or damage the buyer has suffered.
+damage the buyer has suffered.
 
 Art. 207
 c. Rescission
@@ -3409,6 +3577,13 @@ object.
 
 sold on or transformed by him, his only claim is for compensation for
 the decrease in value.
+
+50
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
+
 Art. 208
 8. Rescission of
 the contract of
@@ -3416,15 +3591,18 @@ sale
 a. In general
 
 1 In the event of rescission of the contract of sale the buyer must return
+
 the object to the seller together with any benefits derived from it in the
 interim.
+
 2 The seller must reimburse to the buyer the sale price paid together
+
 with interest and, in accordance with the provisions governing full
-dispossession, compensation for litigation costs, expenses and the loss
-or damage incurred by the buyer as a result of the delivery of defective
+dispossession, compensation for litigation costs, expenses and the
+damage incurred by the buyer as a result of the delivery of defective
 goods.
-3 The seller is obliged to compensate the buyer for any further loss or
-damage unless he can prove that no fault is attributable to him.
+3 The seller is obliged to compensate the buyer for any further damage
+unless he can prove that no fault is attributable to him.
 
 Art. 209
 1 Where the sale involves a batch or set of objects of which only some
@@ -3435,12 +3613,6 @@ objects
 
 the defective items.
 
-49
-
-220
-
-Code of Obligations
-
 2 However, where the defective items cannot be separated from the
 
 unflawed items without substantial prejudice to the buyer or the seller,
@@ -3450,27 +3622,44 @@ rescission in respect of all accessory objects even if they are priced
 separately, whereas rescission in respect of accessory objects does not
 extend to the main object.
 
-Art. 21057
-9. Time limits
+Art. 21072
+9. Prescription
 
-1 An action for breach of warranty of quality and fitness becomes
+1 An action for breach of warranty of quality and fitness prescribes two
 
-time-barred two years after delivery of the object to the buyer, even if
-he does not discover the defects until later, unless the seller has assumed liability under warranty for a longer period.
+years after delivery of the object to the buyer, even if he does not
+discover the defects until later, unless the seller has assumed liability
+under warranty for a longer period.
 2 The period amounts to five years where defects in an object that has
 
 been incorporated in an immovable work in a manner consistent with
 its nature and purpose have caused the work to be defective.
-
 3 In the case of cultural property within the meaning of Article 2
-paragraph 1 of the Cultural Property Transfer Act of 20 June 200358,
-actions for breach of warranty of quality and fitness become timebarred one year after the buyer discovered the defect but in any event
-30 years after the contract was concluded.
-4 An agreement to reduce the limitation period is null and void if:
+paragraph 1 of the Cultural Property Transfer Act of 20 June 200373,
+actions for breach of warranty of quality and fitness prescribe one year
+after the buyer discovered the defect but in any event 30 years after the
+contract was concluded.
+
+72
+
+73
+
+Amended by No I of the FA of 16 March 2012 (Prescription of Guarantee Claims.
+Extension and Coordination), in force since 1 Jan 2013
+(AS 2012 5415; BBl 2011 2889 3903).
+SR 444.1
+
+51
+
+220
+
+Code of Obligations
+
+4 An agreement to reduce the prescriptive period is null and void if:
 
 a.
 
-the limitation period is reduced to less than two years, or less
+the prescriptive period is reduced to less than two years, or less
 than one year in the case of second-hand goods;
 
 b.
@@ -3482,31 +3671,12 @@ c.
 the seller is acting in the course of his or her professional or
 commercial activities.
 
-5 The defence of defective goods remains available to the buyer pro-
+5 The defence of defective goods remains available to the buyer provided he has notified the seller within the prescriptive period.
+6 The seller may not invoke the prescriptive period if it is proved that
 
-vided he has notified the seller within the limitation period.
-
-6 The seller may not invoke the limitation period if it is proved that he
-
-wilfully misled the buyer. The foregoing does not apply to the 30-year
-period under paragraph 3.
-
-57
-
-58
-
-50
-
-Amended by No I of the FA of 16 March 2012 (Limitation Periods for Guarantee Claims.
-Extension and Coordination), in force since 1 Jan 2013
-(AS 2012 5415; BBl 2011 2889 3903).
-SR 444.1
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
-
+he wilfully misled the buyer. The foregoing does not apply to the 30year period under paragraph 3.
 Art. 211
+
 C. Obligations of 1 The buyer has an obligation to pay the price in accordance with the
 the buyer
 terms of the contract and to accept the sale object provided it is offered
@@ -3529,11 +3699,13 @@ place of performance.
 2 Where the price is based on the weight of the goods, the weight of
 
 the packaging (tare) is deducted.
+
 3 The foregoing does not apply to special commercial customs where-
 
 by the gross weight of certain resale merchandise is reduced by a set
 amount or percentage or the price is based on the gross weight including packaging.
 Art. 213
+
 III. Time when
 price falls due,
 interest
@@ -3546,6 +3718,13 @@ possession, unless some other juncture is agreed.
 fied time limit, interest accrues on the sale price even if no reminder is
 issued where such practice is customary or the buyer may derive fruits
 or other benefits from the purchased object.
+
+52
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
+
 Art. 214
 IV. Buyer in
 default
@@ -3573,12 +3752,6 @@ of damages
 1 Where the buyer in a commercial transaction fails to discharge his
 
 payment obligation, the seller is entitled to compensation for the
-51
-
-220
-
-Code of Obligations
-
 difference between the sale price and the price at which he has subsequently sold the object in good faith.
 2 In the case of goods with a market or stock exchange price, the seller
 is entitled to claim as damages the difference between the contractual
@@ -3596,51 +3769,45 @@ a public deed.
 2 A preliminary contract and an agreement conferring a right of pre-
 
 emption, purchase or repurchase in relation to immovable property is
-valid only if done as a public deed.59
+valid only if done as a public deed.74
 3 An agreement conferring a right of pre-emption without fixing a
 
-price is valid if done in writing.60
-
-Art. 216a61
+price is valid if done in writing.75
+Art. 216a76
 Abis. Duration
 and priority
 notice
+74
+75
+76
+
+Amended by No II of the FA of 4 Oct. 1991, in force since 1 Jan 1994
+(AS 1993 1404; BBl 1988 III 889).
+Amended by No II of the FA of 4 Oct. 1991, in force since 1 Jan 1994
+(AS 1993 1404; BBl 1988 III 889).
+Inserted by No II of the FA of 4 Oct. 1991, in force since 1 Jan 1994
+(AS 1993 1404; BBl 1988 III 889).
+
+53
+
+220
+
+Code of Obligations
 
 Rights of pre-emption or repurchase may be agreed for a maximum
 duration of 25 years and rights of purchase for a maximum of 10 years,
 and they may be entered under priority notice in the land register.
-
+Art. 216b77
 Ater. Inheritance
 and assignment
 
 1 Unless otherwise agreed, contractual rights of pre-emption, purchase
 
-Art. 216b62
 and repurchase may be inherited but not assigned.
 2 Where assignment is permitted by contractual agreement, it is subject to the same formal requirements as apply to the establishment of
 the right.
 
-59
-60
-61
-62
-
-52
-
-Amended by No II of the FA of 4 Oct. 1991, in force since 1 Jan 1994
-(AS 1993 1404; BBl 1988 III 889).
-Amended by No II of the FA of 4 Oct. 1991, in force since 1 Jan 1994
-(AS 1993 1404; BBl 1988 III 889).
-Inserted by No II of the FA of 4 Oct. 1991, in force since 1 Jan 1994
-(AS 1993 1404; BBl 1988 III 889).
-Inserted by No II of the FA of 4 Oct. 1991, in force since 1 Jan 1994
-(AS 1993 1404; BBl 1988 III 889).
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
-
-Art. 216c63
+Art. 216c78
 Aquater. Rights of
 pre-emption
 I. Pre-emption
@@ -3654,7 +3821,7 @@ a sale (pre-emption event).
 2 In particular, the following are not pre-emption events: allocation to
 
 an heir in the division of an estate, forced sale, or acquisition in performance of public duties.
-Art. 216d64
+Art. 216d79
 II. Effect of preemption,
 conditions
 
@@ -3667,18 +3834,39 @@ has been exercised or if necessary permission is refused for reasons
 pertaining to the person of the buyer, such termination or refusal has
 no effect on the person to whom the right of pre-emption accrues.
 3 Unless the pre-emption agreement provides otherwise, the person
-with the right of pre-emption may purchase the property on the conditions agreed by the seller with the third party.
 
-Art. 216e65
+with the right of pre-emption may purchase the property on the conditions agreed by the seller with the third party.
+Art. 216e80
 III. Exercise,
 forfeiture
+
+77
+78
+79
+80
+
+54
 
 A person wishing to exercise his right of pre-emption must give notice
 of his intention within three months to the seller or, if it is entered in
 the land register, to the owner. This time limit commences on the day
+
+Inserted by No II of the FA of 4 Oct. 1991, in force since 1 Jan 1994
+(AS 1993 1404; BBl 1988 III 889).
+Inserted by No II of the FA of 4 Oct. 1991, in force since 1 Jan 1994
+(AS 1993 1404; BBl 1988 III 889).
+Inserted by No II of the FA of 4 Oct. 1991, in force since 1 Jan 1994
+(AS 1993 1404; BBl 1988 III 889).
+Inserted by No II of the FA of 4 Oct. 1991, in force since 1 Jan 1994
+(AS 1993 1404; BBl 1988 III 889).
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
+
 on which the person with the right of pre-emption became aware of the
 conclusion and content of the contract of sale.
-
+Art. 217
 B. Conditional
 purchase and
 reservation of
@@ -3686,40 +3874,17 @@ ownership
 
 1 Conditional purchases of immovable property are not entered in the
 
-Art. 217
 land register until the condition has been fulfilled.
 2 A reservation of ownership may not be entered in the land register.
 
-Art. 21866
+Art. 21881
 C. Agricultural
 properties
 
-63
-64
-65
-66
-67
-
-The Federal Act of 4 October 199167 on Rural Land Rights applies to
+The Federal Act of 4 October 199182 on Rural Land Rights applies to
 the sale of agricultural properties.
-
-Inserted by No II of the FA of 4 Oct. 1991, in force since 1 Jan 1994
-(AS 1993 1404; BBl 1988 III 889).
-Inserted by No II of the FA of 4 Oct. 1991, in force since 1 Jan 1994
-(AS 1993 1404; BBl 1988 III 889).
-Inserted by No II of the FA of 4 Oct. 1991, in force since 1 Jan 1994
-(AS 1993 1404; BBl 1988 III 889).
-Amended by Art. 92 No 2 of the FA of 4 Oct. 1991 on Rural Land Rights, in force since
-1 Jan 1994 (AS 1993 1410; BBl 1988 III 953).
-SR 211.412.11
-
-53
-
-220
-
-Code of Obligations
-
 Art. 219
+
 D. Warranty
 
 1 Unless otherwise agreed, the seller of a property must compensate
@@ -3731,9 +3896,9 @@ the buyer if it is not of the size indicated in the contract of sale.
 based on an official survey, the seller must compensate the buyer only
 where he gave express warranty to that effect.
 
-3 The warranty obligation in respect of defects in a building becomes
+3 The warranty obligation in respect of defects in a building prescribes
 
-time-barred five years after ownership is acquired.
+five years after ownership is acquired.
 Art. 220
 E. Benefits and
 risks
@@ -3754,11 +3919,26 @@ Art. 222
 A. Sale by
 sample
 
+81
+82
+
 1 In a sale by sample, the person to whom the sample was entrusted is
 
 not obliged to prove that the sample he presented is identical with the
 one received; his personal assurance to the court is sufficient, even
-where the sample presented has altered in form since delivery, provided that such alteration was a necessary consequence of the examination made of the sample.
+where the sample presented has altered in form since delivery, provid-
+
+Amended by Art. 92 No 2 of the FA of 4 Oct. 1991 on Rural Land Rights, in force since
+1 Jan 1994 (AS 1993 1410; BBl 1988 III 953).
+SR 211.412.11
+
+55
+
+220
+
+Code of Obligations
+
+ed that such alteration was a necessary consequence of the examination made of the sample.
 2 In any event the other party is entitled to prove that the sample is not
 
 the same one.
@@ -3776,17 +3956,12 @@ I. Effect
 1 In a sale on approval or inspection, the buyer is free to accept or
 
 refuse the object.
+
 2 Until it is accepted, the seller remains its owner even if it has passed
 
 into the buyer’s possession.
-
-54
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
-
 Art. 224
+
 II. Inspection on
 the seller’s
 premises
@@ -3812,29 +3987,60 @@ time limit or, in the absence of any such time limit, immediately on
 demand by the seller.
 
 2 The sale is similarly treated as completed, if the buyer pays the
-
 whole or part of the price without reservation or if he deals with the
 property otherwise than was necessary for its inspection.
-Art. 22668
 
-Art. 226a-226d69
-C. …
+Art. 22683
 
-Art. 226e70
-Art. 226f-226k71
-Art. 226l72
-Art. 226m73
-68
-69
+83
 
-70
-
-71
-
-72
+56
 
 Repealed by No I of the FA of 23 March 1962, with effect from 1 Jan 1963
 (AS 1962 1047; BBl 1960 I 523).
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
+
+Art. 226a-226d84
+C. ...
+
+Art. 226e85
+Art. 226f-226k86
+Art. 226l87
+Art. 226m88
+Art. 22789
+Art. 227a–227i90
+Art. 22891
+Art. 229
+D. Auctions
+I. Conclusion of
+the purchase
+
+1 At a compulsory auction, a contract of sale is concluded when the
+
+official auctioneer knocks the object down to the highest bidder.
+2 In the case of a voluntary auction that has been publicly announced
+
+and is open to all bidders, a contract of sale is concluded when the
+seller accepts the bid of the highest bidder.
+
+84
+
+85
+
+86
+
+87
+
+88
+
+89
+90
+
+91
+
 Inserted by No I of the FA of 23 March 1962 (AS 1962 1047; BBl 1960 I 523). Repealed
 by Annex 2 No II 1 to the FA of 23 March 2001 on Consumer Credit, with effect from
 1 Jan 2003 (AS 2002 3846; BBl 1999 3155).
@@ -3847,27 +4053,22 @@ by Annex 2 No II 1 to the FA of 23 March 2001 on Consumer Credit, with effect fr
 Inserted by No I of the FA of 23 March 1962 (AS 1962 1047; BBl 1960 I 523). Repealed
 by Annex No 5 to the Civil Jurisdiction Act of 24 March 2000, with effect from
 1 Jan 2001 (AS 2000 2355; BBl 1999 2829).
+Inserted by No I of the FA of 23 March 1962 (AS 1962 1047; BBl 1960 I 523). Repealed
+by Annex 2 No II 1 to the FA of 23 March 2001 on Consumer Credit, with effect from
+1 Jan 2003 (AS 2002 3846; BBl 1999 3155).
+Repealed by No I of the FA of 23 March 1962, with effect from 1 Jan 1963
+(AS 1962 1047; BBl 1960 I 523).
+Inserted by No I of the FA of 23 March 1962 (AS 1962 1047; BBl 1960 I 523). Repealed
+by No I of the FA of 13 Dec 2013 (Repeal of the Provisions on Advance Payment
+Agreements), with effect from 1 July 2014 (AS 2014 869; BBl 2013 4631 5793).
+Repealed by No I of the FA of 13 Dec 2013 (Repeal of the Provisions on Advance
+Payment Agreements), with effect from 1 July 2014 (AS 2014 869; BBl 2013 4631 5793).
 
-55
+57
 
 220
 
 Code of Obligations
-
-Art. 22774
-Art. 227a–227i75
-Art. 22876
-Art. 229
-D. Auctions
-I. Conclusion of
-the purchase
-
-1 At a compulsory auction, a contract of sale is concluded when the
-official auctioneer knocks the object down to the highest bidder.
-2 In the case of a voluntary auction that has been publicly announced
-
-and is open to all bidders, a contract of sale is concluded when the
-seller accepts the bid of the highest bidder.
 
 3 Unless the seller has expressed some other intention, the auctioneer
 
@@ -3889,45 +4090,20 @@ nature of bids at
 auction
 1. In general
 
-73
-
-74
-75
-
-76
-
-56
-
 1 A bidder is bound by his offer according to the auction terms and
+
+2. Immovable
+property
+
+1 In the case immovable property, the highest bid must be accepted or
 
 conditions.
 2 Unless these provide otherwise, he is released from his obligation if
 a higher bid is made or if his own bid is not accepted immediately after
 the usual call has been made.
 
-Inserted by No I of the FA of 23 March 1962 (AS 1962 1047; BBl 1960 I 523). Repealed
-by Annex 2 No II 1 to the FA of 23 March 2001 on Consumer Credit, with effect from
-1 Jan 2003 (AS 2002 3846; BBl 1999 3155).
-Repealed by No I of the FA of 23 March 1962, with effect from 1 Jan 1963
-(AS 1962 1047; BBl 1960 I 523).
-Inserted by No I of the FA of 23 March 1962 (AS 1962 1047; BBl 1960 I 523). Repealed
-by No I of the FA of 13 Dec 2013 (Repeal of the Provisions on Advance Payment
-Agreements), with effect from 1 July 2014 (AS 2014 869; BBl 2013 4631 5793).
-Repealed by No I of the FA of 13 Dec 2013 (Repeal of the Provisions on Advance
-Payment Agreements), with effect from 1 July 2014 (AS 2014 869; BBl 2013 4631 5793).
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
-
 Art. 232
-2. Immovable
-property
-
-1 In the case immovable property, the highest bid must be accepted or
-
 refused at the auction itself.
-
 2 Any condition whereby the bidder is bound to maintain his bid after
 the auction is void, other than in the case of compulsory auctions or
 sales of land or buildings that require official approval.
@@ -3937,7 +4113,9 @@ IV. Cash
 payment
 
 1 The successful bidder must pay in cash unless the auction terms and
+
 conditions provide otherwise.
+
 2 The seller may immediately withdraw from the transaction if payment is not tendered in cash or in accordance with the auction terms
 and conditions.
 
@@ -3954,10 +4132,15 @@ or the lot description and/or those that exist by operation of law.
 3 In sales at voluntary public auction, the seller has the same liability
 
 as in any other sale, but in the lot description he may disclaim any
+58
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
+
 warranty obligation with the exception of liability for intentional
 deceit.
 Art. 235
-
 VI. Transfer of
 ownership
 
@@ -3966,23 +4149,17 @@ ownership
 knocked down to him, whereas ownership of immovable property is
 not transferred until the entry is made in the land register.
 2 The official auctioneers immediately notify the land registry of the
+
 sale at auction by reference to the formal auction record.
 3 The provisions governing acquisition of ownership at compulsory
 
 auction are reserved.
 Art. 236
-
 VII. Cantonal
 provisions
 
 The cantons may enact other provisions governing sale at public
 auction within the bounds of federal law.
-
-57
-
-220
-
-Code of Obligations
 
 Section Five: The Contract of Exchange
 Art. 237
@@ -4009,10 +4186,18 @@ A. Definition
 1 A gift is any inter vivos disposition in which a person uses his assets
 
 to enrich another without receiving an equivalent consideration.
+
 2 Waiving a right before having acquired it or renouncing an inher-
 
 itance does not constitute a gift.
+
 3 The performance of a moral duty is not considered to be a gift.
+
+59
+
+220
+
+Code of Obligations
 
 Art. 240
 B. Personal
@@ -4022,9 +4207,10 @@ I. Of the donor
 1 A person with capacity to act may make gifts of his assets within the
 
 bounds imposed by matrimonial property law and inheritance law.
+
 2 The assets of a person who lacks capacity to act may be used only to
-make customary occasional gifts. The liability of the legal representative is reserved.77
-3 …78
+make customary occasional gifts. The liability of the legal representative is reserved.92
+3 ...93
 
 Art. 241
 II. Of the
@@ -4033,22 +4219,9 @@ recipient
 1 A person who lacks capacity to act may accept and legally acquire
 
 title to a gift provided he has capacity to consent.
+
 2 However, the gift is not acquired or is annulled where his legal
 representative forbids him to accept it or instructs him to return it.
-
-77
-78
-
-58
-
-Amended by Annex No 10 of the FA of 19 Dec 2008 (Adult Protection, Law of Persons
-and Law of Children), in force since 1 Jan 2013 (AS 2011 725; BBl 2006 7001).
-Repealed by Annex No 10 of the FA of 19 Dec 2008 (Adult Protection, Law of Persons
-and Law of Children), with effect from 1 Jan 2013 (AS 2011 725; BBl 2006 7001).
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
 
 Art. 242
 C. Establishing
@@ -4091,6 +4264,21 @@ I. In general
 1 Conditions or provisos may be attached to a gift.
 
 Art. 245
+
+92
+93
+
+60
+
+Amended by Annex No 10 of the FA of 19 Dec 2008 (Adult Protection, Law of Persons
+and Law of Children), in force since 1 Jan 2013 (AS 2011 725; BBl 2006 7001).
+Repealed by Annex No 10 of the FA of 19 Dec 2008 (Adult Protection, Law of Persons
+and Law of Children), with effect from 1 Jan 2013 (AS 2011 725; BBl 2006 7001).
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
+
 2 A gift whose occurrence is made contingent on the donor’s death is
 
 subject to the provisions governing testamentary dispositions.
@@ -4119,20 +4307,13 @@ event that the recipient dies before he does.
 
 immovable property may be entered under priority notice in the land
 register.
-
-59
-
-220
-
-Code of Obligations
-
 Art. 248
 E. Liability of
 the donor
 
-1 The donor is liable for loss or damage caused by the gift to the recip-
+1 The donor is liable for damage caused by the gift to the recipient
 
-ient only in the event of wilful injury or gross negligence.
+only in the event of wilful injury or gross negligence.
 
 2 He need give only such warranty as he has promised in respect of the
 object given or the claim assigned.
@@ -4146,8 +4327,11 @@ return of gift
 Where a gift has been made from hand to hand or a promise to give
 has been fulfilled, the donor may revoke the gift and claim return of
 the object given, provided the recipient is still enriched thereby:
-1.79 if the recipient has committed a serious criminal offence
+1.94 if the recipient has committed a serious criminal offence
 against the donor or a person close to him;
+
+94
+
 2.
 
 if the recipient has grossly neglected his duties under family
@@ -4156,6 +4340,15 @@ law towards the donor or any of the latter’s dependants;
 3.
 
 if the recipient has failed without good cause to fulfil the provisos attached to the gift.
+
+Amended by Annex No 2 to the FA of 26 June 1998, in force since 1 Jan 2000
+(AS 1999 1118; BBl 1996 I 1).
+
+61
+
+220
+
+Code of Obligations
 
 Art. 250
 II. Revocation
@@ -4184,8 +4377,7 @@ where since the promise was made the donor has acquired duties under family law 
 
 against the donor or he is declared bankrupt.
 Art. 251
-
-III. Time limits
+III. Prescription
 and heirs’ right
 of action
 
@@ -4193,20 +4385,9 @@ of action
 
 the day on which the grounds for revocation came to the donor’s
 attention.
-
 2 If the donor dies before the end of this one-year period, his right of
+
 action passes to his heirs for the remainder of the period.
-
-79
-
-60
-
-Amended by Annex No 2 to the FA of 26 June 1998, in force since 1 Jan 2000
-(AS 1999 1118; BBl 1996 I 1).
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
 
 3 The donor’s heirs may revoke the gift if the recipient wilfully and
 unlawfully caused the donor’s death or prevented him from exercising
@@ -4220,7 +4401,7 @@ Unless otherwise provided, where the donor has undertaken to make
 periodic payments or performance, his obligation is extinguished on
 his death.
 
-Title Eight:80 The Lease
+Title Eight:95 The Lease
 Section One: General Provisions
 Art. 253
 A. Definition
@@ -4228,10 +4409,22 @@ and scope of
 application
 I. Definition
 
+95
+
+62
+
 Leases are contracts in which a landlord or lessor grants a tenant or
 lessee the use of an object in exchange for rent.
-Art. 253a
 
+Amended by No I of the FA of 15 Dec 1989, in force since 1 July 1990
+(AS 1990 802; BBl 1985 I 1369). See also the financial provisions of Titles VIII and
+VIIIbis Art. 5, at the end of this Code.
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
+
+Art. 253a
 II. Scope of
 application
 1. Residential
@@ -4242,6 +4435,7 @@ premises
 
 premises are also applicable to objects on such premises of which the
 tenant has use.
+
 2 They are not applicable to holiday homes hired for three months or
 
 less.
@@ -4258,26 +4452,17 @@ rents
 seq.) apply mutatis mutandis to non-agricultural leases and to other
 contracts whose essential purpose is to regulate the transfer of the use
 of residential or commercial premises against valuable consideration.
-2 They do not apply to the lease of luxury apartments and singleoccupancy residential units with six or more bedrooms and reception
+
+2 They do not apply to the lease of luxury apartments and single-
+
+occupancy residential units with six or more bedrooms and reception
 rooms (not including the kitchen).
 3 The provisions governing challenges to unfair rents do not apply to
 
 residential premises made available with public sector support for
 which rent levels are set by a public authority.
-
-80
-
-Amended by No I of the FA of 15 Dec 1989, in force since 1 July 1990
-(AS 1990 802; BBl 1985 I 1369). See also the financial provisions of Titles VIII and
-VIIIbis Art. 5, at the end of this Code.
-
-61
-
-220
-
-Code of Obligations
-
 Art. 254
+
 B. Tie-in
 transactions
 
@@ -4286,14 +4471,16 @@ premises is void where the conclusion or continuation of the lease is
 made conditional on such transaction and, under its terms, the tenant
 assumes an obligation towards the landlord or a third party which is
 not directly connected with the use of the leased premises.
-Art. 255
 
 C. Duration
 
 1 Leases may be concluded for a limited or indefinite duration.
+
+Art. 255
 2 Where the intention is that they should end without notice on expiry
 
 of the agreed duration, they have a limited duration.
+
 3 Other leases are deemed to be of indefinite duration.
 
 Art. 256
@@ -4311,6 +4498,12 @@ a.
 
 in previously formulated general terms and conditions;
 
+63
+
+220
+
+Code of Obligations
+
 b.
 
 in leases for residential or commercial premises.
@@ -4320,11 +4513,13 @@ II. Duty of
 disclosure
 
 1 If a report was drawn up on the return of the object at the end of the
+
 previous lease, the landlord or lessor must on request make this document available for perusal by the new tenant or lessee when the object
 is handed over to him.
-2 Similarly, the new tenant or lessee has the right to be informed of the
-amount of rent paid under the previous lease.
 
+2 Similarly, the new tenant or lessee has the right to be informed of the
+
+amount of rent paid under the previous lease.
 Art. 256b
 III. Charges and
 taxes
@@ -4342,85 +4537,82 @@ accessory
 charges
 1. Rent
 
-62
-
 The rent is the consideration owed by the tenant or lessee to the landlord or lessor for the transfer of the use of the object.
 
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
-
-Art. 257a
 2. Accessory
 charges
 a. In general
 
 1 Accessory charges are the consideration due for services provided by
 
+Art. 257a
 the landlord or lessor or a third party in connection with the use of the
 property.
-
 2 They are payable by the tenant or lessee only where this has been
-specifically agreed with the landlord or lessor.
 
+specifically agreed with the landlord or lessor.
 Art. 257b
+
 b. Residential
 and commercial
 premises
 
 1 Accessory charges for residential and commercial premises are the
+
 actual outlays made by the landlord for services connected with the
 use of the property, such as heating, hot water and other operating
 costs, as well as public taxes arising from the use of the property.
+
 2 The landlord must allow the tenant on his request to inspect the
 
 documentation for such outlays.
 Art. 257c
-
 3. Payment
 deadlines
+
+64
 
 The tenant or lessee must pay the rent and, where applicable, the
 accessory charges at the end of each month and at the latest on expiry
 of the lease, unless otherwise agreed or required by local custom.
 
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
+
+Art. 257d
 4. Tenant in
 arrears
 
 1 Where, having accepted the property, the tenant or lessee is in arrears
 
-Art. 257d
 with payments of rent or accessory charges, the landlord or lessor may
 set a time limit for payment and notify him that in the event of nonpayment the landlord or lessor will terminate the lease on expiry of
 that time limit. The minimum time limit is ten days, and 30 days for
 leases of residential or commercial premises.
+
 2 In the event of non-payment within the time limit the landlord or
+
 lessor may terminate the contract with immediate effect or, for leases
 of residential and commercial premises, subject to at least 30 days’
 notice ending on the last day of a calendar month.
-
 Art. 257e
 II. Security
 furnished by the
 tenant
 
 1 Where the tenant of residential or commercial premises furnishes
+
 security in the form of cash or negotiable securities, the landlord must
 deposit it in a bank savings or deposit account in the tenant’s name.
-2 In residential leases, the landlord is not entitled to ask for more than
 
+2 In residential leases, the landlord is not entitled to ask for more than
 three months’ rent by way of security.
 3 The bank may release such security only with the consent of both
 
 parties or in compliance with a final payment order or final decision of
 the court. On expiry of one year following the end of the lease, the
 tenant or lessee may request that the security be returned to him by the
-63
-
-220
-
-Code of Obligations
-
 bank if no claim has been brought against him by the landlord or
 lessor.
 4 The cantons may enact further provisions.
@@ -4431,7 +4623,9 @@ consideration
 
 1 The tenant or lessee must use the object with all due care.
 2 Where the lease relates to immovable property, the tenant must show
+
 due consideration for others who share the building and for neighbours.
+
 3 If, despite written warning from the landlord or lessor, the tenant or
 
 lessee continues to act in breach of his duty of care and consideration
@@ -4440,14 +4634,19 @@ landlord or lessor or other persons sharing the building, the landlord or
 lessor may terminate the contract with immediate effect or, for leases
 of residential and commercial premises, subject to at least 30 days’
 notice ending on the last day of a calendar month.
-
 4 However,
 
 leases of residential and commercial premises may be
 terminated with immediate effect if the tenant intentionally causes
 serious damage to the property.
-Art. 257g
 
+65
+
+220
+
+Code of Obligations
+
+Art. 257g
 IV. Duty of
 notification
 
@@ -4455,9 +4654,9 @@ notification
 
 tenant or lessee must inform the landlord or lessor.
 
-2 Failure to notify renders the tenant or lessee liable for any loss or
+2 Failure to notify renders the tenant or lessee liable for any damage
 
-damage incurred by the landlord or lessor as a result.
+incurred by the landlord or lessor as a result.
 Art. 257h
 
 V. Duty of
@@ -4483,27 +4682,21 @@ performance
 when object
 handed over
 
-64
-
 1 Where the landlord or lessor fails to hand over the property on the
 
 agreed date or hands it over with defects rendering it wholly or partly
-unfit for its designated use, the tenant or lessee may sue for non-
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
-
-performance of contractual obligations pursuant to Articles 107–109
+unfit for its designated use, the tenant or lessee may sue for nonperformance of contractual obligations pursuant to Articles 107–109
 above.
+
 2 Where the tenant or lessee accepts the object despite such defects but
 
 insists that the contract be duly performed, he may make only such
 claims as would have accrued to him had the defects arisen during the
 lease (Art. 259a–259i).
-3 The tenant or lessee may bring the claims pursuant to Articles 259a–
-259i below even if, when handed over to him, the object has defects:
 
+3 The tenant or lessee may bring the claims pursuant to Articles 259a–
+
+259i below even if, when handed over to him, the object has defects:
 a.
 
 which render the object less fit for its designated use, albeit not
@@ -4524,16 +4717,22 @@ out minor
 cleaning and
 repairs
 
+66
+
 The tenant or lessee must remedy defects which can be dealt with by
 minor cleaning or repairs as part of regular maintenance and, depending on local custom, must do so at his own expense.
 
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
+
+Art. 259a
 II. Rights of the
 tenant
 1. In general
 
 1 Where defects arise in the object which are not attributable to the
 
-Art. 259a
 tenant or lessee and which he is not obliged to remedy at his own
 expense, or where he is prevented from using the object as contractually agreed, he may require that the landlord or lessor:
 a.
@@ -4568,12 +4767,6 @@ a.
 terminate the contract with immediate effect if the defect renders the leased property unfit or significantly less fit for its
 designated use or renders a chattel less fit for purpose;
 
-65
-
-220
-
-Code of Obligations
-
 b.
 
 arrange for the defect to be remedied at the landlord’s or lessor’s expense if it renders the object less fit for its designated
@@ -4600,8 +4793,14 @@ Art. 259e
 
 Where the defect has caused damage to the tenant or lessee, the landlord or lessor is liable in damages unless he can prove that he was not
 at fault.
-Art. 259f
 
+67
+
+220
+
+Code of Obligations
+
+Art. 259f
 5. Assumption of
 litigation
 
@@ -4634,19 +4833,14 @@ or lessee does not bring claims against him before the conciliation
 authority within 30 days of the due date for the first rent payment paid
 into deposit.
 2 On being notified by the tenant that he intends to pay rent on deposit
+
 as it falls due, the landlord may apply to the conciliation authority for
 release of rent unjustly paid on deposit.
+Art. 259i96
 
-66
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
-
-Art. 259i81
 c. Procedure
 
-The procedure is governed by the CPO82.
+The procedure is governed by the CPO97.
 Art. 260
 
 H. Renovations
@@ -4655,19 +4849,34 @@ I. By the
 landlord
 
 1 The landlord or lessor may renovate or modify the object only where
+
 conscionable for the tenant or lessee and the lease has not been terminated.
+
 2 In carrying out such works, the landlord or lessor must give due
 
 consideration to the tenant or lessee’s interests; all claims of the tenant
 or lessee for reduction of the rent (Art. 259d) and for damages (Art.
 259e) are reserved.
 Art. 260a
-
 II. By the tenant
 
 1 The tenant or lessee may renovate or modify the object only with the
 
 written consent of the landlord or lessor.
+
+96
+97
+
+68
+
+Amended by Annex 1 No II 5 of the Civil Procedure Code of 19 Dec 2008, in force since
+1 Jan 2011 (AS 2010 1739; BBl 2006 7221).
+SR 272
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
+
 2 Once such consent has been given, the landlord or lessor may require
 
 the restoration of the object to its previous condition only if this has
@@ -4678,7 +4887,6 @@ in value as a result of renovations or modifications to which the landlord or le
 compensation for such appreciation, subject to any written agreements
 providing for higher levels of compensation.
 Art. 261
-
 J. Change of
 ownership
 I. Alienation of
@@ -4688,11 +4896,7 @@ the object
 
 or is dispossessed of it in debt collection or bankruptcy proceedings,
 the lease passes to the acquirer together with ownership of the object.
-
 2 However, the new owner may:
-
-81
-82
 
 a.
 
@@ -4706,19 +4910,12 @@ b.
 serve notice to terminate a rental agreement in respect of other
 objects as of the next legally admissible termination date unless the contract allows for earlier termination.
 
-Amended by Annex 1 No II 5 of the Civil Procedure Code of 19 Dec 2008, in force since
-1 Jan 2011 (AS 2010 1739; BBl 2006 7221).
-SR 272
+3 If
 
-67
-
-220
-
-Code of Obligations
-
-3 If the new owner terminates sooner than is permitted under the
+the new owner terminates sooner than is permitted under the
 contract with the existing landlord or lessor, the latter is liable for all
 resultant losses.
+
 4 The provisions governing compulsory purchase are unaffected.
 
 Art. 261a
@@ -4737,15 +4934,24 @@ the land register
 
 Art. 261b
 notice in the land register.
+
 2 The effect of such entry is that every future owner must allow the
 
 property to be used in accordance with the lease.
 Art. 262
+
 K. Sub-letting
 
 1 A tenant may sub-let all or part of the property with the landlord’s
 
 consent.
+
+69
+
+220
+
+Code of Obligations
+
 2 The landlord may refuse his consent only if:
 
 a.
@@ -4761,9 +4967,9 @@ c.
 the sub-letting gives rise to major disadvantages for the landlord.
 
 3 The tenant is liable to the landlord for ensuring that the sub-tenant
+
 uses the property only in the manner permitted to the tenant himself.
 To this end the landlord may issue reminders directly to the sub-tenant.
-
 Art. 263
 L. Transfer of
 lease to a third
@@ -4772,22 +4978,15 @@ party
 1 The tenant of commercial premises may transfer his lease to a third
 
 party with the landlord’s written consent.
+
 2 The landlord may withhold consent only for good cause.
 3 Once the landlord gives his consent, the third party is subrogated to
 
 the rights and obligations of the tenant under the lease.
-
 4 The tenant is released from his obligations towards the landlord.
 
 However, he remains jointly and severally liable with the third party
 until such time as the lease ends or may be terminated under the contract or by law, but in any event for no more than two years.
-
-68
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
-
 Art. 264
 M. Early return
 of the object
@@ -4818,17 +5017,24 @@ obtain, from putting the object to some other use.
 Art. 265
 N. Set-off
 
+70
+
 The landlord or lessor and the tenant or lessee may not waive in advance their right to set off claims arising from the lease.
 
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
+
+Art. 266
 O. End of lease
 I. Expiry of
 agreed duration
 
 1 Where the parties have expressly or tacitly agreed to a limited dura-
 
-Art. 266
 tion, the lease comes to an end on expiry thereof without any need for
 notice to be given.
+
 2 If the lease is tacitly continued, its duration becomes indefinite.
 
 Art. 266a
@@ -4844,7 +5050,6 @@ ferent termination date.
 
 served, termination will be effective as of the next termination date.
 Art. 266b
-
 2. Immovable
 and movable
 structures
@@ -4852,14 +5057,8 @@ structures
 A party may terminate a lease of immovable property or a movable
 structure by giving three months’ notice expiring on a date fixed by
 local custom or, in the absence of such custom, at the end of a sixmonth period of the lease.
-
-69
-
-220
-
-Code of Obligations
-
 Art. 266c
+
 3. Residential
 premises
 
@@ -4891,8 +5090,14 @@ Art. 266f
 
 A party may terminate a lease of chattels by giving three days’ notice
 expiring at any time.
-Art. 266g
 
+71
+
+220
+
+Code of Obligations
+
+Art. 266g
 III. Extraordinary notice
 1. Good cause
 
@@ -4900,9 +5105,10 @@ III. Extraordinary notice
 
 parties for good cause, they may terminate the lease by giving the
 legally prescribed notice expiring at any time.
-2 The court determines the financial consequences of early termination,
-taking due account of all the circumstances.
 
+2 The court determines the financial consequences of early termination,
+
+taking due account of all the circumstances.
 Art. 266h
 2. Bankruptcy of
 the tenant or
@@ -4913,24 +5119,18 @@ lessee
 of the property, the landlord or lessor may call for security for future
 rent payments. He must grant the tenant or lessee and the bankruptcy
 administrators an appropriate time limit in which to furnish it.
-
 2 Where no such security is furnished to the landlord or lessor, he may
-terminate the contract with immediate effect.
 
+terminate the contract with immediate effect.
 Art. 266i
+
 3. Death of the
 tenant or lessee
 
-70
-
 In the event of the death of the tenant or lessee, his heirs may terminate the contract by giving the legally prescribed notice expiring on
 the next admissible termination date.
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
-
 Art. 266k
+
 4. Chattels
 
 A lessee of a chattel hired for his own private use and leased to him on
@@ -4956,20 +5156,27 @@ by the tenant
 
 Art. 266l
 must be given in writing.
+
 2 The landlord must give notice of termination using a form approved
 
 by the canton which informs the tenant how he must proceed if he
 wishes to contest the termination or apply for an extension of the lease.
 Art. 266m
+
+72
+
 may not terminate the lease without the express consent of the other.
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
 
 2 If the spouse cannot obtain such consent or it is withheld without
 
 good cause, he or she may apply to the court.
+3 The same provisions apply mutatis mutandis to registered partners.98
 
-3 The same provisions apply mutatis mutandis to registered partners.83
-
-Art. 266n84
+Art. 266n99
 b. Notice given
 by the landlord
 
@@ -4983,7 +5190,6 @@ Art. 266o
 
 Notice of termination is void if it does not conform to Articles 266l–
 266n.
-Art. 267
 
 P. Return of the
 object
@@ -4991,25 +5197,11 @@ I. In general
 
 1 At the end of the lease, the tenant or lessee must return the object in a
 
+Art. 267
 condition that accords with its contractually designated use.
 2 Any clause whereby the tenant or lessee undertakes to pay compen-
 
 sation on termination of the lease is void except insofar as such compensation relates to possible damage.
-
-83
-84
-
-Inserted by Annex No 11 to the Same-Sex Partnership Act of 18 June 2004, in force since
-1 Jan 2007 (AS 2005 5685; BBl 2003 1288).
-Amended by Annex No 11 to the Same-Sex Partnership Act of 18 June 2004, in force
-since 1 Jan 2007 (AS 2005 5685; BBl 2003 1288).
-
-71
-
-220
-
-Code of Obligations
-
 Art. 267a
 II. Inspection of
 object and
@@ -5041,11 +5233,24 @@ for the use of the premises.
 
 premises by a sub-tenant to the extent that he has not paid his rent.
 
+98
+99
+
+Inserted by Annex No 11 to the Same-Sex Partnership Act of 18 June 2004, in force since
+1 Jan 2007 (AS 2005 5685; BBl 2003 1288).
+Amended by Annex No 11 to the Same-Sex Partnership Act of 18 June 2004, in force
+since 1 Jan 2007 (AS 2005 5685; BBl 2003 1288).
+
+73
+
+220
+
+Code of Obligations
+
 3 Goods not subject to attachment by creditors of the tenant are not
-
 subject to the lien.
-Art. 268a
 
+Art. 268a
 II. Objects
 belonging to
 third parties
@@ -5054,13 +5259,13 @@ third parties
 
 should have known do not belong to the tenant and to stolen, lost,
 missing or otherwise mislaid objects take precedence over the landlord’s special lien.
-
 2 Where the landlord learns only during the lease that objects brought
+
 onto the premises by the tenant are not the latter’s property, his lien on
 them is extinguished unless he terminates the lease as of the next
 admissible termination date.
-
 Art. 268b
+
 III. Exercise of
 lien
 
@@ -5072,12 +5277,6 @@ his claim.
 2 Items removed secretly or by force may, with police assistance, be
 
 brought back onto the premises within ten days of their removal.
-
-72
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
 
 Section Two: Protection against Unfair Rents or other
 Unfair Claims by the Landlord in respect of Leases of
@@ -5092,6 +5291,8 @@ excessive sale price.
 Art. 269a
 
 II. Exceptions
+
+74
 
 In particular, rents are not generally held to be unfair if:
 a.
@@ -5112,9 +5313,13 @@ d.
 
 they serve merely to balance out a rent decrease previously
 granted as part of a reallocation of funding costs at prevailing
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
+
 market rates and they are set out in a payment plan made
 known to the tenant in advance;
-
 e.
 
 they serve merely to balance out the inflation on the risk capital;
@@ -5147,12 +5352,6 @@ the rent is increased no more than once a year; and
 c.
 
 the amount by which it is increased is fixed in francs.
-
-73
-
-220
-
-Code of Obligations
 
 Art. 269d
 D. Rent increases and other
@@ -5196,6 +5395,12 @@ rent reduction
 challenge the initial rent as unfair within the meaning of Articles 269
 and 269a before the conciliation authority and request said authority to
 order a reduction of the rent:
+75
+
+220
+
+Code of Obligations
+
 a.
 
 if the tenant felt compelled to conclude the lease agreement on
@@ -5213,6 +5418,7 @@ than the previous rent for the same property.
 ry in all or part of their territory to use the form stipulated in Article
 269d when contracting any new lease.
 Art. 270a
+
 2. During the
 lease
 
@@ -5229,12 +5435,6 @@ the landlord, who has 30 days in which to respond. Where the landlord
 does not accede to the request in full or in part or does not respond in
 good time, the tenant may apply to the conciliation authority within 30
 days.
-74
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
-
 3 Paragraph 2 does not apply if the tenant is simultaneously challeng-
 
 ing a rent increase and requesting a rent reduction.
@@ -5255,6 +5455,7 @@ meaning of Articles 269 and 269a.
 amendments to the lease to the detriment of the tenant, in particular by
 reducing the services provided or adding new accessory charges.
 Art. 270c
+
 III. Challenging
 index-linked rent
 
@@ -5267,10 +5468,16 @@ IV. Challenging
 periodical rent
 increases
 
+76
+
 Without prejudice to the right to challenge the initial rent, the tenant
 may not challenge periodical rent increases.
-Art. 270e
 
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
+
+Art. 270e
 F. Continued
 validity of lease
 during challenge
@@ -5305,13 +5512,6 @@ by the landlord
 1 Notice of termination served by the landlord may be challenged in
 
 particular where it is given:
-
-75
-
-220
-
-Code of Obligations
-
 a.
 
 because the tenant is asserting claims arising under the lease in
@@ -5348,9 +5548,16 @@ because of changes in the tenant’s family circumstances which
 do not give rise to any significant disadvantage to the landlord.
 
 2 Paragraph 1 let. e. is also applicable where the tenant can produce
+
 documents showing that he reached a settlement with the landlord
 concerning a claim in connection with the lease outside conciliation or
 court proceedings.
+77
+
+220
+
+Code of Obligations
+
 3 Paragraph 1 let. d. and e. are not applicable where notice of termina-
 
 tion is given:
@@ -5393,14 +5600,8 @@ for him or his family that cannot be justified by the interests of the
 landlord.
 
 2 When weighing the respective interests, the competent authority has
+
 particular regard to:
-
-76
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
-
 a.
 
 the circumstances in which the lease was contracted and the
@@ -5434,6 +5635,8 @@ Art. 272a
 II. Exclusion of
 extension
 
+78
+
 1 No extension is granted where notice of termination is given:
 
 a.
@@ -5449,7 +5652,11 @@ c.
 
 because the tenant is bankrupt (Art. 266h);
 
+Federal Act on the Amendment of the Swiss Civil Code
+
 d.
+
+220
 
 in respect of a lease expressly concluded for a limited period
 until refurbishment or demolition works begin or the requisite
@@ -5471,6 +5678,7 @@ overall limits, one or two extensions may be granted.
 bound by a maximum duration and the tenant may waive a second
 extension.
 Art. 272c
+
 IV. Continued
 validity of lease
 
@@ -5479,16 +5687,10 @@ validity of lease
 party may ask the court to modify the lease in line with
 changed circumstances when deciding on the lease extension.
 
-77
-
-220
-
-Code of Obligations
-
 2 Where the lease is not varied in the decision on the lease extension, it
+
 remains in force during the extension period, subject to other means of
 variation envisaged by law.
-
 Art. 272d
 V. Notice given
 during extension
@@ -5505,21 +5707,32 @@ b.
 by giving three months’ notice expiring on an admissible termination date in cases where the extension exceeds one year.
 
 Art. 273
-C. Time limits
-and procedure85
-
 1A
+C. Time limits
+and procedure100
 
 party wishing to challenge termination must bring the matter
 before the conciliation authority within 30 days of receiving the notice
 of termination.
+
 2 A tenant wishing to apply for a lease extension must submit his
 
 request to the conciliation authority:
 a.
 
+100
+
 within 30 days of receiving the notice of termination, where
 the lease is open-ended;
+
+Amended by Annex 1 No II 5 of the Civil Procedure Code of 19 Dec 2008, in force since
+1 Jan 2011 (AS 2010 1739; BBl 2006 7221).
+
+79
+
+220
+
+Code of Obligations
 
 b.
 
@@ -5530,46 +5743,26 @@ limited duration.
 
 conciliation authority not later than 60 days before expiry of the first
 extension.
-
 4 The procedure before the conciliation authority is governed by the
 
-CPO86.87
+CPO101.102
 5 Where the competent authority rejects a request made by the tenant
 
 relating to challenging termination, it must examine ex officio whether
-the lease may be extended.88
+the lease may be extended.103
 Art. 273a
 D. Family
 residence
 
-85
-86
-87
-88
-
-78
-
 1 Where the leased property serves as the family residence, the tenant’s
 
 spouse is likewise entitled to challenge the termination, request a lease
-
-Amended by Annex 1 No II 5 of the Civil Procedure Code of 19 Dec 2008, in force since
-1 Jan 2011 (AS 2010 1739; BBl 2006 7221).
-SR 272
-Amended by Annex 1 No II 5 of the Civil Procedure Code of 19 Dec 2008, in force since
-1 Jan 2011 (AS 2010 1739; BBl 2006 7221).
-Amended by Annex 1 No II 5 of the Civil Procedure Code of 19 Dec 2008, in force since
-1 Jan 2011 (AS 2010 1739; BBl 2006 7221).
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
-
 extension and exercise the other rights accruing to the tenant in the
 event that notice of termination is served.
+
 2 Agreements providing for an extension of the lease are valid only if
 concluded with both spouses.
-3 The same provisions apply mutatis mutandis to registered partners.89
+3 The same provisions apply mutatis mutandis to registered partners.104
 
 Art. 273b
 E. Sub-letting
@@ -5594,39 +5787,38 @@ provisions
 of this Chapter only where this is expressly envisaged.
 2 All agreements to the contrary are void.
 
-Section Four:90 …
+101
+102
+
+SR 272
+Amended by Annex 1 No II 5 of the Civil Procedure Code of 19 Dec 2008, in force since
+1 Jan 2011 (AS 2010 1739; BBl 2006 7221).
+103 Amended by Annex 1 No II 5 of the Civil Procedure Code of 19 Dec 2008, in force since
+1 Jan 2011 (AS 2010 1739; BBl 2006 7221).
+104 Inserted by Annex No 11 to the Same-Sex Partnership Act of 18 June 2004, in force since
+1 Jan 2007 (AS 2005 5685; BBl 2003 1288).
+
+80
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
+
+Section Four:105 ...
 Art. 274–274g
 
-Title Eightbis:91 The Usufructuary Lease
+Title Eightbis:106 The Usufructuary Lease
 Art. 275
 A. Definition
 and scope of
 application
 I. Definition
 
-89
-90
-91
-
 The usufructuary lease is a contract whereby the lessor undertakes to
 grant the lessee the use of a productive object or right and the benefit
 of its fruits or proceeds in exchange for rent.
-
-Inserted by Annex No 11 to the Same-Sex Partnership Act of 18 June 2004, in force since
-1 Jan 2007 (AS 2005 5685; BBl 2003 1288).
-Repealed by Annex 1 No II 5 of the Civil Procedure Code of 19 Dec 2008, with effect
-from 1 Jan 2011 (AS 2010 1739; BBl 2006 7221).
-Inserted by No I of the FA of 15 Dec 1989, in force since 1 July 1990
-(AS 1990 802; BBl 1985 I 1369). See also the Final Provisions of Titles VIII and VIIIbis
-Art. 5 at the end of this Code.
-
-79
-
-220
-
-Code of Obligations
-
 Art. 276
+
 II. Scope of
 application
 1. Residential
@@ -5643,11 +5835,12 @@ lease
 1 Usufructuary leases relating to agricultural enterprises or to agricul-
 
 tural land and buildings are governed by the Federal Act of 4 October
-198592 on Agricultural Leases, insofar as it contains special provisions.
+1985107 on Agricultural Leases, insofar as it contains special provisions.
 2 In other respects the Code of Obligations applies with the exception
 
 of the provisions governing leases of residential and commercial
-premises.93
+premises.108
+
 Art. 277
 B. Inventory
 
@@ -5661,6 +5854,23 @@ the lessor
 in a condition fit for its designated use and operation.
 I. Hand-over of
 object
+105
+
+Repealed by Annex 1 No II 5 of the Civil Procedure Code of 19 Dec 2008, with effect
+from 1 Jan 2011 (AS 2010 1739; BBl 2006 7221).
+106 Inserted by No I of the FA of 15 Dec 1989, in force since 1 July 1990
+(AS 1990 802; BBl 1985 I 1369). See also the Final Provisions of Titles VIII and VIIIbis
+Art. 5 at the end of this Code.
+107 SR 221.213.2
+108 Amended by Annex 1 No II 5 of the Civil Procedure Code of 19 Dec 2008, in force since
+1 Jan 2011 (AS 2010 1739; BBl 2006 7221).
+
+81
+
+220
+
+Code of Obligations
+
 2 If a report was drawn up on the return of the object at the end of the
 
 previous lease, on request the lessor must make this document available for inspection by the new lessee when the object is handed over to
@@ -5679,22 +5889,9 @@ Art. 280
 III. Charges and
 taxes
 
-92
-93
-
-80
-
 The lessor bears all taxes and charges in connection with the object.
-
-SR 221.213.2
-Amended by Annex 1 No II 5 of the Civil Procedure Code of 19 Dec 2008, in force since
-1 Jan 2011 (AS 2010 1739; BBl 2006 7221).
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
-
 Art. 281
+
 D. Obligations of 1 The lessee must pay the rent and, where applicable, the accessory
 the lessee
 charges at the end of each year of the lease but not later than when the
@@ -5720,36 +5917,43 @@ terminate the usufructuary lease with immediate effect or, for leases of
 residential and commercial premises, subject to at least 30 days’ notice
 ending on the last day of a calendar month.
 Art. 283
-
-1 The lessee must use the leased object with due care in accordance
-
 II. Care,
 consideration
 and maintenance
 1. Care and
 consideration
 
+82
+
+1 The lessee must use the leased object with due care in accordance
+
 with its intended use and in particular must ensure that its long-term
 productivity is sustained.
-
-2. Normal
-maintenance
-
-1 The lessee must carry out the normal maintenance of the leased
 
 2 Where
 
 the usufructuary lease relates to immovable property, the
 tenant must show due consideration for others who share the building
 and for neighbours.
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
+
 Art. 284
+2. Normal
+maintenance
+
+1 The lessee must carry out the normal maintenance of the leased
 
 object.
+
 2 In accordance with local custom, he must carry out minor repairs and
 
 replace inexpensive equipment and tools which have become useless
 as a result of age or wear and tear.
 Art. 285
+
 3. Breach of duty 1 If, despite written warning from the lessor, the lessee continues to act
 by the lessee
 
@@ -5758,12 +5962,6 @@ continuation of the usufructuary lease becomes unconscionable for the
 lessor or other persons sharing the building, the lessor may terminate
 the lease with immediate effect or, for leases of residential and commercial premises, subject to at least 30 days’ notice ending on the last
 day of a calendar month.
-
-81
-
-220
-
-Code of Obligations
 
 2 However,
 
@@ -5780,8 +5978,8 @@ notification
 against the object of the usufructuary lease, the lessee must inform the
 lessor immediately.
 2 Failure to notify renders the lessee liable for any damage incurred by
-the lessor as a result.
 
+the lessor as a result.
 Art. 287
 IV. Duty of
 tolerance
@@ -5789,11 +5987,9 @@ tolerance
 1 The lessee must tolerate major repairs intended to remedy defects in
 
 the object or to repair or prevent damage.
-
 2 The lessee must permit the lessor to inspect the object to the extent
 
 required for maintenance, sale or future leasing.
-
 3 The lessor must inform the lessee of works and inspections in good
 
 time and take all due account of the latter’s interests when they are
@@ -5809,6 +6005,13 @@ performance
 1 The provisions on leases in Title 8 (Art. 258 and 259a–259i) apply
 
 mutatis mutandis:
+
+83
+
+220
+
+Code of Obligations
+
 a.
 
 where the lessor fails to hand over the property on the agreed
@@ -5840,17 +6043,9 @@ I. By the lessor
 1 The lessor may renovate or modify the object only where consciona-
 
 ble for the lessee and the usufructuary lease has not been terminated.
-
 2 In carrying out such works, the lessor must give due consideration to
 
 the lessee’s interests; the provisions on leases in Title 8 (Art. 259d and
-
-82
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
-
 Art. 259e) apply mutatis mutandis to any claims of the lessee for
 reduction of the rent and for damages.
 Art. 289a
@@ -5873,11 +6068,12 @@ beyond the remit of normal maintenance.
 
 tion of the object to its previous condition only if this has been agreed
 in writing.
+
 3 Where the lessor has not given his written consent to an alteration
+
 within the meaning of paragraph 1 let. a. and the lessee has failed to
 reverse such alteration within an appropriate time, the lessor may
 terminate the contract with immediate effect or, for leases of residential and commercial premises, subject to at least 30 days’ notice expiring on the last day of a calendar month.
-
 Art. 290
 G. Change of
 ownership
@@ -5886,7 +6082,13 @@ The provisions on leases in Title 8 (Art. 261–261b) apply mutatis
 mutandis:
 a.
 
+84
+
 where the leased object is alienated;
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
 
 b.
 
@@ -5920,12 +6122,6 @@ the sub-letting gives rise to major disadvantages for the lessor.
 3 The lessee is liable to the lessor for ensuring that the sub-tenant or
 
 sub-lessee uses the object only in the manner permitted to the lessee
-83
-
-220
-
-Code of Obligations
-
 himself. To this end the lessor may issue reminders directly to the subtenant or sub-lessee.
 Art. 292
 J. Transfer of
@@ -5935,15 +6131,17 @@ party
 
 Article 263 applies mutatis mutandis to the transfer of a usufructuary
 lease of commercial premises to a third party.
-Art. 293
 
 K. Early return
 of the object
 
 1 Where the lessee returns the object without observing the notice
+
+Art. 293
 period or the deadline for termination, he is released from his obligations towards the lessor only if he proposes a new lessee who is acceptable to the lessor, solvent and willing to take on the lease on the
 same terms and conditions.
 2 Otherwise, the lessee must continue to pay the rent until such time as
+
 the lease ends or may be terminated under the contract or by law.
 3 Against the rent owing to him the lessor must permit the following to
 
@@ -5962,7 +6160,13 @@ L. Set-off
 
 Article 265 applies mutatis mutandis to the set-off of claims arising
 from a usufructuary lease.
+85
 
+220
+
+Code of Obligations
+
+Art. 295
 M. End of
 usufructuary
 lease
@@ -5971,7 +6175,6 @@ agreed duration
 
 1 Where the parties have expressly or tacitly agreed to a limited dura-
 
-Art. 295
 tion, the usufructuary lease comes to an end on expiry thereof without
 any need for notice to be given.
 
@@ -5980,8 +6183,8 @@ any need for notice to be given.
 been extended on the same terms and conditions for a further year
 unless otherwise agreed.
 3 A party may terminate the extended usufructuary lease by giving the
-legally prescribed period of notice expiring at the end of a lease year.
 
+legally prescribed period of notice expiring at the end of a lease year.
 Art. 296
 1 The parties may terminate an open-ended usufructuary lease by
 II. Notice of
@@ -5990,12 +6193,6 @@ termination dates giving six months’ notice expiring on any date of their choo
 
 otherwise stipulated by agreement or local custom and unless the
 nature of the leased object implies that the parties intended otherwise.
-
-84
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
 
 2 The
 
@@ -6016,8 +6213,8 @@ III. Extraordinary notice
 parties for good cause, they may terminate the usufructuary lease by
 giving the legally prescribed notice expiring at any time.
 2 The court determines the financial consequences of early termination,
-taking due account of all the circumstances.
 
+taking due account of all the circumstances.
 Art. 297a
 2. Bankruptcy of
 the lessee
@@ -6033,10 +6230,17 @@ Art. 297b
 3. Death of the
 lessee
 
+86
+
 In the event of the death of the lessee, his heirs and the lessor may
 terminate the contract by giving the legally prescribed notice expiring
 on the next admissible termination date.
 
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
+
+Art. 298
 IV. Required
 form of notice
 for residential
@@ -6045,12 +6249,13 @@ premises
 
 1 Notice to terminate usufructuary leases of residential or commercial
 
-Art. 298
 premises must be given in writing.
+
 2 The lessor must give notice of termination using a form approved by
 
 the canton which informs the lessee how he must proceed if he wishes
 to contest the termination or apply for an extension of the lease.
+
 3 Notice to terminate is void if it does not fulfil the above require-
 
 ments.
@@ -6064,12 +6269,6 @@ I. In general
 together with all items listed in the inventory in the condition they are
 in at that time.
 2 He is entitled to compensation for improvements which result:
-
-85
-
-220
-
-Code of Obligations
 
 a.
 
@@ -6105,23 +6304,31 @@ defects not detectable on customary inspection.
 
 form the lessee immediately.
 Art. 299b
+
 III. Replacement
 of inventory
 items
 
 1 Where items listed in the inventory were valued when the object was
+
 originally handed over to the lessee, he must return an inventory of
 items of the same type and estimated value or pay compensation for
 any reduction in value.
+
 2 The lessee is not obliged to pay compensation for missing items if he
 
 can prove that they were lost through the fault of the lessor or force
 majeure.
+87
+
+220
+
+Code of Obligations
+
 3 The lessee is entitled to compensation for added value resulting from
 
 his outlays and his labour.
 Art. 299c
-
 O. Lessor’s lien
 
 The lessor of commercial premises has the same right of lien in respect
@@ -6138,24 +6345,17 @@ premises
 1 The provisions on leases in Title 8 (Art. 271–273c) apply mutatis
 
 Art. 300
-
-86
-
 mutandis to protection against termination of usufructuary leases of
 residential or commercial premises.
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
 
 2 The provisions governing the family residence (Art. 273a) are not
 
 applicable.
-Art. 30194
+Art. 301109
+
 Q. Procedure
 
-The procedure is governed by the CPO95.
-Art. 302
+The procedure is governed by the CPO110.
 
 R. Livestock
 lease
@@ -6164,8 +6364,11 @@ obligations of
 the tenant farmer
 
 1 In respect of a lease of livestock which is not part of an agricultural
+
+Art. 302
 tenancy, all benefits arising from leased livestock belong to the tenant
 farmer unless otherwise provided by agreement or local custom.
+
 2 The tenant farmer feeds and cares for the livestock and pays rent to
 
 the lessor in the form of either money or a share in the benefits in kind.
@@ -6186,6 +6389,19 @@ farmer was at fault in incurring such costs.
 3 The tenant farmer must inform the lessor as soon as possible of
 
 serious accidents or illness.
+
+109
+
+Amended by Annex 1 No II 5 of the Civil Procedure Code of 19 Dec 2008, in force since
+1 Jan 2011 (AS 2010 1739; BBl 2006 7221).
+110 SR 272
+
+88
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
+
 Art. 304
 III. Termination
 
@@ -6193,21 +6409,10 @@ III. Termination
 
 any date of their choosing, unless otherwise provided by agreement or
 local custom.
+
 2 However, such termination must take place in good faith and not at
+
 an inopportune juncture.
-
-94
-95
-
-Amended by Annex 1 No II 5 of the Civil Procedure Code of 19 Dec 2008, in force since
-1 Jan 2011 (AS 2010 1739; BBl 2006 7221).
-SR 272
-
-87
-
-220
-
-Code of Obligations
 
 Title Nine: The Loan
 Section One: The Loan for Use
@@ -6260,6 +6465,13 @@ designated use
 Art. 309
 has made use of the object as agreed or on expiry of the period in
 which such use could have been made of it.
+
+89
+
+220
+
+Code of Obligations
+
 2 The lender is entitled to reclaim the object before that time if the
 
 borrower uses it for a purpose contrary to the agreement, if he damages it, if he permits a third party to use it or if unforeseen developments
@@ -6267,17 +6479,11 @@ occur which leave the lender in urgent need of the object.
 Art. 310
 II. Loan for nondesignated use
 
-88
-
 Where the contract stipulates neither the purpose nor the duration of
 the loan, the lender may reclaim the loaned object whenever he sees
 fit.
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
-
 Art. 311
+
 III. Death of the
 borrower
 
@@ -6299,16 +6505,18 @@ I. Interest
 interest
 
 1 In normal dealings, interest is payable on a fixed-term loan only
+
 where this has specifically been agreed.
 2 In commercial transactions, interest is payable on fixed-term loans
-even where this has not been expressly agreed.
 
+even where this has not been expressly agreed.
 Art. 314
 2. Rules
 governing
 interest
 
 1 Where the interest rate is not stipulated in the contract, it is presumed
+
 to be the customary rate for loans of the same type at the time and
 place that the fixed-term loan was received.
 2 Unless otherwise agreed, the promised interest is payable annually.
@@ -6317,15 +6525,21 @@ place that the fixed-term loan was received.
 and become subject to further interest is void, subject to standard
 business practices and in particular those of savings banks for calculating interest on current accounts and similar commercial instruments
 under which the calculation of compound interest is customary.
-Art. 315
 
-II. Limitation
+90
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
+
+Art. 315
+II. Prescriptive
 period for claims
 for delivery and
 acceptance
 
-The borrower’s claim for delivery and the lender’s claim for acceptance of the fixed-term loan become time-barred six months after
-the date on which the other party defaults.
+The borrower’s claim for delivery and the lender’s claim for acceptance of the fixed-term loan prescribe six months after the date on
+which the other party defaults.
 Art. 316
 
 III. Insolvency of 1 The lender may refuse to hand over the fixed-term loan if the borthe borrower
@@ -6336,21 +6550,17 @@ rower becomes insolvent after entering into the contract.
 
 curred before the contract was concluded but he only subsequently
 became aware of it.
-
-89
-
-220
-
-Code of Obligations
-
 Art. 317
 C. Goods in lieu
 of money
 
-1 Where the borrower receives securities or goods rather than the
+1 Where
+
+the borrower receives securities or goods rather than the
 agreed sum of money, the amount of the fixed-term loan is deemed to
 be the current or market price of the securities or goods concerned at
 the time and place of delivery.
+
 2 Any agreement to the contrary is void.
 
 Art. 318
@@ -6362,7 +6572,7 @@ or the period of notice to terminate the contract or the expiry of the
 contract at any time on first request, the borrower must repay the loan
 within six weeks of the first request by the lender.
 
-Title Ten:96 The Employment Contract
+Title Ten:111 The Employment Contract
 Section One: The Individual Employment Contract
 Art. 319
 A. Definition
@@ -6381,32 +6591,36 @@ performs (piece work).
 
 employer’s service by hours, half-days or days (part-time work) is
 likewise deemed to be an individual employment contract.
+
+111
+
+Amended by No I of the FA of 25 June 1971, in force since 1 Jan 1972
+(AS 1971 1465; BBl 1967 II 241). See also the Transitional and Final Provisions of Title
+X Art. 7 at the end of this Code.
+
+91
+
+220
+
+Code of Obligations
+
 Art. 320
 II. Creation
 
 1 Except where the law provides otherwise, the individual employment
 
 contract is not subject to any specific formal requirement.
+
 2 It is deemed to have been concluded where the employer accepts the
 
 performance of work over a certain period in his service which in the
 circumstances could reasonably be expected only in exchange for
 salary.
+
 3 Where an employee performs work in good faith for the employer
+
 under a contract which is subsequently found to be invalid, both parties must discharge their obligations under the employment relationship as if the contract had been valid until such time as one party
 terminates the relationship on grounds of the invalidity of the contract.
-96
-
-90
-
-Amended by No I of the FA of 25 June 1971, in force since 1 Jan 1972
-(AS 1971 1465; BBl 1967 II 241). See also the Transitional and Final Provisions of Title
-X Art. 7 at the end of this Code.
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
-
 Art. 321
 B. Obligations of
 the employee
@@ -6431,6 +6645,7 @@ work with due care.
 
 not perform any paid work for third parties in breach of his duty of
 loyalty, in particular if such work is in competition with his employer.
+
 4 For the duration of the employment relationship the employee must
 
 not exploit or reveal confidential information obtained while in the
@@ -6446,9 +6661,14 @@ produced
 1 The employee is accountable to his employer for everything, and in
 
 particular sums of money, he receives from third parties in the performance of his contractual activities and must hand it over to the employer immediately.
-
 2 He must likewise immediately hand over to the employer all work
+
 produced in the course of his contractual activities.
+92
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
 
 Art. 321c
 IV. Overtime
@@ -6458,19 +6678,16 @@ IV. Overtime
 ployment contract or provided for by custom, standard employment
 contract or collective employment contract, the employee is obliged to
 perform such overtime to the extent that he is able and may conscionably be expected to do so.
+
 2 In consultation with the employee, the employer may compensate
+
 him within an appropriate period for the overtime worked by granting
 him time off in lieu of at least equal length.
+
 3 Where the overtime is not compensated by time off in lieu and unless
 
 otherwise agreed in writing or under a standard employment contract
 or collective employment contract, the employer must compensate the
-91
-
-220
-
-Code of Obligations
-
 employee for the overtime worked by paying him his normal salary
 and a supplement of at least one-quarter thereof.
 Art. 321d
@@ -6492,9 +6709,9 @@ Art. 321e
 VI. Employee’s
 liability
 
-1 The employee is liable for any loss or damage he causes to the em-
+1 The employee is liable for any damage he causes to the employer
 
-ployer whether wilfully or by negligence.
+whether wilfully or by negligence.
 2 The extent of the duty of care owed by the employee is determined
 
 by the individual employment contract, taking due account of the
@@ -6521,24 +6738,26 @@ business results
 1 Where the employee is by contract entitled to a share in the profits,
 
 the turnover or the results of the business expressed in some other
+93
+
+220
+
+Code of Obligations
+
 manner, such share is calculated on the basis of the results for the
 financial year as defined by statutory provision and generally recognised commercial principles.
-2 The employer must furnish all the necessary information to the
+2 The
+
+employer must furnish all the necessary information to the
 employee or, in his stead, to an expert designated by both employer
 and employee or appointed by the court and must grant the employee
 or the expert such access to the accounts as is required for verification
 of the business results.
 
-92
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
-
 3 In addition, where a share in the profits of the business has been
 
 agreed, a copy of the profit and loss account must be made available to
-the employee on request.97
+the employee on request.112
 Art. 322b
 3. Commission
 a. Entitlement
@@ -6546,7 +6765,9 @@ a. Entitlement
 1 Where the employee is by contract entitled to commission on particu-
 
 lar transactions, his entitlement is established as soon as the transaction with the third party enters into force.
+
 2 In the case of transactions involving performance in instalments and
+
 insurance policies, it may be agreed in writing that such entitlement
 arises as each instalment falls due or is performed.
 3 The entitlement to commission lapses subsequently if through no
@@ -6562,36 +6783,37 @@ up a statement of commission due to him, on each date on which
 commission falls due, the employer must provide him with a written
 statement including a breakdown of the transactions on which it is
 payable.
+2 The
 
-2 The employer must furnish all the necessary information to the
+employer must furnish all the necessary information to the
 employee or, in his stead, to an expert designated by both employer
 and employee or appointed by the court, and must grant the employee
 or the expert such access to the books of account or supporting documents as is required for verification of the commission statement.
-
 Art. 322d
+
 4. Bonuses
 
 1 Where the employer pays a bonus over and above the salary on
 
 particular occasions, such as at Christmas or the end of the financial
-year, the employee is entitled to such bonus where it is contractually
-stipulated.
 
-2 If the employment relationship ends prior to the occasion on which
-the bonus is paid, the employee is entitled to a pro rata bonus where
-the contract so provides.
+112
 
-97
+94
 
 Amended by No I 3 of the FA of 23 Dec 2011 (Financial Reporting Law), in force since
 1 Jan 2013 (AS 2012 6679; BBl 2008 1589).
 
-93
+Federal Act on the Amendment of the Swiss Civil Code
 
 220
 
-Code of Obligations
+year, the employee is entitled to such bonus where it is contractually
+stipulated.
+2 If the employment relationship ends prior to the occasion on which
 
+the bonus is paid, the employee is entitled to a pro rata bonus where
+the contract so provides.
 Art. 323
 1 Unless shorter periods or other payment terms have been agreed or
 II. Payment of
@@ -6610,6 +6832,7 @@ commission payable on it may be deferred by written agreement.
 
 determined, but not later than six months after the end of the financial
 year.
+
 4 If an employee is in hardship and requests an advance against salary
 
 due for work already performed, the employer must advance such sum
@@ -6622,19 +6845,20 @@ of salary
 
 employment contract or collective employment contract, the employer
 may withhold part of the salary.
-
 2 The amount withheld on any given payment date must not exceed
 
 one-tenth of the salary due and the cumulative amount withheld must
 not exceed the salary due for one week’s work; however, a higher
 amount may be withheld under the terms of a standard employment
 contract or collective employment contract.
+
 3 Unless otherwise provided by individual agreement, custom, stand-
 
 ard employment contract or collective employment contract, the salary
 withheld is deemed to be security for the employer’s claims arising
 from the employment relationship rather than a contractual penalty.
 Art. 323b
+
 3. Salary
 protection
 
@@ -6642,20 +6866,19 @@ protection
 
 be paid to the employee in legal tender during working hours; a written
 salary statement must be provided to the employee.
-
 2 Where the employer holds claims against the employee, he may set
+
 them off against the employee’s salary claim only to the extent that
+95
+
+220
+
+Code of Obligations
+
 such salary claim is subject to attachment, although claims for compensation of intentional damage may be set off without restriction.
 3 Any agreement whereby the salary must be used for the employer’s
 
 benefit is void.
-
-94
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
-
 Art. 324
 III. Salary in the 1 Where the employer is at fault in preventing performance of the work
 event work is not
@@ -6672,6 +6895,7 @@ employee saved as a result of being prevented from working or that he
 earned by performing other work or would have earned had he not
 intentionally foregone such work.
 Art. 324a
+
 2. Employee
 prevented from
 working
@@ -6685,53 +6909,54 @@ obligations or public duties, the employer must pay him his salary for
 a limited time, including fair compensation for lost benefits in kind,
 provided the employment relationship has lasted or was concluded for
 longer than three months.
-2 Subject to longer periods being fixed by individual agreement, stand-
-
-ard employment contract or collective employment contract, the employer must pay three weeks’ salary during the first year of service and
+2 Subject to longer periods being fixed by individual agreement, standard employment contract or collective employment contract, the employer must pay three weeks’ salary during the first year of service and
 thereafter the salary for appropriately longer periods depending on the
 duration of the employment relationship and the particular circumstances.
 3 The employer has the same obligation in the event that an employee
 
-becomes pregnant.98
+becomes pregnant.113
+4A
 
-4 A written agreement, standard employment contract or collective
+written agreement, standard employment contract or collective
 employment contract may derogate from the above provisions provided it gives the employee terms of at least equivalent benefit.
-
 Art. 324b
+
 b. Exceptions
 
 1 If the employee has compulsory insurance prescribed by law against
 
 the financial consequences of being prevented from working by personal circumstances for which he is not at fault, the employer is not
 obliged to pay his salary where the insurance benefits for that limited
+
+113
+
+96
+
+Amended by Annex No 1 to the FA of 3 Oct. 2003, in force since 1 July 2005
+(AS 2005 1429; BBl 2002 7522, 2003 1112 2923).
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
+
 period cover at least four-fifths of the salary income lost over that
 period.
 2 Where the insurance benefits are less, the employer must pay the
 
 difference between them and four-fifths of the salary.
-
-98
-
-Amended by Annex No 1 to the FA of 3 Oct. 2003, in force since 1 July 2005
-(AS 2005 1429; BBl 2002 7522, 2003 1112 2923).
-
-95
-
-220
-
-Code of Obligations
-
 3 Where the insurance benefits are paid only after a waiting period, the
 
-employer must pay at least four-fifths of the salary during that period.99
-Art. 325100
+employer must pay at least four-fifths of the salary during that period.114
+Art. 325115
 IV. Assignment
 and pledge of
 salary claims
 
-1 The employee may assign or pledge his future salary claims as security for maintenance or support obligations under family law only to
+1 The employee may assign or pledge his future salary claims as secu-
+
+rity for maintenance or support obligations under family law only to
 the extent that such claims are subject to attachment; at the request of
-an interested party the debt collection office at the employee’s domicile determines the amount that is not subject to attachment in accordance with Article 93 of the Federal Act of 11 April 1889101 on Debt
+an interested party the debt collection office at the employee’s domicile determines the amount that is not subject to attachment in accordance with Article 93 of the Federal Act of 11 April 1889116 on Debt
 Collection and Bankruptcy.
 2 Any assignment or pledge of future salary claims as security for
 
@@ -6755,7 +6980,6 @@ work as contractually agreed or where time work is temporarily required for oper
 agreement, standard employment contract or collective employment
 contract, the employer must pay the employee the average salary he
 previously earned on a piece work basis.
-
 4 An employer who is unable to allocate sufficient piece work or time
 work remains nonetheless obliged pursuant to the provisions governing failure to accept performance to pay the salary that he would have
 paid for time work.
@@ -6763,6 +6987,19 @@ paid for time work.
 Art. 326a
 2. Piece work
 rates
+114
+
+Inserted by Annex No 12 to the FA of 20 March 1981 on Accident Insurance, in force
+since 1 Jan 1984 (AS 1982 1676 1724 Art. 1 para. 1; BBl 1976 III 141).
+115 Amended by No I of the FA of 14 Dec 1990, in force since 1 July 1991
+(AS 1991 974; BBl 1989 III 1233, 1990 I 120).
+116 SR 281.1
+
+97
+
+220
+
+Code of Obligations
 
 1 Where by contract the employee carries out piece work, the employer
 
@@ -6771,21 +7008,6 @@ task.
 2 Should the employer fail to give such information, he must pay the
 
 going rate for identical or comparable work.
-
-99
-
-Inserted by Annex No 12 to the FA of 20 March 1981 on Accident Insurance, in force
-since 1 Jan 1984 (AS 1982 1676 1724 Art. 1 para. 1; BBl 1976 III 141).
-100 Amended by No I of the FA of 14 Dec 1990, in force since 1 July 1991
-(AS 1991 974; BBl 1989 III 1233, 1990 I 120).
-101 SR 281.1
-
-96
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
-
 Art. 327
 VI. Work tools,
 materials and
@@ -6802,6 +7024,7 @@ requires.
 employer’s consent, he is entitled to appropriate compensation unless
 otherwise provided by agreement or custom.
 Art. 327a
+
 2. Expenses
 a. In general
 
@@ -6814,7 +7037,6 @@ done off the employer’s premises, for his necessary living expenses.
 employment contract may provide that such expenses be reimbursed in
 the form of a fixed sum, such as a per diem or a weekly or monthly
 allowance, provided that this covers all necessary expenses.
-
 3 Any agreement whereby the employee must bear all or part of such
 
 necessary expenses is void.
@@ -6830,7 +7052,19 @@ costs incurred in the performance of his work.
 
 vehicle for work purposes, the employee is also entitled to reimbursement of the tax on the vehicle and the premiums for third-party liability insurance as well as appropriate compensation for wear and tear, to
 the extent that the vehicle is used for business purposes.
-3 …102
+
+3 ...117
+
+117
+
+98
+
+Repealed by No 12 of the Annex to the FA of 20 March 1981 on Accident Insurance, with
+effect from 1 Jan 1984 (AS 1982 1676 1724 Art. 1 para. 1; BBl 1976 III 141).
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
 
 Art. 327c
 c. Payment dates
@@ -6845,17 +7079,6 @@ has been agreed or is customary.
 his contractual obligations, the employer must pay him an advance
 against such expenses at regular intervals but not less frequently than
 every month.
-102
-
-Repealed by No 12 of the Annex to the FA of 20 March 1981 on Accident Insurance, with
-effect from 1 Jan 1984 (AS 1982 1676 1724 Art. 1 para. 1; BBl 1976 III 141).
-
-97
-
-220
-
-Code of Obligations
-
 Art. 328
 VII. Protection
 of the employee’s personality
@@ -6868,16 +7091,16 @@ the employment relationship, the employer must
 acknowledge and safeguard the employee’s personality rights, have
 due regard for his health and ensure that proper moral standards are
 maintained. In particular, he must ensure that employees are not sexually harassed and that any victim of sexual harassment suffers no
-further adverse consequences.103
+further adverse consequences.118
 
 2 In order to safeguard the personal safety, health and integrity of his
+
 employees he must take all measures that are shown by experience to
 be necessary, that are feasible using the latest technology and that are
 appropriate to the particular circumstances of the workplace or the
 household, provided such measures may equitably be expected of him
 in the light of each specific employment relationship and the nature of
-the work. 104 105
-
+the work. 119 120
 Art. 328a
 2. Shared
 household
@@ -6897,51 +7120,46 @@ particular circumstances.
 3 The employer has the same obligations in the event that an employee
 
 is pregnant or gives birth.
-Art. 328b106
+
+118
+
+Sentence inserted by Annex No 3 to the FA of 24 March 1995 on Gender Equality, in
+force since 1 July 1996 (AS 1996 1498; BBl 1993 I 1248).
+119 Revised by the Federal Assembly Drafting Committee (Art. 33 ParlPA; AS 1974 1051).
+120 Amended by Annex No 3 to the FA of 24 March 1995 on Gender Equality, in force since
+1 July 1996 (AS 1996 1498; BBl 1993 I 1248).
+
+99
+
+220
+
+Code of Obligations
+
+Art. 328b121
 3. When
 handling
 personal data
 
-103
-104
-105
-106
-107
-
-98
-
 The employer may handle data concerning the employee only to the
 extent that such data concern the employee’s suitability for his job or
 are necessary for the performance of the employment contract. In all
-other respects, the provisions of the Federal Act of 19 June 1992107 on
+other respects, the provisions of the Federal Act of 19 June 1992122 on
 Data Protection apply.
-
-Sentence inserted by Annex No 3 to the FA of 24 March 1995 on Gender Equality, in
-force since 1 July 1996 (AS 1996 1498; BBl 1993 I 1248).
-Revised by the Federal Assembly Drafting Committee (Art. 33 ParlPA; AS 1974 1051).
-Amended by Annex No 3 to the FA of 24 March 1995 on Gender Equality, in force since
-1 July 1996 (AS 1996 1498; BBl 1993 I 1248).
-Inserted by Annex No 2 to the FA of 19 June 1992 on Data Protection, in force since
-1 July 1993 (AS 1993 1945; BBl 1988 II 413).
-SR 235.1
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
-
 Art. 329
+
 VIII. Days off
 work, holidays,
 leave for youth
 work, maternity
 leave
 1. Days off
-work108
+work123
 
 1 The employer must allow the employee one day off per week, gener-
 
 ally Sunday or, where circumstances do not permit this, a full weekday
 instead.
+
 2 In special circumstances, he may allow the employee several days off
 
 together or two half-days instead of one full day, provided the employee consents to this.
@@ -6949,9 +7167,10 @@ together or two half-days instead of one full day, provided the employee consent
 
 days off work and, once notice has been given to terminate the employment relationship, the time required to seek other employment.
 4 When determining time off work, due account is to be taken of the
-interests of both employer and employee.
 
+interests of both employer and employee.
 Art. 329a
+
 2. Holidays
 a. Annual
 entitlement
@@ -6959,35 +7178,33 @@ entitlement
 1 The employer must allow the employee during each year of service
 
 at least four weeks’ holiday and five weeks’ holiday for employees
-under the age of 20.109
+under the age of 20.124
 
-2 …110
+2 ...125
 3 Where an employee has not yet completed one year’s service, his
-holiday entitlement is fixed pro rata.
 
+holiday entitlement is fixed pro rata.
 Art. 329b
+
 b. Reduction
 
 1 Where in a given year of service the employee through his own fault
 
 is prevented from working for more than a month in total, the employer may reduce his holiday entitlement by one-twelfth for each full
-month of absence.111
+month of absence.126
 
-2 Where the total absence does not exceed one month in a given year
+121
+122
+123
+124
+125
+126
 
-of service and is the result of personal circumstances for which the
-employee is not at fault, such as illness, accident, legal obligations,
-public duties or leave for youth work, the employer is not entitled to
-reduce his holiday entitlement.112
-3 The employer may not reduce the holiday entitlement of a female
+100
 
-employee who is prevented from working by pregnancy for up to two
-108
-109
-110
-111
-112
-
+Inserted by Annex No 2 to the FA of 19 June 1992 on Data Protection, in force since
+1 July 1993 (AS 1993 1945; BBl 1988 II 413).
+SR 235.1
 Amended by Annex No 1 to the FA of 3 Oct. 2003, in force since 1 July 2005
 (AS 2005 1429; BBl 2002 7522, 2003 2923, 2004 6641).
 Amended by No I of the FA of 16 Dec 1983, in force since 1 July 1984
@@ -6996,20 +7213,26 @@ Repealed by No I of the FA of 16 Dec 1983, with effect from 1 July 1984
 (AS 1984 580; BBl 1982 III 201).
 Amended by Art. 117 of the FA of 25 June 1982 on Unemployment Insurance, in force
 since 1 Jan 1984 (AS 1982 2184, 1983 1204; BBl 1980 III 489).
-Amended by Art. 13 of the FA of 6 Oct. 1989 on Youth Work, in force since 1 Jan 1991
-(AS 1990 2007; BBl 1988 I 825).
 
-99
+Federal Act on the Amendment of the Swiss Civil Code
 
 220
 
-Code of Obligations
+2 Where the total absence does not exceed one month in a given year
 
+of service and is the result of personal circumstances for which the
+employee is not at fault, such as illness, accident, legal obligations,
+public duties or leave for youth work, the employer is not entitled to
+reduce his holiday entitlement.127
+3 The employer may not reduce the holiday entitlement of a female
+
+employee who is prevented from working by pregnancy for up to two
 months or has received maternity benefits within the meaning of the
-Loss of Earnings Compensation Act of 25 September 1952113.114
+Loss of Earnings Compensation Act of 25 September 1952128.129
 4 A standard employment contract or collective employment contract
+
 may derogate from paragraphs 2 and 3 provided that, taken as a whole,
-it gives employees terms of at least equal benefit.115
+it gives employees terms of at least equal benefit.130
 
 Art. 329c
 c. Consecutive
@@ -7019,25 +7242,52 @@ weeks, timing
 
 holiday entitlement for a given year of service is generally
 granted during that year; at least two weeks of holiday must be taken
-consecutively.116
+consecutively.131
+
 2 The employer determines the timing of holidays taking due account
+
 of the employee’s wishes to the extent these are compatible with the
 interests of the business or household.
-
 Art. 329d
 d. Salary
 
 1 The employer must pay the employee the full salary due for the
+
 holiday entitlement and fair compensation for any lost benefits in kind.
+
 2 During the employment relationship, the holiday entitlement may not
 
 be replaced by monetary payments or other benefits.
+
 3 If while on holiday, the employee carries out paid work for a third
 
 party which harms the employer’s legitimate interests, the employer
 may refuse to pay the salary due for the holidays concerned and may
 reclaim any salary already paid.
-Art. 329e117
+
+127
+128
+129
+130
+131
+
+Amended by Art. 13 of the FA of 6 Oct. 1989 on Youth Work, in force since 1 Jan 1991
+(AS 1990 2007; BBl 1988 I 825).
+SR 834.1
+Amended by Annex No 1 to the FA of 3 Oct. 2003, in force since 1 July 2005
+(AS 2005 1429; BBl 2002 7522, 2003 1112 2923).
+Inserted by No I of the FA of 16 Dec 1983, in force since 1 July 1984
+(AS 1984 580; BBl 1982 III 201).
+Amended by No I of the FA of 16 Dec 1983, in force since 1 July 1984
+(AS 1984 580; BBl 1982 III 201).
+
+101
+
+220
+
+Code of Obligations
+
+Art. 329e132
 3. Leave for
 extracurricular
 youth work
@@ -7052,36 +7302,18 @@ carrying out unpaid leadership, care or advisory activities in connection with e
 
 work. An individual agreement, standard employment contract or
 collective employment contract may provide otherwise to the employee’s benefit.
-
-113
-114
-
-SR 834.1
-Amended by Annex No 1 to the FA of 3 Oct. 2003, in force since 1 July 2005
-(AS 2005 1429; BBl 2002 7522, 2003 1112 2923).
-115 Inserted by No I of the FA of 16 Dec 1983, in force since 1 July 1984
-(AS 1984 580; BBl 1982 III 201).
-116 Amended by No I of the FA of 16 Dec 1983, in force since 1 July 1984
-(AS 1984 580; BBl 1982 III 201).
-117 Inserted by Art. 13 of the FA of 6 Oct. 1989 on Youth Work, in force since 1 Jan 1991
-(AS 1990 2007; BBl 1988 I 825).
-
-100
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
-
 3 The employer and employee should agree on the timing and duration
 of leave for youth work, having due regard for each other’s interests.
 Where they cannot reach agreement, such leave must be granted on
 condition that the employee gives two months’ advance notice of his
 intention to exercise his right. Any leave for youth work not taken by
 the end of the calendar year is forfeited.
+
 4 At the employer’s request, the employee must furnish proof of the
 
 activities and functions he has carried out in relation to youth work.
-Art. 329f118
+Art. 329f133
+
 4. Maternity
 leave
 
@@ -7092,13 +7324,15 @@ Art. 330
 IX. Other duties
 1. Security
 
-1 Where the employee furnishes security for performance of his obligations under the employment contract, the employer must keep it
+1 Where the employee furnishes security for performance of his obli-
+
+gations under the employment contract, the employer must keep it
 separate from his own assets and guarantee its safekeeping.
+
 2 The employer returns such security at the latest at the end of the
 
 employment relationship unless the date of its return has been deferred
 by written agreement.
-
 3 Where
 
 the employer asserts claims arising from the employment
@@ -7111,30 +7345,31 @@ retained security with the court.
 the return of the security kept separate from the employer’s own
 assets, subject to any claims of the latter arising from the employment
 relationship.
-Art. 330a
+132
 
+Inserted by Art. 13 of the FA of 6 Oct. 1989 on Youth Work, in force since 1 Jan 1991
+(AS 1990 2007; BBl 1988 I 825).
+133 Inserted by Annex No 1 to the FA of 3 Oct. 2003, in force since 1 July 2005
+(AS 2005 1429; BBl 2002 7522, 2003 1112 2923).
+
+102
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
+
+Art. 330a
 2. Reference
 
 1 The employee may at any time request from the employer a reference
 
 concerning the nature and the duration of the employment relationship,
 the quality of his work and his conduct.
+
 2 At the employee’s express request the reference must be limited to
 
 the nature and duration of the employment relationship.
-
-118
-
-Inserted by Annex No 1 to the FA of 3 Oct. 2003, in force since 1 July 2005
-(AS 2005 1429; BBl 2002 7522, 2003 1112 2923).
-
-101
-
-220
-
-Code of Obligations
-
-Art. 330b119
+Art. 330b134
 3. Duty of
 information
 
@@ -7167,22 +7402,41 @@ the length of the working week.
 the duty of information pursuant to paragraph 1 during the employment relationship, the employee must be informed of such changes in
 writing within one month of their entry into force.
 Art. 331
-
 D. Employee
 benefits provision
 I. Obligations of
-the employer120
+the employer135
 
-1 Where the employer contributes to a employee benefits scheme121 or
+1 Where the employer contributes to a employee benefits scheme136 or
 
 the employees make their own contributions, the employer must transfer these contributions to a foundation, a cooperative or a public law
 institution.
+
 2 Where the employer’s contributions and any made by the employee
 
 are used to take out health insurance, personal accident insurance, life
 assurance, disability insurance or whole life assurance in favour of the
 employee with a regulated insurance company or a recognised health
 insurance fund, the employer is not obliged to transfer the contributions as stipulated in the previous paragraph if an independent claim
+134
+
+Inserted by Art. 2 No 2 of the FA of 17 Dec 2004 approving and implementing the
+Protocol relating to the extension of the Agreement between the European Community and
+its Member States, of the one part, and the Swiss Confederation, of the other, on the free
+movement of persons to new EU member states and approving the revision of the
+accompanying measures on the free movement of persons, in force since 1 April 2006
+(AS 2006 979; BBl 2004 5891 6565).
+135 Amended by Annex No 2 of the Vested Benefits Act of 17 Dec 1993, in force since
+1 Jan 1995 (AS 1994 2386; BBl 1992 III 533).
+136 Term in accordance with Annex No 2 of the Vested Benefits Act of 17 Dec 1993, in force
+since 1 Jan 1995 (AS 1994 2386; BBl 1992 III 533).
+
+103
+
+220
+
+Code of Obligations
+
 against the insurer would accrue to the employee on the occurrence of
 the event insured against.
 3 Where the employee is obliged to make contributions to a benefits
@@ -7192,38 +7446,20 @@ least equal to the total contributions of all his employees; he must
 finance his contributions from his own funds or from contribution
 reserves held by the fund which have previously been accumulated by
 the employer for this purpose and are shown separately in the fund’s
-119
-
-Inserted by Art. 2 No 2 of the FA of 17 Dec 2004 approving and implementing the
-Protocol relating to the extension of the Agreement between the European Community and
-its Member States, of the one part, and the Swiss Confederation, of the other, on the free
-movement of persons to new EU member states and approving the revision of the
-accompanying measures on the free movement of persons, in force since 1 April 2006
-(AS 2006 979; BBl 2004 5891 6565).
-120 Amended by Annex No 2 of the Vested Benefits Act of 17 Dec 1993, in force since
-1 Jan 1995 (AS 1994 2386; BBl 1992 III 533).
-121 Term in accordance with Annex No 2 of the Vested Benefits Act of 17 Dec 1993, in force
-since 1 Jan 1995 (AS 1994 2386; BBl 1992 III 533).
-
-102
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
-
 accounts. The employer must transfer the contribution deducted from
 the employee’s salary together with his own contribution to the benefits scheme not later than at the end of the first month following the
-calendar year or insurance year for which the contributions are due.122
+calendar year or insurance year for which the contributions are due.137
 4 The employer must furnish the employee with the necessary infor-
 
 mation regarding his rights and entitlements against a benefits scheme
-or an insurer.123
+or an insurer.138
 
-5 At the request of the central office for ‘Pillar 2’ (occupational pension) insurance, the employer must supply any information available to
+5 At the request of the central office for ‘Pillar 2’ (occupational pen-
+
+sion) insurance, the employer must supply any information available to
 him that might facilitate the location of persons entitled to dormant
-assets or of the institutions that manage such assets.124
-
-Art. 331a125
+assets or of the institutions that manage such assets.139
+Art. 331a140
 II. Beginning
 and end of
 insurance cover
@@ -7239,42 +7475,34 @@ until he joins a new occupational benefits scheme, subject to a maximum period o
 3 The benefits scheme may require the insured to pay premiums for
 
 pension insurance maintained after the end of the occupational benefits
-Art. 331b126
-III. Assignment
-and pledge
 
-122
-123
-
-124
-125
-
-126
-
-Claims for future benefits may not be validly assigned or pledged
-before they fall due.
+137
 
 Amended by Annex No 2 to the FA of 3 Oct. 2003 (OPA Revision I), in force since
 1 Jan 2005 (AS 2004 1677 1700; BBl 2000 2637).
-Amended by Annex No 2 to the FA of 17 Dec 1993 on the Vesting of Occupational Old
+138 Amended by Annex No 2 to the FA of 17 Dec 1993 on the Vesting of Occupational Old
 Age, Survivors' and Invalidity Benefits, in force since 1 Jan 1995
 (AS 1994 2386; BBl 1992 III 533).
-Inserted by No II 2 of the FA of 18 Dec 1998, in force since 1 May 1999
+139 Inserted by No II 2 of the FA of 18 Dec 1998, in force since 1 May 1999
 (AS 1999 1384; BBl 1998 5569).
-Amended by Annex No 2 to the FA of 17 Dec 1993 on the Vesting of Occupational Old
-Age, Survivors' and Invalidity Benefits, in force since 1 Jan 1995
-(AS 1994 2386; BBl 1992 III 533).
-Amended by Annex No 2 to the FA of 17 Dec 1993 on the Vesting of Occupational Old
+140 Amended by Annex No 2 to the FA of 17 Dec 1993 on the Vesting of Occupational Old
 Age, Survivors' and Invalidity Benefits, in force since 1 Jan 1995
 (AS 1994 2386; BBl 1992 III 533).
 
-103
+104
+
+Federal Act on the Amendment of the Swiss Civil Code
 
 220
 
-Code of Obligations
+Art. 331b141
+III. Assignment
+and pledge
 
-Art. 331c127
+Claims for future benefits may not be validly assigned or pledged
+before they fall due.
+Art. 331c142
+
 IV. Reservations
 on medical
 grounds
@@ -7287,44 +7515,41 @@ V. Promotion of
 home ownership
 1. Pledge
 
-1 At any time
+1 At any time up to three years before becoming entitled to draw
 
-Art. 331d128
-up to three years before becoming entitled to draw
+Art. 331d143
 retirement benefits, the employee may pledge his entitlement to occupational benefits or an amount up to the limit of his transferable benefits for the purpose of acquiring a property for his own personal use.
 2 The pledge is also permitted for the purpose of acquiring shares in a
+
 housing cooperative or similar participatory venture provided a residential unit jointly financed in this manner is for the employee’s own
 personal use.
+
 3 The pledge is valid only if notified in writing to the benefits scheme.
 4 The amount pledged by employees aged 50 or older must not exceed
 
 the transferable benefit entitlement they would have had at 50 or onehalf of their transferable benefit entitlement at the time the pledge is
 given.
-5 Married employees may pledge benefits only with the written consent of their spouse. Where the employee cannot obtain such consent
-or if it is withheld, the employee may apply to the civil courts.129 The
-same applies to registered partnerships.130
+5 Married employees may pledge benefits only with the written con-
+
+sent of their spouse. Where the employee cannot obtain such consent
+or if it is withheld, the employee may apply to the civil courts.144 The
+same applies to registered partnerships.145
 6 Where the pledge is realised before the benefits fall due or the cash
 
 payment is made, Articles 30d, 30e, 30g and Article 83a of the Federal
-Act of 25 June 1982131 on Occupational Old Age, Survivors' and
-Invalidity Pension Provision are applicable.132
-7 The Federal Council determines:
 
-a.
+141
 
-127
+142
 
-128
+143
 
-129
-130
-131
-132
+144
+145
 
-104
-
-the purposes for which the pledge is permissible and the definition of ‘own personal use’;
-
+Amended by Annex No 2 to the FA of 17 Dec 1993 on the Vesting of Occupational Old
+Age, Survivors' and Invalidity Benefits, in force since 1 Jan 1995
+(AS 1994 2386; BBl 1992 III 533).
 Amended by Annex No 2 to the FA of 17 Dec 1993 on the Vesting of Occupational Old
 Age, Survivors' and Invalidity Benefits, in force since 1 Jan 1995
 (AS 1994 2386; BBl 1992 III 533).
@@ -7335,62 +7560,6 @@ Second sentence amended by Annex No 1 of the FA of 19 June 2015 (Pension Equalit
 Divorce), in force since 1 Jan 2017 (AS 2016 2313; BBl 2013 4887).
 Amended by Annex No 11 to the Same-Sex Partnership Act of 18 June 2004, in force
 since 1 Jan 2007 (AS 2005 5685; BBl 2003 1288).
-SR 831.40
-Amended by Annex No 1 of the FA of 19 June 2015 (Pension Equality on Divorce), in
-force since 1 Jan 2017 (AS 2016 2313; BBl 2013 4887).
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-b.
-
-220
-
-the conditions to be fulfilled for the pledging of entitlements to
-acquire shares in a housing cooperative or similar participatory
-venture.
-
-Art. 331e133
-2. Early withdrawal
-
-1 At any time up to three years before becoming entitled to draw
-retirement benefits, the employee may claim an amount from his
-benefits scheme for the purpose of acquiring a property for his own
-personal use.
-2 Employees under the age of 50 may withdraw an amount up to the
-limit of their transferable benefits. Employees aged 50 or older are
-entitled to withdraw no more than the transferable benefit entitlement
-they would have had at 50 or one-half of their transferable benefit
-entitlement at the time of the early withdrawal.
-3 The employee may also use such amount for the purpose of acquiring
-
-shares in a housing cooperative or similar participatory venture provided a residential unit jointly financed in this manner is for the employee’s own personal use.
-4 The early withdrawal brings about an immediate reduction in occu-
-
-pational benefit entitlements in accordance with the benefits scheme
-regulations and the actuarial basis employed by the benefits scheme. In
-order to avoid a shortfall in benefits cover resulting from this reduction
-in benefits in the event of death or disability, the benefits scheme
-offers supplementary insurance either directly or as broker for a thirdparty insurer.
-
-5 Married employees may make such an early withdrawal and any
-
-subsequent establishment of a charge on immovable property only
-with the written consent of their spouse. Where the employee cannot
-obtain such consent or if it is withheld, the employee may apply to the
-civil courts. The same applies to registered partnerships.134
-6 Where married persons divorce before the benefits fall due, the early
-withdrawal is deemed a transferable benefit and is divided in accordance with Article 123 of the Civil Code135, Articles 280 and 281
-CPO136 and Articles 22–22b of the Vested Benefits Act of 17 Decem-
-
-133
-
-Inserted by No II of the FA of 17 Dec 1993 on the Promotion of Home Ownership using
-Occupational Pension Benefits, in force since 1 Jan 1995
-(AS 1994 2372; BBl 1992 VI 237).
-134 Amended by Annex No 1 of the FA of 19 June 2015 (Pension Equality on Divorce), in
-force since 1 Jan 2017 (AS 2016 2313; BBl 2013 4887).
-135 SR 210
-136 SR 272
 
 105
 
@@ -7398,8 +7567,76 @@ force since 1 Jan 2017 (AS 2016 2313; BBl 2013 4887).
 
 Code of Obligations
 
-ber 1993137. The same applies in the event of judicial dissolution of a
-registered partnership.138
+Act of 25 June 1982146 on Occupational Old Age, Survivors' and
+Invalidity Pension Provision are applicable.147
+7 The Federal Council determines:
+
+a.
+
+the purposes for which the pledge is permissible and the definition of ‘own personal use’;
+
+b.
+
+the conditions to be fulfilled for the pledging of entitlements to
+acquire shares in a housing cooperative or similar participatory
+venture.
+
+Art. 331e148
+2. Early withdrawal
+
+1 At any time up to three years before becoming entitled to draw
+
+retirement benefits, the employee may claim an amount from his
+benefits scheme for the purpose of acquiring a property for his own
+personal use.
+2 Employees under the age of 50 may withdraw an amount up to the
+
+limit of their transferable benefits. Employees aged 50 or older are
+entitled to withdraw no more than the transferable benefit entitlement
+they would have had at 50 or one-half of their transferable benefit
+entitlement at the time of the early withdrawal.
+
+3 The employee may also use such amount for the purpose of acquiring
+
+shares in a housing cooperative or similar participatory venture provided a residential unit jointly financed in this manner is for the employee’s own personal use.
+
+4 The early withdrawal brings about an immediate reduction in occu-
+
+pational benefit entitlements in accordance with the benefits scheme
+regulations and the actuarial basis employed by the benefits scheme. In
+order to avoid a shortfall in benefits cover resulting from this reduction
+in benefits in the event of death or disability, the benefits scheme
+offers supplementary insurance either directly or as broker for a thirdparty insurer.
+5 Married employees may make such an early withdrawal and any
+
+subsequent establishment of a charge on immovable property only
+with the written consent of their spouse. Where the employee cannot
+obtain such consent or if it is withheld, the employee may apply to the
+civil courts. The same applies to registered partnerships.149
+
+146
+147
+
+SR 831.40
+Amended by Annex No 1 of the FA of 19 June 2015 (Pension Equality on Divorce), in
+force since 1 Jan 2017 (AS 2016 2313; BBl 2013 4887).
+148 Inserted by No II of the FA of 17 Dec 1993 on the Promotion of Home Ownership using
+Occupational Pension Benefits, in force since 1 Jan 1995
+(AS 1994 2372; BBl 1992 VI 237).
+149 Amended by Annex No 1 of the FA of 19 June 2015 (Pension Equality on Divorce), in
+force since 1 Jan 2017 (AS 2016 2313; BBl 2013 4887).
+
+106
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
+
+6 Where married persons divorce before the benefits fall due, the early
+
+withdrawal is deemed a transferable benefit and is divided in accordance with Article 123 of the Civil Code150, Articles 280 and 281
+CPO151 and Articles 22–22b of the Vested Benefits Act of 17 December 1993152. The same applies in the event of judicial dissolution of a
+registered partnership.153
 7 If
 
 the early withdrawal or pledge of entitlements jeopardises the
@@ -7408,16 +7645,17 @@ requests concerned. The benefits scheme must lay down in its regulations the ord
 entitlements will be deferred in such an event. The Federal Council
 regulates the details.
 
-8 In other respects Articles 30d, 30e, 30g and Article 83a of the Federal Act of 25 June 1982139 on Occupational Old Age, Survivors' and
-Invalidity Pension Provision are applicable.140
+8 In other respects Articles 30d, 30e, 30g and Article 83a of the Federal Act of 25 June 1982154 on Occupational Old Age, Survivors' and
+Invalidity Pension Provision are applicable.155
 
-Art. 331f141
+Art. 331f156
 3. Restrictions if
 the benefits
 scheme has a
 cover deficit
 
 1 The benefits scheme may provide in its regulations that the pledges
+
 of assignments, early withdrawals and repayments may be subject to
 time or volume restrictions or even refused while the fund has a cover
 deficit.
@@ -7425,7 +7663,7 @@ deficit.
 
 Federal Council determines the conditions under which the
 restrictions stipulated in para. 1 are permissible and the scope thereof.
-Art. 332142
+Art. 332157
 
 E. Right to
 inventions and
@@ -7436,25 +7674,22 @@ designs
 oration with others in the course of his work for the employer and in
 performance of his contractual obligations belong to the employer,
 whether or not they may be protected.
+
 2 By written agreement, the employer may reserve the right to acquire
 
 inventions and designs produced by the employee in the course of his
 work for the employer but not in performance of his contractual obligations.
-3 An employee who produces an invention or design covered by para-
+150
+151
+152
+153
+154
+155
+156
+157
 
-graph 2 must notify the employer thereof in writing; the employer
-must inform the employee within six months if he wishes to acquire
-the invention or design or release it to the employee.
-
-137
-138
-139
-140
-141
-142
-
-106
-
+SR 210
+SR 272
 SR 831.42
 Amended by Annex 1 of the FA of 19 June 2015 (Pension Equality on Divorce), in force
 since 1 Jan 2017 (AS 2016 2313; BBl 2013 4887).
@@ -7466,10 +7701,17 @@ Inserted by Annex No 2 to the FA of 18 June 2004, in force since 1 Jan 2005
 Amended by Annex No II to the FA of 5 Oct. 2001 on the Protection of Designs, in force
 since 1 July 2002 (AS 2002 1456; BBl 2000 2729).
 
-Federal Act on the Amendment of the Swiss Civil Code
+107
 
 220
 
+Code of Obligations
+
+3 An employee who produces an invention or design covered by para-
+
+graph 2 must notify the employer thereof in writing; the employer
+must inform the employee within six months if he wishes to acquire
+the invention or design or release it to the employee.
 4 Where it is not released to the employee, the employer must pay him
 
 separate, appropriate remuneration to be determined with due regard to
@@ -7477,24 +7719,26 @@ all pertinent circumstances and in particular the economic value of the
 invention or design, the degree to which the employer contributed, any
 reliance on other staff and on the employer’s facilities, the expenses
 incurred by the employee and his position in the company.
-Art. 332a143
+Art. 332a158
+
 Art. 333
 F. Transfer of
 employment
 relationship
-1. Effects144
+1. Effects159
 
 1 Where the employer transfers the company or a part thereof to a third
 
-party, the employment relationship and all attendant rights and obligations pass to the acquirer as of the day of the transfer, unless the employee refuses such transfer.145
+party, the employment relationship and all attendant rights and obligations pass to the acquirer as of the day of the transfer, unless the employee refuses such transfer.160
 1bis Where the transferred relationship is governed by a collective
 employment contract, the acquirer is obliged to abide by it for one year
-unless it expires or is terminated sooner.146
+unless it expires or is terminated sooner.161
 2 In the event that the employee refuses the transfer, the employment
 
 relationship ends on expiry of the statutory notice period; until then,
 the acquirer and the employee are obliged to perform the contract.
 3 The former employer and the acquirer are jointly and severally liable
+
 for any claims of an employee which fell due prior to the transfer or
 which fall due between that juncture and the date on which the employment relationship could normally be terminated or is terminated
 following refusal of the transfer.
@@ -7502,41 +7746,34 @@ following refusal of the transfer.
 
 employment relationship to a third party unless otherwise agreed or
 dictated by the circumstances.
-Art. 333a147
 
+158
+
+Repealed by Annex No II to the FA of 5 Oct. 2001 on the Protection of Designs, with
+effect from 1 July 2002 (AS 2002 1456; BBl 2000 2729
+159 Amended by No I of the FA of 17 Dec 1993, in force since 1 May 1994
+(AS 1994 804; BBl 1993 I 805).
+160 Amended by No I of the FA of 17 Dec 1993, in force since 1 May 1994
+(AS 1994 804; BBl 1993 I 805).
+161 Inserted by No I of the FA of 17 Dec 1993, in force since 1 May 1994
+(AS 1994 804; BBl 1993 I 805).
+
+108
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
+
+Art. 333a162
 2. Consultation
 of employees’
 organisation
-
-143
-144
-145
-146
-147
 
 1 Where the employer transfers the company or a part thereof to a third
 
 party, he must inform the organisation that represents the employees
 or, where there is none, the employees themselves in good time before
 the transfer takes place of:
-
-Repealed by Annex No II to the FA of 5 Oct. 2001 on the Protection of Designs, with
-effect from 1 July 2002 (AS 2002 1456; BBl 2000 2729
-Amended by No I of the FA of 17 Dec 1993, in force since 1 May 1994
-(AS 1994 804; BBl 1993 I 805).
-Amended by No I of the FA of 17 Dec 1993, in force since 1 May 1994
-(AS 1994 804; BBl 1993 I 805).
-Inserted by No I of the FA of 17 Dec 1993, in force since 1 May 1994
-(AS 1994 804; BBl 1993 I 805).
-Inserted by No I of the FA of 17 Dec 1993, in force since 1 May 1994
-(AS 1994 804; BBl 1993 I 805).
-
-107
-
-220
-
-Code of Obligations
-
 a.
 
 the reason for the transfer;
@@ -7546,11 +7783,12 @@ b.
 its legal, economic and social consequences for the employees.
 
 2 Where measures affecting the employees are envisaged as a result of
+
 such transfer, the organisation that represents the employees or, where
 there is none, the employees themselves must be consulted in good
 time before the relevant decisions are taken.
+Art. 333b163
 
-Art. 333b148
 3. Transfer of the
 company on
 insolvency
@@ -7560,7 +7798,7 @@ moratorium, in the course of bankruptcy proceedings or under a composition agree
 this has been agreed with the acquirer and the employee does not
 object to the transfer. In addition, Article 333, with the exception of its
 paragraph 3, and 333a apply mutatis mutandis.
-Art. 334149
+Art. 334164
 
 G. End of the
 employment
@@ -7573,12 +7811,12 @@ relationship
 2 A fixed-term employment relationship tacitly extended beyond the
 
 agreed duration is deemed to be an open-ended employment relationship.
+
 3 After ten years, any employment relationship contracted for a longer
 
 duration may be terminated by either party by giving six months’
 notice expiring at the end of a month.
-Art. 335150
-
+Art. 335165
 II. Open-ended
 employment
 relationship
@@ -7592,36 +7830,36 @@ nated by either party.
 
 party giving notice of termination must state his reasons in
 writing if the other party so requests.
-Art. 335a151
 
+162
+
+Inserted by No I of the FA of 17 Dec 1993, in force since 1 May 1994
+(AS 1994 804; BBl 1993 I 805).
+163 Inserted by the Annex to the FA of 21 June 2013, in force since 1 Jan 2014
+(AS 2013 4111; BBl 2010 6455).
+164 Amended by No I of the FA of 18 March 1988, in force since 1 Jan 1989
+(AS 1988 1472; BBl 1984 II 551).
+165 Amended by No I of the FA of 18 March 1988, in force since 1 Jan 1989
+(AS 1988 1472; BBl 1984 II 551).
+
+109
+
+220
+
+Code of Obligations
+
+Art. 335a166
 2. Notice periods 1 Notice periods must be the same for both parties; where an agreea. In general
 ment provides for different notice periods, the longer period is appli-
 
 cable to both parties.
-148
-
-Inserted by the Annex to the FA of 21 June 2013, in force since 1 Jan 2014
-(AS 2013 4111; BBl 2010 6455).
-149 Amended by No I of the FA of 18 March 1988, in force since 1 Jan 1989
-(AS 1988 1472; BBl 1984 II 551).
-150 Amended by No I of the FA of 18 March 1988, in force since 1 Jan 1989
-(AS 1988 1472; BBl 1984 II 551).
-151 Inserted by No I of the FA of 18 March 1988, in force since 1 Jan 1989
-(AS 1988 1472; BBl 1984 II 551).
-
-108
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
-
 2 However,
 
 where the employer has given notice to terminate the
 employment relationship or expressed an intention to do so for economic reasons, the employee may be permitted a shorter notice period
 by individual agreement, standard employment contract or collective
 employment contract.
-Art. 335b152
+Art. 335b167
 
 b. During the
 probation period
@@ -7637,7 +7875,7 @@ contract; however, the probation period may not exceed three months.
 
 is interrupted by illness, accident or performance of a non-voluntary
 legal obligation, the probation period is extended accordingly.
-Art. 335c153
+Art. 335c168
 
 c. After the
 probation period
@@ -7654,15 +7892,33 @@ all such notice to expire at the end of a calendar month.
 collective employment contract; however, they may be reduced to less
 than one month only by collective employment contract and only for
 the first year of service.
-Art. 335d154
+Art. 335d169
 
 IIbis. Mass
 redundancies
 1. Definition
 
+166
+
 Mass redundancies are notices of termination given by the employer to
 employees of a business within 30 days of each other for reasons not
 pertaining personally to the employees and which affect:
+
+Inserted by No I of the FA of 18 March 1988, in force since 1 Jan 1989
+(AS 1988 1472; BBl 1984 II 551).
+167 Inserted by No I of the FA of 18 March 1988, in force since 1 Jan 1989
+(AS 1988 1472; BBl 1984 II 551).
+168 Inserted by No I of the FA of 18 March 1988, in force since 1 Jan 1989
+(AS 1988 1472; BBl 1984 II 551).
+169 Inserted by No I of the FA of 17 Dec 1993, in force since 1 May 1994
+(AS 1994 804; BBl 1993 I 805).
+
+110
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
+
 1.
 
 at least 10 employees in a business normally employing more
@@ -7677,32 +7933,19 @@ at least 10% of the employees of a business normally employing at least 100 and 
 at least 30 employees in a business normally employing at
 least 300 employees.
 
-152
-
-Inserted by No I of the FA of 18 March 1988, in force since 1 Jan 1989
-(AS 1988 1472; BBl 1984 II 551).
-153 Inserted by No I of the FA of 18 March 1988, in force since 1 Jan 1989
-(AS 1988 1472; BBl 1984 II 551).
-154 Inserted by No I of the FA of 17 Dec 1993, in force since 1 May 1994
-(AS 1994 804; BBl 1993 I 805).
-
-109
-
-220
-
-Code of Obligations
-
-Art. 335e155
+Art. 335e170
 2. Scope of
 application
 
-1 The provisions governing mass redundancies apply equally to fixedterm employment relationships terminated prior to expiry of their
+1 The provisions governing mass redundancies apply equally to fixed-
+
+term employment relationships terminated prior to expiry of their
 agreed duration.
 2 They do not apply in the event of cessation of business operations by
 
 court order or in the case of mass redundancies due to bankruptcy or
-under a composition agreement with assignment of assets.156
-Art. 335f157
+under a composition agreement with assignment of assets.171
+Art. 335f172
 3. Consultation
 of employees’
 organisation
@@ -7711,15 +7954,15 @@ organisation
 
 organisation that represents the employees or, where there is none, the
 employees themselves.
+
 2 He must give them at least an opportunity to formulate proposals on
 
 how to avoid such redundancies or limit their number and how to
 mitigate their consequences.
-
 3 He must furnish the organisation that represents the employees or,
+
 where there is none, the employees themselves with all appropriate
 information and in any event must inform them in writing of:
-
 a.
 
 the reasons for the mass redundancies;
@@ -7737,38 +7980,41 @@ d.
 the period in which he plans to issue the notices of termination.
 
 4 He must forward a copy of the information stipulated in paragraph 3
+
 to the cantonal employment office.
 
-Art. 335g158
+170
+
+Inserted by No I of the FA of 17 Dec 1993, in force since 1 May 1994
+(AS 1994 804; BBl 1993 I 805).
+171 Amended by the Annex to the FA of 21 June 2013, in force since 1 Jan 2014
+(AS 2013 4111; BBl 2010 6455).
+172 Inserted by No I of the FA of 17 Dec 1993, in force since 1 May 1994
+(AS 1994 804; BBl 1993 I 805).
+
+111
+
+220
+
+Code of Obligations
+
+Art. 335g173
 4. Procedure
 
 1 The employer notifies the cantonal employment office in writing of
 
 any intended mass redundancies and forwards a copy of such notification to the organisation that represents the employees or, where there is
 none, to the employees themselves.
+
 2 Such notification must contain the results of the consultation with the
+
 organisation that represents the employees (Art. 335f) and all appropriate information regarding the intended mass redundancies.
+3 The
 
-155
-
-Inserted by No I of the FA of 17 Dec 1993, in force since 1 May 1994
-(AS 1994 804; BBl 1993 I 805).
-156 Amended by the Annex to the FA of 21 June 2013, in force since 1 Jan 2014
-(AS 2013 4111; BBl 2010 6455).
-157 Inserted by No I of the FA of 17 Dec 1993, in force since 1 May 1994
-(AS 1994 804; BBl 1993 I 805).
-158 Inserted by No I of the FA of 17 Dec 1993, in force since 1 May 1994
-(AS 1994 804; BBl 1993 I 805).
-
-110
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
-
-3 The cantonal employment office seeks solutions to the problems
+cantonal employment office seeks solutions to the problems
 created by the intended mass redundancies. The organisation that
 represents the employees or, where there is none, the employees themselves may submit their own comments.
+
 4 Where
 
 notice to terminate an employment relationship has been
@@ -7776,7 +8022,7 @@ given within the context of mass redundancies, the relationship ends
 30 days after the date on which the mass redundancies were notified to
 the cantonal employment office unless such notice of termination takes
 effect at a later date pursuant to statutory or contractual provisions.
-Art. 335h159
+Art. 335h174
 
 5. Social plan
 a. Definition and
@@ -7786,10 +8032,9 @@ principles
 
 set out measures to avoid redundancies or to reduce their numbers and
 mitigate their effects.
-
 2 It must not jeopardise the continued existence of the company.
 
-Art. 335i160
+Art. 335i175
 b. Duty to
 negotiate
 
@@ -7806,13 +8051,29 @@ intends to make at least 30 employees redundant within 30
 days for reasons that have no connection with their persons.
 
 2 Redundancies over a longer period of time that are based on the same
+
 operational decision are counted together.
 3 The employer negotiates:
 
 a.
 
+173
+
 with the employee associations that are party to the collective
 employment contract if he is a party to this collective employment contract;
+
+Inserted by No I of the FA of 17 Dec 1993, in force since 1 May 1994
+(AS 1994 804; BBl 1993 I 805).
+174 Inserted by the Annex to the FA of 21 June 2013, in force since 1 Jan 2014
+(AS 2013 4111; BBl 2010 6455).
+175 Inserted by the Annex to the FA of 21 June 2013, in force since 1 Jan 2014
+(AS 2013 4111; BBl 2010 6455).
+
+112
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
 
 b.
 
@@ -7822,23 +8083,12 @@ c.
 
 directly with the employees if there is no organisation representing the employees.
 
-4 The employee associations, the organisation representing the employees or the employees may invite specialist advisers to the negotiations. These persons must preserve confidentiality in dealings with
+4 The employee associations, the organisation representing the em-
+
+ployees or the employees may invite specialist advisers to the negotiations. These persons must preserve confidentiality in dealings with
 persons outside the company.
+Art. 335j176
 
-159
-
-Inserted by the Annex to the FA of 21 June 2013, in force since 1 Jan 2014
-(AS 2013 4111; BBl 2010 6455).
-160 Inserted by the Annex to the FA of 21 June 2013, in force since 1 Jan 2014
-(AS 2013 4111; BBl 2010 6455).
-
-111
-
-220
-
-Code of Obligations
-
-Art. 335j161
 c. Preparation by
 an arbitral
 tribunal
@@ -7846,12 +8096,10 @@ tribunal
 1 If the parties are unable to agree on a social plan, an arbitral tribunal
 
 is appointed.
-
 2 The arbitral tribunal issues the social plan in a binding arbitral award
 
 auf.
-
-Art. 335k162
+Art. 335k177
 d. During
 bankruptcy or
 composition
@@ -7869,7 +8117,7 @@ principle
 
 1 Notice of termination is unlawful where given by one party:
 
-Art. 336163
+Art. 336178
 a.
 
 on account of an attribute pertaining to the person of the other
@@ -7890,13 +8138,26 @@ d.
 because the other party asserts claims under the employment
 relationship in good faith;
 
-e.164 because the other party is performing Swiss compulsory military or civil defence service or Swiss alternative civilian service or a non-voluntary legal obligation.
+e.179 because the other party is performing Swiss compulsory military or civil defence service or Swiss alternative civilian service or a non-voluntary legal obligation.
+
+176
+
+Inserted by the Annex to the FA of 21 June 2013, in force since 1 Jan 2014
+(AS 2013 4111; BBl 2010 6455).
+177 Inserted by the Annex to the FA of 21 June 2013, in force since 1 Jan 2014
+(AS 2013 4111; BBl 2010 6455).
+178 Amended by No I of the FA of 18 March 1988, in force since 1 Jan 1989
+(AS 1988 1472; BBl 1984 II 551).
+
+113
+
+220
+
+Code of Obligations
+
 2 Further, notice of termination given by the employer is unlawful
 
 when given:
-
-161
-
 a.
 
 because the employee is or is not a member of an employees’
@@ -7907,33 +8168,18 @@ b.
 
 while the employee is an elected employee representative on
 the staff council for the business or on a body linked to the
-
-Inserted by the Annex to the FA of 21 June 2013, in force since 1 Jan 2014
-(AS 2013 4111; BBl 2010 6455).
-162 Inserted by the Annex to the FA of 21 June 2013, in force since 1 Jan 2014
-(AS 2013 4111; BBl 2010 6455).
-163 Amended by No I of the FA of 18 March 1988, in force since 1 Jan 1989
-(AS 1988 1472; BBl 1984 II 551).
-164 Amended by Annex No 3 to the FA of 6 Oct. 1995 on Alternative Civilian Service, in
-force since 1 Oct. 1996 (AS 1996 1445; BBl 1994 III 1609).
-
-112
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
-
 business and the employer cannot cite just cause to terminate
 his employment;
-c.165 in the context of mass redundancies, without his having consulted the organisation that represents the employees or, where
+
+c.180 in the context of mass redundancies, without his having consulted the organisation that represents the employees or, where
 there is none, the employees themselves (Art. 335f).
 3 The protection against termination of employment afforded pursuant
+
 to paragraph 2 letter b to an employee representative whose mandate
 has ended as a result of transfer of the employment relationship (Art.
 333) continues until such time as the mandate would have expired had
-such transfer not taken place.166
-
-Art. 336a167
+such transfer not taken place.181
+Art. 336a182
 b. Penalties
 
 1 A party who terminates the employment relationship unlawfully must
@@ -7947,24 +8193,25 @@ are unaffected.
 3 Where termination is unlawful pursuant to Article 336 paragraph 2
 
 letter c, compensation may not exceed two months’ salary for the
-employee.168
-Art. 336b169
+employee.183
+Art. 336b184
 c. Procedure
+
+179
+180
+181
+182
+183
+184
+
+114
 
 1 A party seeking compensation pursuant to Articles 336 and 336a
 must submit his objection to the notice of termination in writing to the
 party giving such notice not later than the end of the notice period.
-2 Where the objection has been properly submitted and the parties
-cannot reach agreement on the continuation of the employment relationship, the party on whom notice was served may bring his claim for
-compensation. The claim becomes time-barred if not brought before
-the courts within 180 days of the end of the employment relationship.
 
-165
-166
-167
-168
-169
-
+Amended by Annex No 3 to the FA of 6 Oct. 1995 on Alternative Civilian Service, in
+force since 1 Oct. 1996 (AS 1996 1445; BBl 1994 III 1609).
 Inserted by No I of the FA of 17 Dec 1993, in force since 1 May 1994
 (AS 1994 804; BBl 1993 I 805).
 Inserted by No I of the FA of 17 Dec 1993, in force since 1 May 1994
@@ -7976,22 +8223,25 @@ Inserted by No I of the FA of 17 Dec 1993, in force since 1 May 1994
 Amended by No I of the FA of 18 March 1988, in force since 1 Jan 1989
 (AS 1988 1472; BBl 1984 II 551).
 
-113
+Federal Act on the Amendment of the Swiss Civil Code
 
 220
 
-Code of Obligations
+2 Where the objection has been properly submitted and the parties
 
-Art. 336c170
+cannot reach agreement on the continuation of the employment relationship, the party on whom notice was served may bring his claim for
+compensation. The claim prescribes if not brought before the courts
+within 180 days of the end of the employment relationship.
+Art. 336c185
 2. Termination at 1 After the probation period has expired, the employer may not termian inopportune
 nate the employment relationship:
 juncture
 a. By the
-a.171 while the other party is performing Swiss compulsory military
+a.186 while the other party is performing Swiss compulsory military
 employer
 
 or civil defence service or Swiss alternative civilian service or,
-where such service lasts for more than eleven172 days, during
+where such service lasts for more than eleven187 days, during
 the four weeks preceding or following it;
 
 b.
@@ -8011,41 +8261,45 @@ d.
 
 while the employee is participating with the employer’s consent in an overseas aid project ordered by the competent federal authority.
 
-2 Any notice of termination given during the proscribed periods stipulated in paragraph 1 is void; by contrast, where such notice was given
+2 Any notice of termination given during the proscribed periods stipu-
+
+lated in paragraph 1 is void; by contrast, where such notice was given
 prior to the commencement of a proscribed period but the notice
 period has not yet expired at that juncture, it is suspended and does not
 resume until the proscribed period has ended.
 3 Where a specific end-point, such as the end of a month or working
+
 week, has been set for termination of the employment relationship and
 such end-point does not coincide with the expiry of the resumed notice
 period, the latter is extended until the next applicable end-point.
-
-Art. 336d173
+Art. 336d188
 b. By the
 employee
 
 1 After the probation period has expired, the employee may not termi-
 
 nate the employment relationship if he is required to deputise for a
-hierarchical superior whose function the employee is capable of assuming or for the employer himself who is prevented from working by
-the reasons set out at Article 336c paragraph 1 letter a.
-2 Article 336c paragraphs 2 and 3 are applicable mutatis mutandis.
+hierarchical superior whose function the employee is capable of as-
 
-170
+185
 
 Amended by No I of the FA of 18 March 1988, in force since 1 Jan 1989
 (AS 1988 1472; BBl 1984 II 551).
-171 Amended by Annex No 3 to the FA of 6 Oct. 1995 on Alternative Civilian Service, in
+186 Amended by Annex No 3 to the FA of 6 Oct. 1995 on Alternative Civilian Service, in
 force since 1 Oct. 1996 (AS 1996 1445; BBl 1994 III 1609).
-172 Revised by the Federal Assembly Drafting Committee (Art. 33 ParlPA; AS 1974 1051).
-173 Amended by No I of the FA of 18 March 1988, in force since 1 Jan 1989
+187 Revised by the Federal Assembly Drafting Committee (Art. 33 ParlPA; AS 1974 1051).
+188 Amended by No I of the FA of 18 March 1988, in force since 1 Jan 1989
 (AS 1988 1472; BBl 1984 II 551).
 
-114
-
-Federal Act on the Amendment of the Swiss Civil Code
+115
 
 220
+
+Code of Obligations
+
+suming or for the employer himself who is prevented from working by
+the reasons set out at Article 336c paragraph 1 letter a.
+2 Article 336c paragraphs 2 and 3 are applicable mutatis mutandis.
 
 Art. 337
 IV. Termination
@@ -8058,7 +8312,7 @@ cause
 1 Both employer and employee may terminate the employment rela-
 
 tionship with immediate effect at any time for good cause; the party
-doing so must give his reasons in writing at the other party’s request.174
+doing so must give his reasons in writing at the other party’s request.189
 
 2 In
 
@@ -8089,44 +8343,44 @@ with immediate effect consists in breach of contract by one party, he is
 fully liable in damages with due regard to all claims arising under the
 employment relationship.
 2 In other eventualities the court determines the financial consequences
-
 of termination with immediate effect at its discretion, taking due
 account of all the circumstances.
-Art. 337c175
 
+Art. 337c190
 b. Termination
 without just
 cause
+
+189
 
 1 Where the employer dismisses the employee with immediate effect
 
 without good cause, the employee is entitled to damages in the amount
 he would have earned had the employment relationship ended after the
 required notice period or on expiry of its agreed duration.
+
+Amended by No I of the FA of 18 March 1988, in force since 1 Jan 1989
+(AS 1988 1472; BBl 1984 II 551).
+190 Amended by No I of the FA of 18 March 1988, in force since 1 Jan 1989
+(AS 1988 1472; BBl 1984 II 551).
+
+116
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
+
 2 Such damages are reduced by any amounts that the employee saved
 as a result of the termination of the employment relationship or that he
 earned by performing other work or would have earned had he not
 intentionally foregone such work.
-
-174
-
-Amended by No I of the FA of 18 March 1988, in force since 1 Jan 1989
-(AS 1988 1472; BBl 1984 II 551).
-175 Amended by No I of the FA of 18 March 1988, in force since 1 Jan 1989
-(AS 1988 1472; BBl 1984 II 551).
-
-115
-
-220
-
-Code of Obligations
-
 3 The court may order the employer to pay the employee an amount of
 
 compensation determined at the court’s discretion taking due account
 of all circumstances; however, compensation may not exceed the
 equivalent of six months’ salary for the employee.
 Art. 337d
+
 c. Failure to take
 up post and
 departure
@@ -8139,15 +8393,15 @@ notice without good cause, the employer is entitled to compensation
 equal to one-quarter of the employee’s monthly salary; in addition he
 is entitled to damages for any further losses.
 2 Where the employer has suffered no losses or lower losses than the
+
 value of the compensation stipulated in the previous paragraph, the
 court may reduce the compensation at its discretion.
 3 Where the claim for damages is not extinguished by set-off, it must
 
 be asserted by means of legal action or debt enforcement proceedings
 within 30 days of the failure to take up the post or departure from it,
-failing which it becomes time-barred.176
-
-4 …177
+failing which it prescribes.191
+4 ...192
 
 Art. 338
 V. Death of the
@@ -8164,7 +8418,7 @@ thereafter or, where the employee had completed more than five years
 of service, for a further two months, provided the employee is survived
 by a spouse, a registered partner, children who are minors or, in the
 absence of such heirs, other persons to whom he had a duty to provide
-support.178
+support.193
 
 Art. 338a
 2. Death of the
@@ -8173,27 +8427,27 @@ employer
 1 On the death of the employer, the employment relationship passes to
 
 his heirs; the provisions governing transfer of employment relationships on transfer of a business apply mutatis mutandis.
+
+191
+
+Amended by No I of the FA of 18 March 1988, in force since 1 Jan 1989
+(AS 1988 1472; BBl 1984 II 551).
+192 Repealed by No I of the FA of 18 March 1988, with effect from 1 Jan 1989
+(AS 1988 1472; BBl 1984 II 551).
+193 Amended by Annex No 11 to the Same-Sex Partnership Act of 18 June 2004, in force
+since 1 Jan 2007 (AS 2005 5685; BBl 2003 1288).
+
+117
+
+220
+
+Code of Obligations
+
 2 Where an employment relationship was entered into with the em-
 
 ployer in person, it ends on his death; however, the employee may
 claim appropriate compensation for losses incurred as a result of the
 premature termination of the employment relationship.
-
-176
-
-Amended by No I of the FA of 18 March 1988, in force since 1 Jan 1989
-(AS 1988 1472; BBl 1984 II 551).
-177 Repealed by No I of the FA of 18 March 1988, with effect from 1 Jan 1989
-(AS 1988 1472; BBl 1984 II 551).
-178 Amended by Annex No 11 to the Same-Sex Partnership Act of 18 June 2004, in force
-since 1 Jan 2007 (AS 2005 5685; BBl 2003 1288).
-
-116
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
-
 Art. 339
 VI. Consequenc- 1 When the employment relationship ends, all claims arising therefrom
 es of termination
@@ -8233,55 +8487,58 @@ a. Requirements
 
 years of age comes to an end after twenty years or more of service, the
 employer must pay the employee a severance allowance.
-2 If the employee dies during the employment relationship, such allowance is paid to the surviving spouse, registered partner or children
-who are minors or, in the absence of such heirs, other persons to whom
-he had a duty to provide support.179
 
+2 If the employee dies during the employment relationship, such al-
+
+lowance is paid to the surviving spouse, registered partner or children
+who are minors or, in the absence of such heirs, other persons to whom
+he had a duty to provide support.194
 Art. 339c
 b. Amount and
 due date
 
+194
+
+118
+
 1 The amount of the severance allowance may be fixed by written
 
 individual agreement, standard employment contract or collective
-employment contract but may never be less than two months’ salary
-for the employee.
-
-2 Where the amount of the severance allowance is not fixed, the court
-
-has discretion to determine it taking due account of all the circum-
-
-179
 
 Amended by Annex No 11 to the Same-Sex Partnership Act of 18 June 2004, in force
 since 1 Jan 2007 (AS 2005 5685; BBl 2003 1288).
 
-117
+Federal Act on the Amendment of the Swiss Civil Code
 
 220
 
-Code of Obligations
+employment contract but may never be less than two months’ salary
+for the employee.
+2 Where the amount of the severance allowance is not fixed, the court
 
-stances, although it must not exceed the equivalent of eight months’
+has discretion to determine it taking due account of all the circumstances, although it must not exceed the equivalent of eight months’
 salary for the employee.
 3 The severance allowance may be reduced or dispensed with if the
+
 employee has terminated the employment relationship without good
 cause or the employer himself has terminated it with immediate effect
 for good cause or where the payment of such allowance would inflict
 financial hardship on him.
+
 4 The severance allowance is due on termination of the employment
+
 relationship, but the due date may be deferred by written individual
 agreement, standard employment contract or collective employment
 contract or by court order.
-
 Art. 339d
+
 1 Where the employee receives benefits from an occupational benefits
 c. Benefits in
 lieu of allowance
 
 scheme, these may be deducted from the severance allowance to the
 extent that they were funded by the employer either directly or through
-his contributions to the occupational benefits scheme.180
+his contributions to the occupational benefits scheme.195
 
 2 The employer is likewise released from his obligation to make a
 
@@ -8299,11 +8556,25 @@ undertaking to refrain from engaging in any activity that competes
 with the employer once the employment relationship has ended and in
 particular to refrain from running a rival business for his own account
 or from working for or participating in such a business.
+
 2 The prohibition of competition is binding only where the employ-
 
 ment relationship allows the employee to have knowledge of the
 employer’s clientele or manufacturing and trade secrets and where the
 use of such knowledge might cause the employer substantial harm.
+
+195
+
+Amended by Annex No 2 to the FA of 25 June 1982 on Occupational Old Age, Survivors'
+and Invalidity Pension Provision, in force since 1 Jan 1985
+(AS 1983 797 827 Art. 1 Abs. 1; BBl 1976 I 149).
+
+119
+
+220
+
+Code of Obligations
+
 Art. 340a
 2. Restrictions
 
@@ -8312,22 +8583,10 @@ Art. 340a
 time and scope such that it does not unfairly compromise the employee’s future economic activity; it may exceed three years only in special
 circumstances.
 
-180
-
-118
-
-Amended by Annex No 2 to the FA of 25 June 1982 on Occupational Old Age, Survivors'
-and Invalidity Pension Provision, in force since 1 Jan 1985
-(AS 1983 797 827 Art. 1 Abs. 1; BBl 1976 I 149).
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
-
 2 The court may at its discretion impose restrictions on an excessive
+
 prohibition of competition, taking due account of all the circumstances; in particular it will have due regard to any consideration made by
 the employer.
-
 Art. 340b
 3. Consequences
 of infringement
@@ -8341,7 +8600,6 @@ provide compensation for the resultant damage to the employer.
 
 contractual penalty, unless otherwise agreed he may exempt himself
 from the prohibition by paying it; however, he remains liable in damages for any further damage.
-
 3 Where
 
 expressly so agreed in writing, in addition to the agreed
@@ -8356,63 +8614,58 @@ Art. 340c
 1 The prohibition of competition is extinguished once the employer
 
 demonstrably no longer has a substantial interest in its continuation.
+
 2 The prohibition is likewise extinguished if the employer terminates
 
 the employment relationship without the employee having given him
 any good cause to do so, or if the employee terminates it for good
 cause attributable to the employer.
 Art. 341
+
 H. No right of
-waiver; time
-limits
+waiver and
+prescription
 
 1 For the period of the employment relationship and for one month
 
 after its end, the employee may not waive claims arising from mandatory provisions of law or the mandatory provisions of a collective
 employment contract.
-2 General
+2 General provisions governing prescriptive periods are applicable to
 
-provisions governing limitation periods are applicable to
 claims under the employment relationship.
-Art. 342
 
+120
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
+
+Art. 342
 I. Reservation of
 public law and
 effects under
 civil law
 
-181
-
 1 The following are reserved:
 
-a.181 the provisions of the Confederation, cantons and communes
+a.196 the provisions of the Confederation, cantons and communes
 regarding employment relationships under public law, except
 in respect of Article 331 paragraph 5 and Articles 331a–331e;
-
-Amended by No II 2 of the FA of 18 Dec 1998, in force since 1 May 1999
-(AS 1999 1384; BBl 1998 5569).
-
-119
-
-220
-
-Code of Obligations
-
 b.
 
 the public law provisions of the Confederation and the cantons
 governing work and vocational training.
 
 2 Where federal or cantonal provisions governing work and vocational
+
 training impose an obligation under public law on the employer or
 employee, the other party has a claim under civil law for performance
 of said obligation if it is susceptible to inclusion in the individual
 employment contract.
-
-Art. 343182
+Art. 343197
 
 Section Two: Special Individual Employment Contracts
-A.183 The Apprenticeship Contract
+A.198 The Apprenticeship Contract
 Art. 344
 I. Definition and
 conclusion
@@ -8430,38 +8683,40 @@ and content
 
 training, the salary, the probation period, the working hours and the
 holiday entitlement.
-
 3 The probation period must be no less than one month and no longer
+
 than three months. Where not stipulated by the parties in the contract,
 it is three months.
+
 4 By agreement between the parties and with the consent of the can-
 
 tonal authority, the probation period may exceptionally be extended
 before its expiry to a final duration of up to six months.
+196
+
+Amended by No II 2 of the FA of 18 Dec 1998, in force since 1 May 1999
+(AS 1999 1384; BBl 1998 5569).
+197 Repealed by Annex 1 No II 5 of the Civil Procedure Code of 19 Dec 2008, with effect
+from 1 Jan 2011 (AS 2010 1739; BBl 2006 7221).
+198 Amended by Annex No II 3 to the FA of 13 Dec 2002 on Vocational and Professional
+Education and Training, in force since 1 Jan 2004 (AS 2003 4557; BBl 2000 5686).
+
+121
+
+220
+
+Code of Obligations
+
 5 The contract may contain other terms, in particular regarding the
 
 supply of work tools, contributions towards the costs of board and
 lodgings, the payment of insurance premiums and other obligations to
 be performed by the parties.
-
 6 Any agreement restricting the apprentice’s freedom to decide his
 
 vocational activities once the apprenticeship is complete is void.
-
-182
-
-Repealed by Annex 1 No II 5 of the Civil Procedure Code of 19 Dec 2008, with effect
-from 1 Jan 2011 (AS 2010 1739; BBl 2006 7221).
-183 Amended by Annex No II 3 to the FA of 13 Dec 2002 on Vocational and Professional
-Education and Training, in force since 1 Jan 2004 (AS 2003 4557; BBl 2000 5686).
-
-120
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
-
 Art. 345
+
 II. Effects
 1. Special
 obligations of
@@ -8484,10 +8739,11 @@ ticeship.
 employer in his task and to foster a good relationship between the
 employer and the apprentice.
 Art. 345a
-
 by a specialist with the necessary professional skills and personal
 qualities.
+
 2 He must without deducting any salary allow the apprentice the time
+
 required to attend technical college and take interdisciplinary courses
 and to sit the vocational examinations on completion of the apprenticeship.
 3 While the apprentice is still under the age of 20, the employer must
@@ -8509,6 +8765,9 @@ terminated at any time by giving seven days’ notice.
 2 The apprenticeship relationship may be terminated with immediate
 
 effect for good cause within the meaning of Article 337, and in particular where:
+
+122
+
 a.
 
 the specialist supervising the training lacks the professional
@@ -8519,7 +8778,11 @@ b.
 the apprentice does not have the physical or intellectual aptitude required for his training or if his health or morals are in
 doubt; the apprentice and, where applicable, his legal representative must be heard beforehand;
 
+Federal Act on the Amendment of the Swiss Civil Code
+
 c.
+
+220
 
 the training cannot be completed or can only be completed under fundamentally different conditions.
 
@@ -8530,15 +8793,11 @@ apprenticeship
 1 At the end of the apprenticeship, the employer must provide the
 
 apprentice with a certificate setting out the requisite information
-121
-
-220
-
-Code of Obligations
-
 concerning the vocational training acquired and the duration of the
 apprenticeship.
-2 At the request of the apprentice or his legal representative, the certificate must also give information on the skills, achievements and conduct of the apprentice.
+2 At the request of the apprentice or his legal representative, the certif-
+
+icate must also give information on the skills, achievements and conduct of the apprentice.
 
 B. The Commercial Traveller’s Contract
 Art. 347
@@ -8547,15 +8806,18 @@ conclusion
 1. Definition
 
 1 Under a commercial traveller’s contract, the commercial traveller
+
 undertakes to broker or conclude all manner of transactions on behalf
 of the owner of a trading, manufacturing or other type of commercial
 company off the employer’s business premises in exchange for payment of a salary.
+
 2 Any employee who is not primarily engaged in itinerant activities or
 
 who works only occasionally or temporarily for the employer or who
 acts as a travelling salesman for his own account is not considered a
 commercial traveller.
 Art. 347a
+
 2. Conclusion
 and content
 
@@ -8582,12 +8844,18 @@ resident abroad.
 2 In the absence of a written contract, the matters specified in the
 
 previous paragraph are determined by statutory provision and customary working conditions.
-
 3 An oral agreement is valid only with regard to the commencement of
 
 service, the nature and location of the commercial travel and other
 terms that do not contradict the statutory provisions or the written
 contract.
+
+123
+
+220
+
+Code of Obligations
+
 Art. 348
 II. Obligations
 and authority of
@@ -8596,8 +8864,6 @@ traveller
 1. Special
 obligations
 
-122
-
 1 The
 
 commercial traveller must visit the clients in the prescribed
@@ -8605,17 +8871,15 @@ manner unless there is just cause to vary it; he may neither broker nor
 conclude transactions on his own behalf or on behalf of a third party
 without the written consent of the employer.
 
-Federal Act on the Amendment of the Swiss Civil Code
+2 Where the commercial traveller is authorised to conclude transac-
 
-220
-
-2 Where the commercial traveller is authorised to conclude transactions, he must comply with the prescribed prices and other terms and
+tions, he must comply with the prescribed prices and other terms and
 conditions and must declare that any changes thereto are subject to
 approval by the employer.
 3 The commercial traveller must report regularly on his activities, pass
+
 on all orders received immediately to the employer and notify the
 employer of any matters of note that concern his clients.
-
 Art. 348a
 2. Del credere
 
@@ -8629,6 +8893,7 @@ individuals, he may by means of a written undertaking assume liability
 in a given transaction for at most one-quarter of the losses incurred by
 the employer as a result of non-performance of the client’s obligations,
 on condition that an appropriate del credere commission is agreed.
+
 3 In the case of insurance policies the travelling insurance broker may
 
 by means of a written undertaking assume liability for at most one-half
@@ -8636,18 +8901,31 @@ of the recovery costs where a single-payment premium or premium
 instalments are not paid and he seeks their recovery by way of legal
 action or compulsory execution.
 Art. 348b
+
 3. Authority
 
 1 Unless otherwise agreed in writing, a commercial traveller only has
 
 authority to broker transactions.
+
 2 Where the commercial traveller is authorised to conclude transac-
 
 tions, his powers extend to all legal procedures normally associated
 with their execution; however, without special authority he may not
 take receipt of payments from clients nor approve payment periods.
-3 Article 34 of the Federal Act of 2 April 1908184 on Insurance Policies
+
+3 Article 34 of the Federal Act of 2 April 1908199 on Insurance Policies
 is reserved.
+
+199
+
+124
+
+SR 221.229.1
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
 
 Art. 349
 III. Special
@@ -8657,40 +8935,35 @@ the employer
 activity
 
 1 Where a particular area or clientele is allocated to the commercial
+
 traveller, it is deemed to have been allocated to him exclusively unless
 otherwise agreed in writing; however, the employer remains authorised to enter into transactions personally within the area or clientele
 allocated to the commercial traveller.
+
 2 The employer may unilaterally vary the contractually stipulated area
+
 or clientele where legitimate reasons require such variation before
-
-184
-
-SR 221.229.1
-
-123
-
-220
-
-Code of Obligations
-
 expiry of the notice to terminate the contract; however, where this is
 the case, the commercial traveller is entitled to compensation and has
 good cause for termination of the employment relationship.
 Art. 349a
+
 2. Salary
 a. In general
 
 1 The employer must pay the commercial traveller a salary consisting
 
 of a fixed salary component with or without commission.
+
 2A
 
 written agreement whereby the salary consists exclusively or
 principally of commission is valid only if such commission gives
 appropriate remuneration for the services of the commercial traveller.
-3 The salary may be freely determined by written agreement for a
-probation period of no more than two months.
 
+3 The salary may be freely determined by written agreement for a
+
+probation period of no more than two months.
 Art. 349b
 b. Commission
 
@@ -8699,17 +8972,16 @@ b. Commission
 traveller, the agreed or customary commission is payable to him on all
 transactions concluded by him or his employer within such area or
 clientele.
-
 2 If a particular area or clientele has not been allocated exclusively to
 
 him, the commercial traveller is entitled to commission only on transactions that he personally brokered or concluded.
+
 3 Where it is not yet possible to calculate the precise value of a transac-
 
 tion when the commission falls due, the initial commission payable is
 based on the minimum value calculated by the employer, with the
 balance falling due at the latest when the transaction is executed.
 Art. 349c
-
 c. Prevention
 from travelling
 
@@ -8718,9 +8990,17 @@ from travelling
 vented from travelling and his salary must nonetheless be paid to him
 by law or by contract, it is calculated on the basis of the fixed salary
 component plus appropriate compensation for loss of commission.
+
 2 Where the commission makes up less than one-fifth of the salary, it
 
 may be agreed in writing that no compensation for loss of commission
+
+125
+
+220
+
+Code of Obligations
+
 is owed to him should he be prevented from travelling through no fault
 of his own.
 3 Where
@@ -8729,22 +9009,18 @@ a commercial traveller who is prevented from travelling
 through no fault of his own receives his full salary, at the employer’s
 request he must carry out work on the business premises to the extent
 he is capable of such work and it may reasonably be required of him.
-
-124
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
-
 Art. 349d
+
 3. Expenses
 
 1 Where the commercial traveller works for several employers at the
 
 same time and there is no written agreement stipulating how expenses
 are to be divided, each employer must reimburse an equal share.
-2 Any agreement stipulating that the fixed salary component or commission includes reimbursement of all or part of the expenses is void.
 
+2 Any agreement stipulating that the fixed salary component or com-
+
+mission includes reimbursement of all or part of the expenses is void.
 Art. 349e
 4. Special lien
 
@@ -8783,23 +9059,24 @@ Art. 350a
 2. Special
 consequences
 
+126
+
 1 At the end of the employment relationship, the commercial traveller
 
 is entitled to commission on all the transactions that he concluded or
 brokered and on all orders passed on to the employer before the end of
 the employment relationship, whatever the date of their acceptance or
 execution.
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
+
 2 The commercial traveller must return to the employer all samples,
 
 patterns and models, price lists, customer lists and other documents
 supplied to him for his work activities by the end of the employment
 relationship, subject to the right of lien.
-
-125
-
-220
-
-Code of Obligations
 
 C. The Homeworker’s Contract
 Art. 351
@@ -8807,7 +9084,7 @@ I. Definition and
 conclusion
 1. Definition
 
-Under a homeworker’s contract, the homeworker185 undertakes to
+Under a homeworker’s contract, the homeworker200 undertakes to
 work for the employer in return for a salary, such work to be carried
 out alone or with members of his family and in his home or on other
 premises of his choosing.
@@ -8820,10 +9097,10 @@ to the extent these are not already covered by the general terms and
 conditions of employment; he must specify the materials to be procured by the homeworker and state in writing the amounts to be reimbursed for such materials and the salary.
 
 2 If information regarding the salary and the amounts to be reimbursed
+
 for materials procured by the homeworker is not given in writing
 before the work is allocated, the customary terms and conditions of
 employment are applicable.
-
 Art. 352
 II. Special
 obligations of
@@ -8832,20 +9109,33 @@ the home worker
 of the work
 
 1 The homeworker must start the work he has accepted on time, finish
-it by the agreed deadline and deliver the results to the employer.
 
 2. Materials and
 work tools
 
 1 The homeworker is obliged to treat the materials and tools supplied
 
+it by the agreed deadline and deliver the results to the employer.
 2 If the work is defective and the homeworker is at fault, he is obliged
 
 to rectify it at his own expense to the extent that the defects can be
 removed.
 Art. 352a
+
+200
+
 by the employer with all due care, to give account of how they are
 used and to return tools and unused materials to the employer.
+
+Term in accordance with Art. 21 no. 1 of the Homeworking Act of 20 March 1981, in
+force since 1 April 1983 (AS 1983 108; BBl 1980 II 282). This amendment is taken into
+account in Art. 351-354 and 362 para. 1.
+
+127
+
+220
+
+Code of Obligations
 
 2 Where in the course of his work the homeworker notes defects in the
 
@@ -8855,19 +9145,6 @@ and await further instructions before continuing work.
 
 the fault of the homeworker, he is liable to the employer at most for
 the replacement cost.
-
-185
-
-126
-
-Term in accordance with Art. 21 no. 1 of the Homeworking Act of 20 March 1981, in
-force since 1 April 1983 (AS 1983 108; BBl 1980 II 282). This amendment is taken into
-account in Art. 351-354 and 362 para. 1.
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
-
 Art. 353
 III. Special
 obligations of
@@ -8890,14 +9167,13 @@ a. Payment
 the employer fails to notify defects to the homeworker
 promptly, the work is deemed to have been accepted.
 Art. 353a
-
 basis, the salary for the work carried out is paid twice monthly or, with
 the homeworker’s consent, at the end of each month, and otherwise on
 delivery of the completed work.
 
 2 Each salary payment must be accompanied by a written statement
-giving the reasons for any salary deductions that have been made.
 
+giving the reasons for any salary deductions that have been made.
 Art. 353b
 b. When
 prevented from
@@ -8909,8 +9185,8 @@ obliged pursuant to Articles 324 and 324a to pay his salary in the
 event that the employer fails to accept his work or he is prevented
 from working by personal circumstances for which he is not at fault.
 2 In other cases the employer is not obliged to pay the salary pursuant
-to Articles 324 and 324a.
 
+to Articles 324 and 324a.
 Art. 354
 IV. Termination
 
@@ -8924,16 +9200,16 @@ employer on a continuous basis, the employment relationship is
 deemed to have been entered into for an indefinite period, and in all
 other cases it is deemed to have been entered into for a fixed period.
 
+128
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
+
 D. Applicability of General Provisions
 Art. 355
 The general provisions governing individual employment contracts are
 applicable by way of supplement to apprenticeship contracts, commercial traveller’s contracts and homeworker’s contracts.
-
-127
-
-220
-
-Code of Obligations
 
 Section Three: The Collective Employment Contract and
 the Standard Employment Contract
@@ -8946,15 +9222,19 @@ and duration
 content
 
 1 A collective employment contract is a contract whereby employers or
+
 employers’ associations and employees’ associations jointly lay down
 clauses governing the conclusion, nature and termination of employment relationships between the employers and individual employees.
+
 2 The collective employment contract may also contain other clauses,
 
 provided they pertain to the relationship between employers and
 employees or are limited to the formulation of such clauses.
 3 Further, the collective employment contract may define the mutual
+
 rights and obligations of the contracting parties and the monitoring and
 enforcement of the clauses specified in the previous paragraphs.
+
 4 Where
 
 more than one employers’ association and/or employees’
@@ -8980,26 +9260,30 @@ ment between the contracting parties intended to exclude or restrict the
 practice of a particular profession or occupation by an employee or his
 acquisition of the necessary vocational training is void.
 3 The clauses and agreements referred to in the previous paragraph are
+
 valid by way of exception if they are justified by overriding interests
 that warrant protection, in particular personal health and safety or the
 quality of work; however, denial of access to the profession is not an
 interest that warrants protection.
+129
+
+220
+
+Code of Obligations
 
 Art. 356b
 3. Accession
 
-1 Individual employers and individual employees in the service of
+1 Individual
+
+employers and individual employees in the service of
 employers bound by the collective employment contract may accede to
 it with the consent of the contracting parties, whereupon they become
 participating employers and employees.
-2 The collective employment contract may stipulate the rules governing such accession. Unreasonable conditions attaching to accession,
 
-128
+2 The collective employment contract may stipulate the rules govern-
 
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
-
+ing such accession. Unreasonable conditions attaching to accession,
 such as unreasonable monetary contributions, may be declared void or
 limited to an admissible level by the court; however, clauses and
 agreements intended to set contributions in favour of one individual
@@ -9024,9 +9308,9 @@ pursuant to Article 356b paragraph 1 and notice to withdraw from the
 contract.
 
 2 Where the collective employment contract is open-ended and does
+
 not provide otherwise, after one year has elapsed any of the contracting parties may withdraw from it at any time by giving six months’
 notice, which is effective for all other parties. The same applies mutatis mutandis to parties subsequently acceding to the contract.
-
 Art. 357
 II. Effects
 1. On participating employers
@@ -9041,6 +9325,13 @@ derogated.
 contradicts the compulsory provisions of the collective employment
 contract is void and replaced by those provisions; however, such an
 agreement may be valid if it is to the benefit of the employee.
+
+130
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
+
 Art. 357a
 2. On the
 contracting
@@ -9052,26 +9343,22 @@ collective employment contract; to this end associations must exert
 their influence on their members and, where required, have recourse to
 the means placed at their disposal by their articles of association and
 the law.
+
 2 Each contracting party has a duty to maintain harmonious industrial
 
 relations and in particular to refrain from any hostile action on matters
-129
-
-220
-
-Code of Obligations
-
 regulated by the collective employment contract; such duty applies
 without restriction only where expressly so agreed.
 Art. 357b
+
 3. Joint enforcement
 
 1 A collective employment contract concluded between associations
+
 may stipulate that each contracting party has an actionable claim
 against the other parties in the event that they fail to discharge their
 duty to ensure that the participating employers and employees abide by
 the contract as regards the following matters:
-
 a.
 
 the formation, nature and termination of employment relationships, in respect of which the claim is for a declaratory judgment only;
@@ -9095,6 +9382,7 @@ articles of association or resolution passed by their governing body.
 the provisions governing simple partnerships are applicable mutatis
 mutandis to relations between the contracting parties.
 Art. 358
+
 III. Relationship
 to mandatory
 law
@@ -9102,28 +9390,32 @@ law
 The mandatory law of the Confederation and the cantons takes precedence over the collective employment contract; however, other provisions may be agreed to the benefit of employees provided they do not
 conflict with mandatory law.
 
+131
+
+220
+
+Code of Obligations
+
 B. The Standard Employment Contract
 Art. 359
 I. Definition and
 content
 
 1 The standard employment contract is a contract in which clauses
+
 governing the formation, nature and termination of certain types of
 employment relationship are laid down.
-2 The cantons shall draw up standard employment contracts for agricultural workers and domestic staff to regulate in particular working
+
+2 The cantons shall draw up standard employment contracts for agri-
+
+cultural workers and domestic staff to regulate in particular working
 hours, leisure time and employment conditions for female employees
 and minors.
-
-130
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
-
 3 Article 358 is applicable mutatis mutandis to the standard employ-
 
 ment contract.
 Art. 359a
+
 II. Competent
 authorities and
 procedure
@@ -9132,55 +9424,61 @@ procedure
 
 extends over more than one canton, the Federal Council is responsible
 for issuing it, but otherwise the canton is responsible.
-2 Before being issued, the standard employment contract shall be
+
+2 Before
+
+being issued, the standard employment contract shall be
 published in an appropriate manner and a time limit set within which
 interested parties may submit their comments in writing; furthermore,
 the relevant professional associations and public bodies shall be consulted.
-3 The standard employment contract comes into force once it has been
 
+3 The standard employment contract comes into force once it has been
 issued in accordance with the provisions governing official publications.
 4 The same procedure applies to the rescission or amendment of a
-standard employment contract.
 
+standard employment contract.
 Art. 360
 III. Effects
 
 1 Unless otherwise agreed, the standard employment contract applies
-directly to the employment relationships that it governs.
-2 The standard employment contract may stipulate that agreements
-derogating from certain of its provisions must be done in writing.
 
-Art. 360a186
+directly to the employment relationships that it governs.
+2 The
+
+standard employment contract may stipulate that agreements
+derogating from certain of its provisions must be done in writing.
+Art. 360a201
 IV. Minimum
 wage
 1. Requirements
+
+201
+
+132
 
 1 Where the wages that are customary for a geographical area, occupa-
 
 tion or industry are repeatedly and unfairly undercut within a particular
 occupation or economic sector and there is no collective employment
-contract laying down a minimum wage that may be declared universally binding, on application by the tripartite commission as defined in
-Article 360b, the competent authority may issue a fixed-term standard
-employment contract providing for a minimum wage varied by region
-and, where applicable, by locality in order to combat or prevent abusive practices.
-
-2 The minimum wage must not conflict with the public interest or
-prejudice the legitimate interests of other economic sectors or sections
-of the population. It must have due regard to the minority interests of
-the economic sectors or occupations concerned that stem from regional
-and business diversity.
-
-186
+contract laying down a minimum wage that may be declared universal-
 
 Inserted by Annex No 2 to the FA of 8 Oct. 1999 on Workers posted to Switzerland, in
 force since 1 June 2004 (AS 2003 1370; BBl 1999 6128).
 
-131
+Federal Act on the Amendment of the Swiss Civil Code
 
 220
 
-Code of Obligations
+ly binding, on application by the tripartite commission as defined in
+Article 360b, the competent authority may issue a fixed-term standard
+employment contract providing for a minimum wage varied by region
+and, where applicable, by locality in order to combat or prevent abusive practices.
+2 The minimum wage must not conflict with the public interest or
 
+prejudice the legitimate interests of other economic sectors or sections
+of the population. It must have due regard to the minority interests of
+the economic sectors or occupations concerned that stem from regional
+and business diversity.
 3 In the case of repeated infringements of the provisions on the mini-
 
 mum wage in a standard employment contract in accordance with
@@ -9188,8 +9486,8 @@ paragraph 1 or if there is evidence that no longer using the standard
 employment contract may lead to further abusive practices in terms of
 paragraph 1, at the request of the tripartite commission, the competent
 authority may extend the standard employment contract for a limited
-period.187
-Art. 360b188
+period.202
+Art. 360b203
 2. Tripartite
 commissions
 
@@ -9198,15 +9496,20 @@ commissions
 mission consisting of an equal number of employers’ and employees’
 representatives in addition to representatives of the state.
 
-2 Employers’ and employees’ associations have the right to put forward candidates for selection as their representatives within the meaning of paragraph 1.
+2 Employers’ and employees’ associations have the right to put for-
+
+ward candidates for selection as their representatives within the meaning of paragraph 1.
 3 The commissions monitor the labour market. If they observe abusive
 
 practices within the meaning of Article 360a paragraph 1, they normally seek to reach agreement directly with the employers concerned.
 Where this cannot be achieved within two months, they petition the
 competent authority to issue a standard employment contract fixing a
 minimum wage for the affected sectors or occupations.
-4 If labour market conditions in the affected sectors change, the tripartite commission petitions the competent authority to amend or rescind
+4 If labour market conditions in the affected sectors change, the tripar-
+
+tite commission petitions the competent authority to amend or rescind
 the standard employment contract.
+
 5 To
 
 enable them to discharge their responsibilities, the tripartite
@@ -9215,30 +9518,25 @@ business document necessary to the conduct of their investigation. In
 the event of a dispute, a ruling is given by a body specially appointed
 for this purpose by the Confederation or the canton, as applicable.
 
-6 Where necessary for the conduct of their investigations, on application the tripartite commissions may obtain personal data contained in
-corporate collective employment contracts from the Federal Statistical
-Office.189
-
-187
+202
 
 Inserted by No II of the FA of 30 Sept. 2016, in force since 1 April 2017
 (AS 2017 2077; BBl 2015 5845).
-188 Inserted by Annex No 2 to the FA of 8 Oct. 1999 on Workers posted to Switzerland, in
+203 Inserted by Annex No 2 to the FA of 8 Oct. 1999 on Workers posted to Switzerland, in
 force since 1 June 2003 (AS 2003 1370; BBl 1999 6128).
-189 Inserted by Art. 2 No 2 of the FA of 17 Dec 2004 approving and implementing the
-Protocol relating to the extension of the Agreement between the Swiss Confederation, of
-the one part, and the EU and its member states, of the other part, on the free movement of
-persons to new EU member states and approving the revision of the accompanying
-measures on the free movement of persons, in force since 1 April 2006
-(AS 2006 979; BBl 2004 5891 6565).
 
-132
-
-Federal Act on the Amendment of the Swiss Civil Code
+133
 
 220
 
-Art. 360c190
+Code of Obligations
+
+6 Where necessary for the conduct of their investigations, on applica-
+
+tion the tripartite commissions may obtain personal data contained in
+corporate collective employment contracts from the Federal Statistical
+Office.204
+Art. 360c205
 3. Official
 secrecy
 
@@ -9249,9 +9547,9 @@ information of a commercial or private nature gained in the exercise of
 their office.
 
 2 Such duty of secrecy remains in force even after membership of the
-tripartite commission has ceased.
 
-Art. 360d191
+tripartite commission has ceased.
+Art. 360d206
 4. Effects
 
 1 The standard employment contract as defined in Article 360a also
@@ -9260,7 +9558,7 @@ applies to employees who work only temporarily within its geographical scope and
 2 It is not permissible to derogate from a standard employment contract
 
 as defined in Article 360a to the detriment of the employee.
-Art. 360e192
+Art. 360e207
 
 5. Associations’
 right of action
@@ -9268,12 +9566,42 @@ right of action
 Employers’ and employees’ associations have the right to apply for a
 declaratory judgment as to whether an employer is in compliance with
 the standard employment contract as defined in Article 360a.
-Art. 360f193
+Art. 360f208
 
 6. Notification
 
+204
+
+205
+206
+207
+208
+209
+
+134
+
 A canton issuing a standard employment contract pursuant to Article
-360a must forward a copy to the competent federal office194.
+360a must forward a copy to the competent federal office209.
+
+Inserted by Art. 2 No 2 of the FA of 17 Dec 2004 approving and implementing the
+Protocol relating to the extension of the Agreement between the Swiss Confederation, of
+the one part, and the EU and its member states, of the other part, on the free movement of
+persons to new EU member states and approving the revision of the accompanying
+measures on the free movement of persons, in force since 1 April 2006
+(AS 2006 979; BBl 2004 5891 6565).
+Inserted by Annex No 2 to the FA of 8 Oct. 1999 on Workers posted to Switzerland, in
+force since 1 June 2003 (AS 2003 1370; BBl 1999 6128).
+Inserted by Annex No 2 to the FA of 8 Oct. 1999 on Workers posted to Switzerland, in
+force since 1 June 2004 (AS 2003 1370; BBl 1999 6128).
+Inserted by Annex No 2 to the FA of 8 Oct. 1999 on Workers posted to Switzerland, in
+force since 1 June 2004 (AS 2003 1370; BBl 1999 6128).
+Inserted by Annex No 2 to the FA of 8 Oct. 1999 on Workers posted to Switzerland, in
+force since 1 June 2004 (AS 2003 1370; BBl 1999 6128).
+Now the State Secretariat for Economic Affairs (SECO).
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
 
 Section Four: Mandatory Provisions
 Art. 361
@@ -9285,12 +9613,6 @@ the detriment of
 the employer or
 the employee
 
-190
-191
-192
-193
-194
-
 1 It is not permissible to derogate from the following provisions to the
 
 detriment of either the employer or the employee by individual agreement, standard employment contract or collective employment contract:
@@ -9301,22 +9623,6 @@ paragraph 1 (overtime);
 Article 323:
 
 paragraph 4 (advances);
-
-Inserted by Annex No 2 to the FA of 8 Oct. 1999 on Workers posted to Switzerland, in
-force since 1 June 2003 (AS 2003 1370; BBl 1999 6128).
-Inserted by Annex No 2 to the FA of 8 Oct. 1999 on Workers posted to Switzerland, in
-force since 1 June 2004 (AS 2003 1370; BBl 1999 6128).
-Inserted by Annex No 2 to the FA of 8 Oct. 1999 on Workers posted to Switzerland, in
-force since 1 June 2004 (AS 2003 1370; BBl 1999 6128).
-Inserted by Annex No 2 to the FA of 8 Oct. 1999 on Workers posted to Switzerland, in
-force since 1 June 2004 (AS 2003 1370; BBl 1999 6128).
-Now the State Secretariat for Economic Affairs (SECO).
-
-133
-
-220
-
-Code of Obligations
 
 Article 323b: paragraph 2 (set-off against countervailing claims);
 Article 325:
@@ -9333,8 +9639,8 @@ Article 331:
 paragraphs 1 and 2 (employee benefits scheme contributions);
 
 Article 331b: (assignment and pledge of claims to occupational
-benefits);195
-…196
+benefits);210
+...211
 Article 334:
 
 paragraph 3 (termination of long-term employment
@@ -9346,7 +9652,7 @@ Article 335:
 
 Article 335k:
 
-(social plan during bankruptcy or composition proceedings)197
+(social plan during bankruptcy or composition proceedings)212
 
 Article 336:
 
@@ -9361,6 +9667,24 @@ paragraphs 1 and 2 (termination with immediate effect
 for good cause);
 
 Article 337b: paragraph 1 (consequences of justified termination);
+
+210
+
+Inserted by Annex No 2 to the FA of 17 Dec 1993 on the Vesting of Occupational Old
+Age, Survivors' and Invalidity Benefits, in force since 1 Jan 1995
+(AS 1994 2386; BBl 1992 III 533).
+211 Repealed by Annex No 2 to the FA of 17 Dec 1993 on the Vesting of Occupational Old
+Age, Survivors' and Invalidity Benefits, with effect from 1 Jan 1995
+(AS 1994 2386; BBl 1992 III 533).
+212 Inserted by the Annex to the FA of 21 June 2013, in force since 1 Jan 2014
+(AS 2013 4111; BBl 2010 6455).
+
+135
+
+220
+
+Code of Obligations
+
 Article 337d: (consequences of failure to take up post or departure
 without just cause);
 Article 339:
@@ -9374,24 +9698,7 @@ Article 342:
 
 paragraph 2 (civil law effects of public law);
 
-…198
-195
-
-Inserted by Annex No 2 to the FA of 17 Dec 1993 on the Vesting of Occupational Old
-Age, Survivors' and Invalidity Benefits, in force since 1 Jan 1995
-(AS 1994 2386; BBl 1992 III 533).
-196 Repealed by Annex No 2 to the FA of 17 Dec 1993 on the Vesting of Occupational Old
-Age, Survivors' and Invalidity Benefits, with effect from 1 Jan 1995
-(AS 1994 2386; BBl 1992 III 533).
-197 Inserted by the Annex to the FA of 21 June 2013, in force since 1 Jan 2014
-(AS 2013 4111; BBl 2010 6455).
-198 Repealed by Annex No 5 to the Civil Jurisdiction Act of 24 March 2000, with effect from
-1 Jan 2001 (AS 2000 2355; BBl 1999 2829).
-
-134
-
-Federal Act on the Amendment of the Swiss Civil Code
-
+...213
 Article 346:
 
 (early termination of apprenticeship contract);
@@ -9404,9 +9711,7 @@ Article 350:
 
 (termination in special cases);
 
-220
-
-Article 350a: paragraph 2 (return).199
+Article 350a: paragraph 2 (return).214
 2 Any
 
 agreement or clause of a standard employment contract or
@@ -9423,7 +9728,7 @@ the employee
 
 1 It is not permissible to derogate from the following provisions to the
 
-detriment of the employee by individual agreement, standard employment contract or collective employment contract:200
+detriment of the employee by individual agreement, standard employment contract or collective employment contract:215
 Article 321e:
 
 (employee’s liability);
@@ -9446,6 +9751,21 @@ Article 326:
 paragraphs 1, 3 and 4 (piece work);
 
 Article 326a: (piece work rates);
+213
+
+Repealed by Annex No 5 to the Civil Jurisdiction Act of 24 March 2000, with effect from
+1 Jan 2001 (AS 2000 2355; BBl 1999 2829).
+214 Amended by No I of the FA of 18 March 1988, in force since 1 Jan 1989
+(AS 1988 1472; BBl 1984 II 551).
+215 Amended by Annex No 1 to the FA of 3 Oct. 2003, in force since 1 July 2005
+(AS 2005 1429; BBl 2002 7522, 2003 1112 2923).
+
+136
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
+
 Article 327a: paragraph 1 (reimbursement of expenses in general);
 Article 327b: paragraph 1 (reimbursement of expenses for motor
 vehicles);
@@ -9460,22 +9780,7 @@ general);
 
 Article 328a: (protection of personality rights of employees living in
 the employer’s household);
-Article 328b: (protection when handling personal data);201
-199
-
-Amended by No I of the FA of 18 March 1988, in force since 1 Jan 1989
-(AS 1988 1472; BBl 1984 II 551).
-200 Amended by Annex No 1 to the FA of 3 Oct. 2003, in force since 1 July 2005
-(AS 2005 1429; BBl 2002 7522, 2003 1112 2923).
-201 Inserted by Annex No 2 to the FA of 19 June 1992 on Data Protection, in force since
-1 July 1993 (AS 1993 1945; BBl 1988 II 413).
-
-135
-
-220
-
-Code of Obligations
-
+Article 328b: (protection when handling personal data);216
 Article 329:
 
 paragraphs 1, 2 and 3 (days off work);
@@ -9489,11 +9794,11 @@ Article 329c:
 Article 329d: paragraph 1 (holiday pay);
 Article 329e:
 
-paragraphs 1 and 3 (leave for youth work);202
+paragraphs 1 and 3 (leave for youth work);217
 
 Article 329f:
 
-(maternity leave);203
+(maternity leave);218
 
 Article 330:
 
@@ -9505,8 +9810,18 @@ Article 331:
 paragraphs 3 and 4 (contributions and information for
 employee benefits);
 
-Article 331a: (beginning and end of insurance cover);204
-…205
+Article 331a: (beginning and end of insurance cover);219
+...220
+
+216
+217
+218
+219
+
+220
+
+221
+
 Article 332:
 
 paragraph 4 (remuneration for inventions);
@@ -9517,43 +9832,10 @@ paragraph 3 (liability in the event of transfer of employment relationships);
 
 Article 335i:
 
-(duty to negotiate in order to conclude a social plan)206
+(duty to negotiate in order to conclude a social plan)221
 
-Article 335j:
-
-(preparation of the social plan by an arbitral tribunal)207
-
-Article 336:
-
-paragraph 2 (wrongful termination by the employer);
-
-Article 336c:
-
-(termination by the employer at an inopportune juncture);
-
-Article 337a: (termination with immediate effect because salary is at
-risk);
-
-202
-203
-204
-
-205
-
-206
-207
-
-136
-
-Article 337c:
-
-paragraph 1 (consequences of termination without just
-cause);
-
-Article 338:
-
-(death of the employee);
-
+Inserted by Annex No 2 to the FA of 19 June 1992 on Data Protection, in force since
+1 July 1993 (AS 1993 1945; BBl 1988 II 413).
 Inserted by Art. 13 of the FA of 6 Oct. 1989 on Youth Work, in force since 1 Jan 1991
 (AS 1990 2007; BBl 1988 I 825).
 Inserted by Annex No 12 Annex No 1 to the FA of 3 Oct. 2003, in force since 1 July 2005
@@ -9566,12 +9848,35 @@ Age, Survivors' and Invalidity Benefits, with effect from 1 Jan 1995
 (AS 1994 2386; BBl 1992 III 533).
 Inserted by the Annex to the FA of 21 June 2013, in force since 1 Jan 2014
 (AS 2013 4111; BBl 2010 6455).
-Inserted by the Annex to the FA of 21 June 2013, in force since 1 Jan 2014
-(AS 2013 4111; BBl 2010 6455).
 
-Federal Act on the Amendment of the Swiss Civil Code
+137
 
 220
+
+Code of Obligations
+
+Article 335j:
+
+(preparation of the social plan by an arbitral tribunal)222
+
+Article 336:
+
+paragraph 2 (wrongful termination by the employer);
+
+Article 336c:
+
+(termination by the employer at an inopportune juncture);
+
+Article 337a: (termination with immediate effect because salary is at
+risk);
+Article 337c:
+
+paragraph 1 (consequences of termination without just
+cause);
+
+Article 338:
+
+(death of the employee);
 
 Article 338a: (death of the employer);
 Article. 339b: (Requirements for severance allowance);
@@ -9586,7 +9891,7 @@ Article. 341:
 
 paragraph 1 (no right of waiver);
 
-Article. 345a: (obligations of the master208);
+Article. 345a: (obligations of the master223);
 Article. 346a: (certificate of apprenticeship);
 Article. 349a: paragraph 1 (commercial traveller’s salary);
 Article. 349b: paragraph 3 (payment of commission);
@@ -9600,7 +9905,22 @@ Article. 353:
 
 Article. 353a: (payment of salary);
 Article. 353b: paragraph 1 (salary where home worker is prevented
-from working).209
+from working).224
+
+222
+
+Inserted by the Annex to the FA of 21 June 2013, in force since 1 Jan 2014
+(AS 2013 4111; BBl 2010 6455).
+223 Now: the employer.
+224 Amended by No I of the FA of 18 March 1988, in force since 1 Jan 1989
+(AS 1988 1472; BBl 1984 II 551).
+
+138
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
+
 2 Any
 
 agreement or clause of a standard employment contract or
@@ -9610,24 +9930,11 @@ Title Eleven: The Contract for Work and Services
 Art. 363
 A. Definition
 
-208
-209
-
 A contract for work and services is a contract whereby the contractor
 undertakes to carry out work and the customer undertakes to pay him
 for that work.
-
-Now: the employer.
-Amended by No I of the FA of 18 March 1988, in force since 1 Jan 1989
-(AS 1988 1472; BBl 1984 II 551).
-
-137
-
-220
-
-Code of Obligations
-
 Art. 364
+
 B. Effects
 I. Contractor’s
 obligations
@@ -9635,18 +9942,17 @@ obligations
 
 1 The contractor generally has the same duty of care as the employee
 
-in an employment relationship.210
-
+in an employment relationship.225
 2 The contractor is obliged to carry out the work in person or to have it
 
 carried out under his personal supervision, unless the nature of the
 work is such that his personal involvement is not required.
-
 3 Unless otherwise required by agreement or custom, the contractor is
 
 obliged to supply the resources, tools and machinery necessary for
 performance of the work at his own expense.
 Art. 365
+
 2. Regarding
 materials
 
@@ -9658,7 +9964,6 @@ obligation as a seller.
 
 treat them with all due care, give account of how they are used and
 return any that remain unused to the customer.
-
 3 Where in the course of his work the contractor notes defects in the
 
 materials supplied or the designated construction site or any other
@@ -9666,15 +9971,29 @@ circumstance arises which might compromise the correct or timely
 performance of the work, he must inform the customer immediately,
 failing which he himself will be liable for any adverse consequences.
 Art. 366
+
 3. Prompt
 commencement
 and contractual
 performance of
 work
+225
 
 1 Where the contractor fails to commence the work on time or delays
 
-its performance in breach of contract or, through no fault of the customer, falls so far behind that there is no longer any prospect of completing the work on time, the customer is entitled to withdraw from the
+its performance in breach of contract or, through no fault of the customer, falls so far behind that there is no longer any prospect of com-
+
+Amended by No II Art. 1 No 6 of the FA of 25 June 1971, in force since 1 Jan 1972
+(AS 1971 1465; BBl 1967 II 241). See also the Final and Transitional Provisions of
+Title X, at the end of this Code.
+
+139
+
+220
+
+Code of Obligations
+
+pleting the work on time, the customer is entitled to withdraw from the
 contract without waiting for the agreed delivery date.
 2 Where during the course of the work it becomes evident that, through
 
@@ -9684,19 +10003,6 @@ set or have the court set the contractor an appropriate time limit within
 which to take remedial action and notify him that any failure to do so
 will result in the hire of a third party to take such remedial action or to
 complete the work at the risk and expense of the contractor.
-
-210
-
-138
-
-Amended by No II Art. 1 No 6 of the FA of 25 June 1971, in force since 1 Jan 1972
-(AS 1971 1465; BBl 1967 II 241). See also the Final and Transitional Provisions of
-Title X, at the end of this Code.
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
-
 Art. 367
 4. Liability for
 defects
@@ -9722,15 +10028,17 @@ to such an extent that the customer has no use for it or cannot equitably
 be expected to accept it, the customer may refuse acceptance and, if
 the contractor is at fault, seek damages.
 2 In the case of minor defects in the work or only slight deviations
+
 from the contractual terms, the customer may reduce the price in
 proportion to the decrease in its value or require the contractor to
 rectify the work at his own expense and to pay damages if he was at
 fault, provided such rectification is possible without excessive cost to
 the contractor.
+
 3 In the case of work carried out on the customer’s land or property
+
 which by its nature cannot be removed without disproportionate detriment to the contractor, the customer has only the rights stipulated in
 paragraph 2.
-
 Art. 369
 c. Customer’s
 liability
@@ -9738,13 +10046,22 @@ liability
 The rights accruing to the customer in respect of defects in the work
 are forfeited if he is at fault for such defects due to having given instructions concerning performance of the work that were contrary to
 the express warnings of the contractor or for any other reason.
-Art. 370
 
 d. Approval of
 the work
 
 1 Once the completed work has been expressly or tacitly approved by
+
+Art. 370
+
+140
+
 the customer, the contractor is released from all liability save in respect of defects which could not have been discovered on acceptance
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
+
 and normal inspection or were deliberately concealed by the contractor.
 2 Tacit approval is presumed where the customer omits to inspect the
 
@@ -9754,28 +10071,23 @@ work and give notice of defects as provided by law.
 notify the contractor as soon as he becomes aware of them, failing
 which the work is deemed to have been approved even in respect of
 such defects.
-
-139
-
-220
-
-Code of Obligations
-
-Art. 371211
-e. Time limits
+Art. 371226
+e. Prescription
 
 1 The right of the customer to bring claims due to defects in the work
-is limited to two years from acceptance of the work. However, the
-period amounts to five years where defects in a movable object that
-has been incorporated in an immovable work in a manner consistent
-with its nature and purpose have caused the work to be defective.
+
+prescribe two years from acceptance of the work. However, the prescriptive period amounts to five years where defects in a movable
+object that has been incorporated in an immovable work in a manner
+consistent with its nature and purpose have caused the work to be
+defective.
+
 2 The customer’s claims in respect of defects in an immovable work
+
 against both the contractor and any architect or engineer who rendered
-services in connection with such work become time-barred five years
-after completion of the work.
+services in connection with such work prescribe five years after completion of the work.
 3 Otherwise
 
-the rules governing time limits for the corresponding
+the rules governing prescription of the corresponding
 rights of a buyer apply mutatis mutandis.
 Art. 372
 
@@ -9800,34 +10112,35 @@ Art. 373
 contractor is obliged to perform the work for the agreed amount and
 may not charge more even if the work entailed more labour or greater
 expense than predicted.
+
 2 However, where performance of the work was prevented or seriously
 
 hindered by extraordinary circumstances that were unforeseeable or
 excluded according to the conditions assumed by both parties, the
 court may at its discretion authorise an increase in the price or the
 termination of the contract.
-3 The customer must pay the full price even where the work has entailed less labour than predicted.
-
-Art. 374
-b. By the value
-of the work
-
-211
-
-140
-
-Where the price was not fixed in advance or fixed only as an approximate amount, it is determined according to the value of the work
-carried out and the expenses incurred by the contractor.
+226
 
 Amended by No I of the FA of 16 March 2012 (Limitation Periods for Guarantee Claims.
 Extension and Coordination), in force since 1 Jan 2013
 (AS 2012 5415; BBl 2011 2889 3903).
 
-Federal Act on the Amendment of the Swiss Civil Code
+141
 
 220
 
-Art. 375
+Code of Obligations
+
+3 The customer must pay the full price even where the work has en-
+
+tailed less labour than predicted.
+Art. 374
+b. By the value
+of the work
+
+Where the price was not fixed in advance or fixed only as an approximate amount, it is determined according to the value of the work
+carried out and the expenses incurred by the contractor.
+
 C. Termination
 I. Withdrawal
 because estimate
@@ -9835,9 +10148,9 @@ exceeded
 
 1 Where an estimate agreed with the contractor is exceeded by a dis-
 
+Art. 375
 proportionate amount through no fault of the customer, he has the right
 to withdraw from the contract before or after completion.
-
 2 In the case of construction work carried out on his land or property,
 
 the customer is entitled to an appropriate reduction in the price or, if
@@ -9845,6 +10158,7 @@ the work is not yet complete, to call a halt to the work and withdraw
 from the contract against equitable compensation for work already
 done.
 Art. 376
+
 II. Destruction of 1 If by accident the work is destroyed prior to completion or delivery,
 the work
 
@@ -9879,12 +10193,20 @@ the customer
 1 Where completion of the work is rendered impossible by chance
 
 Art. 378
+
+142
+
 occurrence affecting the customer, the contractor is entitled to payment
 for the work already done and of expenses incurred that were not
 included in the price.
-2 Where the customer is at fault for the impossibility of performance,
-the contractor may also claim damages.
 
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
+
+2 Where the customer is at fault for the impossibility of performance,
+
+the contractor may also claim damages.
 Art. 379
 V. Death or
 incapacity of the
@@ -9894,13 +10216,8 @@ contractor
 
 through no fault of his own, the contract for work and services lapses
 if it was concluded with a view to the personal attributes of the contractor.
-141
-
-220
-
-Code of Obligations
-
 2 The customer is obliged to accept and pay for work already done to
+
 the extent it is of use to him.
 
 Title Twelve: The Publishing Contract
@@ -9926,28 +10243,37 @@ extent and for as long as required for performance of the contract.
 right to make the work available for publication at the time the contract was concluded and, where it is subject to copyright protection,
 that he holds the copyright.
 3 Where all or part of the work has already been made available for
+
 publication to a third party or the originator is aware that it has already
 been published, he must inform the publisher before entering into the
 contract.
-
 Art. 382
+
 II. Originator’s
 power of
 disposal
 
 1 As long as the editions of the work to which the publisher is entitled
+
 have not yet been exhausted, the originator may not make other arrangements regarding the work or parts thereof to the publisher’s
 detriment.
 2 Newspaper articles or relatively short passages of magazine copy
+
 may be published elsewhere by the originator at any time.
 3 Contributions
 
 to collections or anthologies and relatively lengthy
 magazine articles must not be published elsewhere by the originator
+
+143
+
+220
+
+Code of Obligations
+
 within three months of the appearance in print of such contribution or
 article.
 Art. 383
-
 III. Number of
 editions
 
@@ -9955,14 +10281,8 @@ editions
 
 the publisher is entitled to produce only one.
 2 Where nothing was agreed, the publisher determines the size of the
+
 edition but at the originator’s request must print at least enough to
-
-142
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
-
 generate reasonable sales, and once the first print run is completed he
 must not print any further copies.
 3 Where the publishing contract confers publishing rights for several or
@@ -9971,8 +10291,8 @@ all editions of a work and the publisher fails to produce a new edition
 after the previous edition is exhausted, the originator may have the
 court set a time limit for the publication of a new edition, failing which
 the publisher forfeits such rights.
-
 Art. 384
+
 IV. Publication
 and sale
 
@@ -9981,11 +10301,11 @@ and sale
 without abridgment, addition or alteration, to take reasonable steps to
 publicise the work and to devote the customary resources in order to
 promote sales thereof.
+
 2 He must fix the price at his discretion but not so high as to hinder
 
 sales of the work.
 Art. 385
-
 V. Improvements and
 corrections
 
@@ -10006,13 +10326,18 @@ editions
 1 The right to publish different works by the same author separately
 
 does not entail the right to publish them together in collected edition.
-
 2 Similarly, the right to publish the complete works of an author or all
 
 of his works in a given genre does not give the publisher the right to
 publish the individual works separately.
-Art. 387
 
+144
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
+
+Art. 387
 VII. Translation
 rights
 
@@ -10028,11 +10353,6 @@ remuneration
 Art. 388
 cumstances the presumption is that publication of the work would
 necessarily involve such remuneration.
-143
-
-220
-
-Code of Obligations
 
 2 The amount thereof is fixed by the court on the basis of expert opin-
 
@@ -10085,7 +10405,14 @@ replace the destroyed copies at his own expense without giving rise to
 a claim for additional remuneration on the part of the originator.
 
 2 The publisher is obliged to replace the destroyed copies where this is
+
 possible without disproportionate expense.
+
+145
+
+220
+
+Code of Obligations
 
 Art. 392
 III. Grounds for
@@ -10100,17 +10427,12 @@ publisher
 before the work is completed or in the event that the author is prevented from completing it through no fault of his own.
 
 2 By way of exception, the court may authorise the full or partial
+
 continuation of the contract, where this is deemed both feasible and
 equitable, and order any necessary measures.
 3 In the event of the publisher’s bankruptcy, the originator may entrust
 
 the work to another publisher unless he is furnished with security for
-144
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
-
 performance of the publishing obligations not yet due at the time
 bankruptcy proceedings were commenced.
 Art. 393
@@ -10129,6 +10451,7 @@ Art. 394
 A. Definition
 
 1 An agency contract is a contract whereby the agent undertakes to
+
 conduct certain business or provide certain services in accordance with
 the terms of the contract.
 2 Contracts for the provision of work or services not covered by any
@@ -10154,25 +10477,22 @@ agency
 1 Unless expressly defined by the contract, the scope of the agency is
 
 Art. 396
+
+146
+
 determined by the nature of the business to which it relates.
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
+
 2 In particular, it includes the authority to carry out such transactions
+
 as are required for performance of the contract.
 3 The agent requires special authority to agree a settlement, accept an
 
 arbitration award, contract bill liabilities, alienate or encumber land or
-make gifts.212
-
-212
-
-Amended by Annex 1 No II 5 of the Civil Procedure Code of 19 Dec 2008, in force since
-1 Jan 2011 (AS 2010 1739; BBl 2006 7221).
-
-145
-
-220
-
-Code of Obligations
-
+make gifts.227
 Art. 397
 II. Obligations of 1 An agent who has received instructions from the principal on how to
 the agent
@@ -10183,17 +10503,18 @@ with instructions the extent that circumstances prevent him from obtaining the p
 pal’s permission and that he may safely assume such permission would
 have been forthcoming had the principal been aware of the situation.
 2 Where such conditions are not satisfied and the agent nevertheless
+
 deviates from the principal’s instructions to the latter’s detriment, the
 agency contract is deemed to have been performed only if the agent
 accepts liability for the resultant damage.
-
-Art. 397a213
+Art. 397a228
 1bis. Duty to
 notify
 
 If it is anticipated that the principal will become permanently incapable of judgement, the agent must notify the adult protection authority
 at the principal's domicile if such notification appears appropriate in
 order to safeguard the interests concerned.
+Art. 398
 
 2. Faithful
 performance
@@ -10201,16 +10522,18 @@ a. In general
 
 1 The agent generally has the same duty of care as the employee in an
 
-Art. 398
-employment relationship.214
+employment relationship.229
+
 2 The agent is liable to the principal for the diligent and faithful per-
 
 formance of the business entrusted to him.
+
 3 He must conduct such business in person unless authorised or com-
 
 pelled by circumstance to delegate it to a third party or where such
 delegation is deemed admissible by custom.
 Art. 399
+
 b. In the event of
 delegation
 
@@ -10218,29 +10541,30 @@ delegation
 
 party without authority is liable for the latter’s actions as if they were
 his own.
-2 Where
 
-such delegation was authorised, he is liable only for any
-failure to act with due diligence when selecting and instructing the
-third party.
+227
 
-3 In both cases, claims held by the agent against the third party may be
-enforced by the principal directly against the third party.
-
-213
-
-Inserted by Annex No 10 of the FA of 19 Dec 2008 (Adult Protection, Law of Persons and
+Amended by Annex 1 No II 5 of the Civil Procedure Code of 19 Dec 2008, in force since
+1 Jan 2011 (AS 2010 1739; BBl 2006 7221).
+228 Inserted by Annex No 10 of the FA of 19 Dec 2008 (Adult Protection, Law of Persons and
 Law of Children), in force since 1 Jan 2013 (AS 2011 725; BBl 2006 7001).
-214 Amended by No II Art. 1 No 7 of the FA of 25 June 1971, in force since 1 Jan 1972
+229 Amended by No II Art. 1 No 7 of the FA of 25 June 1971, in force since 1 Jan 1972
 (AS 1971 1465; BBl 1967 II 241). See also the Final and Transitional Provisions of
 Title X, at the end of this Code.
 
-146
-
-Federal Act on the Amendment of the Swiss Civil Code
+147
 
 220
 
+Code of Obligations
+
+2 Where such delegation was authorised, he is liable only for any
+
+failure to act with due diligence when selecting and instructing the
+third party.
+3 In both cases, claims held by the agent against the third party may be
+
+enforced by the principal directly against the third party.
 Art. 400
 3. Account of
 agency
@@ -10249,11 +10573,11 @@ agency
 
 any time, to give an account of his agency activities and to return
 anything received for whatever reason as a result of such activities.
-
 2 He must pay interest on any sums which he is late in forwarding to
 
 the principal.
 Art. 401
+
 4. Transfer of
 acquired rights
 
@@ -10262,16 +10586,17 @@ acquired rights
 his own name against third parties, such claims pass to the principal
 provided he has fulfilled all his obligations towards the agent under the
 agency relationship.
+
 2 The same applies in relation to the agent’s assets if the agent is
 
 bankrupt.
-
 3 Similarly,
 
 where the agent is bankrupt, the principal may claim
 chattels of which the agent took possession in his own name but on the
 principal’s behalf, subject to the agent’s own rights of lien.
 Art. 402
+
 III. Obligations
 of the principal
 
@@ -10279,9 +10604,10 @@ of the principal
 
 in the proper performance of the agency contract plus interest and to
 release him from obligations entered into.
-2 The principal must also compensate the agent for any loss or damage
 
-incurred in performance of the agency contract unless the principal can
+2 The principal must also compensate the agent for any damage in-
+
+curred in performance of the agency contract unless the principal can
 prove that the damage occurred through no fault of his own.
 Art. 403
 IV. Liability of
@@ -10291,11 +10617,17 @@ and agents
 1 Where several persons conclude an agency contract as principals,
 
 they are jointly and severally liable to the agent.
-
 2 Where several persons conclude an agency contract as agents, they
 
 are jointly and severally liable to the principal and, save to the extent
 they are authorised to delegate to third parties, may commit the principal only through joint action.
+
+148
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
+
 Art. 404
 D. Termination
 I. Grounds
@@ -10305,29 +10637,27 @@ termination
 1 The agency contract may be revoked or terminated at any time by
 
 either party.
+
 2 However, a party doing so at an inopportune juncture must compen-
 
 sate the other for any resultant damage.
-
-147
-
-220
-
-Code of Obligations
-
 Art. 405
+
 2. Death,
 incapacity,
 bankruptcy
 
-1 Unless otherwise agreed or implied by the nature of the agency
+1 Unless
+
+otherwise agreed or implied by the nature of the agency
 business, the agency contract ends on loss of capacity to act, bankruptcy, death or declaration of presumed death of the principal or the
-agent.215
+agent.230
+
 2 However, where termination of the agency contract jeopardises the
+
 principal’s interests, the agent, his heir or his representative is obliged
 to continue conducting the agency business until such time as the
 principal, his heir or his representative is able to conduct it himself.
-
 Art. 406
 II. Effects of
 extinction of the
@@ -10339,7 +10669,7 @@ contract had still been in force.
 
 Section Onebis:
 The Marriage or Partnership Brokerage Contract
-216
+231
 
 Art. 406a
 A. Definition
@@ -10347,11 +10677,12 @@ and applicable
 law
 
 1 A person assuming the role of agent under a marriage or partnership
+
 brokerage contract undertakes, in exchange for remuneration, to introduce the principal to persons who are potential spouses or long-term
 partners.
 2 The provisions governing simple agency contracts are applicable by
-way of supplement to marriage or partnership brokerage contracts.
 
+way of supplement to marriage or partnership brokerage contracts.
 Art. 406b
 B. Introduction
 of or to foreign
@@ -10363,32 +10694,33 @@ journey
 
 nation, the agent must reimburse the costs of the return journey if this
 takes place within six months of arrival.
+
+230
+
+Amended by Annex No 10 of the FA of 19 Dec 2008 (Adult Protection, Law of Persons
+and Law of Children), in force since 1 Jan 2013 (AS 2011 725; BBl 2006 7001).
+231 Inserted by Annex No 2 to the FA of 26 June 1998, in force since 1 Jan 2000
+(AS 1999 1118; BBl 1996 I 1).
+
+149
+
+220
+
+Code of Obligations
+
 2 Where the local authority has borne such costs, it is subrogated to the
 
 claim held by the person introduced against the agent.
 3 The agent may claim reimbursement of such travel costs from the
 
 principal only up to the maximum amount stipulated in the contract.
-
-215
-
-Amended by Annex No 10 of the FA of 19 Dec 2008 (Adult Protection, Law of Persons
-and Law of Children), in force since 1 Jan 2013 (AS 2011 725; BBl 2006 7001).
-216 Inserted by Annex No 2 to the FA of 26 June 1998, in force since 1 Jan 2000
-(AS 1999 1118; BBl 1996 I 1).
-
-148
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
-
 Art. 406c
 II. Duty to obtain 1 Professional marriage and partnership brokerage activities involving
 a licence
 
 foreign nationals require a licence issued by the authority designated
 by cantonal law and are regulated by that authority.
+
 2 The Federal Council issues the implementing provisions and deter-
 
 mines in particular:
@@ -10429,41 +10761,40 @@ the maximum amount owed to the agent by way of reimbursement for his defraying t
 
 the terms of payment;
 
-5.217 the right of the principal to give written notice of the revocation of his offer to enter into the contract or of his acceptance
+5.232 the right of the principal to give written notice of the revocation of his offer to enter into the contract or of his acceptance
 of the offer without compensation within 14 days;
-6.218 the stipulation that the agent is prohibited from accepting any
+6.233 the stipulation that the agent is prohibited from accepting any
 payment before the 14-day period has expired;
 7.
+
+232
 
 the right of the principal to terminate the contract at any time,
 subject to any liability in damages arising from termination at
 an inopportune juncture.
 
-Art. 406e219
+Amended by No I of the FA of 19 June 2015 (Revision of the right of revocation), in force
+since 1 Jan 2016 (AS 2015 4107; BBl 2014 921 2993).
+233 Amended by No I of the FA of 19 June 2015 (Revision of the right of revocation), in force
+since 1 Jan 2016 (AS 2015 4107; BBl 2014 921 2993).
+
+150
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
+
+Art. 406e234
 D. Entry into
 force, revocation, notice of
 termination
 
 1 The contract does not become binding on the principal until 14 days
+
 after he receives a duplicate signed by both parties. The agent must not
-
-217
-
-Amended by No I of the FA of 19 June 2015 (Revision of the right of revocation), in force
-since 1 Jan 2016 (AS 2015 4107; BBl 2014 921 2993).
-218 Amended by No I of the FA of 19 June 2015 (Revision of the right of revocation), in force
-since 1 Jan 2016 (AS 2015 4107; BBl 2014 921 2993).
-219 Amended by No I of the FA of 19 June 2015 (Revision of the right of revocation), in force
-since 1 Jan 2016 (AS 2015 4107; BBl 2014 921 2993).
-
-149
-
-220
-
-Code of Obligations
-
 accept any payment from the principal before the 14-day period has
 expired.
+
 2 During the period under paragraph 1, the principal may give written
 
 notice of the revocation of his offer to enter into the contract or of his
@@ -10472,8 +10803,8 @@ addition, the provisions on the consequences of revocation (Art. 40f)
 apply mutatis mutandis.
 3 Notice of termination must be done in writing.
 
-Art. 406f220
-E. …
+Art. 406f235
+E. ...
 
 Art. 406g
 F. Information
@@ -10485,10 +10816,11 @@ protection
 must inform the principal of any particular difficulties pertaining to the
 latter’s personal circumstances that might arise in the performance of
 the obligations thereunder.
+
 2 When processing the principal’s personal data, the agent is bound by
 
 a duty of discretion; the provisions of the Federal Act of 19 June
-1992221 on Data Protection are reserved.
+1992236 on Data Protection are reserved.
 Art. 406h
 G. Reduction
 
@@ -10502,29 +10834,31 @@ Art. 407
 A. Letter of
 credit
 
-The provisions governing agency and payment instructions are
-applicable to letters of credit in which the principal instructs the addressee to pay a specified person the sums requested by the latter,
+1 The
+
+provisions governing agency and payment instructions are
+applicable to letters of credit in which the principal instructs the ad-
+
+234
+
+Amended by No I of the FA of 19 June 2015 (Revision of the right of revocation), in force
+since 1 Jan 2016 (AS 2015 4107; BBl 2014 921 2993).
+235 Repealed by No I of the FA of 19 June 2015 (Revision of the right of revocation), with
+effect from 1 Jan 2016 (AS 2015 4107; BBl 2014 921 2993).
+236 SR 235.1
+
+151
+
+220
+
+Code of Obligations
+
+dressee to pay a specified person the sums requested by the latter,
 whether or not a maximum amount is stipulated.
-
-1
-
 2 Where the letter of credit does not stipulate a maximum amount and
 
 obviously disproportionate amounts are requested, the addressee must
 notify the principal and withhold payment pending further instructions.
-
-220
-
-Repealed by No I of the FA of 19 June 2015 (Revision of the right of revocation), with
-effect from 1 Jan 2016 (AS 2015 4107; BBl 2014 921 2993).
-221 SR 235.1
-
-150
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
-
 3 The instruction conveyed by means of a letter of credit is deemed to
 
 have been accepted only where acceptance of a specified amount has
@@ -10541,10 +10875,12 @@ in granting or renewing a loan to a third party in his own name and for
 his own account but on the authorisation of the principal, the principal
 is liable for the payee’s obligation in the same manner as a surety,
 provided that the agent has not exceeded his authority.
+
 2 The principal incurs such liability only where the authorisation was
 
 given in writing.
 Art. 409
+
 II. Incapacity of
 payee to enter
 into a contract
@@ -10579,21 +10915,24 @@ and form
 1 A brokerage contract is a contract whereby the broker is instructed to
 
 alert the principal to an opportunity to conclude a contract or to facilitate the conclusion of a contract in exchange for a fee.
-2 The brokerage contract is generally subject to the provisions governing simple agency contracts.
+2 The brokerage contract is generally subject to the provisions govern-
+
+ing simple agency contracts.
+
+152
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
 
 Art. 413
 B. Broker’s fee
 I. When due
 
 1 The broker’s fee becomes payable as soon as the information he has
+
 given or the intermediary activities he has carried out result in the
 conclusion of the contract.
-
-151
-
-220
-
-Code of Obligations
 
 2 Where the contract is concluded subject to a condition precedent, the
 
@@ -10616,11 +10955,11 @@ Where the broker acts in the interests of a third party in breach of the
 contract or procures a promise of remuneration from such party in
 circumstances tantamount to bad faith, he forfeits his right to a fee and
 to any reimbursement of expenses.
-Art. 416222
+Art. 416237
 
-IV. …
+IV. ...
 
-Art. 417223
+Art. 417238
 V. Excessive
 fees
 
@@ -10633,38 +10972,40 @@ Art. 418
 C. Reservation
 of cantonal law
 
-222
-
 The cantons reserve the right to enact special regulations governing
 stockbrokers, official brokers and employment agencies.
 
+237
+
 Repealed by Annex No 2 to the FA of 26 June 1998, with effect from 1 Jan 2000
 (AS 1999 1118; BBl 1996 I 1).
-223 Amended by No II, Art. 1, No 8 of the FA of 25 June 1971, in force since 1 Jan 1972
+238 Amended by No II, Art. 1, No 8 of the FA of 25 June 1971, in force since 1 Jan 1972
 (AS 1971 1465; BBl 1967 II 241). See also the Final and Transitional Provisions of
 Title X, at the end of this Code.
 
-152
-
-Federal Act on the Amendment of the Swiss Civil Code
+153
 
 220
 
-Section Four:224 The Commercial Agency Contract
+Code of Obligations
+
+Section Four:239 The Commercial Agency Contract
 Art. 418a
 A. General
 I. Definition
 
 1 An agent is a person who undertakes to act on a continuous basis as
+
 an intermediary for one or more principals in facilitating or concluding
 transactions on their behalf and for their account without entering into
-an employment relationship with them.225
+an employment relationship with them.240
+
 2 Unless otherwise agreed in writing, the provisions of this Section
+
 also apply to persons acting as agents by way of secondary occupation.
 The provisions governing del credere, prohibition of competition and
 termination of contracts for good cause may not be excluded to the
 detriment of the agent.
-
 Art. 418b
 II. Applicable
 law
@@ -10672,7 +11013,7 @@ law
 The provisions governing brokerage contracts apply by way of
 supplement to agents acting as intermediaries and those governing
 commissions apply by way of supplement to agents acting as proxies.
-2 …226
+2 ...241
 1
 
 Art. 418c
@@ -10698,28 +11039,28 @@ discretion and
 prohibition of
 competition
 
+239
+
 1 The agent must not exploit or reveal the principal’s trade secrets with
 
 which he has been entrusted or of which he became aware by reason of
 the agency relationship even after the end of the commercial agency
 contract.
 
-224
-
 Inserted by No I of the FA of 4 Feb. 1949, in force since 1. Jan 1950
 (AS 1949 I 802; BBl 1947 III 661). See also the Final and Transitional Provisions of
 Title XIII, at the end of this Code.
-225 Amended by No II Art. 1 No 8 and 9 of the FA of 25 June 1971, in force since 1 Jan 1972
+240 Amended by No II Art. 1 No 8 and 9 of the FA of 25 June 1971, in force since 1 Jan 1972
 (AS 1971 1465; BBl 1967 II 241). See also the Final and Transitional Provisions of
 Title X, at the end of this Code.
-226 Repealed by No 1 let. b of the Annex to the FA of 18 Dec 1987 on Private International
+241 Repealed by No 1 let. b of the Annex to the FA of 18 Dec 1987 on Private International
 Law (IPLA ), with effect from 1 Jan 1989 (AS 1988 1776; BBl 1983 I 263).
 
-153
+154
+
+Federal Act on the Amendment of the Swiss Civil Code
 
 220
-
-Code of Obligations
 
 2 The provisions governing service contracts are applicable mutatis
 
@@ -10737,10 +11078,12 @@ clients exercise or reserve their rights in respect of defective performance by 
 evidence thereof.
 
 2 By contrast, the agent is not considered to be authorised to accept
+
 payments, to grant time limits for payments or to agree other modifications of the contract with clients.
+
 3 Articles 34 and 44 paragraph 3 of the Federal Act of 2 April 1908 on
 
-Insurance Policies227 are reserved.
+Insurance Policies242 are reserved.
 Art. 418f
 D. Obligations of 1 The principal must do everything in his power to enable the agent to
 the principal
@@ -10772,20 +11115,21 @@ or concluded during the agency relationship and, unless otherwise
 agreed in writing, on transactions concluded during the agency relationship by the principal without the agent’s involvement but with
 clients acquired by him for transactions of that kind.
 2 An agent to whom a particular area or clientele has been allocated
+
 exclusively is entitled to the agreed commission or, in the absence of
 such an agreement, the customary commission on all transactions
 concluded during the agency relationship with clients belonging to that
 area or clientele.
 
-227
-
-154
+242
 
 SR 221.229.1
 
-Federal Act on the Amendment of the Swiss Civil Code
+155
 
 220
+
+Code of Obligations
 
 3 Unless otherwise agreed in writing, the entitlement to the commis-
 
@@ -10815,17 +11159,20 @@ d. Statement of
 commission
 
 1 Where the agent is not obliged by written agreement to draw up a
+
 statement of commission, the principal must provide him with a written statement as at each due date indicating the transactions on which
 commission is payable.
 2 On request, the agent must be granted access to the books of account
+
 or supporting documents that are relevant to such statement. The agent
 may not waive this right in advance.
-
 Art. 418l
+
 2. Collection
 commission
 
 1 Unless otherwise provided by agreement or custom, the agent is
+
 entitled to a collection commission on any amounts he collects and
 delivers to the principal in accordance with the latter’s instructions.
 2 At the end of the agency relationship the agent loses his authority to
@@ -10835,17 +11182,17 @@ Art. 418m
 III. Inability to
 work
 
+156
+
 1 The principal is obliged to pay the agent appropriate compensation if,
 
 in breach of his legal or contractual obligations, he is at fault in preventing the agent from earning the volume of commission that was
 agreed or to be expected in the circumstances. Any agreement to the
 contrary is void.
 
-155
+Federal Act on the Amendment of the Swiss Civil Code
 
 220
-
-Code of Obligations
 
 2 Where an agent who is permitted to represent only one principal at a
 
@@ -10879,6 +11226,7 @@ claims that are not yet due, the agent has a special lien on chattels and
 securities that he holds pursuant to the contract and on any payments
 received from clients by virtue of an authority to collect with which he
 has been vested, and this right of lien may not be waived in advance.
+
 2 The lien does not extend to price lists and client lists.
 
 Art. 418p
@@ -10896,24 +11244,24 @@ notice on expiry of that term.
 by both parties on expiry of its duration, it is deemed to have been
 renewed for the same duration subject to a maximum of one year.
 3 Where termination is subject to prior notice, failure by both parties to
-give notice is deemed tacit renewal of the contract.
 
+give notice is deemed tacit renewal of the contract.
 Art. 418q
 II. Notice of
 termination
 1. In general
 
-156
-
 1 Where the commercial agency contract was not concluded for a fixed
+
 term and its duration is not limited by virtue of its purpose, it may be
 terminated by either party during the first year of the contract by
 giving one month’s notice expiring at the end of the following calendar month. Any agreement of a shorter notice period must be done in
 writing.
-
-Federal Act on the Amendment of the Swiss Civil Code
+157
 
 220
+
+Code of Obligations
 
 2 Where the contract has lasted for at least one year, it may be termi-
 
@@ -10981,15 +11329,15 @@ earnings from the agency relationship calculated as the average for the
 last five years or, where shorter, the average over the entire duration of
 the contract.
 
-157
+158
+
+Federal Act on the Amendment of the Swiss Civil Code
 
 220
 
-Code of Obligations
-
 3 No claim exists where the agency relationship has been dissolved for
-a reason attributable to the agent.
 
+a reason attributable to the agent.
 Art. 418v
 V. Duty of
 restitution
@@ -11052,11 +11400,11 @@ him to the same extent from all obligations assumed and to compensate him at the
 
 even if the intended outcome was not achieved.
 
-158
-
-Federal Act on the Amendment of the Swiss Civil Code
+159
 
 220
+
+Code of Obligations
 
 3 Where the agent’s expenses are not reimbursed, he has the right of
 
@@ -11093,9 +11441,10 @@ I. Definition
 commission, buys or sells chattels or securities in his own name but
 for the account of another (the principal).
 2 The provisions governing agency apply to the commission agency
-relationship, unless otherwise provided in this Title.
 
+relationship, unless otherwise provided in this Title.
 Art. 426
+
 II. Obligations of 1 The commission agent must keep the principal informed and in
 the commission
 agent
@@ -11123,11 +11472,12 @@ liable for any damage caused by such omission.
 3 Where there is a risk that the goods for sale on commission will
 
 rapidly deteriorate, the commission agent has the right and, should the
-159
+
+160
+
+Federal Act on the Amendment of the Swiss Civil Code
 
 220
-
-Code of Obligations
 
 interests of the principal so require, the obligation to arrange their sale
 with the assistance of the competent authority of the place where the
@@ -11137,10 +11487,10 @@ Art. 428
 principal
 
 1 Where the commission agent sells goods below the minimum price
+
 instructed, he is liable to the principal for the difference unless he can
-prove that such sale averted loss or damage that the principal would
-otherwise have incurred and that he was unable to seek the principal’s
-instructions in the time available.
+prove that such sale averted damage that the principal would otherwise
+have incurred and that he was unable to seek the principal’s instructions in the time available.
 2 Furthermore, where the commission agent is at fault, he must com-
 
 pensate the principal for any other damage caused by the breach of
@@ -11170,8 +11520,8 @@ Art. 430
 agent is liable for the debtor’s payment or performance of other obligations only to the extent that he has expressly assumed such liability
 or if this is a customary commercial practice at his place of business.
 2 A commission agent who assumes liability for performance by the
-debtor is entitled to special remuneration (del credere commission).
 
+debtor is entitled to special remuneration (del credere commission).
 Art. 431
 III. Rights of the
 commission
@@ -11182,22 +11532,24 @@ agent
 
 expenses and other costs incurred on the principal’s behalf plus interest on all such amounts.
 2 He may also claim remuneration for storage and transport costs,
+
 though not for the wages of his employees.
+
+161
+
+220
+
+Code of Obligations
 
 Art. 432
 2. Commission
 a. Entitlement
 
-160
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
-
 1 The commission agent is entitled to commission on execution of the
 
 transaction or failure to execute it for a reason attributable to the
 principal.
+
 2 In the case of transactions that could not be executed for other rea-
 
 sons, the commission agent is entitled to remuneration for his endeavours only to the extent provided for by local custom.
@@ -11211,11 +11563,11 @@ own account
 
 improperly towards the principal and in particular if he has secured an
 inflated purchase price or a deflated sale price.
-
 2 Moreover, in both these cases the principal has the right to take
 
 action against the commission agent himself as buyer or seller.
 Art. 434
+
 3. Special lien
 
 The commission agent has a special lien in respect of the goods on
@@ -11231,13 +11583,17 @@ withdrawn and the principal fails to take them back or otherwise
 dispose of them within a reasonable time, the commission agent may
 apply to the competent authority at the place where the goods are
 located to arrange to have them sold at auction.
+
 2 The auction may be ordered without first hearing the principal if
+
 neither he nor a representative is present at that location.
+
 3 However, official notice must be served on the principal before the
 
 auction is held, unless the goods in question are susceptible to rapid
 deterioration.
 Art. 436
+
 5. Agent acting
 for his own
 account
@@ -11255,13 +11611,14 @@ capacity as buyer, to purchase the goods he is instructed to sell.
 or market price that applied at the time the instruction was executed
 and is entitled to both the usual commission and reimbursement of the
 expenses normally incurred in commission business.
-3 In other respects the transaction is treated as a contract of sale.
 
-161
+162
+
+Federal Act on the Amendment of the Swiss Civil Code
 
 220
 
-Code of Obligations
+3 In other respects the transaction is treated as a contract of sale.
 
 Art. 437
 b. Presumption
@@ -11302,6 +11659,7 @@ payment (freight charge).
 
 The provisions governing agency apply to contracts of carriage
 unless otherwise provided in this Title.
+
 2
 
 Art. 441
@@ -11323,19 +11681,19 @@ Art. 442
 2. Packaging
 
 1 The consignor ensures that the goods are properly packaged.
-2 He is liable for the consequences of defects in packaging that are not
 
-externally apparent.
-
-162
-
-Federal Act on the Amendment of the Swiss Civil Code
+163
 
 220
 
-3 By contrast, the carrier is liable for the consequences of defects that
-were externally apparent if he accepted the goods without reservation.
+Code of Obligations
 
+2 He is liable for the consequences of defects in packaging that are not
+
+externally apparent.
+3 By contrast, the carrier is liable for the consequences of defects that
+
+were externally apparent if he accepted the goods without reservation.
 Art. 443
 3. Power of
 disposal over
@@ -11402,23 +11760,21 @@ delay arrange for official confirmation of that fact and may arrange for
 the sale of the goods in the same manner as when delivery is not
 possible.
 
-2 Where possible, the interested parties must be informed that such
+164
 
-sale has been ordered.
-
-163
+Federal Act on the Amendment of the Swiss Civil Code
 
 220
 
-Code of Obligations
+2 Where possible, the interested parties must be informed that such
 
+sale has been ordered.
 Art. 446
 c. Liability
 
 When exercising the rights conferred on him with regard to the handling of the goods, the carrier must safeguard the interests of their
 owner to the best of his ability and is liable in damages for any fault on
 his part.
-Art. 447
 
 2. Liability of
 the carrier
@@ -11428,14 +11784,15 @@ the goods
 
 1 If the goods are lost or destroyed, the carrier must compensate their
 
+Art. 447
 full value unless he can prove that the loss or destruction resulted from
 the nature of the goods or through the fault of the consignor or the
 consignee or occurred as a result of instructions given by either or of
 circumstances which could not have been prevented even by the diligence of a prudent carrier.
+
 2 The consignor is deemed to be at fault if he fails to inform the carrier
 
 of any especially valuable freight goods.
-
 3 Agreements stipulating an interest in excess of the full value of the
 
 goods or an amount of compensation lower than their full value are
@@ -11454,7 +11811,6 @@ goods.
 
 exceed those for total loss.
 Art. 449
-
 c. Liability for
 sub-contractors
 
@@ -11470,19 +11826,20 @@ notification
 The carrier must notify the consignee immediately on arrival of the
 goods.
 
-Art. 451
-4. Lien
-
-164
-
-Federal Act on the Amendment of the Swiss Civil Code
+165
 
 220
+
+Code of Obligations
+
+Art. 451
+4. Lien
 
 1 Where the consignee disputes claims attaching to the goods, he may
 
 demand delivery only if the disputed amount is deposited with the
 court.
+
 2 The deposited amount replaces the goods with regard to the carrier’s
 
 lien.
@@ -11499,33 +11856,41 @@ deliberate deceit or gross negligence.
 nally apparent where such damage is discovered within the time in
 which, in the circumstances, the consignee was able or might reasonably be expected to inspect the goods, provided he notifies the carrier
 immediately on discovering such damage.
-
 3 However, such notification must be given no later than eight days
-after delivery.
 
+after delivery.
 Art. 453
 6. Procedure
 
 1 In any dispute, the competent authority at the place where the goods
+
 are located may, at the request of either party, order that the goods be
 deposited with a third party or, where necessary, sold after their condition has been established.
-2 The sale may be forestalled by satisfying all claims allegedly attaching to the goods or by depositing the amount of such claims with the
-court.
+2 The sale may be forestalled by satisfying all claims allegedly attach-
 
+ing to the goods or by depositing the amount of such claims with the
+court.
 Art. 454
-7. Time limits on 1 Actions for damages against the carrier become time-barred one year
+7. Prescription of 1 Actions for damages against the carrier prescribe one year after the
 actions for
 damages
-after the scheduled delivery date in the case of destruction, loss or
+scheduled delivery date in the case of destruction, loss or delay and
 
-delay and one year after the date on which the goods were delivered to
-the consignee in the case of damage.
+one year after the date on which the goods were delivered to the consignee in the case of damage.
 2 The consignee and the consignor may always assert their claims
+
 against the carrier by way of defence, provided that objections are
 lodged within one year and that the claim is not extinguished by acceptance of the goods.
 3 The above does not apply to cases of malice or gross negligence on
 
 the part of the carrier.
+
+166
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
+
 Art. 455
 C. State-owned
 and licensed
@@ -11534,20 +11899,15 @@ carriers
 1 Carriers operating under state licence are not empowered to exclude
 
 or restrict in advance the application of the provisions governing the
-165
-
-220
-
-Code of Obligations
-
 carrier’s liability to their own benefit by means of special agreement or
 regulations governing their operations.
+
 2 However, the parties may derogate contractually from said provi-
 
 sions to the extent permitted by this Title.
 3 The special provisions governing contracts for the carriage of goods
 
-by providers of postal services, the railways and steamers are unaffected.228
+by providers of postal services, the railways and steamers are unaffected.243
 Art. 456
 D. Use of state
 transport
@@ -11587,25 +11947,26 @@ conferral
 granted the authority to conduct operations and to sign per procuration
 on behalf of a trading, manufacturing or other commercial business by
 its owner.
+
 2 The owner of the business must give notice of the granting of the
 
 power of attorney for entry in the commercial register but is bound by
 the actions of the registered attorney even before it is entered.
-3 The granting of authority to conduct other kinds of business or trans-
 
-actions also requires entry of the attorney in the commercial register.
-
-228
-
-166
+243
 
 Amended by Annex No II 2 of the Postal Services Act of 17 Dec 2010, in
 force since 1 Oct. 2012 (AS 2012 4993; BBl 2009 5181).
 
-Federal Act on the Amendment of the Swiss Civil Code
+167
 
 220
 
+Code of Obligations
+
+3 The granting of authority to conduct other kinds of business or trans-
+
+actions also requires entry of the attorney in the commercial register.
 Art. 459
 II. Scope of
 authority
@@ -11616,20 +11977,19 @@ deemed authorised to commit the owner of the business by signing
 bills of exchange and to carry out on his behalf all types of transaction
 that fall within the scope of the commercial operations and business
 affairs of the owner.
-
 2 The registered attorney is not authorised to alienate or encumber
-immovable property unless expressly vested with such powers.
 
+immovable property unless expressly vested with such powers.
 Art. 460
 III. Restrictions
 
 1 The registered power of attorney may be limited to the business
+
 affairs of a specific branch.
 2 It may be conferred on two or more persons collectively (joint power
 
 of attorney) such that the signature of one attorney is not binding on
 the principal unless others participate in the transaction as prescribed.
-
 3 Other limitations of authority have no legal effect on bona fide third
 
 parties.
@@ -11640,9 +12000,9 @@ IV. Withdrawal
 
 commercial register, even where no entry was made of its conferral.
 2 As long as such withdrawal has not been registered and published,
+
 the registered power of attorney remains in force as against bona fide
 third parties.
-
 Art. 462
 B. Other forms
 of commercial
@@ -11656,31 +12016,34 @@ on behalf of the business without granting that person a registered
 power of attorney, the agency authority of the representative extends
 to all activities that fall within the normal scope of the commercial
 operations of the business or are normally connected with the transactions in question.
-2 However, a commercial agent is not authorised to sign bills of exchange, take out loans or conduct litigation unless expressly granted
+
+2 However, a commercial agent is not authorised to sign bills of ex-
+
+change, take out loans or conduct litigation unless expressly granted
 such powers.
 
-167
+168
+
+Federal Act on the Amendment of the Swiss Civil Code
 
 220
 
-Code of Obligations
-
-Art. 463229
-C. …
+Art. 463244
+C. ...
 
 Art. 464
 D. Prohibition of
 competition
 
 1 A registered attorney or commercial agent appointed to manage the
+
 affairs of the business as a whole or employed by the owner of the
 business may not without the owner’s consent engage in transactions
 for his own account or that of a third party in the economic sectors in
-which the owner himself is active.230
+which the owner himself is active.245
 2 In the event of any violation of this provision, the owner of the
 
-business may seek compensation for the resultant loss or damage and
-appropriate the relevant transactions for his own account.
+business may seek compensation for the resultant damage and appropriate the relevant transactions for his own account.
 Art. 465
 E. Extinction of
 power of
@@ -11693,7 +12056,7 @@ agency
 
 agent may be revoked at any time without prejudice to rights accruing
 to the parties concerned under any existing individual contract of
-employment, partnership agreement, agency agreement or the like.231
+employment, partnership agreement, agency agreement or the like.246
 
 2 The death or incapacity of the owner of the business does not extin-
 
@@ -11714,27 +12077,29 @@ I. Relations
 between
 principal and
 payee
-229
 
 1 Where the purpose of the payment instruction is to redeem a debt
+
 owed by the principal to the payee, the debt is redeemed only once the
 agent has made the transfer.
+
+244
 
 Repealed by No II Art. 6 No 1 of the FA of 25 June 1971, with effect from 1 Jan 1972
 (AS 1971 1465; BBl 1967 II 241). See also the Final and Transitional Provisions of
 Title X, at the end of this Code.
-230 Amended by No II Art. 1 No 10 of the FA of 25 June 1971, in force since 1 Jan 1972
+245 Amended by No II Art. 1 No 10 of the FA of 25 June 1971, in force since 1 Jan 1972
 (AS 1971 1465; BBl 1967 II 241). See also the Final and Transitional Provisions of
 Title X, at the end of this Code.
-231 Amended by No II Art. 1 No 11 of the FA of 25 June 1971, in force since 1 Jan 1972
+246 Amended by No II Art. 1 No 11 of the FA of 25 June 1971, in force since 1 Jan 1972
 (AS 1971 1465; BBl 1967 II 241). See also the Final and Transitional Provisions of
 Title X, at the end of this Code.
 
-168
-
-Federal Act on the Amendment of the Swiss Civil Code
+169
 
 220
+
+Code of Obligations
 
 2 However, where the payee has accepted a payment instruction, he
 
@@ -11758,8 +12123,8 @@ his relationship with the principal.
 the payment instruction, provided that in doing so his own position is
 in no way prejudiced.
 3 Even in this case the agent is not obliged to declare his acceptance
-
 prior to payment, unless otherwise agreed with the principal.
+
 Art. 469
 III. Duty to
 notify nonpayment
@@ -11767,12 +12132,12 @@ notify nonpayment
 Where the agent refuses to make the payment called for by the payee
 or declares in advance that he will not make it, the payee must notify
 the principal immediately in order to avoid liability in damages.
+Art. 470
 
 C. Revocation
 
 1 The principal may revoke the payment instruction as against the
 
-Art. 470
 payee unless he issued it in order to redeem a debt to the payee or
 otherwise in favour of the latter.
 
@@ -11782,19 +12147,21 @@ notified the payee of his acceptance.
 2bis Unless the regulations of a payment system provide otherwise, a
 
 payment instruction in a cashless transaction becomes irrevocable as
-soon as the transfer amount is debited from the principal's account.232
-3 In the event of bankruptcy proceedings against the principal, payment instructions that have not yet been accepted are deemed revoked.
+soon as the transfer amount is debited from the principal's account.247
+3 In the event of bankruptcy proceedings against the principal, pay-
 
-232
+ment instructions that have not yet been accepted are deemed revoked.
+
+247
+
+170
 
 Inserted by Annex No 3 of the Uncertificated Securities Act of 3 Oct. 2008, in force since
 1 Oct. 2009 (AS 2009 3577; BBl 2006 9315).
 
-169
+Federal Act on the Amendment of the Swiss Civil Code
 
 220
-
-Code of Obligations
 
 Art. 471
 D. Payment
@@ -11832,10 +12199,9 @@ II. Obligations of 1 The bailor must reimburse the bailee for expenses incurred 
 
 formance of the contract.
 
-2 He is liable to the bailee for loss or damage caused by the bailment
+2 He is liable to the bailee for damage caused by the bailment unless he
 
-unless he can prove that such loss or damage occurred through no fault
-of his own.
+can prove that such damage occurred through no fault of his own.
 Art. 474
 
 III. Obligations
@@ -11846,10 +12212,12 @@ use
 1 The bailee may not use the deposited chattel without the bailor’s
 
 consent.
+
 2 If he does, he must pay the bailor adequate compensation and is
 
 liable for any chance occurrence unless he can prove that such occurrence would have affected the chattel in any event.
 Art. 475
+
 2. Return
 a. Rights of the
 bailor
@@ -11861,16 +12229,15 @@ bailment.
 2 However, the bailor must reimburse the bailee for expenses incurred
 
 with a view to bailment over the agreed term.
-
-170
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
-
 Art. 476
 b. Rights of the
 bailee
+
+171
+
+220
+
+Code of Obligations
 
 1 The bailee may return the bailed chattel before expiry of the stipulat-
 
@@ -11923,17 +12290,16 @@ the bailee.
 2 A tacit agreement is presumed if the sum of money was unsealed and
 
 open when deposited.
-
 3 Where other fungibles or securities are deposited in bailment, the
 
 bailee has power to dispose of them only if expressly authorised so to
 do by the bailor.
 
-171
+172
+
+Federal Act on the Amendment of the Swiss Civil Code
 
 220
-
-Code of Obligations
 
 Art. 482
 C. Warehousing
@@ -11943,9 +12309,12 @@ documents of
 title to goods
 
 1 A warehouse keeper who publicly offers warehousing services may
+
 apply to the competent authority for the right to issue documents of
 title to the goods kept in storage.
+
 2 These documents of title to goods are securities that confer the right
+
 to take delivery of the goods stored.
 3 They may be made out to a named person, to order or to bearer.
 
@@ -11994,23 +12363,23 @@ actual storage of the goods (freight charges, customs duties, repairs).
 house fee is payable in arrears for every three months of storage and in
 any event whenever all or some of the goods are reclaimed.
 3 The warehouse keeper’s claims are secured by a lien on the goods,
+
 provided he remains in possession of the goods or may dispose of
 them by means of a document of title to goods.
-
 Art. 486
+
 V. Return of the
 goods
-
-172
 
 1 The warehouse keeper has the same obligation to return the goods as
 
 an ordinary bailee, except that he remains bound to observe the contractual storage duration even where an ordinary bailee would be
 entitled to return them sooner owing to unforeseen circumstances.
-
-Federal Act on the Amendment of the Swiss Civil Code
+173
 
 220
+
+Code of Obligations
 
 2 Where a document of title to goods has been issued, the warehouse
 
@@ -12026,9 +12395,9 @@ and scope
 1 Innkeepers and hoteliers who provide accommodation for persons
 
 not known to them are liable for any damage, destruction or misappropriation of personal effects brought onto the premises by their guests
-unless they can prove that such loss or damage is attributable to the
-guest himself or to his visitors, companions or staff or to force majeure
-or to the nature of the objects in question.
+unless they can prove that such damage is attributable to the guest
+himself or to his visitors, companions or staff or to force majeure or to
+the nature of the objects in question.
 2 However, the liability for personal effects brought onto the premises
 
 by guests is subject to an upper limit of 1,000 francs for each guest
@@ -12054,9 +12423,9 @@ Art. 489
 3. End of
 liability
 
-1 The guest’s claims are forfeited if he fails to report any loss or dam-
+1 The guest’s claims are forfeited if he fails to report any damage to
 
-age to the innkeeper or hotelier immediately.
+the innkeeper or hotelier immediately.
 
 2 The innkeeper or hotelier may not exempt himself from liability by
 
@@ -12071,29 +12440,32 @@ stable owners
 
 propriation of animals, vehicles and their appurtenances entrusted to or
 otherwise received by them or by their staff unless they can prove that
-such loss or damage is attributable to the bailor or his visitors, companions or staff or to force majeure or to the nature of the animals or
-objects deposited.
+such damage is attributable to the bailor or his visitors, companions or
+staff or to force majeure or to the nature of the animals or objects
+deposited.
 2 However, liability for animals, vehicles and appurtenances accom-
 
 modated in stables is subject to a maximum of 1,000 francs for each
 bailor where no fault can be ascribed to the stable owner or his staff.
-173
+174
+
+Federal Act on the Amendment of the Swiss Civil Code
 
 220
-
-Code of Obligations
 
 Art. 491
 III. Lien
 
 1 Innkeepers, hoteliers and stable owners have a lien on the animals
+
 and objects brought onto their premises as security for their claims in
 connection with accommodation and storage.
+
 2 The provisions governing the landlord’s or lessor’s right of lien apply
 
 mutatis mutandis.
 
-Title Twenty:233 The Contract of Surety
+Title Twenty:248 The Contract of Surety
 Art. 492
 A. Requirements
 I. Definition
@@ -12118,12 +12490,13 @@ commitment. The same applies to any person who stands surety for
 performance of an obligation that is time-barred for the principal
 debtor.
 4 Unless the law provides otherwise, the surety may not waive in
-advance the rights conferred on him under this Title.
 
+advance the rights conferred on him under this Title.
 Art. 493
 II. Form
 
 1 The contract of surety is valid only where the surety makes a written
+
 declaration and indicates in the surety bond the maximum amount for
 which he is liable.
 2 Where the surety is a natural person, his declaration must additional-
@@ -12135,26 +12508,28 @@ for the surety to indicate the amount for which he is liable and the
 existence of joint and several liability, if any, in his own hand in the
 surety bond itself.
 
-233
-
-174
+248
 
 Amended by No 1 of the FA of 10 Dec 1941, in force since 1 July 1942
 (AS 58 279 644; BBl 1939 II 841). See also the Transitional provisions for this Title at the
 end of this Code.
 
-Federal Act on the Amendment of the Swiss Civil Code
+175
 
 220
 
-3 Contracts of surety in favour of the Confederation or its public institutions or in favour of a canton for the performance of public law
+Code of Obligations
+
+3 Contracts of surety in favour of the Confederation or its public insti-
+
+tutions or in favour of a canton for the performance of public law
 obligations, such as customs duties, taxes and the like, and for freight
 charges merely require the written declaration of the surety and an
 indication in the surety bond itself of the amount for which he is liable.
 4 Where the total liability is divided into smaller amounts in order to
+
 circumvent the formal requirement of a public deed, the formal requirements for contracts of surety for such partial amounts are the
 same as those prescribed for the total.
-
 The sole formal requirement for subsequent amendments to the
 surety, except where the total liability is increased or the surety is
 transformed from a simple surety into a joint and several surety, is that
@@ -12171,8 +12546,8 @@ surety and the promise to stand surety for the contracting party or a
 third party. The parties may agree in writing to limit the surety’s
 liability to that portion of the principal obligation that is satisfied first.
 7 The Federal Council may cap the fee payable for drawing up the
-surety bond as a public deed.
 
+surety bond as a public deed.
 Art. 494
 III. Spouse’s
 consent
@@ -12181,33 +12556,34 @@ consent
 
 consent of his spouse given in advance or at the latest simultaneously,
 unless the spouses are separated by court judgment.
-2 … 234
+2 ... 249
 3 The spouse’s consent to subsequent amendments of a contract of
+
 surety is required only where the total liability is to be increased or a
 simple surety is to be transformed into a joint and several surety, or
 where the effect of the amendment is to diminish the level of security
 substantially.
-4 The same applies mutatis mutandis to registered partners.235
+4 The same applies mutatis mutandis to registered partners.250
 
-234
+249
 
 Repealed by No I of the FA of 17 June 2005 (Sureties. Spouse’s consent), with effect from
 1 Dec 2005 (AS 2005 5097; BBl 2004 4955 4965).
-235 Amended by Annex No 11 to the Same-Sex Partnership Act of 18 June 2004, in force
+250 Amended by Annex No 11 to the Same-Sex Partnership Act of 18 June 2004, in force
 since 1 Jan 2007 (AS 2005 5685; BBl 2003 1288).
 
-175
+176
+
+Federal Act on the Amendment of the Swiss Civil Code
 
 220
 
-Code of Obligations
-
 Art. 495
 B. Substance
-1 The creditor may resort to a simple surety only if, after the surety
+1 The creditor may resort to a simple surety only if, after the surety was
 I. Particularities
-of different types was provided, the debtor is declared bankrupt or obtains a debt restrucof surety
-turing moratorium, or is the object of debt enforcement proceedings
+of different types provided, the debtor is declared bankrupt or obtains a debt restructurof surety
+ing moratorium, or is the object of debt enforcement proceedings
 1. Simple surety
 
 instigated with due diligence by the creditor which have resulted in the
@@ -12215,13 +12591,16 @@ issue of a definitive certificate of loss, or has relocated his domicile
 abroad and can no longer be sued in Switzerland, or legal action
 against him in foreign courts has been substantially impeded as a result
 of such relocation.
+
 2 Where the claim is secured by pledges, a simple surety may require
 
 that the creditor satisfy his claim first from such pledges, provided the
 debtor has not been declared bankrupt or obtained a debt restructuring
 moratorium.
 
-3 Where the surety has undertaken solely to cover any shortfall suffered by the creditor (indemnity bond), he may not be sued unless a
+3 Where the surety has undertaken solely to cover any shortfall suf-
+
+fered by the creditor (indemnity bond), he may not be sued unless a
 definitive certificate of loss has been issued against the principal
 debtor or the latter has relocated his domicile abroad and can no longer
 be sued in Switzerland, or legal action against him in foreign courts
@@ -12244,8 +12623,9 @@ his debt payments and has been issued with payment reminders to no
 avail or is manifestly insolvent.
 2 The creditor may resort to the surety before realising pledged chattels
 
-and claims only to the extent that these are deemed by the court unlikely to cover the debt or where such sequence was agreed or where
-the debtor has been declared bankrupt or obtained a debt restructuring
+and debts only to the extent that these are deemed by the court unlikely
+to cover the debt or where such sequence was agreed or where the
+debtor has been declared bankrupt or obtained a debt restructuring
 moratorium.
 Art. 497
 
@@ -12259,11 +12639,11 @@ as collateral surety for the shares of the others.
 2 Where they have assumed joint and several liability by agreement
 
 with the principal debtor or among themselves, each of them is liable
-176
-
-Federal Act on the Amendment of the Swiss Civil Code
+177
 
 220
+
+Code of Obligations
 
 for the whole obligation. However, a co-surety may refuse to pay more
 than his share where debt enforcement proceedings have not been
@@ -12284,11 +12664,11 @@ last case the court may also, on grounds of equity, simply adjudicate
 that the surety’s liability be reduced by an appropriate amount.
 
 4 Where several persons have independently agreed to stand surety for
+
 the same principal obligation, each of them is liable for the whole
 amount of his own commitment. However, unless otherwise agreed, a
 surety who pays such amount has a right of recourse against the others
 for their respective shares.
-
 Art. 498
 4. Collateral
 surety and
@@ -12300,8 +12680,8 @@ of the obligation assumed by the primary surety is liable together with
 the latter in the same way as a simple surety is liable with the principal
 debtor.
 2 A counter-surety stands surety for the right of recourse against the
-debtor accruing to the primary surety who honours his commitment.
 
+debtor accruing to the primary surety who honours his commitment.
 Art. 499
 II. Common
 provisions
@@ -12312,7 +12692,10 @@ creditor
 a. Scope of
 liability
 
+178
+
 1 In all cases, the surety’s liability is limited to the maximum amount
+
 indicated in the surety bond.
 2 Unless otherwise agreed, he is liable up to this limit for:
 
@@ -12328,11 +12711,10 @@ agreed;
 the costs of debt enforcement proceedings and legal action
 brought against the principal debtor, provided that the surety
 was given timely opportunity to avoid them by satisfying the
-177
+
+Federal Act on the Amendment of the Swiss Civil Code
 
 220
-
-Code of Obligations
 
 creditor, and, where applicable, for the costs of delivering
 pledges and transferring liens;
@@ -12391,11 +12773,11 @@ notice.
 or restricted by foreign legislation, such as by provisions relating to
 clearing systems or a ban on currency transfers, a surety resident in
 
-178
-
-Federal Act on the Amendment of the Swiss Civil Code
+179
 
 220
+
+Code of Obligations
 
 Switzerland may also rely on such legislation unless he has waived
 this defence.
@@ -12439,24 +12821,24 @@ amount are unaffected.
 official and civil service obligations, the creditor is liable to the surety
 if, as a result of his failure to supervise the employee as required or to
 act with the diligence that could reasonably be expected of him, the
-obligation arose or increased to an extent that it would not have otherwise reached.236
+obligation arose or increased to an extent that it would not have otherwise reached.251
 3 On being satisfied by the surety, the creditor is required to furnish
 
 him with such documents and information as are required to exercise
 his rights. The creditor must also release to him the liens and other
 securities furnished when the contract of surety was concluded or
 subsequently obtained from the principal debtor for the specific purpose of securing the claim under surety or must take the requisite
-236
+251
+
+180
 
 Amended by No II Art. 1 No 12 of the FA of 25 June 1971, in force since 1 Jan 1972
 (AS 1971 1465; BBl 1967 II 241). See also the Final and Transitional Provisions of
 Title X, at the end of this Code.
 
-179
+Federal Act on the Amendment of the Swiss Civil Code
 
 220
-
-Code of Obligations
 
 measures to facilitate their transfer. This does not apply to liens and
 rights of pledge held by the creditor in relation to other claims where
@@ -12513,11 +12895,11 @@ himself learns of it.
 claims against the surety to the extent of any damage to the latter
 resulting from such failure.
 
-180
-
-Federal Act on the Amendment of the Swiss Civil Code
+181
 
 220
+
+Code of Obligations
 
 Art. 506
 2. Relationship
@@ -12575,9 +12957,9 @@ tween the surety and the principal debtor are reserved.
 of the pledge pays voluntarily, he may only have recourse against the
 surety for such payment where an agreement to this effect was reached
 between the pledgor and the surety or the pledge was given subsequently by a third party.
-5 The limitation period for the surety’s right of recourse commences on
+5 The prescriptive period for the surety’s right of recourse commences
 
-satisfaction of the creditor by the surety.
+on satisfaction of the creditor by the surety.
 6 The surety has no right of recourse against the principal debtor for
 
 payment of any obligation that is not actionable or not binding on the
@@ -12586,11 +12968,11 @@ However, if he has assumed liability for a time-barred obligation at the
 behest of the principal debtor, the latter is liable to him pursuant to the
 provisions governing agency.
 
-181
+182
+
+Federal Act on the Amendment of the Swiss Civil Code
 
 220
-
-Code of Obligations
 
 Art. 508
 bb. Surety’s duty 1 Where the surety pays the principal obligation in full or in part, he
@@ -12603,8 +12985,9 @@ must notify the principal debtor.
 was not and could not be expected to be aware of the surety’s payment, the surety forfeits his right of recourse against the principal
 debtor.
 
-3 This does not affect any claim against the creditor for unjust enrichment.
+3 This does not affect any claim against the creditor for unjust enrich-
 
+ment.
 Art. 509
 C. Termination
 1 The surety is released as soon as the principal obligation is extinof the contract of
@@ -12626,7 +13009,9 @@ recurrent obligations.
 
 surety even where a longer duration was agreed for the contract of
 surety, unless the surety has previously extended the contract or replaced it with a new one.
-5 The contract of surety may be extended by means of a written declaration by the surety for an additional period of no more than ten years.
+5 The contract of surety may be extended by means of a written decla-
+
+ration by the surety for an additional period of no more than ten years.
 However, the written declaration is valid only if done no earlier than
 one year before the contract expires.
 6 Where the principal obligation becomes payable less than two years
@@ -12642,16 +13027,15 @@ II. Fixed-term
 contract of
 surety; revocation
 
-182
-
 1 A contract of surety for a future obligation may be revoked by the
 
 surety at any time by means of a written declaration to the creditor,
 provided that the obligation has not yet arisen, where the principal
-
-Federal Act on the Amendment of the Swiss Civil Code
+183
 
 220
+
+Code of Obligations
 
 debtor’s financial situation has substantially deteriorated since the
 contract was concluded or where it subsequently transpires that his
@@ -12659,7 +13043,9 @@ financial situation is substantially worse than the surety had in good
 faith assumed. Contracts of surety for the performance of official and
 civil service obligations may no longer be revoked once the official or
 civil service relationship has come into being.
-2 The surety is liable to compensate the creditor for any damage resulting from the fact that he relied in good faith on the contract of surety.
+2 The surety is liable to compensate the creditor for any damage result-
+
+ing from the fact that he relied in good faith on the contract of surety.
 3 Where a contract of surety is concluded for a fixed term, the surety’s
 
 liability is extinguished if the creditor fails to assert his claim at law
@@ -12691,6 +13077,7 @@ surety was concluded, the surety has the right to request that the creditor serv
 accordance with para. 1.
 
 3 The surety is released if the creditor does not comply with such
+
 request.
 
 Art. 512
@@ -12699,8 +13086,11 @@ surety for
 official and civil
 service obligations
 
-1 A contract of surety for the performance of official obligations concluded for an indefinite term may be terminated subject to one year’s
+1 A contract of surety for the performance of official obligations con-
+
+cluded for an indefinite term may be terminated subject to one year’s
 notice expiring at the end of a term of office.
+
 2 Where there is no fixed term of office, the surety may terminate the
 
 contract by giving one year’s notice expiring at the end of a four-year
@@ -12709,11 +13099,11 @@ period commencing when the office was taken up.
 
 tions for an indefinite term has the same right to give notice of termi-
 
-183
+184
+
+Federal Act on the Amendment of the Swiss Civil Code
 
 220
-
-Code of Obligations
 
 nation as under an open-ended contract of surety for official obligations.
 4 Agreements to the contrary are unaffected.
@@ -12737,6 +13127,7 @@ payment
 
 bettor to cover the sum gambled or bet may not be enforced even
 following delivery of the instrument, subject to the rights that securities confer on bona fide third parties.
+
 2 A voluntary payment may be reclaimed only where the intended
 
 gambling or betting activity could not take place as a result of chance
@@ -12755,14 +13146,12 @@ claim.
 
 Switzerland unless the competent Swiss authority has authorised the
 sale of tickets.
-Art. 515a237
+Art. 515a252
 D. Gambling in
 casinos, loans
 from casinos
 
-237
-
-184
+252
 
 Games of chance in casinos give rise to claims where they take place
 in a casino licensed by the competent authority.
@@ -12770,14 +13159,17 @@ in a casino licensed by the competent authority.
 Inserted by Annex No 5 to the Gambling Act of 18 Dec 1998, in force since 1 April 2000
 (AS 2000 677; BBl 1997 III 145).
 
-Federal Act on the Amendment of the Swiss Civil Code
+185
 
 220
 
-Title Twenty-Two: The Life Annuity Contract and the
-Lifetime Maintenance Agreement
+Code of Obligations
+
+Title Twenty-Two: Life Annuity and the Lifetime
+Maintenance Agreements
 Art. 516
 A. Life annuity
+agreement
 I. Nature
 
 1 A life annuity may be created for the lifetime of the annuitant, the
@@ -12793,8 +13185,7 @@ Art. 517
 II. Formal
 requirement
 
-The life annuity contract is valid only if done in writing.
-Art. 518
+The life annuity agreement is valid only if done in writing.
 
 III. Rights of the
 annuitant
@@ -12803,6 +13194,7 @@ entitlement
 
 1 Unless otherwise agreed, the life annuity is payable every six months
 
+Art. 518
 in advance.
 
 2 If the person on whom the life annuity is settled dies before the end
@@ -12816,8 +13208,8 @@ entitlements by bringing a capital claim for the amount that would be
 required at the time the grantor is declared bankrupt to establish an
 equivalent contract of annuity with a reputable annuity institution.
 Art. 519
-2. Assignment238 1 Unless otherwise agreed, the life annuitant may assign his rights.
-2 …239
+2. Assignment253 1 Unless otherwise agreed, the life annuitant may assign his rights.
+2 ...254
 
 Art. 520
 IV. Life
@@ -12825,24 +13217,24 @@ annuities under
 the law governing insurance
 policies
 
-The provisions of this Code governing life annuity contracts do not
-apply to life annuity contracts subject to the Federal Act of 2 April
-1908240 on Insurance Policies, with the exception of the provision
-governing withdrawal of annuity entitlements.
+253
 
-238
+The provisions of this Code governing life annuity agreements do not
+apply to life annuity agreements subject to the Federal Act of 2 April
+1908255 on Insurance Policies, with the exception of the provision
+governing withdrawal of annuity entitlements.
 
 Amended by Annex No 6 to the FA of 16 Dec 1994, in force since 1 Jan 1997
 (AS 1995 1227; BBl 1991 III 1).
-239 Repealed by Annex No 6 to the FA of 16 Dec 1994, with effect from 1 Jan 1997
+254 Repealed by Annex No 6 to the FA of 16 Dec 1994, with effect from 1 Jan 1997
 (AS 1995 1227; BBl 1991 III 1).
-240 SR 221.229.1
+255 SR 221.229.1
 
-185
+186
+
+Federal Act on the Amendment of the Swiss Civil Code
 
 220
-
-Code of Obligations
 
 Art. 521
 B. Lifetime
@@ -12850,11 +13242,14 @@ maintenance
 agreement
 I. Definition
 
-1 A lifetime maintenance agreement is a contract in which the beneficiary undertakes to transfer an estate or individual assets to the settlor
+1 A lifetime maintenance agreement is a contract in which the benefi-
+
+ciary undertakes to transfer an estate or individual assets to the settlor
 in return for an undertaking to provide maintenance and care for his
 lifetime.
-2 If the settlor is appointed heir to the beneficiary, the entire relationship is subject to the provisions governing contracts of succession.
+2 If the settlor is appointed heir to the beneficiary, the entire relation-
 
+ship is subject to the provisions governing contracts of succession.
 Art. 522
 II. Conclusion
 1. Form
@@ -12862,22 +13257,20 @@ II. Conclusion
 1 The lifetime maintenance agreement must be done in the same form
 
 as a contract of succession, even where it does not involve the designation of an heir.
-2 However, where it is concluded with a licensed care home on condi-
+2 However, where it is concluded with a licensed care home on conditions approved by the competent authority, written form is sufficient.
 
-tions approved by the competent authority, written form is sufficient.
 Art. 523
-
 2. Security
 
 A beneficiary who transfers land to the other party retains a statutory
 lien on the property as security for his claims in the same manner as a
 seller.
+Art. 524
 
 III. Content
 
 1 The beneficiary becomes part of the settlor’s household and the
 
-Art. 524
 settlor is obliged to provide him such benefits as he might reasonably
 expect to receive in the light of the value of the assets transferred and
 his previous standard of living.
@@ -12887,9 +13280,9 @@ accommodation and maintenance and, in the event of his illness, with
 the necessary care and medical treatment.
 
 3 Subject to approval by the competent authority, care homes may
+
 adopt house rules whereby such benefits are incorporated as generally
 binding contractual terms.
-
 Art. 525
 IV. Challenge
 and reduction
@@ -12904,11 +13297,11 @@ maintain such persons, with any such maintenance being brought into
 account against the benefits owed to the beneficiary under the lifetime
 maintenance agreement.
 
-186
-
-Federal Act on the Amendment of the Swiss Civil Code
+187
 
 220
+
+Code of Obligations
 
 3 Actions in abatement by heirs and legal challenges by creditors are
 
@@ -12923,10 +13316,11 @@ party at any time subject to six months’ notice, where according to the
 agreement the performance of one party is substantially greater in
 value than that of the other and the party benefiting from such imbalance cannot show that the other intended it as a gift.
 2 The decisive criterion here is the relation between the capital and the
+
 life annuity according to the principles applied by any reputable annuity institution.
 3 Performance already rendered at the time of termination is returned
-after its capitalised value plus interest has been set off.
 
+after its capitalised value plus interest has been set off.
 Art. 527
 2. Unilateral
 termination
@@ -12965,16 +13359,17 @@ event of
 bankruptcy and
 seizure
 
+188
+
 1 The beneficiary’s claim is non-transferable.
 2 In the event of the settlor’s bankruptcy, the beneficiary has a claim
+
 equivalent to the capital that would be required to acquire from a
 reputable annuity institution a life annuity equal in value to the benefits owed to him by the settlor.
 
-187
+Federal Act on the Amendment of the Swiss Civil Code
 
 220
-
-Code of Obligations
 
 3 In the case of debt enforcement by attachment, the beneficiary may
 
@@ -13013,41 +13408,48 @@ involves the transfer by an individual partner of the use of an object,
 and by the rules governing contracts of sale where it involves transfer
 of title.
 Art. 532
+
 II. Profit and loss
 1. Profit sharing
 
 Each partner is obliged to share with his fellow partners any profit
 which by nature belongs to the partnership.
-Art. 533
 
 2. Participation
 in profits and
 losses
 
 1 Unless otherwise agreed, each partner has an equal share in profits
+
+Art. 533
 and losses regardless of the nature and amount of his contribution.
+
 2 Where only the partner’s share in the profits or his share in the losses
+
 is agreed, such agreement applies to both.
+
 3 It is permitted to agree that a partner whose contribution to the com-
 
 mon purpose consists of labour will participate in the profits but not in
 the losses.
-Art. 534
 
-III. Partnership
-resolutions
-
-188
-
-1 Partnership resolutions are made with the consent of all partners.
-
-Federal Act on the Amendment of the Swiss Civil Code
+189
 
 220
 
-2 Where the partnership agreement provides for resolutions to be
+Code of Obligations
+
+Art. 534
+III. Partnership
+resolutions
+
+1 Partnership resolutions are made with the consent of all partners.
+
+Where the partnership agreement provides for resolutions to be
 passed by majority vote, it is defined as a numerical majority of the
 partners.
+
+2
 
 Art. 535
 IV. Management
@@ -13058,17 +13460,17 @@ business
 
 is entrusted exclusively to one or more partners or to third parties by
 agreement or resolution.
+
 2 Where all or several partners have the right to manage the partner-
 
 ship, each of them may act without the involvement of the others,
 although every other partner authorised to manage the partnership has
 the right to object to and thereby forestall any management action
 before it is carried out.
-
 3 The unanimous consent of all the partners is required to appoint a
+
 general attorney or to carry out transactions which transcend the scope
 of ordinary business, unless there is risk in delay.
-
 Art. 536
 V. Liability
 between partners
@@ -13077,7 +13479,6 @@ competition
 
 No partner may carry out transactions for his own benefit which thwart
 or obstruct the purpose of the partnership.
-Art. 537
 
 2. Claims arising
 from partnership
@@ -13085,36 +13486,34 @@ activities
 
 1 Where one partner incurs expenses or contracts liabilities in connec-
 
+Art. 537
 tion with affairs conducted on behalf of the partnership or suffers
 losses as a direct consequence of his management activities or the
 intrinsically associated risks, the other partners share his liability.
 2 A partner who makes cash advances on behalf of the partnership may
 
 claim interest as of the date on which they were made.
-
 3 By contrast, he is not entitled to remuneration for his personal ser-
 
 vices.
-
 Art. 538
 3. Due diligence
 
 1 Each partner must conduct partnership affairs with the diligence and
 
 care that he would normally devote to his own affairs.
+2 He is liable to the other partners for any damage caused through his
 
-2 He is liable to the other partners for any loss or damage caused
+fault and may not set off against such damage the benefits obtained for
+the partnership in his other activities.
+3 Managing partners who are remunerated for their management ser-
 
-through his fault and may not set off against such loss or damage the
-benefits obtained for the partnership in his other activities.
+vices are liable in accordance with the provisions governing agency.
+190
 
-3 Managing partners who are remunerated for their management services are liable in accordance with the provisions governing agency.
-
-189
+Federal Act on the Amendment of the Swiss Civil Code
 
 220
-
-Code of Obligations
 
 Art. 539
 VI. Withdrawal
@@ -13123,14 +13522,16 @@ management
 authority
 
 1 The management authority granted to one of the partners under the
+
 partnership agreement may not be withdrawn or restricted by the other
 partners without good cause.
+
 2 Where good cause exists, authority may be withdrawn by each of the
 
 other partners even where the partnership agreement provides otherwise.
 3 In particular, good cause is deemed to exist where the managing
-partner is guilty of a serious breach of his duties or has become incapable of proper management of the partnership’s affairs.
 
+partner is guilty of a serious breach of his duties or has become incapable of proper management of the partnership’s affairs.
 Art. 540
 VII. Managing
 partners and
@@ -13138,12 +13539,14 @@ other partners
 1. In general
 
 1 Unless this Title or the partnership agreement provides otherwise, the
+
 relationship between the managing partners and the other partners is
 subject to the provisions governing agency.
+
 2 Where a partner who lacks management authority conducts business
+
 on the partnership’s behalf or a managing partner exceeds his management authority, the provisions governing agency without authority
 apply.
-
 Art. 541
 2. Right to
 information on
@@ -13180,20 +13583,21 @@ I. Representation
 
 but in his own name acquires rights and obligations as against that
 third party in a purely individual capacity.
+
 2 Where a partner deals with a third party in the name of the partner-
 
-ship or all the partners, the other partners acquire rights and obliga190
-
-Federal Act on the Amendment of the Swiss Civil Code
+ship or all the partners, the other partners acquire rights and obliga191
 
 220
+
+Code of Obligations
 
 tions as against that third party only to the extent envisaged by the
 provisions governing representation.
 3 A partner is presumed empowered to represent the partnership or all
+
 the partners in dealings with third parties as soon as management
 authority is conferred on him.
-
 Art. 544
 II. Effects of
 representation
@@ -13202,13 +13606,13 @@ representation
 
 partnership belong jointly to the partners as stipulated in the partnership agreement.
 2 Unless otherwise provided in the partnership agreement, the creditors
+
 of a partner may claim only the share in the proceeds of liquidation of
 that partner by way of satisfaction.
 
 Subject to contrary agreement, partners are jointly and severally
 liable for obligations to third parties contracted jointly or through
 representatives.
-
 3
 
 Art. 545
@@ -13228,7 +13632,7 @@ where the purpose of the partnership has been achieved or become impossible to a
 on the death of one of the partners, unless it was previously
 agreed that the partnership would continue with his heirs;
 
-3.241 where the share in the proceeds of liquidation of a partner is
+3.256 where the share in the proceeds of liquidation of a partner is
 subject to compulsory sale or one of the partners is declared
 bankrupt or made subject to a general deputyship;
 4.
@@ -13255,16 +13659,16 @@ by court judgment in cases of dissolution for good cause.
 before the duration of the partnership agreement expires or, where it
 was established for an indefinite duration, with immediate effect.
 
-241
+256
+
+192
 
 Amended by Annex No 10 of the FA of 19 Dec 2008 (Adult Protection, Law of Persons
 and Law of Children), in force since 1 Jan 2013 (AS 2011 725; BBl 2006 7001).
 
-191
+Federal Act on the Amendment of the Swiss Civil Code
 
 220
-
-Code of Obligations
 
 Art. 546
 2. Partnership of
@@ -13291,22 +13695,26 @@ business
 management
 
 1 Where the partnership is dissolved for any reason other than notice of
+
 termination, a partner retains his authority to manage the partnership’s
 business until he learns of the dissolution or ought to have learned of it
 had he shown due diligence.
+
 2 Where the partnership is dissolved on the death of a partner, the heir
 
 of the deceased must inform the other partners of his death without
 delay and continue in good faith to attend to the partnership affairs of
 the deceased until the requisite arrangements have been made.
-3 The other partners must likewise continue to manage the partnership’s business in the interim.
+3 The other partners must likewise continue to manage the partner-
 
+ship’s business in the interim.
 Art. 548
 III. Liquidation
 1. Treatment of
 contributions
 
 1 Contributions to the partnership do not simply revert to those who
+
 made them in the liquidation that the partners must carry out after the
 partnership is dissolved.
 2 However, each partner is entitled to the value for which his contribu-
@@ -13324,18 +13732,20 @@ Where a surplus remains after satisfaction of partnership debts,
 reimbursement of the expenses incurred and advances made by each
 partner and return of the value of contributions, it is divided as profit
 among the partners.
+
 1
 
 2 Where, after satisfaction of debts and the reimbursement of expenses
+
 and advances, the partnership’s assets are not sufficient to cover the
 return of contributions, the shortfall is borne equally by the partners as
 a loss.
 
-192
-
-Federal Act on the Amendment of the Swiss Civil Code
+193
 
 220
+
+Code of Obligations
 
 Art. 550
 3. Liquidation
@@ -13361,7 +13771,7 @@ The dissolution of the partnership does not affect obligations entered
 into with third parties.
 
 Division Three:
-Commercial Enterprises and the Cooperative242
+Commercial Enterprises and the Cooperative257
 Title Twenty-Four: The General Partnership
 Section One: Definition and Formation
 Art. 552
@@ -13373,13 +13783,16 @@ partnerships
 persons join together without limiting their liability towards creditors
 of the partnership in order to operate a trading, manufacturing or other
 form of commercial business under one business name.
-2 The members of the partnership must have it entered in the commercial register.
+2 The members of the partnership must have it entered in the commer-
 
+cial register.
 Art. 553
 B. Noncommercial
 partnerships
 
-242
+257
+
+194
 
 Where a partnership does not operate a commercial business, it does
 not exist as a general partnership until it has itself entered in the commercial register.
@@ -13388,13 +13801,11 @@ Amended by Federal Act of 18 Dec 1936, in force since 1 July 1937
 (AS 53 185; BBl 1928 I 205, 1932 I 217). See also the Final and Transitional Provisions of
 of Titles XXIV to XXXIII, at the end of this Code.
 
-193
+Federal Act on the Amendment of the Swiss Civil Code
 
 220
 
-Code of Obligations
-
-Art. 554243
+Art. 554258
 C. Entry in the
 commercial
 register
@@ -13418,8 +13829,10 @@ III. Formal
 requirements
 
 1 All applications to have facts entered or entries modified must be
+
 signed by all the partners in person at the commercial registry or
 submitted in writing bearing duly authenticated signatures.
+
 2 Partners who are to represent the partnership must enter the partner-
 
 ship’s business name and their own signature in person at the commercial registry or submit these in a duly authenticated form.
@@ -13439,29 +13852,30 @@ partnership agreement.
 ships apply subject to the modifications set out in the following provisions.
 Art. 558
 B. Financial
-reporting244
+reporting259
 
 1 For each financial year, the profit or loss and each partner’s share
-thereof are determined on the basis of the annual accounts.245
+
+thereof are determined on the basis of the annual accounts.260
 2 The interest on each partner’s share of the capital may be credited to
 
 that partner as provided in the agreement even if that share has been
-243
+258
 
 Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
 Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
 Register and Business Names), in force since 1 Jan 2008
 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-244 Amended by No I 3 of the FA of 23 Dec 2011 (Financial Reporting Law), in force since
+259 Amended by No I 3 of the FA of 23 Dec 2011 (Financial Reporting Law), in force since
 1 Jan 2013 (AS 2012 6679; BBl 2008 1589).
-245 Amended by No I 3 of the FA of 23 Dec 2011 (Financial Reporting Law), in force since
+260 Amended by No I 3 of the FA of 23 Dec 2011 (Financial Reporting Law), in force since
 1 Jan 2013 (AS 2012 6679; BBl 2008 1589).
 
-194
-
-Federal Act on the Amendment of the Swiss Civil Code
+195
 
 220
+
+Code of Obligations
 
 reduced by the loss for that financial year. Unless otherwise agreed,
 the interest rate is four per cent.
@@ -13475,18 +13889,20 @@ previous financial year from the partnership’s funds.
 2 Where so provided under the agreement, interest and fees may be
 
 drawn during the financial year, whereas profit may not be drawn until
-the annual report has been approved.246
+the annual report has been approved.261
 3 Any profit, interest and fees not drawn by the partner are added to his
 
 share of the partnership’s capital once the annual report has been
-approved, provided that none of the other partners objects.247
+approved, provided that none of the other partners objects.262
 Art. 560
 D. Losses
 
 1 Where a partner’s share of the capital has been reduced by losses, he
+
 remains entitled to his fees and the interest on his reduced share but
 may receive his share of the profit only when his share of the capital
 has been reconstituted.
+
 2 No partner is obliged to make a higher contribution than stipulated in
 
 the agreement or to make good any reduction in his contribution
@@ -13506,21 +13922,21 @@ Relationship between the Partnership and Third Parties
 Art. 562
 A. In general
 
+261
+
 The partnership may acquire rights, assume obligations, sue and be
 sued in its own name.
 
-246
-
 Amended by No I 3 of the FA of 23 Dec 2011 (Financial Reporting Law), in force since
 1 Jan 2013 (AS 2012 6679; BBl 2008 1589).
-247 Amended by No I 3 of the FA of 23 Dec 2011 (Financial Reporting Law), in force since
+262 Amended by No I 3 of the FA of 23 Dec 2011 (Financial Reporting Law), in force since
 1 Jan 2013 (AS 2012 6679; BBl 2008 1589).
 
-195
+196
+
+Federal Act on the Amendment of the Swiss Civil Code
 
 220
-
-Code of Obligations
 
 Art. 563
 B. Representation
@@ -13530,12 +13946,12 @@ principle
 Unless the commercial register contains an entry to the contrary, bona
 fide third parties may safely assume that any partner has authority to
 represent the partnership.
-Art. 564
 
 II. Scope
 
 1 Any partner entitled to represent the partnership is authorised to carry
 
+Art. 564
 out in the partnership’s name all transactions that serve the partnership’s objects.
 2 Any restriction of the scope of such authority to represent the part-
 
@@ -13543,15 +13959,14 @@ nership has no effect as against bona fide third parties.
 Art. 565
 III. Withdrawal
 
-1 Authority to
+1 Authority to represent the partnership may be withdrawn from a
 
-represent the partnership may be withdrawn from a
 partner for good cause.
 2 Where a partner makes a prima facie case for the existence of good
+
 cause and there is risk in delay, on his application the court may issue
 an interim order withdrawing authority to represent the partnership.
 The court’s order must be entered in the commercial register.
-
 Art. 566
 IV. Registered
 power of
@@ -13561,14 +13976,17 @@ agency
 
 A registered attorney or commercial agent may be appointed to manage the business of the partnership as a whole only with the consent of
 all partners authorised to represent the partnership, but such appointment may be revoked as against third parties by any one of them.
-Art. 567
 
 V. Transactions
 and liability in
 tort
 
-1 The partnership acquires rights and assumes obligations by the
+1 The
+
+Art. 567
+partnership acquires rights and assumes obligations by the
 transactions concluded in its name by any partner authorised to represent it.
+
 2 For such effect to occur, it is sufficient that the intention to act on
 
 behalf of the partnership can be inferred from the circumstances.
@@ -13588,11 +14006,11 @@ for all obligations of the partnership.
 
 parties.
 
-196
-
-Federal Act on the Amendment of the Swiss Civil Code
+197
 
 220
+
+Code of Obligations
 
 3 However, a partner may not be held personally liable for a partner-
 
@@ -13609,6 +14027,7 @@ new partners
 with his entire assets together with the other partners even for the
 partnership’s obligations that predate his accession.
 2 Any contrary agreement between partners is void as against third
+
 parties.
 
 Art. 570
@@ -13617,10 +14036,10 @@ III. Insolvency of 1 The partnership’s creditors are entitled to satisfaction 
 nership’s assets to the exclusion of the personal creditors of the individual partners.
 
 2 Partners have no claim as creditors in insolvency for their capital
+
 contributions and accrued interest, but may assert claims for interest
 already due, fees and any expenses incurred on the partnership’s
 behalf.
-
 Art. 571
 IV. Insolvency
 of the partnership and
@@ -13638,7 +14057,7 @@ insolvency of the partnership.
 3 The rights of partnership creditors in the event of the bankruptcy of a
 
 partner are governed by the Debt Collection and Bankruptcy Act of 11
-April 1889248.
+April 1889263.
 
 Art. 572
 D. Position of
@@ -13647,21 +14066,22 @@ creditors of
 partners
 
 1 The personal creditors of a partner have no rights to the partnership’s
+
 assets for the purposes of satisfying or securing their claims.
 2 Enforcement proceedings brought by them are limited to the interest,
 
 fees, profit and share in the proceeds of liquidation payable to their
 debtor in his capacity as partner.
 
-248
+263
+
+198
 
 SR 281.1
 
-197
+Federal Act on the Amendment of the Swiss Civil Code
 
 220
-
-Code of Obligations
 
 Art. 573
 E. Set off
@@ -13685,10 +14105,13 @@ Art. 574
 A. In general
 
 1 The partnership is dissolved by the commencement of insolvency
+
 proceedings against it. In other respects, the provisions governing
 simple partnerships apply to dissolution except where otherwise provided in this Title.
 2 Other than in the event of insolvency, the partners must report the
+
 dissolution to the commercial registrar.
+
 3 Where an action for dissolution of the partnership is brought, on
 
 application by one of the parties the court may order provisional
@@ -13705,7 +14128,9 @@ istration may petition for dissolution of the partnership by giving at
 least six months’ notice even where the partnership was formed for a
 fixed term.
 2 The same right accrues to a creditor who has attached the share in the
+
 proceeds of liquidation of a partner indebted to him.
+
 3 However, until such dissolution has been entered in the commercial
 
 register, the partnership or the other partners may prevent the notice
@@ -13717,15 +14142,14 @@ C. Withdrawal of
 partners
 I. Agreement
 
-198
-
 Where the partners agreed prior to dissolution that, notwithstanding
 the withdrawal of one or more partners, the partnership will be continued by the remaining partners, it ceases to exist only for those that
 leave; in other respects it continues with all existing rights and obligations.
-
-Federal Act on the Amendment of the Swiss Civil Code
+199
 
 220
+
+Code of Obligations
 
 Art. 577
 II. Exclusion by
@@ -13755,9 +14179,9 @@ has not given rise to any cause for dissolution may, on the same conditions, con
 share of the partnership’s assets to him.
 
 2 The court may issue an order to the same effect where dissolution has
+
 been requested for good cause pertaining chiefly to the person of one
 of the partners.
-
 Art. 580
 V. Determining
 the share
@@ -13776,14 +14200,14 @@ Art. 581
 
 VI. Registration
 
+200
+
 The departure of a partner and the continuation of the partnership’s
 affairs by one of the partners must be entered in the commercial register.
 
-199
+Federal Act on the Amendment of the Swiss Civil Code
 
 220
-
-Code of Obligations
 
 Section Five: Liquidation
 Art. 582
@@ -13822,31 +14246,33 @@ the liquidators
 Art. 585
 discharge its obligations, call in all debts receivable and realise its
 assets as required for the division thereof.
-2 They represent the partnership in all transactions carried out for
+2 They
+
+represent the partnership in all transactions carried out for
 liquidation purposes, are entitled to conduct legal proceedings, reach
 settlements, conclude arbitration agreements and even, where required
 for liquidation purposes, effect new transactions.
+
 3 Where a partner objects to a decision by the liquidators to sell part-
 
 nership assets at an overall sale price or to their refusal of such a sale
 or to the manner in which they intend to dispose of immovable property, at his request the court will decide the matter.
-4 The partnership is liable for any loss or damage resulting from torts
+4 The partnership is liable for any damage resulting from torts commit-
 
-committed by a liquidator in the exercise of his function.
+ted by a liquidator in the exercise of his function.
 Art. 586
 
 E. Provisional
 distribution
 
-200
-
 1 Funds and other assets not required during the liquidation are distrib-
 
 uted among the partners on a provisional basis and brought into account against their final share in the proceeds of liquidation.
+201
 
 220
 
-Federal Act on the Amendment of the Swiss Civil Code
+Code of Obligations
 
 2 The funds required to cover disputed obligations or obligations not
 
@@ -13855,9 +14281,7 @@ Art. 587
 F. Division
 I. Balance sheet
 
-1 The liquidators draw up a balance sheet at
-
-the beginning of the
+1 The liquidators draw up a balance sheet at the beginning of the
 
 liquidation.
 2 Where the liquidation lasts for an extended period, interim balance
@@ -13874,8 +14298,8 @@ surplus
 first to repay the capital to the partners and then to pay interest accrued
 over the liquidation period.
 2 Any surplus is distributed among the partners in accordance with the
-provisions governing partners’ shares in the profit.
 
+provisions governing partners’ shares in the profit.
 Art. 589
 G. Deletion from
 the commercial
@@ -13896,46 +14320,49 @@ partners or, if they cannot reach agreement, by the registrar.
 
 other documents.
 
-Section Six: Time Limits
+Section Six: Prescription
 Art. 591
 A. Object and
-limitation period
+prescriptive
+period
 
 1 Claims of partnership creditors against a partner for partnership debts
-become time-barred five years after the notice of his withdrawal or of
-the dissolution of the partnership is published in the Swiss Official
-Gazette of Commerce, unless the debt is by its nature subject to a
-shorter limitation period.
-2 Where the debt does not fall due until after such notice, the limitation
 
-period commences on the due date.
+prescribe five years after the notice of his withdrawal or of the dissolution of the partnership is published in the Swiss Official Gazette of
+Commerce, unless the debt is by its nature subject to a shorter prescriptive period.
 
-3 The time limits do not apply to claims between partners.
+2 Where the debt does not fall due until after such notice, the prescrip-
 
-201
+tive period commences on the due date.
+
+3 Prescription does not apply to claims between partners.
+
+202
+
+Federal Act on the Amendment of the Swiss Civil Code
 
 220
-
-Code of Obligations
 
 Art. 592
 B. Special cases
 
-1 The five-year limitation period may not be invoked against a creditor
+1 The
 
-seeking satisfaction solely from undivided partnership assets.
+five-year prescriptive period may not be invoked against a
+creditor seeking satisfaction solely from undivided partnership assets.
 
 2 Where a partner takes over the partnership’s business with all its
 
-assets and liabilities, he may not invoke the five-year limitation period
-against its creditors. By contrast, for partners who have left the partnership, the five-year limitation period is replaced by the two-year
-limitation period in accordance with the principles governing assumption of debt; the same applies in the event that a third party takes over
-the partnership’s business with all its assets and liabilities.
+assets and liabilities, he may not invoke the five-year prescriptive
+period against its creditors. By contrast, for partners who have left the
+partnership, the five-year prescriptive period is replaced by the twoyear prescriptive period in accordance with the principles governing
+assumption of debt; the same applies in the event that a third party
+takes over the partnership’s business with all its assets and liabilities.
 Art. 593
 
 C. Interruption
 
-An interruption of the limitation period as against an ongoing partnership or another partner does not interrupt the limitation period as
+An interruption of the prescriptive period as against an ongoing partnership or another partner does not interrupt the prescriptive period as
 against a departing partner.
 
 Title Twenty-Five: The Limited Partnership
@@ -13945,6 +14372,7 @@ A. Commercial
 partnerships
 
 1 A limited partnership is a partnership in which two or more persons
+
 join together in order to operate a trading, manufacturing or other form
 of commercial business under a single business name in such a manner
 that at least one person is a general partner with unlimited liability but
@@ -13960,15 +14388,15 @@ Art. 595
 B. Noncommercial
 partnerships
 
-202
-
 Where a limited partnership does not operate a commercial business, it
 does not exist as a limited partnership until it has itself entered in the
 commercial register.
 
-Federal Act on the Amendment of the Swiss Civil Code
+203
 
 220
+
+Code of Obligations
 
 Art. 596
 C. Entry in the
@@ -13976,27 +14404,25 @@ commercial
 register
 I. Place and
 contributions in
-kind249
+kind264
 
 1 The partnership must be registered in the commercial register for the
-
-place where its seat is located.250
-2 …251
-
+place where its seat is located.265
+2 ...266
 3 Where the specific contributions of limited partners are made wholly
+
 or partly in kind, the contribution in kind must be expressly referred to
 as such and its precise value specified in the registration application
 and in the entry in the commercial register.
-
 Art. 597
 II. Formal
 requirements
 
 1 All applications to have facts entered or entries modified must be
+
 signed by all the partners in person at the commercial registry or
 submitted in writing bearing duly authenticated signatures.
 2 Partners with unlimited liability who are to represent the partnership
-
 must enter the partnership’s business name and their own signature in
 person at the commercial registry or submit these in a duly authenticated form.
 
@@ -14019,36 +14445,39 @@ Art. 599
 B. Management
 of business
 
+264
+
 The partnership’s affairs are managed by the partner or partners with
 unlimited liability.
-
-249
 
 Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
 Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
 Register and Business Names), in force since 1 Jan 2008
 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-250 Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
+265 Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
 Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
 Register and Business Names), in force since 1 Jan 2008
 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-251 Repealed by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
+266 Repealed by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
 Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
 Register and Business Names), with effect from 1 Jan 2008
 (AS 2007 4791; BBl 2002 3148, 2004 3969).
 
-203
+204
+
+Federal Act on the Amendment of the Swiss Civil Code
 
 220
-
-Code of Obligations
 
 Art. 600
 C. Position of
 limited partners
 
-1 A limited partner is by definition neither entitled nor obliged to
+1A
+
+limited partner is by definition neither entitled nor obliged to
 manage the affairs of the partnership.
+
 2 Nor is he entitled to object to actions taken by managing partners,
 
 providing these fall within the scope of the ordinary business activities
@@ -14058,7 +14487,7 @@ of the partnership.
 
 the balance sheet and to verify their accuracy by inspecting the partnership’s ledgers and other documents or have them verified by an
 impartial expert; in the event of dispute, the expert is appointed by the
-court.252
+court.267
 Art. 601
 D. Share in
 profit and loss
@@ -14093,9 +14522,7 @@ Art. 604
 C. Liability of
 general partners
 
-252
-
-204
+267
 
 A partner with unlimited liability may be sued for a partnership debt
 only if the partnership has been dissolved or debt enforcement proceedings have been brought against it without success.
@@ -14103,9 +14530,11 @@ only if the partnership has been dissolved or debt enforcement proceedings have 
 Amended by No I 3 of the FA of 23 Dec 2011 (Financial Reporting Law), in force since
 1 Jan 2013 (AS 2012 6679; BBl 2008 1589).
 
-Federal Act on the Amendment of the Swiss Civil Code
+205
 
 220
+
+Code of Obligations
 
 Art. 605
 D. Liability of
@@ -14127,15 +14556,17 @@ in the commercial register, a limited partner is liable to bona fide third
 parties for obligations resulting from such business as if he were a
 general partner unless he can prove that the third parties were aware of
 the limits to his liability.
-Art. 607253
+Art. 607268
 
-III. …
+III. ...
 
 Art. 608
 IV. Scope of
 liability
 
-1 A limited partner is liable to third parties in the amount of his specific contribution as entered in the commercial register.
+1 A limited partner is liable to third parties in the amount of his specif-
+
+ic contribution as entered in the commercial register.
 2 Where he has stated a higher amount to third parties or the partner-
 
 ship has done so with his knowledge, he is liable up to such higher
@@ -14156,16 +14587,16 @@ drawals a limited partner has reduced his specific contribution as
 entered in the commercial register or otherwise announced, such
 modification has no effect as against third parties until it has been
 entered in the commercial register and published.
-2 For
-
-obligations contracted prior to such publication, the limited
+2 For obligations contracted prior to such publication, the limited
 partner remains liable in the unmodified amount.
-Art. 610
 
+Art. 610
 VI. Creditors’
 right of action
 
-253
+268
+
+206
 
 1 For the duration of the partnership, its creditors have no right of
 
@@ -14174,11 +14605,9 @@ action against a limited partner.
 Repealed by No I of the FA of 25 Sept. 2015 (Law of Business Names), with effect from
 1 July 2016 (AS 2016 1507; BBl 2014 9305).
 
-205
+Federal Act on the Amendment of the Swiss Civil Code
 
 220
-
-Code of Obligations
 
 2 If the partnership is dissolved, the creditors, liquidators and insolven-
 
@@ -14196,18 +14625,20 @@ the extent that payment thereof does not result in a reduction of their
 specific contribution.
 2 However, limited partners are required to repay interest and profit
 
-unlawfully received. Article 64 applies.254
+unlawfully received. Article 64 applies.269
 Art. 612
 VIII. Joining
 limited partnerships
 
 1 A person joining a general or limited partnership as a limited partner
+
 is liable with his specific contribution for all partnership liabilities
 including those that were contracted prior to his accession.
 2 Any agreement to the contrary between the partners is void as against
-third parties.
 
+third parties.
 Art. 613
+
 E. Position of
 personal
 creditors
@@ -14228,15 +14659,15 @@ F. Set off
 
 a limited partner, the creditor has no right to set off the two debts
 against each other unless the limited partner has unlimited liability.
-2 In other respects, set off is subject to the provisions governing general partnerships.
+2 In other respects, set off is subject to the provisions governing gen-
 
+eral partnerships.
 Art. 615
+
 G. Insolvency
 I. In general
 
-254
-
-206
+269
 
 1 The insolvency of the partnership does not result in the bankruptcy of
 
@@ -14245,13 +14676,15 @@ the partners.
 Amended by No I 3 of the FA of 23 Dec 2011 (Financial Reporting Law), in force since
 1 Jan 2013 (AS 2012 6679; BBl 2008 1589).
 
-Federal Act on the Amendment of the Swiss Civil Code
+207
 
 220
 
-2 Likewise, the bankruptcy of one of the partners does not result in the
-insolvency of the partnership.
+Code of Obligations
 
+2 Likewise, the bankruptcy of one of the partners does not result in the
+
+insolvency of the partnership.
 Art. 616
 II. Insolvency of
 the partnership
@@ -14279,40 +14712,39 @@ partners
 In the event of the bankruptcy of a limited partner, neither the partnership’s creditors nor the partnership itself have preferential rights over
 his personal creditors.
 
-Section Four: Dissolution, Liquidation, Time Limits
+Section Four: Dissolution, Liquidation, Prescription
 Art. 619
 1 The
 
 provisions governing general partnerships also apply to the
-dissolution and liquidation of limited partnerships and to the limitation
-periods applicable to claims against the partners.
+dissolution and liquidation of limited partnerships and to the prescriptive periods applicable to claims against the partners.
 
 2 Where a limited partner is declared bankrupt or his share in the
 
 proceeds of liquidation is attached, the provisions governing partners
 in general partnerships apply mutatis mutandis. However, the partnership is not dissolved by the death of a limited partner or his being
-made subject to a general deputyship.255
+made subject to a general deputyship.270
 
-255
+270
+
+208
 
 Second sentence amended by Annex No 10 of the FA of 19 Dec 2008 (Adult Protection,
 Law of Persons and Law of Children), in force since 1 Jan 2013 (AS 2011 725; BBl 2006
 7001).
 
-207
+Federal Act on the Amendment of the Swiss Civil Code
 
 220
 
-Code of Obligations
-
-Title Twenty-Six256: The Company Limited by Shares
+Title Twenty-Six271: The Company Limited by Shares
 Section One: General Provisions
 Art. 620
 A. Definition
 
 1 A company limited by shares is a company with its own business
 
-name whose pre-determined capital (share capital)257 is divided into
+name whose pre-determined capital (share capital)272 is divided into
 specific amounts (shares) and whose liabilities are payable only from
 the company assets.
 2 The shareholders are required only to fulfil the duties specified in the
@@ -14321,7 +14753,7 @@ obligations.
 3 A company limited by shares may also be established for a purpose
 
 that is non-commercial in character.
-Art. 621258
+Art. 621273
 B. Minimum
 share capital
 
@@ -14333,46 +14765,47 @@ I. Types
 
 1 The shares may be either registered or bearer shares. Shares issued as
 
-uncertificated securities in accordance with the Uncertificated Securities Act of 3 October 2008259 are either registered or bearer shares.260
+uncertificated securities in accordance with the Uncertificated Securities Act of 3 October 2008274 are either registered or bearer shares.275
 1bis Bearer shares are only permitted if the company has equity securities listed on a stock exchange or the bearer shares are organised as
-intermediated securities in accordance with the Intermediated Securities Act of 3 October 2008 and deposited with a custodian in Switzerland designated by the company or entered in the main register.261
+intermediated securities in accordance with the Intermediated Securities Act of 3 October 2008 and deposited with a custodian in Switzerland designated by the company or entered in the main register.276
 2 Shares of both types may exist at the same time in a ratio fixed by the
 
 articles of association.
 2bis A company with bearer shares must arrange for an entry to be
 made in the Commercial Register as to whether it has equity securities
 
-256 See also the Final Provisions relating to this Title at the end of this Code.
-257 Term in accordance with No II 1 of the FA of 4 Oct. 1991, in force since 1 July 1992
+271 See also the Final Provisions relating to this Title at the end of this Code.
+272 Term in accordance with No II 1 of the FA of 4 Oct. 1991, in force since 1 July 1992
 
 (AS 1992 733; BBl 1983 II 745). This amendment has been taken into account throughout
 the Code.
-258 Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
+273 Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745)
-259 SR 957.1
-260 Amended by Annex No 3 of the Uncertificated Securities Act of 3 Oct. 2008, in force
+274 SR 957.1
+275 Amended by Annex No 3 of the Uncertificated Securities Act of 3 Oct. 2008, in force
 since 1 Jan 2010 (AS 2009 3577; BBl 2006 9315).
-261 Inserted by No I 1 of the FA of 21 June 2019 on the Implementation of the
+276 Inserted by No I 1 of the FA of 21 June 2019 on the Implementation of the
 Recommendations of the Global Forum on Transparency and the Exchange of Information
 for Tax Purposes, in force since 1 Nov. 2019 (AS 2019 3161; BBl 2019 279).
 
-208
-
-Federal Act on the Amendment of the Swiss Civil Code
+209
 
 220
 
-listed on a stock exchange or its bearer shares are organised as intermediated securities. 262
+Code of Obligations
+
+listed on a stock exchange or its bearer shares are organised as intermediated securities. 277
 2ter If all the equity securities are delisted, the company must within six
+
 months either convert the existing bearer shares into registered shares
-or organise them as intermediated securities.263
+or organise them as intermediated securities.278
 3 The articles of association may provide that registered shares should
 
 or may subsequently be converted into bearer shares or vice versa.
-4 The nominal value of a share must be at least 1 centime.264
+4 The nominal value of a share must be at least 1 centime.279
 5 The share certificate must be signed by at least one member of the
 
-board of directors265. The company may decide that even shares issued
+board of directors280. The company may decide that even shares issued
 in large numbers must bear a handwritten signature.
 Art. 623
 II. Splitting and
@@ -14394,42 +14827,42 @@ III. Issue price
 that is higher. This does not apply to the issue of new shares to replace
 cancelled shares.
 
-2–3 …266
+2–3 ...281
 
-Art. 625267
+Art. 625282
 D. Shareholders
 
 1 A company limited by shares may be established by one or more
 
 natural persons or legal entities or other commercial enterprises.
 
-262
+277
 
 Inserted by No I 1 of the FA of 21 June 2019 on the Implementation of the
 Recommendations of the Global Forum on Transparency and the Exchange of Information
 for Tax Purposes, in force since 1 Nov. 2019 (AS 2019 3161; BBl 2019 279).
-263 Inserted by No I 1 of the FA of 21 June 2019 on the Implementation of the
+278 Inserted by No I 1 of the FA of 21 June 2019 on the Implementation of the
 Recommendations of the Global Forum on Transparency and the Exchange of Information
 for Tax Purposes, in force since 1 Nov. 2019 (AS 2019 3161; BBl 2019 279).
-264 Amended by No I of the FA of 15 Dec 2000, in force since 1 May 2001
+279 Amended by No I of the FA of 15 Dec 2000, in force since 1 May 2001
 (AS 2001 1047; BBl 2000 4337 No 2.2.1 5501).
-265 Term in accordance with No II 3 of the FA of 4 Oct. 1991, in force since 1 July 1992
+280 Term in accordance with No II 3 of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745). This amendment has been taken into account throughout
 the Code.
-266 Repealed by No I of the FA of 4 Oct. 1991, with effect from 1 Jan 1992
+281 Repealed by No I of the FA of 4 Oct. 1991, with effect from 1 Jan 1992
 (AS 1992 733; BBl 1983 II 745).
-267 Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
+282 Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
 Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
 Register and Business Names), in force since 1 Jan 2008
 (AS 2007 4791; BBl 2002 3148, 2004 3969).
 
-209
+210
+
+Federal Act on the Amendment of the Swiss Civil Code
 
 220
 
-Code of Obligations
-
-Art. 626268
+Art. 626283
 E. Articles of
 association
 I. Content
@@ -14466,7 +14899,7 @@ the governing bodies for management and auditing;
 
 the form of the company’s external communications.
 
-Art. 627269
+Art. 627284
 II. Further
 provisions
 1. In general
@@ -14500,7 +14933,7 @@ contractual penalties for failure to pay up share capital on time;
 capital increases from authorised capital and contingent capital
 increases;
 
-7.270 …
+7.285 ...
 8.
 
 restrictions on the transferability of registered shares;
@@ -14515,44 +14948,44 @@ special privileges;
 to appoint representatives;
 11. cases not envisaged in law in which the general meeting may
 make resolutions only by qualified majority;
-268
+283
 
 Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
-269 Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
+284 Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
-270 Repealed by No I 2 of the FA of 12 Dec 2014 on the Implementation of the revised
+285 Repealed by No I 2 of the FA of 12 Dec 2014 on the Implementation of the revised
 recommendations 2012 of the Financial Action Task Force, with effect from 1 July 2015
 (AS 2015 1389; BBl 2014 605).
 
-210
-
-Federal Act on the Amendment of the Swiss Civil Code
+211
 
 220
+
+Code of Obligations
 
 12. authority to delegate management responsibilities to individual
 members of the board of directors or to third parties;
 13. the organisation and duties of the external auditors, where
 these go beyond those prescribed by law;
-14.271 the possibility of converting shares issued in a specific form
+14.286 the possibility of converting shares issued in a specific form
 into another form, together with an allocation of resultant
-costs, where this derogates from the regulations in the Uncertificated Securities Act of 3 October 2008272.
+costs, where this derogates from the regulations in the Uncertificated Securities Act of 3 October 2008287.
 Art. 628
 2. Relating
 specifically to
 contributions in
 kind, acquisitions in kind,
-special privileges273
+special privileges288
 
 1 Where a shareholder makes a contribution in kind, the articles of
 
-association must indicate its nature and value, the name of the contributor and the shares allocated to him.274
+association must indicate its nature and value, the name of the contributor and the shares allocated to him.289
 
 2 Where the company acquires or intends to acquire tangible fixed
 assets from shareholders or close associates, the articles of association
 must indicate their nature, the name of the person providing them and
-the consideration given by the company.275
+the consideration given by the company.290
 3 Where special privileges are accorded to founder members or other
 
 persons on establishment of the company, the persons thus privileged
@@ -14563,17 +14996,19 @@ the articles of association.
 
 articles of association concerning contributions in kind or acquisitions
 in kind. Provisions on acquisitions in kind may also be annulled if the
-company makes a final decision not to make the acquisition in kind. 276
-277
+company makes a final decision not to make the acquisition in kind. 291
+292
 
-271
-272
-273
-274
-275
-276
+286
+287
+288
+289
+290
+291
 
-277
+292
+
+212
 
 Inserted by Annex No 3 of the Uncertificated Securities Act of 3 Oct. 2008, in force since
 1 Jan 2010 (AS 2009 3577; BBl 2006 9315).
@@ -14591,25 +15026,25 @@ the Commercial Register and Business Names), in force since 1 Jan 2008
 Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
 
-211
+Federal Act on the Amendment of the Swiss Civil Code
 
 220
 
-Code of Obligations
-
-Art. 629278
+Art. 629293
 F. Establishment
 I. Deed of
 incorporation
 1. Content
 
 1 The company is established when the founder members declare by
+
 public deed that they are forming a company limited by shares, lay
 down the articles of association therein and appoint the governing
 bodies.
-2 In such deed of incorporation, the founder members subscribe for the
-shares and declare:
 
+2 In such deed of incorporation, the founder members subscribe for the
+
+shares and declare:
 1.
 
 that all the shares are validly subscribed for;
@@ -14623,7 +15058,7 @@ issue price;
 
 that the requirements for payment of capital contributions prescribed by law and the articles of association are met.
 
-Art. 630279
+Art. 630294
 2. Share
 subscription
 
@@ -14638,16 +15073,18 @@ shares are specified;
 an unconditional commitment is given to pay up the capital
 corresponding to the issue price.
 
-Art. 631280
+Art. 631295
 II. Supporting
 documents
 
-1 In the deed of incorporation, the notary must cite each of the documents supporting the establishment of the company individually and
+1 In the deed of incorporation, the notary must cite each of the docu-
+
+ments supporting the establishment of the company individually and
 confirm that they were presented to the founder members.
-2 The following documents must be appended to the deed of incorporation:
 
-278
+2 The following documents must be appended to the deed of incorpora-
 
+tion:
 1.
 
 the articles of association;
@@ -14672,22 +15109,24 @@ the agreements on contributions in kind;
 
 agreements on acquisitions in kind that are already available.
 
+293
+
 Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
-279 Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
+294 Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
-280 Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
+295 Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
 Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
 Register and Business Names), in force since 1 Jan 2008
 (AS 2007 4791; BBl 2002 3148, 2004 3969).
 
-212
-
-Federal Act on the Amendment of the Swiss Civil Code
+213
 
 220
 
-Art. 632281
+Code of Obligations
+
+Art. 632296
 III. Capital
 contributions
 1. Minimum
@@ -14695,11 +15134,6 @@ contribution
 
 1 When the company is established, capital equivalent to at least 20 per
 
-cent of the nominal value of each share must be paid up.
-
-2 In all cases the capital contribution must be at least 50,000 francs.
-
-Art. 633282
 2. Performance
 of contributions
 a. Money
@@ -14707,12 +15141,17 @@ contributions
 
 1 Money contributions must be deposited with an institution subject to
 
-the Federal Act of 8 November 1934283 on Banks and Savings Banks
+cent of the nominal value of each share must be paid up.
+
+2 In all cases the capital contribution must be at least 50,000 francs.
+
+Art. 633297
+the Federal Act of 8 November 1934298 on Banks and Savings Banks
 for the exclusive use of the company.
 2 The institution may release the money only when the company has
 
 been entered in the commercial register.
-Art. 634284
+Art. 634299
 
 b. Contributions
 in kind
@@ -14732,7 +15171,7 @@ or an unconditional right to enter them in the land register;
 
 an incorporation report with audit confirmation is available.
 
-Art. 634a285
+Art. 634a300
 c. Subsequent
 contribution
 
@@ -14742,17 +15181,19 @@ contributions in respect of shares that are not fully paid-up.
 2 Such subsequent contributions may be made in money or in kind or
 
 by means of set-off.
-Art. 635286
+Art. 635301
 3. Verification of
 capital contributions
 a. Statutory
 report
-281
-282
-283
-284
-285
-286
+296
+297
+298
+299
+300
+301
+
+214
 
 The founder members draw up a written statutory report in which they
 give account of:
@@ -14769,13 +15210,11 @@ Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
 
-213
-
-220
-
-Code of Obligations
+Federal Act on the Amendment of the Swiss Civil Code
 
 1.
+
+220
 
 the nature and condition of contributions in kind or acquisitions in kind and the appropriateness of their valuation;
 
@@ -14787,14 +15226,14 @@ the existence of debts and whether such debts may be set off;
 
 the reasons for and appropriateness of special privileges accorded to founder members or other persons.
 
-Art. 635a287
+Art. 635a302
 b. Audit
 confirmation
 
 A licensed auditor verifies the incorporation report and confirms in
 writing that it is complete and accurate.
-Art. 636–639288
-Art. 640289
+Art. 636–639303
+Art. 640304
 
 G. Entry in the
 commercial
@@ -14803,29 +15242,27 @@ I. Company
 
 The company is entered in the commercial register of the place at
 which it has its seat.
-Art. 641290
+Art. 641305
 
 II. Branch
 offices
 
 Branch offices are entered in the commercial register for the place
 where they are located.
-Art. 642291
+Art. 642306
 
 III. Contributions and
 acquisitions in
 kind, special
 privileges
 
-287
-288
-289
+302
+303
+304
 
-290
+305
 
-291
-
-214
+306
 
 1 The subject matter of contributions in kind and the shares issued in
 
@@ -14849,9 +15286,11 @@ Amendments to the Law on Companies limited by Shares, Cooperatives, the Commerci
 Register and Business Names), in force since 1 Jan 2008
 (AS 2007 4791; BBl 2002 3148, 2004 3969).
 
-Federal Act on the Amendment of the Swiss Civil Code
+215
 
 220
+
+Code of Obligations
 
 Art. 643
 H. Acquisition of 1 The company acquires legal personality only through entry in the
@@ -14860,7 +15299,7 @@ commercial register.
 I. Timing; entry
 conditions not
 2 It acquires legal personality thereby even if the conditions for such
-satisfied292
+satisfied307
 
 entry were in fact not satisfied.
 
@@ -14869,10 +15308,13 @@ entry were in fact not satisfied.
 vened in the establishment of the company such that the interests of
 creditors or shareholders were substantially jeopardised or harmed, at
 the request of those creditors or shareholders the court may order that
-the company be dissolved.293
-4 The foregoing right of action becomes time-barred if action is not
+the company be dissolved.308
 
-brought within three months of publication in the Swiss Official Gazette of Commerce.
+4 The
+
+foregoing right of action prescribes if action is not brought
+within three months of publication in the Swiss Official Gazette of
+Commerce.
 Art. 644
 
 II. Shares issued
@@ -14901,23 +15343,23 @@ his actions.
 company to be established and are assumed by the latter within three
 months of its entry in the commercial register, the persons who contracted them are relieved of liability and only the company is liable.
 
-292
+307
 
 Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
-293 Second sentence repealed by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability
+308 Second sentence repealed by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability
 Companies and Amendments to the Law on Companies limited by Shares, Cooperatives,
 the Commercial Register and Business Names), with effect from 1 Jan 2008
 (AS 2007 4791; BBl 2002 3148, 2004 3969).
 
-215
+216
+
+Federal Act on the Amendment of the Swiss Civil Code
 
 220
 
-Code of Obligations
-
-Art. 646294
-Art. 647295
+Art. 646309
+Art. 647310
 J. Amending the
 articles of
 association
@@ -14927,8 +15369,8 @@ association
 tors concerning an amendment of the articles of association must be
 done as a public deed and entered in the commercial register.
 
-Art. 648–649296
-Art. 650297
+Art. 648–649311
+Art. 650312
 K. Increase in
 the share capital
 I. Ordinary and
@@ -14936,8 +15378,6 @@ authorised
 capital increase
 1. Ordinary
 capital increase
-
-294
 
 1 A decision to increase the share capital is taken by means of resolu-
 
@@ -14979,22 +15419,24 @@ beneficiaries;
 
 any restriction on the transferability of new registered shares;
 
+309
+
 Repealed by No I of the FA of 4 Oct. 1991, with effect from 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
-295 Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
+310 Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
 Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
 Register and Business Names), in force since 1 Jan 2008
 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-296 Repealed by No I of the FA of 4 Oct. 1991, with effect from 1 July 1992
+311 Repealed by No I of the FA of 4 Oct. 1991, with effect from 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
-297 Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
+312 Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733: BBl 1983 II 745).
 
-216
-
-Federal Act on the Amendment of the Swiss Civil Code
+217
 
 220
+
+Code of Obligations
 
 8.
 
@@ -15006,9 +15448,9 @@ the allocation of subscription rights that have not been exercised or have been 
 the conditions to be met when exercising contractual subscription rights.
 
 3 Where the capital increase is not entered in the commercial register
-within three months, the resolution of the general meeting lapses.
 
-Art. 651298
+within three months, the resolution of the general meeting lapses.
+Art. 651313
 2. Authorised
 capital increase
 a. Basis in
@@ -15031,13 +15473,14 @@ specifications concerning the issue amount, the type of contributions,
 acquisitions in kind and the date on which the dividend entitlement
 commences.
 4 Within the limits of its authority, the board of directors may carry out
+
 share capital increases. In so doing it enacts the necessary provisions
 where these are not already laid down in the resolution of the general
 meeting.
 5 The foregoing paragraphs are subject to the regulations of the Bank-
 
-ing Act of 8 November 1934299 on reserve capital.300
-Art. 651a301
+ing Act of 8 November 1934314 on reserve capital.315
+Art. 651a316
 
 b. Amendment
 of the articles of
@@ -15049,26 +15492,27 @@ nominal amount of the authorised capital in the articles of association
 accordingly.
 
 2 On expiry of the time limit set for execution of the capital increase,
+
 the provision concerning the authorised capital increase is deleted
 from the articles of association by resolution of the board of directors.
 
-298
+313
 
 Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
-299 SR 952.0
-300 Inserted by Annex No I of the FA of 30 Sept. 2011 (Securing Stability in the Financial
+314 SR 952.0
+315 Inserted by Annex No I of the FA of 30 Sept. 2011 (Securing Stability in the Financial
 Sector), in force since 1 March 2012 (AS 2012 811; BBl 2011 4717).
-301 Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
+316 Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
 
-217
+218
+
+Federal Act on the Amendment of the Swiss Civil Code
 
 220
 
-Code of Obligations
-
-Art. 652302
+Art. 652317
 3. Common
 provisions
 a. Share
@@ -15080,132 +15524,52 @@ in accordance with the provisions governing the establishment of the
 company.
 
 2 The subscription form must make reference to the resolution of the
+
 general meeting concerning the share capital increase or the authorisation of such increase and to the resolution of the board of directors
 concerning the share capital increase. Where the law requires an issue
 prospectus, the subscription form also refers to this.
 3 Where the subscription form does not indicate a time limit, it ceases
 
 to be binding three months after it was signed.
-Art. 652a303
-b. Issue prospectus
+Art. 652a318
+b. ...
 
-1 Where new shares are publicly offered for subscription, the company
-
-publishes an issue prospectus containing information on:
-1.
-
-the content of the existing entry in the commercial register,
-with the exception of details relating to the persons authorised
-to represent the company;
-
-2.
-
-the existing amount and composition of the share capital, including the number, nominal value and type of shares and the
-preferential rights attaching to specific share classes;
-
-3.
-
-the provisions of the articles of association relating to any authorised or contingent capital increase;
-
-4.
-
-the number of dividend rights certificates and the nature of the
-associated rights;
-
-5.
-
-the most recent annual accounts and consolidated accounts
-with audit report and, if more than six months have elapsed
-since the accounting cut-off date, the interim accounts;
-
-6.
-
-the dividends distributed in the last five years or since the
-company was established;
-
-7.
-
-the resolution concerning the issue of new shares.
-
-2 A public offer is any invitation to subscribe that is not addressed
-
-solely to a limited number of persons.
-
-3 In the case of companies that do not have an auditor, the board of
-directors must arrange for an audit report to be prepared by a licensed
-
-302
-
-Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
-(AS 1992 733; BBl 1983 II 745).
-303 Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
-(AS 1992 733; BBl 1983 II 745).
-
-218
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
-
-auditor and provide information on the result of the audit in the issue
-prospectus.304
-Art. 652b305
+Art. 652b319
 c. Subscription
 right
 
 1 Every shareholder is entitled to the proportion of the newly issued
+
 shares that corresponds to his existing participation.
 2 A resolution by the general meeting to increase the share capital may
+
 cancel this subscription right only for good cause. In particular, the
 takeover of companies, parts of companies or equity interests and
 employee share ownership are deemed to be good cause. The cancellation of the subscription right must not result in any improper advantage or disadvantage to the parties involved.
 3 Where the company has granted a shareholder the right to subscribe
+
 to shares, it may not bar him from exercising such right on the basis of
 a restriction on the transferability of registered shares laid down in the
 articles of association.
-
-Art. 652c306
+Art. 652c320
 d. Making
 capital contributions
 
 Unless the law provides otherwise, capital contributions must be made
 in accordance with the provisions governing the establishment of the
 company.
-Art. 652d307
 
-e. Increase from
-equity capital
+317
 
-1 The share capital may also be increased through conversion of freely
-
-disposable equity capital.
-2 The equity capital used to meet the amount of the increase is shown
-
-in the annual accounts as approved by the shareholders and in the audit
-report of a licensed auditor. If more than six months have elapsed
-since the accounting cut-off date, audited interim accounts are required.308
-
-304
-
-305
-306
-307
-308
-
-Inserted by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
-Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
-Register and Business Names), in force since 1 Jan 2008
-(AS 2007 4791; BBl 2002 3148, 2004 3969).
-Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
+Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
-Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
+318 Inserted by No I of the FA of 4 Oct. 1991 (AS 1992 733; BBl 1983 II 745). Repealed by
+Annex No 1 of the Financial Services Act of 15 June 2018, with effect from 1 Jan. 2020
+(AS 2019 4417; BBl 2015 8901).
+319 Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
-Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
+320 Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
-Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
-Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
-Register and Business Names), in force since 1 Jan 2008
-(AS 2007 4791; BBl 2002 3148, 2004 3969).
 
 219
 
@@ -15213,7 +15577,21 @@ Register and Business Names), in force since 1 Jan 2008
 
 Code of Obligations
 
-Art. 652e309
+Art. 652d321
+e. Increase from
+equity capital
+
+1 The share capital may also be increased through conversion of freely
+
+disposable equity capital.
+
+2 The equity capital used to meet the amount of the increase is shown
+
+in the annual accounts as approved by the shareholders and in the audit
+report of a licensed auditor. If more than six months have elapsed
+since the accounting cut-off date, audited interim accounts are required.322
+Art. 652e323
+
 f. Capital
 increase report
 
@@ -15240,27 +15618,53 @@ not been exercised or have been withdrawn;
 
 the reasons for and appropriateness of special privileges accorded to specific shareholders or other persons.
 
-Art. 652f310
+Art. 652f324
 g. Audit
 confirmation
 
 1 A licensed auditor verifies the capital increase report and confirms in
 
-writing that it is complete and accurate.311
+writing that it is complete and accurate.325
 
 2 No such audit confirmation is required where the capital contribution
 
 for the new share capital is made in money, the share capital increase
 is not for the purpose of funding an acquisition in kind and subscription rights are not restricted or cancelled.
-Art. 652g312
 
+321
+322
+
+323
+324
+325
+
+220
+
+Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
+(AS 1992 733; BBl 1983 II 745).
+Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
+Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
+Register and Business Names), in force since 1 Jan 2008
+(AS 2007 4791; BBl 2002 3148, 2004 3969).
+Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
+(AS 1992 733; BBl 1983 II 745).
+Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
+(AS 1992 733; BBl 1983 II 745).
+Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
+Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
+Register and Business Names), in force since 1 Jan 2008
+(AS 2007 4791; BBl 2002 3148, 2004 3969).
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
+
+Art. 652g326
 h. Amendment
 of articles of
 association and
 statements
 required
-
-309
 
 1 Once the capital increase report and, where required, the audit con-
 
@@ -15281,23 +15685,6 @@ that the contributions have been made in accordance with the
 requirements prescribed by law, the articles of association and
 the resolution of the general meeting.
 
-Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
-(AS 1992 733; BBl 1983 II 745).
-310 Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
-(AS 1992 733; BBl 1983 II 745).
-311 Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
-Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
-Register and Business Names), in force since 1 Jan 2008
-(AS 2007 4791; BBl 2002 3148, 2004 3969).
-312 Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
-(AS 1992 733; BBl 1983 II 745).
-
-220
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
-
 2 The resolution and declarations must be done as public deeds. The
 
 notary must cite each of the documents supporting the capital increase
@@ -15308,7 +15695,7 @@ directors.
 confirmation, agreements on contributions in kind and available
 agreements on acquisitions in kind must be enclosed with the public
 deed.
-Art. 652h313
+Art. 652h327
 
 i. Entry in the
 commercial
@@ -15320,6 +15707,7 @@ issued shares
 
 board of directors notifies the amendment of the articles of
 association and its declarations for entry in the commercial register.
+
 2 It must submit:
 
 1.
@@ -15334,7 +15722,7 @@ an authenticated copy of the amended articles of association.
 3 Shares issued prior to entry of the capital increase are void; the
 
 obligations arising from the share subscription remain effective.
-Art. 653314
+Art. 653328
 
 II. Contingent
 capital increase
@@ -15348,31 +15736,13 @@ bonds and similar debt instruments issued by the company or its group
 companies and employees will be granted rights to subscribe to new
 shares (conversion or option rights).
 
-2 The share capital automatically increases whenever and to the extent
-
-that such conversion or option rights are exercised and the contribution
-obligations are discharged by set-off or payment.
-
-5 The foregoing paragraphs are subject to the regulations of the Bank-
-
-ing Act of 8 November 1934315 on reserve capital.316
-Art. 653a317
-2. Restrictions
-
-313
-314
-315
-316
-317
+326
 
 Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
-Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
+327 Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
-SR 952.0
-Inserted by Annex No I of the FA of 30 Sept. 2011 (Securing Stability in the Financial
-Sector), in force since 1 March 2012 (AS 2012 811; BBl 2011 4717).
-Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
+328 Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
 
 221
@@ -15381,13 +15751,23 @@ Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 
 Code of Obligations
 
+2 The share capital automatically increases whenever and to the extent
+
+that such conversion or option rights are exercised and the contribution
+obligations are discharged by set-off or payment.
+5 The foregoing paragraphs are subject to the regulations of the Bank-
+
+ing Act of 8 November 1934329 on reserve capital.330
+Art. 653a331
+2. Restrictions
+
 1 The nominal amount by which the share capital may be increased in
 
 this contingent manner must not exceed one-half of the existing share
 capital.
 2 The capital contribution must be at least equal to the nominal value.
 
-Art. 653b318
+Art. 653b332
 3. Basis in
 articles of
 association
@@ -15437,29 +15817,16 @@ the basis on which the issue amount is to be calculated.
 or option rights granted before the provision of the
 articles of association concerning the contingent capital increase has
 been entered in the commercial register are void.
-Art. 653c319
 
-4. Protection of
-shareholders
+329
+330
 
-1 Where bonds or similar debt instruments to which conversion or
-
-option rights attach are to be issued as part of a contingent capital
-increase, they must be offered first to the shareholders for subscription
-in proportion to the shareholders’ existing participations.
-2 This priority subscription right may be restricted or cancelled for
-
-good cause.
-3 Any cancellation of subscription rights required in order to carry out
-
-a contingent capital increase and any restriction or cancellation of
-priority subscription rights must not result in any improper advantage
-or disadvantage to the parties involved.
-318
-
-Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
+SR 952.0
+Inserted by Annex No I of the FA of 30 Sept. 2011 (Securing Stability in the Financial
+Sector), in force since 1 March 2012 (AS 2012 811; BBl 2011 4717).
+331 Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
-319 Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
+332 Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
 
 222
@@ -15468,13 +15835,32 @@ Federal Act on the Amendment of the Swiss Civil Code
 
 220
 
-Art. 653d320
+Art. 653c333
+4. Protection of
+shareholders
+
+1 Where bonds or similar debt instruments to which conversion or
+
+option rights attach are to be issued as part of a contingent capital
+increase, they must be offered first to the shareholders for subscription
+in proportion to the shareholders’ existing participations.
+
+2 This priority subscription right may be restricted or cancelled for
+
+good cause.
+3 Any cancellation of subscription rights required in order to carry out
+
+a contingent capital increase and any restriction or cancellation of
+priority subscription rights must not result in any improper advantage
+or disadvantage to the parties involved.
+Art. 653d334
 5. Protection of
 beneficiaries of
 conversion or
 option rights
 
 1 A creditor or employee who holds a conversion or option right to
+
 acquire registered shares may not be barred from exercising that right
 on account of restrictions on the transferability of registered shares,
 unless this possibility is reserved in the articles of association and the
@@ -15485,8 +15871,7 @@ capital increase, by the issue of new conversion or option rights, or in
 some other manner only if the conversion price is lowered or the
 beneficiaries are granted some other form of adequate compensation or
 if the shareholders suffer the same adverse effect.
-Art. 653e321
-
+Art. 653e335
 6. Execution of
 capital increase
 a. Exercise of
@@ -15497,48 +15882,23 @@ contribution
 
 ration that refers to the provision of the articles of association concerning the contingent capital increase; where the law requires an issue
 prospectus, the declaration must refer to it.
-
 2 A capital contribution in money or by set-off must be made through a
-banking institution subject to the Banking Act of 8 November 1934322.
+
+banking institution subject to the Banking Act of 8 November 1934336.
+
 3 The shareholder’s rights are established when the capital contribution
+
 is made.
 
-Art. 653f323
-b. Audit
-confirmation
-
-1 At the end of each financial year, or earlier at the request of the board
-
-of directors, a licensed audit expert verifies whether the issue of the
-new shares was in conformity with the law, the articles of association
-and, where required, the issue prospectus.324
-2 The auditor confirms this in writing.
-
-Art. 653g325
-c. Amendment of
-the articles of
-association
-320
-321
-322
-323
-324
-
-325
+333
 
 Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
-Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
+334 Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
-SR 952.0
-Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
+335 Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
-Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
-Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
-Register and Business Names), in force since 1 Jan 2008
-(AS 2007 4791; BBl 2002 3148, 2004 3969).
-Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
-(AS 1992 733; BBl 1983 II 745).
+336 SR 952.0
 
 223
 
@@ -15546,15 +15906,32 @@ Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 
 Code of Obligations
 
-1 On receipt of the audit confirmation, the board of directors draws up
+Art. 653f337
+b. Audit
+confirmation
+
+1 At the end of each financial year, or earlier at the request of the board
+
+of directors, a licensed audit expert verifies whether the issue of the
+new shares was in conformity with the law, the articles of association
+and, where required, the issue prospectus.338
+
+2 The auditor confirms this in writing.
+
+Art. 653g339
+c. Amendment of 1 On receipt of the audit confirmation, the board of directors draws up
+the articles of
 a public deed stating the number, nominal value and type of the newly
+association
+
 issued shares, the preferential rights attaching to specific share classes
 and the status of the share capital as at the end of the financial year or
 the date of the audit. It amends the articles of association as necessary.
+
 2 In the public deed, the notary states that the audit confirmation con-
 
 tains the required information.
-Art. 653h326
+Art. 653h340
 d. Entry in the
 commercial
 register
@@ -15563,7 +15940,7 @@ The board of directors applies for the amendment to the articles of
 association to be entered in the commercial register within three
 months of the end of the financial year and files the public deed and
 the audit confirmation.
-Art. 653i327
+Art. 653i341
 
 7. Deletion
 
@@ -15576,16 +15953,48 @@ concerning the contingent capital increase.
 2 In such public deed the notary states that the auditors’ report contains
 
 the required information.
+
+337
+338
+
+339
+340
+341
+
+224
+
+Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
+(AS 1992 733; BBl 1983 II 745).
+Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
+Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
+Register and Business Names), in force since 1 Jan 2008
+(AS 2007 4791; BBl 2002 3148, 2004 3969).
+Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
+(AS 1992 733; BBl 1983 II 745).
+Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
+(AS 1992 733; BBl 1983 II 745).
+Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
+(AS 1992 733; BBl 1983 II 745). Amended by No I 3 of the FA of 16 Dec 2005 (Law on
+Limited Liability Companies and Amendments to the Law on Companies limited by
+Shares, Cooperatives, the Commercial Register and Business Names), in force since
+1 Jan 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969)
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
+
 Art. 654
 III. Preference
 shares
-1. Requirements328
+1. Requirements342
 
 1 Pursuant to or by amendment of the articles of association, the gen-
 
 eral meeting may resolve that preference shares be issued or that
 existing shares be converted into preference shares.
+
 2 Where a company has issued preference shares, further preference
+
 shares conferring preferential rights over the existing preference shares
 may be issued only with the consent of both a special meeting of the
 adversely affected holders of the existing preference shares and of a
@@ -15595,40 +16004,25 @@ articles of association.
 
 attached to the preference shares that were conferred pursuant to the
 articles of association.
-326
-
-Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
-(AS 1992 733; BBl 1983 II 745).
-327 Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
-(AS 1992 733; BBl 1983 II 745). Amended by No I 3 of the FA of 16 Dec 2005 (Law on
-Limited Liability Companies and Amendments to the Law on Companies limited by
-Shares, Cooperatives, the Commercial Register and Business Names), in force since
-1 Jan 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969)
-328 Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
-(AS 1992 733; BBl 1983 II 745).
-
-224
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
-
-Art. 655329
+Art. 655343
 Art. 656
 2. Status of
 preference
-shares330
+shares344
 
-1 Preference shares enjoy the preferential rights vis-à-vis ordinary
+1 Preference
+
+shares enjoy the preferential rights vis-à-vis ordinary
 shares that are expressly conferred on them by the original articles of
 association or by amendment thereof. In other respects they are of
 equal status with the ordinary shares.
+
 2 In particular, preferential rights may relate to the dividend, with or
+
 without rights to cumulative dividends, to the share in the proceeds of
 liquidation and to subscription rights in the event that new shares are
 issued.
-
-Art. 656a331
+Art. 656a345
 L. Participation
 certificates
 I. Definition;
@@ -15648,7 +16042,24 @@ participation certificates and participation certificate holders.
 
 3 The participation certificates must be designated as such.
 
-Art. 656b332
+342
+
+Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
+(AS 1992 733; BBl 1983 II 745).
+343 Repealed by No I of the FA of 4 Oct. 1991, with effect from 1 July 1992
+(AS 1992 733; BBl 1983 II 745).
+344 Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
+(AS 1992 733; BBl 1983 II 745).
+345 Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
+(AS 1992 733; BBl 1983 II 745).
+
+225
+
+220
+
+Code of Obligations
+
+Art. 656b346
 II. Participation
 and share capital
 
@@ -15660,36 +16071,22 @@ share capital.
 
 contribution do not apply.
 
-3 For the purposes of the provisions governing restrictions on acquisition of a company's own shares, the general reserve, the instigation of
+3 For the purposes of the provisions governing restrictions on acquisi-
+
+tion of a company's own shares, the general reserve, the instigation of
 a special audit against the will of the general meeting and duty of
 notification in the event of capital loss, participation capital is deemed
 to be part of the share capital.
+
 4 An authorised or contingent increase of the share and participation
 
 capital must not in total exceed one-half of the combined existing
 share and participation capital.
 
-329
-
-Repealed by No I of the FA of 4 Oct. 1991, with effect from 1 July 1992
-(AS 1992 733; BBl 1983 II 745).
-330 Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
-(AS 1992 733; BBl 1983 II 745).
-331 Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
-(AS 1992 733; BBl 1983 II 745).
-332 Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
-(AS 1992 733; BBl 1983 II 745).
-
-225
-
-220
-
-Code of Obligations
-
 5 Participation capital may be created by means of an authorised or
-
 contingent capital increase.
-Art. 656c333
+
+Art. 656c347
 III. Legal
 position of
 participation
@@ -15710,48 +16107,29 @@ cate holder the right to information, the right of inspection or the right
 to instigate a special audit (Art. 697a et seq.), he may submit a written
 request for information, access to documents or the instigation of a
 special audit to the general meeting.
-Art. 656d334
+Art. 656d348
 
 2. Notice and
 resolutions of
 general meetings
 
 1 Whenever a general meeting is convened, notice must be given to
+
 participation certificate holders together with the agenda items and the
 motions tabled.
+
 2 Every resolution passed by the general meeting must be made availa-
 
 ble without delay at the seat of the company and in its registered
 branch offices for inspection by participation certificate holders. Their
 attention must be drawn to this in the notice relating to the meeting.
-Art. 656e335
-3. Representation on the board
-of directors
-
-The articles of association may grant participation certificate holders
-the right to have a representative on the board of directors.
-
-4. Pecuniary
-rights
-a. In general
-
-1 The articles of association must not place participation certificate
-
-Art. 656f 336
-
-333
-
-holders at a disadvantage as against shareholders in respect of the
-distribution of the disposable profit and the proceeds of liquidation and
-subscription to new shares.
+346
 
 Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
-334 Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
+347 Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
-335 Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
-(AS 1992 733; BBl 1983 II 745).
-336 Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
+348 Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
 
 226
@@ -15759,6 +16137,24 @@ Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 Federal Act on the Amendment of the Swiss Civil Code
 
 220
+
+Art. 656e349
+3. Representation on the board
+of directors
+
+The articles of association may grant participation certificate holders
+the right to have a representative on the board of directors.
+Art. 656f 350
+
+4. Pecuniary
+rights
+a. In general
+
+1 The articles of association must not place participation certificate
+
+holders at a disadvantage as against shareholders in respect of the
+distribution of the disposable profit and the proceeds of liquidation and
+subscription to new shares.
 
 2 Where several share classes exist, the participation certificates must
 
@@ -15769,29 +16165,48 @@ the general meeting that adversely affect the position of participation
 certificate holders are permitted only if they also adversely affect the
 position of the shareholders to whom the participation certificate
 holders are equal in status to the same degree.
-4 Unless otherwise provided by the articles of association, the preferential rights of participation certificate holders and their rights to
+4 Unless otherwise provided by the articles of association, the prefer-
+
+ential rights of participation certificate holders and their rights to
 participate in the company’s governance as laid down by the articles of
 association may be restricted or cancelled only with the consent of a
 special meeting of the participation certificate holders concerned and
 of the general meeting of all shareholders.
-
-Art. 656g337
+Art. 656g351
 b. Subscription
 rights
 
 1 Where participation capital is created, the shareholders have a sub-
 
 scription right as for the issue of new shares.
+
 2 The articles of association may provide that shareholders may sub-
 
 scribe only to shares and participation certificate holders only to participation certificates where the share capital and the participation
 capital are to be increased simultaneously in the same proportions.
+
 3 Where only the participation capital or only the share capital is to be
 
 increased or one is to be increased by a greater proportion, the subscription rights must be allocated so that shareholders and participation
 certificate holders may retain their relative participations in the overall
 capital.
-Art. 657338
+
+349
+
+Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
+(AS 1992 733; BBl 1983 II 745).
+350 Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
+(AS 1992 733; BBl 1983 II 745).
+351 Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
+(AS 1992 733; BBl 1983 II 745).
+
+227
+
+220
+
+Code of Obligations
+
+Art. 657352
 1 The articles of association may provide for the creation of dividend
 M. Dividend
 rights certificates
@@ -15805,20 +16220,6 @@ associated rights.
 
 in the disposable profit or the proceeds of liquidation or to subscribe to
 new shares.
-
-337
-
-Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
-(AS 1992 733; BBl 1983 II 745).
-338 Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
-(AS 1992 733; BBl 1983 II 745).
-
-227
-
-220
-
-Code of Obligations
-
 3 The dividend rights certificate must not have a nominal value; it must
 not be called a participation certificate or issued in exchange for a
 capital contribution stated as an asset in the balance sheet.
@@ -15828,12 +16229,12 @@ cates form a community to which the provisions governing the community of bond c
 to waive some or all rights under dividend rights certificates is binding
 only if taken by the holders of a majority of all such certificates in
 circulation.
+
 5 Dividend rights certificates may be created in favour of the compa-
 
 ny’s founder members only by means of the original articles of association.
-Art. 658339
-
-Art. 659340
+Art. 658353
+Art. 659354
 1 The company may acquire its own shares only where freely disposaN. Own shares
 I. Restrictions on ble equity capital is available in the required amount and the combined
 acquisition
@@ -15842,34 +16243,18 @@ nominal value of all such shares does not exceed 10 per cent of the
 share capital.
 
 2 Where registered shares are acquired in connection with a restriction
+
 on transferability, the foregoing upper limit is 20 per cent. The company’s own shares that exceed the threshold of 10 per cent of the share
 capital must be sold or cancelled by means of a capital reduction
 within two years.
 
-Art. 659a341
-II. Consequences 1 The voting rights on the company’s own shares and the rights associof acquisition
+352
 
-ated therewith are suspended.
-
-2 The company must set aside an amount equivalent to the cost of
-acquiring its own shares as a separate reserve.
-
-Art. 659b342
-III. Acquisition
-by subsidiaries
-
-339
-
-1 Where a company holds a majority interest in a subsidiary, any
-acquisition of its shares by such subsidiary is subject to the same
-
-Repealed by No I of the FA of 4 Oct. 1991, with effect 1 July 1992
+Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
-340 Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
+353 Repealed by No I of the FA of 4 Oct. 1991, with effect 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
-341 Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
-(AS 1992 733; BBl 1983 II 745).
-342 Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
+354 Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
 
 228
@@ -15878,15 +16263,35 @@ Federal Act on the Amendment of the Swiss Civil Code
 
 220
 
+Art. 659a355
+II. Consequences 1 The voting rights on the company’s own shares and the rights associof acquisition
+
+ated therewith are suspended.
+
+2 The company must set aside an amount equivalent to the cost of
+
+acquiring its own shares as a separate reserve.
+Art. 659b356
+
+III. Acquisition
+by subsidiaries
+
+1 Where
+
+a company holds a majority interest in a subsidiary, any
+acquisition of its shares by such subsidiary is subject to the same
 restrictions and has the same consequences as the acquisition of its
 own shares.
+
 2 Where a company acquires a majority interest in another company
+
 which holds shares of the acquirer, these shares are deemed the acquirer’s own shares.
 3 The obligation to form a reserve rests with the company holding the
+
 majority interest.
 
 Section Two: Rights and Obligations of Shareholders
-Art. 660343
+Art. 660357
 A. Entitlement to 1 Every shareholder is entitled to a pro rata share of the disposable
 a share of the
 profit to the extent that the distribution of such profit among the shareprofits and
@@ -15899,20 +16304,25 @@ I. In general
 rata share of the liquidation proceeds, unless otherwise provided by
 those articles of association that relate to the allocation of the assets of
 the dissolved company.
-3 The preferential rights attaching to specific share classes stipulated in
-the articles of association are reserved.
 
+3 The preferential rights attaching to specific share classes stipulated in
+
+the articles of association are reserved.
 Art. 661
 II. Calculation
 method
-
-343
 
 Unless the articles of association provide otherwise, the share of the
 profits and the proceeds of liquidation are calculated in proportion to
 the amounts paid up on the share capital.
 
-Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
+355
+
+Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
+(AS 1992 733; BBl 1983 II 745).
+356 Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
+(AS 1992 733; BBl 1983 II 745).
+357 Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
 
 229
@@ -15921,12 +16331,12 @@ Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 
 Code of Obligations
 
-Art. 662344
-Art. 662a345
-Art. 663346
-Art. 663a and 663b 347
-Art. 663bbis348
-B. 349Annual
+Art. 662358
+Art. 662a359
+Art. 663360
+Art. 663a and 663b 361
+Art. 663bbis362
+B. 363Annual
 
 report
 I. Additional
@@ -15936,8 +16346,8 @@ listed shares
 1. Remuneration
 
 1 Companies whose shares are listed on a stock exchange must provide
-the following additional information in the notes to the balance sheet:
 
+the following additional information in the notes to the balance sheet:
 1.
 
 all remuneration distributed directly or indirectly to current
@@ -15970,15 +16380,15 @@ all remuneration distributed directly or indirectly to close associates of the p
 
 1.
 
-344
-345
+358
+359
 
-346
-347
+360
+361
 
-348
+362
 
-349
+363
 
 230
 
@@ -16089,44 +16499,45 @@ of advisors apply mutatis mutandis.
 
 Code of Obligations
 
-Art. 663c350
-2. Shareholdings351
+Art. 663c364
+2. Shareholdings365
 
 1 Companies
 
-whose shares352 are listed on a stock exchange must
+whose shares366 are listed on a stock exchange must
 specify the significant shareholders and their shareholdings in the
 notes to the balance sheet, where these are known or ought to be
 known.
 2 Significant shareholders are defined as shareholders and groups of
+
 shareholders linked through voting rights who own more than 5 per
 cent of all voting rights. Where the articles of association provide for a
 lower percentage threshold for registered shares (Art. 685d para. 1),
 that threshold applies for purposes of the duty of disclosure.
 3 Also to be indicated are the shareholdings in the company and the
-
 conversion and option rights held by each current member of the board
 of directors, executive board and board of advisors including those
 held by their close associates, specifying the name and function of the
-member concerned.353
-Art. 663d–663h354
-Art. 664 and 665355
-Art. 665a356
-Art. 666 and 667357
-Art. 668358
+member concerned.367
 
-350
-351
-352
-353
+Art. 663d–663h368
+Art. 664 and 665369
+Art. 665a370
+Art. 666 and 667371
+Art. 668372
 
-354
+364
+365
+366
+367
 
-355
-356
+368
 
-357
-358
+369
+370
+
+371
+372
 
 232
 
@@ -16155,10 +16566,10 @@ Federal Act on the Amendment of the Swiss Civil Code
 
 220
 
-Art. 669359
-Art. 670360
+Art. 669373
+Art. 670374
 II. Valuation,
-revaluation361
+revaluation375
 
 1 Where as a result of a net loss for the year the company’s capital
 
@@ -16170,10 +16581,10 @@ share capital and the legal reserves. The revaluation amount is stated
 separately as a revaluation reserve.
 
 2 The revaluation is permitted only where a licensed auditor issues
-written confirmation for the attention of the general meeting that the
-revaluation complies with the relevant statutory provisions.362
 
-Art. 671363
+written confirmation for the attention of the general meeting that the
+revaluation complies with the relevant statutory provisions.376
+Art. 671377
 C. Reserves
 I. Legal reserves
 1. General
@@ -16207,12 +16618,12 @@ general reserve may be used only to cover losses or for measures
 designed to sustain the company through difficult times, to prevent
 unemployment or to mitigate its consequences.
 
-359
-360
-361
-362
+373
+374
+375
+376
 
-363
+377
 
 Repealed by No I 1 of the FA of 23 Dec 2011 (Financial Reporting Law), with effect from
 1 Jan 2013 (AS 2012 6679; BBl 2008 1589).
@@ -16234,18 +16645,19 @@ Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 Code of Obligations
 
 4 The provisions in para. 2 number 3 and paragraph 3 do not apply to
+
 companies whose primary purpose is to hold equity participations in
 other companies (holding companies).
-5 …364
-6 …365
+5 ...378
+6 ...379
 
-Art. 671a366
+Art. 671a380
 2. Reserve for
 own shares
 
 The reserve for the company's own shares may be written back in the
 amount of any sold or destroyed shares valued at cost.
-Art. 671b367
+Art. 671b381
 
 3. Revaluation
 reserve
@@ -16261,24 +16673,24 @@ association
 
 1 The articles of association may stipulate that amounts greater than 5
 
-Art. 672368
+Art. 672382
 per cent of the annual profit are to be allocated to reserves and that the
 reserve must contain more than the 20 per cent of paid-up share capital
 required by law.
 2 They may provide for the formation of further reserves and specify
 
 the purpose and use thereof.
-Art. 673369
+Art. 673383
 
 2. For staff
 welfare purposes
 
-364
-365
-366
-367
-368
-369
+378
+379
+380
+381
+382
+383
 
 234
 
@@ -16303,7 +16715,7 @@ Federal Act on the Amendment of the Swiss Civil Code
 
 220
 
-Art. 674370
+Art. 674384
 III. Ratio of the
 share in the
 profit to the
@@ -16343,7 +16755,7 @@ interest before
 commencement
 2 Dividends may be paid only from the disposable profit and from
 of operations and
-shares of profits reserves formed for this purpose.371
+shares of profits reserves formed for this purpose.385
 paid to board
 members
 I. Dividends
@@ -16358,16 +16770,17 @@ commencement of full operations. The articles of association must
 stipulate the latest time by which payment of such interest must cease.
 
 2 If the company is expanded by means of an issue of new shares, the
+
 resolution concerning the capital increase may provide for a specified
 amount of interest to be paid on the new shares from the investment
 account until a precisely defined date, which must be no later than the
 date on which the new operational facility commences operations.
 
-370
+384
 
 Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
-371 Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
+385 Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
 
 235
@@ -16376,7 +16789,7 @@ Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 
 Code of Obligations
 
-Art. 677372
+Art. 677386
 III. Shares of
 profits paid to
 board members
@@ -16386,7 +16799,7 @@ only out of the disposable profit and only after the allocation to the
 legal reserve has been made and a dividend of 5 per cent or a higher
 percentage laid down by the articles of association has been paid to the
 shareholders.
-Art. 678373
+Art. 678387
 
 E. Return of
 benefits
@@ -16404,11 +16817,12 @@ company to the extent these are manifestly disproportionate to the
 performance rendered in return and to the company’s economic situation.
 
 3 The claim for restitution accrues to the company and the shareholder;
-the latter sues for performance to the company.
-4 The obligation to return such benefits becomes time-barred five years
 
-after they were received.
-Art. 679374
+the latter sues for performance to the company.
+4 The obligation to return such benefits prescribes five years after they
+
+were received.
+Art. 679388
 II. Shares of
 profits paid to
 board members
@@ -16422,17 +16836,17 @@ proceedings, unless they can show that the conditions for payment of
 such shares of profits paid to board members set out in law and the
 articles of association were met; in particular, they must show that the
 payment was based on prudent accounting.
-2 …375
+2 ...389
 
-372
+386
 
 Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
-373 Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
+387 Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
-374 Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
+388 Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
-375 Repealed by the Annex to the FA of 21 June 2013, with effect from 1 Jan 2014
+389 Repealed by the Annex to the FA of 21 June 2013, with effect from 1 Jan 2014
 (AS 2013 4111; BBl 2010 6455).
 
 236
@@ -16450,6 +16864,7 @@ I. Object
 
 ation, to contribute more than the amount fixed for subscription of a
 share on issue.
+
 2 A shareholder does not have the right to reclaim the amount paid-up.
 
 Art. 681
@@ -16488,18 +16903,18 @@ respect of the share subscription or required to pay the contractual
 penalty only if he fails to make the required payment within such grace
 period.
 2 In the case of registered shares, such publication is replaced by a
+
 registered letter sent to each shareholder entered in the share register
 calling for payment and setting the grace period. In this case the grace
 period commences on receipt of the call for payment.
 3 The defaulting shareholder is liable to the company for the amount
-not covered by the contributions of the new shareholder.
 
+not covered by the contributions of the new shareholder.
 Art. 683
 1 Bearer shares may be issued only after the full nominal value has
 G. Issue and
 transfer of shares
-been
-paid up.
+been paid up.
 I. Bearer shares
 
 237
@@ -16509,18 +16924,19 @@ I. Bearer shares
 Code of Obligations
 
 2 Shares issued before the full nominal value is paid up are void.
-Claims for damages are reserved.
 
-Art. 684376
+Claims for damages are reserved.
+Art. 684390
 II. Registered
 shares
 
 1 Unless otherwise provided by law or the articles of association, the
+
 company’s registered shares are transferable without restriction.
 2 Transfer by means of transaction may also be effected by handing
 
 over the endorsed share certificate to the acquirer.
-Art. 685377
+Art. 685391
 H. Restricted
 transferability
 I. Statutory
@@ -16535,7 +16951,7 @@ by inheritance, division of estate, matrimonial property law or compulsory execu
 company may withhold consent only if the solvency of the
 acquirer is in doubt and the security requested by the company is not
 furnished.
-Art. 685a378
+Art. 685a392
 
 1 The articles of association may stipulate that registered shares may
 II. Restrictions
@@ -16549,7 +16965,7 @@ principles
 
 is cancelled.
 
-Art. 685b379
+Art. 685b393
 2. Unlisted
 registered shares
 a. Requirements
@@ -16568,15 +16984,15 @@ governing the composition of the shareholder group
 which are designed to safeguard the pursuit of the company’s objects
 or its economic independence are deemed to constitute good cause.
 
-376
+390
 
 Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
-377 Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
+391 Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
-378 Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
+392 Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
-379 Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
+393 Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
 
 238
@@ -16590,10 +17006,12 @@ Federal Act on the Amendment of the Swiss Civil Code
 acquirer fails to declare expressly that he has acquired the shares in his
 own name and for his own account.
 4 Where the shares were acquired by inheritance, division of estate,
+
 matrimonial property law or compulsory execution, the company may
 withhold its consent only if it offers to purchase the shares from the
 acquirer at their real value.
 5 The acquirer may request the court at the seat of the company to
+
 determine the real value. The costs of the valuation are borne by the
 company.
 6 Where the acquirer fails to decline such offer within a month of
@@ -16602,7 +17020,7 @@ notification of the real value, it is deemed accepted.
 7 The articles of association may not impose more restrictive condi-
 
 tions on transferability.
-Art. 685c380
+Art. 685c394
 b. Effect
 
 1 Where the consent required for transfer of shares is not given, the
@@ -16616,10 +17034,11 @@ the attendant participation rights pass to him only when the company
 has given its consent.
 
 3 Where the company fails to refuse the request for consent within
+
 three months of receipt or refuses it without just cause, consent is
 deemed to have been given.
+Art. 685d395
 
-Art. 685d381
 3. Listed
 registered shares
 a. Requirements
@@ -16634,11 +17053,11 @@ acquirer must be recognised as shareholder and such limit is exceeded.
 the company’s request the acquirer fails to declare expressly that he
 has acquired the shares in his own name and for his own account.
 
-380
+394
 
 Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
-381 Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
+395 Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
 
 239
@@ -16649,10 +17068,10 @@ Code of Obligations
 
 3 Where
 
-listed382 registered shares were acquired by inheritance,
+listed396 registered shares were acquired by inheritance,
 division of estate or matrimonial property law, entry of the acquirer
 may not be refused.
-Art. 685e383
+Art. 685e397
 
 b. Duty of
 notification
@@ -16666,7 +17085,7 @@ rights
 
 1 Where listed registered shares are acquired on a stock exchange, the
 
-Art. 685f 384
+Art. 685f 398
 attendant rights pass to the acquirer on transfer. Where listed registered shares are acquired off-exchange, the attendant rights pass to the
 acquirer as soon as he has submitted a request for recognition as
 shareholder to the company.
@@ -16688,12 +17107,12 @@ been transferred. The corresponding shares are deemed to be unrepresented at the
 nise the acquirer’s voting right and the rights associated therewith
 from the date of the court judgment and pay the acquirer damages
 unless it can show that it was not at fault.
-Art. 685g385
+Art. 685g399
 d. Time limit for
 refusal
 
-382
-383
+396
+397
 
 Where the company fails to refuse the request for recognition within
 20 days, the shareholder is deemed to have been recognised.
@@ -16701,9 +17120,9 @@ Where the company fails to refuse the request for recognition within
 Revised by the Federal Assembly Drafting Committee (Art. 33 ParlPA; AS 1974 1051).
 Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
-384 Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
+398 Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
-385 Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
+399 Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
 
 240
@@ -16712,15 +17131,18 @@ Federal Act on the Amendment of the Swiss Civil Code
 
 220
 
-Art. 686386
+Art. 686400
 4. Share register
 a. Entry
 
 1 The company keeps a share register of registered shares in which the
+
 names and addresses of the owners and usufructuaries are recorded. It
 must be kept in such a manner that it can be accessed at any time in
-Switzerland.387
+Switzerland.401
+
 2 Entry in the share register requires documentary proof that the share
+
 was acquired for ownership or of the reasons for the usufruct thereof.
 3 The company must certify such entry on the share certificate.
 4 In relation to the company the shareholder or usufructuary is the
@@ -16729,8 +17151,8 @@ person entered in the share register.
 5 The documents on which an entry is based must be retained for ten
 
 years following the deletion of the owner or usufructuary from the
-share register.388
-Art. 686a389
+share register.402
+Art. 686a403
 b. Deletion
 
 After hearing the parties involved the company may delete entries in
@@ -16740,7 +17162,7 @@ Art. 687
 
 5. Registered
 shares not fully
-paid in390
+paid in404
 
 1 The acquirer of a registered share that is not fully paid up has an
 
@@ -16760,13 +17182,13 @@ the share register.
 4 Until such time as registered shares are fully paid up, the amount of
 
 the nominal value paid up must be entered on each share certificate.
-386
-387
+400
+401
 
-388
+402
 
-389
-390
+403
+404
 
 Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
@@ -16792,8 +17214,10 @@ III. Interim
 certificates
 
 1 Interim certificates made out to the bearer may be issued only for
+
 bearer shares whose the nominal value is fully paid up. Interim certificates made out to the bearer issued before the full nominal value is
 paid up are void. Claims for damages are reserved.
+
 2 Where interim certificates made out to the named holder are issued
 
 for bearer shares, they may be transferred only in accordance with the
@@ -16805,7 +17229,7 @@ thereof.
 certificates for registered shares must be made out to a
 named holder. The transfer of such interim certificates is subject to the
 provisions governing the transfer of registered shares.
-Art. 689391
+Art. 689405
 
 1 The shareholder exercises his rights in the company’s affairs, such as
 J. Personal
@@ -16820,7 +17244,7 @@ of shareholders
 principle
 
 have them represented by a third party who, subject to contrary provision in the articles of association, need not be a shareholder.
-Art. 689a392
+Art. 689a406
 
 2. Entitlement as
 against the
@@ -16830,16 +17254,17 @@ company
 
 cised by any person authorised so to do by entry in the share register or
 a written power of attorney issued by the shareholder.
+
 2 The membership rights conferred by bearer shares may be exercised
 
 by any person who shows he is in possession of the shares by presenting them. The board of directors may direct that some other form of
 proof of possession be given.
-Art. 689b393
+Art. 689b407
 3. Representation of the
 shareholder
 a. In general
 
-391
+405
 
 1A
 
@@ -16848,9 +17273,9 @@ comply with the instructions of the represented party.
 
 Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
-392 Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
+406 Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
-393 Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
+407 Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
 
 242
@@ -16863,7 +17288,7 @@ Federal Act on the Amendment of the Swiss Civil Code
 
 ment or loan may exercise the attendant membership rights only if
 specially authorised to do so by the shareholder in writing.
-Art. 689c394
+Art. 689c408
 b. Governing
 officer as
 representative
@@ -16878,7 +17303,7 @@ representative
 
 1 Where a custodian wishes to act as representative in exercising the
 
-Art. 689d395
+Art. 689d409
 participation rights attaching to shares deposited with him, he asks the
 depositors for voting instructions prior to every general meeting.
 2 Where the depositors’ instructions cannot be obtained in good time,
@@ -16887,11 +17312,12 @@ the custodian exercises their voting rights in accordance with their
 general instructions; in the absence of general instructions, he votes in
 favour of the motions proposed by the board of directors.
 
-3 Institutions subject to the Federal Act of 8 November 1934396 on
+3 Institutions subject to the Federal Act of 8 November 1934410 on
 
-Banks and Savings Banks and professional asset managers are deemed
-to be custodians acting as representatives.
-Art. 689e397
+Banks and Savings Banks and financial institutions in accordance with
+the Financial Institutions Act of 15 June 2018411 are deemed to be
+custodians acting as representatives.412
+Art. 689e413
 d. Disclosure
 
 1 Governing officers, independent representatives of voting rights and
@@ -16899,20 +17325,26 @@ d. Disclosure
 custodians acting as representatives inform the company of the number, type, nominal value and class of the shares they represent. Failure
 to disclose such information renders the resolutions of the general
 meeting subject to challenge on the same conditions as apply to unauthorised participation in the general meeting.
-
 2 The chairman gives the general meeting the information as aggre-
 
 gates for each form of representation. If he fails to do so even though a
 shareholder has requested it, any shareholder may challenge the resolutions of the general meeting by bringing action against the company.
-
-394
+408
+409
+410
+411
+412
+413
 
 Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
-395 Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
+Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
-396 SR 952.0
-397 Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
+SR 952.0
+SR 954.1
+Amended by Annex No II 1 of the Financial Institutions Act of 15 June 2018, in force
+since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
 
 243
@@ -16923,7 +17355,7 @@ Code of Obligations
 
 Art. 690
 4. Multiple
-beneficiaries398
+beneficiaries414
 
 1 Where a share is owned collectively, the beneficiaries of the rights it
 
@@ -16966,6 +17398,7 @@ shareholders in proportion to the total nominal value of the shares
 belonging to them.
 
 2 Every shareholder has at least one vote, even if he holds only one
+
 share. However, the articles of association may impose restrictions on
 the number of votes cast by holders of multiple shares.
 3 In the event that the nominal value of the shares is reduced as part of
@@ -16984,7 +17417,7 @@ to each shareholder such that each share confers one vote.
 
 the same company may be issued only as registered shares and must be
 
-398
+414
 
 244
 
@@ -16996,10 +17429,10 @@ Federal Act on the Amendment of the Swiss Civil Code
 220
 
 fully paid up. The nominal value of these other shares must not exceed
-ten times the nominal value of the voting shares.399
+ten times the nominal value of the voting shares.415
 3 The allocation of voting rights according to number of shares is not
-applicable for:
 
+applicable for:
 1.
 
 the election of external auditors;
@@ -17015,7 +17448,7 @@ any resolution concerning the instigation of a special audit;
 
 4.
 
-any resolution concerning the initiation of a liability action.400
+any resolution concerning the initiation of a liability action.416
 
 Art. 694
 3. Entitlement to
@@ -17032,9 +17465,9 @@ voting right
 
 Art. 695
 directors, persons who have participated in any manner in the management of the company’s business have no voting rights.
-2 …401
+2 ...417
 
-Art. 696402
+Art. 696418
 1 No later than 20 days prior to the ordinary general meeting, the
 IV. Shareholders’ rights of
 annual report and audit report must be made available for inspection
@@ -17054,17 +17487,17 @@ in the form prescribed by the articles of association.
 approved by the general meeting and of the audit report from the
 company during the year following the general meeting.
 
-399
+415
 
 Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
-400 Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
+416 Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
-401 Repealed by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
+417 Repealed by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
 Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
 Register and Business Names), with effect from 1 Jan 2008
 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-402 Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
+418 Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
 
 245
@@ -17073,7 +17506,7 @@ Register and Business Names), with effect from 1 Jan 2008
 
 Code of Obligations
 
-Art. 697403
+Art. 697419
 2. Information
 and inspection
 
@@ -17087,12 +17520,14 @@ external auditors on the methods and results of their audit.
 exercise of shareholders’ rights. It may be refused where providing it
 would jeopardise the company’s trade secrets or other interests warranting protection.
 3 The company ledgers and business correspondence may be inspected
+
 only with the express authorisation of the general meeting or by resolution of the board of directors and only if measures are taken to
 safeguard trade secrets.
+
 4 Where information or inspection is refused without just cause, the
 
-court may order it on application.404
-Art. 697a405
+court may order it on application.420
+Art. 697a421
 V. Right to
 instigate a
 special audit
@@ -17101,6 +17536,7 @@ of the general
 meeting
 
 1 Any shareholder may request the general meeting to have specific
+
 matters clarified by means of a special audit, where this is necessary
 for the proper exercise of shareholders’ rights and he has already
 exercised his right to information and inspection.
@@ -17108,7 +17544,7 @@ exercised his right to information and inspection.
 
 shareholder may apply to the court within 30 days for appointment of a
 special auditor.
-Art. 697b406
+Art. 697b422
 2. If motion
 rejected by the
 general meeting
@@ -17123,15 +17559,15 @@ they make a prima facie case that the founder members or governing
 officers have violated the law or the articles of association and thereby
 harmed the company or the shareholders.
 
-403
+419
 
 Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
-404 Amended by Annex 1 No II 5 of the Civil Procedure Code of 19 Dec 2008, in force since
+420 Amended by Annex 1 No II 5 of the Civil Procedure Code of 19 Dec 2008, in force since
 1 Jan 2011 (AS 2010 1739; BBl 2006 7221).
-405 Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
+421 Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
-406 Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
+422 Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
 
 246
@@ -17140,16 +17576,17 @@ Federal Act on the Amendment of the Swiss Civil Code
 
 220
 
-Art. 697c407
+Art. 697c423
 3. Appointment
 
 1 The court decides after hearing the company and the applicant.
 2 If the court accepts the application, it entrusts an independent expert
+
 with the task of carrying out the audit. The court defines the scope of
 the audit based on the application.
 3 The court may also entrust the special audit to several experts jointly.
 
-Art. 697d408
+Art. 697d424
 4. Audit
 activities
 
@@ -17167,7 +17604,7 @@ audit.
 
 4 He is required to preserve confidentiality.
 
-Art. 697e409
+Art. 697e425
 5. Report
 
 1 The special auditor draws up a detailed report on the results of his
@@ -17181,9 +17618,9 @@ trade secrets or other interests warranting protection and therefore may
 not be presented to the applicants.
 
 3 It gives the company and the applicants the opportunity to respond to
-the content of the report, adapted as necessary, and to ask supplementary questions.
 
-Art. 697f 410
+the content of the report, adapted as necessary, and to ask supplementary questions.
+Art. 697f 426
 6. Procedure and
 publication
 
@@ -17195,15 +17632,15 @@ able to the next general meeting.
 
 to it from the company for one year following the general meeting.
 
-407
+423
 
 Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
-408 Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
+424 Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
-409 Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
+425 Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
-410 Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
+426 Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
 
 247
@@ -17212,17 +17649,20 @@ Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 
 Code of Obligations
 
-Art. 697g411
+Art. 697g427
 7. Costs
 
 1 Where the court grants the request for the appointment of a special
+
 auditor, it orders the company to make an advance payment and bear
 the costs. Where justified by special circumstances, it may order the
 applicants to bear some or all of the costs.
-2 Where the general meeting has approved the special audit, the company bears the costs.
 
-Art. 697h412
-Art. 697i413
+2 Where the general meeting has approved the special audit, the com-
+
+pany bears the costs.
+Art. 697h428
+Art. 697i429
 K. Shareholder’s
 obligation to
 report
@@ -17257,20 +17697,20 @@ from a foreign commercial register or an equivalent document.
 surname, company name, or address to the company.
 4 The obligation to give notice does not apply if the bearer shares are
 
-organised as intermediated securities in accordance with the Intermediated Securities Act of 3 October 2008414. The company shall designate the custodian where the bearer shares are held or recorded in the
+organised as intermediated securities in accordance with the Intermediated Securities Act of 3 October 2008430. The company shall designate the custodian where the bearer shares are held or recorded in the
 main register; the custodian must be in Switzerland.
 
-411
+427
 
 Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
-412 Inserted by No I of the FA of 4 Oct. 1991 (AS 1992 733; BBl 1983 II 745). Repealed by
+428 Inserted by No I of the FA of 4 Oct. 1991 (AS 1992 733; BBl 1983 II 745). Repealed by
 No I 1 of the FA of 23 Dec 2011 (Financial Reporting Law), with effect from 1 Jan 2013
 (AS 2012 6679; BBl 2008 1589).
-413 Inserted by No I 2 of the FA of 12 Dec 2014 on the Implementation of the revised
+429 Inserted by No I 2 of the FA of 12 Dec 2014 on the Implementation of the revised
 recommendations 2012 of the Financial Action Task Force, in force since 1 July 2015
 (AS 2015 1389; BBl 2014 605).
-414 SR 957.1
+430 SR 957.1
 
 248
 
@@ -17278,19 +17718,20 @@ Federal Act on the Amendment of the Swiss Civil Code
 
 220
 
-Art. 697j415
+Art. 697j431
 II. Notice of
 beneficial owner
 of shares
 
 1 Any person who alone or by agreement with third parties acquires
+
 shares in a company whose participation rights are not listed on a stock
 exchange, and thus reaches or exceeds the threshold of 25 per cent of
 the share capital or voting rights must within one month give notice to
 the company of the first name and surname and the address of the
 natural person for whom it is ultimately acting (the beneficial owner).
-2 If the shareholder is a legal entity or partnership, each natural person
 
+2 If the shareholder is a legal entity or partnership, each natural person
 that controls the shareholder in analogous application of Article 963
 paragraph 2 must be recorded as a beneficial owner. If there is no such
 person, the shareholder must give notice of this to the company.
@@ -17308,7 +17749,7 @@ the beneficial owner.
 5 The obligation to give notice does not apply if the bearer shares are
 organised as intermediated securities and deposited with a custodian in
 Switzerland or entered in the main register. The company shall designate the custodian.
-Art. 697k416
+Art. 697k432
 
 III. Notice to a
 financial
@@ -17322,7 +17763,7 @@ provide information
 
 697j relating to bearer shares is not given to the company but to a
 financial intermediary in terms of the Anti-Money Laundering Act
-of 10 October 1997417.
+of 10 October 1997433.
 
 2 The board of directors shall appoint the financial intermediary and
 
@@ -17331,7 +17772,7 @@ notify the shareholders of whom it has appointed.
 
 with information on the bearer shares for which the required notices
 have been given and ownership proven.
-415
+431
 
 Inserted by No I 2 of the FA of 12 Dec 2014 on the Implementation of the revised
 recommendations 2012 of the Financial Action Task Force
@@ -17339,10 +17780,10 @@ recommendations 2012 of the Financial Action Task Force
 Implementation of the Recommendations of the Global Forum on Transparency and the
 Exchange of Information for Tax Purposes, in force since 1 Nov. 2019
 (AS 2019 3161; BBl 2019 279)
-416 Inserted by No I 2 of the FA of 12 Dec 2014 on the Implementation of the revised
+432 Inserted by No I 2 of the FA of 12 Dec 2014 on the Implementation of the revised
 recommendations 2012 of the Financial Action Task Force, in force since 1 July 2015
 (AS 2015 1389; BBl 2014 605).
-417 SR 955.0
+433 SR 955.0
 
 249
 
@@ -17350,7 +17791,7 @@ recommendations 2012 of the Financial Action Task Force, in force since 1 July 2
 
 Code of Obligations
 
-Art. 697l418
+Art. 697l434
 IV. Register
 
 1 The company shall keep a register of bearer shareholders and of the
@@ -17375,13 +17816,14 @@ retaining the documents.
 5 The register must must be kept in such a manner that it can be ac-
 
 cessed in Switzerland at any time.
-Art. 697m419
+Art. 697m435
 V. Failure to
 comply with
 obligations to
 give notice
 
 1 For as long as the shareholder fails to comply with their obligations
+
 to give notice, the membership rights conferred by the shares in respect of which notice of acquisition must be given are suspended.
 2 The shareholder may only exercise the property rights conferred by
 
@@ -17392,20 +17834,15 @@ within one month of acquiring the shares, the property rights lapse. If
 they give notice at a later date, they may exercise the property rights
 arising from that date.
 4 The board of directors shall ensure that no shareholders exercise their
+
 rights while in breach of their obligations to give notice.
 
-Section Three:
-Organisation of the Company Limited by Shares
-A. The General Meeting
-Art. 698
-I. Powers
-
-418
+434
 
 Inserted by No I 2 of the FA of 12 Dec 2014 on the Implementation of the revised
 recommendations 2012 of the Financial Action Task Force, in force since 1 July 2015
 (AS 2015 1389; BBl 2014 605).
-419 Inserted by No I 2 of the FA of 12 Dec 2014 on the Implementation of the revised
+435 Inserted by No I 2 of the FA of 12 Dec 2014 on the Implementation of the revised
 recommendations 2012 of the Financial Action Task Force, in force since 1 July 2015
 (AS 2015 1389; BBl 2014 605).
 
@@ -17415,9 +17852,16 @@ Federal Act on the Amendment of the Swiss Civil Code
 
 220
 
+Section Three:
+Organisation of the Company Limited by Shares
+A. The General Meeting
+Art. 698
+I. Powers
+
 1 The supreme governing body of a company limited by shares is the
 
 general meeting.
+
 2 It has the following inalienable powers:
 
 1.
@@ -17429,7 +17873,7 @@ to determine and amend the articles of association;
 to elect the members of the board of directors and the external
 auditors;
 
-3.420 to approve the management report and the consolidated accounts;
+3.436 to approve the management report and the consolidated accounts;
 4.
 
 to approve the annual accounts and resolutions on the allocation of the disposable profit, and in particular to set the dividend and the shares of profits paid to board members;
@@ -17440,46 +17884,39 @@ to discharge the members of the board of directors;
 
 6.
 
-to pass resolutions concerning the matters reserved to the general meeting by law or the articles of association.421
+to pass resolutions concerning the matters reserved to the general meeting by law or the articles of association.437
 
 Art. 699
 1 The general meeting is convened by the board of directors or, where
 II. Convocation
 and agenda items
-necessary, by the external auditors.423 The liquidators and the repre1. Right and
-duty422
+necessary, by the external auditors.439 The liquidators and the repre1. Right and
+duty438
 sentatives of bond creditors also have the right to convene general
 
 meetings.
-2 The ordinary general meeting takes place every year within six
+2 The
+
+ordinary general meeting takes place every year within six
 months of the end of the financial year, and extraordinary general
 meetings are convened as and when required.
-3 A general meeting may also be convened by one or more shareholders together representing at least 10 per cent of the share capital.
+
+3 A general meeting may also be convened by one or more sharehold-
+
+ers together representing at least 10 per cent of the share capital.
 Shareholders together representing shares with a nominal value of 1
 million francs may demand that an item be placed on the agenda.
-Meetings are convened and items placed on the agenda by written
-request, including details of agenda items and motions.424
-4 Where the board of directors fails to grant such a request within a
 
-reasonable time, the court must at the request of the applicant order
-that a general meeting be convened.
-
-420
-421
-422
-423
-424
+436
 
 Amended by No I 1 of the FA of 23 Dec 2011 (Financial Reporting Law), in force since
 1 Jan 2013 (AS 2012 6679; BBl 2008 1589).
-Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
+437 Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
-Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
+438 Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
-Term in accordance with No II 2 of the FA of 4 Oct. 1991, in force since 1 July 1992
+439 Term in accordance with No II 2 of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745). This amendment has been made throughout the Code.
-Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
-(AS 1992 733; BBl 1983 II 745).
 
 251
 
@@ -17487,23 +17924,30 @@ Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 
 Code of Obligations
 
-Art. 700425
+Meetings are convened and items placed on the agenda by written
+request, including details of agenda items and motions.440
+4 Where the board of directors fails to grant such a request within a
+
+reasonable time, the court must at the request of the applicant order
+that a general meeting be convened.
+Art. 700441
 2. Form
 
 1 Notice convening the general meeting must be given no later than 20
 
 days before the date for which it is scheduled in the form prescribed by
 the articles of association.
-
 2 The notice convening the meeting must include the agenda items and
 
 the motions of the board of directors and the shareholders who have
 requested that a general meeting be called or an item be placed on the
 agenda.
+
 3 No resolutions may be made on motions relating to agenda items that
+
 were not duly notified; exceptions to this are motions to convene an
 extraordinary general meeting or to carry out a special audit and to
-appoint an auditor at the request of a shareholder.426.
+appoint an auditor at the request of a shareholder.442.
 4 No advance notice is required to propose motions on duly notified
 
 agenda items and to debate items without passing resolutions.
@@ -17519,8 +17963,7 @@ formal requirements for convening meetings.
 
 on all matters within the remit of the general meeting, provided that
 the owners or representatives of all the shares are present.
-Art. 702427
-
+Art. 702443
 III. Preparatory
 measures;
 minutes
@@ -17528,7 +17971,27 @@ minutes
 1 The board of directors takes the necessary measures to determine
 
 voting rights.
+
 2 It ensures that minutes are kept. These record:
+
+440
+
+Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
+(AS 1992 733; BBl 1983 II 745).
+441 Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
+(AS 1992 733; BBl 1983 II 745).
+442 Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
+Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
+Register and Business Names), in force since 1 Jan 2008
+(AS 2007 4791; BBl 2002 3148, 2004 3969).
+443 Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
+(AS 1992 733; BBl 1983 II 745).
+
+252
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
 
 1.
 
@@ -17548,24 +18011,8 @@ the requests for information and the answers given in reply;
 the statements made by shareholders for the record.
 
 3 The shareholders are entitled to inspect the minutes.
-425
 
-Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
-(AS 1992 733; BBl 1983 II 745).
-426 Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
-Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
-Register and Business Names), in force since 1 Jan 2008
-(AS 2007 4791; BBl 2002 3148, 2004 3969).
-427 Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
-(AS 1992 733; BBl 1983 II 745).
-
-252
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
-
-Art. 702a428
+Art. 702a444
 IV. Participation
 of members of
 the board of
@@ -17577,19 +18024,19 @@ Art. 703
 
 V. Resolutions
 and elections
-1. In general429
+1. In general445
 
 Unless otherwise provided by law or the articles of association, the
 general meeting passes resolutions and conducts elections by an absolute majority of the voting rights represented.
-Art. 704430
+Art. 704446
 
 2. Important
 resolutions
 
 1 A resolution by the general meeting requires at least two-thirds of the
+
 voting rights represented and an absolute majority of the nominal
 value of shares represented for:
-
 1.
 
 any amendment of the company’s objects;
@@ -17602,34 +18049,22 @@ the introduction of shares with preferential voting rights;
 
 any restriction on the transferability of registered shares;
 
-4.431 an authorised or contingent capital increase or the creation of
+4.447 an authorised or contingent capital increase or the creation of
 reserve capital in accordance with Article 12 of the Banking
-Act of 8 November 1934432;
+Act of 8 November 1934448;
+
 5.
+
+444
+
+445
+
+446
+447
+448
 
 a capital increase funded by equity capital, against contributions in kind or to fund acquisitions in kind and the granting of
 special privileges;
-
-6.
-
-any restriction or cancellation of the subscription right;
-
-7.
-
-a relocation of the seat of the company;
-
-8.433 the dissolution of the company
-2 Provisions of the articles of association which stipulate that larger
-
-majorities than those prescribed by law are required in order to make
-428
-
-429
-
-430
-431
-432
-433
 
 Inserted by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
 Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
@@ -17644,10 +18079,6 @@ Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 Amended by Annex No I of the FA of 30 Sept. 2011 (Securing Stability in the Financial
 Sector), in force since 1 March 2012 (AS 2012 811; BBl 2011 4717).
 SR 952.0
-Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
-Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
-Register and Business Names), in force since 1 Jan 2008
-(AS 2007 4791; BBl 2002 3148, 2004 3969.
 
 253
 
@@ -17655,6 +18086,18 @@ Register and Business Names), in force since 1 Jan 2008
 
 Code of Obligations
 
+6.
+
+any restriction or cancellation of the subscription right;
+
+7.
+
+a relocation of the seat of the company;
+
+8.449 the dissolution of the company
+2 Provisions of the articles of association which stipulate that larger
+
+majorities than those prescribed by law are required in order to make
 certain resolutions may themselves be introduced only with the
 planned majority.
 3 Registered shareholders who did not vote in favour of a resolution to
@@ -17664,7 +18107,8 @@ voting rights are not bound by restrictions on the transferability of
 their shares imposed by the articles of association for six months
 following publication of such resolutions in the Swiss Official Gazette
 of Commerce.
-Art. 704a434
+Art. 704a450
+
 3. Conversion of
 bearer shares
 into registered
@@ -17677,7 +18121,7 @@ The articles of association must not impede the conversion.
 VI. Dismissal of
 the board of
 directors and the
-auditors435
+auditors451
 
 1 The general meeting is entitled to dismiss the members of the board
 
@@ -17692,10 +18136,32 @@ general meeting tions of the general meeting which violate the law or the articl
 1. Right of
 association by bringing action against the company before the court.
 action and
-2 In particular, challenges may be brought against resolutions which
-grounds436
+grounds452
+449
 
-434
+Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
+Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
+Register and Business Names), in force since 1 Jan 2008
+(AS 2007 4791; BBl 2002 3148, 2004 3969.
+450 Inserted by No I 2 of the FA of 12 Dec 2014 on the Implementation of the revised
+recommendations 2012 of the Financial Action Task Force, in force since 1 July 2015
+(AS 2015 1389; BBl 2014 605).
+451 Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
+Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
+Register and Business Names), in force since 1 Jan 2008
+(AS 2007 4791; BBl 2002 3148, 2004 3969).
+452 Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
+Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
+Register and Business Names), in force since 1 Jan 2008
+(AS 2007 4791; BBl 2002 3148, 2004 3969).
+
+254
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
+
+2 In particular, challenges may be brought against resolutions which
 
 1.
 
@@ -17712,54 +18178,38 @@ manner;
 give rise to the unequal treatment or disadvantaging of the
 shareholders in a manner not justified by the company’s objects;
 
-Inserted by No I 2 of the FA of 12 Dec 2014 on the Implementation of the revised
-recommendations 2012 of the Financial Action Task Force, in force since 1 July 2015
-(AS 2015 1389; BBl 2014 605).
-435 Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
-Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
-Register and Business Names), in force since 1 Jan 2008
-(AS 2007 4791; BBl 2002 3148, 2004 3969).
-436 Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
-Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
-Register and Business Names), in force since 1 Jan 2008
-(AS 2007 4791; BBl 2002 3148, 2004 3969).
-
-254
-
-Federal Act on the Amendment of the Swiss Civil Code
-
 4.
 
-220
-
 transform the company into a non-profit organisation without
-the consent of all the shareholders.437
+the consent of all the shareholders.453
 
-3–4 …438
+3–4 ...454
 5 A court judgment that annuls a resolution made by the general meet-
 
 ing is effective for and against all the shareholders.
-Art. 706a439
+Art. 706a455
 
 2. Procedure
 
 1 The right to challenge lapses if the action is not brought within two
+
 months of the general meeting.
+
 2 Where the board of directors is the claimant, the court appoints a
 
 representative for the company.
 
-3 …440
+3 ...456
 
-Art. 706b441
-VIII. Nullity442
+Art. 706b457
+VIII. Nullity458
 
-437
-438
-439
-440
-441
-442
+453
+454
+455
+456
+457
+458
 
 In particular, resolutions of the general meeting are void if they:
 1.
@@ -17771,11 +18221,6 @@ other shareholder rights that are mandatory in law;
 
 restrict the shareholders’ rights of control beyond the legally
 permissible degree, or
-
-3.
-
-disregard the basic structures of the company limited by shares
-or the provisions on capital protection.
 
 Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
@@ -17798,27 +18243,32 @@ Register and Business Names), in force since 1 Jan 2008
 
 Code of Obligations
 
-B. The Board of Directors443
+3.
+
+disregard the basic structures of the company limited by shares
+or the provisions on capital protection.
+
+B. The Board of Directors459
 Art. 707
 I. In general
-1. Eligibility444
+1. Eligibility460
 
 1 The
 
-company’s board of directors comprises one or more members.445
+company’s board of directors comprises one or more members.461
 
-2 …446
+2 ...462
 3 Where a legal entity or commercial company holds an equity partici-
 
 pation in the company, it is not eligible as such to serve as a member
 of the board of directors; however, its representative may be elected in
 its stead.
-Art. 708447
-2. …
+Art. 708463
+2. ...
 
-Art. 709448
+Art. 709464
 3. Representation of shareholder classes
-and groups449
+and groups465
 
 1 Where two or more different share classes exist with regard to voting
 
@@ -17829,16 +18279,16 @@ one representative to the board of directors.
 
 minorities or specific groups of shareholders.
 
-443
-444
-445
+459
+460
+461
 
-446
+462
 
-447
+463
 
-448
-449
+464
+465
 
 256
 
@@ -17869,34 +18319,36 @@ Federal Act on the Amendment of the Swiss Civil Code
 
 220
 
-Art. 710450
+Art. 710466
 4. Term of
-office451
+office467
 
 1 The members of the board of directors are elected for a three-year
-
 term of office unless the articles of association provide otherwise.
 However, the term of office must not exceed six years.
-
 2 Re-election is possible.
 
-Art. 711452
-Art. 712453
+Art. 711468
+Art. 712469
 II. Organisation
 1. Chairman and
 secretary
 
 1 The board of directors appoints a chairman and a secretary. The latter
+
 need not be a member of the board of directors.
+
 2 The articles of association may stipulate that the chairman be elected
 
 by the general meeting.
-Art. 713454
+Art. 713470
 2. Resolutions
 
 1 The resolutions of the board of directors are made by majority of
+
 votes cast. The chairman has a casting vote, unless the articles of
 association provide otherwise.
+
 2 Resolutions may also be made by written consent to a proposed
 
 motion, provided no member requests that it be debated orally.
@@ -17904,17 +18356,18 @@ motion, provided no member requests that it be debated orally.
 
 are kept of the board’s discussions and resolutions and
 signed by the chairman and the secretary.
-Art. 714455
+Art. 714471
+
 3. Void resolutions
 
-450
-451
+466
+467
 
-452
+468
 
-453
-454
-455
+469
+470
+471
 
 The grounds for the nullity of resolutions by the general meeting apply
 mutatis mutandis to resolutions by the board of directors.
@@ -17942,7 +18395,7 @@ Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 
 Code of Obligations
 
-Art. 715456
+Art. 715472
 4. Right to
 convene
 meetings
@@ -17950,7 +18403,7 @@ meetings
 Any member of the board of directors may request that the chairman
 convene a meeting without delay, but must state the reasons for his
 request.
-Art. 715a457
+Art. 715a473
 
 5. Right to
 information and
@@ -17976,9 +18429,10 @@ available to him for inspection.
 heard or an application to inspect documents, the board of directors
 rules on the matter.
 6 Rulings or resolutions of the board of directors conferring on the
-directors more extensive rights to obtain information or inspect documents are reserved.
 
-Art. 716458
+directors more extensive rights to obtain information or inspect documents are reserved.
+Art. 716474
+
 III. Duties
 1. In general
 
@@ -17988,11 +18442,11 @@ served to the general meeting by law or the articles of association.
 2 The board of directors manages the business of the company, unless
 
 responsibility for such management has been delegated.
-Art. 716a459
+Art. 716a475
 2. Nontransferable
 duties
 
-456
+472
 
 1 The board of directors has the following non-transferable and inal-
 
@@ -18000,11 +18454,11 @@ ienable duties:
 
 Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
-457 Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
+473 Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
-458 Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
+474 Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
-459 Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
+475 Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
 
 258
@@ -18038,7 +18492,7 @@ articles of association, operational regulations and directives;
 
 6.
 
-compilation of the annual report460, preparation for the general
+compilation of the annual report476, preparation for the general
 meeting and implementation of its resolutions;
 
 7.
@@ -18046,16 +18500,17 @@ meeting and implementation of its resolutions;
 notification of the court in the event that the company is overindebted.
 
 2 The board of directors may assign responsibility for preparing and
+
 implementing its resolutions or monitoring transactions to committees
 or individual members. It must ensure appropriate reporting to its
 members.
-
-Art. 716b461
+Art. 716b477
 3. Delegation of
 business
 management
 
 1 The articles of association may authorise the board of directors to
+
 delegate the management of all or part of the company’s business to
 individual members or third parties in accordance with its organisational regulations.
 2 These regulations regulate the management of the company’s busi-
@@ -18065,19 +18520,20 @@ and, in particular, regulate the company’s internal reporting. On request, the
 the organisation of the business management to shareholders and
 company creditors with a demonstrable interest warranting protection.
 
-3 Where management of the company’s business has not been delegated, it is the responsibility of all the members of the board of directors.
+3 Where management of the company’s business has not been delegat-
 
-Art. 717462
+ed, it is the responsibility of all the members of the board of directors.
+Art. 717478
 IV. Duty of care
 and loyalty
 
-460
-461
+476
+477
 
 Revised by the Federal Assembly Drafting Committee (Art. 33 ParlPA; AS 1974 1051).
 Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
-462 Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
+478 Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
 
 259
@@ -18087,11 +18543,13 @@ Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 Code of Obligations
 
 1 The members of the board of directors and third parties engaged in
+
 managing the company’s business must perform their duties with all
 due diligence and safeguard the interests of the company in good faith.
-2 They must afford the shareholders equal treatment in like circumstances.
+2 They must afford the shareholders equal treatment in like circum-
 
-Art. 718463
+stances.
+Art. 718479
 V. Representation
 1. In general
 
@@ -18111,12 +18569,13 @@ represent the company.
 resident in Switzerland. This person must be a member of the board of
 directors or an executive officer. They must have access to the share
 register and to the register under Article 697l, unless this register is
-kept by a financial intermediary.464
-Art. 718a465
+kept by a financial intermediary.480
+Art. 718a481
 2. Scope and
 restriction
 
 1 The persons with authority to represent the company may carry out
+
 any legal acts on behalf of the company that are consistent with the
 company’s objects.
 2 A restriction of such authority has no effect as against bona fide third
@@ -18125,17 +18584,17 @@ parties; any provisions governing exclusive representation of the head
 office or a branch office or governing joint representation of the company that are entered in the commercial register are exceptions to this
 rule.
 
-463
+479
 
 Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
-464 Inserted by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
+480 Inserted by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
 Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
 Register and Business Names) (AS 2007 4791; BBl 2002 3148, 2004 3969). Amended by
 No I 2 of the FA of 12 Dec 2014 on the Implementation of the revised recommendations
 2012 of the Financial Action Task Force, in force since 1 July 2015
 (AS 2015 1389; BBl 2014 605).
-465 Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
+481 Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
 
 260
@@ -18144,7 +18603,7 @@ Federal Act on the Amendment of the Swiss Civil Code
 
 220
 
-Art. 718b466
+Art. 718b482
 3. Contracts
 between the
 company and its
@@ -18157,34 +18616,34 @@ everyday business where the value of the company's goods or services
 does not exceed 1,000 francs.
 Art. 719
 
-3. Signatures467
+3. Signatures483
 
 The persons with authority to represent the company must sign by
 appending their signature to the business name of the company.
 Art. 720
 
-4. Registration468
+4. Registration484
 
 The board of directors must apply to have the persons with authority to
 represent the company entered in the commercial register and submit
 an authenticated copy of the relevant resolution. They must enter their
 own signatures in person at the commercial registry or submit these in
 a duly authenticated form.
-Art. 721469
+Art. 721485
 
 5. Registered
 attorneys and
 commercial
-agents470
+agents486
 
-466
+482
 
-467
+483
 
-468
+484
 
-469
-470
+485
+486
 
 The board of directors may appoint registered attorneys and other
 commercial agents.
@@ -18214,16 +18673,16 @@ Register and Business Names), in force since 1 Jan 2008
 
 Code of Obligations
 
-Art. 722471
+Art. 722487
 VI. Directors’
 and officers’
-liability472
+liability488
 
-The company is liable for any loss or damage caused by unauthorised
-acts carried out in the exercise of his company function by a person
-with authority to represent the company or manage its business.
-Art. 723–724473
-Art. 725474
+The company is liable for any damage caused by unauthorised acts
+carried out in the exercise of his company function by a person with
+authority to represent the company or manage its business.
+Art. 723–724489
+Art. 725490
 
 VII. Capital loss
 and overindebtedness
@@ -18235,34 +18694,39 @@ capital and the legal reserves are no longer covered, the board of
 directors must without delay convene a general meeting and propose
 financial restructuring measures.
 2 Where there is good cause to suspect overindebtedness, an interim
+
 balance sheet must be drawn up and submitted to a licensed auditor for
-examination.475 If the interim balance sheet shows that the claims of
+examination.491 If the interim balance sheet shows that the claims of
 the company’s creditors are not covered, whether the assets are appraised at going concern or liquidation values, the board of directors
 must notify the court unless certain company creditors subordinate
 their claims to those of all other company creditors to the extent of the
 capital deficit.
-3 If the company does not have an auditor, the licensed auditor must
-comply with the reporting duties of the auditor conducting a limited
-audit.476
 
-Art. 725a477
+3 If the company does not have an auditor, the licensed auditor must
+
+comply with the reporting duties of the auditor conducting a limited
+audit.492
+
+Art. 725a493
 2. Commencement or stay of
 insolvency
 proceedings
-471
-472
+487
+488
 
-473
-474
-475
+489
+490
+491
 
-476
+492
 
-477
+493
 
 262
 
-1 On receiving notification, the court commences insolvency proceedings. On application by the board of directors or by a creditor it may
+1 On receiving notification, the court commences insolvency proceed-
+
+ings. On application by the board of directors or by a creditor it may
 
 Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
@@ -18297,17 +18761,18 @@ the board of directors of its power of disposal or make its resolutions
 conditional on the consent of the administrative receiver. It defines the
 duties of the administrative receiver.
 3 Public notice of the stay of insolvency proceedings is required only
-where necessary to protect third parties.
 
+where necessary to protect third parties.
 Art. 726
 VIII. Dismissal
-and suspension478
+and suspension494
 
 1 The board of directors may dismiss committees, managing directors,
 
 executive officers, registered attorneys and other commercial agents
 that it has appointed at any time.
 2 The registered attorneys and commercial agents appointed by the
+
 general meeting may be suspended from their duties at any time by the
 board of directors, providing a general meeting is convened immediately.
 3 Claims
@@ -18316,7 +18781,7 @@ for compensation by persons dismissed or suspended are
 
 reserved.
 
-C. 479 The External Auditors
+C. 495 The External Auditors
 Art. 727
 I. Audit require- 1 The following companies must have their annual accounts and if
 ment
@@ -18332,17 +18797,17 @@ b. have bonds outstanding,
 c. contribute at least 20 per cent of the assets or of the turnover to the consolidated accounts of a company in terms
 of letter a or b;
 
-2.480 companies that exceed two of the following thresholds in two
+2.496 companies that exceed two of the following thresholds in two
 successive financial years:
-478
+494
 
 Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
-479 Amended by No I 1 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
+495 Amended by No I 1 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
 Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
 Register and Business Names), in force since 1 Jan 2008
 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-480 Amended by No I of the FA of 17 June 2011 (Auditing Law), in force since 1 Jan 2012
+496 Amended by No I of the FA of 17 June 2011 (Auditing Law), in force since 1 Jan 2012
 (AS 2011 5863; BBl 2008 1589). See also the Transitional provision below relating to this
 amendment.
 
@@ -18405,7 +18870,7 @@ audit
 1 Publicly traded companies must appoint as an auditor an audit firm
 
 under state oversight in terms of the Auditor Oversight Act of
-16 December 2005481. They must also arrange for audits that must be
+16 December 2005497. They must also arrange for audits that must be
 carried out in terms of the statutory provisions by a licensed auditor or
 a licensed audit expert to be carried out by a state supervised audit
 company.
@@ -18414,7 +18879,7 @@ company.
 appoint as auditor a licensed audit expert in terms of the Auditor
 Oversight Act of 16 December 2005. They must also arrange for audits
 that must be carried out in terms of the statutory provisions by a licensed auditor to be carried out by a licensed audit expert.
-481
+497
 
 264
 
@@ -18430,7 +18895,7 @@ audit
 
 Companies that are required to have a limited audit must appoint as
 auditor a licensed auditor in terms of the Auditor Oversight Act of
-16 December 2005482.
+16 December 2005498.
 Art. 728
 
 III. Ordinary
@@ -18486,11 +18951,13 @@ management or administrative body and to other persons with a decision-making fu
 
 be members of the board of directors or exercise any other decisionmaking function in the company being audited.
 
-5 There is no independence if persons who do not meet the requirements of independence are closely connected to the auditor, persons
+5 There is no independence if persons who do not meet the require-
+
+ments of independence are closely connected to the auditor, persons
 involved in the audit, the members of the supreme management or
 administrative bodies or others persons with a decision-making function.
 
-482
+498
 
 SR 221.302
 
@@ -18532,7 +18999,6 @@ carrying out the audit and in determining the extent of the audit.
 3 The management of the board of directors is not the subject matter of
 
 the audit carried out by the auditor.
-
 Art. 728b
 b. Audit report
 
@@ -18541,8 +19007,8 @@ b. Audit report
 report with conclusions on the financial reporting, the internal system
 of control as well as the conduct and the result of the audit.
 2 The auditor provides the general meeting with a summary report in
-writing on the result of the audit. This report contains:
 
+writing on the result of the audit. This report contains:
 1.
 
 an assessment on the result of the audit;
@@ -18571,28 +19037,26 @@ c. Duty to notify
 
 articles of association or the organisational regulations, it gives notice
 of this to the board of directors in writing.
-
-266
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
-
 2 In addition, it informs the general meeting of any infringements of
 
 the law or the articles of association, if:
 1.
+266
 
 these are material; or
 
+Federal Act on the Amendment of the Swiss Civil Code
+
 2.
+
+220
 
 the board of directors fails to take any appropriate measures on
 the basis of written notice given by the auditor.
 
 3 If the company is clearly overindebted and the board of directors
-fails to notify the court of this, then the auditor will notify the court.
 
+fails to notify the court of this, then the auditor will notify the court.
 Art. 729
 IV. Limited audit 1 The auditor must be independent and form its audit assessment
 (Review)
@@ -18615,7 +19079,6 @@ audit
 1 The auditor examines whether there are circumstances that indicate
 
 that:
-
 1.
 
 the annual accounts do not comply with the statutory provisions or the articles of association;
@@ -18653,19 +19116,21 @@ being audited;
 
 information on the person who managed the audit, and on his
 specialist qualifications.
+
+2 The report must be signed by the person who managed the audit.
+
 267
 
 220
 
 Code of Obligations
 
-2 The report must be signed by the person who managed the audit.
-
 Art. 729c
 c. Duty to notify
 
 If the company is obviously overindebted and the board of directors
 fails to notify the court, then the auditor will notify the court.
+Art. 730
 
 V. Common
 provisions
@@ -18673,8 +19138,6 @@ provisions
 of the auditor
 
 1 The general meeting appoints the auditor.
-
-Art. 730
 2 One or more natural persons or legal entities or partnerships may be
 
 appointed.
@@ -18684,8 +19147,8 @@ auditor provided they meet the requirements of this Code. The provisions on inde
 4 At least one member of the auditor must be resident in Switzerland,
 
 or have its registered office or a registered branch office in Switzerland.
-
 Art. 730a
+
 2. Term of office
 of the auditor
 
@@ -18715,22 +19178,21 @@ and information that it requires, in writing if so requested.
 assessments, unless it is required by law to disclose such information.
 In its reports, in submitting notices and in providing information to the
 general meeting, it safeguards the business secrets of the company.
-
-268
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
-
 Art. 730c
 4. Documentation and
 safekeeping of
 documents
 
+268
+
 1 The auditor must document all audit services and keep audit reports
 
 and any other essential documents for at least ten years. It must ensure
 that electronic data can be made readable for the same period.
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
 
 2 The documents must make it possible to confirm compliance with the
 
@@ -18747,6 +19209,7 @@ audit report must be submitted, before the annual accounts and the
 consolidated accounts are approved at the general meeting, and a
 resolution is passed on the allocation of the balance sheet profit.
 2 If an ordinary audit is carried out, the auditor must be present at the
+
 general meeting. The general meeting may waive the presence of the
 auditor by unanimous resolution.
 3 If the required audit report is not submitted, the resolutions on the
@@ -18772,13 +19235,23 @@ duties that adversely affect its independence.
 
 individual aspects thereof.
 
-D.483 Defects in the Organisation of the Company
+D.499 Defects in the Organisation of the Company
 Art. 731b
 1 Any shareholder or creditor or the commercial registrar may request
 
 the court to take the required measures if a company has any of the
 following organisational defects:
-483
+
+499
+
+1.
+
+The company lacks any of the required corporate bodies.
+
+2.
+
+A required corporate body of the company is not composed
+correctly.
 
 Inserted by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
 Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
@@ -18791,19 +19264,10 @@ Register and Business Names), in force since 1 Jan 2008
 
 Code of Obligations
 
-1.
-
-The company lacks any of the required corporate bodies.
-
-2.
-
-A required corporate body of the company is not composed
-correctly.
-
 3.
 
 The company is not keeping the share register or the register of
-its reported beneficial owners in accordance with the regulations.484
+its reported beneficial owners in accordance with the regulations.500
 
 The court may in particular:
 1.
@@ -18817,13 +19281,15 @@ appoint the required corporate body or an administrator;
 3.
 
 dissolve the company and order its liquidation according to the
-regulations on insolvency proceedings.485
+regulations on insolvency proceedings.501
 
 2 If the court appoints the required corporate body or an administrator,
 
 it determines the duration for which the appointment is valid. It requires the company to bear the costs and to make an advance payment
 to the appointed persons.
+
 3 If there is good cause, the company may request the court to remove
+
 the persons the court has appointed.
 
 Section Four: Reduction of the Share Capital
@@ -18836,22 +19302,27 @@ capital
 
 tal without simultaneously replacing the decrease with new, fully paidup capital, the general meeting must pass a resolution to amend the
 articles of association accordingly.
-
 2 The resolution may be adopted only where it has been ascertained by
 
 means of a special audit report that the claims of the company’s creditors are fully covered despite the reduction in the share capital. The
 audit report must be prepared by a licensed audit expert. The licensed
+audit expert must be present at the general meeting which adopts the
+resolution.502
 
-484
+500
 
 Amended by No I 1 of the FA of 21 June 2019 on the Implementation of the
 Recommendations of the Global Forum on Transparency and the Exchange of Information
 for Tax Purposes, in force since 1 Nov. 2019 (AS 2019 3161; BBl 2019 279). When the
 Amendment of 17 March 2017 of the CO (Commercial Register Law) comes into force
 (BBl 2017 2433), para. 1 is amended in accordance with No II of this Amendment.
-485 Inserted by No I 1 of the FA of 21 June 2019 on the Implementation of the
+501 Inserted by No I 1 of the FA of 21 June 2019 on the Implementation of the
 Recommendations of the Global Forum on Transparency and the Exchange of Information
 for Tax Purposes, in force since 1 Nov. 2019 (AS 2019 3161; BBl 2019 279).
+502 Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
+Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
+Register and Business Names), in force since 1 Jan 2008
+(AS 2007 4791; BBl 2002 3148, 2004 3969).
 
 270
 
@@ -18859,17 +19330,17 @@ Federal Act on the Amendment of the Swiss Civil Code
 
 220
 
-audit expert must be present at the general meeting which adopts the
-resolution.486
 3 The resolution must contain the results of the audit report and the
-method by which the capital reduction is to be carried out.487
+
+method by which the capital reduction is to be carried out.503
 4 Any book profit arising from the capital reduction must be used
+
 solely for write-downs.
 5 The share capital may be reduced below 100,000 francs only if it is at
 
 the same time replaced by new fully paid-up capital of at least 100,000
-francs.488
-Art. 732a489
+francs.504
+Art. 732a505
 B. Cancellation
 of shares in the
 event of
@@ -18885,17 +19356,7 @@ be cancelled.
 have subscription rights that may not be withdrawn from them.
 Art. 733
 B. Call on
-creditors490
-
-486
-
-487
-
-488
-
-489
-
-490
+creditors506
 
 If the general meeting passes a resolution to reduce the share capital,
 the board of directors must give public notice of the resolution three
@@ -18905,23 +19366,21 @@ that within two months commencing with the third publication in the
 Swiss Official Gazette of Commerce that they may register their
 claims to be satisfied or secured.
 
+503
+
 Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
 Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
 Register and Business Names), in force since 1 Jan 2008
 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
+504 Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
 Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
 Register and Business Names), in force since 1 Jan 2008
 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
+505 Inserted by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
 Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
 Register and Business Names), in force since 1 Jan 2008
 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-Inserted by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
-Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
-Register and Business Names), in force since 1 Jan 2008
-(AS 2007 4791; BBl 2002 3148, 2004 3969).
-Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
+506 Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
 Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
 Register and Business Names), in force since 1 Jan 2008
 (AS 2007 4791; BBl 2002 3148, 2004 3969).
@@ -18934,19 +19393,19 @@ Code of Obligations
 
 Art. 734
 C. Implementation of the
-reduction491
+reduction507
 
 The reduction of the share capital may be carried out only after the
 time limit set for the creditors has expired and the registered claims
 have been satisfied or secured and may be entered in the commercial
 register only when it has been verified by public deed that the provisions of this Section are fulfilled. The deed must be enclosed with the
-special audit report.492
+special audit report.508
 Art. 735
 
 D. Reduction in
 the case of
 negative net
-worth493
+worth509
 
 The call to creditors and the satisfaction or securing of their claims
 may be omitted where the share capital is to be reduced in order to
@@ -18973,13 +19432,13 @@ deed;
 
 by the commencement of insolvency proceedings;
 
-4.494 by court judgment if shareholders together representing at least
+4.510 by court judgment if shareholders together representing at least
 ten per cent of the share capital request its dissolution for good
 cause. The court may order a different solution if appropriate
 and conscionable for the interested parties;
 5.
 
-491
+507
 
 in the other cases envisaged by law.
 
@@ -18987,15 +19446,15 @@ Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies a
 Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
 Register and Business Names), in force since 1 Jan 2008
 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-492 Second sentence Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability
+508 Second sentence Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability
 Companies and Amendments to the Law on Companies limited by Shares, Cooperatives,
 the Commercial Register and Business Names), in force since 1 Jan 2008
 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-493 Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
+509 Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
 Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
 Register and Business Names), in force since 1 Jan 2008
 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-494 Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
+510 Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
 
 272
@@ -19004,7 +19463,7 @@ Federal Act on the Amendment of the Swiss Civil Code
 
 220
 
-Art. 737495
+Art. 737511
 II. Notification
 for entry in the
 commercial
@@ -19013,7 +19472,7 @@ register
 Where the company is dissolved for reasons other than insolvency or a
 court judgment, the board of directors notifies the dissolution for entry
 in the commercial register.
-Art. 738496
+Art. 738512
 
 III. Consequences
 
@@ -19042,29 +19501,30 @@ Art. 740
 II. Appointment
 and dismissal of
 the liquidators
-1. Appointment497
+1. Appointment513
 
 1 The liquidation is carried out by the board of directors, unless the
 
 articles of association or a resolution by the general meeting delegate it
 to other persons.
+
 2 The board of directors notifies the liquidators for entry in the com-
 
 mercial register, even where the liquidation is carried out by the board
 of directors.
 3 At least one of the liquidators must be resident in Switzerland and
 
-authorised to represent the company.498
+authorised to represent the company.514
 4 Where the company is dissolved by court judgment, the court ap-
 
-points the liquidators.499
+points the liquidators.515
 
-495
-496
-497
-498
+511
+512
+513
+514
 
-499
+515
 
 Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
@@ -19086,10 +19546,10 @@ Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 Code of Obligations
 
 5 In the event of insolvency, the insolvency administrators carry out
+
 the liquidation in accordance with the provisions of insolvency law.
 The governing officers of the company retain their authority to represent the company only to the extent such representation is still necessary.
-
-Art. 741500
+Art. 741516
 2. Dismissal
 
 1 The general meeting may dismiss the liquidators it appointed at any
@@ -19105,6 +19565,7 @@ process
 call on creditors
 
 1 On taking up their office, the liquidators must draw up a balance
+
 sheet.
 2 The creditors are informed of the dissolution of the company and
 
@@ -19138,7 +19599,7 @@ meeting has instructed otherwise.
 
 up interim balance sheets every year.
 
-500
+516
 
 274
 
@@ -19149,9 +19610,9 @@ Federal Act on the Amendment of the Swiss Civil Code
 
 220
 
-6 The company is liable for any loss or damage resulting from unau-
+6 The company is liable for any damage resulting from unauthorised
 
-thorised acts by a liquidator in the exercise of his duties.
+acts by a liquidator in the exercise of his duties.
 Art. 744
 3. Protection of
 creditors
@@ -19162,11 +19623,11 @@ known creditors have failed to register their claims, the
 amount thereof must be deposited with the court.
 
 2 Similarly, the amount of claims not yet due from the company and of
+
 disputed obligations of the company must be deposited with the court
 unless the creditors are furnished with security in an equivalent
 amount or the distribution of the company’s assets is suspended until
 such obligations have been performed.
-
 Art. 745
 4. Distribution of 1 Unless the articles of association provide otherwise, once the debts of
 assets
@@ -19174,15 +19635,16 @@ assets
 the dissolved company have been discharged, its assets are distributed
 among the shareholders in proportion to the amounts they contributed
 and with due regard to the preferential rights attaching to specific share
-classes.501
+classes.517
 
 2 The distribution may take place no sooner than one year after the day
+
 on which the call to creditors was made for the third time.
 3 Such distribution may take place after only three months where a
 
 licensed audit expert confirms that the debts have been redeemed and
 that in the circumstances it may safely be assumed that no third party
-interests will be harmed.502
+interests will be harmed.518
 Art. 746
 IV. Deletion
 from the
@@ -19201,19 +19663,19 @@ register
 
 1 The share register, the accounting records and the register under
 
-Art. 747503
+Art. 747519
 Article 697l and the underlying documents must be kept in a safe place
 for ten years following the deletion of the company. This place shall
 be decided by the liquidators or if they are unable to agree, by the
 commercial registry.
 
-501
+517
 
 Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
-502 Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
+518 Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
-503 Amended by No I 2 of the FA of 12 Dec 2014 on the Implementation of the revised
+519 Amended by No I 2 of the FA of 12 Dec 2014 on the Implementation of the revised
 recommendations 2012 of the Financial Action Task Force, in force since 1 July 2015
 (AS 2015 1389; BBl 2014 605).
 
@@ -19224,12 +19686,12 @@ recommendations 2012 of the Financial Action Task Force, in force since 1 July 2
 Code of Obligations
 
 2 The share register and the register must be retained in such a manner
-that they can be accessed at any time in Switzerland.
 
-Art. 748─750504
+that they can be accessed at any time in Switzerland.
+Art. 748─750520
 C. Dissolution
 without liquidation
-I. …
+I. ...
 
 Art. 751
 II. Takeover by a 1 Where the assets of a company limited by shares are taken over by
@@ -19249,34 +19711,34 @@ the company’s assets and debts is complete and the company’s name
 must be deleted.
 
 Section Six: Liability
-Art. 752505
+Art. 752521
 A. Liability
-I. For the issue
-prospectus
+I. ...
 
-Where information that is inaccurate, misleading or in breach of statutory requirements is given in issue prospectuses or similar statements
-disseminated when the company is established or on the issue of
-shares, bonds or other securities, any person involved whether wilfully
-or through negligence is liable to the acquirers of such securities for
-the resultant losses.
-Art. 753506
-
+Art. 753522
 II. Founder
 members’
 liability
-
-504
 
 Founder members, members of the board of directors and all persons
 involved in establishing the company are liable both to the company
 and to the individual shareholders and creditors for the losses arising
 where they
+1.
+
+520
+
+wilfully or negligently conceal, disguise or give inaccurate or
+misleading information on contributions in kind, acquisitions
+in kind or the granting of special privileges to shareholders or
+other persons in the articles of association, the statutory report
+or a capital increase report or otherwise act unlawfully in approving such a measure;
 
 Repealed by Annex No 2 of the Mergers Act of 3 Oct. 2003, with effect from 1 July 2004
 (AS 2004 2617; BBl 2000 4337).
-505 Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
-(AS 1992 733; BBl 1983 II 745).
-506 Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
+521 Repealed by Annex No 1 of the Financial Services Act of 15 June 2018, with effect from 1
+Jan. 2020 (AS 2019 4417; BBl 2015 8901).
+522 Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
 
 276
@@ -19284,14 +19746,6 @@ Repealed by Annex No 2 of the Mergers Act of 3 Oct. 2003, with effect from 1 Jul
 Federal Act on the Amendment of the Swiss Civil Code
 
 220
-
-1.
-
-wilfully or negligently conceal, disguise or give inaccurate or
-misleading information on contributions in kind, acquisitions
-in kind or the granting of special privileges to shareholders or
-other persons in the articles of association, the statutory report
-or a capital increase report or otherwise act unlawfully in approving such a measure;
 
 2.
 
@@ -19303,7 +19757,7 @@ commercial register on the basis of a certificate or deed containing inaccurate 
 knowingly contribute to the acceptance of subscriptions from
 insolvent persons.
 
-Art. 754507
+Art. 754523
 III. Liability for
 administration,
 business
@@ -19316,12 +19770,11 @@ business management or liquidation of the company are liable both to
 the company and to the individual shareholders and creditors for any
 losses or damage arising from any intentional or negligent breach of
 their duties.
-
 2 A person who, as authorised, delegates the performance of a task to
+
 another governing officer is liable for any losses caused by such officer unless he can prove that he acted with all due diligence when
 selecting, instructing and supervising him.
-
-Art. 755508
+Art. 755524
 IV. Auditors’
 liability
 
@@ -19333,26 +19786,8 @@ of their duties.
 2 If the audit is conducted by a public audit office or by one of its
 
 employees, the relevant public authority is liable. Legal action against
-persons involved in the audit is governed by public law.509
-
-507
-
-Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
-(AS 1992 733; BBl 1983 II 745).
-508 Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
-(AS 1992 733; BBl 1983 II 745).
-509 Inserted by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
-Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
-Register and Business Names), in force since 1 Jan 2008
-(AS 2007 4791; BBl 2002 3148, 2004 3969).
-
-277
-
-220
-
-Code of Obligations
-
-Art. 756510
+persons involved in the audit is governed by public law.525
+Art. 756526
 B. Damage to
 the company
 I. Claims outside
@@ -19364,9 +19799,35 @@ addition to the company, the individual shareholders are also
 entitled to sue for any losses caused to the company. The shareholder’s
 claim is for performance to the company.
 
-2 …511
+2 ...527
 
-Art. 757512
+523
+524
+525
+
+526
+527
+
+Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
+(AS 1992 733; BBl 1983 II 745).
+Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
+(AS 1992 733; BBl 1983 II 745).
+Inserted by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
+Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
+Register and Business Names), in force since 1 Jan 2008
+(AS 2007 4791; BBl 2002 3148, 2004 3969).
+Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
+(AS 1992 733; BBl 1983 II 745).
+Repealed by Annex 1 No II 5 of the Civil Procedure Code of 19 Dec 2008, with effect
+from 1 Jan 2011 (AS 2010 1739; BBl 2006 7221).
+
+277
+
+220
+
+Code of Obligations
+
+Art. 757528
 II. Claims in
 insolvency
 
@@ -19379,79 +19840,78 @@ may assert the claims of the shareholders and the company’s creditors.
 claims, any shareholder or creditor is entitled to bring them. The
 proceeds are first used to satisfy the claims of the litigant creditors in
 accordance with the provisions of the Debt Collection and Bankruptcy
-Act of 11 April 1889513. Any surplus is divided among the litigant
+Act of 11 April 1889529. Any surplus is divided among the litigant
 shareholders in proportion to their equity participation in the company;
 the remainder is added to the insolvent’s estate.
 3 The assignment of claims held by the company in accordance with
+
 Article 260 of the Debt Collection and Bankruptcy Act of 11 April
 1889 is reserved.
-
-Art. 758514
+Art. 758530
 III. Effect of the
 resolution of
 release
 
 1 The resolution of release adopted by the general meeting is effective
+
 only for disclosed facts and only as against the company and those
 shareholders who approved the resolution or who have since acquired
 their shares in full knowledge of the resolution.
 2 The right of action of the other shareholders lapses six months after
 
 the resolution of release.
-Art. 759515
+Art. 759531
 C. Joint and
 several liability
 and recourse
-510
-511
-512
-513
-514
-515
-
-278
 
 1 Where two or more persons are liable for the losses, each is jointly
 and severally liable with the others to the extent that the damage is
+personally attributable to him on account of his own fault and the
+circumstances.
+2 The claimant may bring action against several persons jointly for the
+
+total losses and request that the court determine the liability of each
+individual defendant in the same proceedings.
+
+3 The right of recourse among several defendants is determined by the
+
+court with due regard to all the circumstances.
+
+528
 
 Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
-Repealed by Annex 1 No II 5 of the Civil Procedure Code of 19 Dec 2008, with effect
-from 1 Jan 2011 (AS 2010 1739; BBl 2006 7221).
-Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
+529 SR 281.1
+530 Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
-SR 281.1
-Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
+531 Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
-Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
-(AS 1992 733; BBl 1983 II 745).
+
+278
 
 Federal Act on the Amendment of the Swiss Civil Code
 
 220
 
-personally attributable to him on account of his own fault and the
-circumstances.
-2 The claimant may bring action against several persons jointly for the
-total losses and request that the court determine the liability of each
-individual defendant in the same proceedings.
-3 The right of recourse among several defendants is determined by the
-
-court with due regard to all the circumstances.
-Art. 760
-D. Time limits
+Art. 760532
+Prescription
 
 1 The claim for damages against any person held liable pursuant to the
 
-provisions above becomes time-barred five years after the date on
-which the injured party learned of the losses and of the person liable
-for it but in any event ten years after the date of the act which caused
-the losses.
-2 Where the action stems from a criminal act for which criminal law
+above provisions prescribes five years after the date on which the
+person suffering damage learned of the damage and of the person
+liable for it but in any event ten years after the date on which the
+harmful conduct took place or ceased.
 
-provides for a longer time limit, the latter also applies to the civil
-claim.
-Art. 761516
+2 If the person liable has committed a criminal offence through his or
+
+her harmful conduct, then the right to damages or satisfaction prescribes at the earliest when the right to prosecute the offence becomes
+time-barred. If the right to prosecute is no longer liable to become
+time-barred because a first instance criminal judgment has been issued,
+the right to claim damages or satisfaction prescribes at the earliest
+three years after notice of the judgment is given.
+Art. 761533
 
 Section Seven: Involvement of Public Sector Corporations
 Art. 762
@@ -19459,7 +19919,7 @@ Art. 762
 
 canton, district or commune have a public interest in a company limited by shares, the articles of association of the company may grant
 that corporation the right to appoint representatives to the board of
-directors or the external auditors, even if it is not a shareholder.517
+directors or the external auditors, even if it is not a shareholder.534
 2 In such companies and in public-private enterprises in which a public
 
 sector corporation participates as a shareholder, only the public sector
@@ -19468,15 +19928,22 @@ the board of directors and the external auditors.
 3 The members of the board of directors and external auditors appoint-
 
 ed by a public sector corporation have the same rights and duties as
-those elected by the general meeting.518
+those elected by the general meeting.535
 
-516
+4 The public sector corporation is liable to the company, shareholders
 
-Repealed by Annex No 5 of the Civil Jurisdiction Act of 24 March 2000, with effect from
+and creditors for the actions of the members of the board of directors
+and external auditors it appoints, subject to rights of recourse under
+federal and cantonal law.
+532
+
+Amended by No I of the FA of 15 June 2018 (Revision of the Law on Prescription), in
+force since 1 Jan. 2020 (AS 2018 5343; BBl 2014 235).
+533 Repealed by Annex No 5 of the Civil Jurisdiction Act of 24 March 2000, with effect from
 1 Jan 2001 (AS 2000 2355; BBl 1999 2829).
-517 Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
+534 Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
-518 Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
+535 Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992
 (AS 1992 733; BBl 1983 II 745).
 
 279
@@ -19485,21 +19952,19 @@ Repealed by Annex No 5 of the Civil Jurisdiction Act of 24 March 2000, with effe
 
 Code of Obligations
 
-4 The public sector corporation is liable to the company, shareholders
-and creditors for the actions of the members of the board of directors
-and external auditors it appoints, subject to rights of recourse under
-federal and cantonal law.
-
 Section Eight: Exclusion of Application of the Code to
 Public-Sector Entities
 Art. 763
 1 The provisions governing the company limited by shares are not
+
 applicable to companies and entities established by special cantonal
 legislation and partly administered by the public authorities, such as
 banks, insurance or electricity companies, even if their capital is entirely or partly divided into shares and was raised with the help of
 private individuals, providing the canton assumes secondary liability
 for the obligations of such companies and entities.
+
 2 The provisions governing the company limited by shares are not
+
 applicable to companies and entities established by special cantonal
 legislation prior to 1 January 1883 and partly administered by the
 public authorities even if the canton does not assume secondary liability for their obligations.
@@ -19509,6 +19974,7 @@ Art. 764
 A. Definition
 
 1 A partnership limited by shares is a partnership whose capital is
+
 divided into shares and in which one or more partners have unlimited
 joint and several liability to its creditors in the same manner as partners in a general partnership.
 2 Unless
@@ -19538,8 +20004,9 @@ Federal Act on the Amendment of the Swiss Civil Code
 220
 
 2 The names of the directors and persons authorised to represent the
+
 partnership and their addresses, places of origin and function must be
-entered in the commercial register.519
+entered in the commercial register.536
 3 Any changes to the body of partners with unlimited liability require
 
 the consent of the existing partners and the amendment of the articles
@@ -19582,6 +20049,7 @@ management of the partnership’s business is allocated to a supervisory
 board, to which the articles of association may allocate further responsibilities.
 
 2 The partnership’s directors have no right to vote on the appointment
+
 of the supervisory board.
 3 The particulars of the members of the supervisory board must be
 
@@ -19597,7 +20065,7 @@ directors to account and take action against them before the courts.
 
 board is entitled to take legal action against them even if this is contradictory to a resolution of the general meeting.
 
-519
+536
 
 Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
 Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
@@ -19614,12 +20082,16 @@ Art. 770
 D. Dissolution
 
 1 The partnership is terminated by the departure, death, incapacity or
+
 bankruptcy of all the partners with unlimited liability.
+
 2 In other respects, dissolution of the partnership limited by shares is
+
 governed by the same provisions as apply to the dissolution of companies limited by shares; however, it may be dissolved by resolution of
 the general meeting before the date set in the articles of association
 only with the consent of the directors.
-3 …520
+
+3 ...537
 
 Art. 771
 E. Resignation
@@ -19632,12 +20104,14 @@ partner in a general partnership.
 his right to resign, unless the articles of association provide otherwise
 the partnership is continued by the others.
 
-Title Twenty-Eight:521 The Limited Liability Company
+Title Twenty-Eight:538 The Limited Liability Company
 Section One: General Provisions
 Art. 772
 A. Definition
 
-1 A limited liability company is an incorporated company with separate legal personality in which one or more persons or commercial
+1 A limited liability company is an incorporated company with sepa-
+
+rate legal personality in which one or more persons or commercial
 enterprises participate. Its nominal capital is specified in the articles of
 association. It is liable for its obligations to the extent of the company
 assets.
@@ -19648,13 +20122,13 @@ Art. 773
 B. Nominal
 capital
 
-520
+537
 
 The nominal capital must amount to at least 20,000 francs.
 
 Repealed by Annex No 2 of the Mergers Act of 3 Oct. 2003, with effect from 1 July 2004
 (AS 2004 2617; BBl 2000 4337).
-521 Amended by No I 2 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
+538 Amended by No I 2 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
 Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
 Register and Business Names), in force since 1 Jan 2008
 (AS 2007 4791; BBl 2002 3148, 2004 3969).
@@ -19674,6 +20148,7 @@ contributions
 nominal value of the capital contribution must be at least
 100 francs. In the event of restructuring, it may be reduced to one
 franc.
+
 2 Capital contributions must be paid up to at least their nominal value.
 
 Art. 774a
@@ -19837,8 +20312,8 @@ incorporation
 down the articles of association and appoint the management bodies.
 
 2 In the certificate of incorporation, the founder members subscribe for
-the capital contributions and state that:
 
+the capital contributions and state that:
 1.
 
 all capital contributions are validly subscribed for;
@@ -19867,8 +20342,8 @@ tions must indicate the number, nominal value and issue price as well
 as the class of capital contribution if applicable.
 
 2 In the subscription deed, reference must be made to the provisions of
-the articles of association on:
 
+the articles of association on:
 1.
 
 obligations to make additional financial contributions;
@@ -19898,9 +20373,10 @@ III. Documents
 
 dation documents individually and confirm that they have been laid
 before him and the founder members.
-2 The following documents must be appended to the certificate of
-incorporation:
+2 The
 
+following documents must be appended to the certificate of
+incorporation:
 1.
 
 the articles of association;
@@ -19969,6 +20445,7 @@ offices
 
 Branch offices must be entered in the commercial register of the place
 where they are located.
+Art. 779
 
 J. Acquisition of
 legal personality
@@ -19977,7 +20454,6 @@ to meet requirements
 
 1 The company acquires legal personality through entry in the com-
 
-Art. 779
 mercial register.
 2 It also acquires legal personality even if the requirements for registra-
 
@@ -20081,6 +20557,7 @@ capital
 capital.
 
 2 Under no circumstances may the nominal capital be reduced below
+
 20,000 francs.
 
 287
@@ -20090,12 +20567,14 @@ capital.
 Code of Obligations
 
 3 In order to eliminate a deficit balance caused by losses, the nominal
+
 capital may be reduced only if the company members have paid the
 additional financial contributions provided for in the articles of association in full.
 4 In addition, the relevant regulations on the reduction of the capital of
-a company limited by shares apply.
 
+a company limited by shares apply.
 Art. 783
+
 N. Acquisition of 1 A company may acquire its own capital contributions only if freely
 own capital
 disposable equity capital of a value equivalent to the required funds is
@@ -20111,6 +20590,7 @@ maximum amount that may be acquired is 35 per cent. The capital
 contributions in excess of 10 per cent of the nominal capital must be
 sold within two years or cancelled by means of a reduction in capital.
 3 Where the capital contributions that are to be acquired are tied to an
+
 obligation to make additional financial or material contributions, this
 must be cancelled before acquisition.
 4 In addition, the relevant regulations on the acquisition by a company
@@ -20125,11 +20605,14 @@ contributions
 I. Official
 document
 
-1 Where an official document is issued in respect of capital contributions, this may only take the form of a document in proof or registered
-security.
-2 The official document must bear the same information on rights and
-obligations under the articles of association as the document on subscription to the capital contribution.
+1 Where an official document is issued in respect of capital contribu-
 
+tions, this may only take the form of a document in proof or registered
+security.
+
+2 The official document must bear the same information on rights and
+
+obligations under the articles of association as the document on subscription to the capital contribution.
 Art. 785
 II. Transfer
 1. Assignment
@@ -20198,16 +20681,20 @@ rights
 the assignment of capital contributions, assignment becomes legally
 effective only when this consent is granted.
 
-2 If the members’ general meeting fails to refuse consent to the assignment within six months of its receipt, consent is deemed to have
-been granted.
+2 If the members’ general meeting fails to refuse consent to the as-
 
+signment within six months of its receipt, consent is deemed to have
+been granted.
 Art. 788
 2. Special forms
 of acquisition
 
-1 Where capital contributions are acquired through inheritance, distribution of an estate, matrimonial property law or enforcement proceedings, all related rights and obligations are transferred to the acquirer
+1 Where capital contributions are acquired through inheritance, distri-
+
+bution of an estate, matrimonial property law or enforcement proceedings, all related rights and obligations are transferred to the acquirer
 without requiring the consent of the members’ general meeting.
 2 In order to exercise voting rights and related rights, however, the
+
 acquirer requires the recognition of the members’ general meeting as a
 company member who is eligible to vote.
 3 The members’ general meeting may refuse such recognition only if
@@ -20264,13 +20751,13 @@ contributions
 
 1 The company keeps a register of capital contributions. It must be
 
-kept in such a manner that it can be accessed at any time in Switzerland.522
+kept in such a manner that it can be accessed at any time in Switzerland.539
 
 2 The following information must be entered in the register of contri-
 
 butions:
 
-522
+539
 
 290
 
@@ -20310,8 +20797,8 @@ tions.
 5 The documents on which an entry is based must be retained for ten
 
 years following the deletion of the person concerned from the register
-of capital contributions.523
-Art. 790a524
+of capital contributions.540
+Art. 790a541
 IIIbis. Notice of
 the beneficial
 owner of the
@@ -20324,10 +20811,12 @@ month give notice to the company of the first name and surname and
 the address of the natural person for whom it is ultimately acting (the
 beneficial owner).
 2 If the company member is a legal entity or partnership, each natural
+
 person that controls the company member in analogous application of
 Article 963 paragraph 2 must be recorded as a beneficial owner. If
 there is no such person, the company member must give notice of this
 to the company.
+
 3 If the company member is a company whose participation rights are
 
 listed on a stock exchange, if the company member is controlled by
@@ -20337,6 +20826,7 @@ give notice of this fact and provide details of the company’s name and
 registered office.
 
 4 The company member must within three months give notice to the
+
 company of any change to the first name or surname or the address of
 the beneficial owner.
 5 The provisions of the law on companies limited by shares relating to
@@ -20344,7 +20834,7 @@ the beneficial owner.
 the register of beneficial owners (Art. 697l) and the consequences of
 failing to comply with the obligations to give notice (Art. 697m) apply
 mutatis mutandis.
-523
+540
 
 Inserted by No I 2 of the FA of 12 Dec 2014 on the Implementation of the revised
 recommendations 2012 of the Financial Action Task Force
@@ -20352,7 +20842,7 @@ recommendations 2012 of the Financial Action Task Force
 Implementation of the Recommendations of the Global Forum on Transparency and the
 Exchange of Information for Tax Purposes, in force since 1 Nov. 2019 (AS 2019 3161;
 BBl 2019 279).
-524 Inserted by No I 2 of the FA of 12 Dec 2014 on the Implementation of the revised
+541 Inserted by No I 2 of the FA of 12 Dec 2014 on the Implementation of the revised
 recommendations 2012 of the Financial Action Task Force, in force since 1 July 2015
 (AS 2015 1389; BBl 2014 605).
 
@@ -20422,11 +20912,13 @@ amount
 
 Art. 795
 make additional capital contributions.
-2 If the articles of association provide for an obligation to make additional financial contributions, they must stipulate the amount of additional capital that may be required to be paid for each capital contribution. This may not exceed twice the nominal value of the capital
+2 If the articles of association provide for an obligation to make addi-
+
+tional financial contributions, they must stipulate the amount of additional capital that may be required to be paid for each capital contribution. This may not exceed twice the nominal value of the capital
 contribution.
 3 The company members are liable only to the extent of the additional
-financial contributions to be made on their own capital contributions.
 
+financial contributions to be made on their own capital contributions.
 Art. 795a
 2. Call for
 additional
@@ -20546,6 +21038,7 @@ I. Dividends
 Art. 798
 reserves formed for that purpose.
 2 The dividend may only be determined once the allocations to the
+
 reserves required by law and by the articles of association have been
 deducted.
 3 The dividends must be determined in proportion to the nominal value
@@ -20596,7 +21089,7 @@ payments
 
 The corresponding provisions of the law on companies limited by
 shares apply to the refund of payments made by the company to company members, managing directors and persons closely related thereto.
-Art. 801525
+Art. 801542
 
 H. Reserves
 
@@ -20608,6 +21101,7 @@ J. Notification of
 the annual report
 
 1 The annual report and the audit report must be sent to company
+
 members at the latest together with the invitation to the annual members’ general meeting.
 2 The company members may request that they be sent the version of
 
@@ -20640,7 +21134,7 @@ requests, the members’ general meeting decides on the matter.
 allow access without justification, the court may issue the relevant
 order at the request of the company member.
 
-525
+542
 
 Amended by No I 3 of the FA of 23 Dec 2011 (Financial Reporting Law), in force since
 1 Jan 2013 (AS 2012 6679; BBl 2008 1589).
@@ -20698,9 +21192,9 @@ to appoint and the remove the managing directors;
 
 to appoint and remove the members of the auditor;
 
-4.526 to approve the management report and the consolidated accounts;
+4.543 to approve the management report and the consolidated accounts;
 
-526
+543
 
 296
 
@@ -20721,17 +21215,17 @@ to discharge the managing directors;
 
 to consent to the assignment of capital contributions or to recognise company members as having the right to vote;
 
+9.
+
+to consent to the creation of a charge over capital contributions
+where the articles of association so provide;
+
 Amended by No I 3 of the FA of 23 Dec 2011 (Financial Reporting Law), in force since
 1 Jan 2013 (AS 2012 6679; BBl 2008 1589).
 
 Federal Act on the Amendment of the Swiss Civil Code
 
-9.
-
 220
-
-to consent to the creation of a charge over capital contributions
-where the articles of association so provide;
 
 10. to pass resolutions on the exercise under the articles of association of rights of first option, pre-emption or purchase;
 11. to authorise the managing director to acquire the company's
@@ -20755,10 +21249,11 @@ the articles of association;
 meeting by law or by the articles of association or which are
 placed before it by the managing directors.
 3 The members’ general meeting appoints the managers, the authorised
+
 signatories and authorised officers. The articles of association may
 also grant these powers to the managing directors.
-
 Art. 805
+
 II. Convening
 and conduct of
 the meeting
@@ -20776,15 +21271,16 @@ latest before the date of the meeting. The articles of association may
 extend this period or reduce it to no less than ten days. The possibility
 of a universal meeting is reserved.
 
+4 Resolutions may also be done in writing unless a company members
+
+requests an oral discussion.
+
 297
 
 220
 
 Code of Obligations
 
-4 Resolutions may also be done in writing unless a company members
-
-requests an oral discussion.
 5 In addition, the relevant provisions on the company limited by shares
 
 apply to:
@@ -20840,8 +21336,8 @@ dependent on nominal value with the result that each capital contribution carrie
 lowest nominal value must be worth at least one tenth of the nominal
 value of the other capital contributions.
 3 The determination of the voting rights according to the number of
-
 capital contributions does not apply to:
+
 1.
 
 the appointment of the members of the auditor;
@@ -20894,6 +21390,7 @@ Art. 807
 veto over certain resolutions of the members’ general meeting. They
 must the detail the decisions to which the right of veto applies.
 2 The retrospective introduction of a right of veto requires the consent
+
 of all company members.
 3 The right of veto may not be transferred.
 
@@ -20993,8 +21490,11 @@ organisation
 a legal entity or a commercial enterprise is a participant in the company, if applicable it appoints a natural person to exercise this function in
 its stead. The articles of association may require the consent of the
 members' general meeting for this.
+
 3 Where a company has two or more managing directors, the members'
+
 general meeting must appoint a chairman.
+
 4 Where a company has two or more managing directors, they decide
 
 by a majority of the votes cast. The chairman has the casting vote. The
@@ -21052,8 +21552,8 @@ the notification of the court in the event that the company is
 overindebted.
 
 3 The chairman of the management board or if applicable the sole
-managing director has the following duties:
 
+managing director has the following duties:
 1.
 
 to convene and chair the members’ general meeting;
@@ -21083,18 +21583,25 @@ approval;
 
 may submit individual matters to the members' general meeting for approval.
 
-2 Approval by the members’ general meeting does not restrict the
-liability of the managing directors.
+2 Approval
 
+by the members’ general meeting does not restrict the
+liability of the managing directors.
 Art. 812
+
 IV. Duty of care
 and of loyalty;
 prohibition of
 competition
 
-1 The managing directors and third parties who are involved in management must carry out their duties with all due care and safeguard the
+1 The managing directors and third parties who are involved in man-
+
+agement must carry out their duties with all due care and safeguard the
 interests of the company in good faith.
-2 They are subject to the same duty of loyalty as the company members.
+2 They are subject to the same duty of loyalty as the company mem-
+
+bers.
+
 3 They may not carry on any activities in competition with the compa-
 
 ny unless the articles of association provide otherwise or all other
@@ -21117,13 +21624,15 @@ Art. 814
 VI. Representation
 
 1 Each managing director has the right to represent the company.
-2 The articles of association may adopt alternative provisions on representation, but at least one managing director must be authorised to
+2 The articles of association may adopt alternative provisions on repre-
+
+sentation, but at least one managing director must be authorised to
 represent the company. The articles of association may refer to regulations that set out the details.
 3 The company must be able to be represented by a person who is
 
 resident in Switzerland. This person must be a managing director or a
 manager. They must have access to the register of capital contributions
-and to the register of beneficial owners under Article 697l.527
+and to the register of beneficial owners under Article 697l.544
 
 4 The relevant provisions on companies limited by shares apply to the
 
@@ -21138,6 +21647,7 @@ behalf by appending their signature to the business name.
 their own signatures in person at the office of the commercial registrar
 or submit these in a duly authenticated form.
 Art. 815
+
 VII. Removal of
 managing
 directors;
@@ -21147,6 +21657,7 @@ represent the
 company
 
 1 The members’ general meeting may remove managing directors that
+
 it has appointed at any time.
 2 Any company member may request the court to revoke or restrict the
 
@@ -21158,7 +21669,7 @@ the company competently.
 
 ised signatories or authorised officers in their capacity.
 
-527
+544
 
 302
 
@@ -21170,7 +21681,9 @@ Federal Act on the Amendment of the Swiss Civil Code
 
 220
 
-4 If these persons have been appointed by the members’ general meeting, a members’ general meeting must be convened without delay.
+4 If these persons have been appointed by the members’ general meet-
+
+ing, a members’ general meeting must be convened without delay.
 5 Claims for compensation made by persons who have been removed
 
 or suspended are reserved.
@@ -21222,18 +21735,18 @@ proceedings.
 managing directors or of a creditor, in particular if outstanding additional capital contributions will be paid without delay and there is a
 prospect of restructuring.
 
-303
-
-220
-
-Code of Obligations
-
 Section Four: Dissolution and Resignation
 Art. 821
 A. Dissolution
 I. Grounds
 
 1 A limited liability company must be dissolved:
+
+303
+
+220
+
+Code of Obligations
 
 1.
 
@@ -21265,7 +21778,6 @@ Art. 821a
 II. Consequences 1 The relevant provisions on companies limited by shares apply to the
 
 consequences of dissolution.
-
 2 The dissolution of a company must be entered in the commercial
 
 register. Where dissolution is ordered by the court, the court must
@@ -21296,24 +21808,27 @@ must notify the other company members without delay.
 
 notice file an action for leave to resign for good cause or exercise a
 right of resignation under the articles of association, all departing
-company members must be treated equally in proportion to the nomi304
+company members must be treated equally in proportion to the nominal value of their capital contributions. Where additional financial
+contributions have been made, the value thereof must be added to the
+nominal value.
+
+304
 
 Federal Act on the Amendment of the Swiss Civil Code
 
 220
 
-nal value of their capital contributions. Where additional financial
-contributions have been made, the value thereof must be added to the
-nominal value.
 Art. 823
 III. Exclusion
 
 1 Where there is good cause, the company may apply to the court for
 
 the exclusion of a company member.
+
 2 The articles of association may provide that the members’ general
 
 meeting company may exclude members from the company on specific grounds.
+
 3 The regulations on follow-up resignations do not apply.
 
 Art. 824
@@ -21332,7 +21847,6 @@ and amount
 
 Art. 825
 financial settlement that reflects the true value of his capital contributions.
-
 2 Where the company member leaves by exercising a right of resigna-
 
 tion under the articles of association, the articles of association may
@@ -21366,19 +21880,18 @@ be reduced.
 
 nate ranking claim in respect of any portion of the financial settlement
 that is not paid out. This becomes due for payment to the extent that
-
-305
-
-220
-
-Code of Obligations
-
 disposable equity capital is declared to be available in the annual
 annual report.
 4 For as long as the financial settlement has not been paid in full, the
 
 former company member may request that the company appoint an
 auditor and arrange for an ordinary audit of the annual accounts.
+305
+
+220
+
+Code of Obligations
+
 Art. 826
 C. Liquidation
 
@@ -21388,6 +21901,7 @@ liquidation corresponding to fraction that nominal value of his capital
 contribution represents of the nominal capital. Where additional financial contributions have been made and not refunded, their value must
 be added to the capital contributions of the company member concerned and to the nominal capital. The articles of association may
 adopt an alternative provision.
+
 2 The relevant provisions on companies limited by shares apply to the
 
 dissolution of a company with liquidation.
@@ -21405,44 +21919,48 @@ under the Code
 of Obligations
 
 1 A cooperative is a corporate entity consisting of an unlimited number
+
 of persons or commercial enterprises who join together for the primary
 purpose of promoting or safeguarding the specific economic interests
 of the society’s members by way of collective self-help.
+
 2 Cooperatives with a predetermined nominal capital are not permitted.
 
 Art. 829
 B. Cooperatives
 under public law
 
-306
-
 Associations of persons under public law are governed by federal and
 cantonal public law even where formed to pursue cooperative purposes.
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
-
 Art. 830
+
 C. Establishment
 I. Requirements
 1. In general
+
+306
 
 The cooperative is established by entry in the commercial register once
 the articles of association have been drawn up and approved by the
 constituent assembly.
 
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
+
+Art. 831
 2. Number of
 members
 
 1 At least seven members must be involved in the establishment of a
 
-Art. 831
 cooperative.
+
 2 Where the number of members subsequently drops below the mini-
 
 mum number, the provisions of the law on companies limited by
-shares on defects in the organisation of a company apply.528
+shares on defects in the organisation of a company apply.545
+
 Art. 832
 II. Articles of
 association
@@ -21464,7 +21982,7 @@ the objects of the cooperative;
 any obligation on members to make cash or other contributions
 and the nature and amount thereof;
 
-4.529 the governing bodies for the administration and for auditing
+4.546 the governing bodies for the administration and for auditing
 and the manner in which it is to be represented;
 5.
 
@@ -21490,13 +22008,22 @@ nature and imputed value thereof and the requirements pertaining to the person o
 assets taken over on establishment of the society, the remuneration for such assets and the requirements pertaining to the
 person of their owner;
 
-528
+4.
+
+accession to the cooperative and loss of membership, where
+such rules differ from the statutory provisions;
+
+5.
+
+members’ personal liability and their liability to make additional contributions;
+
+545
 
 Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
 Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
 Register and Business Names), in force since 1 Jan 2008
 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-529 Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
+546 Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
 Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
 Register and Business Names), in force since 1 Jan 2008
 (AS 2007 479 ; BBl 2002 3148, 2004 3969).
@@ -21506,15 +22033,6 @@ Register and Business Names), in force since 1 Jan 2008
 220
 
 Code of Obligations
-
-4.
-
-accession to the cooperative and loss of membership, where
-such rules differ from the statutory provisions;
-
-5.
-
-members’ personal liability and their liability to make additional contributions;
 
 6.
 
@@ -21547,7 +22065,7 @@ tions in kind and assets to be taken over is made available to the assembly for 
 4 Until the cooperative has been entered in the commercial register, the
 
 membership may be established only by signing the articles of association.
-Art. 835530
+Art. 835547
 IV. Entry in the
 commercial
 register
@@ -21555,11 +22073,11 @@ register
 
 The cooperative is entered in the commercial register of the place at
 which it has its seat.
-Art. 836531
+Art. 836548
 
 2. Branch offices
 
-530
+547
 
 Branch offices are entered in the commercial register of the place
 where they are located.
@@ -21568,7 +22086,7 @@ Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies a
 Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
 Register and Business Names), in force since 1 Jan 2008
 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-531 Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
+548 Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
 Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
 Register and Business Names), in force since 1 Jan 2008
 (AS 2007 4791; BBl 2002 3148, 2004 3969).
@@ -21579,7 +22097,7 @@ Federal Act on the Amendment of the Swiss Civil Code
 
 220
 
-Art. 837532
+Art. 837549
 3. Register of
 members
 
@@ -21590,8 +22108,8 @@ recorded. It must keep the register in such a manner that it can be
 accessed at any time in Switzerland.
 
 2 The documents on which an entry is based must be retained for ten
-years following the deletion of the member concerned from the register.
 
+years following the deletion of the member concerned from the register.
 Art. 838
 V. Acquisition of 1 The cooperative acquires legal personality only through entry in the
 legal personality
@@ -21602,6 +22120,7 @@ commercial register.
 
 commercial register is liable personally and jointly and severally for
 his actions.
+
 3 Where such obligations were entered into expressly in the name of
 
 the cooperative to be established and are assumed by the latter within
@@ -21627,7 +22146,7 @@ its assets, a cooperative
 provides for personal liability or the liability to make additional contributions on the part of the individual members, the declaration of
 accession must state such obligations expressly.
 
-532
+549
 
 Amended by No I 2 of the FA of 12 Dec 2014 on the Implementation of the revised
 recommendations 2012 of the Financial Action Task Force, in force since 1 July 2015
@@ -21654,7 +22173,7 @@ body.
 2 Insurance
 
 policies concluded by a licensed insurance cooperative
-with its members are subject to the Federal Act of 2 April 1908533 on
+with its members are subject to the Federal Act of 2 April 1908550 on
 Insurance Policies in the same manner as insurance policies concluded
 with third parties.
 
@@ -21691,12 +22210,14 @@ timing of
 departure
 
 1 Members may leave only as of the end of the financial year and on
+
 expiry of one year’s notice.
+
 2 The articles of association may stipulate a shorter notice period and
 
 may permit departures in the course of the financial year.
 
-533
+550
 
 310
 
@@ -21745,11 +22266,10 @@ the articles of association may stipulate that his heirs
 automatically become members of the cooperative.
 
 3 Further, the articles of association may stipulate that the heirs or one
-
 of two or more heirs must, on written request, be recognised as member in place of the deceased member.
 4 The community of heirs must appoint a joint representative to act as
-
 a member of the cooperative.
+
 Art. 848
 D. Lapse of
 office, employment or contract
@@ -21758,6 +22278,7 @@ Where membership of a cooperative is linked to the holding of an
 office or an employment relationship or is the result of a contractual
 relationship, as in the case of an insurance cooperative, unless the
 articles of association provide otherwise, membership lapses on termination of such office, employment or contract.
+Art. 849
 
 E. Transfer of
 membership
@@ -21765,7 +22286,6 @@ I. In general
 
 1 The assignment of shares in the cooperative and, where a certificate
 
-Art. 849
 is issued as proof of membership or such share, the transfer of this
 certificate do not automatically make the acquirer a member. He
 becomes a member only after the existing members have passed a
@@ -21813,6 +22333,7 @@ A. Proof of
 membership
 
 1 The articles of association may stipulate that a certificate be issued as
+
 proof of membership.
 2 Such proof may also be provided as part of the member’s share
 
@@ -21859,7 +22380,7 @@ members
 the ballot to decide on approval of the management report, the consol1. Disclosure of
 the balance sheet idated accounts and the annual accounts, these documents together
 
-with the audit report must be made available at the seat of the cooperative for inspection by its members.534
+with the audit report must be made available at the seat of the cooperative for inspection by its members.551
 2 The articles of association may stipulate that each member is entitled,
 
 at his own expense, to request a copy of the profit and loss account and
@@ -21870,7 +22391,7 @@ information
 
 1 The members may draw the attention of the auditor to dubious pro-
 
-cedures and request the necessary information.535
+cedures and request the necessary information.552
 
 2 The society’s ledgers and business correspondence may be inspected
 
@@ -21886,11 +22407,11 @@ cooperative.
 
 either by the articles of association or by resolutions made by a governing body of the society.
 
-534
+551
 
 Amended by No I 3 of the FA of 23 Dec 2011 (Financial Reporting Law), in force since
 1 Jan 2013 (AS 2012 6679; BBl 2008 1589).
-535 Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
+552 Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
 Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
 Register and Business Names), in force since 1 Jan 2008
 (AS 2007 4791; BBl 2002 3148, 2004 3969).
@@ -21901,11 +22422,11 @@ Register and Business Names), in force since 1 Jan 2008
 
 Code of Obligations
 
-Art. 858536
+Art. 858553
 III. Rights to
 share the net
 profit
-1. …
+1. ...
 
 Art. 859
 2. Profit
@@ -21913,6 +22434,7 @@ distribution
 principles
 
 1 Unless the articles of association provide otherwise, any net profit on
+
 the cooperative’s business operations passes in its entirety to the
 society’s assets.
 2 Where distribution of the net profit among the members is provided
@@ -21920,10 +22442,11 @@ society’s assets.
 for, unless the articles of association dictate otherwise, it is distributed
 according to the use of the society’s facilities by individual members.
 3 Where share certificates exist, the portion of the net profit paid out
+
 on them must not exceed the usual rate of interest for long-term loans
 without special security.
-
 Art. 860
+
 1 Where the net profit is used for a purpose other than to build up the
 3. Duty to form
 and accumulate a
@@ -21935,30 +22458,33 @@ where share certificates exist, they must in any event be made until the
 reserve fund is equal to one-fifth of the society’s capital.
 
 2 The articles of association may stipulate that the reserve fund must
+
 be accumulated more rapidly.
 3 To the extent that the reserve fund does not exceed one-half of the
 
 society’s other assets or, where share certificates exist, one-half of the
 society’s capital, it may be used only to cover losses or for measures
 designed to sustain the society’s pursuit of its objects in difficult times.
-4 …537
+4 ...554
 
 Art. 861
 4. Net profit at
 credit cooperatives
 
-1 Credit cooperatives may lay down articles of association that derogate from the provisions governing distribution of net profit contained
+1 Credit cooperatives may lay down articles of association that dero-
+
+gate from the provisions governing distribution of net profit contained
 in the previous articles, but they too are obliged to form a reserve fund
 and to use it in accordance with the above provisions.
 2 Each year at least one-tenth of the net profit must be allocated to the
+
 reserve fund until it equals one-tenth of the cooperative’s nominal
 capital.
-
-536
+553
 
 Repealed by No I 3 of the FA of 23 Dec 2011 (Financial Reporting Law), with effect from
 1 Jan 2013 (AS 2012 6679; BBl 2008 1589).
-537 Repealed by Annex No II 1 of the Insurance Oversight Act of 17 Dec 2004, with effect
+554 Repealed by Annex No II 1 of the Insurance Oversight Act of 17 Dec 2004, with effect
 from 1 Jan 2006 (AS 2005 5269; BBl 2003 3789).
 
 314
@@ -21979,8 +22505,7 @@ Art. 862
 1 The articles of association may also provide for allocations to estab-
 
 lish and finance other funds, in particular funds dedicated to the welfare of employees of the company and related workers and for members of the cooperative.
-
-2–4 …538
+2–4 ...555
 
 Art. 863
 6. Further
@@ -21998,13 +22523,14 @@ resolve to create reserves which are not envisaged by or meet higher
 requirements than are specified by the law or the articles of association.
 
 3 Similarly, contributions may be deducted from the net profit for the
+
 purpose of creating and financing welfare funds for employees, other
 workers and members or for other welfare purposes even where these
 are not envisaged in the articles of association; such contributions are
 subject to the provisions governing welfare funds established by the
 articles of association.
-
 Art. 864
+
 IV. Entitlement
 to settlement
 1. Under the
@@ -22020,7 +22546,9 @@ the cooperative.
 2 The articles of association may grant the departing member or his
 
 heirs the right to the full or partial repayment of the value of his share
-538
+certificate excluding the entry fee. They may stipulate that this repayment be deferred for up to three years after the member’s departure.
+
+555
 
 Repealed by No I let. b of the FA of 21 March 1958, with effect from 1 July 1958
 (AS 1958 379; BBl 1956 II 825).
@@ -22031,17 +22559,15 @@ Repealed by No I let. b of the FA of 21 March 1958, with effect from 1 July 1958
 
 Code of Obligations
 
-certificate excluding the entry fee. They may stipulate that this repayment be deferred for up to three years after the member’s departure.
 3 Even where the articles of association make no such provision, the
 
 cooperative remains entitled to defer the repayment for up to three
 years where it would cause the society considerable losses or jeopardise its continued existence. Any entitlement of the cooperative to a
 severance penalty paid by the departing member is unaffected by this
 provision.
-4 The claims of the departing member or his heirs become time-barred
-three years after the time at which the settlement becomes payable by
-the cooperative.
+4 The claims of the departing member or his heirs prescribe three years
 
+after the time at which the settlement becomes payable by the cooperative.
 Art. 865
 2. By law
 
@@ -22050,23 +22576,25 @@ Art. 865
 entitlement, departing members or their heirs have no such entitlement.
 
 2 Where the cooperative is dissolved within one year of the member’s
+
 departure or death and the assets are distributed, the departed member
 or his heirs have the same entitlement as the members present on
 dissolution.
-
 Art. 866
 E. Duties
 I. Duty of loyalty
 
 The members are obliged to safeguard the interests of the cooperative
 loyally and in good faith.
-Art. 867
 
 II. Duty to make
 contributions
 
 1 The articles of association define the obligatory contributions.
+
+Art. 867
 2 Where the members are obliged to pay in contributions on share
+
 certificates or to make other contributions, the cooperative must call
 them in by registered letter with an appropriate time limit for performance.
 3 Where no payment is forthcoming on first request and the member
@@ -22079,21 +22607,21 @@ letter.
 
 of forfeiture does not release the member from obligations already due
 or falling due by virtue of his exclusion.
-
-316
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
-
 Art. 868
 III. Liability
 1. Of the
 cooperative
 
+316
+
 The cooperative is liable with its assets for its obligations. It is liable
 exclusively, unless the articles of association provide otherwise.
 
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
+
+Art. 869
 2. Of the
 members
 a. Unlimited
@@ -22101,15 +22629,14 @@ liability
 
 1 Except in the case of licensed insurance cooperatives, the articles of
 
-Art. 869
 association may provide that, after the society’s assets, the members
 have unlimited personal liability.
 
 2 Where this is the case and creditors suffer losses on the insolvency of
+
 the cooperative, the members are jointly and severally liable with their
 entire assets for all obligations of the society. Claims in respect of this
 liability are brought by the insolvency administrators until the insolvency proceedings are complete.
-
 Art. 870
 b. Limited
 liability
@@ -22120,7 +22647,9 @@ association may provide that, after the society’s assets, the members
 have limited personal liability for the cooperative’s obligations above
 and beyond their membership contributions and the value of their
 cooperative shares, although only up to a specified amount.
-2 Where shares are held in the society, the amount for which the individual members are liable is determined by the value of their share.
+2 Where shares are held in the society, the amount for which the indi-
+
+vidual members are liable is determined by the value of their share.
 3 Claims
 
 in respect of this liability are brought by the insolvency
@@ -22152,27 +22681,25 @@ accrues to the insolvency administrators.
 5 In other respects the provisions governing the calling-in of contribu-
 
 tions and declaration of forfeiture are applicable.
-
-317
-
-220
-
-Code of Obligations
-
 Art. 872
+
 d. Inadmissible
 restrictions
 
 Any provisions made in the articles of association which limit liability
 to a specific time or to particular obligations or groups of members are
 void.
-Art. 873
+317
 
+220
+
+Code of Obligations
+
+Art. 873
 e. Procedure in
 insolvency
 
 1 In the event of the insolvency of a cooperative in which the members
-
 are personally liable or liable to make additional contributions, at the
 same time as they draw up the schedule of claims the insolvency
 administrators must determine and call in the provisional personal
@@ -22190,9 +22717,9 @@ reserved.
 provisional determination of members’ obligations and the
 distribution plan are subject to challenge by appeal on procedural
 grounds pursuant to the Debt Collection and Bankruptcy Act of 11
-April 1889539.
+April 1889556.
 
-4 The procedure is determined by Federal Council ordinance.540
+4 The procedure is determined by Federal Council ordinance.557
 
 Art. 874
 f. Amendment of 1 The provisions governing the personal liability or liability to make
@@ -22203,18 +22730,28 @@ tion of share certificates may be amended only by amending the articles of assoc
 2 Furthermore, the provisions governing reductions of share capital by
 
 companies limited by shares are applicable to any reduction or cancellation of share certificates.
-3 Any reduction of a member’s personal liability or liability to make
 
+3 Any reduction of a member’s personal liability or liability to make
 additional contributions has no effect on obligations that arose prior to
 publication of the amendment to the articles of association.
 4 Where a member’s personal liability or liability to make additional
+
 contributions is established or increased, on entry of the resolution in
 the commercial register it works in favour of all creditors of the cooperative.
+Art. 875
+g. Liability of
+new members
 
-539
-540
+556
+557
 
 318
+
+1 A person joining a cooperative in which the members are personally
+
+liable or liable to make additional contributions has the same liability
+as the other members for the society’s obligations, including those that
+arose before he joined.
 
 SR 281.1
 Amended by No II 10 of the FA of 20 March 2008 on the Formal Revision of Federal
@@ -22224,18 +22761,9 @@ Federal Act on the Amendment of the Swiss Civil Code
 
 220
 
-Art. 875
-g. Liability of
-new members
-
-1 A person joining a cooperative in which the members are personally
-
-liable or liable to make additional contributions has the same liability
-as the other members for the society’s obligations, including those that
-arose before he joined.
 2 Any contrary provision made in the articles of association or by
-agreement between the members has no effect as against third parties.
 
+agreement between the members has no effect as against third parties.
 Art. 876
 h. Liability after
 departure or
@@ -22251,7 +22779,6 @@ commercial register.
 2 Any liability to make additional contributions remains effective on
 
 the same conditions and subject to the same time limits.
-
 3 Where
 
 a cooperative is dissolved, the members likewise remain
@@ -22272,33 +22799,40 @@ register
 ty’s debts or are liable to make additional contributions, the directors
 must notify every accession or departure of a member for entry in the
 commercial register within three months.
+2 Further,
 
-2 Further, every departing or excluded member and the heirs of a
+every departing or excluded member and the heirs of a
 member have the right to have the member’s departure, exclusion or
 death entered in the register on their initiative. The commercial registry must immediately notify the society’s directors of any such notification.
-3 Licensed insurance cooperatives are exempt from the duty to notify
-their members for entry in the commercial registrar.
 
+3 Licensed insurance cooperatives are exempt from the duty to notify
+
+their members for entry in the commercial registrar.
 Art. 878
-k. Limitation
+k. Prescriptive
 periods for
 liability
 
 1 Creditors’ claims in respect of the personal liability of individual
+
 members may be brought by any creditor at any time up to one year
 after completion of insolvency proceedings, unless the law provides
 for their extinction at an earlier juncture.
+2 The
+
+members’ right of recourse against each other likewise prescribes three years after the date of the payment to which the claim
+relates.558
+
+558
+
+Amended by No I of the FA of 15 June 2018 (Revision of the Law on Prescription), in
+force since 1 Jan. 2020 (AS 2018 5343; BBl 2014 235).
 
 319
 
 220
 
 Code of Obligations
-
-2 The members’ right of recourse against each other likewise becomes
-
-time-barred one year after the date of the payment to which the claim
-relates.
 
 Section Five: Organisation of the Cooperative
 Art. 879
@@ -22316,8 +22850,8 @@ bly of members.
 
 to determine and amend the articles of association;
 
-2.541 to elect the directors and the auditor;
-3.542 to approve the management report and the consolidated accounts;
+2.559 to elect the directors and the auditor;
+3.560 to approve the management report and the consolidated accounts;
 4.
 
 to discharge the directors;
@@ -22340,20 +22874,24 @@ Art. 881
 the general
 tors or any other governing body on which the articles of association
 assembly
-1. Right and duty confer such authority, and where necessary by the auditor.543 The
+1. Right and duty confer such authority, and where necessary by the auditor.561 The
 
 liquidators and the representatives of bond creditors also have the right
 to convene a general assembly.
+2 The general assembly of members must be convened at the request of
 
-541
+at least one-tenth of the members or, in the case of cooperatives with
+fewer than 30 members, at least three members.
+
+559
 
 Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
 Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
 Register and Business Names), in force since 1 Jan 2008
 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-542 Amended by No I 3 of the FA of 23 Dec 2011 (Financial Reporting Law), in force since
+560 Amended by No I 3 of the FA of 23 Dec 2011 (Financial Reporting Law), in force since
 1 Jan 2013 (AS 2012 6679; BBl 2008 1589).
-543 First sentence Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability
+561 First sentence Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability
 Companies and Amendments to the Law on Companies limited by Shares, Cooperatives,
 the Commercial Register and Business Names), in force since 1 Jan 2008
 (AS 2007 4791; BBl 2002 3148, 2004 3969).
@@ -22364,9 +22902,6 @@ Federal Act on the Amendment of the Swiss Civil Code
 
 220
 
-2 The general assembly of members must be convened at the request of
-at least one-tenth of the members or, in the case of cooperatives with
-fewer than 30 members, at least three members.
 3 Where the board of directors fails to grant such a request within a
 
 reasonable delay, on application the court must order that a general
@@ -22378,11 +22913,11 @@ Art. 882
 
 prescribed by the articles of association but in any event no later than
 five days before the date for which it is scheduled.
-
 2 In the case of cooperatives with more than 30 members, the convoca-
 
 tion is effective as soon as it is publicly announced.
 Art. 883
+
 3. Agenda items
 
 1 The notice convening the meeting must include the agenda items to
@@ -22390,13 +22925,13 @@ Art. 883
 be discussed and the essential content of any proposed amendments to
 the articles of association.
 2 No resolutions may be made on motions relating to agenda items that
+
 were not duly notified, except by means of a motion to convene a
 further general assembly.
 3 No advance notice is required to propose motions on duly notified
 
 agenda items and to debate items without passing resolutions.
 Art. 884
-
 4. Universal
 meeting
 
@@ -22417,10 +22952,14 @@ V. Representation
 Art. 886
 members by appointing another member to act as proxy, but no proxy
 may represent more than one member.
+
 2 In the case of cooperatives with more than 1,000 members the arti-
 
 cles of association may stipulate that each member may represent more
 than one other member but never more than nine.
+3 The articles of association reserve the right to permit representation
+
+of members by relatives with capacity to act.
 
 321
 
@@ -22428,9 +22967,6 @@ than one other member but never more than nine.
 
 Code of Obligations
 
-3 The articles of association reserve the right to permit representation
-
-of members by relatives with capacity to act.
 Art. 887
 VI. Exclusion of
 voting rights
@@ -22438,23 +22974,25 @@ voting rights
 1 In the case of resolutions concerning the discharge of the board of
 
 directors, persons who have participated in any manner in the management of the society’s business have no voting right.
-2 ...544.
+
+2 ...562.
 
 Art. 888
 VII. Resolutions
 1. In general
 
 1 Unless otherwise provided by law or the articles of association, the
+
 general assembly of members passes resolutions and decides elections
 by absolute majority of the votes cast. The same applies to resolutions
 and elections by ballot.
+
 2 The dissolution of the cooperative and any amendment of the articles
 
 of association require a majority of two-thirds of the votes cast. The
 articles of association may stipulate more restrictive conditions for
-such resolutions.545
+such resolutions.563
 Art. 889
-
 2. Increase of
 members’
 obligations
@@ -22469,19 +23007,31 @@ tions providing they give notice of their departure from the society
 within three months of the publication of the resolution in question.
 Such departure takes effect as of the date on which the resolution
 comes into force.
-
 3 In such cases, departure may not be made conditional on payment of
 
 a severance penalty.
+Art. 890
+VIII. Dismissal
+of the directors
+and the auditor564
 
-544
+562
+
+1 The general assembly of members is entitled to dismiss the members
+
+of the board of directors and the auditor and any registered attorneys or
+commercial agents appointed by them.565
 
 Repealed by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
 Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
 Register and Business Names), with effect from 1 Jan 2008
 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-545 Amended by Annex No 2 of the Mergers Act of 3 Oct. 2003, in force since 1 July 2004
+563 Amended by Annex No 2 of the Mergers Act of 3 Oct. 2003, in force since 1 July 2004
 (AS 2004 2617; BBl 2000 4337).
+564 Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
+Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
+Register and Business Names), in force since 1 Jan 2008
+(AS 2007 4791; BBl 2002 3148, 2004 3969).
 
 322
 
@@ -22489,15 +23039,6 @@ Federal Act on the Amendment of the Swiss Civil Code
 
 220
 
-Art. 890
-VIII. Dismissal
-of the directors
-and the auditor546
-
-1 The general assembly of members is entitled to dismiss the members
-
-of the board of directors and the auditor and any registered attorneys or
-commercial agents appointed by them.547
 2 On application by at least one-tenth of the members, the court may
 
 order such dismissals where good cause exists and, in particular, where
@@ -22515,7 +23056,9 @@ general assembly made by the general assembly of members or by ballot which viol
 the law or the articles of association by bringing action against the
 cooperative before the court. Where the board of directors is the
 claimant, the court appoints a representative for the cooperative.
+
 2 The right of challenge lapses where the action is not brought within
+
 two months of the adoption of the resolution.
 3 A court judgment that annuls a resolution is effective for and against
 
@@ -22529,7 +23072,9 @@ delegates
 of the members are cooperatives may delegate all or some of the
 powers of the general assembly of members to an assembly of delegates by means of the articles of association.
 2 Rules governing the composition, election and convocation of the
+
 assembly of delegates are laid down in the articles of association.
+
 3 Every delegate has one vote in the assembly of delegates, unless
 
 different provision for voting rights is made in the articles of association.
@@ -22538,14 +23083,22 @@ different provision for voting rights is made in the articles of association.
 
 other respects the statutory provisions governing the general
 assembly of members apply to the assembly of delegates.
+Art. 893
 
-546
+XI. Exceptions
+for insurance
+cooperatives
+
+1 Licensed insurance cooperatives with more than 1,000 members may
+
+delegate all or some of the powers of the general assembly of members
+to the board of directors by means of the articles of association.
+2 The powers of the general assembly of members to introduce or
+
+increase the members’ liability to make additional contributions and to
+565
 
 Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
-Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
-Register and Business Names), in force since 1 Jan 2008
-(AS 2007 4791; BBl 2002 3148, 2004 3969).
-547 Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
 Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
 Register and Business Names), in force since 1 Jan 2008
 (AS 2007 4791; BBl 2002 3148, 2004 3969).
@@ -22556,21 +23109,8 @@ Register and Business Names), in force since 1 Jan 2008
 
 Code of Obligations
 
-Art. 893
-XI. Exceptions
-for insurance
-cooperatives
-
-1 Licensed insurance cooperatives with more than 1,000 members may
-
-delegate all or some of the powers of the general assembly of members
-to the board of directors by means of the articles of association.
-
-2 The powers of the general assembly of members to introduce or
-
-increase the members’ liability to make additional contributions and to
 dissolve, merge, split and modify the legal form of the cooperative are
-not transferable.548
+not transferable.566
 Art. 894
 B. Directors
 I. Eligibility
@@ -22579,15 +23119,13 @@ I. Eligibility
 1 The board of directors of the cooperative consists of at least three
 
 persons; a majority of them must be members.
-
 2 Where a legal entity or commercial company holds a participation in
 
 the cooperative, it is not eligible as such to serve as a member of the
 board of directors; however, its representative may be elected in its
 stead.
-Art. 895549
-
-2….
+Art. 895567
+2....
 
 Art. 896
 II. Term of
@@ -22596,33 +23134,17 @@ office
 1 The directors are elected for a maximum term of office of four years,
 
 but may be re-elected unless the articles of association provide otherwise.
+
 2 The provisions governing companies limited by shares apply to terms
 
 of office of directors of licensed insurance cooperatives.
 Art. 897
-
 III. Administrative committees
-
-548
 
 The articles of association may delegate some of the duties and powers
 of the board of directors to one or more committees elected by the
 directors.
 
-Amended by Annex No 2 of the Mergers Act of 3 Oct. 2003, in force since 1 July 2004
-(AS 2004 2617; BBl 2000 4337).
-549 Repealed by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
-Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
-Register and Business Names), with effect from 1 Jan 2008
-(AS 2007 4791 ; BBl 2002 3148, 2004 3969).
-
-324
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
-
-Art. 898550
 IV. Business
 management and
 representation
@@ -22630,18 +23152,38 @@ representation
 
 1 The articles of association may authorise the general assembly of
 
+Art. 898568
+
+566
+
 members or the directors to delegate responsibility for managing the
 society’s business or parts thereof and for representing the society to
 one or more persons, business managers or executive officers, who
 need not be members of the cooperative.
 
+Amended by Annex No 2 of the Mergers Act of 3 Oct. 2003, in force since 1 July 2004
+(AS 2004 2617; BBl 2000 4337).
+567 Repealed by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
+Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
+Register and Business Names), with effect from 1 Jan 2008
+(AS 2007 4791 ; BBl 2002 3148, 2004 3969).
+568 Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
+Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
+Register and Business Names), in force since 1 Jan 2008
+(AS 2007 4791; BBl 2002 3148, 2004 3969).
+
+324
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
+
 2 A cooperative must be able to be represented by a person who is
 
 resident in Switzerland. This person must be a director, a business
 manager or an executive officer. This person must have access to the
-register under Article 837.551
+register under Article 837.569
 Art. 899
-
 2. Scope and
 restriction
 
@@ -22649,7 +23191,9 @@ restriction
 
 in its name any transactions conducive to the achievement of the
 cooperative’s objects.
+
 2 Any restriction of such authority has no effect in relation to bona fide
+
 third parties, subject to any provisions entered in the commercial
 register that govern exclusive representation of the head office or a
 branch office or joint management of the society.
@@ -22657,7 +23201,8 @@ branch office or joint management of the society.
 
 acts carried out in the exercise of his function by a person authorised
 to manage the cooperative’s business or to represent it.
-Art. 899a552
+Art. 899a570
+
 3. Contracts
 between the
 cooperative and
@@ -22667,17 +23212,23 @@ If the cooperative is represented in the conclusion of a contract by the
 same person with whom it is concluding the contract, the contract must
 be done in writing. This requirement does not apply to contract relating to everyday business where the value of the cooperative's goods or
 services does not exceed 1,000 francs.
+Art. 900
 
-550
+4. Signatures571
 
-Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
+The persons with authority to represent the cooperative must sign by
+appending their signature to the society’s business name.
+
+569
+
+Amended by No I 2 of the FA of 12 Dec 2014 on the Implementation of the revised
+recommendations 2012 of the Financial Action Task Force, in force since 1 July 2015
+(AS 2015 1389; BBl 2014 605).
+570 Inserted by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
 Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
 Register and Business Names), in force since 1 Jan 2008
 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-551 Amended by No I 2 of the FA of 12 Dec 2014 on the Implementation of the revised
-recommendations 2012 of the Financial Action Task Force, in force since 1 July 2015
-(AS 2015 1389; BBl 2014 605).
-552 Inserted by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
+571 Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
 Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
 Register and Business Names), in force since 1 Jan 2008
 (AS 2007 4791; BBl 2002 3148, 2004 3969).
@@ -22688,14 +23239,8 @@ Register and Business Names), in force since 1 Jan 2008
 
 Code of Obligations
 
-Art. 900
-4. Signatures553
-
-The persons with authority to represent the cooperative must sign by
-appending their signature to the society’s business name.
 Art. 901
-
-5. Entry554
+5. Entry572
 
 The board of directors must apply to have persons with authority to
 represent the cooperative entered in the commercial register and submit an authenticated copy of the relevant resolution. These persons
@@ -22728,19 +23273,27 @@ the society’s business performance.
 meetings, the minutes of the general assembly, the necessary accounting records and the membership list are kept properly, that the profit
 and loss account and the annual balance sheet are drawn up and submitted to the auditor for examination in accordance with the statutory
 provisions and that the prescribed notifications concerning accessions
-and departures of members are made to the commercial registry.555
+and departures of members are made to the commercial registry.573
 
-553
+Art. 903
+2. Duty to notify 1 Where there is good cause to suspect overindebtedness, the directors
+capital loss and
+overindebtedness must immediately draw up an interim balance sheet at sale values.
+2 Where
+
+the last annual balance sheet and subsequent liquidation
+balance sheet or an interim balance sheet show that the claims of the
+society’s creditors are no longer covered, the board of directors must
+notify the court. The court must commence insolvency proceedings,
+unless the requirements for a stay of such proceedings are fulfilled.
+
+572
 
 Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
 Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
 Register and Business Names), in force since 1 Jan 2008
 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-554 Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
-Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
-Register and Business Names), in force since 1 Jan 2008
-(AS 2007 4791; BBl 2002 3148, 2004 3969).
-555 Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
+573 Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
 Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
 Register and Business Names), in force since 1 Jan 2008
 (AS 2007 4791; BBl 2002 3148, 2004 3969).
@@ -22751,26 +23304,17 @@ Federal Act on the Amendment of the Swiss Civil Code
 
 220
 
-Art. 903
-2. Duty to notify 1 Where there is good cause to suspect overindebtedness, the directors
-capital loss and
-overindebtedness must immediately draw up an interim balance sheet at sale values.
-2 Where the last annual balance sheet and subsequent liquidation
-balance sheet or an interim balance sheet show that the claims of the
-society’s creditors are no longer covered, the board of directors must
-notify the court. The court must commence insolvency proceedings,
-unless the requirements for a stay of such proceedings are fulfilled.
 3 In the case of cooperatives with share certificates, where the last
 
 annual balance sheet shows that one-half of the nominal capital is no
 longer covered, the directors must convene a general assembly of
 members without delay and inform the assembly of the situation.
-
 4 In the case of cooperatives whose members are liable to make addi-
 
 tional contributions, the court need not be notified if the balance sheet
 loss is covered within three months by additional contributions from
 the members.
+
 5 On application by the board of directors or by a creditor, the court
 
 may grant a stay of insolvency proceedings where there is a prospect
@@ -22794,7 +23338,6 @@ prudent accounting regime.
 2 Such reimbursement is excluded to the extent that no claim for it
 
 exists under the provisions governing unjust enrichment.
-
 3 The court decides at its discretion, taking due account of all the
 
 circumstances.
@@ -22803,8 +23346,16 @@ VII. Dismissal
 and suspension
 
 1 The board of directors may at any time dismiss the committees,
+
 business managers, executive officers and other registered attorneys
 and commercial agents that it has appointed.
+2 The registered attorneys and commercial agents appointed by the
+
+general assembly of members may be suspended from their duties at
+any time by the board of directors, providing a general meeting is
+convened immediately.
+3 Claims for compensation made by persons dismissed or suspended
+are reserved.
 
 327
 
@@ -22812,18 +23363,14 @@ and commercial agents that it has appointed.
 
 Code of Obligations
 
-2 The registered attorneys and commercial agents appointed by the
-general assembly of members may be suspended from their duties at
-any time by the board of directors, providing a general meeting is
-convened immediately.
-3 Claims for compensation made by persons dismissed or suspended
-are reserved.
-
-Art. 906556
+Art. 906574
 C. Auditor
 I. In general
 
-1 The auditor is governed by the corresponding provisions on companies limited by shares.
+1 The auditor is governed by the corresponding provisions on compa-
+
+nies limited by shares.
+
 2 An ordinary audit of the annual accounts may be requested by:
 
 1.
@@ -22840,31 +23387,35 @@ nominal capital;
 members who personally liable or under an obligation to make
 additional capital contributions.
 
-Art. 907557
+Art. 907575
 II. Verification
 of the membership list
 
 1 In the case of cooperatives in which the members are personally
-liable or liable to make additional capital contributions, the auditor
-must verify that the membership list558 has been kept correctly. If the
-cooperative has no auditor, the directors must arrange for the membership list559 to be verified by a licensed auditor.
 
-Art. 908560
+liable or liable to make additional capital contributions, the auditor
+must verify that the membership list576 has been kept correctly. If the
+cooperative has no auditor, the directors must arrange for the membership list577 to be verified by a licensed auditor.
+Art. 908578
+
 D. Defects in
 organisation
 
-556
+In the case of defects in the organisation of a cooperative, the corresponding provisions on companies limited by shares apply.
+Art. 909 and 910579
 
-557
+574
 
-558
-559
-560
+575
+
+576
+577
+578
+
+579
 
 328
 
-In the case of defects in the organisation of a cooperative, the corresponding provisions on companies limited by shares apply.
-
 Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
 Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
 Register and Business Names), in force since 1 Jan 2008
@@ -22878,13 +23429,15 @@ Revised by the Federal Assembly Drafting Committee (Art. 58 para. 1 ParlA; SR 17
 Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
 Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
 Register and Business Names), in force since 1 Jan 2008
+(AS 2007 4791; BBl 2002 3148, 2004 3969).
+Repealed by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
+Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
+Register and Business Names), with effect from 1 Jan 2008
 (AS 2007 4791; BBl 2002 3148, 2004 3969).
 
 Federal Act on the Amendment of the Swiss Civil Code
 
 220
-
-Art. 909 and 910561
 
 Section Six: Dissolution of the Cooperative
 Art. 911
@@ -22923,12 +23476,18 @@ C. Liquidation,
 distribution of
 assets
 
-1 The cooperative is liquidated in accordance with the provisions
+1 The
+
+cooperative is liquidated in accordance with the provisions
 governing companies limited by shares, subject to the following provisions.
+
 2 The assets of the dissolved cooperative remaining after payment of
+
 all its debts and repayment of any shares may be distributed among the
 members only where the articles of association provide for such distribution.
+
 3 Unless the articles of association provide otherwise, in this case the
+
 assets are distributed among the members as at the time of dissolution
 or their legal successors on a per capita basis. The statutory entitlement
 of departed members or their heirs to a financial settlement is reserved.
@@ -22936,18 +23495,26 @@ of departed members or their heirs to a financial settlement is reserved.
 
 tion among the members, the liquidation surplus must be used for the
 society’s purpose or to promote charitable causes.
-
 5 Unless
 
 the articles of association provide otherwise, the general
 assembly of members decides on this matter.
+Art. 914580
 
-561
+D. ...
 
-Repealed by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
-Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
-Register and Business Names), with effect from 1 Jan 2008
-(AS 2007 4791; BBl 2002 3148, 2004 3969).
+Art. 915
+E. Takeover by a
+public sector
+corporation
+580
+
+1 Where the assets of a cooperative are taken over by the Confedera-
+
+tion, by a canton or, under guarantee from the canton, by a district or
+
+Repealed by Annex No 2 of the Mergers Act of 3 Oct. 2003, with effect from 1 July 2004
+(AS 2004 2617; BBl 2000 4337).
 
 329
 
@@ -22955,17 +23522,6 @@ Register and Business Names), with effect from 1 Jan 2008
 
 Code of Obligations
 
-Art. 914562
-D. …
-
-Art. 915
-E. Takeover by a
-public sector
-corporation
-
-1 Where the assets of a cooperative are taken over by the Confedera-
-
-tion, by a canton or, under guarantee from the canton, by a district or
 commune, with the consent of the general assembly of members it may
 be agreed that no liquidation will take place.
 2 The resolution of the general assembly of members must be made in
@@ -22978,7 +23534,7 @@ the cooperative’s assets and debts is complete and the cooperative's
 name must be deleted.
 
 Section Seven: Liability
-Art. 916563
+Art. 916581
 A. Liability to
 the cooperative
 
@@ -22994,6 +23550,7 @@ members and
 creditors
 
 1 Any director or liquidator who wilfully or negligently breaches his
+
 statutory duties with regard to the overindebtedness of the cooperative
 is liable to the cooperative, the individual members and the creditors
 for the losses arising.
@@ -23006,42 +23563,47 @@ Art. 918
 C. Joint and
 several liability
 and recourse
-562
 
 1 Where two or more persons are responsible for the same loss, they
 
 are jointly and severally liable.
+2 The right of recourse among several defendants is determined by the
 
-Repealed by Annex No 2 of the Mergers Act of 3 Oct. 2003, with effect from 1 July 2004
-(AS 2004 2617; BBl 2000 4337).
-563 Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
+court with due regard to the degree of fault.
+
+581
+
+330
+
+Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
 Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
 Register and Business Names), in force since 1 Jan 2008
 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-
-330
 
 Federal Act on the Amendment of the Swiss Civil Code
 
 220
 
-2 The right of recourse among several defendants is determined by the
-
-court with due regard to the degree of fault.
-Art. 919
-D. Time limits
+Art. 919582
+D. Prescription
 
 1 The
 
 claim for damages against any person held liable under the
-above provisions becomes time-barred five years after the date on
-which the injured party learned of the loss and of the person liable for
-it but in any event ten years after the date of the action which caused
-the loss.
-2 Where the action stems from a criminal act for which criminal law
+above provisions prescribes five years after the date on which the
+person suffering damage learned of the damage and of the person
+liable for it but in any event ten years after the date on which the
+harmful conduct took place or ceased.
 
-envisages a longer time limit, the latter also applies to the civil claim.
+2 If the person liable has committed a criminal offence through his or
+
+her harmful conduct, then the right to damages or satisfaction prescribes at the earliest when the right to prosecute the offence becomes
+time-barred. If the right to prosecute is no longer liable to become
+time-barred because a first instance criminal judgment has been issued,
+the right to claim damages or satisfaction prescribes at the earliest
+three years after notice of the judgment is given.
 Art. 920
+
 E. Liability in
 credit and
 insurance
@@ -23068,25 +23630,19 @@ governing body of the cooperative union is the assembly of delegates.
 
 the affiliated societies.
 3 Unless the articles of association provide otherwise, each delegate
-has one vote.
 
+has one vote.
 Art. 923
 II. Board of
 directors
 
+582
+
 Unless the articles of association provide otherwise, the board of
 directors is made up of members from the affiliated cooperatives.
-Art. 924
 
-III. Monitoring,
-challenge
-
-1 The articles of association may grant the directors of the union the
-
-right to monitor the business activities of the affiliated cooperatives.
-2 They may the grant the directors of the union the right to challenge in
-
-court the resolutions made by the individual affiliated societies.
+Amended by No I of the FA of 15 June 2018 (Revision of the Law on Prescription), in
+force since 1 Jan. 2020 (AS 2018 5343; BBl 2014 235).
 
 331
 
@@ -23094,7 +23650,19 @@ court the resolutions made by the individual affiliated societies.
 
 Code of Obligations
 
+Art. 924
+III. Monitoring,
+challenge
+
+1 The articles of association may grant the directors of the union the
+
+right to monitor the business activities of the affiliated cooperatives.
+
+2 They may the grant the directors of the union the right to challenge in
+
+court the resolutions made by the individual affiliated societies.
 Art. 925
+
 IV. Exclusion of
 new obligations
 
@@ -23108,17 +23676,35 @@ Art. 926
 
 canton, district or commune have a public interest in a cooperative, the
 cooperative’s articles of association may grant that corporation the
-right to appoint representatives to the board of directors or the auditor.564
+right to appoint representatives to the board of directors or the auditor.583
 2 These directors and auditors appointed by a public sector corporation
+
 have the same rights and duties as those elected by the cooperative.
 3 Only the public sector corporation has the right to dismiss the repre-
 
-sentatives it appointed to the board of directors and the auditor.565 The
+sentatives it appointed to the board of directors and the auditor.584 The
 public sector corporation is liable to the cooperative, its members and
 creditors for the actions of these representatives, subject to rights of
 recourse under federal and cantonal law.
 
-Division Four:566 The Commercial Register, Business
+583
+
+Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
+Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
+Register and Business Names), in force since 1 Jan 2008
+(AS 2007 4791; BBl 2002 3148, 2004 3969).
+584 First sentence Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability
+Companies and Amendments to the Law on Companies limited by Shares, Cooperatives,
+the Commercial Register and Business Names), in force since 1 Jan 2008
+(AS 2007 4791; BBl 2002 3148, 2004 3969).
+
+332
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
+
+Division Four:585 The Commercial Register, Business
 Names and Commercial Accounting
 Title Thirty: The Commercial Register
 Art. 927
@@ -23131,26 +23717,6 @@ I. In general
 3 The cantons determine the official bodies responsible for keeping the
 
 commercial register and a cantonal supervisory authority.
-564
-
-Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
-Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
-Register and Business Names), in force since 1 Jan 2008
-(AS 2007 4791; BBl 2002 3148, 2004 3969).
-565 First sentence Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability
-Companies and Amendments to the Law on Companies limited by Shares, Cooperatives,
-the Commercial Register and Business Names), in force since 1 Jan 2008
-(AS 2007 4791; BBl 2002 3148, 2004 3969).
-566 Amended by the Federal Act of 18 Dec 1936, in force since 1 July 1937
-(AS 53 185; BBl 1928 I 205, 1932 I 217). See the Final and Transitional Provisions of
-Title XXIV–XXXIII, at the end of this Code.
-
-332
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
-
 Art. 928
 II. Liability
 
@@ -23158,35 +23724,65 @@ II. Liability
 
 they directly report are personally liable for all losses caused through
 their own fault or that of the employees they appoint.
-
-2 …567
+2 ...586
 3 Where the loss is not covered by the liable civil servant, the canton
-must bear the shortfall.
 
+must bear the shortfall.
 Art. 929
 III. Federal
 Council ordinances
-1. In general568
+1. In general587
 
 1 The Federal Council enacts provisions governing the establishment,
-keeping and supervision of commercial registers and the related procedures, applications for entry, the documents to be filed and their
-verification, the content of entries, fees and complaint processing.569
-2 The fees should reflect the economic dimensions of the business
 
+keeping and supervision of commercial registers and the related procedures, applications for entry, the documents to be filed and their
+verification, the content of entries, fees and complaint processing.588
+2 The fees should reflect the economic dimensions of the business
 registered.
-Art. 929a570
+
+Art. 929a589
 2. Electronic
 commercial
 registers
 
-1 The Federal Council enacts provisions governing the use of information technology to keep the commercial register and governing
+585
+
+586
+587
+588
+
+589
+
+1 The Federal Council enacts provisions governing the use of infor-
+
+mation technology to keep the commercial register and governing
 electronic data exchange between the commercial registry authorities.
+
+Amended by the Federal Act of 18 Dec 1936, in force since 1 July 1937
+(AS 53 185; BBl 1928 I 205, 1932 I 217). See the Final and Transitional Provisions of
+Title XXIV–XXXIII, at the end of this Code.
+Repealed by Annex No 10 of the FA of 19 Dec 2008 (Adult Protection, Law of Persons
+and Law of Children), with effect from 1 Jan 2013 (AS 2011 725; BBl 2006 7001).
+Amended by Annex No 2 of the FA of 19 Dec 2003 on Electronic Signatures, in force
+since 1 Jan 2005 (AS 2004 5085; BBl 2001 5679).
+Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
+Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
+Register and Business Names), in force since 1 Jan 2008
+(AS 2007 4791; BBl 2002 3148, 2004 3969).
+Inserted by Annex No 2 of the FA of 19 Dec 2003 on Electronic Signatures, in force since
+1 Jan 2005 (AS 2004 5085; BBl 2001 5679).
+
+333
+
+220
+
+Code of Obligations
+
 In particular, the Federal Council may instruct the cantons to use
 information technology to keep the commercial register, to accept
 supporting documents filed electronically, to enter supporting documents in electronic format and to transmit electronic data.
-2 The Federal
+2 The Federal Council determines whether and on what conditions
 
-Council determines whether and on what conditions
 notifications for entry and supporting documents may be filed electronically to the commercial registry. It may enact provisions governing the electronic archiving of supporting documents and instruct the
 cantons to issue authenticated excerpts from the commercial register in
 electronic format.
@@ -23197,27 +23793,8 @@ register
 
 The commercial register, including all applications for entry and
 supporting documents, is public.
-
-567
-
-Repealed by Annex No 10 of the FA of 19 Dec 2008 (Adult Protection, Law of Persons
-and Law of Children), with effect from 1 Jan 2013 (AS 2011 725; BBl 2006 7001).
-568 Amended by Annex No 2 of the FA of 19 Dec 2003 on Electronic Signatures, in force
-since 1 Jan 2005 (AS 2004 5085; BBl 2001 5679).
-569 Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
-Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
-Register and Business Names), in force since 1 Jan 2008
-(AS 2007 4791; BBl 2002 3148, 2004 3969).
-570 Inserted by Annex No 2 of the FA of 19 Dec 2003 on Electronic Signatures, in force since
-1 Jan 2005 (AS 2004 5085; BBl 2001 5679).
-
-333
-
-220
-
-Code of Obligations
-
 Art. 931
+
 V. Swiss Official 1 The entries in the commercial register are published in full without
 Gazette of
 delay in the Swiss Official Gazette of Commerce, unless an act or
@@ -23228,13 +23805,16 @@ ordinance prescribes the publication of only part or an excerpt thereof.
 2 Similarly, all public announcements prescribed by law are made by
 
 publication in the Swiss Official Gazette of Commerce.
-2bis The Federal Council may also make the data published in the
+2bis The
+
+Federal Council may also make the data published in the
 Swiss Official Gazette of Commerce available to the public in other
-ways.571
+ways.590
 3 The Federal Council enacts the provisions governing the establish-
 
 ment of the Swiss Official Gazette of Commerce.
-Art. 931a572
+Art. 931a591
+
 B. Entries
 I. Application
 
@@ -23242,14 +23822,31 @@ I. Application
 
 body must apply for entry in the commercial register, subject to the
 provisions of special legislation on public corporations and institutions.
+
 2 The application must be signed by two members of the supreme
 
 executive or management body or by one member who is authorised to
 sign alone. The application must be signed at the commercial registry
 or must be filed with legalised signatures.
+
+590
+
+Inserted by Annex No 2 of the FA of 19 Dec 2003 on Electronic Signatures, in force since
+1 Jan 2005 (AS 2004 5085; BBl 2001 5679).
+591 Inserted by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
+Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
+Register and Business Names), in force since 1 Jan 2008
+(AS 2007 4791; BBl 2002 3148, 2004 3969).
+
+334
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
+
 Art. 932
 II. Entry into
-force573
+force592
 
 1 The timing of the entry in the commercial register is determined by
 
@@ -23263,39 +23860,19 @@ entry is published. That working day is also the key date for determining the st
 the entry.
 
 3 Special provisions according to which legal effects attach, including
+
 those in relation to third parties, or time limits begin to run immediately on entry in the register are reserved.
-571
-
-Inserted by Annex No 2 of the FA of 19 Dec 2003 on Electronic Signatures, in force since
-1 Jan 2005 (AS 2004 5085; BBl 2001 5679).
-572 Inserted by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
-Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
-Register and Business Names), in force since 1 Jan 2008
-(AS 2007 4791; BBl 2002 3148, 2004 3969).
-573 Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
-Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
-Register and Business Names), in force since 1 Jan 2008
-(AS 2007 4791; BBl 2002 3148, 2004 3969).
-
-334
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
-
 Art. 933
-III. Effects574
+III. Effects593
 
 1 Ignorance of an entry that has become effective in relation to third
 
 parties is no defence.
-
 2 Where the entry of a fact is prescribed but such fact was not entered
 
 in the register, it may be relied on in relation to third parties only if it
 can be shown that they were aware of the said fact.
-Art. 934575
-
+Art. 934594
 1 A person operating a trading, manufacturing or other type of comIV. Entry in the
 commercial
 mercial business is obliged to have it entered in the commercial regisregister
@@ -23305,29 +23882,18 @@ mercial business is obliged to have it entered in the commercial regisregister
 in the commercial register is not compulsory has the right to have its
 business name entered in the commercial register for the place in
 which its head office is located.
-Art. 935
-2. Branch offices 1 Swiss branch offices of firms whose head office is in Switzerland
 
-must be entered in the register for the place in which they are located
-once the entry for the head office has been made.
-2 Swiss branch offices of firms whose head office is abroad must be
-
-entered in the same manner as branch offices of Swiss firms, providing
-the applicable foreign law does not require a different approach. A
-commercial agent resident in Switzerland and with the right of commercial representation must be appointed for such branch offices.
-Art. 936
-3. Implementing
-provisions
-
-The Federal Council enacts more detailed provisions governing compulsory entry in the commercial register.
-
-574
+592
 
 Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
 Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
 Register and Business Names), in force since 1 Jan 2008
 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-575 Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
+593 Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
+Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
+Register and Business Names), in force since 1 Jan 2008
+(AS 2007 4791; BBl 2002 3148, 2004 3969).
+594 Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
 Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
 Register and Business Names), in force since 1 Jan 2008
 (AS 2007 4791; BBl 2002 3148, 2004 3969).
@@ -23338,29 +23904,67 @@ Register and Business Names), in force since 1 Jan 2008
 
 Code of Obligations
 
-Art. 936a576
+Art. 935
+2. Branch offices 1 Swiss branch offices of firms whose head office is in Switzerland
+
+must be entered in the register for the place in which they are located
+once the entry for the head office has been made.
+
+2 Swiss branch offices of firms whose head office is abroad must be
+
+entered in the same manner as branch offices of Swiss firms, providing
+the applicable foreign law does not require a different approach. A
+commercial agent resident in Switzerland and with the right of commercial representation must be appointed for such branch offices.
+Art. 936
+3. Implementing
+provisions
+
+The Federal Council enacts more detailed provisions governing compulsory entry in the commercial register.
+Art. 936a595
+
 4. Business
 Identification
 number
 
 1 Sole proprietorships, general partnerships and partnerships limited by
+
 shares, companies, cooperatives, associations, foundations and public
 sector institutions entered in the commercial register are each given an
 identification number in accordance with the Federal Act of 18 June
-2010577 on the Business Identification Number.
-2 This identification number remains unchanged throughout the entity’s existence and, in particular, is not affected by any relocation of the
+2010596 on the Business Identification Number.
+2 This identification number remains unchanged throughout the enti-
+
+ty’s existence and, in particular, is not affected by any relocation of the
 entity’s seat, reorganisation of the entity or change of name.
 3 The Federal Council enacts implementing provisions. It may provide
 
 that the identification number be indicated in addition to the business
 name on letters, order forms and invoices.
 Art. 937
-V. Changes578
+V. Changes597
+
+595
 
 Where a fact is entered in the commercial register, any change to that
 fact must likewise be entered.
-Art. 938579
 
+Inserted by Annex No 2 of the Mergers Act of 3 Oct. 2003
+(AS 2004 2617; BBl 2000 4337). Amended by Annex No 1 of the FA of 18 June 2010 on
+the Business Identification Number, in force since 1 Jan 2011
+(AS 2010 4989; BBl 2009 7855).
+596 SR 431.03
+597 Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
+Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
+Register and Business Names), in force since 1 Jan 2008
+(AS 2007 4791; BBl 2002 3148, 2004 3969).
+
+336
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
+
+Art. 938598
 VI. Deletion
 1. Duty to delete
 
@@ -23368,7 +23972,7 @@ Where the business whose business name is entered in the register
 ceases to exist or passes into the ownership of another person, the
 previous owners or their heirs are obliged to have the business name
 deleted from the register.
-Art. 938a580
+Art. 938a599
 
 2. Ex officio
 deletion
@@ -23380,42 +23984,10 @@ creditors without response, may delete it from the commercial register.
 2 If a company member, shareholder, cooperative member or creditor
 
 claims an interest in maintaining the entry, the court decides.
-576
-
-577
-578
-
-579
-
-580
-
-336
-
-Inserted by Annex No 2 of the Mergers Act of 3 Oct. 2003
-(AS 2004 2617; BBl 2000 4337). Amended by Annex No 1 of the FA of 18 June 2010 on
-the Business Identification Number, in force since 1 Jan 2011
-(AS 2010 4989; BBl 2009 7855).
-SR 431.03
-Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
-Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
-Register and Business Names), in force since 1 Jan 2008
-(AS 2007 4791; BBl 2002 3148, 2004 3969).
-Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
-Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
-Register and Business Names), in force since 1 Jan 2008
-(AS 2007 4791; BBl 2002 3148, 2004 3969).
-Inserted by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
-Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
-Register and Business Names), in force since 1 Jan 2008
-(AS 2007 4791; BBl 2002 3148, 2004 3969).
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
 
 3 The Federal Council regulates the details.
 
-Art. 938b581
+Art. 938b600
 3. Executive
 officers and
 powers of
@@ -23425,11 +23997,11 @@ representation
 
 officer leave their office, the legal entity concerned must request their
 deletion of their name without delay.
-
 2 The persons leaving may also request the deletion of their name
 
 themselves. The commercial registrar notifies the legal entity of the
 deletion without delay.
+
 3 The foregoing provisions also apply to the deletion of the names of
 
 registered authorised signatories.
@@ -23437,12 +24009,38 @@ Art. 939
 VII. Insolvency
 of commercial
 enterprises and
-cooperatives582
+cooperatives601
 
 1 Where insolvency proceedings have been commenced in respect of a
 
 commercial company or a cooperative, on receipt of the official declaration of insolvency, the commercial registrar must enter the resultant
 dissolution of the company or cooperative in the commercial register.
+
+598
+
+Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
+Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
+Register and Business Names), in force since 1 Jan 2008
+(AS 2007 4791; BBl 2002 3148, 2004 3969).
+599 Inserted by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
+Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
+Register and Business Names), in force since 1 Jan 2008
+(AS 2007 4791; BBl 2002 3148, 2004 3969).
+600 Inserted by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
+Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
+Register and Business Names), in force since 1 Jan 2008
+(AS 2007 4791; BBl 2002 3148, 2004 3969).
+601 Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
+Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
+Register and Business Names), in force since 1 Jan 2008
+(AS 2007 4791; BBl 2002 3148, 2004 3969).
+
+337
+
+220
+
+Code of Obligations
+
 2 Where the declaration is revoked, on receipt of the official notice of
 
 its revocation, the entry is deleted from the commercial register.
@@ -23454,7 +24052,7 @@ Art. 940
 VIII. Duties of
 the registrar
 1. Duty of
-verification583
+verification602
 
 1 The registrar must verify whether the statutory requirements for entry
 
@@ -23463,28 +24061,6 @@ are fulfilled.
 
 articles of association do not contradict provisions of mandatory law
 and that they have the content required by law.
-
-581
-
-Inserted by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
-Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
-Register and Business Names), in force since 1 Jan 2008
-(AS 2007 4791; BBl 2002 3148, 2004 3969).
-582 Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
-Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
-Register and Business Names), in force since 1 Jan 2008
-(AS 2007 4791; BBl 2002 3148, 2004 3969).
-583 Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
-Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
-Register and Business Names), in force since 1 Jan 2008
-(AS 2007 4791; BBl 2002 3148, 2004 3969).
-
-337
-
-220
-
-Code of Obligations
-
 Art. 941
 2. Reminder, ex
 officio entry
@@ -23492,7 +24068,7 @@ officio entry
 The registrar must hold the interested parties to their obligations to
 notify facts for entry in the commercial register and, where necessary,
 must carry out the prescribed entries ex officio.
-Art. 941a584
+Art. 941a603
 
 3. Application to
 the court or
@@ -23500,9 +24076,11 @@ supervisory
 authority
 
 1 In the event of any defects in the provisions of mandatory law on the
+
 organisation of a company, the registrar applies to the court to take the
 required measures.
 2 In the event of any defects in the provisions of mandatory law on the
+
 organisation of a foundation, the registrar applies to the supervisory
 authority to take the required measures.
 3 If the provisions of mandatory law on the auditor of an association
@@ -23515,39 +24093,96 @@ IX. Failure to
 comply with
 provisions
 1. Liability for
-losses585
+losses604
+602
 
 Any person obliged to notify a fact for entry in the commercial register
 who wilfully or negligently fails to do so is liable for the resultant
 losses.
 
-2. Administrative fines
-
-1 Where by law a person shares a duty to notify a fact for entry in the
-
-Art. 943
-commercial register, the registry authority of its own accord penalises
-any failure to do so by imposing administrative fines in amounts
-ranging from 10 to 500 francs.
-2 The same fines are imposed on the directors of a company limited by
-
-shares who fail to comply with a call to submit the profit and loss
-account and balance sheet to the commercial registry.
-
-584
-
-Inserted by Annex No 1 of the FA of 8 Oct. 2004 (Law on Foundations), in force since
+Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
+Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
+Register and Business Names), in force since 1 Jan 2008
+(AS 2007 4791; BBl 2002 3148, 2004 3969).
+603 Inserted by Annex No 1 of the FA of 8 Oct. 2004 (Law on Foundations), in force since
 1 Jan 2006 (AS 2005 4545 4549; BBl 2003 8153 8191).
-585 Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
+604 Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
 Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
 Register and Business Names), in force since 1 Jan 2008
 (AS 2007 4791; BBl 2002 3148, 2004 3969).
 
 338
 
+220
+
 Federal Act on the Amendment of the Swiss Civil Code
 
+Art. 943
+2. Administrative fines
+
+1 Where by law a person shares a duty to notify a fact for entry in the
+
+commercial register, the registry authority of its own accord penalises
+any failure to do so by imposing administrative fines in amounts
+ranging from 10 to 500 francs.
+
+2 The same fines are imposed on the directors of a company limited by
+
+shares who fail to comply with a call to submit the profit and loss
+account and balance sheet to the commercial registry.
+
+Articles from the revised Title Thirty that are
+already in force
+Art. 928b605
+C. Central
+databases
+
+1 The Federal Supervisory Authority operates the central databases on
+
+the legal entities and persons recorded in the cantonal registers. The
+central databases allow the registered legal entities and persons to be
+found, and their data to be linked and differentiated.
+2 The Federal Supervisory Authority is responsible for compiling the
+
+data for the central database on legal entities. It shall make the public
+data on legal entities available online free of charge for individual
+queries.
+
+3 The commercial registers are responsible for compiling the data for
+
+the central database on persons.
+4 The Confederation is responsible for the security of the information
+
+systems and the legality of the data processing.
+Art. 928c606
+D. OASI number 1 The commercial register authorities shall
+and personal
+systematically to identify natural persons.
+number
+
+use the OASI number
+
+2 They shall only disclose the OASI number to other authorities and
+
+institutions that require the number to carry out their statutory duties in
+connection with the commercial register and that are entitled to make
+systematic use of the number.
+3 Natural persons recorded in the central database for persons shall
+
+also be allocated a non-descriptive personal number.
+
+605
+
+Inserted by No I of the FA of 17 March 2017 (Commercial Register Law), in force since
+1 April 2020 (AS 2020 957; BBl 2015 3617).
+606 Inserted by No I of the FA of 17 March 2017 (Commercial Register Law), in force since
+1 April 2020 (AS 2020 957; BBl 2015 3617).
+
+339
+
 220
+
+Code of Obligations
 
 Title Thirty-One: Business Names
 Art. 944
@@ -23559,11 +24194,13 @@ I. General
 provisions
 
 1 In addition to the essential content required by law, each business
+
 name may contain information which serves to describe the persons
 mentioned in greater detail, an allusion to the nature of the company or
 an invented name provided that the content of the business name is
 truthful, cannot be misleading and does not run counter to any public
 interest.
+
 2 The Federal Council may enact provisions regulating the permissible
 
 scope for use of national and territorial designations in business
@@ -23572,50 +24209,52 @@ Art. 945
 II. Names of sole 1 A person operating a business as sole proprietor must use his family
 proprietorships
 name, with or without first name, as the essential content of his busi1. Essential
-content586
+content607
 ness name.
 2 If the business name contains other family names, it must indicate
-which one is the proprietor’s family name.587
+
+which one is the proprietor’s family name.608
+
 3 The business name must not have any kind of suffix or ending which
-
 suggests constitution as a company or partnership.
-Art. 946
 
+Art. 946
 2. Exclusivity of
 the registered
 business name
 
-1 The
-
-name of a sole proprietorship588 entered in the commercial
+1 The name of a sole proprietorship609 entered in the commercial
 register may not be used by another business proprietor in the same
 location even if he has the same first name and family name from
 which the older business name is formed.
 2 In such a case, the owner of the newer business must add a suffix or
+
 ending to his own name to produce a business name which is clearly
 distinct from the older business name.
-3 Claims in respect of unfair competition against sole proprietorships589 registered in other locations are reserved.
+3 Claims
 
-586
+in respect of unfair competition against sole proprietorships610 registered in other locations are reserved.
+
+607
 
 Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
 Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
 Register and Business Names), in force since 1 Jan 2008
 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-587 Amended by No I of the FA of 25 Sept. 2015 (Law of Business Names), in force since
+608 Amended by No I of the FA of 25 Sept. 2015 (Law of Business Names), in force since
 1 July 2016 (AS 2016 1507; BBl 2014 9305).
-588 Footnote relevant to German version.
-589 Footnote relevant to German version.
+609 Footnote relevant to German version.
+610 Footnote relevant to German version.
 
-339
+340
+
+Federal Act on the Amendment of the Swiss Civil Code
 
 220
 
-Code of Obligations
-
-Art. 947 and 948590
-Art. 949591
-Art. 950592
+Art. 947 and 948611
+Art. 949612
+Art. 950613
 III. Company
 names
 1. Composition
@@ -23630,7 +24269,7 @@ business names. The business name must indicate the legal form.
 2 The Federal Council shall specify which abbreviations of legal forms
 
 are permitted.
-Art. 951593
+Art. 951614
 2. Exclusivity of
 the registered
 business name
@@ -23652,20 +24291,18 @@ providing this applies only to that particular branch office.
 outside Switzerland must also indicate the location of the head office,
 the location of the branch office and the express designation of branch
 office.
-Art. 953594
+Art. 953615
 
-V. …
+V. ...
 
-590
+611
 
-591
+612
 
-592
-593
+613
+614
 
-594
-
-340
+615
 
 Repealed by No I of the FA of 25 Sept. 2015 (Law of Business Names), with effect from
 1 July 2016 (AS 2016 1507; BBl 2014 9305). See however the transitional provision to
@@ -23682,9 +24319,11 @@ this amendment at the end of the text.
 Repealed by No I of the FA of 25 Sept. 2015 (Law of Business Names), with effect from
 1 July 2016 (AS 2016 1507; BBl 2014 9305).
 
-Federal Act on the Amendment of the Swiss Civil Code
+341
 
 220
+
+Code of Obligations
 
 Art. 954
 VI. Change of
@@ -23693,6 +24332,7 @@ name
 The previous business name may be retained where the name of the
 business owner or partner contained therein has been changed by
 operation of law or by the competent authority.
+Art. 954a616
 
 B. Obligation to
 use business and
@@ -23700,14 +24340,13 @@ other names
 
 1 In correspondence, on order forms and invoices and in official com-
 
-Art. 954a595
 munications, the business or other name entered in the commercial
 register must be given in full and unamended.
 2 Shortened names, logos, trade names, brand names and similar may
 
 also be used.
 Art. 955
-C. Monitoring596
+C. Monitoring617
 
 D. Reservation
 of other provisions of federal
@@ -23716,47 +24355,49 @@ law
 The registrar is obliged ex officio to ensure that the interested parties
 comply with the provisions governing the composition of business
 names.
-Art. 955a597
+Art. 955a618
 The registration of a business name does not relieve the persons entitled to use the same of the obligation to comply with other provisions
 of federal law, in particular on protection against deceit in business.
 Art. 956
 
 E. Protection of
 business
-names598
+names619
 
 1 The business name of a sole proprietor or commercial company or
+
 cooperative entered in the commercial register and published in the
 Swiss Official Gazette of Commerce is for the exclusive use of the
 party that registered it.
+
 2 A party whose interests are injured by the unauthorised use of a
 
 business name may apply for an injunction banning further abuse of
 the business name and sue for damages if the unauthorised user is at
 fault.
 
-595
+616
 
 Inserted by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
 Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
 Register and Business Names), in force since 1 Jan 2008
 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-596 Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
+617 Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
 Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
 Register and Business Names), in force since 1 Jan 2008
 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-597 Inserted by Annex No 2 of the FA of 21 June 2013, in force since 1 Jan 2017
+618 Inserted by Annex No 2 of the FA of 21 June 2013, in force since 1 Jan 2017
 (AS 2015 3631; BBl 2009 8533).
-598 Amended by Annex No 2 of the FA of 21 June 2013, in force since 1 Jan 2017
+619 Amended by Annex No 2 of the FA of 21 June 2013, in force since 1 Jan 2017
 (AS 2015 3631; BBl 2009 8533).
 
-341
+342
+
+Federal Act on the Amendment of the Swiss Civil Code
 
 220
 
-Code of Obligations
-
-Title Thirty-Two:599
+Title Thirty-Two:620
 Commercial Accounting and Financial Reporting
 Section One: General Provisions
 Art. 957
@@ -23765,8 +24406,8 @@ accounts and file
 financial reports
 
 1 The duty to keep accounts and file financial reports in accordance
-with the following provisions applies to:
 
+with the following provisions applies to:
 1.
 
 sole proprietorships and partnerships that have achieved sales
@@ -23791,7 +24432,7 @@ associations and foundations which are not required to be entered in the commerc
 3.
 
 foundations that are exempt from the requirement to appoint an
-auditor under Article 83b paragraph 2 Swiss Civil Code600.
+auditor under Article 83b paragraph 2 Swiss Civil Code621.
 
 3 For
 
@@ -23808,9 +24449,6 @@ position).
 2 It follows the recognised accounting principles. Particular note must
 
 be taken of the following:
-
-599
-
 1.
 
 the complete, truthful and systematic recording of transactions
@@ -23832,19 +24470,20 @@ fitness for purpose given the form and size of the undertaking;
 
 verifiability.
 
+620
+
 Amended by No I 2 of the FA of 23 Dec 2011 (Financial Reporting Law), in force since
 1 Jan 2013 (AS 2012 6679; BBl 2008 1589). See also the Transitional Provision to this
 Amendment, at the end of this Code.
-600 SR 210
+621 SR 210
 
-342
-
-Federal Act on the Amendment of the Swiss Civil Code
+343
 
 220
 
-3 An accounting voucher is any written record on paper or in electronic
+Code of Obligations
 
+3 An accounting voucher is any written record on paper or in electronic
 or comparable form that is required to be able to verify the business
 transaction or the circumstances behind an accounting entry.
 4 Accounting is carried out in the national currency or in the currency
@@ -23861,10 +24500,8 @@ constituent
 elements
 
 1 Financial reporting is intended to present the economic position of
-
 the undertaking in such a manner that third parties can make a reliable
 assessment of the same.
-
 2 The accounts are filed in the annual report. This contains the annual
 
 accounts (the financial statements of the individual entity), comprising
@@ -23872,10 +24509,10 @@ the balance sheet, the profit and loss account and the notes to the
 accounts. The regulations for larger undertakings and corporate groups
 are reserved.
 3 The annual report must be prepared within six months of the end of
+
 the financial year and submitted to the responsible management body
 or the responsible persons for approval. It must be signed by the chairperson of the supreme management or administrative body and the
 person responsible for financial reporting within the undertaking.
-
 Art. 958a
 II. Principles of
 financial
@@ -23907,11 +24544,11 @@ date and nature of the transaction.
 
 financial income does not exceed 100,000 francs, accruals based on
 
-343
+344
+
+Federal Act on the Amendment of the Swiss Civil Code
 
 220
-
-Code of Obligations
 
 time may be dispensed with and instead based on expenditure and
 income.
@@ -23985,8 +24622,6 @@ Art. 958e
 D. Publication
 and inspection
 
-344
-
 1 Following their approval by the competent management body, the
 
 annual accounts and consolidated accounts together with the audit
@@ -23994,8 +24629,11 @@ reports must either be published in the Swiss Official Gazette of
 Commerce or sent as an official copy to any person who requests the
 same within one year of their approval at his or her expense where the
 undertaking:
+345
 
-Federal Act on the Amendment of the Swiss Civil Code
+220
+
+Code of Obligations
 
 1.
 
@@ -24005,14 +24643,13 @@ has outstanding debentures; or
 
 has equity securities listed on a stock market.
 
-220
-
 2 Other
 
 undertakings must allow creditors who prove a legitimate
 interest to inspect the annual report and the audit reports. In the event
 of a dispute, the court decides.
 Art. 958f
+
 E. Keeping and
 retaining
 accounting
@@ -24032,6 +24669,7 @@ on paper, electronically or in a comparable manner, provided that
 correspondence with the underlying business transactions and circumstances is guaranteed thereby and provided they can be made readable
 again at any time.
 4 The Federal Council shall issue regulations on the accounting records
+
 that must be kept, the principles for keeping and retaining them and on
 the information carriers that may be used.
 
@@ -24052,10 +24690,12 @@ undertaking on the balance sheet date. It is structured into assets and
 liabilities.
 
 2 Items must be entered on the balance sheet as assets if due to past
+
 events they may be disposed of, a cash inflow is probable and their
 value can be reliably estimated. Other assets may not be entered on the
 balance sheet.
 3 Cash and cash equivalents and other assets that will probably become
+
 cash or cash equivalents assets or otherwise be realised within one
 year of the balance sheet date or within the normal operating cycle
 must be entered on the balance sheet as current assets. All other assets
@@ -24067,20 +24707,22 @@ balance sheet as liabilities.
 
 if they have been caused by past events, a cash outflow is probable and
 their value can be reliably estimated.
-345
+346
+
+Federal Act on the Amendment of the Swiss Civil Code
 
 220
-
-Code of Obligations
 
 6 Liabilities must be entered on the balance sheet as current liabilities
 
 if they are expected to fall due for payment within one year of the
 balance sheet date or within the normal operating cycle. All other
 liabilities must be entered on the balance sheet as long-term liabilities.
-7 The shareholders’ equity must be shown and structured in the required legal form.
+7 The shareholders’ equity must be shown and structured in the re-
 
+quired legal form.
 Art. 959a
+
 II. Minimum
 structure
 
@@ -24106,10 +24748,9 @@ c. tangible fixed assets,
 d. intangible fixed assets,
 e. non-paid up basic, shareholder or foundation capital.
 
-2 The due date of liabilities must be shown based on at least the following items, both individually and in the specified order:
+2 The due date of liabilities must be shown based on at least the fol-
 
-346
-
+lowing items, both individually and in the specified order:
 1.
 
 current borrowed capital:
@@ -24132,12 +24773,14 @@ a. basic, shareholder or foundation capital, if applicable separately according 
 b. statutory capital reserves,
 c. statutory retained earnings,
 
-Federal Act on the Amendment of the Swiss Civil Code
+347
+
+220
+
+Code of Obligations
 
 d.
 e.
-
-220
 
 voluntary retained earnings or accumulated losses as negative items,
 own capital shares as negative items.
@@ -24205,6 +24848,9 @@ extraordinary, non-recurring or prior-period costs and income;
 
 minimum of the following items must be shown individually and in
 the specified order:
+
+348
+
 1.
 
 net proceeds from sales of goods and services;
@@ -24221,11 +24867,9 @@ administrative costs and distribution costs;
 
 financial costs and financial income;
 
-347
+Federal Act on the Amendment of the Swiss Civil Code
 
 220
-
-Code of Obligations
 
 5.
 
@@ -24248,8 +24892,8 @@ annual profit or annual loss.
 also show the staff costs and, as a single item, depreciation and valuation adjustments to fixed asset items.
 
 5 Other items must been shown individually in the profit and loss
-account or in the notes to the accounts to the extent that this is essential in order that third parties can assess the earning power or is customary as a result of the activity of the company.
 
+account or in the notes to the accounts to the extent that this is essential in order that third parties can assess the earning power or is customary as a result of the activity of the company.
 Art. 959c
 C. Notes to the
 accounts
@@ -24281,9 +24925,6 @@ other information required by law.
 
 mation, unless it is already provided on the balance sheet or in the
 profit and loss account:
-
-348
-
 1.
 
 the business name or name of the undertaking as well as its legal form and registered office;
@@ -24308,9 +24949,11 @@ and that are held by undertakings in which it has shareholdings;
 acquisitions and sales of its own shares and the terms on which
 they were acquired or sold;
 
-Federal Act on the Amendment of the Swiss Civil Code
+349
 
 220
+
+Code of Obligations
 
 6.
 
@@ -24366,23 +25009,27 @@ reliable assessment of the economic position of the undertaking.
 
 that provisions are too low, the values must be reviewed and adjusted
 if necessary.
-
-349
-
-220
-
-Code of Obligations
-
 Art. 960a
 II. Assets
 1. In general
 
-1 When first recorded, assets must be valued no higher than their
+350
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
+
+1 When
+
+first recorded, assets must be valued no higher than their
 acquisition or manufacturing costs.
+
 2 In any subsequent valuation, assets must not be valued higher than
+
 their acquisition or manufacturing costs. Provisions on individual
 types of assets are reserved.
 3 Loss in value due to usage or age must be taken into account through
+
 depreciation, while other losses in value must be taken into account
 through valuation adjustments. Depreciation and valuation adjustments
 must be applied in accordance with generally recognised commercial
@@ -24390,10 +25037,10 @@ principles. They must be deducted directly or indirectly from the
 relevant assets and charged to the profit and loss account and may not
 be shown under liabilities.
 4 For replacement purposes and to ensure the long-term prosperity of
+
 the undertaking, additional depreciation and valuation adjustments
 may be made. For the same purposes, the cancellation of depreciation
 and valuation adjustments that are no longer justified may be dispensed with.
-
 Art. 960b
 2. Assets with
 observable
@@ -24409,7 +25056,6 @@ sheet that have an observable market price at the market price as of the
 balance sheet date. In the notes to the accounts, reference must be
 made to this valuation. The total value of the corresponding assets
 must be disclosed separately for securities and other assets with observable market price.
-
 2 If assets are valued at the stock exchange price or at the market price
 
 as of the balance sheet date, a value adjustment to be charged to the
@@ -24418,6 +25064,7 @@ permitted, however, if they would result in both the acquisition value
 and the lower market value being undercut. The total amount of fluctuation reserves must be shown separately on the balance sheet or in
 the notes to the accounts.
 Art. 960c
+
 1 If the realisable value in the subsequent valuation of inventories and
 3. Inventories
 and non-invoiced
@@ -24427,11 +25074,11 @@ services
 acquisition or manufacturing costs on balance sheet date, this value
 must be entered.
 
-350
-
-Federal Act on the Amendment of the Swiss Civil Code
+351
 
 220
+
+Code of Obligations
 
 2 Inventories comprise raw materials, work in progress, finished goods
 
@@ -24444,10 +25091,11 @@ Art. 960d
 or holding them for the long-term.
 2 Long-term means a period of more than twelve months.
 3 Shareholdings are shares in the capital of another undertaking that
+
 are held for the long-term and confer a significant influence. This is
 presumed if the shares confer at least 20 per cent of the voting rights.
-
 Art. 960e
+
 III. Liabilities
 
 1 Liabilities must be entered at their nominal value.
@@ -24501,6 +25149,8 @@ information in
 the notes to the
 annual accounts
 
+352
+
 The notes to the annual accounts must also contain the following
 information:
 1.
@@ -24508,13 +25158,11 @@ information:
 long-term interest-bearing liabilities, arranged according to due
 date within one to five years or after five years;
 
-351
-
-220
-
-Code of Obligations
+Federal Act on the Amendment of the Swiss Civil Code
 
 2.
+
+220
 
 on the fees paid to the auditor, with separate items for audit
 services and other services.
@@ -24577,9 +25225,6 @@ prepares consolidated accounts in accordance with a recognised financial reporti
 2 The following persons may request financial reports in accordance
 
 with the regulations in this Section:
-
-352
-
 1.
 
 company members who represent at least 10 per cent of the
@@ -24594,9 +25239,11 @@ members of an association;
 
 any company member or any member subject to personal liability or a duty to pay in further capital.
 
-Federal Act on the Amendment of the Swiss Civil Code
+353
 
 220
+
+Code of Obligations
 
 Section Four: Financial Statements in accordance with
 Recognised Financial Reporting Standards
@@ -24637,8 +25284,11 @@ members of an association;
 
 any company member or any member subject to personal liability or a duty to pay in further capital.
 
-3 The duty to prepare financial statements in accordance with a recognised standard ceases to apply if consolidated accounts are prepared in
+3 The duty to prepare financial statements in accordance with a recog-
+
+nised standard ceases to apply if consolidated accounts are prepared in
 accordance with a recognised standard.
+
 4 The supreme management or administrative body is responsible for
 
 choosing the recognised standard, unless the Articles of Association,
@@ -24656,6 +25306,7 @@ financial reporting standard, details of the standard must be given in
 the financial statements.
 
 2 The chosen recognised standard must be applied in its entirely and
+
 for the financial statements as a whole.
 3 Compliance
 
@@ -24667,11 +25318,11 @@ financial statements.
 
 be submitted to the supreme management body when the annual accounts are submitted for approval, although they do not require approval.
 
-353
+354
+
+Federal Act on the Amendment of the Swiss Civil Code
 
 220
-
-Code of Obligations
 
 5 The Federal Council shall specify the recognised standards. It may
 
@@ -24684,6 +25335,7 @@ A. Duty to
 prepare
 
 1 Where a legal entity that is required to file financial reports controls
+
 one or more undertakings that are required to file financial reports, the
 entity must prepare consolidated annual accounts (consolidated accounts) in the annual report for all the undertakings controlled.
 2 A legal entity controls another undertaking if it:
@@ -24714,8 +25366,6 @@ B. Exemption
 from the duty to
 prepare accounts
 
-354
-
 1 A legal entity is exempt from the duty to prepare consolidated ac-
 
 counts if it:
@@ -24733,11 +25383,13 @@ is controlled by an undertaking whose consolidated accounts
 have been prepared and audited in accordance with Swiss or
 equivalent foreign regulations; or
 
-Federal Act on the Amendment of the Swiss Civil Code
-
-3.
+355
 
 220
+
+Code of Obligations
+
+3.
 
 it has delegated the duty to prepare consolidated accounts to a
 controlled undertaking in accordance with Article 963 paragraph 4.
@@ -24801,6 +25453,9 @@ form.
 4 Consolidated accounts must nonetheless be prepared in accordance
 
 with a recognised financial reporting standard where:
+
+356
+
 1.
 
 company members who represent at least 20 per cent of the
@@ -24815,15 +25470,13 @@ a company member or an association member subject to personal liability or a dut
 
 the foundation supervisory authority so requires.
 
-355
+Federal Act on the Amendment of the Swiss Civil Code
 
 220
 
-Code of Obligations
+Art. 964622
 
-Art. 964601
-
-Division Five:602 Negotiable Securities
+Division Five:623 Negotiable Securities
 Title Thirty-Three: Registered Securities, Bearer Securities
 and Instruments to Order
 Section One: General Provisions
@@ -24850,6 +25503,7 @@ rendering the performance due at maturity to the creditor as
 indicated by the instrument, the obligor is released from the obligation
 unless he is guilty of malice or gross negligence.
 Art. 967
+
 C. Transfer of
 the security
 I. General form
@@ -24860,6 +25514,7 @@ right in rem requires the transfer of possession of the instrument in all
 cases.
 
 2 In addition, the transfer of instruments to order requires endorsement
+
 and that of registered securities requires a written declaration, which
 must not be made on the instrument itself.
 3 By law or agreement, the transfer may require the participation of
@@ -24876,19 +25531,19 @@ sions governing bills of exchange.
 
 ment is completed and the instrument handed over.
 
-601
+622
 
 Repealed by No I of the FA of 22 Dec 1999, with effect from 1 June 2002
 (AS 2002 949; BBl 1999 5149).
-602 Amended by the Federal Act of 18 Dec 1936, in force since 1 July 1937
+623 Amended by the Federal Act of 18 Dec 1936, in force since 1 July 1937
 (AS 53 185; BBl 1928 I 205, 1932 I 217). See the Final and Transitional Provisions to
 Title XXIV-XXXIII, at the end of this Code.
 
-356
-
-Federal Act on the Amendment of the Swiss Civil Code
+357
 
 220
+
+Code of Obligations
 
 Art. 969
 2. Effect
@@ -24896,12 +25551,12 @@ Art. 969
 In the case of all transferable securities, unless the content or nature of
 the instrument dictate otherwise, on endorsement and transfer of the
 instrument the rights of the endorser pass to the acquirer.
+Art. 970
 
 D. Conversion
 
 1 A registered security or instrument to order may be converted into a
 
-Art. 970
 bearer security only with the consent of all the beneficiaries and obligors concerned. Such consent must be declared on the instrument
 itself.
 2 The same general principle applies to conversion of bearer securities
@@ -24929,24 +25584,23 @@ effect
 
 cise his right even without the instrument or request the issue of a new
 instrument.
-
 2 In other respects, the provisions governing the individual types of
-securities apply to the procedure for and effect of cancellation.
 
+securities apply to the procedure for and effect of cancellation.
 Art. 973
 F. Special
 provisions
 
+358
+
 The special provisions governing negotiable securities, such as bills of
 exchange, cheques and mortgage bonds, are reserved.
 
-357
+Federal Act on the Amendment of the Swiss Civil Code
 
 220
 
-Code of Obligations
-
-Art. 973a603
+Art. 973a624
 G. Collective
 custody, global
 certificate and
@@ -24958,9 +25612,13 @@ negotiable
 securities
 
 1 A bailee has the power to hold fungible negotiable securities from
+
 two or more bailors together in safe custody unless a bailor expressly
 requests that his securities be held separately.
-2 If fungible negotiable securities are entrusted to a bailee for collective custody, the bailor acquires on deposit joint fractional title to the
+
+2 If fungible negotiable securities are entrusted to a bailee for collec-
+
+tive custody, the bailor acquires on deposit joint fractional title to the
 negotiable securities of the same class belonging to the collective
 holding. In order to determine the fractional share, the nominal value
 or in the case of securities without nominal value, the number of
@@ -24969,7 +25627,7 @@ securities, is decisive.
 
 consent of the other bailors to withdraw negotiable securities from the
 collective holding to the extent of his share.
-Art. 973b604
+Art. 973b625
 II. Global
 certificate
 
@@ -24984,7 +25642,7 @@ thereto.
 individual rights that it represents. It is jointly owned by the participant
 bailors, in proportion to their shares. The status and rights of the joint
 owners in relation to the global certificate are governed by Article 973a paragraph 2 mutatis mutandis.
-Art. 973c605
+Art. 973c626
 
 III. Uncertificated securities
 
@@ -25002,24 +25660,26 @@ has issued in which details of the number and denomination of the
 uncertificated securities issued and of the creditors are recorded. The
 book is not open for public inspection.
 
-603
+624
 
 Inserted by Annex No 3 of the Uncertificated Securities Act of 3 Oct. 2008, in force since
 1 Jan 2010 (AS 2009 3577; BBl 2006 9315).
-604 Inserted by Annex No 3 of the Uncertificated Securities Act of 3 Oct. 2008, in force since
+625 Inserted by Annex No 3 of the Uncertificated Securities Act of 3 Oct. 2008, in force since
 1 Jan 2010 (AS 2009 3577; BBl 2006 9315).
-605 Inserted by Annex No 3 of the Uncertificated Securities Act of 3 Oct. 2008, in force since
+626 Inserted by Annex No 3 of the Uncertificated Securities Act of 3 Oct. 2008, in force since
 1 Jan 2010 (AS 2009 3577; BBl 2006 9315).
 
-358
-
-Federal Act on the Amendment of the Swiss Civil Code
+359
 
 220
 
+Code of Obligations
+
 3 The uncertificated securities are created on entry in the book and
+
 continue to exist only in accordance with such entry.
 4 The transfer of uncertificated securities requires a written declaration
+
 of assignment. Their pledging is governed by the provisions on the
 pledging of claims.
 
@@ -25043,8 +25703,8 @@ the bearer of the instrument and who can show that he is the person in
 whose name the instrument is registered or the legal successor of such
 person.
 2 Where the obligor renders performance without such evidence, he is
-not released from his obligation towards a third party who can demonstrate his entitlement.
 
+not released from his obligation towards a third party who can demonstrate his entitlement.
 Art. 976
 II. With qualified
 bearer securities
@@ -25054,12 +25714,12 @@ to render performance to any bearer of the instrument, he is released
 from his obligation by rendering performance in good faith to such a
 bearer even if he did not request evidence of the creditor’s entitlement;
 however, he is not obliged to render performance to the bearer.
-Art. 977
 
 C. Cancellation
 
 1 Where no special provision has been made, registered securities are
 
+Art. 977
 cancelled in accordance with the provisions governing bearer securities.
 2 The obligor may make provision in the instrument for a simplified
 
@@ -25067,21 +25727,19 @@ form of annulment consisting in a reduction of the number of public
 calls for presentation or a curtailment of the time limits, or may reserve the right to make valid performance even without presentation or
 annulment of the instrument, providing the creditor declares the borrower’s note void and the debt redeemed by public deed or authenticated document.
 
-359
+360
+
+Federal Act on the Amendment of the Swiss Civil Code
 
 220
-
-Code of Obligations
 
 Section Three: Bearer Securities
 Art. 978
 A. Definition
 
 1 A negotiable security is deemed a bearer security if the wording or
-
 form of the instrument shows that the current bearer is recognised as
 the beneficiary.
-
 2 However, the obligor is no longer permitted to pay if subject to an
 
 attachment order served by a court or the police.
@@ -25113,31 +25771,31 @@ plead the defence that the debt principal has been redeemed.
 2 However, when redeeming the debt principal, the obligor is entitled
 
 to retain an amount corresponding to the interest payable on coupons
-falling due in the future which are not handed in with the debt instruments until the limitation periods applicable to such coupons have
+falling due in the future which are not handed in with the debt instruments until the prescriptive periods applicable to such coupons have
 expired, unless the coupons not handed in have been cancelled or the
 amount thereof has been secured.
 Art. 981
 1 Bearer securities, such as shares, bonds, dividend rights certificates,
 C. Cancellation
 I. In general
-coupon
-sheets, subscription warrants for coupon sheets, but not indi1. Application606
+coupon sheets, subscription warrants for coupon sheets, but not indi1. Application627
 
 vidual coupons, are cancelled by the court at the request of the beneficiary.
-2 …607
 
-606
+2 ...628
+
+627
 
 Amended by Annex No 5 of the Civil Jurisdiction Act of 24 March 2000, in force since
 1 Jan 2001 (AS 2000 2355; BBl 1999 2829).
-607 Repealed by Annex No 5 of the Civil Jurisdiction Act of 24 March 2000, with effect from
+628 Repealed by Annex No 5 of the Civil Jurisdiction Act of 24 March 2000, with effect from
 1 Jan 2001 (AS 2000 2355; BBl 1999 2829).
 
-360
-
-Federal Act on the Amendment of the Swiss Civil Code
+361
 
 220
+
+Code of Obligations
 
 3 The applicant must satisfy the court that he possessed and lost the
 
@@ -25183,7 +25841,6 @@ times in the Swiss Official Gazette of Commerce.
 
 call for presentation.
 Art. 985
-
 5. Effect
 a. Where the
 security is
@@ -25202,29 +25859,32 @@ b. Where the
 security is not
 presented
 
+362
+
 1 Where the lost bearer security is not presented within the time limit,
 
 the court may cancel it or order further measures, depending on the
 circumstances.
 
-361
+Federal Act on the Amendment of the Swiss Civil Code
 
 220
-
-Code of Obligations
 
 2 Notice of the cancellation of a bearer security must be published
 
 immediately in the Swiss Official Gazette of Commerce, and elsewhere at the court’s discretion.
 3 Following cancellation, the applicant is entitled at his expense to
-request the issue of a new bearer security or performance of the obligation due.
 
+request the issue of a new bearer security or performance of the obligation due.
 Art. 987
 II. Of coupons in
 particular
 
-1 Where individual coupons have been lost, at the request of the beneficiary the court must order that the amount be deposited with the court
+1 Where individual coupons have been lost, at the request of the bene-
+
+ficiary the court must order that the amount be deposited with the court
 at maturity or immediately if the coupon is already due.
+
 2 Where three years have elapsed since the maturity date and no bene-
 
 ficiary has come forward in the interim, the court must order the
@@ -25237,7 +25897,7 @@ the like
 Banknotes and other bearer securities issued in large numbers and
 payable on sight which are intended for circulation as replacement for
 money and made out in fixed denominations may not be cancelled.
-Art. 989608
+Art. 989629
 
 D. Mortgage
 certificates
@@ -25251,16 +25911,16 @@ Art. 990
 A person with capacity to enter into contracts has capacity to incur
 liability as a party to a bill of exchange.
 
-608
-
-362
+629
 
 Amended by No II 2 of the FA of 11 Dec 2009 (Register Mortgage Certificates and other
 amendments to Property Law), in force since 1 Jan 2012 (AS 2011 4637; BBl 2007 5283).
 
-Federal Act on the Amendment of the Swiss Civil Code
+363
 
 220
+
+Code of Obligations
 
 B. The Bill of Exchange
 I. Drawing and Formal Requirements of Bills of Exchange
@@ -25318,11 +25978,13 @@ a sight bill.
 no other specific place is mentioned, the place indicated
 together with the name of the drawee is deemed both the bill domicile
 and the domicile of the drawee.
+
 4 A bill of exchange containing no indication of the place of issue is
+
 deemed drawn at the place indicated together with the name of the
 drawer.
-
 Art. 993
+
 3. Types
 
 1 A bill of exchange may be made out to the drawer’s own order.
@@ -25333,13 +25995,13 @@ Art. 994
 4. Payment of
 domiciled bills
 
+364
+
 A bill of exchange may be domiciled with a third party, at the drawee’s domicile or at another place.
 
-363
+Federal Act on the Amendment of the Swiss Civil Code
 
 220
-
-Code of Obligations
 
 Art. 995
 5. Promise of
@@ -25405,11 +26067,11 @@ exchange.
 
 disclaims liability for payment is deemed unwritten.
 
-364
-
-Federal Act on the Amendment of the Swiss Civil Code
+365
 
 220
+
+Code of Obligations
 
 Art. 1000
 10. Blank bill
@@ -25447,27 +26109,28 @@ Art. 1003
 1 The endorsement must be written on the bill of exchange itself or on
 
 a sheet attached thereto (annex, rider). It must be signed by the endorser.
+
 2 The endorsement need not designate the endorsee and may consist
+
 merely of the signature of the endorser (blank endorsement). In the
 latter case the endorsement is valid only if written on the reverse of the
 bill or on the annex.
-
 Art. 1004
 4. Effects
 a. Transfer
 function
 
+366
+
 1 The
 
 endorsement transfers all rights arising from the bill of exchange.
 
-2 If it is a blank endorsement, the bearer may
-
-365
+Federal Act on the Amendment of the Swiss Civil Code
 
 220
 
-Code of Obligations
+2 If it is a blank endorsement, the bearer may
 
 1.
 
@@ -25489,10 +26152,12 @@ function
 1 Unless the bill contains a comment to the contrary, the endorser is
 
 liable for acceptance and payment.
+
 2 He may forbid further endorsement of the bill; in this case he is not
 
 liable to persons to whom the bill is further endorsed.
 Art. 1006
+
 c. Proof of
 bearer’s
 entitlement
@@ -25503,13 +26168,13 @@ can demonstrate his entitlement by means of an uninterrupted sequence of endorse
 Deleted endorsements are deemed unwritten. Where a blank endorsement is followed by a further endorsement, it is presumed that the
 person who issued this endorsement acquired the bill by means of the
 blank endorsement.
+
 2 Where the bill of exchange was somehow lost by a former holder, a
 
 new holder who can demonstrate his entitlement in accordance with
 the provisions of the previous paragraph is obliged to surrender the bill
 only if he acquired the bill in bad faith or was guilty of gross negligence when he acquired it.
 Art. 1007
-
 5. Defences
 
 A person to whom a bill of exchange is presented for collection may
@@ -25529,15 +26194,15 @@ more than authorisation, the holder may exercise all the rights under
 the bill of exchange; however, he may transfer it only by means of a
 further procuration endorsement.
 
-2 In this case, the parties liable on a bill may plead against the holder
-only such defences as are available to them against the endorser.
-
-366
-
-Federal Act on the Amendment of the Swiss Civil Code
+367
 
 220
 
+Code of Obligations
+
+2 In this case, the parties liable on a bill may plead against the holder
+
+only such defences as are available to them against the endorser.
 3 The authority conferred by the procuration endorsement is not extin-
 
 guished on the death or incapacity of the person conferring it.
@@ -25552,18 +26217,21 @@ holder may exercise all the rights under the bill of exchange; however,
 any endorsement issued by him only has the effect of a procuration
 endorsement.
 2 The parties liable on a bill may not plead against the holder such
+
 defences as are based on his direct relations with the endorser unless
 the holder intentionally acted to the detriment of the obligor when
 acquiring the bill.
-
 Art. 1010
 8. Subsequent
 endorsement
 
-1 An endorsement after maturity has the same effects as an endorsement prior to maturity. However, where the bill of exchange was
+1 An endorsement after maturity has the same effects as an endorse-
+
+ment prior to maturity. However, where the bill of exchange was
 endorsed only after protest for non-payment or after expiry of the time
 limit for protest, the endorsement only has the effects of a normal
 assignment.
+
 2 Until the opposite is proven, it is presumed that an undated endorse-
 
 ment was made on the bill of exchange before the time limit for protest
@@ -25584,20 +26252,22 @@ compulsory or
 prohibited
 
 1 The drawer may stipulate on any bill of exchange that it must be
+
 presented for acceptance, with or without a time limit for such presentation.
 2 He may prohibit presentation of the bill of exchange for acceptance
 
 where it is not domiciled with a third party or at a place other than the
 domicile of the drawee and is not an after-sight bill.
-3 He may also stipulate that the bill of exchange must not be presented
-for acceptance prior to a specified date.
 
-367
+368
+
+Federal Act on the Amendment of the Swiss Civil Code
 
 220
 
-Code of Obligations
+3 He may also stipulate that the bill of exchange must not be presented
 
+for acceptance prior to a specified date.
 4 Unless the drawer has prohibited presentation for acceptance, any
 
 endorser may stipulate that the bill of exchange must be presented for
@@ -25623,8 +26293,8 @@ any failure to comply with this requirement only if the request is
 mentioned in the protest.
 
 2 The holder is not obliged to leave a bill of exchange presented for
-acceptance in the drawee’s possession.
 
+acceptance in the drawee’s possession.
 Art. 1015
 5. Form of
 acceptance
@@ -25636,11 +26306,11 @@ must be underlined by the drawee. The drawee is deemed to have
 declared his acceptance by merely appending his signature to the
 obverse of the bill of exchange.
 2 Where the bill of exchange is an after-sight bill or must be presented
+
 for acceptance within a specified time limit owing to a special comment to that effect, the declaration of acceptance must indicate the date
 on which it is made, unless the holder requires that the date of presentation be indicated. Where no date is indicated, the holder must draw
 attention to this omission by timely protest in order to safeguard his
 right of recourse against the endorser and the drawer.
-
 Art. 1016
 6. Restrictions
 on acceptance
@@ -25654,11 +26324,11 @@ from the provisions of the bill of exchange, acceptance is deemed to
 have been refused. However, the acceptor is liable according to the
 terms of his declaration of acceptance.
 
-368
-
-Federal Act on the Amendment of the Swiss Civil Code
+369
 
 220
+
+Code of Obligations
 
 Art. 1017
 7. Domiciliate
@@ -25671,6 +26341,7 @@ third party by whom payment is to be made, the drawee may designate
 a third party when he declares acceptance. In the absence of such
 designation it is presumed that the acceptor himself has undertaken to
 pay the bill at its domicile.
+
 2 Where the bill of exchange is domiciled with the drawee himself, he
 
 may designate in his declaration of acceptance an agent at the bill
@@ -25706,7 +26377,9 @@ Art. 1020
 1. Bill guarantor
 
 1 Payment of the bill amount may be secured in part or in full by
+
 means of a bill guarantee.
+
 2 Security may be provided by a third party or even by a person whose
 
 signature has already been appended to the bill of exchange.
@@ -25719,15 +26392,17 @@ Art. 1021
 annex (rider) thereto.
 
 2 It is expressed by the words “as guarantor” or a comment to that
+
 effect; it must be signed by the bill guarantor.
 
-369
+370
+
+Federal Act on the Amendment of the Swiss Civil Code
 
 220
 
-Code of Obligations
-
 3 The mere act of signing the obverse of the bill of exchange is deemed
+
 a guarantee commitment, providing the signature is not that of the
 drawee or the drawer.
 4 The guarantee commitment must indicate for whom the guarantee is
@@ -25759,9 +26434,11 @@ on sight;
 for a specified time after sight;
 for a specified time after drawing;
 on a specified date.
-2 Bills of exchange with other maturity dates or with several consecutive maturity dates are void.
+2 Bills of exchange with other maturity dates or with several consecu-
 
+tive maturity dates are void.
 Art. 1024
+
 2. In the case of
 sight bills
 
@@ -25772,22 +26449,25 @@ longer time limit. The endorser may stipulate a shorter time limit for
 presentation.
 
 2 The drawer may stipulate that the sight bill may not be presented for
-payment before a specified date. In this case the time limit for presentation commences on that date.
 
+payment before a specified date. In this case the time limit for presentation commences on that date.
 Art. 1025
 3. In the case of
 after-sight bills
 
 1 The maturity date of an after-sight bill is determined by the date
+
 indicated in the declaration of acceptance or the protest date.
+
 2 Where no date is indicated in the declaration of acceptance and no
+
 protest is made, the bill is deemed to have been accepted on the last
 
-370
-
-Federal Act on the Amendment of the Swiss Civil Code
+371
 
 220
+
+Code of Obligations
 
 date of the time limit envisaged for presentation for acceptance as
 against the acceptor.
@@ -25801,8 +26481,10 @@ drawn or after sight falls due on the corresponding day of the payment
 month. If there is no such day, the bill falls due on the last day of the
 month.
 2 Where the bill of exchange is made out for one or more months plus
+
 half a month after it was drawn or after sight, the full months are
 counted first.
+
 3 Where the maturity date is expressed as the beginning, middle or end
 
 of a month, such expression is deemed to mean the first, fifteenth or
@@ -25821,11 +26503,14 @@ method
 
 the calendar is different from that of the place of issue, the maturity
 date is determined according to the calendar of the bill domicile.
-2 Where a bill drawn between two places with different calendars
+2 Where
+
+a bill drawn between two places with different calendars
 becomes payable when a specified time has elapsed since it was
 drawn, the date on which it was drawn is converted to the equivalent
 date in the calendar of the domicile and the maturity date computed
 according to the latter.
+
 3 The
 
 provision set out in the previous paragraph applies mutatis
@@ -25842,20 +26527,21 @@ Art. 1028
 1. Presentation
 for payment
 
+372
+
 1 The holder of a bill of exchange payable on a specific date or a
+
 specified time after it was drawn or after sight must present the bill for
 payment on the payment date or one of the two subsequent working
 days.
 
-371
+Federal Act on the Amendment of the Swiss Civil Code
 
 220
 
-Code of Obligations
-
 2 Delivery of the bill to a clearing house recognised by the Swiss
-National Bank is equivalent to presentation for payment.609
 
+National Bank is equivalent to presentation for payment.630
 Art. 1029
 2. Right to
 receipt, part
@@ -25866,15 +26552,18 @@ payment
 exchange against payment.
 2 The holder may not refuse part payment.
 3 Where a part payment is made, the drawee may insist that it be noted
-on the bill of exchange and that a receipt be issued for it.
 
+on the bill of exchange and that a receipt be issued for it.
 Art. 1030
+
 3. Payment
 before and at
 maturity
 
 1 The holder of the bill of exchange is not obliged to accept payment
+
 before maturity.
+
 2 The drawee pays before maturity at his own risk.
 3 A person paying at maturity is released from his obligations provided
 
@@ -25892,7 +26581,9 @@ currency at its value as at the maturity date. Where the obligor delays
 in making the payment, the holder is free to choose whether the bill
 amount is converted into the national currency at the rate that applies
 on the maturity date or the rate that applies on the payment date.
-2 The value of the foreign currency is determined according to customary commercial practice at the bill domicile. However, the drawer may
+2 The value of the foreign currency is determined according to custom-
+
+ary commercial practice at the bill domicile. However, the drawer may
 stipulate an exchange rate for the bill amount on the bill of exchange.
 3 The provisions of the two previous paragraphs do not apply if the
 
@@ -25905,16 +26596,16 @@ the same name but a different value in the country in which the bill
 was drawn and that in which it is payable, the presumption is that the
 currency meant is that of the bill domicile.
 
-609
-
-372
+630
 
 Amended by Annex No II 2 of the National Bank Act of 3 Oct. 2003, in force since 1 May
 2004 (AS 2004 1985; BBl 2002 6097).
 
-Federal Act on the Amendment of the Swiss Civil Code
+373
 
 220
+
+Code of Obligations
 
 Art. 1032
 5. Deposit
@@ -25926,7 +26617,7 @@ holder.
 
 VII. Recourse in the event of Non-Acceptance and
 Non-Payment
-Art. 1033610
+Art. 1033631
 1. Recourse of
 the holder
 
@@ -25965,20 +26656,21 @@ cable for presentation for acceptance. Where, in the case of Article
 on the last day of the time limit, protest may still be made on the
 following day.
 3 In the case of bills of exchange payable on a specific day or for a
+
 certain time after they were drawn or after sight, protest for nonpayment must be made on one of the two working days following the
 payment date. Protest for non-payment of sight bills must be made
 within the same time limits for protest for non-acceptance as envisaged
 in the previous paragraph.
 
-610
+631
+
+374
 
 This Article consists of a single paragraph in the French and Italian texts.
 
-373
+Federal Act on the Amendment of the Swiss Civil Code
 
 220
-
-Code of Obligations
 
 4 Where protest for non-acceptance has been made, neither presenta-
 
@@ -26036,15 +26728,15 @@ d. Form
 
 change.
 2 Where the protest involves the presentation of several duplicates of
+
 the same bill of exchange or presentation of the original instrument
 and a copy of it, it is sufficient if the protest is attached to one of the
 duplicates or to the original bill.
-
-374
-
-Federal Act on the Amendment of the Swiss Civil Code
+375
 
 220
+
+Code of Obligations
 
 3 A note to the effect that the protest is attached to one of the dupli-
 
@@ -26119,19 +26811,22 @@ contains is inaccurate.
 Art. 1042
 drawer of the lack of acceptance or payment within four working days
 of the date on which the protest was made or, in the case of the comment “No protest”, within four working days of the date of presentation. Within two working days of receipt of such notification, every
-375
+
+376
+
+Federal Act on the Amendment of the Swiss Civil Code
 
 220
-
-Code of Obligations
 
 endorser must pass on the news received to the immediately preceding
 endorser and give him the names and addresses of the persons from
 whom he received it, and so on in sequence until the drawer. All time
 limits run as of receipt of the previous notification.
 2 Where notification is made pursuant to the previous paragraph to a
+
 person whose signature is appended to the bill of exchange, the same
 notification must be made within the same time limit to his bill guarantor.
+
 3 Where an endorser has omitted to give his address or has written it
 
 illegibly, it is sufficient if his immediately preceding endorser is notified.
@@ -26146,9 +26841,9 @@ where a letter containing such notification was posted within the time
 limit.
 
 6 A person who fails to notify in good time does not forfeit his right of
+
 recourse; he is liable for any losses arising from his failure to notify,
 but only up to the bill amount.
-
 Art. 1043
 4. Waiver of
 protest
@@ -26161,8 +26856,10 @@ for non-acceptance or non-payment in order to exercise his right of
 recourse.
 
 2 The comment does not release the holder from the obligation to
+
 present the bill of exchange in good time and to make the requisite
 notification. The burden of proving that the time limit was not observed lies with any party relying on such point against the holder.
+
 3 Where the comment was appended by the drawer, it is effective as
 
 against all parties liable on the bill; where it was appended by an
@@ -26175,21 +26872,22 @@ Art. 1044
 several liability
 of the parties
 
-376
-
 1 All parties who have drawn, accepted, endorsed or guaranteed a bill
 
 of exchange are liable as co-obligors towards the holder.
 
-Federal Act on the Amendment of the Swiss Civil Code
+377
 
 220
+
+Code of Obligations
 
 2 The holder may resort to any of them individually, severally or all
 
 together without being bound by the order in which they assumed their
 obligations.
 3 The same right accrues to every party who has honoured the bill of
+
 exchange.
 4 In asserting his claim against one party liable on a bill, the holder
 
@@ -26261,13 +26959,14 @@ made is entitled to insist that the bill of exchange together with the
 protest and a receipted invoice be handed over to him against payment
 of the recourse amount.
 2 Any endorser who has honoured the bill may delete his endorsement
+
 and those of the subsequent endorsers.
 
-377
+378
+
+Federal Act on the Amendment of the Swiss Civil Code
 
 220
-
-Code of Obligations
 
 Art. 1048
 d. In respect of
@@ -26278,13 +26977,16 @@ the unaccepted portion of the bill amount may insist that this be noted
 on the bill of exchange and a receipt for such portion be issued to him.
 Further, the holder must provide him with an authenticated copy of the
 bill of exchange and the protest to make further recourse possible.
-Art. 1049
 
 e. Re-exchange
 bill
 
-1 A party with right of recourse may, where no comment to the contrary exists, exercise such right by drawing a new bill of exchange (reexchange bill) on one of his preceding endorsers which is payable on
+1 A party with right of recourse may, where no comment to the contra-
+
+Art. 1049
+ry exists, exercise such right by drawing a new bill of exchange (reexchange bill) on one of his preceding endorsers which is payable on
 sight and domiciled at the place of residence of the preceding endorser.
+
 2 In addition to the amounts specified in Articles 1045 and 1046, the
 
 re-exchange bill includes the brokerage fee and the stamp duty for the
@@ -26315,8 +27017,8 @@ right of recourse for non-acceptance and for non-payment, unless the
 wording of the comment shows that the drawer intended to exclude
 only liability for acceptance.
 3 Where the time limit for presentation is indicated in an endorsement,
-only the endorser may rely on it.
 
+only the endorser may rely on it.
 Art. 1051
 b. Force majeure
 
@@ -26324,11 +27026,11 @@ b. Force majeure
 
 or some other instance of force majeure) militate against the timely
 
-378
-
-Federal Act on the Amendment of the Swiss Civil Code
+379
 
 220
+
+Code of Obligations
 
 presentation of the bill of exchange or timely protest, the time limits
 for such actions are extended.
@@ -26338,6 +27040,7 @@ the force majeure event without delay and to note such notification
 together with the date and place and his signature on the bill of exchange or an annex thereto; in other respects, the provisions set out in
 Article 1042 are applicable.
 3 Once the force majeure ceases to apply, the holder must present the
+
 bill for acceptance or for payment without delay and, where necessary,
 make protest.
 4 In the event that the force majeure lasts for longer than 30 days after
@@ -26363,7 +27066,9 @@ enrichment
 1 To the extent that the drawer of a bill of exchange and the acceptor
 
 are unjustly enriched to the detriment of the holder, they remain
-obliged to the holder even where their bill liability has become timebarred or extinguished on account of failure to take the actions required by law to sustain the entitlement under the bill of exchange.
+obliged to the holder even where their bill liability has prescribed or
+extinguished on account of failure to take the actions required by law
+to sustain the entitlement under the bill of exchange.
 2 The claim for unjust enrichment also exists against the drawee, the
 
 domiciliate and the person or company for whose account the drawer
@@ -26380,13 +27085,14 @@ any claim he holds under civil law against the drawee for restitution of
 cover or reimbursement of amounts paid devolves on the holder of the
 bill.
 
-379
+380
+
+Federal Act on the Amendment of the Swiss Civil Code
 
 220
 
-Code of Obligations
-
 2 Where the drawer declares on the bill of exchange that he assigns his
+
 claims in respect of the cover provided, these devolve on the current
 holder of the bill.
 3 Once the declaration of insolvency has been published or the assign-
@@ -26439,11 +27145,11 @@ ever, if he admits it, he forfeits his right of recourse before maturity
 against the person in whose honour acceptance was declared and
 against subsequent endorsers.
 
-380
-
-Federal Act on the Amendment of the Swiss Civil Code
+381
 
 220
+
+Code of Obligations
 
 Art. 1056
 b. Form
@@ -26503,14 +27209,14 @@ Art. 1060
 c. Consequence
 of refusal
 
+382
+
 Where the holder refuses payment for honour, he forfeits his right of
 recourse against those who would have been released.
 
-381
+Federal Act on the Amendment of the Swiss Civil Code
 
 220
-
-Code of Obligations
 
 Art. 1061
 d. Right to take
@@ -26519,9 +27225,11 @@ bill, protest and
 receipt
 
 1 A note that the payment for honour has been received must be made
+
 on the bill of exchange, indicating the party for whom the payment
 was made. In the absence of such an indication, the payment is deemed
 made for the drawer.
+
 2 The bill of exchange and any protest made are handed over to the
 
 payer for honour.
@@ -26559,25 +27267,27 @@ duplicates
 
 instrument; otherwise, each duplicate counts as a separate bill of
 exchange.
-3 Every holder of a bill of exchange may request that multiple duplicates be supplied to him at his own expense, provided the text of the
+3 Every holder of a bill of exchange may request that multiple dupli-
+
+cates be supplied to him at his own expense, provided the text of the
 bill of exchange does not stipulate that it was made out as a single
 copy. To do so, the holder must contact the preceding endorser immediately before him, who in turn must contact his immediately preceding endorser, and so on in sequence back to the drawer. The endorsers
 are obliged to repeat their endorsements on the newly issued duplicates.
-
 Art. 1064
+
 b. Relationship
 between
 duplicates
 
-382
-
 1 Where payment is made on one duplicate of the bill, the rights under
+
 all others are extinguished even if they do not bear a comment to the
 effect that payment on one renders all the others invalid. However, the
-
-Federal Act on the Amendment of the Swiss Civil Code
+383
 
 220
+
+Code of Obligations
 
 drawee remains liable for any duplicate accepted that has not been
 returned to him.
@@ -26627,6 +27337,7 @@ the original bill
 custodian is obliged to surrender the original bill to the rightful holder
 of the copy.
 2 Where he refuses to surrender it, the holder has right of recourse
+
 against the endorsers of the copy and against persons who have appended a declaration of guarantee to it only after arranging for protest
 to be made, thereby confirming that the original bill was not surrendered to him on request.
 3 Where the original bill bears the comment “henceforward endorse-
@@ -26634,11 +27345,11 @@ to be made, thereby confirming that the original bill was not surrendered to him
 ments valid only if made on copy” or a comment to that effect appended to the last endorsement before the copy was made, any subsequent
 endorsement added to the original bill is void.
 
-383
+384
+
+Federal Act on the Amendment of the Swiss Civil Code
 
 220
-
-Code of Obligations
 
 XI. Amendments to the Bill of Exchange
 Art. 1068
@@ -26647,48 +27358,47 @@ append their signature to the bill after such amendment are liable in
 accordance with the amended text. Those who signed earlier are liable
 in accordance with the original text.
 
-XII. Time Limits
+XII. Prescription
 Art. 1069
-1. Limitation
+1. Prescriptive
 periods
 
-1 The claims against the acceptor under the bill of exchange become
-time-barred three years after the maturity date.
+1 The claims against the acceptor under the bill of exchange prescribe
+
+three years after the maturity date.
 2 The claims of the holder against the endorser and against the drawer
 
-become time-barred one year after the date on which timely protest
-was made or, where the bill bears the comment “No protest”, one year
-after the maturity date.
+prescribe one year after the date on which timely protest was made or,
+where the bill bears the comment “No protest”, one year after the
+maturity date.
 3 The claims of one endorser against other endorsers and against the
 
-drawer become time-barred six months after the date on which the bill
-of exchange was honoured by the endorser or the claim based on the
-bill was asserted against him.
+drawer prescribe six months after the date on which the bill of exchange was honoured by the endorser or the claim based on the bill
+was asserted against him.
 Art. 1070
 
 2. Interruption
 a. Grounds
 
-The limitation period is interrupted by commencement of action on the
-bill, submission of an application for debt enforcement proceedings,
-service of a third party notice or petition in insolvency.
+The prescriptive period is interrupted by commencement of action on
+the bill, submission of an application for debt enforcement proceedings, service of a third party notice or petition in insolvency.
 
 b. Effects
 
-1 The interruption of the limitation period is effective only against the
+1 The interruption of the prescriptive period is effective only against
 
 Art. 1071
-party in regard to whom the fact causing the interruption occurred.
+the party in regard to whom the fact causing the interruption occurred.
 
-2 On interruption of the limitation period, a new limitation period of
+2 On interruption of the prescriptive period, a new prescriptive period
 
-the same duration commences.
+of the same duration commences.
 
-384
-
-Federal Act on the Amendment of the Swiss Civil Code
+385
 
 220
+
+Code of Obligations
 
 XIII. Cancellation
 Art. 1072
@@ -26697,7 +27407,7 @@ measures
 
 1 A person who has lost a bill of exchange may request the court to
 
-prohibit the drawee from paying the bill.611
+prohibit the drawee from paying the bill.632
 
 2 In serving the attachment order, the court authorises the drawee to
 deposit the bill amount on the maturity date and designates the place
@@ -26743,27 +27453,30 @@ Art. 1076
 more than one year.
 2 However, the court is not bound by the minimum duration of three
 
-months if, in the case of overdue bills, the statutory limitation period
+months if, in the case of overdue bills, the statutory prescriptive period
 would expire before three months have elapsed.
 3 The time limit for overdue bills commences on the date of the first
+
 public notice, and the time limit for bills that are not overdue commences on the maturity date.
 
-611
+632
+
+386
 
 Amended by Annex No 5 of the Civil Jurisdiction Act of 24 March 2000, in force since
 1 Jan 2001 (AS 2000 2355; BBl 1999 2829).
 
-385
+Federal Act on the Amendment of the Swiss Civil Code
 
 220
-
-Code of Obligations
 
 Art. 1077
 d. Publication
 
 1 The call for presentation of the bill of exchange must be published
+
 three times in the Swiss Official Gazette of Commerce.
+
 2 In special cases the court may adopt other appropriate means for
 
 publicising the call for presentation.
@@ -26790,9 +27503,10 @@ not presented
 limit, the court must pronounce its cancellation.
 
 2 Following cancellation of the bill of exchange, the applicant may still
-assert his claim on the bill against the acceptor.
 
+assert his claim on the bill against the acceptor.
 Art. 1080
+
 5. Court orders
 
 1 Even before the cancellation, the court may order the acceptor to
@@ -26818,20 +27532,20 @@ take place only on a working day.
 
 2 Where the last day of a time limit within which such an action must
 
-be taken falls on a Sunday or a public holiday612, the time limit is
+be taken falls on a Sunday or a public holiday633, the time limit is
 
-612
-
-386
+633
 
 In relation to the statutory time limits under federal law and the time limits fixed by
 authorities by virtue of federal law, Saturday is now regarded as equivalent to a public
 holiday (Art. 1 of the FA of 21 June 1963 on the Application of Limitation Periods to
 Saturdays; SR 173.110.3).
 
-Federal Act on the Amendment of the Swiss Civil Code
+387
 
 220
+
+Code of Obligations
 
 extended to include the next working day. Holidays falling within the
 time limit are included when computing it.
@@ -26847,6 +27561,7 @@ c. Exclusion of
 days of respite
 
 Days of respite, whether statutory or by court order, are not recognised.
+Art. 1084
 
 2. Place for
 actions in
@@ -26855,7 +27570,6 @@ bills of exchange
 
 1 The correct place at which to present bills of exchange for acceptance
 
-Art. 1084
 or payment, to make protest, to submit a request for issue of a duplicate bill and to take all other bill-related actions in respect of a specific
 person is that person’s business premises or, where none exist, his
 private address.
@@ -26891,15 +27605,15 @@ according to the law of the country of which he is a citizen. Where
 such law provides that the law of a different country is definitive, the
 latter is applicable.
 2 A person who, under the law stipulated in the previous paragraph,
+
 lacks capacity to incur liability as a party to a bill is nonetheless
 obliged if he appends his signature in the territory of a country under
 whose law he would have such capacity.
+388
 
-387
+Federal Act on the Amendment of the Swiss Civil Code
 
 220
-
-Code of Obligations
 
 Art. 1087
 2. Form and time 1 The form of a declaration on a bill of exchange is determined accordlimits of
@@ -26914,9 +27628,9 @@ country in whose territory a subsequent declaration is signed, the
 validity of the later declaration is not affected by any formal defects of
 the earlier declaration.
 3 Similarly, a declaration on a bill of exchange given by one Swiss
-
 national abroad is valid in relation to another Swiss national in Switzerland provided it satisfies the formal requirements laid down by
 Swiss law.
+
 Art. 1088
 b. Actions to
 exercise and
@@ -26936,6 +27650,7 @@ right of recourse
 The time limits for exercising rights of recourse are determined for all
 interested parties by the law of the place in which the bill of exchange
 was drawn.
+Art. 1090
 
 3. Effect of
 declarations on
@@ -26944,13 +27659,13 @@ a. In general
 
 1 The effects of declarations of commitment made by the acceptor of a
 
-Art. 1090
 bill of exchange and by the maker of a promissory note are determined
 according to the law of the bill domicile or place of payment.
+
 2 The effects of other declarations on bills of exchange are determined
+
 according to the law of the country in whose territory the declarations
 were signed.
-
 Art. 1091
 b. Partial
 acceptance and
@@ -26963,13 +27678,13 @@ Art. 1092
 
 c. Payment
 
-388
-
 The payment of a bill of exchange at maturity, in particular the computation of the maturity date and the payment date, and the payment of
 
-Federal Act on the Amendment of the Swiss Civil Code
+389
 
 220
+
+Code of Obligations
 
 bills denominated in a foreign currency are determined according to
 the law of the country in whose territory the bill is domiciled.
@@ -27042,11 +27757,11 @@ in the following paragraphs.
 
 a sight bill.
 
-389
+390
+
+Federal Act on the Amendment of the Swiss Civil Code
 
 220
-
-Code of Obligations
 
 3 Where no other specific place is mentioned, the place at which the
 
@@ -27071,7 +27786,7 @@ recourse for non-payment (Art. 1033–1047, 1049–1051);
 payment for honour (Art. 1054, 1058–1062);
 copies (Art. 1066 and 1067);
 amendments (Art. 1068);
-time limits (Art. 1069–1071);
+prescription (Art. 1069–1071);
 annulment (Art. 1072–1080);
 public holidays, computation of time limits, exclusion of days of
 respite, place for actions in connection with bills of exchange, and
@@ -27106,12 +27821,11 @@ acceptor of a bill of exchange.
 presented for sight to the maker within the time limits stipulated in
 Article 1013. Such sight must be confirmed by the maker on the promissory note together with the date and the maker’s signature. The fixed
 period after sight commences on the date on which the sight comment
-
-390
-
-Federal Act on the Amendment of the Swiss Civil Code
+391
 
 220
+
+Code of Obligations
 
 is appended. Where the maker refuses to confirm sight and the date,
 this fact must be established by means of protest (Art. 1015); in this
@@ -27157,10 +27871,13 @@ content lacking
 
 Article is not deemed a cheque, except in the cases described in the
 following paragraphs.
-2 Where no other specific place is mentioned, the place indicated
+2 Where
+
+no other specific place is mentioned, the place indicated
 together with the name of the drawee is deemed the place of payment.
 Where several places are indicated together with the name of the
 drawee, the cheque is payable at the place mentioned first.
+
 3 A cheque containing no indication of place of issue is deemed paya-
 
 ble at the place where the drawee has his head office.
@@ -27178,21 +27895,23 @@ as the drawee.
 
 strument ordering payment.
 
-391
+392
+
+Federal Act on the Amendment of the Swiss Civil Code
 
 220
-
-Code of Obligations
 
 Art. 1103
 4. Cover
 requirement
 
 1 A cheque may be issued only where the drawer holds assets with the
+
 drawee and has the right to dispose of such assets by means of cheques
 pursuant to an explicit or tacit agreement. However, the instrument’s
 validity as a cheque is not affected by any failure to comply with these
 provisions.
+
 2 Where the drawer has assets with the drawee covering only a portion
 
 of the cheque amount, the drawee is obliged to pay such portion.
@@ -27203,6 +27922,7 @@ dispose of the instructed amount must reimburse the bearer for any
 damage so caused and, in addition, five per cent of the uncovered
 portion of the instructed amount.
 Art. 1104
+
 5. Exclusion of
 acceptance
 
@@ -27219,6 +27939,7 @@ that effect;
 the bearer.
 
 2 Where the cheque designates a specific person as payee with the
+
 added comment “or presenter” or a comment to that effect, the cheque
 is deemed made out to the bearer.
 3 A cheque with no payee indicated is deemed payable to the bearer.
@@ -27243,13 +27964,14 @@ Art. 1108
 
 explicit comment “to order” may be transferred by endorsement.
 
-392
-
-Federal Act on the Amendment of the Swiss Civil Code
+393
 
 220
 
+Code of Obligations
+
 2 A cheque made payable to a specific person with or without the
+
 explicit comment “not to order” or with a comment to that effect may
 be transferred only subject to the formal requirements and with the
 effects of a normal assignment.
@@ -27294,17 +28016,17 @@ Art. 1112
 
 5. Lost cheques
 
+394
+
 Where the cheque was somehow lost by a former bearer, a new bearer
 who has gained possession of the cheque, whether it is a bearer cheque
 or a cheque transferable by endorsement and the bearer can demonstrate his entitlement in accordance with Article 1110, is obliged to
 surrender it only if he acquired it in bad faith or was guilty of gross
 negligence when he acquired it.
 
-393
+Federal Act on the Amendment of the Swiss Civil Code
 
 220
-
-Code of Obligations
 
 Art. 1113
 6. Rights
@@ -27361,11 +28083,11 @@ cheque issued and payable in the same continent.
 
 the cheque as the issue date.
 
-394
-
-Federal Act on the Amendment of the Swiss Civil Code
+395
 
 220
+
+Code of Obligations
 
 Art. 1117
 3. Computation
@@ -27381,7 +28103,7 @@ Art. 1118
 clearing house
 
 Delivery of the cheque to a clearing house recognised by the Swiss
-National Bank is equivalent to presentation for payment.613
+National Bank is equivalent to presentation for payment.634
 
 5. Revocation
 a. In general
@@ -27425,23 +28147,28 @@ not made on presentation, the bearer is free to choose whether the
 cheque amount is converted into the national currency at the rate
 applicable on the date of presentation or the rate applicable on the
 payment date.
-2 The value of the foreign currency is determined according to customary commercial practice at the place of payment. However, the drawer
+
+2 The value of the foreign currency is determined according to custom-
+
+ary commercial practice at the place of payment. However, the drawer
 may stipulate an exchange rate for the bill amount on the bill of exchange.
-613
+634
+
+396
 
 Amended by Annex No II 2 of the National Bank Act of 3 Oct. 2003, in force since 1 May
 2004 (AS 2004 1985; BBl 2002 6097).
 
-395
+Federal Act on the Amendment of the Swiss Civil Code
 
 220
 
-Code of Obligations
-
 3 The provisions of the two previous paragraphs are not applicable if
+
 the drawer has stipulated payment in a specified currency (actual
 currency clause).
 4 Where the cheque is denominated in a currency which has the same
+
 name but a different value in the country in which the cheque was
 issued and that in which it is payable, the presumption is that the
 currency meant is that of the place of payment.
@@ -27473,6 +28200,7 @@ Art. 1124
 b. Effects
 
 1 A generally crossed cheque may be paid by the drawee only to a
+
 banker or a client of the drawee.
 2 A specifically crossed cheque may be paid by the drawee only to the
 
@@ -27492,11 +28220,11 @@ collection by means of delivery to a clearing house.
 
 is liable for any losses caused thereby, albeit only up to the cheque
 amount.
-396
-
-Federal Act on the Amendment of the Swiss Civil Code
+397
 
 220
+
+Code of Obligations
 
 Art. 1125
 2. Accountpayee-only
@@ -27509,6 +28237,7 @@ cheque in cash by appending the comment “account payee only” or a
 comment to that effect diagonally across the obverse of the cheque.
 
 2 In this case the drawee may honour the cheque only by crediting the
+
 amount to an account (credit, transfer, debit settlement). The account
 credit is deemed payment.
 3 Any deletion of the comment “account payee only” is deemed not to
@@ -27529,9 +28258,10 @@ cheque has the right to demand cash payment of the cheque by the
 compulsory
 execution
 drawee and has a right of recourse.
-2 The same applies in the event that the bearer cannot obtain the account credit from the drawee as a result of measures taken pursuant to
-the Federal Act of 8 November 1934 on Banks and Savings Banks614.
+2 The same applies in the event that the bearer cannot obtain the ac-
 
+count credit from the drawee as a result of measures taken pursuant to
+the Federal Act of 8 November 1934 on Banks and Savings Banks635.
 Art. 1127
 c. Bearer’s rights
 in the event of
@@ -27550,7 +28280,11 @@ Art. 1128
 1. Bearer’s rights
 of recourse
 
-614
+635
+
+398
+
+SR 952.0
 
 The bearer may have recourse against the endorser, the drawer and the
 other parties liable for the cheque if it is not honoured on timely
@@ -27563,15 +28297,11 @@ by public deed (protest), or
 
 by means of a written and dated declaration made by the drawee on the cheque, including the date of presentation, or
 
-SR 952.0
-
-397
-
-220
-
-Code of Obligations
+Federal Act on the Amendment of the Swiss Civil Code
 
 3.
+
+220
 
 by means of a written and dated declaration made by a clearing
 house to the effect that the cheque was delivered in good time
@@ -27582,6 +28312,7 @@ Art. 1129
 limits
 
 1 The protest or equivalent declaration must be made before the time
+
 limit for presentation expires.
 2 Where the cheque is presented on the last day of the time limit, the
 
@@ -27626,6 +28357,7 @@ together with the date and place and his signature on the cheque or an
 annex thereto; in other respects the provisions set out in Article 1042
 are applicable.
 3 Once the force majeure ceases to apply, the holder must present the
+
 cheque for acceptance or for payment without delay and, where necessary, make protest or similar declaration.
 4 In the event that the force majeure lasts for longer than 15 days after
 
@@ -27633,14 +28365,16 @@ the date on which the bearer himself notified the preceding endorser of
 the force majeure event prior to expiry of the time limit for presentation, recourse may be had without need for presentation or protest or
 similar declaration.
 
-5 Facts pertaining purely to the person of the bearer or a person
+5 Facts
+
+pertaining purely to the person of the bearer or a person
 charged with the task of presenting the cheque or making protest or
 
-398
-
-Federal Act on the Amendment of the Swiss Civil Code
+399
 
 220
+
+Code of Obligations
 
 arranging for an equivalent declaration do not count as force majeure
 events.
@@ -27661,22 +28395,23 @@ issue, or vice versa, or are both issued and payable in an overseas
 territory, or are issued in one overseas territory and payable in a different overseas territory belonging to the same country. Such duplicates
 must be given serial numbers within the text on the instrument; otherwise, each duplicate counts as a separate cheque.
 
-IX. Time Limits
+IX. Prescription
 Art. 1134
 1 The bearer’s rights of recourse against the endorser, the drawer and
 
-the other parties liable become time-barred six months after the time
-limit for presentation expires.
+the other parties liable prescribe six months after the time limit for
+presentation expires.
 
-2 The rights of recourse of one liable party against another become
-time-barred six months after the date on which the cheque was honoured by such party or the claim based on the cheque was asserted
-against him.
+2 The rights of recourse of one liable party against another prescribe
 
-399
+six months after the date on which the cheque was honoured by such
+party or the claim based on the cheque was asserted against him.
+
+400
+
+Federal Act on the Amendment of the Swiss Civil Code
 
 220
-
-Code of Obligations
 
 X. General Provisions
 Art. 1135
@@ -27684,7 +28419,7 @@ Art. 1135
 ‘banker’
 
 For the purposes of this Section, the term ‘banker’ is understood to
-mean any institution subject to the Federal Act of 8 November 1934615
+mean any institution subject to the Federal Act of 8 November 1934636
 on Banks and Savings Banks.
 Art. 1136
 
@@ -27692,11 +28427,13 @@ Art. 1136
 limits
 a. Holidays
 
-1 The presentation and protest of a cheque must take place on a working day.
+1 The presentation and protest of a cheque must take place on a work-
+
+ing day.
 2 Where the last day of a time limit within which an action in connec-
 
 tion with the cheque must be taken, in particular presentation, protest
-or an equivalent declaration, falls on a Sunday or a public holiday616,
+or an equivalent declaration, falls on a Sunday or a public holiday637,
 the time limit is extended to include the next working day.
 Holidays falling within the time limit are included when computing it.
 Art. 1137
@@ -27712,9 +28449,7 @@ Art. 1138
 act as drawee of
 a cheque
 
-1 A person's capacity to act as drawee of a cheque is determined ac-
-
-cording to the law of the country in which it is payable.
+1 A person's capacity to act as drawee of a cheque is determined according to the law of the country in which it is payable.
 2 Where under such law the cheque is void for reasons pertaining to
 
 the person of the drawee, obligations are nonetheless binding if they
@@ -27730,10 +28465,8 @@ However, compliance with the formal requirements laid down by the
 
 law of the place of payment is sufficient.
 
-615
-616
-
-400
+636
+637
 
 SR 952.0
 In relation to the statutory time limits under federal law and the time limits fixed by
@@ -27741,9 +28474,11 @@ authorities by virtue of federal law, Saturday is now regarded as equivalent to 
 holiday (Art. 1 of the FA of 21 June 1963 on the Application of Limitation Periods to
 Saturdays; SR 173.110.3).
 
-Federal Act on the Amendment of the Swiss Civil Code
+401
 
 220
+
+Code of Obligations
 
 2 Where a declaration on a cheque that is invalid pursuant to the previ-
 
@@ -27771,6 +28506,8 @@ place of payment
 
 The law of the country in whose territory the cheque is payable determines:
 1.
+
+402
 
 whether the cheque is necessarily payable on sight or whether
 it may be drawn for a specified time after sight and what the
@@ -27816,11 +28553,9 @@ cheque;
 whether a protest or equivalent declaration is required to preserve the right of recourse against the endorser, the drawer and
 the other parties liable for the cheque.
 
-401
+Federal Act on the Amendment of the Swiss Civil Code
 
 220
-
-Code of Obligations
 
 Art. 1142
 c. Law of
@@ -27833,8 +28568,8 @@ persons are resident.
 XII. Applicability of the Law on Bills of Exchange
 Art. 1143
 1 The following provisions of the law on bills of exchange are also
-applicable to cheques:
 
+applicable to cheques:
 1.
 
 Article 990 on the capacity to incur liability as party to a bill;
@@ -27884,14 +28619,14 @@ exchange, protest and receipts;
 15. Article 1053 on devolution of cover;
 16. Article 1064 on the relationship between duplicates;
 17. Article 1068 on amendments;
-18. Articles 1070 and 1071 on interruption of limitation periods;
+18. Articles 1070 and 1071 on interruption of prescriptive periods;
 19. Articles 1072–1078 and 1079 paragraph 1 on cancellation;
 
-402
-
-Federal Act on the Amendment of the Swiss Civil Code
+403
 
 220
+
+Code of Obligations
 
 20. Articles 1083–1085 on exclusion of days of respite, the place
 for actions in connection with bills of exchange and signatures
@@ -27900,6 +28635,7 @@ by hand;
 regard to capacity to incur liability as a party to bills, actions to
 exercise and safeguard rights under bills of exchange and exercise of the right of recourse.
 2 None of the provisions relating to acceptance of bills of exchange
+
 laid down in these Articles is applicable.
 3 With regard to their applicability to cheques, Article 1042 paragraph
 
@@ -27932,11 +28668,11 @@ or arise from the instrument itself and those available to him personally agains
 former bearer are admissible where the bearer intentionally acted to
 the detriment of the obligor when acquiring the security.
 
-403
+404
+
+Federal Act on the Amendment of the Swiss Civil Code
 
 220
-
-Code of Obligations
 
 Art. 1147
 B. Bill-like
@@ -27950,13 +28686,13 @@ Where a payment instruction is not designated as a bill of exchange in
 the text appearing on the instrument itself but is expressly made out to
 order and satisfies all the other requirements of a bill of exchange, it
 counts as a bill of exchange.
-Art. 1148
 
 2. No duty to
 accept
 
 1 The
 
+Art. 1148
 payment instruction to order must not be presented for acceptance.
 
 2 If it is nevertheless presented but acceptance is refused, the bearer
@@ -27977,14 +28713,15 @@ exchange.
 instructed party has been declared insolvent or has suspended his
 payments or compulsory execution has been levied on his assets without success.
 3 Similarly, the bearer may not have recourse before maturity if the
-instructing party has been declared insolvent.
 
+instructing party has been declared insolvent.
 Art. 1150
+
 4. No enforcement of bills of
 exchange
 
 The provisions of the Debt Collection and Bankruptcy Act of 11 April
-1889617 governing the enforcement of bills of exchange do not apply
+1889638 governing the enforcement of bills of exchange do not apply
 to payment instructions to order.
 Art. 1151
 
@@ -28002,19 +28739,20 @@ to promises to pay to order.
 
 3 The provisions of the Debt Collection and Bankruptcy Act of 11
 
-April 1889618 governing the enforcement of bills of exchange do not
+April 1889639 governing the enforcement of bills of exchange do not
 apply to promises to pay to order.
-617
-618
 
-404
+638
+639
 
 SR 281.1
 SR 281.1
 
-Federal Act on the Amendment of the Swiss Civil Code
+405
 
 220
+
+Code of Obligations
 
 Art. 1152
 C. Other
@@ -28085,13 +28823,14 @@ B. The warrant
 purpose of establishing a lien, it must be designated as a warrant and in
 all other respects take the form of a document of title to goods.
 2 The issue of the warrant must be noted on the other duplicates along
+
 with every pledge made, including the claim amount and due date.
 
-405
+406
+
+Federal Act on the Amendment of the Swiss Civil Code
 
 220
-
-Code of Obligations
 
 Art. 1155
 C. Significance
@@ -28099,8 +28838,10 @@ of the formal
 requirements
 
 1 Bills and certificates issued in respect of stored goods or freight that
+
 do not satisfy the formal requirements of documents of title to goods
 are not recognised as negotiable securities, but are deemed to be merely receipts or other documents in proof.
+
 2 Bills and certificates issued by warehouse keepers without the legally
 
 required approval from the competent authority are recognised as
@@ -28108,26 +28849,10 @@ negotiable securities provided they satisfy the statutory formal requirements. T
 francs to be imposed by the competent cantonal authority.
 
 Title Thirty-Four: Bonds
-Section One: Obligation to publish a Prospectus when
-issuing Bonds
-Art. 1156
-1 Bonds may be offered for public subscription or sale on the stock
+Section One: ...
+Art. 1156640
 
-exchange only on the basis of a prospectus.
-2 The
-
-provisions governing prospectuses for issues of new shares
-apply mutatis mutandis; in addition, the prospectus must provide more
-detailed information on the bonds and in particular on the interest and
-redemption conditions, the special collateral posted for the bonds and,
-where applicable, representation of the bond creditors.
-3 In the event that bonds are issued without a prospectus that complies
-
-with these provisions or that the prospectus contains inaccurate information or information that fails to satisfy the statutory requirements,
-all persons involved in such non-compliance, whether intentionally or
-negligently, are jointly and severally liable for the damage arising.
-
-Section Two:619 Community of Bond Creditors
+Section Two:641 Community of Bond Creditors
 Art. 1157
 A. Requirements
 
@@ -28135,20 +28860,8 @@ A. Requirements
 
 ly for public subscription by a borrower whose domicile or commercial office is in Switzerland, by operation of law the creditors form a
 community of creditors.
-
-619
-
-406
-
-Amended by No I of the FA of 1. April 1949, in force since 1 Jan 1950
-(AS 1949 I 791 801; BBl 1947 III 869). See also the Final Provisions of the second Sec. of
-Title XXXIV, at the end of this Code.
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
-
 2 Where several different issues are offered, the creditors of each issue
+
 form a separate community of creditors.
 3 The provisions of this Chapter do not apply to bonds issued by the
 
@@ -28163,9 +28876,24 @@ I. Appointment
 appointed under the bond issue conditions are,
 unless otherwise provided, deemed to be representatives of both the
 community of creditors and the borrower.
+
 2 The creditors’ meeting may elect one or more representatives for the
 
 community of creditors.
+
+640
+
+Repealed by Annex No 1 of the Financial Services Act of 15 June 2018, with effect from 1
+Jan. 2020 (AS 2019 4417; BBl 2015 8901).
+641 Amended by No I of the FA of 1. April 1949, in force since 1 Jan 1950
+(AS 1949 I 791 801; BBl 1947 III 869). See also the Final Provisions of the second Sec. of
+Title XXXIV, at the end of this Code.
+
+407
+
+220
+
+Code of Obligations
 
 3 Unless
 
@@ -28190,6 +28918,7 @@ the bounds of the powers conferred on him.
 tors’ rights, the individual creditors are not entitled to exercise their
 rights independently.
 Art. 1160
+
 2. Monitoring of
 the borrower
 
@@ -28198,28 +28927,22 @@ the borrower
 under the bond issue, the representative of the community of creditors
 is entitled to obtain from the borrower all information of interest to the
 community of creditors.
-
 2 On the same conditions, where the borrower is a company limited by
 
 shares, partnership limited by shares, limited liability company or
 cooperative, the representative may participate in an advisory capacity
 in the meetings of its governing bodies to the extent that the agenda
 items under discussion relate to the interests of the bond creditors.
+
 3 The representative must be invited to such meetings and is entitled to
 
 receive the background documentation to be discussed at such meetings in good time.
-
-407
-
-220
-
-Code of Obligations
-
 Art. 1161
+
 3. In the case of 1 Where a representative of the borrower and the creditors has been
 bonds secured by
 appointed for a bond issue secured by a land charge or a charge on
-pledge
+a charge
 
 chattels, he has the same powers as a pledgee under a land charge.
 
@@ -28233,20 +28956,26 @@ authority
 1 The creditors’ meeting may revoke or modify the authority conferred
 
 on a representative at any time.
+
 2 The authority of a representative appointed under the bond issue
 
 conditions may be revoked or modified at any time by resolution of the
 community of creditors with the consent of the borrower.
+
+408
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
+
 3 On application by a bond creditor or the borrower, the court may
 
 declare such authority extinguished for good cause.
-
 4 Where the representative’s authority lapses for whatever reason, at
 
 the request of a bond creditor or the borrower, the court orders the
 measures necessary to protect the bond creditors and the borrower.
 Art. 1163
-
 IV. Costs
 
 1 The costs of all representative arrangements envisaged in the bond
@@ -28267,29 +28996,25 @@ I. In general
 law to take all measures required to safeguard the collective interests
 of the bond creditors, in particular as regards any financial difficulties
 encountered by the borrower.
+2 The resolutions of the community of creditors are made by the credi-
 
-2 The resolutions of the community of creditors are made by the creditors’ meeting and are valid providing they satisfy the requirements laid
+tors’ meeting and are valid providing they satisfy the requirements laid
 down by the law in general or for specific measures.
+
 3 The individual bond creditors are not entitled to assert their rights
 
 independently to the extent that valid resolutions on the matters in
 question have been made by the creditors’ meeting.
-
 4 The costs of convening and holding the creditors’ meeting are borne
 
 by the borrower.
-408
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
-
 Art. 1165
 II. Convocation
 1. In general
 
 1 The creditors’ meeting is convened by the borrower.
 2 The borrower is obliged to convene it within 20 days if so requested
+
 by bond creditors together holding at least one-twentieth of the bond
 capital in circulation or by the bond representative in writing with an
 indication of the purpose of and reasons for the meeting.
@@ -28297,11 +29022,22 @@ indication of the purpose of and reasons for the meeting.
 
 court may authorise the applicant to convene a creditors’ meeting of
 his own accord. The court at the current or last seat of the debtor in
-Switzerland has mandatory jurisdiction.620
+Switzerland has mandatory jurisdiction.642
+
+642
+
+Amended by Annex 1 No II 5 of the Civil Procedure Code of 19 Dec 2008, in force since
+1 Jan 2011 (AS 2010 1739; BBl 2006 7221).
+
+409
+
+220
+
+Code of Obligations
+
 4 If the debtor has or had only a branch office in Switzerland, the court
 
-at the location of this branch office has mandatory jurisdiction.621
-
+at the location of this branch office has mandatory jurisdiction.643
 Art. 1166
 2. Moratorium
 
@@ -28309,19 +29045,22 @@ Art. 1166
 
 duly published until the final outcome of the composition proceedings,
 all due claims of the bond creditors are subject to a stay of enforcement.
-
 2 Such stay is not a suspension of payments within the meaning of the
-Debt Collection and Bankruptcy Act of 11 April 1889622; the creditors
+
+Debt Collection and Bankruptcy Act of 11 April 1889644; the creditors
 may not apply for the commencement of insolvency proceedings
 without prior debt enforcement.
-3 For the duration of the stay, such limitation and forfeiture periods as
-can be interrupted by debt enforcement are suspended for the due
+
+3 For the duration of the stay, such prescriptive and forfeiture periods
+
+as can be interrupted by debt enforcement are suspended for the due
 claims of the bond creditors.
 4 Where the borrower abuses the right to obtain a stay of enforcement,
 
 at the request of a bond creditor it may be lifted by the higher cantonal
 composition authority.
 Art. 1167
+
 III. Holding the
 meeting
 1. Voting right
@@ -28332,36 +29071,35 @@ under a usufruct either the usufructuary or his representative, has the
 right to vote. However, the usufructuary is liable in damages to the
 owner for any failure to take due account of the latter’s interests when
 exercising the voting rights.
-
 2 Bonds owned by or held in usufruct by the borrower confer no voting
 
 rights. However, where bonds belonging to the borrower have been
-
-620
-
-Amended by Annex 1 No II 5 of the Civil Procedure Code of 19 Dec 2008, in force since
-1 Jan 2011 (AS 2010 1739; BBl 2006 7221).
-621 Amended by Annex 1 No II 5 of the Civil Procedure Code of 19 Dec 2008, in force since
-1 Jan 2011 (AS 2010 1739; BBl 2006 7221).
-622 SR 281.1
-
-409
-
-220
-
-Code of Obligations
-
 given in pledge, the pledgee is entitled to exercise the associated
 voting rights.
 3 A charge or special lien held by the borrower on bonds does not
 
 preclude the voting rights of the owners of such bonds.
 Art. 1168
+
 1 Representation of bond creditors requires a written power of attor2. Representation of individual
 ney, unless such representation has its basis in law.
 bond creditors
-2 The borrower is excluded from representing bond creditors with
+2 The
+
+borrower is excluded from representing bond creditors with
 voting rights.
+
+643
+
+Amended by Annex 1 No II 5 of the Civil Procedure Code of 19 Dec 2008, in force since
+1 Jan 2011 (AS 2010 1739; BBl 2006 7221).
+644 SR 281.1
+
+410
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
 
 Art. 1169
 IV. Procedure
@@ -28370,7 +29108,6 @@ The Federal Council enacts provisions governing convocation of the
 creditors’ meeting, communication of the agenda, proof of entitlement
 to participate in the creditors’ meeting, moderation of the general
 meeting and the recording and communication of its resolutions.
-Art. 1170
 
 D. Resolutions
 of the community of creditors
@@ -28385,12 +29122,11 @@ only one
 community of
 creditors
 
-410
-
 1 A majority of at least two-thirds of the bond capital in circulation is
+
+Art. 1170
 required to pass a valid resolution in connection with the following
 measures:
-
 1.
 
 moratorium on interest for up to five years, with the option of
@@ -28423,10 +29159,6 @@ of an extension for up to five years;
 
 authorisation of an early redemption of the bond capital;
 
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
-
 7.
 
 granting of a priority lien for new capital raised for the issuing
@@ -28452,21 +29184,28 @@ creditors
 may propose one or more of the measures described in the previous
 Article to the different communities of creditors simultaneously,
 subject to the proviso that, where one such measure is proposed, it will
+411
+
+220
+
+Code of Obligations
+
 be valid only if accepted by all the communities of creditors and that
 in addition, where two or more such measures are proposed, the validity of each measure is conditional on acceptance of all the others.
-
 2 Proposals are deemed accepted where they obtain the consent of
+
 persons representing at least two-thirds of the bond capital in circulation of all such communities of creditors combined and at the same
 time are accepted by a majority of the communities of creditors and,
 within each community of creditors, by at least a simple majority of
 the bond capital represented.
-
 Art. 1172
 c. Determining
 the majority
 
 1 When determining the total bond capital in circulation, bonds that do
+
 not confer voting rights are disregarded.
+
 2 Where a motion put to the creditors’ meeting fails to attain the requi-
 
 site number of votes, the borrower may register votes making up the
@@ -28484,23 +29223,20 @@ creditors to tolerate an encroachment on the creditors’ rights other than
 those envisaged in Article 1170 or to make payments that were neither
 envisaged in the bond issue conditions nor agreed with him when the
 bonds were issued.
+
 2 The community of creditors may not extend the creditors’ rights
 
 without the consent of the borrower.
-
-411
-
-220
-
-Code of Obligations
-
 Art. 1174
+
 b. Equal
 treatment
 
 1 The persons making up a community of creditors must all be equally
+
 affected by any resolution to adopt compulsory measures, unless every
 disadvantaged creditor expressly agrees to such measures.
+
 2 The ranking of charge creditors must not be changed without their
 
 consent. Article 1170 letter 7 is reserved.
@@ -28508,7 +29244,14 @@ consent. Article 1170 letter 7 is reserved.
 
 and dispositions whereby individual creditors are
 favoured over others belonging to the community of creditors are void.
-Art. 1175623
+
+412
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
+
+Art. 1175645
 c. Statement and
 balance sheet
 
@@ -28518,6 +29261,7 @@ on the basis of status report drawn up as at the date of the creditors’
 meeting or a balance sheet drawn up as at a date no more than six
 months prior to the meeting in accordance with standard practice and,
 where applicable, certified by the auditor as true and fair.
+Art. 1176
 
 3. Official
 approval
@@ -28525,24 +29269,23 @@ a. In general
 
 1 Resolutions
 
-Art. 1176
 involving an encroachment on creditors’ rights are
 effective and binding on the bond creditors who did not vote in favour
 of them only if they have been approved by the higher cantonal composition authority.
+
 2 The borrower must submit them within one month of their adoption
+
 to said authority for approval.
+
 3 The time and date of the hearing is published together with a notice
 
 to the bond creditors informing them that they may raise objections in
 writing or in person at the hearing.
+
 4 The costs of the approval procedure are borne by the borrower.
 
 Art. 1177
 b. Requirements
-
-623
-
-412
 
 Official approval may be refused only where:
 1.
@@ -28559,16 +29302,7 @@ it transpires that a resolution intended to avert financial hardship from the bo
 the collective interests of the bond creditors are not sufficiently
 protected;
 
-Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
-Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
-Register and Business Names), in force since 1 Jan 2008
-(AS 2007 4791; BBl 2002 3148, 2004 3969).
-
-Federal Act on the Amendment of the Swiss Civil Code
-
 4.
-
-220
 
 the resolution was brought about by dishonest means.
 
@@ -28582,11 +29316,23 @@ bond creditor who did not vote for the resolution, in which case the
 legal procedure envisaged for matters concerning debt collection and
 bankruptcy is applicable.
 
+645
+
+Amended by No I 3 of the FA of 16 Dec 2005 (Law on Limited Liability Companies and
+Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
+Register and Business Names), in force since 1 Jan 2008
+(AS 2007 4791; BBl 2002 3148, 2004 3969).
+
+413
+
+220
+
+Code of Obligations
+
 2 Similarly, a decision to refuse approval may be challenged by bond
 
 creditors who voted in favour of the resolution or by the borrower.
 Art. 1179
-
 d. Revocation
 
 1 If
@@ -28599,6 +29345,7 @@ approval in part or in full.
 2 An application for revocation must be filed within six months of the
 
 date on which the bond creditors learned of the grounds for challenge.
+
 3 Revocation may be challenged as unlawful or unreasonable within 30
 
 days before the Federal Supreme Court by the borrower and by any
@@ -28607,6 +29354,7 @@ concerning debt collection and bankruptcy is applicable. Similarly, a
 refusal to revoke approval may be challenged by any bond creditor
 who requested such revocation.
 Art. 1180
+
 II. Other
 resolutions
 1. Authority of
@@ -28614,52 +29362,60 @@ the bond
 representative
 
 1 The consent of persons representing more than one-half of the bond
+
 capital in circulation is required to revoke or modify the authority
 conferred on a bond representative.
-2 The same majority is required for a resolution to grant a bond representative authority to safeguard the rights of all the bond creditors in
-insolvency proceedings.
+2 The same majority is required for a resolution to grant a bond repre-
 
+sentative authority to safeguard the rights of all the bond creditors in
+insolvency proceedings.
 Art. 1181
 2. On other
 matters
 
-1 Resolutions which neither encroach on the creditors’ rights nor
+1 Resolutions
+
+which neither encroach on the creditors’ rights nor
 impose further material contributions on the creditors require merely
 an absolute majority of the votes represented, unless the law stipulates
 otherwise or the bond issue conditions impose stricter requirements.
+
 2 The majority is determined in all cases according to the nominal
 
 value of the bond capital conferring voting rights that is represented at
 the creditors’ meeting.
-
-413
-
-220
-
-Code of Obligations
-
 Art. 1182
 3. Challenge
+
+414
 
 Any resolution within the meaning of Articles 1180 and 1181 which
 contravenes the law or contractual provisions may be challenged in
 court by a member of the community of bond creditors who did not
 vote for it within 30 days of the date on which he learned of it.
-Art. 1183
 
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
+
+Art. 1183
 E. Special cases
 I. Insolvency of
 the borrower
 
 1 Where a borrower becomes insolvent, the insolvency administrators
+
 must convene a meeting of the bond creditors without delay, at which
 an existing representative or a representative appointed by the meeting
 is granted authority to safeguard the rights of all the bond creditors in
 insolvency proceedings.
-2 Where no resolution is made to grant such authority, each bond
-creditor represents his rights independently.
 
+2 Where
+
+no resolution is made to grant such authority, each bond
+creditor represents his rights independently.
 Art. 1184
+
 II. Composition
 agreement
 
@@ -28669,13 +29425,14 @@ composition proceedings, subject to the provisions governing
 bonds secured by a charge, no special resolution is made by the bond
 creditors on their position towards the composition agreement, and
 their consent is governed exclusively by the provisions of the Debt
-Collection and Bankruptcy Act of 11 April 1889624.
+Collection and Bankruptcy Act of 11 April 1889646.
 
 2 The provisions governing the community of creditors apply to credi-
 
 tors holding bonds secured by a charge, to the extent that any restriction of their creditors’ rights is to be imposed above and beyond
 the effects of the composition proceedings.
 Art. 1185
+
 III. Bonds issued
 by railway or
 inland waterways transport
@@ -28687,27 +29444,21 @@ railway or inland waterways transport companies, subject to the following specia
 2 A request for convocation of a creditors’ meeting must be made to
 
 the Federal Supreme Court.
+
 3 The Federal Supreme Court is responsible for convening the credi-
 
 tors’ meeting and the recording, approval and implementation of its
 resolutions.
+
 4 On receipt of a request for convocation of a creditors’ meeting, the
+
 Federal Supreme Court may order a stay of enforcement with the
 effects envisaged in Article 1166.
-
-624
-
-414
-
-SR 281.1
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
-
 Art. 1186
 F. Mandatory
 law
+
+646
 
 1 The rights conferred by law on the community of creditors and the
 
@@ -28715,54 +29466,7 @@ bond representative may be neither excluded nor restricted by the bond
 issue conditions or other special agreements between the creditors and
 the borrower.
 
-2 This does not apply to provisions made in the bond issue conditions
-
-whereby more restrictive requirements are placed on the adoption of
-resolutions by the creditors’ meeting.
-
-Transitional Provisions to the Federal Act of 30 March 1911
-I. The Final Title of the Civil Code625 is amended as follows:
-…626
-II. This Act enters into force on 1 January 1912.
-The Federal Council is charged with making arrangements to publicise
-this Code on the basis of the provisions of the Federal Act of 17 June
-1874627 on Referendums on Federal Acts and Federal Council Decrees.
-
-Final Provisions to the Amendment of 23 March 1962628
-Art. 1
-A. Preferential
-payments on
-bankruptcy
-
-…629
-Art. 2
-
-B. Unfair
-competition
-
-…630
-Art. 3
-
-C. Transitional
-law
-
-1 Articles 226f, 226g, 226h, 226i and 226k631 also apply to hire purchase agreements entered into prior to the commencement of this Act.
-2 Only Article 226k applies to advance payment agreements entered
-into prior to the commencement of this Act. These agreements must
-
-625
-626
-627
-628
-
-SR 210. The amendment below is inserted in the said enactment.
-The amendments may be consulted under AS 27 317.
-[BS 1 173; AS 1962 789 Art. 11 para. 3, 1978 712 Art. 89 No b]
-Inserted by No II of the FA of 23. March 1962, in force since 1 Jan 1963
-(AS 1962 1047 1056; BBl 1960 I 523).
-629 The amendments may be consulted under AS 1962 1047.
-630 The amendments may be consulted under AS 1962 1047.
-631 These Articles have now been repealed.
+SR 281.1
 
 415
 
@@ -28770,9 +29474,64 @@ Inserted by No II of the FA of 23. March 1962, in force since 1 Jan 1963
 
 Code of Obligations
 
+2 This does not apply to provisions made in the bond issue conditions
+
+whereby more restrictive requirements are placed on the adoption of
+resolutions by the creditors’ meeting.
+
+Transitional Provisions to the Federal Act of 30 March 1911
+I. The Final Title of the Civil Code647 is amended as follows:
+...648
+II. This Act enters into force on 1 January 1912.
+The Federal Council is charged with making arrangements to publicise
+this Code on the basis of the provisions of the Federal Act of 17 June
+1874649 on Referendums on Federal Acts and Federal Council Decrees.
+
+Final Provisions to the Amendment of 23 March 1962650
+Art. 1
+A. Preferential
+payments on
+bankruptcy
+
+...651
+Art. 2
+
+B. Unfair
+competition
+
+...652
+Art. 3
+
+C. Transitional
+law
+
+1 Articles 226f, 226g, 226h, 226i and 226k653 also apply to hire purchase agreements entered into prior to the commencement of this Act.
+2 Only Article 226k applies to advance payment agreements entered
+into prior to the commencement of this Act. These agreements must
 however be adapted to the provisions of the Article 227b within one
 year, failing which they lapse and the purchaser must be paid his entire
 credit balance with all the interest and benefits credited to him.
+
+647
+648
+649
+650
+
+SR 210. The amendment below is inserted in the said enactment.
+The amendments may be consulted under AS 27 317.
+[BS 1 173; AS 1962 789 Art. 11 para. 3, 1978 712 Art. 89 No b]
+Inserted by No II of the FA of 23. March 1962, in force since 1 Jan 1963
+(AS 1962 1047 1056; BBl 1960 I 523).
+651 The amendments may be consulted under AS 1962 1047.
+652 The amendments may be consulted under AS 1962 1047.
+653 These Articles have now been repealed.
+
+416
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
+
 Art. 4
 D. Entry into
 force
@@ -28781,17 +29540,19 @@ The Federal Council determines the date on which this Act enters into
 force.
 
 Transitional Provisions to the Amendment of
-16 December 2005632
+16 December 2005654
 Art. 1
 A. General rule
 
 1 The final title of the Civil Code applies to this Code unless the fol-
 
 lowing provisions provide otherwise.
+
 2 The provisions of the new Code apply to existing companies from its
 
 commencement.
 Art. 2
+
 B. Deadline for
 amendments
 
@@ -28799,35 +29560,30 @@ amendments
 
 commencement of this Code but which do not fulfil the new requirements must amend their articles of association and regulations to the
 new provisions within two years.
-2 Provisions of the articles of association and regulations that are
+
+2 Provisions
+
+of the articles of association and regulations that are
 inconsistent with the new law remain in force until their amendment
 but for two years at the most.
+
 3 For limited liability companies that are entered in the commercial
+
 register when this Code comes into force, Articles 808a and 809
 paragraph 4 second sentence only apply after expiry of the period
 allowed to amend the articles of association.
+
 4 Companies limited by shares and cooperatives that are entered in the
+
 commercial register when this Code comes into force whose name
 does not comply with the new statutory requirements must adapt their
 name to the new provisions within two years. On expiry of this period,
 the commercial registry amends the name ex officio.
-
-632
-
-416
-
-Inserted by No III of the FA of 16. Dec 2005 (Law on Limited Liability Companies and
-Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
-Register and Business Names), in force since 1 Jan 2008
-(AS 2007 4791; BBl 2002 3148, 2004 3969).
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
-
 Art. 3
 C. Payment of
 contributions
+
+654
 
 1 Where in limited liability companies that are entered in the commer-
 
@@ -28835,11 +29591,22 @@ cial register when this Act comes into force, allocations have not been
 made corresponding to the issue price of all capital contributions, these
 allocations must be made within two years.
 
+Inserted by No III of the FA of 16. Dec 2005 (Law on Limited Liability Companies and
+Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial
+Register and Business Names), in force since 1 Jan 2008
+(AS 2007 4791; BBl 2002 3148, 2004 3969).
+
+417
+
+220
+
+Code of Obligations
+
 2 Until the full payment of the allocation to the level of the capital
 
 contributions, the company members are liable in accordance with
 Article 802 of the Code of Obligations in its version of 18 December
-1936633.
+1936655.
 Art. 4
 D. Participation
 certificates and
@@ -28854,11 +29621,11 @@ two years to be capital contributions with the same property rights if
 they are not cancelled during this period by means of a reduction in
 capital. If the shares are cancelled, the former participants must be paid
 compensation corresponding to the true value of the certificates.
+
 2 The required resolutions of the members' general meeting may be
 
 passed with an absolute majority of the votes represented, even if the
 articles of association provide otherwise.
-
 3 Shares in limited liability companies that are not recorded under
 
 liabilities on the balance sheet are governed by the provisions on
@@ -28868,6 +29635,7 @@ nominal value and must be designated dividend rights certificates. The
 designation of the shares and the articles of association must be
 amended within two years.
 Art. 5
+
 E. Own capital
 contributions
 
@@ -28880,42 +29648,41 @@ further capital
 1 Obligations under the articles of association to pay additional capital
 
 Art. 6
-
-633
-
 contributions that were established before this Act comes into force
 and that exceed twice the nominal value of the capital contributions,
 remain legally valid and may only be reduced by following the procedure under Article 795c.
+2 Otherwise, the new provisions apply after this Act comes into force,
+
+in particular in relation to the call for additional capital contributions.
+
+655
+
+418
 
 AS 53 185
 
-417
+Federal Act on the Amendment of the Swiss Civil Code
 
 220
-
-Code of Obligations
-
-2 Otherwise, the new provisions apply after this Act comes into force,
-in particular in relation to the call for additional capital contributions.
 
 Art. 7
 G. Auditor
 
 The provisions of this Act on the auditor apply from the first financial
 year that begins when this Act comes into force or thereafter.
-Art. 8
 
 H. Voting rights
 
 1 Limited liability companies that have conferred voting rights before
 
+Art. 8
 this Act comes into force that are not dependent on the nominal value
 of the capital contributions are not required to amend the corresponding provisions to the requirements von Article 806.
+
 2 On the issue of new capital contributions, Article 806 paragraph 2
 
 second sentence must be observed in every case.
 Art. 9
-
 J. Amendment of
 majority
 requirements in
@@ -28947,36 +29714,36 @@ business names
 The exclusivity of business names that were entered in the commercial
 register before this Act comes into force is assessed in accordance with
 Article 951 of the Code of Obligations in its version of 18 December
-1936634.
+1936656.
 
-Transitional Provision to the Amendment of 17 June 2011635
+Transitional Provision to the Amendment of 17 June 2011657
 The provision in this amendment applies from the first financial year
 beginning on or after the date on which this amendment comes into
 force.
-634
-635
 
-418
+656
+657
 
 AS 53 185
 AS 2011 5863; BBl 2008 1589
 
-Federal Act on the Amendment of the Swiss Civil Code
+419
 
 220
 
+Code of Obligations
+
 Transitional Provision to the Amendment of
-23 December 2011636
+23 December 2011658
 Art. 1
 A. General rule
 
-1 The provisions of the Final Title of the Civil Code637 apply to this
+1 The provisions of the Final Title of the Civil Code659 apply to this
 Code unless the following provisions provide otherwise.
 2 The provisions of the Amendment of 23 December 2011 apply to
 
 existing undertakings from the date on which it comes into force.
 Art. 2
-
 B. Commercial
 accounting and
 financial
@@ -28985,18 +29752,17 @@ reporting
 1 The regulations in Title Thirty Two first apply in the financial year
 
 that begins two years after this Amendment comes into force.
-
 2 The basis for the application of the provisions on financial reporting
 
 by larger undertakings is formed by the balance sheet total, sales
 revenue and number of full-time positions on annual average in the
 two years before this Amendment comes into force
-
 3 The provisions on consolidated accounts first apply in the financial
 
 year beginning three years after this Amendment comes into force.
 The two previous financial years form the basis for the exemption
 from the duty to prepare consolidated accounts.
+
 4 When applying the regulations on financial reporting for the first
 
 time, it is not required to specify the figures from previous years.
@@ -29007,33 +29773,32 @@ are not required. Reference must be made to this in the notes to the
 accounts.
 
 Transitional Provisions to the Amendment of
-12 December 2014638
+12 December 2014660
 Art. 1
 A. General rule
 
-1 Articles 1–4 of the Final Title of the Civil Code639 apply to this Code
+1 Articles 1–4 of the Final Title of the Civil Code661 apply to this Code
 
 unless the following provisions provide otherwise.
-
 2 The provisions of the Amendment of 12 December 2014 apply to
 
 existing companies on coming into force.
 
-636
-637
-638
-639
+658
+659
+660
+661
+
+420
 
 AS 2012 6679; BBl 2008 1589
 SR 210
 AS 2015 1389; BBl 2014 605
 SR 210
 
-419
+Federal Act on the Amendment of the Swiss Civil Code
 
 220
-
-Code of Obligations
 
 Art. 2
 B. Adapting
@@ -29065,15 +29830,15 @@ this case is six months after the Amendment of 12 December 2014
 comes into force.
 
 Transitional Provisions to the Amendment of
-25 September 2015640
+25 September 2015662
 Art. 1
 A. General rule
 
-1 Articles 1–4 of the Final Title of the Civil Code641 apply to this Code
+1 Articles 1–4 of the Final Title of the Civil Code663 apply to this Code
 unless the following provisions provide otherwise.
 2 The provisions of the Amendment of 25. September 2015 apply to
-existing legal entities on coming into force.
 
+existing legal entities on coming into force.
 Art. 2
 B. Amendment
 of registered
@@ -29090,10 +29855,8 @@ C. Exclusivity of
 the registered
 business name
 
-640
-641
-
-420
+662
+663
 
 If the business name of a general or limited partnership or partnership
 limited by shares was entered in the commercial register before the
@@ -29102,20 +29865,22 @@ Amendment of 25 September 2015 comes into force, its exclusivity is
 AS 2016 1507; BBl 2014 9305
 SR 210
 
-Federal Act on the Amendment of the Swiss Civil Code
+421
 
 220
+
+Code of Obligations
 
 assessed in accordance with Article 946 of the current law and Article
 951 of the previous law.
 
 Transitional provisions to the Amendment of 21 June
-2019642
+2019664
 Art. 1
 A. General
 provisions
 
-1 Articles 1–4 of the Final Title of the Civil Code643 apply to this Code
+1 Articles 1–4 of the Final Title of the Civil Code665 apply to this Code
 unless the following provisions provide otherwise.
 2 The provisions of the Amendment of 21 June 2019 apply on its
 
@@ -29166,17 +29931,17 @@ share certificates have been issued or not.
 2 The Commercial Register Office shall record the amendments result-
 
 ing from paragraph 1 ex officio. It shall also enter a note to the effect
-642
-643
+664
+665
+
+422
 
 AS 2019 3161; BBl 2019 279
 SR 210
 
-421
+Federal Act on the Amendment of the Swiss Civil Code
 
 220
-
-Code of Obligations
 
 that the documents contain information that is inconsistent with the
 entry.
@@ -29213,11 +29978,12 @@ the company requests registration in accordance with Article
 622 paragraph 2bis.
 
 4 If the company has amended the articles of association in accordance
+
 with paragraph 1 to take account of the conversion or if an amendment
 is not required in accordance with paragraph 3, the commercial register
 office shall delete the note in accordance with Article 4 paragraph 2.
-
 Art. 6
+
 4. Updating of
 the share register
 and suspension
@@ -29241,15 +30007,14 @@ Art. 7
 
 5. Retrospective notice
 
-422
-
 1 Shareholders who have failed to comply with their obligation to give
 
 notice in accordance with Article 697i of the previous law and whose
-
-Federal Act on the Amendment of the Swiss Civil Code
+423
 
 220
+
+Code of Obligations
 
 bearer shares have been converted into registered shares in accordance
 with Article 4 may with the prior consent of the company apply to the
@@ -29257,21 +30022,24 @@ court within five years of Article 622 paragraph 1bis coming into force
 to be entered in the share register. The court shall grant the application
 if the shareholder proves his or her shareholder status.
 2 The court decides under the summary procedure. The shareholder
+
 bears the court costs.
 3 If the court grants the application, the company makes the entry. The
-shareholders may claim the property rights that arise from this date.
 
+shareholders may claim the property rights that arise from this date.
 Art. 8
 6. Permanent
 loss of shareholder status
 
 1 Shares belonging to shareholders who have not requested the court to
+
 approve their entry in the company’s share register in accordance with
 Article 7 within five years of Article 622 paragraph 1bis coming into
 force become null and void by law. The shareholders lose the rights
 conferred by the shares. The shares that are null and void are replaced
 by the company’s own shares.
 2 Shareholders whose shares have become null and void through no
+
 fault of their own and who can prove that they were shareholders on
 the date that the shares became null and void, may within ten years of
 this date claim compensation from the company. The compensation
@@ -29280,73 +30048,74 @@ pursuing the claim is lower than that at the time of their conversion,
 the company need only pay the lower value. Compensation is excluded
 if the company does not have the required freely disposable shareholders’ equity.
 
-Final Provisions on Title Eight and Title Eightbis 644
+Final Provisions on Title Eight and Title Eightbis 666
 Art. 1
-The Federal Decree of 30 June 1972645 on Measures against Abuses in
+The Federal Decree of 30 June 1972667 on Measures against Abuses in
 Tenancy Law is repealed.
 Art. 2–4
-…646
+...668
 
-644
+666
 
 Inserted by No II of the FA of 15 Dec 1989, in force since 1 July 1990
 (AS 1990 802; BBl 1985 I 1389).
-645 [AS 1972 1502, 1977 1269, 1982 1234, 1987 1189]
-646 The amendments may be consulted under AS 1990 802.
+667 [AS 1972 1502, 1977 1269, 1982 1234, 1987 1189]
+668 The amendments may be consulted under AS 1990 802.
 
-423
+424
+
+Federal Act on the Amendment of the Swiss Civil Code
 
 220
 
-Code of Obligations
-
 Art. 5
-1 The provisions governing protection against termination in the renting and leasing of residential and commercial accommodation apply to
+1 The provisions governing protection against termination in the rent-
+
+ing and leasing of residential and commercial accommodation apply to
 all residential and commercial leases that are terminated following the
 commencement of this Act.
-2 However, if notice is given of the termination of a residential or
 
+2 However, if notice is given of the termination of a residential or
 commercial lease prior to the commencement of this Act, but with
 effect from a date thereafter, the time limits for challenging the termination and the request for an extension (Art. 273) begin when this Act
 comes into force.
+
 Art. 6
 1 This Act is subject to an optional referendum.
 2 The Federal Council determines the commencement date.
 
-Final and Transitional Provisions on Title X647
+Final and Transitional Provisions on Title X669
 Art. 1
 Amendment of
 the CO
 
-…648
+...670
 Art. 2
 
 Amendment of
 the CC
 
-…649
+...671
 Art. 3
 
 Amendment of
 the Insurance
 Contracts Act
 
-…650
+...672
 Art. 4
 
 Amendment of
 the Agriculture
 Act
 
-647
-648
-649
-650
-651
+669
+670
+671
+672
+673
 
-424
-
-…651
+...673
 
 Inserted by No II of the FA of 25. June 1971, in force since 1 Jan 1972
 (AS 1971 1465; BBl 1967 II 241).
@@ -29355,16 +30124,18 @@ The amendments may be consulted under AS 1971 1465.
 The amendments may be consulted under AS 1971 1465.
 The amendments may be consulted under AS 1971 1465.
 
-Federal Act on the Amendment of the Swiss Civil Code
+425
 
 220
+
+Code of Obligations
 
 Art. 5
 Amendment of
 the Employment
 Act
 
-…652
+...674
 Art. 6
 
 Repeal of federal
@@ -29378,55 +30149,57 @@ Article 159 and 463 of the Code of Obligations,
 
 2.
 
-Article 130 of the Federal Act of 13 June 1911653 on Health
+Article 130 of the Federal Act of 13 June 1911675 on Health
 and Accident Insurance,
 
 3.
 
-Article 20 to 26, 28, 29 and 69 paragraphs 2 and 5 of the Federal Act of 18 June 1914654 on Factory Employment,
+Article 20 to 26, 28, 29 and 69 paragraphs 2 and 5 of the Federal Act of 18 June 1914676 on Factory Employment,
 
 4.
 
 Article 4, 8 paragraphs 1, 2 and 5, 9 and 19 of the Federal Act
-of 12 December 1940655 on Homeworking,
+of 12 December 1940677 on Homeworking,
 
 5.
 
-the Federal Act of 13 June 1941656 on Employment Terms for
+the Federal Act of 13 June 1941678 on Employment Terms for
 Commercial Travellers,
 
 6.
 
-the Federal Act of 1 April 1949657 on Restrictions on the Termination of Employment Contracts while on Military Service,
+the Federal Act of 1 April 1949679 on Restrictions on the Termination of Employment Contracts while on Military Service,
 
 7.
 
-Articles 96 and 97 of the Agriculture Act of 3 October 1951658,
+Articles 96 and 97 of the Agriculture Act of 3 October 1951680,
 
 8.
 
-Article 32 of the Federal Act of 25 September 1952659 on the
+Article 32 of the Federal Act of 25 September 1952681 on the
 System of Compensation for Loss of Earnings for Persons on
 Military Service or Civil Protection Duty,
 
 9.
 
-Article 19 of the Federal Act of 28. September 1956660 on the
+Article 19 of the Federal Act of 28. September 1956682 on the
 Declaration of the General Application of Collective Employment Agreements,
 
-10. Article 49 of the Civil Defence Act661,
+10. Article 49 of the Civil Defence Act683,
 
-652
-653
+674
+675
 
-654
-655
-656
-657
-658
+676
+677
+678
+679
+680
 
-659
-660
+681
+682
+
+426
 
 The amendments may be consulted under AS 1971 1465.
 [BS 8 281; AS 1959 858, 1964 965 No I-III, 1968 64, 1977 2249 No I 611, 1978 1836
@@ -29446,16 +30219,14 @@ SR 834.1. Now: Federal Act on Compensation for Loss of Earnings for Persons on
 Military Service or Maternity Leave (Loss of Earnings Compensation Act, LECA).
 SR 221.215.311
 
-425
+Federal Act on the Amendment of the Swiss Civil Code
 
 220
 
-Code of Obligations
-
 11. Art. 20 paragraph 2 and 59 of the Federal Act of 20 September
-1963662 on Vocational Education and Training,
-12. Art. 64663 and 72 paragraph 2 letter a of the Employment Act
-of 13 March 1964664.
+1963684 on Vocational Education and Training,
+12. Art. 64685 and 72 paragraph 2 letter a of the Employment Act
+of 13 March 1964686.
 Art. 7
 Amendment of
 legal relations
@@ -29469,12 +30240,11 @@ with the provisions hereof within one year; on expiry of this time limit,
 the provisions hereof apply to all contracts of employment.
 2 Occupational benefits schemes in existence when this Act comes into
 
-force665 must amend their articles of association or regulations by 1
+force687 must amend their articles of association or regulations by 1
 January 1977 at the latest taking account of the formal requirements of
 Articles 331 a, 331 b and 331c applicable to the amendment; from
 1 January 1977, these provisions apply to all occupational benefits
-schemes.666
-
+schemes.688
 Art. 8
 Commencement
 of the Act
@@ -29482,7 +30252,7 @@ of the Act
 The Federal Council shall determine the commencement date of this
 Act.
 
-Final Provisions on the Fourth Section of Title XIII.667
+Final Provisions on the Fourth Section of Title XIII.689
 Art. 1
 A. Transitional
 law
@@ -29492,18 +30262,18 @@ law
 418p, 418r and 418s apply immediately to agency contracts already in
 existence when the new law comes into force.
 2 In other respects, agency contracts already in existence when the new
+
 law comes into force must be amended in accordance with the new
+provisions within two years. After this time limit expires, the new law
+also applies to agency contracts entered into previously.
+683
 
-661
-
-662
-663
-664
-665
-666
-667
-
-426
+684
+685
+686
+687
+688
+689
 
 [AS 1962 1089, 1964 487 Art. 22 para. 2 No b, 1968 1025 Art. 35, 1969 310 No III, 1971
 751, 1978 50 570, 1985 1649, 1990 1882 Annex No 7, 1992 288 Annex No 22, 1993 2043
@@ -29518,23 +30288,23 @@ Amended by No I of the FA of 25. June 1976, in force since 1 Jan 1977
 Inserted by No II of the FA of 4 Feb. 1949, in force since 1 Jan 1950
 (AS 1949 I 802; BBl 1947 III 661).
 
-Federal Act on the Amendment of the Swiss Civil Code
+427
 
 220
 
-provisions within two years. After this time limit expires, the new law
-also applies to agency contracts entered into previously.
+Code of Obligations
+
 3 In the absence of an agreement to the contrary, on expiry of two
+
 years, the provisions this Section also apply to contracts already in
 existence when the new law comes into force relating to agents who
 act as such as a subsidiary occupation
-
 Art. 2
 B. Preferential
 payments on
 bankruptcy
 
-…668
+...690
 Art. 3
 
 C. Entry into
@@ -29542,7 +30312,7 @@ force
 
 The Federal Council determines the commencement date of this Act.
 
-Transitional provisions on Title XX669
+Transitional provisions on Title XX691
 1 The provisions of the new law apply to all contracts of surety entered
 
 into after this Act comes into force.
@@ -29551,8 +30321,10 @@ into after this Act comes into force.
 subject to the provisions of the new law only with regard to matters
 that arise subsequently and with following restrictions:
 
-668
-669
+690
+691
+
+428
 
 1.
 
@@ -29579,39 +30351,37 @@ arrears or at least three months from the commencement of this
 Act to give notice of the arrears in accordance with Article 505
 paragraph 1.
 
+5.
+
+Article 505 paragraph 2 applies only to bankruptcy proceedings commenced at least three months after this Act comes into
+
 The amendments may be consulted under AS 1949 I 802.
 Inserted by No II of the FA of 10 Dec 1941, in force since 1 July 1942
 (AS 58 279 644; BBl 1939 II 841).
 
-427
+Federal Act on the Amendment of the Swiss Civil Code
 
 220
 
-Code of Obligations
-
-5.
-
-Article 505 paragraph 2 applies only to bankruptcy proceedings commenced at least three months after this Act comes into
 force, and to debt restructuring moratoriums approved at least
 three months after this Act comes into force.
-
 6.
 
 The time limit mentioned in Article 509 paragraph 3 begins to
 run for contracts of surety under the old law when this Act
 comes into force.
 
-3 Articles 77–80 of the Customs Act of 18 March 2005670 are reserved.671
+3 Articles 77–80 of the Customs Act of 18 March 2005692 are reserved.693
 4 The Federal Council determines the commencement date of this Act.
 
 Final and Transitional Provisions on
-Titles XXIV-XXXIII672
+Titles XXIV-XXXIII694
 Art. 1
 A. Scope of
 application of
 the Final Title
 
-The provisions of the Final Title of the Civil Code673 also apply to this
+The provisions of the Final Title of the Civil Code695 also apply to this
 Act.
 
 B. Adaptation of
@@ -29627,47 +30397,46 @@ cooperatives that are entered in the commercial register when this Act
 comes into force, but which do not meet the statutory requirements,
 must amend their articles of association in accordance with the new
 provisions within five years.
+
 2 During this period, they are subject to the previous law where their
 
 articles of association are contrary to the new provisions.
-
 3 If the companies fail to comply with this provision, on expiry of the
 
 deadline, they must be declared dissolved ex officio by the commercial
 registrar.
-
 4 The Federal Council may extend the application of the old law in the
+
 case of insurance and credit cooperatives on a case-by-case basis. Any
 application in relation thereto must be filed within three years of this
 Act coming into force.
-
-670
-671
-
-SR 631.0
-Amended by Annex No 2 of the Customs Act of 18 March 2005, in force since 1 May
-2007 (AS 2007 1411; BBl 2004 567).
-672 Inserted by the Federal Act of 18 Dec 1936, in force since 1 July 1937
-(AS 53 185; BBl 1928 I 205, 1932 I 217).
-673 SR 210
-
-428
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
-
 Art. 3
 II. Welfare
 schemes
 
 Where companies limited by shares, partnerships limited by shares and
 cooperatives have prior to the entry into force of this Act clearly
-provided funds to establish and support welfare schemes for employees and for members, they must adapt these schemes within five years
-to the provisions of Articles 673674 and 862675.
-Art. 4676
-Art. 5
 
+692
+693
+
+SR 631.0
+Amended by Annex No 2 of the Customs Act of 18 March 2005, in force since 1 May
+2007 (AS 2007 1411; BBl 2004 567).
+694 Inserted by the Federal Act of 18 Dec 1936, in force since 1 July 1937
+(AS 53 185; BBl 1928 I 205, 1932 I 217).
+695 SR 210
+
+429
+
+220
+
+Code of Obligations
+
+provided funds to establish and support welfare schemes for employees and for members, they must adapt these schemes within five years
+to the provisions of Articles 673696 and 862697.
+Art. 4698
+Art. 5
 C. Balance sheet
 provisions
 I. Exception for
@@ -29679,12 +30448,11 @@ circumstances
 cumstances so require to enact provisions that permit deviations from
 the requirements relating to balance sheets laid down in this Act. Any
 resolution of the Federal Council to this effect must be published.
-
 2 If a Federal Council decree of this nature applies to the preparation of
 
 a balance sheet, this must be stated on the balance sheet.
-Art. 6677
-II. …
+Art. 6699
+II. ...
 
 Art. 7
 D. Conditions
@@ -29698,8 +30466,7 @@ to the conditions for liability of members.
 2 Cooperatives, whose members are personally liable for the obliga-
 
 tions of the cooperative only by virtue of Article 689 of the previous
-Code of Obligations678, remain subject to the provisions of the previous law for five years.
-
+Code of Obligations700, remain subject to the provisions of the previous law for five years.
 3 During this period, resolutions on the full or partial exclusion of
 
 personal liability or an express finding of liability may be passed in the
@@ -29709,28 +30476,30 @@ Art. 8
 E. Business
 names
 
-674
-675
-676
+1 Business names in existence when this Act comes into force that do
+
+not comply with its provisions may continue to be used unchanged for
+a further two years.
+
+2 If any change is made before the expiry of this deadline, the change
+
+must comply with the current law.
+696
+697
+698
 
 This Art. has now been reworded.
 This Art. has now been reworded.
 Repealed by Annex No 2 of the Mergers Act of 3 Oct. 2003, with effect from 1 July 2004
 (AS 2004 2617; BBl 2000 4337).
-677 Article no longer relevant.
-678 AS 27 317
+699 Article no longer relevant.
+700 AS 27 317
 
-429
+430
+
+Federal Act on the Amendment of the Swiss Civil Code
 
 220
-
-Code of Obligations
-
-1 Business names in existence when this Act comes into force that do
-not comply with its provisions may continue to be used unchanged for
-a further two years.
-2 If any change is made before the expiry of this deadline, the change
-must comply with the current law.
 
 Art. 9
 F. Securities
@@ -29765,6 +30534,7 @@ not fully paid up
 1 Bearer shares and interim certificates issued before this Act comes
 
 into force are not subject to Articles 683 and 688 paragraphs 1 and 3.
+
 2 The legal relationship between the subscriber to and acquirer of these
 
 shares is governed by the previous law.
@@ -29781,24 +30551,27 @@ Art. 13
 G. Community
 of creditors
 
-679
-680
-
-430
-
-The Ordinance of 20 February 1918679 relating to the community of
-bond creditors and the provisions of the supplementary Federal Council Decrees680 continue to apply to the cases to which they applied
+The Ordinance of 20 February 1918701 relating to the community of
+bond creditors and the provisions of the supplementary Federal Council Decrees702 continue to apply to the cases to which they applied
 previously.
+Art. 14703
+
+H. ...
+
+701
+702
+703
 
 [AS 34 231, 35 297, 36 623 893]
 [AS 51 673, 53 454, 57 1514, 58 934, 62 1088, 63 1342]
+Repealed by No I No c of the Annex to the IPLA of 18 Dec 1987, with effect from
+1 Jan 1989 (AS 1988 1776; BBl 1983 I 263).
 
-Federal Act on the Amendment of the Swiss Civil Code
+431
 
 220
 
-Art. 14681
-H. …
+Code of Obligations
 
 Art. 15
 J. Amendment of
@@ -29806,7 +30579,7 @@ the Debt
 Collection and
 Bankruptcy Act
 
-…682
+...704
 
 Art. 16
 K. Relationship
@@ -29815,14 +30588,14 @@ Act
 I. General
 reservation
 
-The provisions of the Banking Act of 8 November 1934683 are reserved.
+The provisions of the Banking Act of 8 November 1934705 are reserved.
 
 Art. 17
 II. Amendment
 of individual
 provisions
 
-…684
+...706
 Art. 18
 
 L. Repeal of
@@ -29832,7 +30605,7 @@ law
 On the entry into force of this Act, the federal private law provisions
 that are inconsistent herewith, and in particular, the Third Division of
 the Code of Obligations entitled "Commercial Enterprises, Securities
-and Business Names" (Federal Act of 14 June 1881685 on the Code of
+and Business Names" (Federal Act of 14 June 1881707 on the Code of
 Obligations, Art. 552–715 and 720–880) are repealed.
 Art. 19
 
@@ -29840,54 +30613,54 @@ M. Commencement of this Act
 
 1 This Act comes into force on 1 July 1937.
 2 Excepted from the foregoing is the Section on the community of
+
 bond creditors (Art. 1157–1182), the commencement date for which
-will be determined by the Federal Council.686
+will be determined by the Federal Council.708
+
 3 The Federal Council is responsible for the implementation of this
 
 Act.
 
-681
-682
-683
-684
-685
-686
+Final Provisions on the Twenty-Sixth Title709
+Art. 1
+A. Final Title of
+the Civil Code
+704
+705
+706
+707
+708
 
-Repealed by No I No c of the Annex to the IPLA of 18 Dec 1987, with effect from
-1 Jan 1989 (AS 1988 1776; BBl 1983 I 263).
+The Final Title of the Civil Code710 applies to this Act.
+
 The amendments may be consulted under AS 53 185.
 SR 952.0
 The amendments may be consulted under AS 53 185.
 [AS 5 635, 11 490; BS 2 784 Art. 103 para. 1. BS 2 3 Final Title Art. 60 para. 2]
 This section was brought into force in the version contained in the Federal Act of 1 April
 1949. For the original version of the text, see AS 53 185.
+709 Inserted by No III of the FA of 4 Oct. 1991, in force since 1 July 1992
+(AS 1992 733; BBl 1983 II 745).
+710 SR 210
 
-431
+432
+
+Federal Act on the Amendment of the Swiss Civil Code
 
 220
 
-Code of Obligations
-
-Final Provisions on the Twenty-Sixth Title687
-Art. 1
-A. Final Title of
-the Civil Code
-
-The Final Title of the Civil Code688 applies to this Act.
 Art. 2
-
 1 Companies limited by shares and partnerships limited by shares that
 B. Amendment
 in accordance
-are
-entered in the commercial register when this Act comes into force,
-with the new law
+with the new law are entered in the commercial register when this Act comes into force,
 I. In general
 but which do not comply with the new statutory provisions, must
 
 amend their articles of association to the new provisions within five
 years.
 2 Companies which, despite being publicly required to do so through
+
 repeated notice in the Swiss Official Gazette of Commerce and in the
 cantonal official gazettes, do not within five years amend the provisions of their articles of association governing minimum capital, the
 minimum contribution and the participation and dividend rights certificates, will be dissolved by the court at the request of the commercial
@@ -29897,6 +30670,7 @@ exempted from the amendment of the provision of their articles of
 association on minimum capital. Companies whose participation
 capital on 1 January 1985 was more than twice the share capital are
 exempted from having to amend the statutory limit.
+
 3 Other provisions of the articles of association that are incompatible
 
 with the new law remain in force until they are amended, but for five
@@ -29921,19 +30695,6 @@ sheet.
 mentioned in paragraph 1, adapted to Article 656f in the articles of
 association within five years, arrange for the required entries to be
 made in the commercial register and provide securities that are in
-
-687
-
-Inserted by No III of the FA of 4 Oct. 1991, in force since 1 July 1992
-(AS 1992 733; BBl 1983 II 745).
-688 SR 210
-
-432
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
-
 circulation and not designated as participation certificates with that
 designation.
 3 For securities other than those mentioned in paragraph 1 the new
@@ -29944,6 +30705,13 @@ must be designated in accordance with the new law and may no longer
 bear a nominal value. The articles of association must be amended
 accordingly. The right to convert them into participation certificates is
 reserved.
+
+433
+
+220
+
+Code of Obligations
+
 Art. 4
 2. Refusal to
 accept registered
@@ -29964,7 +30732,7 @@ voting rights
 Companies that retain shares with preferential voting rights with a
 nominal value of under ten francs, in application of Article 10 of the
 Final and Transitional provisions of the Federal Act of 18 December
-1936689 on the Revision of Titles 24–33 of the Code of Obligations, as
+1936711 on the Revision of Titles 24–33 of the Code of Obligations, as
 well as companies, where the nominal value the larger shares is more
 than ten times the nominal value of the smaller shares are not required
 to amend their articles of association in accordance with Article 693
@@ -29986,21 +30754,10 @@ Art. 7
 C. Amendment
 of federal
 legislation
-689
-690
 
-…690
-
-See above.
-The amendments may be consulted under AS 1992 733.
-
-433
-
-220
-
-Code of Obligations
-
+...712
 Art. 8
+
 D. Referendum
 
 This Act is subject to an optional referendum.
@@ -30008,16 +30765,28 @@ Art. 9
 
 E. Commencement
 
+711
+712
+
+434
+
 The Federal Council determines the commencement date.
 
-Final Provisions on the Second Section of Title XXXIV691
+See above.
+The amendments may be consulted under AS 1992 733.
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
+
+Final Provisions on the Second Section of Title XXXIV713
 1.
 
-…692
+...714
 
 2.
 
-…693
+...715
 
 3.
 
@@ -30036,29 +30805,28 @@ XXIV–XXXIII of the Code of Obligations apply.
 4.
 
 On commencement of this Act, contradictory provisions, and
-in particular the Ordinance of the Federal Council of 20 February 1918694 on the Community of Bond Creditors, are repealed.
+in particular the Ordinance of the Federal Council of 20 February 1918716 on the Community of Bond Creditors, are repealed.
 
 5.
 
 The Federal Council determines the commencement date of
 this Act.
 
-Table of Contents
-
-691
+713
 
 Inserted by No II of the FA of 1. April 1949, in force since 1 Jan 1950
 (AS 1949 I 791; BBl 1947 III 869).
-692 The amendments may be consulted under AS 1949 I 791.
-693 The amendments may be consulted under AS 1949 I 791.
-694 [AS 34 231, 35 297, 36 623 893]
+714 The amendments may be consulted under AS 1949 I 791.
+715 The amendments may be consulted under AS 1949 I 791.
+716 [AS 34 231, 35 297, 36 623 893]
 
-434
-
-Federal Act on the Amendment of the Swiss Civil Code
+435
 
 220
 
+Code of Obligations
+
+Table of Contents
 Division One: General Provisions
 Title One: Creation of Obligations
 Section One: Obligations arising by Contract
@@ -30107,7 +30875,8 @@ E. Terms of the contract
 I. Definition of terms
 II. Nullity
 III. Unfair advantage
-IV. Agreement to conclude a contract
+
+436
 
 Art. 11
 
@@ -30122,16 +30891,16 @@ Art. 18
 Art. 19
 Art. 20
 Art. 21
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+IV. Agreement to conclude a contract
+
+220
 Art. 22
 
 F. Defect in consent
 I. Error
-435
-
-220
-
-Code of Obligations
-
 1. Effect
 2. Cases of mistake
 3. Invoking error contrary to good faith
@@ -30186,7 +30955,6 @@ IV. Duty to inform
 V. Revocation
 1. Form and time limit
 2. Consequences
-Repealed
 
 Art. 40a
 Art. 40b
@@ -30196,26 +30964,24 @@ Art. 40e
 Art. 40f
 Art. 40g
 
+437
+
+220
+
+Code of Obligations
+
 Section Two: Obligations in Tort
 A. General principles
 I. Conditions of liability
-II. Determining the loss or damage
+II. Determining the damage
 III. Determining compensation
-436
-
-Art. 41
-Art. 42
-Art. 43
-
-Federal Act on the Amendment of the Swiss Civil Code
-
 IV. Grounds for reducing compensation
 V. Special cases
 1. Homicide and personal injury
 a. Damages for homicide
 b. Damages for personal injury
 c. Satisfaction
-2. …
+2. ...
 3. Injury to personality rights
 VI. Multiple liable parties
 1. In tort
@@ -30229,7 +30995,9 @@ D. Liability for animals
 I. Damages
 II. Seizure of animals
 
-220
+Art. 41
+Art. 42
+Art. 43
 Art. 44
 
 Art. 45
@@ -30251,8 +31019,8 @@ E. Liability of property owners
 I. Damages
 II. Safety measures
 
-F. Liability in respect of electronic signatures
-G. Time limits
+F. Liability in respect of cryptographic keys
+G. Prescription
 H. Liability of civil servants and public officials
 
 Art. 58
@@ -30273,22 +31041,23 @@ Art. 63
 
 B. Scope of restitution
 I. Obligations of the unjustly enriched party
+
+438
+
+Art. 64
+
+Federal Act on the Amendment of the Swiss Civil Code
+
 II. Rights in respect of expenditures
 
 C. Exclusion of restitution
-D. Time limits
+D. Prescription
 
-Art. 64
+220
 Art. 65
 
 Art. 66
 Art. 67
-
-437
-
-220
-
-Code of Obligations
 
 Title Two: Effect of Obligations
 Section One: Performance of Obligations
@@ -30352,16 +31121,15 @@ Art. 87
 Art. 88
 Art. 89
 Art. 90
+439
+
+220
+
+Code of Obligations
 
 E. Default of obligee
 I. Requirement
 II. Effect
-438
-
-Art. 91
-
-Federal Act on the Amendment of the Swiss Civil Code
-
 1. On obligations relating to objects
 a. Right to deposit object
 b. Right to sell
@@ -30370,7 +31138,7 @@ c. Right to take back the object
 
 F. Performance prevented for other reasons
 
-220
+Art. 91
 
 Art. 92
 Art. 93
@@ -30415,7 +31183,7 @@ A. Subrogation
 B. Guarantee of performance by third party
 C. Contracts conferring rights on third parties
 I. In general
-II. In the case of liability insurance
+440
 
 Art. 102
 Art. 103
@@ -30429,13 +31197,13 @@ Art. 109
 Art. 110
 Art. 111
 Art. 112
-Art. 113
 
-439
+Federal Act on the Amendment of the Swiss Civil Code
+
+II. In the case of liability insurance
 
 220
-
-Code of Obligations
+Art. 113
 
 Title Three: Extinction of Obligations
 A. Extinction of accessory rights
@@ -30474,30 +31242,29 @@ Art. 124
 Art. 125
 Art. 126
 
-G. Time limits
-I. Time limits
+G. Prescription
+I. Periods
 1. Ten years
 2. Five years
-3. Mandatory limitation periods
-4. Start of limitation period
+2a. Twenty years
+3. Mandatory prescriptive periods
+4. Start of prescriptive period
 a. In general
 b. For periodic obligations
-5. Computation of limitation periods
+5. Computation of prescriptive periods
 II. Effect on accessory claims
-III. Prevention and suspension of the limitation period
-IV. Interruption of limitation period
+III. Prevention and suspension of the prescriptive period
+IV. Interruption of prescriptive period
 1. Grounds for interruption
 2. Effect of interruption on co-obligors
-3. Start of new limitation period
+3. Start of new prescriptive period
 a. In the event of acknowledgment or judgment
 b. By action of the creditor
-V. …
-VI. Limitation of liens on chattels
-VII. Waiver of time limits
-440
+V. Prescription of the right of recourse
 
 Art. 127
 Art. 128
+Art. 128a
 Art. 129
 Art. 130
 Art. 131
@@ -30509,14 +31276,18 @@ Art. 136
 Art. 137
 Art. 138
 Art. 139
-Art. 140
-Art. 141
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-VIII. Assertion
+441
 
 220
+
+Code of Obligations
+
+VI. Prescription of a charge on chattels
+VII. Waiver of the prescription defence
+VIII. Application
+
+Art. 140
+Art. 141
 Art. 142
 
 Title Four: Special Relationships relating to
@@ -30529,7 +31300,7 @@ II. Relationship between creditor and debtor
 a. Liability of the debtors
 b. Objections by the debtors
 c. Action taken by individual debtors
-2. Extinction of the joint and seeral obligation
+2. Extinction of the joint and several obligation
 III. Relationship between joint and several debtors
 1. Participation
 2. Subrogation
@@ -30562,13 +31333,12 @@ III. Inadmissible conditions
 Section Three: Earnest Money, Forfeit Money, Salary
 Deductions and Contractual Penalties
 A. Earnest and forfeit money
-B. …
+B. ...
 C. Contractual penalty
 I. Rights of the creditor
 1. Relation between penalty and contractual performance
 2. Relation between penalty and damage
-3. Forfeiture of part payments
-II. Amount, nullity and reduction of the penalty
+442
 
 Art. 151
 Art. 152
@@ -30584,13 +31354,15 @@ Art. 159
 
 Art. 160
 Art. 161
-Art. 162
-Art. 163
-441
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+3. Forfeiture of part payments
+II. Amount, nullity and reduction of the penalty
 
 220
-
-Code of Obligations
+Art. 162
+Art. 163
 
 Title Five: Assignment of Claims and Assumption of
 Debt
@@ -30636,7 +31408,7 @@ III. Effect of change of debtor
 2. Objections
 IV. Failure of debt assumption contract
 V. Assignment of assets or a business with assets and liabilities
-VI. …
+VI. ...
 VII. In relation to division of estate and land purchase
 
 Art. 175
@@ -30649,16 +31421,16 @@ Art. 181
 Art. 182
 Art. 183
 
+443
+
+220
+
+Code of Obligations
+
 Division Two: Types of Contractual Relationship
 Title Six: Sale and Exchange
 Section One: General Provisions
 A. Rights and obligations of the parties in general
-442
-
-Art. 184
-
-Federal Act on the Amendment of the Swiss Civil Code
-
 B. Benefits and risks
 C. Reservation of cantonal law
 Section Two: The Chattel Sale
@@ -30691,15 +31463,9 @@ b. In livestock trading
 5. Intentional deceit
 6. Remote sale and purchase
 7. Types of action
-a. Rescission or reduction
-b. Substitute performance
-c. Rescission when the object is destroyed
-8. Rescission of the contract of sale
-a. In general
-b. For sales of batches or sets of objects
+444
 
-220
-
+Art. 184
 Art. 185
 Art. 186
 Art. 187
@@ -30723,19 +31489,23 @@ Art. 201
 Art. 202
 Art. 203
 Art. 204
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+a. Rescission or reduction
+b. Substitute performance
+c. Rescission when the object is destroyed
+8. Rescission of the contract of sale
+a. In general
+b. For sales of batches or sets of objects
+9. Prescription
+
+220
 Art. 205
 Art. 206
 Art. 207
 Art. 208
 Art. 209
-443
-
-220
-
-Code of Obligations
-
-9. Time limits
-
 Art. 210
 
 C. Obligations of the buyer
@@ -30746,6 +31516,9 @@ IV. Buyer in default
 1. Seller’s right of withdrawal
 2. Liability for and computation of damages
 
+Art. 211
+Art. 212
+Art. 213
 Art. 214
 Art. 215
 
@@ -30778,21 +31551,8 @@ B. Sale on approval or inspection
 I. Effect
 II. Inspection on the seller’s premises
 III. Inspection on the buyer’s premises
-Repealed
 
-C. …
-D. Auctions
-I. Conclusion of the purchase
-II. Avoidance
-III. Binding nature of bids at auction
-1. In general
-2. Immovable property
-
-444
-
-Art. 211
-Art. 212
-Art. 213
+C. ...
 
 Art. 217
 Art. 218
@@ -30806,13 +31566,19 @@ Art. 225
 Art. 226
 
 Art. 226a-228
-Art. 229
-Art. 230
-Art. 231
-Art. 232
 
-Federal Act on the Amendment of the Swiss Civil Code
+445
 
+220
+
+Code of Obligations
+
+D. Auctions
+I. Conclusion of the purchase
+II. Avoidance
+III. Binding nature of bids at auction
+1. In general
+2. Immovable property
 IV. Cash payment
 V. Warranty
 VI. Transfer of ownership
@@ -30822,7 +31588,10 @@ Section Five: The Contract of Exchange
 A. Reference to provisions governing purchase
 B. Warranty
 
-220
+Art. 229
+Art. 230
+Art. 231
+Art. 232
 Art. 233
 Art. 234
 Art. 235
@@ -30868,13 +31637,19 @@ Art. 248
 
 I. Claim for return of gift
 II. Revocation and invalidation of a promise to give
-III. Time limits and heirs’ right of action
+III. Prescription and heirs’ right of action
 IV. Death of the donor
+
+446
 
 Art. 249
 Art. 250
 Art. 251
 Art. 252
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
 
 Title Eight: The Lease
 Section One: General Provisions
@@ -30886,6 +31661,10 @@ II. Scope of application
 
 B. Tie-in transactions
 C. Duration
+D. Obligations of the landlord
+I. In general
+II. Duty of disclosure
+III. Charges and taxes
 
 Art. 253
 Art. 253a
@@ -30893,17 +31672,6 @@ Art. 253b
 
 Art. 254
 Art. 255
-445
-
-220
-
-Code of Obligations
-
-D. Obligations of the landlord
-I. In general
-II. Duty of disclosure
-III. Charges and taxes
-
 Art. 256
 Art. 256a
 Art. 256b
@@ -30933,10 +31701,6 @@ b. Exception
 3. Reduction of rent
 4. Damages
 5. Assumption of litigation
-6. Deposit of rent
-a. General principle
-b. Release of deposited rent
-c. Procedure
 
 Art. 257
 Art. 257a
@@ -30956,6 +31720,17 @@ Art. 259c
 Art. 259d
 Art. 259e
 Art. 259f
+447
+
+220
+
+Code of Obligations
+
+6. Deposit of rent
+a. General principle
+b. Release of deposited rent
+c. Procedure
+
 Art. 259g
 Art. 259h
 Art. 259i
@@ -30970,13 +31745,6 @@ Art. 260a
 J. Change of ownership
 I. Alienation of the object
 II. Conferral of limited rights in rem
-446
-
-Art. 261
-Art. 261a
-
-Federal Act on the Amendment of the Swiss Civil Code
-
 III. Entry under priority notice in the land register
 
 K. Sub-letting
@@ -31005,7 +31773,11 @@ a. Notice given by the tenant
 b. Notice given by the landlord
 3. Void notice
 
-220
+P. Return of the object
+448
+
+Art. 261
+Art. 261a
 Art. 261b
 
 Art. 262
@@ -31029,10 +31801,12 @@ Art. 266m
 Art. 266n
 Art. 266o
 
-P. Return of the object
+Federal Act on the Amendment of the Swiss Civil Code
+
 I. In general
 II. Inspection of object and notification of tenant or lessee
 
+220
 Art. 267
 Art. 267a
 
@@ -31049,17 +31823,8 @@ Section Two: Protection against Unfair Rents or other
 Unfair Claims by the Landlord in respect of Leases of
 Residential and Commercial Premises
 A. Unfair rent
-447
-
-220
-
-Code of Obligations
-
 I. General rule
 II. Exceptions
-
-Art. 269
-Art. 269a
 
 B. Index-linked rent
 C. Periodical rent increases
@@ -31076,6 +31841,9 @@ IV. Challenging periodical rent increases
 
 F. Continued validity of lease during challenge
 proceedings
+
+Art. 269
+Art. 269a
 
 Art. 269b
 Art. 269c
@@ -31105,34 +31873,33 @@ III. Length of extension
 IV. Continued validity of lease
 V. Notice given during extension
 
-C. Time limits and procedure
-D. Family residence
-E. Sub-letting
-F. Mandatory provisions
-
 Art. 272
 Art. 272a
 Art. 272b
 Art. 272c
 Art. 272d
+449
+
+220
+
+Code of Obligations
+
+C. Time limits and procedure
+D. Family residence
+E. Sub-letting
+F. Mandatory provisions
 
 Art. 273
 Art. 273a
 Art. 273b
 Art. 273c
 
-Section Four: …
+Section Four: ...
 Art. 274–274g
 
 Title Eightbis: The Usufructuary Lease
 A. Definition and scope of application
 I. Definition
-448
-
-Art. 275
-
-Federal Act on the Amendment of the Swiss Civil Code
-
 II. Scope of application
 1. Residential and commercial premises
 2. Agricultural lease
@@ -31143,8 +31910,7 @@ I. Hand-over of object
 II. Major repairs
 III. Charges and taxes
 
-220
-
+Art. 275
 Art. 276
 Art. 276a
 
@@ -31173,17 +31939,8 @@ II. By the lessee
 G. Change of ownership
 H. Sub-letting
 J. Transfer of usufructuary lease to a third party
-K. Early return of the object
-L. Set-off
-M. End of usufructuary lease
-I. Expiry of agreed duration
-II. Notice of termination and termination dates
-III. Extraordinary notice
-1. Good cause
-2. Bankruptcy of the lessee
-3. Death of the lessee
-IV. Required form of notice for residential and commercial
-premises
+
+450
 
 Art. 281
 Art. 282
@@ -31200,6 +31957,23 @@ Art. 289a
 Art. 290
 Art. 291
 Art. 292
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+K. Early return of the object
+L. Set-off
+M. End of usufructuary lease
+I. Expiry of agreed duration
+II. Notice of termination and termination dates
+III. Extraordinary notice
+1. Good cause
+2. Bankruptcy of the lessee
+3. Death of the lessee
+IV. Required form of notice for residential and commercial
+premises
+
+220
+
 Art. 293
 Art. 294
 Art. 295
@@ -31208,11 +31982,6 @@ Art. 297
 Art. 297a
 Art. 297b
 Art. 298
-449
-
-220
-
-Code of Obligations
 
 N. Return of the object
 I. In general
@@ -31265,20 +32034,23 @@ Art. 311
 
 Section Two: The Fixed-Term Loan
 A. Definition
-B. Effect
 
 Art. 312
+451
 
+220
+
+Code of Obligations
+
+B. Effect
 I. Interest
 1. Liability for interest
 2. Rules governing interest
-II. Limitation period for claims for delivery and acceptance
+II. Prescriptive period for claims for delivery and acceptance
 III. Insolvency of the borrower
 
 C. Goods in lieu of money
 D. Timing of repayment
-
-450
 
 Art. 313
 Art. 314
@@ -31287,10 +32059,6 @@ Art. 316
 
 Art. 317
 Art. 318
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
 
 Title Ten: The Employment Contract
 Section One: The Individual Employment Contract
@@ -31333,15 +32101,7 @@ III. Salary in the event work is not possible
 1. Failure by employer to accept performance
 2. Employee prevented from working
 a. General principle
-b. Exceptions
-IV. Assignment and pledge of salary claims
-V. Piece work
-1. Work allocation
-2. Piece work rates
-VI. Work tools, materials and expenses
-1. Work tools and materials
-2. Expenses
-a. In general
+452
 
 Art. 322
 Art. 322a
@@ -31353,18 +32113,18 @@ Art. 323a
 Art. 323b
 Art. 324
 Art. 324a
-Art. 324b
-Art. 325
-Art. 326
-Art. 326a
-Art. 327
-Art. 327a
-451
 
-220
+Federal Act on the Amendment of the Swiss Civil Code
 
-Code of Obligations
-
+b. Exceptions
+IV. Assignment and pledge of salary claims
+V. Piece work
+1. Work allocation
+2. Piece work rates
+VI. Work tools, materials and expenses
+1. Work tools and materials
+2. Expenses
+a. In general
 b. Motor vehicle
 c. Payment dates
 VII. Protection of the employee’s personality rights
@@ -31386,6 +32146,13 @@ IX. Other duties
 2. Reference
 3. Duty of information
 
+220
+Art. 324b
+Art. 325
+Art. 326
+Art. 326a
+Art. 327
+Art. 327a
 Art. 327b
 Art. 327c
 Art. 328
@@ -31413,8 +32180,6 @@ V. Promotion of home ownership
 2. Early withdrawal
 3. Restrictions if the benefits scheme has a cover deficit
 
-E. Right to inventions and designs
-
 Art. 331
 Art. 331a
 Art. 331b
@@ -31422,6 +32187,14 @@ Art. 331c
 Art. 331d
 Art. 331e
 Art. 331f
+
+453
+
+220
+
+Code of Obligations
+
+E. Right to inventions and designs
 
 Art. 332
 Art. 332a
@@ -31438,12 +32211,6 @@ Art. 333b
 G. End of the employment relationship
 I. Fixed-term employment relationship
 II. Open-ended employment relationship
-452
-
-Art. 334
-
-Federal Act on the Amendment of the Swiss Civil Code
-
 1. Notice in general
 2. Notice periods
 a. In general
@@ -31473,18 +32240,9 @@ a. For good cause
 b. Salary at risk
 2. Consequences
 a. Termination for good cause
-b. Termination without just cause
-c. Failure to take up post and departure without just cause
-V. Death of the employee or employer
-1. Death of the employee
-2. Death of the employer
-VI. Consequences of termination of the employment
-relationship
-1. Maturity of claims
-2. Return
-3. Severance allowance
+454
 
-220
+Art. 334
 Art. 335
 Art. 335a
 Art. 335b
@@ -31507,20 +32265,19 @@ Art. 336d
 Art. 337
 Art. 337a
 Art. 337b
-Art. 337c
-Art. 337d
-Art. 338
-Art. 338a
 
-Art. 339
-Art. 339a
+Federal Act on the Amendment of the Swiss Civil Code
 
-453
-
-220
-
-Code of Obligations
-
+b. Termination without just cause
+c. Failure to take up post and departure without just cause
+V. Death of the employee or employer
+1. Death of the employee
+2. Death of the employer
+VI. Consequences of termination of the employment
+relationship
+1. Maturity of claims
+2. Return
+3. Severance allowance
 a. Requirements
 b. Amount and due date
 c. Benefits in lieu of allowance
@@ -31529,10 +32286,18 @@ VII. Prohibition of competition
 2. Restrictions
 3. Consequences of infringement
 4. Extinction
-H. No right of waiver; time limits
-I. Reservation of public law and effects under civil law
-Repealed
 
+H. No right of waiver and prescription
+I. Reservation of public law and effects under civil law
+
+220
+Art. 337c
+Art. 337d
+Art. 338
+Art. 338a
+
+Art. 339
+Art. 339a
 Art. 339b
 Art. 339c
 Art. 339d
@@ -31540,6 +32305,7 @@ Art. 340
 Art. 340a
 Art. 340b
 Art. 340c
+
 Art. 341
 Art. 342
 Art. 343
@@ -31570,6 +32336,16 @@ I. Definition and conclusion
 1. Definition
 2. Conclusion and content
 II. Obligations and authority of the commercial traveller
+
+Art. 347
+Art. 347a
+
+455
+
+220
+
+Code of Obligations
+
 1. Special obligations
 2. Del credere
 3. Authority
@@ -31580,10 +32356,11 @@ a. In general
 b. Commission
 c. Prevention from travelling
 3. Expenses
-454
+4. Special lien
+IV. Termination
+1. In special circumstances
+2. Special consequences
 
-Art. 347
-Art. 347a
 Art. 348
 Art. 348a
 Art. 348b
@@ -31592,15 +32369,6 @@ Art. 349a
 Art. 349b
 Art. 349c
 Art. 349d
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-4. Special lien
-IV. Termination
-1. In special circumstances
-2. Special consequences
-
-220
 Art. 349e
 Art. 350
 Art. 350a
@@ -31640,16 +32408,23 @@ I. Definition, content, form and duration
 profession
 3. Accession
 4. Form and duration
+456
+
+Art. 356
+Art. 356a
+Art. 356b
+Art. 356c
+
+Federal Act on the Amendment of the Swiss Civil Code
+
 II. Effects
 1. On participating employers and employees
 2. On the contracting parties
 3. Joint enforcement
 III. Relationship to mandatory law
 
-Art. 356
-Art. 356a
-Art. 356b
-Art. 356c
+220
+
 Art. 357
 Art. 357a
 Art. 357b
@@ -31659,17 +32434,6 @@ B. The Standard Employment Contract
 I. Definition and content
 II. Competent authorities and procedure
 III. Effects
-
-Art. 359
-Art. 359a
-Art. 360
-
-455
-
-220
-
-Code of Obligations
-
 IV. Minimum wage
 1. Requirements
 2. Tripartite commissions
@@ -31678,6 +32442,9 @@ IV. Minimum wage
 5. Associations’ right of action
 6. Notification
 
+Art. 359
+Art. 359a
+Art. 360
 Art. 360a
 Art. 360b
 Art. 360c
@@ -31706,12 +32473,9 @@ a. Identification of defects
 b. Rights of the customer in the event of defects
 c. Customer’s liability
 d. Approval of the work
-e. Time limits
+e. Prescription
 II. Customer’s obligations
 1. Due date for payment
-2. Amount of payment
-a. Firm commitment
-b. By the value of the work
 
 Art. 363
 
@@ -31724,6 +32488,16 @@ Art. 369
 Art. 370
 Art. 371
 Art. 372
+457
+
+220
+
+Code of Obligations
+
+2. Amount of payment
+a. Firm commitment
+b. By the value of the work
+
 Art. 373
 Art. 374
 
@@ -31733,19 +32507,12 @@ II. Destruction of the work
 III. Withdrawal by the customer against indemnity
 IV. Impossibility of performance for reasons attributable to the
 customer
-456
+V. Death or incapacity of the contractor
 
 Art. 375
 Art. 376
 Art. 377
 Art. 378
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
-
-V. Death or incapacity of the contractor
-
 Art. 379
 
 Title Twelve: The Publishing Contract
@@ -31794,6 +32561,14 @@ A. Definition
 B. Conclusion of the contract
 C. Effects
 I. Scope of agency
+458
+
+Art. 394
+Art. 395
+Art. 396
+
+Federal Act on the Amendment of the Swiss Civil Code
+
 II. Obligations of the agent
 1. Compliance with instructions
 1bis. Duty to notify
@@ -31803,10 +32578,10 @@ b. In the event of delegation
 3. Account of agency
 4. Transfer of acquired rights
 III. Obligations of the principal
+IV. Liability of joint principals and agents
 
-Art. 394
-Art. 395
-Art. 396
+220
+
 Art. 397
 Art. 397a
 Art. 398
@@ -31814,14 +32589,6 @@ Art. 399
 Art. 400
 Art. 401
 Art. 402
-457
-
-220
-
-Code of Obligations
-
-IV. Liability of joint principals and agents
-
 Art. 403
 
 D. Termination
@@ -31839,7 +32606,7 @@ II. Duty to obtain a licence
 
 C. Form and content of the contract
 D. Entry into force, revocation, notice of termination
-E. …
+E. ...
 F. Information and data protection
 G. Reduction
 Section Two: The Letter of Credit and the Loan
@@ -31853,16 +32620,6 @@ IV. Borrower and principal
 
 Section Three: The Brokerage Contract
 A. Definition and form
-B. Broker’s fee
-I. When due
-II. Fixing the fee
-III. Forfeiture
-IV. …
-V. Excessive fees
-
-C. Reservation of cantonal law
-
-458
 
 Art. 404
 Art. 405
@@ -31885,6 +32642,21 @@ Art. 410
 Art. 411
 
 Art. 412
+459
+
+220
+
+Code of Obligations
+
+B. Broker’s fee
+I. When due
+II. Fixing the fee
+III. Forfeiture
+IV. ...
+V. Excessive fees
+
+C. Reservation of cantonal law
+
 Art. 413
 Art. 414
 Art. 415
@@ -31892,10 +32664,6 @@ Art. 416
 Art. 417
 
 Art. 418
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
 
 Section Four: The Commercial Agency Contract
 A. General
@@ -31948,6 +32716,7 @@ IV. Claims of the agent
 1. Commission
 2. Compensation for clientele
 V. Duty of restitution
+460
 
 Art. 418p
 Art. 418q
@@ -31956,6 +32725,10 @@ Art. 418s
 Art. 418t
 Art. 418u
 Art. 418v
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
 
 Title Fourteen: Agency without Authority
 A. Rights and obligations of the agent
@@ -31969,17 +32742,10 @@ Art. 421
 
 B. Position of the principal
 I. Agency in the principal’s best interests
-
-Art. 422
-459
-
-220
-
-Code of Obligations
-
 II. Business conducted in the agent’s interests
 III. Approval of agency activities
 
+Art. 422
 Art. 423
 Art. 424
 
@@ -32029,6 +32795,17 @@ B. Effects
 I. Obligations of the carrier
 1. Required information
 2. Packaging
+
+Art. 440
+
+Art. 441
+Art. 442
+461
+
+220
+
+Code of Obligations
+
 3. Power of disposal over freight
 II. Position of the carrier
 1. Treatment of freight
@@ -32037,31 +32814,24 @@ b. Sale
 c. Liability
 2. Liability of the carrier
 a. Loss or destruction of the goods
-460
-
-Art. 440
-
-Art. 441
-Art. 442
-Art. 443
-
-Art. 444
-Art. 445
-Art. 446
-Art. 447
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
-
 b. Delay, damage, partial destruction
 c. Liability for sub-contractors
 3. Duty of notification
 4. Lien
 5. Forfeiture of liability claims
 6. Procedure
-7. Time limits on actions for damages
+7. Prescription of actions for damages
 
+C. State-owned and licensed carriers
+D. Use of state transport facilities
+E. Liability of the forwarding agent
+
+Art. 443
+
+Art. 444
+Art. 445
+Art. 446
+Art. 447
 Art. 448
 Art. 449
 Art. 450
@@ -32069,10 +32839,6 @@ Art. 451
 Art. 452
 Art. 453
 Art. 454
-
-C. State-owned and licensed carriers
-D. Use of state transport facilities
-E. Liability of the forwarding agent
 
 Art. 455
 Art. 456
@@ -32087,7 +32853,7 @@ III. Restrictions
 IV. Withdrawal
 
 B. Other forms of commercial agency
-C. …
+C. ...
 D. Prohibition of competition
 E. Extinction of power of attorney and other forms of
 commercial agency
@@ -32108,14 +32874,19 @@ B. Effects
 I. Relations between principal and payee
 II. Obligations of the agent
 III. Duty to notify non-payment
-
-C. Revocation
-D. Payment instructions relating to securities
+462
 
 Art. 466
 Art. 467
 Art. 468
 Art. 469
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+C. Revocation
+D. Payment instructions relating to securities
+
+220
 
 Art. 470
 Art. 471
@@ -32125,16 +32896,6 @@ A. Bailment in general
 I. Definition
 II. Obligations of the bailor
 III. Obligations of the bailee
-
-Art. 472
-Art. 473
-
-461
-
-220
-
-Code of Obligations
-
 1. Prohibition of use
 2. Return
 a. Rights of the bailor
@@ -32152,6 +32913,8 @@ III. Intermingling of stored goods
 IV. Rights of the warehouse keeper
 V. Return of the goods
 
+Art. 472
+Art. 473
 Art. 474
 Art. 475
 Art. 476
@@ -32193,6 +32956,12 @@ Art. 494
 
 B. Substance
 I. Particularities of different types of surety
+463
+
+220
+
+Code of Obligations
+
 1. Simple surety
 2. Joint and several surety
 3. Co-surety
@@ -32201,18 +32970,6 @@ II. Common provisions
 1. Relationship between the surety and the creditor
 a. Scope of liability
 b. Reduction of liability by court order
-462
-
-Art. 495
-Art. 496
-Art. 497
-Art. 498
-
-Art. 499
-Art. 500
-
-Federal Act on the Amendment of the Swiss Civil Code
-
 c. Resort to the surety
 d. Defences
 e. Creditor’s duty of diligence and duty to release documents
@@ -32226,7 +32983,13 @@ b. Surety’s right of recourse
 aa. In general
 bb. Surety’s duty to notify
 
-220
+Art. 495
+Art. 496
+Art. 497
+Art. 498
+
+Art. 499
+Art. 500
 Art. 501
 Art. 502
 Art. 503
@@ -32258,19 +33021,25 @@ Art. 514
 Art. 515
 Art. 515a
 
-Title Twenty-Two: The Life Annuity Contract and the
-Lifetime Maintenance Agreement
-A. Life annuity
+Title Twenty-Two: Life Annuity and the Lifetime
+Maintenance Agreements
+A. Life annuity agreement
 I. Nature
 II. Formal requirement
 III. Rights of the annuitant
 1. Exercise of entitlement
-2. Assignment
-IV. Life annuities under the law governing insurance policies
+464
 
 Art. 516
 Art. 517
 Art. 518
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+2. Assignment
+IV. Life annuities under the law governing insurance policies
+
+220
 Art. 519
 Art. 520
 
@@ -32280,17 +33049,6 @@ II. Conclusion
 1. Form
 2. Security
 III. Content
-
-Art. 521
-Art. 522
-Art. 523
-Art. 524
-463
-
-220
-
-Code of Obligations
-
 IV. Challenge and reduction
 V. Termination
 1. Notice
@@ -32299,6 +33057,10 @@ V. Termination
 VI. Non-transferable claim, asserting claim in the event of
 bankruptcy and seizure
 
+Art. 521
+Art. 522
+Art. 523
+Art. 524
 Art. 525
 Art. 526
 Art. 527
@@ -32345,17 +33107,22 @@ II. Effects of representation
 Art. 543
 Art. 544
 
+465
+
+220
+
+Code of Obligations
+
 D. Dissolution
 I. Grounds for dissolution
 1. In general
 2. Partnership of indefinite duration
 II. Effect of dissolution on business management
-III. liquidation
+III. Liquidation
 1. Treatment of contributions
 2. Division of surplus and deficit
-3. liquidation method
-
-464
+3. Liquidation method
+IV. Liability towards third parties
 
 Art. 545
 Art. 546
@@ -32363,12 +33130,6 @@ Art. 547
 Art. 548
 Art. 549
 Art. 550
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-IV. Liability towards third parties
-
-220
 Art. 551
 
 Division Three: Commercial Enterprises and the
@@ -32396,7 +33157,8 @@ I. General principle
 II. Scope
 III. Withdrawal
 IV. Registered power of attorney and commercial agency
-V. Transactions and liability in tort
+
+466
 
 Art. 552
 Art. 553
@@ -32415,6 +33177,12 @@ Art. 563
 Art. 564
 Art. 565
 Art. 566
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+V. Transactions and liability in tort
+
+220
 Art. 567
 
 C. Position of creditors
@@ -32426,20 +33194,6 @@ partners
 
 D. Position of personal creditors of partners
 E. Set off
-
-Art. 568
-Art. 569
-Art. 570
-Art. 571
-
-Art. 572
-Art. 573
-465
-
-220
-
-Code of Obligations
-
 Section Four: Dissolution and Withdrawal
 A. In general
 B. Termination by personal creditors
@@ -32463,11 +33217,18 @@ II. Repayment of capital and distribution of surplus
 
 G. Deletion from the commercial register
 H. Archiving of ledgers and other documents
-Section Six: Time Limits
-A. Object and limitation period
+Section Six: Prescription
+A. Object and prescriptive period
 B. Special cases
 C. Interruption
 
+Art. 568
+Art. 569
+Art. 570
+Art. 571
+
+Art. 572
+Art. 573
 Art. 574
 Art. 575
 Art. 576
@@ -32491,10 +33252,13 @@ Art. 591
 Art. 592
 Art. 593
 
+467
+
+220
+
+Code of Obligations
+
 Title Twenty-Five: The Limited Partnership
-
-466
-
 Section One: Definition and Formation
 A. Commercial partnerships
 B. Non-commercial partnerships
@@ -32509,8 +33273,6 @@ II. Formal requirements
 Art. 596
 Art. 597
 
-Federal Act on the Amendment of the Swiss Civil Code
-
 Section Two: Relationship between Partners
 A. Freedom of contract, reference to general partnership
 B. Management of business
@@ -32524,7 +33286,7 @@ C. Liability of general partners
 D. Liability of limited partners
 I. Acting for the partnership
 II. Lack of registration
-III. …
+III. ...
 IV. Scope of liability
 V. Reduction of limited partner’s specific contribution
 VI. Creditors’ right of action
@@ -32538,8 +33300,6 @@ I. In general
 II. Insolvency of the partnership
 III. Procedure against general partners
 IV. Bankruptcy of limited partners
-
-220
 
 Art. 598
 Art. 599
@@ -32565,8 +33325,13 @@ Art. 616
 Art. 617
 Art. 618
 
-Section Four: Dissolution, Liquidation, Time Limits
+Section Four: Dissolution, Liquidation, Prescription
 Art. 619
+468
+
+220
+
+Federal Act on the Amendment of the Swiss Civil Code
 
 Title Twenty-Six: The Company Limited by Shares
 Section One: General Provisions
@@ -32576,12 +33341,6 @@ C. Shares
 
 Art. 620
 Art. 621
-
-467
-
-220
-
-Code of Obligations
 
 I. Types
 II. Splitting and consolidating shares
@@ -32620,7 +33379,6 @@ c. Subsequent contribution
 3. Verification of capital contributions
 a. Statutory report
 b. Audit confirmation
-Repealed
 
 Art. 629
 Art. 630
@@ -32645,27 +33403,26 @@ Art. 642
 H. Acquisition of legal personality
 I. Timing; entry conditions not satisfied
 II. Shares issued before entry
-III. Obligations contracted prior to entry
-Repealed
 
 Art. 643
 Art. 644
+469
+
+220
+
+Code of Obligations
+
+III. Obligations contracted prior to entry
+
 Art. 645
 Art. 646
 
 J. Amending the articles of association
 
 Art. 647
-
-Repealed
-
-K. Increase in the share capital
-468
-
 Art. 648–649
 
-Federal Act on the Amendment of the Swiss Civil Code
-
+K. Increase in the share capital
 I. Ordinary and authorised capital increase
 1. Ordinary capital increase
 2. Authorised capital increase
@@ -32673,7 +33430,7 @@ a. Basis in articles of association
 b. Amendment of the articles of association
 3. Common provisions
 a. Share subscription
-b. Issue prospectus
+b. ...
 c. Subscription right
 d. Making capital contributions
 e. Increase from equity capital
@@ -32697,10 +33454,9 @@ d. Entry in the commercial register
 7. Deletion
 III. Preference shares
 1. Requirements
-Repealed
 2. Status of preference shares
 
-220
+470
 
 Art. 650
 Art. 651
@@ -32728,34 +33484,30 @@ Art. 654
 Art. 655
 Art. 656
 
+220
+
+Federal Act on the Amendment of the Swiss Civil Code
+
 L. Participation certificates
 I. Definition; applicable provisions
 II. Participation and share capital
 III. Legal position of participation certificate holders
 1. In general
 2. Notice and resolutions of general meetings
-
-Art. 656a
-Art. 656b
-Art. 656c
-Art. 656d
-469
-
-220
-
-Code of Obligations
-
 3. Representation on the board of directors
 4. Pecuniary rights
 a. In general
 b. Subscription rights
 
-M. Dividend rights certificates
-Repealed
-
+Art. 656a
+Art. 656b
+Art. 656c
+Art. 656d
 Art. 656e
 Art. 656f
 Art. 656g
+
+M. Dividend rights certificates
 
 Art. 657
 Art. 658
@@ -32774,23 +33526,36 @@ A. Entitlement to a share of the profits and proceeds of
 liquidation
 I. In general
 II. Calculation method
-Repealed
 
 Art. 660
 Art. 661
-Art. 662–663b
+Art. 662
+Art. 662a
+Art. 663
+Art. 663a and 663b
 
 B. Annual report
 I. Additional information on companies with listed shares
 1. Remuneration
 2. Shareholdings
-Repealed
+
 II. Valuation, revaluation
 
 Art. 663bbis
 Art. 663c
-Art. 663d–669
+Art. 663d–663h
+Art. 664 and 665
+Art. 665a
+Art. 666 and 667
+Art. 668
+Art. 669
 Art. 670
+
+471
+
+220
+
+Code of Obligations
 
 C. Reserves
 I. Legal reserves
@@ -32815,19 +33580,14 @@ I. Dividends
 II. Interest before commencement of operations
 III. Shares of profits paid to board members
 
-E. Return of benefits
-470
-
 Art. 675
 Art. 676
 Art. 677
 
-Federal Act on the Amendment of the Swiss Civil Code
-
+E. Return of benefits
 I. In general
 II. Shares of profits paid to board members on insolvency
 
-220
 Art. 678
 Art. 679
 
@@ -32861,10 +33621,7 @@ b. Duty of notification
 c. Transfer of rights
 d. Time limit for refusal
 4. Share register
-a. Entry
-b. Deletion
-5. Registered shares not fully paid in
-III. Interim certificates
+472
 
 Art. 685
 Art. 685a
@@ -32874,6 +33631,16 @@ Art. 685d
 Art. 685e
 Art. 685f
 Art. 685g
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
+
+a. Entry
+b. Deletion
+5. Registered shares not fully paid in
+III. Interim certificates
+
 Art. 686
 Art. 686a
 Art. 687
@@ -32890,21 +33657,6 @@ c. Custodian as representative
 d. Disclosure
 4. Multiple beneficiaries
 II. Unauthorised participation
-
-Art. 689
-Art. 689a
-Art. 689b
-Art. 689c
-Art. 689d
-Art. 689e
-Art. 690
-Art. 691
-471
-
-220
-
-Code of Obligations
-
 III. Voting rights at general meetings of shareholders
 1. General principle
 2. Shares with privileged voting rights
@@ -32921,8 +33673,15 @@ V. Right to instigate a special audit
 5. Report
 6. Procedure and publication
 7. Costs
-Repealed
 
+Art. 689
+Art. 689a
+Art. 689b
+Art. 689c
+Art. 689d
+Art. 689e
+Art. 690
+Art. 691
 Art. 692
 Art. 693
 Art. 694
@@ -32944,12 +33703,20 @@ II. Notice of beneficial owner of shares
 III. Notice to a financial intermediary and obligation of the
 financial intermediary to provide information
 IV. Register
-V. Failure to comply with obligations to give notice
 
 Art. 697i
 Art. 697j
 Art. 697k
 Art. 697l
+
+473
+
+220
+
+Code of Obligations
+
+V. Failure to comply with obligations to give notice
+
 Art. 697m
 
 Section Three: Organisation of the Company Limited by
@@ -32966,7 +33733,11 @@ V. Resolutions and elections
 1. In general
 2. Important resolutions
 3. Conversion of bearer shares into registered shares
-472
+VI. Dismissal of the board of directors and the auditors
+VII. Challenging resolutions of the general meeting
+1. Right of action and grounds
+2. Procedure
+VIII. Nullity
 
 Art. 698
 Art. 699
@@ -32977,16 +33748,6 @@ Art. 702a
 Art. 703
 Art. 704
 Art. 704a
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-VI. Dismissal of the board of directors and the auditors
-VII. Challenging resolutions of the general meeting
-1. Right of action and grounds
-2. Procedure
-VIII. Nullity
-
-220
 Art. 705
 Art. 706
 Art. 706a
@@ -32995,10 +33756,9 @@ Art. 706b
 B. The Board of Directors
 I. In general
 1. Eligibility
-2. …
+2. ...
 3. Representation of shareholder classes and groups
 4. Term of office
-Repealed
 II. Organisation
 1. Chairman and secretary
 2. Resolutions
@@ -33010,19 +33770,7 @@ III. Duties
 2. Non-transferable duties
 3. Delegation of business management
 IV. Duty of care and loyalty
-V. Representation
-1. In general
-2. Scope and restriction
-3. Contracts between the company and its representative
-3. Signatures
-4. Registration
-5. Registered attorneys and commercial agents
-VI. Directors’ and officers’ liability
-Repealed
-VII. Capital loss and overindebtedness
-1. Duty to notify
-2. Commencement or stay of insolvency proceedings
-VIII. Dismissal and suspension
+474
 
 Art. 707
 Art. 708
@@ -33038,6 +33786,24 @@ Art. 716
 Art. 716a
 Art. 716b
 Art. 717
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+V. Representation
+1. In general
+2. Scope and restriction
+3. Contracts between the company and its representative
+3. Signatures
+4. Registration
+5. Registered attorneys and commercial agents
+VI. Directors’ and officers’ liability
+VII. Capital loss and overindebtedness
+1. Duty to notify
+2. Commencement or stay of insolvency proceedings
+VIII. Dismissal and suspension
+
+220
+
 Art. 718
 Art. 718a
 Art. 718b
@@ -33052,12 +33818,6 @@ Art. 726
 
 C. The External Auditors
 I. Audit requirement
-473
-
-220
-
-Code of Obligations
-
 1. Ordinary audit
 2. Limited audit
 II. Requirements for the auditor
@@ -33081,7 +33841,6 @@ V. Common provisions
 3. Information and confidentiality
 4. Documentation and safekeeping of documents
 5. Approval of the accounts and allocation of profits
-6. Special provisions
 
 Art. 727
 Art. 727a
@@ -33100,6 +33859,14 @@ Art. 730a
 Art. 730b
 Art. 730c
 Art. 731
+475
+
+220
+
+Code of Obligations
+
+6. Special provisions
+
 Art. 731a
 
 D. Defects in the Organisation of the Company
@@ -33122,18 +33889,10 @@ Section Five: Dissolution of a Company Limited by Shares
 A. Dissolution in general
 I. Grounds
 II. Notification for entry in the commercial register
-
-474
+III. Consequences
 
 Art. 736
 Art. 737
-
-220
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-III. Consequences
-
 Art. 738
 
 B. Dissolution with liquidation
@@ -33161,7 +33920,7 @@ Art. 746
 Art. 747
 
 C. Dissolution without liquidation
-I. …
+I. ...
 II. Takeover by a public sector corporation
 
 Art. 748─750
@@ -33169,15 +33928,21 @@ Art. 751
 
 Section Six: Liability
 A. Liability
-I. For the issue prospectus
+I. ...
 II. Founder members’ liability
 III. Liability for administration, business management and
 liquidation
-IV. Auditors’ liability
+476
 
 Art. 752
 Art. 753
 Art. 754
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+IV. Auditors’ liability
+
+220
 Art. 755
 
 B. Damage to the company
@@ -33186,8 +33951,7 @@ II. Claims in insolvency
 III. Effect of the resolution of release
 
 C. Joint and several liability and recourse
-D. Time limits
-Repealed
+Prescription
 
 Art. 756
 Art. 757
@@ -33203,12 +33967,6 @@ Art. 762
 Section Eight: Exclusion of Application of the Code to
 Public-Sector Entities
 Art. 763
-
-475
-
-220
-
-Code of Obligations
 
 Title Twenty-Seven: The Partnership limited by
 Shares
@@ -33245,14 +34003,22 @@ C. Capital contributions
 D. Profit sharing certificates
 E. Company members
 F. Articles of association
-I. Content prescribed by law
-II. Conditional requirements as to content
 
 Art. 772
 Art. 773
 Art. 774
 Art. 774a
 Art. 775
+
+477
+
+220
+
+Code of Obligations
+
+I. Content prescribed by law
+II. Conditional requirements as to content
+
 Art. 776
 Art. 776a
 
@@ -33275,9 +34041,6 @@ Art. 778
 Art. 778a
 
 J. Acquisition of legal personality
-
-476
-
 I. Time; Failure to meet requirements
 II. Obligations entered into before registration
 
@@ -33285,17 +34048,11 @@ Art. 779
 Art. 779a
 
 K. Amendment of the articles of association
-
-Art. 780
-
-Federal Act on the Amendment of the Swiss Civil Code
-
 L. Increase in the nominal capital
 M. Reduction of the nominal capital
 N. Acquisition of own capital contributions
 
-220
-
+Art. 780
 Art. 781
 Art. 782
 Art. 783
@@ -33320,15 +34077,7 @@ V. Common property
 
 B. Payment of capital contributions
 C. Liability the company members
-D. Additional financial and material contributions
-I. Additional financial contributions
-1. Principle and amount
-2. Call for additional financial contributions
-3. Repayment
-4. Reduction
-5. Continuation
-II. Further material contributions
-III. Retrospective introduction
+478
 
 Art. 784
 
@@ -33347,6 +34096,20 @@ Art. 792
 Art. 793
 Art. 794
 
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
+
+D. Additional financial and material contributions
+I. Additional financial contributions
+1. Principle and amount
+2. Call for additional financial contributions
+3. Repayment
+4. Reduction
+5. Continuation
+II. Further material contributions
+III. Retrospective introduction
+
 Art. 795
 Art. 795a
 Art. 795b
@@ -33362,6 +34125,10 @@ III. Shares of profits
 
 F. Preferential capital contributions
 G. Refund of payments
+H. Reserves
+J. Notification of the annual report
+K. Right to information and to inspect documents
+L. Duty of loyalty and prohibition of competition
 
 Art. 798
 Art. 798a
@@ -33369,17 +34136,6 @@ Art. 798b
 
 Art. 799
 Art. 800
-477
-
-220
-
-Code of Obligations
-
-H. Reserves
-J. Notification of the annual report
-K. Right to information and to inspect documents
-L. Duty of loyalty and prohibition of competition
-
 Art. 801
 Art. 801a
 Art. 802
@@ -33414,6 +34170,16 @@ Art. 808c
 B. Management and representation
 I. designation the managing director and organisation
 II. Duties of the managing directors
+
+Art. 809
+Art. 810
+
+479
+
+220
+
+Code of Obligations
+
 III. Approval by the members' general meeting
 IV. Duty of care and of loyalty; prohibition of competition
 V. Equal treatment
@@ -33427,8 +34193,6 @@ C. Auditor
 D. Defects in the organisation the company
 E. Loss of capital and overindebtedness
 
-Art. 809
-Art. 810
 Art. 811
 Art. 812
 Art. 813
@@ -33446,14 +34210,8 @@ A. Dissolution
 I. Grounds
 II. Consequences
 
-478
-
 Art. 821
 Art. 821a
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
 
 B. Resignation of company members
 I. Resignation
@@ -33488,6 +34246,17 @@ I. Requirements
 2. Number of members
 II. Articles of association
 1. Content prescribed by law
+480
+
+Art. 828
+Art. 829
+
+Art. 830
+Art. 831
+Art. 832
+
+Federal Act on the Amendment of the Swiss Civil Code
+
 2. Further provisions
 III. Constituent assembly
 IV. Entry in the commercial register
@@ -33501,12 +34270,7 @@ A. General principle
 B. Declaration of accession
 C. In connection with an insurance policy
 
-Art. 828
-Art. 829
-
-Art. 830
-Art. 831
-Art. 832
+220
 Art. 833
 Art. 834
 Art. 835
@@ -33521,18 +34285,11 @@ Art. 841
 Section Three: Loss of Membership
 A. Departure
 I. Freedom to leave
-
-Art. 842
-479
-
-220
-
-Code of Obligations
-
 II. Restriction of departure
 III. Notice and timing of departure
 IV. Exercise in bankruptcy and attachment
 
+Art. 842
 Art. 843
 Art. 844
 Art. 845
@@ -33560,15 +34317,7 @@ II. Control by the members
 1. Disclosure of the balance sheet
 2. Release of information
 III. Rights to share the net profit
-1. …
-2. Profit distribution principles
-3. Duty to form and accumulate a reserve fund
-4. Net profit at credit cooperatives
-5. Welfare funds
-6. Further allocations to reserves
-IV. Entitlement to settlement
-1. Under the articles of association
-2. By law
+1. ...
 
 Art. 849
 Art. 850
@@ -33581,6 +34330,21 @@ Art. 855
 Art. 856
 Art. 857
 Art. 858
+481
+
+220
+
+Code of Obligations
+
+2. Profit distribution principles
+3. Duty to form and accumulate a reserve fund
+4. Net profit at credit cooperatives
+5. Welfare funds
+6. Further allocations to reserves
+IV. Entitlement to settlement
+1. Under the articles of association
+2. By law
+
 Art. 859
 Art. 860
 Art. 861
@@ -33596,16 +34360,6 @@ III. Liability
 1. Of the cooperative
 2. Of the members
 a. Unlimited liability
-
-480
-
-Art. 866
-Art. 867
-Art. 868
-Art. 869
-
-Federal Act on the Amendment of the Swiss Civil Code
-
 b. Limited liability
 c. Liability to make additional contributions
 d. Inadmissible restrictions
@@ -33615,9 +34369,12 @@ g. Liability of new members
 h. Liability after departure or dissolution
 i. Notification of accessions and departures for entry in the
 commercial register
-k. Limitation periods for liability
+k. Prescriptive periods for liability
 
-220
+Art. 866
+Art. 867
+Art. 868
+Art. 869
 Art. 870
 Art. 871
 Art. 872
@@ -33641,12 +34398,7 @@ IV. Voting rights
 V. Representation
 VI. Exclusion of voting rights
 VII. Resolutions
-1. In general
-2. Increase of members’ obligations
-VIII. Dismissal of the directors and the auditor
-IX. Challenging resolutions of the general assembly
-X. Assembly of delegates
-XI. Exceptions for insurance cooperatives
+482
 
 Art. 879
 Art. 880
@@ -33657,6 +34409,18 @@ Art. 884
 Art. 885
 Art. 886
 Art. 887
+
+220
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+1. In general
+2. Increase of members’ obligations
+VIII. Dismissal of the directors and the auditor
+IX. Challenging resolutions of the general assembly
+X. Assembly of delegates
+XI. Exceptions for insurance cooperatives
+
 Art. 888
 Art. 889
 Art. 890
@@ -33667,25 +34431,12 @@ Art. 893
 B. Directors
 I. Eligibility
 1. Membership
-2….
+2....
 II. Term of office
 III. Administrative committees
 IV. Business management and representation
 1. Delegation
 2. Scope and restriction
-
-Art. 894
-Art. 895
-Art. 896
-Art. 897
-Art. 898
-Art. 899
-481
-
-220
-
-Code of Obligations
-
 3. Contracts between the cooperative and its representatives
 4. Signatures
 5. Entry
@@ -33695,6 +34446,12 @@ V. Duties
 VI. Return of payments to members
 VII. Dismissal and suspension
 
+Art. 894
+Art. 895
+Art. 896
+Art. 897
+Art. 898
+Art. 899
 Art. 899a
 Art. 900
 Art. 901
@@ -33707,11 +34464,10 @@ C. Auditor
 I. In general
 II. Verification of the membership list
 
+D. Defects in organisation
+
 Art. 906
 Art. 907
-
-D. Defects in organisation
-Repealed
 
 Art. 908
 Art. 909 and 910
@@ -33720,7 +34476,7 @@ Section Six: Dissolution of the Cooperative
 A. Grounds for dissolution
 B. Notification for entry in the commercial register
 C. Liquidation, distribution of assets
-D. …
+D. ...
 E. Takeover by a public sector corporation
 
 Art. 911
@@ -33731,17 +34487,18 @@ Art. 915
 
 Section Seven: Liability
 A. Liability to the cooperative
-B. Liability to the cooperative, members and creditors
-C. Joint and several liability and recourse
-D. Time limits
-E. Liability in credit and insurance cooperatives
 
 Art. 916
-Art. 917
-Art. 918
-Art. 919
-Art. 920
+483
 
+220
+
+Code of Obligations
+
+B. Liability to the cooperative, members and creditors
+C. Joint and several liability and recourse
+D. Prescription
+E. Liability in credit and insurance cooperatives
 Section Eight: Cooperative Unions
 A. Requirements
 B. Organisation
@@ -33750,6 +34507,10 @@ II. Board of directors
 III. Monitoring, challenge
 IV. Exclusion of new obligations
 
+Art. 917
+Art. 918
+Art. 919
+Art. 920
 Art. 921
 Art. 922
 Art. 923
@@ -33758,12 +34519,6 @@ Art. 925
 
 Section Nine: Involvement of Public Sector Corporations
 Art. 926
-
-482
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
 
 Division Four: The Commercial Register, Business
 Names and Commercial Accounting
@@ -33795,6 +34550,22 @@ IV. Entry in the commercial register
 4. Business Identification number
 V. Changes
 VI. Deletion
+
+484
+
+Art. 931a
+Art. 932
+Art. 933
+Art. 934
+Art. 935
+Art. 936
+Art. 936a
+Art. 937
+
+220
+
+Federal Act on the Amendment of the Swiss Civil Code
+
 1. Duty to delete
 2. Ex officio deletion
 3. Executive officers and powers of representation
@@ -33807,14 +34578,11 @@ IX. Failure to comply with provisions
 1. Liability for losses
 2. Administrative fines
 
-Art. 931a
-Art. 932
-Art. 933
-Art. 934
-Art. 935
-Art. 936
-Art. 936a
-Art. 937
+Articles from the revised Title Thirty that are already in
+force
+C. Central databases
+D. OASI number and personal number
+
 Art. 938
 Art. 938a
 Art. 938b
@@ -33825,34 +34593,29 @@ Art. 941a
 Art. 942
 Art. 943
 
+Art. 928b
+Art. 928c
+
 Title Thirty-One: Business Names
 A. General principles of business name composition
 I. General provisions
 II. Names of sole proprietorships
-
-Art. 944
-
-483
-
-220
-
-Code of Obligations
-
 1. Essential content
 2. Exclusivity of the registered business name
-III. Company names
-Repealed
-Repealed
-1. Composition of the business name
-2. Exclusivity of the registered business name
-IV. Branch offices
-V. …
-VI. Change of name
 
+Art. 944
 Art. 945
 Art. 946
 Art. 947 and 948
 Art. 949
+
+III. Company names
+1. Composition of the business name
+2. Exclusivity of the registered business name
+IV. Branch offices
+V. ...
+VI. Change of name
+
 Art. 950
 Art. 951
 Art. 952
@@ -33861,13 +34624,19 @@ Art. 954
 
 B. Obligation to use business and other names
 C. Monitoring
-D. Reservation of others provisions of federal law
+D. Reservation of other provisions of federal law
 E. Protection of business names
 
 Art. 954a
 Art. 955
-Art. 995a
+Art. 955a
 Art. 956
+
+485
+
+220
+
+Code of Obligations
 
 Title Thirty-Two: Commercial Accounting and
 Financial Reporting
@@ -33906,18 +34675,6 @@ II. Minimum structure
 
 B. Profit and loss account; minimum structure
 C. Notes to the accounts
-484
-
-Art. 959
-Art. 959a
-
-Art. 959b
-Art. 959c
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
-
 D. Valuation
 I. Principles
 II. Assets
@@ -33927,6 +34684,11 @@ II. Assets
 4. Capital assets
 III. Liabilities
 
+Art. 959
+Art. 959a
+
+Art. 959b
+Art. 959c
 Art. 960
 Art. 960a
 Art. 960b
@@ -33936,15 +34698,22 @@ Art. 960e
 
 Section Three: Financial Report for Larger Undertakings
 A. Additional requirements for the annual report
+Art. 961
 B. Additional information in the notes to the annual
 accounts
+Art. 961a
 C. Cash flow statement
+Art. 961b
 D. Management report
+Art. 961c
+486
+
+Federal Act on the Amendment of the Swiss Civil Code
+
 E. Simplification due to consolidated accounts
 
-Art. 961a
-Art. 961b
-Art. 961c
+220
+
 Art. 961d
 
 Section Four: Financial Statements in accordance with
@@ -33963,9 +34732,6 @@ C. Recognised financial reporting standards
 Art. 963
 Art. 963a
 Art. 963b
-
-Art. 961
-
 Art. 964
 
 Division Five: Negotiable Securities
@@ -33975,23 +34741,16 @@ Section One: General Provisions
 A. Definition of negotiable security
 B. Obligation under the security
 C. Transfer of the security
-I. General form
-II. Endorsement
-1. Form
 
 Art. 965
 Art. 966
-Art. 967
-Art. 968
-485
 
-220
-
-Code of Obligations
-
+I. General form
+II. Endorsement
+1. Form
 2. Effect
 
-Art. 969
+Art. 967
 
 D. Conversion
 E. Cancellation
@@ -34005,6 +34764,9 @@ F. Special provisions
 I. Collective custody of negotiable securities
 II. Global certificate
 III. Uncertificated securities
+
+Art. 968
+Art. 969
 
 Art. 971
 Art. 972
@@ -34025,6 +34787,11 @@ II. With qualified bearer securities
 
 Art. 975
 Art. 976
+487
+
+220
+
+Code of Obligations
 
 C. Cancellation
 
@@ -34071,12 +34838,6 @@ Section Four: Bills and Notes
 A. Capacity to incur Liability as a party to a Bill
 Art. 990
 
-486
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
-
 B. The Bill of Exchange
 I. Drawing and Formal Requirements of Bills of
 Exchange
@@ -34090,6 +34851,22 @@ Exchange
 8. Unauthorised signature
 9. Liability of the drawer
 10. Blank bill
+
+488
+
+Art. 991
+Art. 992
+Art. 993
+Art. 994
+Art. 995
+Art. 996
+Art. 997
+Art. 998
+Art. 999
+Art. 1000
+
+Federal Act on the Amendment of the Swiss Civil Code
+
 II. Endorsement
 1. Transferability
 2. Requirements
@@ -34111,17 +34888,12 @@ III. Acceptance
 5. Form of acceptance
 6. Restrictions on acceptance
 7. Domiciliate and bill domicile
+8. Effect of acceptance
+a. In general
+b. In the case of deletion
 
-Art. 991
-Art. 992
-Art. 993
-Art. 994
-Art. 995
-Art. 996
-Art. 997
-Art. 998
-Art. 999
-Art. 1000
+220
+
 Art. 1001
 Art. 1002
 Art. 1003
@@ -34140,15 +34912,8 @@ Art. 1014
 Art. 1015
 Art. 1016
 Art. 1017
-487
-
-220
-
-Code of Obligations
-
-8. Effect of acceptance
-a. In general
-b. In the case of deletion
+Art. 1018
+Art. 1019
 
 IV. Bill Guarantees
 1. Bill guarantor
@@ -34171,6 +34936,11 @@ Art. 1024
 Art. 1025
 Art. 1026
 Art. 1027
+489
+
+220
+
+Code of Obligations
 
 VI. Payment
 1. Presentation for payment
@@ -34178,13 +34948,6 @@ VI. Payment
 3. Payment before and at maturity
 4. Payment in foreign currency
 5. Deposit
-
-Art. 1028
-Art. 1029
-Art. 1030
-Art. 1031
-Art. 1032
-
 VII. Recourse in the event of Non-Acceptance and
 Non-Payment
 1. Recourse of the holder
@@ -34201,10 +34964,18 @@ h. Defective protest
 3. Notification
 4. Waiver of protest
 5. Joint and several liability of the parties
-488
+6. Nature of recourse
+a. By the holder
+b. By the party honouring the bill
+c. Right to take possession of bill, protest and receipt
+d. In respect of partial acceptance
+e. Re-exchange bill
 
-Art. 1018
-Art. 1019
+Art. 1028
+Art. 1029
+Art. 1030
+Art. 1031
+Art. 1032
 
 Art. 1033
 Art. 1034
@@ -34219,18 +34990,6 @@ Art. 1041
 Art. 1042
 Art. 1043
 Art. 1044
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
-
-6. Nature of recourse
-a. By the holder
-b. By the party honouring the bill
-c. Right to take possession of bill, protest and receipt
-d. In respect of partial acceptance
-e. Re-exchange bill
-
 Art. 1045
 Art. 1046
 Art. 1047
@@ -34251,13 +35010,20 @@ Art. 1053
 
 IX. Act of Honour
 1. General provisions
+490
+
+Art. 1054
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
+
 2. Acceptance for honour
 a. Requirements, position of the holder
 b. Form
 c. Liability of the acceptor for honour, effect on right of
 recourse
 
-Art. 1054
 Art. 1055
 Art. 1056
 Art. 1057
@@ -34296,14 +35062,9 @@ Art. 1067
 
 XI. Amendments to the Bill of Exchange
 Art. 1068
-489
 
-220
-
-Code of Obligations
-
-XII. Time Limits
-1. Limitation periods
+XII. Prescription
+1. Prescriptive periods
 2. Interruption
 a. Grounds
 b. Effects
@@ -34327,6 +35088,12 @@ Art. 1074
 Art. 1075
 Art. 1076
 Art. 1077
+
+491
+
+220
+
+Code of Obligations
 
 4. Effect
 a. If the bill is presented
@@ -34373,15 +35140,6 @@ a. In general
 b. Partial acceptance and part payment
 c. Payment
 d. Claims for unjust enrichment
-490
-
-Art. 1090
-Art. 1091
-Art. 1092
-Art. 1093
-
-Federal Act on the Amendment of the Swiss Civil Code
-
 e. Devolution of cover
 f. Annulment
 
@@ -34391,7 +35149,10 @@ C. The Promissory Note
 3. Reference to bill of exchange
 4. Liability of the maker; presentation for sight
 
-220
+Art. 1090
+Art. 1091
+Art. 1092
+Art. 1093
 Art. 1094
 Art. 1095
 
@@ -34405,15 +35166,22 @@ I. Issue and Formal Requirements of Cheques
 1. Requirements
 2. Required content lacking
 3. Capacity to act as drawee
+492
+
+Art. 1100
+Art. 1101
+Art. 1102
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
+
 4. Cover requirement
 5. Exclusion of acceptance
 6. Designation of payee
 7. Interest comment
 8. Paying agents, domiciled cheques
 
-Art. 1100
-Art. 1101
-Art. 1102
 Art. 1103
 Art. 1104
 Art. 1105
@@ -34444,21 +35212,16 @@ IV. Presentation and Payment
 3. Computation by the old method
 4. Delivery to clearing house
 5. Revocation
-a. In general
 
 Art. 1115
 Art. 1116
 Art. 1117
 Art. 1118
-Art. 1119
-491
 
-220
-
-Code of Obligations
-
+a. In general
 b. Death, incapacity, bankruptcy
 
+Art. 1119
 Art. 1120
 
 6. Verification of endorsements
@@ -34480,6 +35243,16 @@ Art. 1124
 a. In general
 b. Bearer’s rights in the event of insolvency, suspension of
 payments, compulsory execution
+
+Art. 1125
+Art. 1126
+
+493
+
+220
+
+Code of Obligations
+
 c. Bearer’s rights in the event of refusal of account credit or
 settlement
 
@@ -34489,8 +35262,6 @@ VI. Recourse for Non-Payment
 3. Object of recourse
 4. Exceptions in the case of force majeure
 
-Art. 1125
-Art. 1126
 Art. 1127
 
 Art. 1128
@@ -34504,7 +35275,7 @@ Art. 1132
 VIII. Duplicates of a Cheque
 Art. 1133
 
-IX. Time Limits
+IX. Prescription
 Art. 1134
 
 X. General Provisions
@@ -34524,18 +35295,12 @@ XI. Applicable Jurisdiction
 2. Form and time limits for declarations on cheques
 3. Effect of cheque declarations
 a. Law of the place of issue
-492
+b. Law of the place of payment
+c. Law of domicile
 
 Art. 1138
 Art. 1139
 Art. 1040
-
-Federal Act on the Amendment of the Swiss Civil Code
-
-b. Law of the place of payment
-c. Law of domicile
-
-220
 Art. 1141
 Art. 1142
 
@@ -34545,14 +35310,20 @@ Art. 1143
 XIII. Reservation of Specific Law
 Art. 1144
 
-Section Six: Bill-like Securities and Other Instruments to
-Order
+Section Six: Bill-like Securities and Other Instruments
+to Order
 A. In general
 I. Requirements
 II. Defences of the obligor
 
+494
+
 Art. 1145
 Art. 1146
+
+Federal Act on the Amendment of the Swiss Civil Code
+
+220
 
 B. Bill-like securities
 I. Payment instructions to order
@@ -34580,8 +35351,7 @@ Art. 1154
 Art. 1155
 
 Title Thirty-Four: Bonds
-Section One: Obligation to publish a Prospectus when
-issuing Bonds
+Section One: ...
 Art. 1156
 
 Section Two: Community of Bond Creditors
@@ -34591,22 +35361,15 @@ I. Appointment
 II. Powers
 1. In general
 2. Monitoring of the borrower
-3. In the case of bonds secured by pledge
+3. In the case of bonds secured by a charge
+III. Lapse of authority
+IV. Costs
 
 Art. 1157
 Art. 1158
 Art. 1159
 Art. 1160
 Art. 1161
-493
-
-220
-
-Code of Obligations
-
-III. Lapse of authority
-IV. Costs
-
 Art. 1162
 Art. 1163
 
@@ -34628,6 +35391,12 @@ Art. 1168
 Art. 1169
 
 D. Resolutions of the community of creditors
+495
+
+220
+
+Code of Obligations
+
 I. Encroachment on creditors’ rights
 1. Admissibility and required majority
 a. In the case of only one community of creditors
@@ -34669,21 +35438,15 @@ companies
 
 F. Mandatory law
 
-494
-
 Art. 1183
 Art. 1184
 Art. 1185
 
 Art. 1186
 
-Federal Act on the Amendment of the Swiss Civil Code
-
-220
-
-Transitional Provisions of the Federal Act of
-30 March 1911
-Final Provisions on the Amendment of 23 March 1962
+Transitional Provisions to the Federal Act of 30 March
+1911
+Final Provisions to the Amendment of 23 March 1962
 A. Preferential payments on bankruptcy
 B. Unfair competition
 C. Transitional law
@@ -34694,10 +35457,17 @@ Art. 2
 Art. 3
 Art. 4
 
-Transitional Provisions on the Amendment of
+Transitional Provisions to the Amendment of
 16 December 2005
 A. General rule
 B. Deadline for amendments
+496
+
+Art. 1
+Art. 2
+
+Federal Act on the Amendment of the Swiss Civil Code
+
 C. Payment of contributions
 D. Participation certificates and dividend rights
 certificates
@@ -34711,8 +35481,8 @@ K. Cancellation of shares and capital contributions in the
 event of restructuring
 L. Exclusivity of registered business names
 
-Art. 1
-Art. 2
+220
+
 Art. 3
 Art. 4
 Art. 5
@@ -34723,8 +35493,8 @@ Art. 9
 Art. 10
 Art. 11
 
-Transitional Provision to the Amendment of
-17 June 2011
+Transitional Provision to the Amendment of 17 June
+2011
 Transitional Provision to the Amendment of
 23 December 2011
 A. General rule
@@ -34736,33 +35506,54 @@ Art. 2
 Transitional Provisions to the Amendment of
 12 December 2014
 A. General rule
-
-Art. 1
-495
-
-220
-
-Code of Obligations
-
 B. Adapting articles of association and regulations
 C. Obligations to give notice
 
+Art. 1
 Art. 2
 Art. 3
 
 Transitional Provisions to the Amendment of
-15 September 2014
+25 September 2015
 A. General rule
-B. Amendments of registered business names
+B. Amendment of registered business names
 C. Exclusivity of the registered business name
 
 Art. 1
 Art. 2
 Art. 3
 
-Final Provisions on Title Eight and Title Eightbis
-Repealed
+Transitional provisions to the Amendment of 21 June
+2019
+A. General provisions
+B. Reporting exceptions to the commercial register office
 
+Art. 1
+Art. 2
+497
+
+220
+
+Code of Obligations
+
+C. Companies without listed equity securities with bearer
+shares not organised as intermediated securities
+1. Scope of application
+2. Conversion of bearer shares into registered shares
+3. Amendment to the articles of association and entry in the
+commercial register
+4. Updating of the share register and suspension of rights
+5. Retrospective notice
+6. Permanent loss of shareholder status
+
+Art. 3
+Art. 4
+Art. 5
+Art. 6
+Art. 7
+Art. 8
+
+Final Provisions on Title Eight and Title Eightbis
 Art. 1
 Art. 2–4
 Art. 5
@@ -34787,7 +35578,7 @@ Art. 6
 Art. 7
 Art. 8
 
-Final Provisions on the Fourth Section of Title XIII
+Final Provisions on the Fourth Section of Title XIII.
 A. Transitional law
 B. Preferential payments on bankruptcy
 C. Entry into force
@@ -34802,8 +35593,7 @@ Titles XXIV-XXXIII
 A. Scope of application of the Final Title
 B. Adaptation of existing companies to the new law
 I. In general
-
-496
+498
 
 Art. 1
 Art. 2
@@ -34811,7 +35601,6 @@ Art. 2
 Federal Act on the Amendment of the Swiss Civil Code
 
 II. Welfare schemes
-Repealed
 
 220
 Art. 3
@@ -34819,7 +35608,7 @@ Art. 4
 
 C. Balance sheet provisions
 I. Exception for extraordinary circumstances
-II. …
+II. ...
 
 D. Conditions for liability of members
 E. Business names
@@ -34831,7 +35620,7 @@ II. Shares
 III. Bills of exchange and cheques
 
 G. Community of creditors
-H. …
+H. ...
 J. Amendment of the Debt Collection and Bankruptcy Act
 K. Relationship to the Banking Act
 I. General reservation
@@ -34887,11 +35676,11 @@ Art. 7
 Art. 8
 Art. 9
 
-Final Provisions on the Second Section of Title XXXIV.
-497
+Final Provisions on the Second Section of Title XXXIV
+499
 
 220
 
-498
+500
 
 Code of Obligations
