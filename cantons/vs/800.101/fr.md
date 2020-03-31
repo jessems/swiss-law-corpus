@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "800.101"
 title: "Verordnung über die Zusammensetzung des Spital Wallis"
 lang: "fr"
-version: "2017-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/800.101/versions/1113/show_as_json"
+version: "2020-04-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/800.101/versions/2730/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19671"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance<br>sur la composition de l'Hôpital du Valais
 
-du 17.02.2016 (état 01.01.2017)
+du 17.02.2016 (état 01.04.2020)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -30,7 +30,7 @@ ordonne:
 <sup>1</sup> L'Hôpital du Valais est composé:
 
 - a) du centre hospitalier du Haut-Valais, composé des sites hospitaliers de Brigue et Viège;
-- b) du centre hospitalier du Valais romand, composé des sites hospitaliers de Sierre, Montana (Centre valaisan de pneumologie), Sion, Martigny, Saint-Maurice (Clinique de Saint-Amé) et Monthey (Malévoz);
+- b) \* du centre hospitalier du Valais romand, composé des sites hospitaliers de Sierre, Sion, Martigny, Saint-Maurice (Clinique de Saint-Amé) et Monthey (Malévoz);
 - c) de l'Institut central des hôpitaux valaisans, dont les activités déléguées demeurent sous l'autorité du département.
 
 ###### Art. 2 Dispositions finales
@@ -48,9 +48,11 @@ RCV BO/Abl. 24/2016, 42/2016
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 17.02.2016 | 01.01.2017 | Acte législatif | première version | BO/Abl. 24/2016, 42/2016 |
+| 18.09.2019 | 01.04.2020 | Art. 1 al. 1, b) | modifié | RO/AGS 2020-093, 2020-094 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 17.02.2016 | 01.01.2017 | première version | BO/Abl. 24/2016, 42/2016 |
+| Art. 1 al. 1, b) | 18.09.2019 | 01.04.2020 | modifié | RO/AGS 2020-093, 2020-094 |
