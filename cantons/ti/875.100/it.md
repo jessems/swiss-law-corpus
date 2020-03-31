@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "875.100"
 title: "Legge sull’integrazione sociale e professionale degli invalidi"
 lang: "it"
-version: "2014-02-01"
-source: "https://www.lexfind.ch/tolv/104799/it"
+version: "2020-04-01"
+source: "https://www.lexfind.ch/tolv/185572/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20075"
 format: "pdf"
 ---
@@ -17,8 +17,7 @@ sull’integrazione sociale e professionale degli invalidi
 IL GRAN CONSIGLIO
 DELLA REPUBBLICA E CANTONE TICINO
 richiamate:
-la Legge federale sulle istituzioni che promuovono l’integrazione degli invalidi del 6 ottobre
-2006;
+la Legge federale sulle istituzioni che promuovono l’integrazione degli invalidi del 6 ottobre 2006;
 la Legge federale sull’eliminazione di svantaggi nei confronti dei disabili del 13 dicembre 2002;
 la Legge sulla pedagogia speciale del 15 dicembre 2011;1
 visto il messaggio del 25 gennaio 1979 n. 2357 del Consiglio di Stato,
@@ -51,20 +50,20 @@ sostenere.
 sottopone almeno ogni 4 anni al Consiglio di Stato per l’approvazione. La pianificazione approvata
 viene trasmessa per informazione al Gran Consiglio.
 Definizione
-
+a) Invalido6
 Ingresso modificato dalla L 15.12.2011; in vigore dal 1.8.2012 - BU 2012, 263; precedente modifica: BU
 2007, 710.
 2 Cpv. modificato dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 710.
-3 Cpv. modificato dalla L 15.12.2011; in vigore dal 1.8.2012 - BU 2012, 263; precedenti modifiche: BU
-2005, 457; BU 2007, 710.
+3 Cpv. modificato dalla L 15.12.2011; in vigore dal 1.8.2012 - BU 2012, 263; precedenti modifiche: BU 2005,
+457; BU 2007, 710.
 4 Art. modificato dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 710.
 5 Art. introdotto dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 710.
+6 Nota marginale modificata dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 710.
 1
 
 1
 
 875.100
-a) Invalido6
 1È considerato invalido secondo questa legge chi permanentemente o in modo
 Art. 37
 presumibilmente duraturo, per impedimento congenito, sopravvenuto o di origine traumatica, si trovi
@@ -72,14 +71,15 @@ in condizioni fisiche, mentali o psichiche menomate e tali da pregiudicare la pr
 particolare: capacità di guadagno, svolgimento delle attività di vita quotidiane, relazioni sociali,
 spostamenti, formazione e perfezionamento.
 2Possono beneficiare delle prestazioni della Legge, gli invalidi residenti nel Cantone.
+
 b) Istituti per invalidi
 Art. 3a8 Sono considerati istituti per invalidi i laboratori, i centri diurni, gli appartamenti protetti, le
 case, altre strutture ad uso sociale e collettivo, destinati ad ospitare invalidi.
 c) Servizi di integrazione
 Art. 3b9 Sono servizi di integrazione sociale e professionale quelli organizzati da enti (enti di
-integrazione), che offrono segnatamente le prestazioni seguenti: consulenza e assistenza agli
-invalidi, ai loro famigliari ed enti; corsi e iniziative destinati a sviluppare le attitudini degli invalidi;
-formazione; altre attività e progetti.
+integrazione), che offrono segnatamente le prestazioni seguenti: consulenza e assistenza agli invalidi,
+ai loro famigliari ed enti; corsi e iniziative destinati a sviluppare le attitudini degli invalidi; formazione;
+altre attività e progetti.
 Autorizzazione d’esercizio ad istituti per invalidi
 Art. 3c10 1Per l’avvio e la gestione di istituti per invalidi è necessaria l’autorizzazione dal
 Dipartimento competente.
@@ -108,30 +108,34 @@ necessaria per la domanda di riconoscimento.
 venissero a mancare i presupposti stabiliti dalla legge.
 5Contro le decisioni del Dipartimento è dato ricorso al Consiglio di Stato.
 6Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo.
-
-Nota marginale modificata dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 710.
+Postulato generale
+Art. 4
+L’integrazione secondo questa legge deve svilupparsi e tradursi:
 Art. modificato dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 710.
-8 Art. modificato dalla L 15.12.2011; in vigore dal 1.8.2012 - BU 2012, 263; precedente modifica: BU 2007,
+Art. modificato dalla L 15.12.2011; in vigore dal 1.8.2012 - BU 2012, 263; precedente modifica: BU 2007,
 710.
 9 Art. introdotto dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 710.
 10 Art. introdotto dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 710.
 11 Art. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 31; precedente modifica: BU 2007,
 710.
-6
 7
+8
 
 2
 
 875.100
-Postulato generale
-Art. 4
-L’integrazione secondo questa legge deve svilupparsi e tradursi:
-a) nel rispetto della dignità e della personalità dell’invalido;
-b) nell’impegno in un’azione permanente di terapia, d’educazione e di socializzazione;
-c) nella possibilità di svolgere lavoro creativo e non alienante;
-d) nella garanzia di un’equa remunerazione e di previdenze sociali adeguate.
+a)
+b)
+c)
+d)
+
+nel rispetto della dignità e della personalità dell’invalido;
+nell’impegno in un’azione permanente di terapia, d’educazione e di socializzazione;
+nella possibilità di svolgere lavoro creativo e non alienante;
+nella garanzia di un’equa remunerazione e di previdenze sociali adeguate.
 Capitolo II
 Centro cantonale d’accertamento e di formazione professionale e sociale12
+
 Funzioni
 Art. 513
 Il Centro cantonale d’accertamento e di formazione professionale e sociale (in seguito:
@@ -156,8 +160,8 @@ Art. 718
 Sono considerati provvedimenti generali di integrazione sociale e professionale degli
 invalidi:
 a) la costruzione, la ricostruzione, l’ampliamento, l’ammodernamento di istituti per invalidi;
-b) l’acquisto o la locazione di edifici, stabilimenti, appartamenti e locali adattabili a istituti per
-invalidi, nonché l’acquisto di attrezzature di base;
+b) l’acquisto o la locazione di edifici, stabilimenti, appartamenti e locali adattabili a istituti per invalidi,
+nonché l’acquisto di attrezzature di base;
 c) l’acquisto di altre attrezzature e dell’arredamento per l’abitazione, l’occupazione e la ricreazione
 degli istituti specificati sub a) e b);
 d) il finanziamento delle spese d’esercizio degli istituti specificati sub a) e b);
@@ -167,14 +171,15 @@ b) per gli enti di integrazione
 Art. 7a19 Sono considerati provvedimenti generali di integrazione sociale e professionale degli
 invalidi l’istituzione e il finanziamento di servizi d’integrazione promossi da enti riconosciuti.
 Provvedimenti particolari
+
 Titolo modificato dal DL 11.10.2004; in vigore dal 3.12.2004 - BU 2004, 411.
 Art. modificato dal DL 11.10.2004; in vigore dal 3.12.2004 - BU 2004, 411.
 14 Cpv. modificato dal DL 11.10.2004; in vigore dal 3.12.2004 - BU 2004, 411.
 15 Cpv. modificato dal DL 11.10.2004; in vigore dal 3.12.2004 - BU 2004, 411.
 16 Cpv. modificato dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 710.
 17 Nota marginale modificata dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 710.
-18 Art. modificato dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 710; precedenti modifiche: BU
-1999, 32; BU 2001, 259.
+18 Art. modificato dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 710; precedenti modifiche: BU 1999,
+32; BU 2001, 259.
 19 Art. introdotto dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 710.
 12
 13
@@ -185,8 +190,8 @@ Art. modificato dal DL 11.10.2004; in vigore dal 3.12.2004 - BU 2004, 411.
 1Sono considerati provvedimenti particolari d’integrazione sociale e professionale degli
 Art. 820
 invalidi:
-a) l’assunzione dei costi supplementari derivanti dalla creazione di possibilità di occupazione
-presso aziende, uffici, economie domestiche individuali o collettive ecc.;
+a) l’assunzione dei costi supplementari derivanti dalla creazione di possibilità di occupazione presso
+aziende, uffici, economie domestiche individuali o collettive ecc.;
 b) l’assunzione dei costi supplementari derivanti da soluzioni d’abitazione, di sostegno e di
 ricreazione;
 c) la partecipazione finanziaria agli oneri derivanti da collocamenti di invalidi in istituti riconosciuti
@@ -196,8 +201,8 @@ da altri cantoni.
 Collaborazione degli enti pubblici
 Art. 9
 Nella gestione degli enti pubblici devono essere favorite l’integrazione e le attività
-professionali degli invalidi, segnatamente mediante l’assunzione di persone invalide e
-l’assegnazione di commesse a centri e laboratori per invalidi.
+professionali degli invalidi, segnatamente mediante l’assunzione di persone invalide e l’assegnazione
+di commesse a centri e laboratori per invalidi.
 Collaborazione degli enti sussidiati
 1La concessione di sussidi e aiuti cantonali e comunali, l’appalto di opere pubbliche e le
 Art. 10
@@ -205,8 +210,8 @@ delibere di forniture allo Stato possono essere subordinate all’impegno dell�
 modalità da stabilire caso per caso, ad assumere persone invalide al beneficio di provvedimenti di
 reintegrazione sociale o professionale in virtù di questa legge.
 2L’obbligo di assumere persone invalide può essere invece assolto mediante l’impegno
-dell’assegnatario ad affidare l’esecuzione di lavori o di fasi del processo produttivo a centri e
-laboratori per invalidi.
+dell’assegnatario ad affidare l’esecuzione di lavori o di fasi del processo produttivo a centri e laboratori
+per invalidi.
 Scelta dei provvedimenti
 1Nella scelta dei provvedimenti deve essere data la precedenza a quelli che più
 Art. 11
@@ -230,14 +235,13 @@ b) per l’esercizio e l’acquisto
 di arredamento, attrezzature e simili;
 aa) principio24
 
-Art. modificato dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 710; precedente modifica: BU
-1999, 33.
+20 Art. modificato dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 710; precedente modifica: BU 1999,
+33.
 21 Cpv. modificato dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 710.
 22 Nota marginale modificata dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 710.
-23 Art. modificato dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 710; precedente modifica: BU
-2001, 259.
+23 Art. modificato dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 710; precedente modifica: BU 2001,
+259.
 24 Nota marginale modificata dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 259.
-20
 
 4
 
@@ -252,14 +256,14 @@ ba) determinazione del contributo globale
 Art. 13a27 1Nel calcolare il contributo globale il Consiglio di Stato tiene in particolare conto delle
 seguenti entrate:
 a) rette e tariffe praticate nei confronti degli ospiti secondo l’art. 18;
-b) le prestazioni assicurative particolari (oltre alle rendite) previste dalle leggi sull’AVS, sull’AI e
-sulle PC;
+b) le prestazioni assicurative particolari (oltre alle rendite) previste dalle leggi sull’AVS, sull’AI e sulle
+PC;
 c) altre partecipazioni derivanti da accordi con assicurazioni malattia o infortunio;
 d) i redditi del patrimonio dell’istituto per invalidi come pure una quota parte delle elargizioni o
 donazioni di enti pubblici o privati.
 2Per quanto riguarda le spese computate il Consiglio di Stato può riconoscere, tenuto conto della
-capacità finanziaria del beneficiario, gli interessi e gli ammortamenti ipotecari effettivamente versati
-a terzi, nei limiti stabiliti dal Regolamento.
+capacità finanziaria del beneficiario, gli interessi e gli ammortamenti ipotecari effettivamente versati a
+terzi, nei limiti stabiliti dal Regolamento.
 Art. 14
 
 …28
@@ -280,8 +284,8 @@ stabilito a preventivo, sino ad un massimo del 75% delle spese riconosciute.
 2Per i provvedimenti di cui all’art. 8 lett. c) il sussidio viene concesso tenuto conto del costo del
 collocamento unitamente alla partecipazione del beneficiario.
 Diritto ai sussidi
-Art. 15b33 1L’erogazione dei sussidi di cui agli art. 12, 13 e 14a è subordinata al riconoscimento
-giusta l’art. 3d.
+Art. 15b33 1L’erogazione dei sussidi di cui agli art. 12, 13 e 14a è subordinata al riconoscimento giusta
+l’art. 3d.
 2Per gli istituti di nuova creazione i sussidi di cui all’art. 12 sono subordinati ad una decisione di
 riconoscimento preliminare da parte del Dipartimento competente.
 3L’erogazione dei sussidi di cui all’art. 15a, è subordinata ad una verifica della copertura del
@@ -293,8 +297,8 @@ Art. modificato dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 259; precede
 28 Art. abrogato dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 710; precedenti modifiche: BU 1999,
 32; BU 2001, 259; BU 2005, 354.
 29 Nota marginale modificata dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 710.
-30 Art. modificato dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 710; precedenti modifiche: BU
-2001, 259; BU 2005, 354.
+30 Art. modificato dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 710; precedenti modifiche: BU 2001,
+259; BU 2005, 354.
 31 Art. abrogato dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 710.
 32 Art. introdotto dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 710.
 33 Art. introdotto dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 710.
@@ -303,16 +307,22 @@ Art. modificato dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 259; precede
 5
 
 875.100
+5La sottoscrizione di un contratto di prestazione, nella misura in cui i rapporti di impiego non sono
+disciplinati da normative di diritto pubblico, è subordinata alla verifica del rispetto delle condizioni di
+lavoro usuali del settore da comprovare tramite l’attestazione di adesione a un contratto collettivo di
+lavoro (CCL) o, nel caso in cui l’istituto non ne avesse sottoscritto uno, la certificazione emanata dalla
+commissione paritetica del settore che, come da mandato conferito dal Consiglio di Stato, attesti la
+conformità dei contratti individuali.34
 
-Istanze di sussidio34
-Art. 1635 1…36
-2…37
+Istanze di sussidio35
+Art. 1636 1…37
+2…38
 3Il regolamento d’applicazione della legge stabilisce i modi di presentazione delle istanze di sussidio
 e la documentazione necessaria.
-4…38
+4…39
 Verifiche economiche, quantitative
-e qualitative dei provvedimenti sussidiati39
-Art. 1740 1Le informazioni di tipo economico, quantitativo e qualitativo relative ai provvedimenti
+e qualitative dei provvedimenti sussidiati40
+Art. 1741 1Le informazioni di tipo economico, quantitativo e qualitativo relative ai provvedimenti
 erogati in base a questa Legge devono essere sottoposti all’approvazione del Dipartimento
 competente.
 2Il Dipartimento può ordinare le opportune verifiche, ispezioni e revisioni e dare le istruzioni
@@ -321,7 +331,7 @@ Approvazione di tariffe e rette
 Art. 18
 Gli istituti ed i servizi beneficiari di sussidi a’ termini degli articoli precedenti soggiacciono
 all’obbligo dell’approvazione preventiva di tariffe e rette da parte del Dipartimento.
-Restituzione dei sussidi41
+Restituzione dei sussidi42
 1Il Consiglio di Stato, entro 20 anni dalla concessione, ordina la restituzione dei sussidi,
 Art. 19
 dedotto il 5% per ogni anno d’esercizio:
@@ -329,15 +339,34 @@ a) quando il sussidio sia stato usato per uno scopo diverso da quello per cui fu
 b) quando il beneficiario non si attenga alle disposizioni di questa legge e delle relative norme
 d’applicazione ed alle condizioni specifiche stabilite in funzione della loro esecuzione;
 c) quando le strutture o le attrezzature sussidiate siano destinate ad altro scopo o alienate;
-d) quando il sussidio sia stato ottenuto con motivazione infondata, inveritiera o con
-documentazione falsa.
-2…42
+d) quando il sussidio sia stato ottenuto con motivazione infondata, inveritiera o con documentazione
+falsa.
+2…43
 3È riservata l’azione penale.
 Ipoteca legale
-Art. 2043 1A garanzia della restituzione dei sussidi alle spese di investimento è istituita un’ipoteca
+Art. 2044 1A garanzia della restituzione dei sussidi alle spese di investimento è istituita un’ipoteca
 legale che richiede per la sua validità l’iscrizione nel registro fondiario.
 2L’ipoteca ha una durata di 20 anni dal momento della concessione del sussidio e il suo grado è
 determinato dalla data dell’iscrizione.
+
+Cpv. introdotto dalla L 9.12.2019; in vigore dal 1.4.2020 - BU 2020, 107.
+Nota marginale modificata dal DL 4.11.2013; in vigore dal 1.2.2014 - BU 2014, 14; precedenti modifiche:
+BU 2007, 710; BU 2009, 31.
+36 Art. modificato dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 710.
+37 Cpv. abrogato dal DL 4.11.2013; in vigore dal 1.2.2014 - BU 2014, 14.
+38 Cpv. abrogato dal DL 4.11.2013; in vigore dal 1.2.2014 - BU 2014, 14.
+39 Cpv. abrogato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 31.
+40 Nota marginale modificata dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 710.
+41 Art. modificato dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 710.
+42 Nota marginale modificata dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 31.
+43 Cpv. abrogato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 31.
+44 Art. modificato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 473.
+34
+35
+
+6
+
+875.100
 Capitolo V
 Organizzazione, vigilanza
 Autorità competenti:
@@ -345,35 +374,12 @@ a) Consiglio di Stato
 1Il Consiglio di Stato esercita la vigilanza sull’integrazione sociale e professionale degli
 Art. 21
 invalidi.
-Nota marginale modificata dal DL 4.11.2013; in vigore dal 1.2.2014 - BU 2014, 14; precedenti modifiche:
-BU 2007, 710; BU 2009, 31.
-35 Art. modificato dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 710.
-36 Cpv. abrogato dal DL 4.11.2013; in vigore dal 1.2.2014 - BU 2014, 14.
-37 Cpv. abrogato dal DL 4.11.2013; in vigore dal 1.2.2014 - BU 2014, 14.
-38 Cpv. abrogato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 31.
-39 Nota marginale modificata dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 710.
-40 Art. modificato dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 710.
-41 Nota marginale modificata dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 31.
-42 Cpv. abrogato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 31.
-43 Art. modificato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 473.
-34
-
-6
-
-875.100
 2Esso è in particolare competente a:
-
-a)
-b)
-c)
-d)
-
-stabilire le norme d’applicazione della legge;
-…
-designare il Dipartimento competente;
-applicare la Legge federale sulle istituzioni che promuovono l’integrazione degli invalidi del 6
-ottobre 2006.44
-
+a) stabilire le norme d’applicazione della legge;
+b) …
+c) designare il Dipartimento competente;
+d) applicare la Legge federale sulle istituzioni che promuovono l’integrazione degli invalidi del 6
+ottobre 2006.45
 b) Dipartimento
 1Il Dipartimento attende all’esecuzione e al coordinamento dei provvedimenti previsti da
 Art. 22
@@ -385,19 +391,19 @@ c) propone i provvedimenti di cui agli art. 7, 7a e 8;
 d) …
 e) sollecita l’applicazione dell’art. 9 in riferimento ai casi concreti;
 f) …
-g) cura l’informazione circa i problemi dell’integrazione degli invalidi.45
-3…46
+g) cura l’informazione circa i problemi dell’integrazione degli invalidi.46
+3…47
 Commissione consultiva
 1Il Consiglio di Stato nomina ogni quadriennio una Commissione per l’integrazione degli
 Art. 23
 invalidi.
 2La Commissione è organo consultivo del Dipartimento competente. In particolare essa è chiamata
 ad esprimere avviso sulla pianificazione cantonale giusta l’art. 2a e su questioni riguardanti le scelte
-di politica sociale in favore delle persone invalide.47
+di politica sociale in favore delle persone invalide.48
 3Essa può essere chiamata a contribuire allo sviluppo delle relazioni fra istituti d’integrazione ed
 istanze imprenditoriali e sindacali.
-4Le competenze ed il funzionamento della Commissione sono ulteriormente precisati dal
-regolamento d’applicazione.
+4Le competenze ed il funzionamento della Commissione sono ulteriormente precisati dal regolamento
+d’applicazione.
 Rappresentanza dello Stato
 Art. 24
 Allo Stato dev’essere garantita la facoltà di designare un suo rappresentante a far parte
@@ -406,47 +412,45 @@ Capitolo VI
 Norme finali
 Art. 25
 
-…48
+…49
 
 Art. 25a
 
-...49
-
-Art. 25b
-
-…50
+...50
 
 a) ...
 b) ...
-c) strategia cantonale
-
 Cpv. modificato dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 710.
 Cpv. modificato dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 710.
-46 Cpv. abrogato dal DL 11.10.2004; in vigore dal 3.12.2004 - BU 2004, 411.
-47 Cpv. modificato dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 710.
-48 Art. abrogato dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 710.
-49 Art. abrogato dalla L 15.12.2011; in vigore dal 1.8.2012; precdente modifica: BU 2007, 710.
+47 Cpv. abrogato dal DL 11.10.2004; in vigore dal 3.12.2004 - BU 2004, 411.
+48 Cpv. modificato dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 710.
+49 Art. abrogato dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 710.
 50 Art. abrogato dalla L 15.12.2011; in vigore dal 1.8.2012; precdente modifica: BU 2007, 710.
-44
 45
+46
 
 7
 
 875.100
-Art. 25c51 Il Dipartimento è l’autorità competente ad allestire e definire i contenuti della strategia
+Art. 25b
+
+…51
+
+c) strategia cantonale
+Art. 25c52 Il Dipartimento è l’autorità competente ad allestire e definire i contenuti della strategia
 cantonale giusta l’art. 10 della Legge federale sulle istituzioni che promuovono l’integrazione degli
 invalidi del 6 ottobre 2006.
 Entrata in vigore
 1Decorsi i termini per l’esercizio del diritto di referendum questa legge è pubblicata nel
 Art. 26
 Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato stabilisce la data dell’entrata in vigore.52
+2Il Consiglio di Stato stabilisce la data dell’entrata in vigore.53
 Pubblicata nel BU 1979, 173.
 
+Art. abrogato dalla L 15.12.2011; in vigore dal 1.8.2012; precdente modifica: BU 2007, 710.
+Art. introdotto dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 710.
+53 Entrata in vigore: 1° luglio 1979 - BU 1979, 173.
 51
 52
 
 8
-
-Art. introdotto dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 710.
-Entrata in vigore: 1° luglio 1979 - BU 1979, 173.
