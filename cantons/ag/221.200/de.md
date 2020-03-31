@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "221.200"
 title: "Einführungsgesetz zur Schweizerischen Zivilprozessordnung"
 lang: "de"
-version: "2018-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/221.200/versions/2500/show_as_json"
+version: "2020-04-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/221.200/versions/2814/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1510"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zur Schweizerischen Zivilprozessordnung
 
 (EG ZPO)
 
-Vom 23.03.2010 (Stand 01.01.2018)
+Vom 23.03.2010 (Stand 01.04.2020)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -74,10 +74,10 @@ beschliesst:
 
 - a) Angelegenheiten und Streitigkeiten im vereinfachten Verfahren gemäss Art. 243 ff. ZPO, wenn sie nicht einem anderen Gericht zugewiesen sind,
 - b) Angelegenheiten und Streitigkeiten im summarischen Verfahren gemäss Art. 248 ff. ZPO, wenn sie nicht einem anderen Gericht zugewiesen sind,
-- c) in Ehescheidungssachen, wenn das Urteil in Gutheissung eines gemeinsamen Scheidungsbegehrens und durch antragsgemässe Genehmigung einer vollständigen Vereinbarung über die Scheidungsfolgen gefällt werden kann (Art. 111 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907[^3]) oder wenn sich die Ehegatten im Lauf des Verfahrens umfassend einigen,
-- d) in Ehescheidungssachen, wenn das Urteil in Gutheissung eines gemeinsamen Scheidungsbegehrens gefällt werden kann und beide Gesuchstellenden den Entscheid über strittige Scheidungsfolgen der Gerichtspräsidentin oder dem Gerichtspräsidenten überlassen,
-- e) in Verfahren betreffend Auflösung der eingetragenen Partnerschaft auf gemeinsames Begehren, wenn das Urteil in Gutheissung eines gemeinsamen Begehrens und durch antragsgemässe Genehmigung einer vollständigen Vereinbarung über die Auflösung gefällt werden kann (Art. 29 Abs. 1 des Bundesgesetzes über die eingetragene Partnerschaft gleichgeschlechtlicher Paare [Partnerschaftsgesetz, PartG] vom 18. Juni 2004[^4]) oder wenn sich die eingetragenen Partnerinnen oder Partner im Lauf des Verfahrens umfassend einigen,
-- f) in Verfahren betreffend Auflösung der eingetragenen Partnerschaft auf gemeinsames Begehren, wenn das Urteil in Gutheissung eines gemeinsamen Begehrens gefällt werden kann und beide eingetragenen Partnerinnen oder Partner den Entscheid über strittige Auflösungsfolgen der Gerichtspräsidentin oder dem Gerichtspräsidenten überlassen (Art. 29 Abs. 3 PartG).
+- c) \* in Ehescheidungssachen, in Abänderungs- und Ergänzungsverfahren betreffend Ehescheidungssachen sowie in Verfahren betreffend Unterhaltsklagen des Kindes (Art. 111–134 und 276–295 des Schweizerischen Zivilgesetzbuchs [ZGB] vom 10. Dezember 1907[^3]); auf Antrag einer Partei bleibt, vorbehältlich Art. 111 ZGB und Art. 295 ZPO, das Gesamtgericht zuständig,
+- d) \* …
+- e) \* in Verfahren betreffend Auflösung der eingetragenen Partnerschaft sowie in Abänderungs- und Ergänzungsverfahren (Art. 29–34 des Bundesgesetzes über die eingetragene Partnerschaft gleichgeschlechtlicher Paare [Partnerschaftsgesetz, PartG] vom 18. Juni 2004[^4]).
+- f) \* …
 
 ###### § 7 Rechtshilfe
 
@@ -324,6 +324,10 @@ Inkrafttreten: 1. Januar 2011[^16]
 | 02.06.2015 | 01.07.2015 | § 13 Abs. 1, lit. b) | geändert | 2015/3-20 |
 | 02.06.2015 | 01.07.2015 | § 16 Abs. 2, lit. k) | geändert | 2015/3-19 |
 | 27.06.2017 | 01.01.2018 | § 15a Abs. 1 | geändert | 2017/9-09 |
+| 17.09.2019 | 01.04.2020 | § 6 Abs. 1, lit. c) | geändert | 2020/1-06 |
+| 17.09.2019 | 01.04.2020 | § 6 Abs. 1, lit. d) | aufgehoben | 2020/1-06 |
+| 17.09.2019 | 01.04.2020 | § 6 Abs. 1, lit. e) | geändert | 2020/1-06 |
+| 17.09.2019 | 01.04.2020 | § 6 Abs. 1, lit. f) | aufgehoben | 2020/1-06 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -336,6 +340,10 @@ Inkrafttreten: 1. Januar 2011[^16]
 | § 5 | 06.12.2011 | 01.01.2013 | Titel geändert | 2012/5-02 |
 | § 5 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 5 Abs. 2 | 06.12.2011 | 01.01.2013 | eingefügt | 2012/5-02 |
+| § 6 Abs. 1, lit. c) | 17.09.2019 | 01.04.2020 | geändert | 2020/1-06 |
+| § 6 Abs. 1, lit. d) | 17.09.2019 | 01.04.2020 | aufgehoben | 2020/1-06 |
+| § 6 Abs. 1, lit. e) | 17.09.2019 | 01.04.2020 | geändert | 2020/1-06 |
+| § 6 Abs. 1, lit. f) | 17.09.2019 | 01.04.2020 | aufgehoben | 2020/1-06 |
 | Titel 2.3. | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/5-02 |
 | § 8 | 06.12.2011 | 01.01.2013 | Titel geändert | 2012/5-02 |
 | Titel 2.4. | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
