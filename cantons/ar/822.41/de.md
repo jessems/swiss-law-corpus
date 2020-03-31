@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "822.41"
 title: "Einführungsgesetz zum Bundesgesetz über die Familienzulagen"
 lang: "de"
-version: "2016-06-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/822.41/versions/951/show_as_json"
+version: "2020-04-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/822.41/versions/1301/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1863"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz<br>zum Bundesgesetz über die Familienzulagen
 
 (EG zum FamZG)
 
-vom 01.12.2008 (Stand 01.06.2016)
+vom 01.12.2008 (Stand 01.04.2020)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 
@@ -56,9 +56,9 @@ beschliesst:
 
 ###### Art. 5 Höhe der Zulagen
 
-<sup>1</sup> Die Kinder- und Ausbildungszulagen entsprechen den Ansätzen gemäss Bundesrecht.
+<sup>1</sup> Die Kinderzulage beträgt Fr. 230.– und die Ausbildungszulage Fr. 280.– pro Monat. \*
 
-<sup>2</sup> Der Kantonsrat ist ermächtigt, die Höhe der Kinder- und Ausbildungszulagen gemäss Abs. 1 bis höchstens 20 Prozent über den Mindestansätzen des Bundesrechts festlegen.
+<sup>2</sup> … \*
 
 # (4.) IV. Finanzierung
 
@@ -245,6 +245,8 @@ Lf. Nr. / Abl. 1098
 | 11.02.2013 | 01.07.2013 | Art. 8 Abs. 1 | geändert | 1255 / 2013, S. 553 |
 | 21.09.2015 | 01.06.2016 | Art. 13 Abs. 3 | eingefügt | 1291 / 2015, S. 1105 |
 | 21.09.2015 | 01.06.2016 | Art. 19 Abs. 1 | geändert | 1291 / 2015, S. 1105 |
+| 02.12.2019 | 01.04.2020 | Art. 5 Abs. 1 | geändert | 1388 / 2019, S. 1611 |
+| 02.12.2019 | 01.04.2020 | Art. 5 Abs. 2 | aufgehoben | 1388 / 2019, S. 1611 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -253,6 +255,8 @@ Lf. Nr. / Abl. 1098
 | Erlass | 01.12.2008 | 01.01.2009 | Erstfassung | 1098 |
 | Art. 2 Abs. 1, c) | 11.02.2013 | 01.07.2013 | geändert | 1255 / 2013, S. 553 |
 | Art. 2 Abs. 1, d) | 11.02.2013 | 01.07.2013 | geändert | 1255 / 2013, S. 553 |
+| Art. 5 Abs. 1 | 02.12.2019 | 01.04.2020 | geändert | 1388 / 2019, S. 1611 |
+| Art. 5 Abs. 2 | 02.12.2019 | 01.04.2020 | aufgehoben | 1388 / 2019, S. 1611 |
 | Art. 6 Abs. 1 | 11.02.2013 | 01.07.2013 | geändert | 1255 / 2013, S. 553 |
 | Art. 6 Abs. 1, a) | 11.02.2013 | 01.07.2013 | eingefügt | 1255 / 2013, S. 553 |
 | Art. 6 Abs. 1, b) | 11.02.2013 | 01.07.2013 | eingefügt | 1255 / 2013, S. 553 |
