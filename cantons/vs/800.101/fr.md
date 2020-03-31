@@ -3,112 +3,56 @@ jurisdiction: "VS"
 number: "800.101"
 title: "Verordnung über die Zusammensetzung des Spital Wallis"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/100894/fr"
+version: "2020-04-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/800.101/versions/2730/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19671"
-format: "pdf"
+format: "lexwork"
 ---
 
 800.101
 
-Ordonnance
-sur la composition de l'Hôpital du Valais
-du 17.02.2016 (état 01.01.2017)
+Ordonnance<br>sur la composition de l'Hôpital du Valais
+
+du 17.02.2016 (état 01.04.2020)
 
 Le Conseil d'Etat du canton du Valais
+
 vu l'article 57 alinéa 2 de la Constitution cantonale;
-vu la loi sur les établissements et institutions sanitaires du 13 mars 2014
-(LEIS), notamment l'article 25 alinéa 2;
-sur la proposition du Département de la santé, des affaires sociales et de la
-culture,
+
+vu la loi sur les établissements et institutions sanitaires du 13 mars 2014 (LEIS), notamment l'article 25 alinéa 2;
+
+sur la proposition du Département de la santé, des affaires sociales et de la culture,
+
 ordonne:
-Art. 1
-1
 
-Composition de l'Hôpital du Valais
+###### Art. 1 Composition de l'Hôpital du Valais
 
-L'Hôpital du Valais est composé:
+<sup>1</sup> L'Hôpital du Valais est composé:
 
-a)
-b)
+- a) du centre hospitalier du Haut-Valais, composé des sites hospitaliers de Brigue et Viège;
+- b) \* du centre hospitalier du Valais romand, composé des sites hospitaliers de Sierre, Sion, Martigny, Saint-Maurice (Clinique de Saint-Amé) et Monthey (Malévoz);
+- c) de l'Institut central des hôpitaux valaisans, dont les activités déléguées demeurent sous l'autorité du département.
 
-c)
+###### Art. 2 Dispositions finales
 
-du centre hospitalier du Haut-Valais, composé des sites hospitaliers
-de Brigue et Viège;
-du centre hospitalier du Valais romand, composé des sites hospitaliers de Sierre, Montana (Centre valaisan de pneumologie), Sion,
-Martigny, Saint-Maurice (Clinique de Saint-Amé) et Monthey (Malévoz);
-de l'Institut central des hôpitaux valaisans, dont les activités déléguées demeurent sous l'autorité du département.
+<sup>1</sup> La présente ordonnance est soumise à l'approbation du Grand Conseil.
 
-Art. 2
+<sup>2</sup> Elle est publiée dans le Bulletin officiel.
 
-Dispositions finales
+<sup>3</sup> Le Conseil d'Etat fixe l'entrée en vigueur de la présente ordonnance.
 
-1
+RCV BO/Abl. 24/2016, 42/2016
 
-La présente ordonnance est soumise à l'approbation du Grand Conseil.
+# Tableau des modifications par date de décision
 
-2
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 17.02.2016 | 01.01.2017 | Acte législatif | première version | BO/Abl. 24/2016, 42/2016 |
+| 18.09.2019 | 01.04.2020 | Art. 1 al. 1, b) | modifié | RO/AGS 2020-093, 2020-094 |
 
-Elle est publiée dans le Bulletin officiel.
+# Tableau des modifications par disposition
 
-3
-
-Le Conseil d'Etat fixe l'entrée en vigueur de la présente ordonnance.
-
-* Tableaux des modifications à la fin du document
-
-1
-
-800.101
-
-Tableau des modifications par date de décision
-Décision
-17.02.2016
-
-2
-
-Entrée en
-vigueur
-01.01.2017
-
-Elément
-
-Modification
-
-Source publication
-
-Acte législatif
-
-première
-version
-
-BO/Abl. 24/2016,
-42/2016
-
-800.101
-
-Tableau des modifications par disposition
-Elément
-
-Décision
-
-Acte législatif
-
-17.02.2016
-
-Entrée en
-vigueur
-01.01.2017
-
-Modification
-
-Source publication
-
-première
-version
-
-BO/Abl. 24/2016,
-42/2016
-
-3
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 17.02.2016 | 01.01.2017 | première version | BO/Abl. 24/2016, 42/2016 |
+| Art. 1 al. 1, b) | 18.09.2019 | 01.04.2020 | modifié | RO/AGS 2020-093, 2020-094 |
