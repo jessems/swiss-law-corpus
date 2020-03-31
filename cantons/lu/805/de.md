@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "805"
 title: "Verordnung über die universitären Medizinalberufe"
 lang: "de"
-version: "2019-11-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/805/versions/3440/show_as_json"
+version: "2020-04-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/805/versions/3556/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11179"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die universitären Medizinalberufe
 
-vom 28.04.2009 (Stand 01.11.2019)
+vom 28.04.2009 (Stand 01.04.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -30,7 +30,7 @@ beschliesst:
 <sup>1</sup> Die Verordnung regelt
 
 - a. die Einzelheiten der Berufsausübungsbewilligung (Bewilligung) bei den universitären Medizinalberufen,
-- b. die besonderen Rechte und Pflichten der Personen, die einen universitären Medizinalberuf fachlich selbständig und gewerbsmässig ausüben,
+- b. \* die besonderen Rechte und Pflichten der Personen, die einen universitären Medizinalberuf fachlich eigenverantwortlich ausüben,
 - c. die Stellvertretung und die Assistenz,
 - d. die Obduktion und die Organentnahme.
 
@@ -47,7 +47,7 @@ beschliesst:
 - a. die Dienststelle Gesundheit und Sport[^3] bei Ärztinnen und Ärzten, Apothekerinnen und Apothekern, Zahnärztinnen und -ärzten sowie Chiropraktorinnen und Chiropraktoren,
 - b. der Veterinärdienst[^4] bei Tierärztinnen und ‑ärzten.
 
-<sup>2</sup> Die zuständige Dienststelle gemäss Absatz 1 ist zudem für die Publikation der erteilten Bewilligungen, der Entzüge oder des anderweitigen Erlöschens von Bewilligungen gemäss § 21 des Gesundheitsgesetzes vom 13. September 2005[^5] zuständig. Sie meldet dem Eidgenössischen Departement des Innern die Erteilung, die Verweigerung, den Entzug und jede Änderung der Bewilligung zur selbständigen Berufsausübung, insbesondere jede Einschränkung der Bewilligung zur Berufsausübung sowie Disziplinarmassnahmen. \*
+<sup>2</sup> Die zuständige Dienststelle gemäss Absatz 1 ist zudem für die Publikation der erteilten Bewilligungen, der Entzüge oder des anderweitigen Erlöschens von Bewilligungen gemäss § 21 des Gesundheitsgesetzes vom 13. September 2005[^5] zuständig. Sie meldet dem Eidgenössischen Departement des Innern die Erteilung, die Verweigerung, den Entzug und jede Änderung der Bewilligung zur fachlich eigenverantwortlichen Berufsausübung, insbesondere jede Einschränkung der Bewilligung zur Berufsausübung sowie Disziplinarmassnahmen. \*
 
 <sup>3</sup> Für die Befreiung von Ärztinnen und Ärzten, Apothekerinnen und Apothekern, Zahnärztinnen und -ärzten sowie von Chiropraktorinnen und Chiropraktoren vom Berufsgeheimnis im Sinn von Artikel 321 Ziffer 2 des Schweizerischen Strafgesetzbuches[^6] ist die Dienststelle Gesundheit und Sport zuständig. \*
 
@@ -58,11 +58,13 @@ beschliesst:
 - a. der Dienststelle Gesundheit und Sport in den Berufen gemäss § 3 Absatz 1a,
 - b. dem Veterinärdienst im Beruf gemäss § 3 Absatz 1b.
 
-<sup>2</sup> Dem Gesuch sind beizufügen:
+<sup>2</sup> Dem Gesuch sind beizufügen: \*
 
-- a. das entsprechende Diplom, bei Ärztinnen und Ärzten sowie Chiropraktorinnen und Chiropraktoren zudem die Weiterbildungstitel,
-- b. ein Auszug aus dem Zentralstrafregister oder ein gleichwertiges Dokument des Herkunftsstaates,
-- c. Unterlagen über eine genügende Berufshaftpflichtversicherung oder über andere, gleichwertige Sicherheiten. Ausserdem ist die Praxis- oder Betriebsadresse anzugeben.
+- a. \* der Nachweis des entsprechenden Diploms, bei Ärztinnen und Ärzten, Apothekerinnen und Apothekern sowie Chiropraktorinnen und Chiropraktoren zudem der Nachweis der Weiterbildungstitel,
+- b. \* ein Auszug aus dem Schweizerischen Strafregister oder ein gleichwertiges Dokument des Herkunftsstaates.
+- c. \* …
+
+Soweit bekannt, ist die Praxis- oder Betriebsadresse anzugeben.
 
 <sup>3</sup> Bei ausländischen Diplomen oder ausländischen Weiterbildungstiteln ist zusätzlich die Anerkennung der Medizinalberufekommission gemäss dem Bundesgesetz über die universitären Medizinalberufe (Medizinalberufegesetz) vom 23. Juni 2006[^7] einzureichen.
 
@@ -70,7 +72,7 @@ beschliesst:
 
 ###### § 5 Kantonale Aufsichtsbehörden
 
-<sup>1</sup> Die zuständige Dienststelle[^8] gemäss § 3 Absatz 1 beaufsichtigt Personen, die im Kanton einen universitären Medizinalberuf fachlich selbständig ausüben.
+<sup>1</sup> Die zuständige Dienststelle[^8] gemäss § 3 Absatz 1 beaufsichtigt Personen, die im Kanton einen universitären Medizinalberuf fachlich eigenverantwortlich ausüben. \*
 
 ###### § 6 Berufsbezeichnungen, Titel und Bekanntmachungen \*
 
@@ -80,15 +82,15 @@ beschliesst:
 
 <sup>3</sup> Hinweise auf besondere Fachkenntnisse setzen den Nachweis überdurchschnittlicher theoretischer Kenntnisse und praktischer Fähigkeiten in diesem Fachbereich voraus. \*
 
-<sup>4</sup> Bei Bekanntmachungen, insbesondere auf dem Praxisschild und im Internet, sind die universitären Medizinalpersonen mit Berufsausübungsbewilligung namentlich zu nennen. Bei Betrieben, die nicht der oder den fachlich selbständigen Medizinalpersonen selber gehören, ist zusätzlich auch der Inhaber oder die Inhaberin der Praxis anzuführen. Vorbehalten bleiben die Bestimmungen der Heilmittelverordnung vom 28. April 2009[^10] über die Bezeichnung von öffentlichen Apotheken. \*
+<sup>4</sup> Bei Bekanntmachungen, insbesondere auf dem Praxisschild und im Internet, sind die universitären Medizinalpersonen mit Berufsausübungsbewilligung namentlich zu nennen. Bei Betrieben, die nicht der oder den fachlich eigenverantwortlichen Medizinalpersonen selber gehören, ist zusätzlich auch der Inhaber oder die Inhaberin der Praxis anzuführen. Vorbehalten bleiben die Bestimmungen der Heilmittelverordnung vom 28. April 2009[^10] über die Bezeichnung von öffentlichen Apotheken. \*
 
 ###### § 7 \* Meldepflichten
 
-<sup>1</sup> Aufnahme, Verlegung und Einstellung der fachlich selbständigen Tätigkeit sowie Namenswechsel sind der Dienststelle gemäss § 3 Absatz 1 umgehend zu melden. \*
+<sup>1</sup> Aufnahme, Verlegung und Einstellung der fachlich eigenverantwortlichen Tätigkeit sowie Namenswechsel sind der Dienststelle gemäss § 3 Absatz 1 umgehend zu melden. \*
 
-<sup>2</sup> Inhaberinnen und Inhaber einer Bewilligung eines anderen Kantons, die ihren universitären Medizinalberuf während längstens 90 Tagen pro Kalenderjahr im Kanton Luzern selbständig ausüben wollen, haben dies bei der zuständigen Dienststelle gemäss § 3 Absatz 1 schriftlich zu melden. Mit der Meldung ist die Kopie der Berufsausübungsbewilligung des anderen Kantons und eine Unbedenklichkeitsbescheinigung der Behörde einzureichen, welche diese Bewilligung erteilt hat.
+<sup>2</sup> Inhaberinnen und Inhaber einer Bewilligung eines anderen Kantons, die ihren universitären Medizinalberuf während längstens 90 Tagen pro Kalenderjahr im Kanton Luzern in eigener fachlicher Verantwortung ausüben wollen, haben dies bei der zuständigen Dienststelle gemäss § 3 Absatz 1 schriftlich zu melden. Mit der Meldung ist die Kopie der Berufsausübungsbewilligung des anderen Kantons und eine Unbedenklichkeitsbescheinigung der Behörde einzureichen, welche diese Bewilligung erteilt hat. \*
 
-<sup>3</sup> Angehörige ausländischer Staaten, die aufgrund staatsvertraglicher Bestimmungen während längstens 90 Tagen pro Kalenderjahr einen universitären Medizinalberuf in der Schweiz ohne Bewilligung selbständig ausüben dürfen, müssen sich gemäss dem Verfahren melden, das im Bundesgesetz über die Meldepflicht und die Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und -erbringern in reglementierten Berufen vom 14. Dezember 2012[^11] festgelegt ist.
+<sup>3</sup> Angehörige ausländischer Staaten, die aufgrund staatsvertraglicher Bestimmungen während längstens 90 Tagen pro Kalenderjahr einen universitären Medizinalberuf in der Schweiz ohne Bewilligung in eigener fachlicher Verantwortung ausüben dürfen, müssen sich gemäss dem Verfahren melden, das im Bundesgesetz über die Meldepflicht und die Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und -erbringern in reglementierten Berufen vom 14. Dezember 2012[^11] festgelegt ist. \*
 
 <sup>4</sup> Dienstleistungserbringerinnen und -erbringer nach den Absätzen 2 und 3 dürfen ihren Beruf erst ausüben, wenn die zuständige Dienststelle nach § 3 Absatz 1 die Erfüllung der entsprechenden Voraussetzungen bestätigt hat. Die Dienststelle trägt die Meldung in das Register der universitären Medizinalberufe ein.
 
@@ -174,7 +176,7 @@ beschliesst:
 
 ###### § 16 Stellvertretung \*
 
-<sup>1</sup> Zur Stellvertretung wird zugelassen, wer die Voraussetzungen zur fachlich selbständigen Tätigkeit im betreffenden universitären Medizinalberuf erfüllt. \*
+<sup>1</sup> Zur Stellvertretung wird zugelassen, wer die Voraussetzungen zur fachlich eigenverantwortlichen Tätigkeit im betreffenden universitären Medizinalberuf erfüllt. \*
 
 <sup>2</sup> Die Bewilligung wird der vertretenen universitären Medizinalperson für die Dauer der begründeten vorübergehenden Verhinderung erteilt, längstens jedoch für sechs Monate. Sie kann aus wichtigen Gründen verlängert werden. Für die Stellvertretung von Apothekerinnen und Apothekern kann die Bewilligung unbefristet erteilt werden. \*
 
@@ -265,17 +267,28 @@ G 2009 89
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 28.04.2009 | 01.06.2009 | Erstfassung | G 2009 89 |
+| § 1 Abs. 1, b. | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
 | § 3 Abs. 1 | 18.01.2011 | 01.02.2011 | geändert | G 2011 34 |
 | § 3 Abs. 2 | 29.10.2013 | 01.12.2013 | geändert | G 2013 570 |
+| § 3 Abs. 2 | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
 | § 3 Abs. 3 | 18.01.2011 | 01.02.2011 | geändert | G 2011 34 |
 | § 4 Abs. 1 | 18.01.2011 | 01.02.2011 | geändert | G 2011 34 |
+| § 4 Abs. 2 | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
+| § 4 Abs. 2, a. | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
+| § 4 Abs. 2, b. | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
+| § 4 Abs. 2, c. | 03.03.2020 | 01.04.2020 | aufgehoben | G 2020-015 |
+| § 5 Abs. 1 | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
 | § 6 | 16.03.2012 | 01.05.2012 | Titel geändert | G 2012 83 |
 | § 6 | 23.02.2016 | 01.04.2016 | Titel geändert | G 2016 12 |
 | § 6 Abs. 2 | 16.03.2012 | 01.05.2012 | eingefügt | G 2012 83 |
 | § 6 Abs. 3 | 23.02.2016 | 01.04.2016 | eingefügt | G 2016 12 |
 | § 6 Abs. 4 | 23.02.2016 | 01.04.2016 | eingefügt | G 2016 12 |
+| § 6 Abs. 4 | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
 | § 7 | 29.10.2013 | 01.12.2013 | geändert | G 2013 570 |
 | § 7 Abs. 1 | 23.02.2016 | 01.04.2016 | geändert | G 2016 12 |
+| § 7 Abs. 1 | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
+| § 7 Abs. 2 | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
+| § 7 Abs. 3 | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
 | § 7a | 23.02.2016 | 01.04.2016 | eingefügt | G 2016 12 |
 | § 7a Abs. 1 | 11.04.2017 | 01.05.2017 | geändert | G 2017-054 |
 | § 8 Abs. 1 | 23.02.2016 | 01.04.2016 | geändert | G 2016 12 |
@@ -288,6 +301,7 @@ G 2009 89
 | § 14 Abs. 1<sup>bis</sup> | 11.04.2017 | 01.05.2017 | eingefügt | G 2017-054 |
 | § 16 | 23.02.2016 | 01.04.2016 | Titel geändert | G 2016 12 |
 | § 16 Abs. 1 | 23.02.2016 | 01.04.2016 | geändert | G 2016 12 |
+| § 16 Abs. 1 | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
 | § 16 Abs. 2 | 23.02.2016 | 01.04.2016 | geändert | G 2016 12 |
 | § 16 Abs. 2, a. | 23.02.2016 | 01.04.2016 | aufgehoben | G 2016 12 |
 | § 16 Abs. 2, b. | 23.02.2016 | 01.04.2016 | aufgehoben | G 2016 12 |
@@ -367,6 +381,18 @@ G 2009 89
 | 11.04.2017 | 01.05.2017 | § 14 Abs. 1<sup>bis</sup> | eingefügt | G 2017-054 |
 | 15.10.2019 | 01.11.2019 | § 17 Abs. 2 | geändert | G 2019-047 |
 | 15.10.2019 | 01.11.2019 | § 17 Abs. 3, a. | geändert | G 2019-047 |
+| 03.03.2020 | 01.04.2020 | § 1 Abs. 1, b. | geändert | G 2020-015 |
+| 03.03.2020 | 01.04.2020 | § 3 Abs. 2 | geändert | G 2020-015 |
+| 03.03.2020 | 01.04.2020 | § 4 Abs. 2 | geändert | G 2020-015 |
+| 03.03.2020 | 01.04.2020 | § 4 Abs. 2, a. | geändert | G 2020-015 |
+| 03.03.2020 | 01.04.2020 | § 4 Abs. 2, b. | geändert | G 2020-015 |
+| 03.03.2020 | 01.04.2020 | § 4 Abs. 2, c. | aufgehoben | G 2020-015 |
+| 03.03.2020 | 01.04.2020 | § 5 Abs. 1 | geändert | G 2020-015 |
+| 03.03.2020 | 01.04.2020 | § 6 Abs. 4 | geändert | G 2020-015 |
+| 03.03.2020 | 01.04.2020 | § 7 Abs. 1 | geändert | G 2020-015 |
+| 03.03.2020 | 01.04.2020 | § 7 Abs. 2 | geändert | G 2020-015 |
+| 03.03.2020 | 01.04.2020 | § 7 Abs. 3 | geändert | G 2020-015 |
+| 03.03.2020 | 01.04.2020 | § 16 Abs. 1 | geändert | G 2020-015 |
 
 [^1]: SRL Nr. 800
 [^2]: SRL Nr. 830 (G 2009 113)
