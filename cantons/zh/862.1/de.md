@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "862.1"
 title: "Gesetz über die Gebäudeversicherung"
 lang: "de"
-version: "2018-01-01"
-source: "https://zh.odat.ch/cc/862.1-099.html"
+version: "2020-04-01"
+source: "https://zh.odat.ch/cc/862.1-108.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22539"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -20,15 +20,21 @@ Gesetz über die Gebäudeversicherung (GebVG)[^1]
 
 Die Gebäudeversicherung ist eine selbstständige öffentlich-rechtliche Anstalt mit Sitz in Zürich.
 
-###### § 2 Aufgaben
+###### § 2[^4] Aufgaben
 
 <sup>1</sup> Die Anstalt versichert die Gebäude im Kanton gegen Feuer-, Elementar- und Erdbebenschäden.
 
-<sup>2</sup> Sie besorgt aufgrund besonderer gesetzlicher Vorschriften die Feuerpolizei und das Feuerwehrwesen, soweit diese Aufgaben staatlichen Organen obliegen. Es können ihr weitere Bereiche des Personen- und des Sachwertschutzes übertragen werden.[^3]
+<sup>2</sup> Sie besorgt aufgrund besonderer gesetzlicher Vorschriften den Brandschutz und das Feuerwehrwesen, soweit diese Aufgaben staatlichen Organen obliegen.
 
-<sup>3</sup> Sie gewährt Beiträge an die Kosten des Feuerlösch- und Feuerwehrwesens.
+<sup>3</sup> Sie kann die Elementarschadenprävention bei Gebäuden wahrnehmen.
 
-###### § 2a[^4] Beteiligungen
+###### § 2a[^5] Beiträge
+
+<sup>1</sup> Die Anstalt gewährt Beiträge an die Kosten des Feuerlösch- und Feuerwehrwesens.
+
+<sup>2</sup> Sie kann für Massnahmen zum Gebäudeschutz Beiträge an Eigentümer von bestehenden versicherten Gebäuden mit erhöhter Elementarschadengefahr ausrichten, sofern die Massnahmen das Schadenpotenzial für versicherte Elementarschäden wesentlich verringern.
+
+###### § 2b[^4] Beteiligungen
 
 <sup>1</sup> Die Anstalt kann sich im Rahmen ihrer Aufgaben an Unternehmungen beteiligen.
 
@@ -49,7 +55,7 @@ Die Gebäudeversicherung ist eine selbstständige öffentlich-rechtliche Anstalt
 
 <sup>3</sup> Die Anstalt haftet für ihre Verbindlichkeiten mit dem Reservefonds, für Erdbebenschäden mit dem Erdbebenfonds.
 
-###### § 3a[^4] Geschäftsführung
+###### § 3a[^6] Geschäftsführung
 
 Die Anstalt wird nach wirtschaftlichen Grundsätzen selbsttragend, jedoch nicht gewinnorientiert geführt.
 
@@ -86,7 +92,7 @@ Die Organe der Anstalt sind:
 
 <sup>3</sup> Die Amtsdauer der gewählten Mitglieder beträgt vier Jahre. Wiederwahl ist zweimal möglich.
 
-###### § 7a[^4] b. Zuständigkeit
+###### § 7a[^6] b. Zuständigkeit
 
 <sup>1</sup> Dem Verwaltungsrat steht zu:
 
@@ -115,11 +121,11 @@ Der Direktion obliegt die Geschäftsführung der Anstalt. Sie vollzieht die Besc
 
 <sup>2</sup> Die Revisoren müssen besondere fachliche Voraussetzungen erfüllen. Der Regierungsrat umschreibt die fachlichen Anforderungen unter Anlehnung an die Bestimmungen des Obligationenrechts über besonders ausgewiesene Revisoren.
 
-###### § 9a[^4] Weitergabe von Daten
+###### § 9a[^6] Weitergabe von Daten
 
-<sup>1</sup> Die Anstalt erhält von den Gemeinden, den Grundbuchämtern und Nachführungsstellen der amtlichen Vermessung[^5] sowie den kantonalen Amtsstellen diejenigen Personen-, Eigentums-, Grundstücks- und Vermessungsdaten, welche sie für die Erfüllung ihrer gesetzlichen Aufgaben benötigt.
+<sup>1</sup> Die Anstalt erhält von den Gemeinden, den Grundbuchämtern und Nachführungsstellen der amtlichen Vermessung[^7] sowie den kantonalen Amtsstellen diejenigen Personen-, Eigentums-, Grundstücks- und Vermessungsdaten, welche sie für die Erfüllung ihrer gesetzlichen Aufgaben benötigt.
 
-<sup>2</sup> Die Anstalt teilt den Gemeinden, den Grundbuchämtern und Nachführungsstellen der amtlichen Vermessung[^5] sowie den kantonalen Amtsstellen diejenigen Daten mit, welche diese für die Erfüllung ihrer gesetzlichen Aufgaben benötigen.
+<sup>2</sup> Die Anstalt teilt den Gemeinden, den Grundbuchämtern und Nachführungsstellen der amtlichen Vermessung[^7] sowie den kantonalen Amtsstellen diejenigen Daten mit, welche diese für die Erfüllung ihrer gesetzlichen Aufgaben benötigen.
 
 # III. Versicherungspflicht
 
@@ -263,7 +269,7 @@ Die Gebäudeschätzungen werden durch Kreisschätzer vorgenommen.
 
 Die Kreisschätzer erstellen über die Schätzung ein Protokoll.
 
-###### § 31[^5] Mitteilung des Schätzungsergebnisses
+###### § 31[^7] Mitteilung des Schätzungsergebnisses
 
 Die Anstalt eröffnet dem Versicherten das Ergebnis der Schätzung schriftlich und teilt es der Gemeinde und dem Grundbuchamt schriftlich oder in elektronischer Form mit.
 
@@ -307,7 +313,15 @@ In Ausführung begriffene Bauten oder wesentliche Änderungen an bestehenden Bau
 
 <sup>2</sup> Insbesondere hat er das Gebäude ordnungsgemäss zu unterhalten und die feuerpolizeilichen Vorschriften zu beachten.
 
-# VI. Prämien und Reservefonds
+# VI. Prävention[^5]
+
+###### § 39a[^5]
+
+<sup>1</sup> Die Anstalt kann Gemeinden und Private in Angelegenheiten des Schutzes von Gebäuden vor Naturgefahren beraten und die Bevölkerung sensibilisieren.
+
+<sup>2</sup> Sie erlässt Ausführungsbestimmungen für die Beratung und die Gewährung von Beiträgen.
+
+# VII.[^8] Prämien und Reservefonds
 
 ###### § 40 Prämienzahlung
 
@@ -331,9 +345,9 @@ In Ausführung begriffene Bauten oder wesentliche Änderungen an bestehenden Bau
 
 <sup>1</sup> Die Prämien sind so anzusetzen, dass die Einnahmen ausreichen, um die Schäden zu vergüten, den Reservefonds angemessen zu äufnen, die gesetzlichen Beiträge an die Kosten des Feuerlösch- und Feuerwehrwesens zu leisten und die Verwaltungskosten zu decken.
 
-<sup>2</sup> Bei gutem Geschäftsgang können Prämienrückerstattungen erfolgen; diese werden in der Regel mit der Prämie für das Folgejahr verrechnet.[^4]
+<sup>2</sup> Bei gutem Geschäftsgang können Prämienrückerstattungen erfolgen; diese werden in der Regel mit der Prämie für das Folgejahr verrechnet.[^6]
 
-###### § 42a[^4] Brandschutzabgabe
+###### § 42a[^6] Brandschutzabgabe
 
 <sup>1</sup> Die Gebäudeeigentümer entrichten nebst der Versicherungsprämie eine zweckgebundene Abgabe zur Finanzierung der staatlichen Brandschutzaufgaben.
 
@@ -369,7 +383,7 @@ Zur Erhebung von Risikoprämien können die Gebäude in Bau- und Betriebsklassen
 
 <sup>3</sup> Die Äufnung ist einzustellen, wenn der Reservefonds 3 <sup>0</sup>⁄<sub>00</sub> des Versicherungskapitals übersteigt. Dabei werden die mittlere Jahresschadenbelastung, die Entwicklung im Elementarschadenbereich und der bisherige Prämienverlauf berücksichtigt.
 
-# VII. Ermittlung des Schadens
+# VIII.[^8] Ermittlung des Schadens
 
 ###### § 48 Schadenmeldung
 
@@ -413,7 +427,7 @@ Bei Total- und Teilschäden ist der Schaden nach dem Verhältnis des tatsächlic
 
 <sup>1</sup> Kleinere Schäden werden von einem Kreisschätzer, mittlere Schäden von einem Kreisschätzer und dem Statthalter und grosse Schäden von der Schätzungskommission abgeschätzt, die aus dem Statthalter als Obmann und zwei Kreisschätzern besteht.
 
-<sup>2</sup> ...[^6]
+<sup>2</sup> ...[^9]
 
 ###### § 55 Abschätzungsbericht
 
@@ -433,7 +447,7 @@ Die Schadenabschätzungen sind in der Regel kostenlos.
 
 Wird ein Schaden festgestellt, der bei der Abschätzung nicht bemerkt wurde, kann der Versicherte innert 20 Tagen seit Feststellung des Schadens eine nochmalige Abschätzung verlangen.
 
-# VIII. Vergütung des Schadens
+# IX.[^8] Vergütung des Schadens
 
 ###### § 59 Grundsätze
 
@@ -515,7 +529,7 @@ Die Entschädigung wird nach dem Verschulden des Versicherten gekürzt, wenn
 
 <sup>2</sup> Die Leistungen der Anstalt an die Grundpfandgläubiger sind hier vom Versicherten zurückzuerstatten, soweit ihm kein Anspruch auf Schadenvergütung zusteht.
 
-<sup>3</sup> Die Rechte der Grundpfandgläubiger nach Art. 822 ZGB[^7] bleiben vorbehalten.
+<sup>3</sup> Die Rechte der Grundpfandgläubiger nach Art. 822 ZGB[^10] bleiben vorbehalten.
 
 ###### § 72 Rückgriff
 
@@ -533,13 +547,13 @@ Die Entschädigung wird nach dem Verschulden des Versicherten gekürzt, wenn
 
 Im Strafverfahren gegen den Verursacher des Schadens hat die Anstalt die Stellung eines Geschädigten.
 
-# IX. Rechtsschutz
+# X.[^8] Rechtsschutz
 
-###### § 75[^8]
+###### § 75[^11]
 
-###### § 76[^9] Versicherungsbereich
+###### § 76[^12] Versicherungsbereich
 
-Gegen Anordnungen der Anstalt im Versicherungsbereich kann Rekurs beim Baurekursgericht[^10] erhoben werden.
+Gegen Anordnungen der Anstalt im Versicherungsbereich kann Rekurs beim Baurekursgericht[^13] erhoben werden.
 
 ###### § 77[^1] Personalrecht; administrative Belange
 
@@ -547,17 +561,17 @@ Gegen Anordnungen der Anstalt im Versicherungsbereich kann Rekurs beim Baurekurs
 
 <sup>2</sup> Anordnungen des Verwaltungsrates können mit Beschwerde beim Verwaltungsgericht angefochten werden.
 
-###### § 78[^6]
+###### § 78[^9]
 
-# X. Schluss- und Übergangsbestimmungen
+# XI.[^8] Schluss- und Übergangsbestimmungen
 
-###### § 79[^11] Vollzugsverordnung
+###### § 79[^14] Vollzugsverordnung
 
 ###### § 80 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Durch dieses Gesetz werden die §§ 1–20, 21 Abs. 2, 22–30, 33–39, 42–61 und 75–76 des Gesetzes über die Gebäudeversicherung vom 28. Januar 1934 mit den seitherigen Änderungen aufgehoben.
 
-<sup>2</sup> Die §§ 31, 32, 40 und 41 werden auf einen vom Regierungsrat zu bestimmenden Zeitpunkt aufgehoben.[^12]
+<sup>2</sup> Die §§ 31, 32, 40 und 41 werden auf einen vom Regierungsrat zu bestimmenden Zeitpunkt aufgehoben.[^15]
 
 ###### § 81 Änderung bisherigen Rechts
 
@@ -577,22 +591,25 @@ Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 2. April 1911 wir
 
 ###### § 83 Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz tritt, sofern die Stimmberechtigten es annehmen, nach der amtlichen Veröffentlichung des Kantonsratsbeschlusses über die Erwahrung auf den vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^13].
+<sup>1</sup> Dieses Gesetz tritt, sofern die Stimmberechtigten es annehmen, nach der amtlichen Veröffentlichung des Kantonsratsbeschlusses über die Erwahrung auf den vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^16].
 
-<sup>2</sup> Der Regierungsrat ist ermächtigt, die §§ 31 und 46 gesondert auf einen späteren Zeitpunkt in Kraft zu setzen[^14].
+<sup>2</sup> Der Regierungsrat ist ermächtigt, die §§ 31 und 46 gesondert auf einen späteren Zeitpunkt in Kraft zu setzen[^17].
 
 [^1]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
 [^2]: OS 45, 418 und GS VI, 655.
 [^3]: Fassung gemäss G vom 7. Februar 1999 (OS 55, 183). In Kraft seit 1. Januar 2000 (OS 55, 338).
-[^4]: Eingefügt durch G vom 7. Februar 1999 (OS 55, 183). In Kraft seit 1. Januar 2000 (OS 55, 338).
-[^5]: Fassung gemäss Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 2013-04-19). In Kraft seit 1. Januar 2018.
-[^6]: Aufgehoben durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
-[^7]: SR 210.
-[^8]: Aufgehoben durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2011.
-[^9]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2011.
-[^10]: Fassung gemäss G über die Unterstellung der Steuerrekurskommissionen und der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (OS 65, 953; ABl 2010, 266). In Kraft seit 1. Juli 2011.
-[^11]: Aufgehoben durch G vom 7. Februar 1999 (OS 55, 183). In Kraft seit 1. Januar 2000 (OS 55, 338).
-[^12]: Aufgehoben seit 1. Januar 1982 (OS 48, 252).
-[^13]: In Kraft seit 1. Januar 1976, mit Ausnahme der §§ 31 und 46.
-[^14]: In Kraft seit 1. Januar 1982 (OS 48, 252).
-[^15]: LS 175.2.
+[^4]: Fassung gemäss G vom 4. November 2019 (OS 75, 185; ABl 2018-09-07). In Kraft seit 1. April 2020.
+[^5]: Eingefügt durch G vom 4. November 2019 (OS 75, 185; ABl 2018-09-07). In Kraft seit 1. April 2020.
+[^6]: Eingefügt durch G vom 7. Februar 1999 (OS 55, 183). In Kraft seit 1. Januar 2000 (OS 55, 338).
+[^7]: Fassung gemäss Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 2013-04-19). In Kraft seit 1. Januar 2018.
+[^8]: Nummerierung gemäss G vom 4. November 2019 (OS 75, 185; ABl 2018-09-07). In Kraft seit 1. April 2020.
+[^9]: Aufgehoben durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^10]: SR 210.
+[^11]: Aufgehoben durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2011.
+[^12]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2011.
+[^13]: Fassung gemäss G über die Unterstellung der Steuerrekurskommissionen und der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (OS 65, 953; ABl 2010, 266). In Kraft seit 1. Juli 2011.
+[^14]: Aufgehoben durch G vom 7. Februar 1999 (OS 55, 183). In Kraft seit 1. Januar 2000 (OS 55, 338).
+[^15]: Aufgehoben seit 1. Januar 1982 (OS 48, 252).
+[^16]: In Kraft seit 1. Januar 1976, mit Ausnahme der §§ 31 und 46.
+[^17]: In Kraft seit 1. Januar 1982 (OS 48, 252).
+[^18]: LS 175.2.
