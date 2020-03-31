@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "551.5"
 title: "Verordnung über die kantonalen Polizeigefängnisse"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/120126/de"
+version: "2020-04-01"
+source: "https://www.lexfind.ch/tolv/185648/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21749"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ der Direktion der Justiz und des Innern9 sowie der Sicherheitsdirektion11 zusamm
 § 3. 1 Der Gefängnisdienst hat die ihm von den zuständigen Stellen Verwahrung der
 zugewiesenen Personen aufzunehmen. Männer und Frauen, Jugend- Gefangenen
 liche und Erwachsene sind stets getrennt unterzubringen.
-1. 1. 13 - 79
+1. 4. 20 - 108
 
 1
 
@@ -126,7 +126,7 @@ den Verhaftsgrund Auskunft gibt.
 5 Die Belegung der einzelnen Zellen ist laufend in einem Verzeichnis festzuhalten.
 6 Die Personalien sind auf ihre Richtigkeit zu überprüfen.
 
-1. 1. 13 - 79
+1. 4. 20 - 108
 
 3
 
@@ -151,14 +151,12 @@ Zellenordnung zu erstellen.
 3 Bei akuter Erkrankung ordnet das Gefängnispersonal das Nötige
 selbst an, wenn die zuständige Stelle nicht rechtzeitig verfügen kann.
 Diese ist so rasch wie möglich zu informieren.
-4 Müssen die Polizeigefängnisse aus zwingenden Gründen (z. B.
-Brandausbruch oder bei bevorstehenden Polizeiaktionen, bei denen
-mit einer grösseren Zahl von Verhaftungen gerechnet werden muss)
-ganz oder teilweise geräumt werden, so kann die Versetzung in eine
-andere Haftanstalt angeordnet werden. Dabei kann die Unterstützung
-der Direktion der Gefängnisse Kanton Zürich und der Direktion der
-kantonalen Strafanstalt in Anspruch genommen werden. Die Versetzung in diese Haftanstalten hat nach Absprache mit dem Amt für
-Justizvollzug zu geschehen, soweit dies zeitlich möglich ist.10
+4 Müssen die Polizeigefängnisse aus zwingenden Gründen (z.B.
+Brandausbruch oder bei bevorstehenden Polizeiaktionen, bei denen mit
+einer grösseren Zahl von Verhaftungen gerechnet werden muss) ganz
+oder teilweise geräumt werden, so kann die Versetzung in eine andere
+Haftanstalt angeordnet werden. Dabei kann die Unterstützung der Direktion der Gefängnisse Kanton Zürich und der Direktion der kantonalen Strafanstalt in Anspruch genommen werden. Die Versetzung in diese
+Haftanstalten hat nach Absprache mit dem für Justizvollzug und Wiedereingliederung zuständigen Amt zu geschehen, soweit dies zeitlich möglich ist.15
 
 2. Effekten und Ausrüstung der Gefangenen
 Aufbewahrung
@@ -218,7 +216,7 @@ Gefängnisdienst in besonderen Zellen untergebracht.
 Gründen einer besonderen Überwachung bedürfen, sind nach Möglichkeit in einer Zelle mit Fernsehüberwachung unterzubringen. Der
 Betroffene ist über diese Überwachung zu informieren.
 
-1. 1. 13 - 79
+1. 4. 20 - 108
 
 5
 
@@ -311,7 +309,7 @@ kantonale Polizeikommandant auf Verlangen des Gefangenen einen
 anderen Arzt. Der Gefangene hat sich den ärztlichen Anordnungen zu
 unterziehen.
 2 Zahnärztliche Behandlungen erfolgen nur, soweit sie unaufschiebbar sind.
-1. 1. 13 - 79
+1. 4. 20 - 108
 
 7
 
@@ -399,7 +397,7 @@ Sendung ein Sicherheitsrisiko darstellen.6
 Gefangenen zuständige Stelle werden unkontrolliert an die zuständige
 Aufsichtsinstanz weitergeleitet.
 
-1. 1. 13 - 79
+1. 4. 20 - 108
 
 9
 
@@ -484,7 +482,7 @@ Gefangene alle drei Tage, erstmals am fünften Tag, Gelegenheit zum
 Einzelspaziergang.
 3 Bei Arreststrafen von mehr als fünf Tagen Dauer wird der Gefangene spätestens am fünften Tag vom Arzt, wenn er vorher in psychiatrischer Behandlung stand, vom Psychiater besucht.
 
-1. 1. 13 - 79
+1. 4. 20 - 108
 
 11
 
@@ -553,6 +551,8 @@ Kraft seit 1. Juli 2010.
 Kraft seit 1. Januar 2011.
 14 Fassung gemäss RRB vom 7. November 2012 (OS 67, 612; ABl 2012-11-16).
 In Kraft seit 1. Januar 2013.
-1. 1. 13 - 79
+15 Fassung gemäss RRB vom 12. Februar 2020 (OS 75, 81; ABl 2020-02-21). In
+Kraft seit 1. April 2020.
+1. 4. 20 - 108
 
 13
