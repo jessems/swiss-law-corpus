@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.310"
 title: "Regierungs- und Verwaltungsorganisationsverordnung"
 lang: "it"
-version: "2019-10-01"
-source: "https://www.lexfind.ch/tolv/50872/it"
+version: "2020-04-01"
+source: "https://www.lexfind.ch/tolv/185554/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9606"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinanza sull'organizzazione del Governo e
 dell'Amministrazione (OOGA)
-del 24 ottobre 2006 (stato 1 ottobre 2019)
+del 24 ottobre 2006 (stato 1 aprile 2020)
 
 emanata dal Governo il 24 ottobre 2006
 visti l'art. 49 della Costituzione cantonale 1) e l'art. 24 della legge sull'organizzazione
@@ -107,13 +107,10 @@ Dipartimento dell'educazione, cultura e protezione dell'ambiente
 
 170.310
 d)
-e)
-f)
-
 Dipartimento delle finanze e dei comuni
-Dipartimento costruzioni, trasporti e foreste
+e) * Dipartimento infrastrutture, energia e mobilità
+f)
 Cancelleria dello Stato quale organo di coordinamento
-
 Art. 10
 
 Settori di competenza dei Dipartimenti e della Cancelleria dello Stato
@@ -217,6 +214,8 @@ Decisione
 26.09.2017
 27.02.2018
 17.09.2019
+20.01.2020
+20.01.2020
 
 Entrata in vigore
 01.01.2007
@@ -224,12 +223,16 @@ Entrata in vigore
 01.01.2018
 01.03.2018
 01.10.2019
+01.04.2020
+01.04.2020
 
 Elemento
 atto normativo
 Allegato 1
 Allegato 1
 Allegato 1
+Allegato 1
+Art. 9 cpv. 1, e)
 Allegato 1
 
 Cambiamento
@@ -238,12 +241,16 @@ contenuto modificato
 contenuto modificato
 contenuto modificato
 contenuto modificato
+modifica
+contenuto modificato
 
 Rimando AGS
 2015-021
 2017-035
 2018-004
 2019-021
+2020-001
+2020-001
 
 5
 
@@ -252,6 +259,8 @@ Rimando AGS
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 9 cpv. 1, e)
+Allegato 1
 Allegato 1
 Allegato 1
 Allegato 1
@@ -261,39 +270,48 @@ Allegato 1
 
 Decisione
 24.10.2006
+20.01.2020
 30.06.2015
 26.09.2017
 27.02.2018
 17.09.2019
+20.01.2020
 
 Entrata in vigore
 01.01.2007
+01.04.2020
 01.01.2016
 01.01.2018
 01.03.2018
 01.10.2019
+01.04.2020
 
 Cambiamento
 prima versione
+modifica
+contenuto modificato
 contenuto modificato
 contenuto modificato
 contenuto modificato
 contenuto modificato
 
 Rimando AGS
+2020-001
 2015-021
 2017-035
 2018-004
 2019-021
+2020-001
 
 170.310-A1
 
 Allegato 1: Settori di competenza e articolazione dei
 Dipartimenti (art. 10 e 11)
-(Stato 1° ottobre 2019)
+(Stato 1° aprile 2020)
 
 1. Settori di competenza dei Dipartimenti e della Cancelleria
 dello Stato
+
 1.1.
 
 DIPARTIMENTO DELL'ECONOMIA PUBBLICA E
@@ -324,12 +342,12 @@ f) Turismo
 g) Economia
 – misure di promozione
 – sviluppo della piazza economica
-– sviluppo regionale
-– mantenimento imprese attive e nuovi insediamenti
-h) Statistica e registri
 1
 
 170.310-A1
+– sviluppo regionale
+– mantenimento imprese attive e nuovi insediamenti
+h) Statistica e registri
 i) Sviluppo del territorio
 – politica cantonale d'assetto del territorio
 – pianificazioni direttrici e delle utilizzazioni
@@ -372,13 +390,13 @@ c) Diritto di cittadinanza e diritto civile
 – naturalizzazioni
 – stato civile
 – cambiamenti del nome
+2
+
+170.310-A1
 – adozioni
 – diritto in materia di protezione dei minori e degli adulti
 d) Avvocatura e notariato
 
-2
-
-170.310-A1
 1.2.2. Sicurezza
 a) Polizia cantonale
 – compiti generali di polizia
@@ -419,13 +437,19 @@ n) Cooperazione cantonale per la sicurezza
 a) Case per anziani e di cura
 – sussidi
 – pianificazione
-b) Sepolture
-c) Stupefacenti
-d) Promozione della salute e prevenzione
-e) Polizia sanitaria
+
 3
 
 170.310-A1
+b)
+c)
+d)
+e)
+
+Sepolture
+Stupefacenti
+Promozione della salute e prevenzione
+Polizia sanitaria
 – vigilanza
 – autorizzazioni
 f) Tutela della salute
@@ -470,18 +494,20 @@ b)
 c)
 d)
 
+4
+
 Cultura e promozione delle lingue
 Archeologia e Servizio monumenti
 Archivio di Stato e Biblioteca cantonale
 Musei cantonali
 
+170.310-A1
 1.3.3. Protezione dell'ambiente
 a)
 b)
 c)
 d)
 e)
-4
 
 Natura e paesaggio
 Acque e acque di scarico
@@ -489,7 +515,6 @@ Rifiuti, estrazione di inerti e suolo
 Aria, rumore, radiazioni e clima
 Prevenzione degli incidenti rilevanti e servizio avarie
 
-170.310-A1
 1.4.
 
 DIPARTIMENTO DELLE FINANZE E DEI COMUNI
@@ -520,10 +545,13 @@ a) Vigilanza sui comuni
 b) Riforma dei comuni
 c) Perequazione finanziaria per i comuni
 
+5
+
+170.310-A1
 1.5.
 
-DIPARTIMENTO COSTRUZIONI, TRASPORTI E
-FORESTE
+DIPARTIMENTO INFRASTRUTTURE, ENERGIA E
+MOBILITÀ
 
 1.5.1. Costruzioni
 a) Costruzione e manutenzione strade
@@ -535,9 +563,7 @@ b) Opere idrauliche (protezione contro le piene)
 c) Edilizia
 – progetti di costruzione
 – gestione di immobili
-5
 
-170.310-A1
 1.5.2. Acqua ed energia
 a) Sfruttamento della forza idrica
 b) Sfruttamento dell'energia e consulenza energetica 1))
@@ -562,16 +588,21 @@ c) Conservazione del bosco
 d) Organizzazione forestale e istruzione
 
 1.5.5. Caccia, pesca, protezione degli spazi vitali e delle specie
-a)
-b)
+a) Vigilanza sulla caccia
+b) Pianificazione della caccia
+1)
+
+6
+
+Nuova denominazione "Efficienza energetica", cfr. DG n. 630 del 22 maggio 2007
+
+170.310-A1
 c)
 d)
 e)
 f)
 g)
 
-Vigilanza sulla caccia
-Pianificazione della caccia
 Cura della selvaggina
 Vigilanza sulla pesca
 Gestione della pesca
@@ -589,6 +620,10 @@ d)
 e)
 f)
 g)
+h)
+i)
+j)
+k)
 
 Servizi generali di stato maggiore per il Governo
 Sostegno al Governo nella direzione
@@ -597,19 +632,6 @@ Coordinamento delle relazioni esterne
 Coordinamento electronic government
 Diritti politici
 Servizio traduzioni per il Governo e l'Amministrazione cantonale
-
-1)
-
-Nuova denominazione "Efficienza energetica", cfr. DG n. 630 del 22 maggio 2007
-
-6
-
-170.310-A1
-h)
-i)
-j)
-k)
-
 Legislazione formale
 Protezione dei dati (organo di sorveglianza)
 Servizi centrali (servizio postale, servizio stampati e materiale, legalizzazioni)
@@ -636,7 +658,12 @@ g) Ufficio dell'economia e del turismo
 h) Ufficio per lo sviluppo del territorio
 i) Ufficio del servizio sociale
 Al Dipartimento dell'economia pubblica e socialità è attribuito:
-– Istituto delle assicurazioni sociali
+7
+
+170.310-A1
+–
+
+Istituto delle assicurazioni sociali
 
 2.2.
 
@@ -652,10 +679,6 @@ f) Ufficio del militare e della protezione civile
 g) Ufficio dell'igiene pubblica
 h) Procura pubblica
 i) Autorità di protezione dei minori e degli adulti
-
-7
-
-170.310-A1
 Al Dipartimento di giustizia, sicurezza e sanità sono attribuiti:
 a) Servizi psichiatrici dei Grigioni
 b) Assicurazione fabbricati
@@ -678,6 +701,9 @@ a) Centro di formazione in campo sanitario e sociale
 b) Alta scuola pedagogica
 c) Scuola universitaria professionale dei Grigioni
 
+8
+
+170.310-A1
 2.4.
 
 DIPARTIMENTO DELLE FINANZE E DEI COMUNI
@@ -693,28 +719,21 @@ g) Ufficio per i comuni
 h) Controllo delle finanze (attribuito dal punto di vista amministrativo)
 Al Dipartimento delle finanze e dei comuni sono attribuiti:
 a) Cassa pensioni dei Grigioni1
-b) Banca Cantonale Grigione1
-1
+b) Banca Cantonale Grigione2
 
-8
-
-Rettifica informale secondo l'art. 12 cpv. 1 della legge sulle pubblicazioni ufficiali
-(CSC 180.100)
-
-170.310-A1
 2.5.
 
-DIPARTIMENTO COSTRUZIONI, TRASPORTI E
-FORESTE
+DIPARTIMENTO INFRASTRUTTURE, ENERGIA E
+MOBILITÀ
 
-Il Dipartimento costruzioni, trasporti e foreste si articola come segue:
+Il Dipartimento infrastrutture, energia e mobilità si articola come segue:
 a) Segretariato del Dipartimento
 b) Ufficio edile
 c) Ufficio dell'energia e dei trasporti
 d) Ufficio tecnico
 e) Ufficio foreste e pericoli naturali
 f) Ufficio per la caccia e la pesca
-Al Dipartimento costruzioni, trasporti e foreste è attribuito:
+Al Dipartimento infrastrutture, energia e mobilità è attribuito:
 – Centro di formazione forestale Maienfeld
 
 2.6.
@@ -722,16 +741,29 @@ Al Dipartimento costruzioni, trasporti e foreste è attribuito:
 CANCELLERIA DELLO STATO
 
 La Cancelleria dello Stato si articola come segue:
-a) Sostegno alla direzione
-b) Servizi generali
-c) Segreteria Direzione della Cancelleria
-d) Segreteria del Gran Consiglio
-Alla Cancelleria dello Stato è attribuito:
-– Servizio di vigilanza sulla protezione dei dati
-
 1
 
+2
+
+Rettifica informale secondo l'art. 12 cpv. 1 della legge sulle pubblicazioni ufficiali
+(CSC 180.100)
 Rettifica informale secondo l'art. 12 cpv. 1 della legge sulle pubblicazioni ufficiali
 (CSC 180.100)
 
 9
+
+170.310-A1
+a)
+b)
+c)
+d)
+
+Sostegno alla direzione
+Servizi generali
+Segreteria Direzione della Cancelleria
+Segreteria del Gran Consiglio
+
+Alla Cancelleria dello Stato è attribuito:
+– Servizio di vigilanza sulla protezione dei dati
+
+10

@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.310"
 title: "Regierungs- und Verwaltungsorganisationsverordnung"
 lang: "de"
-version: "2019-10-01"
-source: "https://www.lexfind.ch/tolv/50872/de"
+version: "2020-04-01"
+source: "https://www.lexfind.ch/tolv/185554/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9606"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Regierungs- und Verwaltungsorganisationsverordnung
 (RVOV)
-Vom 24. Oktober 2006 (Stand 1. Oktober 2019)
+Vom 24. Oktober 2006 (Stand 1. April 2020)
 
 Gestützt auf Art. 49 der Kantonsverfassung1) und Art. 24 des Regierungs- und Verwaltungsorganisationsgesetzes2)
 von der Regierung erlassen am 24. Oktober 2006
@@ -109,8 +109,7 @@ c)
 Erziehungs-, Kultur- und Umweltschutzdepartement
 d)
 Departement für Finanzen und Gemeinden
-e)
-Bau-, Verkehrs- und Forstdepartement
+e) * Departement für Infrastruktur, Energie und Mobilität
 f)
 Standeskanzlei als Stabsstelle
 Art. 10
@@ -207,6 +206,8 @@ Beschluss
 26.09.2017
 27.02.2018
 17.09.2019
+20.01.2020
+20.01.2020
 
 Inkrafttreten
 01.01.2007
@@ -214,12 +215,16 @@ Inkrafttreten
 01.01.2018
 01.03.2018
 01.10.2019
+01.04.2020
+01.04.2020
 
 Element
 Erlass
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
+Art. 9 Abs. 1, e)
 Anhang 1
 
 Änderung
@@ -228,12 +233,16 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+geändert
+Inhalt geändert
 
 AGS Fundstelle
 2015-021
 2017-035
 2018-004
 2019-021
+2020-001
+2020-001
 
 5
 
@@ -242,6 +251,8 @@ AGS Fundstelle
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 9 Abs. 1, e)
+Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -251,36 +262,44 @@ Anhang 1
 
 Beschluss
 24.10.2006
+20.01.2020
 30.06.2015
 26.09.2017
 27.02.2018
 17.09.2019
+20.01.2020
 
 Inkrafttreten
 01.01.2007
+01.04.2020
 01.01.2016
 01.01.2018
 01.03.2018
 01.10.2019
+01.04.2020
 
 Änderung
 Erstfassung
+geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 
 AGS Fundstelle
+2020-001
 2015-021
 2017-035
 2018-004
 2019-021
+2020-001
 
 170.310-A1
 
 Anhang 1: Aufgabenbereiche und Gliederung der
 Departemente (Art. 10 und 11)
-(Stand 1. Oktober 2019)
+(Stand 1. April 2020)
 
 1. Aufgabenbereiche der Departemente und der Standeskanzlei
 
@@ -522,7 +541,8 @@ c) Finanzausgleich für Gemeinden
 170.310-A1
 1.5.
 
-BAU-, VERKEHRS- UND FORSTDEPARTEMENT
+DEPARTEMENT FÜR INFRASTRUKTUR, ENERGIE UND
+MOBILITÄT
 
 1.5.1. Bau
 a) Strassenbau und -unterhalt
@@ -561,7 +581,6 @@ d) Forstorganisation und Schulung
 1.5.5. Jagd, Fischerei, Lebensraum- und Artenschutz
 a) Jagdaufsicht
 b) Jagdplanung
-c) Wildhege
 1)
 
 6
@@ -569,11 +588,13 @@ c) Wildhege
 Neue Bezeichnung „Energieeffizienz“, vgl. RB-Nr. 630 vom 22. Mai 2007
 
 170.310-A1
+c)
 d)
 e)
 f)
 g)
 
+Wildhege
 Fischereiaufsicht
 Fischereibewirtschaftung
 Fischereibetrieb
@@ -627,7 +648,6 @@ h) Amt für Raumentwicklung
 i) Sozialamt
 Dem Departement für Volkswirtschaft und Soziales ist zugewiesen:
 – Sozialversicherungsanstalt
-
 7
 
 170.310-A1
@@ -689,16 +709,17 @@ b) Graubündner Kantonalbank2
 
 2.5.
 
-BAU-, VERKEHRS- UND FORSTDEPARTEMENT
+DEPARTEMENT FÜR INFRASTRUKTUR, ENERGIE UND
+MOBILITÄT
 
-Das Bau-, Verkehrs- und Forstdepartement gliedert sich wie folgt:
+Das Departement für Infrastruktur, Energie und Mobilität gliedert sich wie folgt:
 a) Departementssekretariat
 b) Hochbauamt
 c) Amt für Energie und Verkehr
 d) Tiefbauamt
 e) Amt für Wald und Naturgefahren
 f) Amt für Jagd und Fischerei
-Dem Bau-, Verkehrs- und Forstdepartement ist zugewiesen:
+Dem Departement für Infrastruktur, Energie und Mobilität ist zugewiesen:
 – Bildungszentrum Wald Maienfeld
 
 2.6.
@@ -707,7 +728,6 @@ STANDESKANZLEI
 
 Die Standeskanzlei gliedert sich wie folgt:
 a) Führungsunterstützung
-b) Allgemeine Dienste
 1
 2
 
@@ -717,6 +737,7 @@ Formlose Berichtigung gemäss Art. 12 Abs. 1 des Publikationsgesetzes (BR 180.10
 9
 
 170.310-A1
+b) Allgemeine Dienste
 c) Sekretariat Kanzleidirektion
 d) Ratssekretariat
 Der Standeskanzlei ist zugewiesen:
