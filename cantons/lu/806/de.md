@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "806"
 title: "Verordnung über die anderen bewilligungspflichtigen Berufe im Gesundheitswesen und über die bewilligungspflichtigen Betriebe mit solchen Berufsleuten"
 lang: "de"
-version: "2016-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/806/versions/2629/show_as_json"
+version: "2020-04-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/806/versions/3557/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11176"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die anderen bewilligungspflichtigen Berufe im Gesundheitswesen und über die bewilligungspflichtigen Betriebe mit solchen Berufsleuten
 
-vom 28.04.2009 (Stand 01.01.2016)
+vom 28.04.2009 (Stand 01.04.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -29,14 +29,14 @@ beschliesst:
 
 <sup>1</sup> Die Verordnung
 
-- a. bestimmt die nichtuniversitären, anderen Berufe im Gesundheitswesen gemäss § 36 des Gesundheitsgesetzes vom 13. September 2005[^2], die eine Berufsausübungsbewilligung gemäss § 16 Absatz 1 dieses Gesetzes benötigen, regelt die fachlichen Anforderungen für diese Berufsausübungsbewilligungen und legt die mit der Berufsausübung verbundenen besonderen Rechte und Pflichten fest,
+- a. \* bestimmt die nichtuniversitären, anderen Berufe im Gesundheitswesen gemäss § 36 des Gesundheitsgesetzes vom 13. September 2005[^2], die eine Berufsausübungsbewilligung gemäss § 16 Absatz 1 dieses Gesetzes benötigen, regelt die fachlichen Anforderungen für diese Berufsausübungsbewilligungen und legt für sie und die nach dem Bundesgesetz über die Gesundheitsberufe (Gesundheitsberufegesetz) vom 30. September 2016[^3] bewilligungspflichtigen Berufe die mit der Berufsausübung verbundenen besonderen Rechte und Pflichten fest,
 - b. regelt die Einzelheiten für die Betriebe im Gesundheitswesen gemäss § 37 Absatz 1d des Gesundheitsgesetzes.
 
-<sup>2</sup> Die fachlich selbständige und gewerbsmässige Ausübung der Akupunktur und nicht bewilligungspflichtiger Tätigkeiten durch Personen, die nicht Ärztinnen und Ärzte, Zahnärztinnen und -ärzte, Chiropraktorinnen und Chiropraktoren oder Tierärztinnen und -ärzte sind, richtet sich nach der Verordnung über die Ausübung der Akupunktur und anderer Methoden der Komplementärmedizin vom 16. Dezember 2008[^3]. \*
+<sup>2</sup> Die fachlich eigenverantwortliche Ausübung der Akupunktur und nicht bewilligungspflichtiger Tätigkeiten durch Personen, die nicht Ärztinnen und Ärzte, Zahnärztinnen und -ärzte, Chiropraktorinnen und Chiropraktoren oder Tierärztinnen und -ärzte sind, richtet sich nach der Verordnung über die Ausübung der Akupunktur und anderer Methoden der Komplementärmedizin vom 16. Dezember 2008[^4]. \*
 
-<sup>3</sup> Die fachlich selbständige und gewerbsmässige Ausübung der Psychotherapie durch Personen, die nicht Ärztinnen und Ärzte sind, richtet sich nach der Psychotherapeutenverordnung vom 9. Dezember 2008[^4].
+<sup>3</sup> Die fachlich eigenverantwortliche Ausübung der Psychotherapie durch Personen, die nicht Ärztinnen und Ärzte sind, richtet sich nach der Psychotherapeutenverordnung vom 9. Dezember 2008[^5]. \*
 
-<sup>4</sup> Die Einzelheiten über die Betriebsbewilligungen für öffentliche Apotheken, Versandapotheken, Privatapotheken, Spitalapotheken und Apotheken von Heimen und anderen Institutionen sowie für Drogerien und Betriebe, die Blut und Blutprodukte nur lagern, sind in der Heilmittelverordnung vom 28. April 2009[^5] geregelt.
+<sup>4</sup> Die Einzelheiten über die Betriebsbewilligungen für öffentliche Apotheken, Versandapotheken, Privatapotheken, Spitalapotheken und Apotheken von Heimen und anderen Institutionen sowie für Drogerien und Betriebe, die Blut und Blutprodukte nur lagern, sind in der Heilmittelverordnung vom 28. April 2009[^6] geregelt.
 
 ###### § 2 Tätigkeitsbereich
 
@@ -44,13 +44,15 @@ beschliesst:
 
 ###### § 3 Melde- und Hinweispflichten
 
-<sup>1</sup> Aufnahme, Verlegung und Einstellung der fachlich selbständigen Tätigkeit oder des Betriebes sowie Namenswechsel sind der gemäss § 11 zuständigen Dienststelle umgehend zu melden. \*
+<sup>1</sup> Aufnahme, Verlegung und Einstellung der fachlich eigenverantwortlichen Tätigkeit oder des Betriebes sowie Namenswechsel sind der gemäss § 11 zuständigen Dienststelle umgehend zu melden. \*
 
-<sup>2</sup> Berufsleute gemäss § 11 haben übertragbare Krankheiten im Sinn des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten des Menschen vom 18. Dezember 1970[^6] und von Seuchen nach dem Tierseuchengesetz vom 1. Juli 1966[^7] sowie den Verdacht auf solche Krankheiten und Seuchen sofort einem Arzt oder einer Ärztin beziehungsweise einem Tierarzt oder einer Tierärztin zu melden.
+<sup>2</sup> Berufsleute gemäss § 11 haben übertragbare Krankheiten im Sinn des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten des Menschen vom 18. Dezember 1970[^7] und von Seuchen nach dem Tierseuchengesetz vom 1. Juli 1966[^8] sowie den Verdacht auf solche Krankheiten und Seuchen sofort einem Arzt oder einer Ärztin beziehungsweise einem Tierarzt oder einer Tierärztin zu melden.
 
 <sup>3</sup> Sie haben bei anderen festgestellten Krankheiten, die einer ärztlichen, zahnärztlichen oder tierärztlichen Behandlung bedürfen, die Personen, die sie aufsuchen, an einen Arzt oder eine Ärztin, an einen Zahnarzt oder eine Zahnärztin oder einen Tierarzt oder eine Tierärztin zu verweisen.
 
-<sup>4</sup> Angehörige ausländischer Staaten, die aufgrund staatsvertraglicher Bestimmungen während längstens 90 Tagen pro Kalenderjahr einen anderen bewilligungspflichtigen Beruf im Gesundheitswesen in der Schweiz ohne Bewilligung selbständig ausüben dürfen, müssen sich gemäss dem Verfahren melden, das im Bundesgesetz über die Meldepflicht und die Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und -erbringern in reglementierten Berufen vom 14. Dezember 2012[^8] festgelegt ist. Sie dürfen ihren Beruf erst ausüben, wenn die nach § 11 zuständige Dienststelle die Erfüllung der entsprechenden Voraussetzungen bestätigt hat. \*
+<sup>3<sup>bis</sup></sup> Inhaberinnen und Inhaber einer Bewilligung gemäss dem Gesundheitsberufegesetz des Bundes eines anderen Kantons, die ihren Gesundheitsberuf während längstens 90 Tagen pro Kalenderjahr im Kanton Luzern in eigener fachlicher Verantwortung ausüben wollen, haben dies der Dienststelle Gesundheit und Sport schriftlich zu melden. Mit der Meldung ist die Kopie der Berufsausübungsbewilligung des anderen Kantons und eine Unbedenklichkeitsbescheinigung der Behörde einzureichen, welche diese Bewilligung erteilt hat. Sie dürfen ihren Beruf erst ausüben, wenn die Dienststelle Gesundheit und Sport die Erfüllung der entsprechenden Voraussetzungen bestätigt hat. \*
+
+<sup>4</sup> Angehörige ausländischer Staaten, die aufgrund staatsvertraglicher Bestimmungen während längstens 90 Tagen pro Kalenderjahr einen anderen bewilligungspflichtigen Beruf im Gesundheitswesen in der Schweiz ohne Bewilligung fachlich eigenverantwortlich ausüben dürfen, müssen sich gemäss dem Verfahren melden, das im Bundesgesetz über die Meldepflicht und die Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und -erbringern in reglementierten Berufen vom 14. Dezember 2012[^9] festgelegt ist. Sie dürfen ihren Beruf erst ausüben, wenn die nach § 11 zuständige Dienststelle die Erfüllung der entsprechenden Voraussetzungen bestätigt hat. \*
 
 ###### § 4 Anwesenheitspflicht
 
@@ -80,7 +82,7 @@ beschliesst:
 
 ###### § 9 Stellvertretung
 
-<sup>1</sup> Zur Stellvertretung ist befugt, wer die Voraussetzungen zur selbständigen Berufsausübung erfüllt. Vorbehalten bleiben die Ausnahmen gemäss dieser Verordnung.
+<sup>1</sup> Zur Stellvertretung ist befugt, wer die Voraussetzungen zur fachlich eigenverantwortlichen Berufsausübung erfüllt. Vorbehalten bleiben die Ausnahmen gemäss dieser Verordnung. \*
 
 <sup>2</sup> Für Entscheide im Zusammenhang mit einer Stellvertreterbewilligung sind die Dienststellen gemäss § 11 zuständig. \*
 
@@ -94,7 +96,7 @@ beschliesst:
 
 <sup>4</sup> Akademische Titel sind so zu verwenden, wie sie verliehen wurden. Titel, die über die akademische Qualifikation täuschen können, dürfen nur unter Nennung des Namens oder des Ortes der verleihenden Hochschule oder des Herkunftsstaates verwendet werden. \*
 
-<sup>5</sup> Bei Bekanntmachungen, insbesondere auf dem Praxisschild und im Internet, sind die Berufsleute mit Berufsausübungsbewilligung namentlich zu nennen. Bei Betrieben, die nicht den fachlich selbständigen Berufspersonen selber gehören, ist zusätzlich auch der Inhaber oder die Inhaberin des Betriebes anzuführen. \*
+<sup>5</sup> Bei Bekanntmachungen, insbesondere auf dem Praxisschild und im Internet, sind die Berufsleute mit Berufsausübungsbewilligung namentlich zu nennen. Bei Betrieben, die nicht den fachlich eigenverantwortlich tätigen Berufspersonen selber gehören, ist zusätzlich auch der Inhaber oder die Inhaberin des Betriebes anzuführen. \*
 
 <sup>6</sup> Berufsleute nach § 11 machen nur Werbung, die objektiv ist, dem öffentlichen Bedürfnis entspricht und weder irreführend noch aufdringlich ist. Insbesondere dürfen sie nicht auf die Tätigkeiten eines universitären Medizinalberufes oder eines anderen bewilligungspflichtigen Berufes im Gesundheitswesen hinweisen. \*
 
@@ -104,17 +106,18 @@ beschliesst:
 
 ###### § 11 \* Bewilligungspflichtige Berufe
 
-<sup>1</sup> Eine Berufsausübungsbewilligung der Dienststelle Gesundheit und Sport[^9] benötigt, wer folgende Berufe fachlich selbständig und gewerbsmässig ausübt:
+<sup>1</sup> Eine Berufsausübungsbewilligung der Dienststelle Gesundheit und Sport[^10] benötigt, wer folgende Berufe fachlich eigenverantwortlich ausübt: \*
 
-- a. Augenoptiker oder -optikerin,
+- a. \* Optometrist oder Optometristin,
 - b. Dentalhygieniker oder Dentalhygienikerin,
 - c. Drogist oder Drogistin,
-- d. Entbindungshelfer oder Hebamme,
+- d. \* Hebamme,
 - e. Ergotherapeut oder -therapeutin,
 - f. Ernährungsberater oder -beraterin,
 - g. Leiter oder Leiterin eines Laboratoriums,
 - h. Logopäde oder Logopädin,
 - i. medizinischer Masseur oder medizinische Masseurin,
+- i<sup>bis</sup>. \* Neuropsychologe oder -psycholgin,
 - j. Osteopath oder Osteopathin,
 - k. Pflegefachmann oder -fachfrau,
 - l. Physiotherapeut oder -therapeutin,
@@ -128,14 +131,19 @@ beschliesst:
 
 <sup>2</sup> Die zuständige Dienststelle ist verantwortlich für alle Entscheide im Zusammenhang mit der Berufsausübungs-, der Stellvertretungs- und allenfalls der Betriebsbewilligung sowie für die Publikation der erteilten Bewilligungen, der Entzüge oder des anderweitigen Erlöschens von Bewilligungen gemäss § 21 des Gesundheitsgesetzes. Vorbehalten bleibt die Betriebsbewilligung für Organisationen der Krankenpflege und der Hilfe zu Hause gemäss § 36 Absatz 3. \*
 
+<sup>3</sup> Bei den gemäss dem Gesundheitsberufegesetz des Bundes[^11] bewilligungspflichtigen Berufen ist die Dienststelle Gesundheit und Sport zudem zuständig für \*
+
+- a. die Meldung an das Bundesamt für Gesundheit über die Erteilung, die Verweigerung, den Entzug und jede Änderung der Bewilligung zur fachlich eigenverantwortlichen Berufsausübung, insbesondere jede Einschränkung der Bewilligung sowie jede Disziplinarmassnahme;
+- b. die Befreiung vom Berufsgeheimnis im Sinn von Artikel 321 Ziffer 2 des Schweizerischen Strafgesetzbuches[^12].
+
 ###### § 12 Bewilligungsgesuch
 
 <sup>1</sup> Das Bewilligungsgesuch ist der gemäss § 11 zuständigen Dienststelle einzureichen. \*
 
 <sup>2</sup> Dem Gesuch sind beizufügen
 
-- a. die erforderlichen Fähigkeitsausweise beziehungsweise Diplome und gegebenenfalls die Bescheinigung der zuständigen Stelle über die Anerkennung der Gleichwertigkeit anderer Ausweise,
-- b. ein Auszug aus dem Zentralstrafregister oder ein gleichwertiges Dokument des Herkunftsstaates,
+- a. \* der Nachweis des für die Bewilligungserteilung erforderlichen Bildungsabschlusses,
+- b. \* ein Auszug aus dem Schweizerischen Strafregister oder ein gleichwertiges Dokument des Herkunftsstaates,
 - c. Unterlagen über eine genügende Berufshaftpflichtversicherung oder über andere, gleichwertige Sicherheiten,
 
 Ausserdem ist die Praxis- oder Betriebsadresse anzugeben.
@@ -144,22 +152,22 @@ Ausserdem ist die Praxis- oder Betriebsadresse anzugeben.
 
 <sup>3<sup>bis</sup></sup> Gesuchstellerinnen und Gesuchsteller, die nicht deutscher Muttersprache sind, haben den Nachweis über gute Kenntnisse der deutschen Sprache zu erbringen, in der Regel in Form eines offiziellen Sprachdiploms mit Sprachniveau mindestens B2 gemäss dem Gemeinsamen Europäischen Referenzrahmen für Sprachen. \*
 
-## 2.2 Augenoptiker oder -optikerin
+## 2.2 Optometrist oder Optometristin \*
 
 ###### § 13 Bewilligungsvoraussetzungen
 
-<sup>1</sup> Eine Bewilligung als Augenoptiker oder -optikerin erhält, wer
+<sup>1</sup> Die Bewilligung als Optometrist oder Optometristin setzt den Bachelor of Science in Optometrie FH voraus. Diesem gleichgestellt sind \*
 
-- a. den eidgenössische Fähigkeitsausweis als gelernter Augenoptiker oder als gelernte Augenoptikerin oder
-- b. \* das Diplom der höheren Fachprüfung als diplomierter Augenoptiker oder diplomierte Augenoptikerin oder als Optometrist FH oder Optometristin FH erworben hat.
+- a. \* der Bildungsabschluss für «Optometrist» oder «Optometristin» gemäss Artikel 13 der Gesundheitsberufeanerkennungsverordnung (GesBAV) vom 13. Dezember 2019[^13],
+- b. \* ein vom Schweizerischen Roten Kreuz als gleichwertig anerkannter ausländischer Bildungsabschluss.
 
-<sup>2</sup> Ausländische Fähigkeitsausweise werden berücksichtigt, wenn sie vom Bundesamt für Berufsbildung und Technologie als gleichwertig anerkannt sind.
+<sup>2</sup> … \*
 
 ###### § 14 Tätigkeitsbereich
 
-<sup>1</sup> Die Bewilligung gemäss § 13 Absatz 1a berechtigt zum Verkauf und zur Anfertigung von Brillen und anderen Sehhilfen nach ärztlicher Verordnung oder aufgrund von optometrischen Messungen, die von einer dazu berechtigten Person vorgenommen wurden.
+<sup>1</sup> … \*
 
-<sup>2</sup> Die Bewilligung gemäss § 13 Absatz 1b berechtigt zum Verkauf und zur Anfertigung von Brillen und anderen Sehhilfen, zur Durchführung von optometrischen Messungen sowie zur Anpassung und selbständigen Abgabe von Kontaktlinsen.
+<sup>2</sup> Die Bewilligung berechtigt zum Verkauf und zur Anfertigung von Brillen und anderen Sehhilfen, zur Durchführung von optometrischen Messungen sowie zur Anpassung und selbständigen Abgabe von Kontaktlinsen. \*
 
 <sup>3</sup> Die Bewilligungsinhaberinnen und -inhaber
 
@@ -174,7 +182,7 @@ Ausserdem ist die Praxis- oder Betriebsadresse anzugeben.
 
 ###### § 15 \* Ausbildungspraktikum
 
-<sup>1</sup> Augenoptikerinnen und Augenoptiker, die das Diplom der höheren Fachprüfung als diplomierter Augenoptiker oder diplomierte Augenoptikerin oder als Optometrist FH oder Optometristin FH erwerben wollen, dürfen unter der Verantwortung von Augenoptikerinnen und Augenoptikern mit einer Bewilligung gemäss § 13 Absatz 1b Brillengläser bestimmen und Kontaktlinsen anpassen.
+<sup>1</sup> Personen, die den Bachelor of Science in Optometrie FH erwerben wollen, dürfen unter der Verantwortung von Optometristinnen und Optometristen mit einer Bewilligung Brillengläser bestimmen und Kontaktlinsen anpassen. \*
 
 ## 2.3 Dentalhygieniker oder -hygienikerin
 
@@ -224,19 +232,19 @@ Ausserdem ist die Praxis- oder Betriebsadresse anzugeben.
 
 <sup>2</sup> Beim Tod eines Drogisten oder einer Drogistin kann die Dienststelle Gesundheit und Sport einen Drogisten oder eine Drogistin mit einem Fähigkeitsausweis gemäss § 18 ermächtigen, die Drogerie vorübergehend weiterzuführen.
 
-## 2.5 Entbindungshelfer oder Hebamme
+## 2.5 Hebamme \*
 
 ###### § 21 Bewilligungsvoraussetzungen
 
-<sup>1</sup> Eine Bewilligung als Entbindungshelfer oder Hebamme erhält, wer
+<sup>1</sup> Die Bewilligung als Hebamme setzt den Bachelor of Science in Hebamme FH voraus. Diesem gleichgestellt sind \*
 
-- a. den eidgenössischen Fähigkeitsausweis als diplomierter Entbindungshelfer HF oder als diplomierte Hebamme HF oder einen vom Bundesamt für Berufsbildung und Technologie als gleichwertig anerkannten ausländischen Fähigkeitsausweis oder
-- b. das Diplom einer vom Schweizerischen Roten Kreuz anerkannten Schule oder ein von dieser Stelle als gleichwertig anerkanntes Diplom erworben hat und
-- c. eine zweijährige praktische Tätigkeit bei einem Entbindungshelfer oder einer Hebamme , der oder die nach der eidgenössischen Verordnung über die Krankenversicherung vom 27. Juni 1995[^10] zugelassen ist, in der geburtshilflichen Abteilung eines Spitals oder in einer fachärztlichen Praxis unter der Leitung eines Entbindungshelfers oder einer Hebamme nachweist.
+- a. \* die Bildungsabschlüsse für «Hebamme» gemäss Artikel 11 der Gesundheitsberufeanerkennungsverordnung,
+- b. \* ein vom Schweizerischen Roten Kreuz als gleichwertig anerkannter ausländischer Bildungsabschluss.
+- c. \* …
 
 <sup>2</sup> … \*
 
-<sup>3</sup> Die Dienststelle Gesundheit und Sport kann die Bewilligung auf die Betreuung während der Schwangerschaft und auf die Wochenbettpflege beschränken.
+<sup>3</sup> … \*
 
 ###### § 22 Tätigkeitsbereich
 
@@ -248,27 +256,27 @@ Ausserdem ist die Praxis- oder Betriebsadresse anzugeben.
 - d. Wöchnerinnen und Neugeborene zu pflegen,
 - e. im Rahmen der Berufsausübung diejenigen Arzneimittel anzuwenden, die von der Dienststelle Gesundheit und Sport bezeichnet werden.
 
-<sup>2</sup> Hebammen und Entbindungshelfer haben
+<sup>2</sup> Hebammen haben \*
 
 - a. bei Komplikationen während der Schwangerschaft, der Geburt oder des Wochenbetts einen Arzt oder eine Ärztin beizuziehen,
 - b. Patientinnen und Patienten in Notfällen in ein Spital einzuweisen,
 - c. \* der Dienststelle Gesundheit und Sport jährlich die betreuten Geburten zu melden.
 
+<sup>3</sup> Die Dienststelle Gesundheit und Sport kann die Bewilligung auf die Betreuung während der Schwangerschaft und auf die Wochenbettpflege beschränken. \*
+
 ###### § 23 \* …
 
-###### § 24 Befreiung vom Berufsgeheimnis
-
-<sup>1</sup> Zuständig für die Befreiung der Hebammen und Entbindungshelfer vom Berufsgeheimnis im Sinn von Artikel 321 Ziffer 2 des Schweizerischen Strafgesetzbuches[^11] ist die Dienststelle Gesundheit und Sport.
+###### § 24 \* …
 
 ## 2.6 Ergotherapeut oder -therapeutin und Organisationen der Ergotherapie
 
 ###### § 25 Bewilligungsvoraussetzungen
 
-<sup>1</sup> Eine Bewilligung als Ergotherapeut oder -therapeutin erhält, wer
+<sup>1</sup> Die Bewilligung als Ergotherapeut oder Ergotherapeutin setzt den Bachelor of Science in Ergotherapie FH voraus. Diesem gleichgestellt sind \*
 
-- a. den eidgenössischen Fähigkeitsausweis als diplomierter Ergotherapeut HF oder als diplomierte Ergotherapeutin HF oder einen vom Bundesamt für Berufsbildung und Technologie als gleichwertig anerkannten ausländischen Fähigkeitsausweis oder
-- b. das Diplom einer vom Schweizerischen Roten Kreuz anerkannten Schule oder ein von dieser Stelle als gleichwertig anerkanntes Diplom erworben hat und
-- c. eine zweijährige praktische Tätigkeit bei einem Ergotherapeuten oder einer Ergotherapeutin, der oder die nach der eidgenössischen Verordnung über die Krankenversicherung zugelassen ist, oder in einem Spital, einer Arztpraxis oder einer Organisation der Ergotherapie unter der Leitung eines Ergotherapeuten oder einer Ergotherapeutin nachweist, welcher oder welche die Zulassungsvoraussetzungen der Verordnung über die Krankenversicherung erfüllt.
+- a. \* die Bildungsabschlüsse für «Ergotherapeut» oder «Ergotherapeutin» gemäss Artikel 10 der Gesundheitsberufeanerkennungsverordnung,
+- b. \* ein vom Schweizerischen Roten Kreuz als gleichwertig anerkannter ausländischer Bildungsabschluss.
+- c. \* …
 
 <sup>2</sup> Organisationen der Ergotherapie erhalten eine Betriebsbewilligung, wenn sie durch eine Person geleitet werden, die eine Bewilligung gemäss Absatz 1 besitzt, über das Fachpersonal verfügen, das für die Erbringung der Leistungen notwendig ist, und entsprechend eingerichtet sind.
 
@@ -284,17 +292,17 @@ Ausserdem ist die Praxis- oder Betriebsadresse anzugeben.
 
 ###### § 27 Bewilligungsvoraussetzungen
 
-<sup>1</sup> Eine Bewilligung als Ernähungsberater oder -beraterin erhält, wer
+<sup>1</sup> Die Bewilligung als Ernährungsberater oder Ernährungsberaterin setzt den Bachelor of Science in Ernährung und Diätetik FH voraus. Diesem gleichgestellt sind \*
 
-- a. den eidgenössischen Fähigkeitsausweis als diplomierter Ernährungsberater HF oder als diplomierte Ernährungsberaterin HF oder einen vom Bundesamt für Berufsbildung und Technologie als gleichwertig anerkannten ausländischen Fähigkeitsausweis oder
-- b. das Diplom einer vom Schweizerischen Roten Kreuz anerkannten Schule oder ein von dieser Stelle als gleichwertig anerkanntes Diplom erworben hat und
-- c. eine zweijährige praktische Tätigkeit bei einem Ernährungsberater oder einer Ernährungsberaterin, der oder die nach der eidgenössischen Verordnung über die Krankenversicherung zugelassen ist, oder in einem Spital, einer Arztpraxis oder einer anderen privaten oder öffentlichen Organisation unter der Leitung eines Ernährungsberaters oder einer Ernährungsberaterin nachweist, welcher oder welche die Zulassungsvoraussetzungen der Verordnung über die Krankenversicherung erfüllt.
+- a. \* die Bildungsabschlüsse für «Ernährungsberater» oder «Ernährungsberaterin» gemäss Artikel 12 der Gesundheitsberufeanerkennungsverordnung,
+- b. \* ein vom Schweizerischen Roten Kreuz als gleichwertig anerkannter ausländischer Bildungsabschluss.
+- c. \* …
 
 <sup>2</sup> Organisationen der Ernährungsberatung erhalten eine Betriebsbewilligung, wenn sie durch eine Person geleitet werden, die eine Bewilligung gemäss Absatz 1 besitzt, über das Fachpersonal verfügen, das für die Erbringung der Leistungen notwendig ist, und entsprechend eingerichtet sind. \*
 
 ###### § 28 Tätigkeitsbereich
 
-<sup>1</sup> Die Bewilligung berechtigt, nach ärztlicher Anordnung Patientinnen und Patienten mit Krankheiten gemäss Artikel 9b der eidgenössischen Verordnung über Leistungen in der obligatorischen Krankenpflegeversicherung vom 29. September 1995[^12] zu beraten.
+<sup>1</sup> Die Bewilligung berechtigt, nach ärztlicher Anordnung Patientinnen und Patienten mit Krankheiten gemäss Artikel 9b der eidgenössischen Verordnung über Leistungen in der obligatorischen Krankenpflegeversicherung vom 29. September 1995[^14] zu beraten.
 
 ## 2.8 Leiter oder Leiterin eines Laboratoriums
 
@@ -322,11 +330,27 @@ Ausserdem ist die Praxis- oder Betriebsadresse anzugeben.
 
 <sup>1</sup> Die Bewilligung berechtigt dazu, passive physikalische Heilanwendungen durchzuführen, soweit die Behandlungsmethode keine ärztlichen, chiropraktorischen oder physiotherapeutischen Fachkenntnisse voraussetzt.
 
+## 2.10a Neuropsychologe und Neuropsychologin \*
+
+###### § 33a \* Bewilligungsvoraussetzungen
+
+<sup>1</sup> Die Bewilligung als Neuropsychologe oder Neuropsychologin setzt einen der folgenden Abschlüsse voraus:
+
+- a. einen anerkannten Abschluss in Psychologie und einen eidgenössischen oder als gleichwertig anerkannten Weiterbildungstitel in Neuropsychologie nach dem Psychologieberufegesetz (PsyG) vom 18. März 2011[^15] oder
+- b. einen anerkannten Abschluss in Psychologie nach dem PsyG und einen Fachtitel Neuropsychologie der Föderation der Schweizer Psychologinnen und Psychologen.
+
+###### § 33b \* Tätigkeitsbereich
+
+<sup>1</sup> Die Bewilligung berechtigt, nach ärztlicher Anordnung diagnostische Leistungen der Neuropsychologie durchzuführen.
+
 ## 2.11 Osteopath oder Osteopathin
 
 ###### § 34 Bewilligungsvoraussetzungen
 
-<sup>1</sup> Eine Bewilligung als Osteopath oder Osteopathin erhält, wer das interkantonale Diplom gemäss dem Reglement der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren für die interkantonale Prüfung von Osteopathinnen und Osteopathen in der Schweiz vom 23. November 2006[^13] erworben hat.
+<sup>1</sup> Die Bewilligung als Osteopath oder Osteopathin setzt den Master of Science in Osteopathie FH voraus. Diesem gleichgestellt sind \*
+
+- a. \* der Bildungsabschluss für «Osteopath» oder «Osteopathin» gemäss Artikel 14 der Gesundheitsberufeanerkennungsverordnung,
+- b. \* ein vom Schweizerischen Roten Kreuz als gleichwertig anerkannter ausländischer Bildungsabschluss.
 
 ###### § 35 Tätigkeitsbereich
 
@@ -336,12 +360,12 @@ Ausserdem ist die Praxis- oder Betriebsadresse anzugeben.
 
 ###### § 36 Bewilligungsvoraussetzungen
 
-<sup>1</sup> Eine Bewilligung als Pflegefachmann oder -fachfrau erhält, wer
+<sup>1</sup> Die Bewilligung als Pflegefachmann oder Pflegefachfrau setzt den Bachelor of Science in Pflege FH/UH oder das Diplom als Pflegefachmann oder Pflegefachfrau HF voraus. Diesen gleichgestellt sind \*
 
-- a. einen nach dem Bundesgesetz über die Berufsbildung vom 13. September 2002[^14] anerkannten Fähigkeitsausweis, das Diplom einer vom Schweizerischen Roten Kreuz anerkannten Schule für Gesundheits- und Krankenpflege oder ein von dieser Stelle als gleichwertig anerkanntes Diplom erworben hat und
-- b. eine zweijährige praktische Tätigkeit bei einem Pflegefachmann oder einer Pflegefachfrau, der oder die nach der eidgenössischen Verordnung über die Krankenversicherung zugelassen ist, oder in einem Spital oder einer Organisation der Krankenpflege und Hilfe zu Hause unter der Leitung eines Pflegefachmannes oder einer Pflegefachfrau nachweist, welcher oder welche die Zulassungsvoraussetzungen der Verordnung über die Krankenversicherung erfüllt.
+- a. \* die Bildungsabschlüsse für «Pflegefachmann» oder «Pflegefachfrau» gemäss Artikel 8 der Gesundheitsberufeanerkennungsverordnung,
+- b. \* ein vom Schweizerischen Roten Kreuz als gleichwertig anerkannter ausländischer Bildungsabschluss.
 
-<sup>2</sup> Die Bewilligung wird entsprechend der nachgewiesenen Aus-, Fort- und Weiterbildung für einen bestimmten Tätigkeitsbereich ausgestellt.
+<sup>2</sup> … \*
 
 <sup>3</sup> Organisationen der Krankenpflege und der Hilfe zu Hause kann von der Gemeinde, in der sie ihren Sitz haben, eine Betriebsbewilligung erteilt werden, wenn sie durch eine Person geleitet werden, die eine Bewilligung gemäss Absatz 1 besitzt, über das Fachpersonal verfügen, das für die Erbringung der Leistungen notwendig ist, und entsprechend eingerichtet sind. \*
 
@@ -360,11 +384,11 @@ Ausserdem ist die Praxis- oder Betriebsadresse anzugeben.
 
 ###### § 38 Bewilligungsvoraussetzungen
 
-<sup>1</sup> Eine Bewilligung als Physiotherapeut oder -therapeutin erhält, wer
+<sup>1</sup> Die Bewilligung als Physiotherapeut oder Physiotherapeutin setzt den Bachelor of Science in Physiotherapie FH voraus. Diesem gleichgestellt sind \*
 
-- a. den eidgenössischen Fähigkeitsausweis als diplomierter Physiotherapeut HF oder als diplomierte Physiotherapeutin HF oder einen vom Bundesamt für Berufsbildung und Technologie als gleichwertig anerkannten ausländischen Fähigkeitsausweis oder
-- b. das Diplom einer vom Schweizerischen Roten Kreuz anerkannten Schule oder ein von dieser Stelle als gleichwertig anerkanntes Diplom erworben hat und
-- c. eine zweijährige praktische Tätigkeit bei einem Physiotherapeuten oder einer Physiotherapeutin , der oder die nach der eidgenössischen Verordnung über die Krankenversicherung zugelassen ist, in einer physikalisch-therapeutischen Spezialabteilung eines Spitals oder in einer fachärztlichen Praxis unter der Leitung eines Physiotherapeuten oder einer Physiotherapeutin nachweist, welcher oder welche die Zulassungsvoraussetzungen der Verordnung über die Krankenversicherung erfüllt.
+- a. \* die Bildungsabschlüsse für «Physiotherapeut» oder «Physiotherapeutin» gemäss Artikel 9 der Gesundheitsberufeanerkennungsverordnung,
+- b. \* ein vom Schweizerischen Roten Kreuz als gleichwertig anerkannter ausländischer Bildungsabschluss.
+- c. \* …
 
 <sup>2</sup> Organisationen der Physiotherapie erhalten eine Betriebsbewilligung, wenn sie durch eine Person geleitet werden, die eine Bewilligung gemäss Absatz 1 besitzt, über das Fachpersonal verfügen, das für die Erbringung der Leistungen notwendig ist, und entsprechend eingerichtet sind. \*
 
@@ -390,8 +414,8 @@ Ausserdem ist die Praxis- oder Betriebsadresse anzugeben.
 
 <sup>1</sup> Eine Bewilligung als Podologe oder Podologin erhält, \*
 
-- a. \* wer mindestens das eidgenössische Fähigkeitszeugnis als Podologe oder als Podologin oder einen vom Schweizerischen Roten Kreuz als gleichwertig anerkannten ausländischen Fähigkeitsausweis erworben hat und
-- b. \* eine zweijährige praktische Tätigkeit bei einem Podologen oder bei einer Podologin mit Berufsausübungsbewilligung nachweist.
+- a. \* wer das eidgenössische Fähigkeitszeugnis als Podologe oder als Podologin oder einen vom Schweizerischen Roten Kreuz als gleichwertig anerkannten ausländischen Fähigkeitsausweis erworben hat und eine zweijährige praktische Tätigkeit bei einem Podologen oder einer Podologin mit Berufsausübungsbewilligung nachweist oder
+- b. \* wer über den eidgenössischen Fähigkeitsausweis als «diplomierter Podologe HF» oder als «diplomierte Podologin HF» oder einen vom Schweizerischen Roten Kreuz als gleichwertig anerkannten ausländischen Fähigkeitsausweis verfügt.
 
 ###### § 41 Tätigkeitsbereich
 
@@ -454,7 +478,7 @@ Ausserdem ist die Praxis- oder Betriebsadresse anzugeben.
 
 ###### § 46 Strafbestimmungen
 
-<sup>1</sup> Wer vorsätzlich oder fahrlässig die Bestimmungen der §§ 2–4, 6–8, 9 Absatz 1, 10 Absätze 1 und 2, 11, 14, 15, 17, 19, 20, 22, 26, 28, 29, 31, 33, 35, 37, 39, 39b, 41, 43 und 45 übertritt oder bei deren Übertretung Hilfe leistet, wird, soweit nicht besondere Strafbestimmungen anwendbar sind, mit Busse bestraft. \*
+<sup>1</sup> Wer vorsätzlich oder fahrlässig die Bestimmungen der §§ 2–4, 6–8, 9 Absatz 1, 10 Absätze 1 und 2, 11, 14, 15, 17, 19, 20, 22, 26, 28, 29, 31, 33, 33b, 35, 37, 39, 39b, 41, 43 und 45 übertritt oder bei deren Übertretung Hilfe leistet, wird, soweit nicht besondere Strafbestimmungen anwendbar sind, mit Busse bestraft. \*
 
 ###### § 47 Übergangsbestimmungen
 
@@ -466,9 +490,9 @@ Ausserdem ist die Praxis- oder Betriebsadresse anzugeben.
 
 <sup>1</sup> Folgende Erlasse werden aufgehoben:
 
-- a. Verordnung über die Berufe der Gesundheitspflege vom 17. Dezember 1985[^15],
-- b. Verordnung über die Ausübung des Berufes einer Dentalhygienikerin vom 27. Februar 1970[^16],
-- c. Verordnung über die Zuständigkeiten im Gesundheitswesen vom 9. Dezember 2008[^17].
+- a. Verordnung über die Berufe der Gesundheitspflege vom 17. Dezember 1985[^16],
+- b. Verordnung über die Ausübung des Berufes einer Dentalhygienikerin vom 27. Februar 1970[^17],
+- c. Verordnung über die Zuständigkeiten im Gesundheitswesen vom 9. Dezember 2008[^18].
 
 ###### § 49 Inkrafttreten
 
@@ -481,10 +505,16 @@ G 2009 97
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 28.04.2009 | 01.06.2009 | Erstfassung | G 2009 97 |
+| § 1 Abs. 1, a. | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
 | § 1 Abs. 2 | 17.11.2015 | 01.01.2016 | geändert | G 2015 334 |
+| § 1 Abs. 2 | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
+| § 1 Abs. 3 | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
 | § 3 Abs. 1 | 17.11.2015 | 01.01.2016 | geändert | G 2015 334 |
+| § 3 Abs. 1 | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
+| § 3 Abs. 3<sup>bis</sup> | 03.03.2020 | 01.04.2020 | eingefügt | G 2020-015 |
 | § 3 Abs. 4 | 29.10.2013 | 01.12.2013 | eingefügt | G 2013 570 |
 | § 3 Abs. 4 | 17.11.2015 | 01.01.2016 | geändert | G 2015 334 |
+| § 3 Abs. 4 | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
 | § 4 Abs. 1 | 17.11.2015 | 01.01.2016 | geändert | G 2015 334 |
 | § 5 Abs. 1 | 17.11.2015 | 01.01.2016 | geändert | G 2015 334 |
 | § 6 Abs. 1 | 17.11.2015 | 01.01.2016 | geändert | G 2015 334 |
@@ -492,37 +522,85 @@ G 2009 97
 | § 8 Abs. 1 | 17.11.2015 | 01.01.2016 | geändert | G 2015 334 |
 | § 8 Abs. 2 | 17.11.2015 | 01.01.2016 | eingefügt | G 2015 334 |
 | § 8 Abs. 3 | 17.11.2015 | 01.01.2016 | eingefügt | G 2015 334 |
+| § 9 Abs. 1 | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
 | § 9 Abs. 2 | 17.11.2015 | 01.01.2016 | geändert | G 2015 334 |
 | § 10 | 17.11.2015 | 01.01.2016 | Titel geändert | G 2015 334 |
 | § 10 Abs. 4 | 17.11.2015 | 01.01.2016 | eingefügt | G 2015 334 |
 | § 10 Abs. 5 | 17.11.2015 | 01.01.2016 | eingefügt | G 2015 334 |
+| § 10 Abs. 5 | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
 | § 10 Abs. 6 | 17.11.2015 | 01.01.2016 | eingefügt | G 2015 334 |
 | § 11 | 18.01.2011 | 01.02.2011 | geändert | G 2011 34 |
+| § 11 Abs. 1 | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
+| § 11 Abs. 1, a. | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
+| § 11 Abs. 1, d. | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
+| § 11 Abs. 1, i<sup>bis</sup>. | 03.03.2020 | 01.04.2020 | eingefügt | G 2020-015 |
 | § 11 Abs. 1, n. | 17.11.2015 | 01.01.2016 | geändert | G 2015 334 |
 | § 11 Abs. 1, o. | 17.11.2015 | 01.01.2016 | eingefügt | G 2015 334 |
 | § 11 Abs. 1<sup>bis</sup> | 17.11.2015 | 01.01.2016 | eingefügt | G 2015 334 |
 | § 11 Abs. 1<sup>ter</sup> | 17.11.2015 | 01.01.2016 | eingefügt | G 2015 334 |
 | § 11 Abs. 2 | 17.11.2015 | 01.01.2016 | geändert | G 2015 334 |
+| § 11 Abs. 3 | 03.03.2020 | 01.04.2020 | eingefügt | G 2020-015 |
 | § 12 Abs. 1 | 18.01.2011 | 01.02.2011 | geändert | G 2011 34 |
 | § 12 Abs. 1 | 17.11.2015 | 01.01.2016 | geändert | G 2015 334 |
+| § 12 Abs. 2, a. | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
+| § 12 Abs. 2, b. | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
 | § 12 Abs. 3 | 18.01.2011 | 01.02.2011 | geändert | G 2011 34 |
 | § 12 Abs. 3 | 17.11.2015 | 01.01.2016 | geändert | G 2015 334 |
 | § 12 Abs. 3<sup>bis</sup> | 17.11.2015 | 01.01.2016 | eingefügt | G 2015 334 |
+| Titel 2.2 | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
+| § 13 Abs. 1 | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
+| § 13 Abs. 1, a. | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
 | § 13 Abs. 1, b. | 09.12.2011 | 01.01.2012 | geändert | G 2011 398 |
+| § 13 Abs. 1, b. | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
+| § 13 Abs. 2 | 03.03.2020 | 01.04.2020 | aufgehoben | G 2020-015 |
+| § 14 Abs. 1 | 03.03.2020 | 01.04.2020 | aufgehoben | G 2020-015 |
+| § 14 Abs. 2 | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
 | § 15 | 16.04.2013 | 01.05.2013 | geändert | G 2013 162 |
+| § 15 Abs. 1 | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
+| Titel 2.5 | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
+| § 21 Abs. 1 | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
+| § 21 Abs. 1, a. | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
+| § 21 Abs. 1, b. | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
+| § 21 Abs. 1, c. | 03.03.2020 | 01.04.2020 | aufgehoben | G 2020-015 |
 | § 21 Abs. 2 | 17.11.2015 | 01.01.2016 | aufgehoben | G 2015 334 |
+| § 21 Abs. 3 | 03.03.2020 | 01.04.2020 | aufgehoben | G 2020-015 |
+| § 22 Abs. 2 | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
 | § 22 Abs. 2, c. | 18.01.2011 | 01.02.2011 | geändert | G 2011 34 |
+| § 22 Abs. 3 | 03.03.2020 | 01.04.2020 | eingefügt | G 2020-015 |
 | § 23 | 17.11.2015 | 01.01.2016 | aufgehoben | G 2015 334 |
+| § 24 | 03.03.2020 | 01.04.2020 | aufgehoben | G 2020-015 |
+| § 25 Abs. 1 | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
+| § 25 Abs. 1, a. | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
+| § 25 Abs. 1, b. | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
+| § 25 Abs. 1, c. | 03.03.2020 | 01.04.2020 | aufgehoben | G 2020-015 |
 | § 26 Abs. 3 | 17.11.2015 | 01.01.2016 | eingefügt | G 2015 334 |
 | Titel 2.7 | 17.11.2015 | 01.01.2016 | geändert | G 2015 334 |
+| § 27 Abs. 1 | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
+| § 27 Abs. 1, a. | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
+| § 27 Abs. 1, b. | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
+| § 27 Abs. 1, c. | 03.03.2020 | 01.04.2020 | aufgehoben | G 2020-015 |
 | § 27 Abs. 2 | 17.11.2015 | 01.01.2016 | eingefügt | G 2015 334 |
 | § 32 | 13.03.2012 | 01.04.2012 | geändert | G 2012 81 |
+| Titel 2.10a | 03.03.2020 | 01.04.2020 | eingefügt | G 2020-015 |
+| § 33a | 03.03.2020 | 01.04.2020 | eingefügt | G 2020-015 |
+| § 33b | 03.03.2020 | 01.04.2020 | eingefügt | G 2020-015 |
+| § 34 Abs. 1 | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
+| § 34 Abs. 1, a. | 03.03.2020 | 01.04.2020 | eingefügt | G 2020-015 |
+| § 34 Abs. 1, b. | 03.03.2020 | 01.04.2020 | eingefügt | G 2020-015 |
+| § 36 Abs. 1 | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
+| § 36 Abs. 1, a. | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
+| § 36 Abs. 1, b. | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
+| § 36 Abs. 2 | 03.03.2020 | 01.04.2020 | aufgehoben | G 2020-015 |
 | § 36 Abs. 3 | 17.11.2015 | 01.01.2016 | geändert | G 2015 334 |
 | § 36 Abs. 3, a. | 17.11.2015 | 01.01.2016 | aufgehoben | G 2015 334 |
 | § 36 Abs. 3, b. | 17.11.2015 | 01.01.2016 | aufgehoben | G 2015 334 |
 | § 36 Abs. 3, c. | 17.11.2015 | 01.01.2016 | aufgehoben | G 2015 334 |
 | § 36 Abs. 3, d. | 17.11.2015 | 01.01.2016 | aufgehoben | G 2015 334 |
 | Titel 2.13 | 17.11.2015 | 01.01.2016 | geändert | G 2015 334 |
+| § 38 Abs. 1 | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
+| § 38 Abs. 1, a. | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
+| § 38 Abs. 1, b. | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
+| § 38 Abs. 1, c. | 03.03.2020 | 01.04.2020 | aufgehoben | G 2020-015 |
 | § 38 Abs. 2 | 17.11.2015 | 01.01.2016 | eingefügt | G 2015 334 |
 | § 39 Abs. 2 | 09.12.2011 | 01.01.2012 | eingefügt | G 2011 398 |
 | Titel 2.13a | 17.11.2015 | 01.01.2016 | eingefügt | G 2015 334 |
@@ -530,13 +608,16 @@ G 2009 97
 | § 39b | 17.11.2015 | 01.01.2016 | eingefügt | G 2015 334 |
 | § 40 Abs. 1 | 17.11.2015 | 01.01.2016 | geändert | G 2015 334 |
 | § 40 Abs. 1, a. | 17.11.2015 | 01.01.2016 | eingefügt | G 2015 334 |
+| § 40 Abs. 1, a. | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
 | § 40 Abs. 1, b. | 17.11.2015 | 01.01.2016 | eingefügt | G 2015 334 |
+| § 40 Abs. 1, b. | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
 | § 41 Abs. 4 | 17.11.2015 | 01.01.2016 | eingefügt | G 2015 334 |
 | Titel 2.15 | 17.11.2015 | 01.01.2016 | geändert | G 2015 334 |
 | § 42 Abs. 2 | 17.11.2015 | 01.01.2016 | geändert | G 2015 334 |
 | § 42 Abs. 3 | 17.11.2015 | 01.01.2016 | eingefügt | G 2015 334 |
 | § 42 Abs. 4 | 17.11.2015 | 01.01.2016 | eingefügt | G 2015 334 |
 | § 46 Abs. 1 | 17.11.2015 | 01.01.2016 | geändert | G 2015 334 |
+| § 46 Abs. 1 | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -599,21 +680,79 @@ G 2009 97
 | 17.11.2015 | 01.01.2016 | § 42 Abs. 3 | eingefügt | G 2015 334 |
 | 17.11.2015 | 01.01.2016 | § 42 Abs. 4 | eingefügt | G 2015 334 |
 | 17.11.2015 | 01.01.2016 | § 46 Abs. 1 | geändert | G 2015 334 |
+| 03.03.2020 | 01.04.2020 | § 1 Abs. 1, a. | geändert | G 2020-015 |
+| 03.03.2020 | 01.04.2020 | § 1 Abs. 2 | geändert | G 2020-015 |
+| 03.03.2020 | 01.04.2020 | § 1 Abs. 3 | geändert | G 2020-015 |
+| 03.03.2020 | 01.04.2020 | § 3 Abs. 1 | geändert | G 2020-015 |
+| 03.03.2020 | 01.04.2020 | § 3 Abs. 3<sup>bis</sup> | eingefügt | G 2020-015 |
+| 03.03.2020 | 01.04.2020 | § 3 Abs. 4 | geändert | G 2020-015 |
+| 03.03.2020 | 01.04.2020 | § 9 Abs. 1 | geändert | G 2020-015 |
+| 03.03.2020 | 01.04.2020 | § 10 Abs. 5 | geändert | G 2020-015 |
+| 03.03.2020 | 01.04.2020 | § 11 Abs. 1 | geändert | G 2020-015 |
+| 03.03.2020 | 01.04.2020 | § 11 Abs. 1, a. | geändert | G 2020-015 |
+| 03.03.2020 | 01.04.2020 | § 11 Abs. 1, d. | geändert | G 2020-015 |
+| 03.03.2020 | 01.04.2020 | § 11 Abs. 1, i<sup>bis</sup>. | eingefügt | G 2020-015 |
+| 03.03.2020 | 01.04.2020 | § 11 Abs. 3 | eingefügt | G 2020-015 |
+| 03.03.2020 | 01.04.2020 | § 12 Abs. 2, a. | geändert | G 2020-015 |
+| 03.03.2020 | 01.04.2020 | § 12 Abs. 2, b. | geändert | G 2020-015 |
+| 03.03.2020 | 01.04.2020 | Titel 2.2 | geändert | G 2020-015 |
+| 03.03.2020 | 01.04.2020 | § 13 Abs. 1 | geändert | G 2020-015 |
+| 03.03.2020 | 01.04.2020 | § 13 Abs. 1, a. | geändert | G 2020-015 |
+| 03.03.2020 | 01.04.2020 | § 13 Abs. 1, b. | geändert | G 2020-015 |
+| 03.03.2020 | 01.04.2020 | § 13 Abs. 2 | aufgehoben | G 2020-015 |
+| 03.03.2020 | 01.04.2020 | § 14 Abs. 1 | aufgehoben | G 2020-015 |
+| 03.03.2020 | 01.04.2020 | § 14 Abs. 2 | geändert | G 2020-015 |
+| 03.03.2020 | 01.04.2020 | § 15 Abs. 1 | geändert | G 2020-015 |
+| 03.03.2020 | 01.04.2020 | Titel 2.5 | geändert | G 2020-015 |
+| 03.03.2020 | 01.04.2020 | § 21 Abs. 1 | geändert | G 2020-015 |
+| 03.03.2020 | 01.04.2020 | § 21 Abs. 1, a. | geändert | G 2020-015 |
+| 03.03.2020 | 01.04.2020 | § 21 Abs. 1, b. | geändert | G 2020-015 |
+| 03.03.2020 | 01.04.2020 | § 21 Abs. 1, c. | aufgehoben | G 2020-015 |
+| 03.03.2020 | 01.04.2020 | § 21 Abs. 3 | aufgehoben | G 2020-015 |
+| 03.03.2020 | 01.04.2020 | § 22 Abs. 2 | geändert | G 2020-015 |
+| 03.03.2020 | 01.04.2020 | § 22 Abs. 3 | eingefügt | G 2020-015 |
+| 03.03.2020 | 01.04.2020 | § 24 | aufgehoben | G 2020-015 |
+| 03.03.2020 | 01.04.2020 | § 25 Abs. 1 | geändert | G 2020-015 |
+| 03.03.2020 | 01.04.2020 | § 25 Abs. 1, a. | geändert | G 2020-015 |
+| 03.03.2020 | 01.04.2020 | § 25 Abs. 1, b. | geändert | G 2020-015 |
+| 03.03.2020 | 01.04.2020 | § 25 Abs. 1, c. | aufgehoben | G 2020-015 |
+| 03.03.2020 | 01.04.2020 | § 27 Abs. 1 | geändert | G 2020-015 |
+| 03.03.2020 | 01.04.2020 | § 27 Abs. 1, a. | geändert | G 2020-015 |
+| 03.03.2020 | 01.04.2020 | § 27 Abs. 1, b. | geändert | G 2020-015 |
+| 03.03.2020 | 01.04.2020 | § 27 Abs. 1, c. | aufgehoben | G 2020-015 |
+| 03.03.2020 | 01.04.2020 | Titel 2.10a | eingefügt | G 2020-015 |
+| 03.03.2020 | 01.04.2020 | § 33a | eingefügt | G 2020-015 |
+| 03.03.2020 | 01.04.2020 | § 33b | eingefügt | G 2020-015 |
+| 03.03.2020 | 01.04.2020 | § 34 Abs. 1 | geändert | G 2020-015 |
+| 03.03.2020 | 01.04.2020 | § 34 Abs. 1, a. | eingefügt | G 2020-015 |
+| 03.03.2020 | 01.04.2020 | § 34 Abs. 1, b. | eingefügt | G 2020-015 |
+| 03.03.2020 | 01.04.2020 | § 36 Abs. 1 | geändert | G 2020-015 |
+| 03.03.2020 | 01.04.2020 | § 36 Abs. 1, a. | geändert | G 2020-015 |
+| 03.03.2020 | 01.04.2020 | § 36 Abs. 1, b. | geändert | G 2020-015 |
+| 03.03.2020 | 01.04.2020 | § 36 Abs. 2 | aufgehoben | G 2020-015 |
+| 03.03.2020 | 01.04.2020 | § 38 Abs. 1 | geändert | G 2020-015 |
+| 03.03.2020 | 01.04.2020 | § 38 Abs. 1, a. | geändert | G 2020-015 |
+| 03.03.2020 | 01.04.2020 | § 38 Abs. 1, b. | geändert | G 2020-015 |
+| 03.03.2020 | 01.04.2020 | § 38 Abs. 1, c. | aufgehoben | G 2020-015 |
+| 03.03.2020 | 01.04.2020 | § 40 Abs. 1, a. | geändert | G 2020-015 |
+| 03.03.2020 | 01.04.2020 | § 40 Abs. 1, b. | geändert | G 2020-015 |
+| 03.03.2020 | 01.04.2020 | § 46 Abs. 1 | geändert | G 2020-015 |
 
 [^1]: SRL Nr. 800
 [^2]: SRL Nr. 800. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^3]: SRL Nr. 806b
-[^4]: SRL Nr. 806a
-[^5]: SRL Nr. 830 (G 2009 113)
-[^6]: SR 818.101
-[^7]: SR 916.40
-[^8]: SR 935.01
-[^9]: Gemäss Änderung der SRL Nr. 37 vom 28. Oktober 2014, in Kraft seit dem 1. Januar 2015 (G 2014 369), wurde in den §§ 11, 12, 17, 20–24, 39 und 43 die Bezeichnung «Dienststelle Gesundheit» durch «Dienststelle Gesundheit und Sport» ersetzt.
-[^10]: SR 832.102. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
-[^11]: SR 311.0
-[^12]: SR 832.112.31
-[^13]: vgl. www.gdk-cds.ch in der Rubrik «Bildung»
-[^14]: SR 412.10
-[^15]: G 1985 203 (SRL Nr. 806)
-[^16]: V XVII 840 (SRL Nr. 813)
-[^17]: G 2008 451 (SRL Nr. 801)
+[^3]: SR 812.21
+[^4]: SRL Nr. 806b
+[^5]: SRL Nr. 806a
+[^6]: SRL Nr. 830 (G 2009 113)
+[^7]: SR 818.101
+[^8]: SR 916.40
+[^9]: SR 935.01
+[^10]: Gemäss Änderung der SRL Nr. 37 vom 28. Oktober 2014, in Kraft seit dem 1. Januar 2015 (G 2014 369), wurde in den §§ 11, 12, 17, 20–24, 39 und 43 die Bezeichnung «Dienststelle Gesundheit» durch «Dienststelle Gesundheit und Sport» ersetzt.
+[^11]: SR 812.21
+[^12]: SR 311
+[^13]: SR 811.214. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+[^14]: SR 832.112.31
+[^15]: SR 935.81.0
+[^16]: G 1985 203 (SRL Nr. 806)
+[^17]: V XVII 840 (SRL Nr. 813)
+[^18]: G 2008 451 (SRL Nr. 801)
