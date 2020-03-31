@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "700.11"
 title: "Verordnung zum Polizeigesetz"
 lang: "de"
-version: "2019-09-01"
-source: "https://www.lexfind.ch/tolv/184066/de"
+version: "2020-04-01"
+source: "https://www.lexfind.ch/tolv/185551/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3630"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 zum Polizeigesetz
-Vom 9. Februar 1999 (Stand 1. September 2019)
+Vom 9. Februar 1999 (Stand 1. April 2020)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
@@ -224,7 +224,7 @@ JA
 Bretzwil
 NEIN
 Brislach
-NEIN
+JA *
 Bubendorf
 NEIN
 Buckten
@@ -2420,6 +2420,10 @@ geändert
 
 GS 2019.043
 
+geändert
+
+GS 2020.020
+
 kehrs im Ordnungsbussenverfahren (§ 7 Bst. a Polizeigesetz)"
 13.03.2018
 
@@ -2433,6 +2437,13 @@ Verkehrs im Ordnungsbussenverfahren (§ 7 Bst. a Polizeigesetz)"
 01.09.2019
 
 § 6c Abs. 4, Tabelle, "Langenbruck" / "Kontrolle des ruhenden Verkehrs im Ordnungsbussenverfahren (§ 7 Bst. a Polizeigesetz)"
+
+10.03.2020
+
+01.04.2020
+
+§ 6c Abs. 4, Tabelle, "Brislach" / "Kontrolle des ruhenden
+Verkehrs im Ordnungsbussenverfahren (§ 7 Bst. a Polizeigesetz)"
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -3090,7 +3101,15 @@ eingefügt
 
 GS 2016.029
 
-§ 6c Abs. 4, Tabelle, "Diegten" / "Kontrolle des ruhenden Ver-
+§ 6c Abs. 4, Tabelle, "Brislach" / "Kontrolle des ruhenden
+
+10.03.2020
+
+01.04.2020
+
+geändert
+
+GS 2020.020
 
 25.10.2016
 
@@ -3176,6 +3195,29 @@ geändert
 
 GS 2014.107
 
+Verkehrs im Ordnungsbussenverfahren (§ 7 Bst. a Polizeigesetz)"
+§ 6c Abs. 4, Tabelle, "Diegten" / "Kontrolle des ruhenden Verkehrs im Ordnungsbussenverfahren (§ 7 Bst. a Polizeigesetz)"
+§ 6c Abs. 4, Tabelle, "Langenbruck" / "Kontrolle des ruhenden Verkehrs im Ordnungsbussenverfahren (§ 7 Bst. a Polizeigesetz)"
+§ 6c Abs. 4, Tabelle, "Niederdorf" / "Kontrolle des ruhenden
+Verkehrs im Ordnungsbussenverfahren (§ 7 Bst. a Polizeigesetz)"
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0605
+
+700.11
+
+20
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 8 Abs. 2
 
 28.10.2014
@@ -3205,28 +3247,6 @@ GS 2014.107
 aufgehoben
 
 GS 2014.107
-
-kehrs im Ordnungsbussenverfahren (§ 7 Bst. a Polizeigesetz)"
-§ 6c Abs. 4, Tabelle, "Langenbruck" / "Kontrolle des ruhenden Verkehrs im Ordnungsbussenverfahren (§ 7 Bst. a Polizeigesetz)"
-§ 6c Abs. 4, Tabelle, "Niederdorf" / "Kontrolle des ruhenden
-Verkehrs im Ordnungsbussenverfahren (§ 7 Bst. a Polizeigesetz)"
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0605
-
-700.11
-
-20
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 §9
 
@@ -3608,6 +3628,23 @@ geändert
 
 GS 2014.107
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0605
+
+700.11
+
+21
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 31 Abs. 2
 
 28.10.2014
@@ -3637,23 +3674,6 @@ GS 2014.107
 geändert
 
 GS 2014.107
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0605
-
-700.11
-
-21
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 32 Abs. 2
 
