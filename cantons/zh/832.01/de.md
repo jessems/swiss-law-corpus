@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "832.01"
 title: "Einführungsgesetz zum Krankenversicherungsgesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://zh.odat.ch/cc/832.01-083.html"
+version: "2020-04-01"
+source: "https://zh.odat.ch/cc/832.01-108.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23217"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -12,308 +12,305 @@ license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 
 Einführungsgesetz zum Krankenversicherungsgesetz (EG KVG)
 
-(vom 13. Juni 1999)[^1]
+(vom 29. April 2019)[^1][^2]
 
 Der Kantonsrat,
 
-nach Einsichtnahme in die Anträge des Regierungsrates vom 24. Juni 1998[^2] und der Kommission des Kantonsrates vom 4. Dezember 1998,
+nach Einsichtnahme in die Anträge des Regierungsrates vom 21. September 2016[^3] und der Kommission für soziale Sicherheit und Gesundheit vom 5. Februar 2019,
 
-beschliesst:[^3]
+beschliesst:
 
-# I. Vollzug[^4]
+# 1. Abschnitt: Versicherungspflicht
 
-###### § 1[^4] Vollzug
+###### § 1 Kontrolle und Information
 
-Die für das Gesundheitswesen zuständige Direktion (Direktion) vollzieht die Bestimmungen über die Krankenversicherung, soweit der Vollzug nicht anderen Behörden oder Institutionen obliegt.
+<sup>1</sup> Die Gemeinden prüfen, ob Personen, die sich dort niederlassen oder Aufenthalt begründen, für Krankenpflege gemäss dem Bundesgesetz vom 18. März 1994 über die Krankenversicherung (KVG)[^4] versichert sind. Sie weisen versicherungspflichtige Personen, die nicht versichert sind, einem Versicherer zu.
 
-###### § 2[^5]
+<sup>2</sup> Der Regierungsrat kann diese Aufgaben für bestimmte Gruppen von Personen gemäss Abs. 1 auf kantonale Amtsstellen übertragen. Er regelt die Zuständigkeit für diese Aufgaben bei Personen ohne Niederlassung und Aufenthalt in einer Gemeinde.
 
-# II. Versicherungspflicht
+<sup>3</sup> Auf Verlangen haben die Versicherten die für die Überprüfung ihres Versicherungsschutzes erforderlichen Unterlagen einzureichen.
 
-###### § 3[^4] Kontrolle des Beitritts und Information
+<sup>4</sup> Der Regierungsrat regelt die Information über die Versicherungspflicht gemäss Art. 6 a KVG in der Verordnung.
 
-<sup>1</sup> Die Gemeinde sorgt für die Einhaltung der Versicherungspflicht und weist Personen, die ihr nicht nachkommen, einem Versicherer zu (Art. 6 Bundesgesetz vom 18. März 1994 über die Krankenversicherung; KVG[^6]).
+###### § 2 Ausnahmen und Befreiung
 
-<sup>2</sup> Sie kann von jeder Person die für die Überprüfung des Versicherungsschutzes erforderlichen Unterlagen verlangen.
+<sup>1</sup> Die für das Krankenversicherungswesen zuständige Direktion (Direktion) entscheidet über Ausnahmen und Befreiungen von der Versicherungspflicht.
 
-<sup>3</sup> Der Regierungsrat kann für bestimmte Personengruppen die Aufgaben nach Abs. 1 der Direktion übertragen. Abs. 2 gilt sinngemäss.
+<sup>2</sup> Sie kann von den Antragstellenden, ihren Arbeitgebern, den Versicherern und den kantonalen und kommunalen Behörden Auskunft und Belege verlangen über die Personalien, die Meldeverhältnisse, den Zivilstand, die berufliche Tätigkeit, den Aufenthaltszweck, die Versicherungsverhältnisse und den Gesundheitszustand der Antragstellenden.
 
-<sup>4</sup> Der Regierungsrat regelt die Information über die Versicherungspflicht (Art. 6 a KVG).
+# 2. Abschnitt: Prämienverbilligung
 
-###### § 4[^5]
+## A. Höhe
 
-###### § 5[^4] Ausnahmen und Befreiungen von der Versicherungspflicht
+###### § 3 Höhe der Prämienverbilligung – a. Grundsatz
 
-Die Direktion entscheidet über Ausnahmen und Befreiungen von der Versicherungspflicht.
+<sup>1</sup> Der Kanton übernimmt die Krankenkassenprämie einer anspruchsberechtigten Person, soweit ihre Referenzprämie einen bestimmten Prozentsatz ihres massgebenden Einkommens (Eigenanteil) übersteigt.
 
-###### § 5a[^5]
+<sup>2</sup> Der Regierungsrat legt den Eigenanteil im Vorjahr zum Anspruchsjahr so fest, dass die für die Prämienverbilligung zur Verfügung stehenden Mittel voraussichtlich ausgeschöpft werden. Zur Vermeidung einer erheblichen Budgetabweichung kann er den Eigenanteil im Anspruchsjahr neu festlegen.
 
-# III. Ausserkantonale Hospitalisation
+<sup>3</sup> Der Eigenanteil für Einzelpersonen und Alleinerziehende beträgt 80% des Eigenanteils für Verheiratete bzw. eingetragene Partnerinnen oder Partner.
 
-###### § 6[^7]
+<sup>4</sup> Personen, die sich freiwillig für Leistungen der obligatorischen Krankenpflegeversicherung versichern lassen, erhalten keine Prämienverbilligung.
 
-# IV. Tarifschutz
+###### § 4 b. Referenzprämie
 
-###### § 7 Ausstandserklärung
+<sup>1</sup> Die Referenzprämie entspricht 60% der jeweiligen regionalen Durchschnittsprämie.
 
-<sup>1</sup> Leistungserbringer, die es ablehnen, Leistungen nach den Bestimmungen über die Krankenversicherung zu erbringen, melden dies der Direktion[^4].
+<sup>2</sup> Würden mit einer Referenzprämie von 60% voraussichtlich mehr als 30% der Versicherten eine Prämienverbilligung erhalten, wird die Referenzprämie entsprechend erhöht.
 
-<sup>2</sup> Der Ausstand wird in dem der Meldung folgenden Monat rechtswirksam.
+<sup>3</sup> Ist die Bruttoprämie einer anspruchsberechtigten Person tiefer als die Referenzprämie, erhält sie höchstens die Bruttoprämie als Prämienverbilligung.
 
-<sup>3</sup> Die Liste der in den Ausstand getretenen Leistungserbringer kann bei der Direktion[^4] eingesehen werden.
+###### § 5 c. massgebendes Einkommen
 
-# V. Prämienverbilligung
+<sup>1</sup> Das massgebende Einkommen entspricht der Differenz zwischen den gesamten steuerrechtlichen Einkünften und Abzügen vor einer allfälligen Steuerausscheidung. Hinzugerechnet werden
 
-###### § 8[^8] Grundsatz
+- a. Verluste aus der Nutzung von Liegenschaften im Privatvermögen,
+- b. freiwillige Beiträge an die berufliche Vorsorge (Säule 2) und Beiträge an die gebundene Selbstvorsorge (Säule 3a),
+- c. Zuwendungen an gemeinnützige Organisationen,
+- d. 10% des steuerbaren Gesamtvermögens nach Abzug folgender Freibeträge:
+  - 1. Fr. 150 000 bei Verheirateten und Personen mit Kindern im gleichen Haushalt,
+  - 2. Fr. 75000 bei den übrigen Personen.
 
-<sup>1</sup> Personen in bescheidenen wirtschaftlichen Verhältnissen mit steuerrechtlichem Aufenthalt oder Wohnsitz und zivilrechtlichem Wohnsitz im Kanton haben Anspruch auf Prämienverbilligung.
+<sup>2</sup> Der Regierungsrat regelt die Einzelheiten in der Verordnung.
 
-<sup>2</sup> Der Regierungsrat legt die Einkommens- und Vermögensgrenzen, unter denen der Anspruch besteht, so fest, dass mindestens 30% der Versicherten und mindestens 30% der Haushalte mit Kindern anspruchsberechtigt sind.
+###### § 6 Gemeinsame Bestimmung der Prämienverbilligung
 
-<sup>3</sup> Personen, die sich freiwillig dem Versicherungsobligatorium unterstellen oder davon befreien lassen, sowie Personen, deren Prämien vom Bund übernommen werden, haben keinen Anspruch auf Prämienverbilligung.
+<sup>1</sup> Für folgende Personengruppen wird die Höhe der Prämienverbilligung gemeinsam bestimmt:
 
-<sup>4</sup> Die Prämienverbilligung entspricht höchstens dem Betrag der Bruttoprämie. Prämienverbilligungsbeiträge unter Fr. 200 werden nicht ausgerichtet.[^9]
+- a. gemeinsam besteuerte Erwachsene,
+- b. gemeinsam besteuerte Eltern und minderjährige Kinder im gleichen Haushalt,
+- c. der separat besteuerte Elternteil und minderjährige Kinder im gleichen Haushalt, wenn die Eltern nicht zusammenleben,
+- d. der separat besteuerte Elternteil mit dem höheren Einkommen und minderjährige Kinder im gleichen Haushalt, wenn die Eltern zusammenleben,
+- e. die Eltern oder der Elternteil und ihre erwachsenen Kinder, wenn
+  - 1. das Kind höchstens 25 Jahre alt ist und in Ausbildung steht,
+  - 2. die Eltern oder der Elternteil unterhaltspflichtig sind,
+  - 3. das Kind im Kanton Zürich einen Antrag auf Prämienverbilligung gestellt hat und
+  - 4. das Kind nicht mit eigenen Kindern eine Familie bildet.
 
-###### § 9[^4] Massgebende Verhältnisse
+<sup>2</sup> Liegt eine gemeinsame Steuereinschätzung oder Steuererklärung vor, richtet sich das massgebende Einkommen danach. Andernfalls werden die massgebenden Einkommen zusammengezählt.
 
-<sup>1</sup> Der Anspruch auf Prämienverbilligung beurteilt sich nach den persönlichen Verhältnissen am 1. April des dem Auszahlungsjahr vorangehenden Jahres (Stichtag) und den am Stichtag bekannten wirtschaftlichen Verhältnissen.
+<sup>3</sup> Die Referenzprämien werden zusammengezählt.
 
-<sup>2</sup> Die wirtschaftlichen Verhältnisse bestimmen sich nach dem steuerbaren Gesamteinkommen und steuerbaren Gesamtvermögen gemäss der am Stichtag im Kanton vorliegenden jüngsten Steuereinschätzung. Einschätzungen für Steuerperioden, die mehr als vier Jahre hinter dem Auszahlungsjahr zurückliegen, werden nicht berücksichtigt.
+<sup>4</sup> Die Prämienverbilligung wird entsprechend der Höhe der Referenzprämien auf die Personen der Gruppe aufgeteilt.
 
-<sup>3</sup> Liegt am Stichtag keine den Anforderungen von Abs. 2 genügende Einschätzung vor oder weichen die aktuellen persönlichen und wirtschaftlichen Verhältnisse von jenen gemäss Abs. 1 bzw. Abs. 2 ab, wird auf Antrag der anspruchsberechtigten Person auf die jüngste Steuererklärung abgestellt.
+###### § 7 Mindestansprüche nach KVG
 
-<sup>4</sup> Liegt in den Fällen von Abs. 3 keine Steuererklärung vor, ist die nächste Steuererklärung abzuwarten, sofern diese innert sechs Monaten nach Antragstellung ordentlich fällig wird.
+<sup>1</sup> Wird mit einem gemäss § 6 Abs. 4 bestimmten Prämienverbilligungsanteil der Mindestanspruch einer Person gemäss Art. 65 Abs. 1<sup>bis</sup> KVG nicht eingehalten, wird die Prämienverbilligung dieser Person entsprechend erhöht. Die Erhöhung geht zulasten des Gesamtbetrags für die Prämienverbilligung.
 
-<sup>5</sup> In den übrigen Fällen kann auf andere Ausweise über die aktuellen wirtschaftlichen Verhältnisse abgestellt werden.
+<sup>2</sup> Der Mindestanspruch bezieht sich auf die Krankenkassenprämie eines günstigen Versicherungsmodells bei einer günstigen Versicherung.
 
-<sup>6</sup> Der Regierungsrat regelt die Einzelheiten durch Verordnung. § 10.[^10]
+<sup>3</sup> Der Regierungsrat legt die Grenzen des mittleren Einkommens gemäss Art. 65 Abs. 1<sup>bis</sup> KVG fest. Die Grenzen für Familien mit Kindern in Ausbildung gemäss § 6 Abs. 1 lit. e sind um einen Drittel höher als die Grenzen für Familien mit ausschliesslich minderjährigen Kindern.
 
-###### § 11[^4] Sonderfälle – a. Personen bis zum vollendeten – 18. Altersjahr
+## B. Berechnungsgrundlagen
 
-<sup>1</sup> Für Neugeborene entsteht der Anspruch auf Prämienverbilligung in dem auf die Geburt folgenden Monat.
+###### § 8 Alter
 
-<sup>2</sup> Bei Personen bis zum vollendeten 18. Altersjahr sind die wirtschaftlichen Verhältnisse der Eltern oder des Elternteils massgebend, unter deren oder dessen elterlicher Sorge oder Obhut sie stehen.
+Richten sich die Prämienverbilligungsbeiträge nach dem Alter der anspruchsberechtigten Person, ist für das ganze Jahr das Alter am Ende des Vorjahres massgebend.
 
-###### § 12 b. Junge Erwachsene im Allgemeinen
+###### § 9 Einkommen – a. im Allgemeinen
 
-<sup>1</sup> Für Personen ab dem vollendeten 18. Altersjahr gelten bis zum Vorliegen einer eigenen Steuereinschätzung ein steuerbares Gesamteinkommen und -vermögen von Franken null.[^4]
+<sup>1</sup> Das massgebende Einkommen bestimmt sich nach der aktuellsten Steuereinschätzung. Einschätzungen für Steuerperioden, die mehr als vier Jahre hinter dem Anspruchsjahr zurückliegen, werden nicht berücksichtigt.
 
-<sup>2</sup> Anspruchsberechtigte Personen ab dem vollendeten 18. Altersjahr erhalten eine Kinder-Prämienverbilligung, längstens aber bis zum vollendeten 25. Altersjahr. Bezahlen sie eine Erwachsenenprämie, erhalten sie eine Prämienverbilligung für Erwachsene.
+<sup>2</sup> Liegt keine den Anforderungen von Abs. 1 genügende Steuereinschätzung vor, wird auf die aktuellste Steuererklärung abgestellt.
 
-###### § 13[^4] c. Junge Erwachsene in Ausbildung
+<sup>3</sup> Liegt keine Steuererklärung vor, wird auf andere Ausweise über das Einkommen abgestellt.
 
-<sup>1</sup> Die Prämienverbilligung für junge Erwachsene in Ausbildung gemäss Art. 65 Abs. 1<sup>bis</sup> KVG beträgt mindestens 50% der regionalen Durchschnittsprämie für junge Erwachsene.
+<sup>4</sup> Der Regierungsrat regelt die Einzelheiten in der Verordnung.
 
-<sup>2</sup> Als Ausbildung gilt jeder berufliche Erstausbildungsgang, für den ein Kinderabzug im Sinne von § 34 Abs. 1 lit. a des Steuergesetzes[^11] geltend gemacht werden kann.
+###### § 10 b. bei jungen Erwachsenen
 
-###### § 14[^12] d. Personen mit Anspruch auf Ergänzungsleistungen
+<sup>1</sup> Für Personen ab dem vollendeten 18. Altersjahr ist bis zum Vorliegen der ersten Steuereinschätzung ein Einkommen von null Franken massgebend.
 
-<sup>1</sup> Für Personen mit Anspruch auf Ergänzungsleistungen gemäss Bundesgesetz vom 6. Oktober 2006 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG)[^13] wird eine Prämienverbilligung in der Höhe des Pauschalbetrags für die Obligatorische Krankenpflegeversicherung gemäss Art. 10 Abs. 3 lit. d ELG[^13] ausgerichtet. Solche Personen haben keinen Anspruch auf individuelle Prämienverbilligungsbeiträge nach diesem Gesetz.
+<sup>2</sup> Die Meldepflicht gemäss § 12 Abs. 1 und die Überprüfung der Prämienverbilligung gemäss § 19 bleiben vorbehalten.
 
-<sup>2</sup> Der Pauschalbetrag gemäss Abs. 1 geht zulasten des Gesamtbetrages für die Prämienverbilligung.
+###### § 11 Veränderung der Grundlagen – a. höhere Prämienverbilligung
 
-<sup>3</sup> Entfällt der Anspruch auf Ergänzungsleistungen, gilt das ursprüngliche Gesuch um Ergänzungsleistungen als Antrag auf individuelle Prämienverbilligung.
+<sup>1</sup> Verändern sich die Grundlagen zur Berechnung der Prämienverbilligung einer Person, sodass sie eine wesentlich höhere Prämienverbilligung zugute hätte, kann sie im Folgejahr deren Anpassung verlangen.
 
-###### § 15[^4] e. Quellensteuerpflichtige Personen
+<sup>2</sup> Die Sozialversicherungsanstalt (SVA) passt die Prämienverbilligung rückwirkend auf der Grundlage der Steuererklärung für das betreffende Jahr oder ersatzweise anderer Ausweise an.
 
-<sup>1</sup> Bei Personen, die der Quellensteuer unterliegen, wird der Quellensteuerbetrag entsprechend dem im ordentlichen Einschätzungsverfahren massgebenden steuerbaren Gesamteinkommen umgerechnet.
+<sup>3</sup> In Härtefällen und in weiteren in der Verordnung bezeichneten Fällen kann die SVA die Prämienverbilligung bereits im Jahr, in dem die Änderung eingetreten ist, ganz oder teilweise anpassen.
 
-<sup>2</sup> Das kantonale Steueramt meldet den Gemeinden jährlich die im Vorjahr quellensteuerpflichtigen Personen. Die Gemeinden ermitteln aufgrund dieser Angaben die Personen, welche die Voraussetzungen zur Prämienverbilligung für das nachfolgende Auszahlungsjahr erfüllen, und melden diese der Sozialversicherungsanstalt (SVA).
+###### § 12 b. tiefere Prämienverbilligung
 
-<sup>3</sup> Personen, die der Quellensteuer unterliegen und für die beim Steueramt keine Quellensteuerdaten vorliegen, können bei der Gemeinde einen Antrag auf Prämienverbilligung stellen. Die Gemeinde informiert diese Personen über diese Möglichkeit.
+<sup>1</sup> Verändern sich die Grundlagen zur Berechnung der Prämienverbilligung einer Person, sodass sie eine wesentlich tiefere Prämienverbilligung zugute hätte, meldet sie dies nach Eintritt der Veränderung der SVA.
 
-###### § 16 f. Asylsuchende
+<sup>2</sup> Die SVA passt die Prämienverbilligung rückwirkend auf der Grundlage der Steuererklärung des betreffenden Jahres oder ersatzweise anderer Ausweise an.
 
-Der Regierungsrat bestimmt über die Anspruchsberechtigung von Personen, welche der Asylgesetzgebung[^14] unterstehen.
+###### § 13 c. gemeinsame Bestimmungen
 
-###### § 16a[^3] g. Versicherte, die in einem Mitgliedstaat der EG, in Island oder in Norwegen wohnen
+<sup>1</sup> Die SVA teilt den Anspruchsberechtigten mit, von welchen Grundlagen sie bei der Berechnung der Prämienverbilligung ausgeht. Sie weist sie auf das Melderecht (§ 11 Abs. 1) und die Meldepflicht (§ 12 Abs. 1) sowie bei Personen mit Anspruch auf Sozialhilfe (§ 15 Abs. 1) auf die Möglichkeit der Prämienübernahme hin.
 
-<sup>1</sup> Zum Bezug einer Prämienverbilligung berechtigt sind Personen,
+<sup>2</sup> Der Regierungsrat regelt die Einzelheiten in der Verordnung. Er legt insbesondere die Wesentlichkeitsgrenzen gemäss § 11 Abs. 1 und § 12 Abs. 1 fest.
 
-- a. die Wohnsitz in einem Mitgliedstaat der Europäischen Gemeinschaft, in Island oder in Norwegen haben,
-- b. die aufgrund eines zwischenstaatlichen Abkommens in der Schweiz obligatorisch für Krankenpflege versichert sind,
-- c. deren im In- und Ausland erzieltes Gesamteinkommen sowie deren im In- und Ausland liegendes Gesamtvermögen die vom Regierungsrat nach § 8 Abs. 2 festgesetzten Grenzen nicht überschreiten.
+## C. Einzelne Versichertengruppen
 
-<sup>2</sup> Die Prämien werden um so viel verbilligt, als die Durchschnittsprämie 8% des massgebenden Einkommens übersteigt. Beträge unter Fr. 200 pro Jahr werden nicht ausbezahlt.[^4]
+###### § 14 Personen mit Anspruch auf Ergänzungsleistungen
 
-<sup>3</sup> Der Antrag auf Prämienverbilligung ist mit den erforderlichen Unterlagen der SVA[^4] einzureichen. Er ist nur für das Antragsjahr gültig.
+<sup>1</sup> Bei Personen mit Anspruch auf Ergänzungsleistungen gemäss Bundesgesetz vom 6. Oktober 2006 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG)[^5] überweist die SVA dem Versicherer einen Betrag in der Höhe des Mindestanspruchs nach ELG und höchstens in der Höhe der nach ELG anerkannten Ausgabe für die obligatorische Krankenpflegeversicherung.
 
-<sup>4</sup> Der Regierungsrat legt die Bemessungsgrundlagen fest und regelt die Durchführung der Prämienverbilligung.
+<sup>2</sup> Die Überweisungen gemäss Abs. 1 gehen zulasten des Gesamtbetrags für die Prämienverbilligung.
 
-###### § 17 Kantonsbeitrag und Höhe der Prämienverbilligung
+<sup>3</sup> Entfällt der Anspruch auf Ergänzungsleistungen, gilt das Gesuch um Ergänzungsleistungen als Antrag auf Prämienverbilligung. § 21 über die Verjährung gilt nicht.
 
-<sup>1</sup> Der Regierungsrat legt den Kantonsbeitrag für die Prämienverbilligung fest. Dieser entspricht mindestens 80% des mutmasslichen Bundesbeitrages nach Art. 66 KVG.[^15]
+###### § 15 Personen mit Anspruch auf Sozialhilfe
 
-<sup>2</sup> Der Regierungsrat setzt die Höhe der Prämienverbilligung für Erwachsene, junge Erwachsene in Ausbildung und Kinder fest.
+<sup>1</sup> Die Gemeinde oder die SVA übernimmt die durch die Prämienverbilligung nicht gedeckten Prämien der obligatorischen Krankenpflegeversicherung von versicherten Personen mit zivilrechtlichem Wohnsitz in der Gemeinde, soweit das nach dem Sozialhilferecht berechnete soziale Existenzminimum nicht gewährleistet ist.
 
-<sup>3</sup> Er kann die Beiträge nach Vermögen, Einkommen und Prämienregionen abstufen.
+<sup>2</sup> Die durch die Prämienverbilligung nicht gedeckte Prämie wird direkt dem Versicherer überwiesen.
 
-<sup>4</sup> Für Kinder in bescheidenen wirtschaftlichen Verhältnissen nach Art. 65 Abs. 1 KVG ist eine einheitliche Verbilligung in Höhe von mindestens 85% der regionalen Durchschnittsprämie zu gewähren.
+<sup>3</sup> Die Forderungen der Versicherer gegenüber der versicherten Person gehen auf die Gemeinde oder die SVA über. Diese macht sie unter den Voraussetzungen von §§ 26–30 des Sozialhilfegesetzes vom 14. Juni 1981[^6] geltend und leitet den Erlös dem Kanton weiter.
 
-###### § 18[^4] Prämienübernahmen
+<sup>4</sup> Der Kanton vergütet der Gemeinde oder der SVA die Aufwendungen zulasten des Gesamtbetrags für die Prämienverbilligung.
 
-<sup>1</sup> Die Gemeinde übernimmt die durch die Prämienverbilligung nicht gedeckten Prämien der obligatorischen Krankenpflegeversicherung von versicherten Personen mit zivilrechtlichem Wohnsitz in der Gemeinde, soweit das nach dem Sozialhilferecht berechnete soziale Existenzminimum nicht gewährleistet ist.
+###### § 16 Quellensteuerpflichtige Personen
 
-<sup>2</sup> Die Gemeinde überweist die durch die Prämienverbilligung nicht gedeckte Prämie direkt dem Versicherer.
+<sup>1</sup> Bei anspruchsberechtigten Personen, die im Kanton Zürich quellensteuerpflichtig sind, wird der Quellensteuerbetrag in das entsprechende massgebende Einkommen gemäss § 5 umgerechnet.
 
-<sup>3</sup> Die Forderungen des Versicherers gehen auf die Gemeinde über.
+<sup>2</sup> Der Regierungsrat regelt die Einzelheiten in der Verordnung.
 
-<sup>4</sup> Der Kanton vergütet der Gemeinde die Aufwendungen zulasten des Gesamtbetrages für die Prämienverbilligung.
+###### § 17 Versicherte mit Wohnsitz im Ausland
 
-###### § 18a[^16] Betreibungen und Verlustscheine für unbezahlte Prämien
+<sup>1</sup> Der Kanton entrichtet an Personen mit Wohnsitz im Ausland eine Prämienverbilligung, wenn sie verpflichtet sind, sich in der Schweiz für Krankenpflege zu versichern. Der Anspruch auf Prämienverbilligung gegenüber dem Bund bleibt vorbehalten.
 
-<sup>1</sup> Zuständige kantonale Behörde nach Art. 64 a Abs. 2 und 3 KVG ist die SVA.
+<sup>2</sup> Das für die Höhe der Prämienverbilligung massgebende Einkommen wird an das Preisniveau im Wohnsitzstaat der anspruchsberechtigten Person angepasst.
 
-<sup>2</sup> Der Versicherer stellt die Rechnung nach Art. 105 f Abs. 2 der Verordnung vom 27. Juni 1995 über die Krankenversicherung (KVV)[^17] der SVA zu. Die SVA begleicht die Rechnung bis am 30. Juni.
+## D. Verfahren
 
-<sup>3</sup> Der Versicherer gibt der SVA die Schuldnerinnen und Schuldner bekannt, die wegen ausstehender Prämien oder Kostenbeteiligungen der obligatorischen Krankenpflegeversicherung betrieben werden (Art. 64 a Abs. 2 KVG). Die SVA leitet die Betreibungsanzeige an die zuständige Gemeinde weiter.
+###### § 18 Antrag und Entscheid
 
-<sup>4</sup> Werden Personen betrieben, deren nach dem Sozialhilferecht berechnetes Existenzminimum nicht gedeckt ist, meldet die Gemeinde dies der SVA. Die SVA zeigt dem Versicherer an, dass die Betreibung nicht fortgesetzt werden soll, bis die Meldung widerrufen wird.
+<sup>1</sup> Die SVA richtet Prämienverbilligungen nur auf Antrag hin aus.
 
-<sup>5</sup> Der Versicherer darf die von ihm erwirkten Verlustscheine nicht Dritten abtreten.
+<sup>2</sup> Sie stellt Personen, deren Prämienverbilligungsanspruch sich aus den amtlichen Registern ergibt, von Amtes wegen ein Antragsformular zu.
 
-<sup>6</sup> Die Entschädigungen für Verlustscheine gehen zulasten des Gesamtbetrages der Prämienverbilligung.
+<sup>3</sup> Sie bestimmt die Höhe der Prämienverbilligung in der Regel vor Beginn des Anspruchsjahres. Die Neubestimmung der Prämienverbilligung im Anspruchsjahr infolge Anpassung des Eigenanteils gemäss § 3 Abs. 2 Satz 2 bleibt vorbehalten.
 
-<sup>7</sup> Der Regierungsrat bezeichnet die Revisionsstelle nach Art. 64 a Abs. 3 KVG. Er kann die nach Art. 105 i KVV[^17] einem Verlustschein gleichzusetzenden Rechtstitel bezeichnen.
+<sup>4</sup> Sie übermittelt den Gemeinden periodisch und auf Anforderung hin Daten über die ausbezahlten Prämienverbilligungen.
 
-###### § 19[^4] Verfahren – a. SVA
+###### § 19 Provisorische und definitive Bestimmung der Prämienverbilligung
 
-<sup>1</sup> Die SVA ist die für die Durchführung der Prämienverbilligung gemäss § 8 Abs. 1 und den Datenaustausch gemäss Art. 65 Abs. 2 KVG zuständige Stelle.
+<sup>1</sup> Die SVA überweist den Versicherern 60–80% der nach den vorstehenden Bestimmungen bestimmten Prämienverbilligung. Der Regierungsrat bestimmt den Prozentsatz.
 
-<sup>2</sup> Sie kann jederzeit verlangen, dass der Versicherer ihr die Personendaten gemäss Art. 105 g KVV aller im Kanton versicherten Personen meldet.
+<sup>2</sup> Liegt die Steuereinschätzung für das Anspruchsjahr vor, bestimmt die SVA gestützt darauf die Prämienverbilligung definitiv und gleicht die Differenz mit dem Versicherer aus.
 
-###### § 19a[^9] b. Ordentliches Verfahren
+###### § 20 Rückforderung
 
-<sup>1</sup> Die Gemeinde ermittelt die Personen, die auf der Grundlage von § 9 Abs. 1 und 2 Anspruch auf Prämienverbilligung haben, und übermittelt der SVA die erforderlichen Daten bis am 30. April des dem Auszahlungsjahr vorangehenden Jahres.
+Die SVA und die Gemeinden fordern Prämienverbilligungen von den versicherten Personen zurück, wenn sie aufgrund unvollständiger oder fehlerhafter Angaben oder Daten ausbezahlt oder wenn sie unrechtmässig bezogen wurden.
 
-<sup>2</sup> Die SVA stellt den berechtigten Personen ein Antragsformular zu. Personen, die eine Prämienverbilligung beanspruchen wollen, beantragen diese innerhalb von 30 Tagen seit Erhalt des Antragsformulares bei der SVA.
+###### § 21 Verjährung
 
-<sup>3</sup> Die SVA zahlt die Prämienverbilligung dem Versicherer in der Regel am 30. Juni des Auszahlungsjahres aus.
+<sup>1</sup> Gesuche um Ausrichtung oder Anpassung einer Prämienverbilligung können bis 31. März des auf das Anspruchsjahr folgenden Jahres gestellt werden.
 
-###### § 19b[^9] c. Ausserordentliches Verfahren
+<sup>2</sup> Rückforderungsansprüche verjähren in einem Jahr, nachdem die sie begründenden Tatsachen bekannt geworden sind, spätestens jedoch nach fünf Jahren seit Ausrichtung der Beiträge.
 
-<sup>1</sup> Personen, welche die Anspruchsvoraussetzungen erfüllen, aber kein Antragsformular erhalten haben, können bei der Gemeinde einen Antrag auf Prämienverbilligung stellen.
+###### § 22 Erheblichkeitsgrenze
 
-<sup>2</sup> Die Gemeinde entscheidet über den Antrag. Heisst sie den Antrag gut, weist sie die SVA zur Auszahlung der Prämienverbilligung an den Versicherer an.
+<sup>1</sup> Prämienverbilligungen in geringer Höhe werden nicht ausbezahlt oder zurückgefordert.
 
-<sup>3</sup> Gewährt die Gemeinde eine Prämienverbilligung auf anderer Grundlage als einer Steuereinschätzung nach § 9 Abs. 2, überprüft sie ihren Entscheid, sobald eine rechtskräftige Steuereinschätzung für das dem Auszahlungsjahr vorangehende Jahr vorliegt. Wurde der Person eine zu hohe Prämienverbilligung gewährt, meldet die Gemeinde dies der SVA.
+<sup>2</sup> Der Regierungsrat legt die Grenze in der Verordnung fest.
 
-###### § 20[^4] Rückforderung
+###### § 23 Ergänzende Regelungen
 
-<sup>1</sup> In den Fällen von § 19 b Abs. 3 fordert die SVA den unrechtmässig ausbezahlten Betrag von der versicherten Person zurück.
+Der Regierungsrat regelt die Einzelheiten des Verfahrens in der Verordnung.
 
-<sup>2</sup> Die Gemeinde fordert Leistungen gemäss § 18 Abs. 1, die unrechtmässig ausgerichtet wurden, zurück und leitet sie dem Kanton weiter.
+## E. Finanzierung und Vollzug
 
-###### § 21[^4] Verjährung
+###### § 24 Bundes- und Kantonsbeitrag
 
-<sup>1</sup> Der Anspruch auf Prämienverbilligung verjährt zwei Jahre nach Beginn des Jahres, für das er geltend gemacht wird.
+<sup>1</sup> Die Prämienverbilligungen werden durch den Bundesbeitrag und durch einen Beitrag des Kantons finanziert.
 
-<sup>2</sup> Der Rückforderungsanspruch gemäss § 20 verjährt zwei Jahre, nachdem die Gemeinde Kenntnis von der Unrechtmässigkeit der Ausrichtung der Beiträge erhalten hat, spätestens jedoch nach fünf Jahren seit Ausrichtung der Beiträge.
+<sup>2</sup> Der Bundesbeitrag darf nicht für folgende Aufwendungen verwendet werden:
 
-<sup>3</sup> Abs. 1 gilt nicht in Fällen von § 14 Abs. 3.[^18]
+- a. bei Personen mit Anspruch auf Sozialhilfe: Übernahme der durch die Prämienverbilligung nicht gedeckten Prämien gemäss § 15 Abs. 1,
+- b. bei Personen mit Anspruch auf Ergänzungsleistungen: Prämienverbilligung gemäss § 14,
+- c. Entschädigung der SVA gemäss § 25 Abs. 1.
 
-###### § 22 Zahlungen
+<sup>3</sup> Der Kantonsbeitrag beträgt im Vierjahresdurchschnitt mindestens 80% des voraussichtlichen Bundesbeitrags gemäss Art. 66 KVG. Der Regierungsrat legt den Kantonsbeitrag fest.
 
-Der Kanton stellt der SVA[^4] die notwendigen finanziellen Mittel für die Prämienverbilligung durch Vorschüsse zur Verfügung.
+###### § 25 Vollzug
 
-###### § 23[^12] Abrechnung und Revision
+<sup>1</sup> Die SVA führt die Prämienverbilligung durch. Sie erhält eine kostendeckende Entschädigung zulasten des Gesamtbetrags für die Prämienverbilligung.
 
-<sup>1</sup> Die SVA erstellt zuhanden der Direktion eine Abrechnung:
+<sup>2</sup> Sie ist für den Datenaustausch gemäss Art. 65 Abs. 2 KVG zuständig.
 
-- a. bis Ende März über die im Vorjahr ausgerichteten Prämienverbilligungen und Pauschalbeträge,
-- b. bis Ende Mai über die im Vorjahr ausgerichteten Entschädigungen für Verlustscheine gemäss Art. 64 a Abs. 4 KVG.
+###### § 26 Bearbeitung von Personendaten
 
-<sup>2</sup> Die SVA stellt ihr bis Ende Mai einen Revisionsbericht zu.
+<sup>1</sup> Die SVA kann jederzeit verlangen, dass die Versicherer ihr die Daten der im Kanton versicherten Personen gemäss Art. 105 g der Verordnung vom 27. Juni 1995 über die Krankenversicherung[^7] melden.
 
-###### § 24[^19] Entschädigung
+<sup>2</sup> Sie ist berechtigt, Daten im Abrufverfahren aus nationalen, kantonalen und kommunalen Registern, insbesondere den Steuerregistern, der kantonalen Einwohnerdatenplattform und dem Familienzulagenregister, sowie aus Veranlagungssystemen der Steuerbehörden zu beziehen und zu bearbeiten, soweit sie die Daten für die Durchführung der Prämienverbilligungen benötigt.
 
-Der Kanton richtet der SVA eine kostendeckende Entschädigung für die Durchführung der Prämienverbilligung gemäss § 8 sowie des Datenaustausches und der Verlustscheinabgeltung gemäss § 18 a aus.
+<sup>3</sup> Sie kann im Einzelfall von den Antragstellenden, den Gemeinden, den Ausbildungsstätten und den Versicherern Angaben und Belege verlangen über die Personalien, die AHV-Versichertennummer, die Meldeverhältnisse, die Ausbildungssituation, die Versicherungsverhältnisse sowie die persönlichen und wirtschaftlichen Verhältnisse der Antragstellenden.
 
-# VI. Auskünfte und Amtshilfe[^4]
+<sup>4</sup> Bei jungen Erwachsenen in Ausbildung kann sie zudem Angaben und Belege verlangen über die unterhaltspflichtigen Personen, insbesondere über deren Einkommen und Vermögen und deren AHV-Versichertennummer.
 
-###### § 25[^4] Bearbeitung von Personendaten
+###### § 27 Verlustscheine für unbezahlte Prämien
 
-<sup>1</sup> Für die Prüfung von Ausnahmen und Befreiungen von der Versicherungspflicht nach § 5 kann die Direktion von kantonalen und kommunalen Behörden, von der Antragstellerin oder dem Antragsteller und vom Versicherer Auskunft über die Personalien, die Meldeverhältnisse und den Zivilstand, die beruflichen Tätigkeiten, den Aufenthaltszweck, das Versicherungsverhältnis und den Gesundheitszustand der Antragstellerin oder des Antragstellers verlangen.
+<sup>1</sup> Die Entschädigung der Versicherer für Verlustscheine und andere Rechtstitel gemäss Art. 64 a Abs. 4 KVG geht zulasten des Gesamtbetrags für die Prämienverbilligung.
 
-<sup>2</sup> Für die Durchführung der Prämienverbilligung kann die SVA von der Gemeinde, von der Antragstellerin oder dem Antragsteller und vom Versicherer Auskunft über die versicherte Person, ihre Personalien und ihre Meldeverhältnisse, das Versicherungsverhältnis sowie ihre persönlichen und wirtschaftlichen Verhältnisse nach § 9 verlangen. Ist eine Prämienverbilligung nach Art. 65 Abs. 1<sup>bis</sup> KVG beantragt, kann sie zudem eine Ausbildungsbestätigung verlangen.
+<sup>2</sup> Der Versicherer gibt der SVA die Personen bekannt, die wegen ausstehender Prämien oder Kostenbeteiligungen der obligatorischen Krankenpflegeversicherung betrieben werden (Art. 64 a Abs. 2 KVG). Die SVA leitet die Betreibungsanzeige an die zuständige Gemeinde weiter.
 
-<sup>3</sup> Für die Ermittlung der Anspruchsberechtigung für die Prämienverbilligung kann die Gemeinde von der Antragstellerin oder dem Antragsteller und vom Versicherer Auskunft über die versicherte Person, ihre Personalien, das Versicherungsverhältnis sowie ihre persönlichen und wirtschaftlichen Verhältnisse nach § 9 verlangen. Ist eine Prämienverbilligung nach Art. 65 Abs. 1<sup>bis</sup> KVG beantragt, kann sie zudem eine Ausbildungsbestätigung verlangen.
+###### § 28 Überweisung an die Versicherer
 
-###### § 25a[^9] Amts- und Verwaltungshilfe
+<sup>1</sup> Der Kanton schiesst der SVA die den Versicherern zu überweisenden Prämienverbilligungen vor.
 
-Die Versicherer, die SVA sowie die kantonalen und kommunalen Amtsstellen erteilen sich gegenseitig und kostenlos die für den Vollzug der Bestimmungen über die Krankenversicherung erforderlichen Auskünfte und stellen sich die erforderlichen Unterlagen kostenlos zur Verfügung.
+<sup>2</sup> Die SVA vergütet den Versicherern die Prämienverbilligungen mit Valuta 1. Juli des Anspruchsjahres.
 
-# VII. Rechtspflege
+###### § 29 Abrechnungen und Revision
 
-###### § 26[^20] Verwaltungsinternes Verfahren
+<sup>1</sup> Die SVA erstellt Abrechnungen zuhanden der Direktion und stellt ihr jährlich Revisionsberichte zu.
 
-In folgenden Bereichen richtet sich das verwaltungsinterne Verfahren nach dem Bundesgesetz vom 6. Oktober 2000 über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG)[^21]:
+<sup>2</sup> Die Verordnung regelt Inhalt und Ablieferungsdaten der Abrechnungen und des Revisionsberichts.
 
-- a. Zuteilung im Sinne von § 4 sowie Prämienverbilligung und Prämienübernahme durch die Gemeinde,
-- b. Prämienverbilligung durch die SVA[^4],
-- c. Befreiung von der Versicherungspflicht sowie ausserkantonale Hospitalisation durch die Direktion[^4].
+# 3. Abschnitt: Weitere Bestimmungen
 
-###### § 27[^20] Beschwerde
+###### § 30 Vollzug
 
-Gegen Entscheide im Sinne von § 26 kann beim Sozialversicherungsgericht Beschwerde erhoben werden.
+Die Gesetzgebung über die Krankenversicherung wird von der Direktion vollzogen, soweit nichts Abweichendes geregelt ist.
 
-###### § 28[^20] Entzug der aufschiebenden Wirkung
+###### § 31 Amts- und Verwaltungshilfe
 
-Rechtsmitteln gegen die Zuteilung im Sinne von § 4 kommt keine aufschiebende Wirkung zu.
+Die Versicherer, die SVA und die kantonalen und kommunalen Verwaltungseinheiten leisten einander beim Vollzug des Krankenversicherungsrechts kostenlos Amts- und Verwaltungshilfe.
 
-###### § 29[^22]
+###### § 32 Anwendbares Verfahrensrecht
 
-###### § 29a[^5]
+<sup>1</sup> Für die Ausrichtung von Prämienverbilligungen gilt das Bundesgesetz vom 6. Oktober 2000 über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG)[^8].
 
-# VIII. Schluss- und Übergangsbestimmungen
+<sup>2</sup> In Abweichung von Art. 58 Abs. 1 ATSG ist das Sozialversicherungsgericht dann zur Beurteilung von Beschwerden zuständig, wenn der Kanton für die Ausrichtung der Prämienverbilligung zuständig ist.
 
-###### § 30
+###### § 33 Strafbestimmungen
 
-Die Bestimmungen über die Prämienverbilligung der Einführungsverordnung zum Krankenversicherungsgesetz vom 6. Dezember 1995[^23] gehen im ersten Jahr nach Inkrafttreten dieses Gesetzes vor.
+Mit Busse wird bestraft, wer
 
-# IX. Änderung bisherigen Rechts
+- a. vorsätzlich die Meldepflicht gemäss § 12 Abs. 1 verletzt,
+- b. vorsätzlich durch falsche Angaben eine zu hohe Prämienverbilligung erwirkt.
 
-###### § 31
+###### § 34 Aufhebung bisherigen Rechts
 
-Das Gesundheitsgesetz vom 4. November 1962 wird wie folgt geändert: . . .[^24]
+Das Einführungsgesetz zum Krankenversicherungsgesetz vom 13. Juni 1999 wird aufgehoben.
 
-###### § 32
+###### § 35 Änderung bisherigen Rechts
 
-Das Gesetz über das Sozialversicherungsgericht vom 7. März 1993 wird wie folgt geändert: . . .[^24]
+Die nachfolgenden Gesetze werden wie folgt geändert:
 
-# Übergangsbestimmungen zur Änderung vom 8. Januar 2007
+- a. Das
 
-(OS 62, 350)
+# Sozialhilfegesetz
 
-Die Zuständigkeit für die Beurteilung der im Zeitpunkt des Inkrafttretens hängigen Rechtsmittelverfahren bestimmt sich nach bisherigem Recht. Im Übrigen findet das neue Recht auf hängige Verfahren Anwendung.
+vom 14. Juni 1981[^6] wird wie folgt geändert: . . .[^9]
 
-# Übergangsbestimmung zur Änderung des Einführungsgesetzes zum Krankenversicherungsgesetz vom 14. Januar 2013
+- b. Das
 
-(OS 68, 470)
+# Gesetz über das Sozialversicherungsgericht
 
-Die Gemeinde bewirtschaftet die Verlustscheine, die sie bis zum 31. Dezember 2011 übernommen hat. Sie trägt die Bewirtschaftungskosten. Der Kanton erhält die Hälfte des Erlöses.
+vom 7. März 1993[^10] wird wie folgt geändert: . . .[^9]
 
-[^1]: OS 55, 436. In Kraft seit 1. Januar 2001 (OS 55, 443).
-[^2]: ABl 1998, 783.
-[^3]: Eingefügt durch G vom 1. Oktober 2007 (OS 62, 579; ABl 2007, 928). In Kraft seit 1. Januar 2008.
-[^4]: Fassung gemäss G vom 14. Januar 2013 (OS 68, 470; ABl 2011, 3771). In Kraft seit 1. Januar 2014.
-[^5]: Aufgehoben durch G vom 14. Januar 2013 (OS 68, 470; ABl 2011, 3771). In Kraft seit 1. Januar 2014.
-[^6]: SR 832.10.
-[^7]: Aufgehoben durch Spitalplanungs- und -finanzierungsgesetz vom 2. Mai 2011 (OS 66, 513; ABl 2011, 291). In Kraft seit 1. Januar 2012.
-[^8]: Fassung gemäss G vom 1. Oktober 2007 (OS 62, 579; ABl 2007, 928). In Kraft seit 1. Januar 2008.
-[^9]: Eingefügt durch G vom 14. Januar 2013 (OS 68, 470; ABl 2011, 3771). In Kraft seit 1. Januar 2014.
-[^10]: Aufgehoben durch G vom 1. Oktober 2007 (OS 62, 579; ABl 2007, 928). In Kraft seit 1. Januar 2008.
-[^11]: LS 631.1.
-[^12]: Fassung gemäss G vom 14. Januar 2013 (OS 68, 487; ABl 2012, 520). In Kraft seit 1. Januar 2014.
-[^13]: SR 831.30.
-[^14]: SR 142.31 ff.
-[^15]: Fassung gemäss G vom 17. Januar 2011 (OS 66, 431; ABl 2010, 2259). In Kraft seit 1. September 2011.
-[^16]: Eingefügt durch G vom 14. Januar 2013 (OS 68, 470; ABl 2011, 3771). In Kraft seit 1. Januar 2012.
-[^17]: SR 832.102.
-[^18]: Eingefügt durch G vom 14. Januar 2013 (OS 68, 487; ABl 2012, 520). In Kraft seit 1. Januar 2014.
-[^19]: Fassung gemäss G vom 14. Januar 2013 (OS 68, 470; ABl 2011, 3771). In Kraft seit 1. Januar 2012.
-[^20]: Fassung gemäss G über die Anpassung des kantonalen Rechts an das Bundesgesetz über den Allgemeinen Teil des Sozialversicherungsrechts vom 8. Januar 2007 (OS 62, 350; ABl 2006, 836). In Kraft seit 1. Januar 2008.
-[^21]: SR 830.1.
-[^22]: Aufgehoben durch G über die Anpassung des kantonalen Rechts an das Bundesgesetz über den Allgemeinen Teil des Sozialversicherungsrechts vom 8. Januar 2007 (OS 62, 350; ABl 2006, 836). In Kraft seit 1. Januar 2008.
-[^23]: LS 832.1.
-[^24]: Text siehe OS 55, 442.
+[^1]: OS 75, 174.
+[^2]: Inkrafttreten: 1. April 2020.
+[^3]: ABl 2016-10-07.
+[^4]: SR 832.10.
+[^5]: SR 831.30.
+[^6]: LS 851.1.
+[^7]: SR 832.102.
+[^8]: SR 830.1.
+[^9]: Text siehe OS 75, 174.
+[^10]: LS 212.81.
