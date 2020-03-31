@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "281"
 title: "Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs"
 lang: "de"
-version: "2019-01-01"
-source: "https://zh.odat.ch/cc/281-103.html"
+version: "2020-04-01"
+source: "https://zh.odat.ch/cc/281-108.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22220"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -63,11 +63,17 @@ Die vom Betreibungsamt erhobenen Gebühren fallen in die Gemeindekasse.
 
 <sup>3</sup> Die Aufsichtsbehörden nach § 17 und der Gemeindevorstand[^5] informieren sich gegenseitig über Wahrnehmungen, die für die Aufsichtstätigkeit der anderen Behörde von Bedeutung sein können, namentlich über getroffene Massnahmen.
 
+###### § 6a[^6] Zusätzlicher Inhalt des Betreibungsauszugs
+
+<sup>1</sup> Wird ein Betreibungsauszug über eine Person verlangt, klärt das Betreibungsamt, ob die Person im Betreibungskreis gemeldet ist oder während der letzten fünf Jahre gemeldet war.
+
+<sup>2</sup> Das Betreibungsamt vermerkt auf dem Betreibungsauszug das Zuzugs- und das Wegzugsdatum, wenn diese innert der letzten fünf Jahre liegen, oder dass die Person innert dieser Frist nicht im Betreibungskreis gemeldet war.
+
 ## C. Betreibungsbeamtinnen und Betreibungsbeamte
 
 ###### § 7[^4] Wahlorgan
 
-<sup>1</sup> Die Wahl oder Ernennung der Betreibungsbeamtin oder des Betreibungsbeamten richtet sich nach dem Gesetz über die politischen Rechte[^6].
+<sup>1</sup> Die Wahl oder Ernennung der Betreibungsbeamtin oder des Betreibungsbeamten richtet sich nach dem Gesetz über die politischen Rechte[^7].
 
 <sup>2</sup> Umfasst ein Betreibungskreis mehrere Gemeinden, bestimmt sich das Wahlorgan wie folgt:
 
@@ -80,7 +86,7 @@ Die vom Betreibungsamt erhobenen Gebühren fallen in die Gemeindekasse.
 
 Der Gemeindevorstand[^5] ernennt nach vorgängiger Anhörung der Betreibungsbeamtin oder des Betreibungsbeamten die ordentliche und die ausserordentliche Stellvertretung.
 
-###### § 9[^7] Wählbarkeitsvoraussetzung
+###### § 9[^8] Wählbarkeitsvoraussetzung
 
 <sup>1</sup> Als Betreibungsbeamtin oder Betreibungsbeamter oder als ordentliche Stellvertretung kann nur gewählt oder ernannt werden, wer über einen Wahlfähigkeitsausweis verfügt.
 
@@ -101,7 +107,7 @@ Der Gemeindevorstand[^5] regelt die Arbeitsverhältnisse der Betreibungsbeamtin 
 
 <sup>2</sup> Es kann die Prüfung ganz oder teilweise erlassen, wenn die Bewerberin oder der Bewerber auf gleichwertige andere Weise die Fachkenntnisse nachweist, die für die pflichtgemässe Amtsführung erforderlich sind.
 
-<sup>3</sup> Es entzieht einer Person den Wahlfähigkeitsausweis bei Verlust der Handlungsfähigkeit oder Vertrauenswürdigkeit oder bei einer Amtsentsetzung im Sinne von Art. 14 Abs. 2 Ziff. 4 SchKG[^8]. Das Verfahren richtet sich nach § 19.
+<sup>3</sup> Es entzieht einer Person den Wahlfähigkeitsausweis bei Verlust der Handlungsfähigkeit oder Vertrauenswürdigkeit oder bei einer Amtsentsetzung im Sinne von Art. 14 Abs. 2 Ziff. 4 SchKG[^9]. Das Verfahren richtet sich nach § 19.
 
 ###### § 12[^4] Zulassung zur Prüfung
 
@@ -128,17 +134,13 @@ Zur Fähigkeitsprüfung wird zugelassen, wer
 
 ###### § 15[^4] Rechtsschutz
 
-Gegen Entscheide des Obergerichts im Zusammenhang mit der Erteilung und dem Entzug des Wahlfähigkeitsausweises und gegen Entscheide der Prüfungskommission kann beim Verwaltungsgericht Beschwerde gemäss
-
-§§
-
-41 ff. VRG[^9] erhoben werden.
+Gegen Entscheide des Obergerichts im Zusammenhang mit der Erteilung und dem Entzug des Wahlfähigkeitsausweises und gegen Entscheide der Prüfungskommission kann beim Verwaltungsgericht Beschwerde gemäss §§ 41 ff. VRG[^10] erhoben werden.
 
 # 2. Abschnitt: Konkurswesen
 
 ###### § 16[^3]
 
-Die Einteilung des Kantons in Konkurskreise und die Organisation der Konkursämter richten sich nach dem Notariatsgesetz vom 9. Juni 1985[^10].
+Die Einteilung des Kantons in Konkurskreise und die Organisation der Konkursämter richten sich nach dem Notariatsgesetz vom 9. Juni 1985[^11].
 
 # 3. Abschnitt: Aufsichtsbehörden
 
@@ -146,39 +148,33 @@ Die Einteilung des Kantons in Konkurskreise und die Organisation der Konkursämt
 
 <sup>1</sup> Die Bezirksgerichte sind untere Aufsichtsbehörden über die Betreibungs- und Konkursämter. Obere Aufsichtsbehörde ist das Obergericht.
 
-<sup>2</sup> Die Bezirksgerichte und das Obergericht üben die Aufsicht nach Massgabe des SchKG[^8] und §§<sup>80</sup>
+<sup>2</sup> Die Bezirksgerichte und das Obergericht üben die Aufsicht nach Massgabe des SchKG[^9] und §§ 80 f. GOG[^12] aus.[^13]
 
-- f. GOG[^11] aus.[^12]
+###### § 18[^13] Beschwerdeverfahren nach Art. 17 und 18 SchKG
 
-###### § 18[^12] Beschwerdeverfahren nach Art. 17 und 18 SchKG
-
-Soweit das Bundesrecht keine Regelung enthält, richten sich das Beschwerdeverfahren und der Weiterzug nach
-
-§§<sup>83</sup>
-
-- f. GOG[^11].
+Soweit das Bundesrecht keine Regelung enthält, richten sich das Beschwerdeverfahren und der Weiterzug nach §§ 83 f. GOG[^12].
 
 ###### § 19[^3] Disziplinarverfahren
 
 <sup>1</sup> Die Einleitung eines Disziplinarverfahrens erfolgt auf Anzeige hin oder von Amtes wegen, wenn objektive Anhaltspunkte für eine Dienstpflichtverletzung vorliegen. Es kann eine vorsorgliche Einstellung im Amt angeordnet werden. Anzeigeerstattenden kommen keine Verfahrensrechte zu.
 
-<sup>2</sup> Im Übrigen richten sich das Verfahren und der Weiterzug nach §§ 83 f. GOG[^11].[^12]
+<sup>2</sup> Im Übrigen richten sich das Verfahren und der Weiterzug nach §§ 83 f. GOG[^12].[^13]
 
 # 4. Abschnitt: Richterliche Behörden
 
-###### § 20[^12] Zuständigkeit
+###### § 20[^13] Zuständigkeit
 
-Die Zuständigkeit für Entscheide, die das SchKG[^8] richterlichen Behörden zuweist, richtet sich nach dem GOG[^11].
+Die Zuständigkeit für Entscheide, die das SchKG[^9] richterlichen Behörden zuweist, richtet sich nach dem GOG[^12].
 
-###### § 21[^12] Verfahren
+###### § 21[^13] Verfahren
 
-Verfahren und Weiterzug richten sich nach den Bestimmungen der ZPO[^13], soweit das SchKG[^8] keine abweichenden Vorschriften enthält.
+Verfahren und Weiterzug richten sich nach den Bestimmungen der ZPO[^14], soweit das SchKG[^9] keine abweichenden Vorschriften enthält.
 
 # 5. Abschnitt: Weitere Zuständigkeiten
 
 ###### § 22[^3] Depositenanstalten
 
-<sup>1</sup> Depositenanstalt im Sinne von Art. 24 SchKG[^8] ist die Zürcher Kantonalbank.
+<sup>1</sup> Depositenanstalt im Sinne von Art. 24 SchKG[^9] ist die Zürcher Kantonalbank.
 
 <sup>2</sup> Das Obergericht kann in begründeten Fällen eine andere Bank als Depositenanstalt bezeichnen.
 
@@ -206,12 +202,12 @@ Das Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs vom 2
 
 Die nachstehenden Gesetze werden wie folgt geändert:
 
-- a. Gemeindegesetz vom 6. Juni 19263: . . . 11, 14
-- b. Verwaltungsrechtspflegegesetz vom 24. Mai 19595: . . . 11, 12
+- a. Gemeindegesetz vom 6. Juni 1926[^15]: . . .[^16], 14
+- b. Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^10]: . . .[^16], 12
 
 ###### § 27 Übergangsrecht
 
-<sup>1</sup> Betreibungsbeamtinnen und Betreibungsbeamte und ihre ordentliche Stellvertretung, die beim Inkrafttreten dieses Gesetzes im Amt sind, können ihr Amt ohne Wahlfähigkeitsausweis längstens ausüben:[^7]
+<sup>1</sup> Betreibungsbeamtinnen und Betreibungsbeamte und ihre ordentliche Stellvertretung, die beim Inkrafttreten dieses Gesetzes im Amt sind, können ihr Amt ohne Wahlfähigkeitsausweis längstens ausüben:[^8]
 
 - a. bis zum Ablauf der Amtsdauer 2010 bis 2014, wenn sie gewählt sind,
 - b. bis Ende 2014 in den übrigen Fällen.
@@ -220,13 +216,13 @@ Die nachstehenden Gesetze werden wie folgt geändert:
 
 ###### § 28[^3] Genehmigung und Inkrafttreten
 
-Dieses Gesetz tritt nach seiner Genehmigung durch den Bund[^8] auf den vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft.
+Dieses Gesetz tritt nach seiner Genehmigung durch den Bund[^9] auf den vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft.
 
 # Anhang
 
 # Betreibungskreise
 
-Gestützt auf § 1 Abs. 2 des Einführungsgesetzes zum Bundesgesetz über Schuldbetreibung und Konkurs vom 26. November 2007[^8] hat der Regierungsrat folgende Betreibungskreise festgelegt[^1]:
+Gestützt auf § 1 Abs. 2 des Einführungsgesetzes zum Bundesgesetz über Schuldbetreibung und Konkurs vom 26. November 2007[^9] hat der Regierungsrat folgende Betreibungskreise festgelegt[^1]:
 
 ## Bezirk Zürich
 
@@ -238,7 +234,7 @@ Im Bezirk Zürich bildet jeder der zwölf Verwaltungskreise gemäss Art. 3 der G
 - Bonstetten, Hedingen, Stallikon, Wettswil a. A.
 - Aeugst a. A., Hausen a. A., Kappel a. A., Knonau, Maschwanden, Mettmenstetten und Rifferswil
 
-## Bezirk Horgen[^14][^15]
+## Bezirk Horgen[^17][^18]
 
 - Adliswil, Langnau a. A.
 - Horgen, Oberrieden
@@ -265,13 +261,13 @@ Im Bezirk Zürich bildet jeder der zwölf Verwaltungskreise gemäss Art. 3 der G
 - Fällanden, Maur, Schwerzenbach
 - Volketswil
 
-## Bezirk Pfäffikon[^16][^17]
+## Bezirk Pfäffikon[^19][^20]
 
 - Fehraltorf, Hittnau, Pfäffikon, Russikon, Weisslingen
 - Illnau-Effretikon, Lindau
 - Bauma, Wila, Wildberg
 
-## Bezirk Winterthur[^18][^19]
+## Bezirk Winterthur[^21][^22]
 
 - Dägerlen, Dättlikon, Dinhard, Hettlingen, Neftenbach, Pfungen, Seuzach
 - Altikon, Elgg, Ellikon a. d. Th., Elsau, Hagenbuch, Rickenbach, Schlatt, Wiesendangen
@@ -280,7 +276,7 @@ Im Bezirk Zürich bildet jeder der zwölf Verwaltungskreise gemäss Art. 3 der G
 - Stadtkreise Winterthur-Stadt, Mattenbach, Seen und Töss sowie die Gemeinde Brütten
 - Turbenthal, Zell
 
-## Bezirk Andelfingen[^20]
+## Bezirk Andelfingen[^23]
 
 - Adlikon, Andelfingen, Berg a. I., Buch a. I., Dorf, Flaach, Henggart, Humlikon, Kleinandelfingen, Ossingen, Stammheim, Thalheim a. d. Th., Truttikon und Volken
 - Benken, Dachsen, Feuerthalen, Flurlingen, Laufen-Uhwiesen, Marthalen, Rheinau, Trüllikon
@@ -316,22 +312,23 @@ Im Bezirk Zürich bildet jeder der zwölf Verwaltungskreise gemäss Art. 3 der G
 [^3]: Inkrafttreten: 1. Juli 2010.
 [^4]: Inkrafttreten: 1. Januar 2009.
 [^5]: Fassung gemäss Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 2013-04-19). In Kraft seit 1. Januar 2018.
-[^6]: LS 161.
-[^7]: Inkrafttreten: 1. Januar 2010.
-[^8]: SR 281.1.
-[^9]: LS 175.2.
-[^10]: LS 242.
-[^11]: LS 211.1.
-[^12]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 576; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
-[^13]: SR 272.
-[^14]: Die Gemeinde Hirzel wurde nach dem Zusammenschluss mit der Gemeinde Horgen auf 1. Januar 2018 aus der Liste entfernt.
-[^15]: Die Gemeinden Schönenberg und Hütten wurden nach dem Zusammenschluss mit der Gemeinde Wädenswil auf 1. Januar 2019 aus der Liste entfernt.
-[^16]: Die Gemeinde Sternenberg wurde nach dem Zusammenschluss mit der Gemeinde Bauma auf 1. Januar 2015 aus der Liste entfernt.
-[^17]: Die Gemeinde Kyburg wurde nach dem Zusammenschluss mit der Gemeinde Illnau-Effretikon auf 1. Januar 2016 aus der Liste entfernt.
-[^18]: Die Gemeinde Bertschikon wurde nach dem Zusammenschluss mit der Gemeinde Wiesendangen auf 1. Januar 2014 aus der Liste entfernt.
-[^19]: Die Gemeinde Hofstetten wurde nach dem Zusammenschluss mit der Gemeinde Elgg auf 1. Januar 2018 aus der Liste entfernt.
-[^20]: Die Gemeinden Oberstammheim, Unterstammheim und Waltalingen wurden nach dem Zusammenschluss zur neuen Gemeinde Stammheim auf 1. Januar 2019 aus der Liste entfernt.
-[^21]: LS 131.1.
-[^22]: Vom Bund genehmigt am 18. Januar 2008.
-[^23]: Text siehe OS 63, 553.
-[^24]: Festgelegt durch Beschlüsse des Regierungsrates vom 17. Dezember 2008 (ABl 2009, 35), 25. März 2009 (ABl 2009, 507), 27. Mai 2009 (ABl 2009, 789) und vom 20. Juni 2012 (ABl 2012, 1300).
+[^6]: Eingefügt durch G vom 9. September 2019 (OS 75, 107; ABl 2017-12-15). In Kraft seit 1. April 2020.
+[^7]: LS 161.
+[^8]: Inkrafttreten: 1. Januar 2010.
+[^9]: SR 281.1.
+[^10]: LS 175.2.
+[^11]: LS 242.
+[^12]: LS 211.1.
+[^13]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 576; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
+[^14]: SR 272.
+[^15]: LS 131.1.
+[^16]: Text siehe OS 63, 553.
+[^17]: Die Gemeinde Hirzel wurde nach dem Zusammenschluss mit der Gemeinde Horgen auf 1. Januar 2018 aus der Liste entfernt.
+[^18]: Die Gemeinden Schönenberg und Hütten wurden nach dem Zusammenschluss mit der Gemeinde Wädenswil auf 1. Januar 2019 aus der Liste entfernt.
+[^19]: Die Gemeinde Sternenberg wurde nach dem Zusammenschluss mit der Gemeinde Bauma auf 1. Januar 2015 aus der Liste entfernt.
+[^20]: Die Gemeinde Kyburg wurde nach dem Zusammenschluss mit der Gemeinde Illnau-Effretikon auf 1. Januar 2016 aus der Liste entfernt.
+[^21]: Die Gemeinde Bertschikon wurde nach dem Zusammenschluss mit der Gemeinde Wiesendangen auf 1. Januar 2014 aus der Liste entfernt.
+[^22]: Die Gemeinde Hofstetten wurde nach dem Zusammenschluss mit der Gemeinde Elgg auf 1. Januar 2018 aus der Liste entfernt.
+[^23]: Die Gemeinden Oberstammheim, Unterstammheim und Waltalingen wurden nach dem Zusammenschluss zur neuen Gemeinde Stammheim auf 1. Januar 2019 aus der Liste entfernt.
+[^24]: Vom Bund genehmigt am 18. Januar 2008.
+[^25]: Festgelegt durch Beschlüsse des Regierungsrates vom 17. Dezember 2008 (ABl 2009, 35), 25. März 2009 (ABl 2009, 507), 27. Mai 2009 (ABl 2009, 789) und vom 20. Juni 2012 (ABl 2012, 1300).
