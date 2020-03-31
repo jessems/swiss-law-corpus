@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "546a"
 title: "Reglement über das Weiterbildungsangebot CAS «Palliative Care» der Universität Luzern und des Luzerner Kantonsspitals"
 lang: "de"
-version: "2019-07-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/546a/versions/3434/show_as_json"
+version: "2020-04-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/546a/versions/3567/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11934"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>über das Weiterbildungsangebot CAS «Palliative Care» der Universität Luzern und des Luzerner Kantonsspitals \*
 
-vom 19.12.2018 (Stand 01.07.2019)
+vom 19.12.2018 (Stand 01.04.2020)
 
 Der Universitätsrat der Universität Luzern,
 
@@ -47,7 +47,7 @@ beschliesst:
 
 ###### § 3 Akademische Aufsicht
 
-<sup>1</sup> Das Seminar Health Sciences and Health Policy der Kultur- und Sozialwissenschaftlichen Fakultät und ab August 2019 das Departement für Gesundheitswissenschaften und Medizin der Universität Luzern üben die akademische Aufsicht über das Weiterbildungsangebot aus.
+<sup>1</sup> Das Departement Gesundheitswissenschaften und Medizin der Universität Luzern übt die akademische Aufsicht über das Weiterbildungsangebot aus. \*
 
 ###### § 4 Vorstand
 
@@ -68,7 +68,7 @@ beschliesst:
 - g. Entscheidung über die Vergabe von Stipendien,
 - h. Entscheid bei Unkorrektheiten bei Leistungsnachweisen,
 - i. Antrag an das Departement für Gesundheitswissenschaften und Medizin zur Verleihung der Titel,
-- j. Vorschlag an das Seminar für die Wahl der Mitglieder des Vorstands,
+- j. \* Vorschlag an das Departement für die Wahl der Mitglieder des Vorstandes,
 - k. Bestellung des Studiengangmanagements,
 - l. Entscheid über Kooperationen.
 
@@ -108,7 +108,7 @@ beschliesst:
 
 ###### § 8 Zulassung
 
-<sup>1</sup> Zum Zertifikatslehrgang kann zugelassen werden, wer über einen abgeschlossenen Masterstudiengang eines Universitätsstudiums verfügt. Höchstens 20 Prozent der Teilnehmenden können «sur dossier» zugelassen werden.
+<sup>1</sup> Zum Zertifikatslehrgang kann zugelassen werden, wer einen Abschluss an einer anerkannten Hochschule erworben hat und mindestens drei Jahre qualifizierte Berufserfahrung im Bereich Palliative Care oder in einem affinen Bereich nachweisen kann. Die Studienleitung kann darüber hinaus Personen «sur dossier» zulassen, wenn sie über vergleichbare Kompetenzen verfügen und Erfahrungen nachweisen können. \*
 
 <sup>2</sup> Mit der Zulassung wird entschieden, ob gewisse Vorleistungen von maximal 2 ECTS angerechnet werden. Es können keine ECTS angerechnet werden, die bereits Teil eines abgeschlossenen Studiums sind.
 
@@ -185,6 +185,9 @@ G 2018-107
 | Erlass | 19.12.2018 | 01.01.2019 | Erstfassung | G 2018-107 |
 | Erlasstitel | 26.06.2019 | 01.07.2019 | geändert | G 2019-033 |
 | § 1 Abs. 1 | 26.06.2019 | 01.07.2019 | geändert | G 2019-033 |
+| § 3 Abs. 1 | 25.03.2020 | 01.04.2020 | geändert | G 2020-026 |
+| § 4 Abs. 4, j. | 25.03.2020 | 01.04.2020 | geändert | G 2020-026 |
+| § 8 Abs. 1 | 25.03.2020 | 01.04.2020 | geändert | G 2020-026 |
 | § 12 Abs. 1 | 26.06.2019 | 01.07.2019 | geändert | G 2019-033 |
 
 # Änderungstabelle - nach Beschlussdatum
@@ -195,6 +198,9 @@ G 2018-107
 | 26.06.2019 | 01.07.2019 | Erlasstitel | geändert | G 2019-033 |
 | 26.06.2019 | 01.07.2019 | § 1 Abs. 1 | geändert | G 2019-033 |
 | 26.06.2019 | 01.07.2019 | § 12 Abs. 1 | geändert | G 2019-033 |
+| 25.03.2020 | 01.04.2020 | § 3 Abs. 1 | geändert | G 2020-026 |
+| 25.03.2020 | 01.04.2020 | § 4 Abs. 4, j. | geändert | G 2020-026 |
+| 25.03.2020 | 01.04.2020 | § 8 Abs. 1 | geändert | G 2020-026 |
 
 [^1]: SRL Nr. 539
 [^2]: SRL Nr. 539i
