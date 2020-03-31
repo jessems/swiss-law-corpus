@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "184.150"
 title: "Regolamento sulla gestione finanziaria e sulla contabilità dei comuni"
 lang: "it"
-version: "2019-07-01"
-source: "https://www.lexfind.ch/tolv/100948/it"
+version: "2020-04-01"
+source: "https://www.lexfind.ch/tolv/185563/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19675"
 format: "pdf"
 ---
@@ -64,12 +64,11 @@ ordinata catalogazione dei giustificativi, compresi quelli delle operazioni di c
 4La sezione degli enti locali elabora una direttiva, sotto forma di manuale, con le disposizioni di
 dettaglio per una corretta applicazione delle norme riguardanti la gestione finanziaria e la contabilità.
 5Il manuale è vincolante per i comuni.
-
+Piano finanziario
+(art. 152 LOC)
 1
 
 184.150
-Piano finanziario
-(art. 152 LOC)
 Art. 8
 Il piano finanziario deve dare indicazioni sull’evoluzione del conto economico, degli
 investimenti e del bilancio.
@@ -130,18 +129,18 @@ l’eccedenza annuale di costi o ricavi è da attribuire integralmente al rispet
 proprio.
 4Tali servizi devono rispettare il principio dell’equilibrio finanziario ai sensi dell’art. 2. I relativi fondi
 non possono essere negativi per più di 4 anni.
-
-2
-
-184.150
 Contabilità dei cespiti. Inventario
 (art. 161 LOC)
 1Tutti gli investimenti in beni amministrativi nonché quelli materiali dei beni patrimoniali
 Art. 14
 sono registrati nella contabilità dei cespiti; l’obbligo non sussiste per investimenti contabilizzati nel
 conto economico perché inferiori al limite di attivazione di cui all’art. 10.
+2
+
+184.150
 2La contabilità dei cespiti assume anche la funzione di inventario dei beni comunali; a tale scopo il
 municipio può prevederne un completamento secondo le necessità del comune.
+
 Capitolo terzo
 Beni comunali, criteri di valutazione e ammortamenti
 Valutazione periodica dei beni patrimoniali
@@ -168,89 +167,93 @@ municipio decide il tasso di ammortamento da applicare al valore iniziale netto,
 regole seguenti:
 Investimento
 Tasso di
-Tasso di Durata di
-Ammortam Ammorta Utilizzo
-equivalente
-ento
-mento
+Tasso di
+Durata di utilizzo
+ammortamento
+ammortamento
+equivalente (anni)
 minimo
-massimo (anni)
-50 e oltre
+massimo
 a) terreni
 0%
 2%
-33 - 40
+50 e oltre
 b) strade e piazze
 2,5%
 3%
+33 - 40
 c) sistemazione corsi d’acqua e
-40 - 50
 2%
 2,5%
-laghi
 40 - 50
+laghi
 d) altre opere del genio civile
 2%
-2,5%
+5%
+20 - 50
+(valutazione caso per caso)1
 e) depurazione acque:
+– canalizzazioni
+2%
 2,5%
 40 - 50
-– canalizzazioni
+– IDA, opere del genio
 2%
 3%
 33 - 50
-– IDA, opere del genio
-2%
+– IDA, impianti
+5%
 6%
 17 - 20
-– IDA, impianti elettromeccanici 5%
-– IDA, apparecchi di comando
+elettromeccanici
+– IDA, apparecchi di
+20%
 25%
 4-5
-20%
-e automazione
+comando e automazione
 f) opere di protezione dalle
-50
 2%
+50
 valanghe
-33 - 40
 g) costruzioni edili
 2,5%
 3%
-40
+33 - 40
 h) boschi e lavori forestali
 2,5%
+40
 i) mobili, veicoli, macchinari,
-5 - 10
 10%
 20%
+5 - 10
 attrezzature
-5 - 15
 l) veicoli speciali
 6,5%
 20%
+5 - 15
 m) materiale informatico (HW e
-4-5
 20%
 25%
+4-5
 SW)
 n) spese di pianificazione (PR,
-10
 10%
+10
 PGS, ecc.)
 o) altri investimenti
 secondo la durata di utilizzo
 p) prestiti e partecipazioni
 secondo la perdita effettiva
-(art. 165 cpv. 2 L)
+1
+
+Lett. modificata dal R 5.2.2020; in vigore dal 1.4.2020 - BU 2020, 32.
 3
 
 184.150
-q)
-
-contributi per investimenti di secondo la durata di utilizzo del
+(art. 165 cpv. 2 L)
+contributi per investimenti di
+secondo la durata di utilizzo del bene finanziato
 terzi
-bene finanziato
 3Il valore iniziale netto corrisponde al costo di acquisizione o costruzione dedotte le entrate.
 4I tassi del cpv. 2 sono fissati al momento della decisione di investimento e rimangono invariati fino
 ad ammortamento completo. È riservato l’art. 165 cpv. 3 LOC (ammortamenti non pianificati).
@@ -258,51 +261,46 @@ ad ammortamento completo. È riservato l’art. 165 cpv. 3 LOC (ammortamenti non
 Se necessario l’opera va suddivisa in singole parti con durata di vita differenziata.
 6Le opere di approvvigionamento idrico sono ammortizzate secondo lo stesso sistema, applicando
 i seguenti tassi percentuali:
-Investimento nel settore
+Investimento nel settore dell’approvvigionamento
 Tasso di
-Durata di utilizzo
-dell’approvvigionamento idrico
-ammortamento (anni)
-a) manufatti: sorgenti, pozzi di
-captazione, serbatoi, stazioni di
+Durata di utilizzo (anni)
+idrico
+ammortamento
+a) manufatti: sorgenti, pozzi di captazione, serbatoi,
+stazioni di pompaggio, camere di rottura e di 2,5%
 40
-2,5%
-pompaggio, camere di rottura e
-di distribuzione, condotte
+distribuzione, condotte
+b) armature idrauliche: serbatoi, stazioni di 5%
 20
-b) armature idrauliche: serbatoi, 5%
-stazioni di pompaggio, camere
-di rottura e di distribuzione
+pompaggio, camere di rottura e di distribuzione
+c) istallazioni di trattamento e disinfezione dell’acqua 5%
 20
-c) istallazioni di trattamento e 5%
-disinfezione dell’acqua
+d) apparecchiatura di misurazione (inclusi contatori), 6,5%
 15
-d) apparecchiatura di misurazione 6,5%
-(inclusi contatori), di comando e
-di regolazione
+di comando e di regolazione
+e) materiale informatico (HW e SW) e di 20%
 5
-e) materiale informatico (HW e 20%
-SW) e di telecomunicazione
-100
+telecomunicazione
 f) terreni non edificati
 1%
+100
+g) mobili, veicoli, macchinari, attrezzature
+12,5%
 8
-g) mobili,
-veicoli,
-macchinari, 12,5%
-attrezzature
+h) studi e progetti generali (PGA)
+20%
 5
-h) studi e progetti generali (PGA) 20%
 i) concessioni e diritti
 secondo la loro durata
 l) altre spese attivate
 secondo la loro durata
-m) opere dismesse e diritti giungi a azzeramento immediato del valore
-scadenza
-residuo
+m) opere dismesse e diritti giungi a scadenza
+azzeramento immediato del valore residuo
 7Gli impianti e le infrastrutture per la produzione e la distribuzione dell’elettricità, del gas o di altri
 servizi industriali sono ammortizzati applicando le raccomandazioni in materia di ammortamento
 delle rispettive organizzazioni settoriali.
+q)
+
 Divieto di speculazione
 (art. 168 LOC)
 1I beni comunali non possono essere impiegati in operazioni speculative.
@@ -327,13 +325,13 @@ Previsione di spesa globale
 (art. 172 LOC)
 1II regolamento comunale stabilisce:
 Art. 20
+a) la facoltà di utilizzo della previsione di spesa globale ai sensi dell’art. 172 LOC;
+
 4
 
 184.150
-a)
 b)
 
-la facoltà di utilizzo della previsione di spesa globale ai sensi dell’art. 172 LOC;
 in un allegato, parte integrante del regolamento comunale, l’elenco dei servizi riferiti al piano
 dei conti comunale per i quali si intende presentare il preventivo secondo il sistema della
 previsione di spesa globale.
@@ -392,15 +390,15 @@ non attivati, ecc.).
 2Il regolamento comunale può prevedere altri allegati.
 Capitolo sesto
 Crediti di investimento
-
-5
-
-184.150
 Messaggi relativi a investimenti rilevanti
 (art. 174 cpv. 4 LOC)
 Art. 23
 Sono rilevanti ai sensi dell’art. 174 cpv. 4 LOC gli investimenti che comportano una spesa
 netta superiore al 10% del gettito di imposta cantonale del comune o a 1’000’000 franchi.
+5
+
+184.150
+
 Progetti e preventivi definitivi
 Art. 24
 Sono progetti e preventivi definitivi ai sensi dell’art. 13 cpv. 1 lett. g della legge, progetti
@@ -412,20 +410,23 @@ Il termine dell’art. 13 cpv. 3 LOC è rispettato se entro la sua scadenza iniz
 del credito.
 Credito quadro
 (art. 175 LOC)
-1Il credito quadro può essere utilizzato per opere infrastrutturali previste da un
-Art. 26
+Art. 262 1Il credito quadro può essere utilizzato per opere infrastrutturali previste da un
 programma generale la cui realizzazione è attuabile a tappe, quali la costruzione e/o la
 manutenzione straordinaria di strade, di sistemi di evacuazione e smaltimento delle acque, di
 impianti di approvvigionamento idrico, elettrico o del gas o di altre opere strutturali, come pure
-programmi di investimento relativi a forniture. Sono di principio escluse le opere edili.
+programmi di investimento relativi a forniture. Sono di principio escluse le opere edili, ad eccezione
+di programmi di manutenzione straordinaria di immobili.
 2La risoluzione del legislativo deve almeno prevedere la ratifica:
 a) del progetto e del preventivo di massima dell’opera nel suo complesso e delle singole parti
-d’opera;
-b) per le forniture: delle caratteristiche, quantità principali e preventivo di massima di ciascun
-oggetto o gruppo di oggetti;
+d’opera, riservato il capoverso 3;
+b) per le forniture, delle caratteristiche, delle quantità principali e del preventivo di massima di
+ciascun oggetto o gruppo di oggetti;
 c) dell’ammontare del credito lordo complessivo per il completamento dell’intero programma;
 d) dei prevedibili tempi di attuazione dell’intero programma e del termine entro cui il credito decade
 se non utilizzato.
+3Il consiglio comunale in sede d’approvazione del credito quadro può decidere in deroga ai criteri
+della lett. a del capoverso 2 per opere riguardanti infrastrutture di distribuzione di elettricità, acqua,
+gas o calore.
 Progetti e preventivi di massima
 Art. 27
 Sono progetti e preventivi di massima ai sensi dell’art. 26 cpv. 2 lett. a, progetti e
@@ -452,12 +453,15 @@ l’ammortamento di un quarto del disavanzo di bilancio cumulato.
 dovrà essere pari ad almeno un terzo dello stesso, e così di seguito.
 3Per il calcolo dei precedenti capoversi fa stato l’ultimo gettito di imposta cantonale base accertato;
 il moltiplicatore è arrotondato al punto intero.
+Giustificazione delle proposte di modifica
+(art. 177 cpv. 3 LOC)
+2
 
 6
 
+Art. modificato dal R 5.2.2020; in vigore dal 1.4.2020 - BU 2020, 32.
+
 184.150
-Giustificazione delle proposte di modifica
-(art. 177 cpv. 3 LOC)
 Art. 30
 I rapporti con i quali la commissione della gestione propone o si esprime in merito a
 emendamenti al moltiplicatore rispetto alla proposta del messaggio municipale ai sensi dell’art. 177
@@ -518,13 +522,12 @@ legge settoriale di riferimento, fa stato il regolamento dell’azienda.
 cumulativamente:
 –
 il regolamento dell’azienda lo prevede;
+–
+il capitale proprio ha raggiunto un importo pari ad almeno il valore dei beni amministrativi
+allibrati a bilancio;
 7
 
 184.150
-–
-
-il capitale proprio ha raggiunto un importo pari ad almeno il valore dei beni amministrativi
-allibrati a bilancio;
 –
 una riduzione delle tariffe non è economicamente ragionevole.
 Sono riservate disposizioni di legge speciale.
@@ -567,11 +570,10 @@ Il regolamento sulla gestione finanziaria e sulla contabilità dei comuni del 30
 Entrata in vigore
 Art. 41
 Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi ed entra in vigore
-il 1° luglio 20191.
-
+il 1° luglio 20193.
 Pubblicato nel BU 2019, 172.
 
-1
+3
 
 8
 
