@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.715"
 title: "Studienordnung für den Masterstudiengang Engineering an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2015-08-01"
-source: "https://zh.odat.ch/cc/414.253.715-089.html"
+version: "2020-04-01"
+source: "https://zh.odat.ch/cc/414.253.715-108.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23596"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -30,28 +30,33 @@ beschliesst:
 
 ###### § 2 Anhang
 
-Einzelheiten zum Studiengang, insbesondere zu den Zulassungsvoraussetzungen, zu den Modulen und den zu erreichenden Credits, werden in einem Anhang geregelt.
+Einzelheiten zum Studiengang, insbesondere zu den Zulassungsvoraussetzungen, zu den Modulen und den zu erreichenden ECTS-Credits[^3], werden in einem Anhang geregelt.
 
-###### § 3 Vertiefungen
+###### § 3[^3] Vertiefungen
 
 Der Masterstudiengang kann in den folgenden Vertiefungen angeboten werden:
 
-- a. Business Engineering and Production,
-- b. Energy and Environment,
-- c. Information and Communication Technologies,
-- d. Industrial Technologies,
-- e. Civil Engineering & Building Technology,
-- f. Spatial Development & Landscape Architecture.
+- a. Aviation,
+- b. Business Engineering,
+- c. Civil Engineering,
+- d. Computer Science,
+- e. Data Science,
+- f. Electrical Engineering,
+- g. Energy and Environment,
+- h. Mechanical Engineering,
+- i. Mechatronics and Automation,
+- j. Medical Engineering,
+- k. Photonics.
 
 ###### § 4 Vollzeit- und Teilzeitstudium und Umfang
 
 <sup>1</sup> Der Masterstudiengang kann als Vollzeit- und als Teilzeitstudium angeboten werden.
 
-<sup>2</sup> Der Studiengang umfasst Studienleistungen von 90 Credits.
+<sup>2</sup> Der Studiengang umfasst Studienleistungen von 90 ECTS-Credits[^3].
 
-###### § 5 Anrechnung von Credits
+###### § 5 Anrechnung von ECTS-Credits
 
-An der ZHAW oder andernorts erworbene Credits werden während zehn Jahren ab dem Semester ihres Erwerbs angerechnet. Die Studienleitung entscheidet über Ausnahmen.
+An der ZHAW oder andernorts erworbene ECTS-Credits[^3] werden während zehn Jahren ab dem Semester ihres Erwerbs angerechnet. Die Studienleitung entscheidet über Ausnahmen.
 
 ###### § 6 Betreuung der Studierenden und Studienvereinbarung
 
@@ -92,11 +97,18 @@ Jedes Modul ist einer Kategorie zugeordnet. Einzelheiten zu den Kategorien und d
 
 <sup>1</sup> Module können in Deutsch, Englisch, Französisch oder Italienisch durchgeführt werden.
 
-<sup>2</sup> Die Studierenden müssen mindestens eine Landessprache beherrschen und dem Unterricht in Englisch folgen können.
+<sup>2</sup> Die Studierenden müssen dem Unterricht in Englisch folgen können.[^3]
 
-###### § 11 Überzählige Credits
+###### § 11[^3] Überzählige ECTS-Credits aus Wahlpflichtmodulen
 
-Werden mehr Module als nötig belegt, so gelten als überzählige Module diejenigen mit der tiefsten Bewertung. Diese werden nicht zur Durchschnittsbildung in der Abschlussnote herangezogen.
+<sup>1</sup> Werden mehr Wahlpflichtmodule als nötig belegt, so gelten die überzähligen Wahlpflichtmodule als Wahlmodule.
+
+<sup>2</sup> Im Anhang wird geregelt,
+
+- a. ob die Belegung von überzähligen Wahlpflichtmodulen möglich ist,
+- b. wie die Studierenden bei der Wahl der Module bestimmen, welche Wahlpflichtmodule überzählig sind.
+
+<sup>3</sup> Die überzähligen Wahlpflichtmodule werden nicht für die Berechnung der Abschlussnote herangezogen.
 
 # D. Prüfungen und andere Leistungsnachweise
 
@@ -108,7 +120,7 @@ Werden mehr Module als nötig belegt, so gelten als überzählige Module diejeni
 
 ###### § 13 Masterarbeit
 
-<sup>1</sup> Mit der Masterarbeit kann begonnen werden, wenn die notwendigen Credits in den übrigen Modulkategorien erworben wurden. Die Studienleitung kann auf Antrag des Advisors in begründeten Fällen Ausnahmen zulassen.
+<sup>1</sup> Mit der Masterarbeit kann begonnen werden, wenn die notwendigen ECTS-Credits[^3] in den übrigen Modulkategorien erworben wurden. Die Studienleitung kann auf Antrag des Advisors in begründeten Fällen Ausnahmen zulassen.
 
 <sup>2</sup> Die Masterarbeit kann länger als ein Semester dauern.
 
@@ -122,14 +134,14 @@ Für Module aus der Kategorie «Fachliche Vertiefung» und «Masterarbeit» kann
 
 <sup>1</sup> Der Mastertitel wird vergeben, wenn
 
-- a. 90 Credits erreicht und
+- a. 90 ECTS-Credits[^3] erreicht und
 - b. alle Pflichtmodule gemäss Anhang bestanden sind.
 
-<sup>2</sup> Die Einzelheiten zur Verteilung der zu erwerbenden Credits sind im Anhang geregelt.
+<sup>2</sup> Die Einzelheiten zur Verteilung der zu erwerbenden ECTS-Credits[^3] sind im Anhang geregelt.
 
 ###### § 16 Abschlussnote
 
-Die Abschlussnote errechnet sich aus dem Durchschnitt der Modulnoten. Die Modulnoten werden nach Credits gewichtet.
+Die Abschlussnote errechnet sich aus dem Durchschnitt der Modulnoten. Die Modulnoten werden nach ECTS-Credits[^3] gewichtet.
 
 ###### § 17 Titel
 
@@ -140,6 +152,14 @@ Das Masterstudium wird mit dem Titel «Master of Science ZFH in Engineering mit 
 ###### § 18 Aufhebung bisherigen Rechts
 
 Diese Studienordnung ersetzt die Studienordnung für den Masterstudiengang Engineering an der Zürcher Hochschule für Angewandte Wissenschaften vom 18. September 2008.
+
+# G. Übergangsbestimmung vom 22. August 2019[^4]
+
+###### § 19[^4]
+
+<sup>1</sup> Studierende, welche ihr Studium vor dem Herbstsemester 2020/2021 aufgenommen haben, schliessen ihr Studium mit den Vertiefungen gemäss der vor der Änderung vom 22. August 2019 geltenden Regelung ab. Ausgenommen sind jene Studierenden, die infolge Verzögerungen in die Vertiefungen gemäss der nach der Änderung vom 22. August 2019 geltenden Regelung übertreten.
+
+<sup>2</sup> Im Übrigen gilt die Studienordnung gemäss der Änderung vom 22. August 2019.
 
 # Anhang zur Studienordnung für den Masterstudiengang Engineering an der Zürcher Hochschule für Angewandte Wissenschaften
 
@@ -159,3 +179,5 @@ bezogen oder unter www.zhaw.ch eingesehen werden.
 
 [^1]: OS 70, 17; Begründung siehe ABl 2014-12-19. Vom Fachhochschulrat genehmigt am 9. Dezember 2014.
 [^2]: Inkrafttreten: 1. August 2015.
+[^3]: Fassung gemäss B vom 22. August 2019 (OS 75, 35; ABl 2019-11-01). In Kraft seit 1. April 2020.
+[^4]: Eingefügt durch B vom 22. August 2019 (OS 75, 35; ABl 2019-11-01). In Kraft seit 1. April 2020.
