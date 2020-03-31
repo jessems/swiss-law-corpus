@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "528.1"
 title: "Verordnung über den ABC-Schutz"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/131607/de"
+version: "2020-04-01"
+source: "https://www.lexfind.ch/tolv/185647/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23420"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ Ereignis mit tatsächlicher oder vermeintlicher Freisetzung von
 radioaktiven Stoffen oder radioaktiver Strahlung, dessen Auswirkungen durch die direkt Betroffenen nicht bewältigt werden können;
 a.
 
-1. 1. 18 - 99
+1. 4. 20 - 108
 
 1
 
@@ -138,7 +138,7 @@ Schutzmaterial zur Verfügung.
 Abs. 3 beim AMZ beantragen. Das AMZ stellt die Materialverteilung
 sicher.
 
-1. 1. 18 - 99
+1. 4. 20 - 108
 
 3
 
@@ -238,7 +238,7 @@ ternehmen sowie öffentlichrechtlichen Körperschaften und Anstalten über die B
 Vereinbarungen über die künftige Beanspruchung von ABC-Schutz- spruchung
 ABC-Schutzleistungen abschliessen.
 leistungen
-1. 1. 18 - 99
+1. 4. 20 - 108
 
 5
 
@@ -269,28 +269,18 @@ Gefährdung
 treffen Polizei und Feuerwehr die erforderlichen Sofortmassnahmen.
 2 Die Kantonspolizei orientiert die Nationale Alarmzentrale und
 wenn nötig weitere Stellen des Bundes und des Kantons.
-
-Weitere
-Aufgaben der
-Kantonspolizei
-
-§ 18. Die Kantonspolizei
-a. errichtet und betreibt beim Eintritt eines A-Ereignisses die auf
-dem Gebiet des Kantons festgelegten Atomwarnposten nach den
-Vorgaben des Bundes,
-b. leitet und koordiniert die kantonale Messorganisation nach den
-Vorgaben des Bundes,
-c. gewährleistet die Sicherheit bei Probenerhebungen.
+§ 18.22
 
 Aufgaben
 der GVZ
 
-§ 19. 1 Die GVZ stellt bei lokaler Gefährdung als Folge erhöhter
+§ 19.21 1 Die GVZ stellt bei lokaler Gefährdung als Folge erhöhter
 Radioaktivität die Strahlenwehr sicher. Bei nationaler oder regionaler
 Gefährdung gewährleistet sie die Strahlenwehr bis zum Eintreffen der
 durch den Bund gestellten Einsatzkräfte.
-2 Sie unterstützt die Kantonspolizei bei der Einrichtung und beim
-Betrieb der Messorganisation.
+2 Sie leitet und koordiniert die kantonale Messunterstützung zugunsten der Nationalen Alarmzentrale.
+3 Tritt ein A-Ereignis ein, stellt die GVZ die Messung der Strahlung
+an den auf dem Gebiet des Kantons festgelegten Punkten sicher. Sie richtet sich dabei nach den Vorgaben des Bundes.
 
 Messung und
 Untersuchung
@@ -304,6 +294,7 @@ radioaktiv belasteten Lebens- und Futtermitteln und von radioaktiv
 belastetem Trinkwasser sicher und ordnen die notwendigen Massnahmen an.
 2 Das Kantonale Labor Zürich führt die Radioaktivitätsmessungen
 durch.
+
 6
 
 Verordnung über den ABC-Schutz
@@ -348,7 +339,7 @@ sicher,
 e. entnehmen Proben und transportieren diese zum Labor.
 a.
 
-1. 1. 18 - 99
+1. 4. 20 - 108
 
 7
 
@@ -447,7 +438,7 @@ c. den Chemiefachberatenden und dem Gewässerschutzpikett des
 AWEL sowie den Gewässerschutzfachstellen in den Städten Zürich und Winterthur,
 d. weiteren nach Bedarf beigezogenen Stellen.
 
-1. 1. 18 - 99
+1. 4. 20 - 108
 
 9
 
@@ -544,7 +535,7 @@ Stützpunkt- und Ortsfeuerwehr) und sorgen für die dauernde Aktualität und Ric
 Einsatzkräfte bei der Einsatzvorbereitung und im Einsatz mit den
 personellen und materiellen Mitteln des Betriebes.
 
-1. 1. 18 - 99
+1. 4. 20 - 108
 
 11
 
@@ -579,6 +570,10 @@ LS 551.1.
 seit 1. Juni 2009.
 20 Fassung gemäss RRB vom 29. Juni 2016 (OS 72, 315; ABl 2016-07-15). In Kraft
 seit 1. Januar 2018.
+21 Fassung gemäss RRB vom 29. Januar 2020 (OS 75, 173; ABl 2020-02-07). In
+Kraft seit 1. April 2020.
+22 Aufgehoben durch RRB vom 29. Januar 2020 (OS 75, 173; ABl 2020-02-07).
+In Kraft seit 1. April 2020.
 2
 
 12
