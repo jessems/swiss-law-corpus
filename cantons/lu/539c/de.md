@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "539c"
 title: "Statut der Universität Luzern"
 lang: "de"
-version: "2019-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/539c/versions/3418/show_as_json"
+version: "2020-04-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/539c/versions/3565/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9909"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Statut<br>der Universität Luzern
 
-vom 12.12.2001 (Stand 01.08.2019)
+vom 12.12.2001 (Stand 01.04.2020)
 
 Der Universitätsrat der Universität Luzern,
 
@@ -392,9 +392,13 @@ Das Nähere über die Zusammensetzung der Fakultätsversammlung wird im Fakultä
 
 <sup>1</sup> Die Universität unterhält eine Ombudsstelle, die von einer oder mehreren Vertrauenspersonen geführt wird.
 
+<sup>1 <sup>bis</sup></sup> Die Ombudsstelle wird vom Universitätsrat auf Antrag der Präsidentin oder des Präsidenten gewählt. Die Amtsdauer beträgt vier Jahre. Wiederwahl ist möglich. \*
+
 <sup>2</sup> Mitarbeitende und Studierende der Universität können sich in Konfliktsituationen mit Universitätsangehörigen an die Ombudsstelle wenden und diese um Vermittlung ersuchen.
 
 <sup>3</sup> Die Ombudsstelle berät die an sie gelangenden Mitarbeitenden und Studierenden und strebt eine einvernehmliche Regelung an.
+
+<sup>4</sup> Die Ombudsstelle legt der Präsidentin oder dem Präsidenten des Universitätsrates jährlich einen schriftlichen Tätigkeitsbericht vor. \*
 
 ## 2.4 Bibliothek \*
 
@@ -772,6 +776,8 @@ G 2002 65
 | § 25 Abs. 3 | 27.03.2019 | 01.08.2019 | geändert | G 2019-013 |
 | Titel 2.3a | 22.02.2013 | 01.08.2013 | eingefügt | G 2013 196 |
 | § 25a | 22.02.2013 | 01.08.2013 | eingefügt | G 2013 196 |
+| § 25a Abs. 1 <sup>bis</sup> | 25.03.2020 | 01.04.2020 | eingefügt | G 2020-023 |
+| § 25a Abs. 4 | 25.03.2020 | 01.04.2020 | eingefügt | G 2020-023 |
 | Titel 2.4 | 18.01.2017 | 01.03.2017 | geändert | G 2017-015 |
 | § 26 | 18.01.2017 | 01.03.2017 | Titel geändert | G 2017-015 |
 | § 26 Abs. 1 | 18.01.2017 | 01.03.2017 | geändert | G 2017-015 |
@@ -882,6 +888,8 @@ G 2002 65
 | 27.03.2019 | 01.08.2019 | § 24 Abs. 3 | geändert | G 2019-013 |
 | 27.03.2019 | 01.08.2019 | § 25 Abs. 2 | geändert | G 2019-013 |
 | 27.03.2019 | 01.08.2019 | § 25 Abs. 3 | geändert | G 2019-013 |
+| 25.03.2020 | 01.04.2020 | § 25a Abs. 1 <sup>bis</sup> | eingefügt | G 2020-023 |
+| 25.03.2020 | 01.04.2020 | § 25a Abs. 4 | eingefügt | G 2020-023 |
 
 [^1]: SRL Nr. 539
 [^2]: SRL Nr. 539
