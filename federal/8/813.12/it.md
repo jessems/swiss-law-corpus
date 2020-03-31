@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/468"
 title: "Ordinanza del 18 maggio 2005 concernente l'immissione sul mercato e l'utilizzazione di biocidi (Ordinanza sui biocidi, OBioc)"
 short: "OBioc"
 lang: "it"
-version: "2020-01-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20200114/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-468-20200114-it-pdf-a.pdf"
+version: "2020-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20200401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-468-20200401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ l’utilizzazione di biocidi
 813.12
 
 (Ordinanza sui biocidi, OBioc)
-del 18 maggio 2005 (Stato 14 gennaio 2020)
+del 18 maggio 2005 (Stato 1° aprile 2020)
 
 Il Consiglio federale svizzero,
 vista la legge del 15 dicembre 20001 sui prodotti chimici (LPChim);
@@ -75,7 +75,6 @@ Campo d’applicazione
 1 La presente ordinanza si applica ai biocidi e agli articoli trattati. Le famiglie di
 
 biocidi sono equiparate ai biocidi, a meno che non siano previste disposizioni derogatorie.
-
 2 Per i biocidi e gli articoli trattati costituiti da o contenenti microrganismi patogeni,
 
 le disposizioni della presente ordinanza relative all’immissione sul mercato si applicano anche all’importazione a scopi non professionali o non commerciali.
@@ -110,12 +109,11 @@ animali (OsAIA) e dell’articolo 2 capoverso 1 numero 23 dell’ordinanza del
 
 f.9
 
-…
+...
 
 4 Ai biocidi e agli articoli trattati importati che sono esclusivamente rietichettati ed
 
 esportati senza altre modifiche si applicano gli articoli 42 e 45.10
-
 5 Ai biocidi e agli articoli trattati che vengono esportati si applica inoltre l’ordinanza
 
 PIC del 10 novembre 200411, sempre che si tratti di sostanze o preparati pericolosi.12
@@ -151,33 +149,24 @@ Art. 1b13
 Adeguamento della presente ordinanza e primato dei trattati di diritto
 internazionale
 
-1 Nei
-
-limiti delle competenze previste nella presente ordinanza, il Dipartimento
+1 Nei limiti delle competenze previste nella presente ordinanza, il Dipartimento
 federale dell’interno (DFI), d’intesa con il Dipartimento federale dell’ambiente, dei
 trasporti, dell’energia e delle comunicazioni (DATEC) e il Dipartimento federale
 dell’economia, della formazione e della ricerca (DEFR), adegua allo stato della
 scienza e della tecnica le disposizioni della presente ordinanza concernenti l’omologazione e l’immissione sul mercato di biocidi.
-2 Laddove
-
-la presente ordinanza non stabilisce aspetti procedurali per l’omologazione o l’immissione sul mercato di biocidi, il DFI disciplina i dettagli, nei limiti
+2 Laddove la presente ordinanza non stabilisce aspetti procedurali per l’omologazione o l’immissione sul mercato di biocidi, il DFI disciplina i dettagli, nei limiti
 delle sue competenze, d’intesa con il DATEC e il DEFR.
 3 Per gli adeguamenti secondo i capoversi 1 e 2 il DFI tiene conto degli atti delegati
-
 o degli atti di esecuzione emanati dalla Commissione europea conformemente al
 regolamento (UE) n. 528/201214.
 4 L’adeguamento di dettagli tecnici d’importanza secondaria nella presente ordinan-
 
 za è disciplinato dall’Ufficio federale della sanità pubblica (UFSP), nei limiti delle
 sue competenze, d’intesa con l’Ufficio federale dell’ambiente (UFAM) e la Segreteria di Stato dell’economia (SECO).
-5 Se la presente ordinanza disciplina fattispecie oggetto di un trattato di diritto inter-
-
-nazionale, le competenze non si basano sulla presente ordinanza ma sul trattato,
+5 Se la presente ordinanza disciplina fattispecie oggetto di un trattato di diritto internazionale, le competenze non si basano sulla presente ordinanza ma sul trattato,
 nella misura in cui esso disciplina le competenze.
+6 L’organo di notifica pubblica le competenze derivanti dai trattati di diritto internazionale sul suo sito Internet15.
 
-6 L’organo di notifica pubblica le competenze derivanti dai trattati di diritto inter-
-
-nazionale sul suo sito Internet15.
 Art. 216
 
 Definizioni e diritto applicabile17
@@ -447,15 +436,12 @@ Omologazione o comunicazione ed etichettatura
 commerciale soltanto a condizione che siano omologati dall’organo di notifica ed
 etichettati ai sensi della presente ordinanza.
 2 Per i biocidi importati a scopo professionale o commerciale, la condizione di cui al
-
 capoverso 1 deve essere soddisfatta nel periodo antecedente alla prima fornitura,
 rispettivamente al primo impiego.
-
-3 I seguenti biocidi possono essere immessi sul mercato o impiegati a titolo profes-
-
-sionale o commerciale senza omologazione a condizione di essere stati comunicati
+3 I seguenti biocidi possono essere immessi sul mercato o impiegati a titolo professionale o commerciale senza omologazione a condizione di essere stati comunicati
 all’organo di notifica secondo l’articolo 13c, 13d o 13f e se l’organo di notifica non
 ha formulato alcun parere entro i termini stabiliti all’articolo 19 capoverso 2:
+
 a.
 
 i biocidi omologati in uno Stato membro dell’UE o dell’AELS con la procedura semplificata secondo l’articolo 26 del regolamento (UE) n. 528/201231;
@@ -495,9 +481,9 @@ Prodotti chimici
 9 maggio 201232 sull’impiego confinato (OIConf) e dell’ordinanza del 10 settembre
 200833 sull’emissione deliberata nell’ambiente (OEDA).
 5 Per l’immissione sul mercato di biocidi il cui sviluppo si basa sull’utilizzazione di
+
 risorse genetiche o sulle conoscenze tradizionali a esse associate, sono fatte salve le
 disposizioni dell’ordinanza di Nagoya dell’11 dicembre 201534.35
-
 Art. 436
 
 Biocidi non omologabili
@@ -681,7 +667,9 @@ j.52 omologazione per il commercio parallelo: per i biocidi:
 biocida omologato in Svizzera ai sensi dell’omologazione OE o del riconoscimento, oppure
 2. immessi sul mercato in uno Stato membro dell’UE o dell’AELS secondo le disposizioni nazionali e identici a un biocida omologato in
 Svizzera ai sensi dell’omologazione ON o OC.
-2 Se da una disposizione della presente ordinanza non risulta altrimenti, per omologazione s’intendono nella presente ordinanza tutti i tipi di omologazione di cui al
+2 Se da una disposizione della presente ordinanza non risulta altrimenti, per omolo-
+
+gazione s’intendono nella presente ordinanza tutti i tipi di omologazione di cui al
 capoverso 1.
 
 49
@@ -874,7 +862,7 @@ prodotto di riferimento per i biocidi la
 cui omologazione è basata su
 un’omologazione ON o OC.
 
-2 a 4 …61
+2 a 4 ...61
 5 Se la durata di validità dell’omologazione del biocida è scaduta, la sua ulteriore
 
 immissione sul mercato, la sua consegna a consumatori finali e il suo uso a titolo
@@ -923,24 +911,20 @@ c.
 
 elenco dei principi attivi notificati per l’uso nei biocidi secondo il regolamento (UE) n. 1062/201465 (Elenco dei principi attivi notificati).
 
-2 Le
-
-equivalenze terminologiche tra gli atti del diritto dell’UE, cui si rinvia
+2 Le equivalenze terminologiche tra gli atti del diritto dell’UE, cui si rinvia
 nell’elenco dell’Unione contenente i principi attivi approvati, e la presente ordinanza
 figurano nell’allegato 3 numero 3.
-
 2bis Laddove la presente ordinanza rinvia a disposizioni di atti di esecuzione dell’UE
 concernenti l’approvazione di principi attivi, che, a loro volta, rinviano ad altre
 disposizioni del diritto dell’UE, al posto di queste ultime si applica il diritto svizzero
 secondo l’allegato 3 numero 4.
-3 I principi attivi dell’elenco dell’Unione contenente i principi attivi approvati consi-
-
-derati sostanze candidate alla sostituzione secondo l’articolo 10 del regolamento
+3 I principi attivi dell’elenco dell’Unione contenente i principi attivi approvati considerati sostanze candidate alla sostituzione secondo l’articolo 10 del regolamento
 (UE) n. 528/2012 sono contrassegnati come tali nell’allegato 2.
 4 Ai
 
 principi attivi contenenti nanomateriali si applica per analogia l’articolo 4
 paragrafo 4 del regolamento (UE) n. 528/2012.
+
 5 Il DFI, d’intesa con il DATEC e il DEFR, emana un elenco dei principi attivi che
 
 possono essere impiegati nel quadro di un’omologazione OnE e dei rispettivi usi
@@ -1050,7 +1034,6 @@ ODerr71,
 
 o 2, né nell’elenco dei principi attivi notificati devono adempiere i requisiti di cui
 agli articoli 4 e 5 del regolamento (UE) n. 528/2012.
-
 4 I biocidi destinati a essere applicati direttamente sul corpo umano possono contenere solo sostanze non attive che il DFI designa ammissibili per la categoria in
 questione secondo l’articolo 35 capoverso 4 ODerr. Sono eccettuati i piccoli quantitativi tecnicamente inevitabili, a condizione che non pregiudichino la salute.
 5 I biocidi costituiti da o contenenti microrganismi geneticamente modificati devono
@@ -1065,7 +1048,6 @@ Richiesta di stabilire valori massimi
 di una domanda di omologazione, il richiedente può chiedere
 all’organo di notifica di stabilire valori massimi, concentrazioni massime o limiti di
 migrazione specifica per i principi attivi per i quali gli atti normativi di cui all’articolo 11 capoverso 1 lettera e non ne stabiliscono.
-
 2 L’organo di notifica trasmette la richiesta di cui al capoverso 1:
 
 a.
@@ -1195,11 +1177,10 @@ verso 1 lettera a numeri 3 e 4 o ha le proprietà di cui all’articolo 11d lett
 essere omologato in via eccezionale qualora la sua mancata omologazione comportasse un impatto negativo sproporzionato per la società rispetto ai rischi per la salute
 dell’uomo, degli animali o per l’ambiente causati dall’uso del biocida alle condizioni
 previste dall’omologazione.
-
 2 L’uso di un biocida omologato secondo il capoverso 1 è soggetto ad adeguate
-
 misure di riduzione dei rischi allo scopo di garantire che l’esposizione dell’uomo e
 dell’ambiente a tale biocida sia ridotta al minimo.
+
 Art. 11f82
 
 Disposizioni particolari per le famiglie di biocidi
@@ -1253,7 +1234,6 @@ candidato alla sostituzione
 attivo candidato alla sostituzione, nell’ambito della valutazione di cui all’articolo 17
 i servizi di valutazione effettuano una valutazione comparativa secondo l’articolo 23
 del regolamento (UE) n. 528/201285.
-
 2 L’organo di notifica vieta o limita, d’intesa con i servizi di valutazione, l’immissione sul mercato o l’uso a titolo professionale o commerciale dei biocidi contenenti
 un principio attivo candidato alla sostituzione se la valutazione comparativa dimostra che:
 
@@ -1278,11 +1258,12 @@ Sezione 2b:86 Condizioni per l’omologazione semplificata
 Art. 11h
 I biocidi sono omologati secondo la procedura semplificata se sono soddisfatte le
 condizioni seguenti:
-a.
 
 84
 85
 86
+
+a.
 
 tutti i principi attivi contenuti nel biocida figurano nell’allegato 1 e rispettano le restrizioni previste da tale allegato;
 
@@ -1324,11 +1305,10 @@ Riconoscimento
 
 è riconosciuta a condizione che non vi siano indizi dell’impossibilità di omologarlo
 anche in Svizzera.
-2 L’organo di notifica può, d’intesa con i servizi di valutazione, modificare le con-
-
-dizioni o gli oneri imposti dall’omologazione in uno Stato membro dell’UE o
+2 L’organo di notifica può, d’intesa con i servizi di valutazione, modificare le condizioni o gli oneri imposti dall’omologazione in uno Stato membro dell’UE o
 dell’AELS sulla base della valutazione secondo l’articolo 17 o di una valutazione
 comparativa secondo l’articolo 11g, se ciò può essere giustificato per motivi inerenti:
+
 a.
 
 alla tutela dell’ambiente;
@@ -1353,7 +1333,6 @@ al fatto che l’organismo bersaglio non sia presente in quantità nocive.
 
 zioni di cui agli articoli 38 e 40.
 4 Le omologazioni di biocidi costituiti da o contenenti microrganismi geneticamente
-
 modificati non sono riconosciute.
 5 Per il riconoscimento di un’omologazione dell’Unione si applica l’articolo 14a.
 
@@ -1398,13 +1377,12 @@ O sui biocidi
 zione, un’omologazione per il commercio parallelo, se stabilisce che il biocida è
 identico a un biocida già omologato («prodotto di riferimento»).
 1bis Per i biocidi immessi sul mercato nello Stato di provenienza con un principio
-
 attivo notificato secondo le disposizioni nazionali locali, su richiesta l’organo di
 notifica concede un’omologazione per il commercio parallelo, se il richiedente è in
 grado di fornire la prova che il biocida è identico a un prodotto di riferimento.89
 2 Un biocida è considerato identico al prodotto di riferimento se sono soddisfatte le
-seguenti condizioni:
 
+seguenti condizioni:
 a.
 
 è stato fabbricato dalla stessa impresa, da un’impresa associata o sotto licenza secondo lo stesso processo di fabbricazione;
@@ -1474,6 +1452,7 @@ Biocidi di una famiglia di biocidi
 titolare di un’omologazione per una famiglia di biocidi deve comunicare
 all’organo di notifica ogni prodotto della famiglia di biocidi almeno 30 giorni prima
 della prima immissione sul mercato.
+
 2 La comunicazione deve contenere dati sulla composizione esatta, il nome commer-
 
 ciale e il N. di omologazione della famiglia di biocidi.
@@ -1537,7 +1516,6 @@ sull’ambiente.
 2 Su richiesta, le annotazioni devono essere messe a disposizione dell’organo di
 
 notifica.
-
 3 Se necessario, l’organo di notifica può richiedere ulteriori informazioni.
 
 Art. 13f
@@ -1546,12 +1524,9 @@ Obbligo di comunicazione per l’utilizzazione di emissioni
 sperimentali
 
 1 Chi utilizza biocidi non omologati o contenenti principi attivi non approvati per
-
 l’uso in biocidi a scopo di ricerca o sviluppo con la possibilità che tali biocidi possano essere emessi nell’ambiente deve comunicarlo all’organo di notifica 45 giorni
 prima del primo utilizzo.
-2 La
-
-comunicazione deve contenere le annotazioni di cui all’articolo 13e capoverso 1.
+2 La comunicazione deve contenere le annotazioni di cui all’articolo 13e capoverso 1.
 3 Se le emissioni sperimentali previste possono avere effetti inaccettabili sull’uomo,
 
 in particolare sui gruppi vulnerabili, sugli animali o sull’ambiente, l’organo di
@@ -1581,10 +1556,10 @@ Disposizioni generali
 notifica.
 2 Il contenuto della domanda è retto dai seguenti allegati:
 
-a.
-
 96
 97
+
+a.
 
 per l’omologazione OE o OnE:
 
@@ -1602,12 +1577,6 @@ per il riconoscimento:
 
 l’allegato 7
 
-d.
-
-per l’omologazione ON:
-
-l’allegato 8
-
 RS 814.911
 Nuovo testo giusta il n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014
 (RU 2014 2073).
@@ -1615,9 +1584,16 @@ Nuovo testo giusta il n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014
 23
 
 813.12
-e.
 
 Prodotti chimici
+
+d.
+
+per l’omologazione ON:
+
+l’allegato 8
+
+e.
 
 per l’omologazione per il commercio parallelo:
 
@@ -1626,7 +1602,6 @@ l’allegato 8a
 3 Le domande di omologazione di un biocida costituito da o contenente microrgani-
 
 smi geneticamente modificati devono inoltre adempiere i requisiti dell’OEDA98.
-
 4 La domanda e i documenti devono essere presentati:
 
 a.
@@ -1675,21 +1650,21 @@ Rinuncia a dati
 generati per motivi tecnici non devono essere presentati. La rinuncia ai dati va
 motivata nella domanda.
 2 Il DFI disciplina, d’intesa con il DATEC e il DEFR, quando una rinuncia ai dati è
+giustificata in base all’esposizione presumibile; a tal fine tiene conto degli atti dele-
 
-giustificata in base all’esposizione presumibile; a tal fine tiene conto degli atti delegati emanati dalla Commissione europea conformemente all’articolo 21 paragrafo 3
-del regolamento (UE) n. 528/201299.
-3 L’organo di notifica designa i dati non devono essere presentati perché:
 98
-99
 
 24
 
 RS 814.911
-Cfr. nota a piè di pagina relativa all’art. 1b cpv. 3.
 
 813.12
 
 O sui biocidi
+
+gati emanati dalla Commissione europea conformemente all’articolo 21 paragrafo 3
+del regolamento (UE) n. 528/201299.
+3 L’organo di notifica designa i dati non devono essere presentati perché:
 
 a.
 
@@ -1706,6 +1681,7 @@ Stessi biocidi
 1 Un biocida identico a un biocida che è già oggetto di un’omologazione ON, OC, OE,
 
 o di un riconoscimento o per il quale una domanda è pendente, può essere omologato come uno stesso biocida mediante una procedura particolare.
+
 2 Il DFI può disciplinare i dettagli della procedura di cui al capoverso 1, d’intesa con
 
 il DATEC e il DEFR; a tal fine tiene conto dell’eventuale atto di esecuzione emanato dalla Commissione europea conformemente all’articolo 17 paragrafo 7 del regolamento (UE) n. 528/2012100.
@@ -1730,26 +1706,19 @@ averlo sentito, un termine congruo per completarla. Di norma, il termine non sup
 4 L’organo di notifica convalida i complementi, se del caso facendo appello ai servi-
 
 zi di valutazione, entro il termine (art. 19 cpv. 1 lett. c).
-
 5 Dopo la convalida l’organo di notifica trasmette la domanda, corredata da tutti i
 
 documenti, ai servizi di valutazione.
-
 6 Se si tratta di un biocida costituito da o contenente microrganismi geneticamente
 
 modificati, l’organo di notifica conduce la procedura di omologazione tenendo conto
 dell’OEDA101.
-Art. 17
 
-Valutazione
-
-1 I servizi di valutazione esaminano i documenti nella propria sfera di competenze
-
-come segue:
-
+99
 100
 101
 
+Cfr. nota a piè di pagina relativa all’art. 1b cpv. 3.
 Cfr. nota a piè di pagina relativa all’art. 1b cpv. 3.
 RS 814.911
 
@@ -1759,6 +1728,13 @@ RS 814.911
 
 Prodotti chimici
 
+Art. 17
+
+Valutazione
+
+1 I servizi di valutazione esaminano i documenti nella propria sfera di competenze
+
+come segue:
 a.
 
 i documenti per le omologazioni OE, le omologazioni OnE, le omologazioni
@@ -1782,7 +1758,7 @@ d.
 
 gli altri documenti: secondo lo stato della scienza e della tecnica.105
 
-2 …106
+2 ...106
 3 Per i biocidi contenenti principi attivi candidati alla sostituzione, i servizi di valu-
 
 tazione effettuano una valutazione comparativa secondo l’articolo 11g.
@@ -1796,11 +1772,7 @@ omologazione.
 
 richiedente a trasmettere tali dati entro il termine stabilito. Se necessario per la
 valutazione, l’organo di notifica può chiedere al richiedente dei campioni.
-7 L’organo di notifica trasmette al richiedente un progetto del rapporto di valutazio-
-
-ne, dandogli la possibilità di prendere posizione entro 30 giorni.
-Art. 18
-Abrogato
+7 L’organo di notifica trasmette al richiedente un progetto del rapporto di valutazione, dandogli la possibilità di prendere posizione entro 30 giorni.
 
 102
 103
@@ -1821,6 +1793,8 @@ L 294 del 10.10.2014, pag. 1.
 
 O sui biocidi
 
+Art. 18
+Abrogato
 Art. 19
 
 Termini per il trattamento della domanda
@@ -1828,6 +1802,7 @@ Termini per il trattamento della domanda
 1 Fatto salvo il ricevimento dell’anticipo, l’organo di notifica, evitando inutili ritardi
 
 ma al più tardi entro i seguenti termini, decide circa:
+a.
 
 convalida di una domanda di omologazione OE o OnE:
 
@@ -1897,8 +1872,6 @@ valutazione della necessità di una valutazione completa secondo l’articolo 26
 
 90 giorni
 
-l.
-
 valutazione completa della proroga di un’omologazione OE
 o OnE:
 
@@ -1909,7 +1882,7 @@ OE o OnE:
 
 180 giorni
 
-a.
+l.
 
 2 Per
 
@@ -1937,9 +1910,6 @@ biocidi emessi a scopi di ricerca e sviluppo:
 3 Se l’organo di notifica chiede di completare i documenti, i termini sono sospesi
 
 fino alla presentazione dei complementi. La sospensione dei termini non supera
-complessivamente 180 giorni, a meno che il genere di complementi richiesti o
-circostanze straordinarie non giustifichino una sospensione più lunga.
-4 Il DFI, d’intesa con il DATEC e il DEFR, può stabilire altre scadenze per il disbrigo. Per il resto, si applicano le scadenze previste nell’ordinanza del 25 maggio
 
 107
 
@@ -1951,6 +1921,11 @@ Cfr. nota a piè di pagina relativa all’art. 1b cpv. 3.
 
 Prodotti chimici
 
+complessivamente 180 giorni, a meno che il genere di complementi richiesti o
+circostanze straordinarie non giustifichino una sospensione più lunga.
+4 Il DFI, d’intesa con il DATEC e il DEFR, può stabilire altre scadenze per il disbri-
+
+go. Per il resto, si applicano le scadenze previste nell’ordinanza del 25 maggio
 2011108 concernente i principi e i termini ordinatori delle procedure di autorizzazione.
 Art. 20
 
@@ -1958,6 +1933,10 @@ Decisione
 
 1 L’organo di notifica risolve in merito all’omologazione mediante decisione.
 2 La decisione, eccetto quella per un’omologazione ON, contiene:
+
+108
+
+28
 
 a.
 
@@ -1991,15 +1970,17 @@ per la tutela dell’ambiente,
 normali condizioni di magazzinaggio,
 16. se del caso, altre informazioni sul biocida.
 
+RS 172.010.14
+
+813.12
+
+O sui biocidi
+
 c.
 
 informazioni sull’ammontare degli emolumenti;
 
 3 La decisione relativa a un’omologazione ON contiene:
-
-108
-
-28
 
 a.
 
@@ -2008,12 +1989,6 @@ le condizioni per l’immissione sul mercato e per l’uso del biocida;
 b.
 
 il nome commerciale del biocida;
-
-RS 172.010.14
-
-813.12
-
-O sui biocidi
 
 c.
 
@@ -2082,22 +2057,11 @@ Iscrizione di un principio attivo notificato nell’elenco dell’allegato 1
 o2
 
 1 Se la Commissione europea decide di approvare un principio attivo notificato o di
-
 iscriverlo nell’allegato I del regolamento (UE) n. 528/2012109 e l’UFSP, d’intesa con
 l’UFAM, decide di iscrivere lo stesso principio attivo nell’elenco dell’allegato 1 o 2,
 l’organo di notifica lo comunica senza indugio al titolare di un’omologazione ON o
 OC di un biocida contenente tale principio attivo, se si tratta dell’ultimo principio
 attivo notificato contenuto nel biocida.110
-2 Il titolare dell’omologazione deve presentare all’organo di notifica, al più tardi al
-momento dell’iscrizione dell’ultimo principio attivo, quanto segue:111
-
-a.
-
-una domanda di omologazione OE;
-
-b.
-
-una domanda di omologazione semplificata;
 
 109
 110
@@ -2105,14 +2069,23 @@ una domanda di omologazione semplificata;
 Cfr. nota a piè di pagina relativa all’art. 1b cpv. 3.
 Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018
 (RU 2018 817).
-111 Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018
-(RU 2018 817).
 
 29
 
 813.12
 
 Prodotti chimici
+
+2 Il titolare dell’omologazione deve presentare all’organo di notifica, al più tardi al
+
+momento dell’iscrizione dell’ultimo principio attivo, quanto segue:111
+a.
+
+una domanda di omologazione OE;
+
+b.
+
+una domanda di omologazione semplificata;
 
 c.
 
@@ -2152,7 +2125,6 @@ Modifica
 1 L’organo di notifica modifica, d’intesa con i servizi di valutazione, un’omologa-
 
 zione se:
-
 a.113 i requisiti per l’omologazione secondo l’articolo 11 o 11b o secondo la sezione 3 non sono più adempiti;
 b.
 
@@ -2165,15 +2137,23 @@ dopo il rilascio dell’omologazione il titolare non ha adempito i propri obblig
 2 Esso modifica un’omologazione su domanda motivata del titolare. Nel far questo
 
 tratta le modifiche applicando le procedure seguenti:
+a.
 
-112
-113
+111
+
+modifica amministrativa: nel quadro di una procedura di notifica semplificata;
+
+Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018
+(RU 2018 817).
+112 Introdotta dal n. I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1985).
+113 Nuovo testo giusta il n. I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015
+(RU 2015 1985).
 
 30
 
-a.
+813.12
 
-modifica amministrativa: nel quadro di una procedura di notifica semplificata;
+O sui biocidi
 
 b.
 
@@ -2183,17 +2163,9 @@ c.
 
 modifica sostanziale: nel quadro di una procedura con un periodo di valutazione adeguato alla portata delle modifiche proposte.
 
-Introdotta dal n. I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1985).
-Nuovo testo giusta il n. I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015
-(RU 2015 1985).
-
-813.12
-
-O sui biocidi
-
 3 Il DFI disciplina, d’intesa con il DATEC e il DEFR, i dettagli della procedura di
-
 cui al capoverso 2; a tal fine tiene conto dell’atto di esecuzione emanato dalla Commissione europea in virtù dell’articolo 51 del regolamento (UE) n. 528/2012114.
+
 Art. 25
 
 Revoca
@@ -2201,10 +2173,11 @@ Revoca
 1 Alla revoca si applicano per analogia i requisiti di cui all’articolo 24 capoversi 1
 
 e 2.115
-2 …116
-3 D’intesa con i servizi di valutazione, l’organo di notifica può revocare l’omologazione per il commercio parallelo se l’omologazione del biocida è stata revocata nello
-Stato di provenienza per motivi di sicurezza o efficacia.
+2 ...116
+3 D’intesa con i servizi di valutazione, l’organo di notifica può revocare l’omologa-
 
+zione per il commercio parallelo se l’omologazione del biocida è stata revocata nello
+Stato di provenienza per motivi di sicurezza o efficacia.
 Art. 26
 
 Proroga
@@ -2236,13 +2209,6 @@ b.
 
 il parere del richiedente in merito all’attualità delle conclusioni della valutazione iniziale o, se del caso, della valutazione precedente nonché informazioni corrispondenti.
 
-4 L’organo di notifica verifica l’omologazione esistente. Per valutare i rischi del
-biocida, l’organo di notifica può chiedere al richiedente campioni o ulteriori informazioni.
-5 Per le omologazioni OE e OnE, l’organo di notifica decide, d’intesa con i servizi di
-
-valutazione, entro il termine (art. 19 cpv. 1 lett. k) in merito alla necessità di una
-valutazione completa secondo l’articolo 31 paragrafo 5 del regolamento (UE)
-
 114
 115
 
@@ -2262,18 +2228,24 @@ Nuovo testo giusta il n. I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015
 
 Prodotti chimici
 
+4 L’organo di notifica verifica l’omologazione esistente. Per valutare i rischi del
+
+biocida, l’organo di notifica può chiedere al richiedente campioni o ulteriori informazioni.
+5 Per le omologazioni OE e OnE, l’organo di notifica decide, d’intesa con i servizi di
+valutazione, entro il termine (art. 19 cpv. 1 lett. k) in merito alla necessità di una
+valutazione completa secondo l’articolo 31 paragrafo 5 del regolamento (UE)
 n. 528/2012119 ed emana la decisione entro il termine (art. 19 cpv. 1 lett. l e m), se
 del caso tenendo conto di una valutazione comparativa secondo l’articolo 11g.
 6 L’organo di notifica può estendere la durata di validità dell’omologazione esistente
 
 fino alla decisione definitiva circa la proroga.
-
 7 Per le proroghe, si applicano le durate massime stabilite nell’articolo 8 capo-
 
 verso 1.
-
 8 L’organo di notifica può prorogare un’omologazione ON o OC se la valutazione
+
 nell’UE di una domanda di cui all’articolo 22 capoverso 2 subisce un ritardo.120
+
 9 Le omologazioni OnE concesse in base a una valutazione e raccomandazione di uno
 
 Stato membro dell’UE o dell’AELS non possono essere prorogate.
@@ -2307,11 +2279,6 @@ massimo.
 
 l’organo di notifica vieta l’uso a titolo professionale e commerciale di un biocida
 dopo la revoca, la mancata proroga o la scadenza dell’omologazione.
-
-3 Se un’omologazione è modificata, dopo tale modifica il biocida può ancora essere
-immesso sul mercato e consegnato a consumatori finali con l’etichetta attuale entro i
-termini di cui al capoverso 1.
-
 119
 120
 
@@ -2326,6 +2293,11 @@ Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 201
 813.12
 
 O sui biocidi
+
+3 Se un’omologazione è modificata, dopo tale modifica il biocida può ancora essere
+
+immesso sul mercato e consegnato a consumatori finali con l’etichetta attuale entro i
+termini di cui al capoverso 1.
 
 Sezione 5:
 Impiego dei dati di precedenti richiedenti e durata di protezione
@@ -2345,15 +2317,17 @@ la durata della protezione dei dati è scaduta.
 2 Per ogni trasmissione di dati, il richiedente comunica all’organo di notifica se
 
 dispone dei dati trasmessi in qualità di proprietario o in virtù di una lettera di accesso.
-3 In caso di diritto di disporre in virtù di una lettera di accesso, il richiedente comunica inoltre all’organo di notifica il nome e l’indirizzo del proprietario.
+3 In caso di diritto di disporre in virtù di una lettera di accesso, il richiedente comu-
+
+nica inoltre all’organo di notifica il nome e l’indirizzo del proprietario.
 4 Il richiedente informa l’organo di notifica senza indugio in merito a eventuali
 
 modifiche della proprietà dei dati.
-
 5 Chi dispone di una lettera di accesso ai dati di un principio attivo può consentire ai
 richiedenti di fare riferimento a tale lettera di accesso nella loro domanda di omologazione di un biocida contenente tale principio attivo.
-6 Le disposizioni della presente sezione non tangono quelle del diritto della concorrenza e dei beni immateriali.
+6 Le disposizioni della presente sezione non tangono quelle del diritto della concor-
 
+renza e dei beni immateriali.
 Art. 27a125
 
 Lettera di accesso
@@ -2377,10 +2351,6 @@ d.
 
 un elenco dei dati trasmessi a cui è possibile far riferimento in virtù della lettera di accesso.
 
-2 La revoca di una lettera di accesso non ha effetto sulla validità dell’autorizzazione
-
-rilasciata in virtù della lettera di accesso in questione.
-
 123
 
 Nuovo testo giusta il n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014
@@ -2394,6 +2364,9 @@ Nuovo testo giusta il n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014
 813.12
 
 Prodotti chimici
+
+2 La revoca di una lettera di accesso non ha effetto sulla validità dell’autorizzazione
+rilasciata in virtù della lettera di accesso in questione.
 
 Art. 28126
 
@@ -2483,19 +2456,17 @@ accordo in merito alla condivisione dei dati da impiegare secondo l’articolo 3
 capoverso 3 lettera a OPChim136.137
 2 Le parti possono richiedere la perizia di un arbitratore.
 3 L’organo di notifica è vincolato a tale perizia, a meno che le parti non sollevino
-
 obiezioni ai sensi dell’articolo 189 capoverso 3 del Codice di procedura civile138
 entro 30 giorni.
-
 4 Se le parti non raggiungono un accordo, il richiedente informa l’organo di notifica
 
 al più presto un mese dopo il ricevimento della comunicazione di quest’ultimo
 secondo l’articolo 31 capoverso 3 lettera b OPChim. Nel contempo il richiedente
 informa il proprietario dei dati in merito alla comunicazione.139
 5 Al più presto 60 giorni dopo il ricevimento della comunicazione del richiedente,
-
 l’organo di notifica comunica alle parti che utilizzerà i dati a favore del richiedente
 se questi può fornire la prova che:
+
 129
 
 130
@@ -2544,14 +2515,12 @@ ha versato al proprietario una parte dei costi per l’elaborazione dei dati o s
 impegnato a farlo mediante la firma di un riconoscimento di debito.
 
 6 Su richiesta del proprietario, l’organo di notifica decide l’ammontare dell’indennità
-
 adeguata. A tal fine tiene conto del riconoscimento di debito o dell’importo già
 versato dal richiedente.
-
 7 Nella sua decisione in merito all’ammontare dell’indennità, l’organo di notifica si
-
 assicura che la condivisione dei dati tenga conto dei principi di giustizia, trasparenza
 e non discriminazione.
+
 Art. 29b140
 
 Uso dei dati per domande successive
@@ -2576,7 +2545,6 @@ che i principi attivi sono tecnicamente equivalenti ai sensi della lettera a.
 
 le. Esso informa il titolare dell’omologazione esistente e, se noto, il proprietario dei
 dati del principio attivo o del biocida.
-
 3 A seconda dei casi, il richiedente presenta all’organo di notifica i seguenti dati:
 
 140
@@ -2616,7 +2584,6 @@ alle disposizioni degli articoli 4 e 5 e delle sezioni 2-4 del presente capitolo
 
 dell’articolo 38 capoverso 2 lettera b, essere etichettati esclusivamente nella lingua
 ufficiale dell’area di utilizzo o in inglese.
-
 3 Per i biocidi costituiti da o contenenti microrganismi patogeni, l’omologazione
 
 secondo il capoverso 1 deve inoltre soddisfare i requisiti dell’OIConf142 e
@@ -2626,10 +2593,9 @@ Art. 30a
 Omologazione temporanea di biocidi che contengono un principio
 attivo non ancora approvato
 
-1 L’organo di notifica può, d’intesa con i servizi di valutazione, omologare provviso-
-
-riamente un biocida contenente un principio attivo non ancora approvato.
+1 L’organo di notifica può, d’intesa con i servizi di valutazione, omologare provvisoriamente un biocida contenente un principio attivo non ancora approvato.
 L’omologazione provvisoria è rilasciata se:
+
 a.
 
 il richiedente presenta per il principio attivo non ancora approvato la raccomandazione di uno Stato membro dell’UE o dell’AELS di approvare il principio attivo; e
@@ -2640,9 +2606,8 @@ i servizi di valutazione giungono alla convinzione, tenendo conto
 dell’articolo 11b, che il biocida soddisfi presumibilmente le condizioni di cui
 all’articolo 11 capoverso 1 lettere a–c.
 
-2 L’organo di notifica revoca l’omologazione provvisoria se la Commissione euro-
+2 L’organo di notifica revoca l’omologazione provvisoria se la Commissione europea decide di non approvare il principio attivo.
 
-pea decide di non approvare il principio attivo.
 Art. 30b
 
 Omologazioni di biocidi per tutelare il patrimonio culturale
@@ -2681,12 +2646,10 @@ b.
 sono utilizzati in un biocida oggetto di un’omologazione OnE per l’uso corrispondente.
 
 2 I principi attivi di un biocida di cui all’articolo 1 lettera b devono essere iscritti
-
 nell’elenco secondo l’articolo 9 capoverso 5145.
-
 3 Il capoverso 1 non si applica agli articoli trattati il cui trattamento si è limitato alla
-
 fumigazione o disinfezione di impianti o contenitori usati per il trasporto o il magazzinaggio e presumibilmente non ha prodotto residui.
+
 Art. 31a
 
 Etichettatura
@@ -2714,7 +2677,6 @@ Obblighi supplementari
 
 fornire ai consumatori informazioni sul trattamento biocida degli articoli trattati
 entro 45 giorni.
-
 2 Si applica per analogia l’obbligo di diligenza secondo l’articolo 41 capoversi 1 e 2.
 3 Sono riservate le limitazioni stabilite nell’ORRPChim148.
 
@@ -2754,8 +2716,8 @@ interessati e che pertanto devono essere trattati come dati confidenziali. Deve 
 2 L’organo di notifica decide in merito al trattamento confidenziale dei dati, d’intesa
 con i servizi di valutazione.
 3 La divulgazione dei seguenti dati è considerata pregiudizievole per la tutela degli
-interessi commerciali, della sfera privata o della sicurezza degli interessati:
 
+interessi commerciali, della sfera privata o della sicurezza degli interessati:
 a.
 
 dettagli sulla composizione completa del biocida;
@@ -2781,9 +2743,7 @@ i nomi e gli indirizzi delle persone impegnate nella sperimentazione sui vertebr
 
 gano di notifica sono trattati dalle autorità esecutive a titolo confidenziale secondo
 gli articoli 73–76 OPChim150.151
-5I
-
-dati relativi al riconoscimento di un’omologazione che uno Stato membro
+5 I dati relativi al riconoscimento di un’omologazione che uno Stato membro
 dell’UE o dell’AELS o l’Agenzia europea per le sostanze chimiche ha classificato
 come confidenziali sono trattati come tali.
 6 Per accedere ai dati relativi a biocidi o principi attivi costituiti da o contenenti
@@ -2812,7 +2772,6 @@ Esclusione del carattere confidenziale
 1 Dopo l’omologazione non sono considerati in alcun caso confidenziali i seguenti
 
 dati:
-
 a.
 
 il nome e l’indirizzo del richiedente;
@@ -2980,7 +2939,6 @@ Etichettatura
 la salute dell’uomo o degli animali o per l’ambiente o per quanto riguarda la sua
 efficacia. Essa non può in nessun caso riportare diciture come «biocida a basso
 rischio», «non tossico», «innocuo», «naturale», «rispettoso dell’ambiente», «rispettoso degli animali» o diciture analoghe.
-
 2 I biocidi e principi attivi destinati a essere utilizzati in biocidi devono essere eti-
 
 chettati:163
@@ -3110,7 +3068,7 @@ b.
 
 se necessario a causa delle dimensioni o della funzione del biocida: in un foglio illustrativo allegato all’imballaggio e che ne è parte integrante.
 
-6 …168
+6 ...168
 
 167
 
@@ -3147,7 +3105,6 @@ b.
 
 altri dati devono essere riportati conformemente all’articolo 38 capoverso 5 lettera a
 o b, a seconda del requisito adempito.
-
 4 Per i biocidi contenenti tracce accidentali di microrganismi geneticamente modifi-
 
 cati autorizzati la cui percentuale è inferiore allo 0,1 per cento di massa non è necessaria l’etichettatura.
@@ -3161,9 +3118,9 @@ re, trasmettere e aggiornare le schede di dati di sicurezza applicando per analo
 articoli 5 e 18–22 OPChim171; laddove nell’OPChim si parla di fabbricante, nella
 presente ordinanza s’intende il titolare dell’omologazione.
 2 Per i principi attivi che figurano negli elenchi di cui all’articolo 9 capoverso 1
+
 lettere a–c non è necessario allegare gli scenari d’esposizione di cui all’articolo 20
 capoverso 2 OPChim.
-
 Art. 40a172
 
 Documentazione e campioni
@@ -3211,9 +3168,7 @@ un’identificazione dei lotti di produzione.
 
 3 Il fabbricante conserva campioni dei lotti di produzione.
 4 La documentazione e i campioni devono essere conservati secondo l’articolo 45
-
 capoverso 2 OPChim173.174
-
 5 Le schede di dati di sicurezza devono essere conservate secondo l’articolo 23
 
 OPChim.175
@@ -3226,21 +3181,17 @@ Obbligo di diligenza
 1 Chi utilizza biocidi e i rifiuti che ne derivano è tenuto a provvedere affinché essi
 
 non possano mettere in pericolo gli esseri umani, gli animali e l’ambiente.
-
 1bis L’uso corretto prevede l’applicazione razionale di una serie di misure fisiche,
 
 biologiche, chimiche o eventualmente di altra natura; ciò consente di ridurre l’uso
 dei biocidi al minimo necessario e di adottare le precauzioni appropriate.176
-
 2 Occorre tener conto delle indicazioni che figurano sull’imballaggio, sulla scheda di
-
 dati di sicurezza e delle istruzioni per l’uso.
-
 3 Il biocida deve essere utilizzato unicamente per lo scopo previsto. Possono essere
 
 utilizzati soltanto apparecchi che consentano un impiego appropriato e mirato del
 biocida.
-4 …177
+4 ...177
 
 Art. 41a178
 Art. 42179
@@ -3314,7 +3265,6 @@ Furto, perdita e erronea immissione sul mercato
 1 Ai casi di furto e perdita di biocidi ai sensi dell’articolo 11d lettera a si applica per
 
 analogia l’articolo 67 capoversi 1 e 2 OPChim186.
-
 2 Ai casi di erronea immissione sul mercato di biocidi si applica per analogia
 l’articolo 67 capoversi 3 e 4 OPChim.
 
@@ -3326,7 +3276,6 @@ Restrizioni di impiego
 1 Per i biocidi costituiti da o contenenti microrganismi patogeni, si applicano le
 
 restrizioni di impiego di cui all’articolo 13 OEDA189.
-
 2 Per i biocidi dei tipi di prodotto 6, 7, 8, 14 e 21 si applicano inoltre le restrizioni di
 
 cui all’allegato 2.4 ORRPChim190.
@@ -3409,7 +3358,6 @@ b.
 
 in precedenza l’etichettatura deve indicarne le proprietà pericolose, in una forma
 comprensibile a tutti e ben leggibile o udibile.
-
 5 Per il resto si applica per analogia l’articolo 60 OPChim195 e ai campioni l’arti-
 
 colo 68 OPChim.196
@@ -3596,16 +3544,14 @@ Centro d’informazione per i biocidi
 1 L’organo di notifica gestisce un centro d’informazione per i biocidi in collabora-
 
 zione con i servizi di valutazione.
-
 2 Il centro d’informazione presta consulenza ai richiedenti, in particolare alle piccole
 
 e medie imprese, e ad altre cerchie interessate per quanto riguarda i loro compiti e
 obblighi derivanti dalla presente ordinanza.
-
 3 In particolare segnala ai richiedenti la possibilità di derogare ai requisiti relativi ai
+
 dati di cui all’allegato 5 N. 2.2 capoverso 1. Presta ai richiedenti una consulenza in
 tal senso.
-
 Art. 55215
 Art. 56
 
@@ -3629,8 +3575,11 @@ Emolumenti e anticipo delle spese
 
 delle autorità esecutive federali ai sensi della presente ordinanza sono retti
 dall’ordinanza del 18 maggio 2005219 sugli emolumenti in materia di prodotti chimici.
-2 Il riconoscimento di un’omologazione dell’Unione secondo l’articolo 14a capoverso 2 non è soggetto al pagamento di emolumenti.
+2 Il riconoscimento di un’omologazione dell’Unione secondo l’articolo 14a capover-
+
+so 2 non è soggetto al pagamento di emolumenti.
 3 Per le domande di omologazione e di modifica di un’omologazione il richiedente
+
 deve versare un anticipo delle spese. L’anticipo è fissato dall’organo di notifica in
 base all’ammontare prevedibile degli emolumenti.
 4 Il versamento dell’anticipo delle spese costituisce una condizione preliminare per il
@@ -3656,7 +3605,6 @@ Nuovo testo giusta il n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014
 O sui biocidi
 
 5 I capoversi 3 e 4 non si applicano alle omologazioni OC e ON né alle omologazioni
-
 per gli stessi biocidi che sono identiche a un’omologazione OC o ON.
 
 Sezione 2: Cantoni
@@ -3667,7 +3615,6 @@ Controlli successivi
 1 Le autorità esecutive cantonali controllano i biocidi e gli articoli trattati immessi
 
 sul mercato o utilizzati dai fabbricanti.220
-
 2 Le autorità esecutive cantonali verificano se:
 
 a.
@@ -3702,12 +3649,13 @@ g.
 sono rispettate le disposizioni relative al commercio parallelo di cui
 all’articolo 13a.221
 
-3 Le autorità esecutive cantonali prelevano campioni su richiesta dell’organo di
+3 Le
+
+autorità esecutive cantonali prelevano campioni su richiesta dell’organo di
 notifica.
+
 4 Per il rimanente, le autorità esecutive cantonali dispongono delle competenze di
-
 cui all’articolo 42 LPChim.
-
 5 Se il controllo dei biocidi dà adito a contestazioni, l’autorità preposta al controllo
 
 ne informa l’organo di notifica e l’autorità cantonale competente per la decisione di
@@ -3739,7 +3687,6 @@ filiale.
 Sezione 3: Delega di compiti e competenze a terzi
 Art. 60
 1 I servizi federali competenti possono delegare a enti di diritto pubblico o a privati
-
 adeguati tutti o parte dei compiti e delle competenze loro assegnati dalla presente
 ordinanza.
 2 Per quanto concerne l’esecuzione della protezione della salute, la delega è limitata:
@@ -3766,7 +3713,6 @@ Domande pendenti
 al momento dell’entrata in vigore della modifica del 20 giugno 2014 della presente
 ordinanza sono valutate dall’organo di notifica secondo il diritto anteriore.
 2 La valutazione dei rischi dei principi attivi contenuti nei biocidi oggetto di una
-
 domanda di omologazione pendente è effettuata tuttavia secondo:
 
 223
@@ -3818,7 +3764,6 @@ Biocidi immessi sul mercato secondo il diritto anteriore
 ordinanza possono essere immessi sul mercato fino alla scadenza della durata di
 validità dell’omologazione o della registrazione e successivamente consegnati a
 consumatori finali conformemente all’articolo 8 capoverso 2.
-
 2 Per i biocidi con un’omologazione esistente, basata sul sistema di classificazione
 
 ed etichettatura previgente, il titolare deve presentare all’organo di notifica una
@@ -3862,11 +3807,10 @@ Introdotto dal n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 20
 
 Prodotti chimici
 
-3 Se non è presentata una domanda secondo il capoverso 1, i nuovi prodotti conside-
-
-rati biocidi non possono più essere immessi sul mercato dopo il 31 agosto 2017. A
+3 Se non è presentata una domanda secondo il capoverso 1, i nuovi prodotti considerati biocidi non possono più essere immessi sul mercato dopo il 31 agosto 2017. A
 partire da questa data possono essere consegnati ai consumatori finali ancora per 180
 giorni.
+
 Art. 62c230
 
 Articoli trattati
@@ -3892,9 +3836,8 @@ c.
 contiene solo una combinazione di principi attivi figuranti nell’elenco dei
 principi attivi e di principi attivi figuranti nell’elenco approntato per i corrispondenti tipi di prodotto e usi contenuto nell’allegato 2 o nell’allegato 1.
 
-2 Gli articoli trattati secondo il capoverso 1 possono essere per la prima volta im-
+2 Gli articoli trattati secondo il capoverso 1 possono essere per la prima volta immessi sul mercato nel momento seguente:232
 
-messi sul mercato nel momento seguente:232
 a.
 
 fino al momento in cui l’ultimo principio attivo soggetto a omologazione e
@@ -3905,10 +3848,10 @@ b.
 fino a 180 giorni dopo la decisione della Commissione europea di non autorizzare uno dei principi attivi per l’uso pertinente.
 
 3 Un articolo che è stato trattato con uno o più biocidi o al quale sono stati aggiunti
+
 intenzionalmente uno o più biocidi che contengono un principio attivo diverso da
 quelli indicati al capoverso 1 lettere a-c, può essere per la prima volta immesso sul
 mercato fino al 28 febbraio 2017.233
-
 Art. 62d234
 
 Accesso ai dati relativi al principio attivo
@@ -3990,41 +3933,42 @@ Introdotto dal n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2
 Prodotti chimici
 
 Allegato 1238
-(art. 7 cpv. 1, 8 cpv. 1, 9 cpv. 1, 10 cpv. 1, 11 cpv. 2 e 3, 11h lett. a, 22, 31 cpv. 1,
-62c cpv. 1, 62d cpv. 3)
+(art. 7 cpv. 1, 8 cpv. 1, 9 cpv. 1, 10 cpv. 1, 11 cpv. 2 e 3, 11h lett. a,
+22, 31 cpv. 1, 62c cpv. 1, 62d cpv. 3)
 
 Elenco dei principi attivi ai quali può essere applicata
 la procedura semplificata239
 
 238
 
-Nuovo testo giusta il n. II cpv. 1 dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018
-(RU 2018 817).
+Nuovo testo giusta il n. I dell’O dell’UFSP del 21 feb. 2020, in vigore dal 1° apr. 2020
+(RU 2020 731).
 239 Il contenuto dell’elenco dei principi attivi cui può essere applicata la procedura semplificata non è pubblicato nella RU. Può essere consultato gratuitamente all’indirizzo
 www.anmeldestelle.admin.ch > Temi > Diritto in materia di prodotti chimici e guide >
-Diritto in materia di prodotti chimici > Ordinanza sui biocidi (OBioc) > Allegato 1. Fa
-stato la versione del 1° marzo 2018.
+Diritto in materia di prodotti chimici > Ordinanza sui biocidi (OBioc) > Allegato 1.
+Fa stato la versione del 1° aprile 2020.
 
 56
 
-O sui biocidi
-
 813.12
 
+O sui biocidi
+
 Allegato 2240
-(art. 7 cpv. 1, 8 cpv. 1, 9 cpv. 1 e 3, 10 cpv. 1, 11 cpv. 2 e 3, 22, 31 cpv. 1, 62 cpv. 2,
-62a cpv. 4 e 62c cpv. 1)
+(art. 7 cpv. 1, 8 cpv. 1, 9 cpv. 1 e 3, 10 cpv. 1, 11 cpv. 2 e 3, 22,
+31 cpv. 1, 62 cpv. 2, 62a cpv. 4 e 62c cpv. 1)
 
 Elenco dell’Unione contenente i principi attivi approvati241
 
 240
 
-Nuovo testo giusta il n. II dell’O dell’UFSP del 23 mag. 2019 (RU 2019 1927).
-Aggiornato dalla correzione del 14 gen. 2020 (RU 2020 147).
-241 L’elenco dell’Unione contenente i principi attivi approvati non è pubblicato nella RU.
-Può essere consultato gratuitamente all’indirizzo www.anmeldestelle.admin.ch > Temi >
-Diritto in materia di prodotti chimici e guide > Diritto in materia di prodotti chimici >
-Ordinanza sui biocidi > Allegato 2. Fa stato la versione del 1° luglio 2019.
+Nuovo testo giusta il n. I dell’O dell’UFSP del 21 feb. 2020, in vigore dal 1° apr. 2020
+(RU 2020 731).
+241 Il contenuto dell’elenco dell’Unione contenente i principi attivi approvati non è
+pubblicato nella RU. L’elenco dell’Unione può essere consultato gratuitamente
+all’indirizzo www.anmeldestelle.admin.ch > Temi > Diritto in materia di prodotti chimici
+e guide > Diritto in materia di prodotti chimici > Ordinanza sui biocidi > Allegato 2.
+Fa stato la versione del 1° aprile 2020.
 
 57
 
@@ -4416,9 +4360,7 @@ Requisiti per i documenti
 Disposizioni generali
 
 1 I documenti sono presentati all’organo di notifica sotto forma di documenti tecnici.
-2 I requisiti degli allegati al regolamento (UE) n. 528/2012255 devono essere soddi-
-
-sfatti secondo lo stato attuale della scienza e della tecnica.
+2 I requisiti degli allegati al regolamento (UE) n. 528/2012255 devono essere soddisfatti secondo lo stato attuale della scienza e della tecnica.
 
 2.2
 
@@ -4439,13 +4381,14 @@ applica l’allegato IV.
 
 2 Laddove per la classificazione e l’etichettatura gli allegati II e III del regolamento
 (UE) n. 528/2012 rimandano ad altri atti del diritto europeo si applicano gli articoli 35 e 38 della presente ordinanza.
-3 Se un principio attivo soddisfa i criteri di esclusione di cui all’articolo 5 paragrafo 1 del regolamento (UE) n. 528/2012, occorre dimostrare che sono applicabili
+3 Se un principio attivo soddisfa i criteri di esclusione di cui all’articolo 5 para-
+
+grafo 1 del regolamento (UE) n. 528/2012, occorre dimostrare che sono applicabili
 le disposizioni derogatorie di cui all’articolo 5 paragrafo 2 del regolamento (UE)
 n. 528/2012.
 4 Per i biocidi occorre presentare un sommario delle loro caratteristiche secondo
 
 l’articolo 20 paragrafo 1 lettera a punto ii del regolamento (UE) n. 528/2012.
-
 5 Oltre ai documenti di cui all’articolo 17 capoverso 6, l’organo di notifica può
 
 esigere dal richiedente i seguenti documenti:
@@ -4476,9 +4419,7 @@ b.
 modelli di imballaggio, progetti di etichettatura e di fogli illustrativi nonché
 uno schizzo di etichetta.
 
-6 I documenti devono contenere una descrizione completa e dettagliata degli esperi-
-
-menti effettuati e dei metodi impiegati o un rinvio bibliografico a tali metodi.
+6 I documenti devono contenere una descrizione completa e dettagliata degli esperimenti effettuati e dei metodi impiegati o un rinvio bibliografico a tali metodi.
 7 I documenti devono essere sufficienti per consentire una valutazione degli effetti e
 
 delle proprietà secondo l’articolo 11.
@@ -4490,11 +4431,9 @@ Metodi di identificazione e determinazione prescritti
 1 Le identificazioni e le determinazioni devono essere eseguite secondo i metodi
 
 descritti nel regolamento (CE) n. 440/2008256.
-
 2 Se un metodo è inadeguato o non è descritto, occorre per quanto possibile utiliz-
 
 zare metodi riconosciuti a livello internazionale; tali metodi devono essere motivati.
-
 3 Nei casi pertinenti, le identificazioni e le determinazioni vanno eseguite:
 
 a.
@@ -4651,8 +4590,8 @@ Allegato 7262
 
 Domanda di riconoscimento di un’omologazione
 1 Unitamente alla domanda di riconoscimento dell’omologazione occorre presentare
-i seguenti documenti:
 
+i seguenti documenti:
 a.
 
 per il riconoscimento di un’omologazione di uno Stato membro dell’UE o
@@ -4669,10 +4608,9 @@ per il riconoscimento di un’omologazione dell’Unione:
 2. la lettera di accesso ai principi attivi contenuti nel biocida,
 3. rapporti di valutazione emanati da autorità dell’UE o dell’AELS o il parere dell’ECHA in merito all’omologazione del biocida, per quanto siano accessibili al richiedente.
 
-2 Unitamente
-
-alla domanda di riconoscimento reciproco in parallelo secondo
+2 Unitamente alla domanda di riconoscimento reciproco in parallelo secondo
 l’articolo 34 del regolamento (UE) 528/2012 occorre presentare i seguenti documenti:
+
 a.
 
 il nome dello Stato membro dell’UE o dell’AELS che effettua la prima valutazione (Stato membro di riferimento);
@@ -4815,10 +4753,9 @@ n. II dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1985) e cor
 69
 
 813.12
+b.
 
 Prodotti chimici
-
-b.
 
 la documentazione secondo l’allegato II del regolamento (UE) n. 528/2012 o
 secondo l’allegato IIA, IVA e, se del caso, IIIA della direttiva 98/8/CE267;
@@ -4876,7 +4813,6 @@ Metodi di identificazione e determinazione
 Metodi di identificazione e determinazione prescritti
 
 1 Le identificazioni e le determinazioni devono essere eseguite secondo i metodi
-
 descritti nel regolamento (CE) n. 440/2008270.
 2 Se un metodo è inadeguato o non è descritto, occorre per quanto possibile utiliz-
 
