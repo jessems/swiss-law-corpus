@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/359"
 title: "Ordinanza 1 dell' 11 agosto 1999 sull'asilo relativa a questioni procedurali (Ordinanza 1 sull'asilo, OAsi 1)"
 short: "OAsi 1"
 lang: "it"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20200101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-359-20200101-it-pdf-a.pdf"
+version: "2020-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20200401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-359-20200401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’asilo relativa a questioni procedurali
 142.311
 
 (Ordinanza 1 sull’asilo, OAsi 1)
-dell’11 agosto 1999 (Stato 1° gennaio 2020)
+dell’11 agosto 1999 (Stato 1° aprile 2020)
 
 Il Consiglio federale svizzero,
 visto l’articolo 119 della legge del 26 giugno 19981 sull’asilo (LAsi2),
@@ -258,10 +258,10 @@ tante legale, una decisione inoltrata per telefax è considerata notificata con 
 il fornitore di prestazioni informa il rappresentante legale designato in merito alla
 notificazione.
 2 Se a un richiedente l’asilo non è stato assegnato alcun rappresentante legale, una
-
 decisione inoltrata per telefax è considerata notificata con la consegna al richiedente
 stesso. La comunicazione della notificazione di una decisione a un procuratore
 autorizzato dal richiedente è retta dall’articolo 3a.
+
 Art. 3a16
 
 Comunicazione della notificazione o di messaggi al procuratore
@@ -324,7 +324,6 @@ Situazione particolare dei minori nella procedura d’asilo
 
 scientifici se l’età indicata dal richiedente l’asilo corrisponde all’età effettiva.
 2 Dopo il deposito della domanda d’asilo prende inizio l’attività di persona di fiducia
-
 esercitata dal rappresentante legale assegnato nel centro della Confederazione o
 all’aeroporto. Quest’attività si protrae fintantoché il richiedente l’asilo minorenne
 non accompagnato rimane nel centro della Confederazione o all’aeroporto oppure
@@ -404,8 +403,11 @@ c.
 
 assistenza in particolare nei contatti con le autorità e con le istituzioni sanitarie.30
 
-4 L’autorità cantonale comunica senza indugio alla Segreteria di Stato della migrazione (SEM)31 o al Tribunale amministrativo federale nonché al minorenne la nomina della persona di fiducia e tutte le misure tutorie.32
+4 L’autorità cantonale comunica senza indugio alla Segreteria di Stato della migra-
+
+zione (SEM)31 o al Tribunale amministrativo federale nonché al minorenne la nomina della persona di fiducia e tutte le misure tutorie.32
 5 Le persone incaricate dell’audizione di richiedenti l’asilo minorenni devono tenere
+
 conto degli aspetti specifici della minore età.
 
 27
@@ -456,7 +458,6 @@ per procedure giusta gli articoli 111b e 111c LAsi ammonta a
 
 600 franchi.37
 2 Per procedure di eccezionale entità o particolare difficoltà può essere previsto un
-
 supplemento fino al 50 per cento dell’emolumento.
 3 I contributi speciali versati non possono essere utilizzati per la copertura dell’anti-
 
@@ -596,9 +597,7 @@ soggiorno dei richiedenti l’asilo presso l’aeroporto, l’alloggio, le modal
 l’occupazione delle stanze, le passeggiate all’aria aperta e la custodia degli oggetti di
 queste persone.50
 
-3 La SEM può concludere con le autorità competenti degli aeroporti di Zurigo-
-
-Kloten e Ginevra-Cointrin o con terzi convenzioni relative alla gestione
+3 La SEM può concludere con le autorità competenti degli aeroporti di ZurigoKloten e Ginevra-Cointrin o con terzi convenzioni relative alla gestione
 dell’infrastruttura presso l’aeroporto.
 
 Sezione 2a: Centri della Confederazione51
@@ -707,22 +706,71 @@ O 1 sull’asilo
 
 Art. 16a57
 Art. 16b e 16c58
-Art. 17 e 1859
-Art. 1960
+Art. 1759
+
+Videosorveglianza
+(art. 102ebis LAsi)
+
+1 La SEM può impiegare un sistema di videosorveglianza all’interno e all’esterno
+
+degli edifici che gestisce nel quadro della procedura d’asilo, segnatamente
+all’interno e all’esterno dei centri della Confederazione e degli alloggi presso gli
+aeroporti.
+2 È vietato l’impiego del sistema di videosorveglianza nelle camere, nelle docce e
+
+nei bagni nonché negli uffici dei collaboratori della SEM o dei terzi cui essa ha
+delegato determinati compiti.
+3 I dati audiovisivi sono registrati su dischi duri conservati in un locale chiuso a
+chiave e accessibile unicamente alle persone autorizzate.
+4 Se uno stato di fatto lascia presumere un danno a un bene o a una persona, il diret-
+
+tore della SEM o il suo supplente può ordinare un’inchiesta amministrativa.
+5 Nel caso di un’inchiesta penale, le registrazioni sono consegnate fisicamente alle
+
+autorità di perseguimento penale su un supporto elettronico.
+6 La videosorveglianza è chiaramente segnalata presso tutte le entrate, principali e
+
+secondarie, dell’edificio.
+7 I richiedenti l’asilo e le persone bisognose di protezione appena arrivati in un
+
+centro della Confederazione o in un alloggio presso un aeroporto sono informati per
+scritto, in una lingua a loro comprensibile, sull’esistenza della videosorveglianza e
+sullo scopo del trattamento dei dati registrati.
+Art. 1860
+
+57
+58
+59
+60
+
+Introdotto dal n. I dell’O del 24 ott. 2007 (RU 2007 5577). Abrogato dal n. I dell’O dell’8
+giu. 2018, con effetto dal 1° mar. 2019 (RU 2018 2857).
+Introdotti dal n. I dell’O del 4 set. 2013 (RU 2013 3065). Abrogati dal n. I dell’O
+dell’8 giu. 2018, con effetto dal 1° mar. 2019 (RU 2018 2857).
+Nuovo testo giusta il n. I dell’O 19 feb. 2020, in vigore dal 1° apr. 2020
+(RU 2020 913).
+Abrogato dal n. I dell’O dell’8 giu. 2018, con effetto dal 1° mar. 2019 (RU 2018 2857).
+
+11
+
+142.311
+Art. 1961
+
+Migrazione
 
 Verifica dell’identità e interrogatorio sommario
-(art. 26 cpv. 2 e 3 LAsi)61
+(art. 26 cpv. 2 e 3 LAsi)62
 
 1 Per verificare l’identità del richiedente l’asilo possono essere effettuati ulteriori
 
-accertamenti nei centri della Confederazione.62
+accertamenti nei centri della Confederazione.63
 2 Per l’interrogatorio sommario, se necessario è convocato un interprete. Il verbale
 
 dell’interrogatorio viene ritradotto al richiedente l’asilo e firmato dai partecipanti.
 L’interrogatorio sommario può essere sostituito dall’audizione sui motivi d’asilo
 giusta l’articolo 29 della LAsi.
-Art. 2063
-Art. 20a64
+Art. 2064
+Art. 20a65
 
 Accertamento medico
 (art. 8 cpv. 1 lett. f e 26a LAsi)
@@ -737,40 +785,8 @@ competenti per l’esecuzione.
 
 emana le necessarie istruzioni sulla delimitazione dell’accertamento medico di cui
 all’articolo 26a capoverso 2 LAsi concernente le misure previste dalla legge federale
-del 28 settembre 201265 sulla lotta contro le malattie trasmissibili dell’essere umano.
-
-57
-58
-59
-60
-61
-62
-63
-64
-65
-
-Introdotto dal n. I dell’O del 24 ott. 2007 (RU 2007 5577). Abrogato dal n. I dell’O dell’8
-giu. 2018, con effetto dal 1° mar. 2019 (RU 2018 2857).
-Introdotti dal n. I dell’O del 4 set. 2013 (RU 2013 3065). Abrogati dal n. I dell’O
-dell’8 giu. 2018, con effetto dal 1° mar. 2019 (RU 2018 2857).
-Abrogati dal n. I dell’O dell’8 giu. 2018, con effetto dal 1° mar. 2019 (RU 2018 2857).
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5577).
-Nuovo testo giusta il n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019
-(RU 2018 2857).
-Nuovo testo giusta il n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019
-(RU 2018 2857).
-Abrogato dal n. I dell’O dell’8 giu. 2018, con effetto dal 1° mar. 2019 (RU 2018 2857).
-Introdotto dal n. I dell’O del 13 dic. 2013 (RU 2013 5347). Nuovo testo giusta il n. I
-dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
-RS 818.101
-
-11
-
-142.311
-Art. 20b66
-
-Migrazione
+del 28 settembre 201266 sulla lotta contro le malattie trasmissibili dell’essere umano.
+Art. 20b67
 
 Procedura Dublino
 (art. 26b e 31 cpv. 1 lett. b LAsi)
@@ -784,7 +800,33 @@ ritorno in uno Stato Dublino che si presume competente per l’esame della sua d
 fasi procedurali successive alla fase preparatoria sono rette per analogia
 dall’articolo 20c lettere g e h.
 
-Art. 20c67
+61
+62
+63
+64
+65
+66
+67
+
+12
+
+Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5577).
+Nuovo testo giusta il n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019
+(RU 2018 2857).
+Nuovo testo giusta il n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019
+(RU 2018 2857).
+Abrogato dal n. I dell’O dell’8 giu. 2018, con effetto dal 1° mar. 2019 (RU 2018 2857).
+Introdotto dal n. I dell’O del 13 dic. 2013 (RU 2013 5347). Nuovo testo giusta il n. I
+dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+RS 818.101
+Introdotto dal n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+
+142.311
+
+O 1 sull’asilo
+
+Art. 20c68
 
 Procedura celere
 (art. 26c LAsi)
@@ -824,7 +866,7 @@ h.
 
 notificazione della decisione sull’asilo.
 
-Art. 2168
+Art. 2169
 
 Attribuzione ai Cantoni
 (art. 27 cpv. 1–3 LAsi)
@@ -836,12 +878,6 @@ aeroporti. Se non riescono a intendersi, la SEM procede alla ripartizione e
 all’attribuzione tenendo conto delle prestazioni speciali di cui ai capoversi 2-6.
 2 La SEM attribuisce ai Cantoni proporzionalmente alla popolazione:
 
-66
-67
-68
-
-12
-
 a.
 
 richiedenti l’asilo la cui domanda è trattata nel quadro della procedura ampliata;
@@ -850,15 +886,6 @@ b.
 
 persone alle quali, nel quadro della procedura celere, è stato concesso asilo o
 è stata concessa l’ammissione provvisoria;
-
-Introdotto dal n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
-Introdotto dal n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
-Nuovo testo giusta il n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019
-(RU 2018 2857).
-
-142.311
-
-O 1 sull’asilo
 
 c.
 
@@ -872,14 +899,29 @@ richiedenti l’asilo in una situazione particolare conformemente all’articolo
 3 L’attribuzione proporzionale alla popolazione è eseguita in virtù della chiave di
 riparto di cui all’allegato 3. La chiave è verificata periodicamente dalla SEM e,
 all’occorrenza, adeguata dal DFGP.
+
+68
+69
+
+Introdotto dal n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+Nuovo testo giusta il n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019
+(RU 2018 2857).
+
+13
+
+142.311
+
+Migrazione
+
 4 Se nei casi di cui al capoverso 2 lettere c e d è già stata emanata una decisione di
+
 prima istanza in materia di asilo e di allontanamento presso un centro della Confederazione, fatto salvo l’articolo 34 i richiedenti l’asilo interessati sono attribuiti al
 Cantone d’ubicazione del centro della Confederazione. Lo stesso vale per i richiedenti l’asilo in procedura all’aeroporto nei confronti dei quali, scaduto un soggiorno
 di 60 giorni, è già stata emanata una decisione di prima istanza sull’asilo e di allontanamento tuttavia non ancora passata in giudicato. La compensazione per il Cantone d’ubicazione è retta dal capoverso 5 lettera d.
 5 In caso di attribuzione di richiedenti l’asilo la cui domanda è trattata nel quadro
-
 della procedura ampliata sono operate le seguenti deduzioni dalla quota proporzionale alla popolazione di cui all’allegato 3 concernente le persone da accogliere in
 procedura ampliata:
+
 a.
 
 0,2 persone per posto di alloggio in un centro della Confederazione conformemente agli articoli 24, 24c e 24d LAsi;
@@ -904,42 +946,43 @@ oggetto di una procedura ampliata conformemente all’allegato 3.
 Art. 22
 
 Attribuzione da parte della SEM
-(art. 27 cpv. 3 LAsi)69
+(art. 27 cpv. 3 LAsi)70
 
-1 La SEM attribuisce i richiedenti l’asilo ai Cantoni, proporzionalmente alla popola-
-
-zione, tenendo conto dei membri della loro famiglia che vivono già in Svizzera,
-delle cittadinanze e dei casi particolarmente bisognosi di assistenza.70
-
-69
-70
-
-Nuovo testo giusta il n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019
-(RU 2018 2857).
-Nuovo testo giusta il n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019
-(RU 2018 2857).
-
-13
-
-142.311
-
-Migrazione
-
+1 La SEM attribuisce i richiedenti l’asilo ai Cantoni, proporzionalmente alla popolazione, tenendo conto dei membri della loro famiglia che vivono già in Svizzera,
+delle cittadinanze e dei casi particolarmente bisognosi di assistenza.71
 2 Un cambiamento di Cantone è disposto dalla SEM soltanto con il consenso di
 
 entrambi i Cantoni, se è rivendicata l’unità della famiglia o se vi è grave minaccia
 per il richiedente l’asilo o altre persone.
-Art. 2371
+Art. 2372
 
 Assegnazione per l’esecuzione dell’allontanamento
 (art. 22 cpv. 6, 27 cpv. 2 e 4 LAsi)
 
 La SEM assegna al Cantone di ubicazione, in vista dell’esecuzione dell’allontanamento, le persone per le quali è stata ordinata l’esecuzione dell’allontanamento e la
 cui la decisione sull’asilo è passata in giudicato in un centro della Confederazione o
+
+70
+71
+72
+
+14
+
+Nuovo testo giusta il n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019
+(RU 2018 2857).
+Nuovo testo giusta il n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019
+(RU 2018 2857).
+Nuovo testo giusta il n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019
+(RU 2018 2857).
+
+142.311
+
+O 1 sull’asilo
+
 all’aeroporto oppure la cui domanda d’asilo è stata stralciata in un centro della
 Confederazione o all’aeroporto. È fatto salvo l’articolo 34 capoverso 2.
-Art. 23a72
-Art. 2473
+Art. 23a73
+Art. 2474
 
 Annuncio nel Cantone
 (art. 27 cpv. 3 e 4 LAsi)
@@ -947,7 +990,7 @@ Annuncio nel Cantone
 I Cantoni designano l’ufficio presso il quale la persona attribuita o assegnata a un
 Cantone deve annunciarsi dopo aver lasciato il centro della Confederazione o
 l’aeroporto. Il richiedente l’asilo deve annunciarsi presso detto ufficio entro 24 ore.
-Art. 25 e 2674
+Art. 25 e 2675
 Art. 27
 
 Preparazione delle decisioni sull’asilo da parte dei Cantoni
@@ -955,26 +998,29 @@ Preparazione delle decisioni sull’asilo da parte dei Cantoni
 
 1 Il DFGP disciplina i principi materiali e organizzativi per l’approntamento delle
 
-decisioni sull’asilo nonché lo scambio di informazioni tra la SEM e i Cantoni.75
+decisioni sull’asilo nonché lo scambio di informazioni tra la SEM e i Cantoni.76
 2 Se è interposto ricorso contro una decisione preparata da un Cantone e il Tribunale
 
 amministrativo federale ordina uno scambio di corrispondenza, la SEM può chiedere
-un parere al Cantone.76
+un parere al Cantone.77
 3 Tutte le persone, a cui il Cantone affida l’approntamento delle decisioni sull’asilo,
-
 sottostanno all’obbligo di diligenza e all’obbligo del segreto che vincolano il personale federale. Per le questioni tecniche, essi si attengono alle istruzioni della SEM.
 
-71
-72
+Art. 2878
+
+Parere dell’ACNUR
+(art. 31a LAsi)
+
+Per l’esame delle domande d’asilo, la SEM può richiedere il parere dell’ACNUR.
+
 73
 74
 75
 76
+77
 
-14
+78
 
-Nuovo testo giusta il n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019
-(RU 2018 2857).
 Introdotto dal n. I dell’O del 24 ott. 2007 (RU 2007 5577). Abrogato dal n. I dell’O
 dell’8 giu. 2018, con effetto dal 1° mar. 2019 (RU 2018 2857).
 Nuovo testo giusta il n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019
@@ -985,43 +1031,43 @@ Nuovo testo giusta il n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2
 Nuovo testo giusta il n. II 4 dell’O dell’8 nov. 2006 concernente l’adeguamento di
 ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
 federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+Nuovo testo giusta il n. I dell’O del 12 giu. 2015, in vigore dal 1° lug. 2015
+(RU 2015 1873).
+
+15
 
 142.311
 
-O 1 sull’asilo
+Migrazione
 
-Art. 2877
-
-Parere dell’ACNUR
-(art. 31a LAsi)
-
-Per l’esame delle domande d’asilo, la SEM può richiedere il parere dell’ACNUR.
-Art. 28a78
-Art. 28b79
+Art. 28a79
+Art. 28b80
 
 Collaborazione all’accertamento dei fatti
-(art. 29a LAsi)80
+(art. 29a LAsi)81
 
 Accordi concernenti la collaborazione all’accertamento dei fatti garantiscono
 l’osservanza dell’articolo 98 della LAsi.
-Art. 2981
-Art. 29a82
+Art. 2982
+Art. 29a83
 
 Esame della competenza secondo Dublino
-(art. 31a cpv. 1 lett. b LAsi)83
+(art. 31a cpv. 1 lett. b LAsi)84
 
 1 La SEM esamina la competenza per il trattamento della domanda d’asilo giusta i
 
-criteri previsti dal regolamento (UE) 604/201384.85
+criteri previsti dal regolamento (UE) 604/201385.86
 2 Se da tale esame risulta che il trattamento della domanda d’asilo compete a un altro
 Stato, la SEM emana una decisione di non entrata nel merito dopo che lo Stato
 richiesto ha accettato la presa o ripresa in carico del richiedente l’asilo.
 3 Se motivi umanitari lo giustificano, la SEM può decidere di entrare nel merito della
+
 domanda anche qualora dall’esame risulti che il trattamento della domanda d’asilo
 compete a un altro Stato.
+4 La procedura di presa o ripresa in carico del richiedente l’asilo da parte dello Stato
 
-77
-78
+competente è retta dal regolamento (CE) 1560/200387.88
+
 79
 80
 81
@@ -1029,9 +1075,14 @@ compete a un altro Stato.
 83
 84
 85
+86
 
-Nuovo testo giusta il n. I dell’O del 12 giu. 2015, in vigore dal 1° lug. 2015
-(RU 2015 1873).
+87
+
+88
+
+16
+
 Introdotto dal n. I dell’O del 24 ott. 2007 (RU 2007 5577). Abrogato dal n. I dell’O del
 13 dic. 2013, con effetto dal 1° feb. 2014 (RU 2013 5347).
 Introdotto dal n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5577).
@@ -1046,17 +1097,20 @@ Cfr. nota a piè di pagina relativa all’art. 1a lett. e.
 Nuovo testo giusta il n. I 3 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in
 seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015
 (RU 2015 1849).
-
-15
+Regolamento (CE) 1560/2003 della Commissione, del 2 set. 2003, recante modalità di
+applicazione del regolamento (CE) 343/2003 del Consiglio che stabilisce i criteri e i meccanismi di determinazione dello Stato membro competente per l’esame di una domanda
+d’asilo presentata in uno degli Stati membri da un cittadino di un Paese terzo; GU L 222
+del 5.9.2003, pag. 3; modificato da ultimo dal regolamento (UE) 118/2014, GU L 39 del
+8.2.2014, pag. 1.
+Nuovo testo giusta il n. I 3 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in
+seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015
+(RU 2015 1849).
 
 142.311
 
-Migrazione
+O 1 sull’asilo
 
-4 La procedura di presa o ripresa in carico del richiedente l’asilo da parte dello Stato
-
-competente è retta dal regolamento (CE) 1560/200386.87
-Art. 29b88
+Art. 29b89
 
 Ripresa della procedura d’asilo conformemente alla competenza
 secondo Dublino
@@ -1064,9 +1118,9 @@ secondo Dublino
 
 1 La ripresa della procedura d’asilo è constatata in una decisione incidentale.
 2 Se un richiedente l’asilo è stato assegnato a un Cantone nel corso di una precedente
-
 procedura d’asilo, tale Cantone è competente anche in caso di ripresa della procedura d’asilo.
-Art. 29c89
+
+Art. 29c90
 
 Riconoscimento delle decisioni in materia di asilo e di
 allontanamento
@@ -1088,14 +1142,16 @@ reiterata che non contiene elementi nuovi.
 2 Le
 
 spese di esecuzione dell’allontanamento sono rimborsate conformemente
-all’articolo 7 della direttiva 2001/40/CE90 e alla decisione 2004/191/CE91. La SEM è
+all’articolo 7 della direttiva 2001/40/CE91 e alla decisione 2004/191/CE92. La SEM è
 l’organo di contatto ai sensi di detta decisione.
 
-86
+Sezione 4: Statuto del richiedente durante la procedura d’asilo
+(art. 42 cpv. 1 LAsi)
 
-87
-
-88
+Art. 3093
+1 Se il richiedente l’asilo è stato attribuito a un Cantone, l’autorità cantonale gli
+rilascia una carta di soggiorno N; essa ha una durata di validità limitata a un anno ed
+è rinnovabile. Negli altri casi il richiedente l’asilo riceve una conferma. La carta di
 
 89
 
@@ -1103,16 +1159,10 @@ l’organo di contatto ai sensi di detta decisione.
 
 91
 
-16
+92
 
-Regolamento (CE) 1560/2003 della Commissione, del 2 set. 2003, recante modalità di
-applicazione del regolamento (CE) 343/2003 del Consiglio che stabilisce i criteri e i meccanismi di determinazione dello Stato membro competente per l’esame di una domanda
-d’asilo presentata in uno degli Stati membri da un cittadino di un Paese terzo; GU L 222
-del 5.9.2003, pag. 3; modificato da ultimo dal regolamento (UE) 118/2014, GU L 39 del
-8.2.2014, pag. 1.
-Nuovo testo giusta il n. I 3 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in
-seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015
-(RU 2015 1849).
+93
+
 Introdotto dal n. I 3 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a
 innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015
 (RU 2015 1849).
@@ -1124,35 +1174,30 @@ GU L 149 del 2.6.2001, pag. 34.
 Decisione 2004/191/CE del Consiglio, del 23 feb. 2004, che definisce i criteri e le modalità pratiche per la compensazione degli squilibri finanziari risultanti dall’applicazione
 della direttiva 2001/40/CE del Consiglio relativa al riconoscimento reciproco delle decisioni di allontanamento dei cittadini di paesi terzi, versione della GU L 60 del 27.2.2004,
 pag. 55.
+Nuovo testo giusta l’all. n. 3 dell’O del 20 set. 2019, in vigore dal 1° nov. 2019
+(RU 2019 3041).
+
+17
 
 142.311
 
-O 1 sull’asilo
+Migrazione
 
-Sezione 4: Statuto del richiedente durante la procedura d’asilo
-(art. 42 cpv. 1 LAsi)
-
-Art. 3092
-1 Se il richiedente l’asilo è stato attribuito a un Cantone, l’autorità cantonale gli
-
-rilascia una carta di soggiorno N; essa ha una durata di validità limitata a un anno ed
-è rinnovabile. Negli altri casi il richiedente l’asilo riceve una conferma. La carta di
 soggiorno N e la conferma attestano unicamente il deposito della domanda d’asilo e
 valgono nei confronti di tutte le autorità federali e cantonali come documenti
 d’identità. Non autorizzano a varcare la frontiera.
 2 Dalla durata di validità della carta di soggiorno N non può essere desunto un diritto
-
 di residenza.
 3 La carta di soggiorno N è ritirata se la persona straniera deve lasciare o lascia la
 
 Svizzera o se le condizioni di residenza sono disciplinate dalla polizia degli stranieri.
 
 Sezione 5: Allontanamento
-Art. 3193
+Art. 3194
 Art. 32
 
 Astensione dalla pronuncia dell’allontanamento
-(art. 44 LAsi)94
+(art. 44 LAsi)95
 
 1 L’allontanamento dalla Svizzera non è deciso se il richiedente l’asilo:
 
@@ -1164,44 +1209,41 @@ b.
 
 è colpito da una decisione di estradizione; o
 
-c.95 è colpito da una decisione di espulsione secondo l’articolo 121 capoverso 2
-della Costituzione federale96 o l’articolo 68 LStrI97; o
-d.98 è colpito da una decisione di espulsione ai sensi dell’articolo 66a o 66abis del
-Codice penale99 oppure dell’articolo 49a o 49abis del Codice penale militare
-del 13 giugno 1927100 (espulsione giudiziaria) passata in giudicato.
+c.96 è colpito da una decisione di espulsione secondo l’articolo 121 capoverso 2
+della Costituzione federale97 o l’articolo 68 LStrI98; o
+d.99 è colpito da una decisione di espulsione ai sensi dell’articolo 66a o 66abis del
+Codice penale100 oppure dell’articolo 49a o 49abis del Codice penale militare
+del 13 giugno 1927101 (espulsione giudiziaria) passata in giudicato.
+2 Nei casi di cui al capoverso 1 lettere c e d, l’autorità cantonale può sentire il parere
+della SEM circa eventuali impedimenti all’esecuzione.102
 
-92
-
-Nuovo testo giusta l’all. n. 3 dell’O del 20 set. 2019, in vigore dal 1° nov. 2019
-(RU 2019 3041).
-93
-Abrogato dal n. I dell’O del 24 ott. 2007, con effetto dal 1° gen. 2008 (RU 2007 5577).
 94
-Nuovo testo giusta il n. I 4 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
 95
+
+Abrogato dal n. I dell’O del 24 ott. 2007, con effetto dal 1° gen. 2008 (RU 2007 5577).
 Nuovo testo giusta il n. I 4 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
 96
-RS 101
+Nuovo testo giusta il n. I 4 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
 97
-RS 142.20
+RS 101
 98
+RS 142.20
+99
 Introdotta dal n. I 4 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in
 vigore dal 1° mar. 2017 (RU 2017 563).
-99
-RS 311.0
-100 RS 321.0
+100 RS 311.0
+101 RS 321.0
+102 Introdotto dal n. I 4 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in
+vigore dal 1° mar. 2017 (RU 2017 563).
 
-17
+18
 
 142.311
 
-Migrazione
+O 1 sull’asilo
 
-2 Nei casi di cui al capoverso 1 lettere c e d, l’autorità cantonale può sentire il parere
-
-della SEM circa eventuali impedimenti all’esecuzione.101
-Art. 33102
-Art. 34103
+Art. 33103
+Art. 34104
 
 Designazione del Cantone d’esecuzione
 (art. 45 cpv. 1 lett. f e 46 cpv. 1bis LAsi)
@@ -1224,14 +1266,13 @@ comunica alla SEM l’entità e la durata della sua competenza.
 
 l’esecuzione dell’allontanamento in sostituzione del Cantone di ubicazione le spese
 di partenza conformemente agli articoli 54-61 dell’ordinanza 2 dell’11 agosto
-1999104 sull’asilo (OAsi 2), gli corrisponde la somma forfettaria per il soccorso
-d’emergenza conformemente all’articolo 28 OAsi 2 e l’importo forfettario conformemente all’articolo 15 dell’ordinanza dell’11 agosto 1999105 concernente
+1999105 sull’asilo (OAsi 2), gli corrisponde la somma forfettaria per il soccorso
+d’emergenza conformemente all’articolo 28 OAsi 2 e l’importo forfettario conformemente all’articolo 15 dell’ordinanza dell’11 agosto 1999106 concernente
 l’esecuzione dell’allontanamento e dell’espulsione di stranieri.
-5 Ai
-
-Cantoni designati quali competenti per l’esecuzione dell’allontanamento è
+5 Ai Cantoni designati quali competenti per l’esecuzione dell’allontanamento è
 concessa la deduzione di cui all’articolo 21 capoverso 5.
-Art. 34a106
+
+Art. 34a107
 
 Sostegno reciproco dei Cantoni
 (art. 45 cpv. 1 lett. f e 46 cpv. 1bis LAsi)
@@ -1241,31 +1282,24 @@ numero costantemente elevato di allontanamenti da eseguire, i Cantoni di una reg
 capoverso 5 siano cedute ai Cantoni che offrono il loro sostegno, i Cantoni della
 regione comunicano tempestivamente alla SEM l’entità e la durata della cessione.
 
-101
-102
 103
 104
-105
-106
 
-18
-
-Introdotto dal n. I 4 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in
-vigore dal 1° mar. 2017 (RU 2017 563).
 Abrogato dal n. I dell’O del 24 ott. 2007, con effetto dal 1° gen. 2008 (RU 2007 5577).
 Nuovo testo giusta il n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019
 (RU 2018 2857).
-RS 142.312
-RS 142.281
-Introdotto dal n. I 4 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria
+105 RS 142.312
+106 RS 142.281
+107 Introdotto dal n. I 4 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria
 (RU 2017 563). Nuovo testo giusta il n. I dell’O dell’8 giu. 2018, in vigore dal
 1° mar. 2019 (RU 2018 2857).
 
+19
+
 142.311
+Art. 34b108
 
-O 1 sull’asilo
-
-Art. 34b107
+Migrazione
 
 Comunicazione delle autorità cantonali
 
@@ -1273,7 +1307,7 @@ L’autorità cantonale comunica alla SEM, entro 14 giorni, l’esecuzione dell�
 non controllata o il disciplinamento delle condizioni di residenza.
 Art. 35
 
-Iscrizione nel sistema di ricerca informatizzato di polizia (RIPOL)108
+Iscrizione nel sistema di ricerca informatizzato di polizia (RIPOL)109
 (art. 47 LAsi)
 
 I Cantoni indirizzano le loro richieste di iscrizione nel sistema di ricerca della polizia
@@ -1294,7 +1328,7 @@ zioni che si applicano di norma agli stranieri.
 non ha soggiornato complessivamente per più di sei mesi all’estero. Con un’assenza
 più lunga il soggiorno è considerato ininterrotto solo se motivi cogenti giustificano
 l’assenza.
-Art. 37109
+Art. 37110
 
 Inclusione nella qualità di rifugiato
 (art. 17 cpv. 2 e 51 LAsi)
@@ -1303,26 +1337,26 @@ L’inclusione nella qualità di rifugiato di un coniuge, di un partner registra
 genitore giusta l’articolo 51 capoverso 1 della LAsi avviene soltanto se, in applicazione dell’articolo 5, è stato stabilito che la persona interessata non otterrebbe da
 sola la qualità di rifugiato giusta l’articolo 3 della LAsi.
 
-107
 108
+109
 
 Introdotto dal n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
 Nuovo testo giusta il n. I 5 dell’O del 15 ott. 2008 sugli adeguamenti alla LF sui
 sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008
 (RU 2008 4943).
-109 Nuovo testo giusta il n. I 3 dell’O del 15 nov. 2006 sugli adeguamenti nel settore
+110 Nuovo testo giusta il n. I 3 dell’O del 15 nov. 2006 sugli adeguamenti nel settore
 della migrazione in relazione alla L sull’unione domestica registrata, in vigore dal
 1° gen. 2007 (RU 2006 4869).
 
-19
+20
 
 142.311
 
-Migrazione
+O 1 sull’asilo
 
-Art. 38110
-Art. 39111
-Art. 40112
+Art. 38111
+Art. 39112
+Art. 40113
 
 Sezione 2: Statuto dei rifugiati
 Art. 41
@@ -1335,9 +1369,9 @@ Disciplinamento delle condizioni di residenza
 Cantone al quale la persona è stata assegnata come richiedente l’asilo dopo l’entrata
 in Svizzera. Se, durante la procedura d’asilo, la SEM ha assegnato la persona a un
 altro Cantone giusta l’articolo 22 capoverso 2, la competenza spetta a questo Cantone.
-2 …113
+2 …114
 
-Art. 42114
+Art. 42115
 
 Sezione 3: Fine dell’asilo
 (art. 64 LAsi)
@@ -1346,17 +1380,15 @@ Art. 43
 1 La fine dell’asilo è preminente alla revoca.
 2 Prima dell’esecuzione dell’espulsione o dell’espulsione giudiziaria, l’autorità can-
 
-tonale può sentire il parere della SEM circa eventuali impedimenti all’esecuzione.115
+tonale può sentire il parere della SEM circa eventuali impedimenti all’esecuzione.116
 
-110
 111
-
 112
+
 113
 114
 115
-
-20
+116
 
 Abrogato dal n. I dell’O del 13 dic. 2013, con effetto dal 1° feb. 2014 (RU 2013 5347).
 Abrogato dal n. I 1 dell’O dell’8 nov. 2006 concernente la modifica di ordinanze nel
@@ -1367,21 +1399,23 @@ Abrogato dal n. I dell’O del 24 ott. 2007, con effetto dal 1° gen. 2008 (RU 2
 Abrogato dal n. I dell’O dell’8 giu. 2018, con effetto dal 1° mar. 2019 (RU 2018 2857).
 Nuovo testo giusta il n. I 4 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
 
+21
+
 142.311
 
-O 1 sull’asilo
+Migrazione
 
 Capitolo 4:
 Protezione provvisoria a persone bisognose di protezione
 Sezione 1: Procedura
 (art. 72 LAsi)
 
-Art. 44116
+Art. 44117
 Le persone entrate in Svizzera a cui è stata garantita la protezione provvisoria secondo l’articolo 68 capoverso 1 o l’articolo 69 capoverso 2 della LAsi sono attribuite ai Cantoni conformemente all’articolo 21 capoversi 2-6. La ripartizione avviene
 separatamente da quella dei richiedenti l’asilo. La ripartizione e un’eventuale domanda di cambiamento di Cantone sono disciplinate per analogia dall’articolo 22.
 
 Sezione 2: Statuto
-Art. 45117
+Art. 45118
 
 Documento d’identità
 (art. 74 LAsi)
@@ -1404,28 +1438,27 @@ Permesso di dimora
 
 1 Le persone bisognose di protezione con un permesso di dimora giusta l’articolo 33
 
-LStrI118 ricevono un permesso B della durata massima di un anno. Il Cantone di
-dimora lo proroga, di volta in volta, al massimo di un anno, fatto salvo il capoverso 2.119
+LStrI119 ricevono un permesso B della durata massima di un anno. Il Cantone di
+dimora lo proroga, di volta in volta, al massimo di un anno, fatto salvo il capoverso 2.120
 2 Il permesso di dimora vale finché sussiste la protezione provvisoria. Esso scade nel
-
 momento stabilito dal Consiglio federale per l’abrogazione della protezione provvisoria.
 
-116
+117
 
 Nuovo testo giusta il n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019
 (RU 2018 2857).
-117 Nuovo testo giusta l’all. n. 3 dell’O del 20 set. 2019, in vigore dal 1° nov. 2019
+118 Nuovo testo giusta l’all. n. 3 dell’O del 20 set. 2019, in vigore dal 1° nov. 2019
 (RU 2019 3041).
-118 RS 142.20
-119 Nuovo testo giusta il n. I 3 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in
+119 RS 142.20
+120 Nuovo testo giusta il n. I 3 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in
 seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015
 (RU 2015 1849).
 
-21
+22
 
 142.311
 
-Migrazione
+O 1 sull’asilo
 
 3 L’ulteriore dimora dello straniero sino all’esecuzione dell’allontanamento è retta
 
@@ -1442,7 +1475,7 @@ Art. 48
 
 Garanzia del diritto di essere sentito in caso di abrogazione
 della protezione provvisoria
-(art. 76 cpv. 2 LAsi)120
+(art. 76 cpv. 2 LAsi)121
 
 La garanzia del diritto di essere sentito è esercitata di regola in forma scritta.
 Art. 49
@@ -1471,23 +1504,23 @@ Rinuncia all'audizione in caso di revoca della protezione provvisoria
 (art. 78 cpv. 4 LAsi)
 
 Se lo straniero è già stato sentito prima della concessione della protezione provvisoria secondo l’articolo 29 della LAsi, gli viene concesso, invece di un’altra audizione,
-il diritto di essere sentito. Tale diritto è esercitato di regola in forma scritta.121
+il diritto di essere sentito. Tale diritto è esercitato di regola in forma scritta.122
 
-120
+121
 
 Nuovo testo giusta il n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019
 (RU 2018 2857).
-121 Nuovo testo giusta il n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019
+122 Nuovo testo giusta il n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019
 (RU 2018 2857).
 
-22
+23
 
 142.311
 
-O 1 sull’asilo
+Migrazione
 
-Capitolo 5: Tutela giurisdizionale e procedura di ricorso122
-Sezione 1:123 Principi della tutela giurisdizionale
+Capitolo 5: Tutela giurisdizionale e procedura di ricorso123
+Sezione 1:124 Principi della tutela giurisdizionale
 Art. 52a
 
 Accesso e qualità
@@ -1508,7 +1541,7 @@ l’espletamento delle procedure d’asilo.
 
 giuridici, la qualità della consulenza e della rappresentanza legale deve essere garantita in particolare mediante un coordinamento adeguato.
 
-Sezione 2:124
+Sezione 2:125
 Tutela giurisdizionale all’aeroporto e nei centri della Confederazione
 Art. 52b
 
@@ -1535,18 +1568,18 @@ quanto privo di possibilità di successo. Tale comunicazione avviene quanto prim
 dopo la notifica della decisione negativa sull’asilo.
 6 Oltre ai compiti di cui all’articolo 102k capoverso 1 lettere a–f LAsi, la rappresentanza legale all’aeroporto svolge segnatamente i compiti seguenti:
 
-122
+123
 
 Originario avanti art. 53. Nuovo testo giusta il n. I dell’O dell’8 giu. 2018, in vigore dal
 1° mar. 2019 (RU 2018 2857).
-123 Introdotta dal n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
 124 Introdotta dal n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+125 Introdotta dal n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
 
-23
+24
 
 142.311
 
-Migrazione
+O 1 sull’asilo
 
 a.
 
@@ -1580,7 +1613,6 @@ Parere in merito alla bozza di decisione negativa sull’asilo
 (art. 22 cpv. 3bis, 102j cpv. 3 e 102k cpv. 1 lett. c LAsi)
 
 1 Il termine d’inoltro del parere in merito alla bozza di decisione negativa sull’asilo
-
 scade il giorno lavorativo seguente il giorno in cui la bozza è stata consegnata al
 fornitore di prestazioni, alla medesima ora.
 2 Nella procedura celere e nella procedura all’aeroporto le decisioni della SEM di cui
@@ -1596,13 +1628,13 @@ Se non intende interporre ricorso in quanto privo di possibilità di successo, i
 richiedente l’asilo in merito alle ulteriori possibilità di consulenza e rappresentanza
 legale.
 
-24
+25
 
 142.311
 
-O 1 sull’asilo
+Migrazione
 
-Sezione 3:125
+Sezione 3:126
 Tutela giurisdizionale nella procedura ampliata dopo l’attribuzione
 ai Cantoni
 Art. 52f
@@ -1633,12 +1665,10 @@ b.
 il fornitore di prestazioni vi acconsente; può rifiutare il suo consenso segnatamente se non dispone di personale sufficiente.
 
 4 Il fornitore di prestazioni comunica alla SEM, al più tardi al momento dell’uscita
-
 dai centri della Confederazione o dall’aeroporto, se la rappresentanza legale assegnata nel centro sarà disponibile anche nella procedura ampliata.
-5 Se rinuncia alla rappresentanza legale assegnatagli, il richiedente l’asilo può rivol-
-
-gersi al consultorio giuridico autorizzato del Cantone d’attribuzione per la consulenza e la rappresentanza legale nelle fasi della procedura di prima istanza rilevanti per
+5 Se rinuncia alla rappresentanza legale assegnatagli, il richiedente l’asilo può rivolgersi al consultorio giuridico autorizzato del Cantone d’attribuzione per la consulenza e la rappresentanza legale nelle fasi della procedura di prima istanza rilevanti per
 la decisione.
+
 Art. 52g
 
 Informazione sullo stato della procedura, le date e la decisione
@@ -1660,15 +1690,15 @@ la decisione di prima istanza sull’asilo.
 
 2 In mancanza del consenso di cui al capoverso 1, il consultorio giuridico competen-
 
-te può rinunciare alla propria attività se il richiedente l’asilo non gli comunica tem125
+te può rinunciare alla propria attività se il richiedente l’asilo non gli comunica tem126
+
+26
 
 Introdotta dal n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
 
-25
-
 142.311
 
-Migrazione
+O 1 sull’asilo
 
 pestivamente le date delle fasi procedurali di prima istanza rilevanti per la decisione
 notificategli dalla SEM.
@@ -1684,6 +1714,7 @@ Comunicazione tempestiva delle date delle audizioni e
 della concessione del diritto di essere sentiti oralmente
 
 1 La SEM comunica tempestivamente al fornitore di prestazioni della rappresentanza
+
 legale assegnata oppure, ai sensi dell’articolo 52g capoverso 1 lettera a, al consultorio giuridico competente, le date delle audizioni e della concessione del diritto di
 essere sentiti oralmente. Il fornitore di prestazioni della rappresentanza legale assegnata o il consultorio giuridico competente ne informa senza indugio la persona
 incaricata della consulenza e della rappresentanza.
@@ -1706,9 +1737,8 @@ anche in caso di fluttuazioni del numero di domande d’asilo. Per ottenere
 l’autorizzazione sono necessarie conoscenze, in particolare per quanto riguarda il
 diritto in materia d’asilo e il diritto procedurale, ed esperienza nella consulenza e
 nella rappresentanza giuridica di richiedenti l’asilo in Svizzera.
-3 Nel quadro della valutazione delle condizioni di cui al capoverso 2, la SEM consi-
+3 Nel quadro della valutazione delle condizioni di cui al capoverso 2, la SEM considera in particolare:
 
-dera in particolare:
 a.
 
 la quota di rappresentanti titolari di un diploma universitario in diritto o di
@@ -1725,20 +1755,19 @@ la garanzia della qualità mediante uno scambio d’informazioni regolare a live
 4 Al consultorio giuridico è corrisposta un’indennità secondo l’articolo 102l capo-
 
 verso 2 LAsi stabilita dalla SEM in un accordo con il consultorio autorizzato.
-26
+27
 
 142.311
-
-O 1 sull’asilo
-
 Art. 52k
+
+Migrazione
 
 Scambio d’informazioni
 
 I consultori giuridici e la SEM si scambiano regolarmente informazioni, in particolare per coordinare i compiti e garantire la qualità.
 
-Sezione 4: Procedura di ricorso a livello federale126
-Art. 53127
+Sezione 4: Procedura di ricorso a livello federale127
+Art. 53128
 
 Requisiti per il gratuito patrocinio nella procedura di ricorso
 (art. 102m cpv. 3 LAsi)
@@ -1762,7 +1791,7 @@ d.
 
 forniscono da almeno un anno consulenza e rappresentanza legale a richiedenti l’asilo come attività professionale principale.
 
-Art. 53a128
+Art. 53a129
 
 Inizio del termine di ricorso in caso di decisioni nei confronti di
 richiedenti l’asilo minorenni non accompagnati
@@ -1777,7 +1806,7 @@ Art. 54
 
 Abrogazione del diritto previgente
 
-È abrogata l’ordinanza 1 del 22 maggio 1991129 sull’asilo.
+È abrogata l’ordinanza 1 del 22 maggio 1991130 sull’asilo.
 Art. 55
 
 Disposizione transitoria
@@ -1785,54 +1814,54 @@ Disposizione transitoria
 Fino all’entrata in vigore dell’articolo 21 è applicabile per questa disposizione il
 diritto vigente.
 
-126
 127
+128
 
 Introdotta dal n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
 Nuovo testo giusta il n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019
 (RU 2018 2857).
-128 Introdotto dal n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+129 Introdotto dal n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
 (RU 2007 5577).
-129 [RU 1991 1138, 1992 1618, 1995 5043, 1997 2775]
+130 [RU 1991 1138, 1992 1618, 1995 5043, 1997 2775]
 
-27
+28
 
 142.311
-Art. 55bis 130
 
-Migrazione
+O 1 sull’asilo
+
+Art. 55bis 131
 
 Disposizione transitoria della modifica del 4 settembre 2013
 
 A tutte le domande d’asilo presentate presso una rappresentanza svizzera all’estero
 prima del 29 settembre 2012 si applica l’articolo 10 nel tenore del 12 dicembre
-2008131.
-Art. 55ter132
+2008132.
+Art. 55ter133
 
 Disposizione transitoria della modifica del 20 settembre 2019
 
 In deroga all’articolo 30 capoverso 1, le carte di soggiorno N rilasciate entro il
 30 giugno 2021 hanno una durata di validità massima di sei mesi.
-Art. 56133
+Art. 56134
 
-Entrata in vigore e durata di validità134
+Entrata in vigore e durata di validità135
 
 1 La presente ordinanza entra in vigore, eccettuato l’articolo 21, il 1° ottobre 1999.
 2 L’articolo 21 entra in vigore il 1° gennaio 2000.
-3 La durata di validità dei seguenti articoli, limitata al 28 settembre 2015135 secondo
+3 La durata di validità dei seguenti articoli, limitata al 28 settembre 2015136 secondo
 
 il diritto anteriore, è prorogata sino al 28 settembre 2019: articoli 7a capoversi 2 e 3,
-12 capoverso 2, 16b, 16c, 17, 18, 19 capoverso 1, 21 capoverso 3, 23 e 55bis. 136
+12 capoverso 2, 16b, 16c, 17, 18, 19 capoverso 1, 21 capoverso 3, 23 e 55bis. 137
 4 L’abrogazione degli articoli 9, 10 e 21 capoverso 2, valida sino al 28 settembre
 
-2015 secondo il diritto anteriore, è prorogata sino al 28 settembre 2019. 137
+2015 secondo il diritto anteriore, è prorogata sino al 28 settembre 2019. 138
 
-Disposizione finale della modifica del 13 dicembre 1999138
+Disposizione finale della modifica del 13 dicembre 1999139
 Nel 2000 il 5,4 per cento e l’8,6 per cento dei richiedenti l’asilo registrati nei centri
-della Confederazione139 o negli aeroporti svizzeri sono assegnati rispettivamente al
+della Confederazione140 o negli aeroporti svizzeri sono assegnati rispettivamente al
 Cantone di Ginevra e al Cantone di Vaud.
 
-130
 131
 132
 133
@@ -1842,8 +1871,7 @@ Cantone di Ginevra e al Cantone di Vaud.
 137
 138
 139
-
-28
+140
 
 Introdotto dal n. I dell’O del 4 set. 2013 (RU 2013 3065). Nuovo testo giusta il n. I dell’O
 dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
@@ -1861,43 +1889,48 @@ RU 2000 64
 Nuova espr. giusta il n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019
 (RU 2018 2857).
 
-O 1 sull’asilo
+29
 
 142.311
-Allegato 1140
+
+Migrazione
+
+Allegato 1141
 (art. 1 cpv. 2)
 
 Accordi di associazione alla normativa di Dublino
 Gli Accordi di associazione alla normativa di Dublino comprendono gli accordi
 seguenti:
 
-140
 141
 142
 143
 144
+145
+
+30
 
 a.
 
-Accordo del 26 ottobre 2004141 tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare
+Accordo del 26 ottobre 2004142 tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare
 lo Stato competente per l’esame di una domanda di asilo introdotta in uno
 degli Stati membri o in Svizzera (AAD);
 
 b.
 
-Accordo del 17 dicembre 2004142 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
+Accordo del 17 dicembre 2004143 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
 sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
 
 c.
 
-Protocollo del 28 febbraio 2008143 tra la Confederazione Svizzera, Comunità
+Protocollo del 28 febbraio 2008144 tra la Confederazione Svizzera, Comunità
 europea e il Principato del Liechtenstein dell’accordo tra la Confederazione
 Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l’esame di una domanda di
 asilo introdotta in uno degli stati membri o in Svizzera;
 
 d.
 
-Protocollo del 28 febbraio 2008144 tra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del
+Protocollo del 28 febbraio 2008145 tra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del
 Liechtenstein all’accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo
 stato competente per l’esame di una domanda di asilo introdotta in uno degli
 stati membri o in Svizzera.
@@ -1909,13 +1942,11 @@ RS 0.362.32
 RS 0.142.393.141
 RS 0.142.395.141
 
-29
-
 142.311
 
-Migrazione
+O 1 sull’asilo
 
-Allegato 2145
+Allegato 2146
 (art. 2)
 
 Stati d’origine o di provenienza sicuri da persecuzioni
@@ -1947,9 +1978,7 @@ Lituania
 Lussemburgo
 Macedonia del Nord
 
-145
-
-30
+146
 
 Malta
 Moldova (Transnistria esclusa)
@@ -1973,11 +2002,13 @@ Ungheria
 Introdotto dal n. II dell’O del 12 giu. 2015 (RU 2015 1873). Nuovo testo giusta il n. I
 dell’O del DFGP del 28 ago. 2019, in vigore dal 1° ott. 2019 (RU 2019 2813).
 
+31
+
 142.311
 
-O 1 sull’asilo
+Migrazione
 
-Allegato 3146
+Allegato 3147
 (art. 21 cpv. 3)
 
 Chiave di riparto per l’attribuzione proporzionale alla
@@ -1998,7 +2029,9 @@ Soletta
 Basilea Città
 Basilea Campagna
 
-146
+147
+
+32
 
 17,8
 12,1
@@ -2046,11 +2079,3 @@ Giura
 
 Introdotto dal n. II dell’O dell’8 giu. 2018 (RU 2018 2857). Nuovo testo giusta il n. I
 dell’O del DFGP del 19 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4099).
-
-31
-
-142.311
-
-32
-
-Migrazione
