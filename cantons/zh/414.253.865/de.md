@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.865"
 title: "Studienordnung für den Masterstudiengang Accounting and Controlling an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2019-02-01"
-source: "https://www.lexfind.ch/tolv/134225/de"
+version: "2020-04-01"
+source: "https://www.lexfind.ch/tolv/185643/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24015"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ werden zum Studium zugelassen:
 a. Bachelorabschluss in Business Administration im Umfang von
 180 ECTS-Credits, wovon mindestens 12 ECTS-Credits aus den
 Themenbereichen Accounting and Controlling stammen müssen,
-1. 4. 19 - 104
+1. 4. 20 - 108
 
 1
 
@@ -71,9 +71,9 @@ Abweisung an
 einer anderen
 Hochschule
 
-§ 6 a.4 Personen, die an einer anderen Hochschule in einem inhaltlich entsprechenden Masterstudiengang endgültig abgewiesen wurden,
-wird die Zulassung zum Studium verweigert. Die Entscheidung liegt
-bei der Studienleitung.
+§ 6 a.9 Personen, die an einer anderen Hochschule in einem inhaltlich entsprechenden Masterstudiengang endgültig abgewiesen wurden,
+wird die Zulassung zum Studium verweigert. Die Entscheidung liegt bei
+der Studiengangleitung.
 
 C. Module
 Modulsprachen
@@ -109,9 +109,9 @@ die Note 4,00 vergeben werden.6
 Leistungsnachweisen, insbesondere von Masterarbeiten und Praxis- und Experten
 projekten, herangezogen werden.6
 2 Expertinnen und Experten haben bei der Bewertung eine beratende Funktion.
-§ 11.6 Wer ein Modul nicht besteht, muss alle nicht bestandenen Wiederholung
-Leistungsnachweise des Moduls wiederholen. Die Studienleitung legt von Modulen
-Termine und Modalitäten fest.
+§ 11.9 Wer ein Modul nicht besteht, muss alle nicht bestandenen Wiederholung
+Leistungsnachweise des Moduls wiederholen. Die Studiengangleitung von Modulen
+legt Termine und Modalitäten fest.
 
 E. Studienabschluss und Masterdiplom
 § 12. Das Masterstudium wird mit dem Titel «Master of Science Titel
@@ -123,15 +123,35 @@ b. 90 ECTS-Credits6 erreicht sind.
 Abschluss des
 Studiums
 
-§ 14. Die Abschlussnote errechnet sich aus dem Durchschnitt sämt- Abschlussnote
-licher Modulnoten. Die Modulnoten werden nach ECTS-Credits6 gewichtet.
+§ 14.9 Die Abschlussnote errechnet sich aus dem Durchschnitt der Abschlussnote
+Noten der promotionsrelevanten Module. Die Modulnoten werden nach
+ECTS-Credits gewichtet.
+§ 15.8 1 Werden mehr Wahlpflichtmodule als nötig belegt, so gel- Überzählige
+ECTS-Credits
+ten die überzähligen Wahlpflichtmodule als Wahlmodule.
+aus Wahlpflicht2 Die Studienleitung regelt,
+modulen
+a. ob die Belegung von überzähligen Wahlpflichtmodulen möglich ist,
+b. wie die Studierenden bei der Wahl der Module bestimmen, welche
+Wahlpflichtmodule überzählig sind.
+3 Die überzähligen Wahlpflichtmodule werden nicht für die Berechnung der Abschlussnote herangezogen.
 
 1
 
 OS 71, 125; Begründung siehe ABl 2016-02-26. Vom Fachhochschulrat genehmigt am 9. Februar 2016.
 2 Inkrafttreten: 1. Mai 2016.
 3 LS 414.252.3.
-4 Eingefügt durch B vom 3. November 2016 (OS 72, 122; ABl 2017-01-13). In
+1. 4. 20 - 108
+
+3
+
+414.253.865
+
+4
+
+Accounting and Controlling an der ZHAW
+
+Eingefügt durch B vom 3. November 2016 (OS 72, 122; ABl 2017-01-13). In
 Kraft seit 1. April 2017.
 5 Fassung gemäss B vom 3. November 2016 (OS 72, 122; ABl 2017-01-13). In
 Kraft seit 1. April 2017.
@@ -139,13 +159,16 @@ Kraft seit 1. April 2017.
 seit 1. Februar 2019.
 7 Aufgehoben durch B vom 23. August 2018 (OS 74, 40; ABl 2018-12-07). In Kraft
 seit 1. Februar 2019.
-1. 4. 19 - 104
+8 Eingefügt durch B vom 22. August 2019 (OS 75, 53; ABl 2019-11-01). In Kraft
+seit 1. April 2020.
+9 Fassung gemäss B vom 22. August 2019 (OS 75, 53; ABl 2019-11-01). In Kraft
+seit 1. April 2020.
 
-3
-
-414.253.865
+4
 
 Accounting and Controlling an der ZHAW
+
+414.253.865
 
 Anhang
 zur Studienordnung für den Masterstudiengang Accounting
@@ -160,4 +183,6 @@ Postfach
 8400 Winterthur
 bezogen oder unter www.zhaw.ch eingesehen werden.
 
-4
+1. 4. 20 - 108
+
+5
