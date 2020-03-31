@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "805.60"
 title: "Règlement d'exécution de la législation fédérale sur la protection contre les substances et les préparations dangereuses"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/63510/fr"
+version: "2020-04-01"
+source: "https://www.lexfind.ch/tolv/188096/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12106"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ de la législation fédérale sur la protection contre
 les substances et les préparations dangereuses (RChim)
 
 Etat au
-er
-1 août 2013
+1er avril 2020
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la protection contre les substances et les préparations
@@ -59,41 +58,29 @@ l’exécution de la législation fédérale sur les produits chimiques.
 
 Il agit par son service de l'énergie et de l'environnement (SENE).
 
-o
-
-FO 2008 N 14
-1)
-RS 813.1
-2)
-RS 813.11
-3)
-RS 813.12
-4)
-RS 814.01
-5)
-RS 814.81
-6)
-RS 910.1
-7)
-RS 916.161
-8)
-RSN 152.100
-9)
-Teneur selon A du 22 février 2010 (FO 2010 N° 8). Dans tout le texte, la désignation du
+FO 2008 No 14
+1) RS 813.1
+2) RS 813.11
+3) RS 813.12
+4) RS 814.01
+5) RS 814.81
+6) RS 910.1
+7) RS 916.161
+8) RSN 152.100
+9) Teneur selon A du 22 février 2010 (FO 2010 N° 8). Dans tout le texte, la désignation du
 département a été adaptée en application de l'article 12 de l'A fixant les attributions et
 l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N°
-er
-31), avec effet au 1 août 2013.
+31), avec effet au 1er août 2013.
 
 1
 
 805.60
-3
-
 Pour le contrôle des dispositions relatives à l’application des produits
 phytosanitaires et d’engrais en forêt, ainsi que des produits pour la
 conservation du bois, il agit par son service de la faune, des forêts et de la
 nature (SFFN), section des forêts.
+3
+
 4
 
 Le DDTE fixe, par voie de directives, pour les routes, les chemins et les
@@ -117,51 +104,47 @@ Coordination
 
 Art. 411) 1Le SENE est l’organe cantonal de coordination, y compris dans les
 rapports entre le canton et la Confédération.
-2
-
 Les autorités d’exécution échangent toute information nécessaire à
 l’accomplissement de leurs tâches et collaborent afin de garantir une exécution
 optimale du présent règlement.
+2
+
 3
 
 Le DDTE et le DEAS peuvent émettre des directives.
 
 Emoluments
 
-Art. 5 1Les autorisations, les mesures de contrôle et les prestations spéciales
-découlant de la législation fédérale sur les produits chimiques et du présent
-règlement donnent lieu à la perception d’émoluments d’un montant compris
-entre 10 et 500 francs.
-2
-
-Le montant de l’émolument est calculé en fonction du temps consacré et de
+Art. 512) 1Les autorisations, les mesures de contrôle et les prestations
+spéciales découlant de la législation fédérale sur les produits chimiques et du
+présent règlement donnent lieu à la perception d’émoluments d’un montant
+compris entre 10 et 500 francs.
+Le montant de l’émolument est calculé en fonction du temps consacré,
+conformément à l’arrêté relatif au tarif horaire des émoluments et de
 l’importance du dossier.
-3
+2
 
 Le montant de l’émolument peut être augmenté jusqu’au double lorsque
 l’intervention de l’autorité se heurte à des difficultés considérables ou nécessite
 un travail particulièrement important.
+3
+
 Recours
 
-Art. 612) Les décisions des services et offices peuvent faire l’objet d’un
+Art. 613) Les décisions des services et offices peuvent faire l’objet d’un
 recours hiérarchique au département et les décisions de ce dernier au Tribunal
 cantonal conformément à la loi sur l’organisation du Conseil d’Etat et de
 l’administration cantonale (LCE), du 22 mars 1983, et à la loi sur la procédure
-et la juridiction administratives (LPJA), du 27 juin 197913).
-
+et la juridiction administratives (LPJA), du 27 juin 197914).
 10)
 
 Nouvelle teneur en application de l'article 12 de l'A fixant les attributions et l'organisation des
 départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au
-er
-1 août 2013.
-11)
-Teneur selon A du 22 février 2010 (FO 2010 N° 8)
-12)
-er
-Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
-13)
-RSN 152.130
+1er août 2013.
+11) Teneur selon A du 22 février 2010 (FO 2010 N° 8)
+12) Teneur selon A du 1er avril 2020 (FO 2020 N° 14) avec effet au 1 er avril 2020
+13) Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1er janvier 2011
+14) RSN 152.130
 
 2
 
