@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "144.12"
 title: "Dienstordnung der Bau- und Umweltschutzdirektion"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/183086/de"
+version: "2020-04-01"
+source: "https://www.lexfind.ch/tolv/185541/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3136"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Dienstordnung
 der Bau- und Umweltschutzdirektion
-Vom 23. Oktober 2018 (Stand 1. Januar 2019)
+Vom 23. Oktober 2018 (Stand 1. April 2020)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 20 Abs. 4 und § 24 des Gesetzes vom 28. September 20171)
@@ -202,13 +202,13 @@ GS 2018.067
 
 5
 e.
-f.
+f. *
 g.
 h.
 i.
 
 Abteilung Informatik;
-Abteilung öffentlicher Verkehr;
+…
 Zentrale Beschaffungsstelle;
 Sekretariat der Direktionsvorsteherin oder des Direktionsvorstehers;
 administrativ zugeordnetes Aktuariat der Baurekurskommission.
@@ -260,11 +260,9 @@ g.
 die Beschaffung, Wartung, Weiterentwicklung und Projektierung der direktionsinternen Fachapplikationen, soweit dies nicht von der Zentralen
 Informatik der Finanz- und Kirchendirektion wahrgenommen wird, die
 Kundenvertretung gegenüber der Zentralen Informatik, die Verantwortlichkeit für die Verfügbarkeit und die Qualitätssicherung der Geobasisdaten in der Direktion und deren Einspielung ins kantonale GeoDataWarehouse;
+*
 h.
-die Bearbeitung sämtlicher kantonaler Aufgaben im Bereich des öffentlichen Verkehrs und zu dessen Förderung mit dem Ziel, die Erschliessung
-des Kantonsgebiets und den Anschluss an ausserkantonales Territorium
-mit einem attraktiven öffentlichen Verkehrsmittel zu sichern und eine umweltgerechte, volkswirtschaftlich optimale Verkehrsordnung anzustreben;
-vorbehalten sind sämtliche baulichen Aufgaben im Bereich des öffentlichen Verkehrs;
+…
 i.
 umfassende Beratung, Unterstützung und Mitwirkung in allen Phasen des
 Beschaffungsprozesses der Direktion sowie der anderen Direktionen der
@@ -292,6 +290,10 @@ weiteres, für eine breitere Öffentlichkeit bestimmtes Informationsmaterial
 und abgesprochen werden; Medienkontakte sind der Abteilung Kommunikation unverzüglich zu melden;
 b.
 direktionsexterne Juristinnen oder Juristen nur mit vorgängiger Zustimmung der Abteilung Recht konsultiert werden dürfen;
+c.
+der gesamte Vollzug der Finanzhaushaltsgesetzgebung ausschliesslich
+mit vorgängiger Zustimmung der Abteilung Wirtschaft und Finanzen abzuwickeln ist und diese das Rechnungswesen mit Kreditoren-, Debitorenrechnung und Anlagebuchhaltung der gesamten Direktion führt sowie
+Weisungen betreffend Controlling und Reporting erteilen kann;
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -301,11 +303,8 @@ GS 2018.067
 
 144.12
 
-c.
+d.
 
-der gesamte Vollzug der Finanzhaushaltsgesetzgebung ausschliesslich
-mit vorgängiger Zustimmung der Abteilung Wirtschaft und Finanzen abzuwickeln ist und diese das Rechnungswesen mit Kreditoren-, Debitorenrechnung und Anlagebuchhaltung der gesamten Direktion führt sowie
-Weisungen betreffend Controlling und Reporting erteilen kann;
 für die gesamte Direktion sämtliche Neu- und Wiederbesetzungen, die
 Stellenausschreibungen sowie die Anstellungen von Mitarbeiterinnen und
 Mitarbeitern, die Funktionsänderungen, die Personalentscheide, die Personalentwicklung, die Berufsbildung und die Personalplanung über die
@@ -319,8 +318,6 @@ von der Direktion gewährt;
 die zentrale Beschaffung der notwendigen Infrastruktur und die Festlegung der Schnittstellen und Verantwortlichkeiten in der Zusammenarbeit
 und Umsetzung von Beschaffungsverfahren mit den ausschreibenden
 Stellen und den Beauftragten durch die Zentrale Beschaffungsstelle erfolgt.
-
-d.
 
 e.
 
@@ -340,6 +337,11 @@ b.
 Technik (Verfahrenstechnik, Projektierung und Bauausführung);
 c.
 Zentrale Dienste.
+§ 14
+Aufgaben
+1
+Das Amt für Industrielle Betriebe erfüllt die betrieblichen Aufgaben, die der Direktion auf den Gebieten Planung, Bau, Betrieb und Unterhalt von Abwasser-,
+Wasser-, Energie- und Abfallanlagen zugewiesen sind.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -349,12 +351,8 @@ GS 2018.067
 
 144.12
 
-§ 14
-Aufgaben
-1
-Das Amt für Industrielle Betriebe erfüllt die betrieblichen Aufgaben, die der Direktion auf den Gebieten Planung, Bau, Betrieb und Unterhalt von Abwasser-,
-Wasser-, Energie- und Abfallanlagen zugewiesen sind.
 2
+
 Die Aufgaben des Amts für Industrielle Betriebe umfassen namentlich:
 a.
 Planung, Bau, Betrieb und Erhaltung der kantonalen Abwasser-, Energieund Abfallanlagen im Rahmen der gesetzlichen Bestimmungen, der Vorgaben der Direktion und der Aufsichtsbehörde;
@@ -394,6 +392,11 @@ d.
 Ortsplanung;
 e.
 Kantonale Denkmalpflege;
+*
+f.
+Lärmschutz;
+g. * Abteilung öffentlicher Verkehr.
+
 1) SGS 149.5
 
 * Änderungstabellen am Schluss des Erlasses
@@ -404,17 +407,14 @@ GS 2018.067
 
 144.12
 
-f.
-
-Lärmschutz.
-Die funktionalen Einheiten sind zugleich die Fachstellen im Sinne der Bundesgesetzgebung über die Raumplanung, die Fuss- und Wanderwege, den
-Natur- und Heimatschutz bezüglich Denkmalpflege sowie den Lärmschutz.
 3
 
+Die funktionalen Einheiten sind zugleich die Fachstellen im Sinne der Bundesgesetzgebung über die Raumplanung, die Fuss- und Wanderwege, den
+Natur- und Heimatschutz bezüglich Denkmalpflege sowie den Lärmschutz.
 § 16
 Aufgaben
 1
-Das Amt für Raumplanung erfüllt die Aufgaben, die der Direktion auf den Gebieten der Raumplanung, der Denkmal-, Ortsbildpflege sowie des Lärmschutzes zugewiesen sind.
+Das Amt für Raumplanung erfüllt die Aufgaben, die der Direktion auf den Gebieten der Raumplanung, des öffentlichen Verkehrs, der Denkmal-, Ortsbildpflege sowie des Lärmschutzes zugewiesen sind. *
 2
 Der Fachbereich des Amts für Raumplanung als Dienstleistungsbetrieb umfasst namentlich folgende Aufgaben:
 a.
@@ -435,10 +435,9 @@ Behandlung weiterer raumplanerischer Aufgaben im Interesse oder Auftrag der Geme
 e.
 Vorbereitung und Vollzug von Massnahmen zum Schutz und zur Pflege
 von Kulturdenkmälern sowie zur Erhaltung und Förderung von Ortsbildern;
-f.
-Behandlung von Lärmschutzaufgaben einschliesslich messtechnische Ermittlungen sowie Einsprachen- und Beschwerdenbehandlungen in den
+f. * Behandlung von Lärmschutzaufgaben einschliesslich messtechnische Ermittlungen sowie Einsprachen- und Beschwerdenbehandlungen in den
 Bereichen Strassenverkehrslärm, Eisenbahn- und Fluglärm, Industrieund Gewerbelärm, Schiesslärm, Erschütterungen sowie Lärmarten ohne
-Grenzwerte und Veranstaltungslärm (inkl. Laser).
+Grenzwerte und Veranstaltungslärm (inkl. Laser);
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -448,8 +447,13 @@ GS 2018.067
 
 144.12
 
-3
+g. *
 
+die Bearbeitung sämtlicher kantonaler Aufgaben im Bereich des öffentlichen Verkehrs und zu dessen Förderung mit dem Ziel, die Erschliessung
+des Kantonsgebiets und den Anschluss an ausserkantonales Territorium
+mit einem attraktiven öffentlichen Verkehrsmittel zu sichern und eine umweltgerechte, volkswirtschaftlich optimale Verkehrsordnung anzustreben;
+vorbehalten sind sämtliche baulichen Aufgaben im Bereich des öffentlichen Verkehrs.
+3
 Der Fachbereich des Amts für Raumplanung als Kompetenzzentrum umfasst
 namentlich folgende Aufgaben:
 a.
@@ -487,16 +491,16 @@ d.
 Ressort Altlasten und Nachhaltige Entwicklung;
 e.
 Ressort Ressourcenwirtschaft und Anlagen;
-f.
-Ressort Störfallvorsorge und Chemikalien.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2018.067
 
-11
-
 144.12
+
+11
+f.
+
+Ressort Störfallvorsorge und Chemikalien.
 
 § 18
 Aufgaben
@@ -545,7 +549,6 @@ Aufgaben
 Das Bauinspektorat besorgt die Aufgaben, die der Direktion auf den Gebieten
 des Baubewilligungsverfahrens, der Bauinspektion und des Baupolizeiwesens
 zugewiesen sind.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2018.067
@@ -820,6 +823,76 @@ Erstfassung
 
 GS 2018.067
 
+18.02.2020
+
+01.04.2020
+
+§ 10 Abs. 2, lit. f.
+
+aufgehoben
+
+GS 2020.017
+
+18.02.2020
+
+01.04.2020
+
+§ 11 Abs. 2, lit. h.
+
+aufgehoben
+
+GS 2020.017
+
+18.02.2020
+
+01.04.2020
+
+§ 15 Abs. 2, lit. f.
+
+geändert
+
+GS 2020.017
+
+18.02.2020
+
+01.04.2020
+
+§ 15 Abs. 2, lit. g.
+
+eingefügt
+
+GS 2020.017
+
+18.02.2020
+
+01.04.2020
+
+§ 16 Abs. 1
+
+geändert
+
+GS 2020.017
+
+18.02.2020
+
+01.04.2020
+
+§ 16 Abs. 2, lit. f.
+
+geändert
+
+GS 2020.017
+
+18.02.2020
+
+01.04.2020
+
+§ 16 Abs. 2, lit. g.
+
+eingefügt
+
+GS 2020.017
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2018.067
@@ -848,6 +921,76 @@ Erlass
 Erstfassung
 
 GS 2018.067
+
+§ 10 Abs. 2, lit. f.
+
+18.02.2020
+
+01.04.2020
+
+aufgehoben
+
+GS 2020.017
+
+§ 11 Abs. 2, lit. h.
+
+18.02.2020
+
+01.04.2020
+
+aufgehoben
+
+GS 2020.017
+
+§ 15 Abs. 2, lit. f.
+
+18.02.2020
+
+01.04.2020
+
+geändert
+
+GS 2020.017
+
+§ 15 Abs. 2, lit. g.
+
+18.02.2020
+
+01.04.2020
+
+eingefügt
+
+GS 2020.017
+
+§ 16 Abs. 1
+
+18.02.2020
+
+01.04.2020
+
+geändert
+
+GS 2020.017
+
+§ 16 Abs. 2, lit. f.
+
+18.02.2020
+
+01.04.2020
+
+geändert
+
+GS 2020.017
+
+§ 16 Abs. 2, lit. g.
+
+18.02.2020
+
+01.04.2020
+
+eingefügt
+
+GS 2020.017
 
 * Änderungstabellen am Schluss des Erlasses
 
