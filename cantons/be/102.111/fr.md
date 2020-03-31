@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "102.111"
 title: "Verordnung über das Sonderstatut des Berner Juras und über die französischsprachige Minderheit des zweisprachigen Amtsbezirks Biel"
 lang: "fr"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/130172/fr"
+version: "2020-04-01"
+source: "https://www.lexfind.ch/tolv/185535/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23135"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur le statut particulier du Jura bernois et sur la minorité francophone du
 district bilingue de Bienne (Ordonnance sur le statut particulier, OStP)
-du 02.11.2005 (état au 01.07.2018)
+du 02.11.2005 (état au 01.04.2020)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 31, lettres f et g, 33, alinéa 3 et 68 de la loi du 13 septembre
@@ -209,9 +209,7 @@ Commission francophone chargée des affaires culturelles générales et Confére
 1
 La commission francophone chargée des affaires culturelles générales est
 l’organe consultatif du CJB. En cette qualité, elle assume les tâches désignées
-aux articles 11 et 12 de l’ordonnance du 7 novembre 2012 sur l’organisation de
-l’encouragement des activités culturelles cantonales et sur les commissions
-culturelles (OOCC)1). *
+aux articles 25 et 26 de l’ordonnance du 13 novembre 2013 sur l’encouragement des activités culturelles (OEAC)1). *
 2
 
 La Conférence de coordination francophone coordonne les relations entre les
@@ -242,12 +240,10 @@ Ils désignent chacun en son sein une ou plusieurs délégations pour les repré
 de Biel/Bienne et d'Evilard. *
 
 1)
-
 2)
 3)
 
-Abrogée par O du 13. 11. 2013 sur l'encouragement des activités culturelles (OEAC); RSB
-423.411.1
+RSB 423.411.1
 RSB 102.1
 RSB 102.1
 
@@ -295,14 +291,15 @@ décisions qui sont en relation avec des institutions communes au sens
 des articles 27 et 28 LStP1).
 2
 La participation politique prévue par l’article 31, lettre h LStP porte sur les décisions de nomination aux fonctions suivantes: *
-a
-b
+a*
+b*
 
 1)
 
 vice-chancelier ou vice-chancelière de langue française,
 secrétaire général ou secrétaire général adjoint ou secrétaire générale ou
 secrétaire générale adjointe de langue française de la Direction de l’instruction publique,
+
 RSB 102.1
 
 7
@@ -312,11 +309,9 @@ c*
 
 conservateur ou conservatrice du registre foncier de la région administrative du Jura bernois,
 d* …
-e * chef ou cheffe ou adjoint ou adjointe du chef ou de la cheffe de l’Office
-des poursuites et des faillites de la région du Jura bernois,
+e * chef ou cheffe ainsi qu'adjoint ou adjointe du chef ou de la cheffe de l’Office des poursuites et des faillites de la région du Jura bernois,
 f* …
-g
-ingénieur ou ingénieure en chef du service d’arrondissement III de l’Office
+g * ingénieur ou ingénieure en chef du service d’arrondissement III de l’Office
 des ponts et chaussées dans le Jura bernois,
 g1 * chef ou cheffe de la police régionale Seeland-Jura bernois,
 h * chef ou cheffe de la Police territoriale et de la Police mobile du Jura bernois,
@@ -328,8 +323,8 @@ l * chef ou cheffe de l'agence Jura bernois de l’Office de la sécurité civil
 sport et des affaires militaires (OSSM),
 l1 * suppléant ou suppléante du commandant ou de la commandante d’arrondissement du canton de Berne,
 m * délégué ou déléguée aux affaires francophones et bilingues de l’Office de
-la culture (OC), qui est à la fois délégué ou déléguée du Conseil du Jura
-bernois à la culture,
+la culture (OC) et délégué ou déléguée du Conseil du Jura bernois à la
+culture,
 n * chef ou cheffe de la section francophone de l’Office de l’enseignement
 préscolaire et obligatoire, du conseil et de l’orientation (OECO),
 o * chef ou cheffe de la section francophone de l’Office de l’enseignement secondaire du deuxième degré et de la formation professionnelle (OSP),
@@ -368,18 +363,15 @@ sur les demandes de subvention cantonale aux activités culturelles de l'arrondi
 
 La participation politique prévue par l’article 6, alinéa 1, lettre d OECAF porte
 sur les décisions de nomination aux fonctions suivantes: *
-a
-b
+a*
+b*
 
 vice-chancelier ou vice-chancelière de langue française,
 secrétaire général ou secrétaire général adjoint ou secrétaire générale ou
 secrétaire générale adjointe de langue française de la Direction de l’instruction publique,
-c
-conservateur ou conservatrice du registre foncier de l’arrondissement II,
+c * conservateur ou conservatrice du registre foncier de l’arrondissement II,
 d* …
-e
-chef ou cheffe ou adjoint ou adjointe du chef ou de la cheffe de l’office des
-poursuites et des faillites de la région Jura bernois–Seeland,
+e * chef ou cheffe ainsi qu'adjoint ou adjointe du chef ou de la cheffe de l’office des poursuites et des faillites de la région Jura bernois–Seeland,
 f* …
 g * chef ou cheffe de l’unité francophone de l’Office des affaires communales
 et de l’organisation du territoire (OACOT),
@@ -389,8 +381,8 @@ i * chef ou cheffe de l'agence Jura bernois de l’Office de la sécurité civil
 sport et des affaires militaires (OSSM),
 i1 * suppléant ou suppléante du commandant ou de la commandante d’arrondissement du canton de Berne,
 k * délégué ou déléguée aux affaires francophones et bilingues de l’Office de
-la culture (OC), qui est à la fois délégué ou déléguée du Conseil du Jura
-bernois à la culture,
+la culture (OC) et délégué ou déléguée du Conseil du Jura bernois à la
+culture,
 l * chef ou cheffe de la section francophone de l’Office de l’enseignement
 préscolaire et obligatoire, du conseil et de l’orientation (OECO),
 m * chef ou cheffe de la section francophone de l’Office de l’enseignement secondaire du deuxième degré et de la formation professionnelle (OSP),
@@ -483,13 +475,13 @@ Les actes législatifs suivants sont modifiés:
 5.
 6.
 
-Ordonnance du 10 décembre 1980 sur les droits politiques (ODP) 2):
+Ordonnance du 10 décembre 1980 sur les droits politiques (ODP)2):
 Ordonnance du 18 octobre 1995 sur l’organisation et les tâches de la
 Chancellerie d’Etat (Ordonnance d’organisation CHA, OO CHA)3):
 Ordonnance du 27 novembre 1995 sur l’organisation et les tâches de la
 Direction de l’instruction publique (Ordonnance d’organisation INS, OO
 INS)4):
-Ordonnance du 7 octobre 1998 sur les commissions culturelles (OCC) 5):
+Ordonnance du 7 octobre 1998 sur les commissions culturelles (OCC)5):
 Ordonnance du 29 octobre 2003 sur le Fonds du sport 6):
 Ordonnance du 20 octobre 2004 sur les loteries (OL) 7):
 
@@ -784,6 +776,18 @@ Décision
 23.05.2018
 23.05.2018
 23.05.2018
+27.11.2019
+27.11.2019
+27.11.2019
+27.11.2019
+27.11.2019
+27.11.2019
+27.11.2019
+27.11.2019
+27.11.2019
+27.11.2019
+27.11.2019
+27.11.2019
 
 102.111
 Entrée en vigueur
@@ -815,6 +819,18 @@ Entrée en vigueur
 01.07.2018
 01.07.2018
 01.07.2018
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
 
 Elément
 
@@ -850,6 +866,18 @@ Art. 20 al. 3, s
 Art. 20 al. 3, t
 Art. 21 al. 1a
 Art. 21 al. 2
+Art. 14 al. 1
+Art. 19 al. 2, a
+Art. 19 al. 2, b
+Art. 19 al. 2, c
+Art. 19 al. 2, e
+Art. 19 al. 2, g
+Art. 19 al. 2, m
+Art. 20 al. 3, a
+Art. 20 al. 3, b
+Art. 20 al. 3, c
+Art. 20 al. 3, e
+Art. 20 al. 3, k
 
 modifié
 modifié
@@ -879,6 +907,18 @@ introduit
 introduit
 introduit
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 17-002
 17-002
@@ -908,6 +948,18 @@ modifié
 18-043
 18-043
 18-043
+20-001
+20-001
+20-001
+20-001
+20-001
+20-001
+20-001
+20-001
+20-001
+20-001
+20-001
+20-001
 
 102.111
 
@@ -929,16 +981,22 @@ Art. 9 al. 1a
 Titre 5
 Art. 12
 Art. 14 al. 1
+Art. 14 al. 1
 Art. 16 al. 2
 Art. 19
 Art. 19 al. 1
 Art. 19 al. 2
 Art. 19 al. 2
+Art. 19 al. 2, a
+Art. 19 al. 2, b
+Art. 19 al. 2, c
 Art. 19 al. 2, c
 Art. 19 al. 2, c
 Art. 19 al. 2, d
 Art. 19 al. 2, e
+Art. 19 al. 2, e
 Art. 19 al. 2, f
+Art. 19 al. 2, g
 Art. 19 al. 2, g1
 Art. 19 al. 2, h
 Art. 19 al. 2, i
@@ -948,17 +1006,11 @@ Art. 19 al. 2, l
 Art. 19 al. 2, l1
 Art. 19 al. 2, m
 Art. 19 al. 2, m
+Art. 19 al. 2, m
 Art. 19 al. 2, n
 Art. 19 al. 2, o
 Art. 19 al. 2, p
 Art. 19 al. 2, q
-Art. 19 al. 2, r
-Art. 19 al. 2, r
-Art. 19 al. 2, s
-Art. 19 al. 2, t
-Art. 19 al. 2, t
-Art. 19 al. 2, u
-Art. 19 al. 2, v
 
 02.11.2005
 21.06.2017
@@ -971,16 +1023,22 @@ Art. 19 al. 2, v
 07.11.2012
 07.11.2012
 07.11.2012
+27.11.2019
 21.06.2017
 21.12.2016
 21.12.2016
 03.07.2013
 21.12.2016
+27.11.2019
+27.11.2019
 14.10.2009
 23.05.2018
+27.11.2019
 14.10.2009
 14.10.2009
+27.11.2019
 26.10.2016
+27.11.2019
 23.05.2018
 23.05.2018
 03.07.2013
@@ -990,17 +1048,11 @@ Art. 19 al. 2, v
 23.05.2018
 03.07.2013
 21.12.2016
+27.11.2019
 03.07.2013
 03.07.2013
 03.07.2013
 03.07.2013
-03.07.2013
-23.05.2018
-03.07.2013
-03.07.2013
-23.05.2018
-23.05.2018
-23.05.2018
 
 Entrée en vigueur
 01.01.2006
@@ -1014,16 +1066,22 @@ Entrée en vigueur
 01.01.2013
 01.01.2013
 01.01.2013
+01.04.2020
 01.08.2017
 01.01.2017
 01.01.2017
 01.09.2013
 01.01.2017
+01.04.2020
+01.04.2020
 01.01.2010
 01.07.2018
+01.04.2020
 01.01.2010
 01.01.2010
+01.04.2020
 01.01.2017
+01.04.2020
 01.07.2018
 01.07.2018
 01.09.2013
@@ -1033,17 +1091,11 @@ Entrée en vigueur
 01.07.2018
 01.09.2013
 01.01.2017
+01.04.2020
 01.09.2013
 01.09.2013
 01.09.2013
 01.09.2013
-01.09.2013
-01.07.2018
-01.09.2013
-01.09.2013
-01.07.2018
-01.07.2018
-01.07.2018
 
 Modification
 
@@ -1061,15 +1113,21 @@ abrogé
 abrogé
 modifié
 modifié
+modifié
 titre modifié
 modifié
 modifié
 modifié
 modifié
 modifié
-abrogé
+modifié
+modifié
 modifié
 abrogé
+modifié
+modifié
+abrogé
+modifié
 introduit
 modifié
 introduit
@@ -1079,15 +1137,9 @@ modifié
 introduit
 introduit
 modifié
-introduit
-introduit
-introduit
-introduit
-introduit
 modifié
 introduit
 introduit
-modifié
 introduit
 introduit
 
@@ -1102,16 +1154,22 @@ introduit
 12-105
 12-105
 12-105
+20-001
 17-031
 17-002
 17-002
 13-62
 17-002
+20-001
+20-001
 09-119
 18-043
+20-001
 09-119
 09-119
+20-001
 16-070
+20-001
 18-043
 18-043
 13-62
@@ -1121,17 +1179,11 @@ introduit
 18-043
 13-62
 17-002
+20-001
 13-62
 13-62
 13-62
 13-62
-13-62
-18-043
-13-62
-13-62
-18-043
-18-043
-18-043
 
 15
 
@@ -1141,19 +1193,31 @@ Elément
 
 Décision
 
+Art. 19 al. 2, r
+Art. 19 al. 2, r
+Art. 19 al. 2, s
+Art. 19 al. 2, t
+Art. 19 al. 2, t
+Art. 19 al. 2, u
+Art. 19 al. 2, v
 Art. 20
 Art. 20 al. 1
 Art. 20 al. 2
 Art. 20 al. 2
 Art. 20 al. 3
 Art. 20 al. 3
+Art. 20 al. 3, a
+Art. 20 al. 3, b
+Art. 20 al. 3, c
 Art. 20 al. 3, d
+Art. 20 al. 3, e
 Art. 20 al. 3, f
 Art. 20 al. 3, g
 Art. 20 al. 3, h
 Art. 20 al. 3, i
 Art. 20 al. 3, i
 Art. 20 al. 3, i1
+Art. 20 al. 3, k
 Art. 20 al. 3, k
 Art. 20 al. 3, k
 Art. 20 al. 3, l
@@ -1170,13 +1234,24 @@ Art. 20 al. 3, t
 Art. 21 al. 1a
 Art. 21 al. 2
 
+03.07.2013
+23.05.2018
+03.07.2013
+03.07.2013
+23.05.2018
+23.05.2018
+23.05.2018
 21.06.2017
 21.06.2017
 07.11.2012
 21.06.2017
 21.12.2016
 21.06.2017
+27.11.2019
+27.11.2019
+27.11.2019
 23.05.2018
+27.11.2019
 26.10.2016
 03.07.2013
 03.07.2013
@@ -1185,6 +1260,7 @@ Art. 21 al. 2
 23.05.2018
 03.07.2013
 21.12.2016
+27.11.2019
 03.07.2013
 03.07.2013
 03.07.2013
@@ -1200,13 +1276,24 @@ Art. 21 al. 2
 23.05.2018
 
 Entrée en vigueur
+01.09.2013
+01.07.2018
+01.09.2013
+01.09.2013
+01.07.2018
+01.07.2018
+01.07.2018
 01.08.2017
 01.08.2017
 01.01.2013
 01.08.2017
 01.01.2017
 01.08.2017
+01.04.2020
+01.04.2020
+01.04.2020
 01.07.2018
+01.04.2020
 01.01.2017
 01.09.2013
 01.09.2013
@@ -1215,6 +1302,7 @@ Entrée en vigueur
 01.07.2018
 01.09.2013
 01.01.2017
+01.04.2020
 01.09.2013
 01.09.2013
 01.09.2013
@@ -1233,13 +1321,24 @@ Modification
 
 Référence ROB
 
+introduit
+modifié
+introduit
+introduit
+modifié
+introduit
+introduit
 titre modifié
 modifié
 modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
 abrogé
+modifié
 abrogé
 introduit
 introduit
@@ -1247,6 +1346,7 @@ introduit
 modifié
 introduit
 introduit
+modifié
 modifié
 introduit
 introduit
@@ -1262,13 +1362,24 @@ introduit
 introduit
 modifié
 
+13-62
+18-043
+13-62
+13-62
+18-043
+18-043
+18-043
 17-031
 17-031
 12-105
 17-031
 17-002
 17-031
+20-001
+20-001
+20-001
 18-043
+20-001
 16-070
 13-62
 13-62
@@ -1277,6 +1388,7 @@ modifié
 18-043
 13-62
 17-002
+20-001
 13-62
 13-62
 13-62
