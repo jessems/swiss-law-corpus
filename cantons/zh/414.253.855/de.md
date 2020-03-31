@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.855"
 title: "Studienordnung für den Masterstudiengang International Business an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2018-02-01"
-source: "https://zh.odat.ch/cc/414.253.855-100.html"
+version: "2020-04-01"
+source: "https://zh.odat.ch/cc/414.253.855-108.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24013"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -34,11 +34,11 @@ Einzelheiten zum Studiengang, insbesondere zu den zu belegenden Modulen, werden 
 
 <sup>1</sup> Der Masterstudiengang wird als Vollzeitstudium angeboten.
 
-<sup>2</sup> Der Studiengang umfasst Studienleistungen von 90 Credits.
+<sup>2</sup> Der Studiengang umfasst Studienleistungen von 90 ECTS-Credits[^5].
 
-###### § 4 Anrechnung von Credits
+###### § 4 Anrechnung von ECTS-Credits
 
-An der ZHAW oder andernorts auf konsekutiver Masterebene erworbene Credits werden während sechs Jahren ab dem Semester ihres Erwerbs angerechnet. Die Studiengangleitung entscheidet über Ausnahmen.
+An der ZHAW oder andernorts auf konsekutiver Masterebene erworbene ECTS-Credits[^5] werden während sechs Jahren ab dem Semester ihres Erwerbs angerechnet. Die Studiengangleitung entscheidet über Ausnahmen.
 
 # B. Zulassung zum Studium
 
@@ -46,8 +46,8 @@ An der ZHAW oder andernorts auf konsekutiver Masterebene erworbene Credits werde
 
 <sup>1</sup> Bewerberinnen und Bewerber mit folgenden Abschlüssen werden zum Studium zugelassen:[^4]
 
-- a. Bachelorabschluss in Business Administration von 180 Credits mit mindestens guten Leistungen,
-- b. gleichwertiger Hochschulabschluss aus einem verwandten Studiengang von 180 Credits mit mindestens guten Leistungen.
+- a. Bachelorabschluss in Business Administration von 180 ECTS-Credits[^5] mit mindestens guten Leistungen,
+- b. gleichwertiger Hochschulabschluss aus einem verwandten Studiengang von 180 ECTS-Credits[^5] mit mindestens guten Leistungen.
 
 <sup>2</sup> Die Studiengangleitung entscheidet über die Gleichwertigkeit der Abschlüsse gemäss Abs. 1 lit. b.
 
@@ -56,23 +56,13 @@ An der ZHAW oder andernorts auf konsekutiver Masterebene erworbene Credits werde
 - a. einen Nachweis der Englischkenntnisse auf Stufe C1 gemäss Common European Framework of Reference for Languages (CEFR) erbringen, sofern Englisch nicht ihre Muttersprache ist,
 - b. die Eignungsabklärung erfolgreich absolvieren.
 
-###### § 6 Eignungsabklärung
+<sup>4</sup> Einzelheiten zur Eignungsabklärung sind im Anhang geregelt.[^6]
 
-<sup>1</sup> Die Studiengangleitung führt für sämtliche Bewerberinnen und Bewerber ein Verfahren zur Eignungsabklärung durch.
-
-<sup>2</sup> Es werden folgende Kriterien überprüft:
-
-- a. Allgemeine Fachkompetenz
-- b. Motivation
-- c. Internationale Erfahrung
-
-<sup>3</sup> Bewerberinnen und Bewerber haben die Eignungsabklärung bestanden, wenn die Kriterien gemäss Abs. 2 lit. a–c als erfüllt beurteilt werden.
-
-<sup>4</sup> Einzelheiten zur Eignungsabklärung sind im Anhang geregelt.
+###### § 6[^7]
 
 ###### § 6a[^5] Endgültige Abweisung an einer anderen Hochschule
 
-Personen, die an einer anderen Hochschule in einem inhaltlich entsprechenden Masterstudiengang endgültig abgewiesen wurden, wird die Zulassung zum Studium verweigert. Die Entscheidung liegt bei der Studienleitung.
+Personen, die an einer anderen Hochschule in einem inhaltlich entsprechenden Masterstudiengang endgültig abgewiesen wurden, wird die Zulassung zum Studium verweigert. Die Entscheidung liegt bei der Studiengangleitung.
 
 # C. Module
 
@@ -113,16 +103,27 @@ Von nicht bestandenen Modulen sind nur alle nicht bestandenen Leistungsnachweise
 
 Das Masterstudium wird mit dem Titel «Master of Science ZFH in International Business» abgeschlossen.
 
-###### § 13 Bestehensvoraussetzungen
+###### § 13[^5] Bestehensvoraussetzungen
 
 Der Mastertitel wird vergeben, wenn
 
-- a. sämtliche Module bestanden und
-- b. 90 Credits erreicht sind.
+- a. alle erforderlichen Module bestanden und
+- b. 90 ECTS-Credits erreicht sind.
 
-###### § 14 Abschlussnote
+###### § 14[^5] Abschlussnote
 
-Die Abschlussnote errechnet sich aus dem Durchschnitt sämtlicher Modulnoten. Die Modulnoten werden nach Credits gewichtet.
+Die Abschlussnote errechnet sich aus dem Durchschnitt der Noten der promotionsrelevanten Module. Die Modulnoten werden nach ECTS-Credits gewichtet.
+
+###### § 15[^6] Überzählige ECTS-Credits aus Wahlpflichtmodulen
+
+<sup>1</sup> Werden mehr Wahlpflichtmodule als nötig belegt, so gelten die überzähligen Wahlpflichtmodule als Wahlmodule.
+
+<sup>2</sup> Die Studiengangleitung regelt,
+
+- a. ob die Belegung von überzähligen Wahlpflichtmodulen möglich ist,
+- b. wie die Studierenden bei der Wahl der Module bestimmen, welche Wahlpflichtmodule überzählig sind.
+
+<sup>3</sup> Die überzähligen Wahlpflichtmodule werden nicht für die Berechnung der Abschlussnote herangezogen.
 
 # Anhang zur Studienordnung für den Masterstudiengang International Business an der Zürcher Hochschule für Angewandte Wissenschaften
 
@@ -144,4 +145,7 @@ bezogen oder unter www.zhaw.ch eingesehen werden.
 [^2]: Inkrafttreten: 1. Mai 2016.
 [^3]: LS 414.252.3.
 [^4]: Fassung gemäss B vom 24. Oktober 2017 (OS 73, 58; ABl 2017-11-17). In Kraft seit 1. Februar 2018.
-[^5]: Eingefügt durch B vom 3. November 2016 (OS 72, 121; ABl 2017-01-13). In Kraft seit 1. April 2017.
+[^5]: Fassung gemäss B vom 22. August 2019 (OS 75, 51; ABl 2019-11-01). In Kraft seit 1. April 2020.
+[^6]: Eingefügt durch B vom 22. August 2019 (OS 75, 51; ABl 2019-11-01). In Kraft seit 1. April 2020.
+[^7]: Aufgehoben durch B vom 22. August 2019 (OS 75, 51; ABl 2019-11-01). In Kraft seit 1. April 2020.
+[^8]: Eingefügt durch B vom 3. November 2016 (OS 72, 121; ABl 2017-01-13). In Kraft seit 1. April 2017.
