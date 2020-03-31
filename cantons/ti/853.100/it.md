@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "853.100"
 title: "Legge di applicazione della legge federale sull’assicurazione malattie"
 lang: "it"
-version: "2019-05-24"
-source: "https://www.lexfind.ch/tolv/118033/it"
+version: "2020-04-01"
+source: "https://www.lexfind.ch/tolv/185860/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21434"
 format: "pdf"
 ---
@@ -27,14 +27,14 @@ Disposizioni generali
 
 A. Scopo
 Art. 1
-La presente legge definisce le disposizioni cantonali di esecuzione della Legge federale
+La presente legge definisce le disposizioni cantonali di esecuzione della legge federale
 sull’assicurazione malattie (LAMal).
 B. Campo di applicazione
 1La presente legge si applica alle persone soggette alla LAMal:
 Art. 2
 a) in modo obbligatorio;
 b) in modo facoltativo.
-2Sono riservati i disposti di cui al TITOLO IV, che si applicano solo alle persone soggette
+2Sono riservati i disposti di cui al titolo IV, che si applicano solo alle persone soggette
 all’obbligatorietà assicurativa delle cure medico-sanitarie ai sensi della LAMal.
 3Essa disciplina inoltre la pianificazione delle cure stazionarie nel settore sociosanitario ai sensi
 dell’art. 39 LAMal e il finanziamento delle prestazioni di cura ospedaliera in ambito stazionario.2
@@ -50,8 +50,7 @@ lavoro, forniscono gratuitamente le informazioni e le attestazioni necessarie ai
 della legge, richieste dagli istituti di assicurazione riconosciuti e autorizzati all’esercizio ai sensi della
 LAMal (di seguito assicuratori), così come dagli altri organi incaricati dell’applicazione della presente
 legge.
-E. Obblighi degli assicuratori e degli
-organi di revisione4
+E. Obblighi degli assicuratori e degli organi di revisione4
 1Gli assicuratori e i loro organi di revisione svolgono a titolo gratuito i compiti loro
 Art. 55
 assegnati dalla legislazione cantonale e federale in materia di assicurazione obbligatoria LAMal.
@@ -79,7 +78,7 @@ A. Adempimento dell’obbligo assicurativo
 Art. 6
 Le persone soggette all’obbligatorietà assicurativa delle cure medico-sanitarie ai sensi
 della LAMal devono iscriversi presso un assicuratore riconosciuto e autorizzato all’esercizio,
-secondo i disposti della presente legge, della Legge federale e delle relative Ordinanze.
+secondo i disposti della presente legge, della legge federale e delle relative ordinanze.
 B. Libera scelta dell’assicuratore
 1Le persone sottoposte all’obbligatorietà assicurativa delle cure medico-sanitarie,
 Art. 7
@@ -134,15 +133,15 @@ esercitanti un’attività lucrativa in Svizzera, così come per i loro familiar
 f) ammissione all’assicurazione sociale svizzera contro le malattie per i membri delle missioni
 diplomatiche, delle missioni permanenti e delle sedi consolari in Svizzera, così come per gli
 impiegati di organizzazioni internazionali e i rispettivi familiari che li accompagnano.
-
-2
-
-853.100
 C. Compiti dei Comuni
 I. In generale
 1Il Comune è responsabile del controllo dell’applicazione dell’obbligo d’assicurazione.
 Art. 13
+2
+
+853.100
 2Esso segnala immediatamente in forma scritta all’istanza designata dal Consiglio di Stato le
+
 persone che non hanno costituito il rapporto assicurativo ai sensi di legge o che lo hanno fatto
 tardivamente.
 3Il regolamento definisce le norme di dettaglio.
@@ -189,14 +188,18 @@ nominativo del lavoratore non assicurato di cui all’art. 16 cpv. 2 lett. a) e 
 proprio dipendente, delle spese medico-sanitarie per il periodo in cui quest’ultimo non risulta iscritto
 presso un assicuratore riconosciuto.
 3Ogni pretesa di cui al cpv. 2 è soggetta a perenzione dopo cinque anni.
-F. Compito dell’Ufficio federale
-dell’assicurazione militare
+F. Compito dell’Ufficio federale dell’assicurazione militare
 Art. 18
 L’Ufficio federale dell’assicurazione militare segnala immediatamente in forma scritta
 all’istanza designata dal Consiglio di Stato e secondo le modalità fatte definire dal Consiglio di Stato:
 a) il nominativo degli agenti della Confederazione domiciliati nel Cantone Ticino, in attività o in
 pensione, che al momento dell’entrata in vigore della LAMal risultano sottoposti
 all’assicurazione militare per le cure medico-sanitarie;
+b) le successive ammissioni, dimissioni o cessazioni di appartenenza all’assicurazione militare di
+cittadini domiciliati nel Cantone Ticino relativamente alla copertura delle cure medico-sanitarie
+obbligatorie.
+Sezione II
+Affiliazione d’ufficio
 
 6
 7
@@ -206,14 +209,6 @@ Cpv. introdotto dalla L 3.11.2014; in vigore dal 1.1.2015 - BU 2014, 587.
 3
 
 853.100
-b)
-
-le successive ammissioni, dimissioni o cessazioni di appartenenza all’assicurazione militare di
-cittadini domiciliati nel Cantone Ticino relativamente alla copertura delle cure medico-sanitarie
-obbligatorie.
-Sezione II
-Affiliazione d’ufficio
-
 Iscrizione ad un assicuratore
 1Il Consiglio di Stato fa iscrivere d’ufficio, previa diffida scritta, le persone soggette
 Art. 19
@@ -236,13 +231,13 @@ A. Comunicazioni di dati
 I. Comunicazioni generali
 Art. 2115 1Gli assicuratori comunicano all’autorità designata dal Consiglio di Stato i dati previsti
 dalla legislazione federale in materia di assicurazione obbligatoria delle cure medico-sanitarie.
-2Il Regolamento disciplina i particolari.
+2Il regolamento disciplina i particolari.
 II. Comunicazioni relative alle esecuzioni forzate
 Art. 2216 1Gli assicuratori comunicano all’autorità designata dal Consiglio di Stato i dati personali
-degli assicurati nei confronti dei quali hanno promosso un’esecuzione ai sensi della Legge federale
+degli assicurati nei confronti dei quali hanno promosso un’esecuzione ai sensi della legge federale
 sull’esecuzione e sul fallimento (LEF), indicando il periodo a cui è riferito il credito dell’assicurazione
 obbligatoria delle cure medico-sanitarie e la sua composizione.
-2Il Regolamento disciplina i particolari.
+2Il regolamento disciplina i particolari.
 III. Comunicazioni relative agli assicurati beneficiari di prestazioni PC AVS/AI e pagamenti
 Art. 22a17 1Gli assicuratori comunicano all’autorità designata dal Consiglio di Stato i dati personali
 e l’ammontare delle franchigie e delle partecipazioni ai costi degli assicurati beneficiari di prestazioni
@@ -250,7 +245,11 @@ complementari all’AVS/AI nei confronti dei quali hanno promosso un’esecuzion
 2Per gli assicurati di cui al capoverso 1 gli oneri relativi alla franchigia obbligatoria e alle
 partecipazioni ai costi possono essere pagati direttamente agli assicuratori dalla Cassa cantonale
 di compensazione AVS/AI/IPG.
-3Il Regolamento disciplina i particolari.
+3Il regolamento disciplina i particolari.
+B. Comunicazioni relative alla sospensione
+Art. 22b18 Gli assicuratori comunicano immediatamente all’autorità designata dal Consiglio di Stato
+la sospensione dell’assunzione dei costi delle prestazioni fornite e l’annullamento della stessa.
+
 Cpv. abrogato dalla L 10.5.2006; in vigore dal 1.1.2007 - BU 2006, 201.
 Cpv. modificato dalla L 10.5.2006; in vigore dal 1.1.2007 - BU 2006, 201.
 10 Titolo modificato dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 49.
@@ -264,15 +263,13 @@ Cpv. modificato dalla L 10.5.2006; in vigore dal 1.1.2007 - BU 2006, 201.
 16 Art. reintrodotto dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 49; precedenti modifiche: BU
 1999, 41; BU 2007, 661; BU 2009, 98; BU 2010, 49.
 17 Art. introdotto dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 49.
+18 Art. introdotto dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 49.
 8
 9
 
 4
 
 853.100
-B. Comunicazioni relative alla sospensione
-Art. 22b18 Gli assicuratori comunicano immediatamente all’autorità designata dal Consiglio di Stato
-la sospensione dell’assunzione dei costi delle prestazioni fornite e l’annullamento della stessa.
 Sezione II19
 Comunicazioni dal Cantone
 A. Comunicazione agli assicurati
@@ -282,24 +279,22 @@ pagamento dei crediti relativi all’assicurazione obbligatoria delle cure medic
 gli assicurati nei confronti dei quali è stata promossa un’esecuzione;
 –
 gli assicurati nei confronti dei quali è stato emesso un attestato di carenza di beni.
-2Il Regolamento disciplina i particolari.
-B. Comunicazioni all’autorità cantonale
-preposta all’assistenza sociale e pagamenti
+2Il regolamento disciplina i particolari.
+B. Comunicazioni all’autorità cantonale preposta all’assistenza sociale e pagamenti
+I. Dati personali degli assicurati beneficiari di prestazioni assistenziali notificati dagli assicuratori
+e pagamenti
 Art. 22d21 1L'autorità designata dal Consiglio di Stato comunica all’autorità cantonale preposta
 all’assistenza i dati degli assicurati al beneficio di una prestazione assistenziale nei confronti dei
 quali gli assicuratori hanno comunicato conformemente alla legislazione federale in materia di
 assicurazione obbligatoria delle cure medico-sanitarie di avere promosso un’esecuzione ai sensi
 della LEF.
-I. Dati personali degli assicurati beneficiari
-di prestazioni assistenziali notificati dagli
-assicuratori e pagamenti
 2Per gli assicurati di cui al capoverso 1 l’autorità cantonale preposta all’assistenza può pagare
 direttamente agli assicuratori:
 a) gli oneri relativi ai premi dell’assicurazione obbligatoria delle cure medico-sanitarie, se l'importo
 relativo alla prestazione di diritto è maggiore o uguale al premio mensile;
 b) la franchigia;
 c) le partecipazioni ai costi.
-3Il Regolamento disciplina i particolari.
+3Il regolamento disciplina i particolari.
 II. Trattamento dei dati da parte dell’autorità
 preposta all’assistenza sociale
 Art. 22e22 L’autorità designata dal Consiglio di Stato è autorizzata a consultare, a elaborare e a
@@ -315,21 +310,6 @@ Capitolo III24
 Sospensione
 Sezione I25
 Assicurati maggiorenni
-
-Art. introdotto dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 49.
-Sezione introdotta dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 49.
-20 Art. introdotto dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 49.
-21 Art. introdotto dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 49.
-22 Art. introdotto dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 49.
-23 Art. introdotto dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 49.
-24 Capitolo introdotto dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 49.
-25 Sezione introdotta dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 49.
-18
-19
-
-5
-
-853.100
 A. Sospensione dell’assunzione dei costi
 Art. 22g26 1In caso di esecuzione ai sensi della LEF, l’autorità designata dal Consiglio di Stato può
 notificare all’assicuratore la sospensione dell’assunzione dei costi delle prestazioni fornite, tranne
@@ -338,13 +318,28 @@ obbligatoria delle cure medico-sanitarie.
 2Prima di notificare all’assicuratore la sospensione, l’autorità designata dal Consiglio di Stato
 comunica al Comune di domicilio i dati dell’assicurato escusso, chiedendo una verifica della
 situazione economica.
-3In mancanza della risposta del Comune, entro un termine adeguato definito dal Regolamento,
+Sezione introdotta dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 49.
+Art. introdotto dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 49.
+21 Art. introdotto dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 49.
+22 Art. introdotto dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 49.
+23 Art. introdotto dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 49.
+24 Capitolo introdotto dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 49.
+25 Sezione introdotta dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 49.
+26 Art. introdotto dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 49.
+19
+20
+
+5
+
+853.100
+3In mancanza della risposta del Comune, entro un termine adeguato definito dal regolamento,
 l’autorità designata dal Consiglio di Stato può notificare la sospensione all’assicuratore.
 4In caso di manifesta incapacità di onorare i crediti relativi all’assicurazione obbligatoria delle cure
 medico-sanitarie scoperti, l’autorità designata dal Consiglio di Stato prescinde dalla richiesta di
 sospensione.
 5La sospensione da parte dell’assicuratore ha effetto dal giorno della comunicazione.
-6Il Regolamento disciplina i particolari.
+6Il regolamento disciplina i particolari.
+
 B. Eccezione alla sospensione
 Art. 22h27 Agli assicurati beneficiari di prestazioni complementari non può essere sospesa
 l’assunzione dei costi delle prestazioni fornite.
@@ -360,7 +355,7 @@ relativi all’assicurazione obbligatoria delle cure medico-sanitarie scoperti.
 5Per la protezione e la sicurezza dei dati sono applicabili, oltre alle disposizioni del diritto federale e
 di questa legge, le disposizioni della legge cantonale sulla protezione dei dati personali del 9 marzo
 1987.
-6Il Regolamento disciplina i particolari.
+6Il regolamento disciplina i particolari.
 D. Revoca della sospensione
 Art. 22l29 1L’autorità designata dal Consiglio di Stato può, in casi eccezionali, revocare la
 sospensione, segnatamente per permettere l’assunzione dei costi delle cure di prima necessità.
@@ -369,7 +364,7 @@ immediatamente alla revoca della sospensione notificata all’assicurato e assum
 prestazioni fornite a quest’ultimo.
 3La revoca ha effetto dalla data in cui ha avuto inizio la sospensione, salvo diversa indicazione
 dell’autorità designata dal Consiglio di Stato.
-4Il Regolamento disciplina i particolari.
+4Il regolamento disciplina i particolari.
 Sezione II30
 Assicurati minorenni
 Assunzione dei costi e rimborso dei crediti
@@ -378,20 +373,7 @@ prestazioni fornite.
 2Il Cantone rimborsa agli assicuratori i crediti relativi all’assicurazione obbligatoria delle cure
 medico-sanitarie accertati da un attestato di carenza di beni che interessa gli assicurati minorenni,
 nei limiti dell’art. 64a LAMal.
-3Il Regolamento disciplina i particolari.
-
-Art. introdotto dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 49.
-Art. introdotto dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 49.
-28 Art. introdotto dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 49.
-29 Art. introdotto dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 49.
-30 Sezione modificata dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 49.
-31 Art. introdotto dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 49.
-26
-27
-
-6
-
-853.100
+3Il regolamento disciplina i particolari.
 Capitolo IV32
 Intervento sociale
 A. Comune di domicilio
@@ -399,18 +381,32 @@ Art. 22n33 1Il Comune di domicilio accerta la situazione economica di ogni assic
 dall’autorità designata dal Consiglio di Stato, con particolare riferimento alla capacità di onorare i
 crediti relativi all’assicurazione obbligatoria delle cure medico-sanitarie scoperti e lo informa sulle
 conseguenze del mancato pagamento.
+Art. introdotto dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 49.
+Art. introdotto dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 49.
+29 Art. introdotto dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 49.
+30 Sezione modificata dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 49.
+31 Art. introdotto dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 49.
+32 Capitolo introdotto dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 49.
+33 Art. introdotto dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 49.
+27
+28
+
+6
+
+853.100
 2L’assicurato è tenuto a fornire al Comune informazioni complete e veritiere sulla propria situazione
 economica.
 3Il Comune comunica all’autorità designata dal Consiglio di Stato l’esito dell’accertamento di cui al
 capoverso 1.
-4Il Regolamento disciplina i particolari.
+4Il regolamento disciplina i particolari.
+
 B. Esito valutazione del Comune
 I. Segnalazione
 Art. 22o34 1Per l’assicurato maggiorenne che presenta una situazione economica che gli permette
 di onorare i crediti relativi all’assicurazione obbligatoria delle cure medico-sanitarie scoperti,
 l’autorità designata dal Consiglio di Stato può presentare formale segnalazione all’autorità tutoria
 per l’adozione di eventuali misure a protezione.
-2Il Regolamento disciplina i particolari.
+2Il regolamento disciplina i particolari.
 C. Indennizzo ai Comuni
 Art. 22p35 1Il Cantone riconosce ai Comuni un indennizzo per i casi valutati e segnalati all’autorità
 designata dal Consiglio di Stato.
@@ -428,31 +424,13 @@ Cantone dagli assicuratori conformemente alla legislazione federale in materia d
 obbligatoria delle cure medico-sanitarie. Essa appura inoltre che gli assicuratori non abbiano ceduto
 a terzi i crediti accertati da attestati di carenza di beni riferiti ai crediti relativi all’assicurazione
 obbligatoria delle cure medico-sanitarie.
-2Il Regolamento disciplina i particolari.
-II. Trattamento dei dati delle esecuzioni e
-dei fallimenti ai sensi LEF
+2Il regolamento disciplina i particolari.
+II. Trattamento dei dati delle esecuzioni e dei fallimenti ai sensi LEF
 Art. 22s40 1All’autorità designata dal Consiglio di Stato è dato l’accesso ai dati gestiti dagli Uffici
 esecuzione e fallimenti relativi ai crediti dell’assicurazione obbligatoria delle cure medico-sanitarie
 conformemente alla LEF.
-2Il Regolamento disciplina i particolari.
-
-Capitolo introdotto dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 49.
-Art. introdotto dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 49.
-34 Art. introdotto dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 49.
-35 Art. introdotto dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 49.
-36 Capitolo introdotto dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 49.
-37 Art. introdotto dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 49.
-38 Capitolo introdotto dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 49.
-39 Art. introdotto dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 49.
-40 Art. introdotto dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 49.
-32
-33
-
-7
-
-853.100
-B. Assunzione dei crediti relativi all’assicurazione
-obbligatoria delle cure medico-sanitarie
+2Il regolamento disciplina i particolari.
+B. Assunzione dei crediti relativi all’assicurazione obbligatoria delle cure medico-sanitarie
 Art. 22t41 1Il Cantone, su indicazione dell’autorità designata dal Consiglio di Stato, comunica
 all’assicuratore i dati personali degli assicurati per i quali si assume i crediti relativi all’assicurazione
 obbligatoria delle cure medico-sanitarie scoperti e l’ammontare.
@@ -463,8 +441,23 @@ delle cure medico-sanitarie scoperto non è stato pagato integralmente.
 accertati in un attestato di carenza di beni conformemente alla legislazione federale in materia di
 assicurazione obbligatoria delle cure medico-sanitarie soltanto nei confronti degli assicuratori che
 hanno conservato la titolarità dell’attestato di carenza di beni riferito al credito chiesto in restituzione.
+Art. introdotto dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 49.
+Art. introdotto dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 49.
+36 Capitolo introdotto dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 49.
+37 Art. introdotto dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 49.
+38 Capitolo introdotto dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 49.
+39 Art. introdotto dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 49.
+40 Art. introdotto dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 49.
+41 Art. introdotto dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 49.
+34
+35
+
+7
+
+853.100
 4Il Cantone non assume alcun ulteriore costo rispetto a quelli stabiliti dalla legislazione federale in
 materia di assicurazione obbligatoria delle cure medico-sanitarie.
+
 TITOLO IV42
 Riduzione dei premi
 Capitolo I43
@@ -494,9 +487,16 @@ Cassa cantonale di compensazione AVS/AI/IPG singolarmente, mediante liste o su s
 elettronici di dati. Possono essere resi accessibili anche tramite procedura di richiamo.
 2Il Consiglio di Stato regola le modalità di trasmissione.
 Capitolo II51
-Art. introdotto dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 49.
+Definizioni e norme particolari
+Sezione I52
+In generale
+A. Unità di riferimento53
+Art. 2654 1L’unità di riferimento determina la cerchia di assicurati da considerare per il calcolo della
+riduzione dei premi.
+2Di regola essa è costituita dall’unità riconosciuta ai sensi del diritto fiscale.
+
 Titolo modificato dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
-43 Capitolo modificato dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
+Capitolo modificato dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
 44 Nota marginale modificata dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
 45 Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
 46 Nota marginale modificata dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
@@ -507,22 +507,21 @@ Titolo modificato dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
 50 Art. modificato dalla L 14.3.2019; in vigore dal 24.5.2019 - BU 2019, 157; precedente modifica: BU
 2012, 54.
 51 Capitolo modificato dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
-41
+52 Sezione modificata dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
+53 Nota marginale modificata dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
+54 Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297; precedente modifica: BU 2007,
+581.
 42
+43
 
 8
 
 853.100
-Definizioni e norme particolari
-Sezione I52
-In generale
-A. Unità di riferimento53
-Art. 2654 1L’unità di riferimento determina la cerchia di assicurati da considerare per il calcolo della
-riduzione dei premi.
-2Di regola essa è costituita dall’unità riconosciuta ai sensi del diritto fiscale.
 3I coniugi separati, per sentenza giudiziaria o di fatto, senza figli minorenni conviventi, sono
+
 considerati persone sole.
 4I partners conviventi, se la convivenza è ritenuta stabile, sono considerati come componenti della
+
 medesima unità di riferimento.
 B. Persone sole economicamente dipendenti55
 Art. 2756 1Le persone sole maggiorenni senza figli, di età non superiore a 30 anni, il cui totale dei
@@ -551,30 +550,7 @@ x α +
 x (100% - γ) x β.
 2Il premio medio di riferimento considerato per le tre categorie di assicurati previste dalla LAMal non
 può essere inferiore a quello applicato per l’anno 2014.
-
 D. Reddito di riferimento61
-Sezione modificata dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
-Nota marginale modificata dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
-54 Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297; precedente modifica: BU 2007,
-581.
-55 Nota marginale modificata dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
-56 Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
-57 Nota marginale modificata dalla L 3.11.2014; in vigore dal 1.1.2015 - BU 2014, 587; precedente
-modifica: BU 2010, 297.
-58 Art. modificato dalla L 3.11.2014; in vigore dal 1.1.2015 - BU 2014, 587; precedenti modifiche: BU 2005,
-51; BU 2010, 297.
-59 Nota marginale modificata dalla L 3.11.2014; in vigore dal 1.1.2015 - BU 2014, 587; precedente
-modifica: BU 2010, 297.
-60 Art. modificato dalla L 3.11.2014; in vigore dal 1.1.2015 - BU 2014, 587; precedenti modifiche: BU 2008,
-109; BU 2010, 297.
-61 Nota marginale modificata dalla L 3.11.2014; in vigore dal 1.1.2015 - BU 2014, 587; precedente
-modifica: BU 2010, 297.
-52
-53
-
-9
-
-853.100
 Art. 3062 1Di principio il reddito di riferimento è determinato a partire dai dati accertati nel periodo
 fiscale stabilito dal Consiglio di Stato.
 2Il regolamento stabilisce le norme e le modalità di accertamento del reddito di riferimento al di fuori,
@@ -585,6 +561,28 @@ Art. 30a
 Sezione II64
 In particolare
 
+Nota marginale modificata dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
+Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
+57 Nota marginale modificata dalla L 3.11.2014; in vigore dal 1.1.2015 - BU 2014, 587; precedente
+modifica: BU 2010, 297.
+58 Art. modificato dalla L 3.11.2014; in vigore dal 1.1.2015 - BU 2014, 587; precedenti modifiche: BU 2005,
+51; BU 2010, 297.
+59 Nota marginale modificata dalla L 3.11.2014; in vigore dal 1.1.2015 - BU 2014, 587; precedente
+modifica: BU 2010, 297.
+60 Art. modificato dalla L 3.11.2014; in vigore dal 1.1.2015 - BU 2014, 587; precedenti modifiche: BU 2008,
+109; BU 2010, 297.
+61 Nota marginale modificata dalla L 3.11.2014; in vigore dal 1.1.2015 - BU 2014, 587; precedente
+modifica: BU 2010, 297.
+62 Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297; precedente modifica: BU 2007,
+110.
+63 Art. abrogato (v. commento pag. 52 - Messaggio 6264); precedente modifica: BU 2008, 109.
+64 Sezione modificata dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
+55
+56
+
+9
+
+853.100
 A. Reddito disponibile di riferimento65
 Art. 3166 1Il reddito disponibile di riferimento (RD) è costituito dei seguenti parametri:
 a) RL
@@ -625,26 +623,6 @@ applicabile all’unità di riferimento.
 RDM = [ costante del 4.5 + (1 - (n. figli) / 10) ] x 50% del limite di fabbisogno, senza computo della
 pigione, ai sensi della legge sull’armonizzazione e il coordinamento delle prestazioni sociali (Laps)
 del 5 giugno 2000 applicabile all’unità di riferimento.
-
-Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297; precedente modifica: BU 2007,
-110.
-63 Art. abrogato (v. commento pag. 52 - Messaggio 6264); precedente modifica: BU 2008, 109.
-64 Sezione modificata dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
-65 Nota marginale modificata dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297; precedente
-modifica: BU 2010, 46.
-66 Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297; precedenti modifiche: BU 2007,
-110; BU 2010, 46.
-67 Cpv. introdotto dalla L 3.11.2014; in vigore dal 1.1.2015 - BU 2014, 587.
-68 Nota marginale modificata dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
-69 Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297; precedenti modifiche: BU 2007,
-110; BU 2008, 109.
-70 Art. modificato dalla L 20.9.2016; in vigore dal 1.1.2018 - BU 2016, 447; precedente modifica: BU 2014,
-587.
-62
-
-10
-
-853.100
 Capitolo III71
 Calcolo della riduzione dei premi
 Sezione I
@@ -654,10 +632,29 @@ Art. 3373 1Il calcolo della riduzione dei premi si riferisce all’unità di rif
 2Il regolamento definisce i criteri di ripartizione dell’importo globale di riduzione dei premi sui singoli
 componenti l’unità di riferimento, ritenuti i disposti della LAMal in materia di assicurati minorenni e
 di giovani adulti in periodo di formazione.
+Nota marginale modificata dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297; precedente
+modifica: BU 2010, 46.
+66 Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297; precedenti modifiche: BU 2007,
+110; BU 2010, 46.
+67 Cpv. introdotto dalla L 3.11.2014; in vigore dal 1.1.2015 - BU 2014, 587.
+68 Nota marginale modificata dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
+69 Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297; precedenti modifiche: BU 2007,
+110; BU 2008, 109.
+70 Art. modificato dalla L 20.9.2016; in vigore dal 1.1.2018 - BU 2016, 447; precedente modifica: BU 2014,
+587.
+71 Capitolo modificato dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
+72 Nota marginale modificata dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297; precedente
+modifica: BU 2006, 201.
+73 Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297; precedente modifica: BU 2006,
+201.
+65
+
+10
+
+853.100
 Sezione II74
 Importo normativo
-A. Importo massimo normativo di
-riduzione dei premi75
+A. Importo massimo normativo di riduzione dei premi75
 Art. 3476 L’importo massimo normativo di riduzione dei premi corrisponde alla somma dei premi
 medi di riferimento, per categoria di assicurato, dell’unità di riferimento.
 B. Importo normativo di riduzione dei premi77
@@ -676,16 +673,20 @@ il coefficiente cantonale di finanziamento.
 2Il coefficiente cantonale di finanziamento è pari al 73.5%.
 3L’importo di riduzione dei premi non può oltrepassare l’ammontare del premio effettivo a carico dei
 membri dell’unità di riferimento.
-
 B. Forme particolari di assicurazione83
-
-Capitolo modificato dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
-Nota marginale modificata dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297; precedente
-modifica: BU 2006, 201.
-73 Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297; precedente modifica: BU 2006,
-201.
-74 Sezione modificata dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
-75 Nota marginale modificata dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
+Art. 3884 Per tutte le forme particolari di assicurazione ai sensi della LAMal, l’importo di riduzione
+dei premi è determinato conformemente all’art. 37.
+C. Importo minimo85
+Art. 3986 Il regolamento stabilisce l’importo minimo al di sotto del quale il versamento della
+riduzione dei premi decade.
+Sezione IV87
+Elementi specifici di calcolo e procedure di versamento
+A. Adeguamenti annuali88
+Art. 4089 Il Consiglio di Stato determina ogni anno:
+a) il periodo fiscale determinante per l’acquisizione dei dati di base;
+b) i premi medi di riferimento;
+Sezione modificata dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
+Nota marginale modificata dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
 76 Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
 77 Nota marginale modificata dalla L 3.11.2014; in vigore dal 1.1.2015 - BU 2014, 587; precedente
 modifica: BU 2010, 297.
@@ -699,25 +700,25 @@ modifica: BU 2010, 297.
 297; BU 2012, 8; BU 2013, 79.
 83 Nota marginale modificata dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297; precedente
 modifica: BU 2006, 201.
-71
-72
+84 Art. modificato dalla L 3.11.2014; in vigore dal 1.1.2015 - BU 2014, 587; precedenti modifiche: BU 2006,
+201; BU 2010, 297.
+85 Nota marginale modificata dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
+86 Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
+87 Sezione introdotta dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
+88 Nota marginale modificata dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
+89 Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
+74
+75
 
 11
 
 853.100
-Art. 3884 Per tutte le forme particolari di assicurazione ai sensi della LAMal, l’importo di riduzione
-dei premi è determinato conformemente all’art. 37.
-C. Importo minimo85
-Art. 3986 Il regolamento stabilisce l’importo minimo al di sotto del quale il versamento della
-riduzione dei premi decade.
-Sezione IV87
-Elementi specifici di calcolo e procedure di versamento
-A. Adeguamenti annuali88
-Art. 4089 Il Consiglio di Stato determina ogni anno:
-a) il periodo fiscale determinante per l’acquisizione dei dati di base;
-b) i premi medi di riferimento;
-c) la costante applicabile alle unità di riferimento con figli e alle unità di riferimento senza figli;90
-d) il coefficiente cantonale di finanziamento, ritenuto tuttavia il parametro di cui all’art. 37.
+c)
+d)
+
+la costante applicabile alle unità di riferimento con figli e alle unità di riferimento senza figli;90
+il coefficiente cantonale di finanziamento, ritenuto tuttavia il parametro di cui all’art. 37.
+
 B. Procedure di versamento91
 Art. 4192 1Di regola l’importo di riduzione dei premi è versato attraverso gli assicuratori malattie.
 In casi particolari può tuttavia essere versato direttamente all’assicurato.
@@ -726,8 +727,7 @@ In casi particolari può tuttavia essere versato direttamente all’assicurato.
 4Il regolamento disciplina i particolari.
 Sezione V93
 Norme particolari
-A. Assicurati beneficiari di prestazioni
-complementari AVS/AI
+A. Assicurati beneficiari di prestazioni complementari AVS/AI
 Art. 4294 1I beneficiari di prestazioni complementari AVS/AI sono esentati dal presentare l’istanza
 di riduzione dei premi.
 2Se il premio effettivamente dovuto dal beneficiario di prestazioni complementari all’AVS/AI al suo
@@ -744,36 +744,13 @@ Art. 4395 1I beneficiari di prestazioni ai sensi della legge sull’armonizzazio
 delle prestazioni sociali (Laps) sono esentati dal presentare l’istanza di riduzione dei premi.
 2La riduzione dei premi corrisponde all’importo massimo ai sensi dell’art. 34, a cui si applica il
 coefficiente cantonale di finanziamento giusta la presente legge.
-Art. modificato dalla L 3.11.2014; in vigore dal 1.1.2015 - BU 2014, 587; precedenti modifiche: BU 2006,
-201; BU 2010, 297.
-85 Nota marginale modificata dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
-86 Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
-87 Sezione introdotta dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
-88 Nota marginale modificata dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
-89 Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
-90 Lett. modificata dalla L 3.11.2014; in vigore dal 1.1.2015 - BU 2014, 587.
-91 Nota marginale modificata dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
-92 Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297; precedente modifica: BU 2007,
-48.
-93 Sezione introdotta dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
-94 Art. modificato dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 54; precedenti modifiche: BU 2007,
-48; BU 2010, 297.
-95 Art. reintrodotto dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297; precedente modifica: BU
-2007, 48.
-84
-
-12
-
-853.100
 3L’importo di riduzione dei premi a favore dell’unità di riferimento non può oltrepassare la lacuna di
 reddito definita ai sensi della Laps. Se la stessa è inferiore all’ammontare di riduzione dei premi, si
 riconosce quest’ultimo importo.
 4L’importo di riduzione dei premi non può oltrepassare l’ammontare del premio effettivo a carico dei
 membri dell’unità di riferimento.
 5Il regolamento disciplina i particolari.
-
-C. Situazione acquisita per le unità di riferimento
-con reddito disponibile inferiore o uguale al limite
+C. Situazione acquisita per le unità di riferimento con reddito disponibile inferiore o uguale al limite
 di fabbisogno ai sensi della Laps
 Art. 43a96 1Le unità di riferimento con reddito disponibile inferiore o uguale al limite di fabbisogno
 ai sensi della Laps, senza computo della pigione, mantengono la situazione acquisita con la legge
@@ -786,17 +763,35 @@ all’anno per gli assicurati di età compresa tra i 18 e i 25 anni e di fr. 1�
 assicurati fino all’età di 18 anni;
 b) PMR x coefficiente cantonale di finanziamento pari al 73.5%, per le unità di riferimento con un
 reddito disponibile inferiore o uguale al 50% del limite di fabbisogno;
-c) PMR x coefficiente cantonale di finanziamento pari al 70%, per le unità di riferimento con un
+
+Lett. modificata dalla L 3.11.2014; in vigore dal 1.1.2015 - BU 2014, 587.
+Nota marginale modificata dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
+92 Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297; precedente modifica: BU 2007,
+48.
+93 Sezione introdotta dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
+94 Art. modificato dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 54; precedenti modifiche: BU 2007,
+48; BU 2010, 297.
+95 Art. reintrodotto dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297; precedente modifica: BU
+2007, 48.
+96 Art. introdotto dalla L 3.11.2014; in vigore dal 1.1.2015 - BU 2014, 587.
+90
+91
+
+12
+
+853.100
+c)
+
+PMR x coefficiente cantonale di finanziamento pari al 70%, per le unità di riferimento con un
 reddito disponibile superiore al 50%, ma inferiore o uguale al 100% del limite di fabbisogno.
 Sezione VI97
 Restituzione da parte degli assicuratori malattie negli anni 2015, 2016 e 2017
 per premi pagati in eccesso
-A. Richiedenti la riduzione dei premi
-(art. 106-106c LAMal)
+
+A. Richiedenti la riduzione dei premi (art. 106-106c LAMal)
 Art. 43b98 Per gli anni 2015, 2016 e 2017, dal premio medio di riferimento è dedotto l’importo di fr.
 90.–.
-B. Assicurati beneficiari di prestazioni
-complementari AVS/AI
+B. Assicurati beneficiari di prestazioni complementari AVS/AI
 Art. 43c99 Per gli anni 2015, 2016 e 2017 dalla riduzione dei premi per gli assicurati beneficiari di
 prestazioni complementari AVS/AI è dedotto l’importo di fr. 90.–.
 Capitolo IV100
@@ -806,24 +801,7 @@ Norme di procedura
 A. Informazione102
 Art. 44103 Il Consiglio di Stato informa sulla possibilità di accedere alla riduzione dei premi
 nell’assicurazione obbligatoria delle cure medico-sanitarie.
-
 B. Controllo104
-
-Art. introdotto dalla L 3.11.2014; in vigore dal 1.1.2015 - BU 2014, 587.
-Sezione introdotta dalla L 17.12.2014; in vigore dal 1.1.2015 - BU 2015, 35.
-98 Art. introdotto dalla L 17.12.2014; in vigore dal 1.1.2015 - BU 2015, 35.
-99 Art. introdotto dalla L 17.12.2014; in vigore dal 1.1.2015 - BU 2015, 35.
-100 Capitolo modificato dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
-101 Sezione modificata dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
-102 Nota marginale modificata dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
-103 Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
-104 Nota marginale modificata dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
-96
-97
-
-13
-
-853.100
 Art. 45105 1Gli assicuratori presentano i conteggi di chiusura relativi all’applicazione della riduzione
 dei premi.
 Il regolamento disciplina i particolari.
@@ -840,25 +818,15 @@ Tale diritto è escluso se all’assicurato non è riconosciuta la situazione di
 B. Istanza109
 Art. 47110 La richiesta di riduzione retroattiva deve essere presentata in forma scritta da parte
 dell’assicurato, salvo nei casi di soppressione delle prestazioni complementari AVS/AI.
-C. Motivazioni111
-Art. 48112 1L’istanza di riduzione retroattiva deve indicare i motivi dell’impedimento ad agire nei
-termini stabiliti dalla legge o dal regolamento.
-2Essa è accolta solo se suffragata da motivi fondati.
-Sezione III113
-Restituzione e condono
-Restituzione di prestazioni indebitamente
-percepite e condono114
-Art. 49115 1Le riduzioni dei premi indebitamente percepite devono essere restituite dal beneficiario
-all’assicuratore presso il quale egli è affiliato, oppure all’amministrazione cantonale nel caso di
-pagamenti diretti all’assicurato giusta la presente legge, o nei casi di perdita della PC AVS/AI.
-2Per la restituzione o il condono dell’obbligo di restituzione è applicabile per analogia la legge sulla
-parte generale del diritto delle assicurazioni sociali (LPGA), del 6 ottobre 2000.
-TITOLO IVA116
-Ripartizione degli oneri tra Cantone e Comuni
 
-A. Quota parte a carico dei Comuni
-I. In generale
-
+Sezione introdotta dalla L 17.12.2014; in vigore dal 1.1.2015 - BU 2015, 35.
+Art. introdotto dalla L 17.12.2014; in vigore dal 1.1.2015 - BU 2015, 35.
+99 Art. introdotto dalla L 17.12.2014; in vigore dal 1.1.2015 - BU 2015, 35.
+100 Capitolo modificato dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
+101 Sezione modificata dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
+102 Nota marginale modificata dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
+103 Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
+104 Nota marginale modificata dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
 105 Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297; precedente modifica: BU 2008,
 109.
 106 Titolo modificato dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297; precedente modifica: BU
@@ -868,19 +836,28 @@ I. In generale
 109.
 109 Nota marginale modificata dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
 110 Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
-111 Nota marginale modificata dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297; precedente
-modifica: BU 2006, 201.
-112 Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297; precedente modifica: BU 2006,
-201.
-113 Sezione introdotta dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
-114 Nota marginale modificata dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
-115 Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297; precedente modifica: BU 2008,
-109.
-116 Titolo introdotto dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
+97
+98
 
-14
+13
 
 853.100
+C. Motivazioni111
+Art. 48112 1L’istanza di riduzione retroattiva deve indicare i motivi dell’impedimento ad agire nei
+termini stabiliti dalla legge o dal regolamento.
+2Essa è accolta solo se suffragata da motivi fondati.
+Sezione III113
+Restituzione e condono
+Restituzione di prestazioni indebitamente percepite e condono114
+Art. 49115 1Le riduzioni dei premi indebitamente percepite devono essere restituite dal beneficiario
+all’assicuratore presso il quale egli è affiliato, oppure all’amministrazione cantonale nel caso di
+pagamenti diretti all’assicurato giusta la presente legge, o nei casi di perdita della PC AVS/AI.
+2Per la restituzione o il condono dell’obbligo di restituzione è applicabile per analogia la legge sulla
+parte generale del diritto delle assicurazioni sociali (LPGA), del 6 ottobre 2000.
+TITOLO IVA116
+Ripartizione degli oneri tra Cantone e Comuni
+A. Quota parte a carico dei Comuni
+I. In generale
 1L’onere dei contributi previsti dalla presente legge, dedotti i sussidi federali, è assunto
 Art. 50
 dai Comuni e dal Cantone.
@@ -888,7 +865,6 @@ dai Comuni e dal Cantone.
 che si ottiene dividendo l’onere complessivo, relativamente all’anno di computo, per il numero degli
 abitanti residenti nel Cantone al 31 dicembre e moltiplicando il quoziente per il numero degli abitanti
 del Comune.
-
 II. In particolare
 Art. 51117 La partecipazione annua del singolo Comune agli oneri derivanti dall’applicazione della
 presente legge, della legge sul servizio medico nelle zone di montagna e della legge concernente
@@ -905,6 +881,28 @@ Art. 59
 Art. 60-62 ...121
 TITOLO V
 Pianificazione
+
+Nota marginale modificata dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297; precedente
+modifica: BU 2006, 201.
+112 Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297; precedente modifica: BU 2006,
+201.
+113 Sezione introdotta dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
+114 Nota marginale modificata dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
+115 Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297; precedente modifica: BU 2008,
+109.
+116 Titolo introdotto dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
+117 Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297; precedenti modifiche: BU
+2002, 420; BU 2007, 710.
+118 Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
+119 Art. abrogati dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
+120 Art. abrogato dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297; precedente modifica: BU 2006,
+201.
+121 Art. abrogati dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
+111
+
+14
+
+853.100
 A. Scopo e oggetto122
 Art. 63123 1La pianificazione definisce l’offerta intesa a coprire il fabbisogno di cure della
 popolazione ai sensi dell’art. 39 LAMal.
@@ -927,23 +925,6 @@ Cantone.
 4Allo scopo di assicurare l’offerta necessaria a coprire il fabbisogno di cure il Consiglio di Stato può
 sottoscrivere convenzioni con altri Cantoni e istituti extracantonali.
 C. Modalità di pianificazione
-Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297; precedenti modifiche: BU
-2002, 420; BU 2007, 710.
-118 Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
-119 Art. abrogati dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
-120 Art. abrogato dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297; precedente modifica: BU 2006,
-201.
-121 Art. abrogati dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
-122 Nota marginale modificata dalla L 5.6.2001; in vigore dal 1.7.2001 - BU 2001, 264.
-123 Art. modificato dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301; precedente modifica: BU 2001,
-264.
-124 Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
-125 Lett. introdotta dalla L 15.12.2015; in vigore dal 15.3.2016 - BU 2016, 146.
-117
-
-15
-
-853.100
 Art. 63b126 La pianificazione è riferita alle prestazioni per quanto concerne gli ospedali somatici acuti
 e le case per partorienti, alle prestazioni o alle capacità per la riabilitazione e la cura di malattie
 psichiatriche in ospedale, alle capacità per le case di cura e i reparti acuti di minore intensità.
@@ -969,6 +950,23 @@ d) la disponibilità e la capacità dell’istituto ad adempiere al mandato di p
 2Nel valutare l’economicità e la qualità, il Cantone considera in particolare:
 a) l’efficienza della fornitura di prestazioni;
 b) la prova della qualità necessaria;
+Nota marginale modificata dalla L 5.6.2001; in vigore dal 1.7.2001 - BU 2001, 264.
+Art. modificato dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301; precedente modifica: BU 2001,
+264.
+124 Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
+125 Lett. introdotta dalla L 15.12.2015; in vigore dal 15.3.2016 - BU 2016, 146.
+126 Art. modificato dalla L 15.12.2015; in vigore dal 15.3.2016 - BU 2016, 146; precedente modifica: BU
+2011, 301.
+127 Art. modificato dalla L 15.12.2015; in vigore dal 15.3.2016 - BU 2016, 146; precedente modifica: BU
+2011, 301.
+128 Art. modificato dalla L 15.12.2015; in vigore dal 15.3.2016 - BU 2016, 146; precedente modifica: BU
+2011, 301.
+122
+123
+
+15
+
+853.100
 c) nel settore ospedaliero, il numero minimo di casi e lo sfruttamento di sinergie.
 3Il Cantone tiene pure conto della libertà di scelta dell’assicurato e dell’obbligo di ammissione degli
 istituti.
@@ -989,23 +987,6 @@ pianificazione sanitaria, nella quale sono rappresentati tutti gli ambienti inte
 Conferenze regionali della sanità, nelle quali sono rappresentati tutti gli ambienti interessati di ogni
 regione.
 H. Competenze del Gran Consiglio132
-Art. modificato dalla L 15.12.2015; in vigore dal 15.3.2016 - BU 2016, 146; precedente modifica: BU
-2011, 301.
-127 Art. modificato dalla L 15.12.2015; in vigore dal 15.3.2016 - BU 2016, 146; precedente modifica: BU
-2011, 301.
-128 Art. modificato dalla L 15.12.2015; in vigore dal 15.3.2016 - BU 2016, 146; precedente modifica: BU
-2011, 301.
-129 Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
-130 Nota marginale modificata dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301; precedente
-modifica: BU 2001, 264.
-131 Art. modificato dalla L 5.6.2001; in vigore dal 1.7.2001 - BU 2001, 264.
-132 Nota marginale modificata dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301; precedente
-modifica: BU 2001, 264.
-126
-
-16
-
-853.100
 Art. 65133 Il Consiglio di Stato trasmette con un messaggio la pianificazione al Gran Consiglio, il
 quale sulla base di un rapporto commissionale la approva o la respinge o la modifica sentito il parere
 scritto del Consiglio di Stato e della Commissione della gestione e delle finanze.
@@ -1017,7 +998,7 @@ applica la medesima procedura prevista per l’adozione.
 3Revisioni di minore entità sono di competenza del Consiglio di Stato.
 4Il Consiglio di Stato adegua l’elenco in caso di revoca del mandato di prestazioni ai sensi dell’art.
 66r cpv. 3.
-TITOLO VBIS136
+TITOLO Vbis136
 Finanziamento delle prestazioni di cura erogate negli ospedali (Art. 39 cpv. 1 LAMal)
 e nei reparti acuti di minore intensità (Art. 39 cpv. 3 LAMal)
 Capitolo I137
@@ -1026,7 +1007,30 @@ A. Principio
 Art. 66a138 1Il Cantone partecipa al finanziamento delle prestazioni di cura ospedaliera ai sensi
 dell’assicurazione obbligatoria delle cure medico-sanitarie dei fornitori di prestazioni autorizzati a
 esercitare a carico della LAMal e che figurano sull’elenco ai sensi dell’art. 39 cpv. 1 lett. e LAMal.
+Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
+Nota marginale modificata dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301; precedente
+modifica: BU 2001, 264.
+131 Art. modificato dalla L 5.6.2001; in vigore dal 1.7.2001 - BU 2001, 264.
+132 Nota marginale modificata dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301; precedente
+modifica: BU 2001, 264.
+133 Art. modificato dalla L 5.6.2001; in vigore dal 1.7.2001 - BU 2001, 264.
+134 Nota marginale modificata dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301; precedente
+modifica: BU 2001, 264.
+135 Art. modificato dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301; precedente modifica: BU 2001,
+264.
+136 Titolo modificato dalla L 15.12.2015; in vigore dal 15.3.2016 - BU 2016, 146; precedente modifica: BU
+2011, 301.
+137 Capitolo introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
+138 Art. modificato dalla L 15.12.2015; in vigore dal 15.3.2016 - BU 2016, 146; precedente modifica: BU
+2011, 301.
+129
+130
+
+16
+
+853.100
 2Il Cantone partecipa al finanziamento delle prestazioni erogate nei reparti acuti di minore intensità
+
 autorizzati a esercitare a carico della LAMal e che figurano sull’elenco ai sensi dell’art. 39 cpv. 3
 LAMal.
 B. Fornitori di prestazioni
@@ -1044,28 +1048,6 @@ LAMal e, per i reparti acuti di minore intensità, anche dai pazienti.
 2Il Cantone può finanziare i costi riconosciuti delle prestazioni economicamente di interesse
 generale ai sensi dell’art. 49 cpv. 3 LAMal.
 B. Contributo globale
-
-Art. modificato dalla L 5.6.2001; in vigore dal 1.7.2001 - BU 2001, 264.
-Nota marginale modificata dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301; precedente
-modifica: BU 2001, 264.
-135 Art. modificato dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301; precedente modifica: BU 2001,
-264.
-136 Titolo modificato dalla L 15.12.2015; in vigore dal 15.3.2016 - BU 2016, 146; precedente modifica: BU
-2011, 301.
-137 Capitolo introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
-138 Art. modificato dalla L 15.12.2015; in vigore dal 15.3.2016 - BU 2016, 146; precedente modifica: BU
-2011, 301.
-139 Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
-140 Lett. introdotta dalla L 15.12.2015; in vigore dal 15.3.2016 - BU 2016, 146.
-141 Capitolo introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
-142 Art. modificato dalla L 15.12.2015; in vigore dal 15.3.2016 - BU 2016, 146; precedente modifica: BU
-2011, 301.
-133
-134
-
-17
-
-853.100
 Art. 66d143 1Il Consiglio di Stato fissa annualmente per ogni fornitore di prestazioni un contributo
 globale sulla base del mandato di prestazioni, della relativa attività e nel rispetto delle disposizioni
 legali e degli accordi vigenti in materia tariffale.
@@ -1104,16 +1086,36 @@ contributi a carico dei pazienti, stabiliti in CHF 30 a giornata per un massimo 
 altre partecipazioni assicurative;
 –
 altri ricavi d’esercizio.
+Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
+Lett. introdotta dalla L 15.12.2015; in vigore dal 15.3.2016 - BU 2016, 146.
+141 Capitolo introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
+142 Art. modificato dalla L 15.12.2015; in vigore dal 15.3.2016 - BU 2016, 146; precedente modifica: BU
+2011, 301.
+143 Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
+144 Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
+145 Art. introdotto dalla L 15.12.2015; in vigore dal 15.3.2016 - BU 2016, 146.
+139
+140
+
+17
+
+853.100
 III. Prestazioni economicamente di interesse generale
 Art. 66f146 Il Cantone può determinare l’ammontare del contributo relativo ai costi riconosciuti delle
 prestazioni economicamente di interesse generale ai sensi dell’art. 49 cpv. 3 LAMal tenendo conto
 in particolare delle disposizioni federali e di altre norme applicabili.
 D. Contratto di prestazione
 I. Principio
-Art. 66g147 Il Consiglio di Stato stipula con i fornitori di prestazioni dei contratti quadro e dei contratti
+Art. 66g147 1Il Consiglio di Stato stipula con i fornitori di prestazioni dei contratti quadro e dei contratti
 di prestazione annuali.
+3La sottoscrizione di un contratto di prestazione, nella misura in cui i rapporti di impiego non sono
+disciplinati da normative di diritto pubblico, è subordinata alla verifica del rispetto delle condizioni di
+lavoro usuali del settore da comprovare tramite l’attestazione di adesione a un contratto collettivo di
+lavoro (CCL) o, nel caso in cui l’istituto non ne avesse sottoscritto uno, la certificazione emanata
+dalla commissione paritetica del settore che, come da mandato conferito dal Consiglio di Stato,
+attesti la conformità dei contratti individuali.148
 II. Contratto quadro
-Art. 66h148 1Il contratto quadro regola i principi generali e gli impegni tra il Cantone e i singoli fornitori
+Art. 66h149 1Il contratto quadro regola i principi generali e gli impegni tra il Cantone e i singoli fornitori
 di prestazioni relativi alle prestazioni finanziate dal Cantone.
 2Esso definisce in particolare:
 a) la tipologia di prestazioni;
@@ -1125,25 +1127,11 @@ d) gli obblighi di assistenza;
 e) il rispetto delle condizioni di lavoro usuali del settore;
 f) le modalità di calcolo del contributo e dei suoi adeguamenti;
 g) la natura, le modalità e la frequenza dei dati da trasmettere;
-Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
-Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
-145 Art. introdotto dalla L 15.12.2015; in vigore dal 15.3.2016 - BU 2016, 146.
-146 Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
-147 Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
-148 Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
-143
-144
-
-18
-
-853.100
-h)
-
-le disposizioni relative alla sua approvazione e al suo rinnovo, come pure a eventuali
+h) le disposizioni relative alla sua approvazione e al suo rinnovo, come pure a eventuali
 aggiornamenti o revoca.
 3Esso è concluso di regola per una durata di quattro anni.
 III. Contratto di prestazione annuale
-Art. 66i149 1Il contratto di prestazione annuale regola nel dettaglio i diritti e i doveri dei fornitori di
+Art. 66i150 1Il contratto di prestazione annuale regola nel dettaglio i diritti e i doveri dei fornitori di
 prestazioni e del Cantone nei limiti dell’art. 66h.
 2Esso definisce in particolare:
 a) il volume delle prestazioni da fornire;
@@ -1151,86 +1139,100 @@ b) i criteri di qualità;
 c) la remunerazione delle prestazioni;
 d) l’ammontare del contributo globale e gli eventuali adeguamenti.
 IV. Assenza di contratto
-Art. 66l150 In caso di assenza del contratto il Consiglio di Stato stabilisce in una decisione gli obblighi
+Art. 66l151 In caso di assenza del contratto il Consiglio di Stato stabilisce in una decisione gli obblighi
 relativi alla fornitura delle prestazioni, in particolare il tipo, il volume delle prestazioni, i criteri di
 qualità e le modalità di remunerazione.
 E. Strumenti di gestione
 1I fornitori di prestazioni devono disporre di strumenti di gestione adeguati conformi
-Art. 66m151
+Art. 66m152
 alle disposizioni federali in materia, in particolare di:
 a) una statistica delle prestazioni;
 b) una contabilità analitica;
 c) una contabilità degli investimenti.
 2Il Cantone e gli assicuratori LAMal possono consultare gli atti.
+Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
+Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
+148 Cpv. introdotto dalla L 9.12.2019; in vigore dal 1.4.2020 - BU 2020, 103.
+149 Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
+150 Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
+151 Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
+152 Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
+146
+147
+
+18
+
+853.100
 F. Trasmissione dei dati
-Art. 66n152 1I fornitori di prestazioni devono trasmettere al Cantone le statistiche previste dalla
+Art. 66n153 1I fornitori di prestazioni devono trasmettere al Cantone le statistiche previste dalla
 legislazione federale e tutti i dati necessari alla verifica dell’esecuzione dei contratti di prestazione.
 2La natura dei dati, le modalità e la frequenza di trasmissione sono definiti nel contratto quadro.
 G. Costi di investimento
-Art. 66o153 1I fornitori di prestazioni devono contabilizzare separatamente la quota parte di tariffa
+Art. 66o154 1I fornitori di prestazioni devono contabilizzare separatamente la quota parte di tariffa
 inerente gli investimenti secondo i principi fissati nel contratto quadro.
 2L’utilizzo va documentato e deve essere conforme alle disposizioni della presente legge e del
 contratto di quadro.
 H. Formazione non universitaria
-Art. 66p154 1L’attività di formazione non universitaria è definita nel contratto quadro.
+Art. 66p155 1L’attività di formazione non universitaria è definita nel contratto quadro.
 2La sua esecuzione deve essere documentata e la sua remunerazione deve essere conforme alle
 disposizioni della presente legge e del contratto quadro.
 I. Controllo
 I. Competenza
-Art. 66q155 1Il Consiglio di Stato esercita il controllo sul corretto adempimento dei contratti di
+Art. 66q156 1Il Consiglio di Stato esercita il controllo sul corretto adempimento dei contratti di
 prestazione.
 2Esso può stabilire nel contratto quadro misure speciali di vigilanza.
 II. Violazioni del contratto
-Art. 66r156 1In caso di violazione delle disposizioni legali, del mandato pianificatorio e/o dei contratti
+Art. 66r157 1In caso di violazione delle disposizioni legali, del mandato pianificatorio e/o dei contratti
 di prestazione il Consiglio di Stato può pronunciare contro i fornitori di prestazioni le seguenti
 sanzioni:
 a. l’ammonimento;
 b. la multa da fr. 500.– a fr. 200'000.–;
-Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
-Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
-151 Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
-152 Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
-153 Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
-154 Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
-155 Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
-156 Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
-149
-150
-
-19
-
-853.100
-c.
-d.
-
-la riduzione parziale del finanziamento;
-la rescissione con effetto immediato dei contratti di prestazione con soppressione totale del
+c. la riduzione parziale del finanziamento;
+d. la rescissione con effetto immediato dei contratti di prestazione con soppressione totale del
 finanziamento;
 e. la revoca del mandato di prestazione e l’esclusione temporanea o definitiva dall’elenco
 ospedaliero ai sensi dell’art. 63c in caso di gravi e/o ripetute violazioni.
 2Nei casi gravi la multa può essere cumulata con le sanzioni di cui al cpv. 1 lett. c) - e).
-3Per la restituzione del finanziamento si applicano per analogia gli art. 16 e segg. della Legge sui
+3Per la restituzione del finanziamento si applicano per analogia gli art. 16 e segg. della legge sui
 sussidi cantonali del 22 giugno 1994.
 III. Modifica delle circostanze
-Art. 66s157 Il contratto di prestazione è modificato in caso di cambiamenti importanti e imprevedibili
+Art. 66s158 Il contratto di prestazione è modificato in caso di cambiamenti importanti e imprevedibili
 delle circostanze, in particolare nel caso di modifiche della legislazione.
-Capitolo III158
+Capitolo III159
 Ricoveri fuori Cantone
 A. Libera scelta
-Art. 66t159 In caso di cura ospedaliera ai sensi della LAMal l’assicurato ha la libera scelta tra gli
+Art. 66t160 In caso di cura ospedaliera ai sensi della LAMal l’assicurato ha la libera scelta tra gli
 ospedali del Cantone di domicilio o tra quelli di un altro Cantone purché figuranti sui rispettivi elenchi.
 B. Prestazione con indicazione medica
-Art. 66u160 1In caso di cura ospedaliera per motivi di ordine medico, ai sensi dell’art. 41 cpv. 3bis
+Art. 66u161 1In caso di cura ospedaliera per motivi di ordine medico, ai sensi dell’art. 41 cpv. 3bis
 LAMal, in un ospedale non figurante nell’elenco del Cantone è necessaria un’autorizzazione del
 Cantone, salvo per i casi di urgenza.
+Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
+Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
+155 Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
+156 Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
+157 Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
+158 Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
+159 Capitolo introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
+160 Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
+161 Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
+153
+154
+
+19
+
+853.100
 2In caso di cura ospedaliera urgente in un ospedale che non figura nell’elenco del Cantone è
+
 necessario il rilascio di una garanzia di pagamento.
-3Il Consiglio di Stato designa l’istanza idonea a verificare se sono adempiuti i requisiti per
+Consiglio di Stato designa l’istanza idonea a verificare se sono adempiuti i requisiti per
 l’ottenimento dell’autorizzazione e il rilascio delle garanzie finanziarie.
 4Il Cantone e l’assicuratore si assumono la tariffa dell’ospedale curante secondo la quotaparte
 rispettiva giusta l’art. 49a LAMal.
+3Il
+
 C. Prestazione senza indicazione medica
-Art. 66v161 In caso di cura ospedaliera senza indicazione medica in un ospedale non figurante
+Art. 66v162 In caso di cura ospedaliera senza indicazione medica in un ospedale non figurante
 nell’elenco del Cantone, ma in quello di ubicazione dell’ospedale, il Cantone e l’assicuratore
 remunerano la loro quotaparte rispettiva giusta l’art. 49a LAMal al massimo secondo la tariffa più
 bassa applicata per la cura in questione in un ospedale figurante nell’elenco.
@@ -1246,29 +1248,16 @@ assicuratori, devono garantire un servizio sanitario efficiente in tutto il Cant
 disposizioni di legge e nel rispetto dei principi di equità e di economicità.
 2In particolare i fornitori di prestazioni e gli assicuratori prevedono nelle convenzioni tariffali norme
 destinate a garantire l’economicità delle prestazioni.
-
 A1. Convenzioni tariffali con gli ospedali
-
-Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
-Capitolo introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
-159 Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
-160 Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
-161 Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
-157
-158
-
-20
-
-853.100
-Art. 67a162 1Le prestazioni di cura ospedaliera a carico della assicurazione obbligatoria delle cure
+Art. 67a163 1Le prestazioni di cura ospedaliera a carico della assicurazione obbligatoria delle cure
 medico-sanitarie sono remunerate secondo tariffe basate su strutture uniformi approvate a livello
 nazionale.
 2Ogni tariffa riferita alle prestazioni è identica per ogni assicurato LAMal indipendentemente dalla
 copertura assicurativa.
 3Essa è negoziata annualmente dai partner tariffali.
 4Il Cantone assiste alle negoziazioni tariffali.
-B. Approvazione e fissazione della tariffa163
-Art. 68164 1Le convenzioni tariffali concernenti il Cantone Ticino sono approvate dal Consiglio di
+B. Approvazione e fissazione della tariffa164
+Art. 68165 1Le convenzioni tariffali concernenti il Cantone Ticino sono approvate dal Consiglio di
 Stato.
 2In caso di assenza di convenzione tariffale il Consiglio di Stato, sentite le parti interessate, stabilisce
 la tariffa.
@@ -1279,7 +1268,7 @@ C. Obblighi per i fornitori di prestazioni
 Art. 69
 o dall’autorità competente.
 2Essi non possono esigere remunerazioni superiori per prestazioni previste dalla LAMal o dalle
-relative Ordinanze.
+relative ordinanze.
 3Restano riservate le disposizioni particolari della LAMal in materia di protezione tariffale.
 Capitolo II
 Ricusa
@@ -1289,8 +1278,19 @@ Art. 70
 alla presente legge deve dichiararlo all’istanza designata dal Consiglio di Stato.
 2Il nominativo del fornitore di prestazioni che opta per la ricusa è pubblicato nel Foglio ufficiale.
 3L’effetto della ricusa prende inizio dalla data indicata nel Foglio ufficiale.
+Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
+Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
+164 Nota marginale modificata dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
+165 Art. modificato dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
+162
+163
+
+20
+
+853.100
 4Le ricuse pronunciate in virtù del previgente diritto mantengono la loro validità anche al momento
 dell’entrata in vigore della presente legge.
+
 Capitolo III
 Garanzia di qualità
 Norme generali
@@ -1307,53 +1307,55 @@ Disposizioni varie
 A.
 Art. 72
 
-...165
+...166
 
 B. Profarmacia
 Art. 73
 Per la dispensazione e la vendita al pubblico dei medicamenti fanno stato i disposti della
-Legge sulla promozione della salute e il coordinamento sanitario (Legge sanitaria).
+legge sulla promozione della salute e il coordinamento sanitario (legge sanitaria).
 TITOLO VIII
-Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
-Nota marginale modificata dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
-164 Art. modificato dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
-165 Art. abrogato dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301; precedente modifica: BU 2006,
-201.
-162
-163
-
-21
-
-853.100
 Contenzioso
 Capitolo I
 Tribunale cantonale delle assicurazioni
 A. Contestazioni nell’assicurazione sociale malattie
 1Le contestazioni degli assicuratori tra loro, con i loro membri o con terzi concernenti
 Art. 74
-diritti invocati dalle parti in virtù della LAMal, delle rispettive Ordinanze o delle disposizioni degli
+diritti invocati dalle parti in virtù della LAMal, delle rispettive ordinanze o delle disposizioni degli
 assicuratori, sono decise dal Tribunale cantonale delle assicurazioni.
-2È applicabile la Legge di procedura per le cause davanti al Tribunale cantonale delle assicurazioni.
+2È applicabile la legge di procedura per le cause davanti al Tribunale cantonale delle assicurazioni.
 B. Assicurazioni complementari (private)
-Art. 75166 Le contestazioni degli assicuratori tra loro, con i loro membri o con terzi concernenti le
+Art. 75167 Le contestazioni degli assicuratori tra loro, con i loro membri o con terzi concernenti le
 assicurazioni complementari all’assicurazione sociale contro le malattie o altri rami d’assicurazione
 sono decise dal Tribunale cantonale delle assicurazioni.
 C. Altre contestazioni
-Art. 76167 1Contro le decisioni emesse in virtù della presente legge, è data facoltà di reclamo
+Art. 76168 1Contro le decisioni emesse in virtù della presente legge, è data facoltà di reclamo
 all’organo amministrativo che le ha emesse entro 30 giorni dalla notificazione. È applicabile la legge
-sulla procedura amministrativa del 24 settembre 2013.168
+sulla procedura amministrativa del 24 settembre 2013.169
 2Contro le decisioni su reclamo di cui al cpv. 1, è data facoltà di ricorso al Tribunale cantonale delle
 assicurazioni entro 30 giorni dalla notificazione.
 3Contro le decisioni concernenti il rilascio dell’autorizzazione e la garanzia dell’assunzione dei costi
 per le ospedalizzazioni fuori Cantone non è dato reclamo e vi è la facoltà di ricorso diretto al
 Tribunale cantonale delle assicurazioni.
 4È riservato l’art. 76b.
-Capitolo Ibis169
+Capitolo Ibis170
 Tribunale cantonale amministrativo
-Art. 76a170 Le controversie derivanti dall’applicazione dei contratti di prestazioni sono di competenza
+Art. abrogato dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301; precedente modifica: BU 2006,
+201.
+167 Art. modificato dalla L 20.9.2016; in vigore dal 1.1.2017 - BU 2016, 511; precedente modifica: BU 2010,
+326.
+168 Art. modificato dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301; precedenti modifiche: BU
+1999, 41; BU 2006, 201.
+169 Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 481.
+170 Capitolo introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
+166
+
+21
+
+853.100
+Art. 76a171 Le controversie derivanti dall’applicazione dei contratti di prestazioni sono di competenza
 del Tribunale cantonale amministrativo quale istanza unica ai sensi dell’articolo 91 lettera b) della
 legge sulla procedura amministrativa del 24 settembre 2013.
-Art. 76b171 Contro le decisioni del Consiglio di Stato in materia di finanziamento è dato ricorso al
+Art. 76b172 Contro le decisioni del Consiglio di Stato in materia di finanziamento è dato ricorso al
 Tribunale cantonale amministrativo.
 Capitolo II
 Tribunale arbitrale
@@ -1364,27 +1366,11 @@ arbitrale, con giurisdizione su tutto il Cantone.
 2Il Tribunale arbitrale si compone di un presidente neutrale e, in numero uguale, di una
 rappresentanza di ciascuno degli assicuratori e dei fornitori di prestazioni.
 3L’organizzazione e la procedura del Tribunale arbitrale sono regolate dal Consiglio di Stato; per le
-decisioni, oltre alle spese, è dovuta una tassa da 100.– a 10'000.– franchi.172
+decisioni, oltre alle spese, è dovuta una tassa da 100.– a 10'000.– franchi.173
 4Le convenzioni tariffali o relative al controllo della qualità delle prestazioni possono prevedere una
 Commissione cantonale paritetica per una procedura di conciliazione.
 In questo caso il Tribunale arbitrale può essere adito solo dopo aver esperito una procedura
-conciliativa, entro 30 giorni dalla notifica della risoluzione della Commissione paritetica.173
-
-166 Art. modificato dalla L 20.9.2016; in vigore dal 1.1.2017 - BU 2016, 511; precedente modifica: BU 2010,
-326.
-167 Art. modificato dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301; precedenti modifiche: BU
-1999, 41; BU 2006, 201.
-168 Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 481.
-169 Capitolo introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
-170 Art. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 476; precedente modifica: BU 2011,
-301.
-171 Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
-172 Cpv. modificato dalla L 30.11.2010; in vigore dal 1.1.2011 - BU 2011, 42.
-173 Cpv. modificato dalla L 10.5.2006; in vigore dal 4.7.2006 - BU 2006, 201.
-
-22
-
-853.100
+conciliativa, entro 30 giorni dalla notifica della risoluzione della Commissione paritetica.174
 Capitolo III
 Sentenze dei Tribunali
 Trasmissione
@@ -1417,8 +1403,18 @@ Art. 81
 fossero Casse malati riconosciute per rischi coperti dall’assicurazione medico-sanitaria obbligatoria
 secondo la LAMal, decadono all’entrata in vigore di quest’ultima.
 2I premi pagati per il periodo posteriore l’entrata in vigore della LAMal devono essere restituiti.
+Art. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 476; precedente modifica: BU 2011,
+301.
+172 Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
+173 Cpv. modificato dalla L 30.11.2010; in vigore dal 1.1.2011 - BU 2011, 42.
+174 Cpv. modificato dalla L 10.5.2006; in vigore dal 4.7.2006 - BU 2006, 201.
+171
+
+22
+
+853.100
 A1. Nuovi diritti e limiti dal 2010
-Art. 81a174 1A partire dall’anno 2010, il sussidio minimo è garantito anche ai seguenti assicurati:
+Art. 81a175 1A partire dall’anno 2010, il sussidio minimo è garantito anche ai seguenti assicurati:
 a. le persone sole il cui reddito (di cui all’art. 29 cpv. 1 lett. a) è compreso tra fr. 20'000.– e fr.
 22'000.–;
 b. le famiglie il cui reddito (di cui all’art. 29 cpv. 1 lett. b) è compreso tra fr. 32'000.– e fr. 34'000.–;
@@ -1427,7 +1423,7 @@ c. le famiglie il cui reddito di riferimento (di cui all’art. 32 cpv. 2) è co
 d. le altre famiglie il cui reddito (di cui all’art. 46 cpv. 1) è compreso tra fr. 60'000.– e fr. 65'000.–.
 2In deroga all’art. 28 cpv. 2, l’istanza di sussidio per l’anno 2010 degli assicurati di cui al cpv. 1 può
 essere presentata entro il 31 marzo 2010.
-Art. 81b175 1Per l’anno 2011, il sussidio minimo è garantito anche ai seguenti assicurati:
+Art. 81b176 1Per l’anno 2011, il sussidio minimo è garantito anche ai seguenti assicurati:
 a. le persone sole il cui reddito (di cui all’art. 29 cpv. 1 lett. a) è compreso tra fr. 22'000.– e fr.
 28'000.–;
 b. le famiglie il cui reddito (di cui all’art. 29 cpv. 1 lett. b) è compreso tra fr. 34'000.– e fr. 40'000.–;
@@ -1440,17 +1436,8 @@ presentata entro il 30 aprile 2011.
 B.
 Art. 82
 
-...176
+...177
 
-Art. introdotto dalla L 15.12.2009; in vigore dal 1.1.2010 - BU 2010, 46.
-Art. introdotto dalla L 13.12.2010; in vigore dal 1.1.2011 - BU 2011, 95.
-176 Art. abrogato dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
-174
-175
-
-23
-
-853.100
 C. Servizio medico nelle regioni di montagna
 1Il Cantone e i Comuni assumono gli oneri derivanti dall’applicazione delle convenzioni
 Art. 83
@@ -1458,74 +1445,75 @@ per il servizio medico nelle regioni di montagna, stipulate ai sensi del previge
 scadenza delle stesse.
 2Le convenzioni in atto all’entrata in vigore della presente legge mantengono la loro validità nella
 forma e nella sostanza fino al termine di scadenza.
-D. Assicurati con sospensione di prestazioni LAMal
-o in mora con i pagamenti
-Art. 83a177 Per i crediti riferiti all’assicurazione obbligatoria delle cure medico-sanitarie maturati
+D. Assicurati con sospensione di prestazioni LAMal o in mora con i pagamenti
+Art. 83a178 Per i crediti riferiti all’assicurazione obbligatoria delle cure medico-sanitarie maturati
 prima del 1. gennaio 2012 si applica il diritto previgente.
 E. Disposizione transitoria federale
-Art. 83b178 1Il Cantone non assume i premi e le partecipazioni ai costi in arretrato scaduti al
+Art. 83b179 1Il Cantone non assume i premi e le partecipazioni ai costi in arretrato scaduti al
 momento dell’entrata in vigore della modifica dell’art. 64a LAMal.
 2Si richiama il capoverso 2 delle Disposizioni transitorie della modifica del 19 marzo 2010
 riguardante l’art. 64a LAMal.
 F. Valutazione
-Art. 83c179 Trascorsi due anni dell’entrata in vigore della modifica del 12 dicembre 2011, il Consiglio
+Art. 83c180 Trascorsi due anni dell’entrata in vigore della modifica del 12 dicembre 2011, il Consiglio
 di Stato presenta al Gran Consiglio una valutazione dell’efficacia, delle conseguenze economiche e
 dell’impatto sui Comuni delle misure introdotte.
 La valutazione riguarda anche il ruolo svolto del Cantone, dai Comuni, dalle CTR e dagli assicuratori
 malattia, per prevenire, gestire e risolvere il problema degli assicurati morosi.
 G. Disposizione transitoria relativa alla competenza per le assicurazioni complementari (private)
-Art. 83d180 Le procedure pendenti inoltrate dopo il 31 dicembre 2010 sono trasmesse d’ufficio al
+Art. 83d181 Le procedure pendenti inoltrate dopo il 31 dicembre 2010 sono trasmesse d’ufficio al
 Tribunale cantonale delle assicurazioni.
 TITOLO XI
+Art. introdotto dalla L 15.12.2009; in vigore dal 1.1.2010 - BU 2010, 46.
+Art. introdotto dalla L 13.12.2010; in vigore dal 1.1.2011 - BU 2011, 95.
+177 Art. abrogato dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
+178 Art. introdotto dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 49.
+179 Art. introdotto dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 49.
+180 Art. introdotto dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 49.
+181 Art. introdotto dalla L 20.9.2016; in vigore dal 1.1.2017 - BU 2016, 511.
+175
+176
+
+23
+
+853.100
 Disposizioni finali
-A. Valutazione della riduzione dei premi
-e del premio medio di riferimento181
-Art. 84182 1Dopo due anni di applicazione della riforma delle riduzioni dei premi (art. 23 e segg.)
+A. Valutazione della riduzione dei premi e del premio medio di riferimento182
+Art. 84183 1Dopo due anni di applicazione della riforma delle riduzioni dei premi (art. 23 e segg.)
 proposta con il messaggio 6264, il Consiglio di Stato presenterà al Gran Consiglio un rapporto di
 valutazione dei suoi effetti, se del caso corredato dai correttivi legislativi necessari.
 2Entro fine giugno 2015, con riferimento al messaggio n. 6982, il Consiglio di Stato presenterà al
 Gran Consiglio la valutazione degli effetti dovuti alla determinazione del premio medio di riferimento
 sulla sola base del modello assicurativo medico di famiglia (principi, formula e importo), corredata
-dalle modifiche legislative per una sua entrata in vigore dopo il 1° gennaio 2016.183
+dalle modifiche legislative per una sua entrata in vigore dopo il 1° gennaio 2016.184
 3Il Consiglio di Stato presenterà al Gran Consiglio entro fine marzo 2017 una modifica legislativa
 per calcolare il premio medio di riferimento sulla base delle assicurazioni con scelta limitata del
-fornitore di prestazioni meno care.184
-B. Disposizione transitoria della modifica
-del 15.12.2015
-Art. 84a185 1Se non concordato diversamente tra le parti, per due anni dall’entrata in vigore della
+fornitore di prestazioni meno care.185
+B. Disposizione transitoria della modifica del 15.12.2015
+Art. 84a186 1Se non concordato diversamente tra le parti, per due anni dall’entrata in vigore della
 presente modifica di legge, i reparti acuti di minore intensità fatturano:
 a) le prestazioni di cura e assistenza in base ai criteri di cui agli art. 7 e segg. OPre;
 b) le prestazioni mediche, diagnostiche e terapeutiche all’atto;
-Art. introdotto dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 49.
-Art. introdotto dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 49.
-179 Art. introdotto dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 49.
-180 Art. introdotto dalla L 20.9.2016; in vigore dal 1.1.2017 - BU 2016, 511.
-181 Nota marginale modificata dalla L 3.11.2014; in vigore dal 1.1.2015 - BU 2014, 587; precedente
-modifica: BU 2010, 297.
-182 Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
-183 Cpv. introdotto dalla L 3.11.2014; in vigore dal 1.1.2015 - BU 2014, 587.
-184 Cpv. introdotto dalla L 20.9.2016; in vigore dal 1.1.2018 - BU 2016, 447.
-185 Art. introdotto dalla L 15.12.2015; in vigore dal 15.3.2016 - BU 2016, 146.
-177
-178
-
-24
-
-853.100
 c) i medicamenti e i mezzi ausiliari per singola fornitura.
 2Alla fine dei due anni i partner tariffali valuteranno i dati a disposizione per stabilire la
 remunerazione a forfait a contare dal terzo anno, sulla base della fatturazione analitica.
 C. Abrogazione
 Art. 85
 Con l’entrata in vigore della presente legge sono abrogati:
-a) il Decreto legislativo di applicazione della LAMal, del 18 dicembre 1995;
-b) il Decreto legislativo concernente le vie di diritto in caso di ospedalizzazioni fuori Cantone.
+a) il decreto legislativo di applicazione della LAMal, del 18 dicembre 1995;
+b) il decreto legislativo concernente le vie di diritto in caso di ospedalizzazioni fuori Cantone.
 D. Entrata in vigore
 Art. 86
 Trascorsi i termini per l’esercizio del referendum, la presente legge, unitamente al suo
 allegato di modifica di altre leggi, è pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi
 del Cantone Ticino ed entra in vigore con effetto retroattivo al 1° gennaio 1996.
-
 Pubblicata nel BU 1997, 379.
 
-25
+Nota marginale modificata dalla L 3.11.2014; in vigore dal 1.1.2015 - BU 2014, 587; precedente
+modifica: BU 2010, 297.
+183 Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
+184 Cpv. introdotto dalla L 3.11.2014; in vigore dal 1.1.2015 - BU 2014, 587.
+185 Cpv. introdotto dalla L 20.9.2016; in vigore dal 1.1.2018 - BU 2016, 447.
+186 Art. introdotto dalla L 15.12.2015; in vigore dal 15.3.2016 - BU 2016, 146.
+182
+
+24
