@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "546a"
 title: "Reglement über das Weiterbildungsangebot CAS «Palliative Care» der Universität Luzern und des Luzerner Kantonsspitals"
 lang: "de"
-version: "2019-07-01"
-source: "https://www.lexfind.ch/tolv/62857/de"
+version: "2020-04-01"
+source: "https://www.lexfind.ch/tolv/185560/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11934"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Reglement
 über das Weiterbildungsangebot CAS «Palliative
 Care» der Universität Luzern und des Luzerner
 Kantonsspitals *
-vom 19. Dezember 2018 (Stand 1. Juli 2019)
+vom 19. Dezember 2018 (Stand 1. April 2020)
 
 Der Universitätsrat der Universität Luzern,
 gestützt auf § 16 Absatz 1g des Universitätsgesetzes vom 17. Januar 2000 1,
@@ -73,8 +73,8 @@ Soweit dieses Reglement keine besonderen Bestimmungen aufstellt, gilt das Rahmen
 § 3
 
 Akademische Aufsicht
-Das Seminar Health Sciences and Health Policy der Kultur- und Sozialwissenschaftlichen Fakultät und ab August 2019 das Departement für Gesundheitswissenschaften und
-Medizin der Universität Luzern üben die akademische Aufsicht über das Weiterbildungsangebot aus.
+Das Departement Gesundheitswissenschaften und Medizin der Universität Luzern übt
+die akademische Aufsicht über das Weiterbildungsangebot aus. *
 1
 
 § 4
@@ -109,6 +109,10 @@ e.
 Antrag der Studiengebühren zuhanden der Rektorin oder des Rektors,
 f.
 Entscheid über die Annahme und Verwendung von Drittmitteln3,
+g.
+Entscheidung über die Vergabe von Stipendien,
+h.
+Entscheid bei Unkorrektheiten bei Leistungsnachweisen,
 2
 3
 
@@ -119,15 +123,10 @@ Nr. 546a
 
 3
 
-g.
-h.
 i.
 
-Entscheidung über die Vergabe von Stipendien,
-Entscheid bei Unkorrektheiten bei Leistungsnachweisen,
 Antrag an das Departement für Gesundheitswissenschaften und Medizin zur Verleihung der Titel,
-j.
-Vorschlag an das Seminar für die Wahl der Mitglieder des Vorstands,
+j. * Vorschlag an das Departement für die Wahl der Mitglieder des Vorstandes,
 k.
 Bestellung des Studiengangmanagements,
 l.
@@ -182,15 +181,15 @@ und didaktischen Kriterien erfolgt.
 Für Dozentinnen und Dozenten der Universität Luzern besteht keine Verpflichtung und
 kein Anspruch zur Mitwirkung am Zertifikatslehrgang.
 
-4
-
-Nr. 546a
-
 § 7
 
 Umfang und Struktur des Weiterbildungsangebots
 Das Weiterbildungsangebot ist modular aufgebaut. Die Ziele und die Inhalte der Module werden in der Wegleitung des Zertifikatslehrgangs beschrieben.
 1
+
+4
+
+Nr. 546a
 
 2
 
@@ -207,8 +206,8 @@ Zusätzlich zur Absolvierung der Module muss eine schriftliche Arbeit (Zertifika
 § 8
 
 Zulassung
-Zum Zertifikatslehrgang kann zugelassen werden, wer über einen abgeschlossenen
-Masterstudiengang eines Universitätsstudiums verfügt. Höchstens 20 Prozent der Teilnehmenden können «sur dossier» zugelassen werden.
+Zum Zertifikatslehrgang kann zugelassen werden, wer einen Abschluss an einer anerkannten Hochschule erworben hat und mindestens drei Jahre qualifizierte Berufserfahrung im Bereich Palliative Care oder in einem affinen Bereich nachweisen kann. Die
+Studienleitung kann darüber hinaus Personen «sur dossier» zulassen, wenn sie über vergleichbare Kompetenzen verfügen und Erfahrungen nachweisen können. *
 1
 
 2
@@ -246,20 +245,20 @@ Ein Modul gilt dann als bestanden, wenn der dazugehörige Leistungsnachweis mit 
 
 Die jeweilige Form des Leistungsnachweises wird von der Studiengangleitung in Absprache mit den zuständigen Dozierenden festgelegt.
 4
-5
 
 Die Leistungsnachweise werden mit «bestanden» oder «nicht bestanden» bewertet.
 
-Ein ungenügender Leistungsnachweis kann einmal wiederholt werden. Die Wiederholung muss innerhalb von drei Monaten nach Kenntnis des Nichtbestehens am nächstmöglichen Termin erfolgen. Andernfalls gilt er als definitiv nicht bestanden.
-
-Nr. 546a
-
 5
 
+Ein ungenügender Leistungsnachweis kann einmal wiederholt werden. Die Wiederholung muss innerhalb von drei Monaten nach Kenntnis des Nichtbestehens am nächstmöglichen Termin erfolgen. Andernfalls gilt er als definitiv nicht bestanden.
 6
 
 Für den erfolgreichen Abschluss Certified Advanced Study (CAS) ist eine Zertifikatsarbeit zu verfassen. Die Anforderungen an die Zertifikatsarbeit sind in der Wegleitung
 beschrieben.
+
+Nr. 546a
+
+5
 
 § 10
 
@@ -312,10 +311,6 @@ Die einzelnen Kurse sind kostendeckend durchzuführen. Über die Verwendung der
 Gewinne entscheidet die Universitätsleitung.
 1
 
-6
-
-Nr. 546a
-
 2
 
 Die Studiengebühren können auf Antrag an den Vorstand teilweise erlassen werden. Es
@@ -324,6 +319,11 @@ besteht kein Anspruch auf Reduktion der Studiengebühren bei einem freiwilligen 
 
 Die Honorare der Dozierenden werden vom Vorstand festgelegt. Dabei sind die geltenden Regeln der Universität Luzern einzuhalten. Die Mitglieder des Vorstands arbeiten
 ehrenamtlich. Spesen werden vergütet.
+
+6
+
+Nr. 546a
+
 4
 
 Die beanspruchten Querschnittsleistungen der Universität und des LUKS (Infrastruktur, Administration usw.) werden in Übereinstimmung mit den Richtlinien der Universität Luzern kostendeckend abgegolten.
@@ -352,22 +352,34 @@ Element
 Erlass
 Erlasstitel
 § 1 Abs. 1
+§ 3 Abs. 1
+§ 4 Abs. 4, j.
+§ 8 Abs. 1
 § 12 Abs. 1
 
 Beschlussdatum
 19.12.2018
 26.06.2019
 26.06.2019
+25.03.2020
+25.03.2020
+25.03.2020
 26.06.2019
 
 Inkrafttreten
 01.01.2019
 01.07.2019
 01.07.2019
+01.04.2020
+01.04.2020
+01.04.2020
 01.07.2019
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -376,6 +388,9 @@ Fundstelle G
 G 2018-107
 G 2019-033
 G 2019-033
+G 2020-026
+G 2020-026
+G 2020-026
 G 2019-033
 
 8
@@ -388,21 +403,33 @@ Beschlussdatum
 26.06.2019
 26.06.2019
 26.06.2019
+25.03.2020
+25.03.2020
+25.03.2020
 
 Inkrafttreten
 01.01.2019
 01.07.2019
 01.07.2019
 01.07.2019
+01.04.2020
+01.04.2020
+01.04.2020
 
 Element
 Erlass
 Erlasstitel
 § 1 Abs. 1
 § 12 Abs. 1
+§ 3 Abs. 1
+§ 4 Abs. 4, j.
+§ 8 Abs. 1
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -412,3 +439,6 @@ G 2018-107
 G 2019-033
 G 2019-033
 G 2019-033
+G 2020-026
+G 2020-026
+G 2020-026
