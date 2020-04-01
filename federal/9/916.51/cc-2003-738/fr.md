@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/738"
 title: "Ordonnance du 26 novembre 2003 relative à la déclaration de produits agricoles issus de modes de production interdits en Suisse (Ordonnance agricole sur la déclaration, OAgrD)"
 short: "OAgrD"
 lang: "fr"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/738/20150701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-738-20150701-fr-pdf-a.pdf"
+version: "2020-04-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/738/20200402/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-738-20200402-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de modes de production interdits en Suisse
 916.51
 
 (Ordonnance agricole sur la déclaration, OAgrD)
-du 26 novembre 2003 (Etat le 1er juillet 2015)
+du 26 novembre 2003 (Etat le 2 avril 2020)
 
 Le Conseil fédéral suisse,
 vu les art. 18, al. 1, et 177 de la loi du 29 avril 1998 sur l’agriculture (LAgr)1,
@@ -51,11 +51,8 @@ d.
 les préparations à base d’œufs de poules domestiques (Gallus gallus domesticus) (préparations aux œufs).
 
 2 Elle ne s’applique pas aux produits de charcuterie échaudés, crus ou à chair cuite.
-3 Par viande, on entend toutes les parties comestibles du corps des animaux apparte-
-
-nant aux espèces énumérées à l’al. 1, let. a.
+3 Par viande, on entend toutes les parties comestibles du corps des animaux appartenant aux espèces énumérées à l’al. 1, let. a.
 4 Les définitions déterminantes du Département fédéral de l’intérieur (DFI) dans le
-
 domaine des denrées alimentaires d’origine animale s’appliquent pour les préparations de viande et produits à base de viande.
 5 La
 
@@ -123,7 +120,6 @@ Déclaration de la viande, des préparations de viande et
 des produits à base de viande
 
 1 La viande ainsi que les préparations de viande et les produits à base de viande
-
 doivent porter la mention qui convient parmi celles qui suivent: «Peut avoir été
 produit(e) avec des stimulateurs de performance hormonaux» et «Peut avoir été
 produit(e) avec des stimulateurs de performance non hormonaux, tels que les antibiotiques». Le cas échéant, les deux mentions sont utilisées.
@@ -162,12 +158,9 @@ Forme de la déclaration
 
 du 23 novembre 2005 sur les denrées alimentaires et les objets usuels9.
 2 Elle doit figurer sur chaque emballage ou étiquette des produits préemballés. Pour
-
 les produits non emballés, une déclaration écrite doit figurer à l’endroit où ces
 produits sont présentés.
-3 Dans les établissements tels que les cafés-restaurants, les hôpitaux ou les établis-
-
-sements de restauration collective, elle doit être faite par écrit. En cas de difficulté
+3 Dans les établissements tels que les cafés-restaurants, les hôpitaux ou les établissements de restauration collective, elle doit être faite par écrit. En cas de difficulté
 d’approvisionnement passagère et subite, on pourra informer oralement sur le produit de substitution.
 
 Section 3
@@ -282,9 +275,9 @@ O agricole sur la déclaration
 916.51
 
 2 L’attestation de l’organisme de certification doit contenir notamment le nom des
-
 entreprises de production, de transformation et de commercialisation et confirmer
 que l’interdiction de production reconnue comme équivalente par l’OFAG est respectée.
+
 Art. 917
 
 Reconnaissance des directives de production
@@ -312,7 +305,6 @@ le rapport visé à l’art. 13, al. 3, constitue la base de la déclaration
 d’équivalence.
 
 2 La demande de reconnaissance des directives de production doit être présentée à
-
 l’OFAG par l’importateur au moyen du formulaire prévu à cet effet.
 3 L’OFAG notifie à l’importateur le résultat de l’examen par voie de décision.
 4 La directive de production est reconnue pour une année, sous réserve d’une recon-
@@ -325,7 +317,25 @@ de la déclaration d’équivalence fournie.
 
 l’échéance de la durée de validité de la décision, l’OFAG prend sa décision avant la
 date de l’échéance.
-Art. 1018
+6 La durée de validité des décisions visées à l’al. 3 dont la durée de validité échoit
+
+entre l’entrée en vigueur de la présente ordonnance et le 31 juillet 2020 est prolongée jusqu’au 31 juillet 2020.18
+
+17
+18
+
+Nouvelle teneur selon le ch. I de l’O du 20 mai 2015, en vigueur depuis le 1er juil. 2015
+(RO 2015 1827).
+Introduit par le ch. I 3 de l’O COVID-19 agriculture du 1er avr. 2020, en vigueur du
+2 avr. au 1er oct. 2020 (RO 2020 1141).
+
+5
+
+916.51
+
+Production agricole
+
+Art. 1019
 
 Publication
 
@@ -337,31 +347,24 @@ mode de production.
 
 notamment quels sont l’importateur, le pays de production de la matière première et
 l’entreprise de production.
-17
-18
-
-Nouvelle teneur selon le ch. I de l’O du 20 mai 2015, en vigueur depuis le 1er juil. 2015
-(RO 2015 1827).
-Nouvelle teneur selon le ch. I de l’O du 20 mai 2015, en vigueur depuis le 1er juil. 2015
-(RO 2015 1827).
-
-5
-
-916.51
-
-Production agricole
-
 3 Il est libre de choisir la forme de la publication.
 
-Art. 1119
+Art. 1120
 
 Organismes de certification
 
 Les organismes de certification doivent:
+
+19
+20
+21
+
+6
+
 a.
 
 être accrédités pour leur activité en vertu de l’ordonnance du 17 juin 1996
-sur l’accréditation et la désignation20;
+sur l’accréditation et la désignation21;
 
 b.
 
@@ -399,7 +402,17 @@ h.
 veiller à ce que les irrégularités graves soient immédiatement signalées à
 l’OFAG dans leur intégralité.
 
-Art. 1221
+Nouvelle teneur selon le ch. I de l’O du 20 mai 2015, en vigueur depuis le 1er juil. 2015
+(RO 2015 1827).
+Nouvelle teneur selon le ch. I de l’O du 20 mai 2015, en vigueur depuis le 1er juil. 2015
+(RO 2015 1827).
+RS 946.512
+
+O agricole sur la déclaration
+
+Art. 1222
+
+916.51
 
 Organismes de certification étrangers
 
@@ -408,12 +421,6 @@ Organismes de certification étrangers
 nismes de certification étrangers qui sont en mesure de prouver qu’ils disposent
 d’une qualification équivalente à celle qui est exigée par la Suisse.
 2 Les organismes de certification doivent notamment prouver:
-
-19
-20
-21
-
-6
 
 a.
 
@@ -427,23 +434,13 @@ c.
 
 qu’ils connaissent la législation suisse pertinente.
 
-Nouvelle teneur selon le ch. I de l’O du 20 mai 2015, en vigueur depuis le 1er juil. 2015
-(RO 2015 1827).
-RS 946.512
-Nouvelle teneur selon le ch. I de l’O du 20 mai 2015, en vigueur depuis le 1er juil. 2015
-(RO 2015 1827).
-
-O agricole sur la déclaration
-
-916.51
-
 3 L’art. 18, al. 3, de la loi fédérale du 6 octobre 1995 sur les entraves techniques au
 
-commerce22 est réservé.
+commerce23 est réservé.
 4 L’OFAG peut accorder la reconnaissance pour une durée limitée et la subordonner
-
 à des charges. Il peut notamment imposer à l’organisme de certification les charges
 suivantes:
+
 a.
 
 utiliser les données et les informations recueillies à l’occasion des contrôles
@@ -462,7 +459,7 @@ réserves suffisantes.
 5 L’OFAG peut annuler la reconnaissance si les conditions et les charges ne sont pas
 
 remplies.
-Art. 1323
+Art. 1324
 
 Contrôles
 
@@ -473,10 +470,27 @@ respectent entièrement les prescriptions de la présente ordonnance.
 2°En plus du contrôle annuel, les organismes de certification effectuent des contrôles
 
 par sondage sans préavis dans au moins 10 % des entreprises.
-3°Chaque contrôle visé aux al. 1 et 2 doit faire l’objet d’un rapport complet à
+3°Chaque contrôle visé aux al. 1 et 2
 
+doit faire l’objet d’un rapport complet à
 l’intention de l’OFAG, qui doit être contresigné par la personne responsable de
 l’entreprise contrôlée.
+
+22
+23
+24
+
+Nouvelle teneur selon le ch. I de l’O du 20 mai 2015, en vigueur depuis le 1er juil. 2015
+(RO 2015 1827).
+RS 946.51
+Nouvelle teneur selon le ch. I de l’O du 20 mai 2015, en vigueur depuis le 1er juil. 2015
+(RO 2015 1827).
+
+7
+
+916.51
+
+Production agricole
 
 Section 4
 
@@ -493,23 +507,8 @@ Art. 15
 Abrogation du droit en vigueur
 
 L’ordonnance du 3 novembre 1999 relative à la déclaration de produits agricoles
-issus de modes de production interdits en Suisse24 est abrogée.
-
-22
-23
-24
-
-RS 946.51
-Nouvelle teneur selon le ch. I de l’O du 20 mai 2015, en vigueur depuis le 1er juil. 2015
-(RO 2015 1827).
-[RO 1999 2854]
-
-7
-
-916.51
-Art. 1625
-
-Production agricole
+issus de modes de production interdits en Suisse25 est abrogée.
+Art. 1626
 
 Disposition transitoire relative à la modification du 20 mai 2015
 
@@ -522,8 +521,10 @@ Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er janvier 2004.
 
 25
+26
 
 8
 
+[RO 1999 2854]
 Nouvelle teneur selon le ch. I de l’O du 20 mai 2015, en vigueur depuis le 1er juil. 2015
 (RO 2015 1827).
