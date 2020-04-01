@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/738"
 title: "Verordnung vom 26. November 2003 über die Deklaration für landwirtschaftliche Erzeugnisse aus in der Schweiz verbotener Produktion (Landwirtschaftliche Deklarationsverordnung, LDV)"
 short: "LDV"
 lang: "de"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/738/20150701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-738-20150701-de-pdf-a.pdf"
+version: "2020-04-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/738/20200402/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-738-20200402-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 über die Deklaration für landwirtschaftliche
 Erzeugnisse aus in der Schweiz verbotener Produktion
 (Landwirtschaftliche Deklarationsverordnung, LDV)
-vom 26. November 2003 (Stand am 1. Juli 2015)
+vom 26. November 2003 (Stand am 2. April 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 18 Absatz 1 und 177 des Landwirtschaftsgesetzes
@@ -78,9 +78,10 @@ Deklarationspflicht
 
 1 Wer Erzeugnisse nach Artikel 1 Absatz 1, die aus in der Schweiz verbotener Pro-
 
-duktion stammen, an Konsumentinnen und Konsumenten abgibt, muss diese
-Erzeugnisse bei der Abgabe nach den Artikeln 3–5 deklarieren.
-2 Die Deklarationspflicht nach Absatz 1 gilt auch, wenn die Erzeugnisse in gemeinschaftlichen Einrichtungen wie Gaststätten, Krankenhäusern oder Gemeinschaftsverpflegungsbetrieben abgegeben werden.
+duktion stammen, an Konsumentinnen und Konsumenten abgibt, muss diese Erzeugnisse bei der Abgabe nach den Artikeln 3–5 deklarieren.
+2 Die Deklarationspflicht nach Absatz 1 gilt auch, wenn die Erzeugnisse in gemein-
+
+schaftlichen Einrichtungen wie Gaststätten, Krankenhäusern oder Gemeinschaftsverpflegungsbetrieben abgegeben werden.
 3 Von der Deklarationspflicht nach den Absätzen 1 und 2 ist ausgenommen, wer
 
 nachweisen kann, dass die Erzeugnisse aus einer Produktion stammen, die in der
@@ -109,11 +110,10 @@ Art. 36
 Deklaration von Fleisch, Fleischzubereitungen und
 Fleischerzeugnissen
 
-1 Fleisch sowie Fleischzubereitungen und Fleischerzeugnisse sind mit dem zutref-
-
-fenden der beiden Hinweise «Kann mit hormonellen Leistungsförderern erzeugt
+1 Fleisch sowie Fleischzubereitungen und Fleischerzeugnisse sind mit dem zutreffenden der beiden Hinweise «Kann mit hormonellen Leistungsförderern erzeugt
 worden sein.» und «Kann mit nichthormonellen Leistungsförderern, wie Antibiotika,
 erzeugt worden sein.» zu deklarieren. Gegebenenfalls sind beide Hinweise anzubringen.
+
 3
 4
 5
@@ -132,9 +132,8 @@ Landwirtschaftliche Deklarationsverordnung
 
 916.51
 
-2 Fleisch sowie Fleischzubereitungen und Fleischerzeugnisse mit Fleisch von Haus-
+2 Fleisch sowie Fleischzubereitungen und Fleischerzeugnisse mit Fleisch von Hauskaninchen sind mit dem Hinweis «Aus in der Schweiz nicht zugelassener Haltungsform» zu deklarieren.
 
-kaninchen sind mit dem Hinweis «Aus in der Schweiz nicht zugelassener Haltungsform» zu deklarieren.
 Deklaration von Eiern und Eierzubereitungen
 
 Art. 47
@@ -150,9 +149,7 @@ Gebrauchsgegenständeverordnung vom 23. November 20059 zu entsprechen.
 2 Bei vorverpackten Erzeugnissen ist die Deklaration auf jeder Packung oder Eti-
 
 kette anzubringen. Bei offen angebotenen Erzeugnissen ist eine schriftliche Deklaration am Standort des Erzeugnisses anzubringen.
-3 In
-
-Einrichtungen wie Gaststätten, Krankenhäusern oder Gemeinschaftsverpflegungsbetrieben hat die Deklaration schriftlich zu erfolgen. Besteht für ein Erzeugnis
+3 In Einrichtungen wie Gaststätten, Krankenhäusern oder Gemeinschaftsverpflegungsbetrieben hat die Deklaration schriftlich zu erfolgen. Besteht für ein Erzeugnis
 ein vorübergehender, kurzfristiger Versorgungsengpass, so kann über dessen Ersatz
 mündlich informiert werden.
 
@@ -176,7 +173,6 @@ das Erzeugnis aus einem Land stammt, in dem nach der Länderliste (Art. 7)
 für den entsprechenden Rohstoff gleichwertige gesetzliche Produktionsverbote gelten.
 
 2 Anstelle des Nachweises nach Absatz 1 Buchstabe b kann der Nachweis, dass ein
-
 Erzeugnis nicht unter Verwendung von Stoffen nach Artikel 2 Absatz 4 Buchstabe a
 Ziffer 1 als Leistungsförderern erzeugt wurde, mit einer von der Europäischen
 Union (EU) anerkannten amtstierärztlichen Bescheinigung erbracht werden. Die
@@ -306,24 +302,20 @@ der Einreichung des Gesuchs mindestens neun Monate beträgt. Andernfalls wird di
 Dauer der Anerkennung der Produktionsrichtlinie auf die Gültigkeitsdauer der
 eingereichten Gleichwertigkeitserklärung beschränkt.
 5 Reicht die Importeurin oder der Importeur spätestens vier Wochen vor Ablauf der
-
 Geltungsdauer der Verfügung ein neues Gesuch ein, so entscheidet das BLW vor
 Ablauf der Geltungsdauer der Verfügung.
-Art. 1017
+6 Die Geltungsdauer von Verfügungen nach Absatz 3, deren Geltungsdauer zwi-
 
-Veröffentlichung
-
-1 Das BLW veröffentlicht periodisch die Bezeichnungen der privatrechtlichen Pro-
-
-duktionsrichtlinien, die als einem Produktionsverbot gleichwertig anerkannt sind.
+schen dem Inkrafttreten dieser Verordnung und dem 31. Juli 2020 abläuft, wird bis
+zum 31. Juli 2020 verlängert.17
 
 16
 17
 
 Fassung gemäss Ziff. I des V vom 20. Mai 2015, in Kraft seit 1. Juli 2015
 (AS 2015 1827).
-Fassung gemäss Ziff. I des V vom 20. Mai 2015, in Kraft seit 1. Juli 2015
-(AS 2015 1827).
+Eingefügt durch Ziff. I 3 der COVID-19-Verordnung Landwirtschaft vom 1. April 2020,
+in Kraft vom 2. April 2020 bis zum 1. Okt. 2020 (AS 2020 1141).
 
 5
 
@@ -331,20 +323,34 @@ Fassung gemäss Ziff. I des V vom 20. Mai 2015, in Kraft seit 1. Juli 2015
 
 Landwirtschaftliche Produktion
 
+Art. 1018
+
+Veröffentlichung
+
+1 Das BLW veröffentlicht periodisch die Bezeichnungen der privatrechtlichen Pro-
+
+duktionsrichtlinien, die als einem Produktionsverbot gleichwertig anerkannt sind.
 2 Es gibt an, für welche Erzeugnisse diese Produktionsrichtlinien gelten. Zudem gibt
 
 es insbesondere die Importeurin oder den Importeur, das Produktionsland des Rohstoffes und den Produktionsbetrieb an.
 3 Die Form der Veröffentlichung steht dem BLW frei.
 
-Art. 1118
+Art. 1119
 
 Zertifizierungsstellen
 
 Die Zertifizierungsstellen müssen:
+
+18
+19
+20
+
+6
+
 a.
 
 für ihre Tätigkeit nach der Akkreditierungs- und Bezeichnungsverordnung
-vom 17. Juni 199619 akkreditiert sein;
+vom 17. Juni 199620 akkreditiert sein;
 
 b.
 
@@ -374,10 +380,19 @@ g.
 
 h.
 
-Gewähr bieten, dass schwerwiegende Unregelmässigkeiten dem BLW
-unmittelbar und umfassend mitgeteilt werden.
+Gewähr bieten, dass schwerwiegende Unregelmässigkeiten dem BLW unmittelbar und umfassend mitgeteilt werden.
 
-Art. 1220
+Fassung gemäss Ziff. I des V vom 20. Mai 2015, in Kraft seit 1. Juli 2015
+(AS 2015 1827).
+Fassung gemäss Ziff. I des V vom 20. Mai 2015, in Kraft seit 1. Juli 2015
+(AS 2015 1827).
+SR 946.512
+
+Landwirtschaftliche Deklarationsverordnung
+
+Art. 1221
+
+916.51
 
 Ausländische Zertifizierungsstellen
 
@@ -386,19 +401,6 @@ Ausländische Zertifizierungsstellen
 stelle ausländische Zertifizierungsstellen, wenn diese eine Qualifikation nachweisen
 können, die der in der Schweiz geforderten Qualifikation gleichwertig ist.
 2 Die Zertifizierungsstellen haben insbesondere den Nachweis zu erbringen, dass sie:
-18
-19
-20
-
-6
-
-Fassung gemäss Ziff. I des V vom 20. Mai 2015, in Kraft seit 1. Juli 2015
-(AS 2015 1827).
-SR 946.512
-Fassung gemäss Ziff. I des V vom 20. Mai 2015, in Kraft seit 1. Juli 2015
-(AS 2015 1827).
-
-Landwirtschaftliche Deklarationsverordnung
 
 a.
 
@@ -412,9 +414,7 @@ c.
 
 die betreffende schweizerische Gesetzgebung kennen.
 
-916.51
-
-3 Vorbehalten bleibt Artikel 18 Absatz 3 des Bundesgesetzes vom 6. Oktober 199521
+3 Vorbehalten bleibt Artikel 18 Absatz 3 des Bundesgesetzes vom 6. Oktober 199522
 
 über die technischen Handelshemmnisse.
 4 Das BLW kann die Anerkennung befristen und mit Auflagen verbinden. Insbeson-
@@ -438,7 +438,7 @@ Rücklagen zu bilden.
 5 Das BLW kann die Anerkennung aufheben, wenn die Bedingungen und Auflagen
 
 nicht erfüllt werden.
-Art. 1322
+Art. 1323
 
 Kontrollen
 
@@ -449,9 +449,23 @@ Unternehmen darauf, ob sie die Vorschriften dieser Verordnung vollständig einha
 2 Zusätzlich zur jährlich durchgeführten Kontrolle führt die Zertifizierungsstelle bei
 
 mindestens 10 Prozent der Unternehmen stichprobenweise unangekündigte Kontrollen durch.
-3 Über die Kontrollen nach den Absätzen 1 und 2 ist zuhanden des BLW ein umfas-
+3 Über die Kontrollen nach den Absätzen 1 und 2 ist zuhanden des BLW ein umfassender Bericht zu erstellen, der von der für das kontrollierte Unternehmen verantwortlichen Person gegenzuzeichnen ist.
 
-sender Bericht zu erstellen, der von der für das kontrollierte Unternehmen verantwortlichen Person gegenzuzeichnen ist.
+21
+22
+23
+
+Fassung gemäss Ziff. I des V vom 20. Mai 2015, in Kraft seit 1. Juli 2015
+(AS 2015 1827).
+SR 946.51
+Fassung gemäss Ziff. I des V vom 20. Mai 2015, in Kraft seit 1. Juli 2015
+(AS 2015 1827).
+
+7
+
+916.51
+
+Landwirtschaftliche Produktion
 
 4. Abschnitt: Schlussbestimmungen
 Art. 14
@@ -460,25 +474,12 @@ Vollzug
 
 Die kantonalen Lebensmittelkontrollbehörden vollziehen diese Verordnung nach der
 Lebensmittelgesetzgebung, soweit damit nicht das BLW betraut ist.
-
-21
-22
-
-SR 946.51
-Fassung gemäss Ziff. I des V vom 20. Mai 2015, in Kraft seit 1. Juli 2015
-(AS 2015 1827).
-
-7
-
-916.51
 Art. 15
-
-Landwirtschaftliche Produktion
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 3. November 199923 über die Deklaration für landwirtschaftliche Erzeugnisse aus in der Schweiz verbotener Produktion wird aufgehoben.
-Art. 1624
+Die Verordnung vom 3. November 199924 über die Deklaration für landwirtschaftliche Erzeugnisse aus in der Schweiz verbotener Produktion wird aufgehoben.
+Art. 1625
 
 Übergangsbestimmung zur Änderung vom 20. Mai 2015
 
@@ -490,8 +491,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 
-23
 24
+25
 
 8
 
