@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "818.00.180320.1"
 title: "ARRÊTÉ d'application de l'ordonnance fédérale 2 sur les mesures destinées à lutter contre le coronavirus (COVID-19) et sur les mesures de protection de la population et de soutien aux entreprises face à la propagation du coronavirus (COVID-19)"
 lang: "fr"
-version: "2020-03-18"
-source: "https://www.lexfind.ch/tolv/185737/fr"
+version: "2020-04-02"
+source: "https://www.lexfind.ch/tolv/185778/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32331"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 18.03.2020 (Actuelle)
-Document généré le : 02.04.2020
+Entrée en vigueur dès le 02.04.2020 (Actuelle)
+Document généré le : 07.04.2020
 
 ARRÊTÉ
 818.00.180320.1
@@ -41,21 +41,32 @@ Art. 2
 œuvre.
 
 Art. 3
-1 Les rassemblements privés non visés par l'ordonnance 2 COVID-19 sont limités à 10 personnes, voire
 
-à 5 personnes dans les parcs, jardins publics et aires de jeu.
+1
 
+1 Les rassemblements privés non visés par l'ordonnance 2 COVID-19 sont limités à 10 personnes.
 2 Ces rassemblements sont conditionnés au respect strict des normes d'hygiène et de distance sociale
 
 communiquées par les autorités sanitaires.
 
 1
 
-Art. 4
-1 Les entreprises, notamment dans les domaines de la construction et de l'industrie, qui ne peuvent
+Modifié par le arrêté du 01.04.2020 entré en vigueur le 02.04.2020
 
-respecter les normes d'hygiène et de distance sociale communiquées par les autorités sanitaires,
-mettent immédiatement fin à l'activité concernée.
+1
+
+Art. 4
+
+1
+
+1 Le département en charge de l'économie est l'autorité compétente pour prononcer la fermeture
+
+d'entreprises ou de chantiers au sens de l'article 7d, alinéa 3 de l'ordonnance 2 COVID-19.
+
+2 Les entreprises non visées par l'article 7 de l'ordonnance 2 COVID-19 qui ne peuvent respecter les
+
+normes d'hygiène et de distance sociale communiquées par les autorités sanitaires, mettent
+immédiatement fin à l'activité concernée.
 
 Art. 5
 1 Les établissements autorisés au sens de l'article 6 de l'ordonnance 2 COVID-19 peuvent pratiquer les
@@ -96,6 +107,22 @@ communiquées par les autorités sanitaires.
 demander des certificats médicaux pour l'absence de leurs employés qu'à partir du 10ème jour
 d'absence.
 
+1
+
+Modifié par le arrêté du 01.04.2020 entré en vigueur le 02.04.2020
+
+2
+
+Art. 7a
+
+1
+
+1 Les délais de péremption de permis de construire au sens de l'article 118 de la loi du 4 décembre 1985
+
+sur l'aménagement du territoire et les constructions qui courent à la date d'entrée en vigueur du
+présent arrêté et arrivent à échéance avant le 30 novembre 2020 sont automatiquement prolongés
+jusqu'à cette date.
+
 Art. 8
 1 Les guichets des administrations cantonales et communales sont en principe fermés.
 2 Des exceptions peuvent être autorisées par le chef de département concerné, respectivement par les
@@ -107,8 +134,6 @@ communiquées par les autorités sanitaires.
 3 Le Conseil d'Etat peut, en cas d'urgence, autoriser un conseil communal ou général à prendre des
 
 décisions sans se réunir. Il fixe les conditions de cette autorisation.
-
-2
 
 Art. 9
 1 Le département en charge de la formation et de la jeunesse est compétent pour mettre en œuvre
@@ -140,6 +165,12 @@ Art. 12
 de santé du canton peuvent être dispensés. Le chef de l'EMCC peut prévoir d'autres catégories de
 dispenses.
 
+1
+
+Modifié par le arrêté du 01.04.2020 entré en vigueur le 02.04.2020
+
+3
+
 Art. 13
 1 Les visites dans les établissements hospitaliers et dans les EMS, ou autres lieux d'hébergement de
 
@@ -164,9 +195,10 @@ bonne exécution de l'ordonnance 2 COVID-19 et du présent arrêté, sous la coo
 
 présent arrêté sous la coordination de l'EMCC.
 
-3
-
 Art. 16
+
+1
+
 1 Les contraventions aux articles 3 à 5 du présent arrêté sont punies d'une amende de 20'000 francs au
 
 plus. En cas de récidive, l'amende peut être de 50'000 francs au plus.
@@ -175,7 +207,9 @@ Les préfets sont compétents pour prononcer l'amende. La loi du 19 mai 2009 sur
 est applicable.
 2
 
-3 Les dispositions pénales de l'ordonnance 2 COVID-19 sont réservées.
+3 Les contraventions à l'ordonnance 2 COVID-19 qui ne sont pas réprimées selon la procédure
+
+d'amende d'ordre le sont par les préfets ou par le Ministère public.
 
 Art. 17
 1 L'arrêté du 16 mars 2020 relatif aux mesures de protection de la population et de soutien aux
@@ -190,5 +224,9 @@ Art. 18
 2 Si la validité des articles 5 à 9 de l'ordonnance 2 COVID-19, dans sa teneur au 17 mars 2020, est
 
 prolongée, celle du présent arrêté est automatiquement prolongée dans la même mesure.
+
+1
+
+Modifié par le arrêté du 01.04.2020 entré en vigueur le 02.04.2020
 
 4
