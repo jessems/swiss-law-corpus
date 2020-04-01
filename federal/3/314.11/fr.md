@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/93"
 title: "Ordonnance du 16 janvier 2019 sur les amendes d'ordre (OAO)"
 short: "OAO"
 lang: "fr"
-version: "2020-03-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20200328/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2019-93-20200328-fr-pdf-a.pdf"
+version: "2020-04-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20200402/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2019-93-20200402-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les amendes d’ordre
 314.11
 
 (OAO)
-du 16 janvier 2019 (Etat le 28 mars 2020)
+du 16 janvier 2019 (Etat le 2 avril 2020)
 
 Le Conseil fédéral suisse,
 vu les art. 5, al. 1, et 15 de la loi du 18 mars 2016 sur les amendes d’ordre (LAO)1,
@@ -2786,8 +2786,8 @@ let. h, LArm)
 26
 
 Mise à jour par les errata du 5 nov. 2019 (RO 2019 3437) et du 19 nov. 2019
-(RO 2019 3681), par le ch. II de l’O du 27 mars 2020, en vigueur depuis le 28 mars 2020
-(RO 2020 1101).
+(RO 2019 3681), par le ch. II des O du 27 mars 2020 (RO 2020 1101) et du 1er avr. 2020,
+en vigueur depuis le 2 avr. 2020 (RO 2020 1137).
 RS 142.20
 RS 142.31
 RS 241
@@ -3453,6 +3453,12 @@ COVID-19)
 15002. Ne pas respecter une distance d’au moins deux mètres par rapport
 aux autres personnes dans le cas d’un rassemblement de cinq personnes au plus (art. 7c, al. 2, et 10f, al. 2, let. a, de l’ordonnance 2
 COVID-19)
+
+100
+
+15003. Infractions aux restrictions en matière de circulation transfrontalière
+des personnes aux postes frontières (art. 4, al. 4, et 10f, al. 2, let. c,
+de l’ordonnance 2 COVID-19).
 
 100
 
