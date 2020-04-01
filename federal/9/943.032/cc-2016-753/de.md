@@ -5,399 +5,211 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/753"
 title: "Verordnung vom 23. November 2016 über Zertifizierungsdienste im Bereich der elektronischen Signatur und anderer Anwendungen digitaler Zertifikate (Verordnung über die elektronische Signatur, VZertES)"
 short: "VZertES"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/753/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-753-20170101-de-pdf-a.pdf"
-format: "pdf"
+version: "2020-04-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/753/20200402/de/xml/fedlex-data-admin-ch-eli-cc-2016-753-20200402-de-xml-2.xml"
+format: "akn"
 ---
 
-Verordnung
-über Zertifizierungsdienste im Bereich der
-elektronischen Signatur und anderer Anwendungen
-digitaler Zertifikate
-
 943.032
+
+Verordnung <br>über Zertifizierungsdienste im Bereich der <br>elektronischen Signatur und anderer Anwendungen digitaler Zertifikate
 
 (Verordnung über die elektronische Signatur, VZertES)
-vom 23. November 2016 (Stand am 1. Januar 2017)
+
+vom 23. November 2016 (Stand 2. April 2020)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 4, 6 Absatz 1, 7 Absatz 4, 9 Absatz 4, 10 Absatz 3,
-12 Absatz 4, 14 Absatz 2 und 21 des Bundesgesetzes vom 18. März 20161
-über die elektronische Signatur (ZertES),
-gestützt auf Artikel 59a Absatz 3 des Obligationenrechts2,
+
+gestützt auf die Artikel 4, 6 Absatz 1, 7 Absatz 4, 9 Absatz 4, 10 Absatz 3, <br>12 Absatz 4, 14 Absatz 2 und 21 des Bundesgesetzes vom 18. März 2016[^1] <br>über die elektronische Signatur (ZertES), <br>gestützt auf Artikel 59*a* Absatz 3 des Obligationenrechts[^2],
+
 verordnet:
 
-Art. 1
+###### Art. 1 Anerkennungsstellen
 
-Anerkennungsstellen
+<sup>1</sup> Die Schweizerische Akkreditierungsstelle (SAS) des Staatssekretariats für Wirtschaft akkreditiert gemäss den Bestimmungen der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 1996[^3] die Stellen, die die Anbieterinnen von Zertifizierungsdiensten anerkennen.
 
-1 Die Schweizerische Akkreditierungsstelle (SAS) des Staatssekretariats für Wirt-
+<sup>2</sup> Besteht keine akkreditierte Anerkennungsstelle, so anerkennt das Bundesamt für Kommunikation (BAKOM) die Anbieterinnen von Zertifizierungsdiensten (Anbieterinnen).
 
-schaft akkreditiert gemäss den Bestimmungen der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 19963 die Stellen, die die Anbieterinnen von Zertifizierungsdiensten anerkennen.
-2 Besteht keine akkreditierte Anerkennungsstelle, so anerkennt das Bundesamt für
+###### Art. 2 Versicherung
 
-Kommunikation (BAKOM) die Anbieterinnen von Zertifizierungsdiensten (Anbieterinnen).
-Art. 2
+<sup>1</sup> Eine Anbieterin, die anerkannt werden will, muss zur Deckung ihrer Haftung eine Versicherung von mindestens 2 Millionen Franken pro Versicherungsfall und 8 Millionen Franken pro Versicherungsjahr abschliessen.
 
-Versicherung
+<sup>2</sup> Sie kann anstelle einer Versicherung eine gleichwertige Garantie vorlegen.
 
-1 Eine Anbieterin, die anerkannt werden will, muss zur Deckung ihrer Haftung eine
+###### Art. 3 Generierung, Speicherung und Verwendung kryptografischer Schlüssel
 
-Versicherung von mindestens 2 Millionen Franken pro Versicherungsfall und
-8 Millionen Franken pro Versicherungsjahr abschliessen.
-2 Sie kann anstelle einer Versicherung eine gleichwertige Garantie vorlegen.
+<sup>1</sup> Die Länge der Schlüssel und der verwendete Algorithmus müssen während der Gültigkeitsdauer des geregelten Zertifikats kryptografischen Angriffen standhalten können.
 
-Art. 3
+<sup>2</sup> Das BAKOM regelt die Einzelheiten in den technischen und administrativen Vorschriften und legt die Anforderungen fest, die für die Systeme zur Generierung, Speicherung und Verwendung privater kryptografischer Schlüssel gelten.
 
-Generierung, Speicherung und Verwendung kryptografischer
-Schlüssel
+###### Art. 4 Geregelte Zertifikate
 
-1 Die Länge der Schlüssel und der verwendete Algorithmus müssen während der
+<sup>1</sup>
 
-Gültigkeitsdauer des geregelten Zertifikats kryptografischen Angriffen standhalten
-können.
+Das BAKOM regelt das Format der geregelten Zertifikate für die folgenden Anwendungen:
 
-AS 2016 4667
-1
-SR 943.03
-2
-SR 220
-3
-SR 946.512
+- a. die elektronische Signatur einer natürlichen Person oder das elektronische Siegel einer UID-Einheit im Sinne von Artikel 3 Absatz 1 Buchstabe c des Bundesgesetzes vom 18. Juni 2010[^4] über die Unternehmens-Identifikationsnummer (UIDG);
+- b. die elektronische Identifikation einer solchen Person oder Einheit;
+- c. die Verschlüsselung elektronischer Daten.
 
-1
+<sup>2</sup> Geregelte Zertifikate mit dem Hinweis, dass deren Inhaberin oder deren Inhaber sich selber oder die UID-Einheit, die sie oder er vertritt, durch ihre oder seine elektronische Signatur verpflichten kann, dürfen nur auf natürliche Personen ausgestellt werden.
 
-943.032
+###### Art. 5 Ausstellung geregelter Zertifikate auf natürliche Personen
 
-Ausübung des Handels
+<sup>1</sup> Die anerkannten Anbieterinnen müssen von den Personen, die ein geregeltes Zertifikat anfordern, verlangen, dass sie einen Pass, eine Schweizer Identitätskarte oder eine für die Einreise in die Schweiz anerkannte Identitätskarte persönlich vorweisen.
 
-2 Das
+<sup>2</sup> Sind spezifische Attribute (Art. 7 Abs. 3 Bst. a ZertES), Vertretungsbefugnisse oder die vertretene UID-Einheit (Art. 7 Abs. 3 Bst. b ZertES) im Handelsregister eingetragen, so müssen die anerkannten Anbieterinnen einen aktuellen beglaubigten Handelsregisterauszug verlangen. Die im Auszug aufgeführten spezifischen Attribute und Vertretungsbefugnisse bedürfen weder einer Bestätigung durch die zuständigen Stelle noch der Zustimmung der vertretenen UID-Einheit im Sinne von Artikel 9 Absätze 2 und 3 ZertES.
 
-BAKOM regelt die Einzelheiten in den technischen und administrativen
-Vorschriften und legt die Anforderungen fest, die für die Systeme zur Generierung,
-Speicherung und Verwendung privater kryptografischer Schlüssel gelten.
-Art. 4
+<sup>3</sup> Die anerkannten Anbieterinnen müssen sicherstellen, dass die Einträge im Zertifikat dem Handelsregister nicht widersprechen. Insbesondere dürfen sie für eine Person, die laut Handelsregister zur Vertretung einer Rechtseinheit befugt ist oder in ihr eine Funktion hat, in Bezug auf die betreffende Rechtseinheit nur dieselben Vertretungsbefugnisse oder dieselbe Funktion in das Zertifikat aufnehmen.
 
-Geregelte Zertifikate
+<sup>4</sup> Ist die vertretene UID-Einheit im Handelsregister eingetragen, muss die Zustimmung zur Aufnahme von nicht im Handelsregister eingetragenen Vertretungsbefugnissen in das Zertifikat von einer Person, die laut Handelsregister zur Vertretung der UID-Einheit befugt ist, unterzeichnet werden.
 
-1 Das BAKOM regelt das Format der geregelten Zertifikate für die folgenden An-
+<sup>5</sup> Die anerkannten Anbieterinnen überprüfen ausserdem die Daten zu den Kernmerkmalen der vertretenen UID-Einheiten anhand des UID-Registers (Art. 11 Abs. 1 UIDG[^5]). Hat die UID-Einheit der Veröffentlichung ihrer Daten zu den Kernmerkmalen nicht zugstimmt (Art. 11 Abs. 3 UIDG), müssen sie einen aktuellen beglaubigten Auszug aus dem UID-Register verlangen.
 
-wendungen:
-a.
+<sup>6</sup> Die Absätze 1–5 gelten auch für die Ausstellung eines geregelten Zertifikats auf eine natürliche Person, die ein Pseudonym verwendet.
 
-die elektronische Signatur einer natürlichen Person oder das elektronische
-Siegel einer UID-Einheit im Sinne von Artikel 3 Absatz 1 Buchstabe c des
-Bundesgesetzes vom 18. Juni 20104 über die Unternehmens-Identifikationsnummer (UIDG);
+###### Art. 6 Ausstellung geregelter Zertifikate auf UID-Einheiten, die keine natürlichen Personen sind
 
-b.
+<sup>1</sup> Die Identität einer Person, die ein geregeltes Zertifikat für eine UID-Einheit beantragt, die keine natürliche Person ist, muss nach Artikel 5 Absatz 1 überprüft werden. Die Vertretungsbefugnisse dieser Person müssen mit einer schriftlichen Vollmacht begründet werden, sofern sie nicht im Handelsregister eingetragen sind.
 
-die elektronische Identifikation einer solchen Person oder Einheit;
+<sup>2</sup> Die anerkannten Anbieterinnen müssen die Daten zu den Kernmerkmalen der UID-Einheiten anhand des UID-Registers überprüfen (Art. 11 Abs. 1 UIDG[^6]). Hat die UID-Einheit der Veröffentlichung ihrer Daten zu den Kernmerkmalen nicht zugestimmt (Art. 11 Abs. 3 UIDG), müssen sie einen aktuellen beglaubigten Auszug aus dem UID-Register verlangen.
 
-c.
+<sup>3</sup> Ist die UID-Einheit im Handelsregister eingetragen, muss ein aktueller beglaubigter Auszug verlangt werden.
 
-die Verschlüsselung elektronischer Daten.
+###### Art. 7 Befreiung von der Pflicht des persönlichen Erscheinens
 
-2 Geregelte Zertifikate mit dem Hinweis, dass deren Inhaberin oder deren Inhaber
+<sup>1</sup> Die Identität einer Person, die ein geregeltes Zertifikat beantragt, kann auf Distanz festgestellt werden, sofern eine Konformitätsbewertungsstelle bestätigt hat, dass das verwendete Verfahren zur Personenidentifikation eine gleichwertige Sicherheit zum persönlichen Erscheinen bietet.
 
-sich selber oder die UID-Einheit, die sie oder er vertritt, durch ihre oder seine elektronische Signatur verpflichten kann, dürfen nur auf natürliche Personen ausgestellt
-werden.
-Art. 5
+<sup>2</sup> Die anerkannten Anbieterinnen können geregelte Zertifikate im Rahmen eines Verfahrens zur Personenidentifikation mittels audiovisueller Kommunikation in Echtzeit ausstellen, wenn das Verfahren den Anforderungen des Geldwäschereigesetzes vom 10. Oktober 1997[^7] entspricht. Die so ausgestellten Zertifikate dürfen nur im Rahmen der Beziehungen zwischen deren Inhaberinnen und Inhabern und den Finanzintermediären, die ihre Identität überprüft haben, verwendet werden.
 
-Ausstellung geregelter Zertifikate auf natürliche Personen
+<sup>3</sup>
 
-1 Die
+Die anerkannten Anbieterinnen können einen mit einer qualifizierten elektronischen Signatur versehenen Antrag entgegennehmen, der die Ausstellung eines geregelten Zertifikats an die folgende Einheit oder Person betrifft:
 
-anerkannten Anbieterinnen müssen von den Personen, die ein geregeltes
-Zertifikat anfordern, verlangen, dass sie einen Pass, eine Schweizer Identitätskarte
-oder eine für die Einreise in die Schweiz anerkannte Identitätskarte persönlich
-vorweisen.
+- a. an eine UID-Einheit, die keine natürliche Person ist, sofern die Vertretungsbefugnisse der antragstellenden Person in einem öffentlichen Register eingetragen sind;
+- b. an eine natürliche Person ohne spezifische Attribute und Vertretungsbefugnisse, sofern deren Identität bereits von der Anbieterin nach Artikel 5 oder nach den Absätzen 1 und 2 dieses Artikels festgestellt worden ist.
 
-2 Sind spezifische Attribute (Art. 7 Abs. 3 Bst. a ZertES), Vertretungsbefugnisse
+###### Art. 7a[^8] Befreiung von der Pflicht des persönlichen Erscheinens <br>während der COVID-19-Pandemie
 
-oder die vertretene UID-Einheit (Art. 7 Abs. 3 Bst. b ZertES) im Handelsregister
-eingetragen, so müssen die anerkannten Anbieterinnen einen aktuellen beglaubigten
-Handelsregisterauszug verlangen. Die im Auszug aufgeführten spezifischen Attribute und Vertretungsbefugnisse bedürfen weder einer Bestätigung durch die zuständigen Stelle noch der Zustimmung der vertretenen UID-Einheit im Sinne von Artikel 9
-Absätze 2 und 3 ZertES.
-3 Die anerkannten Anbieterinnen müssen sicherstellen, dass die Einträge im Zerti-
+<sup>1</sup>
 
-fikat dem Handelsregister nicht widersprechen. Insbesondere dürfen sie für eine
-Person, die laut Handelsregister zur Vertretung einer Rechtseinheit befugt ist oder in
-ihr eine Funktion hat, in Bezug auf die betreffende Rechtseinheit nur dieselben
-Vertretungsbefugnisse oder dieselbe Funktion in das Zertifikat aufnehmen.
-4 Ist die vertretene UID-Einheit im Handelsregister eingetragen, muss die Zustim-
+Die Identität einer Person, die ein geregeltes Zertifikat beantragt, kann mittels audiovisueller Kommunikation in Echtzeit festgestellt werden, sofern diese Teil eines Verfahrens ist, das den folgenden Anforderungen entspricht:
 
-mung zur Aufnahme von nicht im Handelsregister eingetragenen Vertretungsbefugnissen in das Zertifikat von einer Person, die laut Handelsregister zur Vertretung der
-UID-Einheit befugt ist, unterzeichnet werden.
+- a. den Anforderungen der Geldwäschereigesetzgebung; oder
+- b. den Anforderungen von Artikel 24 Absatz 1 Unterabsatz 2 Buchstabe d der Verordnung (EU) Nr. 910/2014[^9] und des nationalen Rechts eines durch diese Verordnung gebundenen Staates.
 
-4
+<sup>2</sup>
 
-2
+Die anerkannten Anbieterinnen können das Verfahren nach Absatz 1 selbst durchführen oder diese Aufgabe einem Dritten übertragen. Das Verfahren muss von einer der folgenden Stellen, die gemäss dem nach Absatz 1 anwendbaren Recht zuständig ist, bewertet worden sein:
 
-SR 431.03
+- a. einer Prüfgesellschaft im Rahmen einer Prüfung in Zusammenhang mit den Fällen nach Absatz 1 Buchstabe a;
+- b. einer Konformitätsbewertungsstelle in den Fällen nach Absatz 1 Buchstabe b.
 
-V über die elektronische Signatur
+<sup>3</sup> Die Gültigkeitsdauer von Zertifikaten, die in Anwendung von Absatz 1 ausgestellt werden, darf nicht über die Geltungsdauer dieses Artikels hinausgehen. Wird dieser Artikel vor dem vorgesehenen Datum aufgehoben, so widerrufen die Anbieterinnen die Zertifikate, die nach der Aufhebung noch gültig wären.
 
-943.032
+<sup>4</sup> Eine qualifizierte elektronische Signatur, die auf einem in Anwendung von Absatz 1 ausgestellten Zertifikat beruht, darf nicht verwendet werden, um ein neues geregeltes Zertifikat zu beantragen, das über die Geltungsdauer dieses Artikels hinaus gültig ist.
 
-5 Die anerkannten Anbieterinnen überprüfen ausserdem die Daten zu den Kern-
+<sup>5</sup> Die anerkannten Anbieterinnen, die Zertifikate nach diesem Artikel ausstellen, melden dies unverzüglich der Anerkennungsstelle. Sie reichen ihr so bald wie möglich eine Bescheinigung ein, wonach das Identifikationsverfahren gemäss Absatz 2 bewertet worden ist.
 
-merkmalen der vertretenen UID-Einheiten anhand des UID-Registers (Art. 11
-Abs. 1 UIDG5). Hat die UID-Einheit der Veröffentlichung ihrer Daten zu den
-Kernmerkmalen nicht zugstimmt (Art. 11 Abs. 3 UIDG), müssen sie einen aktuellen
-beglaubigten Auszug aus dem UID-Register verlangen.
-6 Die Absätze 1–5 gelten auch für die Ausstellung eines geregelten Zertifikats auf
+###### Art. 8 Kopieren der Schlüssel und Aufbewahren von Doppeln
 
-eine natürliche Person, die ein Pseudonym verwendet.
-Art. 6
+Die anerkannten Anbieterinnen dürfen die privaten kryptografischen Schlüssel ihrer Kundinnen und Kunden kopieren und die Doppel aufbewahren, ausser wenn diese für die elektronische Signatur verwendet werden und in Signaturerstellungseinheiten gespeichert sind, die sich im Besitz der Kundinnen und Kunden befinden.
 
-Ausstellung geregelter Zertifikate auf UID-Einheiten,
-die keine natürlichen Personen sind
+###### Art. 9 Ungültigerklärung geregelter Zertifikate
 
-1 Die Identität einer Person, die ein geregeltes Zertifikat für eine UID-Einheit bean-
+<sup>1</sup> Die anerkannten Anbieterinnen informieren ihre Kundinnen und Kunden darüber, wie letztere die Ungültigerklärung von geregelten Zertifikaten verlangen können. Sie müssen in der Lage sein, die Anträge zur Ungültigerklärung jederzeit entgegenzunehmen.
 
-tragt, die keine natürliche Person ist, muss nach Artikel 5 Absatz 1 überprüft werden. Die Vertretungsbefugnisse dieser Person müssen mit einer schriftlichen Vollmacht begründet werden, sofern sie nicht im Handelsregister eingetragen sind.
-2 Die
+<sup>2</sup> Sie müssen Dritten bis zum Ablauf der Gültigkeit eines geregelten Zertifikats Online-Zugang zu den Informationen zur Ungültigerklärung desselben gewähren. Diese Informationen umfassen die Seriennummer des Zertifikats, den Hinweis auf die Ungültigerklärung sowie das Datum und die Uhrzeit der Ungültigerklärung. Sie müssen durch das geregelte elektronische Siegel der anerkannten Anbieterin authentifiziert werden.
 
-anerkannten Anbieterinnen müssen die Daten zu den Kernmerkmalen der
-UID-Einheiten anhand des UID-Registers überprüfen (Art. 11 Abs. 1 UIDG6). Hat
-die UID-Einheit der Veröffentlichung ihrer Daten zu den Kernmerkmalen nicht
-zugestimmt (Art. 11 Abs. 3 UIDG), müssen sie einen aktuellen beglaubigten Auszug
-aus dem UID-Register verlangen.
+<sup>3</sup> Die anerkannten Anbieterinnen müssen die Informationen zur Überprüfung von nicht mehr gültigen geregelten Zertifikaten während elf Jahren ab Ablauf der Zertifikate angeben können.
 
-3 Ist die UID-Einheit im Handelsregister eingetragen, muss ein aktueller beglaubig-
+###### Art. 10 Qualifizierte elektronische Zeitstempel
 
-ter Auszug verlangt werden.
-Art. 7
+Das BAKOM legt die Anforderungen fest, die anerkannte Anbieterinnen erfüllen müssen, um qualifizierte elektronische Zeitstempel auszugeben.
 
-Befreiung von der Pflicht des persönlichen Erscheinens
+###### Art. 11 Tätigkeitsjournal
 
-1 Die Identität einer Person, die ein geregeltes Zertifikat beantragt, kann auf Distanz
+<sup>1</sup> Die anerkannten Anbieterinnen bewahren die Eintragungen betreffend ihre Tätigkeiten sowie die dazugehörenden Belege während elf Jahren auf.
 
-festgestellt werden, sofern eine Konformitätsbewertungsstelle bestätigt hat, dass das
-verwendete Verfahren zur Personenidentifikation eine gleichwertige Sicherheit zum
-persönlichen Erscheinen bietet.
-2 Die anerkannten Anbieterinnen können geregelte Zertifikate im Rahmen eines
-Verfahrens zur Personenidentifikation mittels audiovisueller Kommunikation in
-Echtzeit ausstellen, wenn das Verfahren den Anforderungen des Geldwäschereigesetzes vom 10. Oktober 19977 entspricht. Die so ausgestellten Zertifikate dürfen nur
-im Rahmen der Beziehungen zwischen deren Inhaberinnen und Inhabern und den
-Finanzintermediären, die ihre Identität überprüft haben, verwendet werden.
-3 Die anerkannten Anbieterinnen können einen mit einer qualifizierten elektroni-
+<sup>2</sup> Für die Tätigkeiten im Zusammenhang mit den Zertifikaten beginnt die Frist mit dem Ablauf der Zertifikate.
 
-schen Signatur versehenen Antrag entgegennehmen, der die Ausstellung eines
-geregelten Zertifikats an die folgende Einheit oder Person betrifft:
+<sup>3</sup> Für die in Anwendung von Artikel 7 Absatz 3 Buchstabe b ausgestellten Zertifikate müssen die Eintragungen und die Belege zur Identifizierung ihrer Inhaberinnen oder Inhaber gemäss den Artikeln 5 und 7 Absätze 1 und 2 so lange aufbewahrt werden, bis die Elfjahresfrist für das letzte der so ausgestellten Zertifikate abgelaufen ist.
 
-5
-6
-7
+###### Art. 12 Einstellung der Geschäftstätigkeit
 
-SR 431.03
-SR 431.03
-SR 955.0
+<sup>1</sup> Die anerkannten Anbieterinnen melden der SAS und der Anerkennungsstelle unverzüglich, mindestens aber 30 Tage im Voraus, die Aufgabe ihrer Geschäftstätigkeit.
 
-3
+<sup>2</sup>
 
-943.032
+Gibt es keine andere anerkannte Anbieterin, der die SAS die Aufgaben nach Artikel 14 Absatz 2 ZertES übertragen kann, so übernimmt das BAKOM folgende Aufgaben:
 
-Ausübung des Handels
+- a. Es bearbeitet die Anträge auf Ungültigerklärung der geregelten Zertifikate weiter.
+- b. Es stellt sicher, dass Dritte die Informationen zur Ungültigerklärung der geregelten Zertifikate bis zu deren Ablauf elektronisch abrufen können.
+- c. Es führt das Tätigkeitsjournal nach und bewahrt dieses sowie die dazugehörenden Belege auf.
 
-a.
+<sup>3</sup> Es kann die noch gültigen Zertifikate von sich aus für ungültig erklären.
 
-an eine UID-Einheit, die keine natürliche Person ist, sofern die Vertretungsbefugnisse der antragstellenden Person in einem öffentlichen Register eingetragen sind;
+###### Art. 13 Sicherheitsvorkehren
 
-b.
+<sup>1</sup> Die Inhaberin oder der Inhaber eines geregelten Zertifikats muss den ausschliesslichen Zugang zum kryptografischen Schlüssel, der zur Generierung elektronischer Signaturen oder Siegel eingesetzt wird, behalten. Soweit zumutbar, muss sie oder er die Signatur- oder Siegelerstellungseinheit auf sich tragen oder wegschliessen.
 
-an eine natürliche Person ohne spezifische Attribute und Vertretungsbefugnisse, sofern deren Identität bereits von der Anbieterin nach Artikel 5 oder
-nach den Absätzen 1 und 2 dieses Artikels festgestellt worden ist.
+<sup>2</sup> Bei Verlust oder Diebstahl der Signatur- oder Siegelerstellungseinheit muss die Inhaberin oder der Inhaber eines geregelten Zertifikats so rasch wie möglich dessen Ungültigerklärung beantragen. Das Gleiche gilt, wenn die Inhaberin oder der Inhaber weiss oder den begründeten Verdacht hat, dass eine Drittperson Zugang zum kryptografischen Schlüssel, der zur Generierung elektronischer Signaturen oder Siegel eingesetzt wird, haben konnte.
 
-Art. 8
+<sup>3</sup> Die Daten zur Aktivierung der Signatur- oder Siegelerstellungseinheit dürfen sich nicht auf Daten zur Person oder zur UID-Einheit, die Inhaberin eines geregelten Zertifikats ist, beziehen.
 
-Kopieren der Schlüssel und Aufbewahren von Doppeln
+<sup>4</sup> Aufzeichnungen der Aktivierungsdaten sind sicher und getrennt von der Signatur- oder Siegelerstellungseinheit aufzubewahren.
 
-Die anerkannten Anbieterinnen dürfen die privaten kryptografischen Schlüssel ihrer
-Kundinnen und Kunden kopieren und die Doppel aufbewahren, ausser wenn diese
-für die elektronische Signatur verwendet werden und in Signaturerstellungseinheiten
-gespeichert sind, die sich im Besitz der Kundinnen und Kunden befinden.
-Art. 9
+<sup>5</sup> Die Inhaberin oder der Inhaber eines geregelten Zertifikats muss die Aktivierungsdaten der Signatur- oder Siegelerstellungseinheit ändern, wenn sie oder er weiss oder den begründeten Verdacht hat, dass eine Drittperson Kenntnis davon erlangt hat. Wenn sie oder er die Aktivierungsdaten nicht selbst ändern kann, muss sie oder er so rasch wie möglich die Ungültigerklärung des Zertifikates beantragen.
 
-Ungültigerklärung geregelter Zertifikate
+###### Art. 14 Handelsregister
 
-1 Die anerkannten Anbieterinnen informieren ihre Kundinnen und Kunden darüber,
+<sup>1</sup> Was die Aufbewahrung der Belege betrifft, die zur Ausstellung eines geregelten Zertifikats für Personen mit im Handelsregister eingetragenen spezifischen Attributen oder Vertretungsbefugnissen vorgelegt werden müssen, so bleiben die Artikel 8 Absatz 5, 9 Absatz 4 und 166 der Handelsregisterverordnung vom 17. Oktober 2007[^10] vorbehalten.
 
-wie letztere die Ungültigerklärung von geregelten Zertifikaten verlangen können.
-Sie müssen in der Lage sein, die Anträge zur Ungültigerklärung jederzeit entgegenzunehmen.
-2 Sie müssen Dritten bis zum Ablauf der Gültigkeit eines geregelten Zertifikats
+<sup>2</sup> Der Handelsregistereintrag ist für den Beweis der spezifischen Attribute und Vertretungsbefugnisse der Inhaberinnen oder Inhaber geregelter Zertifikate allein massgebend.
 
-Online-Zugang zu den Informationen zur Ungültigerklärung desselben gewähren.
-Diese Informationen umfassen die Seriennummer des Zertifikats, den Hinweis auf
-die Ungültigerklärung sowie das Datum und die Uhrzeit der Ungültigerklärung. Sie
-müssen durch das geregelte elektronische Siegel der anerkannten Anbieterin authentifiziert werden.
-3 Die anerkannten Anbieterinnen müssen die Informationen zur Überprüfung von
+###### Art. 15 Vollzug
 
-nicht mehr gültigen geregelten Zertifikaten während elf Jahren ab Ablauf der Zertifikate angeben können.
-Art. 10
+Das BAKOM erlässt die notwendigen technischen und administrativen Vorschriften. Es berücksichtigt dabei das entsprechende internationale Recht und kann internationale technische Normen für anwendbar erklären.
 
-Qualifizierte elektronische Zeitstempel
-
-Das BAKOM legt die Anforderungen fest, die anerkannte Anbieterinnen erfüllen
-müssen, um qualifizierte elektronische Zeitstempel auszugeben.
-Art. 11
-
-Tätigkeitsjournal
-
-1 Die anerkannten Anbieterinnen bewahren die Eintragungen betreffend ihre Tätig-
-
-keiten sowie die dazugehörenden Belege während elf Jahren auf.
-2 Für die Tätigkeiten im Zusammenhang mit den Zertifikaten beginnt die Frist mit
-
-dem Ablauf der Zertifikate.
-3 Für die in Anwendung von Artikel 7 Absatz 3 Buchstabe b ausgestellten Zertifi-
-
-kate müssen die Eintragungen und die Belege zur Identifizierung ihrer Inhaberinnen
-oder Inhaber gemäss den Artikeln 5 und 7 Absätze 1 und 2 so lange aufbewahrt
-werden, bis die Elfjahresfrist für das letzte der so ausgestellten Zertifikate abgelaufen ist.
-4
-
-V über die elektronische Signatur
-
-Art. 12
-
-943.032
-
-Einstellung der Geschäftstätigkeit
-
-1 Die
-
-anerkannten Anbieterinnen melden der SAS und der Anerkennungsstelle
-unverzüglich, mindestens aber 30 Tage im Voraus, die Aufgabe ihrer Geschäftstätigkeit.
-
-2 Gibt es keine andere anerkannte Anbieterin, der die SAS die Aufgaben nach Arti-
-
-kel 14 Absatz 2 ZertES übertragen kann, so übernimmt das BAKOM folgende
-Aufgaben:
-a.
-
-Es bearbeitet die Anträge auf Ungültigerklärung der geregelten Zertifikate
-weiter.
-
-b.
-
-Es stellt sicher, dass Dritte die Informationen zur Ungültigerklärung der geregelten Zertifikate bis zu deren Ablauf elektronisch abrufen können.
-
-c.
-
-Es führt das Tätigkeitsjournal nach und bewahrt dieses sowie die dazugehörenden Belege auf.
-
-3 Es kann die noch gültigen Zertifikate von sich aus für ungültig erklären.
-
-Art. 13
-
-Sicherheitsvorkehren
-
-1 Die Inhaberin oder der Inhaber eines geregelten Zertifikats muss den ausschliess-
-
-lichen Zugang zum kryptografischen Schlüssel, der zur Generierung elektronischer
-Signaturen oder Siegel eingesetzt wird, behalten. Soweit zumutbar, muss sie oder er
-die Signatur- oder Siegelerstellungseinheit auf sich tragen oder wegschliessen.
-2 Bei Verlust oder Diebstahl der Signatur- oder Siegelerstellungseinheit muss die
-
-Inhaberin oder der Inhaber eines geregelten Zertifikats so rasch wie möglich dessen
-Ungültigerklärung beantragen. Das Gleiche gilt, wenn die Inhaberin oder der Inhaber weiss oder den begründeten Verdacht hat, dass eine Drittperson Zugang zum
-kryptografischen Schlüssel, der zur Generierung elektronischer Signaturen oder
-Siegel eingesetzt wird, haben konnte.
-3 Die Daten zur Aktivierung der Signatur- oder Siegelerstellungseinheit dürfen sich
-
-nicht auf Daten zur Person oder zur UID-Einheit, die Inhaberin eines geregelten
-Zertifikats ist, beziehen.
-4 Aufzeichnungen der Aktivierungsdaten sind sicher und getrennt von der Signatur-
-
-oder Siegelerstellungseinheit aufzubewahren.
-5 Die Inhaberin oder der Inhaber eines geregelten Zertifikats muss die Aktivie-
-
-rungsdaten der Signatur- oder Siegelerstellungseinheit ändern, wenn sie oder er
-weiss oder den begründeten Verdacht hat, dass eine Drittperson Kenntnis davon
-erlangt hat. Wenn sie oder er die Aktivierungsdaten nicht selbst ändern kann, muss
-sie oder er so rasch wie möglich die Ungültigerklärung des Zertifikates beantragen.
-Art. 14
-
-Handelsregister
-
-1 Was die Aufbewahrung der Belege betrifft, die zur Ausstellung eines geregelten
-
-Zertifikats für Personen mit im Handelsregister eingetragenen spezifischen Attributen oder Vertretungsbefugnissen vorgelegt werden müssen, so bleiben die Artikel 8
-
-5
-
-943.032
-
-Ausübung des Handels
-
-Absatz 5, 9 Absatz 4 und 166 der Handelsregisterverordnung vom 17. Oktober
-20078 vorbehalten.
-2 Der
-
-Handelsregistereintrag ist für den Beweis der spezifischen Attribute und
-Vertretungsbefugnisse der Inhaberinnen oder Inhaber geregelter Zertifikate allein
-massgebend.
-Art. 15
-
-Vollzug
-
-Das BAKOM erlässt die notwendigen technischen und administrativen Vorschriften.
-Es berücksichtigt dabei das entsprechende internationale Recht und kann internationale technische Normen für anwendbar erklären.
-Art. 16
-
-Aufhebung und Änderung anderer Erlasse
+###### Art. 16 Aufhebung und Änderung anderer Erlasse
 
 Die Aufhebung und die Änderung anderer Erlasse werden im Anhang geregelt.
-Art. 17
 
-Übergangsbestimmungen
+###### Art. 17 Übergangsbestimmungen
 
-1 Vor dem 1. Januar 2017 ausgestellte qualifizierte Zertifikate bleiben bis zu ihrem
+<sup>1</sup> Vor dem 1. Januar 2017 ausgestellte qualifizierte Zertifikate bleiben bis zu ihrem Ablauf, jedoch längstens bis am 31. Dezember 2019 gültig.
 
-Ablauf, jedoch längstens bis am 31. Dezember 2019 gültig.
-2 Die nach altem Recht anerkannten Anbieterinnen können geregelte Zertifikate im
+<sup>2</sup> Die nach altem Recht anerkannten Anbieterinnen können geregelte Zertifikate im Sinne des neuen Rechts ausstellen, bis sie nach dem neuen Recht anerkannt worden sind oder ihnen die Anerkennung entzogen worden ist, jedoch längstens bis am 31. Dezember 2018. Bis zur Erlangung der neuen Anerkennung sind die von ihnen ausgestellten geregelten Zertifikate längstens bis zum 31. Dezember 2019 gültig.
 
-Sinne des neuen Rechts ausstellen, bis sie nach dem neuen Recht anerkannt worden
-sind oder ihnen die Anerkennung entzogen worden ist, jedoch längstens bis am
-31. Dezember 2018. Bis zur Erlangung der neuen Anerkennung sind die von ihnen
-ausgestellten geregelten Zertifikate längstens bis zum 31. Dezember 2019 gültig.
-Art. 18
-
-Inkrafttreten
+###### Art. 18 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2017 in Kraft.
 
-8
-
-6
-
-SR 221.411
-
-V über die elektronische Signatur
-
-943.032
 Anhang
+
 (Art. 16)
 
-Aufhebung und Änderung anderer Erlasse
+# Aufhebung und Änderung anderer Erlasse
+
 I
-Die Verordnung vom 3. Dezember 20049 über die elektronische Signatur wird
-aufgehoben.
+
+Die Verordnung vom 3. Dezember 2004[^11] über die elektronische Signatur wird aufgehoben.
+
 II
+
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…10
 
-9
-10
+...[^12]
 
-[AS 2004 5101, 2011 3457]
-Die Änd. können unter AS 2016 4667 konsultiert werden.
-
-7
-
-943.032
-
-8
-
-Ausübung des Handels
+[^1]: SR 943.03
+[^2]: SR 220
+[^3]: SR 946.512
+[^4]: SR 431.03
+[^5]: SR 431.03
+[^6]: SR 431.03
+[^7]: SR 955.0
+[^8]: Eingefügt durch Ziff. I der V vom 1. April 2020, in Kraft vom 2. April 2020 bis zum 1. Okt. 2020 (AS 2020 1149).
+[^9]: Verordnung (EU) Nr. 910/2014 des Europäischen Parlaments und des Rates vom 23. Juli 2014 über elektronische Identifizierung und Vertrauensdienste für elektronische Transaktionen im Binnenmarkt und zur Aufhebung der Richtlinie 1999/93/EG, Fassung gemäss ABl. L 257 vom 28.8.2014, S. 73.
+[^10]: SR 221.411
+[^11]: [AS 2004 5101, 2011 3457]
+[^12]: Die Änd. können unter AS 2016 4667 konsultiert werden.
