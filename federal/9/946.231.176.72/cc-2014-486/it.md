@@ -4,8 +4,8 @@ sr: "946.231.176.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/486"
 title: "Ordinanza del 27 agosto 2014 che istituisce provvedimenti in relazione alla situazione in Ucraina"
 lang: "it"
-version: "2020-02-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20200211/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-486-20200211-it-pdf-a.pdf"
+version: "2020-04-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20200402/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-486-20200402-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 che istituisce provvedimenti per impedire
 l’aggiramento delle sanzioni internazionali in relazione
 alla situazione in Ucraina
-del 27 agosto 2014 (Stato 11 febbraio 2020)
+del 27 agosto 2014 (Stato 2 aprile 2020)
 
 Il Consiglio federale svizzero,
 visto l’articolo 184 capoverso 3 della Costituzione federale1;
@@ -1547,10 +1547,11 @@ oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica 
 / Embarghi.
 L’all. non è pubblicato né nella RU, né nella RS (RU 2014 4059 4701, 2015 809 1015
 3821, 2016 995 3435 3881, 2017 1681 4037 5065 7657, 2018 1177 2139 2535 3025 3259
-5341, 2019 613 1085 3089 e 2020 449). È possibile ordinarne il contenuto presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente
-indirizzo Internet: www.seco.admin.ch > Economia esterna e cooperazione economica >
-Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/Embarghi >
-Sanzioni della Svizzera.
+5341, 2019 613 1085 3089, 2020 449 e 1153). È possibile ordinare il contenuto dell’all.
+presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo
+al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e cooperazione
+economica > Relazioni economiche > Controlli all’esportazione e sanzioni >
+Sanzioni/Embarghi > Sanzioni della Svizzera.
 Introdotto dal n. II cpv. 3 dell’O del 12 nov. 2014, in vigore dal 12 nov. 2014
 (RU 2014 4059). L’all. non è pubblicato né nella RU, né nella RS. È possibile ordinarne il
 contenuto presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure
