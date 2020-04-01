@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/738"
 title: "Ordinanza del 26 novembre 2003 concernente la dichiarazione di prodotti agricoli ottenuti mediante metodi vietati in Svizzera (Ordinanza sulle dichiarazioni agricole, ODAgr)"
 short: "ODAgr"
 lang: "it"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/738/20150701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-738-20150701-it-pdf-a.pdf"
+version: "2020-04-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/738/20200402/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-738-20200402-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ ottenuti mediante metodi vietati in Svizzera
 916.51
 
 (Ordinanza sulle dichiarazioni agricole, ODAgr)
-del 26 novembre 2003 (Stato 1° luglio 2015)
+del 26 novembre 2003 (Stato 2 aprile 2020)
 
 Il Consiglio federale svizzero,
 visti gli articoli 18 capoverso 1 e 177 delle legge federale del 29 aprile 19981
@@ -110,9 +110,9 @@ dell’ordinanza del 23 aprile 20085 sulla protezione degli animali,
 del 23 aprile 2008 sulla protezione degli animali.
 
 5 Per la prova che un prodotto non è stato ottenuto mediante metodi di produzione
-
 vietati in Svizzera (prova dell’equivalenza di divieti di metodi di produzione) si
 applicano le esigenze di cui all’articolo 6 o 8.
+
 Art. 36
 
 Dichiarazione di carne, preparati di carne e prodotti a base di carne
@@ -164,7 +164,6 @@ dell’ordinanza del 23 novembre 20059 sulle derrate alimentari e gli oggetti d�
 
 laggio o etichetta. In caso di prodotti sfusi, la dichiarazione scritta deve essere esposta dove tali prodotti sono offerti.
 3 Nelle strutture come i pubblici esercizi, gli ospedali o gli impianti di ristorazione
-
 collettiva, la dichiarazione deve avvenire per scritto. In caso di difficoltà temporanea
 e di breve durata nell’approvvigionamento di un prodotto, è possibile informare
 verbalmente in merito alla sua sostituzione.
@@ -238,10 +237,11 @@ verifica ogni anno se il Paese adempie le condizioni per figurare
 nell’elenco dei Paesi. Se le condizioni non sono adempite, il Paese è stralciato
 dall’elenco.
 Art. 7a13
+
 Art. 8
 
-Prova dell’equivalenza di divieti di metodi di produzione
-in base alle direttive di produzione
+Prova dell’equivalenza di divieti di metodi di produzione in base alle
+direttive di produzione
 
 1 La prova dell’equivalenza del divieto di un metodo di produzione è fornita se:14
 
@@ -315,11 +315,8 @@ d.
 un ente di certificazione ha emesso una dichiarazione di equivalenza; il rapporto secondo l’articolo 13 capoverso 3 costituisce il fondamento della
 dichiarazione di equivalenza.
 
-2 La
-
-domanda di riconoscimento di una direttiva di produzione è presentata
+2 La domanda di riconoscimento di una direttiva di produzione è presentata
 all’UFAG dall’importatore utilizzando l’apposito modulo.
-
 3 L’UFAG comunica all’importatore il risultato dell’esame.
 4 La direttiva di produzione è riconosciuta per un anno, fatti salvi il riesame e la
 revoca, a condizione che la validità della dichiarazione di equivalenza di cui al
@@ -328,24 +325,21 @@ in cui è presentata la domanda. In caso contrario la durata del riconoscimento 
 direttiva di produzione è limitata alla validità della dichiarazione di equivalenza
 inoltrata.
 5 Se l’importatore presenta una nuova domanda al più tardi quattro settimane prima
+
 della scadenza della validità della decisione, l’UFAG decide prima della scadenza
 della validità della decisione.
+6 La validità delle decisioni secondo il capoverso 3, la cui scadenza è compresa tra
 
-Art. 1018
-
-Pubblicazione
-
-1 L’UFAG pubblica periodicamente le designazioni delle direttive di produzione di
-
-diritto privato riconosciute come equivalenti a un divieto di un metodo di produzione.
+l’entrata in vigore della presente ordinanza e il 31 luglio 2020, è prorogata fino al
+31 luglio 2020.18
 
 17
 18
 
 Nuovo testo giusta il n. I dell’O del 20 mag. 2015, in vigore dal 1° lug. 2015
 (RU 2015 1827).
-Nuovo testo giusta il n. I dell’O del 20 mag. 2015, in vigore dal 1° lug. 2015
-(RU 2015 1827).
+Introdotto dal n. I 3 dell’O COVID-19 agricoltura del 1° apr. 2020, in vigore dal 2 apr.
+2020 al 1° ott. 2020 (RU 2020 1141).
 
 5
 
@@ -353,21 +347,35 @@ Nuovo testo giusta il n. I dell’O del 20 mag. 2015, in vigore dal 1° lug. 201
 
 Produzione agricola
 
+Art. 1019
+
+Pubblicazione
+
+1 L’UFAG pubblica periodicamente le designazioni delle direttive di produzione di
+
+diritto privato riconosciute come equivalenti a un divieto di un metodo di produzione.
 2 Indica a quali prodotti si applicano queste direttive di produzione. Inoltre, indica in
 
 particolare l’importatore, il Paese di produzione della materia prima e l’azienda
 produttrice.
 3 L’UFAG è libero di scegliere la forma di pubblicazione.
 
-Art. 1119
+Art. 1120
 
 Enti di certificazione
 
 Gli enti di certificazione devono:
+
+19
+20
+21
+
+6
+
 a.
 
 essere accreditati per la loro attività ai sensi dell’ordinanza del 17 giugno
-199620 sull’accreditamento e sulla designazione;
+199621 sull’accreditamento e sulla designazione;
 
 b.
 
@@ -407,30 +415,23 @@ h.
 garantire che le gravi irregolarità vengano comunicate immediatamente e in
 maniera esaustiva all’UFAG.
 
-Art. 1221
+Nuovo testo giusta il n. I dell’O del 20 mag. 2015, in vigore dal 1° lug. 2015
+(RU 2015 1827).
+Nuovo testo giusta il n. I dell’O del 20 mag. 2015, in vigore dal 1° lug. 2015
+(RU 2015 1827).
+RS 946.512
+
+O sulle dichiarazioni agricole
+
+Art. 1222
+
+916.51
 
 Enti di certificazione esteri
 
 1 Sentito il Servizio di accreditamento svizzero, l’UFAG riconosce gli enti di certifi-
 
 cazione esteri, se questi sono in grado di provare di possedere una qualifica equivalente a quella richiesta in Svizzera.
-
-19
-20
-21
-
-6
-
-Nuovo testo giusta il n. I dell’O del 20 mag. 2015, in vigore dal 1° lug. 2015
-(RU 2015 1827).
-RS 946.512
-Nuovo testo giusta il n. I dell’O del 20 mag. 2015, in vigore dal 1° lug. 2015
-(RU 2015 1827).
-
-O sulle dichiarazioni agricole
-
-916.51
-
 2 Gli enti di certificazione devono segnatamente provare che:
 
 a.
@@ -445,7 +446,7 @@ c.
 
 conoscono la legislazione svizzera pertinente.
 
-3 È fatto salvo l’articolo 18 capoverso 3 della legge federale del 6 ottobre 199522
+3 È fatto salvo l’articolo 18 capoverso 3 della legge federale del 6 ottobre 199523
 
 sugli ostacoli tecnici al commercio.
 4 L’UFAG può rilasciare riconoscimenti di durata limitata e vincolarli a oneri. Può
@@ -468,7 +469,7 @@ contrarre un’assicurazione responsabilità civile appropriata o costituire ris
 5 L’UFAG può revocare il riconoscimento se le condizioni e gli oneri non sono
 
 adempiuti.
-Art. 1323
+Art. 1324
 
 Controlli
 
@@ -476,23 +477,16 @@ Controlli
 
 sa. Verifica se tutte le imprese che sottostanno all’obbligo di certificazione adempiono integralmente le prescrizioni della presente ordinanza.
 2 Oltre al controllo condotto annualmente, l’ente di certificazione effettua controlli
-
 saltuari non annunciati in almeno il 10 per cento delle imprese.
-3 Sui controlli di cui ai capoversi 1 e 2 va redatto un rapporto esaustivo all’atten-
-
-zione dell’UFAG che deve essere controfirmato dalla persona responsabile
+3 Sui controlli di cui ai capoversi 1 e 2 va redatto un rapporto esaustivo all’attenzione dell’UFAG che deve essere controfirmato dalla persona responsabile
 dell’impresa controllata.
-
-Sezione 4: Disposizioni finali
-Art. 14
-
-Esecuzione
-
-Le autorità cantonali preposte al controllo delle derrate alimentari applicano la presente ordinanza secondo la legislazione sulle derrate alimentari, sempre che il compito non sia stato affidato all’UFAG.
 
 22
 23
+24
 
+Nuovo testo giusta il n. I dell’O del 20 mag. 2015, in vigore dal 1° lug. 2015
+(RU 2015 1827).
 RS 946.51
 Nuovo testo giusta il n. I dell’O del 20 mag. 2015, in vigore dal 1° lug. 2015
 (RU 2015 1827).
@@ -500,15 +494,22 @@ Nuovo testo giusta il n. I dell’O del 20 mag. 2015, in vigore dal 1° lug. 201
 7
 
 916.51
-Art. 15
 
 Produzione agricola
 
+Sezione 4: Disposizioni finali
+Art. 14
+
+Esecuzione
+
+Le autorità cantonali preposte al controllo delle derrate alimentari applicano la presente ordinanza secondo la legislazione sulle derrate alimentari, sempre che il compito non sia stato affidato all’UFAG.
+Art. 15
+
 Diritto previgente: abrogazione
 
-L’ordinanza del 3 novembre 199924 concernente la dichiarazione di prodotti agricoli
+L’ordinanza del 3 novembre 199925 concernente la dichiarazione di prodotti agricoli
 ottenuti mediante metodi vietati in Svizzera è abrogata.
-Art. 1625
+Art. 1626
 
 Disposizione transitoria relativa alla modifica del 20 maggio 2015
 
@@ -520,8 +521,8 @@ Entrata in vigore
 
 La presente modifica entra in vigore il 1° gennaio 2004.
 
-24
 25
+26
 
 8
 
