@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/791"
 title: "Ordinanza del 26 novembre 2003 concernente il mercato del bestiame da macello e della carne (Ordinanza sul bestiame da macello, OBM)"
 short: "OBM"
 lang: "it"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/791/20170501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-791-20170501-it-pdf-a.pdf"
+version: "2020-04-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/791/20200402/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-791-20200402-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e della carne
 916.341
 
 (Ordinanza sul bestiame da macello, OBM)
-del 26 novembre 2003 (Stato 1° maggio 2017)
+del 26 novembre 2003 (Stato 2 aprile 2020)
 
 Il Consiglio federale svizzero,
 visti gli articoli 21 capoverso 2, 22 capoverso 4, 49, 51 capoverso 1 e 177 della
@@ -27,7 +27,6 @@ ordina:
 Capitolo 1: Oggetto e campo d’applicazione
 Art. 1
 1 La presente ordinanza disciplina, per quanto concerne il mercato del bestiame da
-
 macello e della carne, la classificazione della qualità, i mercati pubblici, i provvedimenti volti a sgravare il mercato, l’importazione nel quadro di contingenti doganali e
 la delega di compiti.
 2 La presente ordinanza si applica agli animali da macello delle specie bovina, suina,
@@ -85,7 +84,7 @@ gli animali delle specie bovina, equina, ovina e caprina macellati nei macelli
 con meno di 1200 unità di macellazione annue, per le quali il fornitore
 rinuncia a una classificazione della qualità;
 
-e.5 le macellazioni eseguite su mandato dei produttori in vista della commercializzazione diretta.
+e.5 le macellazioni eseguite su mandato dei produttori in vista della commercializzazione diretta;
 f.6
 Art. 3
 
@@ -118,7 +117,6 @@ che l’organizzazione incaricata effettui una classificazione neutrale
 della qualità.7
 
 2 Per unità di macellazione si intendono 1 vacca, 1 manzo, 2 vitelli, 1 cavallo,
-
 1 puledro, 5 maiali, 10 pecore, 10 capre, 20 suinetti, 20 agnelli e 20 capretti.
 3 I macelli riportano l’esito della classificazione neutrale della qualità degli animali
 
@@ -208,9 +206,7 @@ Art. 5a
 
 disciplina la determinazione del peso di macellazione di animali della specie bovina,
 suina, equina, ovina e caprina.
-2 Esso può prevedere deroghe all’obbligo di determinazione del peso di macellazio-
-
-ne.
+2 Esso può prevedere deroghe all’obbligo di determinazione del peso di macellazione.
 
 Capitolo 3: Mercati pubblici
 Art. 615
@@ -233,7 +229,6 @@ sioni minime previste al capoverso 2, se hanno avuto luogo nella stessa regione 
 durante la stessa mezza giornata e se sono stati sorvegliati dagli stessi impiegati
 dell’organizzazione incaricata.
 4 Le esigenze di cui al capoverso 2 sono applicabili ai nuovi mercati soltanto a
-
 partire dal terzo anno civile.
 5 L’organizzazione incaricata allestisce, prima dell’inizio dell’anno civile, un pro-
 
@@ -395,7 +390,6 @@ Sgombero del mercato
 ritiro conformemente alla loro quota per il 10 per cento degli animali non acquistati
 all’asta su mercati pubblici sorvegliati.21
 2 Le quote di sgombero del mercato sono assegnate in percentuali agli assoggettati al
-
 ritiro contemporaneamente all’assegnazione delle quote del contingente22 secondo
 l’articolo 21 capoverso 2.
 
@@ -413,8 +407,8 @@ O sul bestiame da macello
 916.341
 
 3 L’organizzazione incaricata, applicando i prezzi usuali di mercato da essa rilevati,
-
 assegna agli assoggettati al ritiro gli animali da ritirare.
+
 Art. 12
 
 Deposito di una garanzia per lo sgombero del mercato
@@ -432,7 +426,7 @@ Azioni d’immagazzinamento e di vendita a prezzo ridotto
 
 1 In caso di azioni d’immagazzinamento, il congelamento volontario di carne di
 
-animali delle specie bovina e suina è finanziato mediante contributi.
+animali delle specie bovina, suina e caprina è finanziato mediante contributi.24
 2 I contributi d’immagazzinamento sono determinati sulla base della perdita di qua-
 
 lità e di peso nonché dei costi d’immagazzinamento e non devono superare un terzo
@@ -462,6 +456,7 @@ foraggio grezzo) è ripartito nei seguenti contingenti doganali parziali (CP):
 
 22
 23
+24
 
 a.
 
@@ -471,19 +466,22 @@ b.
 
 CP n. 5.2: conserve di carne di manzo;
 
-c.
-
-CP n. 5.3: carne kasher di animali della specie bovina;
 Nuova espr. giusta il n. I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2014
 (RU 2013 3977). Di detta mod. é tenuto conto in tutto il presente testo.
 Nuovo testo giusta il n. I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2014
 (RU 2013 3977).
+Nuovo testo giusta il n. I 2 dell’O COVID-19 agricoltura del 1° apr. 2020, in vigore dal 2
+apr. 2020 al 1° ott. 2020 (RU 2020 1141).
 
 7
 
 916.341
 
 Produzione agricola
+
+c.
+
+CP n. 5.3: carne kasher di animali della specie bovina;
 
 d.
 
@@ -534,7 +532,7 @@ g.
 
 CC n. 5.77: pâté, terrine, granulato di carne e frattaglie alimentari di animali
 delle specie bovina, suina, equina, ovina e caprina per l’industria di conserve
-di alimenti per animali e per la fabbricazione di gelatina.24
+di alimenti per animali e per la fabbricazione di gelatina.25
 
 Art. 15
 
@@ -563,7 +561,7 @@ CP n. 6.4: altro.
 
 prodotti carnei (CC):
 
-24
+25
 
 8
 
@@ -597,7 +595,7 @@ determinazione dei quantitativi d’importazione
 volta per ogni periodo d’importazione, mediante decisione formale, i quantitativi
 delle categorie di carne e di prodotti carnei o dei pezzi di carne in esse contenuti che
 possono essere importati nel rispettivo periodo d’importazione; esso consulta preventivamente le cerchie interessate, rappresentate di regola dalle organizzazioni
-incaricate dei compiti definiti nell’articolo 26.25
+incaricate dei compiti definiti nell’articolo 26.26
 1bis Nella determinazione dei quantitativi di cui al capoverso 1, per lombi si intendono:
 
 a.
@@ -609,14 +607,14 @@ b.
 i lombi disossati, sezionati nei singoli tagli scamone, filetto e controfiletto,
 se i singoli tagli sono dichiarati contemporaneamente in ugual numero per
 l’imposizione doganale; gli scamoni, i filetti e i controfiletti sminuzzati non
-sono considerati lombi.26
+sono considerati lombi.27
 
 2 Sono eccettuate dal capoverso 1 le categorie di carne e di prodotti carnei 5.77
 
 e 6.43.
 3 Per periodo d’importazione s’intende:
 
-a.27 quattro settimane, per la carne di animali della specie bovina, nonché la carne di maiale in mezzene;
+a.28 quattro settimane, per la carne di animali della specie bovina, nonché la carne di maiale in mezzene;
 b.
 
 il trimestre, per la carne di animali delle specie ovina, caprina ed equina, la
@@ -634,28 +632,26 @@ a.
 
 stabilire un periodo d’importazione più breve o più lungo;
 
-b.
-
-stabilire un secondo quantitativo d’importazione per la carne e le frattaglie
-definite nel capoverso 3 lettera b.
-
+b.29 stabilire un secondo quantitativo d’importazione per la carne secondo il
+capoverso 3 lettere a e b e per le frattaglie secondo il capoverso 3 lettera b.
 4bis I periodi d’importazione di cui ai capoversi 3 e 4 non devono sovrapporsi né
-superare l’anno civile.28
-5 Si è in presenza di casi motivati ai sensi del capoverso 4 quando le cerchie interes-
-
-sate sottopongono all’UFAG proposte decise con una maggioranza di due terzi tanto
+superare l’anno civile.30
+5 Si è in presenza di casi motivati ai sensi del capoverso 4 quando le cerchie interessate sottopongono all’UFAG proposte decise con una maggioranza di due terzi tanto
 a livello di produzione quanto a livello di lavorazione e commercio.
 
-25
 26
 27
 28
+29
+30
 
 Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016
 (RU 2015 4569).
 Introdotto dal n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4569).
 Nuovo testo giusta il n. I dell’O del 9 giu. 2006, in vigore dal 1° ago. 2006
 (RU 2006 2539).
+Nuovo testo giusta il n. I 2 dell’O COVID-19 agricoltura del 1° apr. 2020, in vigore dal 2
+apr. 2020 al 1° ott. 2020 (RU 2020 1141).
 Introdotto dal n. I dell’O del 9 giu. 2006, in vigore dal 1° ago. 2006 (RU 2006 2539).
 
 9
@@ -669,7 +665,7 @@ Produzione agricola
 via eccezionale, prorogare adeguatamente il periodo d’importazione per le quote del
 contingente assegnate e pagate. La domanda deve essere presentata all’UFAG prima
 della scadenza del periodo d’importazione.
-Art. 16a29
+Art. 16a31
 
 Trasferimento di quote del contingente non utilizzate
 
@@ -696,11 +692,10 @@ Vendita all’asta
 
 1I
 
-contingenti doganali parziali 5.1–5.6, 6.1–6.3 nonché i quantitativi d’importazione stabiliti dall’UFAG secondo l’articolo 16 delle categorie di carne e di prodotti carnei 5.76, 6.41 e 6.42 sono venduti all’asta nella misura del 100 per cento.30
-
+contingenti doganali parziali 5.1–5.6, 6.1–6.3 nonché i quantitativi d’importazione stabiliti dall’UFAG secondo l’articolo 16 delle categorie di carne e di prodotti carnei 5.76, 6.41 e 6.42 sono venduti all’asta nella misura del 100 per cento.32
 2 I quantitativi d’importazione seguenti stabiliti dall’UFAG secondo l’articolo 16
-
 sono venduti all’asta come segue:
+
 a.
 
 i quantitativi d’importazione delle categorie di carne e di prodotti carnei
@@ -709,16 +704,15 @@ i quantitativi d’importazione delle categorie di carne e di prodotti carnei
 b.
 
 i quantitativi d’importazione delle categorie di carne e di prodotti carnei 5.71
-e 5.74: nella misura del 50 per cento.31
+e 5.74: nella misura del 50 per cento.33
 
 3 Al momento dell’assegnazione, l’UFAG può, in funzione delle offerte pervenute,
-
 aumentare o ridurre al massimo del 25 per cento il quantitativo delle categorie di
 carne e di prodotti carnei 5.71–5.76, 6.41 e 6.42 messo all’asta. Le ulteriori disposizioni sono pubblicate nel bando.
 
-29
-30
 31
+32
+33
 
 10
 
@@ -730,7 +724,7 @@ Nuovo testo giusta il n. I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2015
 
 O sul bestiame da macello
 
-Art. 1832
+Art. 1834
 
 916.341
 
@@ -764,24 +758,25 @@ forma scritta in maniera ben visibile, facilmente leggibile e indelebile;
 l’indicazione è redatta almeno in una lingua ufficiale compresa dalla popolazione principale della località.
 
 3 Il periodo di contingentamento è suddiviso in quattro periodi di importazione,
+
 corrispondenti ai trimestri.
 4 Per ogni asta, a ciascun titolare di quote del contingente può essere assegnato al
+
 massimo il 40 per cento del quantitativo del contingente doganale parziale messo
 all’asta, se:
-
 a.
 
-partecipano all’asta più di un avente diritto a quote del contingente33; e
+partecipano all’asta più di un avente diritto a quote del contingente35; e
 
 b.
 
-il quantitativo totale offerto che può essere tenuto in considerazione è maggiore del quantitativo del contingente doganale parziale messo all’asta.34
+il quantitativo totale offerto che può essere tenuto in considerazione è maggiore del quantitativo del contingente doganale parziale messo all’asta.36
 
 5 Se, per effetto del capoverso 4, il quantitativo di contingente doganale messo
-all’asta non viene completamente assegnato, il quantitativo rimanente è immediatamente oggetto di un nuovo bando generale senza che siano previste quote massime
-di assegnazione.35
 
-Art. 18a36
+all’asta non viene completamente assegnato, il quantitativo rimanente è immediatamente oggetto di un nuovo bando generale senza che siano previste quote massime
+di assegnazione.37
+Art. 18a38
 
 Condizioni e disposizioni particolari per l’assegnazione delle quote
 del contingente di carne halal
@@ -791,11 +786,11 @@ del contingente di carne halal
 te ai membri della comunità musulmana nonché alle rispettive persone giuridiche e
 comunità di persone che si impegnano:
 
-32
-33
 34
 35
 36
+37
+38
 
 Nuovo testo giusta il n. I dell’O del 9 giu. 2006, in vigore dal 1° ago. 2006
 (RU 2006 2539).
@@ -832,6 +827,7 @@ b.
 fanno in modo che l’indicazione «halal» o «carne halal» sia indicata in forma scritta in maniera ben visibile, facilmente leggibile e indelebile; l’indicazione è redatta almeno in una lingua ufficiale compresa dalla popolazione principale della località.
 
 3 Il periodo di contingentamento è suddiviso in quattro periodi di importazione,
+
 corrispondenti ai trimestri.
 4 Per ogni asta, a ciascun titolare di quote del contingente può essere assegnato al
 
@@ -843,47 +839,47 @@ partecipano all’asta più di un avente diritto a quote del contingente; e
 
 b.
 
-il quantitativo totale offerto che può essere tenuto in considerazione è maggiore del quantitativo del contingente doganale parziale messo all’asta.37
+il quantitativo totale offerto che può essere tenuto in considerazione è maggiore del quantitativo del contingente doganale parziale messo all’asta.39
 
 5 Se, per effetto del capoverso 4, il quantitativo di contingente doganale messo
-all’asta non viene completamente assegnato, il quantitativo rimanente è immediatamente oggetto di un nuovo bando generale senza che siano previste quote massime
-di assegnazione.38
 
-Art. 1939
+all’asta non viene completamente assegnato, il quantitativo rimanente è immediatamente oggetto di un nuovo bando generale senza che siano previste quote massime
+di assegnazione.40
+Art. 1941
 
 Termine di pagamento
 
-1 Per le quote del contingente assegnate per la durata di un periodo di contingen-
+1 Per le quote del contingente assegnate per la durata di un periodo di contingenta-
 
-tamento (anno civile) e per le quote dei contingenti doganali 101 e 102 secondo
-l’allegato 3 dell’ordinanza del 18 giugno 200840 sul libero scambio 1, il termine di
-pagamento è di 90 giorni per il primo terzo del prezzo di aggiudicazione, 120 giorni
-per il secondo terzo e 150 giorni per l’ultimo terzo, a decorrere dalla data in cui è
-emanata la decisione.
-2 Per le altre quote del contingente il termine di pagamento è di 30 giorni dalla data
+mento (anno civile) e per le quote dei contingenti doganali 101 e 102 secondo
+l’allegato 3 dell’ordinanza del 18 giugno 200842 sul libero scambio 1, il termine di
+pagamento è di 150 giorni per il primo terzo del prezzo di aggiudicazione, 180
+giorni per il secondo terzo e 210 giorni per l’ultimo terzo, a decorrere dalla data in
+cui è emanata la decisione.
+2 Per le altre quote del contingente il termine di pagamento è di 90 giorni dalla data
 
 in cui è emanata la decisione.
 
-37
-38
 39
 40
+41
+42
 
 12
 
 Introdotto dal n. III dell’O del 25 giu. 2008, in vigore dal 1° ott. 2008 (RU 2008 3559).
 Introdotto dal n. III dell’O del 25 giu. 2008, in vigore dal 1° ott. 2008 (RU 2008 3559).
-Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016
-(RU 2015 4569).
+Nuovo testo giusta il n. I 2 dell’O COVID-19 agricoltura del 1° apr. 2020, in vigore dal 2
+apr. 2020 al 1° ott. 2020 (RU 2020 1141).
 RS 632.421.0
 
 O sul bestiame da macello
 
 916.341
 
-Art. 2041
+Art. 2043
 
-Sezione 3:42
+Sezione 3:44
 Assegnazione delle quote del contingente in base al numero di animali
 acquistati all’asta su mercati pubblici sorvegliati
 Art. 21
@@ -896,16 +892,14 @@ quote del contingente sui quantitativi d’importazione stabiliti dall’UFAG
 secondo l’articolo 16 delle categorie di carne e di prodotti carnei 5.71 e 5.74 sono
 assegnate nella misura del 10 per cento in base al numero di animali acquistati
 all’asta su mercati pubblici sorvegliati.
-
 2 L’UFAG assegna le quote del contingente secondo la quota sul numero totale di
 
 animali acquistati all’asta fatti valere in modo legittimo. Le quote sono assegnate in
 percentuale. Per l’assegnazione è necessario un permesso generale d’importazione
-(PGI) secondo l’articolo 1 dell’ordinanza del 26 ottobre 201143 sulle importazioni
+(PGI) secondo l’articolo 1 dell’ordinanza del 26 ottobre 201145 sulle importazioni
 agricole.
-3 Per periodo di calcolo s’intende il periodo dal 18° (1° luglio) al 7° mese (30 giu-
+3 Per periodo di calcolo s’intende il periodo dal 18° (1° luglio) al 7° mese (30 giugno) precedenti il corrispondente periodo di contingentamento.
 
-gno) precedenti il corrispondente periodo di contingentamento.
 Art. 22
 
 Computabilità degli animali acquistati all’asta
@@ -934,9 +928,9 @@ Le domande per l’ottenimento di quote del contingente in base al numero di ani
 acquistati all’asta devono essere presentate all’UFAG, utilizzando l’apposito
 modulo, entro il 15 agosto precedente l’inizio del periodo di contingentamento.
 
-41
-42
 43
+44
+45
 
 Abrogato dal n. I dell’O del 28 ott. 2015, con effetto dal 1° gen. 2016 (RU 2015 4569).
 Nuovo testo giusta il n. I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2015
@@ -951,8 +945,8 @@ Produzione agricola
 
 Sezione 3a:
 Assegnazione delle quote del contingente in base al numero di animali
-macellati44
-Art. 2445
+macellati46
+Art. 2447
 
 Assegnazione in base al numero di animali macellati
 
@@ -962,12 +956,12 @@ quote del contingente sui quantitativi d’importazione stabiliti dall’UFAG
 secondo l’articolo 16 delle categorie di carne e di prodotti carnei 5.71–5.75 sono
 assegnate nella misura del 40 per cento in base al numero di animali macellati
 secondo l’articolo 24a.
-
 2 L’avente diritto a quote del contingente è il macello secondo l’articolo 6 lettera o
-numero 3 dell’ordinanza del 27 giugno 199546 sulle epizoozie.
+
+numero 3 dell’ordinanza del 27 giugno 199548 sulle epizoozie.
 3 Il macello può cedere il suo diritto a detentori di animali secondo l’articolo 11a
 
-dell’ordinanza del 7 dicembre 199847 sulla terminologia agricola, ad aziende che
+dell’ordinanza del 7 dicembre 199849 sulla terminologia agricola, ad aziende che
 commerciano bestiame nonché ad aziende dedite alla trasformazione e al commercio
 della carne.
 4 Per l’assegnazione delle quote del contingente gli animali macellati sono computati
@@ -977,20 +971,18 @@ di animali il macello ha indicato il suo numero BDTA o il numero BDTA del benefi
 5 L’UFAG assegna le quote del contingente secondo la quota sul numero totale di
 
 animali macellati fatti valere in modo legittimo. Le quote sono assegnate in percentuale. Per l’assegnazione è necessario un PGI.
-6 Per periodo di calcolo s’intende il periodo dal 18° (1° luglio) al 7° mese (30 giu-
-
-gno) precedenti il corrispondente periodo di contingentamento.
+6 Per periodo di calcolo s’intende il periodo dal 18° (1° luglio) al 7° mese (30 giugno) precedenti il corrispondente periodo di contingentamento.
 7 Per il calcolo delle quote del contingente sono determinanti le informazioni conte-
 
 nute nella banca dati sul traffico di animali il 31 agosto precedente l’inizio del
 periodo di contingentamento e i numeri BDTA registrati a tale data.
-Art. 24a48
+Art. 24a50
 
 Animali macellati
 
 Per le categorie di carne e di prodotti carnei 5.71–5.75 vale il numero di animali
 macellati della rispettiva specie animale secondo l’articolo 14 capoverso 2.
-Art. 24b49
+Art. 24b51
 
 Domande per l’ottenimento di quote del contingente in base al
 numero di animali macellati
@@ -998,12 +990,12 @@ numero di animali macellati
 1 Nella domanda per l’ottenimento di quote del contingente in base al numero di
 
 animali macellati vanno indicati il numero di PGI e il numero BDTA di cui
-44
-45
 46
 47
 48
 49
+50
+51
 
 14
 
@@ -1020,7 +1012,7 @@ O sul bestiame da macello
 916.341
 
 all’articolo 2 lettera e rispettivamente all’articolo 21 capoverso 5 dell’ordinanza
-BDTA del 26 ottobre 201150.
+BDTA del 26 ottobre 201152.
 2 Le domande devono essere presentate mediante il portale Internet Agate entro il
 
 31 agosto precedente l’inizio del periodo di contingentamento.
@@ -1040,32 +1032,30 @@ b.
 granulato di carne, farina, polvere e simili delle voci di tariffa 0210.1991,
 0210.2010, 0210.9911, 0210.9912, 0210.9961, 0210.9971, 0210.9981,
 1602.2071, 1602.3110, 1602.3210, 1602.3910, 1602.4191, 1602.4210,
-1602.4910, 1602.5091, 1602.9011.51
+1602.4910, 1602.5091, 1602.9011.53
 
 2 La ripartizione delle frattaglie alimentari per l’industria di conserve di alimenti per
 
 animali e per la fabbricazione di gelatine (ex 0206.3091, ex 0206.4191 e
 ex 0206.4991) del CP n. 5.7 non è disciplinata. Le importazioni sottostanno alle
-disposizioni dell’articolo 14 della legge del 18 marzo 200552 sulle dogane.53
+disposizioni dell’articolo 14 della legge del 18 marzo 200554 sulle dogane.55
 
-Sezione 5:54 Carne bovina di alta qualità
+Sezione 5:56 Carne bovina di alta qualità
 Art. 25a
-1 La
-
-carne bovina di alta qualità (High Quality Beef) può essere importata
+1 La carne bovina di alta qualità (High Quality Beef) può essere importata
 nell’ambito del contingente doganale parziale n. 5.711 se, durante la procedura
 d’imposizione doganale, la persona soggetta all’obbligo di dichiarazione secondo
-l’articolo 26 della legge del 18 marzo 200555 sulle dogane esibisce un certificato
+l’articolo 26 della legge del 18 marzo 200557 sulle dogane esibisce un certificato
 all’ufficio doganale.
 2 Il certificato deve:
 
-50
-51
 52
 53
 54
-
 55
+56
+
+57
 
 RS 916.404.1
 Nuovo testo giusta il n. I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2014
@@ -1073,8 +1063,8 @@ Nuovo testo giusta il n. I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2014
 RS 631.0
 Nuovo testo del per. giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6427).
-Introdotta dal n. 3 dell’all. 3 all’O del 18 apr. 2007 concernente l’importazione, il transito
-e l’esportazione di animali e prodotti animali (RU 2007 1847). Nuovo testo giusta il n. I
+Introdotta dall’all. 3 n. 3 dell’O del 18 apr. 2007 concernente l’importazione, il transito e
+l’esportazione di animali e prodotti animali (RU 2007 1847). Nuovo testo giusta il n. I
 dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6369).
 RS 631.0
 
@@ -1087,13 +1077,13 @@ Produzione agricola
 a.
 
 attestare che si tratta di High Quality Beef secondo i criteri definiti nel
-numero 5 degli obblighi assunti dalla Svizzera il 12 aprile 197956 in materia
+numero 5 degli obblighi assunti dalla Svizzera il 12 aprile 197958 in materia
 d’importazione di carne bovina;
 
 b.
 
 corrispondere al formulario di cui all’Allegato I del Regolamento (CE)
-n. 810/2008 della Commissione, dell’11 agosto 200857, recante apertura e
+n. 810/2008 della Commissione, dell’11 agosto 200859, recante apertura e
 modalità di gestione dei contingenti tariffari per le carni bovine di alta qualità, fresche refrigerate o congelate e la carne di bufalo congelata (nuova
 versione);
 
@@ -1115,10 +1105,10 @@ Bando
 
 1 L’UFAG delega i seguenti compiti a una o più organizzazioni private:
 
-a.58 la classificazione della qualità degli animali macellati delle specie bovina,
+a.60 la classificazione della qualità degli animali macellati delle specie bovina,
 suina, equina, ovina e caprina nonché degli animali vivi delle specie bovina
 e ovina sui mercati pubblici sorvegliati;
-abis.59 il controllo della determinazione del peso di macellazione;
+abis.61 il controllo della determinazione del peso di macellazione;
 b.
 
 la designazione e la sorveglianza dei mercati pubblici per gli animali vivi
@@ -1131,7 +1121,7 @@ l’organizzazione di azioni d’immagazzinamento e di vendita a prezzo ridotto.
 
 2 La delega dei compiti avviene conformemente alla legge federale del 16 dicembre
 
-199460 sugli acquisti pubblici.61
+199462 sugli acquisti pubblici.63
 Art. 27
 
 Accordi di prestazioni
@@ -1140,12 +1130,12 @@ Accordi di prestazioni
 
 sono disciplinati la portata, la procedura, le condizioni e la rimunerazione delle
 prestazioni pretese.
-56
-57
 58
 59
 60
 61
+62
+63
 
 16
 
@@ -1165,6 +1155,7 @@ O sul bestiame da macello
 
 2 La durata contrattuale massima è di quattro anni.
 3 I fornitori di prestazioni devono essere indipendenti, sotto il profilo giuridico,
+
 organizzativo e finanziario, dalle singole organizzazioni e imprese del settore della
 carne. Essi tengono una contabilità aziendale che prevede una contabilità per centri
 di costo e per unità finali d’imputazione che permetta di attribuire univocamente i
@@ -1182,9 +1173,9 @@ Art. 29
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 7 dicembre 199862 concernente il mercato del bestiame da macello e
+L’ordinanza del 7 dicembre 199864 concernente il mercato del bestiame da macello e
 della carne è abrogata.
-Art. 3063
+Art. 3065
 
 Disposizioni transitorie concernenti la modifica del 6 novembre
 2013
@@ -1202,8 +1193,8 @@ notifica della macellazione alla banca dati sul traffico di animali il macello h
 indicato il suo numero BDTA o il numero BDTA del beneficiario della cessione
 secondo l’articolo 24 capoverso 3.
 
-62
-63
+64
+65
 
 [RU 1999 111, 2000 401, 2001 314 2091 all. n. 18 2880, 2002 3495]
 Nuovo testo giusta il n. I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2014
@@ -1215,8 +1206,15 @@ Nuovo testo giusta il n. I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2014
 
 Produzione agricola
 
-Art. 31 a 3564
-Art. 35a65
+Art. 31 a 3566
+Art. 35a67
+Art. 35b68
+
+Disposizione transitoria della modifica del 1° aprile 2020
+
+I termini di pagamento di cui all’articolo 19, che hanno iniziato a decorrere prima
+dell’entrata in vigore della modifica del 1° aprile 2020, sono prorogati di 60 giorni
+dalla data in cui è emanata la decisione.
 Art. 36
 
 Entrata in vigore
@@ -1227,8 +1225,9 @@ Entrata in vigore
 2 L’articolo 7 capoverso 2 entra in vigore il 1° luglio 2004.
 3 Gli articoli 8, 9 e 17 capoverso 3 entrano in vigore il 1° gennaio 2007.
 
-64
-65
+66
+67
+68
 
 18
 
@@ -1236,13 +1235,15 @@ Abrogati dal n. IV 72 dell’O del 22 ago. 2007 concernente l’aggiornamento fo
 diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 Introdotto dal n. I dell’O del 9 giu. 2006 (RU 2006 2539). Abrogato dal n. I dell’O del
 26 ott. 2011, con effetto dal 1° gen. 2012 (RU 2011 5447).
+Introdotto dal n. I 2 dell’O COVID-19 agricoltura del 1° apr. 2020, in vigore dal 2 apr.
+2020 al 1° ott. 2020 (RU 2020 1141).
 
 O sul bestiame da macello
 
 916.341
-Allegato66
+Allegato69
 
-66
+69
 
 Abrogato dal n. II dell’O del 26 ott. 2011, con effetto dal 1° gen. 2012 (RU 2011 5447).
 
