@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/93"
 title: "Ordinanza del 16 gennaio 2019 concernente le multe disciplinari (OMD)"
 short: "OMD"
 lang: "it"
-version: "2020-03-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20200328/it/pdf-a/fedlex-data-admin-ch-eli-cc-2019-93-20200328-it-pdf-a.pdf"
+version: "2020-04-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20200402/it/pdf-a/fedlex-data-admin-ch-eli-cc-2019-93-20200402-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente le multe disciplinari
 314.11
 
 (OMD)
-del 16 gennaio 2019 (Stato 28 marzo 2020)
+del 16 gennaio 2019 (Stato 2 aprile 2020)
 
 Il Consiglio federale svizzero,
 visti gli articoli 5 capoverso 1 e 15 della legge del 18 marzo 20161 sulle multe
@@ -362,12 +362,12 @@ Parcheggiare una seconda volta (art. 48 cpv. 8 OSStr)
 sullo stesso tratto di strada nella zona blu, senza avere prima
 messo il veicolo in circolazione
 2.
-…
+...
 3.
 nello stesso parcheggio nella zona blu, senza aver prima messo
 il veicolo in circolazione
 4.
-…
+...
 5.
 sullo stesso tratto di strada, in un’area di parcheggio contro pagamento, senza aver prima messo il veicolo in circolazione
 6.
@@ -614,7 +614,7 @@ di un cartello che indica una fermata dei trasporti pubblici
 
 219.
 
-…
+...
 
 220.
 
@@ -958,7 +958,7 @@ durante più di 4 ore, ma non più di 10 ore
 
 244.
 
-…
+...
 
 245.
 
@@ -1619,7 +1619,7 @@ Fr.
 5.
 319.
 
-…
+...
 
 320.
 
@@ -2150,7 +2150,7 @@ in galleria illuminata
 607.
 
 Abbandono del dispositivo di guida (art. 3 cpv. 3 ONC)
-…
+...
 
 Circolazione non autorizzata sul marciapiede (art. 43 cpv. 2
 LCStr e art 41 cpv. 2 ONC)
@@ -2470,12 +2470,12 @@ amministrative
 3.
 4.
 
-…
+...
 Uso di un ciclomotore o di un risciò elettrico senza targa o senza contrassegno valido benché sia stata stipulata l’assicurazione
 (art. 90 e 94 cpv. 6 OAC; art. 176 cpv. 4 OETV)
 Uso di un ciclomotore o di un risciò elettrico senza la necessaria licenza di circolazione (art. 90 OAC; art. 96 LCStr)
 Uso di un ciclomotore non assicurato (art. 90 OAC)
-…
+...
 Lasciar usare ad altri un ciclomotore o un risciò elettrico senza
 targa o senza contrassegno valido benché sia stata stipulata
 l’assicurazione (art. 90 OAC; art. 176 cpv. 4 OETV)
@@ -2739,6 +2739,7 @@ e munizioni (art. 34 cpv. 1 lett. n LArm)
 300
 
 13
+
 14
 15
 16
@@ -2746,8 +2747,9 @@ e munizioni (art. 34 cpv. 1 lett. n LArm)
 18
 19
 
-Aggiornato dalla correzione del 19 nov. 2019 (RU 2019 3681) e dal n. II dell’O del 27
-mar. 2020, in vigore dal 28 mar. 2020 (RU 2020 1101).
+Aggiornato dalla correzione del 19 nov. 2019 (RU 2019 3681), dal n. II delle O del
+27 mar. 2020 (RU 2020 1101) e del 1° apr. 2020, in vigore dal 2 apr. 2020 (RU 2020
+1137).
 RS 142.20
 RS 142.31
 RS 241
@@ -3408,6 +3410,11 @@ persone nello spazio pubblico (art. 7c cpv. 1 e 10f cpv. 2 lett. a ordinanza 2 C
 15002. Violazione dell’obbligo di mantenere una distanza di almeno due
 metri dalle altre persone negli assembramenti fino a 5 persone
 (art. 7c cpv. 2 e 10f cpv. 2 lett. a ordinanza 2 COVID-19)
+
+100
+
+15003. Violazione delle restrizioni del traffico transfrontaliero delle persone
+(art. 4 cpv. 4 e 10f cpv. 2 lett. c ordinanza 2 COVID-19)
 
 100
 

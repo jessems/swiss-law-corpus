@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/93"
 title: "Ordnungsbussenverordnung vom 16. Januar 2019 (OBV)"
 short: "OBV"
 lang: "de"
-version: "2020-03-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20200328/de/pdf-a/fedlex-data-admin-ch-eli-cc-2019-93-20200328-de-pdf-a.pdf"
+version: "2020-04-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20200402/de/pdf-a/fedlex-data-admin-ch-eli-cc-2019-93-20200402-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordnungsbussenverordnung
 314.11
 
 (OBV)
-vom 16. Januar 2019 (Stand am 28. März 2020)
+vom 16. Januar 2019 (Stand am 2. April 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 5 Absatz 1 und 15 des Ordnungsbussengesetzes
@@ -2697,6 +2697,7 @@ WG)
 300
 
 13
+
 14
 15
 16
@@ -2706,8 +2707,9 @@ WG)
 
 26
 
-Bereinigt gemäss Berichtigung vom 19. Nov. 2019 (AS 2019 3681) und Ziff. II der V
-vom 27. März 2020, in Kraft seit 28. März 2020 (AS 2020 1101).
+Bereinigt gemäss Berichtigung vom 19. Nov. 2019 (AS 2019 3681), Ziff. II der V vom
+27. März 2020 (AS 2020 1101) und 1. April 2020, in Kraft seit 2. April 2020 (AS 2020
+1137).
 SR 142.20
 SR 142.31
 SR 241
@@ -3350,6 +3352,11 @@ COVID-19-Verordnung 2)
 
 15002. Nichteinhalten eines Abstandes von mindestens zwei Metern gegenüber anderen Personen bei Versammlungen von bis zu 5 Personen
 (Art. 7c Abs. 2 und 10f Abs. 2 Bst. a COVID-19-Verordnung 2)
+
+100
+
+15003. Verstösse gegen Einschränkungen des grenzüberscheitenden Personenverkehrs an den Grenzübergängen (Art. 4 Abs. 4 und 10f Abs. 2
+Bst. c COVID-19-Verordnung 2)
 
 100
 
