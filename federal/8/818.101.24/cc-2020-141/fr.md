@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/141"
 title: "Ordonnance 2 du 13 mars 2020 sur les mesures destinées à lutter contre le coronavirus (COVID-19) (Ordonnance 2 COVID-19)"
 lang: "fr"
-version: "2020-03-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/141/20200328/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-141-20200328-fr-pdf-a.pdf"
+version: "2020-04-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/141/20200402/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-141-20200402-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance 2
 sur les mesures destinées à lutter contre le coronavirus
 (COVID-19)
 (Ordonnance 2 COVID-19)
-du 13 mars 2020 (Etat le 28 mars 2020)
+du 13 mars 2020 (Etat le 2 avril 2020)
 
 Le Conseil fédéral suisse,
 vu l’art. 7 de la loi du 28 septembre 2012 sur les épidémies1,
@@ -26,7 +26,7 @@ vu l’art. 28 du règlement (UE) 2016/399 du Parlement européen et du Conseil 
 frontières par les personnes (code frontières Schengen)3,4
 arrête:
 
-Section 1
+Chapitre 1
 
 Dispositions générales5
 
@@ -68,8 +68,8 @@ JO L 74 du 18.03.2017, p. 1
 Nouvelle teneur selon le ch. I de l’O du 18 mars 2020, en vigueur depuis le 19 mars 2020
 (RO 2020 841).
 5
-Nouvelle teneur selon le ch. I de l’O du 16 mars 2020, en vigueur depuis le 17 mars 2020
-(RO 2020 783).
+Nouvelle teneur selon le ch. I de l’O du 1er avr. 2020, en vigueur depuis le 2 avr. 2020
+(RO 2020 1131).
 6
 Introduit par le ch. I de l’O du 16 mars 2020, en vigueur depuis le 17 mars 2020
 (RO 2020 783).
@@ -83,28 +83,74 @@ Lutte contre les maladies
 
 Compétences des cantons
 
-Sauf disposition contraire de la présente ordonnance, les cantons conservent leurs
-compétences.
+Sauf disposition contraire de la présente ordonnance, les cantons demeurent compétents.
+Art. 1b8
 
-Section 2
-Maintien des capacités sanitaires, restriction du trafic frontalier
+Exécution
+
+Les cantons surveillent le respect des mesures sur leur territoire, dans la mesure où
+la Confédération n’est pas compétente pour l’exécution.
+
+Chapitre 2
+Section 1
+
+Maintien des capacités sanitaires9
+Principe10
+
 Art. 2
 
 Principe
 
-1 Afin de conserver la capacité du pays à faire face à l’épidémie de coronavirus, en
+1 Afin de conserver la capacité de la Suisse à faire face à l’épidémie de COVID-19,
 
-particulier à assurer le maintien de conditions permettant un approvisionnement
-suffisant de la population en soins et en produits thérapeutiques, des mesures visant
-à restreindre l’entrée en Suisse de personnes en provenance d’un pays ou d’une
-région à risque doivent être adoptées.
+en particulier à assurer le maintien de conditions permettant un approvisionnement
+suffisant de la population en soins et en produits thérapeutiques, les mesures suivantes doivent être prises, notamment:
+a.
+
+des mesures visant à restreindre l’entrée en Suisse de personnes en provenance de pays ou de régions à risque;
+
+b.
+
+le contrôle des exportations de biens importants pour le maintien des capacités sanitaires.11
+
 2 Par pays ou région à risque, on entend notamment tout pays ou toute région dont
 
 les autorités ont décrété des mesures exceptionnelles visant à prévenir et à combattre
 l’épidémie de COVID-19. La liste des pays ou régions à risque est publiée dans
 l’annexe 1 de la présente ordonnance. Le Département fédéral de justice et police
 (DFJP) établit la liste et l’actualise en permanence après consultation du Département fédéral de l’intérieur (DFI) et du Département fédéral des affaires étrangères
-(DFAE).8
+(DFAE).12
+
+7
+8
+9
+10
+11
+12
+
+2
+
+Introduit par le ch. I de l’O du 16 mars 2020 (RO 2020 783). Nouvelle teneur selon le
+ch. I de l’O du 1er avr. 2020, en vigueur depuis le 2 avr. 2020 (RO 2020 1131).
+Introduit par le ch. I de l’O du 1er avr. 2020, en vigueur depuis le 2 avr. 2020
+(RO 2020 1131).
+Nouvelle teneur selon le ch. I de l’O du 1er avr. 2020, en vigueur depuis le 2 avr. 2020
+(RO 2020 1131).
+Introduit par le ch. I de l’O du 1er avr. 2020, en vigueur depuis le 2 avr. 2020
+(RO 2020 1131).
+Nouvelle teneur selon le ch. I de l’O du 1er avr. 2020, en vigueur depuis le 2 avr. 2020
+(RO 2020 1131).
+Nouvelle teneur selon le ch. I de l’O du 18 mars 2020, en vigueur depuis le 19 mars 2020
+(RO 2020 841).
+
+818.101.24
+
+O 2 COVID-19
+
+Section 2
+
+Restriction du franchissement de la frontière13
+
 Art. 3
 
 Franchissement de la frontière et contrôles
@@ -117,55 +163,64 @@ a.
 
 être de nationalité suisse;
 
-b.9
-
-être au bénéfice d’un document de voyage et
+b.14 être au bénéfice d’un document de voyage et
 1. d’un titre de séjour, notamment un permis de séjour suisse, un permis
 de frontalier, un visa délivré par la Suisse avec comme motif «discussion d’affaires» en tant que spécialiste dans le domaine de la santé ou
 «visite officielle» d’une grande importance, ou
 2. être au bénéfice d’une assurance d’autorisation de séjour;
-
-c.10 être au bénéfice de la libre circulation des personnes et avoir un motif professionnel d’entrée en Suisse et posséder une attestation d’annonce;
-7
-8
-9
-10
-
-2
-
-Introduit par le ch. I de l’O du 16 mars 2020, en vigueur depuis le 17 mars 2020
-(RO 2020 783).
-Nouvelle teneur selon le ch. I de l’O du 18 mars 2020, en vigueur depuis le 19 mars 2020
-(RO 2020 841).
-Nouvelle teneur selon le ch. I de l’O du 18 mars 2020, en vigueur depuis le 19 mars 2020
-(RO 2020 841).
-Nouvelle teneur selon le ch. I de l’O du 18 mars 2020, en vigueur depuis le 19 mars 2020
-(RO 2020 841).
-
-818.101.24
-
-O 2 COVID-19
-
+c.15 être au bénéfice de la libre circulation des personnes et avoir un motif professionnel d’entrée en Suisse et posséder une attestation d’annonce;
 d.
 
 effectuer un transport de marchandises à titre commercial et posséder un bulletin de livraison;
 
-e.11 être en transit en Suisse avec l’intention et la possibilité de se rendre directement dans un autre pays;
+e.16 être en transit en Suisse avec l’intention et la possibilité de se rendre directement dans un autre pays;
 f.
 
 être dans une situation d’absolue nécessité;
 
-g.12 être d’une grande importance en tant que spécialiste dans le domaine de la
+g.17
+
+être d’une grande importance en tant que spécialiste dans le domaine de la
 santé.
+
+1bis L’entrée avec un permis de frontalier visé à l’al. 1, let. b, ch. 1, n’est admise que
+pour des motifs professionnels.18
 2 Les personnes concernées doivent pouvoir montrer de manière crédible qu’elles
 
 remplissent une des conditions précitées. L’évaluation de la nécessité au sens de l’al.
 1, let. f, relève de l’appréciation de l’autorité responsable du contrôle aux frontières
+
+13
+14
+15
+16
+17
+18
+
+Introduit par le ch. I de l’O du 1er avr. 2020, en vigueur depuis le 2 avr. 2020
+(RO 2020 1131).
+Nouvelle teneur selon le ch. I de l’O du 18 mars 2020, en vigueur depuis le 19 mars 2020
+(RO 2020 841).
+Nouvelle teneur selon le ch. I de l’O du 18 mars 2020, en vigueur depuis le 19 mars 2020
+(RO 2020 841).
+Nouvelle teneur selon le ch. I de l’O du 18 mars 2020, en vigueur depuis le 19 mars 2020
+(RO 2020 841).
+Introduite par le ch. I de l’O du 18 mars 2020, en vigueur depuis le 19 mars 2020
+(RO 2020 841).
+Introduit par le ch. I de l’O du 1er avr. 2020 (Canalisation du trafic frontalier), en vigueur
+depuis le 2 avr. 2020 (RO 2020 1137).
+
+3
+
+818.101.24
+
+Lutte contre les maladies
+
 3 Les
 
 décisions des autorités compétentes sont immédiatement exécutoires. Les
 recours éventuels n’ont pas d’effet suspensif. L’art. 65 de la loi fédérale du 16
-décembre 2005 sur les étrangers et l’intégration (LEI)13 s’applique par analogie.
+décembre 2005 sur les étrangers et l’intégration (LEI)19 s’applique par analogie.
 
 4 Les dispositions pénales de l’art. 115 LEI s’appliquent par analogie. En cas de
 violation des dispositions concernant l’entrée, une interdiction d’entrée peut être
@@ -174,8 +229,8 @@ prononcée.
 
 extérieures de l’espace Schengen peut également être refusée si aucune des conditions visées à l’al. 1 n’est remplie. Le DFJP détermine pour quels pays ou région à
 risque cette mesure est nécessaire après consultation du DFI et du DFAE. Les al. 2
-à 4 s’appliquent également par analogie.14
-Art. 415
+à 4 s’appliquent également par analogie.20
+Art. 421
 
 Limitation du trafic transfrontalier des personnes
 
@@ -192,28 +247,42 @@ la Suisse en provenance de pays ou régions à risque.
 limitations du trafic transfrontalier des personnes sont spécifiées dans
 l’annexe 2.
 
-11
-12
-13
-14
-15
+4 L’Administration fédérale des douanes (AFD) peut ordonner et exécuter de façon
 
-Nouvelle teneur selon le ch. I de l’O du 18 mars 2020, en vigueur depuis le 19 mars 2020
-(RO 2020 841).
-Introduite par le ch. I de l’O du 18 mars 2020, en vigueur depuis le 19 mars 2020
-(RO 2020 841).
+autonome la fermeture de petits postes frontières terrestres secondaires à la circulation des personnes si et tant que la situation le requiert. Elle communique immédiatement les fermetures ordonnées au DFJP, au DETEC et au DFAE. Elle désigne les
+postes frontières fermés en tant que tels et publie la liste actuelle des postes frontières terrestres ouverts sur son site Internet22.23
+5 Elle détermine à quels postes frontières routiers des voies prioritaires (green lanes)
+
+sont aménagées pour des biens importants pour le maintien de l’approvisionnement
+économique du pays et pour des personnes appartenant à des groupes professionnels
+prioritaires, notamment pour des personnes actives dans le domaine de la santé. Elle
+fixe les conditions d’utilisation des green lanes pour les biens importants en accord
+avec le domaine logistique de l’organisation de l’approvisionnement économique du
+pays. Elle consulte les cantons en ce qui concerne l’utilisation des green lanes par
+19
+20
+21
+22
+23
+
+4
+
 RS 142.20
 Nouvelle teneur selon le ch. I de l’O du 18 mars 2020, en vigueur depuis le 19 mars 2020
 (RO 2020 841).
 Nouvelle teneur selon le ch. I de l’O du 18 mars 2020, en vigueur depuis le 19 mars 2020
 (RO 2020 841).
-
-3
+www.douane.admin.ch > Postes frontières ouverts
+Introduit par le ch. I de l’O du 1er avr. 2020 (Canalisation du trafic frontalier), en vigueur
+depuis le 2 avr. 2020 (RO 2020 1137).
 
 818.101.24
-Art. 4a16
 
-Lutte contre les maladies
+O 2 COVID-19
+
+des personnes appartenant à des groupes professionnels prioritaires. Elle publie la
+liste actuelle des green lanes ainsi que les conditions d’utilisation sur son site Internet24.25
+Art. 4a26
 
 Octroi de visas
 
@@ -224,7 +293,133 @@ personnes se trouvant en situation d’absolue nécessité ou qui sont d’une g
 importance en tant que spécialistes dans le domaine de la santé.
 
 Section 3
-Mesures visant la population, les organisations et les institutions
+
+Contrôle des exportations d’équipements de protection27
+
+Art. 4b28
+
+Autorisation d’exportation
+
+1 Une autorisation du SECO est requise pour l’exportation hors du territoire douanier
+
+des équipements de protection énumérés à l’annexe 3.
+2 L’al. 1 n’est pas applicable à l’exportation d’équipements de protection:
+
+24
+25
+26
+27
+28
+29
+
+a.
+
+dans la mesure où la réciprocité est assurée, vers les États membres de l’UE,
+les pays et territoires d’outre-mer énumérés à l’annexe II du traité sur le
+fonctionnement de l’Union européenne du 13 décembre 2007 (version consolidée)29, la Norvège, l’Islande, le Royaume-Uni, les îles Féroé, Andorre,
+Saint-Marin et la Cité du Vatican;
+
+b.
+
+par le personnel médical et le personnel des services de lutte contre les catastrophes et de protection civile dans l’exercice de leur fonction ou pour offrir
+les premiers secours;
+
+c.
+
+par d’autres personnes pour leur propre usage;
+
+d.
+
+comme matériel de premiers secours ou dans d’autres cas d’urgence impliquant des autobus, des trains, des avions ou des navires en trafic international;
+
+e.
+
+visant à approvisionner:
+1. les représentations suisses à l’étranger, les missions à l’étranger et les
+opérations avec les gardes-frontière et les garde-côtes européens Frontex,
+www.douane.admin.ch > Green Lanes
+Introduit par le ch. I de l’O du 1er avr. 2020 (Canalisation du trafic frontalier), en vigueur
+depuis le 2 avr. 2020 (RO 2020 1137).
+Introduit par le ch. I de l’O du 18 mars 2020, en vigueur depuis le 19 mars 2020
+(RO 2020 841).
+Introduit par le ch. I de l’O du 1er avr. 2020, en vigueur depuis le 2 avr. 2020
+(RO 2020 1131).
+Anciennement art. 10d. Introduit par le ch. I de l’O du 25 mars 2020, en vigueur depuis le
+26 mars 2020 (RO 2020 1065).
+JO C 326 du 26.10.2012, p. 47
+
+5
+
+818.101.24
+
+Lutte contre les maladies
+
+2.
+3.
+4.
+
+les institutions publiques suisses à l’étranger,
+les membres de l’armée en mission à l’étranger,
+les membres suisses d’opérations de police internationales ou de missions civiles internationales de promotion de la paix.
+
+Art. 4c30
+
+Procédure et décision
+
+1 La demande doit être saisie dans le système d’autorisation électronique ELIC du
+
+SECO.
+2 Le SECO rend une décision dans les cinq jours ouvrables à compter de la réception
+
+de la demande complète. Si des clarifications particulièrement approfondies sont
+nécessaires, ce délai peut être prolongé de cinq jours ouvrables.
+3 Le SECO notifie la décision au requérant sous forme électronique.
+4 Une autorisation est octroyée si les besoins en équipements de protection des
+
+établissements de santé, des autres personnels médicaux, des patients, de la protection de la population et de la protection civile et des autorités et organisations chargées du sauvetage et de la sécurité en Suisse sont suffisamment couverts.
+5 Avant de rendre sa décision, le SECO consulte l’Office fédéral de l’approvision-
+
+nement économique du pays, l’OFSP, l’Office fédéral de la protection de la population et le Service sanitaire coordonné. Le Service sanitaire coordonné annonce en
+particulier la quantité d’équipements de protection qui a été notifiée par les cantons
+dans le cadre de l’obligation d’informer prévue à l’art. 10.
+6 Le SECO peut consulter des autorités étrangères, leur fournir des informations
+
+pertinentes et tenir compte des informations reçues dans son évaluation.
+7 La décision d’accorder une autorisation se fonde sur toutes les considérations
+
+pertinentes, y compris, le cas échéant, la question de savoir si l’exportation est
+destinée à soutenir:
+
+30
+31
+
+6
+
+a.
+
+des États ou des organisations internationales ayant adressé une demande en
+ce sens à la Suisse;
+
+b.
+
+des organisations humanitaires à l’étranger protégées par la Convention de
+Genève31;
+
+c.
+
+le réseau mondial d’alerte et d’action (GOARN) de l’Organisation mondiale
+de la santé (OMS).
+
+Anciennement art. 10e. Introduit par le ch. I de l’O du 25 mars 2020, en vigueur depuis le
+26 mars 2020 (RO 2020 1065).
+Convention du 28 juillet 1951 relative au statut des réfugiés (RS 0.142.30)
+
+818.101.24
+
+O 2 COVID-19
+
+Chapitre 3
+Mesures visant la population, les organisations et les institutions32
 Art. 5
 
 Écoles, hautes écoles et autres établissements de formation
@@ -238,11 +433,11 @@ protection requises sont appliquées.
 3 Les cantons veillent à garantir des offres d’accueil pour les enfants qui ne peuvent
 
 pas bénéficier d’une solution de garde privée. Cette tâche ne peut pas être confiée à
-des personnes vulnérables.17
+des personnes vulnérables.33
 4 Les crèches ne peuvent être fermées que si les autorités compétentes prévoient des
-offres d’accueil de remplacement adéquates.18
+offres d’accueil de remplacement adéquates.34
 
-Art. 619
+Art. 635
 
 Manifestations et établissements
 
@@ -250,13 +445,6 @@ Manifestations et établissements
 
 tives et les activités associatives, sont interdites.
 2 Les établissements publics sont fermés, notamment:
-
-16
-17
-18
-19
-
-4
 
 a.
 
@@ -276,23 +464,35 @@ les établissements de divertissement et de loisirs, notamment les musées, les
 bibliothèques, les cinémas, les salles de concert, les théâtres, les casinos, les
 centres sportifs et de fitness, les piscines, les centres de bien-être et les domaines skiables, les jardins botaniques et zoologiques et les parcs zoologiques;
 
-Introduit par le ch. I de l’O du 18 mars 2020, en vigueur depuis le 19 mars 2020
-(RO 2020 841).
+e.
+
+les prestataires offrant des services impliquant un contact physique tels que
+salons de coiffure, de massage, de tatouage ou de beauté;
+
+f.36 les campings.
+
+32
+33
+34
+35
+36
+
+Nouvelle teneur selon le ch. I de l’O du 1er avr. 2020, en vigueur depuis le 2 avr. 2020
+(RO 2020 1131).
 Nouvelle teneur selon le ch. I de l’O du 16 mars 2020, en vigueur depuis le 17 mars 2020
 (RO 2020 783).
 Introduit par le ch. I de l’O du 16 mars 2020, en vigueur depuis le 17 mars 2020
 (RO 2020 783).
 Nouvelle teneur selon le ch. I de l’O du 16 mars 2020, en vigueur depuis le 17 mars 2020
 (RO 2020 783).
+Introduite par le ch. I de l’O du 1er avr. 2020, en vigueur depuis le 2 avr. 2020
+(RO 2020 1131).
+
+7
 
 818.101.24
 
-O 2 COVID-19
-
-e.
-
-les prestataires offrant des services impliquant un contact physique tels que
-salons de coiffure, de massage, de tatouage ou de beauté.
+Lutte contre les maladies
 
 3 L’al. 2 ne s’applique pas aux établissements et manifestations suivants:
 
@@ -348,16 +548,13 @@ inhumations dans le cercle familial restreint;
 
 m. établissements de santé tels qu’hôpitaux, cliniques et cabinets médicaux ainsi que cabinets et établissements gérés par des professionnels de la santé au
 sens du droit fédéral et cantonal;
-n.
-
-hôtels.
-
-4 Les établissements et manifestations visés à l’al. 3 doivent respecter les recom-
-
-mandations de l’Office fédéral de la santé publique (OFSP) en matière d’hygiène et
+n.37 hôtels, établissements d’hébergement et places de stationnement pour caravanes et camping-cars, prévues pour une location durable ou pour les gens
+du voyage.
+4 Les établissements et manifestations visés à l’al. 3 doivent respecter les recommandations de l’Office fédéral de la santé publique (OFSP) en matière d’hygiène et
 d’éloignement social. Ils doivent limiter en conséquence le nombre de personnes
 présentes et empêcher les regroupements de personnes.
-Art. 6a20
+
+Art. 6a38
 
 Assemblées de sociétés
 
@@ -366,7 +563,10 @@ Assemblées de sociétés
 participants et sans respecter le délai de convocation, imposer aux participants
 d’exercer leurs droits exclusivement:
 
-20
+37
+38
+
+8
 
 a.
 
@@ -376,25 +576,25 @@ b.
 
 par l’intermédiaire d’un représentant indépendant désigné par l’organisateur.
 
+Nouvelle teneur selon le ch. I de l’O du 1er avr. 2020, en vigueur depuis le 2 avr. 2020
+(RO 2020 1131).
 Introduit par le ch. I de l’O du 16 mars 2020, en vigueur depuis le 17 mars 2020
 (RO 2020 783).
 
-5
-
 818.101.24
 
-Lutte contre les maladies
+O 2 COVID-19
 
 2 L’organisateur est habilité à prendre cette décision durant toute la période visée à
 
 l’art. 12, al. 6. Il doit la notifier par écrit ou la publier sous forme électronique au
 plus tard quatre jours avant l’assemblée.
-Art. 721
+Art. 739
 
 Dérogations
 
-L’autorité cantonale compétente peut déroger aux interdictions visées aux art. 5 et
-6 si:
+L’autorité cantonale compétente peut déroger aux interdictions visées aux art. 5
+et 6 si:
 a.
 
 un intérêt public prépondérant le justifie, par exemple pour les établissements de formation ou en cas de difficultés d’approvisionnement, et si
@@ -407,16 +607,16 @@ de protection incluant les mesures de prévention suivantes:
 2. mesures de protection des personnes vulnérables,
 3. mesures d’information des personnes présentes sur les mesures de protection générales telles que l’hygiène des mains, l’éloignement social
 ou les règles d’hygiène à respecter en cas de toux ou de rhume,
-4. adaptation des locaux de manière à permettre le respect des règles
-d’hygiène.
+4.40 adaptation des locaux permettant de respecter les recommandations de
+l’OFSP en matière d’hygiène et d’éloignement social.
 
-Art. 7a22
+Art. 7a41
 
 Approvisionnement de la population en denrées alimentaires
 
 1 Les prestataires de services postaux au sens de l’art. 1, let. a, de l’ordonnance du
 
-29 août 2012 sur la poste23 sont autorisés à distribuer à la population dans
+29 août 2012 sur la poste42 sont autorisés à distribuer à la population dans
 l’ensemble du pays sept jours par semaine les denrées alimentaires et les biens de
 consommation courante commandés en ligne.
 2 Les transports d’approvisionnement correspondants ne nécessitent aucune autorisa-
@@ -425,30 +625,32 @@ tion exceptionnelle du Secrétariat d’État à l’économie (SECO) pour le tr
 que le prestataire de services postaux soit annoncé auprès de la Commission fédérale
 de la poste.
 3 En application de l’art. 3, al. 3, de la loi fédérale du 19 décembre 1958 sur la
-circulation routière24, les prestataires de services postaux ne sont plus tenus de
+circulation routière43, les prestataires de services postaux ne sont plus tenus de
 respecter les interdictions de circulation et les autres restrictions de circulation,
 notamment dans les centres-villes et les zones piétonnes, lorsqu’ils effectuent une
 course au sens de l’al. 1.
 
-21
-22
-23
-24
-
-6
+39
+40
+41
+42
+43
 
 Nouvelle teneur selon le ch. I de l’O du 16 mars 2020, en vigueur depuis le 17 mars 2020
 (RO 2020 783).
+Nouvelle teneur selon le ch. I de l’O du 1er avr. 2020, en vigueur depuis le 2 avr. 2020
+(RO 2020 1131).
 Introduit par le ch. I de l’O du 20 mars 2020, en vigueur depuis le 21 mars 2020
 (RO 2020 863).
 RS 783.01
 RS 741.01
 
+9
+
 818.101.24
+Art. 7b44
 
-O 2 COVID-19
-
-Art. 7b25
+Lutte contre les maladies
 
 Service universel de la Poste
 
@@ -457,62 +659,70 @@ communication (DETEC) peut, sur demande motivée de la Poste, approuver des
 restrictions temporaires locales, régionales ou suprarégionales ou une suspension
 ponctuelle temporaire des prestations du service universel dans les domaines des
 services postaux et de la fourniture des prestations du trafic des paiements au sens de
-la loi du 17 décembre 2010 sur la poste26. Le trafic des marchandises et des paiements au sens de la loi sur la poste doit être maintenu dans la mesure du possible.
-Art. 7c27
+la loi du 17 décembre 2010 sur la poste45. Le trafic des marchandises et des paiements au sens de la loi sur la poste doit être maintenu dans la mesure du possible.
+Art. 7c46
 
 Interdiction des rassemblements dans l’espace public
 
 1 Les rassemblements de plus de cinq personnes dans l’espace public, notamment
 
 sur les places publiques, sur les promenades et dans les parcs, sont interdits.
-2 Dans le cas d’un rassemblement de cinq personnes au plus, celles-ci doivent se
+2 Lors de rassemblements de cinq personnes au plus, celles-ci doivent se tenir à au
 
-tenir à au moins deux mètres les unes des autres.
+moins deux mètres les unes des autres.47
 3 La police et d’autres organes d’exécution habilités par les cantons veillent au
 
 respect des dispositions dans l’espace public.
-Art. 7d28
+Art. 7d48
 
 Mesures de prévention sur les chantiers et dans l’industrie
 
-1 Les employeurs des secteurs principal et secondaire de la construction et les em-
+1 Les employeurs des secteurs de la construction, du génie civil et du second œuvre
 
-ployeurs de l’industrie sont tenus de respecter les recommandations de l’OFSP en
-matière d’hygiène et d’éloignement social. Il s’agit notamment de limiter en conséquence le nombre de personnes présentes sur les chantiers ou dans les entreprises,
-d’adapter l’organisation des chantiers et l’exploitation des entreprises, et d’empêcher
-les rassemblements de plus de cinq personnes dans les salles de pause et les cantines.
+ainsi que de l’industrie sont tenus de respecter les recommandations de l’OFSP en
+matière d’hygiène et d’éloignement social. Il faut notamment limiter en conséquence
+le nombre de personnes présentes sur les chantiers ou dans les entreprises, adapter
+l’organisation des chantiers et l’exploitation des entreprises et restreindre de manière
+adéquate l’utilisation des salles de pauses et des cantines en particulier.49
 2 En application des dispositions de protection de la santé de l’art. 6 de la loi du
 
-13 mars 1964 sur le travail29, l’exécution de l’al. 1 incombe aux autorités
+13 mars 1964 sur le travail50, l’exécution de l’al. 1 incombe aux autorités
 d’exécution de la loi sur le travail et de la loi fédérale du 20 mars 1981 sur
-l’assurance-accidents30.
+l’assurance-accidents51.
 3 Les autorités cantonales compétentes peuvent fermer une entreprise ou un chantier
 
 si les obligations inscrites à l’al. 1 ne sont pas respectées.
 
-25
-26
-27
-28
-29
-30
+44
+45
+46
+47
+48
+49
+50
+51
+
+10
 
 Introduit par le ch. I de l’O du 20 mars 2020, en vigueur depuis le 21 mars 2020
 (RO 2020 863).
 RS 783.0
 Introduit par le ch. I de l’O du 20 mars 2020, en vigueur depuis le 21 mars 2020
 (RO 2020 863).
+Nouvelle teneur selon le ch. I de l’O du 1er avr. 2020, en vigueur depuis le 2 avr. 2020
+(RO 2020 1131).
 Introduit par le ch. I de l’O du 20 mars 2020, en vigueur depuis le 21 mars 2020
 (RO 2020 863).
+Nouvelle teneur selon le ch. I de l’O du 1er avr. 2020, en vigueur depuis le 2 avr. 2020
+(RO 2020 1131).
 RS 822.11
 RS 832.20
 
-7
-
 818.101.24
-Art. 7e31
 
-Lutte contre les maladies
+O 2 COVID-19
+
+Art. 7e52
 
 Exceptions en faveur des cantons en cas de risque spécifique
 
@@ -539,12 +749,9 @@ c.
 après avoir été consultés, les partenaires sociaux approuvent les mesures
 prévues à l’al. 1;
 
-d.
-
-l’approvisionnement de la population en biens de consommation courante,
-ainsi que l’approvisionnement des établissements de santé et celui de leurs
-fournisseurs restent assurés, et
-
+d.53 l’approvisionnement de la population en biens de consommation courante et
+en services essentiels et l’approvisionnement des établissements de santé et
+celui de leurs fournisseurs restent assurés, et
 e.
 
 le fonctionnement des branches concernées est entravé par le manque de travailleurs frontaliers.
@@ -553,8 +760,8 @@ le fonctionnement des branches concernées est entravé par le manque de travail
 fédéral, l’indemnisation du chômage partiel par la Confédération est supprimée dans
 ce canton.
 4 Le Conseil fédéral peut prévoir des exceptions à la restriction ou à l’arrêt des
-activités pour les entreprises jouant un rôle important dans l’approvisionnement de
-l’économie.
+activités de certaines branches de l’économie ou d’entreprises déterminantes pour
+assurer la disponibilité de biens de consommation courante et de services essentiels.54
 5 Les entreprises qui peuvent prouver à l’inspection cantonale du travail qu’elles
 
 mettent en œuvre les mesures de prévention prévues à l’art. 7d, al. 1, peuvent poursuivre leurs activités.
@@ -565,37 +772,41 @@ Contrôles des organes d’exécution et obligation de collaborer
 1 Les autorités cantonales compétentes peuvent en tout temps effectuer des contrôles
 
 sans préavis dans les établissements et dans des lieux.
-2 L’exploitant et l’organisateur doivent garantir aux autorités cantonales compé-
+2 L’exploitant, l’organisateur et l’employeur doivent garantir aux autorités canto-
 
-tentes l’accès aux locaux et aux lieux.
-3 Lors des contrôles effectués sur place, les instructions des autorités cantonales
-
-compétentes doivent être appliquées sans délai.
-
-31
-
-8
+nales compétentes l’accès aux locaux et aux lieux.55
+52
+53
+54
+55
 
 Introduit par le ch. I de l’O du 27 mars 2020, les al. 1 à 3 en vigueur depuis le
 21 mars 2020, les al. 4 à 5 depuis le 28 mars 2020 (RO 2020 1101).
+Nouvelle teneur selon le ch. I de l’O du 1er avr. 2020, en vigueur depuis le 2 avr. 2020
+(RO 2020 1131).
+Nouvelle teneur selon le ch. I de l’O du 1er avr. 2020, en vigueur depuis le 2 avr. 2020
+(RO 2020 1131).
+Nouvelle teneur selon le ch. I de l’O du 1er avr. 2020, en vigueur depuis le 2 avr. 2020
+(RO 2020 1131).
+
+11
 
 818.101.24
 
-O 2 COVID-19
+Lutte contre les maladies
 
-Art. 9
+3 Lors des contrôles effectués sur place, les instructions des autorités cantonales
+compétentes doivent être appliquées sans délai.
 
-Exécution
+Art. 956
 
-Les cantons surveillent le respect des mesures prévues aux art. 5 et 6 sur leur territoire.
+Chapitre 4
 
-Section 4
-
-Capacités sanitaires32
+Capacités sanitaires57
 
 Art. 10
 
-Obligation d’informer33
+Obligation d’informer58
 
 Les cantons ont l’obligation de communiquer régulièrement au Service sanitaire
 coordonné les informations suivantes:
@@ -603,15 +814,11 @@ a.
 
 le nombre total et le taux d’occupation des lits d’hôpitaux;
 
-b.
-
-le nombre total et le taux d’occupation des lits d’hôpitaux réservés pour le
-traitement de maladies dues au COVID-19;
-
-c
-
-le nombre total et le taux d’occupation des lits d’hôpitaux aux soins intensifs;
-
+b.59 le nombre total et le taux d’occupation des lits d’hôpitaux réservés au traitement de maladies dues au COVID-19 et le nombre de patients atteints de
+COVID-19 actuellement traités;
+c.60 le nombre total et le taux d’occupation des lits d’hôpitaux aux soins intensifs
+et le nombre de patients atteints de COVID-19 actuellement traités aux soins
+intensifs sous respiration artificielle;
 d.
 
 le nombre total et le taux d’occupation des unités d’oxygénation extracorporelle par oxygénateur à membrane (ECMO);
@@ -633,37 +840,43 @@ la capacité maximale, en particulier le nombre total de patients et le nombre
 total de patients infectés par le COVID-19 pouvant être traités dans leurs
 hôpitaux en prenant en compte les lits et le personnel disponibles.
 
-Art. 10a34
+Art. 10a61
 
 Obligations des établissements de santé
 
 1 Les cantons peuvent obliger les hôpitaux et cliniques privés à mettre leurs capaci-
 
 tés à disposition pour accueillir des patients.
-2 Il est interdit aux établissements de santé au sens de l’art. 6, al. 3, let. m, notam-
+56
+57
+58
+59
+60
+61
 
-ment aux hôpitaux, aux cliniques, aux cabinets médicaux et aux cabinets dentaires,
-de réaliser des examens, des traitements et des thérapies (interventions) non urgents.35
-3 Sont notamment considérées comme non urgentes les interventions:
-32
-33
-34
-35
+12
 
-Nouvelle teneur selon le ch. I de l’O du 16 mars 2020, en vigueur depuis le 17 mars 2020
-(RO 2020 783).
+Abrogé par le ch. I de l’O du 1er avr. 2020, avec effet au 2 avr. 2020 (RO 2020 1131).
+Nouvelle teneur selon le ch. I de l’O du 1er avr. 2020, en vigueur depuis le 2 avr. 2020
+(RO 2020 1131).
 Introduit par le ch. I de l’O du 16 mars 2020, en vigueur depuis le 17 mars 2020
 (RO 2020 783).
+Nouvelle teneur selon le ch. I de l’O du 1er avr. 2020, en vigueur depuis le 2 avr. 2020
+(RO 2020 1131).
+Nouvelle teneur selon le ch. I de l’O du 1er avr. 2020, en vigueur depuis le 2 avr. 2020
+(RO 2020 1131).
 Introduit par le ch. I de l’O du 16 mars 2020, en vigueur depuis le 17 mars 2020
 (RO 2020 783).
-Nouvelle teneur selon le ch. I de l’O du 20 mars 2020, en vigueur depuis le 21 mars 2020
-(RO 2020 863).
-
-9
 
 818.101.24
 
-Lutte contre les maladies
+O 2 COVID-19
+
+2 Il est interdit aux établissements de santé au sens de l’art. 6, al. 3, let. m, notam-
+
+ment aux hôpitaux, aux cliniques, aux cabinets médicaux et aux cabinets dentaires,
+de réaliser des examens, des traitements et des thérapies (interventions) non urgents.62
+3 Sont notamment considérées comme non urgentes les interventions:
 
 a.
 
@@ -673,54 +886,41 @@ troubles physiques et psychiques mineurs, ou
 b.
 
 qui sont réalisées, principalement ou entièrement, à des fins esthétiques ou
-pour améliorer les performances ou le bien-être.36
+pour améliorer les performances ou le bien-être.63
 
 4 Les établissements de santé peuvent pratiquer les interventions légales, prescrites
 
 pour des raisons de sécurité au travail, sur les personnes exerçant ou prévoyant
 d’exercer une activité notamment dans les soins, dans la protection de la population
 et la protection civile, au sein d’autorités et d’organisations de sauvetage ainsi que
-pour un service public de sécurité et d’ordre.37
+pour un service public de sécurité et d’ordre.64
 5 Dans les services des hôpitaux confrontés à une augmentation massive du travail
 
 en raison du nombre de cas de maladies due au COVID-19, les dispositions de la loi
-du 13 mars 1964 sur le travail38 relatives au temps de travail et de repos sont suspendues aussi longtemps que la situation exceptionnelle l’exige. Les compensations
+du 13 mars 1964 sur le travail65 relatives au temps de travail et de repos sont suspendues aussi longtemps que la situation exceptionnelle l’exige. Les compensations
 en temps ou les compensations financières doivent toutefois continuer à être accordées. Les employeurs demeurent responsables de la protection de la santé de leurs
-travailleurs et doivent en particulier veiller à ce que ceux-ci bénéficient de suffisamment de temps de repos.39
+travailleurs et doivent en particulier veiller à ce que ceux-ci bénéficient de suffisamment de temps de repos.66
 
-Section 540
-
-Personnes vulnérables
-
+Chapitre 567 Personnes vulnérables68
 Art. 10b
 
 Principe
 
-1 Les personnes vulnérables à risque doivent rester chez elles et éviter les regroupe-
+1 Les personnes vulnérables sont appelées à rester chez elles et à éviter les regrou-
 
-ments de personnes.
-2 Par personnes vulnérables, on entend les personnes de 65 ans et plus et les per-
+pements de personnes.69
 
-sonnes qui souffrent notamment des pathologies suivantes: hypertension artérielle,
-diabète, maladies cardiovasculaires, maladies respiratoires chroniques, faiblesse
-immunitaire due à une maladie ou à une thérapie, cancer.
-Art. 10c41
+62
+63
+64
+65
+66
+67
+68
+69
 
-Obligation de l’employeur
-
-1 Les employeurs permettent à leurs employés vulnérables d’accomplir leurs obliga-
-
-tions professionnelles depuis leur domicile. À cette fin, ils prennent les mesures
-organisationnelles et techniques qui s’imposent.
-36
-37
-38
-39
-40
-41
-
-10
-
+Nouvelle teneur selon le ch. I de l’O du 20 mars 2020, en vigueur depuis le 21 mars 2020
+(RO 2020 863).
 Introduit par le ch. I de l’O du 20 mars 2020, en vigueur depuis le 21 mars 2020
 (RO 2020 863).
 Introduit par le ch. I de l’O du 20 mars 2020, en vigueur depuis le 21 mars 2020
@@ -730,174 +930,110 @@ Introduit par le ch. I de l’O du 20 mars 2020 (RO 2020 867). Nouvelle teneur s
 ch. I de l’O du 27 mars 2020, en vigueur depuis le 28 mars 2020 (RO 2020 1101).
 Introduite par le ch. I de l’O du 16 mars 2020, en vigueur depuis le 17 mars 2020
 (RO 2020 783).
-Nouvelle teneur selon le ch. I de l’O du 20 mars 2020, en vigueur depuis le 21 mars 2020
-(RO 2020 863).
+Nouvelle teneur selon le ch. I de l’O du 1er avr. 2020, en vigueur depuis le 2 avr. 2020
+(RO 2020 1131).
+Nouvelle teneur selon le ch. I de l’O du 1er avr. 2020, en vigueur depuis le 2 avr. 2020
+(RO 2020 1131).
+
+13
 
 818.101.24
 
-O 2 COVID-19
+Lutte contre les maladies
 
+2 Par personnes vulnérables, on entend les personnes de 65 ans et plus et les per-
+
+sonnes qui souffrent notamment des pathologies suivantes: hypertension artérielle,
+diabète, maladies cardiovasculaires, maladies respiratoires chroniques, faiblesse
+immunitaire due à une maladie ou à une thérapie, cancer.
+Art. 10c70
+
+Obligation de l’employeur
+
+1 Les employeurs permettent à leurs employés vulnérables d’accomplir leurs obliga-
+
+tions professionnelles depuis leur domicile. À cette fin, ils prennent les mesures
+organisationnelles et techniques qui s’imposent.
 2 Si, en raison de la nature du travail ou faute de mesures pratiques, les activités
 professionnelles ne peuvent être accomplies qu’au lieu de travail habituel, les employeurs sont tenus de prendre les mesures organisationnelles et techniques à même
 de garantir le respect des recommandations de la Confédération en matière
 d’hygiène et d’éloignement social.
-3 S’il n’est pas possible pour les employés vulnérables au sens de l’art. 10b, al. 2,
-
-d’accomplir leurs obligations professionnelles dans le cadre fixé par les al. 1 et 2,
-leur employeur leur accorde un congé avec maintien du paiement de leur salaire.
+3 Si les employés vulnérables ne sont pas en mesure de s’acquitter de leurs obligations professionnelles dans le cadre des al. 1 et 2, leur employeur leur accorde un
+congé avec maintien du paiement de leur salaire.71
 4 Les employés font valoir leur vulnérabilité moyennant une déclaration personnelle.
 L’employeur peut exiger un certificat médical.
 
-Section 642
+Art. 10d et 10e72
 
-Contrôle des exportations
-
-Art. 10d
-
-Autorisation d’exportation
-
-1 Une autorisation du SECO est requise pour l’exportation hors du territoire douanier
-
-des équipements de protection énumérés à l’annexe 3.
-2 L’al. 1 n’est pas applicable à l’exportation d’équipements de protection:
-
-42
-43
-
-a.
-
-dans la mesure où la réciprocité est assurée, vers les États membres de l’UE,
-les pays et territoires d’outre-mer énumérés à l’annexe II du traité sur le
-fonctionnement de l’Union européenne du 13 décembre 2007 (version consolidée)43, la Norvège, l’Islande, le Royaume-Uni, les îles Féroé, Andorre,
-Saint-Marin et la Cité du Vatican;
-
-b.
-
-par le personnel médical et le personnel des services de lutte contre les catastrophes et de protection civile dans l’exercice de leur fonction ou pour offrir
-les premiers secours;
-
-c.
-
-par d’autres personnes pour leur propre usage;
-
-d.
-
-comme matériel de premiers secours ou dans d’autres cas d’urgence impliquant des autobus, des trains, des avions ou des navires en trafic international;
-
-e.
-
-visant à approvisionner:
-1. les représentations suisses à l’étranger, les missions à l’étranger et les
-opérations avec les gardes-frontière et les garde-côtes européens Frontex,
-2. les institutions publiques suisses à l’étranger,
-3. les membres de l’armée en mission à l’étranger,
-4. les membres suisses d’opérations de police internationales ou de missions civiles internationales de promotion de la paix.
-
-Introduite par le ch. I de l’O du 25 mars 2020, en vigueur depuis le 26 mars 2020
-(RO 2020 1065).
-JO C 326 du 26.10.2012, p. 47
-
-11
-
-818.101.24
-Art. 10e
-
-Lutte contre les maladies
-
-Procédure et décision
-
-1 La demande doit être saisie dans le système d’autorisation électronique ELIC du
-
-SECO.
-2 Le SECO rend une décision dans les cinq jours ouvrables à compter de la réception
-
-de la demande complète. Si des clarifications particulièrement approfondies sont
-nécessaires, ce délai peut être prolongé de cinq jours ouvrables.
-3 Le SECO notifie la décision au requérant sous forme électronique.
-4 Une autorisation est octroyée si les besoins en équipements de protection des
-
-établissements de santé, des autres personnels médicaux, des patients, de la protection de la population et de la protection civile et des autorités et organisations chargées du sauvetage et de la sécurité en Suisse sont suffisamment couverts.
-5 Avant de rendre sa décision, le SECO consulte l’Office fédéral de l’approvision-
-
-nement économique du pays, l’OFSP, l’Office fédéral de la protection de la population et le Service sanitaire coordonné. Le Service sanitaire coordonné annonce en
-particulier la quantité d’équipements de protection qui a été notifiée par les cantons
-dans le cadre de l’obligation d’informer prévue à l’art. 10.
-6 Le SECO peut consulter des autorités étrangères, leur fournir des informations
-
-pertinentes et tenir compte des informations reçues dans son évaluation.
-7 La décision d’accorder une autorisation se fonde sur toutes les considérations
-
-pertinentes, y compris, le cas échéant, la question de savoir si l’exportation est
-destinée à soutenir:
-a.
-
-des États ou des organisations internationales ayant adressé une demande en
-ce sens à la Suisse;
-
-b.
-
-des organisations humanitaires à l’étranger protégées par la Convention de
-Genève44;
-
-c.
-
-le réseau mondial d’alerte et d’action (GOARN) de l’Organisation mondiale
-de la santé (OMS).
-
-Section 745
-
-Dispositions pénales46
-
-Art. 10f47
+Chapitre 673 Dispositions pénales74
+Art. 10f
 1 Quiconque, intentionnellement, s’oppose aux mesures visées à l’art. 6, est puni
 
 d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire, à
-moins qu’il n’ait commis une infraction plus grave au sens du code pénal48.
-44
-45
-46
-47
-48
+moins qu’il n’ait commis une infraction plus grave au sens du code pénal75.
+2 Est puni de l’amende, quiconque:
 
-12
+a.
 
-Convention du 28 juillet 1951 relative au statut des réfugiés (RS 0.142.30)
+70
+71
+72
+73
+74
+75
+
+14
+
+enfreint l’interdiction de rassemblement dans les lieux publics visée à
+l’art. 7c;
+
+Nouvelle teneur selon le ch. I de l’O du 20 mars 2020, en vigueur depuis le 21 mars 2020
+(RO 2020 863).
+Nouvelle teneur selon le ch. I de l’O du 1er avr. 2020, en vigueur depuis le 2 avr. 2020
+(RO 2020 1131).
+Abrogés par le ch. I de l’O du 1er avr. 2020, avec effet au 2 avr. 2020 (RO 2020 1131).
 Introduite par le ch. I de l’O du 16 mars 2020, en vigueur depuis le 17 mars 2020
 (RO 2020 783).
-Nouvelle teneur selon le ch. I de l’O du 25 mars 2020, en vigueur depuis le 26 mars 2020
-(RO 2020 1065).
-Anciennement art. 10d
+Nouvelle teneur selon le ch. I de l’O du 1er avr. 2020, en vigueur depuis le 2 avr. 2020
+(RO 2020 1131).
 RS 311.0
 
 818.101.24
 
 O 2 COVID-19
 
-2 Est puni de l’amende, quiconque:
+b.76 exporte des équipements de protection sans l’autorisation requise en vertu de
+l’art. 4b, al. 1;
+c.77 enfreint les restrictions en matière de circulation transfrontalière des personnes aux postes frontières visées à l’art. 4, al. 4.78
+3 Les
 
+infractions suivantes peuvent être sanctionnées d’une amende d’ordre de
+100 francs, conformément à la procédure prévue par la loi du 18 mars 2016 sur les
+amendes d’ordre79:
 a.
 
-enfreint l’interdiction de rassemblement dans les lieux publics visée à
-l’art. 7c;
+les infractions à l’interdiction de rassemblement dans l’espace public au sens
+de l’art. 7c;
 
 b.
 
-exporte des équipements de protection sans l’autorisation requise en vertu de
-l’article 10d, al. 1.49
+les infractions aux restrictions en matière de circulation transfrontalière des
+personnes aux postes frontières visées à l’art. 4, al. 4.80
 
-3 Les infractions à l’interdiction de rassemblement dans l’espace public au sens de
+4 Dans les limites de ses compétences en matière de contrôle, l’AFD est habilitée à
+percevoir des amendes d’ordre en cas d’infractions à l’art. 4, al. 4. Si l’amende
+d’ordre n’est pas payée immédiatement, elle transmet le dossier à l’autorité de
+poursuite pénale compétente.81
 
-l’art. 7c peuvent être sanctionnées d’une amende d’ordre de 100 francs, conformément à la procédure prévue par la loi du 18 mars 2016 sur les amendes d’ordre50.51
+Chapitre 7
 
-Section 8
-
-Dispositions finales52
+Dispositions finales82
 
 Art. 11
 
 Abrogation d’un autre acte
 
-L’ordonnance du 28 février 2020 sur les mesures destinées à lutter contre le coronavirus (COVID-19)53 est abrogée.
+L’ordonnance du 28 février 2020 sur les mesures destinées à lutter contre le coronavirus (COVID-19)83 est abrogée.
 Art. 12
 
 Entrée en vigueur et durée de validité
@@ -906,70 +1042,92 @@ Entrée en vigueur et durée de validité
 
 réserve de l’al. 2.
 2 L’art. 5 entre en vigueur le 16 mars 2020 à 6 heures.
-3 La présente ordonnance, sous réserve des dispositions suivantes, a effet aussi
-longtemps que nécessaire, mais au plus pour une durée de 6 mois à compter de la
-date de l’entrée en vigueur. Le Conseil fédéral l’abroge totalement ou partiellement
-dès que les mesures ne sont plus nécessaires.54
-4 L’art. 4a a effet jusqu’au 15 juin 2020.55
-5 ...56
-6 Les mesures visées aux art. 5 à 9 ont effet jusqu’au 19 avril 2020.57
+3 La présente ordonnance, sous réserve des alinéas suivants, a effet pendant six mois
 
-49
-50
-51
-52
-53
-54
-55
-56
-57
+au plus à compter de la date d’entrée en vigueur mentionnée à l’al. 1.84
+76
+77
+78
+79
+80
 
+81
+82
+83
+
+Nouvelle teneur selon le ch. I de l’O du 1er avr. 2020, en vigueur depuis le 2 avr. 2020
+(RO 2020 1131).
+Introduite par le ch. I de l’O du 1er avr. 2020 (Canalisation du trafic frontalier), en vigueur
+depuis le 2 avr. 2020 (RO 2020 1137).
 Introduit par le ch. I de l’O du 20 mars 2020 (RO 2020 863). Nouvelle teneur selon le
 ch. I de l’O du 25 mars 2020, en vigueur depuis le 26 mars 2020 (RO 2020 1065).
 RS 314.1
-Introduit par le ch. I de l’O du 20 mars 2020, en vigueur depuis le 21 mars 2020
-(RO 2020 863).
-Nouvelle teneur selon le ch. I de l’O du 25 mars 2020, en vigueur depuis le 26 mars 2020
-(RO 2020 1065).
+Introduit par le ch. I de l’O du 20 mars 2020 (RO 2020 863). Nouvelle teneur selon le
+ch. I de l’O du 1er avr. 2020 (Canalisation du trafic frontalier), en vigueur depuis le
+2 avr. 2020 (RO 2020 1137).
+Introduit par le ch. I de l’O du 1er avr. 2020 (Canalisation du trafic frontalier), en vigueur
+depuis le 2 avr. 2020 (RO 2020 1137).
+Nouvelle teneur selon le ch. I de l’O du 1er avr. 2020, en vigueur depuis le 2 avr. 2020
+(RO 2020 1131).
 [RO 2020 573]
-Nouvelle teneur selon le ch. I de l’O du 18 mars 2020, en vigueur depuis le 19 mars 2020
-(RO 2020 841).
-Nouvelle teneur selon le ch. I de l’O du 18 mars 2020, en vigueur depuis le 19 mars 2020
-(RO 2020 841).
-Abrogé par le ch. I de l’O du 16 mars 2020, avec effet au 17 mars 2020 (RO 2020 783).
-Introduit par le ch. I de l’O du 16 mars 2020 (RO 2020 783). Nouvelle teneur selon le
-ch. I de l’O du 20 mars 2020, en vigueur depuis le 21 mars 2020 (RO 2020 863).
 
-13
+15
 
 818.101.24
 
 Lutte contre les maladies
 
-Annexe 158
+4 L’art. 4a a effet jusqu’au 15 juin 2020.85
+5 ...86
+6 Les mesures prévues au chap. 3 (art. 5 à 8) et l’art. 10f, al. 1, 2, let. a, et 3, ont effet
+
+jusqu’au 19 avril 2020.87
+
+84
+85
+86
+87
+
+16
+
+Nouvelle teneur selon le ch. I de l’O du 1er avr. 2020, en vigueur depuis le 2 avr. 2020
+(RO 2020 1131).
+Nouvelle teneur selon le ch. I de l’O du 18 mars 2020, en vigueur depuis le 19 mars 2020
+(RO 2020 841).
+Abrogé par le ch. I de l’O du 16 mars 2020, avec effet au 17 mars 2020 (RO 2020 783).
+Introduit par le ch. I de l’O du 16 mars 2020 (RO 2020 783). Nouvelle teneur selon le
+ch. I de l’O du 1er avr. 2020, en vigueur depuis le 2 avr. 2020 (RO 2020 1131).
+
+O 2 COVID-19
+
+818.101.24
+Annexe 188
 (art. 2, al. 2)
 
 Liste des pays et régions à risque
 Tous les États Schengen (à l’exception de la Principauté de Liechtenstein), y compris le trafic aérien
 Tous les autres États (trafic aérien)
 
-58
-
-14
+88
 
 Anciennement annexe. Nouvelle teneur selon le ch. I de l’O du DFJP du 24 mars 2020, en
 vigueur depuis le 25 mars 2020 (RO 2020 1059).
 
-O 2 COVID-19
+17
 
 818.101.24
-Annexe 259
+
+Lutte contre les maladies
+
+Annexe 289
 (art. 4, al. 3)
 
 Limitation du trafic transfrontalier des personnes
 Pour les vols en provenance de l’étranger, les règles suivantes s’appliquent :
 
-59
+89
+
+18
 
 1.
 
@@ -990,18 +1148,16 @@ Introduite par le ch. II al. 2 de l’O du 18 mars 2020 (RO 2020 841). Nouvelle 
 selon le ch. I de l’O du DFJP du 24 mars 2020, en vigueur depuis le 25 mars 2020
 (RO 2020 1059).
 
-15
-
 818.101.24
 
-Lutte contre les maladies
+O 2 COVID-19
 
-Annexe 360
-(art. 10d, al. 1)
+Annexe 390
+(art. 4b, al. 1)
 
 Équipements de protection
 Les équipements énumérés dans la présente annexe sont conformes aux dispositions
-de l’ordonnance sur les EPI du 25 octobre 201761.
+de l’ordonnance sur les EPI du 25 octobre 201791.
 Catégorie
 
 Description
@@ -1037,21 +1193,21 @@ tels que décrits ci-dessous
 – Réutilisables (peuvent être nettoyés
 ou désinfectés) ou jetables
 
-60
-61
+90
+91
 
-16
-
-Introduite par le ch. II de l’O du 25 mars 2020, en vigueur depuis le 26 mars 2020
-(RO 2020 1065).
+Introduite par le ch. II de l’O du 25 mars 2020 (RO 2020 1065). Mise à jour par le ch. II
+de l’O du 1er avr. 2020, en vigueur depuis le 2 avr. 2020 (RO 2020 1131).
 RS 930.115
+
+19
 
 818.101.24
 
-O 2 COVID-19
-
 Équipements de
 protection bucconasale
+
+Lutte contre les maladies
 
 – Masques destinés à la protection de ex 4818.9000
 l’utilisateur contre les matières po- ex 6307.9099
@@ -1097,13 +1253,13 @@ ex 6211.4920
 ex 6211.4990
 ex 9020.0000
 
-17
+20
 
 818.101.24
 
-Gants
+O 2 COVID-19
 
-Lutte contre les maladies
+Gants
 
 – Gants destinés à la protection de
 l’utilisateur contre les matières potentiellement infectieuses et à la
@@ -1119,4 +1275,10 @@ ex 6116.1000
 ex 6216.0010
 ex 6216.0090
 
-18
+21
+
+818.101.24
+
+22
+
+Lutte contre les maladies
