@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/791"
 title: "Verordnung vom 26. November 2003 über den Schlachtvieh- und Fleischmarkt (Schlachtviehverordnung, SV)"
 short: "SV"
 lang: "de"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/791/20170501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-791-20170501-de-pdf-a.pdf"
+version: "2020-04-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/791/20200402/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-791-20200402-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 916.341
 
 (Schlachtviehverordnung, SV)
-vom 26. November 2003 (Stand am 1. Mai 2017)
+vom 26. November 2003 (Stand am 2. April 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 21 Absatz 2, 22 Absatz 4, 49, 51 Absatz 1 und 177
@@ -88,7 +88,7 @@ e.5 Schlachtungen im Auftrag von Produzenten zur Direktvermarktung.
 f.6
 Art. 3
 
-…
+...
 Neutrale Qualitätseinstufung
 
 1 In folgenden Schlachtbetrieben muss für geschlachtete Tiere eine neutrale Quali-
@@ -113,7 +113,6 @@ für geschlachtete Gitzi in Schlachtbetrieben, die:
 2. für eine zeitlich befristete Dauer mit grossem Inlandangebot eine neutrale Qualitätseinstufung durch die beauftrage Organisation verlangen.7
 
 2 Als Schlachteinheit gelten 1 Kuh, 1 Rind, 2 Kälber, 1 Pferd, 1 Fohlen, 5 Schweine,
-
 10 Schafe, 10 Ziegen, 20 Ferkel, 20 Lämmer und 20 Gitzi.
 3 Die Schlachtbetriebe halten das Ergebnis der neutralen Qualitätseinstufung von
 
@@ -149,9 +148,9 @@ Schweinegattung bis spätestens sechs, bei den übrigen Tiergattungen bis späte
 müssen so lange im Schlachtbetrieb unzerlegt blockiert werden, bis das Verfahren
 der Beanstandung abgeschlossen ist.10
 5 Auf überwachten öffentlichen Märkten muss für lebende Tiere der Rindvieh- und
-
 Schafgattung eine neutrale Qualitätseinstufung durch die beauftragte Organisation
 nach Artikel 26 Absatz 1 Buchstabe a vorgenommen werden.11
+
 Art. 4
 
 Kriterien zur Qualitätseinstufung
@@ -160,9 +159,8 @@ Kriterien zur Qualitätseinstufung
 
 Ziegengattung bilden das Alter, die Fleischigkeit und das Fettgewebe. Es können
 auch wissenschaftlich anerkannte Kriterien der Fett- und Fleischqualität herangezogen werden.
-2 Kriterium für die Qualitätseinstufung von geschlachteten Tieren der Schweine-
+2 Kriterium für die Qualitätseinstufung von geschlachteten Tieren der Schweinegattung bildet die Fleischigkeit. Es können auch wissenschaftlich anerkannte Kriterien der Fett- und Fleischqualität herangezogen werden.
 
-gattung bildet die Fleischigkeit. Es können auch wissenschaftlich anerkannte Kriterien der Fett- und Fleischqualität herangezogen werden.
 Art. 5
 
 Einschätzungs- und Klassifizierungssysteme
@@ -182,7 +180,6 @@ Schlachtbetriebe getragen.
 2a. Kapitel:13 Ermittlung des Schlachtgewichts
 Art. 5a
 1 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)
-
 regelt die Ermittlung des Schlachtgewichts von Tieren der Rindvieh-, Schweine-,
 Pferde-, Schaf- und Ziegengattung.
 2 Es kann Ausnahmen von der Pflicht zur Ermittlung des Schlachtgewichts vor-
@@ -220,22 +217,18 @@ tion bezeichnet jeweils für ein Kalenderjahr öffentliche Märkte für Tiere de
 Bezeichnung erfolgt im Einvernehmen mit den Kantonen und den bäuerlichen
 Organisationen und bedarf der Zustimmung durch das BLW.15
 2 Als öffentliche Märkte können nur Märkte bezeichnet werden, auf denen vom
-
 1. Juli bis zum 30. Juni vor dem entsprechenden Kalenderjahr durchschnittlich
 mindestens 50 Tiere pro Markt aufgeführt und gemäss Artikel 7 Absatz 2 versteigert
 wurden.
 3 Zwei Märkte, die zusammen die Mindestgrösse nach Absatz 2 erreichen, können
-
 ebenfalls bezeichnet werden, wenn sie in derselben Region und am gleichen Halbtag
 stattgefunden haben und von denselben Angestellten der beauftragten Organisation
 überwacht wurden.
 4 Die Anforderungen nach Absatz 2 gelten für neu veranstaltete Märkte erst ab dem
-
 dritten Kalenderjahr.
-5 Die beauftragte Organisation erstellt vor Beginn des Kalenderjahres ein Jahres-
-
-marktprogramm mit den bezeichneten öffentlichen Märkten. Darin werden insbesondere die Marktplätze, das Datum der einzelnen Märkte und die zur Auffuhr
+5 Die beauftragte Organisation erstellt vor Beginn des Kalenderjahres ein Jahresmarktprogramm mit den bezeichneten öffentlichen Märkten. Darin werden insbesondere die Marktplätze, das Datum der einzelnen Märkte und die zur Auffuhr
 berechtigten Tierkategorien angegeben.
+
 Art. 7
 
 Durchführung und Überwachung
@@ -330,7 +323,6 @@ der Nachweis der Publikation im kantonalen Amtsblatt nach den Artikeln 12
 und 12a des Bundesgesetzes vom 1. Juli 196619 über den Natur- und Heimatschutz.
 
 2 Der Kanton prüft das Gesuch und leitet es mit seinem Antrag zum Entscheid an
-
 das BLW20 weiter. Dem Antrag sind allfällige Bedingungen und Auflagen des
 Kantons beizulegen.
 3 Das BLW entscheidet über das Gesuch und sichert den Gesuchstellerinnen und
@@ -384,10 +376,9 @@ Einlagerungs- und Verbilligungsaktionen beschliessen und organisieren.
 
 der Marktentlastungsmassnahmen sowie im Rahmen der bewilligten Kredite die
 Höhe der Beiträge für Einlagerungs- und Verbilligungsaktionen.
-3 Saisonale
-
-Marktentlastungsmassnahmen dürfen für jede Tierkategorie während
+3 Saisonale Marktentlastungsmassnahmen dürfen für jede Tierkategorie während
 maximal 6 Monaten pro Jahr durchgeführt werden.
+
 Art. 11
 
 Marktabräumung
@@ -435,9 +426,8 @@ Einlagerungs- und Verbilligungsaktionen
 
 1 Bei Einlagerungsaktionen wird das freiwillige Einfrieren von Fleisch von Tieren
 
-der Rindvieh- und Schweinegattung mit Beiträgen finanziert.
+der Rindvieh-, Schweine- und Ziegengattung mit Beiträgen finanziert.24
 2 Die Einlagerungsbeiträge richten sich nach dem Qualitäts- und Gewichtsverlust
-
 sowie den Lagerkosten und dürfen einen Drittel des Marktwertes, den das Fleisch im
 Zeitpunkt der Einlagerung darstellt, nicht übersteigen.
 3 Bei
@@ -447,11 +437,8 @@ Trockenfleischproduktion, Schweineschinken für die Rohschinkenproduktion und
 Bankfleisch für die Verarbeitung mit Beiträgen verbilligt.
 
 4 Die Verbilligungsbeiträge dürfen einen Drittel des Marktwertes, den das Fleisch im
-
 Zeitpunkt der Verbilligung darstellt, nicht übersteigen.
-5 Die beauftrage Organisation erstellt die Abrechnungsbelege des BLW und über-
-
-mittelt sie ihm.
+5 Die beauftrage Organisation erstellt die Abrechnungsbelege des BLW und übermittelt sie ihm.
 6 Das BLW zahlt die Beiträge aus.
 
 5. Kapitel: Einfuhr
@@ -466,6 +453,7 @@ ziert) wird in folgende Teilzollkontingente (T-K) aufgeteilt:
 
 23
 24
+25
 
 a.
 
@@ -477,7 +465,7 @@ T-K Nr. 5.2: Rindfleischkonserven;
 
 c.
 
-T-K Nr. 5.3: Koscherfleisch von Tieren der Rindviehgattung24;
+T-K Nr. 5.3: Koscherfleisch von Tieren der Rindviehgattung25;
 
 d.
 
@@ -486,22 +474,24 @@ T-K Nr. 5.4: Koscherfleisch von Tieren der Schafgattung;
 e.
 
 T-K Nr. 5.5: Halalfleisch von Tieren der Rindviehgattung;
-
-f.
-
-T-K Nr. 5.6: Halalfleisch von Tieren der Schafgattung;
-
 Fassung gemäss Ziff. I der V vom 6. Nov. 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 3977).
+Fassung gemäss Ziff. I 2 der COVID-19-Verordnung Landwirtschaft vom 1. April 2020,
+in Kraft vom 2. April 2020 bis zum 1. Okt. 2020 (AS 2020 1141).
 Ausdruck gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6427). Die Anpassung wurde im ganzen Text vorgenommen.
 
 7
 
 916.341
-g.
 
 Landwirtschaftliche Produktion
+
+f.
+
+T-K Nr. 5.6: Halalfleisch von Tieren der Schafgattung;
+
+g.
 
 T-K Nr. 5.7: Übriges.
 
@@ -538,7 +528,7 @@ g.
 F-K Nr. 5.77: Pâté, Terrinen, Fleischgranulat und genusstaugliche
 Schlachtnebenprodukte von Tieren der Rindvieh-, Schweine-, Pferde-,
 Schaf- und Ziegengattung für die Tiernahrungskonservenindustrie und für
-die Herstellung von Gelatine.25
+die Herstellung von Gelatine.26
 
 Art. 15
 
@@ -567,6 +557,11 @@ T-K Nr. 6.4: Übriges.
 2 Das Teilzollkontingent «Übriges» enthält folgende Fleisch- und Fleischwarenkate-
 
 gorien (F-K):
+
+26
+
+8
+
 a.
 
 F-K Nr. 6.41: Schweinefleisch in Hälften;
@@ -579,27 +574,22 @@ c.
 
 F-K Nr. 6.43: Pâté und Fleischgranulat zur Suppen- und Saucenherstellung.
 
-Art. 16
-
-Aufteilung der Fleisch- und Fleischwarenkategorien
-sowie Festlegung der Einfuhrmengen
-
-1 Das BLW legt höchstens einmal für jede Einfuhrperiode unter Berücksichtigung
-
-der Marktlage mittels Verfügung die Menge der Fleisch- und Fleischwarenkate25
-
-8
-
 Fassung gemäss Ziff. I der V vom 6. Nov. 2013, in Kraft seit 1. Jan. 2015
 (AS 2013 3977).
 
 Schlachtviehverordnung
 
+Art. 16
+
 916.341
 
-gorien oder der darin enthaltenen Fleischstücke fest, die in der jeweiligen Einfuhrperiode eingeführt werden kann; es hört vorgängig die interessierten Kreise, die in
+Aufteilung der Fleisch- und Fleischwarenkategorien
+sowie Festlegung der Einfuhrmengen
+
+1 Das BLW legt höchstens einmal für jede Einfuhrperiode unter Berücksichtigung
+der Marktlage mittels Verfügung die Menge der Fleisch- und Fleischwarenkategorien oder der darin enthaltenen Fleischstücke fest, die in der jeweiligen Einfuhrperiode eingeführt werden kann; es hört vorgängig die interessierten Kreise, die in
 der Regel durch die mit den Aufgaben nach Artikel 26 beauftragten Organisationen
-vertreten werden, an.26
+vertreten werden, an.27
 1bis Bei der Festlegung der Menge nach Absatz 1 gelten als Nierstücke:
 
 a.
@@ -609,14 +599,13 @@ nicht ausgebeinte Nierstücke, bestehend aus Huft, Filet und Roastbeef;
 b.
 
 ausgebeinte Nierstücke, in die einzelnen Fleischteile Huft, Filet und Roastbeef zerlegt, wenn die einzelnen Fleischteile in je gleicher Anzahl gleichzeitig zur Zollveranlagung angemeldet werden; nicht als Nierstücke gelten
-zerkleinerte Hufte, Filets und Roastbeefs.27
+zerkleinerte Hufte, Filets und Roastbeefs.28
 
 2 Ausgenommen von Absatz 1 sind die Fleisch- und Fleischwarenkategorien 5.77
-
 und 6.43.
 3 Als Einfuhrperiode gilt:
 
-a.28 für Fleisch von Tieren der Rindviehgattung sowie Schweinefleisch in Hälften: vier Wochen;
+a.29 für Fleisch von Tieren der Rindviehgattung sowie Schweinefleisch in Hälften: vier Wochen;
 b.
 
 für Fleisch von Tieren der Schaf-, Ziegen- und Pferdegattung, Geflügelfleisch inkl. Geflügelkonserven und Schlachtnebenprodukte von Geflügel
@@ -633,27 +622,24 @@ a.
 
 eine kürzere oder eine längere Einfuhrperiode festlegen;
 
-b.
+b.30
 
-eine zweite Einfuhrmenge für Fleisch und Schlachtnebenprodukte nach Absatz 3 Buchstabe b festlegen.
+eine zweite Einfuhrmenge für Fleisch nach Absatz 3 Buchstaben a und b und
+für Schlachtnebenprodukte nach Absatz 3 Buchstabe b festlegen.
 
 4bis Einfuhrperioden nach Absatz 3 und 4 dürfen sich nicht überschneiden und nicht
-über das Kalenderjahr hinausgehen.29
+über das Kalenderjahr hinausgehen.31
 5 Begründete
 
 Ausnahmefälle nach Absatz 4 liegen vor, wenn die interessierten
 Kreise Anträge an das BLW mit Zweidrittelmehrheit der Stimmen sowohl auf der
 Stufe Produktion als auch auf der Stufe Verarbeitung und Handel beschliessen.
 
-6 Führt höhere Gewalt zu logistischen Schwierigkeiten, kann das BLW ausnahms-
-
-weise die Einfuhrperiode für zugeteilte und bezahlte Kontingentsanteile angemessen
-verlängern. Ein entsprechendes Gesuch muss dem BLW vor Ablauf der Einfuhrperiode eingereicht werden.
-
-26
 27
 28
 29
+30
+31
 
 Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016
 (AS 2015 4569).
@@ -661,15 +647,22 @@ Eingefügt durch Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016
 (AS 2015 4569).
 Fassung gemäss Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Aug. 2006
 (AS 2006 2539).
+Fassung gemäss Ziff. I 2 der COVID-19-Verordnung Landwirtschaft vom 1. April 2020,
+in Kraft vom 2. April 2020 bis zum 1. Okt. 2020 (AS 2020 1141).
 Eingefügt durch Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Aug. 2006
 (AS 2006 2539).
 
 9
 
 916.341
-Art. 16a30
 
 Landwirtschaftliche Produktion
+
+6 Führt höhere Gewalt zu logistischen Schwierigkeiten, kann das BLW ausnahms-
+
+weise die Einfuhrperiode für zugeteilte und bezahlte Kontingentsanteile angemessen
+verlängern. Ein entsprechendes Gesuch muss dem BLW vor Ablauf der Einfuhrperiode eingereicht werden.
+Art. 16a32
 
 Übertragung nicht ausgenützter Kontingentsanteile
 
@@ -694,7 +687,7 @@ Versteigerung
 1 Die Teilzollkontingente 5.1–5.6, 6.1–6.3 sowie die vom BLW nach Artikel 16
 
 festgelegten Einfuhrmengen der Fleisch- und Fleischwarenkategorien 5.76, 6.41 und
-6.42 werden zu 100 Prozent versteigert.31
+6.42 werden zu 100 Prozent versteigert.33
 2 Die folgenden vom BLW nach Artikel 16 festgelegten Einfuhrmengen werden wie
 
 folgt versteigert:
@@ -706,13 +699,31 @@ Einfuhrmengen der Fleisch- und Fleischwarenkategorien 5.72, 5.73 und
 b.
 
 Einfuhrmengen der Fleisch- und Fleischwarenkategorien 5.71 und 5.74: zu
-50 Prozent.32
+50 Prozent.34
 
 3 Das BLW kann die zur Versteigerung ausgeschriebene Menge der Fleisch- und
 
 Fleischwarenkategorien 5.71–5.76, 6.41 und 6.42 bei der Zuteilung aufgrund der
 eingegangenen Gebote um maximal 25 Prozent erhöhen oder verkleinern. Die weiteren Bestimmungen werden in der Ausschreibungsbekanntmachung publiziert.
-Art. 1833
+
+32
+33
+34
+
+10
+
+Eingefügt durch Ziff. I der V vom 26. Okt. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5447).
+Fassung gemäss Ziff. I der V vom 6. Nov. 2013, in Kraft seit 1. Jan. 2015
+(AS 2013 3977).
+Fassung gemäss Ziff. I der V vom 6. Nov. 2013, in Kraft seit 1. Jan. 2015
+(AS 2013 3977).
+
+Schlachtviehverordnung
+
+Art. 1835
+
+916.341
 
 Besondere Voraussetzungen und Bestimmungen für die Zuteilung
 der Kontingentsanteile bei Koscherfleisch
@@ -723,30 +734,10 @@ der jüdischen Gemeinschaft sowie der ihnen zugehörigen juristischen Personen u
 Personengemeinschaften zugeteilt, die:
 a.
 
-30
-31
-32
-33
-
-10
-
 sich verpflichten, das einzuführende Fleisch ausschliesslich an anerkannte
 Verkaufsstellen für Koscherfleisch zu liefern; oder
 
-Eingefügt durch Ziff. I der V vom 26. Okt. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 5447).
-Fassung gemäss Ziff. I der V vom 6. Nov. 2013, in Kraft seit 1. Jan. 2015
-(AS 2013 3977).
-Fassung gemäss Ziff. I der V vom 6. Nov. 2013, in Kraft seit 1. Jan. 2015
-(AS 2013 3977).
-Fassung gemäss Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Aug. 2006
-(AS 2006 2539).
-
-Schlachtviehverordnung
-
 b.
-
-916.341
 
 sich verpflichten, das einzuführende Fleisch ausschliesslich über eine eigene
 anerkannte Verkaufsstelle von Koscherfleisch selbst zu vermarkten.
@@ -766,12 +757,9 @@ dafür sorgt, dass an gut sichtbarer Stelle der Hinweis «Koscher» oder
 ist; der Hinweis muss mindestens in einer Amtssprache abgefasst sein, die
 von der Hauptbevölkerung der Ortschaft verstanden wird.
 
-3 Die
-
-Kontingentsperiode wird in vier Einfuhrperioden, die den Jahresquartalen
+3 Die Kontingentsperiode wird in vier Einfuhrperioden, die den Jahresquartalen
 entsprechen, aufgeteilt.
-
-4 Je Versteigerung können einer Kontingentsanteilsberechtigten34 maximal 40 Prozent der ausgeschriebenen Teilzollkontingentsmenge zugeteilt werden, wenn:
+4 Je Versteigerung können einer Kontingentsanteilsberechtigten36 maximal 40 Prozent der ausgeschriebenen Teilzollkontingentsmenge zugeteilt werden, wenn:
 
 a.
 
@@ -780,12 +768,32 @@ und
 
 b.
 
-die berücksichtigbare Gebotsmenge grösser als die ausgeschriebene Teilzollkontingentsmenge ist.35
+die berücksichtigbare Gebotsmenge grösser als die ausgeschriebene Teilzollkontingentsmenge ist.37
 
 5 Wird durch die Anwendung von Absatz 4 die ausgeschriebene Zollkontingents-
 
-menge nicht vollständig zugeteilt, wird die Restmenge unmittelbar nochmals allgemein ausgeschrieben und der maximale Kontingentsanteil nicht mehr angewendet.36
-Art. 18a37
+menge nicht vollständig zugeteilt, wird die Restmenge unmittelbar nochmals allgemein ausgeschrieben und der maximale Kontingentsanteil nicht mehr angewendet.38
+
+35
+36
+37
+38
+
+Fassung gemäss Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Aug. 2006
+(AS 2006 2539).
+Ausdruck gemäss Ziff. I der V vom 6. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3977). Die Anpassung wurde im ganzen Text vorgenommen.
+Eingefügt durch Ziff. III der V vom 25. Juni 2008, in Kraft seit 1. Okt. 2008
+(AS 2008 3559).
+Eingefügt durch Ziff. III der V vom 25. Juni 2008, in Kraft seit 1. Okt. 2008
+(AS 2008 3559).
+
+11
+
+916.341
+Art. 18a39
+
+Landwirtschaftliche Produktion
 
 Besondere Voraussetzungen und Bestimmungen für die Zuteilung
 der Kontingentsanteile bei Halalfleisch
@@ -806,26 +814,6 @@ anerkannte Verkaufsstelle von Halalfleisch selbst zu vermarkten.
 
 2 Das BLW anerkennt eine Verkaufsstelle, wenn sie:
 
-34
-35
-36
-37
-
-Ausdruck gemäss Ziff. I der V vom 6. Nov. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3977). Die Anpassung wurde im ganzen Text vorgenommen.
-Eingefügt durch Ziff. III der V vom 25. Juni 2008, in Kraft seit 1. Okt. 2008
-(AS 2008 3559).
-Eingefügt durch Ziff. III der V vom 25. Juni 2008, in Kraft seit 1. Okt. 2008
-(AS 2008 3559).
-Eingefügt durch Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Aug. 2006
-(AS 2006 2539).
-
-11
-
-916.341
-
-Landwirtschaftliche Produktion
-
 a.
 
 gewerbsmässig ausschliesslich Halalfleisch und daraus hergestellte Fleischerzeugnisse verkauft und mit einem Verkaufsladen oder -stand der Öffentlichkeit zugänglich ist;
@@ -837,11 +825,8 @@ dafür sorgt, dass an gut sichtbarer Stelle der Hinweis «Halal» oder
 der Hinweis muss mindestens in einer Amtssprache abgefasst sein, die von
 der Hauptbevölkerung der Ortschaft verstanden wird.
 
-3 Die
-
-Kontingentsperiode wird in vier Einfuhrperioden, die den Jahresquartalen
+3 Die Kontingentsperiode wird in vier Einfuhrperioden, die den Jahresquartalen
 entsprechen, aufgeteilt.
-
 4 Je Versteigerung können einer zollkontingentanteilsberechtigten Person maximal
 
 40 Prozent der ausgeschriebenen Teilzollkontingentsmenge zugeteilt werden, wenn:
@@ -852,48 +837,50 @@ teilnimmt; und
 
 b.
 
-die berücksichtigbare Gebotsmenge grösser als die ausgeschriebene Teilzollkontingentsmenge ist.38
+die berücksichtigbare Gebotsmenge grösser als die ausgeschriebene Teilzollkontingentsmenge ist.40
 
 5 Wird durch die Anwendung von Absatz 4 die ausgeschriebene Zollkontingents-
 
-menge nicht vollständig zugeteilt, wird die Restmenge unmittelbar nochmals allgemein ausgeschrieben und der maximale Kontingentsanteil nicht mehr angewendet.39
-Art. 1940
+menge nicht vollständig zugeteilt, wird die Restmenge unmittelbar nochmals allgemein ausgeschrieben und der maximale Kontingentsanteil nicht mehr angewendet.41
+Art. 1942
 
 Zahlungsfrist
 
 1 Bei Kontingentsanteilen, die für die Dauer einer Kontingentsperiode (Kalender-
 
 jahr) zugeteilt werden, und bei Kontingentsanteilen der Zollkontingente 101 und 102
-nach Anhang 3 der Freihandelsverordnung 1 vom 18. Juni 200841 beträgt die Zahlungsfrist für das erste Drittel des Zuschlagspreises 90 Tage, für das zweite Drittel
-120 Tage und für das dritte Drittel 150 Tage ab dem Ausstelldatum der Verfügung.
-2 Bei den übrigen Kontingentsanteilen beträgt die Zahlungsfrist 30 Tage ab dem
+nach Anhang 3 der Freihandelsverordnung 1 vom 18. Juni 200843 beträgt die Zah-
 
-Ausstelldatum der Verfügung.
-Art. 2042
-
-38
 39
 40
 41
 42
+43
 
 12
 
+Eingefügt durch Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Aug. 2006
+(AS 2006 2539).
 Eingefügt durch Ziff. III der V vom 25. Juni 2008, in Kraft seit 1. Okt. 2008
 (AS 2008 3559).
 Eingefügt durch Ziff. III der V vom 25. Juni 2008, in Kraft seit 1. Okt. 2008
 (AS 2008 3559).
-Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 4569).
+Fassung gemäss Ziff. I 2 der COVID-19-Verordnung Landwirtschaft vom 1. April 2020,
+in Kraft vom 2. April 2020 bis zum 1. Okt. 2020 (AS 2020 1141).
 SR 632.421.0
-Aufgehoben durch Ziff. I der V vom 28. Okt. 2015, mit Wirkung seit 1. Jan. 2016
-(AS 2015 4569).
 
 Schlachtviehverordnung
 
 916.341
 
-3. Abschnitt:43
+lungsfrist für das erste Drittel des Zuschlagspreises 150 Tage, für das zweite Drittel
+180 Tage und für das dritte Drittel 210 Tage ab dem Ausstelldatum der Verfügung.
+2 Bei den übrigen Kontingentsanteilen beträgt die Zahlungsfrist 90 Tage ab dem
+
+Ausstelldatum der Verfügung.
+Art. 2044
+
+3. Abschnitt:45
 Zuteilung der Kontingentsanteile nach der Zahl der auf überwachten
 öffentlichen Märkten ersteigerten Tiere
 Art. 21
@@ -907,7 +894,7 @@ zugeteilt.
 2 Das BLW teilt die Kontingentsanteile nach dem Anteil an der Zahl aller rechtmäs-
 
 sig geltend gemachten ersteigerten Tiere zu. Die Anteile werden in Prozenten zugeteilt. Für die Zuteilung ist eine Generaleinfuhrbewilligung (GEB) nach Artikel 1 der
-Agrareinfuhrverordnung vom 26. Oktober 201144 erforderlich.
+Agrareinfuhrverordnung vom 26. Oktober 201146 erforderlich.
 3 Als Bemessungsperiode gilt der Zeitraum zwischen dem 18. (1. Juli) und 7. Monat
 
 (30. Juni) vor der betreffenden Kontingentsperiode.
@@ -935,10 +922,12 @@ Gesuche um Kontingentsanteile nach der Zahl der ersteigerten Tiere
 Gesuche um Kontingentsanteile nach der Zahl der ersteigerten Tiere sind dem BLW
 auf dem dafür vorgesehenen Formular bis spätestens zum 15. August vor Beginn der
 Kontingentsperiode einzureichen.
-
-43
 44
+45
+46
 
+Aufgehoben durch Ziff. I der V vom 28. Okt. 2015, mit Wirkung seit 1. Jan. 2016
+(AS 2015 4569).
 Fassung gemäss Ziff. I der V vom 6. Nov. 2013, in Kraft seit 1. Jan. 2015
 (AS 2013 3977).
 SR 916.01
@@ -951,8 +940,8 @@ Landwirtschaftliche Produktion
 
 3a. Abschnitt:
 Zuteilung der Kontingentsanteile nach der Zahl der geschlachteten
-Tiere45
-Art. 2446
+Tiere47
+Art. 2448
 
 Zuteilung nach der Zahl der geschlachteten Tiere
 
@@ -961,14 +950,12 @@ Zuteilung nach der Zahl der geschlachteten Tiere
 festgelegten Fleisch- und Fleischwarenkategorien 5.71–5.75 werden zu 40 Prozent
 nach der Zahl der geschlachteten Tiere nach Artikel 24a zugeteilt.
 2 Kontingentanteilsberechtigt ist der Schlachtbetrieb nach Artikel 6 Buchstabe o
-
-Ziffer 3 der Tierseuchenverordnung vom 27. Juni 199547.
+Ziffer 3 der Tierseuchenverordnung vom 27. Juni 199549.
 3 Der Schlachtbetrieb kann seine Berechtigung an Tierhalter und Tierhalterinnen
 
 nach Artikel 11a der Landwirtschaftlichen Begriffsverordnung vom 7. Dezember
-199848, Viehhandelsunternehmen sowie Fleischverarbeitungs- und Fleischhandelsbetriebe abtreten.
+199850, Viehhandelsunternehmen sowie Fleischverarbeitungs- und Fleischhandelsbetriebe abtreten.
 4 Für die Zuteilung der Kontingentsanteile werden geschlachtete Tiere nur dann
-
 angerechnet, wenn der Schlachtbetrieb bei der Meldung der Schlachtung in der
 Tierverkehrsdatenbank seine eigene oder die TVD-Nummer des Abtretungsempfängers oder der Abtretungsempfängerin angegeben hat.
 5 Das BLW teilt die Kontingentsanteile nach dem Anteil an der Zahl aller rechtmäs-
@@ -982,17 +969,17 @@ zugeteilt. Für die Zuteilung ist eine GEB erforderlich.
 
 Kontingentsperiode vorhandenen Angaben in der Tierverkehrsdatenbank und die an
 diesem Datum eingetragenen TVD-Nummern massgebend.
-Art. 24a49
+Art. 24a51
 
 Geschlachtete Tiere
 
 Für die Fleisch- und Fleischwarenkategorien 5.71–5.75 gilt die Zahl der geschlachteten Tiere der entsprechenden Tiergattung nach Artikel 14 Absatz 2.
 
-45
-46
 47
 48
 49
+50
+51
 
 14
 
@@ -1007,7 +994,7 @@ Eingefügt durch Ziff. I der V vom 6. Nov. 2013, in Kraft seit 1. Jan. 2015
 
 Schlachtviehverordnung
 
-Art. 24b50
+Art. 24b52
 
 916.341
 
@@ -1017,7 +1004,7 @@ Tiere
 1 Im Gesuch um Kontingentsanteile nach der Zahl der geschlachteten Tiere sind die
 
 GEB-Nummer und die TVD-Nummer nach Artikel 2 Buchstabe e beziehungsweise
-21 Absatz 5 der TVD-Verordnung vom 26. Oktober 201151 anzugeben.
+21 Absatz 5 der TVD-Verordnung vom 26. Oktober 201153 anzugeben.
 2 Die Gesuche sind bis zum 31. August vor Beginn der Kontingentsperiode über das
 
 Internetportal Agate einzureichen.
@@ -1027,9 +1014,8 @@ Kontingentsperiode eingetragenen GEB-Nummern massgebend.
 
 4. Abschnitt: Verzicht auf die Verteilung
 Art. 25
-1 Bei folgenden Produkten der Zollkontingente Nr. 05 und 06 wird auf eine Rege-
+1 Bei folgenden Produkten der Zollkontingente Nr. 05 und 06 wird auf eine Regelung zur Verteilung von Kontingentsanteilen verzichtet:
 
-lung zur Verteilung von Kontingentsanteilen verzichtet:
 a.
 
 Pâté und Terrinen der Tarifnummern 1602.2071, 1602.4910, 1602.5091,
@@ -1040,20 +1026,20 @@ b.
 Fleischgranulat, Mehl, Pulver und dergleichen der Tarifnummern
 0210.1991, 0210.2010, 0210.9911, 0210.9912, 0210.9961, 0210.9971,
 0210.9981, 1602.2071, 1602.3110, 1602.3210, 1602.3910, 1602.4191,
-1602.4210, 1602.4910, 1602.5091, 1602.9011.52
+1602.4210, 1602.4910, 1602.5091, 1602.9011.54
 
 2 Bei
 
 genusstauglichen Schlachtnebenprodukten für die Tiernahrungskonservenindustrie und für die Herstellung von Gelatine (ex 0206.3091, ex 0206.4191 und
 ex 0206.4991) des T-K Nr. 5.7 wird auf eine Regelung zur Verteilung verzichtet.
 Die Einfuhren unterliegen den Bestimmungen von Artikel 14 des Zollgesetzes vom
-18. März 200553.54
+18. März 200555.56
 
-50
-51
 52
 53
 54
+55
+56
 
 Eingefügt durch Ziff. I der V vom 6. Nov. 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 3977).
@@ -1070,24 +1056,22 @@ Fassung des zweiten Satzes gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft sei
 
 Landwirtschaftliche Produktion
 
-5. Abschnitt:55 Rindfleisch hoher Qualität
+5. Abschnitt:57 Rindfleisch hoher Qualität
 Art. 25a
-1 Rindfleisch
-
-hoher Qualität (High Quality Beef) kann im Teilzollkontingent
+1 Rindfleisch hoher Qualität (High Quality Beef) kann im Teilzollkontingent
 Nr. 5.711 eingeführt werden, wenn die anmeldepflichtige Person nach Artikel 26 des
-Zollgesetzes vom 18. März 200556 der Zollstelle beim Zollveranlagungsverfahren
+Zollgesetzes vom 18. März 200558 der Zollstelle beim Zollveranlagungsverfahren
 eine Bescheinigung vorweist.
 2 Die Bescheinigung muss:
 
 a.
 
 bestätigen, dass es sich um High Quality Beef nach den Kriterien in Ziffer 5
-der Verpflichtung der Schweiz vom 12. April 197957 betreffend den Marktzutritt für Rindfleisch handelt;
+der Verpflichtung der Schweiz vom 12. April 197959 betreffend den Marktzutritt für Rindfleisch handelt;
 
 b.
 
-dem Formular in Anhang I der Verordnung (EG) Nr. 810/2008 der Kommission vom 11. August 200858 zur Eröffnung und Verwaltung von Zollkontingenten für hochwertiges frisches, gekühltes oder gefrorenes Rindfleisch und
+dem Formular in Anhang I der Verordnung (EG) Nr. 810/2008 der Kommission vom 11. August 200860 zur Eröffnung und Verwaltung von Zollkontingenten für hochwertiges frisches, gekühltes oder gefrorenes Rindfleisch und
 gefrorenes Büffelfleisch (Neufassung) entsprechen;
 
 c.
@@ -1107,20 +1091,22 @@ Art. 26
 
 Ausschreibung
 
-1 Das BLW überträgt folgende Aufgaben an eine oder mehrere private Organi-
+1 Das BLW überträgt
+
+folgende Aufgaben an eine oder mehrere private Organi-
 
 sationen:
-a.59 die Qualitätseinstufung von geschlachteten Tieren der Rindvieh-, Schweine-,
+a.61 die Qualitätseinstufung von geschlachteten Tieren der Rindvieh-, Schweine-,
 Pferde-, Schaf-, und Ziegengattung sowie von lebenden Tieren der Rindvieh- und Schafgattung auf überwachten öffentlichen Märkten;
-abis.60 die Kontrolle der Ermittlung des Schlachtgewichts;
+abis.62 die Kontrolle der Ermittlung des Schlachtgewichts;
 
-55
-
-56
 57
+
 58
 59
 60
+61
+62
 
 16
 
@@ -1150,7 +1136,7 @@ die Organisation von Einlagerungs- und Verbilligungsaktionen.
 
 2 Die Übertragung der Aufgaben erfolgt nach dem Bundesgesetz vom 16. Dezember
 
-199461 über das öffentliche Beschaffungswesen.62
+199463 über das öffentliche Beschaffungswesen.64
 Art. 27
 
 Leistungsvereinbarungen
@@ -1158,15 +1144,11 @@ Leistungsvereinbarungen
 1 Das
 
 BLW überträgt die Aufgaben mittels einer oder mehrerer Leistungsvereinbarungen. Umfang, Verfahren, Bedingungen und Vergütung der verlangten Leistungen sind im Vertrag geregelt.
-
 2 Die Vertragsdauer beträgt maximal vier Jahre.
-3 Die
-
-Leistungserbringerinnen müssen rechtlich, organisatorisch und finanziell
+3 Die Leistungserbringerinnen müssen rechtlich, organisatorisch und finanziell
 unabhängig von den einzelnen Organisationen und Unternehmungen der Fleischwirtschaft sein. Sie müssen eine Betriebsbuchhaltung mit einer Kostenstellen- und
 Kostenträgerrechnung führen, die eine Zuteilung der Aufwände und Erträge auf die
 Leistungsvereinbarungen zulässt.
-
 4 Die Leistungserbringerinnen unterstehen der Aufsicht des BLW.
 
 7. Kapitel: Schlussbestimmungen
@@ -1180,9 +1162,9 @@ Art. 29
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 7. Dezember 199863 über den Schlachtvieh- und Fleischmarkt
+Die Verordnung vom 7. Dezember 199865 über den Schlachtvieh- und Fleischmarkt
 wird aufgehoben.
-Art. 3064
+Art. 3066
 
 Übergangsbestimmungen zur Änderung vom 6. November 2013
 
@@ -1190,10 +1172,10 @@ Art. 3064
 
 Buchstabe a alle auf überwachten öffentlichen Märkten ersteigerten Tiere der Rindviehgattung anrechenbar.
 
-61
-62
 63
 64
+65
+66
 
 SR 172.056.1
 Fassung gemäss Ziff. I der V vom 26. Okt. 2011, in Kraft seit 1. Jan. 2012
@@ -1208,12 +1190,18 @@ Fassung gemäss Ziff. I der V vom 6. Nov. 2013, in Kraft seit 1. Jan. 2014
 
 Landwirtschaftliche Produktion
 
-2 Für die Kontingentsperiode 2015 gilt für die Zuteilung nach Artikel 24 der Zeit-
-
-raum vom 1. Januar bis zum 30. Juni 2014 als Bemessungsperiode. Für die Zuteilung werden geschlachtete Tiere angerechnet, wenn der Schlachtbetrieb bei der
+2 Für die Kontingentsperiode 2015 gilt für die Zuteilung nach Artikel 24 der Zeitraum vom 1. Januar bis zum 30. Juni 2014 als Bemessungsperiode. Für die Zuteilung werden geschlachtete Tiere angerechnet, wenn der Schlachtbetrieb bei der
 Meldung der Schlachtung in der Tierverkehrsdatenbank seine eigene oder die TVDNummer des Abtretungsempfängers oder der Abtretungsempfängerin nach Artikel 24 Absatz 3 angegeben hat.
-Art. 31–3565
-Art. 35a66
+
+Art. 31–3567
+Art. 35a68
+Art. 35b69
+
+Übergangsbestimmung zur Änderung vom 1. April 2020
+
+Zahlungsfristen nach Artikel 19, die vor Inkrafttreten der Änderung vom 1. April
+2020 zu laufen begonnen haben, verlängern sich um 60 Tage ab Ausstelldatum der
+Verfügung.
 Art. 36
 
 Inkrafttreten
@@ -1224,8 +1212,9 @@ Kraft.
 2 Artikel 7 Absatz 2 tritt am 1. Juli 2004 in Kraft.
 3 Artikel 8, 9 und 17 Absatz 3 treten am 1. Januar 2007 in Kraft.
 
-65
-66
+67
+68
+69
 
 18
 
@@ -1233,13 +1222,15 @@ Aufgehoben durch Ziff. IV 72 der V vom 22. Aug. 2007 zur formellen Bereinigung d
 Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 Eingefügt durch Ziff. I der V vom 9. Juni 2006 (AS 2006 2539). Aufgehoben durch Ziff. I
 der V vom 26. Okt. 2011, mit Wirkung seit 1. Jan. 2012 (AS 2011 5447).
+Eingefügt durch Ziff. I 2 der COVID-19-Verordnung Landwirtschaft vom 1. April 2020,
+in Kraft vom 2. April 2020 bis zum 1. Okt. 2020 (AS 2020 1141).
 
 Schlachtviehverordnung
 
 916.341
-Anhang67
+Anhang70
 
-67
+70
 
 Aufgehoben durch Ziff. I der V vom 26. Okt. 2011, mit Wirkung seit 1. Jan. 2012
 (AS 2011 5447).
