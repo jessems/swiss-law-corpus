@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "935.701"
 title: "Reglement betreffend die Verwendung des von der Loterie de la Suisse romande zur Verfügung gestellten Fonds, um den Betroffenen von nicht versicherbaren Schäden, hervorgerufen durch die Naturgewalten, eine Hilfe zu gewähren"
 lang: "fr"
-version: "2018-01-24"
-source: "https://lex.vs.ch/api/fr/texts_of_law/935.701/versions/2405/show_as_json"
+version: "2020-04-03"
+source: "https://lex.vs.ch/api/fr/texts_of_law/935.701/versions/2637/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19100"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Règlement<br>concernant l'utilisation des fonds mis à disposition par la Loterie de la Suisse romande en vue de venir en aide aux victimes de dommages non assurables causés par les forces de la nature
 
-du 23.07.1980 (état 24.01.2018)
+du 23.07.1980 (état 03.04.2020)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -43,12 +43,14 @@ dispose:
 
 <sup>1</sup> Lors de dégâts catastrophiques ou particulièrement importants provoqués par les forces naturelles (avalanches, séismes, inondations, glissements de terrains, etc.), le Conseil d'Etat peut décider de cas en cas de l'octroi d'une aide extraordinaire indépendamment de celle qui peut être accordée par le Fonds suisse de secours et celle qui peut être allouée aux termes de l'article 2 du présent règlement. \*
 
-<sup>2</sup> Les fonds nécessaires à cet effet seront prélevés sur la réserve (secours pour dommages non assurables: art. 69 de la loi du sur l'utilisation des forces hydrauliques) qui figure au bilan du compte d'Etat, ou subsidiairement sur le fonds prévu à l'article premier du présent règlement. \*
+<sup>2</sup> Les fonds nécessaires à cet effet seront prélevés sur le fonds prévu à l'article premier du présent règlement. \*
 
 <sup>3</sup> Lorsque l'aide extraordinaire est financée par ce fonds prévu à l'article premier, sont applicables les conditions et modalités complémentaires suivantes: \*
 
 - a) \* l'aide est limitée, par victime, au montant maximum de 150'000 francs;
 - b) compte tenu de l'ensemble des aides, la victime doit supporter elle-même au moins le dix pour cent du dommage.
+
+<sup>4</sup> Dans des circonstances exceptionnelles, le Conseil d'Etat peut attribuer un montant supérieur jusqu'à un million de francs. \*
 
 ###### Art. 4
 
@@ -72,6 +74,8 @@ RCV RO/AGS 1980 f 279 | d 286
 | 08.03.2006 | 28.04.2006 | Art. 3 al. 3 | introduit | BO/Abl. 17/2006 |
 | 08.03.2006 | 28.04.2006 | Art. 4 al. 1 | modifié | BO/Abl. 17/2006 |
 | 31.01.2018 | 24.01.2018 | Art. 3 al. 3, a) | modifié | BO/Abl. 6/2018 |
+| 18.03.2020 | 03.04.2020 | Art. 3 al. 2 | modifié | RO/AGS 2020-034 |
+| 18.03.2020 | 03.04.2020 | Art. 3 al. 4 | introduit | RO/AGS 2020-034 |
 
 # Tableau des modifications par disposition
 
@@ -80,6 +84,8 @@ RCV RO/AGS 1980 f 279 | d 286
 | Acte législatif | 23.07.1980 | 01.01.1980 | première version | RO/AGS 1980 f 279 \| d 286 |
 | Art. 3 al. 1 | 08.03.2006 | 28.04.2006 | modifié | BO/Abl. 17/2006 |
 | Art. 3 al. 2 | 08.03.2006 | 28.04.2006 | modifié | BO/Abl. 17/2006 |
+| Art. 3 al. 2 | 18.03.2020 | 03.04.2020 | modifié | RO/AGS 2020-034 |
 | Art. 3 al. 3 | 08.03.2006 | 28.04.2006 | introduit | BO/Abl. 17/2006 |
 | Art. 3 al. 3, a) | 31.01.2018 | 24.01.2018 | modifié | BO/Abl. 6/2018 |
+| Art. 3 al. 4 | 18.03.2020 | 03.04.2020 | introduit | RO/AGS 2020-034 |
 | Art. 4 al. 1 | 08.03.2006 | 28.04.2006 | modifié | BO/Abl. 17/2006 |
