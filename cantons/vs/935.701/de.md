@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "935.701"
 title: "Reglement betreffend die Verwendung des von der Loterie de la Suisse romande zur Verfügung gestellten Fonds, um den Betroffenen von nicht versicherbaren Schäden, hervorgerufen durch die Naturgewalten, eine Hilfe zu gewähren"
 lang: "de"
-version: "2018-01-24"
-source: "https://www.lexfind.ch/tolv/97062/de"
+version: "2020-04-03"
+source: "https://www.lexfind.ch/tolv/185691/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19100"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ gestellten Fonds, um den Betroffenen von
 nicht versicherbaren Schäden, hervorgerufen
 durch die Naturgewalten, eine Hilfe zu
 gewähren
-vom 23.07.1980 (Stand 24.01.2018)
+vom 23.07.1980 (Stand 03.04.2020)
 
 Der Staatsrat des Kantons Wallis
 eingesehen das Postulat vom 7. Februar 1979, hinterlegt von Herrn Grossrat Albin Weger und Konsorten, betreffend die Schaffung eines kantonalen
@@ -64,10 +64,8 @@ der durch den Schweizerischen Hilfsfonds und der gemäss Artikel 2 dieses
 Reglements ausgerichteten Beträge. *
 1
 
-Die zu diesem Zweck notwendigen Gelder werden der Reserve, die in der
-Bilanz der Staatsrechnung aufgeführt ist (Hilfe für nicht versicherbare Schäden: Art. 69 des Gesetzes über die Nutzbarmachung der Wasserkräfte),
-oder subsidiär dem in Artikel 1 dieses Reglements vorgesehenen Fonds
-entnommen. *
+Die zu diesem Zweck notwendigen Gelder werden aus dem in Artikel 1
+dieses Reglements vorgesehenen Fonds entnommen. *
 2
 
 Wird die ausserordentliche Hilfe über den in Artikel 1 vorgesehenen Fonds
@@ -78,6 +76,8 @@ anwendbar: *
 a) * die Hilfe ist pro Geschädigten im Maximum auf 150'000 Franken begrenzt;
 b)
 iIn Berücksichtigung der Gesamtheit aller Hilfen muss der Geschädigte mindestens zehn Prozent des Schadens selber tragen.
+In Ausnahmefällen kann der Staatsrat einen Betrag von bis zu einer Million Franken bewilligen. *
+4
 
 2
 
@@ -121,24 +121,32 @@ Erstfassung
 08.03.2006
 08.03.2006
 31.01.2018
+18.03.2020
+18.03.2020
 
 28.04.2006
 28.04.2006
 28.04.2006
 28.04.2006
 24.01.2018
+03.04.2020
+03.04.2020
 
 Art. 3 Abs. 1
 Art. 3 Abs. 2
 Art. 3 Abs. 3
 Art. 4 Abs. 1
 Art. 3 Abs. 3, a)
+Art. 3 Abs. 2
+Art. 3 Abs. 4
 
 geändert
 geändert
 eingefügt
 geändert
 geändert
+geändert
+eingefügt
 
 4
 
@@ -150,6 +158,8 @@ BO/Abl. 17/2006
 BO/Abl. 17/2006
 BO/Abl. 17/2006
 BO/Abl. 6/2018
+RO/AGS 2020-034
+RO/AGS 2020-034
 
 935.701
 
@@ -168,26 +178,34 @@ Erstfassung
 
 Art. 3 Abs. 1
 Art. 3 Abs. 2
+Art. 3 Abs. 2
 Art. 3 Abs. 3
 Art. 3 Abs. 3, a)
+Art. 3 Abs. 4
 Art. 4 Abs. 1
 
 08.03.2006
 08.03.2006
+18.03.2020
 08.03.2006
 31.01.2018
+18.03.2020
 08.03.2006
 
 28.04.2006
 28.04.2006
+03.04.2020
 28.04.2006
 24.01.2018
+03.04.2020
 28.04.2006
 
+geändert
 geändert
 geändert
 eingefügt
 geändert
+eingefügt
 geändert
 
 Quelle Publikation
@@ -195,8 +213,10 @@ RO/AGS 1980 f 279 | d
 286
 BO/Abl. 17/2006
 BO/Abl. 17/2006
+RO/AGS 2020-034
 BO/Abl. 17/2006
 BO/Abl. 6/2018
+RO/AGS 2020-034
 BO/Abl. 17/2006
 
 5

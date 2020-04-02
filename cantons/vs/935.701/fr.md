@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "935.701"
 title: "Reglement betreffend die Verwendung des von der Loterie de la Suisse romande zur Verfügung gestellten Fonds, um den Betroffenen von nicht versicherbaren Schäden, hervorgerufen durch die Naturgewalten, eine Hilfe zu gewähren"
 lang: "fr"
-version: "2018-01-24"
-source: "https://www.lexfind.ch/tolv/97062/fr"
+version: "2020-04-03"
+source: "https://www.lexfind.ch/tolv/185691/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19100"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ disposition par la Loterie de la Suisse
 romande en vue de venir en aide aux victimes
 de dommages non assurables causés par les
 forces de la nature
-du 23.07.1980 (état 24.01.2018)
+du 23.07.1980 (état 03.04.2020)
 
 Le Conseil d'Etat du canton du Valais
 vu le postulat du 7 février 1979 déposé par le député Albin Weger et
@@ -63,9 +63,7 @@ aide extraordinaire indépendamment de celle qui peut être accordée par le
 Fonds suisse de secours et celle qui peut être allouée aux termes de l'article 2 du présent règlement. *
 1
 
-Les fonds nécessaires à cet effet seront prélevés sur la réserve (secours
-pour dommages non assurables: art. 69 de la loi du sur l'utilisation des
-forces hydrauliques) qui figure au bilan du compte d'Etat, ou subsidiairement sur le fonds prévu à l'article premier du présent règlement. *
+Les fonds nécessaires à cet effet seront prélevés sur le fonds prévu à l'article premier du présent règlement. *
 2
 
 Lorsque l'aide extraordinaire est financée par ce fonds prévu à l'article
@@ -76,6 +74,10 @@ a) * l'aide est limitée, par victime, au montant maximum de 150'000
 francs;
 b)
 compte tenu de l'ensemble des aides, la victime doit supporter ellemême au moins le dix pour cent du dommage.
+Dans des circonstances exceptionnelles, le Conseil d'Etat peut attribuer
+un montant supérieur jusqu'à un million de francs. *
+4
+
 Art. 4
 Lorsqu'un événement dommageable concerne une pluralité de victimes, le
 Conseil d'Etat peut décider l'octroi d'un montant global, et désigner une
@@ -119,18 +121,24 @@ Acte législatif
 08.03.2006
 08.03.2006
 31.01.2018
+18.03.2020
+18.03.2020
 
 28.04.2006
 28.04.2006
 28.04.2006
 28.04.2006
 24.01.2018
+03.04.2020
+03.04.2020
 
 Art. 3 al. 1
 Art. 3 al. 2
 Art. 3 al. 3
 Art. 4 al. 1
 Art. 3 al. 3, a)
+Art. 3 al. 2
+Art. 3 al. 4
 
 première
 version
@@ -139,6 +147,8 @@ modifié
 introduit
 modifié
 modifié
+modifié
+introduit
 
 RO/AGS 1980 f 279 | d
 286
@@ -147,6 +157,8 @@ BO/Abl. 17/2006
 BO/Abl. 17/2006
 BO/Abl. 17/2006
 BO/Abl. 6/2018
+RO/AGS 2020-034
+RO/AGS 2020-034
 
 4
 
@@ -167,20 +179,26 @@ vigueur
 
 Art. 3 al. 1
 Art. 3 al. 2
+Art. 3 al. 2
 Art. 3 al. 3
 Art. 3 al. 3, a)
+Art. 3 al. 4
 Art. 4 al. 1
 
 08.03.2006
 08.03.2006
+18.03.2020
 08.03.2006
 31.01.2018
+18.03.2020
 08.03.2006
 
 28.04.2006
 28.04.2006
+03.04.2020
 28.04.2006
 24.01.2018
+03.04.2020
 28.04.2006
 
 Modification
@@ -191,16 +209,20 @@ première
 version
 modifié
 modifié
+modifié
 introduit
 modifié
+introduit
 modifié
 
 RO/AGS 1980 f 279 | d
 286
 BO/Abl. 17/2006
 BO/Abl. 17/2006
+RO/AGS 2020-034
 BO/Abl. 17/2006
 BO/Abl. 6/2018
+RO/AGS 2020-034
 BO/Abl. 17/2006
 
 5
