@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "932.11"
 title: "Verordnung über die Jagd und den Schutz wildlebender Säugetiere und Vögel"
 lang: "de"
-version: "2017-02-25"
-source: "https://www.lexfind.ch/tolv/108148/de"
+version: "2020-04-04"
+source: "https://www.lexfind.ch/tolv/185715/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20409"
 format: "pdf"
 ---
@@ -17,493 +17,404 @@ Verordnung
 über die Jagd und den Schutz wildlebender Säugetiere und
 Vögel
 (Jagdverordnung)
-Vom 21. Mai 1991 (Stand 25. Februar 2017)
+Vom 15. Januar 2019 (Stand 4. April 2020)
 
 Der Regierungsrat des Kantons Zug,
 in Vollziehung des Gesetzes über die Jagd und den Schutz wildlebender
-Säugetiere und Vögel (Jagdgesetz) vom 25. Oktober 1990 1) sowie gestützt
-auf Art. 25 Abs. 1 des Bundesgesetzes über die Jagd und den Schutz wildle­
-bender Säugetiere und Vögel (JSG) vom 20. Juni 19862) und gestützt auf
-§ 47 Bst. d der Kantonsverfassung3),
+Säugetiere und Vögel (Jagdgesetz) vom 25. Oktober 19901) sowie gestützt
+auf Art. 25 Abs. 1 des Bundesgesetzes über die Jagd und den Schutz wildlebender Säugetiere und Vögel (JSG) vom 20. Juni 19862) und gestützt auf
+§ 47 Abs. 1 Bst. d der Kantonsverfassung3),
 beschliesst:
 
 1. Jagdberechtigung
 § 1
-Jagdpatent
+Jagdpatente
 1
 Das Jagdpatent wird für folgende Jagden erteilt:
-a) Hirschjagd, für die Jagd auf Rot­ und Damwild;
-b) Niederwildjagd, für die Jagd auf alle jagdbaren Wildarten, ausgenom­
-men Rot­ und Damwild;
-c) Winterjagd auf Wasserwild, für die Jagd auf alle jagdbaren Wasservö­
-gel;
-d) Winterjagd auf Haarraubwild, für die Jagd auf Fuchs, Dachs, Marder,
-Wildschwein und Waschbär.
-
+a) Hirsch-/Hochwildjagd, insbesondere für die Jagd auf Rotwild,
+Schwarzwild und Gamswild;
+b) Niederwildjagd, für die Jagd auf alle jagdbaren Wildarten ausgenommen die Hochwildarten Rothirsch und Gämse.
+§ 2
+Jagdbare Arten
+1
+Jagdbar sind grundsätzlich alle nach § 12 Jagdgesetz 4) genannten Arten.
+Die Direktion des Innern kann die Liste der jagdbaren Arten im Rahmen des
+Bundesgesetzes erweitern oder einschränken. Sie regelt den Schutz der
+Mutter- und Jungtiere.
 1)
 2)
 3)
+4)
 
-GS 23, 813
+BGS 932.1
 SR 922.0
 BGS 111.1
+BGS 932.1
 
-GS 23, 825
+GS 2020/011
 
 1
 
 932.11
-§ 2
+§ 3
+Jagdzeiten
+1
+Die Direktion des Innern kann die Jagdzeiten zur Regulierung von örtlichen Überbeständen im Rahmen des Bundesrechts über die Jagdzeiten gemäss § 13 Abs. 1 Jagdgesetz 932.1 hinaus in den Jagdbetriebsvorschriften
+verlängern.
+§ 4
 Gesuch um Patenterteilung
 1
-Wer sich um ein Jagdpatent bewirbt, hat beim Amt für Wald und Wild fol­
-gende Unterlagen einzureichen: *
+Wer sich um ein Jagdpatent bewirbt, hat beim Amt für Wald und Wild folgende Unterlagen einzureichen:
 a) Patentgesuch;
-b) Jagdpass oder Prüfungsausweis;
-c) * Versicherungsnachweis;
-d) * Treffsicherheitsnachweis.
+b) Jagdpass oder Prüfungsausweis, bei im Ausland abgelegter Jagdprüfung zusätzlich Kopien der Zuger Gastkarte – fünf Jagdtage im Jahr –
+während zwei aufeinander folgenden Jahren;
+c) Versicherungsnachweis;
+d) Treffsicherheitsnachweis.
 2
-Das Amt für Wald und Wild kann weitere sachdienliche Unterlagen ein­
-fordern, wie insbesondere Handlungsfähigkeitszeugnis, Wohnsitzbescheini­
-gung, Arztzeugnis oder Strafregisterauszug. *
-§ 2bis *
+Das Amt für Wald und Wild kann weitere sachdienliche Unterlagen einfordern, wie insbesondere Handlungsfähigkeitszeugnis, Wohnsitzbescheinigung, Arztzeugnis oder Strafregisterauszug.
+3
+Jagdberechtigt sind ausschliesslich Personen mit im Kanton Zug anerkannter Jagdprüfung. Ein Patent für die Hirsch-/Hochwildjagd bzw. Niederwildjagd erhalten nur Personen, die:
+a) zum Zeitpunkt der Gesuchstellung bereits mindestens 3 Monate im
+Kanton Zug wohnhaft sind; oder
+b) das Patent für die Niederwildjagd in den letzten zehn Jahren mindestens fünfmal gelöst haben; oder
+c) den Zuger Jagdlehrgang in den letzten 10 Jahren erfolgreich abgeschlossen haben.
+§ 5
 Anerkennung von Jagdprüfungen
 1
 Für die Erteilung eines Jagdpatents anerkannt werden grundsätzlich alle in
-der Schweiz bestandenen kantonalen Jagdprüfungen. Eine im Ausland be­
-standene Jagdprüfung wird anerkannt, wenn die abgelegte Prüfung inhalt­
-lich und im Umfang der Zuger Jagdausbildung und ­prüfung gleichwertig
-ist und ein Kenntnisnachweis über die Zuger Jagd erfolgreich abgelegt wur­
-de. Die Dokumentation der Gleichwertigkeit obliegt der gesuchstellenden
-Person. *
+der Schweiz bestandenen kantonalen Jagdprüfungen. Eine im Ausland bestandene Jagdprüfung kann anerkannt werden, wenn die betroffene Person
+den Kenntnisnachweis erfolgreich bestanden sowie während zwei aufeinander folgenden Jahren als Gast mit Gastkarte – fünf Jagdtage im Jahr – an der
+Zuger Jagd teilgenommen hat und die ausländische Prüfung der Schweizerischen gleichwertig ist. Der Nachweis obliegt der gesuchstellenden Person.
+
 2
-Für die Erteilung einer Gastkarte mit Waffe anerkannt werden alle im In­
-und Ausland bestandenen Jagdprüfungen. Teilnehmerinnen und Teilnehmer
-am Zuger Jagdlehrgang mit bestandener Schiessprüfung sind während ihrer
-Lehrgangsausbildung ebenfalls berechtigt, Gastkarten mit der Waffe zu lö­
-sen. *
+
+932.11
+2
+
+Für die Erteilung einer Gastkarte mit Waffe werden alle im In- und Ausland bestandenen Jagdprüfungen anerkannt. Teilnehmerinnen und Teilnehmer am Zuger Jagdlehrgang mit bestandener Schiessprüfung sind während
+ihrer Lehrgangsausbildung ebenfalls berechtigt, Gastkarten mit Waffe zu lösen.
 3
-Die Gültigkeit einer anerkannten Jagdprüfung verfällt, wenn kein Nach­
-weis erbracht werden kann, dass die gesuchstellende Person innerhalb den
-vergangenen zehn Jahren die Jagd aktiv ausgeübt hat.
+Die Gültigkeit einer anerkannten Jagdprüfung verfällt, wenn kein Nachweis erbracht werden kann, dass die gesuchstellende Person innerhalb der
+vergangenen zehn Jahre die Jagd aktiv ausgeübt hat.
 4
 Erfüllt eine von der gesuchstellenden Person bestandene Jagdprüfung die
 Anforderungen nach Abs. 1 nicht vollumfänglich, so können die fehlenden
 Teile ergänzt werden. Das Amt für Wald und Wild legt Art und Umfang der
 Ergänzung im Einzelfall und unter Berücksichtigung der nach der Prüfung
-erworbenen Jagdpraxis fest. *
-§ 3
-Dokumentierung
+erworbenen Jagdpraxis fest.
+§ 6
+Gastkarte mit und ohne Waffe für die Niederwildjagd
 1
-Jeder Jäger muss im Zeitpunkt der Patenterteilung im Besitze der folgen­
-den Unterlagen sein:
-a) Jagdgesetzgebung des Bundes;
-b) Jagdgesetzgebung des Kantons;
-c) Jagdgebietskarte.
+Wer das 14. Altersjahr vollendet hat, kann bei der Direktion des Innern
+eine Gastkarte für die aktive Teilnahme, namentlich das Treiben, an der Niederwildjagd beantragen.
 2
-
-932.11
-2
-
-Das Amt für Wald und Wild kann den Patentinhabern weitere sachdienli­
-che Unterlagen abgeben. *
-§ 4
-Gastkarte mit und ohne Waffe
-1
-Wer das 14. Altersjahr vollendet hat, kann beim Amt für Wald und Wild
-eine Gastkarte beantragen. *
-2
-Die Gastkarte berechtigt den Inhaber zur Ausübung der Jagd an einem
-vorbestimmten Tag unter Aufsicht eines Patentinhabers. Personen ohne an­
-erkannte Jagdprüfung können eine Gastkarte ohne Waffe lösen. *
+Die Gastkarte berechtigt die Inhaberin oder den Inhaber zur Ausübung der
+Niederwildjagd an einem vorbestimmten Tag unter Aufsicht einer Patentinhaberin oder eines Patentinhabers. Personen ohne anerkannte Jagdprüfung
+können eine Gastkarte ohne Waffe lösen.
 3
-Der Gastkarteninhaber erhält kein eigenes Abschusskontingent.
+Die Gastkarteninhaberin oder der Gastkarteninhaber erhält kein eigenes
+Abschusskontingent.
 4
-Pro Patentinhaber oder Patentinhaberin darf sich pro Jagdtag höchstens
-eine Person mittels Gastkarte an der Jagd beteiligen. *
-5
-Für die Hirschjagd können keine Gastkarten gelöst werden. *
-§ 5
+Pro Patentinhaberin oder Patentinhaber darf sich pro Jagdtag höchstens
+eine Person mittels Gastkarte an der Jagd beteiligen.
+§ 7
 Sonderbewilligungen
 1
-Für ausserordentliche Hege­ und Reduktionsabschüsse, für Sonderfänge
-mit Lebendfallen oder für die Beizjagd (Falknerei) kann das Amt für Wald
-und Wild nach Massgabe der eidgenössischen und kantonalen Vorschriften
-Sonderbewilligungen erteilen. *
+Für ausserordentliche Hege- und Reduktionsabschüsse, insbesondere für
+die Jagd auf Schwarzwild und Haarraubwild, für eine allfällige Nachjagd
+zur Erreichung der Abschussziele, für Sonderfänge mit Lebendfallen oder
+für die Beizjagd (Falknerei), kann die Direktion des Innern nach Massgabe
+der eidgenössischen und kantonalen Vorschriften Sonderbewilligungen auch
+ausserhalb der Jagdzeiten erteilen.
 2
 Sonderbewilligungen dürfen nur an Personen erteilt werden, welche die
-Voraussetzungen für den Erwerb eines Jagdpatents und die fachlichen Qua­
-lifikationen für die anzuwenden den Jagdmethoden erfüllen. *
-§ 6
+Voraussetzungen für den Erwerb eines Jagdpatents gemäss § 4 dieser Verordnung erfüllen.
+
+3
+
+932.11
+§ 8
 Gebühren
 1
 Für die Jagdausübung werden folgende Gebühren erhoben:
-a) * Hirschjagd: Fr. 160.– zuzüglich Fr. 3.– je kg Gewicht (gewogen mit
-Haupt, Geweih, aufgebrochen)
-b) * Niederwildjagd: Fr. 160.– zuzüglich Fr. 150.– je Berechtigung zum
-Abschuss eines Rehwildes
-c) Winterjagd auf Wasserwild: Fr. 80.–
-d) * Winterjagd auf Haarraubwild: Fr. 60.–
-e) * Gastkarten mit Waffe: Fr. 40.– / Folgekarte Fr. 30.–
-f) * Gastkarten ohne Waffe: Fr. 20.–
-g) * Saisonkarte ohne Waffe: Fr. 40.– pro Patentart
-2
-Die Gebühren für Jagdpatente für ausserordentliche Hege­ und Redukti­
-onsabschüsse betragen maximal Fr. 50.– *
-3
-Die Gebühren nach Abs. 1 und 2 werden jährlich an die Teuerung ange­
-passt. *
-3
-
-932.11
-§ 7
+a) Hirsch-/Hochwildjagd: Fr. 160.– zuzüglich Fr. 3.– je kg Gewicht
+(gewogen mit Haupt, Geweih, aufgebrochen);
+b) Niederwildjagd: Fr. 200.– zuzüglich Fr. 150.– je Berechtigung zum
+Abschuss eines Rehwilds;
+c) Gastkarten mit Waffe: Fr. 40.– / Folgekarte Fr. 30.– / Folgekarte im
+online-Bezug kostenlos;
+d) Gastkarten ohne Waffe: Fr. 20.– / im online-Bezug kostenlos;
+e) Saisonkarte ohne Waffe: Fr. 40.– / im online-Bezug kostenlos;
+f)
+Saisonkarte mit Waffe für Teilnehmerinnen und Teilnehmer des Jagdlehrgangs: Fr. 100.–;
+§ 9
 Rückerstattung
 1
 Wer sein Jagdpatent vor Eröffnung der Jagd freiwillig der Ausgabestelle
 zurückgibt, hat Anspruch auf Rückerstattung der Gebühren.
 
 2. Jagdausübung
-§ 8
+§ 10
 Örtliche Einschränkungen
 1
 In folgenden Gebieten ist die Jagd verboten:
 a) in den Schongebieten (§ 25);
-b) * innerhalb der in der Jagdgebietskarte verzeichneten Siedlunsgebiete
+b) innerhalb der in der Jagdgebietskarte verzeichneten Siedlunsgebiete
 sowie im vorgelagerten Seegebiet von 200 m;
 c) in bewohnten Gebäuden sowie in deren Umkreis von 100 m, sofern
 nicht eine Bewilligung des Berechtigten vorliegt;
 d) im Umkreis von 100 m um Kirchen und Friedhöfe;
-e) innerhalb eingefriedeter Anlagen sowie in Baumschulen, Park­ und
-Gartenanlagen, sofern nicht eine Bewilligung des Berechtigten vor­
-liegt.
+e) innerhalb eingefriedeter Anlagen sowie in Baumschulen, Park- und
+Gartenanlagen, sofern nicht eine Bewilligung des Berechtigten vorliegt.
 2
-…*
-§ 9
-Zeitliche Einschränkungen
+Die Ausdehnung der Siedlungs- und Schongebiete, die Standorte der Jagdparkplätze sowie weitere georeferenzierte Rahmenbedingungen werden in
+der Jagdgebietskarte oder Ausschnitten der Jagdgebietskarte jährlich nachgeführt und publiziert.
+§ 11
+Tageszeitliche Einschränkungen
 1
 Die Jagd darf an Jagdtagen zwischen dem Beginn der Morgendämmerung
-und dem Ende der Abenddämmerung ausgeübt werden. *
+und dem Ende der Abenddämmerung ausgeübt werden.
+4
+
+932.11
 2
-In der Nacht ist die Jagd nur mit einer Ausnahmebewilligung der Direkti­
-on des Innern zulässig. Die Bewilligung kann erteilt werden zur Schadenab­
-wehr sowie aus tierschützerischen oder seuchenpolizeilichen Gründen. *
+
+Die Direktion des Innern kann die tageszeitliche Jagdberechtigung bei den
+ausserordentlichen Hege- und Reduktionsabschüssen auch in die Nachtstunden verlängern. Sie erteilt dafür eine Sonderbewilligung.
 3
 Die Schussabgabe ist verboten, wenn die Sicht nicht ausreicht, um ein Tier
-richtig anzusprechen. *
-§ 10
+richtig anzusprechen, oder die Sicherheit nicht gewährleistet ist.
+§ 12
 Ausnahmen
 1
 Für die Nachsuche, die Abgabe des Fangschusses und die Behändigung
-verendeten Wildes dürfen die zeitlichen und örtlichen Einschränkungen
-überschritten werden. Schongebiete dürfen jedoch mit der Schusswaffe nur
-nach Absprache mit dem Jagdaufsichtsorgan betreten werden. *
-
-4
-
-932.11
-§ 11
+verendeten Wilds dürfen die zeitlichen und örtlichen Einschränkungen überschritten werden. Schongebiete dürfen jedoch mit der Schusswaffe nur nach
+Absprache mit dem Jagdaufsichtsorgan betreten werden.
+§ 13
 Jagdmethoden
 1
 Folgende Jagdmethoden sind zulässig:
-a) Für die Hirschjagd: die Pirsch und der Ansitz bzw. Anstand als Ein­
-zeljagden ohne Hund sowie die Drückjagd als Gruppenjagd ohne
-Hund;
-b) * für die Niederwildjagd: die Pirsch, der Ansitz bzw. Anstand und die
-Fallenjagd als Einzeljagden ohne Hund; die Stöberjagd (laute Jagd)
-und die Suchjagd auf offenem Feld als Einzeljagden mit Hund; die
-Drückjagd als Gruppenjagd ohne Hund; die laute Jagd (Stöbern) und
-Brackieren als Gruppenjagd mit Hund sowie die Baujagd als Einzel­
-oder Gruppenjagd;
-c) für die Winterjagd auf Wasserwild: die Pirsch und der Ansitz bzw.
-Anstand;
-d) * für die Winterjagd auf Haarraubwild: die Pirsch, der Ansitz bzw. An­
-stand und die Fallenjagd als Einzeljagden ohne Hund; die Baujagd als
-Einzel­ oder Gruppenjagd sowie die Drückjagd als Gruppenjagd ohne
-Hund.
+a) Für die Hirsch-/Hochwildjagd: Als Einzeljagden Pirsch, Ansitz und
+Anstand sowie als Gruppenjagd die Drückjagd. Hierbei dürfen Hunde
+an der Leine mitgeführt werden, sofern die Jagdbetriebsvorschriften
+nicht andere Regelungen für die Jagd auf Schwarzwild vorsehen.
+b) Für die Niederwildjagd: Pirsch, Ansitz, Anstand, Fallenjagd, Suchjagd
+einschliesslich Buschierjagd, Stöberjagd, Drückjagd, Brackieren und
+Baujagd. Hierbei dürfen Hunde ausschliesslich für die Such-, Buschier-, Stöber-, Brackier- und Baujagd sowie für die Nachsuche und
+das Apportieren eingesetzt werden.
 2
-Die Verwendung akustischer, optischer oder geruchlicher Lockmittel ist
-im Rahmen der bundesrechtlichen Vorschriften zulässig.
-§ 12
+Die Verwendung akustischer, optischer oder geruchlicher Lockmittel ist im
+Rahmen der bundesrechtlichen Vorschriften zulässig.
+§ 14
 Gruppenjagd
 1
-Auf der Niederwildjagd und auf der Winterjagd darf eine gemeinsam ja­
-gende Gruppe höchstens sechs Jäger umfassen. Bis zu zwei Gastkarteninha­
-ber werden nicht mitgezählt. *
+Auf der Niederwildjagd darf eine gemeinsam jagende Gruppe inklusive
+Gäste maximal acht Personen umfassen.
 2
-Für die Drückjagd auf Hirsche kann die maximale Gruppengrösse nach
-Massgabe der ausgegebenen Patente und des Jagdgebiets durch die Direkti­
-on des Innern beschränkt werden. *
-3
-Die Direktion des Innern kann bei Bedarf die Übertragung von Abschuss­
-kontingenten einschränken.
-§ 13
-Munition, Schusswaffen und Schussdistanzen *
-1
-Für die Hochwildjagd und die Jagd auf Schwarzwild dürfen nur Deforma­
-tions­ und/oder Teilzerlegungsgeschosse im Mindestkaliber von 7 mm ver­
-wendet werden. Die Jagdkugelpatronen müssen bei einer Distanz von
-200 m eine minimale Auftreffenergie von 2000 J aufweisen. Es dürfen auch
-kombinierte Waffen verwendet werden. Bei der Jagd auf Schwarzwild sind
-zusätzlich Flintenlaufgeschosse zugelassen. *
+Auf der Hirsch-/Hochwildjagd kann die maximale Gruppengrösse im Rahmen der Jagdbetriebsvorschriften beschränkt werden.
 
 5
 
 932.11
-1bis
-
-Für die ausserordentlichen Hege­ und Reduktionsabschüsse gemäss § 5
-dieser Verordnung können in der jeweiligen Sonderbewilligung kombinierte
-Waffen zugelassen werden. *
+§ 15
+Munition, Schusswaffen und Schussdistanzen
+1
+Für die Hochwildjagd und die Jagd auf Schwarzwild dürfen nur Deformations- bzw. Teilzerlegungsgeschosse im Mindestkaliber von 7 mm verwendet werden. Die Jagdkugelpatronen müssen bei einer Distanz von 200 m
+eine minimale Auftreffenergie von 2000 J aufweisen. Es dürfen auch kombinierte Waffen verwendet werden. Bei der Jagd auf Schwarzwild sind zusätzlich Flintenlaufgeschosse zugelassen.
 2
+Für die ausserordentlichen Hege- und Reduktionsabschüsse gemäss § 7
+dieser Verordnung können in der jeweiligen Sonderbewilligung kombinierte
+Waffen zugelassen werden.
+3
 Bei den übrigen mit Schusswaffen betriebenen Jagden dürfen nur Flinten
 mit Flintenkaliber 12, 16 oder 20 mit einer Schrotvorladung von mindestens
-28 g verwendet werden. Die verwendeten Schrotdurchmesser sind der be­
-jagten Tierart anzupassen, wobei der maximal erlaubte Schrotdurchmesser
-4,1 mm beträgt. *
-3
-Zur Abgabe des Fangschusses aus naher Distanz dürfen auch Faustfeuer­
-waffen sowie Fangschussgeber verwendet werden. Als Mindestkaliber ist
-Kaliber 0.22 long rifle erforderlich. *
+28 g verwendet werden. Die verwendeten Schrotdurchmesser sind der bejagten Tierart anzupassen, wobei der maximal erlaubte Schrotdurchmesser
+4,1 mm beträgt.
 4
-Die maximal zulässigen Schussdistanzen betragen beim Kugelschuss
-200 m, beim Flintenlaufgeschoss 50 m und beim Schrotschuss 35 m. *
+Zur Abgabe des Fangschusses aus naher Distanz dürfen auch Faustfeuerwaffen sowie Fangschussgeber verwendet werden. Als Mindestkaliber ist
+Kaliber 0.22 long rifle erforderlich.
 5
-…*
-5bis
-Die Direktion des Innern kann zur Erprobung neu entwickelter Waffen
-und Munition, die den Vorschriften in Abs. 1 bis Abs. 4 nicht entsprechen,
-in den Jagdbetriebsvorschriften Praxistests mit Wirkungskontrollen erlau­
-ben. *
-§ 14 *
-
-…
-
-§ 15 *
-
-…
-
+Die maximal zulässigen Schussdistanzen betragen beim Kugelschuss 200
+m, beim Flintenlaufgeschoss 50 m und beim Schrotschuss 35 m.
+6
+Die Direktion des Innern kann zur Erprobung neu entwickelter Waffen und
+Munition, die den Vorschriften in Abs. 1 bis Abs. 5 nicht entsprechen, in den
+Jagdbetriebsvorschriften Praxistests mit Wirkungskontrollen erlauben.
+7
+Die Verwendung von bleihaltiger Kugelmunition ist verboten.
 § 16
 Fallen
 1
-Für die Jagd mit Fallen dürfen nur Kastenfallen verwendet werden.
+Für die Jagd mit Fallen dürfen nur Kastenfallen zum Lebendfang verwendet werden.
 2
-Die Fallen sind mit der Nummer des Jagdpasses zu kennzeichnen und täg­
-lich zu kontrollieren.
+Die Fallen sind mit der Nummer des Jagdpasses zu kennzeichnen und täglich zu kontrollieren.
 3
 Gefangene Tiere sind weidgerecht zu behandeln.
 4
-Die Fallenjagd darf auch innerhalb des Siedlungsgebietes ausgeführt wer­
-den. *
+Die Fallenjagd darf auch innerhalb des Siedlungsgebiets ausgeführt werden.
 § 17
 Jagdhunde
 1
-Folgende Hunde sind zugelassen: *
-a) * Für die Niederwildjagd auf das Haarwild spur­ und/oder fährtenlaute
-Jagdgebrauchshunde;
-b) * für die Nachsuche auf beschossenes Wild erfolgreich geprüfte Hunde
-(Mindeststandard: TKJ 500­m­Übernachtfährte);
+Folgende Hunde sind zugelassen:
+a) Für die Niederwildjagd auf das Haarwild spur- bzw. fährtenlaute Jagdgebrauchshunde;
 6
 
 932.11
-c) * für das Vorstehen, das Apportieren und die Wasserarbeit Jagdge­
-brauchshunde, die eine geeignete Ausbildung absolviert haben; die
-Direktion des Innern bezeichnet die geeigneten Ausbildungen in den
+b)
+
+für die Nachsuche auf beschossenes Wild erfolgreich geprüfte Hunde
+(Mindeststandard: TKJ 500-m-Übernachtfährte);
+c) für das Vorstehen, das Apportieren und die Wasserarbeit Jagdgebrauchshunde, die eine geeignete Ausbildung absolviert haben; die Direktion des Innern bezeichnet die geeigneten Ausbildungen in den
 Jagdbetriebsvorschriften;
-d) * …
-e) * für die Baujagd erfolgreich am Kunstbau ausgebildete Jagdgebrauchs­
-hunde (Mindeststandard: Nachweis der Ausbildung für die Baujagd;
+d) für die Baujagd erfolgreich am Kunstbau ausgebildete Jagdgebrauchshunde (Mindeststandard: Nachweis der Ausbildung für die Baujagd;
 solange in der Schweiz keine geeigneten Ausbildungsmöglichkeiten
 bestehen, entfällt diese Anforderung);
-f) * für die Jagd auf Schwarzwild im Schwarzwildgatter erfolgreich ausge­
-bildete Jagdgebrauchshunde (Mindeststandard: Nachweis der Ausbil­
-dung im Schwarzwildgatter; solange in der Schweiz keine geeignete
+e) für die Jagd auf Schwarzwild im Schwarzwildgatter erfolgreich ausgebildete Jagdgebrauchshunde (Mindeststandard: Nachweis der Ausbildung im Schwarzwildgatter; solange in der Schweiz keine geeignete
 Ausbildungsmöglichkeiten bestehen, entfällt diese Anforderung).
-1bis
-Der Ausbildungsnachweis entfällt für Hunde, die im Zeitpunkt des In­
-krafttretens der neuen Fassung von Abs. 1 älter als fünf volle Jahre sind. Für
-Hunde, die zu diesem Zeitpunkt jünger als fünf volle Jahre sind, ist der Aus­
-bildungsnachweis binnen zweier Jahre nach Inkrafttreten der neuen Fassung
-von Abs. 1 zu erbringen. Für die Baujagd und die Jagd auf Schwarzwild be­
-trägt die Übergangsfrist für den Ausbildungsnachweis zwei Jahre, nachdem
-eine entsprechende Ausbildungsmöglichkeit in der Schweiz besteht. *
 2
-Innerhalb einer Zone von 200 m entlang einer Schongebietsgrenze dürfen
-Jagdhunde nicht von der Leine gelassen werden. Während der Jagd sind
-Jagdhunde vor und nach ihrem jagdlichen Einsatz an der Leine zu führen. *
+Je Patentinhaberin oder Patentinhaber darf höchstens ein Jagdhund eingesetzt werden. Am Bau darf gleichzeitig nur ein Hund zum Einsatz gelangen.
 3
-Je Patentinhaber darf höchstens ein Jagdhund eingesetzt werden. Am Bau
-darf gleichzeitig nur ein Hund zum Einsatz gelangen. *
-4
-Das Amt für Wald und Wild kann Jägern die Bewilligung erteilen, ihre
-Hunde zwecks Anlernung oder Prüfung in den ersten drei Augustwochen im
-Jagdgebiet nach Wild suchen zu lassen. *
-§ 18 *
-
-…
-
-§ 19
+Die Direktion des Innern kann Jägerinnen und Jägern die Bewilligung erteilen, ihre Hunde zwecks Anlernung oder Prüfung in den ersten drei Augustwochen im Jagdgebiet nach Wild suchen zu lassen.
+§ 18
 Jagd auf Wasserwild
 1
-Bei der Jagd auf Wasserwild muss durch die jagdausübende Person sicher­
-gestellt werden, dass das beschossene Wild sicher und möglichst rasch ge­
-borgen werden kann. *
+Bei der Jagd auf Wasserwild muss durch die jagdausübende Person sichergestellt werden, dass das beschossene Wild sicher und möglichst rasch geborgen werden kann.
 2
-Für die Fahrt ins Jagdgebiet dürfen Ruderboote mit Aussenbordmotor be­
-nützt werden. Der Motor ist während der Jagdausübung aufzuklappen.
-
-7
-
-932.11
-§ 20 *
+Für die Fahrt ins Jagdgebiet dürfen Ruderboote mit Aussenbordmotor benützt werden. Der Motor ist während der Jagdausübung aufzuklappen.
+§ 19
 Motorfahrzeuge
 1
-Motorfahrzeuge sind vor Aufnahme der Jagd zu parkieren. *
+Motorfahrzeuge sind vor Aufnahme der Jagd zu parkieren.
 2
-Während der Jagdbarkeit von Hirsch­ und Rehwild gemäss Jagdbetriebs­
-vorschriften hat die Parkierung innerhalb der bezeichneten Siedlungsgebiete
-oder auf den bekannt gegebenen Abstellplätzen zu erfolgen; die Einwilli­
-gung durch Berechtigte bleibt vorbehalten.
-3
-Dabei darf das Motorfahrzeug zwischen 9.00 Uhr und 12.00 Uhr sowie
-zwischen 14.30 Uhr und 17.00 Uhr nicht verwendet werden, um zum
-Zweck der Jagdausübung einen anderen Parkplatz aufzusuchen.
-§ 21
+Motorfahrzeuge und Motorräder dürfen als Transportmittel zur Jagdausübung auf öffentlichen, jedermann zugänglichen Strassen benützt und parkiert werden.
+§ 20
 Schussabgabe und Nachsuche
 1
 Das Wild ist weidgerecht zu erlegen.
 2
-Auf alles beschossene Wild ist eine zeitgerechte und fachgemässe Nachsu­
-che durchzuführen; der Standplatz und die Schussrichtung sind vor dem
-Verlassen des Standes zu markieren. *
+Auf alles beschossene Wild ist eine zeitgerechte und fachgemässe Nachsuche durchzuführen; der Standplatz und die Schussrichtung sind vor dem
+Verlassen des Standes zu markieren.
+7
+
+932.11
 3
-Bei Nachsuchen auf beschossene Säugetiere ist das Resultat der Nachsu­
-che auf eine entsprechende Schussmeldekarte einzutragen. *
-§ 22
-Irrtumsabschüsse
+
+Bei Nachsuchen auf beschossene Säugetiere ist das Resultat der Nachsuche auf eine entsprechende Schussmeldekarte einzutragen.
+§ 21
+Irrtumsabschüsse und Ansprechfehler
 1
-Wer ein nicht jagdbares Wild erlegt, hat dies unverzüglich der Wildhut
-oder der Polizei zu melden.
-§ 23
+Wer ein Tier erlegt, für das sie oder er keine Abschussberechtigung hat,
+meldet dies unverzüglich der Wildhut via Einsatzleitzentrale der Zuger Polizei.
+2
+Handelt es sich um einen in der Praxis nachvollziehbaren Ansprechfehler,
+erfolgt kein Anzeigeverfahren. In Abweichung von den Schadenersatzgebühren dieser Verordnung wird eine dem Fehler angemessene Gebühr eingefordert. Die Höhe der Gebühr und die als Ansprechfehler gewerteten Irrtumsabschüsse sowie die an die Wildhut zu übermittelnden Informationen
+werden in den Jagdbetriebsvorschriften geregelt.
+§ 22
 
 Vorweisung und Rückbehalt von Trophäen und anderen
 tierischen Teilen
 1
-Im Interesse von Untersuchungen über Populationsstruktur, Vitalität, Ge­
-sundheit und Lebensraumqualität kann das Amt für Wald und Wild Teile
+Im Interesse von Untersuchungen über Populationsstruktur, Vitalität, Gesundheit und Lebensraumqualität kann das Amt für Wald und Wild Teile
 von erlegten Wildtieren, wie Gehörne, Gebisse und dergleichen einfordern
-und vorübergehend zurückbehalten. *
-§ 24
+und vorübergehend zurückbehalten.
+§ 23
 Jagdstatistik / Schussmeldung
 1
-Jeder Patentinhaber hat innert zehn Tagen nach Beendigung der Jagd
-dem Amt für Wald und Wild eine korrekt ausgefüllte Abschussstatistik über
-das Resultat der Federwildbejagung abzuliefern. *
+Die Abschusskontrolle erfolgt grundsätzlich in Form einer Selbstdeklaration ohne Vorzeigepflicht durch die Schützin oder den Schützen. In den Jagdbetriebsvorschriften werden jene Arten bezeichnet, für die eine amtliche Abschusskontrolle mit Vorzeigepflicht erfolgt.
 2
-Wer gemahnt werden muss, hat eine Gebühr von Fr. 20.– zu entrichten. *
+Jeder Beschuss eines Säugetieres ist unmittelbar bei Behändigung des Tieres oder beim Erforderlichwerden einer Nachsuche in die entsprechende
+Schussmeldekarte einzutragen und die Karte innerhalb von 24 Stunden dem
+Amt für Wald und Wild zuzusenden.
 3
-Jeder Beschuss eines Säugetieres ist gleichentags mittels vollständig aus­
-gefüllter Schussmeldekarte dem Amt für Wald und Wild zu melden. *
+Die Modalitäten zu Form und Abgabe der Federwildstatistik werden in den
+Jagdbetriebsvorschriften geregelt.
+4
+Wer wegen nicht rechtzeitiger Abgabe gemahnt werden muss, hat eine Gebühr von Fr. 20.– zu entrichten.
 
 8
 
 932.11
 3. Wildschutz
-§ 25
+§ 24
 Schongebiete
 1
 Als Schongebiete werden bezeichnet:
-a) Reussspitz: zwischen Reuss und Lorze, südlich begrenzt durch die
+a) Reussspitz: Zwischen Reuss und Lorze, südlich begrenzt durch die
 Strasse von Maschwanden über die Lorze (Pt. 390), über Pt. 389 und
 weiter bis zur Reuss;
-b) Hammer: südlich der Nationalstrasse 4 bis zum Siedlungsgebiet der
-Gemeinde Cham, zwischen Sinser­ und Knonauerstrasse;
-c) * Zugersee: Westliches Ufer, zwischen Zugersee (200 m östlich der
+b) Hammer: Südlich der Untermühlestrasse bis zum Siedlungsgebiet der
+Gemeinde Cham, zwischen Sinser- und Knonauerstrasse;
+c) Zugersee: Westliches Ufer, zwischen Zugersee (200 m östlich der
 Uferlinie) und der Strasse Fänn–Risch–Zwijeren–Dersbach–Cham,
 nördlich begrenzt durch den Dersbach, südlich begrenzt durch die
-Kantonsgrenze ZG/LU; Nördliches Ufer, zwischen Zugersee (200 m
+Kantonsgrenze ZG/LU; nördliches Ufer, zwischen Zugersee (200 m
 südlich der Uferlinie) und der Bahnlinie Zug–Cham, westlich begrenzt
 durch den Lorzenauslauf, östlich begrenzt durch die Neue Lorze;
-d) Ägerisee: Trombachdelta /Rieter (Hauptsee Oberägeri) Gebiet Hüri­
-bachdelta /Riederen (Unterägeri)
-e) Ägeriried: zwischen Biber und Steinstoss.
+d) Ägerisee: Trombachdelta / Rieter (Hauptsee Oberägeri) Gebiet Hüribachdelta / Riederen (Unterägeri);
+e) Ägeriried: Zwischen Biber und Steinstoss.
 2
-Die Schongebiete sind in der Jagdgebietskarte bezeichnet und im Gelände
-nach Möglichkeit zu markieren.
-§ 26
+Die Schongebiete sind in der Jagdgebietskarte bezeichnet.
+3
+Zur Schonung können im Rahmen der Jagdbetriebsvorschriften einzelne
+Geländeteile als Schongebiete bezeichnet werden.
+§ 25
 Waldabstand von Zäunen
 1
 Wildundurchlässige Zäune und Einfriedungen haben einen Waldabstand
-von mindestens einem Viertel der parallel zum Waldrand gemessenen An­
-stosslänge aufzuweisen.
+von mindestens einem Viertel der parallel zum Waldrand gemessenen Anstosslänge aufzuweisen.
 2
-Die Direktion des Innern kann die Unterschreitung dieses Abstandes be­
-willigen, wenn seine Einhaltung zu einer offensichtlich unzweckmässigen
-Lösung führen oder eine unbillige Härte bedeuten würde. Die Bewilligung
-kann mit Bedingungen und Auflagen verbunden werden. *
+Die Direktion des Innern kann die Unterschreitung dieses Abstands bewilligen, wenn seine Einhaltung zu einer offensichtlich unzweckmässigen Lösung führen oder eine unbillige Härte bedeuten würde. Die Bewilligung
+kann mit Bedingungen und Auflagen verbunden werden.
 3
-Die bau­ und raumplanungsrechtlichen Vorschriften bleiben vorbehalten.
-§ 27 *
-
-…
-
-§ 28
-Schutz der Mutter­ und Jungtiere
+Die bau- und raumplanungsrechtlichen Vorschriften bleiben vorbehalten.
+§ 26
+Schutz vor Störung
 1
-Die Direktion des Innern sorgt mittels entsprechender Festlegung der
-Jagdzeiten sowie durch Abschussbeschränkung für den Schutz der Mutter
-und Jungtiere. *
-2
-Sie kann bei Bedarf weitere Schutzvorkehren treffen.
+Die Störung der Wildtiere ist verboten.
+
 9
 
 932.11
-§ 29
-Schalenwildfütterungen
+§ 27
+Schutz der Mutter- und Jungtiere
 1
-Schalenwildfütterungen dürfen nur in Absprache mit dem Amt für Wald
-und Wild durchgeführt werden; sie sollen artgerecht und massvoll erfol­
-gen. *
-§ 30
+Die Direktion des Innern sorgt mittels entsprechender Festlegung der Jagdzeiten sowie durch Abschussbeschränkung für den Schutz der Mutter- und
+Jungtiere.
+2
+Sie kann bei Bedarf weitere Schutzvorkehrungen treffen.
+§ 28
+Wildtierfütterungen
+1
+Die Fütterung von wildlebenden Säugetieren ist grundsätzlich verboten. In
+begründeten Fällen kann die Direktion des Innern zugunsten des Arten- oder
+Tierschutzes sowie zugunsten der Jagd Ausnahmen bewilligen.
+§ 29
 Halten und Aussetzen von Wildtieren
 1
-Wildlebende einheimische Säugetiere und Vögel dürfen nur mit Bewilli­
-gung des Amtes für Wald und Wild gefangengehalten werden. *
+Wildlebende einheimische Säugetiere und Vögel dürfen nur mit Bewilligung des Amts für Wald und Wild gefangengehalten werden.
 2
-Wildlebende Säugetiere und Vögel dürfen nur mit Bewilligung der Direk­
-tion des Innern ausgesetzt werden. *
-3
-Das Aussetzen von Wildtieren zum blossen Zweck der Bejagung ist verbo­
-ten.
-§ 31
+Wildlebende Säugetiere und Vögel dürfen nur mit Bewilligung der Direktion des Innern ausgesetzt werden.
+§ 30
 Faunenfremde oder schädliche Tiere
 1
 Die Direktion des Innern trifft Massnahmen gegen die Ausbreitung und
-Vermehrung von Tieren, die gemäss Art. 8 der Verordnung zum Bundesge­
-setz über die Jagd und den Schutz wildlebender Säugetiere und Vögel vom
-29. Februar 1988 (Jagdverordnung, JSV)1) nicht ausgesetzt werden dürfen. *
+Vermehrung von Tieren, die gemäss Art. 8 der Verordnung zum Bundesgesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel vom
+29. Februar 1988 (Jagdverordnung, JSV)1) nicht ausgesetzt werden dürfen.
 2
-Haus­ und Zierenten sowie anderes faunenfremdes Wassergeflügel dürfen
-auf öffentlichen Gewässern nicht frei gehalten werden.
+Haus- und Nutztiere sind so zu halten, dass sie nicht unkontrolliert in die
+freie Wildbahn gelangen, dort verwildern und sich ausbreiten können.
 3
-Tiere dieser Arten dürfen im Rahmen der ordentlichen Jagdausübung er­
-legt werden. Sie verfallen dem Staat, können jedoch gegen ein angemesse­
-nes Entgelt erworben werden.
-§ 32
+Faunenfremde Tiere dürfen im Rahmen der ordentlichen Jagdausübung erlegt werden. Sie verfallen dem Staat. Die Direktion des Innern regelt in den
+Jagdbetriebsvorschriften, welche Tierarten als faunenfremd gelten.
+§ 31
 Wildernde Hunde
 1
 Das Jagenlassen von Hunden ausserhalb der ordentlichen Jagdausübung ist
 verboten.
 2
-Ein beim Wildern angetroffener Hund darf nötigenfalls durch die Jagdauf­
-sichtsorgane erlegt werden.
+Ein beim Wildern angetroffener Hund kann durch die Wildhut erlegt werden.
 3
-Der Hundehalter hat dem Kanton den am Wildbestand angerichteten Scha­
-den zu ersetzen.
-§ 33
-Verwilderte Hauskatzen
-1
-Verwilderte Hauskatzen dürfen innerhalb des Waldareals erlegt werden.
-
+Die Hundehalterin oder der Hundehalter hat dem Kanton den am Wildbestand angerichteten Schaden zu ersetzen und die Aufwendungen zu vergüten.
 1)
 
 10
@@ -511,124 +422,120 @@ Verwilderte Hauskatzen dürfen innerhalb des Waldareals erlegt werden.
 SR 922.01
 
 932.11
-4. Wildschaden
-§ 34
-Pflichtjagd
+§ 32
+Verwilderte Hauskatzen
 1
-Jäger können verpflichtet werden, Tiere bestimmter Arten zu bejagen.
-§ 35
+Verwilderte Hauskatzen dürfen während der ordentlichen Jagdausübung
+bei der Niederwildjagd und durch die Wildhut ganzjährig im Wald erlegt
+werden. Als verwildert gelten Hauskatzen, sobald sie im Wald weiter als
+100 m vom Waldrand entfernt sind.
+
+4. Wildschaden
+§ 33
 Selbsthilfe
 1
-Wer durch Dachse, Füchse, Steinmarder, Bisamratten, Sperlinge oder Ra­
-benkrähen Schaden erleidet oder mit Schaden unmittelbar bedroht wird,
-darf diese in seinen Gebäulichkeiten und Anlagen sowie deren näheren Um­
-gebung erlegen.
+Landwirtschaftliche Betriebe, die durch Dachse, Füchse, Steinmarder, Ringeltauben, Türkentauben und verwilderte Haustauben, Saatkrähen und Rabenkrähen Schaden erleiden oder von Schaden unmittelbar bedroht sind,
+dürfen diese Tiere ausserhalb der bundesrechtlichen Schonzeit in ihren Gebäulichkeiten und Anlagen sowie deren näheren Umgebung erlegen.
 2
-Bewirtschafter von Obstkulturen, Beerenpflanzungen, Getreide­ und Saat­
-feldern dürfen Stare, Amseln, Feld­ und Haussperlinge, Rabenkrähen, Els­
-tern, Eichelhäher, Wacholderdrosseln sowie Ringel­, Türken­ und verwil­
-derte Haustauben innerhalb ihrer unmittelbar mit Schaden bedrohten Kultu­
-ren erlegen.
+Die Direktion des Innern kann die Bewilligung erteilen, innerhalb der unmittelbar von Schaden bedrohten landwirtschaftlichen Felder, Pflanzungen
+und Kulturen, Einrichtungen zum Lebendfang von Schwarzwild, Füchsen,
+Dachsen, Steinmardern und Rabenkrähen zu betreiben.
 3
-Selbsthilfemassnahmen gegen Vögel sind nur ausserhalb der Brutzeit zu­
-lässig.
+Die Direktion des Innern kann die Bewilligung erteilen, bei unmittelbar
+von Schaden bedrohten Obstkulturen, Beerenpflanzungen, Getreide- und
+Saatfeldern Saatkrähen, Rabenkrähen, Elstern, Eichelhäher, Ringel- und
+Türkentauben sowie verwilderte Haustauben ausserhalb der bundesrechtlichen Schonzeit erlegen zu dürfen.
 4
-Das Abwehrrecht darf nur mit Zustimmung des Amtes für Wald und Wild
-auf Dritte übertragen werden. Erlegtes Haarraubwild ist dem Amt für Wald
-und Wild innert zwei Tagen zu melden. *
-§ 36
-Hilfsmittel
+Das Abwehrrecht darf nur mit Zustimmung der Direktion des Innern auf
+Jagdberechtigte übertragen werden.
+5
+Erlegtes Haarraubwild ist dem Amt für Wald und Wild innert zwei Tagen
+zu melden.
+6
+Die Direktion des Innern kann die Liste der dem Abwehrrecht unterstellten
+Arten im Rahmen der bundesrechtlichen Vorgaben erweitern.
+§ 34
+Hilfsmittel für die Durchführung von Selbsthilfemassnahmen
 1
-Die Selbsthilfe darf mittels einer zugelassenen Jagdwaffe, einer Flobert
-oder einer Kleinkaliberwaffe ausgeübt werden. Für grösseres Haarraubwild
-ist als Flobert­ oder Kleinkalibermunition solche von mindestens Kaliber 22
-LR zu verwenden.
+Die Selbsthilfe darf nur mittels einer im Kanton Zug zugelassenen Jagdwaffe sowie Kaliber 0.22 long rifle ausgeübt werden.
 2
-In Bauten und Anlagen dürfen Kastenfallen zum Lebendfang sowie Fallen
-für die Bekämpfung von Bisamratten verwendet werden.
-3
-Die Tiere dürfen nicht misshandelt werden.
-§ 37
-Beiträge an Wildschadenverhütungsmassnahmen
-1
-Die Direktion des Innern richtet nach Massgabe der Arbeits­ und Material­
-aufwendungen, des Wildschadenrisikos sowie der Verhältnismässigkeit
-Beiträge an Wildschadenverhütungsmassnahmen aus. *
-2
-Wildschadenverhütungsmassnahmen im Wald sind nur beitragsberechtigt,
-wenn sie vom Amt für Wald und Wild angeordnet worden sind. *
-
+In Bauten und Anlagen dürfen Kastenfallen zum Lebendfang von Füchsen,
+Dachsen und Steinmardern verwendet werden. Falleneinrichtungen zum
+Fang von Schwarzwild, Dachsen oder Rabenkrähen werden im Rahmen der
+Bewilligung der Direktion des Innern gemäss den Anforderungen des Tierschutzes detailliert umschrieben.
 11
 
 932.11
+§ 35
+Beiträge an Wildschadenverhütungsmassnahmen
+1
+Die Direktion des Innern richtet nach Massgabe der Arbeits- und Materialaufwendungen, des Wildschadenrisikos sowie der Verhältnismässigkeit Beiträge an Wildschadenverhütungsmassnahmen aus.
+2
+Wildschadenverhütungsmassnahmen im Wald sind nur beitragsberechtigt,
+wenn sie von der Direktion des Innern angeordnet worden sind.
 3
-
 Beitragsgesuche für Wildschadenverhütungsmassnahmen sind dem Amt
-für Wald und Wild zuhanden der Jahresplanung Waldmanagement im Vor­
-aus einzureichen. *
-§ 38
+für Wald und Wild im Voraus einzureichen.
+§ 36
 Wildschadenvergütung
 1
 Die Höhe der Wildschadenvergütung wird nach den Grundsätzen der
 Sachversicherung berechnet.
 2
-Nicht zu vergütende Bagatellschäden an landwirtschaftlichen Kulturen
-und an Wald sind solche von weniger als Fr. 300.–, an Nutztieren solche
-von weniger als Fr. 100.–. *
-§ 39
+Nicht zu vergütende Bagatellschäden an landwirtschaftlichen Kulturen und
+an Wald sind solche von weniger als Fr. 300.–, an Nutztieren solche von
+weniger als Fr. 100.–.
+3
+Es sind nur Schäden vergütungsberechtigt, die unmittelbar beim Erkennen
+des eingetretenen oder sich abzeichnenden Schadens dem Amt für Wald und
+Wild gemeldet werden, und wo die zumutbaren Abwehrmassnahmen getroffen worden sind.
+4
+Eine Schadenvergütung wird nur ausgerichtet, falls das zu Schaden gekommene Nutztier vorgezeigt oder, falls dies nicht möglich ist, der Schaden
+nachgewiesen wird.
+§ 37
 Verfahren
 1
-Gesuche um Beiträge an Wildschadenverhütungsmassnahmen sowie Wild­
-schadenmeldungen sind zu begründen und mit den sachdienlichen Unterla­
-gen dem Amt für Wald und Wild einzureichen. *
+Die Direktion des Innern entscheidet über Beitragsgesuche betreffend
+Wildschadensvergütungs- und -verhütungsmassnahmen.
 2
+Gesuche um Beiträge an Wildschadenverhütungsmassnahmen sowie Wildschadenmeldungen sind zu begründen und mit den sachdienlichen Unterlagen dem Amt für Wald und Wild einzureichen.
+3
 Das Amt für Wald und Wild führt nötigenfalls einen Augenschein durch
-und kann Sachverständige beiziehen. *
-3
-Das Amt für Wald und Wild stellt der Direktion des Innern Antrag. Gegen
-den Entscheid der Direktion des Innern kann Einsprache erhoben werden.
-Das Verfahren richtet sich nach dem Gesetz über den Rechtsschutz in Ver­
-waltungssachen vom 1. April 19761). *
-
-5. Vollzug und Aufsicht
-§ 40
-Aufgaben der Jagdpolizei
-1
-Die Jagdpolizeiorgane sorgen für die notwendigen Massnahmen zum
-Schutz des Wildes und zur Erhaltung seiner Lebensräume.
-2
-Sie sind verpflichtet, alle Jagdrechtsverletzungen zur Anzeige zu bringen
-und die geeigneten Massnahmen zur Ermittlung des Täters, zur Feststellung
-des Sachverhalts, zur Sicherung der Beweismittel sowie zur Abwehr weite­
-ren Schadens zu ergreifen.
-3
-Wildhüter sind berechtigt, auf ihren Dienstgängen eine Schusswaffe zu
-tragen.
-
-1)
+und kann Sachverständige beiziehen.
 
 12
 
-BGS 162.1
-
 932.11
-§ 41
+5. Vollzug und Aufsicht
+§ 38
+Aufgaben der Jagdpolizei
+1
+Die Jagdpolizeiorgane üben die Aufsicht über die Jagd aus und ergreifen
+die notwendigen Massnahmen zum Schutz des Wilds und zur Erhaltung seiner Lebensräume.
+2
+Sie sind verpflichtet, alle Jagdrechtsverletzungen zur Anzeige zu bringen
+und die geeigneten Massnahmen zur Ermittlung der Täterschaft, zur Feststellung des Sachverhalts, zur Sicherung der Beweismittel sowie zur Abwehr weiteren Schadens zu ergreifen.
+3
+Wildhüter sind berechtigt, auf ihren Dienstgängen eine Schusswaffe zu tragen.
+§ 39
 Auskunftspflicht
 1
-Wer Wild, Wildtrophäen oder Wildbret besitzt, hat den Jagdpolizeiorga­
-nen wahrheitsgetreu Aufschluss über die Herkunft zu erteilen.
+Wer Wild, Wildtrophäen oder Wildbret besitzt, hat den Jagdpolizeiorganen
+wahrheitsgetreu Aufschluss über die Herkunft zu erteilen.
 
 6. Strafbestimmungen und Schadenersatz
-§ 42
+§ 40
 Mitteilung von Strafurteilen
 1
-Dem Amt für Wald und Wild ist von jedem rechtskräftigen Strafurteil
-betreffend Verletzung von Jagdvorschriften eine Urteilskopie zuzustellen. *
-§ 43
+Dem Amt für Wald und Wild ist von jedem rechtskräftigen Strafurteil von
+der Staatsanwaltschaft betreffend Verletzung von Jagdvorschriften eine
+Urteilskopie zuzustellen.
+§ 41
 Schadenersatz
 1
 Der Kanton ist für widerrechtlich erlegte, getötete oder behändigte Tiere
-wie folgt zu entschädigen:
+wie folgt zu entschädigen (insbesondere Irrtumsabschüsse; ausgenommen
+sind Ansprechfehler):
 a) Rotwild:
 1.
 Kronenhirsche: Fr. 1 600.–
@@ -647,9 +554,12 @@ Böcke: Fr. 400.–
 trächtige oder führende Geissen: Fr. 500.–
 3.
 galte Geissen und Schmaltiere: Fr. 300.–
+13
+
+932.11
 4.
 Kitze: Fr. 200.–
-c) Gamswild:
+Gamswild
 1.
 Böcke: Fr. 300.–
 2.
@@ -658,1388 +568,103 @@ trächtige oder führende Geissen: Fr. 500.–
 galte Geissen und Schmaltiere; Fr. 300.–
 4.
 Jährlinge und Kitze: Fr. 200.–
-d) * Wildschweine: Fr. 600.–
-e) * Hasen: Fr. 150.–
-f) * Füchse, Dachse und Steinmarder: Fr. 100.–
-g) * Iltisse: Fr. 300.–
-h) * Baummarder: Fr. 200.–
-i) * Biber: Fr. 1 500.–
-k) * übrige wildlebende Säugetierarten: Fr. 100.– bis Fr. 5 000.–
-l) * Auerwild: Fr. 4 000.–
-m) * übrige wildlebende Vogelarten: Fr. 100.– bis Fr. 2 500.–
-13
-
-932.11
+d) Wildschweine: Fr. 600.–
+e) Hasen: Fr. 150.–
+f)
+Füchse, Dachse und Steinmarder: Fr. 100.–
+g) Iltisse: Fr. 300.–
+h) Baummarder: Fr. 200.–
+i)
+Biber: Fr. 1 500.–
+k) übrige wildlebende Säugetierarten: Fr. 100.– bis Fr. 5 000.–
+l)
+Auerwild: Fr. 4 000.–
+m) übrige wildlebende Vogelarten: Fr. 100.– bis Fr. 2 500.–
 2
+Der Kanton ist für durch Jägerinnen und Jäger widerrechtlich erlegte Tiere, die grundsätzlich jagdbar wären, zu entschädigen (Ansprechfehler). Das
+erlegte Tier muss von der Jägerin oder dem Jäger übernommen werden. Die
+Direktion des Innern regelt in den Jagdbetriebsvorschriften, was als Ansprechfehler gilt sowie die Höhe der Entschädigung.
+3
+Wer ohne Verschulden den Tod eines Tieres verursacht, ist dem Kanton gegenüber nicht schadenersatzpflichtig.
+c)
 
-Wer ohne Verschulden den Tod eines Tieres verursacht, ist dem Kanton
-gegenüber nicht schadenersatzpflichtig.
-
-7. Schlussbestimmungen
-§ 44
+7. Schluss- und Übergangsbestimmungen
+§ 42
 Schlussbestimmungen
 1
-Die Direktion des Innern erlässt alljährlich Jagdbetriebsvorschriften mit
-folgendem Inhalt: *
+Die Direktion des Innern erlässt alljährlich Jagdbetriebsvorschriften. Diese
+haben insbesondere folgenden Inhalt:
 a) Festlegung der Jagdzeiten und der Schontage;
-b) * Bezeichnung des zu bejagenden Wildes nach Gebiet, Anzahl, Alter
-und Geschlecht;
-c) Festlegung des jedem Patentinhaber zustehenden Kontingents;
-d) Regelung von Abschusskontrolle und Meldepflicht;
-e) Festlegung weiterer Massnahmen zur Sicherstellung eines weidmänni­
-schen Jagdbetriebes, unter Berücksichtigung des Tier­ und Umwelt­
-schutzes;
-f)
-Festsetzung der Verwaltungsgebühren;
-g) * Festlegung von allfällig nötigen Zulassungs­ und/oder Patentzahlbe­
-schränkungen.
-§ 45
-Aufhebung bisherigen Rechts
-1
-Mit dem Inkrafttreten dieser Verordnung werden die Vollziehungsverord­
-nung zum Gesetz über Jagd und Vogelschutz vom 25. Juni 19581) sowie die
-Verordnung über die Abschätzung und Vergütung von Wildschäden vom
-1. August 19582) aufgehoben.
-§ 46
-Änderung bisherigen Rechts
-1
-Das Reglement über die Eignungsprüfung für Jäger vom 30. Oktober 1979
-wird wie folgt geändert:3)
-§ 47
-Inkrafttreten
-1
-Diese Verordnung tritt auf den 1. Juni 1991 in Kraft.
-
+b) Einschränkung der nach § 12 Jagdgesetz 1) jagdbaren Arten und Bezeichnung des zu bejagenden Wilds nach Gebiet, Anzahl, Alter und
+Geschlecht;
+c) Festlegung der den Patentinhabenden zustehenden Kontingente;
+d) Regelung von Abschusskontrolle, Melde- und Informationspflicht;
+e) Festlegung weiterer Massnahmen zur Sicherstellung eines weidmännischen Jagdbetriebs, unter Berücksichtigung des Tier- und Umweltschutzes;
 1)
-2)
-3)
 
 14
 
-GS 17, 483
-GS 17, 499
-Die Änderungen sind im Reglement aufgenommen; sie werden hier nicht mehr publiziert
-(vgl. BGS 932.13).
+BGS 932.1
 
 932.11
-Vom Eidg. Departement des Innern genehmigt am 21. August 1991.
+f)
+g)
+h)
+
+Festsetzung der Verwaltungsgebühren und begründeten Ausnahmen
+von der Gebührenordnung nach § 8 dieser Verordnung;
+Festlegung von allfällig nötigen Zulassungs- und/oder Patentzahlbeschränkungen.
+Ansprechfehler und Entschädigung nach § 41 Abs. 2 dieser Verordnung.
+
+§ 43
+Übergangsrecht
+1
+Der gestützt auf § 17 erforderliche Ausbildungsnachweis entfällt für Hunde, die am 25. Februar 2017 älter als fünf volle Jahre sind. Für Hunde, die
+zu diesem Zeitpunkt jünger als fünf volle Jahre sind, ist der Ausbildungsnachweis bis zum 25. Februar 2019 zu erbringen. Für die Baujagd und die
+Jagd auf Schwarzwild beträgt die Übergangsfrist für den Ausbildungsnachweis zwei Jahre, nachdem eine entsprechende Ausbildungsmöglichkeit in
+der Schweiz besteht.
+2
+Für das Verbot von bleihaltiger Kugelmunition gestützt auf § 15 Abs. 7 gilt
+eine Übergangsfrist von drei Jahren.
 
 15
 
 932.11
 
-Änderungstabelle ­ Nach Beschluss
+Änderungstabelle - Nach Beschluss
 Beschluss
-21.05.1991
-07.09.1994
-07.09.1994
-07.09.1994
-07.09.1994
-07.09.1994
-07.09.1994
-07.09.1994
-07.09.1994
-07.09.1994
-07.09.1994
-09.12.1998
-09.12.1998
-09.12.1998
-09.12.1998
-09.12.1998
-09.12.1998
-09.12.1998
-22.12.1998
-22.12.1998
-22.12.1998
-22.12.1998
-22.12.1998
-22.12.1998
-22.12.1998
-22.12.1998
-22.12.1998
-23.02.1999
-23.02.1999
-18.05.2004
-18.05.2004
-18.05.2004
-18.05.2004
-18.05.2004
-18.05.2004
-18.05.2004
+15.01.2019
 
 16
 
 Inkrafttreten
-01.06.1991
-07.09.1994
-07.09.1994
-07.09.1994
-07.09.1994
-07.09.1994
-07.09.1994
-07.09.1994
-07.09.1994
-07.09.1994
-07.09.1994
-01.01.1999
-01.01.1999
-01.01.1999
-01.01.1999
-01.01.1999
-01.01.1999
-01.01.1999
-01.01.1999
-01.01.1999
-01.01.1999
-01.01.1999
-01.01.1999
-01.01.1999
-01.01.1999
-01.01.1999
-01.01.1999
-01.04.1999
-01.04.1999
-10.07.2004
-10.07.2004
-10.07.2004
-10.07.2004
-10.07.2004
-10.07.2004
-10.07.2004
+04.04.2020
 
 Element
 Erlass
-§ 8 Abs. 1, b)
-§ 8 Abs. 2
-§ 9 Abs. 1
-§ 9 Abs. 2
-§ 9 Abs. 3
-§ 12 Abs. 1
-§ 17 Abs. 4
-§ 20 Abs. 1
-§ 25 Abs. 1, c)
-§ 38 Abs. 2
-§ 2 Abs. 1
-§ 30 Abs. 1
-§ 35 Abs. 4
-§ 39 Abs. 1
-§ 39 Abs. 2
-§ 39 Abs. 3
-§ 42 Abs. 1
-§ 9 Abs. 2
-§ 26 Abs. 2
-§ 28 Abs. 1
-§ 29 Abs. 1
-§ 30 Abs. 2
-§ 31 Abs. 1
-§ 37 Abs. 1
-§ 39 Abs. 3
-§ 44 Abs. 1
-§ 27
-§ 37 Abs. 2
-§ 2 Abs. 1, d)
-§ 2bis
-§ 4 Abs. 1
-§ 4 Abs. 2
-§ 4 Abs. 4
-§ 4 Abs. 5
-§ 5 Abs. 1
 
 Änderung
 Erstfassung
-geändert
-aufgehoben
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
 
 GS Fundstelle
-GS 23, 825
-GS 24, 473
-GS 24, 473
-GS 24, 473
-GS 24, 473
-GS 24, 473
-GS 24, 473
-GS 24, 473
-GS 24, 473
-GS 24, 473
-GS 24, 473
-GS 26, 251
-GS 26, 251
-GS 26, 251
-GS 26, 251
-GS 26, 251
-GS 26, 251
-GS 26, 251
-GS 26, 191
-GS 26, 191
-GS 26, 191
-GS 26, 191
-GS 26, 191
-GS 26, 191
-GS 26, 191
-GS 26, 191
-GS 26, 191
-GS 26, 327
-GS 26, 327
-GS 28, 155
-GS 28, 155
-GS 28, 155
-GS 28, 155
-GS 28, 155
-GS 28, 155
-GS 28, 155
+GS 2020/011
 
 932.11
+
+Änderungstabelle - Nach Artikel
+Element
+Erlass
+
 Beschluss
-18.05.2004
-18.05.2004
-18.05.2004
-18.05.2004
-18.05.2004
-18.05.2004
-18.05.2004
-18.05.2004
-18.05.2004
-18.05.2004
-18.05.2004
-18.05.2004
-18.05.2004
-18.05.2004
-18.05.2004
-18.05.2004
-18.05.2004
-18.05.2004
-18.05.2004
-18.05.2004
-18.05.2004
-18.05.2004
-18.05.2004
-18.05.2004
-18.05.2004
-18.05.2004
-18.05.2004
-18.05.2004
-18.05.2004
-18.05.2004
-18.05.2004
-03.06.2008
-03.06.2008
-03.06.2008
-03.06.2008
-03.06.2008
-03.06.2008
-03.06.2008
-03.06.2008
+15.01.2019
 
 Inkrafttreten
-10.07.2004
-10.07.2004
-10.07.2004
-10.07.2004
-10.07.2004
-10.07.2004
-10.07.2004
-10.07.2004
-10.07.2004
-10.07.2004
-10.07.2004
-10.07.2004
-10.07.2004
-10.07.2004
-10.07.2004
-10.07.2004
-10.07.2004
-10.07.2004
-10.07.2004
-10.07.2004
-10.07.2004
-10.07.2004
-10.07.2004
-10.07.2004
-10.07.2004
-10.07.2004
-10.07.2004
-10.07.2004
-10.07.2004
-10.07.2004
-10.07.2004
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-
-Element
-§ 5 Abs. 2
-§ 6 Abs. 1, e)
-§ 6 Abs. 1, f)
-§ 6 Abs. 1, g)
-§ 10 Abs. 1
-§ 11 Abs. 1, b)
-§ 11 Abs. 1, d)
-§ 12 Abs. 2
-§ 13 Abs. 1
-§ 13 Abs. 2
-§ 13 Abs. 3
-§ 13 Abs. 4
-§ 13 Abs. 5
-§ 14
-§ 15
-§ 16 Abs. 4
-§ 17 Abs. 1, b)
-§ 17 Abs. 1, c)
-§ 17 Abs. 2
-§ 17 Abs. 3
-§ 17 Abs. 4
-§ 18
-§ 19 Abs. 1
-§ 20
-§ 21 Abs. 2
-§ 21 Abs. 3
-§ 24 Abs. 1
-§ 24 Abs. 2
-§ 24 Abs. 3
-§ 44 Abs. 1, b)
-§ 44 Abs. 1, g)
-§ 6 Abs. 1, a)
-§ 6 Abs. 1, b)
-§ 6 Abs. 1, d)
-§ 43 Abs. 1, d)
-§ 43 Abs. 1, e)
-§ 43 Abs. 1, f)
-§ 43 Abs. 1, g)
-§ 43 Abs. 1, h)
+04.04.2020
 
 Änderung
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-aufgehoben
-aufgehoben
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-totalrevidiert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
+Erstfassung
 
 GS Fundstelle
-GS 28, 155
-GS 28, 155
-GS 28, 155
-GS 28, 155
-GS 28, 155
-GS 28, 155
-GS 28, 155
-GS 28, 155
-GS 28, 155
-GS 28, 155
-GS 28, 155
-GS 28, 155
-GS 28, 155
-GS 28, 155
-GS 28, 155
-GS 28, 155
-GS 28, 155
-GS 28, 155
-GS 28, 155
-GS 28, 155
-GS 28, 155
-GS 28, 155
-GS 28, 155
-GS 28, 155
-GS 28, 155
-GS 28, 155
-GS 28, 155
-GS 28, 155
-GS 28, 155
-GS 28, 155
-GS 28, 155
-GS 29, 771
-GS 29, 771
-GS 29, 771
-GS 29, 771
-GS 29, 771
-GS 29, 771
-GS 29, 771
-GS 29, 771
+GS 2020/011
 
 17
-
-932.11
-Beschluss
-03.06.2008
-03.06.2008
-03.06.2008
-03.06.2008
-15.12.2009
-15.12.2009
-15.12.2009
-15.12.2009
-15.12.2009
-08.03.2011
-08.03.2011
-08.03.2011
-08.03.2011
-08.03.2011
-08.03.2011
-08.03.2011
-08.03.2011
-08.03.2011
-08.03.2011
-08.03.2011
-08.03.2011
-08.03.2011
-08.03.2011
-08.03.2011
-08.03.2011
-08.03.2011
-25.08.2015
-21.02.2017
-21.02.2017
-21.02.2017
-21.02.2017
-21.02.2017
-21.02.2017
-21.02.2017
-21.02.2017
-21.02.2017
-21.02.2017
-21.02.2017
-21.02.2017
-
-18
-
-Inkrafttreten
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.04.2010
-01.04.2010
-01.04.2010
-01.04.2010
-01.04.2010
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2016
-25.02.2017
-25.02.2017
-25.02.2017
-25.02.2017
-25.02.2017
-25.02.2017
-25.02.2017
-25.02.2017
-25.02.2017
-25.02.2017
-25.02.2017
-25.02.2017
-
-Element
-§ 43 Abs. 1, i)
-§ 43 Abs. 1, k)
-§ 43 Abs. 1, l)
-§ 43 Abs. 1, m)
-§ 2bis Abs. 1
-§ 2bis Abs. 2
-§ 2bis Abs. 4
-§ 6 Abs. 2
-§ 6 Abs. 3
-§ 2 Abs. 1
-§ 2bis Abs. 4
-§ 3 Abs. 2
-§ 4 Abs. 1
-§ 5 Abs. 1
-§ 17 Abs. 4
-§ 23 Abs. 1
-§ 24 Abs. 1
-§ 24 Abs. 3
-§ 29 Abs. 1
-§ 30 Abs. 1
-§ 35 Abs. 4
-§ 37 Abs. 2
-§ 39 Abs. 1
-§ 39 Abs. 2
-§ 39 Abs. 3
-§ 42 Abs. 1
-§ 37 Abs. 3
-§ 2 Abs. 1, c)
-§ 2 Abs. 1, d)
-§ 2 Abs. 2
-§ 13
-§ 13 Abs. 1
-§ 13 Abs. 1bis
-§ 13 Abs. 2
-§ 13 Abs. 3
-§ 13 Abs. 4
-§ 13 Abs. 5
-§ 13 Abs. 5bis
-§ 17 Abs. 1
-
-Änderung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-geändert
-
-GS Fundstelle
-GS 29, 771
-GS 29, 771
-GS 29, 771
-GS 29, 771
-GS 30, 395
-GS 30, 395
-GS 30, 395
-GS 30, 395
-GS 30, 395
-GS 31, 71
-GS 31, 71
-GS 31, 71
-GS 31, 71
-GS 31, 71
-GS 31, 71
-GS 31, 71
-GS 31, 71
-GS 31, 71
-GS 31, 71
-GS 31, 71
-GS 31, 71
-GS 31, 71
-GS 31, 71
-GS 31, 71
-GS 31, 71
-GS 31, 71
-GS 2015/055
-GS 2017/010
-GS 2017/010
-GS 2017/010
-GS 2017/010
-GS 2017/010
-GS 2017/010
-GS 2017/010
-GS 2017/010
-GS 2017/010
-GS 2017/010
-GS 2017/010
-GS 2017/010
-
-932.11
-Beschluss
-21.02.2017
-21.02.2017
-21.02.2017
-21.02.2017
-21.02.2017
-21.02.2017
-21.02.2017
-
-Inkrafttreten
-25.02.2017
-25.02.2017
-25.02.2017
-25.02.2017
-25.02.2017
-25.02.2017
-25.02.2017
-
-Element
-§ 17 Abs. 1, a)
-§ 17 Abs. 1, b)
-§ 17 Abs. 1, c)
-§ 17 Abs. 1, d)
-§ 17 Abs. 1, e)
-§ 17 Abs. 1, f)
-§ 17 Abs. 1bis
-
-Änderung
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-
-GS Fundstelle
-GS 2017/010
-GS 2017/010
-GS 2017/010
-GS 2017/010
-GS 2017/010
-GS 2017/010
-GS 2017/010
-
-19
-
-932.11
-
-Änderungstabelle ­ Nach Artikel
-Element
-Erlass
-§ 2 Abs. 1
-§ 2 Abs. 1
-§ 2 Abs. 1, c)
-§ 2 Abs. 1, d)
-§ 2 Abs. 1, d)
-§ 2 Abs. 2
-§ 2bis
-§ 2bis Abs. 1
-§ 2bis Abs. 2
-§ 2bis Abs. 4
-§ 2bis Abs. 4
-§ 3 Abs. 2
-§ 4 Abs. 1
-§ 4 Abs. 1
-§ 4 Abs. 2
-§ 4 Abs. 4
-§ 4 Abs. 5
-§ 5 Abs. 1
-§ 5 Abs. 1
-§ 5 Abs. 2
-§ 6 Abs. 1, a)
-§ 6 Abs. 1, b)
-§ 6 Abs. 1, d)
-§ 6 Abs. 1, e)
-§ 6 Abs. 1, f)
-§ 6 Abs. 1, g)
-§ 6 Abs. 2
-§ 6 Abs. 3
-§ 8 Abs. 1, b)
-§ 8 Abs. 2
-§ 9 Abs. 1
-§ 9 Abs. 2
-§ 9 Abs. 2
-§ 9 Abs. 3
-§ 10 Abs. 1
-
-20
-
-Beschluss
-21.05.1991
-09.12.1998
-08.03.2011
-21.02.2017
-18.05.2004
-21.02.2017
-21.02.2017
-18.05.2004
-15.12.2009
-15.12.2009
-15.12.2009
-08.03.2011
-08.03.2011
-18.05.2004
-08.03.2011
-18.05.2004
-18.05.2004
-18.05.2004
-18.05.2004
-08.03.2011
-18.05.2004
-03.06.2008
-03.06.2008
-03.06.2008
-18.05.2004
-18.05.2004
-18.05.2004
-15.12.2009
-15.12.2009
-07.09.1994
-07.09.1994
-07.09.1994
-07.09.1994
-22.12.1998
-07.09.1994
-18.05.2004
-
-Inkrafttreten
-01.06.1991
-01.01.1999
-01.01.2012
-25.02.2017
-10.07.2004
-25.02.2017
-25.02.2017
-10.07.2004
-01.04.2010
-01.04.2010
-01.04.2010
-01.01.2012
-01.01.2012
-10.07.2004
-01.01.2012
-10.07.2004
-10.07.2004
-10.07.2004
-10.07.2004
-01.01.2012
-10.07.2004
-01.01.2009
-01.01.2009
-01.01.2009
-10.07.2004
-10.07.2004
-10.07.2004
-01.04.2010
-01.04.2010
-07.09.1994
-07.09.1994
-07.09.1994
-07.09.1994
-01.01.1999
-07.09.1994
-10.07.2004
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-aufgehoben
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-
-GS Fundstelle
-GS 23, 825
-GS 26, 251
-GS 31, 71
-GS 2017/010
-GS 28, 155
-GS 2017/010
-GS 2017/010
-GS 28, 155
-GS 30, 395
-GS 30, 395
-GS 30, 395
-GS 31, 71
-GS 31, 71
-GS 28, 155
-GS 31, 71
-GS 28, 155
-GS 28, 155
-GS 28, 155
-GS 28, 155
-GS 31, 71
-GS 28, 155
-GS 29, 771
-GS 29, 771
-GS 29, 771
-GS 28, 155
-GS 28, 155
-GS 28, 155
-GS 30, 395
-GS 30, 395
-GS 24, 473
-GS 24, 473
-GS 24, 473
-GS 24, 473
-GS 26, 191
-GS 24, 473
-GS 28, 155
-
-932.11
-Element
-§ 11 Abs. 1, b)
-§ 11 Abs. 1, d)
-§ 12 Abs. 1
-§ 12 Abs. 2
-§ 13
-§ 13 Abs. 1
-§ 13 Abs. 1
-§ 13 Abs. 1bis
-§ 13 Abs. 2
-§ 13 Abs. 2
-§ 13 Abs. 3
-§ 13 Abs. 3
-§ 13 Abs. 4
-§ 13 Abs. 4
-§ 13 Abs. 5
-§ 13 Abs. 5
-§ 13 Abs. 5bis
-§ 14
-§ 15
-§ 16 Abs. 4
-§ 17 Abs. 1
-§ 17 Abs. 1, a)
-§ 17 Abs. 1, b)
-§ 17 Abs. 1, b)
-§ 17 Abs. 1, c)
-§ 17 Abs. 1, c)
-§ 17 Abs. 1, d)
-§ 17 Abs. 1, e)
-§ 17 Abs. 1, f)
-§ 17 Abs. 1bis
-§ 17 Abs. 2
-§ 17 Abs. 3
-§ 17 Abs. 4
-§ 17 Abs. 4
-§ 17 Abs. 4
-§ 18
-§ 19 Abs. 1
-§ 20
-§ 20 Abs. 1
-
-Beschluss
-18.05.2004
-18.05.2004
-07.09.1994
-18.05.2004
-21.02.2017
-18.05.2004
-21.02.2017
-21.02.2017
-18.05.2004
-21.02.2017
-18.05.2004
-21.02.2017
-18.05.2004
-21.02.2017
-18.05.2004
-21.02.2017
-21.02.2017
-18.05.2004
-18.05.2004
-18.05.2004
-21.02.2017
-21.02.2017
-18.05.2004
-21.02.2017
-18.05.2004
-21.02.2017
-21.02.2017
-21.02.2017
-21.02.2017
-21.02.2017
-18.05.2004
-18.05.2004
-07.09.1994
-18.05.2004
-08.03.2011
-18.05.2004
-18.05.2004
-18.05.2004
-07.09.1994
-
-Inkrafttreten
-10.07.2004
-10.07.2004
-07.09.1994
-10.07.2004
-25.02.2017
-10.07.2004
-25.02.2017
-25.02.2017
-10.07.2004
-25.02.2017
-10.07.2004
-25.02.2017
-10.07.2004
-25.02.2017
-10.07.2004
-25.02.2017
-25.02.2017
-10.07.2004
-10.07.2004
-10.07.2004
-25.02.2017
-25.02.2017
-10.07.2004
-25.02.2017
-10.07.2004
-25.02.2017
-25.02.2017
-25.02.2017
-25.02.2017
-25.02.2017
-10.07.2004
-10.07.2004
-07.09.1994
-10.07.2004
-01.01.2012
-10.07.2004
-10.07.2004
-10.07.2004
-07.09.1994
-
-Änderung
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-aufgehoben
-eingefügt
-aufgehoben
-aufgehoben
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-geändert
-aufgehoben
-geändert
-totalrevidiert
-geändert
-
-GS Fundstelle
-GS 28, 155
-GS 28, 155
-GS 24, 473
-GS 28, 155
-GS 2017/010
-GS 28, 155
-GS 2017/010
-GS 2017/010
-GS 28, 155
-GS 2017/010
-GS 28, 155
-GS 2017/010
-GS 28, 155
-GS 2017/010
-GS 28, 155
-GS 2017/010
-GS 2017/010
-GS 28, 155
-GS 28, 155
-GS 28, 155
-GS 2017/010
-GS 2017/010
-GS 28, 155
-GS 2017/010
-GS 28, 155
-GS 2017/010
-GS 2017/010
-GS 2017/010
-GS 2017/010
-GS 2017/010
-GS 28, 155
-GS 28, 155
-GS 24, 473
-GS 28, 155
-GS 31, 71
-GS 28, 155
-GS 28, 155
-GS 28, 155
-GS 24, 473
-
-21
-
-932.11
-Element
-§ 21 Abs. 2
-§ 21 Abs. 3
-§ 23 Abs. 1
-§ 24 Abs. 1
-§ 24 Abs. 1
-§ 24 Abs. 2
-§ 24 Abs. 3
-§ 24 Abs. 3
-§ 25 Abs. 1, c)
-§ 26 Abs. 2
-§ 27
-§ 28 Abs. 1
-§ 29 Abs. 1
-§ 29 Abs. 1
-§ 30 Abs. 1
-§ 30 Abs. 1
-§ 30 Abs. 2
-§ 31 Abs. 1
-§ 35 Abs. 4
-§ 35 Abs. 4
-§ 37 Abs. 1
-§ 37 Abs. 2
-§ 37 Abs. 2
-§ 37 Abs. 3
-§ 38 Abs. 2
-§ 39 Abs. 1
-§ 39 Abs. 1
-§ 39 Abs. 2
-§ 39 Abs. 2
-§ 39 Abs. 3
-§ 39 Abs. 3
-§ 39 Abs. 3
-§ 42 Abs. 1
-§ 42 Abs. 1
-§ 43 Abs. 1, d)
-§ 43 Abs. 1, e)
-§ 43 Abs. 1, f)
-§ 43 Abs. 1, g)
-§ 43 Abs. 1, h)
-
-22
-
-Beschluss
-18.05.2004
-18.05.2004
-08.03.2011
-18.05.2004
-08.03.2011
-18.05.2004
-18.05.2004
-08.03.2011
-07.09.1994
-22.12.1998
-23.02.1999
-22.12.1998
-22.12.1998
-08.03.2011
-09.12.1998
-08.03.2011
-22.12.1998
-22.12.1998
-09.12.1998
-08.03.2011
-22.12.1998
-23.02.1999
-08.03.2011
-25.08.2015
-07.09.1994
-09.12.1998
-08.03.2011
-09.12.1998
-08.03.2011
-09.12.1998
-22.12.1998
-08.03.2011
-09.12.1998
-08.03.2011
-03.06.2008
-03.06.2008
-03.06.2008
-03.06.2008
-03.06.2008
-
-Inkrafttreten
-10.07.2004
-10.07.2004
-01.01.2012
-10.07.2004
-01.01.2012
-10.07.2004
-10.07.2004
-01.01.2012
-07.09.1994
-01.01.1999
-01.04.1999
-01.01.1999
-01.01.1999
-01.01.2012
-01.01.1999
-01.01.2012
-01.01.1999
-01.01.1999
-01.01.1999
-01.01.2012
-01.01.1999
-01.04.1999
-01.01.2012
-01.01.2016
-07.09.1994
-01.01.1999
-01.01.2012
-01.01.1999
-01.01.2012
-01.01.1999
-01.01.1999
-01.01.2012
-01.01.1999
-01.01.2012
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-
-Änderung
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-GS Fundstelle
-GS 28, 155
-GS 28, 155
-GS 31, 71
-GS 28, 155
-GS 31, 71
-GS 28, 155
-GS 28, 155
-GS 31, 71
-GS 24, 473
-GS 26, 191
-GS 26, 327
-GS 26, 191
-GS 26, 191
-GS 31, 71
-GS 26, 251
-GS 31, 71
-GS 26, 191
-GS 26, 191
-GS 26, 251
-GS 31, 71
-GS 26, 191
-GS 26, 327
-GS 31, 71
-GS 2015/055
-GS 24, 473
-GS 26, 251
-GS 31, 71
-GS 26, 251
-GS 31, 71
-GS 26, 251
-GS 26, 191
-GS 31, 71
-GS 26, 251
-GS 31, 71
-GS 29, 771
-GS 29, 771
-GS 29, 771
-GS 29, 771
-GS 29, 771
-
-932.11
-Element
-§ 43 Abs. 1, i)
-§ 43 Abs. 1, k)
-§ 43 Abs. 1, l)
-§ 43 Abs. 1, m)
-§ 44 Abs. 1
-§ 44 Abs. 1, b)
-§ 44 Abs. 1, g)
-
-Beschluss
-03.06.2008
-03.06.2008
-03.06.2008
-03.06.2008
-22.12.1998
-18.05.2004
-18.05.2004
-
-Inkrafttreten
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.1999
-10.07.2004
-10.07.2004
-
-Änderung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-
-GS Fundstelle
-GS 29, 771
-GS 29, 771
-GS 29, 771
-GS 29, 771
-GS 26, 191
-GS 28, 155
-GS 28, 155
-
-23
