@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "313.2"
 title: "Vollzugsverordnung zur eidgenössischen Verordnung 2 über Massnahmen zur Bekämpfung des Coronavirus (COVID-19)"
 lang: "de"
-version: "2020-03-19"
-source: "https://www.lexfind.ch/tolv/184159/de"
+version: "2020-04-05"
+source: "https://www.lexfind.ch/tolv/185708/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32325"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetzessammlung des Kantons St.Gallen
 Vollzugsverordnung
 zur eidgenössischen Verordnung 2 über Massnahmen zur
 Bekämpfung des Coronavirus (COVID-19)
-vom 19. März 2020 (Stand 19. März 2020)
+vom 19. März 2020 (Stand 5. April 2020)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -59,23 +59,37 @@ Vgl. Art. 10d der eidg Verordnung 2 über Massnahmen zur Bekämpfung des Coronav
 nGS 2020-009
 
 313.2
+Art. 1a*
+
+Strafverfolgungsbehörden
+
+Die Strafverfolgungsbehörden wenden die Strafbestimmungen der eidgenössischen Verordnung 2 über Massnahmen zur Bekämpfung des Coronavirus
+(COVID-19) vom 13. März 20205 von Amtes wegen an.
+1
+
+Sie koordinieren ihr Vorgehen mit der politischen Gemeinde, soweit diese für
+Vollzugsaufgaben nach Art. 1 dieses Erlasses zuständig ist.
+2
+
 Art. 2
 
 Gesundheitsdepartement
 
 Das Gesundheitsdepartement ist zuständige Behörde für die Bewilligung von
 Ausnahmen nach Art. 7 der eidgenössischen Verordnung 2 über Massnahmen zur
-Bekämpfung des Coronavirus vom 13. März 20205.
+Bekämpfung des Coronavirus vom 13. März 20206.
 1
 
 2
 
 5
+6
 
 2
 
 Es kann Weisungen für den Vollzug durch die politischen Gemeinden erlassen.
 
+SR 818.101.24.
 SR 818.101.24.
 
 313.2
@@ -83,27 +97,37 @@ SR 818.101.24.
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 1a
 
 Änderungstyp
 Grunderlass
+eingefügt
 
 nGS-Fundstelle
 2020-009
+2020-018
 
 Erlassdatum Vollzugsbeginn
 19.03.2020
 19.03.2020
+04.04.2020
+05.04.2020
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum Vollzugsbeginn Bestimmung
 19.03.2020
 19.03.2020
 Erlass
+04.04.2020
+05.04.2020
+Art. 1a
 
 Änderungstyp
 Grunderlass
+eingefügt
 
 nGS-Fundstelle
 2020-009
+2020-018
 
 3
