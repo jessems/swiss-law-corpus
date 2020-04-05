@@ -4,8 +4,8 @@ sr: "142.318"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/205"
 title: "Ordinanza del 1° aprile 2020 sui provvedimenti nel settore dell'asilo in relazione al coronavirus (Ordinanza COVID-19 asilo)"
 lang: "it"
-version: "2020-04-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/205/20200402/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-205-20200402-it-pdf-a.pdf"
+version: "2020-04-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/205/20200406/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-205-20200406-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ al coronavirus
 142.318
 
 (Ordinanza COVID-19 asilo)
-del 1° aprile 2020 (Stato 2 aprile 2020)
+del 1° aprile 2020 (Stato 6 aprile 2020)
 
 Il Consiglio federale svizzero,
 visto l’articolo 185 capoverso 3 della Costituzione federale1,
@@ -85,8 +85,53 @@ Confederazione o, previa consultazione dei Comuni interessati, in altri luoghi i
 sottoposti per decisione al Dipartimento federale di giustizia e polizia almeno due
 giorni prima dell’avvio dei lavori.
 
-Sezione 3: ...
-Art. 4–63
+Sezione 3:
+Interrogazioni nelle procedure d’asilo e di allontanamento
+di prima istanza
+Art. 4
+
+Principio
+
+1 Il numero di persone che durante la procedura d’asilo sono presenti alle interroga-
+
+zioni nel medesimo locale dev’essere limitato in modo da rispettare le pertinenti
+prescrizioni dell’Ufficio federale della sanità pubblica (UFSP).
+2 Il richiedente l’asilo e la persona della SEM incaricata dell’interrogazione sono
+
+presenti nel medesimo locale.
+3 Le altre persone coinvolte nell’interrogazione possono rimanere in un altro locale
+
+della SEM e parteciparvi utilizzando ausili tecnici.
+Art. 5
+
+Partecipazione di altre persone
+
+Le persone di cui all’articolo 29 capoverso 2 LAsi3 possono partecipare a un’interrogazione nel medesimo locale a condizione che le prescrizioni dell’UFSP continuino a essere rispettate. È applicabile l’articolo 4 capoverso 3.
+Art. 6
+
+Partecipazione del rappresentante legale, di persone con procura e di
+rappresentanti delle istituzioni di soccorso
+
+1 Se il rappresentante legale designato nei centri della Confederazione e all’aeropor-
+
+to nonché nella procedura ampliata non può partecipare a un’interrogazione in
+ragione della situazione vigente in una determinata regione a causa del coronavirus,
+l’interrogazione è svolta dalla SEM ed esplica i suoi effetti giuridici anche senza la
+presenza del rappresentante.
+
+3
+
+2
+
+RS 142.31
+
+Ordinanza COVID-19 asilo
+
+142.318
+
+2 Lo stesso vale per la presenza di rappresentanti di istituzioni di soccorso ai sensi
+dell’articolo 30 LAsi nella versione del 26 giugno 19984 e della persona con procura
+designata dal richiedente stesso.
 
 Sezione 4:
 Ulteriori disposizioni relative alle procedure d’asilo e di allontanamento
@@ -97,29 +142,15 @@ Notificazione e recapito nei centri della Confederazione
 
 Se, nel caso di richiedenti l’asilo a cui è stato assegnato un rappresentante legale, le
 decisioni e le comunicazioni non possono essere rispettivamente notificate e recapitate al fornitore di prestazioni incaricato della rappresentanza legale conformemente
-all’articolo 12a capoverso 2 LAsi4 in ragione della situazione connessa al coronavirus, esse sono rispettivamente notificate e recapitate al richiedente l’asilo. La SEM
+all’articolo 12a capoverso 2 LAsi5 in ragione della situazione connessa al coronavirus, esse sono rispettivamente notificate e recapitate al richiedente l’asilo. La SEM
 informa il rappresentante legale designato in merito alla notifica o alla comunicazione il giorno stesso.
 Art. 8
 
 Termini procedurali di prima istanza
 
-I termini procedurali di prima istanza di cui all’articolo 37 LAsi5 possono essere
+I termini procedurali di prima istanza di cui all’articolo 37 LAsi6 possono essere
 superati in modo adeguato se necessario in ragione della situazione connessa al
 coronavirus.
-
-3
-4
-5
-
-2
-
-In vigore dal 6 apr. 2020 (vedi art. 12 cpv. 2).
-RS 142.31
-RS 142.31
-
-Ordinanza COVID-19 asilo
-
-142.318
 
 Sezione 5: Esecuzione dell’allontanamento
 Art. 9
@@ -128,8 +159,8 @@ Termini di partenza
 
 1 Il termine di partenza nella procedura celere è compreso tra sette e 30 giorni.
 2 L’esecutività dell’allontanamento e la durata del termine di partenza delle persone
-allontanate in virtù degli Accordi di associazione alla normativa di Dublino6 sono
-rette dall’articolo 45 capoverso 3 LAsi7. Il termine di partenza può essere prorogato
+allontanate in virtù degli Accordi di associazione alla normativa di Dublino7 sono
+rette dall’articolo 45 capoverso 3 LAsi8. Il termine di partenza può essere prorogato
 fino a 30 giorni. Sono fatte salve le disposizioni degli Accordi di associazione alla
 normativa di Dublino.
 3 Oltre alle circostanze particolari menzionate nell’articolo 45 capoverso 2bis LAsi,
@@ -138,9 +169,27 @@ occorre impartire un termine di partenza più lungo o prorogare il termine di pa
 inizialmente impartito se la situazione straordinaria connessa al coronavirus lo esige.
 Questa proroga è applicabile anche nei casi di cui al capoverso 2.
 
+4
+5
+6
+7
+8
+
+RU 1999 2262
+RS 142.31
+RS 142.31
+Gli Acc. sono elencati nell’all. 1 LAsi (RS 142.31).
+RS 142.31
+
+3
+
+142.318
+
+Migrazione
+
 Sezione 6: Termini di ricorso nella procedura celere
 Art. 10
-Nella procedura celere, il ricorso contro una decisione secondo l’articolo 31a capoverso 4 LAsi8 deve essere interposto entro 30 giorni o, se si tratta di una decisione
+Nella procedura celere, il ricorso contro una decisione secondo l’articolo 31a capoverso 4 LAsi9 deve essere interposto entro 30 giorni o, se si tratta di una decisione
 incidentale, entro dieci giorni dalla notificazione della decisione.
 
 Sezione 7: Disposizione transitoria
@@ -155,20 +204,6 @@ procedura di approvazione dei piani. Gli oggetti in questione possono continuare
 essere utilizzati senza approvazione fino al passaggio in giudicato della decisione
 dell’autorità di approvazione.
 
-6
-7
-8
-
-Gli Acc. sono elencati nell’all. 1 LAsi (RS 142.31).
-RS 142.31
-RS 142.31
-
-3
-
-142.318
-
-Migrazione
-
 Sezione 8: Entrata in vigore e durata di validità
 Art. 12
 1 Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 2 aprile 2020 alle
@@ -178,4 +213,8 @@ ore 00.00.
 3 La presente ordinanza si applica, fatto salvo il capoverso 4, sino al 6 luglio 2020.
 4 Gli articoli 2 e 3 si applicano sino al 6 agosto 2020.
 
+9
+
 4
+
+RS 142.31
