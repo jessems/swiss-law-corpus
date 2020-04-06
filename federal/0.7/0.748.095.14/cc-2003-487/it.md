@@ -4,8 +4,8 @@ sr: "0.748.095.14"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/487"
 title: "Scambio di note del 27 gennaio 2003 tra la Svizzera e il Liechtenstein relativo alla collaborazione tra le autorità svizzere e liechtensteinensi in materia di aviazione civile (con allegati)"
 lang: "it"
-version: "2010-12-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/487/20101222/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-487-20101222-it-pdf-a.pdf"
+version: "2020-04-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/487/20200407/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-487-20200407-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,9 +18,9 @@ liechtensteinensi in materia di aviazione civile
 
 Entrato in vigore il 27 gennaio 2003
 
-(Stato 22 dicembre 2010)
+(Stato 7 aprile 2020)
 
-Traduzione1
+Traduzione
 Ambasciata del
 Principato del Liechtenstein
 
@@ -35,22 +35,23 @@ degli affari esteri la sua massima considerazione e ha l’onore di confermare l
 all’Ambasciata del Principato del Liechtenstein e ha l’onore di sottoporle il seguente
 affare:
 In virtù dell’appartenenza del Principato del Liechtenstein allo Spazio economico
-europeo2 (SEE) e dell’applicabilità al Principato, dal 1° gennaio 2002, del diritto
+europeo1 (SEE) e dell’applicabilità al Principato, dal 1° gennaio 2002, del diritto
 SEE in materia di aviazione civile, in particolare dell’allegato XIII capitolo VI
 lettere ii) - vi) dell’Accordo sullo Spazio economico europeo, e della conseguente
 necessità di una propria legislazione aeronautica nel Liechtenstein, considerati i
 colloqui avuti su detto affare, il Consiglio federale svizzero propone al Governo del
-Principato del Liechtenstein che lo Scambio di note del 25 gennaio 19503, tra la
+Principato del Liechtenstein che lo Scambio di note del 25 gennaio 19502, tra la
 Svizzera e il Liechtenstein, concernente l’esercizio della vigilanza dell’aeronavigazione nel Principato da parte delle autorità svizzere sia abrogato e sostituito
 dallo Scambio di note seguente:
+I
+Il Governo del Principato del Liechtenstein si dichiara d’accordo che la legislazione
+aeronautica svizzera venga applicata al territorio del Principato dalle competenti
+autorità svizzere, sempre che, in virtù dell’appartenenza del Principato allo Spazio
 
 RU 2003 3431
 1
-Il testo originale tedesco è pubblicato sotto lo stesso numero nell’ediz. ted. della presente
-Raccolta.
-2
 FF 1992 IV 1
-3
+2
 [RU 1973 973, 1998 2532, 2001 2895]
 
 1
@@ -59,20 +60,16 @@ FF 1992 IV 1
 
 Aviazione
 
-I
-Il Governo del Principato del Liechtenstein si dichiara d’accordo che la legislazione
-aeronautica svizzera venga applicata al territorio del Principato dalle competenti
-autorità svizzere, sempre che, in virtù dell’appartenenza del Principato allo Spazio
 economico europeo, non si applichi il diritto SEE e che non ne risulti obbligatoriamente una competenza liechtensteinense in materia.
 Gli atti normativi svizzeri applicabili nel Principato del Liechtenstein con l’entrata in
 vigore del presente Accordo sono enumerati nell’Allegato I, i trattati internazionali
 applicabili nel Liechtenstein nell’Allegato II. I complementi e le modifiche degli
 allegati verranno comunicati al Principato in analogia con la procedura usuale
 nell’ambito della revisione degli allegati del Trattato di unione doganale del
-29 marzo 19234 tra la Confederazione Svizzera e il Principato del Liechtenstein,
+29 marzo 19233 tra la Confederazione Svizzera e il Principato del Liechtenstein,
 dopo che si sarà giunti a un’intesa in merito al loro inserimento negli allegati (parimenti nell’ambito dell’usuale procedura di revisione). Da parte sua, il Governo del
 Principato provvede alla pubblicazione nel Landesgesetzblatt (Gazzetta ufficiale).
-Gli allegati5 formano parte integrante del presente Accordo.
+Gli allegati formano parte integrante del presente Accordo.
 I compiti riservati a un’autorità federale in virtù del diritto svizzero applicabile sono
 soprattutto:
 1.
@@ -89,41 +86,39 @@ aeronautico svizzero;
 
 il controllo tecnico e l’attestato di navigabilità degli aeromobili liechtensteinensi e dei loro accessori;
 
-4.6 la regolamentazione e la vigilanza dei servizi di sicurezza aerea, inclusi
+4.4 la regolamentazione e la vigilanza dei servizi di sicurezza aerea, inclusi
 l’organizzazione dello spazio aereo, la denominazione dei fornitori del servizio, l’allestimento di carte aeronautiche, la preparazione di dati aeronautici, nonché la gestione delle frequenze di navigazione aerea conformemente
 alla legislazione nazionale e internazionale vigente in Svizzera;
-5.7 la definizione di misure amministrative concernenti la polizia aerea e il controllo di polizia aerea dell’aviazione liechtensteinense in connessione con gli
+5.5 la definizione di misure amministrative concernenti la polizia aerea e il controllo di polizia aerea dell’aviazione liechtensteinense in connessione con gli
 organi di polizia aerea locali;
-6.
 
+3
 4
 5
 
-6
-7
-
 2
+
+6.
 
 la denuncia alle autorità liechtensteinensi ai fini del perseguimento delle
 infrazioni alle norme di polizia aerea; per quanto concerne la procedura
-
-RS 0.631.112.514
-Questi allegati non sono pubblicati nella RU. Estratti periodicamente aggiornati si possono richiedere al Dipartimento federale degli affari esteri, Direzione del diritto internazionale pubblico, 3003 Berna o possono essere consultati sul sito Internet della Landesgesetzblatt del Liechtenstein: www.gesetze.li > Suche > LR-Nr. 170.551.748.
-Nuovo testo giusta il dello scambio di note del 22 dic. 2010, in vigore dal 22 dic. 2010
-(RU 2011 1221).
-Nuovo testo giusta il dello scambio di note del 22 dic. 2010, in vigore dal 22 dic. 2010
-(RU 2011 1221).
-
-Collaborazione tra le autorità svizzere e liechtensteinensi
-in materia di aviazione civile. Scambio di note con il Liechtenstein
-
-0.748.095.14
-
 vigono i disposti degli articoli 27–32 del Trattato di unione doganale del
 29 marzo 1923 tra la Svizzera e il Liechtenstein;
+
 7.
 
 l’inchiesta amministrativa e l’interpretazione tecnica degli infortuni e inconvenienti aerei.
+
+RS 0.631.112.514
+Nuovo testo giusta il dello scambio di note del 22 dic. 2010, in vigore dal 22 dic. 2010
+(RU 2011 1221).
+Nuovo testo giusta il dello scambio di note del 22 dic. 2010, in vigore dal 22 dic. 2010
+(RU 2011 1221).
+
+Collaborazione tra le autorità in materia di aviazione civile.
+Scambio di note con il Liechtenstein
+
+0.748.095.14
 
 II
 Per delimitare quanto più chiaramente possibile diritti e doveri reciproci delle competenti autorità liechtensteinensi e svizzere nell’applicazione della legislazione
@@ -168,20 +163,21 @@ l’applicazione della legislazione aeronautica svizzera nel Principato.
 
 Le competenti autorità svizzere sono autorizzate a mettersi direttamente in
 rapporto con il Governo principesco, per ogni questione riguardante
+l’applicazione della legislazione aeronautica svizzera, oppure con la Polizia
+nazionale del Principato, per le questioni di polizia d’importanza secondaria.
+
 3
 
 0.748.095.14
 
 Aviazione
 
-l’applicazione della legislazione aeronautica svizzera, oppure con la Polizia
-nazionale del Principato, per le questioni di polizia d’importanza secondaria.
 III
 Su incarico del Principato del Liechtenstein, la Svizzera svolge compiti amministrativi che risultano dalla partecipazione del Principato allo Spazio economico europeo.
 I dettagli verranno disciplinati in relativi accordi amministrativi tra le competenti
 autorità svizzere e liechtensteinensi.
 IV
-Lo Scambio di note dei 1°/9 maggio 20008 tra la Svizzera e il Principato del Liechtenstein per disciplinare il sorvolo del territorio del Liechtenstein da parte di aeromobili militari e altri aeromobili di Stato permane in vigore, indipendentemente
+Lo Scambio di note dei 1°/9 maggio 20006 tra la Svizzera e il Principato del Liechtenstein per disciplinare il sorvolo del territorio del Liechtenstein da parte di aeromobili militari e altri aeromobili di Stato permane in vigore, indipendentemente
 dall’abrogazione dello Scambio di note del 25 gennaio 1950.
 Se il Governo del Principato del Liechtenstein accetterà quanto precede, la presente
 nota e la nota di risposta del Principato del Liechtenstein costituiranno una convenzione tra la Svizzera e il Principato del Liechtenstein, convenzione che entrerà in
@@ -195,8 +191,41 @@ convenzione che entrerà in vigore il 27 gennaio 2003.
 L’Ambasciata del Principato del Liechtenstein coglie questa occasione per rinnovare
 al Dipartimento federale degli affari esteri l’espressione della sua alta considerazione.
 
-8
+6
 
 4
 
 RS 0.748.095.141
+
+Collaborazione tra le autorità in materia di aviazione civile.
+Scambio di note con il Liechtenstein
+
+0.748.095.14
+
+Allegati7
+
+Elenco
+Allegato I
+Allegato II
+
+7
+
+– Elenco degli atti normativi federali applicabili al principato
+del Liechtenstein
+– Elenco dei trattati internazionali applicabili al principato
+del Liechtenstein
+
+Gli Allegati I e II sono stati aggiornati dal 27 gennaio 2003 ogni semestre e l’ultima volta
+il 7 aprile 2020 (stato: al 31 dicembre 2019).
+Questi allegati non sono pubblicati nella RU (RU 2020 1475). Estratti aggiornati ogni
+semestre si possono richiedere al Dipartimento federale degli affari esteri, Direzione del
+diritto internazionale pubblico, 3003 Berna o possono essere consultati sul sito Internet:
+www.gesetze.li > LR-Nr. 170.551.748.
+
+5
+
+0.748.095.14
+
+6
+
+Aviazione
