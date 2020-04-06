@@ -4,24 +4,24 @@ sr: "0.951.951.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1981/1715_1715_1715"
 title: "Accord monétaire du 19 juin 1980 entre la Confédération suisse et la Principauté de Liechtenstein (avec annexe et échange de lettres)"
 lang: "fr"
-version: "1998-11-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1715_1715_1715/19981103/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1981-1715_1715_1715-19981103-fr-pdf-a.pdf"
+version: "2020-04-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1715_1715_1715/20200407/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1981-1715_1715_1715-20200407-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.951.951.4
 
-Traduction1
+Traduction
 
 Accord monétaire
 entre la Confédération suisse et
 la Principauté de Liechtenstein
 Conclu le 19 juin 1980
-Approuvé par l’Assemblée fédérale le 16 juin 19812
+Approuvé par l’Assemblée fédérale le 16 juin 19811
 Instruments de ratification échangés le 26 octobre 1981
 Entré en vigueur le 25 novembre 1981
 
-(Etat le 3 novembre 1998)
+(Etat le 7 avril 2020)
 
 Le Conseil fédéral suisse
 et
@@ -42,7 +42,7 @@ Prescriptions applicables au Liechtenstein
 (1) S’appliquent à la Principauté de Liechtenstein toutes les prescriptions légales et
 administratives suisses valables au moment de l’entrée en vigueur du présent accord
 ou entrant en vigueur pendant la durée de ce dernier en tant qu’elles concernent la
-politique de crédit et la politique monétaire au sens de la loi sur la Banque nationale3
+politique de crédit et la politique monétaire au sens de la loi sur la Banque nationale2
 ou la sauvegarde de la monnaie et des billets de banque ou que l’exécution de l’accord exige leur application dans la Principauté de Liechtenstein.
 (2) Si l’application des prescriptions en vigueur selon l’al. 1 entraîne de trop
 grandes difficultés pour la Principauté de Liechtenstein en raison de la disparité des
@@ -50,12 +50,11 @@ situations, les autorités suisses et liechtensteinoises chargées de l’exécu
 (3) Les prescriptions légales suisses applicables à la principauté de Liechtenstein
 dès l’entrée en vigueur du présent accord sont mentionnées dans l’annexe au présent
 accord. Les compléments et modifications apportés à l’annexe sont communiqués
+par le Conseil fédéral suisse au Gouvernement de la Principauté de Liechtenstein,
 RO 1981 1715; FF 1980 III 1257
 1
-Texte original allemand.
-2
 RO 1981 1714
-3
+2
 RS 951.11
 
 1
@@ -64,7 +63,6 @@ RS 951.11
 
 Crédit
 
-par le Conseil fédéral suisse au Gouvernement de la Principauté de Liechtenstein,
 qui de son côté veille à leur publication. Au cas où le Gouvernement de la Principauté de Liechtenstein s’opposerait à l’inscription d’une prescription légale suisse
 dans l’annexe, les art. 13 et 14 sont applicables.
 (4) La Banque nationale communique au Gouvernement de la Principauté de Liechtenstein les modifications et les compléments apportés aux prescriptions administratives.
@@ -89,7 +87,7 @@ Liechtenstein de toutes les enquêtes, recommandations et ordonnances concernant
 des banques, d’autres personnes et sociétés domiciliées dans la Principauté de Liechtenstein.
 (3) Pour procéder sur place à des constatations de faits auprès de personnes ou de
 sociétés domiciliées dans la Principauté de Liechtenstein et soumises aux dispositions de l’article premier, la Banque nationale confie certains mandats de révision
-aux organes de révision prévus par la loi sur les banques4 ou à d’autres sociétés de
+aux organes de révision prévus par la loi sur les banques3 ou à d’autres sociétés de
 révision liechtensteinoises ou suisses. Lorsque des circonstances de fait ou des raisons de temps le justifient, la Banque nationale peut elle-même entreprendre
 l’enquête en se faisant adjoindre un représentant mandaté par le Gouvernement de la
 Principauté de Liechtenstein. Dans tous les cas, la Banque nationale renseigne le
@@ -100,7 +98,8 @@ sociétés domiciliées dans la Principauté de Liechtenstein et soumises aux di
 auprès de tierces personnes ou de sociétés dans la Principauté de Liechtenstein,
 notamment à l’interrogatoire de personnes ou à l’audition de témoins, la Banque
 nationale doit faire une demande à cet effet auprès du Gouvernement de la Principauté de Liechtenstein. Le Gouvernement conduit l’enquête selon le droit liechtensteinois, en invitant un représentant de la Banque nationale à y assister.
-4
+
+3
 
 2
 
@@ -111,7 +110,7 @@ Accord monétaire avec le Liechtenstein
 0.951.951.4
 
 (5) Les banques ainsi que les autres personnes et sociétés domiciliées dans la Principauté de Liechtenstein, pour autant qu’elles soient concernées, peuvent adresser au
-Tribunal fédéral5 un recours de droit administratif contre des décisions de la Banque
+Tribunal fédéral4 un recours de droit administratif contre des décisions de la Banque
 nationale.
 (6) Les frais de procédure et d’enquête sont assumés par la Banque nationale pour
 autant qu’ils ne puissent être mis à la charge des banques ou des autres personnes et
@@ -128,7 +127,7 @@ Art. 5
 
 Exécution de décisions administratives et entraide administrative
 
-(1) A la demande de la Banque nationale, les autorités compétentes de la Principauté de Liechtenstein exécutent les décisions de la Banque nationale et les jugements du Tribunal fédéral6 passés en force, rendus à l’issue d’une procédure administrative en vertu des prescriptions en vigueur selon l’article premier.
+(1) A la demande de la Banque nationale, les autorités compétentes de la Principauté de Liechtenstein exécutent les décisions de la Banque nationale et les jugements du Tribunal fédéral5 passés en force, rendus à l’issue d’une procédure administrative en vertu des prescriptions en vigueur selon l’article premier.
 (2) Le Gouvernement de la Principauté de Liechtenstein accorde l’entraide administrative, lorsque, dans le cadre d’une procédure administrative engagée par la Banque
 nationale contre des personnes ou des sociétés domiciliées en Suisse et soumises aux
 prescriptions de l’article premier, il y a lieu de procéder à des actes d’instruction sur
@@ -151,8 +150,8 @@ Liechtenstein en vertu de l’art. 1.
 (2) Le Ministère public liechtensteinois engage une procédure pénale à la requête de
 la Banque nationale ou en cas de transfert de compétence juridictionnelle.
 
+4
 5
-6
 
 Actuellement «un recour au Tribunal administratif fédéral».
 Actuellement «jugements du Tribunal administratif fédéral et du Tribunal fédéral».
@@ -169,7 +168,7 @@ de la Confédération dispose des voies de recours prévues par le droit liechte
 compétente, selon le droit liechtensteinois, dans les dix jours qui suivent la notification du jugement ou de l’ordonnance de non-lieu. En procédure orale, il peut se faire
 représenter par des mandataires.
 (5) Les jugements de la Cour Suprême («Obergericht») de la Principauté peuvent
-faire l’objet d’un recours en nullité auprès de la Cour de cassation du Tribunal fédéral7. Le Procureur de la Confédération peut également recourir en nullité8.
+faire l’objet d’un recours en nullité auprès de la Cour de cassation du Tribunal fédéral6. Le Procureur de la Confédération peut également recourir en nullité7.
 Art. 7
 
 Entraide judiciaire en matière pénale
@@ -200,8 +199,8 @@ sociétés ayant leur siège en Suisse et auxquelles s’appliquent les conditio
 (3) Les effets de change, chèques et obligations sur des débiteurs domiciliés dans la
 Principauté de Liechtenstein sont assimilés à des effets de change, chèques et obligations sur des débiteurs domiciliés en Suisse. Il en est de même pour les émissions
 d’emprunts publics par des débiteurs liechtensteinois.
+6
 7
-8
 
 4
 
@@ -355,18 +354,20 @@ Diez
 Accord monétaire avec le Liechtenstein
 
 0.951.951.4
-Annexe9
+Annexe8
 
 Liste des lois et autres prescriptions fédérales applicables
 dans la Principauté de Liechtenstein
 
-9
+8
 
-Cet annexe n'est plus publiée dans le RO (RO 1981 1715, 1998 2534). Des tirés à part des
-annexes mises à jour régulièrement peuvent être obtenus auprès du Département fédéral
-des affaires étrangères, Direction du droit international public, 3003 Berne ou consultés
-sur le site Internet de la Landesgesetzblatt du Liechtenstein: www.gesetze.li > Suchen >
-LR-Nr. 170.551.95
+Cette annexe a été mise à jour régulièrement dès le 3 novembre 1998 (RO 1981 1722,
+1998 2534), deux fois par an dès le 21 juin 2005 et pour la dernière fois le 7 avril 2020
+(état au 31 décembre 2019).
+Cette annexe n’est plus publiée dans le RO (RO 2020 1487). Des tirés à part des annexes
+mises à jour peuvent être obtenus auprès du Département fédéral des affaires étrangères,
+Direction du droit international public, 3003 Berne ou consultés sur le site Internet
+www.gesetze.li > LR-Nr. 170.551.95.
 
 9
 
