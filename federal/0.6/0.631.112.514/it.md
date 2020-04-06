@@ -4,12 +4,12 @@ sr: "0.631.112.514"
 eli: "https://fedlex.data.admin.ch/eli/cc/39/551_565_576"
 title: "Trattato di unione doganale conchiuso il 29 marzo 1923 tra la Confederazione Svizzera e il Principato del Liechtenstein (con Protocollo finale e allegati)"
 lang: "it"
-version: "2010-12-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/39/551_565_576/20101210/it/pdf-a/fedlex-data-admin-ch-eli-cc-39-551_565_576-20101210-it-pdf-a.pdf"
+version: "2020-04-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/39/551_565_576/20200407/it/pdf-a/fedlex-data-admin-ch-eli-cc-39-551_565_576-20200407-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
+Traduzione
 
 0.631.112.514
 
@@ -17,20 +17,20 @@ Trattato di unione doganale
 conchiuso tra la Confederazione Svizzera
 e il Principato del Liechtenstein
 Conchiuso il 29 marzo 1923
-Approvato dall’Assemblea federale il 21 dicembre 19232
+Approvato dall’Assemblea federale il 21 dicembre 19231
 Istrumenti di ratificazione scambiati il 28 dicembre 1923
 Entrato in vigore il 1° gennaio 1924
 
-(Stato 10 dicembre 2010)
+(Stato 7 aprile 2020)
 
 Il Consiglio federale svizzero
 e
 Sua Altezza il Principe regnante di Liechtenstein,
 animati dal desiderio di render più stretti ed intimi i rapporti amichevoli esistenti tra
-la Svizzera e il Principato di Liechtenstein,
+la Svizzera e il Principato di Liechtenstein;
 e avendo l’intenzione di conchiudere un trattato allo scopo di unire il Principato di
 Liechtenstein al territorio doganale svizzero, restando riservati i diritti di sovranità di
-sua Altezza il Principe di Liechtenstein,
+sua Altezza il Principe di Liechtenstein;
 hanno nominato quali loro plenipotenziari:
 (Seguono i nomi dei plenipotenziari)
 i quali, scambiati i loro pieni poteri e trovatili in buona forma regolare convennero
@@ -45,21 +45,19 @@ Alla frontiera tra la Svizzera e il Liechtenstein non potranno perciò, né da u
 né dall’altra, finché dura il presente Trattato, essere riscossi dazi doganali o imposti
 limitazioni e divieti di importazione e di esportazione, a meno che limitazioni e
 divieti di questa natura non vengano ammessi nel traffico tra Cantone e Cantone.
+Art. 2
+Tutti i dazi riscossi in applicazione della legislazione federale in vigore nel Principato in conformità dell’art. 4 del presente Trattato, e dei trattati in vigore considerati
 
 CS 11 149; FF 1923 II 374 ediz. ted. 1923 II 397 ediz. franc.
 1
-Il testo originale è pubblicato sotto lo stesso numero nell’ediz. ted. della presente Raccolta.
-2
 RU 39 575
 
 1
 
 0.631.112.514
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
-Art. 2
-Tutti i dazi riscossi in applicazione della legislazione federale in vigore nel Principato in conformità dell’art. 4 del presente Trattato, e dei trattati in vigore considerati
 dall’art. 7, nonché le multe inflitte in applicazione del diritto federale saranno pagati
 in moneta svizzera.
 La Confederazione Svizzera, da parte sua, pagherà parimente in moneta svizzera le
@@ -89,9 +87,6 @@ Non sono comprese in queste disposizioni le prescrizioni della legislazione fede
 che impongono prestazioni finanziarie alla Confederazione.
 Art. 5
 Il Principato di Liechtenstein, per quanto il Consiglio federale svizzero dovesse stimarlo necessario,
-
-2
-
 1.
 
 metterà in vigore, sul suo territorio, la legislazione federale sulla proprietà
@@ -106,12 +101,15 @@ le convenzioni internazionali sulla proprietà industriale, letteraria e artisti
 di cui la Svizzera è parte contraente, nonché le convenzioni particolari che
 quest’ultima ha conchiuso in questa materia con altri paesi.
 
+Nel caso in cui, da parte sua, il Principato di Liechtenstein manifestasse la volontà di
+riconoscere per il territorio del Liechtenstein, le disposizioni legali indicate nel presente articolo, nonché di applicare, nel Principato, le convenzioni internazionali
+
+2
+
 Trat. di unione doganale con il Liechtenstein
 
 0.631.112.514
 
-Nel caso in cui, da parte sua, il Principato di Liechtenstein manifestasse la volontà di
-riconoscere per il territorio del Liechtenstein, le disposizioni legali indicate nel presente articolo, nonché di applicare, nel Principato, le convenzioni internazionali
 menzionate, la Confederazione Svizzera darà mano in ogni tempo per stabilire l’ordinamento confacente.
 Art. 6
 Per quanto concerne la legislazione ch’esso deve applicare sul suo territorio in conformità degli art. 4 e 5, al Principato di Liechtenstein è fatta la stessa situazione giuridica che spetta ai Cantoni svizzeri.
@@ -125,18 +123,19 @@ nei negoziati che, nel periodo della durata del presente Trattato, avranno luogo
 terzi Stati allo scopo di concludere questi trattati con validità per il Principato.
 Nel caso di trattati commerciali e doganali con l’Austria, il Governo del Principato
 deve essere sentito prima della conclusione di essi.
-Art. 8bis3
+Art. 8bis2
 Il presente Trattato non limita il diritto del Principato del Liechtenstein di diventare
 Parte contraente a convenzioni internazionali o membro di organizzazioni internazionali di cui la Svizzera fa parte.
 Qualora la Svizzera non sia parte di simili convenzioni o organizzazioni, l’adesione
-del Principato del Liechtenstein necessita di uno speciale accordo tra la Confederazione svizzera e il Principato del Liechtenstein.4
+del Principato del Liechtenstein necessita di uno speciale accordo tra la Confederazione svizzera e il Principato del Liechtenstein.3
 Art. 9
 Le leggi e le altre prescrizioni federali applicabili nel Principato di Liechtenstein
 all’entrata in vigore del presente Trattato sono enumerate al I allegato al presente
 Trattato, i trattati internazionali applicabili nel Principato all’allegato II.
+Queste disposizioni saranno pubblicate nelle forme adeguate dal Governo del Principato prima dell’entrata in vigore del Trattato.
 
+2
 3
-4
 
 Introdotto dall’art. 1 dell’Acc. del 26 nov. 1990, approvato dall’AF il 21 giu. 1991,
 in vigore dal 28 ago. 1991 (RU 1991 2212 2211; FF 1991 I 473).
@@ -147,9 +146,8 @@ e in vigore dal 1° mag. 1995 (RU 1995 3825 3813; FF 1994 V 601).
 
 0.631.112.514
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
-Queste disposizioni saranno pubblicate nelle forme adeguate dal Governo del Principato prima dell’entrata in vigore del Trattato.
 Art. 10
 Le disposizioni che completano e modificano la legislazione federale elencata all’allegato I, nonché i trattati all’allegato II, saranno dal Consiglio federale comunicate al
 Governo del Principato che provvederà pure a pubblicarle.
@@ -161,7 +159,7 @@ Capo III:
 Servizio doganale
 Art. 11
 Il servizio doganale alla frontiera del Liechtenstein coll’Austria sarà assunto
-dall’Amministrazione delle dogane …5
+dall’Amministrazione delle dogane …4
 Art. 12
 A richiesta delle autorità doganali svizzere, il Governo del Principato provvederà a
 che la linea di confine verso il Vorarlberg sia resa facilmente riconoscibile con cippi
@@ -176,7 +174,10 @@ permesse dalla dogana.
 Art. 15
 Saranno istituiti uffici doganali alle stazioni di Schaan-Vaduz e Nendeln pel disbrigo
 delle operazioni doganali nel traffico ferroviario da e per il Liechtenstein.
-5
+L’Amministrazione delle dogane svizzere stabilirà le competenze di questi uffici in
+materia di operazioni doganali secondo le esigenze del traffico.
+
+4
 
 4
 
@@ -187,8 +188,6 @@ Trat. di unione doganale con il Liechtenstein
 
 0.631.112.514
 
-L’Amministrazione delle dogane svizzere stabilirà le competenze di questi uffici in
-materia di operazioni doganali secondo le esigenze del traffico.
 Per i treni diretti che non si fermano nel territorio del Principato le operazioni doganali saranno sbrigate a Buchs.
 La fermata di Schaanwald è soppressa.
 Art. 16
@@ -222,7 +221,7 @@ l’uniforme e le armi del corpo svizzero delle guardie di confine.
 
 0.631.112.514
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 Art. 21
 Tutte le mutazioni nei ruoli del personale svizzero occupato nel Principato di Liechtenstein saranno comunicate al Governo del Principato. I reclami fondati, formulati
@@ -250,7 +249,7 @@ nonché i membri delle loro famiglie che vivono in economia domestica con essi,
 sempreché siano cittadini svizzeri, hanno il loro domicilio legale a Buchs.
 Art. 24
 I reati commessi nel territorio del Principato di Liechtenstein da funzionari e da
-impiegati svizzeri che ivi esercitano le loro funzioni, nonché da membri di nazionalità svizzera6 delle loro famiglie viventi in economia domestica con essi, sono perseguiti e giudicati dalle autorità che sarebbero competenti a perseguirli e giudicarli se i
+impiegati svizzeri che ivi esercitano le loro funzioni, nonché da membri di nazionalità svizzera5 delle loro famiglie viventi in economia domestica con essi, sono perseguiti e giudicati dalle autorità che sarebbero competenti a perseguirli e giudicarli se i
 reati fossero stati commessi nel distretto di Werdenberg. In questi casi sono applicabili il diritto penale e la procedura penale in vigore nel Cantone di San Gallo.
 Il Governo del Principato farà arrestare l’imputato o il reo condannato a domanda
 dell’autorità svizzera competente o, dato il caso, di sua iniziativa; in ogni caso esso
@@ -261,7 +260,7 @@ loro domandata.
 Le autorità svizzere competenti a perseguire reati di questa specie sono autorizzate,
 dandone previo avviso al Governo del Principato, a entrare nel territorio del Principato di Liechtenstein e a compiervi atti del loro ufficio.
 
-6
+5
 
 6
 
@@ -289,34 +288,35 @@ L’Amministrazione delle dogane svizzere si riserva pure di impiegare fuori del
 svizzere.
 
 Capo V:
-Perseguimento e punizione delle contravvenzioni alla legislazione
-federale applicabile nel Principato di Liechtenstein
+Perseguimento e punizione delle contravvenzioni alla legislazione federale applicabile nel Principato di Liechtenstein
 Art. 27
 Le contravvenzioni alla legislazione federale applicabile nel territorio del Principato
 di Liechtenstein in virtù del presente Trattato vengono perseguite e giudicate in
 conformità della legge federale sul modo di procedere nei casi di contravvenzione
-alle leggi fiscali e di polizia della Confederazione del 30 giugno 18497, per quanto
+alle leggi fiscali e di polizia della Confederazione del 30 giugno 18496, per quanto
 questa procedura sia prevista dalla legislazione federale.
+Il tribunale cantonale del Cantone di San Gallo è designato come istanza d’appello ai
+sensi dell’articolo 17, capoverso 57 della legge federale del 30 giugno 1849 e la
 
+6
 7
 
 [RU I 88, 28 127 art. 227 cpv. 2. CS 3 286 art. 342 cpv. 2 n. 1]. Ora: conformemente al
 DPA (RS 313.0).
+Ora: ai sensi dell’art. 80 DPA (RS 313.0).
 
 7
 
 0.631.112.514
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
-Il tribunale cantonale del Cantone di San Gallo è designato come istanza d’appello ai
-sensi dell’articolo 17, capoverso 58 della legge federale del 30 giugno 1849 e la
 Corte di Cassazione del Tribunale svizzero è designata come tribunale di cassazione
-ai sensi dell’articolo 189 della stessa legge.
+ai sensi dell’articolo 188 della stessa legge.
 Art. 28
 Le contravvenzioni alla legislazione federale applicabile nel Principato di Liechtenstein in virtù del presente Trattato e che non devono essere perseguite a stregua della
 legge federale sul modo di procedere nei casi di contravvenzione alle leggi fiscali e
-di polizia della Confederazione del 30 giugno 184910, sono giudicate dal tribunale di
+di polizia della Confederazione del 30 giugno 18499, sono giudicate dal tribunale di
 prima istanza del Principato, sempreché dette contravvenzioni debbano essere giudicate direttamente dai tribunali cantonali per disposizione della legislazione federale,
 o dal tribunale di prima istanza del Principato per ordinanza del Consiglio federale o
 di un’autorità designata da esso.
@@ -325,7 +325,7 @@ Principato deve essere proposto al tribunale cantonale del Cantone di San Gallo,
 conformità della procedura penale del Cantone di San Gallo.
 Resta riservato il diritto di ricorso in cassazione previsto dagli articoli 160 e seguenti
 della legge federale sull’organizzazione giudiziaria federale del 22 marzo 1893/
-6 ottobre 191111.
+6 ottobre 191110.
 Art. 29
 Nei casi indicati agli articoli 27 e 28, alle autorità del Principato spettano i medesimi
 diritti e obblighi che hanno le autorità cantonali.
@@ -335,33 +335,29 @@ dell’articolo 4 del presente Trattato.
 Art. 31
 Per l’esecuzione delle condanne pronunciate in virtù della legislazione federale
 applicabile sul territorio del Principato in conformità del presente Trattato, il Principato di Liechtenstein si trova nella stessa situazione giuridica dei Cantoni svizzeri.
-
+Art. 32
+Il diritto di grazia per le pene, applicate in virtù della legislazione federale in vigore
+nel territorio del Principato di Liechtenstein in conformità del presente Trattato,
+appartiene esclusivamente alle autorità federali.
 8
 9
 10
-11
 
 8
 
-Ora: ai sensi dell’art. 80 DPA (RS 313.0).
 Ora: ai sensi dell’art. 83 DPA (RS 313.0).
 [RU I 88, 28 127 art. 227 cpv. 2. CS 3 286 art. 342 cpv. 2 n. 1]. Ora: conformemente al
 DPA (RS 313.0).
 [RU 28 127 393, 37 802, 43 453 art. 80 cpv. 2, 44 749, 50 583 art. 16 lett. c e in fine,
 disp. fin. mod. del 20 giu. 1947, 769 art. 342 cpv. 2 n. 4. CS 3 499 art. 169]. A partire
-dal 1° gen. 2011 vedi il Codice di procedura penale del 5 ott. 2007 (RS 312.0)
+dal 1° gen. 2011 vedi il Codice di procedura penale del 5 ott. 2007 (RS 312.0).
 
 Trat. di unione doganale con il Liechtenstein
 
 0.631.112.514
 
-Art. 32
-Il diritto di grazia per le pene, applicate in virtù della legislazione federale in vigore
-nel territorio del Principato di Liechtenstein in conformità del presente Trattato,
-appartiene esclusivamente alle autorità federali.
-
 Capo VI:
-Polizia degli stranieri12
+Polizia degli stranieri11
 Art. 33
 La Confederazione Svizzera si dichiara pronta a rinunciare al controllo sulla polizia
 degli stranieri al confine tra la Svizzera e il Liechtenstein, per quanto e fino a quando il Principato di Liechtenstein provvederà che si evitino violazioni delle prescrizioni svizzere sulla polizia degli stranieri, il domicilio, la dimora, ecc.
@@ -383,7 +379,13 @@ Principato siano giudicati insufficienti dal Consiglio federale.
 Il Principato di Liechtenstein si impegna, in questo caso, a rimborsare alla Confederazione Svizzera le spese causate dal ristabilimento del controllo di polizia sugli
 stranieri al confine tra la Svizzera e il Liechtenstein.
 
-12
+Capo VII:
+Prestazioni finanziarie della Confederazione al Principato di
+Liechtenstein
+Art. 35
+1. Come quota spettantegli dal ricavo dei dazi ed emolumenti riscossi in esecuzione
+delle leggi federali applicabili nel Principato a norma del presente trattato il Liechtenstein riceve, per testa di popolazione, l’uguale dell’importo ottenuto dividendo i
+11
 
 Vedi anche l’Acc. quadro del 3 dic. 2008 tra la Confederazione Svizzera e il Principato
 del Liechtenstein sulla cooperazione in materia di rilascio del visto, di entrata e di soggiorno nonché sulla cooperazione di polizia nell’area di confine (RS 0.360.514.2).
@@ -392,14 +394,8 @@ del Liechtenstein sulla cooperazione in materia di rilascio del visto, di entrat
 
 0.631.112.514
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
-Capo VII:
-Prestazioni finanziarie della Confederazione al Principato
-di Liechtenstein
-Art. 35
-1. Come quota spettantegli dal ricavo dei dazi ed emolumenti riscossi in esecuzione
-delle leggi federali applicabili nel Principato a norma del presente trattato il Liechtenstein riceve, per testa di popolazione, l’uguale dell’importo ottenuto dividendo i
 proventi dell’amministrazione delle dogane svizzere, previa deduzione delle spese,
 per il numero totale degli abitanti della Svizzera e del Liechtenstein.
 2. Contano come proventi dell’amministrazione delle dogane svizzere le entrate
@@ -410,22 +406,25 @@ doganale o di monopolio. Contano come spese dell’amministrazione delle dogane
 gli importi iscritti nelle uscite, sotto la voce «Amministrazione delle dogane», del
 conto di Stato della Confederazione.
 Il numero degli abitanti è rappresentato dall’effettivo della popolazione come risulta
-dall’ultimo censimento eseguito nella Svizzera o nel Liechtenstein.13
+dall’ultimo censimento eseguito nella Svizzera o nel Liechtenstein.12
 Questa somma comprende gli eventuali sussidi che la Confederazione dovrebbe
 pagare in virtù della legislazione federale applicabile nel territorio del Liechtenstein
 ma che, fermo restando l’articolo 37 del Trattato, non sono concessi al Principato, in
 conformità dell’articolo 4, capoverso 2.
-Art. 3614
+Art. 3613
 La norma prevista nell’articolo 35, primo capoverso, per il calcolo della quota spettante al Liechtenstein dal ricavo dei dazi e altri emolumenti, come pure del contributo del Principato alle spese dell’amministrazione delle dogane può essere modificata mediante accordo tra i due Governi, nel caso in cui un considerevole mutamento delle circostanze lo esigesse.
-Art. 3715
+Art. 3714
 L’Amministrazione federale delle contribuzioni terrà un conto speciale dei proventi
 riscossi nel Principato del Liechtenstein in applicazione della legge federale del
-27 giugno 197316 sulle tasse di bollo. Il conto sarà chiuso ogni anno alla fine
+27 giugno 197315 sulle tasse di bollo. Il conto sarà chiuso ogni anno alla fine
 dell’anno civile e l’importo dei proventi netti, dedotta la parte delle spese amministrative, sarà versato al Governo del Principato. La parte delle spese amministrative
+della Confederazione Svizzera si compone dell’1 per cento degli introiti netti e di un
+forfait annuo fisso di 30i000 franchi.
+
+12
 13
 14
 15
-16
 
 10
 
@@ -440,9 +439,6 @@ RS 641.10
 Trat. di unione doganale con il Liechtenstein
 
 0.631.112.514
-
-della Confederazione Svizzera si compone dell’1 per cento degli introiti netti e di un
-forfait annuo fisso di 30i000 franchi.
 
 Capo VIII:
 Disposizioni transitorie e finali
@@ -471,16 +467,15 @@ Art. 43
 Le contestazioni relative all’interpretazione del presente Trattato, qualora non possano essere risolte in via diplomatica, devono essere sottoposte a un tribunale arbitrale. In caso di una contestazione di questa natura ognuna delle parti contraenti
 designa un arbitro. Qualora i due arbitri non possano accordarsi designano essi stessi
 un capo arbitro.
-
+Art. 44
+Il presente Trattato sarà ratificato e lo scambio delle ratificazioni avrà luogo a Berna
+più presto possibile.
 11
 
 0.631.112.514
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
-Art. 44
-Il presente Trattato sarà ratificato e lo scambio delle ratificazioni avrà luogo a Berna
-più presto possibile.
 Art. 45
 Il presente Trattato entra in vigore il 1° gennaio 1924.
 In fede di che, i plenipotenziari hanno firmato il presente Trattato e vi hanno apposto
@@ -505,9 +500,9 @@ E. Beck
 Trat. di unione doganale con il Liechtenstein
 
 Protocollo finale
-I. ... 17
+I. ...16
 II. Le Parti contraenti convengono inoltre che, con riserva dell’esecuzione delle prescrizioni della legislazione federale applicabile nel Principato di Liechtenstein in
-conformità del Trattato che precede, sarà di massima permesso l’alpeggio del bestiame del Liechtenstein nel Vorarlberg in applicazione dell’articolo 75, capoverso 3, del regolamento per l’esecuzione della legge federale sulle misure per combattere le epizoozie del 30 agosto 192018.
+conformità del Trattato che precede, sarà di massima permesso l’alpeggio del bestiame del Liechtenstein nel Vorarlberg in applicazione dell’articolo 75, capoverso 3, del regolamento per l’esecuzione della legge federale sulle misure per combattere le epizoozie del 30 agosto 192017.
 Qualora, in conformità di queste prescrizioni, il bestiame condotto all’alpeggio nel
 Vorarlberg dovesse al suo ritorno essere sottoposto a quarantena, resta inteso che
 questa quarantena sarà fatta sul territorio del Liechtenstein sempreché siano adempiute le condizioni richieste dalla polizia sulle epizoozie.
@@ -529,8 +524,8 @@ G. Motta
 
 E. Beck
 
+16
 17
-18
 
 Abrogato dallo scambio di note dei 29 giu. 2009/10 dic. 2010, con effetto dal 10 dic. 2010
 (RU 2010 6409).
@@ -542,42 +537,24 @@ Vedi ora l’O del 27 giu. 1995 sulle epizoozie (RS 916.401).
 
 0.631.112.514
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
-Allegato 119
+Allegati18
+Elenco
+Allegato I
+Allegato II
 
-Elenco degli atti normativi federali
-
-19
+18
 
 14
 
-Questi allegati non sono più pubblicati nella RU (RU 1998 2336). Estratti periodicamente
-aggiornati si possono richiedere al Dipartimento federale degli affari esteri, Direzione del
-diritto internazionale pubblico, 3003 Berna o possono essere consultati sul sito Internet
-della Landesgesetzblatt del Liechtenstein: www.gesetze.li > Suchen > LR-Nr.
-170.551.631.
+– Elenco degli atti normativi federali applicabili al Principato
+del Liechtenstein
+– Elenco dei trattati internazionali applicabili al Principato
+del Liechtenstein
 
-Trat. di unione doganale con il Liechtenstein
-
-0.631.112.514
-Allegato 220
-
-Elenco dei trattati internazionali applicabili al Principato del
-Liechtenstein
-
-20
-
-Questi allegati non sono più pubblicati nella RU (RU 1998 2336). Estratti periodicamente
-aggiornati si possono richiedere al Dipartimento federale degli affari esteri, Direzione del
-diritto internazionale pubblico, 3003 Berna o possono essere consultati sul sito Internet
-della Landesgesetzblatt del Liechtenstein: www.gesetze.li > Suchen > LR-Nr.
-170.551.631.
-
-15
-
-0.631.112.514
-
-16
-
-Ordinamento generale
+Gli Allegati I e II sono stati aggiornati dal 27 ottobre 1998 (RU 1998 2336) periodicamente e dal 21 giugno 2005 ogni semestre, l’ultima volta il 7 aprile 2020 (stato: al 31 dicembre 2019).
+Questi allegati non sono pubblicati nella RU (RU 2020 1479). Estratti aggiornati ogni
+semestre si possono richiedere al Dipartimento federale degli affari esteri, Direzione del
+diritto internazionale pubblico, 3003 Berna o possono essere consultati sul sito Internet:
+www.gesetze.li > LR-Nr. 170.551.631.
