@@ -4,8 +4,8 @@ sr: "0.951.951.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1981/1715_1715_1715"
 title: "Währungsvertrag vom 19. Juni 1980 zwischen der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein (mit Anlage und Briefwechsel)"
 lang: "de"
-version: "1998-11-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1715_1715_1715/19981103/de/pdf-a/fedlex-data-admin-ch-eli-cc-1981-1715_1715_1715-19981103-de-pdf-a.pdf"
+version: "2020-04-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1715_1715_1715/20200407/de/pdf-a/fedlex-data-admin-ch-eli-cc-1981-1715_1715_1715-20200407-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 16. Juni 19811
 Ratifikationsurkunden ausgetauscht am 26. Oktober 1981
 In Kraft getreten am 25. November 1981
 
-(Stand am 3. November 1998)
+(Stand am 7. April 2020)
 
 Der Schweizerische Bundesrat
 und
@@ -349,9 +349,11 @@ die im Fürstentum Liechtenstein anwendbar sind
 
 7
 
-Die Anlage wird in der AS nicht mehr veröffentlicht (AS 1981 1715, 1998 2534). Separatdrucke der halbjährlich bereinigten Anlage können bezogen werden beim Eidgenössischen Departement für auswärtige Angelegenheiten, Direktion für Völkerrecht, 3003
-Bern oder auf der Internetseite des Landesgesetzblattes von Liechtenstein konsultiert
-werden www.gesetze.li > Suchen > LR-Nr. 170.551.95
+Es wird mitgeteilt, dass diese Anlage seit dem 3. November 1998 (AS 1981 1715, 1998
+2534, 2020 1487) regelmässig und seit dem 21. Juni 2005 halbjährlich, letztmals auf den
+7. April 2020 (Stand: 31. Dezember 2019), bereinigt worden ist.
+Diese Anlage wird in der AS nicht publiziert (AS 2020 1487). Separatdrucke der halbjährlich bereinigten Anlage können bezogen werden beim Eidgenössischen Departement
+für auswärtige Angelegenheiten, Direktion für Völkerrecht, 3003 Bern oder auf der Internetseite www.gesetze.li > LR-Nr. 170.551.95 konsultiert werden.
 
 9
 
