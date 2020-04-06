@@ -4,8 +4,8 @@ sr: "0.631.112.514"
 eli: "https://fedlex.data.admin.ch/eli/cc/39/551_565_576"
 title: "Vertrag vom 29. März 1923 zwischen der Schweiz und Liechtenstein über den Anschluss des Fürstentums Liechtenstein an das schweizerische Zollgebiet (mit Schlussprotokoll und Anhängen)"
 lang: "de"
-version: "2010-12-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/39/551_565_576/20101210/de/pdf-a/fedlex-data-admin-ch-eli-cc-39-551_565_576-20101210-de-pdf-a.pdf"
+version: "2020-04-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/39/551_565_576/20200407/de/pdf-a/fedlex-data-admin-ch-eli-cc-39-551_565_576-20200407-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 21. Dezember 19231
 Ratifikationsurkunden ausgetauscht am 28. Dezember 1923
 In Kraft getreten am 1. Januar 1924
 
-(Stand am 10. Dezember 2010)
+(Stand am 7. April 2020)
 
 Der Schweizerische Bundesrat
 und
@@ -45,7 +45,9 @@ An der schweizerisch-liechtensteinischen Grenze dürfen daher während der Dauer
 dieses Vertrages von keiner Seite Abgaben erhoben sowie Beschränkungen und
 Verbote der Ein- und Ausfuhr erlassen werden, sofern solche nicht im Verkehr von
 Kanton zu Kanton als zulässig erklärt werden.
-
+Art. 2
+Alle Abgaben, die in Anwendung der nach Artikel 4 dieses Vertrages im Fürstentum
+geltenden Bundesgesetzgebung und der nach Artikel 7 geltenden Staatsverträge
 BS 11 160; BBl 1923 II 374
 1
 AS 39 550
@@ -56,9 +58,6 @@ AS 39 550
 
 Zollordnung im Allgemeinen
 
-Art. 2
-Alle Abgaben, die in Anwendung der nach Artikel 4 dieses Vertrages im Fürstentum
-geltenden Bundesgesetzgebung und der nach Artikel 7 geltenden Staatsverträge
 erhoben werden, sowie die in Anwendung eidgenössischen Rechtes ausgesprochenen Bussen sind in schweizerischer Währung zu entrichten.
 Die Schweizerische Eidgenossenschaft ihrerseits wird die nach Massgabe dieses
 Vertrages dem Fürstentum zu bezahlenden Beträge ebenfalls in schweizerischer
@@ -86,9 +85,6 @@ Bundesgesetzgebung, durch welche eine Beitragspflicht des Bundes begründet wird
 Art. 5
 Das Fürstentum Liechtenstein wird, sofern es der Schweizerische Bundesrat als
 notwendig erachten sollte, für das Gebiet des Fürstentums
-
-2
-
 1.
 
 die Bundesgesetzgebung über gewerbliches, literarisches und künstlerisches
@@ -102,12 +98,14 @@ auch für das liechtensteinische Landesgebiet anerkennen;
 die internationalen Übereinkünfte über gewerbliches, literarisches und künstlerisches Eigentum, denen die Schweiz angehört sowie die von der Schweiz
 über diese Rechtsgebiete mit andern Ländern getroffenen Sondervereinbarungen im Sinne des Artikels 7 des Vertrages zur Anwendung bringen.
 
-Anschluss des Fürstentums Liechtenstein
-an das schweizerische Zollgebiet. Vertrag mit Liechtenstein
+Die Schweizerische Eidgenossenschaft wird, falls das Fürstentum Liechtenstein seinerseits vorher den Willen bekunden sollte, die in gegenwärtigem Artikel angeführten Gesetzesbestimmungen für das liechtensteinische Gebiet anzuerkennen und die
+
+2
+
+Anschluss an das schweizerische Zollgebiet. Vertrag mit Liechtenstein
 
 0.631.112.514
 
-Die Schweizerische Eidgenossenschaft wird, falls das Fürstentum Liechtenstein seinerseits vorher den Willen bekunden sollte, die in gegenwärtigem Artikel angeführten Gesetzesbestimmungen für das liechtensteinische Gebiet anzuerkennen und die
 erwähnten internationalen Vereinbarungen im Fürstentum anzuwenden, zu einer
 entsprechenden Regelung jederzeit Hand bieten.
 Art. 6
@@ -131,6 +129,9 @@ Schweiz angehört, wird durch diesen Vertrag nicht eingeschränkt.
 Gehört die Schweiz solchen Übereinkommen oder Organisationen nicht an, bedarf
 die Mitgliedschaft des Fürstentums Liechtenstein einer besonderen Vereinbarung
 zwischen der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein.3
+Art. 9
+Die mit dem Inkrafttreten dieses Vertrages im Fürstentum Liechtenstein anwendbaren bundesrechtlichen Erlasse sind in Anlage I, die in Liechtenstein anwendbaren
+Staatsverträge in Anlage II des vorliegenden Vertrages angeführt.
 
 2
 3
@@ -146,9 +147,6 @@ Eingefügt durch Art. 1 des Vertrages vom 2. Nov. 1994, von der BVers genehmigt 
 
 Zollordnung im Allgemeinen
 
-Art. 9
-Die mit dem Inkrafttreten dieses Vertrages im Fürstentum Liechtenstein anwendbaren bundesrechtlichen Erlasse sind in Anlage I, die in Liechtenstein anwendbaren
-Staatsverträge in Anlage II des vorliegenden Vertrages angeführt.
 Die Fürstliche Regierung wird diese Bestimmungen vor dem Inkrafttreten des Vertrages auf geeignete Weise öffentlich bekanntmachen.
 Art. 10
 Alle Ergänzungen und Abänderungen der in Anlage I erwähnten Bundesgesetzgebung und der in Anlage II erwähnten Staatsverträge werden vom Schweizerischen
@@ -171,6 +169,10 @@ Sorge tragen, dass durch Grenzsteine und ähnliche Hilfsmittel der Verlauf der G
 Art. 13
 Die im Fürstentum Liechtenstein zu errichtenden Zollämter werden als «Schweizerische Zollämter im Fürstentum Liechtenstein» bezeichnet und mit den Wappen der
 beiden Staaten versehen.
+Art. 14
+Die im Fürstentum Liechtenstein zu errichtenden Zollämter und Wachtposten sowie
+die Zollstrassen werden von der schweizerischen Oberzolldirektion unter Mitteilung
+an die Fürstliche Regierung festgesetzt.
 
 4
 
@@ -179,15 +181,10 @@ beiden Staaten versehen.
 Satzteil aufgehoben durch Art. 1 des Vertrages vom 2. Nov. 1994, von der BVers
 genehmigt am 12. Dez. 1994 (AS 1995 3825 3813; BBl 1994 V 661).
 
-Anschluss des Fürstentums Liechtenstein
-an das schweizerische Zollgebiet. Vertrag mit Liechtenstein
+Anschluss an das schweizerische Zollgebiet. Vertrag mit Liechtenstein
 
 0.631.112.514
 
-Art. 14
-Die im Fürstentum Liechtenstein zu errichtenden Zollämter und Wachtposten sowie
-die Zollstrassen werden von der schweizerischen Oberzolldirektion unter Mitteilung
-an die Fürstliche Regierung festgesetzt.
 Art. 15
 Für die Zollabfertigung im Bahnverkehr von und nach dem Fürstentum werden auf
 den Stationen Schaan-Vaduz und Nendeln Zollämter errichtet.
@@ -210,12 +207,6 @@ Art. 18
 Alle Behörden des Fürstentums Liechtenstein werden den schweizerischen Zollbeamten und Angestellten bei ihren Dienstverrichtungen den nämlichen Beistand
 gewähren wie die kantonalen Behörden auf schweizerischem Gebiet.
 
-5
-
-0.631.112.514
-
-Zollordnung im Allgemeinen
-
 Vierter Abschnitt
 Das Zollpersonal
 Art. 19
@@ -225,6 +216,13 @@ Dienstangelegenheiten, insbesondere bezüglich der Disziplin, ausschliesslich de
 schweizerischen Behörden.
 Die Fürstliche Regierung wird die Zollbeamten und -angestellten, die im Gebiete des
 Fürstentums ihren Dienst ausüben, mit Legitimationen versehen.
+
+5
+
+0.631.112.514
+
+Zollordnung im Allgemeinen
+
 Art. 20
 Die schweizerischen Grenzwächter tragen auch im Fürstentum Liechtenstein Uniform und Bewaffnung des schweizerischen Grenzwachtkorps.
 Art. 21
@@ -247,14 +245,6 @@ der Grundsteuern.
 Art. 23
 Die im Fürstentum Liechtenstein stationierten schweizerischen Beamten und Angestellten und ihre mit ihnen in gemeinsamem Haushalte lebenden Angehörigen,
 soweit sie schweizerische Staatsangehörige sind, haben ihren zivilrechtlichen Wohnsitz in Buchs.
-
-6
-
-Anschluss des Fürstentums Liechtenstein
-an das schweizerische Zollgebiet. Vertrag mit Liechtenstein
-
-0.631.112.514
-
 Art. 24
 Strafbare Handlungen, die im Fürstentum Liechtenstein von dort stationierten
 schweizerischen Beamten und Angestellten schweizerischer Nationalität und von in
@@ -264,6 +254,13 @@ Kanton St. Gallen geltende Straf- und Strafprozessrecht Anwendung.
 Die Fürstliche Regierung wird den Angeschuldigten oder Verurteilten auf Requisition der zuständigen schweizerischen Behörde oder gegebenenfalls von sich aus
 verhaften lassen; sie hat ihn aber in jedem Falle unverzüglich den schweizerischen
 Behörden zu übergeben.
+
+6
+
+Anschluss an das schweizerische Zollgebiet. Vertrag mit Liechtenstein
+
+0.631.112.514
+
 Die fürstlichen Behörden haben ferner die zur Sicherung erforderlichen Massnahmen zu treffen und den zuständigen schweizerischen Behörden jede erbetene
 Rechtshilfe zu gewähren.
 Die zur Verfolgung solcher strafbarer Handlungen zuständigen schweizerischen
@@ -289,12 +286,6 @@ Anwendung.
 Art. 26
 Liechtensteinische Staatsangehörige können in einer von der Zollverwaltung zu
 bestimmenden Zahl im schweizerischen Zolldienste angestellt werden, mit Ausnahme des Dienstes im Grenzwachtkorps.
-7
-
-0.631.112.514
-
-Zollordnung im Allgemeinen
-
 Die schweizerische Zollverwaltung behält sich vor, die im schweizerischen Zolldienste angestellten liechtensteinischen Staatsangehörigen auch ausserhalb des
 Gebietes des Fürstentums zu verwenden.
 
@@ -303,7 +294,15 @@ Verfolgung und Bestrafung von Widerhandlungen
 gegen die in Liechtenstein anwendbare Bundesgesetzgebung
 Art. 27
 Widerhandlungen gegen die kraft dieses Vertrages im Gebiete des Fürstentums
-Liechtenstein anwendbare Bundesgesetzgebung werden nach Massgabe des Bundesgesetzes vom 30. Juni 18495 betreffend das Verfahren bei Übertretung fiskalischer und polizeilicher Bundesgesetze verfolgt und beurteilt, sofern in der Bundesgesetzgebung dieses Verfahren vorgesehen ist.
+Liechtenstein anwendbare Bundesgesetzgebung werden nach Massgabe des Bun-
+
+7
+
+0.631.112.514
+
+Zollordnung im Allgemeinen
+
+desgesetzes vom 30. Juni 18495 betreffend das Verfahren bei Übertretung fiskalischer und polizeilicher Bundesgesetze verfolgt und beurteilt, sofern in der Bundesgesetzgebung dieses Verfahren vorgesehen ist.
 Als Appellationsinstanz nach Artikel 17 Absatz 56 des Bundesgesetzes vom 30. Juni
 1849 wird das Kantonsgericht des Kantons St. Gallen als Kassationsgericht nach
 Artikel 187 der Kassationshof des schweizerischen Bundesgerichtes bestimmt.
@@ -314,6 +313,12 @@ Gegen die vom fürstlichen Landgericht ausgefällten Urteile findet die Appellat
 das Kantonsgericht des Kantons St. Gallen in Anwendung des sanktgallischen Strafprozessrechtes9 statt.
 Das Rechtsmittel der Kassationsbeschwerde nach Artikel 160ff. des Bundesgesetzes
 vom 22. März 1893/6. Oktober 1911 betreffend die Organisation der Bundesrechtspflege10 bleibt vorbehalten.
+Art. 29
+In den in den Artikeln 27 und 28 genannten Fällen sind die Rechte und Pflichten der
+fürstlichen Behörden die gleichen wie diejenigen der kantonalen Behörden.
+Art. 30
+Die Zuständigkeit des Bundesstrafgerichts bleibt vorbehalten, soweit sie nach Massgabe der gestützt auf Artikel 4 dieses Vertrages im Fürstentum Liechtenstein geltenden Bundesgesetzgebung gegeben ist.
+
 5
 6
 7
@@ -336,16 +341,10 @@ Schluss, SchlB Änd. vom 20. Juni 1947 685 Art. 342 Abs. 2 Ziff. 4. BS 3 531 Art
 Ab 1. Jan. 2011 gilt die Schweizerische Strafprozessordnung vom 5. Okt. 2007
 (SR 312.0).
 
-Anschluss des Fürstentums Liechtenstein
-an das schweizerische Zollgebiet. Vertrag mit Liechtenstein
+Anschluss an das schweizerische Zollgebiet. Vertrag mit Liechtenstein
 
 0.631.112.514
 
-Art. 29
-In den in den Artikeln 27 und 28 genannten Fällen sind die Rechte und Pflichten der
-fürstlichen Behörden die gleichen wie diejenigen der kantonalen Behörden.
-Art. 30
-Die Zuständigkeit des Bundesstrafgerichts bleibt vorbehalten, soweit sie nach Massgabe der gestützt auf Artikel 4 dieses Vertrages im Fürstentum Liechtenstein geltenden Bundesgesetzgebung gegeben ist.
 Art. 31
 Mit Beziehung auf die Vollstreckung der Strafen, welche nach Massgabe der kraft
 des gegenwärtigen Vertrages im Gebiete des Fürstentums Liechtenstein anwendbaren Bundesgesetzgebung ausgesprochen worden sind, kommt dem Fürstentum die
@@ -363,8 +362,16 @@ Grenze zu verzichten, sofern und solange das Fürstentum Liechtenstein dafür So
 trägt, dass die Umgehung der schweizerischen Vorschriften über Fremdenpolizei,
 Niederlassung, Aufenthalt usw. vermieden wird.
 Die schweizerischen Zollorgane werden solchenfalls die fremdenpolizeiliche Grenzkontrolle an der liechtensteinisch-vorarlbergischen Grenze auf Grund von Vereinbarungen der beiden Regierungen unentgeltlich durchführen.
-
-11
+Sollte indessen durch besondere, vom Schweizerischen Bundesrate nicht verlangte
+Massnahmen der Liechtensteinischen Regierung das Zollpersonal für die Durchführung der Grenzkontrolle vermehrt werden müssen, so hat die Fürstliche Regierung
+die daraus entstehenden Kosten zu tragen.
+Die endgültige Entscheidung darüber, ob die vom Fürstentum Liechtenstein gemäss
+Absatz 1 dieses Artikels getroffenen Massnahmen genügend sind, steht ausschliesslich dem Schweizerischen Bundesrate zu.
+Über die Ausführung dieses Artikels werden sich die beiden Regierungen sowohl im
+allgemeinen wie bei Anständen im einzelnen Fall verständigen.
+Art. 34
+Die Schweizerische Eidgenossenschaft behält sich vor, die fremdenpolizeiliche
+Grenzkontrolle wieder an der schweizerisch-liechtensteinischen-Grenze vorzuneh11
 
 Siehe auch den Rahmenvertrag 3. Dez. 2008 zwischen der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein über die Zusammenarbeit im Bereich des
 Visumverfahrens, der Einreise und des Aufenthalts sowie über die polizeiliche Zusammenarbeit im Grenzraum (SR 0.360.514.2).
@@ -375,16 +382,7 @@ Visumverfahrens, der Einreise und des Aufenthalts sowie über die polizeiliche Z
 
 Zollordnung im Allgemeinen
 
-Sollte indessen durch besondere, vom Schweizerischen Bundesrate nicht verlangte
-Massnahmen der Liechtensteinischen Regierung das Zollpersonal für die Durchführung der Grenzkontrolle vermehrt werden müssen, so hat die Fürstliche Regierung
-die daraus entstehenden Kosten zu tragen.
-Die endgültige Entscheidung darüber, ob die vom Fürstentum Liechtenstein gemäss
-Absatz 1 dieses Artikels getroffenen Massnahmen genügend sind, steht ausschliesslich dem Schweizerischen Bundesrate zu.
-Über die Ausführung dieses Artikels werden sich die beiden Regierungen sowohl im
-allgemeinen wie bei Anständen im einzelnen Fall verständigen.
-Art. 34
-Die Schweizerische Eidgenossenschaft behält sich vor, die fremdenpolizeiliche
-Grenzkontrolle wieder an der schweizerisch-liechtensteinischen-Grenze vorzunehmen, wenn die vom Fürstentum Liechtenstein getroffenen Massnahmen vom Bundesrate als ungenügend erachtet werden.
+men, wenn die vom Fürstentum Liechtenstein getroffenen Massnahmen vom Bundesrate als ungenügend erachtet werden.
 Das Fürstentum Liechtenstein verpflichtet sich, der Schweizerischen Eidgenossenschaft solchenfalls die Kosten zu ersetzen, welche daraus entstehen, dass die fremdenpolizeiliche Grenzkontrolle an der schweizerisch-liechtensteinischen Grenze
 durchgeführt werden muss.
 
@@ -400,19 +398,6 @@ werden.12
 2. Als Einnahmen der Zollverwaltung gelten die in der Staatsrechnung der Schweizerischen Eidgenossenschaft des Jahres, für das der Anteil entrichtet wird, unter dem
 Titel «Zollverwaltung» ausgewiesenen Einnahmenbeträge, einschliesslich der Anteile des Fürstentums Liechtenstein, jedoch ohne die Einnahmenbeträge für Untermieten und Zoll- und Monopolbussen. Als Ausgaben der Zollverwaltung gelten die in
 der Staatsrechnung der Schweizerischen Eidgenossenschaft unter dem Titel «Zollverwaltung» ausgewiesenen Ausgabenbeträge.
-
-12
-
-10
-
-Fassung gemäss Art. 1 der Vereinb. vom 24. Sept. 1964, in Kraft seit 1. Jan. 1962
-(AS 1964 855).
-
-Anschluss des Fürstentums Liechtenstein
-an das schweizerische Zollgebiet. Vertrag mit Liechtenstein
-
-0.631.112.514
-
 Als Wohnbevölkerung gilt die Bevölkerung, wie sie nach dem Ergebnis der jeweiligen letzten Volkszählung als in der Schweiz bzw. in Liechtenstein wohnhaft ermittelt wurde.13
 In der Anteilsumme sind inbegriffen allfällige Beiträge des Bundes, die durch die
 übernommene Bundesgesetzgebung begründet würden, aber gemäss Artikel 4 Absatz 2 hiervor im Fürstentum nicht ausgerichtet werden, unter Vorbehalt von Artikel
@@ -420,7 +405,24 @@ In der Anteilsumme sind inbegriffen allfällige Beiträge des Bundes, die durch 
 Art. 3614
 Die in Artikel 35 Absatz 1 vorgesehene Berechnungsweise des liechtensteinischen
 Anteils an den Einnahmen aus den Zöllen und Gebühren und des Beitrages an die
-Kosten der Zollverwaltung kann, sofern eine wesentliche Änderung der massgebenden Tatsachenverhältnisse es erfordert, durch Vereinbarung zwischen den beiden
+Kosten der Zollverwaltung kann, sofern eine wesentliche Änderung der massgeben12
+13
+14
+
+10
+
+Fassung gemäss Art. 1 der Vereinb. vom 24. Sept. 1964, in Kraft seit 1. Jan. 1962
+(AS 1964 855).
+Fassung gemäss Art. 1 der Vereinb. vom 24. Sept. 1964, in Kraft seit 1. Jan. 1962
+(AS 1964 855).
+Fassung gemäss Art. 1 des Vertrages vom 22. Nov. 1950, von der BVers genehmigt am
+5. April 1951, in Kraft seit 21. Juni 1951 (AS 1952 118 117).
+
+Anschluss an das schweizerische Zollgebiet. Vertrag mit Liechtenstein
+
+0.631.112.514
+
+den Tatsachenverhältnisse es erfordert, durch Vereinbarung zwischen den beiden
 Regierungen abgeändert werden.
 Art. 3715
 Über die aus dem Fürstentum Liechtenstein aufgrund des Bundesgesetzes vom
@@ -435,26 +437,6 @@ Achter Abschnitt
 Art. 38
 Das Fürstentum Liechtenstein wird vor dem Inkrafttreten dieses Vertrages die Ausführungsbestimmungen erlassen, welche zur Vollziehung der in Liechtenstein anwendbaren Bundesgesetzgebung notwendig sind. Dieselben unterliegen der Genehmigung des Bundesrates insoweit, als für die entsprechenden kantonalen
 Ausführungsbestimmungen eine solche Genehmigung vorgesehen ist.
-
-13
-14
-15
-16
-
-Fassung gemäss Art. 1 der Vereinb. vom 24. Sept. 1964, in Kraft seit 1. Jan. 1962
-(AS 1964 855).
-Fassung gemäss Art. 1 des Vertrages vom 22. Nov. 1950, von der BVers genehmigt am
-5. April 1951, in Kraft seit 21. Juni 1951 (AS 1952 118 117).
-Fassung gemäss Art. 1 des Vertrages vom 2. Nov. 1994, von der BVers genehmigt am
-12. Dez. 1994 und in Kraft seit 1. Mai 1995 (AS 1995 3825 3813; BBl 1994 V 661).
-SR 641.10
-
-11
-
-0.631.112.514
-
-Zollordnung im Allgemeinen
-
 Art. 39
 Die schweizerische Zollverwaltung wird die erforderlichen Ausführungsbestimmungen zu diesem Vertrage erlassen.
 Art. 40
@@ -466,6 +448,20 @@ Art. 41
 Der gegenwärtige Vertrag wird auf die Dauer von fünf Jahren abgeschlossen.
 Sofern keiner der hohen vertragschliessenden Teile ein Jahr vor Ablauf dieser Frist
 seine Absicht bekanntgegeben hat, den Vertrag zu künden, bleibt dieser auch nach
+
+15
+16
+
+Fassung gemäss Art. 1 des Vertrages vom 2. Nov. 1994, von der BVers genehmigt am
+12. Dez. 1994 und in Kraft seit 1. Mai 1995 (AS 1995 3825 3813; BBl 1994 V 661).
+SR 641.10
+
+11
+
+0.631.112.514
+
+Zollordnung im Allgemeinen
+
 Ablauf der fünf Jahre ohne weiteres in Kraft bestehen, wobei beiden Teilen das
 Recht zukommt, den Vertrag jederzeit auf ein Jahr zu künden.
 Art. 42
@@ -476,14 +472,6 @@ Streitfragen, die sich auf die Auslegung des gegenwärtigen Vertrages beziehen, 
 sofern sie nicht auf diplomatischem Weg erledigt werden können, einem Schiedsgericht zur Beurteilung zu unterbreiten. Tritt dieser Fall ein, so bestellt jede der vertragschliessenden Parteien einen Schiedsrichter. Wenn sich die beiden Schiedsrichter über die Streitfrage nicht einigen können, so bestellen sie selbst einen Obmann.
 Art. 44
 Der gegenwärtige Vertrag wird ratifiziert, und es soll der Austausch der Ratifikationsurkunden baldmöglichst in Bern stattfinden.
-
-12
-
-0.631.112.514
-
-Anschluss des Fürstentums Liechtenstein
-an das schweizerische Zollgebiet. Vertrag mit Liechtenstein
-
 Art. 45
 Der gegenwärtige Vertrag tritt auf den 1. Januar 1924 in Kraft.
 Zu Urkund dessen haben die Bevollmächtigten den gegenwärtigen Vertrag mit ihren
@@ -500,11 +488,11 @@ Motta
 
 E. Beck
 
-13
+12
+
+Anschluss an das schweizerische Zollgebiet. Vertrag mit Liechtenstein
 
 0.631.112.514
-
-Zollordnung im Allgemeinen
 
 Schlussprotokoll
 I. …17
@@ -543,47 +531,33 @@ E. Beck
 17
 18
 
-14
-
 Aufgehoben durch Notenaustausch vom 29. Juni 2009/10. Dez. 2010, in Kraft seit
 10. Dez. 2010 (AS 2010 6409).
 [BS 9 273; AS 1948 731, 1949 II 1058, 1950 II 1523, 1952 10, 1954 252, 1955 32 Art. 6
 Abs. 2, 1959 2178 Art. 7 Abs. 2 Ziff. 2, 1961 399, 1964 142. AS 1967 2042 Art. 62.6
 Abs. 1]. Siehe heute die Tierseuchenverordnung vom 27. Juni 1995 (SR 916.401).
 
-Anschluss des Fürstentums Liechtenstein
-an das schweizerische Zollgebiet. Vertrag mit Liechtenstein
-
-0.631.112.514
-
-Anlage I19
-
-Liste der bundesrechtlichen Erlasse,
-die im Fürstentum Liechtenstein anwendbar sind
-
-19
-
-Die Anlagen werden nicht mehr in der AS veröffentlicht (AS 1998 2336). Separatdrucke
-der halbjährlich bereinigten Anlagen können bezogen werden beim Eidgenössischen Departement für auswärtige Angelegenheiten, Direktion für Völkerrecht, 3003 Bern oder auf
-der Internetseite des Landesgesetzblattes von Liechtenstein konsultiert werden
-www.gesetze.li > Suchen > LR-Nr. 170.551.631.
-
-15
+13
 
 0.631.112.514
 
 Zollordnung im Allgemeinen
 
-Anlage II20
+Anlagen19
+Anlage I
+Anlage II
 
-Liste der Staatsverträge,
-die im Fürstentum Liechtenstein anwendbar sind
+19
 
-20
+14
 
-16
+– Liste der bundesrechtlichen Erlasse,
+– Liste der Staatsverträge,
+die im Fürstentum Liechtenstein anwendbar sind.
 
-Die Anlagen werden in der AS nicht mehr veröffentlicht (AS 1998 2336). Separatdrucke
-der halbjährlich bereinigten Anlagen können bezogen werden beim Eidgenössischen Departement für auswärtige Angelegenheiten, Direktion für Völkerrecht, 3003 Bern oder auf
-der Internetseite des Landesgesetzblattes von Liechtenstein konsultiert werden
-www.gesetze.li > Suchen > LR-Nr. 170.551.631.
+Es wird mitgeteilt, dass die Anlagen I und II seit dem 27. Oktober 1998 (AS 1998 2336)
+regelmässig und ab dem 21. Juni 2005 halbjährlich, letztmals auf den 7. April 2020
+(Stand: 31. Dezember 2019), bereinigt worden sind.
+Diese Anlagen werden in der AS nicht publiziert (AS 2020 1479). Separatdrucke der
+halbjährlich bereinigten Anlagen können bezogen werden beim Eidgenössischen Departement für auswärtige Angelegenheiten, Direktion für Völkerrecht, 3003 Bern oder auf
+der Internetseite www.gesetze.li > LR-Nr. 170.551.631 konsultiert werden.

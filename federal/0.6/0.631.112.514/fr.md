@@ -4,12 +4,12 @@ sr: "0.631.112.514"
 eli: "https://fedlex.data.admin.ch/eli/cc/39/551_565_576"
 title: "Traité du 29 mars 1923 entre la Suisse et la Principauté de Liechtenstein concernant la réunion de la Principauté de Liechtenstein au territoire douanier suisse (avec protocole final et annexes)"
 lang: "fr"
-version: "2010-12-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/39/551_565_576/20101210/fr/pdf-a/fedlex-data-admin-ch-eli-cc-39-551_565_576-20101210-fr-pdf-a.pdf"
+version: "2020-04-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/39/551_565_576/20200407/fr/pdf-a/fedlex-data-admin-ch-eli-cc-39-551_565_576-20200407-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduction1
+Traduction
 
 0.631.112.514
 
@@ -18,11 +18,11 @@ entre la Suisse et la Principauté de Liechtenstein
 concernant la réunion de la Principauté de Liechtenstein
 au territoire douanier suisse
 Conclu le 29 mars 1923
-Approuvé par l’Assemblée fédérale le 21 décembre 19232
+Approuvé par l’Assemblée fédérale le 21 décembre 19231
 Instruments de ratification échangés le 28 décembre 1923
 Entré en vigueur le 1er janvier 1924
 
-(Etat le 10 décembre 2010)
+(Etat le 7 avril 2020)
 
 Le Conseil fédéral suisse
 et
@@ -47,18 +47,16 @@ Il s’ensuit que, pendant la durée du présent traité, aucuns droits ne pourr
 côté comme de l’autre, être perçus à la frontière entre la Suisse et Liechtenstein et
 qu’aucune restriction ou interdiction des importations et exportations ne pourra être
 édictée, à moins que des restrictions et interdictions de ce genre ne soient considérées comme admissibles dans le trafic de canton à canton.
+
 RS 11 146; FF 1923 II 397
 1
-Le texte original est publié, sous le même chiffre, dans l’édition allemande du présent
-recueil.
-2
 RO 39 564
 
 1
 
 0.631.112.514
 
-Régime général
+Régime général douanier
 
 Art. 2
 Tous les droits perçus en application, et de la législation fédérale en vigueur dans la
@@ -132,13 +130,13 @@ traité, en vue de la conclusion de traités de commerce et de douane, et à con
 traités avec pleins effets pour la Principauté.
 S’il s’agit de traités de commerce et de douane avec l’Autriche, le gouvernement
 princier sera entendu avant la conclusion de ces traités.
-Art. 8bis 3
+Art. 8bis 2
 Le présent traité ne restreint pas le droit de la Principauté de Liechtenstein de devenir elle-même Etat contractant de conventions internationales ou Etat membre d’organisations internationales dont la Suisse fait partie.
 Si la Suisse n’a pas adhéré à de telles conventions ou organisations, l’adhésion de la
-Principauté de Liechtenstein exige la conclusion d’un accord spécial entre la Confédération suisse et la Principauté de Liechtenstein.4
+Principauté de Liechtenstein exige la conclusion d’un accord spécial entre la Confédération suisse et la Principauté de Liechtenstein.3
 
+2
 3
-4
 
 Introduit par l’art. 1er de l’ac. du 26 nov. 1990, approuvé par l’Ass. féd. le 21 juin 1991 et
 en vigueur depuis le 28 août 1991 (RO 1991 2212 2211; FF 1991 I 573).
@@ -149,7 +147,7 @@ Par. introduit par l’art. 1er de l’ac. du 2 nov. 1994, approuvé par l’Ass
 
 0.631.112.514
 
-Régime général
+Régime général douanier
 
 Art. 9
 Sont énumérés, à l’annexe I au présent traité, les lois et autres prescriptions fédérales
@@ -170,14 +168,14 @@ Chapitre III:
 Service douanier
 Art. 11
 La protection douanière à la frontière austro-liechtensteinoise sera assumée par
-l’administration des douanes suisses …5
+l’administration des douanes suisses …4
 Art. 12
 Le gouvernement princier pourvoira, à la demande des autorités douanières suisses,
 à ce que le tracé de la frontière vers le Vorarlberg soit rendu facilement reconnaissable à l’aide de bornes et autres moyens similaires.
 Art. 13
 Les bureaux de douane à instituer dans la Principauté de Liechtenstein seront désignés sous le nom de «Bureaux de douane suisses dans la Principauté de Liechtenstein» et porteront les armoiries des deux Etats.
 
-5
+4
 
 4
 
@@ -222,7 +220,7 @@ et employés des douanes suisses, dans l’exercice de leurs fonctions, la même
 
 0.631.112.514
 
-Régime général
+Régime général douanier
 
 Chapitre IV:
 Personnel douanier
@@ -258,10 +256,10 @@ des impôts fonciers.
 
 Art. 23
 Les fonctionnaires et employés suisses exerçant leurs fonctions dans la Principauté,
-ainsi que les parents de nationalité suisse6 qui font ménage commun avec eux, ont
+ainsi que les parents de nationalité suisse5 qui font ménage commun avec eux, ont
 leur domicile légal à Buchs.
 
-6
+5
 
 6
 
@@ -309,38 +307,38 @@ des douanes suisses.
 
 0.631.112.514
 
-Régime général
+Régime général douanier
 
 Chapitre V:
 Poursuite et punition des contraventions à la législation fédérale
 applicable dans la Principauté de Liechtenstein
 Art. 27
-Les contraventions à la législation fédérale applicable sur le territoire de la Principauté de Liechtenstein en vertu du présent traité sont poursuivies et jugées conformément à la loi fédérale du 30 juin 18497 sur le mode de procéder à la poursuite des
+Les contraventions à la législation fédérale applicable sur le territoire de la Principauté de Liechtenstein en vertu du présent traité sont poursuivies et jugées conformément à la loi fédérale du 30 juin 18496 sur le mode de procéder à la poursuite des
 contraventions aux lois fiscales et de police de la Confédération, pour autant que
 cette procédure est prévue par la législation fédérale.
 Le tribunal cantonal du canton de Saint-Gall est désigné comme instance d’appel au
-sens de l’art. 17, al. 5,8 de la loi fédérale, du 30 juin 1849, et la cour de cassation du
-Tribunal fédéral suisse comme tribunal de cassation au sens de l’art. 189 de la même
+sens de l’art. 17, al. 5,7 de la loi fédérale, du 30 juin 1849, et la cour de cassation du
+Tribunal fédéral suisse comme tribunal de cassation au sens de l’art. 188 de la même
 loi.
 Art. 28
 Les contraventions à la législation fédérale applicable dans la Principauté de Liechtenstein en vertu du présent traité qui ne doivent pas être poursuivies conformément
-à la loi fédérale du 30 juin 184910, concernant le mode de procéder à la poursuite des
+à la loi fédérale du 30 juin 18499, concernant le mode de procéder à la poursuite des
 contraventions aux lois fiscales et de police de la Confédération, sont jugées par le
 tribunal princier de première instance, pour autant que la poursuite de ces contraventions est renvoyée directement aux tribunaux cantonaux par la législation fédérale ou est déférée, par arrêté du Conseil fédéral ou d’une autorité désignée par ce
 dernier, au tribunal princier de première instance.
 L’appel contre des jugements rendus par le tribunal princier de première instance est
 interjeté devant le tribunal cantonal du canton de Saint-Gall conformément à la procédure pénale saint-galloise.
 Demeure réservé le pourvoi en cassation prévu par les art. 160 et suivants de la loi
-fédérale sur l’organisation judiciaire fédérale, du 22 mars 1893/6 octobre 191111.
+fédérale sur l’organisation judiciaire fédérale, du 22 mars 1893/6 octobre 191110.
 Art. 29
 Dans les cas mentionnés aux art. 27 et 28, les autorités princières ont les mêmes
 droits et obligations que les autorités cantonales.
 
+6
 7
 8
 9
 10
-11
 
 8
 
@@ -374,7 +372,7 @@ vigueur sur le territoire de la Principauté de Liechtenstein conformément au p
 traité appartient exclusivement aux autorités fédérales.
 
 Chapitre VI:
-Police des étrangers12
+Police des étrangers11
 Art. 33
 La Confédération suisse se déclare prête à renoncer au contrôle de la police des
 étrangers à la frontière entre la Suisse et Liechtenstein, pour autant et aussi longtemps que la Principauté de Liechtenstein assurera l’observation, sur son territoire,
@@ -390,7 +388,7 @@ Le droit de prendre une décision définitive sur la question de savoir si les m
 édictées par la Principauté de Liechtenstein en conformité de l’alinéa 1 du présent
 article sont suffisantes appartient exclusivement au Conseil fédéral.
 
-12
+11
 
 Voir aussi l’Accord-cadre du 3 déc. 2008 entre la Confédération suisse et la Principauté
 de Liechtenstein sur la collaboration concernant la procédure de visa, l’entrée et le séjour
@@ -400,7 +398,7 @@ ainsi que sur la coopération policière dans la zone frontalière (RS 0.360.514
 
 0.631.112.514
 
-Régime général
+Régime général douanier
 
 Les deux gouvernements se concerteront sur l’exécution du présent article, aussi
 bien en ce qui concerne sa portée générale qu’en ce qui concerne les difficultés qu’il
@@ -428,12 +426,12 @@ part du Liechtenstein y comprise, figurant sous ce titre au compte d’Etat de l
 provenant des sous-locations et des amendes douanières et de monopole. Sont considérées comme dépenses de l’administration des douanes les dépenses figurant sous
 ce titre au compte d’Etat de la Confédération.
 Le nombre d’habitants est l’effectif de la population tel qu’il ressort du dernier
-recensement effectué en Suisse et au Liechtenstein.13
+recensement effectué en Suisse et au Liechtenstein.12
 Cette somme comprend les subsides que la Confédération aurait à verser, le cas
 échéant, en vertu de la législation fédérale applicable sur le territoire de Liechtenstein, mais qui, sous réserve de l’art. 37 du traité, ne sont pas alloués à la Principauté
 conformément à l’art. 4, al. 2.
 
-13
+12
 
 10
 
@@ -445,15 +443,15 @@ Tr. avec le Liechtenstein
 
 0.631.112.514
 
-Art. 3614
+Art. 3613
 La règle prévue à l’art. 35, al. 1, pour calculer la quote-part du Liechtenstein aux
 produits des taxes douanières et aux émoluments, ainsi que la contribution de la
 principauté aux frais de l’administration des douanes, peut être modifiée, par
 l’accord des deux gouvernements, au cas où un changement considérable des circonstances l’exigerait.
-Art. 3715
+Art. 3714
 L’administration fédérale des contributions tiendra un compte spécial des recettes
 réalisées dans la Principauté de Liechtenstein en application de la loi fédérale du
-27 juin 197316 sur les droits de timbre. Chaque année, le compte des recettes sera
+27 juin 197315 sur les droits de timbre. Chaque année, le compte des recettes sera
 arrêté à la clôture de l’année civile, et le montant des recettes nettes diminué de la
 part afférente aux frais d’administration, sera versé à la Principauté de Liechtenstein.
 La part afférente aux frais d’administration de la Confédération suisse s’élève à 1 %
@@ -472,9 +470,9 @@ Art. 40
 Le gouvernement princier s’engage à prendre, pendant la période transitoire, toutes
 les mesures de sûreté exigées par les autorités douanières suisses aux fins d’empêcher que des marchandises ne soient importées dans la Principauté dans un but de
 spéculation et que les prescriptions fédérales relatives à l’interdiction de l’importation des monnaies d’argent et de billets de banque étrangers ne soient éludées.
+13
 14
 15
-16
 
 Nouvelle teneur selon l’art. 1er du tr. du 22 nov. 1950, approuvé par l’Ass. féd. le
 5 avril 1951 et en vigueur depuis le 21 juin 1951 (RO 1952 119 118).
@@ -486,7 +484,7 @@ RS 641.10
 
 0.631.112.514
 
-Régime général
+Régime général douanier
 
 Art. 41
 Le présent traité est conclu pour la durée de cinq ans.
@@ -529,11 +527,11 @@ Réunion au territoire douanier suisse.
 Tr. avec le Liechtenstein
 
 Protocole final
-I. ...17
+I. ...16
 II. Les parties contractantes conviennent, en outre, que, sous réserve de l’exécution
 des prescriptions de la législation fédérale applicable dans la Principauté de Liechtenstein conformément au traité qui précède, l’estivage de bétail liechtensteinois
 dans les alpages du Vorarlberg sera, en principe, autorisé en application de l’art. 75,
-3e alinéa, de l’ordonnance d’exécution du 30 août 192018 de la loi fédérale sur les
+3e alinéa, de l’ordonnance d’exécution du 30 août 192017 de la loi fédérale sur les
 mesures à prendre pour combattre les épizooties.
 Au cas où, conformément à ces prescriptions, le bétail conduit pour l’estivage dans
 les alpages du Vorarlberg devrait, au retour, être soumis à une quarantaine, il est
@@ -561,8 +559,8 @@ Motta
 
 E. Beck
 
+16
 17
-18
 
 Abrogé par l'échange de notes des 29 juin 2009/10 déc. 2010, avec effet au 10 déc. 2010
 (RO 2010 6409).
@@ -574,45 +572,23 @@ Voir actuellement l’O du 27 juin 1995 sur les épizooties (RS 916.401).
 
 0.631.112.514
 
-Régime général
+Régime général douanier
 
-Annexe I19
+Annexes18
+Annexe I
+Annexe II
 
-Liste des lois et autres prescriptions fédérales
-applicables dans la Principauté de Liechtenstein
-
-19
+18
 
 14
 
-Ces annexes ne sont plus publiées dans le RO (RO 1998 2336). Des tirés à part des
-annexes mises à jour régulièrement peuvent être obtenus auprès du Département fédéral
-des affaires étrangères, Direction du droit international public, 3003 Berne ou consultés
-sur le site Internet de la Landesgesetzblatt du Liechtenstein: www.gesetze.li > Suchen >
-LR-Nr. 170.551.631.
+– Liste des lois et autres prescriptions fédérales applicables
+dans la Principauté de Liechtenstein
+– Liste des traités internationaux applicables dans la Principauté
+de Liechtenstein
 
-Réunion au territoire douanier suisse.
-Tr. avec le Liechtenstein
-
-0.631.112.514
-
-Annexe II20
-
-Liste des traités internationaux
-applicables dans la Principauté de Liechtenstein
-
-20
-
-Ces annexes ne sont plus publiées dans le RO (RO 1998 2336). Des tirés à part des
-annexes mises à jour régulièrement peuvent être obtenus auprès du Département fédéral
-des affaires étrangères, Direction du droit international public, 3003 Berne ou consultés
-sur le site Internet de la Landesgesetzblatt du Liechtenstein: www.gesetze.li > Suchen >
-LR-Nr. 170.551.631.
-
-15
-
-0.631.112.514
-
-16
-
-Régime général
+Les annexes I et II ont été mises à jour régulièrement dès le 27 octobre 1998 (RO 1998
+2336), deux fois par an dès le 21 juin 2005 et pour la dernière fois le 7 avril 2020 (état au
+31 décembre 2019).
+Ces annexes ne sont plus publiées dans le RO (RO 2020 1479). Des tirés à part des annexes mises à jour peuvent être obtenus auprès du Département fédéral des affaires étrangères, Direction du droit international public, 3003 Berne ou consultés sur le site Internet
+www.gesetze.li > LR-Nr. 170.551.631.
