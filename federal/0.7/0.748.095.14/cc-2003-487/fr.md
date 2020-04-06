@@ -4,23 +4,23 @@ sr: "0.748.095.14"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/487"
 title: "Échange de notes du 27 janvier 2003 entre la Suisse et le Liechtenstein concernant la collaboration entre les autorités suisses et liechtensteinoises dans le secteur de l'aviation civile (avec annexes)"
 lang: "fr"
-version: "2010-12-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/487/20101222/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-487-20101222-fr-pdf-a.pdf"
+version: "2020-04-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/487/20200407/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-487-20200407-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.748.095.14
-Echange de notes du 27 janvier 2003
+Échange de notes du 27 janvier 2003
 entre la Suisse et le Liechtenstein concernant
 la collaboration entre les autorités suisses et
 liechtensteinoises dans le secteur de l’aviation civile
 Entré en vigueur le 27 janvier 2003
 
-(Etat le 22
+(Etat le 7
 
-décembre 2010)
+avril 2020)
 
-Traduction1
+Traduction
 Ambassade de la
 Principauté de Liechtenstein
 
@@ -28,25 +28,27 @@ Berne, le 27 janvier 2003
 Département fédéral des affaires étrangères
 Berne
 
-L’Ambassade de la Principauté de Liechtenstein présente ses compliments au
-Département fédéral des affaires étrangères et a l’honneur d’accuser réception de sa
+L’Ambassade de la Principauté de Liechtenstein présente ses compliments au Département fédéral des affaires étrangères et a l’honneur d’accuser réception de sa
 note du 27 janvier 2003 qui a la teneur suivante:
 «Le Département fédéral des affaires étrangères a l’honneur de soumettre à
 l’Ambassade de la Principauté de Liechtenstein l’affaire suivante:
-Etant donné que la Principauté de Liechtenstein fait partie de l’Espace économique
-européen2 (EEE) et que le droit de l’EEE en matière d’aviation civile y est appliqué
+Étant donné que la Principauté de Liechtenstein fait partie de l’Espace économique
+européen1 (EEE) et que le droit de l’EEE en matière d’aviation civile y est appliqué
 depuis le 1er janvier 2002, en particulier l’annexe XIII, chap. VI, sous-titres ii) à vi)
 de l’accord sur l’EEE, et vu la nécessité qui en découle d’une législation aéronautique propre au Liechtenstein, le Conseil fédéral suisse propose au Gouvernement de la Principauté, compte tenu des discussions menées à ce propos, que
 l’échange de notes du 25 janvier 1950 entre la Suisse et le Liechtenstein relatif à
-l’exercice de la surveillance de la navigation aérienne au Liechtenstein par les autorités suisses3 soit abrogé et remplacé par l’échange de notes suivant:
+l’exercice de la surveillance de la navigation aérienne au Liechtenstein par les autorités suisses2 soit abrogé et remplacé par l’échange de notes suivant:
+I
+Le Gouvernement de la Principauté de Liechtenstein se déclare d’accord que la
+législation aéronautique suisse soit appliquée au territoire de la Principauté par les
+autorités suisses compétentes, pour autant que le droit EEE ne soit pas applicable en
+raison de l’appartenance de la Principauté à l’Espace économique européen et qu’il
+s’ensuive obligatoirement une compétence du Liechtenstein dans ce domaine.
 
 RO 2003 3431
 1
-Le texte original allemand est publié, sous le même chiffre, dans l’édition allemande du
-présent recueil.
-2
 FF 1992 IV 1
-3
+2
 [RO 1973 973, 1998 2532, 2001 2895]
 
 1
@@ -55,20 +57,14 @@ FF 1992 IV 1
 
 Aviation
 
-I
-Le Gouvernement de la Principauté de Liechtenstein se déclare d’accord que la
-législation aéronautique suisse soit appliquée au territoire de la Principauté par les
-autorités suisses compétentes, pour autant que le droit EEE ne soit pas applicable en
-raison de l’appartenance de la Principauté à l’Espace économique européen et qu’il
-s’ensuive obligatoirement une compétence du Liechtenstein dans ce domaine.
 Les lois et autres prescriptions fédérales applicables dans la Principauté en raison de
 l’entrée en vigueur du présent Accord sont énumérées à l’annexe I tandis que
 l’annexe II contient les traités internationaux applicables au Liechtenstein. Tout
 complément ou modification apporté aux annexes sera communiqué à la Principauté
 par analogie avec la procédure usuelle retenue pour la mise à jour des annexes du
 Traité du 29 mars 1923 concernant la réunion de la Principauté de Liechtenstein au
-territoire douanier suisse4, ceci à condition qu’il y ait eu accord quant à leur insertion dans les annexes (également dans le cadre de la procédure usuelle de mise à
-jour). De son côté, le Gouvernement de la Principauté veille à faire publier les modifications dans le journal officiel (Landesgesetzblatt). Les annexes5 font partie intégrante du présent Accord.
+territoire douanier suisse3, ceci à condition qu’il y ait eu accord quant à leur insertion dans les annexes (également dans le cadre de la procédure usuelle de mise à
+jour). De son côté, le Gouvernement de la Principauté veille à faire publier les modifications dans le journal officiel (Landesgesetzblatt). Les annexes font partie intégrante du présent Accord.
 Les tâches réservées à une autorité fédérale en vertu du droit suisse applicable consistent surtout en:
 1.
 
@@ -85,37 +81,18 @@ aéronefs;
 
 le contrôle technique et l’attestation de navigabilité des aéronefs liechtensteinois et de leurs accessoires;
 
-4.6 la réglementation et la surveillance des services de navigation aérienne, y
+4.4 la réglementation et la surveillance des services de navigation aérienne, y
 compris l’aménagement de l’espace aérien, la désignation des prestataires de
-service, l’établissement de cartes aéronautiques, la fourniture de données
-aéronautiques et la gestion des fréquences aéronautiques en vertu du droit
-national et international en vigueur en Suisse;
-5.7 la prise de mesures d’ordre administratif relatives à la police aérienne et le
+service, l’établissement de cartes aéronautiques, la fourniture de données aéronautiques et la gestion des fréquences aéronautiques en vertu du droit national et international en vigueur en Suisse;
+5.5 la prise de mesures d’ordre administratif relatives à la police aérienne et le
 contrôle par la police aérienne de l’aviation liechtensteinoise en liaison avec
 les organes locaux de la police aérienne;
 
+3
 4
 5
 
-6
-7
-
 2
-
-RS 0.631.112.514
-Ces annexes ne sont pas publiées dans le RO. Des tirés à part des annexes mises à jour
-régulièrement peuvent être obtenus auprès du Département fédéral des affaires étrangères,
-Direction du droit international public, 3003 Berne ou consultés sur le site Internet de la
-Landesgesetzblatt du Liechtenstein: www.gesetze.li > Suche > LR-Nr. 170.551.748.
-Nouvelle teneur selon l’échange de notes du 22 déc. 2010, en vigueur depuis le
-22 déc. 2010 (RO 2011 1221).
-Nouvelle teneur selon l’échange de notes du 22 déc. 2010, en vigueur depuis le
-22 déc. 2010 (RO 2011 1221).
-
-Collaboration dans le secteur de l’aviation civile.
-Echange de notes avec le Liechtenstein
-
-0.748.095.14
 
 6.
 
@@ -126,8 +103,18 @@ douanier du 29 mars 1923 entre la Suisse et le Liechtenstein;
 
 7.
 
-l’enquête administrative et l’interprétation technique des cas d’accidents
-aériens et d’incidents.
+l’enquête administrative et l’interprétation technique des cas d’accidents aériens et d’incidents.
+
+RS 0.631.112.514
+Nouvelle teneur selon l’échange de notes du 22 déc. 2010, en vigueur depuis le
+22 déc. 2010 (RO 2011 1221).
+Nouvelle teneur selon l’échange de notes du 22 déc. 2010, en vigueur depuis le
+22 déc. 2010 (RO 2011 1221).
+
+Collaboration dans le secteur de l’aviation civile.
+Echange de notes avec le Liechtenstein
+
+0.748.095.14
 
 II
 Afin de délimiter aussi clairement que possible les droits et devoirs réciproques
@@ -137,8 +124,7 @@ de ce qui suit:
 1.
 
 Tant que la législation aéronautique suisse prévoit une concession de droits
-de souveraineté (concession pour le transport commercial par des lignes
-aériennes régulières, concession pour la construction et l’exploitation
+de souveraineté (concession pour le transport commercial par des lignes aériennes régulières, concession pour la construction et l’exploitation
 d’aérodromes servant au trafic public), le Gouvernement princier est l’autorité concédante ultime. Ledit gouvernement se mettra toutefois en liaison
 avec l’autorité suisse concédante et renoncera à l’octroi d’une concession si
 cette autorité déclare que les conditions de concession ne sont pas remplies.
@@ -151,8 +137,7 @@ suisse concédante de ne pas recommander l’octroi de concession.
 Par contre, les autorités suisses compétentes sont autorisées, dans tous les
 cas où la législation aéronautique suisse prévoit l’octroi d’autorisations de
 police ou la remise de licences, à traiter directement avec les requérants
-liechtensteinois et à leur accorder des autorisations ou à leur délivrer des
-licences. Pour toutes les questions d’intérêt public (p. ex. autorisation
+liechtensteinois et à leur accorder des autorisations ou à leur délivrer des licences. Pour toutes les questions d’intérêt public (p. ex. autorisation
 d’aérodromes privés, autorisation d’organiser des journées d’aviation, etc.),
 l’autorisation ne sera octroyée ou prolongée ou la licence délivrée que si les
 autorités liechtensteinoises compétentes ont donné leur accord. Les autorités
@@ -175,14 +160,9 @@ l’aviation civile.
 Dans les cas où la législation aéronautique suisse prescrit la conclusion
 d’une assurance contre la responsabilité civile auprès d’une compagnie
 d’assurance admise en Suisse pour ce genre d’affaires, cette condition vaut
-3
-
-0.748.095.14
-
-Aviation
-
 également pour l’application de la législation aéronautique suisse dans la
 Principauté.
+
 6.
 
 Les autorités suisses compétentes sont autorisées à se mettre directement en
@@ -190,16 +170,21 @@ rapport avec le Gouvernement princier pour toutes les questions relatives à
 l’application de la législation aéronautique suisse ou à se mettre directement
 en rapport avec la police de la Principauté (Landespolizei) pour les affaires
 de police d’importance secondaire.
+3
+
+0.748.095.14
+
+Aviation
 
 III
-A la demande de la Principauté, la Suisse s’occupe des tâches administratives découlant de l’appartenance de la Principauté à l’Espace économique européen. Les modalités seront réglées dans des arrangements administratifs passés entre les autorités
+À la demande de la Principauté, la Suisse s’occupe des tâches administratives découlant de l’appartenance de la Principauté à l’Espace économique européen. Les modalités seront réglées dans des arrangements administratifs passés entre les autorités
 compétentes suisses et liechtensteinoises.
 IV
 L’échange de notes des 1er/9 mai 2000 entre la Suisse et la Principauté de Liechtenstein visant à réglementer le survol du territoire de la Principauté de Liechtenstein
-par des aéronefs militaires et par d’autres aéronefs d’Etat8 reste applicable, indépendamment de l’abrogation de l’échange de notes du 25 janvier 1950.
+par des aéronefs militaires et par d’autres aéronefs d’État6 reste applicable, indépendamment de l’abrogation de l’échange de notes du 25 janvier 1950.
 Si le Gouvernement de la Principauté approuve ce qui précède, la présente note ainsi
 que la réponse de la Principauté constitueront un accord entre la Suisse et la Principauté de Liechtenstein, lequel accord entrera en vigueur à la date à laquelle sera
-notifié l’accord de la Principauté. A tout moment, des modifications peuvent être
+notifié l’accord de la Principauté. À tout moment, des modifications peuvent être
 décidées d’un commun accord.
 Chaque partie peut résilier en tout temps le présent Accord, moyennant un préavis
 d’une année.
@@ -214,8 +199,38 @@ L’Ambassade de la Principauté de Liechtenstein saisit également cette occasi
 renouveler au Département fédéral des affaires étrangères l’assurance de sa haute
 considération.
 
-8
+6
 
 4
 
 RS 0.748.095.141
+
+Collaboration dans le secteur de l’aviation civile.
+Echange de notes avec le Liechtenstein
+
+0.748.095.14
+
+Annexes7
+Annexe I
+Annexe II
+
+7
+
+– Liste des lois et autres prescriptions fédérales applicables
+dans la Principauté de Liechtenstein
+– Liste des traités internationaux applicables dans la Principauté
+de Liechtenstein
+
+Les annexes I et II ont été mises à jour régulièrement dès 27 janvier 2003 (RO 2003 3431,
+2011 1221), deux fois par an et pour la dernière fois le 7 avril 2020
+(état au 31 décembre 2019).
+Ces annexes ne sont plus publiées dans le RO (RO 2020 1481). Des tirés à part des annexes mises à jour peuvent être obtenus auprès du Département fédéral des affaires étrangères, Direction du droit international public, 3003 Berne ou consultés sur le site Internet
+www.gesetze.li > LR-Nr. 170.551.748.
+
+5
+
+0.748.095.14
+
+6
+
+Aviation
