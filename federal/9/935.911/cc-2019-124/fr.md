@@ -4,1280 +4,579 @@ sr: "935.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/124"
 title: "Ordonnance du 30 janvier 2019 sur les guides de montagne et les organisateurs d'autres activités à risque (Ordonnance sur les activités à risque)"
 lang: "fr"
-version: "2019-10-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/124/20191015/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2019-124-20191015-fr-pdf-a.pdf"
-format: "pdf"
+version: "2020-04-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/124/20200407/fr/xml/fedlex-data-admin-ch-eli-cc-2019-124-20200407-fr-xml-8.xml"
+format: "akn"
 ---
 
-Ordonnance
-sur les guides de montagne et les organisateurs
-d’autres activités à risque
-
 935.911
+
+Ordonnance <br>sur les guides de montagne et les organisateurs <br>d’autres activités à risque
 
 (Ordonnance sur les activités à risque)
-du 30 janvier 2019 (Etat le 15 octobre 2019)
+
+du 30 janvier 2019 (État le 7 avril 2020)
 
 Le Conseil fédéral suisse,
-vu les art. 1, al. 3, 4, al. 2, 5, al. 2, 6, al. 2, 7, al. 4, 11, al. 2, 13, al. 2, 18, al. 2 et 19,
-al. 3, de la loi fédérale du 17 décembre 2010 sur les guides de montagne et les
-organisateurs d’autres activités à risque1 (loi),
+
+vu les art. 1, al. 3, 4, al. 2, 5, al. 2, 6, al. 2, 7, al. 4, 11, al. 2, 13, al. 2, 18, al. 2 et 19, al. 3, de la loi fédérale du 17 décembre 2010 sur les guides de montagne et les organisateurs d’autres activités à risque[^1] (loi),
+
 arrête:
 
-Chapitre 1
+# Chapitre 1 Dispositions générales
 
-Dispositions générales
-
-Art. 1
-
-Autres activités soumises à la loi
+###### Art. 1 Autres activités soumises à la loi
 
 Sont soumises à la loi, en sus des activités qui y sont mentionnées à l’art. 1, al. 2:
-a.
 
-l’activité d’aspirant guide;
+- a. l’activité d’aspirant guide;
+- b. l’activité de professeur d’escalade;
+- c.[^2] l’activité d’accompagnateur en montagne.
 
-b.
+###### Art. 2 Activités à risque proposées à titre professionnel
 
-l’activité de professeur d’escalade;
+<sup>1</sup> Proposent des activités à risque à titre professionnel les prestataires qui, sur le territoire de la Confédération suisse, tirent des activités visées à l’art. 3, al. 1, un revenu principal ou accessoire.
 
-c.
+<sup>2</sup> Ne sont pas considérés comme proposant des activités à risque à titre professionnel, les prestataires qui organisent les activités visées à l’art. 3, al. 1, exclusivement sous la surveillance et la responsabilité d’organisations à but non lucratif garantissant la sécurité des participants grâce à leurs structures internes et à leurs prescriptions.
 
-l’activité d’accompagnateur en montagne.
+# Chapitre 2 Autorisations
 
-Art. 2
+## Section 1 Activités soumises à autorisation
 
-Activités à risque proposées à titre professionnel
+###### Art. 3
 
-1 Proposent des activités à risque à titre professionnel les prestataires qui, sur le
+<sup>1</sup>
 
-territoire de la Confédération suisse, tirent des activités visées à l’art. 3, al. 1, un
-revenu principal ou accessoire.
-2 Ne sont pas considérés comme proposant des activités à risque à titre profession-
+Une autorisation est requise pour proposer les activités suivantes:
 
-nel, les prestataires qui organisent les activités visées à l’art. 3, al. 1, exclusivement
-sous la surveillance et la responsabilité d’organisations à but non lucratif garantissant la sécurité des participants grâce à leurs structures internes et à leurs prescriptions.
+- a. randonnées en haute montagne;
+- b. randonnées alpines de difficulté T4 ou supérieure conformément à l’annexe 2, ch. 1;
+- c. randonnées à skis, à snowboard ainsi qu’avec tout autre engin de sport de neige similaire;
+- d. randonnées à raquettes à partir du degré de difficulté WT3 conformément à l’annexe 2, ch. 3, sauf les randonnées à raquettes effectuées sur des chemins de randonnée hivernale ou des sentiers raquettes balisés et ouverts;
+- e. descentes hors-piste de difficulté PD ou supérieure conformément à l’annexe 2, ch. 2;
+- f. parcours de via ferrata;
+- g. escalade de glace et escalade de glace raide;
+- h. escalade pratiquée avec plus d’une longueur de corde;
+- i. canyoning;
+- j. rafting dans des rivières d’eaux vives présentant un degré de difficulté égal ou supérieur à III conformément à l’annexe 3, avec un raft au sens de l’art. 2, al. 1, let. a, ch. 12, de l’ordonnance du 8 novembre 1978 sur la navigation intérieure[^3];
+- k. descentes de rivières d’eaux vives présentant un degré de difficulté égal ou supérieur à III conformément à l’annexe 3, avec un bateau gonflable ou un engin de sport tel que le canoë, le kayak, l’hydrospeed, le funyak ou les tubes;
+- l. saut à l’élastique, à l’exclusion des activités proposées par les forains disposant d’une autorisation conformément à l’art. 25, al. 2, de l’ordonnance du 4 septembre 2002 sur le commerce itinérant[^4].
 
-RO 2019 697
-1
-RS 935.91
+<sup>2</sup> Sont considérées comme descentes hors-piste les descentes effectuées avec des engins de sport de neige sur des pentes accessibles grâce aux remontées mécaniques mais situées hors du domaine de responsabilité des exploitants de remontées mécaniques.
 
-1
+<sup>3</sup> Est considérée comme canyoning la progression, au moyen de techniques de natation ou d’escalade, dans des lits de cours d’eau offrant peu d’échappatoires.
 
-935.911
+<sup>4</sup> Est considéré comme saut à l’élastique tout saut en chute libre réalisé par une personne attachée à une corde élastique ou tout autre saut pendulaire.
 
-Chapitre 2
-Section 1
+## Section 2 Autorisation
 
-Services
+###### Art. 4 Guides de montagne
 
-Autorisations
-Activités soumises à autorisation
+<sup>1</sup> L’autorisation délivrée aux guides de montagne les habilite à guider des clients dans le cadre des activités visées à l’art. 3, al. 1, let. a à h.
 
-Art. 3
-1 Une autorisation est requise pour proposer les activités suivantes:
+<sup>2</sup>
 
-a.
+Sont assimilés au titre de «guide de montagne avec brevet fédéral»:
 
-randonnées en haute montagne;
+- a. les brevets délivrés selon l’ancien droit au sens de l’annexe 4, ch. 1, pour autant que leurs titulaires aient exercé l’activité régulièrement et justifient d’une formation continue suffisante;
+- b. les certificats de capacité étrangers reconnus comme équivalents par le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI);
+- c.[^5] un diplôme de guide de montagne reconnu par l’Union internationale des associations de guides de montagne (UIAGM).
 
-b.
+<sup>3</sup> L’autorisation pour les guides de montagne les habilite à exercer des activités de canyoning pour autant qu’ils soient titulaires d’une formation complémentaire reconnue par l’Association suisse des guides de montagne (ASGM) ou par l’UIAGM.[^6]
 
-randonnées alpines de difficulté T4 ou supérieure conformément à l’annexe 2, ch. 1;
+###### Art. 5 Aspirants guides de montagne
 
-c.
+<sup>1</sup> L’autorisation délivrée aux aspirants guides les habilite à guider des clients dans le cadre des activités visées à l’art. 3, al. 1, let. a à h, pour autant que celles-ci aient lieu sous la surveillance directe ou indirecte et la coresponsabilité d’un guide de montagne titulaire d’une autorisation au sens de l’art. 4.
 
-randonnées à skis, à snowboard ainsi qu’avec tout autre engin de sport de
-neige similaire;
+<sup>2</sup>
 
-d.
+L’autorisation est délivrée pour autant que l’aspirant guide:
 
-randonnées à raquettes à partir du degré de difficulté WT3 conformément à
-l’annexe 2, ch. 3, sauf les randonnées à raquettes effectuées sur des chemins
-de randonnée hivernale ou des sentiers raquettes balisés et ouverts;
+- a. ait réussi le cours d’aspirants de l’ASGM, un cours d’aspirants reconnu par l’UIAGM ou un cours d’aspirants étranger reconnu comme équivalent par l’Office fédéral du sport (OFSPO);
+- b. offre toute garantie de remplir les obligations imposées par la loi et la présente ordonnance.
 
-e.
+<sup>3</sup> L’autorisation pour les aspirants guides les habilite à exercer des activités de canyoning pour autant qu’ils soient titulaires d’une formation complémentaire reconnue par l’ASGM ou par l’UIAGM et que l’activité ait lieu sous la surveillance directe ou indirecte et la coresponsabilité d’un guide de montagne titulaire d’une autorisation au sens de l’art. 4, al. 3.[^7]
 
-descentes hors-piste de difficulté PD ou supérieure conformément à l’annexe 2, ch. 2;
+###### Art. 6 Professeurs d’escalade
 
-f.
+<sup>1</sup>
 
-parcours de via ferrata;
+L’autorisation délivrée aux professeurs d’escalade les habilite à emmener des clients dans le cadre des activités visées à l’art. 3, al. 1, let. h, pour autant que l’accès ou le retour effectué en toute sécurité:
 
-g.
+- a. ne requière aucune progression à la corde courte;
+- b. ne requière aucune traversée de glacier, et
+- c. ne requière l’utilisation d’aucun moyen technique auxiliaire tel que piolet ou crampons.
 
-escalade de glace et escalade de glace raide;
+<sup>2</sup>
 
-h.
+L’autorisation est délivrée pour autant que le professeur d’escalade:
 
-escalade pratiquée avec plus d’une longueur de corde;
+- a. justifie d’un titre de «professeur d’escalade avec brevet fédéral» au sens de l’art. 43 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle (LFPr)[^8] ou d’un certificat de capacité étranger reconnu comme équivalent par le SEFRI;
+- b. offre toute garantie de remplir les obligations imposées par la loi et la présente ordonnance.
 
-i.
+<sup>3</sup> Sont assimilés au titre de «professeur d’escalade avec brevet fédéral» les brevets délivrés selon l’ancien droit au sens de l’annexe 4, ch. 2, pour autant que leurs titulaires aient exercé l’activité régulièrement et justifient d’une formation continue suffisante.
 
-canyoning;
+<sup>4</sup> L’autorisation délivrée aux professeurs d’escalade les habilite en outre à emmener des clients dans le cadre des activités visées à l’art. 3, al. 1, let. f, pour autant qu’ils aient suivi une formation complémentaire proposée ou reconnue par l’Association suisse des professeurs d’escalade ou l’ASGM portant sur la sécurité et la gestion des risques dans les parcours de via ferrata.
 
-j.
+<sup>5</sup> Les professeurs d’escalade en formation sont habilités à exercer, sous la surveillance directe et la responsabilité d’une personne titulaire d’une autorisation pour les activités visées à l’art. 3, al. 1, let. h, des activités de ce type pour autant que celles-ci soient nécessaires à leur formation.
 
-rafting dans des rivières d’eaux vives présentant un degré de difficulté égal
-ou supérieur à III conformément à l’annexe 3, avec un raft au sens de
-l’art. 2, al. 1, let. a, ch. 12, de l’ordonnance du 8 novembre 1978 sur la navigation intérieure2;
+###### Art. 7 Professeurs de sport de neige
 
-k.
+<sup>1</sup>
 
-descentes de rivières d’eaux vives présentant un degré de difficulté égal ou
-supérieur à III conformément à l’annexe 3, avec un bateau gonflable ou un
-engin de sport tel que le canoë, le kayak, l’hydrospeed, le funyak ou les
-tubes;
+L’autorisation délivrée aux professeurs de sport de neige les habilite à emmener des clients dans le cadre des activités visées à l’art. 3, al. 1, let. c à e, pour autant que les conditions suivantes soient remplies:
 
-l.
+- a.
+  l’activité présente au plus le degré de difficulté suivant:
+  - 1. pour les randonnées à ski: PD au sens de l’annexe 2, ch. 2,
+  - 2. pour les randonnées à raquettes: WT3 au sens de l’annexe 2, ch. 3,
+  - 3. pour les descentes hors-piste: D au sens de l’annexe 2, ch. 2, pour autant qu’elles ne présentent aucun risque de chute;
+- b. aucun glacier n’est traversé;
+- c. en dehors des engins de sport de neige, des peaux, des couteaux à glace et des raquettes, il n’est pas nécessaire d’utiliser des moyens techniques auxiliaires tels que piolets, crampons ou cordes pour garantir la sécurité des clients.
 
-saut à l’élastique, à l’exclusion des activités proposées par les forains disposant d’une autorisation conformément à l’art. 25, al. 2, de l’ordonnance du
-4 septembre 2002 sur le commerce itinérant3.
+<sup>2</sup>
 
-2 Sont considérées comme descentes hors-piste les descentes effectuées avec des
+Sont assimilés au titre de «professeur de sport de neige avec brevet fédéral»:
 
-engins de sport de neige sur des pentes accessibles grâce aux remontées mécaniques
-mais situées hors du domaine de responsabilité des exploitants de remontées mécaniques.
-3 Est
+- a. les brevets délivrés selon l’ancien droit au sens de l’annexe 4, ch. 3, pour autant que leurs titulaires aient exercé l’activité régulièrement et justifient d’une formation continue suffisante;
+- b. les certificats de capacité suisses reconnus comme équivalents par l’OFSPO;
+- c. les certificats de capacité étrangers reconnus comme équivalents par le SEFRI.
 
-considérée comme canyoning la progression, au moyen de techniques de
-natation ou d’escalade, dans des lits de cours d’eau offrant peu d’échappatoires.
+<sup>3</sup> Les professeurs de sport de neige en formation peuvent exercer, sous la surveillance directe et la responsabilité d’une personne titulaire d’une autorisation pour les activités visées à l’art. 3, al. 1, let. c à e, des activités de ce type pour autant que celles-ci soient nécessaires à leur formation.
 
-2
-3
+###### Art. 8 Accompagnateurs en montagne
 
-2
+<sup>1</sup>
 
-RS 747.201.1
-RS 943.11
+L’autorisation délivrée aux accompagnateurs en montagne les habilite à emmener des clients dans le cadre des activités visées à l’art. 3, al. 1, let. d, pour autant que les conditions suivantes soient remplies:
 
-O sur les activités à risque
+- a. la randonnée présente au plus le degré de difficulté WT3 au sens de l’annexe 2, ch. 3;
+- b. aucun glacier n’est traversé;
+- c. en dehors des raquettes, il n’est pas nécessaire d’utiliser des moyens techniques auxiliaires tels que piolets, crampons ou cordes pour garantir la sécurité des clients.
 
-935.911
+<sup>2</sup>
 
-4 Est considéré comme saut à l’élastique tout saut en chute libre réalisé par une
+L’autorisation est délivrée pour autant que l’accompagnateur en montagne:
 
-personne attachée à une corde élastique ou tout autre saut pendulaire.
+- a. justifie d’un titre d’«accompagnateur en montagne avec brevet fédéral» au sens de l’art. 43 LFPr[^9];
+- b. offre toute garantie de remplir les obligations imposées par la loi et la présente ordonnance.
 
-Section 2
+<sup>3</sup>
 
-Autorisation
+Sont considérés comme équivalents au titre d’«accompagnateur en montagne avec brevet fédéral» au sens de l’art. 43 LFPr:
 
-Art. 4
+- a. les certificats de capacité étrangers reconnus comme équivalents par le SEFRI;
+- b. le diplôme d’«International Mountain Leader (IML)» reconnu par l’«Union of International Mountain Leader Associations» (UIMLA).
 
-Guides de montagne
+<sup>4</sup>
 
-1 L’autorisation délivrée aux guides de montagne les habilite à guider des clients
+L’autorisation délivrée aux accompagnateurs en montagne les habilite en outre à emmener des clients dans le cadre des activités visées à l’art. 3, al. 1, let. b, pour autant que les conditions suivantes soient remplies:
 
-dans le cadre des activités visées à l’art. 3, al. 1, let. a à h.
-2 Sont assimilés au titre de «guide de montagne avec brevet fédéral»:
+- a. la randonnée alpine présente au plus le degré de difficulté T4 selon l’annexe 2, ch. 1;
+- b. l’accompagnateur en montagne dispose d’une formation complémentaire proposée ou reconnue par l’Association suisse des accompagnateurs en montagne ou l’ASGM portant sur la sécurité et la gestion des risques dans les randonnées alpines jusqu’au degré de difficulté T4;
+- c. les conditions de l’al. 1, let. b et c, sont respectées.
 
-a.
+<sup>5</sup> Les accompagnateurs en montagne en formation sont habilités à exercer, sous la surveillance directe et la responsabilité d’une personne titulaire d’une autorisation pour les activités visées à l’art. 3, al. 1, let. d, une activité de ce type pour autant que celle-ci soit nécessaire à leur formation.
 
-les brevets délivrés selon l’ancien droit au sens de l’annexe 4, ch. 1, pour autant que leurs titulaires aient exercé l’activité régulièrement et justifient
-d’une formation continue suffisante;
+###### Art. 9 Moniteurs en eaux vives
 
-b.
+<sup>1</sup> L’autorisation accordée aux moniteurs en eaux vives les habilite à emmener des clients dans le cadre des activités visées à l’art. 3, al. 1, let. k.
 
-les certificats de capacité étrangers reconnus comme équivalents par le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI);
+<sup>2</sup>
 
-c.4 un diplôme de guide de montagne reconnu par l’Union internationale des
-associations de guides de montagne (UIAGM).
-3 L’autorisation pour les guides de montagne les habilite à exercer des activités de
+L’autorisation est délivrée pour autant que le moniteur en eaux vives:
 
-canyoning pour autant qu’ils soient titulaires d’une formation complémentaire
-reconnue par l’Association suisse des guides de montagne (ASGM) ou par
-l’UIAGM.5
-Art. 5
+- a. justifie d’un titre de «professeur de canoë-kayak avec brevet fédéral» au sens de l’art. 43 LFPr[^10] ou un certificat de capacité étranger reconnu comme équivalent par le SEFRI;
+- b. offre toute garantie de remplir les obligations imposées par la loi et la présente ordonnance.
 
-Aspirants guides de montagne
+<sup>3</sup> Les moniteurs en eaux vives en formation sont habilités à exercer, sous la surveillance directe ou indirecte et la responsabilité d’une personne titulaire d’une autorisation pour les activités visées à l’art. 3, al. 1, let. k, une activité de ce type pour autant que celle-ci soit nécessaire à leur formation.
 
-1 L’autorisation délivrée aux aspirants guides les habilite à guider des clients dans le
+###### Art. 10 Prestataires au sens de l’art. 6 de la loi
 
-cadre des activités visées à l’art. 3, al. 1, let. a à h, pour autant que celles-ci aient lieu
-sous la surveillance directe ou indirecte et la coresponsabilité d’un guide de montagne titulaire d’une autorisation au sens de l’art. 4.
-2 L’autorisation est délivrée pour autant que l’aspirant guide:
+L’autorisation délivrée aux prestataires au sens de l’art. 6 de la loi les habilite à emmener des clients dans le cadre des activités visées à l’art. 3, al. 1, pour lesquelles ils sont certifiés.
 
-a.
+## Section 3 Certification
 
-ait réussi le cours d’aspirants de l’ASGM, un cours d’aspirants reconnu par
-l’UIAGM ou un cours d’aspirants étranger reconnu comme équivalent par
-l’Office fédéral du sport (OFSPO);
+###### Art. 11 Organisme de certification
 
-b.
+La certification des prestataires proposant les activités visées à l’art. 3, al. 1, doit être attribuée par un organisme de certification reconnu par le Département fédéral de la défense, de la protection de la population et des sports (DDPS).
 
-offre toute garantie de remplir les obligations imposées par la loi et la présente ordonnance.
+###### Art. 12 Reconnaissance d’organismes de certification par le DDPS
 
-3 L’autorisation pour les aspirants guides les habilite à exercer des activités de
+<sup>1</sup>
 
-canyoning pour autant qu’ils soient titulaires d’une formation complémentaire
-reconnue par l’ASGM ou par l’UIAGM et que l’activité ait lieu sous la surveillance
-directe ou indirecte et la coresponsabilité d’un guide de montagne titulaire d’une
-autorisation au sens de l’art. 4, al. 3.6
-4
-5
-6
+Le DDPS reconnaît les organismes de certification pour autant que les conditions suivantes soient remplies:
 
-Erratum du 15 oct. 2019 (RO 2019 3159).
-Erratum du 15 oct. 2019 (RO 2019 3159).
-Erratum du 15 oct. 2019 (RO 2019 3159).
+- a. ils procèdent aux certifications conformément à la norme EN ISO/IEC <br> 17021-1:2015[^11];
+- b. ils utilisent comme système de gestion de la sécurité les normes ISO 21101:2014 «Tourisme d’aventure – Systèmes de management de la sécurité – Exigences»[^12] et 21103:2014 «Tourisme d’aventure – Information aux participants»[^13] ainsi que le rapport technique afférent ISO/TR 21102:2013 «Tourisme d’aventure – Leaders – Compétence du personnel»[^14];
+- c. ils n’engagent que des auditeurs à même de prouver qu’ils ont une connaissance technique des activités visées à l’art. 3, al. 1;
+- d. ils garantissent un contrôle de l’application des normes de sécurité sur place.
 
-3
+<sup>2</sup> La reconnaissance est valable cinq ans au maximum. Sur demande, et après une vérification réitérée du respect des conditions de reconnaissance, elle peut être prolongée pour une durée maximum de cinq ans.
 
-935.911
-Art. 6
+<sup>3</sup> Les organismes de certification reconnus informent spontanément et immédiatement le DDPS de tout changement important concernant leur reconnaissance.
 
-Services
+<sup>4</sup> Si des indices donnent à penser qu’un organisme de certification ne remplit plus les conditions nécessaires à sa reconnaissance, le DDPS fait les vérifications nécessaires.
 
-Professeurs d’escalade
+<sup>5</sup> Le DDPS peut suspendre ou retirer une reconnaissance avec effet immédiat si les conditions de cette reconnaissance ne sont plus remplies. Dans les cas de peu de gravité, le DDPS peut soumettre la reconnaissance à des obligations ou à des conditions jusqu’à ce qu’il ait été remédié aux manquements.
 
-1 L’autorisation
+###### Art. 13 Exigences concernant la certification
 
-délivrée aux professeurs d’escalade les habilite à emmener des
-clients dans le cadre des activités visées à l’art. 3, al. 1, let. h, pour autant que
-l’accès ou le retour effectué en toute sécurité:
-a.
+<sup>1</sup>
 
-ne requière aucune progression à la corde courte;
+Les exigences minimales auxquelles la certification visée à l’art. 6, al. 1, let. a, de la loi doit répondre sont satisfaites si les conditions suivantes sont remplies:
 
-b.
+- a. le système de gestion de la sécurité de l’entreprise est basé sur les normes visées à l’art. 12, al. 1, let. b;
+- b. l’entreprise prend, sur la base des analyses-types des risques effectuées selon l’annexe 5, les mesures nécessaires pour atteindre l’objectif de protection visé à l’al. 2;
+- c. pour exercer les activités visées à l’art. 3, al. 1, seuls sont engagés des moniteurs et des auxiliaires disposant d’un certificat de capacité au sens de l’art. 15.
 
-ne requière aucune traversée de glacier, et
+<sup>2</sup> L’objectif de protection pour exercer les activités visées à l’art. 3, al. 1, est de moins de cinq décès par tranche de 10 millions d’heures d’activité.
 
-c.
+<sup>3</sup> Le DDPS modifie l’annexe 5 lors de nouveaux développements dans le domaine des analyses-types des risques.
 
-ne requière l’utilisation d’aucun moyen technique auxiliaire tel que piolet ou
-crampons.
+###### Art. 14 Reconnaissance de certifications délivrées à l’étranger
 
-2 L’autorisation est délivrée pour autant que le professeur d’escalade:
+<sup>1</sup> L’OFSPO reconnaît les certifications délivrées à l’étranger pour autant que les exigences définies à l’art. 13 soient remplies.
 
-a.
+<sup>2</sup> Avant de rendre sa décision, il fait réaliser une expertise de l’institution au sens de l’art. 16, al. 1.
 
-justifie d’un titre de «professeur d’escalade avec brevet fédéral» au sens de
-l’art. 43 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle (LFPr)7 ou d’un certificat de capacité étranger reconnu comme équivalent par le SEFRI;
+<sup>3</sup> Il peut suspendre ou retirer une reconnaissance avec effet immédiat si les conditions de cette reconnaissance ne sont plus remplies. Dans les cas de peu de gravité, l’OFSPO peut soumettre la reconnaissance à des obligations ou à des conditions jusqu’à ce qu’il ait été remédié aux manquements.
 
-b.
+###### Art. 15 Reconnaissance de certificats de capacité pour moniteurs et auxiliaires
 
-offre toute garantie de remplir les obligations imposées par la loi et la présente ordonnance.
+<sup>1</sup>
 
-3 Sont assimilés au titre de «professeur d’escalade avec brevet fédéral» les brevets
+L’OFSPO reconnaît les certificats de capacité suisses et étrangers pour les moniteurs et les auxiliaires (art. 13, al. 1, let. c) pour autant que ces certificats aient été établis conformément aux exigences suivantes:
 
-délivrés selon l’ancien droit au sens de l’annexe 4, ch. 2, pour autant que leurs
-titulaires aient exercé l’activité régulièrement et justifient d’une formation continue
-suffisante.
-4 L’autorisation délivrée aux professeurs d’escalade les habilite en outre à emmener
+- a. la personne candidate a réussi un examen et a attesté qu’elle disposait d’une expérience pratique suffisante avant le début de l’examen;
+- b. l’examen était théorique et pratique et portait sur des connaissances et des capacités en matière de sécurité;
+- c. l’examen durait au moins une journée de travail;
+- d. l’examen a été effectué par deux experts, dont au moins un n’était ni l’employeur ni le formateur de la personne candidate;
+- e. le diplôme obtenu répond aux exigences d’une association sectorielle représentative et active dans toute la Suisse ou d’un organisme d’Etat.
 
-des clients dans le cadre des activités visées à l’art. 3, al. 1, let. f, pour autant qu’ils
-aient suivi une formation complémentaire proposée ou reconnue par l’Association
-suisse des professeurs d’escalade ou l’ASGM portant sur la sécurité et la gestion des
-risques dans les parcours de via ferrata.
-5 Les professeurs d’escalade en formation sont habilités à exercer, sous la surveil-
+<sup>2</sup> Avant de rendre sa décision, l’OFSPO fait réaliser une expertise de l’institution au sens de l’art. 16, al. 1.
 
-lance directe et la responsabilité d’une personne titulaire d’une autorisation pour les
-activités visées à l’art. 3, al. 1, let. h, des activités de ce type pour autant que cellesci soient nécessaires à leur formation.
-Art. 7
+<sup>3</sup> Les reconnaissances sont publiées sur Internet.
 
-Professeurs de sport de neige
+<sup>4</sup> L’OFSPO peut suspendre ou retirer une reconnaissance avec effet immédiat si les conditions de cette reconnaissance ne sont plus remplies. Dans les cas de peu de gravité, l’OFSPO peut soumettre la reconnaissance à des obligations ou à des conditions jusqu’à ce qu’il ait été remédié aux manquements.
 
-1 L’autorisation délivrée aux professeurs de sport de neige les habilite à emmener
+###### Art. 16 Plan et contrôles de sécurité
 
-des clients dans le cadre des activités visées à l’art. 3, al. 1, let. c à e, pour autant que
-les conditions suivantes soient remplies:
+<sup>1</sup> L’OFSPO désigne une institution appropriée qui élabore ou développe des plans et des contrôles de sécurité, notamment dans le domaine de l’analyse-type des risques, de l’évaluation de diplômes, de l’évaluation des certifications étrangères et de la mise à disposition d’outils de certification.
 
-7
+<sup>2</sup> Il peut conclure avec l’institution un contrat de prestations qui précise les objectifs de la collaboration, les prestations à fournir, les directives pour l’établissement de rapports (reporting et controlling) ainsi que l’indemnisation.
 
-4
+## Section 4 Obligation de déclaration pour les personnes provenant<br>des Etats de l’Union européenne ou de l’AELE
 
-a.
+###### Art. 17
 
-l’activité présente au plus le degré de difficulté suivant:
-1. pour les randonnées à ski: PD au sens de l’annexe 2, ch. 2,
-2. pour les randonnées à raquettes: WT3 au sens de l’annexe 2, ch. 3,
-3. pour les descentes hors-piste: D au sens de l’annexe 2, ch. 2, pour autant qu’elles ne présentent aucun risque de chute;
+Les ressortissants d’un Etat de l’Union européenne (UE) ou d’un Etat membre de l’Association européenne de libre-échange (AELE) qui ont acquis leur qualification professionnelle hors de Suisse et souhaitent exercer une activité lucrative en Suisse en tant que prestataires de services à titre indépendant ou en tant que travailleurs détachés sont soumis, avant le début de leur activité professionnelle en Suisse, à une obligation de déclaration en vertu de la législation sur l’obligation de déclaration et sur la vérification des qualifications personnelles des prestataires de services dans les professions réglementées.
 
-b.
+## Section 5 Procédure
 
-aucun glacier n’est traversé;
+###### Art. 18 Octroi de l’autorisation
 
-RS 412.10
+<sup>1</sup> Le requérant présente la demande par écrit à l’autorité cantonale de son domicile ou de son siège. S’il est domicilié ou a son siège à l’étranger, il présente la demande à l’autorité cantonale du lieu où il exerce son activité principale.
 
-O sur les activités à risque
+<sup>2</sup> La demande doit contenir les données et documents visés à l’annexe 1.
 
-c.
+<sup>3</sup> Les cantons peuvent exiger l’utilisation d’un de leurs formulaires de demande.
 
-935.911
+<sup>4</sup> L’autorité examine la demande et les documents fournis dans les dix jours qui suivent leur réception. Si la demande présente des erreurs ou si elle est incomplète, l’autorité la retourne afin qu’elle soit rectifiée dans un délai donné. Si ce délai n’est pas respecté, la demande est considérée comme retirée.
 
-en dehors des engins de sport de neige, des peaux, des couteaux à glace et
-des raquettes, il n’est pas nécessaire d’utiliser des moyens techniques auxiliaires tels que piolets, crampons ou cordes pour garantir la sécurité des
-clients.
+<sup>5</sup> L’autorité statue sur la demande dans les dix jours ouvrables à compter de la présentation de la demande complète.
 
-2 Sont assimilés au titre de «professeur de sport de neige avec brevet fédéral»:
+<sup>6</sup> Les art. 8, al. 2 et 9, al. 1, de la loi s’appliquent par analogie aux aspirants guides, aux professeurs d’escalade, aux accompagnateurs en montagne et aux moniteurs en eaux vives.
 
-a.
+<sup>7</sup> Au surplus, la procédure est régie par le droit de procédure cantonal.
 
-les brevets délivrés selon l’ancien droit au sens de l’annexe 4, ch. 3, pour autant que leurs titulaires aient exercé l’activité régulièrement et justifient
-d’une formation continue suffisante;
+###### Art. 19 Renouvellement de l’autorisation
 
-b.
+<sup>1</sup>
 
-les certificats de capacité suisses reconnus comme équivalents par l’OFSPO;
+Les titulaires d’une autorisation pour prestataire individuel proposant les activités visées à l’art. 3, al. 1, let. a à h et let. k, doivent, pour obtenir le renouvellement de leur autorisation:
 
-c.
+- a. attester que depuis son obtention ou son dernier renouvellement, ils ont suivi une formation continue d’une durée de deux jours au moins dans le domaine de la sécurité et de la gestion des risques dispensée ou reconnue par leurs associations professionnelles et portant obligatoirement sur des thèmes visés à l’art. 2 de la loi;
+- b. attester qu’ils disposent d’une assurance responsabilité civile professionnelle au sens de l’art. 13 de la loi.
 
-les certificats de capacité étrangers reconnus comme équivalents par le
-SEFRI.
+<sup>2</sup>
 
-3 Les professeurs de sport de neige en formation peuvent exercer, sous la surveil-
+Pour obtenir le renouvellement de leur autorisation, les prestataires au sens de l’art. 6 de la loi doivent:
 
-lance directe et la responsabilité d’une personne titulaire d’une autorisation pour les
-activités visées à l’art. 3, al. 1, let. c à e, des activités de ce type pour autant que
-celles-ci soient nécessaires à leur formation.
-Art. 8
+- a. attester qu’ils disposent d’une certification valable; si l’autorisation arrive à échéance pendant le cycle de certification de trois ans selon la norme EN ISO/IEC 17021-1:2015[^15], elle est prolongée gratuitement jusqu’à la fin de cette période pour autant qu’un audit de surveillance ait été mené avec succès;
+- b. attester qu’ils disposent d’une assurance responsabilité civile professionnelle au sens de l’art. 13 de la loi.
 
-Accompagnateurs en montagne
+<sup>3</sup> Au surplus, l’art. 18 est applicable à la procédure.
 
-1 L’autorisation délivrée aux accompagnateurs en montagne les habilite à emmener
+###### Art. 20 Avis de changement
 
-des clients dans le cadre des activités visées à l’art. 3, al. 1, let. d, pour autant que les
-conditions suivantes soient remplies:
-a.
+Tout détenteur d’une autorisation est tenu de communiquer dans les 30 jours à l’autorité cantonale compétente les changements suivants:
 
-la randonnée présente au plus le degré de difficulté WT3 au sens de l’annexe
-2, ch. 3;
+- a. modification des données visées à l’annexe 1;
+- b. non-prolongation de la certification;
+- c. modification en rapport avec l’assurance responsabilité civile professionnelle visée à l’art. 13 de la loi et à l’art. 24.
 
-b.
+###### Art. 21 Registre des autorisations
 
-aucun glacier n’est traversé;
+<sup>1</sup> L’OFSPO publie sur Internet un registre des autorisations visées aux art. 4 à 10.
 
-c.
+<sup>2</sup>
 
-en dehors des raquettes, il n’est pas nécessaire d’utiliser des moyens techniques auxiliaires tels que piolets, crampons ou cordes pour garantir la sécurité des clients.
+Le registre contient les données suivantes:
 
-2 L’autorisation est délivrée pour autant que l’accompagnateur en montagne:
+- a. nom et prénom ou raison sociale du titulaire de l’autorisation;
+- b. adresse postale;
+- c. type d’autorisation;
+- d. date d’échéance de l’autorisation;
+- e. site Internet du titulaire de l’autorisation pour autant que ce dernier l’ait indiqué de son plein gré.
 
-a.
+<sup>3</sup> Les données sont consignées dans le registre par les autorités cantonales compétentes.
 
-justifie d’un titre d’«accompagnateur en montagne avec brevet fédéral» au
-sens de l’art. 43 LFPr8;
+<sup>4</sup> L’OFSPO et les autorités cantonales compétentes peuvent traiter les données.
 
-b.
+<sup>5</sup> Les données ne peuvent être utilisées que dans le but prévu à l’art. 12 de la loi.
 
-offre toute garantie de remplir les obligations imposées par la loi et la présente ordonnance.
+###### Art. 22 Mesures en cas de non-respect des prescriptions
 
-3 Sont considérés comme équivalents au titre d’«accompagnateur en montagne avec
+<sup>1</sup>
 
-brevet fédéral» au sens de l’art. 43 LFPr:
+L’autorité cantonale habilitée à délivrer l’autorisation prend les mesures nécessaires si elle constate que les dispositions de la loi ou de la présente ordonnance ne sont pas respectées, notamment dans les cas suivants:
 
-8
+- a. les conditions d’octroi de l’autorisation ne sont plus remplies;
+- b. le titulaire de l’autorisation ne dispose plus d’une assurance responsabilité civile professionnelle;
+- c. l’obligation d’informer n’est pas respectée.
 
-a.
+<sup>2</sup> S’il apparaît que le manquement sera corrigé, l’autorité fixe un délai approprié pour sa correction. Celui-ci peut être prolongé si les circonstances le justifient.
 
-les certificats de capacité étrangers reconnus comme équivalents par le
-SEFRI;
+<sup>3</sup> S’il apparaît que le manquement ne sera pas corrigé et que la poursuite de l’activité devient indéfendable, l’autorité interdit d’organiser l’activité et retire l’autorisation.
 
-b.
+<sup>4</sup> Toute autorité d’exécution cantonale qui constate une violation des prescriptions de la loi ou de la présente ordonnance est tenue d’en informer l’autorité cantonale habilitée à délivrer les autorisations.
 
-le diplôme d’«International Mountain Leader (IML)» reconnu par l’«Union
-of International Mountain Leader Associations» (UIMLA).
+###### Art. 23 Emoluments
 
-RS 412.10
+<sup>1</sup>
 
-5
+Les émoluments suivants sont perçus:
 
-935.911
+- a. pour l’octroi et le renouvellement d’une autorisation: 100 francs au maximum;
+- b. pour le retrait d’une autorisation: 200 francs au maximum.
 
-Services
+<sup>2</sup> Si l’examen de documents ou le retrait d’une autorisation entraîne une charge de travail exceptionnelle, un émolument de 100 francs par heure au maximum est perçu. Toute demi-heure entamée vaut une demi-heure entière.
 
-4 L’autorisation délivrée aux accompagnateurs en montagne les habilite en outre à
+<sup>3</sup> Les débours, notamment les frais d’expertise, et les émoluments du SEFRI pour la reconnaissance des diplômes et certificats étrangers sont facturés à part, en sus du montant des émoluments.
 
-emmener des clients dans le cadre des activités visées à l’art. 3, al. 1, let. b, pour
-autant que les conditions suivantes soient remplies:
-a.
+<sup>4</sup> Au surplus, les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments[^16] sont applicables.
 
-la randonnée alpine présente au plus le degré de difficulté T4 selon l’annexe 2, ch. 1;
+# Chapitre 3 Obligation de s’assurer et d’informer
 
-b.
+###### Art. 24 Obligation de s’assurer
 
-l’accompagnateur en montagne dispose d’une formation complémentaire
-proposée ou reconnue par l’Association suisse des accompagnateurs en montagne ou l’ASGM portant sur la sécurité et la gestion des risques dans les
-randonnées alpines jusqu’au degré de difficulté T4;
+<sup>1</sup> Le montant minimal de la couverture d’assurance pour l’assurance responsabilité civile professionnelle au sens de l’art. 13 de la loi s’élève à cinq millions de francs par an.
 
-c.
+<sup>2</sup>
 
-les conditions de l’al. 1, let. b et c, sont respectées.
+Les sûretés suivantes sont assimilées à une assurance responsabilité civile professionnelle:
 
-5 Les accompagnateurs en montagne en formation sont habilités à exercer, sous la
+- a. caution ou déclaration de garantie d’un montant de cinq millions de francs émanant d’une banque;
+- b. compte bloqué auprès d’une banque crédité d’un montant de cinq millions de francs.
 
-surveillance directe et la responsabilité d’une personne titulaire d’une autorisation
-pour les activités visées à l’art. 3, al. 1, let. d, une activité de ce type pour autant que
-celle-ci soit nécessaire à leur formation.
-Art. 9
+<sup>3</sup> L’entreprise d’assurance ou la banque doit être agréée par l’autorité de surveillance compétente.
 
-Moniteurs en eaux vives
+<sup>4</sup> L’art. 13 de la loi s’applique également aux aspirants guides, aux professeurs d’escalade, aux accompagnateurs en montagne et aux moniteurs en eaux vives.
 
-1 L’autorisation accordée aux moniteurs en eaux vives les habilite à emmener des
+###### Art. 25 Obligation d’informer
 
-clients dans le cadre des activités visées à l’art. 3, al. 1, let. k.
-2 L’autorisation est délivrée pour autant que le moniteur en eaux vives:
+Quiconque est titulaire d’une autorisation en vertu de la loi est tenu d’informer ses clients de sa couverture d’assurance ou des sûretés qui lui sont assimilées:
 
-a.
+- a. dans les contrats et les conditions générales;
+- b. dans les confirmations de réservation et sur les billets;
+- c. sur Internet.
 
-justifie d’un titre de «professeur de canoë-kayak avec brevet fédéral» au sens
-de l’art. 43 LFPr9 ou un certificat de capacité étranger reconnu comme équivalent par le SEFRI;
+# Chapitre 4 Inventaire cantonal des variantes
 
-b.
+###### Art. 26
 
-offre toute garantie de remplir les obligations imposées par la loi et la présente ordonnance.
+Les cantons peuvent recenser les randonnées et les descentes de leur région dans un inventaire spécifiant la formation nécessaire pour proposer chaque randonnée ou descente.
 
-3 Les moniteurs en eaux vives en formation sont habilités à exercer, sous la surveil-
+# Chapitre 5 Applicabilité des dispositions pénales de la loi
 
-lance directe ou indirecte et la responsabilité d’une personne titulaire d’une autorisation pour les activités visées à l’art. 3, al. 1, let. k, une activité de ce type pour autant
-que celle-ci soit nécessaire à leur formation.
-Art. 10
+###### Art. 27
 
-Prestataires au sens de l’art. 6 de la loi
+L’art. 15 de la loi s’applique également aux aspirants guides, aux professeurs d’escalade, aux accompagnateurs en montagne et aux moniteurs en eaux vives.
 
-L’autorisation délivrée aux prestataires au sens de l’art. 6 de la loi les habilite à
-emmener des clients dans le cadre des activités visées à l’art. 3, al. 1, pour lesquelles
-ils sont certifiés.
+# Chapitre 6 Dispositions finales
 
-9
+###### Art. 28 Abrogation d’un autre acte
 
-6
+L’ordonnance du 30 novembre 2012 sur les activités à risque[^17] est abrogée.
 
-RS 412.10
+###### Art. 29 Dispositions transitoires
 
-O sur les activités à risque
+<sup>1</sup> Les autorisations qui ont été délivrées en vertu du droit précédemment en vigueur demeurent valables jusqu’à leur échéance.
 
-Section 3
+<sup>2</sup> Les prestataires au sens de l’art. 6 de la loi qui possèdent déjà une certification au moment de l’entrée en vigueur de la présente ordonnance peuvent demander une autorisation selon l’ancien droit jusqu’au terme du cycle de certification.
 
-Certification
+<sup>3</sup> Les certificats de capacité qui ont été inscrits sur la liste des formations du 30 novembre 2018[^18] par la fondation «Safety in adventures» dans le cadre de la certification selon l’ancien droit répondent aux exigences de l’art. 13, al. 1, let. c.
 
-Art. 11
+###### Art. 30 Entrée en vigueur
 
-Organisme de certification
+La présente ordonnance entre en vigueur le 1<sup>er</sup> mai 2019.
 
-935.911
+Annexe 1
 
-La certification des prestataires proposant les activités visées à l’art. 3, al. 1, doit être
-attribuée par un organisme de certification reconnu par le Département fédéral de la
-défense, de la protection de la population et des sports (DDPS).
-Art. 12
-
-Reconnaissance d’organismes de certification par le DDPS
-
-1 Le DDPS reconnaît les organismes de certification pour autant que les conditions
-
-suivantes soient remplies:
-a.
-
-ils procèdent aux certifications conformément à la norme EN ISO/IEC
-17021-1:201510;
-
-b.
-
-ils utilisent comme système de gestion de la sécurité les normes ISO
-21101:2014 «Tourisme d’aventure – Systèmes de management de la sécurité
-– Exigences»11 et 21103:2014 «Tourisme d’aventure – Information aux participants»12 ainsi que le rapport technique afférent ISO/TR 21102:2013
-«Tourisme d’aventure – Leaders – Compétence du personnel»13;
-
-c.
-
-ils n’engagent que des auditeurs à même de prouver qu’ils ont une connaissance technique des activités visées à l’art. 3, al. 1;
-
-d.
-
-ils garantissent un contrôle de l’application des normes de sécurité sur place.
-
-2 La reconnaissance est valable cinq ans au maximum. Sur demande, et après une
-
-vérification réitérée du respect des conditions de reconnaissance, elle peut être
-prolongée pour une durée maximum de cinq ans.
-3 Les organismes de certification reconnus informent spontanément et immédiate-
-
-ment le DDPS de tout changement important concernant leur reconnaissance.
-4 Si des indices donnent à penser qu’un organisme de certification ne remplit plus les
-
-conditions nécessaires à sa reconnaissance, le DDPS fait les vérifications nécessaires.
-5 Le DDPS peut suspendre ou retirer une reconnaissance avec effet immédiat si les
-
-conditions de cette reconnaissance ne sont plus remplies. Dans les cas de peu de
-gravité, le DDPS peut soumettre la reconnaissance à des obligations ou à des conditions jusqu’à ce qu’il ait été remédié aux manquements.
-10
-
-11
-
-12
-
-13
-
-La norme peut être consultée gratuitement ou obtenue contre paiement auprès de
-l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour;
-www.snv.ch.
-La norme peut être consultée gratuitement ou obtenue contre paiement auprès de
-l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour;
-www.snv.ch.
-La norme peut être consultée gratuitement ou obtenue contre paiement auprès de
-l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour;
-www.snv.ch.
-Le rapport technique peut être consulté gratuitement ou obtenu contre paiement auprès de
-l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour;
-www.snv.ch.
-
-7
-
-935.911
-Art. 13
-
-Services
-
-Exigences concernant la certification
-
-1 Les exigences minimales auxquelles la certification visée à l’art. 6, al. 1, let. a, de
-
-la loi doit répondre sont satisfaites si les conditions suivantes sont remplies:
-a.
-
-le système de gestion de la sécurité de l’entreprise est basé sur les normes
-visées à l’art. 12, al. 1, let. b;
-
-b.
-
-l’entreprise prend, sur la base des analyses-types des risques effectuées selon
-l’annexe 5, les mesures nécessaires pour atteindre l’objectif de protection visé à l’al. 2;
-
-c.
-
-pour exercer les activités visées à l’art. 3, al. 1, seuls sont engagés des moniteurs et des auxiliaires disposant d’un certificat de capacité au sens de
-l’art. 15.
-
-2 L’objectif de protection pour exercer les activités visées à l’art. 3, al. 1, est de
-
-moins de cinq décès par tranche de 10 millions d’heures d’activité.
-3 Le DDPS modifie l’annexe 5 lors de nouveaux développements dans le domaine
-
-des analyses-types des risques.
-Art. 14
-
-Reconnaissance de certifications délivrées à l’étranger
-
-1 L’OFSPO reconnaît les certifications délivrées à l’étranger pour autant que les
-
-exigences définies à l’art. 13 soient remplies.
-2 Avant de rendre sa décision, il fait réaliser une expertise de l’institution au sens de
-
-l’art. 16, al. 1.
-3 Il peut suspendre ou retirer une reconnaissance avec effet immédiat si les condi-
-
-tions de cette reconnaissance ne sont plus remplies. Dans les cas de peu de gravité,
-l’OFSPO peut soumettre la reconnaissance à des obligations ou à des conditions
-jusqu’à ce qu’il ait été remédié aux manquements.
-Art. 15
-
-Reconnaissance de certificats de capacité pour moniteurs et
-auxiliaires
-
-1 L’OFSPO reconnaît les certificats de capacité suisses et étrangers pour les moni-
-
-teurs et les auxiliaires (art. 13, al. 1, let. c) pour autant que ces certificats aient été
-établis conformément aux exigences suivantes:
-
-8
-
-a.
-
-la personne candidate a réussi un examen et a attesté qu’elle disposait d’une
-expérience pratique suffisante avant le début de l’examen;
-
-b.
-
-l’examen était théorique et pratique et portait sur des connaissances et des
-capacités en matière de sécurité;
-
-c.
-
-l’examen durait au moins une journée de travail;
-
-d.
-
-l’examen a été effectué par deux experts, dont au moins un n’était ni
-l’employeur ni le formateur de la personne candidate;
-
-e.
-
-le diplôme obtenu répond aux exigences d’une association sectorielle représentative et active dans toute la Suisse ou d’un organisme d’Etat.
-
-O sur les activités à risque
-
-935.911
-
-2 Avant de rendre sa décision, l’OFSPO fait réaliser une expertise de l’institution au
-
-sens de l’art. 16, al. 1.
-3 Les reconnaissances sont publiées sur Internet.
-4 L’OFSPO peut suspendre ou retirer une reconnaissance avec effet immédiat si les
-
-conditions de cette reconnaissance ne sont plus remplies. Dans les cas de peu de
-gravité, l’OFSPO peut soumettre la reconnaissance à des obligations ou à des conditions jusqu’à ce qu’il ait été remédié aux manquements.
-Art. 16
-
-Plan et contrôles de sécurité
-
-1 L’OFSPO désigne une institution appropriée qui élabore ou développe des plans
-
-et
-des contrôles de sécurité, notamment dans le domaine de l’analyse-type des risques,
-de l’évaluation de diplômes, de l’évaluation des certifications étrangères et de la
-mise à disposition d’outils de certification.
-
-2 Il peut conclure avec l’institution un contrat de prestations qui précise les objectifs
-
-de la collaboration, les prestations à fournir, les directives pour l’établissement de
-rapports (reporting et controlling) ainsi que l’indemnisation.
-
-Section 4
-Obligation de déclaration pour les personnes provenant
-des Etats de l’Union européenne ou de l’AELE
-Art. 17
-Les ressortissants d’un Etat de l’Union européenne (UE) ou d’un Etat membre de
-l’Association européenne de libre-échange (AELE) qui ont acquis leur qualification
-professionnelle hors de Suisse et souhaitent exercer une activité lucrative en Suisse
-en tant que prestataires de services à titre indépendant ou en tant que travailleurs
-détachés sont soumis, avant le début de leur activité professionnelle en Suisse, à une
-obligation de déclaration en vertu de la législation sur l’obligation de déclaration et
-sur la vérification des qualifications personnelles des prestataires de services dans
-les professions réglementées.
-
-Section 5
-
-Procédure
-
-Art. 18
-
-Octroi de l’autorisation
-
-1 Le requérant présente la demande par écrit à l’autorité cantonale de son domicile
-
-ou de son siège. S’il est domicilié ou a son siège à l’étranger, il présente la demande
-à l’autorité cantonale du lieu où il exerce son activité principale.
-2 La demande doit contenir les données et documents visés à l’annexe 1.
-3 Les cantons peuvent exiger l’utilisation d’un de leurs formulaires de demande.
-
-9
-
-935.911
-
-Services
-
-4 L’autorité examine la demande et les documents fournis dans les dix jours qui
-
-suivent leur réception. Si la demande présente des erreurs ou si elle est incomplète,
-l’autorité la retourne afin qu’elle soit rectifiée dans un délai donné. Si ce délai n’est
-pas respecté, la demande est considérée comme retirée.
-5 L’autorité statue sur la demande dans les dix jours ouvrables à compter de la
-
-présentation de la demande complète.
-6 Les art. 8, al. 2 et 9, al. 1, de la loi s’appliquent par analogie aux aspirants guides,
-
-aux professeurs d’escalade, aux accompagnateurs en montagne et aux moniteurs en
-eaux vives.
-7 Au surplus, la procédure est régie par le droit de procédure cantonal.
-
-Art. 19
-
-Renouvellement de l’autorisation
-
-1 Les titulaires d’une autorisation pour prestataire individuel proposant les activités
-
-visées à l’art. 3, al. 1, let. a à h et let. k, doivent, pour obtenir le renouvellement de
-leur autorisation:
-a.
-
-attester que depuis son obtention ou son dernier renouvellement, ils ont suivi
-une formation continue d’une durée de deux jours au moins dans le domaine
-de la sécurité et de la gestion des risques dispensée ou reconnue par leurs associations professionnelles et portant obligatoirement sur des thèmes visés à
-l’art. 2 de la loi;
-
-b.
-
-attester qu’ils disposent d’une assurance responsabilité civile professionnelle
-au sens de l’art. 13 de la loi.
-
-2 Pour obtenir le renouvellement de leur autorisation, les prestataires au sens de
-
-l’art. 6 de la loi doivent:
-a.
-
-attester qu’ils disposent d’une certification valable; si l’autorisation arrive à
-échéance pendant le cycle de certification de trois ans selon la norme EN
-ISO/IEC 17021-1:201514, elle est prolongée gratuitement jusqu’à la fin de
-cette période pour autant qu’un audit de surveillance ait été mené avec succès;
-
-b.
-
-attester qu’ils disposent d’une assurance responsabilité civile professionnelle
-au sens de l’art. 13 de la loi.
-
-3 Au surplus, l’art. 18 est applicable à la procédure.
-
-Art. 20
-
-Avis de changement
-
-Tout détenteur d’une autorisation est tenu de communiquer dans les 30 jours à
-l’autorité cantonale compétente les changements suivants:
-
-14
-
-10
-
-a.
-
-modification des données visées à l’annexe 1;
-
-b.
-
-non-prolongation de la certification;
-
-La norme peut être consultée gratuitement ou obtenue contre paiement auprès de
-l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour;
-www.snv.ch.
-
-O sur les activités à risque
-
-c.
-
-Art. 21
-
-935.911
-
-modification en rapport avec l’assurance responsabilité civile professionnelle visée à l’art. 13 de la loi et à l’art. 24.
-Registre des autorisations
-
-1 L’OFSPO publie sur Internet un registre des autorisations visées aux art. 4 à 10.
-2 Le registre contient les données suivantes:
-
-a.
-
-nom et prénom ou raison sociale du titulaire de l’autorisation;
-
-b.
-
-adresse postale;
-
-c.
-
-type d’autorisation;
-
-d.
-
-date d’échéance de l’autorisation;
-
-e.
-
-site Internet du titulaire de l’autorisation pour autant que ce dernier l’ait indiqué de son plein gré.
-
-3 Les données sont consignées dans le registre par les autorités cantonales compé-
-
-tentes.
-4 L’OFSPO et les autorités cantonales compétentes peuvent traiter les données.
-5 Les données ne peuvent être utilisées que dans le but prévu à l’art. 12 de la loi.
-
-Art. 22
-
-Mesures en cas de non-respect des prescriptions
-
-1 L’autorité cantonale habilitée à délivrer l’autorisation prend les mesures néces-
-
-saires si elle constate que les dispositions de la loi ou de la présente ordonnance ne
-sont pas respectées, notamment dans les cas suivants:
-a.
-
-les conditions d’octroi de l’autorisation ne sont plus remplies;
-
-b.
-
-le titulaire de l’autorisation ne dispose plus d’une assurance responsabilité
-civile professionnelle;
-
-c.
-
-l’obligation d’informer n’est pas respectée.
-
-2 S’il apparaît que le manquement sera corrigé, l’autorité fixe un délai approprié
-
-pour sa correction. Celui-ci peut être prolongé si les circonstances le justifient.
-3 S’il apparaît que le manquement ne sera pas corrigé et que la poursuite de l’activité
-
-devient indéfendable, l’autorité interdit d’organiser l’activité et retire l’autorisation.
-4 Toute autorité d’exécution cantonale qui constate une violation des prescriptions
-
-de la loi ou de la présente ordonnance est tenue d’en informer l’autorité cantonale
-habilitée à délivrer les autorisations.
-Art. 23
-
-Emoluments
-
-1 Les émoluments suivants sont perçus:
-
-a.
-
-pour l’octroi et le renouvellement d’une autorisation: 100 francs au maximum;
-
-b.
-
-pour le retrait d’une autorisation: 200 francs au maximum.
-11
-
-935.911
-
-Services
-
-2 Si l’examen de documents ou le retrait d’une autorisation entraîne une charge de
-
-travail exceptionnelle, un émolument de 100 francs par heure au maximum est
-perçu. Toute demi-heure entamée vaut une demi-heure entière.
-3 Les débours, notamment les frais d’expertise, et les émoluments du SEFRI pour la
-
-reconnaissance des diplômes et certificats étrangers sont facturés à part, en sus du
-montant des émoluments.
-4 Au surplus, les dispositions de l’ordonnance générale du 8 septembre 2004 sur les
-
-émoluments15 sont applicables.
-
-Chapitre 3
-
-Obligation de s’assurer et d’informer
-
-Art. 24
-
-Obligation de s’assurer
-
-1 Le montant minimal de la couverture d’assurance pour l’assurance responsabilité
-
-civile professionnelle au sens de l’art. 13 de la loi s’élève à cinq millions de francs
-par an.
-2 Les sûretés suivantes sont assimilées à une assurance responsabilité civile profes-
-
-sionnelle:
-a.
-
-caution ou déclaration de garantie d’un montant de cinq millions de francs
-émanant d’une banque;
-
-b.
-
-compte bloqué auprès d’une banque crédité d’un montant de cinq millions
-de francs.
-
-3 L’entreprise d’assurance ou la banque doit être agréée par l’autorité de surveillance
-
-compétente.
-4 L’art. 13 de la loi s’applique également aux aspirants guides, aux professeurs
-
-d’escalade, aux accompagnateurs en montagne et aux moniteurs en eaux vives.
-Art. 25
-
-Obligation d’informer
-
-Quiconque est titulaire d’une autorisation en vertu de la loi est tenu d’informer ses
-clients de sa couverture d’assurance ou des sûretés qui lui sont assimilées:
-
-15
-
-12
-
-a.
-
-dans les contrats et les conditions générales;
-
-b.
-
-dans les confirmations de réservation et sur les billets;
-
-c.
-
-sur Internet.
-
-RS 172.041.1
-
-O sur les activités à risque
-
-Chapitre 4
-
-935.911
-
-Inventaire cantonal des variantes
-
-Art. 26
-Les cantons peuvent recenser les randonnées et les descentes de leur région dans un
-inventaire spécifiant la formation nécessaire pour proposer chaque randonnée ou
-descente.
-
-Chapitre 5
-
-Applicabilité des dispositions pénales de la loi
-
-Art. 27
-L’art. 15 de la loi s’applique également aux aspirants guides, aux professeurs
-d’escalade, aux accompagnateurs en montagne et aux moniteurs en eaux vives.
-
-Chapitre 6
-
-Dispositions finales
-
-Art. 28
-
-Abrogation d’un autre acte
-
-L’ordonnance du 30 novembre 2012 sur les activités à risque16 est abrogée.
-Art. 29
-
-Dispositions transitoires
-
-1 Les autorisations qui ont été délivrées en vertu du droit précédemment en vigueur
-
-demeurent valables jusqu’à leur échéance.
-2 Les prestataires au sens de l’art. 6 de la loi qui possèdent déjà une certification au
-
-moment de l’entrée en vigueur de la présente ordonnance peuvent demander une
-autorisation selon l’ancien droit jusqu’au terme du cycle de certification.
-3 Les
-
-certificats de capacité qui ont été inscrits sur la liste des formations du
-30 novembre 201817 par la fondation «Safety in adventures» dans le cadre de la
-certification selon l’ancien droit répondent aux exigences de l’art. 13, al. 1, let. c.
-Art. 30
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er mai 2019.
-
-16
-17
-
-[RO 2013 447, 2014 2767, 2015 1691]
-La liste des formations peut être consultée gratuitement sur le site: www.ofspo.admin.ch >
-Actualités > Thèmes (dossiers) > Loi fédérale sur les activités à risque > Fiches et liens.
-
-13
-
-935.911
-
-Services
-
-Annexe 118
 (art. 18, al. 2, et 20, let. a)
 
-Données et documents nécessaires à la procédure d’autorisation
-1. Données et documents concernant les personnes physiques
-1 La demande doit contenir les données suivantes:
+# Données et documents nécessaires à la procédure d’autorisation
 
-a.
+## 1. Données et documents concernant les personnes physiques
 
-nom, prénom(s);
+<sup>1</sup> La demande doit contenir les données suivantes:
 
-b.
+- a. nom, prénom(s);
+- b. date de naissance;
+- c. lieu d’origine; pour les étrangers: lieu de naissance;
+- d. adresse du domicile et adresse pour la notification.
 
-date de naissance;
+<sup>2</sup> Les documents suivants doivent être joints à la demande:
 
-c.
+- a. copie de l’attestation d’établissement, d’une autorisation de séjour ou d’un document de voyage récent, le cas échéant accompagnée d’un visa;
+- b. si la personne est inscrite au registre du commerce: extrait récent du registre du commerce (remontant à moins de deux mois); pour les personnes ayant leur domicile à l’étranger: attestation de l’inscription dans un registre étranger équivalent;
+- c. pour les guides de montagne, les professeurs d’escalade, les professeurs de sport de neige, les accompagnateurs en montagne et les moniteurs en eaux vives: copie du brevet ou d’une attestation de formation reconnue comme équivalente;
+- d. pour les aspirants guides: copie de l’attestation du cours d’aspirants de l’ASGM, d’un cours d’aspirants de l’UIAGM ou d’un cours d’aspirants étranger reconnu comme équivalent par l’OFSPO;
+- e. pour les guides de montagne et les aspirants guides qui demandent l’autorisation d’exercer des activités de canyoning au sens de l’art. 4, al. 3, et de l’art. 5, al. 3: copie de l’attestation d’une formation complémentaire de l’ASGM ou de l’UIAGM reconnue;
+- f. pour les professeurs d’escalade demandant une autorisation pour les parcours de via ferrata visés à l’art. 6, al. 4: copie de l’attestation de la formation complémentaire dispensée ou reconnue par l’Association suisse des professeurs d’escalade;
+- g. pour les accompagnateurs en montagne demandant une autorisation pour les randonnées alpines visées à l’art. 8, al. 4: copie de l’attestation d’une formation complémentaire reconnue par l’Association suisse des accompagnateurs en montagne.
 
-lieu d’origine; pour les étrangers: lieu de naissance;
+## 2. Données et documents concernant les personnes morales et les entreprises individuelles
 
-d.
+<sup>1</sup> La demande doit contenir les données suivantes:
 
-adresse du domicile et adresse pour la notification.
+- a. nom;
+- b. siège et succursales éventuelles en Suisse;
+- c. adresse pour la notification;
+- d. personne responsable.
 
-2 Les documents suivants doivent être joints à la demande:
+<sup>2</sup> Les documents suivants doivent être joints à la demande:
 
-18
-
-14
-
-a.
-
-copie de l’attestation d’établissement, d’une autorisation de séjour ou d’un
-document de voyage récent, le cas échéant accompagnée d’un visa;
-
-b.
-
-si la personne est inscrite au registre du commerce: extrait récent du registre
-du commerce (remontant à moins de deux mois); pour les personnes ayant
-leur domicile à l’étranger: attestation de l’inscription dans un registre étranger équivalent;
-
-c.
-
-pour les guides de montagne, les professeurs d’escalade, les professeurs de
-sport de neige, les accompagnateurs en montagne et les moniteurs en eaux
-vives: copie du brevet ou d’une attestation de formation reconnue comme
-équivalente;
-
-d.
-
-pour les aspirants guides: copie de l’attestation du cours d’aspirants de
-l’ASGM, d’un cours d’aspirants de l’UIAGM ou d’un cours d’aspirants
-étranger reconnu comme équivalent par l’OFSPO;
-
-e.
-
-pour les guides de montagne et les aspirants guides qui demandent
-l’autorisation d’exercer des activités de canyoning au sens de l’art. 4, al. 3, et
-de l’art. 5, al. 3: copie de l’attestation d’une formation complémentaire de
-l’ASGM ou de l’UIAGM reconnue;
-
-f.
-
-pour les professeurs d’escalade demandant une autorisation pour les parcours de via ferrata visés à l’art. 6, al. 4: copie de l’attestation de la formation complémentaire dispensée ou reconnue par l’Association suisse des professeurs d’escalade;
-
-g.
-
-pour les accompagnateurs en montagne demandant une autorisation pour les
-randonnées alpines visées à l’art. 8, al. 4: copie de l’attestation d’une formation complémentaire reconnue par l’Association suisse des accompagnateurs
-en montagne.
-
-Mise à jour selon l’erratum du 12 mars 2019 (RO 2019 905).
-
-O sur les activités à risque
-
-935.911
-
-2. Données et documents concernant les personnes morales et
-les entreprises individuelles
-1 La demande doit contenir les données suivantes:
-
-a.
-
-nom;
-
-b.
-
-siège et succursales éventuelles en Suisse;
-
-c.
-
-adresse pour la notification;
-
-d.
-
-personne responsable.
-
-2 Les documents suivants doivent être joints à la demande:
-
-a.
-
-pour les personnes morales ayant leur siège en Suisse: extrait récent du registre du commerce (remontant à moins de deux mois);
-
-b.
-
-pour les personnes morales ayant leur siège à l’étranger: attestation de
-l’inscription dans un registre étranger équivalent;
-
-c.
-
-certification valable au sens de l’art. 13.
-
-15
-
-935.911
-
-Services
+- a. pour les personnes morales ayant leur siège en Suisse: extrait récent du registre du commerce (remontant à moins de deux mois);
+- b. pour les personnes morales ayant leur siège à l’étranger: attestation de l’inscription dans un registre étranger équivalent;
+- c. certification valable au sens de l’art. 13.
 
 Annexe 2
+
 (art. 3, al. 1, let. b à e, 7, al. 1, let. a, 8, al. 1, let. a, et 4, let. a)
 
-Degrés de difficulté pour les randonnées à skis et à raquettes,
-les descentes hors-piste ainsi que les randonnées alpines
-Les degrés de difficulté définis dans les échelles suivantes19 sont applicables à la
-présente ordonnance:
+# Degrés de difficulté pour les randonnées à skis et à raquettes,<br>les descentes hors-piste ainsi que les randonnées alpines
 
-19
+Les degrés de difficulté définis dans les échelles suivantes[^19] sont applicables à la présente ordonnance:
 
-16
-
-1.
-
-Echelle du CAS pour la cotation des randonnées en montagne et des randonnées alpines, du 5 septembre 2012,
-
-2.
-
-Echelle du CAS pour les courses à ski, de septembre 2012,
-
-3.
-
-Echelle du CAS pour la cotation des courses en raquettes, de septembre
-2012.
-
-Ces échelles peuvent être consultées gratuitement sur le site: www.ofspo.admin.ch >
-Actualités > Thèmes (dossiers) > Loi fédérale sur les activités à risque > Fiches et liens.
-
-935.911
-
-O sur les activités à risque
+- 1. Echelle du CAS pour la cotation des randonnées en montagne et des randonnées alpines, du 5 septembre 2012,
+- 2. Echelle du CAS pour les courses à ski, de septembre 2012,
+- 3. Echelle du CAS pour la cotation des courses en raquettes, de septembre 2012.
 
 Annexe 3
+
 (art. 3, al. 1, let. j et k)
 
-Degrés de difficulté relatifs aux eaux vives
-Eaux vives I: facile
-Visibilité
+# Degrés de difficulté relatifs aux eaux vives
 
-libre
+## Eaux vives I: facile
 
-Eau
+| Visibilité | libre |
+|---|---|
+| Eau | cours régulier, vagues régulières, petits remous |
+| Lit du cours d’eau | obstacles simples |
 
-cours régulier, vagues régulières, petits remous
+## Eaux vives II: moyennement difficile
 
-Lit du cours d’eau obstacles simples
+| Visibilité | passage libre |
+|---|---|
+| Eau | cours irrégulier, vagues irrégulières, remous moyens, petits rouleaux, tourbillons et rapides |
+| Lit du cours d’eau | obstacles simples dans le courant, petites chutes |
 
-Eaux vives II: moyennement difficile
-Visibilité
+## Eaux vives III: difficile
 
-passage libre
+| Visibilité | passages visibles |
+|---|---|
+| Eau | vagues hautes et irrégulières, gros remous, rouleaux, tourbillons et rapides |
+| Lit du cours d’eau | quelques blocs de roche, chutes, autres obstacles dans le courant |
 
-Eau
+## Eaux vives IV: très difficile
 
-cours irrégulier, vagues irrégulières, remous moyens, petits
-rouleaux, tourbillons et rapides
+| Visibilité | passages difficiles à distinguer; reconnaissance le plus souvent nécessaire |
+|---|---|
+| Eau | grosses vagues continuelles; rouleaux, tourbillons et rapides puissants |
+| Lit du cours d’eau | roches obstruant le courant, chutes plus élevées avec rappels |
 
-Lit du cours d’eau obstacles simples dans le courant, petites chutes
+## Eaux vives V
 
-Eaux vives III: difficile
-Visibilité
+| Visibilité | reconnaissance indispensable |
+|---|---|
+| Eau | remous extrêmes; rouleaux, tourbillons et rapides extrêmes |
+| Lit du cours d’eau | passages étroits, chutes très élevées avec entrée et sortie difficiles |
 
-passages visibles
+## Eaux vives VI: limite de navigabilité
 
-Eau
-
-vagues hautes et irrégulières, gros remous, rouleaux, tourbillons
-et rapides
-
-Lit du cours d’eau quelques blocs de roche, chutes, autres obstacles dans le courant
-
-Eaux vives IV: très difficile
-Visibilité
-
-passages difficiles à distinguer; reconnaissance le plus souvent
-nécessaire
-
-Eau
-
-grosses vagues continuelles; rouleaux, tourbillons et rapides
-puissants
-
-Lit du cours d’eau roches obstruant le courant, chutes plus élevées avec rappels
-
-17
-
-935.911
-
-Services
-
-Eaux vives V
-Visibilité
-
-reconnaissance indispensable
-
-Eau
-
-remous extrêmes; rouleaux, tourbillons et rapides extrêmes
-
-Lit du cours d’eau passages étroits, chutes très élevées avec entrée et sortie difficiles
-
-Eaux vives VI: limite de navigabilité
 Généralement impraticables, parfois navigables selon le niveau d’eau.
 
-18
-
-935.911
-
-O sur les activités à risque
-
 Annexe 4
+
 (art. 4, al. 2, let. a, 6, al. 3, et 7, al. 2, let. a)
 
-Brevets délivrés selon l’ancien droit
-1. Guides de montagne
-1.
+# Brevets délivrés selon l’ancien droit
 
-Brevet grison de guide de montagne, obtenu avant le 26 novembre 2000;
+## 1. Guides de montagne
 
-2.
+- 1. Brevet grison de guide de montagne, obtenu avant le 26 novembre 2000;
+- 2. Brevet bernois de guide de montagne, obtenu avant le 1<sup>er</sup> janvier 2001;
+- 3. Brevet valaisan de guide de montagne, obtenu avant le 1<sup>er</sup> janvier 2001.
 
-Brevet bernois de guide de montagne, obtenu avant le 1er janvier 2001;
+## 2. Professeurs d’escalade
 
-3.
-
-Brevet valaisan de guide de montagne, obtenu avant le 1er janvier 2001.
-
-2. Professeurs d’escalade
 Titre de «moniteur d’escalade ASGM», obtenu avant le 31 décembre 2011.
 
-3. Professeurs de sport de neige
-1.
+## 3. Professeurs de sport de neige
 
-Brevet grison de professeur de ski, obtenu avant le 26 novembre 2000;
-
-2.
-
-Brevet grison de professeur de snowboard, obtenu avant le 26 novembre
-2000;
-
-3.
-
-Brevet grison de professeur de ski de fond, obtenu avant le 26 novembre
-2000;
-
-4.
-
-Brevet bernois de professeur de ski, obtenu avant le 1er juillet 1999;
-
-5.
-
-Diplôme valaisan de professeur de ski, obtenu avant le 31 décembre 2003;
-
-6.
-
-Patente vaudoise de maître de ski, obtenue avant le 25 septembre 1996.
-
-19
-
-935.911
-
-Services
+- 1. Brevet grison de professeur de ski, obtenu avant le 26 novembre 2000;
+- 2. Brevet grison de professeur de snowboard, obtenu avant le 26 novembre 2000;
+- 3. Brevet grison de professeur de ski de fond, obtenu avant le 26 novembre 2000;
+- 4. Brevet bernois de professeur de ski, obtenu avant le 1<sup>er</sup> juillet 1999;
+- 5. Diplôme valaisan de professeur de ski, obtenu avant le 31 décembre 2003;
+- 6. Patente vaudoise de maître de ski, obtenue avant le 25 septembre 1996.
 
 Annexe 5
+
 (art. 13, al. 1, let. b)
 
-Analyses-types des risques
-1. Les certifications se fondent sur lesanalyses-types des risques suivantes, effectuées par l’institution visée à l’art. 1620:
-a.
+# Analyses-types des risques
 
-Sports de montagne: analyse-type du 31 août 2018;
+1. Les certifications se fondent sur lesanalyses-types des risques suivantes, effectuées par l’institution visée à l’art. 16[^20]:
 
-b.
+- a. Sports de montagne: analyse-type du 31 août 2018;
+- b. Canyoning: analyse-type du 31 août 2018;
+- c. Rafting: analyse-type du 31 août 2018;
+- d. Descentes de rivières d’eaux vives: analyse-type du 31 août 2018;
+- e. Saut à l’élastique: analyse-type du 31 août 2018.
 
-Canyoning: analyse-type du 31 août 2018;
+2. La certification peut être effectuée sur la base d’une autre analyse-type des risques, pour autant qu’un niveau de sécurité équivalent soit garanti.
 
-c.
-
-Rafting: analyse-type du 31 août 2018;
-
-d.
-
-Descentes de rivières d’eaux vives: analyse-type du 31 août 2018;
-
-e.
-
-Saut à l’élastique: analyse-type du 31 août 2018.
-
-2. La certification peut être effectuée sur la base d’une autre analyse-type des
-risques, pour autant qu’un niveau de sécurité équivalent soit garanti.
-
-20
-
-20
-
-Les analyses-types des risques peuvent être consultées gratuitement sur le site:
-www.ofspo.admin.ch > Actualités > Thèmes (dossiers) > Loi fédérale sur les activités à
-risque > Fiches et liens.
+[^1]: RS 935.91
+[^2]: Erratum du 7 avril 2020, ne concerne que le texte italien (RO 2020 1191).
+[^3]: RS 747.201.1
+[^4]: RS 943.11
+[^5]: Erratum du 15 oct. 2019 (RO 2019 3159).
+[^6]: Erratum du 15 oct. 2019 (RO 2019 3159).
+[^7]: Erratum du 15 oct. 2019 (RO 2019 3159).
+[^8]: RS 412.10
+[^9]: RS 412.10
+[^10]: RS 412.10
+[^11]: La norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch .
+[^12]: La norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch .
+[^13]: La norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch .
+[^14]: Le rapport technique peut être consulté gratuitement ou obtenu contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch .
+[^15]: La norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
+[^16]: RS 172.041.1
+[^17]: [RO 2013 447, 2014 2767, 2015 1691]
+[^18]: La liste des formations peut être consultée gratuitement sur le site: www.ofspo.admin.ch > Actualités > Thèmes (dossiers) > Loi fédérale sur les activités à risque > Fiches et liens.
+[^19]: Ces échelles peuvent être consultées gratuitement sur le site: www.ofspo.admin.ch > Actualités > Thèmes (dossiers) > Loi fédérale sur les activités à risque > Fiches et liens.
+[^20]: Les analyses-types des risques peuvent être consultées gratuitement sur le site: www.ofspo.admin.ch > Actualités > Thèmes (dossiers) > Loi fédérale sur les activités à risque > Fiches et liens.
