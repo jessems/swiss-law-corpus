@@ -4,24 +4,24 @@ sr: "0.951.951.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1981/1715_1715_1715"
 title: "Accordo monetario del 19 giugno 1980 tra la Confederazione Svizzera e il Principato del Liechtenstein (con All. e scambio di note)"
 lang: "it"
-version: "1998-11-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1715_1715_1715/19981103/it/pdf-a/fedlex-data-admin-ch-eli-cc-1981-1715_1715_1715-19981103-it-pdf-a.pdf"
+version: "2020-04-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1715_1715_1715/20200407/it/pdf-a/fedlex-data-admin-ch-eli-cc-1981-1715_1715_1715-20200407-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.951.951.4
 
-Traduzione1
+Traduzione
 
 Accordo monetario
 tra la Confederazione Svizzera e
 il Principato del Liechtenstein
 Conchiuso il 19 giugno 1980
-Approvato dall’Assemblea federale il 16 giugno 19812
+Approvato dall’Assemblea federale il 16 giugno 19811
 Ratificato con strumenti scambiati il 26 ottobre 1981
 Entrato in vigore il 25 novembre 1981
 
-(Stato 3 novembre 1998)
+(Stato 7 aprile 2020)
 
 Il Consiglio federale svizzero
 e
@@ -42,18 +42,17 @@ Prescrizioni applicabili al Liechtenstein
 
 (1) S’applicano al Principato del Liechtenstein tutte le prescrizioni legali ed amministrative svizzere valevole al momento dell’entrata in vigore del presente accordo o
 entranti in vigore per la durata di quest’ultimo, qualora esse concernano la politica
-creditizia e monetaria giusta la legge sulla Banca nazionale3 oppure la tutela della
+creditizia e monetaria giusta la legge sulla Banca nazionale2 oppure la tutela della
 moneta, ovvero se l’accordo esige la loro applicazione nel Principato del Liechtenstein.
 (2) Se l’applicazione delle prescrizioni vigenti secondo il capoverso 1 provoca
 eccessive difficoltà al Principato del Liechtenstein, a cagione della disparità delle
 situazioni, le autorità svizzere e liechtensteinesi incaricate dell’esecuzione del presente accordo ne terranno conto concludendo accordi particolari.
 (3) Le prescrizioni legali svizzere applicabili al Principato del Liechtenstein
-dall’entrata in vigore del presente accordo sono menzionate nell’allegato al medeRU 1981 1715; FF 1980 III 1245
+dall’entrata in vigore del presente accordo sono menzionate nell’allegato al medesimo. I complementi e le modificazioni apportati all’allegato sono comunicati dal
+RU 1981 1715; FF 1980 III 1245
 1
-Dal testo originale tedesco
-2
 RU 1981 1714
-3
+2
 RS 951.11
 
 1
@@ -62,7 +61,6 @@ RS 951.11
 
 Credito
 
-simo. I complementi e le modificazioni apportati all’allegato sono comunicati dal
 Consiglio federale svizzero al governo del Principato del Liechtenstein, che dal
 canto suo bada alla loro pubblicazione. Nel caso in cui il governo del Principato del
 Liechtenstein s’opponesse all’iscrizione di una prescrizione legale svizzera nell’allegato, sono applicabili gli articoli 13 e 14.
@@ -84,7 +82,7 @@ Competenze della Banca nazionale
 persone e società domiciliate nel Principato del Liechtenstein.
 (3) Per procedere sul posto ad accertamenti di fatti presso persone o società domiciliate nel Principato del Liechtenstein e sottoposte alle disposizioni dell’articolo 1, la
 Banca nazionale affida taluni mandati di revisione agli organi di revisione previsti
-nella legge sulle banche4 o ad altre società di revisione liechtensteinesi o svizzere.
+nella legge sulle banche3 o ad altre società di revisione liechtensteinesi o svizzere.
 Se lo giustificano particolari circostanze temporali o materiali, la Banca nazionale
 può intraprendere direttamente l’indagine, aggregandosi un rappresentante incaricato
 dal governo del Principato del Liechtenstein. In tutti i casi, la Banca nazionale
@@ -96,17 +94,17 @@ procedere sul posto ad atti amministrativi presso terze persone o società nel P
 testi, la Banca nazionale deve presentare una pertinente domanda al governo del
 Principato del Liechtenstein. Il governo conduce l’indagine secondo il diritto liechtensteinese, invitando un rappresentante della Banca nazionale ad assistervi.
 (5) Le banche come anche le altre persone e società domiciliate nel Principato del
-Liechtenstein, purché interessate, possono presentare al Tribunale federale5 un
+Liechtenstein, purché interessate, possono presentare al Tribunale federale4 un
 ricorso di diritto amministrativo contro decisioni della Banca nazionale.
+3
 4
-5
 
 2
 
 RS 951.11
 Ora: un ricorso al Tribunale amministrativo federale.
 
-Accordo monetario con il Liechtenstein
+Acc. monetario con il Liechtenstein
 
 0.951.951.4
 
@@ -123,7 +121,7 @@ Art. 5
 Esecuzione di decisioni amministrative e assistenza amministrativa
 
 (1) A domanda della Banca nazionale, le autorità competenti del Principato del
-Liechtenstein eseguono le decisioni della Banca nazionale e le decisioni del Tribunale federale6 cresciute in giudicato, prese in una procedura amministrativa, in virtù
+Liechtenstein eseguono le decisioni della Banca nazionale e le decisioni del Tribunale federale5 cresciute in giudicato, prese in una procedura amministrativa, in virtù
 delle prescrizioni vigenti secondo l’articolo 1.
 (2) Il governo del Principato del Liechtenstein accorda l’assistenza amministrativa,
 qualora, nel quadro di una procedura amministrativa avviata dalla Banca nazionale
@@ -151,7 +149,7 @@ della Banca nazionale o in caso di trasferimento di competenza giurisdizionale.
 presso autorità competente secondo il diritto liechtensteinese, entro i 10 giorni
 seguenti la notificazione della decisione o del decreto di abbandono. In procedura
 orale, il Procuratore può farsi rappresentare da mandatari.
-6
+5
 
 Ora: decisioni del Tribunale amministrativo federale e del Tribunale federale.
 
@@ -163,7 +161,7 @@ Credito
 
 (5) Le decisioni della Corte suprema («Obergericht») del Principato possono essere
 impugnate mediante ricorso per nullità innanzi alla Corte di cassazione del Tribunale
-federale7. Il Procuratore della Confederazione può parimente ricorrere per nullità8.
+federale6. Il Procuratore della Confederazione può parimente ricorrere per nullità7.
 Art. 7
 
 Assistenza giudiziaria in materia penale
@@ -201,15 +199,15 @@ Informazioni delle banche alla Banca nazionale
 (1) Le banche del Principato del Liechtenstein forniscono alla Banca nazionale, allo
 stesso modo delle banche svizzere, i dati necessari alla condotta di una politica creditizia e monetaria, come anche all’allestimento di una statistica bancaria.
 
+6
 7
-8
 
 4
 
 Ora: ricorso in materia penale al Tribunale federale.
 Ora: ricorso in materia penale al Tribunale federale.
 
-Accordo monetario con il Liechtenstein
+Acc. monetario con il Liechtenstein
 
 0.951.951.4
 
@@ -305,7 +303,7 @@ W. Kleber
 
 0.951.951.4
 
-Accordo monetario con il Liechtenstein
+Acc. monetario con il Liechtenstein
 
 Direzione del dirittointernazionale pubblico
 3003 Berna, 19 giugno 1980
@@ -332,7 +330,7 @@ due Stati, applicabile fintanto che restare vigente l’accordo monetario firmat
 odierna.
 Gradisca, signor Supplente del Capo del Governo, l’espressione della mia alta considerazione.
 
-Diez
+E. Diez
 
 7
 
@@ -340,14 +338,17 @@ Diez
 
 Credito
 
-Allegato9
+Allegato8
 
 Elenco degli atti normativi federali, applicabili al Principato
 del Liechtenstein
 
-9
+8
 
 8
 
-L’allegato non è più pubblicato nella RU (RU 1981 1751, 1998 2534). Estratti periodicamente aggiornati si possono richiedere al Dipartimento federale degli affari esteri, Direzione del diritto internazionale pubblico, 3003 Berna o possono essere consultati sul sito Internet della Landesgesetzblatt del Liechtenstein: www.gesetze.li > Suchen > LR-Nr.
-170.551.95
+L’allegato è stato aggiornato dal 3 novembre 1998 (RU 1981 1722, 1998 2534) periodicamente e dal 21 giugno 2005 ogni semestre, l’ultima volta il 7 aprile 2020 (stato: al 31
+dicembre 2019).
+L’allegato non è più pubblicato nella RU (RU 2020 1487). Estratti ogni semestre aggiornati si possono richiedere al Dipartimento federale degli affari esteri, Direzione del diritto
+internazionale pubblico, 3003 Berna o possono essere consultati sul sito Internet:
+www.gesetze.li > Suchen > LR-Nr. 170.551.95.
