@@ -4,12 +4,12 @@ sr: "0.232.149.514"
 eli: "https://fedlex.data.admin.ch/eli/cc/1980/284_285_285"
 title: "Trattato del 22 dicembre 1978 tra la Confederazione Svizzera e il Principato del Liechtenstein sulla protezione conferita dai brevetti d'invenzione (Trattato sui brevetti) (con All.)"
 lang: "it"
-version: "1998-10-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/284_285_285/19981027/it/pdf-a/fedlex-data-admin-ch-eli-cc-1980-284_285_285-19981027-it-pdf-a.pdf"
+version: "2020-04-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/284_285_285/20200407/it/pdf-a/fedlex-data-admin-ch-eli-cc-1980-284_285_285-20200407-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
+Traduzione
 
 0.232.149.514
 
@@ -18,39 +18,37 @@ e il Principato del Liechtenstein
 sulla protezione conferita dai brevetti d’invenzione
 (Trattato sui brevetti)
 Conchiuso il 22 dicembre 1978
-Approvato dall’Assemblea federale il 4 dicembre 19792
+Approvato dall’Assemblea federale il 4 dicembre 19791
 Strumenti di ratificazione scambiati il 24 gennaio 1980
 Entrato in vigore il 1° aprile 1980
 
-(Stato 27 ottobre 1998)
+(Stato 7 aprile 2020)
 
 Il Consiglio federale svizzero
 e
 Sua Altezza il Principe regnante del Liechtenstein,
-animati dal desiderio di garantire nei loro due Paesi effetto unitario ai brevetti d’invenzione,
-considerando la cooperazione internazionale nel campo della protezione delle invenzioni,
+animati dal desiderio di garantire nei loro due Paesi effetto unitario ai brevetti d’invenzione;
+considerando la cooperazione internazionale nel campo della protezione delle invenzioni;
 desiderosi di rinforzare, nel mutuo interesse, le relazioni che, in virtù del Trattato di
 unione doganale tra la Confederazione Svizzera e il Principato del Liechtenstein del
-29 marzo 19233, esistono tra i loro due Paesi nel campo della proprietà industriale
-per la protezione delle invenzioni,
+29 marzo 19232, esistono tra i loro due Paesi nel campo della proprietà industriale
+per la protezione delle invenzioni;
 hanno convenuto
 di concludere a questo scopo un trattato, che costituisce un accordo particolare ai
-sensi dell’articolo 142 della Convenzione del 5 ottobre 19734 sulla concessione di
+sensi dell’articolo 142 della Convenzione del 5 ottobre 19733 sulla concessione di
 brevetti europei (Convenzione sul brevetto europeo) e un trattato di brevetto regionale ai sensi dell’articolo 45 del Trattato di cooperazione in materia di brevetti del
-19 giugno 19705 (Trattato di cooperazione), e hanno designato loro plenipotenziari:
+19 giugno 19704 (Trattato di cooperazione), e hanno designato loro plenipotenziari:
 (Seguono i nomi dei plenipotenziari)
 i quali, trovati in buona e debita forma i loro pieni poteri, hanno convenuto le disposizioni che seguono:
 
 RU 1980 285; FF 1979 II 261
 1
-Il testo originale è pubblicato sotto lo stesso numero nell’ediz. ted. della presente Raccolta.
-2
 RU 1980 284
-3
+2
 RS 0.631.112.514
-4
+3
 RS 0.232.142.2
-5
+4
 RS 0.232.141.1
 
 1
@@ -120,36 +118,30 @@ territorio unitario di protezione; è riservato l’articolo 8 del presente trat
 
 2
 
-Protezione conferita dai brevetti d’invenzione. Tratt. con il Liechtenstein
+Protezione conferita dai brevetti d’invenzione. Tratt. con Liechtenstein
 
 0.232.149.514
 
 3 Il diritto applicabile secondo il capoverso 1 è indicato nell’allegato al presente
+
 trattato. I complementi e le modificazioni dell’allegato saranno comunicati dal Consiglio federale svizzero al Governo del Principato del Liechtenstein che provvede da
 parte sua alla pubblicazione. Se il Governo del Principato del Liechtenstein solleva
 obiezioni in merito all’introduzione nell’allegato di una prescrizione legale svizzera,
 è applicabile l’articolo 16.
-
 Art. 6
 
 Trattati e convenzioni
 
 1 Per la durata del presente trattato, il Principato del Liechtenstein sarà parte alla
 
-Convenzione di Parigi per la protezione della proprietà industriale6, alla Convenzione sul brevetto europeo, al Trattato di cooperazione e, nella misura in cui l’applicazione del presente trattato lo richieda, ad altre convenzioni, come la Svizzera.
-2 In materia di brevetti d’invenzione, la Svizzera conchiude con Paesi terzi unica-
-
-mente trattati bilaterali applicabili al territorio unitario di protezione, se tali trattati
+Convenzione di Parigi per la protezione della proprietà industriale5, alla Convenzione sul brevetto europeo, al Trattato di cooperazione e, nella misura in cui l’applicazione del presente trattato lo richieda, ad altre convenzioni, come la Svizzera.
+2 In materia di brevetti d’invenzione, la Svizzera conchiude con Paesi terzi unicamente trattati bilaterali applicabili al territorio unitario di protezione, se tali trattati
 toccano l’applicazione del presente trattato. Essa si adopera affinché gli effetti di tali
 trattati, conchiusi prima dell’entrata in vigore del presente trattato, siano estesi al
 Principato del Liechtenstein.
-3 Per la durata del presente trattato, il Principato del Liechtenstein autorizza la Sviz-
-
-zera a rappresentarlo in occasione di negoziati con Paesi terzi, in vista della conclusione o della modifica di trattati bilaterali in materia di brevetti d’invenzione, e a
+3 Per la durata del presente trattato, il Principato del Liechtenstein autorizza la Svizzera a rappresentarlo in occasione di negoziati con Paesi terzi, in vista della conclusione o della modifica di trattati bilaterali in materia di brevetti d’invenzione, e a
 concludere tali trattati in suo nome.
-4 Per la durata del presente trattato, il Principato del Liechtenstein rinuncia a con-
-
-cludere separatamente con Paesi terzi trattati bilaterali in materia di brevetti d’invenzione.
+4 Per la durata del presente trattato, il Principato del Liechtenstein rinuncia a concludere separatamente con Paesi terzi trattati bilaterali in materia di brevetti d’invenzione.
 
 Capitolo 2:
 Compiti amministrative
@@ -157,7 +149,7 @@ Art. 7
 
 Ufficio competente
 
-1 L’Istituto federale della proprietà intellettuale7 è competente a compiere valida-
+1 L’Istituto federale della proprietà intellettuale6 è competente a compiere valida-
 
 mente per il territorio unitario di protezione i compiti amministrativi che derivano
 dalla legislazione sui brevetti.
@@ -166,13 +158,13 @@ dalla legislazione sui brevetti.
 Trattato di cooperazione, per le domande internazionali emananti da persone che
 sono cittadini del Liechtenstein o che hanno la loro sede o il loro domicilio nel Principato del Liechtenstein.
 
+5
 6
-7
 
-RS 0.232.01/.04
+RS 0.232.01¸0.232.02, 0.232.03, 0.232.04
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
-3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937). Di detta modifica
-è stato tenuto conto in tutto il presente testo.
+3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937). Di detta mod. è
+stato tenuto conto in tutto il presente testo.
 
 3
 
@@ -212,6 +204,7 @@ b)
 ordinano provvedimenti d’urgenza.
 
 2 Le infrazioni alla legislazione sui brevetti sono perseguite e giudicate in prima e in
+
 seconda istanza dai tribunali del Principato del Liechtenstein.
 3 Le autorità del Liechtenstein che, in materia di brevetti, sono competenti in merito
 
@@ -233,7 +226,7 @@ come la Confederazione ed i Cantoni e i Cantoni tra di loro; è riservata la leg
 
 4
 
-Protezione conferita dai brevetti d’invenzione. Tratt. con il Liechtenstein
+Protezione conferita dai brevetti d’invenzione. Tratt. con Liechtenstein
 
 Art. 13
 
@@ -288,12 +281,9 @@ mista incaricata di trovare una soluzione alla vertenza.
 diritto di sottoporre la divergenza a una commissione composta di un rappresentante
 di ogni Stato contraente; questi rappresentanti non possono aver partecipato alle
 deliberazioni della commissione mista.
-3 Se uno Stato non ha designato il suo rappresentante e se non ha dato seguito all’in-
-
-vito dell’altro Stato di designarlo entro due mesi, il rappresentante è, a richiesta di
+3 Se uno Stato non ha designato il suo rappresentante e se non ha dato seguito all’invito dell’altro Stato di designarlo entro due mesi, il rappresentante è, a richiesta di
 quest’ultimo Stato, nominato dal presidente della Corte europea dei diritti dell’uomo.
 4 I due rappresentanti, se non possono giungere ad una soluzione entro i tre mesi che
-
 seguono quello in cui la divergenza è stata loro sottoposta, devono designare di
 comune accordo un membro che sarà scelto tra i cittadini di un Paese terzo. In mancanza di un accordo sulla scelta di questo membro entro il termine di due mesi, ogni
 Stato contraente può chiedere al presidente della Corte europea dei diritti dell’uomo
@@ -306,7 +296,6 @@ Proprietà industriale
 
 di designare il terzo membro della commissione; quest’ultima fungerà quindi da tribunale arbitrale.
 5 Se, nei casi menzionati ai capoversi 3 e 4, il presidente della Corte europea dei
-
 diritti dell’uomo è impedito o se è cittadino di uno Stato contraente, la designazione
 del rappresentante o del terzo membro incombe al vicepresidente della Corte o al
 membro della Corte più anziano di servizio, in quanto non siano impediti o non
@@ -330,7 +319,7 @@ Art. 18
 
 Esecuzione del trattato
 
-1 I governi degli Stati contraenti conchiudono una convenzione d’esecuzione8.
+1 I governi degli Stati contraenti conchiudono una convenzione d’esecuzione7.
 2 Ove occorra, gli Stati contraenti emanano disposizioni d’esecuzione.
 
 Art. 19
@@ -356,13 +345,13 @@ Art. 21
 Mantenimento dei diritti acquisiti
 
 1 I diritti acquisiti in virtù del presente trattato sussistono dopo la sua scadenza.
-8
+7
 
 6
 
 RS 232.149.514.1
 
-Protezione conferita dai brevetti d’invenzione. Tratt. con il Liechtenstein
+Protezione conferita dai brevetti d’invenzione. Tratt. con Liechtenstein
 
 0.232.149.514
 
@@ -389,41 +378,24 @@ Hans Brunhart
 
 Proprietà industriale
 
-Allegato I9
+Allegati8
 
-Elenco degli atti normativi federali applicabili al principato
-del Liechtenstein
-
-9
+Elenco
+Allegato I
+Allegato II
 
 8
 
-Questi allegati non sono più pubblicati nella RU (RU 1998 2336). Estratti periodicamente
-aggiornati si possono richiedere al Dipartimento federale degli affari esteri, Direzione del
-diritto internazionale pubblico, 3003 Berna o possono essere consultati sul sito Internet
-della Landesgesetzblatt del Liechtenstein: www.gesetze.li > Suchen > LR-Nr.
-170.551.232
+8
 
-Protezione conferita dai brevetti d’invenzione. Tratt. con il Liechtenstein
-
-0.232.149.514
-Allegato II10
-
-Elenco dei trattati internazionali applicabili al principato
+– Elenco degli atti normativi federali applicabili al principato
+del Liechtenstein
+– Elenco dei trattati internazionali applicabili al principato
 del Liechtenstein
 
-10
-
-Questi allegati non sono più pubblicati nella RU (RU 1998 2336). Estratti periodicamente
-aggiornati si possono richiedere al Dipartimento federale degli affari esteri, Direzione del
-diritto internazionale pubblico, 3003 Berna o possono essere consultati sul sito Internet
-della Landesgesetzblatt del Liechtenstein: www.gesetze.li > Suchen > LR-Nr.
-170.551.232
-
-9
-
-0.232.149.514
-
-10
-
-Proprietà industriale
+Gli Allegati I e II sono stati aggiornati dal 27 ottobre 1998 (RU 1980 291, 1998 2335)
+periodicamente e dal 21 giugno 2005 ogni semestre, l’ultima volta il 7 aprile 2020 (stato:
+al 31 dicembre 2019).
+Questi allegati non sono più pubblicati nella RU (RU 2020 1475). Estratti aggiornati si
+possono richiedere al Dipartimento federale degli affari esteri, Direzione del diritto internazionale pubblico, 3003 Berna o possono essere consultati sul sito Internet:
+www.gesetze.li > LR-Nr. 170.551.232.

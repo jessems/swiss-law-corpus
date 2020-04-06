@@ -4,8 +4,8 @@ sr: "0.232.149.514"
 eli: "https://fedlex.data.admin.ch/eli/cc/1980/284_285_285"
 title: "Vertrag vom 22. Dezember 1978 zwischen der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein über den Schutz der Erfindungspatente (Patentschutzvertrag) (mit Anlagen)"
 lang: "de"
-version: "1998-10-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/284_285_285/19981027/de/pdf-a/fedlex-data-admin-ch-eli-cc-1980-284_285_285-19981027-de-pdf-a.pdf"
+version: "2020-04-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/284_285_285/20200407/de/pdf-a/fedlex-data-admin-ch-eli-cc-1980-284_285_285-20200407-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 4. Dezember 19791
 Ratifikationsurkunden ausgetauscht am 24. Januar 1980
 In Kraft getreten am 1. April 1980
 
-(Stand am 27. Oktober 1998)
+(Stand am 7. April 2020)
 
 Der Schweizerische Bundesrat
 und
@@ -82,9 +82,9 @@ einer internationalen Anmeldung können die Schweiz und das Fürstentum
 Liechtenstein nur gemeinsam nach Artikel 4 des Zusammenarbeitsvertrages bestimmt werden. Die Bestimmung des einen gilt als Bestimmung beider Vertragsstaaten.
 
 2 Dasselbe gilt entsprechend für die Auswahl der Schweiz und des Fürstentums
-
 Liechtenstein nach Artikel 31 des Zusammenarbeitsvertrages, vorausgesetzt, dass
 das Kapitel II des genannten Vertrages für die beiden Vertragsstaaten anwendbar ist.
+
 Art. 4
 
 Rechtswirkungen der Erfindungspatente
@@ -138,7 +138,6 @@ Verbandsübereinkunft zum Schutz des gewerblichen Eigentums5, dem Europäischen
 Patentübereinkommen, dem Zusammenarbeitsvertrag und, soweit es die Vertragsanwendung verlangt, anderen Übereinkommen in gleicher Weise wie die Schweiz
 als Vertragsstaat angehören.
 2 Die Schweiz schliesst zweiseitige Verträge über Erfindungspatente, welche die
-
 Anwendung des vorliegenden Vertrages berühren, mit Drittstaaten nur mit Wirkung
 für das einheitliche Schutzgebiet ab. Sie setzt sich dafür ein, dass die Geltung solcher Verträge, die vor Inkrafttreten des vorliegenden Vertrages abgeschlossen worden sind, auf das Fürstentum Liechtenstein ausgedehnt wird.
 3 Das Fürstentum Liechtenstein ermächtigt die Schweiz, es während der Vertrags-
@@ -168,7 +167,7 @@ Wohnsitz haben.
 5
 6
 
-SR 0.232.01/.04
+SR 0.232.01/.02/.03/.04
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst. Die Anpassung
 wurde im ganzen Text vorgenommen.
@@ -289,7 +288,6 @@ die Meinungsverschiedenheit einer Kommission zu unterbreiten, die sich aus je
 einem Vertreter der Vertragsstaaten zusammensetzt; diese Vertreter dürfen bei den
 Beratungen der Gemischten Kommission nicht mitgewirkt haben.
 3 Hat der eine Staat seinen Vertreter nicht bezeichnet und ist er der Einladung seitens
-
 des andern Staates, innerhalb von zwei Monaten diese Bezeichnung vorzunehmen,
 nicht nachgekommen, so wird der Vertreter auf Begehren dieses letzteren Staates
 vom Präsidenten des Europäischen Gerichtshofes für Menschenrechte ernannt.
@@ -307,6 +305,7 @@ Gewerblicher Rechtsschutz
 rechte ersuchen, das dritte Mitglied der Kommission zu ernennen; diese hat sodann
 die Aufgaben eines Schiedsgerichtes zu versehen.
 5 Ist der Präsident des Europäischen Gerichtshofes für Menschenrechte in den in den
+
 Absätzen 3 und 4 genannten Fällen verhindert oder ist er Staatsangehöriger eines
 Vertragsstaates, so obliegt die Ernennung des Vertreters oder des dritten Mitgliedes
 dem Vizepräsidenten des Gerichtshofes oder dem dienstältesten Mitglied des Gerichtshofes, die nicht verhindert und nicht Staatsangehörige eines Vertragsstaates
@@ -315,9 +314,7 @@ sind.
 
 Verfahren selbst fest. Das Schiedsgericht entscheidet mit Stimmenmehrheit seiner
 Mitglieder; seine Entscheidung ist endgültig und bindend.
-7 Jeder Staat übernimmt die durch die Tätigkeit des von ihm ernannten Schiedsrich-
-
-ters verursachten Kosten. Die Kosten des dritten Mitgliedes der Kommission werden
+7 Jeder Staat übernimmt die durch die Tätigkeit des von ihm ernannten Schiedsrichters verursachten Kosten. Die Kosten des dritten Mitgliedes der Kommission werden
 durch die Vertragsstaaten zu gleichen Teilen getragen.
 
 5. Kapitel:
@@ -351,7 +348,6 @@ Geltungsdauer und Kündigung
 
 1 Dieser Vertrag wird auf unbegrenzte Zeit abgeschlossen.
 2 Er kann von jedem Vertragsstaat jederzeit gekündigt werden; er bleibt jedoch nach
-
 der Kündigung noch ein Jahr in Kraft.
 
 7
@@ -393,39 +389,20 @@ Hans Brunhart
 
 Gewerblicher Rechtsschutz
 
-Anlage I8
-
-Liste der bundesrechtlichen Erlasse, die im Fürstentum
-Liechtenstein anwendbar sind
-
-8
+Anlagen8
+Anlage I
+Anlage II
 
 8
 
-Die Anlagen werden in der AS nicht mehr veröffentlicht (AS 1980 291, 1998 2335).
-Separatdrucke der halbjährlich bereinigten Anlagen können bezogen werden beim Eidgenössischen Departement für auswärtige Angelegenheiten, Direktion für Völkerrecht, 3003
-Bern oder auf der Internetseite des Landesgesetzblattes von Liechtenstein konsultiert
-werden www.gesetze.li > Suchen > LR-Nr. 170.551.232
+8
 
-Schutz der Erfindungspatente. Vertrag mit Liechtenstein
+– Liste der bundesrechtlichen Erlasse,
+– Liste der Staatsverträge,
+die im Fürstentum Liechtenstein anwendbar sind.
 
-0.232.149.514
-Anlage II9
-
-Liste der Staatsverträge, die im Fürstentum Liechtenstein
-anwendbar sind
-
-9
-
-Die Anlagen werden in der AS nicht mehr veröffentlicht (AS 1980 291, 1998 2335).
-Separatdrucke der halbjährlich bereinigten Anlagen können bezogen werden beim Eidgenössischen Departement für auswärtige Angelegenheiten, Direktion für Völkerrecht, 3003
-Bern oder auf der Internetseite des Landesgesetzblattes von Liechtenstein konsultiert
-werden www.gesetze.li > Suchen > LR-Nr. 170.551.232
-
-9
-
-0.232.149.514
-
-10
-
-Gewerblicher Rechtsschutz
+Es wird mitgeteilt, dass die Anlagen I und II seit dem 27. Oktober 1998 (AS 1980 291,
+1998 2335) regelmässig und ab dem 21. Juni 2005 halbjährlich, letztmals auf den 7. April
+2020 (Stand: 31. Dezember 2019), bereinigt worden sind.
+Diese Anlagen werden in der AS nicht publiziert (AS 2020 1475). Separatdrucke der bereinigten Anlagen können bezogen werden beim Eidgenössischen Departement für auswärtige Angelegenheiten, Direktion für Völkerrecht, 3003 Bern oder auf der Internetseite
+www.gesetze.li > LR-Nr. 170.551.232 konsultiert werden.
