@@ -4,8 +4,8 @@ sr: "0.748.095.14"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/487"
 title: "Notenaustausch vom 27. Januar 2003 zwischen der Schweiz und Liechtenstein betreffend die Zusammenarbeit der schweizerischen und der liechtensteinischen Behörden im Bereich der Zivilluftfahrt (mit Anlagen)"
 lang: "de"
-version: "2010-12-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/487/20101222/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-487-20101222-de-pdf-a.pdf"
+version: "2020-04-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/487/20200407/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-487-20200407-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Zusammenarbeit der schweizerischen und der
 liechtensteinischen Behörden im Bereich der Zivilluftfahrt
 In Kraft getreten am 27. Januar 2003
 
-(Stand am 22. Dezember 2010)
+(Stand am 7. April 2020)
 
 Originaltext
 Botschaft
@@ -58,15 +58,12 @@ die Anwendung der schweizerischen Luftfahrtgesetzgebung im Gebiete des Fürstent
 nicht aufgrund der Zugehörigkeit des Fürstentums Liechtenstein zum Europäischen
 Wirtschaftsraum EWR-Recht gilt und daraus verbindlich eine liechtensteinische
 Zuständigkeit erwächst.
-Die mit dem Inkrafttreten dieser Vereinbarung im Fürstentum Liechtenstein
-anwendbaren schweizerischen Erlasse sind in Anlage I, die in Liechtenstein
-anwendbaren Staatsverträge in Anlage II angeführt. Ergänzungen und Änderungen
-der Anlagen werden dem Fürstentum Liechtenstein analog zum üblichen Verfahren
-im Rahmen der Bereinigung der Anlagen zum Vertrag vom 29. März 19233 über den
+Die mit dem Inkrafttreten dieser Vereinbarung im Fürstentum Liechtenstein anwendbaren schweizerischen Erlasse sind in Anlage I, die in Liechtenstein anwendbaren Staatsverträge in Anlage II angeführt. Ergänzungen und Änderungen der Anlagen werden dem Fürstentum Liechtenstein analog zum üblichen Verfahren im
+Rahmen der Bereinigung der Anlagen zum Vertrag vom 29. März 19233 über den
 Anschluss des Fürstentums Liechtenstein an das schweizerische Zollgebiet mitgeteilt, nachdem über deren Aufnahme in die Anlagen (ebenfalls im Rahmen des
 üblichen Bereinigungsverfahrens zu den Anlagen) Einvernehmen erzielt worden ist.
 Die Regierung des Fürstentums Liechtenstein sorgt ihrerseits für die Kundmachung
-im Landesgesetzblatt. Die Anlagen4 bilden Bestandteil dieser Vereinbarung.
+im Landesgesetzblatt. Die Anlagen bilden Bestandteil dieser Vereinbarung.
 Die gemäss anwendbarem schweizerischen Recht einer eidgenössischen Behörde
 vorbehaltenen Aufgaben bestehen vor allem in:
 1.
@@ -82,23 +79,19 @@ der Eintragung liechtensteinischer Luftfahrzeuge in das beim schweizerischen Bun
 
 der technischen Kontrolle und der Bescheinigung der Lufttüchtigkeit liechtensteinischer Luftfahrzeuge und Luftfahrzeugzubehörs;
 
-4.5 der Regelung der Flugsicherungsdienste und der Aufsicht über diese, einschliesslich der Gestaltung des Luftraumes, der Bezeichnung der Dienstleister, der Erstellung von Karten für die Luftfahrt, der Bereitstellung von
+4.4 der Regelung der Flugsicherungsdienste und der Aufsicht über diese, einschliesslich der Gestaltung des Luftraumes, der Bezeichnung der Dienstleister, der Erstellung von Karten für die Luftfahrt, der Bereitstellung von
 Luftfahrtdaten sowie der Verwaltung von Flugfunkfrequenzen auf der
 Grundlage des in der Schweiz geltenden nationalen und internationalen
 Rechts;
-5.6 der Anordnung administrativer, flugpolizeilicher Massnahmen und der flugpolizeilichen Überwachung des liechtensteinischen Flugwesens in Verbindung mit den örtlichen Organen der Flugpolizei;
+5.5 der Anordnung administrativer, flugpolizeilicher Massnahmen und der flugpolizeilichen Überwachung des liechtensteinischen Flugwesens in Verbindung mit den örtlichen Organen der Flugpolizei;
+
 3
 4
-
 5
-6
 
 2
 
 SR 0.631.112.514
-Die Anlagen werden nicht in der AS veröffentlicht. Separatdrucke der halbjährlich
-bereinigten Anlagen können bezogen werden beim Eidgenössischen Departement für
-auswärtige Angelegenheiten, Direktion für Völkerrecht, 3003 Bern oder auf der Internetseite des Landesgesetzblattes von Liechtenstein konsultiert werden www.gesetze.li > Suche > LR-Nr. 170.551.748.
 Fassung gemäss Notenaustausch vom 22. Dez. 2010, in Kraft seit 22. Dez. 2010
 (AS 2011 1221).
 Fassung gemäss Notenaustausch vom 22. Dez. 2010, in Kraft seit 22. Dez. 2010
@@ -125,8 +118,7 @@ sich aus der Anwendung der schweizerischen Luftfahrtgesetzgebung im Gebiete des
 Fürstentums Liechtenstein für die zuständigen liechtensteinischen und eidgenössischen Behörden ergeben, ist Folgendes vereinbart worden:
 1.
 
-Soweit die schweizerische Luftfahrtgesetzgebung eine Verleihung von
-Hoheitsrechten vorsieht (Konzession für die gewerbsmässige Beförderung
+Soweit die schweizerische Luftfahrtgesetzgebung eine Verleihung von Hoheitsrechten vorsieht (Konzession für die gewerbsmässige Beförderung
 durch regelmässige Luftverkehrslinien, Konzession für Anlage und Betrieb
 von dem öffentlichen Verkehr dienenden Flugplätzen), ist die Regierung des
 Fürstentums Liechtenstein endgültige Verleihungsbehörde. Die Regierung
@@ -150,19 +142,19 @@ Vorgehen setzen sich die zuständigen Behörden ins Einvernehmen.
 Wo die schweizerische Luftfahrtgesetzgebung richterliche Verfügungen oder eine Beurteilung durch Strafgerichte vorsieht, gelten für das Verfahren
 die in den Artikeln 27–32 des schweizerisch-liechtensteinischen Zollanschlussvertrags enthaltenen Bestimmungen.
 
+4.
+
+Die liechtensteinischen Luftfahrzeuge werden in das beim schweizerischen
+Bundesamt für Zivilluftfahrt geführte liechtensteinische Luftfahrzeugregister
+aufgenommen und tragen schweizerische Immatrikulationszeichen. Sie werden jedoch nach den jeweilen geltenden Vorschriften des schweizerischen
+
 3
 
 0.748.095.14
 
 Luftfahrt
 
-4.
-
-Die liechtensteinischen Luftfahrzeuge werden in das beim schweizerischen
-Bundesamt für Zivilluftfahrt geführte liechtensteinische Luftfahrzeugregister
-aufgenommen und tragen schweizerische Immatrikulationszeichen. Sie werden jedoch nach den jeweilen geltenden Vorschriften des schweizerischen
 Bundesamtes für Zivilluftfahrt mit dem liechtensteinischen Wappen versehen.
-
 5.
 
 Wo die schweizerische Luftfahrtgesetzgebung den Abschluss von Haftpflichtversicherungen bei einer in der Schweiz für diesen Geschäftszweig
@@ -183,7 +175,7 @@ Wirtschaftsraum ergeben. Die Einzelheiten werden in entsprechenden Verwaltungsve
 Behörden geregelt.
 IV
 Der Notenaustausch zwischen der Schweiz und Liechtenstein zur Regelung des
-Überfluges liechtensteinischen Gebietes durch Militär- und andere Staatsluftfahrzeuge vom 1./9. Mai 20007 bleibt ungeachtet des Ausserkrafttretens des Notenaustausches vom 25. Januar 1950 weiterhin in Kraft.
+Überfluges liechtensteinischen Gebietes durch Militär- und andere Staatsluftfahrzeuge vom 1./9. Mai 20006 bleibt ungeachtet des Ausserkrafttretens des Notenaustausches vom 25. Januar 1950 weiterhin in Kraft.
 Falls die Regierung des Fürstentums Liechtenstein dem Vorstehenden zustimmt,
 bilden die vorliegende Note sowie die Antwortnote des Fürstentums Liechtenstein
 eine Vereinbarung zwischen der Schweiz und dem Fürstentum Liechtenstein, welche mit der Antwortnote des Fürstentums Liechtenstein in Kraft tritt. Änderungen
@@ -191,8 +183,10 @@ können im gegenseitigen Einverständnis jederzeit vereinbart werden.
 Sie kann von jeder Vertragspartei jederzeit auf ein Jahr gekündigt werden.
 Das Eidgenössische Departement für auswärtige Angelegenheiten benützt auch
 diesen Anlass, um die Botschaft des Fürstentums Liechtenstein seiner ausgezeichneten Hochachtung zu versichern.»
+Die Botschaft beehrt sich, dem Eidgenössischen Departement für auswärtige Angelegenheiten das Einverständnis der zuständigen liechtensteinischen Behörden mit
+der vorstehenden Note bekannt zu geben. Die Note des Departements und die vor-
 
-7
+6
 
 4
 
@@ -203,8 +197,7 @@ Notenaustausch mit Liechtenstein
 
 0.748.095.14
 
-Die Botschaft beehrt sich, dem Eidgenössischen Departement für auswärtige Angelegenheiten das Einverständnis der zuständigen liechtensteinischen Behörden mit
-der vorstehenden Note bekannt zu geben. Die Note des Departements und die vorliegende Antwortnote bilden eine Vereinbarung zwischen der Schweiz und dem
+liegende Antwortnote bilden eine Vereinbarung zwischen der Schweiz und dem
 Fürstentum Liechtenstein, welche am 27. Januar 2003 in Kraft tritt.
 Gerne benützt die Botschaft des Fürstentums Liechtenstein auch diesen Anlass, um
 das Eidgenössische Departement für auswärtige Angelegenheiten ihrer ausgezeichneten Hochachtung zu versichern.
@@ -213,6 +206,22 @@ das Eidgenössische Departement für auswärtige Angelegenheiten ihrer ausgezeic
 
 0.748.095.14
 
+Luftfahrt
+
+Anlagen7
+Anlage I
+Anlage II
+
+7
+
 6
 
-Luftfahrt
+– Liste der schweizerischen Erlasse,
+– Liste der Staatsverträge,
+die im Fürstentum Liechtenstein anwendbar sind.
+
+Die Anlagen I und II sind seit dem 27. Januar 2003 halbjährlich, letztmals auf den
+7. April 2020 (Stand: 31. Dezember 2019), bereinigt worden.
+Diese Anlagen werden in der AS nicht publiziert (AS 2020 1481). Separatdrucke der
+halbjährlich bereinigten Anlagen können bezogen werden beim Eidgenössischen Departement für auswärtige Angelegenheiten, Direktion für Völkerrecht, 3003 Bern oder auf
+der Internetseite www.gesetze.li > LR-Nr. 170.551.748 konsultiert werden.
