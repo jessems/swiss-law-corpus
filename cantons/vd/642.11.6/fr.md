@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "642.11.6"
 title: "RÈGLEMENT concernant la perception des contributions"
 lang: "fr"
-version: "2020-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/f25696c6-c48b-4d56-990a-8f862e3f4a48/html"
+version: "2020-04-08"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/625bbb4f-49d5-4be6-b2ac-3a92dfc4f7bb/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23120"
 format: "portal-html"
 ---
@@ -60,6 +60,8 @@ arrête
 - 3,5% l'an dès le 1er janvier 2010 ;
 - 3% l'an dès le 1er janvier 2012 ;
 - 3,5 % l'an dès le 1er janvier 2017.
+
+<sup>2bis</sup> En dérogation à l'article 2, alinéa 2, du 1er mars 2020 au 31 décembre 2020, l'intérêt moratoire sur les tranches au sens de l'art. 220 al. 1 LI, qui n'ont pas été acquittées à temps (art. 220, al. 4 et art. 221, al. 2 LI) est calculé au taux de 0%.
 
 <sup>3</sup> L'intérêt compensatoire (art. 220, al. 4 et 221, al. 2 LI) en faveur du contribuable (personne morale) ou de la collectivité créancière est calculé aux taux de :
 
