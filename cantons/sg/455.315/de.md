@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "455.315"
 title: "Verordnung über den Sport-Toto-Fonds"
 lang: "de"
-version: "2019-09-01"
-source: "https://www.lexfind.ch/tolv/83171/de"
+version: "2020-04-08"
+source: "https://www.lexfind.ch/tolv/185771/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16836"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 über den Sport-Toto-Fonds
-vom 8. April 2008 (Stand 1. September 2019)
+vom 8. April 2008 (Stand 8. April 2020)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -99,6 +99,12 @@ sowie deren durch die Delegiertenversammlung genehmigten Projekte.
 Betriebsbeiträge können an Anlagen von überregionaler Bedeutung geleistet werden.
 3
 
+Das Bildungsdepartement kann zur Überbrückung oder Abwendung einer durch
+höhere Gewalt drohenden Zahlungsunfähigkeit Verbänden und Vereinen nach
+Art. 1 Abs. 1 Bst. b dieses Erlasses zinslose Darlehen aus dem Sport-Toto-Fonds
+gewähren. Die Regierung bemisst den zur Verfügung stehenden Betrag.*
+4
+
 Art. 4
 
 Ausschluss
@@ -109,9 +115,6 @@ b) Anlagen, die auf eine vorwiegend kommerzielle Nutzung ausgerichtet sind;
 c) die Ausrüstung für den Sportunterricht an Schulen;
 d)* Veranstaltungen, die Jugend+Sport unterstützt. Vorbehalten sind kantonale
 Kurse sowie von der Sport-Toto-Kommission bewilligte Projekte und Programme;
-dbis)* Geldleistungen und Löhne;
-e) vorwiegend gesellschaftliche Anlässe;
-f) Investitionen und Auslagen zur Erfüllung öffentlicher Aufgaben.
 1
 
 5
@@ -121,6 +124,9 @@ f) Investitionen und Auslagen zur Erfüllung öffentlicher Aufgaben.
 Art. 26 der Vereinbarung.
 
 455.315
+dbis)* Geldleistungen und Löhne;
+e) vorwiegend gesellschaftliche Anlässe;
+f) Investitionen und Auslagen zur Erfüllung öffentlicher Aufgaben.
 Art. 5
 
 Eigenleistung
@@ -173,12 +179,14 @@ Bildungsdepartement und Interessengemeinschaft St.Galler Sportverbände
 schliessen für die Erfüllung der Aufgabe der Sport-Toto-Kommission eine Leistungsvereinbarung insbesondere über:
 a) das Verfahren zur Prüfung der Gesuche, zur Antragstellung an das Bildungsdepartement und zum Vollzug der Beitragsleistungen;
 b) eine Ermächtigung, Beiträge zu leisten;
-c) das Verfahren zur Ablehnung eines Gesuches sowie zur Aussetzung von Beitragsleistungen und zur Rückforderung von geleisteten Beiträgen;
 2
 
 3
 
 455.315
+c)
+
+das Verfahren zur Ablehnung eines Gesuches sowie zur Aussetzung von Beitragsleistungen und zur Rückforderung von geleisteten Beiträgen;
 d) Kontrolle und Berichterstattung6 über die Verwendung der Beiträge und die
 Veröffentlichung der Berichterstattung;
 e) Bekanntgabe und Darstellung der Beiträge als Mittel des Kantons St.Gallen;
@@ -231,7 +239,6 @@ b) das Bildungsdepartement direkt einen Beitrag von höchstens Fr. 10 000.– zu
 4
 
 Art. 3 bis 6 und Art. 10 dieses Erlasses werden sachgemäss angewendet.
-
 Vgl. Art. 28 der Vereinbarung.
 Art. 25 der Vereinbarung.
 sGS 951.1, abgekürzt VRP. Gegen Verfügungen des Bildungsdepartementes kann nach Art.
@@ -263,6 +270,7 @@ Erlass
 Art. 1, Abs. 1, b)
 Art. 3, Abs. 2, cbis)
 Art. 3, Abs. 2, cter)
+Art. 3, Abs. 4
 Art. 4, Abs. 1, d)
 Art. 4, Abs. 1, d)
 Art. 4, Abs. 1, dbis)
@@ -270,6 +278,7 @@ Art. 4, Abs. 1, dbis)
 Änderungstyp
 Grunderlass
 geändert
+eingefügt
 eingefügt
 eingefügt
 geändert
@@ -281,6 +290,7 @@ nGS-Fundstelle
 2019-012
 2014-018
 2014-018
+2020-022
 2014-018
 2019-059
 2014-018
@@ -290,6 +300,7 @@ Erlassdatum
 16.10.2018
 05.11.2013
 05.11.2013
+07.04.2020
 05.11.2013
 03.09.2019
 05.11.2013
@@ -299,6 +310,7 @@ Vollzugsbeginn
 01.01.2019
 01.01.2014
 01.01.2014
+08.04.2020
 01.01.2014
 01.09.2019
 01.01.2014
@@ -311,6 +323,7 @@ geändert
 eingefügt
 geändert
 geändert
+eingefügt
 
 nGS-Fundstelle
 43–152
@@ -320,6 +333,7 @@ nGS-Fundstelle
 2014-018
 2019-012
 2019-059
+2020-022
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -330,6 +344,7 @@ Erlassdatum
 05.11.2013
 16.10.2018
 03.09.2019
+07.04.2020
 
 6
 
@@ -341,6 +356,7 @@ Vollzugsbeginn
 01.01.2014
 01.01.2019
 01.09.2019
+08.04.2020
 
 Bestimmung
 Erlass
@@ -350,3 +366,4 @@ Art. 4, Abs. 1, d)
 Art. 4, Abs. 1, dbis)
 Art. 1, Abs. 1, b)
 Art. 4, Abs. 1, d)
+Art. 3, Abs. 4
