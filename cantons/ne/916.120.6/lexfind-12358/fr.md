@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "916.120.6"
 title: "Arrêté relatif au blocage-financement des vins issus de la récolte 2019"
 lang: "fr"
-version: "2019-11-27"
-source: "https://www.lexfind.ch/tolv/182411/fr"
+version: "2020-04-08"
+source: "https://www.lexfind.ch/tolv/188094/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12358"
 format: "pdf"
 ---
@@ -50,8 +50,8 @@ Leur montant ne peut dépasser 70 pour cent de la valeur du vin en cuve, fixée
 Art. 4 Le Département du développement territorial et de l’environnement et
 le Département des finances et de la santé sont chargés de l’exécution du
 présent arrêté.
-Art. 5 1Le présent arrêté entre en vigueur avec effet au 27 novembre 2019 et
-a effet jusqu'au 31 décembre 2020.
+Art. 55) 1Le présent arrêté entre en vigueur le 27 novembre 2019 et a effet
+jusqu'au 30 juin 2021.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
@@ -62,5 +62,6 @@ FO 2019 No 48
 2) RSN 601.0
 3) RSN 910.1
 4) RSN 910.10
+5) Teneur selon A du 8 avril 2020 (FO 2020 N° 15) avec effet immédiat
 
 1
