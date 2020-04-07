@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "642.11.6"
 title: "RÈGLEMENT concernant la perception des contributions"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/183633/fr"
+version: "2020-04-08"
+source: "https://www.lexfind.ch/tolv/192254/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23120"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2020 (Actuelle)
-Document généré le : 22.02.2020
+Entrée en vigueur dès le 08.04.2020 jusqu'au 31.12.2020 (Actuelle)
+Document généré le : 11.12.2020
 
 RÈGLEMENT
 concernant la perception des contributions
@@ -26,10 +26,8 @@ l'impôt sur les successions et donations (LMSD)[B]
 vu les articles 38 et 38a de la loi du 5 décembre 1956 sur les impôts communaux (LIC[C] )
 vu la loi annuelle d'impôt[D]
 vu le préavis du Département des finances
-
 arrête
 [A] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
-
 [B] Loi du 27.02.1963 concernant le droit de mutation sur les transferts immobiliers et l'impôt sur
 
 les successions et donations ( BLV 648.11)
@@ -43,33 +41,31 @@ L'article 2 est réservé.
 
 Art. 2
 
-3, 5, 7, 8, 11, 12, 15
+3, 5, 7, 8, 11, 12, 15, 16
 
 1 L'intérêt rémunératoire sur les montants versés avant les échéances fixées par les règlements du
 
 Conseil d'Etat relatifs à la perception échelonnée des impôts des personnes physiques et des
 personnes morales (art. 223, al. 2 LI[A] ) est calculé au taux de :
--
-
-3
-5
-7
-8
-11
-12
-15
-
-1,5 % l'an dès le 1er janvier 2001 ;
 
 Modifié par le règlement du 28.11.2007 entré en vigueur le 01.01.2008
 Modifié par le règlement du 16.12.2009 entré en vigueur le 01.01.2010
+7
 Modifié par le règlement du 19.12.2011 entré en vigueur le 01.01.2012
+8
 Modifié par le règlement du 05.12.2012 entré en vigueur le 01.01.2013
-Modifié par le règlement du 16.12.2015 entré en vigueur le 01.01.2016
-Modifié par le règlement du 14.12.2016 entré en vigueur le 01.01.2017
-Modifié par le règlement du 27.11.2019 entré en vigueur le 01.01.2020
+11 Modifié par le règlement du 16.12.2015 entré en vigueur le 01.01.2016
+12 Modifié par le règlement du 14.12.2016 entré en vigueur le 01.01.2017
+15 Modifié par le règlement du 27.11.2019 entré en vigueur le 01.01.2020
+16 Modifié par le règlement du 08.04.2020 entré en vigueur le 08.04.2020
+3
+5
 
 1
+
+-
+
+1,5 % l'an dès le 1er janvier 2001 ;
 
 -
 
@@ -141,6 +137,11 @@ al. 1, 221, al. 2 et 223 LI) est calculé au taux de :
 -
 
 3,5 % l'an dès le 1er janvier 2017.
+
+2bis En dérogation à l'article 2, alinéa 2, du 1er mars 2020 au 31 décembre 2020, l'intérêt moratoire sur
+
+les tranches au sens de l'art. 220 al. 1 LI, qui n'ont pas été acquittées à temps (art. 220, al. 4 et art. 221,
+al. 2 LI) est calculé au taux de 0%.
 
 2
 
@@ -224,19 +225,16 @@ général d'échéance fixé par la loi annuelle d'impôt.
 par période fiscale ne sont pas perçus. La compensation est réservée entre les intérêts en faveur du
 contribuable et de la collectivité créancière.
 
-3
-4
-5
-8
-11
-12
-
 Modifié par le règlement du 28.11.2007 entré en vigueur le 01.01.2008
 Modifié par le règlement du 25.02.2009 entré en vigueur le 01.01.2009
+5
 Modifié par le règlement du 16.12.2009 entré en vigueur le 01.01.2010
+8
 Modifié par le règlement du 05.12.2012 entré en vigueur le 01.01.2013
-Modifié par le règlement du 16.12.2015 entré en vigueur le 01.01.2016
-Modifié par le règlement du 14.12.2016 entré en vigueur le 01.01.2017
+11 Modifié par le règlement du 16.12.2015 entré en vigueur le 01.01.2016
+12 Modifié par le règlement du 14.12.2016 entré en vigueur le 01.01.2017
+3
+4
 
 3
 
@@ -315,26 +313,24 @@ suivant la date du décès ou de la déclaration d'absence (art. 58b LMSD[B] ) a
 
 0,125 % l'an dès le 1er janvier 2017.
 
+Modifié par le règlement du 28.11.2007 entré en vigueur le 01.01.2008
+Modifié par le règlement du 25.02.2009 entré en vigueur le 01.01.2009
+5
+Modifié par le règlement du 16.12.2009 entré en vigueur le 01.01.2010
+6
+Modifié par le règlement du 19.01.2011 entré en vigueur le 01.01.2011
+8
+Modifié par le règlement du 05.12.2012 entré en vigueur le 01.01.2013
+11 Modifié par le règlement du 16.12.2015 entré en vigueur le 01.01.2016
+12 Modifié par le règlement du 14.12.2016 entré en vigueur le 01.01.2017
+3
+4
+
+4
+
 2 Les montants de l'intérêt compensatoire en faveur de la collectivité créancière inférieurs à 20 francs
 
 ne sont pas perçus.
-3
-4
-5
-6
-8
-11
-12
-
-Modifié par le règlement du 28.11.2007 entré en vigueur le 01.01.2008
-Modifié par le règlement du 25.02.2009 entré en vigueur le 01.01.2009
-Modifié par le règlement du 16.12.2009 entré en vigueur le 01.01.2010
-Modifié par le règlement du 19.01.2011 entré en vigueur le 01.01.2011
-Modifié par le règlement du 05.12.2012 entré en vigueur le 01.01.2013
-Modifié par le règlement du 16.12.2015 entré en vigueur le 01.01.2016
-Modifié par le règlement du 14.12.2016 entré en vigueur le 01.01.2017
-
-4
 
 [B] Loi du 27.02.1963 concernant le droit de mutation sur les transferts immobiliers et l'impôt sur
 
@@ -365,6 +361,8 @@ Art. 9
 rémunératoire versé sur les avances remboursées. Il est au minimum de 20 francs.
 [A] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
 
+5
+
 Art. 10
 
 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15
@@ -374,41 +372,6 @@ Art. 10
 % pour l'impôt sur le revenu et pour l'impôt sur la fortune des personnes physiques (art. 217, al. 2, 2ème
 phrase LI [A] ).
 2 Pour la période fiscale 2004, le montant des tranches 2003 est indexé de 2 %.
-
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-
-Modifié par le règlement du 22.03.2006 entré en vigueur le 01.01.2006
-Modifié par le règlement du 22.11.2006 entré en vigueur le 01.01.2007
-Modifié par le règlement du 28.11.2007 entré en vigueur le 01.01.2008
-Modifié par le règlement du 25.02.2009 entré en vigueur le 01.01.2009
-Modifié par le règlement du 16.12.2009 entré en vigueur le 01.01.2010
-Modifié par le règlement du 19.01.2011 entré en vigueur le 01.01.2011
-Modifié par le règlement du 19.12.2011 entré en vigueur le 01.01.2012
-Modifié par le règlement du 05.12.2012 entré en vigueur le 01.01.2013
-Modifié par le règlement du 04.12.2013 entré en vigueur le 01.01.2014
-Modifié par le règlement du 26.11.2014 entré en vigueur le 01.01.2015
-Modifié par le règlement du 16.12.2015 entré en vigueur le 01.01.2016
-Modifié par le règlement du 14.12.2016 entré en vigueur le 01.01.2017
-Modifié par le règlement du 06.12.2017 entré en vigueur le 01.01.2018
-Modifié par le règlement du 28.11.2018 entré en vigueur le 01.01.2019
-Modifié par le règlement du 27.11.2019 entré en vigueur le 01.01.2020
-
-5
-
 3 Pour le calcul des tranches 2005, l'indexation se rapportant à la période fiscale 2005 est de 2 % pour
 
 l'impôt sur le revenu des personnes physiques. Pour l'impôt sur la fortune des personnes physiques,
@@ -450,6 +413,33 @@ l'impôt sur le revenu des personnes physiques. Il n'y a pas d'indexation pour l
 
 l'impôt sur le revenu des personnes physiques. Il n'y a pas d'indexation pour l'impôt sur la fortune.
 
+Modifié par le règlement du 22.03.2006 entré en vigueur le 01.01.2006
+Modifié par le règlement du 22.11.2006 entré en vigueur le 01.01.2007
+3
+Modifié par le règlement du 28.11.2007 entré en vigueur le 01.01.2008
+4
+Modifié par le règlement du 25.02.2009 entré en vigueur le 01.01.2009
+5
+Modifié par le règlement du 16.12.2009 entré en vigueur le 01.01.2010
+6
+Modifié par le règlement du 19.01.2011 entré en vigueur le 01.01.2011
+7
+Modifié par le règlement du 19.12.2011 entré en vigueur le 01.01.2012
+8
+Modifié par le règlement du 05.12.2012 entré en vigueur le 01.01.2013
+9
+Modifié par le règlement du 04.12.2013 entré en vigueur le 01.01.2014
+10 Modifié par le règlement du 26.11.2014 entré en vigueur le 01.01.2015
+11 Modifié par le règlement du 16.12.2015 entré en vigueur le 01.01.2016
+12 Modifié par le règlement du 14.12.2016 entré en vigueur le 01.01.2017
+13 Modifié par le règlement du 06.12.2017 entré en vigueur le 01.01.2018
+14 Modifié par le règlement du 28.11.2018 entré en vigueur le 01.01.2019
+15 Modifié par le règlement du 27.11.2019 entré en vigueur le 01.01.2020
+1
+2
+
+6
+
 13 Pour le calcul des tranches 2015, l'indexation se rapportant à la période fiscale 2015 est de 2% pour
 
 l'impôt sur le revenu et pour l'impôt sur la fortune des personnes physiques.
@@ -475,8 +465,6 @@ l'impôt sur le revenu et de 1 % pour l'impôt sur la fortune des personnes phys
 sur la fortune des personnes physiques.
 
 [A] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
-
-6
 
 Art. 11
 
@@ -510,12 +498,18 @@ portera au crédit du contribuable.
 
 d'une garantie irrévocable établie par un établissement soumis à la loi fédérale du 8 novembre 1934 sur
 les banques et les caisses d'épargne [E] , ayant son siège ou l'une de ses agences dans le canton.
+
+1
+
+Modifié par le règlement du 22.03.2006 entré en vigueur le 01.01.2006
+
+7
+
 3 Lorsque l'impôt définitif et exécutoire relatif à la transaction immobilière est inférieur à la
 
 consignation opérée, la différence est restituée à l'ayant droit; le cas échéant, l'autorité de perception
 avise le notaire.
 [A] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
-
 [E] Loi fédérale du 08.11.1934 sur les banques et les caisses d’épargne (RS 952.0)
 
 Art. 15
@@ -526,18 +520,10 @@ transferts immobiliers et l'impôt sur les successions et donations (LMSD [B] ) 
 du 5 décembre 1956 sur les impôts communaux (LIC [C] ) est applicable aux contributions afférentes à
 des périodes fiscales postérieures au 31 décembre 2000.
 [A] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
-
 [B] Loi du 27.02.1963 concernant le droit de mutation sur les transferts immobiliers et l'impôt sur
 
 les successions et donations ( BLV 648.11)
-
 [C] Loi du 05.12.1956 sur les impôts communaux (BLV 650.11)
-
-1
-
-Modifié par le règlement du 22.03.2006 entré en vigueur le 01.01.2006
-
-7
 
 Art. 16
 1 Lorsque l'Etat perçoit les impôts communaux, les impôts cantonaux et communaux sont perçus
