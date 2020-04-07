@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "141.41"
 title: "Ermächtigungsverordnung"
 lang: "de"
-version: "2020-02-01"
-source: "https://www.lexfind.ch/tolv/182538/de"
+version: "2020-04-08"
+source: "https://www.lexfind.ch/tolv/188116/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15975"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 141.41
 
 Ermächtigungsverordnung
-vom 4. Januar 2011 (Stand 1. Februar 2020)
+vom 4. Januar 2011 (Stand 8. April 2020)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -211,14 +211,14 @@ Anhang 3
 Anhang 3
 Anhang 3
 Anhang 3
+Anhang 3
 Anhang 4
 Anhang 4
 Anhang 5
 Anhang 5
 Anhang 5
 Anhang 5
-Anhang 6
-Anhang 6
+Anhang 5
 Anhang 6
 
 4
@@ -309,23 +309,23 @@ Vollzugsbeginn
 2016-025
 2016-056
 2017-046
-2018-017
 2018-001
+2018-017
 2018-052
 2019-002
 2019-020
 2019-036
-2019-047
 2019-048
+2019-047
+2020-028
 2015-020
 2018-001
 2015-019
 2016-055
 2017-023
 2018-001
+2020-020
 2017-033
-2017-046
-2018-001
 
 05.12.2017
 05.12.2017
@@ -348,15 +348,15 @@ Vollzugsbeginn
 16.04.2019
 18.06.2019
 18.06.2019
+05.05.2020
 03.02.2015
 05.12.2017
 27.01.2015
 17.05.2016
 14.03.2017
 05.12.2017
+04.04.2020
 16.05.2017
-27.06.2017
-05.12.2017
 
 01.01.2018
 01.01.2018
@@ -379,18 +379,20 @@ Vollzugsbeginn
 01.06.2019
 01.08.2019
 01.08.2019
+16.03.2020
 01.01.2015
 01.01.2018
 01.01.2015
 01.06.2016
 01.04.2017
 01.01.2018
+08.04.2020
 01.07.2017
-01.10.2017
-01.01.2018
 
 141.41
 Bestimmung
+Anhang 6
+Anhang 6
 Anhang 6
 Anhang 7
 Anhang 7
@@ -413,8 +415,12 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
+2017-046
+2018-001
 2019-102
 2013-016
 2016-055
@@ -427,6 +433,8 @@ nGS-Fundstelle
 2019-089
 
 Erlassdatum
+27.06.2017
+05.12.2017
 10.12.2019
 08.10.2013
 17.05.2016
@@ -439,6 +447,8 @@ Erlassdatum
 03.12.2019
 
 Vollzugsbeginn
+01.10.2017
+01.01.2018
 01.02.2020
 01.11.2013
 01.06.2016
@@ -477,7 +487,6 @@ geändert
 geändert
 Artikeltitel geändert
 geändert
-eingefügt
 
 nGS-Fundstelle
 46–2
@@ -589,21 +598,20 @@ Art. 2, Abs. 1, a)
 Art. 5
 
 05.12.2017
-05.12.2017
 
-01.01.2018
 01.01.2018
 
 Art. 5, Abs. 1, b)
-Art. 5a
 
-2018-001
 2018-001
 
 5
 
 141.41
 Erlassdatum Vollzugsbeginn Bestimmung
+05.12.2017
+01.01.2018
+Art. 5a
 05.12.2017
 01.01.2018
 Art. 6
@@ -627,6 +635,8 @@ Art. 6
 03.12.2019
 10.12.2019
 07.01.2020
+04.04.2020
+05.05.2020
 
 6
 
@@ -650,6 +660,8 @@ Art. 6
 01.01.2020
 01.02.2020
 01.01.2020
+08.04.2020
+16.03.2020
 
 Art. 6, Abs. 1
 Art. 6a
@@ -671,11 +683,16 @@ Anhang 3
 Anhang 8
 Anhang 6
 Anhang 7
+Anhang 5
+Anhang 3
 
 Änderungstyp
+eingefügt
 Artikeltitel geändert
 geändert
 eingefügt
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -701,6 +718,7 @@ nGS-Fundstelle
 2018-001
 2018-001
 2018-001
+2018-001
 2018-017
 2018-001
 2018-001
@@ -717,6 +735,8 @@ nGS-Fundstelle
 2019-089
 2019-102
 2020-004
+2020-020
+2020-028
 
 141.41
 Anhang
@@ -3544,7 +3564,30 @@ Umschreibung
 
 Grundlage
 
-DI.B.0424
+DI.B.03.0924
+
+Amt für
+Soziales
+
+Prüfung von
+Gesuchen,
+Ausrichtung
+Darlehen und
+Rückforderung
+
+Art. 6 und Art. 7 der
+Verordnung über
+die Finanzierung
+der familienergänzenden Kinderbetreuung im Zusammenhang mit dem
+Coronavirus
+
+Leiterin oder Leiter
+der Dienststelle
+Controlling, IVSE
+und Informatik des
+Amtes für Soziales
+
+DI.B.0425
 
 Grundbuchinspektorat
 
@@ -3562,7 +3605,7 @@ Bst. a des Bundesgesetzes über
 den Erwerb von
 Grundstücken
 durch Personen im
-Ausland (BewG)25;
+Ausland (BewG)26;
 Art. 6 Abs. 1 des Einführungs­gesetzes
 zum Bundesgesetz
 über den Erwerb
@@ -3576,7 +3619,7 @@ oder juristischer
 Mitarbeiter
 des Grundbuchinspektorats
 
-DI.B.0527
+DI.B.0528
 
 …
 
@@ -3586,7 +3629,7 @@ DI.B.0527
 
 …
 
-DI.B.05.0128
+DI.B.05.0129
 
 Amt für Kultur
 
@@ -3603,7 +3646,29 @@ Leiterin oder Leiter
 der Abteilung
 Denkmalpflege
 
-DI.B.05.0228
+24	Eingefügt durch Abschnitt II der V über die Finanzierung der familienergänzenden Kinderbetreuung im Zusammenhang mit dem Coronavirus vom 5. Mai 2020, nGS 2020-028
+(sGS 221.201).
+25 Eingefügt durch III. Nachtrag vom 11. Juni 2013, nGS 2013-001.
+26 SR 211.412.41.
+27 sGS 914.1.
+28	Aufgehoben durch Abschnitt II der V über Kantonsbeiträge an unbewegliche Kulturgüter
+vom 19. Juni 2018, nGS 2018-052.
+29	Aufgehoben durch Abschnitt II Ziff. 2 der Kulturerbeverordnung vom 18. Juni 2019, nGS
+2019-048.
+
+141.41
+Angelegenheit
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Nr.
+
+Zuständige
+Dienststelle
+
+DI.B.05.0230
 
 Amt für Kultur
 
@@ -3622,7 +3687,7 @@ Leiterin oder Leiter
 der Abteilung
 Archäologie
 
-DI.B.05.0328
+DI.B.05.0330
 
 …
 
@@ -3632,7 +3697,7 @@ DI.B.05.0328
 
 …
 
-DI.B.05.0429
+DI.B.05.0431
 
 Amt für Kultur
 
@@ -3650,33 +3715,7 @@ Leiterin oder Leiter
 der Abteilung
 Archäologie
 
-24 Eingefügt durch III. Nachtrag vom 11. Juni 2013, nGS 2013-001.
-25 SR 211.412.41.
-26 sGS 914.1.
-27	Aufgehoben durch Abschnitt II der V über Kantonsbeiträge an unbewegliche Kulturgüter
-vom 19. Juni 2018, nGS 2018-052.
-28	Aufgehoben durch Abschnitt II Ziff. 2 der Kulturerbeverordnung vom 18. Juni 2019, nGS
-2019-048.
-29	Eingefügt durch Abschnitt II Ziff. 2 der Kulturerbeverordnung vom 18. Juni 2019, nGS
-2019-048.
-
-141.41
-Angelegenheit
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-Nr.
-
-Zuständige
-Dienststelle
-
-Umschreibung
-
-Grundlage
-
-DI.B.05.0530
+DI.B.05.0532
 
 Amt für Kultur
 
@@ -3694,7 +3733,7 @@ Leiterin oder Leiter
 der Abteilung
 Archäologie
 
-DI.B.05.0630
+DI.B.05.0632
 
 Amt für Kultur
 
@@ -3715,30 +3754,16 @@ Leiterin oder Leiter
 oder Fachperson
 Kulturerbe
 
-DI.B.05.0731
+Umschreibung
 
-Amt für Kultur
+Grundlage
 
-Massnahmen
-und Entscheide
-betreffend
-Kantonsbeiträge
-
-Art. 13 Abs. 3,
-Art. 15, Art. 16,
-Art. 17, Art. 20,
-Art. 21, Art. 22
-und Art. 23 der
-Kulturförderungsverordnung
-
-Leiterin oder Leiter
-oder Fachperson
-Kulturförderung
-
-30	Eingefügt durch Abschnitt II Ziff. 2 der Kulturerbeverordnung vom 18. Juni 2019, nGS
+30	Aufgehoben durch Abschnitt II Ziff. 2 der Kulturerbeverordnung vom 18. Juni 2019, nGS
 2019-048.
-31	Eingefügt durch Abschnitt II der Kulturförderungsverordnung vom 18. Juni 2019, nGS
-2019-047.
+31	Eingefügt durch Abschnitt II Ziff. 2 der Kulturerbeverordnung vom 18. Juni 2019, nGS
+2019-048.
+32	Eingefügt durch Abschnitt II Ziff. 2 der Kulturerbeverordnung vom 18. Juni 2019, nGS
+2019-048.
 
 141.41
 Anhang
@@ -4478,20 +4503,43 @@ Geändert durch IV. Nachtrag vom 27. Januar 2015, nGS 2015-019.
 
 141.41
 Angelegenheit
-Nr.
-
-Zuständige
-Dienststelle
 
 Ermächtigte
 Mitarbeiterinnen
 und Mitarbeiter
 
+Zuständige
+Dienststelle
+
 Umschreibung
 
 Grundlage
 
-FD.B.01.016
+FD.A.09 6
+
+Finanzdepartement
+
+Prüfung
+von Gesuchen
+
+Art. 6 Abs. 2 der
+Verordnung über
+die Gewährung
+von ergänzenden
+Krediten und
+Solidarbürgschaften in Folge des
+Coronavirus
+
+Mitarbeiterinnen
+und Mitarbeiter
+des Generalsekretariates im Bereich
+Liquiditätshilfe
+für Unternehmen
+im Zusammenhang mit der
+Bekämpfung des
+Coronavirus
+
+FD.B.01.017
 
 Amt für
 Finanzdienstleistungen
@@ -4515,7 +4563,7 @@ Leiterin oder des
 Leiters des Amtes
 für Finanzdienstleistungen
 
-FD.B.01.027
+FD.B.01.028
 
 …
 
@@ -4525,7 +4573,7 @@ FD.B.01.027
 
 …
 
-FD.B.01.037
+FD.B.01.038
 
 …
 
@@ -4535,7 +4583,7 @@ FD.B.01.037
 
 …
 
-FD.B.01.047
+FD.B.01.048
 
 …
 
@@ -4545,7 +4593,7 @@ FD.B.01.047
 
 …
 
-FD.B.01.057
+FD.B.01.058
 
 …
 
@@ -4555,7 +4603,7 @@ FD.B.01.057
 
 …
 
-FD.B.01.067
+FD.B.01.068
 
 …
 
@@ -4565,7 +4613,7 @@ FD.B.01.067
 
 …
 
-FD.B.02.018
+FD.B.02.019
 
 Steueramt
 
@@ -4582,7 +4630,7 @@ Steuerkommissärin
 oder Steuerkommissär, Fachfrau
 oder Fachmann
 
-FD.B.02.028
+FD.B.02.029
 
 Steueramt
 
@@ -4599,9 +4647,31 @@ Steuer­kommissärin
 oder Steuerkommissär, Fachfrau
 oder Fachmann
 
-FD.B.02.038
+Nr.
 
-Steueramt
+6	Eingefügt durch Abschnitt II der V über die Gewährung von ergänzenden Krediten und
+Solidarbürgschaften in Folge des Coronavirus vom 4. April 2020, nGS 2020-020.
+7	Geändert durch IV. Nachtrag vom 27. Januar 2015, nGS 2015-019.
+8	Aufgehoben durch IV. Nachtrag vom 27. Januar 2015, nGS 2015-019.
+9
+Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+
+141.41
+Angelegenheit
+Nr.
+
+Zuständige
+Dienststelle
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Umschreibung
+
+Grundlage
+
+FD.B.02.0310 Steueramt
 
 Vertretung
 im Steuerbezug
@@ -4619,9 +4689,7 @@ Mitarbeiterin oder
 Mitarbeiter der
 Rechts­abteilung
 
-FD.B.02.048
-
-Steueramt
+FD.B.02.0410 Steueramt
 
 Verfügungen über
 Grundstückwerte
@@ -4633,30 +4701,7 @@ Steuerkommissärin
 oder
 Steuerkommissär
 
-6	Geändert durch IV. Nachtrag vom 27. Januar 2015, nGS 2015-019.
-7	Aufgehoben durch IV. Nachtrag vom 27. Januar 2015, nGS 2015-019.
-8
-Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
-
-141.41
-Angelegenheit
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-Nr.
-
-Zuständige
-Dienststelle
-
-Umschreibung
-
-Grundlage
-
-FD.B.02.05 9
-
-Steueramt
+FD.B.02.05 10 Steueramt
 
 Einspracheverfahren
 und -entscheide
@@ -4681,9 +4726,7 @@ Mitarbeiterin oder
 Mitarbeiter der
 Rechtsabteilung
 
-FD.B.02.069
-
-Steueramt
+FD.B.02.0610 Steueramt
 
 Erhebung von
 Beschwerden
@@ -4710,9 +4753,7 @@ Mitarbeiterin oder
 Mitarbeiter der
 Rechtsabteilung
 
-FD.B.02.089
-
-Steueramt
+FD.B.02.0810 Steueramt
 
 Bussenverfügungen
 wegen Verletzung
@@ -4763,9 +4804,24 @@ Mitarbeiterin oder
 Mitarbeiter der
 Rechtsabteilung
 
-FD.B.02.119
+10	Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
 
-Steueramt
+141.41
+Angelegenheit
+Nr.
+
+Zuständige
+Dienststelle
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Umschreibung
+
+Grundlage
+
+FD.B.02.1111 Steueramt
 
 Entscheide über
 Revisionen
@@ -4781,19 +4837,7 @@ Mitarbeiterin oder
 Mitarbeiter der
 Rechtsabteilung
 
-9	Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
-
-141.41
-Angelegenheit
-Umschreibung
-
-Grundlage
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-FD.B.02.1210 Steueramt
+FD.B.02.1211 Steueramt
 
 Berichtigungen
 
@@ -4810,7 +4854,7 @@ Mitarbeiterin oder
 Mitarbeiter der
 Rechtsabteilung
 
-FD.B.02.1310 Steueramt
+FD.B.02.1311 Steueramt
 
 Verfügungen über
 die Feststellung
@@ -4829,7 +4873,7 @@ Mitarbeiterin oder
 Mitarbeiter der
 Rechtsabteilung
 
-FD.B.02.1410 Steueramt
+FD.B.02.1411 Steueramt
 
 Verfügungen über
 die Verweigerung
@@ -4848,7 +4892,7 @@ Mitarbeiterin oder
 Mitarbeiter der
 Rechtsabteilung
 
-FD.B.02.1510 Steueramt
+FD.B.02.1511 Steueramt
 
 Verfügungen
 über Nachsteuern
@@ -4868,7 +4912,7 @@ Mitarbeiterin oder
 Mitarbeiter der
 Rechtsabteilung
 
-FD.B.02.1610 Steueramt
+FD.B.02.1611 Steueramt
 
 Verfügungen
 über Stundung
@@ -4884,7 +4928,26 @@ Bundessteuer
 Fachfrau oder
 Fachmann Inkasso
 
-FD.B.02.1710 Steueramt
+11
+
+Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+
+141.41
+Angelegenheit
+Nr.
+
+Zuständige
+Dienststelle
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Umschreibung
+
+Grundlage
+
+FD.B.02.1712 Steueramt
 
 Verfügungen über
 Sicherstellungen
@@ -4904,26 +4967,7 @@ Mitarbeiterin oder
 Mitarbeiter der
 Rechtsabteilung
 
-Nr.
-
-10
-
-Zuständige
-Dienststelle
-
-Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
-
-141.41
-Angelegenheit
-Umschreibung
-
-Grundlage
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-FD.B.02.1811 Steueramt
+FD.B.02.1812 Steueramt
 
 Eröffnung und
 Durchführung der
@@ -4945,7 +4989,7 @@ und Fachfrau oder
 Fachmann für
 Steuerstrafen
 
-FD.B.02.1911 Steueramt
+FD.B.02.1912 Steueramt
 
 Verfügungen über
 die Quellensteuerpflicht und die
@@ -4966,7 +5010,7 @@ Mitarbeiterin oder
 Mitarbeiter der
 Rechtsabteilung
 
-FD.B.02.2011 Steueramt
+FD.B.02.2012 Steueramt
 
 Einspracheentscheide in
 Quellensteuersachen
@@ -4987,7 +5031,7 @@ Mitarbeiterin oder
 Mitarbeiter der
 Rechtsabteilung
 
-FD.B.02.2111 Steueramt
+FD.B.02.2112 Steueramt
 
 Verfügungen über
 den Steueraufschub
@@ -5000,7 +5044,7 @@ Fachfrau oder
 Fachmann für
 Grundstückgewinnsteuern
 
-FD.B.02.2211 Steueramt
+FD.B.02.2212 Steueramt
 
 Aufnahme
 von amtlichen
@@ -5017,7 +5061,7 @@ Fachfrau oder
 Fachmann für
 Inventarisationen
 
-FD.B.02.2311 Steueramt
+FD.B.02.2312 Steueramt
 
 Siegelung
 
@@ -5032,12 +5076,7 @@ Fachfrau oder
 Fachmann für
 Inventarisationen
 
-Nr.
-
-Zuständige
-Dienststelle
-
-11	Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+12	Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
 
 141.41
 Angelegenheit
@@ -5054,7 +5093,7 @@ Umschreibung
 
 Grundlage
 
-FD.B.02.2412 Steueramt
+FD.B.02.2413 Steueramt
 
 Fristwiederherstellung
 
@@ -5070,7 +5109,7 @@ Mitarbeiterin
 oder Mitarbeiter
 der Rechtsabteilung
 
-FD.B.02.2512 Steueramt
+FD.B.02.2513 Steueramt
 
 Erhebung von
 Strafanzeigen
@@ -5088,7 +5127,7 @@ Mitarbeiterin
 oder Mitarbeiter
 der Rechtsabteilung
 
-FD.B.02.2612 Steueramt
+FD.B.02.2613 Steueramt
 
 Revision der
 Registerführung
@@ -5109,7 +5148,7 @@ oder Mitarbeiter
 der Abteilung
 Revision
 
-FD.B.03.0113 …
+FD.B.03.0114 …
 
 …
 
@@ -5117,7 +5156,7 @@ FD.B.03.0113 …
 
 …
 
-FD.B.03.0213 …
+FD.B.03.0214 …
 
 …
 
@@ -5125,8 +5164,8 @@ FD.B.03.0213 …
 
 …
 
-12 Eingefügt durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
-13	Aufgehoben durch Abschnitt II Ziff. 1 des IX. Nachtrags zum Geschäftsreglement der Regierung und der Staatskanzlei vom 17. Mai 2016, nGS 2016-055 (sGS 141.3).
+13 Eingefügt durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+14	Aufgehoben durch Abschnitt II Ziff. 1 des IX. Nachtrags zum Geschäftsreglement der Regierung und der Staatskanzlei vom 17. Mai 2016, nGS 2016-055 (sGS 141.3).
 
 141.41
 Anhang
