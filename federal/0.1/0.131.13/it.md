@@ -4,600 +4,273 @@ sr: "0.131.13"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/120"
 title: "Protocollo n. 3 del 16 novembre 2009 alla Convenzione-quadro europea sulla cooperazione transfrontaliera delle collettività o autorità territoriali relativo ai gruppi euroregionali di cooperazione (GEC)"
 lang: "it"
-version: "2016-05-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/120/20160525/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-120-20160525-it-pdf-a.pdf"
-format: "pdf"
+version: "2020-04-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/120/20200409/it/xml/fedlex-data-admin-ch-eli-cc-2013-120-20200409-it-xml-5.xml"
+format: "akn"
 ---
 
-Traduzione1
-
 0.131.13
 
-Protocollo n. 3
-alla Convenzione-quadro europea sulla cooperazione transfrontaliera
-delle collettività o autorità territoriali relativo ai gruppi euroregionali
-di cooperazione (GEC)
+RU **2013** 659; FF **2010** 7257
+
+Traduzione
+
+Protocollo n. 3<br>alla Convenzione-quadro europea sulla cooperazione transfrontaliera delle collettività o autorità territoriali relativo ai gruppi euroregionali di cooperazione (GEC)
+
 Concluso a Utrecht il 16 novembre 2009
-Approvato dall’Assemblea federale il 17 giugno 20112
+
+Approvato dall’Assemblea federale il 17 giugno 2011[^1]
+
 Strumento di ratifica depositato dalla Svizzera il 25 ottobre 2011
+
 Entrato in vigore per la Svizzera il 1° marzo 2013
 
-(Stato 25 maggio 2016)
+(Stato 9 aprile 2020)
 
-Preambolo
-Gli Stati membri del Consiglio d’Europa, firmatari del presente Protocollo n. 3 alla
-Convenzione-quadro europea sulla cooperazione transfrontaliera delle collettività o
-autorità territoriali3 (STE n. 106),
-desiderosi di facilitare la cooperazione tra collettività o autorità territoriali appartenenti a Stati diversi, nel rispetto degli ordinamenti politici e amministrativi dei
-singoli Stati e dei loro impegni internazionali;
-decisi a completare a tal fine il quadro giuridico offerto dalla Convenzione-quadro
-europea sulla cooperazione transfrontaliera delle collettività o autorità territoriali e
-dai suoi Protocolli del 9 novembre 19954 (STE n. 159) e del 5 maggio 19985 (STE
-n. 169);
-considerando la Dichiarazione del Terzo Vertice dei capi di stato e di governo del
-Consiglio d’Europa (Varsavia, 16 e 17 maggio 2005) e il Piano d’azione adottato in
-occasione del suddetto Vertice, che prevede lo «sviluppo della cooperazione transfrontaliera, ogni qualvolta si riveli necessario»;
-consci delle differenze esistenti tra gli Stati in materia di organizzazione politica e
-amministrativa delle collettività e autorità territoriali;
-desiderosi di prevenire le difficoltà che potrebbero essere determinate dalla disparità
-delle legislazioni nazionali in materia di cooperazione transfrontaliera o interterritoriale;
+*Preambolo*
+
+Gli Stati membri del Consiglio d’Europa, firmatari del presente Protocollo n. 3 alla Convenzione-quadro europea sulla cooperazione transfrontaliera delle collettività o autorità territoriali[^2] (STE n. 106),
+
+desiderosi di facilitare la cooperazione tra collettività o autorità territoriali appartenenti a Stati diversi, nel rispetto degli ordinamenti politici e amministrativi dei singoli Stati e dei loro impegni internazionali;
+
+decisi a completare a tal fine il quadro giuridico offerto dalla Convenzione-quadro europea sulla cooperazione transfrontaliera delle collettività o autorità territoriali e dai suoi Protocolli del 9 novembre 1995[^3] (STE n. 159) e del 5 maggio 1998[^4] (STE n. 169);
+
+considerando la Dichiarazione del Terzo Vertice dei capi di stato e di governo del Consiglio d’Europa (Varsavia, 16 e 17 maggio 2005) e il Piano d’azione adottato in occasione del suddetto Vertice, che prevede lo «sviluppo della cooperazione transfrontaliera, ogni qualvolta si riveli necessario»;
+
+consci delle differenze esistenti tra gli Stati in materia di organizzazione politica e amministrativa delle collettività e autorità territoriali;
+
+desiderosi di prevenire le difficoltà che potrebbero essere determinate dalla disparità delle legislazioni nazionali in materia di cooperazione transfrontaliera o interterritoriale;
+
 auspicando di soddisfare le esigenze degli Stati membri che sono risoluti a conseguire una maggiore armonizzazione delle loro legislazioni nazionali;
 
-RU 2013 659; FF 2010 7257
-1
-Dal testo originale francese.
-2
-RU 2013 657
-3
-RS 0.131.1
-4
-RS 0.131.11; Prot. aggiuntivo
-5
-RS 0.131.12; Prot. n. 2
+consapevoli del fatto che, per un certo numero di Stati membri, potrebbe essere sufficiente una legge quadro, in considerazione, in particolare, della loro attuale situazione legislativa, che integra le disposizioni pertinenti del diritto comunitario adottate dalle istituzioni competenti dell’Unione europea,
 
-1
-
-0.131.13
-
-Cooperazione transfrontaliera
-
-consapevoli del fatto che, per un certo numero di Stati membri, potrebbe essere
-sufficiente una legge quadro, in considerazione, in particolare, della loro attuale
-situazione legislativa, che integra le disposizioni pertinenti del diritto comunitario
-adottate dalle istituzioni competenti dell’Unione europea,
 hanno convenuto quanto segue:
 
-Parte I:
-Art. 1
+# Parte I:
 
-Gruppi euroregionali di cooperazione
+###### Art. 1 Gruppi euroregionali di cooperazione
 
-1 Le collettività o autorità territoriali e altri organi citati all’articolo 3, paragrafo 1
+<sup>1</sup> Le collettività o autorità territoriali e altri organi citati all’articolo 3, paragrafo 1 possono costituire un organismo di cooperazione transfrontaliera o interterritoriale sotto forma di «Gruppo euroregionale di cooperazione» (GEC) sul territorio degli Stati membri del Consiglio d’Europa, Parti contraenti del presente Protocollo, alle condizioni in esso contenute.
 
-possono costituire un organismo di cooperazione transfrontaliera o interterritoriale
-sotto forma di «Gruppo euroregionale di cooperazione» (GEC) sul territorio degli
-Stati membri del Consiglio d’Europa, Parti contraenti del presente Protocollo, alle
-condizioni in esso contenute.
-2 Il GEC ha lo scopo di promuovere, sostenere e sviluppare, a beneficio delle popo-
+<sup>2</sup> Il GEC ha lo scopo di promuovere, sostenere e sviluppare, a beneficio delle popolazioni, la cooperazione transfrontaliera e interterritoriale tra i propri membri, nell’ambito delle loro competenze comuni e nel rispetto delle competenze definite dalla legislazione nazionale dei singoli Stati interessati.
 
-lazioni, la cooperazione transfrontaliera e interterritoriale tra i propri membri,
-nell’ambito delle loro competenze comuni e nel rispetto delle competenze definite
-dalla legislazione nazionale dei singoli Stati interessati.
-Art. 2
+###### Art. 2 Personalità giuridica, capacità giuridica e diritto applicabile
 
-Personalità giuridica, capacità giuridica e diritto applicabile
+<sup>1</sup> Il GEC è dotato di personalità giuridica. È retto dal diritto della Parte contraente, Stato membro del Consiglio d’Europa, in cui ha la propria sede.
 
-1 Il GEC è dotato di personalità giuridica. È retto dal diritto della Parte contraente,
+<sup>2</sup> Il GEC gode della più estesa capacità giuridica riconosciuta alle persone giuridiche dalla legislazione nazionale dello Stato in cui ha la propria sede.
 
-Stato membro del Consiglio d’Europa, in cui ha la propria sede.
-2 Il GEC gode della più estesa capacità giuridica riconosciuta alle persone giuridiche
+<sup>3</sup> Il diritto applicabile alla forma giuridica scelta dai membri è precisato nell’accordo istitutivo del GEC, fatte salve le disposizioni del presente Protocollo o ogni altra disposizione particolare adottata dalle Parti, conformemente all’articolo 13.
 
-dalla legislazione nazionale dello Stato in cui ha la propria sede.
-3 Il diritto applicabile alla forma giuridica scelta dai membri è precisato nell’accordo
+<sup>4</sup> Il GEC ha il diritto di disporre di un proprio bilancio e il potere di amministrarlo.
 
-istitutivo del GEC, fatte salve le disposizioni del presente Protocollo o ogni altra
-disposizione particolare adottata dalle Parti, conformemente all’articolo 13.
-4 Il GEC ha il diritto di disporre di un proprio bilancio e il potere di amministrarlo.
-5 Il GEC può concludere contratti, assumere personale, acquistare beni mobili e
+<sup>5</sup> Il GEC può concludere contratti, assumere personale, acquistare beni mobili e immobili e stare in giudizio.
 
-immobili e stare in giudizio.
-Art. 3
+###### Art. 3 Composizione
 
-Composizione
+<sup>1</sup> Il GEC è composto da collettività o autorità territoriali delle Parti. Può altresì comprendere i rispettivi Stati membri del Consiglio d’Europa cui appartengono le collettività o autorità territoriali che lo compongono.
 
-1 Il GEC è composto da collettività o autorità territoriali delle Parti. Può altresì
+Può inoltre essere membro di un GEC qualsiasi organismo dotato di personalità giuridica istituito per soddisfare specificamente bisogni di interesse generale aventi carattere non industriale o commerciale e:
 
-comprendere i rispettivi Stati membri del Consiglio d’Europa cui appartengono le
-collettività o autorità territoriali che lo compongono.
-Può inoltre essere membro di un GEC qualsiasi organismo dotato di personalità
-giuridica istituito per soddisfare specificamente bisogni di interesse generale aventi
-carattere non industriale o commerciale e:
-–
-
-2
-
-la cui attività sia finanziata in modo maggioritario dallo Stato, da collettività
-o autorità territoriali o da altri enti analoghi;
-
-Gruppi euroregionali di cooperazione. Prot. n. 3
-
-0.131.13
-
-–
-
-oppure la cui gestione sia soggetta al controllo di questi ultimi;
-
-–
-
-oppure il cui organo di amministrazione, di direzione o di vigilanza sia costituito da membri più della metà dei quali è designata dallo Stato, da collettività o autorità territoriali o da altri enti analoghi.
+- – la cui attività sia finanziata in modo maggioritario dallo Stato, da collettività o autorità territoriali o da altri enti analoghi;
+- – oppure la cui gestione sia soggetta al controllo di questi ultimi;
+- – oppure il cui organo di amministrazione, di direzione o di vigilanza sia costituito da membri più della metà dei quali è designata dallo Stato, da collettività o autorità territoriali o da altri enti analoghi.
 
 Le persone fisiche non possono essere membri di un GEC.
-2 Le collettività o autorità territoriali di uno Stato non Parte contraente del presente
 
-Protocollo avente una frontiera comune con una Parte che è o che diventerà lo Stato
-in cui è stabilita la sede sociale del GEC possono partecipare all’istituzione di un
-GEC o diventare membri di quest’ultimo, se un accordo tra questi due Stati lo consente, senza pregiudizio delle disposizioni del presente Protocollo.
-3 Le collettività o autorità territoriali delle Parti detengono la maggioranza dei voti in
+<sup>2</sup> Le collettività o autorità territoriali di uno Stato non Parte contraente del presente Protocollo avente una frontiera comune con una Parte che è o che diventerà lo Stato in cui è stabilita la sede sociale del GEC possono partecipare all’istituzione di un GEC o diventare membri di quest’ultimo, se un accordo tra questi due Stati lo consente, senza pregiudizio delle disposizioni del presente Protocollo.
 
-seno al GEC.
-Art. 4
+<sup>3</sup> Le collettività o autorità territoriali delle Parti detengono la maggioranza dei voti in seno al GEC.
 
-Istituzione di un GEC
+###### Art. 4 Istituzione di un GEC
 
-1 Il GEC è istituito mediante accordo scritto tra i suoi membri fondatori.
-2 I membri potenziali hanno l’obbligo di presentare tutti i documenti attestanti il
+<sup>1</sup> Il GEC è istituito mediante accordo scritto tra i suoi membri fondatori.
 
-rispetto delle procedure o delle formalità obbligatorie ai sensi della legislazione
-nazionale loro applicabile. Tali documenti saranno allegati all’accordo.
-3 L’accordo preciserà, oltre all’elenco dei membri, la denominazione e l’indirizzo
+<sup>2</sup> I membri potenziali hanno l’obbligo di presentare tutti i documenti attestanti il rispetto delle procedure o delle formalità obbligatorie ai sensi della legislazione nazionale loro applicabile. Tali documenti saranno allegati all’accordo.
 
-della sede, la durata, lo scopo e i compiti del GEC, nonché il suo campo di applicazione territoriale. La denominazione di un GEC i cui membri hanno responsabilità
-limitata dovrà includere la locuzione «a responsabilità limitata».
-4 Prima di concludere un accordo istitutivo di un GEC o di aderire a un gruppo di
+<sup>3</sup> L’accordo preciserà, oltre all’elenco dei membri, la denominazione e l’indirizzo della sede, la durata, lo scopo e i compiti del GEC, nonché il suo campo di applicazione territoriale. La denominazione di un GEC i cui membri hanno responsabilità limitata dovrà includere la locuzione «a responsabilità limitata».
 
-questo tipo, le collettività o autorità territoriali notificano o comunicano tale intenzione alle loro autorità nazionali, o ne ottengono l’autorizzazione, ove necessario.
-5 Tale autorizzazione può essere rifiutata allorquando la partecipazione al GEC violi
+<sup>4</sup> Prima di concludere un accordo istitutivo di un GEC o di aderire a un gruppo di questo tipo, le collettività o autorità territoriali notificano o comunicano tale intenzione alle loro autorità nazionali, o ne ottengono l’autorizzazione, ove necessario.
 
-le disposizioni del presente Protocollo o della legislazione nazionale, anche per
-quanto concerne i poteri e le responsabilità dei membri potenziali, o allorquando tale
-partecipazione non sia giustificata per motivi di interesse generale o di ordine pubblico di detta Parte interessata. In tale caso, la Parte deve motivare il proprio rifiuto.
-6 Ogni Stato può, mediante una dichiarazione presentata al momento della ratifica o
+<sup>5</sup> Tale autorizzazione può essere rifiutata allorquando la partecipazione al GEC violi le disposizioni del presente Protocollo o della legislazione nazionale, anche per quanto concerne i poteri e le responsabilità dei membri potenziali, o allorquando tale partecipazione non sia giustificata per motivi di interesse generale o di ordine pubblico di detta Parte interessata. In tale caso, la Parte deve motivare il proprio rifiuto.
 
-in qualsiasi momento successivo, rinunciare all’obbligo relativo all’informazione,
-alla notifica o all’autorizzazione previsto al paragrafo 4, o in modo generale, oppure
-per certe categorie di enti territoriali, o per certi tipi di cooperazione.
-7 L’accordo è registrato o pubblicato nello Stato in cui il GEC ha la propria sede,
+<sup>6</sup> Ogni Stato può, mediante una dichiarazione presentata al momento della ratifica o in qualsiasi momento successivo, rinunciare all’obbligo relativo all’informazione, alla notifica o all’autorizzazione previsto al paragrafo 4, o in modo generale, oppure per certe categorie di enti territoriali, o per certi tipi di cooperazione.
 
-nonché in tutti gli Stati a cui appartengono i suoi membri, conformemente alle
-legislazioni nazionali applicabili.
-8 Le collettività o autorità territoriali membri del GEC informano le loro autorità
-nazionali dell’istituzione ufficiale del GEC.
-9 L’accordo è redatto nella lingua o nelle lingue dello Stato in cui il GEC ha la
+<sup>7</sup> L’accordo è registrato o pubblicato nello Stato in cui il GEC ha la propria sede, nonché in tutti gli Stati a cui appartengono i suoi membri, conformemente alle legislazioni nazionali applicabili.
 
-propria sede e nelle lingue dei membri, tutte le versioni linguistiche facenti ugualmente fede.
-3
+<sup>8</sup> Le collettività o autorità territoriali membri del GEC informano le loro autorità nazionali dell’istituzione ufficiale del GEC.
 
-0.131.13
-Art. 5
+<sup>9</sup> L’accordo è redatto nella lingua o nelle lingue dello Stato in cui il GEC ha la propria sede e nelle lingue dei membri, tutte le versioni linguistiche facenti ugualmente fede.
 
-Cooperazione transfrontaliera
+###### Art. 5 Statuti
 
-Statuti
+<sup>1</sup> Gli statuti del GEC costituiscono parte integrante del suo accordo istitutivo.
 
-1 Gli statuti del GEC costituiscono parte integrante del suo accordo istitutivo.
-2 Gli statuti sono redatti nella lingua o nelle lingue dello Stato nel quale il GEC ha la
+<sup>2</sup> Gli statuti sono redatti nella lingua o nelle lingue dello Stato nel quale il GEC ha la propria sede e nella lingua o nelle lingue dei membri, tutte le versioni linguistiche facenti ugualmente fede. Lo statuto può specificare quale lingua o quali lingue dovranno essere considerate lingua o lingue di lavoro.
 
-propria sede e nella lingua o nelle lingue dei membri, tutte le versioni linguistiche
-facenti ugualmente fede. Lo statuto può specificare quale lingua o quali lingue
-dovranno essere considerate lingua o lingue di lavoro.
-3 Oltre alle menzioni obbligatorie dell’accordo, gli statuti contengono le norme
-relative alla composizione del GEC, al ritiro dei membri e allo scioglimento del
-GEC, con le conseguenze giuridiche che ne derivano, nonché le norme riguardanti il
-suo funzionamento, i suoi organi e le loro competenze, il personale, i bilanci e le
-finanze, la responsabilità, l’obbligo di rendiconto e la trasparenza, senza pregiudizio
-delle disposizioni del presente Protocollo e conformemente al diritto applicabile.
+<sup>3</sup> Oltre alle menzioni obbligatorie dell’accordo, gli statuti contengono le norme relative alla composizione del GEC, al ritiro dei membri e allo scioglimento del GEC, con le conseguenze giuridiche che ne derivano, nonché le norme riguardanti il suo funzionamento, i suoi organi e le loro competenze, il personale, i bilanci e le finanze, la responsabilità, l’obbligo di rendiconto e la trasparenza, senza pregiudizio delle disposizioni del presente Protocollo e conformemente al diritto applicabile.
 
-Art. 6
+###### Art. 6 Emendamenti all’accordo e agli statuti
 
-Emendamenti all’accordo e agli statuti
+Qualsiasi emendamento all’accordo di cui all’articolo 4 e qualsiasi emendamento sostanziale agli statuti di cui all’articolo 5 sarà adottato seguendo la stessa procedura e la stessa forma prevista rispettivamente dai suddetti articoli. Per emendamenti sostanziali agli statuti si intendono quelli che comportano, direttamente o indirettamente, una modifica dell’accordo. La maggioranza richiesta per l’adozione di qualsiasi emendamento di questo tipo sarà fissata negli statuti.
 
-Qualsiasi emendamento all’accordo di cui all’articolo 4 e qualsiasi emendamento
-sostanziale agli statuti di cui all’articolo 5 sarà adottato seguendo la stessa procedura
-e la stessa forma prevista rispettivamente dai suddetti articoli. Per emendamenti
-sostanziali agli statuti si intendono quelli che comportano, direttamente o indirettamente, una modifica dell’accordo. La maggioranza richiesta per l’adozione di qualsiasi emendamento di questo tipo sarà fissata negli statuti.
-Art. 7
+###### Art. 7 Compiti e campo d’azione
 
-Compiti e campo d’azione
+<sup>1</sup> Il GEC svolge i compiti che gli sono assegnati dai suoi membri. Devono essere compatibili con le competenze devolute ai membri a norma delle loro rispettive legislazioni nazionali e devono essere elencati nell’accordo e negli statuti.
 
-1 Il GEC svolge i compiti che gli sono assegnati dai suoi membri. Devono essere
+<sup>2</sup> Il GEC adotta le decisioni e vigila sulla loro esecuzione nei confronti di persone fisiche e di personalità giuridiche sotto la giurisdizione degli Stati a cui appartengono i suoi membri e nel loro interesse. I membri adottano o agevolano l’applicazione di tutti i provvedimenti necessari nella loro sfera di competenza, al fine di garantire l’attuazione delle decisioni del GEC.
 
-compatibili con le competenze devolute ai membri a norma delle loro rispettive
-legislazioni nazionali e devono essere elencati nell’accordo e negli statuti.
-2 Il GEC adotta le decisioni e vigila sulla loro esecuzione nei confronti di persone
+<sup>3</sup> I compiti affidati a un GEC non riguardano l’esercizio di poteri regolamentari. Il GEC non può avere competenza ad adottare provvedimenti suscettibili di incidere sui diritti e sulle libertà dei singoli o a imporre prelievi di natura fiscale.
 
-fisiche e di personalità giuridiche sotto la giurisdizione degli Stati a cui appartengono i suoi membri e nel loro interesse. I membri adottano o agevolano l’applicazione di tutti i provvedimenti necessari nella loro sfera di competenza, al fine di
-garantire l’attuazione delle decisioni del GEC.
-3 I compiti affidati a un GEC non riguardano l’esercizio di poteri regolamentari. Il
+<sup>4</sup> Il GEC non può esercitare le competenze delle collettività o autorità territoriali in quanto agenti dello Stato da cui dipendono, salvo nei casi in cui è debitamente autorizzato dallo Stato stesso. Può esercitare le competenze che gli Stati membri del GEC gli hanno conferito.
 
-GEC non può avere competenza ad adottare provvedimenti suscettibili di incidere
-sui diritti e sulle libertà dei singoli o a imporre prelievi di natura fiscale.
-4 Il GEC non può esercitare le competenze delle collettività o autorità territoriali in
+###### Art. 8 Durata
 
-quanto agenti dello Stato da cui dipendono, salvo nei casi in cui è debitamente
-autorizzato dallo Stato stesso. Può esercitare le competenze che gli Stati membri del
-GEC gli hanno conferito.
-Art. 8
+<sup>1</sup> Il GEC è istituito per una durata determinata o indeterminata, che sarà precisata nell’accordo e negli statuti.
 
-Durata
+<sup>2</sup> Il GEC è sciolto *ipso facto* alla scadenza del termine fissato per la sua durata, oppure qualora le collettività o autorità territoriali non costituiscano più la maggioranza dei suoi membri. Può inoltre essere sciolto per decisione dei membri presa all’unanimità.
 
-1 Il GEC è istituito per una durata determinata o indeterminata, che sarà precisata
+###### Art. 9 Responsabilità
 
-nell’accordo e negli statuti.
+<sup>1</sup> Il GEC – oppure i suoi membri solidalmente, qualora i suoi beni non siano sufficienti – è responsabile dei suoi atti nei confronti dei terzi, ivi compresi i debiti, di qualsiasi natura, anche quando tali atti non rientrano nell’ambito dei suoi compiti.
 
-4
+<sup>2</sup> Il GEC è responsabile nei confronti dei suoi membri per qualsiasi infrazione alla legge alla quale è soggetto.
 
-Gruppi euroregionali di cooperazione. Prot. n. 3
+<sup>3</sup> Gli organi del GEC sono responsabili nei confronti del GEC per qualsiasi infrazione alla legge commessa nell’esercizio delle loro funzioni.
 
-0.131.13
+<sup>4</sup> Qualora un membro del GEC abbia responsabilità limitata in virtù del diritto nazionale al quale è soggetto, gli altri membri possono ugualmente limitare la loro responsabilità negli statuti.
 
-2 Il GEC è sciolto ipso facto alla scadenza del termine fissato per la sua durata,
-oppure qualora le collettività o autorità territoriali non costituiscano più la maggioranza dei suoi membri. Può inoltre essere sciolto per decisione dei membri presa
-all’unanimità.
+<sup>5</sup> Lo Stato sul territorio del quale un GEC intende stabilire la propria sede può opporsi alla registrazione del suddetto GEC o alla pubblicazione del suo avviso di costituzione, se uno o più membri potenziali godono di responsabilità limitata.
 
-Art. 9
+###### Art. 10 Composizione delle controversie
 
-Responsabilità
+<sup>1</sup> In caso di controversia tra il GEC e i suoi membri, sono competenti i tribunali dello Stato in cui il GEC ha la propria sede.
 
-1 Il GEC – oppure i suoi membri solidalmente, qualora i suoi beni non siano suffi-
+<sup>2</sup> In caso di controversia tra il GEC e terzi, sono competenti i tribunali dello Stato di residenza dei suddetti terzi oppure, se si tratta di una persona giuridica, quelli dello Stato nel quale ha sede sociale una delle istituzioni mediante le quali essa esercita le proprie attività, purché tali Stati siano membri del Consiglio d’Europa.
 
-cienti – è responsabile dei suoi atti nei confronti dei terzi, ivi compresi i debiti, di
-qualsiasi natura, anche quando tali atti non rientrano nell’ambito dei suoi compiti.
-2 Il GEC è responsabile nei confronti dei suoi membri per qualsiasi infrazione alla
+<sup>3</sup> Nonostante le disposizioni del paragrafo 2, un GEC, le collettività o autorità territoriali, le altre personalità giuridiche di diritto pubblico o privato e i terzi possono concludere un accordo di arbitrato. Se i terzi non risiedono o non hanno la sede sociale nel territorio di uno Stato membro del Consiglio d’Europa, il GEC è tenuto a stabilire un accordo di arbitrato per l’insieme delle attività svolte con i suddetti soggetti terzi.
 
-legge alla quale è soggetto.
-3 Gli organi del GEC sono responsabili nei confronti del GEC per qualsiasi infra-
+<sup>4</sup> I soggetti terzi mantengono nei confronti delle collettività o autorità territoriali per conto delle quali il GEC svolge certe funzioni tutti i diritti di cui godrebbero se tali funzioni non fossero svolte dal GEC.
 
-zione alla legge commessa nell’esercizio delle loro funzioni.
-4 Qualora un membro del GEC abbia responsabilità limitata in virtù del diritto
+<sup>5</sup> In ogni caso, i diritti delle persone fisiche e giuridiche comprendono la facoltà di esercitare i loro diritti di ricorso presso tutti gli organi giurisdizionali e i tribunali competenti, ivi compreso il diritto di avere accesso a servizi nella loro lingua e il diritto di accesso alle informazioni.
 
-nazionale al quale è soggetto, gli altri membri possono ugualmente limitare la loro
-responsabilità negli statuti.
-5 Lo Stato sul territorio del quale un GEC intende stabilire la propria sede può
+###### Art. 11 Sorveglianza e controllo amministrativo e giurisdizionale
 
-opporsi alla registrazione del suddetto GEC o alla pubblicazione del suo avviso di
-costituzione, se uno o più membri potenziali godono di responsabilità limitata.
-Art. 10
+<sup>1</sup> Le decisioni e gli atti del GEC sono assoggettati a una sorveglianza e a un controllo amministrativo e giurisdizionale di legittimità identici a quelli che si applicano alle decisioni e agli atti delle collettività o autorità territoriali nello Stato in cui il GEG ha la propria sede.
 
-Composizione delle controversie
+<sup>2</sup> Il GEC è tenuto a dare seguito alle domande di informazione provenienti dalle autorità degli Stati a cui appartengono le collettività o autorità territoriali membri. Le autorità di controllo delle Parti si sforzano di porre in essere i mezzi appropriati di coordinamento e di informazione.
 
-1 In caso di controversia tra il GEC e i suoi membri, sono competenti i tribunali
+<sup>3</sup> Le decisioni e gli atti delle collettività o autorità territoriali e di altri organismi di diritto pubblico e privato sono sottoposti alla sorveglianza e al controllo amministrativo e giurisdizionale di legittimità applicabile agli atti delle collettività o autorità territoriali e degli altri organismi di diritto pubblico nelle forme previste negli Stati da cui dipendono le suddette entità.
 
-dello Stato in cui il GEC ha la propria sede.
-2 In caso di controversia tra il GEC e terzi, sono competenti i tribunali dello Stato di
+<sup>4</sup> Qualora un GEC svolga attività contrarie alle disposizioni in materia di ordine pubblico, pubblica sicurezza, salute pubblica o moralità pubblica degli Stati ai quali appartengono i suoi membri, oppure contrarie all’interesse pubblico di tali Stati, l’autorità o l’organo competente dei suddetti Stati può vietare tali attività nel suo territorio, o chiedere ai membri che dipendono dalla sua giurisdizione di recedere dal GEC, se quest’ultimo non cessa di svolgere le attività in questione. Tali divieti non devono costituire un mezzo di restrizione arbitraria o occulta della cooperazione tra i membri. La decisione di tale autorità o organo competente può essere oggetto di ricorso dinanzi a un’autorità giudiziaria.
 
-residenza dei suddetti terzi oppure, se si tratta di una persona giuridica, quelli dello
-Stato nel quale ha sede sociale una delle istituzioni mediante le quali essa esercita le
-proprie attività, purché tali Stati siano membri del Consiglio d’Europa.
-3 Nonostante le disposizioni del paragrafo 2, un GEC, le collettività o autorità terri-
+<sup>5</sup> Nonostante le disposizioni relative allo scioglimento del GEC previste nel presente Protocollo e negli statuti, su richiesta di un’autorità competente avente un legittimo interesse, l’organo giurisdizionale o l’autorità competente della Parte in cui il GEC ha la propria sede può ordinarne lo scioglimento, qualora constati che le sue attività esulano dai compiti che gli sono stati affidati. L’organo giurisdizionale o l’autorità competente possono concedere al GEC un periodo di tempo per correggere la situazione. Qualora il GEC non riesca a porre rimedio alla situazione entro il limite concesso, ne può essere ordinato lo scioglimento.
 
-toriali, le altre personalità giuridiche di diritto pubblico o privato e i terzi possono
-concludere un accordo di arbitrato. Se i terzi non risiedono o non hanno la sede
-sociale nel territorio di uno Stato membro del Consiglio d’Europa, il GEC è tenuto a
-stabilire un accordo di arbitrato per l’insieme delle attività svolte con i suddetti
-soggetti terzi.
-4 I soggetti terzi mantengono nei confronti delle collettività o autorità territoriali per
-conto delle quali il GEC svolge certe funzioni tutti i diritti di cui godrebbero se tali
-funzioni non fossero svolte dal GEC.
-5 In ogni caso, i diritti delle persone fisiche e giuridiche comprendono la facoltà di
+###### Art. 12 Controllo finanziario
 
-esercitare i loro diritti di ricorso presso tutti gli organi giurisdizionali e i tribunali
-competenti, ivi compreso il diritto di avere accesso a servizi nella loro lingua e il
-diritto di accesso alle informazioni.
+<sup>1</sup> La gestione e l’esecuzione del bilancio del GEC sono sottoposte a un controllo finanziario, conformemente alla legislazione nazionale della Parte in cui si trova la sua sede. Tale Stato informa senza indugio gli altri Stati da cui dipendono le collettività o autorità territoriali membri del GEC dei risultati del controllo e dei provvedimenti presi nei riguardi del GEC.
 
-5
+<sup>2</sup> Qualunque altro Stato coinvolto, sia per la sua diretta partecipazione a un GEC, sia per la partecipazione delle sue collettività o autorità territoriali o di altre personalità giuridiche citate all’articolo 3, paragrafo 1, può, unicamente sul proprio territorio e conformemente al diritto nazionale applicabile, procedere a un audit finanziario del GEC. Il GEC e lo Stato (gli Stati) da cui dipendono i membri ne sono preventivamente informati.
 
-0.131.13
-Art. 11
+# Parte II:
 
-Cooperazione transfrontaliera
+###### Art. 13 Applicazione del Protocollo
 
-Sorveglianza e controllo amministrativo e giurisdizionale
+<sup>1</sup> Le Parti adottano le misure legislative, amministrative o di altro tipo necessarie per garantire l’applicazione delle disposizioni della Parte I.
 
-1 Le decisioni e gli atti del GEC sono assoggettati a una sorveglianza e a un con-
+<sup>2</sup> Per facilitare l’applicazione del presente Protocollo, sarà redatto un allegato contenente disposizioni più dettagliate, ma facoltative, relative all’istituzione e al funzionamento dei GEC. Le Parti desiderose di introdurre nelle rispettive legislazioni nazionali la totalità o una parte delle disposizioni dell’allegato potranno farlo seguendo le procedure legislative e costituzionali appropriate.
 
-trollo amministrativo e giurisdizionale di legittimità identici a quelli che si applicano
-alle decisioni e agli atti delle collettività o autorità territoriali nello Stato in cui il
-GEG ha la propria sede.
-2 Il GEC è tenuto a dare seguito alle domande di informazione provenienti dalle
+<sup>3</sup> Le disposizioni dell’allegato possono essere riprodotte tali e quali, oppure essere adattate per rispondere ai bisogni delle Parti interessate.
 
-autorità degli Stati a cui appartengono le collettività o autorità territoriali membri. Le
-autorità di controllo delle Parti si sforzano di porre in essere i mezzi appropriati di
-coordinamento e di informazione.
-3 Le decisioni e gli atti delle collettività o autorità territoriali e di altri organismi di
+<sup>4</sup> Le Parti possono dichiarare che le disposizioni dell’allegato, una volta introdotte nel loro ordinamento giuridico interno, costituiscono le disposizioni di applicazione di cui al paragrafo 1.
 
-diritto pubblico e privato sono sottoposti alla sorveglianza e al controllo amministrativo e giurisdizionale di legittimità applicabile agli atti delle collettività o autorità
-territoriali e degli altri organismi di diritto pubblico nelle forme previste negli Stati
-da cui dipendono le suddette entità.
-4 Qualora un GEC svolga attività contrarie alle disposizioni in materia di ordine
+<sup>5</sup> Le disposizioni dell’allegato non costituiscono un’interpretazione autentica delle disposizioni della Parte I.
 
-pubblico, pubblica sicurezza, salute pubblica o moralità pubblica degli Stati ai quali
-appartengono i suoi membri, oppure contrarie all’interesse pubblico di tali Stati,
-l’autorità o l’organo competente dei suddetti Stati può vietare tali attività nel suo
-territorio, o chiedere ai membri che dipendono dalla sua giurisdizione di recedere dal
-GEC, se quest’ultimo non cessa di svolgere le attività in questione. Tali divieti non
-devono costituire un mezzo di restrizione arbitraria o occulta della cooperazione tra i
-membri. La decisione di tale autorità o organo competente può essere oggetto di
-ricorso dinanzi a un’autorità giudiziaria.
-5 Nonostante le disposizioni relative allo scioglimento del GEC previste nel presente
+<sup>6</sup> Le disposizioni contenute nell’allegato saranno stilate dal Consiglio d’Europa e allegate al presente Protocollo non appena approvate dal Comitato dei Ministri.
 
-Protocollo e negli statuti, su richiesta di un’autorità competente avente un legittimo
-interesse, l’organo giurisdizionale o l’autorità competente della Parte in cui il GEC
-ha la propria sede può ordinarne lo scioglimento, qualora constati che le sue attività
-esulano dai compiti che gli sono stati affidati. L’organo giurisdizionale o l’autorità
-competente possono concedere al GEC un periodo di tempo per correggere la situazione. Qualora il GEC non riesca a porre rimedio alla situazione entro il limite
-concesso, ne può essere ordinato lo scioglimento.
-Art. 12
+###### Art. 14 Informazioni
 
-Controllo finanziario
+<sup>1</sup> Le Parti informano le loro collettività o autorità territoriali sulle misure adottate per l’applicazione del presente Protocollo.
 
-1 La gestione e l’esecuzione del bilancio del GEC sono sottoposte a un controllo
+<sup>2</sup> Le Parti notificano al Segretario generale del Consiglio d’Europa le misure adottate per garantire l’attuazione del presente Protocollo.
 
-finanziario, conformemente alla legislazione nazionale della Parte in cui si trova la
-sua sede. Tale Stato informa senza indugio gli altri Stati da cui dipendono le collettività o autorità territoriali membri del GEC dei risultati del controllo e dei provvedimenti presi nei riguardi del GEC.
-2 Qualunque altro Stato coinvolto, sia per la sua diretta partecipazione a un GEC, sia
-per la partecipazione delle sue collettività o autorità territoriali o di altre personalità
-giuridiche citate all’articolo 3, paragrafo 1, può, unicamente sul proprio territorio e
-conformemente al diritto nazionale applicabile, procedere a un audit finanziario del
-GEC. Il GEC e lo Stato (gli Stati) da cui dipendono i membri ne sono preventivamente informati.
+<sup>3</sup> Le Parti comunicano al Segretario generale del Consiglio d’Europa ogni informazione appropriata sui GEC istituiti in applicazione del presente Protocollo.
 
-6
+###### Art. 15 Applicabilità di altri trattati
 
-Gruppi euroregionali di cooperazione. Prot. n. 3
+Il presente Protocollo non incide sull’applicabilità dei trattati esistenti tra le Parti nel campo della cooperazione transfrontaliera o interterritoriale, né sulla possibilità delle Parti che lo desiderino di concludere nuovi trattati sulla questione.
 
-0.131.13
+###### Art. 16 Campo di applicazione
 
-Parte II:
-Art. 13
+<sup>1</sup> Ogni Stato designa, mediante una dichiarazione depositata presso il Segretario generale del Consiglio d’Europa al momento della ratifica, dell’accettazione, dell’approvazione o dell’adesione, le categorie di collettività o autorità territoriali e di personalità giuridiche citate all’articolo 3, paragrafo 1, che intende escludere dal campo di applicazione del presente Protocollo.
 
-Applicazione del Protocollo
+<sup>2</sup> Al fine dell’applicazione del presente Protocollo, le collettività o autorità pubbliche autonome dotate di potere legislativo in virtù della legislazione nazionale della Parte da cui dipendono sono considerate «collettività o autorità territoriali», fatte salve le disposizioni del paragrafo 1.
 
-1 Le Parti adottano le misure legislative, amministrative o di altro tipo necessarie per
+<sup>3</sup> Qualsiasi dichiarazione fatta in virtù del paragrafo 1 potrà essere modificata mediante notifica indirizzata al Segretario generale. La suddetta notifica prenderà effetto alla data del suo ricevimento.
 
-garantire l’applicazione delle disposizioni della Parte I.
-2 Per facilitare l’applicazione del presente Protocollo, sarà redatto un allegato conte-
-
-nente disposizioni più dettagliate, ma facoltative, relative all’istituzione e al funzionamento dei GEC. Le Parti desiderose di introdurre nelle rispettive legislazioni
-nazionali la totalità o una parte delle disposizioni dell’allegato potranno farlo
-seguendo le procedure legislative e costituzionali appropriate.
-3 Le disposizioni dell’allegato possono essere riprodotte tali e quali, oppure essere
-
-adattate per rispondere ai bisogni delle Parti interessate.
-4 Le Parti possono dichiarare che le disposizioni dell’allegato, una volta introdotte
-
-nel loro ordinamento giuridico interno, costituiscono le disposizioni di applicazione
-di cui al paragrafo 1.
-5 Le disposizioni dell’allegato non costituiscono un’interpretazione autentica delle
-
-disposizioni della Parte I.
-6 Le disposizioni contenute nell’allegato saranno stilate dal Consiglio d’Europa e
-
-allegate al presente Protocollo non appena approvate dal Comitato dei Ministri.
-Art. 14
-
-Informazioni
-
-1 Le Parti informano le loro collettività o autorità territoriali sulle misure adottate per
-
-l’applicazione del presente Protocollo.
-2 Le Parti notificano al Segretario generale del Consiglio d’Europa le misure adottate
-
-per garantire l’attuazione del presente Protocollo.
-3 Le Parti comunicano al Segretario generale del Consiglio d’Europa ogni informa-
-
-zione appropriata sui GEC istituiti in applicazione del presente Protocollo.
-Art. 15
-
-Applicabilità di altri trattati
-
-Il presente Protocollo non incide sull’applicabilità dei trattati esistenti tra le Parti nel
-campo della cooperazione transfrontaliera o interterritoriale, né sulla possibilità delle
-Parti che lo desiderino di concludere nuovi trattati sulla questione.
-Art. 16
-
-Campo di applicazione
-
-1 Ogni Stato designa, mediante una dichiarazione depositata presso il Segretario
-
-generale del Consiglio d’Europa al momento della ratifica, dell’accettazione, dell’approvazione o dell’adesione, le categorie di collettività o autorità territoriali e di
-personalità giuridiche citate all’articolo 3, paragrafo 1, che intende escludere dal
-campo di applicazione del presente Protocollo.
-2 Al fine dell’applicazione del presente Protocollo, le collettività o autorità pubbliche
-
-autonome dotate di potere legislativo in virtù della legislazione nazionale della Parte
-7
-
-0.131.13
-
-Cooperazione transfrontaliera
-
-da cui dipendono sono considerate «collettività o autorità territoriali», fatte salve le
-disposizioni del paragrafo 1.
-3 Qualsiasi
-
-dichiarazione fatta in virtù del paragrafo 1 potrà essere modificata
-mediante notifica indirizzata al Segretario generale. La suddetta notifica prenderà
-effetto alla data del suo ricevimento.
-Art. 17
-
-Riserve
+###### Art. 17 Riserve
 
 Nessuna riserva è ammessa alle disposizioni del presente Protocollo.
-Art. 18
 
-Termini e definizioni
+###### Art. 18 Termini e definizioni
 
-I termini e le definizioni utilizzati nel presente Protocollo hanno lo stesso significato
-e le stesse finalità di quelli contenuti nella Convenzione-quadro europea sulla cooperazione transfrontaliera delle collettività o autorità territoriali, nonché nel Protocollo
-addizionale e nel Protocollo n. 2 alla suddetta Convenzione.
+I termini e le definizioni utilizzati nel presente Protocollo hanno lo stesso significato e le stesse finalità di quelli contenuti nella Convenzione-quadro europea sulla cooperazione transfrontaliera delle collettività o autorità territoriali, nonché nel Protocollo addizionale e nel Protocollo n. 2 alla suddetta Convenzione.
 
-Parte III:
-Art. 19
+# Parte III:
 
-Firma e entrata in vigore del Protocollo
+###### Art. 19 Firma e entrata in vigore del Protocollo
 
-1 Il presente Protocollo è aperto alla firma degli Stati firmatari della Convenzione-
+<sup>1</sup> Il presente Protocollo è aperto alla firma degli Stati firmatari della Convenzione-quadro europea sulla cooperazione transfrontaliera delle collettività o autorità territoriali. Sarà sottoposto a ratifica, accettazione e approvazione. Uno Stato firmatario non può ratificare, accettare o approvare il presente Protocollo se anteriormente o simultaneamente non ha ratificato, accettato o approvato la Convenzione-quadro. Gli strumenti di ratifica, di accettazione o di approvazione saranno depositati presso il Segretario generale del Consiglio d’Europa.
 
-quadro europea sulla cooperazione transfrontaliera delle collettività o autorità territoriali. Sarà sottoposto a ratifica, accettazione e approvazione. Uno Stato firmatario
-non può ratificare, accettare o approvare il presente Protocollo se anteriormente o
-simultaneamente non ha ratificato, accettato o approvato la Convenzione-quadro. Gli
-strumenti di ratifica, di accettazione o di approvazione saranno depositati presso il
-Segretario generale del Consiglio d’Europa.
-2 Il presente Protocollo entrerà in vigore il primo giorno del mese successivo alla
+<sup>2</sup> Il presente Protocollo entrerà in vigore il primo giorno del mese successivo alla scadenza di un periodo di tre mesi dopo la data del deposito del quarto strumento di ratifica, di accettazione o di approvazione.
 
-scadenza di un periodo di tre mesi dopo la data del deposito del quarto strumento di
-ratifica, di accettazione o di approvazione.
-3 Per ogni Stato firmatario che esprima successivamente il suo consenso a conside-
+<sup>3</sup> Per ogni Stato firmatario che esprima successivamente il suo consenso a considerarsi vincolato dal Protocollo, quest’ultimo entrerà in vigore il primo giorno del mese successivo alla scadenza di un periodo di tre mesi dopo la data del deposito del suo strumento di ratifica, di accettazione o di approvazione.
 
-rarsi vincolato dal Protocollo, quest’ultimo entrerà in vigore il primo giorno del
-mese successivo alla scadenza di un periodo di tre mesi dopo la data del deposito del
-suo strumento di ratifica, di accettazione o di approvazione.
-Art. 20
+###### Art. 20 Adesione
 
-Adesione
+<sup>1</sup> Dopo l’entrata in vigore del presente Protocollo, potrà aderirvi ugualmente ogni Stato che abbia aderito alla Convenzione-quadro.
 
-1 Dopo l’entrata in vigore del presente Protocollo, potrà aderirvi ugualmente ogni
+<sup>2</sup> L’adesione avverrà mediante il deposito, presso il Segretario generale del Consiglio d’Europa, di uno strumento di adesione che avrà effetto il primo giorno del mese successivo alla scadenza di un periodo di tre mesi dopo la data del suo deposito.
 
-Stato che abbia aderito alla Convenzione-quadro.
-2 L’adesione avverrà mediante il deposito, presso il Segretario generale del Consi-
+###### Art. 21 Denuncia
 
-glio d’Europa, di uno strumento di adesione che avrà effetto il primo giorno del
-mese successivo alla scadenza di un periodo di tre mesi dopo la data del suo deposito.
+<sup>1</sup> Ogni Parte può denunciare in qualsiasi momento il presente Protocollo mediante notifica indirizzata al Segretario generale del Consiglio d’Europa. La denuncia avrà effetto il primo giorno del mese successivo allo scadere di un periodo di sei mesi dopo la data di ricevimento della notifica da parte del Segretario generale.
 
-8
+<sup>2</sup> La denuncia del presente Protocollo non inciderà sulla personalità giuridica o sulla capacità giuridica dei GEC istituiti prima della denuncia.
 
-Gruppi euroregionali di cooperazione. Prot. n. 3
+###### Art. 22 Notifiche
 
-Art. 21
+Il Segretario generale del Consiglio d’Europa notificherà agli Stati membri del Consiglio d’Europa e a ogni altro Stato che abbia aderito al presente Protocollo:
 
-0.131.13
+- a) ogni firma;
+- b) il deposito di ogni strumento di ratifica, di accettazione, di approvazione o di adesione;
+- c) ogni data di entrata in vigore del presente Protocollo, conformemente ai suoi articoli 19 e 20;
+- d) ogni legislazione nazionale adottata in applicazione delle disposizioni del presente Protocollo, conformemente all’articolo 13, paragrafo 1;
+- e) l’adozione dell’allegato o di parti di esso da parte del Comitato dei Ministri del Consiglio d’Europa;
+- f) ogni dichiarazione ricevuta in applicazione delle disposizioni dell’articolo 4, paragrafo 6, dell’articolo 13, paragrafo 4, e dell’articolo 16, paragrafi 1 e 3, oppure qualsiasi notifica di modifica di tale dichiarazione;
+- g) ogni altro atto, notifica o comunicazione concernente il presente Protocollo.
 
-Denuncia
+*In fede di che*, i sottoscritti, debitamente autorizzati a tale fine, hanno firmato il presente Protocollo.
 
-1 Ogni Parte può denunciare in qualsiasi momento il presente Protocollo mediante
+Fatto a Utrecht, il 16 novembre 2009, in francese e in inglese, entrambi i testi facenti ugualmente fede, in un unico esemplare che sarà depositato presso gli archivi del Consiglio d’Europa. Il Segretario generale del Consiglio d’Europa ne trasmetterà copia conforme a ciascuno degli Stati membri del Consiglio d’Europa e a ogni Stato che abbia aderito al presente Protocollo.
 
-notifica indirizzata al Segretario generale del Consiglio d’Europa. La denuncia avrà
-effetto il primo giorno del mese successivo allo scadere di un periodo di sei mesi
-dopo la data di ricevimento della notifica da parte del Segretario generale.
-2 La denuncia del presente Protocollo non inciderà sulla personalità giuridica o sulla
-
-capacità giuridica dei GEC istituiti prima della denuncia.
-Art. 22
-
-Notifiche
-
-Il Segretario generale del Consiglio d’Europa notificherà agli Stati membri del
-Consiglio d’Europa e a ogni altro Stato che abbia aderito al presente Protocollo:
-a)
-
-ogni firma;
-
-b)
-
-il deposito di ogni strumento di ratifica, di accettazione, di approvazione o di
-adesione;
-
-c)
-
-ogni data di entrata in vigore del presente Protocollo, conformemente ai suoi
-articoli 19 e 20;
-
-d)
-
-ogni legislazione nazionale adottata in applicazione delle disposizioni del
-presente Protocollo, conformemente all’articolo 13, paragrafo 1;
-
-e)
-
-l’adozione dell’allegato o di parti di esso da parte del Comitato dei Ministri
-del Consiglio d’Europa;
-
-f)
-
-ogni dichiarazione ricevuta in applicazione delle disposizioni dell’articolo 4,
-paragrafo 6, dell’articolo 13, paragrafo 4, e dell’articolo 16, paragrafi 1 e 3,
-oppure qualsiasi notifica di modifica di tale dichiarazione;
-
-g)
-
-ogni altro atto, notifica o comunicazione concernente il presente Protocollo.
-
-In fede di che, i sottoscritti, debitamente autorizzati a tale fine, hanno firmato il
-presente Protocollo.
-Fatto a Utrecht, il 16 novembre 2009, in francese e in inglese, entrambi i testi facenti
-ugualmente fede, in un unico esemplare che sarà depositato presso gli archivi del
-Consiglio d’Europa. Il Segretario generale del Consiglio d’Europa ne trasmetterà
-copia conforme a ciascuno degli Stati membri del Consiglio d’Europa e a ogni Stato
-che abbia aderito al presente Protocollo.
 (Seguono le firme)
 
-9
+Campo d’applicazione il 9 aprile 2020
 
-0.131.13
+| Stati partecipanti | Ratifica |  | Entrata in vigore |  |
+|---|---|---|---|---|
+| Cipro* | 17 aprile | 2014 | 1° agosto | 2014 |
+| Francia | 29 gennaio | 2013 | 1° maggio | 2013 |
+| Germania | 8 novembre | 2013 | 1° marzo | 2013 |
+| Russia | 20 marzo | 2017 | 1° luglio | 2017 |
+| Slovenia* | 6 settembre | 2011 | 1° marzo | 2013 |
+| Svizzera | 25 ottobre | 2011 | 1° marzo | 2013 |
+| Ucraina | 20 agosto | 2012 | 1° marzo | 2013 |
+| <sup>*</sup> Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi, francese ed inglese, possono essere consultati sul sito Internet del Consiglio d’Europa: www.coe.int > Explorer > Bureau des Traités > Liste complète, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 
-Cooperazione transfrontaliera
-
-Campo d’applicazione il 25 maggio 20166
-Stati partecipanti
-
-Ratifica
-
-Cipro*
-Francia
-Germania
-Slovenia*
-Svizzera
-Ucraina
-
-17 aprile
-29 gennaio
-8 novembre
-6 settembre
-25 ottobre
-20 agosto
-
-Entrata in vigore
-
-2014
-2013
-2013
-2011
-2011
-2012
-
-1° agosto
-1° maggio
-1° marzo
-1° marzo
-1° marzo
-1° marzo
-
-2014
-2013
-2013
-2013
-2013
-2013
-
-* Riserve e dichiarazioni.
-Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
-può essere consultato sul sito Internet del Consiglio d’Europa: http://conventions.coe.int
-oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione
-Trattati internazionali, 3003 Berna.
-
-6
-
-10
-
-RU 2013 659 e 2016 1745.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.dfae.admin.ch/trattati).
+[^1]: RU 2013 657
+[^2]: RS 0.131.1
+[^3]: RS 0.131.11; Prot. aggiuntivo
+[^4]: RS 0.131.12; Prot. n.2
