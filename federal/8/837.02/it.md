@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205"
 title: "Ordinanza del 31 agosto 1983 sull'assicurazione obbligatoria contro la disoccupazione e l'indennità per insolvenza (Ordinanza sull'assicurazione contro la disoccupazione, OADI)"
 short: "OADI"
 lang: "it"
-version: "2020-03-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20200321/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20200321-it-pdf-a.pdf"
+version: "2020-04-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20200409/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20200409-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ la disoccupazione e l’indennità per insolvenza
 837.02
 
 (Ordinanza sull’assicurazione contro la disoccupazione, OADI1)
-del 31 agosto 1983 (Stato 21 marzo 2020)
+del 31 agosto 1983 (Stato 9 aprile 2020)
 
 Il Consiglio federale svizzero,
 visto l’articolo 81 della legge federale del 6 ottobre 20002 sulla parte generale
@@ -2242,39 +2242,16 @@ di introduzione.
 lata secondo il salario convenuto contrattualmente per il periodo seguente quello
 d’introduzione.
 Art. 57173
-
-Basi di calcolo nel caso di oscillazioni rilevanti del salario
-(art. 34 cpv. 3 LADI)
-
-Se il salario dell’ultimo mese di contribuzione si scosta di almeno il 10 per cento dal
-salario medio degli ultimi 12 mesi, l’indennità per lavoro ridotto è calcolata in base a
-questo salario medio.
 Art. 57a174
 
 Perdita di lavoro massima
 (art. 35 cpv. 1bis LADI)
 
-1 Se, durante il termine quadro, la perdita di lavoro supera l’85 per cento dell’orario
-
-normale di lavoro dell’azienda per più di quattro periodi di conteggio consecutivi o
-singoli, il diritto all’indennità per lavoro ridotto è dato soltanto per i primi quattro
-periodi di conteggio.
+1 ... 175
 2 L’orario normale di lavoro dell’azienda è definito nell’articolo 46.
 
-173
-
-Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011
-(RU 2011 1179).
-174 Introdotto dal n. I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996 (RU 1996 295).
-
-33
-
-837.02
-
-Assicurazione contro la disoccupazione
-
-Art. 57b175
-Art. 58176
+Art. 57b176
+Art. 58177
 
 Termine di preannuncio
 (art. 36 cpv. 1 LADI)
@@ -2285,6 +2262,32 @@ datore di lavoro prova che il lavoro ridotto ha dovuto essere introdotto per cir
 2 Il lavoro ridotto può essere preannunciato immediatamente prima del suo inizio, se
 
 necessario per telefono, qualora in un’azienda le possibilità di lavoro dipendano
+173
+
+174
+175
+
+176
+177
+
+Abrogato dal n. I 2 dell’O dell’8 apr. 2020 sui provvedimenti complementari nel settore
+dell’assicurazione contro la disoccupazione in relazione al coronavirus, con effetto
+dal 9 apr. al 31 ago. 2020 (RU 2020 1201).
+Introdotto dal n. I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996 (RU 1996 295).
+Abrogato dal n. I 2 dell’O dell’8 apr. 2020 sui provvedimenti complementari nel settore
+dell’assicurazione contro la disoccupazione in relazione al coronavirus, con effetto
+dal 9 apr. al 31 ago. 2020 (RU 2020 1201).
+Introdotto dal n. I dell’O dell’11 feb. 2009 (RU 2009 1027). Nuovo testo giusta il n. I
+dell’O del 13 gen. 2016, in vigore dal 1° feb. 2016 al 31 lug. 2017 (RU 2016 351).
+Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011
+(RU 2011 1179).
+
+33
+
+837.02
+
+Assicurazione contro la disoccupazione
+
 dall’entrata giornaliera delle ordinazioni e non si possa lavorare per la costituzione
 di riserve. Il datore di lavoro deve confermare il preannuncio telefonico senza indugio e per iscritto.
 3 Il capoverso 2 si applica anche se il datore di lavoro non ha potuto dare il prean-
@@ -2323,21 +2326,7 @@ tutti gli altri documenti chiesti dal servizio cantonale.
 
 immutate, un’azienda annuncia reiteratamente lavoro ridotto in un periodo di due
 anni (art. 35 cpv. 1 LADI).
-
-175
-
-Introdotto dal n. I dell’O dell’11 feb. 2009 (RU 2009 1027). Nuovo testo giusta il n. I
-dell’O del 13 gen. 2016, in vigore dal 1° feb. 2016 al 31 lug. 2017 (RU 2016 351).
-176 Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011
-(RU 2011 1179).
-
-34
-
-O sull’assicurazione contro la disoccupazione
-
 Art. 60
-
-837.02
 
 Scelta e mutamento della cassa
 (art. 36 cpv. 2 lett. c e 38 cpv. 1 LADI)
@@ -2364,6 +2353,12 @@ soddisfa una delle condizioni di cui al capoverso 2.
 
 cassa precedente non è in grado di sbrigare il caso conformemente alle prescrizioni o
 ha commesso gravi errori nel disbrigo di un caso antecedente.
+34
+
+O sull’assicurazione contro la disoccupazione
+
+837.02
+
 5 La cassa precedente fornisce alla nuova, se ne fa domanda, ogni indicazione neces-
 
 saria, in particolare sul numero dei periodi di conteggio per i quali ha pagato prestazioni.
@@ -2373,34 +2368,22 @@ Esercizio del diritto alle indennità
 (art. 38 cpv. 1 LADI)
 
 Il termine per l’esercizio del diritto all’indennità decorre con il primo giorno seguente la fine del periodo di conteggio.
-Art. 61a177
+Art. 61a178
 
 Rifusione dei contributi padronali
 (art. 39 cpv. 2 LADI)
 
 I contributi padronali all’AVS/AI/IPG/AD per i periodi di perdita di lavoro sono
 versati al datore di lavoro unitamente all’indennità per lavoro ridotto.
-Art. 62178
-Art. 63
+Art. 62179
+Art. 63180
 
 Computo del reddito conseguito con un’occupazione provvisoria
 (art. 41 cpv. 4 LADI)
 
-L’indennità per lavoro ridotto è diminuita nella misura in cui, aggiunta al reddito
-conseguito con un’occupazione provvisoria, supera la perdita di guadagno computabile.
-
-177
-178
-
-Introdotto dal n. I dell’O del 28 ago. 1991, in vigore dal 1° gen. 1992 (RU 1991 2132).
-Abrogato dal n. I dell’O dell’11 dic. 1995, con effetto dal 1° gen. 1996 (RU 1996 295).
-
-35
-
-837.02
+Il reddito conseguito con un’occupazione provvisoria non è computato nel calcolo
+della perdita di guadagno.
 Art. 64
-
-Assicurazione contro la disoccupazione
 
 Diminuzioni per colpa dell’assicurato
 (art. 41 cpv. 5 LADI)
@@ -2428,6 +2411,22 @@ zioni definitive con le indennità per lavoro ridotto non ancora pagate. La cass
 tenuta ad esigere dall’assicurato il rimborso delle riduzioni che non possono essere
 compensate.
 
+178
+179
+180
+
+Introdotto dal n. I dell’O del 28 ago. 1991, in vigore dal 1° gen. 1992 (RU 1991 2132).
+Abrogato dal n. I dell’O dell’11 dic. 1995, con effetto dal 1° gen. 1996 (RU 1996 295).
+Nuovo testo giusta il n. I 2 dell’O dell’8 apr. 2020 sui provvedimenti complementari nel
+settore dell’assicurazione contro la disoccupazione in relazione al coronavirus, in vigore
+dal 9 apr. al 31 ago. 2020 (RU 2020 1201).
+
+35
+
+837.02
+
+Assicurazione contro la disoccupazione
+
 Capitolo 3: Indennità per intemperie
 Art. 65
 
@@ -2452,7 +2451,7 @@ d.
 
 sistemazioni esterne (giardini);
 
-e.179 selvicoltura, vivai ed estrazione della torba, nella misura in cui tali attività
+e.181 selvicoltura, vivai ed estrazione della torba, nella misura in cui tali attività
 non siano esercitate a titolo accessorio da un’azienda agricola;
 f.
 
@@ -2462,30 +2461,15 @@ g.
 
 pesca professionale;
 
-h.180 trasporti, nella misura in cui i veicoli siano esclusivamente utilizzati per il
+h.182 trasporti, nella misura in cui i veicoli siano esclusivamente utilizzati per il
 trasporto di materiale di scavo e di costruzione verso e da i cantieri o il trasporto di sabbia e ghiaia dai luoghi di estrazione;
-i.181 segherie.
-2 ...182
+i.183 segherie.
+2 ...184
 3 Inoltre, l’indennità per intemperie può essere pagata ad aziende che si dedicano
 
 unicamente alla viticoltura, alla coltivazione delle piante, alla frutticoltura e alla
-
-179
-
-Nuovo testo giusta il n. I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996
-(RU 1996 295).
-180 Introdotta dal n. I dell’O del 25 apr. 1985, in vigore dal 1° lug. 1985 (RU 1985 648).
-181 Introdotta dal n. I dell’O del 25 apr. 1985, in vigore dal 1° lug. 1985 (RU 1985 648).
-182 Abrogato dal n. I dell’O del 28 ago. 1991, con effetto dal 1° gen. 1992 (RU 1991 2132).
-
-36
-
-O sull’assicurazione contro la disoccupazione
-
-837.02
-
 orticoltura, se gli usuali lavori stagionali non possono essere eseguiti a causa di
-siccità o di umidità straordinarie.183
+siccità o di umidità straordinarie.185
 Art. 66
 
 Perdita di lavoro computabile
@@ -2494,10 +2478,35 @@ Perdita di lavoro computabile
 1 La perdita di lavoro è computata con una mezza giornata se dura un mattino o un
 
 pomeriggio oppure raggiunge il 50 per cento ma è inferiore al 100 per cento di un
-giorno lavorativo intero.184
-2 ...185
+giorno lavorativo intero.186
+2 ...187
 
-Art. 66a186
+181
+182
+183
+184
+185
+186
+187
+
+36
+
+Nuovo testo giusta il n. I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996
+(RU 1996 295).
+Introdotta dal n. I dell’O del 25 apr. 1985, in vigore dal 1° lug. 1985 (RU 1985 648).
+Introdotta dal n. I dell’O del 25 apr. 1985, in vigore dal 1° lug. 1985 (RU 1985 648).
+Abrogato dal n. I dell’O del 28 ago. 1991, con effetto dal 1° gen. 1992 (RU 1991 2132).
+Nuovo testo giusta il n. I dell’O del 25 apr. 1985, in vigore dal 1° lug. 1985
+(RU 1985 648).
+Nuovo testo giusta il n. I dell’O del 25 apr. 1985, in vigore dal 1° lug. 1985
+(RU 1985 648).
+Abrogato dal n. I dell’O del 24 nov. 1999, con effetto dal 1° gen. 2000 (RU 2000 174).
+
+O sull’assicurazione contro la disoccupazione
+
+Art. 66a188
+
+837.02
 
 Tempo di lavoro normale e ridotto
 (art. 42 cpv. 1 e 44a cpv. 1 LADI)
@@ -2527,22 +2536,7 @@ Giorno lavorativo intero
 (art. 43 cpv. 3 LADI)
 
 È considerato giorno lavorativo intero il quinto della durata normale del lavoro settimanale compiuto dal lavoratore (art. 46).
-183
-
-Nuovo testo giusta il n. I dell’O del 25 apr. 1985, in vigore dal 1° lug. 1985
-(RU 1985 648).
-184 Nuovo testo giusta il n. I dell’O del 25 apr. 1985, in vigore dal 1° lug. 1985
-(RU 1985 648).
-185 Abrogato dal n. I dell’O del 24 nov. 1999, con effetto dal 1° gen. 2000 (RU 2000 174).
-186 Introdotto dal n. I dell’O del 24 nov. 1999, in vigore dal 1° gen. 2000 (RU 2000 174).
-
-37
-
-837.02
-
-Assicurazione contro la disoccupazione
-
-Art. 67a187
+Art. 67a189
 
 Periodo di attesa
 (art. 43 cpv. 3 LADI)
@@ -2554,6 +2548,9 @@ percepite indennità per intemperie.
 2 Per ogni periodo di conteggio per cui sono state percepite indennità per lavoro
 ridotto o indennità per intemperie, dalla perdita di lavoro computabile sono dedotti:
 
+188
+189
+
 a.
 
 due giorni di attesa per i primi sei periodi di conteggio;
@@ -2562,7 +2559,15 @@ b.
 
 tre giorni di attesa dal settimo periodo di conteggio.
 
+Introdotto dal n. I dell’O del 24 nov. 1999, in vigore dal 1° gen. 2000 (RU 2000 174).
+Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+
+37
+
+837.02
 Art. 68
+
+Assicurazione contro la disoccupazione
 
 Periodo di conteggio
 (art. 43 cpv. 4 LADI)
@@ -2574,7 +2579,7 @@ In tutti gli altri casi, il periodo di conteggio è di un mese.
 2 Se un’azienda prevede diversi periodi di salario, all’indennità per intemperie è
 applicabile il periodo di conteggio corrispondente a un mese o a quattro settimane.
 
-Art. 69188
+Art. 69190
 
 Annuncio
 (art. 45 LADI)
@@ -2600,29 +2605,29 @@ Mutamento di cassa
 (art. 47 cpv. 2 LADI)
 
 Se per l’azienda, in materia di indennità per lavoro ridotto, decorre un termine di due
-anni (art. 35 cpv. 1 LADI) oppure se l’azienda ha fatto valere indennità per intem187
-188
-
-38
-
-Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-Nuovo testo giusta il n. I dell’O del 28 ago. 1991, in vigore dal 1° gen. 1992
-(RU 1991 2132).
-
-O sull’assicurazione contro la disoccupazione
-
-837.02
-
-perie durante i due ultimi anni, essa può far valere nuove indennità presso un’altra
+anni (art. 35 cpv. 1 LADI) oppure se l’azienda ha fatto valere indennità per intemperie durante i due ultimi anni, essa può far valere nuove indennità presso un’altra
 cassa soltanto se soddisfa una delle condizioni indicate nell’articolo 60 capoverso 2.
-Art. 71a189
+Art. 71a191
 
 Rifusione dei contributi padronali
 (art. 48 cpv. 2 LADI)
 
 I contributi padronali all’AVS/AI/IPG/AD per i periodi di perdita di lavoro sono
 versati al datore di lavoro unitamente all’indennità per intemperie.
-Art. 72190
+
+190
+
+Nuovo testo giusta il n. I dell’O del 28 ago. 1991, in vigore dal 1° gen. 1992
+(RU 1991 2132).
+191 Introdotto dal n. I dell’O del 28 ago. 1991, in vigore dal 1° gen. 1992 (RU 1991 2132).
+
+38
+
+O sull’assicurazione contro la disoccupazione
+
+Art. 72192
+
+837.02
 
 Prescrizioni di controllo
 (art. 49 cpv. 2 LADI)
@@ -2637,14 +2642,14 @@ Lavoratori aventi diritto all’indennità
 
 I lavoratori che non hanno ancora raggiunto l’età minima di contribuzione all’AVS
 sono parificati ai lavoratori soggetti all’obbligo contributivo.
-Art. 74191
+Art. 74193
 
 Prova della verosimiglianza del credito salariale
 (art. 51 LADI)
 
 La cassa può pagare l’indennità per insolvenza soltanto se il lavoratore rende verosimile il credito salariale verso il datore di lavoro.
-Art. 75192
-Art. 75a193
+Art. 75194
+Art. 75a195
 
 Stesso rapporto di lavoro
 (art. 52 cpv. 1 LADI)
@@ -2659,35 +2664,39 @@ b.
 
 continua dopo una disdetta causata da una modifica del contratto.
 
-189
-190
-
-Introdotto dal n. I dell’O del 28 ago. 1991, in vigore dal 1° gen. 1992 (RU 1991 2132).
-Nuovo testo giusta il n. I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996
-(RU 1996 295).
-191 Nuovo testo giusta il n. I dell’O del 28 ago. 1991, in vigore dal 1° gen. 1992
-(RU 1991 2132).
-192 Abrogato dal n. I dell’O del 28 ago. 1991, con effetto dal 1° gen. 1992 (RU 1991 2132).
-193 Introdotto dal n. I dell’O del 28 mag. 2003 (RU 2003 1828). Nuovo testo giusta il n. I
-dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
-
-39
-
-837.02
-
-Assicurazione contro la disoccupazione
-
 Art. 76
 
 Contributi alle assicurazioni sociali
-(art. 62 cpv. 3 LADI)194
+(art. 62 cpv. 3 LADI)196
 
 1 La cassa preleva dall’indennità per insolvenza i contributi (quota del lavoratore e
 
 del datore di lavoro):
 a.
 
+192
+193
+194
+195
+196
+
 all’AVS/AI/IPG e all’assicurazione-disoccupazione, per la cassa di compensazione AVS del datore di lavoro;
+
+Nuovo testo giusta il n. I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996
+(RU 1996 295).
+Nuovo testo giusta il n. I dell’O del 28 ago. 1991, in vigore dal 1° gen. 1992
+(RU 1991 2132).
+Abrogato dal n. I dell’O del 28 ago. 1991, con effetto dal 1° gen. 1992 (RU 1991 2132).
+Introdotto dal n. I dell’O del 28 mag. 2003 (RU 2003 1828). Nuovo testo giusta il n. I
+dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
+Nuovo testo giusta il n. IV 55 dell’O del 22 ago. 2007 concernente l’aggiornamento
+formale del diritto federale, in vigore dal 1° gen. 2008 (RU 2007 4477).
+
+39
+
+837.02
+
+Assicurazione contro la disoccupazione
 
 b.
 
@@ -2740,18 +2749,6 @@ documenti e lo avverte riguardo alle conseguenze dell’omissione.
 organizzazioni situate in un altro Cantone, i loro lavoratori possono far valere il
 diritto attraverso la cassa pubblica di detto Cantone. Questa trasmette le domande e
 gli allegati alla cassa competente.
-
-194
-
-40
-
-Nuovo testo giusta il n. IV 55 dell’O del 22 ago. 2007 concernente l’aggiornamento
-formale del diritto federale, in vigore dal 1° gen. 2008 (RU 2007 4477).
-
-O sull’assicurazione contro la disoccupazione
-
-837.02
-
 4 Se il datore di lavoro non è oggetto di un’esecuzione forzata in Svizzera, è compe-
 
 tente la cassa pubblica del Cantone in cui si trova il precedente luogo di lavoro. Se
@@ -2760,8 +2757,22 @@ esistono parecchi luoghi di lavoro in diversi Cantoni, la SECO designa la cassa 
 
 all’indennità per insolvenza al più tardi 60 giorni dopo aver preso atto che il termine
 per il versamento dell’anticipazione delle spese secondo l’articolo 169 capoverso 2
-della legge federale dell’11 aprile 1889195 sulla esecuzione e sul fallimento è trascorso infruttuoso.196
+della legge federale dell’11 aprile 1889197 sulla esecuzione e sul fallimento è trascorso infruttuoso.198
+
+197
+198
+
+40
+
+RS 281.1
+Introdotto dal n. I dell’O del 28 ago. 1991 (RU 1991 2132). Nuovo testo giusta il n. I
+dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
+
+O sull’assicurazione contro la disoccupazione
+
 Art. 78
+
+837.02
 
 Collaborazione delle casse
 (art. 53 LADI)
@@ -2788,38 +2799,48 @@ SECO con tutti gli atti.
 gibilità del credito appare dubbia o se sono prevedibili complicazioni oppure spese
 sproporzionate.
 
-195
-196
-
-RS 281.1
-Introdotto dal n. I dell’O del 28 ago. 1991 (RU 1991 2132). Nuovo testo giusta il n. I
-dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
-
-41
-
-837.02
-
-Assicurazione contro la disoccupazione
-
-Capitolo 5: Provvedimenti inerenti al mercato del lavoro197
+Capitolo 5: Provvedimenti inerenti al mercato del lavoro199
 Sezione 1:
 Riqualificazione, perfezionamento e reintegrazione professionali
 Art. 81
 
-Partecipazione a provvedimenti di formazione o di occupazione198
-(art. 60 cpv. 1 lett. c e 2 LADI)199
+Partecipazione a provvedimenti di formazione o di occupazione200
+(art. 60 cpv. 1 lett. c e 2 LADI)201
 
 1 Il servizio cantonale può ordinare o approvare la partecipazione a un provvedi-
 
 mento di formazione o di occupazione soltanto se esso è organizzato secondo un
-programma prestabilito e tenuto da persone qualificate.200
+programma prestabilito e tenuto da persone qualificate.202
 2 Sono esclusi i provvedimenti usuali nelle professioni e nelle aziende per l’introdu-
 
 zione di nuovi collaboratori.
 3 L’articolo 81e capoverso 1 si applica per analogia al termine di presentazione della
 
-domanda di consenso.201
-Art. 81a202
+domanda di consenso.203
+
+199
+200
+201
+202
+203
+
+Nuovo testo giusta il n. I dell’O del 19 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4861).
+Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003
+(RU 2003 1828).
+Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003
+(RU 2003 1828).
+Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003
+(RU 2003 1828).
+Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003
+(RU 2003 1828).
+
+41
+
+837.02
+Art. 81a204
+
+Assicurazione contro la disoccupazione
 
 Controllo dell’efficacia delle misure
 (art. 59a LADI)
@@ -2833,46 +2854,16 @@ conseguiti.
 3 L’ufficio di compensazione valuta i dati di cui al capoverso 1. Utilizza i risultati
 della valutazione per ottimizzare i provvedimenti inerenti al mercato del lavoro. A
 tal fine tiene conto in particolare dei bisogni delle persone in cerca d’impiego la cui
-reintegrazione nel mercato del lavoro risulta difficile.203
+reintegrazione nel mercato del lavoro risulta difficile.205
 
-Art. 81b204
+Art. 81b206
 
 Indennità giornaliera minima
 (art. 59b cpv. 2 LADI)
 
 L’indennità giornaliera minima versata agli assicurati secondo l’articolo 59b capoverso 2 LADI è di 102 franchi.
-
-197
-198
-199
-200
-201
-202
-203
-204
-
-42
-
-Nuovo testo giusta il n. I dell’O del 19 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4861).
-Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003
-(RU 2003 1828).
-Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003
-(RU 2003 1828).
-Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003
-(RU 2003 1828).
-Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003
-(RU 2003 1828).
-Introdotto dal n. I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996 (RU 1996 295).
-Introdotto dal n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
-Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-
-O sull’assicurazione contro la disoccupazione
-
-837.02
-
-Art. 81c205
-Art. 81d206
+Art. 81c207
+Art. 81d208
 
 Sussidi del servizio competente agli organizzatori di provvedimenti
 inerenti al mercato del lavoro
@@ -2891,7 +2882,27 @@ destinatari.
 indica anche il servizio competente, l’organizzatore del provvedimento, i diritti e i
 doveri delle parti, gli obiettivi e gli indicatori, le modalità di disdetta o di modifica
 della convenzione nonché la procedura da seguire in caso di controversie.
-Art. 81e207
+
+204
+205
+206
+207
+
+Introdotto dal n. I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996 (RU 1996 295).
+Introdotto dal n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
+Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+Introdotto dal n. I dell’O del 28 mag. 2003 (RU 2003 1828). Abrogato dal n. I dell’O
+dell’11 mar. 2011, con effetto dal 1° apr. 2011 (RU 2011 1179).
+208 Introdotto dal n. I dell’O del 28 mag. 2003 (RU 2003 1828). Nuovo testo giusta il n. I
+dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
+
+42
+
+O sull’assicurazione contro la disoccupazione
+
+Art. 81e209
+
+837.02
 
 Competenza e procedura
 (art. 59c LADI)
@@ -2918,25 +2929,11 @@ essere presentate direttamente all’ufficio di compensazione entro lo stesso te
 decidere in merito alle domande di sussidio per provvedimenti collettivi inerenti al
 mercato del lavoro le cui spese di progetto computabili sono inferiori a 5 milioni di
 franchi.
-205
-
-Introdotto dal n. I dell’O del 28 mag. 2003 (RU 2003 1828). Abrogato dal n. I dell’O
-dell’11 mar. 2011, con effetto dal 1° apr. 2011 (RU 2011 1179).
-206 Introdotto dal n. I dell’O del 28 mag. 2003 (RU 2003 1828). Nuovo testo giusta il n. I
-dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
-207 Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-
-43
-
-837.02
-
-Assicurazione contro la disoccupazione
-
 5 Alla fine del terzo trimestre al più tardi, il Cantone riferisce all’ufficio di compen-
 
 sazione sulle decisioni prese e sulla prassi per l’anno in corso. L’ufficio di compensazione riferisce secondo le medesime modalità alla Commissione di sorveglianza in
 merito alle proprie decisioni e a quelle dei servizi cantonali.
-Art. 82208
+Art. 82210
 
 Partecipazione a provvedimenti dopo la conclusione del termine
 quadro per la riscossione della prestazione
@@ -2947,20 +2944,35 @@ cui all’articolo 59d capoverso 1 LADI per due anni.
 Art. 83
 
 Considerazione delle capacità e delle attitudini dell’assicurato
-(art. 60 LADI)209
+(art. 60 LADI)211
 
 Il servizio cantonale, se ordina a un assicurato la frequentazione di un corso, deve
 tenere adeguatamente conto, in più della situazione del mercato del lavoro, anche
+209
+210
+
+Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011
+(RU 2011 1179).
+211 Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003
+(RU 2003 1828).
+
+43
+
+837.02
+
+Assicurazione contro la disoccupazione
+
 delle sue capacità ed attitudini. D’intesa con l’assicurato, esso può, se necessario,
 incaricare l’orientamento professionale pubblico di chiarire il caso.
-Art. 84210
+Art. 84212
 
 Controllo dei provvedimenti inerenti al mercato del lavoro
-(art. 59–71d, 75a, 75b, 83 cpv. 1 e 110 LADI)211
+(art. 59–71d, 75a, 75b, 83 cpv. 1 e 110 LADI)213
 
 L’ufficio di compensazione può controllare i provvedimenti inerenti al mercato del
 lavoro previsti dalla LADI.
-Art. 85212
+Art. 85214
 
 Rimborso delle spese di partecipazione a provvedimenti di
 formazione e di occupazione
@@ -2975,30 +2987,6 @@ della durata del provvedimento, un importo corrispondente al costo dei biglietti
 degli abbonamenti di seconda classe per i mezzi di trasporto pubblici all’interno del
 Paese. Eccezionalmente, l’assicurato riceve l’equivalente delle spese comprovate
 cagionate dall’utilizzazione di un mezzo di trasporto privato, se non è disponibile un
-
-208
-209
-210
-211
-212
-
-44
-
-Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011
-(RU 2011 1179).
-Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003
-(RU 2003 1828).
-Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003
-(RU 2003 1828).
-Nuovo testo giusta il n. I dell’O del 19 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4861).
-Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011
-(RU 2011 1179).
-
-O sull’assicurazione contro la disoccupazione
-
-837.02
-
 mezzo di trasporto pubblico oppure se l’utilizzazione di questo non può essere
 ragionevolmente pretesa. Il servizio cantonale stabilisce il contributo spettante
 all’assicurato per le spese di vitto e alloggio nel luogo in cui si svolge il provvedimento di formazione o di occupazione.
@@ -3016,20 +3004,41 @@ c.
 
 le spese massime computabili per i diversi tipi di provvedimento.
 
-Art. 85a213
+Art. 85a215
 
 Spese di esecuzione del provvedimento
-(art. 59cbis cpv. 2 LADI)214
+(art. 59cbis cpv. 2 LADI)216
 
 L’organizzatore del provvedimento non può riscuotere dai partecipanti quote d’iscrizione o contributi per il materiale didattico.
+
+212
+213
+214
+215
+216
+
+44
+
+Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003
+(RU 2003 1828).
+Nuovo testo giusta il n. I dell’O del 19 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4861).
+Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011
+(RU 2011 1179).
+Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011
+(RU 2011 1179).
+
+O sull’assicurazione contro la disoccupazione
+
 Art. 86
 
+837.02
+
 Rimborso e anticipazioni
-(art. 59cbis cpv. 3 LADI) 215
+(art. 59cbis cpv. 3 LADI) 217
 
-1 La cassa rimborsa l’assicurato, di regola, con il pagamento delle indennità giorna-
-
-liere, se egli comprova le spese entro la fine del periodo di controllo (art. 18 cpv. 2
+1 La cassa rimborsa l’assicurato, di regola, con il pagamento delle indennità giornaliere, se egli comprova le spese entro la fine del periodo di controllo (art. 18 cpv. 2
 LADI). I partecipanti a un corso, che non riscuotono indennità giornaliere, presentano i loro documenti alla cassa entro la fine di ogni mese. Le fatture concernenti le
 quote d’iscrizione e gli acquisti importanti di materiale didattico possono essere consegnate alla cassa per il pagamento diretto.
 2 Il rimborso non è eseguito qualora l’assicurato non l’abbia fatto valere il più tardi
@@ -3038,7 +3047,7 @@ tre mesi dopo la fine del mese durante il quale le spese sono state operate. Gli
 3 La cassa può versare un’anticipazione per le spese di viaggio, di vitto ed alloggio,
 
 se altrimenti l’assicurato cadrebbe nel bisogno.
-Art. 87216
+Art. 87218
 
 Attestazione dell’organizzatore del provvedimento di formazione o
 di occupazione
@@ -3046,33 +3055,16 @@ di occupazione
 
 L’organizzatore del provvedimento di formazione o di occupazione fornisce all’assicurato, al più tardi il terzo giorno lavorativo del mese seguente, un’attestazione a
 destinazione della cassa di disoccupazione, che riporta il numero dei giorni durante i
-
-213
-214
-
-Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011
-(RU 2011 1179).
-215 Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011
-(RU 2011 1179).
-216 Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011
-(RU 2011 1179).
-
-45
-
-837.02
-
-Assicurazione contro la disoccupazione
-
 quali l’assicurato ha effettivamente partecipato al provvedimento nonché le eventuali assenze.
-Art. 88217
+Art. 88219
 
 Spese computabili per l’organizzazione di provvedimenti di
 formazione
-(art. 59cbis cpv. 2 LADI)218
+(art. 59cbis cpv. 2 LADI)220
 
-1 Sono considerate spese computabili per l’organizzazione di provvedimenti di formazione:
+1 Sono considerate spese computabili per l’organizzazione di provvedimenti di for-
 
+mazione:
 a.
 
 la rimunerazione dei responsabili del provvedimento di formazione e del
@@ -3090,6 +3082,23 @@ d.
 
 le spese necessarie di vitto e alloggio;
 
+217
+
+Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011
+(RU 2011 1179).
+218 Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011
+(RU 2011 1179).
+219 Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003
+(RU 2003 1828).
+220 Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011
+(RU 2011 1179).
+
+45
+
+837.02
+
+Assicurazione contro la disoccupazione
+
 e.
 
 le spese di trasporto del materiale e delle attrezzature necessarie nonché le
@@ -3104,11 +3113,11 @@ le spese necessarie per la progettazione, per il capitale investito e per i loca
 materiale didattico e dell’altro materiale acquistato mediante i sussidi dell’assicurazione contro la disoccupazione. Tale materiale può essere alienato soltanto con il
 consenso dell’ufficio di compensazione. Sul relativo ricavo dev’essere rimborsata, al
 fondo di compensazione, una quota corrispondente al sussidio.
-Art. 89219
+Art. 89221
 Art. 90
 
 Assegni per il periodo di introduzione
-(art. 65 e 66 LADI)220
+(art. 65 e 66 LADI)222
 
 1 Un assicurato è considerato difficilmente collocabile se, tenuto conto della situa-
 
@@ -3118,40 +3127,49 @@ a.
 
 è in età avanzata;
 
-b.221 è impedito fisicamente, psichicamente o mentalmente;
+b.223 è impedito fisicamente, psichicamente o mentalmente;
+c.224 ha requisiti professionali insufficienti;
+d.225 ha già riscosso 150 indennità giornaliere;
+e.226 dispone di scarsa esperienza professionale in un periodo di elevata disoccupazione secondo l’articolo 6 capoverso 1ter.227
+1bis Gli assegni per il periodo di introduzione possono essere versati per un periodo
 
-217
-218
-219
-220
+di 12 mesi al massimo se, in base alla situazione personale dell’assicurato, si deve
+dedurre che lo scopo dell’introduzione al lavoro non possa essere raggiunto in sei
+mesi.228
+2 L’articolo 81e capoverso 1 si applica per analogia al termine di presentazione della
+domanda di assegni per il periodo di introduzione.229
+
 221
+222
+223
+224
+225
+226
+227
+228
+229
 
 46
 
-Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003
-(RU 2003 1828).
-Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011
-(RU 2011 1179).
 Abrogato dal n. I dell’O del 28 mag. 2003, con effetto dal 1° lug. 2003 (RU 2003 1828).
 Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003
 (RU 2003 1828).
 Nuovo testo giusta il n. I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996
 (RU 1996 295).
+Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011
+(RU 2011 1179).
+Introdotta dal n. I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996 (RU 1996 295).
+Introdotta dal n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
+Nuovo testo giusta il n. I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996
+(RU 1996 295).
+Introdotto dal n. I dell’O del 28 ago. 1991, in vigore dal 1° gen. 1992 (RU 1991 2132).
+Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003
+(RU 2003 1828).
 
 O sull’assicurazione contro la disoccupazione
 
 837.02
 
-c.222 ha requisiti professionali insufficienti;
-d.223 ha già riscosso 150 indennità giornaliere;
-e.224 dispone di scarsa esperienza professionale in un periodo di elevata disoccupazione secondo l’articolo 6 capoverso 1ter.225
-1bis Gli assegni per il periodo di introduzione possono essere versati per un periodo
-
-di 12 mesi al massimo se, in base alla situazione personale dell’assicurato, si deve
-dedurre che lo scopo dell’introduzione al lavoro non possa essere raggiunto in sei
-mesi.226
-2 L’articolo 81e capoverso 1 si applica per analogia al termine di presentazione della
-domanda di assegni per il periodo di introduzione.227
 3 Il servizio cantonale esamina presso il datore di lavoro se sono adempiuti i presup-
 
 posti della concessione dell’assegno per il periodo di introduzione. Può esigere che
@@ -3162,10 +3180,10 @@ scritto.
 versa con il salario convenuto all’assicurato.
 5 L’ufficio di compensazione può emanare direttive per il calcolo degli assegni.
 
-Art. 90a228
+Art. 90a230
 
 Assegni per la formazione
-(art. 65a e 66c LADI)229
+(art. 65a e 66c LADI)231
 
 1 Sono scuole professionali superiori le scuole tecniche superiori (STS), le scuole
 
@@ -3175,47 +3193,14 @@ di formazione riconosciuti come scuole professionali superiori svizzere o estere
 2 Se per la formazione auspicata è rilasciato un attestato federale di capacità (AFC),
 
 il contratto di formazione è concluso, conformemente alla legge federale del 19
-aprile 1978230 sulla formazione professionale, in forma di contratto di tirocinio. In
-222
-223
-224
-225
-226
-227
-228
-229
-230
-
-Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011
-(RU 2011 1179).
-Introdotta dal n. I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996 (RU 1996 295).
-Introdotta dal n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
-Nuovo testo giusta il n. I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996
-(RU 1996 295).
-Introdotto dal n. I dell’O del 28 ago. 1991, in vigore dal 1° gen. 1992 (RU 1991 2132).
-Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003
-(RU 2003 1828).
-Introdotto dal n. I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996 (RU 1996 295).
-Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003
-(RU 2003 1828).
-[RU 1979 1687, 1985 660 n. I 21, 1987 600 art. 17 n. 3, 1991 857 all. n. 4,1992 288
-all. n. 17 2521 art. 55 n. 1, 1996 2588 art. 25 cpv. 2 e all. n. 1, 1998 1822 art. 2,
-1999 2374 n. I 2, 2003 187 all. n. II 2. RU 2003 4557 all. n. I 1]. Vedi ora la LF
-del 13 dic. 2002, in vigore dal 1° gen. 2004 (RS 412.10).
-
-47
-
-837.02
-
-Assicurazione contro la disoccupazione
-
+aprile 1978232 sulla formazione professionale, in forma di contratto di tirocinio. In
 caso di rilascio di un attestato cantonale, il contratto di formazione è concluso nella
-forma prevista dal diritto cantonale applicabile in materia.231
+forma prevista dal diritto cantonale applicabile in materia.233
 3 Il salario è calcolato in base al salario dell’ultimo anno della formazione professio-
 
 nale di base secondo l’uso locale nel ramo economico interessato. Se l’assicurato
 non ha esperienza nella professione in questione o in una professione affine, il
-salario è calcolato in base al salario del corrispondente anno di formazione professionale di base secondo l’uso locale nel ramo economico interessato.232
+salario è calcolato in base al salario del corrispondente anno di formazione professionale di base secondo l’uso locale nel ramo economico interessato.234
 4 L’importo massimo conformemente all’articolo 66c capoverso 2 LADI ammonta a
 
 3500 franchi mensili. Le borse di studio assegnate sono computate nell’importo
@@ -3226,10 +3211,31 @@ di mantenimento.
 memente all’articolo 9 capoversi 1 e 2 LADI. Con l’inizio della formazione, detto
 termine è prolungato fino alla conclusione della formazione per la quale è stato
 accordato l’assegno. Il termine quadro prolungato è soppresso il giorno in cui
+230
+231
+
+Introdotto dal n. I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996 (RU 1996 295).
+Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003
+(RU 2003 1828).
+232 [RU 1979 1687, 1985 660 n. I 21, 1987 600 art. 17 n. 3, 1991 857 all. n. 4,1992 288
+all. n. 17 2521 art. 55 n. 1, 1996 2588 art. 25 cpv. 2 e all. n. 1, 1998 1822 art. 2,
+1999 2374 n. I 2, 2003 187 all. n. II 2. RU 2003 4557 all. n. I 1]. Vedi ora la LF
+del 13 dic. 2002, in vigore dal 1° gen. 2004 (RS 412.10).
+233 Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003
+(RU 2003 1828).
+234 Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011
+(RU 2011 1179).
+
+47
+
+837.02
+
+Assicurazione contro la disoccupazione
+
 l’assicurato interrompe o conclude la formazione. Se adempie i presupposti di cui
 all’articolo 8 LADI, il giorno successivo l’assicurato può aprire un nuovo termine
-quadro per la riscossione della prestazione.233
-6 ...234
+quadro per la riscossione della prestazione.235
+6 ...236
 7 Le domande di assegni per la formazione devono essere presentate al servizio can-
 
 tonale otto settimane prima dell’inizio della misura.
@@ -3238,21 +3244,12 @@ tonale otto settimane prima dell’inizio della misura.
 timane dopo la consegna della domanda.
 
 Sezione 2: Occupazione fuori della regione di domicilio
-Art. 91235
+Art. 91237
 
 Regione di domicilio
 (art. 68 cpv. 1 lett. a LADI)
 
 Il luogo di lavoro si trova nella regione di domicilio dell’assicurato qualora:
-
-231
-232
-233
-234
-235
-
-48
-
 a.
 
 esista tra il luogo di lavoro e il luogo di domicilio un collegamento mediante
@@ -3263,21 +3260,7 @@ b.
 l’assicurato può raggiungerlo dal luogo di domicilio in un’ora, mediante un
 veicolo privato di cui può disporre.
 
-Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003
-(RU 2003 1828).
-Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011
-(RU 2011 1179).
-Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011
-(RU 2011 1179).
-Abrogato dal n. I dell’O del 28 mag. 2003, con effetto dal 1° lug. 2003 (RU 2003 1828).
-Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011
-(RU 2011 1179).
-
-O sull’assicurazione contro la disoccupazione
-
 Art. 92
-
-837.02
 
 Sussidio per le spese di pendolare
 (art. 69 LADI)
@@ -3287,8 +3270,8 @@ lett. b).
 Art. 93
 
 Sussidio per le spese di soggiornante settimanale
-
 (art. 70 LADI)
+
 1 L’indennità globale per l’alloggio e il vitto esterni del soggiornante settimanale è
 
 calcolata secondo le tariffe stabilite dal DEFR per i partecipanti ai corsi (art. 85 cpv.
@@ -3297,7 +3280,22 @@ calcolata secondo le tariffe stabilite dal DEFR per i partecipanti ai corsi (art
 
 borso delle spese di viaggio nel caso di frequentazione di corsi (art. 85 cpv. 2 e 3
 lett. b).
-Art. 94236
+
+235
+
+Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011
+(RU 2011 1179).
+236 Abrogato dal n. I dell’O del 28 mag. 2003, con effetto dal 1° lug. 2003 (RU 2003 1828).
+237 Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011
+(RU 2011 1179).
+
+48
+
+O sull’assicurazione contro la disoccupazione
+
+Art. 94238
+
+837.02
 
 Perdite finanziarie rispetto all’ultima attività
 (art. 68 cpv. 3 LADI)
@@ -3317,10 +3315,10 @@ delle spese corrispondenti prima della disoccupazione.
 Art. 95
 
 Versamento delle prestazioni e anticipazioni
-(art. 19 LPGA, 59c cpv. 1 e 68 LADI)237
+(art. 19 LPGA, 59c cpv. 1 e 68 LADI)239
 
 1 L’articolo 81e capoverso 1 si applica per analogia al termine di presentazione della
-domanda di sussidio per le spese di pendolare o di sussidio per le spese di soggiornante settimanale.238
+domanda di sussidio per le spese di pendolare o di sussidio per le spese di soggiornante settimanale.240
 2 L’assicurato deve indicare al servizio cantonale, con la domanda di un sussidio per
 
 le spese di pendolare o di un sussidio per le spese di soggiornante settimanale, la
@@ -3328,27 +3326,12 @@ cassa che ha scelto. Può cambiare cassa soltanto se ha adempiuto una delle cond
 3 Il servizio cantonale comunica la sua decisione all’assicurato e alla cassa.
 4 I sussidi per le spese di pendolare ed i sussidi per le spese di soggiornante settimanale sono pagati mensilmente dopo che l’assicurato abbia consegnato alla cassa i
 necessari documenti giustificativi. La cassa può versare un’anticipazione pari al
-236
-
-Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011
-(RU 2011 1179).
-237 Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003
-(RU 2003 1828).
-238 Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003
-(RU 2003 1828).
-
-49
-
-837.02
-
-Assicurazione contro la disoccupazione
-
 massimo ai due terzi del sussidio mensile presunto, se altrimenti l’assicurato cadrebbe nel bisogno.
 5 Le prestazioni non sono pagate se l’assicurato non fa valere il suo diritto il più tardi
 
 tre mesi dopo la fine del mese nel corso del quale le spese sono state cagionate. I
 sussidi non recapitabili si prescrivono in tre anni.
-Art. 95a239
+Art. 95a241
 
 Fase di progettazione
 (art. 71a cpv. 1 LADI)
@@ -3356,10 +3339,28 @@ Fase di progettazione
 Per fase di progettazione si intende il lasso di tempo necessario all’assicurato per
 pianificare e preparare un’attività lucrativa indipendente. Detta fase di progettazione
 inizia con l’autorizzazione della domanda e termina dopo la riscossione delle indennità giornaliere accordate in virtù dell’articolo 95b.
-Art. 95b240
 
-Domanda di indennità giornaliere241
-(art. 71b cpv. 1 LADI)242
+238
+
+Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011
+(RU 2011 1179).
+239 Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003
+(RU 2003 1828).
+240 Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003
+(RU 2003 1828).
+241 Introdotto dal n. I dell’O dell’11 dic. 1995 (RU 1996 295). Nuovo testo giusta il n. I
+dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+
+49
+
+837.02
+
+Assicurazione contro la disoccupazione
+
+Art. 95b242
+
+Domanda di indennità giornaliere243
+(art. 71b cpv. 1 LADI)244
 
 1 La domanda deve contenere almeno:
 
@@ -3381,35 +3382,10 @@ indicazioni concernenti il progetto schematico, segnatamente:
 2 Il servizio cantonale esamina le condizioni che danno diritto alle prestazioni e sottopone la domanda ad un esame formale e materiale sommario.
 3 Esso decide in merito al versamento di indennità giornaliere entro quattro setti-
 
-mane dal ricevimento della domanda e ne stabilisce il numero.243
-4 Le indennità giornaliere sono versate solo una volta per termine quadro.244
+mane dal ricevimento della domanda e ne stabilisce il numero.245
+4 Le indennità giornaliere sono versate solo una volta per termine quadro.246
 
-239
-240
-241
-242
-243
-244
-
-50
-
-Introdotto dal n. I dell’O dell’11 dic. 1995 (RU 1996 295). Nuovo testo giusta il n. I
-dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-Introdotto dal n. I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996 (RU 1996 295).
-Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003
-(RU 2003 1828).
-Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003
-(RU 2003 1828).
-Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003
-(RU 2003 1828).
-Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003
-(RU 2003 1828).
-
-O sull’assicurazione contro la disoccupazione
-
-Art. 95c245
-
-837.02
+Art. 95c247
 
 Domanda di presa a carico del rischio di perdita senza indennità
 giornaliere
@@ -3426,15 +3402,40 @@ prestazioni conformemente all’articolo 71b capoverso 1 lettere a–c LADI e le
 consegna della domanda. Se i requisiti sono adempiuti, il servizio cantonale inoltra
 la domanda con una copia della corrispondente decisione all’organizzazione di
 fideiussione competente, per esame materiale.
+242
+243
+244
+245
+246
+247
+
+50
+
+Introdotto dal n. I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996 (RU 1996 295).
+Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003
+(RU 2003 1828).
+Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003
+(RU 2003 1828).
+Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003
+(RU 2003 1828).
+Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003
+(RU 2003 1828).
+Introdotto dal n. I dell’O dell’11 dic. 1995 (RU 1996 295). Nuovo testo giusta il n. I
+dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011(RU 2011 1179).
+
+O sull’assicurazione contro la disoccupazione
+
+837.02
+
 3 L’organizzazione di fideiussione competente decide entro quattro settimane dalla
 consegna della domanda e invia una copia della sua decisione al servizio cantonale.
-4 Se è concessa una fideiussione in virtù della legge federale del 6 ottobre 2006246
+4 Se è concessa una fideiussione in virtù della legge federale del 6 ottobre 2006248
 sugli aiuti finanziari alle organizzazioni che concedono fideiussioni alle piccole e
 medie imprese, il fondo di compensazione prende ulteriormente a carico il 20 per
 cento dei rischi di perdita a beneficio dell’organizzazione di fideiussione. Il servizio
 cantonale emana una decisione concernente l’importo garantito dal fondo di compensazione.
 
-Art. 95d247
+Art. 95d249
 
 Domanda di presa a carico del rischio di perdita con indennità
 giornaliere
@@ -3451,30 +3452,13 @@ esame formale. In seguito decide in merito al versamento di indennità giornalie
 ne stabilisce il numero. Se la domanda è accettata, indirizza l’assicurato all’organizzazione di fideiussione competente e invia alla stessa una copia della decisione
 corrispondente. Il servizio cantonale avverte l’assicurato che, sulla base del suo
 progetto schematico, deve realizzare un progetto elaborato che sarà sottoposto
-all’organizzazione di fideiussione.248
-
-245
-
-Introdotto dal n. I dell’O dell’11 dic. 1995 (RU 1996 295). Nuovo testo giusta il n. I
-dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011(RU 2011 1179).
-246 RS 951.25
-247 Introdotto dal n. I dell’O dell’11 dic. 1995 (RU 1996 295). Nuovo testo giusta il n. I
-dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-248 Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011
-(RU 2011 1179).
-
-51
-
-837.02
-
-Assicurazione contro la disoccupazione
-
+all’organizzazione di fideiussione.250
 3 L’assicurato deve sottoporre il progetto elaborato all’organizzazione di fideius-
 
-sione competente, per esame materiale, entro le prime 35 settimane di disoccupazione controllata.249
+sione competente, per esame materiale, entro le prime 35 settimane di disoccupazione controllata.251
 4 Il seguito della procedura è disciplinato dall’articolo 95c capoversi 3 e 4.
 
-Art. 95e250
+Art. 95e252
 
 Fine della fase di progettazione e termine quadro
 (art. 71d LADI)
@@ -3482,37 +3466,47 @@ Fine della fase di progettazione e termine quadro
 1 La realizzazione o la non realizzazione del progetto è comunicata per scritto al ser-
 
 vizio cantonale.
-2 ...251
+2 ...253
 3 Il termine quadro prolungato secondo l’articolo 71d capoverso 2 LADI è sostituito
 
 da un nuovo termine quadro per la riscossione della prestazione dal momento in cui
-l’assicurato che ha esaurito il suo diritto all’indennità adempie i presupposti per
-l’apertura del medesimo.252
-
-Sezione 3: Altri provvedimenti
-Art. 96253
-Art. 96a254
-Art. 97255
-
-Spese computabili per l’esecuzione di provvedimenti di occupazione
-(art. 59cbis cpv. 2 LADI)256
-
-1 Sono considerate spese computabili per l’esecuzione di provvedimenti di occupa-
-
-zione:
-
+248
 249
 250
 251
 252
 253
-254
 
-255
-256
+RS 951.25
+Introdotto dal n. I dell’O dell’11 dic. 1995 (RU 1996 295). Nuovo testo giusta il n. I
+dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011
+(RU 2011 1179).
+Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011
+(RU 2011 1179).
+Introdotto dal n. I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996 (RU 1996 295).
+Abrogato dal n. I dell’O dell’11 mar. 2011, con effetto dal 1° apr. 2011 (RU 2011 1179).
 
-52
+51
 
+837.02
+
+Assicurazione contro la disoccupazione
+
+l’assicurato che ha esaurito il suo diritto all’indennità adempie i presupposti per
+l’apertura del medesimo.254
+
+Sezione 3: Altri provvedimenti
+Art. 96255
+Art. 96a256
+Art. 97257
+
+Spese computabili per l’esecuzione di provvedimenti di occupazione
+(art. 59cbis cpv. 2 LADI)258
+
+1 Sono considerate spese computabili per l’esecuzione di provvedimenti di occupa-
+
+zione:
 a.
 
 la rimunerazione degli organizzatori e dei responsabili della direzione;
@@ -3520,25 +3514,6 @@ la rimunerazione degli organizzatori e dei responsabili della direzione;
 b.
 
 le spese d’acquisto delle attrezzature, del materiale didattico e degli altri materiali necessari;
-
-Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011
-(RU 2011 1179).
-Introdotto dal n. I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996 (RU 1996 295).
-Abrogato dal n. I dell’O dell’11 mar. 2011, con effetto dal 1° apr. 2011 (RU 2011 1179).
-Introdotto dal n. I dell’O del 28 mag. 2003 (RU 2003 1828). Nuovo testo giusta il n. I
-dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
-Abrogato dal n. I dell’O dell’11 mar. 2011, con effetto dal 1° apr. 2011 (RU 2011 1179).
-Introdotto dal n. I 6 dell’O dell’11 ago. 1999 sul programma di stabilizzazione 1998
-(RU 1999 2387). Abrogato dal n. I dell’O dell’11 mar. 2011, con effetto dal 1° apr. 2011
-(RU 2011 1179).
-Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003
-(RU 2003 1828).
-Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011
-(RU 2011 1179).
-
-O sull’assicurazione contro la disoccupazione
-
-837.02
 
 c.
 
@@ -3568,12 +3543,37 @@ di compensazione. Quest’ultimo può esigere un conteggio periodico.
 
 attrezzature e del materiale acquistato mediante i sussidi dell’assicurazione contro la
 disoccupazione. Tali acquisti possono essere alienati soltanto con il consenso
+
+254
+255
+256
+
+257
+258
+
+52
+
+Introdotto dal n. I dell’O del 28 mag. 2003 (RU 2003 1828). Nuovo testo giusta il n. I
+dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
+Abrogato dal n. I dell’O dell’11 mar. 2011, con effetto dal 1° apr. 2011 (RU 2011 1179).
+Introdotto dal n. I 6 dell’O dell’11 ago. 1999 sul programma di stabilizzazione 1998
+(RU 1999 2387). Abrogato dal n. I dell’O dell’11 mar. 2011, con effetto dal 1° apr. 2011
+(RU 2011 1179).
+Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003
+(RU 2003 1828).
+Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011
+(RU 2011 1179).
+
+O sull’assicurazione contro la disoccupazione
+
+837.02
+
 dell’ufficio di compensazione. Sul relativo ricavo dev’essere rimborsata, al fondo di
 compensazione, una quota corrispondente al sussidio.
 5 L’assegnazione di sussidi per provvedimenti inerenti al mercato del lavoro può
 essere vincolata a oneri.
 
-Art. 97a257
+Art. 97a259
 
 Partecipazione finanziaria del datore di lavoro ai periodi di pratica
 professionale
@@ -3584,28 +3584,14 @@ il periodo di pratica professionale o del contributo mensile di cui all’artico
 al minimo 500 franchi al mese. In caso di lavoro a tempo parziale, l’importo minimo
 è ridotto proporzionalmente. Il servizio cantonale può fissare una percentuale più
 elevata. La cassa di disoccupazione dell’assicurato effettua un conteggio a destinazione del datore di lavoro alla fine del provvedimento.
-Art. 97b258
+Art. 97b260
 
 Semestri di motivazione
 (art. 59cbis cpv. 2, 59d, 64a cpv. 1 lett. c e 5 LADI)
 
 Le persone che partecipano a un semestre di motivazione durante il periodo di attesa
 hanno diritto a un contributo mensile netto pari in media a 450 franchi.
-
-257
-
-Introdotto dal n. I dell’O dell’11 dic. 1995 (RU 1996 295). Nuovo testo giusta il n. I
-dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
-258 Introdotto dal n. I dell’O dell’11 dic. 1995 (RU 1996 295). Nuovo testo giusta il n. I
-dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
-
-53
-
-837.02
-
-Assicurazione contro la disoccupazione
-
-Art. 98259
+Art. 98261
 
 Periodo di pratica professionale
 (art. 64a cpv. 1 lett. b LADI)
@@ -3613,7 +3599,7 @@ Periodo di pratica professionale
 Gli assicurati di cui all’articolo 6 capoverso 1ter che partecipano a un periodo di
 pratica professionale hanno diritto a un contributo corrispondente all’indennità
 giornaliera minima di cui all’articolo 81b durante il periodo di attesa.
-Art. 98a260
+Art. 98a262
 
 Provvedimenti a favore di persone minacciate da disoccupazione
 (art. 59 cpv. 1 LADI)
@@ -3624,13 +3610,31 @@ Tale domanda vale per tutte le persone minacciate da disoccupazione all’intern
 dell’azienda. Entro due settimane dalla consegna, il servizio cantonale inoltra la
 domanda, con il suo parere, all’ufficio di compensazione. Quest’ultimo decide entro
 il termine di una settimana. È fatto salvo l’articolo 59c capoverso 4 LADI.
-Art. 98b261
-Art. 99262
-Art. 99a263
+
+259
+
+Introdotto dal n. I dell’O dell’11 dic. 1995 (RU 1996 295). Nuovo testo giusta il n. I
+dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
+260 Introdotto dal n. I dell’O dell’11 dic. 1995 (RU 1996 295). Nuovo testo giusta il n. I
+dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
+261 Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011
+(RU 2011 1179).
+262 Introdotto dal n. I dell’O del 28 ago. 1991 (RU 1991 2132). Nuovo testo giusta il n. I
+dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+
+53
+
+837.02
+
+Assicurazione contro la disoccupazione
+
+Art. 98b263
+Art. 99264
+Art. 99a265
 Art. 100
 
 Sussidi per il promovimento della ricerca sul mercato del lavoro
-(art. 73 LADI)264
+(art. 73 LADI)266
 
 1 Sono di regola considerate spese computabili:
 
@@ -3650,21 +3654,31 @@ le spese per l’acquisto delle attrezzature e dei materiali necessari.
 2 La commissione di sorveglianza stabilisce, nella sua decisione, l’aliquota di sussi-
 
 dio applicabile, tra il 20 e il 50 per cento delle spese computabili. Al riguardo tiene
+conto delle altre fonti di finanziamento e dell’importanza del progetto per l’assicurazione-disoccupazione.
+3 L’assegnazione di sussidi può essere vincolata a oneri.
+4 Le domande di sussidio devono di regola essere presentate all’ufficio di compen-
 
-259
-260
-261
+sazione almeno tre mesi prima dell’inizio dell’esecuzione del programma.267
+5 Il beneficiario dei sussidi presenta un rapporto sui risultati della ricerca all’ufficio
+di compensazione, a destinazione della Commissione di sorveglianza.268
 
-262
+Art. 101 a 102269
+Art. 102a a 102b270
+Art. 102c271
+
 263
+
 264
+265
+266
+267
+268
+269
+270
+271
 
 54
 
-Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011
-(RU 2011 1179).
-Introdotto dal n. I dell’O del 28 ago. 1991 (RU 1991 2132). Nuovo testo giusta il n. I
-dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
 Introdotto dal n. I dell’O del 6 nov. 1996 (RU 1996 3071). Abrogato dall’art. 13 dell’O
 del 19 nov. 2003 sul finanziamento dell’assicurazione contro la disoccupazione, con
 effetto dal 1° lug. 2003 (RU 2003 4863).
@@ -3673,22 +3687,17 @@ Introdotto dal n. I dell’O del 6 nov. 1996 (RU 1996 3071). Abrogato dal n. I d
 27 nov. 2000, con effetto dal 1° gen. 2001 (RU 2000 3097).
 Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003
 (RU 2003 1828).
+Introdotto dal n. I dell’O del 25 apr. 1985, in vigore dal 1° lug. 1985 (RU 1985 648).
+Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+Abrogati dal n. I dell’O del 28 mag. 2003, con effetto dal 1° lug. 2003 (RU 2003 1828).
+Introdotti dal n. I dell’O dell’11 dic. 1995 (RU 1996 295). Abrogati dal n. I dell’O del
+28 mag. 2003, con effetto dal 1° lug. 2003 (RU 2003 1828).
+Introdotto dal n. I dell’O dell’29 giu. 2005 (RU 2005 3591). Abrogato dal n. I dell’O
+dell’11 mar. 2011, con effetto dal 1° apr. 2011 (RU 2011 1179).
 
 O sull’assicurazione contro la disoccupazione
 
 837.02
-
-conto delle altre fonti di finanziamento e dell’importanza del progetto per l’assicurazione-disoccupazione.
-3 L’assegnazione di sussidi può essere vincolata a oneri.
-4 Le domande di sussidio devono di regola essere presentate all’ufficio di compen-
-
-sazione almeno tre mesi prima dell’inizio dell’esecuzione del programma.265
-5 Il beneficiario dei sussidi presenta un rapporto sui risultati della ricerca all’ufficio
-di compensazione, a destinazione della Commissione di sorveglianza.266
-
-Art. 101 a 102267
-Art. 102a a 102b268
-Art. 102c269
 
 Titolo 3: Organizzazione e finanziamento
 Capitolo 1: Casse di disoccupazione
@@ -3712,36 +3721,16 @@ Amministrazione del capitale d’esercizio
 1 Le casse utilizzano il capitale d’esercizio per i pagamenti correnti. Provvedono per
 
 una liquidità sufficiente e per una sicura conservazione dei valori patrimoniali.
-2 ...270
+2 ...272
 
-265
-266
-267
-268
-
-Introdotto dal n. I dell’O del 25 apr. 1985, in vigore dal 1° lug. 1985 (RU 1985 648).
-Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-Abrogati dal n. I dell’O del 28 mag. 2003, con effetto dal 1° lug. 2003 (RU 2003 1828).
-Introdotti dal n. I dell’O dell’11 dic. 1995 (RU 1996 295). Abrogati dal n. I dell’O del
-28 mag. 2003, con effetto dal 1° lug. 2003 (RU 2003 1828).
-269 Introdotto dal n. I dell’O dell’29 giu. 2005 (RU 2005 3591). Abrogato dal n. I dell’O
-dell’11 mar. 2011, con effetto dal 1° apr. 2011 (RU 2011 1179).
-270 Abrogato dal n. I dell’O dell’11 mar. 2011, con effetto dal 1° apr. 2011 (RU 2011 1179).
-
-55
-
-837.02
-
-Assicurazione contro la disoccupazione
-
-Art. 106271
-Art. 107272
+Art. 106273
+Art. 107274
 
 Conto d’esercizio mensile
 (art. 81 cpv. 1 lett. c LADI)
 
 Alla fine di ogni mese, le casse compilano, conformemente alle istruzioni dell’ufficio di compensazione, un conto d’esercizio comprensivo dei dati statistici necessari. Lo presentano a detto ufficio il più tardi entro il 10 del mese seguente.
-Art. 108273
+Art. 108275
 
 Tenuta e chiusura dei conti
 (art. 81 cpv. 1 lett. e LADI)
@@ -3751,11 +3740,29 @@ Tenuta e chiusura dei conti
 sazione.
 2 L’anno contabile corrisponde all’anno civile. Le casse presentano all’ufficio di com-
 
-pensazione il conto d’esercizio e il bilancio dell’anno contabile entro la fine di gennaio.274
+pensazione il conto d’esercizio e il bilancio dell’anno contabile entro la fine di gennaio.276
+272
+273
+274
+
+Abrogato dal n. I dell’O dell’11 mar. 2011, con effetto dal 1° apr. 2011 (RU 2011 1179).
+Abrogato dal n. I dell’O del 22 nov. 2000, con effetto dal 1° gen. 2001 (RU 2000 2921).
+Nuovo testo giusta il n. I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996
+(RU 1996 295).
+275 Nuovo testo giusta il n. I dell’O del 28 ago. 1991, in vigore dal 1° gen. 1992
+(RU 1991 2132).
+276 Nuovo testo giusta il n. I dell’O del 15 nov. 2000, in vigore dal 1° gen. 2001
+(RU 2000 3097).
+
+55
+
+837.02
+
+Assicurazione contro la disoccupazione
 
 Capitolo 2: Altri organi esecutivi
 Sezione 1: Ufficio di compensazione dell’assicurazione-disoccupazione
-Art. 109275
+Art. 109277
 
 Controllo della gestione degli uffici di esecuzione dell’assicurazione
 contro la disoccupazione
@@ -3776,37 +3783,11 @@ c.
 
 la revisione dei pagamenti e i controlli presso i datori di lavoro (art. 110);
 
-d.276 il controllo del modo in cui i servizi competenti eseguono la legge.
+d.278 il controllo del modo in cui i servizi competenti eseguono la legge.
 2 L’ufficio di compensazione può incaricare un ufficio fiduciario del controllo.
-3 ...277
+3 ...279
 
-271
-272
-273
-274
-275
-276
-277
-
-56
-
-Abrogato dal n. I dell’O del 22 nov. 2000, con effetto dal 1° gen. 2001 (RU 2000 2921).
-Nuovo testo giusta il n. I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996
-(RU 1996 295).
-Nuovo testo giusta il n. I dell’O del 28 ago. 1991, in vigore dal 1° gen. 1992
-(RU 1991 2132).
-Nuovo testo giusta il n. I dell’O del 15 nov. 2000, in vigore dal 1° gen. 2001
-(RU 2000 3097).
-Nuovo testo giusta il n. I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996
-(RU 1996 295).
-Introdotta dal n. I dell’O del 15 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 3097).
-Abrogato dal n. I dell’O del 15 nov. 2000, con effetto dal 1° gen. 2001 (RU 2000 3097).
-
-O sull’assicurazione contro la disoccupazione
-
-Art. 109a278
-
-837.02
+Art. 109a280
 
 Controllo della tenuta dei conti e dell’inventario
 (art. 83 cpv. 1 lett. c LADI)
@@ -3824,57 +3805,54 @@ siffatto ufficio non comporta inconvenienti. Mandante nei confronti dell’uffic
 fiduciario è in ogni caso l’ufficio di compensazione. L’ufficio fiduciario incaricato è
 vincolato alle istruzioni dell’ufficio di compensazione.
 
-Art. 109b279
+Art. 109b281
 
 Controllo delle applicazioni informatiche
 (art. 83 cpv. 1 lett. i e o LADI)
 
 L’ufficio di compensazione e gli uffici fiduciari da esso incaricati controllano periodicamente e per sondaggio le applicazioni informatiche nonché le misure tecniche e
 di sicurezza. Il controllo si estende segnatamente al sistema dei pagamenti della cassa di disoccupazione e alle applicazioni contabili e finanziarie.
+277
+278
+279
+280
+281
+
+56
+
+Nuovo testo giusta il n. I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996
+(RU 1996 295).
+Introdotta dal n. I dell’O del 15 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 3097).
+Abrogato dal n. I dell’O del 15 nov. 2000, con effetto dal 1° gen. 2001 (RU 2000 3097).
+Introdotto dal n. I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996 (RU 1996 295).
+Introdotto dal n. I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996 (RU 1996 295).
+
+O sull’assicurazione contro la disoccupazione
+
 Art. 110
 
-Revisione dei pagamenti e controlli presso i datori di lavoro280
-(art. 28, 46 LPGA, 83 cpv. 1 lett. d e 83a cpv. 3 LADI)281
+837.02
+
+Revisione dei pagamenti e controlli presso i datori di lavoro282
+(art. 28, 46 LPGA, 83 cpv. 1 lett. d e 83a cpv. 3 LADI)283
 
 1 L’ufficio di compensazione verifica ad intervalli regolari, sia in modo approfondito
 
-che per sondaggio, la legittimità dei pagamenti eseguiti dalle casse.282
+che per sondaggio, la legittimità dei pagamenti eseguiti dalle casse.284
 2 Le casse conservano, integralmente e in buon ordine, gli atti sui casi assicurativi.
 
 L’ufficio di compensazione può consultarli in ogni momento.
 3 La revisione delle casse si estende ai fatti accaduti dall’ultima revisione. Se dall’ul-
 
 tima revisione è trascorso meno di un anno, il controllo può concernere tutti i fatti
-degli ultimi 12 mesi. Se un pagamento è stato ottenuto mediante un reato, è determinante il termine della prescrizione penale.283
-
-278
-279
-280
-
-Introdotto dal n. I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996 (RU 1996 295).
-Introdotto dal n. I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996 (RU 1996 295).
-Nuovo testo giusta il n. I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996
-(RU 1996 295).
-281 Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003
-(RU 2003 1828).
-282 Nuovo testo giusta il n. I dell’O del 28 ago. 1991, in vigore dal 1° gen. 1992
-(RU 1991 2132).
-283 Nuovo testo giusta il n. I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996
-(RU 1996 295).
-
-57
-
-837.02
-
-Assicurazione contro la disoccupazione
-
+degli ultimi 12 mesi. Se un pagamento è stato ottenuto mediante un reato, è determinante il termine della prescrizione penale.285
 4 L’ufficio di compensazione e gli uffici fiduciari da esso incaricati controllano per
 
-sondaggio presso i datori di lavoro le indennità pagate per lavoro ridotto e per intemperie.284
+sondaggio presso i datori di lavoro le indennità pagate per lavoro ridotto e per intemperie.286
 Art. 111
 
-Rapporto e decisione di revisione285
-(art. 83 cpv. 1 lett. d, 83a cpv. 3 e 95 cpv. 2 e 3 LADI)286
+Rapporto e decisione di revisione287
+(art. 83 cpv. 1 lett. d, 83a cpv. 3 e 95 cpv. 2 e 3 LADI)288
 
 1 L’ufficio di compensazione annota il risultato della revisione dei pagamenti in un
 
@@ -3882,8 +3860,8 @@ rapporto scritto che comunica alla cassa e al titolare, di regola entro 60 giorn
 2 Esso comunica al datore di lavoro, mediante decisione formale, il risultato del
 
 controllo effettuato presso quest’ultimo. La cassa si occupa della riscossione degli
-eventuali importi da rimborsare basandosi sulla decisione dell’ufficio di compensazione.287
-Art. 111a288
+eventuali importi da rimborsare basandosi sulla decisione dell’ufficio di compensazione.289
+Art. 111a290
 
 Spese supplementari nell’ambito del controllo dei datori di lavoro in
 caso di riscossione indebita di prestazioni
@@ -3893,10 +3871,44 @@ caso di riscossione indebita di prestazioni
 
 in caso di riscossione indebita di prestazioni le spese che superano il costo medio di
 un controllo ordinario del datore di lavoro.
+
+282
+283
+284
+285
+286
+287
+288
+289
+290
+
+Nuovo testo giusta il n. I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996
+(RU 1996 295).
+Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003
+(RU 2003 1828).
+Nuovo testo giusta il n. I dell’O del 28 ago. 1991, in vigore dal 1° gen. 1992
+(RU 1991 2132).
+Nuovo testo giusta il n. I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996
+(RU 1996 295).
+Introdotto dal n. I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996 (RU 1996 295).
+Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003
+(RU 2003 1828).
+Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003
+(RU 2003 1828).
+Introdotto dal n. I dell’O dell’11 dic. 1995 (RU 1996 295). Nuovo testo giusta il n. I
+dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+
+57
+
+837.02
+
+Assicurazione contro la disoccupazione
+
 2 L’ufficio di compensazione fissa le spese computabili nella decisione di restitu-
 
 zione.
-Art. 111b289
+Art. 111b291
 
 Sanzione inflitta al datore di lavoro che riscuote indebitamente
 l’indennità per lavoro ridotto o per intemperie
@@ -3914,29 +3926,6 @@ Obiezioni e completamento degli atti
 
 può sollevare obiezioni contro le contestazioni provvisorie e presentare o completare
 i documenti giustificativi mancanti o incompleti.
-284
-285
-286
-287
-288
-289
-
-58
-
-Introdotto dal n. I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996 (RU 1996 295).
-Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003
-(RU 2003 1828).
-Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003
-(RU 2003 1828).
-Introdotto dal n. I dell’O dell’11 dic. 1995 (RU 1996 295). Nuovo testo giusta il n. I
-dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-
-O sull’assicurazione contro la disoccupazione
-
-837.02
-
 2 L’ufficio di compensazione può prorogare questo termine se la cassa presenta per
 
 scritto, prima della scadenza, una domanda motivata.
@@ -3957,7 +3946,7 @@ zione, e addebita simultaneamente alla cassa gli importi corrispondenti.
 3 Per i pagamenti contestati, di cui la restituzione non può essere chiesta, l’ufficio di
 
 compensazione fa valere verso il titolare le sue eventuali pretese di risarcimento.
-Art. 114290
+Art. 114292
 
 Obbligo di risarcimento dei danni da parte del titolare della cassa o
 del Cantone
@@ -3971,11 +3960,24 @@ cassa o il Cantone responsabile deve risarcire i danni.
 10 000 franchi, salvo se il danno è stato causato intenzionalmente, per inosservanza
 di un’istruzione dell’ufficio di compensazione in relazione a un caso specifico o
 mediante reati.
+291
+292
+
+58
+
+Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+Nuovo testo giusta il n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011 ad eccezione
+del cpv. 2 che entra in vigore il 1° apr. 2011 (RU 2010 5529).
+
+O sull’assicurazione contro la disoccupazione
+
+837.02
+
 3 L’ufficio di compensazione annulla la decisione quando, su ricorso del beneficiario
 di prestazioni, è stato stabilito con decisione passata in giudicato che il versamento
 era legale o non era indubitabilmente errato.
 
-Art. 114a291
+Art. 114a293
 
 Indennità per il rischio di responsabilità ai titolari delle casse e ai
 Cantoni
@@ -3984,23 +3986,10 @@ Cantoni
 Il DEFR determina la base di calcolo dell’indennità per il rischio di responsabilità ai
 titolari delle casse e ai Cantoni applicata dall’ufficio di compensazione, nonché
 l’ammontare della stessa e le modalità del versamento.
-
-290
-
-Nuovo testo giusta il n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011 ad eccezione
-del cpv. 2 che entra in vigore il 1° apr. 2011 (RU 2010 5529).
-291 Introdotto dal n. I dell’O del 15 nov. 2000 (RU 2000 3097). Nuovo testo giusta il n. I
-dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5529).
-
-59
-
-837.02
-Art. 115292
-
-Assicurazione contro la disoccupazione
+Art. 115294
 
 Liberazione dall’obbligo di risarcimento
-(art. 82, 83 cpv. 1 lett. f e 85d LADI)293
+(art. 82, 83 cpv. 1 lett. f e 85d LADI)295
 
 1 L’ufficio
 
@@ -4016,7 +4005,7 @@ zioni dell’ufficio di compensazione, la cassa non ha richiesto al destinatario
 4 L’articolo 114 nonché i capoversi 1 e 2 del presente articolo si applicano per ana-
 
 logia se la cassa reclama di moto proprio il rimborso di un versamento errato.
-Art. 115a294
+Art. 115a296
 Gli articoli 109–115 si applicano per analogia anche ai Cantoni per quanto concerne
 i loro servizi competenti.
 Art. 116
@@ -4030,6 +4019,23 @@ altro ente, partecipa equamente alle spese.
 2 L’ufficio di revisione annota il risultato della revisione dei pagamenti in un rap-
 
 porto scritto che comunica alla cassa, al titolare e all’ufficio di compensazione, di
+
+293
+
+Introdotto dal n. I dell’O del 15 nov. 2000 (RU 2000 3097). Nuovo testo giusta il n. I
+dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5529).
+294 Nuovo testo giusta il n. I dell’O del 15 nov. 2000, in vigore dal 1° gen. 2001
+(RU 2000 3097).
+295 Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003
+(RU 2003 1828).
+296 Introdotto dal n. I dell’O del 15 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 3097).
+
+59
+
+837.02
+
+Assicurazione contro la disoccupazione
+
 regola entro un termine di 60 giorni. La procedura successiva è disciplinata secondo
 gli articoli 113 a 115.
 Art. 117
@@ -4039,27 +4045,12 @@ Assegnazione dei mezzi alle casse
 
 L’ufficio di compensazione, assegnando i mezzi alle casse, tiene conto dello stato
 del capitale d’esercizio e del probabile fabbisogno.
-Art. 117a295
+Art. 117a297
 
 Impiego di personale a carico del fondo di compensazione
 (art. 92 cpv. 3 LADI)
 
 L’ufficio di compensazione decide definitivamente circa l’impegno del proprio personale a carico del fondo di compensazione dell’assicurazione.
-
-292
-
-Nuovo testo giusta il n. I dell’O del 15 nov. 2000, in vigore dal 1° gen. 2001
-(RU 2000 3097).
-293 Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003
-(RU 2003 1828).
-294 Introdotto dal n. I dell’O del 15 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 3097).
-295 Introdotto dal n. I dell’O del 15 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 3097).
-
-60
-
-O sull’assicurazione contro la disoccupazione
-
-837.02
 
 Sezione 2: Fondo di compensazione
 Art. 118
@@ -4092,27 +4083,60 @@ b.
 
 secondo il luogo dell’azienda, riguardo all’indennità per lavoro ridotto;
 
-c.296 secondo il luogo di lavoro, riguardo all’indennità per intemperie in Svizzera;
+c.298 secondo il luogo di lavoro, riguardo all’indennità per intemperie in Svizzera;
 secondo il luogo dell’azienda, se il luogo di lavoro si trova all’estero;
-d.297 secondo il luogo dell’ufficio d’esecuzione e di fallimento competente, riguardo all’indennità per insolvenza. Se il datore di lavoro non sottostà
-all’esecuzione forzata in Svizzera, la competenza è determinata secondo il
-precedente luogo di lavoro dell’assicurato;
-e.298 secondo la sede dell’istituzione richiedente, riguardo ai sussidi per i corsi di
-riqualificazione e di perfezionamento o per i programmi di occupazione
-temporanea;
-f .299 secondo l’articolo 20a, per le persone che dimorano temporaneamente in
-Svizzera per cercarvi lavoro;
-g.300 secondo il luogo di domicilio dell’assicurato, in tutti gli altri casi.
-2 Determinante è il momento in cui è presa la decisione.
 
-296
 297
 298
-299
-300
 
+60
+
+Introdotto dal n. I dell’O del 15 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 3097).
 Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011
 (RU 2011 1179).
+
+O sull’assicurazione contro la disoccupazione
+
+837.02
+
+d.299 secondo il luogo dell’ufficio d’esecuzione e di fallimento competente, riguardo all’indennità per insolvenza. Se il datore di lavoro non sottostà
+all’esecuzione forzata in Svizzera, la competenza è determinata secondo il
+precedente luogo di lavoro dell’assicurato;
+e.300 secondo la sede dell’istituzione richiedente, riguardo ai sussidi per i corsi di
+riqualificazione e di perfezionamento o per i programmi di occupazione
+temporanea;
+f .301 secondo l’articolo 20a, per le persone che dimorano temporaneamente in
+Svizzera per cercarvi lavoro;
+g.302 secondo il luogo di domicilio dell’assicurato, in tutti gli altri casi.
+2 Determinante è il momento in cui è presa la decisione.
+3 Competente a decidere su una domanda di condono è il servizio cantonale del
+Cantone in cui l’assicurato era domiciliato al momento in cui gli è stata notificata la
+decisione di restituzione.303
+4 Un servizio, se ha dubbi riguardo alla sua competenza, si accorda con il servizio
+che potrebbe essere parimenti competente. Se non giungono a un accordo, tali servizi si rivolgono all’ufficio di compensazione; questi designa il servizio competente.304
+
+Art. 119a305
+
+Istituzione e gestione degli uffici regionali di collocamento (URC) e
+dei servizi logistici per l’approntamento di provvedimenti inerenti al
+mercato del lavoro (LPML)306
+(art. 85b, 85c e 85e LADI)307
+
+1 L’ufficio di compensazione emana istruzioni concernenti l’istituzione e l’esercizio
+
+degli URC. Esso provvede al coordinamento sul piano nazionale nonché all’adempimento di altri compiti di importanza nazionale.
+2 La pianificazione, l’istituzione e il coordinamento degli URC competono al servizio cantonale. Lo stesso vigila sulla gestione degli URC.
+
+299
+300
+301
+302
+303
+304
+305
+306
+307
+
 Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
 (RU 2002 3945).
 Nuovo testo giusta il n. I dell’O del 24 nov. 1999, in vigore dal 1° gen. 2000
@@ -4120,6 +4144,14 @@ Nuovo testo giusta il n. I dell’O del 24 nov. 1999, in vigore dal 1° gen. 200
 Nuovo testo giusta il n. I dell’O del 2 mar. 2012, in vigore dal 1° apr. 2012
 (RU 2012 1203).
 Introdotta dal n. I dell’O del 15 nov. 2000, in vigore dal 1° giu. 2002 (RU 2002 1094).
+Nuovo testo giusta il n. I dell’O del 24 nov. 1999, in vigore dal 1° gen. 2000
+(RU 2000 174).
+Introdotto dal n. I dell’O del 24 nov. 1999, in vigore dal 1° gen. 2000 (RU 2000 174).
+Introdotto dal n. I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996 (RU 1996 295).
+Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003
+(RU 2003 1828).
+Nuovo testo giusta il n. I dell’O del 19 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4861).
 
 61
 
@@ -4127,23 +4159,6 @@ Introdotta dal n. I dell’O del 15 nov. 2000, in vigore dal 1° giu. 2002 (RU 2
 
 Assicurazione contro la disoccupazione
 
-3 Competente a decidere su una domanda di condono è il servizio cantonale del
-Cantone in cui l’assicurato era domiciliato al momento in cui gli è stata notificata la
-decisione di restituzione.301
-4 Un servizio, se ha dubbi riguardo alla sua competenza, si accorda con il servizio
-che potrebbe essere parimenti competente. Se non giungono a un accordo, tali servizi si rivolgono all’ufficio di compensazione; questi designa il servizio competente.302
-
-Art. 119a303
-
-Istituzione e gestione degli uffici regionali di collocamento (URC) e
-dei servizi logistici per l’approntamento di provvedimenti inerenti al
-mercato del lavoro (LPML)304
-(art. 85b, 85c e 85e LADI)305
-
-1 L’ufficio di compensazione emana istruzioni concernenti l’istituzione e l’esercizio
-
-degli URC. Esso provvede al coordinamento sul piano nazionale nonché all’adempimento di altri compiti di importanza nazionale.
-2 La pianificazione, l’istituzione e il coordinamento degli URC competono al servizio cantonale. Lo stesso vigila sulla gestione degli URC.
 3 Diversi Cantoni possono accordarsi per istituire e gestire congiuntamente URC e
 
 servizi LPML o stabilire il loro raggio d’attività oltre i confini cantonali. L’accordo
@@ -4163,42 +4178,14 @@ lo statuto giuridico del suo direttore e dei suoi collaboratori;
 d.
 
 la persona che rappresenta l’URC o il servizio LPML presso l’ufficio di
-compensazione.306
+compensazione.308
 
 4 Tutti gli URC e tutti i servizi LPML sono collegati al sistema d’informazione
 
 COLSTA ed elaborano i dati che servono all’esecuzione dei loro compiti legali,
 nonché a scopi statistici, conformemente all’articolo 83 capoverso 1 lettera i
-LADI.307
-
-301
-302
-303
-304
-305
-306
-307
-
-62
-
-Nuovo testo giusta il n. I dell’O del 24 nov. 1999, in vigore dal 1° gen. 2000
-(RU 2000 174).
-Introdotto dal n. I dell’O del 24 nov. 1999, in vigore dal 1° gen. 2000 (RU 2000 174).
-Introdotto dal n. I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996 (RU 1996 295).
-Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003
-(RU 2003 1828).
-Nuovo testo giusta il n. I dell’O del 19 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4861).
-Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003
-(RU 2003 1828).
-Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003
-(RU 2003 1828).
-
-O sull’assicurazione contro la disoccupazione
-
-Art. 119b308
-
-837.02
+LADI.309
+Art. 119b310
 
 Requisiti professionali delle persone incaricate del servizio pubblico
 di collocamento
@@ -4216,19 +4203,37 @@ camento possiedano le qualifiche richieste. Inoltre, provvedono affinché esse d
 
 trasparenza della formazione. In casi particolari può dichiarare obbligatori i corsi o
 organizzarli di propria iniziativa.
-Art. 119c309
+Art. 119c311
 
 Commissioni tripartite
 (art. 85d e 113 cpv. 2 lett. d LADI)
 
 1 Il Cantone elabora per le sue commissioni tripartite un regolamento concernente i
 compiti, le competenze e l’organizzazione delle stesse. Detto regolamento dev’essere trasmesso all’ufficio di compensazione per informazione.
-2 ...310
+
+308
+
+Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003
+(RU 2003 1828).
+309 Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003
+(RU 2003 1828).
+310 Introdotto dal n. I dell’O dell’11 dic. 1995 (RU 1996 295). Nuovo testo giusta il n. I
+dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+311 Introdotto dal n. I dell’O dell’11 dic. 1995 (RU 1996 295). Nuovo testo giusta il n. I
+dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+
+62
+
+O sull’assicurazione contro la disoccupazione
+
+837.02
+
+2 ...312
 3 I rappresentanti dei datori di lavoro e dei lavoratori ricevono gettoni di presenza e
 indennità di viaggio. L’ufficio di compensazione stabilisce le tariffe. Le indennità
 sono rimborsate ai Cantoni nel quadro del finanziamento degli URC.
 
-Art. 119cbis 311 Collaborazione con gli uffici di collocamento privati
+Art. 119cbis 313 Collaborazione con gli uffici di collocamento privati
 (art. 85 cpv. 1 lett. a e 85b cpv. 2 LADI)
 1 Agli uffici di collocamento privati chiamati a svolgere compiti di consulenza e di
 
@@ -4242,21 +4247,7 @@ a.
 
 a informare l’URC sugli sforzi intrapresi in vista del collocamento e a notificargli i casi di comportamenti errati degli assicurati;
 
-308
-
-Introdotto dal n. I dell’O dell’11 dic. 1995 (RU 1996 295). Nuovo testo giusta il n. I
-dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-309 Introdotto dal n. I dell’O dell’11 dic. 1995 (RU 1996 295). Nuovo testo giusta il n. I
-dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-310 Abrogato dal n. I dell’O dell’11 mar. 2011, con effetto dal 1° apr. 2011 (RU 2011 1179).
-311 Introdotto dal n. I dell’O del 19 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4861).
-
-63
-
-837.02
 b.
-
-Assicurazione contro la disoccupazione
 
 a fornire all’URC le informazioni necessarie a quest’ultimo per svolgere il
 suo compito di osservazione del mercato di lavoro mediante il sistema
@@ -4270,7 +4261,7 @@ prestazioni che danno diritto a un’indennità e l’importo della stessa.
 
 uffici di collocamento privati o a terzi soltanto previo consenso degli assicurati e dei
 datori di lavoro interessati.
-Art. 119d312
+Art. 119d314
 
 Collaborazione interistituzionale
 (art. 85f e 92 cpv. 7 LADI)
@@ -4294,6 +4285,21 @@ prestazioni.
 
 anza sulle attività e sulle decisioni relative alla collaborazione interistituzionale.
 
+312
+313
+314
+
+Abrogato dal n. I dell’O dell’11 mar. 2011, con effetto dal 1° apr. 2011 (RU 2011 1179).
+Introdotto dal n. I dell’O del 19 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4861).
+Introdotto dal n. I dell’O del 6 nov. 1996 (RU 1996 3071). Nuovo testo giusta il n. I
+dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+
+63
+
+837.02
+
+Assicurazione contro la disoccupazione
+
 Sezione 4: Ufficio centrale di compensazione dell’AVS
 Art. 120
 
@@ -4308,26 +4314,15 @@ nibili all’ufficio di compensazione dell’assicurazione-disoccupazione.
 30 aprile dell’anno seguente, un conteggio da cui risultino gli introiti in contributi
 dell’esercizio annuo, articolati secondo le singole casse di compensazione AVS.
 
-312
-
-64
-
-Introdotto dal n. I dell’O del 6 nov. 1996 (RU 1996 3071). Nuovo testo giusta il n. I
-dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-
-O sull’assicurazione contro la disoccupazione
-
-837.02
-
 Sezione 5: Commissione di sorveglianza
-Art. 121313
-Art. 121a314
+Art. 121315
+Art. 121a316
 
 Comitato della Commissione di sorveglianza
 (art. 89 LADI)
 
 La Commissione di sorveglianza può delegare a un comitato i compiti di cui all’articolo 89 LADI.
-Art. 121b315
+Art. 121b317
 
 Collocamento del patrimonio del fondo di compensazione
 (art. 89 cpv. 1 LADI)
@@ -4348,6 +4343,21 @@ Spese amministrative di casse di compensazione AVS
 AVS in forma di una indennità globale.
 2 L’indennità alla cassa di compensazione è calcolata secondo il numero dei datori di
 lavoro affiliati e l’importo medio dei contributi AVS/AI/IPG per datore di lavoro.
+
+315
+316
+
+Abrogato dal n. I dell’O del 15 nov. 2000, con effetto dal 1° gen. 2001 (RU 2000 3097).
+Introdotto dal n. I dell’O del 28 ago. 1991 (RU 1991 2132). Nuovo testo giusta il n. I
+dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+317 Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+
+64
+
+O sull’assicurazione contro la disoccupazione
+
+837.02
+
 L’Ufficio federale delle assicurazioni sociali stabilisce le aliquote di risarcimento
 d’intesa con la SECO.
 3 L’Ufficio federale delle assicurazioni sociali determina gli anni di riferimento per
@@ -4356,22 +4366,7 @@ il calcolo, fornisce gli elementi di calcolo e stabilisce i singoli risarcimenti
 
 manifestamente le loro spese di riscossione dei contributi, possono esigere dall’Ufficio federale delle assicurazioni sociali un’adeguata indennità complementare.
 L’Ufficio risolve d’intesa con la SECO.
-
-313
-314
-
-Abrogato dal n. I dell’O del 15 nov. 2000, con effetto dal 1° gen. 2001 (RU 2000 3097).
-Introdotto dal n. I dell’O del 28 ago. 1991 (RU 1991 2132). Nuovo testo giusta il n. I
-dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-315 Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-
-65
-
-837.02
-
-Assicurazione contro la disoccupazione
-
-Art. 122a316
+Art. 122a318
 
 Costi computabili risultanti dalla gestione degli URC, del servizio
 LPML e del servizio cantonale
@@ -4401,13 +4396,28 @@ acconti seguenti sono versati a intervalli regolari.
 un conteggio dettagliato dei costi effettivi dell’anno precedente.
 8 L’ufficio di compensazione esamina il conteggio conformemente all’ordinanza del
 
-29 giugno 2001317 sull’indennizzo delle spese d’esecuzione della LADI.318
-9 Il servizio cantonale tiene un inventario degli oggetti acquistati con i sussidi
+29 giugno 2001319 sull’indennizzo delle spese d’esecuzione della LADI.320
+9 Il
+
+servizio cantonale tiene un inventario degli oggetti acquistati con i sussidi
 dell’assicurazione contro la disoccupazione. Siffatti oggetti possono essere alienati o
 destinati a un altro uso soltanto con l’approvazione dell’ufficio di compensazione. Il
 loro valore residuo deve essere dedotto dal conteggio.
+318
 
-Art. 122b319
+Introdotto dal n. I dell’O dell’11 dic. 1995 (RU 1996 295). Nuovo testo giusta il n. I
+dell’O del 15 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 3097).
+319 RS 837.023.3
+320 Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003
+(RU 2003 1828).
+
+65
+
+837.02
+
+Assicurazione contro la disoccupazione
+
+Art. 122b321
 
 Convenzione sulle prestazioni con i titolari delle casse
 (art. 92 cpv. 6 LADI)
@@ -4417,23 +4427,8 @@ Convenzione sulle prestazioni con i titolari delle casse
 plina la cooperazione tra la Confederazione e il titolare della cassa nell’esecuzione
 dell’articolo 81 LADI. Con incentivi imperniati sulle prestazioni, essa induce i titolari a effettuare un’esecuzione efficiente. Disciplina in particolare:
 a.
-316
 
 l’attuazione degli obiettivi dell’esecuzione della legge;
-
-Introdotto dal n. I dell’O dell’11 dic. 1995 (RU 1996 295). Nuovo testo giusta il n. I
-dell’O del 15 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 3097).
-317 RS 837.023.3
-318 Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003
-(RU 2003 1828).
-319 Introdotto dal n. I dell’O dell’11 dic. 1995 (RU 1996 295). Nuovo testo giusta il n. I
-dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-
-66
-
-O sull’assicurazione contro la disoccupazione
-
-837.02
 
 b.
 
@@ -4468,7 +4463,7 @@ sono rimborsati in base alla prestazione. La valutazione degli indicatori concer
 la prestazione è effettuata analogamente alla convenzione sulle prestazioni secondo
 l’articolo 92 capoverso 6 LADI, conclusa tra il DEFR e gli altri titolari di casse. Se
 la prestazione di una cassa si situa nella zona neutra o nella zona del bonus, i costi
-computabili secondo l’ordinanza del 12 febbraio 1986320 concernente il rimborso
+computabili secondo l’ordinanza del 12 febbraio 1986322 concernente il rimborso
 delle spese amministrative delle casse di disoccupazione sono interamente rimborsati al titolare. Se la prestazione si trova nella zona del malus, è applicato il disciplinamento del malus della convenzione sulle prestazioni conclusa con gli altri titolari.
 4 Il DEFR definisce la struttura minima necessaria per garantire la disponibilità a
 
@@ -4476,7 +4471,7 @@ intervenire delle casse di disoccupazione. Stabilisce il costo di questa disponi
 intervenire, tenuto conto della necessità di preservare il livello della qualifica del
 personale e di garantire un rapido ingrandimento delle strutture nel caso di un nuovo
 aumento del numero dei disoccupati.
-Art. 122c321
+Art. 122c323
 
 Convenzione sulle prestazioni con gli URC, con il servizio LPML e
 con il servizio cantonale
@@ -4484,12 +4479,22 @@ con il servizio cantonale
 
 1 La convenzione sulle prestazioni secondo l’articolo 92 capoverso 7 LADI discipli-
 
-na la cooperazione tra la Confederazione e il Cantone nell’esecuzione degli articoli 85 capoverso 1 e 85b LADI. Con incentivi, essa induce il Cantone a effettuare
+na la cooperazione tra la Confederazione e il Cantone nell’esecuzione degli arti321
+
+Introdotto dal n. I dell’O dell’11 dic. 1995 (RU 1996 295). Nuovo testo giusta il n. I
+dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+322 RS 837.12
+323 Introdotto dal n. I dell’O del 15 nov. 2000 (RU 2000 3097). Nuovo testo giusta il n. I
+dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
+
+66
+
+O sull’assicurazione contro la disoccupazione
+
+837.02
+
+coli 85 capoverso 1 e 85b LADI. Con incentivi, essa induce il Cantone a effettuare
 un’esecuzione efficace e efficiente. Disciplina in particolare:
-
-320
-321
-
 a.
 
 l’attuazione degli obiettivi dell’esecuzione della legge;
@@ -4513,15 +4518,6 @@ il «reporting»;
 f.
 
 la durata della convenzione e la denuncia.
-RS 837.12
-Introdotto dal n. I dell’O del 15 nov. 2000 (RU 2000 3097). Nuovo testo giusta il n. I
-dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
-
-67
-
-837.02
-
-Assicurazione contro la disoccupazione
 
 2 Il DEFR può affidare l’elaborazione della convenzione e la valutazione dei risultati
 ottenuti a una commissione diretta dall’ufficio di compensazione, nella quale sono
@@ -4537,10 +4533,10 @@ d’incentivazione in funzione degli effetti ottenuti.
 5 Se un Cantone non ha firmato la convenzione, il DEFR determina, mediante deci-
 
 sione formale, in che misura la convenzione debba essere applicata.
-Art. 123322
+Art. 123324
 
 Titolo 4: Disposizioni diverse
-Art. 124323
+Art. 124325
 
 Versamento dell’arretrato a terzi che hanno effettuato anticipi
 (art. 94 cpv. 3 LADI)
@@ -4549,6 +4545,9 @@ Versamento dell’arretrato a terzi che hanno effettuato anticipi
 
 disoccupazione competente al momento del versamento dell’anticipo.
 2 Sono considerati anticipi:
+
+324
+325
 
 a.
 
@@ -4559,35 +4558,26 @@ b.
 le prestazioni versate per legge o in virtù di un contratto, nella misura in cui
 il diritto alla restituzione, in caso di pagamento dell’arretrato, risulti chiaramente dalla legge o dal contratto.
 
-Art. 124a324
-Art. 125325
+Abrogato dal n. I dell’O dell’11 dic. 1995, con effetto dal 1° gen. 1996 (RU 1996 295).
+Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011
+(RU 2011 1179).
+
+67
+
+837.02
+
+Assicurazione contro la disoccupazione
+
+Art. 124a326
+Art. 125327
 
 Conservazione degli atti
-(art. 46 LPGA, 79, 81 cpv. 1 e 96b LADI)326
+(art. 46 LPGA, 79, 81 cpv. 1 e 96b LADI)328
 
 1 Le casse conservano i loro libri giustificativi contabili per dieci anni e gli atti sui
 
 casi assicurativi per almeno cinque anni dopo la fine del termine quadro per la
 riscossione della prestazione.
-322
-323
-
-Abrogato dal n. I dell’O dell’11 dic. 1995, con effetto dal 1° gen. 1996 (RU 1996 295).
-Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011
-(RU 2011 1179).
-324 Introdotto dal n. I dell’O del 25 apr. 1985 (RU 1985 648). Abrogato dal n. I dell’O
-dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3945).
-325 Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001
-(RU 2000 2921).
-326 Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003
-(RU 2003 1828).
-
-68
-
-O sull’assicurazione contro la disoccupazione
-
-837.02
-
 2 Gli atti su casi chiusi possono essere conservati sotto forma di registrazioni su supporti di immagini o di dati. Le registrazioni devono riprodurre fedelmente i documenti originali.
 3 Le casse e gli organismi incaricati della conservazione su supporti di immagini e di
 
@@ -4606,12 +4596,33 @@ federale in materia di protezione dei dati.
 Art. 126
 
 Diritto alla protezione dei dati delle persone interessate
-(art. 96b, 96c e 97a LADI)327
+(art. 96b, 96c e 97a LADI)329
 
 1 Le persone interessate, quando s’annunciano o fanno valere i loro diritti, devono
 
 essere informate su:
-a.328 lo scopo dei sistemi d’informazione;
+a.330 lo scopo dei sistemi d’informazione;
+326
+327
+328
+329
+330
+
+68
+
+Introdotto dal n. I dell’O del 25 apr. 1985 (RU 1985 648). Abrogato dal n. I dell’O
+dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3945).
+Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001
+(RU 2000 2921).
+Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003
+(RU 2003 1828).
+Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
+(RU 2002 3945).
+Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001
+(RU 2000 2921).
+
+O sull’assicurazione contro la disoccupazione
+
 b.
 
 i dati trattati e i destinatari regolari;
@@ -4619,6 +4630,8 @@ i dati trattati e i destinatari regolari;
 c.
 
 i loro diritti.
+
+837.02
 
 2 La persona interessata può esigere dai servizi d’elaborazione dei dati che:
 
@@ -4638,24 +4651,11 @@ distruggano i dati divenuti inutili.
 
 una distruzione di dati siano parimente comunicati ai servizi ai quali i dati erano stati
 trasmessi.
-327
-
-Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3945).
-328 Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001
-(RU 2000 2921).
-
-69
-
-837.02
-
-Assicurazione contro la disoccupazione
-
-4 ...329
+4 ...331
 5 Se diversi organi esecutivi partecipano a un sistema d’informazione comune, uno
 
-di essi è designato quale responsabile dell’intero sistema.330
-Art. 126a331
+di essi è designato quale responsabile dell’intero sistema.332
+Art. 126a333
 
 Spese di comunicazione e di pubblicazione dei dati
 (art. 97a cpv. 6 LADI)
@@ -4663,14 +4663,14 @@ Spese di comunicazione e di pubblicazione dei dati
 1 Nei casi di cui all’articolo 97a capoverso 4 LADI, è riscosso un emolumento se la
 
 comunicazione dei dati richiede numerose copie o altre riproduzioni o ricerche particolari. L’ammontare dell’emolumento corrisponde agli importi fissati negli articoli
-14 e 16 dell’ordinanza del 10 settembre 1969332 sulle tasse e spese nella procedura
+14 e 16 dell’ordinanza del 10 settembre 1969334 sulle tasse e spese nella procedura
 amministrativa.
 2 Per le pubblicazioni di cui all’articolo 97a capoverso 3 LADI è riscosso un emolumento a copertura delle spese.
 3 L’emolumento può essere ridotto o condonato in caso di indigenza o per altri gravi
 motivi.
 
-Art. 127333
-Art. 128334
+Art. 127335
+Art. 128336
 
 Competenza del tribunale cantonale delle assicurazioni
 (art. 100 cpv. 3 LADI)
@@ -4681,31 +4681,12 @@ contro le decisioni delle casse è disciplinata in analogia con l’articolo 119
 2 Il tribunale cantonale delle assicurazioni è competente per giudicare i ricorsi contro
 
 le decisioni di un servizio dello stesso Cantone.
-Art. 128a335
-
-Procedura
-(art. 34 LPGA e 102 LADI)336
-
-1 Le decisioni dell’ultima istanza cantonale sono notificate alle parti, all’istanza
-
-precedente, al servizio cantonale e alla SECO.
-2 Alla SECO sono altresì notificate:
-
-a.
-
-329
-330
 331
 332
 333
 334
 335
 336
-
-70
-
-le decisioni di sospensione secondo l’articolo 30 capoverso 1 lettere c e d
-LADI, se non sono emanate dall’URC (art. 85b cpv. 1 LADI);
 
 Abrogato dal n. I dell’O del 22 nov. 2000, con effetto dal 1° gen. 2001 (RU 2000 2921).
 Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001
@@ -4715,12 +4696,27 @@ RS 172.041.0
 Abrogato dal n. I dell’O dell’11 mar. 2011, con effetto dal 1° apr. 2011 (RU 2011 1179).
 Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
 (RU 2002 3945).
-Introdotto dal n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3945).
-Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
 
-O sull’assicurazione contro la disoccupazione
+69
 
 837.02
+
+Assicurazione contro la disoccupazione
+
+Art. 128a337
+
+Procedura
+(art. 34 LPGA e 102 LADI)338
+
+1 Le decisioni dell’ultima istanza cantonale sono notificate alle parti, all’istanza
+
+precedente, al servizio cantonale e alla SECO.
+2 Alla SECO sono altresì notificate:
+
+a.
+
+le decisioni di sospensione secondo l’articolo 30 capoverso 1 lettere c e d
+LADI, se non sono emanate dall’URC (art. 85b cpv. 1 LADI);
 
 b.
 
@@ -4732,7 +4728,7 @@ c.
 
 le decisioni di sospensione secondo l’articolo 30 capoverso 4 LADI;
 
-d.337 ...
+d.339 ...
 e.
 
 le decisioni secondo gli articoli 36 capoverso 4 e 45 capoverso 4 LADI;
@@ -4759,8 +4755,8 @@ alla SECO ai termini delle lettere a–h, come pure le decisioni su opposizione
 che devono essere emanate da un organo differente da quello che ha emanato
 la decisione (art. 100 cpv. 2 LADI).
 
-Art. 129338
-Art. 129a339
+Art. 129340
+Art. 129a341
 
 Relazione con il diritto europeo
 
@@ -4770,38 +4766,39 @@ sono gli Stati membri dell’Unione europea ai quali si applica l’Accordo del
 e i suoi Stati membri, dall’altra, sulla libera circolazione delle persone di cui
 all’articolo 121 capoverso 1 lettera a LADI.
 
-Titolo 5: Disposizioni finali
-Art. 130340
-
-Diritto previgente: abrogazione
-
-L’ordinanza 25 febbraio 1986341 sui ricorsi delle casse di disoccupazione concernenti le spese amministrative è abrogata.
-
 337
 338
+339
+340
 
+Introdotto dal n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3945).
+Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
 Abrogata dal n. I dell’O del 28 mag. 2003, con effetto dal 1° lug. 2003 (RU 2003 1828).
 Abrogato dal n. II 100 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze
 del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con
 effetto dal 1° gen. 2007 (RU 2006 4705).
-339 Introdotto dal n. I dell’O del 24 mar. 2004 (RU 2004 1715). Nuovo testo giusta il n. I
+341 Introdotto dal n. I dell’O del 24 mar. 2004 (RU 2004 1715). Nuovo testo giusta il n. I
 dell’O del 2 mar. 2012, in vigore dal 1° apr. 2012 (RU 2012 1203).
-340 Nuovo testo giusta il n. I dell’O del 15 nov. 2000, in vigore dal 1° gen. 2001
-(RU 2000 3097).
-341 [RU 1986 507]
 
-71
+70
+
+O sull’assicurazione contro la disoccupazione
 
 837.02
-Art. 131342
 
-Assicurazione contro la disoccupazione
+Titolo 5: Disposizioni finali
+Art. 130342
+
+Diritto previgente: abrogazione
+
+L’ordinanza 25 febbraio 1986343 sui ricorsi delle casse di disoccupazione concernenti le spese amministrative è abrogata.
+Art. 131344
 
 Modifica del diritto vigente
 
-...343
-Art. 131a344
-Art. 132345
+...345
+Art. 131a346
+Art. 132347
 
 Entrata in vigore
 
@@ -4810,28 +4807,30 @@ Entrata in vigore
 76 capoversi 1 lettera c e 2.
 2 L’articolo 76 capoversi 1 lettera c e 2 entra in vigore il 1° gennaio 1985.
 
-Disposizione finale della modifica del 25 aprile 1985346
-Disposizione finale della modifica del 6 novembre 1996347
-Disposizione transitoria della modifica del 2 marzo 2012348
+Disposizione finale della modifica del 25 aprile 1985348
+Disposizione finale della modifica del 6 novembre 1996349
+Disposizione transitoria della modifica del 2 marzo 2012350
 Per quanto riguarda l’Islanda, il Lichtenstein e la Norvegia, fino all’entrata in vigore
-della modifica del 12 novembre 2015349 dell’Allegato K della Convenzione del 4
-gennaio 1960350 istitutiva dell’Associazione europea di libero scambio rimane valido
+della modifica del 12 novembre 2015351 dell’Allegato K della Convenzione del 4
+gennaio 1960352 istitutiva dell’Associazione europea di libero scambio rimane valido
 il diritto vigente.
-
 342
 343
 344
 345
 346
-
 347
-
 348
+
 349
+
 350
+351
+352
 
-72
-
+Nuovo testo giusta il n. I dell’O del 15 nov. 2000, in vigore dal 1° gen. 2001
+(RU 2000 3097).
+[RU 1986 507]
 Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011
 (RU 2011 1179).
 Le mod. possono essere consultate alla RU 2011 1179.
@@ -4848,11 +4847,13 @@ RU 2012 1203
 RU 2015 5877
 RS 0.632.31
 
+71
+
 837.02
 
-O sull’assicurazione contro la disoccupazione
+Assicurazione contro la disoccupazione
 
-Allegato351
+Allegato353
 (art. 41c cpv. 9)
 
 Aumento del numero di indennità giornaliere nei Cantoni colpiti
@@ -4908,17 +4909,11 @@ Cantone Giura
 1° novembre 2010–
 31 marzo 2011
 
-351
+353
+
+72
 
 Introdotto dal n. I dell’O del 6 nov. 1996 (RU 1996 3071). Aggiornato dai n. I delle O
 del 18 ago. 2010 (RU 2010 3563), del 17 set. 2010 (RU 2010 4129), del 20 ott. 2010
 (RU 2010 4799), del 17 nov. 2010 (RU 2010 5245) e del 10 dic. 2010, in vigore dal
 1° gen. 2011 (RU 2010 6165).
-
-73
-
-837.02
-
-74
-
-Assicurazione contro la disoccupazione

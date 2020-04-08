@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205"
 title: "Verordnung vom 31. August 1983 über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (Arbeitslosenversicherungsverordnung, AVIV)"
 short: "AVIV"
 lang: "de"
-version: "2020-03-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20200321/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20200321-de-pdf-a.pdf"
+version: "2020-04-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20200409/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20200409-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und die Insolvenzentschädigung
 837.02
 
 (Arbeitslosenversicherungsverordnung, AVIV)
-vom 31. August 1983 (Stand am 21. März 2020)
+vom 31. August 1983 (Stand am 9. April 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 81 des Bundesgesetzes vom 6. Oktober 20001 über den
@@ -2286,41 +2286,41 @@ AVIG) beziehen, bemisst sich nach dem für die Einarbeitungszeit vertraglich ver
 
 dem für die Zeit nach der Einarbeitung vertraglich vereinbarten Lohn.
 Art. 57175
-
-Bemessungsgrundlagen bei erheblich schwankendem Lohn
-(Art. 34 Abs. 3 AVIG)
-
-Weicht der Lohn im letzten Beitragsmonat um mindestens 10 Prozent vom Durchschnittslohn der letzten zwölf Monate ab, so bemisst sich die Kurzarbeitsentschädigung aufgrund dieses Durchschnittslohnes.
 Art. 57a176
 
 Begrenzung des anrechenbaren Arbeitsausfalles
 (Art. 35 Abs. 1bis AVIG)
 
-1 Überschreitet der Arbeitsausfall innerhalb der Rahmenfrist während mehr als vier
-
-zusammenhängenden oder einzelnen Abrechnungsperioden 85 Prozent der normalen
-betrieblichen Arbeitszeit, besteht nur für die vier ersten Abrechnungsperioden ein
-Anspruch auf Kurzarbeitsentschädigung.
+1 ...177
 2 Die normale betriebliche Arbeitszeit bestimmt sich nach Artikel 46.
 
-Art. 57b177
-174
+Art. 57b178
 
-Eingefügt durch Ziff. I der V vom 24. Nov. 1999, in Kraft seit 1. Jan. 2000
-(AS 2000 174).
-175 Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011
-(AS 2011 1179).
-176 Eingefügt durch Ziff. I der V vom 11. Dez. 1995, in Kraft seit 1. Jan. 1996
-(AS 1996 295).
-177 Eingefügt durch Ziff. I der V vom 11. Febr. 2009 (AS 2009 1027). Fassung gemäss Ziff. I
-der V vom 13. Jan. 2016, in Kraft vom 1. Febr. 2016 bis zum 31. Juli 2017
-(AS 2016 351).
+174
+175
+
+176
+177
+
+178
 
 34
 
+Eingefügt durch Ziff. I der V vom 24. Nov. 1999, in Kraft seit 1. Jan. 2000
+(AS 2000 174).
+Aufgehoben durch Ziff. I 2 der V vom 8. April 2020 über ergänzende Massnahmen im
+Zusammenhang mit dem Coronavirus im Bereich der Arbeitslosenversicherung, mit Wirkung vom 9. April 2020 bis zum 31. Aug. 2020 (AS 2020 1201).
+Eingefügt durch Ziff. I der V vom 11. Dez. 1995, in Kraft seit 1. Jan. 1996
+(AS 1996 295).
+Aufgehoben durch Ziff. I 2 der V vom 8. April 2020 über ergänzende Massnahmen im
+Zusammenhang mit dem Coronavirus im Bereich der Arbeitslosenversicherung, mit Wirkung vom 9. April 2020 bis zum 31. Aug. 2020 (AS 2020 1201).
+Eingefügt durch Ziff. I der V vom 11. Febr. 2009 (AS 2009 1027). Fassung gemäss Ziff. I
+der V vom 13. Jan. 2016, in Kraft vom 1. Febr. 2016 bis zum 31. Juli 2017
+(AS 2016 351).
+
 Arbeitslosenversicherungsverordnung
 
-Art. 58178
+Art. 58179
 
 837.02
 
@@ -2381,7 +2381,7 @@ Kassenwahl und Kassenwechsel
 er während der Zweijahresfrist (Art. 35 Abs. 1 AVIG) die Kasse nur wechseln,
 wenn:
 a.
-178
+179
 
 die Kasse sein Entschädigungsgesuch wegen Unzuständigkeit zurückweist;
 Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011
@@ -2412,7 +2412,7 @@ Geltendmachung des Anspruchs
 
 Die Frist für die Geltendmachung des Entschädigungsanspruchs beginnt mit dem
 ersten Tag nach der Abrechnungsperiode.
-Art. 61a179
+Art. 61a180
 
 Vergütung der Arbeitgeberbeiträge
 (Art. 39 Abs. 2 AVIG)
@@ -2420,15 +2420,13 @@ Vergütung der Arbeitgeberbeiträge
 Die auf die Ausfallzeiten entfallenden Arbeitgeberbeiträge an die AHV/IV/
 EO/ALV werden dem Arbeitgeber zusammen mit der Kurzarbeitsentschädigung
 ausgerichtet.
-Art. 62180
-Art. 63
+Art. 62181
+Art. 63182
 
 Anrechnung von Einkommen aus Zwischenbeschäftigung
 (Art. 41 Abs. 4 AVIG)
 
-Die Kurzarbeitsentschädigung wird gekürzt, soweit sie zusammen mit dem durch
-Zwischenbeschäftigung erzielten Einkommen den anrechenbaren Verdienstausfall
-übersteigt.
+Das Einkommen aus Zwischenbeschäftigung wird bei der Berechnung des Verdienstausfalls nicht angerechnet.
 Art. 64
 
 Abzüge wegen Verschuldens des Versicherten
@@ -2436,7 +2434,7 @@ Abzüge wegen Verschuldens des Versicherten
 
 1 Die Abzüge von der Kurzarbeitsentschädigung betragen:
 
-179
+180
 
 a.
 
@@ -2446,22 +2444,26 @@ b.
 
 251– 550 Franken bei mittelschwerem Verschulden;
 
-c.
-
-551–1000 Franken bei schwerem Verschulden.
-
 Eingefügt durch Ziff. I der V vom 28. Aug. 1991, in Kraft seit 1. Jan. 1992
 (AS 1991 2132).
-180 Aufgehoben durch Ziff. I der V vom 1995, in Kraft seit 1. Jan. 1996
+181 Aufgehoben durch Ziff. I der V vom 1995, in Kraft seit 1. Jan. 1996
 (AS 1996 295).
+182 Fassung gemäss Ziff. I 2 der V vom 8. April 2020 über ergänzende Massnahmen im
+Zusammenhang mit dem Coronavirus im Bereich der Arbeitslosenversicherung, in Kraft
+vom 9. April 2020 bis zum 31. Aug. 2020 (AS 2020 1201).
 
 36
 
 Arbeitslosenversicherungsverordnung
 
+c.
+
 837.02
 
+551–1000 Franken bei schwerem Verschulden.
+
 2 Die kantonale Amtsstelle übermittelt dem Arbeitgeber, der Kasse und dem SECO
+
 unverzüglich je ein Doppel der Verfügung.
 3 Der
 
@@ -2494,7 +2496,7 @@ d.
 
 Landschaftsgartenbau;
 
-e.181 Waldwirtschaft, Baumschulen und Torfabbau, soweit sie nicht Nebenzweig
+e.183 Waldwirtschaft, Baumschulen und Torfabbau, soweit sie nicht Nebenzweig
 eines landwirtschaftlichen Betriebes sind;
 f.
 
@@ -2504,21 +2506,21 @@ g.
 
 Berufsfischerei;
 
-h.182 Transportgewerbe, soweit Fahrzeuge ausschliesslich für den Transport von
+h.184 Transportgewerbe, soweit Fahrzeuge ausschliesslich für den Transport von
 Aushub oder Baumaterial von und zu Baustellen oder für den Abtransport
 von Sand oder Kies von der Abbaustelle verwendet werden;
-i.183 Sägerei.
-2 ...184
+i.185 Sägerei.
+2 ...186
 3 Ausserdem können die Arbeitnehmer reiner Reb-, Pflanzen-, Obst- und Gemüse-
 
 baubetriebe entschädigt werden, wenn die normalerweise anfallenden Arbeiten
-wegen aussergewöhnlicher Trockenheit oder Nässe nicht verrichtet werden können.185
+wegen aussergewöhnlicher Trockenheit oder Nässe nicht verrichtet werden können.187
 
-181
-182
 183
 184
 185
+186
+187
 
 Fassung gemäss Ziff. I der V vom 1995, in Kraft seit 1. Jan. 1996
 (AS 1996 295).
@@ -2543,10 +2545,10 @@ Anrechenbarer Arbeitsausfall
 
 1 Der Arbeitsausfall zählt als halber Tag, wenn er einen Vor- oder Nachmittag oder
 
-mindestens 50 Prozent, aber weniger als 100 Prozent eines vollen Arbeitstages ausmacht.186
-2 ...187
+mindestens 50 Prozent, aber weniger als 100 Prozent eines vollen Arbeitstages ausmacht.188
+2 ...189
 
-Art. 66a188
+Art. 66a190
 
 Normale und verkürzte Arbeitszeit
 (Art. 42 Abs. 1 und 44a Abs. 1 AVIG)
@@ -2575,20 +2577,20 @@ Voller Arbeitstag
 Als voller Arbeitstag gilt der fünfte Teil der normalen wöchentlichen Arbeitszeit des
 Arbeitnehmers (Art. 46).
 
-186
+188
 
 Fassung gemäss Ziff. I der V vom 25. April 1985, in Kraft seit 1. Juli 1985
 (AS 1985 648).
-187 Aufgehoben durch Ziff. I der V vom 24. Nov. 1999, mit Wirkung seit 1. Jan. 2000
+189 Aufgehoben durch Ziff. I der V vom 24. Nov. 1999, mit Wirkung seit 1. Jan. 2000
 (AS 2000 174).
-188 Eingefügt durch Ziff. I der V vom 24. Nov. 1999, in Kraft seit 1. Jan. 2000
+190 Eingefügt durch Ziff. I der V vom 24. Nov. 1999, in Kraft seit 1. Jan. 2000
 (AS 2000 174).
 
 38
 
 Arbeitslosenversicherungsverordnung
 
-Art. 67a189
+Art. 67a191
 
 837.02
 
@@ -2623,7 +2625,7 @@ Fällen beträgt die Abrechnungsperiode einen Monat.
 es in einem Betrieb unterschiedliche Lohnperioden, so werden für die
 Schlechtwetterentschädigung die entsprechenden Abrechnungsperioden von einem
 Monat oder vier Wochen angewendet.
-Art. 69190
+Art. 69192
 
 Meldung
 (Art. 45 AVIG)
@@ -2652,11 +2654,11 @@ Kassenwechsel
 
 Läuft für den Betrieb eine Zweijahresfrist für Kurzarbeitsentschädigung (Art. 35
 Abs. 1 AVIG) oder hat er innert der letzten zwei Jahre Schlechtwetterentschädigung
-189
+191
 
 Eingefügt durch Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003
 (AS 2003 1828).
-190 Fassung gemäss Ziff. I der V vom 28. Aug. 1991, in Kraft seit 1. Jan. 1992
+192 Fassung gemäss Ziff. I der V vom 28. Aug. 1991, in Kraft seit 1. Jan. 1992
 (AS 1991 2132).
 
 39
@@ -2668,7 +2670,7 @@ Arbeitslosenversicherung
 geltend gemacht, so kann er einen neuen Entschädigungsanspruch nur dann bei einer
 andern Kasse geltend machen, wenn eine Voraussetzung nach Artikel 60 Absatz 2
 erfüllt ist.
-Art. 71a191
+Art. 71a193
 
 Vergütung der Arbeitgeberbeiträge
 (Art. 48 Abs. 2 AVIG)
@@ -2676,7 +2678,7 @@ Vergütung der Arbeitgeberbeiträge
 Die auf die Ausfallzeiten entfallenden Arbeitgeberbeiträge an die AHV/IV/
 EO/ALV werden dem Arbeitgeber zusammen mit der Schlechtwetterentschädigung
 ausgerichtet.
-Art. 72192
+Art. 72194
 
 Kontrollvorschriften
 (Art. 49 Abs. 2 AVIG)
@@ -2692,26 +2694,26 @@ Anspruchsberechtigte Arbeitnehmer
 
 Arbeitnehmer, die das Mindestalter für die Beitragspflicht in der AHV noch nicht
 erreicht haben, sind den beitragspflichtigen Arbeitnehmern gleichgestellt.
-Art. 74193
+Art. 74195
 
 Glaubhaftmachung der Forderung
 (Art. 51 AVIG)
 
 Die Kasse darf eine Insolvenzentschädigung nur ausrichten, wenn der Arbeitnehmer
 seine Lohnforderung glaubhaft macht.
-Art. 75194
-Art. 75a195
+Art. 75196
+Art. 75a197
 
 Gleiches Arbeitsverhältnis
 (Art. 52 Abs. 1 AVIG)
 
 Als gleiches Arbeitsverhältnis im Sinne von Artikel 52 Absatz 1 AVIG gilt auch ein
 Arbeitsverhältnis, das innerhalb eines Jahres:
-191
-192
 193
 194
 195
+196
+197
 
 40
 
@@ -2810,8 +2812,8 @@ die öffentliche Kasse des Kantons zuständig, in dem der frühere Arbeitsort li
 Bestanden Arbeitsorte in verschiedenen Kantonen, so bezeichnet das SECO die
 zuständige Kasse.
 5 Im Fall nach Artikel 51 Buchstabe b AVIG hat der Arbeitnehmer oder die Arbeitnehmerin den Anspruch auf Insolvenzentschädigung spätestens 60 Tage nach
-Kenntnisnahme des unbenützten Ablaufs der Frist für die Leistung des Kostenvorschusses nach Artikel 169 Absatz 2 des Bundesgesetzes vom 11. April 1889196 über
-Schuldbetreibung und Konkurs geltend zu machen.197
+Kenntnisnahme des unbenützten Ablaufs der Frist für die Leistung des Kostenvorschusses nach Artikel 169 Absatz 2 des Bundesgesetzes vom 11. April 1889198 über
+Schuldbetreibung und Konkurs geltend zu machen.199
 
 Art. 78
 
@@ -2844,8 +2846,8 @@ gerechnet werden, die in keinem vertretbaren Verhältnis zum Ergebnis stehen, so
 kann das SECO die Kasse ermächtigen, auf die Geltendmachung der Forderung zu
 verzichten.
 
-196
-197
+198
+199
 
 42
 
@@ -2857,25 +2859,25 @@ Arbeitslosenversicherungsverordnung
 
 837.02
 
-Fünftes Kapitel: Arbeitsmarktliche Massnahmen198
+Fünftes Kapitel: Arbeitsmarktliche Massnahmen200
 1. Abschnitt: Umschulung, Weiterbildung, Eingliederung
 Art. 81
 
-Teilnahme an Bildungs- oder Beschäftigungsmassnahmen199
-(Art. 60 und 64a AVIG)200
+Teilnahme an Bildungs- oder Beschäftigungsmassnahmen201
+(Art. 60 und 64a AVIG)202
 
 1 Die kantonale Amtsstelle darf eine Weisung oder Zustimmung zur Teilnahme an
 
 einer Bildungs- oder Beschäftigungsmassnahme nur erteilen, wenn diese nach einem
 im Voraus festgelegten Programm und von sachkundigen Personen durchgeführt
-wird.201
+wird.203
 2 Ausgeschlossen sind berufs- und betriebsübliche Massnahmen zur Einarbeitung
 
 neuer Mitarbeiter.
 3 Für die Frist zur Einreichung des Gesuches um Zustimmung gilt Artikel 81e Ab-
 
-satz 1 sinngemäss.202
-Art. 81a203
+satz 1 sinngemäss.204
+Art. 81a205
 
 Erfolgskontrolle der Massnahmen
 (Art. 59a AVIG)
@@ -2888,15 +2890,15 @@ Arbeitsmarktstatistik (AVAM).
 
 Informationen, nehmen an den Kontrollmassnahmen teil und erstellen eine Auswertung der erzielten Resultate.
 3 Die Ausgleichsstelle wertet die Daten nach Absatz 1 aus. Sie verwendet die Ergebnisse zur Weiterentwicklung von arbeitsmarktlichen Massnahmen. Dabei berücksichtigt sie insbesondere die Bedürfnisse von Stellensuchenden, deren Eingliederung
-in den Arbeitsmarkt erschwert ist.204
+in den Arbeitsmarkt erschwert ist.206
 
-198
-199
 200
 201
 202
 203
 204
+205
+206
 
 Fassung gemäss Ziff. I der V vom 19. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4861).
@@ -2916,7 +2918,7 @@ Eingefügt durch Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011
 43
 
 837.02
-Art. 81b205
+Art. 81b207
 
 Arbeitslosenversicherung
 
@@ -2925,8 +2927,8 @@ Mindesttaggeld
 
 Das Mindesttaggeld für Versicherte nach Artikel 59b Absatz 2 AVIG beträgt
 102 Franken.
-Art. 81c206
-Art. 81d207
+Art. 81c208
+Art. 81d209
 
 Beiträge der zuständigen Amtsstelle an die Veranstalter von
 arbeitsmarktlichen Massnahmen
@@ -2944,7 +2946,7 @@ Massnahme, den Auftrag und die Zielgruppen.
 
 die zuständige Amtsstelle, der Veranstalter der Massnahme, die Rechte und Pflichten der Parteien, Zielwerte und Indikatoren, die Modalitäten der Kündigung oder
 Änderung der Leistungsvereinbarung sowie das Verfahren bei Streitigkeiten festzuhalten.
-Art. 81e208
+Art. 81e210
 
 Zuständigkeit und Verfahren
 (Art. 59c AVIG)
@@ -2960,15 +2962,15 @@ Jahres der Ausgleichsstelle ein.
 3 Träger von kollektiven arbeitsmarktlichen Massnahmen reichen ihr Beitragsgesuch
 
 mindestens vier Wochen vor Beginn der betreffenden Massnahme bei der kantonalen Amtsstelle ein. Diese übermittelt das Gesuch zusammen mit ihrer Stellungnahme
-205
+207
 
 Eingefügt durch Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003
 (AS 2003 1828).
-206 Eingefügt durch Ziff. I der V vom 28. Mai 2003 (AS 2003 1828). Aufgehoben durch Ziff.
+208 Eingefügt durch Ziff. I der V vom 28. Mai 2003 (AS 2003 1828). Aufgehoben durch Ziff.
 I der V vom 11. März 2011, mit Wirkung seit 1. April 2011 (AS 2011 1179).
-207 Eingefügt durch Ziff. I der V vom 28. Mai 2003 (AS 2003 1828). Fassung gemäss Ziff. I
+209 Eingefügt durch Ziff. I der V vom 28. Mai 2003 (AS 2003 1828). Fassung gemäss Ziff. I
 der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1179).
-208 Eingefügt durch Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003
+210 Eingefügt durch Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003
 (AS 2003 1828).
 
 44
@@ -2988,7 +2990,7 @@ Bericht über die ergangenen Entscheide sowie über seine Praxis für das laufen
 Jahr. Auf gleiche Weise erstattet die Ausgleichsstelle gegenüber der Aufsichtskommission Bericht über die von ihr und von den kantonalen Amtsstellen getroffenen
 Entscheide.
 
-Art. 82209
+Art. 82211
 
 Teilnahme an Massnahmen nach Ablauf der Rahmenfrist
 für den Leistungsbezug
@@ -3000,28 +3002,28 @@ AVIG teilgenommen werden.
 Art. 83
 
 Berücksichtigung von Fähigkeiten und Neigungen des Versicherten
-(Art. 60 AVIG)210
+(Art. 60 AVIG)212
 
 Weist die kantonale Amtsstelle einen Versicherten an, einen Kurs zu besuchen, so
 muss sie neben der Arbeitsmarktlage auch seine Fähigkeiten und Neigungen angemessen berücksichtigen. Mit dem Einverständnis des Versicherten kann sie wenn
 nötig eine Abklärung durch die öffentliche Berufsberatung veranlassen.
-Art. 84211
+Art. 84213
 
 Kontrolle der arbeitsmarktlichen Massnahmen
-(Art. 59–71d, 75a, 75b, 83 Abs. 1 und 110 AVIG)212
+(Art. 59–71d, 75a, 75b, 83 Abs. 1 und 110 AVIG)214
 
 Die Ausgleichsstelle kann Kontrollen der arbeitsmarktlichen Massnahmen im Sinne
 des AVIG durchführen.
 
-209
+211
 
 Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011
 (AS 2011 1179).
-210 Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003
+212 Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003
 (AS 2003 1828).
-211 Aufgehoben durch Ziff. I der V vom 18. Dez. 1996 (AS 1997 60). Eingefügt durch Ziff. I
+213 Aufgehoben durch Ziff. I der V vom 18. Dez. 1996 (AS 1997 60). Eingefügt durch Ziff. I
 der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
-212 Fassung gemäss Ziff. I der V vom 19. Nov. 2003, in Kraft seit 1. Jan. 2004
+214 Fassung gemäss Ziff. I der V vom 19. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4861).
 
 45
@@ -3030,7 +3032,7 @@ der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
 
 Arbeitslosenversicherung
 
-Art. 85213
+Art. 85215
 
 Ersatz der Auslagen für die Teilnahme an Bildungs- und
 Beschäftigungsmassnahmen
@@ -3061,16 +3063,16 @@ c.
 
 die Maximalansätze bei den verschiedenen Massnahmenarten.
 
-Art. 85a214
+Art. 85a216
 
 Kosten der Durchführung der Massnahme
-(Art. 59cbis Abs. 2 AVIG)215
+(Art. 59cbis Abs. 2 AVIG)217
 
 Der Veranstalter der Massnahme darf von den teilnehmenden Personen keine Beiträge für Kursgeld und Lehrmittel erheben.
 Art. 86
 
 Auszahlung der Vergütungen und Vorschuss
-(Art. 59cbis Abs. 3 AVIG)216
+(Art. 59cbis Abs. 3 AVIG)218
 
 1 Die Kasse zahlt die Vergütungen in der Regel zusammen mit dem Taggeld aus,
 
@@ -3079,15 +3081,15 @@ AVIG) nachweist. Kursbesucher, die keine Taggelder beziehen, legen ihre Unterlag
 grössere Anschaffungen von Lehrmitteln können der Kasse zur direkten Bezahlung
 eingereicht werden.
 
-213
+215
 
 Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011
 (AS 2011 1179).
-214 Eingefügt durch Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003
+216 Eingefügt durch Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003
 (AS 2003 1828).
-215 Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011
+217 Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011
 (AS 2011 1179).
-216 Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011
+218 Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011
 (AS 2011 1179).
 
 46
@@ -3102,7 +3104,7 @@ tens drei Monate nach Ablauf des Monats, in dem die betreffenden Kosten angefall
 3 An die Reisekosten sowie an die Auslagen für Unterkunft und Verpflegung darf
 
 die Kasse einen Vorschuss gewähren, wenn der Versicherte sonst in eine wirtschaftliche Notlage gerät.
-Art. 87217
+Art. 87219
 
 Bescheinigung des Veranstalters der Bildungs- oder
 Beschäftigungsmassnahme
@@ -3112,10 +3114,10 @@ Der Veranstalter der Bildungs- oder Beschäftigungsmassnahme bescheinigt der
 versicherten Person zuhanden der Arbeitslosenkasse bis zum dritten Werktag des
 folgenden Monats die Anzahl Tage effektiver Teilnahme an der Massnahme und
 führt allfällige Absenzen auf.
-Art. 88218
+Art. 88220
 
 Anrechenbare Kosten der Durchführung von Bildungsmassnahmen
-(Art. 59cbis Abs. 2 AVIG)219
+(Art. 59cbis Abs. 2 AVIG)221
 
 1 Als anrechenbare Kosten der Bildungsmassnahme gelten:
 
@@ -3148,17 +3150,17 @@ die erforderlichen Projektierungs-, Kapital- und Raumkosten.
 
 der Arbeitslosenversicherung angeschafften Lehrmittel und Materialien. Diese
 dürfen nur mit Zustimmung der Ausgleichsstelle veräussert werden. Der dem geleisteten Beitrag entsprechende Anteil am Erlös wird dem Ausgleichsfonds zurückerstattet.
-Art. 89220
+Art. 89222
 
-217
+219
 
 Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011
 (AS 2011 1179).
-218 Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003
+220 Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003
 (AS 2003 1828).
-219 Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011
+221 Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011
 (AS 2011 1179).
-220 Aufgehoben durch Ziff. I der V vom 28. Mai 2003, mit Wirkung seit 1. Juli 2003
+222 Aufgehoben durch Ziff. I der V vom 28. Mai 2003, mit Wirkung seit 1. Juli 2003
 (AS 2003 1828).
 
 47
@@ -3169,12 +3171,12 @@ Art. 90
 Arbeitslosenversicherung
 
 Einarbeitungszuschüsse
-(Art. 65 und 66 AVIG)221
+(Art. 65 und 66 AVIG)223
 
 1 Die Vermittlung einer versicherten Person gilt als erschwert, wenn sie bei der
 
 herrschenden Arbeitsmarktlage besonders grosse Schwierigkeiten hat, eine Stelle zu
-finden, weil sie:222
+finden, weil sie:224
 a.
 
 in fortgeschrittenem Alter steht;
@@ -3183,19 +3185,19 @@ b.
 
 körperlich, psychisch oder geistig behindert ist;
 
-c.223 ungenügende berufliche Voraussetzungen hat;
+c.225 ungenügende berufliche Voraussetzungen hat;
 d.
 
 bereits 150 Taggelder bezogen hat;
 
-e.224 in einer Zeit erhöhter Arbeitslosigkeit nach Artikel 6 Absatz 1ter mangelnde
-berufliche Erfahrungen hat.225
+e.226 in einer Zeit erhöhter Arbeitslosigkeit nach Artikel 6 Absatz 1ter mangelnde
+berufliche Erfahrungen hat.227
 1bis Die Einarbeitungszuschüsse dürfen für längstens zwölf Monate ausgerichtet wer-
 
 den, wenn aufgrund der persönlichen Verhältnisse des Versicherten davon ausgegangen werden muss, dass das Einarbeitungsziel in sechs Monaten nicht erreicht
-werden kann.226
+werden kann.228
 2 Für die Einreichung des Gesuches um einen Einarbeitungszuschuss gilt Artikel 81e
-Absatz 1 sinngemäss.227
+Absatz 1 sinngemäss.229
 3 Die kantonale Amtsstelle klärt beim Arbeitgeber ab, ob die Voraussetzungen zur
 
 Gewährung von Einarbeitungszuschüssen erfüllt sind. Sie kann verlangen, dass die
@@ -3205,13 +3207,13 @@ werden.
 mit dem vereinbarten Lohn dem Versicherten aus.
 5 Die Ausgleichsstelle kann für die Bemessung der Zuschüsse Richtlinien erlassen.
 
-221
-222
 223
 224
 225
 226
 227
+228
+229
 
 48
 
@@ -3232,47 +3234,47 @@ Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003
 
 Arbeitslosenversicherungsverordnung
 
-Art. 90a228
+Art. 90a230
 
 837.02
 
 Ausbildungszuschüsse
-(Art. 66a und 66c AVIG)229
+(Art. 66a und 66c AVIG)231
 
 1 Als höhere Fachschulen gelten höhere technische Lehranstalten (HTL), höhere
 
 Wirtschafts- und Verwaltungsschulen (HWV), höhere Fachschulen für Gestaltung,
 höhere hauswirtschaftliche Fachschulen, andere als höhere Fachschulen anerkannte
 schweizerische oder ausländische Ausbildungsstätten sowie Schulen mit vergleichbarer Ausbildungsdauer, die unter die kantonale Hoheit fallen.
-2 Der Ausbildungsvertrag ist nach dem Bundesgesetz vom 19. April 1978230 über die
+2 Der Ausbildungsvertrag ist nach dem Bundesgesetz vom 19. April 1978232 über die
 
 Berufsbildung als Lehrvertrag auszugestalten, sofern die angestrebte Ausbildung
 Anspruch auf ein eidgenössisches Fähigkeitszeugnis gibt. Gibt die Ausbildung
 Anspruch auf ein kantonales Fähigkeitszeugnis, so richtet sich die Ausgestaltung
-nach dem jeweiligen kantonalen Recht.231
+nach dem jeweiligen kantonalen Recht.233
 3 Die Entlöhnung bemisst sich nach dem orts- und branchenüblichen Lohn im letzten
 
 Jahr der beruflichen Grundbildung. Verfügt die versicherte Person über keine Erfahrungen im auszubildenden oder in einem nahe verwandten Beruf, so bemisst sich die
 Entlöhnung nach dem orts- und branchenüblichen Lohn im entsprechenden Jahr der
-beruflichen Grundbildung.232
+beruflichen Grundbildung.234
 4 Der Höchstbetrag nach Artikel 66c Absatz 2 AVIG beträgt 3500 Franken pro
 Monat. Gesprochene Stipendien werden an den Betrag der Ausbildungszuschüsse
 angerechnet, soweit sie nicht der Deckung der Familienunterhaltskosten dienen.
 5 Für die versicherte Person gilt die Rahmenfrist für den Leistungsbezug nach Artikel 9 Absätze 1 und 2 AVIG. Mit Beginn der Ausbildung wird diese Rahmenfrist bis
 zum Abschluss der Ausbildung verlängert, für die der Zuschuss gewährt wurde. Am
 Tag des Abbruchs oder der Beendigung der Ausbildung wird die verlängerte Rahmenfrist aufgehoben. Sind die Voraussetzungen nach Artikel 8 AVIG erfüllt, so
-kann am Folgetag eine neue Rahmenfrist für den Leistungsbezug eröffnet werden.233
-6 ...234
+kann am Folgetag eine neue Rahmenfrist für den Leistungsbezug eröffnet werden.235
+6 ...236
 7 Gesuche um Ausbildungszuschüsse müssen acht Wochen vor Beginn der Massnahme bei der kantonalen Amtsstelle eingereicht werden.
 
-228
-229
 230
-
 231
 232
+
 233
 234
+235
+236
 
 Eingefügt durch Ziff. I der V vom 11. Dez. 1995, in Kraft seit 1. Jan. 1996
 (AS 1996 295).
@@ -3301,7 +3303,7 @@ Arbeitslosenversicherung
 innert vier Wochen nach Zustellung des Gesuches mit.
 
 2. Abschnitt: Arbeit ausserhalb der Wohnortsregion
-Art. 91235
+Art. 91237
 
 Wohnortsregion
 (Art. 68 Abs. 1 Bst. a AVIG)
@@ -3333,7 +3335,7 @@ Beitrag an Wochenaufenthalter
 chenaufenthaltern bestimmt sich nach den vom WBF für Kursteilnehmer festgelegten Ansätzen (Art. 85 Abs. 3 Bst. a).
 2 Der Fahrkostenersatz bestimmt sich sinngemäss nach der Regelung über den Reisekostenersatz bei Kursbesuch (Art. 85 Abs. 2 und 3 Bst. b).
 
-Art. 94236
+Art. 94238
 
 Finanzielle Einbusse gegenüber der letzten Erwerbstätigkeit
 (Art. 68 Abs. 3 AVIG)
@@ -3341,7 +3343,7 @@ Finanzielle Einbusse gegenüber der letzten Erwerbstätigkeit
 Die versicherte Person erleidet eine finanzielle Einbusse, wenn bei ihrer neuen
 Tätigkeit:
 
-235
+237
 
 a.
 
@@ -3355,7 +3357,7 @@ sind als die entsprechenden Auslagen vor der Arbeitslosigkeit.
 
 Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011
 (AS 2011 1179).
-236 Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011
+238 Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011
 (AS 2011 1179).
 
 50
@@ -3367,11 +3369,11 @@ Art. 95
 837.02
 
 Auszahlung der Leistungen und Vorschuss
-(Art. 19 ATSG, 59c Abs. 1 und 68 AVIG)237
+(Art. 19 ATSG, 59c Abs. 1 und 68 AVIG)239
 
 1 Für die Frist zur Einreichung des Gesuches um einen Pendlerkostenbeitrag oder
 
-einen Beitrag an Wochenaufenthalter gilt Artikel 81e Absatz 1 sinngemäss.238
+einen Beitrag an Wochenaufenthalter gilt Artikel 81e Absatz 1 sinngemäss.240
 2 Der Versicherte muss der kantonalen Amtsstelle mit dem Gesuch um einen Pend-
 
 lerkostenbeitrag oder einen Beitrag an Wochenaufenthalter die von ihm gewählte
@@ -3387,7 +3389,7 @@ hat. Die Kasse darf einen Vorschuss bis zu zwei Dritteln des voraussichtlichen
 Monatsbetrages gewähren, wenn der Versicherte sonst in eine wirtschaftliche Notlage gerät.
 5 Die Leistungen werden nicht ausgerichtet, wenn sie der Versicherte nicht spätestens drei Monate nach Ablauf des Monats, in dem die betreffenden Kosten angefallen sind, geltend macht. Unzustellbare Beiträge verfallen nach drei Jahren.
 
-Art. 95a239
+Art. 95a241
 
 Planungsphase
 (Art. 71a Abs. 1 AVIG)
@@ -3396,21 +3398,21 @@ Als Planungsphase gilt der Zeitraum, den die versicherte Person zur Planung und
 Vorbereitung einer selbstständigen Erwerbstätigkeit benötigt. Sie beginnt mit der
 Bewilligung des Gesuches und endet nach dem Bezug der bewilligten Taggelder
 nach Artikel 95b.
-Art. 95b240
+Art. 95b242
 
-Gesuch um Taggelder241
-(Art. 71b Abs. 1 AVIG)242
+Gesuch um Taggelder243
+(Art. 71b Abs. 1 AVIG)244
 
 1 Das Gesuch muss mindestens enthalten:
 
 a.
 
-237
-238
 239
 240
 241
 242
+243
+244
 
 Angaben über die beruflichen Kenntnisse;
 
@@ -3452,10 +3454,10 @@ vorgesehenen Absatzmarkt und Kundenkreis,
 Gesuch einer formellen und einer summarischen materiellen Prüfung.
 3 Sie entscheidet innert vier Wochen nach Eingang des Gesuchs, ob Taggelder aus-
 
-gerichtet werden, und setzt deren Anzahl fest.243
-4 Taggelder werden nur einmal pro Rahmenfrist ausgerichtet.244
+gerichtet werden, und setzt deren Anzahl fest.245
+4 Taggelder werden nur einmal pro Rahmenfrist ausgerichtet.246
 
-Art. 95c245
+Art. 95c247
 
 Gesuch um Übernahme des Verlustrisikos ohne Taggelder
 (Art. 71b Abs. 2 AVIG)
@@ -3476,26 +3478,26 @@ zuständige Bürgschaftsorganisation entscheidet innert vier Wochen nach
 Zustellung des Gesuches und stellt eine Kopie ihres Entscheides der kantonalen
 Amtsstelle zu.
 
-4 Wird eine Bürgschaft nach dem Bundesgesetz vom 6. Oktober 2006246 über die
+4 Wird eine Bürgschaft nach dem Bundesgesetz vom 6. Oktober 2006248 über die
 Finanzhilfen an gewerbeorientierte Bürgschaftsorganisationen gewährt, so übernimmt der Ausgleichsfonds zugunsten der Bürgschaftsorganisation zusätzlich
 20 Prozent des Verlustrisikos. Die kantonale Amtsstelle erlässt eine Verfügung über
 den vom Ausgleichsfonds garantierten Betrag.
 
-243
+245
 
 Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003
 (AS 2003 1828).
-244 Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003
+246 Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003
 (AS 2003 1828).
-245 Eingefügt durch Ziff. I der V vom 11. Dez. 1995 (AS 1996 295). Fassung gemäss Ziff. I
+247 Eingefügt durch Ziff. I der V vom 11. Dez. 1995 (AS 1996 295). Fassung gemäss Ziff. I
 der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1179).
-246 SR 951.25
+248 SR 951.25
 
 52
 
 Arbeitslosenversicherungsverordnung
 
-Art. 95d247
+Art. 95d249
 
 837.02
 
@@ -3511,12 +3513,12 @@ nach Zustellung des Gesuchs und unterzieht dieses einer formellen Prüfung. Ansc
 Anzahl fest. Bei positivem Entscheid verweist sie die versicherte Person an die
 zuständige Bürgschaftsorganisation und stellt dieser eine Kopie der entsprechenden
 Verfügung zu. Sie weist die versicherte Person darauf hin, dass diese aus dem Grobprojekt der selbstständigen Erwerbstätigkeit ein ausgearbeitetes Projekt zuhanden
-der Bürgschaftsorganisation entwickeln muss.248
+der Bürgschaftsorganisation entwickeln muss.250
 3 Die versicherte Person hat das ausgearbeitete Projekt innert der ersten 35 Wochen
-kontrollierter Arbeitslosigkeit der zuständigen Bürgschaftsorganisation zur materiellen Prüfung zu unterbreiten.249
+kontrollierter Arbeitslosigkeit der zuständigen Bürgschaftsorganisation zur materiellen Prüfung zu unterbreiten.251
 4 Das weitere Verfahren richtet sich nach Artikel 95c Absätze 3 und 4.
 
-Art. 95e250
+Art. 95e252
 
 Abschluss der Planungsphase und Rahmenfrist
 (Art. 71d AVIG)
@@ -3524,19 +3526,19 @@ Abschluss der Planungsphase und Rahmenfrist
 1 Die Realisierung beziehungsweise Nichtrealisierung des Projekts ist der kantonalen
 
 Amtsstelle schriftlich mitzuteilen.
-2 ...251
+2 ...253
 3 Die verlängerte Rahmenfrist nach Artikel 71d Absatz 2 AVIG wird durch eine
 
 neue Rahmenfrist ersetzt, wenn nach Ausschöpfung des Taggeldhöchstanspruchs die
 Voraussetzungen für die Eröffnung einer neuen Rahmenfrist für den Leistungsbezug
-erfüllt sind.252
+erfüllt sind.254
 
-247
-248
 249
 250
 251
 252
+253
+254
 
 Eingefügt durch Ziff. I der V vom 11. Dez. 1995 (AS 1996 295). Fassung gemäss Ziff. I
 der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
@@ -3558,13 +3560,13 @@ der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1179).
 Arbeitslosenversicherung
 
 3. Abschnitt: Weitere Massnahmen
-Art. 96253
-Art. 96a254
-Art. 97255
+Art. 96255
+Art. 96a256
+Art. 97257
 
 Anrechenbare Kosten der Durchführung
 von Beschäftigungsmassnahmen
-(Art. 59cbis Abs. 2 AVIG)256
+(Art. 59cbis Abs. 2 AVIG)258
 
 1 Als
 
@@ -3611,23 +3613,23 @@ Anteil am Erlös wird dem Ausgleichsfonds zurückerstattet.
 
 verbunden werden.
 
-253
+255
 
 Aufgehoben durch Ziff. I der V vom 11. März 2011, mit Wirkung seit 1. April 2011
 (AS 2011 1179).
-254 Eingefügt durch Ziff. I 6 der V über das Stabilisierungsprogramm 1998 vom
+256 Eingefügt durch Ziff. I 6 der V über das Stabilisierungsprogramm 1998 vom
 11. Aug. 1999 (AS 1999 2387). Aufgehoben durch Ziff. I der V vom 11. März 2011, mit
 Wirkung seit 1. April 2011 (AS 2011 1179).
-255 Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003
+257 Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003
 (AS 2003 1828).
-256 Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011
+258 Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011
 (AS 2011 1179).
 
 54
 
 Arbeitslosenversicherungsverordnung
 
-Art. 97a257
+Art. 97a259
 
 837.02
 
@@ -3637,7 +3639,7 @@ Finanzielle Beteiligung des Praktikumsbetriebes
 Der Praktikumsbetrieb beteiligt sich mit 25 Prozent, mindestens aber mit 500 Franken am monatlichen Praktikums-Bruttotaggeld oder am Unterstützungsbeitrag nach
 Artikel 98. Bei Teilzeitarbeit wird dieser Mindestbetrag anteilsmässig gekürzt. Die
 kantonale Amtsstelle kann einen höheren Prozentsatz festlegen. Die Arbeitslosenkasse der versicherten Person rechnet am Ende der Massnahme mit dem Praktikumsbetrieb ab.
-Art. 97b258
+Art. 97b260
 
 Motivationssemester
 (Art. 59cbis Abs. 2, 59d, 64a Abs. 1 Bst. c und 5 AVIG)
@@ -3645,7 +3647,7 @@ Motivationssemester
 Wer während der Wartezeit an einem Motivationssemester teilnimmt, hat Anspruch
 auf einen monatlichen Unterstützungsbeitrag von durchschnittlich 450 Franken
 netto.
-Art. 98259
+Art. 98261
 
 Berufspraktikum
 (Art. 64a Abs. 1 Bst. b AVIG)
@@ -3653,7 +3655,7 @@ Berufspraktikum
 Versicherte Personen nach Artikel 6 Absatz 1ter, die an einem Berufspraktikum
 teilnehmen, haben während der Wartezeit Anspruch auf einen Unterstützungsbeitrag
 in Höhe des Mindesttaggeldes nach Artikel 81b.
-Art. 98a260
+Art. 98a262
 
 Massnahmen zu Gunsten von Personen, die von Arbeitslosigkeit
 bedroht sind
@@ -3665,13 +3667,13 @@ gilt für alle im Betrieb von Arbeitslosigkeit bedrohten Personen. Die kantonale
 Amtsstelle leitet das Gesuch mit einer Stellungnahme innert zwei Wochen nach
 dessen Zustellung an die Ausgleichsstelle weiter. Diese entscheidet innert einer
 Woche. Vorbehalten bleibt Artikel 59c Absatz 4 AVIG.
-Art. 98b261
+Art. 98b263
 
-257
-258
 259
 260
 261
+262
+263
 
 Eingefügt durch Ziff. I der V vom 11. Dez. 1995 (AS 1996 295). Fassung gemäss Ziff. I
 der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1179).
@@ -3691,12 +3693,12 @@ mit Wirkung seit 1. Juli 2003 (AS 2003 4863).
 
 Arbeitslosenversicherung
 
-Art. 99262
-Art. 99a263
+Art. 99264
+Art. 99a265
 Art. 100
 
 Beiträge zur Förderung der Arbeitsmarktforschung
-(Art. 73 AVIG)264
+(Art. 73 AVIG)266
 
 1 Als anrechenbare Kosten gelten in der Regel:
 
@@ -3719,21 +3721,21 @@ die Arbeitslosenversicherung.
 3 Die Zusprechung von Beiträgen kann mit Auflagen verbunden werden.
 4 Gesuche für Beiträge müssen der Ausgleichsstelle in der Regel mindestens drei
 
-Monate vor dem geplanten Projektbeginn eingereicht werden.265
-5 Der Empfänger der Beiträge berichtet der Ausgleichsstelle zuhanden der Aufsichtskommission über die Forschungsergebnisse.266
+Monate vor dem geplanten Projektbeginn eingereicht werden.267
+5 Der Empfänger der Beiträge berichtet der Ausgleichsstelle zuhanden der Aufsichtskommission über die Forschungsergebnisse.268
 
-Art. 101–102267
-Art. 102a–102b268
-Art. 102c269
+Art. 101–102269
+Art. 102a–102b270
+Art. 102c271
 
-262
-263
 264
 265
 266
 267
 268
 269
+270
+271
 
 56
 
@@ -3780,31 +3782,31 @@ Verwaltung des Betriebskapitals
 1 Die Kassen verwenden das Betriebskapital für die laufenden Auszahlungen. Sie
 
 sorgen für ausreichende Liquidität und für die sichere Aufbewahrung der Vermögenswerte.
-2 ...270
+2 ...272
 
-Art. 106271
-Art. 107272
+Art. 106273
+Art. 107274
 
 Monatliche Betriebsrechnung
 (Art. 81 Abs. 1 Bst. c AVIG)
 
 Die Kassen erstellen auf Ende jedes Monats nach den Weisungen der Ausgleichsstelle eine Betriebsrechnung samt den erforderlichen statistischen Angaben. Sie reichen sie bis spätestens am 10. des folgenden Monats der Ausgleichsstelle ein.
-Art. 108273
+Art. 108275
 
 Rechnungsführung und Rechnungsabschluss
 (Art. 81 Abs. 1 Bst. e AVIG)
 
 1 Die Kassen führen ihre Bücher nach den Weisungen der Ausgleichsstelle.
 
-270
+272
 
 Aufgehoben durch Ziff. I der V vom 11. März 2011, mit Wirkung seit 1. April 2011
 (AS 2011 1179).
-271 Aufgehoben durch Ziff. I der V vom 22. Nov. 2000, mit Wirkung seit 1. Jan. 2001
+273 Aufgehoben durch Ziff. I der V vom 22. Nov. 2000, mit Wirkung seit 1. Jan. 2001
 (AS 2000 2921).
-272 Fassung gemäss Ziff. I der V vom 11. Dez. 1995, in Kraft seit 1. Jan. 1996
+274 Fassung gemäss Ziff. I der V vom 11. Dez. 1995, in Kraft seit 1. Jan. 1996
 (AS 1996 295).
-273 Fassung gemäss Ziff. I der V vom 28. Aug. 1991, in Kraft seit 1. Jan. 1992
+275 Fassung gemäss Ziff. I der V vom 28. Aug. 1991, in Kraft seit 1. Jan. 1992
 (AS 1991 2132).
 
 57
@@ -3816,11 +3818,11 @@ Arbeitslosenversicherung
 2 Das Rechnungsjahr entspricht dem Kalenderjahr. Die Kassen reichen Betriebs-
 
 rechnung und Bilanz des Rechnungsjahres bis Ende Januar der Ausgleichsstelle
-ein.274
+ein.276
 
 Zweites Kapitel: Übrige Durchführungsstellen
 1. Abschnitt: Ausgleichsstelle
-Art. 109275
+Art. 109277
 
 Prüfung der Geschäftsführung bei den ALV-Durchführungsstellen
 (Art. 83 und 92 AVIG)
@@ -3840,11 +3842,11 @@ c.
 
 Revision der Auszahlungen und Arbeitgeberkontrollen (Art. 110);
 
-d.276 Prüfung des Gesetzesvollzugs der zuständigen Amtsstellen.
+d.278 Prüfung des Gesetzesvollzugs der zuständigen Amtsstellen.
 2 Die Ausgleichsstelle kann eine Treuhandstelle mit der Prüfung beauftragen.
-3 ...277
+3 ...279
 
-Art. 109a278
+Art. 109a280
 
 Prüfung der Rechnungsführung und des Inventars
 (Art. 83 Abs. 1 Bst. c AVIG)
@@ -3860,11 +3862,11 @@ als Revisionsstelle keine Nachteile zu gewärtigen sind. Auftraggeber gegenüber
 Treuhandstelle ist in jedem Fall die Ausgleichsstelle. Die beauftragte Treuhandstelle
 ist an die Weisungen der Ausgleichsstelle gebunden.
 
-274
-275
 276
 277
 278
+279
+280
 
 58
 
@@ -3881,7 +3883,7 @@ Eingefügt durch Ziff. I der V vom 11. Dez. 1995, in Kraft seit 1. Jan. 1996
 
 Arbeitslosenversicherungsverordnung
 
-Art. 109b279
+Art. 109b281
 
 837.02
 
@@ -3893,40 +3895,40 @@ und stichprobenweise die EDV-Anwendungen sowie die technischen Vorkehren und
 die Sicherheitsaspekte. Die Prüfung erstreckt sich insbesondere auf das Auszahlungssystem der Arbeitslosenkassen und die Buchhaltungs- und Finanzanwendungen.
 Art. 110
 
-Revision der Auszahlungen und Arbeitgeberkontrollen280
-(Art. 28 und 46 ATSG, Art. 83 Abs. 1 Bst. d und 83a Abs. 3 AVIG)281
+Revision der Auszahlungen und Arbeitgeberkontrollen282
+(Art. 28 und 46 ATSG, Art. 83 Abs. 1 Bst. d und 83a Abs. 3 AVIG)283
 
 1 Die Ausgleichsstelle prüft in regelmässigen Abständen vollumfänglich oder stich-
 
-probenweise, ob die Auszahlungen der Kassen rechtmässig sind.282
+probenweise, ob die Auszahlungen der Kassen rechtmässig sind.284
 2 Die Kassen bewahren die Akten über die Versicherungsfälle vollständig und ge-
 
 ordnet auf. Die Ausgleichsstelle kann jederzeit Einsicht nehmen.
 3 Die Kassenrevision erstreckt sich auf die Vorgänge seit der letzten Revision. Liegt
 
 die letzte Revision weniger als ein Jahr zurück, so können sämtliche Vorgänge der
-letzten zwölf Monate geprüft werden. Die strafrechtliche Verjährungsfrist ist massgebend, wenn durch eine strafbare Handlung auf die Auszahlung eingewirkt wurde.283
+letzten zwölf Monate geprüft werden. Die strafrechtliche Verjährungsfrist ist massgebend, wenn durch eine strafbare Handlung auf die Auszahlung eingewirkt wurde.285
 4 Die Ausgleichsstelle und die von ihr beauftragten Treuhandstellen prüfen stichpro-
 
-benweise bei den Arbeitgebern die ausbezahlten Kurzarbeits- und Schlechtwetterentschädigungen.284
+benweise bei den Arbeitgebern die ausbezahlten Kurzarbeits- und Schlechtwetterentschädigungen.286
 Art. 111
 
-Revisionsbericht und Verfügung285
-(Art. 83 Abs. 1 Bst. d, 83a Abs. 3 und 95 Abs. 2 und 3 AVIG)286
+Revisionsbericht und Verfügung287
+(Art. 83 Abs. 1 Bst. d, 83a Abs. 3 und 95 Abs. 2 und 3 AVIG)288
 
 1 Die Ausgleichsstelle hält das Ergebnis der Revision der Auszahlungen in einem
 
 schriftlichen Bericht fest und gibt es der Kasse sowie dem Träger in der Regel innert
 60 Tagen bekannt.
 
-279
-280
 281
 282
 283
 284
 285
 286
+287
+288
 
 Eingefügt durch Ziff. I der V vom 11. Dez. 1995, in Kraft seit 1. Jan. 1996
 (AS 1996 295).
@@ -3951,9 +3953,9 @@ Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003
 
 Arbeitslosenversicherung
 
-2 Sie eröffnet mittels Verfügung dem Arbeitgeber das Ergebnis der Arbeitgeberkontrolle. Der Arbeitslosenkasse obliegt das Inkasso allfälliger zurückgeforderter Beträge auf der Grundlage dieser Verfügung.287
+2 Sie eröffnet mittels Verfügung dem Arbeitgeber das Ergebnis der Arbeitgeberkontrolle. Der Arbeitslosenkasse obliegt das Inkasso allfälliger zurückgeforderter Beträge auf der Grundlage dieser Verfügung.289
 
-Art. 111a288
+Art. 111a290
 
 Mehrkosten im Rahmen der Arbeitgeberkontrollen im Falle
 missbräuchlicher Erwirkung von Leistungen
@@ -3966,7 +3968,7 @@ Kosten, welche die durchschnittlichen Kosten einer üblichen Arbeitgeberkontroll
 2 Die Ausgleichsstelle legt die zu berücksichtigenden Kosten in der Rückforderungs-
 
 verfügung fest.
-Art. 111b289
+Art. 111b291
 
 Sanktion bei missbräuchlicher Erwirkung von Kurzarbeits- oder
 Schlechtwetterentschädigung durch den Arbeitgeber
@@ -4002,13 +4004,13 @@ Weisungen und Verfügungen der Ausgleichsstelle
 
 derlichen Weisungen.
 
-287
+289
 
 Eingefügt durch Ziff. I der V vom 11. Dez. 1995 (AS 1996 295). Fassung gemäss
 Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
-288 Eingefügt durch Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003
+290 Eingefügt durch Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003
 (AS 2003 1828).
-289 Eingefügt durch Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003
+291 Eingefügt durch Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003
 (AS 2003 1828).
 
 60
@@ -4023,7 +4025,7 @@ dern sind, und belastet gleichzeitig der Kasse die entsprechenden Beträge.
 3 Für beanstandete Auszahlungen, die nicht zurückgefordert werden können, macht
 
 sie allfällige Schadenersatzansprüche gegenüber dem Träger geltend.
-Art. 114290
+Art. 114292
 
 Ersatzpflicht des Kassenträgers oder des Kantons
 (Art. 82, 83 Abs. 1 Bst. f und 85g AVIG)
@@ -4038,7 +4040,7 @@ Handlungen verursacht.
 3 Die Ausgleichsstelle widerruft die Verfügung, wenn auf Beschwerde des Leistungsempfängers rechtskräftig entschieden ist, dass die Auszahlung rechtmässig
 oder nicht zweifellos unrichtig war.
 
-Art. 114a291
+Art. 114a293
 
 Haftungsrisikovergütung an die Kassenträger und die Kantone
 (Art. 82 Abs. 5, 83 und 85g Abs. 5 AVIG)
@@ -4046,10 +4048,10 @@ Haftungsrisikovergütung an die Kassenträger und die Kantone
 Das WBF legt die Grundlage für die Berechnung der Haftungsrisikovergütung des
 Ausgleichsfonds an die Kassenträger und die Kantone sowie die Vergütungssumme
 und deren Ausrichtung fest.
-Art. 115292
+Art. 115294
 
 Befreiung von der Ersatzpflicht
-(Art. 82, 83 Abs. 1 Bst. f und 85g AVIG)293
+(Art. 82, 83 Abs. 1 Bst. f und 85g AVIG)295
 
 1 Die Ausgleichsstelle kann den Träger auf sein Gesuch hin von der Ersatzpflicht
 
@@ -4065,15 +4067,15 @@ Empfänger zurückgefordert hat.
 4 Artikel 114 sowie die Absätze 1 und 2 dieses Artikels gelten sinngemäss, wenn die
 
 Kasse von sich aus eine zu Unrecht erfolgte Auszahlung zurückfordert.
-290
+292
 
 Fassung gemäss Ziff. I der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011 mit Ausnahme
 von Abs. 2, in Kraft seit 1. April 2011 (AS 2010 5529).
-291 Eingefügt durch Ziff. I der V vom 15. Nov. 2000 (AS 2000 3097). Fassung gemäss Ziff. I
+293 Eingefügt durch Ziff. I der V vom 15. Nov. 2000 (AS 2000 3097). Fassung gemäss Ziff. I
 der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5529).
-292 Fassung gemäss Ziff. I der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001
+294 Fassung gemäss Ziff. I der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 3097).
-293 Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003
+295 Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003
 (AS 2003 1828).
 
 61
@@ -4082,7 +4084,7 @@ der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5529).
 
 Arbeitslosenversicherung
 
-Art. 115a294
+Art. 115a296
 Die Artikel 109–115 gelten sinngemäss auch für die Kantone bezüglich ihrer zuständigen Amtsstellen.
 Art. 116
 
@@ -4103,7 +4105,7 @@ Zuweisung der Mittel an die Kassen
 
 Bei der Zuweisung der Mittel an die Kassen berücksichtigt die Ausgleichsstelle den
 Stand des Betriebskapitals und den voraussichtlichen Bedarf.
-Art. 117a295
+Art. 117a297
 
 Anstellung von Personal zulasten des Ausgleichsfonds
 (Art. 92 Abs. 3 AVIG)
@@ -4130,11 +4132,11 @@ Art. 119
 
 1 Die örtliche Zuständigkeit der kantonalen Amtsstelle richtet sich:
 
-294
+296
 
 Eingefügt durch Ziff. I der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 3097).
-295 Eingefügt durch Ziff. I der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001
+297 Eingefügt durch Ziff. I der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 3097).
 
 62
@@ -4153,31 +4155,31 @@ b.
 
 für die Kurzarbeitsentschädigung nach dem Ort des Betriebes;
 
-c.296 für die Schlechtwetterentschädigung in der Schweiz nach dem Arbeitsort, im
+c.298 für die Schlechtwetterentschädigung in der Schweiz nach dem Arbeitsort, im
 Ausland nach dem Ort des Betriebes;
-d.297 für die Insolvenzentschädigung nach dem Ort des zuständigen Betreibungsund Konkursamtes. Unterliegt der Arbeitgeber nicht der Zwangsvollstreckung in der Schweiz, so richtet sich die Zuständigkeit nach dem früheren
+d.299 für die Insolvenzentschädigung nach dem Ort des zuständigen Betreibungsund Konkursamtes. Unterliegt der Arbeitgeber nicht der Zwangsvollstreckung in der Schweiz, so richtet sich die Zuständigkeit nach dem früheren
 Arbeitsort des Versicherten;
-e.298 für die Beiträge an Umschulungs- und Weiterbildungseinrichtungen sowie
+e.300 für die Beiträge an Umschulungs- und Weiterbildungseinrichtungen sowie
 an Programme zur vorübergehenden Beschäftigung nach dem Sitz der gesuchstellenden Institution;
-f.299 für Personen, die sich zur Stellensuche vorübergehend in der Schweiz aufhalten, nach Artikel 20a;
-g.300 für alle übrigen Fälle nach dem Wohnort des Versicherten.
+f.301 für Personen, die sich zur Stellensuche vorübergehend in der Schweiz aufhalten, nach Artikel 20a;
+g.302 für alle übrigen Fälle nach dem Wohnort des Versicherten.
 2 Massgebend ist der Zeitpunkt der Verfügung.
 3 Zuständig für die Beurteilung eines Gesuches um Erlass einer Rückforderung ist
 
 die kantonale Amtsstelle des Kantons, in dem der Versicherte bei Eröffnung der
-Rückforderungsverfügung seinen Wohnort hatte.301
+Rückforderungsverfügung seinen Wohnort hatte.303
 4 Zweifelt eine Amtsstelle an ihrer Zuständigkeit, so klärt sie diese zusammen mit
 
 jener Amtsstelle ab, die ebenfalls zuständig sein könnte. Können sich die beiden
-Amtsstellen nicht einigen, so wenden sie sich an die Ausgleichsstelle; diese bezeichnet die zuständige Amtsstelle.302
+Amtsstellen nicht einigen, so wenden sie sich an die Ausgleichsstelle; diese bezeichnet die zuständige Amtsstelle.304
 
-296
-297
 298
 299
 300
 301
 302
+303
+304
 
 Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011
 (AS 2011 1179).
@@ -4200,12 +4202,12 @@ Eingefügt durch Ziff. I der V vom 24. Nov. 1999, in Kraft seit 1. Jan. 2000
 
 Arbeitslosenversicherung
 
-Art. 119a303
+Art. 119a305
 
 Errichtung und Betrieb der Regionalen
 Arbeitsvermittlungszentren (RAV) und der Logistikstellen für
-arbeitsmarktliche Massnahmen (LAM-Stellen)304
-(Art. 85b, 85c und 85e AVIG)305
+arbeitsmarktliche Massnahmen (LAM-Stellen)306
+(Art. 85b, 85c und 85e AVIG)307
 
 1 Die Ausgleichsstelle erlässt Weisungen über die Errichtung und den Betrieb der
 
@@ -4231,13 +4233,13 @@ die rechtliche Stellung der Leitung und der Mitarbeitenden;
 
 d.
 
-die Vertretung gegenüber der Ausgleichsstelle.306
+die Vertretung gegenüber der Ausgleichsstelle.308
 
 4 Jedes RAV und jede LAM-Stelle ist an das AVAM angeschlossen und bearbeitet
 
 die für den Vollzug der Aufgaben sowie für statistische Zwecke relevanten Daten
-gemäss Artikel 83 Absatz 1 Buchstabe i AVIG.307
-Art. 119b308
+gemäss Artikel 83 Absatz 1 Buchstabe i AVIG.309
+Art. 119b310
 
 Anforderungen an die mit der öffentlichen Arbeitsvermittlung
 betrauten Personen
@@ -4251,12 +4253,12 @@ Ausbildung oder Berufserfahrung vorweisen.
 
 Arbeitsvermittlung betrauten Personen. Sie sorgen für eine spezifische Grundausbildung und eine adäquate Weiterbildung.
 
-303
-304
 305
 306
 307
 308
+309
+310
 
 64
 
@@ -4281,18 +4283,18 @@ Arbeitslosenversicherungsverordnung
 
 bereich geeignete Informatikmittel zur Verfügung. In besonderen Fällen kann sie
 selber Ausbildungskurse anbieten oder solche als obligatorisch erklären.
-Art. 119c309
+Art. 119c311
 
 Tripartite Kommission
 (Art. 85d und 113 Abs. 2 Bst. d AVIG)
 
 1 Der Kanton erstellt für seine tripartiten Kommissionen ein Geschäftsreglement mit
 deren Aufgaben, Kompetenzen und Organisation. Das Reglement wird der Ausgleichsstelle zur Kenntnisnahme zugestellt.
-2 ...310
+2 ...312
 3 Die Arbeitgeber- und Arbeitnehmervertreter erhalten Sitzungsgelder und Reiseentschädigungen. Die Ausgleichsstelle legt die Ansätze fest. Die Entschädigungen
 werden den Kantonen im Rahmen der Finanzierung der RAV vergütet.
 
-Art. 119cbis311 Zusammenarbeit mit privaten Stellenvermittlern
+Art. 119cbis313 Zusammenarbeit mit privaten Stellenvermittlern
 (Art. 85 Abs. 1 Bst. a und 85b Abs. 2 AVIG)
 1 Privaten Stellenvermittlern, die zur Erfüllung der Beratungs- und Vermittlungsauf-
 
@@ -4320,13 +4322,13 @@ der Entschädigung fest.
 betroffenen Versicherten oder Arbeitgeber an private Stellenvermittler oder an Dritte
 weitergegeben werden.
 
-309
+311
 
 Eingefügt durch Ziff. I der V vom 11. Dez. 1995 (AS 1996 295). Fassung gemäss Ziff. I
 der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
-310 Aufgehoben durch Ziff. I der V vom 11. März 2011, mit Wirkung seit 1. April 2011
+312 Aufgehoben durch Ziff. I der V vom 11. März 2011, mit Wirkung seit 1. April 2011
 (AS 2011 1179).
-311 Eingefügt durch Ziff. I der V vom 19. Nov. 2003, in Kraft seit 1. Jan. 2004
+313 Eingefügt durch Ziff. I der V vom 19. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4861).
 
 65
@@ -4335,7 +4337,7 @@ der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
 
 Arbeitslosenversicherung
 
-Art. 119d312
+Art. 119d314
 
 Interinstitutionelle Zusammenarbeit
 (Art. 85f und 92 Abs. 7 AVIG)
@@ -4377,8 +4379,8 @@ stellt der Ausgleichsstelle der Arbeitslosenversicherung jeweils bis am
 des Rechnungsjahres nach den einzelnen AHV-Ausgleichskassen aufgegliedert sind.
 
 5. Abschnitt: Aufsichtskommission
-Art. 121313
-Art. 121a314
+Art. 121315
+Art. 121a316
 
 Ausschuss der Aufsichtskommission
 (Art. 89 AVIG)
@@ -4386,20 +4388,20 @@ Ausschuss der Aufsichtskommission
 Die Aufsichtskommission kann Aufgaben nach Artikel 89 AVIG einem Ausschuss
 übertragen.
 
-312
+314
 
 Eingefügt durch Ziff. I der V vom 6. Nov. 1996 (AS 1996 3071). Fassung gemäss Ziff. I
 der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
-313 Aufgehoben durch Ziff. I der V vom 15. Nov. 2000, mit Wirkung seit. 1. Jan. 2001
+315 Aufgehoben durch Ziff. I der V vom 15. Nov. 2000, mit Wirkung seit. 1. Jan. 2001
 (AS 2000 3097).
-314 Eingefügt durch Ziff. I der V vom 28. Aug. 1991 (AS 1991 2132). Fassung gemäss Ziff. I
+316 Eingefügt durch Ziff. I der V vom 28. Aug. 1991 (AS 1991 2132). Fassung gemäss Ziff. I
 der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
 
 66
 
 Arbeitslosenversicherungsverordnung
 
-Art. 121b315
+Art. 121b317
 
 837.02
 
@@ -4429,7 +4431,7 @@ fest.
 4 AHV-Ausgleichskassen, die nachweisen, dass die Entschädigung die Kosten des
 Beitragsbezuges offensichtlich nicht deckt, können beim Bundesamt für Sozialversicherungen eine angemessene zusätzliche Entschädigung verlangen. Dieses Amt entscheidet im Einvernehmen mit dem SECO.
 
-Art. 122a316
+Art. 122a318
 
 Anrechenbare Kosten der RAV, der LAM-Stelle und der kantonalen
 Amtsstelle
@@ -4444,11 +4446,11 @@ im Einzelfall über die Anrechenbarkeit von Kosten.
 der RAV, der LAM-Stellen und der kantonalen Amtsstellen. Es legt die Bereitschaftskosten so fest, dass die bestehende Qualifikation des Personals erhalten bleibt
 und ein rascher Aufbau der Strukturen bei einem Wiederanstieg der Anzahl der
 Stellensuchenden gewährleistet ist.
-315
+317
 
 Eingefügt durch Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003
 (AS 2003 1828).
-316 Eingefügt durch Ziff. I der V vom 11. Dez. 1995 (AS 1996 295). Fassung gemäss Ziff. I
+318 Eingefügt durch Ziff. I der V vom 11. Dez. 1995 (AS 1996 295). Fassung gemäss Ziff. I
 der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 3097).
 
 67
@@ -4472,12 +4474,12 @@ den. Eine erste Teilzahlung von höchstens 30 Prozent erfolgt zu Jahresbeginn, w
 Abrechnung über die effektiv entstandenen Kosten des Vorjahres ein.
 8 Die Ausgleichsstelle prüft die Abrechnung nach den Vorgaben der Verordnung
 
-vom 29. Juni 2001317 über die Entschädigung der Kantone für den Vollzug des
-Arbeitslosenversicherungsgesetzes.318
+vom 29. Juni 2001319 über die Entschädigung der Kantone für den Vollzug des
+Arbeitslosenversicherungsgesetzes.320
 9 Die kantonale Amtsstelle führt über die mit Beiträgen der Arbeitslosenversicherung angeschafften Objekte ein Inventar. Solche Objekte dürfen nur mit Zustimmung der Ausgleichsstelle veräussert oder zweckentfremdet werden. Ihr Restwert
 muss bei der Abrechnung abgezogen werden.
 
-Art. 122b319
+Art. 122b321
 
 Vereinbarung mit den Trägern der Arbeitslosenkassen
 (Art. 92 Abs. 6 AVIG)
@@ -4519,13 +4521,13 @@ die Dauer der Vereinbarung und die Kündigung.
 
 reichten Wirkungen einer durch die Ausgleichsstelle geleiteten Kommission übertragen, in welcher die Kassen vertreten sind.
 
-317
-318
+319
+320
 
 SR 837.023.3
 Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003
 (AS 2003 1828).
-319 Eingefügt durch Ziff. I der V vom 6. Nov. 1996 (AS 1996 3071). Fassung gemäss Ziff. I
+321 Eingefügt durch Ziff. I der V vom 6. Nov. 1996 (AS 1996 3071). Fassung gemäss Ziff. I
 der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
 
 68
@@ -4538,7 +4540,7 @@ Arbeitslosenversicherungsverordnung
 
 die Vergütung seiner anrechenbaren Kosten auf Grund der erzielten Leistung festgelegt. Die Bemessung der Leistungsindikatoren erfolgt analog der Leistungsvereinbarung nach Artikel 92 Absatz 6 AVIG, die das WBF mit den anderen Kassenträgern abgeschlossen hat. Befindet sich die Leistung einer Arbeitslosenkasse innerhalb
 der neutralen Zone oder in der Bonuszone, so werden dem Träger 100 Prozent der
-anrechenbaren Kosten nach der Verordnung vom 12. Februar 1986320 über die
+anrechenbaren Kosten nach der Verordnung vom 12. Februar 1986322 über die
 Verwaltungskostenentschädigung der Arbeitslosenkassen entschädigt. Befindet sich
 die Leistung in der Maluszone, so wird die Malusregelung der Leistungsvereinbarung angewendet, die mit den anderen Trägern abgeschlossen wurde.
 4 Das WBF definiert die erforderliche Minimalstruktur für die Bereitschaftsfunktion
@@ -4546,7 +4548,7 @@ der Arbeitslosenkassen. Es legt die Bereitschaftskosten so fest, dass die besteh
 Qualifikation des Personals erhalten bleibt und ein rascher Aufbau der Strukturen
 bei einem Wiederanstieg der Anzahl der Arbeitslosen gewährleistet ist.
 
-Art. 122c321
+Art. 122c323
 
 Vereinbarung mit RAV, LAM-Stelle und kantonaler Amtsstelle
 (Art. 92 Abs. 7 AVIG)
@@ -4592,8 +4594,8 @@ systems in Abhängigkeit von den erzielten Wirkungen.
 
 das WBF per Verfügung darüber, in welchem Umfang diese angewendet wird.
 
-320
-321
+322
+323
 
 SR 837.12
 Eingefügt durch Ziff. I der V vom 15. Nov. 2000 (AS 2000 3097). Fassung gemäss Ziff. I
@@ -4605,10 +4607,10 @@ der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
 
 Arbeitslosenversicherung
 
-Art. 123322
+Art. 123324
 
 Vierter Titel: Verschiedene Bestimmungen
-Art. 124323
+Art. 124325
 
 Nachzahlungen an bevorschussende Dritte
 (Art. 94 Abs. 3 AVIG)
@@ -4627,11 +4629,11 @@ b.
 von Gesetzes wegen oder aufgrund eines Vertrages erbrachte Leistungen,
 soweit aus dem Gesetz oder dem Vertrag ein eindeutiges Rückforderungsrecht infolge der Nachzahlung abgeleitet werden kann.
 
-Art. 124a324
-Art. 125325
+Art. 124a326
+Art. 125327
 
 Aktenaufbewahrung
-(Art. 46 ATSG, 79, 81 Abs. 1 und 96b AVIG)326
+(Art. 46 ATSG, 79, 81 Abs. 1 und 96b AVIG)328
 
 1 Die Kassen bewahren ihre Bücher und Buchungsbelege zehn Jahre und die Akten
 
@@ -4645,11 +4647,11 @@ unbefugte Bearbeitung oder Kenntnisnahme und gegen unbefugte Aneignung angemesse
 können.
 4 Bei Auflösung der Kasse ist deren Träger für die ordnungsgemässe Aufbewahrung
 
-verantwortlich. Gibt es keinen Träger, so bezeichnet die Kasse mit dem Liquida322
-323
-324
+verantwortlich. Gibt es keinen Träger, so bezeichnet die Kasse mit dem Liquida324
 325
 326
+327
+328
 
 70
 
@@ -4684,11 +4686,11 @@ eidgenössischen Gesetzgebung über den Datenschutz enthält.
 Art. 126
 
 Datenschutzrechte der betroffenen Person
-(Art. 96b, 96c und 97a AVIG)327
+(Art. 96b, 96c und 97a AVIG)329
 
 1 Bei der Anmeldung und der Geltendmachung von Ansprüchen werden die betroffenen Personen orientiert über:
 
-a.328 den Zweck der Informationssysteme;
+a.330 den Zweck der Informationssysteme;
 b.
 
 die bearbeiteten Daten und über deren regelmässige Empfänger;
@@ -4717,20 +4719,20 @@ nicht mehr benötigte Daten vernichten.
 
 oder Vernichtung von Daten auch denjenigen Stellen mitgeteilt wird, an welche die
 Daten weitergegeben wurden.
-4 ...329
+4 ...331
 5 Beteiligen sich mehrere Durchführungsstellen an einem gemeinsamen Informa-
 
-tionssystem, so ist eine zu bezeichnen, die insgesamt die Verantwortung trägt.330
+tionssystem, so ist eine zu bezeichnen, die insgesamt die Verantwortung trägt.332
 
-327
+329
 
 Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3945).
-328 Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2921).
-329 Aufgehoben durch Ziff. I der V vom 22. Nov. 2000, mit Wirkung seit 1. Jan. 2001
-(AS 2000 2921).
 330 Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2921).
+331 Aufgehoben durch Ziff. I der V vom 22. Nov. 2000, mit Wirkung seit 1. Jan. 2001
+(AS 2000 2921).
+332 Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2921).
 
 71
@@ -4739,7 +4741,7 @@ Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
 
 Arbeitslosenversicherung
 
-Art. 126a331
+Art. 126a333
 
 Kosten der Bekanntgabe und Publikation von Daten
 (Art. 97a Abs. 6 AVIG)
@@ -4747,15 +4749,15 @@ Kosten der Bekanntgabe und Publikation von Daten
 1 In den Fällen nach Artikel 97a Absatz 4 AVIG wird eine Gebühr erhoben, wenn
 
 die Datenbekanntgabe zahlreiche Kopien oder andere Vervielfältigungen oder besondere Nachforschungen erfordert. Die Höhe dieser Gebühr entspricht den in den
-Artikeln 14 und 16 der Verordnung vom 10. September 1969332 über Kosten und
+Artikeln 14 und 16 der Verordnung vom 10. September 1969334 über Kosten und
 Entschädigungen im Verwaltungsverfahren festgesetzten Beträgen.
 2 Für Publikationen nach Artikel 97a Absatz 3 AVIG wird eine kostendeckende
 Gebühr erhoben.
 3 Die Gebühr kann wegen Bedürftigkeit der gebührenpflichtigen Person oder aus
 anderen wichtigen Gründen ermässigt oder erlassen werden.
 
-Art. 127333
-Art. 128334
+Art. 127335
+Art. 128336
 
 Zuständigkeit des kantonalen Versicherungsgerichts
 (Art. 100 Abs. 3 AVIG)
@@ -4765,22 +4767,22 @@ Zuständigkeit des kantonalen Versicherungsgerichts
 Beschwerden gegen Kassenverfügungen richtet sich sinngemäss nach Artikel 119.
 2 Zuständig für die Beurteilung von Beschwerden gegen Verfügungen einer kantonalen Amtsstelle ist das Versicherungsgericht desselben Kantons.
 
-Art. 128a335
+Art. 128a337
 
 Übriges Verfahren
-(Art. 34 ATSG, 102 AVIG)336
+(Art. 34 ATSG, 102 AVIG)338
 
 1 Die Entscheide der letzten kantonalen Instanz sind den Parteien, der Vorinstanz,
 
 der kantonalen Amtsstelle und dem SECO zu eröffnen.
 2 Dem SECO sind überdies zu eröffnen:
 
-331
-332
 333
 334
 335
 336
+337
+338
 
 72
 
@@ -4815,7 +4817,7 @@ c.
 
 Einstellungsverfügungen nach Artikel 30 Absatz 4 AVIG;
 
-d.337 ...
+d.339 ...
 e.
 
 Verfügungen nach Artikel 36 Absatz 4 und Artikel 45 Absatz 4 AVIG;
@@ -4840,8 +4842,8 @@ Einspracheentscheide über Verfügungen, die gemäss Buchstaben a–h dem
 SECO zu eröffnen sind, sowie Einspracheentscheide, die von einer anderen
 als der verfügenden Stelle erlassen werden (Art. 100 Abs. 2 AVIG).
 
-Art. 129338
-Art. 129a339
+Art. 129340
+Art. 129a341
 
 Verhältnis zum europäischen Recht
 
@@ -4850,24 +4852,24 @@ AVIG sind diejenigen Mitgliedstaaten der Europäischen Union, für die das in Ar
 Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit gilt.
 
 Fünfter Titel: Schlussbestimmungen
-Art. 130340
+Art. 130342
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 25. Februar 1986341 über die Verwaltungskostenbeschwerden
+Die Verordnung vom 25. Februar 1986343 über die Verwaltungskostenbeschwerden
 der Arbeitslosenkassen wird aufgehoben
-Art. 131342
+Art. 131344
 
 Änderung bisherigen Rechts
 
-...343
-337
-338
+...345
 339
 340
 341
 342
 343
+344
+345
 
 Aufgehoben durch Ziff. I der V vom 28. Mai 2003, mit Wirkung seit 1. Juli 2003
 (AS 2003 1828).
@@ -4888,8 +4890,8 @@ Die Änderung kann unter AS 2011 1179 konsultiert werden.
 
 Arbeitslosenversicherung
 
-Art. 131a344
-Art. 132345
+Art. 131a346
+Art. 132347
 
 Inkrafttreten
 
@@ -4898,20 +4900,20 @@ Inkrafttreten
 am 1. Januar 1984 in Kraft.
 2 Artikel 76 Absätze 1 Buchstabe c und 2 tritt am 1. Januar 1985 in Kraft.
 
-Schlussbestimmung der Änderung vom 25. April 1985346
-Schlussbestimmungen der Änderung vom 6. November 1996347
-Übergangsbestimmung zur Änderung vom 2. März 2012348
+Schlussbestimmung der Änderung vom 25. April 1985348
+Schlussbestimmungen der Änderung vom 6. November 1996349
+Übergangsbestimmung zur Änderung vom 2. März 2012350
 In Bezug auf Island, Liechtenstein, und Norwegen gilt bis zum Inkrafttreten der
-Änderung vom 12. November 2015349 von Anhang K des Übereinkommens vom 4.
-Januar 1960350 zur Errichtung der Europäischen Freihandelsassoziation das bisherige Recht.
+Änderung vom 12. November 2015351 von Anhang K des Übereinkommens vom 4.
+Januar 1960352 zur Errichtung der Europäischen Freihandelsassoziation das bisherige Recht.
 
-344
-345
 346
 347
 348
 349
 350
+351
+352
 
 74
 
@@ -4930,7 +4932,7 @@ SR 0.632.31
 
 Arbeitslosenversicherungsverordnung
 
-Anhang351
+Anhang353
 (Art. 41c Abs. 9)
 
 Erhöhung der Anzahl der Taggelder in Kantonen,
@@ -4989,7 +4991,7 @@ Kanton Jura
 1. November 2010–
 31. März 2011
 
-351
+353
 
 Eingefügt durch Ziff. I der V vom 6. Nov. 1996 (AS 1996 3071). Bereinigt gemäss
 Ziff. I der V vom 18. Aug. 2010 (AS 2010 3563), vom 17. Sept. 2010 (AS 2010 4129),
