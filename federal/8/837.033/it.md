@@ -4,8 +4,8 @@ sr: "837.033"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/169"
 title: "Ordinanza del 20 marzo 2020 sulle misure nel settore dell'assicurazione contro la disoccupazione riguardo al coronavirus (COVID-19) (Ordinanza COVID-19 assicurazione contro la disoccupazione)"
 lang: "it"
-version: "2020-03-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/169/20200326/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-169-20200326-it-pdf-a.pdf"
+version: "2020-04-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/169/20200409/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-169-20200409-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 sulle misure nel settore dell’assicurazione contro la
 disoccupazione riguardo al coronavirus (COVID-19)
 (Ordinanza COVID-19 assicurazione contro la disoccupazione)
-del 20 marzo 2020 (Stato 26 marzo 2020)
+del 20 marzo 2020 (Stato 9 aprile 2020)
 
 Il Consiglio federale svizzero,
 visto l’articolo 185 capoverso 3 della Costituzione federale1,
@@ -128,11 +128,15 @@ Art. 8e19
 In deroga all’articolo 22 capoverso 1 OADI20, il primo colloquio di consulenza e di
 controllo si svolge telefonicamente ed entro 30 giorni dalla data in cui l’assicurato si
 è annunciato per il collocamento.
-Art. 9
-1 La presente ordinanza entra retroattivamente in vigore il 17 marzo 2020.
-2 Fatto salvo l’articolo 8, si applica per un periodo di sei mesi dalla data d’entrata in
+Art. 8f21
+1 In deroga agli articoli 31 capoverso 3 lettera a e 33 capoverso 1 lettera b LADI22, il
 
-vigore.
+lavoratore su chiamata il cui grado di occupazione mensile subisce forti oscillazioni
+(superiori al 20 per cento) ha altresì diritto all’indennità per lavoro ridotto se lavora
+da oltre sei mesi nell’azienda che chiede il lavoro ridotto.
+2 Il servizio competente determina la perdita di lavoro in base agli ultimi sei o dodici
+
+mesi e prende in considerazione la perdita di lavoro più favorevole per il lavoratore.
 
 11
 12
@@ -144,6 +148,9 @@ vigore.
 18
 19
 20
+21
+
+22
 
 Introdotto dal n. I dell’O del 25 mar. 2020, in vigore dal 26 mar. 2020 (RU 2020 1075).
 RS 837.0
@@ -155,11 +162,74 @@ RS 837.02
 RS 818.101.24
 Introdotto dal n. I dell’O del 25 mar. 2020, in vigore dal 26 mar. 2020 (RU 2020 1075).
 RS 837.02
+Introdotto dal n. I 1 dell’O dell’8 apr. 2020 sui provvedimenti complementari nel settore
+dell’assicurazione contro la disoccupazione in relazione al coronavirus, in vigore dal
+9 apr. al 31 ago. 2020 (RU 2020 1201).
+RS 837.0
 
 3
 
 837.033
 
+Assicurazione contro la disoccupazione
+
+Art. 8g23
+1 In deroga all’articolo 35 capoverso 1bis LADI24, la perdita di lavoro può ammonta-
+
+re ad oltre l’85 per cento dell’orario normale di lavoro per più di quattro periodi di
+conteggio.
+2 Il diritto attuale al numero massimo di quattro periodi di conteggio per i quali la
+
+perdita di lavoro ammonta ad oltre l’85 per cento non è toccato.
+Art. 8h25
+In deroga all’articolo 41 capoverso 3 LADI26, il lavoratore non è tenuto a comunicare al datore di lavoro il reddito conseguito, durante il periodo di lavoro ridotto,
+grazie all’occupazione provvisoria o a un’attività indipendente.
+Art. 8i27
+1 Durante il periodo di validità della presente ordinanza, la perdita di guadagno
+
+computabile è calcolata in procedura sommaria e l’indennità per lavoro ridotto
+dell’80 per cento è versata in forma forfettaria.
+2 La percentuale della perdita di lavoro imputabile a motivi economici risulta dal
+rapporto tra la somma delle ore che le persone interessate dal lavoro ridotto hanno
+perso per questi motivi e la somma delle ore che le persone aventi diritto
+all’indennità devono effettuare.
+3 La perdita di guadagno computabile corrisponde alla percentuale della perdita di
+lavoro imputabile a motivi economici rispetto alla somma dei guadagni determinanti
+di tutte le persone aventi diritto all’indennità.
+
+Art. 928
+1 La presente ordinanza e tutte le sue modifiche29 entrano retroattivamente in vigore
+
+il 1° marzo 2020.
+
+2 Fatto salvo l’articolo 8, si applica fino al 31 agosto 2020.
+
+23
+
+24
+25
+
+26
+27
+
+28
+
+29
+
 4
 
-Assicurazione contro la disoccupazione
+Introdotto dal n. I 1 dell’O dell’8 apr. 2020 sui provvedimenti complementari nel settore
+dell’assicurazione contro la disoccupazione in relazione al coronavirus, in vigore dal
+9 apr. al 31 ago. 2020 (RU 2020 1201).
+RS 837.0
+Introdotto dal n. I 1 dell’O dell’8 apr. 2020 sui provvedimenti complementari nel settore
+dell’assicurazione contro la disoccupazione in relazione al coronavirus, in vigore dal
+9 apr. al 31 ago. 2020 (RU 2020 1201).
+RS 837.0
+Introdotto dal n. I 1 dell’O dell’8 apr. 2020 sui provvedimenti complementari nel settore
+dell’assicurazione contro la disoccupazione in relazione al coronavirus, in vigore dal
+9 apr. al 31 ago. 2020 (RU 2020 1201).
+Nuovo testo giusta dal n. I 1 dell’O dell’8 apr. 2020 sui provvedimenti complementari nel
+settore dell’assicurazione contro la disoccupazione in relazione al coronavirus, in vigore
+dal 9 apr. al 31 ago. 2020 (RU 2020 1201).
+RU 2020 877 1075 1201
