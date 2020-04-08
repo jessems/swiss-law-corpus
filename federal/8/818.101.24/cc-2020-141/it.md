@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/141"
 title: "Ordinanza 2 del 13 marzo 2020 sui provvedimenti per combattere il coronavirus (COVID 19) (Ordinanza 2 COVID 19)"
 lang: "it"
-version: "2020-04-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/141/20200404/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-141-20200404-it-pdf-a.pdf"
+version: "2020-04-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/141/20200409/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-141-20200409-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui provvedimenti per combattere il coronavirus
 818.101.24
 
 (Ordinanza 2 COVID-19)
-del 13 marzo 2020 (Stato 4 aprile 2020)
+del 13 marzo 2020 (Stato 9 aprile 2020)
 
 Il Consiglio federale svizzero,
 visto l’articolo 7 della legge del 28 settembre 20121 sulle epidemie;
@@ -1308,26 +1308,29 @@ Lotta contro le malattie
 
 4 L’articolo 4a si applica fino al 15 giugno 2020.96
 5 ...97
-6 I provvedimenti di cui al capitolo 3 (art. 5–8) e all’articolo 10f capoversi 1, 2
+6 ...98
+7 I provvedimenti di cui al capitolo 3 (art. 5–8) e all’articolo 10f capoversi 1, 2
 
-lettera a e 3 si applicano fino al 19 aprile 2020.98
+lettera a e 3 si applicano fino al 26 aprile 2020.99
 
 96
 97
 98
+99
 
 20
 
 Nuovo testo giusta il n. I dell’O del 18 mar. 2020, in vigore dal 19 mar. 2020
 (RU 2020 841).
 Abrogato dal n. I dell’O del 16 mar. 2020, con effetto dal 17 mar. 2020 (RU 2020 783).
-Introdotto dal n. I dell’O del 16 mar. 2020 (RU 2020 783). Nuovo testo giusta il n. I
-dell’O del 1° apr. 2020, in vigore dal 2 apr. 2020 (RU 2020 1131).
+Introdotto dal n. I dell’O del 16 mar. 2020 (RU 2020 783). Abrogato dal n. I dell’O dell’8
+apr. 2020, con effetto dal 9 apr. 2020 (RU 2020 1199).
+Introdotto dal n. I dall’O dell’8 apr. 2020, in vigore dal 9 apr. 2020 (RU 2020 1199).
 
 Ordinanza 2 COVID-19
 
 818.101.24
-Allegato 199
+Allegato 1100
 (art. 2 cpv. 2)
 
 Elenco dei Paesi e delle regioni a rischio
@@ -1335,7 +1338,7 @@ Tutti gli Stati Schengen (eccettuato il Principato del Liechtenstein), compreso 
 traffico aereo
 Tutti gli altri Stati (traffico aereo)
 
-99
+100
 
 Originario allegato. Nuovo testo giusta il n. I dell’O del DFGP del 24 mar. 2020, in
 vigore dal 25 mar. 2020 (RU 2020 1059).
@@ -1346,13 +1349,13 @@ vigore dal 25 mar. 2020 (RU 2020 1059).
 
 Lotta contro le malattie
 
-Allegato 2100
+Allegato 2101
 (art. 4 cpv. 3)
 
 Restrizioni del traffico transfrontaliero delle persone
 Nei confronti dei voli provenienti dall’estero si applica quanto segue:
 
-100
+101
 
 22
 
@@ -1377,13 +1380,13 @@ n. I dell’O del DFGP del 24 mar. 2020, in vigore dal 25 mar. 2020 (RU 2020 105
 
 Ordinanza 2 COVID-19
 
-Allegato 3101
+Allegato 3102
 (art. 4b cpv. 1)
 
 Materiale soggetto al controllo delle esportazioni
 1. Dispositivi di protezione
 I dispositivi elencati nel presente allegato sono conformi alle disposizioni
-dell’ODPI102.
+dell’ODPI103.
 Categoria
 
 Descrizione
@@ -1405,12 +1408,12 @@ e mascherine facciali,
 – riutilizzabili (possibilità di pulizia
 e disinfezione) o monouso
 
-101
+102
 
 Introdotto dal n. II dell’O del 25 mar. 2020, in vigore dal 26 mar. 2020 (RU 2020 1065).
 Nuovo testo giusta il n. II cpv. 1 dell’O del 3 apr. 2020 (Approvvigionamento di materiale
 medico importante), in vigore dal 4 apr. 2020 (RU 2020 1155).
-102 RS 930.115
+103 RS 930.115
 
 23
 
@@ -1563,7 +1566,7 @@ ex 3004.9000)
 Ordinanza 2 COVID-19
 
 818.101.24
-Allegato 4103
+Allegato 4104
 (art. 4d cpv. 1)
 
 Elenco dei medicamenti, dei dispositivi medici e dei dispositivi
@@ -1595,7 +1598,7 @@ di protezione importanti (materiale medico importante)
 24. Amoxicillina-acido clavulanico
 25. Piperacillina/Tazobactam
 26. Meropenem
-103
+104
 
 Introdotto dal n. II cpv. 2 dell’O del 3 apr. 2020 (Approvvigionamento di materiale
 medico importante), in vigore dal 4 apr. 2020 (RU 2020 1155).
@@ -1641,7 +1644,7 @@ per incontinenza, collettori rettali, articoli per l’igiene del cavo orofaring
 Ordinanza 2 COVID-19
 
 818.101.24
-Allegato 5104
+Allegato 5105
 (art. 4l)
 
 Elenco dei principi attivi per il trattamento della COVID-19
@@ -1650,7 +1653,7 @@ Elenco dei principi attivi per il trattamento della COVID-19
 3. Remdesivir
 4. Tocilizumab somm. intravenosa in mg
 
-104
+105
 
 Introdotto dal n. II cpv. 2 dell’O del 3 apr. 2020 (Approvvigionamento di materiale
 medico importante), in vigore dal 4 apr. 2020 (RU 2020 1155).

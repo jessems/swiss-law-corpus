@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/141"
 title: "Verordnung 2 vom 13. März 2020 über Massnahmen zur Bekämpfung des Coronavirus (COVID-19) (COVID-19-Verordnung 2)"
 lang: "en"
-version: "2020-04-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/141/20200404/en/pdf-a/fedlex-data-admin-ch-eli-cc-2020-141-20200404-en-pdf-a.pdf"
+version: "2020-04-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/141/20200409/en/pdf-a/fedlex-data-admin-ch-eli-cc-2020-141-20200409-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Ordinance
 on Measures to Combat the
 Coronavirus (COVID-19)
 (COVID-19 Ordinance 2)
-of 13 March 2020 (Status as of 4 April 2020)
+of 13 March 2020 (Status as of 9 April 2020)
 
 The Swiss Federal Council,
 on the basis of Article 7 of the Epidemics Act of 28 September 20121,
@@ -1328,9 +1328,10 @@ months from its commencement in accordance with paragraph 1.93
 
 4 Article 4a applies until 15 June 2020.94
 5 ...95
-6 The measures under Chapter 3 (Art. 5–8) and Article 10f paragraphs 1, 2 letter a
+6 ...96
+7 The measures under Chapter 3 (Art. 5–8) and Article 10f paragraphs 1, 2 letter a
 
-and 3 apply until 19 April 2020.96
+and 3 apply until 26 April 2020.97
 
 90
 91
@@ -1339,6 +1340,7 @@ and 3 apply until 19 April 2020.96
 94
 95
 96
+97
 
 Inserted by No I of the O of 1 April 2020 (Channelling of Border Traffic), in force since
 2 April 2020 (AS 2020 1137).
@@ -1349,8 +1351,9 @@ Amended by No I of the O of 18 March 2020, in force since 19 March 2020
 (AS 2020 841).
 Repealed by No I of the O of 16 March 2020, with effect from 17 March 2020
 (AS 2020 783).
-Inserted by No I of the O of 16 March 2020 (AS 2020 783). Amended by No I of the O of
-1 April 2020, in force since 2 April 2020 (AS 2020 1131).
+Inserted by No I of the O of 16 March 2020 (AS 2020 783). Repealed by No I of the O of
+8 April 2020, with effect from 9 April 2020 (AS 2020 1199).
+Inserted by No I of the O of 8 April 2020, in force since 9 April 2020 (AS 2020 1199).
 
 19
 
@@ -1358,7 +1361,7 @@ Inserted by No I of the O of 16 March 2020 (AS 2020 783). Amended by No I of the
 
 Disease Control
 
-Annex 197
+Annex 198
 (Art. 2 para. 2)
 
 List of high-risk countries and areas
@@ -1366,7 +1369,7 @@ All Schengen states (with the exception of the Principality of Liechtenstein), i
 case including civil aviation from such States)
 All other states (civil aviation from such States)
 
-97
+98
 
 20
 
@@ -1376,13 +1379,13 @@ Originally Annex. Amended by No I of the FDJP O of 24 March 2020, in force since
 COVID-19 Ordinance 2
 
 818.101.24
-Annex 298
+Annex 299
 (Art. 4 para. 3)
 
 Restrictions on cross-border passenger transport
 The following applies to flights from abroad:
 
-98
+99
 
 1.
 
@@ -1406,11 +1409,11 @@ Inserted by No II para. 2 of the O of 18 March 2020, in force since 19 March 202
 
 Disease Control
 
-Annex 399
+Annex 3100
 (Art. 4b para. 1)
 
 Protective equipment
-The equipment listed in this Annex corresponds to the provisions the PPE Ordinance100.
+The equipment listed in this Annex corresponds to the provisions the PPE Ordinance101.
 Category
 
 Description
@@ -1446,12 +1449,12 @@ equipment as described below
 – Reusable (can be cleaned and
 disinfected) and single-use items
 
-99
+100
 
 Inserted by No II of the O of 25 March 2020 (AS 2020 1065). Amended by No II para.1
 of the O of 3 April 2020 (Provision of Essential Medical Goods), in force since
 4 April 2020 (AS 2020 1155).
-100 SR 930.115
+101 SR 930.115
 
 22
 
@@ -1561,7 +1564,7 @@ ex 3004.9000)
 COVID-19 Ordinance 2
 
 818.101.24
-Annex 4101
+Annex 4102
 (Art. 4d para. 1)
 
 List of important medicinal products, medical devices and
@@ -1594,7 +1597,7 @@ substances
 24. Co-Amoxicillin
 25. Piperacillin/Tazobactam
 26. Meropenem
-101
+102
 
 Inserted by No II para.2 of the O of 3 April 2020 (Provision of Essential Medical Goods),
 in force since 4 April 2020 (AS 2020 1155).
@@ -1641,7 +1644,7 @@ faecal collectors, oral hygiene items)
 COVID-19 Ordinance 2
 
 818.101.24
-Annex 5102
+Annex 5103
 (Art. 4l)
 
 List of active substances for the treatment of COVID-19
@@ -1650,7 +1653,7 @@ List of active substances for the treatment of COVID-19
 3. Remdesivir
 4. Tocilizumab i.v.in mg
 
-102
+103
 
 Inserted by No II para.2 of the O of 3 April 2020 (Provision of Essential Medical Goods),
 in force since 4 April 2020 (AS 2020 1155).

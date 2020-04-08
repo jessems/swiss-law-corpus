@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/141"
 title: "Verordnung 2 vom 13. März 2020 über Massnahmen zur Bekämpfung des Coronavirus (COVID-19) (COVID-19-Verordnung 2)"
 lang: "de"
-version: "2020-04-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/141/20200404/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-141-20200404-de-pdf-a.pdf"
+version: "2020-04-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/141/20200409/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-141-20200409-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Coronavirus (COVID-19)
 818.101.24
 
 (COVID-19-Verordnung 2)
-vom 13. März 2020 (Stand am 4. April 2020)
+vom 13. März 2020 (Stand am 9. April 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 7 des Epidemiengesetzes vom 28. September 20121,
@@ -1309,9 +1309,9 @@ Uhr in Kraft.
 für die Dauer von 6 Monaten ab Inkrafttreten nach Absatz 1.93
 4 Artikel 4a gilt bis zum 15. Juni 2020.94
 5 ...95
-6 Die Massnahmen nach dem 3. Kapitel (Art. 5–8) sowie Artikel 10f Absätze 1, 2
-
-Buchstabe a und 3 gelten bis zum 19. April 2020.96
+6 ...96
+7 Die Massnahmen nach dem 3. Kapitel (Art. 5–8) sowie Artikel 10f Absätze 1, 2
+Buchstabe a und 3 gelten bis zum 26. April 2020.97
 
 91
 92
@@ -1319,6 +1319,7 @@ Buchstabe a und 3 gelten bis zum 19. April 2020.96
 94
 95
 96
+97
 
 20
 
@@ -1331,20 +1332,22 @@ Fassung gemäss Ziff. I der V vom 18. März 2020, in Kraft seit 19. März 2020
 (AS 2020 841).
 Aufgehoben durch Ziff. I der V vom 16. März 2020, mit Wirkung seit 17. März 2020
 (AS 2020 783).
-Eingefügt durch Ziff. I der V vom 16. März 2020 (AS 2020 783). Fassung gemäss Ziff. I
-der V vom 1. April 2020, in Kraft seit 2. April 2020 (AS 2020 1131).
+Eingefügt durch Ziff. I der V vom 16. März 2020 (AS 2020 783). Aufgehoben durch
+Ziff. I der V vom 8. April 2020, mit Wirkung seit 9. April 2020 (AS 2020 1199).
+Eingefügt durch Ziff. I der V vom 8. April 2020, in Kraft seit 9. April 2020
+(AS 2020 1199).
 
 COVID-19-Verordnung 2
 
 818.101.24
-Anhang 197
+Anhang 198
 (Art. 2 Abs. 2)
 
 Liste der Risikoländer und -regionen
 Alle Schengen-Staaten (ausser Fürstentum Liechtenstein), jeweils inkl. Luftverkehr
 Alle anderen Staaten (Luftverkehr)
 
-97
+98
 
 Ursprünglich Anhang. Fassung gemäss Ziff. I der V des EJPD vom 24. März 2020, in
 Kraft seit 25. März 2020 (AS 2020 1059).
@@ -1355,13 +1358,13 @@ Kraft seit 25. März 2020 (AS 2020 1059).
 
 Krankheitsbekämpfung
 
-Anhang 298
+Anhang 299
 (Art. 4 Abs. 3)
 
 Einschränkungen des grenzüberschreitenden Personenverkehrs
 Für Flüge aus dem Ausland gilt:
 
-98
+99
 
 22
 
@@ -1386,12 +1389,12 @@ Ziff. I der V des EJPD vom 24. März 2020, in Kraft seit 25. März 2020 (AS 2020
 
 COVID-19-Verordnung 2
 
-Anhang 399
+Anhang 3100
 (Art. 4b Abs. 1)
 
 1. Schutzausrüstung
 Die in diesem Anhang aufgeführte Ausrüstung entspricht den Bestimmungen der
-PSAV100.
+PSAV101.
 Kategorie
 
 Beschreibung
@@ -1431,12 +1434,12 @@ beschrieben umfassen
 (können gereinigt und desinfiziert
 werden) und Einwegartikel
 
-99
+100
 
 Eingefügt durch Ziff. II der V vom 25. März 2020 (AS 2020 1065). Fassung gemäss
 Ziff. II Abs. 1 der V vom 3. April 2020 (Versorgung mit wichtigen medizinischen
 Gütern), in Kraft seit 4. April 2020 (AS 2020 1155).
-100 SR 930.115
+101 SR 930.115
 
 23
 
@@ -1569,7 +1572,7 @@ ex 3004.9000)
 
 Krankheitsbekämpfung
 
-Anhang 4101
+Anhang 4102
 (Art. 4d Abs. 1)
 
 Liste der wichtigen Arzneimittel, Medizinprodukte und
@@ -1601,7 +1604,7 @@ Schutzausrüstungen (wichtige medizinische Güter)
 24. Co-Amoxicillin
 25. Piperacillin/Tazobactam
 26. Meropenem
-101
+102
 
 26
 
@@ -1648,7 +1651,7 @@ Rectalkollektoren, Artikel zur Mund- und Rachenhygiene)
 
 Krankheitsbekämpfung
 
-Anhang 5102
+Anhang 5103
 (Art. 4l)
 
 Liste der Wirkstoffe für die Behandlung von COVID-19
@@ -1657,7 +1660,7 @@ Liste der Wirkstoffe für die Behandlung von COVID-19
 3. Remdesivir
 4. Tocilizumab i.v.in mg
 
-102
+103
 
 28
 
