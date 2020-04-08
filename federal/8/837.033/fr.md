@@ -4,8 +4,8 @@ sr: "837.033"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/169"
 title: "Ordonnance du 20 mars 2020 sur les mesures dans le domaine de l'assurance-chômage en lien avec le coronavirus (COVID-19) (Ordonnance COVID-19 assurance-chômage)"
 lang: "fr"
-version: "2020-03-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/169/20200326/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-169-20200326-fr-pdf-a.pdf"
+version: "2020-04-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/169/20200409/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-169-20200409-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance
 sur les mesures dans le domaine de l’assurance-chômage
 en lien avec le coronavirus (COVID-19)
 (Ordonnance COVID-19 assurance-chômage)
-du 20 mars 2020 (Etat le 26 mars 2020)
+du 20 mars 2020 (Etat le 9 avril 2020)
 
 Le Conseil fédéral suisse,
 vu l’art. 185, al. 3, de la Constitution1,
@@ -125,11 +125,10 @@ Art. 8e19
 En dérogation à l’art. 22, al. 1, OACI20, le premier entretien de conseil et de contrôle
 est mené par téléphone dans les 30 jours qui suivent l’inscription au service de
 l’emploi.
-Art. 9
-1 La présente ordonnance entre en vigueur avec effet rétroactif le 17 mars 202021.
-2 Elle a effet pour une durée de 6 mois à compter de la date de l’entrée en vigueur,
-
-excepté l’art. 8.
+Art. 8f21
+1 En dérogation aux art. 31, al. 3, let. a, et 33, al. 1, let. b, LACI22, le travailleur sur
+appel dont le taux d’occupation mensuel est soumis à de fortes fluctuations (plus de
+20 %) a aussi droit à la réduction de l’horaire de travail pour autant que son emploi
 
 11
 12
@@ -142,6 +141,8 @@ excepté l’art. 8.
 19
 20
 21
+
+22
 
 Introduit par le ch. I de l’O du 25 mars 2020, en vigueur depuis le 26 mars 2020
 (RO 2020 1075).
@@ -157,13 +158,89 @@ RS 818.101.24
 Introduit par le ch. I de l’O du 25 mars 2020, en vigueur depuis le 26 mars 2020
 (RO 2020 1075).
 RS 837.02
-Publication urgente du 20 mars 2020 au sens de l’art. 7, al. 3, de la loi sur les publications
-officielles du 18 juin 2004 (RS 170.512)
+Introduit par le ch. I 1 de l’O du 8 avr. 2020 sur des mesures complémentaires dans le
+domaine de l’assurance-chômage en lien avec le coronavirus, en vigueur du 9 avr. au
+31 août 2020 (RO 2020 1201).
+RS 837.0
 
 3
 
 837.033
 
+Assurance-chômage
+
+dans l’entreprise demandant la réduction de l’horaire de travail dure depuis plus de
+6 mois.
+2 L’autorité compétente détermine la perte de travail sur la base des 6 ou 12 derniers
+
+mois et prend en compte la perte de travail la plus favorable au travailleur.
+Art. 8g23
+1 En dérogation à l’art. 35, al. 1bis, LACI24, l’entreprise dont la perte de travail est
+
+supérieure à 85 % de l’horaire normal de l’entreprise peut excéder quatre périodes
+de décompte.
+2 Le droit actuel au nombre maximum de quatre périodes de décompte pour lesquelles la perte de travail est supérieure à 85 % n’en est pas affecté.
+
+Art. 8h25
+En dérogation à l’art. 41, al. 3, LACI26, le travailleur ne déclare pas à l’employeur le
+revenu qu’il tire d’une occupation provisoire ou d’une activité indépendante pendant
+la période où l’horaire de travail est réduit.
+Art. 8i27
+1 Durant la période où la présente ordonnance s’applique, la perte de gain à prendre
+
+en considération est calculée par une procédure sommaire, et l’indemnité de 80 % en
+cas de réduction de l’horaire de travail est versée sous la forme d’un forfait.
+2 La proportion de la perte de travail due à des raisons économiques est déterminée
+par le rapport entre la somme des heures perdues pour ces raisons par les personnes
+concernées par la réduction de l’horaire de travail et la somme des heures effectuées
+en temps normal par l’ensemble des personnes ayant droit à l’indemnité.
+3 La perte de gain à prendre en considération correspond à la proportion de la perte
+de travail due à des raisons économiques rapportée à la somme des gains déterminants de toutes les personnes ayant droit à l’indemnité.
+
+23
+
+24
+25
+
+26
+27
+
 4
+
+Introduit par le ch. I 1 de l’O du 8 avr. 2020 sur des mesures complémentaires dans le
+domaine de l’assurance-chômage en lien avec le coronavirus, en vigueur du 9 avr. au
+31 août 2020 (RO 2020 1201).
+RS 837.0
+Introduit par le ch. I 1 de l’O du 8 avr. 2020 sur des mesures complémentaires dans le
+domaine de l’assurance-chômage en lien avec le coronavirus, en vigueur du 9 avr. au
+31 août 2020 (RO 2020 1201).
+RS 837.0
+Introduit par le ch. I 1 de l’O du 8 avr. 2020 sur des mesures complémentaires dans le
+domaine de l’assurance-chômage en lien avec le coronavirus, en vigueur du 9 avr. au
+31 août 2020 (RO 2020 1201).
+
+O COVID-19 assurance-chômage
+
+837.033
+
+Art. 928
+1 La présente ordonnance et toutes ses modifications29 entrent en vigueur avec effet
+rétroactif au 1er mars 2020.
+2 Elle a effet jusqu’au 31 août 2020, à l’exception de l’art. 8.
+
+28
+
+29
+
+Nouvelle teneur selon le ch. I 1 de l’O du 8 avr. 2020 sur des mesures complémentaires
+dans le domaine de l’assurance-chômage en lien avec le coronavirus, en vigueur du 9 avr.
+au 31 août 2020 (RO 2020 1201).
+RO 2020 877 1075 1201
+
+5
+
+837.033
+
+6
 
 Assurance-chômage
