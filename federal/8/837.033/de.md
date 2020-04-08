@@ -4,8 +4,8 @@ sr: "837.033"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/169"
 title: "Verordnung vom 20. März 2020 über Massnahmen im Bereich der Arbeitslosenversicherung im Zusammenhang mit dem Coronavirus (Covid-19) (Covid-19-Verordnung Arbeitslosenversicherung)"
 lang: "de"
-version: "2020-03-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/169/20200326/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-169-20200326-de-pdf-a.pdf"
+version: "2020-04-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/169/20200409/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-169-20200409-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ mit dem Coronavirus (COVID-19)
 837.033
 
 (COVID-19-Verordnung Arbeitslosenversicherung)
-vom 20. März 2020 (Stand am 26. März 2020)
+vom 20. März 2020 (Stand am 9. April 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 185 Absatz 3 der Bundesverfassung1,
@@ -94,11 +94,11 @@ Art. 8a9
 
 2
 
-Fassung gemäss Ziff. I der V vom 25. März 2020, in Kraft seit vom 26. März 2020
+Fassung gemäss Ziff. I der V vom 25. März 2020, in Kraft seit 26. März 2020
 (AS 2020 1075).
 SR 837.0
 SR 837.0
-Eingefügt durch Ziff. I der V vom 25. März 2020, in Kraft seit vom 26. März 2020
+Eingefügt durch Ziff. I der V vom 25. März 2020, in Kraft seit 26. März 2020
 (AS 2020 1075).
 SR 837.0
 
@@ -126,12 +126,12 @@ Art. 8e19
 In Abweichung von Artikel 22 Absatz 1 AVIV20 muss das erste Beratungs- und
 Kontrollgespräch telefonisch und innerhalb von 30 Tagen nach der Anmeldung zur
 Arbeitsvermittlung geführt werden.
-Art. 9
-1 Diese Verordnung tritt rückwirkend auf den 17. März 2020 in Kraft.
-2 Sie gilt mit Ausnahme von Artikel 8 für die Dauer von sechs Monaten ab Inkraft-
+Art. 8f21
+1 In Abweichung von den Artikeln 31 Absatz 3 Buchstabe a und 33 Absatz 1 Buch-
 
-treten.
-
+stabe b AVIG22 haben Arbeitnehmerinnen und Arbeitnehmer auf Abruf, deren
+Beschäftigungsgrad starken Schwankungen unterliegt (mehr als 20 Prozent), ebenfalls Anspruch auf Kurzarbeitsentschädigung, sofern sie seit mehr als 6 Monaten in
+dem Unternehmen arbeiten, das Kurzarbeit anmeldet.
 11
 12
 13
@@ -142,26 +142,109 @@ treten.
 18
 19
 20
+21
 
-Eingefügt durch Ziff. I der V vom 25. März 2020, in Kraft seit vom 26. März 2020
+22
+
+Eingefügt durch Ziff. I der V vom 25. März 2020, in Kraft seit 26. März 2020
 (AS 2020 1075).
 SR 837.0
 SR 837.02
-Eingefügt durch Ziff. I der V vom 25. März 2020, in Kraft seit vom 26. März 2020
+Eingefügt durch Ziff. I der V vom 25. März 2020, in Kraft seit 26. März 2020
 (AS 2020 1075).
 SR 837.0
-Eingefügt durch Ziff. I der V vom 25. März 2020, in Kraft seit vom 26. März 2020
+Eingefügt durch Ziff. I der V vom 25. März 2020, in Kraft seit 26. März 2020
 (AS 2020 1075).
 SR 837.02
 SR 818.101.24
-Eingefügt durch Ziff. I der V vom 25. März 2020, in Kraft seit vom 26. März 2020
+Eingefügt durch Ziff. I der V vom 25. März 2020, in Kraft seit 26. März 2020
 (AS 2020 1075).
 SR 837.02
+Eingefügt durch Ziff. I 1 der V vom 8. April 2020 über ergänzende Massnahmen im
+Zusammenhang mit dem Coronavirus im Bereich der Arbeitslosenversicherung, in Kraft
+vom 9. April 2020 bis zum 31. Aug. 2020 (AS 2020 1201).
+SR 837.0
 
 3
 
 837.033
 
+Arbeitslosenversicherung
+
+2 Die zuständige Behörde bestimmt den Arbeitsausfall auf der Basis der letzten 6
+
+oder 12 Monate und rechnet den für die jeweilige Arbeitnehmerin oder den jeweiligen Arbeitnehmer günstigsten Arbeitsausfall an.
+Art. 8g23
+1 In
+
+Abweichung von Artikel 35 Absatz 1bis AVIG24 können Unternehmen mit
+einem Arbeitsausfall von über 85 Prozent der normalen betrieblichen Arbeitszeit
+vier Abrechnungsperioden überschreiten.
+
+2 Der Anspruch auf die Höchstanzahl von vier Abrechnungsperioden, für die der
+
+Arbeitsausfall über 85 Prozent liegt, ist davon nicht betroffen.
+Art. 8h25
+In Abweichung von Artikel 41 Absatz 3 AVIG26 müssen Arbeitnehmerinnen und
+Arbeitnehmer das während der Kurzarbeit durch Zwischenbeschäftigung oder
+selbstständige Tätigkeit erzielte Einkommen dem Arbeitgeber nicht mitteilen.
+Art. 8i27
+1 Während der Gültigkeit dieser Verordnung wird der anrechenbare Verdienstausfall
+im summarischen Verfahren berechnet, und die Kurzarbeitsentschädigung von
+80 Prozent wird als Pauschale ausgerichtet.
+2 Der
+
+prozentuale wirtschaftlich bedingte Arbeitsausfall bestimmt sich aus dem
+Verhältnis der Summe wirtschaftlich bedingter Ausfallstunden der von Kurzarbeit
+betroffenen Personen zur Summe der Sollstunden aller anspruchsberechtigten Personen.
+
+3 Der anrechenbare Verdienstausfall entspricht dem Anteil des wirtschaftlich be-
+
+dingten Arbeitsausfalls an der der Summe der massgebenden Verdienste aller anspruchsberechtigen Personen.
+Art. 928
+1 Diese Verordnung einschliesslich ihrer bisherigen Änderungen29 gilt rückwirkend
+seit dem 1. März 2020.
+23
+
+24
+25
+
+26
+27
+
+28
+
 4
+
+Eingefügt durch Ziff. I 1 der V vom 8. April 2020 über ergänzende Massnahmen im
+Zusammenhang mit dem Coronavirus im Bereich der Arbeitslosenversicherung, in Kraft
+vom 9. April 2020 bis zum 31. Aug. 2020 (AS 2020 1201).
+SR 837.0
+Eingefügt durch Ziff. I 1 der V vom 8. April 2020 über ergänzende Massnahmen im
+Zusammenhang mit dem Coronavirus im Bereich der Arbeitslosenversicherung, in Kraft
+vom 9. April 2020 bis zum 31. Aug. 2020 (AS 2020 1201).
+SR 837.0
+Eingefügt durch Ziff. I 1 der V vom 8. April 2020 über ergänzende Massnahmen im
+Zusammenhang mit dem Coronavirus im Bereich der Arbeitslosenversicherung, in Kraft
+vom 9. April 2020 bis zum 31. Aug. 2020 (AS 2020 1201).
+Fassung gemäss Ziff. I 1 der V vom 8. April 2020 über ergänzende Massnahmen im
+Zusammenhang mit dem Coronavirus im Bereich der Arbeitslosenversicherung, in Kraft
+vom 9. April 2020 bis zum 31. Aug. 2020 (AS 2020 1201).
+
+COVID-19-Verordnung Arbeitslosenversicherung
+
+837.033
+
+2 Sie gilt mit Ausnahme von Artikel 8 bis zum 31. August 2020.
+
+29
+
+AS 2020 877 1075 1201
+
+5
+
+837.033
+
+6
 
 Arbeitslosenversicherung
