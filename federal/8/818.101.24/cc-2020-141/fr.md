@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/141"
 title: "Ordonnance 2 du 13 mars 2020 sur les mesures destinées à lutter contre le coronavirus (COVID-19) (Ordonnance 2 COVID-19)"
 lang: "fr"
-version: "2020-04-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/141/20200404/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-141-20200404-fr-pdf-a.pdf"
+version: "2020-04-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/141/20200409/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-141-20200409-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance 2
 sur les mesures destinées à lutter contre le coronavirus
 (COVID-19)
 (Ordonnance 2 COVID-19)
-du 13 mars 2020 (Etat le 4 avril 2020)
+du 13 mars 2020 (Etat le 9 avril 2020)
 
 Le Conseil fédéral suisse,
 vu l’art. 7 de la loi du 28 septembre 2012 sur les épidémies1,
@@ -1387,16 +1387,20 @@ O 2 COVID-19
 818.101.24
 
 5 ...96
-6 Les mesures prévues au chap. 3 (art. 5 à 8) et l’art. 10f, al. 1, 2, let. a, et 3, ont effet
+6 ...97
+7 Les mesures prévues au chap. 3 (art. 5 à 8) et à l’art. 10f, al. 1, 2, let. a, et 3, ont
 
-jusqu’au 19 avril 2020.97
+effet jusqu’au 26 avril 2020.98
 
 96
 97
+98
 
 Abrogé par le ch. I de l’O du 16 mars 2020, avec effet au 17 mars 2020 (RO 2020 783).
-Introduit par le ch. I de l’O du 16 mars 2020 (RO 2020 783). Nouvelle teneur selon le
-ch. I de l’O du 1er avr. 2020, en vigueur depuis le 2 avr. 2020 (RO 2020 1131).
+Introduit par le ch. I de l’O du 16 mars 2020 (RO 2020 783). Abrogé par le ch. I de l’O du
+8 avr. 2020, avec effet au 9 avr. 2020 (RO 2020 1199).
+Introduit par le ch. I de l’O du 8 avr. 2020, en vigueur depuis le 9 avr. 2020
+(RO 2020 1199).
 
 21
 
@@ -1404,14 +1408,14 @@ ch. I de l’O du 1er avr. 2020, en vigueur depuis le 2 avr. 2020 (RO 2020 1131)
 
 Lutte contre les maladies
 
-Annexe 198
+Annexe 199
 (art. 2, al. 2)
 
 Liste des pays et régions à risque
 Tous les États Schengen (à l’exception de la Principauté de Liechtenstein), y compris le trafic aérien
 Tous les autres États (trafic aérien)
 
-98
+99
 
 22
 
@@ -1421,13 +1425,13 @@ vigueur depuis le 25 mars 2020 (RO 2020 1059).
 O 2 COVID-19
 
 818.101.24
-Annexe 299
+Annexe 2100
 (art. 4, al. 3)
 
 Limitation du trafic transfrontalier des personnes
 Pour les vols en provenance de l’étranger, les règles suivantes s’appliquent :
 
-99
+100
 
 1.
 
@@ -1454,13 +1458,13 @@ selon le ch. I de l’O du DFJP du 24 mars 2020, en vigueur depuis le 25 mars 20
 
 Lutte contre les maladies
 
-Annexe 3100
+Annexe 3101
 (art. 4b, al. 1)
 
 Biens soumis au contrôle à l’exportation
 1. Équipements de protection
 Les équipements énumérés dans la présente annexe sont conformes aux dispositions
-de l’OEPI101.
+de l’OEPI102.
 Catégorie
 
 Description
@@ -1499,12 +1503,12 @@ tels que décrits ci-dessous
 – Réutilisables (peuvent être nettoyés
 ou désinfectés) ou jetables
 
-100
+101
 
 Introduite par le ch. II de l’O du 25 mars 2020 (RO 2020 1065). Nouvelle teneur selon le
 ch. II al. 1 de l’O du 3 avr. 2020 (Approvisionnement en biens médicaux importants), en
 vigueur depuis le 4 avr. 2020 (RO 2020 1155).
-101 RS 930.115
+102 RS 930.115
 
 24
 
@@ -1624,7 +1628,7 @@ ex 3004.9000)
 O 2 COVID-19
 
 818.101.24
-Annexe 4102
+Annexe 4103
 (art. 4d, al. 1)
 
 Liste des médicaments, dispositifs médicaux et équipements
@@ -1657,7 +1661,7 @@ mentionnées
 24. Co-Amoxicilline
 25. Pipéracilline/Tazobactam
 26. Méropénem
-102
+103
 
 Introduite par le ch. II al. 2 de l’O du 3 avr. 2020 (Approvisionnement en biens médicaux
 importants), en vigueur depuis le 4 avr. 2020 (RO 2020 1155).
@@ -1703,7 +1707,7 @@ couches, entérocollecteurs rectaux, articles pour l’hygiène buccale et de la
 O 2 COVID-19
 
 818.101.24
-Annexe 5103
+Annexe 5104
 (art. 4l)
 
 Liste des substances actives pour le traitement du COVID-19
@@ -1712,7 +1716,7 @@ Liste des substances actives pour le traitement du COVID-19
 3. Remdésivir
 4. Tocilizumab i.v. en mg
 
-103
+104
 
 Introduite par le ch. II al. 2 de l’O du 3 avr. 2020 (Approvisionnement en biens médicaux
 importants), en vigueur depuis le 4 avr. 2020 (RO 2020 1155).
