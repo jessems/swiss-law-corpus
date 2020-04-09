@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordonnance du DFI du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "fr"
-version: "2020-03-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20200311/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20200311-fr-pdf-a.pdf"
+version: "2020-04-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20200410/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20200410-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ réglant les échanges d’importation, de transit
 et d’exportation d’animaux et de produits animaux
 avec les pays tiers
 (OITE-PT-DFI)
-du 18 novembre 2015 (Etat le 11 mars 2020)
+du 18 novembre 2015 (Etat le 10 avril 2020)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 5, al. 2 et 3, 8, al. 3, 13, al. 1, 15, al. 1, 20, al. 2, 21, al. 3, 30, al. 2,
@@ -255,8 +255,8 @@ du 14 janv. 2016 (RO 2016 55), du 27 mai 2016 (RO 2016 1661), du 11 oct. 2016
 25 juil. 2019 (RO 2019 2271), du 22 août 2019 (RO 2019 2631), du 31 oct. 2019
 (RO 2019 3301), du 12 nov. 2019 (RO 2019 3535), du 18 nov. 2019 (RO 2019 3689),
 du 19 déc. 2019 (RO 2019 4727),du 23 déc. 2019 (RO 2019 5019), du 7 janv. 2020
-(RO 2020 35), du 5 mars 2020 (RO 2020 635) et du 9 mars 2020, en vigueur depuis le
-11 mars 2020 (RO 2020 771).
+(RO 2020 35), du 5 mars 2020 (RO 2020 635) et du 8 avr. 2020, en vigueur depuis le
+10 avr. 2020 (RO 2020 1205).
 
 4
 
@@ -609,8 +609,8 @@ les modèles de certificats pour l’importation de certains produits à
 base de viande et d’estomacs, vessies et boyaux traités destinés à
 la consommation humaine en provenance de pays tiers, et abrogeant la
 décision 2005/432/CE, JO L 312 du 30.11.2007, p. 49; modifiée
-en dernier lieu par le règlement (UE) 2019/2124, JO L 321 du
-12.12.2019, p. 73.
+en dernier lieu par le règlement d’exécution (UE) 2020/386, JO L 73
+du 10.3.2020, p. 1
 
 46. Décision
 2008/636/CE
@@ -634,8 +634,8 @@ Règlement (CE) no 798/2008 de la Commission du 8 août 2008
 établissant une liste des pays tiers, territoires, zones ou compartiments
 en provenance desquels les volailles et les produits de volailles peuvent être importés dans la Communauté et transiter par celle-ci ainsi
 que les règles en matière de certification vétérinaire, JO L 226 du
-23.8.2008, p. 1; modifié en dernier lieu par le règlement (UE)
-2020/352, JO L 65 du 4.3.2020, p. 4.
+23.8.2008, p. 1; modifié en dernier lieu par le règlement d’exécution
+(UE) 2020/393, JO L 76 du 12.3.2020, p. 1
 
 50. Décision
 2008/866/CE
@@ -731,7 +731,7 @@ ou territoires en provenance desquels l’introduction dans l’Union
 européenne de certains animaux et viandes fraîches est autorisée, et
 définissant les exigences applicables en matière de certification
 vétérinaire, JO L 73 du 20.3.2010, p. 1; modifié en dernier lieu par
-le règlement (UE) 2019/2124, JO L 321 du 12.12.2019, p. 73.
+le règlement d’exécution (UE) 2020/386, JO L 73 du 10.3.2020, p. 1
 
 60. Règlement (UE)
 no 605/2010
@@ -977,7 +977,7 @@ Règlement d’exécution (UE) 2018/659 de la Commission du
 12 avril 2018 relatif aux conditions d’entrée dans l’Union d’équidés
 vivants et de sperme, d’ovules et d’embryons d’équidés, JO L 110 du
 30.4.2018, p. 1 ; modifié en dernier lieu par le règlement d’exécution
-(UE) 2019/2147, JO L 325 du 16.12.2019, p. 99.
+(UE) 2020/485, JO L 103 du 3.4.2020, p. 10
 
 89. Décision
 d’exécution (UE)
