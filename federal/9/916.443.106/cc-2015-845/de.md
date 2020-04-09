@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Verordnung des EDI vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (EDAV-DS-EDI)"
 short: "EDAV-DS-EDI"
 lang: "de"
-version: "2020-03-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20200311/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20200311-de-pdf-a.pdf"
+version: "2020-04-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20200410/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20200410-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI
 über die Ein-, Durch- und Ausfuhr von Tieren und
 Tierprodukten im Verkehr mit Drittstaaten
 (EDAV-DS-EDI)
-vom 18. November 2015 (Stand am 11. März 2020)
+vom 18. November 2015 (Stand am 10. April 2020)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 5 Absätze 2 und 3, 8 Absatz 3, 13 Absatz 1, 15 Absatz 1,
@@ -237,18 +237,17 @@ Richtlinie
 5
 
 Bereinigt gemäss Ziff. I der V des BLV vom 21. Dez. 2015 (AS 2015 5939), vom
-14. Jan. 2016 (AS 2016 55), vom 27. Mai 2016 (AS 2016 1661), vom 11. Okt. 2016
-(AS 2016 3437), vom 31. Okt. 2016 (AS 2016 3697), vom 3. Nov. 2016 (AS 2016 3701),
-vom 30. Jan. 2017 (AS 2017 471), vom 24. März 2017 (AS 2017 1679), vom
-27. Juni 2017 (AS 2017 3635), vom 8. Aug. 2017 (AS 2017 3969), vom 27. Nov. 2017
-(AS 2017 6507), vom 29. Dez. 2017 (AS 2018 1), vom 27. Sept. 2018 (AS 2018 3261),
-vom 27. März 2019 (AS 2019 1049), vom 2. April 2019 (AS 2019 1087), vom
-27. Juni 2019 (AS 2019 1955), vom 25. Juli 2019 (AS 2019 2271), vom 22. Aug. 2019
-(AS 2019 2631), vom 31. Okt. 2019 (AS 2019 3301), vom 12. Nov. 2019
-(AS 2019 3535), vom 18. Nov. 2019 (AS 2019 3689), vom 19. Dez. 2019
-(AS 2019 4727), vom 23. Dez. 2019 (AS 2019 5019), vom 7. Jan. 2020 (AS 2020 35),
-vom 5. März 2020 (AS 2020 635) und vom 7. März 2020, in Kraft seit 11. März 2020
-(AS 2020 771).
+14. Jan. 2016 (AS 2016 55), vom 27. Mai 2016 (AS 2016 1661), vom 11. Okt. 2016 (AS
+2016 3437), vom 31. Okt. 2016 (AS 2016 3697), vom 3. Nov. 2016 (AS 2016 3701), vom
+30. Jan. 2017 (AS 2017 471), vom 24. März 2017 (AS 2017 1679), vom 27. Juni 2017
+(AS 2017 3635), vom 8. Aug. 2017 (AS 2017 3969), vom 27. Nov. 2017 (AS 2017 6507),
+vom 29. Dez. 2017 (AS 2018 1), vom 27. Sept. 2018 (AS 2018 3261), vom 27. März
+2019 (AS 2019 1049), vom 2. April 2019 (AS 2019 1087), vom 27. Juni 2019 (AS 2019
+1955), vom 25. Juli 2019 (AS 2019 2271), vom 22. Aug. 2019 (AS 2019 2631), vom 31.
+Okt. 2019 (AS 2019 3301), vom 12. Nov. 2019 (AS 2019 3535), vom 18. Nov. 2019 (AS
+2019 3689), vom 19. Dez. 2019 (AS 2019 4727), vom 23. Dez. 2019 (AS 2019 5019),
+vom 7. Jan. 2020 (AS 2020 35), vom 5. März 2020 (AS 2020 635) und vom 8. April
+2020, in Kraft seit 10. April 2020 (AS 2020 1205).
 
 4
 
@@ -606,8 +605,8 @@ der Musterveterinärbescheinigungen für die Einfuhr bestimmter
 Fleischerzeugnisse und behandelter Mägen, Blasen und Därme für
 den menschlichen Verzehr aus Drittländern sowie zur Aufhebung
 der Entscheidung 2005/432/EG, ABl. L 312 vom 30.11.2007, S. 49;
-zuletzt geändert durch Verordnung (EU) 2019/2124, ABl. L 321 vom
-12.12.2019, S. 73.
+zuletzt geändert durch Durchführungsverordnung (EU) 2020/386,
+ABl. L 73 vom 10.3.2020, S. 1.
 
 46. Entscheidung
 2008/636/EG
@@ -634,8 +633,8 @@ zur Erstellung einer Liste von Drittländern, Gebieten, Zonen und
 Kompartimenten, aus denen die Einfuhr von Geflügel und Geflügelerzeugnissen in die Gemeinschaft und ihre Durchfuhr durch die
 Gemeinschaft zugelassen ist, und zur Festlegung der diesbezüglichen
 Veterinärbescheinigungen, ABl. L 226 vom 23.8.2008, S. 1; zuletzt
-geändert durch Verordnung (EU) 2020/352, ABl. L 65 vom 4.3.2020,
-S. 4.
+geändert durch Durchführungsverordnung (EU) 2020/393, ABl. L 76
+vom 12.3.2020, S. 1.
 
 50. Entscheidung
 2008/866/EG
@@ -733,8 +732,8 @@ zur Erstellung von Listen der Drittländer, Gebiete und Teile davon,
 aus denen das Verbringen bestimmter Tiere und bestimmten frischen
 Fleisches in die Europäische Union zulässig ist, und zur Festlegung
 der diesbezüglichen Veterinärbescheinigungen, ABl. L 73 vom
-20.3.2010, S. 1; zuletzt geändert durch Verordnung (EU) 2019/2124,
-ABl. L 321 vom 12.12.2019, S. 73.
+20.3.2010, S. 1; zuletzt geändert durch Durchführungsverordnung
+(EU) 2020/386, ABl. L 73 vom 10.3.2020, S. 1.
 
 60. Verordnung (EU)
 Nr. 605/2010
@@ -958,8 +957,8 @@ Durchführungsverordnung (EU) 2018/659 der Kommission
 vom 12. April 2018 über die Bestimmungen für den Eingang lebender
 Equiden sowie von Sperma, Eizellen und Embryonen von Equiden
 in die Union, ABl. L 110 vom 30.4.2018, S. 1; zuletzt geändert
-durch Durchführungsverordnung (EU) 2019/2147, ABl. L 325
-vom 16.12.2019, S. 99.
+durch Durchführungsverordnung (EU) 2020/485, ABl. L 103 vom
+3.4.2020, S. 10.
 
 89. Durchführungsbeschluss (EU)
 2019/294
@@ -1551,27 +1550,21 @@ Für Tierprodukte zugelassene Grenzkontrollstellen
 Die Grenzkontrollstellen müssen so gebaut sein, dass ein angemessenes
 Hygieneniveau gewährleistet ist und Kreuzkontaminationen vermieden werden.
 
-2.2
-
-Die Räume der Grenzkontrollstelle, in denen Tierprodukte entladen, untersucht oder gelagert werden, müssen genügend gross sein und Folgendes
-aufweisen:
-
 24
 
 Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr
 mit Drittstaaten. V des EDI
 
-a.
-b.
-c.
-d.
-
 916.443.106
 
-glatte, abwaschbare Wände, die zusammen mit den Böden leicht zu reinigen und zu desinfizieren sind, sowie ein angemessenes Abflusssystem;
-leicht zu reinigende Decken;
-angemessene natürliche oder künstliche Beleuchtung; und
-angemessene Heiss- und Kaltwasserzufuhr in allen Untersuchungsräumen.
+2.2
+
+Die Räume der Grenzkontrollstelle, in denen Tierprodukte entladen, untersucht oder gelagert werden, müssen genügend gross sein und Folgendes
+aufweisen:
+a. glatte, abwaschbare Wände, die zusammen mit den Böden leicht zu reinigen und zu desinfizieren sind, sowie ein angemessenes Abflusssystem;
+b. leicht zu reinigende Decken;
+c. angemessene natürliche oder künstliche Beleuchtung; und
+d. angemessene Heiss- und Kaltwasserzufuhr in allen Untersuchungsräumen.
 
 2.3
 
@@ -1606,15 +1599,15 @@ und bei Umgebungstemperatur gelagert werden können, bis die Ergebnisse etwaiger
 f. angemessene Räume und Einrichtungen für die Entnahme und die Bearbeitung der Proben für die Routinekontrollen;
 g. die Dienste eines Labors, das in der Lage ist, die Untersuchung der an
 dieser Grenzkontrollstelle entnommenen Proben durchzuführen;
-h. Räume und Kühleinrichtungen zur Lagerung der entnommenen Proben
-von Sendungen sowie der Tierprodukte, die von der verantwortlichen
-
 25
 
 916.443.106
+h.
 
 Landwirtschaftliche Produktion
 
+Räume und Kühleinrichtungen zur Lagerung der entnommenen Proben
+von Sendungen sowie der Tierprodukte, die von der verantwortlichen
 Grenztierärztin oder vom verantwortlichen Grenztierarzt nicht freigegeben worden sind;
 i. Kühlräume und Einrichtungen, die getrennt sind für Lebensmittel und
 andere Tierprodukte und für die verschiedenen Temperaturkategorien;
