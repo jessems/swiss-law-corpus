@@ -4,8 +4,8 @@ sr: "951.261"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/194"
 title: "Ordinanza del 25 marzo 2020 concernente la concessione di crediti e fideiussioni solidali in seguito al coronavirus (Ordinanza sulle fideiussioni solidali COVID-19, OFis-COVID-19)"
 lang: "it"
-version: "2020-03-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/194/20200326/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-194-20200326-it-pdf-a.pdf"
+version: "2020-04-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/194/20200410/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-194-20200410-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 concernente la concessione di crediti e fideiussioni solidali
 in seguito al coronavirus
 (Ordinanza sulle fideiussioni solidali COVID-19)
-del 25 marzo 2020 (Stato 26 marzo 2020)
+del 25 marzo 2020 (Stato 10 aprile 2020)
 
 Il Consiglio federale svizzero,
 visto l’articolo 185 capoverso 3 della Costituzione federale1,
@@ -592,8 +592,13 @@ Istituti di credito
 O sulle fideiussioni solidali COVID-19
 
 951.261
-Allegato 2
+Allegato 28
 (art. 3 cpv. 3 e 5)
+
+8
+
+Nuovo testo giusta il n. I dell’O dell’DFI del 9 apr. 2020, in vigore dal 10 apr. 2020
+(RU 2020 1207).
 
 13
 
@@ -601,10 +606,15 @@ Allegato 2
 
 Istituti di credito
 
-Allegato 3
+Allegato 39
 (art. 4 cpv. 3)
 
+9
+
 14
+
+Nuovo testo giusta il n. I dell’O dell’DFI del 9 apr. 2020, in vigore dal 10 apr. 2020
+(RU 2020 1207).
 
 O sulle fideiussioni solidali COVID-19
 
@@ -645,13 +655,14 @@ Istituti di credito
 O sulle fideiussioni solidali COVID-19
 
 951.261
-Allegato 4
-(art. 4 cpv. 4)
 
 21
 
 951.261
 
-22
-
 Istituti di credito
+
+Allegato 4
+(art. 4 cpv. 4)
+
+22
