@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "741.012"
 title: "Standeskommissionsbeschluss über das gebührenpflichtige Parkieren"
 lang: "de"
-version: "2019-07-09"
-source: "https://www.lexfind.ch/tolv/6278/de"
+version: "2020-04-10"
+source: "https://www.lexfind.ch/tolv/185811/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1656"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Appenzell Innerrhoden
 Standeskommissionsbeschluss über das
 gebührenpflichtige Parkieren
 (StKB Parkgebühren)
-vom 2. Juli 2019 (Stand 9. Juli 2019)
+vom 2. Juli 2019 (Stand 10. April 2020)
 Die Standeskommission des Kantons Appenzell I.Rh.,
 gestützt auf Art. 6 Abs. 1 des Einführungsgesetzes zum Strassenverkehrsgesetz vom 26. April 1992 (EG SVG),
 beschliesst:
@@ -149,10 +149,9 @@ Art. 9
 
 Gebühren Parkplätze B
 
-Die Gebührenpflicht gilt vom 1. Mai bis zum 30. November täglich von
-08.00 bis 18.00 Uhr. In der Zeit vom 1. Dezember bis zum 30. April werden
-keine Gebühren erhoben.
 1
+
+Die Gebührenpflicht gilt täglich rund um die Uhr. *
 
 2
 
@@ -172,8 +171,8 @@ Fr. 3.-Fr. 5.--
 
 Es darf höchstens für sieben Tage durchgehend parkiert werden.
 
-Die Gebühr beträgt für eine Tageskarte Fr. 5.-- und für eine Saisonkarte Fr.
-140.--.
+Die Gebühr beträgt für eine Tageskarte Fr. 5.--, für eine Monatskarte
+Fr. 50.--, für eine Saisonkarte (sechs Monate) Fr. 250.-- und für eine Jahreskarte Fr. 500.--. *
 4
 
 Art. 10
@@ -218,6 +217,36 @@ Erstfassung
 
 2019-8
 
+31.03.2020
+
+10.04.2020
+
+Art. 9 Abs. 1
+
+geändert
+
+2020-9
+
+31.03.2020
+
+10.04.2020
+
+Art. 9 Abs. 4
+
+geändert
+
+2020-9
+
+31.03.2020
+
+10.04.2020
+
+Anhang 741.012A1
+
+Inhalt geändert
+
+2020-9
+
 4
 
 741.012
@@ -245,6 +274,36 @@ Erstfassung
 
 2019-8
 
+Art. 9 Abs. 1
+
+31.03.2020
+
+10.04.2020
+
+geändert
+
+2020-9
+
+Art. 9 Abs. 4
+
+31.03.2020
+
+10.04.2020
+
+geändert
+
+2020-9
+
+Anhang 741.012A1
+
+31.03.2020
+
+10.04.2020
+
+Inhalt geändert
+
+2020-9
+
 5
 
 Kanton Appenzell Innerrhoden
@@ -252,7 +311,7 @@ Kanton Appenzell Innerrhoden
 741.012-A1
 
 Anhang
-(Stand 2. Juli 2019)
+(Stand 31. März 2020)
 
 Parkplätze A
 Zielparkplatz, Parzelle Nr. 221, Bezirk Appenzell
@@ -269,5 +328,8 @@ Parkplatz auf der Parzelle Nr. 377, Bezirk Schwende
 Parkplatz auf der Parzelle Nr. 488, Bezirk Schwende
 Parkplatz auf der Parzelle Nr. 1296, Bezirk Schwende
 Parkplatz auf der Parzelle Nr. 1297, Bezirk Schwende
+Parkplatz auf der Parzelle Nr. 232, Bezirk Gonten
+Parkplatz auf der Parzelle Nr. 233, Bezirk Gonten
+Parkplatz auf der Parzelle Nr. 1012, Bezirk Gonten
 
 1
