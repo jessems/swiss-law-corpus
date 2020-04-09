@@ -4,8 +4,8 @@ sr: "951.261"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/194"
 title: "Verordnung vom 25. März 2020 zur Gewährung von Krediten und Solidarbürgschaften infolge des Coronavirus (Covid-19-Solidarbürgschaftsverordnung, Covid-19-SBüV)"
 lang: "de"
-version: "2020-03-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/194/20200326/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-194-20200326-de-pdf-a.pdf"
+version: "2020-04-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/194/20200410/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-194-20200410-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 zur Gewährung von Krediten und Solidarbürgschaften
 in Folge des Coronavirus
 (COVID-19-Solidarbürgschaftsverordnung)
-vom 25. März 2020 (Stand am 26. März 2020)
+vom 25. März 2020 (Stand am 10. April 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 185 Absatz 3 der Bundesverfassung1,
@@ -463,8 +463,7 @@ Abfederung der Auswirkungen des Coronavirus teilnehmen.
 2 Sie ist berechtigt, ihren vor dem 26. März 2020 bestehenden Kunden und Kundin-
 
 nen Kredite ausschliesslich nach Massgabe dieser Verordnung von bis zu 500 000
-Franken zu gewähren, die nach Artikel 3 verbürgt sind. Im Übrigen gilt das Kreditvergabeverbot nach Artikel 3 Absatz 3 des Postorganisationsgesetzes vom
-17. Dezember 20105.
+Franken zu gewähren, die nach Artikel 3 verbürgt sind. Im Übrigen gilt das Kreditvergabeverbot nach Artikel 3 Absatz 3 des Postorganisationsgesetzes vom 17. Dezember 20105.
 
 6. Abschnitt: Refinanzierung durch die SNB
 Art. 20
@@ -566,8 +565,13 @@ Kreditinstitute
 COVID-19-Solidarbürgschaftsverordnung
 
 951.261
-Anhang 2
+Anhang 28
 (Art. 3 Abs. 3 und 5)
+
+8
+
+Fassung gemäss Ziff. I der V des EFD vom 9. April 2020, in Kraft seit 10. April 2020
+(AS 2020 1207).
 
 13
 
@@ -575,10 +579,15 @@ Anhang 2
 
 Kreditinstitute
 
-Anhang 3
+Anhang 39
 (Art. 4 Abs. 3)
 
+9
+
 14
+
+Fassung gemäss Ziff. I der V des EFD vom 9. April 2020, in Kraft seit 10. April 2020
+(AS 2020 1207).
 
 COVID-19-Solidarbürgschaftsverordnung
 
@@ -619,8 +628,6 @@ Kreditinstitute
 COVID-19-Solidarbürgschaftsverordnung
 
 951.261
-Anhang 4
-(Art. 4 Abs. 4)
 
 21
 
