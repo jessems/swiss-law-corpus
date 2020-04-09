@@ -4,8 +4,8 @@ sr: "951.261"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/194"
 title: "Ordonnance du 25 mars 2020 sur l'octroi de crédits et de cautionnements solidaires à la suite du coronavirus (Ordonnance sur les cautionnements solidaires liés au COVID-19, OCaS-COVID-19)"
 lang: "fr"
-version: "2020-03-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/194/20200326/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-194-20200326-fr-pdf-a.pdf"
+version: "2020-04-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/194/20200410/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-194-20200410-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance
 sur l’octroi de crédits et de cautionnements solidaires
 à la suite du coronavirus
 (Ordonnance sur les cautionnements solidaires liés au COVID-19)
-du 25 mars 2020 (Etat le 26 mars 2020)
+du 25 mars 2020 (Etat le 10 avril 2020)
 
 Le Conseil fédéral suisse,
 vu l’art. 185, al. 3, de la Constitution1,
@@ -573,17 +573,14 @@ Art. 25
 
 Entrée en vigueur et durée de validité
 
-1 La présente ordonnance entre en vigueur le 26 mars 2020 à 0 h 008.
+1 La présente ordonnance entre en vigueur le 26 mars 2020 à 0 h 00.
 2 Elle a effet pendant six mois au plus à compter de la date de l’entrée en vigueur.
 
 6
 7
-8
 
 RS 311.0
 RS 220
-Publication urgente du 25 mars 2020 au sens de l’art. 7, al. 3, de la loi du 18 juin 2004
-sur les publications officielles (RS 170.512)
 
 9
 
@@ -611,8 +608,13 @@ Instituts de crédit
 O sur les cautionnements solidaires liés au COVID-19
 
 951.261
-Annexe 2
+Annexe 28
 (art. 3, al. 3 et 5)
+
+8
+
+Nouvelle teneur selon le ch. I de l’O du DFF du 9 avr. 2020, en vigueur depuis le 10 avr.
+2020 (RO 2020 1207).
 
 13
 
@@ -620,10 +622,15 @@ Annexe 2
 
 Instituts de crédit
 
-Annexe 3
+Annexe 39
 (art. 4, al. 3)
 
+9
+
 14
+
+Nouvelle teneur selon le ch. I de l’O du DFF du 9 avr. 2020, en vigueur depuis le 10 avr.
+2020 (RO 2020 1207).
 
 O sur les cautionnements solidaires liés au COVID-19
 
@@ -664,13 +671,14 @@ Instituts de crédit
 O sur les cautionnements solidaires liés au COVID-19
 
 951.261
-Annexe 4
-(art. 4, al. 4)
 
 21
 
 951.261
 
-22
-
 Instituts de crédit
+
+Annexe 4
+(art. 4, al. 4)
+
+22
