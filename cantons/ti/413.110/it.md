@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "413.110"
 title: "Regolamento della pedagogia speciale"
 lang: "it"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/130766/it"
+version: "2020-04-10"
+source: "https://www.lexfind.ch/tolv/185830/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23238"
 format: "pdf"
 ---
@@ -23,15 +23,15 @@ Autorità competente
 Dipartimento
 1Il Dipartimento dell’educazione, della cultura e dello sport (di seguito Dipartimento), è
 Art. 1
-l’autorità competente incaricata di applicare la legge sulla pedagogia speciale del 15 dicembre
-2011 (di seguito legge) e il presente regolamento.
+l’autorità competente incaricata di applicare la legge sulla pedagogia speciale del 15 dicembre 2011
+(di seguito legge) e il presente regolamento.
 2Il Dipartimento in particolare è competente per:
-a) coordinare a livello strategico le risorse per un’adeguata copertura dei bisogni in
-collaborazione con i comuni, i prestatari riconosciuti e i servizi cantonali competenti;
-b) proporre la composizione della Commissione consultiva per l’attribuzione delle misure
-supplementari di pedagogia speciale;
-c) preavvisare la revoca delle autorizzazioni concesse alle scuole speciali private e dei
-riconoscimenti dei prestatari privati;
+a) coordinare a livello strategico le risorse per un’adeguata copertura dei bisogni in collaborazione
+con i comuni, i prestatari riconosciuti e i servizi cantonali competenti;
+b) definire la composizione della Commissione consultiva per l’attribuzione delle misure
+supplementari di pedagogia speciale;1
+c) concedere, limitare o revocare le autorizzazioni all’apertura e all’esercizio delle scuole speciali
+private e i riconoscimenti dei prestatari privati;2
 d) stipulare le convenzioni con i prestatari privati;
 e) definire i compiti e la composizione della Commissione di vigilanza sulle convenzioni;
 f) decidere le misure da applicare nel caso in cui non si sia raggiunto un accordo con l’autorità
@@ -45,41 +45,43 @@ la pianificazione cantonale.
 2La Divisione della scuola è inoltre competente per fornire, in collaborazione con i servizi del
 Dipartimento della sanità e della socialità, le indicazioni inerenti alla stipulazione dei contratti di
 prestazione.
-Sezione della pedagogia speciale1
+Sezione della pedagogia speciale3
 1La Sezione della pedagogia speciale (SPS) è preposta all’applicazione delle direttive
-Art. 32
+Art. 34
 emanate dal Dipartimento o delle decisioni della Divisione della scuola concernenti la pedagogia
 speciale.
 2Essa vigila e sovrintende all’insegnamento e all’organizzazione scolastica sia nel settore pubblico
-che in quello privato e all’esecuzione dei provvedimenti di pedagogia speciale; la SPS può
-avvalersi della collaborazione dei direttori di scuola speciale, dei capiservizio dell’educazione
-precoce speciale e degli operatori scolastici di ogni ordine e grado.
+che in quello privato e all’esecuzione dei provvedimenti di pedagogia speciale; la SPS può avvalersi
+della collaborazione dei direttori di scuola speciale, dei capiservizio dell’educazione precoce
+speciale e degli operatori scolastici di ogni ordine e grado.
 3Per i beneficiari delle misure di pedagogia speciale che frequentano una scuola postobbligatoria
-fino al raggiungimento del ventesimo anno di età la SPS opera anche in collaborazione con
-l’Ufficio cantonale dell’assicurazione invalidità e, per coloro che frequentano le scuole
-professionali, con la Divisione della formazione professionale.
+fino al raggiungimento del ventesimo anno di età la SPS opera anche in collaborazione con l’Ufficio
+cantonale dell’assicurazione invalidità e, per coloro che frequentano le scuole professionali, con la
+Divisione della formazione professionale.
 4In particolare la SPS:
 a) coordina e pianifica le risorse per un’adeguata copertura dei bisogni in collaborazione con i
 servizi cantonali competenti;
-b) studia ed esamina l’evoluzione della pedagogia speciale e promuove iniziative e innovazioni
-nel rispetto delle disposizioni della legge della scuola del 1° febbraio 1990;
 
+Lett. modificata dal R 8.4.2020; in vigore dal 10.4.2020 - BU 2020, 126.
+Lett. modificata dal R 8.4.2020; in vigore dal 10.4.2020 - BU 2020, 126.
+3 Nota marginale modificata dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463.
+4 Art. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463.
 1
 2
 
-Nota marginale modificata dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463.
-Art. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463.
 1
 
 413.110
+b)
 c)
 d)
 e)
 
+studia ed esamina l’evoluzione della pedagogia speciale e promuove iniziative e innovazioni
+nel rispetto delle disposizioni della legge della scuola del 1° febbraio 1990;
 decide le misure di pedagogia speciale e preavvisa quelle svolte presso istituti riconosciuti di
 altri cantoni o presso istituti all’estero;
-definisce i compiti dei prestatari qualificati della pedagogia speciale se non già precisati
-altrove;
+definisce i compiti dei prestatari qualificati della pedagogia speciale se non già precisati altrove;
 verifica periodicamente le condizioni per il rilascio dell’autorizzazione per le scuole speciali
 private e vigila sull’attività dei docenti.
 Capitolo secondo
@@ -90,18 +92,18 @@ Misure di pedagogia speciale
 Misure di base
 1Sono considerate misure di base prima della scolarizzazione obbligatoria:
 Art. 4
-a) gli interventi logopedici e psicomotori di una durata massima complessiva di 2 unità
-d’intervento alla settimana;
+a) gli interventi logopedici e psicomotori di una durata massima complessiva di 2 unità d’intervento
+alla settimana;
 b) gli interventi combinati di educazione precoce speciale, logopedia e psicomotricità per una
 durata massima di 4 unità d’intervento alla settimana per i primi sei mesi, in seguito di 2 unità;
 c) la frequenza di gruppi terapeutici con intervento di pedagogia speciale per la preparazione e il
 sostegno alla frequenza della scuola dell’infanzia;
-d) gli accompagnamenti ad opera degli operatori pedagogici per l’integrazione fino a un
-massimo di 4 unità d’intervento alla settimana per gli allievi con bisogni educativi particolari
-inseriti nelle sezioni regolari di scuola dell’infanzia;
+d) gli accompagnamenti ad opera degli operatori pedagogici per l’integrazione fino a un massimo
+di 4 unità d’intervento alla settimana per gli allievi con bisogni educativi particolari inseriti nelle
+sezioni regolari di scuola dell’infanzia;
 e) la frequenza di gruppi di socializzazione in strutture diurne fino a un massimo di 8 ore
-settimanali, di 10 ore se combinate con interventi di educazione precoce speciale, logopedia
-e psicomotricità.
+settimanali, di 10 ore se combinate con interventi di educazione precoce speciale, logopedia e
+psicomotricità.
 2Sono considerate misure di base durante i primi quattro anni di scolarizzazione obbligatoria:
 a) gli interventi logopedici e psicomotori per un massimo complessivo di 2 unità d’intervento alla
 settimana e per una durata massima di quattro anni;
@@ -109,16 +111,16 @@ b) gli interventi combinati di educazione precoce speciale, logopedia e psicomot
 massimo di 2 unità d’intervento alla settimana;
 c) la frequenza di gruppi terapeutici con intervento di pedagogia speciale per la preparazione e il
 sostegno alla frequenza della scuola dell’infanzia;
-d) gli accompagnamenti ad opera degli operatori pedagogici per l’integrazione fino a un
-massimo di 4 unità d’intervento alla settimana per gli allievi con bisogni educativi particolari
-inseriti nelle sezioni regolari;
+d) gli accompagnamenti ad opera degli operatori pedagogici per l’integrazione fino a un massimo
+di 4 unità d’intervento alla settimana per gli allievi con bisogni educativi particolari inseriti nelle
+sezioni regolari;
 e) la scolarizzazione speciale e gli interventi educativi in strutture diurne o in internato, per quei
 bambini che sin dai primi anni di vita presentano comprovate disabilità psicofisiche.
 3Sono considerati misure di base dal quinto all’undicesimo anno di scolarizzazione obbligatoria gli
-interventi logopedici e psicomotori per un massimo complessivo di 2 unità d’intervento alla
-settimana e per una durata massima di quattro anni.
-4Sono considerate misure di base durante la scolarizzazione postobbligatoria la continuazione
-della scolarizzazione speciale e la valutazione logopedica.
+interventi logopedici e psicomotori per un massimo complessivo di 2 unità d’intervento alla settimana
+e per una durata massima di quattro anni.
+4Sono considerate misure di base durante la scolarizzazione postobbligatoria la continuazione della
+scolarizzazione speciale e la valutazione logopedica.
 Misure supplementari
 Art. 5
 Sono considerate misure supplementari le misure definite dall’art. 7 della legge che
@@ -130,32 +132,30 @@ Sezione 2
 Procedura per l’attribuzione delle misure
 Misure di base
 1Le misure di base sono decise dalla SPS in seguito alla valutazione dei bisogni.
-Art. 73
+Art. 75
 2La valutazione dei bisogni deve essere in precedenza autorizzata dalla SPS per il settore privato
 e per quello pubblico postobbligatorio, dal Servizio dell’educazione precoce speciale per il settore
-pubblico prescolastico e dal Servizio di sostegno pedagogico per il settore pubblico della scuola
-dell’obbligo.
-3
+5
 
 2
 
 Art. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463.
 
 413.110
-3La SPS assicura la consulenza ai richiedenti, determina le modalità di presentazione della
-richiesta, la tempistica e la documentazione necessaria.
-
+pubblico prescolastico e dal Servizio di sostegno pedagogico per il settore pubblico della scuola
+dell’obbligo.
+3La SPS assicura la consulenza ai richiedenti, determina le modalità di presentazione della richiesta,
+la tempistica e la documentazione necessaria.
 Misure supplementari
 1Per la valutazione delle misure supplementari è istituita la Commissione consultiva.
-Art. 84
+Art. 86
 2La Commissione consultiva dà il suo preavviso in base alla valutazione dei bisogni segnalati per il
 tramite della procedura di valutazione standard (di seguito PVS), prevista dall’Accordo
 intercantonale sulla collaborazione nel settore della pedagogia speciale del 25 ottobre 2007 (di
 seguito Accordo).
 3Prima di attuare la PVS è necessaria l’autorizzazione della SPS o, per delega, dei servizi di cui
 all’art. 7 cpv. 2; la SPS ne determina le modalità di utilizzo.
-4Le misure supplementari sono decise dalla SPS, sentito il preavviso della Commissione
-consultiva.
+4Le misure supplementari sono decise dalla SPS, sentito il preavviso della Commissione consultiva.
 5Le decisioni non possono avere carattere retroattivo.
 6Le misure supplementari sono rivalutate periodicamente; i tempi di verifica sono indicati nella
 decisione della SPS.
@@ -170,17 +170,17 @@ Composizione della Commissione consultiva
 1La Commissione consultiva è composta di un pedopsichiatra, di uno psicologo e di un
 Art. 10
 pedagogista specializzato, esterni al Dipartimento e formati all’uso della PVS. La SPS assicura il
-coordinamento.5
+coordinamento.7
 2La Commissione consultiva può avvalersi della collaborazione di consulenti esterni, previo
 consenso della Divisione della scuola.
 3Il funzionamento e le modalità operative sono definiti dal Dipartimento.
 Provvedimenti particolari
 1Prima di attuare i provvedimenti particolari previsti agli art. 10 e 11 della legge, è
 Art. 11
-necessario inoltrare la richiesta di autorizzazione alla SPS.6
+necessario inoltrare la richiesta di autorizzazione alla SPS.8
 2In assenza di autorizzazione i costi non sono riconosciuti.
-3La partecipazione finanziaria, le modalità e le procedure inerenti all’art. 11 della legge sono
-regolate dalla convenzione intercantonale degli istituti sociali del 13 dicembre 2002.
+3La partecipazione finanziaria, le modalità e le procedure inerenti all’art. 11 della legge sono regolate
+dalla convenzione intercantonale degli istituti sociali del 13 dicembre 2002.
 Procedura di monitoraggio
 1In caso di scelta non condivisa e in applicazione dell’art. 5 cpv. 4 della legge, l’autorità
 Art. 12
@@ -189,24 +189,25 @@ dell’allievo nella scuola regolare, associando l’autorità parentale nelle d
 2Il docente titolare o di classe, in collaborazione con il Servizio di sostegno pedagogico, redige un
 rapporto di valutazione intermedio e uno finale riguardanti la situazione dell’allievo e la sua
 evoluzione.
-3Nel caso in cui i problemi segnalati in precedenza persistessero e fossero confermati, il Servizio
-di sostegno pedagogico avvia nuovamente la PVS e la sottopone per decisione alla Commissione
+3Nel caso in cui i problemi segnalati in precedenza persistessero e fossero confermati, il Servizio di
+sostegno pedagogico avvia nuovamente la PVS e la sottopone per decisione alla Commissione
 consultiva di cui all’art. 8.
 4L’autorità parentale può richiedere che un prestatario riconosciuto di sua scelta sia associato, a
 spese dello Stato, alla PVS.
 5In caso di nuovo disaccordo, il Dipartimento decide in merito.
 Capitolo terzo
-Prestatari
-
+Organizzazione dell’offerta9
 Art. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463.
 Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463.
-6 Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463.
-4
-5
+8 Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463.
+9 Capitolo modificato dal R 8.4.2020; in vigore dal 10.4.2020 - BU 2020, 126.
+6
+7
 
 3
 
 413.110
+
 Pianificazione
 Art. 13
 Nell’ambito della pianificazione dei bisogni rilevati, il Consiglio di Stato può richiedere ai
@@ -215,8 +216,8 @@ Centri di competenza
 1Possono essere considerati centri di competenza i servizi e le strutture che:
 Art. 14
 a) sono luoghi di riferimento negli ambiti d’intervento della pedagogia speciale;
-b) forniscono interventi specialistici nell’educazione precoce speciale, nei disturbi sensoriali,
-nelle forme di presa a carico educative per bambini e giovani non scolarizzabili e nei disturbi
+b) forniscono interventi specialistici nell’educazione precoce speciale, nei disturbi sensoriali, nelle
+forme di presa a carico educative per bambini e giovani non scolarizzabili e nei disturbi
 generalizzati dello sviluppo.
 2I Centri di competenza devono:
 a) disporre di conoscenza ed esperienza negli ambiti specifici di intervento;
@@ -237,14 +238,14 @@ parziale in collaborazione con sezioni di scuola regolare.
 Professionisti qualificati
 1Gli operatori dell’educazione precoce speciale, della logopedia, della psicomotricità e
 Art. 16
-della scolarizzazione speciale devono disporre delle qualifiche professionali previste dai
-regolamenti di riconoscimento della Conferenza dei direttori cantonali della pubblica educazione.
+della scolarizzazione speciale devono disporre delle qualifiche professionali previste dai regolamenti
+di riconoscimento della Conferenza dei direttori cantonali della pubblica educazione.
 2Per le misure previste all’art. 7 lett. c), d) ed e) della legge, la SPS può richiedere l’assunzione di
-operatori con profili formativi definiti di volta in volta dal Dipartimento.7
+operatori con profili formativi definiti di volta in volta dal Dipartimento.10
 3Agli operatori di cui al cpv. 2, a dipendenza dell’onere di lavoro e del genere di attività svolta, si
 applica lo statuto lavorativo previsto dall’art. 79b della legge sull’ordinamento degli impiegati dello
-Stato e dei docenti del 15 marzo 1995, rispettivamente dal regolamento sui corsi di lingua italiana
-e le attività d’integrazione del 31 maggio 1994.
+Stato e dei docenti del 15 marzo 1995, rispettivamente dal regolamento sui corsi di lingua italiana e
+le attività d’integrazione del 31 maggio 1994.
 Capitolo quarto
 Scuole speciali
 Sezione 1
@@ -254,7 +255,7 @@ Frequenza
 Art. 17
 pieno.
 2Per decisione della SPS la frequenza può avvenire a tempo parziale, tenuto conto dei limiti posti
-dalla disabilità dell’allievo e dalle finalità dell’insegnamento speciale.8
+dalla disabilità dell’allievo e dalle finalità dell’insegnamento speciale.11
 Scolarizzazione a domicilio
 Art. 18
 La scolarizzazione individuale a domicilio può essere concessa da una a dieci ore alla
@@ -263,9 +264,8 @@ Organizzazione delle sezioni di scuola speciale
 Art. 19
 Nell’ambito dell’organizzazione circondariale delle sezioni di scuola speciale possono
 essere attuate modalità collaborative fra le scuole speciali pubbliche e private.
-
-7
-8
+10
+11
 
 4
 
@@ -273,6 +273,7 @@ Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463.
 Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463.
 
 413.110
+
 Docente di classe
 1Ogni sezione di scuola speciale ha almeno un docente di classe, che definisce gli
 Art. 20
@@ -299,16 +300,16 @@ b) l’Istituto di scuola speciale del Sopraceneri, il cui circondario comprende
 2Le sezioni, dislocate logisticamente in altri istituti scolastici, sono attribuite ad uno dei due
 circondari.
 3I compiti principali degli istituti sono:
-a) la promozione dell’integrazione, finalizzando e migliorando il funzionamento e
-l’organizzazione regionale delle loro sezioni;
+a) la promozione dell’integrazione, finalizzando e migliorando il funzionamento e l’organizzazione
+regionale delle loro sezioni;
 b) la differenziazione delle risposte alle esigenze specifiche degli allievi mediante attività
 particolari;
-c) il rafforzamento della collaborazione tra le loro sezioni e gli istituti scolastici nei quali esse
-sono inserite logisticamente;
-d) il sostegno alla partecipazione dei detentori dell’autorità parentale, alla loro collaborazione e
-al loro coinvolgimento.
+c) il rafforzamento della collaborazione tra le loro sezioni e gli istituti scolastici nei quali esse sono
+inserite logisticamente;
+d) il sostegno alla partecipazione dei detentori dell’autorità parentale, alla loro collaborazione e al
+loro coinvolgimento.
 Scuola fuori sede
-Art. 22a9 1Gli istituti possono organizzare periodi di scuola fuori sede.
+Art. 22a12 1Gli istituti possono organizzare periodi di scuola fuori sede.
 2La partecipazione finanziaria delle famiglie è analoga a quella prevista per le famiglie degli allievi
 delle scuole comunali e delle scuole medie.
 Direzione degli istituti
@@ -323,36 +324,36 @@ d) promuove e pianifica le attività in favore dei detentori dell’autorità pa
 Collegio dei docenti
 1I docenti di un istituto formano il collegio dei docenti.
 Art. 24
-2I compiti e le norme di funzionamento sono quelli previsti dall’art. 37 della legge della scuola del
-1° febbraio 1990 e dal relativo regolamento di applicazione.
-3I docenti delle scuole speciali hanno il diritto di partecipare all’attività del collegio docenti
-dell’istituto ospitante, senza diritto di voto.
+2I compiti e le norme di funzionamento sono quelli previsti dall’art. 37 della legge della scuola del 1°
+febbraio 1990 e dal relativo regolamento di applicazione.
+3I docenti delle scuole speciali hanno il diritto di partecipare all’attività del collegio docenti dell’istituto
+ospitante, senza diritto di voto.
 Inserimento nelle sedi di altri istituti scolastici
-1Le sezioni di scuola speciale sono inserite di regola negli istituti scolastici ordinari, in
-Art. 25
-modo da favorire la collaborazione tra i docenti nonché il contatto e la socializzazione tra gli allievi.
-9
+12
 
 Art. introdotto dal R 25.4.2018; in vigore dal 1.8.2018 - BU 2018, 172.
 5
 
 413.110
+1Le sezioni di scuola speciale sono inserite di regola negli istituti scolastici ordinari, in
+Art. 25
+modo da favorire la collaborazione tra i docenti nonché il contatto e la socializzazione tra gli allievi.
 2Le sezioni di scuola speciale inserite negli istituti scolastici cantonali usufruiscono gratuitamente
 delle loro strutture logistiche e organizzative.
 3Le autorità scolastiche comunali e le direzioni di istituto cantonali collaborano con la SPS per la
-sistemazione logistica delle sezioni di scuola speciale; in caso di divergenze per gli istituti
-cantonali decide il Dipartimento.10
+sistemazione logistica delle sezioni di scuola speciale; in caso di divergenze per gli istituti cantonali
+decide il Dipartimento.13
 
 Sezione 3
 Scuole speciali private
 Ammissione e dimissione degli allievi
-Art. 2611 Le ammissioni e le dimissioni degli allievi devono essere preavvisate dalla SPS.
+Art. 2614 Le ammissioni e le dimissioni degli allievi devono essere preavvisate dalla SPS.
 Direttore e docenti
 1Il direttore della scuola speciale privata deve disporre degli stessi requisiti e assumere
 Art. 27
 gli stessi compiti previsti per il direttore dell’istituto della scuola speciale pubblica.
 2I docenti e i prestatari qualificati sono assunti dalla scuola speciale previo esame degli atti di
-concorso da parte della SPS.12
+concorso da parte della SPS.15
 3Ai docenti e ai prestatari qualificati si applicano i requisiti e i compiti previsti per i corrispondenti
 operatori del settore pubblico.
 Capitolo quinto
@@ -376,14 +377,14 @@ d) l’ergoterapia.
 a) la consulenza, il sostegno e l’accompagnamento delle famiglie;
 b) gli accompagnamenti e i mezzi necessari per favorire l’integrazione scolastica.
 Ammissione e presa a carico
-1L’inizio della presa a carico dei bambini da parte del Servizio può avvenire dalla
+1L’inizio della presa a carico dei bambini da parte del Servizio può avvenire dalla nascita
 Art. 30
-nascita fino all’inizio dell’obbligo scolastico.
+fino all’inizio dell’obbligo scolastico.
 2L’intervento può essere prolungato fino al termine della scuola dell’infanzia. In situazioni
-eccezionali e nei casi in cui un accompagnamento all’integrazione scolastica fosse necessario,
-esso può estendersi oltre la fine della scuola dell’infanzia.
+eccezionali e nei casi in cui un accompagnamento all’integrazione scolastica fosse necessario, esso
+può estendersi oltre la fine della scuola dell’infanzia.
 3Il Servizio garantisce la consulenza terapeutica necessaria agli allievi di scuola speciale e le
-valutazioni specialistiche su richiesta della SPS.13
+valutazioni specialistiche su richiesta della SPS.16
 Organizzazione del Servizio
 1Il Servizio è costituito da un caposervizio e da operatori scolastici specializzati,
 Art. 31
@@ -391,17 +392,16 @@ qualificati nella presa a carico pedagogica e terapeutica.
 
 Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463.
 Art. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463.
-12 Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463.
-13 Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463.
-10
-11
+15 Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463.
+16 Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463.
+13
+14
 
 6
 
 413.110
-2Nella gestione dell’attività, il caposervizio può essere coadiuvato a tempo parziale dal personale
-in dotazione al Servizio designato dalla SPS. L’onere di lavoro e i compiti sono stabiliti dalla SPS.
-14
+2Nella gestione dell’attività, il caposervizio può essere coadiuvato a tempo parziale dal personale in
+dotazione al Servizio designato dalla SPS. L’onere di lavoro e i compiti sono stabiliti dalla SPS.17
 
 Compiti del caposervizio
 Art. 32
@@ -419,21 +419,20 @@ Gli operatori scolastici specializzati del Servizio:
 a) collaborano con il caposervizio nella valutazione dei bambini;
 b) preparano un programma di intervento e applicano i necessari provvedimenti ai bambini loro
 assegnati;
-c) mantengono una documentazione aggiornata relativa al dossier di ogni bambino, agli
-interventi eseguiti e al programma di attività;
+c) mantengono una documentazione aggiornata relativa al dossier di ogni bambino, agli interventi
+eseguiti e al programma di attività;
 d) collaborano con l’autorità parentale quali partner attivi nella definizione del progetto
 individualizzato, degli obiettivi di intervento, delle risorse e dei bisogni necessari;
-e) redigono un rapporto annuale con gli obiettivi del progetto pedagogico individualizzato, il
-lavoro messo in atto, l’evoluzione raggiunta nelle varie fasi di sviluppo e ne discutono
-regolarmente con l’autorità parentale;
+e) redigono un rapporto annuale con gli obiettivi del progetto pedagogico individualizzato, il lavoro
+messo in atto, l’evoluzione raggiunta nelle varie fasi di sviluppo e ne discutono regolarmente
+con l’autorità parentale;
 f) collaborano tra loro all’interno del Servizio e partecipano agli incontri di rete;
 g) propongono al caposervizio momenti di formazione continua e formazioni specifiche.
 Onere di lavoro degli operatori scolastici specializzati
 del Servizio
 Art. 34
 Agli operatori scolastici specializzati del Servizio si applica lo statuto lavorativo previsto
-dall’art. 79b della legge sull’ordinamento degli impiegati dello Stato e dei docenti del 15 marzo
-1995.
+dall’art. 79b della legge sull’ordinamento degli impiegati dello Stato e dei docenti del 15 marzo 1995.
 Forme di intervento e collaborazione
 1Il Servizio esegue i suoi interventi nelle seguenti forme e modalità:
 Art. 35
@@ -452,21 +451,22 @@ Riconoscimento
 Art. 36
 devono disporre delle qualifiche professionali e degli standard di qualità previsti dalla Conferenza
 dei direttori cantonali della pubblica educazione.
-2Il riconoscimento avviene a seguito della stipulazione di una convenzione individuale o di
-categoria nella quale sono indicate le tariffe e la durata delle unità d’intervento.
-3L’elenco dei prestatari privati riconosciuti è reso pubblico dalla SPS.15
+2Il riconoscimento avviene mediante la stipulazione di una convenzione individuale o di categoria
+con il Dipartimento nella quale sono indicate le tariffe e la durata delle unità d’intervento.18
+3L’elenco dei prestatari privati riconosciuti è reso pubblico dalla SPS.19
 Commissioni e vigilanza sulle convenzioni
 1È istituita la Commissione di vigilanza sulle convenzioni (di seguito Commissione).
 Art. 37
-14
-15
+2La Commissione si compone di rappresentanti del Dipartimento e dei prestatari.
+Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463.
+Cpv. modificato dal R 8.4.2020; in vigore dal 10.4.2020 - BU 2020, 126.
+19 Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463.
+17
+18
 
-Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463.
-Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463.
 7
 
 413.110
-2La Commissione si compone di rappresentanti del Dipartimento e dei prestatari.
 3I compiti della Commissione, la designazione dei membri e la durata del mandato sono definiti dal
 
 Dipartimento.
@@ -478,7 +478,7 @@ adeguamento.
 2In casi gravi di mancato adempimento e in tutti i casi in cui, malgrado diffida, il mancato
 adempimento persista, il Dipartimento può disdire la convenzione.
 Finanziamento delle misure
-Art. 3916 Il finanziamento delle misure di base o supplementari è a carico del Cantone ed è
+Art. 3920 Il finanziamento delle misure di base o supplementari è a carico del Cantone ed è
 regolamentato tramite la concessione di una garanzia rilasciata preventivamente dalla SPS.
 Finanziamento delle spese d’esercizio, l’acquisto
 di arredamento, attrezzature e simili delle
@@ -494,8 +494,8 @@ Finanziamento degli investimenti delle
 scuole speciali private
 1La modalità e le procedure per il finanziamento degli investimenti sono stabilite dagli
 Art. 41
-art. 16 cpv. 1 e 2 e 19 della legge sull’integrazione sociale e professionale degli invalidi del 14
-marzo 1979 e dal relativo regolamento di applicazione.
+art. 16 cpv. 1 e 2 e 19 della legge sull’integrazione sociale e professionale degli invalidi del 14 marzo
+1979 e dal relativo regolamento di applicazione.
 2I due dipartimenti si accordano sull’attribuzione dei compiti previsti al cpv. 1 come pure sulla
 ripartizione dei costi di propria competenza.
 Capitolo settimo
@@ -512,7 +512,7 @@ il 1° agosto 2017.
 
 Pubblicato nel BU 2017, 166.
 
-16
+20
 
 8
 
