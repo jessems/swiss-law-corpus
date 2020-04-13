@@ -1,0 +1,197 @@
+---
+jurisdiction: "FR"
+number: "821.40.32"
+title: "Ausführungsverordnung der Bundesverordnung über die Abfederung der wirtschaftlichen Auswirkungen des Coronavirus (COVID-19) im Kultursektor"
+lang: "fr"
+version: "2020-04-14"
+source: "https://www.lexfind.ch/tolv/188206/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/32454"
+format: "pdf"
+---
+
+821.40.32
+Ordonnance d'application de l'ordonnance fédérale
+sur l'atténuation des conséquences économiques
+du coronavirus (COVID-19) dans le secteur de la culture
+du 14.04.2020 (version entrée en vigueur le 14.04.2020)
+
+Le Conseil d'Etat du canton de Fribourg 1)
+Vu les articles 79 al. 1 et 117 de la Constitution du canton de Fribourg du
+16 mai 2004 (Cst.);
+Vu l'ordonnance fédérale du 20 mars 2020 sur l'atténuation des conséquences
+économiques du coronavirus (COVID-19) dans le secteur de la culture (Ordonnance COVID dans le secteur de la culture);
+Vu l'ordonnance du 6 avril 2020 sur les mesures économiques à la suite du
+coronavirus (OME COVID-19), en particulier l'article 5;
+Considérant:
+Afin de subvenir aux besoins immédiats de liquidités des entreprises et acteurs culturels et d'amorcer l'indemnisation des pertes financières qu'ils ont
+subies entre le 28 février et le 20 mai 2020 pour des événements qui auraient
+dû se dérouler d'ici au 31 août 2020 mais qui ont été annulés durant cette période en raison de la propagation de l'épidémie de coronavirus, l'Etat de Fribourg s'appuie sur l'ordonnance fédérale du 20 mars 2020 sur l'atténuation
+des conséquences économiques du coronavirus (COVID-19) dans le secteur
+de la culture ainsi que sur le rapport explicatif et les directives relatifs à ladite
+ordonnance.
+Par ailleurs, l'Etat de Fribourg et la Confédération suisse, représentée par
+l'Office fédéral de la culture (OFC), ont signé le 6 avril 2020 une convention
+de prestations.
+Sur la proposition de la Direction de l'instruction publique, de la culture et du
+sport,
+
+Arrête:
+1)
+
+Cette ordonnance s'applique jusqu'au 30 juin 2020 (ROF 2020_039).
+
+1
+
+COVID-19, conséquences économiques dans le secteur de la culture - O
+
+821.40.32
+
+Art. 1
+But
+1
+La présente ordonnance vise à fixer les critères, la procédure et les compétences pour l'octroi des aides d'urgence ainsi que l'indemnisation des pertes
+financières des entreprises et des acteurs culturels au sens de l'article 2 let. c
+et d de l'ordonnance fédérale COVID dans le secteur de la culture.
+Art. 2
+
+Aides d'urgence (art. 4ss de l'ordonnance fédérale COVID dans
+le secteur de la culture)
+1
+Les prêts doivent être remboursés au plus tard dans un délai de cinq ans.
+Art. 3
+
+Indemnisation des pertes financières (art. 8ss de l'ordonnance fédérale COVID dans le secteur de la culture)
+1
+Pour fixer le montant de l'indemnisation des pertes financières, le Service de
+la culture tient notamment compte, dans les limites des moyens disponibles:
+a) de la viabilité à moyen terme des entreprises ou acteurs culturels;
+b) de la mission de l'Etat conformément à l'article 79 al. 1 Cst.;
+c) du maintien de compétences culturelles et artistiques professionnelles
+essentielles et/ou spécifiques à la vie culturelle du canton;
+d) de la politique culturelle de l'Etat.
+2
+Le Service de la culture favorise davantage la création et l'innovation que
+les divertissements et les loisirs.
+3
+En outre, le Service de la culture se coordonne avec la Conférence des délégués cantonaux aux affaires culturelles (CDAC) de la Conférence suisse des
+directeurs cantonaux de l'instruction publique (CDIP), sous la surveillance de
+l'Office fédéral de la culture (OFC), pour préciser ses critères, qu'il publie sur
+son site Internet.
+Art. 4
+Procédure et délai
+1
+Les demandes doivent être adressées au Service de la culture par le biais de
+son portail électronique, en principe jusqu'au 30 avril 2020, mais au plus tard
+jusqu'au 20 mai 2020.
+2
+Elles sont préavisées par une commission ad hoc, présidée par le chef du
+Service de la culture et composée de deux membres de la Commission des affaires culturelles (art. 15 de la loi du 24 mai 1991 sur les affaires culturelles).
+
+2
+
+COVID-19, conséquences économiques dans le secteur de la culture - O
+
+821.40.32
+
+Art. 5
+Contenu des demandes
+1
+Les requêtes doivent être accompagnées de la copie de toutes les autres demandes d'indemnisation (le cas échéant en cours), d'un calcul et des justificatifs rendant vraisemblables les pertes en relation avec les mesures prises par
+la Confédération ou l'Etat pour lutter contre l'épidémie de coronavirus (COVID-19), la preuve du caractère lucratif ou non des activités du requérant et
+d'une déclaration sur l'honneur confirmant que les informations fournies sont
+complètes et véridiques.
+2
+En outre, les entreprises culturelles sont tenues de fournir leurs derniers
+comptes annuels révisés ou approuvés et les acteurs culturels, leurs derniers
+avis de taxation. Sur demande du Service de la culture, les entreprises culturelles transmettent leurs comptes annuels et les acteurs culturels, leurs avis de
+taxation des quatre dernières années.
+Art. 6
+Traitement et transmission des données
+1
+En remplissant la formule de demande, les requérants autorisent le Service
+de la culture à échanger toutes les données contenues dans leurs demandes
+avec d'autres autorités publiques (fédérales, cantonales et communales), avec
+Suisseculture Sociale, ainsi qu'avec les banques et assurances privées, qu'ils
+délient de leur secret de fonction, bancaire et fiscal, en relation avec le traitement de ces données.
+Art. 7
+Autorité de décision
+1
+Sur la base du préavis de la commission ad hoc (art. 4 al. 2), l'autorité compétente est:
+a) le Service de la culture pour décider de l'octroi d'un montant jusqu'à
+30'000 francs;
+b) la Direction de l'instruction publique, de la culture et du sport pour décider de l'octroi d'un montant se situant entre 30'001 et 100'000 francs;
+c) le Conseil d'Etat pour décider de l'octroi d'une subvention dont le montant est supérieur à 100'000 francs.
+2
+Une indemnisation des pertes financières dépassant 100'000 francs ne sera
+accordée que sous réserve d'une disponibilité financière à l'issue du traitement de toutes les demandes.
+
+3
+
+COVID-19, conséquences économiques dans le secteur de la culture - O
+
+821.40.32
+
+Art. 8
+Fonds
+1
+Deux nouveaux fonds sont créés pour l'application de la présente ordonnance:
+a) un fonds pour les aides d'urgence aux entreprises culturelles, alimenté
+par la Confédération (art. 5 al. 4 de l'ordonnance fédérale COVID dans
+le secteur de la culture);
+b) un fonds pour l'indemnisation des pertes financières, alimenté pour
+moitié par la Confédération (art. 9 al. 4 de l'ordonnance fédérale COVID dans le secteur de la culture) et pour moitié par l'Etat.
+Art. 9
+Restitution de l'indu
+1
+En cas de versement d'un montant indu sur la base de fausses déclarations,
+l'Etat en exigera la restitution.
+2
+Les dispositions pénales sont réservées.
+
+4
+
+COVID-19, conséquences économiques dans le secteur de la culture - O
+
+821.40.32
+
+Tableau des modifications – Par date d'adoption
+Adoption
+
+Elément touché
+
+14.04.2020
+
+Acte
+
+Type de
+modification
+acte de base
+
+Entrée en
+vigueur
+14.04.2020
+
+Source (ROF depuis 2002)
+
+Entrée en
+vigueur
+14.04.2020
+
+Source (ROF depuis 2002)
+
+2020_039
+
+Tableau des modifications – Par article
+Elément touché
+Acte
+
+Type de
+modification
+acte de base
+
+Adoption
+14.04.2020
+
+5
+
+2020_039
