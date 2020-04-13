@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "361.111"
 title: "Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/81545/de"
+version: "2020-04-14"
+source: "https://www.lexfind.ch/tolv/188220/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16544"
 format: "pdf-layout"
 ---
@@ -15,7 +15,7 @@ format: "pdf-layout"
 
 Der Regierungsrat des Kantons Schwyz,
 
-gestützt auf das Einführungsgesetz zum Bundesgesetz über die Krankenversicherung vom 19. September 2007 (EGzKVG)[^2],[^3]
+gestützt auf das Einführungsgesetz zum Bundesgesetz über die Krankenversicherung vom 19. September 2007 (EGzKVG),[^2][^3]
 
 beschliesst:
 
@@ -65,7 +65,7 @@ Sämtliche Personenbezeichnungen beziehen sich gleichermassen auf Frauen und Mä
 
 <sup>1</sup> Personen, die nach dem Abkommen über die Personenfreizügigkeit zwischen der Schweiz und der EU/EFTA in der Schweiz obligatorisch für Krankenpflege versichert sind, haben Anspruch auf Prämienverbilligung, sofern die wirtschaftlichen Voraussetzungen erfüllt sind. Die Einkommen und Vermögen der Ehegatten und eingetragener Partner werden zusammengezählt.
 
-<sup>2</sup> Als Bemessungsrundlage gilt das im In- und Ausland erzielte Reineinkommen sowie das Reinvermögen per 1. Januar, wobei die Bestimmungen gemäss § 7 des Gesetzes sinngemäss anwendbar sind. Die im Ausland erzielten Einkommen bzw. das Vermögen werden mit dem Umrechnungskurs per 1. Januar des Anspruchsjahres umgerechnet.
+<sup>2</sup> Als Bemessungsgrundlage gilt das im In- und Ausland erzielte Reineinkommen sowie das Reinvermögen per 1. Januar, wobei die Bestimmungen gemäss § 7 des Gesetzes sinngemäss anwendbar sind. Die im Ausland erzielten Einkommen bzw. das Vermögen werden mit dem Umrechnungskurs per 1. Januar des Anspruchsjahres umgerechnet.
 
 <sup>3</sup> Kann das Reineinkommen nicht eruiert werden oder unterliegen die Einkommen der Quellensteuer, so bemisst sich das anrechenbare Einkommen nach § 8 Abs. 2 des Gesetzes.
 
@@ -87,7 +87,7 @@ Sämtliche Personenbezeichnungen beziehen sich gleichermassen auf Frauen und Mä
 
 <sup>1</sup> Für die Bestimmung der zeitlich massgebenden Verhältnisse wird abgestellt auf die jüngste rechtskräftige Steuerveranlagung, die eine maximal drei Jahre vor dem Beginn des Anspruchsjahres zurückliegende Steuerperiode gemäss § 50 Abs. 2 des Steuergesetzes vom 9. Februar 2000 (StG)[^9] betrifft.
 
-<sup>1a</sup> Beruht die jüngste rechtskräftige Steuerveranlagung auf einer Ermessensveranlagung, ist der Ausgleichskasse Schwyz für das Jahr der ermessensweisen Veranlagung die vollständig ausgefüllte und mit den notwendigen Beilagen versehene Steuererklärung einzureichen. Besteht Anlass für die Durchführung eines Nachsteuerverfahrens gemäss §§ 175 ff. StG, wird die Steuererklärung der dafür zuständigen Behörde weitergeleitet und die Anmeldung in der Regel sistiert. Andernfalls wird auf die Ermessensveranlagung abgestellt.
+1a Beruht die jüngste rechtskräftige Steuerveranlagung auf einer Ermessensveranlagung, ist der Ausgleichskasse Schwyz für das Jahr der ermessensweisen Veranlagung die vollständig ausgefüllte und mit den notwendigen Beilagen versehene Steuererklärung einzureichen. Besteht Anlass für die Durchführung eines Nachsteuerverfahrens gemäss §§ 175 ff. StG, wird die Steuererklärung der dafür zuständigen Behörde weitergeleitet und die Anmeldung in der Regel sistiert. Andernfalls wird auf die Ermessensveranlagung abgestellt.
 
 <sup>2</sup> Liegt keine rechtskräftige Steuerveranlagung nach Abs. 1 vor, wird die Anmeldung in der Regel sistiert. Sofern der Antragsteller genügend andere zuverlässige Bemessungsgrundlagen einreicht, kann die Prämienverbilligung gestützt darauf und ohne rechtskräftige Steuerveranlagung festgelegt werden. Dies insbesondere bei Eintritt in die Steuerpflicht.
 
@@ -195,17 +195,21 @@ Als Revisionsstelle im Sinne von Art. 64a Abs. 3 KVG gelten die externen Revisio
 
 Mit dem Inkrafttreten dieser Verordnung wird die Vollzugsverordnung zum Gesetz über die Prämienverbilligung in der Krankenpflegeversicherung vom 11. Dezember 2007[^15] aufgehoben.
 
-###### § 23 Anspruchsjahr 2013
+###### § 23 Anmeldefrist für das Anspruchsjahr 2020
 
-Die Ansprüche und das Verfahren für die Geltendmachung sowie die Auszahlung der Prämienverbilligung für das Jahr 2013 richten sich nach der Vollzugsverordnung zum Gesetz über die Prämienverbilligung in der Krankenpflegeversicherung vom 11. Dezember 2007.[^16]
+<sup>1</sup> Die Anmeldung für das Anspruchsjahr 2020 ist bis spätestens am 31. Dezember des Anspruchsjahres einzureichen.
+
+<sup>2</sup> Zur Anmeldung berechtigt sind auch Personen, auf deren Gesuch um Prämienverbilligung für das Anspruchsjahr 2020 wegen Verspätung nicht eingetreten wurde.
+
+<sup>3</sup> Bei Personen, über deren Gesuch für das Anspruchsjahr 2020 bereits rechtskräftig entschieden wurde, werden wesentliche Änderungen der wirtschaftlichen Verhältnisse nach § 14 Abs. 2 berücksichtigt.
 
 ###### § 24 Inkrafttreten, Publikation
 
-<sup>1</sup> Diese Verordnung tritt am 1. Januar 2013 in Kraft.[^17]
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2013 in Kraft.[^16]
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 23-60 mit Änderungen vom 8. September 2015 (GS 24-51) und vom 25. September 2018 (GS 25-29).
+[^1]: GS 23-60 mit Änderungen vom 8. September 2015 (GS 24-51), vom 25. September 2018 (GS 25-29) und vom 7. April 2020 (GS 26-2).
 [^2]: SRSZ 361.000.
 [^3]: Ingress in der Fassung vom 25. September 2018.
 [^4]: SR 830.1.
@@ -220,5 +224,4 @@ Die Ansprüche und das Verfahren für die Geltendmachung sowie die Auszahlung de
 [^13]: SR 832.10.
 [^14]: SR 281.1.
 [^15]: GS 21-158.
-[^16]: GS 21-158.
-[^17]: Abl 2012 2878; Änderungen vom 8. September 2015 am 1. September 2016 (Abl 2015 2066) und vom 25. September 2018 am 1. Januar 2019 (Abl 2018 2323) in Kraft getreten.
+[^16]: Abl 2012 2878; Änderungen vom 8. September 2015 am 1. September 2016 (Abl 2015 2066), vom 25. September 2018 am 1. Januar 2019 (Abl 2018 2323) und vom 7. April 2020 am 14. April 2020 (Abl 2020 916) in Kraft getreten.
