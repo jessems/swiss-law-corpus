@@ -4,8 +4,8 @@ sr: "442.121.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/780"
 title: "Ordinanza del DFI del 29 novembre 2016 concernente il regime di promozione in favore dei musei, delle collezioni e delle reti di terzi ai fini della salvaguardia del patrimonio culturale"
 lang: "it"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/780/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-780-20190101-it-pdf-a.pdf"
+version: "2020-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/780/20200415/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-780-20200415-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza del DFI
 concernente il regime di promozione
 in favore dei musei, delle collezioni e delle reti di terzi
 ai fini della salvaguardia del patrimonio culturale
-del 29 novembre 2016 (Stato 1° gennaio 2019)
+del 29 novembre 2016 (Stato 15 aprile 2020)
 
 Il Dipartimento federale dell’interno (DFI),
 visto l’articolo 28 capoverso 1 della legge dell’11 dicembre 20091 sulla promozione
@@ -92,7 +92,7 @@ d’arte legate all’accertamento e alla pubblicazione delle provenienze (contr
 c.
 
 aiuti finanziari per le spese di premi di assicurazione legati al prestito di
-opere per mostre temporanee in Svizzera (contributi a premi di assicurazione).
+opere per mostre temporanee in Svizzera (contributi assicurativi3).
 
 2 Non sussiste alcun diritto a un sostegno.
 
@@ -122,61 +122,47 @@ non comprese le prestazioni in natura e le prestazioni in servizi;
 
 e.
 
-riconoscere e applicare il Codice etico del 4 novembre 19863 del Consiglio
-internazionale dei musei (ICOM) e i Principi della Conferenza di Washington del 3 dicembre 19984 applicabili alle opere d’arte confiscate dai nazisti.
+riconoscere e applicare il Codice etico del 4 novembre 19864 del Consiglio
+internazionale dei musei (ICOM) e i Principi della Conferenza di Washington del 3 dicembre 19985 applicabili alle opere d’arte confiscate dai nazisti.
 
 2 Sono considerati Helvetica i beni culturali che hanno uno stretto legame con la
 
 Svizzera.
-Art. 5
 
-Contributi d’esercizio alle reti di terzi
-
-1 Beneficiano di un contributo d’esercizio:5
-
-a.
 3
-
 4
+
 5
 
 2
 
-la Fondazione svizzera per la Fotografia;
+Nuova espr. giusta il n. I dell’O del DFI del 13 mar. 2020, in vigore dal 15 apr. 2020
+(RU 2020 1107). Di detta mod. é tenuto conto in tutto il presente testo.
 Codice etico dell’ICOM del 4 nov. 1986, mod. il 6 lug. 2001 ed il 4 ott. 2004. Disponibile
 sul sito www.bak.admin.ch/ > Patrimonio culturale > Opere d’arte frutto di spoliazioni >
 Etica dei musei.
 I Principi di Washington sono disponibili sul sito www.bak.admin.ch > Patrimonio
 culturale > Opere d’arte frutto di spoliazioni > Basi internazionali.
-Nuovo testo giusta il n. I dell’O del DFI del 18 set. 2018, in vigore dal 1° gen. 2019
-(RU 2018 3573).
 
 Regime di promozione in favore dei musei, delle collezioni
 e delle reti di terzi ai fini della salvaguardia del patrimonio culturale. O del DFI
 
-b.
+Art. 56
 
 442.121.1
 
-l’Associazione per la salvaguardia della memoria audiovisiva della Svizzera
-– Memoriav;
+Contributi d’esercizio alle reti di terzi
 
-c.6 la Fondazione SAPA, Archivio svizzero delle arti della scena;
-d.
-
-l’Associazione dei musei svizzeri;
-
-e.
-
-la fondazione Passaporto Musei Svizzeri;
-
-f.7
-
-la Fondazione Museo Alpino Svizzero.
-
-2 Nel periodo 2017–2019 beneficia di un contributo d’esercizio anche la Fondazione
-
-per l’Istituto Svizzero di Roma.8
+Beneficiano di un contributo d’esercizio:
+a. le seguenti reti tematiche:
+1. l’Associazione dei musei svizzeri,
+2. la fondazione Passaporto Musei Svizzeri,
+3. la Fondazione Museo Alpino Svizzero;
+b. le seguenti reti del patrimonio audiovisivo:
+1. la Fondazione svizzera per la Fotografia (Fotostiftung Schweiz),
+2. l’Associazione per la salvaguardia della memoria audiovisiva della
+Svizzera – Memoriav,
+3. la Fondazione SAPA, Archivio svizzero delle arti della scena.
 Art. 6
 
 Requisiti per i contributi a progetti
@@ -187,7 +173,7 @@ Art. 7
 Esclusione di contributi multipli
 
 Le istituzioni beneficiarie di un contributo d’esercizio non possono essere sostenute
-anche mediante contributi a progetti o contributi a premi di assicurazione.
+anche mediante contributi a progetti o contributi assicurativi.
 
 Sezione 4: Criteri di promozione
 Art. 8
@@ -196,11 +182,10 @@ Criteri di promozione per i contributi d’esercizio a musei e collezioni
 
 Per i contributi d’esercizio a musei e collezioni si applicano i seguenti criteri di
 promozione:
-a.
+a.7 irradiamento e qualità dell’istituzione, segnatamente alla luce delle cooperazioni a livello nazionale e internazionale, del numero di ingressi, delle proposte online, delle pubblicazioni scientifiche e dell’interesse mediatico;
 
-irradiamento e qualità dell’istituzione, segnatamente alla luce del numero di
-ingressi e di utenti delle proposte on-line, delle pubblicazioni scientifiche,
-delle cooperazioni a livello nazionale e internazionale e dell’interesse mediatico;
+6
+7
 
 b.
 
@@ -212,28 +197,21 @@ c.
 importanza del lavoro di mediazione, segnatamente alla luce della portata,
 della qualità, della diversità e dell’innovatività dell’offerta di mediazione.
 
-Art. 9
-
-Criteri di promozione per i contributi a progetti
-
-Per i contributi a progetti si applicano i seguenti criteri di promozione:
-6
-7
-8
-
-Nuovo testo giusta il n. I dell’O del DFI del 18 set. 2018, in vigore dal 1° gen. 2019
-(RU 2018 3573).
-Introdotta dal n. I dell’O del DFI del 18 set. 2018, in vigore dal 1° gen. 2019
-(RU 2018 3573).
-Nuovo testo giusta il n. I dell’O del DFI del 18 set. 2018, in vigore dal 1° gen. 2019
-(RU 2018 3573).
+Nuovo testo giusta il n. I dell’O del DFI del 13 mar. 2020, in vigore dal 15 apr. 2020
+(RU 2020 1107).
+Nuovo testo giusta il n. I dell’O del DFI del 13 mar. 2020, in vigore dal 15 apr. 2020
+(RU 2020 1107).
 
 3
 
 442.121.1
+Art. 9
 
 Promozione della cultura
 
+Criteri di promozione per i contributi a progetti
+
+Per i contributi a progetti si applicano i seguenti criteri di promozione:
 a.
 
 prestigio e importanza dell’istituzione;
@@ -256,9 +234,9 @@ ammontare dell’autofinanziamento e dell’apporto di terzi.
 
 Art. 10
 
-Criteri di promozione per i contributi a premi di assicurazione
+Criteri di promozione per i contributi assicurativi
 
-Per i contributi a premi di assicurazione si applicano i seguenti criteri di promozione:
+Per i contributi assicurativi si applicano i seguenti criteri di promozione:
 a.
 
 prestigio e importanza dell’istituzione;
@@ -286,11 +264,9 @@ Art. 11
 Aliquote massime e minime dei contributi
 
 Gli aiuti finanziari ammontano:
-a.
-
-nel caso dei contributi d’esercizio a musei e collezioni: al massimo al 30 per
-cento del budget complessivo dell’istituzione e al minimo a 250 000 franchi;
-
+a.8 nel caso dei contributi d’esercizio a musei e collezioni: al massimo al
+30 per cento dell’onere complessivo annuo dell’istituzione e al minimo a
+150 000 franchi;
 b.
 
 nel caso dei contributi a progetti: al massimo al 50 per cento dei costi
@@ -299,9 +275,9 @@ minimo a 20 000 franchi per progetto;
 
 c.
 
-nel caso dei contributi a premi di assicurazione: al massimo al 50 per cento
-dei premi di assicurazione complessivi di una mostra, ma al massimo a
-150 000 franchi per mostra e al minimo a 20 000 franchi per mostra.
+nel caso dei contributi assicurativi: al massimo al 50 per cento dei premi di
+assicurazione complessivi di una mostra, ma al massimo a 150 000 franchi
+per mostra e al minimo a 20 000 franchi per mostra.
 
 Art. 12
 
@@ -310,9 +286,13 @@ Numero massimo di progetti e mostre sostenuti
 1 Per ogni bando di concorso sono erogati contributi a progetti a 25 istituzioni al
 
 massimo.
-2 Ogni anno sono erogati contributi a premi di assicurazione a 6 mostre al massimo.
+2 Ogni anno sono erogati contributi assicurativi a 6 mostre al massimo.
+8
 
 4
+
+Nuovo testo giusta il n. I dell’O del DFI del 13 mar. 2020, in vigore dal 15 apr. 2020
+(RU 2020 1107).
 
 Regime di promozione in favore dei musei, delle collezioni
 e delle reti di terzi ai fini della salvaguardia del patrimonio culturale. O del DFI
@@ -324,15 +304,11 @@ Art. 13
 
 Procedura per i contributi d’esercizio a musei e collezioni
 
-1 L’Ufficio federale della cultura (UFC) decide circa l’erogazione dei contributi
+1 L’Ufficio federale della cultura (UFC) decide ogni quattro anni circa l’erogazione
 
-d’esercizio.
-2 Le richieste di contributi d’esercizio a musei e collezioni devono essere presentate
-
-all’UFC al più tardi due anni prima dell’inizio del periodo di sostegno. Le richieste
-per il periodo 2018–2022 devono essere presentate entro il 31 marzo 2017.
+dei contributi d’esercizio.9
+2 Il termine per l’inoltro delle richieste è fissato nel relativo bando.10
 3 Le richieste devono documentare l’adempimento dei requisiti di promozione e
-
 contenere tutte le informazioni necessarie relative ai criteri di promozione.
 4 Per
 
@@ -340,9 +316,13 @@ la valutazione specialistica delle richieste l’UFC può farsi coadiuvare da
 esperti.
 
 5 L’UFC conclude contratti di prestazioni con i beneficiari di contributi d’esercizio.
+
 Vi disciplina segnatamente l’ammontare dell’aiuto finanziario e le prestazioni che i
 beneficiari devono fornire.
+6 Il versamento dell’aiuto finanziario può avvenire in più rate. L’importo definitivo è
 
+versato nell’anno di sussidio sulla base del rendiconto dell’anno precedente previsto
+dal contratto di prestazioni.11
 Art. 14
 
 Procedura per i contributi a progetti
@@ -355,21 +335,37 @@ l’erogazione di contributi a progetti.
 contributi a progetti per gli anni 2018–2020 devono essere presentate all’UFC entro
 il 31 ottobre 2017.
 3 Le richieste devono documentare l’adempimento dei requisiti di promozione e
-
 contenere tutte le informazioni necessarie relative ai criteri di promozione. Devono
 contenere una descrizione del progetto con l’indicazione degli obiettivi, una lista
 delle misure e uno scadenzario nonché un preventivo e un piano finanziario.
+
 Art. 15
 
-Procedura per i contributi a premi di assicurazione
+Procedura per i contributi assicurativi
 
 1 L’UFC decide ogni anno, sulla base di un bando di concorso, circa l’erogazione di
 
-contributi a premi di assicurazione.
-2 Le
+contributi assicurativi.
+2 Le richieste di contributi assicurativi devono essere presentate all’UFC entro il
 
-richieste di contributi a premi di assicurazione devono essere presentate
-all’UFC entro il 31 ottobre di ogni anno.
+31 ottobre di ogni anno.
+
+9
+10
+11
+
+Nuovo testo giusta il n. I dell’O del DFI del 13 mar. 2020, in vigore dal 15 apr. 2020
+(RU 2020 1107).
+Nuovo testo giusta il n. I dell’O del DFI del 13 mar. 2020, in vigore dal 15 apr. 2020
+(RU 2020 1107).
+Introdotto dal n. I dell’O del DFI del 13 mar. 2020, in vigore dal 15 apr. 2020
+(RU 2020 1107).
+
+5
+
+442.121.1
+
+Promozione della cultura
 
 3 Le richieste devono contenere tutte le informazioni necessarie relative ai criteri di
 
@@ -377,13 +373,7 @@ promozione.
 4 Le istituzioni che hanno ricevuto un contributo a premi di assicurazione l’anno
 
 precedente non possono essere sostenute nuovamente l’anno successivo.
-
-5
-
-442.121.1
 Art. 16
-
-Promozione della cultura
 
 Ordine di priorità
 
@@ -410,10 +400,10 @@ finanziario concesso.
 2 Le istituzioni beneficiarie di contributi d’esercizio devono offrire le informazioni
 
 di base destinate al pubblico in almeno due lingue nazionali.
-3 I beneficiari di contributi a progetti e di contributi a premi di assicurazione sono
+3 I beneficiari di contributi a progetti e di contributi assicurativi sono tenuti inoltre a
 
-tenuti inoltre a presentare all’UFC, entro tre mesi dalla conclusione del progetto, un
-rapporto finale e un conto di chiusura.
+presentare all’UFC, entro tre mesi dalla conclusione del progetto, un rapporto finale
+e un conto di chiusura.
 
 Sezione 7: Disposizioni finali
 Art. 18
@@ -422,17 +412,16 @@ Disposizioni transitorie
 
 1 Per le procedure ancora in corso al momento dell’entrata in vigore della presente
 
-ordinanza si applica l’ordinanza del DFI 25 novembre 20159 concernente il regime
+ordinanza si applica l’ordinanza del DFI 25 novembre 201512 concernente il regime
 di promozione 2016–2017 in favore dei musei, delle collezioni e delle reti di terzi ai
 fini della salvaguardia del patrimonio culturale.
 2 I musei e le collezioni che hanno beneficiato di un contributo d’esercizio nel 2016
-
 e nel 2017 e che dal 2018 non saranno più sostenuti o saranno sostenuti con un
 contributo inferiore di almeno il 30 per cento rispetto a quello del 2017, possono
 beneficiare di un contributo transitorio unico per il 2018. L’UFC decide su presentazione di una richiesta circa l’erogazione del contributo transitorio tenendo conto in
 particolare:
 
-9
+12
 
 6
 
@@ -444,6 +433,13 @@ b.
 
 della situazione finanziaria dell’istituzione;
 
+RU 2015 5591
+
+Regime di promozione in favore dei musei, delle collezioni
+e delle reti di terzi ai fini della salvaguardia del patrimonio culturale. O del DFI
+
+442.121.1
+
 c.
 
 dei criteri di promozione di cui all’articolo 8;
@@ -453,21 +449,25 @@ d.
 delle ripercussioni della riduzione del contributo sulle attività dell’istituzione
 nel 2018.
 
-RU 2015 5591
-
-Regime di promozione in favore dei musei, delle collezioni
-e delle reti di terzi ai fini della salvaguardia del patrimonio culturale. O del DFI
-
-442.121.1
-
 3 Le richieste per l’erogazione di un contributo transitorio devono essere presentate
-
 entro il 31 marzo 2017. Esse devono contenere tutte le indicazioni di cui al capoverso 2.
+
+Art. 18a13
+
+Disposizione transitoria concernente la modifica del 13 marzo 2020
+
+Per le procedure ancora in corso al momento dell’entrata in vigore della presente
+modifica si applica il diritto previgente.
 Art. 19
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2017.
+
+13
+
+Introdotto dal n. I dell’O del DFI del 13 mar. 2020, in vigore dal 15 apr. 2020
+(RU 2020 1107).
 
 7
 
