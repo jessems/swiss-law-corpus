@@ -4,8 +4,8 @@ sr: "442.121.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/780"
 title: "Verordnung des EDI vom 29. November 2016 über das Förderungskonzept für die Unterstützung von Museen, Sammlungen und Netzwerken Dritter zur Bewahrung des kulturellen Erbes"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/780/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-780-20190101-de-pdf-a.pdf"
+version: "2020-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/780/20200415/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-780-20200415-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des EDI
 über das Förderungskonzept für die Unterstützung
 von Museen, Sammlungen und Netzwerken Dritter
 zur Bewahrung des kulturellen Erbes
-vom 29. November 2016 (Stand am 1. Januar 2019)
+vom 29. November 2016 (Stand am 15. April 2020)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf Artikel 28 Absatz 1 des Kulturförderungsgesetzes
@@ -43,17 +43,6 @@ c.
 
 Netzwerk: Institution nach Artikel 3 Absatz 1 der Kulturförderungsverordnung vom 23. November 20112.
 
-Art. 2
-
-Förderziele
-
-Die Unterstützung von Museen, Sammlungen und Netzwerken Dritter (Institutionen)
-hat zum Ziel:
-a.
-
-einen Beitrag zur Bewahrung und Erschliessung des kulturellen Erbes zu
-leisten;
-
 AS 2016 4859
 1
 SR 442.1
@@ -63,8 +52,18 @@ SR 442.11
 1
 
 442.121.1
+Art. 2
 
 Kulturförderung
+
+Förderziele
+
+Die Unterstützung von Museen, Sammlungen und Netzwerken Dritter (Institutionen)
+hat zum Ziel:
+a.
+
+einen Beitrag zur Bewahrung und Erschliessung des kulturellen Erbes zu
+leisten;
 
 b.
 
@@ -92,7 +91,7 @@ verbunden sind (Projektbeiträge);
 c.
 
 Finanzhilfen an die Kosten von Versicherungsprämien für Leihgaben an
-zeitlich befristete Ausstellungen in der Schweiz (Beiträge an Versicherungsprämien).
+zeitlich befristete Ausstellungen in der Schweiz (Versicherungsbeiträge3).
 
 2 Es besteht kein Anspruch auf Unterstützung.
 
@@ -105,8 +104,6 @@ Sammlungen
 1 Museen und Sammlungen müssen:
 
 3
-
-4
 
 2
 
@@ -127,56 +124,44 @@ d.
 über eine verbindliche Zusage zu ihrer Finanzierung durch die öffentliche
 Hand auf Kantons- oder Gemeindeebene mindestens im Umfang des Bundesbeitrages verfügen, wobei Sach- und Dienstleistungen nicht berücksichtigt werden;
 
-e.
-
-die Ethischen Richtlinien für Museen des internationalen Museumsrats
-(ICOM) vom 4. November 19863 und die Richtlinien der Washingtoner
-Konferenz vom 3. Dezember 19984 in Bezug auf Kunstwerke, die von den
-Nazis konfisziert wurden, anerkennen und umsetzen.
-Ethische Richtlinien für Museen von ICOM vom 4. Nov. 1986, revidiert am
-6. Juli 2001 und am 8. Okt. 2004. Die Richtlinien sind abrufbar unter www.bak.admin.ch
-> Kulturerbe > Raubkunst > Museumsethik.
-Die Richtlinien sind abrufbar unter www.bak.admin.ch > Kulturerbe > Raubkunst >
-Internationale Grundlagen.
+Ausdruck gemäss Ziff. I der V des EDI vom 13. März 2020, in Kraft seit 15. April 2020
+(AS 2020 1107). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 
 Förderungskonzept für die Unterstützung von Museen, Sammlungen und
 Netzwerken Dritter zur Bewahrung des kulturellen Erbes. V des EDI
 
+e.
+
 442.121.1
+
+die Ethischen Richtlinien für Museen des internationalen Museumsrats
+(ICOM) vom 4. November 19864 und die Richtlinien der Washingtoner
+Konferenz vom 3. Dezember 19985 in Bezug auf Kunstwerke, die von den
+Nazis konfisziert wurden, anerkennen und umsetzen.
 
 2 Als Helvetica gelten Kulturgüter, die einen engen Bezug zur Schweiz aufweisen.
 
-Art. 5
+Art. 56
 
 Betriebsbeiträge für Netzwerke Dritter
 
-1 Einen Betriebsbeitrag erhalten:5
-
+Einen Betriebsbeitrag erhalten:
 a.
 
-die Schweizerische Stiftung für die Photographie;
+die folgenden thematischen Netzwerke:
+1. der Verband der Museen der Schweiz,
+2. die Stiftung Schweizer Museumspass,
+3. die Stiftung Schweizerisches Alpines Museum;
 
 b.
 
-der Verein zur Erhaltung des audiovisuellen Kulturgutes der Schweiz –
-Memoriav;
+die folgenden Netzwerke des audiovisuellen Erbes:
+1. die Schweizerische Stiftung für die Photographie (Fotostiftung
+Schweiz),
+2. der Verein zur Erhaltung des audiovisuellen Kulturgutes der Schweiz –
+Memoriav,
+3. die Stiftung SAPA, Schweizer Archiv der Darstellenden Künste.
 
-c.6 die Stiftung SAPA, Schweizer Archiv der Darstellenden Künste;
-d.
-
-der Verein Verband der Museen der Schweiz;
-
-e.
-
-die Stiftung Schweizer Museumspass;
-
-f.7
-
-die Stiftung Schweizerisches Alpines Museum.
-
-2 In den Jahren 2017–2019 erhält zusätzlich die Stiftung Schweizerisches Institut in
-
-Rom einen Betriebsbeitrag.8
 Art. 6
 
 Fördervoraussetzungen für Projektbeiträge
@@ -186,7 +171,7 @@ Art. 7
 
 Ausschluss von Mehrfachbeiträgen
 
-Institutionen, die einen Betriebsbeitrag erhalten, können nicht zusätzlich mit Projektbeiträgen oder Beiträgen an Versicherungsprämien unterstützt werden.
+Institutionen, die einen Betriebsbeitrag erhalten, können nicht zusätzlich mit Projektbeiträgen oder Versicherungsbeiträgen unterstützt werden.
 
 4. Abschnitt: Förderkriterien
 Art. 8
@@ -194,24 +179,19 @@ Art. 8
 Förderkriterien für Betriebsbeiträge an Museen und Sammlungen
 
 Für Betriebsbeiträge an Museen und Sammlungen gelten folgende Förderkriterien:
-a.
+
+4
 
 5
 6
-7
-8
 
-Ausstrahlung und Qualität der Institution, namentlich gemessen an der Anzahl Eintritte, der Anzahl Nutzerinnen und Nutzer des Online-Angebots, den
-wissenschaftlichen Publikationen, den Kooperationen auf nationaler und internationaler Ebene und der Beachtung in den Medien;
-
-Fassung gemäss Ziff. I der V des EDI vom 18. Sept. 2018, in Kraft seit 1. Jan. 2019
-(AS 2018 3573).
-Fassung gemäss Ziff. I der V des EDI vom 18. Sept. 2018, in Kraft seit 1. Jan. 2019
-(AS 2018 3573).
-Eingefügt durch Ziff. I der V des EDI vom 18. Sept. 2018, in Kraft seit 1. Jan. 2019
-(AS 2018 3573).
-Fassung gemäss Ziff. I der V des EDI vom 18. Sept. 2018, in Kraft seit 1. Jan. 2019
-(AS 2018 3573).
+Ethische Richtlinien für Museen von ICOM vom 4. Nov. 1986, revidiert am
+6. Juli 2001 und am 8. Okt. 2004. Die Richtlinien sind abrufbar unter www.bak.admin.ch
+> Kulturerbe > Raubkunst > Museumsethik.
+Die Richtlinien sind abrufbar unter www.bak.admin.ch > Kulturerbe > Raubkunst >
+Internationale Grundlagen.
+Fassung gemäss Ziff. I der V des EDI vom 13. März 2020, in Kraft seit 15. April 2020
+(AS 2020 1107).
 
 3
 
@@ -219,6 +199,8 @@ Fassung gemäss Ziff. I der V des EDI vom 18. Sept. 2018, in Kraft seit 1. Jan. 
 
 Kulturförderung
 
+a.7 Ausstrahlung und Qualität der Institution, namentlich gemessen an den Kooperationen auf nationaler und internationaler Ebene, an der Anzahl Eintritte, am Online-Angebot, an den wissenschaftlichen Publikationen und an der
+Beachtung in den Medien;
 b.
 
 Bedeutung der Sammlung, namentlich gemessen an ihrer Einzigartigkeit,
@@ -256,9 +238,9 @@ Höhe der Eigenfinanzierung und der Beiträge Dritter.
 
 Art. 10
 
-Förderkriterien für Beiträge an Versicherungsprämien
+Förderkriterien für Versicherungsbeiträge
 
-Für Beiträge an Versicherungsprämien gelten folgende Förderkriterien:
+Für Versicherungsbeiträge gelten folgende Förderkriterien:
 a.
 
 Ansehen und Bedeutung der Institution;
@@ -287,13 +269,23 @@ Art. 11
 Höchst- und Mindestansätze der Beiträge
 
 Die ausgerichteten Finanzhilfen betragen:
+a.8 bei Betriebsbeiträgen an Museen und Sammlungen: höchstens 30 Prozent
+des jährlichen Gesamtaufwandes der Institution und mindestens 150 000
+Franken;
+7
+8
 
 4
 
-a.
+Fassung gemäss Ziff. I der V des EDI vom 13. März 2020, in Kraft seit 15. April 2020
+(AS 2020 1107).
+Fassung gemäss Ziff. I der V des EDI vom 13. März 2020, in Kraft seit 15. April 2020
+(AS 2020 1107).
 
-bei Betriebsbeiträgen an Museen und Sammlungen: höchstens 30 Prozent
-des Gesamtbudgets der Institution und mindestens 250 000 Franken;
+Förderungskonzept für die Unterstützung von Museen, Sammlungen und
+Netzwerken Dritter zur Bewahrung des kulturellen Erbes. V des EDI
+
+442.121.1
 
 b.
 
@@ -302,38 +294,31 @@ bei Projektbeiträgen: höchstens 50 Prozent der gesamten Kosten eines Vorhabens
 
 c.
 
-bei Beiträgen an Versicherungsprämien: höchstens 50 Prozent der gesamten
-Versicherungsprämien einer Ausstellung, höchstens jedoch 150 000 Franken
-pro Ausstellung und mindestens 20 000 Franken pro Ausstellung.
-
-Förderungskonzept für die Unterstützung von Museen, Sammlungen und
-Netzwerken Dritter zur Bewahrung des kulturellen Erbes. V des EDI
+bei Versicherungsbeiträgen: höchstens 50 Prozent der gesamten Versicherungsprämien einer Ausstellung, höchstens jedoch 150 000 Franken pro
+Ausstellung und mindestens 20 000 Franken pro Ausstellung.
 
 Art. 12
-
-442.121.1
 
 Höchstzahl der unterstützten Vorhaben und Ausstellungen
 
 1 Es werden pro Ausschreibung höchstens fünfundzwanzig Institutionen mit Pro-
 
 jektbeiträgen unterstützt.
-2 Es werden pro Jahr höchstens für sechs Ausstellungen Beiträge an Versicherungs-
+2 Es werden pro Jahr höchstens für sechs Ausstellungen Versicherungsbeiträge aus-
 
-prämien ausgerichtet.
+gerichtet.
 
 6. Abschnitt: Verfahren und weitere Bestimmungen
 Art. 13
 
 Verfahren für Betriebsbeiträge für Museen und Sammlungen
 
-1 Das Bundesamt für Kultur (BAK) entscheidet über die Ausrichtung der Betriebs-
+1 Das Bundesamt für Kultur (BAK) entscheidet alle vier Jahre über die Ausrichtung
 
-beiträge.
-2 Gesuche um Ausrichtung von Betriebsbeiträgen an Museen und Sammlungen sind
+der Betriebsbeiträge.9
+2 Die Frist für die Einreichung der Gesuche wird jeweils in der Ausschreibung
 
-dem BAK jeweils spätestens zwei Jahre vor Beginn der Förderperiode einzureichen.
-In der Periode 2018–2022 sind die Gesuche bis zum 31. März 2017 einzureichen.
+festgelegt.10
 3 Die Gesuche haben die Erfüllung der Fördervoraussetzungen zu belegen und alle
 
 notwendigen Angaben in Bezug auf die Förderkriterien zu enthalten.
@@ -344,7 +329,25 @@ beiziehen.
 
 barungen ab. Es legt darin insbesondere die Höhe der Finanzhilfe und die von den
 Empfängern zu erbringenden Leistungen fest.
+6 Die Auszahlung der Finanzhilfe kann in mehreren Tranchen erfolgen. Der endgültige Betrag wird jeweils im Subventionsjahr gestützt auf die in der Leistungsvereinbarung vorgesehene Berichterstattung zum Vorjahr ausbezahlt.11
+
+9
+10
+11
+
+Fassung gemäss Ziff. I der V des EDI vom 13. März 2020, in Kraft seit 15. April 2020
+(AS 2020 1107).
+Fassung gemäss Ziff. I der V des EDI vom 13. März 2020, in Kraft seit 15. April 2020
+(AS 2020 1107).
+Eingefügt durch Ziff. I der V des EDI vom 13. März 2020, in Kraft seit 15. April 2020
+(AS 2020 1107).
+
+5
+
+442.121.1
 Art. 14
+
+Kulturförderung
 
 Verfahren für Projektbeiträge
 
@@ -356,34 +359,26 @@ Verfahren für Projektbeiträge
 festgelegt. Gesuche um Ausrichtung von Projektbeiträgen für die Jahre 2018–2020
 sind dem BAK bis zum 31. Oktober 2017 einzureichen.
 3 Die Gesuche haben die Erfüllung der Fördervoraussetzungen zu belegen und alle
-
 notwendigen Angaben in Bezug auf die Förderkriterien zu enthalten. Sie müssen
 eine Beschreibung des Vorhabens mit Zielformulierung, einen Massnahmen- und
 Zeitplan sowie ein Budget und einen Finanzierungsplan enthalten.
+
 Art. 15
 
-Verfahren für Beiträge an Versicherungsprämien
+Verfahren für Versicherungsbeiträge
 
 1 Das BAK entscheidet jährlich gestützt auf eine Ausschreibung über die Ausrich-
 
-tung von Beiträgen an Versicherungsprämien.
-2 Gesuche um Ausrichtung von Beiträgen an Versicherungsprämien sind dem BAK
+tung von Versicherungsbeiträgen.
+2 Gesuche um Ausrichtung von Versicherungsbeiträgen sind dem BAK jeweils bis
 
-jeweils bis zum 31. Oktober einzureichen.
-
-5
-
-442.121.1
-
-Kulturförderung
-
+zum 31. Oktober einzureichen.
 3 Die Gesuche haben alle notwendigen Angaben in Bezug auf die Förderkriterien zu
 
 enthalten.
-4 Institutionen,
+4 Institutionen, die im Vorjahr einen Versicherungsbeitrag erhalten haben, können
 
-die im Vorjahr einen Beitrag an Versicherungsprämien erhalten
-haben, können im Folgejahr nicht erneut unterstützt werden.
+im Folgejahr nicht erneut unterstützt werden.
 Art. 16
 
 Vorrangregel
@@ -414,9 +409,17 @@ Finanzhilfe unverzüglich mitzuteilen.
 2 Institutionen, die Betriebsbeiträge erhalten, müssen an das Publikum gerichtete
 
 Grundinformationen mindestens in zwei Landessprachen anbieten.
-3 Empfänger von Projektbeiträgen und von Beiträgen an Versicherungsprämien sind
+3 Empfänger von Projektbeiträgen und von Versicherungsbeiträgen sind zusätzlich
 
-zusätzlich verpflichtet, dem BAK innert dreier Monate nach Abschluss des Vorhabens einen Schlussbericht und eine Schlussrechnung einzureichen.
+verpflichtet, dem BAK innert dreier Monate nach Abschluss des Vorhabens einen
+Schlussbericht und eine Schlussrechnung einzureichen.
+
+6
+
+Förderungskonzept für die Unterstützung von Museen, Sammlungen und
+Netzwerken Dritter zur Bewahrung des kulturellen Erbes. V des EDI
+
+442.121.1
 
 7. Abschnitt: Schlussbestimmungen
 Art. 18
@@ -425,7 +428,7 @@ Art. 18
 
 1 Für Verfahren, die bei Inkrafttreten dieser Verordnung nicht abgeschlossen sind,
 
-gilt die Verordnung des EDI vom 25. November 20159 über das Förderungskonzept
+gilt die Verordnung des EDI vom 25. November 201512 über das Förderungskonzept
 2016–2017 für die Unterstützung von Museen, Sammlungen und Netzwerken Dritter
 zur Bewahrung des kulturellen Erbes.
 2 Museen und Sammlungen, die für die Jahre 2016 und 2017 einen Betriebsbeitrag
@@ -433,11 +436,6 @@ zur Bewahrung des kulturellen Erbes.
 erhalten haben und ab dem Jahr 2018 nicht mehr oder mit einem im Vergleich zum
 Jahr 2017 um mindestens 30 Prozent tieferen Beitrag unterstützt werden, können
 einen einmaligen Überbrückungsbeitrag für das Jahr 2018 erhalten. Das BAK entscheidet auf Gesuch hin über die Ausrichtung des Überbrückungsbeitrags insbesondere unter Berücksichtigung:
-
-9
-
-6
-
 a.
 
 der bisherigen Höhe der Finanzhilfe;
@@ -445,13 +443,6 @@ der bisherigen Höhe der Finanzhilfe;
 b.
 
 der Finanzsituation der Institution;
-
-AS 2015 5591
-
-Förderungskonzept für die Unterstützung von Museen, Sammlungen und
-Netzwerken Dritter zur Bewahrung des kulturellen Erbes. V des EDI
-
-442.121.1
 
 c.
 
@@ -462,14 +453,25 @@ d.
 der Auswirkungen der Beitragskürzung auf die Aktivitäten der Institution im
 Jahr 2018.
 
-3 Gesuche
+3 Gesuche um einen Überbrückungsbeitrag sind bis zum 31. März 2017 einzureichen. Sie müssen alle notwendigen Angaben nach Absatz 2 enthalten.
 
-um einen Überbrückungsbeitrag sind bis zum 31. März 2017 einzureichen. Sie müssen alle notwendigen Angaben nach Absatz 2 enthalten.
+Art. 18a13
+
+Übergangsbestimmung zur Änderung vom 13. März 2020
+
+Verfahren, die bei Inkrafttreten der Änderung vom 13. März 2020 nicht abgeschlossen sind, werden nach bisherigem Recht zu Ende geführt.
 Art. 19
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2017 in Kraft.
+
+12
+13
+
+AS 2015 5591
+Eingefügt durch Ziff. I der V des EDI vom 13. März 2020, in Kraft seit 15. April 2020
+(AS 2020 1107).
 
 7
 
