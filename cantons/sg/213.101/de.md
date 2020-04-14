@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "213.101"
 title: "Verordnung über die Aufrechterhaltung eines Betreuungsangebots für Volksschülerinnen und Volksschüler im Rahmen der Bekämpfung des Coronavirus"
 lang: "de"
-version: "2020-03-29"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/213.101/versions/2913/show_as_json"
+version: "2020-04-15"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/213.101/versions/2921/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32318"
 format: "lexwork"
 ---
@@ -13,13 +13,13 @@ format: "lexwork"
 
 Verordnung<br>über die Aufrechterhaltung eines Betreuungsangebots für Volksschülerinnen und Volksschüler im Rahmen der Bekämpfung des Coronavirus\*
 
-vom 14.03.2020 (Stand 29.03.2020)
+vom 14.03.2020 (Stand 15.04.2020)
 
 Die Regierung des Kantons St.Gallen
 
 erlässt
 
-gestützt auf Art. 75 der Kantonsverfassung vom 10. Juni 2001[^1] sowie in Ausführung von Art. 5 Abs. 3 der eidgenössischen Verordnung 2 über Massnahmen zur Bekämpfung des Coronavirus (COVID-19) vom 13. März 2020[^2]
+gestützt auf Art. 75 der Kantonsverfassung vom 10. Juni 2001[^1] sowie in Ausführung von Art. 5 Abs. 3 der eidgenössischen Verordnung 2 über Massnahmen zur Bekämpfung des Coronavirus (COVID-19) vom 13. März 2020[^2]\*
 
 als Verordnung:[^3]
 
@@ -51,6 +51,7 @@ nGS 2020-008
 |---|---|---|---|---|
 | Erlass | Grunderlass | 2020-008 | 14.03.2020 | 14.03.2020 |
 | Erlasstitel | geändert | 2020-013 | 28.03.2020 | 29.03.2020 |
+| Ingress | geändert | 2020-024 | 14.04.2020 | 15.04.2020 |
 | Art. 1, Abs. 1 | geändert | 2020-013 | 28.03.2020 | 29.03.2020 |
 | Art. 1, Abs. 3 | geändert | 2020-013 | 28.03.2020 | 29.03.2020 |
 | Art. 1, Abs. 3<sup>bis</sup> | eingefügt | 2020-013 | 28.03.2020 | 29.03.2020 |
@@ -66,10 +67,11 @@ nGS 2020-008
 | 28.03.2020 | 29.03.2020 | Art. 1, Abs. 3 | geändert | 2020-013 |
 | 28.03.2020 | 29.03.2020 | Art. 1, Abs. 3<sup>bis</sup> | eingefügt | 2020-013 |
 | 28.03.2020 | 29.03.2020 | Art. 2 | eingefügt | 2020-013 |
+| 14.04.2020 | 15.04.2020 | Ingress | geändert | 2020-024 |
 
 [^1]: sGS 111.1.
 [^2]: SR 818.101.24.
-[^3]: In Vollzug vom 14. März 2020 bis zum 19. April 2020.
+[^3]: In Vollzug ab 14. März 2020, ausser Vollzug am selben Tag wie Art. 5 der eidgenössischen Verordnung 2 über Massnahmen zur Bekämpfung des Coronavirus (COVID-19) vom 13. März 2020, SR 818.101.24.
 [^4]: SR 818.101.24.
 [^5]: sGS 213.1; abgekürzt VSG.
 [^6]: Art. 19<sup>bis</sup> VSG.
