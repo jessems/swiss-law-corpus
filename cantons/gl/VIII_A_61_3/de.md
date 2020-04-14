@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII A/61/3"
 title: "Verordnung über Massnahmen zur Bekämpfung des Coronavirus (COVID-19) und dessen Auswirkungen im Kanton Glarus"
 lang: "de"
-version: "2020-04-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20A/61/3/versions/2151/show_as_json"
+version: "2020-04-15"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20A/61/3/versions/2152/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32379"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über Massnahmen zur Bekämpfung des Coronavirus (COVID-19) und desse
 
 (COVID-19-Verordnung GL)
 
-Vom 31.03.2020 (Stand 01.04.2020)
+Vom 31.03.2020 (Stand 15.04.2020)
 
 Der Regierungsrat,
 
@@ -154,7 +154,7 @@ erlässt:
 
 <sup>1</sup> Die Bestimmungen von Artikel 4, 5, 10 und 11 gelten bis zum 31. Dezember 2020.
 
-<sup>2</sup> Im Übrigen gilt die Verordnung bis am 19. April 2020.
+<sup>2</sup> Im Übrigen gilt die Verordnung bis am 26. April 2020. \*
 
 SBE 2020 06
 
@@ -163,12 +163,14 @@ SBE 2020 06
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 31.03.2020 | 01.04.2020 | Erlass | Erstfassung | SBE 2020 06 |
+| 14.04.2020 | 15.04.2020 | Art. 15 Abs. 2 | geändert | SBE 2020 07 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 31.03.2020 | 01.04.2020 | Erstfassung | SBE 2020 06 |
+| Art. 15 Abs. 2 | 14.04.2020 | 15.04.2020 | geändert | SBE 2020 07 |
 
 [^1]: GS I A/1/1
 [^2]: GS V G/1
