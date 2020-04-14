@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII A/61/3"
 title: "Verordnung über Massnahmen zur Bekämpfung des Coronavirus (COVID-19) und dessen Auswirkungen im Kanton Glarus"
 lang: "de"
-version: "2020-04-01"
-source: "https://www.lexfind.ch/tolv/185553/de"
+version: "2020-04-15"
+source: "https://www.lexfind.ch/tolv/185840/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32379"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung über Massnahmen zur Bekämpfung des
 Coronavirus (COVID-19) und dessen Auswirkungen im
 Kanton Glarus
 (COVID-19-Verordnung GL)
-Vom 31. März 2020 (Stand 1. April 2020)
+Vom 31. März 2020 (Stand 15. April 2020)
 
 Der Regierungsrat,
 gestützt auf Artikel 99 Absatz 1 Buchstabe d der Verfassung des Kantons
@@ -289,7 +289,57 @@ Geltungsdauer
 Die Bestimmungen von Artikel 4, 5, 10 und 11 gelten bis zum 31. Dezember
 2020.
 2
-Im Übrigen gilt die Verordnung bis am 19. April 2020.
+Im Übrigen gilt die Verordnung bis am 26. April 2020. *
 1
 
 5
+
+VIII A/61/3
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+14.04.2020
+
+15.04.2020
+
+Art. 15 Abs. 2
+
+geändert
+
+SBE 2020 07
+
+6
+
+VIII A/61/3
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
+Art. 15 Abs. 2
+
+14.04.2020
+
+15.04.2020
+
+geändert
+
+SBE 2020 07
+
+7
