@@ -4,258 +4,154 @@ sr: "442.124"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/457"
 title: "Ordonnance du DFI du 5 juillet 2016 relative au régime d'encouragement des organisations d'acteurs culturels professionnels"
 lang: "fr"
-version: "2016-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/457/20160901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-457-20160901-fr-pdf-a.pdf"
-format: "pdf"
+version: "2020-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/457/20200415/fr/xml/fedlex-data-admin-ch-eli-cc-2016-457-20200415-fr-xml-5.xml"
+format: "akn"
 ---
 
 442.124
-Ordonnance du DFI
-relative au régime d’encouragement des organisations
-d’acteurs culturels professionnels
-du 5 juillet 2016 (Etat le 1er septembre 2016)
+
+Ordonnance du DFI<br>relative au régime d’encouragement des organisations d’acteurs culturels professionnels
+
+du 5 juillet 2016 (État le 15 avril 2020)
 
 Le Département fédéral de l’intérieur (DFI),
-vu l’art. 28, al. 1, de la loi du 11 décembre 2009 sur l’encouragement de la culture
-(LEC)1,
+
+vu l’art. 28, al. 1, de la loi du 11 décembre 2009 sur l’encouragement de la culture (LEC)[^1],
+
 arrête:
 
-Section 1
+# Section 1 But de l’encouragement
 
-But de l’encouragement
+###### Art. 1
 
-Art. 1
-1 Le soutien des organisations d’acteurs culturels professionnels vise à encourager
+Le soutien des organisations d’acteurs culturels professionnels vise à encourager les associations professionnelles qui s’engagent pour l’amélioration des conditions-cadres professionnelles de leurs membres et représentent ceux-ci vis-à-vis de tiers.
 
-les associations professionnelles qui s’engagent pour l’amélioration des conditionscadres professionnelles de leurs membres et représentent ceux-ci vis-à-vis de tiers.
+# Section 2 Domaines soutenus
 
-Section 2
+###### Art. 2
 
-Domaines soutenus
+<sup>1</sup> Des aides financières peuvent être allouées pour les coûts engendrés par la fourniture des prestations visées à l’art. 3, al. 2.[^2]
 
-Art. 2
-1 Des contributions sont allouées pour les coûts engendrés par la fourniture des
+<sup>2</sup>
 
-prestations visées à l’art. 3, al. 2.
-2 Ne sont pas soutenues:
+Ne sont pas soutenues:
 
-a.
+- a. les organisations dont les objectifs sont principalement axés sur l’enseignement scolaire, la formation ou les sciences;
+- b. les organisations œuvrant dans le domaine culturel mais dont les activités sont principalement axées sur la promotion et la médiation du travail des acteurs culturels ou sur la collection et la conservation de biens culturels.
 
-les organisations dont les objectifs sont principalement axés sur l’enseignement scolaire, la formation ou les sciences;
+<sup>3</sup> Il n’existe pas de droit à un soutien.
 
-b.
+# Section 3 Conditions d’encouragement
 
-les organisations œuvrant dans le domaine culturel mais dont les activités
-sont principalement axées sur la promotion et la médiation du travail des
-acteurs culturels ou sur la collection et la conservation de biens culturels.
+###### Art. 3
 
-3 Il n’existe pas de droit à un soutien.
+<sup>1</sup>
 
-Section 3
+Les organisations doivent:
 
-Conditions d’encouragement
+- a. être actives à l’échelle nationale au sens de l’art. 6, al. 2, let. d, LEC;
+- b.[^3] comporter une proportion appropriée de membres provenant des trois principales régions linguistiques;
+- c.[^4] compter dans leur comité directeur des représentants des trois principales régions linguistiques;
+- d.[^5] être représentatives de l’ensemble d’une des disciplines suivantes: arts visuels, design, cinéma, littérature, musique, danse, théâtre et médias interactifs;
+- e. être actives sans interruption depuis trois ans au moins;
+- f. disposer d’une situation financière assurant l’exercice à long terme de leurs activités.
 
-Art. 3
-1 Les organisations doivent:
+<sup>2</sup>
 
-RO 2016 2815
-1
-RS 442.1
+Elles doivent fournir les prestations suivantes:
 
-1
+- a. informer leurs membres sur leurs conditions-cadres professionnelles;
+- b. proposer à leurs membres un conseil personnalisé régulier;
+- c. informer le public et les milieux intéressés sur les activités de l’organisation;
+- d. représenter et sauvegarder les intérêts de la branche aux plans national et international.
 
-442.124
+<sup>3</sup> L’Office fédéral de la culture (OFC) fixe dans un contrat de prestations selon l’art. 6, al. 4, le volume minimum des prestations visées à l’al. 2.
 
-Encouragement de la culture
+<sup>4</sup> Les organisations doivent disposer d’un secrétariat accessible à heures fixes au moins trois jours ouvrables par semaine.
 
-a.
+# Section 4 Critères d’encouragement et calcul des contributions
 
-être actives à l’échelle nationale au sens de l’art. 6, al. 2, let. d, LEC;
+###### Art. 4
 
-b.
+<sup>1</sup>
 
-compter des membres provenant de trois régions linguistiques au moins;
+Sont déterminants pour le calcul des contributions aux organisations d’acteurs culturels professionnels:
 
-c.
+- a. le montant minimum défini par l’OFC pour chaque organisation qui remplit les conditions d’encouragement; si, au sein de l’ensemble d’une des disciplines visées à l’art. 3, al. 1, let. d, plusieurs organisations remplissent ces conditions, l’OFC répartit proportionnellement le montant minimum; une organisation ne peut recevoir de montant minimum qu’au sein de l’ensemble d’une discipline;
+- b. le nombre de membres qui sont des acteurs culturels professionnels conformément à l’art. 6, al. 2, de l’ordonnance du 23 novembre 2011 sur l’encouragement de la culture[^6];
+- c. le volume des prestations au sens de l’art. 3, al. 2.
 
-compter dans leur comité directeur des représentants de trois régions linguistiques au moins;
+<sup>2</sup> Les aides financières ne peuvent excéder 70 % des coûts des prestations visées à l’art. 3, al. 2.
 
-d.
+# Section 5 Procédure et autres dispositions
 
-être représentatives de l’ensemble d’une des disciplines suivantes: arts
-visuels, design, cinéma, littérature, musique, danse et théâtre;
+###### Art. 5 Procédure
 
-e.
+<sup>1</sup> L’OFC décide de l’octroi des aides financières.
 
-être actives sans interruption depuis trois ans au moins;
+<sup>1bis</sup> Des experts peuvent être consultés pour l’appréciation matérielle des demandes.[^7]
 
-f.
+<sup>2</sup> Une mise au concours est organisée pour chaque période d’encouragement. Le délai de dépôt des demandes est indiqué dans la mise au concours.[^8]
 
-disposer d’une situation financière assurant l’exercice à long terme de leurs
-activités.
+<sup>3</sup> Les demandes doivent apporter la preuve que les conditions d’un soutien sont réunies et contenir toutes les indications nécessaires en rapport avec les critères d’encouragement.
 
-2 Elles doivent fournir les prestations suivantes:
+<sup>4</sup> L’OFC conclut un contrat de prestations avec les bénéficiaires de contributions. Ce contrat établit notamment le montant de la contribution allouée et les prestations à fournir.
 
-a.
+<sup>5</sup> Les aides financières peuvent être versées en plusieurs tranches. Le montant définitif est versé au cours de l’année de subventionnement, sur la base du rapport concernant l’année précédente prévu par la convention de prestation.[^9]
 
-informer leurs membres sur leurs conditions-cadres professionnelles;
+###### Art. 6 Pondération et règle de préférence
 
-b.
+<sup>1</sup> Toute décision concernant les aides financières se fonde sur une pondération des critères d’encouragement visés à l’art. 4. al. 1, let. b et c.
 
-proposer à leurs membres un conseil personnalisé régulier;
+<sup>2</sup> Si plusieurs organisations remplissent les conditions requises dans un même domaine, seules bénéficient d’une aide financière celles dont les membres regroupent des acteurs culturels professionnels au sens de l’art. 6, al. 2, de l’ordonnance du 23 novembre 2011 sur l’encouragement de la culture[^10].
 
-c.
+###### Art. 7 Charges
 
-informer le public et les milieux intéressés sur les activités de l’organisation;
+Les bénéficiaires d’aides financières sont tenus de:[^11]
 
-e.
+- a. faire connaître le soutien apporté par l’OFC;
+- b.[^12] communiquer à l’OFC tous les renseignements nécessaires en lien avec l’aide financière allouée;
+- c. communiquer sans délai à l’OFC toute modification importante de l’activité de l’organisation.
 
-représenter et sauvegarder les intérêts de la branche aux plans national et
-international.
+###### Art. 8[^13] Échanges
 
-2 L’Office fédéral de la culture (OFC) fixe dans un contrat de prestations selon
+<sup>1</sup> Une fois par année, l’OFC invite chacun des bénéficiaires des aides financières pour un état des lieux.
 
-l’art. 6, al. 4, le volume minimum des prestations visées à l’al. 2.
-3 Les organisations doivent disposer d’un secrétariat accessible à heures fixes au
+<sup>2</sup> Il peut organiser d’autres rencontres.
 
-moins trois jours ouvrables par semaine.
+# Section 6 Dispositions finales
 
-Section 4
+###### Art. 9 Dispositions transitoires
 
-Critères d’encouragement et calcul des contributions
+<sup>1</sup> Les procédures non closes au moment de l’entrée en vigueur de la présente ordonnance sont régies par l’ordonnance du DFI du 25 novembre 2015 instituant un régime d’encouragement des organisations d’acteurs culturels professionnels pour l’année 2016[^14].
 
-Art. 4
-1 Sont déterminants pour le calcul des contributions aux organisations d’acteurs
+<sup>2</sup> Les organisations qui ont reçu des contributions pour la période de 2012 à 2016 et qui ne remplissent plus les conditions énoncées à l’art. 3 peuvent déposer jusqu’au 31 octobre 2016 une demande de contribution unique pour l’année 2017. La décision d’allouer une contribution est laissée à la libre appréciation de l’OFC, qui se prononce compte tenu des prestations fournies visées à l’art. 3, al. 2. Les organisations qui, par décision de l’OFC, ont déjà reçu une ultime contribution ne sont pas autorisées à déposer une demande.
 
-culturels professionnels:
-a.
+<sup>3</sup> Si d’ici au 31 décembre 2017 une organisation visée à l’al. 2 fusionne avec une autre organisation soutenue par l’OFC en vertu de la présente ordonnance, le montant de la contribution est recalculé et adapté si nécessaire.
 
-le montant minimum défini par l’OFC pour chaque organisation qui remplit
-les conditions d’encouragement; si, au sein de l’ensemble d’une des disciplines visées à l’art. 3, al. 1, let. d, plusieurs organisations remplissent ces
-conditions, l’OFC répartit proportionnellement le montant minimum; une
-organisation ne peut recevoir de montant minimum qu’au sein de l’ensemble
-d’une discipline;
+###### Art. 9a[^15] Dispositions transitoires relatives à la modification du 13 mars 2020
 
-b.
+<sup>1</sup> Les procédures non closes au moment de l’entrée en vigueur de la modification du 13 mars 2020 sont régies par l’ancien droit.
 
-le nombre de membres qui sont des acteurs culturels professionnels conformément à l’art. 6, al. 2, de l’ordonnance du 23 novembre 2011 sur l’encouragement de la culture2;
+<sup>2</sup> Les organisations qui ont reçu des contributions pour les années 2017 à 2020 et qui déposent une nouvelle demande d’aide financière, mais ne remplissent plus les conditions énoncées à l’art. 3 dans la version de la modification du 13 mars 2020 peuvent obtenir une contribution unique pour l’année 2021. Le montant de l’aide financière est laissée à l’appréciation de l’OFC, qui se prononce compte tenu des prestations fournies visées à l’art. 3, al. 2.
 
-c.
+###### Art. 10 Entrée en vigueur
 
-le volume des prestations au sens de l’art. 3, al. 2.
+La présente ordonnance entre en vigueur le 1<sup>er</sup> septembre 2016.
 
-2 Les aides financières ne peuvent excéder 70 % des coûts des prestations visées à
-
-l’art. 3, al. 2.
-2
-
-2
-
-RS 442.11
-
-Régime d’encouragement des organisations d’acteurs culturels professionnels.
-O du DFI
-
-Section 5
-
-Procédure et autres dispositions
-
-Art. 5
-
-Procédure
-
-442.124
-
-1 L’OFC décide de l’octroi des aides financières.
-2 Les demandes de contributions doivent être adressées à l’OFC jusqu’au 31 octobre
-
-de l’année précédant le début de la période d’encouragement. Pour la période de
-2016 à 2020, la date limite de dépôt des demandes est le 31 octobre 2016.
-3 Les demandes doivent apporter la preuve que les conditions d’un soutien sont
-
-réunies et contenir toutes les indications nécessaires en rapport avec les critères
-d’encouragement.
-4 L’OFC conclut un contrat de prestations avec les bénéficiaires de contributions. Ce
-
-contrat établit notamment le montant de la contribution allouée et les prestations à
-fournir.
-Art. 6
-
-Pondération et règle de préférence
-
-1 Toute décision concernant les aides financières se fonde sur une pondération des
-
-critères d’encouragement visés à l’art. 4. al. 1, let. b et c.
-2 Si plusieurs organisations remplissent les conditions requises dans un même do-
-
-maine, seules bénéficient d’une aide financière celles dont les membres regroupent
-des acteurs culturels professionnels au sens de l’art. 6, al. 2, de l’ordonnance du
-23 novembre 2011 sur l’encouragement de la culture3.
-Art. 7
-
-Charges
-
-Les bénéficiaires de contributions sont tenus de:
-a.
-
-faire connaître le soutien apporté par l’OFC;
-
-b.
-
-communiquer à l’OFC tous les renseignements nécessaires en lien avec la
-contribution allouée;
-
-c.
-
-communiquer sans délai à l’OFC toute modification importante de l’activité
-de l’organisation.
-
-Art. 8
-
-Echanges
-
-Une fois par année, l’OFC invite les bénéficiaires de contributions pour un état des
-lieux et un échange de vues.
-
-3
-
-RS 442.11
-
-3
-
-442.124
-
-Encouragement de la culture
-
-Section 6
-
-Dispositions finales
-
-Art. 9
-
-Dispositions transitoires
-
-1 Les procédures non closes au moment de l’entrée en vigueur de la présente ordon-
-
-nance sont régies par l’ordonnance du DFI du 25 novembre 2015 instituant un
-régime d’encouragement des organisations d’acteurs culturels professionnels pour
-l’année 20164.
-2 Les organisations qui ont reçu des contributions pour la période de 2012 à 2016 et
-qui ne remplissent plus les conditions énoncées à l’art. 3 peuvent déposer jusqu’au
-31 octobre 2016 une demande de contribution unique pour l’année 2017. La décision
-d’allouer une contribution est laissée à la libre appréciation de l’OFC, qui se prononce compte tenu des prestations fournies visées à l’art. 3, al. 2. Les organisations
-qui, par décision de l’OFC, ont déjà reçu une ultime contribution ne sont pas autorisées à déposer une demande.
-3 Si d’ici au 31 décembre 2017 une organisation visée à l’al. 2 fusionne avec une
-
-autre organisation soutenue par l’OFC en vertu de la présente ordonnance, le montant de la contribution est recalculé et adapté si nécessaire.
-Art. 10
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er septembre 2016.
-
-4
-
-4
-
-[RO 2015 5605]
+[^1]: RS 442.1
+[^2]: Nouvelle teneur selon le ch. I de l’O du DFI du 13 mars 2020, en vigueur depuis le 15 avr. 2020 (RO 2020 1169).
+[^3]: Nouvelle teneur selon le ch. I de l’O du DFI du 13 mars 2020, en vigueur depuis le 15 avr. 2020 (RO 2020 1169).
+[^4]: Nouvelle teneur selon le ch. I de l’O du DFI du 13 mars 2020, en vigueur depuis le 15 avr. 2020 (RO 2020 1169).
+[^5]: Nouvelle teneur selon le ch. I de l’O du DFI du 13 mars 2020, en vigueur depuis le 15 avr. 2020 (RO 2020 1169).
+[^6]: RS 442.11
+[^7]: Introduit par le ch. I de l’O du DFI du 13 mars 2020, en vigueur depuis le 15 avr. 2020 (RO 2020 1169).
+[^8]: Nouvelle teneur selon le ch. I de l’O du DFI du 13 mars 2020, en vigueur depuis le 15 avr. 2020 (RO 2020 1169).
+[^9]: Introduit par le ch. I de l’O du DFI du 13 mars 2020, en vigueur depuis le 15 avr. 2020 (RO 2020 1169).
+[^10]: RS 442.11
+[^11]: Nouvelle teneur selon le ch. I de l’O du DFI du 13 mars 2020, en vigueur depuis le 15 avr. 2020 (RO 2020 1169).
+[^12]: Nouvelle teneur selon le ch. I de l’O du DFI du 13 mars 2020, en vigueur depuis le 15 avr. 2020 (RO 2020 1169).
+[^13]: Nouvelle teneur selon le ch. I de l’O du DFI du 13 mars 2020, en vigueur depuis le 15 avr. 2020 (RO 2020 1169).
+[^14]: [RO 2015 5605]
+[^15]: Introduit par le ch. I de l’O du DFI du 13 mars 2020, en vigueur depuis le 15 avr. 2020 (RO 2020 1169).
