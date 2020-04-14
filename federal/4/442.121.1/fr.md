@@ -4,8 +4,8 @@ sr: "442.121.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/780"
 title: "Ordonnance du DFI du 29 novembre 2016 instituant un régime d'encouragement des musées, des collections et des réseaux de tiers en vue de la sauvegarde du patrimoine culturel"
 lang: "fr"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/780/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-780-20190101-fr-pdf-a.pdf"
+version: "2020-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/780/20200415/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-780-20200415-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance du DFI
 instituant un régime d’encouragement des musées, des
 collections et des réseaux de tiers en vue de la sauvegarde
 du patrimoine culturel
-du 29 novembre 2016 (Etat le 1er janvier 2019)
+du 29 novembre 2016 (Etat le 15 avril 2020)
 
 Le Département fédéral de l’intérieur (DFI),
 vu l’art. 28, al. 1, de la loi du 11 décembre 2009 sur l’encouragement de la culture
@@ -140,12 +140,11 @@ confisquées par les Nazis.4
 
 2 Par Helvetica on entend des biens culturels présentant un lien étroit avec la Suisse.
 
-Art. 5
+Art. 55
 
 Contributions d’exploitation aux réseaux de tiers
 
-1 La contribution d’exploitation est versée aux institutions suivantes:5
-
+La contribution d’exploitation est versée:
 3
 
 4
@@ -158,8 +157,8 @@ et le 8 oct. 2004. Le code peut être consulté à l’adresse suivante: www.bak
 Patrimoine culturel > L’art spolié > Déontologie des musées.
 Les principes peuvent être consultés à l’adresse suivante: www.bak.admin.ch >
 Patrimoine culturel > L’art spolié > Bases internationales.
-Nouvelle teneur selon le ch. I de l’O du DFI du 18 sept. 2018, en vigueur depuis le
-1er janv. 2019 (RO 2018 3573).
+Nouvelle teneur selon le ch. I de l’O du DFI du 13 mars 2020, en vigueur depuis le
+15 avril 2020 (RO 2020 1107).
 
 Régime d’encouragement des musées, des collections et des réseaux de tiers
 en vue de la sauvegarde du patrimoine culturel. O du DFI
@@ -168,30 +167,18 @@ en vue de la sauvegarde du patrimoine culturel. O du DFI
 
 a.
 
-la Fondation suisse pour la photographie;
+aux réseaux thématiques suivants:
+1. l’Association des musées suisses,
+2. la Fondation Passeport Musées Suisses,
+3. la Fondation Musée Alpin Suisse;
 
 b.
 
-l’Association pour la sauvegarde de la mémoire audiovisuelle suisse –
-Memoriav;
-
-c.6 la Fondation SAPA, Archives suisses des arts de la scène;
-d.
-
-l’Association des musées suisses;
-
-e.
-
-la Fondation Passeport Musées Suisses;
-
-f.7
-
-la Fondation Musée Alpin Suisse.
-
-2 Au
-
-surplus, la Fondation Institut Suisse de Rome reçoit une contribution
-d’exploitation pour la période 2017 à 2019.8
+aux réseaux du patrimoine audiovisuel suivants:
+1. la Fondation suisse pour la photographie («Fotostiftung Schweiz»),
+2. l’Association pour la sauvegarde de la mémoire audiovisuelle suisse –
+Memoriav,
+3. la Fondation SAPA, Archives suisses des arts de la scène.
 
 Art. 6
 
@@ -213,18 +200,9 @@ Art. 8
 
 Contributions d’exploitation aux musées et aux collections
 
-Les collections et les musées sont soutenus sur la base des critères suivants:
-
-6
-7
-8
-
-a.
-
-rayonnement et qualité de l’institution, qui se mesurent notamment au
-nombre de visiteurs, au nombre d’utilisateurs de l’offre en ligne, aux publications scientifiques, aux coopérations aux niveaux national et international
-et à l’intérêt des médias;
-
+Les contributions d’exploitation sont allouées sur la base des critères suivants:6
+a.7 rayonnement et qualité de l’institution, qui se mesurent notamment aux coopérations aux niveaux national et international, au nombre de visiteurs, à
+l’offre en ligne, aux publications scientifiques, et à l’intérêt des médias;
 b.
 
 importance de la collection, qui se mesure notamment à l’originalité de cette
@@ -235,23 +213,15 @@ c.
 importance du travail de médiation, qui se mesure notamment à l’ampleur, à
 la qualité, à la diversité et à l’innovativité de l’offre de médiation.
 
-Nouvelle teneur selon le ch. I de l’O du DFI du 18 sept. 2018, en vigueur depuis le
-1er janv. 2019 (RO 2018 3573).
-Introduite par le ch. I de l’O du DFI du 18 sept. 2018, en vigueur depuis le
-1er janv. 2019 (RO 2018 3573).
-Nouvelle teneur selon le ch. I de l’O du DFI du 18 sept. 2018, en vigueur depuis le
-1er janv. 2019 (RO 2018 3573).
-
-3
-
-442.121.1
 Art. 9
-
-Encouragement de la culture
 
 Contributions à des projets
 
 Les contributions à des projets sont allouées sur la base des critères suivants:
+
+6
+7
+
 a.
 
 prestige et importance de l’institution;
@@ -259,6 +229,17 @@ prestige et importance de l’institution;
 b.
 
 importance culturelle et historique des biens culturels;
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 13 mars 2020, en vigueur depuis le
+15 avril 2020 (RO 2020 1107).
+Nouvelle teneur selon le ch. I de l’O du DFI du 13 mars 2020, en vigueur depuis le
+15 avril 2020 (RO 2020 1107).
+
+3
+
+442.121.1
+
+Encouragement de la culture
 
 c.
 
@@ -306,12 +287,8 @@ Art. 11
 Taux plafond et taux plancher des contributions
 
 Les aides financières se montent:
-a.
-
-pour les contributions d’exploitation aux musées et aux collections: au
-maximum à 30 % du budget global de l’institution et au minimum à 250 000
-francs;
-
+a.8 pour les contributions d’exploitation aux musées et aux collections: au
+maximum à 30 % des charges annuelles totales de l’institution et au minimum à 150 000 francs;
 b.
 
 pour les contributions à des projets: au maximum à 50 % du coût total du
@@ -334,7 +311,13 @@ contributions à des projets.
 2 Six expositions au maximum par année peuvent bénéficier de contributions aux
 
 primes d’assurance.
+
+8
+
 4
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 13 mars 2020, en vigueur depuis le
+15 avril 2020 (RO 2020 1107).
 
 Régime d’encouragement des musées, des collections et des réseaux de tiers
 en vue de la sauvegarde du patrimoine culturel. O du DFI
@@ -349,27 +332,19 @@ Contributions d’exploitation aux musées et aux collections
 
 442.121.1
 
-1 L’Office
+1 L’Office fédéral de la culture (OFC) décide tous les quatre ans de l’attribution des
 
-fédéral de la culture (OFC) décide de l’allocation des contributions
-d’exploitation.
-
-2 Les
-
-demandes d’allocation de contributions d’exploitation aux musées et aux
-collections sont à adresser à l’OFC au moins deux ans avant le début de la période
-de soutien. Pour la période de 2018 à 2022, elles doivent être déposées d’ici au
-31 mars 2017.
-
-3 Les demandes doivent fournir la preuve que les conditions d’un soutien sont rem-
-
-plies et contenir toutes les informations nécessaires en rapport avec les critères de
+contributions d’exploitation.9
+2 Le délai de dépôt des demandes est indiqué dans la mise au concours.10
+3 Les demandes doivent fournir la preuve que les conditions d’un soutien sont remplies et contenir toutes les informations nécessaires en rapport avec les critères de
 soutien.
 4 L’OFC peut faire appel à des experts pour l’évaluation des demandes.
-5 Il
-
-conclut des contrats de prestations avec les allocataires de contributions
+5 Il conclut des contrats de prestations avec les allocataires de contributions
 d’exploitation. Il y établit en particulier le montant de l’aide financière et les prestations à apporter par les allocataires.
+6 Les aides financières peuvent être versées en plusieurs tranches. Le montant défini-
+
+tif est versé au cours de l’année de subventionnement, sur la base du rapport de
+l’année précédente prévu par le contrat de prestations.11
 Art. 14
 
 Contributions à des projets
@@ -398,20 +373,31 @@ contributions aux primes d’assurance.
 2 Les demandes d’allocation de contributions aux primes d’assurance doivent parve-
 
 nir à l’OFC au plus tard le 31 octobre de chaque année.
-3 Les demandes doivent contenir toutes les informations nécessaires en rapport avec
 
+9
+10
+11
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 13 mars 2020, en vigueur depuis le
+15 avril 2020 (RO 2020 1107).
+Nouvelle teneur selon le ch. I de l’O du DFI du 13 mars 2020, en vigueur depuis le
+15 avril 2020 (RO 2020 1107).
+Introduit par le ch. I de l’O du DFI du 13 mars 2020, en vigueur depuis le 15 avril 2020
+(RO 2020 1107).
+
+5
+
+442.121.1
+
+Encouragement de la culture
+
+3 Les demandes doivent contenir toutes les informations nécessaires en rapport avec
 les critères de soutien.
 4 Les
 
 institutions qui ont bénéficié de contributions aux primes d’assurance une
 année ne peuvent recevoir de soutien l’année suivante.
-
-5
-
-442.121.1
 Art. 16
-
-Encouragement de la culture
 
 Règle de préférence
 
@@ -438,7 +424,6 @@ communiquer sans délai à l’OFC toute modification importante en relation
 avec l’aide financière allouée.
 
 2 Les institutions qui reçoivent des contributions d’exploitation doivent proposer
-
 leurs informations de base destinées au public dans deux langues nationales au
 moins.
 3 Les
@@ -457,16 +442,15 @@ Dispositions transitoires
 
 1 L’ordonnance du DFI du 25 novembre 2015 instituant un régime d’encouragement
 
-des musées, des collections et des réseaux de tiers en vue de la sauvegarde du patrimoine culturel pour les années 2016 et 20179 est applicable aux procédures qui ne
+des musées, des collections et des réseaux de tiers en vue de la sauvegarde du patrimoine culturel pour les années 2016 et 201712 est applicable aux procédures qui ne
 sont pas achevées au moment de l’entrée en vigueur de la présente ordonnance.
 2 Les musées et les collections qui ont reçu une contribution d’exploitation pour les
-
 années 2016 et 2017 et qui, à compter de 2018, ne seront plus soutenus ou verront
 leur soutien diminuer d’au moins 30 % par rapport à 2017 peuvent obtenir une
 contribution transitoire unique pour l’année 2018. L’OFC décide de l’allocation de
 cette contribution sur demande en tenant compte en particulier:
 
-9
+12
 
 6
 
@@ -478,6 +462,13 @@ b.
 
 de la situation financière de l’institution;
 
+RO 2015 5591
+
+Régime d’encouragement des musées, des collections et des réseaux de tiers
+en vue de la sauvegarde du patrimoine culturel. O du DFI
+
+442.121.1
+
 c.
 
 des critères de soutien visés à l’art. 8;
@@ -487,22 +478,27 @@ d.
 de l’impact d’une contribution réduite sur les activités de l’institution en
 2018.
 
-RO 2015 5591
+3 Les demandes d’allocations
 
-Régime d’encouragement des musées, des collections et des réseaux de tiers
-en vue de la sauvegarde du patrimoine culturel. O du DFI
-
-442.121.1
-
-3 Les demandes d’allocations de contributions transitoires doivent être déposées
+de contributions transitoires doivent être déposées
 d’ici au 31 mars 2017. Elles doivent contenir toutes les données requises à l’art. 18,
 al. 2.
+Art. 18a13
 
+Disposition transitoire relative à la modification du 13 mars 2020
+
+L’ancien droit est applicable aux procédures qui ne sont pas achevées au moment de
+l’entrée en vigueur de la modification du 13 mars 2020.
 Art. 19
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2017.
+
+13
+
+Introduit par le ch. I de l’O du DFI du 13 mars 2020, en vigueur depuis le 15 avril 2020
+(RO 2020 1107).
 
 7
 
