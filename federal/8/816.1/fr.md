@@ -5,545 +5,253 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/203"
 title: "Loi fédérale du 19 juin 2015 sur le dossier électronique du patient (LDEP)"
 short: "LDEP"
 lang: "fr"
-version: "2017-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/203/20170415/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-203-20170415-fr-pdf-a.pdf"
-format: "pdf"
+version: "2020-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/203/20200415/fr/xml/fedlex-data-admin-ch-eli-cc-2017-203-20200415-fr-xml-1.xml"
+format: "akn"
 ---
 
-Loi fédérale
-sur le dossier électronique du patient*
-
 816.1
+
+Loi fédérale<br>sur le dossier électronique du patient[^1]*
 
 (LDEP)
-du 19 juin 2015 (Etat le 15 avril 2017)
+
+du 19 juin 2015 (Etat le 15 avril 2020)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu les art. 95, al. 1, et 122, al. 1, de la Constitution1,
-vu le message du Conseil fédéral du 29 mai 20132,
+
+vu les art. 95, al. 1, et 122, al. 1, de la Constitution[^2],<br>vu le message du Conseil fédéral du 29 mai 2013[^3],
+
 arrête:
 
-Section 1
+# Section 1 Dispositions générales
 
-Dispositions générales
+###### Art. 1 Objet et but
 
-Art. 1
+<sup>1</sup> La présente loi règle les conditions de traitement des données du dossier électronique du patient.
 
-Objet et but
+<sup>2</sup> Elle détermine les mesures qui soutiennent l’introduction, la diffusion et le développement du dossier électronique du patient.
 
-1 La présente loi règle les conditions de traitement des données du dossier électro-
+<sup>3</sup> Le dossier électronique du patient vise à améliorer la qualité de la prise en charge médicale et des processus thérapeutiques, à augmenter la sécurité des patients, à accroître l’efficacité du système de santé ainsi qu’à encourager le développement des compétences des patients en matière de santé.
 
-nique du patient.
-2 Elle détermine les mesures qui soutiennent l’introduction, la diffusion et le déve-
+<sup>4</sup> La responsabilité des communautés, des communautés de référence, des portails permettant aux patients d’accéder à leurs données (portails d’accès), des éditeurs de moyens d’identification, des professionnels de la santé ainsi que des patients est régie par les dispositions qui leur sont applicables.
 
-loppement du dossier électronique du patient.
-3 Le dossier électronique du patient vise à améliorer la qualité de la prise en charge
-
-médicale et des processus thérapeutiques, à augmenter la sécurité des patients, à
-accroître l’efficacité du système de santé ainsi qu’à encourager le développement
-des compétences des patients en matière de santé.
-4 La responsabilité des communautés, des communautés de référence, des portails
-
-permettant aux patients d’accéder à leurs données (portails d’accès), des éditeurs de
-moyens d’identification, des professionnels de la santé ainsi que des patients est
-régie par les dispositions qui leur sont applicables.
-Art. 2
-
-Définitions
+###### Art. 2 Définitions
 
 On entend par:
-a.
 
-dossier électronique du patient (dossier électronique): dossier virtuel permettant de rendre accessibles en ligne, en cas de traitement concret, des
-données pertinentes pour ce traitement qui sont tirées du dossier médical
-d’un patient et enregistrées de manière décentralisée ou des données saisies
-par le patient lui-même;
+- a. *dossier électronique du patient (dossier électronique):* dossier virtuel permettant de rendre accessibles en ligne, en cas de traitement concret, des données pertinentes pour ce traitement qui sont tirées du dossier médical d’un patient et enregistrées de manière décentralisée ou des données saisies par le patient lui-même;
+- b. *professionnel de la santé:* professionnel du domaine de la santé reconnu par le droit fédéral ou cantonal qui applique ou prescrit des traitements médicaux ou qui remet des produits thérapeutiques ou d’autres produits dans le cadre d’un traitement médical;
+- c. *traitement médical:*tout acte exécuté par un professionnel de la santé dans le but de guérir ou de soigner un patient ou de prévenir, dépister ou diagnostiquer une maladie ou d’en atténuer les symptômes;
+- d. *communauté:* unité organisationnelle de professionnels de la santé et de leurs institutions;
+- e. *communauté de référence:*communauté chargée de tâches supplémentaires.
 
-b.
+# Section 2 Constitution du dossier électronique
 
-professionnel de la santé: professionnel du domaine de la santé reconnu par
-le droit fédéral ou cantonal qui applique ou prescrit des traitements médi-
+###### Art. 3 Consentement
 
-RO 2017 2201
-*
-Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
-1
-RS 101
-2
-FF 2013 4747
+<sup>1</sup> La constitution d’un dossier électronique requiert le consentement écrit du patient. Le patient ne consent valablement que s’il exprime sa volonté librement et après avoir été dûment informé sur la manière dont les données sont traitées et sur les conséquences qui en résultent.
 
-1
+<sup>2</sup> Le patient qui a donné son consentement à la constitution d’un dossier électronique est présumé accepter que les professionnels de la santé y saisissent des données en cas de traitement médical. Les professionnels de la santé travaillant pour des institutions de droit public ou pour des institutions qui assument une tâche publique qui leur a été confiée par un canton ou une commune sont, dans ce cas, autorisés à saisir et à traiter des données dans le dossier électronique du patient.
 
-816.1
+<sup>3</sup> Le patient peut révoquer son consentement en tout temps et sans motif.
 
-Dossier du patient
+<sup>4</sup> Il ne peut être contraint de rendre accessibles des données de son dossier électronique.
 
-caux ou qui remet des produits thérapeutiques ou d’autres produits dans le
-cadre d’un traitement médical;
-c.
+###### Art. 4 Caractéristique d’identification du patient
 
-traitement médical: tout acte exécuté par un professionnel de la santé dans le
-but de guérir ou de soigner un patient ou de prévenir, dépister ou diagnostiquer une maladie ou d’en atténuer les symptômes;
+<sup>1</sup> Lorsqu’un patient a donné son consentement au sens de l’art. 3, un numéro servant de caractéristique d’identification pour le dossier électronique (numéro d’identification du patient) peut être demandé auprès de la centrale de compensation visée à l’art. 71 de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants (LAVS)[^4]. Le numéro d’identification du patient est généré de manière aléatoire.
 
-d.
+<sup>2</sup> Le numéro d’identification du patient est enregistré dans la banque de données d’identification de la centrale de compensation.
 
-communauté: unité organisationnelle de professionnels de la santé et de
-leurs institutions;
+<sup>3</sup> La centrale de compensation peut lier le numéro d’identification du patient au numéro d’assuré au sens de l’art. 50*c* LAVS à des fins d’assurance de la qualité.
 
-e.
+<sup>4</sup> Elle peut percevoir des émoluments pour les frais liés à l’attribution et à la vérification du numéro d’identification du patient.
 
-communauté de référence: communauté chargée de tâches supplémentaires.
+<sup>5</sup> Le Conseil fédéral détermine les mesures techniques et organisationnelles permettant d’assurer la sécurité de l’émission et de l’utilisation du numéro d’identification du patient.
 
-Section 2
+###### Art. 5 Identification des patients
 
-Constitution du dossier électronique
+<sup>1</sup> Les communautés, les communautés de référence et les portails d’accès utilisent le numéro d’identification du patient comme caractéristique d’identification des patients.
 
-Art. 3
+<sup>2</sup>
 
-Consentement
+Ils peuvent utiliser le numéro d’assuré au sens de l’art. 50*c* LAVS[^5] pour:
 
-1 La constitution d’un dossier électronique requiert le consentement écrit du patient.
+- a. demander un numéro d’identification du patient auprès de la centrale de compensation;
+- b. attribuer correctement le numéro d’identification du patient.
 
-Le patient ne consent valablement que s’il exprime sa volonté librement et après
-avoir été dûment informé sur la manière dont les données sont traitées et sur les
-conséquences qui en résultent.
-2 Le patient qui a donné son consentement à la constitution d’un dossier électronique
+###### Art. 6 Autres utilisations du numéro d’identification du patient
 
-est présumé accepter que les professionnels de la santé y saisissent des données en
-cas de traitement médical. Les professionnels de la santé travaillant pour des institutions de droit public ou pour des institutions qui assument une tâche publique qui
-leur a été confiée par un canton ou une commune sont, dans ce cas, autorisés à saisir
-et à traiter des données dans le dossier électronique du patient.
-3 Le patient peut révoquer son consentement en tout temps et sans motif.
-4 Il ne peut être contraint de rendre accessibles des données de son dossier électro-
+Le numéro d’identification du patient ne peut être utilisé hors du cadre défini par la présente loi que dans le domaine de la santé. Il peut être alors utilisé pour autant qu’une base légale formelle le prévoie et que le but de l’utilisation et les personnes autorisées à s’en servir soient définis.
 
-nique.
-Art. 4
+# Section 3 Accès au dossier électronique
 
-Caractéristique d’identification du patient
+###### Art. 7 Identité électronique
 
-1 Lorsqu’un patient a donné son consentement au sens de l’art. 3, un numéro servant
+<sup>1</sup>
 
-de caractéristique d’identification pour le dossier électronique (numéro d’identification du patient) peut être demandé auprès de la centrale de compensation visée à
-l’art. 71 de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants (LAVS)3. Le numéro d’identification du patient est généré de manière aléatoire.
-2 Le numéro d’identification du patient est enregistré dans la banque de données
-d’identification de la centrale de compensation.
-3 La centrale de compensation peut lier le numéro d’identification du patient au
+Les personnes suivantes doivent disposer d’une identité électronique sécurisée pour traiter des données dans le dossier électronique:
 
-numéro d’assuré au sens de l’art. 50c LAVS à des fins d’assurance de la qualité.
-4 Elle peut percevoir des émoluments pour les frais liés à l’attribution et à la vérifi-
+- a. les patients;
+- b. les professionnels de la santé*.*
 
-cation du numéro d’identification du patient.
-3
+<sup>2</sup> Le Conseil fédéral définit les critères de l’identité électronique et fixe les moyens d’identification; il règle la procédure d’émission des moyens d’identification.
 
-2
+###### Art. 8 Possibilités d’accès pour les patients
 
-RS 831.10
+<sup>1</sup> Le patient peut accéder à ses données.
 
-Dossier électronique du patient. LF
+<sup>2</sup> Il peut saisir ses propres données, notamment sa volonté concernant le don d’organe ou ses directives anticipées.
 
-816.1
+###### Art. 9 Droits d’accès pour les professionnels de la santé
 
-5 Le Conseil fédéral détermine les mesures techniques et organisationnelles permet-
+<sup>1</sup> Les professionnels de la santé ne peuvent accéder aux données des patients que dans la mesure où ceux-ci leur ont accordé un droit d’accès.
 
-tant d’assurer la sécurité de l’émission et de l’utilisation du numéro d’identification
-du patient.
-Art. 5
+<sup>2</sup> Le Conseil fédéral fixe la configuration de base des droits d’accès et des niveaux de confidentialité qui est applicable dès la constitution d’un dossier électronique. Le patient peut l’adapter.
 
-Identification des patients
+<sup>3</sup> Le patient peut accorder des droits d’accès à certains professionnels ou groupes de professionnels de la santé ou exclure tout accès à certains professionnels de la santé.
 
-1 Les communautés, les communautés de référence et les portails d’accès utilisent le
+<sup>4</sup> Il peut adapter les niveaux de confidentialité de certaines données.
 
-numéro d’identification du patient comme caractéristique d’identification des patients.
-2 Ils peuvent utiliser le numéro d’assuré au sens de l’art. 50c LAVS4 pour:
+<sup>5</sup> En cas d’urgence médicale, les professionnels de la santé peuvent accéder aux données du dossier électronique même sans droit d’accès, à moins que le patient ait adapté la configuration de base et exclu cette possibilité. Le patient doit être informé d’un tel accès à ses données.
 
-a.
+# Section 4 Tâches des communautés et des communautés de référence
 
-demander un numéro d’identification du patient auprès de la centrale de
-compensation;
+###### Art. 10
 
-b.
+<sup>1</sup>
 
-attribuer correctement le numéro d’identification du patient.
+Les communautés doivent accomplir les tâches suivantes:
 
-Art. 6
+- a. s’assurer que les données visées à l’art. 3, al. 2, sont accessibles par le biais du dossier électronique;
+- b. consigner dans un historique chaque traitement de données.
 
-Autres utilisations du numéro d’identification du patient
+<sup>2</sup>
 
-Le numéro d’identification du patient ne peut être utilisé hors du cadre défini par la
-présente loi que dans le domaine de la santé. Il peut être alors utilisé pour autant
-qu’une base légale formelle le prévoie et que le but de l’utilisation et les personnes
-autorisées à s’en servir soient définis.
+Les communautés de référence doivent au surplus accomplir les tâches suivantes:
 
-Section 3
+- a. gérer les consentements et les révocations au sens de l’art. 3;
+- b.
+  donner aux patients la possibilité:
+  - 1. d’accorder les droits d’accès aux professionnels de la santé au sens de l’art. 9 et d’adapter ces droits,
+  - 2. d’accéder à leurs propres données,
+  - 3. de saisir eux-mêmes leurs propres données dans leur dossier électronique.
 
-Accès au dossier électronique
+<sup>3</sup> Les historiques doivent être conservés pendant dix ans.
 
-Art. 7
+# Section 5 Certification
 
-Identité électronique
-
-1 Les personnes suivantes doivent disposer d’une identité électronique sécurisée
-
-pour traiter des données dans le dossier électronique:
-a.
-
-les patients;
-
-b.
-
-les professionnels de la santé.
-
-2 Le Conseil fédéral définit les critères de l’identité électronique et fixe les moyens
-
-d’identification; il règle la procédure d’émission des moyens d’identification.
-Art. 8
-
-Possibilités d’accès pour les patients
-
-1 Le patient peut accéder à ses données.
-2 Il
-
-peut saisir ses propres données, notamment sa volonté concernant le don
-d’organe ou ses directives anticipées.
-Art. 9
-
-Droits d’accès pour les professionnels de la santé
-
-1 Les professionnels de la santé ne peuvent accéder aux données des patients que
-
-dans la mesure où ceux-ci leur ont accordé un droit d’accès.
-4
-
-RS 831.10
-
-3
-
-816.1
-
-Dossier du patient
-
-2 Le Conseil fédéral fixe la configuration de base des droits d’accès et des niveaux
-
-de confidentialité qui est applicable dès la constitution d’un dossier électronique. Le
-patient peut l’adapter.
-3 Le patient peut accorder des droits d’accès à certains professionnels ou groupes de
-
-professionnels de la santé ou exclure tout accès à certains professionnels de la santé.
-4 Il peut adapter les niveaux de confidentialité de certaines données.
-5 En cas d’urgence médicale, les professionnels de la santé peuvent accéder aux
-
-données du dossier électronique même sans droit d’accès, à moins que le patient ait
-adapté la configuration de base et exclu cette possibilité. Le patient doit être informé
-d’un tel accès à ses données.
-
-Section 4
-Tâches des communautés et des communautés de référence
-Art. 10
-1 Les communautés doivent accomplir les tâches suivantes:
-
-a.
-
-s’assurer que les données visées à l’art. 3, al. 2, sont accessibles par le biais
-du dossier électronique;
-
-b.
-
-consigner dans un historique chaque traitement de données.
-
-2 Les communautés de référence doivent au surplus accomplir les tâches suivantes:
-
-a.
-
-gérer les consentements et les révocations au sens de l’art. 3;
-
-b.
-
-donner aux patients la possibilité:
-1. d’accorder les droits d’accès aux professionnels de la santé au sens de
-l’art. 9 et d’adapter ces droits,
-2. d’accéder à leurs propres données,
-3. de saisir eux-mêmes leurs propres données dans leur dossier électronique.
-
-3 Les historiques doivent être conservés pendant dix ans.
-
-Section 5
-
-Certification
-
-Art. 11
-
-Obligation de certification
+###### Art. 11 Obligation de certification
 
 Doivent être certifiés par un organisme reconnu:
 
-4
+- a. les communautés et communautés de référence;
+- b. les portails d’accès;
+- c. les éditeurs de moyens d’identification.
 
-a.
+###### Art. 12 Critères de certification
 
-les communautés et communautés de référence;
+<sup>1</sup>
 
-b.
+Le Conseil fédéral fixe les critères de certification en tenant compte des normes internationales en la matière et des progrès techniques, en particulier en ce qui concerne:
 
-les portails d’accès;
+- a. les normes, les standards et les profils d’intégration applicables;
+- b. la garantie de la protection et de la sécurité des données;
+- c. les prescriptions organisationnelles.
 
-c.
+<sup>2</sup> Il peut habiliter l’Office fédéral de la santé publique (OFSP) à adapter aux progrès techniques les critères visés à l’al. 1.
 
-les éditeurs de moyens d’identification.
+###### Art. 13 Procédure de certification
 
-Dossier électronique du patient. LF
+<sup>1</sup>
 
-Art. 12
+Le Conseil fédéral règle la procédure de certification, notamment:
 
-816.1
+- a. les conditions de reconnaissance des organismes de certification;
+- b. la durée de validité de la certification et les conditions de son renouvellement;
+- c. les conditions de retrait de la certification;
+- d. la reconnaissance des procédures de certification régies par d’autres lois.
 
-Critères de certification
+<sup>2</sup> Il peut prévoir des procédures de certification pour des composants isolés de l’infrastructure informatique qui sont nécessaires à la constitution de communautés, de communautés de référence ou de portails d’accès.
 
-1 Le Conseil fédéral fixe les critères de certification en tenant compte des normes
+# Section 6 Tâches de la Confédération
 
-internationales en la matière et des progrès techniques, en particulier en ce qui
-concerne:
-a.
+###### Art. 14 Composants techniques
 
-les normes, les standards et les profils d’intégration applicables;
+<sup>1</sup> L’OFSP gère les services de recherche de données qui fournissent les données de référence nécessaires à la communication entre les communautés, les communautés de référence et les portails d’accès.
 
-b.
+<sup>2</sup> Il exploite un point de contact national pour la consultation transfrontalière des données.
 
-la garantie de la protection et de la sécurité des données;
+<sup>3</sup> Le Conseil fédéral fixe les critères et les conditions d’exploitation que doivent respecter les services de recherche de données et le point de contact national.
 
-c.
+###### Art. 15 Information
 
-les prescriptions organisationnelles.
+<sup>1</sup> La Confédération informe la population, les professionnels de la santé et les autres milieux intéressés sur le dossier électronique.
 
-2 Il peut habiliter l’Office fédéral de la santé publique (OFSP) à adapter aux progrès
+<sup>2</sup> Elle coordonne ses activités d’information avec celles des cantons.
 
-techniques les critères visés à l’al. 1.
-Art. 13
+###### Art. 16 Coordination
 
-Procédure de certification
+La Confédération encourage la coordination entre les cantons et les autres milieux intéressés en soutenant le transfert des connaissances et l’échange d’expériences.
 
-1 Le Conseil fédéral règle la procédure de certification, notamment:
+###### Art. 17 Accords internationaux
 
-a.
+Le Conseil fédéral peut conclure des accords internationaux prévoyant la participation à des programmes et à des projets internationaux visant à promouvoir le traitement électronique de données et la mise en réseau électronique dans le domaine de la santé.
 
-les conditions de reconnaissance des organismes de certification;
+###### Art. 18 Évaluation
 
-b.
+<sup>1</sup> Le Département fédéral de l’intérieur veille à ce que que l’adéquation, l’efficacité et l’économicité des mesures adoptées en vertu de la présente loi soient évaluées périodiquement.
 
-la durée de validité de la certification et les conditions de son renouvellement;
+<sup>2</sup> À l’issue de l’évaluation, il rend compte des résultats au Conseil fédéral et lui soumet des propositions pour la suite des travaux.
 
-c.
+###### Art. 19 Transfert de tâches
 
-les conditions de retrait de la certification;
+<sup>1</sup> Le Conseil fédéral peut déléguer à des tiers la gestion du service de recherche de données et l’exploitation du point de contact national. Il assure la surveillance de ces tiers.
 
-d.
+<sup>2</sup> Les tiers mandatés peuvent percevoir des émoluments de la part des communautés, des communautés de référence et des portails d’accès pour l’acquisition de données de référence ou l’accès transfrontalier aux données.
 
-la reconnaissance des procédures de certification régies par d’autres lois.
+<sup>3</sup> Lorsque les frais liés aux tâches déléguées à des tiers ne sont pas couverts par les émoluments visés à l’al. 2, la Confédération accorde une indemnité à ces tiers.
 
-2 Il
+<sup>4</sup> Le Conseil fédéral fixe le montant des émoluments et règle l’étendue et les modalités de l’indemnisation.
 
-peut prévoir des procédures de certification pour des composants isolés de
-l’infrastructure informatique qui sont nécessaires à la constitution de communautés,
-de communautés de référence ou de portails d’accès.
+# Section 7 …
 
-Section 6
+###### Art. 20 à 23
 
-Tâches de la Confédération
+# Section 8 Dispositions pénales
 
-Art. 14
+###### Art. 24
 
-Composants techniques
+<sup>1</sup> Est puni d’une amende de 100 000 francs au plus, pour autant que le code pénal[^6] ne prévoie pas une peine plus sévère, quiconque accède intentionnellement et sans droit au dossier électronique d’un patient.
 
-1 L’OFSP gère les services de recherche de données qui fournissent les données de
+<sup>2</sup> Si l’auteur agit par négligence, l’amende est de 10 000 francs au plus.
 
-référence nécessaires à la communication entre les communautés, les communautés
-de référence et les portails d’accès.
-2 Il exploite un point de contact national pour la consultation transfrontalière des
+# Section 9 Dispositions finales
 
-données.
-3 Le Conseil fédéral fixe les critères et les conditions d’exploitation que doivent
+###### Art. 25 Modification d’un autre acte
 
-respecter les services de recherche de données et le point de contact national.
-Art. 15
+…[^7]
 
-Information
+###### Art. 26 Disposition transitoire
 
-1 La Confédération informe la population, les professionnels de la santé et les autres
+Les art. 20 à 23 demeurent applicables aux demandes d’aide financière déposées pendant la durée de validité fixée à l’art. 27, al. 3.
 
-milieux intéressés sur le dossier électronique.
-2 Elle coordonne ses activités d’information avec celles des cantons.
+###### Art. 27 Référendum, entrée en vigueur et durée de validité
 
-5
+<sup>1</sup> La présente loi est sujette au référendum.
 
-816.1
+<sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Dossier du patient
+<sup>3</sup> Les art. 20 à 23 ont effet trois ans à compter de leur entrée en vigueur.
 
-Art. 16
+Date de l’entrée en vigueur: 15 avril 2017[^8]
 
-Coordination
-
-La Confédération encourage la coordination entre les cantons et les autres milieux
-intéressés en soutenant le transfert des connaissances et l’échange d’expériences.
-Art. 17
-
-Accords internationaux
-
-Le Conseil fédéral peut conclure des accords internationaux prévoyant la participation à des programmes et à des projets internationaux visant à promouvoir le traitement électronique de données et la mise en réseau électronique dans le domaine de
-la santé.
-Art. 18
-
-Evaluation
-
-1 Le Département fédéral de l’intérieur veille à ce que que l’adéquation, l’efficacité
-
-et l’économicité des mesures adoptées en vertu de la présente loi soient évaluées
-périodiquement.
-2 A l’issue de l’évaluation, il rend compte des résultats au Conseil fédéral et lui
-
-soumet des propositions pour la suite des travaux.
-Art. 19
-
-Transfert de tâches
-
-1 Le Conseil fédéral peut déléguer à des tiers la gestion du service de recherche de
-
-données et l’exploitation du point de contact national. Il assure la surveillance de ces
-tiers.
-2 Les tiers mandatés peuvent percevoir des émoluments de la part des communautés,
-des communautés de référence et des portails d’accès pour l’acquisition de données
-de référence ou l’accès transfrontalier aux données.
-3 Lorsque les frais liés aux tâches déléguées à des tiers ne sont pas couverts par les
-
-émoluments visés à l’al. 2, la Confédération accorde une indemnité à ces tiers.
-4 Le Conseil fédéral fixe le montant des émoluments et règle l’étendue et les modali-
-
-tés de l’indemnisation.
-
-Section 7
-
-Aides financières
-
-Art. 20
-
-Octroi
-
-1 La Confédération peut, dans la limite des crédits autorisés, octroyer des aides
-
-financières aux fins suivantes:
-
-6
-
-a.
-
-créer les conditions organisationnelles et juridiques en vue de constituer une
-communauté ou une communauté de référence;
-
-b.
-
-fournir l’infrastructure informatique nécessaire au traitement des données
-entre les communautés ou les communautés de référence;
-
-c.
-
-obtenir une certification au sens de la présente loi pour les communautés ou
-les communautés de référence.
-
-Dossier électronique du patient. LF
-
-816.1
-
-2 Les aides financières sont octroyées uniquement si la participation des cantons ou
-
-des tiers est au moins égale à celle de la Confédération.
-Art. 21
-
-Financement
-
-1 L’Assemblée fédérale décide, sous la forme d’un crédit d’engagement pluriannuel,
-
-du montant maximal des aides financières de la Confédération au sens de l’art. 20.
-2 Si les aides demandées excèdent les ressources disponibles, le Département fédéral
-
-de l’intérieur dresse un ordre de priorité en veillant à assurer un équilibre entre les
-régions.
-Art. 22
-
-Calcul
-
-1 Les aides financières au sens de l’art. 20, al. 1, couvrent 50 % au plus des coûts
-
-imputables.
-2 Lorsque plusieurs subventions fédérales peuvent être demandées pour un projet,
-
-l’ensemble de l’aide financière allouée par la Confédération ne peut dépasser la
-moitié du coût total.
-3 Le Conseil fédéral détermine les coûts imputables.
-
-Art. 23
-
-Procédure
-
-1 Les demandes d’aide financière doivent être adressées à l’OFSP avant la constitu-
-
-tion d’une communauté ou d’une communauté de référence. Celui-ci consulte les
-cantons directement concernés. Il peut faire appel à des experts pour examiner les
-demandes.
-2 Les communautés et les communautés de référence qui ont commencé à se consti-
-
-tuer avant l’entrée en vigueur de la présente loi disposent d’un délai de six mois
-après l’entrée en vigueur de celle-ci pour déposer une demande.
-3 L’OFSP alloue les aides financières sur la base de contrats de prestations.
-
-Section 8
-
-Dispositions pénales
-
-Art. 24
-1 Est puni d’une amende de 100 000 francs au plus, pour autant que le code pénal5
-
-ne prévoie pas une peine plus sévère, quiconque accède intentionnellement et sans
-droit au dossier électronique d’un patient.
-2 Si l’auteur agit par négligence, l’amende est de 10 000 francs au plus.
-
-5
-
-RS 311.0
-
-7
-
-816.1
-
-Dossier du patient
-
-Section 9
-
-Dispositions finales
-
-Art. 25
-
-Modification d’un autre acte
-
-…6
-Art. 26
-
-Disposition transitoire
-
-Les art. 20 à 23 demeurent applicables aux demandes d’aide financière déposées
-pendant la durée de validité fixée à l’art. 27, al. 3.
-Art. 27
-
-Référendum, entrée en vigueur et durée de validité
-
-1 La présente loi est sujette au référendum.
-2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
-3 Les art. 20 à 23 ont effet trois ans à compter de leur entrée en vigueur.
-
-Date de l’entrée en vigueur: 15 avril 20177
-
-6
-7
-
-8
-
-Les mod. peuvent être consultées au RO 2017 2201.
-ACF du 22 mars 2017
+[^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
+[^2]: RS 101
+[^3]: FF 2013 4747
+[^4]: RS 831.10
+[^5]: RS 831.10
+[^6]: RS 311.0
+[^7]: Les mod. peuvent être consultées au RO 2017 2201.
+[^8]: ACF du 22 mars 2017
