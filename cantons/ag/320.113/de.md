@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "320.113"
 title: "Sonderverordnung 1 zur Begegnung von Störungen der öffentlichen Ordnung und Sicherheit sowie sozialen Notständen infolge des Coronavirus"
 lang: "de"
-version: "2020-04-02"
-source: "https://www.lexfind.ch/tolv/185694/de"
+version: "2020-04-16"
+source: "https://www.lexfind.ch/tolv/185854/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32395"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Sonderverordnung 1 zur Begegnung von Störungen der
 öffentlichen Ordnung und Sicherheit sowie sozialen
 Notständen infolge des Coronavirus (SonderV 20-1)
-Vom 1. April 2020 (Stand 2. April 2020)
+Vom 1. April 2020 (Stand 16. April 2020)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 91 Abs. 4 der Kantonsverfassung,
@@ -70,8 +70,10 @@ der zuständigen Behörden des Bundes und des Kantons sind zu befolgen.
 3
 Behandlungen, die ausserhalb eines erteilten Leistungsauftrags und innerhalb des
 medizinischen Kompetenzbereichs erbracht werden, sind gemäss dem von der Abteilung Gesundheit des Departements Gesundheit und Soziales (DGS) im konkreten
-Fall bezeichneten genehmigten Aargauer Tarif abzurechnen. Namentlich für die von
-Rehabilitationskliniken zu schaffenden Rekonvaleszenzabteilungen ist der genehmigte Aargauer Tarif für Frührehabilitation anzuwenden.
+Fall bezeichneten genehmigten Aargauer Tarif abzurechnen. *
+3bis
+Für die von den Rehabilitationskliniken geschaffenen Rekonvaleszenzabteilungen
+gilt eine Tagespauschale von Fr. 913.–. *
 4
 Gestützt auf § 7 Abs. 4 SpiliV kann das DGS den Spitälern im Rahmen des Zwecks
 der vorliegenden Verordnung auch Leistungsaufträge erteilen, die die Anforderungen
@@ -100,6 +102,40 @@ Der vom Kanton gemäss § 4 Abs. 2 lit. b des Pflegegesetzes (PflG) vom 26. Juni
 2007 1) erlassene Richtwert für den Bedarfsnachweis ist im Rahmen der Erfüllung
 des Zwecks und für die Geltungsdauer der vorliegenden Verordnung nicht zu beachten.
 
+4bis Massnahmen im Bereich der Prämienverbilligung und der
+Liste der säumigen Versicherten *
+§ 5a * Wesentliche Verschlechterung der wirtschaftlichen Verhältnisse
+1
+Die Wartefrist von sechs Monaten gemäss § 11 Abs. 2 des Gesetzes zum Bundesgesetz über die Krankenversicherung (KVGG) 2) vom 15. Dezember 2015 findet bei einer Antragstellung auf Neuberechnung der Prämienverbilligung gemäss § 13 Abs. 1
+lit. b KVGG für die von der vorliegenden Notlage betroffenen Personen keine Anwendung.
+2
+Personen, die von der Erleichterung gemäss Absatz 1 profitieren, sind bei einer wesentlichen Verbesserung der Einkommensverhältnisse, die bis am 31. Dezember
+2020 eintritt, von der Meldepflicht gemäss § 14 KVGG in Verbindung mit § 11 Abs.
+3 KVGG entbunden.
+§ 5b * Sistierung der Listeneinträge
+1
+Während der vorliegenden Notlage werden alle Einträge in der Liste der säumigen
+Versicherten gemäss § 27 Abs. 5 KVGG sistiert.
+
+4ter Massnahmen im Bereich der palliativen Versorgung in
+Heimen *
+§ 5c * Entschädigung für den Einsatz der spezialisierten PalliativeSpitex
+1
+Die spezialisierte PalliativeSpitex kann für ihren Einsatz bei COVID-19-Patientinnen und -Patienten in Pflegeheimen und Heimen für Menschen mit Beeinträchtigungen pro Stunde Fr. 274.– verrechnen. Mit diesem Stundenansatz sind die gesamten
+Leistungen abschliessend abgegolten.
+2
+Pro Patientin oder Patient gilt eine Beschränkung auf maximal zwölf verrechenbare
+Stunden in sieben Tagen über einen maximalen Zeitraum von 14 Tagen.
+
+1)
+2)
+
+SAR 301.200
+SAR 837.200
+
+3
+
+320.113
 5. Massnahmen im Bereich öffentliche Sozialhilfe und soziale
 Prävention
 § 6
@@ -107,7 +143,7 @@ Zuständigkeit für die Fallführung und Hilfeleistung
 1
 Kann ein kommunaler oder regionaler Sozialdienst seine Aufgaben gemäss dem
 Gesetz über die öffentliche Sozialhilfe und die soziale Prävention (Sozialhilfe- und
-Präventionsgesetz, SPG) vom 6. März 2001 2) und der Sozialhilfe- und Präventionsverordnung (SPV) vom 28. August 2002 3) aufgrund der vorliegenden Notlage nicht
+Präventionsgesetz, SPG) vom 6. März 2001 1) und der Sozialhilfe- und Präventionsverordnung (SPV) vom 28. August 2002 2) aufgrund der vorliegenden Notlage nicht
 mehr erfüllen, so hat die betreffende Gemeinde für eine Übergangslösung zu sorgen.
 2
 Findet die betreffende Gemeinde keine Übergangslösung, so kann der Kantonale
@@ -128,18 +164,6 @@ Der KSD kann entsprechende Koordinationsmassnahmen treffen und einheitliche
 Kriterien für die Übernahme der Zuständigkeit in einer Weisung regeln. Dies betrifft
 insbesondere die Höhe der materiellen Hilfe sowie die Entschädigung des sonstigen
 Aufwands des vorübergehend zuständigen Sozialdienstes beziehungsweise der vorübergehend zuständigen anderen Stelle.
-
-1)
-2)
-3)
-
-SAR 301.200
-SAR 851.200
-SAR 851.211
-
-3
-
-320.113
 § 7
 Kostengutsprache
 1
@@ -152,6 +176,16 @@ Sozialdiensten erlassen.
 2
 Die Frist gemäss § 9 Abs. 3 SPV steht vom 2. April 2020 bis und mit 19. April
 2020 still.
+
+1)
+2)
+
+4
+
+SAR 851.200
+SAR 851.211
+
+320.113
 § 8
 Vorsorgliche Anordnung des KSD bei Zuständigkeitsstreitigkeiten
 1
@@ -179,18 +213,16 @@ Ist ein Unternehmen infolge der Corona-Pandemie durch eine behördlich angeordne
 Umsatzeinbruch, kann im Jahresabschluss 2019 eine Rückstellung gebildet werden.
 Das Departement Finanzen und Ressourcen (DFR) erlässt eine Weisung, welche die
 Voraussetzungen für die Rückstellung festhält.
-
-4
-
-320.113
 7
-
 Das DFR kann in weiteren Fällen zur Bewältigung von Liquiditätsengpässen und
 Erschwernissen bei der Einhaltung von Verfahrenspflichten von den im Steuergesetz
 und seinen Verordnungen gesetzlich geregelten und behördlich angeordneten Fristen
 und Verfahrenspflichten abweichen. Das DFR kann dabei die zuständigen Bezugsund Veranlagungsbehörden anweisen, die Änderungen während der Geltungsdauer
 dieser Verordnung anzuwenden.
 
+5
+
+320.113
 7. Massnahmen im Bereich des Bau-, Planungs- und
 Umweltrechts
 § 10
@@ -226,15 +258,16 @@ Sicherstellung politischer Entscheide
 Lässt ein Geschäft, für das die Gemeindeversammlung oder der Einwohnerrat zuständig ist, keinen Aufschub zu, ist dieses direkt der Urnenabstimmung zu unterstellen
 2
 In den Erläuterungen zur Abstimmung hat der Gemeinderat auch darzulegen, weshalb das Geschäft keinen Aufschub duldet.
-5
-
-320.113
 § 13
 Genehmigung Jahresrechnung
 1
 Die Jahresrechnung 2019 ist bis zum 31. Dezember 2020 dem zur Beschlussfassung zuständigen Organ zu unterbreiten.
 2
 Sie ist bis spätestens 2 Monate vor der Beschlussfassung durch das zuständige Organ der Finanzkommission zur Prüfung zu unterbreiten.
+
+6
+
+320.113
 § 14
 Verhandlungsfähigkeit des Gemeinderats und weiterer Behörden
 1
@@ -268,20 +301,7 @@ Die im Gesetz über die Einwohner- und Objektregister sowie das Meldewesen (Regi
 Inkrafttreten und Geltungsdauer
 1
 Diese Verordnung tritt am 2. April 2020 in Kraft.
-
-1)
-2)
-3)
-
-6
-
-SAR 131.100
-SAR 171.100
-SAR 122.200
-
-320.113
 2
-
 Sie gilt unter dem Vorbehalt der nachfolgenden Bestimmungen für die Dauer von
 6 Monaten ab Inkrafttreten. Der Regierungsrat hebt sie ganz oder teilweise auf, sobald die Massnahmen nicht mehr nötig sind.
 3
@@ -291,6 +311,20 @@ Die Massnahmen gemäss den §§ 4 und 5 gelten bis zum 30. Juni 2020.
 5
 Die Massnahmen gemäss den §§ 9, 11 Abs. 2 und 13 gelten bis zum 31. Dezember
 2020.
+1)
+2)
+3)
+
+SAR 131.100
+SAR 171.100
+SAR 122.200
+
+7
+
+320.113
+6
+
+Die Massnahme gemäss § 5c gilt bis zum 31. August 2020. *
 
 Aarau, 1. April 2020
 
@@ -300,4 +334,114 @@ DIETH
 Staatsschreiberin
 TRIVIGNO
 
-7
+8
+
+320.113
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+15.04.2020
+15.04.2020
+15.04.2020
+15.04.2020
+15.04.2020
+15.04.2020
+15.04.2020
+15.04.2020
+
+Inkrafttreten
+16.04.2020
+16.04.2020
+16.04.2020
+16.04.2020
+16.04.2020
+16.04.2020
+16.04.2020
+16.04.2020
+
+Element
+§ 4 Abs. 3
+§ 4 Abs. 3bis
+Titel 4bis
+§ 5a
+§ 5b
+Titel 4ter
+§ 5c
+§ 19 Abs. 6
+
+Änderung
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+AGS Fundstelle
+AGS 2020/4-01
+AGS 2020/4-01
+AGS 2020/4-01
+AGS 2020/4-01
+AGS 2020/4-01
+AGS 2020/4-01
+AGS 2020/4-01
+AGS 2020/4-01
+
+9
+
+320.113
+
+Änderungstabelle - Nach Paragraph
+Element
+§ 4 Abs. 3
+§ 4 Abs. 3bis
+Titel 4bis
+§ 5a
+§ 5b
+Titel 4ter
+§ 5c
+§ 19 Abs. 6
+
+10
+
+Beschluss
+15.04.2020
+15.04.2020
+15.04.2020
+15.04.2020
+15.04.2020
+15.04.2020
+15.04.2020
+15.04.2020
+
+Inkrafttreten
+16.04.2020
+16.04.2020
+16.04.2020
+16.04.2020
+16.04.2020
+16.04.2020
+16.04.2020
+16.04.2020
+
+Änderung
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+AGS Fundstelle
+AGS 2020/4-01
+AGS 2020/4-01
+AGS 2020/4-01
+AGS 2020/4-01
+AGS 2020/4-01
+AGS 2020/4-01
+AGS 2020/4-01
+AGS 2020/4-01
