@@ -4,8 +4,8 @@ sr: "916.443.102.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/28"
 title: "Verordnung des BLV vom 16. Januar 2020 über Massnahmen zur Verhinderung der Einschleppung der Aviären Influenza aus bestimmten Mitgliedstaaten der Europäischen Union"
 lang: "de"
-version: "2020-04-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/28/20200403/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-28-20200403-de-pdf-a.pdf"
+version: "2020-04-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/28/20200416/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-28-20200416-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des BLV
 über Massnahmen zur Verhinderung der Einschleppung
 der Aviären Influenza aus bestimmten Mitgliedstaaten
 der Europäischen Union
-vom 16. Januar 2020 (Stand am 3. April 2020)
+vom 16. Januar 2020 (Stand am 16. April 2020)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 gestützt auf Artikel 24 Absatz 3 Buchstabe a des Tierseuchengesetzes
@@ -122,8 +122,8 @@ Durchführungsbeschluss Durchführungsbeschluss (EU) 2020/47 der Kommission vom
 (EU) 2020/47
 20. Januar 2020 betreffend Massnahmen zum Schutz vor der hochpathogenen Aviären Influenza des Subtyps H5N8 in bestimmten
 Mitgliedstaaten, ABl. L 16 vom 21.1.2020, S. 31; zuletzt geändert
-durch Durchführungsbeschluss (EU) 2020/454, ABl. L 95 vom
-30.3.2020, S. 8.
+durch Durchführungsbeschluss (EU) 2020/504, ABl. L 109 vom
+7.4.2020, S. 17.
 
 Der Durchführungsbeschluss (EU) 2020/47 listet im Anhang die Schutzzonen und
 Überwachungszonen folgendermassen auf:
@@ -147,8 +147,9 @@ Ungarn
 
 6
 
-Fassung gemäss Ziff. I der V des BLV vom 1. April 2020, in Kraft seit 3. April 2020
-(AS 2020 1151).
+Fassung gemäss Ziff. I der V des BLV vom 1. April 2020 (AS 2020 1151). Bereinigt
+gemäss Ziff. I der V des BLV vom 14. April 2020, in Kraft seit 16. April 2020
+(AS 2020 1227).
 
 3
 
