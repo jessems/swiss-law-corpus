@@ -4,8 +4,8 @@ sr: "0.979.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/2707_2707_2707"
 title: "Statuto della Società finanziaria internazionale, del 25 maggio 1955 (con All.)"
 lang: "it"
-version: "2014-06-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2707_2707_2707/20140620/it/xml/fedlex-data-admin-ch-eli-cc-1992-2707_2707_2707-20140620-it-xml-2.xml"
+version: "2020-04-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2707_2707_2707/20200416/it/xml/fedlex-data-admin-ch-eli-cc-1992-2707_2707_2707-20200416-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,21 +13,13 @@ format: "akn"
 
 <sup></sup>RU **1992** 2707; FF **1991** II 949
 
-Traduzione*[^1]*
+Traduzione
 
 Statuto<br>della Società finanziaria internazionale
 
-Adottato a Washington il 25 maggio 1955
+Adottato a Washington il 25 maggio 1955<br>Modificato con effetto il 21 settembre 1961 e 1° settembre 1965<br>Approvato dall’Assemblea federale il 4 ottobre 1991[^1]<br>Firmato e accettato dalla Svizzera il 29 maggio 1992<br>Entrato in vigore per la Svizzera il 29 maggio 1992
 
-Modificato con effetto il 21 settembre 1961 e 1° settembre 1965
-
-Approvato dall’Assemblea federale il 4 ottobre 1991[^2]
-
-Firmato e accettato dalla Svizzera il 29 maggio 1992
-
-Entrato in vigore per la Svizzera il 29 maggio 1992
-
-(Stato 20 giugno 2014)
+(Stato 16 aprile 2020)
 
 I Governi in nome dei quali è firmato il presente accordo
 
@@ -56,12 +48,12 @@ La Società si ispira, in tutte le sue decisioni, alle disposizioni del presente
 
 ## Sezione 2: Capitale
 
-- (a) L’ammontare del capitale autorizzato della Società è di 100 000 000 di dollari statunitensi.[^3]
+- (a) L’ammontare del capitale autorizzato della Società è di 100 000 000 di dollari statunitensi.[^2]
 - (b) Il capitale autorizzato è composto da 100 000 azioni, aventi ciascuna un valore nominale di mille dollari statunitensi. Le azioni non sottoscritte dai membri originari possono essere sottoscritte posteriormente in conformità con la Sezione 3(d) del presente articolo.
 - (c)
   Il Consiglio dei Governatori può aumentare il capitale autorizzato, a prescindere dal suo importo, alle seguenti condizioni:
   - (i) a maggioranza dei voti, quando l’aumento è necessario per emettere azioni in occasione di una sottoscrizione iniziale degli Stati membri diversi dai membri originari, purché il totale di tutti gli aumenti autorizzati in virtù del presente sottoparagrafo non ecceda le 10 000 azioni;
-  - (ii) in tutti gli altri casi, a maggioranza di tre quarti della totalità dei voti.
+  - (ii)[^3] in tutti gli altri casi con una maggioranza dell’85 per cento della totalità dei voti.
 - (d) Nel caso di un aumento autorizzato conformemente al paragrafo (c)(ii), la Società offre ad ogni membro una ragionevole possibilità di sottoscrivere, alle condizioni da essa fissate, una parte dell’aumento del capitale proporzionale al rapporto tra l’ammontare delle azioni già sottoscritte dallo Stato membro e l’ammontare totale del capitale della Società; tuttavia, i membri non hanno l’obbligo di sottoscrivere una parte dell’aumento di capitale.
 - (e) L’emissione di azioni diverse da quelle sottoscritte per sottoscrizione iniziale o in virtù del precedente paragrafo (d) è decisa a maggioranza di tre quarti della totalità dei voti.
 - (f) Le azioni della Società possono essere sottoscritte soltanto dagli Stati membri e attribuite unicamente ad essi.
@@ -604,11 +596,9 @@ Campo d’applicazione il 20 giugno 2014
 | Zambia | 23 settembre | 1965 | 23 settembre | 1965 |
 | Zimbabwe | 29 settembre | 1980 | 29 settembre | 1980 |
 
-- [tab]
-
-[^1]: Dal testo originale inglese.
-[^2]: RU 1992 2570
-[^3]: Il 3 set. 1963, il capitale autorizzato è stato portato a 110 000 000 di dollari che rappresentavano 110 000 azioni a 1000 dollari l’una. Il 2 nov. 1977, il capitale autorizzato è stato nuovamente aumentato, passando a 650 000 000 di dollari, pari a 650 000 azioni di 1000 dollari. Infine, il 26 dic. 1985, il capitale autorizzato è stato portato a 1 300 000 000 di dollari pari a 1 300 000 azioni da 1000 dollari l’una.
+[^1]: RU 1992 2570
+[^2]: Il 3 set. 1963, il capitale autorizzato è stato portato a 110 000 000 di dollari che rappresentavano 110 000 azioni a 1000 dollari l’una. Il 2 nov. 1977, il capitale autorizzato è stato nuovamente aumentato, passando a 650 000 000 di dollari, pari a 650 000 azioni di 1000 dollari. Infine, il 26 dic. 1985, il capitale autorizzato è stato portato a 1 300 000 000 di dollari pari a 1 300 000 azioni da 1000 dollari l’una.
+[^3]: Nuovo testo giusta la Risoluzione n° 273 del Consiglio dei Governatori del 16 apr. 2020, in vigore per la Svizzera dal 16 apr. 2020 (RU 2026 80).
 [^4]: Modificato il 21 set. 1961. Il testo originale era il seguente: (a) Il finanziamento effettuato dalla Società non può rivestire la forma di una partecipazione al capitale sociale. Salva questa riserva, la Società può investire le sue risorse nel modo che ritiene adatto alle circostanze; in particolare potrà procedere a investimenti conferenti al portatore il diritto di partecipare agli utili, sottoscrivere azioni o convertire l’investimento in azioni. (b) La Società non esercita personalmente alcun diritto di sottoscrizione o di conversione in azioni degli investimenti.
 [^5]: Modificato il 21 set. 1961. Il testo originale era il seguente: (iv) la Società non assume responsabilità nella direzione delle imprese in cui ha investito fondi.
 [^6]: L’ultima clausola è stata aggiunta conformemente all’emendamento entrato in vigore il 1° set. 1965.
