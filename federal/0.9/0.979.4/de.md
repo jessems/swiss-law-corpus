@@ -4,8 +4,8 @@ sr: "0.979.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/2707_2707_2707"
 title: "Abkommen vom 25. Mai 1955 über die Internationale Finanz-Corporation (mit Verzeichnis)"
 lang: "de"
-version: "2014-06-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2707_2707_2707/20140620/de/xml/fedlex-data-admin-ch-eli-cc-1992-2707_2707_2707-20140620-de-xml-2.xml"
+version: "2020-04-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2707_2707_2707/20200416/de/xml/fedlex-data-admin-ch-eli-cc-1992-2707_2707_2707-20200416-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 AS **1992** 2707; BBl **1991** II 1153
 
-Übersetzung*[^1]*
+Übersetzung
 
 Abkommen<br>über die Internationale Finanz‑Corporation
 
@@ -21,13 +21,13 @@ Angenommen in Washington am 25. Mai 1955
 
 Geändert mit Wirkung am 21. September 1961 und 1. September 1965
 
-Von der Bundesversammlung genehmigt am 4. Oktober 1991[^2]
+Von der Bundesversammlung genehmigt am 4. Oktober 1991[^1]
 
 Durch die Schweiz unterzeichnet und angenommen am 29. Mai 1992
 
 In Kraft getreten für die Schweiz am 29. Mai 1992
 
-(Stand am 20. Juni 2014)
+(Stand am 16. April 2020)
 
 Die Regierungen, in deren Namen dieses Abkommen unterzeichnet ist,
 
@@ -56,12 +56,12 @@ Die Bestimmungen dieses Artikels sind für alle Entscheidungen der Corporation m
 
 ## Abschnitt 2: Grundkapital
 
-- (a) Das genehmigte Grundkapital der Corporation beträgt 100 000 000 United States‑Dollar.[^3]
+- (a) Das genehmigte Grundkapital der Corporation beträgt 100 000 000 United States‑Dollar.[^2]
 - (b) Das genehmigte Grundkapital ist in 100 000 Anteile mit einem Nennwert von je 100 United States‑Dollar aufgeteilt. Von den Stammitgliedern nicht von Anfang an gezeichnete Anteile stehen für eine spätere Zeichnung gemäss Abschnitt 3 Absatz (d) dieses Artikels zur Verfügung.
 - (c)
   Der Betrag des Grundkapitals in der jeweils genehmigten Höhe kann durch den Gouverneursrat wie folgt erhöht werden:
   - (i) Durch Mehrheit der abgegebenen Stimmen, wenn die Erhöhung für die Ausgabe von Anteilen am Kapital für die Erstzeichnung von Mitgliedern, die keine Stammitglieder sind, erforderlich wird, soweit die Summe jeder gemäss diesem Unterabschnitt vorgenommenen Erhöhung 10 000 Anteile nicht übersteigt;
-  - (ii) in jedem anderen Falle durch Dreiviertel‑Mehrheit der gesamten Stimmrechte.
+  - (ii)[^3] in jedem anderen Falle mit einer Mehrheit von 85 Prozent der gesamten Stimmrechte.
 - (d) Bei einer Erhöhung gemäss Absatz (c) (ii) ist jedem Mitglied angemessene Gelegenheit zu geben, zu den von der Corporation festgesetzten Bedingungen einen dem von ihm bereits gezeichneten Anteil am Kapital der Corporation entsprechenden Teil des Betrages, um den das Kapital erhöht wird, zu zeichnen. Kein Mitglied ist jedoch verpflichtet, einen Teil des erhöhten Kapitals zu zeichnen.
 - (e) Soweit es sich nicht um Erstzeichnungen oder um Zeichnungen gemäss Absatz (d) handelt, bedarf die Ausgabe von Anteilen am Kapital einer Dreiviertel‑Mehrheit der gesamten Stimmrechte.
 - (f) Anteile am Kapital der Corporation können nur von Mitgliedern gezeichnet und nur an solche ausgegeben werden.
@@ -461,6 +461,7 @@ Geltungsbereich am 20. Juni 2014
 | El Salvador | 4. Mai | 1956 | 20. Juli | 1956 |
 | Eritrea | 11. Oktober | 1995 | 11. Oktober | 1995 |
 | Estland | 9. August | 1993 | 9. August | 1993 |
+| Eswatini | 22. September | 1969 | 22. September | 1969 |
 | Fidschi | 12. Juli | 1979 | 12. Juli | 1979 |
 | Finnland | 22. Juni | 1956 | 20. Juli | 1956 |
 | Frankreich | 20. Juli | 1956 | 20. Juli | 1956 |
@@ -523,7 +524,6 @@ Geltungsbereich am 20. Juni 2014
 | Marshallinseln | 23. September | 1992 | 23. September | 1992 |
 | Mauretanien | 29. Dezember | 1967 | 29. Dezember | 1967 |
 | Mauritius | 23. September | 1968 | 23. September | 1968 |
-| Mazedonien | 25. Februar | 1993 N | 25. Februar | 1993 |
 | Mexiko | 30. Dezember | 1955 | 20. Juli | 1956 |
 | Mikronesien | 24. Juni | 1993 | 24. Juni | 1993 |
 | Moldau | 10. März | 1995 | 10. März | 1995 |
@@ -538,6 +538,7 @@ Geltungsbereich am 20. Juni 2014
 | Niederlande | 28. Dezember | 1956 | 28. Dezember | 1956 |
 | Niger | 7. Januar | 1980 | 7. Januar | 1980 |
 | Nigeria | 30. März | 1961 | 30. März | 1961 |
+| Nordmazedonien | 25. Februar | 1993 N | 25. Februar | 1993 |
 | Norwegen | 11. Juni | 1956 | 20. Juli | 1956 |
 | Oman | 20. Februar | 1973 | 20. Februar | 1973 |
 | Österreich | 28. September | 1956 | 28. September | 1956 |
@@ -577,7 +578,6 @@ Geltungsbereich am 20. Juni 2014
 | Sudan | 21. Oktober | 1960 | 21. Oktober | 1960 |
 | Südsudan | 18. April | 2012 | 18. April | 2012 |
 | Suriname | 1. September | 2011 | 1. September | 2011 |
-| Swasiland | 22. September | 1969 | 22. September | 1969 |
 | Syrien | 28. Juni | 1962 | 28. Juni | 1962 |
 | Tadschikistan | 2. Dezember | 1994 | 2. Dezember | 1994 |
 | Tansania | 10. September | 1962 | 10. September | 1962 |
@@ -605,9 +605,9 @@ Geltungsbereich am 20. Juni 2014
 | Zentralafrikanische Republik | 1. April | 1991 | 1. April | 1991 |
 | Zypern | 2. März | 1962 | 2. März | 1962 |
 
-[^1]: Übersetzung des englischen Originaltextes.
-[^2]: AS 1992 2570
-[^3]: Am 3. Sept. 1963 wurde das genehmigte Grundkapital auf 110 000 000 Dollar erhöht, aufgeteilt in 110 000 Anteile von je 1000 Dollar. Am 2. Nov. 1977 wurde das genehmigte Grundkapital weiter auf 650 000 000 Dollar erhöht, aufgeteilt in 650 000 Anteile von je 1000 Dollar. Am 26. Dez. 1985 wurde das genehmigte Grundkapital weiter erhöht auf 1 300 000 000 Dollar, aufgeteilt in 1 300 000 Anteile von je 1000 Dollar.
+[^1]: AS 1992 2570
+[^2]: Am 3. Sept. 1963 wurde das genehmigte Grundkapital auf 110 000 000 Dollar erhöht, aufgeteilt in 110 000 Anteile von je 1000 Dollar. Am 2. Nov. 1977 wurde das genehmigte Grundkapital weiter auf 650 000 000 Dollar erhöht, aufgeteilt in 650 000 Anteile von je 1000 Dollar. Am 26. Dez. 1985 wurde das genehmigte Grundkapital weiter erhöht auf 1 300 000 000 Dollar, aufgeteilt in 1 300 000 Anteile von je 1000 Dollar.
+[^3]: Fassung gemäss Resolution Nr. 273 des Gouverneursrats vom 16. April 2020, in Kraft getreten für die Schweiz am 16. April 2020 (AS 2026 80).
 [^4]: Geändert am 21. Sept. 1961. Originaltext: (a) Die Finanzierungen der Corporation dürfen nicht in Form des Erwerbs von Anteilen am Eigenkapital erfolgen. Vorbehaltlich des vorher Gesagten kann die Corporation Kapitalanlagen in der Form, die sie nach Lage des Falles für geeignet hält, vornehmen, einschliesslich (jedoch nicht beschränkt auf) Kapitalanlagen, die den Kapitalgeber zur Teilnahme an den Gewinnen berechtigen und ihm das Recht zur Zeichnung von Eigenkapital oder zur Umwandlung der Kapitalanlagen in Eigenkapital zugestehen. (b) Die Corporation selbst darf ein Recht zur Zeichnung von Eigenkapital oder zur Umwandlung ihrer Kapitalanlage in Eigenkapital nicht ausüben.
 [^5]: Geändert am 21. Sept. 1961. Originaltext: (iv) die Corporation darf für die Leitung von Unternehmen, in denen sie Kapital angelegt hat, keine Verantwortung übernehmen;
 [^6]: Letzter Satz durch die Änd. vom 1. Sept. 1965 hinzugefügt.

@@ -4,8 +4,8 @@ sr: "0.979.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/2707_2707_2707"
 title: "Statuts de la Société Financière Internationale, du 25 mai 1955 (avec annexe)"
 lang: "fr"
-version: "2014-06-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2707_2707_2707/20140620/fr/xml/fedlex-data-admin-ch-eli-cc-1992-2707_2707_2707-20140620-fr-xml-2.xml"
+version: "2020-04-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2707_2707_2707/20200416/fr/xml/fedlex-data-admin-ch-eli-cc-1992-2707_2707_2707-20200416-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,21 +13,13 @@ format: "akn"
 
 <sup></sup>RO **1992** 2707; FF **1991** II 1121
 
-Traduction*[^1]*
+Traduction
 
 Statuts<br>de la Société Financière Internationale
 
-Adoptés à Washington le 25 mai 1955
+Adoptés à Washington le 25 mai 1955<br>Modifiés avec effet les 21 septembre 1961 et 1<sup>er</sup> septembre 1965<br>Approuvés par l’Assemblée fédérale le 4 octobre 1991[^1]<br>Signés et acceptés par la Suisse le 29 mai 1992<br>Entrés en vigueur pour la Suisse le 29 mai 1992
 
-Modifiés avec effet les 21 septembre 1961 et 1<sup>er</sup> septembre 1965
-
-Approuvés par l’Assemblée fédérale le 4 octobre 1991[^2]
-
-Signés et acceptés par la Suisse le 29 mai 1992
-
-Entrés en vigueur pour la Suisse le 29 mai 1992
-
-(Etat le 20 juin 2014)
+(État le 16 avril 2020)
 
 Les Gouvernements, aux noms desquels est signé le présent Accord, conviennent de ce qui suit:
 
@@ -37,9 +29,9 @@ La Société Financière Internationale (ci‑après dénommée la Société) es
 
 ###### Art. I Objet
 
-La Société a pour objet de stimuler l’expansion économique en encourageant le développement d’entreprises privées de caractère productif dans les Etats-membres, en particulier dans les régions moins développées, en vue de compléter ainsi les opérations de la Banque Internationale pour la Reconstruction et le Développement (ci‑après dénommée la Banque). En poursuivant cet objet, la Société:
+La Société a pour objet de stimuler l’expansion économique en encourageant le développement d’entreprises privées de caractère productif dans les États-membres, en particulier dans les régions moins développées, en vue de compléter ainsi les opérations de la Banque Internationale pour la Reconstruction et le Développement (ci‑après dénommée la Banque). En poursuivant cet objet, la Société:
 
-- (i) contribuera, en association avec des investissements privés, à financer l’établissement, l’amélioration et l’expansion d’entreprises privées de caractère productif de nature à contribuer au développement de ses Etats-membres; ces investissements se feront sans garantie de remboursement par le Gouvernement membre intéressé et uniquement lorsque le capital privé ne pourra être trouvé à des conditions raisonnables;
+- (i) contribuera, en association avec des investissements privés, à financer l’établissement, l’amélioration et l’expansion d’entreprises privées de caractère productif de nature à contribuer au développement de ses États-membres; ces investissements se feront sans garantie de remboursement par le Gouvernement membre intéressé et uniquement lorsque le capital privé ne pourra être trouvé à des conditions raisonnables;
 - (ii) s’efforcera de rapprocher les perspectives d’investissement, le capital privé, local et étranger, et une direction expérimentée; et
 - (iii) s’efforcera de stimuler et de promouvoir les conditions favorisant le courant du capital privé, local et étranger, vers des investissements de caractère productif dans les pays membres.
 
@@ -52,23 +44,23 @@ La Société s’inspirera, dans toutes ses décisions, des dispositions du pré
 - (a) Les membres originaires de la Société seront ceux des membres de la Banque énumérés dans le Supplément, qui auront accepté de participer à la Société avant la date spécifiée à l’art. IX, section 2(c).
 - (b) Les autres membres de la Banque pourront adhérer à la Société aux dates et aux conditions prescrites par cette dernière.
 
-## Section 2: Capital[^3]
+## Section 2: Capital[^2]
 
-- (a) Le montant du capital autorisé de la Société est fixé à 100 000 000 de dollars des Etats‑Unis.
-- (b) Le capital autorisé sera composé de 100 000 actions, ayant chacune une valeur nominale de mille dollars des Etats‑Unis. Toute action qui n’aura pas été souscrite par les membres originaires pourra être souscrite postérieurement conformément à la section 3(d) de cet article.
+- (a) Le montant du capital autorisé de la Société est fixé à 100 000 000 de dollars des États‑Unis.
+- (b) Le capital autorisé sera composé de 100 000 actions, ayant chacune une valeur nominale de mille dollars des États‑Unis. Toute action qui n’aura pas été souscrite par les membres originaires pourra être souscrite postérieurement conformément à la section 3(d) de cet article.
 - (c)
   Le capital autorisé, quel qu’en soit le montant, pourra être augmenté par le Conseil des Gouverneurs aux conditions suivantes:
-  - (i) à la majorité des votes, lorsque cette augmentation sera nécessaire pour émettre des actions à l’occasion d’une souscription initiale par des Etats‑membres autres que les membres originaires, pourvu que le montant total de toutes les augmentations autorisées en vertu de ce sous‑paragraphe n’excède pas 10 000 actions;
-  - (ii) dans tout autre cas, à la majorité des trois quarts de la totalité des voix.
+  - (i) à la majorité des votes, lorsque cette augmentation sera nécessaire pour émettre des actions à l’occasion d’une souscription initiale par des États‑membres autres que les membres originaires, pourvu que le montant total de toutes les augmentations autorisées en vertu de ce sous‑paragraphe n’excède pas 10 000 actions;
+  - (ii)[^3] dans tout autre cas, à la majorité de 85 % de la totalité des voix.
 - (d) Dans le cas d’une augmentation autorisée conformément au par. (c) (ii) ci‑dessus, la Société donnera à chaque membre une possibilité raisonnable de souscrire, aux conditions qu’elle fixera, une part de l’augmentation de capital proportionnelle au rapport entre le montant des actions déjà souscrites par ce membre et le montant total du capital de la Société; toutefois, aucun membre ne sera tenu de souscrire une part quelconque de cette augmentation du capital.
 - (e) L’émission d’actions, autres que celles souscrites soit par souscription initiale, ou en vertu du par. (d) ci‑dessus, devra être décidée à la majorité des trois‑quarts de la totalité des voix.
-- (f) Les actions de la Société ne pourront être souscrites que par les Etats, membres et ne seront attribuées qu’à ceux‑ci.
+- (f) Les actions de la Société ne pourront être souscrites que par les États, membres et ne seront attribuées qu’à ceux‑ci.
 
 ## Section 3: Souscription des actions
 
 - (a) Chaque membre originaire devra souscrire le nombre d’actions figurant à son nom au Supplément A. Le nombre d’actions à souscrire par les autres membres sera fixé par la Société.
 - (b) Les actions faisant l’objet des souscriptions initiales des membres originaires seront émises au pair.
-- (c) La souscription initiale d’un membre originaire sera payable intégralement dans les 30 jours suivants, soit à la date à laquelle la Société commencera ses opérations conformément à l’art. IX, section 3(b), ou, si elle est plus éloignée, à la date à laquelle ledit membre originaire acquerra la qualité de membre, soit à telle autre date ultérieure déterminée par la Société. Le paiement sera effectué en or ou en dollars des Etats‑Unis, sur appel de la Société et au lieu ou aux lieux de paiement spécifiés par celle‑ci.
+- (c) La souscription initiale d’un membre originaire sera payable intégralement dans les 30 jours suivants, soit à la date à laquelle la Société commencera ses opérations conformément à l’art. IX, section 3(b), ou, si elle est plus éloignée, à la date à laquelle ledit membre originaire acquerra la qualité de membre, soit à telle autre date ultérieure déterminée par la Société. Le paiement sera effectué en or ou en dollars des États‑Unis, sur appel de la Société et au lieu ou aux lieux de paiement spécifiés par celle‑ci.
 - (d) Le prix et les autres conditions de souscription des actions à souscrire autrement que sur souscription initiale des membres originaires, seront déterminés par la Société.
 
 ## Section 4: Limitation de responsabilité
@@ -94,7 +86,7 @@ La Société pourra investir ses ressources de toute manière jugée appropriée
 La Société s’inspirera des principes suivants dans la conduite de ses affaires:
 
 - (i) la Société n’entreprendra aucun financement pour lequel, à son avis, du capital privé suffisant pourrait être obtenu à des conditions raisonnables;
-- (ii) la Société ne financera pas d’entreprises dans les territoires d’un Etat-membre si cet Etat fait des objections à ce financement;
+- (ii) la Société ne financera pas d’entreprises dans les territoires d’un État-membre si cet État fait des objections à ce financement;
 - (iii) la Société n’imposera pas de conditions tendant à ce que le produit d’un financement effectué par elle soit dépensé dans un pays déterminé;
 - (iv) la Société n’assumera de responsabilité dans la direction d’aucune entreprise dans laquelle elle aura investi des fonds et n’exercera pas ses droits de vote dans ce but ou à propos de toute question qui, à son avis, est normalement du ressort de la direction de l’entreprise;[^5]
 - (v) la Société effectuera des investissements aux conditions qu’elle jugera appropriées, compte tenu des besoins de l’entreprise, des risques encourus par la Société et des conditions normales pour des investissements privés analogues;
@@ -107,19 +99,19 @@ En cas de défaut ou de menace de défaut affectant un de ses investissements, d
 
 ## Section 5: Application de certaines restrictions de change
 
-Les fonds encaissés par la Société ou qui lui sont dus à la suite d’un investissement dans les territoires d’un Etat‑membre conformément à la section 1 de cet article n’échapperont pas, uniquement en vertu du présent Accord, aux restrictions, réglementations et contrôles des changes d’ordre général en vigueur dans les territoires de cet Etat‑membre.
+Les fonds encaissés par la Société ou qui lui sont dus à la suite d’un investissement dans les territoires d’un État‑membre conformément à la section 1 de cet article n’échapperont pas, uniquement en vertu du présent Accord, aux restrictions, réglementations et contrôles des changes d’ordre général en vigueur dans les territoires de cet État‑membre.
 
 ## Section 6: Opérations diverses
 
 Outre les opérations spécifiées ailleurs dans le présent Accord, la Société aura le pouvoir:
 
-- (i) d’emprunter des capitaux et, ce faisant, de fournir tel nantissement ou telle sûreté qu’elle jugera nécessaire, étant entendu qu’avant de procéder à une vente publique de ses obligations sur le marché d’un Etat‑membre, la Société obtiendra l’assentiment de cet Etat, et, le cas échéant, celui de l’Etat-membre dans la monnaie duquel les obligations sont libellées; tant que la Société sera débitrice de prêts consentis ou garantis par la Banque, le total du montant des emprunts non remboursés et des garanties de la Société ne pourra pas être augmenté si, lors de cette augmentation ou de ce fait, le montant total des dettes non encore remboursées (y compris les garanties sur toutes dettes) contractées par la Société auprès de n’importe quelle source, excède un montant égal à quatre fois le montant intact de son capital souscrit et de ses excédents;[^6]
+- (i) d’emprunter des capitaux et, ce faisant, de fournir tel nantissement ou telle sûreté qu’elle jugera nécessaire, étant entendu qu’avant de procéder à une vente publique de ses obligations sur le marché d’un État‑membre, la Société obtiendra l’assentiment de cet État, et, le cas échéant, celui de l’État-membre dans la monnaie duquel les obligations sont libellées; tant que la Société sera débitrice de prêts consentis ou garantis par la Banque, le total du montant des emprunts non remboursés et des garanties de la Société ne pourra pas être augmenté si, lors de cette augmentation ou de ce fait, le montant total des dettes non encore remboursées (y compris les garanties sur toutes dettes) contractées par la Société auprès de n’importe quelle source, excède un montant égal à quatre fois le montant intact de son capital souscrit et de ses excédents;[^6]
 - (ii) de placer dans les obligations qu’elle déterminera, les fonds dont l’emploi n’est pas requis pour ses opérations de financement, et d’investir les fonds de retraite et autres fonds analogues dans des valeurs aisément réalisables, sans devoir tenir compte des restrictions imposées par les autres sections de cet article;
 - (iii) de donner sa garantie, en vue d’en faciliter la vente, aux titres auxquels elle aura souscrits;
 - (iv) d’acheter et de vendre les titres qu’elle aura émis ou garantis ou qu’elle aura souscrits;
 - (v) d’exercer tous autres pouvoirs connexes à son activité, dans la mesure où cela sera nécessaire ou désirable pour la réalisation de son objet.
 
-## Section 7: Evaluation des devises
+## Section 7: Évaluation des devises
 
 Toutes les fois qu’il sera nécessaire, pour l’application de cet Accord, d’évaluer une devise en fonction d’une autre devise, cette évaluation sera faite équitablement par la Société après consultation du Fonds Monétaire International.
 
@@ -129,7 +121,7 @@ Tout titre émis ou garanti par la Société portera visiblement au recto une d�
 
 ## Section 9: Interdiction de toute activité politique
 
-La Société et ses fonctionnaires n’interviendront pas dans les affaires politiques d’un membre quelconque et ils ne se laisseront pas influencer dans leurs décisions par la forme politique de l’Etat‑membre ou des Etats‑membres intéressés. Les décisions de la Société et de ses fonctionnaires seront fondées exclusivement sur des facteurs économiques et ceux‑ci seront pris en considération impartialement, en vue de réaliser l’objet de la Société défini dans cet Accord.
+La Société et ses fonctionnaires n’interviendront pas dans les affaires politiques d’un membre quelconque et ils ne se laisseront pas influencer dans leurs décisions par la forme politique de l’État‑membre ou des États‑membres intéressés. Les décisions de la Société et de ses fonctionnaires seront fondées exclusivement sur des facteurs économiques et ceux‑ci seront pris en considération impartialement, en vue de réaliser l’objet de la Société défini dans cet Accord.
 
 ###### Art. IV Organisation et administration
 
@@ -140,7 +132,7 @@ La Société comportera un Conseil de Gouverneurs, un Conseil d’Administration
 ## Section 2: Conseil des Gouverneurs
 
 - (a) Le Conseil des Gouverneurs sera investi de tous les pouvoirs de la Société.
-- (b) Chaque Gouverneur et chaque Gouverneur Suppléant nommé par un Etat‑membre de la Banque qui est également membre de la Société, sera de plein droit Gouverneur ou Gouverneur Suppléant de la Société. Aucun Gouverneur Suppléant ne pourra voter, sauf en l’absence du Gouverneur qu’il remplace. Le Conseil des Gouverneurs choisira un des Gouverneurs comme Président. Tout Gouverneur ou Gouverneur Suppléant cessera ses fonctions si l’Etat‑membre qui l’a nommé cesse d’être membre de la Société.
+- (b) Chaque Gouverneur et chaque Gouverneur Suppléant nommé par un État‑membre de la Banque qui est également membre de la Société, sera de plein droit Gouverneur ou Gouverneur Suppléant de la Société. Aucun Gouverneur Suppléant ne pourra voter, sauf en l’absence du Gouverneur qu’il remplace. Le Conseil des Gouverneurs choisira un des Gouverneurs comme Président. Tout Gouverneur ou Gouverneur Suppléant cessera ses fonctions si l’État‑membre qui l’a nommé cesse d’être membre de la Société.
 - (c) Le Conseil des Gouverneurs peut déléguer au Conseil d’Administration l’exercice de tous ses pouvoirs, à l’exception.
   - (i) de l’admission de nouveaux membres et de la définition des conditions régissant leur admission;
   - (ii) de l’augmentation ou la réduction du capital social;
@@ -152,7 +144,7 @@ La Société comportera un Conseil de Gouverneurs, un Conseil d’Administration
   - [tab] (viii) des modifications du présent Accord.
 - (d) Le Conseil des Gouverneurs tiendra une réunion annuelle et telles réunions que prévoirait ledit Conseil ou que convoquerait le Conseil d’Administration.
 - (e) La réunion annuelle du Conseil des Gouverneurs aura lieu à la même époque que la réunion annuelle du Conseil des Gouverneurs de la Banque.
-- (f) A toute réunion du Conseil des Gouverneurs, le quorum sera la majorité des Gouverneurs disposant des deux‑tiers au moins de la totalité des voix.
+- (f) À toute réunion du Conseil des Gouverneurs, le quorum sera la majorité des Gouverneurs disposant des deux‑tiers au moins de la totalité des voix.
 - (g) La Société pourra, par règlement, instituer une procédure par laquelle le Conseil d’Administration pourra obtenir un vote des Gouverneurs sur une question déterminée, sans convoquer une réunion du Conseil des Gouverneurs.
 - (h) Le Conseil des Gouverneurs, ainsi que le Conseil d’Administration dans la mesure où il y est autorisé, pourront adopter tous les règlements nécessaires ou appropriés à la gestion des affaires de la Société.
 - (i) Les Gouverneurs et les Gouverneurs Suppléants rempliront leurs fonctions sans recevoir de rémunération de la Société.
@@ -166,9 +158,9 @@ La Société comportera un Conseil de Gouverneurs, un Conseil d’Administration
 
 - (a) Le Conseil d’Administration sera chargé de la gestion générale des affaires de la Société et il exercera dans ce but tous les pouvoirs que lui confère le présent Accord ou qui lui seront délégués par le Conseil des Gouverneurs.
 - (b) Le Conseil d’Administration de la Société comprendra de plein droit tout Administrateur de la Banque qui est, soit
-  - (i) nommé par un Etat‑membre de la Banque qui est également membre de la Société, ou
-  - (ii) élu par les votes d’au moins un Etat‑membre de la Banque, également membre de la Société. Le Suppléant de tout Administrateur visé ci‑dessus sera de plein droit Administrateur Suppléant de la Société. Tout Administrateur cessera ses fonctions si le membre qui l’a nommé, ou si tous les membres dont les votes ont compté dans son élection, cessent d’être membres de la Société.
-- (c) Tout Administrateur de la Banque qui est un Administrateur appointé disposera du nombre de voix attribué dans la Société à l’Etat‑membre qui l’a nommé. Tout Administrateur de la Banque qui est un Administrateur élu disposera du nombre de voix attribué à l’Etat‑membre ou aux Etats‑membres dans la Société et dont les voix ont compté en sa faveur à la Banque. Tout Administrateur donnera son vote en bloc.
+  - (i) nommé par un État‑membre de la Banque qui est également membre de la Société, ou
+  - (ii) élu par les votes d’au moins un État‑membre de la Banque, également membre de la Société. Le Suppléant de tout Administrateur visé ci‑dessus sera de plein droit Administrateur Suppléant de la Société. Tout Administrateur cessera ses fonctions si le membre qui l’a nommé, ou si tous les membres dont les votes ont compté dans son élection, cessent d’être membres de la Société.
+- (c) Tout Administrateur de la Banque qui est un Administrateur appointé disposera du nombre de voix attribué dans la Société à l’État‑membre qui l’a nommé. Tout Administrateur de la Banque qui est un Administrateur élu disposera du nombre de voix attribué à l’État‑membre ou aux États‑membres dans la Société et dont les voix ont compté en sa faveur à la Banque. Tout Administrateur donnera son vote en bloc.
 - (d) Un Administrateur Suppléant aura tout pouvoir pour agir en l’absence de l’Administrateur qui l’aura nommé. Lorsqu’un Administrateur, est présent, son Suppléant pourra participer aux réunions, mais sans droit de vote.
 - (e) Dans toute réunion du Conseil d’Administration, le quorum sera la majorité des Administrateurs disposant de la moitié au moins de la totalité des voix.
 - (f) Le Conseil d’Administration se réunira aussi souvent que l’exigeront les affaires de la Société.
@@ -178,7 +170,7 @@ La Société comportera un Conseil de Gouverneurs, un Conseil d’Administration
 
 - (a) Le Président de la Banque sera de plein droit Président du Conseil d’Administration de la Société, mais sans droit de vote, sauf en cas de partage égal des voix, auquel cas sa voix sera prépondérante. Il pourra participer aux réunions du Conseil des Gouverneurs, mais sans droit de vote.
 - (b) Le Directeur Général de la Société sera nommé par le Conseil d’Administration sur recommandation de son Président. Le Directeur Général sera le chef du personnel administratif de la Société. Il gérera les affaires courantes de la Société conformément aux instructions générales du Conseil d’Administration et sous la direction du Président de ce Conseil. Sous le contrôle général du Conseil d’Administration et du Président, il sera chargé de l’organisation, ainsi que de la nomination et du licenciement des fonctionnaires et du personnel. Le Directeur Général pourra participer aux réunions du Conseil d’Administration, mais sans droit de vote. Il cessera de remplir ses fonctions sur décision du Conseil d’Administration avec l’assentiment du Président.
-- (c) Dans l’exercice de leurs fonctions, le Directeur Général, les fonctionnaires et le personnel de la Société seront entièrement au service de la Société, à l’exclusion de toute autre autorité. Les Etats‑membres de la Société respecteront le caractère international des devoirs de leur charge et s’abstiendront de toute tentative d’influence sur un agent quelconque de la Société dans l’exercice de ses fonctions.
+- (c) Dans l’exercice de leurs fonctions, le Directeur Général, les fonctionnaires et le personnel de la Société seront entièrement au service de la Société, à l’exclusion de toute autre autorité. Les États‑membres de la Société respecteront le caractère international des devoirs de leur charge et s’abstiendront de toute tentative d’influence sur un agent quelconque de la Société dans l’exercice de ses fonctions.
 - (d) Sans négliger l’intérêt primordial du recrutement du personnel le plus efficace et techniquement le plus qualifié, la Société tiendra compte, en engageant son personnel, de la répartition géographique la plus large possible.
 
 ## Section 6: Rapports avec la Banque
@@ -192,13 +184,13 @@ La Société, agissant par l’intermédiaire de la Banque, conclura des accords
 
 ## Section 8: Siège des bureaux
 
-Le siège principal de la Société sera situé dans la même localité que celui de la Banque. La Société pourra ouvrir d’autres bureaux dans les territoires des Etatsmembres.
+Le siège principal de la Société sera situé dans la même localité que celui de la Banque. La Société pourra ouvrir d’autres bureaux dans les territoires des Étatsmembres.
 
 ## Section 9: Dépositaires
 
-Chaque Etat‑membre désignera sa banque centrale comme dépositaire où la Société pourra déposer les fonds qu’elle détient dans la devise de cet Etat, ou tous autres avoirs de la Société. A défaut de banque centrale, l’Etat membre désignera, pour le même objet, tel autre établissement susceptible d’être agréé par la Société.
+Chaque État‑membre désignera sa banque centrale comme dépositaire où la Société pourra déposer les fonds qu’elle détient dans la devise de cet État, ou tous autres avoirs de la Société. À défaut de banque centrale, l’État membre désignera, pour le même objet, tel autre établissement susceptible d’être agréé par la Société.
 
-## Section 10: Communications entre la Société et les Etats‑membres
+## Section 10: Communications entre la Société et les États‑membres
 
 Chaque membre désignera un agent qualifié, avec lequel la Société pourra se mettre en rapport à l’occasion de toute question soulevée par le présent Accord.
 
@@ -206,43 +198,43 @@ Chaque membre désignera un agent qualifié, avec lequel la Société pourra se 
 
 - (a) La Société publiera un rapport annuel contenant la situation après expertise de sa comptabilité et adressera à intervalles convenables à ses membres un relevé sommaire de sa situation financière et un compte profits et pertes faisant ressortir les résultats de ses opérations.
 - (b) La Société aura la faculté de publier tous autres rapports qu’elle jugera utiles à la poursuite de son objet.
-- (c) Des exemplaires de tous les rapports, états et publications effectués au titre de la présente section, seront adressés aux Etats‑membres.
+- (c) Des exemplaires de tous les rapports, états et publications effectués au titre de la présente section, seront adressés aux États‑membres.
 
 ## Section 12: Dividendes
 
 - (a) Le Conseil des Gouverneurs pourra déterminer, en temps opportun, après constitution de réserves appropriées, la partie du revenu et des bénéfices accumulés par la Société qui sera distribuée à titre de dividendes.
-- (b) La distribution des dividendes sera proportionnelle aux actions détenues par les Etats-membres.
+- (b) La distribution des dividendes sera proportionnelle aux actions détenues par les États-membres.
 - (c) La Société déterminera les modalités de paiement et la devise ou les devises de paiement des dividendes.
 
-###### Art. V Retrait; suspension de la participation des Etats‑membres;<br>suspension des opérations
+###### Art. V Retrait; suspension de la participation des États‑membres;<br>suspension des opérations
 
-## Section 1: Droit de retrait des Etats‑membres
+## Section 1: Droit de retrait des États‑membres
 
-Tout Etat‑membre aura la faculté de se retirer de la Société à tout moment, en adressant un avis écrit au siège social de la Société. La démission prendra effet à la date de réception dudit avis.
+Tout État‑membre aura la faculté de se retirer de la Société à tout moment, en adressant un avis écrit au siège social de la Société. La démission prendra effet à la date de réception dudit avis.
 
 ## Section 2: Suspension de la participation
 
-- (a) Au cas où un Etat‑membre ne remplirait pas l’une quelconque de ses obligations envers la Société, celle‑ci pourra le suspendre à la suite d’une décision prise à la majorité des Gouverneurs représentant la majorité absolue des voix. L’Etat suspendu cessera automatiquement d’être membre de la Société à un an de date, sauf décision à la même majorité de rendre audit Etat‑membre son statut antérieur;
-- (b) Au cours de la période de suspension, l’Etat‑membre intéressé ne pourra exercer sauf le droit de retrait, aucun des droits prévus par le présent Accord, mais continuera à en assumer toutes les obligations.
+- (a) Au cas où un État‑membre ne remplirait pas l’une quelconque de ses obligations envers la Société, celle‑ci pourra le suspendre à la suite d’une décision prise à la majorité des Gouverneurs représentant la majorité absolue des voix. L’État suspendu cessera automatiquement d’être membre de la Société à un an de date, sauf décision à la même majorité de rendre audit État‑membre son statut antérieur;
+- (b) Au cours de la période de suspension, l’État‑membre intéressé ne pourra exercer sauf le droit de retrait, aucun des droits prévus par le présent Accord, mais continuera à en assumer toutes les obligations.
 
-## Section 3: Suspension ou cessation de la participation des Etats‑membres<br>à la Banque
+## Section 3: Suspension ou cessation de la participation des États‑membres<br>à la Banque
 
-Tout Etat‑membre qui sera suspendu de sa qualité d’Etat‑membre de la Banque ou qui cessera de participer à cette dernière, sera automatiquement suspendu de sa qualité de membre de la Société, ou cessera d’en être membre, suivant le cas.
+Tout État‑membre qui sera suspendu de sa qualité d’État‑membre de la Banque ou qui cessera de participer à cette dernière, sera automatiquement suspendu de sa qualité de membre de la Société, ou cessera d’en être membre, suivant le cas.
 
-## Section 4: Droits et obligations des Etats cessant d’être membres
+## Section 4: Droits et obligations des États cessant d’être membres
 
-- (a) Un Etat cessant d’être membre de la Société, restera tenu de toutes les sommes dont il est débiteur à l’égard de la Société. La Société prendra toutes dispositions pour le rachat de ses actions au titre du règlement de ses comptes avec ledit Etat, et en accord avec les prescriptions de cette section, mais l’Etat intéressé n’aura d’autres droits en vertu de cet Accord que ceux prévus par cette section et par l’art. VIII(c).
-- (b) La Société et l’Etat intéressé peuvent s’entendre pour le rachat des actions détenues par cet Etat à telles conditions qui paraissent justifiées en raison des circonstances, sans avoir égard aux dispositions du par. (c) ci‑dessous. Cet accord peut contenir, entre autres choses, un règlement final de toutes les obligations de l’Etat vis‑à‑vis de la Société.
+- (a) Un État cessant d’être membre de la Société, restera tenu de toutes les sommes dont il est débiteur à l’égard de la Société. La Société prendra toutes dispositions pour le rachat de ses actions au titre du règlement de ses comptes avec ledit État, et en accord avec les prescriptions de cette section, mais l’État intéressé n’aura d’autres droits en vertu de cet Accord que ceux prévus par cette section et par l’art. VIII(c).
+- (b) La Société et l’État intéressé peuvent s’entendre pour le rachat des actions détenues par cet État à telles conditions qui paraissent justifiées en raison des circonstances, sans avoir égard aux dispositions du par. (c) ci‑dessous. Cet accord peut contenir, entre autres choses, un règlement final de toutes les obligations de l’État vis‑à‑vis de la Société.
 - (c)
-  Si un tel accord n’est pas réalisé dans les six mois suivant la perte par l’Etat intéressé de sa qualité d’Etat‑membre, ou à toute autre date convenue par la Société et cet Etat, le prix de rachat des actions de cet Etat sera égal à la valeur apparaissant sur les livres de la Société au jour où cet Etat cessera d’être membre. Le rachat des actions sera soumis aux conditions suivantes:
-  - (i) Le paiement pourra avoir lieu, par acomptes sur remise des actions par l’Etat intéressé; le montant de ces acomptes, les dates et la devise ou les devises disponibles dans lesquelles ils seront versés seront fixés par la Société à des conditions raisonnables, eu égard à sa situation financière.
-  - (ii) Toute somme revenant à l’Etat intéressé en échange de ses actions sera retenue par la Société aussi longtemps que cet Etat ou l’un quelconque de ses organismes restera débiteur de la Société. Le montant de ce débit pourra, à l’option de la Société, être réglé par compensation avec toute somme qui serait due par elle.
-  - (iii) Si la Société subit une perte nette à raison d’un investissement effectué conformément à l’art. III, section 1, et détenu par elle à la date à laquelle l’Etat intéressé cessera d’être membre, et si le montant de ladite perte, excède, à cette date, le montant des réserves constituées pour y faire face, ledit Etat sera tenu de rembourser, sur demande, le montant dont le prix de rachat de ses actions aurait été réduit, s’il avait été tenu compte de cette perte au moment de la fixation du prix de rachat.
-- (d) Une somme revenant, en application de cette section, à un Etat en échange de ses actions, ne sera payée en aucun cas avant l’expiration d’un délai de six mois suivant la date à laquelle cet Etat aura cessé d’être membre. Si dans les six mois de la date à laquelle un Etat cesse d’être membre de la Société, cette dernière suspend ses opérations conformément à la section 5 de cet article, tous les droits dudit Etat seront déterminés conformément aux dispositions de ladite section 5 et cet Etat sera considéré comme conservant sa qualité de membre de la Société pour l’application de ladite section 5, mais sans jouir du droit de vote.
+  Si un tel accord n’est pas réalisé dans les six mois suivant la perte par l’État intéressé de sa qualité d’État‑membre, ou à toute autre date convenue par la Société et cet État, le prix de rachat des actions de cet État sera égal à la valeur apparaissant sur les livres de la Société au jour où cet État cessera d’être membre. Le rachat des actions sera soumis aux conditions suivantes:
+  - (i) Le paiement pourra avoir lieu, par acomptes sur remise des actions par l’État intéressé; le montant de ces acomptes, les dates et la devise ou les devises disponibles dans lesquelles ils seront versés seront fixés par la Société à des conditions raisonnables, eu égard à sa situation financière.
+  - (ii) Toute somme revenant à l’État intéressé en échange de ses actions sera retenue par la Société aussi longtemps que cet État ou l’un quelconque de ses organismes restera débiteur de la Société. Le montant de ce débit pourra, à l’option de la Société, être réglé par compensation avec toute somme qui serait due par elle.
+  - (iii) Si la Société subit une perte nette à raison d’un investissement effectué conformément à l’art. III, section 1, et détenu par elle à la date à laquelle l’État intéressé cessera d’être membre, et si le montant de ladite perte, excède, à cette date, le montant des réserves constituées pour y faire face, ledit État sera tenu de rembourser, sur demande, le montant dont le prix de rachat de ses actions aurait été réduit, s’il avait été tenu compte de cette perte au moment de la fixation du prix de rachat.
+- (d) Une somme revenant, en application de cette section, à un État en échange de ses actions, ne sera payée en aucun cas avant l’expiration d’un délai de six mois suivant la date à laquelle cet État aura cessé d’être membre. Si dans les six mois de la date à laquelle un État cesse d’être membre de la Société, cette dernière suspend ses opérations conformément à la section 5 de cet article, tous les droits dudit État seront déterminés conformément aux dispositions de ladite section 5 et cet État sera considéré comme conservant sa qualité de membre de la Société pour l’application de ladite section 5, mais sans jouir du droit de vote.
 
 ## Section 5: Suspension des opérations et règlement des obligations
 
-- (a) La Société peut suspendre ses opérations à titre permanent à la suite d’un vote pris à la majorité des Gouverneurs représentant la majorité absolue des voix. A la suite de cette décision, la Société mettra immédiatement fin à ses activités, à l’exception de celles se rapportant à la réalisation normale, à la conservation et à la préservation de ses avoirs ainsi qu’au règlement de ses obligations. Jusqu’au jour du règlement définitif des obligations et de la répartition de ses avoirs, la Société conservera sa personnalité juridique, et tous les droits et obligations réciproques de la Société et de ses membres, en vertu du présent Accord, demeureront inchangés, étant entendu toutefois qu’aucun membre ne sera suspendu de sa qualité ou ne se retirera et qu’aucun versement ne sera effectué aux membres, sous réserve des dispositions de la présente section.
+- (a) La Société peut suspendre ses opérations à titre permanent à la suite d’un vote pris à la majorité des Gouverneurs représentant la majorité absolue des voix. À la suite de cette décision, la Société mettra immédiatement fin à ses activités, à l’exception de celles se rapportant à la réalisation normale, à la conservation et à la préservation de ses avoirs ainsi qu’au règlement de ses obligations. Jusqu’au jour du règlement définitif des obligations et de la répartition de ses avoirs, la Société conservera sa personnalité juridique, et tous les droits et obligations réciproques de la Société et de ses membres, en vertu du présent Accord, demeureront inchangés, étant entendu toutefois qu’aucun membre ne sera suspendu de sa qualité ou ne se retirera et qu’aucun versement ne sera effectué aux membres, sous réserve des dispositions de la présente section.
 - (b) Aucun versement ne sera effectué aux membres en raison de leur souscription au capital social de la Société avant que toutes les obligations vis‑à‑vis de créanciers n’aient été éteintes ou que leur règlement n’ait été assuré et que le Conseil des Gouverneurs, par un vote pris à la majorité des Gouverneurs représentant la majorité absolue des voix, ait décidé de procéder audit versement.
 - (c) Sous réserve de ce qui précède, la Société répartira ses avoirs entre ses membres proportionnellement au montant de leurs actions, sauf, de la part de tout membre, à procéder au règlement préalable de toutes ses dettes vis‑à‑vis de la Société. Ladite répartition sera effectuée à telle date et en telles devises, espèces ou avoirs en nature que la Société estimera juste et équitable. Les répartitions faites aux divers membres ne devront pas être de consistance uniforme, soit quant à la nature des avoirs répartis, soit quant aux devises de paiement desdites répartitions.
 - (d) Tout membre recevant des avoirs distribués par la Société en application de cette section, sera subrogé aux droits de la Société dans lesdits avoirs antérieurement à leur distribution.
@@ -251,7 +243,7 @@ Tout Etat‑membre qui sera suspendu de sa qualité d’Etat‑membre de la Banq
 
 ## Section 1: Objet du présent article
 
-En vue de permettre à la Société de remplir ses fonctions, le statut, les immunités et les privilèges définis au présent article seront reconnus à la Société dans les territoires de chaque Etat‑membre.
+En vue de permettre à la Société de remplir ses fonctions, le statut, les immunités et les privilèges définis au présent article seront reconnus à la Société dans les territoires de chaque État‑membre.
 
 ## Section 2: Statut de la Société
 
@@ -263,7 +255,7 @@ La Société jouira de la pleine personnalité juridique et, en particulier, de 
 
 ## Section 3: Situation de la Société en ce qui concerne les poursuites judiciaires
 
-La Société ne peut être poursuivie que devant un tribunal ayant juridiction sur les territoires d’un Etat‑membre où elle possède une succursale, où elle a nommé un agent chargé de recevoir des significations ou sommations, ou bien où elle a émis ou garanti des titres. Aucune poursuite ne pourra cependant être intentée par des Etats‑membres ou par des personnes agissant pour le compte desdits Etats ou faisant valoir des droits cédés par eux. Les biens et les avoirs de la Société, en quelque lieu qu’ils se trouvent et quels qu’en soient les détenteurs, seront à l’abri de toute forme de saisie, d’opposition ou d’exécution, avant, qu’un jugement définitif contre la Société n’ait été rendu.
+La Société ne peut être poursuivie que devant un tribunal ayant juridiction sur les territoires d’un État‑membre où elle possède une succursale, où elle a nommé un agent chargé de recevoir des significations ou sommations, ou bien où elle a émis ou garanti des titres. Aucune poursuite ne pourra cependant être intentée par des États‑membres ou par des personnes agissant pour le compte desdits États ou faisant valoir des droits cédés par eux. Les biens et les avoirs de la Société, en quelque lieu qu’ils se trouvent et quels qu’en soient les détenteurs, seront à l’abri de toute forme de saisie, d’opposition ou d’exécution, avant, qu’un jugement définitif contre la Société n’ait été rendu.
 
 ## Section 4: Insaisissabilité des avoirs
 
@@ -279,15 +271,15 @@ Dans la mesure nécessaire à l’accomplissement des opérations prévues dans 
 
 ## Section 7:Privilège en matière de communications
 
-Les communications officielles de la Société jouiront de la part de chaque Etatmembre du même traitement que les communications officielles des autres Etatsmembres.
+Les communications officielles de la Société jouiront de la part de chaque État-membre du même traitement que les communications officielles des autres Étatsmembres.
 
 ## Section 8: Immunités et privilèges des fonctionnaires et employés
 
 Tous les Gouverneurs, Administrateurs, Suppléants, fonctionnaires et employés de la Société:
 
 - (i) ne pourront faire l’objet de poursuites à raison des actes accomplis par eux dans l’exercice de leurs fonctions;
-- (ii) lorsqu’ils ne seront pas des nationaux du pays où ils exercent leurs fonctions, ils bénéficieront, en matière de restrictions à l’immigration, d’enregistrement des étrangers, d’obligation militaire, des mêmes immunités, et, en matière de restrictions de change, des mêmes facilités qui seront accordées par les Etats‑membres aux représentants, fonctionnaires et employés des autres Etats‑membres, possédant un statut équivalent;
-- (iii) ils bénéficieront du même traitement, en ce qui concerne les facilités de voyage, que celui que les Etats‑membres accordent aux représentants, fonctionnaires et employés des autres Etats‑membres, possédant un statut équivalent.
+- (ii) lorsqu’ils ne seront pas des nationaux du pays où ils exercent leurs fonctions, ils bénéficieront, en matière de restrictions à l’immigration, d’enregistrement des étrangers, d’obligation militaire, des mêmes immunités, et, en matière de restrictions de change, des mêmes facilités qui seront accordées par les États‑membres aux représentants, fonctionnaires et employés des autres États‑membres, possédant un statut équivalent;
+- (iii) ils bénéficieront du même traitement, en ce qui concerne les facilités de voyage, que celui que les États‑membres accordent aux représentants, fonctionnaires et employés des autres États‑membres, possédant un statut équivalent.
 
 ## Section 9: Exemption des charges fiscales
 
@@ -318,28 +310,28 @@ La Société peut, à son gré, renoncer à chacun des privilèges et immunités
   - (i) le droit de se retirer de la Société, prévu à l’art. V, section 1;
   - (ii) le droit de préemption prévu à l’art. II, section 2(d);
   - (iii) la limitation de responsabilité prévue à l’art. II, section 4.
-- (c) Toute proposition tendant à apporter des modifications au présent Accord, qu’elle émane d’un Etat‑membre, d’un Gouverneur ou du Conseil d’Administration, sera communiquée au Président du Conseil des Gouverneurs, qui soumettra ladite proposition au Conseil des Gouverneurs. Si l’amendement proposé est adopté, la Société en certifiera l’acceptation par une communication officielle adressée à tous les Etats‑membres. Les amendements entreront en vigueur pour tous les membres à l’expiration d’un délai de trois mois à compter de la date de la communication officielle, à moins que le Conseil des Gouverneurs ne spécifie un délai plus court.
+- (c) Toute proposition tendant à apporter des modifications au présent Accord, qu’elle émane d’un État‑membre, d’un Gouverneur ou du Conseil d’Administration, sera communiquée au Président du Conseil des Gouverneurs, qui soumettra ladite proposition au Conseil des Gouverneurs. Si l’amendement proposé est adopté, la Société en certifiera l’acceptation par une communication officielle adressée à tous les États‑membres. Les amendements entreront en vigueur pour tous les membres à l’expiration d’un délai de trois mois à compter de la date de la communication officielle, à moins que le Conseil des Gouverneurs ne spécifie un délai plus court.
 
 ###### Art. VIII Interprétation et arbitrage
 
-(a) Toute question relative à l’interprétation des dispositions contenues dans le présent Accord, soulevée entre un Etat‑membre et la Société, ou entre plusieurs Etats‑membres, sera soumise au Conseil d’Administration pour décision. Si la question affecte particulièrement un Etat‑membre qui n’est pas habilité à nommer un Administrateur de la Banque, ledit Etat‑membre aura la faculté d’être représenté conformément aux prescriptions contenues à l’art. IV, section 4(g).
+(a) Toute question relative à l’interprétation des dispositions contenues dans le présent Accord, soulevée entre un État‑membre et la Société, ou entre plusieurs États‑membres, sera soumise au Conseil d’Administration pour décision. Si la question affecte particulièrement un État‑membre qui n’est pas habilité à nommer un Administrateur de la Banque, ledit État‑membre aura la faculté d’être représenté conformément aux prescriptions contenues à l’art. IV, section 4(g).
 
-(b) Dans tous les cas où le Conseil d’Administration aura pris une décision en vertu de l’al. (a) ci‑dessus, tout Etat‑membre pourra demander que la question soit renvoyée au Conseil des Gouverneurs, dont la décision sera définitive. En attendant que le Conseil des Gouverneurs ait statué, la Société pourra, dans la mesure où elle le jugera nécessaire, agir sur la base de la décision du Conseil d’Administration.
+(b) Dans tous les cas où le Conseil d’Administration aura pris une décision en vertu de l’al. (a) ci‑dessus, tout État‑membre pourra demander que la question soit renvoyée au Conseil des Gouverneurs, dont la décision sera définitive. En attendant que le Conseil des Gouverneurs ait statué, la Société pourra, dans la mesure où elle le jugera nécessaire, agir sur la base de la décision du Conseil d’Administration.
 
-(c) Au cas où un différend surgirait entre la Société et un pays qui a cessé d’être membre, ou entre la Société, en état de suspension permanente, et un Etat‑membre quelconque, ce différend sera soumis à l’arbitrage d’un tribunal de trois arbitres comprenant un arbitre désigné par la Société, un arbitre désigné par le pays intéressé, et un surarbitre qui, sauf accord contraire des parties, sera nommé par le Président de la Cour Internationale de Justice ou par toute autre autorité désignée dans un règlement adopté par la Société. Le surarbitre aura pleins pouvoirs pour régler toute question de procédure sur laquelle les parties seraient en désaccord.
+(c) Au cas où un différend surgirait entre la Société et un pays qui a cessé d’être membre, ou entre la Société, en état de suspension permanente, et un État‑membre quelconque, ce différend sera soumis à l’arbitrage d’un tribunal de trois arbitres comprenant un arbitre désigné par la Société, un arbitre désigné par le pays intéressé, et un surarbitre qui, sauf accord contraire des parties, sera nommé par le Président de la Cour Internationale de Justice ou par toute autre autorité désignée dans un règlement adopté par la Société. Le surarbitre aura pleins pouvoirs pour régler toute question de procédure sur laquelle les parties seraient en désaccord.
 
 ###### Art. IX Dispositions finales
 
 ## Section 1: Entrée en vigueur
 
-Le présent Accord entrera en vigueur, lorsqu’il aura été signé par 30 Etats au minimum dont les souscriptions représentent au moins 75 % du total des souscriptions figurant au Supplément A, et lorsque les instruments mentionnés à la section 2(a) du présent article auront été déposés en leur nom; en aucun cas le présent Accord n’entrera en vigueur avant le 1<sup>er</sup> octobre 1955.
+Le présent Accord entrera en vigueur, lorsqu’il aura été signé par 30 États au minimum dont les souscriptions représentent au moins 75 % du total des souscriptions figurant au Supplément A, et lorsque les instruments mentionnés à la section 2(a) du présent article auront été déposés en leur nom; en aucun cas le présent Accord n’entrera en vigueur avant le 1<sup>er</sup> octobre 1955.
 
 ## Section 2: Signature
 
-- (a) Chaque Etat au nom duquel le présent Accord est signé, déposera, entre les mains de la Banque, un instrument déclarant qu’il l’a accepté sans réserve, conformément à ses lois propres, et qu’il a pris toutes mesures utiles pour lui permettre d’exécuter toutes les obligations contractées aux termes du présent Accord.
-- (b) Chaque Etat deviendra membre de la Société à compter de la date où l’instrument visé à l’al. (a) ci‑dessus aura été déposé en son nom; toutefois, aucun Etat ne deviendra membre avant que le présent Accord ne soit entré en vigueur dans les conditions prévues à la section 1 du présent article.
+- (a) Chaque État au nom duquel le présent Accord est signé, déposera, entre les mains de la Banque, un instrument déclarant qu’il l’a accepté sans réserve, conformément à ses lois propres, et qu’il a pris toutes mesures utiles pour lui permettre d’exécuter toutes les obligations contractées aux termes du présent Accord.
+- (b) Chaque État deviendra membre de la Société à compter de la date où l’instrument visé à l’al. (a) ci‑dessus aura été déposé en son nom; toutefois, aucun État ne deviendra membre avant que le présent Accord ne soit entré en vigueur dans les conditions prévues à la section 1 du présent article.
 - (c) Les Gouvernements des pays dont les noms figurent au Supplément A pourront avoir accès à l’Accord pour signature en leur nom, au siège social de la Banque, jusqu’à la fermeture des bureaux au 31 décembre 1956.
-- (d) Après l’entrée en vigueur du présent Accord, il sera ouvert à la signature des représentants du Gouvernement de tout Etat‑membre dont l’affiliation aura été agréée conformément à l’art. II, section 1(b).
+- (d) Après l’entrée en vigueur du présent Accord, il sera ouvert à la signature des représentants du Gouvernement de tout État‑membre dont l’affiliation aura été agréée conformément à l’art. II, section 1(b).
 
 ## Section 3: Inauguration de la Société
 
@@ -357,7 +349,7 @@ Souscription au Capital social de
 
 la Société Financière Internationale
 
-| Pays | Nombre<br>d’Actions | Montant<br>(en dollars<br>des Etats-Unis) |  |
+| Pays | Nombre<br>d’Actions | Montant<br>(en dollars<br>des États-Unis) |  |
 |---|---|---|---|
 | Allemagne | 3 655 | 3 655 000 |  |
 | Australie | 2 215 | 2 215 000 |  |
@@ -375,10 +367,10 @@ la Société Financière Internationale
 | Cuba | 388 | 388 000 |  |
 | El Salvador | 11 | 11 000 |  |
 | Danemark | 753 | 753 000 |  |
-| Equateur | 35 | 35 000 |  |
-| Egypte | 590 | 590 000 |  |
-| Etats-Unis | 35 168 | 35 168 000 |  |
-| Ethiopie | 33 | 33 000 |  |
+| Équateur | 35 | 35 000 |  |
+| Égypte | 590 | 590 000 |  |
+| États-Unis | 35 168 | 35 168 000 |  |
+| Éthiopie | 33 | 33 000 |  |
 | Finlande | 421 | 421 000 |  |
 | France | 5 815 | 5 815 000 |  |
 | Grande-Bretagne | 14 400 | 14 400 000 |  |
@@ -419,7 +411,7 @@ la Société Financière Internationale
 
 Champ d’application le 20 juin 2014
 
-| Etats parties | Acceptation<sup>[^8]</sup> Déclaration de succession (S) |  | Entrée en vigueur |  |
+| États parties | Acceptation[^8]<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afghanistan | 23 septembre | 1957 | 23 septembre | 1957 |
 | Afrique du Sud | 3 avril | 1957 | 3 avril | 1957 |
@@ -456,12 +448,9 @@ Champ d’application le 20 juin 2014
 | Cap-Vert | 2 mai | 1990 | 2 mai | 1990 |
 | Chili | 15 avril | 1957 | 15 avril | 1957 |
 | Chine | 15 janvier | 1969 | 15 janvier | 1969 |
-| [tab]Hong Kong | 18 juin | 1997 | 1<sup>er</sup> juillet | 1997 |
+| Hong Kong | 18 juin | 1997 | 1<sup>er</sup> juillet | 1997 |
 | Chypre | 2 mars | 1962 | 2 mars | 1962 |
 | Colombie | 16 juillet | 1956 | 20 juillet | 1956 |
-
-| Etats parties | Acceptation Déclaration de succession (S) |  | Entrée en vigueur |  |
-|---|---|---|---|---|
 | Comores | 13 juillet | 1992 | 13 juillet | 1992 |
 | Congo (Brazzaville) | 1<sup>er</sup> octobre | 1980 | 1<sup>er</sup> octobre | 1980 |
 | Congo (Kinshasa) | 15 avril | 1970 | 15 avril | 1970 |
@@ -472,15 +461,16 @@ Champ d’application le 20 juin 2014
 | Danemark | 18 juin | 1956 | 20 juillet | 1956 |
 | Djibouti | 1<sup>er</sup> octobre | 1980 | 1<sup>er</sup> octobre | 1980 |
 | Dominique | 29 septembre | 1980 | 29 septembre | 1980 |
-| Egypte | 16 décembre | 1955 | 20 juillet | 1956 |
+| Égypte | 16 décembre | 1955 | 20 juillet | 1956 |
 | El Salvador | 4 mai | 1956 | 20 juillet | 1956 |
-| Emirats arabes unis | 30 septembre | 1977 | 30 septembre | 1977 |
-| Equateur | 5 décembre | 1955 | 20 juillet | 1956 |
-| Erythrée | 11 octobre | 1995 | 11 octobre | 1995 |
+| Émirats arabes unis | 30 septembre | 1977 | 30 septembre | 1977 |
+| Équateur | 5 décembre | 1955 | 20 juillet | 1956 |
+| Érythrée | 11 octobre | 1995 | 11 octobre | 1995 |
 | Espagne | 24 mars | 1960 | 24 mars | 1960 |
 | Estonie | 9 août | 1993 | 9 août | 1993 |
-| Etats-Unis | 5 décembre | 1955 | 20 juillet | 1956 |
-| Ethiopie | 26 janvier | 1956 | 20 juillet | 1956 |
+| Eswatini | 22 septembre | 1969 | 22 septembre | 1969 |
+| États-Unis | 5 décembre | 1955 | 20 juillet | 1956 |
+| Éthiopie | 26 janvier | 1956 | 20 juillet | 1956 |
 | Fidji | 12 juillet | 1979 | 12 juillet | 1979 |
 | Finlande | 22 juin | 1956 | 20 juillet | 1956 |
 | France | 20 juillet | 1956 | 20 juillet | 1956 |
@@ -498,7 +488,8 @@ Champ d’application le 20 juin 2014
 | Haïti | 9 mars | 1956 | 20 juillet | 1956 |
 | Honduras | 16 avril | 1956 | 20 juillet | 1956 |
 | Hongrie | 29 avril | 1985 | 29 avril | 1985 |
-| Iles Marshall | 23 septembre | 1992 | 23 septembre | 1992 |
+| Îles Marshall | 23 septembre | 1992 | 23 septembre | 1992 |
+| Îles Salomon | 21 juillet | 1980 | 21 juillet | 1980 |
 | Inde | 18 avril | 1956 | 20 juillet | 1956 |
 | Indonésie | 23 avril | 1968 | 23 avril | 1968 |
 | Iran | 28 décembre | 1956 | 28 décembre | 1956 |
@@ -524,7 +515,7 @@ Champ d’application le 20 juin 2014
 | Libye | 18 septembre | 1958 | 18 septembre | 1958 |
 | Lituanie | 15 janvier | 1993 | 15 janvier | 1993 |
 | Luxembourg | 4 octobre | 1956 | 4 octobre | 1956 |
-| Macédoine | 25 février | 1993 S | 25 février | 1993 |
+| Macédoine du Nord | 25 février | 1993 S | 25 février | 1993 |
 | Madagascar | 27 septembre | 1963 | 27 septembre | 1963 |
 | Malaisie | 20 mars | 1958 | 20 mars | 1958 |
 | Malawi | 19 juillet | 1965 | 19 juillet | 1965 |
@@ -569,9 +560,8 @@ Champ d’application le 20 juin 2014
 | Royaume-Uni | 3 janvier | 1956 | 20 juillet | 1956 |
 | Russie | 12 avril | 1993 | 12 avril | 1993 |
 | Rwanda | 6 novembre | 1975 | 6 novembre | 1975 |
-| Sainte-Lucie | 28 avril | 1982 | 28 avril | 1982 |
 | Saint-Kitts-et-Nevis | 7 mars | 1996 | 7 mars | 1996 |
-| Salomon, Iles | 21 juillet | 1980 | 21 juillet | 1980 |
+| Sainte-Lucie | 28 avril | 1982 | 28 avril | 1982 |
 | Samoa | 28 juin | 1974 | 28 juin | 1974 |
 | Sao Tomé-et-Principe | 11 octobre | 2008 | 11 octobre | 2008 |
 | Sénégal | 31 août | 1962 | 31 août | 1962 |
@@ -588,7 +578,6 @@ Champ d’application le 20 juin 2014
 | Suède | 6 juin | 1956 | 20 juillet | 1956 |
 | Suisse | 29 mai | 1992 | 29 mai | 1992 |
 | Suriname | 1<sup>er</sup> septembre | 2011 | 1<sup>er</sup> septembre | 2011 |
-| Swaziland | 22 septembre | 1969 | 22 septembre | 1969 |
 | Syrie | 28 juin | 1962 | 28 juin | 1962 |
 | Tadjikistan | 2 décembre | 1994 | 2 décembre | 1994 |
 | Tanzanie | 10 septembre | 1962 | 10 septembre | 1962 |
@@ -610,9 +599,9 @@ Champ d’application le 20 juin 2014
 | Zambie | 23 septembre | 1965 | 23 septembre | 1965 |
 | Zimbabwe | 29 septembre | 1980 | 29 septembre | 1980 |
 
-[^1]: Traduction du texte original anglais.
-[^2]: RO 1992 2570
-[^3]: Le 3 sept. 1963, le capital autorisé a été porté à 110 000 000 de dollars représentant 110 000 actions de 1000 dollars chacune. Le 2 nov. 1977, le capital autorisé a de nouveau été augmenté passant à 650 000 000 de dollars représentant 650 000 actions de 1000 dollars. Enfin, le 26 déc. 1985, le capital autorisé a été porté à 1 300 000 000 de dollars représentant 1 300 000 actions de 1000 dollars.
+[^1]: RO 1992 2570
+[^2]: Le 3 sept. 1963, le capital autorisé a été porté à 110 000 000 de dollars représentant 110 000 actions de 1000 dollars chacune. Le 2 nov. 1977, le capital autorisé a de nouveau été augmenté passant à 650 000 000 de dollars représentant 650 000 actions de 1000 dollars. Enfin, le 26 déc. 1985, le capital autorisé a été porté à 1 300 000 000 de dollars représentant 1 300 000 actions de 1000 dollars.
+[^3]: Nouvelle teneur selon la Résolution no 273 du Conseil des gouverneurs du 16 avr. 2020, en vigueur pour la Suisse depuis le 16 avr. 2020 (RO 2026 80).
 [^4]: Modifié le 21 sept. 1961 Le texte original était ainsi conçu: (a) Le financement effectué par la Société ne pourra revêtir la forme d’une participation au capital social. Sous cette réserve, la Société pourra investir ses ressources de toute manière jugeé appropriée aux circonstances; elle pourra notamment procéder à des investissements donnant au porteur le droit de participer aux bénéfices, de souscrire à des actions, ou de convertir l’investissement en actions. (b) La Société n’exercera elle-même aucun droit de souscription ou de conversion en actions d’un investissement quelconque.
 [^5]: Modifié le 21 sept. 1961 Le texte original était ainsi conçu (iv) la Société n’assumera de responsabilité dans la direction d’aucune entreprise dans laquelle elle aura investi des fonds;
 [^6]: La dernière clause a été ajoutée conformément à l’Am. entré en vigueur le 1er sept. 1965.
