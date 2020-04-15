@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "320.113"
 title: "Sonderverordnung 1 zur Begegnung von Störungen der öffentlichen Ordnung und Sicherheit sowie sozialen Notständen infolge des Coronavirus"
 lang: "de"
-version: "2020-04-02"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/320.113/versions/2827/show_as_json"
+version: "2020-04-16"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/320.113/versions/2830/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32395"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Sonderverordnung 1 zur Begegnung von Störungen der öffentlichen Ordnung und Si
 
 (SonderV 20-1)
 
-Vom 01.04.2020 (Stand 02.04.2020)
+Vom 01.04.2020 (Stand 16.04.2020)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -51,7 +51,9 @@ beschliesst:
 
 <sup>2</sup> Sie sind unabhängig der erteilten Leistungsaufträge in diesem Rahmen ermächtigt, Behandlungen von Patientinnen und Patienten innerhalb ihres medizinischen Kompetenzbereichs vorzunehmen. Die entsprechenden Weisungen und Empfehlungen der zuständigen Behörden des Bundes und des Kantons sind zu befolgen.
 
-<sup>3</sup> Behandlungen, die ausserhalb eines erteilten Leistungsauftrags und innerhalb des medizinischen Kompetenzbereichs erbracht werden, sind gemäss dem von der Abteilung Gesundheit des Departements Gesundheit und Soziales (DGS) im konkreten Fall bezeichneten genehmigten Aargauer Tarif abzurechnen. Namentlich für die von Rehabilitationskliniken zu schaffenden Rekonvaleszenzabteilungen ist der genehmigte Aargauer Tarif für Frührehabilitation anzuwenden.
+<sup>3</sup> Behandlungen, die ausserhalb eines erteilten Leistungsauftrags und innerhalb des medizinischen Kompetenzbereichs erbracht werden, sind gemäss dem von der Abteilung Gesundheit des Departements Gesundheit und Soziales (DGS) im konkreten Fall bezeichneten genehmigten Aargauer Tarif abzurechnen. \*
+
+<sup>3<sup>bis</sup></sup> Für die von den Rehabilitationskliniken geschaffenen Rekonvaleszenzabteilungen gilt eine Tagespauschale von Fr. 913.–. \*
 
 <sup>4</sup> Gestützt auf § 7 Abs. 4 SpiliV kann das DGS den Spitälern im Rahmen des Zwecks der vorliegenden Verordnung auch Leistungsaufträge erteilen, die die Anforderungen gemäss § 2 Abs. 2 SpiliV sowie zum Verfahren, den Unterlagen und zum Ablauf gemäss den §§ 3–5 SpiliV nicht erfüllen.
 
@@ -61,11 +63,31 @@ beschliesst:
 
 <sup>2</sup> Der vom Kanton gemäss § 4 Abs. 2 lit. b des Pflegegesetzes (PflG) vom 26. Juni 2007[^4] erlassene Richtwert für den Bedarfsnachweis ist im Rahmen der Erfüllung des Zwecks und für die Geltungsdauer der vorliegenden Verordnung nicht zu beachten.
 
+# 4<sup>bis</sup> Massnahmen im Bereich der Prämienverbilligung und der Liste der säumigen Versicherten \*
+
+###### § 5a \* Wesentliche Verschlechterung der wirtschaftlichen Verhältnisse
+
+<sup>1</sup> Die Wartefrist von sechs Monaten gemäss § 11 Abs. 2 des Gesetzes zum Bundesgesetz über die Krankenversicherung (KVGG)[^5] vom 15. Dezember 2015 findet bei einer Antragstellung auf Neuberechnung der Prämienverbilligung gemäss § 13 Abs. 1 lit. b KVGG für die von der vorliegenden Notlage betroffenen Personen keine Anwendung.
+
+<sup>2</sup> Personen, die von der Erleichterung gemäss Absatz 1 profitieren, sind bei einer wesentlichen Verbesserung der Einkommensverhältnisse, die bis am 31. Dezember 2020 eintritt, von der Meldepflicht gemäss § 14 KVGG in Verbindung mit § 11 Abs. 3 KVGG entbunden.
+
+###### § 5b \* Sistierung der Listeneinträge
+
+<sup>1</sup> Während der vorliegenden Notlage werden alle Einträge in der Liste der säumigen Versicherten gemäss § 27 Abs. 5 KVGG sistiert.
+
+# 4<sup>ter</sup> Massnahmen im Bereich der palliativen Versorgung in Heimen \*
+
+###### § 5c \* Entschädigung für den Einsatz der spezialisierten PalliativeSpitex
+
+<sup>1</sup> Die spezialisierte PalliativeSpitex kann für ihren Einsatz bei COVID-19-Patientinnen und -Patienten in Pflegeheimen und Heimen für Menschen mit Beeinträchtigungen pro Stunde Fr. 274.– verrechnen. Mit diesem Stundenansatz sind die gesamten Leistungen abschliessend abgegolten.
+
+<sup>2</sup> Pro Patientin oder Patient gilt eine Beschränkung auf maximal zwölf verrechenbare Stunden in sieben Tagen über einen maximalen Zeitraum von 14 Tagen.
+
 # 5. Massnahmen im Bereich öffentliche Sozialhilfe und soziale Prävention
 
 ###### § 6 Zuständigkeit für die Fallführung und Hilfeleistung
 
-<sup>1</sup> Kann ein kommunaler oder regionaler Sozialdienst seine Aufgaben gemäss dem Gesetz über die öffentliche Sozialhilfe und die soziale Prävention (Sozialhilfe- und Präventionsgesetz, SPG) vom 6. März 2001[^5] und der Sozialhilfe- und Präventionsverordnung (SPV) vom 28. August 2002[^6] aufgrund der vorliegenden Notlage nicht mehr erfüllen, so hat die betreffende Gemeinde für eine Übergangslösung zu sorgen.
+<sup>1</sup> Kann ein kommunaler oder regionaler Sozialdienst seine Aufgaben gemäss dem Gesetz über die öffentliche Sozialhilfe und die soziale Prävention (Sozialhilfe- und Präventionsgesetz, SPG) vom 6. März 2001[^6] und der Sozialhilfe- und Präventionsverordnung (SPV) vom 28. August 2002[^7] aufgrund der vorliegenden Notlage nicht mehr erfüllen, so hat die betreffende Gemeinde für eine Übergangslösung zu sorgen.
 
 <sup>2</sup> Findet die betreffende Gemeinde keine Übergangslösung, so kann der Kantonale Sozialdienst (KSD) die Zuständigkeit für die Fallführung und Hilfeleistung vorübergehend einem anderen kommunalen oder regionalen Sozialdienst oder einer anderen geeigneten Stelle übertragen.
 
@@ -143,7 +165,7 @@ beschliesst:
 
 ###### § 15 Gemeinderatswahlen
 
-<sup>1</sup> Bei der Wahl des Gemeinderats ist eine stille Wahl bereits im ersten Wahlgang möglich, wenn die Voraussetzungen gemäss § 30a des Gesetzes über die politischen Rechte (GPR) vom 10. März 1992[^7] erfüllt sind.
+<sup>1</sup> Bei der Wahl des Gemeinderats ist eine stille Wahl bereits im ersten Wahlgang möglich, wenn die Voraussetzungen gemäss § 30a des Gesetzes über die politischen Rechte (GPR) vom 10. März 1992[^8] erfüllt sind.
 
 ###### § 16 Versammlungswahlen
 
@@ -151,11 +173,11 @@ beschliesst:
 
 ###### § 17 Dringliche Verpflichtungskredite
 
-<sup>1</sup> Lässt eine Ausgabe, für die kein Verpflichtungskredit gemäss § 90f Abs. 2 des Gesetzes über die Einwohnergemeinden (Gemeindegesetz, GG) vom 19. Dezember 1978[^8] vorliegt, keinen Aufschub zu, kann der Gemeinderat den Verpflichtungskredit mit Zustimmung der Finanzkommission beschliessen. Der Ausgabenbeschluss richtet sich nach § 90d GG.
+<sup>1</sup> Lässt eine Ausgabe, für die kein Verpflichtungskredit gemäss § 90f Abs. 2 des Gesetzes über die Einwohnergemeinden (Gemeindegesetz, GG) vom 19. Dezember 1978[^9] vorliegt, keinen Aufschub zu, kann der Gemeinderat den Verpflichtungskredit mit Zustimmung der Finanzkommission beschliessen. Der Ausgabenbeschluss richtet sich nach § 90d GG.
 
 ###### § 18 Meldefristen
 
-<sup>1</sup> Die im Gesetz über die Einwohner- und Objektregister sowie das Meldewesen (Register- und Meldegesetz, RMG) vom 18. November 2008[^9] vorgesehene Frist von 14 Tagen wird, solange diese Verordnung in Kraft ist, ausgesetzt.
+<sup>1</sup> Die im Gesetz über die Einwohner- und Objektregister sowie das Meldewesen (Register- und Meldegesetz, RMG) vom 18. November 2008[^10] vorgesehene Frist von 14 Tagen wird, solange diese Verordnung in Kraft ist, ausgesetzt.
 
 # 9. Schlussbestimmung
 
@@ -170,6 +192,8 @@ beschliesst:
 <sup>4</sup> Die Massnahmen gemäss den §§ 4 und 5 gelten bis zum 30. Juni 2020.
 
 <sup>5</sup> Die Massnahmen gemäss den §§ 9, 11 Abs. 2 und 13 gelten bis zum 31. Dezember 2020.
+
+<sup>6</sup> Die Massnahme gemäss § 5c gilt bis zum 31. August 2020. \*
 
 Aarau, 1. April 2020
 
@@ -190,19 +214,36 @@ Trivigno
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 01.04.2020 | 02.04.2020 | Erlass | Erstfassung | 2020/3-02 |
+| 15.04.2020 | 16.04.2020 | § 4 Abs. 3 | geändert | 2020/4-01 |
+| 15.04.2020 | 16.04.2020 | § 4 Abs. 3<sup>bis</sup> | eingefügt | 2020/4-01 |
+| 15.04.2020 | 16.04.2020 | Titel 4<sup>bis</sup> | eingefügt | 2020/4-01 |
+| 15.04.2020 | 16.04.2020 | § 5a | eingefügt | 2020/4-01 |
+| 15.04.2020 | 16.04.2020 | § 5b | eingefügt | 2020/4-01 |
+| 15.04.2020 | 16.04.2020 | Titel 4<sup>ter</sup> | eingefügt | 2020/4-01 |
+| 15.04.2020 | 16.04.2020 | § 5c | eingefügt | 2020/4-01 |
+| 15.04.2020 | 16.04.2020 | § 19 Abs. 6 | eingefügt | 2020/4-01 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 01.04.2020 | 02.04.2020 | Erstfassung | 2020/3-02 |
+| § 4 Abs. 3 | 15.04.2020 | 16.04.2020 | geändert | 2020/4-01 |
+| § 4 Abs. 3<sup>bis</sup> | 15.04.2020 | 16.04.2020 | eingefügt | 2020/4-01 |
+| Titel 4<sup>bis</sup> | 15.04.2020 | 16.04.2020 | eingefügt | 2020/4-01 |
+| § 5a | 15.04.2020 | 16.04.2020 | eingefügt | 2020/4-01 |
+| § 5b | 15.04.2020 | 16.04.2020 | eingefügt | 2020/4-01 |
+| Titel 4<sup>ter</sup> | 15.04.2020 | 16.04.2020 | eingefügt | 2020/4-01 |
+| § 5c | 15.04.2020 | 16.04.2020 | eingefügt | 2020/4-01 |
+| § 19 Abs. 6 | 15.04.2020 | 16.04.2020 | eingefügt | 2020/4-01 |
 
 [^1]: SAR 271.200
 [^2]: SAR 331.215
 [^3]: SAR 301.215
 [^4]: SAR 301.200
-[^5]: SAR 851.200
-[^6]: SAR 851.211
-[^7]: SAR 131.100
-[^8]: SAR 171.100
-[^9]: SAR 122.200
+[^5]: SAR 837.200
+[^6]: SAR 851.200
+[^7]: SAR 851.211
+[^8]: SAR 131.100
+[^9]: SAR 171.100
+[^10]: SAR 122.200
