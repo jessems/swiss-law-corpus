@@ -4,8 +4,8 @@ sr: "916.443.102.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/28"
 title: "Ordonnance de l'OSAV du 16 janvier 2020 instituant des mesures destinées à prévenir l'introduction de l'influenza aviaire présente dans certains États membres de l'Union européenne"
 lang: "fr"
-version: "2020-04-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/28/20200403/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-28-20200403-fr-pdf-a.pdf"
+version: "2020-04-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/28/20200416/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-28-20200416-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance de l’OSAV
 instituant des mesures destinées à prévenir l’introduction
 de l’influenza aviaire présente dans certains États membres
 de l’Union européenne
-du 16 janvier 2020 (Etat le 3 avril 2020)
+du 16 janvier 2020 (Etat le 16 avril 2020)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 vu l’art. 24, al. 3, let. a, de la loi du 1er juillet 1966 sur les épizooties1,
@@ -129,8 +129,8 @@ Décision d’exécution (UE) 2020/47 de la Commission du 20 janvier
 2020 concernant des mesures de protection motivées par la détection
 de l’influenza aviaire hautement pathogène de sous-type H5N8 dans
 certains États membres, JO L 16 du 21.1.2020, p. 31; modifiée en
-dernier lieu par la décision d’exécution (UE) 2020/454, JO L 95
-du 30.3.2020, p. 8
+dernier lieu par la décision d’exécution (UE) 2020/504, JO L 109
+du 7.4.2020, p. 17
 
 Dans son annexe, la décision d’exécution (UE) 2020/47 énumère les zones de protection et les zones de surveillance comme suit:
 Partie A
@@ -154,8 +154,9 @@ Pologne
 
 7
 
-Nouvelle teneur selon le ch. I de l’O de l’OSAV du 1er avr. 2020, en vigueur depuis le
-3 avr. 2020 (RO 2020 1151).
+Nouvelle teneur selon le ch. I de l’O de l’OSAV du 1er avr. 2020 (RO 2020 1151). Mise à
+jour par le ch. I de l’O de l’OSAV du 14 avr. 2020, en vigueur depuis le 16 avr. 2020
+(RO 2020 1227).
 
 3
 
