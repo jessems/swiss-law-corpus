@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/141"
 title: "Verordnung 2 vom 13. März 2020 über Massnahmen zur Bekämpfung des Coronavirus (COVID-19) (COVID-19-Verordnung 2)"
 lang: "en"
-version: "2020-04-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/141/20200409/en/pdf-a/fedlex-data-admin-ch-eli-cc-2020-141-20200409-en-pdf-a.pdf"
+version: "2020-04-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/141/20200417/en/pdf-a/fedlex-data-admin-ch-eli-cc-2020-141-20200417-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Ordinance
 on Measures to Combat the
 Coronavirus (COVID-19)
 (COVID-19 Ordinance 2)
-of 13 March 2020 (Status as of 9 April 2020)
+of 13 March 2020 (Status as of 17 April 2020)
 
 The Swiss Federal Council,
 on the basis of Article 7 of the Epidemics Act of 28 September 20121,
@@ -109,21 +109,15 @@ Principle
 and in particular to guarantee the conditions required to provide the population with
 adequate care and a sufficient supply of therapeutic products, the following
 measures in particular must be taken.
-a.
-
-measures to restrict the entry of persons from high-risk countries and areas;
-
+a.11 measures to restrict the entry of persons from high-risk countries and areas
+and the import and export of goods;
 b.
 
 controls on exports of goods important to the provision of healthcare;
 
-c.11
-
-measures to guarantee the provision of essential medical goods.12
-
+c.12 measures to guarantee the provision of essential medical goods.13
 2 High-risk countries or areas are in particular countries or areas in which the authorities have taken exceptional measures to prevent and combat the COVID-19epidemic. A list of high-risk countries and areas is published in Annex 1 to this
 Ordinance. The Federal Department of Justice and Police (FDJP) shall compile and
-regularly update the list in consultation with the Federal Department of Home Affairs (FDHA) and the Federal Department of Foreign Affairs (FDFA).13
 
 7
 8
@@ -140,20 +134,22 @@ Inserted by No I of the O of 16 March 2020 (AS 2020 783). Amended by No I of the
 Inserted by No I of the O of 1 April 2020, in force since 2 April 2020 (AS 2020 1131).
 Amended by No I of the O of 1 April 2020, in force since 2 April 2020 (AS 2020 1131).
 Inserted by No I of the O of 1 April 2020, in force since 2 April 2020 (AS 2020 1131).
+Amended by No I of the O of 16 April 2020 (Restrictions on the Import and Export of
+Goods), in force since 17 April 2020 (AS 2020 1245).
 Inserted by No I of the O of 3 April 2020 (Provision of Essential Medical Goods), in
 force since 4 April 2020 (AS 2020 1155).
 Amended by No I of the O of 1 April 2020, in force since 2 April 2020 (AS 2020 1131).
-Amended by No I of the O of 18 March 2020, in force since 19 March 2020
-(AS 2020 841).
 
 COVID-19 Ordinance 2
+
+818.101.24
+
+regularly update the list in consultation with the Federal Department of Home Affairs (FDHA) and the Federal Department of Foreign Affairs (FDFA).14
 
 Section 2
 Art. 3
 
-818.101.24
-
-Restrictions on Border Crossings14
+Restrictions on Border Crossings15
 Border crossings and controls
 
 1 The competent border control authority shall refuse entry to Switzerland to persons
@@ -164,12 +160,15 @@ a.
 
 they are Swiss citizens;
 
-b.15 they have a travel document; and
+b.16
+
+they have a travel document; and
 1. a residence document, in particular a Swiss residence permit, a crossborder commuter permit, a visa issued by Switzerland for the purpose
 of attending professional consultations as a health sector specialist or
 for making an official visit of vital importance,
 2. the assurance of a residence permit;
-c. 16 they have rights under the Agreement on the Free Movement of Persons,
+
+c. 17 they have rights under the Agreement on the Free Movement of Persons,
 have a work-related reason for entering Switzerland and can provide a confirmation of notification (Meldebestätigung/ attestation d’annonce/ attestato
 di notifica);
 d.
@@ -177,27 +176,16 @@ d.
 they are transporting goods for commercial purposes and can provide a bill
 of lading for the goods;
 
-e.17 they are simply travelling in transit through Switzerland with the intention of
+e.18 they are simply travelling in transit through Switzerland with the intention of
 going directly to another country that they are permitted to enter;
 f.
 
 they are in an emergency situation;
 
-g.18
-
-they are a specialist in the healthcare sector and need to enter Switzerland
+g.19 they are a specialist in the healthcare sector and need to enter Switzerland
 for important professional reasons.
-
 1bis Entry with a cross-border commuter permit in accordance with paragraph 1 letter
-b number 1 is only permitted for work-related purposes.19
-2 The persons concerned must provide credible evidence that they meet at least one
-
-of the above-mentioned requirements. The border control authority concerned shall
-assess whether an emergency in terms of paragraph 1 letter f applies.
-
-3 Decisions taken by the competent authorities may be enforced immediately. Ap-
-
-peals against these decisions do not have suspensive effect. Article 65 of the Foreign
+b number 1 is only permitted for work-related purposes.20
 
 14
 15
@@ -205,7 +193,10 @@ peals against these decisions do not have suspensive effect. Article 65 of the F
 17
 18
 19
+20
 
+Amended by No I of the O of 18 March 2020, in force since 19 March 2020
+(AS 2020 841).
 Inserted by No I of the O of 1 April 2020, in force since 2 April 2020 (AS 2020 1131).
 Amended by No I of the O of 18 March 2020, in force since 19 March 2020
 (AS 2020 841).
@@ -224,17 +215,31 @@ in force since 2 April 2020 (AS 2020 1137).
 
 Disease Control
 
-Nationals and Integration Act of 16 December 200520 (FNIA) applies mutatis mutandis.
+2 The persons concerned must provide credible evidence that they meet at least one
+
+of the above-mentioned requirements. The State Secretariat for Migration shall issue
+the required directives.21
+3 Decisions taken by the competent authorities may be enforced immediately. Ap-
+
+peals against these decisions do not have suspensive effect. Article 65 of the Foreign
+Nationals and Integration Act of 16 December 200522 (FNIA) applies mutatis mutandis.
 4 The criminal provisions of Article 115 FNIA apply mutatis mutandis. In the event
 of any violation of the provision on entry, a ban on entry may also be imposed.
 5 Foreign nationals at Schengen internal and external borders at airports may like-
 
 wise be refused entry, unless at least one of the requirements in paragraph 1 is met.
 The FDJP in consultation with the FDHA and the FDFA shall decide on the highrisk countries or areas to which this measure applies. Paragraphs 2 and 4 apply
-mutatis mutandis in such a case.21
-Art. 422
+mutatis mutandis in such a case.23
+Art. 3a24
 
-Restrictions on cross-border passenger transport
+Ban on shopping tourism
+
+The import of goods over land border crossings from a neighbouring state that is a
+high-risk country is prohibited if the goods have been acquired in the course of a
+journey that has served the exclusive purpose of going shopping.
+Art. 425
+
+Provisions on cross-border passenger and goods transport26
 
 1 The FDJP in consultation with the FDHA, the Federal Department of the Envi-
 
@@ -250,21 +255,7 @@ to Switzerland from high-risk countries or areas.
 3 Restrictions on cross-border passenger transport are set out in Annex 2.
 4 The Federal Customs Administration (FCA) may independently order and enforce
 
-the closure to passenger transport of small subsidiary land border crossings provided
-and for as long as this is necessary because of the situation. It shall notify the FDJP,
-DETEC and the FDFA immediately of any closures that it orders. It shall indicate
-closed border crossings as such and publish the current list of open land border
-crossings on its website23.24
-5 It shall decide on the border crossings at which priority lanes (green lanes) will be
-
-provided for road traffic bringing important goods to maintain the national economic
-supply and for persons in priority professional groups, in particular persons working
-in the health sector. It shall lay down the conditions for using the green lanes for
-important goods in consultation with the Logistics Division at the Federal Office for
-National Economic Supply. It shall consult the cantons with regard to the use of
-green lanes by persons in priority professional groups. It shall publish the current list
-of green lanes and the conditions for their use on its website25.26
-20
+the closure to passenger and goods transport of small subsidiary land border crossings provided and for as long as this is necessary because of the situation. It shall
 21
 22
 23
@@ -274,23 +265,35 @@ of green lanes and the conditions for their use on its website25.26
 
 4
 
+Amended by No I of the O of 16 April 2020 (Restrictions on the Import and Export of
+Goods), in force since 17 April 2020 (AS 2020 1245).
 SR 142.20
 Amended by No I of the O of 18 March 2020, in force since 19 March 2020
 (AS 2020 841).
+Inserted by No I of the O of 16 April 2020 (Restrictions on the Import and Export of
+Goods), in force since 17 April 2020 (AS 2020 1245).
 Amended by No I of the O of 18 March 2020, in force since 19 March 2020
 (AS 2020 841).
-www.ezv.admin.ch > Geöffnete Grenzübergänge
-Inserted by No I of the O of 1 April 2020 (Channelling of Border Traffic), in force since
-2 April 2020 (AS 2020 1137).
-www.ezv.admin.ch > Green Lanes
-Inserted by No I of the O of 1 April 2020 (Channelling of Border Traffic), in force since
-2 April 2020 (AS 2020 1137).
+Amended by No I of the O of 16 April 2020 (Restrictions on the Import and Export of
+Goods), in force since 17 April 2020 (AS 2020 1245).
 
 COVID-19 Ordinance 2
 
-Art. 4a27
-
 818.101.24
+
+notify the FDJP, DETEC and the FDFA immediately of any closures that it orders. It
+shall indicate closed border crossings as such and publish the current list of open
+land border crossings on its website27.28
+5 It shall decide on the border crossings at which priority lanes (green lanes) will be
+
+provided for road traffic bringing important goods to maintain the national economic
+supply and for persons in priority professional groups, in particular persons working
+in the health sector. It shall lay down the conditions for using the green lanes for
+important goods in consultation with the Logistics Division at the Federal Office for
+National Economic Supply. It shall consult the cantons with regard to the use of
+green lanes by persons in priority professional groups. It shall publish the current list
+of green lanes and the conditions for their use on its website29.30
+Art. 4a31
 
 Granting of visas
 
@@ -301,31 +304,56 @@ Switzerland for important professional reasons.
 
 Section 3
 
-Export Controls for Protective Equipment28
+Export Controls for Protective Equipment32
 
-Art. 4b29
+Art. 4b33
 
 Export licence
 
-1 A licence from SECO is required for the export from Swiss customs territory of the
+1 A licence from the State Secretariat for Economic Affairs (SECO) is required for
 
-protective equipment and essential medical goods listed in Annex 3, if applicable in
-addition to the authorisation required under the law on therapeutic products and
-narcotics.30
+the export from Swiss customs territory of the protective equipment and essential
+medical goods listed in Annex 3, if applicable in addition to the authorisation required under the law on therapeutic products and narcotics.34
 2 Paragraph 1 does not apply to the export of protective equipment or of essential
 
-medical goods:31
+medical goods:35
 
 27
 28
+
 29
 30
 31
 32
+33
+34
+35
+
+www.ezv.admin.ch > Geöffnete Grenzübergänge
+Inserted by No I of the O of 1 April 2020 (Channelling of Border Traffic) (AS 2020
+1137). Amended by No I of the O of 16 April 2020 (Restrictions on the Import and Export of Goods), in force since 17 April 2020 (AS 2020 1245).
+www.ezv.admin.ch > Green Lanes
+Inserted by No I of the O of 1 April 2020 (Channelling of Border Traffic), in force since
+2 April 2020 (AS 2020 1137).
+Inserted by No I of the O of 18 March 2020, in force since 19 March 2020
+(AS 2020 841).
+Inserted by No I of the O of 1 April 2020, in force since 2 April 2020 (AS 2020 1131).
+Originally Art. 10d. Inserted by No I of the O of 25 March 2020, in force since 26 March
+2020 (AS 2020 1065).
+Amended by No I of the O of 3 April 2020 (Provision of Essential Medical Goods), in
+force since 4 April 2020 (AS 2020 1155).
+Amended by No I of the O of 3 April 2020 (Provision of Essential Medical Goods), in
+force since 4 April 2020 (AS 2020 1155).
+
+5
+
+818.101.24
+
+Disease Control
 
 a.
 
-provided reciprocity is guaranteed, to EU member states, the overseas countries and territories listed in Annex II of the Treaty of 13 December 200732
+provided reciprocity is guaranteed, to EU member states, the overseas countries and territories listed in Annex II of the Treaty of 13 December 200736
 on the Functioning of the European Union (Consolidated Version), Norway,
 Iceland, the United Kingdom, the Faroe Islands, Andorra, San Marino and
 the Vatican City;
@@ -353,45 +381,49 @@ European Border and Coast Guard Agency Frontex,
 3. Members of the Swiss armed forces deployed abroad,
 4. Swiss members of international police missions or civilian international
 peace-keeping missions.
-Inserted by No I of the O of 18 March 2020, in force since 19 March 2020
-(AS 2020 841).
-Inserted by No I of the O of 1 April 2020, in force since 2 April 2020 (AS 2020 1131).
-Originally Art. 10d. Inserted by No I of the O of 25 March 2020, in force since 26 March
-2020 (AS 2020 1065).
-Amended by No I of the O of 3 April 2020 (Provision of Essential Medical Goods), in
-force since 4 April 2020 (AS 2020 1155).
-Amended by No I of the O of 3 April 2020 (Provision of Essential Medical Goods), in
-force since 4 April 2020 (AS 2020 1155).
-OJ l. C 326 of 26.10.2012, p. 47.
 
-5
-
-818.101.24
-Art. 4c33
-
-Disease Control
+Art. 4c37
 
 Procedure and decision
 
 1 The application must be submitted via the ELIC electronic licensing system oper-
 
 ated by SECO.
-
 2 SECO shall decide within five working days of receipt of the duly completed
 
 application. If particularly complex clarifications are required, this deadline may be
 extended by a further five working days.
-
 3 SECO notifies the applicant of the decision in electronic form.
 4 A licence shall be granted provided there is sufficient protective equipment and
 
-essential medical goods under Annex 3 for healthcare facilities, other medical personnel, patients, civil protection and civil defence and for rescue and security authorities and organisations in Switzerland.34
-
+essential medical goods under Annex 3 for healthcare facilities, other medical personnel, patients, civil protection and civil defence and for rescue and security authorities and organisations in Switzerland.38
 5 Before making its decision, SECO shall consult the Federal Office for National
 
-Economic Supply, the FOPH, the Federal Office for Civil Protection and the Coordinated Medical Services (CMS). The competent bodies shall in particular declare
-the quantities of protective equipment or essential medical goods that have been
-reported in compliance with the duty to report under paragraphs 2–4.35
+Economic Supply, the Federal Office of Public Health (FOPH), the Federal Office
+for Civil Protection and the Coordinated Medical Services (CMS). The competent
+bodies shall in particular declare the quantities of protective equipment or essential
+medical goods that have been reported in compliance with the duty to report under
+paragraphs 2–4.39
+
+36
+37
+38
+39
+
+6
+
+OJ l. C 326 of 26.10.2012, p. 47.
+Originally Art. 10e. Inserted by No I of the O of 25 March 2020, in force since
+26 March 2020 (AS 2020 1065).
+Amended by No I of the O of 3 April 2020 (Provision of Essential Medical Goods), in
+force since 4 April 2020 (AS 2020 1155).
+Amended by No I of the O of 3 April 2020 (Provision of Essential Medical Goods), in
+force since 4 April 2020 (AS 2020 1155).
+
+COVID-19 Ordinance 2
+
+818.101.24
+
 6 SECO may consult foreign authorities, provide them with relevant information and
 
 take account of information they have provided when reaching its decision.
@@ -405,14 +437,14 @@ states or international organisations that have made a request to Switzerland;
 b.
 
 aid organisations abroad that are protected under the Geneva Convention on
-Refugees36;
+Refugees40;
 
 c.
 
 the Global Outbreak Alert and Response Network (GOARN) of the World
 Health Organization (WHO).
 
-Section 437
+Section 441
 
 Provision of Essential Medical Goods
 
@@ -423,29 +455,6 @@ Definition
 1 Medicinal products, medical devices and protective equipment (essential medical
 
 goods) that are important and urgently needed to prevent and combat the coronavirus (COVID-19) are the goods listed in Annex 4.
-
-33
-34
-35
-36
-37
-
-6
-
-Originally Art. 10e. Inserted by No I of the O of 25 March 2020, in force since
-26 March 2020 (AS 2020 1065).
-Amended by No I of the O of 3 April 2020 (Provision of Essential Medical Goods), in
-force since 4 April 2020 (AS 2020 1155).
-Amended by No I of the O of 3 April 2020 (Provision of Essential Medical Goods), in
-force since 4 April 2020 (AS 2020 1155).
-Convention of 28 July 1951 relating to the Status of Refugees (SR 0.142.30)
-Inserted by No I of the O of 3 April 2020 (Provision of Essential Medical Goods), in
-force since 4 April 2020 (AS 2020 1155).
-
-COVID-19 Ordinance 2
-
-818.101.24
-
 2 The FOPH is responsible for the list, shall update the same regularly in consulta-
 
 tion with the Armed Forces Pharmacy, the Spiez Laboratory and the Therapeutic
@@ -458,7 +467,6 @@ Duty to report
 1 The cantons are obliged to report regularly to the CMS on the current stocks of
 
 essential medical goods in their healthcare facilities, subject to paragraphs 2 and 3.
-
 2 The cantons, hospitals and manufacturers and distributors of medicinal products
 
 are obliged to report regularly to the Therapeutic Products Division of the Federal
@@ -478,13 +486,24 @@ Procurement of essential medical goods
 1 In order to support the provision of essential medical goods to the cantons and their
 
 healthcare facilities, charitable organisations (for example Swiss Red Cross) and
+40
+41
+
+Convention of 28 July 1951 relating to the Status of Refugees (SR 0.142.30)
+Inserted by No I of the O of 3 April 2020 (Provision of Essential Medical Goods), in
+force since 4 April 2020 (AS 2020 1155).
+
+7
+
+818.101.24
+
+Disease Control
+
 third parties (for example laboratories, pharmacies), essential medical goods may be
 procured if requirements cannot be covered through the normal procurement channels.
-
 2 The essential medical goods that are required shall be determined on the basis of
 
 the data transmitted in accordance with Article 4e.
-
 3 The following bodies are responsible for procuring essential medical goods under
 
 paragraph 1 on behalf of the FOPH:
@@ -508,15 +527,11 @@ Allocation of essential medical goods
 2 Allocation shall be made continuously based on the supply situation and the cur-
 
 rent number of cases in each canton.
+
 3 The CMS in consultation with the FOPH and the Therapeutic Products Division of
 
 the Federal Office for National Economic Supply may allocate essential medical
 goods to the cantons, to charitable organisations and to third parties.
-7
-
-818.101.24
-
-Disease Control
 
 4 The Spiez Laboratory in consultation with the FOPH is responsible for allocating
 
@@ -548,6 +563,13 @@ Confederation in the cases where it procures the goods.
 2 The cantons, charitable organisations and third parties shall notify the Confedera-
 
 tion as quickly as possible of the purchasing costs of the essential medical goods
+
+8
+
+COVID-19 Ordinance 2
+
+818.101.24
+
 supplied to them where the Confederation has assumed responsibility for their
 procurement in accordance with Article 4f paragraph 1.
 3 The Confederation shall bear the costs of delivering the procured essential medical
@@ -576,15 +598,9 @@ Manufacture
 1 If the provision of essential medical goods under Article 4f cannot otherwise be
 
 guaranteed, the Federal Council may require manufacturers to produce essential
-
-8
-
-COVID-19 Ordinance 2
-
-818.101.24
-
 medical goods, to prioritise the production of such goods or to increase production
 volumes.
+
 2 The Confederation may contribute to the cost of production under paragraph 1
 
 where manufacturers suffer financial disadvantages as a result of the changeover in
@@ -601,13 +617,20 @@ be placed on the market without authorisation pending Swissmedic’s decision on
 authorisation. When examining applications for authorisation, Swissmedic may
 permit a relaxation of the relevant requirements for such medicinal products under
 the law on therapeutic products on the basis of a risk-benefit analysis.
-
 2 Amendments to the authorisation for a medicinal product authorised in Switzerland
 
 containing an active substance under Annex 4 number 1 that is used to prevent and
 treat the coronavirus in Switzerland may be made immediately after filing a corresponding amendment application. Swissmedic may permit a relaxation of the relevant requirements for such amendments under the law on therapeutic products on
 the basis of a risk-benefit analysis.
+
 3 The FOPH shall regularly update the list in Annex 5 after consulting Swissmedic.
+
+9
+
+818.101.24
+
+Disease Control
+
 4 Swissmedic may on the basis of a risk-benefit analysis permit changes to the manu-
 
 facturing process approved within the framework of the authorisation of medicinal
@@ -624,7 +647,6 @@ Exceptions to the provisions on the import of medicinal products
 import non-authorised medicinal products with active substances under Annex 5 for
 the treatment of COVID-19 patients. A company with a wholesale or import licence
 may be instructed to import such medicinal products.
-
 2 Notice of the import must be given to Swissmedic within 10 days of the arrival of
 
 goods.
@@ -634,31 +656,25 @@ the temporary placing on the market of a medicinal product as a short-term solut
 for the temporary non-availability of an identical medicinal product authorised in
 Switzerland, provided no essentially identical medicinal product is authorised and
 available in Switzerland.
-
-9
-
-818.101.24
 Art. 4n
-
-Disease Control
 
 Exceptions for medical devices
 
 1 In response to an application, Swissmedic may authorise the placing on the market
 
 and use of medical devices that have not undergone a conformity assessment procedure in accordance with Article 10 the Medical Devices Ordinance of 17 October
-200138 (MedDO), provided their use for preventing and combating the coronavirus
+200142 (MedDO), provided their use for preventing and combating the coronavirus
 in Switzerland is in the interests of public health or patient safety or health and
 provided, taking account of their intended purpose, their fulfilment of the essential
 requirements and their effectiveness and performance are adequately proven.
 2 When assessing the risks under paragraph 1, Swissmedic shall in particular take
 
 account of the procurement needs identified by the FOPH for preventing and combating the coronavirus in Switzerland.
+
 3 Authorisation shall be granted to the Swiss distributor or the applicant institution
 
 or healthcare facility. It may be made subject to a time limit and other conditions
 and requirements.
-
 4 The obligations in relation to product surveillance under the MedDO, in particular
 
 to collecting reports of incidents, continue to apply.
@@ -669,7 +685,17 @@ Exceptions for personal protective equipment
 1 In the case of protective equipment in accordance with Annex 4 number 3 that is
 
 manufactured and placed on the market in Switzerland or imported into Switzerland
-and placed on the market here, a derogation may made from the rules and procedures for the conformity assessment under Article 3 paragraph 2 of the PPE Ordinance of 25 October 201739 (PPEO) if the use of the equipment for preventing and
+and placed on the market here, a derogation may made from the rules and proce42
+
+10
+
+SR 812.213
+
+COVID-19 Ordinance 2
+
+818.101.24
+
+dures for the conformity assessment under Article 3 paragraph 2 of the PPE Ordinance of 25 October 201743 (PPEO) if the use of the equipment for preventing and
 combating the coronavirus in Switzerland is in the interests the public health or
 patient safety or health.
 2 Derogations under paragraph 1 are permitted provided an appropriate level of
@@ -690,26 +716,12 @@ another, non-European standard or another technical solution.
 
 3 The inspection bodies that are responsible for PPE under Annex 4 number 3 in
 
-accordance with Article 3 the EAER Ordinance of 18 June 201040 on Conducting
+accordance with Article 3 the EAER Ordinance of 18 June 201044 on Conducting
 Market Surveillance pursuant to Section 5 of the Ordinance on Product Safety shall
 examine and approve specific technical solutions in accordance with paragraph 2.
 
-38
-39
-40
-
-10
-
-SR 812.213
-SR 930.115
-SR 930.111.5
-
-COVID-19 Ordinance 2
-
-818.101.24
-
 Chapter 3
-Measures that apply to the Population, Organisations and Institutions41
+Measures that apply to the Population, Organisations and Institutions45
 Art. 5
 
 Schools, higher education institutions and other education and
@@ -724,15 +736,38 @@ protection measures are taken.
 3 The cantons shall ensure that the required childcare services are provided for
 
 children who cannot be cared for privately. Persons at high risk may not be involved
-in providing such services.42
+in providing such services.46
 4 Children’s nurseries may only be closed if the competent authorities provide alter-
 
-native suitable childcare services.43
-Art. 644
+native suitable childcare services.47
+Art. 648
 
 Events and businesses
 
 1 Public or private events, including sports events and club activities are prohibited.
+43
+44
+45
+46
+47
+48
+
+SR 930.115
+SR 930.111.5
+Amended by No I of the O of 1 April 2020, in force since 2 April 2020 (AS 2020 1131).
+Amended by No I of the O of 16 March 2020, in force since 17 March 2020
+(AS 2020 783).
+Inserted by No I of the O of 16 March 2020, in force since 17 March 2020
+(AS 2020 783).
+Amended by No I of the O of 16 March 2020, in force since 17 March 2020
+(AS 2020 783).
+
+11
+
+818.101.24
+
+Disease Control
+
 2 Publicly accessible establishments shall be closed to the public; the foregoing
 
 applies in particular to:
@@ -760,34 +795,13 @@ e.
 businesses offering personal services involving physical contact such as
 hairdressers, massage parlours, tattoo studios and cosmetics studios;
 
-f.45 campsites.
+f.49 campsites.
 3 Paragraph 2 does not apply to the following establishments and events:
 
 a.
 
-41
-42
-43
-44
-45
-
 food stores and other shops (for example newsagents, petrol station shops),
 provided they offer foodstuffs and/or everyday household articles;
-
-Amended by No I of the O of 1 April 2020, in force since 2 April 2020 (AS 2020 1131).
-Amended by No I of the O of 16 March 2020, in force since 17 March 2020
-(AS 2020 783).
-Inserted by No I of the O of 16 March 2020, in force since 17 March 2020
-(AS 2020 783).
-Amended by No I of the O of 16 March 2020, in force since 17 March 2020
-(AS 2020 783).
-Inserted by No I of the O of 1 April 2020, in force since 2 April 2020 (AS 2020 1131).
-
-11
-
-818.101.24
-
-Disease Control
 
 b.
 
@@ -837,13 +851,26 @@ funerals of close family members;
 m. healthcare facilities, such as hospitals, clinics and medical practices, as well
 as practices and facilities operated by healthcare specialists under federal
 and cantonal law;
-n.46 hotels and accommodation establishments, and pitches for caravans and motor homes that are intended for long-term rental or for the travelling community.
+n.50 hotels and accommodation establishments, and pitches for caravans and motor homes that are intended for long-term rental or for the travelling community.
 4 The establishments and events in paragraph 3 must comply with the recommenda-
 
-tions issued by the Federal Office of Public Health (FOPH) relating to hygiene and
-social distancing. The number of persons present must be limited accordingly, and
-gatherings of people must be prevented.
-Art. 6a47
+tions issued by the FOPH relating to hygiene and social distancing. The number of
+
+49
+50
+
+12
+
+Inserted by No I of the O of 1 April 2020, in force since 2 April 2020 (AS 2020 1131).
+Amended by No I of the O of 1 April 2020, in force since 2 April 2020 (AS 2020 1131).
+
+COVID-19 Ordinance 2
+
+818.101.24
+
+persons present must be limited accordingly, and gatherings of people must be
+prevented.
+Art. 6a51
 
 Company meetings
 
@@ -862,21 +889,7 @@ through an independent proxy appointed by the organiser.
 
 Notification of the order must be given in writing or published online no later than
 four days before the event.
-
-46
-47
-
-12
-
-Amended by No I of the O of 1 April 2020, in force since 2 April 2020 (AS 2020 1131).
-Inserted by No I of the O of 16 March 2020, in force since 17 March 2020
-(AS 2020 783).
-
-COVID-19 Ordinance 2
-
-Art. 748
-
-818.101.24
+Art. 752
 
 Exceptions
 
@@ -895,50 +908,31 @@ measures:
 2. measures to protect persons at high risk,
 3. measures to inform the persons present about general protection
 measures such as hand hygiene, social distancing and hygiene for persons with coughs and colds,
-4.49 adapting the layout of rooms in order to comply with the recommendations of the FOPH relating to hygiene and social distancing.
+4.53 adapting the layout of rooms in order to comply with the recommendations of the FOPH relating to hygiene and social distancing.
 
-Art. 7a50
+Art. 7a54
 
 Providing the population with food
 
 1 Postal service providers as defined in Article 1 letter a of the Postal Service Ordi-
 
-nance of 29 August 201251 are permitted to deliver to the population on each day of
-the week and in all parts of the country foodstuffs and articles for daily needs that
-have been ordered online.
-2 Special authorisation from the State Secretariat for Economic Affairs (SECO) for
-
-working on Sundays and an exemption from the prohibition of Sunday driving for
-related deliveries are not required, provided the postal service provider is registered
-with the Federal Postal Services Commission.
-
-3 Pursuant to Article 3 paragraph 3 of the Road Traffic Act of 19 December52, postal
-
-service providers making deliveries in terms of paragraph 1 are also exempted from
-the requirement to comply with driving prohibitions and other traffic restrictions, in
-particular in town centres and pedestrian zones.
-Art. 7b53
-
-Universal provision of services by SwissPost
-
-The Federal Department of the Environment, Transport, Energy and Communications (DETEC) may in response to a justified request from Swiss Post authorise the
-temporary restriction or temporary selective suspension of local, regional or supraregional services that form part of universal postal services and universal payment
-48
-49
-50
+nance of 29 August 201255 are permitted to deliver to the population on each day of
+the week and in all parts of the country foodstuffs and everyday household articles
+that have been ordered online.
 51
 52
 53
+54
+55
 
+Inserted by No I of the O of 16 March 2020, in force since 17 March 2020
+(AS 2020 783).
 Amended by No I of the O of 16 March 2020, in force since 17 March 2020
 (AS 2020 783).
 Amended by No I of the O of 1 April 2020, in force since 2 April 2020 (AS 2020 1131).
 Inserted by No I of the O of 20 March 2020, in force since 21 March 2020
 (AS 2020 863).
 SR 783.01
-SR 741.01
-Inserted by No I of the O of 20 March 2020, in force since 21 March 2020
-(AS 2020 863).
 
 13
 
@@ -946,22 +940,40 @@ Inserted by No I of the O of 20 March 2020, in force since 21 March 2020
 
 Disease Control
 
+2 Special authorisation from SECO for working on Sundays and an exemption from
+
+the prohibition of Sunday driving for related deliveries are not required, provided the
+postal service provider is registered with the Federal Postal Services Commission.
+3 Pursuant to Article 3 paragraph 3 of the Road Traffic Act of 19 December56, postal
+
+service providers making deliveries in terms of paragraph 1 are also exempted from
+the requirement to comply with driving prohibitions and other traffic restrictions, in
+particular in town centres and pedestrian zones.
+Art. 7b57
+
+Universal provision of services by SwissPost
+
+The Federal Department of the Environment, Transport, Energy and Communications (DETEC) may in response to a justified request from Swiss Post authorise the
+temporary restriction or temporary selective suspension of local, regional or supraregional services that form part of universal postal services and universal payment
 transaction services in accordance with the Postal Services Act of 17 December
-201054 (PostSA). Goods transport and payment transactions in accordance with the
+201058 (PostSA). Goods transport and payment transactions in accordance with the
 PostSA must be maintained if at all possible.
-Art. 7c55
+Art. 7c59
 
 Ban on gatherings of people in public areas
 
 1 Gatherings of more than five persons in public areas, in particular in public places,
 
 on footpaths or in parks are prohibited.
+
 2 In the case of gatherings of up to five persons, each person must keep a distance of
 
-at least two metres from the others.56
-3 The police and enforcement bodies authorised by the cantons shall ensure compliance with the requirements that apply in public areas.
+at least two metres from the others.60
 
-Art. 7d57
+3 The police and enforcement bodies authorised by the cantons shall ensure compli-
+
+ance with the requirements that apply in public areas.
+Art. 7d61
 
 Preventive measures on construction sites and in industry
 
@@ -970,15 +982,41 @@ Preventive measures on construction sites and in industry
 are required to comply with the recommendations issued by the FOPH relating to
 hygiene and social distancing. In particular, the number of persons present on construction sites or in other workplaces must be limited accordingly, the organisation
 of construction sites and other workplaces must be adapted and the use in particular
-of break rooms and canteens must be suitably restricted.58
+of break rooms and canteens must be suitably restricted.62
+
+56
+57
+58
+59
+60
+61
+62
+
+14
+
+SR 741.01
+Inserted by No I of the O of 20 March 2020, in force since 21 March 2020
+(AS 2020 863).
+SR 783.0
+Inserted by No I of the O of 20 March 2020, in force since 21 March 2020
+(AS 2020 863).
+Amended by No I of the O of 1 April 2020, in force since 2 April 2020 (AS 2020 1131).
+Inserted by No I of the O of 20 March 2020, in force since 21 March 2020
+(AS 2020 863).
+Amended by No I of the O of 1 April 2020, in force since 2 April 2020 (AS 2020 1131).
+
+COVID-19 Ordinance 2
+
+818.101.24
+
 2 Pursuant to the health protection provisions in Article 6 of the Employment Act of
 
-13 March 196459, the executive authorities under the Employment Act and the
-Federal Act of 20 March 198160 on Accident Insurance are responsible for enforcing
+13 March 196463, the executive authorities under the Employment Act and the
+Federal Act of 20 March 198164 on Accident Insurance are responsible for enforcing
 paragraph 1.
 3 The competent cantonal authorities may close individual businesses or construction
 sites in the event of any failure to comply with the obligations under paragraph 1.
-Art. 7e61
+Art. 7e65
 
 Exceptions for cantons in special risk situations
 
@@ -987,34 +1025,6 @@ Exceptions for cantons in special risk situations
 the population in any canton, the Federal Council may in response to a justified
 request authorise the canton concerned to restrict or suspend the activities of certain
 sectors of the economy for a limited time and in specific regions.
-
-54
-55
-56
-57
-58
-59
-60
-61
-
-14
-
-SR 783.0
-Inserted by No I of the O of 20 March 2020, in force since 21 March 2020
-(AS 2020 863).
-Amended by No I of the O of 1 April 2020, in force since 2 April 2020 (AS 2020 1131).
-Inserted by No I of the O of 20 March 2020, in force since 21 March 2020
-(AS 2020 863).
-Amended by No I of the O of 1 April 2020, in force since 2 April 2020 (AS 2020 1131).
-SR 822.11
-SR 832.20
-Inserted by No I of the O of 27 March 2020, paras 1–3 in force since 21 March 2020,
-paras 4 and 5 in force since 28 March 2020 (AS 2020 1101).
-
-COVID-19 Ordinance 2
-
-818.101.24
-
 2 The Federal Council may authorise requests under paragraph 1 in their entirety or
 
 in part, provided the following requirements are met:
@@ -1031,7 +1041,7 @@ c.
 The social partners, once consulted, agree to the measures provided for in
 paragraph 1.
 
-d.62 The provision of the population with goods to meet daily needs and with essential services, and the provision of healthcare facilities and their suppliers
+d.66 The provision of the population with goods to meet daily needs and with essential services, and the provision of healthcare facilities and their suppliers
 remains guaranteed.
 e.
 
@@ -1042,61 +1052,64 @@ The ability of the relevant sectors of the economy to function is compromised by
 the canton shall not be entitled to compensation for short-time work from the Confederation.
 4 The Federal Council may exempt specific economic sectors or establishments that
 play an important role in the provision of goods to meet daily needs and of essential
-services from the restriction or suspension of their activities.63
+services from the restriction or suspension of their activities.67
 5 Establishments that credibly demonstrate to cantonal workplace health and safety
 
 inspectorate that they are implementing the preventive measures under Article 7d
 paragraph 1 may continue to operate.
+
+63
+64
+65
+66
+67
+
+SR 822.11
+SR 832.20
+Inserted by No I of the O of 27 March 2020, paras 1–3 in force since 21 March 2020,
+paras 4 and 5 in force since 28 March 2020 (AS 2020 1101).
+Amended by No I of the O of 1 April 2020, in force since 2 April 2020 (AS 2020 1131).
+Amended by No I of the O of 1 April 2020, in force since 2 April 2020 (AS 2020 1131).
+
+15
+
+818.101.24
 Art. 8
+
+Disease Control
 
 Controls by law enforcement agencies and obligations to cooperate
 
 1 The competent cantonal authorities may carry out controls of establishments and
 
 venues at any time without prior notice.
+
 2 Establishment
 
 managers, organisers and employers must grant the competent
-cantonal authorities access to the premises and venues.64
+cantonal authorities access to the premises and venues.68
 
 3 Orders issued by the competent cantonal authorities when carrying out on-site
 
 controls must be implemented immediately.
-Art. 965
-
-62
-63
-64
-65
-
-Amended by No I of the O of 1 April 2020, in force since 2 April 2020 (AS 2020 1131).
-Amended by No I of the O of 1 April 2020, in force since 2 April 2020 (AS 2020 1131).
-Amended by No I of the O of 1 April 2020, in force since 2 April 2020 (AS 2020 1131).
-Repealed by No I of the O of 1 April 2020, with effect from 2 April 2020
-(AS 2020 1131).
-
-15
-
-818.101.24
-
-Disease Control
+Art. 969
 
 Chapter 4
 
-Healthcare Provision66
+Healthcare Provision70
 
 Art. 10
 
-Duty to report67
+Duty to report71
 
 The cantons are required to report the following information regularly to the CMS:
 a.
 
 the total number and occupancy of hospital beds;
 
-b.68 the total number and occupancy of hospital beds that are available for treating cases of COVID-19 and the number of patients currently being treated
+b.72 the total number and occupancy of hospital beds that are available for treating cases of COVID-19 and the number of patients currently being treated
 for COVID-19;
-c.69 the total number and occupancy of hospital beds in intensive care and the
+c.73 the total number and occupancy of hospital beds in intensive care and the
 number of patients with COVID-19 currently being treated and ventilated in
 intensive care;
 d.
@@ -1104,7 +1117,18 @@ d.
 the total number and availability of devices for extracorporeal membrane
 oxygenation (ECMO);
 
-e.70 ...
+e.74 ...
+
+68
+69
+70
+71
+72
+73
+74
+
+16
+
 f.
 
 details on the availability of medical and nursing staff in hospitals;
@@ -1114,37 +1138,9 @@ g.
 maximum capacity, i.e. the total number of all patients and the total number
 of COVID-19 patients that can be treated by their hospitals given the numbers of beds and staff available.
 
-Art. 10a71
-
-Obligations of healthcare facilities
-
-1 The cantons may require private hospitals and clinics to make their capacities
-
-available for the admission of patients.
-2 Healthcare facilities under Article 6 paragraph 3 letter m, in particular hospitals
-
-and clinics, medical practices and dental practices are prohibited from carrying out
-non-urgent medical examinations, treatment and therapies (medical procedures).72
-3 Non-urgent medical procedures are, in particular, procedures that:
-
-66
-67
-68
-69
-70
-71
-72
-
-16
-
-a.
-
-may be carried out at a later time, unless the person concerned may be expected to suffer disadvantages that go beyond minor physical and psychological complaints; or
-
-b.
-
-serve predominantly or solely aesthetic purposes, or bring increased performance or well-being.73
-
+Amended by No I of the O of 1 April 2020, in force since 2 April 2020 (AS 2020 1131).
+Repealed by No I of the O of 1 April 2020, with effect from 2 April 2020
+(AS 2020 1131).
 Amended by No I of the O of 1 April 2020, in force since 2 April 2020 (AS 2020 1131).
 Inserted by No I of the O of 16 March 2020, in force since 17 March 2020
 (AS 2020 783).
@@ -1152,61 +1148,58 @@ Amended by No I of the O of 1 April 2020, in force since 2 April 2020 (AS 2020 1
 Amended by No I of the O of 1 April 2020, in force since 2 April 2020 (AS 2020 1131).
 Repealed by No I of the O of 3 April 2020 (Provision of Essential Medical Goods), with
 effect from 4 April 2020 (AS 2020 1155).
-Inserted by No I of the O of 16 March 2020, in force since 17 March 2020
-(AS 2020 783).
-Amended by No I of the O of 20 March 2020, in force since 21 March 2020
-(AS 2020 863).
 
 COVID-19 Ordinance 2
 
+Art. 10a75
+
 818.101.24
+
+Obligations of healthcare facilities
+
+1 The cantons may require private hospitals and clinics to make their capacities
+
+available for the admission of patients.
+
+2 Healthcare facilities under Article 6 paragraph 3 letter m, in particular hospitals
+
+and clinics, medical practices and dental practices are prohibited from carrying out
+non-urgent medical examinations, treatment and therapies (medical procedures).76
+
+3 Non-urgent medical procedures are, in particular, procedures that:
+
+a.
+
+may be carried out at a later time, unless the person concerned may be expected to suffer disadvantages that go beyond minor physical and psychological complaints; or
+
+b.
+
+serve predominantly or solely aesthetic purposes, or bring increased performance or well-being.77
 
 4 Healthcare facilities may carry out statutory medical procedures that are required
 for reasons of workplace safety on persons who work or may be required to work in
 particular in the provision of healthcare, in civil protection and civil defence, or for
 authorities and organisations that provide emergency services or that are responsible
-for public safety, security and order.74
+for public safety, security and order.78
 5 In hospital departments that experience a substantial increase in work as a result of
 
 COVID-19, the application of the provisions of the Employment Act of 13 March
-196475 relating to working hours and rest periods shall be suspended for as long as
+196479 relating to working hours and rest periods shall be suspended for as long as
 the exceptional situation requires. Time off in compensation or financial compensation shall however continue to be granted. Employers however remain responsible
 for protecting the health of their employees and must in particular ensure that they
-are given sufficient rest periods.76
+are given sufficient rest periods.80
 
-Chapter 577 Persons at High Risk78
-Art. 10b
-
-Principle
-
-1 Persons at high risk should remain at home and avoid gatherings of people.
-2 Persons at high risk are persons aged 65 and over and persons suffering from any
-
-of the following diseases in particular: high blood pressure, diabetes, cardio-vascular
-diseases, chronic respiratory diseases, diseases and treatments that weaken the
-immune system, cancer.
-Art. 10c79
-
-Employers’ obligations
-
-1 Employers shall make it possible for employees who are at high risk to carry out
-
-their work from home. They shall take the required organisational and technical
-measures to achieve this.
-
-2 If work activities can only be carried out at the customary place of work because of
-the nature of the activity or the absence of feasible measures, employers are obliged
-to take appropriate organisational and technical measures to ensure compliance with
-the federal recommendations on hygiene and social distancing.
-
-73
-74
 75
 76
 77
 78
 79
+80
 
+Inserted by No I of the O of 16 March 2020, in force since 17 March 2020
+(AS 2020 783).
+Amended by No I of the O of 20 March 2020, in force since 21 March 2020
+(AS 2020 863).
 Inserted by No I of the O of 20 March 2020, in force since 21 March 2020
 (AS 2020 863).
 Inserted by No I of the O of 20 March 2020, in force since 21 March 2020
@@ -1214,11 +1207,6 @@ Inserted by No I of the O of 20 March 2020, in force since 21 March 2020
 SR 822.11
 Inserted by No I of the O of 20 March 2020 (AS 2020 867). Amended by No I of the O of
 27 March 2020, in force since 28 March 2020 (AS 2020 1101).
-Inserted by No I of the O of 16 March 2020, in force since 17 March 2020
-(AS 2020 783).
-Amended by No I of the O of 1 April 2020, in force since 2 April 2020 (AS 2020 1131).
-Amended by No I of the O of 20 March 2020, in force since 21 March 2020
-(AS 2020 863).
 
 17
 
@@ -1226,18 +1214,109 @@ Amended by No I of the O of 20 March 2020, in force since 21 March 2020
 
 Disease Control
 
-3 If it is not possible for employees at high risk to carry out their work within the
+Chapter 581 Persons at High Risk82
+Art. 10b
 
-framework of paragraphs 1 and 2, their employer shall grant them leave and continue to pay their salaries.80
-4 Employees shall give notice that they are at high risk by making a personal decla-
+Principle
+
+1 Persons at high risk should remain at home and avoid gatherings of people. If they
+
+leave home, they shall take special precautions to be able to comply with the FOPH
+recommendations on hygiene and social distancing.83
+
+2 Persons at high risk are persons aged 65 and over and persons suffering from any
+
+of the following diseases in particular: high blood pressure, diabetes, cardio-vascular
+diseases, chronic respiratory diseases, diseases and treatments that weaken the
+immune system, cancer.
+3 The categories mentioned in paragraph 2 shall be specified according to medical
+
+criteria in Annex 6. This list is not exhaustive; the clinical assessment of the risk in
+individual cases is reserved.84
+
+4 The FOPH shall regularly update Annex 6.85
+
+Art. 10c86
+
+Employers’ obligations related to protecting the health of employees
+at high risk
+
+1 Employers shall make it possible for employees who are at high risk to carry out
+
+their work from home. They shall take the required organisational and technical
+measures to achieve this.
+2 If it is not possible for an employee to carry out normal working duties from home,
+
+the employer shall in derogation from the contract of employment assign the employee concerned equivalent alternative work that can be carried out from home for
+the same pay. The employer shall take the organisational and technical measures
+required to do this.
+3 If for operational reasons the presence of employees at high risk in the normal
+
+workplace is essential, the employees may carry out their normal working duties in
+their normal workplace provided the following requirements are met:
+a.
+
+81
+82
+83
+84
+85
+86
+
+18
+
+The workplace is organised so as to prevent any close contact with other
+persons, in particular by providing the employee concerned with his or her
+own room or a clearly separate working area that allows the employee to
+maintain a minimum distance of two metres from others.
+
+Inserted by No I of the O of 16 March 2020, in force since 17 March 2020
+(AS 2020 783).
+Amended by No I of the O of 1 April 2020, in force since 2 April 2020 (AS 2020 1131).
+Amended by No I of the O of 16 April 2020 (Transition Phase 1; Employees at High
+Risk; Employers’ Obligations), in force since 17 April 2020 (AS 2020 1249).
+Inserted by No I of the O of 16 April 2020 (Transition Phase 1; Employees at High Risk;
+Employers’ Obligations), in force since 17 April 2020 (AS 2020 1249).
+Inserted by No I of the O of 16 April 2020 (Transition Phase 1; Employees at High Risk;
+Employers’ Obligations), in force since 17 April 2020 (AS 2020 1249).
+Amended by No I of the O of 16 April 2020 (Transition Phase 1; Employees at High
+Risk; Employers’ Obligations), in force since 17 April 2020 (AS 2020 1249).
+
+COVID-19 Ordinance 2
+
+b.
+
+818.101.24
+
+In cases where close contact cannot be avoided at all times, appropriate protective measures shall be taken in accordance with the STOP principle (substitution, technical measures, organisational measures, personal protective
+equipment).
+
+4 If it is not possible for the employees concerned to work in accordance with para-
+
+graphs 1–3, the employer shall in derogation from the contract of employment
+assign them equivalent alternative work in their normal workplace for the same pay
+in conditions which meet the requirements of paragraph 3 letters a and b.
+
+5 Before the employer takes any measures, he or she shall consult the employees
+
+concerned.
+6 The employee concerned may decline to carry out work assigned to him or her if
+
+the employer fails to meet the requirements of paragraphs 1–4 or if the employee
+regards his or her personal risk of infection with the coronavirus for specific reasons
+as being too high despite the employer taking measures in accordance with paragraphs 3 and 4. The employer may request a medical certificate.
+7 If it is not possible for the employee concerned to work in accordance with para-
+
+graphs 1–4, or if the employee declines the work assigned in terms of paragraph 6,
+the employer shall furlough the employee while continuing to pay his or her salary.
+8 Employees shall give notice that they are at high risk by making a personal decla-
 
 ration. The employer may request a medical certificate.
-Art. 10d and 10e81
+Art. 10d and 10e87
 
-Chapter 682 Criminal Provisions83
+Chapter 688 Criminal Provisions89
 Art. 10f
-1 Unless a more serious offence under the Criminal Code84 has been committed, any
-
+1 Unless a more serious offence under the Criminal Code90 has been committed, any
 person who wilfully fails to comply with any measures under Article 6 is liable to a
 custodial sentence not exceeding three years or to a monetary penalty.
 2 A fine shall be imposed on any person who:
@@ -1246,40 +1325,15 @@ a.
 
 violates the ban on gatherings of people in public areas under Article 7c;
 
-b.85
-
-exports protective equipment or essential medical goods for which a licence
+b.91 exports protective equipment or essential medical goods for which a licence
 is required under Article 4b paragraph 1 without holding such a licence;
 
-c.86 violates restrictions on cross-border passenger transport at border crossings
-in accordance with Article 4 paragraph 4.87
-3 The following offences carry a fixed penalty fine of 100 francs pursuant to the
-
-procedure under the Fixed Penalties Act of 18 March 201688.
-
-80
-81
-82
-83
-84
-85
-86
 87
 88
 89
+90
+91
 
-18
-
-a.
-
-violations of the ban on gatherings of people in public areas under Article
-7c;
-
-b.
-
-violations of restrictions on cross-border passenger transport at border crossings in accordance with Article 4 paragraph 4.89
-
-Amended by No I of the O of 1 April 2020, in force since 2 April 2020 (AS 2020 1131).
 Repealed by No I of the O of 1 April 2020, with effect from 2 April 2020
 (AS 2020 1131).
 Inserted by No I of the O of 16 March 2020, in force since 17 March 2020
@@ -1288,31 +1342,44 @@ Amended by No I of the O of 1 April 2020, in force since 2 April 2020 (AS 2020 1
 SR 311.0
 Amended by No I of the O of 3 April 2020 (Provision of Essential Medical Goods), in
 force since 4 April 2020 (AS 2020 1155).
-Inserted by No I of the O of 1 April 2020 (Channelling of Border Traffic), in force since
-2 April 2020 (AS 2020 1137).
-Inserted by No I of the O of 20 March 2020 (AS 2020 863). Amended by No I of the O of
-25 March 2020, in force since 26 March 2020 (AS 2020 1065).
-SR 314.1
-Inserted by No I of the O of 20 March 2020 (AS 2020 863). Amended by No I of the O of
-1 April 2020 (Channelling of Border Traffic), in force since 2 April 2020 (AS 2020
-1137).
 
-COVID-19 Ordinance 2
+19
 
 818.101.24
 
-4 The FCA is authorised within the scope of its controlling powers to impose fixed
-penalty fines for violations of Article 4 paragraph 4. If the fine is not paid immediately paid, it shall refer the matter to the competent prosecution- authority.90
+Disease Control
+
+c.92 violates restrictions on cross-border passenger and goods transport at border
+crossings in accordance with Article 4 paragraph 4;
+d.93 violates the ban on shopping tourism in Article 3a.94
+3 The following offences carry a fixed penalty fine of 100 francs pursuant to the
+
+procedure under the Fixed Penalties Act of 18 March 201695.
+a.
+
+violations of the ban on gatherings of people in public areas under Article
+7c;
+
+b.96 violations of restrictions on cross-border passenger and goods transport at
+border crossings in accordance with Article 4 paragraph 4.97
+4 Violations of the ban on shopping tourism in Article 3a carry a fixed penalty fine
+
+of 100 francs pursuant to the procedure under the Fixed Penalties Act.98
+
+5 The FCA is authorised within the scope of its controlling powers to impose fixed
+
+penalty fines for violations of Articles 3a and 4 paragraph 4. If the fine is not paid
+immediately paid, it shall refer the matter to the competent prosecution- authority.99
 
 Chapter 7
 
-Final Provisions91
+Final Provisions100
 
 Art. 11
 
 Repeal of another enactment
 
-The Ordinance of 28 February 202092 on Measures to Combat the Coronavirus
+The Ordinance of 28 February 2020101 on Measures to Combat the Coronavirus
 (COVID-19) is repealed.
 Art. 12
 
@@ -1321,47 +1388,72 @@ Commencement and duration
 1 Subject to paragraph 2, this Ordinance comes into force on 13 March 2020 at
 
 15.30.
+
 2 Article 5 comes into force on 16 March 2020 at 06.00.
+92
+
+Inserted by No I of the O of 1 April 2020 (Channelling of Border Traffic) (AS 2020
+1137). Amended by No I of the O of 16 April 2020 (Restrictions on the Import and Export of Goods), in force since 17 April 2020 (AS 2020 1245).
+93
+Inserted by No I of the O of 16 April 2020 (Restrictions on the Import and Export of
+Goods), in force since 17 April 2020 (AS 2020 1245).
+94
+Inserted by No I of the O of 20 March 2020 (AS 2020 863). Amended by Amended by
+No I of the O of 25 March 2020, in force since 26 March 2020 (AS 2020 1065).
+95
+SR 314.1
+96
+Amended by No I of the O of 16 April 2020 (Restrictions on the Import and Export of
+Goods), in force since 17 April 2020 (AS 2020 1245).
+97
+Inserted by No I of the O of 20 March 2020 (AS 2020 863). Amended by No I of the O of
+1 April 2020 (Channelling of Border Traffic), in force since 2 April 2020 (AS 2020
+1137).
+98
+Inserted by No I of the O of 1 April 2020 (Channelling of Border Traffic)
+(AS 2020 1137). Amended by No I of the O of 16 April 2020 (Restrictions on the Import
+and Export of Goods), in force since 17 April 2020 (AS 2020 1245).
+99
+Inserted by No I of the O of 16 April 2020 (Restrictions on the Import and Export of
+Goods), in force since 17 April 2020 (AS 2020 1245).
+100 Amended by No I of the O of 1 April 2020, in force since 2 April 2020 (AS 2020 1131).
+101 [AS 2020 573]
+
+20
+
+COVID-19 Ordinance 2
+
+818.101.24
+
 3 Subject the following paragraphs, this Ordinance applies for a maximum of 6
 
-months from its commencement in accordance with paragraph 1.93
-
-4 Article 4a applies until 15 June 2020.94
-5 ...95
-6 ...96
+months from its commencement in accordance with paragraph 1.102
+4 Article 4a applies until 15 June 2020.103
+5 ...104
+6 ...105
 7 The measures under Chapter 3 (Art. 5–8) and Article 10f paragraphs 1, 2 letter a
 
-and 3 apply until 26 April 2020.97
+and 3 apply until 26 April 2020.106
 
-90
-91
-92
-93
-94
-95
-96
-97
+102
+103
 
-Inserted by No I of the O of 1 April 2020 (Channelling of Border Traffic), in force since
-2 April 2020 (AS 2020 1137).
-Amended by No I of the O of 1 April 2020, in force since 2 April 2020 (AS 2020 1131).
-[AS 2020 573]
 Amended by No I of the O of 1 April 2020, in force since 2 April 2020 (AS 2020 1131).
 Amended by No I of the O of 18 March 2020, in force since 19 March 2020
 (AS 2020 841).
-Repealed by No I of the O of 16 March 2020, with effect from 17 March 2020
+104 Repealed by No I of the O of 16 March 2020, with effect from 17 March 2020
 (AS 2020 783).
-Inserted by No I of the O of 16 March 2020 (AS 2020 783). Repealed by No I of the O of
+105 Inserted by No I of the O of 16 March 2020 (AS 2020 783). Repealed by No I of the O of
 8 April 2020, with effect from 9 April 2020 (AS 2020 1199).
-Inserted by No I of the O of 8 April 2020, in force since 9 April 2020 (AS 2020 1199).
+106 Inserted by No I of the O of 8 April 2020, in force since 9 April 2020 (AS 2020 1199).
 
-19
+21
 
 818.101.24
 
 Disease Control
 
-Annex 198
+Annex 1107
 (Art. 2 para. 2)
 
 List of high-risk countries and areas
@@ -1369,9 +1461,9 @@ All Schengen states (with the exception of the Principality of Liechtenstein), i
 case including civil aviation from such States)
 All other states (civil aviation from such States)
 
-98
+107
 
-20
+22
 
 Originally Annex. Amended by No I of the FDJP O of 24 March 2020, in force since
 25 March 2020 (AS 2020 1059).
@@ -1379,13 +1471,13 @@ Originally Annex. Amended by No I of the FDJP O of 24 March 2020, in force since
 COVID-19 Ordinance 2
 
 818.101.24
-Annex 299
+Annex 2108
 (Art. 4 para. 3)
 
 Restrictions on cross-border passenger transport
 The following applies to flights from abroad:
 
-99
+108
 
 1.
 
@@ -1403,17 +1495,17 @@ flights are not regarded as passenger flights.
 Inserted by No II para. 2 of the O of 18 March 2020, in force since 19 March 2020
 (AS 2020 841).
 
-21
+23
 
 818.101.24
 
 Disease Control
 
-Annex 3100
+Annex 3109
 (Art. 4b para. 1)
 
 Protective equipment
-The equipment listed in this Annex corresponds to the provisions the PPE Ordinance101.
+The equipment listed in this Annex corresponds to the provisions the PPE Ordinance110.
 Category
 
 Description
@@ -1449,14 +1541,14 @@ equipment as described below
 – Reusable (can be cleaned and
 disinfected) and single-use items
 
-100
+109
 
 Inserted by No II of the O of 25 March 2020 (AS 2020 1065). Amended by No II para.1
 of the O of 3 April 2020 (Provision of Essential Medical Goods), in force since
 4 April 2020 (AS 2020 1155).
-101 SR 930.115
+110 SR 930.115
 
-22
+24
 
 818.101.24
 
@@ -1503,7 +1595,7 @@ ex 6211.4920
 ex 6211.4990
 ex 9020.0000
 
-23
+25
 
 818.101.24
 
@@ -1559,12 +1651,12 @@ ex 3004.9000)
 5. (ex 3003.9000,
 ex 3004.9000)
 
-24
+26
 
 COVID-19 Ordinance 2
 
 818.101.24
-Annex 4102
+Annex 4111
 (Art. 4d para. 1)
 
 List of important medicinal products, medical devices and
@@ -1597,12 +1689,12 @@ substances
 24. Co-Amoxicillin
 25. Piperacillin/Tazobactam
 26. Meropenem
-102
+111
 
 Inserted by No II para.2 of the O of 3 April 2020 (Provision of Essential Medical Goods),
 in force since 4 April 2020 (AS 2020 1155).
 
-25
+27
 
 818.101.24
 
@@ -1639,12 +1731,12 @@ Disease Control
 
 faecal collectors, oral hygiene items)
 
-26
+28
 
 COVID-19 Ordinance 2
 
 818.101.24
-Annex 5103
+Annex 5112
 (Art. 4l)
 
 List of active substances for the treatment of COVID-19
@@ -1653,15 +1745,256 @@ List of active substances for the treatment of COVID-19
 3. Remdesivir
 4. Tocilizumab i.v.in mg
 
-103
+112
 
 Inserted by No II para.2 of the O of 3 April 2020 (Provision of Essential Medical Goods),
 in force since 4 April 2020 (AS 2020 1155).
 
-27
+29
 
 818.101.24
 
-28
+Disease Control
+
+Annex 6113
+(Art. 10b para. 3)
+
+Categories of persons at high risk
+1. High blood pressure (hypertension)
+–
+
+Arterial hypertension with end-organ damage
+
+–
+
+Therapy-resistant arterial hypertension
+
+2. Cardio-vascular diseases
+2.1 General criteria
+–
+
+Functional class NYHA  II and NT per BNP > 125 pg/ml
+
+–
+
+Patients with  2 cardio-vascular risk factors (one of which is diabetes or arterial hypertension)
+
+–
+
+Prior stroke and/or symptomatic vasculopathy
+
+–
+
+Chronic renal insufficiency (Stage 3, GFR <60ml/min)
+
+2.2 Other criteria
+2.2.1 Coronary heart disease
+–
+
+ACS (STEMI and NSTEMI) in the past 12 months
+
+–
+
+Symptomatic chronic coronary syndrome despite medical treatment (irrespective of any prior revascularisation)
+
+2.2.2 Disease of the heart valves
+–
+
+Native valve stenosis and/or regurgitation in addition at least one general criterion
+
+–
+
+Moderate or seriousness stenosis and/or regurgitation
+
+–
+
+Any surgical or percutaneous valve replacement
+
+2.2.3 Cardiac insufficiency
+
+113
+
+30
+
+–
+
+Patient with functional class NYHA  II or NT-Per BNP > 125pg/ml despite
+medical treatment for any LVEF (HFpEF, HFmrEF, HFrEF)
+
+–
+
+Cardiomyopathy with any cause
+
+–
+
+Pulmonary arterial hypertension
+
+Inserted by No II of the O of 16 April 2020 (Transition Phase 1; Employees at High Risk;
+Employers’ Obligations), in force since 17 April 2020 (AS 2020 1249).
+
+COVID-19 Ordinance 2
+
+818.101.24
+
+2.2.4 Arrhythmia
+–
+
+Any arrhythmia (bradycardia / tachycardia) in addition to one general criterion
+
+–
+
+Auricular fibrillation
+
+–
+
+Prior implant of pacemaker (incl. ICD and/or CRT implantation) in addition
+to one general criterion
+
+–
+
+Prior ablation in addition to one general criterion
+
+2.2.5 Adults with congenital heart disease
+–
+
+Any congenital heart disease
+
+3. Chronic respiratory diseases
+–
+
+Chronic obstructive lung diseases GOLD Grade II-IV
+
+–
+
+Pulmonary emphysema
+
+–
+
+Uncontrolled asthma, in particular serious bronchial asthma
+
+–
+
+Interstitial lung diseases
+
+–
+
+Active lung cancer
+
+–
+
+Pulmonary arterial hypertension
+
+–
+
+Pulmonary vascular disease
+
+–
+
+Active sarcoidosis
+
+–
+
+Cystic fibrosis
+
+–
+
+Chronic lung infections (atypical mycobacteriosis, bronchiectasis, etc.)
+
+–
+
+Ventilated patients
+
+–
+
+Sleep apnoea where additional risk factors (e.g. obesity) are present
+
+4. Diabetes
+–
+
+Diabetes mellitus, with long-term complications or a HbA1c von > 8%
+
+5. Diseases/Therapies that weaken the immune system
+–
+
+Serious immunosuppression (e.g. CD4+< 200µl)
+
+–
+
+Neutropenia ≥ 1 week
+
+–
+
+Lymphocytopenia <0.2x109/L
+
+–
+
+Hereditary immunodeficiencies
+
+31
+
+818.101.24
+–
+
+Use of medication that suppresses the immune defences (such as long-term
+use of glucocorticoids, monoclonal antibodies, cytostatics, etc.)
+
+–
+
+Aggressive lymphomas (all entities)
+
+–
+
+Acute lymphatic leukaemia
+
+–
+
+Acute myeloid leukaemia
+
+–
+
+Acute promyelocytic leukaemia
+
+–
+
+T-cell prolymphocytic leukaemia
+
+–
+
+Primary lymphomas of the central nervous system
+
+–
+
+Stem cell transplantation
+
+–
+
+Amyloidosis (light-chain (AL) amyloidosis)
+
+–
+
+Aplastic anaemia undergoing immunosuppressive treatment
+
+–
+
+Chronic lymphatic leukaemia
+
+–
+
+Asplenia / splenectomy
+
+–
+
+Multiple myeloma
+
+–
+
+Sickle-cell disease
+
+6. Cancer
+–
+
+32
 
 Disease Control
+
+Cancer undergoing medical treatment
