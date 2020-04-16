@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "400.00.250320.1"
 title: "ARRÊTÉ sur les mesures d’accompagnement dans le domaine de l’enseignement obligatoire visant à atténuer les conséquences des mesures prises pour lutter contre le coronavirus (COVID-19)"
 lang: "fr"
-version: "2020-04-02"
-source: "https://www.lexfind.ch/tolv/185752/fr"
+version: "2020-04-17"
+source: "https://www.lexfind.ch/tolv/186860/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32406"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 02.04.2020 (Actuelle)
-Document généré le : 07.04.2020
+Entrée en vigueur dès le 17.04.2020 (Actuelle)
+Document généré le : 20.04.2020
 
 ARRÊTÉ
 400.00.250320.1
@@ -59,7 +59,7 @@ Champ d'application
 
 Art. 3
 
-Mesures dérogatoires
+Mesures dérogatoires 1
 
 1 Les mesures suivantes sont applicables immédiatement et jusqu'à la fin de l'année scolaire :
 
@@ -69,8 +69,9 @@ Le département en charge de la formation et de la jeunesse (ci-après : le dép
 déroger à la loi sur l'enseignement obligatoire (LEO) et à son règlement d'application (RLEO)
 s'agissant du cadre général de l'évaluation et, plus spécialement, des modalités d'évaluation du
 travail des élèves et de sa communication aux élèves et aux parents, de la limite minimum de
-travaux significatifs par discipline, ainsi que des conditions de promotion d'une année à l'autre. Ces
-dérogations feront l'objet d'une directive ;
+travaux significatifs par discipline, des conditions de promotion d'une année à l'autre, ainsi que des
+conditions d'octroi du certificat de fin d'études secondaires. Ces dérogations feront l'objet d'une
+directive ;
 
 b.
 
@@ -102,6 +103,10 @@ g.
 le département édicte par voie de directive les mesures de mise en œuvre de la pédagogie
 différenciée.
 
+h.
+
+les examens finaux du certificat de fin d'études secondaires sont annulés.
+
 Art. 4
 
 Examens d'admission en voie prégymnasiale
@@ -118,5 +123,9 @@ Art. 5
 Entrée en vigueur
 
 1 Le présent arrêté entre en vigueur le 2 avril 2020 et est en vigueur jusqu'au 31 juillet 2020.
+
+1
+
+Modifié par le arrêté du 17.04.2020 entré en vigueur le 17.04.2020
 
 2
