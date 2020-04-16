@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/63"
 title: "Lebensmittel- und Gebrauchsgegenständeverordnung vom 16. Dezember 2016 (LGV)"
 short: "LGV"
 lang: "de"
-version: "2019-10-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/63/20191015/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-63-20191015-de-pdf-a.pdf"
+version: "2020-04-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/63/20200417/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-63-20200417-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Gebrauchsgegenständeverordnung
 817.02
 
 (LGV)
-vom 16. Dezember 2016 (Stand am 15. Oktober 2019)
+vom 16. Dezember 2016 (Stand am 17. April 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Lebensmittelgesetz vom 20. Juni 20141 (LMG),
@@ -404,9 +404,8 @@ b.
 kein Verstoss gegen das Täuschungsverbot vorliegt.
 
 2 Es berücksichtigt dabei internationale Normen und ausländische Gesetzgebungen.
-3 Das EDI kann die Prüfungsgegenstände nach Absatz 1 einschränken oder spezifi-
+3 Das EDI kann die Prüfungsgegenstände nach Absatz 1 einschränken oder spezifizieren.
 
-zieren.
 Art. 4
 
 Personen, denen eine Bewilligung erteilt wird
@@ -415,8 +414,8 @@ Personen, denen eine Bewilligung erteilt wird
 
 der Schweiz erteilt.20
 2 Ausländische Gesuchstellende müssen in der Schweiz eine Vertretung bestellen;
-diese hat um die Bewilligung nachzusuchen und die Verantwortung für die Einhaltung der Vorschriften zu übernehmen.
 
+diese hat um die Bewilligung nachzusuchen und die Verantwortung für die Einhaltung der Vorschriften zu übernehmen.
 Art. 5
 
 Befristung, Erneuerung, Erlöschen und Widerruf
@@ -479,9 +478,8 @@ Art. 8
 Beurteilung der Gesundheitsschädlichkeit und der Geeignetheit
 für den Verzehr
 
-1 Bei der Beurteilung, ob ein Lebensmittel gesundheitsschädlich ist, sind zu berück-
+1 Bei der Beurteilung, ob ein Lebensmittel gesundheitsschädlich ist, sind zu berücksichtigen:
 
-sichtigen:
 a.
 
 die wahrscheinlichen sofortigen, kurzfristigen und langfristigen Auswirkungen des Lebensmittels auf die Gesundheit der Konsumentinnen und Konsumenten sowie auf nachfolgende Generationen;
@@ -497,7 +495,6 @@ von Konsumentinnen und Konsumenten, falls das Lebensmittel für diese
 Gruppe bestimmt ist.
 
 2 Bei der Beurteilung, ob ein Lebensmittel für den Verzehr durch den Menschen
-
 geeignet ist, ist zu berücksichtigen, ob das Lebensmittel, ausgehend von dem beabsichtigten Verwendungszweck, infolge einer durch Fremdstoffe oder auf andere
 Weise bewirkten Kontamination, durch Fäulnis, Verderb oder Zersetzung nicht für
 den Verzehr durch den Menschen inakzeptabel geworden ist.
@@ -518,8 +515,8 @@ Hygiene
 Lebensmittel durch Mikroorganismen, Rückstände und Kontaminanten oder auf
 andere Weise nicht nachteilig verändert werden.
 2 Sie muss alle Massnahmen und Vorkehrungen treffen, die notwendig sind, um eine
-
 Gefahr für den Menschen unter Kontrolle zu bringen.
+
 8
 
 Lebensmittel- und Gebrauchsgegenständeverordnung
@@ -584,9 +581,48 @@ Aufmachung, die Werbung und die Informationen über Lebensmittel müssen den
 Tatsachen entsprechen und dürfen nicht zur Täuschung namentlich über Natur,
 Herkunft, Herstellung, Produktionsart, Zusammensetzung, Inhalt und Haltbarkeit der
 betreffenden Lebensmittel Anlass geben.
-2 Verboten sind insbesondere:
+1bis In Abweichung von Absatz 1 dürfen Angaben auf Lebensmitteln von den Tat-
+
+sachen abweichen, wenn:
 
 21
+
+a.
+
+die abweichende Angabe belegbar auf Versorgungsengpässe infolge der
+COVID-19-Pandemie zurückzuführen ist;
+
+b.
+
+die abweichende Angabe für den Schutz der Gesundheit der Konsumentinnen und Konsumenten, insbesondere in Bezug auf Zutaten, die Allergien oder andere unerwünschte Reaktionen auslösen können, nicht relevant ist;
+und
+
+SR 813.12
+
+9
+
+817.02
+c.
+
+Lebensmittel und Gebrauchsgegenstände
+
+das Lebensmittel mit einem für die Konsumentinnen und Konsumenten
+leicht erkennbaren roten, runden Kleber versehen ist, worauf der Hinweis
+steht «Korrekte Deklaration unter: ...», gefolgt von einer Internetadresse, unter welcher leicht auffindbar darüber informiert wird, welche Angabe auf
+dem Lebensmittel von den Tatsachen abweicht und warum.22
+
+1ter Lebensmittel mit von den Tatsachen abweichenden Angaben, auf denen ein
+Kleber aus technischen Gründen nicht haften bleibt, müssen so angeboten werden,
+dass die korrekten Angaben und der Grund für die von den Tatsachen abweichenden
+Angaben auf einem Plakat am Verkaufsregal gut sichtbar sind.23
+2 Verboten sind insbesondere:
+
+22
+23
+24
+25
+
+10
 
 a.
 
@@ -595,20 +631,8 @@ Angaben über Wirkungen oder Eigenschaften eines Lebensmittels, die dieses nach 
 b.
 
 Angaben, mit denen zu verstehen gegeben wird, dass ein Lebensmittel besondere Eigenschaften besitzt, obwohl alle vergleichbaren Lebensmittel dieselben Eigenschaften aufweisen; erlaubt sind Hinweise auf:
-
-SR 813.12
-
-9
-
-817.02
-
-Lebensmittel und Gebrauchsgegenstände
-
-1.
-2.
-
-die für eine Lebensmittelgruppe geltenden Vorschriften, namentlich betreffend umweltgerechte Produktion, artgerechte Tierhaltung oder Sicherheit der Lebensmittel,
-Eigenschaften, welche die einer bestimmten Lebensmittelgruppe zugehörenden Produkte aufweisen;
+1. die für eine Lebensmittelgruppe geltenden Vorschriften, namentlich betreffend umweltgerechte Produktion, artgerechte Tierhaltung oder Sicherheit der Lebensmittel,
+2. Eigenschaften, welche die einer bestimmten Lebensmittelgruppe zugehörenden Produkte aufweisen;
 
 c.
 
@@ -632,15 +656,25 @@ f.
 
 Angaben oder Aufmachungen irgendwelcher Art, die zu Verwechslungen
 mit Bezeichnungen führen können, die nach der GUB/GGA-Verordnung
-vom 28. Mai 199722, der GUB/GGA-Verordnung vom 2. September 201523
+vom 28. Mai 199724, der GUB/GGA-Verordnung vom 2. September 201525
 für nicht landwirtschaftliche Erzeugnisse, nach einer analogen kantonalen
+Eingefügt durch Ziff. I der V vom 16. April 2020, in Kraft vom 17. April 2020 bis zum
+16. Okt. 2020 (AS 2020 1243).
+Eingefügt durch Ziff. I der V vom 16. April 2020, in Kraft vom 17. April 2020 bis zum
+16. Okt. 2020 (AS 2020 1243).
+SR 910.12
+SR 232.112.2
+
+Lebensmittel- und Gebrauchsgegenständeverordnung
+
+817.02
+
 Gesetzgebung oder nach einem die Schweiz bindenden völkerrechtlichen
 Vertrag geschützt sind;
-
 g.
 
 Hinweise, die geeignet sind, bei den Konsumentinnen und Konsumenten falsche Vorstellungen über die Herkunft eines Lebensmittels im Sinne des
-Markenschutzgesetzes vom 28. August 199224 zu wecken;
+Markenschutzgesetzes vom 28. August 199226 zu wecken;
 
 h.
 
@@ -665,22 +699,7 @@ die zulässigen nährwert- und gesundheitsbezogenen Angaben.
 4 Es kann Anforderungen an die Aufmachung sowie an die Umhüllung und Ver-
 
 packung festlegen.
-
-22
-23
-24
-
-10
-
-SR 910.12
-SR 232.112.2
-SR 232.11
-
-Lebensmittel- und Gebrauchsgegenständeverordnung
-
 Art. 13
-
-817.02
 
 Verarbeitung und Vermischung bei Nichteinhaltung der Höchstwerte
 
@@ -709,9 +728,21 @@ Schweiz noch in einem Mitgliedsstaat der EU in nennenswertem Umfang für den
 menschlichen Verzehr verwendet wurden und die unter eine der folgenden Kategorien fallen:
 a.
 
+26
+
 Lebensmittel mit neuer oder gezielt veränderter Molekularstruktur, soweit
 diese Struktur in der Schweiz oder in einem Mitgliedstaat der EU vor dem
+SR 232.11
+
+11
+
+817.02
+
+Lebensmittel und Gebrauchsgegenstände
+
 15. Mai 1997 nicht in Lebensmitteln oder als Lebensmittel verwendet wurde;
+
+12
 
 b.
 
@@ -734,11 +765,6 @@ der Schweiz oder in einem Mitgliedstaat der EU zur Lebensmittelerzeugung verwend
 2. nicht herkömmlicher Vermehrungsverfahren, die vor dem 15. Mai 1997
 in der Schweiz oder in einem Mitgliedstaat der EU zur Lebensmittelerzeugung nicht verwendet wurden, aber keine wesentlichen Veränderungen der Zusammensetzung oder Struktur des Lebensmittels bewirken,
 die den Nährwert, die Verstoffwechselung oder den Gehalt an unerwünschten Stoffen beeinflussen;
-11
-
-817.02
-
-Lebensmittel und Gebrauchsgegenstände
 
 e.
 
@@ -775,7 +801,11 @@ j.
 Lebensmittel, die vor dem 15. Mai 1997 ausschliesslich in Nahrungsergänzungsmitteln verwendet wurden und nun in anderen Lebensmitteln als in
 Nahrungsergänzungsmittel verwendet werden sollen;
 
+Lebensmittel- und Gebrauchsgegenständeverordnung
+
 k.
+
+817.02
 
 Lebensmittel, die in der Schweiz oder in einem Mitgliedstaat der EU gemäss
 den Buchstaben b und d–f als neuartig gelten, aus der Primärproduktion
@@ -783,8 +813,6 @@ nach Artikel 8 LMG stammen und eine Verwendungsgeschichte als sicheres
 Lebensmittel in einem anderen Land als der Schweiz oder einem Mitgliedstaat der EU haben (neuartige traditionelle Lebensmittel).
 
 2 Nicht als neuartige Lebensmittel gelten:
-
-12
 
 a.
 
@@ -802,11 +830,7 @@ oder Lebensmittelzutaten gemäss der vom EDI gestützt auf Artikel 27
 Absatz 4 Buchstabe b erlassenen Vorschriften über technologische Verfahren und technische Hilfsstoffe in Lebensmitteln verwendet werden
 sollen.
 
-Lebensmittel- und Gebrauchsgegenständeverordnung
-
 Art. 16
-
-817.02
 
 Inverkehrbringen
 
@@ -840,7 +864,16 @@ und ohne Möglichkeit der Verlängerung erteilt. Sind die Voraussetzungen nach
 Absatz 1 weiterhin erfüllt, so wird das neuartige Lebensmittel nach Ablauf der
 Bewilligung als Lebensmittel, das nach Artikel 16 Buchstabe a in Verkehr gebracht
 werden darf, bezeichnet.
-3 Für neuartige traditionelle Lebensmittel sieht das EDI erleichterte Bewilligungsanforderungen vor. Es erteilt die Bewilligung in der Form der Allgemeinverfügung.
+
+13
+
+817.02
+
+Lebensmittel und Gebrauchsgegenstände
+
+3 Für neuartige traditionelle Lebensmittel sieht das EDI erleichterte Bewilligungsan-
+
+forderungen vor. Es erteilt die Bewilligung in der Form der Allgemeinverfügung.
 Wird das Gesuch abgewiesen, so erfolgt dies in der Form der Einzelverfügung.
 4 Allgemeinverfügungen nach Absatz 3 werden unbefristet erteilt.
 5 Das EDI regelt die Einzelheiten der Bewilligungsverfahren.
@@ -863,12 +896,6 @@ Wer ein neuartiges Lebensmittel herstellt, verarbeitet, einführt oder in Verkeh
 bringt, muss dem BLV unverzüglich und unaufgefordert neue Erkenntnisse über die
 Sicherheit des Lebensmittels melden.
 
-13
-
-817.02
-
-Lebensmittel und Gebrauchsgegenstände
-
 3. Abschnitt: Lebensmittelbetriebe
 Art. 20
 
@@ -877,14 +904,11 @@ Meldepflicht
 1 Wer mit Lebensmitteln umgeht, hat seine Tätigkeit der zuständigen kantonalen
 
 Vollzugsbehörde zu melden.
-2 Ausgenommen
-
-ist die gelegentliche Abgabe in kleinem Rahmen an Basaren,
+2 Ausgenommen ist die gelegentliche Abgabe in kleinem Rahmen an Basaren,
 Schulfesten und Ähnlichem.
-
 3 Zu melden sind auch wichtige Veränderungen im Betrieb, die Auswirkungen auf
-
 die Lebensmittelsicherheit haben könnten, sowie die Betriebsschliessung.
+
 Art. 21
 
 Bewilligungspflicht
@@ -894,6 +918,8 @@ Bewilligungspflicht
 lagern oder abgeben, bedürfen der Bewilligung durch die zuständige kantonale
 Vollzugsbehörde.
 2 Keine Bewilligung benötigen:
+
+14
 
 a.
 
@@ -913,6 +939,10 @@ d.
 Einzelhandelsbetriebe, die Lebensmittel tierischer Herkunft nur direkt an
 Konsumentinnen und Konsumenten abgeben;
 
+Lebensmittel- und Gebrauchsgegenständeverordnung
+
+817.02
+
 e.
 
 Einzelhandelsbetriebe, die Lebensmittel tierischer Herkunft an andere Lebensmittelbetriebe abgeben, wenn sie diese Lebensmittel davor lediglich lagern oder transportieren;
@@ -930,18 +960,11 @@ h.
 Betriebe, die nur Erzeugnisse aus der Imkerei herstellen, verarbeiten, behandeln, lagern oder abgeben.
 
 3 Die Bewilligung wird erteilt, wenn die für die betreffende Tätigkeit massgebenden
-
 lebensmittelrechtlichen Anforderungen erfüllt sind.
 4 Werden in einem bewilligten Betrieb Umbauten vorgenommen, die sich auf die
 
 Lebensmittelhygiene auswirken könnten, so ist dies der zuständigen kantonalen
 Vollzugsbehörde zu melden.
-
-14
-
-Lebensmittel- und Gebrauchsgegenständeverordnung
-
-817.02
 
 4. Abschnitt: Stoffe und Zusätze
 Art. 22
@@ -968,10 +991,17 @@ Art. 25
 Zusatz von Stoffen mit ernährungsbezogener oder physiologischer
 Wirkung zu Lebensmitteln
 
-1 Lebensmitteln dürfen Vitamine und Mineralstoffe sowie sonstige Stoffe mit ernährungsbezogener oder physiologischer Wirkung zugesetzt werden.
+1 Lebensmitteln dürfen Vitamine und Mineralstoffe sowie sonstige Stoffe mit ernäh-
+
+rungsbezogener oder physiologischer Wirkung zugesetzt werden.
 2 Das EDI erlässt Anwendungsbeschränkungen und regelt die Höchstwerte.
 
+15
+
+817.02
 Art. 26
+
+Lebensmittel und Gebrauchsgegenstände
 
 Zusatz von Mikroorganismen zu Lebensmitteln
 
@@ -1002,15 +1032,8 @@ b.
 
 die stoffliche Zusammensetzung sowie die physikalischen, ernährungsphysiologischen und sensorischen Eigenschaften der Lebensmittel möglichst
 wenig verändern.
-15
 
-817.02
-
-Lebensmittel und Gebrauchsgegenstände
-
-3 Lebensmittel, die verdorben oder nachteilig verändert sind, dürfen nicht mit Ver-
-
-fahren zur Verlängerung der Haltbarkeit oder zur Erhöhung der hygienischmikrobiologischen Sicherheit behandelt werden.
+3 Lebensmittel, die verdorben oder nachteilig verändert sind, dürfen nicht mit Verfahren zur Verlängerung der Haltbarkeit oder zur Erhöhung der hygienischmikrobiologischen Sicherheit behandelt werden.
 4 Das EDI regelt:
 
 a.
@@ -1032,6 +1055,9 @@ gung durch das BLV.
 2 Nicht als Behandlung mit ionisierenden Strahlen gilt die Bestrahlung von Lebens-
 
 mitteln durch Mess- oder Prüfgeräte, wenn:
+
+16
+
 a.
 
 die absorbierte Dosis folgende Werte nicht überschreitet:
@@ -1043,7 +1069,14 @@ b.
 die maximale Strahlenenergie folgende Werte nicht überschreitet:
 1. bei Röntgenstrahlen: 10 MeV,
 2. bei Neutronen: 14 MeV,
-3. in den übrigen Fällen: 5 MeV.
+
+Lebensmittel- und Gebrauchsgegenständeverordnung
+
+3.
+
+817.02
+
+in den übrigen Fällen: 5 MeV.
 
 3 Keine Bewilligung benötigt die Behandlung getrockneter aromatischer Kräuter und
 
@@ -1058,42 +1091,24 @@ nicht dazu führt, dass die mittlere total absorbierte Dosis 10 kGy überschreit
 
 c.
 
-nach den Vorgaben des «Codex General Standard for Irradiated Foods»25
-und des «Recommended International Code of Practice for Radiation Processing of Food»26 des Codex Alimentarius durchgeführt wird.
+nach den Vorgaben des «Codex General Standard for Irradiated Foods»27
+und des «Recommended International Code of Practice for Radiation Processing of Food»28 des Codex Alimentarius durchgeführt wird.
 
 4 Die Behandlung mit ionisierenden Strahlen wird nur bewilligt, wenn damit die
 Gewährleistung der Lebensmittelsicherheit bezweckt wird.
 5 Das EDI regelt die Anforderungen an die Bestrahlung von Lebensmitteln.
 
-25
-
-26
-
-16
-
-www.codexalimentarius.org; General Standard for irradiated foods, Codex Stan
-106-1983; zuletzt geändert 2003; www.codexalimentarius.org; Recommended international Code of Practice, General Principles of Food Hygiene 1-1969; zuletzt geändert 2003.
-www.codexalimentarius.org; Code of Practice for Radiation Processing of Food
-(CAC/RCP 19-1979).
-
-Lebensmittel- und Gebrauchsgegenständeverordnung
-
 Art. 29
-
-817.02
 
 Entfernung von Oberflächenverunreinigungen an Lebensmitteln
 tierischer Herkunft
 
-1 Das
-
-EDI bezeichnet die zur Entfernung von Oberflächenverunreinigungen an
+1 Das EDI bezeichnet die zur Entfernung von Oberflächenverunreinigungen an
 Lebensmitteln tierischer Herkunft zulässigen Verfahren und legt die Anforderungen
 an diese Verfahren fest.
-
 2 Das BLV kann im Einzelfall weitere Verfahren vorläufig bewilligen. Es erteilt die
-
 Bewilligung, wenn:
+
 a.
 
 dies mit der guten Verfahrenspraxis vereinbar ist; und
@@ -1112,7 +1127,22 @@ Begriff
 Gentechnisch veränderte Organismen (GVO) sind Organismen, deren genetisches
 Material so verändert worden ist, wie dies unter natürlichen Bedingungen durch
 Kreuzen oder natürliche Rekombination nicht vorkommt (Art. 5 Abs. 2 GTG).
+
+27
+
+28
+
+www.codexalimentarius.org; General Standard for irradiated foods, Codex Stan
+106-1983; zuletzt geändert 2003; www.codexalimentarius.org; Recommended international Code of Practice, General Principles of Food Hygiene 1-1969; zuletzt geändert 2003.
+www.codexalimentarius.org; Code of Practice for Radiation Processing of Food
+(CAC/RCP 19-1979).
+
+17
+
+817.02
 Art. 31
+
+Lebensmittel und Gebrauchsgegenstände
 
 Bewilligungspflicht
 
@@ -1121,12 +1151,6 @@ Bewilligungspflicht
 daraus gewonnen wurden (GVO-Erzeugnisse) und die zur Abgabe an Konsumentinnen und Konsumenten bestimmt sind, bedarf der Bewilligung durch das BLV.
 2 Die Bewilligung wird erteilt, wenn die Erzeugnisse nach Absatz 1:
 
-27
-28
-
-29
-30
-
 a.
 
 nach dem Stand der Wissenschaft sicher sind;
@@ -1134,31 +1158,17 @@ nach dem Stand der Wissenschaft sicher sind;
 b.
 
 die Bestimmungen und Voraussetzungen nach den folgenden Gesetzen erfüllen:
-1. Tierschutzgesetz vom 16. Dezember 200527,
+1. Tierschutzgesetz vom 16. Dezember 200529,
 2. USG,
 3. GTG,
-4. Epidemiengesetz vom 18. Dezember 197028,
-5. Landwirtschaftsgesetz vom 29. April 199829,
-6. Tierseuchengesetz vom 1. Juli 196630;
+4. Epidemiengesetz vom 18. Dezember 197030,
+5. Landwirtschaftsgesetz vom 29. April 199831,
+6. Tierseuchengesetz vom 1. Juli 196632;
 
-SR 455
-[AS 1974 1071, 1985 1992 Ziff. I 2, 1991 362 Ziff. II 405, 1997 1155 Anhang Ziff. 5,
-2000 1891 Ziff. III 2, 2001 2790 Anhang Ziff. 6, 2003 4803 Anhang Ziff. 7, 2004 4763
-Anhang Ziff. II 3, 2005 2293, 2006 2197 Anhang Ziff. 95 4137, 2008 3437 Ziff. II 34,
-2012 7281. AS 2015 1435 Art. 85 Ziff. 1]. Siehe heute: das Epidemiengesetz vom
-28. Sept. 2012 (SR 818.101).
-SR 910.1
-SR 916.40
-
-17
-
-817.02
 c.
 
-Lebensmittel und Gebrauchsgegenstände
-
 zusätzlich die für sie relevanten umweltrechtlichen Anforderungen nach der
-Freisetzungsverordnung vom 10. September 200831 erfüllen; ausgenommen
+Freisetzungsverordnung vom 10. September 200833 erfüllen; ausgenommen
 sind Erzeugnisse, die aus GVO gewonnen wurden.
 
 3 Handelt es sich um Lebensmittel, die GVO sind oder solche enthalten, so leitet das
@@ -1174,6 +1184,16 @@ Toleranz
 1 Keine Bewilligung ist erforderlich für das Vorhandensein von Material nach Arti-
 
 kel 31 Absatz 1, wenn:
+
+29
+30
+
+31
+32
+33
+
+18
+
 a.
 
 das Material lediglich in geringen Anteilen vorhanden ist;
@@ -1187,6 +1207,20 @@ c.
 
 nach dem Stand der Wissenschaft oder nach der Erfahrung eine Verletzung
 der Grundsätze nach den Artikeln 6–9 GTG ausgeschlossen werden kann.
+
+SR 455
+[AS 1974 1071, 1985 1992 Ziff. I 2, 1991 362 Ziff. II 405, 1997 1155 Anhang Ziff. 5,
+2000 1891 Ziff. III 2, 2001 2790 Anhang Ziff. 6, 2003 4803 Anhang Ziff. 7, 2004 4763
+Anhang Ziff. II 3, 2005 2293, 2006 2197 Anhang Ziff. 95 4137, 2008 3437 Ziff. II 34,
+2012 7281. AS 2015 1435 Art. 85 Ziff. 1]. Siehe heute: das Epidemiengesetz vom
+28. Sept. 2012 (SR 818.101).
+SR 910.1
+SR 916.40
+SR 814.911
+
+Lebensmittel- und Gebrauchsgegenständeverordnung
+
+817.02
 
 2 Das EDI legt fest, bis zu welcher Höhe Anteile im Sinne von Absatz 1 Buchstabe a
 
@@ -1226,17 +1260,7 @@ das Vorhandensein solchen Materials in der Zutat zu vermeiden.
 technologischen Zwecken eingesetzt werden.
 4 Das EDI regelt den Inhalt der Dokumentation und die Aufbewahrungsfrist.
 
-31
-
-18
-
-SR 814.911
-
-Lebensmittel- und Gebrauchsgegenständeverordnung
-
 Art. 34
-
-817.02
 
 Trennung des Warenflusses
 
@@ -1244,12 +1268,17 @@ Trennung des Warenflusses
 
 men der guten Verfahrenspraxis Vorgaben festzulegen und Massnahmen zu ergreifen, um unerwünschte Vermischungen mit gentechnisch nicht veränderten Organismen zu vermeiden.
 2 Das EDI legt zu diesem Zweck die Anforderungen an ein geeignetes System zur
-
 Qualitätssicherung fest.
 
 7. Abschnitt: Lebensmittel von Versuchstieren
 Art. 35
 Lebensmittel, die von Tieren stammen, denen in klinischen Versuchen nicht zugelassene pharmakologisch wirksame Stoffe verabreicht wurden, dürfen nur mit Bewilligung des BLV in Verkehr gebracht werden.
+
+19
+
+817.02
+
+Lebensmittel und Gebrauchsgegenstände
 
 8. Abschnitt: Kennzeichnung und Werbung
 Art. 36
@@ -1310,11 +1339,6 @@ c.
 in mindestens einer Amtssprache des Bundes; sie können ausnahmsweise in
 einer andern Sprache abgefasst sein, wenn die Konsumentinnen und Konsumenten in der Schweiz dadurch genügend und unmissverständlich über
 das Lebensmittel informiert werden.
-19
-
-817.02
-
-Lebensmittel und Gebrauchsgegenstände
 
 3 Das EDI regelt:
 
@@ -1340,6 +1364,8 @@ Gentechnisch veränderte Lebensmittel
 
 1 Auf GVO ist hinzuweisen bei:
 
+20
+
 a.
 
 Lebensmitteln, die GVO-Erzeugnisse sind;
@@ -1352,7 +1378,11 @@ c.
 
 Verarbeitungshilfsstoffen, die als solche abgegeben werden und GVOErzeugnisse sind;
 
+Lebensmittel- und Gebrauchsgegenständeverordnung
+
 d.
+
+817.02
 
 Mikroorganismen, die als solche abgegeben werden und gentechnisch verändert sind.
 
@@ -1389,12 +1419,6 @@ die Konsumentinnen und Konsumenten durch die Angabe nicht über die Eigenschafte
 zogenen Angabe dürfen ohne Zustimmung der Bewilligungsinhaberin oder des
 Bewilligungsinhabers während fünf Jahren ab Datum der Bewilligung nicht zugunsten einer anderen Gesuchstellerin oder eines anderen Gesuchstellers verwendet
 werden, wenn:
-20
-
-Lebensmittel- und Gebrauchsgegenständeverordnung
-
-817.02
-
 a.
 
 die Bewilligungsinhaberin oder der Bewilligungsinhaber die wissenschaftlichen Daten und Informationen bei der Gesuchseinreichung als geschützt
@@ -1425,6 +1449,11 @@ a.
 
 bei Lebensmitteln mit Fleisch domestizierter Huftiere, von Hausgeflügel und
 Fisch: die Herkunft des zur Lebensmittelgewinnung verwendeten Tieres;
+21
+
+817.02
+
+Lebensmittel und Gebrauchsgegenstände
 
 b.
 
@@ -1434,7 +1463,7 @@ bei der Herstellung (Art. 36 Abs. 1 Bst. h);
 c.
 
 die Angaben nach der Landwirtschaftlichen Deklarationsverordnung vom
-26. November 200332.
+26. November 200334.
 
 3 Das EDI regelt:
 
@@ -1463,25 +1492,12 @@ tionen und in solchen, die der Säuglingspflege gewidmet sind, erscheinen.
 
 Information darf nicht implizieren oder suggerieren, dass Flaschennahrung der
 Muttermilch gleichwertig oder überlegen ist.
-
-32
-
-SR 916.51
-
-21
-
-817.02
-
-Lebensmittel und Gebrauchsgegenstände
-
 3 Werbung, mit der die Konsumentinnen und Konsumenten direkt zum Kauf von
 
 Säuglingsanfangsnahrung angeregt werden sollen, wie das Verteilen von Proben,
 Rabattmarken, Zugabeartikeln oder Lockartikeln, sowie andere Werbemittel, die
 diesem Ziel dienen, wie besondere Auslagen, Sonderangebote oder Koppelungsgeschäfte, sind verboten. Dieses Verbot gilt analog auch für die Fernkommunikation.
-4 Das
-
-Verteilen kostenloser oder verbilligter Erzeugnisse, Proben oder anderer
+4 Das Verteilen kostenloser oder verbilligter Erzeugnisse, Proben oder anderer
 Werbegeschenke an die Bevölkerung, insbesondere an schwangere Frauen, Mütter
 und deren Familienmitglieder, sei es direkt oder indirekt über Institutionen des
 Gesundheitswesens oder Beratungsstellen, ist verboten.
@@ -1497,8 +1513,18 @@ Abgabe
 alkoholfreien Getränken deutlich unterscheidbar sind.
 2 Am Verkaufspunkt ist gut sichtbar und in gut lesbarer Schrift darauf hinzuweisen,
 
-dass die Abgabe alkoholischer Getränke an Kinder und Jugendliche verboten ist.
-Dabei ist auf das Mindestabgabealter gemäss der Lebensmittel- und der Alkoholgesetzgebung hinzuweisen.
+dass die Abgabe alkoholischer Getränke an Kinder und Jugendliche verboten
+34
+
+22
+
+SR 916.51
+
+Lebensmittel- und Gebrauchsgegenständeverordnung
+
+817.02
+
+ist. Dabei ist auf das Mindestabgabealter gemäss der Lebensmittel- und der Alkoholgesetzgebung hinzuweisen.
 Art. 43
 
 Werbung
@@ -1534,16 +1560,10 @@ aufgemacht sein.
 Angebote mit Einsatz von Fernkommunikationstechniken
 Art. 44
 1 Werden vorverpackte Lebensmittel mit Einsatz von Fernkommunikationstechniken
-
 angeboten, so müssen die Konsumentinnen und Konsumenten über die gleichen
-22
-
-Lebensmittel- und Gebrauchsgegenständeverordnung
-
-817.02
-
 Informationen verfügen, die bei der Abgabe vor Ort zur Verfügung gestellt werden
 müssen. Dabei gilt:
+
 a.
 
 Zum Zeitpunkt des Anbietens der Ware müssen alle lebensmittelrechtlich
@@ -1563,6 +1583,12 @@ nach Artikel 39 zu vermitteln.
 
 zum Verkauf angeboten werden.
 
+23
+
+817.02
+
+Lebensmittel und Gebrauchsgegenstände
+
 3. Kapitel: Gebrauchsgegenstände
 1. Abschnitt: Allgemeine Bestimmungen
 Art. 45
@@ -1581,13 +1607,11 @@ Biozidprodukte in und an Gebrauchsgegenständen
 
 1 Gebrauchsgegenstände dürfen nur mit solchen Biozidprodukten behandelt und es
 
-dürfen ihnen nur solche Biozidprodukte absichtlich zugesetzt werden, deren Wirkstoffe in der Liste nach Anhang 1 oder 2 VBP33 für den entsprechenden Verwendungszweck aufgeführt sind.
-2 Für Gebrauchsgegenstände, die Biozidprodukte enthalten oder mit solchen behan-
-
-delt sind, gelten die Artikel 31–31b und 62c VBP sinngemäss.34
+dürfen ihnen nur solche Biozidprodukte absichtlich zugesetzt werden, deren Wirkstoffe in der Liste nach Anhang 1 oder 2 VBP35 für den entsprechenden Verwendungszweck aufgeführt sind.
+2 Für Gebrauchsgegenstände, die Biozidprodukte enthalten oder mit solchen behandelt sind, gelten die Artikel 31–31b und 62c VBP sinngemäss.36
 3 Für die Verwendung von Biozidprodukten bei kosmetischen Mitteln und Spielzeug
-
 legt das EDI strengere Beschränkungen fest.
+
 Art. 47
 
 Kennzeichnung, Werbung und Verpackung
@@ -1595,18 +1619,6 @@ Kennzeichnung, Werbung und Verpackung
 1 Zur Abgabe an Konsumentinnen und Konsumenten bestimmte Gebrauchsgegen-
 
 stände müssen einschlägige Informationen aufweisen über die Gefahren, die von
-33
-34
-
-SR 813.12
-Berichtigung vom 16. Juli 2019 (AS 2019 2193).
-
-23
-
-817.02
-
-Lebensmittel und Gebrauchsgegenstände
-
 dem Produkt bei der normalen oder vernünftigerweise vorhersehbaren Verwendung
 innerhalb der angegebenen oder vernünftigerweise vorhersehbaren Gebrauchsdauer
 ausgehen und die ohne entsprechende Warnhinweise nicht unmittelbar erkennbar
@@ -1631,6 +1643,18 @@ den Gebrauchsgegenstand informiert werden.
 
 hütende Wirkung von Gebrauchsgegenständen (z. B. medizinische oder therapeutische Eigenschaften, desinfizierende oder entzündungshemmende Wirkungen) sind
 verboten.
+35
+36
+
+24
+
+SR 813.12
+Berichtigung vom 16. Juli 2019 (AS 2019 2193).
+
+Lebensmittel- und Gebrauchsgegenständeverordnung
+
+817.02
+
 4 Bei Zahn- und Mundpflegemitteln sind Hinweise auf kariesverhütende sowie auf
 
 andere zahnmedizinisch vorbeugende Eigenschaften erlaubt, wenn sie wissenschaftlich belegt werden können.
@@ -1660,25 +1684,18 @@ Begriff
 
 einschliesslich aktiver und intelligenter Materialien und Gegenstände sind Gebrauchsgegenstände, die dazu bestimmt sind oder bei denen erwartet werden kann,
 dass sie bei normaler oder vernünftigerweise vorhersehbarer Verwendung mit Lebensmitteln mittelbar oder unmittelbar in Berührung kommen.
-2 Nicht
-
-als Bedarfsgegenstände gelten ortsfeste Wasserversorgungsanlagen wie
+2 Nicht als Bedarfsgegenstände gelten ortsfeste Wasserversorgungsanlagen wie
 Trinkwasserleitungen.
+
 Art. 49
 
 Anforderungen
 
 1 Bedarfsgegenstände
 
-Mengen abgeben, die:
-24
-
 dürfen an Lebensmittel direkt oder indirekt Stoffe nur in
 
-Lebensmittel- und Gebrauchsgegenständeverordnung
-
-817.02
-
+Mengen abgeben, die:
 a.
 
 gesundheitlich unbedenklich sind;
@@ -1710,6 +1727,12 @@ c.
 
 dass für bestimmte Bedarfsgegenstände Absatz 1 Buchstabe c nicht gilt.
 
+25
+
+817.02
+
+Lebensmittel und Gebrauchsgegenstände
+
 Art. 50
 
 Plastikrecyclingverfahren: Bewilligungspflicht
@@ -1718,8 +1741,8 @@ Plastikrecyclingverfahren: Bewilligungspflicht
 
 Bewilligung durch das BLV.
 2 Keiner Bewilligung bedürfen Recyclingverfahren nach guter Herstellungspraxis,
-
 bei denen Bedarfsgegenstände aus wiederverwertetem Kunststoff hergestellt werden, sofern folgende Voraussetzungen erfüllt sind:
+
 a.
 
 Der Kunststoff wurde aus Monomeren und Ausgangsstoffen gefertigt, die
@@ -1746,14 +1769,9 @@ Das Kunststoff-Ausgangsmaterial:
 1. weist eine Qualität auf, die garantiert, dass das Endprodukt den Anforderungen von Artikel 49 entspricht;
 2. stammt aus Bedarfsgegenständen, die den Anforderungen für den Kontakt mit Lebensmitteln entsprechen; und
 3. stammt entweder aus einem geschlossenen überwachten Produktionskreislauf, der gewährleistet, dass jegliche Kontamination ausgeschlossen werden kann, oder es wurde durch eine geeignete wissenschaftliche
-Methode nachgewiesen, dass mit dem Plastikrecyclingverfahren Kontaminationen des Kunststoff-Ausgangsmaterials bis auf Konzentratio25
-
-817.02
-
-Lebensmittel und Gebrauchsgegenstände
-
-nen vermindert werden können, die keine Gefahr für die menschliche
+Methode nachgewiesen, dass mit dem Plastikrecyclingverfahren Kontaminationen des Kunststoff-Ausgangsmaterials bis auf Konzentrationen vermindert werden können, die keine Gefahr für die menschliche
 Gesundheit darstellen.
+
 b.
 
 Bezüglich der Qualität des wiederverwerteten Kunststoffs werden vorab Kriterien definiert, die gewährleisten, dass die Bedarfsgegenstände aus recyceltem Kunststoff die Anforderungen nach Artikel 49 erfüllen.
@@ -1768,7 +1786,13 @@ Beim Plastikrecyclingverfahren kommt ein geeignetes Qualitätssicherungssystem z
 
 2 Das EDI regelt die Anforderungen an das Qualitätssicherungssystem.
 
+26
+
+Lebensmittel- und Gebrauchsgegenständeverordnung
+
 Art. 52
+
+817.02
 
 Plastikrecyclingverfahren: Bewilligungsverfahren
 
@@ -1810,27 +1834,12 @@ Anforderungen an Stoffe
 
 1 In kosmetischen Mitteln ist die Verwendung von Stoffen, die in Anhang II in
 
-Verbindung mit den übrigen Anhängen der Verordnung (EG) Nr. 1223/200935
+Verbindung mit den übrigen Anhängen der Verordnung (EG) Nr. 1223/200937
 aufgeführt sind, verboten.
-35
-
-26
-
-Verordnung (EG) Nr. 1223/2009 des Europäischen Parlaments und des Rates vom
-30. November 2009 über kosmetische Mittel, ABl. L 342 vom 22.12.2009, S. 59, in der in
-der EU jeweils verbindlichen Fassung.
-
-Lebensmittel- und Gebrauchsgegenständeverordnung
-
-817.02
-
 2 Die Verwendung von Stoffen, die in Anhang III in Verbindung mit den übrigen
-
 Anhängen der Verordnung (EG) Nr. 1223/2009 aufgeführt sind, ist nur unter den
 dort festgelegten Verwendungs- und Anwendungseinschränkungen und unter Angabe der dort festgelegten Warnhinweise erlaubt.
-3 Die Verwendung von Farbstoffen, die in Anhang IV in Verbindung mit den übri-
-
-gen Anhängen der Verordnung (EG) Nr. 1223/2009 aufgeführt sind, ist nur unter
+3 Die Verwendung von Farbstoffen, die in Anhang IV in Verbindung mit den übrigen Anhängen der Verordnung (EG) Nr. 1223/2009 aufgeführt sind, ist nur unter
 den dort festgelegten Verwendungseinschränkungen erlaubt.
 4 Die Verwendung von Konservierungsstoffen, die in Anhang V in Verbindung mit
 
@@ -1840,6 +1849,18 @@ unter den dort festgelegten Verwendungseinschränkungen erlaubt.
 
 Anhängen der Verordnung (EG) Nr. 1223/2009 aufgeführt sind, ist nur unter den
 dort festgelegten Verwendungseinschränkungen erlaubt.
+37
+
+Verordnung (EG) Nr. 1223/2009 des Europäischen Parlaments und des Rates vom
+30. November 2009 über kosmetische Mittel, ABl. L 342 vom 22.12.2009, S. 59, in der in
+der EU jeweils verbindlichen Fassung.
+
+27
+
+817.02
+
+Lebensmittel und Gebrauchsgegenstände
+
 6 Die Präambel der Anhänge II bis VI der Verordnung (EG) Nr. 1223/2009 ist
 
 anwendbar.
@@ -1877,13 +1898,7 @@ Werbung
 
 Das EDI regelt die Kriterien, denen die Werbung sowie die über die kosmetischen
 Mittel verbreitete Information zu entsprechen hat.
-
-27
-
-817.02
 Art. 59
-
-Lebensmittel und Gebrauchsgegenstände
 
 Tierversuche
 
@@ -1899,21 +1914,25 @@ b.
 
 die kosmetische Wirkung der Zusammensetzung oder der verwendeten Substanzen zu beurteilen.
 
-2 Das BLV kann das Inverkehrbringen kosmetischer Mittel nach Absatz 1 bewilli-
+2 Das BLV kann das Inverkehrbringen kosmetischer Mittel nach Absatz 1 bewilligen, sofern bezüglich der Sicherheit eines bestehenden Kosmetikbestandteils ernsthafte Bedenken bestehen. Eine Bewilligung wird erteilt, wenn:
 
-gen, sofern bezüglich der Sicherheit eines bestehenden Kosmetikbestandteils ernsthafte Bedenken bestehen. Eine Bewilligung wird erteilt, wenn:
 a.
+
+28
 
 der Bestandteil weit verbreitet ist und nicht durch einen anderen Bestandteil
 mit ähnlicher Funktion ersetzt werden kann; und
 
-b.
+Lebensmittel- und Gebrauchsgegenständeverordnung
 
-das spezifische Gesundheitsproblem für den Menschen begründet und die
-Notwendigkeit der Durchführung von Tierversuchen anhand eines detaillierten Forschungsprotokolls, das als Grundlage für die Bewertung vorgeschlagen wurde, nachgewiesen wird.
+b.
 
 Art. 60
 
+817.02
+
+das spezifische Gesundheitsproblem für den Menschen begründet und die
+Notwendigkeit der Durchführung von Tierversuchen anhand eines detaillierten Forschungsprotokolls, das als Grundlage für die Bewertung vorgeschlagen wurde, nachgewiesen wird.
 An Herstellung, Vertrieb, Abgabe oder Anwendung kosmetischer
 Mittel beteiligte Personen
 
@@ -1943,15 +1962,7 @@ Allgemeine Anforderungen
 Gebrauch mit der Haut, den Haaren, den Schleimhäuten des Mundes oder den äusseren Genitalregionen in Berührung gelangen, wie Kleidungsstücke, Schmuck, Perücken, Zahnbürsten, Zahnstocher, Zahnseide, Bestecke, Windeln und Nuggis, dürfen
 Stoffe nur in Mengen abgeben, die gesundheitlich unbedenklich sind.
 2 Verboten ist der Zusatz von Substanzen, die den Erzeugnissen pharmakologische
-
 Wirkungen verleihen, wie Nikotin oder Desinfektionsmittel.
-
-28
-
-Lebensmittel- und Gebrauchsgegenständeverordnung
-
-817.02
-
 3 Das EDI legt die Anforderungen an die Sicherheit von Gegenständen nach Ab-
 
 satz 1 fest. Dazu gehören auch Bestimmungen über die Migration toxischer oder
@@ -1974,6 +1985,11 @@ Tätowierfarben und Farben für Permanent-Make-up;
 b.
 
 Apparaten und Instrumenten für Piercing, Tätowierung und PermanentMake-up.
+29
+
+817.02
+
+Lebensmittel und Gebrauchsgegenstände
 
 Art. 63
 
@@ -2014,13 +2030,7 @@ Begriff
 Als Spielzeug gelten alle Gegenstände, die dazu bestimmt oder gestaltet sind, von
 Kindern bis vierzehn Jahren zum Spielen verwendet zu werden. Um als Spielzeug zu
 gelten, muss ein Gegenstand nicht ausschliesslich für den Zweck des Spielens vorgesehen sein.
-
-29
-
-817.02
 Art. 66
-
-Lebensmittel und Gebrauchsgegenstände
 
 Anforderungen an Spielzeug
 
@@ -2029,20 +2039,23 @@ Anforderungen an Spielzeug
 stimmungsgemässem oder üblicherweise zu erwartendem Gebrauch und unter
 Berücksichtigung des üblichen Verhaltens von Kindern die Sicherheit oder Gesundheit der Benutzerinnen und Benutzer sowie Dritter nicht gefährden.
 2 Die Fähigkeiten der Benutzerinnen und Benutzer sowie gegebenenfalls von deren
-
 Aufsichtspersonen sind insbesondere bei solchem Spielzeug zu berücksichtigen, das
 dazu bestimmt ist, von Kindern unter drei Jahren oder von anderen bestimmten
 Altersgruppen verwendet zu werden.
-3 Die auf Spielzeug angebrachten Etiketten und die beiliegenden Gebrauchsanwei-
-
-sungen müssen die Benutzerinnen und Benutzer oder deren Aufsichtspersonen auf
+3 Die auf Spielzeug angebrachten Etiketten und die beiliegenden Gebrauchsanweisungen müssen die Benutzerinnen und Benutzer oder deren Aufsichtspersonen auf
 die mit der Verwendung des Spielzeugs verbundenen Gefahren und Risiken sowie
 auf die Möglichkeiten zu ihrer Vermeidung aufmerksam machen.
 4 Das EDI regelt Folgendes:
 
 a.
 
+30
+
 Es grenzt Spielzeug ab gegenüber Gegenständen, die nicht als Spielzeug gelten.
+
+Lebensmittel- und Gebrauchsgegenständeverordnung
+
+817.02
 
 b.
 
@@ -2080,13 +2093,6 @@ Aerosolpackungen (Spraydosen) sind nicht wieder befüllbare Behälter aus Metall
 Glas oder Kunststoff, einschliesslich des darin enthaltenen verdichteten, verflüssigten oder unter Druck gelösten Gases mit oder ohne Flüssigkeit, Paste oder Pulver.
 Sie sind mit einer Entnahmevorrichtung versehen, die es ermöglicht, ihren Inhalt in
 Form von Gas oder in Gas suspendierten festen oder flüssigen Partikeln als Schaum,
-
-30
-
-Lebensmittel- und Gebrauchsgegenständeverordnung
-
-817.02
-
 Paste, Pulver oder in flüssigem Zustand austreten zu lassen. Sie können aus einer
 oder mehreren Kammern bestehen.
 Art. 70
@@ -2110,6 +2116,12 @@ die Kontrolle;
 d.
 
 den Transport und die Lagerung.
+
+31
+
+817.02
+
+Lebensmittel und Gebrauchsgegenstände
 
 7. Abschnitt: Kerzen, Streichhölzer, Feuerzeuge, Scherzartikel
 Art. 71
@@ -2154,12 +2166,6 @@ e.
 
 Anforderungen an Wasseraufbereitungsanlagen.
 
-31
-
-817.02
-
-Lebensmittel und Gebrauchsgegenstände
-
 4. Kapitel: Selbstkontrolle
 1. Abschnitt: Grundsätze
 Art. 73
@@ -2169,10 +2175,22 @@ Verantwortliche Person
 1 Für jeden Lebensmittel- und jeden Gebrauchsgegenständebetrieb ist eine verant-
 
 wortliche Person mit Geschäftsadresse in der Schweiz zu bezeichnen (Art. 2 Abs. 1
-Ziff. 7).36
-2 Ist keine solche bestimmt, so ist für die Produktesicherheit im Betrieb die Betriebsoder Unternehmensleitung verantwortlich.
+Ziff. 7).38
+2 Ist keine solche bestimmt, so ist für die Produktesicherheit im Betrieb die Betriebs-
+
+oder Unternehmensleitung verantwortlich.
+
+38
+
+32
+
+Die Berichtigung vom 2. Mai 2017 betrifft nur den italienischen Text (AS 2017 2695).
+
+Lebensmittel- und Gebrauchsgegenständeverordnung
 
 Art. 74
+
+817.02
 
 Pflicht zur Selbstkontrolle
 
@@ -2183,7 +2201,6 @@ Vertriebsstufen dafür, dass die Anforderungen des Lebensmittelrechts, die in ih
 Tätigkeitsbereich gelten, erfüllt werden.
 
 2 Sie überprüft die Einhaltung dieser Anforderungen oder lässt sie überprüfen und
-
 ergreift erforderlichenfalls umgehend die zur Wiederherstellung des gesetzlichen
 Zustandes notwendigen Massnahmen.
 3 Sie
@@ -2203,11 +2220,6 @@ Art. 75
 Inhalt der Pflicht
 
 Die Pflicht zur Selbstkontrolle beinhaltet insbesondere:
-
-36
-
-32
-
 a.
 
 bei Lebensmittelbetrieben:
@@ -2223,34 +2235,33 @@ b.
 
 bei Gebrauchsgegenständebetrieben:
 1. die Prüfung der Sicherheit der Gebrauchsgegenstände,
-
-Die Berichtigung vom 2. Mai 2017 betrifft nur den italienischen Text (AS 2017 2695).
-
-Lebensmittel- und Gebrauchsgegenständeverordnung
-
-2.
-3.
-4.
-5.
-6.
-c.
-
-817.02
-
-bei Bedarfsgegenständen und kosmetischen Mitteln: die gute Herstellungspraxis,
-die Probenahme und die Analyse,
-bei Bedarfsgegenständen, kosmetischen Mitteln und Spielzeug: die
+2. bei Bedarfsgegenständen und kosmetischen Mitteln: die gute Herstellungspraxis,
+3. die Probenahme und die Analyse,
+4. bei Bedarfsgegenständen, kosmetischen Mitteln und Spielzeug: die
 Rückverfolgbarkeit,
-die Rücknahme und den Rückruf,
-die Dokumentation;
+5. die Rücknahme und den Rückruf,
+6. die Dokumentation;
+
+c.
 
 bei Betrieben, die mit Lebensmitteln oder Gebrauchsgegenständen ausschliesslich Handel betreiben:
 1. die Prüfung der Sicherheit der Lebensmittel oder Gebrauchsgegenstände sowie die Gewährleistung des Täuschungsschutzes,
 2. die Probenahme und die Analyse,
-3. bei Lebensmitteln, Bedarfsgegenständen, kosmetischen Mitteln und
+
+33
+
+817.02
+
+Lebensmittel und Gebrauchsgegenstände
+
+3.
+4.
+5.
+
+bei Lebensmitteln, Bedarfsgegenständen, kosmetischen Mitteln und
 Spielzeug: die Rückverfolgbarkeit,
-4. die Rücknahme und den Rückruf,
-5. die Dokumentation.
+die Rücknahme und den Rückruf,
+die Dokumentation.
 
 2. Abschnitt: Sicherstellung der guten Verfahrenspraxis
 Art. 76
@@ -2260,10 +2271,8 @@ Gute Hygienepraxis
 1 Die gute Hygienepraxis bei Lebensmitteln umfasst alle Massnahmen, die eine
 
 Beeinträchtigung von Rohstoffen, Zwischenprodukten und Halbfabrikaten sowie
-Endprodukten ausschliessen. Sie richtet sich nach den international gültigen Standards des Codex Alimentarius37.
+Endprodukten ausschliessen. Sie richtet sich nach den international gültigen Standards des Codex Alimentarius39.
 2 Zur Sicherstellung der guten Hygienepraxis gehören insbesondere:
-
-37
 
 a.
 
@@ -2296,15 +2305,7 @@ g.
 die Kennzeichnung von Rohstoffen, Zwischenprodukten und Halbfabrikaten
 sowie die Deklaration der Endprodukte.
 
-www.codexalimentarius.org; Recommended international Code of Practice, General
-Principles of Food Hygiene 1-1969; zuletzt geändert 2003.
-
-33
-
-817.02
 Art. 77
-
-Lebensmittel und Gebrauchsgegenstände
 
 Gute Herstellungspraxis
 
@@ -2322,6 +2323,17 @@ bei Gebrauchsgegenständen: diejenigen Aspekte, die gewährleisten, dass die
 Gebrauchsgegenstände in konsistenter Weise hergestellt und überprüft werden, damit sie den für sie geltenden Anforderungen entsprechen.
 
 2 Sie orientiert sich an den branchenüblichen Vorgaben.
+
+39
+
+34
+
+www.codexalimentarius.org; Recommended international Code of Practice, General
+Principles of Food Hygiene 1-1969; zuletzt geändert 2003.
+
+Lebensmittel- und Gebrauchsgegenständeverordnung
+
+817.02
 
 3. Abschnitt:
 Anwendung des HACCP-Systems oder der HACCP-Grundsätze
@@ -2355,8 +2367,6 @@ Gefahren, die für die Sicherheit der Lebensmittel bedeutsam sind, identifiziert
 bewertet und beherrscht.
 2 Die HACCP-Grundsätze umfassen folgende Komponenten:
 
-34
-
 a.
 
 Identifizierung und Bewertung von Gefahren, die vermieden, ausgeschaltet
@@ -2374,10 +2384,6 @@ c.
 
 Festlegung von Höchstwerten («critical limit») auf den genannten Prozessstufen zur Unterscheidung akzeptabler von inakzeptablen Werten zwecks
 Vermeidung, Ausschaltung oder Reduzierung identifizierter Gefahren;
-
-Lebensmittel- und Gebrauchsgegenständeverordnung
-
-817.02
 
 d.
 
@@ -2400,6 +2406,12 @@ Erstellen von Dokumenten und Aufzeichnungen, mit denen nachgewiesen
 werden kann, dass den Vorschriften nach den Buchstaben a–f entsprochen
 wird («documentation»).
 
+35
+
+817.02
+
+Lebensmittel und Gebrauchsgegenstände
+
 3 Überprüfungen nach Absatz 2 Buchstabe f sind regelmässig durchzuführen. Sie
 
 sind unverzüglich durchzuführen, wenn eine Änderung des Produktionsprozesses die
@@ -2412,7 +2424,6 @@ Stand zu halten und während eines angemessenen Zeitraums aufzubewahren.
 4. Abschnitt: Branchenleitlinien
 Art. 80
 1 Die Lebensmittelwirtschaft kann alternativ zur Erfüllung der Anforderungen nach
-
 den Artikeln 76–79 Branchenleitlinien erstellen, sofern damit die gleichen Ziele
 erreicht werden können.
 2 Die Branchenleitlinien bedürfen der Genehmigung durch das BLV.
@@ -2420,7 +2431,7 @@ erreicht werden können.
 
 a.
 
-die einschlägigen Verfahrenskodizes des Codex Alimentarius38 berücksichtigen;
+die einschlägigen Verfahrenskodizes des Codex Alimentarius40 berücksichtigen;
 
 b.
 
@@ -2429,17 +2440,6 @@ die korrekte Umsetzung der Verfahren nach Artikel 78 Absatz 1 sicherstellen.
 4 Sie können für Kleinstbetriebe vereinfachte Anforderungen an die Selbstkontrolle
 
 festlegen.
-
-38
-
-www.codexalimentarius.org; Recommended international Code of Practice, General
-Principles of Food Hygiene 1-1969; zuletzt geändert 2003.
-
-35
-
-817.02
-
-Lebensmittel und Gebrauchsgegenstände
 
 5. Abschnitt: Probenahmen und Analysen
 Art. 81
@@ -2461,7 +2461,19 @@ Eigene Zoonoseuntersuchungen
 
 Lebensmittelbetriebe, die selber Untersuchungen auf Zoonoseerreger durchführen,
 die auch Gegenstand eines Überwachungsprogramms im Sinne von Artikel 11
-Absatz 2 der Verordnung vom 16. Dezember 201639 über den nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände sind, sind verpflichtet:
+
+40
+
+36
+
+www.codexalimentarius.org; Recommended international Code of Practice, General
+Principles of Food Hygiene 1-1969; zuletzt geändert 2003.
+
+Lebensmittel- und Gebrauchsgegenständeverordnung
+
+817.02
+
+Absatz 2 der Verordnung vom 16. Dezember 201641 über den nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände sind, sind verpflichtet:
 a.
 
 Ergebnisse und isolierte Stämme während mindestens dreier Jahre aufzubewahren;
@@ -2503,11 +2515,6 @@ Spielzeug.
 2 Wer mit Produkten nach Absatz 1 handelt, muss der zuständigen kantonalen Voll-
 
 zugsbehörde Auskunft geben können darüber:
-
-39
-
-36
-
 a.
 
 von wem die Produkte bezogen worden sind; und
@@ -2517,17 +2524,13 @@ b.
 an wen sie geliefert worden sind; ausgenommen ist die direkte Abgabe an
 Konsumentinnen und Konsumenten.
 
-SR 817.032
-
-Lebensmittel- und Gebrauchsgegenständeverordnung
-
-817.02
-
 3 Wer mit Lebensmitteln tierischer Herkunft, mit Sprossen oder mit Samen zur
-
 Erzeugung von Sprossen handelt, muss darüber hinaus sicherstellen, dass dem
 Lebensmittelbetrieb, dem die Produkte geliefert werden, und, auf Aufforderung, der
 zuständigen Vollzugsbehörde folgende Informationen zur Verfügung gestellt werden:
+
+41
+
 a.
 
 eine genaue Beschreibung des Produkts;
@@ -2544,6 +2547,14 @@ d.
 
 Name und Adresse der bisherigen Eigentümerin oder des bisherigen Eigentümers, falls es sich dabei nicht um den Lebensmittelbetrieb handelt, von
 dem das Produkt versendet wurde;
+
+SR 817.032
+
+37
+
+817.02
+
+Lebensmittel und Gebrauchsgegenstände
 
 e.
 
@@ -2585,12 +2596,6 @@ a.
 
 die zuständige kantonale Vollzugsbehörde informieren;
 
-37
-
-817.02
-
-Lebensmittel und Gebrauchsgegenstände
-
 b.
 
 die erforderlichen Massnahmen treffen, um die betreffenden Produkte vom
@@ -2608,10 +2613,16 @@ Krankheitsausbrüche in Zusammenhang mit ihrem Lebensmittelbetrieb stehen, so
 hat sie dafür zu sorgen, dass Proben verdächtiger Lebensmittel oder Stämme isolierter Krankheitserreger erhalten bleiben und bei Bedarf den Vollzugsbehörden zugänglich gemacht werden.
 
 3 Sie muss mit den Vollzugsbehörden zusammenarbeiten. Diese können verlangen,
-
 dass ihnen alle zum Beleg der Konformität mit den rechtlichen Vorgaben relevanten
 Informationen und Unterlagen zum betreffenden Produkt in einer Amtssprache des
 Bundes oder in englischer Sprache zur Verfügung gestellt werden.
+
+38
+
+Lebensmittel- und Gebrauchsgegenständeverordnung
+
+817.02
+
 4 Bei
 
 gesundheitsgefährdendem Trinkwasser und bei gesundheitsgefährdendem
@@ -2649,12 +2660,6 @@ Einfuhr von Lebensmitteln und Gebrauchsgegenständen
 1 Lebensmittel und Gebrauchsgegenstände, die in der Schweiz in Verkehr gebracht
 
 werden sollen, müssen bei der Einfuhr die lebensmittelrechtlichen Anforderungen
-38
-
-Lebensmittel- und Gebrauchsgegenständeverordnung
-
-817.02
-
 erfüllen. Das EDI kann Ausnahmen festlegen, insbesondere was den Zeitpunkt
 betrifft, an dem die Kennzeichnungsvorschriften eingehalten sein müssen.
 2 Das BLV kann vorschreiben, dass bestimmte Lebensmittel oder Gebrauchsgegen-
@@ -2662,13 +2667,20 @@ betrifft, an dem die Kennzeichnungsvorschriften eingehalten sein müssen.
 stände nur eingeführt werden dürfen, wenn die zuständige Behörde des Ausfuhrlandes oder eine akkreditierte Stelle mittels einer Bescheinigung die Übereinstimmung
 des Lebensmittels oder Gebrauchsgegenstands mit der schweizerischen Lebensmittelgesetzgebung bestätigt.
 3 Die Einlagerung in ein offenes Zolllager, in ein Lager für Massengüter oder in ein
-
 Zollfreilager gilt als Einfuhr.
+
 Art. 87
 
 Anmeldepflicht
 
 Lebensmittel, Gebrauchsgegenstände, Rohstoffe, Zwischenprodukte und Halbfabrikate, Ausgangsprodukte und Stoffe, die zur Lebensmittelproduktion bestimmt sind,
+
+39
+
+817.02
+
+Lebensmittel und Gebrauchsgegenstände
+
 müssen bei der Ein-, Durch- und Ausfuhr bei den Zollbehörden angemeldet werden.
 Vorbehalten bleiben besondere Bestimmungen in völkerrechtlichen Verträgen.
 Art. 88
@@ -2708,12 +2720,6 @@ schen Lebensmittelgesetzgebung abweichen, sind deutlich als für die Ausfuhr bes
 Bezeichnung ausgeführt werden, müssen den schweizerischen Vorschriften über die
 Verwendung der geografischen Bezeichnung entsprechen.
 
-39
-
-817.02
-
-Lebensmittel und Gebrauchsgegenstände
-
 2. Abschnitt:
 Bei der Einfuhr verstärkt zu kontrollierende Lebensmittel
 Art. 90
@@ -2723,7 +2729,7 @@ Einfuhrmodalitäten
 1 Wer
 
 Lebensmittel einführt, die nach Anhang 1 oder 3 der Verordnung vom
-16. Dezember 201640 über den Vollzug der Lebensmittelgesetzgebung (LMVV)
+16. Dezember 201642 über den Vollzug der Lebensmittelgesetzgebung (LMVV)
 verstärkt kontrolliert werden, muss der für die amtliche Kontrolle zuständigen Behörde elektronisch melden:
 a.
 
@@ -2734,13 +2740,23 @@ b.
 die Art der Sendung.
 
 2 Einfuhren nach Absatz 1 haben über die Flughäfen Zürich oder Genf zu erfolgen.
-3 Für die Meldung ist Teil I des Formulars von Anhang II der Verordnung (EU)
 
-Nr. 669/200941 (gemeinsames Dokument; GDE) auszufüllen und der Vollzugsbehörde des Eingangsorts mindestens einen Arbeitstag vor Ankunft der Sendung zu
+42
+
+40
+
+SR 817.042
+
+Lebensmittel- und Gebrauchsgegenständeverordnung
+
+817.02
+
+3 Für die Meldung ist Teil I des Formulars von Anhang II der Verordnung (EU)
+Nr. 669/200943 (gemeinsames Dokument; GDE) auszufüllen und der Vollzugsbehörde des Eingangsorts mindestens einen Arbeitstag vor Ankunft der Sendung zu
 übermitteln.
 4 Die anmeldepflichtige Person darf Lebensmittel nach Absatz 1 erst nach der Frei-
 
-gabe durch das BLV zur Zollveranlagung nach Artikel 25 ZG42 anmelden.
+gabe durch das BLV zur Zollveranlagung nach Artikel 25 ZG44 anmelden.
 5 Sie muss in der Zollanmeldung die Nummer des GDE und die vom BLV anlässlich
 
 der Kontrolle festgesetzten Gebühren angeben.
@@ -2757,8 +2773,8 @@ nicht möglich ist: geeignete Ausrüstung zur Probenahme (z. B. besondere
 Transportmittel oder Verpackungen).
 
 7 Zusammengesetzte Lebensmittel, die weniger als 20 Prozent von Lebensmitteln
-
 nach Anhang 3 Ziffer 4 LMVV enthalten, werden nach dem Verfahren der Artikel 86 und 87 eingeführt.
+
 Art. 91
 
 Erforderliche Dokumente
@@ -2766,35 +2782,37 @@ Erforderliche Dokumente
 1 Verstärkt zu kontrollierende Lebensmittel nach Artikel 90 Absatz 1 dürfen nur
 
 dann in die Schweiz eingeführt werden, wenn das von der zuständigen Behörde in
-Teil II des Formulars von Anhang II der Verordnung (EU) Nr. 669/200943 ergänzte
+Teil II des Formulars von Anhang II der Verordnung (EU) Nr. 669/200945 ergänzte
 Dokument vorliegt.
-40
-41
+2 Die Probenahme und die Analyse gemäss Teil II des Formulars von Anhang II der
 
-42
+Verordnung (EU) Nr. 669/2009 müssen nach den Bestimmungen der Verordnung
+(EG) Nr. 401/200646 oder nach gleichwertigen Verfahren vorgenommen worden
+sein.
+
 43
 
-40
+44
+45
+46
 
-SR 817.042
 Verordnung (EG) Nr. 669/2009 der Kommission vom 24. Juli 2009 zur Durchführung
 der Verordnung (EG) Nr. 882/2004 des Europäischen Parlaments und des Rates im Hinblick auf verstärkte amtliche Kontrollen bei der Einfuhr bestimmter Futtermittel und Lebensmittel nicht tierischen Ursprungs und zur Änderung der Entscheidung 2006/504/EG,
 ABl. L 194 vom 25.7.2009, S. 11, in der in der EU jeweils verbindlichen Fassung.
 SR 631.0
 Siehe Fussnote zu Art. 90 Abs. 3.
+Verordnung (EG) Nr. 401/2006 der Kommission vom 23. Februar 2006 zur Festlegung
+der Probenahmeverfahren und Analysemethoden für die amtliche Kontrolle des Mykotoxingehalts von Lebensmittel, ABl. L 70 vom 9.3.2006, S. 12; zuletzt geändert durch
+Verordnung (EU) Nr. 519/2014, ABl. L 147 vom 17.5.2014, S. 29.
 
-Lebensmittel- und Gebrauchsgegenständeverordnung
+41
 
 817.02
 
-2 Die Probenahme und die Analyse gemäss Teil II des Formulars von Anhang II der
+Lebensmittel und Gebrauchsgegenstände
 
-Verordnung (EU) Nr. 669/2009 müssen nach den Bestimmungen der Verordnung
-(EG) Nr. 401/200644 oder nach gleichwertigen Verfahren vorgenommen worden
-sein.
 3 Für Lebensmittel, die wegen des Risikos einer erhöhten Aflatoxin-Kontamination
-
-verstärkt zu kontrollieren sind, muss nebst dem GDE eine Genusstauglichkeitsbescheinigung mit den Analyseergebnissen nach Anhang II der Durchführungsverordnung (EU) Nr. 884/201445 vorliegen. Die Genusstauglichkeitsbescheinigung muss
+verstärkt zu kontrollieren sind, muss nebst dem GDE eine Genusstauglichkeitsbescheinigung mit den Analyseergebnissen nach Anhang II der Durchführungsverordnung (EU) Nr. 884/201447 vorliegen. Die Genusstauglichkeitsbescheinigung muss
 von einer bevollmächtigten Person einer in Artikel 5 Absatz 2 der genannten Durchführungsverordnung aufgeführten Stelle ausgefüllt, unterzeichnet und beglaubigt
 worden sein.
 4 Die
@@ -2822,28 +2840,9 @@ Entscheidverfahren
 gegenstände an das EDI oder das BLV übertragen, so hört das EDI beziehungsweise
 das BLV vor einer Verordnungsänderung die interessierten Bundesstellen an.
 2 Kann sich das EDI oder das BLV mit anderen Bundesstellen nicht einigen, so
-
 eröffnet es diesen die vorgesehene Änderung. Jedes Departement kann innerhalb
 von 30 Tagen den Bundesrat zum Entscheid anrufen. Dieser entscheidet über die
 Änderung und beauftragt das EDI, die Verordnung entsprechend zu ändern.
-
-44
-
-45
-
-Verordnung (EG) Nr. 401/2006 der Kommission vom 23. Februar 2006 zur Festlegung
-der Probenahmeverfahren und Analysemethoden für die amtliche Kontrolle des Mykotoxingehalts von Lebensmittel, ABl. L 70 vom 9.3.2006, S. 12; zuletzt geändert durch
-Verordnung (EU) Nr. 519/2014, ABl. L 147 vom 17.5.2014, S. 29.
-Durchführungsverordnung (EU) Nr. 884/2014 der Kommission vom 13. August 2014 zur
-Festlegung besonderer Bedingungen für die Einfuhr bestimmter Futtermittel und Lebensmittel aus bestimmten Drittländern wegen des Risikos einer Aflatoxin-Kontamination und
-zur Aufhebung der Verordnung (EG) Nr. 1152/2009, ABl. L 242 vom 14.8.2014, S. 4, in
-der in der EU jeweils verbindlichen Fassung.
-
-41
-
-817.02
-
-Lebensmittel und Gebrauchsgegenstände
 
 7. Kapitel: Schlussbestimmungen
 Art. 94
@@ -2853,7 +2852,25 @@ Aufhebung und Änderung anderer Erlasse
 1 Die
 
 Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. November
-200546 wird aufgehoben.
+200548 wird aufgehoben.
+47
+
+48
+
+42
+
+Durchführungsverordnung (EU) Nr. 884/2014 der Kommission vom 13. August 2014 zur
+Festlegung besonderer Bedingungen für die Einfuhr bestimmter Futtermittel und Lebensmittel aus bestimmten Drittländern wegen des Risikos einer Aflatoxin-Kontamination und
+zur Aufhebung der Verordnung (EG) Nr. 1152/2009, ABl. L 242 vom 14.8.2014, S. 4, in
+der in der EU jeweils verbindlichen Fassung.
+[AS 2005 5451, 2006 4909, 2007 1469 Anhang 4 Ziff. 47, 2008 789 4377 Anhang 5 Ziff.
+8 5167 6025, 2009 1611, 2010 4611, 2011 5273 Art. 37 5803 Anhang 2 Ziff. II 3, 2012
+4713 6809, 2013 3041 Ziff. I 7 3669, 2014 1691 Anhang 3 Ziff. II 4 2073 Anhang 11
+Ziff. 3, 2015 5201 Anhang Ziff. II 2, 2016 277 Anhang Ziff. 5]
+
+Lebensmittel- und Gebrauchsgegenständeverordnung
+
+817.02
 
 2 Die Änderung anderer Erlasse ist im Anhang geregelt.
 
@@ -2884,24 +2901,17 @@ das Bezeichnen einer verantwortlichen Person mit Geschäftsadresse in der
 Schweiz, wenn die verantwortliche Person bisher eine Geschäftsadresse oder
 Wohnsitz im Ausland hatte (Art. 73 Absatz 1);
 
-e.47 …
+e.49 …
 1bis Eine Übergangsfrist von drei Jahren ab Inkrafttreten dieser Verordnung gilt für
-die Bestimmungen über bei der Einfuhr verstärkt zu kontrollierende Lebensmittel
-(Art. 90 und 91).48
-2 Eine Übergangsfrist von vier Jahren ab Inkrafttreten dieser Verordnung gilt für die
 
+die Bestimmungen über bei der Einfuhr verstärkt zu kontrollierende Lebensmittel
+(Art. 90 und 91).50
+2 Eine Übergangsfrist von vier Jahren ab Inkrafttreten dieser Verordnung gilt für die
 Zusammensetzung, Kennzeichnung und Werbung von Lebensmitteln und Gebrauchsgegenständen, soweit nicht die Übergangsfrist nach Absatz 1 Buchstabe a
 gilt. Nach bisherigem Recht zusammengesetzte und gekennzeichnete Lebensmittel
 oder Gebrauchsgegenstände dürfen nach Ablauf der Übergangsfrist noch bis zur
 Erschöpfung der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
 3 Das EDI kann für einzelne Bereiche abweichende Übergangsfristen vorsehen:
-
-46
-
-47
-48
-
-42
 
 a.
 
@@ -2911,46 +2921,64 @@ b.
 
 wenn der Grundsatz der Verhältnismässigkeit dies gebietet.
 
-[AS 2005 5451, 2006 4909, 2007 1469 Anhang 4 Ziff. 47, 2008 789 4377 Anhang 5 Ziff.
-8 5167 6025, 2009 1611, 2010 4611, 2011 5273 Art. 37 5803 Anhang 2 Ziff. II 3, 2012
-4713 6809, 2013 3041 Ziff. I 7 3669, 2014 1691 Anhang 3 Ziff. II 4 2073 Anhang 11
-Ziff. 3, 2015 5201 Anhang Ziff. II 2, 2016 277 Anhang Ziff. 5]
-Aufgehoben durch Ziff. I der V vom 28. März 2018, mit Wirkung seit 1. Mai 2018
-(AS 2018 1243).
-Eingefügt durch Ziff. I der V vom 28. März 2018, in Kraft seit 1. Mai 2018
-(AS 2018 1243).
-
-Lebensmittel- und Gebrauchsgegenständeverordnung
-
-817.02
-
 4 Nach bisherigem Recht erteilte Bewilligungen bleiben gültig, es sei denn, solche
 
 Bewilligungen seien nach neuem Recht nicht mehr erforderlich.
 5 Bewilligungen, die nach bisherigem Recht unbefristet erteilt worden sind, müssen
 
 bis zum 30. April 2021 erneuert werden. Sie erlöschen, wenn bis zu diesem Zeitpunkt kein Antrag auf Erneuerung gestellt wird.
+
+49
+50
+
+Aufgehoben durch Ziff. I der V vom 28. März 2018, mit Wirkung seit 1. Mai 2018
+(AS 2018 1243).
+Eingefügt durch Ziff. I der V vom 28. März 2018, in Kraft seit 1. Mai 2018
+(AS 2018 1243).
+
+43
+
+817.02
+Art. 95a51
+
+Lebensmittel und Gebrauchsgegenstände
+
+Übergangsbestimmung zur Änderung vom 16. April 2020
+
+Nach Artikel 12 Absätze 1bis und 1ter gekennzeichnete Lebensmittel dürfen nach
+Ablauf der Geltungsdauer dieser Bestimmungen noch bis zur Erschöpfung der
+Bestände an Konsumentinnen und Konsumenten abgegeben werden.
 Art. 96
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Mai 2017 in Kraft.
 
-43
+51
+
+44
+
+Eingefügt durch Ziff. I der V vom 16. April 2020, in Kraft seit 17. April 2020
+(AS 2020 1243).
+
+Lebensmittel- und Gebrauchsgegenständeverordnung
 
 817.02
-
-Lebensmittel und Gebrauchsgegenstände
-
 Anhang
 (Art. 94 Abs. 2)
 
 Änderung anderer Erlasse
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…49
+…52
 
-49
-
-44
+52
 
 Die Änderungen können unter AS 2017 283 konsultiert werden.
+
+45
+
+817.02
+
+46
+
+Lebensmittel und Gebrauchsgegenstände
