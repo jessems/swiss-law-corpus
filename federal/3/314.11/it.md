@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/93"
 title: "Ordinanza del 16 gennaio 2019 concernente le multe disciplinari (OMD)"
 short: "OMD"
 lang: "it"
-version: "2020-04-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20200402/it/pdf-a/fedlex-data-admin-ch-eli-cc-2019-93-20200402-it-pdf-a.pdf"
+version: "2020-04-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20200417/it/pdf-a/fedlex-data-admin-ch-eli-cc-2019-93-20200417-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente le multe disciplinari
 314.11
 
 (OMD)
-del 16 gennaio 2019 (Stato 2 aprile 2020)
+del 16 gennaio 2019 (Stato 17 aprile 2020)
 
 Il Consiglio federale svizzero,
 visti gli articoli 5 capoverso 1 e 15 della legge del 18 marzo 20161 sulle multe
@@ -2747,9 +2747,9 @@ e munizioni (art. 34 cpv. 1 lett. n LArm)
 18
 19
 
-Aggiornato dalla correzione del 19 nov. 2019 (RU 2019 3681), dal n. II delle O del
-27 mar. 2020 (RU 2020 1101) e del 1° apr. 2020, in vigore dal 2 apr. 2020 (RU 2020
-1137).
+Aggiornato dalla correzione del 19 nov. 2019 (RU 2019 3681), dai n. II delle O del
+27 mar. 2020 (RU 2020 1101), del 1° apr. 2020 (RU 2020 1137) e del 16 apr. 2020,
+in vigore dal 17 apr. 2020 (RU 2020 1245).
 RS 142.20
 RS 142.31
 RS 241
@@ -3414,7 +3414,12 @@ metri dalle altre persone negli assembramenti fino a 5 persone
 100
 
 15003. Violazione delle restrizioni del traffico transfrontaliero delle persone
-(art. 4 cpv. 4 e 10f cpv. 2 lett. c ordinanza 2 COVID-19)
+e delle merci (art. 4 cpv. 4 e 10f cpv. 2 lett. c ordinanza 2 COVID-19)
+
+100
+
+15004. Violazione del divieto del turismo degli acquisti (art. 3a e
+10f cpv. 2 lett. d ordinanza 2 COVID-19)
 
 100
 
@@ -3436,6 +3441,9 @@ Allegato 3
 Modifica di altri atti normativi
 Gli atti normativi qui appresso sono modificati come segue:
 ...39
+Violazione delle restrizioni del traffico transfrontaliero delle persone e delle merci
+(art. 4 cpv. 4 e 10f cpv. 2 lett. c ordinanza 2 COVID-19)
+Violazione del divieto del turismo degli acquisti (art. 3a e 10f cpv. 2 lett. d ordinanza 2 COVID-19)
 
 39
 
