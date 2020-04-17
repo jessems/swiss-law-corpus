@@ -1,19 +1,18 @@
 ---
 jurisdiction: "TG"
 number: "172.31"
-title: "Reglement des Regierungsrates über den Einsatz der Informatik"
+title: "Informatikreglement"
 lang: "de"
-version: "2014-06-01"
-source: "https://www.lexfind.ch/tolv/184609/de"
+version: "2020-04-18"
+source: "https://www.lexfind.ch/tolv/201883/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18444"
 format: "pdf"
 ---
 
 172.31
 
-Reglement des Regierungsrates über den Einsatz der
-Informatik
-vom 17. Dezember 1991 (Stand 1. Juni 2014)
+Informatikreglement * (ITR)
+vom 17. Dezember 1991 (Stand 18. April 2020)
 
 1. Allgemeines
 § 1
@@ -41,26 +40,25 @@ Verarbeitung, Auswertung, Aufbewahrung, Übertragung und Verbreitung von Informa
 § 3a *
 Leitbild
 1 Das Informatik-Leitbild legt die strategischen Vorgaben für den Informatik-Einsatz, die Grundsätze der Projektabwicklung sowie die Beschaffungsstrategie fest.
+§ 4
+Handbuch
+1 Das Amt für Informatik erstellt ein Informatik-Handbuch, welches laufend nachzuführen ist. *
 
 * Änderungstabelle am Schluss des Erlasses
 
 1
 
 172.31
-§ 4
 
-Reglement des RR - Informatik
+ITR
 
-Handbuch
-
-Das Amt für Informatik erstellt ein Informatik-Handbuch, welches laufend nachzuführen ist. *
-2 Das Handbuch erläutert die für den Anwender wesentlichen Fragen insbesondere
+Das Handbuch erläutert die für den Anwender wesentlichen Fragen insbesondere
 im Zusammenhang mit den strategischen Vorgaben, der Projektabwicklung sowie
 der Beschaffung und dem Unterhalt von Informatik-Systemen. *
 3 Neue strategische Vorgaben sowie neue Hard- und Software-Standards können
 dem Anwender gegenüber nur geltend gemacht werden, nachdem sie im Handbuch
 veröffentlicht wurden.
-1
+2
 
 § 5
 Datenschutz
@@ -83,25 +81,23 @@ Bereiche verantwortlich.
 Beschaffung von Hard- und Software
 1 Die Beschaffung von Hard- und Software erfolgt nach den im Leitbild und Handbuch enthaltenen strategischen und operativen Vorgaben. *
 2 Abweichungen sind in der Regel nur zulässig, soweit keine übergeordneten Interessen in bezug auf den Datenaustausch entgegenstehen.
-
-2
-
-Reglement des RR - Informatik
-
-172.31
-
-Bei der Software-Beschaffung sind folgende Grundsätze zu beachten:
+3 Bei der Software-Beschaffung sind folgende Grundsätze zu beachten:
 1.
 die Lösung soll möglichst kostengünstig sein, wobei neben Investitions- und
 Schulungskosten insbesondere auch die Folgekosten zu berücksichtigen sind;
 2.
 die Zusammenarbeit insbesondere mit anderen Kantonen ist zu fördern;
+
+2
+
+ITR
+
+172.31
+
 3.
 das Amt für Informatik stellt die Möglichkeit für Eigenentwicklungen sicher.
 4 Für Offertanfragen und Bestellungen von Informatikmitteln ist ausschliesslich das
 Amt für Informatik zuständig. *
-3
-
 § 9
 Verwendung fremder Hard- und Software
 1 Die Verwendung von Hard- und Software, für welche der Kanton keine
@@ -124,11 +120,11 @@ Lenkungsausschüsse.
 § 11 *
 Entscheidungsinstanzen
 1 Departementsübergreifende Projekte (Konzernprojekte) sowie Departements- oder
-Amtsprojekte über Fr. 200 000.- genehmigt der Regierungsrat.
-2 Departements- oder Amtsprojekte über Fr. 50 000.- bis Fr. 200 000.- genehmigt
-der zuständige Departementschef im Einvernehmen mit dem Amt für Informatik.
-3 Departements- oder Amtsprojekte bis Fr. 50 000.- genehmigt der Chef des Amtes
-für Informatik im Einvernehmen mit dem zuständigen Departements- oder Amtschef.
+Amtsprojekte über Fr. 200'000 genehmigt der Regierungsrat.
+2 Departements- oder Amtsprojekte über Fr. 50'000 bis Fr. 200'000 genehmigt der
+zuständige Departementschef im Einvernehmen mit dem Amt für Informatik.
+3 Departements- oder Amtsprojekte bis Fr. 50'000 genehmigt der Chef des Amtes für
+Informatik im Einvernehmen mit dem zuständigen Departements- oder Amtschef.
 4 Massgebend sind die Nettopreise für das Gesamtprojekt ohne Folgekosten.
 5 Projektgenehmigungen erfolgen unter dem Vorbehalt der Budgetgenehmigung
 durch den Grossen Rat.
@@ -136,18 +132,18 @@ durch den Grossen Rat.
 Informatik-Kommission
 1 Die Informatik-Kommission ist organisatorisch dem Departement für Inneres und
 Volkswirtschaft angegliedert. *
+2 Sie setzt sich zusammen aus dem Präsidenten, je einem Vertreter der Departemente, der Staatskanzlei und der Gerichte sowie den Chefs des Amtes für Informatik, der
+Finanzverwaltung, des Personalamtes, der Büromaterial-, Lehrmittel- und Drucksachenzentrale und des Staatsarchivs. *
 
 3
 
 172.31
 
-Reglement des RR - Informatik
+ITR
 
-Sie setzt sich zusammen aus dem Präsidenten, je einem Vertreter der Departemente, der Staatskanzlei und der Gerichte sowie den Chefs des Amtes für Informatik, der
-Finanzverwaltung, des Personalamtes, der Büromaterial-, Lehrmittel- und Drucksachenzentrale und des Staatsarchivs. *
-3 Der Generalsekretär des Departementes für Inneres und Volkswirtschaft ist Präsident der Informatik-Kommission. Der Chef des Departementes für Inneres und
+Der Generalsekretär des Departementes für Inneres und Volkswirtschaft ist Präsident der Informatik-Kommission. Der Chef des Departementes für Inneres und
 Volkswirtschaft nimmt nach Möglichkeit an den Sitzungen teil. *
-2
+3
 
 § 13
 Aufgaben der Informatik-Kommission
@@ -176,24 +172,27 @@ Informatik;
 4.
 Förderung der informatikgerechten Organisation in den Ämtern und Anstalten
 ihres Bereiches.
+4 Die Koordinatoren treffen sich periodisch unter der Leitung des Amtes für Informatik.
 
 4
-
-Reglement des RR - Informatik
 
 172.31
 
-Die Koordinatoren treffen sich periodisch unter der Leitung des Amtes für Informatik.
-4
+ITR
 
-§ 15a * Betriebskommission Büroinformationssysteme
-1 Die Betriebskommission Büroinformationssysteme (BK BIS) ist organisatorisch
+§ 15a *
+
+Betriebskommission Büroinformationssysteme
+
+Die Betriebskommission Büroinformationssysteme (BK BIS) ist organisatorisch
 dem Departement für Inneres und Volkswirtschaft angegliedert und wird von diesem
 gewählt. *
 2 Sie setzt sich zusammen aus dem Vorsitzenden, den Koordinatoren und Koordinatorinnen, dem Chef des Amtes für Informatik, einem Vertreter des Staatsarchivs, des
 Personalamtes sowie dem Abteilungsleiter Konzern und Ämter des Amtes für Informatik, letzterer mit beratender Stimme. *
 3 Vorsitzender ist der Generalsekretär des Departementes für Inneres und Volkswirtschaft. *
 4 Die Leiter von Projekten, die in enger Beziehung zu den Büroinformationssystemen stehen, nehmen während der Projektdauer in der BK BIS Einsitz.
+1
+
 § 15b * Aufgaben
 1 Die BK BIS erarbeitet strategische und operative Vorgaben für den Einsatz der Bü roinformationssysteme und stellt deren Umsetzung sicher. Im Einverständnis mit der
 Generalsekretärenkonferenz ist sie befugt, Querschnittsprozesse zu definieren,
@@ -220,7 +219,7 @@ das Amt für Informatik für die Ausbreitung, technische Betreuung und Entwicklu
 172.31
 § 16 *
 
-Reglement des RR - Informatik
+ITR
 
 Lenkungsausschüsse
 
@@ -256,14 +255,14 @@ Benutzer ein. Der Chef des Amtes für Informatik bestimmt den Projektleiter Info
 § 20
 Finanzielle Bestimmungen
 1 Das Handbuch legt fest, für welche Informatik-Projekte vom Anwender eine Gegenüberstellung von Kosten und Nutzen zu erstellen ist. *
-2 Hard- und Software ist in einem Zeitraum von fünf Jahren abzuschreiben.
+2 … *
 § 21 *
 
 6
 
 …
 
-Reglement des RR - Informatik
+ITR
 
 172.31
 
@@ -272,22 +271,18 @@ Reglement des RR - Informatik
 Auseinandersetzungen
 1 Bei Auseinandersetzungen zwischen Anwendern und Informatikorganen entscheidet der Chef des Departementes für Inneres und Volkswirtschaft nach Rücksprache
 mit dem Chef des Departementes, welchem der Anwender angehört. *
-§ 23
-Aufhebung bisherigen Rechtes
-1 Das Reglement des Regierungsrates über den Einsatz der Informatik vom 19. September 1989 wird aufgehoben.
-§ 24
-Inkrafttreten
-1 Dieses Reglement tritt am 1. Juni 1992 in Kraft.
+§ 23–24 * …
 
 7
 
 172.31
 
-Reglement des RR - Informatik
+ITR
 
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+Erlasstitel
 § 3a
 § 4 Abs. 1
 § 4 Abs. 2
@@ -315,13 +310,17 @@ Erlass
 § 17 Abs. 2
 § 19
 § 20 Abs. 1
+§ 20 Abs. 2
 § 21
 § 22 Abs. 1
+§ 23
+§ 24
 
 8
 
 Beschluss
 17.12.1991
+07.04.2020
 13.12.1994
 13.12.1994
 13.12.1994
@@ -349,11 +348,15 @@ Beschluss
 13.12.1994
 13.12.1994
 13.12.1994
+07.04.2020
 27.03.2001
 29.04.2014
+07.04.2020
+07.04.2020
 
 Inkrafttreten
 01.06.1992
+18.04.2020
 01.01.1995
 01.01.1995
 01.01.1995
@@ -381,11 +384,15 @@ Inkrafttreten
 01.01.1995
 01.01.1995
 01.01.1995
+18.04.2020
 31.03.2001
 01.06.2014
+18.04.2020
+18.04.2020
 
 Änderung
 Erstfassung
+geändert
 eingefügt
 geändert
 geändert
@@ -414,10 +421,14 @@ geändert
 geändert
 geändert
 aufgehoben
+aufgehoben
 geändert
+aufgehoben
+aufgehoben
 
 Amtsblatt
 1/1992
+16/2020
 50/1994
 50/1994
 50/1994
@@ -444,5 +455,8 @@ Amtsblatt
 50/1994
 50/1994
 50/1994
+16/2020
 13/2001
 19/2014
+16/2020
+16/2020
