@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/832"
 title: "Ordonnance de l'OSAV du 18 décembre 2017 instituant des mesures contre la propagation de la peste porcine africaine par les échanges d'importation, de transit et d'exportation aves les États membres de l'Union européenne, l'Islande et la Norvège"
 lang: "fr"
-version: "2020-04-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20200402/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20200402-fr-pdf-a.pdf"
+version: "2020-04-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20200418/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20200418-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ instituant des mesures contre la propagation de la peste
 porcine africaine par les échanges d’importation, de transit
 et d’exportation avec les États membres de l’Union
 européenne, l’Islande et la Norvège1
-du 18 décembre 2017 (Etat le 2 avril 2020)
+du 18 décembre 2017 (Etat le 18 avril 2020)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 vu l’art. 24, al. 3, let. a, de la loi du 1er juillet 1966 sur les épizooties2,
@@ -128,13 +128,13 @@ Introduit par le ch. I de l’O de l’OSAV du 13 juin 2018, en vigueur depuis l
 (RO 2018 2327).
 Nouvelle teneur selon le ch. I de l’O de l’OSAV du 17 oct. 2018, en vigueur depuis le
 19 oct. 2018 (RO 2018 3455).
-Nouvelle teneur selon le ch. I de l’O de l’OSAV du 31 mars 2020, en vigueur depuis le
-2 avr. 2020 (RO 2020 1145).
+Nouvelle teneur selon le ch. I de l’O de l’OSAV du 16 avr. 2020, en vigueur depuis le
+18 avr. 2020 (RO 2020 1261).
 Décision d’exécution 2014/709/UE de la Commission du 9 octobre 2014 concernant
 des mesures zoosanitaires de lutte contre la peste porcine africaine dans certains États
 membres et abrogeant la décision d’exécution 2014/178/UE, JO L 295 du 11.10.2014,
-p. 63; modifiée en dernier lieu par la décision d’exécution (UE) 2020/451, JO L 94
-du 27.3.2020, p. 23
+p. 63; modifiée en dernier lieu par la décision d’exécution (UE) 2020/514, JO L 110 I
+du 8.4.2020, p. 1.
 Directive 2002/60/CE du Conseil du 27 juin 2002 établissant des dispositions spécifiques
 pour la lutte contre la peste porcine africaine et modifiant la directive 92/119/CEE, en ce
 qui concerne la maladie de Teschen et la peste porcine africaine, JO L 192 du 20.7.2002,
@@ -226,7 +226,6 @@ Production agricole
 Annexe24
 (art. 3 à 6)
 
-États membres et zones concernés
 1
 
 Zones réglementées conformément à la décision d’exécution
@@ -247,7 +246,7 @@ Décision d’exécution 2014/709/UE de la Commission du
 la peste porcine africaine dans certains États membres et abrogeant
 la décision d’exécution 2014/178/UE, JO L 295 du 11.10.2014,
 p. 63; modifiée en dernier lieu par la décision d’exécution
-(UE) 2020/451, JO L 94 du 27.3.2020, p. 23
+(UE) 2020/514, JO L 110 I du 8.4.2020, p. 1
 
 L’annexe de la décision d’exécution précitée classe certaines zones des États membres concernés dans les quatre parties ci-après en fonction du risque d’introduction
 du virus de la peste porcine africaine:
@@ -272,19 +271,21 @@ Zone réglementée en raison d’exploitations porcines et de la population
 de sangliers contaminées, dans laquelle la maladie est endémique
 
 États membres dont certaines zones sont réglementées dans la partie I
-Des zones réglementées dans la partie I de l’annexe de la décision d’exécution
-2014/709/UE ont été délimitées dans les États membres de l’UE suivants:
+Des zones réglementées dans la partie I de l’annexe de la décision d’exécution 2014/
+709/UE ont été délimitées dans les États membres de l’UE suivants:
 Belgique
 Estonie
 Grèce
 Hongrie
+Lettonie
+Lituanie
+Pologne
 24
 
 4
 
-Nouvelle teneur selon le ch. II de l’O de l’OSAV du 27 août 2019 (RO 2019 2665). Mise
-à jour par le ch. I de l’O de l’OSAV du 19 fév. 2020 (RO 2020 505) et le ch. II de l’O de
-l’OSAV du 31 mars 2020, en vigueur depuis le 2 avr. 2020 (RO 2020 1145).
+Nouvelle teneur selon le ch. II de l’O de l’OSAV du 16 avr. 2020, en vigueur depuis le
+18 avr. 2020 (RO 2020 1261).
 
 Mesures contre la propagation de la peste porcine africaine par
 les échanges d’importation, de transit et d’exportation avec
@@ -292,9 +293,6 @@ les États membres de l’UE, l’Islande et la Norvège. O de l’OSAV
 
 916.443.107
 
-Lettonie
-Lituanie
-Pologne
 Slovaquie
 
 États membres dont certaines zones sont réglementées dans la partie II
@@ -323,46 +321,32 @@ Des zones réglementées dans la partie IV de l’annexe de la décision d’ex�
 2014/709/UE ont été délimitées dans l’État membre de l’UE suivant:
 Italie
 
-5
-
-916.443.107
-
 2
-
-Production agricole
 
 Zones infectées
 
 Aucune zone infectée selon la directive 2002/60/CE25 n’a été délimitée dans les
 États membres de l’UE, hors des zones mentionnées au ch. 1.
+25
+
+Voir note de bas de page relative à l’art. 2, let. b.
+
+5
+
+916.443.107
 
 3
 
+Production agricole
+
 Zones de protection et zones de surveillance
 
-Les États membres de l’UE et les zones de protection et de surveillance selon la
-directive 2002/60/CE26 hors des zones mentionnées au ch. 1 sont inscrits dans la
-décision d’exécution suivante:
-Acte de l’UE
+Aucune zone de protection et de surveillance selon la directive 2002/60/CE26 n’ont
+étés délimitées dans les États membres de l’UE, hors des zones mentionnées au
+ch. 1.
 
-Titre et date de publication de l’acte et dates de publication des actes modificateurs
-
-Décision d’exécution
-(UE) 2020/209
-
-Décision d’exécution (UE) 2020/209 de la Commission
-du 14 février 2020 concernant certaines mesures provisoires
-de protection contre la peste porcine africaine en Grèce, version
-du JO L 43 du 17.2.2020 p. 74
-
-Des zones de protection et de surveillance ont été délimitées dans l’État membre de
-l’UE suivant:
-Grèce
-
-25
 26
 
 6
 
-Voir note de bas de page relative à l’art. 2, let. b.
 Voir note de bas de page relative à l’art. 2, let. b.
