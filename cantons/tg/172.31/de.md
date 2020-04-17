@@ -1,19 +1,21 @@
 ---
 jurisdiction: "TG"
 number: "172.31"
-title: "Reglement des Regierungsrates über den Einsatz der Informatik"
+title: "Informatikreglement"
 lang: "de"
-version: "2014-06-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/172.31/versions/995/show_as_json"
+version: "2020-04-18"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/172.31/versions/1776/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18444"
 format: "lexwork"
 ---
 
 172.31
 
-Reglement des Regierungsrates über den Einsatz der Informatik
+Informatikreglement \*
 
-vom 17.12.1991 (Stand 01.06.2014)
+(ITR)
+
+vom 17.12.1991 (Stand 18.04.2020)
 
 # 1. Allgemeines
 
@@ -99,11 +101,11 @@ vom 17.12.1991 (Stand 01.06.2014)
 
 ###### § 11 \* Entscheidungsinstanzen
 
-<sup>1</sup> Departementsübergreifende Projekte (Konzernprojekte) sowie Departements- oder Amtsprojekte über Fr. 200 000.- genehmigt der Regierungsrat.
+<sup>1</sup> Departementsübergreifende Projekte (Konzernprojekte) sowie Departements- oder Amtsprojekte über Fr. 200'000 genehmigt der Regierungsrat.
 
-<sup>2</sup> Departements- oder Amtsprojekte über Fr. 50 000.- bis Fr. 200 000.- genehmigt der zuständige Departementschef im Einvernehmen mit dem Amt für Informatik.
+<sup>2</sup> Departements- oder Amtsprojekte über Fr. 50'000 bis Fr. 200'000 genehmigt der zuständige Departementschef im Einvernehmen mit dem Amt für Informatik.
 
-<sup>3</sup> Departements- oder Amtsprojekte bis Fr. 50 000.- genehmigt der Chef des Amtes für Informatik im Einvernehmen mit dem zuständigen Departements- oder Amtschef.
+<sup>3</sup> Departements- oder Amtsprojekte bis Fr. 50'000 genehmigt der Chef des Amtes für Informatik im Einvernehmen mit dem zuständigen Departements- oder Amtschef.
 
 <sup>4</sup> Massgebend sind die Nettopreise für das Gesamtprojekt ohne Folgekosten.
 
@@ -211,7 +213,7 @@ vom 17.12.1991 (Stand 01.06.2014)
 
 <sup>1</sup> Das Handbuch legt fest, für welche Informatik-Projekte vom Anwender eine Gegenüberstellung von Kosten und Nutzen zu erstellen ist. \*
 
-<sup>2</sup> Hard- und Software ist in einem Zeitraum von fünf Jahren abzuschreiben.
+<sup>2</sup> … \*
 
 ###### § 21 \* …
 
@@ -221,13 +223,7 @@ vom 17.12.1991 (Stand 01.06.2014)
 
 <sup>1</sup> Bei Auseinandersetzungen zwischen Anwendern und Informatikorganen entscheidet der Chef des Departementes für Inneres und Volkswirtschaft nach Rücksprache mit dem Chef des Departementes, welchem der Anwender angehört. \*
 
-###### § 23 Aufhebung bisherigen Rechtes
-
-<sup>1</sup> Das Reglement des Regierungsrates über den Einsatz der Informatik vom 19. September 1989 wird aufgehoben.
-
-###### § 24 Inkrafttreten
-
-<sup>1</sup> Dieses Reglement tritt am 1. Juni 1992 in Kraft.
+###### § 23–24 \* …
 
 1/1992
 
@@ -236,6 +232,7 @@ vom 17.12.1991 (Stand 01.06.2014)
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 17.12.1991 | 01.06.1992 | Erstfassung | 1/1992 |
+| Erlasstitel | 07.04.2020 | 18.04.2020 | geändert | 16/2020 |
 | § 3a | 13.12.1994 | 01.01.1995 | eingefügt | 50/1994 |
 | § 4 Abs. 1 | 13.12.1994 | 01.01.1995 | geändert | 50/1994 |
 | § 4 Abs. 2 | 13.12.1994 | 01.01.1995 | geändert | 50/1994 |
@@ -263,5 +260,8 @@ vom 17.12.1991 (Stand 01.06.2014)
 | § 17 Abs. 2 | 13.12.1994 | 01.01.1995 | geändert | 50/1994 |
 | § 19 | 13.12.1994 | 01.01.1995 | geändert | 50/1994 |
 | § 20 Abs. 1 | 13.12.1994 | 01.01.1995 | geändert | 50/1994 |
+| § 20 Abs. 2 | 07.04.2020 | 18.04.2020 | aufgehoben | 16/2020 |
 | § 21 | 27.03.2001 | 31.03.2001 | aufgehoben | 13/2001 |
 | § 22 Abs. 1 | 29.04.2014 | 01.06.2014 | geändert | 19/2014 |
+| § 23 | 07.04.2020 | 18.04.2020 | aufgehoben | 16/2020 |
+| § 24 | 07.04.2020 | 18.04.2020 | aufgehoben | 16/2020 |
