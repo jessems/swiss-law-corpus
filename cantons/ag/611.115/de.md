@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "611.115"
 title: "Verordnung über die Verwendung der Mittel des Swisslos-Fonds"
 lang: "de"
-version: "2014-03-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/611.115/versions/1950/show_as_json"
+version: "2020-04-20"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/611.115/versions/2843/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/400"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Verwendung der Mittel des Swisslos-Fonds \*
 
 (Swisslos-Fonds-Verordnung, SLFV)
 
-Vom 13.09.1999 (Stand 01.03.2014)
+Vom 13.09.1999 (Stand 20.04.2020)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -42,7 +42,8 @@ beschliesst:
 - c) \* für die Denkmalpflege, die Archäologie und den Ortsbildschutz;
 - d) \* für den Natur- und Umweltschutz;
 - e) \* für die Katastrophenhilfe, die humanitäre Hilfe und für Vorhaben der Entwicklungszusammenarbeit;
-- f) \* für wissenschaftliche und für soziale Vorhaben von allgemeinem Interesse.
+- f) \* für wissenschaftliche und für soziale Vorhaben von allgemeinem Interesse;
+- g) \* zur subsidiären Abfederung der durch die Bekämpfung des Coronavirus (COVID-19) entstandenen finanziellen Schäden von natürlichen und juristischen Personen, die gemeinnützigen und wohltätigen Zwecken dienende Vorhaben realisieren und die grundsätzlich die übrigen Voraussetzungen dieser Verordnung erfüllen.
 
 ###### § 3 Grundsätze für die Ausrichtung von Beiträgen
 
@@ -64,6 +65,8 @@ beschliesst:
 
 <sup>4</sup> Beiträge können auch in Form von zinslosen oder verzinslichen Darlehen gewährt werden. Die Verzinsung richtet sich nach den Bestimmungen des Finanzrechts. \*
 
+<sup>5</sup> Für Gesuche um Beiträge gemäss § 2 Abs. 2 lit. g sind die Grundsätze für die Ausrichtung von Beiträgen unbeachtlich. Gesuchstellerinnen und Gesuchsteller müssen ihren Wohnsitz beziehungsweise Sitz im Kanton Aargau haben. \*
+
 # 2. Verfahren
 
 ###### § 4 Beitragsgesuch
@@ -73,6 +76,8 @@ beschliesst:
 <sup>2</sup> Dem Gesuch sind alle sachdienlichen Unterlagen, mindestens aber ein Kostenvoranschlag und ein Finanzierungsplan beizulegen. Es ist anzugeben, an welche Stellen ebenfalls Beitragsgesuche gerichtet wurden.
 
 <sup>3</sup> Das zuständige Departement prüft die Unterlagen auf Vollständigkeit und kann die Vorlage weiterer Unterlagen wie Statuten, Jahresrechnungen, Pläne, Verträge usw. verlangen.
+
+<sup>4</sup> Über Gesuche um Beiträge gemäss § 2 Abs. 2 lit. g entscheidet das Departement Bildung, Kultur und Sport. \*
 
 ###### § 5 Nachträgliche Gesuche
 
@@ -240,6 +245,10 @@ Pfirter
 | 22.01.2014 | 01.03.2014 | § 14 | aufgehoben | 2014/1-04 |
 | 22.01.2014 | 01.03.2014 | § 14a | eingefügt | 2014/1-04 |
 | 22.01.2014 | 01.03.2014 | § 15 Abs. 1 | geändert | 2014/1-04 |
+| 15.04.2020 | 20.04.2020 | § 2 Abs. 2, lit. f) | geändert | 2020/5--10 |
+| 15.04.2020 | 20.04.2020 | § 2 Abs. 2, lit. g) | eingefügt | 2020/5--10 |
+| 15.04.2020 | 20.04.2020 | § 3 Abs. 5 | eingefügt | 2020/5--10 |
+| 15.04.2020 | 20.04.2020 | § 4 Abs. 4 | eingefügt | 2020/5--10 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -267,6 +276,8 @@ Pfirter
 | § 2 Abs. 2, lit. d) | 22.01.2014 | 01.03.2014 | geändert | 2014/1-04 |
 | § 2 Abs. 2, lit. e) | 22.01.2014 | 01.03.2014 | geändert | 2014/1-04 |
 | § 2 Abs. 2, lit. f) | 22.01.2014 | 01.03.2014 | geändert | 2014/1-04 |
+| § 2 Abs. 2, lit. f) | 15.04.2020 | 20.04.2020 | geändert | 2020/5--10 |
+| § 2 Abs. 2, lit. g) | 15.04.2020 | 20.04.2020 | eingefügt | 2020/5--10 |
 | § 3 Abs. 1 | 05.12.2012 | 01.08.2013 | geändert | 2013/1-17 |
 | § 3 Abs. 1, lit. a) | 22.01.2014 | 01.03.2014 | geändert | 2014/1-04 |
 | § 3 Abs. 2 | 22.01.2014 | 01.03.2014 | geändert | 2014/1-04 |
@@ -276,7 +287,9 @@ Pfirter
 | § 3 Abs. 3, lit. c) | 22.01.2014 | 01.03.2014 | eingefügt | 2014/1-04 |
 | § 3 Abs. 3<sup>bis</sup> | 22.01.2014 | 01.03.2014 | eingefügt | 2014/1-04 |
 | § 3 Abs. 4 | 22.01.2014 | 01.03.2014 | geändert | 2014/1-04 |
+| § 3 Abs. 5 | 15.04.2020 | 20.04.2020 | eingefügt | 2020/5--10 |
 | § 4 Abs. 1 | 05.12.2012 | 01.08.2013 | geändert | 2013/1-17 |
+| § 4 Abs. 4 | 15.04.2020 | 20.04.2020 | eingefügt | 2020/5--10 |
 | § 6 | 22.01.2014 | 01.03.2014 | Titel geändert | 2014/1-04 |
 | § 6 Abs. 1 | 22.01.2014 | 01.03.2014 | geändert | 2014/1-04 |
 | § 6 Abs. 1<sup>bis</sup> | 22.01.2014 | 01.03.2014 | eingefügt | 2014/1-04 |
