@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "177.550"
 title: "Decreto esecutivo concernente l’operato procedurale delle Autorità amministrative cantonali e comunali e delle Autorità giudiziarie amministrative e civili in tempo di emergenza epidemiologica da COVID-19"
 lang: "it"
-version: "2020-03-20"
-source: "https://www.lexfind.ch/tolv/184210/it"
+version: "2020-04-20"
+source: "https://www.lexfind.ch/tolv/186874/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32352"
 format: "pdf"
 ---
@@ -39,47 +39,64 @@ richiamato l’art. 40b della legge sulla promozione della salute e il coordinam
 del 26 febbraio 2007,
 decreta:
 
-1Nell’ambito dell’applicazione delle procedure amministrative e civili, le Autorità
-Art. 1
-amministrative cantonali e comunali e le Autorità giudiziarie sono tenute a dar seguito ai compiti
-essenziali e non prorogabili, rinunciando ad attività non urgenti e non assolutamente necessarie
-per il loro buon funzionamento.
+1Nell’ambito dell’applicazione delle procedure amministrative, le Autorità amministrative
+Art. 11
+cantonali e comunali e le Autorità giudiziarie amministrative sono tenute a dar seguito ai compiti
+essenziali e non prorogabili, rinunciando ad attività non urgenti e non assolutamente necessarie per
+il loro buon funzionamento.
 2Sono in particolare considerati compiti essenziali e non prorogabili, i provvedimenti di natura
-superprovvisionale e provvisionale e le decisioni di natura supercautelare e cautelare e quelli la
-cui ritardata trattazione può produrre un pregiudizio difficilmente riparabile alle parti o allo Stato.
+superprovvisionale e provvisionale e quelli la cui ritardata trattazione può produrre un pregiudizio
+difficilmente riparabile alle parti o allo Stato.
 
-Art. 2
+Art. 22
 Le udienze, i sopralluoghi e ogni ulteriore atto procedurale che comporta la presenza o
-l’intervento delle parti, previsti o da tenersi in ambito di procedimenti amministrativi e civili presso
-le Autorità amministrative cantonali e comunali e le Autorità giudiziarie che non sono essenziali e
-prorogabili, sono sospesi e rinviati d’ufficio a data successiva al 19 aprile 2020.
-Art. 3
-I termini pendenti alla data di emissione del presente decreto, in ambito amministrativo
-e civile, fissati dalle Autorità amministrative cantonali e comunali e dalle Autorità giudiziarie, così
-come i termini di qualsiasi natura fissati dal diritto cantonale o comunale e quelli determinati
+l’intervento delle parti, previsti o da tenersi in ambito di procedimenti amministrativi e civili presso le
+Autorità amministrative cantonali e comunali e le Autorità giudiziarie si possono tenere solo nel
+rispetto delle raccomandazioni delle autorità federali e cantonali concernenti l’igiene e il
+distanziamento sociale.
+1I termini pendenti alla data di emissione del presente decreto in ambito amministrativo
+Art. 33
+fissati dalle Autorità amministrative cantonali e comunali e dalle Autorità giudiziarie amministrative,
+così come i termini di qualsiasi natura fissati dal diritto cantonale o comunale e quelli determinati
 mediante pubblicazione nel Foglio ufficiale o nel Bollettino ufficiale delle leggi, sono sospesi fino al
-19 aprile 2020 compreso. Gli effetti della sospensione sono regolati dal diritto procedurale
-applicabile. È riservato quanto disposto al punto 5 della risoluzione governativa n. 1428 del 16
-marzo 2020.
+26 aprile 2020 incluso. Gli effetti della sospensione sono regolati dal diritto procedurale applicabile.
+2Il capoverso 1 non si applica ai termini per l’esercizio del diritto di iniziativa e di referendum a livello
+cantonale e comunale.
 1Le Autorità amministrative cantonali e comunali e le Autorità giudiziarie amministrative
 Art. 4
-e civili devono astenersi di principio dal notificare decisioni fino al 19 aprile 2020 compreso.
-2Continuano a poter essere notificate le decisioni che rivestono carattere urgente e non
-prorogabile e, compatibilmente con l’esigenza di assicurare la protezione della salute pubblica e le
-risorse a disposizione, quelle non contenziose, quelle di volontaria giurisdizione come pure quelle
-ritenute importanti per garantire il buon funzionamento delle attività delle amministrazioni.
+devono astenersi di principio dal notificare decisioni fino al 26 aprile 2020.4
+
+Art. modificato dal DE 17.4.2020; in vigore dal 20.4.2020 - BU 2020, 142.
+Art. modificato dal DE 17.4.2020; in vigore dal 20.4.2020 - BU 2020, 142.
+3 Art. modificato dal DE 17.4.2020; in vigore dal 20.4.2020 - BU 2020, 142.
+4 Cpv. modificato dal DE 17.4.2020; in vigore dal 20.4.2020 - BU 2020, 142.
+1
+2
 
 1
 
-150.250
+177.550
+1bisLe
+
+Autorità giudiziarie civili notificano le decisioni secondo le indicazioni del Magistrato
+responsabile. Esse possono attendere di principio a intimare decisioni che per loro natura sono
+procrastinabili senza pregiudizio per gli interessi collettivi e delle parti coinvolte.5
+
+2Continuano a poter essere notificate le decisioni che rivestono carattere urgente e non prorogabile
+e, compatibilmente con l’esigenza di assicurare la protezione della salute pubblica e le risorse a
+disposizione, quelle non contenziose, quelle di volontaria giurisdizione come pure quelle ritenute
+importanti per garantire il buon funzionamento delle attività delle amministrazioni.
+
 Art. 5
 Il presente decreto esecutivo è pubblicato nel sito internet del Cantone (pubblicazione
-straordinaria ex art. 9 LPU) ed entra immediatamente in vigore1.
+straordinaria ex art. 9 LPU) ed entra immediatamente in vigore6.
 Pubblicato straordinariamente nel sito internet del Cantone il 20 marzo 2020 e ordinariamente nel
 BU 2020, 84.
 
-1
+5
+6
 
 2
 
+Cpv. introdotto dal DE 17.4.2020; in vigore dal 20.4.2020 - BU 2020, 142.
 Entrata in vigore: 20 marzo 2020 - BU 2020, 84.
