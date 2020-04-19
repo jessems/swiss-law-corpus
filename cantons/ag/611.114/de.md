@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "611.114"
 title: "Verordnung über die Verwendung der Mittel des Swisslos-Sportfonds"
 lang: "de"
-version: "2015-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/611.114/versions/2121/show_as_json"
+version: "2020-04-20"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/611.114/versions/2842/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1718"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Verwendung der Mittel des Swisslos-Sportfonds
 
 (Swisslos-Sportfonds-Verordnung, SLSFV)
 
-Vom 20.05.2015 (Stand 01.08.2015)
+Vom 20.05.2015 (Stand 20.04.2020)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -222,6 +222,12 @@ beschliesst:
 
 <sup>2</sup> Rechnungen für Sportgeräte und -material, die vor dem 1. August 2011 ausgestellt wurden, können dem BKS innert fünf Jahren seit der Ausstellung eingereicht werden. Rechnungen, die zwischen dem 1. August 2011 und dem 31. Juli 2013 ausgestellt wurden, können bis am 31. Juli 2016 eingereicht werden.
 
+###### § 23a \* Sonderregelung COVID-19
+
+<sup>1</sup> Zur subsidiären Abfederung der durch die Bekämpfung des Coronavirus (COVID-19) entstandenen finanziellen Schäden von natürlichen und juristischen Personen können unter der Voraussetzung von § 1 Abs. 1 Unterstützungsbeiträge geleistet werden.
+
+<sup>2</sup> Dasselbe gilt für Athletinnen und Athleten des Nachwuchsleistungs- und des Spitzensports gemäss § 13 Abs. 1 sowie für regionale und nationale Trainingsstützpunkte im Kanton Aargau gemäss § 13 Abs. 3.
+
 ###### § 24 Inkrafttreten
 
 <sup>1</sup> Diese Verordnung tritt am 1. August 2015 in Kraft.
@@ -245,12 +251,14 @@ Grünenfelder
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 20.05.2015 | 01.08.2015 | Erlass | Erstfassung | 2015/3-18 |
+| 15.04.2020 | 20.04.2020 | § 23a | eingefügt | 2020/5-10 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 20.05.2015 | 01.08.2015 | Erstfassung | 2015/3-18 |
+| § 23a | 15.04.2020 | 20.04.2020 | eingefügt | 2020/5-10 |
 
 [^1]: SAR 612.310
 [^2]: SR 415.0
