@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "113.2"
 title: "Verordnung über COVID-19-Massnahmen: Gerichte"
 lang: "de"
-version: "2020-03-17"
-source: "https://www.lexfind.ch/tolv/184164/de"
+version: "2020-04-20"
+source: "https://www.lexfind.ch/tolv/191399/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32329"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über COVID-19-Massnahmen: Gerichte
-vom 17. März 2020 (Stand 17. März 2020)
+vom 17. März 2020 (Stand 20. April 2020)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 in Erwägung der Verordnung 2 des Schweizerischen Bundesrates in der
@@ -28,9 +28,8 @@ Zweck
 
 1
 
-Zur Bewältigung der ausserordentlichen Lage werden die Organisation der
-kantonalen Gerichte und das verwaltungsgerichtliche Verfahren bis zum
-19. April 2020 gemäss den nachstehenden Bestimmungen angepasst.
+Zur Bewältigung der ausserordentlichen Lage wird die Organisation der
+kantonalen Gerichte gemäss den nachstehenden Bestimmungen angepasst. *
 Art. 2
 
 Zirkularbeschlüsse
@@ -40,19 +39,14 @@ Zirkularbeschlüsse
 In Abweichung von Art. 52 Abs. 1 des Justizgesetzes 2) können die Gerichte
 in allen Fällen auf dem Zirkularweg entscheiden, wenn das Gesetz keine
 Verhandlung vorschreibt.
-Art. 3
+2
 
-Stillstand der Fristen
-
-1
-
-In Abweichung von Art. 7 Abs. 1 lit. a des Gesetzes über die Verwaltungsrechtspflege3) gilt folgende Regelung:
+Diese Bestimmung ist anwendbar, solange der ordentliche Betrieb der Gerichte durch Massnahmen des Bundes zur Bewältigung der COVID-19-Epidemie beeinträchtigt wird, längstens aber bis zum 16. März 2021. *
+Art. 3–4 * …
 1)
 
 KV (bGS 111.1)
 bGS 145.31
-3)
-VRPG (bGS 143.1)
 * vgl. Änderungstabelle am Schluss des Erlasses
 Lf. Nr. / Abl. 1397 / 2020, S. 350
 2)
@@ -63,32 +57,72 @@ Lf. Nr. / Abl. 1397 / 2020, S. 350
 
 Ausserrhodische Gesetzessammlung
 
-Im Verfahren vor Obergericht stehen gesetzliche und richterlich nach Tagen
-bestimmte Fristen vom 17. März 2020 bis 19. April 2020 still.
-Art. 4
-1
-
-Die Anwendung folgender Bestimmungen wird ausgesetzt:
-
-a)
-b)
-c)
-d)
-
-3)
-
-Vorübergehende Aufhebung abweichender Fristbestimmungen
-Art. 66 Abs. 3 des Gesetzes über die Einführung des Schweizerischen Zivilgesetzbuches3);
-Art. 188 Abs. 5 des Steuergesetzes4);
-Art. 4 Abs. 4 des Gesetzes über das öffentliche Beschaffungswesen5);
-Art. 110 Abs. 3 des Gesetzes über die Raumplanung und das Baurecht6).
-
-EG zum ZGB (bGS 211.1)
-bGS 621.11
-5)
-bGS 712.1
-6)
-Baugesetz (bGS 721.1)
-4)
+Änderungstabelle - Nach Beschluss
+Beschluss
+14.04.2020
+14.04.2020
+14.04.2020
+14.04.2020
 
 2
+
+Inkrafttreten
+20.04.2020
+20.04.2020
+20.04.2020
+20.04.2020
+
+Element
+Art. 1 Abs. 1
+Art. 2 Abs. 2
+Art. 3
+Art. 4
+
+Änderung
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+
+Lf. Nr. / Abl.
+1401 / 2020, S. 494
+1401 / 2020, S. 494
+1401 / 2020, S. 494
+1401 / 2020, S. 494
+
+Ausserrhodische Gesetzessammlung
+
+113.2
+
+Änderungstabelle - Nach Artikel
+Element
+Art. 1 Abs. 1
+Art. 2 Abs. 2
+Art. 3
+Art. 4
+
+Beschluss
+14.04.2020
+14.04.2020
+14.04.2020
+14.04.2020
+
+Inkrafttreten
+20.04.2020
+20.04.2020
+20.04.2020
+20.04.2020
+
+Änderung
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+
+Lf. Nr. / Abl.
+1401 / 2020, S. 494
+1401 / 2020, S. 494
+1401 / 2020, S. 494
+1401 / 2020, S. 494
+
+3
