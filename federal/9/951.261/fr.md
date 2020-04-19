@@ -4,8 +4,8 @@ sr: "951.261"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/194"
 title: "Ordonnance du 25 mars 2020 sur l'octroi de crédits et de cautionnements solidaires à la suite du coronavirus (Ordonnance sur les cautionnements solidaires liés au COVID-19, OCaS-COVID-19)"
 lang: "fr"
-version: "2020-04-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/194/20200410/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-194-20200410-fr-pdf-a.pdf"
+version: "2020-04-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/194/20200420/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-194-20200420-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance
 sur l’octroi de crédits et de cautionnements solidaires
 à la suite du coronavirus
 (Ordonnance sur les cautionnements solidaires liés au COVID-19)
-du 25 mars 2020 (Etat le 10 avril 2020)
+du 25 mars 2020 (Etat le 20 avril 2020)
 
 Le Conseil fédéral suisse,
 vu l’art. 185, al. 3, de la Constitution1,
@@ -337,6 +337,11 @@ bancaire, du secret fiscal et du secret de fonction.
 
 tents de la Confédération et des cantons ainsi que la BNS peuvent s’échanger les
 données nécessaires à l’accomplissement des tâches visées par la présente ordonnance. Le requérant doit donner son accord pour un tel échange de données.
+3 L’Office fédéral de la statistique publie sur Internet les données relatives aux
+
+caractères clés des entités IDE. L’accord exigé de certaines entités IDE pour la
+publication des données relatives à leurs caractères clés conformément à l’art. 11,
+al. 3, de la loi fédérale du 18 juin 2010 sur le numéro d’identification des entreprises4 n’est pas requis.5
 Art. 13
 
 Amortissement et taux d’intérêt maximum
@@ -377,7 +382,21 @@ Obligations d’informer des banques
 
 Les banques participantes informent les organisations de cautionnement au moins
 deux fois par an sur les retards de paiement relatifs aux amortissements et aux intérêts concernant les crédits cautionnés au sens des art. 3 et 4.
+
+4
+5
+
+6
+
+RS 431.03
+Introduit par l’art. 21 de l’O COVID-19 insolvabilité du 16 avr. 2020, en vigueur du
+20 avr. au 25 sept. 2020 au plus tard (RO 2020 1233).
+
+O sur les cautionnements solidaires liés au COVID-19
+
 Art. 15
+
+951.261
 
 Recouvrements
 
@@ -390,14 +409,7 @@ prend toutes les mesures pour récupérer la somme due.
 coûts vérifiables résultant du recouvrement du montant de la créance, à
 l’exception des frais propres de l’organisation de cautionnement, peuvent être portés
 en déduction.
-
-6
-
-O sur les cautionnements solidaires liés au COVID-19
-
 Art. 16
-
-951.261
 
 Convention entre la Confédération et l’organisation de
 cautionnement
@@ -468,23 +480,28 @@ Décomptes et rapport au Conseil fédéral
 
 décomptes et les pièces dont il a besoin pour déterminer le montant des contributions
 aux pertes et aux frais administratifs.
-2 Le SECO fixe le montant des contributions aux pertes et aux frais administratifs.
-3 Le DEFR informe annuellement le Conseil fédéral du résultat de son activité de
-surveillance et de contrôle prévue par les art. 17 et 18 de l’ordonnance du 12 juin
-2015 sur les aides financières aux organisations de cautionnement en faveur des
-PME4.
-
-4
-
-RS 951.251
-
 7
 
 951.261
 
-Section 5
-
 Instituts de crédit
+
+2 Le SECO fixe le montant des contributions aux pertes et aux frais administratifs.
+3 Le DEFR informe annuellement le Conseil fédéral du résultat de son activité de
+surveillance et de contrôle prévue par les art. 17 et 18 de l’ordonnance du 12 juin
+2015 sur les aides financières aux organisations de cautionnement en faveur des
+PME6.
+
+Art. 18a7
+
+Responsabilité
+
+Si un crédit est utilisé dans un but exclu par l’art. 6, les organes du requérant et
+toutes les personnes qui s’occupent de sa gestion ou de sa liquidation répondent
+personnellement et solidairement à l’égard des autres créanciers, de la banque créancière, de l’organisation de cautionnement et de la Confédération du dommage qu’ils
+leur causent.
+
+Section 5
 
 PostFinance SA
 
@@ -495,7 +512,7 @@ atténuer les conséquences du COVID-19.
 
 crédits cautionnés au sens de l’art. 3 jusqu’à un montant de 500 000 francs uniquement en vertu de la présente ordonnance. Au surplus, l’interdiction d’octroyer des
 crédits visée à l’art. 3, al. 3, de la loi du 17 décembre 2010 sur l’organisation de la
-Poste5 s’applique.
+Poste8 s’applique.
 
 Section 6
 
@@ -516,6 +533,21 @@ cette dernière enregistre la créance dans ses systèmes.
 3 Pour la rétrocession de la créance à la banque, le moment déterminant est celui où
 
 la BNS enregistre la rétrocession de la créance ou efface la créance dans ses systèmes.
+6
+7
+8
+
+8
+
+RS 951.251
+Introduit par l’art. 21 de l’O COVID-19 insolvabilité du 16 avr. 2020, en vigueur du
+20 avr. au 25 sept. 2020 au plus tard (RO 2020 1233).
+RS 783.1
+
+O sur les cautionnements solidaires liés au COVID-19
+
+951.261
+
 4 Chaque jour ouvrable bancaire, la BNS confirme à la banque l’état des créances de
 
 crédit transférées. Ces confirmations n’ont qu’une importance déclaratoire.
@@ -537,22 +569,13 @@ qui ont été cédées.
 2 Les banques sont en outre tenues d’annoncer dans le délai usuel tout amortisse-
 
 ment lié aux créances de crédit cédées à la BNS.
-5
-
-8
-
-RS 783.1
-
-O sur les cautionnements solidaires liés au COVID-19
 
 Section 7
-
-951.261
 
 Disposition pénale
 
 Art. 23
-À moins qu’il n’ait commis une infraction plus grave au sens du code pénal6, est
+À moins qu’il n’ait commis une infraction plus grave au sens du code pénal9, est
 puni d’une amende de 100 000 francs au plus quiconque, intentionnellement, obtient
 un crédit en vertu de la présente ordonnance en fournissant de fausses indications ou
 utilise les fonds en dérogation à l’art. 6, al. 3.
@@ -566,7 +589,7 @@ Art. 24
 Perte de capital et surendettement
 
 Pour le calcul de la couverture du capital et des réserves au sens de l’art. 725, al. 1,
-du code des obligations (CO)7 et pour le calcul d’un surendettement au sens de
+du code des obligations (CO)10 et pour le calcul d’un surendettement au sens de
 l’art. 725, al. 2, CO, les crédits cautionnés au sens de l’art. 3 ne sont pas pris en
 compte en tant que capitaux de tiers jusqu’au 31 mars 2022.
 Art. 25
@@ -576,8 +599,8 @@ Entrée en vigueur et durée de validité
 1 La présente ordonnance entre en vigueur le 26 mars 2020 à 0 h 00.
 2 Elle a effet pendant six mois au plus à compter de la date de l’entrée en vigueur.
 
-6
-7
+9
+10
 
 RS 311.0
 RS 220
@@ -608,10 +631,10 @@ Instituts de crédit
 O sur les cautionnements solidaires liés au COVID-19
 
 951.261
-Annexe 28
+Annexe 211
 (art. 3, al. 3 et 5)
 
-8
+11
 
 Nouvelle teneur selon le ch. I de l’O du DFF du 9 avr. 2020, en vigueur depuis le 10 avr.
 2020 (RO 2020 1207).
@@ -622,10 +645,10 @@ Nouvelle teneur selon le ch. I de l’O du DFF du 9 avr. 2020, en vigueur depuis
 
 Instituts de crédit
 
-Annexe 39
+Annexe 312
 (art. 4, al. 3)
 
-9
+12
 
 14
 
