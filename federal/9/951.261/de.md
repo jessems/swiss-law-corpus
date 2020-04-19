@@ -4,8 +4,8 @@ sr: "951.261"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/194"
 title: "Verordnung vom 25. März 2020 zur Gewährung von Krediten und Solidarbürgschaften infolge des Coronavirus (Covid-19-Solidarbürgschaftsverordnung, Covid-19-SBüV)"
 lang: "de"
-version: "2020-04-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/194/20200410/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-194-20200410-de-pdf-a.pdf"
+version: "2020-04-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/194/20200420/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-194-20200420-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 zur Gewährung von Krediten und Solidarbürgschaften
 in Folge des Coronavirus
 (COVID-19-Solidarbürgschaftsverordnung)
-vom 25. März 2020 (Stand am 10. April 2020)
+vom 25. März 2020 (Stand am 20. April 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 185 Absatz 3 der Bundesverfassung1,
@@ -317,6 +317,11 @@ und der Kantone sowie die SNB untereinander die notwendigen Daten austau-
 Kreditinstitute
 
 schen. Der Gesuchsteller oder die Gesuchstellerin hat diesem Datenaustausch zuzustimmen.
+3 Das Bundesamt für Statistik veröffentlicht auf dem Internet die Daten zu den
+Kernmerkmalen aller UID-Einheiten. Die von bestimmten UID-Einheiten gemäss
+Artikel 11 Absatz 3 des Bundesgesetzes vom 18. Juni 20104 über die UnternehmensIdentifikationsnummer erforderliche Zustimmung zur Veröffentlichung der Daten
+ihrer Kernmerkmale ist nicht erforderlich.5
+
 Art. 13
 
 Amortisation und Höchstzinssatz
@@ -360,6 +365,20 @@ Wiedereingänge
 
 alle Vorkehrungen zu treffen, die nötig sind, um den Forderungsbetrag wiedereinzubringen.
 2 Die Wiedereingänge gehen an den Bund.
+
+4
+5
+
+6
+
+SR 431.03
+Eingefügt durch Art. 21 der COVID-19-Verordnung Insolvenzrecht vom 16. April 2020,
+in Kraft seit 20. April bis längstens 25. Sept. 2020 (AS 2020 1233).
+
+COVID-19-Solidarbürgschaftsverordnung
+
+951.261
+
 3 Kosten,
 
 die bei der Wiedereinbringung des Forderungsbetrags entstehen und
@@ -372,12 +391,6 @@ Vertrag des Bundes mit den Bürgschaftsorganisationen
 1 Das WBF schliesst mit jeder Bürgschaftsorganisation einen öffentlich-rechtlichen
 
 Vertrag über die Bürgschaftsgewährung zur Bekämpfung der wirtschaftlichen Auswirkungen der COVID-19-Pandemie ab.
-6
-
-COVID-19-Solidarbürgschaftsverordnung
-
-951.261
-
 2 Im Vertrag werden insbesondere festgelegt:
 
 a.
@@ -440,20 +453,26 @@ Abrechnungen und Berichterstattung an den Bundesrat
 
 sowie die Unterlagen, die dieses zur Festlegung des Verlust- und des Verwaltungskostenbeitrags benötigt.
 2 Das SECO setzt die Höhe des Beitrags der Verlusttragung und der Verwaltungskosten fest.
-3 Das WBF informiert den Bundesrat jährlich über das Ergebnis der Aufsichts- und
-
-Kontrolltätigkeit nach den Artikeln 17 und 18 der Verordnung vom 12. Juni 20154
-über die Finanzhilfen an Bürgschaftsorganisationen für KMU.
-
-4
-
-SR 951.251
 
 7
 
 951.261
 
 Kreditinstitute
+
+3 Das WBF informiert den Bundesrat jährlich über das Ergebnis der Aufsichts- und
+
+Kontrolltätigkeit nach den Artikeln 17 und 18 der Verordnung vom 12. Juni 20156
+über die Finanzhilfen an Bürgschaftsorganisationen für KMU.
+Art. 18a7
+
+Haftung
+
+Wird ein Kredit für einen nach Artikel 6 unzulässigen Zweck verwendet, so sind die
+Organe sowie alle mit der Geschäftsführung oder der Liquidation der Darlehensnehmerin oder des Darlehensnehmers befassten Personen sowohl gegenüber den
+Gläubigerinnen und Gläubigern des Unternehmens, der kreditgebenden Bank, der
+Bürgschaftsorganisation sowie gegenüber dem Bund persönlich und solidarisch für
+den Schaden verantwortlich.
 
 5. Abschnitt: PostFinance AG
 Art. 19
@@ -463,7 +482,7 @@ Abfederung der Auswirkungen des Coronavirus teilnehmen.
 2 Sie ist berechtigt, ihren vor dem 26. März 2020 bestehenden Kunden und Kundin-
 
 nen Kredite ausschliesslich nach Massgabe dieser Verordnung von bis zu 500 000
-Franken zu gewähren, die nach Artikel 3 verbürgt sind. Im Übrigen gilt das Kreditvergabeverbot nach Artikel 3 Absatz 3 des Postorganisationsgesetzes vom 17. Dezember 20105.
+Franken zu gewähren, die nach Artikel 3 verbürgt sind. Im Übrigen gilt das Kreditvergabeverbot nach Artikel 3 Absatz 3 des Postorganisationsgesetzes vom 17. Dezember 20108.
 
 6. Abschnitt: Refinanzierung durch die SNB
 Art. 20
@@ -483,6 +502,21 @@ welchem sie die Forderung in ihren Systemen erfasst.
 die Rückübertragung der Forderung auf die Bank ist derjenige Zeitpunkt
 massgebend, in welchem die SNB die Rückübertragung der Forderung in ihren
 Systemen erfasst oder löscht.
+
+6
+7
+8
+
+8
+
+SR 951.251
+Eingefügt durch Art. 21 der COVID-19-Verordnung Insolvenzrecht vom 16. April 2020,
+in Kraft seit 20. April bis längstens 25. Sept. 2020 (AS 2020 1233).
+SR 783.1
+
+COVID-19-Solidarbürgschaftsverordnung
+
+951.261
 
 4 Die SNB bestätigt der Bank an jedem Bankwerktag den Bestand der übertragenen
 
@@ -504,19 +538,10 @@ Kreditverträge, betreffend die abgetretenen Kreditforderungen zu übermitteln.
 2 Banken sind zudem verpflichtet, jede Amortisationszahlung betreffend die abgetre-
 
 tenen Kreditforderungen der SNB innert geschäftsüblicher Frist zu melden.
-5
-
-8
-
-SR 783.1
-
-COVID-19-Solidarbürgschaftsverordnung
-
-951.261
 
 7. Abschnitt: Strafbestimmung
 Art. 23
-Sofern keine schwerere strafbare Handlung nach dem Strafgesetzbuch6 vorliegt,
+Sofern keine schwerere strafbare Handlung nach dem Strafgesetzbuch9 vorliegt,
 wird mit Busse bis zu 100 000 Franken bestraft, wer vorsätzlich mit falschen Angaben einen Kredit nach dieser Verordnung erwirkt oder die Kreditmittel in Abweichung von Artikel 6 Absatz 3 verwendet.
 
 8. Abschnitt: Schlussbestimmungen
@@ -524,7 +549,7 @@ Art. 24
 
 Kapitalverlust und Überschuldung
 
-Für die Berechnung der Deckung von Kapital und Reserven nach Artikel 725 Absatz 1 des Obligationenrechts (OR)7 und für die Berechnung einer Überschuldung
+Für die Berechnung der Deckung von Kapital und Reserven nach Artikel 725 Absatz 1 des Obligationenrechts (OR)10 und für die Berechnung einer Überschuldung
 nach Artikel 725 Absatz 2 OR werden Kredite, welche gestützt auf Artikel 3 verbürgt werden, bis zum 31. März 2022 nicht als Fremdkapital berücksichtigt.
 Art. 25
 
@@ -533,8 +558,8 @@ Inkrafttreten und Geltungsdauer
 1 Diese Verordnung tritt am 26. März 2020 um 0.00 Uhr in Kraft.
 2 Sie gilt längstens für die Dauer von sechs Monaten ab Inkrafttreten.
 
-6
-7
+9
+10
 
 SR 311.0
 SR 220
@@ -565,10 +590,10 @@ Kreditinstitute
 COVID-19-Solidarbürgschaftsverordnung
 
 951.261
-Anhang 28
+Anhang 211
 (Art. 3 Abs. 3 und 5)
 
-8
+11
 
 Fassung gemäss Ziff. I der V des EFD vom 9. April 2020, in Kraft seit 10. April 2020
 (AS 2020 1207).
@@ -579,10 +604,10 @@ Fassung gemäss Ziff. I der V des EFD vom 9. April 2020, in Kraft seit 10. April
 
 Kreditinstitute
 
-Anhang 39
+Anhang 312
 (Art. 4 Abs. 3)
 
-9
+12
 
 14
 
