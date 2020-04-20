@@ -1,75 +1,44 @@
 ---
 jurisdiction: "SG"
 number: "455.30"
-title: "Regierungsbeschluss über den Beitritt des Kantons St.Gallen zur Interkantonalen Vereinbarung über die Aufsicht sowie die Bewilligung und Ertragsverwendung von interkantonal oder gesamtschweizerisch durchgeführten Lotterien und Wetten"
+title: "Regierungsbeschlusses über den Beitritt zum Gesamtschweizerischen Geldspielkonkordat (GSK)"
 lang: "de"
-version: "2005-05-24"
-source: "https://www.lexfind.ch/tolv/184912/de"
+version: "2020-04-21"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/455.30/versions/3086/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16699"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung des Kantons St.Gallen
-
 455.30
 
-Regierungsbeschluss
-über den Beitritt des Kantons St.Gallen zur Interkantonalen
-Vereinbarung über die Aufsicht sowie die Bewilligung und
-Ertragsverwendung von interkantonal oder gesamtschweizerisch
-durchgeführten Lotterien und Wetten
-vom 3. Mai 2005 (Stand 24. Mai 2005)
+Regierungsbeschlusses über den Beitritt zum Gesamtschweizerischen Geldspielkonkordat (GSK)
 
-Die Regierung des Kantons St.Gallen
-erlässt
-gestützt auf Art. 74 Abs. 2 Bst. a der Kantonsverfassung vom 10. Juni 2001 1
-als Beschluss:2
-Ziff. 1
-Der Kanton St.Gallen tritt der Interkantonalen Vereinbarung über die Aufsicht
-sowie die Bewilligung und Ertragsverwendung von interkantonal oder gesamtschweizerisch durchgeführten Lotterien und Wetten 3 auf 1. Januar 2006 bei.
-1
+vom 02.07.2019 (Stand 21.04.2020)
 
-Ziff. 2
-1
+###### Ziff. 1
 
-1
-2
-3
+<sup>1</sup> Der Kanton St.Gallen tritt dem Gesamtschweizerischen Geldspielkonkordat (GSK) vom 20. Mai 2019 bei.
 
-Dieser Erlass untersteht der Genehmigung des Kantonsrates.
+###### Ziff. 2
 
-sGS 111.1.
-In Vollzug ab 24. Mai 2005.
-sGS 455.31.
+<sup>1</sup> Dieser Erlass bedarf der Genehmigung des Kantonsrates.[^1]
 
-nGS 41–57
+###### Ziff. 3
 
-455.30
+<sup>1</sup> Dieser Erlass wird ab Vollzugsbeginn des entsprechenden Genehmigungsbeschlusses des Kantonsrates angewendet.
 
-* Änderungstabelle - Nach Bestimmung
-Bestimmung
-Erlass
+nGS 2020-112
 
-Änderungstyp
-Grunderlass
+# \* Änderungstabelle - Nach Bestimmung
 
-nGS-Fundstelle
-41–57
+| Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 2020-112 | 02.07.2019 | 21.04.2020 |
 
-Erlassdatum Vollzugsbeginn
-03.05.2005
-24.05.2005
+# \* Änderungstabelle - Nach Erlassdatum
 
-* Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn Bestimmung
-03.05.2005
-24.05.2005
-Erlass
+| Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
+|---|---|---|---|---|
+| 02.07.2019 | 21.04.2020 | Erlass | Grunderlass | 2020-112 |
 
-2
-
-Änderungstyp
-Grunderlass
-
-nGS-Fundstelle
-41–57
+[^1]: Art. 65 Bst. c KV, sGS 111.1.
