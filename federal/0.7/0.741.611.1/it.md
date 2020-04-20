@@ -4,13 +4,13 @@ sr: "0.741.611.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1933_1933_1933"
 title: "Protocollo del 5 luglio 1978 alla Convenzione relativa al contratto di trasporto internazionale di merci su strada (CMR)"
 lang: "it"
-version: "2016-02-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1933_1933_1933/20160223/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1933_1933_1933-20160223-it-pdf-a.pdf"
+version: "2020-04-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1933_1933_1933/20200421/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1933_1933_1933-20200421-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.741.611.1
-Traduzione1
+Traduzione
 
 Protocollo
 alla Convenzione relativa al contratto
@@ -19,17 +19,17 @@ Conchiuso a Ginevra il 5 luglio 1978
 Adesione della Svizzera con strumento depositato il 10 ottobre 1983
 Entrato in vigore per la Svizzera l’8 gennaio 1984
 
-(Stato 23 febbraio 2016)
+(Stato 21 aprile 2020)
 
 Le Parti al presente protocollo,
 Essendo Parti alla Convenzione relativa al contratto di trasporto internazionale di
-merci su strada (CMR) adottata a Ginevra il 19 maggio 19562,
+merci su strada (CMR) adottata a Ginevra il 19 maggio 19561,
 hanno convenuto quanto segue:
 
 Art. 1
-Ai fini del presente protocollo, per «Convenzione» si intende la Convenzione relativa al contratto di trasporto internazionale di merci su strada (CMR)3.
+Ai fini del presente protocollo, per «Convenzione» si intende la Convenzione relativa al contratto di trasporto internazionale di merci su strada (CMR).
 Art. 2
-L’articolo 23 della Convenzione viene modificato come segue4:
+L’articolo 23 della Convenzione viene modificato come segue2:
 1)
 
 il paragrafo 3 viene sostituito con il seguente testo:
@@ -38,22 +38,19 @@ il paragrafo 3 viene sostituito con il seguente testo:
 
 alla fine di detto articolo, vengono aggiunti i seguenti paragrafi 7, 8 e 9:
 
-…
-…
+...
+...
 
 Disposizioni finali
 Art. 3
 1. Il presente Protocollo sarà aperto alla firma degli Stati firmatari della Convenzione o che vi hanno aderito e sono o membri della Commissione economica europea o
 vi sono ammessi a titolo consultivo in conformità al paragrafo 8 del mandato di detta
 Commissione.
+
 RU 1983 1933
 1
-Dal testo originale francese.
+RS 0.741.611
 2
-RS 0.741.611
-3
-RS 0.741.611
-4
 Le mod. possono essere consultate alla RU 1983 1933.
 
 1
@@ -196,7 +193,7 @@ In fede di che i sottoscritti, debitamente autorizzati, hanno firmato il present
 
 Contratto di trasporto internazionale. Prot.
 
-Campo d’applicazione il 23 febbraio 20165
+Campo d’applicazione il 21 aprile 20203
 Stati partecipanti
 
 Ratifica
@@ -209,6 +206,7 @@ Belarus
 Belgio
 Ceca, Repubblica
 Cipro
+Croazia
 Danimarca
 Estonia
 Finlandia
@@ -225,11 +223,12 @@ Lettonia
 Libano
 Lituania
 Lussemburgo
-Macedonia
+Macedonia del Nord
 Malta
 Moldova
 Norvegia
-Paesi Bassia
+Paesi Bassi a
+Pakistan
 Polonia
 Portogallo
 Regno Unito
@@ -239,8 +238,6 @@ Isola di Man
 Romania*
 Russia
 Slovacchia
-Slovenia
-Spagna
 
 12 gennaio
 9 giugno
@@ -249,6 +246,7 @@ Spagna
 6 giugno
 29 giugno
 2 luglio
+31 gennaio
 20 maggio
 17 dicembre
 15 maggio
@@ -270,6 +268,7 @@ Spagna
 31 maggio
 31 agosto
 28 gennaio
+30 maggio
 23 novembre
 22 agosto
 5 ottobre
@@ -279,10 +278,8 @@ Spagna
 4 maggio
 3 febbraio
 20 febbraio
-21 novembre
-11 ottobre
 
-5
+3
 
 Entrata in vigore
 
@@ -293,6 +290,7 @@ Entrata in vigore
 1983 A
 2006 A
 2003 A
+2017 A
 1980
 1993 A
 1980
@@ -314,6 +312,7 @@ Entrata in vigore
 2007 A
 1984 A
 1986 A
+2019 A
 2010 A
 1989 A
 1979
@@ -323,8 +322,6 @@ Entrata in vigore
 1981
 2016 A
 2008 A
-2013 A
-1982 A
 
 12 aprile
 7 settembre
@@ -333,6 +330,7 @@ Entrata in vigore
 4 settembre
 27 settembre
 30 settembre
+1° maggio
 28 dicembre
 17 marzo
 28 dicembre
@@ -354,6 +352,7 @@ Entrata in vigore
 29 agosto
 29 novembre
 28 aprile
+28 agosto
 21 febbraio
 20 novembre
 28 dicembre
@@ -363,8 +362,6 @@ Entrata in vigore
 2 agosto
 3 maggio
 20 maggio
-19 febbraio
-9 gennaio
 
 2007
 2006
@@ -373,6 +370,7 @@ Entrata in vigore
 1983
 2006
 2003
+2017
 1980
 1994
 1980
@@ -394,6 +392,7 @@ Entrata in vigore
 2007
 1984
 1986
+2019
 2011
 1989
 1980
@@ -403,11 +402,9 @@ Entrata in vigore
 1981
 2016
 2008
-2014
-1983
 
 RU 1983 1933, 1985 1617, 1987 1143, 1990 1771, 1991 2271, 2005 2191, 2008 1645,
-2011 4319 e 2016 735.
+2011 4319, 2016 735 e 2020 1387.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -422,6 +419,8 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Slovenia
+Spagna
 Svezia
 Svizzera*
 Tunisia
@@ -430,6 +429,8 @@ Turkmenistan
 Ungheria
 Uzbekistan
 
+21 novembre
+11 ottobre
 30 aprile
 10 ottobre
 24 gennaio
@@ -440,6 +441,8 @@ Uzbekistan
 
 Entrata in vigore
 
+2013 A
+1982 A
 1985 A
 1983 A
 1994 A
@@ -448,6 +451,8 @@ Entrata in vigore
 1990 A
 1996 A
 
+19 febbraio
+9 gennaio
 29 luglio
 8 gennaio
 24 aprile
@@ -456,6 +461,8 @@ Entrata in vigore
 16 settembre
 25 febbraio
 
+2014
+1983
 1985
 1984
 1994
@@ -466,7 +473,9 @@ Entrata in vigore
 
 * Riserve e dichiarazioni.
 Le riserve e dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate nella
-RU. I testi francesi e inglesi si possono consultare sul Sito Internet dell’Organizzazione delle Nazioni Unite: http://untreaty.un.org/ od ottenere presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
+RU. I testi, francese ed inglese, possono essere consultati sul sito Internet del Consiglio
+d’Europa: www.coe.int > Explorer > Bureau des Traités > Liste complète, oppure ottenuti
+presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 a Al Regno in Europa.
 
 Riserve e dichiarazioni

@@ -4,12 +4,12 @@ sr: "0.741.611.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1933_1933_1933"
 title: "Protokoll vom 5. Juli 1978 zum Übereinkommen über den Beförderungsvertrag im internationalen Strassengüterverkehr (CMR)"
 lang: "de"
-version: "2016-02-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1933_1933_1933/20160223/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1933_1933_1933-20160223-de-pdf-a.pdf"
+version: "2020-04-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1933_1933_1933/20200421/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1933_1933_1933-20200421-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Übersetzung1
+Übersetzung
 
 0.741.611.1
 
@@ -20,10 +20,10 @@ Abgeschlossen in Genf am 5. Juli 1978
 Schweizerische Beitrittsurkunde hinterlegt am 10. Oktober 1983
 In Kraft getreten für die Schweiz am 8. Januar 1984
 
-(Stand am 23. Februar 2016)
+(Stand am 21. April 2020)
 
 Die Vertragsparteien dieses Protokolls,
-als Vertragsparteien des am 19. Mai 19562 in Genf beschlossenen Übereinkommens
+als Vertragsparteien des am 19. Mai 19561 in Genf beschlossenen Übereinkommens
 über den Beförderungsvertrag im internationalen Strassengüterverkehr (CMR),
 sind wie folgt übereingekommen:
 
@@ -31,7 +31,7 @@ Art. 1
 Im Sinn dieses Protokolls bedeutet «Übereinkommen» das Übereinkommen über
 den Beförderungsvertrag im internationalen Strassengüterverkehr (CMR).
 Art. 2
-Artikel 23 des Übereinkommens wird wie folgt geändert:3
+Artikel 23 des Übereinkommens wird wie folgt geändert:2
 1) Absatz 3 wird durch folgenden Wortlaut ersetzt:
 …
 2) Am Schluss dieses Artikels werden die folgenden Absätze 7, 8 und 9 hinzugefügt:
@@ -42,12 +42,11 @@ Art. 3
 1) Dieses Protokoll liegt für Staaten, die das Übereinkommen unterzeichnet haben
 oder ihm beigetreten sind und die entweder Mitgliedstaaten der Wirtschaftskommission für Europa oder nach Absatz 8 des der Kommission erteilten Auftrages in
 beratender Eigenschaft zu der Kommission zugelassen sind, zur Unterzeichnung auf.
+
 AS 1983 1933
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
-2
 SR 0.741.611
-3
+2
 Die Änd. können unter AS 1983 1933 konsultiert werden.
 
 1
@@ -175,7 +174,7 @@ Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten dieses Proto
 
 Beförderungsvertrag im internationalen Strassengüterverkehr. Prot.
 
-Geltungsbereich am 23. Februar 20164
+Geltungsbereich am 21. April 20203
 Vertragsstaaten
 
 Ratifikation
@@ -199,16 +198,18 @@ Irland
 Italien
 Jordanien
 Kirgisistan
+Kroatien
 Lettland
 Libanon
 Litauen
 Luxemburg
 Malta
-Mazedonien
 Moldau
-Niederlandea
+Niederlande a
+Nordmazedonien
 Norwegen
 Österreich
+Pakistan
 Polen
 Portugal
 Rumänien*
@@ -220,8 +221,6 @@ Slowenien
 Spanien
 Tschechische Republik
 Tunesien
-Turkmenistan
-Türkei*
 
 12. Januar
 2007 B
@@ -250,6 +249,8 @@ Türkei*
 13. November 2008 B
 2. April
 1998 B
+31. Januar
+2017 B
 14. Januar
 1994 B
 22. März
@@ -259,16 +260,18 @@ Türkei*
 1. August
 1980
 21. Dezember 2007 B
-20. Juni
-1997 B
 31. Mai
 2007 B
 28. Januar
 1986 B
+20. Juni
+1997 B
 31. August
 1984 B
 19. Februar
 1981 B
+30. Mai
+2019 B
 23. November 2010 B
 22. August
 1989 B
@@ -289,9 +292,6 @@ Türkei*
 2006 B
 24. Januar
 1994 B
-18. September 1996 B
-2. August
-1995 B
 
 12. April
 2007
@@ -317,6 +317,8 @@ Türkei*
 2009
 1. Juli
 1998
+1. Mai
+2017
 14. April
 1994
 20. Juni
@@ -326,14 +328,16 @@ Türkei*
 28. Dezember 1980
 20. März
 2008
-18. September 1997
 29. August
 2007
 28. April
 1986
+18. September 1997
 29. November 1984
 20. Mai
 1981
+28. August
+2019
 21. Februar
 2011
 20. November 1989
@@ -354,15 +358,13 @@ Türkei*
 27. September 2006
 24. April
 1994
-17. Dezember 1996
-31. Oktober
-1995
 
-4
+3
 
-AS 1983 1937, 1985 1617, 1987 1143, 1990 1771, 1991 2271, 2005 2191, 2008 1645,
-2011 4319 und 2016 735. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf
-der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 1983 1933, 1985 1617, 1987 1143, 1990 1771, 1991 2271, 2005 2191, 2008 1645,
+2011 4319, 2016 735, 2020 1387.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
 
 5
 
@@ -377,6 +379,8 @@ Beitritt (B)
 
 Inkrafttreten
 
+Turkmenistan
+Türkei*
 Ungarn
 Usbekistan
 Vereinigtes Königreich
@@ -385,6 +389,9 @@ Guernsey
 Insel Man
 Zypern
 
+18. September 1996 B
+2. August
+1995 B
 18. Juni
 1990 B
 27. November 1996 B
@@ -399,6 +406,9 @@ Zypern
 2. Juli
 2003 B
 
+17. Dezember 1996
+31. Oktober
+1995
 16. September 1990
 25. Februar
 1997
@@ -413,10 +423,10 @@ Zypern
 * Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
 jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der
-Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
-a
-
-Das Protokoll findet Anwendung auf das Königreich in Europa.
+Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des
+Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht,
+Sektion Staatsverträge, 3003 Bern, bezogen werden.
+a Das Protokoll findet Anwendung auf das Königreich in Europa.
 
 Vorbehalte und Erklärungen
 Schweiz
