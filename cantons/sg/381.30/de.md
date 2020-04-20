@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "381.30"
 title: "Regierungsbeschluss über den Beitritt zur Interkantonalen Vereinbarung für soziale Einrichtungen IVSE"
 lang: "de"
-version: "2013-11-12"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/381.30/versions/1768/show_as_json"
+version: "2020-04-21"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/381.30/versions/2965/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14741"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Regierungsbeschluss<br>über den Beitritt zur Interkantonalen Vereinbarung für soziale Einrichtungen IVSE
 
-vom 16.08.2005 (Stand 12.11.2013)
+vom 16.08.2005 (Stand 21.04.2020)
 
 Die Regierung des Kantons St.Gallen
 
@@ -35,6 +35,10 @@ als Beschluss:[^2]
 
 <sup>1</sup> Der Kanton St.Gallen stimmt den am 1. Januar 2008 in Kraft getretenen Änderungen der Interkantonalen Vereinbarung für soziale Einrichtungen IVSE vom 14. September 2007 zu.
 
+###### Ziff. 1<sup>ter</sup>\*
+
+<sup>1</sup> Der Kanton St.Gallen stimmt den Änderungen vom 23. November 2018 der Interkantonalen Vereinbarung für soziale Einrichtungen IVSE zu.
+
 ###### Ziff. 2
 
 <sup>1</sup> Der Kanton St.Gallen kündigt die Heimvereinbarung vom 2. Februar 1984[^4] auf Ende des Jahres 2006.
@@ -53,6 +57,7 @@ nGS 45–32
 | Ziff. 1 | geändert | 45–31 | 17.03.2009 | *keine Angabe* |
 | Ziff. 1, Abs. 3 | eingefügt | 2014-071 | 08.10.2013 | 12.11.2013 |
 | Ziff. 1<sup>bis</sup> | eingefügt | 45–31 | 17.03.2009 | *keine Angabe* |
+| Ziff. 1<sup>ter</sup> | eingefügt | 2020-050 | 28.05.2019 | 21.04.2020 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -62,6 +67,7 @@ nGS 45–32
 | 17.03.2009 | *keine Angabe* | Ziff. 1 | geändert | 45–31 |
 | 17.03.2009 | *keine Angabe* | Ziff. 1<sup>bis</sup> | eingefügt | 45–31 |
 | 08.10.2013 | 12.11.2013 | Ziff. 1, Abs. 3 | eingefügt | 2014-071 |
+| 28.05.2019 | 21.04.2020 | Ziff. 1<sup>ter</sup> | eingefügt | 2020-050 |
 
 [^1]: sGS 111.1.
 [^2]: nGS 41–29; nGS 43–20. In Vollzug ab 30. August 2005.
