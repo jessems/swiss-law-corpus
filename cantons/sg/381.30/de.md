@@ -3,135 +3,74 @@ jurisdiction: "SG"
 number: "381.30"
 title: "Regierungsbeschluss über den Beitritt zur Interkantonalen Vereinbarung für soziale Einrichtungen IVSE"
 lang: "de"
-version: "2013-11-12"
-source: "https://www.lexfind.ch/tolv/185238/de"
+version: "2020-04-21"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/381.30/versions/2965/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14741"
-format: "pdf"
+format: "lexwork"
 ---
-
-Gesetzessammlung des Kantons St.Gallen
 
 381.30
 
-Regierungsbeschluss
-über den Beitritt zur Interkantonalen Vereinbarung für soziale
-Einrichtungen IVSE
-vom 16. August 2005 (Stand 12. November 2013)
+Regierungsbeschluss<br>über den Beitritt zur Interkantonalen Vereinbarung für soziale Einrichtungen IVSE
+
+vom 16.08.2005 (Stand 21.04.2020)
 
 Die Regierung des Kantons St.Gallen
+
 erlässt
-gestützt auf Art. 74 Abs. 2 Bst. a der Kantonsverfassung vom 10. Juni 20011
-als Beschluss:2
-Ziff. 1*
-Der Kanton St.Gallen tritt der Interkantonalen Vereinbarung für soziale Einrichtungen IVSE vom 20. September 20023 in den Bereichen A und B mit Wirkung ab
-1. Januar 2006 bei.
-1
 
-Er tritt der Interkantonalen Vereinbarung für soziale Einrichtungen IVSE für die
-Sonderschulen Bereich D mit Wirkung ab 1. Januar 2008 bei.
-2
+gestützt auf Art. 74 Abs. 2 Bst. a der Kantonsverfassung vom 10. Juni 2001[^1]
 
-Er tritt der Interkantonalen Vereinbarung für soziale Einrichtungen IVSE für die
-stationären Therapie- und Rehabilitationsangebote im Suchtbereich Bereich C mit
-Wirkung ab 1. Januar 2015 bei.*
-3
+als Beschluss:[^2]
 
-Ziff. 1bis*
-Der Kanton St.Gallen stimmt den am 1. Januar 2008 in Kraft getretenen Änderungen der Interkantonalen Vereinbarung für soziale Einrichtungen IVSE vom
-14. September 2007 zu.
-1
+###### Ziff. 1\*
 
-Ziff. 2
-Der Kanton St.Gallen kündigt die Heimvereinbarung vom 2. Februar 19844 auf
-Ende des Jahres 2006.
-1
+<sup>1</sup> Der Kanton St.Gallen tritt der Interkantonalen Vereinbarung für soziale Einrichtungen IVSE vom 20. September 2002[^3] in den Bereichen A und B mit Wirkung ab 1. Januar 2006 bei.
 
-1
-2
-3
-4
+<sup>2</sup> Er tritt der Interkantonalen Vereinbarung für soziale Einrichtungen IVSE für die Sonderschulen Bereich D mit Wirkung ab 1. Januar 2008 bei.
 
-sGS 111.1.
-nGS 41–29; nGS 43–20. In Vollzug ab 30. August 2005.
-sGS 381.31.
-Art. 19 der Interkantonalen Heimvereinbarung, sGS 387.11.
+<sup>3</sup> Er tritt der Interkantonalen Vereinbarung für soziale Einrichtungen IVSE für die stationären Therapie- und Rehabilitationsangebote im Suchtbereich Bereich C mit Wirkung ab 1. Januar 2015 bei.\*
+
+###### Ziff. 1<sup>bis</sup>\*
+
+<sup>1</sup> Der Kanton St.Gallen stimmt den am 1. Januar 2008 in Kraft getretenen Änderungen der Interkantonalen Vereinbarung für soziale Einrichtungen IVSE vom 14. September 2007 zu.
+
+###### Ziff. 1<sup>ter</sup>\*
+
+<sup>1</sup> Der Kanton St.Gallen stimmt den Änderungen vom 23. November 2018 der Interkantonalen Vereinbarung für soziale Einrichtungen IVSE zu.
+
+###### Ziff. 2
+
+<sup>1</sup> Der Kanton St.Gallen kündigt die Heimvereinbarung vom 2. Februar 1984[^4] auf Ende des Jahres 2006.
+
+###### Ziff. 3
+
+<sup>1</sup> Dieser Erlass untersteht der Genehmigung des Kantonsrates.[^5]
 
 nGS 45–32
 
-381.30
-Ziff. 3
-1
+# \* Änderungstabelle - Nach Bestimmung
 
-5
+| Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 45–32 | 16.08.2005 | 30.08.2005 |
+| Ziff. 1 | geändert | 45–31 | 17.03.2009 | *keine Angabe* |
+| Ziff. 1, Abs. 3 | eingefügt | 2014-071 | 08.10.2013 | 12.11.2013 |
+| Ziff. 1<sup>bis</sup> | eingefügt | 45–31 | 17.03.2009 | *keine Angabe* |
+| Ziff. 1<sup>ter</sup> | eingefügt | 2020-050 | 28.05.2019 | 21.04.2020 |
 
-2
+# \* Änderungstabelle - Nach Erlassdatum
 
-Dieser Erlass untersteht der Genehmigung des Kantonsrates. 5
+| Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
+|---|---|---|---|---|
+| 16.08.2005 | 30.08.2005 | Erlass | Grunderlass | 45–32 |
+| 17.03.2009 | *keine Angabe* | Ziff. 1 | geändert | 45–31 |
+| 17.03.2009 | *keine Angabe* | Ziff. 1<sup>bis</sup> | eingefügt | 45–31 |
+| 08.10.2013 | 12.11.2013 | Ziff. 1, Abs. 3 | eingefügt | 2014-071 |
+| 28.05.2019 | 21.04.2020 | Ziff. 1<sup>ter</sup> | eingefügt | 2020-050 |
 
-Art. 65 Bst. c KV, sGS 111.1.
-
-381.30
-
-* Änderungstabelle - Nach Bestimmung
-Bestimmung
-Erlass
-Ziff. 1
-Ziff. 1, Abs. 3
-Ziff. 1bis
-
-Änderungstyp
-Grunderlass
-geändert
-eingefügt
-eingefügt
-
-nGS-Fundstelle
-45–32
-45–31
-2014-071
-45–31
-
-Erlassdatum
-16.08.2005
-17.03.2009
-08.10.2013
-17.03.2009
-
-Vollzugsbeginn
-30.08.2005
-keine Angabe
-12.11.2013
-keine Angabe
-
-Änderungstyp
-Grunderlass
-geändert
-eingefügt
-eingefügt
-
-nGS-Fundstelle
-45–32
-45–31
-45–31
-2014-071
-
-* Änderungstabelle - Nach Erlassdatum
-Erlassdatum
-16.08.2005
-17.03.2009
-17.03.2009
-08.10.2013
-
-Vollzugsbeginn
-30.08.2005
-keine Angabe
-keine Angabe
-12.11.2013
-
-Bestimmung
-Erlass
-Ziff. 1
-Ziff. 1bis
-Ziff. 1, Abs. 3
-
-3
+[^1]: sGS 111.1.
+[^2]: nGS 41–29; nGS 43–20. In Vollzug ab 30. August 2005.
+[^3]: sGS 381.31.
+[^4]: Art. 19 der Interkantonalen Heimvereinbarung, sGS 387.11.
+[^5]: Art. 65 Bst. c KV, sGS 111.1.
