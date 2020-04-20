@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "820.110"
 title: "Kantonale Umweltschutzverordnung"
 lang: "it"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/185614/it"
+version: "2020-04-21"
+source: "https://www.lexfind.ch/tolv/245064/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7904"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinanza cantonale sulla protezione dell'ambiente
 (OCPAmb)
-del 13 agosto 2002 (stato 1 gennaio 2016)
+del 13 agosto 2002 (stato 21 aprile 2020)
 
 emanata dal Governo il 13 agosto 2002
 visto l'art. 57 della legge d'introduzione alla legge federale sulla protezione
@@ -34,7 +34,7 @@ Stipulazione di contratti
 Il Governo, il Dipartimento e il Servizio sono autorizzati, nei loro settori di competenza, a stipulare contratti con privati e con enti di diritto pubblico con lo scopo di
 delegare compiti esecutivi.
 2
-Il Governo, il Dipartimento e il Servizio possono stipulare contratti di cooperazio ne con imprese o associazioni di categoria.
+Il Governo, il Dipartimento e il Servizio possono stipulare contratti di cooperazione con imprese o associazioni di categoria.
 3
 Per controversie risultanti da tali contratti il Tribunale amministrativo cantonale
 può essere designato quale tribunale arbitrale.
@@ -60,7 +60,7 @@ competente ordina il ripristino dello stato legale e lo impone.
 3
 In situazioni contrarie alle norme che nel contempo violano la legislazione sulla
 protezione dell'ambiente e la legislazione sulla pianificazione territoriale, il ripristino
-dello stato legale si orienta alla legge cantonale sulla pianificazione territoriale 1),
+dello stato legale si orienta alla legge cantonale sulla pianificazione territoriale 2),
 qualora vi sia in primo luogo una violazione del diritto edilizio e di pianificazione.
 Se la violazione concerne prevalentemente norme sulla protezione dell'ambiente, il
 ripristino viene ordinato e imposto da parte dell'autorità competente conformemente
@@ -94,7 +94,7 @@ Prima di rilasciare la licenza edilizia per un impianto ai sensi del capoverso 1
 comune richiede il consenso del Servizio. La procedura si conforma agli articoli 33 e
 34.
 
-1)
+2)
 
 2
 
@@ -110,7 +110,7 @@ raccomandazioni della Confederazione.
 Art. 6
 Lavori all'aperto
 1
-I lavori all'aperto dai quali sono da attendersi immissioni nocive o molesti, in parti colare i lavori di protezione anticorrosiva come la sabbiatura o la verniciatura a
+I lavori all'aperto dai quali sono da attendersi immissioni nocive o molesti, in particolare i lavori di protezione anticorrosiva come la sabbiatura o la verniciatura a
 spruzzo, devono essere notificati per iscritto al Servizio, insieme alle misure di pro tezione previste, almeno due settimane prima di iniziare i lavori, qualora la superficie da trattare superi i 50 m².
 2
 Sono soggetti all'obbligo di notifica l'azienda che esegue i lavori e il proprietario o
@@ -153,7 +153,7 @@ Art. 10
 Risanamento fonico
 1. Strade
 1
-Il Servizio allestisce e aggiorna i catasti dei rumori per le strade nazionali e canto nali, i comuni quelli per le strade comunali.
+Il Servizio allestisce e aggiorna i catasti dei rumori per le strade nazionali e cantonali, i comuni quelli per le strade comunali.
 2
 Dietro consultazione del Servizio, l'Ufficio tecnico allestisce i piani pluriennali
 all'attenzione della Confederazione e i progetti di risanamento per le strade nazionali
@@ -171,7 +171,7 @@ ai servizi.
 Art. 12
 3. Altri impianti
 1
-Prima di concedere facilitazioni secondo l'articolo 14 dell'ordinanza contro l'inquinamento fonico1) per il risanamento di un impianto fisso esistente che causa rumore,
+Prima di concedere facilitazioni secondo l'articolo 14 dell'ordinanza contro l'inquinamento fonico3) per il risanamento di un impianto fisso esistente che causa rumore,
 l'autorità comunale competente procede all'esposizione pubblica della documentazione nel comune.
 2
 La procedura di esposizione pubblica si conforma alle prescrizioni sull'esposizione
@@ -183,7 +183,7 @@ Qualora, nel quadro di una procedura del piano di quartiere o di una procedura p
 il rilascio della licenza edilizia, il comune preveda la concessione di eccezioni al di vieto di urbanizzazione per piccole parti di zone edificabili nelle quali non sono rispettati i valori di pianificazione, esso richiede il consenso al Servizio prima che il
 piano di quartiere o la domanda di costruzione vengano esposti pubblicamente.
 
-1)
+3)
 
 4
 
@@ -193,9 +193,7 @@ RS 814.41
 Art. 14
 Manifestazioni con stimoli sonori e raggi laser
 1
-La delega al Servizio di determinati compiti nell'ambito dell'attuazione dell'ordinanza concernente la protezione del pubblico delle manifestazioni dagli effetti nocivi
-degli stimoli sonori e dei raggi laser avviene su richiesta dei comuni o se il rispetto
-delle prescrizioni non può essere garantito in altro modo.
+La delega al Servizio di determinati compiti nell'ambito dell'attuazione dell'ordinanza concernente la protezione del pubblico delle manifestazioni dagli effetti nocivi degli stimoli sonori e dei raggi laser avviene su richiesta dei comuni o se il rispetto delle prescrizioni non può essere garantito in altro modo.
 2
 Il Servizio fattura agli organizzatori i costi per controlli e particolari servizi. Ulteriori costi risultanti al Servizio devono di regola venire assunti dal comune.
 
@@ -227,7 +225,7 @@ andrà esposta la ragione dell'impossibilità di tale trasporto.
 Art. 16
 Rifiuti edili
 1
-Le indicazioni riguardo al tipo e alla quantità dei rifiuti prodotti durante l'esecuzione di un progetto, nonché riguardo al loro smaltimento (dichiarazione di smaltimen to, concetto di smaltimento) devono essere inoltrate su un modulo separato.
+Le indicazioni riguardo al tipo e alla quantità dei rifiuti prodotti durante l'esecuzio ne di un progetto, nonché riguardo al loro smaltimento (dichiarazione di smaltimento, concetto di smaltimento) devono essere inoltrate su un modulo separato.
 2
 Domande di costruzione per progetti su fondi inquinati da rifiuti o sostanze nocive
 devono indicare nel concetto di smaltimento anche il deterioramento del terreno o
@@ -252,12 +250,11 @@ Art. 18
 Veicoli fuori uso
 1. Concetti
 1
-Sono considerati veicoli i veicoli a motore ai sensi della legge federale sulla circolazione stradale1), nonché i veicoli non motorizzati come le biciclette ed i rimorchi.
+Sono considerati veicoli i veicoli a motore ai sensi della legge federale sulla circolazione stradale4), nonché i veicoli non motorizzati come le biciclette ed i rimorchi.
 2
-Sono considerati fuori uso i veicoli che non vengono più utilizzati in conformità
-alla loro destinazione. Sono considerati fuori uso anche i veicoli non più utilizzabili
-la cui risistemazione nello stato legale provocherebbe costi che superano il valore
-del veicolo sistemato .
+Sono considerati fuori uso i veicoli che non vengono più utilizzati in conformità alla loro destinazione. Sono considerati fuori uso anche i veicoli non più utilizzabili la
+cui risistemazione nello stato legale provocherebbe costi che superano il valore del
+veicolo sistemato .
 Art. 19
 2. Comminatoria, esecuzione sostitutiva
 1
@@ -282,7 +279,7 @@ Impianti di compostaggio
 Sono considerati impianti di compostaggio di grandi dimensioni gli impianti con
 una capacità di trattamento di oltre 100 tonnellate all'anno.
 
-1)
+4)
 
 6
 
@@ -303,7 +300,7 @@ Per ogni domanda di costruzione l'autorità edilizia esamina se al progetto sono
 2
 Quando è interessato un sito registrato nel catasto, l'autorità edilizia sottopone la
 domanda al Servizio, prima di esporla pubblicamente. Quest'ultimo esamina entro
-tre settimane se la documentazione è sufficiente per la valutazione del progetto conformemente all'articolo 3 dell'ordinanza sui siti inquinati 1). Qualora siano necessarie
+tre settimane se la documentazione è sufficiente per la valutazione del progetto conformemente all'articolo 3 dell'ordinanza sui siti inquinati5). Qualora siano necessarie
 ulteriori indicazioni, il comune respinge la domanda di costruzione per il completamento.
 3
 Il consenso del Servizio al rilascio della licenza edilizia avviene conformemente
@@ -312,6 +309,84 @@ Art. 23 *
 
 …
 
+Art. 23a *
+
+Sistemi parapalle artificiali negli impianti di tiro
+1. Principi
+1
+Impianti di tiro a 300 m, a 50 m e a 25 m nonché impianti per il tiro di caccia con
+bersagli fissi devono essere gestiti con sistemi parapalle omologati secondo lo stato
+della tecnica. Lo stato della tecnica si conforma alle prescrizioni della Confederazione per sistemi parapalle artificiali di impianti di tiro a 300 m, a 50 m e a 25 m6).
+2
+Gli interstizi tra i singoli cassoni dei parapalle devono essere chiusi mediante piastre d'acciaio dotate di rivestimento in polietilene. Sui parapalle più esterni va applicata un'ulteriore piastra d'acciaio dotata di rivestimento in polietilene della larghezza
+di 1 m.
+3
+Impianti di tiro per armi di piccolo calibro devono essere gestiti con sistemi parapalle chiusi e privi di emissioni.
+4
+Impianti di tiro al cinghiale corrente devono essere gestiti con sistemi parapalle
+omologati.
+5
+Impianti per il tiro alla lepre con bersagli in movimento devono essere gestiti con
+sistemi parapalle speciali. L'area del pre-parapalle deve essere dotata di un rivestimento impermeabile di almeno 2 m di larghezza. Gli impianti devono essere coperti
+e dotati di una parete posteriore.
+
+5)
+6)
+
+RS 814.680
+Esercito svizzero, Regolamento 51.065, Questioni tecniche relative agli impianti di tiro per
+il tiro fuori del servizio (Istruzioni per gli impianti di tiro)
+
+7
+
+820.110
+6
+
+Gli impianti di tiro alla lepre con piattello rotolante a terra e gli impianti di tiro al
+piattello possono essere gestiti solo con proiettili e bersagli privi di sostanze inquinanti.
+Art. 23b *
+2. Manutenzione
+1
+I gestori degli impianti di tiro sono responsabili per la manutenzione dei sistemi parapalle artificiali. Essi garantiscono che i lavori vengano svolti a regola d'arte e in
+modo rispettoso dell'ambiente. Occorre osservare le prescrizioni dei produttori.
+2
+Sulle superfici non riparate di impianti per il tiro alla lepre con bersagli in movimento, in particolare sulla superficie rivestita nell'area del pre-parapalle, i pallini devono essere raccolti dopo ogni esercizio di tiro, depositati temporaneamente in un
+contenitore chiuso e smaltiti in conformità alla legge. Anche i bossoli di plastica delle cartucce a pallini devono essere raccolti regolarmente e smaltiti in conformità alla
+legge.
+3
+Negli impianti di tiro alla lepre con piattello rotolante a terra e negli impianti di tiro
+al piattello i cocci dei piattelli e i bossoli di plastica delle cartucce a pallini devono
+essere raccolti regolarmente, tuttavia almeno una volta all'anno, e smaltiti in conformità alla legge.
+4
+I gestori di impianti per il tiro alla lepre con bersagli in movimento, di impianti di
+tiro alla lepre con piattello rotolante a terra e di impianti di tiro al piattello devono
+presentare un regolamento d'esercizio al Servizio entro il 31 dicembre 2020 e farlo
+approvare da quest'ultimo.
+Art. 23c *
+3. Obbligo di coordinamento con il risanamento dei siti contaminati
+1
+Prima di installare sistemi parapalle artificiali occorre chiarire tempestivamente
+con il Servizio se il sito deve essere risanato con riguardo al diritto in materia di siti
+contaminati7). In tal caso occorre garantire che il sito venga risanato contemporaneamente all'installazione oppure che un risanamento futuro del sito contaminato non
+diventi sostanzialmente più difficile in seguito al progetto di costruzione 8). Il progetto di costruzione necessita del consenso del Servizio9).
+Art. 23d *
+4. Obbligo di notifica
+1
+I Comuni notificano al Servizio eventuali impianti di tiro chiusi10).
+
+7)
+
+art. 8 segg. RS 814.680
+art. 3 RS 814.680
+9)
+art. 48 CSC 820.100
+10)
+art. 59b CSC 820.100
+8)
+
+8
+
+820.110
 5. Sussidi cantonali
 5.1. SUSSIDI AI TRASPORTI SU FERROVIA *
 Art. 24
@@ -330,21 +405,12 @@ a) * elenco delle quantità dei rifiuti urbani trasportati su ferrovia all'IIRU 
 l'anno precedente;
 b) * elenco delle distanze percorse in conformità alla lettera a;
 c) * …
-1)
-
-RS 814.680
-
-7
-
-820.110
 2
-
 Il Servizio può richiedere una ricapitolazione dei costi per i trasporti ferroviari. *
+3
 …*
 4
 …*
-3
-
 Art. 26
 Calcolo e versamento dei sussidi cantonali *
 1
@@ -366,6 +432,9 @@ Art. 27 *
 
 …
 
+9
+
+820.110
 Art. 28 *
 
 …
@@ -387,11 +456,8 @@ del materiale genetico di organismi. *
 Le domande devono essere indirizzate al Servizio. *
 Art. 30 *
 
-8
-
 …
 
-820.110
 6. Procedura: audizione, approvazione, autorizzazioni
 Art. 31
 
@@ -410,7 +476,11 @@ In caso di edifici e impianti al di fuori delle zone edificabili, che necessitan
 dell'esame del Dipartimento dell'economia pubblica e socialità (decisione EFZ), il
 Servizio viene sentito nel quadro della procedura EFZ.
 2
-Il Dipartimento dell'economia pubblica e socialità trasmette al comune la valuta zione del Servizio insieme alla decisione EFZ.
+Il Dipartimento dell'economia pubblica e socialità trasmette al comune la valutazione del Servizio insieme alla decisione EFZ.
+
+10
+
+820.110
 Art. 33
 
 Approvazione della licenza edilizia
@@ -418,7 +488,7 @@ Approvazione della licenza edilizia
 1
 Qualora il rilascio di una licenza edilizia comunale necessiti dell'approvazione del
 Servizio (art. 13 cpv. 1, art. 25 cpv. 2, art. 42 cpv. 2, art. 48 cpv. 1 e art. 52 cpv. 2
-LCPAmb1)), il comune trasmette al Servizio la documentazione relativa alla domanda di costruzione, nonché gli altri documenti necessari dopo aver ricevuto la domanda. È fatto salvo l'articolo 22.
+LCPAmb11)), il comune trasmette al Servizio la documentazione relativa alla domanda di costruzione, nonché gli altri documenti necessari dopo aver ricevuto la domanda. È fatto salvo l'articolo 22.
 2
 Eventuali opposizioni al progetto devono anch'esse essere presentate al Servizio,
 qualora concernano l'applicazione della legislazione federale sulla protezione
@@ -435,15 +505,7 @@ opponenti. Se è inoltre necessaria una decisione EFZ, il Servizio trasmette la 
 2
 Il comune comunica la decisione del Servizio di regola contemporaneamente alla
 licenza edilizia.
-1)
-
-CSC 820.100
-
-9
-
-820.110
 3
-
 Se un progetto necessita, oltre dell'approvazione del Servizio, di un'autorizzazione
 sulla base della legislazione federale sulla protezione delle acque o sulla protezione
 dell'ambiente, l'approvazione può essere rilasciata con questa autorizzazione.
@@ -453,7 +515,7 @@ Autorizzazione di costruzione per discariche
 Le domande di autorizzazione di costruzione per una discarica devono essere inoltrate al comune unitamente alla documentazione necessaria.
 2
 La procedura per il rilascio dell'autorizzazione si orienta alle prescrizioni relative al
-rilascio di autorizzazioni in materia di diritto sulla protezione delle acque che si trovano in relazione ad una domanda di costruzione, conformemente all'ordinanza cantonale sulla protezione delle acque1).
+rilascio di autorizzazioni in materia di diritto sulla protezione delle acque che si trovano in relazione ad una domanda di costruzione, conformemente all'ordinanza cantonale sulla protezione delle acque12).
 Art. 36
 Autorizzazione d'esercizio per impianti di smaltimento dei rifiuti
 1
@@ -461,7 +523,15 @@ Le domande di autorizzazione d'esercizio per un impianto di smaltimento dei rifi
 devono essere inoltrate al comune insieme alla documentazione necessaria per l'inoltro al Servizio.
 2
 Il Servizio rilascia l'autorizzazione d'esercizio, se in base ad un concetto sulle misure tecniche e organizzative, l'esercizio dell'impianto assicura lo smaltimento ecologicamente compatibile dei rifiuti e se sono rispettate le prescrizioni legali.
+11)
+12)
 
+CSC 820.100
+CSC 815.200
+
+11
+
+820.110
 7. Giustizia penale
 Art. 37
 Obbligo di denuncia
@@ -477,17 +547,7 @@ Art. 38
 Disposizioni transitorie
 1. Catasto dei siti inquinati
 1
-Fino a quando non è disponibile il catasto dei siti inquinati, l'autorità edilizia comunale trasmette al Servizio tutte le domande di costruzione concernenti siti che ad
-essa stessa o alla Sovrastanza comunale sono noti come inquinati o probabilmente
-inquinati.
-
-1)
-
-10
-
-CSC 815.200
-
-820.110
+Fino a quando non è disponibile il catasto dei siti inquinati, l'autorità edilizia comunale trasmette al Servizio tutte le domande di costruzione concernenti siti che ad essa stessa o alla Sovrastanza comunale sono noti come inquinati o probabilmente inquinati.
 Art. 39
 2. Compensazione delle spese di trasporto
 1
@@ -497,19 +557,50 @@ Art. 39a *
 1
 I contributi cantonali non ancora versati ai sensi dell'articolo 23 della legge sulla
 perequazione finanziaria (LPFC) vengono trattati in conformità al diritto previgente.
+Art. 39b *
+4. Sistemi parapalle artificiali negli impianti di tiro
+1
+Gli interstizi chiusi con cataste di legna o altri materiali in sistemi parapalle artificiali già esistenti devono essere conformi a quanto prescritto dall'articolo 23a capoverso 2:
+a)
+a risanamento dei siti contaminati avvenuto, prima che venga ripresa l'attività
+di tiro;
+b)
+in caso di lavori di manutenzione e di riparazione di portata sostanziale su sistemi parapalle artificiali quali la sostituzione integrale o parziale dei sistemi
+parapalle artificiali, spostamenti dei sistemi parapalle artificiali oppure sostituzione del granulato;
+c)
+in caso di decomposizione delle cataste di legna o in caso di altre limitazioni
+della funzionalità degli interstizi;
+d)
+in caso di interstizi completamente aperti o di interstizi in cui la superficie
+chiusa è inferiore al 90 per cento della superficie complessiva.
+
+12
+
+820.110
+2
+
+Sistemi parapalle artificiali già esistenti i cui interstizi sono chiusi da cataste di le gna o da altri materiali simili e che si trovano in impianti sottoposti a risanamento
+secondo il diritto in materia di siti contaminati devono essere sostituiti al più tardi
+entro il 31 dicembre 2024.
+3
+Per impianti di tiro di caccia già dotati di sistemi parapalle artificiali, la larghezza
+minima delle piastre d'acciaio laterali secondo l'articolo 23a capoverso 2 ammonta a
+50 cm.
+4
+Impianti per il tiro alla lepre con bersagli in movimento già dotati di un sistema parapalle speciale possono continuare a essere gestiti senza riparo e senza parete posteriore al massimo fino al 31 dicembre 2030.
 Art. 40
 Entrata in vigore
 1
-La presente ordinanza entra in vigore1) con la legge d'introduzione alle legge federale sulla protezione dell'ambiente (Legge cantonale sulla protezione dell'ambiente,
-LCPAmb) del 2 dicembre 20012).
+La presente ordinanza entra in vigore 13) con la legge d'introduzione alle legge federale sulla protezione dell'ambiente (Legge cantonale sulla protezione dell'ambiente,
+LCPAmb) del 2 dicembre 200114).
 
-1)
-2)
+13)
+14)
 
 Posta in vigore il 1° set. 2002 con DG del 13 ago. 2002
 CSC 820.100
 
-11
+13
 
 820.110
 
@@ -563,8 +654,13 @@ Decisione
 30.06.2015
 30.06.2015
 30.06.2015
+10.03.2020
+10.03.2020
+10.03.2020
+10.03.2020
+10.03.2020
 
-12
+14
 
 Entrata in vigore
 01.09.2002
@@ -615,6 +711,11 @@ Entrata in vigore
 01.01.2016
 01.01.2016
 01.01.2016
+21.04.2020
+21.04.2020
+21.04.2020
+21.04.2020
+21.04.2020
 
 Elemento
 atto normativo
@@ -665,6 +766,11 @@ Art. 30
 Art. 37 cpv. 1
 Art. 39 cpv. 1
 Art. 39a
+Art. 23a
+Art. 23b
+Art. 23c
+Art. 23d
+Art. 39b
 
 Cambiamento
 prima versione
@@ -715,6 +821,11 @@ abrogazione
 modifica
 modifica
 introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
 
 Rimando AGS
 2006, 4301
@@ -756,6 +867,11 @@ Rimando AGS
 2015-021
 2015-021
 2015-021
+2020-018
+2020-018
+2020-018
+2020-018
+2020-018
 
 820.110
 
@@ -770,6 +886,10 @@ Art. 15b
 Art. 16 cpv. 2
 Art. 17
 Art. 23
+Art. 23a
+Art. 23b
+Art. 23c
+Art. 23d
 Titolo 5.1.
 Art. 24
 Art. 24 cpv. 1
@@ -809,6 +929,7 @@ Art. 33 cpv. 3
 Art. 37 cpv. 1
 Art. 39 cpv. 1
 Art. 39a
+Art. 39b
 
 Decisione
 13.08.2002
@@ -820,6 +941,10 @@ Decisione
 30.06.2015
 24.10.2006
 30.06.2015
+10.03.2020
+10.03.2020
+10.03.2020
+10.03.2020
 30.06.2015
 30.06.2015
 13.12.2011
@@ -859,6 +984,7 @@ Decisione
 30.06.2015
 30.06.2015
 30.06.2015
+10.03.2020
 
 Entrata in vigore
 01.09.2002
@@ -870,6 +996,10 @@ Entrata in vigore
 01.01.2016
 01.01.2007
 01.01.2016
+21.04.2020
+21.04.2020
+21.04.2020
+21.04.2020
 01.01.2016
 01.01.2016
 01.01.2012
@@ -909,6 +1039,7 @@ Entrata in vigore
 01.01.2016
 01.01.2016
 01.01.2016
+21.04.2020
 
 Cambiamento
 prima versione
@@ -920,6 +1051,10 @@ introduzione
 modifica
 revisione totale
 abrogazione
+introduzione
+introduzione
+introduzione
+introduzione
 modifica
 modifica titolo
 modifica
@@ -959,6 +1094,7 @@ modifica
 modifica
 modifica
 introduzione
+introduzione
 
 Rimando AGS
 2006, 4301
@@ -967,6 +1103,10 @@ Rimando AGS
 2015-021
 2006, 4301
 2015-021
+2020-018
+2020-018
+2020-018
+2020-018
 2015-021
 2015-021
 2015-021
@@ -1000,8 +1140,9 @@ Rimando AGS
 2015-021
 2015-021
 2015-021
+2020-018
 
-13
+15
 
 820.110-A1
 

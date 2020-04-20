@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "820.110"
 title: "Kantonale Umweltschutzverordnung"
 lang: "rm"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/185614/rm"
+version: "2020-04-21"
+source: "https://www.lexfind.ch/tolv/245064/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7904"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinaziun chantunala davart la protecziun da l'ambient
 (OCPAmb)
-dals 13-08-2002 (versiun dals 01-01-2016)
+dals 13-08-2002 (versiun dals 21-04-2020)
 
 sa basond sin l'art. 57 da la lescha introductiva tar la lescha federala davart la
 protecziun da l'ambient (lescha chantunala davart la protecziun da l'ambient;
@@ -66,7 +66,7 @@ ordinescha l'autoritad cumpetenta la reconstituziun dal stadi legal e fa valair 
 En connex cun stadis illegals che violeschan il medem mument la legislaziun
 davart la protecziun da l'ambient e la legislaziun davart la planisaziun dal territori, sa
 drizza la reconstituziun dal stadi legal tenor la lescha davart la planisaziun dal
-territori per il chantun Grischun1), premess ch'igl existia en emprima lingia ina
+territori per il chantun Grischun2), premess ch'igl existia en emprima lingia ina
 cuntravenziun cunter il dretg da construcziun e da planisaziun. Sche la
 cuntravenziun pertutga per gronda part prescripziuns davart la protecziun da
 l'ambient, vegn la reconstituziun ordinada e fatga valair da l'autoritad cumpetenta
@@ -103,7 +103,7 @@ considerabla.
 Avant che la vischnanca dettia la permissiun da construcziun per in stabiliment
 tenor l'alinea 1 dumonda ella l'approvaziun dal servetsch spezialisà. La procedura sa
 drizza tenor ils artitgels 33 e 34 OCPAmb.
-1)
+2)
 
 2
 
@@ -194,7 +194,7 @@ Art. 12
 1
 Avant che l'autoritad communala cumpetenta concedia, en connex cun la sanaziun
 d'in stabiliment existent stabel che chaschuna canera, facilitaziuns en il senn da
-l'artitgel 14 da l'ordinaziun davart la protecziun cunter canera 1), expona ella
+l'artitgel 14 da l'ordinaziun davart la protecziun cunter canera3), expona ella
 publicamain ils documents en la vischnanca.
 2
 La procedura d'exposiziun sa drizza tenor las prescripziuns davart l'exposiziun da
@@ -210,7 +210,7 @@ valurs da planisaziun n'èn betg cuntegnidas, alura dumonda ella l'approvaziun d
 post spezialisà avant ch'exponer publicamain il plan da quartier u la dumonda da
 construcziun.
 
-1)
+3)
 
 4
 
@@ -294,7 +294,7 @@ Vehichels ord diever
 1. noziun
 1
 Sco vehichels valan vehichels a motor en il senn da la lescha federala davart il
-traffic sin via1) sco er vehichels betg motorisads sco velos e chars annexs.
+traffic sin via4) sco er vehichels betg motorisads sco velos e chars annexs.
 2
 Sco vehichels ord diever valan vehichels che na vegnan constantamain betg pli
 duvrads confurm a lur intent. Vehichels che na funcziunan betg pli, dals quals la
@@ -321,7 +321,7 @@ insolvent, vegnan ils custs adossads a la vischnanca.
 L'obligaziun d'allontanar l'object scroda, sch'ils vehichels ord diever u sch'ils
 elements da quels n'èn betg ruments.
 
-1)
+4)
 
 6
 
@@ -350,7 +350,7 @@ menziunads en il cataster dals lieus contaminads.
 Sch'in lieu menziunà en il cataster è pertutgà, suttametta l'autoritad da construcziun
 la dumonda al post spezialisà, avant ch'ella l'expona publicamain. Questa autoritad
 examinescha entaifer 3 emnas, sch'ils documents per giuditgar il project tenor
-l'artitgel 3 da l'ordinaziun davart deponias veglias 1) èn suffizients. Sch'ella basegna
+l'artitgel 3 da l'ordinaziun davart deponias veglias 5) èn suffizients. Sch'ella basegna
 ulteriuras indicaziuns, renviescha la vischnanca la dumonda da construcziun per la
 cumplettaziun.
 3
@@ -360,6 +360,96 @@ Art. 23 *
 
 …
 
+Art. 23a *
+
+Sistems da tschiffaballas artifizials sin implants da tir
+1. princips
+1
+Implants da tir da 300 m, da 50 m e da 25 m sco er implants da tir da chatscha cun
+nodas fixas ston vegnir equipads cun sistems da tschiffaballas omologisads tenor il
+stadi da la tecnica. Il stadi da la tecnica sa drizza tenor las prescripziuns da la
+Confederaziun per sistems da tschiffaballas artifizials d'implants da tir da 300 m, da
+50 m e da 25 m6).
+2
+Las largias tranter las singulas chaschas da tschiffaballas ston vegnir serradas cun
+plattas d'atschal ch'èn surtratgas cun ina vetta da polietilen. Vi da las chaschas da
+tschiffaballas orasum sto vegnir fixada in'ulteriura platta d'atschal surtratga cun ina
+vetta da polietilen d'ina ladezza dad 1 m.
+3
+Implants da tir a caliber pitschen ston vegnir equipads cun sistems da tschiffaballas
+serrads e senza emissiuns.
+
+5)
+6)
+
+CS 814.680
+Armada svizra, Reglament 51.065, Aspects tecnics dals implants da tir per ils fatgs da tir
+ordaifer il servetsch (directivas per implants da tir)
+
+7
+
+820.110
+4
+
+Ils indrizs cun portg selvadi ston vegnir equipads cun sistems da tschiffaballas
+omologisads.
+5
+Ils indrizs cun lieurs che cupitgan ston vegnir equipads cun sistems da
+tschiffaballas spezials. Davant il tschiffaballas stoi vegnir installà in sectur rinforzà
+impermeabel d'almain 2 m ladezza. Ils indrizs ston avair in tetg ed ina paraid davos.
+6
+Ils indrizs cun lieurs che rodlan ed ils implants da tir sin columbas d'arschiglia
+dastgan vegnir duvrads mo cun projectils e cun objects en mira senza substanzas
+nuschaivlas.
+Art. 23b *
+2. reparatura e mantegniment
+1
+Ils gestiunaris dals implants da tir èn responsabels per la reparatura ed il
+mantegniment dals sistems da tschiffaballas artifizials. Els garanteschan che las
+lavurs vegnian fatgas en moda professiunala ed ecologica. Per quest intent ston
+vegnir observadas las prescripziuns dals producents.
+2
+Sin las surfatschas senza tetg dals indrizs cun lieurs che cupitgan, en spezial en il
+sectur rinforzà davant il tschiffaballas, ston ils ballins vegnir rimnads suenter mintga
+exercizi da tir, depositads en in recipient serrà e dismess confurm a la lescha. Er ils
+stapuns da plastic da las patronas cun ballins ston vegnir rimnads e dismess
+regularmain confurm a la lescha.
+3
+Sin indrizs da lieurs che rodlan e sin implants da tir sin columbas d'arschiglia ston
+las stgaglias da las columbas d'arschiglia ed ils stapuns da plastic da las patronas cun
+ballins vegnir rimnads regularmain, almain ina giada per onn, e dismess confurm a
+la lescha.
+4
+Ils gestiunaris d'indrizs da lieurs che cupitgan, d'indrizs da lieurs che rodlan e
+d'implants da tir sin columbas d'arschiglia ston suttametter al post spezialisà fin ils
+31 da december 2020 in reglament da gestiun e laschar approvar quel dal post
+spezialisà.
+Art. 23c *
+3. obligaziun da coordinaziun cun la sanaziun dals lieus contaminads
+1
+Avant che installar sistems da tschiffaballas artifizials stoi vegnir sclerì a temp cun
+il post spezialisà, sch'il lieu sto vegnir sanà tenor il dretg davart la sanaziun dals
+lieus contaminads7). Sche quai è il cas, stoi vegnir garantì ch'il lieu vegnia sanà
+durant l'installaziun u ch'ina sanaziun futura na vegnia betg difficultada
+considerablamain tras il project da construcziun 8). Il project da construcziun sto avair
+il consentiment dal post spezialisà9).
+Art. 23d *
+4. obligaziun d'annunzia
+1
+Las vischnancas annunzian al post spezialisà eventuals implants da tir bloccads10).
+7)
+
+art. 8 ss. CS 814.680
+art. 3 CS 814.680
+9)
+art. 48 DG 820.100
+10)
+art. 59b DG 820.100
+8)
+
+8
+
+820.110
 5. Contribuziuns chantunalas
 5.1. CONTRIBUZIUNS A TRANSPORTS CUN LA VIAFIER *
 Art. 24
@@ -373,14 +463,6 @@ lieu en enclegientscha cun la regenza. *
 Sche quantitads considerablas d'ulteriurs ruments, sco per exempel ruments da
 construcziun u da producziun artisanala ed industriala, vegnan transportadas en
 maschaida cun ils ruments chasans, pon las contribuziuns vegnir reducidas. *
-
-1)
-
-CS 814.680
-
-7
-
-820.110
 Art. 25
 Documents *
 1
@@ -418,6 +500,9 @@ l'onn chalendar suandant. *
 La contribuziun chantunala importa maximalmain trais quarts dals custs effectivs
 dals transports cun la viafier d'ina corporaziun respectivamain d'ina instituziun
 responsabla (incl. ils custs per transports precedents u posteriurs). *
+9
+
+820.110
 Art. 27 *
 
 …
@@ -430,15 +515,11 @@ Art. 28 *
 Art. 29
 Contribuziuns a projects innovativs *
 1
-A projects innovativs pon vegnir pajadas contribuziuns, sch'i po vegnir spetgà ch'ils
-projects prestian ina contribuziun quantitativamain u qualitativamain cumprovabla
-per schanegiar las resursas natiralas u per reducir las grevezzas per l'ambient. *
-
-8
-
-820.110
+A projects innovativs pon vegnir pajadas contribuziuns, sch'i po vegnir spetgà
+ch'ils projects prestian ina contribuziun quantitativamain u qualitativamain
+cumprovabla per schanegiar las resursas natiralas u per reducir las grevezzas per
+l'ambient. *
 2
-
 Schanegiar las resursas natiralas vul dir tractar las materias primas e las victualias
 inclusiv l'aua da baiver en moda persistenta sco er serrar ils ciclus da las materias. *
 3
@@ -474,7 +555,12 @@ Art. 32 *
 Tar edifizis e tar stabiliments ordaifer zonas da construcziun che ston vegnir
 examinads dal departament d'economia publica e fatgs socials (disposiziun EOZ),
 vegn fatga l'audienza dal post spezialisà en il rom da la procedura EOZ.
+
+10
+
+820.110
 2
+
 Il departament d'economia publica e fatgs socials trametta a la vischnanca il
 giudicament dal post spezialisà ensemen cun la disposiziun EOZ.
 Art. 33
@@ -484,19 +570,10 @@ Consentiment per la permissiun da construcziun
 1
 Sche la concessiun d'ina permissiun da construcziun communala dovra il
 consentiment dal post spezialisà (art. 13 al. 1, art. 25 al. 2, art. 42 al. 2, art. 48 al. 1
-ed art. 52 al. 2 LCPAmb1)), consegna la vischnanca – suenter il retschaviment da la
+ed art. 52 al. 2 LCPAmb11)), consegna la vischnanca – suenter il retschaviment da la
 dumonda – ils documents da la dumonda da construcziun sco er ils ulteriurs
 documents necessaris al post spezialisà. L'artitgel 22 resta resalvà.
-
-1)
-
-DG 820.100
-
-9
-
-820.110
 2
-
 Eventualas protestas cunter il project ston medemamain vegnir consegnadas al post
 spezialisà, sch'ellas concernan l'applicaziun da la legislaziun federala davart la
 protecziun da l'ambient u da las auas.
@@ -528,7 +605,17 @@ ensemen cun ils documents da dumonda necessaris a la vischnanca.
 La procedura per la concessiun da la permissiun sa drizza tenor las prescripziuns
 per la concessiun da permissiun legalas da la protecziun da las auas che stattan en
 connex cun ina dumonda da construcziun, tenor l'ordinaziun chantunala davart la
-protecziun da las auas1).
+protecziun da las auas12).
+
+11)
+12)
+
+DG 820.100
+DG 815.200
+
+11
+
+820.110
 Art. 36
 Permissiun da manaschi per stabiliments per dismetter ruments
 1
@@ -541,13 +628,6 @@ adattada a l'ambient è garantida sin fundament d'in concept davart las mesiras
 tecnicas ed organisatoricas tar il manaschi dal stabiliment e sche las pretensiuns
 legalas èn vegnidas observadas.
 
-1)
-
-10
-
-DG 815.200
-
-820.110
 7. Giurisdicziun penala
 Art. 37
 Obligaziun d'annunzia
@@ -579,20 +659,57 @@ finanzas
 1
 Las contribuziuns chantunalas anc avertas en il senn da l'artitgel 23 da la lescha
 davart la gulivaziun da finanzas (LGF) vegnan regladas tenor il dretg vegl.
+
+12
+
+820.110
+Art. 39b *
+4. sistems da tschiffaballas artifizials sin implants da tir
+1
+Las largias ch'èn equipadas cun mantuns da laina u d'autras materialias tar sistems
+da tschiffaballas artifizials gia existents ston correspunder a las prescripziuns tenor
+l'artitgel 23a alinea 2:
+a)
+suenter la realisaziun da la sanaziun dals lieus contaminads avant la reavertura
+dal manaschi da tir;
+b)
+en cas da lavurs essenzialas da reparatura u da mantegniment vi dals sistems
+da tschiffaballas artifizials sco per exempel remplazzar cumplettamain u per
+part ils sistems da tschiffaballas artifizials, dischlocar ils sistems da
+tschiffaballas artifizials u remplazzar il granulat;
+c)
+sch'ils mantuns da laina èn daventads marschs u sche la funcziunalitad da las
+largias vegn restrenschida autramain;
+d)
+en cas da largias dal tuttafatg avertas u da largias, nua che la surfatscha
+serrada importa main che 90 pertschient da la surfatscha totala.
+2
+Sistems da tschiffaballas artifizials gia existents cun mantuns da laina u d'autras
+materialias sumegliantas en las largias, che sa chattan sin implants ch'èn vegnids
+sanads tenor il dretg davart la sanaziun dals lieus contaminads, ston vegnir
+remplazzads fin il pli tard ils 31 da december 2024.
+3
+Sin implants da tir da chatscha ch'èn gia equipads cun sistems da tschiffaballas
+artifizials, importa la ladezza minimala da las plattas d'atschal a l'ur tenor
+l'artitgel 23a alinea 2 50 cm.
+4
+Ils indrizs cun lieurs che cupitgan ch'èn gia equipads cun in sistem da tschiffaballas
+spezial dastgan vegnir duvrads fin maximalmain ils 31 da december 2030 senza tetg
+e senza paraid davos.
 Art. 40
 Entrada en vigur
 1
-Questa ordinaziun entra en vigur1) cun la lescha introductiva tar la lescha federala
+Questa ordinaziun entra en vigur13) cun la lescha introductiva tar la lescha federala
 davart la protecziun da l'ambient (lescha chantunala davart la protecziun da
-l'ambient, LCPAmb) dals 2 da december 20012).
+l'ambient, LCPAmb) dals 2 da december 200114).
 
-1)
-2)
+13)
+14)
 
 mess en vigur cun CR dals 13 d'avust 2002 per il 1. da settember 2002
 DG 820.100
 
-11
+13
 
 820.110
 
@@ -646,8 +763,13 @@ Conclus
 30-06-2015
 30-06-2015
 30-06-2015
+10-03-2020
+10-03-2020
+10-03-2020
+10-03-2020
+10-03-2020
 
-12
+14
 
 Entrada en vigur
 01-09-2002
@@ -698,6 +820,11 @@ Entrada en vigur
 01-01-2016
 01-01-2016
 01-01-2016
+21-04-2020
+21-04-2020
+21-04-2020
+21-04-2020
+21-04-2020
 
 Element
 relasch
@@ -748,6 +875,11 @@ Art. 30
 Art. 37 al. 1
 Art. 39 al. 1
 Art. 39a
+Art. 23a
+Art. 23b
+Art. 23c
+Art. 23d
+Art. 39b
 
 Modificaziun
 emprima versiun
@@ -798,6 +930,11 @@ aboliziun
 midada
 midada
 integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
 
 Publicaziun en la CUL
 2006, 4301
@@ -839,6 +976,11 @@ Publicaziun en la CUL
 2015-021
 2015-021
 2015-021
+2020-018
+2020-018
+2020-018
+2020-018
+2020-018
 
 820.110
 
@@ -853,6 +995,10 @@ Art. 15b
 Art. 16 al. 2
 Art. 17
 Art. 23
+Art. 23a
+Art. 23b
+Art. 23c
+Art. 23d
 Titel 5.1.
 Art. 24
 Art. 24 al. 1
@@ -892,6 +1038,7 @@ Art. 33 al. 3
 Art. 37 al. 1
 Art. 39 al. 1
 Art. 39a
+Art. 39b
 
 Conclus
 13-08-2002
@@ -903,6 +1050,10 @@ Conclus
 30-06-2015
 24-10-2006
 30-06-2015
+10-03-2020
+10-03-2020
+10-03-2020
+10-03-2020
 30-06-2015
 30-06-2015
 13-12-2011
@@ -942,6 +1093,7 @@ Conclus
 30-06-2015
 30-06-2015
 30-06-2015
+10-03-2020
 
 Entrada en vigur
 01-09-2002
@@ -953,6 +1105,10 @@ Entrada en vigur
 01-01-2016
 01-01-2007
 01-01-2016
+21-04-2020
+21-04-2020
+21-04-2020
+21-04-2020
 01-01-2016
 01-01-2016
 01-01-2012
@@ -992,6 +1148,7 @@ Entrada en vigur
 01-01-2016
 01-01-2016
 01-01-2016
+21-04-2020
 
 Modificaziun
 emprima versiun
@@ -1003,6 +1160,10 @@ integraziun
 midada
 revisiun totala
 aboliziun
+integraziun
+integraziun
+integraziun
+integraziun
 midada
 midada dal titel
 midada
@@ -1042,6 +1203,7 @@ midada
 midada
 midada
 integraziun
+integraziun
 
 Publicaziun en la CUL
 2006, 4301
@@ -1050,6 +1212,10 @@ Publicaziun en la CUL
 2015-021
 2006, 4301
 2015-021
+2020-018
+2020-018
+2020-018
+2020-018
 2015-021
 2015-021
 2015-021
@@ -1083,8 +1249,9 @@ Publicaziun en la CUL
 2015-021
 2015-021
 2015-021
+2020-018
 
-13
+15
 
 820.110-A1
 

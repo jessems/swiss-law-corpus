@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "820.110"
 title: "Kantonale Umweltschutzverordnung"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/185614/de"
+version: "2020-04-21"
+source: "https://www.lexfind.ch/tolv/245064/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7904"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 820.110
 
 Kantonale Umweltschutzverordnung (KUSV)
-Vom 13. August 2002 (Stand 1. Januar 2016)
+Vom 13. August 2002 (Stand 21. April 2020)
 
 Gestützt auf Art. 57 des Einführungsgesetzes über den Umweltschutz (Kantonales
 Umweltschutzgesetz, KUSG) vom 2. Dezember 20011)
@@ -34,8 +34,8 @@ Die Regierung, das Departement und die Fachstelle sind berechtigt, in ihren Zust
 Die Regierung, das Departement und die Fachstelle können mit Unternehmen oder
 Branchenverbänden Kooperationsverträge abschliessen.
 3
-Für Streitigkeiten aus solchen Verträgen kann das kantonale Verwaltungsgericht als
-Schiedsgericht bezeichnet werden.
+Für Streitigkeiten aus solchen Verträgen kann das kantonale Verwaltungsgericht
+als Schiedsgericht bezeichnet werden.
 Art. 3
 Vorgehen bei vorschriftswidrigen Zuständen
 1
@@ -58,10 +58,10 @@ sie durch.
 3
 Bei vorschriftswidrigen Zuständen, die gleichzeitig die Umweltschutzgesetzgebung
 und die Raumplanungsgesetzgebung verletzen, richtet sich die Wiederherstellung
-des rechtmässigen Zustandes nach dem kantonalen Raumplanungsgesetz 1), sofern in
-erster Linie ein Verstoss gegen das Bau- und Planungsrecht vorliegt. Betrifft der Verstoss überwiegend Vorschriften zum Schutz der Umwelt, wird die Wiederherstellung
-von der gemäss Umweltschutzgesetzgebung zuständigen Behörde angeordnet und
-durchgesetzt. In Zweifelsfällen einigen sich die möglicherweise zuständigen Behörden über die Zuständigkeit.
+des rechtmässigen Zustandes nach dem kantonalen Raumplanungsgesetz 2), sofern in
+erster Linie ein Verstoss gegen das Bau- und Planungsrecht vorliegt. Betrifft der
+Verstoss überwiegend Vorschriften zum Schutz der Umwelt, wird die Wiederherstellung von der gemäss Umweltschutzgesetzgebung zuständigen Behörde angeordnet und durchgesetzt. In Zweifelsfällen einigen sich die möglicherweise zuständigen
+Behörden über die Zuständigkeit.
 
 2. Immissionsschutz
 2.1. LUFTVERUNREINIGUNGEN
@@ -88,13 +88,13 @@ andere Anlagen, von denen eine erhebliche Geruchsbelästigung zu erwarten
 ist.
 2
 Bevor die Gemeinde die Baubewilligung für eine Anlage nach Absatz 1 erteilt, holt
-sie die Zustimmung der Fachstelle ein. Das Verfahren richtet sich nach den Arti keln 33 und 34.
+sie die Zustimmung der Fachstelle ein. Das Verfahren richtet sich nach den Artikeln 33 und 34.
 Art. 5
 Mindesthöhe von Kaminen und Abluftkanälen
 1
 Für die Mindesthöhe von Kaminen und Abluftkanälen, die nicht nach der Luftreinhalte-Verordnung berechnet werden können, sind die Empfehlungen des Bundes anzuwenden.
 
-1)
+2)
 
 2
 
@@ -145,6 +145,7 @@ Lärmsanierung
 1. Strassen
 1
 Die Fachstelle erstellt und unterhält die Lärmbelastungskataster für die Nationalund Kantonsstrassen, die Gemeinden jene für die Gemeindestrassen.
+
 3
 
 820.110
@@ -166,10 +167,10 @@ Art. 12
 3. Übrige Anlagen
 1
 Bevor die zuständige kommunale Behörde bei der Sanierung einer lärmverursachenden bestehenden ortsfesten Anlage Erleichterungen gemäss Artikel 14 der
-Lärmschutz-Verordnung1) gewährt, legt sie die Unterlagen in der Gemeinde öffentlich auf.
+Lärmschutz-Verordnung3) gewährt, legt sie die Unterlagen in der Gemeinde öffentlich auf.
 2
-Das Auflageverfahren richtet sich nach den Vorschriften über die Auflage von Baugesuchen. Während der öffentlichen Auflage kann bei der zuständigen kommunalen
-Behörde schriftlich und begründet Einsprache erhoben werden.
+Das Auflageverfahren richtet sich nach den Vorschriften über die Auflage von
+Baugesuchen. Während der öffentlichen Auflage kann bei der zuständigen kommunalen Behörde schriftlich und begründet Einsprache erhoben werden.
 Art. 13
 Ausnahmen vom Verbot der Erschliessung von Bauzonen
 1
@@ -181,11 +182,11 @@ Art. 14
 Veranstaltungen mit Schalleinwirkungen und Laserstrahlen
 1
 Die Übertragung bestimmter Aufgaben beim Vollzug der Verordnung über den
-Schutz des Publikums vor gesundheitsgefährdenden Schalleinwirkungen und Laserstrahlen auf die Fachstelle erfolgt auf Antrag der Gemeinden oder wenn die Einhaltung der Vorschriften nicht auf andere Weise sicher gestellt werden kann.
+Schutz des Publikums vor gesundheitsgefährdenden Schalleinwirkungen und Laserstrahlen auf die Fachstelle erfolgt auf Antrag der Gemeinden oder wenn die Einhal tung der Vorschriften nicht auf andere Weise sicher gestellt werden kann.
 2
-Die Fachstelle verrechnet die Kosten für Kontrollen und besondere Dienstleistungen den Veranstaltern. Weitere bei der Fachstelle anfallende Kosten sind in der Re gel von der Gemeinde zu tragen.
+Die Fachstelle verrechnet die Kosten für Kontrollen und besondere Dienstleistungen den Veranstaltern. Weitere bei der Fachstelle anfallende Kosten sind in der Regel von der Gemeinde zu tragen.
 
-1)
+3)
 
 4
 
@@ -245,23 +246,23 @@ Ausgediente Fahrzeuge
 1. Begriffe
 1
 Als Fahrzeuge gelten Motorfahrzeuge im Sinne des Bundesgesetzes über den
-Strassenverkehr1) sowie nicht motorbetriebene Fahrzeuge wie Fahrräder und Anhänger.
+Strassenverkehr4) sowie nicht motorbetriebene Fahrzeuge wie Fahrräder und Anhänger.
 2
 Als ausgedient gelten Fahrzeuge, die dauernd nicht mehr bestimmungsgemäss verwendet werden. Nicht mehr gebrauchstüchtige Fahrzeuge, deren Instandstellung in
-den gesetzmässigen Zustand Kosten verursachen würden, die den Wert des in Stande
-gestellten Fahrzeugs übersteigen, gelten ebenfalls als ausgedient.
+den gesetzmässigen Zustand Kosten verursachen würden, die den Wert des in Stande gestellten Fahrzeugs übersteigen, gelten ebenfalls als ausgedient.
 Art. 19
 2. Mahnung, Ersatzvornahme
 1
-Werden ausgediente Fahrzeuge oder einzelne Bestandteile, insbesondere Pneus, auf
-öffentlichem oder privatem Grund im Freien stehen gelassen, fordert die Gemeinde
-den Inhaber oder die Inhaberin zur gesetzeskonformen Entsorgung innert angemessener Frist auf. Bleibt die Gemeinde untätig, erfolgt die Aufforderung durch die
-Fachstelle.
+Werden ausgediente Fahrzeuge oder einzelne Bestandteile, insbesondere Pneus,
+auf öffentlichem oder privatem Grund im Freien stehen gelassen, fordert die
+Gemeinde den Inhaber oder die Inhaberin zur gesetzeskonformen Entsorgung innert
+angemessener Frist auf. Bleibt die Gemeinde untätig, erfolgt die Aufforderung durch
+die Fachstelle.
 2
 Wird der Aufforderung nicht Folge geleistet, informiert die Gemeinde die Fachstelle. Diese setzt eine letzte Frist zur Entsorgung unter gleichzeitiger Androhung von
 Strafe und Ersatzvornahme zu Lasten des Inhabers oder der Inhaberin an. Nach unbenutztem Ablauf der Frist ordnet die Fachstelle die Ersatzvornahme an und überbindet dem Inhaber oder der Inhaberin die Kosten.
 3
-Kann der Inhaber oder die Inhaberin nicht ermittelt werden oder sind sie zahlungs unfähig, werden die Kosten der Gemeinde überbunden.
+Kann der Inhaber oder die Inhaberin nicht ermittelt werden oder sind sie zahlungsunfähig, werden die Kosten der Gemeinde überbunden.
 4
 Die Entsorgungspflicht entfällt, wenn die ausgedienten Fahrzeuge oder die einzelnen Bestandteile keine Abfälle sind.
 Art. 20
@@ -276,7 +277,7 @@ Kataster der belasteten Standorte
 Die Gemeinden melden der Fachstelle mit Abfällen belastete sowie wahrscheinlich
 belastete Standorte, welche noch nicht im Kataster erfasst sind.
 
-1)
+4)
 
 6
 
@@ -291,7 +292,7 @@ Grundstücke, die im Kataster der belasteten Standorte aufgeführt sind, verbund
 sind.
 2
 Ist ein im Kataster aufgeführter Standort betroffen, unterbreitet die Baubehörde das
-Gesuch der Fachstelle, bevor sie es öffentlich auflegt. Diese prüft innert drei Wochen, ob die Unterlagen für die Beurteilung des Vorhabens gemäss Artikel 3 der Altlasten-Verordnung1) genügen. Sind zusätzliche Angaben erforderlich, weist die
+Gesuch der Fachstelle, bevor sie es öffentlich auflegt. Diese prüft innert drei Wochen, ob die Unterlagen für die Beurteilung des Vorhabens gemäss Artikel 3 der Altlasten-Verordnung5) genügen. Sind zusätzliche Angaben erforderlich, weist die
 Gemeinde das Baugesuch zur Ergänzung zurück.
 3
 Die Zustimmung der Fachstelle zur Baubewilligung erfolgt gemäss den Artikeln 33
@@ -300,6 +301,81 @@ Art. 23 *
 
 …
 
+Art. 23a *
+
+Künstliche Kugelfangsysteme auf Schiessanlagen
+1. Grundsätze
+1
+Schiessanlagen für das Schiessen auf 300 m, 50 m und 25 m sowie Jagdschiessanlagen mit ortsfesten Zielen müssen mit homologierten Kugelfangsystemen nach dem
+Stand der Technik betrieben werden. Der Stand der Technik richtet sich nach den
+Vorgaben des Bundes für künstliche Kugelfangsysteme von 300-m-, 50-m- und 25m-Schiessständen6).
+2
+Zwischenräume zwischen den einzelnen Kugelfangkästen sind durch Stahlplatten
+mit einer Polyethylen-Verkleidung zu schliessen. An den äussersten Kugelfangkästen ist eine weitere Stahlplatte mit Polyethylen-Verkleidung von 1 m Breite anzubringen.
+3
+Kleinkaliberanlagen müssen mit geschlossenen, emissionsfreien Kugelfangsystemen betrieben werden.
+4
+Keileranlagen müssen mit homologierten Kugelfangsystemen betrieben werden.
+5
+Kipphasenanlagen müssen mit speziellen Kugelfangsystemen betrieben werden.
+Der Vorkugelfangbereich muss mit einer undurchlässigen Befestigung von mindestens 2 m Breite ausgestattet werden. Die Anlagen müssen überdacht sein und mit einer Rückwand gebaut werden.
+6
+Rollhasen- und Wurftaubenanlagen dürfen nur mit schadstofffreien Geschossen
+und Zielobjekten betrieben werden.
+
+5)
+6)
+
+SR 814.680
+Schweizer Armee, Reglement 51.065, Technische Belange der Schiessanlagen für das
+Schiesswesen ausser Dienst (Weisungen für Schiessanlagen)
+
+7
+
+820.110
+Art. 23b *
+2. Wartung und Unterhalt
+1
+Die Betreiber der Schiessanlagen sind für Wartung und Unterhalt der künstlichen
+Kugelfangsysteme verantwortlich. Sie stellen sicher, dass die Arbeiten fach- und
+umweltgerecht vorgenommen werden. Dabei sind die Vorgaben der Hersteller zu
+beachten.
+2
+Auf den nicht überdachten Flächen von Kipphasenanlagen, insbesondere auf der
+befestigten Fläche im Vorkugelfangbereich, ist der Schrot nach jeder Schiessübung
+zu sammeln, in einem geschlossenen Behälter zwischenzulagern und gesetzeskonform zu entsorgen. Auch die Plastikpfropfen der Schrotpatronen sind regelmässig zu
+sammeln und gesetzeskonform zu entsorgen.
+3
+Bei Rollhasen- und Wurftaubenanlagen sind die Tontaubensplitter und Plastikpfropfen der Schrotpatronen regelmässig, mindestens aber einmal pro Jahr, zu sammeln und gesetzeskonform zu entsorgen.
+4
+Die Betreiber von Kipphasen-, Rollhasen- und Wurftaubenanlagen müssen der
+Fachstelle bis zum 31. Dezember 2020 ein Betriebsreglement unterbreiten und dieses von der Fachstelle genehmigen lassen.
+Art. 23c *
+3. Koordinationspflicht mit der Altlastensanierung
+1
+Vor der Installation von künstlichen Kugelfangsystemen muss frühzeitig mit der
+Fachstelle abgeklärt werden, ob der Standort altlastenrechtlich sanierungsbedürftig
+ist7). Diesfalls ist sicherzustellen, dass der Standort gleichzeitig mit der Installation
+saniert wird oder dass eine spätere Altlastensanierung durch das Bauvorhaben nicht
+wesentlich erschwert wird8). Das Bauvorhaben bedarf der Zustimmung der Fachstelle9).
+Art. 23d *
+4. Meldepflicht
+1
+Die Gemeinden melden der Fachstelle allfällige gesperrte Schiessanlagen10).
+
+7)
+
+Art. 8 ff. SR 814.680
+Art. 3 SR 814.680
+9)
+Art. 48 BR 820.100
+10)
+Art. 59b BR 820.100
+8)
+
+8
+
+820.110
 5. Kantonsbeiträge
 5.1. BEITRÄGE AN BAHNTRANSPORTE *
 Art. 24
@@ -324,14 +400,6 @@ Die Fachstelle kann eine Zusammenstellung der Kosten der Bahntransporte verlange
 …*
 4
 …*
-
-1)
-
-SR 814.680
-
-7
-
-820.110
 Art. 26
 Bemessung und Auszahlung der Kantonsbeiträge *
 1
@@ -344,11 +412,15 @@ b) * …
 Bis Ende November des laufenden Kalenderjahres leistet die Fachstelle den Verbänden beziehungsweise den Trägerschaften eine Teilzahlung von 80 Prozent der
 mutmasslichen Beiträge. *
 3
-Die Fachstelle zahlt die Beiträge gemäss Schlussabrechnung bis Ende Juni des fol genden Kalenderjahres aus. *
+Die Fachstelle zahlt die Beiträge gemäss Schlussabrechnung bis Ende Juni des folgenden Kalenderjahres aus. *
 4
 Der Kantonsbeitrag beträgt maximal drei Viertel der tatsächlichen Kosten der
 Bahntransporte eines Verbandes beziehungsweise einer Trägerschaft (inkl. Kosten
 für Vor- und Nachtransporte). *
+
+9
+
+820.110
 Art. 27 *
 
 …
@@ -374,11 +446,8 @@ die Veränderungen des Erbmaterials von Organismen beurteilt. *
 Die Gesuche sind an die Fachstelle zu richten. *
 Art. 30 *
 
-8
-
 …
 
-820.110
 6. Verfahren: Anhörung, Zustimmung, Bewilligungen
 Art. 31
 
@@ -395,8 +464,14 @@ mit; wenn nötig beantragt sie Auflagen und Bedingungen.
 Art. 32 *
 2. Ausserhalb der Bauzone
 1
-Bei Bauten und Anlagen ausserhalb von Bauzonen, die der Prüfung des Departementes für Volkswirtschaft und Soziales (BAB-Verfügung) bedürfen, erfolgt die Anhörung der Fachstelle im Rahmen des BAB-Verfahrens.
+Bei Bauten und Anlagen ausserhalb von Bauzonen, die der Prüfung des Departementes für Volkswirtschaft und Soziales (BAB-Verfügung) bedürfen, erfolgt die
+Anhörung der Fachstelle im Rahmen des BAB-Verfahrens.
+
+10
+
+820.110
 2
+
 Das Departement für Volkswirtschaft und Soziales übermittelt die Beurteilung der
 Fachstelle zusammen mit der BAB-Verfügung der Gemeinde.
 Art. 33
@@ -405,7 +480,7 @@ Zustimmung zur Baubewilligung
 1. Meldung durch die Gemeinde
 1
 Bedarf die Erteilung einer kommunalen Baubewilligung der Zustimmung der Fachstelle (Art. 13 Abs. 1, Art. 25 Abs. 2, Art. 42 Abs. 2, Art. 48 Abs. 1 und
-Art. 52 Abs. 2 KUSG1)), stellt die Gemeinde der Fachstelle die Baugesuchsunterlagen sowie die weiteren erforderlichen Unterlagen nach Gesuchseingang zu. Vorbehalten ist Artikel 22.
+Art. 52 Abs. 2 KUSG11)), stellt die Gemeinde der Fachstelle die Baugesuchsunterlagen sowie die weiteren erforderlichen Unterlagen nach Gesuchseingang zu. Vorbehalten ist Artikel 22.
 2
 Allfällige Einsprachen gegen das Vorhaben sind der Fachstelle ebenfalls zuzustellen, sofern sie die Anwendung der Umweltschutz- oder der Gewässerschutzgesetzgebung des Bundes betreffen.
 3
@@ -415,17 +490,8 @@ Art. 34
 2. Eröffnung des Entscheids
 1
 Die Fachstelle erteilt ihre Zustimmung oder Ablehnung in Form einer Verfügung.
-Sie stellt diese der Gemeinde zur Eröffnung an die Gesuchstellenden und an allfälli ge Einsprechende zu. Ist zusätzlich eine BAB-Verfügung notwendig, stellt die Fachstelle ihre Verfügung der für die BAB-Verfügung zuständigen Behörde zur Weiterleitung an die Gemeinde zu.
-
-1)
-
-BR 820.100
-
-9
-
-820.110
+Sie stellt diese der Gemeinde zur Eröffnung an die Gesuchstellenden und an allfällige Einsprechende zu. Ist zusätzlich eine BAB-Verfügung notwendig, stellt die Fachstelle ihre Verfügung der für die BAB-Verfügung zuständigen Behörde zur Weiterleitung an die Gemeinde zu.
 2
-
 Die Gemeinde eröffnet die Verfügung der Fachstelle in der Regel gleichzeitig mit
 der Baubewilligung.
 3
@@ -439,7 +505,17 @@ Gesuche um eine Errichtungsbewilligung für eine Deponie sind zusammen mit den
 erforderlichen Gesuchsunterlagen der Gemeinde einzureichen.
 2
 Das Verfahren für die Erteilung der Bewilligung richtet sich nach den Vorschriften
-für die Erteilung von gewässerschutzrechtlichen Bewilligungen, welche im Zusammenhang mit einem Baugesuch stehen, gemäss der kantonalen Gewässerschutzverordnung1).
+für die Erteilung von gewässerschutzrechtlichen Bewilligungen, welche im Zusammenhang mit einem Baugesuch stehen, gemäss der kantonalen Gewässerschutzverordnung12).
+
+11)
+12)
+
+BR 820.100
+BR 815.200
+
+11
+
+820.110
 Art. 36
 Betriebsbewilligung für Abfallanlagen
 1
@@ -468,13 +544,6 @@ Solange der Kataster der belasteten Standorte noch nicht vorliegt, unterbreitet 
 kommunale Baubehörde der Fachstelle alle Baugesuche, die Standorte betreffen,
 welche ihr selbst oder dem Gemeindevorstand als belastet oder als wahrscheinlich
 belastet bekannt sind.
-1)
-
-10
-
-BR 815.200
-
-820.110
 Art. 39
 2. Transportkostenausgleich
 1
@@ -484,20 +553,48 @@ Art. 39a *
 3. Altrechtliche Zusicherungen von Finanzausgleichsbeiträgen
 1
 Die Abwicklung der noch offenen Kantonsbeiträge im Sinne von Artikel 23 des Finanzausgleichsgesetzes (FAG) richtet sich nach dem bisherigen Recht.
+
+12
+
+820.110
+Art. 39b *
+4. Künstliche Kugelfangsysteme auf Schiessanlagen
+1
+Die mit Holzstapeln oder anderen Materialien ausgestatteten Zwischenräume bei
+bereits bestehenden künstlichen Kugelfangsystemen haben den Vorgaben gemäss
+Artikel 23a Absatz 2 zu entsprechen:
+a)
+nach erfolgter Altlastensanierung vor der Wiederaufnahme des Schiessbetriebs;
+b)
+bei wesentlichen Unterhalts- oder Reparaturarbeiten an den künstlichen Kugelfangsystemen wie vollständigem oder teilweisem Ersatz der künstlichen
+Kugelfangsysteme, örtlichen Verschiebungen der künstlichen Kugelfangsysteme oder Auswechseln des Granulats;
+c)
+bei Verrottung der Holzstapel oder anderen Einschränkungen der Funktionsfähigkeit der Zwischenräume;
+d)
+bei vollständig offenen Zwischenräumen oder Zwischenräumen, bei denen die
+geschlossene Fläche weniger als 90 Prozent der Gesamtfläche beträgt.
+2
+Bereits bestehende künstliche Kugelfangsysteme mit Holzstapeln oder anderen,
+ähnlichen Materialien in den Zwischenräumen, welche sich auf altlastenrechtlich sanierten Anlagen befinden, sind spätestens bis zum 31. Dezember 2024 zu ersetzen.
+3
+Bei Jagdschiessanlagen, welche bereits mit künstlichen Kugelfangsystemen ausgerüstet sind, beträgt die Mindestbreite der randlichen Stahlplatten nach Artikel 23a Absatz 2 50 cm.
+4
+Kipphasenanlagen, welche bereits mit einem speziellen Kugelfangsystem ausgerüstet sind, dürfen längstens bis zum 31. Dezember 2030 ohne Überdachung und
+Rückwand weiterbetrieben werden.
 Art. 40
 In-Kraft-Treten
 1
 Diese Verordnung tritt mit dem Einführungsgesetz zum Bundesgesetz über den
-Umweltschutz (Kantonales Umweltschutzgesetz, KUSG) vom 2. Dezember 20011)
-in Kraft2).
+Umweltschutz (Kantonales Umweltschutzgesetz, KUSG) vom 2. Dezember 200113)
+in Kraft14).
 
-1)
-2)
+13)
+14)
 
 BR 820.100
 Mit RB vom 13. August 2002 auf den 1. September 2002 in Kraft gesetzt.
 
-11
+13
 
 820.110
 
@@ -551,8 +648,13 @@ Beschluss
 30.06.2015
 30.06.2015
 30.06.2015
+10.03.2020
+10.03.2020
+10.03.2020
+10.03.2020
+10.03.2020
 
-12
+14
 
 Inkrafttreten
 01.09.2002
@@ -603,6 +705,11 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+21.04.2020
+21.04.2020
+21.04.2020
+21.04.2020
+21.04.2020
 
 Element
 Erlass
@@ -653,6 +760,11 @@ Art. 30
 Art. 37 Abs. 1
 Art. 39 Abs. 1
 Art. 39a
+Art. 23a
+Art. 23b
+Art. 23c
+Art. 23d
+Art. 39b
 
 Änderung
 Erstfassung
@@ -703,6 +815,11 @@ aufgehoben
 geändert
 geändert
 eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 AGS Fundstelle
 2006, 4301
@@ -744,6 +861,11 @@ AGS Fundstelle
 2015-021
 2015-021
 2015-021
+2020-018
+2020-018
+2020-018
+2020-018
+2020-018
 
 820.110
 
@@ -758,6 +880,10 @@ Art. 15b
 Art. 16 Abs. 2
 Art. 17
 Art. 23
+Art. 23a
+Art. 23b
+Art. 23c
+Art. 23d
 Titel 5.1.
 Art. 24
 Art. 24 Abs. 1
@@ -797,6 +923,7 @@ Art. 33 Abs. 3
 Art. 37 Abs. 1
 Art. 39 Abs. 1
 Art. 39a
+Art. 39b
 
 Beschluss
 13.08.2002
@@ -808,6 +935,10 @@ Beschluss
 30.06.2015
 24.10.2006
 30.06.2015
+10.03.2020
+10.03.2020
+10.03.2020
+10.03.2020
 30.06.2015
 30.06.2015
 13.12.2011
@@ -847,6 +978,7 @@ Beschluss
 30.06.2015
 30.06.2015
 30.06.2015
+10.03.2020
 
 Inkrafttreten
 01.09.2002
@@ -858,6 +990,10 @@ Inkrafttreten
 01.01.2016
 01.01.2007
 01.01.2016
+21.04.2020
+21.04.2020
+21.04.2020
+21.04.2020
 01.01.2016
 01.01.2016
 01.01.2012
@@ -897,6 +1033,7 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+21.04.2020
 
 Änderung
 Erstfassung
@@ -908,6 +1045,10 @@ eingefügt
 geändert
 totalrevidiert
 aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 geändert
 Titel geändert
 geändert
@@ -947,6 +1088,7 @@ geändert
 geändert
 geändert
 eingefügt
+eingefügt
 
 AGS Fundstelle
 2006, 4301
@@ -955,6 +1097,10 @@ AGS Fundstelle
 2015-021
 2006, 4301
 2015-021
+2020-018
+2020-018
+2020-018
+2020-018
 2015-021
 2015-021
 2015-021
@@ -988,8 +1134,9 @@ AGS Fundstelle
 2015-021
 2015-021
 2015-021
+2020-018
 
-13
+15
 
 820.110-A1
 
