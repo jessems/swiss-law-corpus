@@ -4,8 +4,8 @@ sr: "0.741.611.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1933_1933_1933"
 title: "Protocole du 5 juillet 1978 à la Convention relative au contrat de transport international de marchandises par route (CMR)"
 lang: "fr"
-version: "2016-02-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1933_1933_1933/20160223/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1933_1933_1933-20160223-fr-pdf-a.pdf"
+version: "2020-04-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1933_1933_1933/20200421/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1933_1933_1933-20200421-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,12 +20,12 @@ Conclu à Genève le 5 juillet 1978
 Instrument d’adhésion déposé par la Suisse le 10 octobre 1983
 Entré en vigueur pour la Suisse le 8 janvier 1984
 
-(Etat le 23
+(Etat le 21
 
-février 2016)
+avril 2020)
 
 Les Parties au présent Protocole,
-Etant Parties à la Convention relative au contrat de transport international de marchandises par route (CMR), en date, à Genève, du 19 mai 19561,
+Étant Parties à la Convention relative au contrat de transport international de marchandises par route (CMR), en date, à Genève, du 19 mai 19561,
 sont convenues de ce qui suit:
 
 Art. 1
@@ -40,16 +40,16 @@ Le par. 3 est remplacé par le texte suivant:
 
 2)
 
-A la fin de cet article, les par. 7, 8 et 9 suivants sont ajoutés:
+À la fin de cet article, les par. 7, 8 et 9 suivants sont ajoutés:
 …
 
 Dispositions finales
 Art. 3
-1. Le présent Protocole sera ouvert à la signature des Etats qui sont signataires de la
+1. Le présent Protocole sera ouvert à la signature des États qui sont signataires de la
 Convention ou y ont adhéré et qui sont soit membres de la Commission économique
 pour l’Europe, soit admis à cette Commission à titre consultatif conformément au
 par. 8 du mandat de cette Commission.
-2. Le présent Protocole restera ouvert à l’adhésion de tout Etat visé au par. 1 du présent article et qui est Partie à la Convention.
+2. Le présent Protocole restera ouvert à l’adhésion de tout État visé au par. 1 du présent article et qui est Partie à la Convention.
 RO 1983 1933
 1
 RS 0.741.611
@@ -62,11 +62,11 @@ Les mod. peuvent être consultées au RO 1983 1933.
 
 Circulation routière
 
-3. Les Etats susceptibles de participer à certains travaux de la Commission économique pour l’Europe en application du par. II du mandat de cette Commission et qui
+3. Les États susceptibles de participer à certains travaux de la Commission économique pour l’Europe en application du par. II du mandat de cette Commission et qui
 ont adhéré à la Convention peuvent devenir Parties contractantes au présent Protocole en y adhérant après son entrée en vigueur.
 4. Le présent Protocole sera ouvert à la signature à Genève du 1er septembre 1978
 au 31 août 1979 inclus. Après cette date, il sera ouvert à l’adhésion.
-5. Le présent Protocole est sujet à ratification après que l’Etat concerné aura ratifié
+5. Le présent Protocole est sujet à ratification après que l’État concerné aura ratifié
 la Convention ou y aura adhéré.
 6. La ratification ou l’adhésion sera effectuée par le dépôt d’un instrument auprès
 du Secrétaire général de l’Organisation des Nations Unies.
@@ -76,11 +76,11 @@ ou après l’accomplissement de toutes les mesures requises pour l’entrée en
 de l’amendement à l’égard desdites Parties, est réputé s’appliquer au Protocole modifié par l’amendement.
 Art. 4
 1. Le présent Protocole entrera en vigueur le quatre-vingt-dixième jour après que
-cinq des Etats mentionnés aux par. 1 et 2 de l’art. 3 du présent Protocole auront déposé leur instrument de ratification ou d’adhésion.
-2. Pour chaque Etat qui le ratifiera ou y adhérera après que cinq Etats auront déposé
+cinq des États mentionnés aux par. 1 et 2 de l’art. 3 du présent Protocole auront déposé leur instrument de ratification ou d’adhésion.
+2. Pour chaque État qui le ratifiera ou y adhérera après que cinq États auront déposé
 leur instrument de ratification ou d’adhésion, le présent Protocole entrera en vigueur
 le quatre-vingt-dixième jour qui suivra le dépôt de l’instrument de ratification ou
-d’adhésion dudit Etat.
+d’adhésion dudit État.
 Art. 5
 1. Chaque Partie contractante pourra dénoncer le présent Protocole par notification
 adressée au Secrétaire général de l’Organisation des Nations Unies.
@@ -95,19 +95,19 @@ cessera d’être en vigueur à partir de la date à laquelle la dernière de ce
 
 2
 
-Contrat de transport international de marchandises. Prot.
+Contrat de transport international de marchandises par route. Prot.
 
 0.741.611.1
 
 Art. 7
-1. Tout Etat pourra, lors du dépôt de son instrument de ratification ou d’adhésion ou
+1. Tout État pourra, lors du dépôt de son instrument de ratification ou d’adhésion ou
 à tout moment ultérieur, déclarer, par notification adressée au Secrétaire général de
 l’Organisation des Nations Unies, que le présent Protocole sera applicable à tout ou
 partie des territoires qu’il représente sur le plan international et pour lesquels il a fait
 une déclaration conformément à l’art. 46 de la Convention. Le présent Protocole sera
 applicable au territoire ou aux territoires mentionnés dans la notification à dater du
 quatre-vingt-dixième jour après réception de cette notification par le Secrétaire général ou, si à ce jour le Protocole n’est pas encore entré en vigueur, à dater de son entrée en vigueur.
-2. Tout Etat qui aura fait, conformément au paragraphe précédent, une déclaration
+2. Tout État qui aura fait, conformément au paragraphe précédent, une déclaration
 ayant pour effet de rendre le présent Protocole applicable à un territoire qu’il représente sur le plan international pourra, conformément à l’art. 5 ci-dessus, dénoncer le
 Protocole séparément en ce qui concerne ledit territoire.
 Art. 8
@@ -143,10 +143,10 @@ Circulation routière
 dans un délai de trois mois, les propositions qu’elles souhaiteraient voir examiner
 par la Conférence. Le Secrétaire général communiquera à toutes les Parties contractantes l’ordre du jour provisoire de la Conférence, ainsi que le texte de ces propositions, trois mois au moins avant la date d’ouverture de la Conférence.
 3. Le Secrétaire général invitera à toute conférence convoquée conformément au
-présent article tous les Etats visés aux par. 1 et 2 de l’art. 3, ainsi que les Etats devenus Parties contractantes en application du par. 3 de l’art. 3 du présent Protocole.
+présent article tous les États visés aux par. 1 et 2 de l’art. 3, ainsi que les États devenus Parties contractantes en application du par. 3 de l’art. 3 du présent Protocole.
 Art. 11
 Outre les notifications prévues à l’art. 10, le Secrétaire général de l’Organisation des
-Nations Unies notifiera aux Etats visés aux par. 1 et 2 de l’art. 3, ainsi qu’aux Etats
+Nations Unies notifiera aux États visés aux par. 1 et 2 de l’art. 3, ainsi qu’aux États
 devenus Parties contractantes en application du par. 3 de l’art. 3 du présent Protocole:
 a)
 
@@ -179,7 +179,7 @@ les déclarations et notifications reçues conformément aux par. 1 et 2 de
 l’art. 9.
 
 Art. 12
-Après le 31 août 1979, l’original du présent Protocole sera déposé auprès du Secrétaire général de l’Organisation des Nations Unies, qui en transmettra des copies certifiées conformes à chacun des Etats visés aux par. 1, 2 et 3 de l’art. 3 du présent
+Après le 31 août 1979, l’original du présent Protocole sera déposé auprès du Secrétaire général de l’Organisation des Nations Unies, qui en transmettra des copies certifiées conformes à chacun des États visés aux par. 1, 2 et 3 de l’art. 3 du présent
 Protocole.
 Fait à Genève, le cinq juillet mil neuf cent soixante-dix-huit, en un seul exemplaire,
 en langues anglaise et française, les deux textes faisant également foi.
@@ -188,12 +188,12 @@ En foi de quoi, les soussignés, à ce dûment autorisés, ont signé le présen
 
 4
 
+Contrat de transport international de marchandises par route. Prot.
+
 0.741.611.1
 
-Contrat de transport international de marchandises. Prot.
-
-Champ d’application le 23 février 20163
-Etats parties
+Champ d’application le 21 avril 20203
+États parties
 
 Ratification
 Adhésion (A)
@@ -205,6 +205,7 @@ Autriche
 Bélarus
 Belgique
 Chypre
+Croatie
 Danemark
 Espagne
 Estonie
@@ -222,20 +223,19 @@ Lettonie
 Liban
 Lituanie
 Luxembourg
-Macédoine
+Macédoine du Nord
 Malte
 Moldova
 Norvège
 Ouzbékistan
-Pays-Basa
+Pakistan
+Pays-Bas a
 Pologne
 Portugal
 République tchèque
 Roumanie*
 Royaume-Uni
 Gibraltar
-Guernesey
-Ile de Man
 
 12 janvier
 29 septembre
@@ -244,6 +244,7 @@ Ile de Man
 29 juillet
 6 juin
 2 juillet
+31 janvier
 20 mai
 11 octobre
 17 décembre
@@ -266,6 +267,7 @@ Ile de Man
 31 mai
 31 août
 27 novembre
+30 mai
 28 janvier
 23 novembre
 22 août
@@ -273,8 +275,6 @@ Ile de Man
 4 mai
 5 octobre
 5 octobre
-9 octobre
-19 avril
 
 3
 
@@ -287,6 +287,7 @@ Entrée en vigueur
 2008 A
 1983 A
 2003 A
+2017 A
 1980
 1982 A
 1993 A
@@ -309,6 +310,7 @@ Entrée en vigueur
 2007 A
 1984 A
 1996 A
+2019 A
 1986 A
 2010 A
 1989 A
@@ -316,8 +318,6 @@ Entrée en vigueur
 1981
 1979
 1979
-1986
-1982
 
 12 avril
 28 décembre
@@ -326,6 +326,7 @@ Entrée en vigueur
 27 octobre
 4 septembre
 30 septembre
+1er mai
 28 décembre
 9 janvier
 17 mars
@@ -348,6 +349,7 @@ Entrée en vigueur
 29 août
 29 novembre
 25 février
+28 août
 28 avril
 21 février
 20 novembre
@@ -355,8 +357,6 @@ Entrée en vigueur
 2 août
 28 décembre
 28 décembre
-7 janvier
-18 juillet
 
 2007
 1980
@@ -365,6 +365,7 @@ Entrée en vigueur
 2008
 1983
 2003
+2017
 1980
 1983
 1994
@@ -387,6 +388,7 @@ Entrée en vigueur
 2007
 1984
 1997
+2019
 1986
 2011
 1989
@@ -394,11 +396,9 @@ Entrée en vigueur
 1981
 1980
 1980
-1987
-1982
 
 RO 1983 1933, 1985 1617, 1987 1143, 1990 1771, 1991 2271, 2005 2191, 2008 1645,
-2011 4319, 2016 735.
+2011 4319, 2016 735, 2020 1387.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -408,11 +408,13 @@ Une version du champ d’application mise à jour est publiée sur le site web d
 
 Circulation routière
 
-Etats parties
+États parties
 
 Ratification
 Adhésion (A)
 
+Guernesey
+Île de Man
 Russie
 Slovaquie
 Slovénie
@@ -422,6 +424,8 @@ Tunisie
 Turkménistan
 Turquie*
 
+9 octobre
+19 avril
 3 février
 20 février
 21 novembre
@@ -433,6 +437,8 @@ Turquie*
 
 Entrée en vigueur
 
+1986
+1982
 2016 A
 2008 A
 2013 A
@@ -442,6 +448,8 @@ Entrée en vigueur
 1996 A
 1995 A
 
+7 janvier
+18 juillet
 3 mai
 20 mai
 19 février
@@ -451,6 +459,8 @@ Entrée en vigueur
 17 décembre
 31 octobre
 
+1987
+1982
 2016
 2008
 2014
@@ -462,9 +472,10 @@ Entrée en vigueur
 
 * Réserves et déclarations.
 Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
-RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
-des Nations Unies: http://treaties.un.org/ ou obtenus à la Direction du droit international
-public (DDIP), Section des traités internationaux, 3003 Berne.
+RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet
+des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des
+Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public
+(DDIP), Section des traités internationaux, 3003 Berne..
 a Pour le Royaume en Europe
 
 Réserves et déclarations
@@ -473,7 +484,7 @@ Le Conseil fédéral suisse déclare, en se référant à l’art. 23, par. 7 et
 CMR, introduits en vertu de l’art. 2 du Protocole, que la Suisse calcule la valeur, en
 Droit de tirage spécial (DTS), de sa monnaie nationale de la manière suivante:
 La Banque nationale suisse (BNS) communique chaque jour au Fonds monétaire
-international (FMI) le cours moyen du dollar des Etats-Unis d’Amérique sur le marché des changes de Zurich. La contre-valeur en francs suisses d’un DTS est déterminée d’après ce cours du dollar et le cours en dollars du DTS, calculé par le FMI. Sur
+international (FMI) le cours moyen du dollar des États-Unis d’Amérique sur le marché des changes de Zurich. La contre-valeur en francs suisses d’un DTS est déterminée d’après ce cours du dollar et le cours en dollars du DTS, calculé par le FMI. Sur
 la base de ces valeurs, la BNS calcule un cours moyen du DTS qu’elle publie dans
 son bulletin mensuel.
 
