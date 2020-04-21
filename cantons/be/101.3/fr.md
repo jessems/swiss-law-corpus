@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "101.3"
 title: "Verordnung über Massnahmen zur Bewältigung der Coronavirus-Krise im Gesundheitswesen"
 lang: "fr"
-version: "2020-04-01"
-source: "https://www.lexfind.ch/tolv/185810/fr"
+version: "2020-04-22"
+source: "https://www.lexfind.ch/tolv/188233/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32422"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur les mesures destinées à maîtriser la crise du coronavirus dans le
 secteur sanitaire (OCCVS)
-du 26.03.2020 (état au 01.04.2020)
+du 26.03.2020 (état au 22.04.2020)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 91, alinéa 1 de la Constitution cantonale (ConstC) 1) et l'article 80 de
@@ -25,22 +25,20 @@ sur proposition de la Direction de la santé, des affaires sociales et de l'int�
 arrête:
 Art. 1
 
-Compensation de la perte de revenu des hôpitaux de soins aigus
-somatiques
+Compensation de la perte de revenu des hôpitaux et maisons de
+naissance répertoriés *
 1
-Le canton octroie aux hôpitaux répertoriés de soins aigus somatiques qui dispensent des traitements à des personnes atteintes de COVID-19 (ci-après traitements anti-COVID-19), ou qui mettent du personnel à la disposition d’autres
-hôpitaux à cet effet, une compensation pour la perte de revenu subie au niveau
-des prestations hospitalières selon l’article 49a, alinéa 1 de la loi fédérale du
-18 mars 1994 sur l’assurance-maladie (LAMal) 3) et des prestations ambulatoires fournies dans le cadre de l’assurance obligatoire des soins. Si l'hôpital
-atteint une marge EBITDA de plus de huit pour cent, le canton réduit la compensation du montant dépassant cette marge.
+Le canton octroie aux hôpitaux et maisons de naissance répertoriés situés
+dans le canton de Berne qui dispensent des traitements à des personnes atteintes de COVID-19 (ci-après traitements anti-COVID-19) ou qui proposent et,
+si nécessaire, mettent du personnel à la disposition d’autres hôpitaux à cet ef fet une compensation pour la perte de revenu subie au niveau des prestations
+hospitalières selon l’article 49a, alinéa 1 de la loi fédérale du 18 mars 1994 sur
+l’assurance-maladie (LAMal)3) et des prestations ambulatoires fournies dans le
+cadre de l’assurance obligatoire des soins. Si l'hôpital atteint une marge EBITDA de plus de huit pour cent, le canton réduit la compensation du montant dépassant cette marge. *
 2
 
 La perte de revenu se calcule en déduisant le revenu réalisé en 2020 du re venu dégagé en 2019 par les prestations hospitalières et ambulatoires. Les diminutions de charges enregistrées pendant la crise du coronavirus sont prises
 en compte de manière appropriée. La Direction de la santé, des affaires sociales et de l'intégration fixe les détails relatifs à la procédure et au calcul, et ré dige un rapport à l’intention du Conseil-exécutif.
-3
 
-Est compensée la perte de revenu tant sur les rémunérations de l’assurance
-obligatoire des soins que sur celles des cantons.
 1)
 
 RSB 101.1
@@ -52,13 +50,36 @@ RS 832.10
 2)
 
 101.3
+3
 
 2
 
-4
+Est compensée la perte de revenu *
 
+a*
+
+sur les rémunérations tant de l’assurance obligatoire des soins que des
+cantons pour les prestations relevant de la LAMal,
+b * sur le financement des prestations psychiatriques ambulatoires en milieu
+hospitalier selon les articles 20a à 20g de l'ordonnance du 23 octobre 2013 sur les soins hospitaliers (OSH)1),
+c * sur le financement des prestations psychiatriques ambulatoires en milieu
+hospitalier faisant l’objet d’un forfait particulier selon l'article 20h, alinéa 1,
+lettres a, d et e ainsi qu'alinéas 2 et 5 à 7 OSH.
+4
 Sont déduites de la perte de revenu les autres aides financières d’urgence et
 indemnités du canton, de la Confédération ou de tiers.
+5
+
+Ne reçoivent aucune compensation pour leur perte de revenu les hôpitaux et
+maisons de naissance répertoriés *
+a
+b
+
+qui contreviennent à l’article 10a de l’ordonnance fédérale 2 du
+13 mars 2020 sur les mesures destinées à lutter contre le coronavirus
+(COVID-19) (ordonnance 2 COVID-19)2) ou
+qui distribuent des bénéfices pour les exercices 2020 et 2021.
+
 Art. 2
 
 Indemnisation de la part non couverte du coût des
@@ -78,6 +99,16 @@ Liste des hôpitaux de soins aigus somatiques
 La situation extraordinaire régnant en 2020 sera prise en compte lors de la
 vérification des nombres minimaux de cas et lors de l'évaluation de la nécessité pour la couverture en soins effectuées dans le cadre de la liste des hôpitaux
 de soins aigus somatiques.
+1)
+2)
+
+RSB 812.112
+RS 818.101.24
+
+3
+
+101.3
+
 2
 
 Tous les mandats de prestations de la liste des hôpitaux de soins aigus somatiques attribués pour une durée limitée au 30 juin ou au 31 décembre 2020
@@ -91,18 +122,21 @@ Art. 5
 
 Rémunération des infrastructures et du personnel supplémentaires
 1
-Le canton peut verser sur demande une contribution aux hôpitaux et aux fournisseurs de prestations de santé ambulatoires qui, pour assurer le diagnostic et
-le traitement de personnes atteintes de COVID-19, ont mis à disposition des infrastructures et des effectifs en personnel de santé non couverts par les systèmes de rémunération existants ou par d’autres rétributions.
+Le canton peut verser sur demande une contribution aux institutions suivantes situées dans le canton de Berne qui, pour assurer le diagnostic et le
+traitement de personnes atteintes de COVID-19, ont mis à disposition des infrastructures et des effectifs en personnel de santé non couverts par les systèmes de rémunération existants ou par d’autres rétributions: *
+a*
+b*
+c*
+
+hôpitaux et maisons de naissance figurant sur la liste hospitalière du canton de Berne,
+institutions figurant sur la liste des établissements médico-sociaux du canton de Berne,
+fournisseurs de prestations de santé ambulatoires.
+
 Art. 6
 Autorisation de dépenses
 1
 La Direction de la santé, des affaires sociales et de l'intégration autorise les
 dépenses visées aux articles 1, 2 et 5.
-
-3
-
-101.3
-
 Art. 7
 Entrée en vigueur et durée de validité
 1
@@ -137,9 +171,31 @@ le chancelier: Auer
 Tableau des modifications par date de décision
 Décision
 26.03.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
 
 Entrée en vigueur
 01.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
 
 Elément
 
@@ -148,10 +204,43 @@ Modification
 Référence ROB
 
 Texte législatif
+Art. 1
+Art. 1 al. 1
+Art. 1 al. 3
+Art. 1 al. 3, a
+Art. 1 al. 3, b
+Art. 1 al. 3, c
+Art. 1 al. 5
+Art. 5 al. 1
+Art. 5 al. 1, a
+Art. 5 al. 1, b
+Art. 5 al. 1, c
 
 première version
+titre modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+modifié
+introduit
+introduit
+introduit
 
 20-024
+20-034
+20-034
+20-034
+20-034
+20-034
+20-034
+20-034
+20-034
+20-034
+20-034
+20-034
 
 5
 
@@ -163,16 +252,71 @@ Elément
 Décision
 
 Texte législatif
+Art. 1
+Art. 1 al. 1
+Art. 1 al. 3
+Art. 1 al. 3, a
+Art. 1 al. 3, b
+Art. 1 al. 3, c
+Art. 1 al. 5
+Art. 5 al. 1
+Art. 5 al. 1, a
+Art. 5 al. 1, b
+Art. 5 al. 1, c
 
 26.03.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
 
 Entrée en vigueur
 01.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
 
 Modification
 
 Référence ROB
 
 première version
+titre modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+modifié
+introduit
+introduit
+introduit
 
 20-024
+20-034
+20-034
+20-034
+20-034
+20-034
+20-034
+20-034
+20-034
+20-034
+20-034
+20-034
