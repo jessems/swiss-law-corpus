@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/3050_3050_3050"
 title: "Verordnung vom 23. November 1994 über die Infrastruktur der Luftfahrt (VIL)"
 short: "VIL"
 lang: "de"
-version: "2020-01-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3050_3050_3050/20200114/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-3050_3050_3050-20200114-de-pdf-a.pdf"
+version: "2020-04-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3050_3050_3050/20200423/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-3050_3050_3050-20200423-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 748.131.1
 
 (VIL)
-vom 23. November 1994 (Stand am 1. Januar 2019)
+vom 23. November 1994 (Stand am 23. April 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 3 Absatz 3, 6a, 8 Absätze 2 und 6, 12 Absätze 1 und 2,
@@ -1732,6 +1732,10 @@ wurden.
 2 Der Flugplatzhalter kann bei unvorhergesehenen ausserordentlichen Ereignissen
 Ausnahmen von den Vorschriften nach Artikel 39 Absätze 1 und 2 gewähren. Er
 meldet diese Ausnahmen dem BAZL.
+2bis Die Halter der Landesflughäfen Genf und Zürich können für Versorgungs- und
+Repatriierungsflüge, die zur Bewältigung der COVID-19-Pandemie und ihrer Folgen
+notwendig sind und sich nicht während des Tagesbetriebs ordnungsgemäss abwickeln
+lassen, Ausnahmen von den Vorschriften gemäss Artikel 39 Absätze 1 und 2 gewähren. Sie melden die gewährten Ausnahmen wöchentlich dem BAZL.86
 3 Das BAZL kann vorübergehend Starts und Landungen von Luftfahrzeugen zwi-
 
 schen 22 und 6 Uhr bewilligen:
@@ -1743,10 +1747,10 @@ Anhörung der betroffenen Kantone und Flugplätze;
 b.
 
 für Messflüge auf den Landesflughäfen Genf und Zürich, sofern sich diese
-nicht während des Tagesbetriebs ordnungsgemäss abwickeln lassen.86
+nicht während des Tagesbetriebs ordnungsgemäss abwickeln lassen.87
 
 4 Das BAZL informiert die Öffentlichkeit und das Bundesamt für Umwelt über die
-gemäss Absatz 3 bewilligten Nachtflüge.87
+gemäss Absatz 3 bewilligten Nachtflüge.88
 
 83
 84
@@ -1759,9 +1763,9 @@ Eingefügt durch Beilage Ziff. 2 der V vom 12. April 2000, in Kraft seit 1. Mai 
 Bezugsquelle: Bundesamt für Zivilluftfahrt, 3003 Bern.
 Eingefügt durch Ziff. I der V vom 13. Febr. 2008, in Kraft seit 15. März 2008
 (AS 2008 595).
+Eingefügt durch Ziff. I der V vom 22. April 2020, in Kraft vom 23. April 2020 bis zum
+22. Okt. 2020 (AS 2020 1331).
 Fassung gemäss Ziff. I 2 der V vom 4. März 2011, in Kraft seit 1. April 2011
-(AS 2011 1139).
-Eingefügt durch Ziff. I 2 der V vom 4. März 2011, in Kraft seit 1. April 2011
 (AS 2011 1139).
 
 25
@@ -1771,44 +1775,47 @@ Eingefügt durch Ziff. I 2 der V vom 4. März 2011, in Kraft seit 1. April 2011
 Luftfahrt
 
 3. Abschnitt: …
-Art. 40–4788
+Art. 40–4789
 
 3. Titel: …
-Art. 48 und 4989
+Art. 48 und 4990
 
 4. Titel: Aussenlandungen
-Art. 5090
+Art. 5091
 
 Anwendbarkeit der Aussenlandeverordnung
 
-Für Aussenlandungen gilt die Aussenlandeverordnung vom 14. Mai 201491.
-Art. 51–5392
+Für Aussenlandungen gilt die Aussenlandeverordnung vom 14. Mai 201492.
+Art. 51–5393
 Art. 54
 
-Gebirgslandeplätze93
+Gebirgslandeplätze94
 
 1 Landestellen über 1100 m über Meer, die Ausbildungs-, Übungs- und sportlichen
 
 Zwecken oder der Personenbeförderung zu touristischen Zwecken dienen, sind vom
 UVEK im Einvernehmen mit dem VBS sowie den zuständigen kantonalen Behörden
-als Gebirgslandeplätze zu bezeichnen.94
+als Gebirgslandeplätze zu bezeichnen.95
 2 Vor der Bezeichnung sind die Eidgenössische Natur- und Heimatschutzkommis-
 
 sion, der Schweizerische Alpenclub und die interessierten Kurvereine anzuhören.
-3 Es werden höchstens 40 Gebirgslandeplätze bezeichnet.95
+3 Es werden höchstens 40 Gebirgslandeplätze bezeichnet.96
 
 88
 89
-
 90
+
 91
 92
 93
 94
 95
+96
 
 26
 
+Eingefügt durch Ziff. I 2 der V vom 4. März 2011, in Kraft seit 1. April 2011
+(AS 2011 1139).
 Aufgehoben durch Beilage Ziff. 2 der V vom 12. April 2000, mit Wirkung seit 1. Mai 2000
 (AS 2000 1388).
 Aufgehoben durch Ziff. II 6 der V vom 2. Febr. 2000 zum Bundesgesetz über die
@@ -1829,23 +1836,23 @@ Infrastruktur der Luftfahrt. V
 
 748.131.1
 
-Art. 5596
-Art. 5697
+Art. 5597
+Art. 5698
 
 Spitallandestellen
 
 Landestellen bei Spitälern sowie andere Landestellen, die ausschliesslich zur Hilfeleistung dienen, namentlich für Rettung und Bergung, können ohne Bewilligung des
 Bundesamtes angelegt und benützt werden.
-Art. 57 und 5898
+Art. 57 und 5899
 
-5. Titel: Luftfahrthindernisse und Sicherheitszonen99
-1. Kapitel:100 Allgemeine Bestimmungen
+5. Titel: Luftfahrthindernisse und Sicherheitszonen100
+1. Kapitel:101 Allgemeine Bestimmungen
 Art. 58a
 
 Vorrang des Geoinformationsrechts
 
 Die Bestimmungen dieses Titels finden Anwendung, soweit die Geoinformationsgesetzgebung nichts anderes vorschreibt.
-Art. 58b101
+Art. 58b102
 
 Zuständigkeiten
 
@@ -1860,35 +1867,38 @@ führt und verwaltet.
 Erfassen und Vermessen von Gelände und Luftfahrthindernissen sowie über das
 Nachführen und Verwalten von deren Daten. Das Bundesamt für Landestopografie
 wird zu den Verhandlungen über die Vereinbarungen beigezogen.
-Art. 59102
+Art. 59103
 
 Kantonale Kontaktstellen
 
 Die Kantone bezeichnen Kontaktstellen zur Unterstützung des BAZL bei der Erhebung und Prüfung von Daten zu Luftfahrthindernissen.
-96
+97
+98
+99
+100
+101
+102
+103
 
 Aufgehoben durch Anhang Ziff. 5 der Aussenlandeverordnung vom 14. Mai 2014, mit
 Wirkung seit 1. Sept. 2014 (AS 2014 1339).
-97
 Fassung gemäss Anhang Ziff. 5 der Aussenlandeverordnung vom 14. Mai 2014, in Kraft
 seit 1. Sept. 2014 (AS 2014 1339).
-98
 Aufgehoben durch Anhang Ziff. 5 der Aussenlandeverordnung vom 14. Mai 2014, mit
 Wirkung seit 1. Sept. 2014 (AS 2014 1339).
-99
 Ursprünglich vor Art. 59. Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit
 1. Jan. 2019 (AS 2018 3849).
-100 Fassung gemäss Ziff. I der V vom 13. Febr. 2008, in Kraft seit 15. März 2008
+Fassung gemäss Ziff. I der V vom 13. Febr. 2008, in Kraft seit 15. März 2008
 (AS 2008 595).
-101 Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019
+Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019
 (AS 2018 3849).
-102 Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019
+Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019
 (AS 2018 3849).
 
 27
 
 748.131.1
-Art. 59a103
+Art. 59a104
 
 Luftfahrt
 
@@ -1907,11 +1917,11 @@ Art. 61
 
 Veröffentlichung
 
-1 Das BAZL kann Luftfahrthindernisdaten und -informationen veröffentlichen.104
+1 Das BAZL kann Luftfahrthindernisdaten und -informationen veröffentlichen.105
 2 Es kann Dritte mit der Veröffentlichung beauftragen; in diesem Fall überwacht es
 
 die Ausführung dieser Tätigkeiten.
-Art. 62105
+Art. 62106
 
 Hindernisbegrenzungsflächen-Kataster
 
@@ -1935,13 +1945,13 @@ IFR-Flugplätzen erfolgt die Überprüfung mindestens alle fünf Jahre, auf den 
 Flugplätzen mindestens alle zehn Jahre.
 6 Das UVEK kann die Einzelheiten regeln.
 
-103
+104
 
 Eingefügt durch Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019
 (AS 2018 3849).
-104 Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019
-(AS 2018 3849).
 105 Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 3849).
+106 Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019
 (AS 2018 3849).
 
 28
@@ -1950,12 +1960,12 @@ Infrastruktur der Luftfahrt. V
 
 748.131.1
 
-Art. 62a106
+Art. 62a107
 
-2. Kapitel: Bewilligungs- und Meldepflichten107
-1. Abschnitt: Bewilligungspflichtige Luftfahrthindernisse108
-Art. 62b109
-Art. 63110
+2. Kapitel: Bewilligungs- und Meldepflichten108
+1. Abschnitt: Bewilligungspflichtige Luftfahrthindernisse109
+Art. 62b110
+Art. 63111
 
 Bewilligungspflicht
 
@@ -1978,21 +1988,21 @@ Horizontal- oder konische Fläche eines Hindernisbegrenzungsflächen-Katasters o
 15 m durchstossen, gilt nur die Registrierungspflicht nach den Artikeln 65a
 und 65b.
 
-Art. 64111
+Art. 64112
 
 Gesuch
 
 1 Der Eigentümer richtet sein Gesuch um Bewilligung an das BAZL. Mit dem Gesuch
 
-sind mindestens die folgenden Angaben und Unterlagen einzureichen:112
+sind mindestens die folgenden Angaben und Unterlagen einzureichen:113
 
-106
 107
 108
 109
 110
 111
 112
+113
 
 a.
 
@@ -2060,7 +2070,7 @@ die Baubewilligung, sofern vorhanden.
 fall erweitern und präzisieren.
 3 Es kann für die Einreichung der Gesuche eine elektronische Plattform einrichten.
 
-Art. 65113
+Art. 65114
 
 Entscheid
 
@@ -2098,7 +2108,7 @@ Publikation des Luftfahrthindernisses rechtzeitig erfolgen kann.
 tümer diesem nach Errichtung des Luftfahrthindernisses innert vier Arbeitstagen die
 nötigen Fotos einzureichen, welche die Umsetzung der Sicherheitsmassnahmen
 belegen.
-113
+114
 
 30
 
@@ -2109,7 +2119,7 @@ Infrastruktur der Luftfahrt. V
 
 748.131.1
 
-2. Abschnitt:114 Registrierungspflichtige Luftfahrthindernisse
+2. Abschnitt:115 Registrierungspflichtige Luftfahrthindernisse
 Art. 65a
 
 Registrierungspflicht
@@ -2164,7 +2174,7 @@ Sicht besonders gefährlich ist.
 2 Das BAZL kann in Fällen gemäss Absatz 1 in Abweichung von Artikel 65b aus
 Sicherheitsgründen andere oder zusätzliche Sicherheitsmassnahmen anordnen.
 
-114
+115
 
 Eingefügt durch Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019
 (AS 2018 3849).
@@ -2176,14 +2186,14 @@ Eingefügt durch Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019
 Luftfahrt
 
 3. Kapitel:
-Weitere Pflichten der Eigentümer der Luftfahrthindernisse115
-Art. 66116
+Weitere Pflichten der Eigentümer der Luftfahrthindernisse116
+Art. 66117
 
 Unterhalt
 
 Der Eigentümer eines Luftfahrthindernisses ist für den einwandfreien Zustand der
 angeordneten Markierungen und das richtige Funktionieren der installierten Befeuerungen sowie der weiteren angeordneten Sicherheitsmassnahmen verantwortlich.
-Art. 66a und 66b117
+Art. 66a und 66b118
 Art. 67
 
 Anpassung bestehender Anlagen
@@ -2192,11 +2202,11 @@ Anpassung bestehender Anlagen
 
 ein Luftfahrthindernis darstellen oder ein bestehendes Luftfahrthindernis neuer oder
 zusätzlicher Sicherheitsmassnahmen oder einer Vermessung bedarf, so trifft das
-BAZL die entsprechenden Anordnungen.118
+BAZL die entsprechenden Anordnungen.119
 2 Muss eine Anlage ganz oder teilweise beseitigt werden, so kann das UVEK das
 
 Enteignungsrecht ausüben oder dieses auf Dritte übertragen.
-Art. 68119
+Art. 68120
 
 Abbruch und Abmeldung von Luftfahrthindernissen
 
@@ -2208,19 +2218,19 @@ nationale Datenerfassungsschnittstelle abzumelden.
 
 die für eine begrenzte Zeit erstellt werden, sind auf den
 verfügten Zeitpunkt hin abzubrechen und abzumelden.
-Art. 69120
+Art. 69121
 
 Veräusserung oder Beseitigung von Luftfahrthindernissen
 
 Der Eigentümer eines Luftfahrthindernisses hat das BAZL über dessen Veräusserung
 oder Beseitigung zu unterrichten.
 
-115
 116
 117
 118
 119
 120
+121
 
 32
 
@@ -2239,7 +2249,7 @@ Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019
 
 Infrastruktur der Luftfahrt. V
 
-Art. 70121
+Art. 70122
 
 748.131.1
 
@@ -2249,7 +2259,7 @@ Vermessungs-, Markierungs-, Befeuerungs- und sämtliche Unterhaltskosten sowie
 Kosten für den Abbruch stillgelegter Anlagen gehen zu Lasten des Eigentümers.
 
 4. Kapitel: Sicherheitszonen
-Art. 71122
+Art. 71123
 
 Festsetzung
 
@@ -2275,7 +2285,7 @@ d.
 vom BAZL für das schweizerische Territorium für einen Flughafen oder eine
 Flugsicherungsanlage im Ausland.
 
-Art. 72123
+Art. 72124
 
 Sicherheitszonenplan
 
@@ -2305,13 +2315,13 @@ d.
 
 ob und in welcher Form Änderungen der Flächennutzung, die zu einem erhöhten Vogelschlagrisiko führen können, einer Zustimmung des Flughafenhalters bedürfen; ist diese Zustimmung im Einzelfall strittig, entscheidet
 
-121
+122
 
 Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019
 (AS 2018 3849).
-122 Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019
-(AS 2018 3849).
 123 Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 3849).
+124 Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019
 (AS 2018 3849).
 
 33
@@ -2322,7 +2332,7 @@ Luftfahrt
 
 das BAZL unter Anhörung des Bundesamts für Umwelt und der kantonalen
 Fachstellen.
-Art. 73124
+Art. 73125
 
 Verfahren
 
@@ -2345,15 +2355,15 @@ durchführt. Ist keine Einigung möglich, entscheidet das UVEK.
 
 kantonalen Publikationsorganen verbindlich.
 
-5a. Titel:125 Strafbestimmung
+5a. Titel:126 Strafbestimmung
 Art. 73a
 Nach Artikel 91 Absatz 1 Buchstabe i LFG wird bestraft, wer:
-a.126 eine Pflicht nach den folgenden Bestimmungen verletzt: Artikel 28 Absatz 3,
+a.127 eine Pflicht nach den folgenden Bestimmungen verletzt: Artikel 28 Absatz 3,
 29f, 29g Absätze 3 und 5 zweiter Satz, 31 Absatz 1, 39 Absätze 1 und 2, 39a,
 39b, 39d Absatz 2 zweiter Satz, 63, 65 Absätze 4 bis 6, 65a Absatz 1, 68 und
 69;
 
-124
+125
 
 b.
 
@@ -2380,9 +2390,9 @@ eine Plangenehmigung vorliegt (Art. 27a und 31 Abs. 3);
 
 Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019
 (AS 2018 3849).
-125 Eingefügt durch Ziff. I 2 der V vom 4. März 2011, in Kraft seit 1. April 2011
+126 Eingefügt durch Ziff. I 2 der V vom 4. März 2011, in Kraft seit 1. April 2011
 (AS 2011 1139).
-126 Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019
+127 Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019
 (AS 2018 3849).
 
 34
@@ -2401,8 +2411,8 @@ Art. 74
 
 Änderung bisherigen Rechts
 
-…127
-Art. 74a128
+…128
+Art. 74a129
 
 Übergangsbestimmung
 
@@ -2413,13 +2423,13 @@ dieser Änderung hängig sind, werden nach neuem Recht weitergeführt.
 
 und Zürich) im Jahr 2001 sind sämtliche Regelungen des Betriebsreglements zu
 überprüfen. Es ist eine Umweltverträglichkeitsprüfung durchzuführen.
-Art. 74b129
+Art. 74b130
 
 Übergangsbestimmungen zur Änderung vom 13. Februar 2008
 
 1 Die Flugplätze Zürich, Genf, Bern, St. Gallen-Altenrhein, Sion und Lugano müssen
 
-die Voraussetzungen nach Ziffer 1.4 von ICAO-Anhang 14130 bis spätestens zum 31.
+die Voraussetzungen nach Ziffer 1.4 von ICAO-Anhang 14131 bis spätestens zum 31.
 Dezember 2009 erfüllen. Die übrigen Flughäfen müssen diese Voraussetzungen bis
 spätestens zum 31. Dezember 2012 erfüllen.
 2 Die Melde- und Vermessungspflicht der Flugplatzhalter von IFR-Flugplätzen nach
@@ -2438,19 +2448,19 @@ die Änderung von Luftfahrthindernissen in Pisten- und Rollwegnähe (Area 3 gem�
 ICAO-Anhang 15) gilt ab 1. November 2010. Hindernisse, welche vor diesem Datum
 errichtet wurden, müssen bis zu diesem Zeitpunkt ebenfalls nach den neuen Anforderungen vermessen werden.
 
-127
 128
+129
 
 Die Änderung kann unter AS 1994 3050 konsultiert werden.
 Eingefügt durch Ziff. II 6 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 2000 703).
-129 Eingefügt durch Ziff. I der V vom 13. Febr. 2008, in Kraft seit 15. März 2008
+130 Eingefügt durch Ziff. I der V vom 13. Febr. 2008, in Kraft seit 15. März 2008
 (AS 2008 595).
-130 SR 0.748.0
+131 SR 0.748.0
 
 35
 
 748.131.1
-Art. 74c131
+Art. 74c132
 
 Luftfahrt
 
@@ -2463,14 +2473,14 @@ dieser Verordnung hängig sind, werden nach neuem Recht weitergeführt.
 Kantons und der betroffenen Bundesstellen sowie die öffentliche Auflage in jedem
 Fall nachzuholen.
 
-Art. 74d132
+Art. 74d133
 
 Übergangsbestimmung zur Änderung vom 21. Oktober 2015
 
 Die zuständigen Behörden erlassen innerhalb von zwei Jahren nach Inkrafttreten der
 Änderung vom 21. Oktober 2015 die nötigen Verfügungen, damit die Begrenzung der
 Anzahl Gebirgslandeplätze (Art. 54 Abs. 3) eingehalten werden kann.
-Art. 74e133
+Art. 74e134
 
 Übergangsbestimmung zur Änderung vom 17. Oktober 2018
 
@@ -2489,16 +2499,16 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1995 in Kraft.
 
-Schlussbestimmung der Änderung vom 12. April 2000134
+Schlussbestimmung der Änderung vom 12. April 2000135
 
-131
+132
 
 Eingefügt durch Ziff. I 2 der V vom 4. März 2011, in Kraft seit 1. April 2011
 (AS 2011 1139).
-132 Eingefügt durch Ziff. I der V vom 21. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4423).
-133 Eingefügt durch Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019
+133 Eingefügt durch Ziff. I der V vom 21. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4423).
+134 Eingefügt durch Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019
 (AS 2018 3849).
-134 AS 2000 1388. Aufgehoben durch Ziff. I 2 der V vom 4. März 2011, mit Wirkung seit
+135 AS 2000 1388. Aufgehoben durch Ziff. I 2 der V vom 4. März 2011, mit Wirkung seit
 1. April 2011 (AS 2011 1139).
 
 36
@@ -2507,7 +2517,7 @@ Eingefügt durch Ziff. I 2 der V vom 4. März 2011, in Kraft seit 1. April 2011
 
 Infrastruktur der Luftfahrt. V
 
-Anhang 1135
+Anhang 1136
 (Art. 29b)
 
 Bodenabfertigungsdienste
@@ -2565,7 +2575,7 @@ Flugplatzhalter sicherzustellen.
 und 16 im Sinne von Artikel 21 dem BAZL vorgelegt werden, welches eine
 Verfügung erlässt.
 
-135
+136
 
 Ursprünglich: Anhang. Eingefügt durch Ziff. II der V vom 30. Jan. 2002, in Kraft seit
 1. Juni 2002 (AS 2002 1186).
@@ -2576,7 +2586,7 @@ Ursprünglich: Anhang. Eingefügt durch Ziff. II der V vom 30. Jan. 2002, in Kra
 
 Luftfahrt
 
-Anhang 2136
+Anhang 2137
 (Art. 65b)
 
 Zwingende Markierungen und Befeuerungen für
@@ -2645,7 +2655,7 @@ mehr im unbebauten Gebiet
 Spitze oder ein lackierter Rollenkopf
 – Befeuerung: Rote Niederleistungsfeuer auf der Spitze
 
-136
+137
 
 38
 
