@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/3050_3050_3050"
 title: "Ordonnance du 23 novembre 1994 sur l'infrastructure aéronautique (OSIA)"
 short: "OSIA"
 lang: "fr"
-version: "2020-01-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3050_3050_3050/20200114/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-3050_3050_3050-20200114-fr-pdf-a.pdf"
+version: "2020-04-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3050_3050_3050/20200423/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-3050_3050_3050-20200423-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’infrastructure aéronautique
 748.131.1
 
 (OSIA)
-du 23 novembre 1994 (Etat le 1er janvier 2019)
+du 23 novembre 1994 (Etat le 23 avril 2020)
 
 Le Conseil fédéral suisse,
 vu les art. 3, al. 3, 6a, 8, al. 2 et 6, 12, al. 1 et 2, 36, al. 1, 38, al.1, 40, al. 1,
@@ -45,7 +45,7 @@ a.
 aérodrome: une installation, définie dans un plan sectoriel, servant au décollage, à l’atterrissage, à l’entretien et au stationnement d’aéronefs, au trafic de
 passagers et au transbordement de marchandises;
 
-b. à d.5 …
+b. à d.5 ...
 e.
 
 installations d’aérodrome: les constructions et les installations qui, du point
@@ -104,13 +104,13 @@ m. cadastre des surfaces de limitation d’obstacles: l’établissement officie
 surfaces de limitation d’obstacles valables pour un aérodrome, une installation de navigation aérienne ou une trajectoire de vol, conformément à
 l’annexe 14 de la Convention du 7 décembre 1944 relative à l’aviation civile
 internationale10;
-n.11 …
+n.11 ...
 o.
 
 aérodrome IFR: un aérodrome permettant le décollage et l’atterrissage selon
 les règles de vol aux instruments (Instrument Flight Rules);
 
-p. et q.12 …
+p. et q.12 ...
 r.
 
 6
@@ -134,7 +134,7 @@ Nouvelle teneur selon le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1e
 (RO 2018 3849).
 RS 0.748.0
 Abrogée par le ch. I de l’O du 17 oct. 2018, avec effet au 1er janv. 2019 (RO 2018 3849).
-Abrogées par le ch. 5 de l’annexe à l’O du 14 mai 2014 sur les atterrissages en campagne,
+Abrogées par l’annexe ch. 5 de l’O du 14 mai 2014 sur les atterrissages en campagne,
 avec effet au 1er sept. 2014 (RO 2014 1339).
 
 Infrastructure aéronautique. O
@@ -152,9 +152,7 @@ opérations de préparation des aéronefs, lors des opérations d’embarquement
 débarquement, de chargement et de déchargement, lors de la circulation des aéronefs
 ou des véhicules au sol, lors des décollages et des atterrissages ainsi que lors des
 approches et des départs.
-2 Les normes et les recommandations de l’Organisation de l’aviation civile interna-
-
-tionale (OACI) contenues dans les annexes 3, 4, 10, 11, 14, 15 et 19 de la Convention du 7 décembre 1944 relative à l’aviation civile internationale14 (Convention de
+2 Les normes et les recommandations de l’Organisation de l’aviation civile internationale (OACI) contenues dans les annexes 3, 4, 10, 11, 14, 15 et 19 de la Convention du 7 décembre 1944 relative à l’aviation civile internationale14 (Convention de
 Chicago), y compris les prescriptions techniques qui s’y rapportent, sont directement
 applicables aux aérodromes, aux obstacles, au levé du terrain et à la construction des
 installations de navigation aérienne. Les dérogations notifiées par la Suisse en vertu
@@ -166,11 +164,10 @@ techniques internationales visées à l’al. 2, l’Office fédéral de l’avi
 sécurité élevé. Si celles-ci sont mises en œuvre, les exigences imposées par les
 normes, recommandations et prescriptions techniques internationales sont réputées
 remplies. Quiconque déroge aux prescriptions doit prouver à l’OFAC que les exigences peuvent être remplies d’une autre manière.
-4 Les normes et les recommandations de l’OACI, y compris les prescriptions tech-
-
-niques qui s’y rapportent, ne sont pas publiées au Recueil officiel. Elles peuvent être
+4 Les normes et les recommandations de l’OACI, y compris les prescriptions techniques qui s’y rapportent, ne sont pas publiées au Recueil officiel. Elles peuvent être
 consultées auprès de l’OFAC, en français et en anglais; elles ne sont traduites ni en
 allemand ni en italien15.
+
 Art. 3a16
 
 Partie Infrastructure aviation du plan sectoriel des transports
@@ -389,7 +386,9 @@ particulier le droit de prélever des taxes. Le concessionnaire a l’obligation
 l’aéroport accessible à tous les aéronefs du trafic intérieur et du trafic international,
 sous réserve des restrictions édictées dans le règlement d’exploitation, et de mettre à
 la disposition des usagers une infrastructure répondant aux impératifs d’une exploitation sûre et rationnelle.
-2 L’organisation de l’exploitation et de l’infrastructure ne fait pas l’objet de la concession d’exploitation.
+2 L’organisation de l’exploitation et de l’infrastructure ne fait pas l’objet de la con-
+
+cession d’exploitation.
 22
 23
 
@@ -524,8 +523,8 @@ le concessionnaire ne s’assure pas, lors du transfert, de pouvoir imposer en
 tout temps des instructions au tiers.
 
 2 L’OFAC perd son droit de soulever des objections s’il ne se prononce pas sur le
-
 transfert dans un délai de 30 jours.29
+
 Art. 16
 
 Retrait
@@ -542,7 +541,6 @@ le concessionnaire ne veut plus assumer certaines de ses obligations ou a
 violé ces dernières de façon grave et répétée.
 
 2 Lorsque la concession est retirée, le DETEC ordonne les mesures nécessaires à la
-
 poursuite de l’exploitation de l’aéroport.
 
 Section 3
@@ -636,9 +634,8 @@ d’exploitation peut être transférée à un tiers avec l’accord de
 l’OFAC. Les art. 18 et 19 s’appliquent par analogie.
 
 2 Lors du transfert de l’autorisation d’exploitation, le règlement d’exploitation doit
-être réexaminé et au besoin amendé si des modifications essentielles de l’exploi-
 
-30
+être réexaminé et au besoin amendé si des modifications essentielles de l’exploi30
 
 Nouvelle teneur selon le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019
 (RO 2018 3849).
@@ -773,10 +770,10 @@ de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3849).
 Règlement (CE) no 216/2008 du Parlement européen et du Conseil du 20 février 2008
 concernant des règles communes dans le domaine de l’aviation civile et instituant une
 Agence européenne de la sécurité aérienne, et abrogeant la directive 91/670/CEE du Conseil, le règlement (CE) no 1592/2002 et la directive 2004/36/CE, dans la version qui lie la
-Suisse en vertu du ch. 3 de l’annexe de l’Accord du 21 juin 1999 entre la Confédération
+Suisse en vertu de l’annexe ch. 3 de l’Accord du 21 juin 1999 entre la Confédération
 suisse et la Communauté européenne sur le transport aérien (RS 0.748.127.192.68).
 Règlement (UE) no 139/2014 de la Commission du 12 février 2014 établissant des exigences et des procédures administratives relatives aux aérodromes conformément au règlement (CE) no 216/2008 du Parlement européen et du Conseil, dans la version qui lie la
-Suisse en vertu du ch. 3 de l’annexe de l’Accord du 21 juin 1999 entre la Confédération
+Suisse en vertu de l’annexe ch. 3 de l’Accord du 21 juin 1999 entre la Confédération
 suisse et la Communauté européenne sur le transport aérien.
 Introduit par le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019
 (RO 2018 3849).
@@ -858,7 +855,7 @@ les projets de documents devant être publiés dans l’AIP.
 Introduit par le ch. I de l’O du 17 oct. 2018, en vigeur depuis le 1er janv. 2019
 (RO 2018 3849).
 Règlement (UE) no 139/2014 de la Commission du 12 février 2014 établissant des exigences et des procédures administratives relatives aux aérodromes conformément au règlement (CE) no 216/2008 du Parlement européen et du Conseil, dans la version qui lie la
-Suisse en vertu du ch. 3 de l’annexe de l’Accord du 21 juin 1999 entre la Confédération
+Suisse en vertu de l’annexe ch. 3 de l’Accord du 21 juin 1999 entre la Confédération
 suisse et la Communauté européenne sur le transport aérien (RS 0.748.127.192.68).
 Nouvelle teneur selon le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019
 (RO 2018 3849).
@@ -885,7 +882,7 @@ c.
 les exigences spécifiques à l’aviation ainsi que les exigences de l’aménagement du territoire, de la protection de l’environnement, de la nature et du
 paysage sont respectées;
 
-d.45 …
+d.45 ...
 e.46 pour les aéroports, les plans des zones de sécurité ont été mis à l’enquête publique et, pour les champs d’aviation, le cadastre des surfaces de limitation
 d’obstacles peut être établi.
 f.47 les exigences des art. 23a, 23b ou 23c sont remplies.
@@ -1059,8 +1056,8 @@ un plan d’expropriation au sens de l’art. 27, al. 2, de la loi fédérale du
 20 juin 1930 sur l’expropriation55.
 
 3 Les demandes doivent être déposées par l’exploitant de l’aérodrome ou par celui de
-
 l’installation de navigation aérienne concernée.
+
 Art. 27ater 56
 
 Examen préliminaire
@@ -1318,9 +1315,7 @@ vrables avant le début des travaux.60
 4 L’OFAC
 
 indique dans les dix jours ouvrables à l’exploitant d’aérodrome s’il
-entend soumettre le projet à un examen spécifique à l’aviation. S’il réalise cet exa-
-
-58
+entend soumettre le projet à un examen spécifique à l’aviation. S’il réalise cet exa58
 59
 60
 
@@ -1340,7 +1335,6 @@ Infrastructure aéronautique. O
 men, les dispositions relatives à la procédure simplifiée d’approbation des plans
 s’appliquent (art. 37i LA).61
 5 L’exploitant de l’aérodrome répond par ailleurs du respect des dispositions du droit
-
 fédéral.62
 6 Aucune
 
@@ -1402,7 +1396,7 @@ Nouvelle teneur selon le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1e
 (RO 2018 3849).
 Directive européenne 96/67/CE du 15 octobre 1996 relative à l’accès au marché de
 l’assistance en escale dans les aéroports de la Communauté dans la version qui lie la
-Suisse en vertu du ch. 1 de l’annexe de l’Accord du 21 juin 1999 entre la Confédération
+Suisse en vertu de l’annexe ch. 1 de l’Accord du 21 juin 1999 entre la Confédération
 suisse et la Communauté européenne sur le transport aérien (RS 0.748.127.192.68).
 
 19
@@ -1442,7 +1436,6 @@ de l’aérodrome nomme un chef d’aérodrome. Il communique à
 l’OFAC l’identité de la personne nommée.
 
 2 L’OFAC délivre l’agrément lorsque la personne en question dispose des aptitudes
-
 et de la formation requises pour assurer ses tâches.72
 3 Il peut révoquer l’agrément si la personne en question enfreint de manière répétée
 
@@ -1451,17 +1444,14 @@ ses obligations.
 
 Art. 29d
 
-Etendue de la responsabilité
+Étendue de la responsabilité
 
 1 Le chef d’aérodrome répond de l’exécution des tâches mentionnées dans la pré-
 
 sente section et du respect des prescriptions relatives aux mesures de sécurité et de
 sûreté ainsi que du respect des prescriptions de l’OFAC en la matière.
-2 Il est l’interlocuteur de l’OFAC sur l’aérodrome dans ces domaines de responsa-
-
-bilité.
+2 Il est l’interlocuteur de l’OFAC sur l’aérodrome dans ces domaines de responsabilité.
 3 Le DETEC peut régler les détails. Il peut fixer des tâches supplémentaires dans un
-
 but de rapprochement des normes internationales.
 
 69
@@ -1526,9 +1516,9 @@ tement notifiées par écrit à l’OFAC.
 est autorisé à retirer au fautif ses licences aéronautiques. Il les transmettra à l’OFAC
 dans les deux jours, accompagnées d’un rapport écrit.
 5 Lorsque des indices permettent de conclure que des membres de l’équipage se
-
 trouvent sous l’emprise d’alcool ou sous l’influence de stupéfiants ou de substances
 psychotropes, le chef d’aérodrome ordonne les mesures qui s’imposent. Il fait immédiatement appel à la police. Cette dernière peut ordonner une prise de sang.
+
 Art. 29h
 
 Vérifications par sondage et contrôles
@@ -1558,7 +1548,6 @@ Licences et taxes
 sonnel navigant et du personnel au sol, et atteste de leur exactitude conformément
 aux directives de l’OFAC.
 2 Il prélève les taxes y afférentes conformément à l’ordonnance du 28 septembre
-
 2007 sur les émoluments de l’Office fédéral de l'aviation civile73.
 
 Chapitre 274 Utilisation civile d’aérodromes militaires
@@ -1572,9 +1561,8 @@ civile
 lorsque les mouvements d’aéronefs civils représentent plus de 10 % des mouvements d’aéronefs militaires ou plus de 1000 mouvements de vols à moteur par an. Le
 calcul se base sur la moyenne des mouvements d’aéronefs des trois dernières années
 civiles.
-2 Dans les autres cas, les aérodromes militaires sont réputés être utilisés occasionnel-
+2 Dans les autres cas, les aérodromes militaires sont réputés être utilisés occasionnellement par l’aviation civile.
 
-lement par l’aviation civile.
 Art. 30a76
 
 Constructions dédiées à l’utilisation des aérodromes militaires
@@ -1619,7 +1607,6 @@ Infrastructure aéronautique. O
 748.131.1
 
 2 L’exploitant d’aérodrome civil est tenu d’établir un règlement d’exploitation pour
-
 l’utilisation fréquente de l’aérodrome par l’aviation civile. Le règlement d’exploitation et toute modification ultérieure doivent être approuvés par l’OFAC, en accord
 avec le DDPS.
 3 Les dispositions relatives aux règlements d’exploitation des aérodromes civils sont
@@ -1658,13 +1645,9 @@ Changement d’affectation d’aérodromes militaires
 
 partie des installations de ce dernier requiert une autorisation d’exploitation ou une
 concession d’exploitation.
-2 L’octroi
-
-d’une autorisation d’exploitation ou d’une concession d’exploitation
+2 L’octroi d’une autorisation d’exploitation ou d’une concession d’exploitation
 présuppose que le DDPS confirme qu’il n’y a aucun conflit d’intérêts entre la défense nationale et l’exploitation civile de l’aérodrome.
-
 3 Tout changement d’affectation des constructions et des installations existantes et
-
 toute modification des constructions sont soumis à la procédure d’approbation des
 plans.
 4 L’OFAC applique les procédures prévues aux art. 36d et 37d LA quelles que soient
@@ -1687,7 +1670,7 @@ Chapitre 3
 
 Aviation
 
-…
+...
 
 Art. 32 à 3580
 
@@ -1739,7 +1722,6 @@ décollages et les atterrissages de vols commerciaux sont restreints entre
 22 heures et 6 heures selon les prescriptions des art. 39a et 39b.
 
 3 Les entreprises de transport aérien planifient avec une grande retenue les vols entre
-
 22 heures et 6 heures.
 
 80
@@ -1757,8 +1739,8 @@ Infrastructure aéronautique. O
 748.131.1
 
 4 Le nombre des décollages et des atterrissages effectués entre 22 heures et 6 heures
-
 ainsi que les types d’avions utilisés doivent figurer dans la statistique des aérodromes.
+
 Art. 39a82
 
 Restrictions pour des vols commerciaux sur les aéroports nationaux
@@ -1856,16 +1838,21 @@ les décollages et les atterrissages d’aéronefs militaires suisses;
 
 d.
 
-les décollages et les atterrissages d’aéronefs d’Etat, autorisés par l’OFAC.
+les décollages et les atterrissages d’aéronefs d’État, autorisés par l’OFAC.
 
 2 L’exploitant de l’aérodrome peut accorder des dérogations aux prescriptions selon
 
 l’art. 39, al. 1 et 2, en cas d’événements exceptionnels imprévus. Il signale ces
 dérogations à l’OFAC.
-3 L’OFAC
+2bis Les exploitants des aéroports nationaux de Genève et de Zurich peuvent autoriser
 
-peut autoriser temporairement des décollages et des atterrissages
+les vols d’approvisionnement et de rapatriement qui sont nécessaires pour maîtriser
+la pandémie de COVID-19 et ses conséquences, et qui ne peuvent pas avoir lieu
+normalement durant l’exploitation diurne, à déroger aux prescriptions de l’art. 39,
+al. 1 et 2. Ils communiquent chaque semaine à l’OFAC les dérogations accordées.87
+3 L’OFAC peut autoriser temporairement des décollages et des atterrissages
 d’aéronefs entre 22 h et 6 h:
+
 a.
 
 après avoir entendu les cantons et les aérodromes concernés, afin de préserver des intérêts publics importants, par exemple en cas de catastrophes naturelles ou dans le but d’éviter des débordements violents;
@@ -1873,16 +1860,11 @@ après avoir entendu les cantons et les aérodromes concernés, afin de préserv
 b.
 
 en vue de vols de mesure sur les aéroports nationaux de Genève et de Zurich, pour autant que ces vols ne puissent pas avoir lieu normalement durant
-l’exploitation diurne.87
+l’exploitation diurne.88
 
 4 L’OFAC informe le public et l’Office fédéral de l’environnement des vols de nuit
-autorisés conformément à l’al. 3. 88
 
-Section 3
-
-…
-
-Art. 40 à 4789
+autorisés conformément à l’al. 3. 89
 
 85
 86
@@ -1895,47 +1877,53 @@ Art. 40 à 4789
 Ce document peut être obtenu auprès de l’Office fédéral de l’aviation civile, 3003 Berne
 Introduit par le ch. I de l’O du 13 fév. 2008, en vigueur depuis le 15 mars 2008
 (RO 2008 595).
+Introduit par le ch. I de l’O du 22 avr. 2020, en vigueur du 23 avr. au 22 oct. 2020
+(RO 2020 1331).
 Nouvelle teneur selon le ch. I 2 de l’O du 4 mars 2011, en vigueur depuis le 1er avr. 2011
 (RO 2011 1139).
 Introduit par le ch. I 2 de l’O du 4 mars 2011, en vigueur depuis le 1er avr. 2011
 (RO 2011 1139).
-Abrogée par le ch. 2 de l’appendice à l’O du 12 avr. 2000, avec effet au 1er mai 2000
-(RO 2000 1388).
 
 Infrastructure aéronautique. O
 
-Titre 3
+Section 3
 
 748.131.1
 
-…
+...
 
-Art. 48 et 4990
+Art. 40 à 4790
+
+Titre 3
+
+...
+
+Art. 48 et 4991
 
 Titre 4
 
 Atterrissages en campagne
 
-Art. 5091
+Art. 5092
 
 Applicabilité de l’ordonnance sur les atterrissages en campagne
 
 Les atterrissages en campagne sont régis par l’ordonnance du 14 mai 2014 sur les
-atterrissages en campagne92.
-Art. 51 à 5393
+atterrissages en campagne93.
+Art. 51 à 5394
 Art. 54
 
-Places d’atterrissage en montagne94
+Places d’atterrissage en montagne95
 
 1 Les places d’atterrissage situées au-dessus de 1100 m d’altitude et utilisées à des
 
 fins d’instruction, d’exercice et de sport, ou pour le transport de personnes à des fins
 touristiques, sont désignées comme places d’atterrissage en montagne par le
-DETEC, en accord avec le DDPS et les autorités cantonales compétentes.95
+DETEC, en accord avec le DDPS et les autorités cantonales compétentes.96
 2 Avant de désigner les places, il y a lieu d’entendre la Commission fédérale pour la
 
 protection de la nature et du paysage, le Club alpin suisse et les sociétés de développement intéressées.
-3 40 places d’atterrissage en montagne au plus sont désignées.96
+3 40 places d’atterrissage en montagne au plus sont désignées.97
 
 90
 91
@@ -1943,17 +1931,20 @@ protection de la nature et du paysage, le Club alpin suisse et les sociétés de
 93
 94
 95
-
 96
 
+97
+
+Abrogée par le ch. 2 de l’appendice à l’O du 12 avr. 2000, avec effet au 1er mai 2000
+(RO 2000 1388).
 Abrogés par le ch. II 6 de l’O du 2 fév. 2000 relative à la LF sur la coordination et la
 simplification des procédures de décision, avec effet au 1er mars 2000 (RO 2000 703).
-Nouvelle teneur selon le ch. 5 de l’annexe à l’O du 14 mai 2014 sur les atterrissages en
+Nouvelle teneur selon l’annexe ch. 5 de l’O du 14 mai 2014 sur les atterrissages en
 campagne, en vigueur depuis le 1er sept. 2014 (RO 2014 1339).
 RS 748.132.3
-Abrogés par le ch. 5 de l’annexe à l’O du 14 mai 2014 sur les atterrissages en campagne,
-avec effet au 1er sept. 2014 (RO 2014 1339).
-Nouvelle teneur selon le ch. 5 de l’annexe à l’O du 14 mai 2014 sur les atterrissages en
+Abrogés par l’annexe ch. 5 de l’O du 14 mai 2014 sur les atterrissages en campagne, avec
+effet au 1er sept. 2014 (RO 2014 1339).
+Nouvelle teneur selon l’annexe ch. 5 de l’O du 14 mai 2014 sur les atterrissages en
 campagne, en vigueur depuis le 1er sept. 2014 (RO 2014 1339).
 Nouvelle teneur selon le ch. II 6 de l’O du 2 fév. 2000 relative à la LF sur la coordination
 et la simplification des procédures de décision, en vigueur depuis le 1er mars 2000
@@ -1967,19 +1958,19 @@ Nouvelle teneur selon le ch. I de l’O du 21 oct. 2015, en vigueur depuis le 1e
 
 Aviation
 
-Art. 5597
-Art. 5698
+Art. 5598
+Art. 5699
 
 Terrains d’atterrissage des hôpitaux
 
 Les terrains d’atterrissage des hôpitaux et autres terrains d’atterrissage strictement
 destinés aux opérations de secours, notamment au sauvetage, peuvent être aménagés
 et utilisés sans autorisation de l’office.
-Art. 57 et 5899
+Art. 57 et 58100
 
 Titre 5
-Obstacles à la navigation aérienne et zones de sécurité100
-101
+Obstacles à la navigation aérienne et zones de sécurité101
+102
 Chapitre 1 Dispositions générales
 Art. 58a
 
@@ -1987,7 +1978,7 @@ Primauté du droit de la géoinformation
 
 Les dispositions du présent titre s’appliquent à moins que la législation en matière de
 géoinformation n’en dispose autrement.
-Art. 58b102
+Art. 58b103
 
 Compétences
 
@@ -1999,28 +1990,28 @@ et la base de données des obstacles à la navigation aérienne.
 
 levé, la collecte et la saisie des données de terrain et des obstacles à la navigation
 aérienne, ainsi que leur actualisation et leur gestion. L’Office fédéral de la topographie doit être associé aux négociations portant sur les accords.
-Art. 59103
+Art. 59104
 
 Points de contact cantonaux
 
 Les cantons désignent des points de contact pour assister l’OFAC lors de la collecte
 et de l’examen des données concernant les obstacles à la navigation aérienne.
-97
 98
 99
 100
 101
 102
 103
+104
 
 28
 
-Abrogé par le ch. 5 de l’annexe à l’O du 14 mai 2014 sur les atterrissages en campagne,
-avec effet au 1er sept. 2014 (RO 2014 1339).
-Nouvelle teneur selon le ch. 5 de l’annexe à l’O du 14 mai 2014 sur les atterrissages en
+Abrogé par l’annexe ch. 5 de l’O du 14 mai 2014 sur les atterrissages en campagne, avec
+effet au 1er sept. 2014 (RO 2014 1339).
+Nouvelle teneur selon l’annexe ch. 5 de l’O du 14 mai 2014 sur les atterrissages en
 campagne, en vigueur depuis le 1er sept. 2014 (RO 2014 1339).
-Abrogés par le ch. 5 de l’annexe à l’O du 14 mai 2014 sur les atterrissages en campagne,
-avec effet au 1er sept. 2014 (RO 2014 1339).
+Abrogés par l’annexe ch. 5 de l’O du 14 mai 2014 sur les atterrissages en campagne, avec
+effet au 1er sept. 2014 (RO 2014 1339).
 Anciennement avant l’art. 59. Nouvelle teneur selon le ch. I de l’O du 17 oct. 2018, en
 vigueur depuis le 1er janv. 2019 (RO 2018 3849).
 Nouvelle teneur selon le ch. I de l’O du 13 fév. 2008, en vigueur depuis le 15 mars 2008
@@ -2032,7 +2023,7 @@ Nouvelle teneur selon le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1e
 
 Infrastructure aéronautique. O
 
-Art. 59a104
+Art. 59a105
 
 748.131.1
 
@@ -2051,11 +2042,11 @@ Publication
 
 1 L’OFAC peut publier des données et des informations relatives aux obstacles à la
 
-navigation aérienne.105
+navigation aérienne.106
 2 Il peut confier la publication à des tiers; dans ce cas, il surveille l’exécution de ces
 
 activités.
-Art. 62106
+Art. 62107
 
 Cadastre des surfaces de limitation d’obstacles
 
@@ -2063,7 +2054,6 @@ Cadastre des surfaces de limitation d’obstacles
 
 de l’aérodrome établit le cadastre des surfaces de limitation
 d’obstacles et le soumet à l’OFAC; cette obligation ne concerne pas les hydroaérodromes visés par le PSIA.
-
 2 Dans le cas des champs d’aviation, l’OFAC donne son approbation définitive
 
 lorsque les conditions sont remplies.
@@ -2083,13 +2073,13 @@ ce dernier les modifications nécessaires. Ce réexamen a lieu au moins tous les
 ans sur les aérodromes IFR, au moins tous les dix ans sur les autres aérodromes.
 6 Le DETEC peut régler les détails.
 
-104
+105
 
 Introduit par le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019
 (RO 2018 3849).
-105 Nouvelle teneur selon le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019
-(RO 2018 3849).
 106 Nouvelle teneur selon le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 3849).
+107 Nouvelle teneur selon le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019
 (RO 2018 3849).
 
 29
@@ -2098,12 +2088,12 @@ Introduit par le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 
 
 Aviation
 
-Art. 62a107
+Art. 62a108
 
-Chapitre 2 Autorisation et enregistrement obligatoires108
-Section 1109 Obstacles à la navigation aérienne soumis à autorisation
-Art. 62b110
-Art. 63111
+Chapitre 2 Autorisation et enregistrement obligatoires109
+Section 1110 Obstacles à la navigation aérienne soumis à autorisation
+Art. 62b111
+Art. 63112
 
 Autorisation obligatoire
 
@@ -2126,21 +2116,21 @@ qui font saillie de 15 m au plus au-dessus d’une surface horizontale ou d’un
 surface conique du cadastre des surfaces de limitation d’obstacles ou d’un
 plan de la zone de sécurité, sont soumis uniquement à l’enregistrement obligatoire prévu aux art. 65a et 65b.
 
-Art. 64112
+Art. 64113
 
 Demande
 
 1 Le propriétaire adresse sa demande d’autorisation à l’OFAC. Il y joint au moins les
 
-documents et les renseignements suivants:113
+documents et les renseignements suivants:114
 
-107
 108
 109
 110
 111
 112
 113
+114
 
 30
 
@@ -2207,7 +2197,7 @@ l’autorisation de construire, si elle a été délivrée.
 fournir.
 3 Il peut mettre en place une plate-forme électronique pour le dépôt des demandes.
 
-Art. 65114
+Art. 65115
 
 Décision
 
@@ -2235,7 +2225,6 @@ période de validité. Dans le cas des autorisations dont la durée de validité
 arrête si nécessaire des charges supplémentaires.
 3 L’OFAC transmet une copie de la décision au point de contact cantonal.
 4 La mise en place ou la modification d’un obstacle à la navigation aérienne ne doit
-
 pas commencer avant l’entrée en vigueur de la décision de l’OFAC. L’OFAC peut
 accorder une dérogation dans les cas d’urgence.
 5 Le propriétaire de l’obstacle autorisé communique à l’OFAC la date définitive de
@@ -2243,10 +2232,10 @@ accorder une dérogation dans les cas d’urgence.
 sa mise en place au moins quatre jours ouvrables à l’avance afin qu’une publication
 puisse avoir lieu à temps.
 6 Lorsque l’OFAC ordonne des mesures de sécurité dans sa décision, le propriétaire
+
 lui adresse dans les quatre jours ouvrables suivant l’édification de l’obstacle les
 photos démontrant que les mesures de sécurité ont été mises en œuvre.
-
-114
+115
 
 Nouvelle teneur selon le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019
 (RO 2018 3849).
@@ -2257,7 +2246,7 @@ Nouvelle teneur selon le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1e
 
 Aviation
 
-Section 2115
+Section 2116
 Obstacles à la navigation aérienne soumis à enregistrement
 Art. 65a
 
@@ -2311,7 +2300,7 @@ dangereux pour l’exploitation des aéronefs.
 2 Dans les cas visés à l’al. 1 et par dérogation à l’art. 65b, l’OFAC peut décider, pour
 des raisons de sécurité, d’ordonner d’autres mesures de sécurité.
 
-115
+116
 
 32
 
@@ -2324,14 +2313,14 @@ Infrastructure aéronautique. O
 
 Chapitre 3
 Autres responsabilités des propriétaires d’obstacles à la navigation
-aérienne116
-Art. 66117
+aérienne117
+Art. 66118
 
 Entretien
 
 Le propriétaire d’un obstacle est responsable de l’état irréprochable du marquage
 prescrit, du bon fonctionnement du balisage lumineux et du respect des autres mesures de sécurité ordonnées.
-Art. 66a et 66b118
+Art. 66a et 66b119
 Art. 67
 
 Adaptation d’installations
@@ -2339,11 +2328,11 @@ Adaptation d’installations
 1 Lorsqu’il apparaît après coup que des constructions, installations ou plantes repré-
 
 sentent un obstacle, ou qu’un obstacle existant nécessite des mesures de sécurité
-nouvelles ou supplémentaires ou un levé, l’OFAC prend les dispositions nécessaires.119
+nouvelles ou supplémentaires ou un levé, l’OFAC prend les dispositions nécessaires.120
 2 Si une suppression totale ou partielle de l’installation est nécessaire, le DETEC
 
 peut exercer le droit d’expropriation ou le conférer à des tiers.
-Art. 68120
+Art. 68121
 
 Démontage des obstacles et annonce du démontage
 
@@ -2354,18 +2343,18 @@ date de leur désaffectation et leur propriétaire doit annoncer leur démontage
 2 Les obstacles mis en place pour une période déterminée doivent être enlevés dans
 
 les délais impartis et leur démontage doit être annoncé.
-Art. 69121
+Art. 69122
 
 Aliénation ou suppression d’obstacles
 
 Le propriétaire d’un obstacle doit informer l’OFAC de l’aliénation ou de la suppression de cet obstacle.
 
-116
 117
 118
 119
 120
 121
+122
 
 Nouvelle teneur selon le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019
 (RO 2018 3849).
@@ -2383,7 +2372,7 @@ Nouvelle teneur selon le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1e
 33
 
 748.131.1
-Art. 70122
+Art. 70123
 
 Aviation
 
@@ -2396,9 +2385,9 @@ Chapitre 4
 
 Zones de sécurité
 
-Art. 71123
+Art. 71124
 
-Etablissement
+Établissement
 
 1 Une zone de sécurité doit être établie pour chaque aéroport. Pour les installations
 
@@ -2423,7 +2412,7 @@ d.
 
 pour un aéroport ou une installation de navigation aérienne située à l’étranger, par l’OFAC en ce qui concerne le territoire suisse.
 
-Art. 72124
+Art. 72125
 
 Plan de la zone de sécurité
 
@@ -2435,7 +2424,7 @@ tions de la propriété en surface et en hauteur ainsi que leur nature.
 blies au moins sur la base des surfaces protégées figurant dans le cadastre des surfaces de limitation d’obstacles.
 3 Le plan de la zone de sécurité indique notamment:
 
-122
+123
 
 a.
 
@@ -2454,9 +2443,9 @@ ouvrages présentant de grandes surfaces réfléchissantes, sont admises;
 
 Nouvelle teneur selon le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019
 (RO 2018 3849).
-123 Nouvelle teneur selon le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019
-(RO 2018 3849).
 124 Nouvelle teneur selon le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 3849).
+125 Nouvelle teneur selon le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019
 (RO 2018 3849).
 
 34
@@ -2471,7 +2460,7 @@ si et sous quelle forme l’accord de l’exploitant d’aéroport est requis po
 modifier l’utilisation des surfaces lorsque cette modification risque d’accroître le péril aviaire; si cet accord est contesté, l’OFAC statue après avoir
 entendu l’Office fédéral de l’environnement et le service cantonal compétent.
 
-Art. 73125
+Art. 73126
 
 Procédure
 
@@ -2493,13 +2482,13 @@ Lorsqu’aucune entente n’est possible, le DETEC tranche.
 
 dans les organes officiels cantonaux.
 
-Titre 5a126
+Titre 5a127
 
 Disposition pénale
 
 Art 73a
 Est puni conformément à l’art. 91, al. 1, let. i, LA quiconque:
-a.127 enfreint l’une des obligations prévues par les dispositions suivantes: art. 28,
+a.128 enfreint l’une des obligations prévues par les dispositions suivantes: art. 28,
 al. 3, 29f, 29g, al. 3 et 5, 2e phrase, 31, al. 1, 39, al. 1 et 2, 39a, 39b, 39d,
 al. 2, 2e phrase, 63, 65, al. 4 à 6, 65a, al. 1, 68 et 69;
 b.
@@ -2519,13 +2508,13 @@ en tant qu’employé du service du contrôle de la circulation aérienne ou en
 tant que chef d’aérodrome, autorise des mouvements d’aéronefs interdits par
 le règlement d’exploitation applicable visé à l’art. 23;
 
-125
+126
 
 Nouvelle teneur selon le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019
 (RO 2018 3849).
-126 Introduit par le ch. I 2 de l’O du 4 mars 2011, en vigueur depuis le 1er avr. 2011
+127 Introduit par le ch. I 2 de l’O du 4 mars 2011, en vigueur depuis le 1er avr. 2011
 (RO 2011 1139).
-127 Nouvelle teneur selon le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019
+128 Nouvelle teneur selon le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019
 (RO 2018 3849).
 
 35
@@ -2552,8 +2541,8 @@ Art. 74
 
 Modification du droit en vigueur
 
-…128
-Art. 74a129
+...129
+Art. 74a130
 
 Dispositions transitoires
 
@@ -2566,7 +2555,7 @@ droit.
 sions d’exploitation des aéroports nationaux (Genève et Zurich) seront renouvelées
 pour la première fois en 2001. Un examen de l’impact sur l’environnement devra
 être effectué.
-Art. 74b130
+Art. 74b131
 
 Dispositions transitoires relatives à la modification du
 13 février 2008
@@ -2574,7 +2563,7 @@ Dispositions transitoires relatives à la modification du
 1 Les aérodromes de Zurich, Genève, Berne, Saint-Gall Altenrhein, Sion et Lugano
 
 sont tenus de satisfaire d’ici au 31 décembre 2009 au plus tard aux exigences de la
-section 1.4 de l’annexe 14 de l’OACI131. Les autres aéroports ont jusqu’au 31 décembre 2012 au plus tard pour s’y conformer.
+section 1.4 de l’annexe 14 de l’OACI132. Les autres aéroports ont jusqu’au 31 décembre 2012 au plus tard pour s’y conformer.
 2 L’obligation d’annoncer et l’obligation de levé auxquelles sont soumis les exploi-
 
 tants d’aérodromes IFR conformément l’art. 62b s’appliqueront à la zone 4 visée à
@@ -2585,16 +2574,16 @@ l’annexe 15 de l’OACI à compter du 1er novembre 2008 et à la zone 3 à com
 territoire de la Confédération suisse à partir du 1er novembre 2008 (zone 1 selon
 l’annexe 15 de l’OACI). Le levé au-dessous des TMA ou dans un rayon de 45 km
 
-128
 129
+130
 
 La mod. peut être consultée au RO 1994 3050.
 Introduit par le ch. II 6 de l’O du 2 fév. 2000 relative à la LF sur la coordination et la
 simplification des procédures de décision, en vigueur depuis le 1er mars 2000
 (RO 2000 703).
-130 Introduit par le ch. I de l’O du 13 fév. 2008, en vigueur depuis le 15 mars 2008
+131 Introduit par le ch. I de l’O du 13 fév. 2008, en vigueur depuis le 15 mars 2008
 (RO 2008 595).
-131 RS 0.748.0
+132 RS 0.748.0
 
 36
 
@@ -2610,7 +2599,7 @@ ou de modification d’obstacles aux abords des pistes ou des voies de circulati
 (zone 3 conformément à l’annexe 15 de l’OACI), à laquelle sont soumis les exploitants d’aérodromes conformément l’art. 66b, s’appliquera à partir du 1er novembre
 2010. Les obstacles érigés avant cette date doivent également faire l’objet d’ici au
 1er novembre 2010 d’un levé conformément aux nouvelles exigences.
-Art. 74c132
+Art. 74c133
 
 Dispositions transitoires relatives à la modification du 4 mars 2011
 
@@ -2621,14 +2610,14 @@ Dispositions transitoires relatives à la modification du 4 mars 2011
 
 avis du canton et des services fédéraux concernés ainsi qu’une mise à
 l’enquête publique doivent dans tous les cas être sollicités dans le cadre de la procédure de changement d’affectation des anciens aérodromes militaires.
-Art. 74d133
+Art. 74d134
 
 Disposition transitoire de la modification du 21 octobre 2015
 
 Les autorités compétentes rendent dans les deux ans suivant l’entrée en vigueur de la
 modification du 21 octobre 2015 les décisions nécessaires afin que la limitation du
 nombre de places d’atterrissage en montagne (art. 54, al. 3) puisse être respectée.
-Art. 74e134
+Art. 74e135
 
 Dispositions transitoires relatives à la modification
 du 17 octobre 2018
@@ -2639,22 +2628,22 @@ règlement d’exploitation au sens de l’art. 30b, al. 3, l’analyse des non-
 visée à l’art. 30b, al. 4, devra être réalisée et soumise à l’approbation de l’OFAC
 dans un délai d’un an à dater de l’entrée en vigueur de la présente modification.
 2 Passé le délai imparti à l’al. 1, l’OFAC fixe un délai supplémentaire. Passé ce
-
 dernier délai, l’OFAC peut interdire l’utilisation fréquente d’un aérodrome militaire
 par l’aviation civile.
+
 Art. 75
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1995.
 
-132
+133
 
 Introduit par le ch. I 2 de l’O du 4 mars 2011, en vigueur depuis le 1er avr. 2011
 (RO 2011 1139).
-133 Introduit par le ch. I de l’O du 21 oct. 2015, en vigueur depuis le 1er déc. 2015
+134 Introduit par le ch. I de l’O du 21 oct. 2015, en vigueur depuis le 1er déc. 2015
 (RO 2015 4423).
-134 Introduit par le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019
+135 Introduit par le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019
 (RO 2018 3849).
 
 37
@@ -2663,9 +2652,9 @@ Introduit par le ch. I 2 de l’O du 4 mars 2011, en vigueur depuis le 1er avr. 
 
 Aviation
 
-Disposition finale de la modification du 12 avril 2000135
+Disposition finale de la modification du 12 avril 2000136
 
-135
+136
 
 38
 
@@ -2675,7 +2664,7 @@ RO 2000 1388. Abrogée par le ch. I 2 de l’O du 4 mars 2011, avec effet au 1er
 Infrastructure aéronautique. O
 
 748.131.1
-Annexe 1136
+Annexe 1137
 (art. 29b)
 
 Services d’assistance en escale
@@ -2734,7 +2723,7 @@ public.
 11. Les décisions de l’exploitant de l’aéroport selon les art. 7, par. 2, 11 et 16
 peuvent, conformément à l’art. 21, être soumises à l’OFAC, qui rend une décision formelle.
 
-136
+137
 
 Anciennement annexe. Introduite par le ch. II de l’O du 30 janv. 2002, en vigueur depuis
 le 1er juin 2002 (RO 2002 1186).
@@ -2745,7 +2734,7 @@ le 1er juin 2002 (RO 2002 1186).
 
 Aviation
 
-Annexe 2137
+Annexe 2138
 (art. 65b)
 
 Marquage et balisage lumineux obligatoires des obstacles à
@@ -2832,7 +2821,7 @@ stations inférieure et supérieure et
 sur les pylônes intermédiaires qui se
 trouvent sur ces tronçons de câble
 
-137
+138
 
 40
 
