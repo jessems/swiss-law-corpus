@@ -1,10 +1,10 @@
 ---
 jurisdiction: "SH"
 number: "935.510"
-title: "Beschluss betreffend den Beitritt zur Interkantonalen Vereinbarung über die Aufsicht sowie die Bewilligung und Ertragsverwendung von interkantonal oder gesamtschweizerisch durchgeführten Lotterien und Wetten"
+title: "Beschluss betreffend den Beitritt zum Gesamtschweizerischen Geldspielkonkordat vom 20. Mai 2019"
 lang: "de"
-version: "2006-02-16"
-source: "https://www.lexfind.ch/tolv/74526/de"
+version: "2020-04-23"
+source: "https://www.lexfind.ch/tolv/194303/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14762"
 format: "pdf"
 ---
@@ -12,48 +12,35 @@ format: "pdf"
 935.510
 
 Beschluss
-betreffend den Beitritt zur Interkantonalen
-Vereinbarung über die Aufsicht sowie die
-Bewilligung und Ertragsverwendung von
-interkantonal oder gesamtschweizerisch
-durchgeführten Lotterien und Wetten
-vom 14. November 2005
+betreffend den Beitritt zum
+Gesamtschweizerischen Geldspielkonkordat
+vom 20. Mai 2019
+vom 20. Januar 2020
+
 Der Kantonsrat Schaffhausen
 beschliesst:
 
 I.
-1. Der Kanton Schaffhausen tritt der Interkantonalen Vereinbarung
-über die Aufsicht sowie die Bewilligung und Ertragsverwendung
-von interkantonal oder gesamtschweizerisch durchgeführten
-Lotterien und Wetten vom 7. Januar 2005 bei.
-2. Der Regierungsrat wird ermächtigt, Änderungen der Vereinbarung zuzustimmen, soweit es sich um geringfügige Änderungen
-des Verfahrens oder der Organisation handelt, sowie die Vereinbarung gegebenenfalls zu kündigen.
-3. Der Regierungsrat wird mit dem Vollzug der Vereinbarung beauftragt.
+1. Der Kanton Schaffhausen tritt dem Gesamtschweizerischen
+Geldspielkonkordat vom 20. Mai 2019 bei.
+2. Der Regierungsrat wird mit dem Vollzug der Vereinbarung beauftragt.
 
 II.
 Dieser Beschluss unterliegt dem fakultativen Referendum.
-Er tritt am Tag des Ablaufs der Referendumsfrist oder mit seiner
-Annahme in der Volksabstimmung in Kraft 1) .
+Er tritt am Tag des Ablaufs der Referendumsfrist 1) oder mit seiner
+Annahme in der Volksabstimmung in Kraft.
 3
 Der Beschluss sowie die Vereinbarung sind im Amtsblatt zu veröffentlichen 2) und in die kantonale Gesetzessammlung aufzunehmen.
 1
 2
 
 Fussnoten:
-1) In Kraft getreten am 16. Februar 2006 (Amtsblatt 2006, S.
-268).
-2) Amtsblatt 2005, S. 1546.
-Amtsblatt 2005, S. 1546
+1) In Kraft getreten am 23. April 2020 (Amtsblatt 2021, S. 66).
+2) Amtsblatt 2020, S. 138.
+
+Amtsblatt 2020, S. 138
 Schaffhauser Rechtsbuch 1997
 
-1/2008
+1/2021
 
 1
-
-935.510
-
-2
-
-KRB über Beitritt zu Lotterie-Vereinbarung
-
-Schaffhauser Rechtsbuch 1997
