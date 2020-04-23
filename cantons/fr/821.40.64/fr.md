@@ -1,0 +1,120 @@
+---
+jurisdiction: "FR"
+number: "821.40.64"
+title: "Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus durch Beiträge und Beratung für Unternehmen"
+lang: "fr"
+version: "2020-04-24"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.64/versions/6501/show_as_json"
+lexfind: "https://www.lexfind.ch/fe/de/tol/32490"
+format: "lexwork"
+---
+
+821.40.64
+
+Ordonnance sur les mesures économiques destinées à lutter contre les effets du coronavirus par un soutien et du conseil aux entreprises
+
+(OME-entreprises COVID-19)
+
+du 21.04.2020 (version entrée en vigueur le 24.04.2020)
+
+Le Conseil d'Etat du canton de Fribourg
+
+Vu l'article 117 de la Constitution du canton de Fribourg du 16 mai 2004 (Cst.);
+
+Vu l'ordonnance du 6 avril 2020 sur les mesures économiques à la suite du coronavirus (OME COVID-19);
+
+Considérant:
+
+Par le biais d'une ordonnance-cadre, le Conseil d'Etat a décidé des mesures d'urgence sous la forme d'une enveloppe financière globale, de modalités d'application différées en matière de fiscalité cantonale, de modalités d'application facilitées des instruments de soutien économique existants et d'aides spécifiques à divers secteurs économiques particulièrement touchés par la crise. Ces mesures ciblées de soutien sont ordonnées en complément et de manière subsidiaire à celles qui sont ordonnées par la Confédération.
+
+Les mesures sanitaires ordonnées à ce jour par les autorités ont directement touché bon nombre d'acteurs économiques. A ce stade, les mesures fédérales connues visent prioritairement et logiquement à gérer la crise sanitaire, à permettre aux entreprises et à leurs employés de recevoir des indemnités de réduction d'horaire de travail (RHT) et à l'économie d'avoir accès à des prêts ou cautionnements pour faire face au problème des liquidités. Ces dernières mesures ne couvrent toutefois ni les start-up ni les jeunes entreprises: elles n'ont souvent pas ou peu de chiffre d'affaires en 2019 et ne peuvent dès lors pas bénéficier des prêts cautionnés.
+
+En conformité avec la loi du 3 octobre 1996 sur la promotion économique (LPEc), dont le Grand Conseil a entériné la révision à l'automne 2018, le Conseil d'Etat a la volonté de combler certaines lacunes fédérales dans le domaine de l'innovation à l'encontre plus particulièrement des start-up et des jeunes entreprises. En garantissant leurs places de travail, le Conseil d'Etat vise à les maintenir dans le tissu économique et à faciliter ainsi une reprise plus rapide de leurs activités dans le canton.
+
+Sur la proposition de la Direction de l'économie et de l'emploi,
+
+Arrête:
+
+###### Art. 1 But
+
+<sup>1</sup> La présente ordonnance vise à atténuer les conséquences de la pandémie de coronavirus (COVID-19) sur les entreprises fribourgeoises par:
+
+- a) un assouplissement des conditions d'octroi du cautionnement cantonal au sens de l'article 9a LPEc en corrélation avec les articles 7 et suivants du règlement du 18 septembre 2018 sur la promotion économique (RPEc), en la forme de prêts bancaires garantis par l'Etat;
+- b) un assouplissement des conditions d'octroi des contributions financières à fonds perdu au sens des articles 7 et suivants LPEc en corrélation avec les articles 2 et suivants RPEc.
+
+###### Art. 2 Moyens financiers
+
+<sup>1</sup> Un montant de 5'612'500 francs est alloué à ces fins.
+
+<sup>2</sup> Il est prélevé sur l'enveloppe globale mise à disposition par le Conseil d'Etat conformément à l'article 2 OME COVID-19.
+
+###### Art. 3 Cautionnement cantonal – Prêts bancaires garantis par l'Etat
+
+<sup>1</sup> En dérogation aux conditions prévues aux articles 7 et 8 LPEc en corrélation avec les articles 7 à 9 RPEc, les conditions d'octroi d'un prêt bancaire garanti par l'Etat sont les suivantes:
+
+- a) catégorie de bénéficiaires: toute entreprise fribourgeoise fondée entre le 1<sup>er</sup> janvier 2017 et le 31 décembre 2019 et dont le caractère innovant, portant sur sa technologie ou son processus de production, est reconnu ou susceptible de l'être au travers de la présente démarche d'aide (start-up);
+- b) montant maximal du prêt: 10 % du chiffre d'affaires projeté en 2020, plafonné à 250'000 francs au maximum par société, prêt cautionné par la Confédération compris;
+- c) délai de dépôt des demandes: au plus tard jusqu'au 31 juillet 2020;
+- d) durée: la durée maximale du cautionnement est de cinq ans.
+
+<sup>2</sup> Les demandes d'aide au sens de l'alinéa 1 du présent article sont traitées selon les modalités suivantes:
+
+- a) les demandes, accompagnées des pièces et documents nécessaires, doivent être déposées auprès de FriUp, mandaté par la Promotion économique du canton de Fribourg (ci-après: la PromFR) pour en faire l'analyse;
+- b) sur le préavis de FriUp, la Direction de l'économie et de l'emploi pour un prêt jusqu'à hauteur maximale de 50'000 francs, le Conseil d'Etat pour un montant supérieur, décide de l'octroi de l'aide; cette décision ne peut pas faire l'objet d'un recours;
+- c) l'aide n'est pas conditionnée à une clause de restitution en cas de fermeture de la société.
+
+<sup>3</sup> L'Etat ne prélève ni frais d'expertise sur chaque cautionnement accordé ni prime de risque annuelle sur le solde ouvert du crédit cautionné.
+
+###### Art. 4 Contributions à fonds perdu – Conseils et «coaching»
+
+<sup>1</sup> En dérogation aux conditions prévues aux articles 7 et 8 LPEc en corrélation avec les articles 4 et 5 al. 3 RPEc, les conditions d'octroi d'une contribution à fonds perdu en la forme d'une offre de conseils et de «coaching» sont les suivantes:
+
+- a) catégorie de bénéficiaires: toute entreprise fondée le 1<sup>er</sup> janvier 2018 au plus tard;
+- b) objet du soutien: effort de réorganisation des processus (notamment par la digitalisation et/ou la redéfinition des chaînes d'approvisionnement) par le biais de «coachs» du réseau platinn;
+- c) montant maximal: 600 francs par société;
+- d) période: six mois à compter de la demande, mais au maximum jusqu'au 31 octobre 2020.
+
+<sup>2</sup> Les demandes d'aide au sens de l'alinéa 1 du présent article sont traitées selon les modalités suivantes:
+
+- a) les demandes, accompagnées des pièces et documents nécessaires, doivent être déposées auprès de la PromFR;
+- b) en fonction des besoins spécifiques de l'entreprise, la PromFR décide du conseil et/ou du «coach» adéquat; sa décision ne peut pas faire l'objet d'un recours;
+- c) l'aide n'est pas conditionnée à une clause de restitution en cas de fermeture de la société.
+
+###### Art. 5 Contributions à fonds perdu – Cotisations aux «clusters»
+
+<sup>1</sup> En dérogation aux conditions prévues aux articles 7 et 8 LPEc en corrélation avec les articles 4 et 5 al. 7 RPEc, les conditions d'octroi d'une contribution à fonds perdu en la forme d'une prise en charge partielle des cotisations de membres des «clusters sectoriels» (ci-après: les «clusters»), associations reconnues par l'Etat, sont les suivantes:
+
+- a) catégorie de bénéficiaires: tous les membres des «clusters» suivants:
+  -  Building Innovation Cluster,
+  -  Cluster Food & Nutrition,
+  -  Swiss Plastics Cluster;
+- b) objet du soutien: cotisations de membres aux «clusters»;
+- c) montant maximal: 75 % de la cotisation individuelle annuelle 2020;
+- d) délai de dépôt des demandes: jusqu'au 31 mai 2020 au plus tard.
+
+<sup>2</sup> Les demandes d'aide au sens de l'alinéa 1 du présent article sont traitées selon les modalités suivantes:
+
+- a) les demandes doivent être déposées directement par les «clusters» au sens de l'alinéa 1 let. b du présent article auprès de la PromFR;
+- b) l'aide est conditionnée à la renonciation documentée des «clusters» de percevoir la cotisation directement auprès de leurs membres.
+
+###### Art. 6 Divers
+
+<sup>1</sup> Il n'existe pas de droit à l'obtention d'une aide financière.
+
+<sup>2</sup> La PromFR traite les demandes en conformité avec l'article 36 al. 1 de la loi du 17 novembre 1999 sur les subventions (LSub).
+
+<sup>3</sup> Au demeurant, les articles 26 et suivants LPEc sont applicables, notamment en matière d'obligation de renseigner, de restitution de l'indu ou encore d'éventuelles poursuites pénales.
+
+2020_042
+
+# Tableau des modifications – Par date d'adoption
+
+| Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| 21.04.2020 | Acte | acte de base | 24.04.2020 | 2020_042 |
+
+# Tableau des modifications – Par article
+
+| Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| Acte | acte de base | 21.04.2020 | 24.04.2020 | 2020_042 |
