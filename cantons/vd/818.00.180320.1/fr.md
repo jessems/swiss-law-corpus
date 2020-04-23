@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "818.00.180320.1"
 title: "ARRÊTÉ d'application de l'ordonnance fédérale 2 sur les mesures destinées à lutter contre le coronavirus (COVID-19) et sur les mesures de protection de la population et de soutien aux entreprises face à la propagation du coronavirus (COVID-19)"
 lang: "fr"
-version: "2020-04-02"
-source: "https://www.lexfind.ch/tolv/185778/fr"
+version: "2020-04-24"
+source: "https://www.lexfind.ch/tolv/187914/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32331"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 02.04.2020 (Actuelle)
-Document généré le : 07.04.2020
+Entrée en vigueur dès le 24.04.2020 (Actuelle)
+Document généré le : 27.04.2020
 
 ARRÊTÉ
 818.00.180320.1
@@ -57,11 +57,19 @@ Modifié par le arrêté du 01.04.2020 entré en vigueur le 02.04.2020
 
 Art. 4
 
-1
+1, 2
 
-1 Le département en charge de l'économie est l'autorité compétente pour prononcer la fermeture
+1 Le département en charge de l'économie est l'autorité compétente :
 
-d'entreprises ou de chantiers au sens de l'article 7d, alinéa 3 de l'ordonnance 2 COVID-19.
+a.
+
+pour fermer les établissements ou interdire les manifestations au sens de l'article 6a, alinéa 5, de
+l'ordonnance 2 COVID-19;
+
+b.
+
+pour prononcer la fermeture d'entreprises ou de chantiers au sens de l'article 7d, alinéa 3 de
+l'ordonnance 2 COVID-19.
 
 2 Les entreprises non visées par l'article 7 de l'ordonnance 2 COVID-19 qui ne peuvent respecter les
 
@@ -97,19 +105,23 @@ pour octroyer, par voie de directives, les dérogations au sens de l'article 7 d
 y relatives après consultation de la cheffe du département en charge de la santé.
 
 Art. 7
-1 Les entreprises, institutions privées et administrations communales mettent tout en œuvre pour
 
-éviter l'accès au lieu de travail et sont exhortées à faciliter le télétravail. Elles prennent toutes les
-mesures nécessaires permettant le respect strict des normes d'hygiène et de distance sociale
-communiquées par les autorités sanitaires.
+2
+
+1 Les entreprises, institutions privées et administrations communales prennent toutes les mesures
+
+nécessaires permettant le respect des norme d'hygiène et de distance sociale communiquées par les
+autorités sanitaires.
 2 Les entreprises et les institutions privées et administrations communales sont exhortées à ne
 
 demander des certificats médicaux pour l'absence de leurs employés qu'à partir du 10ème jour
 d'absence.
 
 1
+2
 
 Modifié par le arrêté du 01.04.2020 entré en vigueur le 02.04.2020
+Modifié par le arrêté du 24.04.2020 entré en vigueur le 24.04.2020
 
 2
 
@@ -124,16 +136,15 @@ présent arrêté et arrivent à échéance avant le 30 novembre 2020 sont autom
 jusqu'à cette date.
 
 Art. 8
-1 Les guichets des administrations cantonales et communales sont en principe fermés.
-2 Des exceptions peuvent être autorisées par le chef de département concerné, respectivement par les
 
-municipalités après consultation des préfets, pour les communes, afin de garantir les services
-impératifs à la population, dans le respect strict des normes d'hygiène et de distance sociale
-communiquées par les autorités sanitaires.
+2
 
-3 Le Conseil d'Etat peut, en cas d'urgence, autoriser un conseil communal ou général à prendre des
+1 Le Conseil d'Etat, pour l'administration cantonale, et les municipalités, pour l'administration
 
-décisions sans se réunir. Il fixe les conditions de cette autorisation.
+communale, fixent les conditions et les heures d'ouverture des guichets, dans le respect des normes
+d'hygiène et de distance sociale communiquées par les autorités sanitaires.
+2 ...
+3 ...
 
 Art. 9
 1 Le département en charge de la formation et de la jeunesse est compétent pour mettre en œuvre
@@ -144,10 +155,21 @@ l'article 5, alinéas 1 et 2 de l'ordonnance 2 COVID-19.
 
 département en charge des infrastructures et des ressources humaines.
 
+Art. 9a
+
+2
+
+1 Le département en charge de l'économie peut émettre des directives sur la vente de masques de
+
+protection aux particuliers.
+
 Art. 10
+
+2
+
 1 Le département en charge des infrastructures et des ressources humaines organise et adapte la
 
-prestation d'accueil de jour préscolaire des enfants.
+prestation d'accueil de jour des enfants.
 
 2 La cheffe du département en charge des infrastructures et des ressources humaines est compétente
 
@@ -164,10 +186,11 @@ Art. 12
 
 de santé du canton peuvent être dispensés. Le chef de l'EMCC peut prévoir d'autres catégories de
 dispenses.
-
 1
+2
 
 Modifié par le arrêté du 01.04.2020 entré en vigueur le 02.04.2020
+Modifié par le arrêté du 24.04.2020 entré en vigueur le 24.04.2020
 
 3
 
