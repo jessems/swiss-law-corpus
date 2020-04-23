@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "818.41.010420.1"
 title: "ARRÊTÉ relatif aux mesures sur les décès, les sépultures et les pompes funèbres prises pour lutter contre le coronavirus (COVID-19)"
 lang: "fr"
-version: "2020-04-02"
-source: "https://www.lexfind.ch/tolv/185754/fr"
+version: "2020-04-24"
+source: "https://www.lexfind.ch/tolv/187973/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32407"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 02.04.2020 (Actuelle)
-Document généré le : 07.04.2020
+Entrée en vigueur dès le 24.04.2020 (Actuelle)
+Document généré le : 01.05.2020
 
 ARRÊTÉ
 818.41.010420.1
@@ -41,6 +41,9 @@ Vaud.
 2 La cheffe du département en charge de la santé précise les modalités de cette annonce.
 
 Art. 3
+
+1
+
 1 En cas de nécessité, le médecin cantonal, après consultation du chef de l'État-major cantonal de
 
 conduite, peut autoriser le transport de personnes décédées au moyen de véhicules non spécialement
@@ -49,17 +52,25 @@ aménagés au transport de personnes décédées.
 
 entreprises privées.
 
+1
+
+Modifié par le arrêté du 24.04.2020 entré en vigueur le 24.04.2020
+
+1
+
 3 Le médecin cantonal peut octroyer à titre exceptionnel d'autres dérogations, y compris, si nécessaire,
 
 le transport de plusieurs corps dans un même véhicule.
-
-1
 
 4 Les personnes et entreprises chargées du transport appliquent les prescriptions de l'Office fédéral de
 
 la santé publique en matière d'hygiène et d'éloignement social.
 
-5 La délivrance d'autorisation de transport international (laisser-passer mortuaire) est suspendue.
+5 En principe, il n'est pas octroyé de laissez-passer pour le transport de personnes à l'étranger. Le préfet
+
+du district dans lequel a eu lieu le décès peut toutefois, à titre exceptionnel, en accorder une si
+l'acheminement du corps jusqu'au lieu de sépulture est garanti et si les autres conditions posées par
+l'article 33 RDSPF sont remplies.
 
 Art. 4
 1 En cas de nombre élevé de décès, le médecin cantonal est compétent pour ordonner l'ouverture d'une
@@ -100,6 +111,8 @@ suspendus. Il en va de même des éventuelles concessions octroyées par les com
 
 arrêté.
 
+2
+
 4 Si l'évolution de la situation l'exige, la cheffe du département en charge de la santé peut, par voie de
 
 directives, restreindre le libre choix de l'entreprise de pompes funèbres ainsi que limiter ou interdire les
@@ -109,9 +122,6 @@ choix de l'inhumation et de l'incinération est garanti.
 
 Art. 8
 1 Le présent arrêté entre en vigueur le 2 avril 2020 à 00h00 et est en vigueur jusqu'au 19 avril 2020.
-
-2
-
 2 Si la validité de l'arrêté du Conseil d'État du 18 mars 2020 prononçant l'état de nécessité pour
 
 l'ensemble du territoire cantonal et la mise en œuvre du plan ORCA est prolongée, celle du présent
