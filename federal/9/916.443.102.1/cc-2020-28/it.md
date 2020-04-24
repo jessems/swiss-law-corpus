@@ -4,8 +4,8 @@ sr: "916.443.102.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/28"
 title: "Ordinanza dell'USAV del 16 gennaio 2020 che istituisce provvedimenti per evitare l'introduzione dell'influenza aviaria da taluni Stati membri dell'Unione europea"
 lang: "it"
-version: "2020-04-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/28/20200423/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-28-20200423-it-pdf-a.pdf"
+version: "2020-04-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/28/20200425/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-28-20200425-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza dell’USAV
 che istituisce provvedimenti per evitare l’introduzione
 dell’influenza aviaria da taluni Stati membri
 dell’Unione europea
-del 16 gennaio 2020 (Stato 23 aprile 2020)
+del 16 gennaio 2020 (Stato 25 aprile 2020)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 visto l’articolo 24 capoverso 3 lettera a della legge del 1° luglio 19661
@@ -121,13 +121,13 @@ Atto normativo di base UE
 Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori
 con date di pubblicazione
 
-Decisione di esecuzione Decisione di esecuzione (UE) 2020/47 della Commissione del
+Decisione di esecuzione Decisione di esecuzione (UE) 2020/47 della Commissione, del
 (UE) 2020/47
-20 gennaio 2020 relativa a misure di protezione contro l’influenza
+20 gennaio 2020, relativa a misure di protezione contro l’influenza
 aviaria ad alta patogenicità del sottotipo H5N8 in alcuni Stati
 membri, GU L 16 del 21.1.2020, pag. 31; modificata da ultimo dalla
-decisione di esecuzione (UE) 2020/529, GU L 118 del 16.4.2020,
-pag. 29.
+decisione di esecuzione (UE) 2020/549, GU L 123 del 21.4.2020,
+pag. 1.
 
 L’allegato della decisione di esecuzione (UE) 2020/47 elenca le zone di protezione e
 le zone di sorveglianza come segue:
@@ -151,8 +151,8 @@ Ungheria
 
 6
 
-Nuovo testo giusta il n. I dell’O dell’USAV del 21 apr. 2020, in vigore dal 23 apr. 2020
-(RU 2020 1339).
+Nuovo testo giusta il n. I dell’O dell’USAV del 23 apr. 2020, in vigore dal 25 apr. 2020
+(RU 2020 1341).
 
 3
 
