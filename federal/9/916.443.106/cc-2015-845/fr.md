@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordonnance du DFI du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "fr"
-version: "2020-04-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20200410/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20200410-fr-pdf-a.pdf"
+version: "2020-04-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20200425/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20200425-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ réglant les échanges d’importation, de transit
 et d’exportation d’animaux et de produits animaux
 avec les pays tiers
 (OITE-PT-DFI)
-du 18 novembre 2015 (Etat le 10 avril 2020)
+du 18 novembre 2015 (Etat le 25 avril 2020)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 5, al. 2 et 3, 8, al. 3, 13, al. 1, 15, al. 1, 20, al. 2, 21, al. 3, 30, al. 2,
@@ -255,8 +255,8 @@ du 14 janv. 2016 (RO 2016 55), du 27 mai 2016 (RO 2016 1661), du 11 oct. 2016
 25 juil. 2019 (RO 2019 2271), du 22 août 2019 (RO 2019 2631), du 31 oct. 2019
 (RO 2019 3301), du 12 nov. 2019 (RO 2019 3535), du 18 nov. 2019 (RO 2019 3689),
 du 19 déc. 2019 (RO 2019 4727),du 23 déc. 2019 (RO 2019 5019), du 7 janv. 2020
-(RO 2020 35), du 5 mars 2020 (RO 2020 635) et du 8 avr. 2020, en vigueur depuis le
-10 avr. 2020 (RO 2020 1205).
+(RO 2020 35), du 5 mars 2020 (RO 2020 635), du 8 avr. 2020 (RO 2020 1205) et du
+23 avr. 2020, en vigueur depuis le 25 avr. 2020 (RO 2020 1343).
 
 4
 
@@ -635,7 +635,7 @@ Règlement (CE) no 798/2008 de la Commission du 8 août 2008
 en provenance desquels les volailles et les produits de volailles peuvent être importés dans la Communauté et transiter par celle-ci ainsi
 que les règles en matière de certification vétérinaire, JO L 226 du
 23.8.2008, p. 1; modifié en dernier lieu par le règlement d’exécution
-(UE) 2020/393, JO L 76 du 12.3.2020, p. 1
+(UE) 2020/544, JO L 121I du 20.4.2020, p. 1
 
 50. Décision
 2008/866/CE
