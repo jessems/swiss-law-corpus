@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII A/61/3"
 title: "Verordnung über Massnahmen zur Bekämpfung des Coronavirus (COVID-19) und dessen Auswirkungen im Kanton Glarus"
 lang: "de"
-version: "2020-04-15"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20A/61/3/versions/2152/show_as_json"
+version: "2020-04-27"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20A/61/3/versions/2154/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32379"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über Massnahmen zur Bekämpfung des Coronavirus (COVID-19) und desse
 
 (COVID-19-Verordnung GL)
 
-Vom 31.03.2020 (Stand 15.04.2020)
+Vom 31.03.2020 (Stand 27.04.2020)
 
 Der Regierungsrat,
 
@@ -52,10 +52,7 @@ erlässt:
 
 <sup>1</sup> Die Gemeinden gewährleisten für die Lernenden der Kindergarten- und der Primarstufe (1. und 2. Kindergarten; 1.–6. Klasse) ein unentgeltliches Betreuungsangebot während der üblichen Schulzeiten. Die Tagesstrukturen sind offen zu halten.
 
-<sup>2</sup> Die Betreiberinnen von Krippen werden angewiesen:
-
-- a. ihre Betreuungsangebote aufrecht und offen zu halten, wobei sie falls notwendig mehr Kinder als gemäss geltendem Betreuungsschlüssel betreuen dürfen;
-- b. die vorhandenen Betreuungsplätze vorrangig Kindern von Eltern, die im Gesundheitswesen, dem öffentlichen Verkehr, der Logistik oder der Grundversorgung tätig sind oder deren Tätigkeit für die Aufrechterhaltung von Ruhe, Ordnung und Sicherheit erforderlich ist, zur Verfügung zu stellen.
+<sup>2</sup> … \*
 
 ###### Art. 4 Gemeindeversammlungen 2020
 
@@ -66,6 +63,10 @@ erlässt:
 ###### Art. 5 Aussetzung Treffsicherheitsnachweis
 
 <sup>1</sup> In Abweichung von Artikel 2 Absatz 1 Buchstabe e und Artikel 5a der Jagdverordnung[^5] wird für das Jahr 2020 auf das Erfordernis des Nachweises der Treffsicherheit als Voraussetzung für die Erteilung der Jagdberechtigung verzichtet.
+
+###### Art. 5a \* Schliessung von Einrichtungen und Verbot von Veranstaltungen
+
+<sup>1</sup> Zuständige kantonale Behörde für die Schliessung von einzelnen Einrichtungen oder das Verbieten von einzelnen Veranstaltungen gemäss Artikel 6a Absatz 5 COVID-19-Verordnung 2 ist das Departement Volkswirtschaft und Inneres.
 
 ###### Art. 6 Ausnahmebewilligungen
 
@@ -134,7 +135,7 @@ erlässt:
   -  Organisationseinheiten, bei denen eine persönliche Erreichbarkeit für die Erledigung von Verwaltungsaufgaben notwendig ist, sind für die Öffentlichkeit nur nach vorgängiger telefonischer, schriftlicher oder elektronischer Terminvereinbarung geöffnet;
   -  die telefonische Erreichbarkeit der Organisationseinheiten ist von 8.00 bis 12.00 Uhr zu gewährleisten. Vorbehalten bleibt die telefonische Erreichbarkeit der Departemente und der Staatskanzlei sowie den von diesen bezeichneten nachgeordneten Organisationseinheiten, die auch am Nachmittag zu den ordentlichen Öffnungszeiten telefonisch erreichbar sein müssen.
 - c. für Dienstfahrten sind nach Möglichkeit private Motorfahrzeuge zu benützen (in Abweichung zu Art. 99 Abs. 1 PV);
-- d. die Parkgebühren von Angestellten werden bis Ende April 2020 als Spesen vergütet.
+- d. \* die Parkgebühren von Angestellten werden als Spesen vergütet.
 
 # 6. Strafbestimmungen
 
@@ -152,9 +153,9 @@ erlässt:
 
 ###### Art. 15 Geltungsdauer
 
-<sup>1</sup> Die Bestimmungen von Artikel 4, 5, 10 und 11 gelten bis zum 31. Dezember 2020.
+<sup>1</sup> Die Bestimmungen von Artikel 1, 2, 4, 5, 10 und 11 gelten bis zum 31. Dezember 2020. \*
 
-<sup>2</sup> Im Übrigen gilt die Verordnung bis am 26. April 2020. \*
+<sup>2</sup> Im Übrigen gilt die Verordnung bis am 10. Mai 2020. \*
 
 SBE 2020 06
 
@@ -164,13 +165,23 @@ SBE 2020 06
 |---|---|---|---|---|
 | 31.03.2020 | 01.04.2020 | Erlass | Erstfassung | SBE 2020 06 |
 | 14.04.2020 | 15.04.2020 | Art. 15 Abs. 2 | geändert | SBE 2020 07 |
+| 21.04.2020 | 27.04.2020 | Art. 3 Abs. 2 | aufgehoben | SBE 2020 09 |
+| 21.04.2020 | 27.04.2020 | Art. 5a | eingefügt | SBE 2020 09 |
+| 21.04.2020 | 27.04.2020 | Art. 12 Abs. 1, d. | geändert | SBE 2020 09 |
+| 21.04.2020 | 27.04.2020 | Art. 15 Abs. 1 | geändert | SBE 2020 09 |
+| 21.04.2020 | 27.04.2020 | Art. 15 Abs. 2 | geändert | SBE 2020 09 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 31.03.2020 | 01.04.2020 | Erstfassung | SBE 2020 06 |
+| Art. 3 Abs. 2 | 21.04.2020 | 27.04.2020 | aufgehoben | SBE 2020 09 |
+| Art. 5a | 21.04.2020 | 27.04.2020 | eingefügt | SBE 2020 09 |
+| Art. 12 Abs. 1, d. | 21.04.2020 | 27.04.2020 | geändert | SBE 2020 09 |
+| Art. 15 Abs. 1 | 21.04.2020 | 27.04.2020 | geändert | SBE 2020 09 |
 | Art. 15 Abs. 2 | 14.04.2020 | 15.04.2020 | geändert | SBE 2020 07 |
+| Art. 15 Abs. 2 | 21.04.2020 | 27.04.2020 | geändert | SBE 2020 09 |
 
 [^1]: GS I A/1/1
 [^2]: GS V G/1
