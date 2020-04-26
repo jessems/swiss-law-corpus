@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.26"
 title: "Règlement organique du Centre cantonal de formation professionnelle du Littoral neuchâtelois (CPLN)"
 lang: "fr"
-version: "2007-08-20"
-source: "https://www.lexfind.ch/tolv/63666/fr"
+version: "2020-04-27"
+source: "https://www.lexfind.ch/tolv/189146/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12148"
 format: "pdf"
 ---
@@ -17,6 +17,9 @@ août
 Règlement organique
 du Centre cantonal de formation professionnelle
 du Littoral neuchâtelois (CPLN)
+
+Etat au
+27 avril 2020
 
 La conseillère d'Etat, cheffe du Département de l'éducation, de la culture et
 des sports de la République et Canton de Neuchâtel,
@@ -61,30 +64,25 @@ générale
 Art. 3 La direction générale est composée:
 – d'un directeur général;
 – d'un administrateur financier;
-– d'un secrétaire général.
-o
-
-FO 2018 N 28
-1)
-RSN 414.10
-2)
-RSN 414.110
-3)
-RSN 414.11
-4)
-RSN 414.110.01
+FO 2018 No 28
+1) RSN 414.10
+2) RSN 414.110
+3) RSN 414.11
+4) RSN 414.110.01
 
 1
 
 414.110.26
+– d'un secrétaire général.
 Les unités
 
-Art. 4 L'activité pédagogique du CPLN est répartie en six unités de formation:
+Art. 45) L'activité pédagogique du CPLN est répartie en six unités de
+formation:
 a) Ecole technique;
 b) Ecole professionnelle commerciale;
 c) Ecole des arts et métiers;
 d) Ecole des métiers de la terre et de la nature;
-e) Formation continue;
+e) Préapprentissage et transition;
 f) Ecole supérieure de droguerie.
 
 Les services
@@ -160,6 +158,14 @@ financier
 
 Art. 7 1L'administrateur financier assure la responsabilité de la gestion
 financière de l'établissement.
+
+5)
+
+2
+
+Teneur selon A du 27 avril 2020 (FO 2020 N° 19) avec effet immédiat
+
+414.110.26
 2
 
 Il est responsable de la bonne tenue de la comptabilité générale, de la
@@ -168,9 +174,6 @@ comptabilité analytique et de la gestion financière.
 
 Il conduit le service comptabilité, le service des salaires et assurances, le
 service économat et imprimés.
-2
-
-414.110.26
 4
 
 Il contribue activement à l'amélioration de l'organisation administrative de
@@ -249,6 +252,9 @@ déploiement.
 Comité de
 direction
 
+3
+
+414.110.26
 Art. 12 1Le comité de direction est composé du directeur général, des
 directeurs des unités de formation, de l'administrateur financier et du secrétaire
 général et des responsables des services centralisés désignés.
@@ -256,10 +262,6 @@ général et des responsables des services centralisés désignés.
 
 Il aborde toutes les questions relatives à la conduite de l'enseignement et au
 fonctionnement de l'établissement.
-
-3
-
-414.110.26
 3
 
 Il prend position sur les objets qui lui sont soumis et arrête des décisions qui
@@ -331,6 +333,10 @@ couvrent les besoins en matière d'informatique et de téléphonie.
 Le service informatique gère sur une base centralisée pour tout le CPLN
 l'acquisition des équipements et des logiciels; il présente au conseil de
 direction des propositions de développement des installations existantes.
+
+4
+
+414.110.26
 3
 
 Les engagements financiers opérés par le service informatique sont placés
@@ -339,9 +345,6 @@ sous la responsabilité de la direction générale.
 
 Le service informatique est rattaché à l'Ecole technique.
 
-4
-
-414.110.26
 Conseil aux
 apprenants
 
@@ -424,6 +427,9 @@ ICT et pédagogie
 Art. 23 1Le service ICT (technologies de l'information et de la communication)
 assure la veille technologique dans le domaine des nouvelles technologies de
 l'information et de la communication. En collaboration étroite avec les
+5
+
+414.110.26
 enseignants, il élabore et implémente des solutions novatrices dans la manière
 d'utiliser les nouvelles technologies en soutien aux actions pédagogiques.
 2
@@ -433,9 +439,7 @@ et recherche des sources de financement externes.
 3
 
 Il est rattaché à la direction générale.
-5
 
-414.110.26
 TITRE III
 Acquisition d'appareils et d'outillage
 Acquisition
@@ -483,7 +487,7 @@ auprès du Tribunal administratif.
 3
 
 La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
-19795), s'applique pour le surplus.
+19796), s'applique pour le surplus.
 
 TITRE V
 Dispositions finales
@@ -491,7 +495,7 @@ Entrée en vigueur
 
 Art. 27 Le présent règlement entre en vigueur le 20 août 2007.
 
-5)
+6)
 
 6
 
