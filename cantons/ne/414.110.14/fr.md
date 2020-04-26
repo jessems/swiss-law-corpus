@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.14"
 title: "Règlement organique du Centre interrégional de formation des Montagnes neuchâteloises (CIFOM)"
 lang: "fr"
-version: "2014-10-01"
-source: "https://www.lexfind.ch/tolv/63650/fr"
+version: "2020-04-27"
+source: "https://www.lexfind.ch/tolv/189145/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12144"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ du Centre interrégional de formation des Montagnes
 neuchâteloises (CIFOM)
 
 Etat au
-ere
-1 octobre 2014
+27 avril 2020
 
 La conseillère d'Etat, cheffe du Département de l'éducation, de la culture et
 des sports de la République et Canton de Neuchâtel,
@@ -65,17 +64,11 @@ a) d'un directeur général;
 b) de services généraux (qui offrent des prestations administratives,
 techniques, à disposition de toutes les unités de formation) comprenant:
 – un administrateur financier;
-o
-
-FO 2008 N 28
-1)
-RSN 414.10
-2)
-RSN 414.110
-3)
-RSN 414.11
-4)
-RSN 414.110.01
+FO 2008 No 28
+1) RSN 414.10
+2) RSN 414.110
+3) RSN 414.11
+4) RSN 414.110.01
 
 1
 
@@ -91,12 +84,13 @@ un responsable informatique;
 un responsable de l'intendance;
 un responsable qualité.
 
-Art. 45) L'activité pédagogique est répartie en cinq unités:
+Art. 45) L'activité pédagogique est répartie en six unités:
 a) Ecole d'arts appliqués (EAA-CIFOM);
 b) Ecole Pierre-Coullery (EPC-CIFOM);
 c) Ecole du secteur tertiaire (ESTER-CIFOM);
 d) Ecole technique (ET-CIFOM);
-e) Centre de formation neuchâtelois pour adultes (CEFNA).
+e) Centre de formation neuchâtelois pour adultes (CEFNA);
+f) Préapprentissage et transition.
 
 Les services
 coordonnés
@@ -114,10 +108,9 @@ directeur général
 Art. 6 1Le directeur général élabore la politique générale et assume le
 développement et la gestion de l'institution dans le cadre de la mission définie
 par les autorités.
-2
-
 A ce titre, il en définit l'organisation et met en œuvre la politique qualité.
 
+2
 3
 
 Il est aussi l'interlocuteur des autorités et des représentants du tissu socioéconomique régional.
@@ -158,22 +151,18 @@ informatique
 
 Art. 9 1Le responsable informatique répond du bon fonctionnement de
 l'informatique (mise à disposition de matériel et de logiciels).
-2
-
-Il organise le service informatique en conséquence.
-
 5)
 
 2
 
-Teneur selon A du 25 novembre 2014 (FO 2014 N° 50) avec effet rétroactif au 1
-2014
-
-er
-
-octobre
+Teneur selon A du 25 novembre 2014 (FO 2014 N° 50) avec effet rétroactif au 1 er octobre
+2014 et A du 27 avril 2020 (FO 2020 N° 19) avec effet immédiat
 
 414.110.14
+2
+
+Il organise le service informatique en conséquence.
+
 3
 
 Il apporte son soutien aux directions d'unités dans les tâches liées à
@@ -232,10 +221,9 @@ directeur
 
 Art. 13 1Le directeur d'une unité collabore à la politique générale de
 l'établissement et assume le développement et la gestion de l'unité.
-2
-
 Il définit l'organisation et met en œuvre la politique qualité de l'unité.
 
+2
 3
 
 Il est aussi l'interlocuteur des représentants dans son domaine d'activité du
@@ -261,13 +249,15 @@ direction
 
 Art. 15 1Le comité de direction élargi comprend le comité de direction et les
 titulaires des fonctions concernés par les thèmes évoqués.
+
+3
+
+414.110.14
 2
 
 Il aborde les questions d'ordre général relatives à la conduite de
 l'établissement et constitue une plate-forme d'échanges.
-3
 
-414.110.14
 TITRE III
 Acquisition d'appareils et d'outillage
 Acquisition
@@ -332,7 +322,6 @@ Dispositions finales
 Entrée en vigueur
 
 Art. 20 Le présent règlement entre en vigueur à la rentrée scolaire 20072008.
-
 6)
 
 7)
@@ -342,6 +331,5 @@ Art. 20 Le présent règlement entre en vigueur à la rentrée scolaire 20072008
 Teneur selon A du 29 septembre 2010 (FO 2010 N° 40). La désignation du département a
 été adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des
 départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au
-er
-1 août 2013.
+1er août 2013.
 RSN 152.130
