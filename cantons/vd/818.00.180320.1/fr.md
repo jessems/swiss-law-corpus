@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "818.00.180320.1"
 title: "ARRÊTÉ d'application de l'ordonnance fédérale 2 sur les mesures destinées à lutter contre le coronavirus (COVID-19) et sur les mesures de protection de la population et de soutien aux entreprises face à la propagation du coronavirus (COVID-19)"
 lang: "fr"
-version: "2020-04-24"
-source: "https://www.lexfind.ch/tolv/187914/fr"
+version: "2020-04-28"
+source: "https://www.lexfind.ch/tolv/188038/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32331"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 24.04.2020 (Actuelle)
-Document généré le : 27.04.2020
+Entrée en vigueur dès le 28.04.2020 (Actuelle)
+Document généré le : 05.05.2020
 
 ARRÊTÉ
 818.00.180320.1
@@ -23,9 +23,9 @@ LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 vu l'article 40 de la loi fédérale sur la lutte contre les maladies transmissibles de l'homme
 vu l'ordonnance 2 du Conseil fédéral sur les mesures destinées à lutter contre le coronavirus
 (COVID- 19)
-vu la qualification de « pandémie » prononcée par l'Organisation Mondiale de la Santé
-vu les articles 3 litt. c) et 4 de la loi sur la protection de la population
-vu l'article 26 a de la loi sur l'organisation du Conseil d'Etat
+vu la qualification de "pandémie" prononcée par l'Organisation Mondiale de la Santé
+vu les articles 3, lettre c et 4 de la loi sur la protection de la population
+vu l'article 26a de la loi sur l'organisation du Conseil d'Etat
 vu l'article 18 de la loi sur l'emploi
 
 arrête
@@ -195,14 +195,22 @@ Modifié par le arrêté du 24.04.2020 entré en vigueur le 24.04.2020
 3
 
 Art. 13
-1 Les visites dans les établissements hospitaliers et dans les EMS, ou autres lieux d'hébergement de
 
-personnes vulnérables, privés ou publics, sont interdites. Les directions de ces établissements peuvent
-toutefois exceptionnellement autoriser des visites dans les cas de rigueur.
-2 Dans ces établissements, les espaces de réunions et les espaces communs sont soumis
+3
 
-au respect
-strict des normes d'hygiène et de distance sociale communiquées par les autorités sanitaires.
+1 Les visites dans les EMS, ou autres lieux d'hébergement de personnes vulnérables, privés ou publics,
+
+sont en principe autorisées. Les visites sont organisées de cas en cas par les directions des
+établissements concernés, sur la base des recommandations du Département de la santé et de l'action
+sociale.
+2 Les visites dans les établissements hospitaliers sont en principe interdites, sauf si l'établissement
+
+soumet à l'approbation du Département de la santé et de l'action sociale un concept général
+d'assouplissement. L'assouplissement peut concerner tout ou partie de l'établissement.
+
+3 Dans tous les cas, les normes d'hygiène communiquées par les autorités sanitaires doivent être
+
+respectées.
 
 Art. 14
 1 Le Conseil d'Etat veille à informer à temps la présidence du Grand Conseil et du Tribunal cantonal de
@@ -244,12 +252,16 @@ Art. 18
 
 2020.
 
+3
+1
+
+Modifié par le arrêté du 29.04.2020 entré en vigueur le 28.04.2020
+Modifié par le arrêté du 01.04.2020 entré en vigueur le 02.04.2020
+
+4
+
 2 Si la validité des articles 5 à 9 de l'ordonnance 2 COVID-19, dans sa teneur au 17 mars 2020, est
 
 prolongée, celle du présent arrêté est automatiquement prolongée dans la même mesure.
 
-1
-
-Modifié par le arrêté du 01.04.2020 entré en vigueur le 02.04.2020
-
-4
+5
