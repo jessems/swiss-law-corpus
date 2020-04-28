@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 3 05.23"
 title: "Règlement fixant les montants destinés à déterminer le financement résiduel selon l’article 25a de la loi fédérale sur l’assurance-maladie"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/180548/fr"
+version: "2020-04-29"
+source: "https://www.lexfind.ch/tolv/190632/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32062"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ J 3 05.23
 
 Tableau historique
 du 29 mai 2019
-(Entrée en vigueur : 1 er janvier 2019)
+(Entrée en vigueur : 1er janvier 2019)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l'article 25a de la loi fédérale sur l'assurance-maladie, du 18 mars 1994 (ci-après : la loi fédérale);
@@ -53,20 +53,20 @@ l’ordonnance fédérale)
 
 120 fr.
 
-79,80 fr.
+76,90 fr.
 
 Examens et traitements (art. 7, al. 2, lettre b, de l’ordonnance
 fédérale)
 
 98 fr.
 
-65,40 fr.
+63 fr.
 
 Soins de base (art. 7, al. 2, lettre c, de l’ordonnance fédérale)
 
 82 fr.
 
-54,60 fr.
+52,60 fr. (1)
 
 2 Les coûts horaires pour le calcul de la part résiduelle des soins délivrés par les organisations de soins à domicile sont les suivants :
 Type de soins
@@ -82,20 +82,20 @@ l’ordonnance fédérale)
 
 115 fr.
 
-79,80 fr.
+76,90 fr.
 
 Examens et traitements (art. 7, al. 2, lettre b, de l’ordonnance
 fédérale)
 
 90 fr.
 
-65,40 fr.
+63 fr.
 
 Soins de base (art. 7, al. 2, lettre c, de l’ordonnance fédérale)
 
 66 fr.
 
-54,60 fr.
+52,60 fr. (1)
 
 3 Les organisations de soins à domicile qui ont signé une convention avec l'Etat de Genève réglant le financement de la part résiduelle des soins au sens de la loi fédérale ne sont pas
 concernées par les montants cités à l'alinéa 2.
@@ -123,6 +123,11 @@ sur l’assurance-maladie
 
 29.05.2019
 
-Modification : néant
-
 01.01.2019
+
+27.04.2020
+
+29.04.2020
+
+Modifications :
+1. n.t. : 3/1, 3/2
