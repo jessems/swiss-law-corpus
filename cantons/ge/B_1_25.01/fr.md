@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 1 25.01"
 title: "Règlement sur le protocole"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/180045/fr"
+version: "2020-04-29"
+source: "https://www.lexfind.ch/tolv/187926/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31898"
 format: "pdf"
 ---
@@ -413,6 +413,11 @@ Art. 52 Clause abrogatoire
 Le règlement concernant le protocole, du 8 décembre 1970, est abrogé.
 Art. 53 Entrée en vigueur
 Le présent règlement entre en vigueur le 8 novembre 2011.
+Art. 54(4) Prestations de serment 2020 – COVID-19
+Conseillers administratifs, maires et adjoints
+
+L’article 14, alinéas 3 – sauf pour ce qui concerne le président du Grand Conseil et le procureur général –, 4 et 5, ainsi que l’article 18, lettre c, ne sont pas applicables aux cérémonies
+de prestation de serment des conseillers administratifs, maires et adjoints devant entrer en fonction au 1er juin 2020.
 
 Annexe – Ordre général de préséance
 Rang
@@ -501,13 +506,13 @@ h) Cour d’appel du pouvoir judiciaire
 11. Chancelier d’Etat
 12. Sautier du Grand Conseil
 13. Maire de la Ville de Genève
+
+Divisionnaires
+
 14. Anciens conseillers d’Etat
 Anciens présidents du Grand Conseil
 Anciens procureurs généraux
 Anciens chanceliers d’Etat
-
-Divisionnaires
-
 15. Juges :
 a) Cour de justice;
 b) Procureurs;
@@ -591,12 +596,15 @@ Entrée en vigueur
 11.11.2013
 25.06.2014
 04.09.2018
+27.04.2020
 
 11.11.2013
 02.07.2014
 04.09.2018
+29.04.2020
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (annexe (ch. 9d, ch. 15e))
 2. n.t. : Remplacement de « la chancellerie d’Etat » par « le département présidentiel » : 11/1, 13/1, 14/1, 15/1, 16/1, 17/1, 34/1, 36/1
 3. n.t. : rectification selon 7C/1, B 2 05 (11/1, 13/1, 14/1, 15/1, 16/1, 17/1, 34/1, 36/1)
+4. n. : 54
