@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "313.2"
 title: "Vollzugsverordnung zur eidgenössischen Verordnung 2 über Massnahmen zur Bekämpfung des Coronavirus (COVID-19)"
 lang: "de"
-version: "2020-04-05"
-source: "https://www.lexfind.ch/tolv/185708/de"
+version: "2020-04-29"
+source: "https://www.lexfind.ch/tolv/187912/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32325"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetzessammlung des Kantons St.Gallen
 Vollzugsverordnung
 zur eidgenössischen Verordnung 2 über Massnahmen zur
 Bekämpfung des Coronavirus (COVID-19)
-vom 19. März 2020 (Stand 5. April 2020)
+vom 19. März 2020 (Stand 29. April 2020)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -71,25 +71,54 @@ Sie koordinieren ihr Vorgehen mit der politischen Gemeinde, soweit diese für
 Vollzugsaufgaben nach Art. 1 dieses Erlasses zuständig ist.
 2
 
+Art. 1b*
+
+Amt für Wirtschaft und Arbeit
+
+Das Amt für Wirtschaft und Arbeit ist zuständig für den Vollzug von Art. 6a
+Abs. 5 der eidgenössischen Verordnung 2 über Massnahmen zur Bekämpfung des
+Coronavirus (COVID-19) vom 13. März 20206 bei Einrichtungen und Veranstaltungen.
+1
+
+Ausgenommen sind Einrichtungen und Veranstaltungen, die von öffentlichrechtlichen Körperschaften, öffentlich-rechtlichen Unternehmen oder öffentlichrechtlichen Anstalten betrieben oder durchgeführt werden. Vorbehalten ist zudem
+die Zuständigkeit des Kantonsarztamtes nach Art. 1c dieses Erlasses.
+2
+
+Art. 1c*
+
+Kantonsarztamt
+
+Das Kantonsarztamt ist zuständig für den Vollzug von Art. 6a Abs. 5 der eidgenössischen Verordnung 2 über Massnahmen zur Bekämpfung des Coronavirus
+(COVID-19) vom 13. März 20207, soweit es um Gesundheitseinrichtungen sowie
+Praxen und Einrichtungen von Gesundheitsfachpersonen 8 geht.
+1
+
 Art. 2
 
 Gesundheitsdepartement
 
 Das Gesundheitsdepartement ist zuständige Behörde für die Bewilligung von
 Ausnahmen nach Art. 7 der eidgenössischen Verordnung 2 über Massnahmen zur
-Bekämpfung des Coronavirus vom 13. März 20206.
+Bekämpfung des Coronavirus vom 13. März 20209.
 1
 
 2
 
 5
 6
+7
+8
+9
 
 2
 
 Es kann Weisungen für den Vollzug durch die politischen Gemeinden erlassen.
 
 SR 818.101.24.
+SR 818.101.24.
+SR 818.101.24.
+Art. 6 Abs. 3 Bst. m der eidgenössischen Verordnung 2 über Massnahmen zur Bekämpfung
+des Coronavirus (COVID-19) vom 13. März 2020, SR 818.101.24.
 SR 818.101.24.
 
 313.2
@@ -98,36 +127,62 @@ SR 818.101.24.
 Bestimmung
 Erlass
 Art. 1a
+Art. 1b
+Art. 1c
 
 Änderungstyp
 Grunderlass
+eingefügt
+eingefügt
 eingefügt
 
 nGS-Fundstelle
 2020-009
 2020-018
+2020-029
+2020-029
 
-Erlassdatum Vollzugsbeginn
-19.03.2020
+Erlassdatum
 19.03.2020
 04.04.2020
+28.04.2020
+28.04.2020
+
+Vollzugsbeginn
+19.03.2020
 05.04.2020
+29.04.2020
+29.04.2020
+
+Änderungstyp
+Grunderlass
+eingefügt
+eingefügt
+eingefügt
+
+nGS-Fundstelle
+2020-009
+2020-018
+2020-029
+2020-029
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn Bestimmung
+Erlassdatum
 19.03.2020
-19.03.2020
-Erlass
 04.04.2020
+28.04.2020
+28.04.2020
+
+Vollzugsbeginn
+19.03.2020
 05.04.2020
+29.04.2020
+29.04.2020
+
+Bestimmung
+Erlass
 Art. 1a
-
-Änderungstyp
-Grunderlass
-eingefügt
-
-nGS-Fundstelle
-2020-009
-2020-018
+Art. 1b
+Art. 1c
 
 3
