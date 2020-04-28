@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "313.2"
 title: "Vollzugsverordnung zur eidgenössischen Verordnung 2 über Massnahmen zur Bekämpfung des Coronavirus (COVID-19)"
 lang: "de"
-version: "2020-04-05"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/313.2/versions/2914/show_as_json"
+version: "2020-04-29"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/313.2/versions/2930/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32325"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vollzugsverordnung<br>zur eidgenössischen Verordnung 2 über Massnahmen zur Bekämpfung des Coronavirus (COVID-19)
 
-vom 19.03.2020 (Stand 05.04.2020)
+vom 19.03.2020 (Stand 29.04.2020)
 
 Die Regierung des Kantons St.Gallen
 
@@ -44,9 +44,19 @@ als Verordnung:[^2]
 
 <sup>2</sup> Sie koordinieren ihr Vorgehen mit der politischen Gemeinde, soweit diese für Vollzugsaufgaben nach Art. 1 dieses Erlasses zuständig ist.
 
+###### Art. 1b\* Amt für Wirtschaft und Arbeit
+
+<sup>1</sup> Das Amt für Wirtschaft und Arbeit ist zuständig für den Vollzug von Art. 6a Abs. 5 der eidgenössischen Verordnung 2 über Massnahmen zur Bekämpfung des Coronavirus (COVID-19) vom 13. März 2020[^6] bei Einrichtungen und Veranstaltungen.
+
+<sup>2</sup> Ausgenommen sind Einrichtungen und Veranstaltungen, die von öffentlich-rechtlichen Körperschaften, öffentlich-rechtlichen Unternehmen oder öffentlich-rechtlichen Anstalten betrieben oder durchgeführt werden. Vorbehalten ist zudem die Zuständigkeit des Kantonsarztamtes nach Art. 1c dieses Erlasses.
+
+###### Art. 1c\* Kantonsarztamt
+
+<sup>1</sup> Das Kantonsarztamt ist zuständig für den Vollzug von Art. 6a Abs. 5 der eidgenössischen Verordnung 2 über Massnahmen zur Bekämpfung des Coronavirus (COVID-19) vom 13. März 2020[^7], soweit es um Gesundheitseinrichtungen sowie Praxen und Einrichtungen von Gesundheitsfachpersonen[^8] geht.
+
 ###### Art. 2 Gesundheitsdepartement
 
-<sup>1</sup> Das Gesundheitsdepartement ist zuständige Behörde für die Bewilligung von Ausnahmen nach Art. 7 der eidgenössischen Verordnung 2 über Massnahmen zur Bekämpfung des Coronavirus vom 13. März 2020[^6].
+<sup>1</sup> Das Gesundheitsdepartement ist zuständige Behörde für die Bewilligung von Ausnahmen nach Art. 7 der eidgenössischen Verordnung 2 über Massnahmen zur Bekämpfung des Coronavirus vom 13. März 2020[^9].
 
 <sup>2</sup> Es kann Weisungen für den Vollzug durch die politischen Gemeinden erlassen.
 
@@ -58,6 +68,8 @@ nGS 2020-009
 |---|---|---|---|---|
 | Erlass | Grunderlass | 2020-009 | 19.03.2020 | 19.03.2020 |
 | Art. 1a | eingefügt | 2020-018 | 04.04.2020 | 05.04.2020 |
+| Art. 1b | eingefügt | 2020-029 | 28.04.2020 | 29.04.2020 |
+| Art. 1c | eingefügt | 2020-029 | 28.04.2020 | 29.04.2020 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -65,6 +77,8 @@ nGS 2020-009
 |---|---|---|---|---|
 | 19.03.2020 | 19.03.2020 | Erlass | Grunderlass | 2020-009 |
 | 04.04.2020 | 05.04.2020 | Art. 1a | eingefügt | 2020-018 |
+| 28.04.2020 | 29.04.2020 | Art. 1b | eingefügt | 2020-029 |
+| 28.04.2020 | 29.04.2020 | Art. 1c | eingefügt | 2020-029 |
 
 [^1]: SR 818.101.24.
 [^2]: In Vollzug ab 19. März 2020.
@@ -72,3 +86,6 @@ nGS 2020-009
 [^4]: Vgl. Art. 10d der eidg Verordnung 2 über Massnahmen zur Bekämpfung des Coronavirus (COVID-19) vom 13. März 2020, SR 818.101.24, sowie Art. 47 Abs. 1 des Einführungsgesetzes zur Schweizerischen Straf- und Jugendstrafprozessordnung vom 3. August 2010, sGS 962.1.
 [^5]: SR 818.101.24.
 [^6]: SR 818.101.24.
+[^7]: SR 818.101.24.
+[^8]: Art. 6 Abs. 3 Bst. m der eidgenössischen Verordnung 2 über Massnahmen zur Bekämpfung des Coronavirus (COVID-19) vom 13. März 2020, SR 818.101.24.
+[^9]: SR 818.101.24.
