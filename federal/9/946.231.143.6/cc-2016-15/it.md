@@ -4,8 +4,8 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/15"
 title: "Ordinanza dell' 11 novembre 2015 che istituisce provvedimenti nei confronti della Repubblica Islamica dell'Iran"
 lang: "it"
-version: "2019-12-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20191203/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-15-20191203-it-pdf-a.pdf"
+version: "2020-04-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20200430/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-15-20200430-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 che istituisce provvedimenti nei confronti della
 Repubblica Islamica dell’Iran
-dell’11 novembre 2015 (Stato 3 dicembre 2019)
+dell’11 novembre 2015 (Stato 30 aprile 2020)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -84,7 +84,6 @@ mediazione e la consulenza tecnica, la concessione di mezzi finanziari, gli inve
 l’esportazione, il transito, la messa a disposizione, la manutenzione, la fabbricazione
 o l’impiego di beni, tecnologie e software di cui all’allegato 1.
 3 I divieti di cui ai capoversi 1 e 2 valgono anche per altri beni che potrebbero essere
-
 destinati, totalmente o in parte, allo sviluppo di sistemi di lancio di armi nucleari in
 Iran.
 4 Sono vietati l’acquisizione, l’importazione, il transito, il trasporto e la mediazione
@@ -129,10 +128,10 @@ liabili con il piano d’azione congiunto globale del 14 luglio 20152 sulla ques
 nucleare iraniana e sulla revoca delle sanzioni internazionali nei confronti dell’Iran
 (Joint Comprehensive Plan of Action, JCPOA).
 3 La Segreteria di Stato dell’economia (SECO) rilascia l’autorizzazione per i beni di
-
 cui al capoverso 2 e all’allegato 2 parte 1 e per i servizi connessi procedendo
 secondo l’articolo 16 dell’ordinanza del 3 giugno 20163 sul controllo dei beni a
 duplice impiego (OBDI)4, se:
+
 a.
 
 sono soddisfatti i requisiti previsti dalle direttive del 13 novembre 2013,
@@ -209,9 +208,7 @@ d’armamento d’ogni genere, compresi armi e munizioni, veicoli ed equipaggiam
 militari, attrezzature paramilitari, nonché i relativi accessori e pezzi di ricambio a
 persone od organizzazioni iraniane o per un uso in Iran.
 
-2 Sono vietati la vendita, la fornitura, l’esportazione e il transito di beni che potreb-
-
-bero essere utilizzati per la repressione interna e che sono destinati all’Iran. I beni in
+2 Sono vietati la vendita, la fornitura, l’esportazione e il transito di beni che potrebbero essere utilizzati per la repressione interna e che sono destinati all’Iran. I beni in
 questione sono menzionati nell’allegato 3.
 3 Sono vietati i servizi di ogni genere, compresi i servizi finanziari, i servizi di
 
@@ -249,7 +246,6 @@ apparecchiature, tecnologie o software di cui all’allegato 4 e destinati a ope
 controlli o intercettazioni sulle comunicazioni via Internet o telefoniche, a qualsiasi
 persona, entità o organismo in Iran o per un uso in Iran.
 2 È vietato fornire aiuto tecnico o servizi di intermediazione nonché mezzi finanziari
-
 concernenti la vendita, la fornitura, l’esportazione, il transito, la messa a disposizione, la fabbricazione, la manutenzione e l’impiego di beni di cui al capoverso 1.
 3 È vietato fornire qualsiasi tipo di servizio di controllo o intercettazione di teleco-
 
@@ -264,6 +260,7 @@ Provvedimenti nei confronti dell’Iran. O
 946.231.143.6
 
 4 La SECO autorizza deroghe ai divieti di cui ai capoversi 1 e 2 procedendo secondo
+
 l’articolo 2710 OBDI11, purché i beni e i servizi interessati non siano utilizzati per il
 controllo e l’intercettazione di Internet e del traffico telefonico.
 
@@ -516,7 +513,6 @@ violi l’articolo 8 della presente ordinanza è punito conformemente
 all’articolo 10 LEmb.
 
 3 Le infrazioni agli articoli 9 e 10 LEmb sono perseguite e giudicate dalla SECO;
-
 essa può disporre sequestri o confische.
 
 Sezione 7: Recepimento automatico di liste, pubblicazione e disposizioni
@@ -536,11 +532,11 @@ Consiglio di sicurezza delle Nazioni Unite (allegato 5), sono recepite automatic
 8
 
 Nuovo testo giusta il n. I 12 dell’O del 4 mar. 2016 sul recepimento automatico delle liste
-di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016
-(RU 2016 671).
+di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU
+2016 671).
 Nuovo testo giusta il n. I 12 dell’O del 4 mar. 2016 sul recepimento automatico delle liste
-di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016
-(RU 2016 671).
+di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU
+2016 671).
 
 Provvedimenti nei confronti dell’Iran. O
 
@@ -788,8 +784,8 @@ D2HPA) (classificato nel repertorio dei prodotti chimici
 come 298-07-7) in qualsiasi quantità, con una purezza
 superiore al 90 %.
 II.A1.002 Fluoro gassoso (classificato nel repertorio dei prodotti
-chimici come 7782- 41-4), con una purezza almeno
-del 95 %.
+chimici come 7782- 41-4), con una purezza almeno del
+95 %.
 II.A1.003 Dispositivi di tenuta e guarnizioni di forma anulare aventi
 un diametro interno uguale o inferiore a 400 mm, costituiti
 da uno dei seguenti materiali:
@@ -2422,8 +2418,8 @@ Management) il giorno feriale successivo al comunicato delle Nazioni Unite31.
 31
 
 Nuovo testo giusta il n. I 12 dell’O del 4 mar. 2016 sul recepimento automatico delle liste
-di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016
-(RU 2016 671).
+di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU
+2016 671).
 La lista è consultabile ai seguenti indirizzi Internet: www.un.org/en/sc/ > 2231 (2015) >
 2231 list.
 La banca dati SESAM è liberamente accessibile su Internet: www.seco.admin.ch >
@@ -2465,9 +2461,12 @@ Persone fisiche interessate dalle sanzioni finanziarie
 
 33
 
-Non pubblicato nella RU (RU 2016 1477, 2017 2697, 2018 1657 e 2019 1341). È possibile ordinare il contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36,
-3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni economiche > Controlli
-all’esportazione e sanzioni > Sanzioni/Embarghi > Sanzioni della Svizzera.
+Non pubblicato nella RU (RU 2016 1477, 2017 2697, 2018 1657, 2019 1341 e 2020
+1411). È possibile ordinare il contenuto dell’all. presso il settore Sanzioni della SECO,
+Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet:
+www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni
+economiche > Controlli all’esportazione e sanzioni > Sanzioni/Embarghi > Sanzioni della
+Svizzera.
 
 45
 
