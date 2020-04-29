@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "412.511.1"
 title: "Règlement concernant l'organisation des études, l'évaluation et la promotion des élèves à l'Ecole de culture générale de Delémont"
 lang: "fr"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/46721/fr"
+version: "2020-04-30"
+source: "https://www.lexfind.ch/tolv/189275/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8777"
 format: "pdf"
 ---
@@ -64,7 +64,6 @@ arts et sports;
 1
 
 412.511.1
-
 3 Chaque élève choisit, avant le début de sa formation, en principe pour la
 
 durée de celle-ci, l'une des options suivantes, formée de disciplines
@@ -90,8 +89,8 @@ semaines intensives (ci-après : "stages") à caractère pré-professionnel.
 Certificat
 
 Art. 4 1 Le certificat de l'Ecole est décerné après trois ans d'études
-conformément à l'ordonnance concernant la délivrance du certificat de
-l'Ecole de culture générale de Delémont2).
+conformément à l'ordonnance concernant la délivrance du certificat de l'Ecole
+de culture générale de Delémont2).
 2
 
 Il atteste que son titulaire est capable de poursuivre une formation
@@ -101,8 +100,8 @@ SECTION 2 : Organisation des études
 Différenciation
 des disciplines
 
-Art. 5 1 Le programme d'enseignement de la formation au certificat de
-culture générale se subdivise en :
+Art. 5 1 Le programme d'enseignement de la formation au certificat de culture
+générale se subdivise en :
 a) disciplines de tronc commun (champs d'enseignement);
 b) disciplines spécifiques à l'option choisie;
 c) disciplines d'appui.
@@ -120,11 +119,11 @@ Art. 6 L'horaire hebdomadaire des élèves comprend au minimum trentequatre leç
 Disciplines
 obligatoires
 
-Art. 7 1 Le programme obligatoire des élèves se compose des disciplines
-de tronc commun et des disciplines spécifiques à l'option choisie.
-2
+Art. 7 1 Le programme obligatoire des élèves se compose des disciplines de
+tronc commun et des disciplines spécifiques à l'option choisie.
+2 La
 
-La répartition hebdomadaire du programme obligatoire dans le tronc
+répartition hebdomadaire du programme obligatoire dans le tronc
 commun entre les cinq champs d'enseignement est la suivante :
 1ère année
 semestre
@@ -411,16 +410,16 @@ interdisciplinaire.
 Disciplines à
 option
 
-Art. 8 1 En complément du programme des disciplines du tronc commun,
-les élèves s'inscrivent pour le début de leur première année de formation
-dans une des options offertes par l'Ecole.
+Art. 8 1 En complément du programme des disciplines du tronc commun, les
+élèves s'inscrivent pour le début de leur première année de formation dans
+une des options offertes par l'Ecole.
 2
 
 Les élèves peuvent se réorienter au terme de la première année de
-formation vers une autre option, avec l'accord de la direction et sous
-réserve des dispositions qui régissent l'admission dans certaines options.
-Dès la deuxième année, le choix de l'option est en principe définitif et vaut
-jusqu'au terme de la formation.
+formation vers une autre option, avec l'accord de la direction et sous réserve
+des dispositions qui régissent l'admission dans certaines options. Dès la
+deuxième année, le choix de l'option est en principe définitif et vaut jusqu'au
+terme de la formation.
 3 Les disciplines enseignées dans l'option sont prises en compte aussi bien
 
 pour la promotion que pour l’obtention du certificat final.
@@ -710,10 +709,10 @@ dans les contextes suivants :
  Espace projet : enseignement interdisciplinaire centré sur la démarche dite
 de projet et portant sur différentes disciplines du plan d'études de la
 première à la troisième année.
- Espace débat : enseignement interdisciplinaire centré sur l'expression
-orale et l'éducation à la citoyenneté et portant sur les disciplines de
-sciences humaines et de sciences expérimentales du plan d'études de la
-première à la troisième année.
+ Espace débat : enseignement interdisciplinaire centré sur l'expression orale
+et l'éducation à la citoyenneté et portant sur les disciplines de sciences
+humaines et de sciences expérimentales du plan d'études de la première à
+la troisième année.
  Initiation à la créativité : démarche effectuée en première année sous la
 forme d'une semaine intensive et développée ensuite en lien avec l'espace
 projet.
@@ -722,17 +721,17 @@ développée en première année et visant à insérer l'étudiant dans le tissu
 socio-économique et à l'aider à définir un projet professionnel.
 3 Une enveloppe complémentaire de leçons décidée par le Département de
 
-la Formation, de la Culture et des Sports (ci-après : "Département") et
-gérée par le directeur permet d'assurer le bon déroulement des démarches
-axées sur la pédagogie par projet et sur l'interdisciplinarité.
+la Formation, de la Culture et des Sports (ci-après : "Département") et gérée
+par le directeur permet d'assurer le bon déroulement des démarches axées
+sur la pédagogie par projet et sur l'interdisciplinarité.
 Contraintes
 pour les
 disciplines des
 options
 
 Art. 10 Les cours des options sont organisés en procédant, dans la mesure
-du possible, au regroupement des élèves de classes différentes et de
-degrés différents.
+du possible, au regroupement des élèves de classes différentes et de degrés
+différents.
 
 Disciplines
 d'appui et
@@ -741,22 +740,20 @@ travaux dirigés
 Art. 11 1 L’Ecole peut être autorisée à organiser, en particulier dans les
 disciplines "français", "langues étrangères" et "mathématique", des cours
 d’appui et/ou des travaux dirigés.
-2 L’Ecole
+2 L’Ecole organise un atelier intitulé "méthodes de travail" sous la forme d’une
 
-organise un atelier intitulé "méthodes de travail" sous la forme
-d’une permanence de deux leçons hebdomadaires. Cette prestation est
-destinée en priorité aux élèves de première année. Les élèves y participent
-soit de manière volontaire soit du fait d’une décision prise par le conseil de
-classe concerné.
+permanence de deux leçons hebdomadaires. Cette prestation est destinée
+en priorité aux élèves de première année. Les élèves y participent soit de
+manière volontaire soit du fait d’une décision prise par le conseil de classe
+concerné.
 
 6
 
 412.511.1
-
 3 Les modalités d'organisation des cours d’appui et des travaux dirigés sont
 
-soumises chaque année à l'approbation préalable de la direction du Centre
-jurassien d’enseignement et de formation.
+soumises chaque année à l'approbation préalable du chef du Service de la
+formation postobligatoire6).
 Activités
 parascolaires
 et stages
@@ -791,42 +788,39 @@ définir ou à consolider leur orientation professionnelle.
 
 durant chaque année de formation. Ils se répartissent de manière égale sur
 le temps scolaire et sur le temps de vacances des élèves.
-3
+3 En première année de formation, les stages correspondent à une démarche
 
-En première année de formation, les stages correspondent à une
-démarche de sensibilisation et de confrontation des élèves au monde du
-travail. Le maître de classe, appuyé par un conseiller en orientation,
-accompagne les élèves et valide le processus au terme de l'année.
-4 Dès
+de sensibilisation et de confrontation des élèves au monde du travail. Le
+maître de classe, appuyé par un conseiller en orientation, accompagne les
+élèves et valide le processus au terme de l'année.
+4 Dès la deuxième année de formation, les stages sont organisés sous l'égide
 
-la deuxième année de formation, les stages sont organisés sous
-l'égide de la direction de l'Ecole. Un membre du corps professoral est
-chargé par la direction d'assurer l'organisation, le suivi et la validation des
-stages. Le responsable de stages est au bénéfice d'un allégement de
-programme.
+de la direction de l'Ecole. Un membre du corps professoral est chargé par la
+direction d'assurer l'organisation, le suivi et la validation des stages. Le
+responsable de stages est au bénéfice d'un allégement de programme.
 
 7
 
 412.511.1
-
 5 Pour
 
 accéder aux examens finaux de l'Ecole, les élèves doivent avoir
 accompli au moins six semaines de stages et en avoir obtenu la validation.
-6 Les stages ne font l'objet d'aucune rémunération de la part de l'Ecole ni,
+6 Les stages ne font l'objet d'aucune rémunération de la part de l'Ecole ni, en
 
-en principe, de la part des lieux de stage. En cas de besoin dûment avéré,
-l'Ecole peut allouer des subsides destinés à couvrir en tout ou en partie les
-frais résultant de l'accomplissement des stages.
-7 Les élèves des options "Arts visuels" et "Sport" peuvent être appelés à
+principe, de la part des lieux de stage. En cas de besoin dûment avéré, l'Ecole
+peut allouer des subsides destinés à couvrir en tout ou en partie les frais
+résultant de l'accomplissement des stages.
+7 Les élèves des options "Arts visuels"
 
+et "Sport" peuvent être appelés à
 accomplir en deuxième et troisième années des semaines intensives dans
 leur domaine d'études, en lieu et place des stages pré-professionnels.
 SECTION 3 : Plan d'études
 Plan d'études
 
-Art. 14 1 L'enseignement à l'Ecole est dispensé selon le plan d'études
-arrêté par le Département.
+Art. 14 1 L'enseignement à l'Ecole est dispensé selon le plan d'études arrêté
+par le Département.
 2 Le plan d'études se fonde sur les directives et sur le plan d'études cadre
 
 élaborés pour les écoles de culture générale par la Conférence suisse des
@@ -839,9 +833,9 @@ l'évaluation continue et formative. Elle est organisée en fonction de
 l’acquisition progressive, tout au long de chaque année scolaire, de divers
 objectifs d’apprentissage dans l’ensemble des disciplines déterminantes
 figurant au programme.
-2 Les élèves reçoivent en début d’année scolaire une information détaillée
+2 Les élèves reçoivent en début d’année scolaire une information détaillée sur
 
-sur les modalités d’évaluation et sur les conditions de promotion qui leur sont
+les modalités d’évaluation et sur les conditions de promotion qui leur sont
 appliquées. Pour chaque discipline, il est procédé à une information
 particulière sur la nature, sur les contenus et sur les niveaux d’exigence des
 objectifs d’apprentissage exigés pour l’année scolaire concernée.
@@ -1050,19 +1044,18 @@ d'apprentissage
 Art. 17 1 Le nombre, la nature et le niveau d’exigence des objectifs
 d’apprentissage sont définis par les enseignants de chaque discipline
 concernés et validés par la direction de l’Ecole. Ils se fondent sur le plan
-d’études cadre élaboré pour les écoles de culture générale par la
-Conférence suisse des directeurs cantonaux de l’instruction publique.
-2
+d’études cadre élaboré pour les écoles de culture générale par la Conférence
+suisse des directeurs cantonaux de l’instruction publique.
+2 Chaque discipline ou groupe de disciplines déterminantes pour la promotion
 
-Chaque discipline ou groupe de disciplines déterminantes pour la
-promotion des élèves comprend au moins trois objectifs d’apprentissage
-distincts par année.
+des élèves comprend au moins trois objectifs d’apprentissage distincts par
+année.
 Evaluations
 ponctuelles
 
 Art. 18 1 Tout au long de l’année scolaire, les enseignants procèdent, au
-travers d’épreuves de diverses natures, à des évaluations ponctuelles de
-l’état d’acquisition des objectifs d’apprentissage.
+travers d’épreuves de diverses natures, à des évaluations ponctuelles de l’état
+d’acquisition des objectifs d’apprentissage.
 2 Ces épreuves débouchent sur trois types d’appréciations :
 
  non maîtrisé (NM);
@@ -1076,10 +1069,9 @@ justifiées et, le cas échéant, assorties de propositions de remédiation.
 
 Bilan informatif
 
-Art. 19 Pour fin janvier, il est établi, pour chaque élève dans chaque
-discipline, un bilan informatif consigné dans un bulletin. En fonction des
-résultats obtenus et du niveau de progression attesté, un pronostic est porté
-selon le modèle ci-dessous :
+Art. 19 Pour fin janvier, il est établi, pour chaque élève dans chaque discipline,
+un bilan informatif consigné dans un bulletin. En fonction des résultats obtenus
+et du niveau de progression attesté, un pronostic est porté selon le modèle cidessous :
 
 10
 
@@ -1125,11 +1117,12 @@ X
 
 Bilan certificatif
 
-Art. 20 Pour la fin de l’année scolaire, il est procédé, pour chaque élève
-dans chaque discipline, à un bilan certificatif fondé sur le niveau
-d’acquisition des objectifs d’apprentissage exigés pour l’année concernée.
-Ce bilan, consigné dans un bulletin, est exprimé en six appréciations
-traduites également en notes, pouvant être nuancées à l'aide de demipoints, selon la terminologie suivante :
+Art. 20 Pour la fin de l’année scolaire, il est procédé, pour chaque élève dans
+chaque discipline, à un bilan certificatif fondé sur le niveau d’acquisition des
+objectifs d’apprentissage exigés pour l’année concernée. Ce bilan, consigné
+dans un bulletin, est exprimé en six appréciations traduites également en
+notes, pouvant être nuancées à l'aide de demi-points, selon la terminologie
+suivante :
 
 
 
@@ -1171,62 +1164,87 @@ de disciplines déterminantes multiplié par quatre et ne pas avoir obtenu un
 nombre de points inférieur à quatre dans plus de trois disciplines
 déterminantes.
 Les propositions des conseils de classe relatives aux promotions sont
-soumises à la ratification de la direction du Centre jurassien d'enseignement
-et de formation.
+soumises à la ratification du chef du Service de la formation postobligatoire6).
 2
 
 11
 
 412.511.1
-3 L’élève non promu a la possibilité de redoubler l’année scolaire. Il n'est
+3 L’élève non promu a la possibilité de redoubler l’année scolaire. Il n'est pas
 
-pas possible d'accomplir une même année scolaire une troisième fois.
+possible d'accomplir une même année scolaire une troisième fois.
+SECTION 4BIS5) : Dispositions particulières relatives à l’évaluation des
+élèves pour l’année scolaire 2019-2020
+
+Bulletin unique
+
+Art. 22a5) 1 En dérogation aux articles 19 et 20, il est établi un bulletin unique
+reposant sur les évaluations effectuées jusqu’au 13 mars 2020. Ce bulletin
+est exprimé en six appréciations traduites également en notes allant de 1 à
+6, pouvant être nuancées à l’aide de demi-points. Sous réserve de l’alinéa 3,
+les évaluations faites durant le travail à distance ne sont pas comptabilisées
+dans le calcul des notes.
+2 A la demande des élèves, des évaluations de rattrapage sont organisées
+
+pour des évaluations manquées entre le début du deuxième semestre et le
+13 mars 2020 pour de justes motifs.
+Si un enseignant a commencé une série d’évaluations orales avant le
+13 mars 2020, il termine le cycle des présentations par vidéoconférence
+jusqu’au 8 juin 2020 au plus tard.
+3
+
+Promotion
+
+Art. 22b5) 1 En dérogation à l’article 22, alinéa 1, la promotion des élèves
+dans le degré supérieur est décidée en fonction des résultats obtenus dans
+le bulletin unique.
+2 Pour les élèves en échec selon l’alinéa 1, des évaluations sont organisées
+
+dans les disciplines pour lesquelles moins de 2/3 du nombre minimal
+d’évaluations annuelles a eu lieu. L’évaluation porte sur la matière enseignée
+jusqu’au 13 mars 2020.
 SECTION 5 : Options particulières et structure "Sports-Arts-Etudes"
 Principes
 
-Art. 23 1 L'admission dans les options "Arts visuels" et "Sport" ainsi que
-dans la structure "Sports-Arts-Etudes" obéit aux règles particulières fixées
-dans la présente section.
+Art. 23 1 L'admission dans les options "Arts visuels" et "Sport" ainsi que dans
+la structure "Sports-Arts-Etudes" obéit aux règles particulières fixées dans la
+présente section.
 2
 
-L'admission dans une option particulière ou la structure "Sports-ArtsEtudes" intervient en règle générale au début des études à l'Ecole. Au
-terme de chaque année, un élève peut être contraint, par décision du
-directeur et sur proposition du conseil de classe, de quitter l'option ou la
-structure "Sports-Arts-Etudes". Des admissions dans l'une ou l'autre des
-options particulières ainsi que dans la structure "Sports-Arts-Etudes"
-peuvent intervenir en début de deuxième année.
+L'admission dans une option particulière ou la structure "Sports-ArtsEtudes" intervient en règle générale au début des études à l'Ecole. Au terme
+de chaque année, un élève peut être contraint, par décision du directeur et
+sur proposition du conseil de classe, de quitter l'option ou la structure "SportsArts-Etudes". Des admissions dans l'une ou l'autre des options particulières
+ainsi que dans la structure "Sports-Arts-Etudes" peuvent intervenir en début
+de deuxième année.
+12
+
+412.511.1
 3 Une partie des cours et des activités spécifiques à chacune des options
 
-particulières est en principe organisée de manière cyclique en réunissant
-les élèves des trois années. Ces options ne sont assurées que dans la
-mesure où il paraît acquis que, sur un cycle de trois ans, elles réunissent un
-nombre suffisant d'élèves (en principe au moins douze).
+particulières est en principe organisée de manière cyclique en réunissant les
+élèves des trois années. Ces options ne sont assurées que dans la mesure
+où il paraît acquis que, sur un cycle de trois ans, elles réunissent un nombre
+suffisant d'élèves (en principe au moins douze).
 4 La fréquentation de l'Ecole dans les options particulières citées à l'alinéa 1
 
 est ouverte aux candidats des cantons de Berne et de Neuchâtel,
 conformément à la convention BEJUNE relative à la mobilité des élèves des
-écoles de formation générale du niveau secondaire II dans l'espace défini
-par les trois cantons de Berne, du Jura et de Neuchâtel 4) et de ses différents
+écoles de formation générale du niveau secondaire II dans l'espace défini par
+les trois cantons de Berne, du Jura et de Neuchâtel4) et de ses différents
 avenants. Selon le choix de l’option, les élèves des cantons de Berne et de
 Neuchâtel suivent sur une journée les cours respectivement :
  du programme de l’option "Arts visuels";
  du programme de l’option "Sport";
  du programme "Sport-Arts-Etudes" de l’orientation musique.
-5
+5 Les cours et les activités de chacune des options particulières sont assumés
 
-Les cours et les activités de chacune des options particulières sont
-assumés par des enseignants de l'Ecole ou par des personnes reconnues
-comme spécialistes dans les domaines concernés et mandatées
-spécialement à cet effet.
-6 Au titre des frais spécifiques occasionnés par les options particulières et
+par des enseignants de l'Ecole ou par des personnes reconnues comme
+spécialistes dans les domaines concernés et mandatées spécialement à cet
+effet.
+6 Au titre des frais spécifiques occasionnés par les options particulières et par
 
-par la structure "Sports-Arts-Etudes", il est perçu une contribution forfaitaire
+la structure "Sports-Arts-Etudes", il est perçu une contribution forfaitaire
 annuelle de 150 francs par élève admis.
-
-12
-
-412.511.1
-
 Option "Arts
 visuels"
 
@@ -1246,6 +1264,10 @@ peinture et l'histoire de l'art;
 intensives et qui permettent aux élèves de travailler de manière intensive
 dans un des domaines suivants : bijouterie, gravure, sculpture, graphisme,
 multimédia ou photographie.
+
+13
+
+412.511.1
 4 Si, au terme de l'année, l'élève se trouve en situation d'insuffisance dans
 
 plus d'une des disciplines spécifiques de l'option, il doit en principe quitter
@@ -1271,14 +1293,6 @@ renvoi, natation et plongeon, gymnastique aux agrès.
 
 plus de deux des disciplines spécifiques de l'option, il doit en principe quitter
 l'option.
-
-13
-
-412.511.1
-
-Structure
-"Sports-ArtsEtudes"
-
 1 La structure "Sports-Arts-Etudes" de l'Ecole assure le
 Art. 26
 prolongement au niveau de l'enseignement secondaire II des structures
@@ -1289,8 +1303,15 @@ pratique avec l'accomplissement d'un parcours scolaire de niveau
 secondaire II assurant une formation exigeante et garantissant les divers
 débouchés de l'Ecole. Les principes et les modalités générales de
 fonctionnement de cette structure sont fixés dans une directive du
-Département. En particulier les conditions d’admission et de maintien dans la
-structure sont fixées dans cette directive.
+Département. En particulier les conditions d’admission et de maintien dans
+la structure sont fixées dans cette directive.
+
+14
+
+412.511.1
+Structure
+"Sports-ArtsEtudes"
+
 2 La structure "Sports-Arts-Etudes" de l'Ecole de culture générale s'articule
 
 autour de trois orientations qui peuvent se combiner avec les options du
@@ -1301,41 +1322,41 @@ cirque";
  avec l’option "Social-Théâtre" : orientation "sport" ou "danse et arts du
 cirque";
  avec l’option "Social-Musique" : orientation "musique".
-3 Pour les orientations "sport" ou "danse et arts du cirque", le programme des
+3 Pour les orientations "sport" ou "danse et arts du cirque", le programme
 
-élèves admis dans la structure "Sports-Arts-Etudes" est allégé par la
+des élèves admis dans la structure "Sports-Arts-Etudes" est allégé par la
 suppression des disciplines du domaine "arts et sport" du tronc commun.
 4 Pour l’orientation "musique", outre les disciplines du domaine "arts et sport"
 
 du tronc commun, le programme est de surcroît allégé par la suppression
-des heures du domaine social de l’option. En conséquence, le titre délivré en
-fin de formation ne comprend plus que l’option "musique".
+des heures du domaine social de l’option. En conséquence, le titre délivré
+en fin de formation ne comprend plus que l’option "musique".
 5 Les cours et les activités spécifiques à la structure "Sports-Arts-Etudes" se
 
 déroulent pour l'essentiel dans le cadre des diverses institutions avec
 lesquelles l'Ecole est amenée à collaborer. Ils peuvent aussi être dispensés
 en partie à l'Ecole.
-6 En complément des disciplines ordinaires de leur programme, les élèves de
+6 En complément des disciplines ordinaires de leur programme, les élèves
 
-la structure "Sports-Arts-Etudes" sont évalués dans au moins deux domaines
-propres à leur orientation. Les notes obtenues sont prises en compte pour la
-promotion. L'évaluation s'effectue selon les propositions des représentants
-des milieux sportifs et artistiques concernés avec lesquels l'Ecole de culture
-générale collabore.
-
-14
-
-412.511.1
-
+de la structure "Sports-Arts-Etudes" sont évalués dans au moins deux
+domaines propres à leur orientation. Les notes obtenues sont prises en
+compte pour la promotion. L'évaluation s'effectue selon les propositions des
+représentants des milieux sportifs et artistiques concernés avec lesquels
+l'Ecole de culture générale collabore.
 7 Si, au terme de l'année, l'élève se trouve en situation d'insuffisance dans
 
-plus d'un domaine, il doit en principe quitter la structure "Sports-Arts-Etudes".
+plus d'un domaine, il doit en principe quitter la structure "Sports-ArtsEtudes".
 8 L'encadrement des élèves de la structure "Sports-Arts-Etudes" est assuré
 
 par un enseignant de l'Ecole qui fonctionne en qualité de coordinateur
 responsable du suivi pédagogique, des contacts entre l'Ecole et les milieux
 sportifs et artistiques concernés. Le coordinateur est au bénéfice d'un
 allégement de programme.
+
+15
+
+412.511.1
+
 SECTION 6 : Dispositions finales
 Abrogation du
 droit en vigueur
@@ -1358,14 +1379,15 @@ La ministre : Elisabeth Baume-Schneider
 2)
 3)
 4)
+5)
+6)
 
 RSJU 412.11
 RSJU 412.515
 RSJU 412.71
 RSJU 412.96
-
-15
-
-412.511.1
+Introduit(e) par le ch. I du règlement du 10 juin 2020, en vigueur depuis le 30 avril 2020
+Nouvelle teneur selon le ch. II du règlement du 10 juin 2020, en vigueur depuis le 30 avril
+2020
 
 16
