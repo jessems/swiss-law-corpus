@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "412.515"
 title: "Ordonnance concernant la délivrance du certificat de l'Ecole de culture générale de Delémont"
 lang: "fr"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/50260/fr"
+version: "2020-04-30"
+source: "https://www.lexfind.ch/tolv/189189/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9496"
 format: "pdf"
 ---
@@ -28,9 +28,9 @@ SECTION 1 : Dispositions générales
 Champ
 d'application
 
-Article premier La présente ordonnance définit les conditions auxquelles
-peut être délivré le certificat de l’Ecole de culture générale de Delémont
-(dénommée ci-après : "Ecole").
+Article premier La présente ordonnance définit les conditions auxquelles peut
+être délivré le certificat de l’Ecole de culture générale de Delémont (dénommée
+ci-après : "Ecole").
 
 Terminologie
 
@@ -39,15 +39,15 @@ personnes s'appliquent indifféremment aux femmes et aux hommes.
 
 Délivrance
 
-Art. 3 Le certificat est délivré par le Département de la Formation, de la
-Culture et des Sports7) (dénommé ci-après : "Département") sur proposition
-du directeur.
+Art. 3 Le certificat est délivré par le Département de la Formation, de la Culture
+et des Sports7) (dénommé ci-après : "Département") sur proposition du
+directeur.
 
 Contenu
 
-Art. 4 1 Le certificat mentionne l'option fréquentée par le titulaire, les
-disciplines suivies, le sujet du travail de certificat et les résultats obtenus dans
-les disciplines déterminantes.
+Art. 4 1 Le certificat mentionne l'option fréquentée par le titulaire, les disciplines
+suivies, le sujet du travail de certificat et les résultats obtenus dans les
+disciplines déterminantes.
 2 Il porte la mention suivante : "Ce certificat est conforme au règlement du 12
 
 juin 2003 de la Conférence suisse des directeurs cantonaux de l'instruction
@@ -57,7 +57,6 @@ de culture générale".
 1
 
 412.515
-
 3 Il indique la période durant laquelle le titulaire a fréquenté l’Ecole en qualité
 
 d'élève régulier avec les dates précises d'entrée et de sortie.
@@ -69,10 +68,10 @@ ou de semaines intensives effectués sous la responsabilité de l’Ecole.
 directeur de l'Ecole.
 Attestation
 
-Art. 5 Les élèves qui ont accompli le cycle d'études de trois ans de l’Ecole
-sans obtenir le certificat reçoivent une attestation délivrée par l’Ecole
-mentionnant les cours suivis, les résultats obtenus ainsi que les stages
-pratiques et les semaines intensives accomplis.
+Art. 5 Les élèves qui ont accompli le cycle d'études de trois ans de l’Ecole sans
+obtenir le certificat reçoivent une attestation délivrée par l’Ecole mentionnant
+les cours suivis, les résultats obtenus ainsi que les stages pratiques et les
+semaines intensives accomplis.
 
 Base pour la
 délivrance du
@@ -113,21 +112,19 @@ tous les objectifs sont atteints et en majorité dépassés
 
 l’examen porte sur une seule appréciation, résultant de la synthèse des
 résultats obtenus.
-
-2
-
-412.515
-
 SECTION 2 : Les examens de certificat
 Admission aux
 examens
 
 Art. 8 Sont admis aux examens et inscrits d'office les candidats qui ont été
-élèves réguliers de l’Ecole au moins tout au long de la dernière année du
-cycle d'études de trois ans, pour lesquels les stages pratiques ou les
-semaines intensives prescrits ont été dûment validés et dont le travail de
-certificat a été rendu dans les délais et jugé recevable au moment de son
-dépôt.
+élèves réguliers de l’Ecole au moins tout au long de la dernière année du cycle
+d'études de trois ans, pour lesquels les stages pratiques ou les semaines
+intensives prescrits ont été dûment validés et dont le travail de certificat a été
+rendu dans les délais et jugé recevable au moment de son dépôt.
+
+2
+
+412.515
 
 Date des
 examens
@@ -175,16 +172,15 @@ matières qui lui ont été enseignées.
 et les directives de la Conférence suisse des directeurs cantonaux de
 l'instruction publique. Les examens portent principalement sur le programme
 des deux dernières années du cycle d'études.
-
-3
-
-412.515
-
 Disciplines
 d'examen
 
 Art. 134) 1 Les candidats sont astreints à un examen dans six disciplines et à
 un travail de certificat.
+
+3
+
+412.515
 2 Les examens sont organisés de la manière suivante :
 
 a) Pour les disciplines ressortissant à la formation générale :
@@ -263,7 +259,6 @@ l'Ecole
 4
 
 412.515
-
 Option
 Option "Social-Théâtre"
 
@@ -286,11 +281,11 @@ c) Pour le travail de certificat :
 Un examen oral (soutenance).
 3 Les élèves ressortissant à la structure "Sports-Arts-Etudes" en orientation
 
-sport ou danse et arts du cirque passent, en lieu et place de la discipline à
-choix ressortissant à la formation générale, un examen obligatoire sous forme
-d'une prestation artistique ou sportive et d'un examen écrit ou oral de théorie
-dans la discipline pratiquée. L'Ecole décide, le cas échéant, s'il s'agit d'un
-examen écrit ou oral.
+sport ou danse et arts du cirque passent, en lieu et place de la discipline à choix
+ressortissant à la formation générale, un examen obligatoire sous forme d'une
+prestation artistique ou sportive et d'un examen écrit ou oral de théorie dans la
+discipline pratiquée. L'Ecole décide, le cas échéant, s'il s'agit d'un examen écrit
+ou oral.
 4 Les élèves ressortissant à la structure "Sports-Arts-Etudes" en orientation
 
 musique passent, en lieu et place de la discipline à choix ressortissant à la
@@ -302,21 +297,21 @@ disciplines
 d'examen à
 choix
 
-Art. 14 1 Seuls peuvent être choisis comme domaines ou disciplines
-d'examen des domaines ou des disciplines étudiés en principe durant les
-deux dernières années du cycle d'études.
+Art. 14 1 Seuls peuvent être choisis comme domaines ou disciplines d'examen
+des domaines ou des disciplines étudiés en principe durant les deux dernières
+années du cycle d'études.
 2
 
 Avant le 31 mars de la dernière année du cycle d'études, les candidats
-annoncent, parmi les disciplines à choix, celles sur lesquelles ils entendent
-être examinés.
+annoncent, parmi les disciplines à choix, celles sur lesquelles ils entendent être
+examinés.
 Travail de
 certificat
 
 Art. 15 1 Le travail de certificat est un travail individuel choisi par le candidat
 avec l'accord de l'examinateur, portant sur un travail d’enquête, un travail
-artistique ou un travail interdisciplinaire ressortissant à la formation générale
-ou au domaine professionnel envisagé.
+artistique ou un travail interdisciplinaire ressortissant à la formation générale ou
+au domaine professionnel envisagé.
 2
 
 Le travail de certificat comporte la réalisation d'un document écrit, voire
@@ -326,7 +321,6 @@ dans le cadre des examens oraux.
 5
 
 412.515
-
 3
 
 Le sujet du travail de certificat doit être soumis pour approbation à
@@ -335,8 +329,8 @@ l'examinateur à la fin de la deuxième année du cycle d'études. Le travail do
 tard le 31 mars.
 4 Un travail de certificat non rendu dans les délais ou considéré comme non
 
-recevable au moment de son dépôt ne permet pas au candidat de se
-présenter à la session d’examens de l’année en cours.
+recevable au moment de son dépôt ne permet pas au candidat de se présenter
+à la session d’examens de l’année en cours.
 Déroulement des
 examens
 a) Examinateur
@@ -352,10 +346,9 @@ b) Examens
 
 Art. 17 1 Les sujets des examens écrits sont choisis par l'examinateur et
 soumis à l'expert.
-2
+2 La durée des examens écrits est en principe de quatre heures pour le français
 
-La durée des examens écrits est en principe de quatre heures pour le
-français et les mathématiques et de deux heures pour les autres disciplines.
+et les mathématiques et de deux heures pour les autres disciplines.
 3 Les épreuves des examens écrits de même que le travail de certificat sont
 
 corrigés par l'examinateur et soumis à l'expert.
@@ -376,23 +369,49 @@ activités créatrices, à l'éducation physique ainsi qu’aux disciplines spé
 des options, peuvent s'étendre sur une durée maximale de quatre heures.
 d) Fraude
 
-Art. 19 1 Toute fraude ou tentative de fraude entraîne l'exclusion immédiate
-du candidat qui est réputé avoir échoué aux examens.
+Art. 19 1 Toute fraude ou tentative de fraude entraîne l'exclusion immédiate du
+candidat qui est réputé avoir échoué aux examens.
+2 L'examinateur ou l'expert témoin de la fraude en avertit sans délai le directeur.
+
+Celui-ci informe le candidat de son exclusion.
 
 6
 
 412.515
-2
 
-L'examinateur ou l'expert témoin de la fraude en avertit sans délai le
-directeur. Celui-ci informe le candidat de son exclusion.
 e) Évaluation
 
 Art. 20 1 Les prestations d'un candidat dans une discipline d'examen sont
 évaluées par une seule appréciation d'ensemble.
 2 Cette appréciation est fixée en commun par l'examinateur et l'expert.
 
+SECTION 2BIS :
+
+Disposition particulière relative à la délivrance du
+certificat pour l’année 2020
+
+Annulation des
+examens
+
+Art. 20a8) 1 Pour l’année 2020, les examens écrits et oraux du certificat sont
+annulés.
+
+Notes de
+certificat
+
+2 En dérogation à l’article 6, seuls les résultats dits d’école entrent en ligne de
+
+compte pour la délivrance du certificat.
+
+3 Les élèves qui n’obtiennent pas leur certificat sur la base des résultats dits
+Examens pour
+les personnes en
+situation d’échec d’école ont la possibilité de passer des examens conformément aux articles 10
+
+et suivants. Les examens portent sur la matière enseignée jusqu’au 13 mars
+2020.
 SECTION 3 : Délivrance du certificat
+
 Disciplines
 déterminantes
 
@@ -429,8 +448,10 @@ Eléments de méthode
 
 Travail de certificat
 
-b) trois disciplines du domaine professionnel correspondant à l'option
-choisie :
+7
+
+412.515
+b) trois disciplines du domaine professionnel correspondant à l'option choisie :
 Option
 
 Discipline
@@ -446,10 +467,6 @@ Option "Arts visuels"
 Dessin
 Histoire de l'art
 Ateliers d'arts visuels
-
-7
-
-412.515
 
 Option
 
@@ -482,31 +499,28 @@ histoire et institutions politiques
 Psychologie
 Ateliers de théâtre
 
-2
+2 Pour les élèves ressortissant à la structure "Sports-Arts-Etudes" en orientation
 
-Pour les élèves ressortissant à la structure "Sports-Arts-Etudes" en
-orientation sport ou danse et arts du cirque, les treize disciplines
-déterminantes s’établissent comme il suit :
+sport ou danse et arts du cirque, les treize disciplines déterminantes
+s’établissent comme il suit :
 a) huit disciplines ressortissant à la formation générale, à l'exception des
 disciplines du domaine "arts et sport";
 b) deux disciplines liées au domaine artistique ou sportif;
 c) trois disciplines spécifiques selon l'option étudiée.
-3
 
-Pour les élèves ressortissant à la structure "Sports-Arts-Etudes" en
-orientation musique, les treize disciplines déterminantes s’établissent comme
-il suit :
+8
+
+412.515
+
+3 Pour les élèves ressortissant à la structure "Sports-Arts-Etudes" en orientation
+
+musique, les treize disciplines déterminantes s’établissent comme il suit :
 a) neuf disciplines ressortissant à la formation générale, à l'exception de la
 discipline sport du domaine "arts et sport";
 b) une discipline liée à l'orientation musique : histoire de la musique;
 c) trois disciplines spécifiques de l'option liées à l'orientation musique :
 instrument principal, solfège, piano harmonique/harmonie.
 Ces élèves se voient délivrer le titre de certificat en option musique.
-
-8
-
-412.515
-
 Détermination
 des
 appréciations
@@ -516,9 +530,9 @@ Art. 22 Pour chaque discipline déterminante, l'appréciation finale figurant au
 certificat est déterminée comme suit :
 a) discipline déterminante soumise à un examen :
 l'appréciation finale résulte de la moyenne de l'appréciation de l'examen et
-de l'appréciation de la dernière année d'enseignement, qui peut être
-nuancée à l'aide de demi-points; en cas d'indétermination, le résultat dit
-d'examen l'emporte;
+de l'appréciation de la dernière année d'enseignement, qui peut être nuancée
+à l'aide de demi-points; en cas d'indétermination, le résultat dit d'examen
+l'emporte;
 b) discipline déterminante non soumise à un examen :
 l'appréciation finale est l'appréciation de la dernière année d'enseignement;
 c) travail de certificat :
@@ -531,33 +545,31 @@ réussite
 Art. 23 Le certificat est délivré si, simultanément :
 a) la moyenne de toutes les appréciations est supérieure ou égale à 4;
 b) trois notes au plus sont insuffisantes;
-c) la somme des écarts vers le bas par rapport à la note 4 n'est pas
-supérieure à deux points.
+c) la somme des écarts vers le bas par rapport à la note 4 n'est pas supérieure
+à deux points.
 
 Séance finale
 
-Art. 24 1 A la suite des examens a lieu une séance qui réunit les
-examinateurs sous la présidence du directeur.4)
-2
+Art. 24 1 A la suite des examens a lieu une séance qui réunit les examinateurs
+sous la présidence du directeur.4)
+2 Les résultats obtenus au certificat sont arrêtés dès qu'il est constaté au cours
 
-Les résultats obtenus au certificat sont arrêtés dès qu'il est constaté au
-cours de cette séance qu'ils ont été obtenus conformément aux prescriptions
-de la présente ordonnance. L'article 26 demeure réservé.
-
-Répétition
-
-Art. 25 1 Le candidat qui a échoué selon l'article 23 doit répéter
-l'enseignement de toute la dernière année du cycle d'études pour pouvoir se
-présenter à nouveau aux examens de certificat.
-2 Une seconde répétition de la dernière année est exclue.
-3 Le Département règle les cas des candidats qui, pour des raisons de force
-
-majeure, n'ont pas pu se présenter à tout ou partie des examens.
+de cette séance qu'ils ont été obtenus conformément aux prescriptions de la
+présente ordonnance. L'article 26 demeure réservé.
 
 9
 
 412.515
 
+Répétition
+
+Art. 25 1 Le candidat qui a échoué selon l'article 23 doit répéter l'enseignement
+de toute la dernière année du cycle d'études pour pouvoir se présenter à
+nouveau aux examens de certificat.
+2 Une seconde répétition de la dernière année est exclue.
+3 Le Département règle les cas des candidats qui, pour des raisons de force
+
+majeure, n'ont pas pu se présenter à tout ou partie des examens.
 SECTION 3bis : Maturité spécialisée6)
 
 Principe
@@ -590,23 +602,20 @@ Titres pour
 l'admission
 
 Art. 25c6) 1 Les porteurs d'un certificat de culture générale, quelle que soit
-l'option choisie, sont admissibles à la formation menant au certificat de
-maturité spécialisée.
-2
-
-Les porteurs d'un certificat de culture générale d'une option qui ne
-correspond pas au domaine visé du certificat de maturité spécialisée sont
-astreints à des compléments de formation dans les disciplines en relation
-avec le domaine professionnel visé.
-3
-
-Le Département peut fixer des conditions supplémentaires d'admission,
-voire réguler l'accès à la maturité spécialisée.
+l'option choisie, sont admissibles à la formation menant au certificat de maturité
+spécialisée.
 
 10
 
 412.515
+2 Les porteurs d'un certificat de culture générale d'une option qui ne correspond
 
+pas au domaine visé du certificat de maturité spécialisée sont astreints à des
+compléments de formation dans les disciplines en relation avec le domaine
+professionnel visé.
+3 Le Département peut fixer des conditions supplémentaires d'admission, voire
+
+réguler l'accès à la maturité spécialisée.
 Contenu de la
 formation
 
@@ -617,16 +626,16 @@ dans le domaine professionnel choisi;
 b) un travail de maturité spécialisée dans le domaine professionnel choisi,
 préparé de façon personnelle;
 c) le cas échéant, les compléments de formation exigés des porteurs d'un
-certificat de culture générale d'une option qui ne correspond pas au
-domaine visé.
+certificat de culture générale d'une option qui ne correspond pas au domaine
+visé.
 2
 
 Le Département en fixe les modalités, conformément aux règlements et
 directives de la Conférence des directeurs de l'instruction publique (CDIP).
 Stages pratiques
 
-Art. 25e6) 1 En principe, l'élève recherche lui-même la ou les éventuelles
-places de stage exigées dans le cadre des prestations complémentaires.
+Art. 25e6) 1 En principe, l'élève recherche lui-même la ou les éventuelles places
+de stage exigées dans le cadre des prestations complémentaires.
 2 Une convention régit les relations entre l'institution, l'école et l'élève.
 3 Les objectifs de la formation sont fixés par la convention et sont contrôlés
 
@@ -643,21 +652,19 @@ spécialisée;
 c) le cas échéant, avoir rempli les conditions fixées par le Département
 relatives aux compléments de formation exigés des porteurs d'un certificat
 de culture générale d'une option qui ne correspond pas au domaine visé.
-SECTION 4 : Voies de droit
-
-Voies de droit
-
-Art. 264)
-Les décisions du conseil des maîtres, du directeur, des
-examinateurs et des experts ainsi que du Département sont susceptibles
-d'opposition et de recours conformément aux dispositions du Code de
-procédure administrative3).
 
 11
 
 412.515
 
+SECTION 4 : Voies de droit
+Voies de droit
+
+Art. 264) Les décisions du conseil des maîtres, du directeur, des examinateurs
+et des experts ainsi que du Département sont susceptibles d'opposition et de
+recours conformément aux dispositions du Code de procédure administrative 3).
 SECTION 5 : Dispositions finales et transitoires
+
 Abrogation du
 droit en vigueur
 
@@ -686,6 +693,10 @@ Dispositions finales et transitoires de la modification du 5 juillet 2011
 d'études au début de l'année scolaire 2010-2011 et qui se présenteront aux
 examens à la session d'été 2013.
 
+12
+
+412.515
+
 1)
 2)
 3)
@@ -695,15 +706,22 @@ examens à la session d'été 2013.
 6)
 7)
 
+8)
+
 RSJU 412.11
 RSJU 412.354
 RSJU 175.1
-Nouvelle teneur selon le ch. I de l'ordonnance du 5 juillet 2011, en vigueur depuis le
-1er août 2011
+Nouvelle teneur selon le ch. I de l'ordonnance du 5 juillet 2011, en vigueur depuis le 1 er août
+2011
 Abrogé par le ch. I de l'ordonnance du 5 juillet 2011, en vigueur depuis le 1 er août 2011
 Introduit(e) par le ch. I de l'ordonnance du 5 juillet 2011, en vigueur depuis le 1 er août 2011
 Nouvelle dénomination selon l'art. 16, al. 1, ch. 4, du décret d'organisation du
 Gouvernement et de l'administration cantonale, en vigueur depuis le 1 er septembre 2006
 (RSJU 172.111)
+Introduit(e) par le ch. I de l’ordonnance du 9 juin 2020, en vigueur depuis le 30 avril 2020
 
-12
+13
+
+412.515
+
+14
