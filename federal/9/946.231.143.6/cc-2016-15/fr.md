@@ -4,8 +4,8 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/15"
 title: "Ordonnance du 11 novembre 2015 instituant des mesures à l'encontre de la République islamique d'Iran"
 lang: "fr"
-version: "2019-12-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20191203/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-15-20191203-fr-pdf-a.pdf"
+version: "2020-04-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20200430/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-15-20200430-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ la République islamique d’Iran
 
 946.231.143.6
 
-du 11 novembre 2015 (Etat le 3 décembre 2019)
+du 11 novembre 2015 (Etat le 30 avril 2020)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -88,7 +88,6 @@ Interdiction concernant les biens, technologies et logiciels servant à
 des systèmes vecteurs
 
 1 La vente, la livraison, l’exportation et le transit des biens, technologies et logiciels
-
 servant à des systèmes vecteurs, à destination de personnes ou d’entités iraniennes
 ou destinés à un usage en Iran sont interdits. Les biens, technologies et logiciels
 visés sont énumérés à l’annexe 1.
@@ -142,10 +141,10 @@ incompatibles avec le Plan d’action global commun du 14 juillet 20152 portant 
 dossier nucléaire iranien et visant à lever les sanctions internationales frappant
 l’Iran.
 3 Le Secrétariat d’État à l’économie (SECO) accorde l’autorisation pour les biens
-
 visés à l’al. 2 et à l’annexe 2 partie 1, et pour les services connexes dans le cadre de
 la procédure prévue à l’art. 16 de l’ordonnance du 3 juin 20163 sur le contrôle des
 biens (OCB)4 si:
+
 a.
 
 les exigences des directives du 13 novembre 2013, respectivement de juin
@@ -169,7 +168,6 @@ l’uranium, du retraitement de combustible nucléaire et de l’eau lourde ou �
 activités dans le secteur nucléaire qui sont incompatibles avec le Plan d’action
 global commun.7
 3ter Ne sont pas soumis au régime de l’autorisation prévu à l’al. 1, let. b, les services
-
 connexes aux biens pour lesquels le SECO a accordé une autorisation en vertu de
 l’al. 3bis.8
 4 Pour autant que la résolution 2231 (2015) du Conseil de sécurité des Nations Unies
@@ -221,7 +219,6 @@ Interdictions concernant les biens d’équipement et les biens utilisés à
 des fins de répression interne
 
 1 La vente, la livraison, l’exportation et le transit de biens d’équipement de toute
-
 sorte, y compris d’armes et de munitions, de véhicules et d’équipements militaires,
 de matériels paramilitaires, de même que de leurs accessoires et pièces de rechange,
 à des personnes ou des entités iraniennes ou à des fins d’utilisation en Iran sont
@@ -236,11 +233,8 @@ tage et la formation technique, l’octroi de moyens financiers, ainsi que les i
 au développement, à la fabrication et à l’utilisation des biens d’équipement et des
 biens visés à l’annexe 3 sont interdits.
 4 L’acquisition, l’importation, le transit, le transport et le courtage, à partir de l’Iran,
-
 de biens d’équipement et de biens visés à l’annexe 3 sont interdits.
-5 Les interdictions prévues aux al. 1 à 4 ne sont pas applicables aux véhicules blin-
-
-dés destinés à la protection du personnel diplomatique et consulaire de la Suisse en
+5 Les interdictions prévues aux al. 1 à 4 ne sont pas applicables aux véhicules blindés destinés à la protection du personnel diplomatique et consulaire de la Suisse en
 Iran, ni à l’exportation temporaire de vêtements de protection, y compris les gilets et
 les casques pare-balles, destinés à l’utilisation privée par le personnel des Nations
 Unies, de l’Union européenne ou de la Confédération, les représentants des médias
@@ -281,13 +275,10 @@ Mesures à l’encontre de la République islamique d’Iran. O
 
 financement en rapport avec la vente, la fourniture, l’exportation, le transit, la mise à
 disposition, la fabrication, l’entretien ou l’utilisation des biens visés à l’al. 1.
-3 Il est interdit de fournir des services de surveillance ou d’interception des commu-
-
-nications téléphoniques ou Internet au gouvernement iranien, à des organismes,
+3 Il est interdit de fournir des services de surveillance ou d’interception des communications téléphoniques ou Internet au gouvernement iranien, à des organismes,
 entreprises et agences publics d’Iran, ou à des personnes ou entités agissant pour
 leur compte ou selon leurs instructions.
 4 Le SECO autorise des dérogations aux interdictions visées aux al. 1 et 2 dans le
-
 cadre de la procédure prévue à l’art. 2710 OCB11, dans la mesure où il est garanti que
 les biens et services concernés ne serviront pas à la surveillance ou à l’interception
 de communications téléphoniques ou Internet.
@@ -317,10 +308,8 @@ développe ou fabrique les biens, technologies ou logiciels suivants:
 3. biens, technologies ou logiciels visés à l’annexe 2, ch. 2.
 
 2 L’entreprise visée à l’al. 1 doit demander une autorisation pour recevoir un prêt ou
-
 un crédit d’une personne ou d’une entité iranienne.
 3 Le SECO accorde l’autorisation pour autant que les activités soient compatibles
-
 avec le Plan d’action global commun14.
 
 10
@@ -375,8 +364,8 @@ de fournir aux personnes physiques, entreprises et entités visées à l’al. 1
 services spécialisés de paiement utilisés pour échanger des données financières.
 
 3 Le SECO peut, exceptionnellement, autoriser des versements prélevés sur des
-
 comptes bloqués, des transferts de biens en capital gelés et le déblocage de ressources économiques gelées, afin:
+
 a.
 
 d’éviter des cas de rigueur;
@@ -450,10 +439,8 @@ indirectement par elle, si le prestataire de services sait ou présume que l’a
 fret transporte des biens dont la livraison, la vente, l’exportation ou le transfert sont
 interdits au titre de la présente ordonnance.
 2 L’interdiction visée à l’al. 1 s’applique jusqu’à ce que la cargaison ait été inspectée
-
 et, au besoin, saisie ou détruite.
 3 L’interdiction visée à l’al. 1 ne s’applique pas si la livraison des prestations est
-
 nécessaire à des fins humanitaires ou de sécurité.
 4 Les
 
@@ -2290,6 +2277,6 @@ Personnes physiques visées par les sanctions financières
 42
 
 Cette annexe n’est pas publiée au RO (RO 2016 1477, 2017 2697, 2018 1657,
-2019 1341). Le texte de l’annexe peut être commandé au SECO, secteur Sanctions,
-Holzikofenweg 36, 3003 Berne ou consulté sur www.seco.admin.ch > Economie extérieure et Coopération économique > Relations économiques > Contrôles à l’exportation et
-sanctions > Sanctions/Embargos > Sanctions de la Suisse.
+2019 1341, 2020 1411). Le texte de l’annexe peut être commandé au SECO, secteur
+Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur www.seco.admin.ch > Economie extérieure et Coopération économique > Relations économiques > Contrôles à
+l’exportation et sanctions > Sanctions/Embargos > Sanctions de la Suisse.

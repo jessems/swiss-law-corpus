@@ -4,8 +4,8 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/15"
 title: "Verordnung vom 11. November 2015 über Massnahmen gegenüber der Islamischen Republik Iran"
 lang: "de"
-version: "2019-12-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20191203/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-15-20191203-de-pdf-a.pdf"
+version: "2020-04-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20200430/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-15-20200430-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Islamischen Republik Iran
 
 946.231.143.6
 
-vom 11. November 2015 (Stand am 3. Dezember 2019)
+vom 11. November 2015 (Stand am 30. April 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -131,9 +131,9 @@ Iran im Bereich der Anreicherung von Uran, der Wiederaufarbeitung von Kernbrenns
 Gemeinsamen umfassenden Aktionsplan vom 14. Juli 20152 zur iranischen Atomfrage und zur Aufhebung der internationalen Sanktionen gegenüber dem Iran (Joint
 Comprehensive Plan of Action, JCPOA) vereinbar sind.
 3 Das Staatssekretariat für Wirtschaft (SECO) erteilt die Bewilligung für Güter nach
-
 Absatz 2 sowie nach Anhang 2 Teil 1 und damit zusammenhängende Dienstleistungen im Verfahren nach Artikel 16 der Güterkontrollverordnung vom 3. Juni 20163
 (GKV)4, wenn:
+
 a.
 
 die Anforderungen der Richtlinien vom 13. November 2013 beziehungsweise vom Juni 2013 der Gruppe der Nuklearlieferländer (NSG)5 erfüllt sind;
@@ -210,7 +210,6 @@ jeder Art, einschliesslich Waffen und Munition, Militärfahrzeugen und -ausrüst
 paramilitärischer Ausrüstung, sowie von Zubehör und Ersatzteilen dafür an iranische
 Personen oder Organisationen oder zur Verwendung im Iran sind verboten.
 2 Der Verkauf, die Lieferung, die Ausfuhr und die Durchfuhr von Gütern, die zur
-
 internen Repression verwendet werden können und die zur Verwendung im Iran
 bestimmt sind, sind verboten. Die betreffenden Güter sind in Anhang 3 aufgeführt.
 3 Dienstleistungen jeder Art, einschliesslich Finanzdienstleistungen, Vermittlungs-
@@ -406,7 +405,6 @@ Meldepflicht für gesperrte Vermögenswerte
 lichen Ressourcen wissen, von denen anzunehmen ist, dass sie unter die Sperrung
 nach Artikel 7 Absatz 1 fallen, müssen dies dem SECO unverzüglich melden.
 2 Die Meldungen müssen die Namen der Begünstigten sowie Gegenstand und Wert
-
 der Gelder und wirtschaftlichen Ressourcen enthalten.
 
 5. Abschnitt: Weitere Beschränkungen
@@ -443,7 +441,6 @@ Anhängen 5 und 6 aufgeführten natürlichen Personen verboten.
 Staatssekretariat für Migration (SEM) kann in Übereinstimmung mit den
 Beschlüssen des zuständigen Komitees des UNO-Sicherheitsrats Ausnahmen für
 natürliche Personen nach Anhang 5 gewähren.
-
 3 Es kann für natürliche Personen nach Anhang 6 Ausnahmen gewähren:
 
 a.
@@ -1387,7 +1384,8 @@ hierfür.
 
 2B001e1
 
-II.A2.022 Vibrationsprüfgeräte besonders konstruiert für Rotoren 2B116
+2B116
+II.A2.022 Vibrationsprüfgeräte besonders konstruiert für Rotoren
 oder rotierende Ausrüstungen und Maschinen, geeignet
 zum Messen von Frequenzen zwischen 600 und 2000 Hz.
 II.A2.023 Flüssigringvakuumpumpen, und besonders konstruierte
@@ -2176,4 +2174,7 @@ die Finanzsanktionen richten
 42
 
 Dieser Anhang wird in der AS nicht veröffentlicht (AS 2016 1477 2697, 2018 1657,
-2019 1341). Er kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos eingesehen werden.
+2019 1341, 2020 1411). Er kann beim SECO, Ressort Sanktionen, Holzikofenweg 36,
+3003 Bern bestellt oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche
+Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos eingesehen
+werden.
