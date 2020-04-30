@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/145"
 title: "Legge federale del 30 settembre 2016 sulle misure coercitive a scopo assistenziale e i collocamenti extrafamiliari prima del 1981 (LMCCE)"
 short: "LMCCE"
 lang: "it"
-version: "2017-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/145/20170401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-145-20170401-it-pdf-a.pdf"
+version: "2020-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/145/20200501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-145-20200501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e i collocamenti extrafamiliari prima del 1981
 211.223.13
 
 (LMCCE)
-del 30 settembre 2016 (Stato 1° aprile 2017)
+del 30 settembre 2016 (Stato 1° maggio 2020)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 122 capoverso 1, 124 e 173 capoverso 2 della Costituzione federale1;
@@ -155,13 +155,10 @@ b.
 in termini di diritto in materia di esecuzione e fallimento è parificato alle indennità a titolo di riparazione morale ai sensi dell’articolo 92 capoverso 1
 numero 9 della legge federale dell’11 aprile 18895 sull’esecuzione e sul fallimento;
 
-c.
-
-non comporta una riduzione né delle prestazioni dell’aiuto sociale né delle
-prestazioni ai sensi della legge federale del 6 ottobre 20066 sulle prestazioni
+c.6 non comporta una riduzione né delle prestazioni dell’aiuto sociale né delle
+prestazioni ai sensi della legge federale del 6 ottobre 20067 sulle prestazioni
 complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità
-(LPC); è fatto salvo l’articolo 11 capoverso 1 lettere b e c LPC.
-
+(LPC).
 Art. 5
 
 Domande
@@ -173,8 +170,8 @@ all’autorità competente entro 12 mesi dall’entrata in vigore della presente
 domande presentate dopo la scadenza di tale termine non sono prese in considerazione.
 
 2 Il richiedente deve rendere verosimile di essere una vittima ai sensi della presente
-
 legge. A tal fine allega alla domanda gli atti e altri documenti che possono dimostrare la sua qualità di vittima.
+
 Art. 6
 
 Esame delle domande e decisione
@@ -185,9 +182,10 @@ contributo di solidarietà.
 2 Se necessario all’adempimento dei suoi compiti, può trattare dati personali degni di
 
 particolare protezione ai sensi dell’articolo 3 lettera c della legge federale del
-19 giugno 19927 sulla protezione dei dati.
+19 giugno 19928 sulla protezione dei dati.
 3 Prima di decidere sente la commissione consultiva (art. 18 cpv. 2).
 4 Conclude il trattamento delle domande al più tardi entro quattro anni dall’entrata in
+
 vigore della presente legge.
 
 3
@@ -195,10 +193,12 @@ vigore della presente legge.
 5
 6
 7
+8
 
 RS 642.11
 RS 642.14
 RS 281.1
+Nuovo testo giusta il n. I della LF del 20 dic. 2019 (Concessione di prestazioni complementari alle vittime), in vigore dal 1° mag. 2020 (RU 2020 1267; FF 2019 6731 6827).
 RS 831.30
 RS 235.1
 
@@ -228,9 +228,8 @@ Rimedi giuridici
 1 Contro la reiezione della domanda può essere fatta opposizione entro 30 giorni
 
 presso l’autorità competente.
-2 Per il resto si applicano le disposizioni generali sull’amministrazione della giusti-
+2 Per il resto si applicano le disposizioni generali sull’amministrazione della giustizia federale.
 
-zia federale.
 Art. 9
 
 Finanziamento e limite di spesa
@@ -259,7 +258,7 @@ sono iscritte a titolo di ricavi nel consuntivo della Confederazione;
 b.
 
 sono vincolate ai sensi dell’articolo 53 della legge federale del 7 ottobre
-20058 sulle finanze della Confederazione.
+20059 sulle finanze della Confederazione.
 
 Sezione 3: Archiviazione e consultazione degli atti
 Art. 10
@@ -274,7 +273,7 @@ extrafamiliari anteriori al 1981. Il Consiglio federale disciplina i dettagli de
 
 degli atti per pronunciare decisioni a discapito delle persone oggetto di misure.
 
-8
+9
 
 4
 
@@ -305,9 +304,8 @@ atti che le riguardano. Dopo il loro decesso questo diritto è trasmesso ai cong
 2 Se necessario per scopi scientifici, hanno diritto di accedere agli atti anche altre
 
 persone.
-3 Durante il termine di protezione l’accesso agli atti è concesso soltanto se è adem-
+3 Durante il termine di protezione l’accesso agli atti è concesso soltanto se è adempiuta una delle seguenti condizioni:
 
-piuta una delle seguenti condizioni:
 a.
 
 la persona oggetto di misure chiede di accedere ai propri dati personali;
@@ -359,7 +357,6 @@ decesso di queste ultime, ai loro congiunti.
 Disposizioni di complemento e d’applicazione del CC
 
 2 Se dagli atti risultano indizi secondo cui durante le misure coercitive a scopo
-
 assistenziale o i collocamenti extrafamiliari esistevano depositi a risparmio presso
 una banca, quest’ultima o l’avente causa procede gratuitamente agli accertamenti
 necessari su richiesta della persona oggetto di misure e, dopo il decesso di quest’ultima, dei suoi congiunti.
@@ -368,8 +365,9 @@ Sezione 4:
 Consulenza e sostegno da parte dei servizi di contatto cantonali
 Art. 14
 1 I Cantoni gestiscono servizi di contatto per le persone oggetto di misure. Detti
+
 servizi offrono consulenza alle persone oggetto di misure e ai loro congiunti e prestano un aiuto immediato nonché un aiuto a più lungo termine ai sensi dell’articolo 2
-lettere a e b della legge federale del 23 marzo 20079 concernente l’aiuto alle vittime
+lettere a e b della legge federale del 23 marzo 200710 concernente l’aiuto alle vittime
 di reati (LAV) alle persone che l’autorità competente riconosce come vittime.
 2 I servizi di contatto sostengono le persone oggetto di misure nel preparare e pre-
 
@@ -389,18 +387,14 @@ Studi scientifici
 1 Il Consiglio federale provvede affinché le misure coercitive a scopo assistenziale e
 
 i collocamenti extrafamiliari anteriori al 1981 siano oggetto di esaurienti studi scientifici.
-2 Una commissione indipendente conduce studi scientifici in merito agli internamen-
-
-ti disposti sulla base di una decisione amministrativa; tiene conto anche di altre misure coercitive a scopo assistenziale e dei collocamenti extrafamiliari.
+2 Una commissione indipendente conduce studi scientifici in merito agli internamenti disposti sulla base di una decisione amministrativa; tiene conto anche di altre misure coercitive a scopo assistenziale e dei collocamenti extrafamiliari.
 3 I risultati degli studi scientifici sono pubblicati. I dati personali sono anonimizzati.
-4 L’autorità competente provvede, in collaborazione con la commissione indipen-
-
-dente e gli altri organismi responsabili degli studi scientifici, alla diffusione e all’utilizzo dei risultati di tali studi.
+4 L’autorità competente provvede, in collaborazione con la commissione indipendente e gli altri organismi responsabili degli studi scientifici, alla diffusione e all’utilizzo dei risultati di tali studi.
 5 L’autorità competente può promuovere in particolare:
 
 a.
 
-9
+10
 
 6
 
@@ -447,9 +441,8 @@ Art. 18
 Autorità competente e commissione consultiva
 
 1 Il Consiglio federale designa l’autorità competente ai sensi della presente legge.
-2 Istituisce la commissione consultiva (art. 6 cpv. 3). In quest’ultima sono rappresen-
+2 Istituisce la commissione consultiva (art. 6 cpv. 3). In quest’ultima sono rappresentate anche le vittime e le altre persone oggetto di misure.
 
-tate anche le vittime e le altre persone oggetto di misure.
 Art. 19
 
 Disposizioni di esecuzione
@@ -488,10 +481,25 @@ Art. 21
 
 Abrogazione e modifica di altri atti normativi
 
-1 La legge federale del 21 marzo 201410 concernente la riabilitazione delle persone
+1 La legge federale del 21 marzo 201411 concernente la riabilitazione delle persone
 
 internate sulla base di una decisione amministrativa è abrogata.
-2 ...11
+2 ...12
+
+Art. 21a13
+
+Disposizioni transitorie della modifica del 20 dicembre 2019
+
+1 L’articolo 4 capoverso 6 lettera c nel tenore della modifica del 20 dicembre 2019 si
+
+applica anche ai contributi di solidarietà versati prima dell’entrata in vigore di tale
+modifica.
+2 In deroga all’articolo 53 capoverso 2 della legge federale del 6 ottobre 200014 sulla
+parte generale del diritto delle assicurazioni sociali (LPGA), le decisioni sulle prestazioni complementari annue in cui un contributo di solidarietà è stato preso in
+considerazione nel computo del reddito secondo l’articolo 11 LPC15 sono riconsiderate, su richiesta dell’assicurato, se la presente modifica comporta un aumento della
+prestazione complementare annua.
+3 In deroga all’articolo 24 LPGA, il diritto al versamento retroattivo di prestazioni
+complementari derivante dalla presente modifica non si estingue.
 
 Art. 22
 
@@ -502,27 +510,49 @@ Referendum ed entrata in vigore
 
 zione a favore dei bambini che hanno subito collocamenti coatti e delle vittime di
 misure coercitive a scopo assistenziale (Iniziativa per la riparazione)» sarà stata
-ritirata12 o respinta in votazione popolare.
+ritirata16 o respinta in votazione popolare.
 3 Qualora entro dieci giorni dalla scadenza del termine di referendum risulti che
-
 questo è decorso infruttuosamente, la presente legge entra in vigore il primo giorno
 del terzo mese successivo alla scadenza del termine di referendum.
+
+11
+12
+13
+14
+15
+16
+
+8
+
+[RU 2014 2293]
+La mod. può essere consultata alla RU 2017 753.
+Introdotto dal n. I della LF del 20 dic. 2019 (Concessione di prestazioni complementari
+alle vittime), in vigore dal 1° mag. 2020 (RU 2020 1267; FF 2019 6731 6827).
+RS 830.1
+RS 831.30
+FF 2016 7140, 2017 677
+
+Misure coercitive a scopo assistenziale e collocamenti
+extrafamiliari prima del 1981. LF
+
+211.223.13
+
 4 Qualora risulti soltanto più tardi che il termine di referendum è decorso infruttuo-
 
 samente, il Consiglio federale determina l’entrata in vigore della presente legge.
 5 In caso di referendum e di accettazione in votazione popolare, la presente legge
 
 entra in vigore il giorno successivo all’omologazione dei risultati della votazione.
-Data dell’entrata in vigore: 1° aprile 201713
+Data dell’entrata in vigore: 1° aprile 201717
+
+17
+
+Vedi art. 22 cpv. 3.
+
+9
+
+211.223.13
 
 10
-11
-12
-13
 
-8
-
-[RU 2014 2293]
-La mod. può essere consultata alla RU 2017 753.
-FF 2016 7140, 2017 677
-Vedi art. 22 cpv. 3.
+Disposizioni di complemento e d’applicazione del CC
