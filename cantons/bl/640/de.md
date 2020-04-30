@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "640"
 title: "Bildungsgesetz"
 lang: "de"
-version: "2020-02-01"
-source: "https://www.lexfind.ch/tolv/182757/de"
+version: "2020-05-01"
+source: "https://www.lexfind.ch/tolv/187937/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2094"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 640
 
 Bildungsgesetz
-Vom 6. Juni 2002 (Stand 1. Februar 2020)
+Vom 6. Juni 2002 (Stand 1. Mai 2020)
 Der Landrat des Kantons Basel-Landschaft beschliesst: 1)
 
 1 Grundlegende Bestimmungen
@@ -270,11 +270,9 @@ Für die Sekundarstufe I sind sie nach Jahreszielen und Anforderungsniveaus
 differenziert und abgestimmt auf die Inhalte und Anforderungen der beruflichen
 Grundbildung mit oder ohne Berufsmaturität, der Fachmittelschule und des
 Gymnasiums.
-§ 8
-Ausserkantonaler Schulbesuch
-1
-Der Besuch ausserkantonaler staatlicher oder staatlich anerkannter Schulen
-steht grundsätzlich frei.
+3
+Der Lehrplan für die Sprachenfächer weist eine ausgewogene Förderung der
+4 Fertigkeiten Lesen, Schreiben, Hören und Sprechen sowie einen schrittweisen Aufbau von Grammatik, Grundwortschatz und Orthografie auf. *
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -284,8 +282,16 @@ GS 34.0637
 
 640
 
+§ 7c *
+Lehrmittel Volksschule
+1
+Obligatorische Lehrmittel sind unterrichtsleitende Lehrmittel. Gleichzeitig können andere empfohlene fakultative Lehrmittel im Unterricht eingesetzt werden.
+§ 8
+Ausserkantonaler Schulbesuch
+1
+Der Besuch ausserkantonaler staatlicher oder staatlich anerkannter Schulen
+steht grundsätzlich frei.
 2
-
 Ist eine finanzielle Leistung der Trägerschaft, ausgenommen Leistungen gemäss § 100 Abs. 2, damit verbunden, muss der ausserkantonale Schulbesuch
 durch die Bildungs-, Kultur- und Sportdirektion bewilligt werden.
 § 9
@@ -316,7 +322,8 @@ Kostenbeiträge
 Für folgende Bildungs-, Beratungs- und Betreuungsangebote und Unterrichtsmittel können die Einwohnergemeinden und der Kanton Kostenbeiträge erheben:
 a.
 die Veranstaltungen der Schulen ausserhalb des Unterrichts;
-abis. * den Besuch besonderer Programme ausserhalb des Unterrichts im Rahmen von Disziplinarmassnahmen;
+bis *
+a . den Besuch besonderer Programme ausserhalb des Unterrichts im Rahmen von Disziplinarmassnahmen;
 b.
 den Unterricht und die Miete von Instrumenten an der Musikschule;
 c.
@@ -325,10 +332,6 @@ d.
 die Lehrmittel ab der Sekundarstufe II;
 e.
 die Ausbildungen und Kursangebote in der Erwachsenenbildung.
-2
-Die Kostenbeiträge für den Unterricht an den Musikschulen dürfen 1/3 der effektiven Kosten nicht überschreiten und sind so auszugestalten, dass der Musikunterricht für alle Schülerinnen und Schüler zugänglich ist.
-3
-Die Verordnung legt die in der Zuständigkeit des Kantons stehenden Kostenbeiträge fest.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -338,6 +341,11 @@ GS 34.0637
 
 640
 
+2
+
+Die Kostenbeiträge für den Unterricht an den Musikschulen dürfen 1/3 der effektiven Kosten nicht überschreiten und sind so auszugestalten, dass der Musikunterricht für alle Schülerinnen und Schüler zugänglich ist.
+3
+Die Verordnung legt die in der Zuständigkeit des Kantons stehenden Kostenbeiträge fest.
 § 11
 Klassengrössen
 1
@@ -384,16 +392,16 @@ In der Sekundarschule umfasst der vormittägliche Unterricht von Montag bis
 Freitag mindestens 4 Lektionen. Der Unterricht am Nachmittag darf 4 Lektionen nicht übersteigen.
 3
 ... *
-4
-Das Nähere regelt die Verordnung.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0637
 
-8
-
 640
+
+8
+4
+
+Das Nähere regelt die Verordnung.
 
 1.2 Trägerschaft der öffentlichen Schulen
 § 13
@@ -445,8 +453,6 @@ Sie regeln die Anstellungsbedingungen der nicht unterrichtenden Mitarbeiterinnen
 g.
 Sie bieten bei Bedarf eine Verpflegungsmöglichkeit über die Mittagszeit
 an. Sie haben diesbezüglich alle 3 Jahre eine Bedarfsabklärung durchzuführen. Das Nähere regelt die Verordnung.
-h.
-Sie stellen ihren Schülerinnen und Schülern Bibliotheken oder Mediotheken zur Verfügung.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0637
@@ -454,6 +460,10 @@ GS 34.0637
 9
 
 640
+
+h.
+
+Sie stellen ihren Schülerinnen und Schülern Bibliotheken oder Mediotheken zur Verfügung.
 
 § 16
 Zusammenlegung und Übertragung von Aufgaben
@@ -495,7 +505,6 @@ Anforderungen erfüllt sind.
 3
 Die Privatschulen und die private Schulung zu Hause unterstehen während
 der obligatorischen Schulzeit der Aufsicht der Bildungs-, Kultur- und Sportdirektion.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0637
@@ -1466,8 +1475,8 @@ ihrer beruflichen Fähigkeiten;
 c.
 werden von der Schulleitung und dem Schulrat in ihrer Arbeit unterstützt
 und auf ihr Verlangen angehört;
-d.
-erhalten über sie persönlich betreffende Vorkommnisse von der Schulleitung direkt Mitteilung.
+d. * erhalten über sie persönlich betreffende Vorkommnisse von der Schulleitung direkt Mitteilung;
+e. * bestimmen unter Einhaltung der finanziellen Vorgaben selbst, welche unterrichtsleitenden bzw. empfohlenen fakultativen Lehrmittel aus der kantonalen Lehrmittelliste sie im Unterricht einsetzen.
 2
 Das Nähere regelt die Verordnung.
 § 71
@@ -1491,7 +1500,6 @@ Fortbildung während der Schulferien verpflichten.
 Die Bildungs-, Kultur- und Sportdirektion kann Fortbildungsprogramme obligatorisch erklären.
 4
 Das Nähere regelt die Verordnung.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0637
@@ -4178,6 +4186,56 @@ Inhalt geändert
 
 GS 2019.015
 
+27.06.2019
+
+01.05.2020
+
+§ 7b Abs. 3
+
+eingefügt
+
+GS 2020.035
+
+27.06.2019
+
+01.05.2020
+
+§ 7c
+
+eingefügt
+
+GS 2020.035
+
+27.06.2019
+
+01.05.2020
+
+§ 70 Abs. 1, lit. d.
+
+geändert
+
+GS 2020.035
+
+27.06.2019
+
+01.05.2020
+
+§ 70 Abs. 1, lit. e.
+
+eingefügt
+
+GS 2020.035
+
+27.06.2019
+
+01.05.2020
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2020.035
+
 31.10.2019
 
 01.02.2020
@@ -4457,6 +4515,26 @@ eingefügt
 
 GS 2018.054
 
+§ 7b Abs. 3
+
+27.06.2019
+
+01.05.2020
+
+eingefügt
+
+GS 2020.035
+
+§ 7c
+
+27.06.2019
+
+01.05.2020
+
+eingefügt
+
+GS 2020.035
+
 § 9 Abs. 2, lit. c.
 
 19.04.2018
@@ -4587,6 +4665,23 @@ eingefügt
 
 GS 2018.053
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0637
+
+640
+
+52
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 16 Abs. 3
 
 19.04.2018
@@ -4606,23 +4701,6 @@ GS 2018.053
 eingefügt
 
 GS 2014.069
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0637
-
-640
-
-52
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 18
 
@@ -5014,6 +5092,23 @@ geändert
 
 GS 37.52
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0637
+
+640
+
+53
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 41 Abs. 3
 
 17.06.2010
@@ -5033,23 +5128,6 @@ GS 2014.068
 geändert
 
 GS 2014.069
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0637
-
-640
-
-53
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 44 Abs. 1, lit. f.
 
@@ -5341,6 +5419,26 @@ geändert
 
 GS 2018.055
 
+§ 70 Abs. 1, lit. d.
+
+27.06.2019
+
+01.05.2020
+
+geändert
+
+GS 2020.035
+
+§ 70 Abs. 1, lit. e.
+
+27.06.2019
+
+01.05.2020
+
+eingefügt
+
+GS 2020.035
+
 § 74 Abs. 2, lit. e.
 
 05.11.2015
@@ -5421,6 +5519,23 @@ totalrevidiert
 
 GS 36.848
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0637
+
+640
+
+54
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 89 Abs. 1, lit. d.
 
 28.01.2010
@@ -5460,23 +5575,6 @@ GS 36.555
 aufgehoben
 
 GS 37.759
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0637
-
-640
-
-54
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 97 Abs. 2
 
@@ -5848,6 +5946,23 @@ aufgehoben
 
 GS 37.505
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0637
+
+640
+
+55
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 Titel 7.3.6
 
 14.12.2005
@@ -5887,23 +6002,6 @@ GS 37.505
 aufgehoben
 
 GS 37.505
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0637
-
-640
-
-55
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 Titel 7.3.7
 
@@ -6047,6 +6145,16 @@ GS 2019.015
 
 Anhang 1
 
+27.06.2019
+
+01.05.2020
+
+Inhalt geändert
+
+GS 2020.035
+
+Anhang 1
+
 31.10.2019
 
 01.02.2020
@@ -6096,7 +6204,10 @@ In Kraft seit Bemerkungen
 
 27.06.2019
 
-$
+2020.035
+
+01.05.2020 LRV 2019-166, Umsetzung „Stopp
+dem Verheizen“
 
 21.03.2019
 
@@ -6153,11 +6264,6 @@ BWB/CMBB in Regelbetrieb
 2016.049
 
 01.08.2016 LRV 2016-064
-
-$
-
-LRV 2019-166, Umsetzung „Stopp
-dem Verheizen“
 
 24.09.2015
 
