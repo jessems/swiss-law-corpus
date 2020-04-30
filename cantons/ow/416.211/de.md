@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "416.211"
 title: "Ausführungsbestimmungen über die Brückenangebote"
 lang: "de"
-version: "2018-08-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/416.211/versions/1284/show_as_json"
+version: "2020-05-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/416.211/versions/1421/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12903"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über die Brückenangebote
 
-vom 22.08.2006 (Stand 01.08.2018)
+vom 22.08.2006 (Stand 01.05.2020)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -49,7 +49,7 @@ beschliesst:
 
 ###### Art. 4 Steuerung
 
-<sup>1</sup> Der Regierungsrat legt auf Antrag des Bildungs- und Kulturdepartements jährlich auf Grund der Lehrstellensituation und entsprechend der Nachfrage die Anzahl der Klassen in den einzelnen Angeboten fest.
+<sup>1</sup> Das Bildungs- und Kulturdepartement legt aufgrund der Lehrstellensituation und entsprechend der Nachfrage jährlich die Anzahl der Klassen in den einzelnen Angeboten fest. \*
 
 <sup>2</sup> Der Kanton kann Angebote Dritter durch Beiträge unterstützen.
 
@@ -213,7 +213,8 @@ Ursprüngliche Fundstelle: OGS 2006, 63
 
 Geändert durch:
 
-Nachtrag vom 1. Mai 2018, in Kraft seit 1. August 2018 (OGS 2018, 11)
+- Nachtrag vom 1. Mai 2018, in Kraft seit 1. August 2018 (OGS 2018, 11),
+- Nachtrag vom 30. März 2020, in Kraft seit 1. Mai 2020 (OGS 2020, 10)
 
 OGS 2006, 63
 
@@ -223,12 +224,14 @@ OGS 2006, 63
 |---|---|---|---|---|
 | 22.08.2006 | 01.08.2006 | Erlass | Erstfassung | OGS 2006, 63 |
 | 01.05.2018 | 01.08.2018 | Art. 12 Abs. 1, d. | geändert | OGS 2018, 11 |
+| 30.03.2020 | 01.05.2020 | Art. 4 Abs. 1 | geändert | OGS 2020, 10 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 22.08.2006 | 01.08.2006 | Erstfassung | OGS 2006, 63 |
+| Art. 4 Abs. 1 | 30.03.2020 | 01.05.2020 | geändert | OGS 2020, 10 |
 | Art. 12 Abs. 1, d. | 01.05.2018 | 01.08.2018 | geändert | OGS 2018, 11 |
 
 [^1]: SR 412.10
