@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "943.11.1"
 title: "RÈGLEMENT d'application de la loi du 6 décembre 1988 sur les procédés de réclame"
 lang: "fr"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/183978/fr"
+version: "2020-05-01"
+source: "https://www.lexfind.ch/tolv/241725/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21201"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.07.2007 (Actuelle)
-Document généré le : 22.02.2020
+Entrée en vigueur dès le 01.05.2020 jusqu'au 14.07.2024 (Actuelle)
+Document généré le : 08.07.2024
 
 RÈGLEMENT
 943.11.1
@@ -21,11 +21,9 @@ du 31 janvier 1990
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 vu la loi du 6 décembre 1988 sur les procédés de réclame [A]
 vu le préavis du Département des travaux publics, de l'aménagement et des transports [B] .
-
 arrête
 [A] Loi du 06.12.1988 sur les procédés de réclame (BLV 943.11)
-
-[B] Actuellement Département des infrastructures et des ressources humaines
+[B] Voir l'organigramme de l'Etat de Vaud
 
 Chapitre I
 
@@ -384,7 +382,6 @@ de la loi du 4 décembre 1985 sur l'aménagement du territoire et les constructi
 l'ordonnance fédérale sur la signalisation routière [D] .
 
 [C] Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
-
 [D] Ordonnance du 05.09.1979 sur la signalisation routière (RS 741.21)
 
 Art. 26
@@ -427,17 +424,16 @@ voyer.
 
 préavis, au département en charge des monuments, sites et archéologie, s'il s'agit d'un site
 archéologique ou protégé à titre de patrimoine bâti, au département en charge de la conservation de la
-nature [E] , s'il s'agit d'un site protégé au titre d'élément naturel ou paysager.
+nature[B] , s'il s'agit d'un site protégé au titre d'élément naturel ou paysager.
 4 Dans les cas prévus à l'article 4, lettre a) de la loi, la municipalité transmet la demande de dérogation,
 
-accompagnée de son préavis, au département en charge des eaux, sols et assainissement [E] .
+accompagnée de son préavis, au département en charge des eaux, sols et assainissement .
 
 5 Sur une bande de 10 mètres mesurée du bord extérieur de la bande d'arrêt d'urgence ou de la
 
 chaussée d'une autoroute ou semi-autoroute, la demande d'autorisation est adressée au département.
 [A] Loi du 06.12.1988 sur les procédés de réclame (BLV 943.11)
-
-[E] Actuellement Département du territoire et de l’environnement
+[B] Voir l'organigramme de l'Etat de Vaud
 
 Art. 29
 
@@ -521,10 +517,11 @@ Art. 34
 
 Commission consultative sur les procédés de réclame
 
-Composition
+Composition 3
 
-1 La Commission consultative sur les procédés de réclame (ci-après: la commission) est composée
+1 La Commission consultative sur les procédés de réclame (ci-après : la commission) est composée,
 
+sous réserve de l'alinéa 2,
 -
 
 d'un président, juriste,
@@ -539,23 +536,78 @@ d'un graphiste,
 
 -
 
-de deux fabricants de procédés de réclame,
+d'un représentant des sociétés d'affichage,
 
 -
 
-de deux délégués du département.
+d'un délégué du département.
 
-2 Deux suppléants sont choisis hors de l'Administration cantonale.
-3 Le département assure le secrétariat de la commission.
-4 Lorsque l'étude d'un cas particulier l'exige, la commission peut requérir l'avis de spécialistes, au
+2 Lorsque la commission est saisie d'une question portant sur un procédé de réclame ayant un
 
-besoin les faire participer à ses délibérations.
+caractère potentiellement sexiste, au sens de l'article 5b de la loi, elle est composée :
 
 1
+3
 
+-
+
+d'un président, juriste,
+
+-
+
+d'un représentant du Bureau cantonal de l'égalité entre les femmes et les hommes (BEFH),
 Modifié par le règlement du 22.01.1997 entré en vigueur le 22.01.1997
+Modifié par le règlement du 29.04.2020 entré en vigueur le 01.05.2020
 
 8
+
+-
+
+d'un éthicien ou d'un sociologue,
+
+-
+
+d'un représentant des sociétés d'affichage,
+
+-
+
+d'un délégué du département.
+
+3 ...
+4 ...
+
+Art. 34a
+
+Fonctionnement de la commission 3
+
+1 Le département assure le secrétariat de la commission.
+2 La commission se réunit dès qu'elle est saisie d'une requête émanant des entités mentionnées à
+
+l'article 24, alinéa 2 de la loi[A].
+
+3 Elle peut valablement statuer si quatre membres au moins se déterminent.
+4 Elle arrête son préavis à la majorité des voix. En cas d'égalité des voix, la voix du président est
+
+prépondérante.
+
+5 Pour le surplus, la commission fixe elle-même sa procédure dans un règlement soumis à l'approbation
+
+du département.
+
+[A] Loi du 06.12.1988 sur les procédés de réclame (BLV 943.11)
+
+Art. 34b
+
+Diffusion des préavis 3
+
+1 Les préavis de la commission sont transmis par courrier à l'entité qui a saisi la commission ainsi qu'à
+
+d'autres personnes ou entités, si la commission le juge opportun.
+
+2 Si le préavis porte sur un procédé à caractère potentiellement sexiste, il est en outre publié dans la
+
+Feuille des avis officiels. Il est également transmis par courrier à l'entité qui a saisi la commission ainsi
+qu'à d'autres personnes ou entités, si la commission le juge opportun.
 
 Chapitre VI
 Art. 35
@@ -571,6 +623,8 @@ en contradiction avec les dispositions légales.
 Art. 36
 1 Sont abrogés:
 
+3
+
 -
 
 l'arrêté du 30 décembre 1970 d'application de la loi du 22 septembre 1970 sur les procédés de
@@ -579,19 +633,22 @@ réclame
 -
 
 les arrêtés du 21 février 1975 et du 15 mai 1987 modifiant l'arrêté d'application précité.
+Modifié par le règlement du 29.04.2020 entré en vigueur le 01.05.2020
+
+9
 
 Art. 37
 
 Autorité chargée de l'exécution du règlement
 
-1 Le Département des travaux publics, de l'aménagement et des transports [F] est chargé de l'exécution
+1 Le Département des travaux publics, de l'aménagement et des transports est chargé de l'exécution du
 
-du présent règlement qui entre en vigueur le 1er avril 1990.
+présent règlement qui entre en vigueur le 1er avril 1990.
 
 Annexes
 1. pdf-943.11.1.annexe
 
-9
+10
 
 pdf-943.11.1.annexe
 
