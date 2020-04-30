@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "170.4"
 title: "Gesetz über die Information und den Datenschutz"
 lang: "de"
-version: "2015-01-01"
-source: "https://zh.odat.ch/cc/170.4-087.html"
+version: "2020-05-01"
+source: "https://zh.odat.ch/cc/170.4-108.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23437"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -341,7 +341,7 @@ Die oder der Beauftragte berichtet dem Wahlorgan periodisch über Umfang und Sch
 
 ###### § 39a[^12] Rechtsschutz
 
-<sup>1</sup> Gegen Anordnungen der oder des Beauftragten in personalrechtlichen oder administrativen Belangen kann bei der Verwaltungskommission der Geschäftsleitung des Kantonsrates Rekurs erhoben werden.
+<sup>1</sup> Gegen Anordnungen der oder des Beauftragten in personalrechtlichen oder administrativen Belangen kann bei der Verwaltungsdelegation[^13] der Geschäftsleitung des Kantonsrates Rekurs erhoben werden.
 
 <sup>2</sup> Die Schweigepflicht gemäss § 38 gilt auch für die Rechtsmittelinstanzen.
 
@@ -365,13 +365,13 @@ Informationsbestände mit besonderen Personendaten, die bei Inkrafttreten dieses
 
 <sup>1</sup> In den folgenden Gesetzen wird der Ausdruck «Datenschutzgesetz» oder «Gesetz über den Schutz der Personendaten» ersetzt durch den Ausdruck «Gesetz über die Information und den Datenschutz»:
 
-- a. Gesetz über die Auslagerung von Informatikdienstleistungen[^13]: § 3 Abs. 1 und 2,
-- b. Steuergesetz[^14]: § 122 Abs. 2.
+- a. Gesetz über die Auslagerung von Informatikdienstleistungen[^14]: § 3 Abs. 1 und 2,
+- b. Steuergesetz[^15]: § 122 Abs. 2.
 
 <sup>2</sup> In den folgenden Gesetzen wird der Ausdruck «besonders schützenswerte Personendaten» oder «besonders schützenswerte Daten» ersetzt durch den Ausdruck «besondere Personendaten»:
 
-- a. Gesetz über die Auslagerung von Informatikdienstleistungen[^13]: § 3 Abs. 1,
-- b. Finanzkontrollgesetz[^15]: § 25 Abs. 2.
+- a. Gesetz über die Auslagerung von Informatikdienstleistungen[^14]: § 3 Abs. 1,
+- b. Finanzkontrollgesetz[^16]: § 25 Abs. 2.
 
 ###### § 43 Aufhebung bisherigen Rechts
 
@@ -381,14 +381,14 @@ Mit Inkrafttreten dieses Gesetzes wird das Datenschutzgesetz vom 6. Juni 1993 au
 
 Die nachfolgenden Gesetze werden wie folgt geändert:
 
-- a. Gesetz über das Gemeindewesen (Gemeindegesetz) vom 6. Juni 1926[^16]: . . .[^17]
-- b. Gesetz über die Organisation und die Geschäftsordnung des Kantonsrates (Kantonsratsgesetz) vom 5. April 1981[^18]: . . .[^17]
-- c. Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungs-rechtspflegegesetz) vom 24. Mai 1959[^11]: . . .[^17]
-- d. Gesetz über das Arbeitsverhältnis des Staatspersonals (Personal-gesetz) vom 27. September 1998[^19]: . . .[^17]
-- e. Gesetz über die Versicherungskasse für das Staatspersonal vom 6. Juni 1993[^20]: . . .[^17]
-- f. Archivgesetz vom 24. September 1995[^21]: . . .[^17]
-- g. Gesetz über den öffentlichen Personenverkehr vom 6. März 1988[^22]: . . .[^17]
-- h. Gesetz über Controlling und Rechnungslegung (CRG) vom 9. Januar 2006[^10]: . . .[^17]
+- a. Gesetz über das Gemeindewesen (Gemeindegesetz) vom 6. Juni 1926[^17]: . . .[^18]
+- b. Gesetz über die Organisation und die Geschäftsordnung des Kantonsrates (Kantonsratsgesetz) vom 5. April 1981[^19]: . . .[^18]
+- c. Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungs-rechtspflegegesetz) vom 24. Mai 1959[^11]: . . .[^18]
+- d. Gesetz über das Arbeitsverhältnis des Staatspersonals (Personal-gesetz) vom 27. September 1998[^20]: . . .[^18]
+- e. Gesetz über die Versicherungskasse für das Staatspersonal vom 6. Juni 1993[^21]: . . .[^18]
+- f. Archivgesetz vom 24. September 1995[^22]: . . .[^18]
+- g. Gesetz über den öffentlichen Personenverkehr vom 6. März 1988[^23]: . . .[^18]
+- h. Gesetz über Controlling und Rechnungslegung (CRG) vom 9. Januar 2006[^10]: . . .[^18]
 
 [^1]: OS 62, 121.
 [^2]: Inkrafttreten: 1. Oktober 2008 (OS 63, 317).
@@ -402,14 +402,17 @@ Die nachfolgenden Gesetze werden wie folgt geändert:
 [^10]: LS 611.
 [^11]: LS 175.2.
 [^12]: Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
-[^13]: LS 172.71.
-[^14]: LS 631.1.
-[^15]: LS 614.
-[^16]: LS 131.1.
-[^17]: Text siehe OS 62, 121.
-[^18]: LS 171.1.
-[^19]: LS 177.10.
-[^20]: LS 177.201.
-[^21]: LS 170.6.
-[^22]: LS 740.1.
-[^23]: Fassung gemäss G vom 12. April 2010 (OS 65, 518; ABl 2009, 2315). In Kraft seit 1. September 2010.
+[^13]: Fassung gemäss Kantonsratsgesetz vom 25. März 2019 (OS 74, 387). In Kraft seit 1. Mai 2020.
+[^14]: LS 172.71.
+[^15]: LS 631.1.
+[^16]: LS 614.
+[^17]: LS 131.1.
+[^18]: Text siehe OS 62, 121.
+[^19]: LS 171.1.
+[^20]: LS 177.10.
+[^21]: Obsolet.
+[^22]: LS 170.6.
+[^23]: LS 740.1.
+[^24]: LS 211.1.
+[^25]: SR 235.1.
+[^26]: Fassung gemäss G vom 12. April 2010 (OS 65, 518; ABl 2009, 2315). In Kraft seit 1. September 2010.
