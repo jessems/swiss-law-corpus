@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "126.3"
 title: "Gesamtarbeitsvertrag"
 lang: "de"
-version: "2019-10-01"
-source: "https://www.lexfind.ch/tolv/78059/de"
+version: "2020-05-01"
+source: "https://www.lexfind.ch/tolv/187949/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15653"
 format: "pdf"
 ---
 
 126.3
 Gesamtarbeitsvertrag (GAV)
-vom 25. Oktober 2004 (Stand 1. Oktober 2019)
+vom 25. Oktober 2004 (Stand 1. Mai 2020)
 
 zwischen dem Kanton Solothurn
 vertreten durch den Regierungsrat
@@ -5783,13 +5783,16 @@ Angeordnete Pensenerhöhungen im festgelegten Pensenrahmen werden
 wirksam, wenn die Lehrperson nicht innert 10 Tagen seit Erhalt der schriftlichen Mitteilung schriftlich ihren Verzicht auf die Erhöhung erklärt.
 § 338bis.1) Befristete Anstellung
 1
-Lehrpersonen werden soweit befristet angestellt, als mit dem Pensenrahmen die Unsicherheit in der Pensenfestlegung nicht abgedeckt werden
-kann.
+…2)
+1bis
+Lehrpersonen können im ersten Jahr einer neuen Anstellung vom jeweiligen Schulträger befristet angestellt werden. Ab dem zweiten Jahr der
+Anstellung beim selben Schulträger erfolgt eine unbefristete Anstellung.
+Das Pensum im zweiten Jahr der Anstellung muss sich nicht mit dem Pensum im ersten Anstellungsjahr decken.3)
 2
 Lehrbeauftragte und Stellvertretende werden befristet angestellt.
 
 D. Auflösung des Anstellungsverhältnisses
-§ 339.2) Kündigungsfristen und -termine (§ 57 VSG; BGS 413.111)
+§ 339.4) Kündigungsfristen und -termine (§ 57 VSG; BGS 413.111)
 1
 Die Kündigung ist grundsätzlich nur auf Ende eines Schuljahres möglich.
 Erfolgt die Kündigung infolge Pensionierung, kann sie auch auf Ende eines
@@ -5809,12 +5812,17 @@ c) zwei Monate vor Ende des Mutterschaftsurlaubes.
 1
 
 )
-
+3
+)
+4
+)
 2
 
 106
 
 § 338bis eingefügt am 12. August 2014.
+§ 338bis Absatz 1 aufgehoben am 28. April 2020.
+§ 338bis Absatz 1bis eingefügt am 28. April 2020.
 § 339 Fassung vom 17. Februar 2015.
 
 126.3
@@ -8174,6 +8182,7 @@ Bst. d);
 - 21. Mai 2019 am 1. Juni 2019;
 - 18. Juni 2019 am 1. August 2019;
 - 13. August 2019 am 1. September 2019;
-- 24. September 2019 am 1. Oktober 2019.
+- 24. September 2019 am 1. Oktober 2019;
+- 28. April 2020 am 1. Mai 2020.
 
 155
