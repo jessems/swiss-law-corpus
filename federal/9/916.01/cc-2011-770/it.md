@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordinanza del 26 ottobre 2011 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2020-04-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20200402/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20200402-it-pdf-a.pdf"
+version: "2020-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20200501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20200501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione di prodotti agricoli
 916.01
 
 (Ordinanza sulle importazioni agricole, OIAgr)
-del 26 ottobre 2011 (Stato 2 aprile 2020)
+del 26 ottobre 2011 (Stato 1° maggio 2020)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoversi 1–3, 21 capoversi 2 e 4, 24 capoverso 1, 177 e 185
@@ -8077,12 +8077,8 @@ Aliquote di dazio dei disciplinamenti di mercato:
 cereali da semina, alimenti per animali, semi oleosi, merci dalla
 cui trasformazione si ottengono alimenti per animali nonché
 aliquote di dazio sui cereali grezzi per l’alimentazione umana
-Voce di Aliquota di
-tariffa dazio per
-100 kg
-lordi
-(CHF)
-[1]
+Voce di
+tariffa
 
 0505.9011
 0511.9919
@@ -8125,52 +8121,146 @@ lordi
 1104.1929
 64
 
-4.70
-3.70
-8.00
-0.80
-9.00
-9.00
-0.80
-9.00
-9.00
-0.90
-8.00
-0.00
-0.00
-0.70
-0.70
-3.70
-0.00
-1.20 *
-1.20 *
-1.00
-2.55
-42.00
-0.00
-11.00 *
-12.00 *
-12.00 *
-0.20
-12.00 *
-3.00
-0.35
-57.00
-12.00 *
-23.00 *
-16.00
-22.00 *
-19.00
-20.00 *
-18.00
-23.65
-
-Voce di Aliquota di
-tariffa dazio per
+Aliquota di Voce di
+dazio per tariffa
 100 kg
 lordi
 (CHF)
 [1]
+
+Aliquota di Voce di
+dazio per tariffa
+100 kg
+lordi
+(CHF)
+[1]
+
+Aliquota di Voce di
+dazio per tariffa
+100 kg
+lordi
+(CHF)
+[1]
+
+4.70
+3.70
+6.00 *
+0.60 *
+7.00 *
+7.00 *
+0.60 *
+7.00 *
+7.00 *
+0.70 *
+6.00 *
+0.00
+0.00
+0.70
+0.70
+3.70
+0.00
+0.90 *
+0.90 *
+1.00
+2.75 *
+42.00
+0.00
+10.00 *
+12.00
+12.00
+0.20
+12.00
+3.00
+0.25 *
+57.00
+12.00
+20.00 *
+16.00
+19.00 *
+19.00
+17.00 *
+18.00
+23.95 *
+
+4.70
+7.00 *
+0.60 *
+6.00 *
+7.00 *
+0.70 *
+6.00 *
+7.00 *
+0.70 *
+7.00 *
+7.00 *
+0.00
+0.00
+0.00
+0.00
+3.70
+11.90
+40.00
+55.00
+51.50
+12.00
+0.00
+43.00
+1.00 *
+0.00
+0.00
+12.00
+0.00
+0.10
+12.00
+12.00
+9.00 *
+23.55 *
+14.00
+17.00 *
+17.00
+16.00 *
+20.00
+17.00 *
+
+0.00
+10.00 *
+6.00 *
+7.00 *
+0.70 *
+7.00 *
+7.00 *
+0.70 *
+7.00 *
+6.00 *
+0.70 *
+0.00
+0.00
+0.00
+0.00
+0.00
+12.00
+12.00
+12.00
+6.00 *
+12.00 *
+12.00
+2.50 *
+12.00
+12.00
+12.00
+3.00
+0.00
+12.00
+9.00 *
+11.00
+0.25 *
+16.00 *
+1.70
+17.00 *
+20.00
+16.00
+17.00 *
+20.00
 
 0508.0091
 0708.9010
@@ -8212,53 +8302,6 @@ lordi
 1104.1290
 1104.1993
 
-4.70
-9.00
-0.80
-8.00
-9.00
-0.90
-8.00
-9.00
-0.90
-9.00
-9.00
-0.00
-0.00
-0.00
-0.00
-3.70
-11.90
-40.00
-55.00
-51.50
-12.00 *
-0.00
-43.00
-1.10 *
-0.00
-0.00
-12.00 *
-0.00
-0.10
-12.00 *
-12.00 *
-12.00 *
-23.95 *
-14.00
-20.00 *
-17.00
-19.00 *
-20.00
-20.00 *
-
-Voce di Aliquota di
-tariffa dazio per
-100 kg
-lordi
-(CHF)
-[1]
-
 0511.9110
 0709.9991
 0713.1091
@@ -8298,53 +8341,6 @@ lordi
 1103.2022
 1104.1912
 1104.2220
-
-0.00
-11.00 *
-8.00
-9.00
-0.90
-9.00
-9.00
-0.90
-9.00
-8.00
-0.90
-0.00
-0.00
-0.00
-0.00
-0.00
-12.00 *
-12.00 *
-12.00 *
-5.50
-11.00
-12.00 *
-2.75 *
-12.00 *
-12.00 *
-12.00 *
-3.00
-0.00
-12.00 *
-12.00 *
-11.00
-0.35
-17.00 *
-1.70
-18.00 *
-20.00
-16.00
-20.00 *
-20.00
-
-Voce di Aliquota di
-tariffa dazio per
-100 kg
-lordi
-(CHF)
-[1]
 
 0511.9911
 0712.9070
@@ -8386,61 +8382,62 @@ lordi
 1104.1922
 1104.2230
 
+Aliquota di
+dazio per
+100 kg
+lordi
+(CHF)
+[1]
+
 3.70
-11.00 *
-8.00
-0.90
-9.00
-8.00
-0.90
-9.00
-9.00
-0.80
-9.00
+10.00 *
+6.00 *
+0.70 *
+7.00 *
+6.00 *
+0.70 *
+7.00 *
+7.00 *
+0.60 *
+7.00 *
 0.00
 0.00
 0.00
 0.00
 3.70
-12.00 *
-12.00 *
+9.00 *
+9.00 *
 10.00
 0.35
-1.65
+1.80 *
 0.00
-12.00 *
+12.00
 0.00
 0.00
 7.00
 0.10
-12.00 *
-12.00 *
-0.35
+12.00
+9.00 *
+0.25 *
 1.10
-19.00 *
+16.00 *
 22.00
-23.00 *
-25.50 *
+20.00 *
+25.00 *
 0.00
-19.00 *
-20.00
+16.00 *
+21.00 *
 17.00
 
-Nuovo testo giusta il n. I dell’O dell’UFAG del 23 mar. 2020, in vigore dal 1° apr. 2020
-(RU 2020 1115).
+Nuovo testo giusta il n. I dell’O dell’UFAG del 20 apr. 2020, in vigore dal 1° mag. 2020
+(RU 2020 1355).
 
 61
 
 916.01
 
-Produzione agricola
-
-Voce di Aliquota di
-tariffa dazio per
-100 kg
-lordi
-(CHF)
-[1]
+Voce di
+tariffa
 
 1104.2320
 1104.2932
@@ -8498,10 +8495,33 @@ lordi
 
 62
 
+Produzione agricola
+
+Aliquota di Voce di
+dazio per tariffa
+100 kg
+lordi
+(CHF)
+[1]
+
+Aliquota di Voce di
+dazio per tariffa
+100 kg
+lordi
+(CHF)
+[1]
+
+Aliquota di Voce di
+dazio per tariffa
+100 kg
+lordi
+(CHF)
+[1]
+
 5.00
-23.65
+23.95 *
 2.70
-11.00
+9.00 *
 1.70
 0.00
 3.70
@@ -8552,12 +8572,113 @@ lordi
 0.00
 0.00
 
-Voce di Aliquota di
-tariffa dazio per
-100 kg
-lordi
-(CHF)
-[1]
+26.95 *
+20.00 *
+0.00
+0.00
+1.70
+0.00
+4.70
+18.65
+5.70
+0.10
+61.80
+6.70
+0.10
+50.05
+3.00
+0.10
+60.00
+3.00
+0.10
+60.00
+0.00
+0.10
+65.60
+1.70
+0.10
+28.65
+8.70
+0.10
+71.40
+0.00
+0.10
+35.75
+10.70
+0.10
+57.15
+4.70
+0.10
+71.85
+0.00
+0.65
+2.70
+9.70
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+17.00 *
+15.00 *
+8.70
+19.70
+1.70
+1.70
+0.00
+0.10
+0.10
+0.10
+56.80
+0.10
+0.10
+42.90
+0.10
+0.10
+52.90
+0.10
+0.10
+52.90
+0.10
+0.10
+58.30
+0.10
+0.10
+21.50
+0.10
+0.10
+64.30
+0.10
+0.10
+28.65
+0.10
+0.10
+50.05
+0.10
+0.10
+64.65
+0.00
+13.70
+5.70
+0.00
+2.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
 
 1104.2390
 1104.2933
@@ -8613,67 +8734,6 @@ lordi
 1512.1110
 1512.2910
 
-27.65 *
-19.00
-0.00
-0.00
-1.70
-0.00
-4.70
-18.65
-5.70
-0.10
-61.80
-6.70
-0.10
-50.05
-3.00
-0.10
-60.00
-3.00
-0.10
-60.00
-0.00
-0.10
-65.60
-1.70
-0.10
-28.65
-8.70
-0.10
-71.40
-0.00
-0.10
-35.75
-10.70
-0.10
-57.15
-4.70
-0.10
-71.85
-0.00
-0.65
-2.70
-9.70
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-
-Voce di Aliquota di
-tariffa dazio per
-100 kg
-lordi
-(CHF)
-[1]
-
 1104.2912
 1104.2993
 1105.1021
@@ -8728,67 +8788,6 @@ lordi
 1512.1911
 1513.1110
 
-20.00 *
-18.00 *
-8.70
-19.70
-1.70
-1.70
-0.00
-0.10
-0.10
-0.10
-56.80
-0.10
-0.10
-42.90
-0.10
-0.10
-52.90
-0.10
-0.10
-52.90
-0.10
-0.10
-58.30
-0.10
-0.10
-21.50
-0.10
-0.10
-64.30
-0.10
-0.10
-28.65
-0.10
-0.10
-50.05
-0.10
-0.10
-64.65
-0.00
-13.70
-5.70
-0.00
-2.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-
-Voce di Aliquota di
-tariffa dazio per
-100 kg
-lordi
-(CHF)
-[1]
-
 1104.2923
 1104.3070
 1105.2021
@@ -8842,6 +8841,13 @@ lordi
 1511.9011
 1512.1991
 1513.1911
+
+Aliquota di
+dazio per
+100 kg
+lordi
+(CHF)
+[1]
 
 0.70
 2.70
@@ -8901,12 +8907,8 @@ lordi
 
 O sulle importazioni agricole
 
-Voce di Aliquota di
-tariffa dazio per
-100 kg
-lordi
-(CHF)
-[1]
+Voce di
+tariffa
 
 1513.1991
 1514.1110
@@ -8929,6 +8931,13 @@ lordi
 3505.1010
 3823.1210
 
+Aliquota di Voce di
+dazio per tariffa
+100 kg
+lordi
+(CHF)
+[1]
+
 0.00
 0.00
 0.00
@@ -8943,19 +8952,12 @@ lordi
 14.00
 0.00
 0.00
-1.00
+0.00 *
 11.70
 8.70
 0.00
 0.00
 3.70
-
-Voce di Aliquota di
-tariffa dazio per
-100 kg
-lordi
-(CHF)
-[1]
 
 1513.2110
 1514.1910
@@ -8978,6 +8980,13 @@ lordi
 3505.2010
 3823.1910
 
+Aliquota di Voce di
+dazio per tariffa
+100 kg
+lordi
+(CHF)
+[1]
+
 0.00
 0.00
 0.00
@@ -8990,21 +8999,14 @@ lordi
 8.70
 15.00
 0.00
-6.00 *
+6.00
 0.00
-1.00
+0.00 *
 0.00
 5.00
-161.40 *
+161.25 *
 11.70
 0.00
-
-Voce di Aliquota di
-tariffa dazio per
-100 kg
-lordi
-(CHF)
-[1]
 
 1513.2911
 1514.9110
@@ -9026,6 +9028,13 @@ lordi
 2309.9082
 3809.1010
 
+Aliquota di Voce di
+dazio per tariffa
+100 kg
+lordi
+(CHF)
+[1]
+
 0.00
 0.00
 0.00
@@ -9038,20 +9047,13 @@ lordi
 0.00
 13.00
 0.00
-1.00
+0.00 *
 0.00
 0.00
 2.70
 0.00
-7.60 *
+6.65 *
 17.70
-
-Voce di Aliquota di
-tariffa dazio per
-100 kg
-lordi
-(CHF)
-[1]
 
 1513.2991
 1514.9910
@@ -9073,6 +9075,13 @@ lordi
 2309.9089
 3823.1110
 
+Aliquota di
+dazio per
+100 kg
+lordi
+(CHF)
+[1]
+
 0.00
 0.00
 0.00
@@ -9089,8 +9098,8 @@ lordi
 0.00
 0.00
 0.00
-7.60 *
-7.60 *
+6.65 *
+6.65 *
 0.00
 
 [1] Le aliquote di dazio possono divergere dalla tariffa generale. Le nuove aliquote di dazio
@@ -9180,8 +9189,9 @@ Aggiornato dal n. I dell’O del 20 mag. 2015 (RU 2015 1759), dal n. I cpv. 1 de
 dic. 2016 (RU 2016 4947), dal n. II dell’O del 18 ott. 2017 (RU 2017 6107), dal n. I
 dell’O del 18 ott. 2017 (RU 2017 6113), dal n. II dell’O del 31 ott. 2018 (RU 2018 4191),
 dai n. I delle O dell’UFAG del 13 gen. 2020 (RU 2020 175), del 3 feb. 2020 (RU 2020
-483), del 23 mar. 2020 (RU 2020 1119) e dal n. I 1 dell’O COVID-19 agricoltura del
-1° apr. 2020, in vigore dal 2 apr. 2020 al 1° ott. 2020 (RU 2020 1141).
+483), del 23 mar. 2020 (RU 2020 1119), dal n. I 1 dell’O COVID-19 agricoltura del
+1° apr. 2020, in vigore dal 2 apr. al 31 dic. 2020 (RU 2020 1141) e dal. n. I dell’O
+dell’UFAG del 14 apr. 2020, in vigore dal 1° mag. 2020 (RU 2020 1319).
 
 O sulle importazioni agricole
 
@@ -9513,12 +9523,15 @@ per il 2020: dal 1° febbraio al 30 giugno
 Patate da tavola
 Aumento temporaneo del contingente doganale parziale
 per il 2020: dal 1° aprile fino al 15 giugno
+Aumento temporaneo del contingente doganale parziale
+per il 2020: dal 1° maggio fino al 15 luglio
 Prodotti a base di patate
 
 14.2
 14.2.1
 14.3
 14.3.1
+14.3.2
 14.4
 
 Volume del contingente doganale
@@ -9532,12 +9545,19 @@ Volume del contingente doganale
 18 000
 6 500
 8000
+9500
 4 000
 
 [1] In grassetto le indicazioni che divergono dalla tariffa generale. Le importazioni dalle
 zone franche secondo il regolamento del 22 dic. 1933 concernente le importazioni in
 Svizzera dei prodotti delle zone franche (RS 0.631.256.934.953) non sono computate
 sul contingente da ripartire.
+
+68
+
+O sulle importazioni agricole
+
+916.01
 
 8. Disciplinamento del mercato: ortaggi o legumi freschi
 Contingente dogana- Prodotto
@@ -9559,22 +9579,16 @@ zone franche secondo il regolamento del 22 dic. 1933 concernente le importazioni
 Svizzera dei prodotti delle zone franche (RS 0.631.256.934.953) non vengono computate sul contingente da ripartire.
 [2] È possibile superare la quantità prevista dal contingente doganale.
 
-68
-
-O sulle importazioni agricole
-
-916.01
-
 9. Disciplinamento del mercato: ortaggi o legumi congelati
 Contingente dogana- Prodotto
 le n.
 
 16
 
+Ortaggi o legumi congelati
+
 Volume del contingente doganale
 (tonnellate)
-
-Ortaggi o legumi congelati
 
 4500
 
@@ -9611,6 +9625,12 @@ Svizzera dei prodotti delle zone franche (RS 0.631.256.934.953) non vengono comp
 [2] È possibile superare la quantità prevista dal contingente doganale.
 [3] Esclusi i prodotti destinati alla trasformazione industriale.
 
+69
+
+916.01
+
+Produzione agricola
+
 11. Disciplinamento del mercato: frutta da sidro e prodotti di frutta
 Contingente dogana- Prodotto
 le n.
@@ -9644,12 +9664,6 @@ frutta a granella) contingente doganale autonomo
 3100
 
 [1] In grassetto le indicazioni che divergono dalla tariffa generale.
-
-69
-
-916.01
-
-Produzione agricola
 
 12. Disciplinamenti del mercato: grano duro, cereali panificabili e
 cereali grezzi
@@ -9689,6 +9703,12 @@ zone franche secondo il regolamento del 22 dic. 1933 concernente le importazioni
 Svizzera dei prodotti delle zone franche (RS 0.631.256.934.953) non vengono computate sul contingente da ripartire.
 [2] È possibile superare la quantità prevista dal contingente doganale.
 
+70
+
+916.01
+
+O sulle importazioni agricole
+
 13. Disciplinamento del mercato: vino, succo d’uva e mosto
 Contingente dogana- Prodotto
 le n.
@@ -9714,11 +9734,11 @@ zone franche secondo il regolamento del 22 dic. 1933 concernente le importazioni
 Svizzera dei prodotti delle zone franche (RS 0.631.256.934.953) non vengono computate sul contingente da ripartire.
 [2] È possibile superare la quantità prevista dal contingente doganale.
 
-70
+71
 
 916.01
 
-O sulle importazioni agricole
+Produzione agricola
 
 Allegato 466
 (art. 31 cpv.2)
@@ -9745,26 +9765,25 @@ contingente
 
 66
 
+72
+
 Nuovo testo giusta il n. I dell’O dell’UFAG del 6 nov. 2017, in vigore dal 1° gen. 2018
 (RU 2017 6417).
 
-71
+O sulle importazioni agricole
 
 916.01
-
-Produzione agricola
-
 Allegato 567
 
 67
 
-72
-
 Abrogato dall’all. dell’O del 2 apr. 2014, con effetto dal 1° lug. 2014 (RU 2014 979).
+
+73
 
 916.01
 
-O sulle importazioni agricole
+Produzione agricola
 
 Allegato 668
 (art. 50)
@@ -9787,6 +9806,11 @@ h. Vino bianco e rosso, nonché succo d’uva
 
 68
 
+74
+
+Aggiornato dal n. II dell’O del 23 ott. 2019, in vigore dal 1° gen. 2020
+(RU 2019 3617).
+
 Tassa per lotto di
 merci soggetto a
 imposizione (CHF)
@@ -9800,15 +9824,9 @@ imposizione (CHF)
 5.–
 3.–
 
-Aggiornato dal n. II dell’O del 23 ott. 2019, in vigore dal 1° gen. 2020
-(RU 2019 3617).
-
-73
+O sulle importazioni agricole
 
 916.01
-
-Produzione agricola
-
 Allegato 7
 (art. 53)
 
@@ -9817,6 +9835,12 @@ Modifica del diritto vigente
 
 69
 
-74
-
 Le mod. possono essere consultate alla RU 2011 5325.
+
+75
+
+916.01
+
+76
+
+Produzione agricola
