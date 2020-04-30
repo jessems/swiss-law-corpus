@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/725"
 title: "Ordinanza del 10 novembre 2004 relativa alla Convenzione di Rotterdam sulla procedura di assenso preliminare in conoscenza di causa per taluni prodotti chimici nel commercio internazionale (Ordinanza PIC, OPICChim)"
 short: "OPICChim"
 lang: "it"
-version: "2018-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20180901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-725-20180901-it-pdf-a.pdf"
+version: "2020-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20200501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-725-20200501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relativa alla Convenzione di Rotterdam sulla procedura
 di assenso preliminare in conoscenza di causa per taluni
 prodotti chimici nel commercio internazionale
 (Ordinanza PIC, OPICChim)
-del 10 novembre 2004 (Stato 1° settembre 2018)
+del 10 novembre 2004 (Stato 1° maggio 2020)
 
 Il Consiglio federale svizzero,
 visti gli articoli 19 capoverso 2 lettere a e d nonché 38 della legge del
@@ -41,10 +41,11 @@ l’importazione e l’esportazione di determinate sostanze e preparati, il cui 
 vietato o soggetto a rigorose restrizioni a causa dei loro effetti sulla salute dell’essere
 umano o sull’ambiente.
 
-2 La presente ordinanza consente alla Svizzera di partecipare alla procedura internazionale di notifica e alla procedura internazionale d’assenso preliminare con
+2 La presente ordinanza consente alla Svizzera di partecipare alla procedura inter-
+
+nazionale di notifica e alla procedura internazionale d’assenso preliminare con
 conoscenza di causa (procedura PIC) per determinate sostanze e preparati pericolosi
 conformemente alla Convenzione PIC.
-
 Art. 2
 
 Campo d’applicazione
@@ -153,7 +154,7 @@ RS 813.11
 
 814.82
 
-O PIC
+Ordinanza PIC
 
 Sezione 2: Obblighi degli esportatori e degli importatori
 Art. 3
@@ -289,7 +290,6 @@ redatte in almeno una lingua ufficiale del Paese importatore, sempre che ciò si
 fattibile con un onere ragionevole. In caso contrario, occorre scegliere la lingua
 straniera più diffusa nel Paese importatore.
 4 Chi esporta un prodotto chimico di cui all’appendice 1 o 2 o importa un prodotto
-
 chimico di cui all’appendice 2 deve indicare nella dichiarazione doganale che il
 prodotto chimico rientra nel campo d’applicazione della presente ordinanza.20
 5 Chi esporta un prodotto chimico di cui all’appendice 1 o 2 deve inoltre indicare
@@ -321,7 +321,7 @@ Nuovo testo giusta il n. I dell’O del 22 mar. 2017, in vigore dal 1° mag. 201
 
 814.82
 
-O PIC
+Ordinanza PIC
 
 6 Chi esporta o importa un prodotto chimico di cui all’appendice 2 deve indicare nei
 
@@ -374,6 +374,7 @@ le procedure di notifica e informazione previste nella presente ordinanza,
 l’UFAM chiede il parere degli uffici federali le cui sfere di competenza sono interessate.
 
 2 Gli uffici federali si informano costantemente e a vicenda su fatti e informazioni
+
 connessi con l’applicazione della Convenzione PIC.
 22
 23
@@ -393,9 +394,9 @@ conto in tutto il presente testo.
 Protezione dell’equilibrio ecologico
 
 3 L’UFAM può esigere dall’Amministrazione federale delle dogane i dati necessari
+
 all’applicazione della presente ordinanza provenienti dalle dichiarazioni doganali di
 sostanze e preparati importati ed esportati.
-
 Art. 10
 
 Rappresentanza della Svizzera nel Comitato di esame dei prodotti
@@ -424,11 +425,9 @@ importatrice, l’UFAM notifica l’esportazione all’autorità designata da qu
 importatrice. La notifica d’esportazione deve recare le informazioni contenute
 nell’allegato V della Convenzione PIC.27
 2 La notifica d’esportazione di un prodotto chimico di cui all’appendice 1 avviene
-
 durante ogni anno civile al più tardi 15 giorni prima della prima esportazione.28
-3 Se entro 30 giorni dall’invio della notifica d’esportazione non perviene una con-
+3 Se entro 30 giorni dall’invio della notifica d’esportazione non perviene una conferma da parte dell’autorità nazionale designata a tal fine dalla Parte PIC importatrice, l’UFAM ritrasmette la notifica.
 
-ferma da parte dell’autorità nazionale designata a tal fine dalla Parte PIC importatrice, l’UFAM ritrasmette la notifica.
 Art. 13
 
 Conferma di ricezione
@@ -455,14 +454,14 @@ Nuovo testo giusta il n. I dell’O del 22 mar. 2017, in vigore dal 1° mag. 201
 
 814.82
 
-O PIC
+Ordinanza PIC
 
 nell’allegato III della Convenzione PIC, l’UFAM trasmette al Segretariato PIC, a
 sostegno del processo decisionale di cui all’articolo 7 della Convenzione PIC, la
 decisione d’importazione o la risposta provvisoria (per entrambe, di seguito: risposta) della Svizzera.29
 2 La risposta è data d’intesa con gli uffici federali le cui sfere di competenza sono
-
 interessate.
+
 Art. 15
 
 Pubblicazioni e modifica degli elenchi
@@ -549,7 +548,7 @@ Nuovo testo giusta il n. II 7 dell’O del 18 mag. 2005, in vigore dal 1° ago. 
 
 814.82
 
-O PIC
+Ordinanza PIC
 
 Appendice 135
 (art. 2 cpv. 1 lett. a)
@@ -664,8 +663,8 @@ Pesticida
 
 35
 
-Nuovo testo giusta il n. I dell’O dell’UFAM del 6 lug. 2018, in vigore dal 1° set. 2018
-(RU 2018 2975).
+Nuovo testo giusta il n. I dell’O dell’UFAM del 6 lug. 2018 (RU 2018 2975). Aggiornato
+dal n. I dell’O dell’UFAM del 12 mar. 2020, in vigore dal 1° mag. 2020 (RU 2020 1175).
 
 9
 
@@ -738,6 +737,9 @@ Amianto:
 12001-28-4
 77536-68-6
 12001-29-5
+
+Prodotto chimico
+industriale
 
 Atrazina
 
@@ -832,15 +834,12 @@ industriale
 
 10
 
-Prodotto chimico
-industriale
-
-Sono escluse le benzine con un contenuto di benzolo massimo pari all’1 per cento del
-volume utilizzate come carburanti in veicoli e aeromobili.
+Sono escluse le benzine con un contenuto di benzolo massimo pari all’1 per cento
+del volume utilizzate come carburanti in veicoli e aeromobili.
 
 814.82
 
-O PIC
+Ordinanza PIC
 
 Sostanza
 
@@ -1219,7 +1218,7 @@ Pesticida
 
 814.82
 
-O PIC
+Ordinanza PIC
 
 Sostanza
 
@@ -1290,7 +1289,7 @@ Eptacloroepossido
 Pesticida, prodotto
 chimico industriale
 
-Esabromociclododecani (HBCDD)
+Esabromociclododecani (HBCDD) #
 
 3194-55-6
 25637-99-4
@@ -1298,21 +1297,21 @@ Esabromociclododecani (HBCDD)
 Prodotto chimico
 industriale
 
-Alfa-esabromociclododecano
+Alfa-esabromociclododecano #
 
 134237-50-6
 
 Prodotto chimico
 industriale
 
-Beta-esabromociclododecano
+Beta-esabromociclododecano #
 
 134237-51-7
 
 Prodotto chimico
 industriale
 
-Gamma-esabromociclododecano
+Gamma-esabromociclododecano #
 
 134237-52-8
 
@@ -1550,7 +1549,7 @@ Pesticida
 
 814.82
 
-O PIC
+Ordinanza PIC
 
 Sostanza
 
@@ -1605,7 +1604,7 @@ Pertano
 
 Pesticida
 
-Forate
+Forate #
 
 298-02-2
 
@@ -1855,7 +1854,7 @@ Pesticida
 
 814.82
 
-O PIC
+Ordinanza PIC
 
 Sostanza
 
@@ -2106,12 +2105,12 @@ Pesticida
 
 18
 
-Nuovo testo giusta il n. I dell’O dell’UFAM del 6 lug. 2018, in vigore dal 1° set. 2018
-(RU 2018 2975).
+Nuovo testo giusta il n. I dell’O dell’UFAM del 6 lug. 2018 (RU 2018 2975). Aggiornato
+dal n. I dell’O dell’UFAM del 12 mar. 2020, in vigore dal 1° mag. 2020 (RU 2020 1175).
 
 814.82
 
-O PIC
+Ordinanza PIC
 
 Sostanza/formulato pesticida altamente pericoloso
 
@@ -2160,27 +2159,21 @@ Pentaclorofenolo e i suoi sali ed esteri
 
 Pesticida
 
+Forate
+
+298-02-2
+
+Pesticida
+
 Toxafene
 
 8001-35-2
 
 Pesticida
 
-Tutti i composti del tributilstagno, compresi:
-– ossido di tributilstagno
-56-35-9
-– fluoruro di tributilstagno
-1983-10-4
-– methacrylato di tributilstagno
-2155-70-6
-– benzoato di tributilstagno
-4342-36-3
-– cloruro di tributilstagno
-1461-22-9
-– linoleato di tributilstagno
-24124-25-2
-– naftenato di tributilstagno
-85409-17-2
+Triclorfone
+
+52-68-6
 
 Pesticida
 
@@ -2195,12 +2188,6 @@ superiore al 15 %
 
 Formulato pesticida
 altamente pericoloso
-
-Triclorfone
-
-52-68-6
-
-Pesticida
 
 Phosphamidon
 (formulati liquidi solubili della sostanza
@@ -2227,12 +2214,6 @@ ingrediente attivo)
 Formulato pesticida
 altamente pericoloso
 
-19
-
-814.82
-
-Sostanza/formulato pesticida altamente pericoloso
-
 Amianto:
 – actinolite
 – antofillite
@@ -2240,21 +2221,27 @@ Amianto:
 – crocidolite
 – tremolite
 
-Protezione dell’equilibrio ecologico
-
-Numero/i CAS
-rilevante/i
-
 77536-66-4
 77536-67-5
 12172-73-5
 12001-28-4
 77536-68-6
 
-Categoria
-
 Prodotto chimico
 industriale
+
+19
+
+814.82
+
+Sostanza/formulato pesticida altamente pericoloso
+
+Protezione dell’equilibrio ecologico
+
+Numero/i CAS
+rilevante/i
+
+Categoria
 
 Ottabromodifeniletere commerciale, incluse
 le seguenti sostanze:
@@ -2271,6 +2258,17 @@ Pentabromodifeniletere commerciale, incluse le seguenti sostanze:
 40088-47-9
 – pentabromodifeniletere
 32534-81-9
+
+Prodotto chimico
+industriale
+
+Esabromociclododecano
+
+25637-99-4
+3194-55-6
+134237-50-6
+134237-51-7
+134237-52-8
 
 Prodotto chimico
 industriale
@@ -2334,7 +2332,7 @@ industriale
 
 814.82
 
-O PIC
+Ordinanza PIC
 
 Sostanza/formulato pesticida altamente pericoloso
 
@@ -2371,23 +2369,6 @@ Piombo tetrametile
 Prodotto chimico
 industriale
 
-Tutti i composti del tributilstagno, compresi:
-– ossido di tributilstagno
-– fluoruro di tributilstagno
-– methacrylato di tributilstagno
-– benzoato di tributilstagno
-– cloruro di tributilstagno
-– linoleato di tributilstagno
-– naftenato di tributilstagno
-
-56-35-9
-1983-10-4
-2155-70-6
-4342-36-3
-1461-22-9
-24124-25-2
-85409-17-2
-
 Fosfato di tris (2,3-dibromopropile)
 
 126-72-7
@@ -2395,11 +2376,34 @@ Fosfato di tris (2,3-dibromopropile)
 Prodotto chimico
 industriale
 
-Prodotto chimico
-industriale
+Tutti i composti del tributilstagno, compresi:
+56-35-9
+– ossido di tributilstagno
+1983-10-4
+– fluoruro di tributilstagno
+2155-70-6
+– metacrilato di tributilstagno
+4342-36-3
+– benzoato di tributilstagno
+1461-22-9
+– cloruro di tributilstagno
+24124-25-2
+– linoleato di tributilstagno
+85409-17-2
+– naftenato di tributilstagno
+
+Pesticida/
+prodotto chimico
+industriale**
 
 * Sono indicati solo i numeri CAS dei composti d’origine. Per ottenere un elenco degli altri
 numeri CAS adeguati, ci si potrà riferire al documento d’orientamento di decisione pertinente (Decision Guidance Document, DGD)38.
+** Tutti i composti del tributilstagno sono iscritti nell’appendice III della Convenzione PIC sia
+nella categoria «pesticida» sia nella categoria «prodotto chimico industriale». Dapprima
+questi prodotti chimici erano stati iscritti nell’appendice III nella categoria «pesticida» in
+seguito alla decisione RC-4/5 della Conferenza delle parti. L’emendamento all’appendice
+III è entrato in vigore il 1° febbraio 2009. Successivamente l’appendice III è stata modificata dalla decisione RC-8/5 della Conferenza delle Parti per includere tutti i composti di tributilstagno nella categoria «prodotto chimico industriale». Questa modifica è entrata in vigore
+il 15 settembre 2017.
 
 38
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/725"
 title: "Verordnung vom 10. November 2004 zum Rotterdamer Übereinkommen über das Verfahren der vorherigen Zustimmung nach Inkenntnissetzung für bestimmte Chemikalien im internationalen Handel (PIC-Verordnung, ChemPICV)"
 short: "ChemPICV"
 lang: "de"
-version: "2018-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20180901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-725-20180901-de-pdf-a.pdf"
+version: "2020-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20200501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-725-20200501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ zum Rotterdamer Übereinkommen über das Verfahren
 der vorherigen Zustimmung nach Inkenntnissetzung
 für bestimmte Chemikalien im internationalen Handel
 (PIC-Verordnung, ChemPICV)
-vom 10. November 2004 (Stand am 1. September 2018)
+vom 10. November 2004 (Stand am 1. Mai 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 19 Absatz 2 Buchstaben a und d sowie 38
@@ -407,7 +407,6 @@ Notifikation von Rechtsvorschriften
 BAFU notifiziert dem PIC-Sekretariat schriftlich Rechtsvorschriften der
 Schweiz, die bestimmte Stoffe verbieten oder strengen Beschränkungen unterstellen
 (Anhang 1).27
-
 2 Die Notifikation erfolgt spätestens 90 Tage, nachdem die entsprechende Rechts-
 
 vorschrift in Kraft getreten ist. Sie enthält, soweit verfügbar, auch die nach Anlage I
@@ -416,13 +415,12 @@ Art. 12
 
 Ausfuhrnotifikation
 
-1 Wird eine Chemikalie nach Anhang 1 an eine einführende PIC-Vertragspartei
+1 Wird eine Chemikalie nach
 
+Anhang 1 an eine einführende PIC-Vertragspartei
 ausgeführt, so notifiziert das BAFU der von dieser Vertragspartei bezeichneten
 Behörde die Ausfuhr. Die Ausfuhrnotifikation muss die in Anlage V der PICKonvention aufgeführten Informationen enthalten.28
-2 Die Notifikation der Ausfuhr einer Chemikalie nach Anhang 1 hat jedes Kalender-
-
-jahr spätestens 15 Tage vor der ersten Ausfuhr zu erfolgen.29
+2 Die Notifikation der Ausfuhr einer Chemikalie nach Anhang 1 hat jedes Kalenderjahr spätestens 15 Tage vor der ersten Ausfuhr zu erfolgen.29
 3 Trifft innert 30 Tagen nach Absendung der Ausfuhrnotifikation keine Bestätigung
 
 durch die bezeichnete Behörde der einführenden PIC-Vertragspartei ein, so wiederholt das BAFU die Notifikation.
@@ -526,10 +524,8 @@ Vollzug durch die Zollstellen und Beizug des BAFU
 Zollstellen kontrollieren anhand von Stichproben oder auf Ersuchen des
 BAFU, ob bei der Ein- und Ausfuhr von Stoffen und Zubereitungen die Pflichten
 nach den Artikeln 3, 4, 5 und 7 eingehalten werden.
+2 Bei Verdacht auf eine Widerhandlung sind sie berechtigt, die Ware zurückzuhalten. In diesem Fall ziehen sie das BAFU bei. Das BAFU nimmt die weiteren Abklärungen vor und trifft die erforderlichen Massnahmen.
 
-2 Bei Verdacht auf eine Widerhandlung sind sie berechtigt, die Ware zurückzuhal-
-
-ten. In diesem Fall ziehen sie das BAFU bei. Das BAFU nimmt die weiteren Abklärungen vor und trifft die erforderlichen Massnahmen.
 Art. 18
 
 Gebühren
@@ -672,29 +668,30 @@ Alkane C10-C13, Chlor #
 
 Industriechemikalie
 
-Allethrin
-
-584-79-2
-
-Pestizid
-
 37
 
-Fassung gemäss Ziff. I der V des BAFU vom 6. Juli 2018, in Kraft seit 1. Sept. 2018
-(AS 2018 2975).
+Fassung gemäss Ziff. I der V des BAFU vom 6. Juli 2018 (AS 2018 2975). Bereinigt
+gemäss Ziff. I der V des BAFU vom 12. März 2020, in Kraft seit 1. Mai 2020
+(AS 2020 1175).
 
 9
 
 814.82
 
-Stoff
-
 Schutz des ökologischen Gleichgewichts
+
+Stoff
 
 Relevante
 CAS-Nummer(n)
 
 Kategorie
+
+Allethrin
+
+584-79-2
+
+Pestizid
 
 Ametryn
 
@@ -848,12 +845,6 @@ Butafenacil
 
 Pestizid
 
-Butralin
-
-33629-47-9
-
-Pestizid
-
 38
 
 10
@@ -871,6 +862,12 @@ Relevante
 CAS-Nummer(n)
 
 Kategorie
+
+Butralin
+
+33629-47-9
+
+Pestizid
 
 Butylat
 
@@ -947,12 +944,12 @@ Pestizid
 
 Cholinchlorid
 
+67-48-1
+142891-20-1
+
 Pestizid
 
 Cinidon-Ethyl
-
-67-48-1
-142891-20-1
 
 Pestizid
 
@@ -1055,12 +1052,6 @@ Dieldrin #
 60-57-1
 
 Pestizid
-
-Diisobutylphthalat (DIBP)
-
-84-69-5
-
-Industriechemikalie
 11
 
 814.82
@@ -1073,6 +1064,12 @@ Relevante
 CAS-Nummer(n)
 
 Kategorie
+
+Diisobutylphthalat (DIBP)
+
+84-69-5
+
+Industriechemikalie
 
 Dimethenamid
 
@@ -1149,11 +1146,12 @@ Ethylenoxid #
 
 75-21-8
 
+FCKW: Alle vollständig halogenierten Fluorchlorkohlenwasserstoffe mit
+bis zu 3 C-Atomen
+
 Pestizid
 Industriechemikalie
 
-FCKW: Alle vollständig halogenierten Fluorchlorkohlenwasserstoffe mit
-bis zu 3 C-Atomen
 Fenarimol
 
 60168-88-9
@@ -1223,14 +1221,9 @@ Pestizid
 Halogenierte Naphthaline
 (C10HnX8-n mit X=Halogen und 0  n  7)
 
-Industriechemikalie
-
-Halone: Alle vollständig halogenierten bromhaltigen Fluorkohlenwasserstoffe mit bis zu 3
-C-Atomen
-
-Industriechemikalie
-
 12
+
+Industriechemikalie
 
 814.82
 
@@ -1241,7 +1234,12 @@ Stoff
 Relevante
 CAS-Nummer(n)
 
+Halone: Alle vollständig halogenierten bromhaltigen Fluorkohlenwasserstoffe mit bis zu 3
+C-Atomen
+
 Kategorie
+
+Industriechemikalie
 
 HCH (gemischte Isomere) #
 
@@ -1268,7 +1266,7 @@ Heptachlorepoxid
 
 Pestizid, Industriechemikalie
 
-Hexabromcyclododecane (HBCDD)
+Hexabromcyclododecane (HBCDD) #
 
 3194-55-6
 25637-99-4
@@ -1281,13 +1279,13 @@ alpha-Hexabromcyclododecan
 
 Industriechemikalie
 
-beta-Hexabromcyclododecan
+beta-Hexabromcyclododecan #
 
 134237-51-7
 
 Industriechemikalie
 
-gamma-Hexabromcyclododecan
+gamma-Hexabromcyclododecan #
 
 134237-52-8
 
@@ -1387,18 +1385,6 @@ Metoxuron
 19937-59-8
 
 Pestizid
-
-Mevinphos
-
-7786-34-7
-
-Pestizid
-
-Mirex
-
-2385-85-5
-
-Pestizid, Industriechemikalie
 13
 
 814.82
@@ -1412,6 +1398,18 @@ CAS-Nummer(n)
 
 Kategorie
 
+Mevinphos
+
+7786-34-7
+
+Pestizid
+
+Mirex
+
+2385-85-5
+
+Pestizid, Industriechemikalie
+
 Monolinuron
 
 1746-81-2
@@ -1422,14 +1420,14 @@ Monomethyldibromdiphenylmethan
 
 99688-47-8
 
+Monomethyldichlordiphenylmethan
+
 Industriechemikalie
+Industriechemikalie
+
+Monomethyltetrachlordiphenylmethan
 
 76253-60-6
-
-Industriechemikalie
-
-Monomethyldichlordiphenylmethan
-Monomethyltetrachlordiphenylmethan
 
 Industriechemikalie
 
@@ -1530,6 +1528,19 @@ Pentachlorphenoxyverbindungen #
 
 Pestizid, Industriechemikalie
 
+14
+
+814.82
+
+PIC-Verordnung
+
+Stoff
+
+Relevante
+CAS-Nummer(n)
+
+Kategorie
+
 Perfluoroctansulfonate (PFOS)
 C8F17SO2X
 (X = OH, Metallsalz (O–M+), Halide, Amide und andere Derivate, einschliesslich Polymere) #
@@ -1552,20 +1563,7 @@ Perthan
 
 Pestizid
 
-14
-
-814.82
-
-PIC-Verordnung
-
-Stoff
-
-Relevante
-CAS-Nummer(n)
-
-Kategorie
-
-Phorat
+Phorat #
 
 298-02-2
 
@@ -1687,6 +1685,18 @@ Simazin
 122-34-9
 
 Pestizid
+15
+
+814.82
+
+Schutz des ökologischen Gleichgewichts
+
+Stoff
+
+Relevante
+CAS-Nummer(n)
+
+Kategorie
 
 Stroban
 
@@ -1703,24 +1713,11 @@ Teeröle
 65996-91-0,
 90640-80-5,
 65996-85-2,
+8021-39-4,
+122384-78-5
 
 Industriechemikalie
 
-15
-
-814.82
-
-Stoff
-
-Schutz des ökologischen Gleichgewichts
-
-Relevante
-CAS-Nummer(n)
-
-Kategorie
-
-8021-39-4,
-122384-78-5
 Telodrin
 
 297-78-9
@@ -1856,6 +1853,19 @@ Tris-azidirinyl-phosphinoxid
 
 Industriechemikalie
 
+16
+
+814.82
+
+PIC-Verordnung
+
+Stoff
+
+Relevante
+CAS-Nummer(n)
+
+Kategorie
+
 Vamidothion
 
 2275-23-2
@@ -1879,11 +1889,11 @@ schliesslich alle Tributylzinn-Verbindungen # und weitere
 
 Pestizid
 
-16
+17
 
 814.82
 
-PIC-Verordnung
+Schutz des ökologischen Gleichgewichts
 
 Anhang 239
 (Art. 2 Abs. 1 Bst. b)
@@ -2029,29 +2039,30 @@ HCH (gemischte Isomere)
 
 Pestizid
 
-Heptachlor
-
-76-44-8
-
-Pestizid
-
 39
 
-Fassung gemäss Ziff. I der V des BAFU vom 6. Juli 2018, in Kraft seit 1. Sept. 2018
-(AS 2018 2975).
+18
 
-17
+Fassung gemäss Ziff. I der V des BAFU vom 6. Juli 2018 (AS 2018 2975). Bereinigt
+gemäss Ziff. I der V des BAFU vom 12. März 2020, in Kraft seit 1. Mai 2020
+(AS 2020 1175).
 
 814.82
 
-Stoff/sehr gefährliche Pestizidformulierung
+PIC-Verordnung
 
-Schutz des ökologischen Gleichgewichts
+Stoff/sehr gefährliche Pestizidformulierung
 
 Relevante
 CAS-Nummer(n)
 
 Kategorie
+
+Heptachlor
+
+76-44-8
+
+Pestizid
 
 Hexachlorbenzol
 
@@ -2063,12 +2074,11 @@ Lindan
 
 58-89-9
 
-Pestizid
-
 Quecksilberverbindungen, einschliesslich
 anorganischer Quecksilberverbindungen,
 Alkyl-Quecksilberverbindungen und Alkyloxyalkyl- und Arylquecksilberverbindungen
 
+Pestizid
 Pestizid
 
 Methamidophos
@@ -2095,31 +2105,21 @@ Pentachlorphenol und seine Salze und Ester
 
 Pestizid
 
+Phorat
+
+298-02-2
+
+Pestizid
+
 Toxaphen
 
 8001-35-2
 
 Pestizid
 
-Alle Tributylzinn-Verbindungen, einschliesslich:
-– Tributylzinnoxid
-56-35-9
-– Tributylzinn-fluorid
-1983-10-4
-– Tributylzinn-methacrylat
-2155-70-6
-– Tributylzinn-benzoat
-4342-36-3
-– Tributylzinn-chlorid
-1461-22-9
-– Tributylzinn-linoleat
-24124-25-2
-– Tributylzinn-naphthenat
-85409-17-2
-
-Pestizid
-
 Trichlorfon
+
+52-68-6
 
 Pestizid
 
@@ -2129,8 +2129,6 @@ Staubformulierungen (DP), die eine Kombination enthalten von:
 – Thiram 15 % oder mehr
 Phosphamidon (lösliche flüssige Formulierungen des Stoffes, deren Wirkstoffgehalt
 1000 g/l übersteigt)
-
-52-68-6
 
 sehr gefährliche
 Pestizidformulierung
@@ -2152,16 +2150,8 @@ Methylparathion
 mit einem Wirkstoffgehalt von 1,5 % oder
 mehr)
 
-18
-
 sehr gefährliche
 Pestizidformulierung
-
-814.82
-
-PIC-Verordnung
-
-Stoff/sehr gefährliche Pestizidformulierung
 
 Asbest:
 – Aktinolith
@@ -2169,14 +2159,42 @@ Asbest:
 – Amosit
 – Krokydolit
 – Tremolit
+
+Industriechemikalie
+
 Kommerzielles Octabromdiphenylether
 einschliesslich:
+
+77536-66-4
+77536-67-5
+12172-73-5
+12001-28-4
+77536-68-6
+Industriechemikalie
+
+19
+
+814.82
+
+Schutz des ökologischen Gleichgewichts
+
+Stoff/sehr gefährliche Pestizidformulierung
+
+Relevante
+CAS-Nummer(n)
+
 – Hexabromdiphenylether
 – Heptabromdiphenylether
+
+36483-60-0
+68928-80-3
+
 Kommerzielles Pentabromdiphenylether
 einschliesslich:
 – Tetrabromdiphenylether
 – Pentabromdiphenylether
+Hexabromcyclododecane
+
 Perfluoroctansulfonsäure, Perfluoroctansulfonate, Perfluoroctansulfonamide und
 Perfluoroctansulfonyle, einschliesslich:
 – Perfluoroctansulfonsäure
@@ -2192,23 +2210,19 @@ Perfluoroctansulfonyle, einschliesslich:
 – N-(2-hydroxyethyl)-N-MethylPerfluoroctansulfonamid
 – Perfluoroctansulfonylfluorid
 
-Relevante
-CAS-Nummer(n)
-
 Kategorie
 
 Industriechemikalie
-77536-66-4
-77536-67-5
-12172-73-5
-12001-28-4
-77536-68-6
-Industriechemikalie
-36483-60-0
-68928-80-3
-Industriechemikalie
 40088-47-9
 32534-81-9
+25637-99-4
+3194-55-6
+134237-50-6
+134237-51-7
+134237-52-8
+
+Industriechemikalie
+
 Industriechemikalie
 1763-23-1
 2795-39-3
@@ -2246,19 +2260,6 @@ Polychlorierte Terphenyle (PCT)
 
 Industriechemikalie
 
-19
-
-814.82
-
-Schutz des ökologischen Gleichgewichts
-
-Stoff/sehr gefährliche Pestizidformulierung
-
-Relevante
-CAS-Nummer(n)
-
-Kategorie
-
 Kurzkettige Chlorparaffine
 
 85535-84-8
@@ -2277,37 +2278,69 @@ Tetramethylblei
 
 Industriechemikalie
 
-Alle Tributylzinn-Verbindungen, einschliesslich:
-– Tributylzinnoxid
-56-35-9
-– Tributylzinn-fluorid
-1983-10-4
-– Tributylzinn-methacrylat
-2155-70-6
-– Tributylzinn-benzoat
-4342-36-3
-– Tributylzinn-chlorid
-1461-22-9
-– Tributylzinn-linoleat
-24124-25-2
-– Tributylzinn-naphthenat
-85409-17-2
+20
 
-Industriechemikalie
+814.82
+
+PIC-Verordnung
+
+Stoff/sehr gefährliche Pestizidformulierung
+
+Relevante
+CAS-Nummer(n)
 
 Tris(2,3-dibrompropyl)phosphat
 
-Industriechemikalie
-
 126-72-7
+
+Tributylzinnoxid
+Tributylzinn-fluorid
+Tributylzinn-methacrylat
+Tributylzinn-benzoat
+Tributylzinn-chlorid
+Tributylzinn-linoleat
+Tributylzinn-naphthenat
+
+Industriechemikalie
+Pestizid/
+Industriechemikalie**
+
+Alle Tributylzinn-Verbindungen,
+einschliesslich:
+–
+–
+–
+–
+–
+–
+–
+
+Kategorie
+
+56-35-9
+1983-10-4
+2155-70-6
+4342-36-3
+1461-22-9
+24124-25-2
+85409-17-2
 
 * Nur die CAS-Nummern der Ausgangsverbindungen sind angezeigt. Um eine Liste der
 entsprechenden CAS-Nummern zu erhalten, konsultieren Sie bitte das jeweilige Dokument
 zur Unterstützung des Entscheidungsprozesses (Decision Guidance Document, DGD)40.
+** Alle Tributylzinn-Verbindungen sind in der Anlage III der PIC-Konvention in der Kategorie der «Pestizide» und in der Kategorie der «Industriechemikalien» aufgeführt. Diese
+Chemikalien wurden zunächst aufgrund des Beschlusses Nr. RC-4/5 der Vertragsparteienkonferenz unter der Kategorie der «Pestizide» in die Anlage III aufgenommen. Diese Änderung der Anlage III trat am 1. Februar 2009 in Kraft. Mit der Änderung der Anlage III aufgrund des Beschlusses Nr. RC-8/5 der Vertragsparteienkonferenz wurden alle TributylzinnVerbindungen in die Kategorie der «Industriechemikalien» aufgenommen. Diese Änderung
+trat am 15. September 2017 in Kraft.
 
 40
 
-20
-
 Die Texte dieser Dokumente können beim BAFU, 3003 Bern, gegen Verrechnung bezogen, kostenlos eingesehen oder unter der Internetadresse www.pic.int > The Convention >
 Chemicals abgerufen werden.
+
+21
+
+814.82
+
+22
+
+Schutz des ökologischen Gleichgewichts
