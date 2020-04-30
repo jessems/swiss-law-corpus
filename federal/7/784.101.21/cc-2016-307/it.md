@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/307"
 title: "Ordinanza dell'UFCOM sugli impianti di telecomunicazione (OOIT)"
 short: "OOIT"
 lang: "it"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20200101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-307-20200101-it-pdf-a.pdf"
+version: "2020-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20200501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-307-20200501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli impianti di telecomunicazione
 784.101.21
 
 (OOIT)
-del 26 maggio 2016
+del 26 maggio 2016 (Stato 1° maggio 2020)
 
 L’Ufficio federale delle comunicazioni (UFCOM),
 visto l’articolo 31 capoverso 5 della legge del 30 aprile 19971 sulle
@@ -52,9 +52,9 @@ Informazione relativa alle restrizioni d’esercizio
 laggio conformemente all’articolo 19 capoverso 3 OIT deve essere riportata in modo
 visibile e leggibile.
 2 Per un impianto di radiocomunicazione recante il marchio svizzero di conformità
-
 secondo l’allegato 1 numero 1 OIT, l’informazione deve essere riportata in una delle
 due forme seguenti:
+
 RU 2016 1673
 1
 RS 784.10
@@ -167,8 +167,8 @@ Cessione di impianti di telecomunicazione
 OIT possono essere ceduti solo ad autorità militari, a organismi addetti alla protezione civile o ad altri organismi operanti in situazioni straordinarie. La cessione va
 effettuata dietro ricevuta.
 2 I trasmettitori per radioamatori disponibili in commercio, nuovi o usati, possono
-essere ceduti unicamente:
 
+essere ceduti unicamente:
 a.
 
 ai titolari di una concessione per radioamatori ai sensi dell’articolo 30 OGC7
@@ -443,7 +443,6 @@ RIR0809
 RIR1001
 RIR1002
 RIR1003
-RIR1004
 
 Prescrizioni tecniche d’interfacce: documento di base
 Comunicazione aeronautica
@@ -473,7 +472,6 @@ Sistemi di navigazione satellitare (RNSS)
 Sistemi d’allarme
 Applicazioni ferroviarie
 Ricerca, seguito ed acquisizione di dati
-Radiodeterminazione
 
 12
 
@@ -483,8 +481,8 @@ Edizione
 
 9
 8
+8
 7
-6
 3
 2
 14
@@ -508,13 +506,13 @@ Edizione
 3
 11
 10
-15
-15
+16
 
 Nuovo testo giusta il n. I cpv. 1 dell’O dell’UFCOM del 3 lug. 2018 (RU 2018 2685).
 Aggiornato dal n. I cpv. 1 dell’O dell’UFCOM del 12 mar. 2019 (RU 2019 985), dal n. I
-dell’O dell’UFCOM del 6 ago. 2019 (RU 2019 2575) e dal n. II cpv. 1 dell’O
-dell’UFCOM del 12 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4241).
+dell’O dell’UFCOM del 6 ago. 2019 (RU 2019 2575), dal n. II cpv. 1 dell’O
+dell’UFCOM del 12 nov. 2019 (RU 2019 4241) e dal n. I dell’O dell’UFCOM del 16 mar.
+2020, in vigore dal 1° mag. 2020 (RU 2020 1221).
 Le prescrizioni applicabili alle interfacce sono ottenibili presso l’Ufficio federale delle
 comunicazioni, rue de l’Avenir 44, casella postale, 2501 Bienne oppure consultabili
 in rete al seguente indirizzo: www.ufcom.ch > L’UFCOM > Basi legali > Prassi
@@ -530,6 +528,7 @@ N.
 
 Titolo del documento
 
+RIR1004
 RIR1005
 RIR1006
 RIR1007
@@ -545,6 +544,7 @@ RIR1101
 RIR1102
 RIR1108
 
+Radiodeterminazione
 Applicazioni induttive
 Applicazioni senza filo nel settore sanitario
 Telecomandi di modelli ridotti
@@ -564,12 +564,13 @@ Radiolocalizzazione (civile)
 
 Edizione
 
-12
-16
-8
-18
-24
 15
+12
+17
+8
+19
+24
+16
 10
 13
 15
@@ -786,7 +787,6 @@ Pittogramma
 2 Include il seguente simbolo:
 
 3 Per un impianto di radiocomunicazione recante il marchio di conformità svizzero
-
 secondo l’allegato 1 numero 1 OIT riporta, sotto o accanto al simbolo di cui al
 capoverso 2, l’abbreviazione della Svizzera (CH).
 4 Per un impianto di radiocomunicazione recante il marchio di conformità estero
