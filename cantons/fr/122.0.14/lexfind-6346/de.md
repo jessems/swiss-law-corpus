@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.14"
 title: "Verordnung über das Corporate Design des Staates Freiburg"
 lang: "de"
-version: "2015-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.14/versions/5894/show_as_json"
+version: "2020-05-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.14/versions/6505/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6346"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über das Corporate Design des Staates Freiburg
 
 (CDV)
 
-vom 06.12.2011 (Fassung in Kraft getreten am 01.07.2015)
+vom 06.12.2011 (Fassung in Kraft getreten am 01.05.2020)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -43,7 +43,7 @@ beschliesst:
 - b) das Interprofessionelle Weiterbildungszentrum;
 - c) das Museum für Kunst und Geschichte;
 - d) das Naturhistorische Museum;
-- e) die Kantonale Invalidenversicherungsstelle;
+- e) die Kantonale Sozialversicherungsanstalt;
 - f) das freiburger spital;
 - g) das Freiburger Netz für die Pflege im Bereich psychische Gesundheit;
 - h) das Amt für Strassenverkehr und Schifffahrt;
@@ -118,7 +118,7 @@ beschliesst:
 
 # ANHÄNGE IN DER FORM SEPARATER DOKUMENTE
 
-- [Anhang 1: Logo (Art. 5)](https://bdlf.fr.ch/api/annex_document_dictionaries/12)
+- [Anhang 1: Logo (Art. 5)](https://bdlf.fr.ch/api/annex_document_dictionaries/1684)
 
 # Änderungstabelle – Nach Beschlussdatum
 
@@ -126,6 +126,7 @@ beschliesst:
 |---|---|---|---|---|
 | 06.12.2011 | Erlass | Grunderlass | 01.01.2012 | 2011_140 |
 | 16.06.2015 | Art. 3 | geändert | 01.07.2015 | 2015_055 |
+| 28.04.2020 | Art. 3 Abs. 1, e) | geändert | 01.05.2020 | 2020_046 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -133,5 +134,6 @@ beschliesst:
 |---|---|---|---|---|
 | Erlass | Grunderlass | 06.12.2011 | 01.01.2012 | 2011_140 |
 | Art. 3 | geändert | 16.06.2015 | 01.07.2015 | 2015_055 |
+| Art. 3 Abs. 1, e) | geändert | 28.04.2020 | 01.05.2020 | 2020_046 |
 
 [^1]: Grafische Darstellung: siehe Anhang 1.

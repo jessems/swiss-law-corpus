@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.14"
 title: "Verordnung über das Corporate Design des Staates Freiburg"
 lang: "fr"
-version: "2015-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.14/versions/5894/show_as_json"
+version: "2020-05-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.14/versions/6505/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6346"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance relative à l'identité visuelle de l'Etat de Fribourg
 
 (OIV)
 
-du 06.12.2011 (version entrée en vigueur le 01.07.2015)
+du 06.12.2011 (version entrée en vigueur le 01.05.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -43,7 +43,7 @@ Arrête:
 - b) le Centre de perfectionnement interprofessionnel;
 - c) le Musée d'art et d'histoire;
 - d) le Musée d'histoire naturelle;
-- e) l'Office cantonal de l'assurance-invalidité;
+- e) l'Etablissement cantonal des assurances sociales;
 - f) l'hôpital fribourgeois;
 - g) le Réseau fribourgeois de soins en santé mentale;
 - h) l'Office de la circulation et de la navigation;
@@ -118,7 +118,7 @@ Arrête:
 
 # ANNEXES SOUS FORME DE DOCUMENTS SÉPARÉS
 
-- [Annexe 1: Logotype (Art. 5)](https://bdlf.fr.ch/api/annex_document_dictionaries/11)
+- [Annexe 1: Logotype (Art. 5)](https://bdlf.fr.ch/api/annex_document_dictionaries/1683)
 
 # Tableau des modifications – Par date d'adoption
 
@@ -126,6 +126,7 @@ Arrête:
 |---|---|---|---|---|
 | 06.12.2011 | Acte | acte de base | 01.01.2012 | 2011_140 |
 | 16.06.2015 | Art. 3 | modifié | 01.07.2015 | 2015_055 |
+| 28.04.2020 | Art. 3 al. 1, e) | modifié | 01.05.2020 | 2020_046 |
 
 # Tableau des modifications – Par article
 
@@ -133,5 +134,6 @@ Arrête:
 |---|---|---|---|---|
 | Acte | acte de base | 06.12.2011 | 01.01.2012 | 2011_140 |
 | Art. 3 | modifié | 16.06.2015 | 01.07.2015 | 2015_055 |
+| Art. 3 al. 1, e) | modifié | 28.04.2020 | 01.05.2020 | 2020_046 |
 
 [^1]: Représentation graphique: voir Annexe 1.
