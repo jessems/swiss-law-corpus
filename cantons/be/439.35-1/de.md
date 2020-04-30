@@ -1,224 +1,126 @@
 ---
 jurisdiction: "BE"
 number: "439.35-1"
-title: "Vereinbarung über die Mobilität von Schülerinnen und Schülern in den Regionen Pays-d'Enhaut und Saanenland"
+title: "Vereinbarung über den Sprachaustausch von Schülerinnen und Schülern in den Regionen Pays-d'Enhaut und Obersimmental-Saanen"
 lang: "de"
-version: "2004-08-01"
-source: "https://www.lexfind.ch/tolv/134192/de"
+version: "2020-05-01"
+source: "https://www.lexfind.ch/tolv/253608/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24006"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Vereinbarung über den Sprachaustausch von Schülerinnen und Schülern in den Regionen Pays-d'Enhaut und Obersimmental-Saanen
 
-439.35-1
+vom 29.04.2020 (Stand 01.05.2020)
 
-Vereinbarung über die Mobilität von Schülerinnen und Schülern in den
-Regionen Pays-d'Enhaut und Saanenland
-vom 13.10.2004 (Stand 01.08.2004)
+Der Regierungsrat des Kantons Waadt und der Regierungsrat des Kantons Bern
 
-Art. 1
-Grundsatz
-1
-Entsprechend einer langjährigen bis heute geltenden Praxis zwischen den
-betroffenen Gemeinden verpflichten sich die Kantone Waadt und Bern, Schülerinnen und Schüler der Regionen Pays-d'Enhaut und Saanenland zu den in
-dieser Vereinbarung festgelegten Bedingungen und Modalitäten an ihren Schulen in den genannten Regionen aufzunehmen. Die in Ziffer 2 aufgeführten
-Gemeinden verpflichten sich, für diejenigen Schülerinnen und Schüler, die an
-einer Schule im Partnerkanton zugelassen sind, ein Schulgeld zu entrichten.
-Art. 2
-Beteiligte Gemeinden
-1
-Unter das vorliegende Abkommen fallen Schülerinnen und Schüler mit Wohnsitz in den folgenden Gemeinden:
-a
-b
+beschliessen:
 
-Region Pays-d'Enhaut: Rougemont, Château-d'Oex, Rossinière
-Region Saanenland: Saanen, Gsteig und Lauenen
+###### Art. 1 Geltungsbereich
 
-Art. 3
-Beteiligte Schulen
-1
-Das vorliegende Abkommen gilt für die folgenden Schulen und Vorschulen:
-a
-b
+<sup>1</sup> Diese Vereinbarung regelt die Organisation und Handhabung der gegenseitigen Aufnahme von Schülerinnen und Schülern der öffentlichen Volksschule aus den Regionen Pays-d'Enhaut und Obersimmental-Saanen im Rahmen eines freiwilligen Sprachaustausches zur Verbesserung der Sprachkompetenz.
 
-Im Kanton Waadt
-1. Die öffentlichen Vorschulen (cycle initial)
-2. Die Volksschule (Primarstufe und Sekundarstufe I)
-Im Kanton Bern
-1. Die öffentlichen Kindergärten der Gemeinden
-2. Die Volksschule (Primarstufe und Sekundarstufe I) der Gemeinden
+###### Art. 2 Beteiligte Gemeinden
 
-Art. 4
-Zulassungsbedingungen
-1
-Um an einer Schule im Partnerkanton zugelassen zu werden, müssen die
-Schülerinnen und Schüler die Aufnahmebedingungen erfüllen, die in ihrem
-Wohnsitzkanton für die Zulassung an eine identische Schule gelten. Die zuständigen Organe des aufnehmenden Kantons fällen die weiteren Schullaufbahnentscheide nach den dort geltenden Bestimmungen.
-2
+<sup>1</sup> Unter die vorliegende Vereinbarung fallen Schülerinnen und Schüler mit zivilrechtlichem Wohnsitz in den nachfolgenden Gemeinden:
 
-Grundsätzlich werden die Schulen der Wohnsitzgemeinde besucht.
+- a in der Region Pays-d'Enhaut: Rougemont, Château-d'Oex und Rossinière,
+- b in der Region Obersimmental-Saanen: Saanen, Gsteig, Lauenen und Zweisimmen.
 
-* Änderungstabellen am Schluss des Erlasses
-04-74
+###### Art. 3 Beteiligte Schulen
 
-439.35-1
+<sup>1</sup> Die vorliegende Vereinbarung gilt für die folgenden Schulen:
 
-2
+- a Im Kanton Waadt für die öffentliche Volksschule (Primarstufe und Sekundarstufe I [3H bis 11H],
+- b Im Kanton Bern für die öffentliche Volksschule (Primarstufe und Sekundarstufe I).
 
-3
+###### Art. 4 Zweck und Umfang der gegenseitigen Aufnahme
 
-Die Zulassung von Schülerinnen und Schülern mit Wohnsitz im Partnerkanton
-kann auf Grund der Aufnahmekapazität der betroffenen Schule beschränkt werden.
-Art. 5
-Besuchskriterien
-1
-Der Besuch der Schule im Partnerkanton wird bewilligt, wenn
-a
-b
+<sup>1</sup> Der Besuch der Schule im Partnerkanton dient der Verbesserung der Sprachkompetenz.
 
-c
-d
+<sup>2</sup> Schülerinnen und Schüler können während ihrer Schullaufbahn höchstens ein Schuljahr im Partnerkanton absolvieren.
 
-e
+<sup>3</sup> Der Sprachaustausch wird bewilligt
 
-der Schulweg für die betroffenen Schülerinnen und Schüler auf Grund der
-Entfernung und der Möglichkeiten der öffentlichen Verkehrsmittel durch
-den Besuch einer Schule im Partnerkanton wesentlich verkürzt wird,
-der Besuch einer Schule im Partnerkanton es den Schülerinnen und
-Schülern erlaubt, den Unterricht in ihrer Muttersprache zu besuchen, insbesondere im Kanton Waadt, wenn mindestens ein Elternteil als Muttersprache Französisch oder eine andere lateinische Sprache spricht und die
-Schülerin oder der Schüler als Muttersprache Französisch oder eine
-andere lateinische Sprache spricht, im Kanton Bern, wenn mindestens ein
-Elternteil als Muttersprache Deutsch oder Englisch spricht und die Schülerin oder der Schüler als Muttersprache Deutsch oder Englisch spricht,
-der Besuch einer Schule im Partnerkanton aus zwingenden persönlichen
-Gründen notwendig wird,
-der Besuch im Rahmen von Schüleraustauschprogrammen bis zu maximal zwei Schuljahren im Rahmen der Erfüllung der obligatorischen Schulzeit zur Verbesserung des gegenseitigen Sprachverständnisses erfolgt
-oder
-der Besuch im Rahmen von Schüleraustauschprogrammen eines zusätzlichen Schuljahres nach der obligatorischen Schulzeit in einer 9. Klasse der
-Volksschule zur Verbesserung des Sprachverständnisses erfolgt.
+- a für ein Schuljahr während der obligatorischen Volksschulzeit oder
+- b für das Wiederholen des letzten Schuljahres nach Abschluss der Volksschulzeit.
 
-Art. 6
-Wegfall des Rechtfertigungsgrundes
-1
-Das Recht, eine im Partnerkanton gelegene Schule zu besuchen, erlischt
-spätestens am Ende des Semesters, in dessen Verlauf der Rechtfertigungsgrund für den Schulbesuch weggefallen ist. Die Kommission gemäss Ziffer 8
-kann im Einzelfall Ausnahmen gewähren.
-Art. 7
-Stellung der Schülerinnen und Schüler
-1
-Die Schülerinnen und Schüler, die für den Schulbesuch im Partnerkanton zugelassen sind, unterstehen der Schulgesetzgebung des Aufnahmekantons.
+<sup>4</sup> Der Besuch der Schule im Partnerkanton kann aufgrund der Aufnahmekapazität oder aufgrund schulorganisatorischer oder finanzieller Rahmenbedingungen der abgebenden oder der aufnehmenden Schule beschränkt werden.
 
-3
+###### Art. 5 Stellung der Schülerinnen und Schüler
 
-439.35-1
+<sup>1</sup> Die Schülerinnen und Schüler, die für den Schulbesuch im Partnerkanton zugelassen sind, unterstehen der Schulgesetzgebung des Aufnahmekantons.
 
-Art. 8
-Kommission, Rechtspflege und Information
-1
-Eine Kommission, bestehend aus
-a
+###### Art. 6 Kommission
 
-je einer Vertreterin oder einem Vertreter der beteiligten Gemeinden (Wahlbehörde sind die jeweiligen Gemeinden);
-b
-je einer Vertreterin oder einem Vertreter aus dem Lehrerinnen- und Lehrerkollegium der beiden Sprachregionen (Wahlbehörde sind die jeweiligen
-Schulkommissionen der Gemeinden Château-d'Oex und Saanen);
-wird zur Aufsicht über den Vollzug dieser Vereinbarung eingesetzt. Sie entscheidet über den Schulbesuch einer Schülerin oder eines Schülers im Partnerkanton.
-2
+<sup>1</sup> Eine Kommission wird eingesetzt. Sie besteht aus mindestens
 
-Streitigkeiten im Zusammenhang mit der Bewilligung zu einem Schulbesuch
-im Partnerkanton werden vom Wohnsitzkanton der Schülerin oder des Schülers gemäss innerkantonaler Gesetzgebung behandelt. Die folgenden Beschwerdeinstanzen entscheiden abschliessend:
-a
-b
+- a je einer Vertreterin oder einem Vertreter der beteiligten Gemeinden,
+- b je einer Vertreterin oder einem Vertreter einer Schulleitung der beiden Sprachregionen,
+- c je einer Vertreterin oder einem Vertreter des zuständigen Schulinspektorats des Kantons Bern und der Direction générale de l'enseignement obligatoire (DGEO) des Kantons Waadt.
 
-Im Kanton Waadt: Le Département de la formation et de la jeunesse
-Im Kanton Bern: Die Erziehungsdirektion.
-3
-Die Kommission dokumentiert das Amt für Kindergarten, Volksschule und Beratung der Erziehungsdirektion des Kantons Bern sowie die Direction générale
-de l’enseignement obligatoire des Kantons Waadt jeweils auf Beginn eines
-Schuljahres über die Anzahl der im Partnerkanton zu schulenden Schülerinnen
-und Schüler.
-Art. 9
-Schulgeld/Transportkosten
-1
-Das Schulgeld für auswärtige Schulbesuche gemäss dieser Vereinbarung,
-welches die Wohnsitzgemeinde des Kindes der aufnehmenden Gemeinde
-schuldet, beträgt jährlich
-a
+<sup>2</sup> Die Kommission konstituiert sich selber und fällt ihre Entscheide mit der Mehrheit der anwesenden Mitglieder.
 
-während des Kindergartens und der obligatorischen Schulzeit 2'500 Franken
-b
-für den Besuch eines zusätzlichen Schuljahres in der 9. Klasse der Volksschule 5'000 Franken.
-2
-Diese Schulgeld-Tarife können nach Bedarf alle drei Jahre und in gegenseitigem Einverständnis zwischen der Erziehungsdirektion des Kantons Bern und
-dem Département de la formation et de la jeunesse du Canton de Vaud überprüft und angepasst werden.
+<sup>3</sup> Die Aufgaben der Kommission sind
 
-439.35-1
+- a die Antragstellung an die entscheidende Stelle des Wohnsitzkantons der Schülerin oder des Schülers für die Bewilligung des Schulbesuchs im Partnerkanton und
+- b die Aufsicht über den Vollzug dieser Vereinbarung.
 
-4
+###### Art. 7 Entscheid über den Schulbesuch im Partnerkanton
 
-3
+<sup>1</sup> Über das Gesuch der Schülerin oder des Schülers, auf Antrag der Kommission, entscheidet
 
-Für den Besuch einer Schule im Partnerkanton werden, auf Grund der Freiwilligkeit, keine Transportkosten- oder Verpflegungskostenentschädigungen
-ausgerichtet. Die Organisation und Finanzierung des Schülertransportes und
-der Betreuung sowie Verpflegung ausserhalb der Unterrichtszeit ist alleine Sache der Eltern.
-Art. 10
-Schlussbestimmungen
-1
-Diese Vereinbarung tritt am 1. August 2004 in Kraft. Sie kann unter Einhaltung
-einer Frist von einem Jahr jeweils auf den 31. Juli durch den Regierungsrat des
-entsprechenden Kantons gekündigt werden.
-2
+- a im Kanton Bern das Amt für Kindergarten, Volksschule und Beratung der Bildungs- und Kulturdirektion,
+- b im Kanton Waadt die Direction générale de l'enseignement obligatoire (DGEO).
 
-Schülerinnen und Schüler, die von einer allfälligen Kündigung dieser Vereinbarung betroffen wären, können ihre Ausbildung in der Schule beenden, in der
-sie begonnen haben.
+<sup>2</sup> Beschwerden gegen Entscheide über den Schulbesuch im Partnerkanton werden gemäss der kantonalen Gesetzgebung beurteilt.
 
-Lausanne, 6. Oktober 2004
-Im Namen des Regierungsrates des
-Kantons Waadt
-Vorsteherein des Departements für Bildung
-und Jugend: Anne-Catherine Lyon
-Bern, 13. Oktober 2004
-Im Namen des Regierungsrates des
-Kantons Bern
-Die Präsidentin: Egger-Jenzer
-Der Staatsschreiber: Nuspliger
+###### Art. 8 Schulgeldbeitrag, Transportkosten
 
-5
+<sup>1</sup> Die Schulgeldbeiträge für den Schulbesuch im Partnerkanton und die Rechnungsstellung richten sich nach den Tarifen des Regionalen Schulabkommens vom 23. November 2007 über die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen (RSA 2009), die als Referenztarife für die Convention intercantonale réglant la fréquentation d'une école située dans un canton autre que celui de domicile vom 20. Mai 2005 (Convention Mobilité CIIP) gelten.
 
-439.35-1
+<sup>2</sup> Der Wohnsitzkanton der Schülerinnen und der Schüler ist zahlungspflichtig. Die kantonsinterne Verteilung der bezahlten und eingenommenen Schulgeldbeiträge richtet sich nach der jeweiligen kantonalen Gesetzgebung.
+
+<sup>3</sup> Für den Besuch einer Schule im Partnerkanton werden den Schülerinnen und Schülern keine Entschädigungen für Transport- und Verpflegungskosten ausgerichtet. Die Organisation und Finanzierung des Schülertransports und der Betreuung sowie der Verpflegung ist Sache der Eltern.
+
+###### Art. 9 Dauer der Vereinbarung
+
+<sup>1</sup> Diese Vereinbarung wird auf unbestimmte Zeit abgeschlossen.
+
+<sup>2</sup> Sie kann unter Einhaltung einer Frist von einem Jahr jeweils auf den 31. Juli gekündigt werden.
+
+###### Art. 10 Laufende Verpflichtungen
+
+<sup>1</sup> Die zum Zeitpunkt des Inkrafttretens dieser Vereinbarung laufenden Verpflichtungen gegenüber den Schülerinnen und Schülern richten sich bis zum 31. Juli 2020, längstens aber bis zum Ablauf der individuellen Bewilligung, nach der Vereinbarung vom 13. Oktober 2004 über die Mobilität von Schülerinnen und Schülern in den Regionen Pays-d'Enhaut und Saanenland[^1].
+
+<sup>2</sup> Die Schulgeldbeiträge richten sich ab dem 1. August 2020 nach dieser Vereinbarung.
+
+###### Art. 11 Entscheide nach dieser Vereinbarung
+
+<sup>1</sup> Entscheide nach dieser Vereinbarung werden mit Wirkung ab dem 1. August 2020 gefällt.
+
+###### Art. 12 Aufhebung
+
+<sup>1</sup> Die Vereinbarung vom 13. Oktober 2004 über die Mobilität von Schülerinnen und Schülern in den Regionen Pays-d'Enhaut und Saanenland[^2] wird aufgehoben.
+
+###### Art. 13 Inkrafttreten
+
+<sup>1</sup> Diese Vereinbarung tritt am 1. Mai 2020 in Kraft.
+
+Lausanne, 29. April 2020 Im Namen des Regierungsrates des Kantons Waadt, gemäss Beschluss des Regierungsrates vom 29. April 2020 Die Vorsteherin des Bildungs-, Jugend- und Kulturdepartements: Celsa Amarelle Bern, 29. April 2020 Im Namen des Regierungsrates des Kantons Bern Der Präsident: Ammann Der Staatsschreiber: Auer
 
 Änderungstabelle - nach Beschluss
-Beschluss
-13.10.2004
 
-Inkrafttreten
-01.08.2004
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-BAG-Fundstelle
-04-74
-
-439.35-1
-
-6
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 29.04.2020 | 01.05.2020 | Erlass | Erstfassung | 20-041 |
 
 Änderungstabelle - nach Artikel
-Element
-Erlass
 
-Beschluss
-13.10.2004
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 29.04.2020 | 01.05.2020 | Erstfassung | 20-041 |
 
-Inkrafttreten
-01.08.2004
-
-Änderung
-Erstfassung
-
-BAG-Fundstelle
-04-74
+[^1]: BSG 439.35-1
+[^2]: BSG 439.35-1

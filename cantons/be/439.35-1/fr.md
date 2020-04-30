@@ -1,262 +1,126 @@
 ---
 jurisdiction: "BE"
 number: "439.35-1"
-title: "Vereinbarung über die Mobilität von Schülerinnen und Schülern in den Regionen Pays-d'Enhaut und Saanenland"
+title: "Vereinbarung über den Sprachaustausch von Schülerinnen und Schülern in den Regionen Pays-d'Enhaut und Obersimmental-Saanen"
 lang: "fr"
-version: "2004-08-01"
-source: "https://www.lexfind.ch/tolv/134192/fr"
+version: "2020-05-01"
+source: "https://www.lexfind.ch/tolv/253608/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24006"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Convention relative à l'échange linguistique des élèves des régions du Pays-d'Enhaut et Haut-Simmental et Gessenay
 
-439.35-1
+du 29.04.2020 (état au 01.05.2020)
 
-Convention relative à la mobilité des élèves des régions du Paysd’Enhaut et du Saanenland
-du 13.10.2004 (état au 01.08.2004)
+Le Conseil d'Etat du canton de Vaud et le Conseil-exécutif du canton de Berne
 
-Art. 1
-Principe
-1
-Conformément à une pratique de longue date réglée à ce jour entre les
-communes concernées, le canton de Vaud et le canton de Berne acceptent
-d’admettre dans les écoles des régions «Pays-d’Enhaut» et «Saanenland» des
-élèves ressortissant des régions citées aux conditions et selon les modalités
-fixées par la présente convention. Les communes mentionnées au chiffre 2
-s’engagent à payer un écolage pour leurs ressortissants qui, conformément à
-la présente convention, sont admis à fréquenter une école dans le canton
-partenaire.
-Art. 2
-Communes concernées
-1
-Les élèves domiciliés dans les communes suivantes sont concernés par la
-présente convention:
-a
-b
+arrêtent:
 
-Région du Pays-d’Enhaut: Rougemont, Château-d’Oex, Rossinière
-Région du Saanenland: Saanen, Gsteig, Lauenen
+###### Art. 1 Champ d'application
 
-Art. 3
-Ecoles concernées
-1
-Les établissements scolaires et préscolaires suivants sont concernés par la
-présente convention:
-a
-b
+<sup>1</sup> La présente convention règle les modalités de gestion et d'organisation relatives aux échanges linguistiques effectués sur une base volontaire par des élèves des établissements publics de la scolarité obligatoire des régions du Pays-d'Enhaut et Haut-Simmental et Gessenay dans le but d'améliorer leurs compétences linguistiques.
 
-dans le canton de Vaud
-1. les écoles maternelles publiques (cycle initial),
-2. l'école publique (niveau primaire et niveau secondaire I).
-dans le canton de Berne
-1. les écoles enfantines publiques communales,
-2. l’école publique communale (niveau primaire et niveau secondaire I).
+###### Art. 2 Communes concernées
 
-Art. 4
-Conditions d’admission
-1
-Pour pouvoir être admis dans une école du canton partenaire, les élèves
-doivent remplir les conditions d’admission édictées par leur canton de domicile
-pour l’admission dans une école identique.
+<sup>1</sup> Les élèves ayant leur domicile civil dans les communes suivantes sont concernés par la présente convention :
 
-* Tableaux des modifications à la fin du document
-04-74
+- a pour la région du Pays-d'Enhaut, les communes de Rougemont, Château-d'Oex et Rossinière,
+- b pour la région Haut-Simmental et Gessenay, les communes de Gessenay, Gsteig, Lauenen et Zweisimmen.
 
-439.35-1
+###### Art. 3 Écoles concernées
 
-2
+<sup>1</sup> Les établissements scolaires suivants sont concernés par la présente convention :
 
-2
+- a dans le canton de Vaud : l'école publique (degré primaire et degré secondaire I [3H à 11H]),
+- b dans le canton de Berne : degré primaire et degré secondaire I dans les établissements publics de la scolarité obligatoire (3H à 11H).
 
-Les organes compétents du canton d’accueil prennent les décisions
-d’orientation subséquentes selon les conditions appliquées dans le canton en
-question.
-3
+###### Art. 4 Objectif et étendue de l'admission mutuelle
 
-L’admission d’élèves ayant leur domicile dans le canton partenaire peut être
-limitée par la capacité d’accueil des écoles concernées.
-Art. 5
-Critères de fréquentation
-1
-La fréquentation d’une école dans le canton partenaire est autorisée pour les
-motifs suivants:
-a
-b
+<sup>1</sup> La fréquentation d'une école dans le canton partenaire sert à améliorer les compétences linguistiques.
 
-c
-d
+<sup>2</sup> Au cours de leur scolarité, les élèves peuvent effectuer au maximum une année scolaire dans le canton partenaire.
 
-e
+<sup>3</sup> L'échange linguistique est autorisé
 
-du fait de la distance et du régime des transports publics, la fréquentation
-d’une école située dans le canton partenaire raccourcit notablement le
-temps de déplacement des élèves concernés;
-la fréquentation d’une école située dans le canton partenaire permet à
-des élèves de bénéficier d’un enseignement dans leur langue maternelle;
-en particulier, dans le canton de Vaud, si l’un des deux parents au moins a
-le français ou une autre langue latine comme langue maternelle, et que
-l’élève a également le français ou une autre langue latine comme langue
-maternelle, et dans le canton de Berne, si l’un des deux parents au moins
-a l’allemand ou l’anglais comme langue maternelle, et que l’élève a
-également l’allemand ou l’anglais comme langue maternelle;
-la fréquentation d’une école située dans le canton partenaire est rendue
-nécessaire pour des motifs personnels impérieux;
-la fréquentation d’une école située dans le canton partenaire a lieu pour
-une durée maximale de deux années scolaires dans le cadre d’un
-programme d’échange d’élèves de la scolarité obligatoire, afin d’améliorer
-réciproquement la compréhension linguistique ou
-la fréquentation d’une année scolaire supplémentaire au terme de la
-scolarité obligatoire a lieu dans le cadre d’un programme d’échange
-d’élèves dans une 9e année de l’école obligatoire afin d’améliorer la
-compréhension linguistique.
+- a pour une année scolaire pendant la scolarité obligatoire ou
+- b pour la répétition de la dernière année scolaire à l'issue de la scolarité obligatoire.
 
-Art. 6
-Disparition du motif de justification
-1
-Le droit de fréquenter une école située dans le canton partenaire s’éteint au
-plus tard à la fin du semestre au cours duquel le motif ayant justifié cette
-fréquentation a disparu. Des dérogations peuvent être accordées par la
-commission (voir ch. 8).
+<sup>4</sup> La fréquentation d'une école dans le canton partenaire peut être limitée en raison des capacités de l'école d'accueil ou en raison de la situation organisationnelle ou financière tant de l'école de domicile que de l'école d'accueil.
 
-3
+###### Art. 5 Statut des élèves
 
-439.35-1
+<sup>1</sup> Les élèves admis dans une école du canton partenaire sont assujettis à la réglementation scolaire du canton d'accueil.
 
-Art. 7
-Statut des élèves
-1
-Les élèves admis dans une école du canton partenaire sont assujettis à la
-législation scolaire du canton d’admission.
-Art. 8
-Commission, voies de droit et information
-1
-Une commission composée de:
-a
+###### Art. 6 Commission
 
-un/e représentant/e de chaque commune concernée (élu/e par l’autorité
-communale)
-b
-un/e représentant/e des corps enseignants de chaque région linguistique
-(élu/e par les commissions scolaires des communes de Château-d’Oex et
-de Saanen)
-est instituée pour veiller à l’application de la présente convention. Elle prend
-les décisions concernant la fréquentation, par un élève, d’une école dans le
-canton partenaire.
-2
+<sup>1</sup> Une commission est instituée. Elle est composée d'au moins
 
-Les litiges portant sur l’autorisation de fréquenter une école du canton
-partenaire sont traités par le canton de domicile de l’élève conformément à sa
-propre législation. Les instances de recours suivantes statuent définitivement:
-a
-b
+- a une représentante ou un représentant de chaque commune concernée,
+- b une représentante ou un représentant d'une direction d'école de chaque région linguistique et
+- c une représentante ou un représentant, pour le canton de Berne, de l'inspection scolaire compétente et, pour le canton de Vaud, de la Direction générale de l'enseignement obligatoire (DGEO).
 
-dans le canton de Vaud: le Département de la formation et de la jeunesse,
-dans le canton de Berne: la Direction de l’instruction publique.
-3
-La commission communique au début de l’année scolaire le nombre d’élèves
-qui fréquente-ront une école dans le canton partenaire à l’Office de
-l’enseignement préscolaire et obligatoire, du conseil et de l’orientation de la
-Direction de l’instruction publique du canton de Berne, d’une part, et à la
-Direction générale de l’enseignement obligatoire du canton de Vaud, d’autre
-part.
-Art. 9
-Ecolage, frais de transport
-1
-L’écolage dû pour la fréquentation d’une école extérieure aux termes de la
-présente convention, dont la commune de domicile de l’enfant doit s’acquitter
-envers la commune d’admission se chiffre aux montants annuels suivants:
-a
-b
+<sup>2</sup> Elle se constitue elle-même et prend ses décisions à la majorité des membres présents.
 
-2'500 francs pour l’école enfantine et l’école obligatoire
-5'000 francs pour une année scolaire supplémentaire suivie dans une 9e
-année de l’école obligatoire.
-2
-Au besoin, ces tarifs peuvent être revus tous les trois ans d’un commun
-accord entre la Direction de l’instruction publique du canton de Berne et le
-Département de la formation et de la jeunesse du canton de Vaud.
+<sup>3</sup> La commission assume les tâches suivantes:
 
-439.35-1
+- a déposer et préaviser les demandes d'autorisation de fréquenter une école dans le canton partenaire auprès du service cantonal compétent du canton de domicile de l'élève concerné et
+- b surveiller l'application de la présente convention.
 
-4
+###### Art. 7 Décision relative à la fréquentation d'une école dans le canton partenaire
 
-3
+<sup>1</sup> Statue sur les demandes d'élèves présentées par la commission
 
-Compte tenu du caractère volontaire de la mesure, aucune indemnité n’est
-versée pour les frais de transport et de repas des élèves qui fréquentent une
-école dans le canton partenaire. L’organisation et le financement du transport,
-ainsi que les repas et la prise en charge des élèves en dehors des heures de
-classe relèvent de la seule compétence des parents.
-Art. 10
-Dispositions finales
-1
-La présente convention entre en vigueur le 1 er août 2004. Elle peut être
-dénoncée par le Conseil d'Etat ou le Conseil-exécutif du canton concerné au
-31 juillet, moyennant un préavis d'une année.
-2
+- a dans le canton de Berne, l'Office de l'école obligatoire et du conseil (OECO)
+- b dans le canton de Vaud, la Direction générale de l'enseignement obligatoire (DGEO).
 
-Les élèves touchés par une éventuelle dénonciation de la présente
-convention peuvent achever leur formation dans l’école où ils l’ont
-commencée.
+<sup>2</sup> Les décisions sont susceptibles de recours auprès des autorités compétentes selon les législations cantonales respectives.
 
-Lausanne, le 6 octobre 2004
-Au nom du Conseil d’Etat du canton de
-Vaud,
-Anne-Catherine Lyon
-Cheffe du Département de la formation et de
-la jeunesse
-Berne, le 13 octobre 2004
-Au nom du Conseil-exécutif du canton de
-Berne,
-la présidente: Egger-Jenzer
-le chancelier: Nuspliger
+###### Art. 8 Contributions aux frais d'enseignement, frais de transport
 
-5
+<sup>1</sup> Le montant et les modalités de facturation des contributions aux frais d'enseignement pour la fréquentation d'une école dans le canton partenaire sont ceux en vigueur fixés dans la Convention scolaire régionale du 23 novembre 2007 concernant l'accueil réciproque d'élèves et le versement de contributions (CSR 2009) et reconnus comme tarifs de référence par la CIIP dans l'annexe tarifaire de la Convention du 20 mai 2005 réglant la fréquentation d'une école située dans un canton autre que celui de domicile (Convention Mobilité CIIP).
 
-439.35-1
+<sup>2</sup> Le canton débiteur est le canton de domicile de l'élève. La répartition intracantonale des contributions aux frais d'enseignement payées ou perçues se fonde sur les législations cantonales respectives.
+
+<sup>3</sup> Aucune indemnité n'est versée pour les frais de transport et de repas des élèves qui fréquentent une école dans le canton partenaire. L'organisation et le financement du transport ainsi que les repas et la prise en charge des élèves relèvent de la compétence des parents.
+
+###### Art. 9 Durée de la convention
+
+<sup>1</sup> La présente convention est conclue pour une durée indéterminée.
+
+<sup>2</sup> Elle peut être dénoncée moyennant un préavis d'une année pour le 31 juillet de chaque année.
+
+###### Art. 10 Engagements en cours
+
+<sup>1</sup> Les engagements vis-à-vis des élèves qui sont en cours au moment de l’entrée en vigueur de la présente convention sont régis par la convention du 13 octobre 2004 relative à la mobilité des élèves des régions du Pays-d’Enhaut et du Saanenland[^1] jusqu’au 31 juillet 2020, mais au plus tard jusqu’à l’échéance des autorisations individuelles.
+
+<sup>2</sup> Les contributions aux frais d’enseignement sont régies par la présente convention à partir du 1<sup>er</sup> août 2020.
+
+###### Art. 11 Décisions rendues en vertu de la présente convention
+
+<sup>1</sup> Les décisions rendues en vertu de la présente convention prennent effet au 1<sup>er</sup> août 2020.
+
+###### Art. 12 Abrogation
+
+<sup>1</sup> La Convention du 13 octobre 2004 relative à la mobilité des élèves des régions du Pays-d’Enhaut et du Saanenland[^2] est abrogée.
+
+###### Art. 13 Entrée en vigueur
+
+<sup>1</sup> La présente convention entre en vigueur le 1<sup>er</sup> mai 2020.
+
+Lausanne, le 29 avril 2020 Au nom du Conseil d'Etat du canton de Vaud, selon décision du Conseil d'Etat du 29 avril 2020, la cheffe du Département de la formation, de la jeunesse et de la culture: Cesla Amarelle Berne, le 29 avril 2020 Au nom du Conseil-exécutif du canton de Berne, le président: Ammann le chancelier: Auer
 
 Tableau des modifications par date de décision
-Décision
-13.10.2004
 
-Entrée en
-vigueur
-01.08.2004
-
-Elément
-
-Modification
-
-Référence ROB
-
-Texte législatif
-
-première version
-
-04-74
-
-439.35-1
-
-6
+| Décision | Entrée en vigueur | Elément | Modification | Référence ROB |
+|---|---|---|---|---|
+| 29.04.2020 | 01.05.2020 | Texte législatif | première version | 20-041 |
 
 Tableau des modifications par disposition
-Elément
 
-Décision
+| Elément | Décision | Entrée en vigueur | Modification | Référence ROB |
+|---|---|---|---|---|
+| Texte législatif | 29.04.2020 | 01.05.2020 | première version | 20-041 |
 
-Texte législatif
-
-13.10.2004
-
-Entrée en
-vigueur
-01.08.2004
-
-Modification
-
-Référence ROB
-
-première version
-
-04-74
+[^1]: RSB 439.35-1
+[^2]: RSB 439.35-1
