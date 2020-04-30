@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 164.420"
 title: "Spesenreglement der Gemeindeverwaltung Riehen"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20164.420/versions/4316/show_as_json"
+version: "2020-05-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20164.420/versions/4888/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4910"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ RiE 164.420
 
 Spesenreglement der Gemeindeverwaltung Riehen[^1]
 
-Vom 4. Dezember 2007 (Stand 1. Januar 2018)
+Vom 4. Dezember 2007 (Stand 1. Mai 2020)
 
 Der Gemeinderat Riehen
 
@@ -128,7 +128,7 @@ erlässt gestützt auf § 49 Abs. 2 lit. k der Personalordnung vom 24. April 200
 
 ###### § 10a \* Kosten für privates Handy
 
-<sup>1</sup> Mitarbeiterinnen und Mitarbeiter, welche keinen Anspruch auf ein Geschäftshandy haben und welche zwecks geschäftlicher Erreichbarkeit ihr privates Handy zur Verfügung stellen, wird mit Bewilligung der oder des Vorgesetzten eine monatliche Pauschale von CHF 5 ausgerichtet.
+<sup>1</sup> Mitarbeiterinnen und Mitarbeiter, welche keinen Anspruch auf ein Geschäftshandy haben und welche zwecks geschäftlicher Erreichbarkeit ihr privates Handy zur Verfügung stellen, wird mit Bewilligung der oder des Vorgesetzten eine monatliche Pauschale von CHF 10 ausgerichtet. \*
 
 <sup>2</sup> Allfällige Schadenersatzansprüche bei Diebstahl, Verlust, Beschädigung oder Defekt des Geräts sowie dienstlich verursachte Zusatzkosten, insbesondere Roaminggebühren, Premiumdienste und Apps, sind mit dieser Pauschale bereits vollständig abgegolten.
 
@@ -198,6 +198,7 @@ KB 15.12.2007
 | 12.12.2017 | 01.01.2018 | § 12 Abs. 1 | geändert | KB 16.12.2017 |
 | 12.12.2017 | 01.01.2018 | § 12 Abs. 2 | geändert | KB 16.12.2017 |
 | 12.12.2017 | 01.01.2018 | § 12 Abs. 3 | geändert | KB 16.12.2017 |
+| 17.03.2020 | 01.05.2020 | § 10a Abs. 1 | geändert | KB 25.04.2020 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -231,6 +232,7 @@ KB 15.12.2007
 | § 10 Abs. 4 | 21.06.2016 | 01.07.2016 | geändert | KB 29.06.2016 |
 | § 10 Abs. 4 | 12.12.2017 | 01.01.2018 | geändert | KB 16.12.2017 |
 | § 10a | 12.12.2017 | 01.01.2018 | eingefügt | KB 16.12.2017 |
+| § 10a Abs. 1 | 17.03.2020 | 01.05.2020 | geändert | KB 25.04.2020 |
 | § 11 Abs. 1 | 12.12.2017 | 01.01.2018 | geändert | KB 16.12.2017 |
 | § 12 Abs. 1 | 21.06.2016 | 01.07.2016 | geändert | KB 29.06.2016 |
 | § 12 Abs. 1 | 12.12.2017 | 01.01.2018 | geändert | KB 16.12.2017 |
