@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "910.11"
 title: "Landwirtschaftsreglement"
 lang: "de"
-version: "2019-04-01"
-source: "https://www.lexfind.ch/tolv/30049/de"
+version: "2020-05-01"
+source: "https://www.lexfind.ch/tolv/187983/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6266"
 format: "pdf"
 ---
 
 910.11
 Landwirtschaftsreglement (LandwR)
-vom 27.03.2007 (Fassung in Kraft getreten am 01.04.2019)
+vom 27.03.2007 (Fassung in Kraft getreten am 01.05.2020)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 29. April 1998 über die Landwirtschaft
@@ -776,7 +776,9 @@ Wer ein Darlehen erhalten möchte, muss zuerst die aufgrund anderer eidgenössis
 Art. 52
 Mindest- und Höchstbetrag des Darlehens
 1
-Es werden keine Darlehen unter 40'000 Franken gewährt.
+Es werden keine Darlehen unter 40'000 Franken gewährt, mit Ausnahme
+der Darlehen für den Kauf von Land, für die ein Mindestbetrag von 20'000
+Franken festgelegt wird.
 1bis
 Pro Projekt darf das Darlehen nach Abzug möglicher anderer öffentlicher
 Hilfen 40 % der Gesamtinvestition nicht überschreiten.
@@ -786,11 +788,6 @@ im Berggebiet bis zu 70 % ausmachen.
 2
 Die Summe der Darlehen, einschliesslich des Restbetrags noch nicht vollständig zurückbezahlter Darlehen, liegt bei höchstens 500'000 Franken. Der
 Staatsrat kann Ausnahmen beschliessen.
-Art. 53
-Weitere Bedingungen (Art. 18 und 19 LandwG)
-1
-Bei der Gewährung von Darlehen werden die Anforderungen des Naturund Landschaftsschutzes, des Umwelt- und Tierschutzes, der Raumplanung
-und der umweltschonenden Produktion berücksichtigt.
 
 16
 
@@ -798,10 +795,14 @@ und der umweltschonenden Produktion berücksichtigt.
 
 Landwirtschaftsreglement
 
+Art. 53
+Weitere Bedingungen (Art. 18 und 19 LandwG)
+1
+Bei der Gewährung von Darlehen werden die Anforderungen des Naturund Landschaftsschutzes, des Umwelt- und Tierschutzes, der Raumplanung
+und der umweltschonenden Produktion berücksichtigt.
+2
 Das Darlehen wird verweigert, wenn Verpflichtungen eingegangen oder
 Massnahmen ergriffen wurden, bevor ein formeller Entscheid gefällt wird.
-2
-
 Art. 54
 Festlegung des Zinssatzes (Art. 16 und 19 Abs. 2 LandwG)
 1
@@ -836,20 +837,18 @@ b) die Art der Garantien;
 c) die Amortisationsmodalitäten;
 d) gegebenenfalls weitere Bedingungen und Auflagen, insbesondere eine
 allfällige vorzeitige Rückzahlung;
-e) die Einzelheiten der Auszahlung des Darlehens.
-
 17
 
 910.11
 
 Landwirtschaftsreglement
 
+e) die Einzelheiten der Auszahlung des Darlehens.
+3
 Müssen Grundpfandverschreibungen errichtet werden, so gilt der Entscheid
 als Ausweis zur Eintragung der Grundpfandverschreibung im Grundbuch gemäss Artikel 70 des Einführungsgesetzes vom 10. Februar 2012 zum Schweizerischen Zivilgesetzbuch
 4
 …
-3
-
 Art. 57
 Entscheid
 1
@@ -889,15 +888,16 @@ Förderungsmassnahmen – Im Allgemeinen
 Die Leistungen nach Artikel 25 Abs. 1 Bst. b LandwG können in den folgenden Bereichen erbracht werden:
 a) Absatzförderung für landwirtschaftliche Erzeugnisse;
 b) Unterstützungsbeiträge;
-c) Veranstaltungen;
 18
 
 910.11
 
 Landwirtschaftsreglement
 
+c)
 d)
 
+Veranstaltungen;
 Studien und vorbereitende Arbeiten.
 
 Art. 61
@@ -1226,31 +1226,38 @@ Betriebshilfeprogramm für bäuerliche Betriebe in Schwierigkeiten nach Artikel 
 
 Landwirtschaftsreglement
 
-Die kantonalen Unterstützungsmassnahmen bestehen in der Beratung und
-Begleitung von Landwirtschaftsbetrieben in Schwierigkeiten. Sie sollen vor
-allem verhindern, dass auf Sozialhilfemassnahmen im Sinne der entsprechenden Gesetzgebung zurückgegriffen werden muss (Art. 39 Abs. 1 LandwG).
+Die kantonalen Massnahmen bestehen in der Beratung und Begleitung von
+Landwirtschaftsbetrieben in Schwierigkeiten. Sie sollen vor allem verhindern, dass auf Sozialhilfemassnahmen im Sinne der entsprechenden Gesetzgebung zurückgegriffen werden muss (Art. 39 Abs. 1 LandwG).
 3
-Die kantonalen Unterstützungsmassnahmen sind für Landwirtschaftsbetriebe bestimmt, deren Leiterin oder Leiter oder ihnen nahe stehenden Personen
-zur Führung nicht mehr in der Lage sind.
+Diese Begleitmassnahmen sind für Landwirtschaftsbetriebe bestimmt, deren
+Leiterin oder Leiter oder ihnen nahe stehende Personen zur Führung nicht
+mehr in der Lage sind. Sie sind auch dazu bestimmt, die Bewirtschafterinnen
+und Bewirtschafter zu unterstützen, deren Schwierigkeiten nicht mit den üblichen Mitteln und Wegen überwunden werden können.
 2
 
 Art. 88
 
-Kantonale Unterstützungsmassnahmen – Unterstützungsstab für
-Landwirtschaftsbetriebe in Schwierigkeiten
+Kantonale Begleitmassnahmen – Anlaufstelle für Landwirtschaftsbetriebe in Schwierigkeiten
 1
-Es wird ein Unterstützungsstab für Landwirtschaftsbetriebe in Schwierigkeiten (der Stab) eingesetzt.
+Es wird eine Anlaufstelle für Landwirtschaftsbetriebe in Schwierigkeiten
+(Anlaufstelle) eingesetzt.
 2
-Der Stab setzt sich aus einer Vertreterin oder einem Vertreter des LIG, einer
-Vertreterin oder einem Vertreter des Amts und einer Vertreterin oder einem
-Vertreter des Sozialamts zusammen.
+Die Anlaufstelle setzt sich aus einem Aufsichtsorgan (AO) und einer operativen Koordinationsgruppe (OKG) zusammen.
+2a
+Dem AO gehören die Direktorin oder der Direktor des LIG, die Vorsteherin
+oder der Vorsteher des Amts für Landwirtschaft, die Vorsteherin oder der
+Vorsteher des Sozialamts und die Vorsteherin oder der Vorsteher des Amts
+für Lebensmittelsicherheit und Veterinärwesen an.
+2b
+Der OKG gehören je eine Vertreterin oder ein Vertreter des LIG, des Amts
+für Landwirtschaft, des Sozialamts und des Amts für Lebensmittelsicherheit
+und Veterinärwesen an.
 3
-Im Rahmen seiner Beratung und Begleitung kann der Stab Unterstützung
-anfordern insbesondere:
+Im Rahmen ihrer Beratung und Begleitung kann die Anlaufstelle Unterstützung anfordern insbesondere:
 a) von medizinischen Diensten;
 b) vom Psychosozialen Dienst;
 c) vom betreffenden regionalen Sozialdienst;
-d) vom Amt für Lebensmittelsicherheit und Veterinärwesen / Kantonstierärztin oder Kantonstierarzt;
+d) …
 e) vom Amt für Umwelt;
 f)
 von der Kantonspolizei;
@@ -1261,14 +1268,6 @@ vom betreffenden Betreibungsamt und/oder
 j)
 von der Freiburgischen Vereinigung für den landwirtschaftlichen
 Betriebshelferdienst (SECADA).
-4
-Die Vertreterin oder der Vertreter des LIG leitet den Stab. Das LIG führt
-auch dessen Sekretariat.
-Art. 89
-Kantonale Unterstützungsmassnahmen – Verfahren
-1
-Die Verwaltungseinheiten des Staates melden dem Stab unverzüglich, wenn
-ein Landwirtschaftsbetrieb auf kantonale Unterstützungsmassnahmen angewiesen sein könnte.
 
 26
 
@@ -1276,25 +1275,49 @@ ein Landwirtschaftsbetrieb auf kantonale Unterstützungsmassnahmen angewiesen se
 
 Landwirtschaftsreglement
 
-Der Stab prüft, ob für den gemeldeten Betrieb Unterstützungsmassnahmen
+Das LIG übernimmt das Präsidium und führt das Sekretariat der Anlaufstelle, sowohl für das AO als auch für die OKG.
+4
+
+Art. 89
+Kantonale Begleitmassnahmen – Verfahren
+1
+Die Verwaltungseinheiten des Staates melden der Anlaufstelle unverzüglich, wenn ein Landwirtschaftsbetrieb auf kantonale Begleitmassnahmen
+angewiesen sein könnte.
+1a
+Die Anlaufstelle richtet ein Netz von Brückenpersonen ein, die damit beauftragt sind, Notlagen zu erkennen und zu melden, bildet es aus und unterhält es.
+2
+Die Anlaufstelle prüft, ob für den gemeldeten Betrieb Begleitmassnahmen
 in Frage kommen.
 3
-Er erstellt für Landwirtschaftsbetriebe, für die erwiesenermassen Unterstützungsbedarf besteht, einen Sanierungsplan und unterbreitet ihn der Direktion
-zur Genehmigung.
-2
-
+Sie erstellt für Landwirtschaftsbetriebe, für die erwiesenermassen Begleitbedarf besteht, einen Massnahmenplan und informiert die Direktion.
 Art. 90
-Kantonale Unterstützungsmassnahmen – Umsetzung
+Kantonale Begleitmassnahmen – Umsetzung
 1
-Der Sanierungsplan wird mit der Unterstützung aller betroffenen Verwaltungseinheiten umgesetzt.
+Der Massnahmenplan wird mit der Unterstützung aller betroffenen Verwaltungseinheiten umgesetzt.
 2
-Die Verwaltungseinheiten, die gegenüber einem gemeldeten Betrieb einen
-vollstreckbaren Entscheid zu fällen beabsichtigen, unterrichten den Stab vorgängig über die beabsichtigte Massnahme. Dringlichkeitsverfahren bleiben
-vorbehalten.
+Die in der Anlaufstelle vertretenen Verwaltungseinheiten, die gegenüber einem gemeldeten Betrieb einen vollstreckbaren Entscheid zu fällen beabsichtigen, unterrichten die Anlaufstelle vorgängig über die beabsichtigte Massnahme. Dringlichkeitsverfahren bleiben vorbehalten.
 3
 Der Stab koordiniert die Einsätze der betreffenden Verwaltungseinheiten
 Wenn nötig kontaktiert er namentlich die Kantonspolizei, das Friedensgericht, den Oberamtmann, das Betreibungsamt und/oder die Freiburgische
 Vereinigung für den landwirtschaftlichen Betriebshelferdienst (SECADA).
+4
+Falls es für den Massnahmenplan erforderlich ist, ernennt die Anlaufstelle
+einen Mentor, der den Betrieb in Schwierigkeiten eng begleitet. Der Mentor
+und die Anlaufstelle unterzeichnen eine Zusammenarbeitsvereinbarung.
+Art. 90a Kantonale Begleitmassnahmen – Zusammenarbeit
+1
+Die Anlaufstelle arbeitet mit der Freiburgischen Vereinigung für den landwirtschaftlichen Betriebshelferdienst (SECADA) zusammen, namentlich indem sie den Bewirtschafterinnen und Bewirtschaftern eine Unterstützung
+durch diese Vereinigung anbietet.
+2
+Diese Vereinigung kann finanziell unterstützt werden, insbesondere für ihre
+Aufgaben in Notlagen.
+
+27
+
+910.11
+
+Landwirtschaftsreglement
+
 4 Schlussbestimmungen
 Art. 91
 Übergangsrecht – Zuchtförderung
@@ -1313,13 +1336,6 @@ Grundbuch zu ihren Gunsten tragen die folgende Überschrift: Staat Freiburg,
 Amt für Landwirtschaft.
 2
 Für Finanzhilfegesuche in den Bereichen Strukturverbesserungen und soziale Begleitmassnahmen, die zum Zeitpunkt des Inkrafttretens dieses Reglements noch hängig sind, gilt das neue Recht.
-
-27
-
-910.11
-
-Landwirtschaftsreglement
-
 Art. 92a Übergangsrecht – Darlehen aus dem Landwirtschaftsfonds
 1
 Die vor dem Inkrafttreten der Änderung vom 11. November 2013 dieses
@@ -1338,30 +1354,40 @@ b) das Ausführungsreglement vom 28. September 2004 zum Gesetz über
 die örtlichen Landwirtschaftsverantwortlichen (SGF 910.31);
 c) der Beschluss vom 7. Juli 1998 über den landwirtschaftlichen Innovationspreis (SGF 910.44);
 d) der Ausführungsbeschluss vom 20. September 1993 zur Bundesgesetzgebung über den Rebbau und die Einfuhr von Wein (SGF 912.4.11);
-e) das Reglement vom 15. September 1997 über die kontrollierten Ursprungsbezeichnungen der freiburgischen Weine (AOC-Reglement)
-(SGF 912.4.12);
-f)
-der Beschluss vom 12. Juni 2001 über die Bekämpfung des Feuerbrands
-(SGF 912.5.15);
-g) der Beschluss vom 1. März 1988 zur Vorbeugung der durch Wühlmäuse verursachten Schäden (SGF 912.5.41);
-h) der Beschluss vom 29. November 1994 über die Unterstützung des
-Nutz- und Schlachtviehabsatzes (SGF 913.0.16);
-i)
-das Reglement vom 26. Februar 1985 betreffend die amtliche Expertenkommission und das Oberpreisgericht für die Anerkennung und die
-Herdebuchaufnahme des Rindviehs (SGF 913.1.22);
-j)
-die Verordnung vom 30. Oktober 2006 über den kantonalen Sömmerungsbeitrag für 2006 (SGF 913.5.52);
-k) der Ausführungsbeschluss vom 31. Dezember 1963 zum Gesetz vom
-22. November 1963 zur Ergänzung des Einführungsgesetzes vom
-27. November 1962 über Investitionskredite und Betriebshilfe in der
-Landwirtschaft (SGF 915.16);
-l)
-die Verordnung vom 14. Mai 1993 über die Ingenieurhonorare für Bodenverbesserungsarbeiten (SGF 917.116).
+
 28
 
 910.11
 
 Landwirtschaftsreglement
+
+e)
+
+f)
+g)
+h)
+i)
+
+j)
+k)
+
+l)
+
+das Reglement vom 15. September 1997 über die kontrollierten Ursprungsbezeichnungen der freiburgischen Weine (AOC-Reglement)
+(SGF 912.4.12);
+der Beschluss vom 12. Juni 2001 über die Bekämpfung des Feuerbrands
+(SGF 912.5.15);
+der Beschluss vom 1. März 1988 zur Vorbeugung der durch Wühlmäuse verursachten Schäden (SGF 912.5.41);
+der Beschluss vom 29. November 1994 über die Unterstützung des
+Nutz- und Schlachtviehabsatzes (SGF 913.0.16);
+das Reglement vom 26. Februar 1985 betreffend die amtliche Expertenkommission und das Oberpreisgericht für die Anerkennung und die
+Herdebuchaufnahme des Rindviehs (SGF 913.1.22);
+die Verordnung vom 30. Oktober 2006 über den kantonalen Sömmerungsbeitrag für 2006 (SGF 913.5.52);
+der Ausführungsbeschluss vom 31. Dezember 1963 zum Gesetz vom
+22. November 1963 zur Ergänzung des Einführungsgesetzes vom
+27. November 1962 über Investitionskredite und Betriebshilfe in der
+Landwirtschaft (SGF 915.16);
+die Verordnung vom 14. Mai 1993 über die Ingenieurhonorare für Bodenverbesserungsarbeiten (SGF 917.116).
 
 Art. 94
 
@@ -1383,6 +1409,12 @@ Art. 96
 1
 Das Reglement vom 22. März 2005 über die amtliche Vermessung (AVR)
 (SGF 214.6.11) wird wie folgt geändert:
+29
+
+910.11
+
+Landwirtschaftsreglement
+
 ...
 Art. 97
 
@@ -1405,12 +1437,6 @@ Feuerschutz- und Feuerbekämpfungsmassnahmen
 Das Reglement vom 29. Dezember 1967 betreffend die Richtlinien für die
 Gewährung von Beiträgen an die Kosten der Feuerschutz- und Feuerbekämpfungsmassnahmen (SGF 731.0.21) wird wie folgt geändert:
 ...
-29
-
-910.11
-
-Landwirtschaftsreglement
-
 Art. 100
 
 Änderungen und terminologische Anpassungen von Reglementen, Beschlüssen und Verordnungen – Umweltverträglichkeitsprüfungen
@@ -1425,6 +1451,13 @@ Art. 101
 Die Verordnung vom 20. August 2002 über den Bodenschutz (SGF 811.11)
 wird wie folgt geändert:
 ...
+
+30
+
+910.11
+
+Landwirtschaftsreglement
+
 Art. 102
 
 Änderungen und terminologische Anpassungen von Reglementen, Beschlüssen und Verordnungen – Lagerung von Hofdünger
@@ -1445,13 +1478,6 @@ Bodenverbesserungen
 1
 Der Beschluss vom 19. Dezember 1995 über die Kantonsbeiträge an die Bodenverbesserungen (SGF 917.16) wird wie folgt geändert:
 ...
-
-30
-
-910.11
-
-Landwirtschaftsreglement
-
 Art. 105 Terminologische Anpassungen in den Gesetzen
 1
 Die Vollzugsorgane für die amtlichen Publikationen ersetzen gemäss Artikel 24 des Gesetzes vom 16. Oktober 2001 über die Veröffentlichung der Erlasse (VEG) den Ausdruck «Meliorationsamt» in den folgenden Bestimmungen durch «das für die Bodenverbesserungen zuständige Amt» und nehmen
@@ -1496,6 +1522,27 @@ Beschluss
 02.04.2019
 02.04.2019
 02.04.2019
+28.04.2020
+28.04.2020
+28.04.2020
+28.04.2020
+28.04.2020
+28.04.2020
+28.04.2020
+28.04.2020
+28.04.2020
+28.04.2020
+28.04.2020
+28.04.2020
+28.04.2020
+28.04.2020
+28.04.2020
+28.04.2020
+28.04.2020
+28.04.2020
+28.04.2020
+28.04.2020
+28.04.2020
 
 Berührtes Element
 Erlass
@@ -1524,6 +1571,27 @@ Art. 36 Abs. 1, c)
 Art. 37 Abs. 3
 Art. 37 Abs. 3, b)
 Art. 37 Abs. 3, c)
+Art. 52 Abs. 1
+Art. 87 Abs. 2
+Art. 87 Abs. 3
+Art. 88
+Art. 88 Abs. 1
+Art. 88 Abs. 2
+Art. 88 Abs. 2a
+Art. 88 Abs. 2b
+Art. 88 Abs. 3
+Art. 88 Abs. 3, d)
+Art. 88 Abs. 4
+Art. 89
+Art. 89 Abs. 1
+Art. 89 Abs. 1a
+Art. 89 Abs. 2
+Art. 89 Abs. 3
+Art. 90
+Art. 90 Abs. 1
+Art. 90 Abs. 2
+Art. 90 Abs. 4
+Art. 90a
 
 Änderungstyp
 Grunderlass
@@ -1552,6 +1620,29 @@ geändert
 geändert
 geändert
 aufgehoben
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+aufgehoben
+geändert
+Titel geändert
+geändert
+eingefügt
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+
+32
 
 Inkrafttreten
 01.03.2007
@@ -1580,6 +1671,27 @@ Inkrafttreten
 01.04.2019
 01.04.2019
 01.04.2019
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
 
 Quelle (ASF seit 2002)
 2007_044
@@ -1608,45 +1720,31 @@ Quelle (ASF seit 2002)
 2019_023
 2019_023
 2019_023
+2020_044
+2020_044
+2020_044
+2020_044
+2020_044
+2020_044
+2020_044
+2020_044
+2020_044
+2020_044
+2020_044
+2020_044
+2020_044
+2020_044
+2020_044
+2020_044
+2020_044
+2020_044
+2020_044
+2020_044
+2020_044
 
-Inkrafttreten
-01.03.2007
-01.07.2014
-01.10.2009
-01.10.2009
-01.10.2009
-01.07.2014
-01.04.2019
-01.07.2014
-01.04.2019
-01.07.2014
-01.04.2019
-01.04.2019
-01.04.2019
-01.01.2013
-01.01.2013
-01.04.2019
-01.07.2014
+910.11
 
-Quelle (ASF seit 2002)
-2007_044
-2014_052
-2009_108
-2009_108
-2009_108
-2014_052
-2019_023
-2014_052
-2019_023
-2014_052
-2019_023
-2019_023
-2019_023
-2012_122
-2012_115
-2019_023
-2014_052
-
+Landwirtschaftsreglement
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
@@ -1666,6 +1764,36 @@ Art. 29
 Art. 36
 Art. 36 Abs. 1, c)
 Art. 37
+Art. 37 Abs. 3
+Art. 37 Abs. 3, b)
+Art. 37 Abs. 3, c)
+Art. 52
+Art. 52 Abs. 1
+Art. 54
+Art. 56
+Art. 56
+Art. 87 Abs. 2
+Art. 87 Abs. 3
+Art. 88
+Art. 88
+Art. 88 Abs. 1
+Art. 88 Abs. 2
+Art. 88 Abs. 2a
+Art. 88 Abs. 2b
+Art. 88 Abs. 3
+Art. 88 Abs. 3, d)
+Art. 88 Abs. 4
+Art. 89
+Art. 89 Abs. 1
+Art. 89 Abs. 1a
+Art. 89 Abs. 2
+Art. 89 Abs. 3
+Art. 90
+Art. 90 Abs. 1
+Art. 90 Abs. 2
+Art. 90 Abs. 4
+Art. 90a
+Art. 92a
 
 Änderungstyp
 Grunderlass
@@ -1685,6 +1813,36 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+aufgehoben
+geändert
+Titel geändert
+geändert
+eingefügt
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 
 Beschluss
 27.03.2007
@@ -1704,65 +1862,133 @@ Beschluss
 03.12.2012
 02.04.2019
 27.05.2014
-
-32
-
-910.11
-
-Landwirtschaftsreglement
-Berührtes Element
-Art. 37 Abs. 3
-Art. 37 Abs. 3, b)
-Art. 37 Abs. 3, c)
-Art. 52
-Art. 54
-Art. 56
-Art. 56
-Art. 88
-Art. 92a
-
-Änderungstyp
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-
-Beschluss
 02.04.2019
 02.04.2019
 02.04.2019
 11.11.2013
+28.04.2020
 11.11.2013
 11.12.2012
 11.11.2013
+28.04.2020
+28.04.2020
 03.12.2012
+28.04.2020
+28.04.2020
+28.04.2020
+28.04.2020
+28.04.2020
+28.04.2020
+28.04.2020
+28.04.2020
+28.04.2020
+28.04.2020
+28.04.2020
+28.04.2020
+28.04.2020
+28.04.2020
+28.04.2020
+28.04.2020
+28.04.2020
+28.04.2020
 11.11.2013
 
 33
 
 Inkrafttreten
+01.03.2007
+01.07.2014
+01.10.2009
+01.10.2009
+01.10.2009
+01.07.2014
+01.04.2019
+01.07.2014
+01.04.2019
+01.07.2014
+01.04.2019
+01.04.2019
+01.04.2019
+01.01.2013
+01.01.2013
+01.04.2019
+01.07.2014
 01.04.2019
 01.04.2019
 01.04.2019
 01.01.2014
+01.05.2020
 01.01.2014
 01.01.2013
 01.01.2014
+01.05.2020
+01.05.2020
 01.01.2013
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
 01.01.2014
 
 Quelle (ASF seit 2002)
+2007_044
+2014_052
+2009_108
+2009_108
+2009_108
+2014_052
+2019_023
+2014_052
+2019_023
+2014_052
+2019_023
+2019_023
+2019_023
+2012_122
+2012_115
+2019_023
+2014_052
 2019_023
 2019_023
 2019_023
 2013_114
+2020_044
 2013_114
 2012_122
 2013_114
+2020_044
+2020_044
 2012_115
+2020_044
+2020_044
+2020_044
+2020_044
+2020_044
+2020_044
+2020_044
+2020_044
+2020_044
+2020_044
+2020_044
+2020_044
+2020_044
+2020_044
+2020_044
+2020_044
+2020_044
+2020_044
 2013_114

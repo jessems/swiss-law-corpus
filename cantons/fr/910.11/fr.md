@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "910.11"
 title: "Landwirtschaftsreglement"
 lang: "fr"
-version: "2019-04-01"
-source: "https://www.lexfind.ch/tolv/30049/fr"
+version: "2020-05-01"
+source: "https://www.lexfind.ch/tolv/187983/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6266"
 format: "pdf"
 ---
 
 910.11
 Règlement sur l'agriculture (RAgri)
-du 27.03.2007 (version entrée en vigueur le 01.04.2019)
+du 27.03.2007 (version entrée en vigueur le 01.05.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi fédérale du 29 avril 1998 sur l'agriculture et ses ordonnances d'exécution;
@@ -786,7 +786,8 @@ selon d'autres dispositions légales fédérales ou cantonales. Le Fonds n'inter
 Art. 52
 Prêt minimal et maximal
 1
-Il n'est pas accordé de prêts inférieurs à 40'000 francs.
+Il n'est pas accordé de prêts inférieurs à 40'000 francs, excepté pour les
+achats de terres pour lesquels le prêt minimal est fixé à 20'000 francs.
 1bis
 Le montant des prêts ne peut dépasser par projet 40 % de l'investissement
 total, après déduction des éventuelles autres aides publiques. Ce taux peut atteindre 50 % au plus pour les projets communautaires et 70 % au plus pour
@@ -814,18 +815,19 @@ b) la réalisation d'installations et d'infrastructures, ou
 c) la réalisation de projets de construction ou de rénovation d'infrastructures de mise en valeur, d'écoulement et de commercialisation des produits agricoles.
 3
 …
-Art. 55
-Garanties et rang des garanties (art. 22 LAgri)
-1
-Les prêts sont, si possible, consentis contre des garanties réelles. D'autres
-formes de garanties peuvent être liées à l'allocation du prêt, notamment:
-a) la production d'une police d'assurance,
+
 17
 
 910.11
 
 Agriculture – R
 
+Art. 55
+Garanties et rang des garanties (art. 22 LAgri)
+1
+Les prêts sont, si possible, consentis contre des garanties réelles. D'autres
+formes de garanties peuvent être liées à l'allocation du prêt, notamment:
+a) la production d'une police d'assurance,
 b) un cautionnement, ou
 c) un engagement solidaire.
 2
@@ -863,6 +865,13 @@ Contrôle
 1
 Le Service peut procéder, pour vérifier l'affectation des prêts, à des
 contrôles sur l'exploitation. Il les coordonne avec d'autres contrôles, conformément aux principes fixés à l'article 42.
+
+18
+
+910.11
+
+Agriculture – R
+
 Art. 59
 Remboursement
 1
@@ -870,18 +879,11 @@ Les modalités de remboursement sont fixées d'après le genre de la mesure
 proposée et elles tiennent compte de la situation économique du ou de la bénéficiaire.
 2
 Les prêts doivent être remboursés dans un délai maximal de quinze ans, exceptionnellement vingt ans.
-18
-
-910.11
-
-Agriculture – R
-
+3
 Toutefois, le remboursement annuel minimal des prêts est fixé à 3000 francs
 pour les mesures individuelles et à 6000 francs pour les mesures collectives.
 4
 Les remboursements annuels des prêts sont compensés avec les contributions de la Confédération ou du canton versées à l'emprunteur ou à l'emprunteuse.
-3
-
 3.3
 
 Promotion et développement économique (art. 23ss LAgri)
@@ -908,6 +910,13 @@ liés au développement de marchés.
 3
 Les aides aux produits agricoles de proximité doivent permettre à des produits dont la commercialisation et la consommation relèvent de la culture alimentaire locale de demeurer une richesse patrimoniale essentielle pour
 l'image gastronomique et agrotouristique du canton.
+
+19
+
+910.11
+
+Agriculture – R
+
 Art. 62
 Mesures de promotion – Contributions de soutien
 1
@@ -917,24 +926,12 @@ projets auprès d'autres organismes de financement.
 2
 Elles sont en particulier destinées à appuyer:
 a) la notoriété des produits agricoles;
-19
-
-910.11
-
-Agriculture – R
-
-b)
-c)
-d)
-e)
-
-des manifestations de promotion de l'élevage et des techniques de sélection;
-des manifestations destinées à promouvoir l'écoulement des productions
+b) des manifestations de promotion de l'élevage et des techniques de sélection;
+c) des manifestations destinées à promouvoir l'écoulement des productions
 agricoles;
-des initiatives destinées à améliorer la qualité des produits;
-des projets ponctuels de recherche en relation avec la promotion des
+d) des initiatives destinées à améliorer la qualité des produits;
+e) des projets ponctuels de recherche en relation avec la promotion des
 produits agricoles.
-
 Art. 63
 Mesures de promotion – Manifestations événementielles
 1
@@ -960,6 +957,13 @@ constitués de différents partenaires d'une filière de production.
 2
 Les mesures de promotion peuvent être attribuées exceptionnellement à titre
 individuel, uniquement en vue de soutenir des projets novateurs ou le développement de nouveaux produits agricoles.
+
+20
+
+910.11
+
+Agriculture – R
+
 Art. 66
 
 Statut des requérants et requérantes – Complémentarité des mesures de promotion (art. 93 al. 1 let. c LAgr et 23 al. 2 LAgri)
@@ -972,15 +976,8 @@ Modalités procédurales – Demande
 La demande est adressée au Service.
 2
 Elle est accompagnée d'un dossier complet justifiant les mesures de promotion requises.
-20
-
-910.11
-
-Agriculture – R
-
-En principe, elle doit être déposée au plus tard à la fin de l'année, pour l'année suivante.
 3
-
+En principe, elle doit être déposée au plus tard à la fin de l'année, pour l'année suivante.
 Art. 68
 Modalités procédurales – Dossier de la demande
 1
@@ -1010,20 +1007,22 @@ a) de la stratégie commerciale et des objectifs de ventes;
 b) du potentiel commercial;
 c) des capacités de production;
 d) du système de commercialisation;
-e) des capacités financières du requérant ou de la requérante.
-Art. 70
-Fixation du montant de l'aide
-1
-L'aide financière n'excède en principe pas 40 % du total du budget du projet.
-2
-L'aide financière ne peut en principe pas excéder 50'000 francs par projet.
-
 21
 
 910.11
 
 Agriculture – R
 
+e)
+
+des capacités financières du requérant ou de la requérante.
+
+Art. 70
+Fixation du montant de l'aide
+1
+L'aide financière n'excède en principe pas 40 % du total du budget du projet.
+2
+L'aide financière ne peut en principe pas excéder 50'000 francs par projet.
 Art. 71
 Octroi
 1
@@ -1059,15 +1058,10 @@ a) les conditions d'octroi des contributions d'estivage fédérales sont
 réunies;
 b) la production laitière du troupeau est transformée sur l'alpage, sous
 forme de production fromagère;
-c) la production fromagère est attestée par un organe officiel ou par une
-interprofession dont le produit est reconnu;
-d) l'alpage est situé entièrement dans le canton de Fribourg, dans la région
-d'estivage délimitée conformément à la législation fédérale.
-2
-Des surfaces situées en dehors de la zone délimitée selon la lettre d ci-dessus peuvent être considérées comme faisant partie de l'alpage si:
-a)
+c)
 
-elles font partie du complexe d'estivage de l'alpage, et
+la production fromagère est attestée par un organe officiel ou par une
+interprofession dont le produit est reconnu;
 
 22
 
@@ -1075,11 +1069,15 @@ elles font partie du complexe d'estivage de l'alpage, et
 
 Agriculture – R
 
-b)
+d)
 
-elles représentent moins de la moitié de la surface totale située dans la
+l'alpage est situé entièrement dans le canton de Fribourg, dans la région
+d'estivage délimitée conformément à la législation fédérale.
+2
+Des surfaces situées en dehors de la zone délimitée selon la lettre d ci-dessus peuvent être considérées comme faisant partie de l'alpage si:
+a) elles font partie du complexe d'estivage de l'alpage, et
+b) elles représentent moins de la moitié de la surface totale située dans la
 région d'estivage.
-
 Art. 75
 Volume des productions
 1
@@ -1119,6 +1117,13 @@ de la Direction.
 5
 Le ou les projets vainqueurs sont désignés à la majorité des voix. En cas
 d'égalité, la voix de la présidence est prépondérante.
+
+23
+
+910.11
+
+Agriculture – R
+
 Art. 79
 Objet
 1
@@ -1126,17 +1131,8 @@ Les projets et réalisations présentés au prix à l'innovation doivent notamme
 a) les équipements et l'infrastructure des exploitations rurales, ou
 b) l'adaptation des exploitations aux conditions nouvelles de production,
 de commercialisation et de détention des animaux, ou
-23
-
-910.11
-
-Agriculture – R
-
-c)
-d)
-
-la mise en valeur des productions agricoles, ou
-la mise en valeur de productions et de l'utilisation de matières non alimentaires, en particulier en vue du développement des énergies renouvelables, ou
+c) la mise en valeur des productions agricoles, ou
+d) la mise en valeur de productions et de l'utilisation de matières non alimentaires, en particulier en vue du développement des énergies renouvelables, ou
 e) le développement de l'espace rural.
 2
 Le prix à l'innovation est réservé à des projets qui ont été réalisés ou développés de manière prépondérante dans le canton de Fribourg.
@@ -1168,6 +1164,13 @@ b) le semis en bande fraisée;
 c) le semis direct sous litière;
 d) la mise en place et le maintien de la bande herbeuse, aussi longtemps
 qu'elle ne constitue pas un élément des paiements directs de la Confédération.
+
+24
+
+910.11
+
+Agriculture – R
+
 Art. 83
 Conditions d'octroi
 1
@@ -1177,20 +1180,13 @@ ayant conclu avec le Service un contrat d'une durée minimale de cinq ans.
 Par exploitant ou exploitante, on entend toute personne définie comme tel-le
 par l'ordonnance fédérale sur la terminologie agricole et la reconnaissance
 des formes d'exploitation.
-24
-
-910.11
-
-Agriculture – R
-
+3
 L'exploitant ou l'exploitante doit en particulier s'engager à appliquer des méthodes culturales préservant le sol agricole sur les surfaces minimales suivantes:
 a) 1 hectare de semis direct, de semis en bande fraisée et/ou de semis direct sous litière;
 b) 25 ares pour la bande herbeuse.
 4
 Les contributions concernent les parcelles sises en région de plaine au sens
 de la législation fédérale et dont les exploitants ou exploitantes sont au bénéfice des paiements directs.
-3
-
 Art. 84
 Fixation des montants
 1
@@ -1212,6 +1208,13 @@ la contribution
 1
 Le Service peut révoquer la décision d'octroi, résilier le contrat de droit public, réduire le montant de la contribution octroyée et/ou en exiger la restitution totale ou partielle conformément aux dispositions y relatives de la loi
 cantonale sur les subventions.
+
+25
+
+910.11
+
+Agriculture – R
+
 3.4.4
 
 Aides aux exploitations paysannes en difficulté (art. 39 LAgri et 78ss
@@ -1224,79 +1227,101 @@ Les mesures financières cantonales d'aide aux exploitations paysannes en
 difficulté consistent d'abord en la participation financière cantonale au programme d'aide aux exploitations paysannes prévue par la législation fédérale,
 conformément à l'article 21 du présent règlement (art. 39 al. 2 LAgri et 78ss
 LAgr).
-
-25
-
-910.11
-
-Agriculture – R
-
-Les mesures d'assistance cantonales consistent en des prestations de conseil
-et d'accompagnement des exploitations agricoles en difficulté. Elles sont
-principalement destinées à éviter le recours à des mesures d'aide sociale au
-sens de la législation en la matière (art. 39 al. 1 LAgri).
-3
-Les mesures d'assistance cantonales sont destinées aux exploitations agricoles que le ou la chef-fe ou ses proches ne sont plus en mesure de gérer.
 2
-
+Les mesures cantonales consistent en des prestations de conseil et d'accompagnement des exploitations agricoles en difficulté. Elles sont principalement
+destinées à éviter le recours à des mesures d'aide sociale au sens de la législation en la matière (art. 39 al. 1 LAgri).
+3
+Ces mesures d'accompagnement sont destinées aux exploitations agricoles
+que le ou la chef-fe ou ses proches ne sont plus en mesure de gérer. Elles sont
+aussi destinées à soutenir les exploitants et exploitantes dont les difficultés
+sont telles qu'elles ne peuvent être surmontées par les moyens et voies usuels.
 Art. 88
 
-Mesures d'assistance cantonales – Cellule d'assistance aux exploitations agricoles en difficulté
+Mesures cantonales d'accompagnement – Cellule d'accompagnement des exploitations agricoles en difficulté
 1
-Il est institué une Cellule d'assistance aux exploitations agricoles en difficulté (Cellule).
+Il est institué une Cellule d'accompagnement des exploitations agricoles en
+difficulté (ci-après: la Cellule).
 2
-La Cellule est composée d'une personne représentant l'IAG, d'une personne
-représentant le Service et d'une personne représentant le Service de l'action
-sociale.
+La Cellule est composée d'un groupe de supervision hiérarchique (GSH) et
+d'un groupe de coordination opérationnelle (GCO).
+2a
+Le GSH est composé du directeur ou de la directrice de l'IAG, du ou de la
+chef-fe du Service de l'agriculture, du ou de la chef-fe du Service de l'action
+sociale et du ou de la chef-fe du Service de la sécurité alimentaire et des affaires vétérinaires.
+2b
+Le GCO est composé d'une personne représentant l'IAG, d'une personne représentant le Service de l'agriculture, d'une personne représentant le Service
+de l'action sociale et d'une personne représentant le Service de la sécurité alimentaire et des affaires vétérinaires.
 3
-Pour ses activités de conseil et d'accompagnement, la Cellule peut notamment requérir l'appui:
+Pour ses activités de conseil et d'accompagnement, la Cellule peut requérir
+l'appui notamment:
 a) des services médicaux;
 b) du Service psycho-social;
 c) du service social régional concerné;
-d) du Service de la sécurité alimentaire et des affaires vétérinaires, par le
-ou la vétérinaire cantonal-e;
-e) du Service de l'environnement;
-f)
-de la Police cantonale;
-g) de la justice de paix;
-h) du préfet concerné;
-i)
-de l'office des poursuites concerné et/ou
-j)
-de l'Association fribourgeoise d'entraide et de dépannage en agriculture
-(SECADA).
-4
-La Cellule est présidée par la personne représentant l'IAG. L'IAG en assume
-aussi le secrétariat.
-Art. 89
-Mesures d'assistance cantonales – Procédure
-1
-Les unités administratives de l'Etat annoncent sans retard à la Cellule les exploitations agricoles susceptibles de pouvoir bénéficier des mesures d'assistance cantonales.
-2
-La Cellule examine si les exploitations annoncées peuvent bénéficier des
-mesures d'assistance.
+d)
+e)
+
+…
+du Service de l'environnement;
 26
 
 910.11
 
 Agriculture – R
 
-Elle établit, pour les exploitations dont le besoin d'assistance est avéré, un
-plan de mesures d'assainissement et le propose à la Direction, pour approbation.
-3
+f)
+g)
+h)
+i)
+j)
 
-Art. 90
-Mesures d'assistance cantonales – Mise en œuvre
+de la Police cantonale;
+de la justice de paix;
+du préfet concerné;
+de l'office des poursuites concerné et/ou
+de l'Association fribourgeoise d'entraide et de dépannage en agriculture
+(SECADA).
+4
+L'IAG assure la présidence et le secrétariat de la Cellule, aussi bien pour le
+GSH et que pour le GCO.
+Art. 89
+Mesures cantonales d'accompagnement – Procédure
 1
-Le plan d'assainissement est mis en œuvre avec l'aide de toutes les unités
-administratives intéressées.
+Les unités administratives de l'Etat annoncent sans retard à la Cellule les exploitations agricoles susceptibles de pouvoir bénéficier des mesures cantonales d'accompagnement.
+1a
+La Cellule met en place, forme et entretient un réseau de sentinelles chargées de détecter et de lui annoncer les situations de détresse.
 2
-Sous réserve des procédures urgentes, les unités administratives qui envisagent de rendre des décisions contraignantes à l'encontre d'une exploitation
-annoncée informent préalablement la Cellule du contenu de la mesure envisagée.
+La Cellule examine si les exploitations annoncées peuvent bénéficier des
+mesures d'accompagnement.
+3
+Elle établit, pour les exploitations dont le besoin d'accompagnement est avéré, un plan de mesures et en informe la Direction.
+Art. 90
+Mesures cantonales d'accompagnement – Mise en œuvre
+1
+Le plan de mesures est mis en œuvre avec l'aide de toutes les unités administratives intéressées.
+2
+Sous réserve des procédures urgentes, les unités administratives qui sont
+membres de la Cellule et qui envisagent de rendre des décisions contraignantes à l'encontre d'une exploitation annoncée informent préalablement la
+Cellule du contenu de la mesure envisagée.
 3
 La Cellule coordonne alors l'intervention des unités administratives susceptibles d'être concernées. En cas de besoin, elle prend notamment contact avec
 la Police cantonale, la justice de paix, le préfet, l'office des poursuites et/ou
 l'Association fribourgeoise d'entraide et de dépannage en agriculture (SECADA).
+4
+Si le plan de mesures le nécessite, la Cellule nomme un mentor afin d'ac compagner de manière étroite l'exploitation en difficulté. Le mentor et la Cellule signent une convention de collaboration.
+
+27
+
+910.11
+
+Agriculture – R
+
+Art. 90a Mesures cantonales d'accompagnement – Collaboration
+1
+La Cellule collabore avec l'Association fribourgeoise d'entraide et de dépannage en agriculture (SECADA), notamment en proposant aux exploitants et
+exploitantes un soutien par le biais de cette Association.
+2
+Cette Association peut être soutenue financièrement, notamment pour ses
+tâches de dépannages d'urgence.
 4
 
 Dispositions finales
@@ -1319,13 +1344,6 @@ Fribourg, Service de l'agriculture.
 Les demandes d'aides financières en matière d'améliorations des structures
 et de mesures d'accompagnement social qui sont pendantes lors de l'entrée en
 vigueur du présent règlement sont soumises au nouveau droit.
-
-27
-
-910.11
-
-Agriculture – R
-
 Art. 92a Droit transitoire – Prêts octroyés par le Fonds rural
 1
 Les prêts octroyés par le Fonds rural avant l'entrée en vigueur de la modification du 11 novembre 2013 du présent règlement sont soumis à l'ancien
@@ -1338,38 +1356,49 @@ Abrogations
 Sont abrogés:
 a) l'arrêté du 3 mai 1994 d'exécution des législations fédérale et cantonale
 instituant des mesures de politique agricole (RSF 910.21);
-b) le règlement du 28 septembre 2004 d'exécution de la loi instituant des
-préposés locaux de l'agriculture (RSF 910.31);
-c) l'arrêté du 7 juillet 1998 relatif au prix à l'innovation agricole (RSF
-910.44);
-d) l'arrêté du 20 septembre 1993 d'application de la législation fédérale sur
-la viticulture et l'importation de vin (RSF 912.4.11);
-e) le règlement du 15 septembre 1997 sur les appellations d'origine contrôlées des vins fribourgeois (règlement AOC) (RSF 912.4.12);
-f)
-l'arrêté du 12 juin 2001 instituant des mesures de lutte contre le feu bactérien (RSF 912.5.15);
-g) l'arrêté du 1er mars 1988 concernant la prévention des dégâts causés par
-les campagnols terrestres (RSF 912.5.41);
-h) l'arrêté du 29 novembre 1994 relatif au soutien à l'écoulement du bétail
-de rente et de boucherie (RSF 913.0.16);
-i)
-le règlement du 26 février 1985 concernant la commission officielle
-d'experts et le jury supérieur pour l'approbation et l'admission du bétail
-bovin au herd-book (RSF 913.1.22);
-j)
-l'ordonnance du 30 octobre 2006 fixant le montant de la contribution
-cantonale à l'estivage pour l'exercice 2006 (RSF 913.5.52);
-k) l'arrêté du 31 décembre 1963 d'exécution de la loi du 22 novembre 1963
-complétant la loi d'application du 27 novembre 1962 sur les crédits d'investissements dans l'agriculture et l'aide aux exploitations paysannes
-(RSF 915.16);
-l)
-l'ordonnance du 14 mai 1993 relative aux honoraires des ingénieurs
-pour les travaux d'améliorations foncières (RSF 917.116).
 
 28
 
 910.11
 
 Agriculture – R
+
+b)
+c)
+d)
+e)
+f)
+g)
+h)
+i)
+
+j)
+k)
+
+l)
+
+le règlement du 28 septembre 2004 d'exécution de la loi instituant des
+préposés locaux de l'agriculture (RSF 910.31);
+l'arrêté du 7 juillet 1998 relatif au prix à l'innovation agricole (RSF
+910.44);
+l'arrêté du 20 septembre 1993 d'application de la législation fédérale sur
+la viticulture et l'importation de vin (RSF 912.4.11);
+le règlement du 15 septembre 1997 sur les appellations d'origine contrôlées des vins fribourgeois (règlement AOC) (RSF 912.4.12);
+l'arrêté du 12 juin 2001 instituant des mesures de lutte contre le feu bactérien (RSF 912.5.15);
+l'arrêté du 1er mars 1988 concernant la prévention des dégâts causés par
+les campagnols terrestres (RSF 912.5.41);
+l'arrêté du 29 novembre 1994 relatif au soutien à l'écoulement du bétail
+de rente et de boucherie (RSF 913.0.16);
+le règlement du 26 février 1985 concernant la commission officielle
+d'experts et le jury supérieur pour l'approbation et l'admission du bétail
+bovin au herd-book (RSF 913.1.22);
+l'ordonnance du 30 octobre 2006 fixant le montant de la contribution
+cantonale à l'estivage pour l'exercice 2006 (RSF 913.5.52);
+l'arrêté du 31 décembre 1963 d'exécution de la loi du 22 novembre 1963
+complétant la loi d'application du 27 novembre 1962 sur les crédits d'investissements dans l'agriculture et l'aide aux exploitations paysannes
+(RSF 915.16);
+l'ordonnance du 14 mai 1993 relative aux honoraires des ingénieurs
+pour les travaux d'améliorations foncières (RSF 917.116).
 
 Art. 94
 
@@ -1384,6 +1413,12 @@ Modifications et adaptations terminologiques de règlements, arrêtés et ordonn
 1
 L'ordonnance du 9 juillet 2002 désignant les unités administratives des Directions du Conseil d'Etat et de la Chancellerie d'Etat (RSF 122.0.13) est modifiée comme il suit:
 ...
+29
+
+910.11
+
+Agriculture – R
+
 Art. 96
 
 Modifications et adaptations terminologiques de règlements, arrêtés et ordonnances – Mensuration officielle
@@ -1414,12 +1449,6 @@ défense contre l'incendie
 Le règlement du 29 décembre 1967 sur les normes d'octroi de subsides pour
 dépenses concernant les mesures de prévention et de défense contre l'incendie
 (RSF 731.0.21) est modifié comme il suit:
-29
-
-910.11
-
-Agriculture – R
-
 ...
 Art. 100
 
@@ -1435,6 +1464,12 @@ Modifications et adaptations terminologiques de règlements, arrêtés et ordonn
 1
 L'ordonnance du 20 août 2002 sur la protection des sols (RSF 811.11) est
 modifiée comme il suit:
+30
+
+910.11
+
+Agriculture – R
+
 ...
 Art. 102
 
@@ -1457,13 +1492,6 @@ foncières
 1
 L'arrêté du 19 décembre 1995 concernant les subventions cantonales en faveur d'améliorations foncières (RSF 917.16) est modifié comme il suit:
 ...
-
-30
-
-910.11
-
-Agriculture – R
-
 Art. 105 Adaptations terminologiques dans des lois
 1
 Les organes chargés des publications officielles procèdent, conformément à
@@ -1514,6 +1542,27 @@ Elément touché
 02.04.2019
 02.04.2019
 02.04.2019
+28.04.2020
+28.04.2020
+28.04.2020
+28.04.2020
+28.04.2020
+28.04.2020
+28.04.2020
+28.04.2020
+28.04.2020
+28.04.2020
+28.04.2020
+28.04.2020
+28.04.2020
+28.04.2020
+28.04.2020
+28.04.2020
+28.04.2020
+28.04.2020
+28.04.2020
+28.04.2020
+28.04.2020
 
 Acte
 Art. 10
@@ -1541,6 +1590,27 @@ Art. 36 al. 1, c)
 Art. 37 al. 3
 Art. 37 al. 3, b)
 Art. 37 al. 3, c)
+Art. 52 al. 1
+Art. 87 al. 2
+Art. 87 al. 3
+Art. 88
+Art. 88 al. 1
+Art. 88 al. 2
+Art. 88 al. 2a
+Art. 88 al. 2b
+Art. 88 al. 3
+Art. 88 al. 3, d)
+Art. 88 al. 4
+Art. 89
+Art. 89 al. 1
+Art. 89 al. 1a
+Art. 89 al. 2
+Art. 89 al. 3
+Art. 90
+Art. 90 al. 1
+Art. 90 al. 2
+Art. 90 al. 4
+Art. 90a
 
 Type de
 modification
@@ -1570,6 +1640,29 @@ modifié
 modifié
 modifié
 abrogé
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+abrogé
+modifié
+titre modifié
+modifié
+introduit
+modifié
+modifié
+titre modifié
+modifié
+modifié
+introduit
+introduit
+
+32
 
 Entrée en
 vigueur
@@ -1599,29 +1692,29 @@ vigueur
 01.04.2019
 01.04.2019
 01.04.2019
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
 
 Source (ROF depuis 2002)
-
-Entrée en
-vigueur
-01.03.2007
-01.07.2014
-01.10.2009
-01.10.2009
-01.10.2009
-01.07.2014
-01.04.2019
-01.07.2014
-01.04.2019
-01.07.2014
-01.04.2019
-01.04.2019
-01.04.2019
-01.01.2013
-01.01.2013
-
-Source (ROF depuis 2002)
-
 2007_044
 2009_108
 2009_108
@@ -1648,7 +1741,31 @@ Source (ROF depuis 2002)
 2019_023
 2019_023
 2019_023
+2020_044
+2020_044
+2020_044
+2020_044
+2020_044
+2020_044
+2020_044
+2020_044
+2020_044
+2020_044
+2020_044
+2020_044
+2020_044
+2020_044
+2020_044
+2020_044
+2020_044
+2020_044
+2020_044
+2020_044
+2020_044
 
+910.11
+
+Agriculture – R
 Tableau des modifications – Par article
 Elément touché
 Acte
@@ -1666,6 +1783,38 @@ Art. 17
 Art. 19 al. 2
 Art. 29
 Art. 36
+Art. 36 al. 1, c)
+Art. 37
+Art. 37 al. 3
+Art. 37 al. 3, b)
+Art. 37 al. 3, c)
+Art. 52
+Art. 52 al. 1
+Art. 54
+Art. 56
+Art. 56
+Art. 87 al. 2
+Art. 87 al. 3
+Art. 88
+Art. 88
+Art. 88 al. 1
+Art. 88 al. 2
+Art. 88 al. 2a
+Art. 88 al. 2b
+Art. 88 al. 3
+Art. 88 al. 3, d)
+Art. 88 al. 4
+Art. 89
+Art. 89 al. 1
+Art. 89 al. 1a
+Art. 89 al. 2
+Art. 89 al. 3
+Art. 90
+Art. 90 al. 1
+Art. 90 al. 2
+Art. 90 al. 4
+Art. 90a
+Art. 92a
 
 Type de
 modification
@@ -1684,6 +1833,38 @@ abrogé
 abrogé
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+abrogé
+modifié
+titre modifié
+modifié
+introduit
+modifié
+modifié
+titre modifié
+modifié
+modifié
+introduit
+introduit
+introduit
 
 Adoption
 27.03.2007
@@ -1701,9 +1882,92 @@ Adoption
 02.04.2019
 11.12.2012
 03.12.2012
+02.04.2019
+27.05.2014
+02.04.2019
+02.04.2019
+02.04.2019
+11.11.2013
+28.04.2020
+11.11.2013
+11.12.2012
+11.11.2013
+28.04.2020
+28.04.2020
+03.12.2012
+28.04.2020
+28.04.2020
+28.04.2020
+28.04.2020
+28.04.2020
+28.04.2020
+28.04.2020
+28.04.2020
+28.04.2020
+28.04.2020
+28.04.2020
+28.04.2020
+28.04.2020
+28.04.2020
+28.04.2020
+28.04.2020
+28.04.2020
+28.04.2020
+11.11.2013
 
-32
+33
 
+Entrée en
+vigueur
+01.03.2007
+01.07.2014
+01.10.2009
+01.10.2009
+01.10.2009
+01.07.2014
+01.04.2019
+01.07.2014
+01.04.2019
+01.07.2014
+01.04.2019
+01.04.2019
+01.04.2019
+01.01.2013
+01.01.2013
+01.04.2019
+01.07.2014
+01.04.2019
+01.04.2019
+01.04.2019
+01.01.2014
+01.05.2020
+01.01.2014
+01.01.2013
+01.01.2014
+01.05.2020
+01.05.2020
+01.01.2013
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.01.2014
+
+Source (ROF depuis 2002)
 2007_044
 2014_052
 2009_108
@@ -1719,75 +1983,35 @@ Adoption
 2019_023
 2012_122
 2012_115
-
-910.11
-
-Agriculture – R
-Elément touché
-Art. 36 al. 1, c)
-Art. 37
-Art. 37 al. 3
-Art. 37 al. 3, b)
-Art. 37 al. 3, c)
-Art. 52
-Art. 54
-Art. 56
-Art. 56
-Art. 88
-Art. 92a
-
-Type de
-modification
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-
-Adoption
-02.04.2019
-27.05.2014
-02.04.2019
-02.04.2019
-02.04.2019
-11.11.2013
-11.11.2013
-11.12.2012
-11.11.2013
-03.12.2012
-11.11.2013
-
-33
-
-Entrée en
-vigueur
-01.04.2019
-01.07.2014
-01.04.2019
-01.04.2019
-01.04.2019
-01.01.2014
-01.01.2014
-01.01.2013
-01.01.2014
-01.01.2013
-01.01.2014
-
-Source (ROF depuis 2002)
 2019_023
 2014_052
 2019_023
 2019_023
 2019_023
 2013_114
+2020_044
 2013_114
 2012_122
 2013_114
+2020_044
+2020_044
 2012_115
+2020_044
+2020_044
+2020_044
+2020_044
+2020_044
+2020_044
+2020_044
+2020_044
+2020_044
+2020_044
+2020_044
+2020_044
+2020_044
+2020_044
+2020_044
+2020_044
+2020_044
+2020_044
 2013_114
