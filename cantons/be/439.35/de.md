@@ -1,91 +1,54 @@
 ---
 jurisdiction: "BE"
 number: "439.35"
-title: "Regierungsratsbeschluss betreffend die Vereinbarung über die Mobilität von Schülerinnen und Schülern in den Regionen Pays-d'Enhaut und Saanenland"
+title: "Regierungsratsbeschluss betreffend den Beitritt zur Vereinbarung über den Sprachaustausch von Schülerinnen und Schülern in den Regionen Pays-d'Enhaut und Obersimmental-Saanen"
 lang: "de"
-version: "2004-08-01"
-source: "https://www.lexfind.ch/tolv/112170/de"
+version: "2020-05-01"
+source: "https://www.lexfind.ch/tolv/253607/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20809"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Regierungsratsbeschluss betreffend den Beitritt zur Vereinbarung über den Sprachaustausch von Schülerinnen und Schülern in den Regionen Pays-d'Enhaut und Obersimmental-Saanen
 
-439.35
-
-Regierungsratsbeschluss
-betreffend die Vereinbarung über die Mobilität von Schülerinnen und
-Schülern in den Regionen Pays-d’Enhaut und Saanenland
-vom 13.10.2004 (Stand 01.08.2004)
+vom 29.04.2020 (Stand 01.05.2020)
 
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 88 Absatz 4 der Verfassung des Kantons Bern vom 6. Juni
-1993 (KV1)) und auf Artikel 58 des Volksschulgesetzes vom 19. März 1992
-(VSG2)),
-auf Antrag der Erziehungsdirektion,
+
+gestützt auf Artikel 88 Absatz 4 der Verfassung des Kantons Bern vom 6. Juni 1993 (KV)[^1],
+
+auf Antrag der Bildungs- und Kulturdirektion,
+
 beschliesst:
-Art. 1
-1
-Der Regierungsrat genehmigt die unter der BSG-Nummer 439.35-1 veröffentlichte, von den Erziehungsdirektionen der Kantone Bern und Waadt beantragte
-Vereinbarung über die Mobilität von Schülerinnen und Schülern in den Regionen Pays-d’Enhaut und Saanenland.
-Art. 2
-1
-Dieser Beschluss tritt nach Genehmigung der genannten Vereinbarung durch
-die Regierung des Kantons Waadt rückwirkend am 1. August 2004 in Kraft.
-Art. 3
-1
-Er ist in die Bernische Gesetzessammlung aufzunehmen.
 
-Bern, 13. Oktober 2004
+###### Art. 1
 
-1)
+<sup>1</sup> Der Kanton Bern tritt der unter der BAG-Nummer 20-041 veröffentlichten Vereinbarung vom 29. April 2020 über den Sprachaustausch von Schülerinnen und Schülern in den Regionen Pays-d'Enhaut und Obersimmental-Saanen bei.
 
-Im Namen des Regierungsrates
-Die Präsidentin: Egger-Jenzer
-Der Staatsschreiber: Nuspliger
+###### Art. 2 Aufhebung eines Erlasses
 
-BSG 101.1
-BSG 432.210
-* Änderungstabellen am Schluss des Erlasses
-04-74
-2)
+<sup>1</sup> Der Regierungsratsbeschluss vom 13. Oktober 2004 betreffend die Vereinbarung über die Mobilität von Schülerinnen und Schülern in den Regionen Pays-d'Enhaut und Saanenland[^2] wird aufgehoben.
 
-439.35
+###### Art. 3 Inkrafttreten, ausserordentliche Veröffentlichung
 
-2
+<sup>1</sup> Dieser Beschluss tritt am 1. Mai 2020 in Kraft.
+
+<sup>2</sup> Er ist in Anwendung von Artikel 7 und 8 des Publikationsgesetzes vom 18. Januar 1993 (PuG)[^3] amtlich zu veröffentlichen (ausserordentliche Veröffentlichung).
+
+Bern, 29. April 2020 Im Namen des Regierungsrates Der Präsident: Ammann Der Staatschreiber: Auer
 
 Änderungstabelle - nach Beschluss
-Beschluss
-13.10.2004
 
-Inkrafttreten
-01.08.2004
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-BAG-Fundstelle
-04-74
-
-3
-
-439.35
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 29.04.2020 | 01.05.2020 | Erlass | Erstfassung | 20-040 |
 
 Änderungstabelle - nach Artikel
-Element
-Erlass
 
-Beschluss
-13.10.2004
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 29.04.2020 | 01.05.2020 | Erstfassung | 20-040 |
 
-Inkrafttreten
-01.08.2004
-
-Änderung
-Erstfassung
-
-BAG-Fundstelle
-04-74
+[^1]: BSG 101.1
+[^2]: BSG 439.35
+[^3]: BSG 103.1
