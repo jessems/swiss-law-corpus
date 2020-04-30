@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "651.116"
 title: "Weisungen über die Hegejagd auf Steinwild"
 lang: "de"
-version: "2016-05-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/651.116/versions/1059/show_as_json"
+version: "2020-05-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/651.116/versions/1423/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13941"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Weisungen<br>über die Hegejagd auf Steinwild
 
-vom 24.03.2016 (Stand 01.05.2016)
+vom 03.04.2020 (Stand 01.05.2020)
 
 Das Bau- und Raumentwicklungsdepartement des Kantons Obwalden erlässt,
 
@@ -23,53 +23,98 @@ folgende Weisungen:
 
 ###### Art. 1 Grundsatz
 
-<sup>1</sup> In den Steinbockkolonien im Kanton kann vom 1. September bis 30. November im Einvernehmen mit den Nachbarkantonen eine Hegejagd auf Steinwild durchgeführt werden.
+<sup>1</sup> In den Steinbockkolonien im Kanton Obwalden kann vom 1. September bis 30. Oktober im Einvernehmen mit den Nachbarkantonen eine Hegejagd auf Steinwild durchgeführt werden.
 
-<sup>2</sup> Das Amt für Wald und Landschaft ernennt die jagdberechtigten Jägerinnen und Jäger und weist ihnen die Kolonien zu.
+<sup>2</sup> Das Amt für Wald und Landschaft ernennt die jagdberechtigten Jägerinnen und Jäger gemäss Art. 2 dieser Weisungen.
 
-<sup>3</sup> Die Steinwildjagd wird von der Wildhut betreut und in den eidgenössischen Jagdbanngebieten von der Wildhut begleitet. Sie richtet sich nach den Hegemassnahmen und dem Abschussplan des Bundesamtes für Umwelt (BAFU).
+<sup>3</sup> Die Zuteilung der Tiere erfolgt durch das Los und gilt nur für das betreffende Jahr. Durch das Los wird den gesuchstellenden Personen ein Steinwild (Steingeiss oder Steinbock) einer bestimmten Alters- und Geschlechtsklasse in einer bestimmten Kolonie zugewiesen.
 
-<sup>4</sup> Die Steinwildjägerin bzw. der Steinwildjäger soll Gelegenheit erhalten, je einmal eine Steingeiss und einen Steinbock zu erlegen. Es stehen ihr bzw. ihm grundsätzlich zwei Jagdperioden zu.
+<sup>4</sup> Die Jägerin bzw. der Jäger soll Gelegenheit erhalten, je eine Steingeiss und einen Steinbock zu erlegen. Auch nach erfüllter Jagd auf Steingeiss und Steinbock können sich die Jägerinnen und Jäger erneut für die Hegejagd melden.
 
 ###### Art. 2 Voraussetzungen
 
-<sup>1</sup> Für die Hegejagd auf Steinwild werden Jägerinnen und Jäger berücksichtigt, die in den letzten zehn Jahren mindestens achtmal das Hoch- oder Niederjagdpatent im Kanton gelöst haben, mindestens 45 Jahre alt sind, den Wohnsitz im Kanton haben und sich über einen Versicherungsnachweis mit einer Deckungssumme von mindestens zwei Millionen Franken sowie einen Treffsicherheitsnachweis ausweisen können.
+<sup>1</sup> Für die Hegejagd auf Steinwild können Jägerinnen und Jäger berücksichtigt werden, die in den letzten zehn Jahren mindestens achtmal das Hochjagdpatent im Kanton gelöst haben, mindestens 40 Jahre alt sind, Wohnsitz im Kanton haben und sich über einen Versicherungsnachweis mit einer Deckungssumme von mindestens zwei Millionen Franken sowie einen Treffsicherheitsnachweis ausweisen können.
 
-<sup>2</sup> Jägerinnen und Jäger, die bereits früher einen Steinbock und eine Steingeiss erlegen konnten oder nach Anmeldung freiwillig auf die Steinwildjagd verzichtet haben, werden nicht mehr berücksichtigt.
+<sup>2</sup> Melden sich mehr Jägerinnen und Jäger an, als für die Hegejagd auf Steinwild notwendig, trifft das Amt für Wald und Landschaft eine Auswahl für die Zulassung gemäss folgenden Kriterien:
 
-<sup>3</sup> Pro angemeldeter Jagdperiode hat sich die Steinwildjägerin bzw. der Steinwildjäger mindestens an fünf Tagen an der Steinwildjagd zu beteiligen. Kann der Abschuss trotzdem nicht erfüllt werden, so wird sie bzw. er noch einmal zur Steinwildjagd zugelassen.
+- a. Erste Priorität haben Jägerinnen und Jäger, die noch keine oder erst eine Hegejagd auf Steinwild im Kanton erfüllt haben. Unter ihnen geniessen diejenigen Jägerinnen und Jäger das Vorrecht, die mehr Hochjagden in Obwalden ausgeübt haben. Bei gleicher Anzahl ausgeübter Hochjagden entscheidet das höhere Alter.
+- b. Zweite Priorität geniessen Jägerinnen und Jäger, die zwei Hegejagden auf Steinwild im Kanton erfüllt haben. Unter ihnen geniessen diejenigen Jägerinnen und Jäger das Vorrecht, die mehr Hochjagden in Obwalden ausgeübt haben. Bei gleicher Anzahl ausgeübter Hochjagden entscheidet das höhere Alter.
+- c. Dritte Priorität geniessen Jägerinnen und Jäger, die drei Hegejagden auf Steinwild im Kanton erfüllt haben usw.
 
-<sup>4</sup> Melden sich mehr Jägerinnen und Jäger an, als für die Hegejagd auf Steinwild notwendig, so entscheidet das höhere Alter.
+<sup>3</sup> Schriftliche Entschuldigungen für die Nichtinangriffnahme der Jagd können in begründeten Fällen bis 30. August entgegengenommen werden. Als Begründung werden Unfall und Krankheit mit entsprechendem Arztzeugnis akzeptiert.
 
-<sup>5</sup> Anmeldungen für die Steinwildjagd sind jeweils bis 1. Juni schriftlich an das Amt für Wald und Landschaft zu richten.
+###### Art. 3 Publikation und Anmeldung
 
-###### Art. 3 Vorgehen bei der Jagd
+<sup>1</sup> Die Ausschreibung der Hegejagd auf Steinwild erfolgt im Amtsblatt.
 
-<sup>1</sup> Die Jägerin bzw. der Jäger hat den Abschuss mit der zugeteilten Wildhut zu vereinbaren.
+<sup>2</sup> Das Datum der Auslosung und Instruktion wird in derselben Amtsblattpublikation bekanntgegeben.
 
-<sup>2</sup> Es darf nur das von der Wildhut zugewiesene Steinwild erlegt werden.
+<sup>3</sup> Anmeldungen für die Steinwildjagd sind jeweils bis 31. Mai schriftlich an das Amt für Wald und Landschaft zu richten. Das Amt für Wald und Landschaft stellt ein Gesuchsformular zur Verfügung.
 
-<sup>3</sup> Das erlegte Steinwild ist sauber ausgeweidet innert 24 Stunden der Wildhut vorzuweisen. Das Gesäuge der Steingeiss darf nicht aufgeschnitten oder beseitigt sein.
+###### Art. 4 Auslosung
 
-###### Art. 4 Anwendbares Recht
+<sup>1</sup> Die Anzahl der Jägerinnen und Jäger, die zur Auslosung zugelassen werden, entspricht der Zahl der zu erlegenden Steinböcke und Steingeissen.
 
-<sup>1</sup> Nebst diesen Vorschriften sind die eidgenössischen und kantonalen Jagdbestimmungen zu beachten. Ausgenommen sind die Einschränkungen betreffend die zeitlichen Fahrverbote in den Ausführungsbestimmungen über die Jagdausübung.
+<sup>2</sup> Die Jägerin bzw. der Jäger muss bei der Auslosung persönlich anwesend sein.
+
+<sup>3</sup> Wird ein Los von der Jägerin oder dem Jäger nicht angenommen, gilt die Jagd dennoch als erfüllt.
+
+<sup>4</sup> Die Auslosung erfolgt in folgender Reihenfolge:
+
+- a. Zuteilung der Steinböcke an die gesuchstellenden Jägerinnen und Jäger, die bisher eine Steingeiss und noch keinen Steinbock erlegt haben;
+- b. Zuteilung der Steingeissen an die gesuchstellenden Jägerinnen und Jäger, die bisher einen Steinbock und noch keine Steingeiss erlegt haben;
+- c. Zuteilung der verbliebenen Steinböcke und Steingeissen an die gesuchstellenden Jägerinnen und Jäger, die bisher noch kein Steinwild erlegt haben;
+- d. Zuteilung des noch nicht zugelosten Steinwilds an die weiteren zugelassenen Jägerinnen und Jäger.
+
+<sup>5</sup> Den jagdberechtigten Personen steht es bis zur offiziellen Beendigung der Auslosung frei, untereinander einen Tausch des Loses innerhalb der zugelosten Geschlechtsklasse vorzunehmen.
+
+###### Art. 5 Ausbildungspflicht
+
+<sup>1</sup> Nach der Auslosung ist eine vom Amt organisierte Ausbildung vollständig zu besuchen. Die Ausbildung besteht aus einer Instruktion (am Abend der Auslosung) sowie aus einer begleiteten Exkursion (1 Tag) in eine Steinwildkolonie.
+
+<sup>2</sup> Werden die Ausbildungsbedingungen bis zum 20. August nicht oder nur teilweise erfüllt, wird das Patent für die Hegejagd auf Steinwild nicht ausgestellt, aber die Jagd gilt als erfüllt.
+
+###### Art. 6 Vorgehen bei der Jagd
+
+<sup>1</sup> Es darf nur das zugewiesene Steinwild erlegt werden.
+
+<sup>2</sup> Die jagdberechtigte Person kann den Abschuss in der zugewiesenen Kolonie selbstständig durchführen.
+
+<sup>3</sup> Ist für die Jagd das Betreten eines Schutzgebietes notwendig, ist das Betreten täglich und vorgängig mit der Wildhut abzusprechen.
+
+<sup>4</sup> Das erlegte Steinwild ist sauber ausgeweidet innert 24 Stunden der Wildhut vorzuweisen. Das Gesäuge der Steingeiss darf nicht aufgeschnitten oder beseitigt sein.
+
+<sup>5</sup> Auch wenn das Steinwild nicht erlegt werden kann, gilt die Jagd als erfüllt.
+
+###### Art. 7 Anwendbares Recht
+
+<sup>1</sup> Nebst diesen Vorschriften sind die eidgenössischen und kantonalen Jagdbestimmungen zu beachten. Die zeitlichen Beschränkungen für die Benützung eines Motorfahrzeuges oder Motorfahrrades zu Jagdzwecken gemäss den Ausführungsbestimmungen über die Jagdausübung gelten nicht.
 
 <sup>2</sup> Das Amt für Wald und Landschaft orientiert die für die Steinwildjagd ernannten Jägerinnen und Jäger über die einschlägigen Bestimmungen.
 
-OGS 2016, 29
+**Informationen zum Erlass**
+
+Ursprüngliche Fundstelle: OGS 2020, 12
+
+Ursprüngliches Inkrafttreten: 1. Mai 2020
+
+Aufgehobener Erlass:
+
+Weisungen über die Hegejagd auf Steinwild vom 24. März 2016 (OGS 2016, 29)
+
+OGS 2020, 12
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
-| 24.03.2016 | 01.05.2016 | Erlass | Erstfassung | OGS 2016, 29 |
+| 03.04.2020 | 01.05.2020 | Erlass | Erstfassung | OGS 2020, 12 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
-| Erlass | 24.03.2016 | 01.05.2016 | Erstfassung | OGS 2016, 29 |
+| Erlass | 03.04.2020 | 01.05.2020 | Erstfassung | OGS 2020, 12 |
 
 [^1]: SR 922.0
 [^2]: SR 922.01
