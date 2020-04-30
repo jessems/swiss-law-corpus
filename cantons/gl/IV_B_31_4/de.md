@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV B/31/4"
 title: "Verordnung über die Beurteilung, die Promotion und den Übertritt der Lernenden an der Volksschule"
 lang: "de"
-version: "2011-08-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/31/4/versions/771/show_as_json"
+version: "2020-05-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/31/4/versions/2155/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6816"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Beurteilung, die Promotion und den Übertritt der Lernenden
 
 (Promotionsverordnung)
 
-Vom 23.11.2010 (Stand 01.08.2011)
+Vom 23.11.2010 (Stand 01.05.2020)
 
 Der Regierungsrat,
 
@@ -200,6 +200,10 @@ verordnet:
 
 <sup>2</sup> Sie ersetzt die Verordnung vom 1. August 2003 über die Beurteilung, die Promotion und den Übertritt der Lernenden an der Volksschule.
 
+###### Art. 23 \* Sonderbestimmung während der COVID-19-Pandemie
+
+<sup>1</sup> In Abweichung von Artikel 5 Absatz 2 werden am Ende des Schuljahres 2019/2020 Jahreszeugnisse ausgestellt. Das Zeugnis wird mit dem Hinweis versehen, dass im zweiten Semester nur eingeschränkt Präsenzunterricht stattgefunden hat.
+
 SBE XI/7 484
 
 # Änderungstabelle - Nach Beschluss
@@ -207,11 +211,13 @@ SBE XI/7 484
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 23.11.2010 | 01.08.2011 | Erlass | Erstfassung | SBE XI/7 484 |
+| 21.04.2020 | 01.05.2020 | Art. 23 | eingefügt | SBE 2020 10 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 23.11.2010 | 01.08.2011 | Erstfassung | SBE XI/7 484 |
+| Art. 23 | 21.04.2020 | 01.05.2020 | eingefügt | SBE 2020 10 |
 
 [^1]: GS IV B/1/3
