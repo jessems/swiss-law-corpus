@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "416.212"
 title: "Ausführungsbestimmungen über die Berufsmaturitätsschule"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/68287/de"
+version: "2020-05-01"
+source: "https://www.lexfind.ch/tolv/187944/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13321"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 416.212
 Ausführungsbestimmungen
 über die Berufsmaturitätsschule
-vom 22. August 2006 (Stand 1. August 2015)
+vom 22. August 2006 (Stand 1. Mai 2020)
 Der Regierungsrat des Kantons Obwalden,
 in Ausführung von Artikel 25 des Bundesgesetzes über die Berufsbildung
 vom 13. Dezember 20021) und der Verordnung über die eidgenössische
@@ -68,9 +68,9 @@ c. * Wirtschaft und Dienstleistungen Typ: Dienstleistungen;
 d. * Gesundheit und Soziales.
 4
 
-Der Regierungsrat legt auf Antrag des Bildungs- und Kulturdepartements
-auf Grund der Nachfrage die Anzahl der Klassen und die Durchführung
-der Angebote nach Absatz 3 fest.
+Das Bildungs- und Kulturdepartement legt aufgrund der Nachfrage die
+Anzahl der Klassen und die Durchführung der Angebote nach Absatz 3
+fest. *
 Art. 3
 
 Zuordnung
@@ -89,8 +89,8 @@ Der Berufsmaturitätsunterricht ist für Studierende mit Wohnsitz im
 Kanton Obwalden unentgeltlich.
 2
 
-Für Studierende anderer Kantone wird der entsprechende Betrag
-gemäss interkantonaler Vereinbarungen dem Wohnortskanton in Rechnung gestellt.
+Für Studierende anderer Kantone wird der entsprechende Betrag gemäss interkantonaler Vereinbarungen dem Wohnortskanton in Rechnung
+gestellt.
 3
 
 Die Studierenden tragen die Kosten für Lehrmittel, Schulmaterial, Exkursionen und Reisespesen für den Schulbesuch.
@@ -262,8 +262,7 @@ b. * …
 Die Aufnahmeprüfung entfällt, wenn: *
 a.
 der Abschluss der Berufslehre nicht länger als zwei Kalenderjahre,
-bezogen auf den Unterrichtsbeginn der Berufsmaturitätsschule,
-zurückliegt und bei der Abschlussprüfung ein Notendurchschnitt von
+bezogen auf den Unterrichtsbeginn der Berufsmaturitätsschule, zurückliegt und bei der Abschlussprüfung ein Notendurchschnitt von
 5,0 oder mehr erzielt worden ist;
 b.
 der Gesuchsteller oder die Gesuchstellerin vor nicht mehr als einem
@@ -288,8 +287,7 @@ Die Aufnahmeprüfung wird durch Lehrpersonen des Berufs- und Weiterbildungszentr
 3
 
 Der Prüfungsstoff entspricht dem geforderten Wissen am Schluss der
-Sekundarschule und umfasst je nach Berufsmaturitäts-Richtung die
-Fächer Deutsch, Französisch, Englisch, Geometrie, Algebra und Arithmetik.
+Sekundarschule und umfasst je nach Berufsmaturitäts-Richtung die Fächer Deutsch, Französisch, Englisch, Geometrie, Algebra und Arithmetik.
 4
 
 …*
@@ -475,8 +473,8 @@ Art. 28
 Berufsmaturitätszeugnis
 (Art. 28 BMV) *
 
-Wer die vorgeschriebene Ausbildung der Berufsmaturitätsschule am Berufs- und Weiterbildungszentrum besucht und die Berufsmaturitätsprüfung
-erfolgreich bestanden hat, erhält das eidgenössische Berufsmaturitätszeugnis.
+Wer die vorgeschriebene Ausbildung der Berufsmaturitätsschule am
+Berufs- und Weiterbildungszentrum besucht und die Berufsmaturitätsprüfung erfolgreich bestanden hat, erhält das eidgenössische Berufsmaturitätszeugnis.
 2
 
 …*
@@ -544,7 +542,8 @@ geändert durch
 - Nachtrag vom 12. August 2008, in Kraft seit 1. Januar 2009 (OGS 2008,
 62),
 - Nachtrag vom 10. März 2015, in Kraft seit 1. August 2015 (OGS 2015,
-13 und 15)
+13 und 15),
+- Nachtrag vom 30. März 2020, in Kraft seit 1. Mai 2020 (OGS 2020, 9)
 
 10
 
@@ -802,6 +801,7 @@ Fundstelle
 10.03.2015
 10.03.2015
 10.03.2015
+30.03.2020
 
 01.08.2015
 01.08.2015
@@ -836,6 +836,7 @@ Fundstelle
 01.08.2015
 01.08.2015
 01.08.2015
+01.05.2020
 
 Art. 14
 Art. 15
@@ -870,6 +871,7 @@ Art. 27 Abs. 6
 Art. 28
 Art. 28 Abs. 2
 Art. 28 Abs. 3
+Art. 2 Abs. 4
 
 aufgehoben
 Titel geändert
@@ -904,6 +906,7 @@ aufgehoben
 Titel geändert
 aufgehoben
 aufgehoben
+geändert
 
 OGS 2015, 13
 OGS 2015, 13
@@ -938,6 +941,7 @@ OGS 2015, 13
 OGS 2015, 13
 OGS 2015, 13
 OGS 2015, 13
+OGS 2020, 9
 
 12
 
@@ -965,6 +969,7 @@ Art. 2 Abs. 3, b.
 Art. 2 Abs. 3, c.
 Art. 2 Abs. 3, d.
 Art. 2 Abs. 3, d.
+Art. 2 Abs. 4
 Art. 5 Abs. 1, a.
 Art. 5 Abs. 1, b.
 Art. 5 Abs. 1, e.
@@ -991,7 +996,6 @@ a.
 Art. 12 Abs. 1,
 b.
 Art. 12 Abs. 2
-Art. 13 Abs. 4
 
 22.08.2006
 10.03.2015
@@ -1004,6 +1008,7 @@ Art. 13 Abs. 4
 10.03.2015
 12.08.2008
 10.03.2015
+30.03.2020
 10.03.2015
 10.03.2015
 10.03.2015
@@ -1038,6 +1043,7 @@ Art. 13 Abs. 4
 01.08.2015
 01.01.2009
 01.08.2015
+01.05.2020
 01.08.2015
 01.08.2015
 01.08.2015
@@ -1071,6 +1077,7 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
 geändert
 aufgehoben
 aufgehoben
@@ -1106,6 +1113,7 @@ OGS 2015, 13
 OGS 2015, 13
 OGS 2008, 62
 OGS 2015, 13
+OGS 2020, 9
 OGS 2015, 13
 OGS 2015, 13
 OGS 2015, 13
@@ -1138,15 +1146,11 @@ aufgehoben
 OGS 2015, 13
 
 10.03.2015
-10.03.2015
 
-01.08.2015
 01.08.2015
 
 eingefügt
-aufgehoben
 
-OGS 2015, 13
 OGS 2015, 13
 13
 
@@ -1162,6 +1166,7 @@ Inkrafttreten
 
 Fundstelle
 
+Art. 13 Abs. 4
 Art. 14
 Art. 15
 Art. 15 Abs. 1
@@ -1229,6 +1234,7 @@ Art. 28 Abs. 3
 10.03.2015
 10.03.2015
 10.03.2015
+10.03.2015
 
 01.08.2015
 01.08.2015
@@ -1263,7 +1269,9 @@ Art. 28 Abs. 3
 01.08.2015
 01.08.2015
 01.08.2015
+01.08.2015
 
+aufgehoben
 aufgehoben
 Titel geändert
 geändert
@@ -1298,6 +1306,7 @@ Titel geändert
 aufgehoben
 aufgehoben
 
+OGS 2015, 13
 OGS 2015, 13
 OGS 2015, 13
 OGS 2015, 13
