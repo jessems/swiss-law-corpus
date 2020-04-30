@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV B/31/4"
 title: "Verordnung über die Beurteilung, die Promotion und den Übertritt der Lernenden an der Volksschule"
 lang: "de"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/33449/de"
+version: "2020-05-01"
+source: "https://www.lexfind.ch/tolv/194042/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6816"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ IV B/31/4
 Verordnung über die Beurteilung, die Promotion und
 den Übertritt der Lernenden an der Volksschule
 (Promotionsverordnung)
-Vom 23. November 2010 (Stand 1. August 2011)
+Vom 23. November 2010 (Stand 1. Mai 2020)
 
 Der Regierungsrat,
 gestützt auf die Artikel 18 Absatz 4 sowie 47 des Gesetzes vom 6. Mai 2001
@@ -193,7 +193,8 @@ Für die Promotion zählen in der Sachkompetenz:
 a.
 an der Ober- und Realschule die folgenden vier Bereichsnoten:
 1.
-Sprache: Durchschnitt aller Sprachfächer, wobei Deutsch doppelt zählt,
+Sprache: Durchschnitt aller Sprachfächer, wobei
+Deutsch doppelt zählt,
 2.
 Mathematik,
 3.
@@ -201,8 +202,10 @@ Mensch und Umwelt,
 4.
 Gestalten, Musik, Sport;
 5.
-Lernende der Ober- und Realschule sind unter Vorbehalt von Artikel 10 Absatz 1 definitiv promoviert, wenn die Notensumme
-mindestens 16 beträgt und nicht mehr als ein Bereich ungenügend ist;
+Lernende der Ober- und Realschule sind unter Vorbehalt
+von Artikel 10 Absatz 1 definitiv promoviert, wenn die
+Notensumme mindestens 16 beträgt und nicht mehr als
+ein Bereich ungenügend ist;
 b.
 an der Sekundarschule die folgenden vier Bereiche:
 1.
@@ -222,7 +225,9 @@ IV B/31/4
 
 Art. 13
 
-Lernende der Sekundarschule sind unter Vorbehalt von Artikel 10 Absatz 1 definitiv promoviert, wenn die Notensumme mindestens 24 beträgt und nicht mehr als einer der vier Bereiche un genügend ist.
+Lernende der Sekundarschule sind unter Vorbehalt von
+Artikel 10 Absatz 1 definitiv promoviert, wenn die Notensumme mindestens 24 beträgt und nicht mehr als einer
+der vier Bereiche ungenügend ist.
 Provisorische Promotion; Nichtpromotion
 
 Sind die Promotionsbedingungen nicht erfüllt, werden Lernende provisorisch promoviert.
@@ -341,4 +346,64 @@ Promotion und den Übertritt der Lernenden an der Volksschule.
 1
 2
 
+Art. 23 *
+
+Sonderbestimmung während der COVID-19-Pandemie
+
+In Abweichung von Artikel 5 Absatz 2 werden am Ende des Schuljahres
+2019/2020 Jahreszeugnisse ausgestellt. Das Zeugnis wird mit dem Hinweis
+versehen, dass im zweiten Semester nur eingeschränkt Präsenzunterricht
+stattgefunden hat.
+1
+
 6
+
+IV B/31/4
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+21.04.2020
+
+01.05.2020
+
+Art. 23
+
+eingefügt
+
+SBE 2020 10
+
+7
+
+IV B/31/4
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
+Art. 23
+
+21.04.2020
+
+01.05.2020
+
+eingefügt
+
+SBE 2020 10
+
+8
