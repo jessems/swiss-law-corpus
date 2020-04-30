@@ -4,8 +4,8 @@ sr: "946.202.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/302"
 title: "Verordnung vom 13. Mai 2015 über die Ausfuhr und Vermittlung von Gütern zur Internet- und Mobilfunküberwachung (VIM)"
 lang: "de"
-version: "2019-05-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/302/20190513/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-302-20190513-de-pdf-a.pdf"
+version: "2020-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/302/20200501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-302-20200501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zur Internet- und Mobilfunküberwachung
 946.202.3
 
 (VIM)1
-vom 13. Mai 2015 (Stand am 13. Mai 2019)
+vom 13. Mai 2015 (Stand am 1. Mai 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 184 Absatz 3 der Bundesverfassung2,
@@ -77,12 +77,10 @@ Bewilligungspflicht
 1 Die Ausfuhr der im Anhang aufgeführten Güter zur Internet- und Mobilfunküber-
 
 wachung bedarf für jedes Bestimmungsland einer Einzelbewilligung des Staatssekretariats für Wirtschaft (SECO).
-2 Die Übertragung von Immaterialgütern, einschliesslich Knowhow, und die Ein-
-
-räumung von Rechten daran bedürfen für jedes Bestimmungsland einer Einzelbewilligung des SECO.
+2 Die Übertragung von Immaterialgütern, einschliesslich Knowhow, und die Einräumung von Rechten daran bedürfen für jedes Bestimmungsland einer Einzelbewilligung des SECO.
 3 Die Vermittlung bedarf für jedes Bestimmungsland einer Einzelbewilligung des
-SECO.
 
+SECO.
 Art. 4
 
 Voraussetzungen für die Erteilung einer Einzelbewilligung
@@ -142,9 +140,7 @@ Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom
 SR 946.202
 SR 946.202.1
 
-Ausfuhr und Vermittlung von Gütern zur Internet- und Mobilfunküberwachung. V
-
-946.202.3
+Ausfuhr und Vermittlung von Gütern zur Internet- und Mobilfunküberwachung. V 946.202.3
 
 2 Die Einzelbewilligung kann widerrufen werden, wenn die daran geknüpften Be-
 
@@ -193,9 +189,8 @@ oder annehmen muss, dass er sie direkt oder indirekt an einen Endempfänger
 weiterleitet, an den sie nicht geliefert werden dürfen.
 
 2 In schweren Fällen ist die Strafe Freiheitsstrafe von einem bis zu fünf Jahren.
-3 Wird die Tat fahrlässig begangen, so ist die Strafe Geldstrafe bis zu 180 Tagessät-
+3 Wird die Tat fahrlässig begangen, so ist die Strafe Geldstrafe bis zu 180 Tagessätzen.
 
-zen.
 Art. 10
 
 Gerichtsbarkeit
@@ -267,21 +262,20 @@ SR 946.202.1
 Eingefügt durch Ziff. I der V vom 17. April 2019, in Kraft seit 13. Mai 2019
 (AS 2019 1291).
 
-Ausfuhr und Vermittlung von Gütern zur Internet- und Mobilfunküberwachung. V
+Ausfuhr und Vermittlung von Gütern zur Internet- und Mobilfunküberwachung. V 946.202.3
 
-946.202.3
-
-Anhang
+Anhang13
 (Art. 1 und 3)
 
 Güter zur Internet- und Mobilfunküberwachung
-Als Güter zur Internet- und Mobilfunküberwachung gelten die folgenden im Anhang 2 der GKV13 unter den nachstehenden Exportkontrollnummern (EKN) aufgeführten Waren, Technologien und Softwareprodukte:
+Als Güter zur Internet- und Mobilfunküberwachung gelten die folgenden in Anhang 2 GKV14 unter den nachstehenden Exportkontrollnummern (EKN) aufgeführten Waren, Technologien und Softwareprodukte:
 
 13
+14
 
 1.
 
-4A005, 4D004, 4E001, 5A001.f, 5A001.j, 5A002.a.2;
+4A005, 4D004, 4E001.c, 5A001.f, 5A001.j, 5A004;
 
 2.
 
@@ -293,12 +287,14 @@ Als Güter zur Internet- und Mobilfunküberwachung gelten die folgenden im Anhan
 
 4.
 
-5D002, sofern Software zur EKN 5A002.a.2 betroffen ist;
+5D002, sofern Software zur EKN 5A004 betroffen ist;
 
 5.
 
-5E002, sofern Technologie zur EKN 5A002.a.2 betroffen ist.
+5E002, sofern Technologie zur EKN 5A004 betroffen ist.
 
+Fassung gemäss Ziff. I der V des WBF vom 25. Febr. 2020, in Kraft seit 1. Mai 2020
+(AS 2020 827).
 SR 946.202.1
 
 5

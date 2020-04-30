@@ -4,8 +4,8 @@ sr: "946.202.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/302"
 title: "Ordonnance du 13 mai 2015 sur l'exportation et le courtage de biens destinés à la surveillance d'Internet et des communications mobiles (OSIC)"
 lang: "fr"
-version: "2019-05-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/302/20190513/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-302-20190513-fr-pdf-a.pdf"
+version: "2020-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/302/20200501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-302-20200501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance
 sur l’exportation et le courtage de biens destinés à la
 surveillance d’Internet et des communications mobiles
 (OSIC)1
-du 13 mai 2015 (Etat le 13 mai 2019)
+du 13 mai 2015 (Etat le 1er mai 2020)
 
 Le Conseil fédéral suisse,
 vu l’art. 184, al. 3, de la Constitution2,
@@ -53,8 +53,7 @@ la recherche scientifique fondamentale, qui sont nécessaires au développement,
 
 c.
 
-courtage: la création des conditions essentielles en vue de passer des
-contrats, ou la conclusion elle-même de contrats, lorsque les prestations sont
+courtage: la création des conditions essentielles en vue de passer des contrats, ou la conclusion elle-même de contrats, lorsque les prestations sont
 fournies par des tiers, quel que soit le lieu où se trouvent les biens.
 
 Art. 3
@@ -63,12 +62,12 @@ Régime du permis
 
 1 L’exportation des biens destinés à la surveillance d’Internet et des communications
 
-mobiles qui sont mentionnés en annexe requiert, pour chaque Etat de destination, un
-permis individuel délivré par le Secrétariat d’Etat à l’économie (SECO).
+mobiles qui sont mentionnés en annexe requiert, pour chaque État de destination, un
+permis individuel délivré par le Secrétariat d’État à l’économie (SECO).
 RO 2015 1527
 1
-Nouvelle teneur selon le ch. I de l’O du 17 avr. 2019, en vigueur depuis le
-13 mai 2019 (RO 2019 1291).
+Nouvelle teneur selon le ch. I de l’O du 17 avr. 2019, en vigueur depuis
+le 13 mai 2019 (RO 2019 1291).
 2
 RS 101
 
@@ -79,10 +78,9 @@ RS 101
 Commerce extérieur
 
 2 Le transfert de biens immatériels, y compris le savoir-faire, et la concession de
-
-droits y afférents requièrent, pour chaque Etat de destination, un permis individuel
+droits y afférents requièrent, pour chaque État de destination, un permis individuel
 délivré par le SECO.
-3 Le courtage requiert, pour chaque Etat de destination, un permis individuel délivré
+3 Le courtage requiert, pour chaque État de destination, un permis individuel délivré
 
 par le SECO.
 Art. 4
@@ -109,7 +107,7 @@ Refus du permis individuel
 
 a.
 
-les biens qui doivent être exportés ou faire l’objet d’un courtage seront utilisés par le destinataire final comme moyens de répression; ou que
+les biens qui doivent être exportés ou faire l’objet d’un courtage seront utilisés par le destinataire final comme moyens de répression, ou que
 
 b.
 
@@ -131,11 +129,6 @@ sorte que les conditions du refus, mentionnées à l’art. 6, sont remplies.
 2 Il peut être retiré si les conditions et les charges dont il est assorti ne sont pas
 
 observées.
-Art. 8
-
-Procédure d’octroi du permis
-
-La procédure d’octroi du permis est régie par les art. 27 et 287 OCB8.
 
 3
 4
@@ -144,8 +137,8 @@ La procédure d’octroi du permis est régie par les art. 27 et 287 OCB8.
 
 2
 
-Le renvoi a été adapté au 1er juil. 2016 en application de l’art. 12 al. 2 de la L du
-18 juin 2004 sur les publications officielles (RS 170.512).
+Le renvoi a été adapté au 1er juil. 2016 en application de l’art. 12 al. 2 de la L
+du 18 juin 2004 sur les publications officielles (RS 170.512).
 RS 946.202.1
 RS 946.202
 RS 946.202.1
@@ -153,9 +146,14 @@ RS 946.202.1
 Exportation et courtage de biens destinés à la surveillance
 d’Internet et des communications mobiles. O
 
-Art. 9
+Art. 8
 
 946.202.3
+
+Procédure d’octroi du permis
+
+La procédure d’octroi du permis est régie par les art. 27 et 287 OCB8.
+Art. 9
 
 Dispositions pénales
 
@@ -216,23 +214,22 @@ Confiscation de matériel
 Le juge prononce, alors même qu’aucune personne déterminée n’est punissable, la
 confiscation du matériel en cause si aucune garantie ne peut être donnée pour une
 utilisation ultérieure conforme au droit. Le matériel confisqué ainsi que le produit
-éventuel de sa liquidation sont dévolus à la Confédération, sous réserve de l’application de la loi fédérale du 19 mars 2004 sur le partage des valeurs patrimoniales
-confisquées9.
 7
 8
-9
 
-Le renvoi a été adapté au 1er juil. 2016 en application de l’art. 12 al. 2 de la L du
-18 juin 2004 sur les publications officielles (RS 170.512).
+Le renvoi a été adapté au 1er juil. 2016 en application de l’art. 12 al. 2 de la L
+du 18 juin 2004 sur les publications officielles (RS 170.512).
 RS 946.202.1.
-RS 312.4
 
 3
 
 946.202.3
-Art. 12
 
 Commerce extérieur
+
+éventuel de sa liquidation sont dévolus à la Confédération, sous réserve de l’application de la loi fédérale du 19 mars 2004 sur le partage des valeurs patrimoniales
+confisquées9.
+Art. 12
 
 Voies de droit
 
@@ -261,12 +258,14 @@ jusqu’au 12 mai 2019.
 
 2023.12
 
+9
 10
 11
 12
 
 4
 
+RS 312.4
 RS 946.202
 RS 946.202.1
 Introduit par le ch. I de l’O du 17 avr. 2019, en vigueur depuis le 13 mai 2019
@@ -276,40 +275,41 @@ Exportation et courtage de biens destinés à la surveillance
 d’Internet et des communications mobiles. O
 
 946.202.3
-Annexe
+Annexe13
 (art. 1 et 3)
 
-Biens destinés à la surveillance d’Internet et
-des communications mobiles
+Biens destinés à la surveillance d’Internet
+et des communications mobiles
 Sont considérés comme des biens destinés à la surveillance d’Internet et des communications mobiles les marchandises, les technologies et les logiciels mentionnés à
-l’annexe 2 OCB13 sous les numéros de liste suivants:
+l’annexe 2 de OCB14 sous les numéros de contrôle à l’exportation (NCE) suivants:
 
 13
+14
 
 1.
 
-4A005, 4D004, 4E001, 5A001.f, 5A001.j, 5A002.a.2;
+4A005, 4D004, 4E001.c, 5A001.f, 5A001.j, 5A004;
 
 2.
 
-5D001, pour autant que les logiciels liés aux numéros 5A001.f et 5A001.j
-soient concernés;
+5D001, pour autant que les logiciels liés aux NCE 5A001.f et 5A001.j soient
+concernés;
 
 3.
 
-5E001, pour autant que les technologies liées aux numéros 5A001.f et
-5A001.j soient concernées;
+5E001, pour autant que les technologies liées aux NCE 5A001.f et 5A001.j
+soient concernées;
 
 4.
 
-5D002, pour autant que les logiciels liés au numéro 5A002.a.2 soient
-concernés;
+5D002, pour autant que les logiciels liés au NCE 5A004 soient concernés;
 
 5.
 
-5E002, pour autant que les technologies liées au numéro 5A002.a.2 soient
-concernées.
+5E002, pour autant que les technologies liées au NCE 5A004 soient concernées.
 
+Nouvelle teneur selon le ch. I de l’O du DEFR du 25 fév. 2020, en vigueur depuis
+le 1er mai 2020 (RO 2020 827).
 RS 946.202.1
 
 5
