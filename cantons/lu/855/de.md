@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "855"
 title: "Ruhetags- und Ladenschlussgesetz"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/184831/de"
+version: "2020-05-01"
+source: "https://www.lexfind.ch/tolv/237168/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11049"
 format: "pdf"
 ---
@@ -12,10 +12,10 @@ format: "pdf"
 Nr. 855
 Ruhetags- und Ladenschlussgesetz
 (RLG)
-vom 23. November 1987 (Stand 1. Januar 2010)
+vom 23. November 1987 (Stand 1. Mai 2020)
 
 Der Grosse Rat des Kantons Luzern,
-nach Einsicht in die Botschaft des Regierungsrates vom 5. Mai 1987 1,
+nach Einsicht in die Botschaft des Regierungsrates vom 5. Mai 19871,
 beschliesst:
 
 1 Allgemeine Bestimmungen *
@@ -69,9 +69,9 @@ Nr. 855
 
 3
 
-Für Tankstellen angegliederte Verkaufsgeschäfte mit einer ordentlichen Verkaufsfläche
-von höchstens 100 m² kommen die §§ 5 Unterabsatz c, 14 und 15 Absatz 1 nicht zur Anwendung. Diese Geschäfte sind jeden Tag spätestens um 22 Uhr zu schliessen.
-Im Zweifelsfall entscheidet die Luzerner Polizei 2, ob eine Verkaufsstelle unter dieses
+Für Tankstellen angegliederte Verkaufsgeschäfte mit einer ordentlichen Verkaufsfläche von höchstens 100 m² kommen die §§ 5 Unterabsatz c, 14 und 15 Absatz 1 nicht zur
+Anwendung. Diese Geschäfte sind jeden Tag spätestens um 22 Uhr zu schliessen.
+Im Zweifelsfall entscheidet die Luzerner Polizei2, ob eine Verkaufsstelle unter dieses
 Gesetz fällt oder nicht.
 4
 
@@ -110,8 +110,8 @@ Hohe Feiertage sind der Karfreitag, der Ostersonntag, der Pfingstsonntag, der Ei
 § 3*
 
 Verkaufsgeschäfte
-Verkaufsgeschäfte sind vor allem Laden- und Etagengeschäfte, Warenhäuser, Magazine, Verkaufsareale, Ausleihen, Ablagen, Coiffeurgeschäfte, Banken, fahrende Läden und
-Geschäftsstellen jeder Art mit Waren- oder Dienstleistungsangeboten für Konsumentinnen und Konsumenten.
+Verkaufsgeschäfte sind vor allem Laden- und Etagengeschäfte, Warenhäuser, Magazine, Verkaufsareale, Ausleihen, Ablagen, Coiffeurgeschäfte, Banken, fahrende Läden
+und Geschäftsstellen jeder Art mit Waren- oder Dienstleistungsangeboten für Konsumentinnen und Konsumenten.
 1
 
 § 4
@@ -151,7 +151,8 @@ a.
 jede Betätigung, die Lärm oder Störung im Übermass verursacht,
 b.
 die Arbeit in industriellen, kaufmännischen, gewerblichen und landwirtschaftlichen Betrieben sowie in öffentlichen Verwaltungen,
-c. * das Offenhalten der Verkaufsgeschäfte und das Bedienen der Kundinnen und Kunden, mit Ausnahme an Mariä Empfängnis von 8 bis 18.30 Uhr,
+c. * das Offenhalten der Verkaufsgeschäfte und das Bedienen der Kundinnen und
+Kunden, mit Ausnahme an Mariä Empfängnis von 8 bis 18.30 Uhr,
 d. * die Durchführung von öffentlichen Verkäufen jeder Art, namentlich im Wanderhandel oder an Versteigerungen,
 e.* …
 1
@@ -173,8 +174,8 @@ f.
 die Durchführung des Feldschiessens,
 g.
 Schiessveranstaltungen, namentlich zur Erfüllung des obligatorischen Schiessens,
-von 8 bis 12 Uhr, sofern der Gottesdienst nicht gestört wird; vorbehalten bleibt § 9
-Absatz 2,
+von 8 bis 12 Uhr, sofern der Gottesdienst nicht gestört wird; vorbehalten bleibt §
+9 Absatz 2,
 h.
 Nothilfe-Arbeiten.
 i.* …
@@ -198,8 +199,7 @@ a.
 Verkaufsgeschäfte offenzuhalten und Kundinnen und Kunden zu bedienen in
 Gemeinden mit ausgedehnten Berggebieten,
 b.
-Werbeveranstaltungen, Ausstellungen, Vorführungen und dergleichen durchzuführen, wobei je nach Veranstaltung jede Verkaufstätigkeit, der Verkauf mit direkter
-Warenabgabe und selbst die Bestellungsaufnahme untersagt werden können.
+Werbeveranstaltungen, Ausstellungen, Vorführungen und dergleichen durchzuführen, wobei je nach Veranstaltung jede Verkaufstätigkeit, der Verkauf mit direkter Warenabgabe und selbst die Bestellungsaufnahme untersagt werden können.
 2
 Die Dienststelle Wirtschaft und Arbeit4 kann vorübergehende oder dauernde Arbeit an
 öffentlichen Ruhetagen bewilligen, wenn ein dringendes Bedürfnis besteht.
@@ -222,20 +222,11 @@ sowie traditionelle Schiessanlässe von 12 bis 20 Uhr gestatten.
 Ausnahmsweise kann die Gemeinde Schiessveranstaltungen statt von 8 bis 12 Uhr gemäss § 6 Absatz 1g von 12 bis 18 Uhr während 4 Stunden gestatten.
 3
 
-Die Gemeinde kann speziell auf den Tourismus ausgerichteten Verkaufsgeschäften, wie
-Geschäften, die Uhren, Bijouterie, Broderie, Bücher, Souvenirs oder Sportartikel anbieten, in Zeiten erheblichen Fremdenverkehrs gestatten, von 8 bis 20 Uhr offenzuhalten.
+Die Gemeinde kann speziell auf den Tourismus ausgerichteten Verkaufsgeschäften,
+wie Geschäften, die Uhren, Bijouterie, Broderie, Bücher, Souvenirs oder Sportartikel anbieten, in Zeiten erheblichen Fremdenverkehrs gestatten, von 8 bis 20 Uhr offenzuhalten.
 4
 
 Die Gemeinde kann gestatten, die Verkaufsgeschäfte an zwei Sonntagen im Jahr offenzuhalten, wobei ein Sonntag auf den Monat Dezember fallen muss.
-
-4
-
-Bezeichnung gemäss Änderung der Verordnung SRL Nr. 37 vom 13. Februar 2004, in Kraft seit dem
-1. April 2004 (G 2004 76).
-
-Nr. 855
-
-5
 
 3 Gewährleistung der Ruhe an hohen Feiertagen
 § 10
@@ -246,11 +237,25 @@ a.
 Sportveranstaltungen sowie Übungen der Schiessvereine,
 b.* …
 c. * Veranstaltungen des Unterhaltungsgewerbes, wie Schaustellungen und dergleichen,5
-d.
-das Offenhalten von Spiellokalen,
-e.
-der Flugbetrieb auf den zivilen Flugplätzen und auf den Modellflugplätzen.
 1
+
+4
+
+5
+
+Bezeichnung gemäss Änderung der Verordnung SRL Nr. 37 vom 13. Februar 2004, in Kraft seit dem
+1. April 2004 (G 2004 76).
+Gemäss Änderung vom 27. Januar 1997, in Kraft seit dem 1. Juni 1997 (G 1997 133), wurden die
+Unterabsätze b aufgehoben sowie c neu gefasst.
+
+Nr. 855
+d.
+e.
+
+5
+
+das Offenhalten von Spiellokalen,
+der Flugbetrieb auf den zivilen Flugplätzen und auf den Modellflugplätzen.
 
 § 11
 
@@ -280,41 +285,34 @@ Werktagen
 
 Allgemeine Schliessungszeiten
 Am Abend sind die Verkaufsgeschäfte spätestens zu schliessen:
-a.
-von Montag bis Freitag um 18.30 Uhr,
-b.
-am Samstag um 16 Uhr,
-c.
-am Vorabend eines öffentlichen Ruhetages mit Ausnahme des Sonntags um 17
-Uhr.
-1
-
-5
-
-6
-
-Gemäss Änderung vom 27. Januar 1997, in Kraft seit dem 1. Juni 1997 (G 1997 133), wurden die
-Unterabsätze b aufgehoben sowie c neu gefasst.
-Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003
-(G 2003 89), wurde in den §§ 13 und 19 die Bezeichnung «Sicherheitsdepartement» durch «Justizund Sicherheitsdepartement» ersetzt.
-
-6
+a. * von Montag bis Freitag um 19 Uhr,
+b. * am Samstag um 17 Uhr,
+c. * am Vorabend eines öffentlichen Ruhetages um 17 Uhr.
 2
-
-Nr. 855
 …*
+1
 
 § 15 *
 
 Besondere Schliessungszeiten
-Die Gemeinde kann zwei Abendverkäufe pro Woche bis spätestens 21 Uhr bewilligen,
-nicht aber am Vorabend eines öffentlichen Ruhetages.
+Die Gemeinde kann einen Abendverkauf pro Woche bis spätestens 21 Uhr bewilligen,
+nicht aber am Vorabend eines öffentlichen Ruhetages. Sie kann für einzelne Ortsteile
+unterschiedliche Abendverkaufstage festlegen. *
 1
 
 2
 
 Sie kann speziell auf den Tourismus ausgerichteten Verkaufsgeschäften, wie Geschäften, die Uhren, Bijouterie, Broderie, Bücher, Souvenirs oder Sportartikel anbieten, in
 Zeiten erheblichen Fremdenverkehrs gestatten, bis 22.30 Uhr offenzuhalten.
+
+6
+
+Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003
+(G 2003 89), wurde in den §§ 13 und 19 die Bezeichnung «Sicherheitsdepartement» durch «Justizund Sicherheitsdepartement» ersetzt.
+
+6
+
+Nr. 855
 
 § 16 *
 1
@@ -342,7 +340,8 @@ die allgemeinen Schliessungszeiten der Verkaufsgeschäfte von § 14 nicht befolg
 § 18
 
 Strafbarkeit von Organen und Gesellschaftern
-Werden Widerhandlungen im Geschäftsbetrieb einer juristischen Person oder einer Personengesellschaft begangen, sind die handelnden Organe oder Gesellschafter strafbar.
+Werden Widerhandlungen im Geschäftsbetrieb einer juristischen Person oder einer
+Personengesellschaft begangen, sind die handelnden Organe oder Gesellschafter strafbar.
 1
 
 6 Schlussbestimmungen
@@ -352,20 +351,24 @@ Vollzug
 Der Vollzug dieses Gesetzes obliegt, soweit es keine anderslautenden Vorschriften enthält, dem Justiz- und Sicherheitsdepartement.
 1
 
-Nr. 855
+§ 20
 
 7
 
-§ 20
-
 Änderung von Erlassen7
+
+Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Bestimmung
+betreffend Fremdänderungen aus dem Erlass entfernt.
+
+Nr. 855
 
 § 21
 
+7
 Aufhebung bisherigen Rechts
 
-Das Gesetz über die öffentlichen Ruhetage vom 8. Oktober 1940 8 und das Gesetz über
-die Schliessungszeiten der Verkaufsgeschäfte an Werktagen vom 28. Januar 1975 9 werden aufgehoben.
+Das Gesetz über die öffentlichen Ruhetage vom 8. Oktober 19408 und das Gesetz über
+die Schliessungszeiten der Verkaufsgeschäfte an Werktagen vom 28. Januar 19759 werden aufgehoben.
 1
 
 § 22
@@ -375,16 +378,12 @@ Inkrafttreten
 Dieses Gesetz tritt am 1. März 1988 in Kraft10. Es unterliegt dem fakultativen Referendum11.
 1
 
-7
-
 8
 9
 10
 
 11
 
-Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Bestimmung
-betreffend Fremdänderungen aus dem Erlass entfernt.
 G XII 277
 G 1975 11
 Dieses Gesetz trat gemäss Beschluss des Regierungsrates vom 14. Juni 1988 (K 1988 778), gestützt
@@ -429,8 +428,12 @@ Titel 1
 § 10 Abs. 1, c.
 § 12
 § 13
+§ 14 Abs. 1, a.
+§ 14 Abs. 1, b.
+§ 14 Abs. 1, c.
 § 14 Abs. 2
 § 15
+§ 15 Abs. 1
 § 16
 § 17 Abs. 1
 § 17 Abs. 1, c .
@@ -454,8 +457,12 @@ Titel 1
 27.01.1997
 27.01.1997
 27.01.1997
+27.01.2020
+27.01.2020
+27.01.2020
 27.01.1997
 19.03.2007
+27.01.2020
 27.01.1997
 11.09.2006
 27.01.1997
@@ -479,8 +486,12 @@ Titel 1
 01.06.1997
 01.06.1997
 01.06.1997
+01.05.2020
+01.05.2020
+01.05.2020
 01.06.1997
 01.01.2008
+01.05.2020
 01.06.1997
 01.01.2007
 01.06.1997
@@ -504,7 +515,11 @@ aufgehoben
 geändert
 aufgehoben
 geändert
+geändert
+geändert
+geändert
 aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -532,8 +547,12 @@ G 1997 133
 G 1997 133
 G 1997 133
 G 1997 133
+G 2020-027
+G 2020-027
+G 2020-027
 G 1997 133
 G 2007 108
+G 2020-027
 G 1997 133
 G 2006 277
 G 1997 133
@@ -579,6 +598,10 @@ Erstfassung
 19.03.2007
 19.03.2007
 19.03.2007
+27.01.2020
+27.01.2020
+27.01.2020
+27.01.2020
 
 01.06.1997
 01.06.1997
@@ -604,6 +627,10 @@ Erstfassung
 01.01.2008
 01.01.2008
 01.01.2008
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
 
 Titel 1
 §1
@@ -629,6 +656,10 @@ Titel 1
 § 4a
 §9
 § 15
+§ 14 Abs. 1, a.
+§ 14 Abs. 1, b.
+§ 14 Abs. 1, c.
+§ 15 Abs. 1
 
 geändert
 geändert
@@ -652,6 +683,10 @@ aufgehoben
 geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 
@@ -682,3 +717,7 @@ G 2006 277
 G 2007 108
 G 2007 108
 G 2007 108
+G 2020-027
+G 2020-027
+G 2020-027
+G 2020-027
