@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/307"
 title: "Verordnung des BAKOM vom 26. Mai 2016 über Fernmeldeanlagen (VFAV)"
 short: "VFAV"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20200101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-307-20200101-de-pdf-a.pdf"
+version: "2020-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20200501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-307-20200501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des BAKOM
 784.101.21
 
 (VFAV)
-vom 26. Mai 2016 (Stand am 1. Januar 2020)
+vom 26. Mai 2016 (Stand am 1. Mai 2020)
 
 Das Bundesamt für Kommunikation (BAKOM),
 gestützt auf Artikel 31 Absatz 5 des Fernmeldegesetzes vom 30. April 19971 (FMG)
@@ -39,7 +39,6 @@ Schnittstellen
 
 anwendbaren technischen Vorschriften nach Artikel 3 Absatz 1 FAV für
 Schnittstellen sind in Anhang 2 aufgeführt.
-
 2 Die Vorschriften betreffend die Lage der vorgeschriebenen Schnittstellen sind in
 
 Anhang 1 Ziffer 4 der Verordnung des Bundesamtes für Kommunikation vom
@@ -133,7 +132,6 @@ die dazu bestimmt sind, zur Wahrung der öffentlichen Sicherheit
 von Behörden betrieben zu werden
 
 1 Um eine Bewilligung für das Bereitstellen von Funkanlagen auf dem Markt zu
-
 erhalten, die dazu bestimmt sind, zur Wahrung der öffentlichen Sicherheit von
 Behörden betrieben zu werden (Art. 27 FAV), muss die Gesuchstellerin oder der
 Gesuchsteller über eine technische Leiterin oder einen technischen Leiter nach
@@ -165,9 +163,8 @@ Abgabe von Funkanlagen
 
 Stellen, Zivilschutzorganisationen oder andere in ausserordentlichen Lagen handelnde Organisationen abgegeben werden. Bei der Abgabe muss eine Quittung
 ausgestellt werden.
-2 Die im Handel erhältlichen, neuen oder gebrauchten Sendeanlagen für die Teil-
+2 Die im Handel erhältlichen, neuen oder gebrauchten Sendeanlagen für die Teilnahme am Amateurfunk dürfen nur abgegeben werden an:
 
-nahme am Amateurfunk dürfen nur abgegeben werden an:
 a.
 
 Inhaberinnen und Inhaber einer Amateurfunkkonzession nach Artikel 30
@@ -467,7 +464,6 @@ RIR0809
 RIR1001
 RIR1002
 RIR1003
-
 12
 
 13
@@ -476,8 +472,8 @@ Ausgabe
 
 9
 8
+8
 7
-6
 3
 2
 14
@@ -501,12 +497,13 @@ Ausgabe
 3
 11
 10
-15
+16
 
 Fassung gemäss Ziff. I Abs. 1 der V des BAKOM vom 3. Juli 2018 (AS 2018 2685).
 Bereinigt gemäss Ziff. I Abs. 1 der V des BAKOM vom 12. März 2019 (AS 2019 985),
-Ziff. I der V des BAKOM vom 6. Aug. 2019 (AS 2019 2571) und Ziff. II Abs. 2 der V
-des BAKOM vom 12. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4241).
+Ziff. I der V des BAKOM vom 6. Aug. 2019 (AS 2019 2571), Ziff. II Abs. 2 der V des
+BAKOM vom 12. Nov. 2019 (AS 2019 4241) und Ziff. I der V des BAKOM vom 16.
+März 2020, in Kraft seit 1. Mai 2020 (AS 2020 1221).
 Die anwendbaren Vorschriften für Schnittstellen können beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel bezogen werden und sind im Internet unter
 folgender Andresse abrufbar: www.bakom.ch > Das BAKOM > Rechtliche Grundlagen >
 Vollzugspraxis > Geräte und Anlagen > Technische Schnittstellenanforderungen (RIR).
@@ -559,11 +556,11 @@ Ausgabe
 
 15
 12
-16
+17
 8
-18
+19
 24
-15
+16
 10
 13
 15
@@ -663,14 +660,6 @@ dies dem BAKOM ebenfalls vorgängig gemeldet werden.
 Zulassungsinhaberinnen und -inhaber müssen dem BAKOM alle technischen Änderungen, die sie an der Anlage ausführen möchten, auf dem entsprechenden Formular16 melden. Das BAKOM entscheidet so rasch wie
 möglich, ob die geplanten Änderungen eine neue Zulassung erfordern.
 
-4
-
-Dauer der Zulassung
-
-4.1
-
-In der Regel wird die Zulassung auf unbestimmte Zeit erteilt.
-
 15
 16
 
@@ -684,6 +673,14 @@ Das Formular kann beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach
 Fernmeldeanlagen. V des BAKOM
 
 784.101.21
+
+4
+
+Dauer der Zulassung
+
+4.1
+
+In der Regel wird die Zulassung auf unbestimmte Zeit erteilt.
 
 4.2
 
@@ -788,9 +785,8 @@ Anhang 1 Ziffer 2 FAV trägt, enthält es neben oder unter dem Symbol gemäss
 Absatz 2 die Abkürzung der Staaten in denen Betriebsbeschränkungen vorhanden
 sind.
 
-5 Die Abkürzungen der Staaten gemäss Absatz 4 sind im Anhang II der Durchfüh-
+5 Die Abkürzungen der Staaten gemäss Absatz 4 sind im Anhang II der Durchführungsverordnung (EU) 2017/135420; sie werden ergänzt durch die folgenden Staaten:
 
-rungsverordnung (EU) 2017/135420; sie werden ergänzt durch die folgenden Staaten:
 a.
 
 Schweiz: CH;
