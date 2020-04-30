@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "161"
 title: "Gesetz über die politischen Rechte"
 lang: "de"
-version: "2018-04-01"
-source: "https://www.lexfind.ch/tolv/126690/de"
+version: "2020-05-01"
+source: "https://www.lexfind.ch/tolv/188694/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22647"
 format: "pdf"
 ---
@@ -54,7 +54,7 @@ im betreffenden Gemeinwesen politischen Wohnsitz hat,
 von der Ausübung der politischen Rechte auf Bundesebene nicht
 ausgeschlossen ist.
 
-1. 4. 18 - 100
+1. 4. 20 - 108
 
 1
 
@@ -150,7 +150,7 @@ welche Aufgaben des Regierungsrates durch die Direktion wahrgenommen werden.
 § 13.18 Bei der Wahl des Kantonsrates unterstützen die Kreiswahl- Kreiswahlvorsteherschaft
 vorsteherschaften die wahlleitende Behörde.
 
-1. 4. 18 - 100
+1. 4. 20 - 108
 
 3
 
@@ -165,7 +165,7 @@ Allgemeinen
 § 14. 1 In jeder politischen Gemeinde besteht ein Wahlbüro von
 mindestens fünf Mitgliedern.
 2 Die Gemeindeordnung kann die Mitgliederzahl erhöhen oder dies
-dem Gemeindevorstand34 übertragen. In Gemeinden mit Gemeindeparlament34 legt dieser die Mitgliederzahl fest.
+dem Gemeindevorstand34 übertragen. In Gemeinden mit Gemeindeparlament34 legt dieses die Mitgliederzahl fest.
 3 Die Präsidentin oder der Präsident des Gemeindevorstands steht
 dem Wahlbüro vor, die Gemeindeschreiberin oder der Gemeindeschreiber führt das Sekretariat. Die Führung des Sekretariats kann nach § 45
 Abs. 2 des Gemeindegesetzes vom 20. April 20156 an eine Gemeindeangestellte oder an einen Gemeindeangestellten übertragen werden.34
@@ -239,7 +239,7 @@ e. die erforderlichen statistischen Auswertungen vornimmt.
 Verfügung gestellt. Sie sind verpflichtet, es bei allen Urnenwahlen und
 -abstimmungen auf der Ebene des Kantons und der Bezirke zu verwenden.
 
-1. 4. 18 - 100
+1. 4. 20 - 108
 
 5
 
@@ -316,7 +316,7 @@ d. die Leiterin oder den Leiter der Finanzkontrolle gegenüber jedem
 Amt und jeder andern Anstellung auf der Ebene des Kantons oder
 eines Bezirks.
 
-1. 4. 18 - 100
+1. 4. 20 - 108
 
 7
 
@@ -407,7 +407,7 @@ mit der Konstituierung des neu gewählten Organs, bei Organen mit
 einem Mitglied mit dem Amtsantritt.
 3 Die Amtsdauer endet mit dem Beginn der Amtsdauer des erneuerten Organs.
 
-1. 4. 18 - 100
+1. 4. 20 - 108
 
 9
 
@@ -511,7 +511,7 @@ Präsident),
 5. Friedensrichterin oder Friedensrichter,
 6. Bürgerrechtskommission (Mitglieder),
 
-1. 4. 18 - 100
+1. 4. 20 - 108
 
 11
 
@@ -600,7 +600,7 @@ Unterzeichnung kann nicht zurückgezogen werden.
 3 Wenn die Unterzeichnenden eines Wahlvorschlages keine zur
 Vertretung ermächtigte Person bezeichnen, gilt die erstunterzeichnende und, wenn diese verhindert ist, die zweitunterzeichnende Person als berechtigt, Vorschläge zurückzuziehen und andere Erklärungen abzugeben.
 
-1. 4. 18 - 100
+1. 4. 20 - 108
 
 13
 
@@ -698,7 +698,7 @@ c. . . .31
 KV5 bleiben vorbehalten.
 3 Liegen zwei einander ausschliessende Vorlagen vor, bringt sie der
 Regierungsrat gleichzeitig zur Abstimmung.
-1. 4. 18 - 100
+1. 4. 20 - 108
 
 15
 
@@ -757,7 +757,7 @@ Gesetz über die politischen Rechte (GPR)
 dem Abstimmungstag.
 2 Bei kommunalen Abstimmungen kann sich die Veröffentlichung
 auf die Bezeichnung der Abstimmungsvorlage beschränken.
-§ 64. 1 Zu einer Abstimmungsvorlage wird ein kurzer, sachlich Beleuchtender
+§ 64.45 1 Zu einer Abstimmungsvorlage wird ein kurzer, sachlich Beleuchtender
 gefasster und gut verständlicher Beleuchtender Bericht verfasst, der Bericht
 folgenden Inhalt aufweist:
 a. die Erläuterung der Vorlage und des Gegenvorschlags,
@@ -775,18 +775,17 @@ c. die Abstimmungsempfehlung der vorberatenden Gemeindeversammlung.
 verfasst. Das Parlament kann dies seiner Geschäftsleitung übertragen
 oder sie mit der Formulierung der Minderheitsmeinung gemäss Abs. 1
 lit. b beauftragen.30
-4 Ehrverletzende, offensichtlich wahrheitswidrige oder zu lange
-Äusserungen in der Stellungnahme gemäss Abs. 1 lit. c kann die wahlleitende Behörde ändern oder zurückweisen.
+4 Bei kantonalen Vorlagen kann der Kantonsrat überdies den Beleuchtenden Bericht der Genehmigung durch die Geschäftsleitung des
+Kantonsrates unterstellen.
+5 Ehrverletzende, offensichtlich wahrheitswidrige oder zu lange Äusserungen in der Stellungnahme gemäss Abs. 1 lit. c kann die wahlleitende Behörde ändern oder zurückweisen.
 
 C. Stimmabgabe
 § 65. 1 Für die Stimmabgabe werden die amtlichen Wahl- und Ausfüllen
 des Wahl- und
 Stimmzettel verwendet.
 Stimmzettels
-2 Der Wahl- oder Stimmzettel muss durch die stimmberechtigte
-Person handschriftlich ausgefüllt oder geändert werden.
 
-1. 4. 18 - 100
+1. 4. 20 - 108
 
 17
 
@@ -794,6 +793,8 @@ Person handschriftlich ausgefüllt oder geändert werden.
 
 Gesetz über die politischen Rechte (GPR)
 
+2 Der Wahl- oder Stimmzettel muss durch die stimmberechtigte
+Person handschriftlich ausgefüllt oder geändert werden.
 3 Bei einer Abstimmung über zwei einander ausschliessende Vorlagen nach § 60 a Abs. 2 können die Stimmberechtigten jede Abstimmungsfrage unabhängig von der Antwort auf die anderen Fragen
 beantworten.20
 
@@ -836,13 +837,14 @@ b. das verschlossene Stimmzettelkuvert mit den Wahl- und Stimmzetteln.
 2 Die von der Präsidentin oder dem Präsidenten des Wahlbüros
 bezeichneten Gemeindeangestellten prüfen die Stimmrechtsausweise
 und legen die Stimmzettelkuverts in die Urne.
-3 In Fällen vermuteter Ungültigkeit und in Zweifelsfällen übergeben sie die Unterlagen dem Wahlbüro.
 
 18
 
 Gesetz über die politischen Rechte (GPR)
 
 161
+
+3 In Fällen vermuteter Ungültigkeit und in Zweifelsfällen übergeben sie die Unterlagen dem Wahlbüro.
 
 D. Auswertung der Wahl- und Stimmzettel
 § 70. 1 Berücksichtigt werden die Wahl- und Stimmzettel, die sich Zusammenzug
@@ -876,11 +878,8 @@ zudem ungültig, wenn
 a. der Stimmrechtsausweis nicht beiliegt oder nicht unterschrieben
 ist,
 b. im Antwortkuvert mehr Stimmzettelkuverts als Stimmrechtsausweise liegen,
-c. das Stimmzettelkuvert zur gleichen Sache mehrere Wahl- oder
-Stimmzettel unterschiedlichen Inhalts enthält. Lauten sie gleich, ist
-einer von ihnen gültig.
 
-1. 4. 18 - 100
+1. 4. 20 - 108
 
 19
 
@@ -888,6 +887,9 @@ einer von ihnen gültig.
 
 Gesetz über die politischen Rechte (GPR)
 
+c. das Stimmzettelkuvert zur gleichen Sache mehrere Wahl- oder
+Stimmzettel unterschiedlichen Inhalts enthält. Lauten sie gleich, ist
+einer von ihnen gültig.
 c. Ungültige
 Stimmen
 
@@ -963,7 +965,7 @@ die Wahl unverzüglich mit. Sie weist sie auf die Rechtsmittel und die und Verö
 der entsprechenden Rechtsmittelbelehrung.
 3 Bei kommunalen Wahlen und Abstimmungen kann die wahlleitende Behörde diese Aufgaben dem Wahlbüro übertragen.
 
-1. 4. 18 - 100
+1. 4. 20 - 108
 
 21
 
@@ -1078,7 +1080,7 @@ kreise und dort höchstens zweimal genannt sein.
 a. Inhalt
 2 Die vorgeschlagene Person muss schriftlich bestätigen, die Kandidatur anzunehmen.
 
-1. 4. 18 - 100
+1. 4. 20 - 108
 
 23
 
@@ -1170,7 +1172,7 @@ kandidierende Person erhalten hat (Kandidatenstimmen), und die
 Zahl der Zusatzstimmen jeder Liste,
 c. die Summe der Kandidaten- und Zusatzstimmen jeder Liste (Parteistimmen).
 
-1. 4. 18 - 100
+1. 4. 20 - 108
 
 25
 
@@ -1272,7 +1274,7 @@ Wahltag (73. Tag) der Direktion einzureichen.
 Vertretung der Listen im Rat und bei der Vertretungsstärke nur die
 Zürcher Mitglieder des Rates berücksichtigt werden.
 
-1. 4. 18 - 100
+1. 4. 20 - 108
 
 27
 
@@ -1356,7 +1358,7 @@ Amtsblatt.
 2 Mit der Veröffentlichung beginnt die Frist zur Einreichung der
 Unterschriften gemäss Art. 27 KV5.
 
-1. 4. 18 - 100
+1. 4. 20 - 108
 
 29
 
@@ -1435,7 +1437,7 @@ beschlossen hat, einen Gegenvorschlag ausarbeiten zu lassen,
 b. innert 30 Monaten nach Einreichung der Initiative in den übrigen
 Fällen.
 
-1. 4. 18 - 100
+1. 4. 20 - 108
 
 31
 
@@ -1521,10 +1523,12 @@ b. denselben Regelungsgegenstand betreffen wie die Initiative bzw.
 die Umsetzungsvorlage,
 c. eine selbstständige, von der Initiative unabhängige Vorlage bilden.
 § 138 c.20, 41 1 Das Initiativkomitee kann die Initiative zuhanden Begründung
-durch das Initiades Kantonsrates in schriftlicher Form begründen.
-tivkomitee
+durch das
+des Kantonsrates in schriftlicher Form begründen.
+Initiativkomitee
+2 Die vorberatende Kommission kann eine Vertretung des Initiativkomitees zur Begründung der Initiative anhören. Sie kann der Vertretung einen allfälligen Gegenvorschlag zur Stellungnahme unterbreiten.44
 
-1. 4. 18 - 100
+1. 4. 20 - 108
 
 33
 
@@ -1532,7 +1536,7 @@ tivkomitee
 
 Gesetz über die politischen Rechte (GPR)
 
-2 Bei der materiellen Behandlung im Kantonsrat hat eine Vertretung
+3 Bei der materiellen Behandlung im Kantonsrat hat eine Vertretung
 des Initiativkomitees das Recht, die Initiative persönlich zu begründen
 und an den Verhandlungen mit beratender Stimme teilzunehmen, falls
 ein entsprechendes Gesuch von mindestens einem Viertel der anwesenden Mitglieder des Kantonsrates unterstützt wird.
@@ -1630,7 +1634,7 @@ Unterschriftensammlung fälscht oder sich bei der Unterschriftensammlung bestech
 2 Die Unterzeichnung der Unterschriftenliste richtet sich nach den
 entsprechenden Bestimmungen über die Volksinitiative.
 
-1. 4. 18 - 100
+1. 4. 20 - 108
 
 35
 
@@ -1722,7 +1726,7 @@ Gemeindevorstand, an die Stelle des Kantonsrates das Gemeindeparlament.
 b. An die Stelle des Amtsblattes tritt das Publikationsorgan der
 Gemeinde.
 
-1. 4. 18 - 100
+1. 4. 20 - 108
 
 37
 
@@ -1817,7 +1821,7 @@ Stelle des Kantonsrates das Gemeindeparlament.
 b. An die Stelle des Kantonsratsreferendums tritt das Parlamentsreferendum.
 c. An die Stelle eines Kantonsratsbeschlusses tritt ein Beschluss des
 Gemeindeparlaments.
-1. 4. 18 - 100
+1. 4. 20 - 108
 
 39
 
@@ -1916,7 +1920,7 @@ Das Gesetz über das katholische Kirchenwesen vom 7. Juli 1963: . . .13
 Das Gerichtsverfassungsgesetz vom 13. Juni 1976: . . .13
 Das Landwirtschaftsgesetz vom 2. September 1979: . . .13
 
-1. 4. 18 - 100
+1. 4. 20 - 108
 
 41
 
@@ -2002,7 +2006,7 @@ seit 1. Mai 2013.
 31 Aufgehoben durch G vom 23. April 2012 (OS 68, 133; ABl 2011, 3157). In
 Kraft seit 1. Mai 2013.
 
-1. 4. 18 - 100
+1. 4. 20 - 108
 
 43
 
@@ -2030,5 +2034,9 @@ seit 1. April 2018.
 Kraft seit 1. April 2018.
 42 Fassung gemäss Kirchengesetz vom 28. August 2017 (OS 73, 117; ABl 2016-0923). In Kraft seit 1. April 2018.
 43 Aufgehoben durch Kirchengesetz vom 28. August 2017 (OS 73, 117; ABl 201609-23). In Kraft seit 1. April 2018.
+44 Eingefügt durch Kantonsratsgesetz vom 25. März 2019 (OS 74, 387). In Kraft
+seit 1. Mai 2020.
+45 Fassung gemäss Kantonsratsgesetz vom 25. März 2019 (OS 74, 387). In Kraft
+seit 1. Mai 2020.
 
 44
