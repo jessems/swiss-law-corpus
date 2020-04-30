@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "221.30.170420.1"
 title: "ARRÊTÉ sur l'aide aux locataires et aux bailleurs dans le cadre de la lutte contre le coronavirus (COVID-19)"
 lang: "fr"
-version: "2020-04-24"
-source: "https://www.lexfind.ch/tolv/187412/fr"
+version: "2020-05-01"
+source: "https://www.lexfind.ch/tolv/188120/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32486"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 24.04.2020 (Actuelle)
-Document généré le : 24.04.2020
+Entrée en vigueur dès le 01.05.2020 (Actuelle)
+Document généré le : 07.05.2020
 
 ARRÊTÉ
 221.30.170420.1
@@ -130,9 +130,9 @@ d'un engagement du locataire attestant du respect des conditions figurant à l'a
 
 Art. 6
 
-Financement
+Financement 1
 
-1 Le montant de l'aide est prélevé sur le fonds cantonal de lutte contre le chômage.
+1 ...
 2 Le montant total des aides de l'Etat ne peut excéder CHF 20 millions.
 
 Art. 7
@@ -150,5 +150,9 @@ Entrée en vigueur
 
 1 Le présent arrêté entre en vigueur le 24 avril 2020.
 2 Il s'applique aux loyers dus pour les mois de mai et juin 2020.
+
+1
+
+Modifié par le arrêté du 06.05.2020 entré en vigueur le 01.05.2020
 
 3
