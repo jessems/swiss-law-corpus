@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.051"
 title: "Verordnung über die Harmonisierung amtlicher Register"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/131351/fr"
+version: "2020-05-01"
+source: "https://www.lexfind.ch/tolv/188236/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23339"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur l'harmonisation des registres officiels (OReg)
-du 12.03.2008 (état au 01.01.2020)
+du 12.03.2008 (état au 01.05.2020)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 2 à 4, 6, 14 et 15 de la loi du 28 novembre 2006 sur l’harmonisation des registres officiels (LReg)1), l’article 8, alinéa 3 de la loi du 12 septembre
@@ -313,27 +313,28 @@ Les autorités suivantes ont accès aux données traitées sur la plate-forme
 GERES en procédure d'appel ou en procédure d'annonce dans les limites de
 leurs droits d’accès conformément à l'annexe 1: *
 a*
-b*
 
-dans le champ d’activité de la Chancellerie d’Etat: le Domaine des droits
-politiques et ses mandataires, pour la mise en place du vote électronique;
-dans le champ d’activité de la Direction de l’économie publique:
-1. * l’Office de l’agriculture et de la nature, pour l’accomplissement de
-ses tâches en matière de protection des animaux,
+dans le champ d’activité de la Chancellerie d’Etat:
+1. * le Domaine des droits politiques et ses mandataires, pour la mise en
+place du vote électronique,
 
 7
 
 152.051
 
-c*
+b*
 
-d*
+c*
 
 1)
 2)
 3)
 4)
 
+2. * l'Office du bilinguisme, de la législation et des ressources, pour la répétition de la votation de la commune de Moutier quant à son appartenance cantonale;
+dans le champ d’activité de la Direction de l’économie publique:
+1. * l’Office de l’agriculture et de la nature, pour l’accomplissement de
+ses tâches en matière de protection des animaux,
 2. * l’Office de l’économie bernoise, Service de l’emploi, pour la vérification du droit des demandeurs et demandeuses d’emploi aux prestations;
 dans le champ d’activité de la Direction de la santé publique et de la prévoyance sociale:
 1. * l’Office du médecin cantonal pour l’examen des demandes de garantie de prise en charge des frais pour les traitements fournis à l’extérieur du canton à des personnes au bénéfice d’une assurance-maladie domiciliées dans le canton, conformément à l’article 41, alinéa 3
@@ -353,10 +354,6 @@ mères et les pères,
 des tumeurs,
 6. * la Ligue bernoise contre le cancer pour la réalisation du programme
 de dépistage du cancer du sein réalisé par mammographie;
-dans le champ d’activité de la Direction de la justice, des affaires communales et des affaires ecclésiastiques:
-1. * les bureaux du registre foncier, pour pouvoir évaluer les demandes
-d'exonération de l'impôt sur les mutations,
-2. * les préfectures, pour l’exécution de leurs tâches concernant les successions et l’état civil, ainsi qu’en matière de violence domestique,
 
 RS 832.10
 RS 831.20
@@ -364,15 +361,18 @@ RSB 812.11
 RSB 860.1
 
 152.051
+d*
 
 e*
-
-f*
 
 1)
 
 8
 
+dans le champ d’activité de la Direction de la justice, des affaires communales et des affaires ecclésiastiques:
+1. * les bureaux du registre foncier, pour pouvoir évaluer les demandes
+d'exonération de l'impôt sur les mutations,
+2. * les préfectures, pour l’exécution de leurs tâches concernant les successions et l’état civil, ainsi qu’en matière de violence domestique,
 3. * les autorités de protection de l'enfant et de l'adulte, pour l'accomplissement de leurs tâches légales,
 4. * les communes bourgeoises d’Aarberg, de Berne (corporations comprises), de Bienne, de Bözingen, de Berthoud et de Thoune, pour
 l’exécution de leurs tâches dans le domaine social,
@@ -394,20 +394,19 @@ d'exécution judiciaire,
 recrutement des personnes astreintes au service de défense et au
 service civil ainsi que pour l’exécution des prescriptions sur la taxe
 d’exemption de l’obligation de servir;
-dans le champ d’activité de la Direction des finances: l’ICI, pour procéder
-à la taxation fiscale, après validation spéciale des données correspondantes par les communes; la région Berne-Mittelland de l’ICI a en outre
-accès au caractère Lieu d’origine pour la taxation des employés du Département fédéral des affaires étran-gères (DFAE) domiciliés à l’étranger,
-le domaine Support aux com-munes de l’ICI a accès à l’ensemble des caractères;
 
 RSB 551.1
 
 9
+f*
 
 152.051
 
-g*
-
-dans le champ d’activité de la Direction de l’instruction publique:
+dans le champ d’activité de la Direction des finances: l’ICI, pour procéder
+à la taxation fiscale, après validation spéciale des données correspondantes par les communes; la région Berne-Mittelland de l’ICI a en outre
+accès au caractère Lieu d’origine pour la taxation des employés du Département fédéral des affaires étran-gères (DFAE) domiciliés à l’étranger,
+le domaine Support aux com-munes de l’ICI a accès à l’ensemble des caractères;
+g * dans le champ d’activité de la Direction de l’instruction publique:
 1. * le Secrétariat général de la Direction de l’instruction publique, pour la
 planification, l’évaluation et la saisie des statistiques en matière de
 formation,
@@ -432,27 +431,25 @@ s* …
 t* …
 u* …
 v* …
-2
-Lorsque l’habilitation à appeler des données de GERES porte uniquement sur
-les données d’un ensemble limité de personnes et qu’il n’est pas possible de
-déterminer clairement si une personne fait ou non partie de cet ensemble, il
-convient d’appeler les données comme suit: *
-a*
-b*
-
-Le service appelant identifie la personne dont il veut appeler les données
-à l’aide de son NA. S’il ne dispose pas de celui-ci, il doit le faire au moins
-à l’aide du nom, du prénom et de la date de naissance de la personne.
-La plate-forme GERES transmet au service appelant, dans les limites de
-sa demande et du droit d’accès dont il dispose, les données de la personne ainsi désignée.
 
 152.051
 
 10
 
-c*
+2
 
-L’OIO contrôle la plausibilité des demandes régulièrement, au minimum
+Lorsque l’habilitation à appeler des données de GERES porte uniquement sur
+les données d’un ensemble limité de personnes et qu’il n’est pas possible de
+déterminer clairement si une personne fait ou non partie de cet ensemble, il
+convient d’appeler les données comme suit: *
+a*
+
+Le service appelant identifie la personne dont il veut appeler les données
+à l’aide de son NA. S’il ne dispose pas de celui-ci, il doit le faire au moins
+à l’aide du nom, du prénom et de la date de naissance de la personne.
+b * La plate-forme GERES transmet au service appelant, dans les limites de
+sa demande et du droit d’accès dont il dispose, les données de la personne ainsi désignée.
+c * L’OIO contrôle la plausibilité des demandes régulièrement, au minimum
 tous les trois mois, en procédant à des sondages. En cas de suspicion
 d’abus, il bloque l’appel des données par le compte utilisateur concerné
 jusqu’à ce que le droit d’accès du service appelant soit établi.
@@ -484,6 +481,14 @@ Numérotation physique des logements *
 1
 Les communes peuvent faire placer le numéro administratif de logement sur
 tous les logements se trouvant sur leur territoire, ou sur certains seulement. *
+1)
+
+RS 431.841
+
+11
+
+152.051
+
 2
 
 Le schéma de numérotation ainsi que la conception et le placement des
@@ -498,13 +503,6 @@ y habitent.
 4
 
 Ils ont l’obligation d’informer la commune en cas de détérioration ou de disparition des plaques numérotées.
-1)
-
-RS 431.841
-
-11
-
-152.051
 
 2.5 Surveillance
 Art. 16
@@ -534,12 +532,23 @@ Art. 18
 Utilisation *
 1
 La GCP est utilisée par l’ICI et les autorités communales des impôts. *
-a* …
-b* …
-c* …
-d* …
+a*
+b*
+c*
+d*
+
+…
+…
+…
+…
+
+152.051
 2
+
+12
+
 Les systèmes et autorités suivants y ont en outre accès : *
+
 a*
 b*
 
@@ -552,11 +561,6 @@ e* …
 e1 * les systèmes d'informations financières de l'administration cantonale et
 des établissements cantonaux de droit public,
 f * l’Office du registre du commerce,
-
-152.051
-
-12
-
 g* …
 g1 * le Tribunal administratif,
 h * la Commission des recours en matière fiscale,
@@ -590,10 +594,17 @@ c* …
 2
 Les Directions, la Chancellerie d’Etat et la Direction de la magistrature désignent, dans une directive administrative conformément à l’article 4, alinéa 4, *
 a*
+b*
 
 les profils affectés aux membres d’autorités et aux systèmes d’informations, et
-b * les membres d’autorités de l’ICI qui peuvent demander l’ouverture, la modification et la suppression des comptes utilisateurs.
+les membres d’autorités de l’ICI qui peuvent demander l’ouverture, la modification et la suppression des comptes utilisateurs.
+
+13
+
+152.051
+
 3
+
 Elles communiquent à l’ICI la réglementation des droits d’accès et toutes les
 modifications de ceux-ci. L’ICI publie les règles concernant les droits d’accès
 sur internet. *
@@ -604,11 +615,6 @@ l’administratrice des finances de la commune ou le ou la secrétaire communale
 déposent les demandes d’ouverture, de modification ou de suppression de
 comptes utilisateurs au nom de l’autorité communale des impôts. Les responsables de l’autorité des impôts ainsi que les collaborateurs et collaboratrices de
 celle-ci disposent des droits d’accès conformément à l’annexe 3. *
-
-13
-
-152.051
-
 Art. 20
 Sécurité de l’information et protection des données *
 1
@@ -640,6 +646,11 @@ mentions de blocage dans la GCP (art. 10, al. 1 LReg). *
 
 La responsabilité des données de la GCP appartient à l’ICI. Le numéro GCP
 ne peut être tenu que par les registres qui peuvent accéder à la GCP. *
+
+152.051
+
+14
+
 5
 
 L’ICI exploite un centre de clearing à la fois pour la GCP et pour la plateforme GERES. Elle exploite le centre de clearing pour la plate-forme GERES
@@ -649,18 +660,9 @@ Formes et coût de l’utilisation *
 1
 L’utilisation de la GCP est automatisée via le réseau de communications
 longues distances et avec une interface entre l’application de gestion de registre et la GCP, ou interactive via le réseau de communications longues distances avec un logiciel mis à disposition par l’ICI. *
-a*
-b*
-
-…
-…
-
-152.051
-
-14
-
+a* …
+b* …
 2
-
 L’utilisation de la GCP est en principe gratuite. L’ICI peut facturer les charges
 correspondant à des prestations particulières. *
 
@@ -691,6 +693,10 @@ LReg,
 transférer, conformément à la législation fédérale et à la législation spéciale, les données de la plate-forme GERES aux services habilités,
 …
 
+15
+
+152.051
+
 Art. 22a * Communication de données
 1
 L’OIO peut, au cas par cas, communiquer à des autorités des données de la
@@ -698,13 +704,10 @@ plate-forme GERES dans le cadre des articles 10 ou 15 de la loi du 19 février
 1986 sur la protection des données (LCPD)1). *
 2
 
+Il peut communiquer régulièrement
+
 a
 
-b
-
-1)
-
-Il peut communiquer régulièrement
 aux organisations chargées par la Direction de la santé publique et de la
 prévoyance sociale de mener des programmes de dépistage du cancer
 du sein réalisé par mammographie: les données nécessaires pour contacter les femmes du groupe d’âge concerné,
@@ -712,11 +715,7 @@ du sein réalisé par mammographie: les données nécessaires pour contacter les
 adresses d’enfants afin de les informer sur les programmes de promotion
 du sport et de la santé.
 
-RSB 152.04
-
-15
-
-152.051
+b
 
 Art. 23
 Sécurité de l’information et protection des données *
@@ -728,19 +727,35 @@ données dans le domaine de la plate-forme GERES et du réseau longues distances
 Il prend des mesures techniques et organisationnelles pour garantir notamment les points suivants:
 a*
 
+b*
+
+c*
+
+d*
+
+1)
+
 protection contre les accès et les modifications: une authentification sécurisée des personnes et services habilités ainsi qu’une description détaillée
 de leurs droits de lecture et d’écriture respectifs empêchent la consultation, la communication, la transmission ou la modification non autorisée
 des données de la plate-forme GERES. Les données de la plate-forme
 GERES sont transmises exclusivement sous forme codée;
-b * contrôle des accès et des modifications: toutes les modifications de données sur la plate-forme GERES de même que tout accès en lecture présentant un risque élevé d’abus sont enregistrés et vérifiés par sondage au
+contrôle des accès et des modifications: toutes les modifications de données sur la plate-forme GERES de même que tout accès en lecture présentant un risque élevé d’abus sont enregistrés et vérifiés par sondage au
 minimum tous les trois mois quant à leur régularité. Les enregistrements
 sont conservés pendant six mois;
-c * disponibilité: les contrats conclus avec l’exploitante de la plate-forme
+disponibilité: les contrats conclus avec l’exploitante de la plate-forme
 GERES prévoient une sauvegarde régulière des données. Ils garantissent
 que la plate-forme GERES est constamment disponible et que sa disponibilité est rapidement rétablie après une défaillance;
-d * audits: la mise en œuvre des mesures visant la sécurité de l'information et
+audits: la mise en œuvre des mesures visant la sécurité de l'information et
 la protection des données est régulièrement vérifiée par des tiers.
+
+RSB 152.04
+
+152.051
+
+16
+
 3
+
 Il définit les mesures à adopter en se fondant sur une analyse de risques réalisée conformément au niveau de la technique et aux normes éprouvées.
 4
 
@@ -756,11 +771,6 @@ des registres cantonaux.
 2
 
 Il fixe les exigences requises pour le traitement des données sur la plateforme GERES. *
-
-152.051
-
-16
-
 3
 
 Il définit la spécification des interfaces pour la plate-forme GERES et désigne
@@ -792,10 +802,16 @@ Qualité pour requérir
 1
 A qualité pour requérir quiconque peut prouver
 a
-b
 
 qu’il veut développer une interface entre la plate-forme GERES et un logiciel de gestion de registre de la commune commercialisé dans le canton
 ou dont la commercialisation est en vue, et
+
+17
+
+152.051
+
+b
+
 qu’il est habilité et en mesure de faire des copies et de modifier le logiciel
 d’interface et le logiciel de gestion de registre de la commune qui en fait
 partie dans les limites où cela est nécessaire pour remplir les conditions
@@ -809,15 +825,10 @@ interfaces qui répondent correctement et totalement à l’une des spécificati
 suivantes:
 a*
 
-normes de l’Association eCH «eCH-0011 Données des habitants», «eCH0020 Liste d’évènements liés au Contrôle de l’habitant», «eCH-0021 Données supplémentaires de personnes» et «eCH-0045 Données registre
-électoral» ou
-
-17
-
-152.051
-
 b
 
+normes de l’Association eCH «eCH-0011 Données des habitants», «eCH0020 Liste d’évènements liés au Contrôle de l’habitant», «eCH-0021 Données supplémentaires de personnes» et «eCH-0045 Données registre
+électoral» ou
 spécification d’interface pour la plate-forme GERES dans l’une des versions qui sont désignées comme étant autorisées sur le site internet de
 l’OIO.
 
@@ -851,6 +862,11 @@ violation des charges de certification.
 2
 La certification expire d’emblée lorsque la version de la spécification du logiciel mise en oeuvre par la version de l’interface examinée n’est plus habilitée
 pour le transfert des données sur la plate-forme GERES.
+
+152.051
+
+18
+
 Art. 30
 Coût
 1
@@ -863,14 +879,6 @@ Les requérants et requérantes assument leurs propres frais.
 
 L’OIO peut percevoir des émoluments fixés en fonction du temps selon l’article 8 de l’ordonnance du 22 février 1995 fixant les émoluments de l’administration cantonale (ordonnance sur les émoluments; OEmo) 1) si l’octroi ou le retrait de la certification lui cause des frais particuliers que les requérants doivent
 assumer, notamment pour cause d’insuffisance de coopération.
-
-1)
-
-RSB 154.21
-
-152.051
-
-18
 
 4.3 Décisions
 Art. 31
@@ -913,6 +921,14 @@ Art. 35 *
 
 …
 
+1)
+
+RSB 154.21
+
+19
+
+152.051
+
 Art. 36
 Modification d’actes législatifs
 1
@@ -920,11 +936,8 @@ Les actes législatifs suivants sont modifiés:
 1.
 2.
 3.
-
-1)
-2)
-
-3)
+4.
+5.
 
 Ordonnance du 18 juin 1986 sur l’établissement et le séjour des Suisses
 (OES):1)
@@ -932,22 +945,9 @@ Ordonnance du 19 juillet 1972 concernant l’établissement et le séjour des
 étrangers:2)
 Ordonnance du 10 décembre 1980 concernant le registre des électeurs
 (ORE):3)
-
-RSB 122.161
-Abrogée par O du 14. 10. 2009 portant introduction de la loi fédérale sur l’asile et de la loi fédé rale sur les étrangers (OiLFAE); RSB 122.201
-RSB 141.113
-
-19
-
-152.051
-
-4.
-
 Ordonnance du 18 octobre 1995 sur l’organisation et les tâches de la Direction des finances (Ordonnance d’organisation FIN, OO FIN): 4)
 Ordonnance du 19 octobre 1994 concernant les indemnités versées aux
-communes pour la tenue des registres ecclésiastiques:2)
-
-5.
+communes pour la tenue des registres ecclésiastiques:5)
 
 Art. 37
 Abrogation d’un acte législatif
@@ -969,8 +969,23 @@ partir du 1er janvier 2011.
 
 Les communes mettent en œuvre l'article 14, lettre h de l'ordonnance concernant le registre des électeurs jusqu'au 30 novembre 2011 au plus tard.
 
+1)
+2)
+
+3)
+4)
+5)
+
+RSB 122.161
+Abrogée par O du 14. 10. 2009 portant introduction de la loi fédérale sur l’asile et de la loi fédé rale sur les étrangers (OiLFAE); RSB 122.201
+RSB 141.113
+RSB 152.221.171
+RSB 415.11
+
+152.051
 Berne, le 12 mars 2008
 
+20
 Au nom du Conseil-exécutif,
 le président: Gasche
 le chancelier: Nuspliger
@@ -978,15 +993,9 @@ le chancelier: Nuspliger
 Le Département fédéral de l'intérieur a pris acte de la présente ordonnance le
 8 mai 2008.
 
-4)
-2)
-
-RSB 152.221.171
-RSB 415.11
+21
 
 152.051
-
-20
 
 Tableau des modifications par date de décision
 Décision
@@ -1207,7 +1216,7 @@ introduit
 14-99
 14-99
 
-21
+152.051
 Décision
 29.10.2014
 29.10.2014
@@ -1254,7 +1263,7 @@ Décision
 09.12.2015
 09.12.2015
 
-152.051
+22
 Entrée en vigueur
 01.01.2015
 01.01.2015
@@ -1401,241 +1410,6 @@ introduit
 14-99
 14-99
 14-99
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-
-152.051
-Décision
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-
-22
-Entrée en vigueur
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-
-Elément
-
-Modification
-
-Référence ROB
-
-Art. 14 al. 1, e, 3.
-Art. 14 al. 1, e, 4.
-Art. 14 al. 1, e, 5.
-Art. 14 al. 1, f
-Art. 14 al. 1, g
-Art. 14 al. 1, g, 1.
-Art. 14 al. 1, g, 2.
-Art. 14 al. 1, g, 3.
-Art. 14 al. 1, h
-Art. 14 al. 1, h, 1.
-Art. 14 al. 1, h, 2.
-Art. 14 al. 1, i
-Art. 14 al. 1, k
-Art. 14 al. 1, l
-Art. 14 al. 1, m
-Art. 14 al. 1, n
-Art. 14 al. 1, o
-Art. 14 al. 1, p
-Art. 14 al. 1, q
-Art. 14 al. 1, r
-Art. 14 al. 1, s
-Art. 14 al. 1, t
-Art. 14 al. 1, u
-Art. 14 al. 1, v
-Art. 14 al. 2
-Art. 14 al. 2, a
-Art. 14 al. 2, b
-Art. 14 al. 2, c
-Art. 14 al. 3
-Art. 17
-Art. 17 al. 1
-Art. 17 al. 1, a
-Art. 17 al. 1, b
-Art. 17 al. 1, c
-Art. 17 al. 1, d
-Art. 17 al. 2
-Art. 17 al. 2, a
-Art. 17 al. 2, b
-Art. 18
-Art. 18 al. 1
-Art. 18 al. 1, b
-Art. 18 al. 1, c
-Art. 18 al. 1, d
-Art. 18 al. 2
-
-introduit
-introduit
-introduit
-modifié
-modifié
-introduit
-introduit
-introduit
-modifié
-introduit
-introduit
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-modifié
-modifié
-modifié
-introduit
-introduit
-titre modifié
-modifié
-abrogé
-abrogé
-abrogé
-abrogé
-modifié
-abrogé
-abrogé
-titre modifié
-modifié
-abrogé
-abrogé
-abrogé
-modifié
-
-16-001
-16-001
-16-001
-16-001
 16-001
 16-001
 16-001
@@ -1777,6 +1551,241 @@ Modification
 
 Référence ROB
 
+Art. 14 al. 1, e, 3.
+Art. 14 al. 1, e, 4.
+Art. 14 al. 1, e, 5.
+Art. 14 al. 1, f
+Art. 14 al. 1, g
+Art. 14 al. 1, g, 1.
+Art. 14 al. 1, g, 2.
+Art. 14 al. 1, g, 3.
+Art. 14 al. 1, h
+Art. 14 al. 1, h, 1.
+Art. 14 al. 1, h, 2.
+Art. 14 al. 1, i
+Art. 14 al. 1, k
+Art. 14 al. 1, l
+Art. 14 al. 1, m
+Art. 14 al. 1, n
+Art. 14 al. 1, o
+Art. 14 al. 1, p
+Art. 14 al. 1, q
+Art. 14 al. 1, r
+Art. 14 al. 1, s
+Art. 14 al. 1, t
+Art. 14 al. 1, u
+Art. 14 al. 1, v
+Art. 14 al. 2
+Art. 14 al. 2, a
+Art. 14 al. 2, b
+Art. 14 al. 2, c
+Art. 14 al. 3
+Art. 17
+Art. 17 al. 1
+Art. 17 al. 1, a
+Art. 17 al. 1, b
+Art. 17 al. 1, c
+Art. 17 al. 1, d
+Art. 17 al. 2
+Art. 17 al. 2, a
+Art. 17 al. 2, b
+Art. 18
+Art. 18 al. 1
+Art. 18 al. 1, b
+Art. 18 al. 1, c
+Art. 18 al. 1, d
+Art. 18 al. 2
+
+introduit
+introduit
+introduit
+modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+introduit
+introduit
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+modifié
+modifié
+modifié
+introduit
+introduit
+titre modifié
+modifié
+abrogé
+abrogé
+abrogé
+abrogé
+modifié
+abrogé
+abrogé
+titre modifié
+modifié
+abrogé
+abrogé
+abrogé
+modifié
+
+16-001
+16-001
+16-001
+16-001
+16-001
+16-001
+16-001
+16-001
+16-001
+16-001
+16-001
+16-001
+16-001
+16-001
+16-001
+16-001
+16-001
+16-001
+16-001
+16-001
+16-001
+16-001
+16-001
+16-001
+16-001
+16-001
+16-001
+16-001
+16-001
+16-001
+16-001
+16-001
+16-001
+16-001
+16-001
+16-001
+16-001
+16-001
+16-001
+16-001
+16-001
+16-001
+16-001
+16-001
+
+152.051
+Décision
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+
+24
+Entrée en vigueur
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+
+Elément
+
+Modification
+
+Référence ROB
+
 Art. 18 al. 2, a
 Art. 18 al. 2, b
 Art. 18 al. 2, c
@@ -1912,10 +1921,10 @@ modifié
 16-001
 16-001
 
-152.051
+25
 Décision
 
-24
+152.051
 Elément
 
 Modification
@@ -2030,6 +2039,10 @@ Annexe 3
 20.11.2019
 20.11.2019
 20.11.2019
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
 
 01.08.2016
 01.08.2016
@@ -2044,6 +2057,10 @@ Annexe 3
 01.01.2020
 01.01.2020
 01.01.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
 
 Art. 14 al. 1, e, 2.
 Annexe 1
@@ -2058,6 +2075,10 @@ Art. 23
 Art. 23 al. 1
 Art. 23 al. 2, d
 Art. 31 al. 1, f
+Art. 14 al. 1, a
+Art. 14 al. 1, a, 1.
+Art. 14 al. 1, a, 2.
+Annexe 1
 
 modifié
 abrogé
@@ -2096,6 +2117,10 @@ titre modifié
 modifié
 modifié
 modifié
+modifié
+introduit
+introduit
+Contenu modifié
 
 16-001
 16-042
@@ -2111,10 +2136,14 @@ modifié
 19-080
 19-080
 19-080
-
-25
+20-036
+20-036
+20-036
+20-036
 
 152.051
+
+26
 
 Tableau des modifications par disposition
 Elément
@@ -2148,6 +2177,9 @@ Art. 14
 Art. 14 al. 1
 Art. 14 al. 1
 Art. 14 al. 1, a
+Art. 14 al. 1, a
+Art. 14 al. 1, a, 1.
+Art. 14 al. 1, a, 2.
 Art. 14 al. 1, b
 Art. 14 al. 1, b, 1.
 Art. 14 al. 1, b, 2.
@@ -2159,9 +2191,6 @@ Art. 14 al. 1, c, 3.
 Art. 14 al. 1, c, 4.
 Art. 14 al. 1, c, 5.
 Art. 14 al. 1, c, 6.
-Art. 14 al. 1, d
-Art. 14 al. 1, d
-Art. 14 al. 1, d, 1.
 
 12.03.2008
 09.12.2015
@@ -2190,6 +2219,9 @@ Art. 14 al. 1, d, 1.
 09.12.2015
 22.08.2018
 09.12.2015
+22.04.2020
+22.04.2020
+22.04.2020
 09.12.2015
 09.12.2015
 09.12.2015
@@ -2199,9 +2231,6 @@ Art. 14 al. 1, d, 1.
 09.12.2015
 09.12.2015
 09.12.2015
-09.12.2015
-09.12.2015
-29.10.2014
 09.12.2015
 09.12.2015
 
@@ -2233,6 +2262,9 @@ Entrée en vigueur
 01.02.2016
 01.12.2018
 01.02.2016
+01.05.2020
+01.05.2020
+01.05.2020
 01.02.2016
 01.02.2016
 01.02.2016
@@ -2242,9 +2274,6 @@ Entrée en vigueur
 01.02.2016
 01.02.2016
 01.02.2016
-01.02.2016
-01.02.2016
-01.01.2015
 01.02.2016
 01.02.2016
 
@@ -2283,15 +2312,15 @@ modifié
 introduit
 introduit
 modifié
-modifié
-introduit
-introduit
-introduit
-introduit
 introduit
 introduit
 modifié
 modifié
+introduit
+introduit
+introduit
+introduit
+introduit
 introduit
 
 08-40
@@ -2321,6 +2350,9 @@ introduit
 16-001
 18-060
 16-001
+20-036
+20-036
+20-036
 16-001
 16-001
 16-001
@@ -2332,18 +2364,18 @@ introduit
 16-001
 16-001
 16-001
-14-99
-16-001
-16-001
+
+27
 
 152.051
-
-26
 
 Elément
 
 Décision
 
+Art. 14 al. 1, d
+Art. 14 al. 1, d
+Art. 14 al. 1, d, 1.
 Art. 14 al. 1, d, 2.
 Art. 14 al. 1, d, 3.
 Art. 14 al. 1, d, 4.
@@ -2385,10 +2417,10 @@ Art. 14 al. 1, p
 Art. 14 al. 1, p
 Art. 14 al. 1, q
 Art. 14 al. 1, q
-Art. 14 al. 1, r
-Art. 14 al. 1, r
-Art. 14 al. 1, s
 
+29.10.2014
+09.12.2015
+09.12.2015
 09.12.2015
 09.12.2015
 09.12.2015
@@ -2430,11 +2462,11 @@ Art. 14 al. 1, s
 09.12.2015
 29.10.2014
 09.12.2015
-29.10.2014
-09.12.2015
-29.10.2014
 
 Entrée en vigueur
+01.01.2015
+01.02.2016
+01.02.2016
 01.02.2016
 01.02.2016
 01.02.2016
@@ -2476,14 +2508,14 @@ Entrée en vigueur
 01.02.2016
 01.01.2015
 01.02.2016
-01.01.2015
-01.02.2016
-01.01.2015
 
 Modification
 
 Référence ROB
 
+modifié
+modifié
+introduit
 introduit
 introduit
 introduit
@@ -2525,10 +2557,10 @@ introduit
 abrogé
 introduit
 abrogé
-introduit
-abrogé
-introduit
 
+14-99
+16-001
+16-001
 16-001
 16-001
 16-001
@@ -2570,18 +2602,18 @@ introduit
 16-001
 14-99
 16-001
-14-99
-16-001
-14-99
-
-27
 
 152.051
+
+28
 
 Elément
 
 Décision
 
+Art. 14 al. 1, r
+Art. 14 al. 1, r
+Art. 14 al. 1, s
 Art. 14 al. 1, s
 Art. 14 al. 1, t
 Art. 14 al. 1, t
@@ -2623,10 +2655,10 @@ Art. 18 al. 2, d
 Art. 18 al. 2, d
 Art. 18 al. 2, e
 Art. 18 al. 2, e1
-Art. 18 al. 2, f
-Art. 18 al. 2, g
-Art. 18 al. 2, g1
 
+29.10.2014
+09.12.2015
+29.10.2014
 09.12.2015
 29.10.2014
 09.12.2015
@@ -2667,12 +2699,12 @@ Art. 18 al. 2, g1
 26.10.2011
 09.12.2015
 29.10.2014
-09.12.2015
-09.12.2015
-26.10.2011
 09.12.2015
 
 Entrée en vigueur
+01.01.2015
+01.02.2016
+01.01.2015
 01.02.2016
 01.01.2015
 01.02.2016
@@ -2713,15 +2745,15 @@ Entrée en vigueur
 01.01.2012
 01.02.2016
 01.01.2015
-01.02.2016
-01.02.2016
-01.01.2012
 01.02.2016
 
 Modification
 
 Référence ROB
 
+introduit
+abrogé
+introduit
 abrogé
 introduit
 abrogé
@@ -2760,13 +2792,13 @@ modifié
 modifié
 modifié
 modifié
-modifié
-abrogé
-introduit
 modifié
 abrogé
 introduit
 
+14-99
+16-001
+14-99
 16-001
 14-99
 16-001
@@ -2808,18 +2840,18 @@ introduit
 16-001
 14-99
 16-001
-16-001
-11-120
-16-001
+
+29
 
 152.051
-
-28
 
 Elément
 
 Décision
 
+Art. 18 al. 2, f
+Art. 18 al. 2, g
+Art. 18 al. 2, g1
 Art. 18 al. 2, h
 Art. 18 al. 2, h
 Art. 18 al. 2, i
@@ -2861,10 +2893,10 @@ Art. 21 al. 1, b
 Art. 21 al. 2
 Art. 22 al. 1, b
 Art. 22 al. 1, c
-Art. 22 al. 1, d
-Art. 22 al. 1, e
-Art. 22 al. 1, f
 
+09.12.2015
+26.10.2011
+09.12.2015
 01.07.2009
 09.12.2015
 09.12.2015
@@ -2906,11 +2938,11 @@ Art. 22 al. 1, f
 09.12.2015
 09.12.2015
 09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
 
 Entrée en vigueur
+01.02.2016
+01.01.2012
+01.02.2016
 01.10.2009
 01.02.2016
 01.02.2016
@@ -2952,14 +2984,14 @@ Entrée en vigueur
 01.02.2016
 01.02.2016
 01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
 
 Modification
 
 Référence ROB
 
+modifié
+abrogé
+introduit
 introduit
 modifié
 introduit
@@ -3000,11 +3032,11 @@ abrogé
 abrogé
 modifié
 modifié
-modifié
-abrogé
-abrogé
 modifié
 
+16-001
+11-120
+16-001
 09-81
 16-001
 16-001
@@ -3046,18 +3078,18 @@ modifié
 16-001
 16-001
 16-001
-16-001
-16-001
-16-001
-
-29
 
 152.051
+
+30
 
 Elément
 
 Décision
 
+Art. 22 al. 1, d
+Art. 22 al. 1, e
+Art. 22 al. 1, f
 Art. 22 al. 1, g
 Art. 22 al. 1, h
 Art. 22a
@@ -3090,6 +3122,9 @@ Annexe 1
 
 09.12.2015
 09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
 24.10.2012
 09.12.2015
 20.11.2019
@@ -3121,6 +3156,9 @@ Annexe 1
 Entrée en vigueur
 01.02.2016
 01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
 01.01.2013
 01.02.2016
 01.01.2020
@@ -3149,6 +3187,7 @@ Entrée en vigueur
 01.01.2015
 01.02.2016
 
+Annexe 1
 Annexe 1
 Annexe 1
 Annexe 2
@@ -3158,6 +3197,7 @@ Annexe 3
 
 08.06.2016
 24.04.2019
+22.04.2020
 01.07.2009
 24.10.2012
 29.10.2014
@@ -3165,6 +3205,7 @@ Annexe 3
 
 01.08.2016
 01.01.2020
+01.05.2020
 01.10.2009
 01.01.2013
 01.01.2015
@@ -3174,6 +3215,9 @@ Modification
 
 Référence ROB
 
+abrogé
+abrogé
+modifié
 modifié
 abrogé
 introduit
@@ -3209,9 +3253,13 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
+Contenu modifié
 Titre et contenu
 modifiés
 
+16-001
+16-001
+16-001
 16-001
 16-001
 12-96
@@ -3243,6 +3291,7 @@ modifiés
 16-001
 16-042
 19-033
+20-036
 09-81
 12-96
 14-99
@@ -3448,24 +3497,16 @@ L
 L
 L
 L
-L
 
 1.6
-Religion
 M
 M
 L
 L
 L
 
-1.7
-Langue de correspondance
 M
 M
-L
-L
-L
-L
 L
 L
 L
@@ -3481,19 +3522,14 @@ L
 L
 
 1.8
+Religion
+Langue de correspondance
 Blocage des données
+
+1.7
+
 M
 M
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
 L
 L
 L
@@ -3520,17 +3556,8 @@ L
 L
 
 1.10
-Etat civil
 M
 M
-L
-L
-L
-L
-L
-L
-L
-L
 L
 L
 L
@@ -3541,14 +3568,8 @@ L
 L
 L
 
-1.11
-Date du changement d'état civil
 M
 M
-L
-L
-L
-L
 L
 L
 L
@@ -3557,11 +3578,8 @@ L
 L
 L
 
-1.12
 M
 M
-L
-L
 L
 L
 L
@@ -3577,9 +3595,17 @@ L
 L
 
 1.14
+Etat civil
+Date du changement
+d'état civil
 Date de séparation
-Motif de dissolution (d'un partenariat enregistré)
+Motif de dissolution (d'un
+partenariat enregistré)
 Séparation
+
+1.11
+
+1.12
 
 1.13
 
@@ -3642,7 +3668,15 @@ L
 L
 
 2.5
+
 Autre nom
+Nom officiel de la mère à
+la naissance
+Nom officiel du père à la
+naissance
+Données d'adresse
+(établiss., séjour ou
+autre domicile)
 M
 M
 L
@@ -3650,7 +3684,6 @@ L
 L
 
 2.6
-Nom officiel de la mère à la naissance
 M
 M
 L
@@ -3690,40 +3723,21 @@ L
 L
 L
 
-3.1
-Nom officiel du père à la naissance
-Données d'adresse (établiss., séjour
-ou autre domicile)
-EGID
-
 3
+L
 
-M
-M
-L
-L
-L
 L
 L
 L
 L
 
-3.2
-EWID
-M
-M
-L
-L
-L
-L
-L
 L
 L
 
-3.3
-Catégorie de ménage
-M
-M
+L
+
+L
+
 L
 L
 L
@@ -3734,17 +3748,11 @@ L
 L
 
 L
-
 L
 
 L
 
 L
-L
-
-L
-L
-
 L
 
 L
@@ -3759,21 +3767,11 @@ L
 
 L
 L
-
+L
+L
 L
 L
 
-L
-
-L
-
-L
-L
-
-L
-L
-
-L
 L
 L
 
@@ -3782,6 +3780,13 @@ L
 L
 
 L
+
+L
+
+L
+
+L
+
 L
 
 L
@@ -3792,13 +3797,18 @@ L
 L
 
 L
+
 L
+
 L
 
 L
 L
 
 L
+L
+L
+
 L
 L
 
@@ -3834,19 +3844,6 @@ L
 L
 L
 L
-
-L
-L
-L
-
-L
-L
-L
-L
-L
-L
-L
-L
 L
 L
 
@@ -3858,6 +3855,39 @@ L
 L
 L
 L
+L
+L
+L
+
+L
+L
+L
+L
+L
+L
+L
+L
+L
+
+L
+L
+
+L
+L
+L
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
 
 L
 L
@@ -3871,25 +3901,41 @@ L
 L
 
 L
-
 L
-
-L
-
 L
 L
 
 L
 L
+L
+L
+L
+L
+L
+L
+L
+L
+L
 
+L
+L
+L
+L
+L
+L
+L
 L
 
 L
 
 L
 
-Ligue bernoise contre le cancer, Screening du
-sein
+Office du bilinguisme, de la législation et des
+ressources de la Chancellerie d’Etat
+
+L
+
+Ligue bernoise contre le cancer, Screening dusein
 
 L
 
@@ -3918,7 +3964,7 @@ Secrétariat général de l'INS
 
 Annexe 1 aux articles 2, alinéas 1 à 3, 4, alinéa 5, 6, alinéa 1, 7, alinéa 2 et 14, alinéa 1
 
-(état au 01.01.2020)
+(état au 01.05.2020)
 
 Droits d’accès à GERES
 
@@ -3928,21 +3974,7 @@ Droits d’accès à GERES
 29
 30
 31
-
-L
-L
-L
-L
-L
-L
-
-L
-L
-L
-L
-L
-L
-L
+32
 
 L
 L
@@ -3959,6 +3991,16 @@ L
 L
 L
 L
+L
+
+L
+L
+L
+L
+L
+L
+L
+L
 
 L
 L
@@ -3967,6 +4009,14 @@ L
 L
 L
 L
+L
+
+L
+L
+L
+L
+L
+L
 
 L
 L
@@ -3974,17 +4024,10 @@ L
 L
 L
 L
+
 L
 
 L
-L
-L
-
-L
-L
-L
-L
-
 L
 
 L
@@ -4033,269 +4076,868 @@ L
 L
 L
 
-Autorité de contrôle des habitants d'une commune bernoise, dans tout le canton
-Services sociaux régionaux, communes de la région
-Autorité des impôts d'une commune bernoise
-Intendance des impôts du canton de Berne
-Intendance des impôts du canton de Berne, Région Berne-Mittelland, Taxation DFAE
-Caisse de compensation du canton de Berne
-Communes bourgeoises
+L
+L
+L
 
-Office de la sécurité civile, du sport et des affaires militaires
+L
 
-N°
-Caractères
-1
-2
-2a
-2b
-3
-4
-4a
-5
-6
-7
-8
+M
+M
+
+3.3
+Catégorie de ménage
+M
+M
 
 3.4
 Date de déménagement
 M
 M
-L
-L
-L
-L
-L
-L
-L
-L
-L
 
 3.5
-Adresse
 M
-M
-L
-L
-L
-L
-L
-L
-L
-L
-L
-
-3.6
-Autre domicile (établissement / séjour)
-M
-M
-L
-L
-L
-L
-L
-L
-L
-L
-
-3.7
-Adresse postale et données de contact
-M
-M
-L
-L
-L
-L
-L
-
-4
-Nationalité/Lieu d'origine
 
 4.1
+Adresse
+Autre domicile (établissement / séjour)
+Adresse postale et données de contact
+Nationalité/Lieu d'origine
 Statut nationalité
-M
-M
-L
-L
-L
-L
-L
-L
+
+3.6
+
+3.7
+
+4
 
 4.2
 Nationalité
-M
-M
-L
-L
-L
-L
-L
-L
-L
-L
-L
 
 4.3
+
+5.3
 Lieu d'origine
-M
-M
-L
-L
-L
-L
-L
-L
-L
-L
+Date d'acquisition lieu
+d'origine
+Date d'expatriation du
+lieu d'origine
+Cause d'acquisition du
+lieu d'origine
+Nom sur le passeport
+étranger
+Date de fin de validité de
+l'autorisation
+Catégorie d'étranger
+(permis A, B, etc.)
+Relations/Protection de
+l'enfant et de l'adulte
+Droit de garde
+Conjoint / Partenariat enregistré
+Parents
 
 4.4
-Date d'acquisition lieu d'origine
-M
-M
-L
-L
-L
 
 4.5
-Date d'expatriation du lieu d'origine
-M
-M
-L
-L
-L
 
 4.6
-Cause d'acquisition du lieu d'origine
-M
-M
-L
-L
 
 4.7
-Nom sur le passeport étranger
-M
-M
-L
 
 4.8
-Date de fin de validité de l'autorisation
-M
-M
-L
-L
 
 4.9
-M
-M
-L
-L
-L
-L
-
-5.1
-Catégorie d'étranger (permis A, B, etc.)
-Relations/Protection de l'enfant et de
-l'adulte
-Droit de garde
 
 5
 
-M
-M
-L
-L
-L
-L
+5.1
 
 5.2
-Conjoint / Partenariat enregistré
-M
-M
-L
-L
-L
-
-5.3
-Parents
-M
-M
-L
-L
-L
-L
 
 5.4
+
+5.5
+
+5.6
+
+5.7
+
+5.8
+
+5.9
+L
+L
+
+M
+L
+L
+L
+L
+L
+L
+L
+L
+L
+
+M
+M
+L
+L
+L
+L
+L
+L
+L
+L
+
+M
+M
+L
+L
+L
+L
+L
+
+M
+M
+L
+L
+
+M
+M
+L
+L
+L
+
+M
+M
+L
+L
+L
+
+M
+M
+L
+
+M
+M
+L
+L
+
+M
+M
+L
+L
+
+M
+M
+L
+
+M
+M
+L
+L
+
+M
+M
+L
+L
+L
+L
+
+M
+M
+L
+L
+L
+L
+
+M
+M
+L
+L
+L
+
+M
+M
+L
+L
+L
+L
+
 Parents adoptifs
 M
 M
 L
 L
 
-5.5
 Enfants
-M
-M
-L
-L
-
-5.6
 Curatelle de portée générale (CC 398)
-M
-M
-L
-L
-
-5.7
 Tuteur
-M
-M
-L
-L
-
-5.8
-Mandataire pour cause d'inaptitude
-M
-M
-L
-L
-
-5.9
+Mandataire pour cause
+d'inaptitude
 Base légale
 M
 M
+L
+L
+L
+L
 
-6
-Ménage
-
-6.1
 M
 M
+L
+L
 
-7.1
-Personnes dans le ménage
-Professions (encore attribut GERES ;
-n'est plus fourni faute d'intégrité des
-données)
-Profession
+M
+M
+L
+L
+
+M
+M
+L
+L
+
+M
+M
+L
+
+L
+L
+L
+
+L
+
+L
+
+L
+L
+L
+L
+
+L
+L
+L
+L
+L
+
+L
+L
+L
+L
+L
+
+L
+L
+
+L
+
+L
+
+L
+L
+L
+
+L
+L
+L
+
+L
+L
+L
+
+L
+L
+L
+L
+
+L
+L
+L
+L
+L
+L
+
+L
+L
+L
+L
+L
+L
+
+L
+L
+L
+L
+
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+
+L
+L
+L
+L
+L
+L
+L
+L
+L
+
+L
+L
+L
+
+Office du bilinguisme, de la législation et des
+ressources de la Chancellerie d’Etat
+
+L
+
+Ligue bernoise contre le cancer, Screening dusein
+
+L
+
+Office de l'agriculture et de la nature
+
+L
+
+Office de l'exécution judiciaire
+
+L
+
+Tribunaux civils et pénaux
+
+L
+
+Préfectures
+
+L
+
+Secrétariat général de l'INS
+
+L
+
+Office des services centralisés INS
+
+L
+
+Bureaux du registre foncier
+
+L
+
+Office de l'économie bernoise
+
+L
+
+L
+
+Ministère public
+
+L
+
+L
+
+Office de la circulation routière et de la navigation
+
+L
+
+L
+
+Hôpitaux figurant sur la liste des hôpitaux, gestion administrative des patients
+
+L
+
+Office de l’enseignement secondaire du 2e degré
+et de la formation professionnelle, Case management Formation professionnelle
+Université de Berne, registre des tumeurs
+
+L
+
+Office de l'enseignement secondaire du 2e degré
+et de la formation professionnelle
+
+L
+
+Autorité de protection de l'enfant et de l'adulte
+
+8
+
+Office du médecin cantonal et Office des hôpitaux
 
 7
 
+Centrale d'appels sanitaires urgents
+
+6
+
+Service de coordination chargé du casier judiciaire et ADN
+
+5
+
+Office des assurances sociales
+
+4a
+
+Points d'appui des centres de puériculture
+
+4
+
+Paroisses et paroisses générales
+
+3
+
+Police cantonale
+
+2b
+
+Section des droits politiques de la Chancellerie
+d'Etat, y compris ses mandataires
+
+Office de la sécurité civile, du sport et des affaires militaires
+
 M
+
+EWID
+
+Office de la population et des migrations
+
 M
+
+3.2
+
+Communes bourgeoises
+
+2a
+
+Caisse de compensation du canton de Berne
+
+2
+
+EGID
+
+Intendance des impôts du canton de Berne, Région Berne-Mittelland, Taxation DFAE
+
+1
+
+3.1
+
+Intendance des impôts du canton de Berne
+
+Autorité de contrôle des habitants d'une commune bernoise, dans tout le canton
+
+Caractères
+
+Autorité des impôts d'une commune bernoise
+
+Autorité de contrôle des habitants d'une commune bernoise
+
+N°
+
+Services sociaux régionaux, communes de la région
+
+Office d'informatique et d'organisation et Intendance des impôts, Support aux communes
+
+2
+152.051-A1
+
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+18a
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+
+L
+L
+L
+L
 L
 
-7.2
-Employeur
-M
-M
+L
+L
 L
 L
 L
 L
 
-7.3
+L
+L
+
+L
+
+L
+
+L
+L
+L
+L
+L
+
+L
+L
+L
+L
+L
+
+L
+L
+
+L
+L
+
+L
+L
+
+L
+L
+
+L
+
+L
+L
+L
+L
+
+L
+L
+L
+
+L
+L
+L
+
+L
+L
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+L
+
+L
+
+L
+L
+L
+
+L
+L
+
+L
+L
+
+L
+L
+
+L
+
+L
+
+L
+L
+
+L
+L
+
+L
+L
+L
+L
+
+L
+L
+L
+L
+
+L
+
+19
+
+L
+L
+
+L
+L
+L
+L
+
+L
+L
+L
+L
+
+L
+L
+L
+L
+
+L
+L
+L
+
+L
+L
+L
+L
+L
+
+L
+L
+L
+L
+L
+
+L
+L
+
+L
+
+L
+
+L
+
+L
+L
+L
+
+L
+L
+L
+L
+L
+
+L
+L
+L
+L
+L
+
+L
+L
+L
+L
+L
+
+L
+L
+L
+L
+L
+
+L
+L
+L
+L
+L
+
+L
+L
+L
+L
+L
+
+L
+L
+L
+L
+L
+L
+
+L
+L
+L
+L
+L
+
+L
+L
+
+L
+L
+
+L
+L
+L
+
+L
+L
+L
+
+L
+L
+L
+L
+L
+L
+L
+
+L
+L
+L
+L
+L
+L
+L
+
+L
+
+L
+
+L
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+L
+
+L
+L
+L
+L
+L
+
+L
+L
+L
+L
+L
+L
+
+L
+L
+L
+L
+L
+
+L
+L
+L
+L
+L
+
+L
+L
+L
+
+L
+L
+L
+
+L
+
+L
+
+L
+L
+
+L
+
+L
+L
+
+L
+L
+
+L
+L
+
+L
+
+L
+
+L
+L
+
+L
+
+L
+
+L
+
+L
+
+7
+
 Activité professionnelle
+M
+M
+L
+L
+L
+L
+
 M
 M
 L
@@ -4325,559 +4967,10 @@ L
 L
 L
 
-L
-
-L
-L
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-L
-
-L
-
-L
-
-L
-L
-
-L
-L
-L
-L
-
-L
-L
-L
-L
-
-L
-L
-L
-L
-
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-
-L
-L
-L
-L
-L
-L
-L
-L
-L
-
-L
-L
-
-L
-L
-
-L
-L
-
-L
-
-L
-
-L
-
-L
-
-Paroisses et paroisses générales
-Points d'appui des centres de puériculture
-Office des assurances sociales
-Service de coordination chargé du casier judiciaire et ADN
-Centrale d'appels sanitaires urgents
-
-L
-
-Section des droits politiques de la Chancellerie
-d'Etat, y compris ses mandataires
-Police cantonale
-
-Office de la population et des migrations
-
-Autorité de contrôle des habitants d'une commune bernoise
-
-Office d'informatique et d'organisation et Intendance des impôts, Support aux communes
-
-9
-10
-11
-12
-13
-14
-
-L
-L
-L
-L
-L
-
-L
-L
-L
-L
-L
-
-L
-L
-
-L
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-L
-
-L
-L
-L
-L
-
-L
-L
-L
-L
-L
-
-L
-L
-L
-
-L
-L
-L
-
-L
-L
-L
-
-L
-L
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-L
-L
-
-L
-L
-L
-
-L
-L
-
-L
-L
-L
-L
-L
-L
-
-L
-L
-L
-L
-L
-L
-
-L
-
-L
-
-L
-
-16
-17
-18
-
-L
-L
-
-L
-L
-
-L
-L
-
-L
-L
-
-L
-
-L
-L
-
-L
-
-Hôpitaux figurant sur la liste des hôpitaux, gestion administrative des patients
-Office de la circulation routière et de la navigation
-Ministère public
-
-L
-
-Université de Berne, registre des tumeurs
-
-L
-
-Office de l’enseignement secondaire du 2e degré
-et de la formation professionnelle, Case management Formation professionnelle
-
-L
-
-L
-
-Office de l'enseignement secondaire du 2e degré
-et de la formation professionnelle
-
-L
-
-15
-
-Office du médecin cantonal et Office des hôpitaux
-Autorité de protection de l'enfant et de l'adulte
-
-18a
-19
-20
-21
-22
-
-L
-L
-L
-L
-
-L
-L
-L
-L
-
-L
-L
-L
-L
-
-L
-L
-L
-
-L
-L
-L
-L
-L
-
-L
-L
-L
-L
-L
-
-L
-L
-
-L
-L
-L
-L
-L
-L
-L
-L
-
-L
-L
-L
-L
-L
-L
-L
-
-L
-L
-
-L
-L
-
-L
-
-L
-
-L
-L
-
-L
-L
-L
-
-L
-L
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-L
-L
-L
-
-L
-L
-L
-L
-L
-
-L
-L
-L
-L
-
-L
-L
-L
-
-L
-L
-L
-
-L
-L
-L
-L
-L
-
-L
-L
-L
-L
-L
-
-L
-L
-L
-L
-L
-L
-
-L
-L
-L
-L
-L
-
-L
-L
-
-L
-
-L
-L
-
-L
-
-L
-
-Ligue bernoise contre le cancer, Screening du
-sein
-
-26
-
-L
-
-Office de l'agriculture et de la nature
-
-25
-
-L
-
-Office de l'exécution judiciaire
-
-Secrétariat général de l'INS
-
-24
-
-Tribunaux civils et pénaux
-
-Office des services centralisés INS
-
-23
-
-Préfectures
-
-Bureaux du registre foncier
-
-L
-
-Office de l'économie bernoise
-
-2
-152.051-A1
-
-27
-28
-29
-30
-31
-
-L
-L
-L
-L
-
-L
-L
-L
-L
-L
-
-L
-L
-L
-
-L
-L
-L
-L
-
-L
-L
-
-L
-L
-L
-L
-
-L
-
-L
-L
-
-L
-L
-
-L
-L
-
-L
-
-L
-
-L
-
-L
-L
-
-L
-
-L
-
-Autorité des impôts d'une commune bernoise
-Intendance des impôts du canton de Berne
-Intendance des impôts du canton de Berne, Région Berne-Mittelland, Taxation DFAE
-Caisse de compensation du canton de Berne
-Communes bourgeoises
-Office de la population et des migrations
-Office de la sécurité civile, du sport et des affaires militaires
-
-Arrivée/Départ
-1
-2
-2a
-2b
-3
-4
-4a
-5
-6
-7
 8
+Arrivée/Départ
 
 8.1
-
-8.2
 Date d'arrivée
 M
 M
@@ -4889,10 +4982,40 @@ L
 L
 L
 L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
 
+8.2
 Lieu de provenance
 M
 M
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
 L
 L
 L
@@ -4912,6 +5035,21 @@ L
 L
 L
 L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
 
 8.4
 Lieu de destination
@@ -4923,14 +5061,40 @@ L
 L
 L
 L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
 
 9
-Identificateurs
 
-9.1
-NAVS13 (numéro d'assurance )
 M
 M
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
+L
 L
 L
 L
@@ -4939,9 +5103,17 @@ L
 L
 
 9.2
+Identificateurs
+NAVS13 (numéro
+d'assurance )
 ID commune
+
+9.1
+
 M
 M
+L
+L
 L
 L
 
@@ -4969,19 +5141,27 @@ M
 L
 
 10.3
+
 Commune d'annonce
+Caractères du registre
+des électeurs
+Droit de vote et éligibilité
+Eligibilité
+Droit de vote et éligibilité
+– Confédération
+Droit de vote et éligibilité
+– canton
+Droit de vote et éligibilité
+– région
+Droit de vote et éligibilité
+– commune
 M
 M
 L
 
 11
-Caractères du registre des électeurs
 
 11.1
-Droit de vote et éligibilité
-M
-M
-L
 
 11.1.1
 M
@@ -4992,228 +5172,452 @@ M
 M
 L
 
-11.1.3
-Eligibilité
-Droit de vote et éligibilité – Confédération
-Droit de vote et éligibilité – canton
-
 11.1.2
+M
+M
+L
 
+11.1.3
 M
 M
 L
 
 11.1.4
-Droit de vote et éligibilité – région
 M
 M
 L
 
 11.1.5
-
-Droit de vote et éligibilité – commune
-Cercle électoral (désignation, abréviation et numéro)
-Cercle électoral pour droit de vote et éligibilité – Confédération
-Cercle électoral pour droit de vote et éligibilité – canton
-Cercle électoral pour droit de vote et éligibilité – région
-Cercle électoral pour droit de vote et éligibilité – commune
-Suisses et Suissesses de l’étranger
-Suisse ou Suissesse de l’étranger
-(oui/non)
-Pour les Suisses et Suissesses de
-l’étranger: date de l’inscription dans le
-registre des électeurs
 M
 M
 L
 
-11.2
+Centrale d'appels sanitaires urgents
 
-11.2.1
-M
-M
-L
-
-11.2.2
-M
-M
-L
-
-11.2.3
-M
-M
-L
-
-11.2.4
-
-11.3
-M
-M
-L
-
-11.3.1
-M
-M
-L
-
-11.3.2
-M
-M
-L
-
-L
-L
-
-L
-L
-
-L
-L
-
-L
-L
-L
-L
-L
-
-L
-L
-L
-L
-L
-
-L
-L
-L
-L
-
-L
-L
-
-L
-
-L
-L
-
-L
-L
-
-L
-
-L
-
-Ligue bernoise contre le cancer, Screening du
-sein
-
-L
-
-Office de l'agriculture et de la nature
-
-L
-
-L
-
-Office de l'exécution judiciaire
-
-L
-
-L
-
-Tribunaux civils et pénaux
-
-L
-
-L
-
-Préfectures
-
-L
-
-L
-
-Secrétariat général de l'INS
-
-L
-
-Office des services centralisés INS
-
-L
-
-Bureaux du registre foncier
-
-L
-
-Office de l'économie bernoise
-
-L
-
-Ministère public
-
-L
-
-Office de la circulation routière et de la navigation
-
-L
-
-Hôpitaux figurant sur la liste des hôpitaux, gestion administrative des patients
-
-13
-
-Université de Berne, registre des tumeurs
-
-12
-
-Office de l’enseignement secondaire du 2e degré
-et de la formation professionnelle, Case management Formation professionnelle
-
-11
-
-Office de l'enseignement secondaire du 2e degré
-et de la formation professionnelle
-
-10
-
-Office du médecin cantonal et Office des hôpitaux
-Autorité de protection de l'enfant et de l'adulte
-
-9
+7.3
 
 Service de coordination chargé du casier judiciaire et ADN
-Centrale d'appels sanitaires urgents
+
+L
 
 Office des assurances sociales
 
-Services sociaux régionaux, communes de la région
-
-8
+M
 
 Points d'appui des centres de puériculture
 
-Autorité de contrôle des habitants d'une commune bernoise, dans tout le canton
+M
+
+Paroisses et paroisses générales
+
+Employeur
+
+Police cantonale
+
+7.2
+
+Section des droits politiques de la Chancellerie
+d'Etat, y compris ses mandataires
+
+M
+
+Office de la sécurité civile, du sport et des affaires militaires
+
+M
+
+Office de la population et des migrations
+
+6.1
+
+Communes bourgeoises
+
+2
+
+Caisse de compensation du canton de Berne
+
+1
+
+Intendance des impôts du canton de Berne, Région Berne-Mittelland, Taxation DFAE
+
+7.1
+Ménage
+Personnes dans le ménage
+Professions (encore attribut GERES ; n'est
+plus fourni faute d'intégrité des données)
+Profession
+
+Intendance des impôts du canton de Berne
+
+6
+
+Autorité des impôts d'une commune bernoise
 
 Caractères
 
-Paroisses et paroisses générales
+Services sociaux régionaux, communes de la région
 
 Autorité de contrôle des habitants d'une commune bernoise
 
 N°
 
-Section des droits politiques de la Chancellerie
-d'Etat, y compris ses mandataires
-Police cantonale
+Autorité de contrôle des habitants d'une commune bernoise, dans tout le canton
 
 Office d'informatique et d'organisation et Intendance des impôts, Support aux communes
 
+2a
+2b
 3
-152.051-A1
-
+4
+4a
+5
+6
+7
+8
+9
+10
+11
+12
+13
 14
+15
+
+L
+L
+L
+L
+
+L
+L
+
+L
+L
+
+L
+L
+
+L
+L
+
+L
+
+L
+
+L
+
+L
+L
+L
+L
+L
+L
+L
+
+L
+L
+L
+L
+L
+L
+L
+L
+L
+
+L
+
+L
+
+L
+
+Autorité de protection de l'enfant et de l'adulte
+Office de l'enseignement secondaire du 2e degré
+et de la formation professionnelle
+Office de l’enseignement secondaire du 2e degré
+et de la formation professionnelle, Case management Formation professionnelle
+Université de Berne, registre des tumeurs
+Hôpitaux figurant sur la liste des hôpitaux, gestion administrative des patients
+Office de la circulation routière et de la navigation
+Ministère public
+Office de l'économie bernoise
+Bureaux du registre foncier
+Office des services centralisés INS
+Secrétariat général de l'INS
+
+L
+
+Office du médecin cantonal et Office des hôpitaux
 16
 17
 18
 18a
+20
+21
+22
+23
+24
+25
+26
+
+L
+L
+
+L
+
+L
+L
+L
+
+L
+
+L
+L
+
+L
+
+L
+L
+
+L
+
+L
+L
+L
+L
+
+L
+L
+L
+L
+
+L
+L
+L
+
+L
+
+L
+
+L
+
+L
+L
+
+L
+L
+
+L
+
+L
+L
+
+L
+L
+
+Tribunaux civils et pénaux
+Office de l'exécution judiciaire
+Office de l'agriculture et de la nature
+Ligue bernoise contre le cancer, Screening dusein
+Office du bilinguisme, de la législation et des
+ressources de la Chancellerie d’Etat
+
 19
+
+Préfectures
+
+3
+152.051-A1
+
+27
+28
+29
+30
+31
+32
+
+L
+L
+L
+
+L
+L
+
+L
+
+L
+
+L
+
+L
+L
+
+L
+
+L
+L
+
+L
+
+L
+L
+L
+L
+L
+L
+L
+L
+L
+
+L
+L
+L
+L
+L
+L
+L
+L
+L
+
+L
+L
+L
+L
+L
+L
+L
+L
+L
+
+L
+L
+L
+L
+L
+L
+L
+L
+L
+
+L
+L
+L
+L
+L
+L
+
+L
+L
+L
+
+L
+L
+
+N°
+
+11.2
+
+11.2.1
+
+11.2.2
+
+11.2.3
+
+11.2.4
+
+11.3
+
+11.3.1
+
+11.3.2
+
+Autorité de contrôle des habitants d'une commune bernoise
+Autorité de contrôle des habitants d'une commune bernoise, dans tout le canton
+Services sociaux régionaux, communes de la région
+Autorité des impôts d'une commune bernoise
+Intendance des impôts du canton de Berne
+Intendance des impôts du canton de Berne, Région Berne-Mittelland, Taxation DFAE
+Caisse de compensation du canton de Berne
+Communes bourgeoises
+Office de la population et des migrations
+Office de la sécurité civile, du sport et des affaires militaires
+Section des droits politiques de la Chancellerie
+d'Etat, y compris ses mandataires
+Police cantonale
+Paroisses et paroisses générales
+Points d'appui des centres de puériculture
+Office des assurances sociales
+Service de coordination chargé du casier judiciaire et ADN
+Centrale d'appels sanitaires urgents
+Office du médecin cantonal et Office des hôpitaux
+Autorité de protection de l'enfant et de l'adulte
+Office de l'enseignement secondaire du 2e degré
+et de la formation professionnelle
+Office de l’enseignement secondaire du 2e degré
+et de la formation professionnelle, Case management Formation professionnelle
+Université de Berne, registre des tumeurs
+Hôpitaux figurant sur la liste des hôpitaux, gestion administrative des patients
+Office de la circulation routière et de la navigation
+Ministère public
+Office de l'économie bernoise
+Bureaux du registre foncier
+Office des services centralisés INS
+Secrétariat général de l'INS
+Préfectures
+Tribunaux civils et pénaux
+Office de l'exécution judiciaire
+Office de l'agriculture et de la nature
+Ligue bernoise contre le cancer, Screening dusein
+Office du bilinguisme, de la législation et des
+ressources de la Chancellerie d’Etat
+
+Caractères
+Cercle électoral (désignation, abréviation et
+numéro)
+Cercle électoral pour
+droit de vote et éligibilité
+– Confédération
+Cercle électoral pour
+droit de vote et éligibilité
+– canton
+Cercle électoral pour
+droit de vote et éligibilité
+– région
+Cercle électoral pour
+droit de vote et éligibilité
+– commune
+Suisses et Suissesses
+de l’étranger
+Suisse ou Suissesse de
+l’étranger (oui/non)
+Pour les Suisses et Suissesses de l’étranger:
+date de l’inscription dans
+le registre des électeurs
+
+Office d'informatique et d'organisation et Intendance des impôts, Support aux communes
+
+4
+152.051-A1
+
+1
+2
+2a
+2b
+3
+4
+4a
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+18a
 20
 21
 22
@@ -5226,181 +5630,39 @@ Office d'informatique et d'organisation et Intendance des impôts, Support aux c
 29
 30
 31
+32
 
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
+M
+M
 L
 
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
+M
+M
 L
 
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
+M
+M
 L
 
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
+M
+M
 L
 
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
+M
+M
 L
 
+M
+M
 L
-L
-
-L
-
-L
-
-L
-
-15
-
-L
-
-L
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-L
-L
-
-L
-
-L
-
-L
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-L
-L
-
-L
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-L
-L
-
-4
 
 Légende:
+
 M: habilitation à lire et à écrire
 L: habilitation limitée à la lecture
 
 Autorités:
+
 1. Office d’informatique et d’organisation du canton de Berne et Intendance des impôts, Support aux communes
 2. Autorité de contrôle de l’habitant d’une commune bernoise
 2a. Autorité de contrôle des habitants d’une commune bernoise, dans tout le canton
@@ -5417,6 +5679,9 @@ Autorités:
 11. Paroisses et paroisses générales
 12. Points d’appui des centres de puériculture
 13. Office des assurances sociales
+19
+
+5
 14. Service de coordination chargé du casier judiciaire et ADN
 15. Centrale d’appels sanitaires urgents
 16. Office du médecin cantonal et Office des hôpitaux
@@ -5436,6 +5701,7 @@ Autorités:
 29. Office de l'exécution judiciaire
 30. Office de l’agriculture et de la nature
 31. Ligue bernoise contre le cancer, Screening du sein
+32. Office du bilinguisme, de la législation et des ressources de la Chancellerie d’Etat
 
 152.051-A1
 
