@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "211.1"
 title: "Gesetz über die Gerichts- und Behördenorganisation im Zivil- und Strafprozess"
 lang: "de"
-version: "2020-01-01"
-source: "https://zh.odat.ch/cc/211.1-107.html"
+version: "2020-05-01"
+source: "https://zh.odat.ch/cc/211.1-108.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22475"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -1247,6 +1247,10 @@ Die Akten abgeschlossener Strafuntersuchungsverfahren können eingesehen werden:
 - a. von Parteien und anderen Verfahrensbeteiligten, wenn diese ein Interesse glaubhaft machen und keine überwiegenden öffentlichen oder privaten Interessen entgegenstehen,
 - b. von Behörden und Dritten gemäss Art. 101 Abs. 2 und 3 sowie Art. 102 StPO und Art. 15 JStPO.
 
+###### § 151e[^55] Zugriff auf Daten der Statthalterämter, Übertretungsstrafbehörden der Gemeinden und Polizeien
+
+Die Statthalterämter und die Polizeien sowie die Übertretungsstrafbehörden der Gemeinden und die Polizeien gewähren sich gegenseitig direkten elektronischen Zugriff auf Daten, einschliesslich Personendaten und besonderer Personendaten, von hängigen und abgeschlossenen Verfahren. Der Zugriff der berechtigten Amtsstelle ist auf die für ihre Aufgabenerfüllung notwendigen Daten beschränkt.
+
 ### C. Allgemeine Verfahrensvorschriften
 
 ###### § 152 Entscheid über Ausstandsbegehren
@@ -1375,37 +1379,37 @@ Staatsanwältinnen und -anwälte sowie Jugendanwältinnen und -anwälte, die gem
 
 ## 4. Abschnitt: Ordnungsbussenverfahren
 
-###### § 170[^55] Bundesrechtliche Ordnungsbussen
+###### § 170[^56] Bundesrechtliche Ordnungsbussen
 
 Der Regierungsrat übt die Befugnisse aus, welche die Bundesgesetzgebung bei durch Ordnungsbussen zu ahndenden Delikten den Kantonen zuweist.
 
-###### § 171[^55] Kantonalrechtliche Ordnungsbussen
+###### § 171[^56] Kantonalrechtliche Ordnungsbussen
 
 <sup>1</sup> Der Regierungsrat bezeichnet die Übertretungen des kantonalen Rechts, bei denen das Ordnungsbussenverfahren angewendet wird, und bestimmt den Bussenbetrag.
 
-<sup>2</sup> Die Vorschriften des Ordnungsbussengesetzes vom 18. März 2016[^56] finden im kantonalrechtlichen Ordnungsbussenverfahren sinngemäss Anwendung.
+<sup>2</sup> Die Vorschriften des Ordnungsbussengesetzes vom 18. März 2016[^57] finden im kantonalrechtlichen Ordnungsbussenverfahren sinngemäss Anwendung.
 
-###### § 172[^55] Erhebung der bundes- und kantonalrechtlichen Ordnungsbussen
+###### § 172[^56] Erhebung der bundes- und kantonalrechtlichen Ordnungsbussen
 
 <sup>1</sup> Der Regierungsrat bezeichnet die für die Erhebung von Ordnungsbussen zuständigen Organe des Kantons und der Gemeinden.
 
-<sup>2</sup> Er kann Gemeinden ohne eigenes Polizeikorps zur Erhebung von Ordnungsbussen betreffend ruhenden Verkehr im Bereich des Strassenverkehrsgesetzes vom 19. Dezember 1958[^57] auf ihrem Gebiet ermächtigen.
+<sup>2</sup> Er kann Gemeinden ohne eigenes Polizeikorps zur Erhebung von Ordnungsbussen betreffend ruhenden Verkehr im Bereich des Strassenverkehrsgesetzes vom 19. Dezember 1958[^58] auf ihrem Gebiet ermächtigen.
 
 <sup>3</sup> Er regelt die Anforderungen an die für die Erhebung von Ordnungsbussen zuständigen Organe und dazu ermächtigten Gemeinden sowie die Zulässigkeit der Beauftragung von Dritten. Er kann eine Bewilligungspflicht vorsehen.
 
-###### § 173[^55] Verwendung der bundes- und kantonalrechtlichen Ordnungsbussen
+###### § 173[^56] Verwendung der bundes- und kantonalrechtlichen Ordnungsbussen
 
 Die Ordnungsbussen fallen demjenigen Gemeinwesen zu, dessen Organ sie erhoben hat. Wird das ordentliche Strafverfahren durchgeführt, gilt § 92.
 
-###### § 174[^58]
+###### § 174[^59]
 
 ###### § 175 Gemeinderechtliche Ordnungsbussen
 
-<sup>1</sup> Für gemeinderechtliche Übertretungen gelten §§ 171 f. sinngemäss. An die Stelle des Regierungsrates tritt der Gemeindevorstand. Die Ordnungsbussen fallen den Gemeinden zu.[^55]
+<sup>1</sup> Für gemeinderechtliche Übertretungen gelten §§ 171 f. sinngemäss. An die Stelle des Regierungsrates tritt der Gemeindevorstand. Die Ordnungsbussen fallen den Gemeinden zu.[^56]
 
-<sup>2</sup> Von den Gemeindevorständen[^59] aufgestellte Bussenlisten werden durch das Statthalteramt auf ihre Recht- und Zweckmässigkeit überprüft und genehmigt.
+<sup>2</sup> Von den Gemeindevorständen[^60] aufgestellte Bussenlisten werden durch das Statthalteramt auf ihre Recht- und Zweckmässigkeit überprüft und genehmigt.
 
-###### § 175a[^60] Übertragung der Abwicklung des Ordnungsbussenverfahrens
+###### § 175a[^61] Übertragung der Abwicklung des Ordnungsbussenverfahrens
 
 Organe des Kantons und der Gemeinden können der Kantonspolizei gegen Verrechnung der Kosten die Abwicklung des Ordnungsbussenverfahrens übertragen.
 
@@ -1417,13 +1421,13 @@ Organe des Kantons und der Gemeinden können der Kantonspolizei gegen Verrechnun
 
 <sup>2</sup> Das Verfahren richtet sich nach den Bestimmungen der ZPO und den für den Zivilprozess geltenden Verfahrensbestimmungen dieses Gesetzes.
 
-§§ 177–198.[^61]
+§§ 177–198.[^62]
 
 # 7. Teil: Verfahrenskosten, Rechnungswesen
 
 ###### § 199 Gebührenverordnungen
 
-<sup>1</sup> Das Obergericht erlässt Gebührenverordnungen für die Gerichte und die Schlichtungsbehörden sowie für die Aufgaben des Gemeindeammanns. Es legt die Verordnungen dem Kantonsrat zur Genehmigung vor.[^62]
+<sup>1</sup> Das Obergericht erlässt Gebührenverordnungen für die Gerichte und die Schlichtungsbehörden sowie für die Aufgaben des Gemeindeammanns. Es legt die Verordnungen dem Kantonsrat zur Genehmigung vor.[^63]
 
 <sup>2</sup> Der Regierungsrat erlässt für die Oberstaatsanwaltschaft, die Staatsanwaltschaften, die Oberjugendanwaltschaft, die Jugendanwaltschaften und die Statthalterämter Gebührenverordnungen.
 
@@ -1589,11 +1593,12 @@ Wer im Zeitpunkt des Inkrafttretens der Änderung vom 30. November 2015 als Mitg
 [^52]: Fassung gemäss G über die in der Direktion der Justiz und des Innern verwendeten Personendaten vom 27. Oktober 2014 (OS 71, 163; ABl 2013-11-15). In Kraft seit 1. Juli 2016.
 [^53]: LS 170.4.
 [^54]: Eingefügt durch G über die in der Direktion der Justiz und des Innern verwendeten Personendaten vom 27. Oktober 2014 (OS 71, 163; ABl 2013-11-15). In Kraft seit 1. Juli 2016.
-[^55]: Fassung gemäss G vom 9. Dezember 2019 (OS 74, 593; ABl 2019-07-05). In Kraft seit 1. Januar 2020.
-[^56]: SR 741.03.
-[^57]: SR 741.01.
-[^58]: Aufgehoben durch G vom 9. Dezember 2019 (OS 74, 593; ABl 2019-07-05). In Kraft seit 1. Januar 2020.
-[^59]: Fassung gemäss Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 2013-04-19). In Kraft seit 1. Januar 2018.
-[^60]: Eingefügt durch G vom 9. Dezember 2019 (OS 74, 593; ABl 2019-07-05). In Kraft seit 1. Januar 2020.
-[^61]: Aufgehoben durch Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 1. Januar 2013.
-[^62]: Fassung gemäss G vom 26. Februar 2018 (OS 74, 148; ABl 2017-09-15). In Kraft seit 4. März 2019.
+[^55]: Eingefügt durch G vom 28. Oktober 2019 (OS 75, 236; ABl 2018-06-01). In Kraft seit 1. Mai 2020.
+[^56]: Fassung gemäss G vom 9. Dezember 2019 (OS 74, 593; ABl 2019-07-05). In Kraft seit 1. Januar 2020.
+[^57]: SR 741.03.
+[^58]: SR 741.01.
+[^59]: Aufgehoben durch G vom 9. Dezember 2019 (OS 74, 593; ABl 2019-07-05). In Kraft seit 1. Januar 2020.
+[^60]: Fassung gemäss Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 2013-04-19). In Kraft seit 1. Januar 2018.
+[^61]: Eingefügt durch G vom 9. Dezember 2019 (OS 74, 593; ABl 2019-07-05). In Kraft seit 1. Januar 2020.
+[^62]: Aufgehoben durch Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 1. Januar 2013.
+[^63]: Fassung gemäss G vom 26. Februar 2018 (OS 74, 148; ABl 2017-09-15). In Kraft seit 4. März 2019.
