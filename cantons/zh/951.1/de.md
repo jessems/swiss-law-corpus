@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "951.1"
 title: "Kantonalbankgesetz"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/123197/de"
+version: "2020-05-01"
+source: "https://www.lexfind.ch/tolv/187964/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22175"
 format: "pdf"
 ---
@@ -54,7 +54,7 @@ Die Entschädigung wird als Aufwand verbucht.
 4 Der Bankrat erlässt ein Reglement über die Entschädigung, welches
 vom Kantonsrat zu genehmigen ist.
 
-1. 1. 15 - 87
+1. 4. 20 - 108
 
 1
 
@@ -150,8 +150,9 @@ Staatsgarantie,
 6. die Überwachung der Erfüllung des Leistungsauftrags,
 7. die Überwachung der Einhaltung der Entschädigungsregelung für
 die Mitglieder des Bankrats.
-
-1. 1. 15 - 87
+4 Die Kommission verfügt über die Informationsrechte der Aufsichtskommissionen gemäss Kantonsratsgesetz2. Die Bank erteilt der Kommission die Auskünfte und gibt ihr die Unterlagen heraus, die sie zur
+Erfüllung ihrer Aufgaben benötigt.17
+1. 4. 20 - 108
 
 3
 
@@ -159,20 +160,16 @@ die Mitglieder des Bankrats.
 
 Kantonalbankgesetz
 
-4 Die Kommission verfügt über die in §§ 34 d und 34 e des Kantonsratsgesetzes2 festgehaltenen Rechte. Die Bank erteilt der Kommission
-die Auskünfte und gibt ihr die Unterlagen heraus, die sie zur Erfüllung
-ihrer Aufgaben benötigt.15
-
 § 13.16
 
 Fünfter Abschnitt: Organisation
 Bankorgane
 
 § 14.8 1 Die Organe der Bank sind:
-der Bankrat
-das Bankpräsidium
-die Generaldirektion
-die Revisionsstelle
+a. der Bankrat
+b. das Bankpräsidium
+c. die Generaldirektion
+d. die Revisionsstelle
 2 Der Kantonsrat erlässt ein Reglement über die Vorbereitung und
 Durchführung der Wahlen für die Mitglieder des Bankrates und des
 Bankpräsidiums.14
@@ -182,10 +179,6 @@ Steuerbeamte und für andere Banken tätige Personen dürfen dem
 Bankrat und dem Bankpräsidium nicht angehören. Vereinbar mit der
 Zugehörigkeit zu einem Bankorgan ist dagegen die Tätigkeit in Finanzinstituten, an denen die Bank beteiligt ist.13
 4 Im Übrigen werden die Unvereinbarkeitsbestimmungen des Gesetzes über die politischen Rechte9 sinngemäss angewendet.
-a.
-b.
-c.
-d.
 
 Bankrat
 
@@ -233,7 +226,7 @@ Bereich der Oberleitung und der Oberaufsicht überträgt. Die Aufgaben und Befug
 3. ein Risiko-Management-Ausschuss,
 4.14 ein IT-Ausschuss.
 
-1. 1. 15 - 87
+1. 4. 20 - 108
 
 5
 
@@ -315,7 +308,7 @@ dem Kanton sowie den Gläubigerinnen und den Gläubigern nachrangiger Verbindlic
 (Art. 752–760 OR4). Ansprüche aus dieser Haftung sind beim Verwaltungsgericht geltend zu machen. Kanton und Bank werden dabei vom
 Kantonsrat vertreten.
 
-1. 1. 15 - 87
+1. 4. 20 - 108
 
 7
 
@@ -389,6 +382,8 @@ seit 1. Januar 2015.
 seit 1. Januar 2015.
 16 Aufgehoben durch G vom 26. Mai 2014 (OS 69, 477; ABl 2013-02-08). In Kraft
 seit 1. Januar 2015.
-1. 1. 15 - 87
+17 Fassung gemäss Kantonsratsgesetz vom 25. März 2019 (OS 74, 387). In Kraft
+seit 1. Mai 2020.
+1. 4. 20 - 108
 
 9
