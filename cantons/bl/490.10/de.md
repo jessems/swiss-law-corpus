@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BL"
 number: "490.10"
-title: "Verordnung über Förderungsbeiträge nach dem Energiegesetz"
+title: "Energieförderverordnung"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/8521/de"
+version: "2020-05-01"
+source: "https://www.lexfind.ch/tolv/188799/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2341"
 format: "pdf"
 ---
@@ -13,11 +13,14 @@ format: "pdf"
 
 490.10
 
-Verordnung
-über Förderbeiträge nach dem Energiegesetz
-Vom 15. Dezember 2009 (Stand 1. Januar 2017)
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 74 Absatz 2
-der Kantonsverfassung vom 17. Mai 19841), beschliesst:
+Energieförderverordnung * (EnFV BL)
+Vom 15. Dezember 2009 (Stand 1. Mai 2020)
+
+Der Regierungsrat des Kantons Basel-Landschaft,
+gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
+17. Mai 19841) und in Anwendung von § 35 des kantonalen Energiegesetzes
+vom 16. Juni 20162), *
+beschliesst:
 § 1
 Beitragsberechtigung
 1
@@ -27,9 +30,9 @@ a.
 Projekte zur energetischen Sanierung bestehender Bauten;
 b.
 besonders energiesparende Neubauten;
-c.
-Projekte und Anlagen zur Nutzung von erneuerbarer Energie wie z. B.
-Sonnenenergie, Holzenergie, Biomasse, Geothermie, Umweltwärme;
+c. * Projekte und Anlagen zur Nutzung von erneuerbarer Energie wie z. B.
+Sonnenenergie, Holzenergie, Biomasse, Geothermie oder Umweltwärme,
+sofern die Energie effizient genutzt wird;
 d.
 Projekte zur Nutzung von Abwärme wie z. B. aus ungereinigtem oder gereinigtem Abwasser;
 e.
@@ -39,20 +42,17 @@ f.
 Vorhaben, die der Erprobung und Beurteilung von Energietechniken und
 der Erfassung und Auswertung von Daten dienen (Wirkungskontrolle,
 Analysen, Feldversuche und dergleichen);
-g.
-Projekte und Massnahmen, welche die erfolgreiche Umsetzung dieser
-Verordnung unterstützen wie z. B. Informations- und Beratungsmassnahmen, Energieanalysen.
+g. * Projekte und Massnahmen, welche die erfolgreiche Umsetzung dieser
+Verordnung unterstützen wie z. B. Informationsmassnahmen und Energieanalysen.
 2
-Das Amt für Umweltschutz und Energie (AUE) erlässt für jeden Fördergegenstand eine Wegleitung, welche insbesondere den Gesuchsablauf, technische
-Rahmenbedingungen sowie die Anlaufstelle für die Gesuchseingabe festlegt.
-Die technischen Rahmenbedingungen basieren auf dem Harmonisierten Fördermodell der Kantone (HFM).
+Das Amt für Umweltschutz und Energie (AUE) erlässt für jeden Fördergegenstand einzuhaltende Bedingungen und Auflagen, die auf dem Harmonisierten
+Fördermodell der Kantone (HFM) aufbauen. *
 3
 Für energetische Massnahmen des Kantons im Rahmen des Verwaltungsvermögens werden keine Förderbeiträge ausgerichtet.
 4
-Für energetische Massnahmen, die gesetzlich vorgeschrieben sind, werden
-keine Förderbeiträge ausgerichtet.
-
-1) GS 29.276, SGS 100
+…*
+1) SGS 100
+2) SGS 490
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -68,12 +68,10 @@ Höhe des Beitrages
 Die Förderung geschieht in der Regel in Form eines einmaligen Beitrages an
 die Investitionskosten.
 2
-Die Förderbeitragssätze pro Fördergegenstand orientieren sich an den Beitragssätzen gemäss harmonisiertem Fördermodell der Kantone (HFM). Die
-Förderbeitragssätze bewegen sich zwischen dem dort festgelegten Minimum
-und den Nicht-Amortisierbaren-Mehrkosten (NAM). Es gelten die Beitragssätze
-im Zeitpunkt der Beitragszusicherung gemäss Anhang.
+Die Förderbeitragssätze pro Fördergegenstand orientieren sich an den Beitragssätzen gemäss harmonisiertem Fördermodell der Kantone (HFM). Es gelten die Beitragssätze im Zeitpunkt der Beitragszusicherung gemäss Anhang
+1. *
 § 3
-Prüfung der Gesuche
+Einreichung und Prüfung der Gesuche *
 1
 Beitragsgesuche sind rechtzeitig vor Inangriffnahme des Vorhabens dem Amt
 für Umweltschutz und Energie (AUE) einzureichen. Dem Gesuch sind alle für
@@ -83,8 +81,7 @@ Unvollständige Gesuche werden zurückgewiesen.
 3
 Das AUE, oder eine vom AUE beauftragte Fachperson, prüft die Gesuche.
 4
-Die Koordination mit den Förderprogrammen des Bundes und der Gemeinden
-wird durch das AUE sichergestellt.
+Die Koordination mit den Förderprogrammen des Bundes und der Gemeinden wird durch das AUE sichergestellt.
 § 4
 Beitragszusicherung
 1
@@ -93,13 +90,13 @@ Die Beitragszusicherung erfolgt in Form einer Verfügung.
 Die Verfügung kann Auflagen und Bedingungen enthalten und insbesondere
 den Nachweis einer Wirkungskontrolle vorsehen.
 3
-Das AUE entscheidet über Beiträge bis 100'000 Fr. Die Bau- und Umweltschutzdirektion entscheidet über Beiträge zwischen 100'000 Fr. und
-250'000 Fr. Der Regierungsrat entscheidet über Beiträge von mehr als 250'000
-Fr.
+…*
 § 5
 Beitragsauszahlung
 1
-Das AUE verfügt die Beitragsauszahlung, wenn der/die GesuchstellerIn unterschriftlich bestätigt, dass die Arbeiten abgeschlossen sind und die Abrechnungsunterlagen vollständig vorliegen. Die Beitragsauszahlung erfolgt im Rahmen des bewilligten Budgets.
+Das AUE verfügt die Beitragsauszahlung, wenn die Arbeiten abgeschlossen
+sind und die für die Auszahlung notwendigen Unterlagen vollständig vorliegen.
+Die Beitragsauszahlung erfolgt im Rahmen des bewilligten Budgets. *
 2
 Auf Gesuch hin kann das AUE Akontozahlungen, entsprechend dem Projektfortschritt, leisten.
 § 6
@@ -111,6 +108,12 @@ eingetroffen ist.
 2
 In begründeten Fällen kann das AUE auf schriftlichen Antrag diese Frist von
 drei Jahren verlängern.
+§ 7
+Rückerstattung von Förderbeiträgen
+1
+Förderbeiträge sind zurückzuerstatten, wenn
+a.
+sie zu Unrecht bezogen wurden,
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.1293
@@ -119,13 +122,8 @@ GS 36.1293
 
 490.10
 
-§ 7
-Rückerstattung von Förderbeiträgen
-1
-Förderbeiträge sind zurückzuerstatten, wenn
-a.
-sie zu Unrecht bezogen wurden,
 b.
+
 eine erstellte Baute oder Anlage vor Ablauf von 2/3 der festgelegten Nutzungsdauer aufgegeben oder ihrem Zweck entfremdet wird oder
 c.
 wichtige Bedingungen und Auflagen nicht eingehalten werden.
@@ -134,7 +132,7 @@ Bei Bauten oder Anlagen, die aus wichtigen Gründen aufgegeben werden,
 kann die Bau- und Umweltschutzdirektion auf die Rückerstattung ganz oder
 teilweise verzichten.
 § 8
-Gesuchs- und Ausführungskontrolle
+Wirkungs- und Ausführungskontrolle *
 1
 Das AUE kann in ausgewählten Fällen eine Wirkungskontrolle verlangen.
 2
@@ -146,9 +144,8 @@ Das AUE darf von den Resultaten der geförderten Vorhaben Gebrauch machen. Es da
 § 10
 Übergangsbestimmungen
 1
-Für alle Gesuche, die vor dem 1. Januar 2017 eingereicht wurden und noch
-nicht rechtskräftig einem Entscheid zugeführt worden sind, gilt das bisherige
-Recht. *
+Für alle Gesuche, die vor dem 1. Mai 2020 eingereicht wurden und noch nicht
+rechtskräftig einem Entscheid zugeführt worden sind, gilt das neue Recht. *
 2
 …*
 § 11
@@ -220,6 +217,146 @@ Inhalt geändert
 
 GS 2017.007
 
+21.04.2020
+
+01.05.2020
+
+Erlasstitel
+
+geändert
+
+GS 2020.036
+
+21.04.2020
+
+01.05.2020
+
+Ingress
+
+geändert
+
+GS 2020.036
+
+21.04.2020
+
+01.05.2020
+
+§ 1 Abs. 1, lit. c.
+
+geändert
+
+GS 2020.036
+
+21.04.2020
+
+01.05.2020
+
+§ 1 Abs. 1, lit. g.
+
+geändert
+
+GS 2020.036
+
+21.04.2020
+
+01.05.2020
+
+§ 1 Abs. 2
+
+geändert
+
+GS 2020.036
+
+21.04.2020
+
+01.05.2020
+
+§ 1 Abs. 4
+
+aufgehoben
+
+GS 2020.036
+
+21.04.2020
+
+01.05.2020
+
+§ 2 Abs. 2
+
+geändert
+
+GS 2020.036
+
+21.04.2020
+
+01.05.2020
+
+§3
+
+Titel geändert
+
+GS 2020.036
+
+21.04.2020
+
+01.05.2020
+
+§ 4 Abs. 3
+
+aufgehoben
+
+GS 2020.036
+
+21.04.2020
+
+01.05.2020
+
+§ 5 Abs. 1
+
+geändert
+
+GS 2020.036
+
+21.04.2020
+
+01.05.2020
+
+§8
+
+Titel geändert
+
+GS 2020.036
+
+21.04.2020
+
+01.05.2020
+
+§ 10 Abs. 1
+
+geändert
+
+GS 2020.036
+
+21.04.2020
+
+01.05.2020
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2020.036
+
+23.06.2020
+
+01.05.2020
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2020.061
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.1293
@@ -249,6 +386,116 @@ Erstfassung
 
 GS 36.1293
 
+Erlasstitel
+
+21.04.2020
+
+01.05.2020
+
+geändert
+
+GS 2020.036
+
+Ingress
+
+21.04.2020
+
+01.05.2020
+
+geändert
+
+GS 2020.036
+
+§ 1 Abs. 1, lit. c.
+
+21.04.2020
+
+01.05.2020
+
+geändert
+
+GS 2020.036
+
+§ 1 Abs. 1, lit. g.
+
+21.04.2020
+
+01.05.2020
+
+geändert
+
+GS 2020.036
+
+§ 1 Abs. 2
+
+21.04.2020
+
+01.05.2020
+
+geändert
+
+GS 2020.036
+
+§ 1 Abs. 4
+
+21.04.2020
+
+01.05.2020
+
+aufgehoben
+
+GS 2020.036
+
+§ 2 Abs. 2
+
+21.04.2020
+
+01.05.2020
+
+geändert
+
+GS 2020.036
+
+§3
+
+21.04.2020
+
+01.05.2020
+
+Titel geändert
+
+GS 2020.036
+
+§ 4 Abs. 3
+
+21.04.2020
+
+01.05.2020
+
+aufgehoben
+
+GS 2020.036
+
+§ 5 Abs. 1
+
+21.04.2020
+
+01.05.2020
+
+geändert
+
+GS 2020.036
+
+§8
+
+21.04.2020
+
+01.05.2020
+
+Titel geändert
+
+GS 2020.036
+
 § 10 Abs. 1
 
 17.01.2017
@@ -258,6 +505,16 @@ GS 36.1293
 geändert
 
 GS 2017.007
+
+§ 10 Abs. 1
+
+21.04.2020
+
+01.05.2020
+
+geändert
+
+GS 2020.036
 
 § 10 Abs. 2
 
@@ -279,111 +536,101 @@ Inhalt geändert
 
 GS 2017.007
 
+Anhang 1
+
+21.04.2020
+
+01.05.2020
+
+Inhalt geändert
+
+GS 2020.036
+
+Anhang 1
+
+23.06.2020
+
+01.05.2020
+
+Inhalt geändert
+
+GS 2020.061
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.1293
 
 Anhang 1
-Beitragssätze ab 1. Januar 2017
+Beitragssätze Fördergegenstände ab 1. Mai 2020
 Gebäudehülle
 
 Holzenergie
-1)
 
-Wärmedämmung Gebäudehülle
-2
- Fenster
-40 CHF/m
-2
- Dach
-50 CHF/m
- Fassade/Boden/Wand
-2
-- gegen aussen
-70 CHF/m
-2
-- im Erdreich > 2m 40 CHF/m
- Wand/Decke/Boden gegen un2
-beheizt
-10 CHF/m
-2)
-Bonus Gebäudehülleneffizienz
-2
- Gebäudehülleneff.
-10 CHF/m
-3)
-Gesamtsanierung
- Minergie-Zertifikat
-2
- EFH
-120 CHF/m
-2
- MFH
-80 CHF/m
-2
- Nicht-Wohnbau 60 CHF/m
- Minergie-P- Zertifikat
-2
- EFH
-175 CHF/m
-2
- MFH
-110 CHF/m
-2
- Nicht-Wohnbau 85 CHF/m
-2
- Zusatz Eco
-10 CHF/m
-1)
-
-Der Förderbeitrag muss mindestens CHF
-500 betragen.
-2)
-Erhöhung des Beitrags Dach und Fassade,
-sofern 90% dieser Fläche erneuert wird.
-3)
-Beitrag pro Quadratmeter Energiebezugsfläche (EBF).
+Wärmedämmung Gebäudehülle1)
+ Dachfläche ≤300 m2: CHF 70/m2
+ Dachfläche >300 m2: CHF 70/m2
+bis 300 m2 + CHF 40/m2 über
+300 m2
+ Fassade, Wand und Boden
+gegen Erdreich
+CHF 80/m2
 
 Stückholzfeuerung/Pelletfeuerung mit Tagesbehälter
  Ersatz Öl-, Gas-, Elektroheizung
 pauschal CHF 3'000
  Erstinstallation Wärmeverteilsystem
 pauschal CHF 2'000
- Einbau gleichzeitig mit Hausneubau
-pauschal CHF 2'500
- Ersatz einer bestehenden Holzheizung
-pauschal CHF 1'200
-4)
-Automatische Holzfeuerung bis 70 kW
- Ersatz Öl-, Gas-, Elektroheizung
-CHF 4'000 + CHF 50 pro kW
+
+Bonus Gebäudehülleneffizienz2)
+ Gebäudehülleneff.
+CHF 20/m2
+
+Automatische Holzfeuerung > 70 kWFL ≤ 250 kWFL
+ Ersatz Öl-, Gas-, Elektroheizung4)5)
+CHF 300 pro kW
  Erstinstallation Wärmeverteilsystem
-CHF 1'600 + CHF 40 pro kW
- Einbau gleichzeitig mit Hausneubau
-CHF 4'000 + CHF 30 pro kW
- Ersatz einer bestehenden Holzheizung
-CHF 1'200 + CHF 20 pro kW
-4)
-Automatische Holzfeuerung über 70 kW
- Ersatz Öl-, Gas-, Elektroheizung ≤500 kW
-CHF 250 pro kW
+CHF 4'000 + CHF 100 pro kW
+
+Gesamtsanierung3)
+ Minergie-Zertifikat
+ EFH
+CHF 120/m2
+ MFH
+CHF 80/m2
+ Nicht-Wohnbau CHF 60/m2
+ Minergie-P-Zertifikat
+ EFH
+CHF 175/m2
+ MFH
+CHF 110/m2
+ Nicht-Wohnbau CHF 85/m2
+ Zusatz Eco
+CHF 10/m2
+1)Der Förderbeitrag muss mindestens CHF 500 betragen.
+2)Erhöhung des Beitrags Dach und
+Fassade, sofern 90 % dieser Fläche gleichzeitig erneuert wird.
+3)Beitrag pro Quadratmeter Energiebezugsfläche (EBF).
+
+Automatische Holzfeuerung ≤ 70 kWFL
+ Ersatz Öl-, Gas-, Elektroheizung4)5)
  Erstinstallation Wärmeverteilsystem
-CHF 1'600 + CHF 40 pro kW
- Einbau gleichzeitig mit Hausneubau
-CHF 150 pro kW
- Ersatz einer bestehenden Holzheizung
-CHF 100 pro kW
- Automatische Holzfeuerung >500kW
+
+Automatische Holzfeuerung > 250 kWFL
+ Ersatz Öl-, Gas-, Elektroheizung4)5)
+ Erstinstallation Wärmeverteilsystem
+
+CHF 6'000 + CHF 100 pro kW
+CHF 4'000 + CHF 100 pro kW
+
+fallweise Beurteilung
 fallweise Beurteilung
 
 Anschluss an ein Wärmenetz (Erneuerbar/Abwärme)
- Ersatz Öl-, Gas-, Elektroheizung ≤500 kW
- Einbau gleichzeitig mit Hausneubau
+ Ersatz Öl-, Gas-, Elektroheizung ≤ 250 kW 4) CHF 7'000 + CHF 100 pro kW
+ Ersatz Öl-, Gas-, Elektroheizung > 250 kW 4)
+fallweise Beurteilung
  Erstinstallation Wärmeverteilsystem
-4)
- Ersatz Öl-, Gas-, Elektroheizung >500kW
-
-4)
+CHF 4'000 + CHF 100 pro kW
 
 Beratung
 
@@ -392,72 +639,61 @@ Wärmepumpe
 GEAK Plus
  Ein-/Zweifamilienhaus
 pauschal
-CHF 800
+CHF 1‘000
  Mehrfamilienhaus
 pauschal
 CHF 1'500
+ Andere Objekte
+fallweise Beurteilung
 
-Sole/Wasser und Wasser/Wasser
- Ersatz Öl-, Gas-, Elektroheizung ≤500 kW
+Sole/Wasser und Wasser/Wasser4)
+ Ersatz Öl-, Gas-, Elektroheizung ≤ 250 kW CHF 10'000 + CHF 200 pro kW
  Erstinstallation Wärmeverteilsystem
- Einbau gleichzeitig mit Hausneubau
- Wärmepumpe >500kW
-
-Komplexe Projekte
- werden fallweise beurteilt
-
-Luft/Wasser
- Ersatz Elektroheizung
+CHF 4'000 + CHF 100 pro kW
+ Ersatz Öl-, Gas-, Elektroheizung > 250 kW
+fallweise Beurteilung
  Erstinstallation Wärmeverteilsystem
+fallweise Beurteilung
+
+Impulsberatung erneuerb. heizen
+ Pro Beratung für EFH und MFH
+bis 6 Wohnungen
+pauschal CHF 350
+ Beratung für andere Objekte gemäss Bedingungen AUE
+
+Luft/Wasser4)
+ Ersatz Öl-, Gas-, Elektroheizung ≤ 250 kW CHF 7'000 + CHF 100 pro kW
+ Erstinstallation Wärmeverteilsystem
+CHF 4'000 + CHF 100 pro kW
+ Ersatz Öl-, Gas-, Elektroheizung > 250 kW
+fallweise Beurteilung
+ Erstinstallation Wärmeverteilsystem
+fallweise Beurteilung
 
 Neubau/Ersatzneubau
 
-Thermische Solaranlage ≥ 2 kW5)
+Thermische Solaranlage ≥ 2 kW6)
 
-CHF 4'000 + CHF 20 pro kW
-CHF 4'000 + CHF 12 pro kW
-CHF 1'600 + CHF 40 pro kW
-fallweise Beurteilung
-
-4)
-
-CHF 3'000 + CHF 200 pro kW
-CHF 1'600 + CHF 40 pro kW
-CHF 3'000 + CHF 120 pro kW
-fallweise Beurteilung
-
-4)
-
-Minergie-P
+Minergie-P / Minergie-A (mit Primäranforderung Minergie-P)
  EFH
+CHF 100/m2
  MFH
+CHF 70/m2
  Nicht Wohnen
+CHF 50/m2
  Zusatz Eco
+CHF 5/m2
 
-2
+ Installation auf bestehendes Haus
 
-100 CHF/m
-2
-70 CHF/m
-2
-50 CHF/m
-2
-5 CHF/m
+CHF 3'000 + CHF 600/kW
 
- Einbau auf bestehendes Haus
- Einbau gleichzeitig mit Hausneubau
+4) Maximal anrechenbare Leistung von 50 W
 
-CHF 2'000 + CHF 100 pro kW
-CHF 1'600 + CHF 40 pro kW
-
-CHF 1'500 + 600 CHF/kW
-CHF 1‘500 + CHF 360 pro kW
-
-4)
-
-Maximal anrechenbare Leistung von 50 Wth pro Quadratmeter Energiebezugsfläche.
-5)
-Minimal notwendige zugebaute Leistung nach Abzug der gesetzlich geforderten Leistung.
+th pro Quadratmeter Energiebezugsfläche.
+5) Beim gleichzeitigen Einbau einer Rauchgaswärmerückgewinnung wird der
+Beitrag fallweise erhöht.
+6) Minimal notwendige zugebaute Leistung.
 
 Projekte mit einem Beitrag über CHF 100‘000 werden fallweise beurteilt.
 Nicht standardisierte Fördergegenstände gemäss diesem Anhang werden fallweise beurteilt.
