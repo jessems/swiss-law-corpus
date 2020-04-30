@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "175.2"
 title: "Verwaltungsrechtspflegegesetz"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/122663/de"
+version: "2020-05-01"
+source: "https://www.lexfind.ch/tolv/187959/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22111"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ Erledigung.
 § 5. 1 Bevor eine Verwaltungsbehörde auf die Behandlung einer Prüfung der
 Sache eintritt, hat sie von Amtes wegen ihre Zuständigkeit zu prüfen. Zuständigkeit34
 
-1. 1. 19 - 103
+1. 4. 20 - 108
 
 1
 
@@ -131,7 +131,7 @@ net.
 2 Erlasse, ausgenommen die Kantonsverfassung3 und kantonale
 Gesetze, werden mit einer Rechtsmittelbelehrung veröffentlicht.
 
-1. 1. 19 - 103
+1. 4. 20 - 108
 
 3
 
@@ -215,7 +215,7 @@ Gründe hiefür dargetan und soweit möglich belegt werden.
 Säumigen keine grobe Nachlässigkeit zur Last fällt und er innert zehn
 Tagen nach Wegfall des Grundes, der die Einhaltung der Frist verhindert hat, ein Gesuch um Wiederherstellung einreicht. Wird die Wiederherstellung gewährt, so beträgt die Frist zur Nachholung der versäumten Rechtshandlung zehn Tage.34
 
-1. 1. 19 - 103
+1. 4. 20 - 108
 
 5
 
@@ -319,9 +319,9 @@ Handlungen staatlicher Organe, welche die politische Stimmberechtigung der Bürg
 Erlasse, ausgenommen die Kantonsverfassung und kantonale Gesetze.
 2 Keinem Rekurs unterstehen Akte
 des Regierungsrates,
-des Kantonsrates, seiner Geschäftsleitung und der Verwaltungskommission der Geschäftsleitung.
+des Kantonsrates, seiner Geschäftsleitung und der Verwaltungsdelegation69 der Geschäftsleitung.
 
-1. 1. 19 - 103
+1. 4. 20 - 108
 
 7
 
@@ -378,10 +378,8 @@ Verwaltungsrechtspflegegesetz (VRG)
 
 175.2
 
-g.
-
-die Verwaltungskommission der Geschäftsleitung des Kantonsrates bei Anordnungen in personalrechtlichen und administrativen
-Belangen
+die Verwaltungsdelegation69 der Geschäftsleitung des Kantonsrates
+bei Anordnungen in personalrechtlichen und administrativen Belangen
 1. des Beauftragten für den Datenschutz,
 2. des Leiters der Finanzkontrolle,
 3. der Ombudsperson,
@@ -391,6 +389,8 @@ Belangen
 dass oder wie eine Vorinstanz entscheiden soll, ist die der Rekursinstanz übergeordnete Verwaltungsbehörde für die Behandlung des
 Rekurses zuständig. In der Rechtsmittelbelehrung ist diese Behörde
 als Rekursinstanz anzugeben.
+g.
+
 § 19 c.51
 § 20.50 1 Mit Rekurs können gerügt werden:
 Rekursgründe
@@ -415,7 +415,7 @@ Bundesverfassung gewährt,
 c. bei der Erfüllung von gesetzlichen Aufgaben in ihren schutzwürdigen Interessen anderweitig verletzt sind, insbesondere bei einem
 wesentlichen Eingriff in ihr Finanz- oder Verwaltungsvermögen.
 
-1. 1. 19 - 103
+1. 4. 20 - 108
 
 9
 
@@ -512,7 +512,7 @@ zu seinem Nachteil abändern.
 
 Allgemeinen
 
-1. 1. 19 - 103
+1. 4. 20 - 108
 
 11
 
@@ -598,7 +598,7 @@ Rekurs anfechtbar.
 3 In dringlichen Fällen kann von einer Zwangsandrohung abgesehen
 werden.
 
-1. 1. 19 - 103
+1. 4. 20 - 108
 
 13
 
@@ -698,7 +698,7 @@ einer Kammer übertragen werden.
 3 Sind Entscheide des Regierungsrates angefochten, ist die einzelrichterliche Beurteilung in den Fällen von Abs. 1 lit. c und d ausgeschlossen.
 § 39.38 1 Das Gesamtgericht besteht aus den vollamtlichen und Gesamtgericht
 den teilamtlichen Mitgliedern. Dieses regelt organisatorische und personelle Angelegenheiten sowie Fragen der eigenen Verwaltung.
-1. 1. 19 - 103
+1. 4. 20 - 108
 
 15
 
@@ -798,7 +798,7 @@ im Gesundheitsbereich gegen
 Verwaltungsgericht für unzulässig erklären, bleiben vorbehalten.
 a.
 
-1. 1. 19 - 103
+1. 4. 20 - 108
 
 17
 
@@ -908,7 +908,7 @@ auf, so entscheidet es selbst.
 gehen und die aufgehobene Anordnung nicht zum Nachteil des Beschwerdeführers abändern.
 3 Bei Beschwerden betreffend ein Arbeitsverhältnis gilt § 27 a
 Abs. 1 sinngemäss.49
-1. 1. 19 - 103
+1. 4. 20 - 108
 
 19
 
@@ -1006,7 +1006,7 @@ Vorsitzende des Verwaltungsgerichtes dem Kläger eine kurze Frist zur
 Behebung des Mangels an unter der Androhung, dass sonst auf die
 Klage nicht eingetreten würde.
 
-1. 1. 19 - 103
+1. 4. 20 - 108
 
 21
 
@@ -1100,7 +1100,7 @@ nach Inkrafttreten der entsprechenden Bestimmung der Gemeindeordnung auf.43
 § 89.66 1 Die Ombudsperson prüft, ob die Behörden und Verwal- Aufgabentungseinheiten des Kantons und der Bezirke nach Recht und Billigkeit bereich
 a. Grundsatz
 verfahren.
-1. 1. 19 - 103
+1. 4. 20 - 108
 
 23
 
@@ -1179,10 +1179,10 @@ Vorbehalten bleibt § 167 GOG11.53
 a. die betroffene Person einverstanden ist oder
 b. schwerwiegende öffentliche oder private Interessen überwiegen,
 die eine Weitergabe von Informationen rechtfertigen.
-§ 94 b.49, 68 Gegen Anordnungen der Ombudsperson in eigenen Personalpersonalrechtlichen oder administrativen Belangen kann bei der Ver- rechtliche und
-waltungskommission der Geschäftsleitung des Kantonsrates Rekurs administrative
+§ 94 b.49, 68 Gegen Anordnungen der Ombudsperson in eigenen Personalpersonalrechtlichen oder administrativen Belangen kann bei der Verwal- rechtliche und
+tungsdelegation69 der Geschäftsleitung des Kantonsrates Rekurs erho- administrative
 Belange
-erhoben werden.
+ben werden.
 
 Sechster Abschnitt: Schluss- und Übergangsbestimmungen34
 § 95. Durch dieses Gesetz werden alle ihm widersprechenden Aufhebung
@@ -1191,7 +1191,7 @@ Vorschriften früherer Gesetze und Verordnungen aufgehoben.
 von Gesetzen
 a. Grundsatz
 
-1. 1. 19 - 103
+1. 4. 20 - 108
 
 25
 
@@ -1286,7 +1286,7 @@ Inkrafttreten: 1. Mai 1960 (OS 40, 593).
 4 LS 131.1.
 2
 
-1. 1. 19 - 103
+1. 4. 20 - 108
 
 27
 
@@ -1385,7 +1385,7 @@ der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (O
 vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 26. September
 2012.
 
-1. 1. 19 - 103
+1. 4. 20 - 108
 
 29
 
@@ -1417,5 +1417,7 @@ seit 1. Oktober 2018.
 Kraft seit 1. Januar 2019.
 68 Nummerierung gemäss G vom 26. Februar 2018 (OS 73, 354; ABl 2017-04-28).
 In Kraft seit 1. Januar 2019.
+69 Fassung gemäss Kantonsratsgesetz vom 25. März 2019 (OS 74, 387). In Kraft
+seit 1. Mai 2020.
 
 30
