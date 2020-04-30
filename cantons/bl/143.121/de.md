@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "143.121"
 title: "Reglement über die Zuständigkeiten für Ausgabenbewilligungen in der Volkswirtschafts- und Gesundheitsdirektion"
 lang: "de"
-version: "2019-03-01"
-source: "https://www.lexfind.ch/tolv/17928/de"
+version: "2020-05-01"
+source: "https://www.lexfind.ch/tolv/188305/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4180"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Reglement über die Zuständigkeiten für
 Ausgabenbewilligungen in der Volkswirtschafts- und
 Gesundheitsdirektion
-Vom 24. Januar 2018 (Stand 1. März 2019)
+Vom 24. Januar 2018 (Stand 1. Mai 2020)
 
 Der Vorsteher der Volkswirtschafts- und Gesundheitsdirektion des Kantons Basel-Landschaft,
 gestützt auf § 48 Abs. 1 und 2 der Finanzhaushaltsverordnung vom 14. November 20171) (Vo FHG),
@@ -27,11 +27,11 @@ Allgemeine Zuständigkeiten (§ 38 Abs. 1 Vo FHG)
 Die Dienststellenleitenden der Volkswirtschafts- und Gesundheitsdirektion
 sind zuständig für die Bewilligung: *
 a.
-von einmaligen Ausgaben bis CHF 300‘000,
+von einmaligen Ausgaben bis CHF 300‘000.–;
 b.
-von wiederkehrenden Ausgaben bis CHF 100‘000,
-c. * von Ausgaben für Beratungsdienstleistungen2) bis CHF 50‘000.
-Ausgaben für Beratungsdienstleistungen über CHF 50'000 werden durch
+von wiederkehrenden Ausgaben bis CHF 100‘000.–;
+c. * von Ausgaben für Beratungsdienstleistungen2) bis CHF 50‘000.–.
+Ausgaben für Beratungsdienstleistungen über CHF 50'000.– werden durch
 die Dienststellenleitenden und die Direktionsvorsteherin oder den Direktionsvorsteher bewilligt.
 2
 Die Ausgabenbewilligungszuständigkeiten innerhalb der Dienststellen werden
@@ -48,9 +48,9 @@ Zahlungsanweisung (§ 41 Abs. 1 Bst. b-l Vo FHG) *
 Folgende Ausgaben gelten durch die Zahlungsanweisung der finanziellen
 Prüferin oder des finanziellen Prüfers als bewilligt:
 a.
-Personalausgaben,
+Personalausgaben;
 
-1) GS 2017.064, SGS 310.11
+1) SGS 310.11
 2) § 8 Abs. 2 der Dienstordnung der Volkswirtschafts- und Gesundheitsdirektion.
 
 * Änderungstabellen am Schluss des Erlasses
@@ -64,15 +64,15 @@ GS 2018.015
 b.
 
 Ausgaben für Kosten aufgrund von Rechtsentscheiden und -vergleichen
-sowie für alle damit verbundenen Kosten,
-Ausgaben bis CHF 20‘000 pro Geschäftsfall,
-Ausgaben für Energiekosten,
-Ausgaben für Steuern, Gebühren und Zinsen,
-Ausgaben für die Bewirtschaftung der flüssigen Mittel und der Finanzverbindlichkeiten,
-Ausgaben für das Betriebs- und Verbrauchsmaterial,
-Ausgaben für Porti,
-Ausgaben für interkantonale Konferenzen,
-Ausgaben für die Bewältigung von Katastrophen, Notlagen oder schweren Mangellagen,
+sowie für alle damit verbundenen Kosten;
+Ausgaben bis CHF 20‘000.– pro Geschäftsfall;
+Ausgaben für Energiekosten;
+Ausgaben für Steuern, Gebühren und Zinsen;
+Ausgaben für die Bewirtschaftung der flüssigen Mittel und der Finanzverbindlichkeiten;
+Ausgaben für das Betriebs- und Verbrauchsmaterial;
+Ausgaben für Porti;
+Ausgaben für interkantonale Konferenzen;
+Ausgaben für die Bewältigung von Katastrophen, Notlagen oder schweren Mangellagen;
 Ausgaben für die Bewältigung von akut drohenden oder eingetretenen Ereignissen, die Personen oder Tiere an Leben oder Gesundheit gefährden
 oder die Schäden an der Umwelt bewirken.
 
@@ -95,14 +95,17 @@ Innerhalb der besonderen Zuständigkeit der Direktion gemäss § 39 Abs. 2
 Vo FHG erfolgt die Bewilligung der Ausgaben in Form der Zahlungsanweisung
 der finanziellen Prüferin oder des finanziellen Prüfers für: *
 a.
-Ausgaben an Alters- und Pflegeheime für Investitionsbeiträge,
+Ausgaben an Alters- und Pflegeheime für Investitionsbeiträge;
 b.
-Ausgaben für stationäre Aufenthalte in Spitälern und Kliniken,
+Ausgaben für stationäre Aufenthalte in Spitälern und Kliniken;
 c. * Ausgaben für den Kantonsbeitrag an das SECO für Arbeitsvermittlung
-und arbeitsmarktliche Massnahmen,
+und arbeitsmarktliche Massnahmen;
 *
 d.
-die Revier- und Pflegebeiträge gemäss der kantonalen Waldgesetzgebung.
+die Revier- und Pflegebeiträge gemäss der kantonalen Waldgesetzgebung,
+*
+e.
+die Förderbeiträge an Organisationen des gemeinnützigen Wohnungsbaus.
 § 4*
 
 …
@@ -115,7 +118,6 @@ Das Generalsekretariat und die Dienststellen sorgen für die zentrale Aufbewahru
 Abrechnung
 1
 Es erfolgt keine Abrechnung der Ausgabenbewilligungen, die gestützt auf dieses Reglement ergehen.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2018.015
@@ -335,6 +337,36 @@ Inhalt geändert
 
 GS 2019.012
 
+29.04.2020
+
+01.05.2020
+
+§ 3 Abs. 1, lit. d.
+
+geändert
+
+GS 2020.041
+
+29.04.2020
+
+01.05.2020
+
+§ 3 Abs. 1, lit. e.
+
+eingefügt
+
+GS 2020.041
+
+29.04.2020
+
+01.05.2020
+
+Anhang I
+
+Inhalt geändert
+
+GS 2020.041
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2018.015
@@ -534,6 +566,26 @@ eingefügt
 
 GS 2019.012
 
+§ 3 Abs. 1, lit. d.
+
+29.04.2020
+
+01.05.2020
+
+geändert
+
+GS 2020.041
+
+§ 3 Abs. 1, lit. e.
+
+29.04.2020
+
+01.05.2020
+
+eingefügt
+
+GS 2020.041
+
 §4
 
 01.03.2019
@@ -553,6 +605,16 @@ Anhang I
 Inhalt geändert
 
 GS 2019.012
+
+Anhang I
+
+29.04.2020
+
+01.05.2020
+
+Inhalt geändert
+
+GS 2020.041
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1375,12 +1437,11 @@ Unterschriftsberechtigungen Amt für Lebensmittelsicherheit und Veterinärwesen
 Freigabe:
 06.09.2018 Bd
 
-Dokumentenart
 Lebensmittelsicherheit & Umweltanalytik
 
 QS-Manager:
 
-17.05.19
+14.05.20
 
 Seite:
 1 von 4
@@ -1428,7 +1489,8 @@ Leiter/in UAN
 
 Grundsätzlich gilt, dass „schwerwiegende“ Fälle (siehe Vorlage Übersicht schwer.dot) und Strafanzeigen vor dem Versand der Amtsleitung vorzulegen (Ausnahmen: Berichte vor Ort, dringende Fälle in Abwesenheit der Amtsleitung) sind.
 Die Funktionen, die in Klammern genannt werden, unterzeichnen nur in Abwesenheit der erstgenannten Funktion.
-Die Kantonschemikerin/ der Kantonschemiker und die stellvertretende Kantonschemikerin / der stellvertretende Kantonschemiker können alle Berichte unterschreiben.
+Die Kantonschemikerin/ der Kantonschemiker und die stellvertretende Kantonschemikerin / der stellvertretende Kantonschemiker können alle
+Berichte unterschreiben.
 Bei Abwesenheit einer Funktion gilt die Stellvertreterregelung. Die Unterschriftsberechtigungen können fallweise delegiert werden.
 Trink- , Badewasser:
 Untersuchungsberichte, Inspektionsberichte vor Ort
@@ -1474,7 +1536,7 @@ Stv. = Stellvertreter
 QS-Manager:
 
 T-10-V01
-17.05.19
+14.05.20
 
 Seite:
 2 von 4
@@ -1496,14 +1558,29 @@ Erstellt:
 Freigabe:
 06.09.2018 Bd
 
-Dokumentenart
 Veterinärwesen
-
-1. Unterschrift
 
 QS-Manager:
 
-17.05.19
+1. Unterschrift
+
+Kontrollberichte Korrespondenz postalisch (inkl. Ermahnungen in Kombination mit Kontrollberichten)
+Rechtliches Gehör
+Rechnungen (aufgrund von Mängelkontrollen)
+Fleischkontrollentscheide (STU/FU)
+Fleischkontrollentscheide nach Einsprache
+Entscheid Notschlachtungsbeiträge
+Exportzeugnis (Traces)
+Bienenwesen
+Kontrollberichte vor Ort (Ausstellung auf Betrieben)
+Zeugnisse
+Tierschutz/Primärproduktion
+Kontrollberichte vor Ort (Ausstellung auf Betrieben)
+Kontrollberichte Korrespondenz (inkl. Ermahnungen)
+Rechtliches Gehör
+Rechnungen (aufgrund von Mängelkontrollen)
+
+14.05.20
 
 Seite:
 3 von 4
@@ -1512,35 +1589,16 @@ Seite:
 
 Die Unterschriftsberechtigungen können fallweise delegiert werden.
 Bei Abwesenheit einer Funktion gilt die Stellvertreterregelung. Die Unterschriftsberechtigungen können fallweise delegiert werden.
-Dokumentenart
-Allgemein:
+Allgemein
 Interne Weisungen Vet Wesen
 Beantwortung von Anfragen
-Verfügungen (inkl. Bewilligungen)
+Verfügungen von Massnahmen
 Korrespondenz mit Stawa, Gerichten, anderen Behörden (inkl. Strafanzeigen, Stellungnahmen)
-Tiergesundheit:
-Kontrollberichte vor Ort (Ausstellung auf Betrieben
-Kontrollberichte Korrespondenz postalisch (inkl. Ermahnungen in Kombination mit Kontrollberichten)
-Rechtliches Gehör
-Rechnungen (aufgrund von Mängelkontrollen)
-Fleischkontrollentscheide (STU/FU)
-Fleischkontrollentscheide nach Einsprache
-Entscheid Notschlachtungsbeiträge
-Traces
-Bienenwesen:
+Bewilligungen
+Tiergesundheit
 Kontrollberichte vor Ort (Ausstellung auf Betrieben)
-Zeugnisse
-Tierschutz:
-Kontrollberichte vor Ort (Ausstellung auf Betrieben)
-Kontrollberichte Korrespondenz (inkl. Ermahnungen)
-Rechtliches Gehör
-Rechnungen (aufgrund von Mängelkontrollen)
 
 T-10-V01
-
-1. Unterschrift
-
-2. Unterschrift
 
 KT
 Sachbearbeiter/in
@@ -1552,9 +1610,13 @@ KT
 KT
 
 Sachbearbeiter/in
+
+Vorgesetzte/r
+
+Sachbearbeiter/in (Gegenzeichnung Kontrollierte/r)
 Sachbearbeiter/in
 
-Leiter/in Nutztiere
+-
 
 Sachbearbeiter/in
 Sachbearbeiter/in
@@ -1563,10 +1625,11 @@ Amtlicher Tierarzt
 Amtlicher Tierarzt
 Amtlicher Tierarzt
 
-Leiter/in Nutztiere
-Leiter/in Nutztiere
-Leiter/in Nutztiere
-Leiter/in Nutztiere
+Vorgesetzte/r
+Vorgesetzte/r
+Vorgesetzte/r
+Vorgesetzte/r
+-
 
 Bieneninspektor
 Bieneninspektor
@@ -1578,9 +1641,11 @@ Sachbearbeiter/in
 Sachbearbeiter/in
 Sachbearbeiter/in
 
-Leiter/in Heimtiere
-Leiter/in Heimtiere
-Leiter/in Heimtiere
+Vorgesetzte/r
+Vorgesetzte/r
+Vorgesetzte/r
+
+Vorgesetzte/r
 
 
 
@@ -1592,214 +1657,128 @@ Erstellt:
 Freigabe:
 06.09.2018 Bd
 
-Dokumentenart
-Medizinalwesen:
+Medizinalwesen
 Apothekenbewilligungen
 Praxisinhaberbewilligungen
 Assistentenbewilligungen
 Weitere Dokumente
 Veterinary Certificates (Pharma Exportzertifikate)
-Verträge
-Vereinbarungen
+Vereinbarungen/Verträge
 Ausgabenbefugnis
 Weitere Korrespondenz
-KT = Kantonstierärztin / Kantonstierarzt
+KT = Kantonstierärztin/Kantonstierarzt
+
+Sachbearbeiter/in
+Sachbearbeiter/in
+Sachbearbeiter/in
 
 QS-Manager:
 
 T-10-V01
-17.05.19
+14.05.20
 
 Seite:
 4 von 4
 
-1. Unterschrift
-
-2. Unterschrift
-
-Amtlicher Tierarzt
-Amtlicher Tierarzt
-Sachbearbeiter/in
-
 KT
 KT
 KT
 
 KT
-KT (KT-Stv.)
-KT-Stv.
 KT
-Amtsleiter
+Amtsleiter/in
 Geregelt gemäss Finanzkompetenz für Ausgaben
 Fachliche Zuständigkeit mit Einzel- oder Kollektivunterschrift gemäss Stellenbeschreibung
 
 Stv. = Stellvertreter
 
-
+ANHANG I des Amtes für Lebensmittelsicherheit und Veterinärwesen
+zum Reglement über die Zuständigkeiten für Ausgabenbewilligungen in der VGD (SGS 143.121) vom 01.03.2019
+Ausgabenkompetenz über das ganze Amt
 
-Finanzkompetenzen für Ausgaben
-(Regelung über die Zuständigkeit für Ausgabenbewilligungen am Amt für Lebensmittelsicherheit und Veterinärwesen)
+Erstunterschrift
 
-Erstellt:
-22.08.18 Bd
+Zweitunterschrift
 
-Freigabe:
-06.09.2018
+CHF 50‘000 ≤ einmalige Ausgaben
+≤ CHF 300‘000 bzw.
+CHF 20‘000 ≤ wiederkehrenden Ausgaben ≤ CHF 100‘000
+Ausgaben für Beratungsdienstleistungen
+≤ CHF 50‘000
 
-QS-Manager:
+Dienststellenleiter/in
 
-T-06-V01
-10.05.19
-Seite:
-1 von 1
+Zuständige/r Abteilungsleiter/in
 
-.
+Ausgabenkompetenz im Bereich Veterinärwesen
 
-KONTO
+Erstunterschrift
 
-BEZEICHNUNG
+Zweitunterschrift
 
-BIS CHF 1‘000 (EU)
+CHF 5‘000
+CHF 5‘000
 
-BIS CHF 3‘000 (EU)
+KT
 
-3112 0 000
+Zuständige/r Ressortleiter/in
 
-Berufs- und Schutzkleider
+≤ einmalige Ausgaben
+≤ CHF 50‘000 bzw.
+≤ wiederkehrenden Ausgaben ≤ CHF 20‘000
 
--
+Ausgabenkompetenz in der Lebensmittelsicherheit
 
-Verantwortliche gemäss Stellenbeschreibung
+Betrag
 
-3100 0 000
+Erstunterschrift
 
-Bürobedarf
+Konto 3111 0 000 Anschaffungen von Apparaten und Geräten
 
-Sekretariat
+≤ CHF 5‘000
 
--
+Konto 3109 0 000 Verbrauchsmaterialien
 
-3103 0 000
+≤ CHF 5‘000
 
-Zeitschriften / Bücher
+Konto 3151 0 000 Unterhalt von Apparaten und Geräten
 
-Ressort-/Abteilungsleitung, Inspektoren
+≤ CHF 5‘000
 
--
+Konto 3420 0 000 Untersuchung durch Dritte
 
-3111 0 000
+≤ CHF 2‘000
 
-Anschaffungen von Apparaten und
-Geräten
+Konto 3199 0 000 Vergütung Proben
 
-Ressort-/Abteilungsleitung
+≤ CHF 2‘000
 
--
+Ausgabenkompetenz im Sekretariat & Querschnittsfunktion
 
-3109 0 000
+Betrag
 
-Verbrauchsmaterialien
+Erstunterschrift
 
--
+Konto 3100 0 000 Bürobedarf
 
-Ressort-/Abteilungsleitung, Inspektoren, Materialeinkauf
-
-3151 0 000
-
-Unterhalt von Apparaten und Geräten
-
--
-
-Ressort-/Abteilungsleitung, Inspektoren
-
-3132 0 000
-
-QS (Qualitätssicherung)
-
--
-
-Ressort-/Abteilungsleitung
-
-3120 0 040
-
-Abfallentsorgung
-
--
-
-Abfallbeauftragte
-
-3130 0 070
-
-Porti
+≤ CHF 2‘000
 
 Sekretariat
 
--
+Konto 3132 0 000 QS (Qualitätssicherung)
 
-3420 0 000
+≤ CHF 5‘000
 
-Postcheckspesen
+QM-Verantwortliche/r
 
-Sekretariat
+Zweitunterschrift
 
--
-
-3131 0 000
-
-Untersuchung d. Dritte
-
-TWI, Ressort-/Abteilungsleitung
-
--
-
-3199 0 000
-
-Vergütung Proben
-
-Sekretariat
-
--
-
--
-
--
-
-Übrige Konten
-1
-
->CHF 3‘000 – CHF 50‘000
-(KU)
-SIEHE REGLEMENT VGD
-Dienstellenleiter/in
-KT im Fachbereich
-Dienstellenleiter/in
-KT im Fachbereich
-Dienstellenleiter/in
-KT im Fachbereich
-Dienstellenleiter/in
-KT im Fachbereich
-Dienstellenleiter/in
-KT im Fachbereich
-Dienstellenleiter/in
-KT im Fachbereich
-Dienstellenleiter/in
-KT im Fachbereich
-Dienstellenleiter/in
-KT im Fachbereich
-Dienstellenleiter/in
-KT im Fachbereich
-Dienstellenleiter/in
-KT im Fachbereich
-Dienstellenleiter/in
-KT im Fachbereich
-Dienstellenleiter/in
-KT im Fachbereich
-Dienstellenleiter/in
-KT im Fachbereich
-
-KT= Kantonstierärztin/ Kantonstierarzt, bei Abwesenheit der Dienststellenleiterin/des Dienststellenleiters: Kantons Tierärztin oder Kantonstierarzt oder Stv. Kantonschemikerin/ Kantonschemiker,
-
-bei Abwesenheit der Kantonstierärztin oder des Kantonstierarztes: Dienststellenleiter/in oder Stv. Kantonstierärztin/ Kantonstierarzt
+Abteilungs- & Ressortleiter/In
+Abteilungs- & Ressortleiter/In
+Abteilungs- & Ressortleiter/In
+Abteilungs- & Ressortleiter/In
+Abteilungs- & Ressortleiter/In
+Zweitunterschrift
 
 Amt für Gesundheit
 ANHANG I zum Reglement über die Zuständigkeiten für Ausgabenbewilligungen in der VGD (Ausgabenreglement VGD, SGS 143.121) vom 01.03.2019
