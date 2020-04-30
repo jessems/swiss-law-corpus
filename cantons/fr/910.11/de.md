@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "910.11"
 title: "Landwirtschaftsreglement"
 lang: "de"
-version: "2019-04-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/910.11/versions/6032/show_as_json"
+version: "2020-05-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/910.11/versions/6503/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6266"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Landwirtschaftsreglement
 
 (LandwR)
 
-vom 27.03.2007 (Fassung in Kraft getreten am 01.04.2019)
+vom 27.03.2007 (Fassung in Kraft getreten am 01.05.2020)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -479,7 +479,7 @@ beschliesst:
 
 ###### Art. 52 Mindest- und Höchstbetrag des Darlehens
 
-<sup>1</sup> Es werden keine Darlehen unter 40'000 Franken gewährt.
+<sup>1</sup> Es werden keine Darlehen unter 40'000 Franken gewährt, mit Ausnahme der Darlehen für den Kauf von Land, für die ein Mindestbetrag von 20'000 Franken festgelegt wird.
 
 <sup>1<sup>bis</sup></sup> Pro Projekt darf das Darlehen nach Abzug möglicher anderer öffentlicher Hilfen 40 % der Gesamtinvestition nicht überschreiten. Für Gemeinschaftsprojekte kann dieser Satz jedoch bis zu 50 % und für Projekte im Berggebiet bis zu 70 % ausmachen.
 
@@ -777,22 +777,26 @@ beschliesst:
 
 <sup>1</sup> Die finanziellen Massnahmen des Kantons zur Unterstützung von bäuerlichen Betrieben in Schwierigkeiten bestehen in erster Linie in der finanziellen Beteiligung des Kantons an dem in der Bundesgesetzgebung vorgesehenen Betriebshilfeprogramm für bäuerliche Betriebe in Schwierigkeiten nach Artikel 21 dieses Reglements (Art. 39 Abs. 2 LandwG und 78 ff. LwG).
 
-<sup>2</sup> Die kantonalen Unterstützungsmassnahmen bestehen in der Beratung und Begleitung von Landwirtschaftsbetrieben in Schwierigkeiten. Sie sollen vor allem verhindern, dass auf Sozialhilfemassnahmen im Sinne der entsprechenden Gesetzgebung zurückgegriffen werden muss (Art. 39 Abs. 1 LandwG).
+<sup>2</sup> Die kantonalen Massnahmen bestehen in der Beratung und Begleitung von Landwirtschaftsbetrieben in Schwierigkeiten. Sie sollen vor allem verhindern, dass auf Sozialhilfemassnahmen im Sinne der entsprechenden Gesetzgebung zurückgegriffen werden muss (Art. 39 Abs. 1 LandwG).
 
-<sup>3</sup> Die kantonalen Unterstützungsmassnahmen sind für Landwirtschaftsbetriebe bestimmt, deren Leiterin oder Leiter oder ihnen nahe stehenden Personen zur Führung nicht mehr in der Lage sind.
+<sup>3</sup> Diese Begleitmassnahmen sind für Landwirtschaftsbetriebe bestimmt, deren Leiterin oder Leiter oder ihnen nahe stehende Personen zur Führung nicht mehr in der Lage sind. Sie sind auch dazu bestimmt, die Bewirtschafterinnen und Bewirtschafter zu unterstützen, deren Schwierigkeiten nicht mit den üblichen Mitteln und Wegen überwunden werden können.
 
-###### Art. 88 Kantonale Unterstützungsmassnahmen – Unterstützungsstab für Landwirtschaftsbetriebe in Schwierigkeiten
+###### Art. 88 Kantonale Begleitmassnahmen – Anlaufstelle für Landwirtschaftsbetriebe in Schwierigkeiten
 
-<sup>1</sup> Es wird ein Unterstützungsstab für Landwirtschaftsbetriebe in Schwierigkeiten (der Stab) eingesetzt.
+<sup>1</sup> Es wird eine Anlaufstelle für Landwirtschaftsbetriebe in Schwierigkeiten (Anlaufstelle) eingesetzt.
 
-<sup>2</sup> Der Stab setzt sich aus einer Vertreterin oder einem Vertreter des LIG, einer Vertreterin oder einem Vertreter des Amts und einer Vertreterin oder einem Vertreter des Sozialamts zusammen.
+<sup>2</sup> Die Anlaufstelle setzt sich aus einem Aufsichtsorgan (AO) und einer operativen Koordinationsgruppe (OKG) zusammen.
 
-<sup>3</sup> Im Rahmen seiner Beratung und Begleitung kann der Stab Unterstützung anfordern insbesondere:
+<sup>2a</sup> Dem AO gehören die Direktorin oder der Direktor des LIG, die Vorsteherin oder der Vorsteher des Amts für Landwirtschaft, die Vorsteherin oder der Vorsteher des Sozialamts und die Vorsteherin oder der Vorsteher des Amts für Lebensmittelsicherheit und Veterinärwesen an.
+
+<sup>2b</sup> Der OKG gehören je eine Vertreterin oder ein Vertreter des LIG, des Amts für Landwirtschaft, des Sozialamts und des Amts für Lebensmittelsicherheit und Veterinärwesen an.
+
+<sup>3</sup> Im Rahmen ihrer Beratung und Begleitung kann die Anlaufstelle Unterstützung anfordern insbesondere:
 
 - a) von medizinischen Diensten;
 - b) vom Psychosozialen Dienst;
 - c) vom betreffenden regionalen Sozialdienst;
-- d) vom Amt für Lebensmittelsicherheit und Veterinärwesen / Kantonstierärztin oder Kantonstierarzt;
+- d) …
 - e) vom Amt für Umwelt;
 - f) von der Kantonspolizei;
 - g) von den Friedensgerichten;
@@ -800,23 +804,33 @@ beschliesst:
 - i) vom betreffenden Betreibungsamt und/oder
 - j) von der Freiburgischen Vereinigung für den landwirtschaftlichen Betriebshelferdienst (SECADA).
 
-<sup>4</sup> Die Vertreterin oder der Vertreter des LIG leitet den Stab. Das LIG führt auch dessen Sekretariat.
+<sup>4</sup> Das LIG übernimmt das Präsidium und führt das Sekretariat der Anlaufstelle, sowohl für das AO als auch für die OKG.
 
-###### Art. 89 Kantonale Unterstützungsmassnahmen – Verfahren
+###### Art. 89 Kantonale Begleitmassnahmen – Verfahren
 
-<sup>1</sup> Die Verwaltungseinheiten des Staates melden dem Stab unverzüglich, wenn ein Landwirtschaftsbetrieb auf kantonale Unterstützungsmassnahmen angewiesen sein könnte.
+<sup>1</sup> Die Verwaltungseinheiten des Staates melden der Anlaufstelle unverzüglich, wenn ein Landwirtschaftsbetrieb auf kantonale Begleitmassnahmen angewiesen sein könnte.
 
-<sup>2</sup> Der Stab prüft, ob für den gemeldeten Betrieb Unterstützungsmassnahmen in Frage kommen.
+<sup>1a</sup> Die Anlaufstelle richtet ein Netz von Brückenpersonen ein, die damit beauftragt sind, Notlagen zu erkennen und zu melden, bildet es aus und unterhält es.
 
-<sup>3</sup> Er erstellt für Landwirtschaftsbetriebe, für die erwiesenermassen Unterstützungsbedarf besteht, einen Sanierungsplan und unterbreitet ihn der Direktion zur Genehmigung.
+<sup>2</sup> Die Anlaufstelle prüft, ob für den gemeldeten Betrieb Begleitmassnahmen in Frage kommen.
 
-###### Art. 90 Kantonale Unterstützungsmassnahmen – Umsetzung
+<sup>3</sup> Sie erstellt für Landwirtschaftsbetriebe, für die erwiesenermassen Begleitbedarf besteht, einen Massnahmenplan und informiert die Direktion.
 
-<sup>1</sup> Der Sanierungsplan wird mit der Unterstützung aller betroffenen Verwaltungseinheiten umgesetzt.
+###### Art. 90 Kantonale Begleitmassnahmen – Umsetzung
 
-<sup>2</sup> Die Verwaltungseinheiten, die gegenüber einem gemeldeten Betrieb einen vollstreckbaren Entscheid zu fällen beabsichtigen, unterrichten den Stab vorgängig über die beabsichtigte Massnahme. Dringlichkeitsverfahren bleiben vorbehalten.
+<sup>1</sup> Der Massnahmenplan wird mit der Unterstützung aller betroffenen Verwaltungseinheiten umgesetzt.
+
+<sup>2</sup> Die in der Anlaufstelle vertretenen Verwaltungseinheiten, die gegenüber einem gemeldeten Betrieb einen vollstreckbaren Entscheid zu fällen beabsichtigen, unterrichten die Anlaufstelle vorgängig über die beabsichtigte Massnahme. Dringlichkeitsverfahren bleiben vorbehalten.
 
 <sup>3</sup> Der Stab koordiniert die Einsätze der betreffenden Verwaltungseinheiten Wenn nötig kontaktiert er namentlich die Kantonspolizei, das Friedensgericht, den Oberamtmann, das Betreibungsamt und/oder die Freiburgische Vereinigung für den landwirtschaftlichen Betriebshelferdienst (SECADA).
+
+<sup>4</sup> Falls es für den Massnahmenplan erforderlich ist, ernennt die Anlaufstelle einen Mentor, der den Betrieb in Schwierigkeiten eng begleitet. Der Mentor und die Anlaufstelle unterzeichnen eine Zusammenarbeitsvereinbarung.
+
+###### Art. 90a Kantonale Begleitmassnahmen – Zusammenarbeit
+
+<sup>1</sup> Die Anlaufstelle arbeitet mit der Freiburgischen Vereinigung für den landwirtschaftlichen Betriebshelferdienst (SECADA) zusammen, namentlich indem sie den Bewirtschafterinnen und Bewirtschaftern eine Unterstützung durch diese Vereinigung anbietet.
+
+<sup>2</sup> Diese Vereinigung kann finanziell unterstützt werden, insbesondere für ihre Aufgaben in Notlagen.
 
 # 4 Schlussbestimmungen
 
@@ -962,6 +976,27 @@ beschliesst:
 | 02.04.2019 | Art. 37 Abs. 3 | geändert | 01.04.2019 | 2019_023 |
 | 02.04.2019 | Art. 37 Abs. 3, b) | geändert | 01.04.2019 | 2019_023 |
 | 02.04.2019 | Art. 37 Abs. 3, c) | aufgehoben | 01.04.2019 | 2019_023 |
+| 28.04.2020 | Art. 52 Abs. 1 | geändert | 01.05.2020 | 2020_044 |
+| 28.04.2020 | Art. 87 Abs. 2 | geändert | 01.05.2020 | 2020_044 |
+| 28.04.2020 | Art. 87 Abs. 3 | geändert | 01.05.2020 | 2020_044 |
+| 28.04.2020 | Art. 88 | Titel geändert | 01.05.2020 | 2020_044 |
+| 28.04.2020 | Art. 88 Abs. 1 | geändert | 01.05.2020 | 2020_044 |
+| 28.04.2020 | Art. 88 Abs. 2 | geändert | 01.05.2020 | 2020_044 |
+| 28.04.2020 | Art. 88 Abs. 2a | eingefügt | 01.05.2020 | 2020_044 |
+| 28.04.2020 | Art. 88 Abs. 2b | eingefügt | 01.05.2020 | 2020_044 |
+| 28.04.2020 | Art. 88 Abs. 3 | geändert | 01.05.2020 | 2020_044 |
+| 28.04.2020 | Art. 88 Abs. 3, d) | aufgehoben | 01.05.2020 | 2020_044 |
+| 28.04.2020 | Art. 88 Abs. 4 | geändert | 01.05.2020 | 2020_044 |
+| 28.04.2020 | Art. 89 | Titel geändert | 01.05.2020 | 2020_044 |
+| 28.04.2020 | Art. 89 Abs. 1 | geändert | 01.05.2020 | 2020_044 |
+| 28.04.2020 | Art. 89 Abs. 1a | eingefügt | 01.05.2020 | 2020_044 |
+| 28.04.2020 | Art. 89 Abs. 2 | geändert | 01.05.2020 | 2020_044 |
+| 28.04.2020 | Art. 89 Abs. 3 | geändert | 01.05.2020 | 2020_044 |
+| 28.04.2020 | Art. 90 | Titel geändert | 01.05.2020 | 2020_044 |
+| 28.04.2020 | Art. 90 Abs. 1 | geändert | 01.05.2020 | 2020_044 |
+| 28.04.2020 | Art. 90 Abs. 2 | geändert | 01.05.2020 | 2020_044 |
+| 28.04.2020 | Art. 90 Abs. 4 | eingefügt | 01.05.2020 | 2020_044 |
+| 28.04.2020 | Art. 90a | eingefügt | 01.05.2020 | 2020_044 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -988,8 +1023,29 @@ beschliesst:
 | Art. 37 Abs. 3, b) | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 37 Abs. 3, c) | aufgehoben | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 52 | geändert | 11.11.2013 | 01.01.2014 | 2013_114 |
+| Art. 52 Abs. 1 | geändert | 28.04.2020 | 01.05.2020 | 2020_044 |
 | Art. 54 | geändert | 11.11.2013 | 01.01.2014 | 2013_114 |
 | Art. 56 | geändert | 11.12.2012 | 01.01.2013 | 2012_122 |
 | Art. 56 | geändert | 11.11.2013 | 01.01.2014 | 2013_114 |
+| Art. 87 Abs. 2 | geändert | 28.04.2020 | 01.05.2020 | 2020_044 |
+| Art. 87 Abs. 3 | geändert | 28.04.2020 | 01.05.2020 | 2020_044 |
 | Art. 88 | geändert | 03.12.2012 | 01.01.2013 | 2012_115 |
+| Art. 88 | Titel geändert | 28.04.2020 | 01.05.2020 | 2020_044 |
+| Art. 88 Abs. 1 | geändert | 28.04.2020 | 01.05.2020 | 2020_044 |
+| Art. 88 Abs. 2 | geändert | 28.04.2020 | 01.05.2020 | 2020_044 |
+| Art. 88 Abs. 2a | eingefügt | 28.04.2020 | 01.05.2020 | 2020_044 |
+| Art. 88 Abs. 2b | eingefügt | 28.04.2020 | 01.05.2020 | 2020_044 |
+| Art. 88 Abs. 3 | geändert | 28.04.2020 | 01.05.2020 | 2020_044 |
+| Art. 88 Abs. 3, d) | aufgehoben | 28.04.2020 | 01.05.2020 | 2020_044 |
+| Art. 88 Abs. 4 | geändert | 28.04.2020 | 01.05.2020 | 2020_044 |
+| Art. 89 | Titel geändert | 28.04.2020 | 01.05.2020 | 2020_044 |
+| Art. 89 Abs. 1 | geändert | 28.04.2020 | 01.05.2020 | 2020_044 |
+| Art. 89 Abs. 1a | eingefügt | 28.04.2020 | 01.05.2020 | 2020_044 |
+| Art. 89 Abs. 2 | geändert | 28.04.2020 | 01.05.2020 | 2020_044 |
+| Art. 89 Abs. 3 | geändert | 28.04.2020 | 01.05.2020 | 2020_044 |
+| Art. 90 | Titel geändert | 28.04.2020 | 01.05.2020 | 2020_044 |
+| Art. 90 Abs. 1 | geändert | 28.04.2020 | 01.05.2020 | 2020_044 |
+| Art. 90 Abs. 2 | geändert | 28.04.2020 | 01.05.2020 | 2020_044 |
+| Art. 90 Abs. 4 | eingefügt | 28.04.2020 | 01.05.2020 | 2020_044 |
+| Art. 90a | eingefügt | 28.04.2020 | 01.05.2020 | 2020_044 |
 | Art. 92a | eingefügt | 11.11.2013 | 01.01.2014 | 2013_114 |

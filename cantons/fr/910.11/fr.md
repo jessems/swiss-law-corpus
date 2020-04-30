@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "910.11"
 title: "Landwirtschaftsreglement"
 lang: "fr"
-version: "2019-04-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/910.11/versions/6032/show_as_json"
+version: "2020-05-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/910.11/versions/6503/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6266"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement sur l'agriculture
 
 (RAgri)
 
-du 27.03.2007 (version entrée en vigueur le 01.04.2019)
+du 27.03.2007 (version entrée en vigueur le 01.05.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -479,7 +479,7 @@ Arrête:
 
 ###### Art. 52 Prêt minimal et maximal
 
-<sup>1</sup> Il n'est pas accordé de prêts inférieurs à 40'000 francs.
+<sup>1</sup> Il n'est pas accordé de prêts inférieurs à 40'000 francs, excepté pour les achats de terres pour lesquels le prêt minimal est fixé à 20'000 francs.
 
 <sup>1<sup>bis</sup></sup> Le montant des prêts ne peut dépasser par projet 40 % de l'investissement total, après déduction des éventuelles autres aides publiques. Ce taux peut atteindre 50 % au plus pour les projets communautaires et 70 % au plus pour les projets réalisés en région de montagne.
 
@@ -777,22 +777,26 @@ Arrête:
 
 <sup>1</sup> Les mesures financières cantonales d'aide aux exploitations paysannes en difficulté consistent d'abord en la participation financière cantonale au programme d'aide aux exploitations paysannes prévue par la législation fédérale, conformément à l'article 21 du présent règlement (art. 39 al. 2 LAgri et 78ss LAgr).
 
-<sup>2</sup> Les mesures d'assistance cantonales consistent en des prestations de conseil et d'accompagnement des exploitations agricoles en difficulté. Elles sont principalement destinées à éviter le recours à des mesures d'aide sociale au sens de la législation en la matière (art. 39 al. 1 LAgri).
+<sup>2</sup> Les mesures cantonales consistent en des prestations de conseil et d'accompagnement des exploitations agricoles en difficulté. Elles sont principalement destinées à éviter le recours à des mesures d'aide sociale au sens de la législation en la matière (art. 39 al. 1 LAgri).
 
-<sup>3</sup> Les mesures d'assistance cantonales sont destinées aux exploitations agricoles que le ou la chef-fe ou ses proches ne sont plus en mesure de gérer.
+<sup>3</sup> Ces mesures d'accompagnement sont destinées aux exploitations agricoles que le ou la chef‑fe ou ses proches ne sont plus en mesure de gérer. Elles sont aussi destinées à soutenir les exploitants et exploitantes dont les difficultés sont telles qu'elles ne peuvent être surmontées par les moyens et voies usuels.
 
-###### Art. 88 Mesures d'assistance cantonales – Cellule d'assistance aux exploitations agricoles en difficulté
+###### Art. 88 Mesures cantonales d'accompagnement – Cellule d'accompagnement des exploitations agricoles en difficulté
 
-<sup>1</sup> Il est institué une Cellule d'assistance aux exploitations agricoles en difficulté (Cellule).
+<sup>1</sup> Il est institué une Cellule d'accompagnement des exploitations agricoles en difficulté (ci-après: la Cellule).
 
-<sup>2</sup> La Cellule est composée d'une personne représentant l'IAG, d'une personne représentant le Service et d'une personne représentant le Service de l'action sociale.
+<sup>2</sup> La Cellule est composée d'un groupe de supervision hiérarchique (GSH) et d'un groupe de coordination opérationnelle (GCO).
 
-<sup>3</sup> Pour ses activités de conseil et d'accompagnement, la Cellule peut notamment requérir l'appui:
+<sup>2a</sup> Le GSH est composé du directeur ou de la directrice de l'IAG, du ou de la chef‑fe du Service de l'agriculture, du ou de la chef‑fe du Service de l'action sociale et du ou de la chef‑fe du Service de la sécurité alimentaire et des affaires vétérinaires.
+
+<sup>2b</sup> Le GCO est composé d'une personne représentant l'IAG, d'une personne représentant le Service de l'agriculture, d'une personne représentant le Service de l'action sociale et d'une personne représentant le Service de la sécurité alimentaire et des affaires vétérinaires.
+
+<sup>3</sup> Pour ses activités de conseil et d'accompagnement, la Cellule peut requérir l'appui notamment:
 
 - a) des services médicaux;
 - b) du Service psycho-social;
 - c) du service social régional concerné;
-- d) du Service de la sécurité alimentaire et des affaires vétérinaires, par le ou la vétérinaire cantonal-e;
+- d) …
 - e) du Service de l'environnement;
 - f) de la Police cantonale;
 - g) de la justice de paix;
@@ -800,23 +804,33 @@ Arrête:
 - i) de l'office des poursuites concerné et/ou
 - j) de l'Association fribourgeoise d'entraide et de dépannage en agriculture (SECADA).
 
-<sup>4</sup> La Cellule est présidée par la personne représentant l'IAG. L'IAG en assume aussi le secrétariat.
+<sup>4</sup> L'IAG assure la présidence et le secrétariat de la Cellule, aussi bien pour le GSH et que pour le GCO.
 
-###### Art. 89 Mesures d'assistance cantonales – Procédure
+###### Art. 89 Mesures cantonales d'accompagnement – Procédure
 
-<sup>1</sup> Les unités administratives de l'Etat annoncent sans retard à la Cellule les exploitations agricoles susceptibles de pouvoir bénéficier des mesures d'assistance cantonales.
+<sup>1</sup> Les unités administratives de l'Etat annoncent sans retard à la Cellule les exploitations agricoles susceptibles de pouvoir bénéficier des mesures cantonales d'accompagnement.
 
-<sup>2</sup> La Cellule examine si les exploitations annoncées peuvent bénéficier des mesures d'assistance.
+<sup>1a</sup> La Cellule met en place, forme et entretient un réseau de sentinelles chargées de détecter et de lui annoncer les situations de détresse.
 
-<sup>3</sup> Elle établit, pour les exploitations dont le besoin d'assistance est avéré, un plan de mesures d'assainissement et le propose à la Direction, pour approbation.
+<sup>2</sup> La Cellule examine si les exploitations annoncées peuvent bénéficier des mesures d'accompagnement.
 
-###### Art. 90 Mesures d'assistance cantonales – Mise en œuvre
+<sup>3</sup> Elle établit, pour les exploitations dont le besoin d'accompagnement est avéré, un plan de mesures et en informe la Direction.
 
-<sup>1</sup> Le plan d'assainissement est mis en œuvre avec l'aide de toutes les unités administratives intéressées.
+###### Art. 90 Mesures cantonales d'accompagnement – Mise en œuvre
 
-<sup>2</sup> Sous réserve des procédures urgentes, les unités administratives qui envisagent de rendre des décisions contraignantes à l'encontre d'une exploitation annoncée informent préalablement la Cellule du contenu de la mesure envisagée.
+<sup>1</sup> Le plan de mesures est mis en œuvre avec l'aide de toutes les unités administratives intéressées.
+
+<sup>2</sup> Sous réserve des procédures urgentes, les unités administratives qui sont membres de la Cellule et qui envisagent de rendre des décisions contraignantes à l'encontre d'une exploitation annoncée informent préalablement la Cellule du contenu de la mesure envisagée.
 
 <sup>3</sup> La Cellule coordonne alors l'intervention des unités administratives susceptibles d'être concernées. En cas de besoin, elle prend notamment contact avec la Police cantonale, la justice de paix, le préfet, l'office des poursuites et/ou l'Association fribourgeoise d'entraide et de dépannage en agriculture (SECADA).
+
+<sup>4</sup> Si le plan de mesures le nécessite, la Cellule nomme un mentor afin d'accompagner de manière étroite l'exploitation en difficulté. Le mentor et la Cellule signent une convention de collaboration.
+
+###### Art. 90a Mesures cantonales d'accompagnement – Collaboration
+
+<sup>1</sup> La Cellule collabore avec l'Association fribourgeoise d'entraide et de dépannage en agriculture (SECADA), notamment en proposant aux exploitants et exploitantes un soutien par le biais de cette Association.
+
+<sup>2</sup> Cette Association peut être soutenue financièrement, notamment pour ses tâches de dépannages d'urgence.
 
 # 4 Dispositions finales
 
@@ -962,6 +976,27 @@ Arrête:
 | 02.04.2019 | Art. 37 al. 3 | modifié | 01.04.2019 | 2019_023 |
 | 02.04.2019 | Art. 37 al. 3, b) | modifié | 01.04.2019 | 2019_023 |
 | 02.04.2019 | Art. 37 al. 3, c) | abrogé | 01.04.2019 | 2019_023 |
+| 28.04.2020 | Art. 52 al. 1 | modifié | 01.05.2020 | 2020_044 |
+| 28.04.2020 | Art. 87 al. 2 | modifié | 01.05.2020 | 2020_044 |
+| 28.04.2020 | Art. 87 al. 3 | modifié | 01.05.2020 | 2020_044 |
+| 28.04.2020 | Art. 88 | titre modifié | 01.05.2020 | 2020_044 |
+| 28.04.2020 | Art. 88 al. 1 | modifié | 01.05.2020 | 2020_044 |
+| 28.04.2020 | Art. 88 al. 2 | modifié | 01.05.2020 | 2020_044 |
+| 28.04.2020 | Art. 88 al. 2a | introduit | 01.05.2020 | 2020_044 |
+| 28.04.2020 | Art. 88 al. 2b | introduit | 01.05.2020 | 2020_044 |
+| 28.04.2020 | Art. 88 al. 3 | modifié | 01.05.2020 | 2020_044 |
+| 28.04.2020 | Art. 88 al. 3, d) | abrogé | 01.05.2020 | 2020_044 |
+| 28.04.2020 | Art. 88 al. 4 | modifié | 01.05.2020 | 2020_044 |
+| 28.04.2020 | Art. 89 | titre modifié | 01.05.2020 | 2020_044 |
+| 28.04.2020 | Art. 89 al. 1 | modifié | 01.05.2020 | 2020_044 |
+| 28.04.2020 | Art. 89 al. 1a | introduit | 01.05.2020 | 2020_044 |
+| 28.04.2020 | Art. 89 al. 2 | modifié | 01.05.2020 | 2020_044 |
+| 28.04.2020 | Art. 89 al. 3 | modifié | 01.05.2020 | 2020_044 |
+| 28.04.2020 | Art. 90 | titre modifié | 01.05.2020 | 2020_044 |
+| 28.04.2020 | Art. 90 al. 1 | modifié | 01.05.2020 | 2020_044 |
+| 28.04.2020 | Art. 90 al. 2 | modifié | 01.05.2020 | 2020_044 |
+| 28.04.2020 | Art. 90 al. 4 | introduit | 01.05.2020 | 2020_044 |
+| 28.04.2020 | Art. 90a | introduit | 01.05.2020 | 2020_044 |
 
 # Tableau des modifications – Par article
 
@@ -988,8 +1023,29 @@ Arrête:
 | Art. 37 al. 3, b) | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 37 al. 3, c) | abrogé | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 52 | modifié | 11.11.2013 | 01.01.2014 | 2013_114 |
+| Art. 52 al. 1 | modifié | 28.04.2020 | 01.05.2020 | 2020_044 |
 | Art. 54 | modifié | 11.11.2013 | 01.01.2014 | 2013_114 |
 | Art. 56 | modifié | 11.12.2012 | 01.01.2013 | 2012_122 |
 | Art. 56 | modifié | 11.11.2013 | 01.01.2014 | 2013_114 |
+| Art. 87 al. 2 | modifié | 28.04.2020 | 01.05.2020 | 2020_044 |
+| Art. 87 al. 3 | modifié | 28.04.2020 | 01.05.2020 | 2020_044 |
 | Art. 88 | modifié | 03.12.2012 | 01.01.2013 | 2012_115 |
+| Art. 88 | titre modifié | 28.04.2020 | 01.05.2020 | 2020_044 |
+| Art. 88 al. 1 | modifié | 28.04.2020 | 01.05.2020 | 2020_044 |
+| Art. 88 al. 2 | modifié | 28.04.2020 | 01.05.2020 | 2020_044 |
+| Art. 88 al. 2a | introduit | 28.04.2020 | 01.05.2020 | 2020_044 |
+| Art. 88 al. 2b | introduit | 28.04.2020 | 01.05.2020 | 2020_044 |
+| Art. 88 al. 3 | modifié | 28.04.2020 | 01.05.2020 | 2020_044 |
+| Art. 88 al. 3, d) | abrogé | 28.04.2020 | 01.05.2020 | 2020_044 |
+| Art. 88 al. 4 | modifié | 28.04.2020 | 01.05.2020 | 2020_044 |
+| Art. 89 | titre modifié | 28.04.2020 | 01.05.2020 | 2020_044 |
+| Art. 89 al. 1 | modifié | 28.04.2020 | 01.05.2020 | 2020_044 |
+| Art. 89 al. 1a | introduit | 28.04.2020 | 01.05.2020 | 2020_044 |
+| Art. 89 al. 2 | modifié | 28.04.2020 | 01.05.2020 | 2020_044 |
+| Art. 89 al. 3 | modifié | 28.04.2020 | 01.05.2020 | 2020_044 |
+| Art. 90 | titre modifié | 28.04.2020 | 01.05.2020 | 2020_044 |
+| Art. 90 al. 1 | modifié | 28.04.2020 | 01.05.2020 | 2020_044 |
+| Art. 90 al. 2 | modifié | 28.04.2020 | 01.05.2020 | 2020_044 |
+| Art. 90 al. 4 | introduit | 28.04.2020 | 01.05.2020 | 2020_044 |
+| Art. 90a | introduit | 28.04.2020 | 01.05.2020 | 2020_044 |
 | Art. 92a | introduit | 11.11.2013 | 01.01.2014 | 2013_114 |
