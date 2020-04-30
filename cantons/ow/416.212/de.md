@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "416.212"
 title: "Ausführungsbestimmungen über die Berufsmaturitätsschule"
 lang: "de"
-version: "2015-08-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/416.212/versions/958/show_as_json"
+version: "2020-05-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/416.212/versions/1420/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13321"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über die Berufsmaturitätsschule
 
-vom 22.08.2006 (Stand 01.08.2015)
+vom 22.08.2006 (Stand 01.05.2020)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -44,7 +44,7 @@ beschliesst:
 - c. \* Wirtschaft und Dienstleistungen Typ: Dienstleistungen;
 - d. \* Gesundheit und Soziales.
 
-<sup>4</sup> Der Regierungsrat legt auf Antrag des Bildungs- und Kulturdepartements auf Grund der Nachfrage die Anzahl der Klassen und die Durchführung der Angebote nach Absatz 3 fest.
+<sup>4</sup> Das Bildungs- und Kulturdepartement legt aufgrund der Nachfrage die Anzahl der Klassen und die Durchführung der Angebote nach Absatz 3 fest. \*
 
 ###### Art. 3 Zuordnung
 
@@ -267,7 +267,8 @@ Ursprüngliche Fundstelle: OGS 2006, 62
 geändert durch
 
 - Nachtrag vom 12. August 2008, in Kraft seit 1. Januar 2009 (OGS 2008, 62),
-- Nachtrag vom 10. März 2015, in Kraft seit 1. August 2015 (OGS 2015, 13 und 15)
+- Nachtrag vom 10. März 2015, in Kraft seit 1. August 2015 (OGS 2015, 13 und 15),
+- Nachtrag vom 30. März 2020, in Kraft seit 1. Mai 2020 (OGS 2020, 9)
 
 OGS 2006, 62
 
@@ -344,6 +345,7 @@ OGS 2006, 62
 | 10.03.2015 | 01.08.2015 | Art. 28 | Titel geändert | OGS 2015, 13 |
 | 10.03.2015 | 01.08.2015 | Art. 28 Abs. 2 | aufgehoben | OGS 2015, 13 |
 | 10.03.2015 | 01.08.2015 | Art. 28 Abs. 3 | aufgehoben | OGS 2015, 13 |
+| 30.03.2020 | 01.05.2020 | Art. 2 Abs. 4 | geändert | OGS 2020, 9 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -360,6 +362,7 @@ OGS 2006, 62
 | Art. 2 Abs. 3, c. | 10.03.2015 | 01.08.2015 | geändert | OGS 2015, 13 |
 | Art. 2 Abs. 3, d. | 12.08.2008 | 01.01.2009 | eingefügt | OGS 2008, 62 |
 | Art. 2 Abs. 3, d. | 10.03.2015 | 01.08.2015 | geändert | OGS 2015, 13 |
+| Art. 2 Abs. 4 | 30.03.2020 | 01.05.2020 | geändert | OGS 2020, 9 |
 | Art. 5 Abs. 1, a. | 10.03.2015 | 01.08.2015 | aufgehoben | OGS 2015, 13 |
 | Art. 5 Abs. 1, b. | 10.03.2015 | 01.08.2015 | aufgehoben | OGS 2015, 13 |
 | Art. 5 Abs. 1, e. | 10.03.2015 | 01.08.2015 | aufgehoben | OGS 2015, 13 |
