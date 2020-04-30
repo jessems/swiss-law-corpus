@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.71"
 title: "Verordnung zur Einschränkung des Betriebs der familienergänzenden Tagesbetreuungseinrichtungen im Rahmen der Bekämpfung des Coronavirus (COVID-19)"
 lang: "de"
-version: "2020-04-01"
-source: "https://www.lexfind.ch/tolv/186877/de"
+version: "2020-05-01"
+source: "https://www.lexfind.ch/tolv/187982/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32321"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung zur Einschränkung des Betriebs
 der familienergänzenden Tagesbetreuungseinrichtungen
 im Rahmen der Bekämpfung des Coronavirus (COVID-19)
 (FBV-COVID-19)
-vom 17.03.2020 (Fassung in Kraft getreten am 01.04.2020)
+vom 17.03.2020 (Fassung in Kraft getreten am 01.05.2020)
 
 Der Staatsrat des Kantons Freiburg 1)
 gestützt auf das Epidemiengesetz des Bundes vom 28. September 2012
@@ -37,10 +37,11 @@ verhindern oder einzuschränken;
 b) die Häufigkeit von Übertragungen zu reduzieren, Übertragungsketten
 zu unterbrechen und lokale Herde zu vermeiden oder einzudämmen;
 c) besonders gefährdete Personen sowie Personen mit erhöhtem Komplikationsrisiko zu schützen;
-
 1)
 
-Diese Verordnung gilt bis 30. April 2020 (ASF 2020_029).
+Diese Verordnung gilt bis 30. April 2020 (ASF 2020_029). Ihre Gültigkeit wird jedoch bis
+31. Mai 2020 verlängert, mit Ausnahme von ihrem Artikel 2, dessen Gültigkeitsdauer bis 10.
+Mai 2020 begrenzt ist (ASF 2020_047).
 
 1
 
@@ -63,6 +64,8 @@ wie Gesundheit, Sicherheit, Unterricht, sozialpädagogische Institutionen und Ve
 Dienstleistungen tätig sind;
 c) das Betreuungsangebot steht auch Kindern offen, die andernfalls von
 Personen mit erhöhtem Komplikationsrisiko betreut würden;
+c1) die Einrichtungen öffnen das Betreuungsangebot für Kinder von Eltern,
+deren Arbeit Anwesenheit erfordert;
 d) in Härtefällen können Ausnahmen gewährt werden.
 2
 Die anderen familienergänzenden Tagesbetreuungseinrichtungen im Sinne
@@ -81,14 +84,14 @@ Art. 4
 Finanzielle Unterstützung für die Aufrechterhaltung der familienergänzenden Betreuungsplätze
 1
 Während der Geltungsdauer der vorliegenden Verordnung werden die finanziellen Beiträge im Sinne von Artikel 9 und 10 FBG nach dem Belegungsgrad der Monate Januar und Februar 2020 berechnet.
-2
-Der Restbetrag der Beiträge des Staates und der Arbeitgebenden für das
-Jahr 2020 wird im April entrichtet, bis zu einem Höchstbetrag von 80 % des
-jährlichen Beitrags.
 
 2
 
 821.40.71
+Der Restbetrag der Beiträge des Staates und der Arbeitgebenden für das
+Jahr 2020 wird im April entrichtet, bis zu einem Höchstbetrag von 80 % des
+jährlichen Beitrags.
+3
 Eine zusätzliche Unterstützung kann den Kindertagesstätten entrichtet werden, denen die Beiträge des Staates, der Arbeitgebenden und der Gemeinden
 nicht genügen, um die Betriebskosten zu decken. Kindertagesstätten, die eine
 Unterstützung beantragen wollen, reichen ein Gesuch ein, mit Angaben zur
@@ -99,7 +102,7 @@ c) Freiwillige Zahlungen derjenigen 20 % der Löhne des inaktiven Personals, die
 können nicht entschädigt werden.
 d) Die Einrichtungen passen ihre Dotation der beschränkten Kinderzahl an
 und einigen sich bei zu wenig Kindern (1 oder 2) auf Zusammenschlüsse.
-3
+2
 
 3
 
@@ -110,40 +113,47 @@ Beschluss
 31.03.2020
 31.03.2020
 31.03.2020
+28.04.2020
 
 Berührtes Element
 Erlass
 Art. 1 Abs. 2, d)
 Art. 2 Abs. 3
 Art. 4
+Art. 2 Abs. 1, c1)
 
 Änderungstyp
 Grunderlass
 eingefügt
 eingefügt
 eingefügt
+eingefügt
 
 Inkrafttreten
 16.03.2020
 01.04.2020
 01.04.2020
 01.04.2020
+01.05.2020
 
 Quelle (ASF seit 2002)
 2020_029
 2020_035
 2020_035
 2020_035
+2020_047
 
 Inkrafttreten
 16.03.2020
 01.04.2020
+01.05.2020
 01.04.2020
 01.04.2020
 
 Quelle (ASF seit 2002)
 2020_029
 2020_035
+2020_047
 2020_035
 2020_035
 
@@ -151,6 +161,7 @@ Quelle (ASF seit 2002)
 Berührtes Element
 Erlass
 Art. 1 Abs. 2, d)
+Art. 2 Abs. 1, c1)
 Art. 2 Abs. 3
 Art. 4
 
@@ -159,10 +170,12 @@ Grunderlass
 eingefügt
 eingefügt
 eingefügt
+eingefügt
 
 Beschluss
 17.03.2020
 31.03.2020
+28.04.2020
 31.03.2020
 31.03.2020
 

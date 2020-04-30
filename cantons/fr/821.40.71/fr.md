@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.71"
 title: "Verordnung zur Einschränkung des Betriebs der familienergänzenden Tagesbetreuungseinrichtungen im Rahmen der Bekämpfung des Coronavirus (COVID-19)"
 lang: "fr"
-version: "2020-04-01"
-source: "https://www.lexfind.ch/tolv/186877/fr"
+version: "2020-05-01"
+source: "https://www.lexfind.ch/tolv/187982/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32321"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance limitant l'exploitation des structures d'accueil
 extrafamilial de jour dans le cadre de la lutte contre le
 coronavirus (COVID-19) (OStE COVID-19)
-du 17.03.2020 (version entrée en vigueur le 01.04.2020)
+du 17.03.2020 (version entrée en vigueur le 01.05.2020)
 
 Le Conseil d'Etat du canton de Fribourg 1)
 Vu la loi fédérale du 28 septembre 2012 sur les épidémies (LEp);
@@ -40,10 +40,10 @@ c) protéger les personnes particulièrement vulnérables et les personnes à
 risque accru de complications;
 d) soutenir les domaines professionnels essentiels au bon fonctionnement
 de la société par le maintien d'un service d'accueil d'urgence.
-
 1)
 
-Cette ordonnance s'applique jusqu'au 30 avril 2020 (ROF 2020_029).
+Cette ordonnance s'applique jusqu'au 30 avril 2020 (ROF 2020_029). Sa validité est toutefois
+prorogée jusqu'au 31 mai 2020, à l'exception de son article 2 dont la durée de validité est li mitée au 10 mai 2020 (ROF 2020_047).
 
 1
 
@@ -62,6 +62,8 @@ vitaux;
 c) les prestations d'accueil sont également accessibles pour les enfants
 dont la prise en charge ne saurait être assurée autrement que par des
 personnes à risque;
+c1) les structures ouvrent l'accueil pour les enfants de parents dont le travail
+requiert une présence;
 d) des exceptions peuvent être consenties dans des cas de rigueur.
 2
 Les autres structures d'accueil extrafamilial au sens de la LStE interrompent
@@ -118,11 +120,13 @@ Elément touché
 31.03.2020
 31.03.2020
 31.03.2020
+28.04.2020
 
 Acte
 Art. 1 al. 2, d)
 Art. 2 al. 3
 Art. 4
+Art. 2 al. 1, c1)
 
 Type de
 modification
@@ -130,6 +134,7 @@ acte de base
 introduit
 introduit
 introduit
+introduit
 
 Entrée en
 vigueur
@@ -137,6 +142,7 @@ vigueur
 01.04.2020
 01.04.2020
 01.04.2020
+01.05.2020
 
 Source (ROF depuis 2002)
 
@@ -144,6 +150,7 @@ Entrée en
 vigueur
 16.03.2020
 01.04.2020
+01.05.2020
 01.04.2020
 01.04.2020
 
@@ -153,17 +160,20 @@ Source (ROF depuis 2002)
 2020_035
 2020_035
 2020_035
+2020_047
 
 Tableau des modifications – Par article
 Elément touché
 Acte
 Art. 1 al. 2, d)
+Art. 2 al. 1, c1)
 Art. 2 al. 3
 Art. 4
 
 Type de
 modification
 acte de base
+introduit
 introduit
 introduit
 introduit
@@ -171,6 +181,7 @@ introduit
 Adoption
 17.03.2020
 31.03.2020
+28.04.2020
 31.03.2020
 31.03.2020
 
@@ -178,5 +189,6 @@ Adoption
 
 2020_029
 2020_035
+2020_047
 2020_035
 2020_035
