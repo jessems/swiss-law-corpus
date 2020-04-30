@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "143.120"
 title: "Reglement zur Dienstordnung der Volkswirtschafts- und Gesundheitsdirektion"
 lang: "de"
-version: "2019-03-01"
-source: "https://www.lexfind.ch/tolv/188113/de"
+version: "2020-05-01"
+source: "https://www.lexfind.ch/tolv/188238/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4213"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Reglement zur Dienstordnung der Volkswirtschafts- und
 Gesundheitsdirektion (RDO VGD)
-Vom 1. März 2019 (Stand 1. März 2019)
+Vom 1. März 2019 (Stand 1. Mai 2020)
 
 Der Vorsteher der Volkswirtschafts- und Gesundheitsdirektion des Kantons Basel-Landschaft,
 gestützt auf § 3 Abs. 4, § 4 Abs. 3, § 6 Abs. 3, § 7 Abs. 3 und § 8 Abs. 4 der
@@ -57,11 +57,10 @@ Dienststelle dienststellenspezifische Führungsgefässe.
 
 GS 2019.021
 
-2
-
 143.120
 
-2 Anstellungsbefugnis
+2
+2 Zeichnungsbefugnisse *
 § 2
 
 Zeichnungsbefugnis für Arbeitsverträge, personalrechtliche
@@ -83,16 +82,46 @@ mit dem HR-Business-Partner.
 3
 Die Dienststellenleiterin oder der Dienststellenleiter unterzeichnet die Arbeitszeugnisse der Abteilungsleiterinnen und Abteilungsleiter kollektiv mit dem HRBusiness-Partner.
 4
-Die Dienststellenleiterin oder der Dienststellenleiter unterzeichnet die Arbeitsverträge aller sonstigen Mitarbeiterinnen und Mitarbeiter sowie die sie betreffenden personalrechtlichen Verfügungen, Vereinbarungen und Arbeitszeugnisse kollektiv mit dem HR-Business-Partner.
+Die Dienststellenleiterin oder der Dienststellenleiter unterzeichnet die Arbeitsverträge aller sonstigen Mitarbeiterinnen und Mitarbeiter sowie die sie betreffenden personalrechtlichen Verfügungen und Vereinbarungen kollektiv mit dem
+HR-Business-Partner. *
+5
+Die Abteilungsleiterinnen oder Abteilungsleiter unterzeichnen die Arbeitszeugnisse der übrigen Mitarbeitenden kollektiv mit dem HR-Business-Partner. *
 
-3 Ausgaben
-§ 3
-Zeichnungsbefugnis für Ausgaben
+3…*
+§ 3*
+
+…
+
+§ 3a *
+Zeichnungsbefugnis für Verträge
 1
-Ausgaben über CHF 20‘000.– sind gemäss dem Reglement vom 24. Januar
-20181) über die Zuständigkeit für Ausgabenbewilligungen in der Volkswirtschafts- und Gesundheitsdirektion kollektiv zu zweien zu unterzeichnen.
+Verträge sind kollektiv zu zweien zu unterzeichnen.
+2
+Die Direktionsvorsteherin oder der Direktionsvorsteher unterzeichnet kantonsübergreifende partnerschaftliche Verträge kollektiv mit der Dienststellenleiterin
+oder dem Dienststellenleiter. Wenn es angemessen erscheint, sind Verträge
+von der Direktionsvorsteherin oder dem Direktionsvorsteher mit Einzelunterschrift zu unterzeichnen.
+3
+Die Direktionsvorsteherin oder der Direktionsvorsteher unterzeichnet sonstige
+Verträge kollektiv mit der Dienststellenleiterin oder dem Dienststellenleiter.
+4
+Die Dienststellenleiterin oder der Dienststellenleiter unterzeichnet alle sonstigen Verträge im Aufgabengebiet ihrer bzw. seiner Dienststelle kollektiv mit einer zu bezeichnenden Funktion.
+5
+Die Dienststellenleiterin oder der Dienststellenleiter kann die ihr bzw. ihm gemäss Abs. 3 und 4 zustehende Zeichnungsbefugnis weiterdelegieren.
+* Änderungstabellen am Schluss des Erlasses
 
-4 Sonstige Rechtsakte und Schriftstücke
+GS 2019.021
+
+143.120
+
+3
+6
+
+Die Delegation gemäss Abs. 5 erfordert die Genehmigung durch die Direktionsvorsteherin oder den Direktionsvorsteher und wird in Anhang I dieses Reglements festgehalten.
+7
+Ausserdem gilt das Reglement vom 24. Januar 20181) über die Zuständigkeit
+für Ausgabenbewilligungen in der Volkswirtschafts- und Gesundheitsdirektion.
+
+4…*
 § 4
 Zeichnungsbefugnis für Verfügungen
 1
@@ -100,60 +129,38 @@ Die Direktionsvorsteherin oder der Direktionsvorsteher unterzeichnet folgende
 Verfügungen der Direktion:
 a.
 Genehmigungen von Gemeindereglementen;
-b.
-Verfügungen über den Zugang zu Informationen gemäss § 31 Abs. 4 des
-Gesetzes vom 10. Februar 20112) über die Information und den Datenschutz (Informations- und Datenschutzgesetz, IDG);
-
-1) SGS 143.121
-2) SGS 162
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2019.021
-
-3
-
-143.120
-
+b. * …
 c.
-
 Anerkennungen bzw. Zulassungen von Familienausgleichskassen und
 entsprechende Entzüge sowie Untersagen der Tätigkeit von Familienausgleichskassen im Kanton Basel-Landschaft gemäss §§ 14–16 des Einführungsgesetzes vom 7. Mai 20092) zum Bundesgesetz über die Familienzulagen sowie Beschwerden gegen Verfügungen des Kantonalen Amtes
 für Industrie, Gewerbe und Arbeit über Wohnbaubeiträge gemäss
 § 14 Abs. 1 Bst. a der Verordnung vom 30. November 20043) zum Verwaltungsverfahrensgesetz Basel-Landschaft (Vo VwVG BL);
+d.
 Genehmigungen der Ersterhebung oder der Erneuerung der amtlichen
 Vermessung gemäss § 18 Abs. 1 der kantonalen Verordnung vom
 12. Juni 20124) über die amtliche Vermessung (KVAV) sowie Ausführungsbeschlüsse über Baulandumlegungen gemäss § 28 Abs. 2 der Verordnung vom 27. Oktober 19985) zum Raumplanungs- und Baugesetz
 (RBV);
-Ausnahmebewilligungen für Rodungen gemäss § 5 der kantonalen Waldverordnung vom 22. Dezember 19986) (kWaV), Genehmigungen von Revierverbandsverträgen gemäss § 58 Abs. 3 kWaV, Ernennungen der Vertreterinnen und Vertreter des Kantons in der Revierkommission gemäss
-§ 60 Abs. 2 kWaV, Genehmigungen der Bestimmung der Revierförsterin
-oder des Revierförsters gemäss § 63 kWaV sowie Wahlen der Jagdaufseherin oder des Jagdaufsehers gemäss § 24 des Gesetzes vom
-7. Juni 20077) über die Jagd und den Schutz wildlebender Säugetiere und
-Vögel (Jagdgesetz);
-Festlegungen des Antritts neuer Besitzstände gemäss § 32 Abs. 4 des
-Landwirtschaftsgesetzes Basel-Landschaft vom 8. Januar 19988) (LG BL).
-
-d.
-
-e.
-
-f.
-
+e. * Ausnahmebewilligungen für Rodungen gemäss § 5 der kantonalen Waldverordnung vom 22. Dezember 19986) (kWaV), Erlass der Waldgrenzkarten gemäss § 10 Abs. 2 kWaV, Genehmigungen von Revierverbandsverträgen gemäss § 58 Abs. 3 kWaV, Ernennungen der Vertreterinnen und
+Vertreter des Kantons in der Revierkommission gemäss § 60 Abs. 2
+kWaV, Genehmigungen der Bestimmung der Revierförsterin oder des
+Revierförsters gemäss § 63 kWaV sowie Wahlen der Jagdaufseherin
+oder des Jagdaufsehers gemäss § 24 des Gesetzes vom 7. Juni 20077)
+über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagd gesetz);
+1)
 2)
 3)
 4)
 5)
 6)
 7)
-8)
 
+SGS 143.121
 SGS 838
 SGS 175.11
 SGS 211.53
 SGS 400.11
 SGS 570.11
 SGS 520
-SGS 510
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -163,70 +170,71 @@ GS 2019.021
 
 143.120
 
-2
+f. *
 
+Festlegungen des Antritts neuer Besitzstände gemäss § 32 Abs. 4 des
+Landwirtschaftsgesetzes Basel-Landschaft vom 8. Januar 19981) (LG BL);
+*
+g.
+Vergabeentscheide bei Aufträgen über dem Schwellenwert des Einladungsverfahrens gemäss § 27 Abs. 1 Bst. b der kantonalen Verordnung
+zum Beschaffungsgesetz vom 25. Januar 20002);
+h. * Rückerstattungspflicht für Investitionsbeiträge an Alters- und Pflegheime
+gemäss § 48 des Altersbetreuungs- und Pflegegesetzes vom 16. November 20173) (APG) bzw. § 22 des Gesetzes vom 20. Oktober 20054) über
+die Betreuung und Pflege im Alter (GeBPA).
+2
 Die Direktionsvorsteherin oder der Direktionsvorsteher delegiert die Befugnis zur Unterzeichnung der übrigen Verfügungen der Direktion, soweit diese
 nicht von Gesetzes wegen an eine andere Funktion geknüpft ist, an:
 a.
 die fachlich zuständige Juristin oder den fachlich zuständigen Juristen für
 verfahrensleitende Verfügungen im Rahmen der Beschwerdeinstruktion
 gemäss § 35 Abs. 1 Bst. a–c und e des Verwaltungsverfahrensgesetzes
-Basel-Landschaft vom 13. Juni 19986) (VwVG BL) und für die Befreiung
-von der Krankenversicherungspflicht sowie die Zuweisung zu einem Versicherer gemäss Art. 6 des Bundesgesetzes vom 18. März 19947) über
+Basel-Landschaft vom 13. Juni 19985) (VwVG BL) und für die Befreiung
+von der Krankenversicherungspflicht sowie die Zuweisung zu einem Versicherer gemäss Art. 6 des Bundesgesetzes vom 18. März 19946) über
 die Krankenversicherung (KVG) und Art. 2ff. der Verordnung vom
-27. Juni 19958) über die Krankenversicherung (KVV) sowie für Verfügungen betreffend Entbindungen vom Berufsgeheimnis gemäss Art. 321 des
-Schweizerischen Strafgesetzbuches vom 21. Dezember 19379) (StGB)
-und § 22 Abs. 2 Bst. b des Gesundheitsgesetzes vom 21. Februar 200810)
+27. Juni 19957) über die Krankenversicherung (KVV) sowie für Verfügungen betreffend Entbindungen vom Berufsgeheimnis gemäss Art. 321 des
+Schweizerischen Strafgesetzbuches vom 21. Dezember 19378) (StGB)
+und § 22 Abs. 2 Bst. b des Gesundheitsgesetzes vom 21. Februar 20089)
 (GesG);
-b.
-die Generalsekretärin oder den Generalsekretär für alle sonstigen Verfügungen im Aufgabengebiet des Generalsekretariates und Verfügungen
-betreffend Entbindung vom Amtsgeheimnis gemäss Art. 320 StGB;
+b. * die Generalsekretärin oder den Generalsekretär für alle sonstigen Verfügungen im Aufgabengebiet des Generalsekretariats und Verfügungen
+betreffend Entbindung vom Amtsgeheimnis gemäss Art. 320 StGB; Verfügungen über den Zugang zu Informationen gemäss § 31 Abs. 4 des Gesetzes vom 10. Februar 201110) über die Information und den Datenschutz (Informations- und Datenschutzgesetz, IDG);
 c.
 die jeweilige Dienststellenleiterin und den jeweiligen Dienststellenleiter für
 alle sonstigen Verfügungen im Aufgabengebiet ihrer bzw. seiner Dienststelle.
 3
 Die Dienststellenleiterin oder der Dienststellenleiter kann die ihr bzw. ihm gemäss Abs. 2 Bst. c zustehende Zeichnungsbefugnis weiterdelegieren.
-4
-Die Delegation gemäss Abs. 3 erfordert die Genehmigung durch die Direktionsvorsteherin oder den Direktionsvorsteher und wird im Anhang I dieses Reglements festgehalten.
-§ 5
-Zeichnungsbefugnis für sonstige Verträge
-1
-Die Direktionsvorsteherin oder der Direktionsvorsteher unterzeichnet kantonsübergreifende partnerschaftliche Verträge und sonstige Verträge, bei denen es
-angemessen erscheint, mit Einzelunterschrift.
-2
-Die Direktionsvorsteherin oder der Direktionsvorsteher unterzeichnet sonstige
-Verträge kollektiv mit der Dienststellenleiterin oder dem Dienststellenleiter.
-3
-Die Dienststellenleiterin oder der Dienststellenleiter unterzeichnet alle sonstigen Verträge im Aufgabengebiet ihrer bzw. seiner Dienststelle gemeinsam mit
-einer zu bezeichnenden Funktion.
-4
-Die Dienststellenleiterin oder der Dienststellenleiter kann die ihr bzw. ihm gemäss Abs. 2 und 3 zustehende Zeichnungsbefugnis weiterdelegieren.
-6) SGS 175
-7) SR 832.10
-8) SR 832.102
-9) SR 311.0
-10) SGS 901
+
+1) SGS 510
+2) SGS 420.11
+3) SGS 941
+4) Vorgängerversion zu SGS 941
+5) SGS 175
+6) SR 832.10
+7) SR 832.102
+8) SR 311.0
+9) SGS 901
+10) SGS 162
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2019.021
 
-5
-
 143.120
 
 5
+4
 
-Die Delegation gemäss Abs. 4 sowie die Bezeichnung der zur Zweitunterschrift befugten Funktion gemäss Abs. 3 erfordern die Genehmigung durch die
-Direktionsvorsteherin oder den Direktionsvorsteher und werden in Anhang I
-dieses Reglements festgehalten.
+Die Delegation gemäss Abs. 3 erfordert die Genehmigung durch die Direktionsvorsteherin oder den Direktionsvorsteher und wird im Anhang I dieses Reglements festgehalten.
+§ 5*
+
+…
+
 § 6
 Zeichungsbefugnis für Korrespondenz
 1
 Die Direktionsvorsteherin oder der Direktionsvorsteher unterzeichnet Korrespondenz mit grundsätzlichem, politischem oder öffentlichkeitswirksamem Inhalt, insbesondere Schreiben, die sich an die Gemeinderäte aller Gemeinden
 des Kantons richten, Diplome und Anerkennungsurkunden mit Einzelunterschrift.
 2
-Die Mitarbeiterinnen und Mitarbeiter unterzeichnen die sonstige in ihre fachliche Zuständigkeit gehörende Korrespondenz mit Einzel- oder Kollektivunterschrift gemäss Stellenbeschreibung.
+Die Mitarbeiterinnen und Mitarbeiter unterzeichnen die sonstige in ihre fachliche Zuständigkeit gehörende Korrespondenz mit Einzel- oder Kollektivunterschrift gemäss Stellenbeschrieb. *
 
 5 Vertretungen
 § 7
@@ -240,12 +248,11 @@ für Arbeitsverträge, personalrechtliche Verfügungen, Vereinbarungen und
 Arbeitszeugnisse obliegt der stellvertretenden Generalsekretärin oder dem
 stellvertretenden Generalsekretär.
 3
-Die Stellvertretung der Dienststellenleiterin oder des Dienststellenleiters obliegt der fachlich zuständigen Abteilungsleiterin oder dem fachlich zuständigen
-Abteilungsleiter, falls keine stellvertretretende Dienststellenleiterin oder kein
-stellvertretender Dienststellenleiter bezeichnet ist.
+Die Stellvertretung der Dienststellenleiterin oder des Dienststellenleiters obliegt der stellvertretenden Dienststellenleiterin oder dem stellvertretenden
+Dienststellenleiter, falls keine oder keiner bezeichnet ist, der fachlich zuständigen Abteilungsleiterin oder dem fachlich zuständigen Abteilungsleiter. *
 4
-Die Stellvertretung der Abteilungsleiterin oder des Abteilungsleiters obliegt der fachlich zuständigen Mitabeiterin oder dem fachlich zuständigen Mitarbeiter, falls keine stellvertretende Abteilungsleiterin oder kein stellvertretender
-Abteilungsleiter bezeichnet ist.
+Die Stellvertretung der Abteilungsleiterin oder des Abteilungsleiters obliegt
+der stellvertretenden Abteilungsleiterin oder dem stellvertretenden Abteilungsleiter, falls keine oder keiner bezeichnet ist, der fachlich zuständigen Mitarbeiterin oder dem fachlich zuständigen Mitarbeiter. *
 
 6 Dokumentation
 § 8
@@ -253,15 +260,26 @@ Dokumentation von Rechtsakten
 1
 Sämtliche Rechtsakte der Direktion werden von der fachlich zuständigen
 Dienststelle erfasst und abgelegt.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2019.021
+
+6
+
+143.120
+
 2
-Das Generalsekretariat führt eine Liste über sämtliche Verträge der Direktion.
+
+Die fachlich zuständige Dienststelle führt eine Liste über sämtliche Verträge
+der Dienststelle. *
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2019.021
 
 143.120
 
-6
+7
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -284,13 +302,203 @@ Erstfassung
 
 GS 2019.021
 
+29.04.2020
+
+01.05.2020
+
+Titel 2
+
+geändert
+
+GS 2020.040
+
+29.04.2020
+
+01.05.2020
+
+§ 2 Abs. 4
+
+geändert
+
+GS 2020.040
+
+29.04.2020
+
+01.05.2020
+
+§ 2 Abs. 5
+
+eingefügt
+
+GS 2020.040
+
+29.04.2020
+
+01.05.2020
+
+Titel 3
+
+aufgehoben
+
+GS 2020.040
+
+29.04.2020
+
+01.05.2020
+
+§3
+
+aufgehoben
+
+GS 2020.040
+
+29.04.2020
+
+01.05.2020
+
+§ 3a
+
+eingefügt
+
+GS 2020.040
+
+29.04.2020
+
+01.05.2020
+
+Titel 4
+
+aufgehoben
+
+GS 2020.040
+
+29.04.2020
+
+01.05.2020
+
+§ 4 Abs. 1, lit. b.
+
+aufgehoben
+
+GS 2020.040
+
+29.04.2020
+
+01.05.2020
+
+§ 4 Abs. 1, lit. e.
+
+geändert
+
+GS 2020.040
+
+29.04.2020
+
+01.05.2020
+
+§ 4 Abs. 1, lit. f.
+
+geändert
+
+GS 2020.040
+
+29.04.2020
+
+01.05.2020
+
+§ 4 Abs. 1, lit. g.
+
+eingefügt
+
+GS 2020.040
+
+29.04.2020
+
+01.05.2020
+
+§ 4 Abs. 1, lit. h.
+
+eingefügt
+
+GS 2020.040
+
+29.04.2020
+
+01.05.2020
+
+§ 4 Abs. 2, lit. b.
+
+geändert
+
+GS 2020.040
+
+29.04.2020
+
+01.05.2020
+
+§5
+
+aufgehoben
+
+GS 2020.040
+
+29.04.2020
+
+01.05.2020
+
+§ 6 Abs. 2
+
+geändert
+
+GS 2020.040
+
+29.04.2020
+
+01.05.2020
+
+§ 7 Abs. 3
+
+geändert
+
+GS 2020.040
+
+29.04.2020
+
+01.05.2020
+
+§ 7 Abs. 4
+
+geändert
+
+GS 2020.040
+
+29.04.2020
+
+01.05.2020
+
+§ 8 Abs. 2
+
+geändert
+
+GS 2020.040
+
+29.04.2020
+
+01.05.2020
+
+Anhang I
+
+Inhalt geändert
+
+GS 2020.040
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2019.021
 
 143.120
 
-7
+8
 
 Änderungstabelle - Nach Artikel
 Element
@@ -312,6 +520,196 @@ Erlass
 Erstfassung
 
 GS 2019.021
+
+Titel 2
+
+29.04.2020
+
+01.05.2020
+
+geändert
+
+GS 2020.040
+
+§ 2 Abs. 4
+
+29.04.2020
+
+01.05.2020
+
+geändert
+
+GS 2020.040
+
+§ 2 Abs. 5
+
+29.04.2020
+
+01.05.2020
+
+eingefügt
+
+GS 2020.040
+
+Titel 3
+
+29.04.2020
+
+01.05.2020
+
+aufgehoben
+
+GS 2020.040
+
+§3
+
+29.04.2020
+
+01.05.2020
+
+aufgehoben
+
+GS 2020.040
+
+§ 3a
+
+29.04.2020
+
+01.05.2020
+
+eingefügt
+
+GS 2020.040
+
+Titel 4
+
+29.04.2020
+
+01.05.2020
+
+aufgehoben
+
+GS 2020.040
+
+§ 4 Abs. 1, lit. b.
+
+29.04.2020
+
+01.05.2020
+
+aufgehoben
+
+GS 2020.040
+
+§ 4 Abs. 1, lit. e.
+
+29.04.2020
+
+01.05.2020
+
+geändert
+
+GS 2020.040
+
+§ 4 Abs. 1, lit. f.
+
+29.04.2020
+
+01.05.2020
+
+geändert
+
+GS 2020.040
+
+§ 4 Abs. 1, lit. g.
+
+29.04.2020
+
+01.05.2020
+
+eingefügt
+
+GS 2020.040
+
+§ 4 Abs. 1, lit. h.
+
+29.04.2020
+
+01.05.2020
+
+eingefügt
+
+GS 2020.040
+
+§ 4 Abs. 2, lit. b.
+
+29.04.2020
+
+01.05.2020
+
+geändert
+
+GS 2020.040
+
+§5
+
+29.04.2020
+
+01.05.2020
+
+aufgehoben
+
+GS 2020.040
+
+§ 6 Abs. 2
+
+29.04.2020
+
+01.05.2020
+
+geändert
+
+GS 2020.040
+
+§ 7 Abs. 3
+
+29.04.2020
+
+01.05.2020
+
+geändert
+
+GS 2020.040
+
+§ 7 Abs. 4
+
+29.04.2020
+
+01.05.2020
+
+geändert
+
+GS 2020.040
+
+§ 8 Abs. 2
+
+29.04.2020
+
+01.05.2020
+
+geändert
+
+GS 2020.040
+
+Anhang I
+
+29.04.2020
+
+01.05.2020
+
+Inhalt geändert
+
+GS 2020.040
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1134,12 +1532,11 @@ Unterschriftsberechtigungen Amt für Lebensmittelsicherheit und Veterinärwesen
 Freigabe:
 06.09.2018 Bd
 
-Dokumentenart
 Lebensmittelsicherheit & Umweltanalytik
 
 QS-Manager:
 
-17.05.19
+14.05.20
 
 Seite:
 1 von 4
@@ -1187,7 +1584,8 @@ Leiter/in UAN
 
 Grundsätzlich gilt, dass „schwerwiegende“ Fälle (siehe Vorlage Übersicht schwer.dot) und Strafanzeigen vor dem Versand der Amtsleitung vorzulegen (Ausnahmen: Berichte vor Ort, dringende Fälle in Abwesenheit der Amtsleitung) sind.
 Die Funktionen, die in Klammern genannt werden, unterzeichnen nur in Abwesenheit der erstgenannten Funktion.
-Die Kantonschemikerin/ der Kantonschemiker und die stellvertretende Kantonschemikerin / der stellvertretende Kantonschemiker können alle Berichte unterschreiben.
+Die Kantonschemikerin/ der Kantonschemiker und die stellvertretende Kantonschemikerin / der stellvertretende Kantonschemiker können alle
+Berichte unterschreiben.
 Bei Abwesenheit einer Funktion gilt die Stellvertreterregelung. Die Unterschriftsberechtigungen können fallweise delegiert werden.
 Trink- , Badewasser:
 Untersuchungsberichte, Inspektionsberichte vor Ort
@@ -1233,7 +1631,7 @@ Stv. = Stellvertreter
 QS-Manager:
 
 T-10-V01
-17.05.19
+14.05.20
 
 Seite:
 2 von 4
@@ -1255,14 +1653,29 @@ Erstellt:
 Freigabe:
 06.09.2018 Bd
 
-Dokumentenart
 Veterinärwesen
-
-1. Unterschrift
 
 QS-Manager:
 
-17.05.19
+1. Unterschrift
+
+Kontrollberichte Korrespondenz postalisch (inkl. Ermahnungen in Kombination mit Kontrollberichten)
+Rechtliches Gehör
+Rechnungen (aufgrund von Mängelkontrollen)
+Fleischkontrollentscheide (STU/FU)
+Fleischkontrollentscheide nach Einsprache
+Entscheid Notschlachtungsbeiträge
+Exportzeugnis (Traces)
+Bienenwesen
+Kontrollberichte vor Ort (Ausstellung auf Betrieben)
+Zeugnisse
+Tierschutz/Primärproduktion
+Kontrollberichte vor Ort (Ausstellung auf Betrieben)
+Kontrollberichte Korrespondenz (inkl. Ermahnungen)
+Rechtliches Gehör
+Rechnungen (aufgrund von Mängelkontrollen)
+
+14.05.20
 
 Seite:
 3 von 4
@@ -1271,35 +1684,16 @@ Seite:
 
 Die Unterschriftsberechtigungen können fallweise delegiert werden.
 Bei Abwesenheit einer Funktion gilt die Stellvertreterregelung. Die Unterschriftsberechtigungen können fallweise delegiert werden.
-Dokumentenart
-Allgemein:
+Allgemein
 Interne Weisungen Vet Wesen
 Beantwortung von Anfragen
-Verfügungen (inkl. Bewilligungen)
+Verfügungen von Massnahmen
 Korrespondenz mit Stawa, Gerichten, anderen Behörden (inkl. Strafanzeigen, Stellungnahmen)
-Tiergesundheit:
-Kontrollberichte vor Ort (Ausstellung auf Betrieben
-Kontrollberichte Korrespondenz postalisch (inkl. Ermahnungen in Kombination mit Kontrollberichten)
-Rechtliches Gehör
-Rechnungen (aufgrund von Mängelkontrollen)
-Fleischkontrollentscheide (STU/FU)
-Fleischkontrollentscheide nach Einsprache
-Entscheid Notschlachtungsbeiträge
-Traces
-Bienenwesen:
+Bewilligungen
+Tiergesundheit
 Kontrollberichte vor Ort (Ausstellung auf Betrieben)
-Zeugnisse
-Tierschutz:
-Kontrollberichte vor Ort (Ausstellung auf Betrieben)
-Kontrollberichte Korrespondenz (inkl. Ermahnungen)
-Rechtliches Gehör
-Rechnungen (aufgrund von Mängelkontrollen)
 
 T-10-V01
-
-1. Unterschrift
-
-2. Unterschrift
 
 KT
 Sachbearbeiter/in
@@ -1311,9 +1705,13 @@ KT
 KT
 
 Sachbearbeiter/in
+
+Vorgesetzte/r
+
+Sachbearbeiter/in (Gegenzeichnung Kontrollierte/r)
 Sachbearbeiter/in
 
-Leiter/in Nutztiere
+-
 
 Sachbearbeiter/in
 Sachbearbeiter/in
@@ -1322,10 +1720,11 @@ Amtlicher Tierarzt
 Amtlicher Tierarzt
 Amtlicher Tierarzt
 
-Leiter/in Nutztiere
-Leiter/in Nutztiere
-Leiter/in Nutztiere
-Leiter/in Nutztiere
+Vorgesetzte/r
+Vorgesetzte/r
+Vorgesetzte/r
+Vorgesetzte/r
+-
 
 Bieneninspektor
 Bieneninspektor
@@ -1337,9 +1736,11 @@ Sachbearbeiter/in
 Sachbearbeiter/in
 Sachbearbeiter/in
 
-Leiter/in Heimtiere
-Leiter/in Heimtiere
-Leiter/in Heimtiere
+Vorgesetzte/r
+Vorgesetzte/r
+Vorgesetzte/r
+
+Vorgesetzte/r
 
 
 
@@ -1351,214 +1752,128 @@ Erstellt:
 Freigabe:
 06.09.2018 Bd
 
-Dokumentenart
-Medizinalwesen:
+Medizinalwesen
 Apothekenbewilligungen
 Praxisinhaberbewilligungen
 Assistentenbewilligungen
 Weitere Dokumente
 Veterinary Certificates (Pharma Exportzertifikate)
-Verträge
-Vereinbarungen
+Vereinbarungen/Verträge
 Ausgabenbefugnis
 Weitere Korrespondenz
-KT = Kantonstierärztin / Kantonstierarzt
+KT = Kantonstierärztin/Kantonstierarzt
+
+Sachbearbeiter/in
+Sachbearbeiter/in
+Sachbearbeiter/in
 
 QS-Manager:
 
 T-10-V01
-17.05.19
+14.05.20
 
 Seite:
 4 von 4
 
-1. Unterschrift
-
-2. Unterschrift
-
-Amtlicher Tierarzt
-Amtlicher Tierarzt
-Sachbearbeiter/in
-
 KT
 KT
 KT
 
 KT
-KT (KT-Stv.)
-KT-Stv.
 KT
-Amtsleiter
+Amtsleiter/in
 Geregelt gemäss Finanzkompetenz für Ausgaben
 Fachliche Zuständigkeit mit Einzel- oder Kollektivunterschrift gemäss Stellenbeschreibung
 
 Stv. = Stellvertreter
 
-
+ANHANG I des Amtes für Lebensmittelsicherheit und Veterinärwesen
+zum Reglement über die Zuständigkeiten für Ausgabenbewilligungen in der VGD (SGS 143.121) vom 01.03.2019
+Ausgabenkompetenz über das ganze Amt
 
-Finanzkompetenzen für Ausgaben
-(Regelung über die Zuständigkeit für Ausgabenbewilligungen am Amt für Lebensmittelsicherheit und Veterinärwesen)
+Erstunterschrift
 
-Erstellt:
-22.08.18 Bd
+Zweitunterschrift
 
-Freigabe:
-06.09.2018
+CHF 50‘000 ≤ einmalige Ausgaben
+≤ CHF 300‘000 bzw.
+CHF 20‘000 ≤ wiederkehrenden Ausgaben ≤ CHF 100‘000
+Ausgaben für Beratungsdienstleistungen
+≤ CHF 50‘000
 
-QS-Manager:
+Dienststellenleiter/in
 
-T-06-V01
-10.05.19
-Seite:
-1 von 1
+Zuständige/r Abteilungsleiter/in
 
-.
+Ausgabenkompetenz im Bereich Veterinärwesen
 
-KONTO
+Erstunterschrift
 
-BEZEICHNUNG
+Zweitunterschrift
 
-BIS CHF 1‘000 (EU)
+CHF 5‘000
+CHF 5‘000
 
-BIS CHF 3‘000 (EU)
+KT
 
-3112 0 000
+Zuständige/r Ressortleiter/in
 
-Berufs- und Schutzkleider
+≤ einmalige Ausgaben
+≤ CHF 50‘000 bzw.
+≤ wiederkehrenden Ausgaben ≤ CHF 20‘000
 
--
+Ausgabenkompetenz in der Lebensmittelsicherheit
 
-Verantwortliche gemäss Stellenbeschreibung
+Betrag
 
-3100 0 000
+Erstunterschrift
 
-Bürobedarf
+Konto 3111 0 000 Anschaffungen von Apparaten und Geräten
 
-Sekretariat
+≤ CHF 5‘000
 
--
+Konto 3109 0 000 Verbrauchsmaterialien
 
-3103 0 000
+≤ CHF 5‘000
 
-Zeitschriften / Bücher
+Konto 3151 0 000 Unterhalt von Apparaten und Geräten
 
-Ressort-/Abteilungsleitung, Inspektoren
+≤ CHF 5‘000
 
--
+Konto 3420 0 000 Untersuchung durch Dritte
 
-3111 0 000
+≤ CHF 2‘000
 
-Anschaffungen von Apparaten und
-Geräten
+Konto 3199 0 000 Vergütung Proben
 
-Ressort-/Abteilungsleitung
+≤ CHF 2‘000
 
--
+Ausgabenkompetenz im Sekretariat & Querschnittsfunktion
 
-3109 0 000
+Betrag
 
-Verbrauchsmaterialien
+Erstunterschrift
 
--
+Konto 3100 0 000 Bürobedarf
 
-Ressort-/Abteilungsleitung, Inspektoren, Materialeinkauf
-
-3151 0 000
-
-Unterhalt von Apparaten und Geräten
-
--
-
-Ressort-/Abteilungsleitung, Inspektoren
-
-3132 0 000
-
-QS (Qualitätssicherung)
-
--
-
-Ressort-/Abteilungsleitung
-
-3120 0 040
-
-Abfallentsorgung
-
--
-
-Abfallbeauftragte
-
-3130 0 070
-
-Porti
+≤ CHF 2‘000
 
 Sekretariat
 
--
+Konto 3132 0 000 QS (Qualitätssicherung)
 
-3420 0 000
+≤ CHF 5‘000
 
-Postcheckspesen
+QM-Verantwortliche/r
 
-Sekretariat
+Zweitunterschrift
 
--
-
-3131 0 000
-
-Untersuchung d. Dritte
-
-TWI, Ressort-/Abteilungsleitung
-
--
-
-3199 0 000
-
-Vergütung Proben
-
-Sekretariat
-
--
-
--
-
--
-
-Übrige Konten
-1
-
->CHF 3‘000 – CHF 50‘000
-(KU)
-SIEHE REGLEMENT VGD
-Dienstellenleiter/in
-KT im Fachbereich
-Dienstellenleiter/in
-KT im Fachbereich
-Dienstellenleiter/in
-KT im Fachbereich
-Dienstellenleiter/in
-KT im Fachbereich
-Dienstellenleiter/in
-KT im Fachbereich
-Dienstellenleiter/in
-KT im Fachbereich
-Dienstellenleiter/in
-KT im Fachbereich
-Dienstellenleiter/in
-KT im Fachbereich
-Dienstellenleiter/in
-KT im Fachbereich
-Dienstellenleiter/in
-KT im Fachbereich
-Dienstellenleiter/in
-KT im Fachbereich
-Dienstellenleiter/in
-KT im Fachbereich
-Dienstellenleiter/in
-KT im Fachbereich
-
-KT= Kantonstierärztin/ Kantonstierarzt, bei Abwesenheit der Dienststellenleiterin/des Dienststellenleiters: Kantons Tierärztin oder Kantonstierarzt oder Stv. Kantonschemikerin/ Kantonschemiker,
-
-bei Abwesenheit der Kantonstierärztin oder des Kantonstierarztes: Dienststellenleiter/in oder Stv. Kantonstierärztin/ Kantonstierarzt
+Abteilungs- & Ressortleiter/In
+Abteilungs- & Ressortleiter/In
+Abteilungs- & Ressortleiter/In
+Abteilungs- & Ressortleiter/In
+Abteilungs- & Ressortleiter/In
+Zweitunterschrift
 
 Amt für Gesundheit
 ANHANG I zum Reglement über die Zuständigkeiten für Ausgabenbewilligungen in der VGD (Ausgabenreglement VGD, SGS 143.121) vom 01.03.2019
