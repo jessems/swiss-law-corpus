@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "170.5"
 title: "Publikationsgesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://zh.odat.ch/cc/170.5-099.html"
+version: "2020-05-01"
+source: "https://zh.odat.ch/cc/170.5-108.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22636"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -144,7 +144,7 @@ Amtliche Texte können vorerst auf andere Weise veröffentlicht werden, wenn die
 
 <sup>2</sup> Berichtigungen werden im Publikationsorgan, das den Fehler aufweist, veröffentlicht.
 
-<sup>3</sup> § 45 des Kantonsratsgesetzes vom 5. April 1981[^5] bleibt vorbehalten.
+<sup>3</sup> § 21 Abs. 1 lit. h des Kantonsratsgesetzes vom 25. März 2019[^5] bleibt vorbehalten.[^6]
 
 ###### § 17 In Rechtsmittelverfahren geänderte Erlasse
 
@@ -170,7 +170,7 @@ Das Behördenverzeichnis informiert über die geltende Organisation der Behörde
 
 ###### § 20 Datenschutz
 
-<sup>1</sup> Veröffentlichungen nach diesem Gesetz dürfen Personendaten und besondere Personendaten gemäss § 3 des Gesetzes über die Information und den Datenschutz vom 12. Februar 2007[^6] enthalten, soweit dies für eine in einem Gesetz vorgesehene Veröffentlichung notwendig ist.
+<sup>1</sup> Veröffentlichungen nach diesem Gesetz dürfen Personendaten und besondere Personendaten gemäss § 3 des Gesetzes über die Information und den Datenschutz vom 12. Februar 2007[^7] enthalten, soweit dies für eine in einem Gesetz vorgesehene Veröffentlichung notwendig ist.
 
 <sup>2</sup> Die Verordnung legt die Zeiträume fest, während derer die Veröffentlichungen über eine Suchfunktion erschlossen werden. Sie berücksichtigt dabei insbesondere die Interessen der Öffentlichkeit und die privaten Interessen.
 
@@ -182,7 +182,7 @@ Das Behördenverzeichnis informiert über die geltende Organisation der Behörde
 
 ###### § 22 b. in Erlasse des Bundes und das Bundesblatt
 
-Der Regierungsrat bezeichnet in einer Verordnung die Stelle, bei der die von Art. 18 des Publikationsgesetzes vom 18. Juni 2004[^7] vorgeschriebenen Inhalte eingesehen werden können.
+Der Regierungsrat bezeichnet in einer Verordnung die Stelle, bei der die von Art. 18 des Publikationsgesetzes vom 18. Juni 2004[^8] vorgeschriebenen Inhalte eingesehen werden können.
 
 # 5. Abschnitt: Gebühren
 
@@ -230,16 +230,17 @@ Das bisherige Recht wird gemäss Anhang geändert.
 
 Die nachstehenden Gesetze werden wie folgt geändert:
 
-- a. Das Gemeindegesetz (GG) vom 6. Juni 1926 (LS 131.1): . . .[^8]
-- b. Das Kantonsratsgesetz (KRG) vom 5. April 1981 ( LS 171.1 ): . . .[^8]
-- c. Das Verwaltungsrechtspflegegesetz (VRG) vom 24. Mai 1959 ( LS 175.2 ): . . .[^8]
-- d. Das Gastgewerbegesetz vom 1. Dezember 1996 ( LS 935.11 ): . . .[^8]
+- a. Das Gemeindegesetz (GG) vom 6. Juni 1926 (LS 131.1): . . .[^9]
+- b. Das Kantonsratsgesetz (KRG) vom 5. April 1981 ( LS 171.1 ): . . .[^9]
+- c. Das Verwaltungsrechtspflegegesetz (VRG) vom 24. Mai 1959 ( LS 175.2 ): . . .[^9]
+- d. Das Gastgewerbegesetz vom 1. Dezember 1996 ( LS 935.11 ): . . .[^9]
 
 [^1]: OS 72, 527.
 [^2]: Inkrafttreten: 1. Januar 2018 (ABl 2017-12-22).
 [^3]: ABl 2014-11-07.
 [^4]: LS 230.
 [^5]: LS 171.1.
-[^6]: LS 170.4.
-[^7]: SR 170.512.
-[^8]: Text siehe OS 72, 527.
+[^6]: Fassung gemäss Kantonsratsgesetz vom 25. März 2019 (OS 74, 387). In Kraft seit 1. Mai 2020.
+[^7]: LS 170.4.
+[^8]: SR 170.512.
+[^9]: Text siehe OS 72, 527.
