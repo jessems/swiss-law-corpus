@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "413.412"
 title: "Laufbahnreglement für die Volksschule"
 lang: "de"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/81225/de"
+version: "2020-05-01"
+source: "https://www.lexfind.ch/tolv/188250/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16440"
 format: "pdf"
 ---
 
 413.412
 Laufbahnreglement für die Volksschule
-Vom 18. März 2016 (Stand 1. August 2019)
+Vom 18. März 2016 (Stand 1. Mai 2020)
 
 Das Departement für Bildung und Kultur des Kantons Solothurn
 gestützt auf § 25 Absatz 3 des Volksschulgesetzes vom 14. September
@@ -689,8 +689,58 @@ Klasse der Sekundarschule ab dem Schuljahr 2020/2021.*
 2
 Für die auslaufenden Sekundarschulen K gelten die Bestimmungen des
 Laufbahnreglements in der Fassung vom 18. März 2016. *
+§ 62*
 
+Spezialbestimmungen für den Übertritt von der Primarstufe in die
+Sekundarstufe I im Schuljahr 2019/2020
+1
+In Abweichung zu den Bestimmungen dieses Reglements gilt für das
+Übertrittsverfahren im Schuljahr 2019/2020 Folgendes:
+a)
+Die Schulleitungskonferenz verfügt den Übertritt in die Sekundarschule ausschliesslich bei Einigkeit über die Zuteilung gemäss § 30
+Absatz 2 bis spätestens 15. Mai 2020.
+b)
+Schüler und Schülerinnen, die für die Kontrollprüfung vom 25. März
+2020 angemeldet waren, gelten für die Kontrollprüfung vom
+24. Juni 2020 als angemeldet.
+c)
+Nach erfolgter Kontrollprüfung verfügt die Schulleitungskonferenz
+den Übertritt in die Sekundarschule der betroffenen Schüler und
+Schülerinnen bis spätestens 2. Juli 2020.
+§ 63* Spezialbestimmungen für die Beurteilung im Schuljahr 2019/2020
+1
+In Abweichung zu den Bestimmungen dieses Reglements gilt für die Beurteilung im Schuljahr 2019/2020 Folgendes:
+a)
+Die Bestätigung für den Kindergarten am Ende des Schuljahres
+2019/2020 umfasst die Zeit des Präsenzunterrichts. Das Jahreszeugnis
+für die Primarschule am Ende des Schuljahres 2019/2020 stützt sich
+auf die während der Zeit des Präsenzunterrichts beurteilten Leistungen. In der Bestätigung und im Zeugnis wird eine Bemerkung zum
+Zeitraum des Präsenzunterrichtes eingefügt.
+b)
+Die Schüler und Schülerinnen der Sekundarschule erhalten am Ende
+des Schuljahres 2019/2020 ein Semesterzeugnis. Die Beurteilung der
+Fachleistungen wird nicht durch Noten ausgedrückt. Die Fachleistungen werden lediglich mit dem Vermerk «besucht» im Zeugnis aufgeführt. Im Zeugnis wird eine Bemerkung zum Zeitraum des Präsenzunterrichts eingefügt.
+c)
+Die Schüler und Schülerinnen behalten ihren bisherigen Promotionsstand bei. Am Ende des Schuljahres 2019/2020 werden keine neuen
+Promotionsentscheide gefällt. Die Schüler und Schülerinnen treten
+mit dem Promotionsstand im ersten Semester in die nächsthöhere
+Klasse ein.
+d)
+Der Zwischenbericht gemäss § 45 entfällt. Beanstandungen zum
+Arbeits-, Lern- und Sozialverhalten müssen den Erziehungsberechtigten bis Mitte Juni 2020 in schriftlicher Form mitgeteilt werden.
+e)
+Die Standortgespräche für die Empfehlungen in ein höheres Anforderungsniveau gemäss § 50 Absatz 2 müssen bis Mitte Juni 2020 in
+geeigneter Form erfolgen.
 13
+
+413.412
+f)
+
+14
+
+Für den Wechsel in ein höheres Anforderungsniveau gemäss §§ 51
+und 52 ist die Notensumme im Zeitraum von Anfang Schuljahr bis
+zum 13. März 2020 massgebend.
 
 413.412
 * Änderungstabelle - Nach Beschluss
@@ -742,16 +792,20 @@ Anhang 1
 06.06.2019
 06.06.2019
 06.06.2019
+30.04.2020
+30.04.2020
 
 01.08.2019
 01.08.2019
 01.08.2019
+01.05.2020
+01.05.2020
 
 § 15 Abs. 1
 § 16 Abs. 1, c)
 § 28 Abs. 1
-
-14
+§ 62
+§ 63
 
 Änderung
 geändert
@@ -770,6 +824,8 @@ Name und Inhalt geändert
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
 
 GS Fundstelle
 GS 2018, 16
@@ -787,6 +843,10 @@ GS 2018, 16
 GS 2019, 23
 GS 2019, 23
 GS 2019, 23
+GS 2020, 17
+GS 2020, 17
+
+15
 
 413.412
 * Änderungstabelle - Nach Artikel
@@ -832,17 +892,25 @@ Inkrafttreten
 § 57 Abs. 1
 § 61 Abs. 1
 § 61 Abs. 2
+§ 62
+§ 63
 Anhang 1
 
 06.07.2018
 06.07.2018
 06.07.2018
+30.04.2020
+30.04.2020
 06.07.2018
 
 01.08.2018
 01.08.2018
 01.08.2018
+01.05.2020
+01.05.2020
 01.08.2018
+
+16
 
 Änderung
 geändert
@@ -859,6 +927,8 @@ Sachüberschrift
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
 eingefügt
 Name und Inhalt geändert
 
@@ -877,9 +947,9 @@ GS 2018, 16
 GS 2018, 16
 GS 2018, 16
 GS 2018, 16
+GS 2020, 17
+GS 2020, 17
 GS 2018, 16
-
-15
 
 413.412
 Anhänge1)
