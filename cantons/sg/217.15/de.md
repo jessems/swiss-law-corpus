@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "217.15"
 title: "Universitätsstatut"
 lang: "de"
-version: "2019-04-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/217.15/versions/2640/show_as_json"
+version: "2020-05-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/217.15/versions/2925/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14898"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Universitätsstatut
 
 (US)
 
-vom 25.10.2010 (Stand 01.04.2019)
+vom 25.10.2010 (Stand 01.05.2020)
 
 Der Universitätsrat der Universität St.Gallen
 
@@ -31,15 +31,15 @@ als Statut:[^2]
 
 <sup>1</sup> Die Bezeichnung der Universität in deutscher, französischer, italienischer, rätoromanischer und englischer Sprache lautet:
 
-<sup>2</sup> «Universität St.Gallen – Hochschule für Wirtschafts-, Rechts- und Sozialwissenschaften sowie Internationale Beziehungen (HSG);
+<sup>2</sup> «Universität St.Gallen – Hochschule für Wirtschafts-, Rechts- und Sozialwissenschaften, Internationale Beziehungen und Informatik (HSG);\*
 
-<sup>3</sup> Université de Saint-Gall – Ecole des Hautes Etudes Economiques, Juridiques, Sociales et des Affaires Internationales;
+<sup>3</sup> Université de Saint-Gall – Ecole des Hautes Etudes Economiques, Juridiques, Sociales, des Affaires Internationales et de l’Informatique;\*
 
-<sup>4</sup> Università di San Gallo – Scuola di Alti Studi Economici, Giuridici, Sociali e di Affari Internazionali;
+<sup>4</sup> Università di San Gallo – Scuola di Alti Studi Economici, Giuridici e Sociali, di Relazioni Internazionali e Informatica;\*
 
-<sup>5</sup> Universitad da Son Gagl – Scol'Aulta per Scienzas Economicas, Giuridicas, Socialas e Affers Internaziunels;
+<sup>5</sup> Universitad da Son Gagl – Scol'Aulta per Scienzas Economicas, Giuridicas, Socialas, Affers Internaziunels e Informatica;\*
 
-<sup>6</sup> University of St.Gallen – School of Management, Economics, Law, Social Sciences and International Affairs.»
+<sup>6</sup> University of St.Gallen – School of Management, Economics, Law, Social Sciences, International Affairs and Computer Science.»\*
 
 ###### Art. 2 Stellung
 
@@ -74,7 +74,8 @@ als Statut:[^2]
 - b) Finanzwirtschaftliche Abteilung (School of Finance);
 - c) Volkswirtschaftliche und Politikwissenschaftliche Abteilung (School of Economics and Political Science);
 - d) Rechtswissenschaftliche Abteilung (Law School);
-- e) Kultur- und sozialwissenschaftliche Abteilung (School of Humanities and Social Sciences).
+- e)\* Kultur- und sozialwissenschaftliche Abteilung (School of Humanities and Social Sciences);
+- f)\* Abteilung für Informatik (School of Computer Science).
 
 ###### Art. 5 Institute, Forschungsstellen und Zentren
 
@@ -92,7 +93,7 @@ als Statut:[^2]
 
 ###### Art. 7 Grundsatz
 
-<sup>1</sup> Die Universität lehrt und forscht in Wirtschafts-, Rechts-, Sozial-, Kultur- und Politikwissenschaften.
+<sup>1</sup> Die Universität lehrt und forscht in Wirtschafts-, Rechts-, Sozial-, Kultur- und Politikwissenschaften sowie Informatik.\*
 
 <sup>1<sup>bis</sup></sup> Die Universität kann in Kooperation mit anderen Hochschulen in Humanmedizin lehren und forschen.\*
 
@@ -144,7 +145,7 @@ als Statut:[^2]
 
 ###### Art. 15 Grundsatz
 
-<sup>1</sup> Die Universität macht Lehrangebote in Wirtschafts-, Rechts-, Sozial- und Kulturwissenschaften sowie in internationalen Beziehungen und Humanmedizin.\*
+<sup>1</sup> Die Universität macht Lehrangebote in Wirtschafts-, Rechts-, Sozial- und Kulturwissenschaften sowie in internationalen Beziehungen, Humanmedizin und Informatik.\*
 
 ###### Art. 16 Ausbildungsstufen
 
@@ -166,7 +167,7 @@ als Statut:[^2]
 
 ###### Art. 18 Unterrichtssprache
 
-<sup>1</sup> Die Unterrichtssprache ist deutsch. In einzelnen Lehrveranstaltungen, Studienschwerpunkten und Programmen kann der Unterricht gemäss Grundlehrplan ab dem fünften Semester in einer anderen Landessprache oder, soweit in einem Fachbereich in Lehre und Forschung üblich, in Englisch durchgeführt werden. Ein entsprechender Unterricht ist auch in einem früheren Semester möglich, wenn ein ebenbürtiges Lehrangebot in deutscher Sprache besteht.
+<sup>1</sup> Die Unterrichtssprache ist deutsch. In einzelnen Lehrveranstaltungen, Studienschwerpunkten und Programmen kann der Unterricht gemäss Grundlehrplan ab dem fünften Semester in einer anderen Landessprache oder, soweit in einem Fachbereich in Lehre und Forschung üblich, in Englisch durchgeführt werden. Ein entsprechender Unterricht ist auch in einem früheren Semester möglich, wenn ein ebenbürtiges Lehrangebot in deutscher Sprache besteht. Im Studienschwerpunkt Informatik ist die Unterrichtssprache teilweise Englisch.\*
 
 <sup>2</sup> Im Wahl- und Pflichtwahlbereich kann der Unterricht in einer andern Landessprache oder in Englisch durchgeführt werden, soweit dies in einem Fachbereich in Lehre und Forschung üblich ist.
 
@@ -1255,9 +1256,19 @@ nGS 46–4
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 46–4 | 25.10.2010 | 01.01.2011 |
+| Art. 1, Abs. 2 | geändert | 2020-023 | 16.03.2020 | 01.05.2020 |
+| Art. 1, Abs. 3 | geändert | 2020-023 | 16.03.2020 | 01.05.2020 |
+| Art. 1, Abs. 4 | geändert | 2020-023 | 16.03.2020 | 01.05.2020 |
+| Art. 1, Abs. 5 | geändert | 2020-023 | 16.03.2020 | 01.05.2020 |
+| Art. 1, Abs. 6 | geändert | 2020-023 | 16.03.2020 | 01.05.2020 |
+| Art. 4, Abs. 1, e) | geändert | 2020-023 | 16.03.2020 | 01.05.2020 |
+| Art. 4, Abs. 1, f) | eingefügt | 2020-023 | 16.03.2020 | 01.05.2020 |
 | Art. 5, Abs. 1 | geändert | 2019-033 | 14.01.2019 | 01.04.2019 |
+| Art. 7, Abs. 1 | geändert | 2020-023 | 16.03.2020 | 01.05.2020 |
 | Art. 7, Abs. 1<sup>bis</sup> | eingefügt | 2019-033 | 14.01.2019 | 01.04.2019 |
 | Art. 15, Abs. 1 | geändert | 2019-033 | 14.01.2019 | 01.04.2019 |
+| Art. 15, Abs. 1 | geändert | 2020-023 | 16.03.2020 | 01.05.2020 |
+| Art. 18, Abs. 1 | geändert | 2020-023 | 16.03.2020 | 01.05.2020 |
 | Art. 19, Abs. 1, a) | geändert | 2019-033 | 14.01.2019 | 01.04.2019 |
 | Art. 19, Abs. 1, b) | geändert | 2019-033 | 14.01.2019 | 01.04.2019 |
 | Art. 19, Abs. 1, c) | geändert | 2019-033 | 14.01.2019 | 01.04.2019 |
@@ -1365,6 +1376,16 @@ nGS 46–4
 | 14.01.2019 | 01.04.2019 | Art. 133, Abs. 2 | geändert | 2019-033 |
 | 14.01.2019 | 01.04.2019 | Art. 133, Abs. 3 | eingefügt | 2019-033 |
 | 14.01.2019 | 01.04.2019 | Art. 133a | eingefügt | 2019-033 |
+| 16.03.2020 | 01.05.2020 | Art. 1, Abs. 2 | geändert | 2020-023 |
+| 16.03.2020 | 01.05.2020 | Art. 1, Abs. 3 | geändert | 2020-023 |
+| 16.03.2020 | 01.05.2020 | Art. 1, Abs. 4 | geändert | 2020-023 |
+| 16.03.2020 | 01.05.2020 | Art. 1, Abs. 5 | geändert | 2020-023 |
+| 16.03.2020 | 01.05.2020 | Art. 1, Abs. 6 | geändert | 2020-023 |
+| 16.03.2020 | 01.05.2020 | Art. 4, Abs. 1, e) | geändert | 2020-023 |
+| 16.03.2020 | 01.05.2020 | Art. 4, Abs. 1, f) | eingefügt | 2020-023 |
+| 16.03.2020 | 01.05.2020 | Art. 7, Abs. 1 | geändert | 2020-023 |
+| 16.03.2020 | 01.05.2020 | Art. 15, Abs. 1 | geändert | 2020-023 |
+| 16.03.2020 | 01.05.2020 | Art. 18, Abs. 1 | geändert | 2020-023 |
 
 [^1]: sGS 217.11.
 [^2]: Abgekürzt US. Von der Regierung genehmigt am 23. November 2010; in Vollzug ab 1. Januar 2011.
