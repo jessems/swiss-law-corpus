@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "170.4"
 title: "Gesetz über die Information und den Datenschutz"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/131728/de"
+version: "2020-05-01"
+source: "https://www.lexfind.ch/tolv/187954/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23437"
 format: "pdf"
 ---
@@ -31,7 +31,7 @@ Handelns zu erleichtern,
 b. die Grundrechte von Personen zu schützen, über welche die öffentlichen Organe Daten bearbeiten.
 § 2. 1 Dieses Gesetz gilt für die öffentlichen Organe. Für die Geltungsbereich
 Gerichte gilt es nur, soweit sie Verwaltungsaufgaben erfüllen.
-2 Es gilt nicht:23
+2 Es gilt nicht:25
 a. soweit öffentliche Organe am wirtschaftlichen Wettbewerb teilnehmen und dabei nicht hoheitlich handeln,
 b. für das Verhältnis zwischen dem Kantonsrat sowie seinen ständigen Kommissionen und den Behörden und Anstalten, die seiner
 Oberaufsicht unterstehen.
@@ -42,7 +42,7 @@ a. Der Kantonsrat, die Gemeindeparlamente sowie die Gemeindeversammlungen,
 b. Behörden und Verwaltungen des Kantons und der Gemeinden,
 c. Organisationen und Personen des öffentlichen und privaten Rechts,
 soweit sie mit der Erfüllung öffentlicher Aufgaben betraut sind.
-1. 1. 15 - 87
+1. 4. 20 - 108
 
 1
 
@@ -119,7 +119,7 @@ jeweiligen Stand der Technik.
 und erforderlich ist.
 2 Das Bearbeiten besonderer Personendaten bedarf einer hinreichend bestimmten Regelung in einem formellen Gesetz.
 
-1. 1. 15 - 87
+1. 4. 20 - 108
 
 3
 
@@ -196,7 +196,7 @@ von Personena. eine rechtliche Bestimmung dazu ermächtigt,
 daten
 b. die betroffene Person im Einzelfall eingewilligt hat oder
 a. Allgemein
-c.20 es im Einzelfall zur Abwendung einer drohenden Gefahr für Leib
+c.22 es im Einzelfall zur Abwendung einer drohenden Gefahr für Leib
 und Leben unentbehrlich oder der notwendige Schutz anderer
 wesentlicher Rechtsgüter höher zu gewichten ist.
 2 Einem anderen öffentlichen Organ sowie den Organen anderer
@@ -208,7 +208,7 @@ kannt, wenn
 a. eine hinreichend bestimmte Regelung in einem formellen Gesetz
 dazu ermächtigt,
 b. die betroffene Person im Einzelfall ausdrücklich in die Bekanntgabe von besonderen Personendaten eingewilligt hat oder
-c.20 es im Einzelfall zur Abwendung einer drohenden Gefahr für Leib
+c.22 es im Einzelfall zur Abwendung einer drohenden Gefahr für Leib
 und Leben unentbehrlich oder der notwendige Schutz anderer
 wesentlicher Rechtsgüter höher zu gewichten ist.
 2 Einem anderen öffentlichen Organ sowie den Organen anderer
@@ -219,7 +219,7 @@ tung für nicht personenbezogene Zwecke bekannt geben, sofern dies personenbezog
 nicht durch eine rechtliche Bestimmung ausgeschlossen ist.
 Zwecke
 
-1. 1. 15 - 87
+1. 4. 20 - 108
 
 5
 
@@ -305,7 +305,7 @@ ren und betrifft das Gesuch Personendaten oder als vertraulich klas- betroffener
 sifizierte Informationen, gibt das öffentliche Organ den betroffenen Dritter
 Dritten Gelegenheit zur Stellungnahme innert angemessener Frist.
 
-1. 1. 15 - 87
+1. 4. 20 - 108
 
 7
 
@@ -350,7 +350,7 @@ VII. Beauftragte oder Beauftragter für Datenschutz
 Stellung und
 Lohn
 
-§ 30.21 1 Der Kantonsrat wählt auf Antrag des Regierungsrates
+§ 30.23 1 Der Kantonsrat wählt auf Antrag des Regierungsrates
 eine Beauftragte oder einen Beauftragten für den Datenschutz auf
 eine Amtsdauer von vier Jahren.
 2 Der Lohn der oder des Beauftragten für den Datenschutz entspricht 83% des Höchstbetrags der obersten Lohnklasse der kantonalen Angestellten.
@@ -366,13 +366,13 @@ oder er ist administrativ der Geschäftsleitung des Kantonsrates zugeordnet.
 § 31.4 1 Das Personalrecht des Kantons findet auf die Beauftragte Personal
 oder den Beauftragten und sein Personal Anwendung. Die Bestimmungen dieses Gesetzes bleiben vorbehalten.
 2 Die oder der Beauftragte ist für die Einstellungen und Beförderungen seines Personals im Rahmen des vom Kantonsrat genehmigten
-Budgets zuständig.17
-3 . . .22
-§ 32.17 1 Die oder der Beauftragte ist dem Gesetz über Controlling Haushaltund Rechnungslegung (CRG)12 und den Ausführungserlassen des Regie- führung,
+Budgets zuständig.19
+3 . . .24
+§ 32.19 1 Die oder der Beauftragte ist dem Gesetz über Controlling Haushaltund Rechnungslegung (CRG)13 und den Ausführungserlassen des Regie- führung,
 Controlling und
 rungsrates zu diesem Gesetz unterstellt.
 Rechnungs2 Sie oder er ist bezüglich Ausgabenkompetenzen dem Regierungs- legung
-rat gleichgestellt. §§ 19–25 CRG12 gelten sinngemäss.
+rat gleichgestellt. §§ 19–25 CRG13 gelten sinngemäss.
 3 Die oder der Beauftragte führt eine eigene Rechnung. Sie oder er
 unterbreitet dem Kantonsrat jährlich eine Übersicht über die Entwicklung der Leistungen und Finanzen, einen Budgetentwurf sowie die Rechnung.
 § 33.4 1 Die Gemeinden und die Organisationen gemäss § 3 kön- Beauftragte in
@@ -392,7 +392,7 @@ d. vermittelt zwischen betroffenen Personen und öffentlichen Organen bei Streit
 e. informiert die Öffentlichkeit über Anliegen des Datenschutzes,
 f. beurteilt Erlasse und Vorhaben, die den Datenschutz betreffen,
 g. bietet Aus- und Weiterbildungen in Fragen des Datenschutzes an.
-1. 1. 15 - 87
+1. 4. 20 - 108
 
 9
 
@@ -436,8 +436,7 @@ Feststellungen und Beurteilungen sowie über die Wirkung des Gesetzes. Der Beric
 
 Rechtsschutz
 
-§ 39 a.18 1 Gegen Anordnungen der oder des Beauftragten in personalrechtlichen oder administrativen Belangen kann bei der Verwaltungskommission der Geschäftsleitung des Kantonsrates Rekurs
-erhoben werden.
+§ 39 a.20 1 Gegen Anordnungen der oder des Beauftragten in personalrechtlichen oder administrativen Belangen kann bei der Verwaltungsdelegation26 der Geschäftsleitung des Kantonsrates Rekurs erhoben werden.
 2 Die Schweigepflicht gemäss § 38 gilt auch für die Rechtsmittelinstanzen.
 3 Im Übrigen richtet sich der Rechtsschutz nach dem Verwaltungsrechtspflegegesetz vom 24. Mai 19599.
 
@@ -466,22 +465,22 @@ ersetzt durch den Ausdruck «Gesetz über die Information und den
 Datenschutz»:
 a. Gesetz über die Auslagerung von Informatikdienstleistungen8: § 3
 Abs. 1 und 2,
-b. Steuergesetz14: § 122 Abs. 2.
+b. Steuergesetz15: § 122 Abs. 2.
 2 In den folgenden Gesetzen wird der Ausdruck «besonders schützenswerte Personendaten» oder «besonders schützenswerte Daten»
 ersetzt durch den Ausdruck «besondere Personendaten»:
 a. Gesetz über die Auslagerung von Informatikdienstleistungen8: § 3
 Abs. 1,
-b. Finanzkontrollgesetz13: § 25 Abs. 2.
+b. Finanzkontrollgesetz14: § 25 Abs. 2.
 § 43. Mit Inkrafttreten dieses Gesetzes wird das Datenschutz- Aufhebung bisherigen Rechts
 gesetz vom 6. Juni 1993 aufgehoben.
 § 44. Die nachfolgenden Gesetze werden wie folgt geändert:
 Anpassung
 a. Gesetz über das Gemeindewesen (Gemeindegesetz) vom 6. Juni anderer Erlasse
-19265: . . .16
-b. Gesetz über die Organisation und die Geschäftsordnung des Kantonsrates (Kantonsratsgesetz) vom 5. April 19817: . . .16
-c. Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz) vom 24. Mai 19599: . . .16
+19265: . . .18
+b. Gesetz über die Organisation und die Geschäftsordnung des Kantonsrates (Kantonsratsgesetz) vom 5. April 19817: . . .18
+c. Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz) vom 24. Mai 19599: . . .18
 
-1. 1. 15 - 87
+1. 4. 20 - 108
 
 11
 
@@ -489,13 +488,13 @@ c. Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegege
 
 Gesetz über die Information und den Datenschutz (IDG)
 
-d. Gesetz über das Arbeitsverhältnis des Staatspersonals (Personalgesetz) vom 27. September 199810: . . .16
+d. Gesetz über das Arbeitsverhältnis des Staatspersonals (Personalgesetz) vom 27. September 199810: . . .18
 e. Gesetz über die Versicherungskasse für das Staatspersonal vom
-6. Juni 199311: . . .16
-f. Archivgesetz vom 24. September 19956: . . .16
+6. Juni 199311: . . .18
+f. Archivgesetz vom 24. September 19956: . . .18
 g. Gesetz über den öffentlichen Personenverkehr vom 6. März
-198815: . . .16
-h. Gesetz über Controlling und Rechnungslegung (CRG) vom 9. Januar 200612: . . .16
+198816: . . .18
+h. Gesetz über Controlling und Rechnungslegung (CRG) vom 9. Januar 200613: . . .18
 
 1
 
@@ -509,12 +508,14 @@ Inkrafttreten: 1. Oktober 2008 (OS 63, 317).
 8 LS 172.71.
 9 LS 175.2.
 10 LS 177.10.
-11 LS 177.201.
-12 LS 611.
-13 LS 614.
-14 LS 631.1.
-15 LS 740.1.
-16 Text siehe OS 62, 121.
+11 Obsolet.
+12 LS 211.1.
+13 LS 611.
+14 LS 614.
+15 LS 631.1.
+16 LS 740.1.
+17 SR 235.1.
+18 Text siehe OS 62, 121.
 2
 
 12
@@ -523,23 +524,25 @@ Gesetz über die Information und den Datenschutz (IDG)
 
 170.4
 
-17
+19
 
 Fassung gemäss § 44 lit. h des Gesetzes über die Information und den Datenschutz vom 12. Februar 2007 (OS 62, 135; ABl 2005, 1283). In Kraft seit
 1. Oktober 2008 (OS 63, 317).
-18 Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
+20 Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
 2010.
-19 Fassung gemäss G vom 12. April 2010 (OS 65, 518; ABl 2009, 2315). In Kraft
+21 Fassung gemäss G vom 12. April 2010 (OS 65, 518; ABl 2009, 2315). In Kraft
 seit 1. September 2010.
-20 Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation
+22 Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation
 und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 570; ABl 2009, 1489;
 ABl 2010, 513). In Kraft seit 1. Januar 2011.
-21 Fassung gemäss Kantonsratsgesetz vom 17. Dezember 2012 (OS 68, 149; ABl
+23 Fassung gemäss Kantonsratsgesetz vom 17. Dezember 2012 (OS 68, 149; ABl
 2012, 189). In Kraft seit 6. Mai 2013.
-22 Aufgehoben durch Kantonsratsgesetz vom 17. Dezember 2012 (OS 68, 149;
+24 Aufgehoben durch Kantonsratsgesetz vom 17. Dezember 2012 (OS 68, 149;
 ABl 2012, 189). In Kraft seit 6. Mai 2013.
-23 Fassung gemäss Gesetz über die Stärkung der Informationsrechte der Aufsichtskommissionen vom 26. Mai 2014 (OS 69, 482; ABl 2014-01-10). In Kraft
+25 Fassung gemäss Gesetz über die Stärkung der Informationsrechte der Aufsichtskommissionen vom 26. Mai 2014 (OS 69, 482; ABl 2014-01-10). In Kraft
 seit 1. Januar 2015.
-1. 1. 15 - 87
+26 Fassung gemäss Kantonsratsgesetz vom 25. März 2019 (OS 74, 387). In Kraft
+seit 1. Mai 2020.
+1. 4. 20 - 108
 
 13
