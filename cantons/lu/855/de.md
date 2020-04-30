@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "855"
 title: "Ruhetags- und Ladenschlussgesetz"
 lang: "de"
-version: "2010-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/855/versions/2404/show_as_json"
+version: "2020-05-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/855/versions/3569/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11049"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ruhetags- und Ladenschlussgesetz
 
 (RLG)
 
-vom 23.11.1987 (Stand 01.01.2010)
+vom 23.11.1987 (Stand 01.05.2020)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -160,15 +160,15 @@ beschliesst:
 
 <sup>1</sup> Am Abend sind die Verkaufsgeschäfte spätestens zu schliessen:
 
-- a. von Montag bis Freitag um 18.30 Uhr,
-- b. am Samstag um 16 Uhr,
-- c. am Vorabend eines öffentlichen Ruhetages mit Ausnahme des Sonntags um 17 Uhr.
+- a. \* von Montag bis Freitag um 19 Uhr,
+- b. \* am Samstag um 17 Uhr,
+- c. \* am Vorabend eines öffentlichen Ruhetages um 17 Uhr.
 
 <sup>2</sup> … \*
 
 ###### § 15 \* Besondere Schliessungszeiten
 
-<sup>1</sup> Die Gemeinde kann zwei Abendverkäufe pro Woche bis spätestens 21 Uhr bewilligen, nicht aber am Vorabend eines öffentlichen Ruhetages.
+<sup>1</sup> Die Gemeinde kann einen Abendverkauf pro Woche bis spätestens 21 Uhr bewilligen, nicht aber am Vorabend eines öffentlichen Ruhetages. Sie kann für einzelne Ortsteile unterschiedliche Abendverkaufstage festlegen. \*
 
 <sup>2</sup> Sie kann speziell auf den Tourismus ausgerichteten Verkaufsgeschäften, wie Geschäften, die Uhren, Bijouterie, Broderie, Bücher, Souvenirs oder Sportartikel anbieten, in Zeiten erheblichen Fremdenverkehrs gestatten, bis 22.30 Uhr offenzuhalten.
 
@@ -234,8 +234,12 @@ K 1987 1863 | K 1987 2077 | G 1988 93
 | § 10 Abs. 1, c. | 27.01.1997 | 01.06.1997 | geändert | G 1997 133 |
 | § 12 | 27.01.1997 | 01.06.1997 | aufgehoben | G 1997 133 |
 | § 13 | 27.01.1997 | 01.06.1997 | geändert | G 1997 133 |
+| § 14 Abs. 1, a. | 27.01.2020 | 01.05.2020 | geändert | G 2020-027 |
+| § 14 Abs. 1, b. | 27.01.2020 | 01.05.2020 | geändert | G 2020-027 |
+| § 14 Abs. 1, c. | 27.01.2020 | 01.05.2020 | geändert | G 2020-027 |
 | § 14 Abs. 2 | 27.01.1997 | 01.06.1997 | aufgehoben | G 1997 133 |
 | § 15 | 19.03.2007 | 01.01.2008 | geändert | G 2007 108 |
+| § 15 Abs. 1 | 27.01.2020 | 01.05.2020 | geändert | G 2020-027 |
 | § 16 | 27.01.1997 | 01.06.1997 | geändert | G 1997 133 |
 | § 17 Abs. 1 | 11.09.2006 | 01.01.2007 | geändert | G 2006 277 |
 | § 17 Abs. 1, c . | 27.01.1997 | 01.06.1997 | aufgehoben | G 1997 133 |
@@ -269,6 +273,10 @@ K 1987 1863 | K 1987 2077 | G 1988 93
 | 19.03.2007 | 01.01.2008 | § 4a | eingefügt | G 2007 108 |
 | 19.03.2007 | 01.01.2008 | § 9 | geändert | G 2007 108 |
 | 19.03.2007 | 01.01.2008 | § 15 | geändert | G 2007 108 |
+| 27.01.2020 | 01.05.2020 | § 14 Abs. 1, a. | geändert | G 2020-027 |
+| 27.01.2020 | 01.05.2020 | § 14 Abs. 1, b. | geändert | G 2020-027 |
+| 27.01.2020 | 01.05.2020 | § 14 Abs. 1, c. | geändert | G 2020-027 |
+| 27.01.2020 | 01.05.2020 | § 15 Abs. 1 | geändert | G 2020-027 |
 
 [^1]: GR 1987 524
 [^2]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde in den §§ 1, 8 und 16 die Bezeichnung «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
