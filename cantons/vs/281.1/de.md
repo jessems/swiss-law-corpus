@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "281.1"
 title: "Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs"
 lang: "de"
-version: "2017-10-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/281.1/versions/2315/show_as_json"
+version: "2020-05-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/281.1/versions/2643/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19032"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs
 
 (EGSchKG)
 
-vom 20.06.1996 (Stand 01.10.2017)
+vom 20.06.1996 (Stand 01.05.2020)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -33,15 +33,24 @@ verordnet:
 
 ###### Art. 1 Grundsätze
 
-<sup>1</sup> Grundsätzlich bildet jeder Bezirk einen Betreibungs- und Konkurskreis. Jeder Kreis ist mit einem verstaatlichten Betreibungs- und Konkursamt ausgestattet. \*
+<sup>1</sup> Das Kantonsgebiet wird in fünf Betreibungskreise und drei Konkurskreise aufgeteilt. Jeder Betreibungskreis wird mit einem staatlichen Betreibungsamt und jeder Konkurskreis mit einem staatlichen Konkursamt ausgestattet. \*
 
-<sup>2</sup> Der Grosse Rat kann durch Beschluss: \*
+<sup>1<sup>bis</sup></sup> Die Kreise sind wie folgt festgelegt: \*
 
-- a) mehrere Bezirke zu einem einzigen Betreibungs- und Konkurskreis zusammenfassen;
-- b) mehrere Bezirke zu einem einzigen Betreibungs- oder Konkurskreis zusammenfassen;
-- c) in einem Bezirk das Betreibungs- vom Konkursamt trennen.
+- a) ein Betreibungskreis, der das Oberwallis umfasst;
+- b) ein Betreibungskreis, der den Bezirk Siders umfasst;
+- c) ein Betreibungskreis, der die Bezirke Sitten, Ering und Gundis umfasst;
+- d) ein Betreibungskreis, der die Bezirke Martinach und Entremont umfasst;
+- e) ein Betreibungskreis, der die Bezirke St-Maurice und Monthey umfasst;
+- f) ein Konkurskreis, der das Oberwallis umfasst;
+- g) ein Konkurskreis, der das Mittelwallis umfasst;
+- h) ein Konkurskreis, der das Unterwallis umfasst.
 
-<sup>3</sup> Der Staatsrat bestimmt den Amtssitz jedes Betreibungs- und Konkursamtes. \*
+<sup>2</sup> … \*
+
+<sup>3</sup> Der Staatsrat bestimmt den Sitz jedes Amtes. Er achtet auf eine ausgeglichene Verteilung auf dem Kantonsgebiet. \*
+
+<sup>4</sup> Der Staatsrat kann bei Bedarf dezentrale Einvernahmestellen vorsehen. \*
 
 ###### Art. 2 Gleichstellung der Geschlechter
 
@@ -168,7 +177,7 @@ verordnet:
 
 ###### Art. 20 Untere Behörde
 
-<sup>1</sup> Der Bezirksrichter ist die untere Behörde in Beschwerdesachen. \*
+<sup>1</sup> Untere Behörde in Beschwerdesachen ist der Bezirksrichter am Ort des Verfahrens. \*
 
 <sup>2</sup> … \*
 
@@ -469,6 +478,12 @@ CSW RO/AGS 1996 f 174, 534 | d 179, 542
 | 11.06.2015 | 01.09.2015 | Art. T2-1 | eingefügt | BO/Abl. 27/2015, 34/2015 |
 | 11.05.2017 | 01.10.2017 | Art. 5 Abs. 3 | eingefügt | BO/Abl. 22/2017, 38/2017 |
 | 11.05.2017 | 01.10.2017 | Art. 5 Abs. 4 | eingefügt | BO/Abl. 22/2017, 38/2017 |
+| 13.09.2019 | 01.05.2020 | Art. 1 Abs. 1 | geändert | RO/AGS 2020-037, 2020-038 |
+| 13.09.2019 | 01.05.2020 | Art. 1 Abs. 1<sup>bis</sup> | eingefügt | RO/AGS 2020-037, 2020-038 |
+| 13.09.2019 | 01.05.2020 | Art. 1 Abs. 2 | aufgehoben | RO/AGS 2020-037, 2020-038 |
+| 13.09.2019 | 01.05.2020 | Art. 1 Abs. 3 | geändert | RO/AGS 2020-037, 2020-038 |
+| 13.09.2019 | 01.05.2020 | Art. 1 Abs. 4 | eingefügt | RO/AGS 2020-037, 2020-038 |
+| 13.09.2019 | 01.05.2020 | Art. 20 Abs. 1 | geändert | RO/AGS 2020-037, 2020-038 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -476,8 +491,13 @@ CSW RO/AGS 1996 f 174, 534 | d 179, 542
 |---|---|---|---|---|
 | Erlass | 20.06.1996 | 01.01.1997 | Erstfassung | RO/AGS 1996 f 174, 534 \| d 179, 542 |
 | Art. 1 Abs. 1 | 05.04.2007 | 01.01.2009 | geändert | BO/Abl. 23/2007, 39/2008 |
+| Art. 1 Abs. 1 | 13.09.2019 | 01.05.2020 | geändert | RO/AGS 2020-037, 2020-038 |
+| Art. 1 Abs. 1<sup>bis</sup> | 13.09.2019 | 01.05.2020 | eingefügt | RO/AGS 2020-037, 2020-038 |
 | Art. 1 Abs. 2 | 05.04.2007 | 01.01.2009 | geändert | BO/Abl. 23/2007, 39/2008 |
+| Art. 1 Abs. 2 | 13.09.2019 | 01.05.2020 | aufgehoben | RO/AGS 2020-037, 2020-038 |
 | Art. 1 Abs. 3 | 05.04.2007 | 01.01.2009 | eingefügt | BO/Abl. 23/2007, 39/2008 |
+| Art. 1 Abs. 3 | 13.09.2019 | 01.05.2020 | geändert | RO/AGS 2020-037, 2020-038 |
+| Art. 1 Abs. 4 | 13.09.2019 | 01.05.2020 | eingefügt | RO/AGS 2020-037, 2020-038 |
 | Art. 3 | 05.04.2007 | 01.01.2009 | totalrevidiert | BO/Abl. 23/2007, 39/2008 |
 | Art. 3a | 05.04.2007 | 01.01.2009 | eingefügt | BO/Abl. 23/2007, 39/2008 |
 | Art. 3a | 11.06.2015 | 01.09.2015 | totalrevidiert | BO/Abl. 27/2015, 34/2015 |
@@ -507,6 +527,7 @@ CSW RO/AGS 1996 f 174, 534 | d 179, 542
 | Art. 19 Abs. 4 | 05.04.2007 | 01.01.2009 | geändert | BO/Abl. 23/2007, 39/2008 |
 | Art. 19 Abs. 5 | 05.04.2007 | 01.01.2009 | aufgehoben | BO/Abl. 23/2007, 39/2008 |
 | Art. 20 Abs. 1 | 05.04.2007 | 01.01.2009 | geändert | BO/Abl. 23/2007, 39/2008 |
+| Art. 20 Abs. 1 | 13.09.2019 | 01.05.2020 | geändert | RO/AGS 2020-037, 2020-038 |
 | Art. 20 Abs. 2 | 05.04.2007 | 01.01.2009 | aufgehoben | BO/Abl. 23/2007, 39/2008 |
 | Art. 22 Abs. 1 | 05.04.2007 | 01.01.2009 | geändert | BO/Abl. 23/2007, 39/2008 |
 | Art. 24 Abs. 1 | 05.04.2007 | 01.01.2009 | geändert | BO/Abl. 23/2007, 39/2008 |

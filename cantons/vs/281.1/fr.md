@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "281.1"
 title: "Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs"
 lang: "fr"
-version: "2017-10-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/281.1/versions/2315/show_as_json"
+version: "2020-05-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/281.1/versions/2643/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19032"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>d'application de la loi fédérale sur la poursuite pour dettes et la fai
 
 (LALP)
 
-du 20.06.1996 (état 01.10.2017)
+du 20.06.1996 (état 01.05.2020)
 
 Le Grand Conseil du canton du Valais
 
@@ -33,15 +33,24 @@ ordonne:
 
 ###### Art. 1 Principes
 
-<sup>1</sup> Chaque district constitue en principe un arrondissement de poursuites et de faillites. Chaque arrondissement est doté d'un office des poursuites et des faillites, avec le statut d'office étatisé. \*
+<sup>1</sup> Le territoire du canton est divisé en cinq arrondissements de poursuite et trois arrondissements de faillite. Chaque arrondissement de poursuite est pourvu d’un office des poursuites et chaque arrondissement de faillite d’un office des faillites avec le statut d'office étatique. \*
 
-<sup>2</sup> Le Grand Conseil peut, par décision: \*
+<sup>1<sup>bis</sup></sup> Les arrondissements sont arrêtés comme suit: \*
 
-- a) réunir plusieurs districts en un seul arrondissement de poursuites et de faillites;
-- b) réunir plusieurs districts en un seul arrondissement soit de poursuites soit de faillites;
-- c) séparer dans un district l'office des poursuites de celui des faillites.
+- a) un arrondissement de poursuite qui comprend le Haut-Valais;
+- b) un arrondissement de poursuite qui comprend le district de Sierre;
+- c) un arrondissement de poursuite qui regroupe les districts de Sion, Hérens et Conthey;
+- d) un arrondissement de poursuite qui regroupe les districts de Martigny et Entremont;
+- e) un arrondissement de poursuite qui regroupe les districts de St-Maurice et Monthey;
+- f) un arrondissement de faillite qui comprend le Haut-Valais;
+- g) un arrondissement de faillite qui comprend le Valais central;
+- h) un arrondissement de faillite qui comprend le Bas-Valais.
 
-<sup>3</sup> Le Conseil d'Etat fixe le siège de chaque office des poursuites et des faillites. \*
+<sup>2</sup> … \*
+
+<sup>3</sup> Le Conseil d'Etat fixe le siège de chaque office. Il veille à leur répartition équitable sur le territoire cantonal. \*
+
+<sup>4</sup> Le Conseil d'Etat peut prévoir, selon les besoins, des lieux d'interrogatoires décentralisés. \*
 
 ###### Art. 2 Egalité entre hommes et femmes
 
@@ -168,7 +177,7 @@ ordonne:
 
 ###### Art. 20 Autorité inférieure
 
-<sup>1</sup> Le juge de district est l'autorité inférieure en matière de plainte. \*
+<sup>1</sup> L’autorité inférieure en matière de plainte est le juge de district du for de la procédure. \*
 
 <sup>2</sup> … \*
 
@@ -469,6 +478,12 @@ RCV RO/AGS 1996 f 174, 534 | d 179, 542
 | 11.06.2015 | 01.09.2015 | Art. T2-1 | introduit | BO/Abl. 27/2015, 34/2015 |
 | 11.05.2017 | 01.10.2017 | Art. 5 al. 3 | introduit | BO/Abl. 22/2017, 38/2017 |
 | 11.05.2017 | 01.10.2017 | Art. 5 al. 4 | introduit | BO/Abl. 22/2017, 38/2017 |
+| 13.09.2019 | 01.05.2020 | Art. 1 al. 1 | modifié | RO/AGS 2020-037, 2020-038 |
+| 13.09.2019 | 01.05.2020 | Art. 1 al. 1<sup>bis</sup> | introduit | RO/AGS 2020-037, 2020-038 |
+| 13.09.2019 | 01.05.2020 | Art. 1 al. 2 | abrogé | RO/AGS 2020-037, 2020-038 |
+| 13.09.2019 | 01.05.2020 | Art. 1 al. 3 | modifié | RO/AGS 2020-037, 2020-038 |
+| 13.09.2019 | 01.05.2020 | Art. 1 al. 4 | introduit | RO/AGS 2020-037, 2020-038 |
+| 13.09.2019 | 01.05.2020 | Art. 20 al. 1 | modifié | RO/AGS 2020-037, 2020-038 |
 
 # Tableau des modifications par disposition
 
@@ -476,8 +491,13 @@ RCV RO/AGS 1996 f 174, 534 | d 179, 542
 |---|---|---|---|---|
 | Acte législatif | 20.06.1996 | 01.01.1997 | première version | RO/AGS 1996 f 174, 534 \| d 179, 542 |
 | Art. 1 al. 1 | 05.04.2007 | 01.01.2009 | modifié | BO/Abl. 23/2007, 39/2008 |
+| Art. 1 al. 1 | 13.09.2019 | 01.05.2020 | modifié | RO/AGS 2020-037, 2020-038 |
+| Art. 1 al. 1<sup>bis</sup> | 13.09.2019 | 01.05.2020 | introduit | RO/AGS 2020-037, 2020-038 |
 | Art. 1 al. 2 | 05.04.2007 | 01.01.2009 | modifié | BO/Abl. 23/2007, 39/2008 |
+| Art. 1 al. 2 | 13.09.2019 | 01.05.2020 | abrogé | RO/AGS 2020-037, 2020-038 |
 | Art. 1 al. 3 | 05.04.2007 | 01.01.2009 | introduit | BO/Abl. 23/2007, 39/2008 |
+| Art. 1 al. 3 | 13.09.2019 | 01.05.2020 | modifié | RO/AGS 2020-037, 2020-038 |
+| Art. 1 al. 4 | 13.09.2019 | 01.05.2020 | introduit | RO/AGS 2020-037, 2020-038 |
 | Art. 3 | 05.04.2007 | 01.01.2009 | révisé totalement | BO/Abl. 23/2007, 39/2008 |
 | Art. 3a | 05.04.2007 | 01.01.2009 | introduit | BO/Abl. 23/2007, 39/2008 |
 | Art. 3a | 11.06.2015 | 01.09.2015 | révisé totalement | BO/Abl. 27/2015, 34/2015 |
@@ -507,6 +527,7 @@ RCV RO/AGS 1996 f 174, 534 | d 179, 542
 | Art. 19 al. 4 | 05.04.2007 | 01.01.2009 | modifié | BO/Abl. 23/2007, 39/2008 |
 | Art. 19 al. 5 | 05.04.2007 | 01.01.2009 | abrogé | BO/Abl. 23/2007, 39/2008 |
 | Art. 20 al. 1 | 05.04.2007 | 01.01.2009 | modifié | BO/Abl. 23/2007, 39/2008 |
+| Art. 20 al. 1 | 13.09.2019 | 01.05.2020 | modifié | RO/AGS 2020-037, 2020-038 |
 | Art. 20 al. 2 | 05.04.2007 | 01.01.2009 | abrogé | BO/Abl. 23/2007, 39/2008 |
 | Art. 22 al. 1 | 05.04.2007 | 01.01.2009 | modifié | BO/Abl. 23/2007, 39/2008 |
 | Art. 24 al. 1 | 05.04.2007 | 01.01.2009 | modifié | BO/Abl. 23/2007, 39/2008 |
