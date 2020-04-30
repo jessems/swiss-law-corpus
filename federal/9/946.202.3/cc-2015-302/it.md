@@ -4,8 +4,8 @@ sr: "946.202.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/302"
 title: "Ordinanza del 13 maggio 2015 sull'esportazione e l'intermediazione di beni per la sorveglianza di Internet e delle comunicazioni mobili (OICoM)"
 lang: "it"
-version: "2019-05-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/302/20190513/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-302-20190513-it-pdf-a.pdf"
+version: "2020-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/302/20200501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-302-20200501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 sull’esportazione e l’intermediazione di beni
 per la sorveglianza di Internet e delle comunicazioni mobili
 (OICoM)1
-del 13 maggio 2015 (Stato 13 maggio 2019)
+del 13 maggio 2015 (Stato 1° maggio 2020)
 
 Il Consiglio federale svizzero,
 visto l’articolo 184 capoverso 3 della Costituzione federale2,
@@ -77,12 +77,10 @@ RS 101
 Commercio con l’estero
 
 2 Il trasferimento di beni immateriali, compreso il «know-how», e il conferimento di
-
 diritti sugli stessi beni richiedono, per ogni Paese di destinazione, un’autorizzazione
 specifica della SECO.
-3 L’intermediazione richiede, per ogni Paese di destinazione, un’autorizzazione spe-
+3 L’intermediazione richiede, per ogni Paese di destinazione, un’autorizzazione specifica della SECO.
 
-cifica della SECO.
 Art. 4
 
 Condizioni per il rilascio di un’autorizzazione specifica
@@ -139,8 +137,8 @@ connessi non sono rispettati.
 2
 
 RS 946.202.1
-Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle
-pubblicazioni ufficiali (RS 170.512), con effetto dal 1° lug. 2016.
+Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004
+sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° lug. 2016.
 RS 946.202
 RS 946.202.1
 
@@ -199,9 +197,8 @@ che saranno deviati direttamente o indirettamente verso un destinatario finale
 al quale non potrebbero essere forniti.
 
 2 Nei casi gravi la pena è una pena detentiva da uno a cinque anni.
-3 Se l’autore ha agito per negligenza, la pena è una pena pecuniaria sino a 180 ali-
+3 Se l’autore ha agito per negligenza, la pena è una pena pecuniaria sino a 180 aliquote giornaliere.
 
-quote giornaliere.
 Art. 10
 
 Giurisdizione
@@ -230,9 +227,9 @@ RS 946.202.1
 Commercio con l’estero
 
 2 Il materiale confiscato nonché l’eventuale ricavo della realizzazione sono devoluti
-
 alla Confederazione fatta salva l’applicazione della legge federale del 19 marzo
 20049 sulla ripartizione dei valori patrimoniali confiscati.
+
 Art. 12
 
 Rimedi giuridici
@@ -258,9 +255,7 @@ Entrata in vigore e durata di validità
 1 La presente ordinanza entra in vigore il 13 maggio 2015 alle ore 18.00 con effetto
 
 sino al 12 maggio 2019.
-2 La
-
-durata di validità della presente ordinanza è prorogata sino al 12 maggio
+2 La durata di validità della presente ordinanza è prorogata sino al 12 maggio
 2023.12
 
 9
@@ -280,20 +275,21 @@ e delle comunicazioni mobili. O
 
 946.202.3
 
-Allegato
+Allegato13
 (art. 1 e 3)
 
 Beni per la sorveglianza di Internet e delle comunicazioni mobili
 Con il termine beni per la sorveglianza di Internet e delle comunicazioni mobili si
 intendono le merci, le tecnologie e i prodotti di software seguenti che figurano
-nell’allegato 2 OBDI13 con i numeri di controllo delle esportazioni (ECN) sotto
+nell’allegato 2 OBDI14 con i numeri di controllo delle esportazioni (ECN) sotto
 indicati:
 
 13
+14
 
 1.
 
-4A005, 4D004, 4E001, 5A001.f, 5A001.j, 5A002.a.2;
+4A005, 4D004, 4E001.c, 5A001.f, 5A001.j, 5A004;
 
 2.
 
@@ -305,12 +301,14 @@ indicati:
 
 4.
 
-5D002, se riguarda il software relativo all’ECN 5A002.a.2;
+5D002, se riguarda il software relativo all’ECN 5A004;
 
 5.
 
-5E002, se riguarda la tecnologia relativa all’ECN 5A002.a.2.
+5E002, se riguarda la tecnologia relativa all’ECN 5A004.
 
+Nuovo testo giusta il n. I dell’O del DEFR del 25 feb. 2020, in vigore dal 1° mag. 2020
+(RU 2020 827).
 RS 946.202.1
 
 5
