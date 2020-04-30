@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "211.1"
 title: "Gesetz über die Gerichts- und Behördenorganisation im Zivil- und Strafprozess"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/125509/de"
+version: "2020-05-01"
+source: "https://www.lexfind.ch/tolv/187960/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22475"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ Vorbehalt besonderer Bestimmungen auch auf das Zivil- und Straf- Zivil- und
 recht des Kantons sowie auf das Übertretungsstrafrecht der Gemein- Strafrecht
 den Anwendung.
 
-1. 1. 20 - 107
+1. 4. 20 - 108
 
 1
 
@@ -131,7 +131,7 @@ gerichte
 a. des Arbeitsgerichts,
 b. des Mietgerichts,
 c. des Jugendgerichts.
-1. 1. 20 - 107
+1. 4. 20 - 108
 
 3
 
@@ -229,7 +229,7 @@ a. Streitigkeiten aus dem Arbeitsverhältnis zwischen Arbeitgebenden und Arbeitn
 b. Streitigkeiten zwischen Verleihenden und Arbeitnehmenden,
 c. Streitigkeiten aus dem Vermittlungsverhältnis zwischen Vermittlerinnen oder Vermittlern und Stellensuchenden,
 d. Klagen von Organisationen gemäss Art. 7 des Gleichstellungsgesetzes vom 24. März 199523,
-1. 1. 20 - 107
+1. 4. 20 - 108
 
 5
 
@@ -326,7 +326,7 @@ b.46 im Anwendungsbereich
 2. des Verkehrs zwischen Verteidigung und inhaftierter Person
 (Art. 235 Abs. 4 StPO),
 
-1. 1. 20 - 107
+1. 4. 20 - 108
 
 7
 
@@ -417,7 +417,7 @@ besetzung, soweit nicht dieses oder ein anderes Gesetz Fünferbesetzung vorschre
 2 Das Handelsgericht wird, unter Vorbehalt von § 45, für die Behandlung der einzelnen Rechtsstreitigkeiten mit zwei Mitgliedern des
 Obergerichts und mit drei Handelsrichterinnen oder -richtern besetzt,
 die unter Berücksichtigung ihrer Sachkunde bezeichnet werden.
-1. 1. 20 - 107
+1. 4. 20 - 108
 
 9
 
@@ -518,7 +518,7 @@ dieses oder ein anderes Gesetz nichts anderes bestimmen.
 3 Das Obergericht ist Beschwerdeinstanz gemäss Art. 37 Abs. 3
 BÜPF38. Auf das Verfahren finden die Bestimmungen des VRG8 ergänzend Anwendung.58
 
-1. 1. 20 - 107
+1. 4. 20 - 108
 
 11
 
@@ -607,7 +607,7 @@ a. aus seinen Gerichtsschreiberinnen oder -schreibern die Vorsitzenden,
 b. die weiteren Mitglieder.
 2 Die Verbände unterbreiten Wahlvorschläge für die weiteren Mitglieder.
 
-1. 1. 20 - 107
+1. 4. 20 - 108
 
 13
 
@@ -687,7 +687,7 @@ Bei Verhinderung der Kommissionssekretärin oder des Kommissionssekretärs besti
 obersten kantonalen Gerichte vertreten sind. Wahlen und Beschlüsse
 der Kommission bedürfen der Zustimmung der Mehrheit ihrer Mitglieder.
 
-1. 1. 20 - 107
+1. 4. 20 - 108
 
 15
 
@@ -773,7 +773,7 @@ c. die Paritätische Schlichtungsbehörde für Streitigkeiten nach dem
 Gleichstellungsgesetz.
 2 Es beaufsichtigt mittelbar oder unmittelbar die der Aufsicht der
 Bezirksgerichte unterstellten Behörden und Ämter. Es schafft besondere Inspektorate für die Aufsicht über die Notariate, die Grundbuchund Konkursämter sowie die Gemeindeammann- und Betreibungsämter.
-1. 1. 20 - 107
+1. 4. 20 - 108
 
 17
 
@@ -863,7 +863,7 @@ tinnen und -anwälte.
 Staatsanwaltschaften, die Oberjugendanwaltschaft für sich und die
 Jugendanwaltschaften. Sie wachen über die Einhaltung der Offenlegungspflichten.
 
-1. 1. 20 - 107
+1. 4. 20 - 108
 
 19
 
@@ -955,7 +955,7 @@ in der Schweiz verfügen und
 c. sich während einer einjährigen Kandidatur bei einer Staatsanwaltschaft bewährt oder eine Fähigkeitsprüfung bestanden haben.
 2 Sie entscheidet auf Bericht und Antrag einer Prüfungskommission. Die für das Justizwesen zuständige Direktion ernennt die Mitglieder der Prüfungskommission.
 
-1. 1. 20 - 107
+1. 4. 20 - 108
 
 21
 
@@ -1040,7 +1040,7 @@ Zuständigkeit sowie in Gerichtsstandskonflikten vor dem Bundesstrafgericht.
 2 Sie kann die Aufgaben gemäss Abs. 1 lit. a einer Leitenden Staatsanwältin oder einem Leitenden Staatsanwalt übertragen. Die Aufgaben gemäss Abs. 1 lit. b kann sie im Einzelfall einer Staatsanwältin
 oder einem Staatsanwalt übertragen.
 
-1. 1. 20 - 107
+1. 4. 20 - 108
 
 23
 
@@ -1134,7 +1134,7 @@ Aufsicht der Oberstaatsanwaltschaft.
 3 Die Jugendanwältinnen und -anwälte stehen unter der Aufsicht
 der Oberjugendanwaltschaft.
 
-1. 1. 20 - 107
+1. 4. 20 - 108
 
 25
 
@@ -1236,7 +1236,7 @@ Ausstandsscheidet46
 begehren
 a. das Gericht, dem die betroffene Person angehört, wenn eine Gerichtsschreiberin oder ein Gerichtsschreiber betroffen ist,
 
-1. 1. 20 - 107
+1. 4. 20 - 108
 
 27
 
@@ -1332,7 +1332,7 @@ liche Sorge über minderjährige Personen unentgeltlich der Gemeinde, Meldepflic
 in der diese Personen als niedergelassen gemeldet sind. Die Meldung
 umfasst Namen und Adressen der sorgeberechtigten Personen.
 
-1. 1. 20 - 107
+1. 4. 20 - 108
 
 29
 
@@ -1435,7 +1435,7 @@ Erklärungen
 ammann amtlich zugestellt.
 a. Zulässigkeit
 
-1. 1. 20 - 107
+1. 4. 20 - 108
 
 31
 
@@ -1535,7 +1535,7 @@ ten Amtsstelle wesentliche Aufschlüsse geben können.
 und Umfang
 des Zugriffs
 
-1. 1. 20 - 107
+1. 4. 20 - 108
 
 33
 
@@ -1565,6 +1565,17 @@ oder privaten Interessen entgegenstehen,
 b. von Behörden und Dritten gemäss Art. 101 Abs. 2 und 3 sowie
 Art. 102 StPO und Art. 15 JStPO.
 
+Zugriff auf
+Daten der Statthalterämter,
+Übertretungsstrafbehörden
+der Gemeinden
+und Polizeien
+
+§ 151 e.63 Die Statthalterämter und die Polizeien sowie die Übertretungsstrafbehörden der Gemeinden und die Polizeien gewähren sich
+gegenseitig direkten elektronischen Zugriff auf Daten, einschliesslich
+Personendaten und besonderer Personendaten, von hängigen und abgeschlossenen Verfahren. Der Zugriff der berechtigten Amtsstelle ist
+auf die für ihre Aufgabenerfüllung notwendigen Daten beschränkt.
+
 C. Allgemeine Verfahrensvorschriften
 Entscheid
 über Ausstandsbegehren
@@ -1579,7 +1590,6 @@ Protokollführung
 Beizug einer Protokollführerin oder eines Protokollführers. Bei der
 Polizei, bei den Staatsanwaltschaften und Jugendanwaltschaften sowie
 bei den Übertretungsstrafbehörden kann die oder der Einvernehmende das Protokoll selbst führen.
-
 34
 
 GOG
@@ -1618,7 +1628,7 @@ a. Assistenzstaatsanwältinnen und -anwälten,
 b. stellvertretenden Jugendanwältinnen und -anwälten,
 c. sachverständigen Personen.
 
-1. 1. 20 - 107
+1. 4. 20 - 108
 
 35
 
@@ -1719,7 +1729,7 @@ und -anwälte, die gemäss Art. 231 Abs. 2 StPO die Fortsetzung der
 Sicherheitshaft beantragen, sind zur Berufungsanmeldung gemäss
 Art. 399 Abs. 1 StPO berechtigt.
 
-1. 1. 20 - 107
+1. 4. 20 - 108
 
 37
 
@@ -1818,7 +1828,7 @@ für die Bezirksgerichte und das Obergericht ganz oder teilweise zusammenfassen.
 Rechnungswesen zuständigen Stellen der Oberstaatsanwaltschaft, der
 Staatsanwaltschaften, der Oberjugendanwaltschaft und der Jugendanwaltschaften.
 
-1. 1. 20 - 107
+1. 4. 20 - 108
 
 39
 
@@ -1917,7 +1927,7 @@ a. nachträglich erhobenen Nichtigkeitsbeschwerden,
 b. eingereichten Revisionsbegehren gegen Entscheide des Kassationsgerichts.
 3 Das Obergericht entscheidet in Fünferbesetzung.
 
-1. 1. 20 - 107
+1. 4. 20 - 108
 
 41
 
@@ -2014,7 +2024,7 @@ Kraft seit 1. Januar 2017.
 56 Eingefügt durch Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 201304-19). In Kraft seit 1. Januar 2018.
 33
 
-1. 1. 20 - 107
+1. 4. 20 - 108
 
 43
 
@@ -2034,5 +2044,7 @@ Kraft seit 1. Januar 2020.
 Kraft seit 1. Januar 2020.
 62 Aufgehoben durch G vom 9. Dezember 2019 (OS 74, 593; ABl 2019-07-05).
 In Kraft seit 1. Januar 2020.
+63 Eingefügt durch G vom 28. Oktober 2019 (OS 75, 236; ABl 2018-06-01). In Kraft
+seit 1. Mai 2020.
 
 44
