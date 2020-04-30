@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/145"
 title: "Loi fédérale du 30 septembre 2016 sur les mesures de coercition à des fins d'assistance et les placements extrafamiliaux antérieurs à 1981 (LMCFA)"
 short: "LMCFA"
 lang: "fr"
-version: "2017-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/145/20170401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-145-20170401-fr-pdf-a.pdf"
+version: "2020-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/145/20200501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-145-20200501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Loi fédérale
 sur les mesures de coercition à des fins d’assistance et
 les placements extrafamiliaux antérieurs à 1981
 (LMCFA)
-du 30 septembre 2016 (Etat le 1er avril 2017)
+du 30 septembre 2016 (Etat le 1er mai 2020)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 122, al. 1, 124 et 173, al. 2, de la Constitution1,
@@ -34,11 +34,8 @@ But, champ d’application et objet
 
 sures de coercition à des fins d’assistance et des placements extrafamiliaux antérieurs
 à 1981 en Suisse.
-2 Elle
-
-s’applique également aux personnes touchées par des mesures qui, bien
+2 Elle s’applique également aux personnes touchées par des mesures qui, bien
 qu’ordonnées avant 1981, n’ont été exécutées qu’ultérieurement.
-
 3 Elle règle:
 
 a.
@@ -74,8 +71,7 @@ leur mandat et sous leur surveillance;
 
 b.
 
-placements extrafamiliaux: les placements d’enfants et d’adolescents en
-dehors de leurs familles, en Suisse, avant 1981, ordonnés par des autorités
+placements extrafamiliaux: les placements d’enfants et d’adolescents en dehors de leurs familles, en Suisse, avant 1981, ordonnés par des autorités ou
 
 RO 2016 753
 1
@@ -89,8 +85,7 @@ FF 2016 87
 
 Disp. complémentaires et d’ex. du CC
 
-ou effectués par des particuliers, dans des foyers ou des établissements, des
-familles nourricières, ou des exploitations artisanales ou agricoles;
+effectués par des particuliers, dans des foyers ou des établissements, des familles nourricières, ou des exploitations artisanales ou agricoles;
 c.
 
 personnes concernées: les personnes concernées par des mesures de coercition à des fins d’assistance ou des placements extrafamiliaux;
@@ -102,8 +97,7 @@ victimes: les personnes concernées qui ont subi une atteinte directe et grave
 notamment parce qu’elles ont été soumises:
 1. à des violences physiques ou psychiques,
 2. à des abus sexuels,
-3. au retrait de leur enfant sous contrainte et à la mise à disposition de
-celui-ci pour l’adoption,
+3. au retrait de leur enfant sous contrainte et à la mise à disposition de celui-ci pour l’adoption,
 4. à une médication ou des essais médicamenteux sous contrainte ou sans
 qu’elles en aient connaissance,
 5. à une stérilisation ou un avortement sous contrainte ou sans qu’elles en
@@ -141,7 +135,6 @@ et de la réparation de l’injustice qui leur a été faite.
 tort moral.
 3 La contribution de solidarité est versée sur demande.
 4 Toutes les victimes obtiennent le même montant. Les contributions versées sur une
-
 base volontaire à titre d’aide immédiate aux victimes se trouvant dans une situation
 financière précaire ne sont pas déduites de la contribution de solidarité.
 
@@ -153,7 +146,6 @@ extrafamiliaux antérieurs à 1981. LF
 211.223.13
 
 5 Le droit à la contribution de solidarité est individuel; il ne peut être ni légué ni
-
 cédé. Lorsqu’une victime meurt après avoir déposé sa demande, le montant tombe
 dans la masse successorale.
 6 Au surplus, sont applicables les règles suivantes:
@@ -172,11 +164,7 @@ en droit de la poursuite, elle est assimilée aux indemnités versées à titre 
 réparation morale au sens de l’art. 92, al. 1, ch. 9, de la loi fédérale du
 11 avril 1889 sur la poursuite pour dettes et la faillite5;
 
-c.
-
-elle n’entraîne aucune réduction des prestations de l’aide sociale ni des prestations au sens de la loi du 6 octobre 2006 sur les prestations complémentaires
-(LPC)6; l’art. 11, al. 1, let. b et c, LPC est réservé.
-
+c.6 elle n’entraîne aucune réduction des prestations de l’aide sociale ni des prestations au sens de la loi du 6 octobre 2006 sur les prestations complémentaires (LPC)7.
 Art. 5
 
 Demandes
@@ -197,24 +185,27 @@ Examen des demandes et décision
 tion de solidarité.
 2 Elle peut traiter des données sensibles au sens de l’art. 3, let. c, de la loi fédérale du
 
-19 juin 1992 sur la protection des données7 si cela est nécessaire à l’exécution de ses
+19 juin 1992 sur la protection des données8 si cela est nécessaire à l’exécution de ses
 tâches.
 3 Elle demande l’avis de la commission consultative (art. 18, al. 2) avant de prendre
 
 sa décision.
-4 Elle clôt le traitement des demandes au plus tard quatre ans après l’entrée en
+4 Elle clôt le traitement des demandes au plus tard quatre ans après l’entrée en vi-
 
-vigueur de la présente loi.
-
+gueur de la présente loi.
 3
 4
 5
 6
+
 7
+8
 
 RS 642.11
 RS 642.14
 RS 281.1
+Nouvelle teneur selon le ch. I de la LF du 20 déc. 2019 (Octroi de prestations complémentaires aux victimes), en vigueur depuis le 1er mai 2020 (RO 2020 1267;
+FF 2019 7651 7761).
 RS 831.30
 RS 235.1
 
@@ -276,7 +267,7 @@ ils sont inscrits comme revenus dans la comptabilité de la Confédération;
 
 b.
 
-ils sont affectés obligatoirement à la réalisation de la tâche définie conformément à l’art. 53 de la loi du 7 octobre 2005 sur les finances8.
+ils sont affectés obligatoirement à la réalisation de la tâche définie conformément à l’art. 53 de la loi du 7 octobre 2005 sur les finances9.
 
 Section 3
 
@@ -295,7 +286,7 @@ administrative, notamment sa durée et ses modalités.
 
 pour prendre des décisions défavorables aux personnes concernées.
 
-8
+9
 
 4
 
@@ -307,15 +298,16 @@ extrafamiliaux antérieurs à 1981. LF
 211.223.13
 
 3 Les autorités fédérales et cantonales fixent des délais de protection pour les dossiers
+
 contenant des données personnelles qui tiennent compte des intérêts légitimes des
 personnes concernées, de leurs proches et de la recherche.
 4 Les institutions qui ont été chargées de l’exécution de mesures de coercition à des
+
 fins d’assistance ou de placements extrafamiliaux et qui ne sont pas soumises aux lois
 cantonales sur l’information, la protection des données et l’archivage sont assujetties
 aux dispositions sur l’information, la protection des données et l’archivage du canton
 où elles ont leur siège. Ces institutions veillent à ce que leurs dossiers soient pris en
 charge, évalués, mis en valeur et conservés de manière appropriée.
-
 Art. 11
 
 Consultation des dossiers
@@ -367,7 +359,7 @@ archives cantonales soutiennent aussi les autres archives publiques et les
 institutions au sens de l’art. 10, al. 4, dans l’accomplissement de leurs obligations.
 Art. 13
 
-Epargne des personnes concernées
+Épargne des personnes concernées
 
 1 Les archives cantonales, d’autres archives publiques et les institutions au sens de
 
@@ -394,10 +386,9 @@ Art. 14
 
 de contact conseillent les personnes concernées et leurs proches; ils fournissent une
 aide immédiate et une aide à plus long terme au sens de l’art. 2, let. a et b, de la loi
-du 23 mars 2007 sur l’aide aux victimes (LAVI)9 aux personnes reconnues comme
+du 23 mars 2007 sur l’aide aux victimes (LAVI)10 aux personnes reconnues comme
 victimes par l’autorité compétente.
 2 Les points de contact soutiennent les personnes concernées dans la préparation et
-
 le dépôt de leur demande d’octroi de la contribution de solidarité.
 3 Les personnes concernées et leurs proches peuvent s’adresser au point de contact
 
@@ -408,22 +399,20 @@ un autre canton, il est indemnisé par ce dernier. L’art. 18, al. 2, LAVI est 
 
 Section 5
 
-Etude scientifique et information du public
+Étude scientifique et information du public
 
 Art. 15
 
-Etude scientifique
+Étude scientifique
 
 1 Le Conseil fédéral veille à ce que les mesures de coercition à des fins d’assistance et
 
 les placements extrafamiliaux antérieurs à 1981 fassent l’objet d’une étude scientifique
 complète.
 2 Une commission indépendante mène une étude scientifique sur les placements
-
 administratifs; elle tient compte ce faisant des autres mesures de coercition à des fins
 d’assistance et des autres placements extrafamiliaux.
 3 Les résultats de l’étude scientifique sont publiés. Les données personnelles sont
-
 rendues anonymes.
 4 L’autorité compétente, en collaboration avec la commission indépendante et les
 
@@ -433,7 +422,7 @@ l’utilisation des résultats de l’étude.
 
 a.
 
-9
+10
 
 6
 
@@ -489,8 +478,8 @@ Autorité compétente et commission consultative
 
 1 Le Conseil fédéral désigne l’autorité compétente au sens de la présente loi.
 2 Il institue la commission consultative (art. 6, al. 3). Les victimes et autres personnes
-concernées y sont représentées.
 
+concernées y sont représentées.
 Art. 19
 
 Dispositions d’exécution
@@ -532,35 +521,75 @@ Abrogation et modification d’autres actes
 
 1 La loi fédérale du 21 mars 2014 sur la réhabilitation des personnes placées par
 
-décision administrative10 est abrogée.
-2 …11
+décision administrative11 est abrogée.
+2 ...12
 
+Art. 21a13
+
+Dispositions transitoires de la modification du 20 décembre 2019
+
+1 L’art. 4, al. 6, let. c, dans sa version introduite par la modification du 20 décembre
+
+2019, s’applique également aux contributions de solidarité versées avant l’entrée en
+vigueur de cette modification.
+2 Les décisions portant sur des prestations complémentaires annuelles pour le calcul
+desquelles une contribution de solidarité est entrée en considération pour le calcul du
+revenu déterminant au sens de l’art. 11 LPC14 doivent, en dérogation à l’art. 53,
+al. 2, de la loi fédérale du 6 octobre 2000 sur la partie générale du droit des assurances sociales (LPGA)15, être reconsidérées si l’assuré en fait la demande et si la
+présente modification a pour effet d’augmenter le montant de la prestation complémentaire annuelle.
+3 En dérogation à l’art. 24 LPGA, le droit à des prestations complémentaires accor-
+
+dées rétroactivement en raison de la présente modification ne s’éteint pas.
 Art. 22
 
 Référendum et entrée en vigueur
 
 1 La présente loi est sujette au référendum.
 2 Elle est publiée dans la Feuille fédérale dès que l’initiative populaire «Réparation de
-
 l’injustice faite aux enfants placés de force et aux victimes de mesures de coercition
-prises à des fins d’assistance (initiative sur la réparation)» est retirée12 ou rejetée.
+prises à des fins d’assistance (initiative sur la réparation)» est retirée16 ou rejetée.
 3 S’il est établi dans les dix jours qui suivent l’échéance du délai référendaire qu’aucun
 référendum n’a abouti, elle entre en vigueur le premier jour du troisième mois suivant
 l’échéance du délai référendaire.
+
+11
+12
+13
+14
+15
+16
+
+8
+
+[RO 2014 2293]
+La mod. peut être consultée au RO 2017 753.
+Introduit par le ch. I de la LF du 20 déc. 2019 (Octroi de prestations complémentaires aux
+victimes), en vigueur depuis le 1er mai 2020 (RO 2020 1267; FF 2019 7651 7761).
+RS 831.30
+RS 830.1
+FF 2016 7710, 2017 707
+
+Mesures de coercition à des fins d’assistance et placements
+extrafamiliaux antérieurs à 1981. LF
+
+211.223.13
+
 4 S’il n’est établi qu’ultérieurement qu’aucun référendum n’a abouti, le Conseil fédéral
 
 fixe la date de l’entrée en vigueur.
 5 Si le référendum aboutit et que la loi est acceptée en votation populaire, elle entre
 
 en vigueur le jour suivant la validation des résultats de la votation.
-Date de l’entrée en vigueur: 1er avril 2017
+Date de l’entrée en vigueur: 1er avril 201717
+
+17
+
+Voir art. 22, al. 3
+
+9
+
+211.223.13
 
 10
-11
-12
 
-8
-
-[RO 2014 2293]
-La mod. peut être consultée au RO 2017 753.
-FF 2016 7710, 2017 707
+Disp. complémentaires et d’ex. du CC

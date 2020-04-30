@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/145"
 title: "Bundesgesetz vom 30. September 2016 über die Aufarbeitung der fürsorgerischen Zwangsmassnahmen und Fremdplatzierungen vor 1981 (AFZFG)"
 short: "AFZFG"
 lang: "de"
-version: "2017-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/145/20170401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-145-20170401-de-pdf-a.pdf"
+version: "2020-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/145/20200501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-145-20200501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Bundesgesetz
 über die Aufarbeitung der fürsorgerischen
 Zwangsmassnahmen und Fremdplatzierungen vor 1981
 (AFZFG)
-vom 30. September 2016 (Stand am 1. April 2017)
+vom 30. September 2016 (Stand am 1. Mai 2020)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 122 Absatz 1, 124 und 173 Absatz 2 der Bundesverfassung1,
@@ -67,6 +67,11 @@ fürsorgerische Zwangsmassnahmen: die vor 1981 in der Schweiz von Behörden vera
 Aufsicht vollzogenen Massnahmen zum Schutz oder zur Erziehung von
 Kindern, Jugendlichen oder Erwachsenen;
 
+b.
+
+Fremdplatzierung: die vor 1981 in der Schweiz von Behörden oder Privaten
+veranlasste Unterbringung von Kindern und Jugendlichen ausserhalb ihrer
+
 AS 2017 753
 1
 SR 101
@@ -79,13 +84,8 @@ BBl 2016 101
 
 Ergänzungs- und Ausführungserlasse zum ZGB
 
-b.
-
-Fremdplatzierung: die vor 1981 in der Schweiz von Behörden oder Privaten
-veranlasste Unterbringung von Kindern und Jugendlichen ausserhalb ihrer
 Familie in Heimen oder Anstalten, bei Kost- oder Pflegefamilien oder in
 gewerblichen oder landwirtschaftlichen Betrieben;
-
 c.
 
 Betroffene: von fürsorgerischen Zwangsmassnahmen oder Fremdplatzierungen betroffene Personen;
@@ -134,7 +134,10 @@ bestehen keine weitergehenden Ansprüche auf Entschädigung oder Genugtuung.
 
 Soforthilfe an Opfer in schwierigen finanziellen Verhältnissen ausbezahlt worden
 sind, werden nicht an den Solidaritätsbeitrag angerechnet.
+5 Der Anspruch auf den Solidaritätsbeitrag ist persönlich; er kann weder vererbt
 
+noch abgetreten werden. Stirbt ein Opfer nach Einreichung des Gesuchs, so fällt der
+Beitrag in die Erbmasse.
 2
 
 Aufarbeitung der fürsorgerischen Zwangsmassnahmen und
@@ -142,10 +145,6 @@ Fremdplatzierungen vor 1981. BG
 
 211.223.13
 
-5 Der Anspruch auf den Solidaritätsbeitrag ist persönlich; er kann weder vererbt
-
-noch abgetreten werden. Stirbt ein Opfer nach Einreichung des Gesuchs, so fällt der
-Beitrag in die Erbmasse.
 6 Für den Solidaritätsbeitrag gilt überdies Folgendes:
 
 a.
@@ -161,12 +160,9 @@ b.
 Er wird schuldbetreibungsrechtlich den Genugtuungsleistungen nach Artikel 92 Absatz 1 Ziffer 9 des Bundesgesetzes vom 11. April 18895 über
 Schuldbetreibung und Konkurs gleichgestellt.
 
-c.
-
-Er führt nicht zu einer Reduktion von Leistungen der Sozialhilfe und von
-Leistungen gemäss dem Bundesgesetz vom 6. Oktober 20066 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung
-(ELG); Artikel 11 Absatz 1 Buchstaben b und c ELG bleibt vorbehalten.
-
+c.6 Er führt nicht zu einer Reduktion von Leistungen der Sozialhilfe und von
+Leistungen gemäss dem Bundesgesetz vom 6. Oktober 20067 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung
+(ELG).
 Art. 5
 
 Gesuche
@@ -176,9 +172,9 @@ Gesuche
 nach Inkrafttreten dieses Gesetzes bei der zuständigen Behörde einzureichen. Auf
 Gesuche, die nach Ablauf dieser Frist eingereicht werden, wird nicht eingetreten.
 2 Die gesuchstellende Person muss glaubhaft machen, dass sie ein Opfer im Sinne
-
 dieses Gesetzes ist. Dazu legt sie dem Gesuch die Akten sowie weitere Unterlagen
 bei, die geeignet sind, ihre Opfereigenschaft zu belegen.
+
 Art. 6
 
 Prüfung der Gesuche und Entscheid
@@ -188,7 +184,7 @@ Prüfung der Gesuche und Entscheid
 des Solidaritätsbeitrags.
 2 Sie darf besonders schützenswerte Personendaten nach Artikel 3 Buchstabe c des
 
-Bundesgesetzes vom 19. Juni 19927 über den Datenschutz bearbeiten, soweit dies
+Bundesgesetzes vom 19. Juni 19928 über den Datenschutz bearbeiten, soweit dies
 für die Erfüllung ihrer Aufgabe erforderlich ist.
 3 Sie hört vor ihrem Entscheid die beratende Kommission (Art. 18 Abs. 2) an.
 4 Sie schliesst die Bearbeitung der Gesuche spätestens vier Jahre nach Inkrafttreten
@@ -200,10 +196,12 @@ dieses Gesetzes ab.
 5
 6
 7
+8
 
 SR 642.11
 SR 642.14
 SR 281.1
+Fassung gemäss Ziff. I des BG vom 20. Dez. 2019 (Gewährleistung der Ergänzungsleistungen an die Opfer), in Kraft seit 1. Mai 2020 (AS 2020 1267; BBl 2019 8081 8203).
 SR 831.30
 SR 235.1
 
@@ -219,7 +217,7 @@ Betrag, Festlegung und Auszahlung
 1 Der Solidaritätsbeitrag beträgt pro Opfer insgesamt höchstens 25 000 Franken. Er
 
 wird den Opfern ausbezahlt, deren Gesuch gutgeheissen wurde. Der Beitrag kann in
-zwei Teilzahlungen ausgerichtet werden.8
+zwei Teilzahlungen ausgerichtet werden.9
 2 Erfolgt die Ausrichtung des Beitrages in zwei Teilzahlungen, so werden für die
 
 Festlegung der ersten Teilzahlung die Höhe des Zahlungsrahmens und die Anzahl
@@ -266,7 +264,7 @@ Sie werden in der Rechnung des Bundes als Ertrag ausgewiesen.
 
 b.
 
-Sie sind zweckgebunden im Sinne von Artikel 53 des Finanzhaushaltgesetzes vom 7. Oktober 20059.
+Sie sind zweckgebunden im Sinne von Artikel 53 des Finanzhaushaltgesetzes vom 7. Oktober 200510.
 
 3. Abschnitt: Archivierung und Akteneinsicht
 Art. 10
@@ -277,8 +275,8 @@ Archivierung
 
 wahrung der Akten zu den fürsorgerischen Zwangsmassnahmen und den Fremdplatzierungen vor 1981. Der Bundesrat regelt die Einzelheiten der administrativen Aufbewahrung, namentlich die Dauer und die Modalitäten.
 
-8
 9
+10
 
 4
 
@@ -291,7 +289,6 @@ Fremdplatzierungen vor 1981. BG
 211.223.13
 
 2 Die Behörden des Bundes, der Kantone und der Gemeinden dürfen die Akten nicht
-
 für Entscheide zulasten der Betroffenen verwenden.
 3 Die Behörden des Bundes und der Kantone sehen für Akten mit Personendaten
 
@@ -308,7 +305,6 @@ Akteneinsicht
 
 sie betreffenden Akten. Nach ihrem Tod haben ihre Angehörigen dieses Recht.
 2 Soweit dies für wissenschaftliche Zwecke erforderlich ist, haben weitere Personen
-
 das Recht auf Zugang zu den Akten.
 3 Während laufender Schutzfrist wird Zugang zu den Akten nur gewährt, wenn eine
 
@@ -371,15 +367,12 @@ Betroffenen und, nach ihrem Tod, ihrer Angehörigen die erforderlichen Abklärun
 Beratung und Unterstützung durch kantonale Anlaufstellen
 Art. 14
 1 Die Kantone betreiben Anlaufstellen für die Betroffenen. Diese beraten Betroffene
-
 und ihre Angehörigen und leisten den Personen, die von der zuständigen Behörde als
 Opfer anerkannt werden, Soforthilfe sowie längerfristige Hilfe im Sinne von Artikel
-2 Buchstaben a und b des Opferhilfegesetzes vom 23. März 200710 (OHG).
+2 Buchstaben a und b des Opferhilfegesetzes vom 23. März 200711 (OHG).
 2 Die Anlaufstellen unterstützen Betroffene bei der Vorbereitung und Einreichung
-
 ihrer Gesuche um Gewährung des Solidaritätsbeitrags.
 3 Betroffene und ihre Angehörigen können sich an eine Anlaufstelle ihrer Wahl
-
 wenden.
 4 Erbringt ein Kanton Leistungen zugunsten von Personen mit Wohnsitz in einem
 
@@ -405,10 +398,15 @@ nendaten werden anonymisiert.
 
 sion und anderen Trägern der wissenschaftlichen Aufarbeitung für die Verbreitung
 und die Nutzung der Ergebnisse der wissenschaftlichen Aufarbeitung.
+5 Sie kann insbesondere die folgenden Massnahmen fördern:
 
-10
+a.
+
+11
 
 6
+
+Medienproduktionen, Ausstellungen und Vorträge zum Thema;
 
 SR 312.5
 
@@ -416,12 +414,6 @@ Aufarbeitung der fürsorgerischen Zwangsmassnahmen und
 Fremdplatzierungen vor 1981. BG
 
 211.223.13
-
-5 Sie kann insbesondere die folgenden Massnahmen fördern:
-
-a.
-
-Medienproduktionen, Ausstellungen und Vorträge zum Thema;
 
 b.
 
@@ -459,8 +451,8 @@ Zuständige Behörde und beratende Kommission
 
 1 Der Bundesrat bestimmt die zuständige Behörde im Sinne dieses Gesetzes.
 2 Er setzt die beratende Kommission (Art. 6 Abs. 3) ein. In dieser sind auch Opfer
-
 und andere Betroffene vertreten.
+
 Art. 19
 
 Ausführungsbestimmungen
@@ -496,21 +488,63 @@ Art. 21
 
 Aufhebung und Änderung anderer Erlasse
 
-1 Das Bundesgesetz vom 21. März 201411 über die Rehabilitierung administrativ
+1 Das Bundesgesetz vom 21. März 201412 über die Rehabilitierung administrativ
 
 versorgter Menschen wird aufgehoben.
-2 …12
+2 …13
 
+Art. 21a14
+
+Übergangsbestimmungen zur Änderung vom 20. Dezember 2019
+
+1 Artikel 4 Absatz 6 Buchstabe c in der Fassung der Änderung vom 20. Dezember
+
+2019 gilt auch für Solidaritätsbeiträge, die vor dem Inkrafttreten dieser Änderung
+ausbezahlt worden sind.
+2 Verfügungen über jährliche Ergänzungsleistungen, für deren Berechnung bei der
+
+Anrechnung der Einnahmen nach Artikel 11 ELG15 ein Solidaritätsbeitrag berücksichtigt worden ist, sind in Abweichung von Artikel 53 Absatz 2 des Bundesgesetzes
+vom 6. Oktober 200016 über den Allgemeinen Teil des Sozialversicherungsrechts
+(ATSG) auf Antrag der versicherten Person in Wiedererwägung zu ziehen, falls
+diese Änderung einen höheren Betrag der jährlichen Ergänzungsleistung zur Folge
+hat.
+3 In Abweichung von Artikel 24 ATSG erlischt der Anspruch auf Nachzahlung von
+
+Ergänzungsleistungen aufgrund dieser Änderung nicht.
 Art. 22
 
 Referendum und Inkrafttreten
 
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Es ist im Bundesblatt zu publizieren, sobald die Volksinitiative «Wiedergutmachung für Verdingkinder und Opfer fürsorgerischer Zwangsmassnahmen (Wiedergutmachungsinitiative)» zurückgezogen13 oder abgelehnt worden ist.
-3 Steht zehn Tage nach Ablauf der Referendumsfrist fest, dass gegen das Gesetz kein
+2 Es
 
+ist im Bundesblatt zu publizieren, sobald die Volksinitiative «Wiedergutmachung für Verdingkinder und Opfer fürsorgerischer Zwangsmassnahmen (Wiedergutmachungsinitiative)» zurückgezogen17 oder abgelehnt worden ist.
+
+3 Steht zehn Tage nach Ablauf der Referendumsfrist fest, dass gegen das Gesetz kein
 Referendum zustande gekommen ist, so tritt es am ersten Tag des dritten Monats
 nach dem Ablauf der Referendumsfrist in Kraft.
+
+12
+13
+14
+15
+16
+17
+
+8
+
+[AS 2014 2293]
+Die Änderung kann unter AS 2017 753 konsultiert werden.
+Eingefügt durch Ziff. I des BG vom 20. Dez. 2019 (Gewährleistung der Ergänzungsleistungen an die Opfer), in Kraft seit 1. Mai 2020 (AS 2020 1267; BBl 2019 8081 8203).
+SR 831.30
+SR 830.1
+BBl 2016 7924, 2017 773
+
+Aufarbeitung der fürsorgerischen Zwangsmassnahmen und
+Fremdplatzierungen vor 1981. BG
+
+211.223.13
+
 4 Steht erst später fest, dass kein Referendum zustande gekommen ist, so bestimmt
 
 der Bundesrat das Inkrafttreten.
@@ -518,16 +552,16 @@ der Bundesrat das Inkrafttreten.
 
 angenommen, so tritt es am Tag nach der Erwahrung der Abstimmungsergebnisse in
 Kraft.
-Datum des Inkrafttretens: 1. April 201714
+Datum des Inkrafttretens: 1. April 201718
 
-11
-12
-13
-14
+18
 
-8
-
-[AS 2014 2293]
-Die Änderung kann unter AS 2017 753 konsultiert werden.
-BBl 2016 7924, 2017 773
 Siehe Art. 22 Abs. 3
+
+9
+
+211.223.13
+
+10
+
+Ergänzungs- und Ausführungserlasse zum ZGB
