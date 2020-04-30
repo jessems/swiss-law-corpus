@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "217.15"
 title: "Universitätsstatut"
 lang: "de"
-version: "2019-04-01"
-source: "https://www.lexfind.ch/tolv/74985/de"
+version: "2020-05-01"
+source: "https://www.lexfind.ch/tolv/187946/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14898"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 217.15
 
 Universitätsstatut
-vom 25. Oktober 2010 (Stand 1. April 2019)
+vom 25. Oktober 2010 (Stand 1. Mai 2020)
 
 Der Universitätsrat der Universität St.Gallen
 erlässt
@@ -32,21 +32,21 @@ Bezeichnung
 Die Bezeichnung der Universität in deutscher, französischer, italienischer, rätoromanischer und englischer Sprache lautet:
 1
 
-«Universität St.Gallen – Hochschule für Wirtschafts-, Rechts- und Sozialwissenschaften sowie Internationale Beziehungen (HSG);
+«Universität St.Gallen – Hochschule für Wirtschafts-, Rechts- und Sozialwissenschaften, Internationale Beziehungen und Informatik (HSG);*
 2
 
-Université de Saint-Gall – Ecole des Hautes Etudes Economiques, Juridiques, Sociales et des Affaires Internationales;
+Université de Saint-Gall – Ecole des Hautes Etudes Economiques, Juridiques, Sociales, des Affaires Internationales et de l’Informatique;*
 3
 
-Università di San Gallo – Scuola di Alti Studi Economici, Giuridici, Sociali e di
-Affari Internazionali;
+Università di San Gallo – Scuola di Alti Studi Economici, Giuridici e Sociali, di
+Relazioni Internazionali e Informatica;*
 4
 
-Universitad da Son Gagl – Scol'Aulta per Scienzas Economicas, Giuridicas, Socialas e Affers Internaziunels;
+Universitad da Son Gagl – Scol'Aulta per Scienzas Economicas, Giuridicas, Socialas, Affers Internaziunels e Informatica;*
 5
 
 University of St.Gallen – School of Management, Economics, Law, Social
-Sciences and International Affairs.»
+Sciences, International Affairs and Computer Science.»*
 6
 
 Art. 2
@@ -101,7 +101,8 @@ a) Betriebswirtschaftliche Abteilung (School of Management);
 b) Finanzwirtschaftliche Abteilung (School of Finance);
 c) Volkswirtschaftliche und Politikwissenschaftliche Abteilung (School of Economics and Political Science);
 d) Rechtswissenschaftliche Abteilung (Law School);
-e) Kultur- und sozialwissenschaftliche Abteilung (School of Humanities and Social Sciences).
+e)* Kultur- und sozialwissenschaftliche Abteilung (School of Humanities and Social Sciences);
+f)* Abteilung für Informatik (School of Computer Science).
 1
 
 Art. 5
@@ -142,7 +143,7 @@ Art. 7
 Grundsatz
 
 Die Universität lehrt und forscht in Wirtschafts-, Rechts-, Sozial-, Kultur- und
-Politikwissenschaften.
+Politikwissenschaften sowie Informatik.*
 1
 
 Die Universität kann in Kooperation mit anderen Hochschulen in Humanmedizin lehren und forschen.*
@@ -243,7 +244,7 @@ Art. 15
 
 Grundsatz
 
-Die Universität macht Lehrangebote in Wirtschafts-, Rechts-, Sozial- und Kulturwissenschaften sowie in internationalen Beziehungen und Humanmedizin.*
+Die Universität macht Lehrangebote in Wirtschafts-, Rechts-, Sozial- und Kulturwissenschaften sowie in internationalen Beziehungen, Humanmedizin und Informatik.*
 1
 
 Art. 16
@@ -253,12 +254,12 @@ Ausbildungsstufen
 Ausbildungsstufen sind:
 a) Bachelor-Stufe, bestehend aus:
 1. Assessmentjahr;
-2. Bachelor-Ausbildung;
 1
 
 4
 
 217.15
+2. Bachelor-Ausbildung;
 b) Master-Stufe;
 c) Doktorats-Stufe.
 Art. 17
@@ -286,7 +287,8 @@ Unterrichtssprache
 
 Die Unterrichtssprache ist deutsch. In einzelnen Lehrveranstaltungen, Studienschwerpunkten und Programmen kann der Unterricht gemäss Grundlehrplan ab
 dem fünften Semester in einer anderen Landessprache oder, soweit in einem Fachbereich in Lehre und Forschung üblich, in Englisch durchgeführt werden. Ein entsprechender Unterricht ist auch in einem früheren Semester möglich, wenn ein
-ebenbürtiges Lehrangebot in deutscher Sprache besteht.
+ebenbürtiges Lehrangebot in deutscher Sprache besteht. Im Studienschwerpunkt
+Informatik ist die Unterrichtssprache teilweise Englisch.*
 1
 
 Im Wahl- und Pflichtwahlbereich kann der Unterricht in einer andern Landessprache oder in Englisch durchgeführt werden, soweit dies in einem Fachbereich
@@ -307,12 +309,12 @@ d) Privatdozentin oder Privatdozent.
 Wer über ein Doktorat sowie über die erforderliche wissenschaftliche und didaktische Eignung verfügt, kann habilitiert werden und den Grad einer Privatdozentin oder eines Privatdozenten erlangen.
 2
 
-Einzelheiten regeln die Prüfungsordnungen sowie die Promotions- und Habilitationsordnung.
-3
-
 5
 
 217.15
+Einzelheiten regeln die Prüfungsordnungen sowie die Promotions- und Habilitationsordnung.
+3
+
 Art. 20
 
 Ehrungen: Ehrendoktorin oder Ehrendoktor und Ehrensenatorin oder
@@ -374,12 +376,12 @@ Zertifikatsprogramme, Seminare und Kurse
 In den Zertifikatsprogrammen werden Zertifikate verliehen, in den übrigen Seminaren und Kursen Teilnahmebestätigungen ausgestellt.
 1
 
-Die Veranstaltungsanbieter entscheiden im Rahmen der universitären Richtlinien selbständig über diese Angebote.
-2
-
 6
 
 217.15
+Die Veranstaltungsanbieter entscheiden im Rahmen der universitären Richtlinien selbständig über diese Angebote.
+2
+
 Art. 25
 
 Weiterbildungskommission
@@ -2363,9 +2365,19 @@ Richtlinien des Senates über das Tenure-Track-Verfahren an der Universität St.
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 1, Abs. 2
+Art. 1, Abs. 3
+Art. 1, Abs. 4
+Art. 1, Abs. 5
+Art. 1, Abs. 6
+Art. 4, Abs. 1, e)
+Art. 4, Abs. 1, f)
 Art. 5, Abs. 1
+Art. 7, Abs. 1
 Art. 7, Abs. 1bis
 Art. 15, Abs. 1
+Art. 15, Abs. 1
+Art. 18, Abs. 1
 Art. 19, Abs. 1, a)
 Art. 19, Abs. 1, b)
 Art. 19, Abs. 1, c)
@@ -2391,19 +2403,21 @@ Art. 46, Abs. 2
 Art. 50, Abs. 1
 Art. 50, Abs. 3
 Art. 50, Abs. 3
-Art. 50, Abs. 4
-Art. 60, Abs. 1, abis)
-Art. 61, Abs. 1
-Art. 70
-Art. 70a
-Art. 72
-Art. 72a
-Art. 92, Abs. 1, cbis)
 
 Änderungstyp
 Grunderlass
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -2430,20 +2444,22 @@ geändert
 geändert
 geändert
 geändert
-geändert
-eingefügt
-geändert
-Artikeltitel geändert
-eingefügt
-Artikeltitel geändert
-eingefügt
-eingefügt
 
 nGS-Fundstelle
 46–4
+2020-023
+2020-023
+2020-023
+2020-023
+2020-023
+2020-023
+2020-023
+2019-033
+2020-023
 2019-033
 2019-033
-2019-033
+2020-023
+2020-023
 2019-033
 2019-033
 2019-033
@@ -2465,9 +2481,19 @@ nGS-Fundstelle
 
 Erlassdatum
 25.10.2010
+16.03.2020
+16.03.2020
+16.03.2020
+16.03.2020
+16.03.2020
+16.03.2020
+16.03.2020
+14.01.2019
+16.03.2020
 14.01.2019
 14.01.2019
-14.01.2019
+16.03.2020
+16.03.2020
 14.01.2019
 14.01.2019
 14.01.2019
@@ -2489,9 +2515,19 @@ Erlassdatum
 
 Vollzugsbeginn
 01.01.2011
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.04.2019
+01.05.2020
 01.04.2019
 01.04.2019
-01.04.2019
+01.05.2020
+01.05.2020
 01.04.2019
 01.04.2019
 01.04.2019
@@ -2518,20 +2554,12 @@ Vollzugsbeginn
 2019-033
 2017-035
 2019-033
-2019-033
-2017-035
-2017-035
-2019-033
 
 13.03.2017
 13.03.2017
 10.12.2018
 13.03.2017
 14.01.2019
-13.03.2017
-14.01.2019
-14.01.2019
-13.03.2017
 13.03.2017
 14.01.2019
 
@@ -2542,33 +2570,19 @@ Vollzugsbeginn
 01.04.2019
 01.06.2017
 01.04.2019
-01.04.2019
-01.06.2017
-01.06.2017
-01.04.2019
-
-2019-033
-2019-033
-
-14.01.2019
-14.01.2019
-
-01.04.2019
-01.04.2019
-
-2019-033
-2019-033
-
-14.01.2019
-14.01.2019
-
-01.04.2019
-01.04.2019
 
 41
 
 217.15
 Bestimmung
+Art. 50, Abs. 4
+Art. 60, Abs. 1, abis)
+Art. 61, Abs. 1
+Art. 70
+Art. 70a
+Art. 72
+Art. 72a
+Art. 92, Abs. 1, cbis)
 Art. 104, Abs. 1, abis)
 Art. 109
 Art. 110
@@ -2587,6 +2601,14 @@ Art. 133a
 Art. 134bis
 
 Änderungstyp
+geändert
+eingefügt
+geändert
+Artikeltitel geändert
+eingefügt
+Artikeltitel geändert
+eingefügt
+eingefügt
 eingefügt
 Artikeltitel geändert
 Artikeltitel geändert
@@ -2605,13 +2627,45 @@ eingefügt
 eingefügt
 
 nGS-Fundstelle
+2019-033
+2017-035
 2017-035
 2019-033
 
-Erlassdatum Vollzugsbeginn
-13.03.2017
-01.06.2017
+Erlassdatum
 14.01.2019
+13.03.2017
+13.03.2017
+14.01.2019
+
+Vollzugsbeginn
+01.04.2019
+01.06.2017
+01.06.2017
+01.04.2019
+
+2019-033
+2019-033
+
+14.01.2019
+14.01.2019
+
+01.04.2019
+01.04.2019
+
+2019-033
+2019-033
+2017-035
+2019-033
+
+14.01.2019
+14.01.2019
+13.03.2017
+14.01.2019
+
+01.04.2019
+01.04.2019
+01.06.2017
 01.04.2019
 
 2019-033
@@ -2700,37 +2754,10 @@ Art. 43
 Art. 44
 
 13.03.2017
-13.03.2017
-13.03.2017
-13.03.2017
-13.03.2017
-13.03.2017
-13.03.2017
-13.03.2017
-10.12.2018
-14.01.2019
 
 01.06.2017
-01.06.2017
-01.06.2017
-01.06.2017
-01.06.2017
-01.06.2017
-01.06.2017
-01.06.2017
-01.01.2019
-01.04.2019
 
 Art. 44, Abs. 1
-Art. 44, Abs. 3bis
-Art. 46, Abs. 2
-Art. 50, Abs. 3
-Art. 60, Abs. 1, abis)
-Art. 61, Abs. 1
-Art. 104, Abs. 1, abis)
-Art. 134bis
-Art. 45, Abs. 2
-Art. 5, Abs. 1
 
 42
 
@@ -2746,15 +2773,6 @@ geändert
 aufgehoben
 Artikeltitel geändert
 geändert
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
 
 nGS-Fundstelle
 46–4
@@ -2768,18 +2786,18 @@ nGS-Fundstelle
 2017-035
 2017-035
 2017-035
-2017-035
-2017-035
-2017-035
-2017-035
-2017-035
-2017-035
-2017-035
-2019-022
-2019-033
 
 217.15
 Erlassdatum
+13.03.2017
+13.03.2017
+13.03.2017
+13.03.2017
+13.03.2017
+13.03.2017
+13.03.2017
+10.12.2018
+14.01.2019
 14.01.2019
 14.01.2019
 14.01.2019
@@ -2797,6 +2815,15 @@ Erlassdatum
 14.01.2019
 
 Vollzugsbeginn
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.01.2019
+01.04.2019
 01.04.2019
 01.04.2019
 01.04.2019
@@ -2814,6 +2841,15 @@ Vollzugsbeginn
 01.04.2019
 
 Bestimmung
+Art. 44, Abs. 3bis
+Art. 46, Abs. 2
+Art. 50, Abs. 3
+Art. 60, Abs. 1, abis)
+Art. 61, Abs. 1
+Art. 104, Abs. 1, abis)
+Art. 134bis
+Art. 45, Abs. 2
+Art. 5, Abs. 1
 Art. 7, Abs. 1bis
 Art. 15, Abs. 1
 Art. 19, Abs. 1, a)
@@ -2867,11 +2903,7 @@ Art. 110
 14.01.2019
 14.01.2019
 14.01.2019
-14.01.2019
-14.01.2019
 
-01.04.2019
-01.04.2019
 01.04.2019
 01.04.2019
 01.04.2019
@@ -2893,13 +2925,20 @@ Gliederungstitel 5.2.
 Art. 128a
 Art. 128b
 Art. 133, Abs. 2
-Art. 133, Abs. 3
-Art. 133a
 
 Änderungstyp
 eingefügt
 geändert
 geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -2928,11 +2967,16 @@ geändert
 eingefügt
 eingefügt
 geändert
-eingefügt
-eingefügt
 
 nGS-Fundstelle
-2019-033
+2017-035
+2017-035
+2017-035
+2017-035
+2017-035
+2017-035
+2017-035
+2019-022
 2019-033
 2019-033
 2019-033
@@ -2967,3 +3011,76 @@ nGS-Fundstelle
 2019-033
 
 43
+
+217.15
+Erlassdatum
+14.01.2019
+14.01.2019
+16.03.2020
+16.03.2020
+16.03.2020
+16.03.2020
+16.03.2020
+16.03.2020
+16.03.2020
+16.03.2020
+16.03.2020
+16.03.2020
+
+44
+
+Vollzugsbeginn
+01.04.2019
+01.04.2019
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+
+Bestimmung
+Art. 133, Abs. 3
+Art. 133a
+Art. 1, Abs. 2
+Art. 1, Abs. 3
+Art. 1, Abs. 4
+Art. 1, Abs. 5
+Art. 1, Abs. 6
+Art. 4, Abs. 1, e)
+Art. 4, Abs. 1, f)
+Art. 7, Abs. 1
+Art. 15, Abs. 1
+Art. 18, Abs. 1
+
+Änderungstyp
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+
+nGS-Fundstelle
+2019-033
+2019-033
+2020-023
+2020-023
+2020-023
+2020-023
+2020-023
+2020-023
+2020-023
+2020-023
+2020-023
+2020-023
