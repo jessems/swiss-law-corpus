@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.051"
 title: "Verordnung über die Harmonisierung amtlicher Register"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/131351/de"
+version: "2020-05-01"
+source: "https://www.lexfind.ch/tolv/188236/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23339"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Harmonisierung amtlicher Register (RegV)
-vom 12.03.2008 (Stand 01.01.2020)
+vom 12.03.2008 (Stand 01.05.2020)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 2 bis 4, 6, 14 und 15 des Gesetzes vom 28. November 2006
@@ -293,15 +293,17 @@ Datenabruf von GERES durch weitere Organisationseinheiten
 1
 Die folgenden Behörden haben im Rahmen ihrer Berechtigungen gemäss Anhang 1 im Abruf- oder Meldeverfahren Zugang auf die auf der GERES-Plattform bearbeiteten Daten: *
 a*
+
 b*
 
-im Aufgabenbereich der Staatskanzlei: der Fachbereich für politische
-Rechte und seine Beauftragten für die Ermöglichung der elektronischen
-Stimmabgabe,
+im Aufgabenbereich der Staatskanzlei:
+1. * der Fachbereich für politische Rechte und seine Beauftragten für die
+Ermöglichung der elektronischen Stimmabgabe,
+2. * das Amt für Zweisprachigkeit, Gesetzgebung und Ressourcen für die
+Wiederholung der Abstimmung der Gemeinde Moutier über ihre
+kantonale Zugehörigkeit.
 im Aufgabenbereich der Volkswirtschaftsdirektion:
 1. * das Amt für Landwirtschaft und Natur zwecks Erfüllung seiner Tierschutzaufgaben,
-2. * das Amt für Berner Wirtschaft, Geschäftsbereich Arbeitsvermittlung,
-zwecks Feststellung der Leistungsberechtigung bei Stellensuchenden.
 
 7
 
@@ -309,6 +311,15 @@ zwecks Feststellung der Leistungsberechtigung bei Stellensuchenden.
 
 c*
 
+d*
+
+1)
+2)
+3)
+4)
+
+2. * das Amt für Berner Wirtschaft, Geschäftsbereich Arbeitsvermittlung,
+zwecks Feststellung der Leistungsberechtigung bei Stellensuchenden.
 im Aufgabenbereich der Gesundheits- und Fürsorgedirektion:
 1. * Das Kantonsarztamt für die Beurteilung von Kostengutsprachegesuchen für ausserkantonale Behandlungen von krankenversicherten
 Personen mit Wohnsitz im Kanton gemäss Artikel 41 Absatz 3 des
@@ -335,15 +346,6 @@ Gewalt,
 gesetzlichen Aufgaben,
 4. * die Burgergemeinden Aarberg, Bern (inkl. Zünfte), Biel, Bözingen,
 Burgdorf und Thun für die Erfüllung ihrer Aufgaben im Sozialbereich,
-5. * die Kirchgemeinden und Gesamtkirchgemeinden der Landeskirchen
-für die Führung ihrer Mitglieder- und Stimmregister,
-
-d*
-
-1)
-2)
-3)
-4)
 
 SR 832.10
 SR 831.20
@@ -358,12 +360,12 @@ f*
 
 g*
 
-h*
-
 1)
 
 8
 
+5. * die Kirchgemeinden und Gesamtkirchgemeinden der Landeskirchen
+für die Führung ihrer Mitglieder- und Stimmregister,
 6. * das Amt für Sozialversicherungen für die Aufsicht im Bereich der obligatorischen Krankenpflegeversicherung und für den Vollzug der Prämienverbilligung,
 7. * die Ausgleichskasse des Kantons Bern zum Vollzug der Gesetzgebung in ihren Aufgabenbereichen.
 im Aufgabenbereich der Polizei- und Militärdirektion:
@@ -385,8 +387,6 @@ im Aufgabenbereich der Erziehungsdirektion:
 Evaluation und statistischer Erfassung des Bildungswesens,
 2. * das Amt für Zentrale Dienste der Erziehungsdirektion zur Bemessung der Ausbildungsbeiträge,
 3. * das Mittelschul- und Berufsbildungsamt zwecks Erhebung des Bedarfs an Brückenangeboten.
-im Aufgabenbereich der Justizbehörden:
-1. * die Zivil- und Strafgerichte sowie die Staatsanwaltschaft zur Erfassung der Daten von Verfahrensbeteiligten,
 
 BSG 551.1
 
@@ -394,6 +394,10 @@ BSG 551.1
 
 152.051
 
+h*
+
+im Aufgabenbereich der Justizbehörden:
+1. * die Zivil- und Strafgerichte sowie die Staatsanwaltschaft zur Erfassung der Daten von Verfahrensbeteiligten,
 2. * die Koordinationsstelle Strafregister und DNA der Justizleitung für
 Eintragungen im Strafregister-Informationssystem VOSTRA.
 i* …
@@ -432,16 +436,15 @@ die Kirch- und Gesamtkirchgemeinden,
 die Burgergemeinden,
 die burgerliche Kindes- und Erwachsenenschutzbehörde.
 
+152.051
+
+10
+
 2.4 Wohnungsnummer *
 Art. 14a * Administrative Wohnungsnummer
 1
 Die Gemeinden können eine administrative Wohnungsnummer vergeben und
 im Einwohnerregister (inkl. Fremdenkontrolle) führen.
-
-152.051
-
-10
-
 2
 
 Sie übermitteln die Nummer als «Wohnungsnummer des Kantons oder der
@@ -476,19 +479,7 @@ Art. 16
 1
 Die Aufsicht über die Gemeinden im Bereich der Gesetzgebung über die Harmonisierung der amtlichen Register richtet sich nach der Gemeindegesetzgebung.
 
-3. Zentrale Personenverwaltung (ZPV)
-Art. 17
-Zweck *
-1
-Die Zentrale Personenverwaltung (ZPV) dient dem Vollzug der Steuergesetzgebung und den in Artikel 18 Absatz 2 genannten Stellen zur Erfüllung ihrer gesetzlichen Aufgaben. *
-a*
-b*
-c*
 1)
-
-…
-…
-…
 
 SR 431.841
 
@@ -496,6 +487,14 @@ SR 431.841
 
 152.051
 
+3. Zentrale Personenverwaltung (ZPV)
+Art. 17
+Zweck *
+1
+Die Zentrale Personenverwaltung (ZPV) dient dem Vollzug der Steuergesetzgebung und den in Artikel 18 Absatz 2 genannten Stellen zur Erfüllung ihrer gesetzlichen Aufgaben. *
+a* …
+b* …
+c* …
 d* …
 2
 Anhang 2 nennt die in der ZPV geführten Daten und beschreibt die bestehenden Berechtigungsprofile. *
@@ -531,7 +530,13 @@ g1 * das Verwaltungsgericht,
 h * die Steuerrekurskommission,
 i * das Busseninkasso der Justizbehörden,
 k * das Strassenverkehrs- und Schifffahrtsamt.
+
+152.051
+
+12
+
 3
+
 Die den Stellen nach Absatz 1 und 2 zustehenden Berechtigungen sind im
 Anhang 3 geregelt. *
 a*
@@ -547,10 +552,6 @@ f*
 …
 …
 …
-
-152.051
-
-12
 
 Art. 19
 Benutzerkonten *
@@ -581,27 +582,27 @@ Informationssicherheit und Datenschutz *
 1
 Die SV betreibt die ZPV. Sie ist für deren Informationssicherheit und Datenschutz zuständig. Sie legt die Anforderungen für die Bearbeitung von Daten
 fest und ist verantwortlich für die Datenvernichtung. *
-a* …
-b* …
-2
-Die SV stellt durch technische und organisatorische Massnahmen sicher,
-dass nur berechtigte Stellen und Personen Zugriff erhalten. Sie kann hierzu
-Weisungen erlassen. Sie stellt insbesondere folgendes sicher: *
 a*
-
 b*
 
-Zugriffs- und Änderungsschutz: Eine sichere Authentisierung der berechtigten Personen und Stellen sowie eine detaillierte Beschreibung ihrer jeweiligen Lese- und Schreibrechte verhindert die unbefugte Kenntnisnahme, Bekannt- und Weitergabe sowie Veränderung der Daten der ZPV. Die
-Daten der ZPV werden ausschliesslich verschlüsselt übermittelt.
-Zugriffs- und Änderungskontrolle: Änderungen von Daten auf der ZPV sowie Lesezugriffe werden aufgezeichnet und kontrolliert.
+…
+…
 
 13
 
 152.051
 
-c*
+2
 
-Verfügbarkeit: Die Verträge mit der Betreiberin der ZPV sehen eine regelmässige Datensicherung vor. Sie gewährleisten, dass die ZPV dauernd
+Die SV stellt durch technische und organisatorische Massnahmen sicher,
+dass nur berechtigte Stellen und Personen Zugriff erhalten. Sie kann hierzu
+Weisungen erlassen. Sie stellt insbesondere folgendes sicher: *
+a*
+
+Zugriffs- und Änderungsschutz: Eine sichere Authentisierung der berechtigten Personen und Stellen sowie eine detaillierte Beschreibung ihrer jeweiligen Lese- und Schreibrechte verhindert die unbefugte Kenntnisnahme, Bekannt- und Weitergabe sowie Veränderung der Daten der ZPV. Die
+Daten der ZPV werden ausschliesslich verschlüsselt übermittelt.
+b * Zugriffs- und Änderungskontrolle: Änderungen von Daten auf der ZPV sowie Lesezugriffe werden aufgezeichnet und kontrolliert.
+c * Verfügbarkeit: Die Verträge mit der Betreiberin der ZPV sehen eine regelmässige Datensicherung vor. Sie gewährleisten, dass die ZPV dauernd
 und nach einem Ausfall rasch wieder verfügbar ist.
 3
 Die SV setzt und löscht auf schriftlichen Antrag der Betroffenen Sperrvermerke in der ZPV (Art. 10 Abs. 1 RegG). *
@@ -624,6 +625,10 @@ b* …
 Die Nutzung der ZPV ist grundsätzlich kostenlos. Die SV kann den Aufwand
 für besondere Dienstleistungen in Rechnung stellen. *
 
+152.051
+
+14
+
 4 Aufgaben des KAIO
 4.1 Im Allgemeinen
 Art. 22
@@ -638,6 +643,8 @@ c*
 d*
 e*
 f*
+g*
+h*
 
 ist es die für die Koordination, Durchführung und Qualitätskontrolle der
 Registerharmonisierung zuständige Stelle gemäss Artikel 9 RHG,
@@ -646,13 +653,6 @@ verwaltet es die Berechtigungen dieser Anwendung,
 …
 …
 besorgt es die Datenvernichtung auf der GERES-Plattform nach Massgabe des RegG,
-
-152.051
-g*
-h*
-
-14
-
 übermittelt es nach Massgabe der Bundes- und der besonderen Gesetzgebung Daten der GERES-Plattform an dazu berechtigte Stellen.
 …
 
@@ -661,10 +661,11 @@ Art. 22a * Datenbekanntgabe
 Das KAIO kann einzelfallweise im Rahmen der Artikel 10 oder 15 des Datenschutzgesetzes vom 19. Februar 1986 (KDSG1)) Daten aus der GERES-Plattform an Behörden bekannt geben. *
 2
 
-Es kann regelmässig bekannt geben:
-
 a
 
+b
+
+Es kann regelmässig bekannt geben:
 an die von der Gesundheits- und Fürsorgedirektion mit der Durchführung
 von Programmen zur Früherkennung von Brustkrebs durch Mammografie
 beauftragten Organisationen: Daten für die Kontaktaufnahme mit den
@@ -673,31 +674,11 @@ an das Amt für Bevölkerungsschutz, Sport und Militär: Zustelladressen
 von Kindern zum Zweck der Information über Programme im Bereich
 Sport und Gesundheit.
 
-b
-
 Art. 23
 Informationssicherheit und Datenschutz *
 1
 Das KAIO ist für Informationssicherheit und Datenschutz im Bereich der GERES-Plattform und des WAN verantwortlich. *
-2
-
-Es stellt durch technische und organisatorische Massnahmen insbesondere
-folgende Punkte sicher:
-a*
-
-b*
-
-c*
-
 1)
-
-Zugriffs- und Änderungsschutz: Eine sichere Authentisierung der berechtigten Personen und Stellen sowie eine detaillierte Beschreibung ihrer jeweiligen Lese- und Schreibrechte verhindert die unbefugte Kenntnisnahme, Bekannt- und Weitergabe sowie Veränderung der Daten der GERESPlattform. Die Daten der GERES-Plattform werden ausschliesslich verschlüsselt übermittelt.
-Zugriffs- und Änderungskontrolle: Alle Änderungen von Daten auf der GERES-Plattform sowie Lesezugriffe mit erhöhter Missbrauchsgefahr werden
-aufgezeichnet und mindestens vierteljährlich stichprobenweise auf Unregelmässigkeiten hin überprüft. Die Aufzeichnungen werden sechs Monate
-lang aufbewahrt.
-Verfügbarkeit: Die Verträge mit der Betreiberin der GERES-Plattform sehen eine regelmässige Datensicherung vor. Sie gewährleisten, dass die
-GERES-Plattform dauernd und nach einem Ausfall rasch wieder verfügbar
-ist.
 
 BSG 152.04
 
@@ -705,9 +686,20 @@ BSG 152.04
 
 152.051
 
-d*
+2
 
-Audits: Die Umsetzung der Massnahmen der Informationssicherheit und
+Es stellt durch technische und organisatorische Massnahmen insbesondere
+folgende Punkte sicher:
+a*
+
+Zugriffs- und Änderungsschutz: Eine sichere Authentisierung der berechtigten Personen und Stellen sowie eine detaillierte Beschreibung ihrer jeweiligen Lese- und Schreibrechte verhindert die unbefugte Kenntnisnahme, Bekannt- und Weitergabe sowie Veränderung der Daten der GERESPlattform. Die Daten der GERES-Plattform werden ausschliesslich verschlüsselt übermittelt.
+b * Zugriffs- und Änderungskontrolle: Alle Änderungen von Daten auf der GERES-Plattform sowie Lesezugriffe mit erhöhter Missbrauchsgefahr werden
+aufgezeichnet und mindestens vierteljährlich stichprobenweise auf Unregelmässigkeiten hin überprüft. Die Aufzeichnungen werden sechs Monate
+lang aufbewahrt.
+c * Verfügbarkeit: Die Verträge mit der Betreiberin der GERES-Plattform sehen eine regelmässige Datensicherung vor. Sie gewährleisten, dass die
+GERES-Plattform dauernd und nach einem Ausfall rasch wieder verfügbar
+ist.
+d * Audits: Die Umsetzung der Massnahmen der Informationssicherheit und
 des Datenschutzes wird regelmässig durch Dritte überprüft.
 3
 Es bestimmt die zu treffenden Massnahmen gestützt auf eine Risikoanalyse
@@ -736,7 +728,11 @@ GERES-Plattform zugelassen sind (Art. 27).
 Es orientiert sich bei der Umsetzung dieses Artikels an den Vorgaben des
 Bundes, am Stand der Technik und an etablierten technischen und fachlichen
 Standards.
+
+152.051
 5
+
+16
 
 Es macht die Weisungen nach diesem Artikel über das Internet zugänglich.
 
@@ -754,11 +750,6 @@ verpflichtet.
 
 Die Zertifizierung bestätigt, dass die geprüfte Version der Schnittstelle für die
 Datenübermittlung auf die GERES-Plattform tauglich und zugelassen ist.
-
-152.051
-
-16
-
 Art. 26
 Antragsberechtigung
 1
@@ -788,6 +779,10 @@ die Schnittstellenspezifikation für die GERES-Plattform in einer derjenigen
 Versionen, die auf der Website des KAIO als zugelassen gekennzeichnet
 sind.
 
+17
+
+152.051
+
 Art. 28
 Auflagen
 1
@@ -801,11 +796,6 @@ die Rechte an der Schnittstellensoftware oder der dazugehörenden
 Gemeinderegisterführungssoftware an Dritte übergehen.
 2
 Das KAIO kann die Zertifizierung mit weiteren Auflagen verbinden.
-
-17
-
-152.051
-
 Art. 29
 Entzug und Erlöschen
 1
@@ -834,6 +824,14 @@ vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung (Gebührenverordn
 oder dem Entzug der Zertifizierung ein besonderer Aufwand entsteht, den die
 Antragstellenden zu vertreten haben, namentlich wegen unzureichender Mitwirkung.
 
+1)
+
+BSG 154.21
+
+152.051
+
+18
+
 4.3 Verfügungen
 Art. 31
 1
@@ -847,8 +845,6 @@ f*
 g
 h
 
-1)
-
 den Zeitpunkt für Datenübernahmen (Art. 6) nach formloser Anhörung der
 Gemeinde,
 die erfolgte endgültige Datenübernahme,
@@ -859,12 +855,6 @@ die Umsetzung der Massnahmen der Informationssicherheit und des Datenschutzes (A
 die Nichterteilung oder den Entzug der Zertifizierung der Softwareschnittstelle (Art. 25 und 29),
 die Erteilung der Zertifizierung der Softwareschnittstelle unter zusätzlichen
 Auflagen (Art. 28 Abs. 2).
-
-BSG 154.21
-
-152.051
-
-18
 
 5 Übergangs- und Schlussbestimmungen
 Art. 32 *
@@ -891,7 +881,11 @@ Folgende Erlasse werden geändert:
 2.
 3.
 4.
-5.
+1)
+2)
+
+3)
+4)
 
 Verordnung vom 18. Juni 1986 über Niederlassung und Aufenthalt der
 Schweizer (VNA1)):
@@ -899,6 +893,18 @@ Verordnung vom 19. Juli 1972 über Aufenthalt und Niederlassung der
 Ausländer2):
 Verordnung vom 10. Dezember 1980 über das Stimmregister 3):
 Verordnung vom 18. Oktober 1995 über die Organisation und die Aufgaben der Finanzdirektion (Organisationsverordnung FIN, OrV FIN 4)):
+BSG 122.161
+Aufgehoben durch EinführungsV vom 14. 10. 2009 zum Ausländer - und zum Asylgesetz, BSG
+122.201
+BSG 141.113
+BSG 152.221.171
+
+19
+
+152.051
+
+5.
+
 Verordnung vom 19. Oktober 1994 über die Entschädigung der Gemeinden für die Registerführung im Kirchenwesen5):
 
 Art. 37
@@ -910,24 +916,6 @@ Art. 38
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Juni 2008 in Kraft.
-
-1)
-2)
-
-3)
-4)
-5)
-
-BSG 122.161
-Aufgehoben durch EinführungsV vom 14. 10. 2009 zum Ausländer - und zum Asylgesetz, BSG
-122.201
-BSG 141.113
-BSG 152.221.171
-BSG 415.11
-
-19
-
-152.051
 
 T1 Übergangsbestimmungen der Änderung vom 30.06.2010 *
 Art. T1-1 *
@@ -948,6 +936,10 @@ Der Staatsschreiber: Nuspliger
 
 Vom Eidgenössischen Departement des Innern zur Kenntnis genommen am 8.
 Mai 2008.
+
+5)
+
+BSG 415.11
 
 152.051
 
@@ -2147,6 +2139,8 @@ Inkrafttreten
 20.11.2019
 20.11.2019
 20.11.2019
+22.04.2020
+22.04.2020
 
 01.01.2020
 01.01.2020
@@ -2156,6 +2150,16 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2020
+01.05.2020
+01.05.2020
+
+22.04.2020
+
+01.05.2020
+
+22.04.2020
+
+01.05.2020
 
 Element
 Art. 14 Abs. 1, e,
@@ -2173,6 +2177,12 @@ Art. 23
 Art. 23 Abs. 1
 Art. 23 Abs. 2, d
 Art. 31 Abs. 1, f
+Art. 14 Abs. 1, a
+Art. 14 Abs. 1, a,
+1.
+Art. 14 Abs. 1, a,
+2.
+Anhang 1
 
 Änderung
 geändert
@@ -2198,6 +2208,8 @@ Titel geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
 
 19-033
 19-080
@@ -2207,6 +2219,16 @@ geändert
 19-080
 19-080
 19-080
+20-036
+20-036
+
+eingefügt
+
+20-036
+
+Inhalt geändert
+
+20-036
 
 152.051
 
@@ -2241,6 +2263,11 @@ Art. 14
 Art. 14 Abs. 1
 Art. 14 Abs. 1
 Art. 14 Abs. 1, a
+Art. 14 Abs. 1, a
+Art. 14 Abs. 1, a,
+1.
+Art. 14 Abs. 1, a,
+2.
 Art. 14 Abs. 1, b
 Art. 14 Abs. 1, b,
 1.
@@ -2250,12 +2277,6 @@ Art. 14 Abs. 1, c
 Art. 14 Abs. 1, c
 Art. 14 Abs. 1, c,
 1.
-Art. 14 Abs. 1, c,
-2.
-Art. 14 Abs. 1, c,
-3.
-Art. 14 Abs. 1, c,
-4.
 
 Beschluss
 12.03.2008
@@ -2285,8 +2306,8 @@ Beschluss
 09.12.2015
 22.08.2018
 09.12.2015
-09.12.2015
-09.12.2015
+22.04.2020
+22.04.2020
 
 Inkrafttreten
 01.06.2008
@@ -2316,8 +2337,8 @@ Inkrafttreten
 01.02.2016
 01.12.2018
 01.02.2016
-01.02.2016
-01.02.2016
+01.05.2020
+01.05.2020
 
 Änderung
 Erstfassung
@@ -2378,6 +2399,26 @@ BAG-Fundstelle
 16-001
 18-060
 16-001
+20-036
+20-036
+
+22.04.2020
+
+01.05.2020
+
+eingefügt
+
+20-036
+
+09.12.2015
+09.12.2015
+
+01.02.2016
+01.02.2016
+
+geändert
+eingefügt
+
 16-001
 16-001
 
@@ -2405,32 +2446,14 @@ eingefügt
 16-001
 16-001
 
-09.12.2015
-
-01.02.2016
-
-eingefügt
-
-16-001
-
-09.12.2015
-
-01.02.2016
-
-eingefügt
-
-16-001
-
-09.12.2015
-
-01.02.2016
-
-eingefügt
-
-16-001
-
 27
 Element
+Art. 14 Abs. 1, c,
+2.
+Art. 14 Abs. 1, c,
+3.
+Art. 14 Abs. 1, c,
+4.
 Art. 14 Abs. 1, c,
 5.
 Art. 14 Abs. 1, c,
@@ -2471,12 +2494,6 @@ Art. 14 Abs. 1, e,
 Art. 14 Abs. 1, f
 Art. 14 Abs. 1, f
 Art. 14 Abs. 1, g
-Art. 14 Abs. 1, g,
-1.
-Art. 14 Abs. 1, g,
-2.
-Art. 14 Abs. 1, g,
-3.
 
 152.051
 Beschluss
@@ -2489,6 +2506,30 @@ Inkrafttreten
 eingefügt
 
 BAG-Fundstelle
+16-001
+
+09.12.2015
+
+01.02.2016
+
+eingefügt
+
+16-001
+
+09.12.2015
+
+01.02.2016
+
+eingefügt
+
+16-001
+
+09.12.2015
+
+01.02.2016
+
+eingefügt
+
 16-001
 
 09.12.2015
@@ -2634,41 +2675,27 @@ eingefügt
 29.10.2014
 09.12.2015
 09.12.2015
-09.12.2015
 
 01.01.2015
 01.02.2016
 01.02.2016
-01.02.2016
 
 geändert
 geändert
 geändert
-eingefügt
 
 14-99
 16-001
 16-001
-16-001
-
-09.12.2015
-
-01.02.2016
-
-eingefügt
-
-16-001
-
-09.12.2015
-
-01.02.2016
-
-eingefügt
-
-16-001
 
 152.051
 Element
+Art. 14 Abs. 1, g,
+1.
+Art. 14 Abs. 1, g,
+2.
+Art. 14 Abs. 1, g,
+3.
 Art. 14 Abs. 1, h
 Art. 14 Abs. 1, h,
 1.
@@ -2708,28 +2735,46 @@ Art. 14 Abs. 3
 Titel 2.4
 Art. 14a
 Art. 15
-Art. 15 Abs. 1
-Art. 17
-Art. 17 Abs. 1
-Art. 17 Abs. 1, a
-Art. 17 Abs. 1, b
-Art. 17 Abs. 1, c
 
 28
 Beschluss
 09.12.2015
-09.12.2015
 
 Inkrafttreten
 01.02.2016
-01.02.2016
 
 Änderung
-geändert
 eingefügt
 
 BAG-Fundstelle
 16-001
+
+09.12.2015
+
+01.02.2016
+
+eingefügt
+
+16-001
+
+09.12.2015
+
+01.02.2016
+
+eingefügt
+
+16-001
+
+09.12.2015
+09.12.2015
+
+01.02.2016
+01.02.2016
+
+geändert
+eingefügt
+
+16-001
 16-001
 
 09.12.2015
@@ -2774,12 +2819,6 @@ eingefügt
 01.07.2009
 01.07.2009
 01.07.2009
-01.07.2009
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
 
 01.02.2016
 01.01.2012
@@ -2815,12 +2854,6 @@ eingefügt
 01.10.2009
 01.10.2009
 01.10.2009
-01.10.2009
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
 
 aufgehoben
 eingefügt
@@ -2856,12 +2889,6 @@ eingefügt
 geändert
 eingefügt
 Titel geändert
-geändert
-Titel geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
 
 16-001
 11-120
@@ -2897,15 +2924,15 @@ aufgehoben
 09-81
 09-81
 09-81
-09-81
-16-001
-16-001
-16-001
-16-001
-16-001
 
 29
 Element
+Art. 15 Abs. 1
+Art. 17
+Art. 17 Abs. 1
+Art. 17 Abs. 1, a
+Art. 17 Abs. 1, b
+Art. 17 Abs. 1, c
 Art. 17 Abs. 1, d
 Art. 17 Abs. 2
 Art. 17 Abs. 2, a
@@ -2945,15 +2972,15 @@ Art. 19 Abs. 1
 Art. 19 Abs. 1, a
 Art. 19 Abs. 1, b
 Art. 19 Abs. 1, c
-Art. 19 Abs. 2
-Art. 19 Abs. 2, a
-Art. 19 Abs. 2, b
-Art. 19 Abs. 3
-Art. 19 Abs. 4
-Art. 20
 
 152.051
 Beschluss
+01.07.2009
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
 09.12.2015
 09.12.2015
 09.12.2015
@@ -2993,14 +3020,14 @@ Beschluss
 09.12.2015
 09.12.2015
 09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
 
 Inkrafttreten
+01.10.2009
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
 01.02.2016
 01.02.2016
 01.02.2016
@@ -3040,14 +3067,14 @@ Inkrafttreten
 01.02.2016
 01.02.2016
 01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
 
 Änderung
+geändert
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
 aufgehoben
 geändert
 aufgehoben
@@ -3087,14 +3114,14 @@ geändert
 aufgehoben
 aufgehoben
 aufgehoben
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-Titel geändert
 
 BAG-Fundstelle
+09-81
+16-001
+16-001
+16-001
+16-001
+16-001
 16-001
 16-001
 16-001
@@ -3134,15 +3161,15 @@ BAG-Fundstelle
 16-001
 16-001
 16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
 
 152.051
 Element
+Art. 19 Abs. 2
+Art. 19 Abs. 2, a
+Art. 19 Abs. 2, b
+Art. 19 Abs. 3
+Art. 19 Abs. 4
+Art. 20
 Art. 20
 Art. 20 Abs. 1
 Art. 20 Abs. 1
@@ -3182,15 +3209,15 @@ Art. 27 Abs. 1, a
 Art. 31 Abs. 1
 Art. 31 Abs. 1, c
 Art. 31 Abs. 1, e
-Art. 31 Abs. 1, f
-Art. 32
-Art. 33
-Art. 34
-Art. 34 Abs. 1
-Art. 34 Abs. 3
 
 30
 Beschluss
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
 20.11.2019
 09.12.2015
 20.11.2019
@@ -3230,14 +3257,14 @@ Beschluss
 09.12.2015
 09.12.2015
 09.12.2015
-20.11.2019
-09.12.2015
-09.12.2015
-09.12.2015
-01.07.2009
-01.07.2009
 
 Inkrafttreten
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
 01.01.2020
 01.02.2016
 01.01.2020
@@ -3277,14 +3304,14 @@ Inkrafttreten
 01.02.2016
 01.02.2016
 01.02.2016
-01.01.2020
-01.02.2016
-01.02.2016
-01.02.2016
-01.10.2009
-01.10.2009
 
 Änderung
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+Titel geändert
 Titel geändert
 geändert
 geändert
@@ -3324,14 +3351,14 @@ geändert
 geändert
 geändert
 aufgehoben
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
 
 BAG-Fundstelle
+16-001
+16-001
+16-001
+16-001
+16-001
+16-001
 19-080
 16-001
 19-080
@@ -3371,18 +3398,18 @@ BAG-Fundstelle
 16-001
 16-001
 16-001
-19-080
-16-001
-16-001
-16-001
-09-81
-09-81
 
 31
 
 152.051
 
 Element
+Art. 31 Abs. 1, f
+Art. 32
+Art. 33
+Art. 34
+Art. 34 Abs. 1
+Art. 34 Abs. 3
 Art. 34 Abs. 5
 Art. 35
 Titel T1
@@ -3391,6 +3418,12 @@ Anhang 1
 Anhang 1
 
 Beschluss
+20.11.2019
+09.12.2015
+09.12.2015
+09.12.2015
+01.07.2009
+01.07.2009
 01.07.2009
 09.12.2015
 30.06.2010
@@ -3399,6 +3432,12 @@ Beschluss
 09.12.2015
 
 Inkrafttreten
+01.01.2020
+01.02.2016
+01.02.2016
+01.02.2016
+01.10.2009
+01.10.2009
 01.10.2009
 01.02.2016
 01.09.2010
@@ -3406,6 +3445,7 @@ Inkrafttreten
 01.01.2015
 01.02.2016
 
+Anhang 1
 Anhang 1
 Anhang 1
 Anhang 2
@@ -3415,6 +3455,7 @@ Anhang 3
 
 08.06.2016
 24.04.2019
+22.04.2020
 01.07.2009
 24.10.2012
 29.10.2014
@@ -3422,12 +3463,19 @@ Anhang 3
 
 01.08.2016
 01.01.2020
+01.05.2020
 01.10.2009
 01.01.2013
 01.01.2015
 01.02.2016
 
 Änderung
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
 eingefügt
 aufgehoben
 eingefügt
@@ -3440,10 +3488,17 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 Name und Inhalt
 geändert
 
 BAG-Fundstelle
+19-080
+16-001
+16-001
+16-001
+09-81
+09-81
 09-81
 16-001
 10-60
@@ -3452,6 +3507,7 @@ BAG-Fundstelle
 16-001
 16-042
 19-033
+20-036
 09-81
 12-96
 14-99
@@ -3722,12 +3778,8 @@ L
 L
 
 1.10
-Zivilstand
 M
 M
-L
-L
-L
 L
 L
 L
@@ -3738,14 +3790,8 @@ L
 L
 L
 
-1.11
-Datum Zivilstandsänderung
 M
 M
-L
-L
-L
-L
 L
 L
 L
@@ -3754,11 +3800,8 @@ L
 L
 L
 
-1.12
 M
 M
-L
-L
 L
 L
 L
@@ -3774,14 +3817,23 @@ L
 L
 
 1.14
+Zivilstand
+Datum Zivilstandsänderung
 Datum der Trennung
 Auflösungsgrund (in eingetragenen Partnerschaft)
 Trennung
+
+1.11
+
+1.12
 
 1.13
 
 M
 M
+L
+L
+L
 L
 L
 L
@@ -3837,19 +3889,24 @@ M
 L
 L
 L
-L
 
 2.5
+
 Anderer Name
+Amtlicher Name Mutter
+bei der Geburt
+Amtlicher Name Vater bei
+der Geburt
+Adressdaten (Niederl.,
+Aufenthalt oder
+And.Wohnsitz)
 M
 M
-L
 L
 L
 L
 
 2.6
-Amtlicher Name Mutter bei der Geburt
 M
 M
 L
@@ -3889,33 +3946,7 @@ L
 L
 L
 
-3.1
-Amtlicher Name Vater bei der Geburt
-Adressdaten (Niederl., Aufenthalt oder And.Wohnsitz)
-EGID
-
 3
-
-M
-M
-L
-L
-L
-L
-L
-L
-L
-
-3.2
-EWID
-M
-M
-L
-L
-L
-L
-L
-L
 L
 
 L
@@ -3936,11 +3967,6 @@ L
 L
 
 L
-
-L
-L
-
-L
 L
 L
 L
@@ -3957,6 +3983,17 @@ L
 L
 
 L
+L
+
+L
+L
+L
+
+L
+
+L
+L
+L
 
 L
 
@@ -3971,21 +4008,20 @@ L
 L
 
 L
-
-L
-
 L
 
 L
 L
 
 L
-
 L
 
 L
 
 L
+
+L
+
 L
 
 L
@@ -4020,43 +4056,6 @@ L
 L
 
 L
-
-L
-
-L
-L
-L
-L
-L
-L
-L
-L
-L
-
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-
-L
-L
-L
-L
-L
-L
-L
-L
-
-L
-L
-
-L
 L
 
 L
@@ -4075,18 +4074,16 @@ L
 L
 
 L
-L
-L
 
 L
 
 L
-
 L
 L
 
-L
-L
+Amt für Zweisprachigkeit, Gesetzgebung und
+Ressourcen der Staatskanzlei
+
 L
 
 Bernische Krebsliga, Brustscreening
@@ -4116,7 +4113,7 @@ Generalsekretariat der ERZ
 
 Anhang 1 zu Artikel 2 Absatz 1 bis 3, Artikel 4 Absatz 5, Artikel 6 Absatz 1, Artikel 7 Absatz 2 und Artikel 14 Absatz 1
 
-(Stand 01.01.2020)
+(Stand01.05.2020)
 
 GERES-Berechtigungen
 
@@ -4126,6 +4123,23 @@ GERES-Berechtigungen
 29
 30
 31
+32
+
+L
+L
+L
+L
+L
+L
+L
+
+L
+L
+L
+L
+L
+L
+L
 
 L
 L
@@ -4145,25 +4159,12 @@ L
 L
 L
 L
-L
-
-L
-L
-L
-L
-L
-
-L
-L
-L
-L
 
 L
 L
 
 L
 
-L
 L
 L
 L
@@ -4180,24 +4181,15 @@ L
 L
 L
 L
-
-L
-L
-L
-
-L
-
-L
-
-L
-
 L
 
 L
 L
-
 L
-
+L
+L
+L
+L
 L
 L
 
@@ -4207,13 +4199,9 @@ L
 L
 L
 L
-
 L
 L
 L
-L
-L
-
 L
 L
 L
@@ -4221,31 +4209,30 @@ L
 L
 L
 L
-
 L
-
-L
-
-L
-
 L
 L
 
 L
-
+L
+L
+L
+L
+L
+L
+L
+L
+L
 L
 
 L
-
 L
-
 L
-
 L
-
-M
-
-M
+L
+L
+L
+L
 
 L
 
@@ -4263,10 +4250,27 @@ L
 
 L
 
-M
+L
 
-M
+L
+L
 
+L
+
+L
+L
+L
+L
+L
+
+L
+L
+L
+L
+
+L
+L
+L
 L
 
 L
@@ -4274,1198 +4278,522 @@ L
 L
 
 L
-
-L
-
-Status Staatsangehörigkeit
-
-M
-
-M
-
 L
 
 L
-
-Staatsangehörigkeit
-
-M
-
-M
-
 L
 
 L
-
 L
 
-4.3
-
-Heimatort
+L
+L
 
 M
-
 M
 
-L
-
-L
-
-L
-
-4.4
-
-Erwerbsdatum Heimatort
-
+3.3
+Haushaltart
+M
 M
 
+3.4
+Umzugsdatum
+M
 M
 
-L
-
-4.5
-
-Entlassungsdatum Heimatort
-
+3.5
 M
 
-M
-
-L
-
-L
-
-4.6
-
-Erwerbsgrund Heimatort
-
-M
-
-M
-
-L
-
-L
-
-4.7
-
-Name im ausländischen Pass
-
-M
-
-M
-
-4.8
-
-Ausländerbewilligung gültig bis
-
-M
-
-M
-
-L
-
-L
-
-4.9
-
-M
-
-M
-
-L
-
-L
-
-L
-
-L
-
-5.1
-
-Ausländerkategorie (Ausweis A, B, usw.)
-Beziehungen/Kindes- und Erwachsenenschutz
-Sorgerecht
-
-M
-
-M
-
-L
-
-L
-
-L
-
-L
-
-5.2
-
-Ehepartner / Eingetragene Partnerschaft
-
-M
-
-M
-
-L
-
-L
-
-L
-
-5.3
-
-Eltern
-
-M
-
-M
-
-L
-
-L
-
-L
-
-L
-
-5.4
-
-Pflegeeltern
-
-M
-
-M
-
-L
-
-L
-
-5.5
-
-Kinder
-
-M
-
-M
-
-L
-
-L
-
-L
-
-L
-
-5.6
-
-umfassende Beistandschaft (ZGB 398)
-
-M
-
-M
-
-L
-
-L
-
-5.7
-
-Vormund
-
-M
-
-M
-
-L
-
-5.8
-
-Vorsorgebeautragter
-
-M
-
-M
-
-L
-
-5.9
-
-Gesetzesgrundlage
-
-M
-
-M
-
-6
-
-Haushalt
-
-6.1
-
-M
-
-M
-
-7.1
-
-Personen im Haushalt
-Berufe (noch GERES-Attribut; wird
-mangels Datenintegrität nicht mehr
-erteilt)
-Beruf
-
-M
-
-M
-
-L
-
-7.2
-
-Arbeitgeber
-
-M
-
-M
-
-7.3
-
-Erwerbstätigkeit
-
-M
-
-M
-
-Einwoherkontrollbehörde einer bernischen Gemeinde
-
-3.7
-4
-
-Staatsangehörigkeit/Heimatort
-
-4.1
 4.2
+Adresse
+Weiterer Wohnsitz (Niederlassung/ Aufenthalt)
+Zustelladresse und Kontaktangaben
+Staatsangehörigkeit/Heimatort
+Status Staatsangehörigkeit
+Staatsangehörigkeit
 
 3.6
 
+3.7
+
+4
+
+4.1
+
+4.3
+
+4.4
+
+4.5
+
+4.6
+
+4.7
+
+4.8
+
+4.9
+
 5
 
-7
+5.1
 
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-L
-
-L
-
-L
-
-L
-
-L
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
+5.2
 
+5.6
 L
 
+M
 L
-
-L
-
-L
-
-L
-
 L
-
-L
-
 L
-
-L
-
 L
-
 L
-
 L
-
 L
-
 L
-
 L
 
+M
+M
 L
-
 L
-
 L
-
 L
-
 L
-
 L
-
 L
-
 L
 
+M
+M
 L
-
 L
-
 L
-
 L
-
 L
 
+M
+M
 L
-
 L
-
 L
-
 L
-
 L
-
 L
 
+M
+M
 L
-
 L
-
 L
-
 L
 L
-
 L
-
 L
-
 L
-
 L
 
+Heimatort
+M
+M
 L
-
 L
-
 L
-
 L
-
 L
-
 L
-
 L
-
 L
 
+M
+M
 L
-
 L
-
 L
-
-27
-
-28
-
-29
 
-30
-
-31
-
+M
+M
 L
-
 L
-
 L
 
+M
+M
 L
-
 L
 
+M
+M
 L
 
+M
+M
 L
-
 L
 
+M
+M
 L
-
 L
-
 L
-
 L
 
+M
+M
 L
-
 L
-
 L
-
 L
 
+M
+M
 L
-
 L
-
 L
 
+5.3
+Erwerbsdatum Heimatort
+Entlassungsdatum Heimatort
+Erwerbsgrund Heimatort
+Name im ausländischen
+Pass
+Ausländerbewilligung gültig bis
+Ausländerkategorie (Ausweis A, B, usw.)
+Beziehungen/Kindesund Erwachsenenschutz
+Sorgerecht
+Ehepartner / Eingetragene Partnerschaft
+Eltern
+M
+M
 L
-
 L
-
 L
-
 L
 
+5.4
+Pflegeeltern
+M
+M
 L
-
 L
 
+5.5
+M
+M
 L
 L
 
+M
+M
 L
-
 L
 
+5.7
+Kinder
+umfassende Beistandschaft (ZGB 398)
+Vormund
+M
+M
 L
 
+5.8
+Vorsorgebeautragter
+M
+M
 L
 
+5.9
+Gesetzesgrundlage
+M
+M
 L
-
 L
-
 L
 
 L
-
 L
-
 L
-
 L
-
 L
-
 L
-
 L
-
 L
-
 L
-
 L
-
 L
-
 L
-
 L
 
 L
-
 L
-
 L
-
 L
-
 L
-
 L
-
 L
-
 L
-
 L
-
 L
-
 L
-
 L
-
 L
-
 L
 
 L
-
 L
-
 L
-
 L
-
 L
-
 L
-
 L
-
 L
-
 L
 
 L
-
 L
-
 L
-
 L
-
 L
-
 L
-
 L
-
 L
-
 L
-
 L
-
 L
-
 L
-
 L
-
 L
-
 L
 
 L
-
 L
-
 L
-
 L
-
 L
-
 L
-
 L
-
 L
-
 L
-
 L
-
 L
-
 L
-
 L
-
 L
-
 L
-
 L
 
 L
-
 L
-
 L
-
 L
-
 L
 L
-
 L
-
 L
-
 L
-
 L
-
 L
-
 L
-
 L
 L
-
 L
-
 L
 
 L
-
 L
-
 L
-
 L
-
 L
-
 L
-
 L
-
 L
 
 L
-
 L
 
 L
 
-L
 L
-
-26
-
 L
 
 L
 
 L
-
-25
-
 L
-
 L
 
 L
-
-24
-
 L
-
 L
 
-L
 L
-
 L
-
 L
 
 L
-
 L
 
 L
 
-23
-
 L
-
 L
 
-L
+Amt für Zweisprachigkeit, Gesetzgebung und
+Ressourcen der Staatskanzlei
 
 L
-
-22
 
 Bernische Krebsliga, Brustscreening
 
 L
 
-L
-
-21
-
 Amt für Landwirtschaft und Natur
 
 L
-
-L
-
-20
 
 Amt für Justizvollzug
 
 L
 
-L
-
-19
-
 Zivil- und Strafgerichte
 
-M
-
-M
-
 L
-
-18a
 
 Regierungsstatthalterämter
 
 L
 
-18
-
 Generalsekretariat der ERZ
 
 L
-
-17
 
 Amt für Zentrale Dienste der ERZ
 
 L
 
-16
-
 Grundbuchämter
 
 L
-
-15
 
 Amt für Berner Wirtschaft
 
 L
 
-14
-
 Staatsanwaltschaft
 
 L
 
-M
-
-13
+L
 
 Strassenverkehrs- und Schifffahrtsamt
 
 L
 
-M
-
-Adresse
-Weiterer Wohnsitz (Niederlassung/ Aufenthalt)
-Zustelladresse und Kontaktangaben
-
-12
+L
 
 Listenspitäler, Patientenmanagement
 
 L
 
-Umzugsdatum
-
-3.5
-
-11
+L
 
 Universität Bern, Krebsregister
 
 L
 
-3.4
-
-10
-
 Mittelschul- und Berufsbildungsamt, Case Management Berufsbildung
 
-9
+L
 
 Mittelschul- und Berufsbildungsamt
 
-8
-
 L
 
 Kindes- und Erwachsenenschutzbehörde
 
-Abteilung für politische Rechte der Staatskanzlei
-inkl. Beauftragte
-
-7
+8
 
 Kantonsarztamt und Spitalamt
 
-Amt für Bevölkerungsschutz, Sport und Militär
-
-6
-
-L
-
-M
+7
 
 Sanitätsnotrufzentrale
 
-Amt für Migration und Personenstand
-
-5
-
-L
-
-M
+6
 
 Koordinationsstelle Strafregister und DNA
 
-Burgergemeinden
-
-4a
-
-L
-
-2
-
-Haushaltart
+5
 
 Amt für Sozialversicherungen
 
-Ausgleichskasse des Kantons Bern
+4a
+
+Stützpunkte der Mütter- und Väterberatung
 
 4
 
-L
+Kirchgemeinden und Gesamtkirchgemeinden
 
-1
+3
 
-3.3
+Kantonspolizei
 
-Stützpunkte der Mütter- und Väterberatung
+2b
+
+Abteilung für politische Rechte der Staatskanzlei
+inkl. Beauftragte
+
+Amt für Bevölkerungsschutz, Sport und Militär
+
+M
+
+EWID
+
+Amt für Migration und Personenstand
+
+M
+
+3.2
+
+Burgergemeinden
+
+2a
+
+Ausgleichskasse des Kantons Bern
+
+2
+
+EGID
 
 Steuerverwaltung des Kantons Bern Region
 Bern-Mittelland, EDA-Veranlagung
 
-3
+1
 
-L
-
-Merkmale
-
-Kirchgemeinden und Gesamtkirchgemeinden
+3.1
 
 Steuerverwaltung des Kantons Bern
 
-2b
+Einwoherkontrollbehörde einer bernischen Gemeinde, kantonsweit
 
-Nr.
-
-Kantonspolizei
+Merkmale
 
 Steuerbehörde einer bernischen Gemeinde
 
-2a
+Einwoherkontrollbehörde einer bernischen Gemeinde
+
+Nr.
+
+Regionale Sozialdienste, Gemeinden der Region
 
 Amt für Informatik und Organisation sowie Steuerverwaltung, Gemeindesupport
 
-Regionale Sozialdienste, Gemeinden der Region
-
+2
 152.051-A1
-Einwoherkontrollbehörde einer bernischen Gemeinde, kantonsweit
 
-2
-
-L
-
-L
-
-L
-
-L
-
-Einwoherkontrollbehörde einer bernischen Gemeinde
-Einwoherkontrollbehörde einer bernischen Gemeinde, kantonsweit
-Regionale Sozialdienste, Gemeinden der Region
-Steuerbehörde einer bernischen Gemeinde
-Steuerverwaltung des Kantons Bern
-Steuerverwaltung des Kantons Bern Region
-Bern-Mittelland, EDA-Veranlagung
-Ausgleichskasse des Kantons Bern
-Burgergemeinden
-Amt für Migration und Personenstand
-Amt für Bevölkerungsschutz, Sport und Militär
-Abteilung für politische Rechte der Staatskanzlei
-inkl. Beauftragte
-Kantonspolizei
-Kirchgemeinden und Gesamtkirchgemeinden
-Stützpunkte der Mütter- und Väterberatung
-Amt für Sozialversicherungen
-Koordinationsstelle Strafregister und DNA
-Sanitätsnotrufzentrale
-Kantonsarztamt und Spitalamt
-Kindes- und Erwachsenenschutzbehörde
-
-Nr.
-Merkmale
-1
-2
-2a
-2b
-3
-4
-4a
-5
-6
-7
-8
 9
 10
 11
@@ -5475,6 +4803,327 @@ Merkmale
 15
 16
 17
+18
+18a
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+
+L
+L
+L
+L
+L
+
+L
+L
+
+L
+
+L
+L
+L
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+L
+L
+L
+L
+
+L
+L
+L
+L
+L
+
+L
+L
+
+L
+
+L
+L
+
+L
+L
+
+L
+
+L
+L
+L
+L
+
+L
+L
+L
+
+L
+L
+L
+
+L
+L
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+L
+
+L
+
+L
+L
+L
+
+L
+L
+
+L
+L
+
+L
+L
+
+L
+L
+
+L
+L
+
+L
+
+L
+
+L
+
+L
+L
+L
+L
+
+L
+L
+L
+L
+
+L
+L
+L
+L
+
+L
+L
+L
+
+L
+L
+L
+L
+L
+
+L
+L
+L
+L
+L
+
+L
+L
+
+L
+
+L
+L
+L
+
+L
+
+L
+L
+
+L
+L
+L
+
+L
+L
+L
+
+L
+L
+L
+L
+L
+L
+L
+
+L
+L
+L
+L
+L
+L
+L
+
+L
+
+L
+
+L
+L
+
+L
+
+L
+L
+
+L
+
+L
+L
+L
+L
+
+L
+L
+L
+L
+L
+L
+
+L
+L
+
+L
+
+L
+L
+L
+L
+L
+
+L
+L
+L
+L
+L
+L
+
+L
+L
+L
+L
+L
+
+L
+L
+L
+L
+
+L
+L
+
+L
+L
+L
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+L
+
+L
+L
+
+L
+
+L
+L
+
+L
+
+L
+
+L
+
+L
+L
+
+L
+
+L
+
+L
+
+L
+
+7
+
+L
+L
+L
+
+M
+L
+L
+L
+L
 
 7.4
 Arbeitgeberort
@@ -5521,11 +5170,24 @@ L
 L
 L
 L
+L
+L
+L
+L
+L
+L
 
 8.2
 Herkunftsort
 M
 M
+L
+L
+L
+L
+L
+L
+L
 L
 L
 L
@@ -5560,6 +5222,14 @@ L
 L
 L
 L
+L
+L
+L
+L
+L
+L
+L
+L
 
 8.4
 Zielort
@@ -5579,14 +5249,24 @@ L
 L
 L
 L
+L
+L
+L
+L
+L
+L
+L
+L
 
 9
-Identifikatoren
 
-9.1
-AHVN13 (Versicherungsnummer )
 M
 M
+L
+L
+L
+L
+L
 L
 L
 L
@@ -5603,7 +5283,12 @@ L
 L
 
 9.2
+Identifikatoren
+AHVN13 (Versicherungsnummer )
 Gemeinde-ID
+
+9.1
+
 M
 M
 L
@@ -5635,107 +5320,164 @@ M
 L
 
 10.3
+
 Meldegemeinde
+Merkmale aus dem
+Stimmregister
+Stimm- und Wahlrecht
+
+11
 M
 M
 L
 
-11
-Merkmale aus dem Stimmregister
-
 11.1
-Stimm- und Wahlrecht
 M
 M
 L
 
 11.1.1
+
 Passives Wahlrecht
+Stimm- und Wahlrecht
+Bund
+Stimm- und Wahlrecht
+Kanton
+Stimm- und Wahlrecht
+Region
+Stimm- und Wahlrecht
+Gemeinde
 M
 M
 L
 
 11.1.2
-Stimm- und Wahlrecht Bund
 M
 M
 L
 
 11.1.3
-Stimm- und Wahlrecht Kanton
 M
 M
 L
 
 11.1.4
-Stimm- und Wahlrecht Region
 M
 M
 L
 
 11.1.5
-
-Stimm- und Wahlrecht Gemeinde
-Wahlkreis (Bezeichnung, Kurzbezeichnung und Nummer)
-Wahlkreis für Stimm- und Wahlrecht
-Bund
-Wahlkreis für Stimm- und Wahlrecht
-Kanton
-Wahlkreis für Stimm- und Wahlrecht Region
-Wahlkreis für Stimm- und Wahlrecht Gemeinde
-Auslandschweizerinnen und -schweizer
-Auslandschweizerin oder -schweizer
-(ja/nein)
 M
 M
 L
 
-11.2
+Sanitätsnotrufzentrale
 
-11.2.1
+L
+
 M
+
+Koordinationsstelle Strafregister und DNA
+
 M
-L
 
-11.2.2
+Erwerbstätigkeit
+
+Amt für Sozialversicherungen
+
 M
+
+7.3
+
+Stützpunkte der Mütter- und Väterberatung
+
+L
+
+Kirchgemeinden und Gesamtkirchgemeinden
+
 M
-L
 
-11.2.3
+Arbeitgeber
+
+Kantonspolizei
+
 M
+
+7.2
+
+Abteilung für politische Rechte der Staatskanzlei
+inkl. Beauftragte
+
 M
-L
 
-11.2.4
+Amt für Bevölkerungsschutz, Sport und Militär
+
 M
-M
+
+7.1
+Personen im Haushalt
+Berufe (noch GERESAttribut; wird mangels
+Datenintegrität nicht
+mehr erteilt)
+Beruf
+
+Amt für Migration und Personenstand
+
+6.1
+
+Burgergemeinden
+
+2
+
+Ausgleichskasse des Kantons Bern
+
+1
+
+Steuerverwaltung des Kantons Bern Region
+Bern-Mittelland, EDA-Veranlagung
+
+Haushalt
+
+Steuerverwaltung des Kantons Bern
+
+6
+
+Steuerbehörde einer bernischen Gemeinde
+
+Merkmale
+
+Regionale Sozialdienste, Gemeinden der Region
+
+Einwoherkontrollbehörde einer bernischen Gemeinde
+
+Nr.
+
+Einwoherkontrollbehörde einer bernischen Gemeinde, kantonsweit
+
+Amt für Informatik und Organisation sowie Steuerverwaltung, Gemeindesupport
+
+2a
+2b
+3
+4
+4a
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+
+L
+L
+L
 L
 
-11.3
-
-11.3.1
-M
-M
-L
-
-L
-L
-L
-
-L
-L
-L
-L
-L
-L
-L
-
-L
-L
-L
-L
-L
 L
 L
 
@@ -5748,33 +5490,52 @@ L
 
 L
 
-Mittelschul- und Berufsbildungsamt, Case Management Berufsbildung
-Universität Bern, Krebsregister
-Listenspitäler, Patientenmanagement
-Strassenverkehrs- und Schifffahrtsamt
+L
+
+L
+
+L
+L
+
+L
+L
+
+L
+
+L
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+L
+
+L
+L
+L
+
+L
+
+L
+
+L
+
 Staatsanwaltschaft
 Amt für Berner Wirtschaft
 Grundbuchämter
 Amt für Zentrale Dienste der ERZ
 Generalsekretariat der ERZ
-Regierungsstatthalterämter
-Zivil- und Strafgerichte
-Amt für Justizvollzug
-Amt für Landwirtschaft und Natur
-Bernische Krebsliga, Brustscreening
 
-L
-
-Mittelschul- und Berufsbildungsamt
-
-Amt für Informatik und Organisation sowie Steuerverwaltung, Gemeindesupport
-
-3
-152.051-A1
-
-18
-18a
-19
 20
 21
 22
@@ -5782,51 +5543,140 @@ Amt für Informatik und Organisation sowie Steuerverwaltung, Gemeindesupport
 24
 25
 26
+
+L
+L
+
+L
+
+L
+L
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+L
+
+L
+
+L
+
+L
+
+L
+L
+
+L
+L
+L
+
+L
+
+L
+
+L
+
+L
+L
+
+L
+L
+
+L
+
+L
+L
+
+L
+L
+
+Amt für Zweisprachigkeit, Gesetzgebung und
+Ressourcen der Staatskanzlei
+
+Strassenverkehrs- und Schifffahrtsamt
+
+19
+
+Bernische Krebsliga, Brustscreening
+
+Listenspitäler, Patientenmanagement
+
+18a
+
+Amt für Landwirtschaft und Natur
+
+Universität Bern, Krebsregister
+
+18
+
+Amt für Justizvollzug
+
+Mittelschul- und Berufsbildungsamt, Case Management Berufsbildung
+
+17
+
+Zivil- und Strafgerichte
+
+Mittelschul- und Berufsbildungsamt
+
+16
+
+Regierungsstatthalterämter
+
+Kindes- und Erwachsenenschutzbehörde
+
+L
+
+Kantonsarztamt und Spitalamt
+
+3
+152.051-A1
+
 27
 28
 29
 30
 31
+32
 
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
 L
 L
 L
 
 L
 L
+
 L
+
 L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
+
 L
 
 L
 L
+
+L
+
 L
 L
+
 L
-L
-L
+
 L
 L
 L
@@ -5846,6 +5696,9 @@ L
 L
 L
 L
+
+L
+L
 L
 L
 L
@@ -5863,42 +5716,12 @@ L
 L
 L
 L
-L
-
-L
-L
-
-L
-L
 
 L
 
 L
 L
 L
-L
-
-L
-L
-L
-L
-
-L
-L
-L
-
-L
-
-L
-
-L
-L
-
-L
-L
-
-L
-
 L
 L
 L
@@ -5907,33 +5730,7 @@ L
 L
 
 L
-
 L
-
-L
-
-L
-
-L
-
-L
-L
-L
-
-Regionale Sozialdienste, Gemeinden der Region
-
-Steuerbehörde einer bernischen Gemeinde
-
-Steuerverwaltung des Kantons Bern
-
-Steuerverwaltung des Kantons Bern Region
-Bern-Mittelland, EDA-Veranlagung
-
-Ausgleichskasse des Kantons Bern
-
-Burgergemeinden
-
-Amt für Migration und Personenstand
 
 Amt für Bevölkerungsschutz, Sport und Militär
 
@@ -5986,11 +5783,58 @@ Amt für Landwirtschaft und Natur
 
 Bernische Krebsliga, Brustscreening
 
+Amt für Zweisprachigkeit, Gesetzgebung und
+Ressourcen der Staatskanzlei
+
 11.3.2
 
+Amt für Migration und Personenstand
+
+11.3.1
+
+Burgergemeinden
+
+11.3
+
+Ausgleichskasse des Kantons Bern
+
+11.2.4
+
+Steuerverwaltung des Kantons Bern Region
+Bern-Mittelland, EDA-Veranlagung
+
+11.2.3
+
+Steuerverwaltung des Kantons Bern
+
+11.2.2
+
+Steuerbehörde einer bernischen Gemeinde
+
+11.2.1
+
+Regionale Sozialdienste, Gemeinden der Region
+
+11.2
+
 Merkmale
-Für Auslandschweizerinnen und schweizer:
-Datum der Eintragung ins Stimmregister
+Wahlkreis (Bezeichnung, Kurzbezeichnung
+und Nummer)
+Wahlkreis für Stimm- und
+Wahlrecht Bund
+Wahlkreis für Stimm- und
+Wahlrecht Kanton
+Wahlkreis für Stimm- und
+Wahlrecht Region
+Wahlkreis für Stimm- und
+Wahlrecht Gemeinde
+Auslandschweizerinnen
+und -schweizer
+Auslandschweizerin oder
+-schweizer (ja/nein)
+Für Auslandschweizerinnen und -schweizer:
+Datum der Eintragung ins
+Stimmregister
 
 Einwoherkontrollbehörde einer bernischen Gemeinde, kantonsweit
 
@@ -6073,9 +5917,43 @@ Amt für Informatik und Organisation sowie Steuerverwaltung, Gemeindesupport
 
 31
 
+32
+
 M
 
 M
+
+L
+
+M
+
+M
+
+L
+
+M
+
+M
+
+L
+
+M
+
+M
+
+L
+
+M
+
+M
+
+L
+
+M
+
+M
+
+L
 
 Legende:
 M: Lese- und Schreibberechtigung
@@ -6102,6 +5980,8 @@ Behörden:
 15. Sanitätsnotrufzentrale
 16. Kantonsarztamt und Spitalamt
 17. Kindes- und Erwachsenenschutzbehörde
+
+5
 18. Mittelschul- und Berufsbildungsamt
 18a. Mittelschul- und Berufsbildungsamt, Case Management Berufsbildung
 19. Universtität Bern, Krebsregister
@@ -6117,8 +5997,9 @@ Behörden:
 29. Amt für Justizvollzug
 30. Amt für Landwirtschaft und Natur
 31. Bernische Krebsliga, Brustscreening
+32. Amt für Zweisprachigkeit, Gesetzgebung und Ressourcen der Staatskanzlei
 
-L
+152.051-A1
 
 1
 
