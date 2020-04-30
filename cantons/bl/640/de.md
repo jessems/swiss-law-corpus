@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "640"
 title: "Bildungsgesetz"
 lang: "de"
-version: "2020-02-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/640/versions/2562/show_as_json"
+version: "2020-05-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/640/versions/2638/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2094"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Bildungsgesetz
 
-Vom 06.06.2002 (Stand 01.02.2020)
+Vom 06.06.2002 (Stand 01.05.2020)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
@@ -161,6 +161,12 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 <sup>1</sup> Die Stufenlehrpläne der Primarstufe und der Sekundarstufe I enthalten Stoffinhalte, Themen und Kompetenzbeschreibungen.
 
 <sup>2</sup> Für die Sekundarstufe I sind sie nach Jahreszielen und Anforderungsniveaus differenziert und abgestimmt auf die Inhalte und Anforderungen der beruflichen Grundbildung mit oder ohne Berufsmaturität, der Fachmittelschule und des Gymnasiums.
+
+<sup>3</sup> Der Lehrplan für die Sprachenfächer weist eine ausgewogene Förderung der 4 Fertigkeiten Lesen, Schreiben, Hören und Sprechen sowie einen schrittweisen Aufbau von Grammatik, Grundwortschatz und Orthografie auf. \*
+
+###### § 7c \* Lehrmittel Volksschule
+
+<sup>1</sup> Obligatorische Lehrmittel sind unterrichtsleitende Lehrmittel. Gleichzeitig können andere empfohlene fakultative Lehrmittel im Unterricht eingesetzt werden.
 
 ###### § 8 Ausserkantonaler Schulbesuch
 
@@ -911,7 +917,8 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 - a. sind bei der Gestaltung des Unterrichts innerhalb der Lehrpläne und des Schulprogramms frei;
 - b. haben Anspruch auf Achtung ihrer Persönlichkeit, ihrer Privatsphäre und ihrer beruflichen Fähigkeiten;
 - c. werden von der Schulleitung und dem Schulrat in ihrer Arbeit unterstützt und auf ihr Verlangen angehört;
-- d. erhalten über sie persönlich betreffende Vorkommnisse von der Schulleitung direkt Mitteilung.
+- d. \* erhalten über sie persönlich betreffende Vorkommnisse von der Schulleitung direkt Mitteilung;
+- e. \* bestimmen unter Einhaltung der finanziellen Vorgaben selbst, welche unterrichtsleitenden bzw. empfohlenen fakultativen Lehrmittel aus der kantonalen Lehrmittelliste sie im Unterricht einsetzen.
 
 <sup>2</sup> Das Nähere regelt die Verordnung.
 
@@ -1477,7 +1484,7 @@ GS 34.0637
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/6508)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/6996)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -1656,6 +1663,11 @@ GS 34.0637
 | 17.05.2018 | 01.08.2018 | Anhang 1 | Inhalt geändert | GS 2018.055 |
 | 13.12.2018 | 01.10.2019 | § 98 Abs. 3 | geändert | GS 2019.015 |
 | 13.12.2018 | 01.10.2019 | Anhang 1 | Inhalt geändert | GS 2019.015 |
+| 27.06.2019 | 01.05.2020 | § 7b Abs. 3 | eingefügt | GS 2020.035 |
+| 27.06.2019 | 01.05.2020 | § 7c | eingefügt | GS 2020.035 |
+| 27.06.2019 | 01.05.2020 | § 70 Abs. 1, Bst. d. | geändert | GS 2020.035 |
+| 27.06.2019 | 01.05.2020 | § 70 Abs. 1, Bst. e. | eingefügt | GS 2020.035 |
+| 27.06.2019 | 01.05.2020 | Anhang 1 | Inhalt geändert | GS 2020.035 |
 | 31.10.2019 | 01.02.2020 | § 53a | eingefügt | GS 2020.002 |
 | 31.10.2019 | 01.02.2020 | § 53b | eingefügt | GS 2020.002 |
 | 31.10.2019 | 01.02.2020 | Anhang 1 | Inhalt geändert | GS 2020.002 |
@@ -1687,6 +1699,8 @@ GS 34.0637
 | § 7 | 17.06.2010 | 01.01.2012 | totalrevidiert | GS 37.628 |
 | § 7a | 17.06.2010 | 01.08.2014 | eingefügt | GS 2014.069 |
 | § 7b | 13.12.2017 | 01.08.2018 | eingefügt | GS 2018.054 |
+| § 7b Abs. 3 | 27.06.2019 | 01.05.2020 | eingefügt | GS 2020.035 |
+| § 7c | 27.06.2019 | 01.05.2020 | eingefügt | GS 2020.035 |
 | § 9 Abs. 2, Bst. c. | 19.04.2018 | 01.08.2018 | geändert | GS 2018.053 |
 | § 10 Abs. 1, Bst. a<sup>bis</sup>. | 17.05.2018 | 01.08.2018 | eingefügt | GS 2018.055 |
 | § 11 Abs. 1 | 20.09.2012 | 01.08.2013 | geändert | GS 38.33 |
@@ -1772,6 +1786,8 @@ GS 34.0637
 | § 63 Abs. 2<sup>bis</sup> | 05.11.2015 | 01.08.2016 | eingefügt | GS 2015.064 |
 | § 64 Abs. 1, Bst. b. | 17.05.2018 | 01.08.2018 | geändert | GS 2018.055 |
 | § 69 Abs. 1, Bst. d. | 17.05.2018 | 01.08.2018 | geändert | GS 2018.055 |
+| § 70 Abs. 1, Bst. d. | 27.06.2019 | 01.05.2020 | geändert | GS 2020.035 |
+| § 70 Abs. 1, Bst. e. | 27.06.2019 | 01.05.2020 | eingefügt | GS 2020.035 |
 | § 74 Abs. 2, Bst. e. | 05.11.2015 | 01.08.2016 | geändert | GS 2015.064 |
 | § 77 Abs. 1, Bst. h. | 11.09.2008 | 01.01.2008 | geändert | GS 36.848 |
 | § 77 Abs. 1, Bst. i. | 05.11.2015 | 01.08.2016 | geändert | GS 2015.064 |
@@ -1839,6 +1855,7 @@ GS 34.0637
 | Anhang 1 | 19.04.2018 | 01.08.2018 | Inhalt geändert | GS 2018.053 |
 | Anhang 1 | 17.05.2018 | 01.08.2018 | Inhalt geändert | GS 2018.055 |
 | Anhang 1 | 13.12.2018 | 01.10.2019 | Inhalt geändert | GS 2019.015 |
+| Anhang 1 | 27.06.2019 | 01.05.2020 | Inhalt geändert | GS 2020.035 |
 | Anhang 1 | 31.10.2019 | 01.02.2020 | Inhalt geändert | GS 2020.002 |
 
 [^1]: In der Volksabstimmung vom 22. September 2002 angenommen.
