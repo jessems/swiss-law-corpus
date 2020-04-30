@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "416.211"
 title: "Ausführungsbestimmungen über die Brückenangebote"
 lang: "de"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/66438/de"
+version: "2020-05-01"
+source: "https://www.lexfind.ch/tolv/236800/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12903"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 416.211
 Ausführungsbestimmungen
 über die Brückenangebote
-vom 22. August 2006 (Stand 1. August 2018)
+vom 22. August 2006 (Stand 1. Mai 2020)
 Der Regierungsrat des Kantons Obwalden,
 in Ausführung von Artikel 12 des Bundesgesetzes über die Berufsbildung
 vom 13. Dezember 20021) und Artikel 7 der Verordnung über die Berufsbildung vom 19. November 20032),
@@ -78,8 +78,8 @@ Steuerung
 
 1
 
-Der Regierungsrat legt auf Antrag des Bildungs- und Kulturdepartements
-jährlich auf Grund der Lehrstellensituation und entsprechend der Nachfrage die Anzahl der Klassen in den einzelnen Angeboten fest.
+Das Bildungs- und Kulturdepartement legt aufgrund der Lehrstellensituation und entsprechend der Nachfrage jährlich die Anzahl der Klassen in
+den einzelnen Angeboten fest. *
 2
 
 Der Kanton kann Angebote Dritter durch Beiträge unterstützen.
@@ -399,7 +399,8 @@ Informationen zum Erlass
 Ursprüngliches Inkrafttreten: 1. August 2018
 Ursprüngliche Fundstelle: OGS 2006, 63
 Geändert durch:
-Nachtrag vom 1. Mai 2018, in Kraft seit 1. August 2018 (OGS 2018, 11)
+- Nachtrag vom 1. Mai 2018, in Kraft seit 1. August 2018 (OGS 2018, 11),
+- Nachtrag vom 30. März 2020, in Kraft seit 1. Mai 2020 (OGS 2020, 10)
 
 8
 
@@ -422,15 +423,24 @@ Fundstelle
 01.08.2006
 01.08.2018
 
-Erlass
-Art. 12 Abs. 1,
-d.
-
 Erstfassung
 geändert
 
 OGS 2006, 63
 OGS 2018, 11
+
+30.03.2020
+
+01.05.2020
+
+Erlass
+Art. 12 Abs. 1,
+d.
+Art. 4 Abs. 1
+
+geändert
+
+OGS 2020, 10
 
 9
 
@@ -448,19 +458,24 @@ Inkrafttreten
 Fundstelle
 
 Erlass
+Art. 4 Abs. 1
 Art. 12 Abs. 1,
 d.
 
 22.08.2006
+30.03.2020
 01.05.2018
 
 01.08.2006
+01.05.2020
 01.08.2018
 
 Erstfassung
 geändert
+geändert
 
 OGS 2006, 63
+OGS 2020, 10
 OGS 2018, 11
 
 10
