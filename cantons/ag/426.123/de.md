@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "426.123"
 title: "Verordnung über das gestalterische Propädeutikum"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/6622/de"
+version: "2020-05-01"
+source: "https://www.lexfind.ch/tolv/193699/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1800"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über das gestalterische Propädeutikum
-Vom 3. Mai 2017 (Stand 1. August 2017)
+Vom 3. Mai 2017 (Stand 1. Mai 2020)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 33a Abs. 2 und 5 des Schulgesetzes vom 17. März 1981 1), § 50 des
@@ -37,9 +37,7 @@ Der Vollzeitkurs umfasst 1'100 Lektionen in den im Anhang aufgeführten Fachgrup
 § 3
 Trägerschaft und Kursort
 1
-Träger des gestalterischen Propädeutikums ist der Aargauische Verein Grafischer
-Betriebe. Das Propädeutikum wird an der Schule für Gestaltung Aargau in Aarau
-durchgeführt.
+Träger des gestalterischen Propädeutikums ist der Förderverein Medien Print Design. Das Propädeutikum wird an der Schule für Gestaltung Aargau in Aarau durch geführt. *
 1)
 2)
 3)
@@ -49,7 +47,7 @@ SAR 423.120
 SAR 661.110
 
 * Änderungstabellen am Schluss des Erlasses
-AGS 2017/5-23
+2017/5-23
 
 1
 
@@ -146,7 +144,7 @@ SAR 400.300
 § 14
 Erlass von Schulgeld
 1
-Auf Gesuch hin kann das Departement Bildung, Kultur und Sport einzelnen Schü lerinnen und Schülern in Härtefällen das Schulgeld ganz oder teilweise erlassen.
+Auf Gesuch hin kann das Departement Bildung, Kultur und Sport einzelnen Schülerinnen und Schülern in Härtefällen das Schulgeld ganz oder teilweise erlassen.
 § 15
 Subsidiäres Recht
 1
@@ -171,6 +169,46 @@ TRIVIGNO
 4
 
 SAR 422.211
+
+426.123
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+18.03.2020
+
+Inkrafttreten
+01.05.2020
+
+Element
+§ 3 Abs. 1
+
+Änderung
+geändert
+
+AGS Fundstelle
+2020/5-09
+
+5
+
+426.123
+
+Änderungstabelle - Nach Paragraph
+Element
+§ 3 Abs. 1
+
+6
+
+Beschluss
+18.03.2020
+
+Inkrafttreten
+01.05.2020
+
+Änderung
+geändert
+
+AGS Fundstelle
+2020/5-09
 
 423.123
 Anhang 1 (Stand 1. August 2017)
