@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/725"
 title: "Ordonnance du 10 novembre 2004 relative à la Convention de Rotterdam sur la procédure de consentement préalable en connaissance de cause applicable à certains produits chimiques qui font l'objet d'un commerce international (Ordonnance PIC, OPICChim)"
 short: "OPICChim"
 lang: "fr"
-version: "2018-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20180901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-725-20180901-fr-pdf-a.pdf"
+version: "2020-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20200501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-725-20200501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ relative à la Convention de Rotterdam sur la procédure de
 consentement préalable en connaissance de cause applicable à certains
 produits chimiques qui font l’objet d’un commerce international
 (Ordonnance PIC, OPICChim)
-du 10 novembre 2004 (Etat le 1er septembre 2018)
+du 10 novembre 2004 (Etat le 1er mai 2020)
 
 Le Conseil fédéral suisse,
 vu les art. 19, al. 2, let. a et d, et 38 de la loi du 15 décembre 2000 sur les produits
@@ -289,9 +289,8 @@ fournir à tout destinataire une fiche de données de sécurité sur laquelle fi
 2 ...19
 3 L’étiquetage au sens de l’al. 1 et la fiche de données de sécurité doivent être libel-
 
-lés dans au moins une des langues officielles de la Partie importatrice, dans la
-mesure où cela est raisonnablement réalisable. Dans les autres cas, il y a lieu de
-choisir la langue étrangère la plus répandue dans le pays d’importation.
+lés dans au moins une des langues officielles de la Partie importatrice, dans la mesure où cela est raisonnablement réalisable. Dans les autres cas, il y a lieu de choisir
+la langue étrangère la plus répandue dans le pays d’importation.
 4 Toute personne qui exporte un produit chimique selon l’annexe 1 ou 2 ou importe
 
 un produit chimique selon l’annexe 2 doit indiquer dans la déclaration en douane
@@ -438,9 +437,9 @@ notification d’exportation d’un produit chimique selon l’annexe 1 doit êt
 effectuée chaque année civile au plus tard 15 jours avant la première exportation.29
 
 3 Si l’autorité nationale désignée de la Partie importatrice n’a pas accusé réception
-
 de la notification d’exportation dans les 30 jours suivant l’envoi, l’OFEV réitère la
 notification.
+
 Art. 13
 
 Accusé de réception
@@ -478,8 +477,8 @@ Décision d’importation, réponse provisoire
 la réponse provisoire (dans les deux cas: « réponse ») de la Suisse au Secrétariat PIC
 dans les neuf mois au plus tard après réception du document d’orientation des décisions visé à l’art. 7 de la Convention PIC.30
 2 La réponse est établie d’entente avec les offices fédéraux dont les domaines de
-
 compétence sont concernés.
+
 Art. 15
 
 Publication et adaptation des listes
@@ -497,7 +496,6 @@ PIC.32
 
 2 Il tient à jour la liste des Parties liées par la Convention PIC33 et la met à disposition sur demande.
 3 Il adapte l’annexe 2 en fonction des modifications de l’annexe III de la Convention
-
 PIC et ajoute à l’annexe 1 les annotations correspondantes.
 
 Section 4
@@ -508,11 +506,9 @@ Art. 16
 
 Pouvoir de décision et délégation des tâches d’exécution
 
-1 L’OFEV
+1 L’OFEV peut prendre les décisions nécessaires à l’exécution de la présente ordon-
 
-peut prendre les décisions nécessaires à l’exécution de la présente
-ordonnance.
-
+nance.
 2 Il peut déléguer à des corporations de droit public ou à des particuliers compétents
 
 tout ou partie des tâches et des compétences qui lui sont conférées par la présente
@@ -525,8 +521,7 @@ ordonnance.
 
 Nouvelle teneur selon le ch. I de l’O du 22 mars 2017, en vigueur depuis le 1er mai 2017
 (RO 2017 2593).
-www.bafu.admin.ch > Thèmes A-Z > Produits chimiques > Informations pour
-spécialistes > Dispositions et procédures > PIC
+www.bafu.admin.ch > Thèmes A-Z > Produits chimiques > Informations pour spécialistes > Dispositions et procédures > PIC
 Nouvelle teneur selon le ch. I de l’O du 22 mars 2017, en vigueur depuis le 1er mai 2017
 (RO 2017 2593).
 La liste des Parties liées par la Convention PIC peut être commandée contre facture ou
@@ -544,13 +539,12 @@ Tâches d’exécution des bureaux de douane et
 collaboration de l’OFEV
 
 1 Les bureaux de douane contrôlent par sondage ou à la demande de l’OFEV si les
-
 obligations au sens des art. 3, 4, 5 et 7 sont respectées dans le cadre des importations
 et des exportations de substances et de préparations.
 2 S’il y a présomption d’infraction, ils sont habilités à retenir la marchandise. Dans
+
 ce cas, ils font appel à l’OFEV. Ce dernier procède aux démarches requises et prend
 les mesures nécessaires.35
-
 Art. 1836
 
 Émoluments
@@ -687,8 +681,9 @@ Composés de 2-(2,4,5-trichlorophénoxy)propionyle
 
 38
 
-Nouvelle teneur selon le ch. I de l’O de l’OFEV du 6 juil. 2018, en vigueur depuis le
-1er sept. 2018 (RO 2018 2975).
+Nouvelle teneur selon le ch. I de l’O de l’OFEV du 6 juil. 2018 (RO 2018 2975). Mise à
+jour par le ch. I de l’O de l’OFEV du 12 mars 2020, en vigueur depuis le 1er mai 2020
+(RO 2020 1175).
 
 9
 
@@ -1128,12 +1123,9 @@ Diniconazole-M
 
 Pesticide
 
-Dinitro-ortho-crésol (DNOC) et ses sels
-(notamment sel d’ammonium,
-sel de potassium et sel de calcium) #
-
-534-52-1
-2980-64-5
+Dinitro-ortho-crésol (DNOC) et ses sels (no- 534-52-1
+tamment sel d’ammonium, sel de potassium et 2980-64-5
+sel de calcium) #
 5787-96-2
 2312-76-7
 
@@ -1318,7 +1310,7 @@ Heptachlore époxyde
 Pesticide, produit à
 usage industriel
 
-Hexabromocyclododécanes (HBCDD)
+Hexabromocyclododécanes (HBCDD) #
 
 3194-55-6
 25637-99-4
@@ -1326,21 +1318,21 @@ Hexabromocyclododécanes (HBCDD)
 Produit à usage
 industriel
 
-alpha-hexabromocyclododécane
+alpha-hexabromocyclododécane #
 
 134237-50-6
 
 Produit à usage
 industriel
 
-bêta-hexabromocyclododécane
+bêta-hexabromocyclododécane #
 
 134237-51-7
 
 Produit à usage
 industriel
 
-gamma-hexabromocyclododécane
+gamma-hexabromocyclododécane #
 
 134237-52-8
 
@@ -1615,9 +1607,8 @@ usage industriel
 
 Sulfonates de perfluorooctane (PFOS)
 C8F17SO2X
-(X = OH, sel métallique [O–M+],
-halogénure, amide ou autres dérivés,
-y compris les polymères) #
+(X = OH, sel métallique [O–M+], halogénure, amide ou autres dérivés, y compris les
+polymères) #
 
 1763-23-1
 2795-39-3 et
@@ -1638,7 +1629,7 @@ Perthane
 
 Pesticide
 
-Phorate
+Phorate #
 
 298-02-2
 
@@ -2126,18 +2117,13 @@ HCH (mélanges d’isomères)
 
 Pesticide
 
-Heptachlore
-
-76-44-8
-
-Pesticide
-
 40
 
 18
 
-Nouvelle teneur selon le ch. I de l’O de l’OFEV du 6 juil. 2018, en vigueur depuis le
-1er sept. 2018 (RO 2018 2975).
+Nouvelle teneur selon le ch. I de l’O de l’OFEV du 6 juil. 2018 (RO 2018 2975). Mise à
+jour par le ch. I de l’O de l’OFEV du 12 mars 2020, en vigueur depuis le 1er mai 2020
+(RO 2020 1175).
 
 814.82
 
@@ -2147,7 +2133,11 @@ Substance/Préparation pesticide extrêmement dangereuse
 
 N° CAS correspondant(s)
 
-Catégorie
+Heptachlore
+
+76-44-8
+
+Pesticide
 
 Hexachlorobenzène
 
@@ -2163,6 +2153,8 @@ Pesticide
 
 Composés de mercure, y compris composés
 inorganiques et composés du type alkylmercure, alkyloxyalkyle et arylmercure
+
+Catégorie
 
 Pesticide
 
@@ -2190,34 +2182,23 @@ Pentachlorophénol et ses sels et esters
 
 Pesticide
 
+Phorate
+
+298-02-2
+
+Pesticide
+
 Toxaphène
 
 8001-35-2
 
 Pesticide
 
-Tous les composés du tributylétain,
-en particulier:
-– l’oxyde de tributylétain
-– le fluorure de tributylétain
-– le méthacrylate de tributylétain
-– le benzoate de tributylétain
-– le chlorure de tributylétain
-– le linoléate de tributylétain
-– le naphténate de tributylétain
-
-Pesticide
-56-35-9
-1983-10-4
-2155-70-6
-4342-36-3
-1461-22-9
-24124-25-2
-85409-17-2
-
 Trichlorfon
 
 52-68-6
+
+Pesticide
 
 Formulations de poudres pour poudrage
 contenant un mélange:
@@ -2230,7 +2211,6 @@ ou supérieure à 10 %
 137-26-8
 ou supérieure à 15 %
 
-Pesticide
 Préparation pesticide
 extrêmement dangereuse
 
@@ -2246,21 +2226,10 @@ Préparation pesticide
 297-99-4
 (isomère [E])
 
-Méthyle parathion
-(concentrés émulsifiables (CE) comprenant
-19,5 % ou plus de principe actif et poudres
-contenant 1,5 % ou plus de principe actif)
+Méthyle parathion (concentrés émulsifiables (CE) comprenant 19,5 %
+ou plus de principe actif et poudres contenant 1,5 % ou plus de principe actif)
 
 298-00-0
-
-Préparation pesticide
-extrêmement dangereuse
-
-19
-
-814.82
-
-Substance/Préparation pesticide extrêmement dangereuse
 
 Amiante:
 – actinolite
@@ -2268,6 +2237,24 @@ Amiante:
 – amosite
 – crocidolite
 – trémolite
+
+77536-66-4
+77536-67-5
+12172-73-5
+12001-28-4
+77536-68-6
+
+Préparation pesticide
+extrêmement dangereuse
+Produit à usage
+industriel
+
+19
+
+814.82
+
+Substance/Préparation pesticide extrêmement dangereuse
+
 Octabromodiphényléther commercial,
 y compris les substances suivantes:
 – hexabromodiphényléther
@@ -2276,41 +2263,13 @@ Pentabromodiphényléther commercial,
 y compris les substances suivantes:
 – tétrabromodiphényléther
 – pentabromodiphényléther
-Acide perfluorooctane sulfonique,
-perfluorooctane sulfonates, perfluorooctane
-sulfonamides et perfluorooctane sulfonyles,
-y compris les substances suivantes:
-– acide perfluorooctane sulfonique
-– perfluorooctane sulfonate de potassium
-– perfluorooctane sulfonate de lithium
-– perfluorooctane sulfonate d’ammonium
-– perfluorooctane sulfonate de
-diéthanolammonium
-– perfluorooctane sulfonate de
-tétraéthylammonium
-– perfluorooctane sulfonate de
-didécyldiméthylammonium
-– N-éthylperfluorooctane sulfonamide
-– N-méthylperfluorooctane sulfonamide
-– N-éthyl-N-(2-hydroxyéthyl)
-perfluorooctane sulfonamide
-– N-(2-hydroxyéthyl)-Nméthylperfluorooctane sulfonamide
-– fluorure de perfluorooctane sulfonyle
+Hexabromocyclododécane
 
 Protection de l’équilibre écologique
 
 N° CAS correspondant(s)
 
-77536-66-4
-77536-67-5
-12172-73-5
-12001-28-4
-77536-68-6
-
 Catégorie
-
-Produit à usage
-industriel
 
 Produit à usage
 industriel
@@ -2320,20 +2279,43 @@ Produit à usage
 industriel
 40088-47-9
 32534-81-9
+25637-99-4
+3194-55-6
+
 Produit à usage
 industriel
+
+134237-50-6
+134237-51-7
+134237-52-8
+Acide perfluorooctane sulfonique, perfluorooctane sulfonates, perfluorooctane sulfonamides et perfluorooctane sulfonyles,
+y compris les substances suivantes:
+– acide perfluorooctane sulfonique
 1763-23-1
+– perfluorooctane sulfonate de potassium
 2795-39-3
+– perfluorooctane sulfonate de lithium
 29457-72-5
-29081-56-9
-70225-14-8
-56773-42-3
-251099-16-8
+– perfluorooctane sulfonate d’ammonium 29081-56-9
+– perfluorooctane sulfonate de diéthano70225-14-8
+lammonium
+– perfluorooctane sulfonate de tétraéthy56773-42-3
+lammonium
+– perfluorooctane sulfonate de didécyldimé- 251099-16-8
+thylammonium
+– N-éthylperfluorooctane sulfonamide
 4151-50-2
+– N-méthylperfluorooctane sulfonamide
 31506-32-8
-1691-99-2
-24448-09-7
+– N-éthyl-N-(2-hydroxyéthyl) perfluorooc- 1691-99-2
+tane sulfonamide
+– N-(2-hydroxyéthyl)-N24448-09-7
+méthylperfluorooctane sulfonamide
+– fluorure de perfluorooctane sulfonyle
 307-35-7
+
+Produit à usage
+industriel
 
 Biphényles polybromés (PBB)
 
@@ -2394,6 +2376,13 @@ Plomb tétraméthyle
 Produit à usage
 industriel
 
+Phosphate de tri-2,3-dibromopropyle
+
+126-72-7
+
+Produit à usage
+industriel
+
 Tous les composés du tributylétain,
 en particulier:
 – l’oxyde de tributylétain
@@ -2404,8 +2393,8 @@ en particulier:
 – le linoléate de tributylétain
 – le naphténate de tributylétain
 
-Produit à usage
-industriel
+Pesticide/Produit à
+usage industriel**
 56-35-9
 1983-10-4
 2155-70-6
@@ -2414,16 +2403,15 @@ industriel
 24124-25-2
 85409-17-2
 
-Phosphate de tri-2,3-dibromopropyle
-
-126-72-7
-
-Produit à usage
-industriel
-
 * Seuls les numéros du service des résumés analytiques de chimie des composés parents
 sont indiqués. Pour avoir une liste des autres numéros appropriés du service des résumés
 analytiques de chimie, on pourra se référer au document d’orientation de décision pertinent41.
+** Tous les composés du tributylétain sont inscrits à l’annexe III de la Convention PIC dans
+la catégorie «pesticide» ainsi que la catégorie «produit à usage industriel». Ces produits
+chimiques ont d’abord été inscrit à l’annexe III dans la catégorie «pesticide» par la décision
+RC-4/5 de la Conférence des Parties. L’amendement à l’annexe III est entré en vigueur
+le 1er février 2009. L’annexe III a ensuite été amendée par la décision RC-8/5 de la Conférence des Parties pour inclure tous les composés du tributylétain dans la catégorie «produit
+à usage industriel», avec l’entrée en vigueur de cet amendement le 15 septembre 2017.
 
 41
 
