@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "614"
 title: "Finanzkontrollgesetz"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/121940/de"
+version: "2020-05-01"
+source: "https://www.lexfind.ch/tolv/187961/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22023"
 format: "pdf"
 ---
@@ -21,7 +21,8 @@ des Kantons.
 2 Sie ist unabhängig und weisungsungebunden. In der Erfüllung
 ihrer Aufgaben ist sie Verfassung und Gesetz sowie allgemein anerkannten berufsständischen Grundsätzen der Revision und der Aufsicht verpflichtet.
 3 Sie ist administrativ der Geschäftsleitung des Kantonsrates zugeordnet. Gegen Anordnungen der Leiterin oder des Leiters der Finanzkontrolle in personalrechtlichen oder administrativen Belangen kann
-bei der Verwaltungskommission der Geschäftsleitung des Kantonsrates Rekurs erhoben werden.
+bei der Verwaltungsdelegation17 der Geschäftsleitung des Kantonsrates
+Rekurs erhoben werden.
 § 2.15 1 Der Finanzaufsicht durch die Finanzkontrolle unterstehen: Aufsichtsa. der Kantonsrat, die Ombudsperson und die oder der Datenschutz- bereich
 beauftragte,
 b. die kantonale Verwaltung,
@@ -42,7 +43,7 @@ durch die Finanzkontrolle.
 2 Von der Aufsicht ausgeschlossen sind insbesondere
 a. die Zürcher Kantonalbank,
 b. die Sozialversicherungsanstalt, soweit sie Bundesaufgaben erfüllt.
-1. 1. 19 - 103
+1. 4. 20 - 108
 
 1
 
@@ -136,7 +137,7 @@ wendungen zu marktüblichen Ansätzen Rechnung.
 § 11.15
 rolle.
 
-1. 1. 19 - 103
+1. 4. 20 - 108
 
 1
 
@@ -227,7 +228,7 @@ in einer Gesprächsnotiz festgehalten.
 diese direkt betrifft, sowie dem Regierungsrat und den obersten kantonalen Gerichten mitgeteilt. Die Ergebnisse der Prüfung der Jahresrechnung der öffentlich-rechtlichen Anstalten werden auch der Anstalt
 und der zuständigen Direktion mitgeteilt.
 
-1. 1. 19 - 103
+1. 4. 20 - 108
 
 5
 
@@ -314,7 +315,7 @@ auf Verlangen die notwendigen Unterlagen vor und erteilt die erforderlichen Ausk
 § 27.15 Die der Finanzaufsicht durch die Finanzkontrolle unterstell- Anzeigepflicht
 ten Einheiten haben Mängel von wesentlicher finanzieller Bedeutung
 und wesentliche Ordnungs- und Rechtswidrigkeiten auf dem Dienstweg unverzüglich der Finanzkontrolle zu melden.
-1. 1. 19 - 103
+1. 4. 20 - 108
 
 7
 
@@ -367,6 +368,8 @@ seit 1. Januar 2019.
 seit 1. Januar 2019.
 16 Aufgehoben durch G vom 26. Februar 2018 (OS 73, 356; ABl 2017-10-13). In
 Kraft seit 1. Januar 2019.
+17 Fassung gemäss Kantonsratsgesetz vom 25. März 2019 (OS 74, 387). In Kraft
+seit 1. Mai 2020.
 2
 
 8
