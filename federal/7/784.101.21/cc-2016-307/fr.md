@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/307"
 title: "Ordonnance de l'OFCOM du 26 mai 2016 sur les installations de télécommunication (OOIT)"
 short: "OOIT"
 lang: "fr"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20200101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-307-20200101-fr-pdf-a.pdf"
+version: "2020-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20200501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-307-20200501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les installations de télécommunication
 784.101.21
 
 (OOIT)
-du 26 mai 2016 (Etat le 1er janvier 2020)
+du 26 mai 2016 (Etat le 1er mai 2020)
 
 L’Office fédéral de la communication (OFCOM),
 vu l’art. 31, al. 5, de la loi du 30 avril 1997 sur les télécommunications (LTC)1,
@@ -50,13 +50,8 @@ Information relative aux restrictions d’exploitation
 
 lage conformément à l’art. 19, al. 3, OIT doit y être inscrite de manière visible et
 lisible.
-2 Pour une installation de radiocommunication portant la marque suisse de confor-
-
-mité selon l’annexe 1, ch. 1, OIT, l’information doit être inscrite sous l’une des deux
+2 Pour une installation de radiocommunication portant la marque suisse de conformité selon l’annexe 1, ch. 1, OIT, l’information doit être inscrite sous l’une des deux
 formes suivantes:
-a.
-
-le pictogramme visé à l’annexe 6;
 
 RO 2016 1673
 1
@@ -75,9 +70,14 @@ Introduit par le ch. I de l’O de l’OFCOM du 21 nov. 2017, en vigueur depuis 
 1
 
 784.101.21
-b.
 
 Télécommunications
+
+a.
+
+le pictogramme visé à l’annexe 6;
+
+b.
 
 les mots «restrictions d’exploitation en CH».
 
@@ -120,9 +120,9 @@ Homologation d’installations de radiocommunication destinées
 
 1 La procédure d’homologation visée à l’art. 26 OIT figure à l’annexe 4.
 2 Les prescriptions techniques et administratives applicables aux installations de
+
 radiocommunication destinées à être exploitées pour assurer la sécurité publique par
 les autorités énoncées à l’art. 27, al. 4, OIT figurent à l’annexe 5.
-
 Art. 5
 
 Autorisation de mise à disposition sur le marché d’installations
@@ -130,7 +130,6 @@ de radiocommunication destinées à être exploitées pour assurer
 la sécurité publique par des autorités
 
 1 Pour obtenir une autorisation de mettre à disposition sur le marché des installations
-
 de radiocommunication destinées à être exploitées pour assurer la sécurité publique
 par des autorités (art. 27 OIT), le requérant doit disposer d’un chef technique au sens
 de l’art. 39, al. 2, de l’ordonnance du 9 mars 2007 sur la gestion des fréquences et
@@ -165,8 +164,8 @@ peuvent être remises qu’à des autorités militaires, à des organismes de la
 civile ou à d’autres organismes agissant dans des situations extraordinaires. La
 remise doit se faire contre quittance.
 2 Les installations émettrices pour radioamateurs disponibles dans le commerce,
-
 neuves ou usagées, peuvent être remises uniquement:
+
 a.
 
 aux titulaires d’une concession de radioamateur au sens de l’art. 30 OGC7
@@ -444,7 +443,6 @@ Stations terriennes mobiles de communication par satellite (MSS)
 Systèmes de radionavigation par satellite (RNSS)
 Systèmes d’alarme
 Applications ferroviaires
-Recherche, suivi et acquisition de données
 
 RIR0301
 RIR0302
@@ -465,7 +463,6 @@ RIR0808
 RIR0809
 RIR1001
 RIR1002
-RIR1003
 12
 
 13
@@ -474,8 +471,8 @@ RIR1003
 
 9
 8
+8
 7
-6
 3
 2
 14
@@ -499,12 +496,12 @@ RIR1003
 3
 11
 10
-15
 
 Nouvelle teneur selon le ch. I al. 1 de l’O de l’OFCOM du 3 juil. 2018 (RO 2018 2685).
 Mise à jour selon le ch. I al. 1 de l’O de l’OFCOM du 12 mars 2019 (RO 2019 985), le
-ch. I de l’O de l’OFCOM du 6 août 2019 (RO 2019 2571) et le ch. II al. 2 de l’O de
-l’OFCOM du 12 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4241).
+ch. I de l’O de l’OFCOM du 6 août 2019 (RO 2019 2571), le ch. II al. 2 de l’O de
+l’OFCOM du 12 nov. 2019 (RO 2019 4241) et le ch. I de l’O de l’OFCOM du
+16 mars 2020, en vigueur depuis le 1er mai 2020 (RO 2020 1221).
 Les prescriptions applicables aux interfaces peuvent être obtenues gratuitement auprès de
 l’Office fédéral de la communication, rue de l’Avenir 44, case postale, 2501 Bienne, ou
 consultées gratuitement sur son site à l’adresse suivante: www.ofcom.ch > L’OFCOM >
@@ -520,6 +517,7 @@ No
 
 Titre du document
 
+RIR1003
 RIR1004
 RIR1005
 RIR1006
@@ -536,6 +534,7 @@ RIR1101
 RIR1102
 RIR1108
 
+Recherche, suivi et acquisition de données
 Radiorepérage
 Applications inductives
 Applications sans fil dans le domaine de la santé
@@ -556,13 +555,14 @@ Radiolocalisation (civil)
 
 Édition
 
+16
 15
 12
-16
+17
 8
-18
+19
 24
-15
+16
 10
 13
 15
@@ -578,8 +578,8 @@ Installations de télécommunication. O de l’OFCOM
 Annexe 3
 (art. 8)
 
-Mise en place et exploitation d’installations de
-télécommunication usagées, conformément à l’art. 35 OIT
+Mise en place et exploitation d’installations
+de télécommunication usagées, conformément à l’art. 35 OIT
 Installations/types d’installations
 
 Prescription
@@ -607,9 +607,9 @@ Télécommunications
 Annexe 4
 (art. 4, al. 1)
 
-Procédure d’homologation d’installations de
-radiocommunication destinées à être exploitées pour
-assurer la sécurité publique par des autorités
+Procédure d’homologation d’installations
+de radiocommunication destinées à être exploitées
+pour assurer la sécurité publique par des autorités
 1
 
 Demande d’homologation
@@ -660,6 +660,20 @@ Il doit également aviser l’OFCOM de toute modification technique qu’il
 envisage d’apporter à l’installation au moyen de la formule ad hoc16.
 L’OFCOM décide ensuite dans les plus brefs délais si la modification envisagée nécessite une nouvelle homologation.
 
+15
+16
+
+10
+
+Cette formule peut être obtenue à l’Office fédéral de la communication, 44,
+rue de l’Avenir, case postale, 2501 Bienne.
+Cette formule peut être obtenue à l’Office fédéral de la communication, 44,
+rue de l’Avenir, case postale, 2501 Bienne.
+
+Installations de télécommunication. O de l’OFCOM
+
+784.101.21
+
 4
 
 Durée de l’homologation
@@ -667,20 +681,6 @@ Durée de l’homologation
 4.1
 
 En règle générale, l’homologation est accordée pour une durée indéterminée.
-
-15
-16
-
-10
-
-Cette formule peut être obtenue à l’Office fédéral de la communication, 44, rue de
-l’Avenir, case postale, 2501 Bienne.
-Cette formule peut être obtenue à l’Office fédéral de la communication, 44, rue de
-l’Avenir, case postale, 2501 Bienne.
-
-Installations de télécommunication. O de l’OFCOM
-
-784.101.21
 
 4.2
 
@@ -782,9 +782,7 @@ Pictogramme
 
 formité selon l’annexe 1, ch. 1, OIT, il mentionne, en dessous ou à côté du symbole
 figurant à l’al. 2, l’abréviation de la Suisse (CH).
-4 Pour une installation de radiocommunication portant la marque étrangère de con-
-
-formité selon l’annexe 1, ch. 2, OIT, il mentionne, en dessous ou à côté du symbole
+4 Pour une installation de radiocommunication portant la marque étrangère de conformité selon l’annexe 1, ch. 2, OIT, il mentionne, en dessous ou à côté du symbole
 figurant à l’al. 2, les abréviations des pays dans lesquels existent des restrictions
 d’exploitation.
 5 Les
