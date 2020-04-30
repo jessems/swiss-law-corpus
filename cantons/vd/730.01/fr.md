@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "730.01"
 title: "LOI sur l'énergie"
 lang: "fr"
-version: "2018-10-01"
-source: "https://www.lexfind.ch/tolv/185832/fr"
+version: "2020-05-01"
+source: "https://www.lexfind.ch/tolv/208149/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23848"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.10.2018 (Actuelle)
-Document généré le : 10.04.2020
+Entrée en vigueur dès le 01.05.2020 jusqu'au 31.08.2021 (Actuelle)
+Document généré le : 24.08.2021
 
 LOI
 sur l'énergie
@@ -25,14 +25,10 @@ vu l'ordonnance fédérale du 7 décembre 1998 sur l'énergie [B]
 vu la loi fédérale du 8 octobre 1999 sur la réduction des émissions de CO2 [C]
 vu l'article 56 de la Constitution cantonale [D]
 vu le projet de loi présenté par le Conseil d'Etat
-
 décrète
 [A] Loi fédérale du 26.06.1998 sur l'énergie (RS 730.0)
-
 [B] Ordonnance fédérale du 07.12.1998 sur l'énergie (RS 730.01)
-
 [C] Loi fédérale du 08.10.1999 sur la réduction des émissions de CO2 (RS 641.71)
-
 [D] Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
 
 Titre I
@@ -185,16 +181,12 @@ des milieux politiques et des autres collectivités publiques.
 
 3 Les autorités communales et cantonales s'assurent de la concordance des dispositions et décisions
 
-qu'elles prennent en application de la loi sur l'aménagement du territoire et des constructions (LATC) et
-de son règlement (RLATC), avec les objectifs poursuivis par la présente loi.
+qu'elles prennent en application de la loi sur l'aménagement du territoire et des constructions (LATC)[F]
+et de son règlement (RLATC)[G], avec les objectifs poursuivis par la présente loi.
+[F] Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
+[G] Règlement d'application du 19.09.1986 de la loi du 04.12.1985 sur l'aménagement du territoire
 
-Art. 13
-
-Entreprises privées
-
-1 Les entreprises privées détentrices de concessions collaborent en conformité avec leurs mandats de
-
-prestations.
+et les constructions (BLV 700.11.1)
 
 1
 3
@@ -203,6 +195,14 @@ Modifié par la loi du 29.10.2013 entrée en vigueur le 01.07.2014
 Modifié par la loi du 19.06.2018 entrée en vigueur le 01.10.2018
 
 3
+
+Art. 13
+
+Entreprises privées
+
+1 Les entreprises privées détentrices de concessions collaborent en conformité avec leurs mandats de
+
+prestations.
 
 Titre II
 Art. 14
@@ -268,20 +268,22 @@ assainissement énergétique.
 
 5 Elle est constituée de sept membres désignés par le Conseil d'Etat, sur proposition du département en
 
-charge de l'énergie (ci-après : le département), pour une durée de 5 ans. Le Conseil d'Etat désigne
+charge de l'énergie (ci-après : le département)[H], pour une durée de 5 ans. Le Conseil d'Etat désigne
 également le président et le vice-président.
-
-6 Les domaines de l'énergie, de l'architecture, de la protection du patrimoine, de l'aménagement du
-
-territoire et de l'agriculture sont chacun représentés par un professionnel expérimenté. Les communes
-sont représentées par deux membres issus des autorités communales.
-7 L'arrêté du 19 octobre 1977 sur les commissions est applicable par analogie.
-
 1
 
 Modifié par la loi du 29.10.2013 entrée en vigueur le 01.07.2014
 
 4
+
+6 Les domaines de l'énergie, de l'architecture, de la protection du patrimoine, de l'aménagement du
+
+territoire et de l'agriculture sont chacun représentés par un professionnel expérimenté. Les communes
+sont représentées par deux membres issus des autorités communales.
+7 L'arrêté du 19 octobre 1977 sur les commissions[I] est applicable par analogie.
+
+[H] Voir organigramme de l'Etat de Vaud sur https://www.vd.ch/toutes-les-autorites/
+[I] Arrêté du 19.10.1977 sur les commissions (BLV 172.115.5)
 
 Art. 14b
 
@@ -303,7 +305,9 @@ politique énergétique par l'élaboration d'un concept énergétique. Dans ce c
 envisageable.
 2 Lors de travaux réalisés sur leur territoire et relevant de leurs compétences, en particulier selon
 
-l'article 17 LATC, les communes vérifient la conformité des projets avec la présente loi.
+l'article 17 LATC[F], les communes vérifient la conformité des projets avec la présente loi.
+
+[F] Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
 
 Art. 16
 
@@ -338,6 +342,13 @@ l'article 3.
 d'aménagement du territoire en adoptant des directives internes ; celles-ci visent à doter les services
 concernés de procédures favorisant la réalisation de projets qui valorisent les énergies renouvelables
 locales et l'efficacité énergétique.
+
+1
+
+Modifié par la loi du 29.10.2013 entrée en vigueur le 01.07.2014
+
+5
+
 3 Les installations permettant la production d'énergie renouvelable et leur développement revêtent un
 
 intérêt prépondérant.
@@ -347,12 +358,6 @@ Art. 16b
 Transports 1
 
 1 L'Etat et les communes favorisent le recours à la mobilité durable.
-
-1
-
-Modifié par la loi du 29.10.2013 entrée en vigueur le 01.07.2014
-
-5
 
 Titre III
 Art. 17
@@ -400,23 +405,25 @@ Cadastres et données énergétiques 1
 
 1 En collaboration avec les services spécialisés et les milieux concernés, le service en charge de
 
-l'énergie (ci-après : le service) établit et tient à jour des cadastres publics des rejets de chaleur
+l'énergie (ci-après : le service)[H] établit et tient à jour des cadastres publics des rejets de chaleur
 importants et de leurs possibilités de valorisation, des ressources géothermiques, des possibilités
 hydrauliques, du potentiel de bois-énergie et des sites adaptés à l'énergie éolienne.
 2 Les communes qui sont mises à contribution pour la fourniture des données sont associées à
 
 l'établissement du cadastre.
 
-3 Le service gère les données relatives aux cadastres énergétiques, aux inventaires des zones de
-
-dessertes et d'approvisionnement énergétique (ainsi que toute autre donnée relative à la politique
-énergétique cantonale) conformément à la loi sur la géoinformation (LGéo-VD).
-
 1
 
 Modifié par la loi du 29.10.2013 entrée en vigueur le 01.07.2014
 
 6
+
+3 Le service gère les données relatives aux cadastres énergétiques, aux inventaires des zones de
+
+dessertes et d'approvisionnement énergétique (ainsi que toute autre donnée relative à la politique
+énergétique cantonale) conformément à la loi sur la géoinformation (LGéo-VD)[J].
+[H] Voir organigramme de l'Etat de Vaud sur https://www.vd.ch/toutes-les-autorites/
+[J] Loi du 08.05.2012 sur la géoinformation (BLV 510.62)
 
 Titre IV
 Art. 21
@@ -426,11 +433,11 @@ Conduites de gaz 0 - 5 bar, de combustibles ou de carburants 1
 
 1 Les conduites de gaz de 0 à 1 bar et celles définies aux articles 41 et 42 de la loi fédérale sur les
 
-installations de transport par conduites de combustibles ou carburants liquides ou gazeux [F] ,
+installations de transport par conduites de combustibles ou carburants liquides ou gazeux [K] ,
 correspondant à une pression de 1-5 bar, relèvent de la compétence cantonale.
 2 Un règlement en détermine les modalités.
 
-[F] Loi fédérale du 04.10.1963 sur les installations de transport par conduites de combustibles ou
+[K] Loi fédérale du 04.10.1963 sur les installations de transport par conduites de combustibles ou
 
 carburants liquides ou gazeux (RS 746.1)
 
@@ -468,6 +475,13 @@ Raccordement
 alimenté principalement par des énergies renouvelables ou de récupération sont incités par les
 autorités publiques à s'y raccorder, pour autant que la démarche soit appropriée. Le Conseil d'Etat peut
 prévoir des aides financières à cet effet.
+
+1
+
+Modifié par la loi du 29.10.2013 entrée en vigueur le 01.07.2014
+
+7
+
 2 Les bâtiments neufs mis au bénéfice d'un permis de construire après l'entrée en vigueur de la
 
 présente loi et ceux dont les installations de chauffage subissent des transformations importantes ont
@@ -482,12 +496,6 @@ Potentiel de chauffage à distance
 1 L'Etat tient à jour un inventaire des zones potentiellement intéressantes pour l'installation de
 
 chauffages à distance.
-
-1
-
-Modifié par la loi du 29.10.2013 entrée en vigueur le 01.07.2014
-
-7
 
 Art. 27
 
@@ -506,7 +514,7 @@ Economies d'énergie et énergies renouvelables dans le domaine du bâtiment 1
 1 Les mesures de planification et de construction permettant de réduire la consommation d'énergie et
 
 de favoriser l'apport de sources d'énergies renouvelables dans les bâtiments sont déterminées par le
-règlement d'exécution.
+règlement d'exécution[E].
 2 Celui-ci fixe les dispositions applicables :
 
 1
@@ -552,6 +560,10 @@ i.
 aux installations de capteurs solaires, de biogaz, de pompes à chaleur et d'autres sources d'énergies
 renouvelables ;
 
+Modifié par la loi du 29.10.2013 entrée en vigueur le 01.07.2014
+
+8
+
 j.
 
 aux piscines et aux jacuzzis extérieurs chauffés (réduction des pertes d'énergie et apport d'une
@@ -577,10 +589,6 @@ o.
 
 à l'accès aux transports publics ;
 
-Modifié par la loi du 29.10.2013 entrée en vigueur le 01.07.2014
-
-8
-
 p.
 
 au développement des énergies de réseaux.
@@ -600,6 +608,8 @@ le règlement.
 5 La chaleur des installations ayant pour buts premiers et équivalents la production d'électricité et
 
 d'énergie thermique n'est pas considérée comme un rejet de chaleur.
+
+[E] Règlement du 04.10.2006 d'application de la loi du 16.05.2006 sur l'énergie (BLV 730.01.1)
 
 Art. 28a
 
@@ -624,7 +634,9 @@ c.
 du bois, à condition que la puissance nominale de la chaudière excède 70 kW, hors des zones
 soumises à immissions excessives.
 
-2 Le règlement prévoit des exceptions aux dispositions du premier alinéa, notamment :
+2 Le règlement[E] prévoit des exceptions aux dispositions du premier alinéa, notamment :
+
+1
 
 a.
 
@@ -638,10 +650,15 @@ c.
 
 lorsque les besoins en eau chaude sanitaire sont faibles en raison de l'affectation du bâtiment ;
 
+Modifié par la loi du 29.10.2013 entrée en vigueur le 01.07.2014
+
+9
+
 d.
 
 lorsque la production d'eau chaude sanitaire peut être couverte pour au moins 70% par des rejets de
 chaleur produits sur site.
+[E] Règlement du 04.10.2006 d'application de la loi du 16.05.2006 sur l'énergie (BLV 730.01.1)
 
 Art. 28b
 
@@ -650,16 +667,9 @@ Part minimale d'énergie renouvelable pour les besoins en électricité des bât
 
 1 Les constructions nouvelles sont équipées de sorte que les besoins d'électricité, dans des conditions
 
-normales d'utilisation, soient couverts pour au moins 20% par une source renouvelable. Le règlement
+normales d'utilisation, soient couverts pour au moins 20% par une source renouvelable. Le règlement[E]
 peut prévoir des exceptions, notamment si le bâtiment est mal disposé ou si la surface disponible est
 insuffisante.
-
-1
-
-Modifié par la loi du 29.10.2013 entrée en vigueur le 01.07.2014
-
-9
-
 2 La consommation d'électricité pour alimenter une nouvelle installation de confort, pour des besoins
 
 de refroidissement et/ou d'humidification, respectivement de déshumidification, devra être couverte au
@@ -669,6 +679,8 @@ l'article 28a ne peut pas être prise en compte.
 
 respectivement de déshumidification, alimentées à 100% par une source renouvelable (eaux de
 surface, eau de la nappe phréatique, etc.) ne sont pas soumises à l'obligation prévue à l'alinéa 2.
+
+[E] Règlement du 04.10.2006 d'application de la loi du 16.05.2006 sur l'énergie (BLV 730.01.1)
 
 Art. 28c
 
@@ -700,11 +712,19 @@ Grands consommateurs – Nouveaux sites de consommation 1
 
 1 Les projets entrant dans la catégorie des grands consommateurs font l'objet d'une autorisation
 
-spéciale, au sens de l'article 120 LATC, délivrée par le service. Ils doivent comporter une étude
+spéciale, au sens de l'article 120 LATC[F], délivrée par le service. Ils doivent comporter une étude
 analysant plusieurs variantes favorisant l'efficacité énergétique et la part d'énergie renouvelable.
 2 Le service peut imposer la mise en œuvre de l'une des variantes pour autant que cela soit
 
 raisonnablement exigible.
+
+[F] Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
+
+1
+
+Modifié par la loi du 29.10.2013 entrée en vigueur le 01.07.2014
+
+10
 
 Art. 28e
 
@@ -729,13 +749,6 @@ Energies renouvelables 1
 1 Les communes encouragent l'utilisation des énergies renouvelables Elles créent des conditions
 
 favorables à leur exploitation et peuvent accorder des dérogations aux règles communales à cette fin.
-
-1
-
-Modifié par la loi du 29.10.2013 entrée en vigueur le 01.07.2014
-
-10
-
 2 ...
 
 Art. 30
@@ -758,7 +771,7 @@ c. des terrasses et endroits ouverts ;
 sont interdits.
 2 Des autorisations exceptionnelles pour le chauffage des bâtiments et la production d'eau chaude
 
-sanitaire sont définies dans le règlement. Elles ne peuvent être octroyées que :
+sanitaire sont définies dans le règlement[E]. Elles ne peuvent être octroyées que :
 a.
 
 pour des installations provisoires ;
@@ -774,6 +787,14 @@ lorsque le recours à un autre système de chauffage est impossible ou dispropor
 3 Le Conseil d'Etat peut accorder des subventions pour le remplacement des chauffages électriques
 
 fixes lorsque le nouveau vecteur énergétique est basé sur une énergie renouvelable.
+
+[E] Règlement du 04.10.2006 d'application de la loi du 16.05.2006 sur l'énergie (BLV 730.01.1)
+
+1
+
+Modifié par la loi du 29.10.2013 entrée en vigueur le 01.07.2014
+
+11
 
 Art. 30b
 
@@ -795,16 +816,9 @@ représente moins de 20% de la surface de référence énergétique du bâtiment
 dépasser 1'000 m2.
 4 Des dérogations exceptionnelles pour le chauffage des bâtiments et la production d'eau chaude
 
-sanitaire sont définies dans le règlement. Elles ne peuvent être octroyées que lorsque le recours à un
+sanitaire sont définies dans le règlement[E]. Elles ne peuvent être octroyées que lorsque le recours à un
 autre système de chauffage est impossible ou disproportionné.
 5 Les besoins de chaleur admissibles sont définis par le règlement.
-
-1
-
-Modifié par la loi du 29.10.2013 entrée en vigueur le 01.07.2014
-
-11
-
 6 Lors du remplacement d'une installation de chauffage par une nouvelle installation fonctionnant au
 
 gaz, au mazout ou au charbon, le propriétaire de l'installation doit faire établir à ses frais un certificat
@@ -813,15 +827,17 @@ gaz, au mazout ou au charbon, le propriétaire de l'installation doit faire éta
 
 d'assainissement doit être effectuée.
 
+[E] Règlement du 04.10.2006 d'application de la loi du 16.05.2006 sur l'énergie (BLV 730.01.1)
+
 Art. 31
 
 Véhicules
 
-1 Dans la législation sur la taxe des véhicules automobiles [G] , l'Etat tient compte de leur consommation
+1 Dans la législation sur la taxe des véhicules automobiles [L] , l'Etat tient compte de leur consommation
 
 énergétique, ainsi que de leurs émissions.
 
-[G] Loi du 01.11.2005 sur la taxe des véhicules automobiles et bateaux (BLV 741.11)
+[L] Loi du 01.11.2005 sur la taxe des véhicules automobiles et bateaux (BLV 741.11)
 
 Art. 32
 
@@ -836,6 +852,12 @@ Informations, conseils
 1 L'Etat et les communes dispensent des informations et des conseils aux collectivités publiques, aux
 
 entreprises et au public.
+
+1
+
+Modifié par la loi du 29.10.2013 entrée en vigueur le 01.07.2014
+
+12
 
 Art. 34
 
@@ -865,12 +887,6 @@ Projets pilotes sur le plan énergétique
 
 lorsque ceux-ci apparaissent comme significatifs.
 
-1
-
-Modifié par la loi du 29.10.2013 entrée en vigueur le 01.07.2014
-
-12
-
 Art. 37
 
 …1
@@ -884,8 +900,8 @@ des bâtiments
 
 distances aux limites et à la hauteur des bâtiments dans le cadre d'applications de performances
 énergétiques sensiblement supérieures aux normes en vigueur sont réglées par la législation sur
-l'aménagement du territoire et les constructions [H] .
-[H] Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
+l'aménagement du territoire et les constructions [F] .
+[F] Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
 
 Art. 39
 
@@ -894,7 +910,8 @@ Améliorations énergétiques et loyers 2
 1 En cas de rénovation ou transformation d'un bâtiment permettant une amélioration énergétique dont
 
 les avantages sont opportuns par rapport à l'investissement à consentir, l'autorisation est accordée
-dans le cadre de l'article 13 de la loi sur la préservation et la promotion du parc locatif.
+dans le cadre de l'article 13 de la loi sur la préservation et la promotion du parc locatif[M].
+[M] Loi du 10.05.2016 sur la préservation et la promotion du parc locatif (BLV 840.15
 
 Art. 39a
 
@@ -907,20 +924,30 @@ la qualité énergétique des bâtiments.
 2 Le certificat est conforme aux prescriptions uniformes des cantons (CECB).
 3 Il est établi par un expert reconnu par le service.
 4 Il est communiqué à l'acheteur.
+
+1
+2
+
+Modifié par la loi du 29.10.2013 entrée en vigueur le 01.07.2014
+Modifié par la loi du 03.05.2016 entrée en vigueur le 01.01.2018
+
+13
+
 5 L'expert transmet une copie du certificat au service qui peut utiliser ces données à des fins
 
 statistiques et de suivi de la politique énergétique cantonale.
 
-6 Le Conseil d'Etat adopte dans un délai de deux ans un règlement qui précise les exigences techniques
+6 Le Conseil d'Etat adopte dans un délai de deux ans un règlement[E] qui précise les exigences
 
-et les modalités pratiques du certificat. La méthodologie et les bases de l'établissement du certificat
-sont publiées sur le site Internet de l'Etat de Vaud.
-
+techniques et les modalités pratiques du certificat. La méthodologie et les bases de l'établissement du
+certificat sont publiées sur le site Internet de l'Etat de Vaud.
 7 Le Conseil d'Etat peut accorder un délai de maximum 5 ans dès l'entrée en vigueur du règlement pour
 
 rendre obligatoire l'établissement du certificat.
 
 8 L'établissement d'un CECB n'est lié à aucune obligation d'assainissement énergétique des bâtiments.
+
+[E] Règlement du 04.10.2006 d'application de la loi du 16.05.2006 sur l'énergie (BLV 730.01.1)
 
 Art. 39b
 
@@ -931,28 +958,19 @@ Suivi de la qualité énergétique du parc immobilier 1
 régulièrement, en principe une fois par législature.
 
 2 Il peut adopter un programme d'amélioration de la qualité énergétique des bâtiments.
-
-1
-2
-
-Modifié par la loi du 29.10.2013 entrée en vigueur le 01.07.2014
-Modifié par la loi du 03.05.2016 entrée en vigueur le 01.01.2018
-
-13
-
 3 Il peut rendre obligatoire l'établissement du certificat énergétique pour d'autres catégories de
 
 bâtiments chauffés ou refroidis.
 
 Art. 40
 
-Taxe sur l'électricité
+Taxe sur l'électricité 4
 
 1 Une taxe sur l'électricité est prélevée auprès de tous les consommateurs finaux domiciliés dans le
 
 canton. Elle est destinée à un fonds exclusivement affecté à la promotion des mesures prévues par la
 présente loi.
-2 Le montant de la taxe est compris entre 0,1 et 0,2 centime par kilowattheure.
+2 Le montant de la taxe est compris entre 0.6 et 1 centime par kilowattheure.
 3 Un règlement du Conseil d'Etat [E] fixe la quotité, les modalités de perception et la gestion du fonds.
 
 [E] Règlement du 04.10.2006 d'application de la loi du 16.05.2006 sur l'énergie (BLV 730.01.1)
@@ -974,8 +992,15 @@ Activités 1
 
 notamment :
 a.
+1
+4
 
 les réalisations techniques ;
+
+Modifié par la loi du 29.10.2013 entrée en vigueur le 01.07.2014
+Modifié par la loi du 21.01.2020 entrée en vigueur le 01.05.2020
+
+14
 
 b.
 
@@ -1007,14 +1032,10 @@ Art. 40c
 
 Demande 1
 
-1 La procédure de demande de subvention est définie dans le règlement.
+1 La procédure de demande de subvention est définie dans le règlement[E].
 2 Les demandes de subvention sont accompagnées de tous les documents utiles ou requis.
 
-1
-
-Modifié par la loi du 29.10.2013 entrée en vigueur le 01.07.2014
-
-14
+[E] Règlement du 04.10.2006 d'application de la loi du 16.05.2006 sur l'énergie (BLV 730.01.1)
 
 Art. 40d
 
@@ -1041,6 +1062,8 @@ Forme 1
 1 Les subventions sont octroyées par décision ou convention.
 2 Elles peuvent revêtir les formes suivantes :
 
+1
+
 a.
 
 prestation pécuniaire ;
@@ -1056,6 +1079,10 @@ prêt sans intérêt ou à taux fixe préférentiel ;
 d.
 
 cautionnement.
+
+Modifié par la loi du 29.10.2013 entrée en vigueur le 01.07.2014
+
+15
 
 Art. 40f
 
@@ -1099,13 +1126,6 @@ signature de la convention.
 supérieure à 18 mois.
 
 4 La durée maximale de validité de l'octroi n'excède en aucun cas 5 ans.
-
-1
-
-Modifié par la loi du 29.10.2013 entrée en vigueur le 01.07.2014
-
-15
-
 5 Au-delà de ce délai maximal, le renouvellement de la subvention implique le réexamen complet de la
 
 demande.
@@ -1134,6 +1154,12 @@ subventionné et sur présentation des justificatifs de paiement.
 demande doit être motivée par le bénéficiaire qui fournit toutes les pièces utiles ou requises par le
 service.
 
+1
+
+Modifié par la loi du 29.10.2013 entrée en vigueur le 01.07.2014
+
+16
+
 Art. 40j
 
 Contrôle 1
@@ -1147,7 +1173,9 @@ sont respectées.
 4 Le bénéficiaire, de même que les personnes impliquées dans le projet subventionné, sont tenues de
 
 fournir au service toutes les informations utiles au contrôle et au suivi de la demande.
-5 L'article 19 de la loi sur les subventions est au surplus applicable.
+5 L'article 19 de la loi sur les subventions[N] est au surplus applicable.
+
+[N] Loi du 22.02.2005 sur les subventions (BLV 610.15)
 
 Art. 40k
 
@@ -1160,12 +1188,6 @@ restitution de celle-ci.
 2 Le service lui adresse un avertissement assorti d'un délai pour remédier à la situation. A défaut
 
 d'exécution, le département statue sur la restitution de la subvention.
-
-1
-
-Modifié par la loi du 29.10.2013 entrée en vigueur le 01.07.2014
-
-16
 
 Titre VIter
 Art. 40l
@@ -1188,15 +1210,22 @@ Art. 40m
 
 Recours 1
 
-1 La loi sur la procédure administrative est applicable aux décisions rendues en vertu de la présente loi,
+1 La loi sur la procédure administrative[O] est applicable aux décisions rendues en vertu de la présente
 
-ainsi qu'aux recours contre dites décisions.
+loi, ainsi qu'aux recours contre dites décisions.
 
 2 Le département peut recourir, dans le délai légal, contre la décision communale refusant l'autorisation
 
 d'implantation d'un dispositif permettant la valorisation d'une énergie renouvelable ou d'amélioration
 de l'efficacité énergétique. La décision de refus communale est notifiée au service en même temps
 qu'au requérant.
+[O] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+
+1
+
+Modifié par la loi du 29.10.2013 entrée en vigueur le 01.07.2014
+
+17
 
 Titre VII
 Art. 41
@@ -1204,13 +1233,14 @@ Art. 41
 Dispositions pénale et finale
 Contraventions
 
-1 Les infractions à la présente loi et ses règlements d'exécution sont punies d'amende jusqu'à Fr.
+1 Les infractions à la présente loi et ses règlements d'exécution[E] sont punies d'amende jusqu'à Fr.
 
 50'000.-.
 
-2 La poursuite a lieu conformément à la loi sur les contraventions [I] .
+2 La poursuite a lieu conformément à la loi sur les contraventions [P] .
 
-[I] Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+[E] Règlement du 04.10.2006 d'application de la loi du 16.05.2006 sur l'énergie (BLV 730.01.1)
+[P] Loi du 19.05.2009 sur les contraventions (BLV 312.11)
 
 Art. 42
 
@@ -1229,11 +1259,6 @@ soumis à l'approbation du département.
 5 Le montant des frais extraordinaires, tels que frais d'expertise, d'enquête ou de publication, est perçu
 
 en sus.
-1
-
-Modifié par la loi du 29.10.2013 entrée en vigueur le 01.07.2014
-
-17
 
 6 En règle générale, les émoluments et les frais sont supportés par le requérant.
 7 Le service peut les mettre à la charge d'un tiers si les circonstances le justifient, notamment lorsque
@@ -1249,5 +1274,9 @@ Exécution
 
 l'article 84, alinéa 1, lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée
 en vigueur.
+
+1
+
+Modifié par la loi du 29.10.2013 entrée en vigueur le 01.07.2014
 
 18
