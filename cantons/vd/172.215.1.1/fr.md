@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "172.215.1.1"
 title: "ARRÊTÉ sur la composition des départements et les noms des services de l'administration"
 lang: "fr"
-version: "2020-03-18"
-source: "https://www.lexfind.ch/tolv/185845/fr"
+version: "2020-05-01"
+source: "https://www.lexfind.ch/tolv/188204/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22358"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 18.03.2020 (Actuelle)
-Document généré le : 14.04.2020
+Entrée en vigueur dès le 01.05.2020 (Actuelle)
+Document généré le : 12.05.2020
 
 ARRÊTÉ
 172.215.1.1
@@ -24,7 +24,7 @@ vu le préavis de la Chancellerie d'Etat
 arrête
 Art. 1
 
-2
+2, 3
 
 1 Le Département des institutions et du territoire comprend les services suivants :
 
@@ -34,7 +34,7 @@ Secrétariat général.
 
 b.
 
-Service du développement territorial.
+...
 
 c.
 
@@ -46,15 +46,23 @@ d.
 
 e.
 
-Service juridique et législatif.
+...
 
 f.
 
-Service des communes et du logement.
+...
 
 g.
 
 Service des curatelles et tutelles professionnelles.
+
+h.
+
+Direction générale du territoire et du logement.
+
+i.
+
+Direction générale des affaires institutionnelles et des communes.
 
 2 ...
 3 ...
@@ -64,6 +72,12 @@ Art. 2
 1 Le Département de la formation, de la jeunesse et de la culture comprend les services suivants :
 
 2
+3
+
+Modifié par le arrêté du 25.03.2020 entré en vigueur le 18.03.2020
+Modifié par le arrêté du 06.05.2020 entré en vigueur le 01.05.2020
+
+1
 
 a.
 
@@ -76,10 +90,6 @@ Direction générale de l'enseignement obligatoire.
 c.
 
 Direction générale de l'enseignement postobligatoire.
-
-Modifié par le arrêté du 25.03.2020 entré en vigueur le 18.03.2020
-
-1
 
 d.
 
@@ -160,6 +170,10 @@ Art. 5
 
 2
 
+Modifié par le arrêté du 25.03.2020 entré en vigueur le 18.03.2020
+
+2
+
 a.
 
 Secrétariat général.
@@ -171,10 +185,6 @@ Service de l'emploi.
 c.
 
 Direction générale de l'agriculture, de la viticulture et des affaires vétérinaires.
-
-Modifié par le arrêté du 25.03.2020 entré en vigueur le 18.03.2020
-
-2
 
 d.
 
@@ -244,17 +254,19 @@ Art. 8
 
 l'administration est abrogé.
 
+1
+2
+
 des départements et les noms des services de
+
+Modifié par le arrêté du 06.03.2019 entré en vigueur le 01.07.2019
+Modifié par le arrêté du 25.03.2020 entré en vigueur le 18.03.2020
+
+3
 
 Art. 9
 1 La Chancellerie d'Etat est chargée de l'exécution du présent arrêté qui entre en vigueur le 1er janvier
 
 2019.
 
-1
-2
-
-Modifié par le arrêté du 06.03.2019 entré en vigueur le 01.07.2019
-Modifié par le arrêté du 25.03.2020 entré en vigueur le 18.03.2020
-
-3
+4
