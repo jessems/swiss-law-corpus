@@ -4,12 +4,12 @@ sr: "0.107.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/542"
 title: "Fakultativprotokoll vom 25. Mai 2000 zum Übereinkommen über die Rechte des Kindes betreffend die Beteiligung von Kindern an bewaffneten Konflikten"
 lang: "de"
-version: "2016-12-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/542/20161229/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-542-20161229-de-pdf-a.pdf"
+version: "2020-05-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/542/20200504/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-542-20200504-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Übersetzung1
+Übersetzung
 
 0.107.1
 
@@ -18,15 +18,15 @@ zum Übereinkommen über die Rechte des Kindes
 betreffend die Beteiligung von Kindern
 an bewaffneten Konflikten
 Abgeschlossen in New York am 25. Mai 2000
-Von der Bundesversammlung genehmigt am 12. Juni 20022
+Von der Bundesversammlung genehmigt am 12. Juni 20021
 Schweizerische Ratifikationsurkunde hinterlegt am 26. Juni 2002
 In Kraft getreten für die Schweiz am 26. Juli 2002
 
-(Stand am 29. Dezember 2016)
+(Stand am 4. Mai 2020)
 
 Die Vertragsstaaten dieses Protokolls,
 ermutigt durch die überwältigende Unterstützung für das Übereinkommen über die
-Rechte des Kindes3, in der die allgemeine Entschlossenheit zum Ausdruck kommt,
+Rechte des Kindes2, in der die allgemeine Entschlossenheit zum Ausdruck kommt,
 auf die Förderung und den Schutz der Rechte des Kindes hinzuwirken,
 erneut bekräftigend, dass die Rechte des Kindes eines besonderen Schutzes bedürfen, und dazu aufrufend, die Situation der Kinder ohne jeden Unterschied stetig zu
 verbessern und ihre Entwicklung und Erziehung in Frieden und Sicherheit zu ermöglichen,
@@ -36,7 +36,7 @@ des Friedens sowie auf die dauerhafte Sicherheit und Entwicklung haben,
 unter Verurteilung der Tatsache, dass Kinder in bewaffneten Konflikten zu Zielen
 werden und völkerrechtlich geschützte Objekte, darunter Örtlichkeiten, an denen
 sich gewöhnlich eine bedeutende Zahl von Kindern aufhält, wie Schulen und Krankenhäuser, direkt angegriffen werden,
-unter Hinweis auf die Annahme des Statuts des Internationalen Strafgerichtshofs4,
+unter Hinweis auf die Annahme des Statuts des Internationalen Strafgerichtshofs3,
 insbesondere auf die Einstufung der Zwangsverpflichtung oder Eingliederung von
 Kindern unter fünfzehn Jahren oder ihrer Verwendung zur aktiven Teilnahme an
 Feindseligkeiten sowohl in internationalen als auch in nicht internationalen bewaffneten Konflikten als Kriegsverbrechen,
@@ -46,13 +46,10 @@ Schutz von Kindern vor einer Beteiligung an bewaffneten Konflikten zu verbessern
 
 AS 2002 3579; BBl 2001 6309
 1
-Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
-dieser Sammlung.
-2
 Art. 1 Abs. 1 des BB vom 12. Juni 2002 (AS 2002 3578)
-3
+2
 SR 0.107
-4
+3
 SR 0.312.1
 
 1
@@ -74,7 +71,7 @@ unter Hinweis darauf, dass die 26. Internationale Konferenz des Roten Kreuzes un
 des Roten Halbmonds im Dezember 1995 unter anderem die Empfehlung abgegeben
 hat, dass die an einem Konflikt beteiligten Parteien alle durchführbaren Massnahmen treffen, um sicherzustellen, dass Kinder unter 18 Jahren nicht an Feindseligkeiten teilnehmen,
 erfreut darüber, dass im Juni 1999 das Übereinkommen Nr. 182 der Internationalen
-Arbeitsorganisation über das Verbot und unverzügliche Massnahmen zur Beseitigung der schlimmsten Formen der Kinderarbeit5 einstimmig angenommen wurde,
+Arbeitsorganisation über das Verbot und unverzügliche Massnahmen zur Beseitigung der schlimmsten Formen der Kinderarbeit4 einstimmig angenommen wurde,
 das unter anderem die zwangsweise und die im Rahmen der Wehrpflicht erfolgende
 Einziehung von Kindern zum Einsatz in bewaffneten Konflikten verbietet,
 mit grösster Beunruhigung verurteilend, dass bewaffnete Gruppen, die sich von den
@@ -84,7 +81,7 @@ und im Bewusstsein der Verantwortung derjenigen, die Kinder in diesem Sinne
 einziehen, ausbilden und einsetzen,
 unter Hinweis darauf, dass jede an einem bewaffneten Konflikt beteiligte Partei
 verpflichtet ist, die Bestimmungen des humanitären Völkerrechts einzuhalten,
-unter Hinweis darauf, dass dieses Protokoll die in der Charta der Vereinten Nationen6 verankerten Ziele und Grundsätze, einschliesslich des Artikels 51, sowie die
+unter Hinweis darauf, dass dieses Protokoll die in der Charta der Vereinten Nationen5 verankerten Ziele und Grundsätze, einschliesslich des Artikels 51, sowie die
 einschlägigen Normen des humanitären Rechts unberührt lässt,
 in dem Bewusstsein, dass Frieden und Sicherheit auf der Grundlage der uneingeschränkten Achtung der in der Charta der Vereinten Nationen enthaltenen Ziele und
 Grundsätze sowie der Einhaltung der anwendbaren Übereinkünfte auf dem Gebiet
@@ -95,8 +92,8 @@ wirtschaftlichen oder sozialen Stellung oder ihres Geschlechts besonders gefähr
 sind, im Widerspruch zu diesem Protokoll eingezogen oder in Feindseligkeiten
 eingesetzt zu werden,
 eingedenk der Notwendigkeit, die wirtschaftlichen, sozialen und politischen Ursachen zu berücksichtigen, die der Beteiligung von Kindern an bewaffneten Konflikten zu Grunde liegen,
+4
 5
-6
 
 2
 
@@ -225,10 +222,10 @@ sind oder es unterzeichnet haben, zur Unterzeichnung auf.
 2. Dieses Protokoll bedarf der Ratifikation und steht allen Staaten zum Beitritt
 offen. Die Ratifikations- oder Beitrittsurkunden werden beim Generalsekretär der
 Vereinten Nationen hinterlegt.
-3. Der Generalsekretär unterrichtet in seiner Eigenschaft als Depositar7 des Übereinkommens und des Protokolls alle Vertragsstaaten des Übereinkommens sowie
+3. Der Generalsekretär unterrichtet in seiner Eigenschaft als Depositar6 des Übereinkommens und des Protokolls alle Vertragsstaaten des Übereinkommens sowie
 alle Staaten, die das Übereinkommen unterzeichnet haben, über jede gemäss Artikel 3 hinterlegte Erklärungsurkunde.
 
-7
+6
 
 Deutschland, Österreich: Verwahrer
 
@@ -287,7 +284,7 @@ beglaubigte Abschriften dieses Protokolls.
 
 Menschenrechte und Grundfreiheiten
 
-Geltungsbereich am 29. Dezember 20168
+Geltungsbereich am 4. Mai 20207
 Vertragsstaaten
 
 Ratifikation
@@ -466,12 +463,12 @@ Deutschland* **
 13. Januar
 2005
 
-8
+7
 
 8
 
 AS 2002 3579, 2003 2494, 2004 3879, 2005 3561, 2006 593, 2007 419 4669, 2008 4045,
-2009 1291, 2010 4523, 2012 405 6031, 2014 1313, 2015 4197 und 2017 31.
+2009 1291, 2010 4523, 2012 405 6031, 2014 1313, 2015 4197, 2017 31, 2020 1561.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
@@ -494,9 +491,11 @@ Ecuador*
 El Salvador*
 Eritrea*
 Estland*
+Eswatini*
 Finnland* **
 Frankreich*
 Gabun*
+Gambia*
 Georgien*
 Ghana*
 Grenada*
@@ -528,8 +527,6 @@ Kenia*
 Kirgisistan*
 Kiribati*
 Kolumbien*
-Kongo (Brazzaville)*
-Kongo (Kinshasa)*
 
 20. September 2002 B
 14. Oktober
@@ -544,11 +541,13 @@ Kongo (Kinshasa)*
 2005 B
 12. Februar
 2014
+24. September 2012 B
 10. April
 2002
 5. Februar
 2003
 21. September 2010
+27. September 2019
 3. August
 2010 B
 9. Dezember 2014
@@ -605,8 +604,6 @@ Kongo (Kinshasa)*
 16. September 2015 B
 25. Mai
 2005
-24. September 2010 B
-11. November 2001
 
 20. Oktober
 2002
@@ -621,12 +618,16 @@ Kongo (Kinshasa)*
 2005
 12. März
 2014
+24. Oktober
+2012
 10. Mai
 2002
 5. März
 2003
 21. Oktober
 2010
+27. Oktober
+2019
 3. September 2010
 9. Januar
 2015
@@ -681,10 +682,6 @@ Kongo (Kinshasa)*
 2015
 25. Juni
 2005
-24. Oktober
-2010
-12. Februar
-2002
 
 9
 
@@ -700,6 +697,8 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Kongo (Brazzaville)*
+Kongo (Kinshasa)*
 Korea (Süd-)*
 Kroatien*
 Kuba*
@@ -719,7 +718,6 @@ Mali*
 Malta*
 Marokko*
 Mauritius*
-Mazedonien*
 Mexiko*
 Mikronesien*
 Moldau*
@@ -727,6 +725,7 @@ Monaco*
 Mongolei*
 Montenegro*
 Mosambik*
+Myanmar*
 Namibia*
 Nepal*
 Neuseeland* b
@@ -734,16 +733,16 @@ Nicaragua*
 Niederlande*
 Niger*
 Nigeria*
+Nordmazedonien*
 Norwegen* **
 Oman*
 Österreich*
 Pakistan*
 Palästina*
 Panama*
-Paraguay*
-Peru*
-Philippinen*
 
+24. September 2010 B
+11. November 2001
 24. September 2004
 1. November 2002
 9. Februar
@@ -774,8 +773,6 @@ Philippinen*
 2002
 12. Februar
 2009
-12. Januar
-2004
 15. März
 2002
 26. Oktober
@@ -789,6 +786,7 @@ Philippinen*
 2007 N
 19. Oktober
 2004 B
+27. September 2019
 16. April
 2002
 3. Januar
@@ -800,6 +798,8 @@ Philippinen*
 13. März
 2012 B
 25. September 2012
+12. Januar
+2004
 23. September 2003
 17. September 2004 B
 1. Februar
@@ -809,12 +809,11 @@ Philippinen*
 2014 B
 8. August
 2001
-27. September 2002
-8. Mai
-2002
-26. August
-2003
 
+24. Oktober
+2010
+12. Februar
+2002
 24. Oktober
 2004
 1. Dezember 2002
@@ -849,8 +848,6 @@ Philippinen*
 2002
 12. März
 2009
-12. Februar
-2004
 15. April
 2002
 26. November 2015
@@ -862,6 +859,8 @@ Philippinen*
 3. Juni
 2007
 19. November 2004
+27. Oktober
+2019
 16. Mai
 2002
 3. Februar
@@ -876,6 +875,8 @@ Philippinen*
 2012
 25. Oktober
 2012
+12. Februar
+2004
 23. Oktober
 2003
 17. Oktober
@@ -887,11 +888,6 @@ Philippinen*
 2014
 12. Februar
 2002
-27. Oktober
-2002
-8. Juni
-2002
-26. September 2003
 
 10
 
@@ -907,6 +903,9 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Paraguay*
+Peru*
+Philippinen*
 Polen* **
 Portugal*
 Ruanda*
@@ -931,7 +930,7 @@ St. Lucia*
 St. Vincent und die Grenadinen*
 Sudan*
 Südafrika*
-Swasiland*
+Südsudan*
 Syrien*
 Tadschikistan*
 Tansania*
@@ -947,10 +946,12 @@ Uganda*
 Ungarn* **
 Ukraine*
 Uruguay*
-Usbekistan*
-Vanuatu*
-Venezuela*
 
+27. September 2002
+8. Mai
+2002
+26. August
+2003
 7. April
 2005
 19. August
@@ -992,7 +993,7 @@ Venezuela*
 26. Juli
 2005
 24. September 2009
-24. September 2012 B
+27. September 2018
 17. Oktober
 2003 B
 5. August
@@ -1019,10 +1020,12 @@ Venezuela*
 11. Juli
 2005
 9. September 2003
-23. Dezember 2008 B
-26. September 2007
-23. September 2003
 
+27. Oktober
+2002
+8. Juni
+2002
+26. September 2003
 7. Mai
 2005
 19. September 2003
@@ -1069,8 +1072,8 @@ Venezuela*
 2005
 24. Oktober
 2009
-24. Oktober
-2012
+27. Oktober
+2018
 17. November 2003
 5. September 2002
 11. Dezember 2004
@@ -1095,12 +1098,6 @@ Venezuela*
 2005
 9. Oktober
 2003
-23. Januar
-2009
-26. Oktober
-2007
-23. Oktober
-2003
 
 11
 
@@ -1116,38 +1113,55 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Usbekistan*
+Vanuatu*
+Venezuela*
 Vereinigte Staaten*
 Vereinigtes Königreich* **
 Jersey
 Vietnam*
+Zentralafrikanische Republik*
 Zypern* **
 
+23. Dezember 2008 B
+26. September 2007
+23. September 2003
 23. Dezember 2002
 24. Juni
 2003
 29. April
 2014
 20. Dezember 2001
+21. September 2017
 2. Juli
 2010
 
 23. Januar
+26. Oktober
+23. Oktober
+23. Januar
 24. Juli
 29. April
 12. Februar
+21. Oktober
 2. August
 
+2009
+2007
+2003
 2003
 2003
 2014
 2002
+2017
 2010
 
 * Vorbehalte und Erklärungen.
 ** Einwendungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der
-Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit
+Ausnahme der Vorbehalte und Erklärungen der Schweiz. Die französischen und englischen
+Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der
+Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 a Diese Unterzeichnung wird für das Königreich Belgien vorgenommen; sie bindet
 gleichermassen die französischsprachige, die flämischsprachige und die deutschsprachige
 Gemeinschaft.
@@ -1155,13 +1169,13 @@ b Für Tokelau wird diese Annahme erst dann gelten, wenn die neuseeländische Re
 beim Depositar eine diesbezügliche Erklärung hinterlegt hat.
 
 Vorbehalte und Erklärungen
-Schweiz9
+Schweiz8
 Die schweizerische Regierung erklärt in Übereinstimmung mit Art. 3 Abs. 2 des
 Fakultativprotokolls, dass das Mindestalter für die Rekrutierung von Freiwilligen in
 ihre nationalen Streitkräfte 18 Jahre beträgt. Die schweizerische Rechtsordnung
 sieht dieses Alter vor.
 
-9
+8
 
 12
 

@@ -4,12 +4,12 @@ sr: "0.107.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/542"
 title: "Protocollo facoltativo del 25 maggio 2000 alla Convenzione sui diritti del fanciullo relativo alla partecipazione di fanciulli a conflitti armati"
 lang: "it"
-version: "2016-12-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/542/20161229/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-542-20161229-it-pdf-a.pdf"
+version: "2020-05-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/542/20200504/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-542-20200504-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
+Traduzione
 
 0.107.1
 
@@ -17,14 +17,14 @@ Protocollo facoltativo
 alla Convenzione sui diritti del fanciullo relativo
 alla partecipazione di fanciulli a conflitti armati
 Concluso a New York il 25 maggio 2000
-Approvato dall’Assemblea federale il 12 giugno 20022
+Approvato dall’Assemblea federale il 12 giugno 20021
 Ratificato con strumenti di ratifica depositati dalla Svizzera il 26 giugno 2002
 Entrato in vigore per la Svizzera il 26 luglio 2002
 
-(Stato 29 dicembre 2016)
+(Stato 4 maggio 2020)
 
 Gli Stati parte al presente Protocollo,
-incoraggiati dal grande sostegno raccolto dalla Convenzione sui diritti del fanciullo3,
+incoraggiati dal grande sostegno raccolto dalla Convenzione sui diritti del fanciullo2,
 che denota una volontà generale di promuovere e tutelare i diritti dei fanciulli;
 ribadendo che i diritti dei fanciulli necessitano di una protezione speciale e desiderosi di lanciare un appello al fine di migliorare incessantemente la situazione dei
 fanciulli, senza distinzione, e di permettere il loro sviluppo e la loro educazione in
@@ -35,7 +35,7 @@ di una sicurezza e di uno sviluppo sostenibili;
 condannando il fatto che fanciulli siano utilizzati come bersaglio in conflitti armati,
 nonché gli attacchi diretti di luoghi protetti dal diritto internazionale, segnatamente
 luoghi in cui si trovano generalmente numerosi fanciulli, quali le scuole e gli ospedali;
-prendendo atto dell’adozione dello Statuto di Roma della Corte penale internazionale4, che include segnatamente tra i crimini di guerra, nei conflitti armati internazionali come in quelli non internazionali, il reclutamento forzato o l’arruolamento
+prendendo atto dell’adozione dello Statuto di Roma della Corte penale internazionale3, che include segnatamente tra i crimini di guerra, nei conflitti armati internazionali come in quelli non internazionali, il reclutamento forzato o l’arruolamento
 di fanciulli di età inferiore ai 15 anni nelle forze armate nazionali o il loro impiego
 attivo nelle ostilità;
 considerando pertanto che per rafforzare ulteriormente i diritti riconosciuti nell’ambito della Convenzione sui diritti del fanciullo è necessario migliorare la protezione
@@ -44,15 +44,13 @@ facendo notare che l’articolo 1 della Convenzione sui diritti del fanciullo sp
 che, ai sensi della Convenzione, per fanciullo si intende ogni essere umano avente
 un’età inferiore a diciott’anni, salvo se abbia raggiunto prima la maturità in virtù
 della legislazione applicabile;
-
+convinti del fatto che l’adozione di un protocollo facoltativo relativo alla Convenzione che aumenti l’età minima di un eventuale arruolamento nelle forze armate e
 RU 2002 3579; FF 2001 5595
 1
-Dal testo originale francese.
-2
 Art. 1 cpv. 1 del DF del 12 giu. 2002 (RU 2002 3578).
-3
+2
 RS 0.107
-4
+3
 RS 0.312.1
 
 1
@@ -61,7 +59,6 @@ RS 0.312.1
 
 Diritti dell’uomo e libertà fondamentali
 
-convinti del fatto che l’adozione di un protocollo facoltativo relativo alla Convenzione che aumenti l’età minima di un eventuale arruolamento nelle forze armate e
 della partecipazione alle ostilità contribuirà in maniera effettiva all’attuazione del
 processo secondo il quale l’interesse superiore del fanciullo deve essere poziore in
 tutte le decisioni che lo concernono;
@@ -71,7 +68,7 @@ che le parti a un conflitto prendano tutte le misure possibili per evitare che f
 di età inferiore ai 18 anni prendano parte alle ostilità;
 felicitandosi dell’adozione per consenso, nel giugno del 1999, della Convenzione
 n. 182 dell’Organizzazione internazionale del Lavoro concernente il divieto delle
-forme più manifeste di sfruttamento del fanciullo5 sul lavoro e l’azione immediata
+forme più manifeste di sfruttamento del fanciullo4 sul lavoro e l’azione immediata
 volta alla loro abolizione, che vieta il reclutamento forzato o obbligatorio di minori
 ai fini di un loro impiego in conflitti armati;
 condannando con una profonda inquietudine l’arruolamento, l’istruzione e l’impiego
@@ -80,7 +77,7 @@ armati distinti dalle forze armate di uno Stato, e riconoscendo la responsabilit
 persone che reclutano, formano e impiegano fanciulli per questi scopi;
 ricordando l’obbligo per ogni parte a un conflitto armato di conformarsi alle disposizioni del diritto internazionale umanitario;
 sottolineando che il presente Protocollo non pregiudica gli obiettivi e i principi
-enunciati nello Statuto delle Nazioni Unite6, segnatamente all’articolo 51, né le
+enunciati nello Statuto delle Nazioni Unite5, segnatamente all’articolo 51, né le
 pertinenti norme del diritto umanitario;
 coscienti del fatto che condizioni di pace e sicurezza fondate sul rispetto integrale
 degli obiettivi e dei principi enunciati nello Statuto delle Nazioni Unite e il rispetto
@@ -97,8 +94,9 @@ incoraggiando la partecipazione della comunità e, in particolare, dei fanciulli
 giovani vittime, alla diffusione di programmi informativi e educativi concernenti
 l’applicazione del presente Protocollo,
 hanno convenuto quanto segue:
+
+4
 5
-6
 
 2
 
@@ -271,7 +269,7 @@ gli Stati che hanno firmato la Convenzione.
 
 Partecipazione di fanciulli a conflitti armati. Prot. facoltativo
 
-Campo d’applicazione il 29 dicembre 20167
+Campo d’applicazione il 4 maggio 20206
 Stati partecipanti
 
 Ratifica
@@ -310,11 +308,9 @@ Camerun*
 Canada*
 Capo Verde*
 Ceca, Repubblica*
+Centrafricana, Repubblica*
 Ciad*
 Cile*
-Cina*
-Hong Kong
-Macao
 
 24 settembre
 9 dicembre
@@ -348,13 +344,11 @@ Macao
 7 luglio
 10 maggio
 30 novembre
+21 settembre
 28 agosto
 31 luglio
-20 febbraio
-20 febbraio
-20 febbraio
 
-7
+6
 
 Entrata in vigore
 
@@ -390,11 +384,9 @@ Entrata in vigore
 2000
 2002 A
 2001
+2017
 2002
 2003
-2008
-2008
-2008
 
 24 ottobre
 9 gennaio
@@ -428,11 +420,9 @@ Entrata in vigore
 12 febbraio
 10 giugno
 12 febbraio
+21 ottobre
 28 settembre
 31 agosto
-20 marzo
-20 marzo
-20 marzo
 
 2003
 2009
@@ -466,14 +456,13 @@ Entrata in vigore
 2002
 2002
 2002
+2017
 2002
 2003
-2008
-2008
-2008
 
-RU 2002 3579, 2003 2494, 2004 3879, 2005 3561, 2006 593, 2007 419 4669, 2008 4045,
-2009 1291, 2010 4523, 2012 405 6031, 2014 1313, 2015 4197 e 2017 31.
+Completa quelli in RU 2002 3579, 2003 2494, 2004 3879, 2005 3561, 2006 593,
+2007 419 4669, 2008 4045, 2009 1291, 2010 4523, 2012 405 6031, 2014 1313,
+2015 4197, 2017 31 e 2020 1561.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -491,6 +480,9 @@ Successione (S)
 
 Entrata in vigore
 
+Cina*
+Hong Kong
+Macao
 Cipro* **
 Colombia*
 Congo (Brazzaville) *
@@ -510,11 +502,13 @@ Egitto*
 El Salvador*
 Eritrea*
 Estonia*
+Eswatini
 Etiopia*
 Filippine*
 Finlandia* **
 Francia*
 Gabon*
+Gambia*
 Georgia*
 Germania* **
 Ghana*
@@ -530,10 +524,13 @@ Guinea-Bissau*
 Guyana*
 Honduras*
 India*
-Indonesia*
-Iraq*
-Irlanda*
 
+20 febbraio
+2008
+20 febbraio
+2008
+20 febbraio
+2008
 2 luglio
 2010
 25 maggio
@@ -567,6 +564,7 @@ Irlanda*
 2005 A
 12 febbraio
 2014
+24 settembre 2012 A
 14 maggio
 2014
 26 agosto
@@ -576,6 +574,7 @@ Irlanda*
 5 febbraio
 2003
 21 settembre 2010
+27 settembre 2019
 3 agosto
 2010 A
 13 dicembre 2004
@@ -602,11 +601,10 @@ Irlanda*
 14 agosto
 2002 A
 30 novembre 2005
-24 settembre 2012
-24 giugno
-2008 A
-18 novembre 2002
 
+20 marzo
+20 marzo
+20 marzo
 2 agosto
 25 giugno
 24 ottobre
@@ -626,11 +624,13 @@ Irlanda*
 18 maggio
 16 marzo
 12 marzo
+24 ottobre
 14 giugno
 26 settembre
 10 maggio
 5 marzo
 21 ottobre
+27 ottobre
 3 settembre
 13 gennaio
 9 gennaio
@@ -646,12 +646,12 @@ Irlanda*
 11 settembre
 14 settembre
 30 dicembre
-24 ottobre
-24 luglio
-18 dicembre
 
 8
 
+2008
+2008
+2008
 2010
 2005
 2010
@@ -671,11 +671,13 @@ Irlanda*
 2002
 2005
 2014
+2012
 2014
 2003
 2002
 2003
 2010
+2019
 2010
 2005
 2015
@@ -691,9 +693,6 @@ Irlanda*
 2010
 2002
 2005
-2012
-2008
-2002
 
 0.107.1
 
@@ -705,6 +704,9 @@ Ratifica
 Adesione (A)
 Successione (S)
 
+Indonesia*
+Iraq*
+Irlanda*
 Islanda*
 Israele*
 Italia*
@@ -720,7 +722,7 @@ Libia*
 Liechtenstein*
 Lituania*
 Lussemburgo*
-Macedonia*
+Macedonia del Nord*
 Madagascar*
 Malawi*
 Malaysia*
@@ -736,6 +738,7 @@ Monaco*
 Mongolia*
 Montenegro*
 Mozambico*
+Myanmar*
 Namibia*
 Nepal*
 Nicaragua*
@@ -745,10 +748,10 @@ Norvegia* **
 Nuova Zelanda* b
 Oman*
 Paesi Bassi*
-Pakistan*
-Palestina*
-Panama*
 
+24 settembre
+24 giugno
+18 novembre
 1° ottobre
 18 luglio
 9 maggio
@@ -780,6 +783,7 @@ Panama*
 6 ottobre
 2 maggio
 19 ottobre
+27 settembre
 16 aprile
 3 gennaio
 17 marzo
@@ -789,12 +793,12 @@ Panama*
 12 novembre
 17 settembre
 24 settembre
-17 novembre
-7 aprile
-8 agosto
 
 Entrata in vigore
 
+2012
+2008 A
+2002
 2001
 2005
 2002
@@ -826,6 +830,7 @@ Entrata in vigore
 2004
 2007 S
 2004 A
+2019
 2002
 2007
 2005 A
@@ -835,10 +840,10 @@ Entrata in vigore
 2001
 2004 A
 2009
-2016
-2014 A
-2001
 
+24 ottobre
+24 luglio
+18 dicembre
 12 febbraio
 18 agosto
 9 giugno
@@ -870,6 +875,7 @@ Entrata in vigore
 6 novembre
 3 giugno
 19 novembre
+27 ottobre
 16 maggio
 3 febbraio
 17 aprile
@@ -879,10 +885,10 @@ Entrata in vigore
 12 febbraio
 17 ottobre
 24 ottobre
-17 dicembre
-7 maggio
-12 febbraio
 
+2012
+2008
+2002
 2002
 2005
 2002
@@ -914,6 +920,7 @@ Entrata in vigore
 2004
 2007
 2004
+2019
 2002
 2007
 2005
@@ -923,10 +930,6 @@ Entrata in vigore
 2002
 2004
 2009
-2016
-2014
-2002
-
 9
 
 0.107.1
@@ -939,6 +942,9 @@ Ratifica
 Adesione (A)
 Successione (S)
 
+Pakistan*
+Palestina*
+Panama*
 Paraguay*
 Perù*
 Polonia* **
@@ -966,10 +972,10 @@ Spagna* **
 Sri Lanka*
 Stati Uniti*
 Sudafrica*
+Sudan del Sud*
 Sudan*
 Svezia* **
 Svizzera*
-Swaziland*
 Tagikistan*
 Tanzania*
 Thailandia*
@@ -980,8 +986,10 @@ Turchia*
 Turkmenistan*
 Ucraina*
 Uganda*
-Ungheria* **
 
+17 novembre
+7 aprile
+8 agosto
 27 settembre
 8 maggio
 7 aprile
@@ -1009,10 +1017,10 @@ Ungheria* **
 8 settembre
 23 dicembre
 24 settembre
+27 settembre
 26 luglio
 20 febbraio
 26 giugno
-24 settembre
 5 agosto
 11 novembre
 27 febbraio
@@ -1023,12 +1031,14 @@ Ungheria* **
 29 aprile
 11 luglio
 6 maggio
-24 febbraio
 
 10
 
 Entrata in vigore
 
+2016
+2014 A
+2001
 2002
 2002
 2005
@@ -1056,10 +1066,10 @@ Entrata in vigore
 2000
 2002
 2009
+2018
 2005
 2003
 2002
-2012 A
 2002 A
 2004 A
 2006 A
@@ -1070,8 +1080,10 @@ Entrata in vigore
 2005 A
 2005
 2002 A
-2010
 
+17 dicembre
+7 maggio
+12 febbraio
 27 ottobre
 8 giugno
 7 maggio
@@ -1099,10 +1111,10 @@ Entrata in vigore
 12 febbraio
 23 gennaio
 24 ottobre
+27 ottobre
 26 agosto
 20 marzo
 26 luglio
-24 ottobre
 5 settembre
 11 dicembre
 27 marzo
@@ -1113,8 +1125,10 @@ Entrata in vigore
 29 maggio
 11 agosto
 6 giugno
-24 marzo
 
+2016
+2014
+2002
 2002
 2002
 2005
@@ -1142,10 +1156,10 @@ Entrata in vigore
 2002
 2003
 2009
+2018
 2005
 2003
 2002
-2012
 2002
 2004
 2006
@@ -1156,7 +1170,6 @@ Entrata in vigore
 2005
 2005
 2002
-2010
 
 0.107.1
 
@@ -1168,6 +1181,7 @@ Ratifica
 Adesione (A)
 Successione (S)
 
+Ungheria* **
 Uruguay*
 Uzbekistan*
 Vanuatu*
@@ -1176,6 +1190,7 @@ Vietnam*
 Yemen*
 Zimbabwe*
 
+24 febbraio
 9 settembre
 23 dicembre
 26 settembre
@@ -1186,6 +1201,7 @@ Zimbabwe*
 
 Entrata in vigore
 
+2010
 2003
 2008 A
 2007
@@ -1194,6 +1210,7 @@ Entrata in vigore
 2007 A
 2013 A
 
+24 marzo
 9 ottobre
 23 gennaio
 26 ottobre
@@ -1202,6 +1219,7 @@ Entrata in vigore
 2 aprile
 22 giugno
 
+2010
 2003
 2009
 2007
@@ -1212,22 +1230,22 @@ Entrata in vigore
 
 * Riserve e dichiarazioni.
 ** Obiezioni.
-Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
-Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione
-delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto
-internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU, eccetto le riserve e
+dichiarazioni della Svizzera. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et
+Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione
+del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna..
 a La firma é effettuata per il Regno del Belgio. Questa impegna pure la comunità francese,
 fiamminga e germanofona.
 b La presente accettazione non s’applicherà a Tokelau che a far data dal momento in cui il
 Governo neozelandese a tal proposito avrà depositato una dichiarazione presso il depositario.
 
 Riserve e dichiarazioni
-Svizzera8
+Svizzera7
 Il Governo svizzero dichiara in accordo con l’articolo 3 paragrafo 2 del Protocollo
 facoltativo che l’età minima per l’arruolamento di volontari nelle forze armate
 nazionali è di 18 anni. Tale età è prevista dall’ordinamento giuridico svizzero.
 
-8
+7
 
 Art. 1 cpv. 3 del DF del 12 giu. 2002 (RU 2002 3578).
 
