@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/515"
 title: "Regolamento del Consiglio degli Stati del 20 giugno 2003 (RCS)"
 short: "RCS"
 lang: "it"
-version: "2015-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/515/20150601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-515-20150601-it-pdf-a.pdf"
+version: "2020-05-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/515/20200504/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-515-20200504-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Regolamento del Consiglio degli Stati
 171.14
 
 (RCS)
-del 20 giugno 2003 (Stato 1° giugno 2015)
+del 20 giugno 2003 (Stato 4 maggio 2020)
 
 Il Consiglio degli Stati,
 visto l’articolo 36 della legge del 13 dicembre 20021 sul Parlamento (LParl);
@@ -40,7 +40,6 @@ che la Camera ha preso atto delle comunicazioni dei Cantoni relative
 all’elezione dei suoi membri, i neoeletti prestano giuramento o promessa solenne. I
 deputati rieletti senza interruzione del mandato sono dispensati dal giuramento o
 dalla promessa.
-
 2 All’atto del giuramento tutti i presenti in aula e sulle tribune si alzano.
 3 Il presidente invita il segretario della Camera a dar lettura della formula di giura-
 
@@ -97,6 +96,7 @@ d.
 rappresenta la Camera verso l’esterno.
 
 2 Se il presidente è impedito o, eccezionalmente, interviene nel merito, la presidenza
+
 è assunta dal primo o, in subordine, dal secondo vicepresidente.
 3 Se entrambi i vicepresidenti sono anch’essi impediti, la presidenza nella Camera è
 
@@ -215,11 +215,8 @@ tratta le altre questioni concernenti l’organizzazione e la procedura della
 Camera.
 
 2 Prima di prendere decisioni a tenore del capoverso 1 lettere b, c ed f, l’Ufficio
-
 sente i presidenti delle commissioni.
-3 Se un deputato contesta entro tre giorni un’elezione secondo il capoverso 1 lette-
-
-ra g e propone di eleggere un altro deputato, la questione è sottoposta per decisione
+3 Se un deputato contesta entro tre giorni un’elezione secondo il capoverso 1 lettera g e propone di eleggere un altro deputato, la questione è sottoposta per decisione
 alla Camera.
 
 3
@@ -390,8 +387,8 @@ d’inchiesta e delle loro sottocommissioni non possono farsi sostituire.
 Assemblea federale
 
 5 Un membro di una sottocommissione può farsi sostituire solo da un membro della
-
 commissione plenaria.
+
 Art. 15
 
 Informazione del pubblico
@@ -475,9 +472,9 @@ Assegnazione
 
 nare a una commissione.
 2 I rapporti del Consiglio federale possono essere assegnati per disbrigo diretto alla
-
 commissione di merito. La commissione può nondimeno proporre all’Ufficio di far
 iscrivere la trattazione del rapporto nel programma della sessione.
+
 Art. 19
 
 Verifica della legalità formale
@@ -486,7 +483,6 @@ Verifica della legalità formale
 
 verificati dal presidente della Camera sotto il profilo della legalità formale.
 2 Per gli altri oggetti in deliberazione ai sensi dell’articolo 71 LParl tale verifica
-
 avviene soltanto a richiesta. Se la deliberazione concerne le due Camere, il presidente consulta il presidente del Consiglio nazionale.
 3 Se il presidente dichiara inammissibile un oggetto in deliberazione, l’autore può
 
@@ -505,27 +501,40 @@ Camere nella stessa sessione (art. 85 LParl).
 2 Se i documenti di cui al capoverso 1 non pervengono per tempo ai deputati,
 
 l’Ufficio esamina se l’oggetto in deliberazione non debba essere tolto dal programma della sessione.
+Art. 20a6
 
-Sezione 2: Oggetti in deliberazione e loro trattazione
-a. Iniziative parlamentari e interventi
-Art. 21
+Documentazione per i deputati
 
-Presentazione
+1 La documentazione è di norma messa a disposizione in forma elettronica.
+2 Durante la seduta della Camera non viene distribuita alcuna documentazione, ad
+eccezione delle schede elettorali.
 
-Un deputato può presentare per scritto un’iniziativa o un intervento durante una
-seduta della Camera.
 5
+
+6
 
 Abrogato dal n. I del D del CS del 17 giu. 2011 (Organo della Camera competente per
 la trattazione delle richieste di soppressione dell’immunità), con effetto dal 5 dic. 2011
 (RU 2011 4635; FF 2010 6497 6537).
+Introdotto dal n. I della D del CS del 4 mag. 2020 (Deliberazioni in una sede diversa dal
+Palazzo del Parlamento), in vigore dal 4 mag. 2020 sino a che il CS non tornerà a riunirsi
+nel Palazzo del Parlamento (RU 2020 1605; FF 2020 3911).
 
 7
 
 171.14
-Art. 22
 
 Assemblea federale
+
+Sezione 2: Oggetti in deliberazione e loro trattazione
+a. Iniziative parlamentari e interventi
+Art. 217
+
+Presentazione
+
+Durante la sessione un deputato può presentare, per posta elettronica indirizzata alla
+Segreteria centrale, un’iniziativa o un intervento.
+Art. 22
 
 Motivazione
 
@@ -534,7 +543,7 @@ Motivazione
 motivazione.
 2 Il deputato che presenta un’iniziativa, una mozione o un postulato deve allegare
 
-una motivazione.6
+una motivazione.8
 Art. 23
 
 Risposta agli interventi
@@ -561,6 +570,31 @@ Cofirmatari
 1 Le iniziative parlamentari e gli interventi possono essere firmati da più deputati.
 
 Ne è considerato autore il primo firmatario.
+1bis Chi firma un’iniziativa o un intervento parlamentari lo comunica alla Segreteria
+
+centrale per posta elettronica. La comunicazione deve essere effettuata entro la fine
+del giorno di seduta successivo alla presentazione dell’iniziativa o dell’intervento.9
+7
+
+8
+
+9
+
+8
+
+Nuovo testo giusta il n. I della D del CS del 4 mag. 2020 (Deliberazioni in una sede
+diversa dal Palazzo del Parlamento), in vigore dal 4 mag. 2020 sino a che il CS non tornerà a riunirsi nel Palazzo del Parlamento (RU 2020 1605; FF 2020 3911).
+Nuovo testo giusta il n. I della D del CS del 21 giu. 2013 (Miglioramento
+dell’organizzazione e delle procedure del Parlamento), in vigore dal 25 nov. 2013
+(213; FF 2011 6049 6085).
+Introdotto dal n. I della D del CS del 4 mag. 2020 (Deliberazioni in una sede diversa dal
+Palazzo del Parlamento), in vigore dal 4 mag. 2020 sino a che il CS non tornerà a riunirsi
+nel Palazzo del Parlamento (RU 2020 1605; FF 2020 3911).
+
+Consiglio degli Stati. R
+
+171.14
+
 2 L’autore può ritirare l’iniziativa o l’intervento anche senza il consenso dei cofirma-
 
 tari.
@@ -571,32 +605,10 @@ Trattazione urgente
 1 Le interpellanze e le interrogazioni possono essere dichiarate urgenti.
 2 La dichiarazione d’urgenza compete all’Ufficio.
 3 Le interpellanze urgenti e le interrogazioni urgenti devono essere presentate il più
-
-tardi all’inizio della terza seduta di una sessione di tre settimane. Il Consiglio federale vi risponde nel corso della stessa sessione.7
+tardi all’inizio della terza seduta di una sessione di tre settimane. Il Consiglio federale vi risponde nel corso della stessa sessione.10
 4 L’Ufficio può, d’intesa con il suo autore, trasformare un’interpellanza urgente in
 
-un’interrogazione urgente.8
-6
-
-7
-
-8
-
-8
-
-Nuovo testo giusta il n. I della D del CS del 21 giu. 2013 (Miglioramento
-dell’organizzazione e delle procedure del Parlamento), in vigore dal 25 nov. 2013
-(213; FF 2011 6049 6085).
-Nuovo testo giusta il n. I della D del CS del 21 giu. 2013 (Miglioramento
-dell’organizzazione e delle procedure del Parlamento), in vigore dal 25 nov. 2013
-(RU 2013 3695; FF 2011 6049 6085).
-Nuovo testo giusta il n. I della D del CS del 21 giu. 2013 (Miglioramento
-dell’organizzazione e delle procedure del Parlamento), in vigore dal 25 nov. 2013
-(RU 2013 3695; FF 2011 6049 6085).
-
-Consiglio degli Stati. R
-
-171.14
+un’interrogazione urgente.11
 
 b. Dichiarazioni
 Art. 27
@@ -608,7 +620,6 @@ Dichiarazioni del Consiglio degli Stati
 arazioni su importanti avvenimenti o problemi concernenti la politica estera o la
 politica interna.
 2 La Camera può decidere di aprire una discussione su un progetto di dichiarazione.
-
 Può accettare il progetto, respingerlo o rinviarlo alla commissione.
 3 Il progetto di dichiarazione è tolto dal ruolo se non viene trattato nella sessione in
 
@@ -624,7 +635,24 @@ o problemi concernenti la politica estera o la politica interna.
 
 tale dichiarazione.
 
-c.9 Soppressione dell’immunità
+10
+
+11
+
+Nuovo testo giusta il n. I della D del CS del 21 giu. 2013 (Miglioramento
+dell’organizzazione e delle procedure del Parlamento), in vigore dal 25 nov. 2013
+(RU 2013 3695; FF 2011 6049 6085).
+Nuovo testo giusta il n. I della D del CS del 21 giu. 2013 (Miglioramento
+dell’organizzazione e delle procedure del Parlamento), in vigore dal 25 nov. 2013
+(RU 2013 3695; FF 2011 6049 6085).
+
+9
+
+171.14
+
+Assemblea federale
+
+c.12 Soppressione dell’immunità
 Art. 28a
 La Commissione degli affari giuridici è competente per trattare le richieste di soppressione dell’immunità di un deputato o di un magistrato e le altre richieste analoghe.
 
@@ -645,45 +673,40 @@ b.
 per le altre sedute: alla fine della seduta immediatamente precedente.
 
 2 L’ordine del giorno elenca tutti gli oggetti in deliberazione.
-3 Durante
-
-la seduta, il presidente può eccezionalmente completare l’ordine del
+3 Durante la seduta, il presidente può eccezionalmente completare l’ordine del
 giorno, in particolare per trattare divergenze ovvero oggetti la cui deliberazione è
 stata differita.
 
-9
-
-Introdotto dal n. I del D del CS del 17 giu. 2011 (Organo della Camera competente per
-la trattazione delle richieste di soppressione dell’immunità), in vigore dal 5 dic. 2011
-(RU 2011 4635; FF 2010 6497 6537).
-
-9
-
-171.14
 Art. 30
-
-Assemblea federale
 
 Processo verbale
 
-1 Nei casi di cui all’articolo 44 capoverso 2, il segretario della Camera redige un
+1 Per ogni seduta, il segretario della Camera redige un verbale nella lingua del presi-
 
-verbale nella lingua del presidente. Il verbale menziona:
+dente. Il verbale menziona:
 a.
 
-gli oggetti in deliberazione trattati;
+gli oggetti in deliberazione trattati o ritirati;
 
 b.
 
-le proposte;
+i nomi degli oratori;
 
 c.
 
-il risultato di votazioni ed elezioni;
+le proposte;
 
 d.
 
-i nomi dei deputati scusati.10
+il risultato di votazioni ed elezioni;
+
+e.
+
+i nomi dei deputati scusati;
+
+f.
+
+le comunicazioni del presidente.13
 
 2 Il verbale va sottoposto per approvazione al presidente.
 
@@ -692,10 +715,26 @@ Art. 31
 Numero legale
 
 Il presidente accerta se la Camera è in numero legale:
+12
+
+13
+
+10
+
+Introdotto dal n. I del D del CS del 17 giu. 2011 (Organo della Camera competente per
+la trattazione delle richieste di soppressione dell’immunità), in vigore dal 5 dic. 2011
+(RU 2011 4635; FF 2010 6497 6537).
+Nuovo testo giusta il n. I della D del CS del 4 mag. 2020 (Deliberazioni in una sede
+diversa dal Palazzo del Parlamento), in vigore dal 4 mag. 2020 sino a che il CS non tornerà a riunirsi nel Palazzo del Parlamento (RU 2020 1605; FF 2020 3911).
+
+Consiglio degli Stati. R
+
+171.14
+
 a.
 
 prima che si proceda ad elezioni, votazioni sul complesso o votazioni finali
-nonché a votazioni per cui è richiesto il consenso della maggioranza dei deputati conformemente all’articolo 159 capoverso 3 della Costituzione federale11;
+nonché a votazioni per cui è richiesto il consenso della maggioranza dei deputati conformemente all’articolo 159 capoverso 3 della Costituzione federale14;
 
 b.
 
@@ -706,9 +745,8 @@ Art. 32
 Presenza
 
 1 Il presidente apre la seduta. Dopo di che, si procede all’appello nominale.
-2 I deputati impediti di partecipare alla seduta ne informano possibilmente in antici-
+2 I deputati impediti di partecipare alla seduta ne informano possibilmente in anticipo il segretario della Camera.
 
-po il segretario della Camera.
 Art. 33
 
 Abito decoroso
@@ -733,26 +771,15 @@ con il loro comportamento turbano i dibattiti parlamentari.
 secondo l’articolo 13 capoverso 1 LParl.
 3 Se l’interessato fa opposizione, la Camera decide senza discussione.
 
-10
-11
-
-10
-
-Nuovo testo giusta il n. I del D del CS del 22 mar. 2013 (Sistema di voto elettronico), in
-vigore dal 1° mar. 2014 (RU 2014 251; FF 2012 8313).
-RS 101
-
-Consiglio degli Stati. R
-
-171.14
-
 Sezione 4: Deliberazioni nella Camera
 Art. 35
 
 Domanda e concessione della parola
 
 1 Nella Camera può parlare soltanto chi ha ricevuto la parola dal presidente.
-2 Chi intende prendere la parola si annuncia al presidente.
+2 Chi intende prendere la parola si annuncia al presidente con un cenno della ma-
+
+no.15
 3 Il presidente dà la parola nell’ordine seguente:
 
 a.
@@ -768,8 +795,21 @@ c.
 ai deputati.
 
 4 Ai deputati la parola è data di norma nell’ordine in cui è stata chiesta.
-5 I relatori delle commissioni e il rappresentante del Consiglio federale ricevono la
 
+14
+15
+
+RS 101
+Nuovo testo giusta il n. I della D del CS del 4 mag. 2020 (Deliberazioni in una sede
+diversa dal Palazzo del Parlamento), in vigore dal 4 mag. 2020 sino a che il CS non tornerà a riunirsi nel Palazzo del Parlamento (RU 2020 1605; FF 2020 3911).
+
+11
+
+171.14
+
+Assemblea federale
+
+5 I relatori delle commissioni e il rappresentante del Consiglio federale ricevono la
 parola appena la chiedono.
 6 I deputati ricevono la parola indipendentemente dall’ordine in cui è stata chiesta
 
@@ -795,20 +835,16 @@ Art. 38
 
 Proposte
 
-1 Le proposte vanno presentate per scritto al presidente, di norma prima della discus-
+1 Le proposte vanno presentate al presidente, per posta elettronica indirizzata alla
 
-sione dell’oggetto in deliberazione cui si riferiscono.
+Segreteria della Camera, prima della discussione dell’oggetto in deliberazione cui si
+riferiscono.16
+1bis Il presidente può fissare un termine per la presentazione delle proposte.17
 2 Il presidente verifica la legalità formale delle proposte pervenutegli.
 3 Le proposte sono sottoposte all’esame preliminare della commissione di merito se
 
 la Camera lo decide.
-
-11
-
-171.14
 Art. 39
-
-Assemblea federale
 
 Mozioni d’ordine
 
@@ -817,9 +853,27 @@ Mozioni d’ordine
 
 dopo aver ascoltato una breve motivazione della proposta stessa e di un’eventuale
 controproposta.
-3 Se la Camera accoglie la proposta, l’articolo o il capitolo di cui si tratta è sottoposto a una nuova deliberazione.
+3 Se la Camera accoglie la proposta, l’articolo o il capitolo di cui si tratta è sotto-
+
+posto a una nuova deliberazione.
+
+16
+
+17
+
+12
+
+Nuovo testo giusta il n. I della D del CS del 4 mag. 2020 (Deliberazioni in una sede
+diversa dal Palazzo del Parlamento), in vigore dal 4 mag. 2020 sino a che il CS non tornerà a riunirsi nel Palazzo del Parlamento (RU 2020 1605; FF 2020 3911).
+Introdotto dal n. I della D del CS del 4 mag. 2020 (Deliberazioni in una sede diversa dal
+Palazzo del Parlamento), in vigore dal 4 mag. 2020 sino a che il CS non tornerà a riunirsi
+nel Palazzo del Parlamento (RU 2020 1605; FF 2020 3911).
+
+Consiglio degli Stati. R
 
 Art. 40
+
+171.14
 
 Chiusura della discussione
 
@@ -832,6 +886,7 @@ Messa a punto del testo
 
 ficati in seguito a proposte presentate in seno alla Camera sono rinviati alla commissione per controllo redazionale.
 2 Il testo messo a punto è nuovamente sottoposto alla Camera per approvazione in
+
 blocco.
 
 Sezione 5: Votazioni
@@ -849,113 +904,20 @@ Astensione dal voto e motivazione del voto
 2 Prima di una votazione sul complesso o di una votazione finale su un progetto o
 
 disegno di atto legislativo, nonché prima di una votazione in cui è richiesto il consenso della maggioranza dei deputati conformemente all’articolo 159 capoverso 3
-della Costituzione federale12, ogni deputato può motivare brevemente il suo voto o
+della Costituzione federale18, ogni deputato può motivare brevemente il suo voto o
 la sua astensione.
-Art. 4413
+Art. 4419
 
 Espressione del voto
 
-1 Ogni deputato vota dal proprio banco mediante il sistema di voto elettronico.
-2 In caso di deliberazione segreta o di difetto del sistema di voto elettronico, la
+La votazione avviene per alzata e seduta.
 
-votazione avviene per alzata di mano o per appello nominale.
-12
-13
-
-12
-
-RS 101
-Nuovo testo giusta il n. I del D del CS del 22 mar. 2013 (Sistema di voto elettronico), in
-vigore dal 1° mar. 2014 (RU 2014 251; FF 2012 8313).
-
-Consiglio degli Stati. R
-
-Art. 44a14
-
-171.14
-
-Rilevamento e pubblicazione dei dati relativi alle votazioni
-
-1 Il sistema di voto elettronico conta e registra i voti emessi durante ogni votazione.
-2 I voti dei deputati e il risultato della votazione appaiono su tabelloni elettronici.
-3 Il presidente comunica il risultato della votazione.
-4 Il risultato è pubblicato sotto forma di elenco nominativo:
-
-a.
-
-nelle votazioni sul complesso;
-
-b.
-
-nelle votazioni finali;
-
-c.
-
-nelle votazioni su disposizioni per la cui accettazione è richiesto il consenso
-della maggioranza dei deputati conformemente all’articolo 159 capoverso 3
-della Costituzione federale15;
-
-d.
-
-a richiesta di almeno dieci deputati.
-
-5 Sull’elenco nominativo si menziona per ogni deputato se:
-
-a.
-
-ha votato «sì»;
-
-b.
-
-ha votato «no»;
-
-c.
-
-si è astenuto;
-
-d.
-
-non ha partecipato al voto; o
-
-e.
-
-è scusato.
-
-6 È considerato scusato il deputato che, al più tardi entro l’inizio della seduta, ha
-
-annunciato la sua assenza per l’intera giornata a causa di un mandato conferitogli da
-una delegazione permanente conformemente all’articolo 60 LParl, a causa di un
-decesso avvenuto nella stretta cerchia familiare o a causa di maternità, infortunio o
-malattia.16
-6bis Il deputato che, al più tardi entro l’inizio della seduta, ha annunciato la sua
-assenza per una parte della giornata a causa di un mandato conferitogli da un organo
-parlamentare è considerato scusato per quella parte della giornata.17
-7 L’Ufficio
-
-può autorizzare, su richiesta, un’analisi scientifica dei risultati della
-votazione non pubblicati.
-Art. 45
-
-Votazione per alzata di mano18
-
-1 Nelle votazioni per alzata di mano di cui all’articolo 44 capoverso 2 si può rinun-
-
-ciare al conteggio dei voti qualora il risultato della votazione sia manifesto.19
-14
-15
-16
-17
 18
+19
 
-Introdotto dal n. I del D del CS del 22 mar. 2013 (Sistema di voto elettronico), in vigore
-dal 1° mar. 2014 (RU 2014 251; FF 2012 8313).
 RS 101
-Nuovo testo giusta il n. I del D del CS del 20 mar. 2015 (Modifica dell’elenco dei motivi
-di impedimento), in vigore dal 1° giu. 2015 (RU 2015 1295; FF 2015 1889).
-Introdotto dal n. I del D del CS del 20 mar. 2015 (Modifica dell’elenco dei motivi di
-impedimento), in vigore dal 1° giu. 2015 (RU 2015 1295; FF 2015 1889).
-Nuovo testo giusta il n. I del D del CS del 22 mar. 2013 (Sistema di voto elettronico), in
-vigore dal 1° mar. 2014 (RU 2014 251; FF 2012 8313).
+Nuovo testo giusta il n. I della D del CS del 4 mag. 2020 (Deliberazioni in una sede
+diversa dal Palazzo del Parlamento), in vigore dal 4 mag. 2020 sino a che il CS non tornerà a riunirsi nel Palazzo del Parlamento (RU 2020 1605; FF 2020 3911).
 
 13
 
@@ -963,6 +925,14 @@ vigore dal 1° mar. 2014 (RU 2014 251; FF 2012 8313).
 
 Assemblea federale
 
+Art. 44a20
+Art. 45
+
+Accertamento del risultato21
+
+1 Si può rinunciare al conteggio dei voti qualora il risultato della votazione sia mani-
+
+festo.22
 2 I voti e le astensioni sono conteggiati in ogni caso:
 
 a.
@@ -976,26 +946,55 @@ nelle votazioni finali;
 c.
 
 nelle votazioni in cui è richiesto il consenso della maggioranza dei deputati
-conformemente all’articolo 159 capoverso 3 della Costituzione federale20.
+conformemente all’articolo 159 capoverso 3 della Costituzione federale23.
 
-Art. 4621
+Art. 4624
 
 Votazione per appello nominale
 
-1 Nei casi di cui all’articolo 44 capoverso 2 la votazione si svolge per appello nomi-
-
-nale se la mozione d’ordine presentata a tal fine è accolta da almeno dieci deputati.
+1 La votazione si svolge per appello nominale a richiesta di almeno dieci deputati.25
 2 Nelle votazioni per appello nominale il segretario della Camera chiama i deputati
-
 in ordine alfabetico. Questi rispondono dal loro banco con «sì» o «no» oppure con
 «astensione» al quesito posto dal presidente.
 3 Contano soltanto i voti dei deputati che hanno risposto immediatamente dopo la
 
 loro chiamata.
 4 Dopo ogni risposta, il segretario della Camera comunica il risultato intermedio.
-5 Il risultato è pubblicato sotto forma di elenco nominativo; sono eccettuate le de-
+5 ...26
 
-liberazioni segrete..
+20
+
+21
+
+22
+
+23
+24
+25
+
+26
+
+14
+
+Introdotto dal n. I del D del CS del 22 mar. 2013 (Sistema di voto elettronico) (RU 2014
+251; FF 2012 8313). Abrogato dal n. I della D del CS del 4 mag. 2020 (Deliberazioni in
+una sede diversa dal Palazzo del Parlamento), con effetto dal 4 mag. 2020 sino a che il CS
+non tornerà a riunirsi nel Palazzo del Parlamento (RU 2020 1605; FF 2020 3911).
+Nuovo testo giusta il n. I della D del CS del 4 mag. 2020 (Deliberazioni in una sede
+diversa dal Palazzo del Parlamento), in vigore dal 4 mag. 2020 sino a che il CS non tornerà a riunirsi nel Palazzo del Parlamento (RU 2020 1605; FF 2020 3911).
+Nuovo testo giusta il n. I della D del CS del 4 mag. 2020 (Deliberazioni in una sede
+diversa dal Palazzo del Parlamento), in vigore dal 4 mag. 2020 sino a che il CS non tornerà a riunirsi nel Palazzo del Parlamento (RU 2020 1605; FF 2020 3911).
+RS 101
+Nuovo testo giusta il n. I del D del CS del 22 mar. 2013 (Sistema di voto elettronico), in
+vigore dal 1° mar. 2014 (RU 2014 251; FF 2012 8313).
+Nuovo testo giusta il n. I della D del CS del 4 mag. 2020 (Deliberazioni in una sede
+diversa dal Palazzo del Parlamento), in vigore dal 4 mag. 2020 sino a che il CS non tornerà a riunirsi nel Palazzo del Parlamento (RU 2020 1605; FF 2020 3911).
+Abrogato dal n. I della D del CS del 4 mag. 2020 (Deliberazioni in una sede diversa dal
+Palazzo del Parlamento), con effetto dal 4 mag. 2020 sino a che il CS non tornerà a riunirsi nel Palazzo del Parlamento (RU 2020 1605; FF 2020 3911).
+
+Consiglio degli Stati. R
+
+171.14
 
 Capitolo 4: Polizia della Camera
 Art. 47
@@ -1003,12 +1002,6 @@ Art. 47
 Accesso all’aula della Camera e alle sale laterali
 
 1 Durante le sessioni hanno accesso all’aula della Camera e alle sale laterali:
-
-19
-20
-21
-
-14
 
 a.
 
@@ -1037,15 +1030,6 @@ f.
 
 i fotografi e i cameraman provvisti di una tessera di legittimazione rilasciata
 dai Servizi del Parlamento.
-Nuovo testo giusta il n. I del D del CS del 22 mar. 2013 (Sistema di voto elettronico), in
-vigore dal 1° mar. 2014 (RU 2014 251; FF 2012 8313).
-RS 101
-Nuovo testo giusta il n. I del D del CS del 22 mar. 2013 (Sistema di voto elettronico), in
-vigore dal 1° mar. 2014 (RU 2014 251; FF 2012 8313).
-
-Consiglio degli Stati. R
-
-171.14
 
 2 Durante la sessione hanno inoltre diritto di accedere alle sale laterali i giornalisti
 
@@ -1073,19 +1057,24 @@ ogni segno di approvazione o disapprovazione. Riprese e registrazioni visive o
 sonore sono permesse soltanto con l’autorizzazione dei Servizi del Parlamento.
 2 Il presidente fa allontanare dall’aula le persone non autorizzate ad accedervi.
 3 Il presidente fa allontanare dall’aula o dalla tribuna del pubblico anche le persone
-
 che, pur autorizzate ad accedervi benché non siano deputati, persistono, nonostante
 richiamo, a comportarsi in modo indecoroso o a turbare l’ordine.
 4 Se l’ordine in aula o sulle tribune non può essere ripristinato immediatamente, il
 
 presidente sospende la seduta.
 
+15
+
+171.14
+
+Assemblea federale
+
 Capitolo 5: Disposizioni finali
 Art. 49
 
 Diritto previgente: abrogazione
 
-Il regolamento del Consiglio degli Stati del 24 settembre 198622 è abrogato.
+Il regolamento del Consiglio degli Stati del 24 settembre 198627 è abrogato.
 Art. 50
 
 Entrata in vigore
@@ -1093,15 +1082,9 @@ Entrata in vigore
 Il presente regolamento entra in vigore il 1° dicembre 2003, simultaneamente alla
 legge sul Parlamento.
 
-22
-
-[RU 1987 2, 1991 2340, 1994 2151, 1995 4360, 1997 1475, 1998 785, 1999 2614,
-2000 1 e 241]
-
-15
-
-171.14
+27
 
 16
 
-Assemblea federale
+[RU 1987 2, 1991 2340, 1994 2151, 1995 4360, 1997 1475, 1998 785, 1999 2614,
+2000 1 e 241]
