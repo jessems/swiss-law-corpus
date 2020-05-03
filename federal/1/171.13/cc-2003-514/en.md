@@ -4,8 +4,8 @@ sr: "171.13"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/514"
 title: "Geschäftsreglement des Nationalrates vom 3. Oktober 2003 (GRN)"
 lang: "en"
-version: "2019-12-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/514/20191202/en/pdf-a/fedlex-data-admin-ch-eli-cc-2003-514-20191202-en-pdf-a.pdf"
+version: "2020-05-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/514/20200504/en/pdf-a/fedlex-data-admin-ch-eli-cc-2003-514-20200504-en-pdf-a.pdf"
 format: "pdf"
 ---
 
