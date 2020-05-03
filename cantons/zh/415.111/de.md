@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.111"
 title: "Universitätsordnung der Universität Zürich"
 lang: "de"
-version: "2020-04-01"
-source: "https://www.lexfind.ch/tolv/185644/de"
+version: "2020-05-04"
+source: "https://www.lexfind.ch/tolv/188125/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21925"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Universitätsordnung der Universität Zürich (UniO)
 415.111
 
 Universitätsordnung
-der Universität Zürich (UniO)26
+der Universität Zürich (UniO)27
 (vom 4. Dezember 1998)1, 2
 1. Teil: Aufgaben der Universität
 § 1. 1 In der Forschung hat die Universität die Aufgabe, wissen- Forschung
@@ -41,7 +41,7 @@ Lernfreiheit. Sie ist sowohl gegenüber der Trägerschaft und den Orga- von Fors
 und Lehre
 nen der Universität als auch gegenüber Dritten gewährleistet.
 
-1. 4. 20 - 108
+1. 7. 20 - 109
 
 1
 
@@ -52,7 +52,7 @@ Universitätsordnung der Universität Zürich (UniO)
 Ethische
 Verantwortung
 
-§ 5. 1 Die Wahrnehmung der ethischen Verantwortung in Forschung, Lehre und Dienstleistung obliegt in erster Linie den wissenschaftlich tätigen Personen.22
+§ 5. 1 Die Wahrnehmung der ethischen Verantwortung in Forschung, Lehre und Dienstleistung obliegt in erster Linie den wissenschaftlich tätigen Personen.23
 2 Soweit ethische Problemstellungen die persönliche Verantwortung übersteigen, werden von den Fachgremien der betreffenden Wissenschaftsbereiche Richtlinien zur Wahrung der ethischen Verantwortung erarbeitet.
 
 Qualitätssicherung
@@ -70,14 +70,14 @@ aussen.
 2 Die Universitätsleitung legt ein Kommunikationskonzept fest.
 
 2. Teil: Angehörige der Universität
-1. Abschnitt: Universitätspersonal22
-A. Professorenschaft26
+1. Abschnitt: Universitätspersonal23
+A. Professorenschaft27
 Ordentliche
 und ausserordentliche
 Professorinnen
 und Professoren
 
-§ 8.17 1 Ordentliche und ausserordentliche Professorinnen und
+§ 8.18 1 Ordentliche und ausserordentliche Professorinnen und
 Professoren sind verantwortlich für Forschung, Lehre und Dienstleistungen in ihrem Fachgebiet.
 2 Sie sind in der Regel auf einen Lehrstuhl ernannt und unbefristet
 an der Universität angestellt.
@@ -85,7 +85,7 @@ an der Universität angestellt.
 sie in der Regel befristet an der Universität angestellt. Im Übrigen haben
 sie die gleiche Stellung wie die Lehrstuhlinhaberinnen und -inhaber.
 4 Von Dritten bezahlte Professorinnen und Professoren haben dieselbe Stellung wie jene, die vom Staat entlöhnt werden.
-5 Voraussetzung für die Professur sind ausgewiesene Forschungsund Lehrleistungen. Diese können durch eine Habilitation ausgewiesen werden.20
+5 Voraussetzung für die Professur sind ausgewiesene Forschungsund Lehrleistungen. Diese können durch eine Habilitation ausgewiesen werden.21
 
 2
 
@@ -104,16 +104,16 @@ der Universität ernsthaft verletzt.
 
 § 9. 1 Assistenzprofessorinnen und -professoren sind Wissenschaft- Assistenzlerinnen und Wissenschaftler, die auf eine Assistenzprofessur ernannt professorinnen
 und -professoren
-und befristet an der Universität angestellt sind.22
-1bis Die Ernennung kann mit dem Anspruch auf Prüfung einer unbefristeten Anstellung (Tenure Track) verbunden werden.25
+und befristet an der Universität angestellt sind.23
+1bis Die Ernennung kann mit dem Anspruch auf Prüfung einer unbefristeten Anstellung (Tenure Track) verbunden werden.26
 2 Von Dritten bezahlte Assistenzprofessorinnen und -professoren
 haben dieselbe Stellung wie jene, die vom Staat entlöhnt werden.
-3 Voraussetzung für die Assistenzprofessur ist in der Regel die Habilitation oder eine gleichwertige wissenschaftliche Qualifikation.22
+3 Voraussetzung für die Assistenzprofessur ist in der Regel die Habilitation oder eine gleichwertige wissenschaftliche Qualifikation.23
 4 Zur Assistenzprofessorin oder zum Assistenzprofessor kann in
 der Regel nur ernannt werden, wer im Zeitpunkt der Ernennung das
 45. Altersjahr noch nicht überschritten hat.
 5 Assistenzprofessorinnen und -professoren sind berechtigt, während der Dauer ihrer Anstellung den Professorentitel zu führen.
-§ 10.26 1 Die Fakultät erstellt im Rahmen der Entwicklungs- und BerufungsFinanzplanung eine Lehrstuhlplanung. Diese enthält die Begründung verfahren
+§ 10.27 1 Die Fakultät erstellt im Rahmen der Entwicklungs- und BerufungsFinanzplanung eine Lehrstuhlplanung. Diese enthält die Begründung verfahren
 für die Ausrichtung der zu besetzenden Lehrstühle.
 2 Der Universitätsrat genehmigt auf Antrag der Erweiterten Universitätsleitung die Lehrstuhlplanung. Er kann in besonderen Fällen
 einen separaten Bericht einfordern.
@@ -124,8 +124,8 @@ Kandidatinnen und Kandidaten bewilligen.
 4 Auf Antrag des Fakultätsvorstands setzt die Universitätsleitung
 eine Berufungskommission ein, der mindestens zwei externe Expertinnen oder Experten angehören. An der Theologischen Fakultät kann
 die Fakultätsversammlung die Aufgaben der Berufungskommission
-wahrnehmen.19
-1. 4. 20 - 108
+wahrnehmen.20
+1. 7. 20 - 109
 
 3
 
@@ -141,7 +141,7 @@ Kompetenzen erforderlich. Den Anliegen der Gleichstellung ist Rechnung zu tragen
 6 Die Fakultät kann zum Antrag der Berufungskommission die Stellungnahme des Fakultätsausschusses vorsehen.
 7 Die Universitätsleitung überprüft den Antrag und leitet die Berufungsverhandlungen ein. Will die Universitätsleitung dem Antrag nicht
 Folge leisten, so unterbreitet sie dies vorgängig dem Universitätsrat zur
-Konsultation.19
+Konsultation.20
 7bis Die Universitätsleitung führt die Berufungsverhandlungen gemeinsam mit der Dekanin oder dem Dekan der zuständigen Fakultät.
 Zusagen zulasten der Ressourcen der Fakultät bedürfen der Zustimmung der Dekanin oder des Dekans.
 8 Die Universitätsleitung stellt dem Universitätsrat Antrag auf Ernennung der oder des Vorgeschlagenen.
@@ -151,10 +151,10 @@ den Besonderheiten dieser Professurenkategorien angepasste Anwendung.
 Förderungsprofessorinnen
 und -professoren
 
-§ 10 a.22 1 Förderungsprofessorinnen und -professoren sind Wissenschaftlerinnen und Wissenschaftler, die gestützt auf ein von der Universitätsleitung anerkanntes Förderungsprogramm von Forschungsförderungsinstitutionen, insbesondere des Schweizerischen Nationalfonds,
+§ 10 a.23 1 Förderungsprofessorinnen und -professoren sind Wissenschaftlerinnen und Wissenschaftler, die gestützt auf ein von der Universitätsleitung anerkanntes Förderungsprogramm von Forschungsförderungsinstitutionen, insbesondere des Schweizerischen Nationalfonds,
 an der Universität angestellt sind.
 2 Die Universitätsleitung entscheidet über die Anstellung von Förderungsprofessorinnen und -professoren auf gemeinsamen Antrag des
-gastgebenden Instituts und der Fakultät.26
+gastgebenden Instituts und der Fakultät.27
 3 Förderungsprofessorinnen und -professoren sind berechtigt, während der Dauer ihrer Anstellung den Professorentitel zu führen.
 4 Sie haben die gleichen Rechte und Pflichten wie Assistenzprofessorinnen und -professoren.
 5 Die Fakultät entscheidet über die Befugnis zur Abnahme von
@@ -166,13 +166,13 @@ Universitätsordnung der Universität Zürich (UniO)
 
 415.111
 
-B. Mittelbau21
-§ 10 b.21 1 Voraussetzung für eine Anstellung im Mittelbau bildet Angehörige des
+B. Mittelbau22
+§ 10 b.22 1 Voraussetzung für eine Anstellung im Mittelbau bildet Angehörige des
 Mittelbaus
 eine der Aufgabe angemessene wissenschaftliche Qualifikation.
-2 Bei der Auswahl ist der Förderung des akademischen Nachwuchses unter Berücksichtigung der Gleichstellung der Geschlechter Rechnung zu tragen.26
+2 Bei der Auswahl ist der Förderung des akademischen Nachwuchses unter Berücksichtigung der Gleichstellung der Geschlechter Rechnung zu tragen.27
 3 Die Aufgaben von Mittelbauangehörigen werden in einem individuellen Pflichtenheft festgehalten.
-§ 10 c.26 1 Die Stellen von Oberassistierenden, von Postdoktorieren- Qualifikationsden, von Assistierenden sowie von Doktorierenden dienen der wissen- stellen
+§ 10 c.27 1 Die Stellen von Oberassistierenden, von Postdoktorieren- Qualifikationsden, von Assistierenden sowie von Doktorierenden dienen der wissen- stellen
 schaftlichen Qualifikation in Forschung und Lehre (Qualifikationsstellen). Sie umfassen die Mitarbeit in Forschung, Lehre und Dienstleistung
 sowie bei administrativen Aufgaben. Postdoktorierende, Doktorierende
 und Assistierende widmen sich in diesem Rahmen hauptsächlich der Forschung und Lehre.
@@ -180,7 +180,7 @@ und Assistierende widmen sich in diesem Rahmen hauptsächlich der Forschung und 
 der wissenschaftlichen Qualifikation mit dem Ziel der Berufbarkeit auf
 eine Professur oder eine äquivalente wissenschaftliche Position. Die Stellen von Assistierenden und Doktorierenden dienen der wissenschaftlichen Qualifikation mit dem Ziel der Promotion.
 3 Die Anstellung ist zeitlich beschränkt.
-§ 10 d.26 1 Die Stellen von wissenschaftlichen Abteilungsleiterin- Stellen
+§ 10 d.27 1 Die Stellen von wissenschaftlichen Abteilungsleiterin- Stellen
 nen und -leitern sowie von wissenschaftlichen Mitarbeiterinnen und in Forschung
 Mitarbeitern dienen hauptsächlich der Erfüllung von Aufgaben in For- und Lehre
 schung, Lehre und Dienstleistung.
@@ -189,15 +189,15 @@ selbstständige Betreuung eines Aufgabenbereichs übertragen werden.
 3 Die Anstellung ist in der Regel unbefristet.
 4 Befristete Anstellungen können insbesondere für die Durchführung zeitlich begrenzter Projekte vorgenommen werden.
 
-C. Administratives und technisches Personal21
+C. Administratives und technisches Personal22
 § 10 e. 1 Das administrative und technische Personal setzt sich aus Aufgaben und
 den Personen zusammen, die an der Universität angestellt und in der Rechtsstellung
-Regel nicht in Forschung und Lehre tätig sind.26
+Regel nicht in Forschung und Lehre tätig sind.27
 2 Das administrative und technische Personal stellt den Betrieb in
 den zentralen Diensten sowie in den Fakultäten sicher und unterstützt
 damit Forschung und Lehre.
 
-1. 4. 20 - 108
+1. 7. 20 - 109
 
 5
 
@@ -210,11 +210,11 @@ Universitätsordnung der Universität Zürich (UniO)
 wird im Rahmen ihrer Anstellung die Möglichkeit zur Weiterbildung
 gegeben.
 
-2. Abschnitt: Übrige Dozentinnen und Dozenten22
-A. Privatdozentinnen und Privatdozenten22
+2. Abschnitt: Übrige Dozentinnen und Dozenten23
+A. Privatdozentinnen und Privatdozenten23
 Habilitation
 
-§ 11.26 1 Wissenschaftlich ausgewiesene Personen erhalten mit der
+§ 11.27 1 Wissenschaftlich ausgewiesene Personen erhalten mit der
 Habilitation eine Lehrbefugnis (Venia Legendi) und werden zu Privatdozentinnen oder -dozenten ernannt.
 2 Die Venia Legendi wird auf Dauer erteilt.
 3 Voraussetzungen, Verfahren und Wirkungen der Habilitation sowie
@@ -225,21 +225,21 @@ Lehrtätigkeit
 im Rahmen
 von Studienprogrammen
 
-§ 12.26 Die Privatdozentinnen und -dozenten werden bei der Planung und Zuteilung von Lehrveranstaltungen im Rahmen von Studienprogrammen angemessen berücksichtigt. Sofern sie Lehrveranstaltungen durchführen, sind sie im Rahmen der Regelungen der Fakultät
+§ 12.27 Die Privatdozentinnen und -dozenten werden bei der Planung und Zuteilung von Lehrveranstaltungen im Rahmen von Studienprogrammen angemessen berücksichtigt. Sofern sie Lehrveranstaltungen durchführen, sind sie im Rahmen der Regelungen der Fakultät
 befugt, Prüfungen abzunehmen.
 
 Lehrtätigkeit
 ausserhalb von
-Studienprogrammen26
+Studienprogrammen27
 
-§ 12 a.21 1 Privatdozentinnen und -dozenten können in dem Fachgebiet, für das ihnen die Venia Legendi erteilt worden ist, Lehrveranstaltungen ausserhalb von Studienprogrammen durchführen.
+§ 12 a.22 1 Privatdozentinnen und -dozenten können in dem Fachgebiet, für das ihnen die Venia Legendi erteilt worden ist, Lehrveranstaltungen ausserhalb von Studienprogrammen durchführen.
 2 Lehrveranstaltungen ausserhalb von Studienprogrammen werden nicht entschädigt.
-§ 13.23
+§ 13.24
 
-B. Titularprofessorinnen und Titularprofessoren21
+B. Titularprofessorinnen und Titularprofessoren22
 Ernennung
 
-§ 14.22 1 Wissenschaftlich ausgewiesene Personen können auf Antrag der Fakultät durch die Erweiterte Universitätsleitung zur Titularprofessorin oder zum Titularprofessor ernannt werden.
+§ 14.23 1 Wissenschaftlich ausgewiesene Personen können auf Antrag der Fakultät durch die Erweiterte Universitätsleitung zur Titularprofessorin oder zum Titularprofessor ernannt werden.
 2 Sie erhalten damit das Recht, den Titel einer Professorin oder
 eines Professors zu führen.
 
@@ -252,13 +252,13 @@ Universitätsordnung der Universität Zürich (UniO)
 3 Voraussetzungen, Verfahren und Wirkungen der Ernennung zur
 Titularprofessorin oder zum Titularprofessor sowie Verlängerung und
 Entzug der Titularprofessur richten sich nach der Rahmenverordnung
-über die Titularprofessur an der Universität Zürich11.25
+über die Titularprofessur an der Universität Zürich11.26
 
-§§ 14 a–14 c.27
-§§ 15 und 16.23
+§§ 14 a–14 c.28
+§§ 15 und 16.24
 
-C. Weitere Dozentinnen und Dozenten22
-§ 17.26 1 Externe Lehrpersonen sind Dozentinnen und Dozenten, Externe
+C. Weitere Dozentinnen und Dozenten23
+§ 17.27 1 Externe Lehrpersonen sind Dozentinnen und Dozenten, Externe
 denen hauptsächlich Lehraufgaben übertragen werden und deren Tätig- Lehrpersonen
 keit nicht im Rahmen einer anderweitigen Beschäftigung an der Universität erfolgt.
 2 Sie werden in der Regel mit einem Arbeitsvertrag nach Obligationenrecht16 angestellt, wenn nichts anderes vereinbart wird.
@@ -268,25 +268,25 @@ nischen Fakultät kann nach mindestens fünfjähriger Lehrtätigkeit und Dozenti
 Überprüfung ihrer didaktischen Fähigkeiten sowie ihrer Publikations- und Dozenten
 tätigkeit auf Antrag der Fakultät durch die Erweiterte Universitätsleitung der Titel einer klinischen Dozentin oder eines klinischen Dozenten verliehen werden. Das Recht, diesen Titel zu führen, erlischt mit dem
 Rücktritt von der Lehrtätigkeit oder durch Entzug durch die Erweiterte
-Universitätsleitung.26
+Universitätsleitung.27
 2 Die Medizinische Fakultät regelt das weitere Verfahren und legt
 den Erlass der Erweiterten Universitätsleitung zur Genehmigung vor.
-§ 18.26
+§ 18.27
 
 Die Fakultäten können Gastprofessuren bewilligen.
 
 Gastprofessorinnen und
 -professoren
 
-§§ 19–21.23
+§§ 19–21.24
 
 3. Abschnitt: Studierende
-§ 22.22 Die rechtliche Stellung der Studierenden richtet sich nach Rechtsstellung
+§ 22.23 Die rechtliche Stellung der Studierenden richtet sich nach Rechtsstellung
 der Verordnung über die Zulassung zum Studium an der Universität der
 Studierenden
 Zürich (VZS)12.
 
-1. 4. 20 - 108
+1. 7. 20 - 109
 
 7
 
@@ -295,7 +295,7 @@ VSUZH
 
 Universitätsordnung der Universität Zürich (UniO)
 
-§ 23.26 1 Der Verband der Studierenden der Universität Zürich
+§ 23.27 1 Der Verband der Studierenden der Universität Zürich
 (VSUZH) vertritt den Stand der Studierenden gegenüber den Universitätsorganen und der Öffentlichkeit und informiert sie über studentische und hochschulpolitische Angelegenheiten.
 2 Der VSUZH-Rat besteht aus mindestens 70 Mitgliedern. Er wird
 durch die Standesangehörigen im Proporzwahlverfahren gewählt.
@@ -303,10 +303,10 @@ durch die Standesangehörigen im Proporzwahlverfahren gewählt.
 4 Der VSUZH-Rat regelt die Wahl der studentischen Vertreterinnen und Vertreter in die gesamtuniversitären Organe und weitere Gremien, in denen sie ein Einsitzrecht haben.
 5 Der VSUZH-Rat erlässt Statuten14. Diese unterliegen der Genehmigung durch den Universitätsrat.
 
-4. Abschnitt: Alumnae und Alumni25
+4. Abschnitt: Alumnae und Alumni26
 Zugehörigkeit
 
-§ 23 a.25 1 Alumnae und Alumni sind die Absolventinnen und Absolventen sowie die ehemaligen Angestellten der Universität Zürich.
+§ 23 a.26 1 Alumnae und Alumni sind die Absolventinnen und Absolventen sowie die ehemaligen Angestellten der Universität Zürich.
 2 Die Universität gewährt ihnen bestimmte Rechte, insbesondere den
 Zugang zu Informationen der Universität und zu besonderen Anlässen.
 
@@ -314,12 +314,12 @@ Organisationen
 der Alumnae
 und Alumni
 
-§ 23 b.25 1 Die Universität kann die Organisationen der Alumnae
+§ 23 b.26 1 Die Universität kann die Organisationen der Alumnae
 und Alumni bei der Erfüllung ihrer Aufgaben unterstützen.
 2 Die Rechte und Pflichten dieser Organisationen werden in einer
 Vereinbarung geregelt.
 
-5.26 Abschnitt: Gemeinsame Bestimmungen
+5.27 Abschnitt: Gemeinsame Bestimmungen
 Rechtsstellung
 des Universitätspersonals
 
@@ -341,30 +341,30 @@ Universitätsordnung der Universität Zürich (UniO)
 
 2 Sie streben eine ausgewogene Vertretung der Geschlechter in allen
 Funktionen und in allen Gremien an. Insbesondere in Habilitationsund Berufungskommissionen soll in der Regel eine Professorin Einsitz
-nehmen.26
-3 Beim Erlass und bei der Anwendung von Regelungen, insbesondere bezüglich Habilitation, Berufungs- und Beförderungskommissionen, ist der Gleichstellung der Geschlechter Rechnung zu tragen.22
+nehmen.27
+3 Beim Erlass und bei der Anwendung von Regelungen, insbesondere bezüglich Habilitation, Berufungs- und Beförderungskommissionen, ist der Gleichstellung der Geschlechter Rechnung zu tragen.23
 4 Die Universitätsleitung ernennt eine Gleichstellungsbeauftragte
 oder einen Gleichstellungsbeauftragten. Sie oder er berät und unterstützt die Angehörigen und Organe der Universität sowie der Fakultäten und Institute in Gleichstellungsfragen.
 
-§ 25 a.21 1 Die Universität, die Fakultäten und Institute fördern Gleichstellung
+§ 25 a.22 1 Die Universität, die Fakultäten und Institute fördern Gleichstellung
 durch geeignete Massnahmen die tatsächliche Gleichstellung der Men- der Menschen
 mit Behinderunschen mit Behinderungen.
 gen
 2 Die Universitätsleitung setzt eine Beratungsstelle Studium und
 Behinderung ein. Diese berät die Universitätsangehörigen und Organe
 der Universität.
-§ 26.26 1 Die Delegierten der Stände wirken im Universitätsrat Mitbestimmung
+§ 26.27 1 Die Delegierten der Stände wirken im Universitätsrat Mitbestimmung
 sowie in den Organen und weiteren Gremien der Universität, der Fakultäten und der Institute nach Massgabe der entsprechenden Bestimmungen mit.
 2 Die Mitbestimmungsrechte können nur im Rahmen eines einzigen Standes ausgeübt werden.
 3 Bei der Verleihung und beim Entzug bzw. der Aberkennung von
 akademischen Titeln und Graden sind die Delegierten der Stände nur
 dann stimmberechtigt, wenn sie den entsprechenden Titel oder Grad führen. Die Fakultäten können in ihren Organisationsreglementen Ausnahmen vorsehen.
 4 Delegierte des Standes des administrativen und technischen Personals haben kein Einsitz- und Stimmrecht in Berufungs- und Beförderungskommissionen.
-§ 26 a.25 1 Studierende im Bachelor-, Master- oder Lehrdiplomstu- Standesdium gehören dem Stand der Studierenden an, auch wenn sie an der Uni- zugehörigkeit
+§ 26 a.26 1 Studierende im Bachelor-, Master- oder Lehrdiplomstu- Standesdium gehören dem Stand der Studierenden an, auch wenn sie an der Uni- zugehörigkeit
 versität angestellt sind.
 2 Für alle anderen Standesangehörigen wird der Stand bei der Anstellung bestimmt.
 
-1. 4. 20 - 108
+1. 7. 20 - 109
 
 9
 
@@ -383,7 +383,7 @@ dem Stand des administrativen und technischen Personals vor.
 
 Standeswechsel
 
-§ 26 b.25 1 Standesangehörige, die mehreren Ständen angehören
+§ 26 b.26 1 Standesangehörige, die mehreren Ständen angehören
 können, haben das Recht, einen Standeswechsel zu beantragen.
 2 In begründeten Fällen können auch Standesangehörige mit eindeutiger Standeszugehörigkeit einen Standeswechsel beantragen. In diesen
 Fällen ist die Zustimmung des Generalsekretariats erforderlich.
@@ -392,12 +392,12 @@ Wahl der
 Delegierten
 der Stände
 
-§ 26 c.25 Die Wahl der Delegierten mit Ausnahme jener des Standes der Studierenden richtet sich nach dem Reglement für die Wahl der
+§ 26 c.26 Die Wahl der Delegierten mit Ausnahme jener des Standes der Studierenden richtet sich nach dem Reglement für die Wahl der
 Delegierten der Stände in die Organe und weitere Gremien der Universität Zürich (Wahlreglement)4.
 
 Standesorganisationen
 
-§ 26 d.25 1 Die Angehörigen der Stände des wissenschaftlichen
+§ 26 d.26 1 Die Angehörigen der Stände des wissenschaftlichen
 Nachwuchses, der fortgeschrittenen Forschenden und Lehrenden sowie
 des administrativen und technischen Personals können sich in einer
 Standesorganisation als Vereinigung gemäss § 27 zusammenschliessen.
@@ -407,7 +407,7 @@ abschliessen.
 
 Vereinswesen
 
-§ 27.26 1 Für die Gründung, Organisation und Auflösung von Vereinen im universitären Bereich gelten die Bestimmungen des Schweizerischen Zivilgesetzbuches.
+§ 27.27 1 Für die Gründung, Organisation und Auflösung von Vereinen im universitären Bereich gelten die Bestimmungen des Schweizerischen Zivilgesetzbuches.
 2 Die Universitätsleitung kann Vereine, die im universitären Bereich
 tätig sind, als «Verein an der Universität Zürich» anerkennen, wenn die
 Aktivmitgliedschaft nur von Angehörigen der Universität Zürich und
@@ -433,11 +433,11 @@ Sie werden mit ihrer Kontaktadresse auf der Webseite der Universität aufgeführ
 5 Die Universitätsleitung kann den Vereinigungen von Angehörigen
 der Universität zur Pflege wissenschaftlicher und gemeinnütziger Bestrebungen, der Kultur und des Sports finanzielle Beiträge bewilligen
 oder Räume zur Benutzung zur Verfügung stellen.
-22
+23
 
 1.
 
-§ 28.22 Die Einrichtungen der Universität stehen den Angehöri- Benutzung
+§ 28.23 Die Einrichtungen der Universität stehen den Angehöri- Benutzung
 gen der Universität nach Massgabe der Benutzungsregelungen offen. von wissen-
 
 schaftlichen
@@ -464,7 +464,7 @@ finanzierung für die Forschung.
 Forschung
 2 Deren Höhe wird periodisch überprüft.
 
-1. 4. 20 - 108
+1. 7. 20 - 109
 
 11
 
@@ -474,7 +474,7 @@ Universitätsordnung der Universität Zürich (UniO)
 
 Forschungskredit
 
-§ 32.20 1 Die Universität führt einen Forschungskredit, aus dem ausgewählte Forschungsprojekte von Angehörigen der Universität finanziert werden.
+§ 32.21 1 Die Universität führt einen Forschungskredit, aus dem ausgewählte Forschungsprojekte von Angehörigen der Universität finanziert werden.
 2 Der Förderung des Forschungsnachwuchses ist Rechnung zu tragen.
 3 Die Mittel können sowohl für die Grundlagenforschung als auch
 für die anwendungsorientierte Forschung eingesetzt werden.
@@ -500,14 +500,14 @@ mitgearbeitet haben, nach Massgabe des Urheberrechts aufgeführt
 werden.
 3 Die Angehörigen der Universität sind verpflichtet, von jedem
 selbstständigen wissenschaftlichen Werk, das sie während ihrer Tätigkeit an der Universität veröffentlichen, der Zentralbibliothek und der
-Instituts- oder zuständigen Fachbibliothek je ein Exemplar abzugeben.26
+Instituts- oder zuständigen Fachbibliothek je ein Exemplar abzugeben.27
 4 Die Fakultäten bestimmen die Anzahl und die Form von Pflichtexemplaren, die von Dissertationen und Habilitationsschriften abzugeben sind.
 
 4. Teil: Lehre
-1. Abschnitt: Studium26
+1. Abschnitt: Studium27
 Studiengestaltung
 
-§ 35.26 1 Aufbau und Gestaltung des Studiums werden in den Rahmenverordnungen für das Studium und in den Studienordnungen geregelt.
+§ 35.27 1 Aufbau und Gestaltung des Studiums werden in den Rahmenverordnungen für das Studium und in den Studienordnungen geregelt.
 
 12
 
@@ -518,33 +518,33 @@ Universitätsordnung der Universität Zürich (UniO)
 2 Die Fakultäten beraten die Studierenden in Fragen der Studiengestaltung.
 3 Bei Einführung einer Studienzeitbeschränkung erlässt der Universitätsrat besondere Regelungen für Teilzeitstudierende.
 
-§ 36.26 1 Das Bachelorstudium vermittelt grundlegende fachliche BachelorKenntnisse sowie die Fähigkeit zu methodisch-wissenschaftlichem Den- studium
+§ 36.27 1 Das Bachelorstudium vermittelt grundlegende fachliche BachelorKenntnisse sowie die Fähigkeit zu methodisch-wissenschaftlichem Den- studium
 ken. Es bildet die Voraussetzung für das Masterstudium.
 2 Der Umfang des Bachelorstudiums beträgt 180 ECTS Credits.
 3 Die Fakultät verleiht bei erfolgreicher Absolvierung des Bachelorstudiums den Bachelorgrad.
-§ 36 a.26 1 Das Masterstudium vermittelt vertiefte fachliche Kennt- Masterstudium
+§ 36 a.27 1 Das Masterstudium vermittelt vertiefte fachliche Kennt- Masterstudium
 nisse und die Fähigkeit zum selbstständigen wissenschaftlichen Arbeiten sowie professionelle Kompetenz.
 2 Der Umfang des Masterstudiums beträgt je nach massgebender
 Rahmenverordnung für das Studium 90, 120 oder 180 ECTS Credits.
 3 Die Fakultät verleiht bei erfolgreicher Absolvierung des Masterstudiums den Mastergrad.
-§ 37.22 Der Studiengang Lehrdiplom für Maturitätsschulen vermit- Lehrdiplom
+§ 37.27 Der Studiengang Lehrdiplom für Maturitätsschulen vermit- Lehrdiplom
 telt eine pädagogisch-didaktische Ausbildung für eine Lehrtätigkeit an für MaturitätsMaturitätsschulen als Zusatz zu einem universitären fachwissenschaft- schulen
 lichen Masterabschluss oder einem äquivalenten Abschluss.
 § 38. 1 Das Doktoratsstudium dient der wissenschaftlichen Ver- Doktoratstiefung und der eigenen Forschung durch die Ausarbeitung einer Dis- studium
-sertation.22
+sertation.23
 2 Die Dissertation ist zu veröffentlichen oder öffentlich zugänglich
 zu machen.
-§§ 39–41.23
+§§ 39–41.24
 
-2. Abschnitt: Lehrangebot26
-§ 42.26 1 In den Lehrveranstaltungen werden wissenschaftliche Ziele
+2. Abschnitt: Lehrangebot27
+§ 42.27 1 In den Lehrveranstaltungen werden wissenschaftliche Ziele
 Kenntnisse und Kompetenzen vermittelt und vertieft. Die Studierenden
 werden mit wissenschaftlichen Arbeitsweisen vertraut gemacht.
 2 Das Lehrangebot soll den Studierenden ermöglichen, die für den
 Bachelor- und Masterabschluss erforderlichen ECTS Credits innert der
 Regelstudienzeit zu erlangen.
 
-1. 4. 20 - 108
+1. 7. 20 - 109
 
 13
 
@@ -554,13 +554,13 @@ Universitätsordnung der Universität Zürich (UniO)
 
 Module
 
-§ 43.26 1 Die Fakultäten gliedern das Lehrangebot in Module und
+§ 43.27 1 Die Fakultäten gliedern das Lehrangebot in Module und
 legen deren Anforderungen fest.
 2 Im Rahmen eines Moduls werden eine oder mehrere Studienleistungen erbracht.
 
 Vorlesungsverzeichnis
 
-§ 44.26 Das Lehrangebot eines Semesters wird im Vorlesungsverzeichnis angekündigt, das vor Ende des vorangehenden Semesters von
+§ 44.27 Das Lehrangebot eines Semesters wird im Vorlesungsverzeichnis angekündigt, das vor Ende des vorangehenden Semesters von
 der Universität in geeigneter Form herausgegeben wird.
 
 Semester
@@ -569,11 +569,11 @@ Semester
 schweizerischen Hochschulen festzusetzen.
 2 Blockkurse und Exkursionen können auch in der vorlesungsfreien Zeit durchgeführt werden.
 
-3. Abschnitt: Weiterbildung und lebenslanges Lernen21
+3. Abschnitt: Weiterbildung und lebenslanges Lernen22
 Berufsbegleitende
 Weiterbildung
 
-§ 45 a.21 Die berufsbegleitende Weiterbildung dient Inhaberinnen
+§ 45 a.22 Die berufsbegleitende Weiterbildung dient Inhaberinnen
 und Inhabern eines akademischen Abschlusses, sich mit neuen wissenschaftlichen Erkenntnissen und Verfahren auseinanderzusetzen und
 so ihre fachliche Qualifikation auf einem aktuellen Stand zu halten
 oder zu vertiefen.
@@ -581,14 +581,14 @@ oder zu vertiefen.
 Didaktische
 Weiterbildung
 
-§ 45 b.21 Die Universitätsleitung sorgt für ein genügendes Angebot an hochschuldidaktischen Lehrveranstaltungen für die in der Lehre
+§ 45 b.22 Die Universitätsleitung sorgt für ein genügendes Angebot an hochschuldidaktischen Lehrveranstaltungen für die in der Lehre
 tätigen Angehörigen der Universität.
 
 Weiterbildung
 für Lehrpersonen
 der Maturitätsschulen
 
-§ 45 c.26 Die Universität bietet Weiterbildungsmöglichkeiten für
+§ 45 c.27 Die Universität bietet Weiterbildungsmöglichkeiten für
 Lehrpersonen der Maturitätsschulen an.
 
 5. Teil: Gliederung und Organisation der Universität
@@ -602,7 +602,7 @@ Fakultäten
 
 14
 
-§ 46.26 Die Universität gliedert sich in folgende Fakultäten:
+§ 46.27 Die Universität gliedert sich in folgende Fakultäten:
 Theologische Fakultät,
 Rechtswissenschaftliche Fakultät,
 Wirtschaftswissenschaftliche Fakultät,
@@ -618,8 +618,8 @@ Universitätsordnung der Universität Zürich (UniO)
 
 2. Abschnitt: Organisation und Aufgaben der gesamtuniversitären
 Organe und Gremien
-A. Universitätsrat26
-§ 47.26 1 An den Sitzungen des Universitätsrates nehmen mit bera- Vertretung
+A. Universitätsrat27
+§ 47.27 1 An den Sitzungen des Universitätsrates nehmen mit bera- Vertretung
 der Universität
 tender Stimme teil:
 1. die Mitglieder der Universitätsleitung,
@@ -634,8 +634,8 @@ höchstens zweimal möglich.
 
 Organisation
 
-B. Senat26
-§ 49.26 1 Der Senat setzt sich aus der Professorenschaft und den Mit- Zusammensetzung
+B. Senat27
+§ 49.27 1 Der Senat setzt sich aus der Professorenschaft und den Mit- Zusammensetzung
 gliedern der Universitätsleitung zusammen.
 2 Dazu kommt eine Anzahl von Delegierten jedes Standes, die 3%
 der Anzahl der Professorinnen und Professoren entspricht. Die Delegierten verteilen sich angemessen auf die Fakultäten.
@@ -644,7 +644,7 @@ an den Sitzungen des Senats teil.
 4 Die Universitätsleitung kann weitere Personen mit beratender
 Stimme zu den Sitzungen einladen.
 
-1. 4. 20 - 108
+1. 7. 20 - 109
 
 15
 
@@ -655,7 +655,7 @@ Universitätsordnung der Universität Zürich (UniO)
 Aufgaben und
 Informationsrechte
 
-§ 50.22 1 Der Senat kann zu Fragen von gesamtuniversitärer Bedeutung Stellung nehmen und zu diesem Zweck von anderen Universitätsorganen Auskunft verlangen über bestimmte Ereignisse und über
+§ 50.23 1 Der Senat kann zu Fragen von gesamtuniversitärer Bedeutung Stellung nehmen und zu diesem Zweck von anderen Universitätsorganen Auskunft verlangen über bestimmte Ereignisse und über
 ihre Tätigkeit im Allgemeinen.
 2 Ihm steht ein Antragsrecht im Zusammenhang mit der Wahl der
 Universitätsleitung gemäss § 54 Abs. 5 zu.
@@ -676,12 +676,12 @@ behandelt werden, wenn sie von mindestens vier Fünfteln der anwesenden Stimmber
 3 Die Rektorin oder der Rektor leitet die Senatssitzung. Bei Stimmengleichheit gibt sie oder er den Stichentscheid.
 4 Der Senat kann bestimmte Geschäfte der Schweigepflicht unterstellen.
 5 Über die Verhandlungen des Senats führt das Generalsekretariat
-Protokoll.22
+Protokoll.23
 
-C. Universitätsleitung26
+C. Universitätsleitung27
 Zusammensetzung
 
-§ 53.26 1 Die Universitätsleitung setzt sich zusammen aus:
+§ 53.27 1 Die Universitätsleitung setzt sich zusammen aus:
 1. der Rektorin oder dem Rektor,
 2. den Prorektorinnen und Prorektoren,
 3. der Direktorin oder dem Direktor Universitäre Medizin,
@@ -700,7 +700,7 @@ Universitätsordnung der Universität Zürich (UniO)
 Universitätsleitung nehmen mit beratender Stimme an den Sitzungen
 teil.
 
-§ 54.26 1 Der Universitätsrat leitet das Verfahren zur Wahl der Wahl der
+§ 54.27 1 Der Universitätsrat leitet das Verfahren zur Wahl der Wahl der
 Rektorin oder des Rektors, der Prorektorinnen und Prorektoren sowie Rektorin oder
 Rektors,
 der Direktorin oder des Direktors Universitäre Medizin. Er setzt die des
@@ -732,7 +732,7 @@ persönlichen Vorstellung der Kandidierenden bei Fakultäten und Ständen zuhand
 und Prorektoren sowie der Direktorin oder des Direktors Universitäre
 Medizin beträgt vier Jahre. Wiederwahl ist zulässig.
 
-1. 4. 20 - 108
+1. 7. 20 - 109
 
 17
 
@@ -747,26 +747,26 @@ interimistischen Geschäftsführung betrauen.
 
 Ernennung der
 Verwaltungsdirektorinnen
-und -direktoren26
+und -direktoren27
 
 § 54 a. 1 Der Universitätsrat leitet das Verfahren zur Ernennung
-der Verwaltungsdirektorinnen und -direktoren. Er setzt die Findungskommission gemäss § 54 Abs. 2–2quater ein.26
+der Verwaltungsdirektorinnen und -direktoren. Er setzt die Findungskommission gemäss § 54 Abs. 2–2quater ein.27
 2 Die Findungskommission erarbeitet eine Nominationsliste mit
 einer oder mehreren Kandidaturen.
 3 Es findet eine Anhörung der Kandidatinnen und Kandidaten durch
 die Erweiterte Universitätsleitung statt.
-4 Die Universitätsleitung ernennt auf der Grundlage der Nominationsliste und der Anhörung die Verwaltungsdirektorinnen und -direktoren.26
+4 Die Universitätsleitung ernennt auf der Grundlage der Nominationsliste und der Anhörung die Verwaltungsdirektorinnen und -direktoren.27
 5 Die Ernennung unterliegt der Genehmigung durch den Universitätsrat.
 
 Freistellung
 
-§ 55.26 Während ihrer Amtsdauer werden die Prorektorinnen und
+§ 55.27 Während ihrer Amtsdauer werden die Prorektorinnen und
 Prorektoren sowie die Direktorin oder der Direktor Universitäre Medizin in angemessenem Rahmen von den Verpflichtungen in Forschung,
 Lehre und Dienstleistung freigestellt.
 
 Aufgaben
 
-§ 56.26 1 Der Universitätsleitung obliegt die Vorbereitung und Antragstellung an den Universitätsrat insbesondere in folgenden Bereichen:
+§ 56.27 1 Der Universitätsleitung obliegt die Vorbereitung und Antragstellung an den Universitätsrat insbesondere in folgenden Bereichen:
 1. Festsetzung des Budgets der Universität, konsolidiert aus den Budgets der Fakultäten, der Universitätsleitung und der Universitätsverwaltung,
 2. Erlass der Rahmeninstitutsordnung,
 3. Schaffung, Umwandlung und Aufhebung von Instituten und weiteren Organisationseinheiten der Fakultäten,
@@ -806,13 +806,13 @@ zuständig, die keinem anderen Organ übertragen sind.
 § 57. 1 Die Universitätsleitung erlässt ein Organisationsreglement3. Organisation
 Dieses regelt insbesondere die Führungs- und Bereichsverantwortung
 ihrer Mitglieder sowie die Aufgaben und die Organisation der Stäbe und
-Abteilungen auf gesamtuniversitärer Ebene.26
+Abteilungen auf gesamtuniversitärer Ebene.27
 2 Sie kann Kommissionen einsetzen.
 
-D. Erweiterte Universitätsleitung26
-§ 58.26 1 Die Erweiterte Universitätsleitung setzt sich zusammen Zusammenaus der Universitätsleitung, aus den Dekaninnen und Dekanen der setzung
+D. Erweiterte Universitätsleitung27
+§ 58.27 1 Die Erweiterte Universitätsleitung setzt sich zusammen Zusammenaus der Universitätsleitung, aus den Dekaninnen und Dekanen der setzung
 Fakultäten sowie aus je zwei Delegierten der Stände.
-1. 4. 20 - 108
+1. 7. 20 - 109
 
 19
 
@@ -828,7 +828,7 @@ teil.
 
 Aufgaben
 
-§ 59.26 1 Der Erweiterten Universitätsleitung obliegt die Vorbereitung und Antragstellung an den Universitätsrat insbesondere in folgenden Bereichen:
+§ 59.27 1 Der Erweiterten Universitätsleitung obliegt die Vorbereitung und Antragstellung an den Universitätsrat insbesondere in folgenden Bereichen:
 1. Verabschiedung des Entwicklungs- und Finanzplans, mit Ausnahme
 des Jahresbudgets,
 1bis. Genehmigung des Leitbilds der Universität,
@@ -838,17 +838,17 @@ die Titularprofessur11, der Rahmeninstitutsverordnung, der Rahmenverordnung übe
 4. Erlass der Rahmenverordnungen für das Studium und der Promotionsverordnungen der Fakultäten.
 2 Der Erweiterten Universitätsleitung obliegen in abschliessender
 Kompetenz insbesondere die folgenden Aufgaben:
-1. . . .27
+1. . . .28
 2. Erlass des Reglements für die Wahl der Delegierten der Stände des
 wissenschaftlichen Nachwuchses, der fortgeschrittenen Forschenden und Lehrenden sowie des administrativen und technischen Personals in die Organe und weitere Gremien der Universität Zürich,
 3. Genehmigung der Organisationsreglemente der Fakultäten,
 4. Genehmigung der Studienordnungen und der Habilitationsordnungen sowie der Verordnungen über die Titularprofessur11 und über
 die Weiterbildungsstudiengänge der Fakultäten,
-5.22 Erteilung und Entzug der Venia Legendi sowie Verleihung, Verlängerung und Entzug der Titularprofessur und weiterer vom Universitätsrat bezeichneter akademischer Titel,
+5.23 Erteilung und Entzug der Venia Legendi sowie Verleihung, Verlängerung und Entzug der Titularprofessur und weiterer vom Universitätsrat bezeichneter akademischer Titel,
 6. Bewilligung zur Weiterführung sowie Entzug des Professorentitels bei vorzeitigem Rücktritt,
 7. Wahl der ständigen Kommissionen der Universität sowie von
 deren Präsidentinnen oder Präsidenten,
-8.21 Delegation von Aufgaben an Kommissionen.
+8.22 Delegation von Aufgaben an Kommissionen.
 
 20
 
@@ -861,17 +861,17 @@ reglement.
 § 61. 1 Die Erweiterte Universitätsleitung wird von der Rektorin Sitzungen
 oder vom Rektor nach Bedarf oder auf Verlangen von drei Mitgliedern
 einberufen.
-2 Sie ist ausser in dringenden Fällen nur beschlussfähig, wenn mindestens die Hälfte der stimmberechtigten Mitglieder anwesend ist.22
+2 Sie ist ausser in dringenden Fällen nur beschlussfähig, wenn mindestens die Hälfte der stimmberechtigten Mitglieder anwesend ist.23
 3 Die Mitglieder sind zur Stimmabgabe verpflichtet. Bei Stimmengleichheit gibt die Rektorin oder der Rektor den Stichentscheid.
 4 Die Erweiterte Universitätsleitung kann bestimmte Geschäfte
 der Schweigepflicht unterstellen.
 
-E. Universitätsanwältin oder Universitätsanwalt26
-§ 62.26 Die Aufgaben der Universitätsanwältin oder des Universi- Aufgaben
+E. Universitätsanwältin oder Universitätsanwalt27
+§ 62.27 Die Aufgaben der Universitätsanwältin oder des Universi- Aufgaben
 tätsanwalts richten sich nach der Disziplinarverordnung13.
 
-F. Kommissionen22
-§ 62 a.26 1 Die Universitätsleitung und die Erweiterte Universitäts- Zusammenleitung verfügen je über ständige Kommissionen. Die Kommissionen setzung,
+F. Kommissionen23
+§ 62 a.27 1 Die Universitätsleitung und die Erweiterte Universitäts- Zusammenleitung verfügen je über ständige Kommissionen. Die Kommissionen setzung,
 und
 sind gegenüber dem jeweiligen Gremium rechenschaftspflichtig. Das Amtsdauer
 RechenschaftsGeneralsekretariat publiziert die ständigen Kommissionen der Uni- pflicht
@@ -881,10 +881,10 @@ Stände vertreten.
 3 Vertreterinnen und Vertreter der Stände sind gegenüber ihrem
 Stand rechenschaftspflichtig. Vertreterinnen und Vertreter der Fakultäten sind gegenüber ihrer Dekanin oder ihrem Dekan berichterstattungspflichtig.
 4 Die Kommissionsmitglieder werden, sofern keine abweichende Regelung besteht, für eine Amtsdauer von zwei Jahren gewählt. Wiederwahl ist zulässig.
-§ 63.26 Zusammensetzung, Organisation und Aufgaben der Rekurs- Rekurskommission richten sich nach der Verordnung über Organisation und kommission
+§ 63.27 Zusammensetzung, Organisation und Aufgaben der Rekurs- Rekurskommission richten sich nach der Verordnung über Organisation und kommission
 Verfahren der Rekurskommission der Zürcher Hochschulen5.
 
-1. 4. 20 - 108
+1. 7. 20 - 109
 
 21
 
@@ -894,7 +894,7 @@ Universitätsordnung der Universität Zürich (UniO)
 
 Evaluationsstelle
 
-§ 64.26 1 Die Evaluationsstelle unterstützt die Universitätsorgane
+§ 64.27 1 Die Evaluationsstelle unterstützt die Universitätsorgane
 bei der Sicherung der Qualität der Aufgabenerfüllung durch regelmässige Evaluationen von Forschung, Lehre und Dienstleistungen, der
 Nachwuchsförderung sowie der Leitungs- und Verwaltungstätigkeit.
 Die Evaluationsresultate sind bei der Entscheidungsfindung zu berücksichtigen.
@@ -911,15 +911,15 @@ die notwendigen Informationen.
 3 Sie stellt zuhanden der Universitätsleitung Antrag auf Anstellung
 und Entlassung der Gleichstellungsbeauftragten oder des Gleichstellungsbeauftragten.
 4 In der Gleichstellungskommission sind die Fakultäten und die
-Stände durch mindestens je ein Mitglied vertreten.26
+Stände durch mindestens je ein Mitglied vertreten.27
 5 Ihre Mitglieder werden auf Vorschlag der Fakultäten und der
-Stände durch die Erweiterte Universitätsleitung gewählt.26
+Stände durch die Erweiterte Universitätsleitung gewählt.27
 
 Kommission
 Studium und
 Behinderung
 
-§ 65 a.21 1 Die Kommission Studium und Behinderung unterstützt
+§ 65 a.22 1 Die Kommission Studium und Behinderung unterstützt
 die Tätigkeit der Beratungsstelle Studium und Behinderung in ihren
 Bestrebungen zur Realisierung der Gleichstellung der Universitätsangehörigen mit Behinderung.
 2 Sie arbeitet zu diesem Zweck mit den für ihren Auftrag relevanten Organisationen zusammen und erhält dazu die notwendigen Informationen.
@@ -929,7 +929,7 @@ aus sechs Vertreterinnen und Vertretern der Universität sowie höchstens drei e
 
 Ethikkommission
 
-§ 66.26 1 Die Ethikkommission unterstützt die Angehörigen der
+§ 66.27 1 Die Ethikkommission unterstützt die Angehörigen der
 Universität bei der Wahrnehmung ethischer Verantwortung in Forschung, Lehre und Dienstleistung.
 2 In der Ethikkommission sind die Fakultäten und die Stände durch
 mindestens je ein Mitglied vertreten.
@@ -942,7 +942,7 @@ Universitätsordnung der Universität Zürich (UniO)
 3 Ihre Mitglieder werden auf Vorschlag der Fakultäten und der Stände
 durch die Erweiterte Universitätsleitung gewählt.
 
-§ 67.26 1 Die Forschungskommission entscheidet im Rahmen ihrer ForschungsFinanzkompetenzen über die Zuteilung der Mittel aus dem Forschungs- kommission
+§ 67.27 1 Die Forschungskommission entscheidet im Rahmen ihrer ForschungsFinanzkompetenzen über die Zuteilung der Mittel aus dem Forschungs- kommission
 kredit. Sie beurteilt Gesuche an Institutionen der Forschungsförderung.
 2 In der Forschungskommission sind die Fakultäten und die Stände
 durch je ein Mitglied vertreten. Ein Mitglied der Universitätsleitung hat
@@ -950,7 +950,7 @@ den Vorsitz.
 3 Die Mitglieder der Forschungskommission werden auf Vorschlag
 der Fakultäten und der Stände durch die Erweiterte Universitätsleitung
 gewählt.
-§ 68.26 1 Die Lehrkommission behandelt Fragen im Zusammen- Lehrhang mit der Lehre. Sie beurteilt und fördert neue Lehrformen und die kommission
+§ 68.27 1 Die Lehrkommission behandelt Fragen im Zusammen- Lehrhang mit der Lehre. Sie beurteilt und fördert neue Lehrformen und die kommission
 Entwicklung neuer Technologien für die Lehre. Sie befasst sich mit
 Fragen der Hochschuldidaktik und unterstützt die Universitätsleitung
 in der Mittelzuteilung für die Lehre.
@@ -959,20 +959,20 @@ die Stände sind durch mindestens je ein Mitglied vertreten. Ein Mitglied
 der Universitätsleitung hat den Vorsitz.
 3 Ihre Mitglieder werden auf Vorschlag der Fakultäten und der Stände
 durch die Erweiterte Universitätsleitung gewählt.
-§ 69.26 1 Die Nachwuchsförderungskommission erarbeitet zuhan- Nachwuchsden der Erweiterten Universitätsleitung Grundsätze zur Nachwuchs- förderungsförderung. Sie beurteilt Gesuche von Nachwuchskräften an Institutio- kommission
+§ 69.27 1 Die Nachwuchsförderungskommission erarbeitet zuhan- Nachwuchsden der Erweiterten Universitätsleitung Grundsätze zur Nachwuchs- förderungsförderung. Sie beurteilt Gesuche von Nachwuchskräften an Institutio- kommission
 nen der Forschungsförderung.
 2 In der Nachwuchsförderungskommission sind die Fakultäten und
 die Stände durch mindestens je ein Mitglied vertreten. Die Universitätsleitung regelt den Vorsitz.
 3 Ihre Mitglieder werden auf Vorschlag der Fakultäten und der Stände
 durch die Erweiterte Universitätsleitung gewählt.
-§ 70.26 Wahl, Zusammensetzung und Aufgaben der Personalkom- Personalmission werden in der Personalverordnung der Universität Zürich8 gere- kommission
+§ 70.27 Wahl, Zusammensetzung und Aufgaben der Personalkom- Personalmission werden in der Personalverordnung der Universität Zürich8 gere- kommission
 gelt.
-§ 71.23
+§ 71.24
 
-G. Universitätsverwaltung26
-§ 72.23
+G. Universitätsverwaltung27
+§ 72.24
 
-1. 4. 20 - 108
+1. 7. 20 - 109
 
 23
 
@@ -986,13 +986,13 @@ sowie für die Fakultäten und Institute.
 2 Sie stellt den Führungsinstanzen der Universität die Informationen, Instrumente und Dienstleistungen, die für die Führung und Entwicklung der Universität erforderlich sind, stufengerecht zur Verfügung.
 3 Sie stellt das Instrumentarium für die Bewirtschaftung der Ressourcen zur Verfügung. Zu den wichtigsten Bereichen gehören das Rechnungswesen, das Personalwesen, die Informatik, die Entwicklungs- und
 Finanzplanung sowie die Planung, Erstellung und Bewirtschaftung der
-räumlichen Infrastruktur.26
+räumlichen Infrastruktur.27
 
 3. Abschnitt: Organisation und Aufgaben der Fakultäten und Institute
 A. Fakultäten
 Fakultätsversammlung
 
-§ 74.26 1 Die Fakultätsversammlung setzt sich aus der Professorenschaft zusammen.
+§ 74.27 1 Die Fakultätsversammlung setzt sich aus der Professorenschaft zusammen.
 2 Dazu kommt eine Anzahl von Delegierten jedes Standes, die 5%
 der Anzahl der Professorinnen und Professoren entspricht, mindestens aber je zwei Delegierte.
 3 Bei Abstimmungen in der Fakultätsversammlung über Prüfungsleistungen steht den Privatdozentinnen und -dozenten sowie den Titularprofessorinnen und -professoren das Stimmrecht zu.
@@ -1000,7 +1000,7 @@ der Anzahl der Professorinnen und Professoren entspricht, mindestens aber je zwe
 Dekanin
 oder Dekan
 
-§ 75.26 1 Die Dekanin oder der Dekan wird durch die Fakultätsversammlung auf eine Amtsdauer von vier Jahren gewählt. Wiederwahl
+§ 75.27 1 Die Dekanin oder der Dekan wird durch die Fakultätsversammlung auf eine Amtsdauer von vier Jahren gewählt. Wiederwahl
 ist zulässig.
 2 Der Dekanin oder dem Dekan obliegen die Leitung der Fakultät
 und die Aufsicht über die Institute. Sie oder er verfügt über ein entsprechendes Weisungsrecht.
@@ -1024,7 +1024,7 @@ Direktor Universitäre Medizin die Aufgaben gemäss Abs. 2 und 3. Vorbehalten bl
 5 Die Universitätsleitung regelt die Führungsverantwortung der Dekaninnen und Dekane gegenüber den Professorinnen und Professoren.
 Sie bestimmt namentlich deren Zuständigkeit und Aufgaben auf Stufe
 Professur im Rahmen der fakultären Strategie- und Qualitätsentwicklung. Diese Regelung unterliegt der Genehmigung durch den Universitätsrat.
-§ 75 a.25 1 Für die Vorbereitung der Wahl setzt die Fakultät eine Vorbereitung
+§ 75 a.26 1 Für die Vorbereitung der Wahl setzt die Fakultät eine Vorbereitung
 Findungskommission ein. Diese besteht aus mindestens zwei Vertre- der Wahl der
 oder
 terinnen oder Vertretern der Professorenschaft, die von der Fakultäts- Dekanin
@@ -1038,8 +1038,8 @@ Universitätsleitung auf die Einsetzung einer Findungskommission verzichten.
 Fakultätsausschuss einrichten und ihnen einzelne Befugnisse über- Fakultätsorgane
 tragen.
 2 Im Fakultätsausschuss ist die Vertretung der Stände zu gewährleisten.
-3 Die Organisationsreglemente der Fakultäten regeln die Einzelheiten.26
-§ 77.26 1 Während ihrer Amtsdauer werden die Dekanin oder der Freistellung
+3 Die Organisationsreglemente der Fakultäten regeln die Einzelheiten.27
+§ 77.27 1 Während ihrer Amtsdauer werden die Dekanin oder der Freistellung
 Dekan und allenfalls Angehörige von weiteren Fakultätsorganen in an- und weitere
 gemessenem Rahmen von Verpflichtungen in Forschung, Lehre und Rahmenbedingungen
 Dienstleistung freigestellt.
@@ -1047,10 +1047,10 @@ Dienstleistung freigestellt.
 dem Dekan die jeweiligen Rahmenbedingungen zur Aufrechterhaltung
 ihres bzw. seines Forschungs- und Lehrbetriebs an der Universität.
 § 79. 1 Die Fakultäten erlassen ein Organisationsreglement, das Organisationsder Genehmigung durch die Erweiterte Universitätsleitung unterliegt. reglement
-2 Das Organisationsreglement3 bestimmt, welche Aufgaben den Organen und weiteren Gremien der Fakultät obliegen.26
+2 Das Organisationsreglement3 bestimmt, welche Aufgaben den Organen und weiteren Gremien der Fakultät obliegen.27
 3 Im Organisationsreglement sind die Geschäfte zu bezeichnen,
 welche der Schweigepflicht unterstehen.
-1. 4. 20 - 108
+1. 7. 20 - 109
 
 25
 
@@ -1059,7 +1059,7 @@ Aufgaben
 
 Universitätsordnung der Universität Zürich (UniO)
 
-§ 80.26 1 Die Fakultäten sind für Forschung, Lehre und Dienstleistungen zuständig. Sie sorgen insbesondere für die erforderliche Koordination.
+§ 80.27 1 Die Fakultäten sind für Forschung, Lehre und Dienstleistungen zuständig. Sie sorgen insbesondere für die erforderliche Koordination.
 2 Sie sind zuständig für die Lehrstuhlplanung, für die Berufungsund Habilitationsverfahren sowie für die Nachwuchsförderung.
 3 Sie verleihen den Doktortitel aufgrund eines entsprechenden Leistungsnachweises oder ehrenhalber sowie den Bachelor- und den Mastergrad. Sie können nach Massgabe der entsprechenden Bestimmungen weitere Titel verleihen, besondere Prüfungsausweise ausstellen und
 die von ihnen verliehenen Titel und Grade entziehen bzw. aberkennen.
@@ -1070,7 +1070,7 @@ weiterer Organisationseinheiten,
 3. Schaffung, Umwandlung und Aufhebung von Lehrstühlen,
 4. Schaffung, Umwandlung und Aufhebung von Instituten und weiteren Organisationseinheiten,
 4bis. Erlass der Institutsordnungen,
-5.19 Einsetzung der Berufungs- und Beförderungskommissionen.
+5.20 Einsetzung der Berufungs- und Beförderungskommissionen.
 5 Den Fakultäten obliegt die Vorbereitung und Antragstellung zuhanden der Erweiterten Universitätsleitung insbesondere in folgenden
 Bereichen:
 1. Erlass der Rahmenverordnungen für das Studium und der Promotionsverordnungen,
@@ -1104,14 +1104,14 @@ Institute und weiteren Organisationseinheiten,
 1.
 2.
 
-§ 80 a.18 Die Berufungs- und Beförderungskommissionen der Berufungs- und
+§ 80 a.19 Die Berufungs- und Beförderungskommissionen der Berufungs- und
 Fakultäten stellen zuhanden der Universitätsleitung Antrag auf Beru- Beförderungskommissionen
 fung und Beförderung von Professorinnen und Professoren.
 
-B. Sonderregelungen für die Medizinische Fakultät24
-§ 80 b.24 Für die Medizinische Fakultät gelten die §§ 74–80 a, vor- Grundsatz
+B. Sonderregelungen für die Medizinische Fakultät25
+§ 80 b.25 Für die Medizinische Fakultät gelten die §§ 74–80 a, vor- Grundsatz
 behältlich abweichender Regelungen in der Verordnung über die Forschung und Lehre der Universität im Gesundheitsbereich vom 16. April 20037 sowie in den nachfolgenden Bestimmungen.
-§ 80 c.24 1 Die Leitung der Medizinischen Fakultät obliegt dem Direktorium
+§ 80 c.25 1 Die Leitung der Medizinischen Fakultät obliegt dem Direktorium
 Direktorium.
 2 Dieses setzt sich zusammen aus der Direktorin oder dem Direktor
 Universitäre Medizin sowie der Dekanin oder dem Dekan der Medizinischen Fakultät und deren bzw. dessen Stellvertreterin oder Stellvertreter.
@@ -1125,9 +1125,9 @@ Universitäre Medizin.
 1. Umsetzung der Dachstrategie Universitäre Medizin,
 2. Budgetplanung der Fakultät sowie die Zuweisung der Ressourcen
 an die Institute,
-3.26 Wahrnehmung der fakultären Aufgaben im Rahmen des universitären Immobilienmanagements.
+3.27 Wahrnehmung der fakultären Aufgaben im Rahmen des universitären Immobilienmanagements.
 
-1. 4. 20 - 108
+1. 7. 20 - 109
 
 27
 
@@ -1143,10 +1143,10 @@ oder Direktor
 Universitäre
 Medizin
 
-§ 80 d.24 1 Der Direktorin oder dem Direktor Universitäre Medizin obliegt die Koordination und operative Leitung des Netzwerks
+§ 80 d.25 1 Der Direktorin oder dem Direktor Universitäre Medizin obliegt die Koordination und operative Leitung des Netzwerks
 Universitäre Medizin Zürich nach Massgabe der Verordnung über die
 Forschung und Lehre der Universität im Gesundheitsbereich7.
-2 Sie oder er ist ferner zuständig insbesondere für die26
+2 Sie oder er ist ferner zuständig insbesondere für die27
 1. Anträge zur Zusammensetzung der Berufungskommissionen sowie
 auf Ernennung, Beförderung und Entlassung von Professorinnen
 und Professoren,
@@ -1164,19 +1164,16 @@ Dekan und deren bzw. dessen Stellvertreterin oder Stellvertreter übertragen.
 Dekanin oder
 Dekan
 
-§ 80 e.24 1 Die Dekanin oder der Dekan und deren bzw. dessen
+§ 80 e.25 1 Die Dekanin oder der Dekan und deren bzw. dessen
 Stellvertreterin oder Stellvertreter leiten die Fakultät, soweit dafür
 nicht die Direktorin oder der Direktor Universitäre Medizin zuständig
 ist.
 2 Sie sind zuständig für die
 1. Leitung der Fakultätsversammlung und der weiteren Fakultätsorgane,
 2. Führung des Dekanats,
-3.26 Anträge auf Erteilung und Entzug der Venia Legendi, auf Verleihung, Verlängerung und Entzug der Titularprofessur sowie weitere
+3.27 Anträge auf Erteilung und Entzug der Venia Legendi, auf Verleihung, Verlängerung und Entzug der Titularprofessur sowie weitere
 Personalgeschäfte,
 4. Anträge auf Erlass der Institutsordnungen,
-5. Planung und Organisation der Ausbildung in Humanmedizin,
-Zahnmedizin und Chiropraktik,
-6. Verwaltung der finanziellen Mittel,
 
 28
 
@@ -1184,22 +1181,25 @@ Universitätsordnung der Universität Zürich (UniO)
 
 415.111
 
-7.
+5.
 
-Zuteilung von Aufgaben und Zuständigkeiten an die Prodekaninnen oder Prodekane,
+Planung und Organisation der Ausbildung in Humanmedizin,
+Zahnmedizin und Chiropraktik,
+6. Verwaltung der finanziellen Mittel,
+7. Zuteilung von Aufgaben und Zuständigkeiten an die Prodekaninnen oder Prodekane,
 8. Förderung von Lehre und Forschung,
 9. Förderung des akademischen Nachwuchses und der Chancengleichheit.
 3 Sie wirken mit an der Vorbereitung und Umsetzung der Geschäfte
 im Zuständigkeitsbereich der Direktorin oder des Direktors Universitäre Medizin.
-§ 80 f.24 Das Organisationsreglement der Medizinischen Fakultät15 Organisationsreglement
+§ 80 f.25 Das Organisationsreglement der Medizinischen Fakultät15 Organisationsreglement
 regelt die Einzelheiten.
 
-C. Institute und weitere Organisationseinheiten26
+C. Institute und weitere Organisationseinheiten27
 § 81. 1 Der Institutsvorsteherin oder dem Institutsvorsteher ob- Institutsorgane
 liegt die Institutsleitung. Sie oder er verfügt über ein entsprechendes
 Weisungsrecht.
 2 Der Mitbestimmung der Stände ist in der Institutsversammlung
-angemessen Rechnung zu tragen. Die Institutsordnung regelt die Einzelheiten.26
+angemessen Rechnung zu tragen. Die Institutsordnung regelt die Einzelheiten.27
 § 82. 1 Den Instituten obliegt die Vorbereitung und Antragstel- Aufgaben
 lung zuhanden der Fakultät insbesondere in folgenden Bereichen:
 1. Institutsbudget,
@@ -1208,35 +1208,37 @@ lung zuhanden der Fakultät insbesondere in folgenden Bereichen:
 4. Schaffung, Umwandlung und Aufhebung von Lehrstühlen,
 5. Schaffung, Umwandlung und Aufhebung von Instituten,
 6. Bewilligung von Gastprofessuren.
-7. . . .23
+7. . . .24
 2 Den Instituten obliegt die Mitwirkung bei der Lehrstuhlplanung
 und bei der Vorbereitung von Berufungsverhandlungen.
 3 Den Instituten obliegt überdies
 1. die Auswahl und die Führung des Personals für ihren Bereich,
 2. die Verteilung der zugewiesenen Ressourcen innerhalb des Instituts,
 3. die Berichterstattung für ihren Bereich.
-§ 82 a.28 1 Die Fakultäten können weitere Organisationseinheiten Weitere
-Organisationsbilden und ihnen Kompetenzen übertragen.
-einheiten
-2 Es können auch fakultätsübergreifende Organisationseinheiten
-gebildet werden.
-1. 4. 20 - 108
+
+1. 7. 20 - 109
 
 29
 
 415.111
+Weitere
+Organisationseinheiten
 
 Universitätsordnung der Universität Zürich (UniO)
 
+§ 82 a.29 1 Die Fakultäten können weitere Organisationseinheiten
+bilden und ihnen Kompetenzen übertragen.
+2 Es können auch fakultätsübergreifende Organisationseinheiten
+gebildet werden.
 3 Für die weiteren Organisationseinheiten können analoge Organe
 wie für die Fakultäten geschaffen werden.
 
-6. Teil: Schluss- und Übergangsbestimmungen17
+6. Teil: Schluss- und Übergangsbestimmungen18
 Inkrafttreten
 
 § 83. 1 Die Universitätsordnung tritt auf den 1. Januar 1999 in Kraft.
 2 Auf den Zeitpunkt des Inkrafttretens wird die Universitätsordnung vom 11. März 1920 aufgehoben.
-§ 84.23
+§ 84.24
 
 Bisherige Privatdozentinnen und
 -dozenten
@@ -1244,7 +1246,7 @@ sowie bisherige
 Titularprofessorinnen und
 -professoren
 
-§ 84 a.26 1 Privatdozierende, denen die Venia Legendi vor Inkrafttreten von § 12 a erteilt worden ist, haben bis höchstens drei Jahre nach
+§ 84 a.27 1 Privatdozierende, denen die Venia Legendi vor Inkrafttreten von § 12 a erteilt worden ist, haben bis höchstens drei Jahre nach
 Inkrafttreten dieser Bestimmung das Recht auf den Erhalt der PDEntschädigung, sofern sie in diesem Zeitraum für die Universität Lehrleistungen erbringen und sofern die Entschädigung nicht im Rahmen
 einer anderen Anstellung an der Universität geregelt ist. Es besteht während dieser Zeit kein Anspruch auf Durchführung von Lehrveranstaltungen im Rahmen von Studienprogrammen.
 2 § 11 Abs. 3 gilt auch für Privatdozierende, denen die Venia Legendi
@@ -1252,6 +1254,29 @@ vor Inkrafttreten dieser Bestimmung erteilt worden ist.
 3 Titularprofessorinnen und -professoren, die vor dem 1. August 2017
 ernannt worden sind, haben das Recht, den Titel bis 31. Juli 2023 weiterzuführen. Vorbehalten bleibt der Entzug des Titels aus wichtigen
 Gründen. Lehrleistungen und Entschädigung richten sich nach Abs. 1.
+
+Durchführung
+von Versammlungen und
+Sitzungen auf
+schriftlichem
+Weg oder in
+elektronischer
+Form
+
+§ 85.30 1 Bei Versammlungen und Sitzungen, insbesondere des Senats, der Erweiterten Universitätsleitung, der Fakultäten und der Institute, kann die Leitung anordnen, dass die Teilnehmerinnen und Teilnehmer ihre Rechte auf schriftlichem Weg oder in elektronischer Form
+ausüben.
+2 Anwesenheitsquoren und Teilnahmepflichten gelten unter den Bedingungen von Abs. 1 sinngemäss.
+3 Die Leitung muss die Durchführung der Versammlung oder Sitzung auf schriftlichem Weg oder in elektronischer Form spätestens vier
+Tage im Voraus schriftlich mitteilen oder elektronisch veröffentlichen.
+
+30
+
+Universitätsordnung der Universität Zürich (UniO)
+
+415.111
+
+4 Diese Bestimmung gilt so lange wie die Verordnung 2 über Massnahmen zur Bekämpfung des Coronavirus vom 13. März 202017 oder eine
+Nachfolgeregelung.
 
 1
 
@@ -1268,43 +1293,45 @@ Vom Universitätsrat erlassen.
 11 LS 415.24.
 12 LS 415.31.
 13 LS 415.33.
+14 LS 415.34.
+15 LS 415.431.
+16 SR 220.
+17 SR 818.101.24.
+18 Fassung gemäss URB vom 7. Juli 2003 (OS 58, 187). In Kraft seit 1. September
+2003.
+19 Eingefügt durch URB vom 27. Juni 2005 (OS 60, 448). In Kraft seit 1. Januar
+2006.
+20 Fassung gemäss URB vom 27. Juni 2005 (OS 60, 448). In Kraft seit 1. Januar
+2006.
+21 Fassung gemäss URB vom 29. Juni 2015 (OS 70, 307; ABl 2015-07-24). In
+Kraft seit 1. Oktober 2015.
+22 Eingefügt durch URB vom 30. Januar 2017 (OS 72, 339; ABl 2017-03-03). In
+Kraft seit 1. August 2017.
+23 Fassung gemäss URB vom 30. Januar 2017 (OS 72, 339; ABl 2017-03-03). In
+Kraft seit 1. August 2017.
+24 Aufgehoben durch URB vom 30. Januar 2017 (OS 72, 339; ABl 2017-03-03).
+In Kraft seit 1. August 2017.
+25 Eingefügt durch URB vom 30. Januar 2017 (OS 72, 339; ABl 2017-03-03). In
+Kraft seit 1. August 2018.
 2
 
-30
+1. 7. 20 - 109
 
-Universitätsordnung der Universität Zürich (UniO)
+31
 
 415.111
 
-14
+26
 
-LS 415.34.
-LS 415.431.
-16 SR 220.
-17 Fassung gemäss URB vom 7. Juli 2003 (OS 58, 187). In Kraft seit 1. September
-2003.
-18 Eingefügt durch URB vom 27. Juni 2005 (OS 60, 448). In Kraft seit 1. Januar
-2006.
-19 Fassung gemäss URB vom 27. Juni 2005 (OS 60, 448). In Kraft seit 1. Januar
-2006.
-20 Fassung gemäss URB vom 29. Juni 2015 (OS 70, 307; ABl 2015-07-24). In
-Kraft seit 1. Oktober 2015.
-21 Eingefügt durch URB vom 30. Januar 2017 (OS 72, 339; ABl 2017-03-03). In
-Kraft seit 1. August 2017.
-22 Fassung gemäss URB vom 30. Januar 2017 (OS 72, 339; ABl 2017-03-03). In
-Kraft seit 1. August 2017.
-23 Aufgehoben durch URB vom 30. Januar 2017 (OS 72, 339; ABl 2017-03-03).
-In Kraft seit 1. August 2017.
-24 Eingefügt durch URB vom 30. Januar 2017 (OS 72, 339; ABl 2017-03-03). In
-Kraft seit 1. August 2018.
-25 Eingefügt durch URB vom 16. Dezember 2019 (OS 75, 131; ABl 2020-01-31).
+Universitätsordnung der Universität Zürich (UniO)
+
+Eingefügt durch URB vom 16. Dezember 2019 (OS 75, 131; ABl 2020-01-31).
 In Kraft seit 1. April 2020.
-26 Fassung gemäss URB vom 16. Dezember 2019 (OS 75, 131; ABl 2020-01-31).
+27 Fassung gemäss URB vom 16. Dezember 2019 (OS 75, 131; ABl 2020-01-31).
 In Kraft seit 1. April 2020.
-27 Aufgehoben durch URB vom 16. Dezember 2019 (OS 75, 131; ABl 2020-0131). In Kraft seit 1. April 2020.
-28 Nummerierung gemäss URB vom 16. Dezember 2019 (OS 75, 131; ABl 202001-31). In Kraft seit 1. April 2020.
-15
+28 Aufgehoben durch URB vom 16. Dezember 2019 (OS 75, 131; ABl 2020-0131). In Kraft seit 1. April 2020.
+29 Nummerierung gemäss URB vom 16. Dezember 2019 (OS 75, 131; ABl 202001-31). In Kraft seit 1. April 2020.
+30 Eingefügt durch URB vom 16. April 2020 (OS 75, 247; ABl 2020-04-24). In Kraft
+seit 4. Mai 2020.
 
-1. 4. 20 - 108
-
-31
+32
