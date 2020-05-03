@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "922.101.1"
 title: "Règlement de chasse"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/59386/fr"
+version: "2020-05-04"
+source: "https://www.lexfind.ch/tolv/189154/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11239"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Règlement
 de chasse (RCh)
 
 Etat au
-er
-1 août 2013
+4 mai 2020
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur la faune sauvage, du 7 février 19951), et son règlement
@@ -68,21 +67,14 @@ préalable
 Art. 4 1Si la demande est prise en considération, le candidat est tenu de
 suivre, s'il entend se présenter à l'examen, la formation théorique et pratique
 
-o
-
-FO 1996 N 91
-1)
-RSN 922.10
-2)
-RSN 922.101
-3)
-Teneur selon A du 12 novembre 2008 (FO 2008 N° 52) et A du 22 décembre 2010 (FO 2010
-er
-N°51) avec effet au 1 janvier 2011. Dans tout le texte, la désignation du département a été
+FO 1996 No 91
+1) RSN 922.10
+2) RSN 922.101
+3) Teneur selon A du 12 novembre 2008 (FO 2008 N° 52) et A du 22 décembre 2010 (FO 2010
+N°51) avec effet au 1er janvier 2011. Dans tout le texte, la désignation du département a été
 adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des
 départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au
-er
-1 août 2013.
+1er août 2013.
 
 1
 
@@ -96,13 +88,17 @@ frais de la formation qu'ils reçoivent.
 c) commission
 d'examen
 
-Art. 5 1L'examen d'aptitude à la chasse a lieu devant une commission
+Art. 54) 1L'examen d'aptitude à la chasse a lieu devant une commission
 composée d'un président et de quatre membres désignés par le Conseil d'Etat
 au début de chaque période administrative.
 2
 
 La commission peut recourir à l'appui technique de spécialistes.
 
+3
+
+Les indemnités versées aux membres de la commission et aux spécialistes
+désigné-e-s par cette dernière sont fixées par le Conseil d’Etat.
 d) session
 d'examen
 
@@ -170,15 +166,18 @@ a) législation concernant la chasse;
 b) gibier et animaux protégés;
 c) us et coutumes de la chasse et utilisation des chiens pour la chasse;
 d) écosystèmes.
+4)
+
+2
+
+Teneur selon A du 4 mai 2020 (FO 2020 N° 19) avec effet immédiat
+
+922.101.1
 2
 
 Chaque membre de la commission apprécie les connaissances des candidats
 en leur attribuant une note de 1 (insuffisant) à 5 (très bien) par branche qui lui
 a été dévolue.
-
-2
-
-922.101.1
 3
 
 Pour réussir la partie théorique, les candidats doivent obtenir une moyenne
@@ -213,23 +212,26 @@ annuelle de
 chasse
 a) demande
 
-Art. 124) 1La demande d'autorisation est adressée au service, jusqu'au 1er
-mai, sur formule officielle dûment remplie et signée.
+Art. 125) 1La demande d’autorisation est adressée au service au moyen du
+formulaire officiel. Elle peut également être effectuée en ligne via le guichet
+unique sécurisé.
 2
 
-Aucune demande n'est prise en considération après l'expiration de ce délai et
-le requérant ne peut plus modifier le contenu de sa demande. Il peut toutefois
-la retirer, totalement ou partiellement, dans les dix jours qui suivent la
-publication de l'arrêté annuel dans la Feuille officielle.
+Le service peut fixer une date limite pour le dépôt de la demande, en
+particulier lorsque le ou la requérant-e souhaite obtenir une autorisation pour
+une catégorie de gibier dont l’octroi est effectué par tirage au sort. Il en informe
+préalablement les chasseurs et chasseuses concerné-e-s.
 3
 
-Pour les nouveaux chasseurs, la demande peut être faite sous réserve de
-réussite de l'examen.
+Le service rembourse, sur demande écrite et après déduction des frais
+administratifs, les émoluments versés pour l’obtention de l’autorisation lorsque
+le ou la requérant-e est empêché-e de chasser en raison de maladie,
+d’accident ou de tout autre motif important. Il n’y a pas de droit au
+remboursement lorsque la chasse a pu être partiellement exercée.
 4
 
-Le requérant qui renonce à sa demande après l'expiration du délai de dix
-jours prévu à l'alinéa 2 du présent article paie un émolument de 100 francs à
-titre de participation aux frais administratifs provoqués par sa demande.
+Abrogé.
+
 b) tir
 d'entraînement
 
@@ -243,30 +245,33 @@ signale au service les cas d'inaptitude manifeste.
 c) documents et
 matériel
 
-Art. 14 1Le service remet au chasseur, avec l'autorisation, le carnet de
+Art. 146) 1Le service remet au chasseur, avec l'autorisation, le carnet de
 contrôle et le matériel administratif nécessaire pour la saison de chasse.
 2
 
-Le chasseur est automatiquement abonné, à titre de formation continue, à la
-revue mensuelle Chasse-Nature Diana. Le prix de l'abonnement s'ajoute à la
-contribution de base et aux taxes supplémentaires perçues pour l'autorisation.
+Abrogé.
+
 3
 
-La revue peut être le support de communication de l'Etat et de ses services.
+Abrogé.
 
 Subventions
 
-Art. 15 La fédération reçoit chaque année un subside de 50 francs par
-autorisation annuelle de chasse pour sa participation à la formation des
-chasseurs et à la sauvegarde du gibier.
+5)
 
-4)
+6)
 
-Teneur selon A du 22 avril 1998 (FO 1998 N° 32)
+Teneur selon A du 22 avril 1998 (FO 1998 N° 19) et A du 4 mai 2020 (FO 2020 N° 19) avec
+effet immédiat
+Teneur selon A du 4 mai 2020 (FO 2020 N° 19) avec effet immédiat
 
 3
 
 922.101.1
+Art. 15 La fédération reçoit chaque année un subside de 50 francs par
+autorisation annuelle de chasse pour sa participation à la formation des
+chasseurs et à la sauvegarde du gibier.
+
 CHAPITRE 2
 Exercice de la chasse
 Restriction dans
@@ -299,7 +304,7 @@ par son détenteur ou la personne à laquelle il a été confié.
 3
 
 Les dispositions particulières de l'arrêté fixant le statut des réserves naturelles
-neuchâteloises de la faune et de la flore, du 21 décembre 19765), sont en outre
+neuchâteloises de la faune et de la flore, du 21 décembre 19767), sont en outre
 réservées.
 c) dispositions
 particulières
@@ -325,34 +330,37 @@ est interdite, dès que plus de la moitié de leur surface est gelée.
 Modes de chasse
 interdits
 
-Art. 20 Les modes de chasse suivants sont interdits:
+Art. 208) Les modes de chasse suivants sont interdits:
 a) la chasse en râteau pratiquée par plus de trois personnes;
 b) la chasse à ski;
-c) l'emploi d'appeaux ou d'autres leurres analogues;
+c) l’emploi d’appeaux ou d’autres leurres analogues, à l’exception de ceux
+autorisés pour la chasse aux corvidés;
 d) l'usage de pétards ou de coups de feu pour déloger le gibier.
 
-Véhicules à
-moteur
-
-Art. 21 1La chasse depuis un véhicule à moteur en marche ou à l'arrêt est
-interdite.
-2
-
-Les chasseurs qui utilisent un véhicule à moteur sont tenus de le parquer à
-proximité immédiate d'une maison d'habitation, jusqu'à une distance de 100
-mètres au maximum, dans un endroit visible de la maison, ou sur une place de
-stationnement prévue à cet effet, selon l'arrêté annuel.
-3
-
-Le gibier abattu doit être transporté dans le coffre du véhicule.
-
-5)
+7)
+8)
 
 4
 
 RSN 461.12
+Teneur selon A du 4 mai 2020 (FO 2020 N° 19) avec effet immédiat
 
 922.101.1
+Véhicules à
+moteur
+
+Art. 219) 1La chasse depuis un véhicule à moteur en marche ou à l'arrêt est
+interdite.
+2
+
+Les chasseurs et chasseuses qui utilisent un véhicule à moteur sont tenu-e-s
+de le parquer à proximité immédiate d'une maison d'habitation, jusqu'à une
+distance de 200 mètres au maximum, dans un endroit visible de la maison, ou
+sur une place de stationnement prévue à cet effet, selon l'arrêté annuel.
+3
+
+Le gibier abattu doit être transporté dans le coffre du véhicule.
+
 4
 
 Les armes doivent être placées, non chargées, dans le coffre du véhicule ou
@@ -416,28 +424,32 @@ avec magasin à deux coups.
 
 Pour les armes à canons lisses, le calibre ne doit pas être supérieur à 18,2
 millimètres (calibre 12) ni inférieur à 15,7 millimètres (calibre 20).
+
+9)
+
+Teneur selon A du 4 mai 2020 (FO 2020 N° 19) avec effet immédiat
+
+5
+
+922.101.1
 4
 
 Toutes les armes utilisées pour la chasse doivent être munies d'un dispositif
 de sécurité.
 b) contrôles
 
-Art. 25 1Aucune arme ne peut être utilisée pour la chasse sans avoir été
-reconnue propre à cet usage et poinçonnée par un expert désigné par le
-département, et sans qu'une carte de contrôle ait été délivrée pour elle.
+Art. 2510) 1Aucune arme ne peut être utilisée pour la chasse sans avoir été
+reconnue propre à cet usage par un-e expert-e désigné-e par le département,
+et sans qu'une carte de contrôle ait été délivrée pour elle.
 2
 
 Un contrôle subséquent de l'arme doit avoir lieu tous les dix ans. Il est inscrit
 sur la carte de contrôle.
-
-5
-
-922.101.1
 3
 
 Lorsqu'une arme est utilisée pour la chasse sans avoir été régulièrement
-poinçonnée, puis contrôlée, le service impartit à son détenteur un délai de dix
-jours pour procéder à l'opération requise.
+contrôlée, le service impartit à son détenteur un délai de dix jours pour
+procéder à l'opération requise.
 4
 
 Si le détenteur n'obtempère pas, le service séquestre l'arme et fait procéder
@@ -486,44 +498,17 @@ Art. 30 Tout chasseur qui a tiré une pièce de gibier munie d'une marque
 (bouton auriculaire, bague, tatouage, etc.) est tenu de faire parvenir
 immédiatement cette marque au service, ou la partie tatouée de l'animal, en
 indiquant de quel animal il s'agit, son sexe, le lieu et la date du tir.
+Art. 31 à 3311)
 
-Gibier dont la
-chasse est limitée
-a) obligations des
-chasseurs
-
-Art. 31 1Après avoir abattu un chevreuil, un sanglier, un chamois ou un lièvre,
-ou tout autre animal dont la chasse est limitée, selon l'arrêté annuel, le
-chasseur doit immédiatement:
-a) corner la mort de l'animal;
-b) munir l'animal du bracelet, du bouton ou de toute autre marque prescrite;
-c) inscrire l'animal dans le carnet de contrôle.
-2
-
-Il est en outre tenu de présenter l'animal, dans la journée ou dans le délai
-prévu par l'arrêté annuel, à l'un des postes de gendarmerie désignés.
-b) régime des
-marques
-
-Art. 32 1Les bracelets, boutons et autres marques prescrites ne sont pas
-remplacés en cas de perte.
-2
-
-Ils ne sont transmissibles qu'entre chasseurs présents sur le terrain.
+10)
+11)
 
 6
 
+Teneur selon A du 4 mai 2020 (FO 2020 N° 19) avec effet immédiat
+Abrogés par A du 4 mai 2020 (FO 2020 N° 19) avec effet immédiat
+
 922.101.1
-c) gibier sans
-marque
-
-Art. 33 1Tout animal abattu dont la chasse est limitée est considéré comme
-tué de manière illicite et immédiatement confisqué s'il n'est pas porteur de la
-marque prescrite et si son origine étrangère au canton ne peut être établie.
-2
-
-Le transport, la vente et l'achat d'un tel animal sont interdits.
-
 Carnet de contrôle
 
 Art. 34 A la fin de la période de chasse, le carnet de contrôle doit être remis
@@ -531,15 +516,17 @@ au service, dûment rempli et signé, dans le délai fixé par l'arrêté annuel
 
 Arrêté annuel
 
-Art. 35 Pour le surplus, le Conseil d'Etat arrête chaque année:
+Art. 3512) Pour le surplus, le Conseil d'Etat arrête chaque année:
 a) la durée et les conditions de chasse propres aux différentes espèces de
 gibier, en particulier:
-– les jours et les heures d'ouverture de la chasse;
-– les armes et les munitions utilisables;
-– les conditions d'utilisation des chiens;
-– le nombre d'animaux pouvant être tirés, cas échéant leur sexe et leur
+- les jours et les heures d'ouverture de la chasse;
+- les armes et les munitions utilisables;
+- les conditions d'utilisation des chiens;
+- le nombre d'animaux pouvant être tirés, cas échéant leur sexe et leur
 âge;
-– d'autres prescriptions particulières;
+- les obligations du chasseur ou de la chasseuse en ce qui concerne le
+contrôle du gibier;
+- d'autres prescriptions particulières.
 b) la liste des animaux pouvant être chassés au titre de carnassiers, de gibier
 à plumes et de gibier d'eau;
 c) les espèces de gibier dont la chasse est interdite;
@@ -555,5 +542,9 @@ Disposition finale
 Art. 36 Le département est chargé de l'application du présent règlement qui
 entre en vigueur le 1er janvier 1997, sera publié dans la Feuille officielle et
 inséré au Recueil de la législation neuchâteloise.
+
+12)
+
+Teneur selon A du 4 mai 2020 (FO 2020 N° 19) avec effet immédiat
 
 7
