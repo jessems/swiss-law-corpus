@@ -4,8 +4,8 @@ sr: "0.107.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/542"
 title: "Protocole facultatif du 25 mai 2000 à la Convention relative aux droits de l'enfant, concernant l'implication d'enfants dans les conflits armés"
 lang: "fr"
-version: "2016-12-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/542/20161229/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-542-20161229-fr-pdf-a.pdf"
+version: "2020-05-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/542/20200504/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-542-20200504-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 12 juin 20021
 Instrument de ratification déposé par la Suisse le 26 juin 2002
 Entré en vigueur pour la Suisse le 26 juillet 2002
 
-(Etat le 29 décembre 2016)
+(Etat le 4 mai 2020)
 
 Les Etats Parties au présent Protocole,
 encouragés par l’appui considérable recueilli par la Convention relative aux droits de
@@ -178,8 +178,7 @@ présent Protocole dans les limites de sa compétence.
 3. Les Etats Parties prennent toutes les mesures possibles dans la pratique pour
 veiller à ce que les personnes relevant de leur compétence qui sont enrôlées ou utilisées dans des hostilités en violation du présent Protocole soient démobilisées ou de
 quelque autre manière libérées des obligations militaires. Si nécessaire, les Etats
-Parties accordent à ces personnes toute l’assistance appropriée en vue de leur
-réadaptation physique et psychologique et de leur réinsertion sociale.
+Parties accordent à ces personnes toute l’assistance appropriée en vue de leur réadaptation physique et psychologique et de leur réinsertion sociale.
 Art. 7
 1. Les Etats Parties coopèrent à l’application du présent Protocole, notamment pour
 la prévention de toute activité contraire à ce dernier et pour la réadaptation et la
@@ -248,8 +247,7 @@ s’ils sont favorables à la convocation d’une conférence des Etats Parties 
 l’examen de la proposition et de sa mise aux voix. Si, dans les quatre mois qui suivent la date de cette communication, un tiers au moins des Etats Parties se prononcent en faveur de la convocation d’une telle conférence, le Secrétaire général convoque la Conférence sous les auspices de l’Organisation des Nations Unies. Tout
 amendement adopté par la majorité des Etats Parties présents et votants à la conférence est soumis à l’Assemblée générale pour approbation.
 2. Tout amendement adopté conformément aux dispositions du par. 1 du présent
-article entre en vigueur lorsqu’il a été approuvé par l’Assemblée générale des
-Nations Unies et accepté par une majorité des deux tiers des Etats Parties.
+article entre en vigueur lorsqu’il a été approuvé par l’Assemblée générale des Nations Unies et accepté par une majorité des deux tiers des Etats Parties.
 3. Lorsqu’un amendement entre en vigueur, il a force obligatoire pour les Etats
 Parties qui l’ont accepté, les autres Etats Parties demeurant liés par les dispositions
 du présent Protocole et par tous amendements antérieurs acceptés par eux.
@@ -268,7 +266,7 @@ tous les Etats qui ont signé la Convention.
 
 Implication d’enfants dans les conflits armés. Prot. facultatif
 
-Champ d’application le 29 décembre 20166
+Champ d’application le 4 mai 20206
 Etats parties
 
 Ratification
@@ -471,7 +469,7 @@ Entrée en vigueur
 2008
 
 RO 2002 3585, 2003 2494, 2004 3879, 2005 3561, 2006 593, 2007 419 4669, 2008 4045,
-2009 1291, 2010 4523, 2012 405 6031, 2014 1313, 2015 4197, 2017 31.
+2009 1291, 2010 4523, 2012 405 6031, 2014 1313, 2015 4197, 2017 31, 2020 1561.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -499,20 +497,22 @@ Croatie*
 Cuba*
 Danemark*
 Groenland
-Iles Féroé
+Îles Féroé
 Djibouti*
 Dominique*
-Egypte*
+Égypte*
 El Salvador*
-Equateur*
-Erythrée*
+Équateur*
+Érythrée*
 Espagne* **
 Estonie*
-Etats-Unis*
-Ethiopie*
+Eswatini*
+États-Unis*
+Éthiopie*
 Finlande* **
 France*
 Gabon*
+Gambie*
 Géorgie*
 Ghana*
 Grèce*
@@ -529,8 +529,6 @@ Iraq*
 Irlande*
 Islande*
 Israël*
-Italie*
-Jamaïque*
 
 2 juillet
 25 mai
@@ -552,11 +550,13 @@ Jamaïque*
 16 février
 8 mars
 12 février
+24 septembre
 23 décembre
 14 mai
 10 avril
 5 février
 21 septembre
+27 septembre
 3 août
 9 décembre
 22 octobre
@@ -573,8 +573,6 @@ Jamaïque*
 18 novembre
 1er octobre
 18 juillet
-9 mai
-9 mai
 
 8
 
@@ -600,11 +598,13 @@ Entrée en vigueur
 2005 A
 2002
 2014
+2012 A
 2002
 2014
 2002
 2003
 2010
+2019
 2010 A
 2014
 2003
@@ -621,8 +621,6 @@ Entrée en vigueur
 2002
 2001
 2005
-2002
-2002
 
 2 août
 25 juin
@@ -644,11 +642,13 @@ Entrée en vigueur
 16 mars
 8 avril
 12 mars
+24 octobre
 23 janvier
 14 juin
 10 mai
 5 mars
 21 octobre
+27 octobre
 3 septembre
 9 janvier
 22 novembre
@@ -665,8 +665,6 @@ Entrée en vigueur
 18 décembre
 12 février
 18 août
-9 juin
-9 juin
 
 2010
 2005
@@ -688,11 +686,13 @@ Entrée en vigueur
 2005
 2002
 2014
+2012
 2003
 2014
 2002
 2003
 2010
+2019
 2010
 2015
 2003
@@ -709,8 +709,6 @@ Entrée en vigueur
 2002
 2002
 2005
-2002
-2002
 
 0.107.1
 
@@ -723,6 +721,8 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Italie*
+Jamaïque*
 Japon*
 Jordanie*
 Kazakhstan*
@@ -737,7 +737,7 @@ Libye*
 Liechtenstein*
 Lituanie*
 Luxembourg*
-Macédoine*
+Macédoine du Nord*
 Madagascar*
 Malaisie*
 Malawi*
@@ -753,6 +753,7 @@ Monaco*
 Mongolie*
 Monténégro*
 Mozambique*
+Myanmar*
 Namibie*
 Népal*
 Nicaragua*
@@ -763,10 +764,9 @@ Nouvelle-Zélande* b
 Oman*
 Ouganda*
 Ouzbékistan*
-Pakistan*
-Palestine*
-Panama*
 
+9 mai
+9 mai
 2 août
 23 mai
 10 avril
@@ -797,6 +797,7 @@ Panama*
 6 octobre
 2 mai
 19 octobre
+27 septembre
 16 avril
 3 janvier
 17 mars
@@ -807,12 +808,11 @@ Panama*
 17 septembre
 6 mai
 23 décembre
-17 novembre
-7 avril
-8 août
 
 Entrée en vigueur
 
+2002
+2002
 2004
 2007
 2003
@@ -843,6 +843,7 @@ Entrée en vigueur
 2004
 2007 S
 2004 A
+2019
 2002
 2007
 2005 A
@@ -853,10 +854,9 @@ Entrée en vigueur
 2004 A
 2002 A
 2008 A
-2016
-2014 A
-2001
 
+9 juin
+9 juin
 2 septembre
 23 juin
 10 mai
@@ -887,6 +887,7 @@ Entrée en vigueur
 6 novembre
 3 juin
 19 novembre
+27 octobre
 16 mai
 3 février
 17 avril
@@ -897,10 +898,9 @@ Entrée en vigueur
 17 octobre
 6 juin
 23 janvier
-17 décembre
-7 mai
-12 février
 
+2002
+2002
 2004
 2007
 2003
@@ -931,6 +931,7 @@ Entrée en vigueur
 2004
 2007
 2004
+2019
 2002
 2007
 2005
@@ -941,9 +942,6 @@ Entrée en vigueur
 2004
 2002
 2009
-2016
-2014
-2002
 
 9
 
@@ -958,6 +956,9 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Pakistan*
+Palestine*
+Panama*
 Paraguay*
 Pays-Bas*
 Pérou*
@@ -965,6 +966,7 @@ Philippines*
 Pologne* **
 Portugal*
 Qatar*
+République centrafricaine*
 République dominicaine*
 République tchèque*
 Roumanie*
@@ -985,10 +987,10 @@ Singapour*
 Slovaquie*
 Slovénie*
 Soudan*
+Soudan du Sud*
 Sri Lanka*
 Suède* **
 Suisse*
-Swaziland*
 Syrie*
 Tadjikistan*
 Tanzanie*
@@ -997,11 +999,10 @@ Thaïlande*
 Timor-Leste*
 Togo*
 Tunisie*
-Turkménistan*
-Turquie*
-Ukraine*
-Uruguay*
 
+17 novembre
+7 avril
+8 août
 27 septembre
 24 septembre
 8 mai
@@ -1009,6 +1010,7 @@ Uruguay*
 7 avril
 19 août
 25 juillet
+21 septembre
 14 octobre
 30 novembre
 10 novembre
@@ -1029,10 +1031,10 @@ Uruguay*
 7 juillet
 23 septembre
 26 juillet
+27 septembre
 8 septembre
 20 février
 26 juin
-24 septembre
 17 octobre
 5 août
 11 novembre
@@ -1041,15 +1043,14 @@ Uruguay*
 2 août
 28 novembre
 2 janvier
-29 avril
-4 mai
-11 juillet
-9 septembre
 
 10
 
 Entrée en vigueur
 
+2016
+2014 A
+2001
 2002
 2009
 2002
@@ -1057,6 +1058,7 @@ Entrée en vigueur
 2005
 2003
 2002 A
+2017
 2014
 2001
 2001
@@ -1077,10 +1079,10 @@ Entrée en vigueur
 2006
 2004
 2005
+2018
 2000
 2003
 2002
-2012 A
 2003 A
 2002 A
 2004 A
@@ -1089,11 +1091,10 @@ Entrée en vigueur
 2004 A
 2005
 2003
-2005 A
-2004
-2005
-2003
 
+17 décembre
+7 mai
+12 février
 27 octobre
 24 octobre
 8 juin
@@ -1101,6 +1102,7 @@ Entrée en vigueur
 7 mai
 19 septembre
 25 août
+21 octobre
 14 novembre
 12 février
 12 février
@@ -1121,10 +1123,10 @@ Entrée en vigueur
 7 août
 23 octobre
 26 août
+27 octobre
 12 février
 20 mars
 26 juillet
-24 octobre
 17 novembre
 5 septembre
 11 décembre
@@ -1133,11 +1135,10 @@ Entrée en vigueur
 2 septembre
 28 décembre
 2 février
-29 mai
-4 juin
-11 août
-9 octobre
 
+2016
+2014
+2002
 2002
 2009
 2002
@@ -1145,6 +1146,7 @@ Entrée en vigueur
 2005
 2003
 2002
+2017
 2014
 2002
 2002
@@ -1165,19 +1167,15 @@ Entrée en vigueur
 2006
 2004
 2005
+2018
 2002
 2003
 2002
-2012
 2003
 2002
 2004
 2002
 2006
-2004
-2005
-2003
-2005
 2004
 2005
 2003
@@ -1193,12 +1191,20 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Turkménistan*
+Turquie*
+Ukraine*
+Uruguay*
 Vanuatu*
 Venezuela*
 Vietnam*
 Yémen*
 Zimbabwe*
 
+29 avril
+4 mai
+11 juillet
+9 septembre
 26 septembre
 23 septembre
 20 décembre
@@ -1207,18 +1213,30 @@ Zimbabwe*
 
 Entrée en vigueur
 
+2005 A
+2004
+2005
+2003
 2007
 2003
 2001
 2007 A
 2013 A
 
+29 mai
+4 juin
+11 août
+9 octobre
 26 octobre
 23 octobre
 12 février
 2 avril
 22 juin
 
+2005
+2004
+2005
+2003
 2007
 2003
 2002
@@ -1227,10 +1245,10 @@ Entrée en vigueur
 
 * Réserves et déclarations.
 ** Objections.
-Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
-RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet
-des Nations Unies: http://treaties.un.org/ ou obtenus à la Direction du droit international
-public (DDIP), Section des traités internationaux, 3003 Berne
+Les réserves, déclarations et objections, à l’exception des réserves et déclarations de la
+Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et
+Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du
+droit international public (DDIP), Section des traités internationaux, 3003 Berne.
 a Cette signature est effectuée pour le Royaume de Belgique; elle engage également la
 Communauté française, la Communauté flamande et la Communauté germanophone.
 b La présente acceptation ne s’appliquera aux Tokélaou que lorsque le Gouvernement
