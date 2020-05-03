@@ -5,22 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/515"
 title: "Règlement du Conseil des États du 20 juin 2003 (RCE)"
 short: "RCE"
 lang: "fr"
-version: "2015-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/515/20150601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-515-20150601-fr-pdf-a.pdf"
+version: "2020-05-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/515/20200504/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-515-20200504-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Règlement du Conseil des Etats
+Règlement du Conseil des États
 
 171.14
 
 (RCE)
-du 20 juin 2003 (Etat le 1er juin 2015)
+du 20 juin 2003 (Etat le 4 mai 2020)
 
-Le Conseil des Etats,
+Le Conseil des États,
 vu l’art. 36 de la loi du 13 décembre 2002 sur l’Assemblée fédérale
 (loi sur le Parlement, LParl)1,
-vu le rapport de la Commission des institutions politiques du Conseil des Etats
+vu le rapport de la Commission des institutions politiques du Conseil des États
 du 31 mars 20032,
 arrête:
 
@@ -32,14 +32,14 @@ Art. 1
 
 Communications des cantons
 
-Le Conseil des Etats prend acte des communications des cantons relatives à l’élection des conseillers aux Etats (députés).
+Le Conseil des États prend acte des communications des cantons relatives à l’élection des conseillers aux États (députés).
 Art. 2
 
 Assermentation
 
-1 Une fois que le Conseil des Etats a pris acte des communications des cantons rela-
+1 Une fois que le Conseil des États a pris acte des communications des cantons rela-
 
-tives à l’élection des conseillers aux Etats, les députés nouvellement élus prêtent
+tives à l’élection des conseillers aux États, les députés nouvellement élus prêtent
 serment ou font la promesse solennelle. Les députés qui ont été immédiatement reconduits ne sont pas assermentés à nouveau.
 2 Pour l’assermentation, toutes les personnes présentes dans la salle et dans les tribu-
 
@@ -55,7 +55,7 @@ Chapitre 2
 Section 1
 
 Organes
-Election du collège présidentiel et du bureau
+Élection du collège présidentiel et du bureau
 
 Art. 3
 1 Au début de chaque session d’hiver, le conseil élit un par un les membres du col-
@@ -152,7 +152,7 @@ a.
 
 des trois membres du collège présidentiel;
 
-Conseil des Etats. R
+Conseil des États. R
 
 171.14
 
@@ -167,7 +167,7 @@ d’un scrutateur suppléant;
 d.
 
 d’un membre de chacun des groupes parlementaires de l’Assemblée fédérale
-qui comptent au moins cinq membres du Conseil des Etats, pour autant
+qui comptent au moins cinq membres du Conseil des États, pour autant
 qu’ils ne soient pas déjà représentés au bureau en vertu des let. a à c.
 
 2 Les règles de procédure des commissions s’appliquent au bureau.
@@ -283,7 +283,7 @@ Art. 10
 
 Commission chargée de l’examen du programme de la législature
 
-A la première session de chaque législature du Conseil national, il est institué une
+À la première session de chaque législature du Conseil national, il est institué une
 commission spéciale chargée de procéder à l’examen préalable du rapport du Conseil fédéral sur le programme de la législature.
 
 3
@@ -291,12 +291,12 @@ commission spéciale chargée de procéder à l’examen préalable du rapport d
 
 4
 
-Abrogé par le ch. I de la D du CE du 20 mars 2008, avec effet au 1er avril 2008
+Abrogé par le ch. I de l’A du CE du 20 mars 2008, avec effet au 1er avril 2008
 (RO 2008 1215; FF 2008 1681 1679).
-Nouvelle teneur selon le ch. I de la D du CE du 20 mars 2008, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’A du CE du 20 mars 2008, en vigueur depuis le
 1er avril 2008 (RO 2008 1215; FF 2008 1681 1679).
 
-Conseil des Etats. R
+Conseil des États. R
 
 Art. 11
 
@@ -308,8 +308,8 @@ Sous-commissions
 
 ou plusieurs sous-commissions.
 2 Lorsqu’elle institue une sous-commission, la commission lui confie un mandat
-
 précis et lui fixe un délai pour la remise de son rapport.
+
 Art. 12
 
 Présidence
@@ -334,8 +334,8 @@ représente la commission à l’extérieur.
 
 2 Si le président est empêché, l’art. 4, al. 2 et 3, s’applique par analogie.
 3 Le président prend part aux votes de la commission. Il départage en cas d’égalité
-
 des voix.
+
 Art. 13
 
 Durée du mandat
@@ -345,10 +345,8 @@ Durée du mandat
 disposition contraire de la loi ou d’une ordonnance de l’Assemblée fédérale. Le
 mandat peut être renouvelé.
 2 Les présidents et les vice-présidents des commissions permanentes sont nommés
-
 pour deux ans. Ils ne peuvent être reconduits immédiatement dans la même fonction.
 3 Les membres d’une commission spéciale sont nommés pour la durée des travaux
-
 de cette commission.
 4 Si une vacance intervient en cours de mandat au sein d’une commission, le siège
 
@@ -388,7 +386,9 @@ Information du public
 1 Le président ou les membres de la commission mandatés à cet effet par celle-ci
 
 rendent compte oralement ou par écrit aux médias des principaux résultats des délibérations de la commission.
-2 Sauf exception, les principales décisions prises, les résultats des votes et les arguments majeurs présentés au cours des délibérations sont communiqués aux médias.
+2 Sauf exception, les principales décisions prises, les résultats des votes et les argu-
+
+ments majeurs présentés au cours des délibérations sont communiqués aux médias.
 3 Les personnes ayant assisté à la séance ne donnent pas d’informations avant que la
 
 commission se soit exprimée officiellement.
@@ -440,12 +440,11 @@ des autres objets visés par la loi ou par le présent règlement.
 2 Les commissions consultent les cantons sur l’applicabilité des actes de l’Assem-
 
 blée fédérale, s’ils en font la demande.
-3 Une intervention peut être soumise à examen préalable si la commission compé-
+3 Une intervention peut être soumise à examen préalable si la commission compétente ou le conseil en décident ainsi.
 
-tente ou le conseil en décident ainsi.
 6
 
-Conseil des Etats. R
+Conseil des États. R
 
 171.14
 
@@ -469,7 +468,6 @@ Examen de la recevabilité
 
 des interventions déposées par les députés.
 2 En ce qui concerne les autres objets soumis à délibération au sens de l’art. 71
-
 LParl, le président examine leur recevabilité sur demande dès leur dépôt. Si un objet
 est pendant à l’Assemblée fédérale, le président consulte le président du Conseil national.
 3 Si le président déclare un objet irrecevable, son auteur peut saisir le bureau, qui
@@ -490,29 +488,42 @@ aux projets d’acte examinés par les deux conseils au cours de la même sessio
 2 Si pour un objet donné les documents ne sont pas parvenus aux députés à temps, le
 
 bureau décide de l’opportunité de le retirer ou non du programme de la session.
+Art. 20a6
 
-Section 2
-Objets soumis à délibération et examen
-a. Initiatives parlementaires et interventions
-Art. 21
+Documents du conseil
 
-Dépôt
+1 Les documents du conseil sont en principe disponibles sous forme électronique.
+2 À l’exception des bulletins électoraux, aucun document n’est distribué pendant la
 
-Tout député peut déposer par écrit une initiative parlementaire ou une intervention
-pendant la séance du conseil.
+séance du conseil.
 
 5
 
-Abrogé par le ch. I de la D du CE du 17 juin 2011 (Organe du conseil compétent en
+6
+
+Abrogé par le ch. I de l’A du CE du 17 juin 2011 (Organe du conseil compétent en
 matière d’examen des requêtes visant à lever l’immunité), avec effet au 5 déc. 2011
 (RO 2011 4635; FF 2010 6719 6759).
+Introduit par le ch. I de l’A du CE du 4 mai 2020 (Délibérations ayant lieu ailleurs que
+dans le Palais du Parlement), en vigueur depuis le 4 mai 2020 jusqu’à ce que le CE siège
+de nouveau au Palais du Parlement (RO 2020 1605; FF 2020 4209).
 
 7
 
 171.14
-Art. 22
 
 Assemblée fédérale
+
+Section 2
+Objets soumis à délibération et examen
+a. Initiatives parlementaires et interventions
+Art. 217
+
+Dépôt
+
+Tout député peut déposer, par courrier électronique adressé au Secrétariat central,
+une initiative parlementaire ou une intervention pendant la session.
+Art. 22
 
 Développement
 
@@ -521,7 +532,7 @@ Développement
 pas de développement.
 2 Tout député qui dépose une initiative parlementaire, une motion ou un postulat doit
 
-y adjoindre un développement séparé.6
+y adjoindre un développement séparé.8
 Art. 23
 
 Réponse aux interventions
@@ -548,6 +559,28 @@ Cosignataires
 1 Une initiative parlementaire ou une intervention peut être signée par plusieurs dé-
 
 putés. Le premier signataire en est considéré l’auteur.
+
+7
+
+8
+
+8
+
+Nouvelle teneur selon le ch. I de l’A du CE du 4 mai 2020 (Délibérations ayant lieu
+ailleurs que dans le Palais du Parlement), en vigueur depuis le 4 mai 2020 jusqu’à ce que
+le CE siège de nouveau au Palais du Parlement (RO 2020 1605; FF 2020 4209).
+Nouvelle teneur selon le ch. I de l’A du CE du 21 juin 2013 (Amélioration de
+l’organisation et des procédures du Parlement), en vigueur depuis le 25 nov. 2013
+(RO 2013 3695; FF 2011 6261 6297).
+
+Conseil des États. R
+
+171.14
+
+1bis Quiconque cosigne une initiative parlementaire ou une intervention le commu-
+
+nique par courrier électronique au Secrétariat central. Il le fait au plus tard jusqu’à la
+fin du jour de séance suivant le dépôt de l’initiative ou de l’intervention.9
 2 L’auteur d’une initiative ou d’une intervention peut la retirer sans le consentement
 
 des cosignataires.
@@ -560,38 +593,22 @@ Procédure d’urgence
 3 Une interpellation urgente ou une question urgente doit avoir été déposée au plus
 
 tard au début de la troisième séance d’une session de trois semaines. Le Conseil
-fédéral y répond au cours de la même session.7
+fédéral y répond au cours de la même session.10
 4 Avec l’accord de son auteur, le bureau peut transformer une interpellation urgente
-
-en une question urgente.8
-
-6
-
-7
-
-8
-
-Nouvelle teneur selon le ch. I de la D du CE du 21 juin 2013 (Amélioration de
-l’organisation et des procédures du Parlement), en vigueur depuis le 25 nov. 2013
-(RO 2013 3695; FF 2011 6261 6297).
-Nouvelle teneur selon le ch. I de la D du CE du 21 juin 2013 (Amélioration de
-l’organisation et des procédures du Parlement), en vigueur depuis le 25 nov. 2013
-(RO 2013 3695; FF 2011 6261 6297).
-
-Conseil des Etats. R
-
-171.14
+en une question urgente.11
 
 b. Déclarations
 Art. 27
 
-Déclarations du Conseil des Etats
+Déclarations du Conseil des États
 
 1 Sur proposition écrite d’un député ou d’une commission, le conseil peut faire une
 
 déclaration sur un événement ou un problème important de politique extérieure ou
 intérieure.
-2 Le conseil peut décider de débattre d’un projet de déclaration. Il peut adopter celuici, le rejeter ou le renvoyer à la commission.
+2 Le conseil peut décider de débattre d’un projet de déclaration. Il peut adopter celui-
+
+ci, le rejeter ou le renvoyer à la commission.
 3 Un projet de déclaration est classé d’office s’il n’a pas été examiné pendant la ses-
 
 sion en cours ou la session suivante.
@@ -604,7 +621,29 @@ Déclarations du Conseil fédéral
 un problème important de politique extérieure ou intérieure.
 2 Sur proposition d’un député, le conseil peut décider de débattre de la déclaration.
 
-c. 9 Immunité
+9
+
+10
+
+11
+
+Introduit par le ch. I de l’A du CE du 4 mai 2020 (Délibérations ayant lieu ailleurs que
+dans le Palais du Parlement), en vigueur depuis le 4 mai 2020 jusqu’à ce que le CE siège
+de nouveau au Palais du Parlement (RO 2020 1605; FF 2020 4209).
+Nouvelle teneur selon le ch. I de l’A du CE du 21 juin 2013 (Amélioration de
+l’organisation et des procédures du Parlement), en vigueur depuis le 25 nov. 2013
+(RO 2013 3695; FF 2011 6261 6297).
+Nouvelle teneur selon le ch. I de l’A du CE du 21 juin 2013 (Amélioration de
+l’organisation et des procédures du Parlement), en vigueur depuis le 25 nov. 2013
+(RO 2013 3695; FF 2011 6261 6297).
+
+9
+
+171.14
+
+Assemblée fédérale
+
+c. 12 Immunité
 Art. 28a
 La Commission des affaires juridiques a compétence pour examiner les requêtes
 visant à lever l’immunité d’un député ou d’un magistrat et les requêtes de nature
@@ -630,24 +669,6 @@ b.
 pour chacune des autres séances: à la fin de la séance précédente.
 
 2 L’ordre du jour indique l’ensemble des objets soumis à délibération.
-
-8
-
-9
-
-Nouvelle teneur selon le ch. I de la D du CE du 21 juin 2013 (Amélioration de
-l’organisation et des procédures du Parlement), en vigueur depuis le 25 nov. 2013
-(RO 2013 3695; FF 2011 6261 6297).
-Introduite par le ch. I de la D du CE du 17 juin 2011 (Organe du conseil compétent en
-matière d’examen des requêtes visant à lever l’immunité), en vigueur depuis le
-5 déc. 2011 (RO 2011 4635; FF 2010 6719 6759).
-
-9
-
-171.14
-
-Assemblée fédérale
-
 3 Le président peut allonger l’ordre du jour en cours de séance, à titre exceptionnel et
 
 notamment pour permettre l’élimination de divergences ou l’examen d’objets ajournés.
@@ -655,28 +676,53 @@ Art. 30
 
 Procès-verbal
 
-1 Dans les cas prévus à l’art. 44, al. 2, le secrétaire du conseil établit un procès-
+1 Le secrétaire du conseil établit un procès-verbal de chaque séance, dans la langue
 
-verbal dans la langue du président. Ce procès-verbal indique:
+du président. Ce procès-verbal indique:
 a.
 
-les objets traités;
+les objets traités ou retirés de l’ordre du jour;
 
 b.
 
-les propositions déposées;
+le nom des orateurs;
 
 c.
 
-le résultat des votes et des élections;
+les propositions déposées;
 
 d.
 
-le nom des députés excusés.10
+le résultat des votes et des élections;
+
+e.
+
+le nom des députés excusés;
+
+f.
+
+les communications faites par le président.13
 
 2 Le procès-verbal est soumis à l’approbation du président.
 
+12
+
+13
+
+10
+
+Introduite par le ch. I de l’A du CE du 17 juin 2011 (Organe du conseil compétent en
+matière d’examen des requêtes visant à lever l’immunité), en vigueur depuis le
+5 déc. 2011 (RO 2011 4635; FF 2010 6719 6759).
+Nouvelle teneur selon le ch. I de l’A du CE du 4 mai 2020 (Délibérations ayant lieu
+ailleurs que dans le Palais du Parlement), en vigueur depuis le 4 mai 2020 jusqu’à ce que
+le CE siège de nouveau au Palais du Parlement (RO 2020 1605; FF 2020 4209).
+
+Conseil des États. R
+
 Art. 31
+
+171.14
 
 Quorum
 
@@ -685,7 +731,7 @@ a.
 
 avant une élection, un vote sur l’ensemble, un vote final ou un vote sur une
 disposition dont l’adoption requiert l’approbation de la majorité des députés,
-conformément à l’art. 159, al. 3, de la Constitution11;
+conformément à l’art. 159, al. 3, de la Constitution14;
 
 b.
 
@@ -711,11 +757,6 @@ Rappel à l’ordre
 
 1 Le président rappelle à l’ordre les personnes:
 
-10
-11
-
-10
-
 a.
 
 qui prononcent des paroles offensantes, qui s’écartent du sujet ou qui contreviennent de toute autre manière aux règles de procédure;
@@ -723,14 +764,6 @@ qui prononcent des paroles offensantes, qui s’écartent du sujet ou qui contre
 b.
 
 qui troublent par leur comportement les délibérations du conseil.
-
-Nouvelle teneur selon le ch. I de la D du CE du 22 mars 2013 (Système de vote
-électronique), en vigueur depuis le 1er mars 2014 (RO 2014 251; FF 2012 8733).
-RS 101
-
-Conseil des Etats. R
-
-171.14
 
 2 Si le rappel à l’ordre demeure sans effet, le président peut prendre une mesure dis-
 
@@ -746,8 +779,13 @@ Art. 35
 Demande et attribution de parole
 
 1 Nul ne peut prendre la parole s’il n’y a pas été invité par le président.
-2 Quiconque souhaite prendre la parole en fait la demande au président.
+2 Quiconque souhaite prendre la parole en fait la demande au président d’un signe de
+
+la main.15
 3 La parole est donnée, dans l’ordre, aux:
+
+14
+15
 
 a.
 
@@ -757,7 +795,17 @@ b.
 
 membres de la commission;
 
+RS 101
+Nouvelle teneur selon le ch. I de l’A du CE du 4 mai 2020 (Délibérations ayant lieu
+ailleurs que dans le Palais du Parlement), en vigueur depuis le 4 mai 2020 jusqu’à ce que
+le CE siège de nouveau au Palais du Parlement (RO 2020 1605; FF 2020 4209).
+
+11
+
+171.14
 c.
+
+Assemblée fédérale
 
 députés.
 
@@ -781,27 +829,22 @@ Entrée en matière et discussion par article
 
 à ne pas entrer en matière n’est déposée.
 2 Il peut décider de procéder à l’examen d’un objet article par article, chapitre par
-
 chapitre ou en bloc.
+
 Art. 38
 
 Propositions
 
 1 Les propositions visant à amender un objet soumis à délibération sont à remettre au
 
-président par écrit et autant que possible avant le début des débats portant sur l’objet
-concerné.
+président, par courrier électronique adressé au secrétariat du conseil, avant le début
+des débats portant sur l’objet concerné.16
+1bis Le président peut fixer une échéance pour le dépôt des propositions.17
 2 Dès qu’une proposition est déposée, le président vérifie qu’elle est recevable.
 3 Une proposition est soumise à l’examen préalable de la commission si le conseil en
 
 décide ainsi.
-
-11
-
-171.14
 Art. 39
-
-Assemblée fédérale
 
 Motion d’ordre
 
@@ -810,10 +853,31 @@ Motion d’ordre
 champ.
 2 Lorsqu’une proposition de réexamen est déposée, le conseil se prononce sans
 
-discussion, après avoir donné à son auteur et, le cas échéant, à l’auteur d’une contreproposition, la possibilité de les développer brièvement.12
+discussion, après avoir donné à son auteur et, le cas échéant, à l’auteur d’une contreproposition, la possibilité de les développer brièvement.18
+
+16
+
+17
+
+18
+
+12
+
+Nouvelle teneur selon le ch. I de l’A du CE du 4 mai 2020 (Délibérations ayant lieu
+ailleurs que dans le Palais du Parlement), en vigueur depuis le 4 mai 2020 jusqu’à ce que
+le CE siège de nouveau au Palais du Parlement (RO 2020 1605; FF 2020 4209).
+Introduit par le ch. I de l’A du CE du 4 mai 2020 (Délibérations ayant lieu ailleurs que
+dans le Palais du Parlement), en vigueur depuis le 4 mai 2020 jusqu’à ce que le CE siège
+de nouveau au Palais du Parlement (RO 2020 1605; FF 2020 4209).
+RO 2009 6919
+
+Conseil des États. R
+
+171.14
+
 3 Lorsque le conseil approuve une proposition de réexamen, il réexamine l’article ou
 
-le chapitre concerné. 13
+le chapitre concerné. 19
 Art. 40
 
 Clôture de la discussion
@@ -834,7 +898,7 @@ Votes
 
 Art. 42
 
-Enoncé des propositions
+Énoncé des propositions
 
 Avant le vote, le président présente un bref aperçu des propositions déposées et propose au conseil un énoncé des propositions ainsi qu’un ordre de vote, établi conformément aux art. 78 et 79 LParl.
 Art. 43
@@ -842,116 +906,26 @@ Art. 43
 Abstention et motivation du vote
 
 1 Aucun député n’est obligé de voter.
-
 2 Chaque député peut motiver brièvement son vote ou son abstention aussi bien
 
 avant le vote sur l’ensemble qu’avant le vote final sur un projet d’acte ou avant un
 vote sur une disposition dont l’adoption requiert l’approbation de la majorité des
-députés, conformément à l’art. 159, al. 3, de la Constitution14.
-Art. 4415
+députés, conformément à l’art. 159, al. 3, de la Constitution20.
+Art. 4421
 
 Mode de scrutin
 
-1 Chaque député vote de sa place, au moyen du système électronique.
-
-12
-13
-14
-15
-
-12
-
-RO 2009 6919
-RO 2009 6919
-RS 101
-Nouvelle teneur selon le ch. I de la D du CE du 22 mars 2013 (Système de vote
-électronique), en vigueur depuis le 1er mars 2014 (RO 2014 251; FF 2012 8733).
-
-Conseil des Etats. R
-
-171.14
-
-2 Lorsque les délibérations ont lieu à huis clos ou que le système électronique tombe
-
-en panne, le vote a lieu à main levée ou par appel nominal.
-Art. 44a16
-
-Saisie et publication des données relatives aux votes
-
-1 Le système de vote électronique compte et enregistre les suffrages exprimés à
-
-chaque scrutin.
-2 Les suffrages des députés et le résultat du vote sont affichés sur des panneaux
-
-électroniques.
-3 Le président communique le résultat du vote.
-4 Le résultat du vote est publié sous la forme d’une liste nominative:
-
-a.
-
-lorsqu’il s’agit d’un vote sur l’ensemble;
-
-b.
-
-lorsqu’il s’agit d’un vote final;
-
-c.
-
-lorsqu’il s’agit d’un vote sur une disposition dont l’adoption requiert
-l’approbation de la majorité des députés, conformément à l’art. 159, al. 3, de
-la Constitution17;
-
-d.
-
-lorsque dix députés au moins en font la demande.
-
-5 Pour chacun des députés, une des mentions suivantes figure sur la liste nominative:
-
-a.
-
-oui;
-
-b.
-
-non;
-
-c.
-
-abstention;
-
-d.
-
-n’a pas participé au vote;
-
-e.
-
-excusé.
-
-6 Le député qui, avant le début de la séance, a annoncé son absence pour une journée
-
-entière en raison d’un mandat qui lui a été confié par une délégation permanente au
-sens de l’art. 60 LParl ou pour cause de décès d’un parent proche, de maternité,
-d’accident ou de maladie est considéré comme excusé.18
-6bis Le député qui, avant le début de la séance, a annoncé son absence pour une
-partie de la journée en raison d’un mandat qui lui a été confié par un organe parlementaire est considéré comme excusé pour cette partie de la journée.19
-7 Le bureau peut autoriser, sur demande, l’exploitation scientifique des résultats des
-
-votes non publiés.
-
-16
-17
-18
+Le vote a lieu par assis et levé.
 
 19
+20
+21
 
-Introduit par le ch. ch. I de la D du CE du 22 mars 2013 (Système de vote électronique),
-en vigueur depuis le 1er mars 2014 (RO 2014 251; FF 2012 8733).
+RO 2009 6919
 RS 101
-Nouvelle teneur selon le ch. I de la D du CE du 20 mars 2015 (Modification de la liste des
-motifs d’empêchement), en vigueur depuis le 1er juin 2015 (RO 2015 1295;
-FF 2015 2073).
-Introduit par le ch. I de la D du CE du 20 mars 2015 (Modification de la liste des motifs
-d’empêchement), en vigueur depuis le 1er juin 2015 (RO 2015 1295; FF 2015 2073).
+Nouvelle teneur selon le ch. I de l’A du CE du 4 mai 2020 (Délibérations ayant lieu
+ailleurs que dans le Palais du Parlement), en vigueur depuis le 4 mai 2020 jusqu’à ce que
+le CE siège de nouveau au Palais du Parlement (RO 2020 1605; FF 2020 4209).
 
 13
 
@@ -959,13 +933,14 @@ d’empêchement), en vigueur depuis le 1er juin 2015 (RO 2015 1295; FF 2015 207
 
 Assemblée fédérale
 
+Art. 44a22
 Art. 45
 
-Vote à main levée20
+Détermination du résultat23
 
-1 Lorsqu’un vote a lieu à main levée selon l’art. 44, al. 2, et que son résultat est
+1 Lorsque le résultat d’un vote est évident, il n’est pas nécessaire de procéder au
 
-évident, le comptage des voix est facultatif.21
+dénombrement des voix.24
 2 Les voix et les abstentions sont toujours comptées:
 
 a.
@@ -980,15 +955,13 @@ c.
 
 lorsqu’il s’agit d’un vote sur une disposition dont l’adoption requiert
 l’approbation de la majorité des députés, conformément à l’art. 159, al. 3, de
-la Constitution22.
+la Constitution25.
 
-Art. 4623
+Art. 4626
 
 Vote par appel nominal
 
-1 Le vote a lieu par appel nominal selon l’art. 44, al. 2, si la demande en est faite au
-
-moyen d’une motion d’ordre approuvée par dix députés au moins.
+1 Le vote a lieu à l’appel nominal si dix députés au moins le demandent.27
 2 Lorsqu’un vote a lieu par appel nominal, le secrétaire du conseil procède à l’appel
 
 des députés par ordre alphabétique. Ces derniers répondent de leur place par «oui»,
@@ -997,9 +970,41 @@ des députés par ordre alphabétique. Ces derniers répondent de leur place par
 4 Après chaque réponse, le secrétaire du conseil indique le total des voix que réunit
 
 la dernière opinion exprimée.
-5 Le résultat du vote est publié sous la forme d’une liste nominative, sauf en cas de
+5 ...28
 
-délibération à huis clos.
+22
+
+23
+
+24
+
+25
+26
+27
+
+28
+
+14
+
+Introduit par le ch. ch. I de l’A du CE du 22 mars 2013 (Système de vote électronique)
+(RO 2014 251; FF 2012 8733). Abrogé par le ch. I de l’A du CE du 4 mai 2020 (Délibérations ayant lieu ailleurs que dans le Palais du Parlement), avec effet au 4 mai 2020 jusqu’à
+ce que le CE siège de nouveau au Palais du Parlement (RO 2020 1605; FF 2020 4209).
+Nouvelle teneur selon le ch. I de l’A du CE du 4 mai 2020 (Délibérations ayant lieu
+ailleurs que dans le Palais du Parlement), en vigueur depuis le 4 mai 2020 jusqu’à ce que
+le CE siège de nouveau au Palais du Parlement (RO 2020 1605; FF 2020 4209).
+Nouvelle teneur selon le ch. I de l’A du CE du 4 mai 2020 (Délibérations ayant lieu
+ailleurs que dans le Palais du Parlement), en vigueur depuis le 4 mai 2020 jusqu’à ce que
+le CE siège de nouveau au Palais du Parlement (RO 2020 1605; FF 2020 4209).
+RS 101
+Nouvelle teneur selon le ch. I de l’A du CE du 22 mars 2013 (Système de vote
+électronique), en vigueur depuis le 1er mars 2014 (RO 2014 251; FF 2012 8733).
+Nouvelle teneur selon le ch. I de l’A du CE du 4 mai 2020 (Délibérations ayant lieu
+ailleurs que dans le Palais du Parlement), en vigueur depuis le 4 mai 2020 jusqu’à ce que
+le CE siège de nouveau au Palais du Parlement (RO 2020 1605; FF 2020 4209).
+Abrogé par le ch. I de l’A du CE du 4 mai 2020 (Délibérations ayant lieu ailleurs que
+dans le Palais du Parlement), avec effet au 4 mai 2020 jusqu’à ce que le CE siège de nouveau au Palais du Parlement (RO 2020 1605; FF 2020 4209).
+
+Conseil des États. R
 
 Chapitre 4
 
@@ -1009,17 +1014,11 @@ Art. 47
 
 Accès à la salle du conseil et aux salles adjacentes
 
+171.14
+
 1 Pendant les sessions, l’accès à la salle du conseil et aux salles adjacentes est
 
 réservé:
-
-20
-21
-22
-23
-
-14
-
 a.
 
 aux membres des conseils;
@@ -1035,18 +1034,6 @@ au membre du Tribunal fédéral qui représente les tribunaux de la Confédérat
 d.
 
 aux collaborateurs des Services du Parlement, dans la mesure où leur fonction l’exige;
-
-Nouvelle teneur selon le ch. I de la D du CE du 22 mars 2013 (Système de vote
-électronique), en vigueur depuis le 1er mars 2014 (RO 2014 251; FF 2012 8733).
-Nouvelle teneur selon le ch. I de la D du CE du 22 mars 2013 (Système de vote
-électronique), en vigueur depuis le 1er mars 2014 (RO 2014 251; FF 2012 8733)..
-RS 101
-Nouvelle teneur selon le ch. I de la D du CE du 22 mars 2013 (Système de vote
-électronique), en vigueur depuis le 1er mars 2014 (RO 2014 251; FF 2012 8733).
-
-Conseil des Etats. R
-
-171.14
 
 e.
 
@@ -1083,13 +1070,17 @@ Comportement des personnes non membres du conseil
 d’approbation ou de désapprobation. Les prises de vues et les prises de son ne sont
 autorisées qu’avec l’accord des Services du Parlement.
 2 Le président fait évacuer de la salle du conseil toute personne non autorisée.
-3 Il fait évacuer de la salle du conseil toute personne autorisée non membre du con-
-
-seil, et des tribunes tout visiteur, qui, malgré un avertissement, persiste à se conduire
+3 Il fait évacuer de la salle du conseil toute personne autorisée non membre du conseil, et des tribunes tout visiteur, qui, malgré un avertissement, persiste à se conduire
 de manière inconvenante ou à troubler les débats.
 4 Le président interrompt la séance s’il est impossible de rétablir l’ordre immédiate-
 
 ment dans la salle du conseil ou dans les tribunes.
+
+15
+
+171.14
+
+Assemblée fédérale
 
 Chapitre 5
 
@@ -1099,7 +1090,7 @@ Art. 49
 
 Abrogation du droit en vigueur
 
-Le règlement du Conseil des Etats du 24 septembre 198624 est abrogé.
+Le règlement du Conseil des États du 24 septembre 198629 est abrogé.
 Art. 50
 
 Entrée en vigueur
@@ -1107,15 +1098,9 @@ Entrée en vigueur
 Le présent règlement entre en vigueur le 1er décembre 2003 en même temps que la
 loi sur le Parlement.
 
-24
-
-[RO 1987 2, 1991 2340, 1994 2151, 1995 4360, 1997 1475, 1998 785, 1999 2614,
-2000 1 241]
-
-15
-
-171.14
+29
 
 16
 
-Assemblée fédérale
+[RO 1987 2, 1991 2340, 1994 2151, 1995 4360, 1997 1475, 1998 785, 1999 2614,
+2000 1 241]
