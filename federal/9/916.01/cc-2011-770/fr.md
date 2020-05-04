@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordonnance du 26 octobre 2011 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2020-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20200501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20200501-fr-pdf-a.pdf"
+version: "2020-05-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20200505/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20200505-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 26 octobre 2011 (Etat le 1er mai 2020)
+du 26 octobre 2011 (Etat le 5 mai 2020)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2 et 4, 24, al. 1, 177 et 185, al. 3, de la loi
@@ -1209,7 +1209,8 @@ Introduit par le ch. I de l’O du 26 oct. 2016 (RO 2016 4083). Abrogé par le c
 Introduit par le ch. I de l’O du 18 oct. 2017 (RO 2017 6107). Abrogé par le ch. I de l’O du
 23 oct. 2019, avec effet au 1er janv. 2020 (RO 2019 3617).
 Introduit par le ch. I 1 de l’O COVID-19 agriculture du 1er avr. 2020, en vigueur du
-2 avr. au 1er oct. 2020 (RO 2020 1141).
+2 avr. au 1er oct. 2020 (RO 2020 1141). L’erratum du 5 mai 2020 ne concerne que le texte
+italien (RO 2020 1491).
 
 O sur les importations agricoles
 
