@@ -4,503 +4,175 @@ sr: "0.343.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/648"
 title: "Zusatzprotokoll vom 18. Dezember 1997 zum Übereinkommen über die Überstellung verurteilter Personen"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/648/20200101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-648-20200101-de-pdf-a.pdf"
-format: "pdf"
+version: "2020-05-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/648/20200505/de/xml/fedlex-data-admin-ch-eli-cc-2004-648-20200505-de-xml-2.xml"
+format: "akn"
 ---
 
 0.343.1
 
+AS **2004**4307; BBl **2004** 4340
+
 Übersetzung
 
-Zusatzprotokoll
-zum Übereinkommen über die Überstellung
-verurteilter Personen1
+Zusatzprotokoll <br>zum Übereinkommen über die Überstellung <br>verurteilter Personen
+
 Abgeschlossen in Strassburg am 18. Dezember 1997
-Von der Bundesversammlung genehmigt am 19. Dezember 20032
+
+Von der Bundesversammlung genehmigt am 19. Dezember 2003[^1]
+
 Ratifikationsurkunde von der Schweiz hinterlegt am 18. Juni 2004
+
 In Kraft getreten für die Schweiz am 1. Oktober 2004
 
-(Stand am 1. Januar 2020)
+(Stand am 5. Mai 2020)
 
 Präambel
-Die Mitgliedstaaten des Europarats und die anderen Staaten, die dieses Protokoll
-unterzeichnen
-in dem Wunsch, die Anwendung des Übereinkommens über die Überstellung verurteilter Personen, das am 21. März 19833 in Strassburg zur Unterzeichnung aufgelegt wurde (im Folgenden als «Übereinkommen» bezeichnet), zu erleichtern und
-insbesondere seine anerkannten Ziele zu verfolgen, nämlich den Interessen der
-Rechtspflege zu dienen und die soziale Wiedereingliederung verurteilter Personen
-zu fördern;
+
+Die Mitgliedstaaten des Europarats und die anderen Staaten, die dieses Protokoll unterzeichnen
+
+in dem Wunsch, die Anwendung des Übereinkommens über die Überstellung verurteilter Personen, das am 21. März 1983[^2] in Strassburg zur Unterzeichnung aufgelegt wurde (im Folgenden als «Übereinkommen» bezeichnet), zu erleichtern und insbesondere seine anerkannten Ziele zu verfolgen, nämlich den Interessen der Rechtspflege zu dienen und die soziale Wiedereingliederung verurteilter Personen zu fördern;
+
 in Anbetracht dessen, dass viele Staaten ihre eigenen Staatsangehörigen nicht ausliefern können;
-in der Erwägung, dass es wünschenswert ist, das Übereinkommen in bestimmten
-Punkten zu ergänzen
+
+in der Erwägung, dass es wünschenswert ist, das Übereinkommen in bestimmten Punkten zu ergänzen
+
 sind wie folgt übereingekommen:
 
-Art. 1
+###### Art. 1 Allgemeine Bestimmungen
 
-Allgemeine Bestimmungen
+<sup>1.</sup> Die in diesem Protokoll verwendeten Begriffe und Ausdrücke werden im Sinne des Übereinkommens ausgelegt.
 
-1. Die in diesem Protokoll verwendeten Begriffe und Ausdrücke werden im Sinne
-des Übereinkommens ausgelegt.
-2. Die Bestimmungen des Übereinkommens sind anwendbar, soweit sie mit den
-Bestimmungen dieses Protokolls vereinbar sind.
+<sup>2.</sup> Die Bestimmungen des Übereinkommens sind anwendbar, soweit sie mit den Bestimmungen dieses Protokolls vereinbar sind.
 
-AS 2004 4307; BBl 2004 4340
-1
-Die Änd. vom 22. Nov. 2017 (SR 0.343.11; AS 2019 5025) wurde in das vorliegende
-Zusatzprotokoll eingearbeitet, gilt aber nur im Verhältnis zu den Staaten, die sie ratifiziert
-und eine Erklärung über die vorläufige Anwendung abgegeben haben. Siehe daher den
-Geltungsbereich des genannten Textes.
-2
-Art. 1 Abs. 1 des BB vom 19. Dez. 2003 (AS 2004 4161)
-3
-SR 0.343
+###### Art. 2[^3] Personen, die aus dem Urteilsstaat geflohen sind
 
-1
+<sup>1.</sup> Versucht ein Staatsangehöriger einer Vertragspartei, gegen den im Hoheitsgebiet einer anderen Vertragspartei als Bestandteil eines rechtskräftigen Urteils eine Sanktion verhängt wurde, sich der Vollstreckung oder weiteren Vollstreckung der Sanktion im Urteilsstaat zu entziehen, indem er in das Hoheitsgebiet der ersteren Vertragspartei flieht, bevor er die Sanktion verbüsst hat, so kann der Urteilsstaat die andere Vertragspartei ersuchen, die Vollstreckung der Sanktion zu übernehmen.
 
-0.343.1
-Art. 2
+<sup>2.</sup> Auf Ersuchen des Urteilsstaats kann der Vollstreckungsstaat vor Eingang der Unterlagen zum Ersuchen oder vor der Entscheidung über das Ersuchen die verurteilte Person festnehmen oder auf andere Weise sicherstellen, dass sie in seinem Hoheitsgebiet bleibt, bis eine Entscheidung über das Ersuchen ergangen ist. Ersuchen um vorläufige Massnahmen müssen die in Artikel 4 Absatz 3 des Übereinkommens genannten Angaben enthalten. Die strafrechtliche Lage der verurteilten Person darf nicht infolge eines auf Grund dieses Absatzes in Haft verbrachten Zeitraums erschwert werden.
 
-Strafvollzug
+<sup>3.</sup> Die Zustimmung der verurteilten Person ist für die Übertragung der Vollstreckung der Sanktion nicht erforderlich.
 
-Personen, die den Urteilsstaat vor Abschluss der Vollstreckung
-der gegen sie verhängten Sanktion verlassen haben4
+###### Art. 3[^4] Verurteilte Personen, die der Ausweisung oder Abschiebung<br>unterliegen
 
-1. Wurde gegen einen Staatsangehörigen einer Vertragspartei eine Sanktion rechtskräftig verhängt, so kann der Urteilsstaat den Staat, dessen Staatsangehörigkeit diese
-Person besitzt, unter folgenden Voraussetzungen ersuchen, die Vollstreckung der
-Sanktion zu übernehmen:
-a)
+<sup>1.</sup> Auf Ersuchen des Urteilsstaats kann der Vollstreckungsstaat vorbehaltlich der Bestimmungen dieses Artikels in die Überstellung einer verurteilten Person ohne deren Zustimmung einwilligen, wenn die gegen diese Person verhängte Sanktion oder eine infolge dieser Sanktion getroffene Verwaltungsentscheidung eine Ausweisungs‑ oder Abschiebungsanordnung oder eine andere Massnahme enthält, auf Grund deren es dieser Person nicht gestattet sein wird, nach der Entlassung aus der Haft im Hoheitsgebiet des Urteilsstaats zu bleiben.
 
-wenn diese Person in den Staat, dessen Staatsangehörigkeit sie besitzt, geflohen oder auf andere Weise zurückgekehrt ist, wobei sie Kenntnis von dem
-im Urteilsstaat gegen sie anhängigen Strafverfahren hatte; oder
+<sup>2.</sup> Der Vollstreckungsstaat erteilt seine Einwilligung im Sinne des Absatzes 1 nicht ohne die Meinung der verurteilten Person zu berücksichtigen.
 
-b)
+<sup>3.</sup>
 
-wenn diese Person in den Staat, dessen Staatsangehörigkeit sie besitzt, geflohen oder auf andere Weise zurückgekehrt ist, wobei sie Kenntnis davon
-hatte, dass ein Urteil gegen sie ergangen ist.5
+Zur Anwendung dieses Artikels stellt der Urteilsstaat dem Vollstreckungsstaat Folgendes zur Verfügung:
 
-2. Auf Ersuchen des Urteilsstaats kann der Vollstreckungsstaat vor Eingang der
-Unterlagen zum Ersuchen oder vor der Entscheidung über das Ersuchen die verurteilte Person festnehmen oder auf andere Weise sicherstellen, dass sie in seinem
-Hoheitsgebiet bleibt, bis eine Entscheidung über das Ersuchen ergangen ist. Ersuchen um vorläufige Massnahmen müssen die in Artikel 4 Absatz 3 des Übereinkommens genannten Angaben enthalten. Die strafrechtliche Lage der verurteilten
-Person darf nicht infolge eines auf Grund dieses Absatzes in Haft verbrachten Zeitraums erschwert werden.
-3. Die Zustimmung der verurteilten Person ist für die Übertragung der Vollstreckung der Sanktion nicht erforderlich.
-Art. 3
+- a) eine Erklärung, aus der die Meinung der verurteilten Person zu ihrer vorgesehenen Überstellung hervorgeht, und
+- b) eine Abschrift der Ausweisungs‑ oder Abschiebungsanordnung oder einer sonstigen Anordnung, die bewirkt, dass die verurteilte Person nach der Entlassung aus der Haft nicht mehr im Hoheitsgebiet des Urteilsstaats bleiben darf.
 
-Verurteilte Personen, die der Ausweisung oder Abschiebung
-unterliegen
+<sup>4.</sup> Eine nach diesem Artikel überstellte Person darf wegen einer anderen vor der Überstellung begangenen Handlung als derjenigen, die der zu vollstreckenden Sanktion zugrunde liegt, nur dann verfolgt, abgeurteilt, zur Vollstreckung einer Strafe oder sichernden Massnahme[^5] in Haft gehalten oder einer sonstigen Beschränkung ihrer persönlichen Freiheit unterworfen werden,
 
-1. Auf Ersuchen des Urteilsstaats kann der Vollstreckungsstaat vorbehaltlich der
-Bestimmungen dieses Artikels in die Überstellung einer verurteilten Person ohne
-deren Zustimmung einwilligen, wenn die gegen diese Person verhängte Sanktion
-oder eine gegen diese Person ergangene Verwaltungsentscheidung eine Ausweisungs- oder Abschiebungsanordnung oder eine andere Massnahme enthält, aufgrund
-deren es dieser Person nicht gestattet sein wird, nach der Entlassung aus der Haft im
-Hoheitsgebiet des Urteilsstaats zu bleiben.6
-2. Der Vollstreckungsstaat erteilt seine Einwilligung im Sinne des Absatzes 1 nicht
-ohne die Meinung der verurteilten Person zu berücksichtigen.
+- a) wenn der Urteilsstaat dies genehmigt; zu diesem Zweck ist ein Ersuchen zu stellen, dem alle zweckdienlichen Unterlagen und ein gerichtliches Protokoll über alle Erklärungen der verurteilten Person beizufügen sind. Die Genehmigung wird erteilt, wenn die strafbare Handlung, derentwegen darum ersucht wird, nach dem Recht des Urteilsstaats zur Auslieferung Anlass geben könnte oder die Auslieferung nur wegen des Strafmasses ausgeschlossen wäre;
+- b) wenn die verurteilte Person, obwohl sie dazu die Möglichkeit hatte, das Hoheitsgebiet des Vollstreckungsstaats innerhalb von 45 Tagen nach ihrer endgültigen Freilassung nicht verlassen hat oder wenn sie nach Verlassen dieses Gebiets dorthin zurückgekehrt ist.
 
-4
+<sup>5.</sup> Unbeschadet des Absatzes 4 kann der Vollstreckungsstaat die nach seinem Recht erforderlichen Massnahmen einschliesslich eines Abwesenheitsverfahrens treffen, um die Verjährung zu unterbrechen.
 
-5
+<sup>6.</sup> Jeder Vertragsstaat kann durch eine an den Generalsekretär des Europarats gerichtete Erklärung mitteilen, dass er die Vollstreckung von Sanktionen unter den in diesem Artikel beschriebenen Voraussetzungen nicht übernehmen wird.
 
-6
+###### Art. 4 Unterzeichnung und Inkrafttreten
 
-2
+<sup>1.</sup> Dieses Protokoll liegt für die Mitgliedstaaten des Europarats und die anderen Staaten, die das Übereinkommen unterzeichnet haben, zur Unterzeichnung auf. Es bedarf der Ratifikation, Annahme oder Genehmigung. Ein Unterzeichner kann dieses Protokoll nur ratifizieren, annehmen oder genehmigen, wenn er das Übereinkommen zu einem früheren Zeitpunkt ratifiziert, angenommen oder genehmigt hat oder es gleichzeitig ratifiziert, annimmt oder genehmigt. Die Ratifikations‑, Annahme‑ oder Genehmigungsurkunden werden beim Generalsekretär des Europarats hinterlegt.
 
-Fassung gemäss Art. 1 des Prot. 22. Nov. 2017, von der BVers genehmigt am
-21. Juni 2019 und provisorisch anwendbar ab 1. Jan. 2020 (AS 2019 5025 5023;
-BBl 2018 3739).
-Fassung gemäss Art. 1 des Prot. 22. Nov. 2017, von der BVers genehmigt am
-21. Juni 2019 und provisorisch anwendbar ab 1. Jan. 2020 (AS 2019 5025 5023;
-BBl 2018 3739).
-Fassung gemäss Art. 2 des Prot. 22. Nov. 2017, von der BVers genehmigt am
-21. Juni 2019 und provisorisch anwendbar ab 1. Jan. 2020 (AS 2019 5025 5023;
-BBl 2018 3739).
+<sup>2.</sup> Dieses Protokoll tritt am ersten Tag des Monats in Kraft, der auf einen Zeitabschnitt von drei Monaten nach Hinterlegung der dritten Ratifikations‑, Annahme‑ oder Genehmigungsurkunde folgt.
 
-Überstellung verurteilter Personen. Zusatzprotokoll
+<sup>3.</sup> Für jeden Unterzeichnerstaat, der seine Ratifikations‑, Annahme‑ oder Genehmigungsurkunde später hinterlegt, tritt das Protokoll am ersten Tag des Monats in Kraft, der auf einen Zeitabschnitt von drei Monaten nach der Hinterlegung folgt.
 
-0.343.1
+###### Art. 5 Beitritt
 
-3. Zur Anwendung dieses Artikels stellt der Urteilsstaat dem Vollstreckungsstaat
-Folgendes zur Verfügung:
-a)7 eine Erklärung, aus der die Meinung der verurteilten Person zu ihrer vorgesehenen Überstellung hervorgeht, oder eine Erklärung, dass die verurteilte
-Person sich weigert, ihre Meinung dazu zu äussern; und
-b)
+<sup>1.</sup> Jeder Nichtmitgliedstaat, der dem Übereinkommen beigetreten ist, kann diesem Protokoll nach dessen Inkrafttreten beitreten.
 
-eine Abschrift der Ausweisungs- oder Abschiebungsanordnung oder einer
-sonstigen Anordnung, die bewirkt, dass die verurteilte Person nach der Entlassung aus der Haft nicht mehr im Hoheitsgebiet des Urteilsstaats bleiben
-darf.
+<sup>2.</sup> Für jeden beitretenden Staat tritt das Protokoll am ersten Tag des Monats in Kraft, der auf einen Zeitabschnitt von drei Monaten nach Hinterlegung der Beitrittsurkunde folgt.
 
-4. Eine nach diesem Artikel überstellte Person darf wegen einer anderen vor der
-Überstellung begangenen Handlung als derjenigen, die der zu vollstreckenden
-Sanktion zugrunde liegt, nur dann verfolgt, abgeurteilt, zur Vollstreckung einer
-Strafe oder sichernden Massnahme8 in Haft gehalten oder einer sonstigen Beschränkung ihrer persönlichen Freiheit unterworfen werden:
-a)
+###### Art. 6 Räumlicher Geltungsbereich
 
-wenn der Urteilsstaat dies genehmigt; zu diesem Zweck ist ein Ersuchen zu
-stellen, dem alle zweckdienlichen Unterlagen und ein gerichtliches Protokoll
-über alle Erklärungen der verurteilten Person beizufügen sind; die Genehmigung wird erteilt, wenn die strafbare Handlung, derentwegen darum ersucht
-wird, nach dem Recht des Urteilsstaats zur Auslieferung Anlass geben könnte oder die Auslieferung nur wegen des Strafmasses ausgeschlossen wäre.
-Die Entscheidung wird so bald wie möglich, spätestens jedoch 90 Tage nach
-Eingang des Ersuchens um Zustimmung getroffen. Ist es dem Urteilsstaat
-nicht möglich, die in diesem Absatz vorgesehene Frist einzuhalten, so teilt er
-dies dem Vollstreckungsstaat mit und gibt dabei die Gründe für die Verzögerung und die Zeit, die voraussichtlich für die Entscheidung benötigt wird, an;
+<sup>1.</sup> Jeder Staat kann bei der Unterzeichnung oder bei der Hinterlegung seiner Ratifikations‑, Annahme‑, Genehmigungs‑ oder Beitrittsurkunde einzelne oder mehrere Hoheitsgebiete bezeichnen, auf die dieses Protokoll anwendbar ist.
 
-b)
+<sup>2.</sup> Jeder Vertragsstaat kann jederzeit danach durch eine an den Generalsekretär des Europarats gerichtete Erklärung die Anwendung dieses Protokolls auf jedes weitere in der Erklärung bezeichnete Hoheitsgebiet erstrecken. Das Protokoll tritt für dieses Hoheitsgebiet am ersten Tag des Monats in Kraft, der auf einen Zeitabschnitt von drei Monaten nach Eingang der Erklärung beim Generalsekretär folgt.
 
-wenn die verurteilte Person, obwohl sie dazu die Möglichkeit hatte, das Hoheitsgebiet des Vollstreckungsstaats innerhalb von 30 Tagen nach ihrer endgültigen Freilassung nicht verlassen hat oder wenn sie nach Verlassen dieses
-Gebiets dorthin zurückgekehrt ist.9
+<sup>3.</sup> Jede nach den Absätzen 1 und 2 abgegebene Erklärung kann in Bezug auf jedes darin bezeichnete Hoheitsgebiet durch eine an den Generalsekretär gerichtete Notifikation zurückgenommen werden. Die Rücknahme wird am ersten Tag des Monats wirksam, der auf einen Zeitabschnitt von drei Monaten nach Eingang der Notifikation beim Generalsekretär folgt.
 
-5. Unbeschadet des Absatzes 4 kann der Vollstreckungsstaat die nach seinem Recht
-erforderlichen Massnahmen einschliesslich eines Abwesenheitsverfahrens treffen,
-um die Verjährung zu unterbrechen.
-6. Jeder Vertragsstaat kann durch eine an den Generalsekretär des Europarats gerichtete Erklärung mitteilen, dass er die Vollstreckung von Sanktionen unter den in
-diesem Artikel beschriebenen Voraussetzungen nicht übernehmen wird.
+###### Art. 7 Zeitlicher Geltungsbereich
 
-7
+Dieses Protokoll ist auf die Vollstreckung von Sanktionen anwendbar, die vor oder nach seinem Inkrafttreten verhängt wurden.
 
-8
-9
+###### Art. 8 Kündigung
 
-Fassung gemäss Art. 2 des Prot. 22. Nov. 2017, von der BVers genehmigt am
-21. Juni 2019 und provisorisch anwendbar ab 1. Jan. 2020 (AS 2019 5025 5023;
-BBl 2018 3739).
-Deutschland und Österreich: «Massregel der Besserung und Sicherung»
-Fassung gemäss Art. 2 des Prot. 22. Nov. 2017, von der BVers genehmigt am
-21. Juni 2019 und provisorisch anwendbar ab 1. Jan. 2020 (AS 2019 5025 5023;
-BBl 2018 3739).
+<sup>1.</sup> Jeder Vertragsstaat kann dieses Protokoll jederzeit durch eine an den Generalsekretär des Europarats gerichtete Notifikation kündigen.
 
-3
+<sup>2.</sup> Die Kündigung wird am ersten Tag des Monats wirksam, der auf einen Zeitabschnitt von drei Monaten nach Eingang der Notifikation beim Generalsekretär folgt.
 
-0.343.1
-Art. 4
+<sup>3.</sup> Das Protokoll ist jedoch weiterhin anwendbar auf die Vollstreckung von Sanktionen gegen Personen, die vor dem Wirksamwerden der Kündigung in Übereinstimmung mit dem Übereinkommen und diesem Protokoll überstellt worden sind.
 
-Strafvollzug
+<sup>4.</sup> Die Kündigung des Übereinkommens bedeutet gleichzeitig die Kündigung dieses Protokolls.
 
-Unterzeichnung und Inkrafttreten
+###### Art. 9 Notifikationen
 
-1. Dieses Protokoll liegt für die Mitgliedstaaten des Europarats und die anderen
-Staaten, die das Übereinkommen unterzeichnet haben, zur Unterzeichnung auf. Es
-bedarf der Ratifikation, Annahme oder Genehmigung. Ein Unterzeichner kann
-dieses Protokoll nur ratifizieren, annehmen oder genehmigen, wenn er das Übereinkommen zu einem früheren Zeitpunkt ratifiziert, angenommen oder genehmigt hat
-oder es gleichzeitig ratifiziert, annimmt oder genehmigt. Die Ratifikations-, Annahme- oder Genehmigungsurkunden werden beim Generalsekretär des Europarats
-hinterlegt.
-2. Dieses Protokoll tritt am ersten Tag des Monats in Kraft, der auf einen Zeitabschnitt von drei Monaten nach Hinterlegung der dritten Ratifikations-, Annahmeoder Genehmigungsurkunde folgt.
-3. Für jeden Unterzeichnerstaat, der seine Ratifikations-, Annahme- oder Genehmigungsurkunde später hinterlegt, tritt das Protokoll am ersten Tag des Monats in
-Kraft, der auf einen Zeitabschnitt von drei Monaten nach der Hinterlegung folgt.
-Art. 5
+Der Generalsekretär des Europarats notifiziert den Mitgliedstaaten des Europarats, jedem Unterzeichner, jeder Vertragspartei und jedem anderen Staat, der eingeladen worden ist, dem Übereinkommen beizutreten,
 
-Beitritt
+- a) jede Unterzeichnung;
+- b) jede Hinterlegung einer Ratifikations‑, Annahme‑, Genehmigungs‑ oder Beitrittsurkunde;
+- c) jeden Zeitpunkt des Inkrafttretens dieses Protokolls nach Artikel 4 oder 5;
+- d) jede andere Handlung, Erklärung, Notifikation oder Mitteilung im Zusammenhang mit diesem Protokoll.
 
-1. Jeder Nichtmitgliedstaat, der dem Übereinkommen beigetreten ist, kann diesem
-Protokoll nach dessen Inkrafttreten beitreten.
-2. Für jeden beitretenden Staat tritt das Protokoll am ersten Tag des Monats in
-Kraft, der auf einen Zeitabschnitt von drei Monaten nach Hinterlegung der Beitrittsurkunde folgt.
-Art. 6
+*Zu Urkund dessen* haben die hierzu gehörig befugten Unterzeichneten dieses Protokoll unterschrieben.
 
-Räumlicher Geltungsbereich
+Geschehen zu Strassburg am 18. Dezember 1997 in englischer und französischer Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist, in einer Urschrift, die im Archiv des Europarats hinterlegt wird. Der Generalsekretär des Europarats übermittelt allen Mitgliedstaaten des Europarats, den anderen Staaten, die das Übereinkommen unterzeichnet haben, und jedem Staat, der eingeladen worden ist, dem Übereinkommen beizutreten, beglaubigte Abschriften.
 
-1. Jeder Staat kann bei der Unterzeichnung oder bei der Hinterlegung seiner Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde einzelne oder mehrere
-Hoheitsgebiete bezeichnen, auf die dieses Protokoll anwendbar ist.
-2. Jeder Vertragsstaat kann jederzeit danach durch eine an den Generalsekretär des
-Europarats gerichtete Erklärung die Anwendung dieses Protokolls auf jedes weitere
-in der Erklärung bezeichnete Hoheitsgebiet erstrecken. Das Protokoll tritt für dieses
-Hoheitsgebiet am ersten Tag des Monats in Kraft, der auf einen Zeitabschnitt von
-drei Monaten nach Eingang der Erklärung beim Generalsekretär folgt.
-3. Jede nach den Absätzen 1 und 2 abgegebene Erklärung kann in Bezug auf jedes
-darin bezeichnete Hoheitsgebiet durch eine an den Generalsekretär gerichtete Notifikation zurückgenommen werden. Die Rücknahme wird am ersten Tag des Monats
-wirksam, der auf einen Zeitabschnitt von drei Monaten nach Eingang der Notifikation beim Generalsekretär folgt.
-Art. 7
-
-Zeitlicher Geltungsbereich
-
-Dieses Protokoll ist auf die Vollstreckung von Sanktionen anwendbar, die vor oder
-nach seinem Inkrafttreten verhängt wurden.
-
-4
-
-Überstellung verurteilter Personen. Zusatzprotokoll
-
-Art. 8
-
-0.343.1
-
-Kündigung
-
-1. Jeder Vertragsstaat kann dieses Protokoll jederzeit durch eine an den Generalsekretär des Europarats gerichtete Notifikation kündigen.
-2. Die Kündigung wird am ersten Tag des Monats wirksam, der auf einen Zeitabschnitt von drei Monaten nach Eingang der Notifikation beim Generalsekretär
-folgt.
-3. Das Protokoll ist jedoch weiterhin anwendbar auf die Vollstreckung von Sanktionen gegen Personen, die vor dem Wirksamwerden der Kündigung in Übereinstimmung mit dem Übereinkommen und diesem Protokoll überstellt worden sind.
-4. Die Kündigung des Übereinkommens bedeutet gleichzeitig die Kündigung dieses
-Protokolls.
-Art. 9
-
-Notifikationen
-
-Der Generalsekretär des Europarats notifiziert den Mitgliedstaaten des Europarats,
-jedem Unterzeichner, jeder Vertragspartei und jedem anderen Staat, der eingeladen
-worden ist, dem Übereinkommen beizutreten,
-a)
-
-jede Unterzeichnung;
-
-b)
-
-jede Hinterlegung einer Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde;
-
-c)
-
-jeden Zeitpunkt des Inkrafttretens dieses Protokolls nach Artikel 4 oder 5;
-
-d)
-
-jede andere Handlung, Erklärung, Notifikation oder Mitteilung im Zusammenhang mit diesem Protokoll.
-
-Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten dieses Protokoll unterschrieben.
-Geschehen zu Strassburg am 18. Dezember 1997 in englischer und französischer
-Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist, in einer Urschrift, die
-im Archiv des Europarats hinterlegt wird. Der Generalsekretär des Europarats übermittelt allen Mitgliedstaaten des Europarats, den anderen Staaten, die das Übereinkommen unterzeichnet haben, und jedem Staat, der eingeladen worden ist, dem
-Übereinkommen beizutreten, beglaubigte Abschriften.
 (Es folgen die Unterschriften)
 
-5
+Geltungsbereich am 5. Mai 2020
 
-0.343.1
+| Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
+|---|---|---|---|---|
+| Belgien* | 26. Mai | 2005 | 1. September | 2005 |
+| Bulgarien | 30. März | 2004 | 1. Juli | 2004 |
+| Dänemark* | 10. September | 2001 | 1. Januar | 2002 |
+| Deutschland | 17. April | 2007 | 1. August | 2007 |
+| Estland | 27. Oktober | 1999 | 1. Juni | 2000 |
+| Finnland | 3. April | 2001 | 1. August | 2001 |
+| Frankreich | 10. Januar | 2006 | 1. Mai | 2006 |
+| Georgien | 13. April | 2000 | 1. August | 2000 |
+| Griechenland | 13. September | 2005 | 1. Januar | 2006 |
+| Heiliger Stuhl | 15. Januar | 2019 B | 1. Mai | 2019 |
+| Irland* | 13. Dezember | 2006 | 1. April | 2007 |
+| Island | 25. Mai | 2000 | 1. September | 2000 |
+| Kroatien | 10. Oktober | 2008 | 1. Februar | 2009 |
+| Lettland | 2. Juni | 2005 | 1. Oktober | 2005 |
+| Liechtenstein | 13. Mai | 2003 | 1. September | 2003 |
+| Litauen | 31. Januar | 2001 | 1. Mai | 2001 |
+| Luxemburg | 15. Juli | 2003 | 1. November | 2003 |
+| Malta | 26. November | 2003 | 1. März | 2004 |
+| Moldau* | 12. Mai | 2004 | 1. September | 2004 |
+| Montenegro | 6. Juni | 2006 N | 6. Juni | 2006 |
+| Niederlande* | 18. Juni | 2002 | 1. Oktober | 2002 |
+| Nordmazedonien | 28. Juli | 1999 | 1. Juni | 2000 |
+| Norwegen | 25. September | 2000 | 1. Januar | 2001 |
+| Österreich | 7. Dezember | 2000 | 1. April | 2001 |
+| Polen | 1. Februar | 2000 | 1. Juni | 2000 |
+| Rumänien* | 7. Dezember | 2001 | 1. April | 2002 |
+| Russland* | 28. August | 2007 | 1. Dezember | 2007 |
+| San Marino | 25. Juni | 2004 | 1. Oktober | 2004 |
+| Schweden | 24. November | 2000 | 1. März | 2001 |
+| Schweiz | 18. Juni | 2004 | 1. Oktober | 2004 |
+| Serbien | 30. September | 2002 B | 1. Januar | 2003 |
+| Slowenien | 26. September | 2013 | 1. Januar | 2014 |
+| Spanien* | 19. Juli | 2017 | 1. November | 2017 |
+| Tschechische Republik | 2. Oktober | 2002 | 1. Februar | 2003 |
+| Türkei<sup>*</sup> | 2. Mai | 2016 | 1. September | 2016 |
+| Ukraine<sup>*</sup> | 1. Juli | 2003 | 1. November | 2003 |
+| Ungarn | 4. Mai | 2001 | 1. September | 2001 |
+| Vereinigtes Königreich<sup>*</sup> | 17. Juli | 2009 | 1. November | 2009 |
+| Zypern | 1. Juni | 2001 | 1. Oktober | 2001 |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. <br>Die französischen und englischen Texte können auf der Internetseite des Europarates: www.coe.int > Deutsch > Mehr > Vertragsbüro > Gesamtverzeichnis eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
-Strafvollzug
-
-Geltungsbereich am 21. Juli 201610
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
-
-Belgien*
-Bulgarien
-Dänemark*
-Deutschland
-Estland
-Finnland
-Frankreich
-Georgien
-Griechenland
-Irland*
-Island
-Kroatien
-Lettland
-Liechtenstein
-Litauen
-Luxemburg
-Malta
-Moldau*
-Montenegro
-Niederlande*
-Nordmazedonien
-Norwegen
-Österreich
-Polen
-Rumänien*
-Russland*
-San Marino
-Schweden
-Schweiz
-Serbien
-Slowenien
-Tschechische Republik
-Türkei*
-Ukraine*
-Ungarn
-
-26. Mai
-30. März
-10. September
-17. April
-27. Oktober
-3. April
-10. Januar
-13. April
-13. September
-13. Dezember
-25. Mai
-10. Oktober
-2. Juni
-13. Mai
-31. Januar
-15. Juli
-26. November
-12. Mai
-6. Juni
-18. Juni
-28. Juli
-25. September
-7. Dezember
-1. Februar
-7. Dezember
-28. August
-25. Juni
-24. November
-18. Juni
-30. September
-26. September
-2. Oktober
-2. Mai
-1. Juli
-4. Mai
-
-10
-
-6
-
-Inkrafttreten
-
-2005
-2004
-2001
-2007
-1999
-2001
-2006
-2000
-2005
-2006
-2000
-2008
-2005
-2003
-2001
-2003
-2003
-2004
-2006 N
-2002
-1999
-2000
-2000
-2000
-2001
-2007
-2004
-2000
-2004
-2002 B
-2013
-2002
-2016
-2003
-2001
-
-1. September
-1. Juli
-1. Januar
-1. August
-1. Juni
-1. August
-1. Mai
-1. August
-1. Januar
-1. April
-1. September
-1. Februar
-1. Oktober
-1. September
-1. Mai
-1. November
-1. März
-1. September
-6. Juni
-1. Oktober
-1. Juni
-1. Januar
-1. April
-1. Juni
-1. April
-1. Dezember
-1. Oktober
-1. März
-1. Oktober
-1. Januar
-1. Januar
-1. Februar
-1. September
-1. November
-1. September
-
-2005
-2004
-2002
-2007
-2000
-2001
-2006
-2000
-2006
-2007
-2000
-2009
-2005
-2003
-2001
-2003
-2004
-2004
-2006
-2002
-2000
-2001
-2001
-2000
-2002
-2007
-2004
-2001
-2004
-2003
-2014
-2003
-2016
-2003
-2001
-
-AS 2004 4307, 2007 1375, 2010 3457 und 2016 2853.
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (www.eda.admin.ch/vertraege).
-
-0.343.1
-
-Überstellung verurteilter Personen. Zusatzprotokoll
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
-
-Vereinigtes Königreich*
-Zypern
-
-17. Juli
-1. Juni
-
-Inkrafttreten
-
-2009
-2001
-
-1. November
-1. Oktober
-
-2009
-2001
-
-* Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht.
-Die französischen und englischen Texte können auf der Internetseite des Europarates:
-www.coe.int > Deutsch > Mehr > Vertragsbüro > Gesamtverzeichnis eingesehen oder bei
-der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
-
-7
-
-0.343.1
-
-8
-
-Strafvollzug
+[^1]: Art. 1 Abs. 1 des BB vom 19. Dez. 2003 (AS 2004 4161)
+[^2]: SR 0.343
+[^3]: Siehe jedoch Art. 1 des Protokolls vom 22. Nov. 2017 (SR 0.343.11).
+[^4]: Siehe jedoch Art. 2 des Protokolls vom 22. Nov. 2017 (SR 0.343.11).
+[^5]: Deutschland: «Massregel der Besserung und Sicherung», Österreich: «vorbeugenden Massnahme».
