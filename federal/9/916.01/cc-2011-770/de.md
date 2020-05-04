@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Verordnung vom 26. Oktober 2011 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2020-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20200501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20200501-de-pdf-a.pdf"
+version: "2020-05-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20200505/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20200505-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Einfuhr von landwirtschaftlichen Erzeugnissen
 (Agrareinfuhrverordnung, AEV)
-vom 26. Oktober 2011 (Stand am 1. Mai 2020)
+vom 26. Oktober 2011 (Stand am 5. Mai 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absätze 1–3, 21 Absätze 2 und 4, 24 Absatz 1, 177
@@ -545,11 +545,14 @@ a.29 1. Januar bis 31. Dezember (1. Tranche): 3000 Tiere zuzüglich der gemäss
 einer allfälligen Erhöhung des Zollkontingents nach Anhang 3 Ziffer 1 festgelegten Anzahl Tiere;
 b.
 
+1. Oktober bis 31. Dezember (2. Tranche): 822 Tiere.30
+
+3 Fohlen bei Fuss (bis zum Alter von sechs Monaten) können zum KZA eingeführt
+
+werden, ohne dass die Einfuhr dem Zollkontingent angerechnet wird, wenn:
 28
 29
 30
-
-1. Oktober bis 31. Dezember (2. Tranche): 822 Tiere.30
 
 Fassung gemäss Ziff. I der V vom 26. Okt. 2016, in Kraft seit 1. Jan. 2017
 (AS 2016 4083).
@@ -564,9 +567,6 @@ Eingefügt durch Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016
 
 Landwirtschaftliche Produktion
 
-3 Fohlen bei Fuss (bis zum Alter von sechs Monaten) können zum KZA eingeführt
-
-werden, ohne dass die Einfuhr dem Zollkontingent angerechnet wird, wenn:
 a.
 
 die Mutter des Fohlens tragend im Rahmen des Zollverfahrens der vorübergehenden Verwendung ausgeführt worden ist; oder
@@ -1135,7 +1135,8 @@ Ziff. I der V vom 23. Okt. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 3617).
 Eingefügt durch Ziff. I der V vom 18. Okt. 2017 (AS 2017 6107). Aufgehoben durch
 Ziff. I der V vom 23. Okt. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 3617).
 Eingefügt durch Ziff. I 1 der COVID-19-Verordnung Landwirtschaft vom 1. April 2020,
-in Kraft vom 2. April 2020 bis zum 1. Okt. 2020 (AS 2020 1141).
+in Kraft vom 2. April 2020 bis zum 1. Okt. 2020 (AS 2020 1141). Die Berichtigung vom
+5. Mai 2020 Betrifft nur den italienischen Text (AS 2020 1491).
 
 Agrareinfuhrverordnung
 

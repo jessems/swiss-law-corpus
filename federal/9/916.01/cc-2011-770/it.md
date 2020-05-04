@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordinanza del 26 ottobre 2011 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2020-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20200501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20200501-it-pdf-a.pdf"
+version: "2020-05-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20200505/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20200505-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione di prodotti agricoli
 916.01
 
 (Ordinanza sulle importazioni agricole, OIAgr)
-del 26 ottobre 2011 (Stato 1° maggio 2020)
+del 26 ottobre 2011 (Stato 5 maggio 2020)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoversi 1–3, 21 capoversi 2 e 4, 24 capoverso 1, 177 e 185
@@ -1152,8 +1152,8 @@ Art. 54c61
 Disposizione transitoria della modifica del 1° aprile 2020
 
 I termini di pagamento di cui all’articolo 19, che hanno iniziato a decorrere prima
-dell’entrata in vigore della modifica del 1° aprile 2020, sono prorogati di 150 giorni
-a contare dalla data della decisione.
+dell’entrata in vigore della modifica del 1° aprile 2020, sono prorogati a 150 giorni a
+contare dalla data della decisione.
 Art. 55
 
 Entrata in vigore e scadenza
@@ -1182,7 +1182,7 @@ ott. 2019, con effetto dal 1° gen. 2020 (RU 2019 3617).
 Introdotto dal n. I dell’O del 18 ott. 2017 (RU 2017 6107). Abrogato dal n. I dell’O del 23
 ott. 2019, con effetto dal 1° gen. 2020 (RU 2019 3617).
 Introdotto dal n. I 1 dell’O COVID-19 agricoltura del 1° apr. 2020, in vigore dal 2 apr.
-2020 al 1° ott. 2020 (RU 2020 1141).
+2020 al 1° ott. 2020 (RU 2020 1141). Correzione del 5 mag. 2020 (RU 2020 1491).
 Nuovo testo giusta il n. I dell’O del 26 ott. 2016, in vigore dal 1° gen. 2017
 (RU 2016 4083).
 
