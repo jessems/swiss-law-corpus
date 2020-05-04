@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/93"
 title: "Ordonnance du 16 janvier 2019 sur les amendes d'ordre (OAO)"
 short: "OAO"
 lang: "fr"
-version: "2020-04-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20200417/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2019-93-20200417-fr-pdf-a.pdf"
+version: "2020-05-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20200505/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2019-93-20200505-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les amendes d’ordre
 314.11
 
 (OAO)
-du 16 janvier 2019 (Etat le 17 avril 2020)
+du 16 janvier 2019 (Etat le 5 mai 2020)
 
 Le Conseil fédéral suisse,
 vu les art. 5, al. 1, et 15 de la loi du 18 mars 2016 sur les amendes d’ordre (LAO)1,
@@ -2730,7 +2730,7 @@ Loi fédérale du 16 décembre 2005 sur les étrangers et
 l’intégration (LEI)14
 
 1001. Ne pas collaborer à l’obtention de documents de voyage
-(art. 120, al. 1, let. d, LEI)
+(art. 120, al. 1, let. e, LEI)
 II.
 
 Loi du 26 juin 1998 sur l’asile (LAsi)15
@@ -2787,7 +2787,8 @@ let. h, LArm)
 
 Mise à jour par les errata du 5 nov. 2019 (RO 2019 3437) et du 19 nov. 2019
 (RO 2019 3681), par le ch. II des O du 27 mars 2020 (RO 2020 1101), du 1er avr. 2020
-(RO 2020 1137) et du 16 avr. 2020, en vigueur depuis le 17 avr. 2020 (RO 2020 1245).
+(RO 2020 1137), du 16 avr. 2020, en vigueur depuis le 17 avr. 2020 (RO 2020 1245) et
+par l’erratum du 5 mai 2020 (RO 2020 1489).
 RS 142.20
 RS 142.31
 RS 241

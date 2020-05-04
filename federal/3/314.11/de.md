@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/93"
 title: "Ordnungsbussenverordnung vom 16. Januar 2019 (OBV)"
 short: "OBV"
 lang: "de"
-version: "2020-04-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20200417/de/pdf-a/fedlex-data-admin-ch-eli-cc-2019-93-20200417-de-pdf-a.pdf"
+version: "2020-05-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20200505/de/pdf-a/fedlex-data-admin-ch-eli-cc-2019-93-20200505-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordnungsbussenverordnung
 314.11
 
 (OBV)
-vom 16. Januar 2019 (Stand am 17. April 2020)
+vom 16. Januar 2019 (Stand am 5. Mai 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 5 Absatz 1 und 15 des Ordnungsbussengesetzes
@@ -2710,7 +2710,7 @@ WG)
 Bereinigt gemäss Berichtigung vom 19. Nov. 2019 (AS 2019 3681), Ziff. II der V vom
 27. März 2020 (AS 2020 1101), vom 1. April 2020 (AS 2020 1137) und vom
 16. April 2020 (Einschränkung der Ein- und Ausfuhr von Waren), in Kraft seit
-17. April 2020 (AS 2020 1245).
+17. April 2020 (AS 2020 1245). Die Berichtigung vom 5. Mai 2020 betrifft nur den französischen Text (AS 2020 1489).
 SR 142.20
 SR 142.31
 SR 241
