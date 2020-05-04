@@ -3,239 +3,207 @@ jurisdiction: "VD"
 number: "400.01.3"
 title: "RÈGLEMENT sur les constructions scolaires primaires et secondaires"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/183423/fr"
+version: "2020-05-05"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/400.01.3?id=33b401c3-b8e6-4e29-abf9-48b230bc3640"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18740"
-format: "pdf"
+format: "portal-html"
 ---
 
-Entrée en vigueur dès le 01.01.2014 (Actuelle)
-Document généré le : 22.02.2020
-
 RÈGLEMENT
-400.01.3
+
 sur les constructions scolaires primaires et secondaires
+
 (RCSPS)
-du 14 août 2000
+
+du 29 avril 2020
+
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
-vu l'article 109 de la loi scolaire du 12 juin 1984 [A]
-vu le préavis du Département de la formation et de la jeunesse
+
+vu l'article 27 de la loi du 7 juin 2011 sur l'enseignement obligatoire[^1]
+
+vu le préavis du Département de la formation, de la jeunesse et de la culture
 
 arrête
-[A] Loi scolaire du 12.06.1984 (BLV 400.01)
 
-Chapitre I
+# Chapitre I Champ d'application et définitions
 
-Dispositions générales
+###### Art. 1 Champ d'application
 
-Section I
+<sup>1</sup> Le présent règlement s'applique à toutes les constructions et installations scolaires de l'enseignement obligatoire, aux agrandissements, aux transformations de locaux non scolaires en salles d'enseignement, ainsi qu'à l'acquisition initiale de mobilier et de matériel d'enseignement.
 
-Champ d'application et définition
+<sup>2</sup> Il définit les compétences des autorités communales et intercommunales (ci-après : les autorités), du département en charge de la formation (ci-après : le département), de la Direction générale de l'enseignement obligatoire (ci-après : la DGEO) et de la direction de l'établissement.
 
-Art. 1
-1 Le présent règlement s'applique à toutes les constructions et installations scolaires de
+###### Art. 2 Définitions
 
-l'enseignement public primaire et secondaire, aux agrandissements, aux transformations de locaux non
-scolaires en salles d'enseignement, ainsi qu'à l'acquisition initiale de mobilier et de matériel
-d'enseignement.
+<sup>1</sup> Sont considérées comme infrastructures scolaires les locaux ou installations affectés à un usage scolaire, notamment les bâtiments ou parties de bâtiments abritant des classes primaires ou secondaires, les salles de gymnastique, les salles polyvalentes, les terrains de sports, les piscines couvertes, ainsi que les locaux destinés aux personnels enseignant ou administratif et aux autres professionnels intervenant dans les établissements conformément à l'article 48 de la loi sur l'enseignement obligatoire (LEO)[^1].
 
-Art. 2
-1 Ce règlement est aussi applicable aux bâtiments et locaux d'écoles et d'instituts privés, en ce qui
+<sup>2</sup> Un site scolaire comprend l'ensemble des bâtiments affectés à l'usage scolaire et formant une unité organisationnelle, dans lequel les élèves peuvent se déplacer de manière autonome au sein d'un périmètre sécurisé au sens de l'article 20, alinéa 2 du règlement d'application de la loi sur l'enseignement obligatoire (RLEO)[^2].
 
-concerne les exigences de la sécurité et de l'hygiène.
+###### Art. 3 Ecoles privées
 
-Art. 3
-1 Sont réputés installations scolaires les bâtiments abritant des classes enfantines, primaires ou
+<sup>1</sup> Ce règlement s'applique également aux bâtiments et locaux des écoles privées en ce qui concerne les exigences relatives à la sécurité et à l'hygiène.
 
-secondaires, les salles de gymnastique, les salles polyvalentes, les terrains de sport et les piscines
-scolaires couvertes.
+# Chapitre II Planification et coordination
 
-Art. 4
-1 Le Département de la formation et de la jeunesse, en charge des dossiers, collabore avec le
+###### Art. 4 Planification
 
-Département des institutions et des relations extérieures [B] pour les installations sportives.
-[B] Actuellement Département de l'économie et du sport
+<sup>1</sup> Les autorités adoptent un plan de développement à l'échelle des aires de recrutement des établissements concernés au sens de l'article 18 LEO, par lequel elles planifient à moyen et à long terme les sites scolaires et les locaux et installations scolaires tels que définis à l'article 2. Le plan de développement est en principe réexaminé au début de chaque législature.
 
-1
+<sup>2</sup> Le plan de développement définit les besoins en locaux et installations scolaires, en prenant notamment en compte les critères suivants :
 
-Section II
+- a. l'évolution de la population scolaire concernée,
+- b. l'accueil de jour des enfants au sens de la loi sur l'accueil de jour des enfants (LAJE)[^3], ainsi que
+- c. les perspectives et enjeux des développements régionaux et communaux.
 
-Directives et recommandations techniques
+<sup>3</sup> Le département, par la DGEO et les directions des établissements, participe aux discussions relatives au plan de développement et collabore à sa réalisation ainsi qu'à sa révision. Il s'assure de la concordance entre les besoins de l'école et la planification communale ou intercommunale au moyen d'un outil de planification des besoins mis à disposition par la DGEO. Celui-ci définit le programme type des locaux des écoles enfantines, primaires et secondaires et des installations sportives en fonction du nombre de classes.
 
-Art. 5
-1 Le Département de la formation et de la jeunesse établit des directives et recommandations
+###### Art. 5 Normes et recommandations
 
-techniques. Celles relatives aux installations sportives sont établies par le Département des
-institutions et des relations extérieures [B] .
+<sup>1</sup> Le département établit des normes au sens des articles 120 et suivants de la loi sur l'aménagement du territoire et des constructions (LATC)[^4] et 89 de son règlement d'application (RLATC)[^5], ainsi que de l'article 132, lettre b LEO[^1], par lesquelles sont précisés les standards minimaux en matière de constructions, d'installations et d'équipements scolaires. Il veille au respect des normes de construction en vigueur.
 
-2 Les directives sont impératives et doivent être respectées intégralement par les Autorités qui
+<sup>2</sup> Les normes relatives aux installations sportives sont établies par le département en charge de ce domaine.
 
-s'assurent à leur tour de leur respect par les mandataires.
+<sup>3</sup> Les autorités s'assurent du respect des normes par leurs mandataires.
 
-[B] Actuellement Département de l'économie et du sport
+<sup>4</sup> Le département met à disposition des autorités des recommandations en matière de conception pédagogique des espaces scolaires. L'objectif de ces recommandations est de faciliter les réflexions et de proposer des exemples de bonnes pratiques.
 
-Art. 6
-1 Les annexes au présent règlement fixent le programme type des locaux des écoles enfantines,
+<sup>5</sup> Ces normes et recommandations sont mises à disposition sous la forme de fiches par type de locaux. Elles sont réexaminées au début de chaque législature par une délégation paritaire Etat-Communes.
 
-primaires et secondaires et des installations sportives en fonction du nombre de classes.
-2 Les surfaces indiquées sont des minimums exigés.
+<sup>6</sup> Toute modification des normes établies par le département fait l'objet d'une consultation des communes par l'intermédiaire d'une délégation paritaire Etat-Communes.
 
-Section III
+<sup>7</sup> Les recommandations sont de nature évolutive et font l'objet de mises à jour régulières par le département.
 
-Commission consultative
+###### Art. 6 Affichage numérique
 
-Art. 7
-1 Une commission consultative permanente (ci-après : la commission) assiste les départements dans
+<sup>1</sup> Le département fixe les standards d'affichage numérique minimaux en lien avec les objectifs pédagogiques.
 
-l'étude des prescriptions relatives aux constructions scolaires et la résolution des problèmes généraux
-nés de leur application.
+<sup>2</sup> L'affichage numérique est à charge des communes pour un forfait de 2'500 francs au maximum, prévu pour une durée de 8 ans, par local équipé.
 
-Art. 8
+<sup>3</sup> Le montant du forfait est réexaminé au début de chaque législature par une délégation paritaire Etat-Communes.
 
-1
+###### Art. 7 Coordination entre les services cantonaux
 
-1 La commission est formée des membres suivants :
+<sup>1</sup> La DGEO se coordonne avec les services cantonaux concernés par l'application du présent règlement.
 
-1
+<sup>2</sup> Sont réservées les compétences en matière de délivrance de l'autorisation spéciale au sens de l'article 18.
 
--
+# Chapitre III Mise à disposition des locaux
 
-deux représentants de la Direction générale de l'enseignement obligatoire (Département de la
-formation, de la jeunesse et de la culture), dont un assume la présidence ;
+###### Art. 8 Priorité de l'enseignement durant le temps scolaire
 
--
+<sup>1</sup> Les infrastructures scolaires sont prioritairement réservées à l'enseignement et aux activités en lien avec celui-ci, conformément à l'article 27, alinéa 3 LEO.
 
-un représentant du Service immeubles, patrimoine et logistique ;
+<sup>2</sup> Les usages occasionnels de locaux pour l'enseignement ou des activités qui lui sont liées sont autorisés d'entente entre la direction de l'établissement et les autorités.
 
--
+<sup>3</sup> D'entente avec la direction, les autorités peuvent mettre les infrastructures scolaires à disposition pour un usage parascolaire. Certains locaux peuvent être mutualisés à la condition que l'usage scolaire reste prioritaire et que lesdits locaux soient adaptés.
 
-un représentant du Service de l'éducation physique et du sport ;
+<sup>4</sup> Pour une utilisation des locaux scolaires à des fins parascolaires, une convention peut être conclue entre les autorités et la direction de l'établissement.
 
--
+###### Art. 9 Utilisation des locaux scolaires par des tiers hors temps scolaire
 
-un représentant du Service de l'enseignement spécialisé et de l'appui à la formation (psychologues,
-psychomotriciens et logopédistes en milieu scolaire - office cantonal d'orientation scolaire et
-professionnelle) ;
+<sup>1</sup> Les autorités consultent la direction de l'établissement avant d'autoriser l'usage de locaux scolaires par des tiers.
 
--
+###### Art. 10 Indisponibilité des locaux
 
-un représentant de l'Office de l'accueil de jour des enfants ;
+<sup>1</sup> Les autorités informent dès que possible la direction de l'établissement de l'indisponibilité d'un local.
 
--
+<sup>2</sup> Elles conviennent avec la direction de l'établissement des modalités de son remplacement.
 
-un directeur d'établissement primaire et secondaire ;
+###### Art. 11 Travaux
 
--
+<sup>1</sup> Lors de la planification de travaux qui rendent l'utilisation de locaux ou installations difficile ou impossible en raison des nuisances occasionnées, les autorités en informent la direction de l'établissement.
 
-trois représentants des associations professionnelles et syndicats ;
+<sup>2</sup> Ces travaux sont exécutés dans la mesure du possible durant les périodes de vacances scolaires.
 
--
+###### Art. 12 Bons offices du département
 
-trois représentants de l'Union des communes vaudoises ;
+<sup>1</sup> En cas de désaccord concernant la mise à disposition des locaux, l'article 22 LEO s'applique.
 
-Modifié par le règlement du 15.01.2014 entré en vigueur le 01.01.2014
+# Chapitre IV Commission consultative
 
-2
+###### Art. 13 Commission consultative
 
--
+<sup>1</sup> Une commission consultative permanente (ci-après : la commission) assiste le département dans l'étude des prescriptions relatives aux constructions scolaires et la résolution des problèmes généraux nés de leur application.
 
-deux représentants de l'Association de communes vaudoises.
+<sup>2</sup> Elle étudie et propose toutes modifications du présent règlement et des normes et recommandations afférentes.
 
-2 Elle peut consulter, le cas échéant, des spécialistes.
-3 Les membres de la commission sont nommés par le Conseil d'Etat.
+###### Art. 14 Recommandations de la commission
 
-Art. 9
-1 La commission a pour mission :
+<sup>1</sup> Les recommandations de la commission sont présentées aux associations de communes.
 
--
+###### Art. 15 Composition
 
-de donner son avis sur tous les sujets que lui soumettent les départements;
+<sup>1</sup> La commission est formée des membres suivants :
 
--
+- a. deux représentants de la DGEO, dont un assume la présidence ;
+- b. un représentant de la Direction générale des immeubles et du patrimoine (DGIP) ;
+- c. un représentant du Service de l'éducation physique et du sport ;
+- d. un représentant de l'Office de l'accueil de jour des enfants ;
+- e. un représentant de l'établissement intercommunal de l'accueil parascolaire (EIAP) ;
+- f. un directeur d'établissement primaire ;
+- g. un directeur d'établissement secondaire ;
+- h. trois représentants des associations professionnelles et syndicats ;
+- i. trois représentants de l'Union des communes vaudoises ;
+- j. un représentant de l'Association de communes vaudoises.
 
-d'étudier et de proposer toutes modifications du présent règlement, des directives et
-recommandations techniques;
+<sup>2</sup> Les membres de la commission sont nommés par le Conseil d'Etat.
 
--
+# Chapitre V Procédures d'étude et d'autorisation
 
-d'assurer le suivi statistique des constructions scolaires.
+###### Art. 16 Élaboration d'un projet de construction
 
-Chapitre II
+<sup>1</sup> Lors de l'adoption ou de la modification de leur plan de développement tel que défini à l'article 4, les autorités informent la DGEO et la direction de l'établissement conformément à l'article. 27, alinéa 1 LEO[^1].
 
-Procédure d'étude et d'autorisation
+<sup>2</sup> Dès que leur intention de construire un nouveau bâtiment ou de rénover un bâtiment existant est connue, les autorités en informent la DGEO et la direction d'établissement.
 
-Art. 10
-1 Les deux départements concernés sont à disposition pour conseiller le maître de l'ouvrage en matière
+<sup>3</sup> Les phases successives d'un projet de construction scolaire sont la planification, la programmation, le projet, la réalisation, l'évaluation et l'exploitation.
 
-de choix du terrain, de programme ou d'avant-projet.
+<sup>4</sup> La DGEO et la direction de l'établissement sont consultées à chacune des phases du projet.
 
-Art. 11
-1 Le choix des mandataires se fait conformément à la législation sur les marchés publics.
+###### Art. 17 Collaboration entre l'État et le maître de l'ouvrage
 
-Art. 12
-1 Le projet définitif suit la procédure prévue dans la loi du 4 décembre 1985 sur l'aménagement du
+<sup>1</sup> Le département, par la DGEO, et les autres services concernés sont à disposition pour conseiller le maître de l'ouvrage en matière de choix du terrain, de programme ou d'avant-projet.
 
-territoire et les constructions (LATC, RSV 6.6) [C] .
+###### Art. 18 Autorisation spéciale
 
-2 Le Département de la formation et de la jeunesse délivre l'autorisation spéciale au sens des articles
+<sup>1</sup> Le projet définitif suit la procédure prévue dans la LATC[^4].
 
-120 et suivants LATC. Il peut l'assortir de conditions. Pour les constructions sportives, le préavis du
-Département des institutions et des relations extérieures [B] est requis.
-[B] Actuellement Département de l'économie et du sport
+<sup>2</sup> La DGEO délivre l'autorisation spéciale prévue à l'article 120 LATC et à l'article 89 RLATC[^5] et à son annexe II.
 
-[C] Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
+<sup>3</sup> Il peut assortir l'autorisation spéciale de conditions.
 
-Art. 13
-1 Dans le cadre de la procédure du permis d'habiter ou d'utiliser à l'issue des travaux, le Département de
+<sup>4</sup> Pour les constructions sportives scolaires, le préavis du département en charge de ce domaine est requis.
 
-la formation et de la jeunesse procède à la reconnaissance et au contrôle de conformité aux directives
-émises par les départements concernés. Il collabore avec le Département des institutions et des
-relations extérieures [B] pour les installations sportives.
-2 Les départements peuvent déléguer cette compétence à l'un de leurs services.
-3 Les plans d'exécution à échelle réduite et le décompte final résumé des travaux sont transmis au
+###### Art. 19 Réalisation
 
-Département de la formation et de la jeunesse à fin de statistiques.
+<sup>1</sup> La responsabilité de la réalisation est du ressort de l'autorité en charge de la construction, qui conduit toutes les procédures nécessaires, notamment celles relatives à l'obtention des crédits d'ouvrages ainsi que celles relatives aux appels d'offres et aux adjudications.
 
-3
+<sup>2</sup> En cas de modifications apportées en cours de réalisation touchant la finalité globale du projet définie au terme de la phase de programmation, la DGEO est immédiatement avertie.
 
-[B] Actuellement Département de l'économie et du sport
+<sup>3</sup> Les représentants de l'administration cantonale qui ont délivré l'autorisation spéciale ont en tout temps accès au chantier en vertu de l'article 78 RLATC.
 
-Chapitre III
+###### Art. 20 Fin des travaux, autorisation d'utiliser
 
-Dispositions transitoires et finales
+<sup>1</sup> Lors de la visite à la fin du chantier, la DGEO établit la conformité de la construction à l'autorisation spéciale de construire et aux normes de construction sécurité et hygiène en vigueur, de façon à permettre à la commune d'octroyer le permis d'utiliser, conformément à l'article 79 RLATC[^5].
 
-Art. 14
-1 Le règlement du 18 juin 1993 sur les constructions scolaires primaires et secondaires est abrogé.
+###### Art. 21 Statistiques des coûts de constructions
 
-Art. 15
-1 Le Conseil d'Etat précise par voie d'arrêté les dispositions qui restent applicables pendant la durée du
+<sup>1</sup> Les autorités transmettent au département aux fins de statistiques un rapport final comportant les plans révisés à échelle réduite, le calcul du volume selon la norme SIA 416 (édition 2003), le décompte final résumé ainsi que tous les éléments qui attestent de la conformité de l'ouvrage à la sécurité.
 
-décret réglant le financement des tâches transférées dans le cadre du projet EtaCom.
+<sup>2</sup> Sur cette base, le département assure le suivi statistique des constructions scolaires et publie régulièrement les informations fournies par les maîtres d'ouvrage.
 
-Art. 16
-1 Le Département de la formation et de la jeunesse est chargé de l'exécution du présent règlement qui
+# Chapitre VI Dispositions transitoires et finales
 
-entre immédiatement en vigueur.
+###### Art. 22 Abrogation
 
-Annexes
-1. pdf-400.01.3.annexe
+<sup>1</sup> Le règlement du 14 août 2000 sur les constructions scolaires primaires et secondaires (RCSPS), ainsi que ses annexes, est abrogé.
 
-4
+###### Art. 23 Entrée en vigueur
 
-pdf-400.01.3.annexe
+<sup>1</sup> Le Département de la formation, de la jeunesse et de la culture est chargé de l'exécution du présent règlement qui entre en vigueur le 5 mai 2020.
 
-Annexe 1
-
-2
-
-Annexe 2
-
-3
-
-4
-
-Annexe 3
-
-5
-
-6
+[^1]: Loi du 07.06.2011 sur l'enseignement obligatoire (BLV 400.02)
+[^2]: Règlement du 02.07.2012 d'application de la loi du 07.06.2011 sur l'enseignement obligatoire (BLV 400.02.1)
+[^3]: Loi du 20.06.2006 sur l'accueil de jour des enfants (BLV 211.22)
+[^4]: Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
+[^5]: Règlement d'application du 19.09.1986 de la loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11.1)
