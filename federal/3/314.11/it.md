@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/93"
 title: "Ordinanza del 16 gennaio 2019 concernente le multe disciplinari (OMD)"
 short: "OMD"
 lang: "it"
-version: "2020-04-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20200417/it/pdf-a/fedlex-data-admin-ch-eli-cc-2019-93-20200417-it-pdf-a.pdf"
+version: "2020-05-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20200505/it/pdf-a/fedlex-data-admin-ch-eli-cc-2019-93-20200505-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente le multe disciplinari
 314.11
 
 (OMD)
-del 16 gennaio 2019 (Stato 17 aprile 2020)
+del 16 gennaio 2019 (Stato 5 maggio 2020)
 
 Il Consiglio federale svizzero,
 visti gli articoli 5 capoverso 1 e 15 della legge del 18 marzo 20161 sulle multe
@@ -2749,7 +2749,8 @@ e munizioni (art. 34 cpv. 1 lett. n LArm)
 
 Aggiornato dalla correzione del 19 nov. 2019 (RU 2019 3681), dai n. II delle O del
 27 mar. 2020 (RU 2020 1101), del 1° apr. 2020 (RU 2020 1137) e del 16 apr. 2020,
-in vigore dal 17 apr. 2020 (RU 2020 1245).
+in vigore dal 17 apr. 2020 (RU 2020 1245). La correzione del 5 mag. 2020 concerne
+soltanto il testo francese (RU 2020 1489).
 RS 142.20
 RS 142.31
 RS 241
