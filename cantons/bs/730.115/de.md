@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "730.115"
 title: "Ausführungsbestimmungen zur Bau- und Planungsverordnung"
 lang: "de"
-version: "2020-01-09"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/730.115/versions/4754/show_as_json"
+version: "2020-05-05"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/730.115/versions/4887/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4458"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsbestimmungen zur Bau- und Planungsverordnung[^1]
 
 (ABPV)
 
-Vom 29. März 2018 (Stand 9. Januar 2020)
+Vom 29. März 2018 (Stand 5. Mai 2020)
 
 Das Bau- und Gastgewerbeinspektorat des Kantons Basel-Stadt,
 
@@ -257,7 +257,7 @@ beschliesst:
 
 <sup>1</sup> Sämtliche Formulare sowie die Pläne und Beilagen in allen Baubegehrensdossiers müssen vollständig ausgefüllt und unterzeichnet sein.
 
-<sup>2</sup> Ein Baubegehrensdossier muss das Originalformular, eine Situationsgrundlage für Baubegehren sowie die Pläne und Beilagen mit Originalunterschriften enthalten. Für die weiteren Baubegehrensdossiers können Kopien verwendet werden.
+<sup>2</sup> Ein Baubegehrensdossier muss das Originalformular, einen «ÖREB-Katasterauszug mit Anhang A: Zusatzinformationen für Baubegehren» sowie die Pläne und Beilagen mit Originalunterschriften enthalten. Für die weiteren Baubegehrensdossiers können Kopien verwendet werden. \*
 
 ###### § 22 Notwendige Unterschriften
 
@@ -269,19 +269,19 @@ beschliesst:
 
 ###### § 23 Situationsgrundlagen
 
-<sup>1</sup> Dem Baubegehren ist das Dokument «Situationsgrundlagen für Baugehren» des Grundbuch- und Vermessungsamtes im Original, Ausdruck maximal 3 Monate alt, beizulegen. Auf diesem Dokument dürfen keine Eintragungen vorgenommen werden.
+<sup>1</sup> Dem Baubegehren ist ein «ÖREB-Katasterauszug mit Anhang A: Zusatzinformationen für Baubegehren» als Ausdruck, maximal 3 Monate alt, beizulegen. \*
 
 <sup>2</sup> … \*
 
-<sup>3</sup> Neue Hausnummerierungen und Änderungen von Hausnummern sind vor der Eingabe des Baubegehrens beim Grundbuch- und Vermessungsamt zu beantragen. \*
+<sup>3</sup> Hausnummern für Neubauten und Änderungen von Hausnummern sind vor der Eingabe des Baubegehrens beim Grundbuch- und Vermessungsamt zu beantragen. \*
 
 <sup>4</sup> Änderungen von Hausnummern aufgrund von Projektänderungen, Unterteilungen oder Zusammenlegungen von Bauten sowie aufgrund von Grenzmutationen und Strassenumbenennungen kann das Grundbuch- und Vermessungsamt anordnen. \*
 
 <sup>5</sup> Die Grundeigentümerinnen und Grundeigentümer tragen die Kosten für die von ihnen verursachten Änderungen der Hausnummerierung. \*
 
-###### § 24 Kopie des Situationsplans 1:500 aus den Situationsgrundlagen
+###### § 24 Einzeichnung projektiertes Bauvorhaben \*
 
-<sup>1</sup> Jedes Baubegehrensdossier muss eine Kopie des Situationsplanes 1:500 aus den Situationsgrundlagen enthalten, auf welchem das projektierte Bauvorhaben eingezeichnet ist und vermasst sein muss. Dabei bedeutet:
+<sup>1</sup> Jedes Baubegehrensdossier muss einen «ÖREB-Katasterauszug mit Anhang A: Zusatzinformationen für Baubegehren» enthalten. Auf dem Situationsplan ist das projektierte Bauvorhaben einzuzeichnen und zu vermassen. Dabei bedeutet: \*
 
 - a) rot: zwei- und mehrgeschossige Bauten;
 - b) orange: erdgeschossige Bauten und Terrassen;
@@ -292,7 +292,7 @@ beschliesst:
 
 <sup>2</sup> Grenz- und Servitutlinien müssen sichtbar bleiben.
 
-<sup>3</sup> Auf dem Situationsplan aus den Situationsgrundlagen sind insbesondere Gebäude, Anbauten und Grenzabstände zu vermassen (Fertigmasse). Antennen sind mit den Achsen auf dem Gebäude sowie gegenüber den Baulinien und Parzellengrenzen, resp. Gebäudehauptfassaden zu definieren und zu vermassen.
+<sup>3</sup> Auf dem Situationsplan aus dem «ÖREB-Katasterauszug mit Anhang A: Zusatzinformationen für Baubegehren» sind insbesondere Gebäude, Anbauten und Grenzabstände zu vermassen (Fertigmasse). Antennen sind mit den Achsen auf dem Gebäude sowie gegenüber den Baulinien und Parzellengrenzen, resp. Gebäudehauptfassaden zu definieren und zu vermassen. \*
 
 ###### § 25 Inhalt der Pläne und Beilagen
 
@@ -657,6 +657,12 @@ KB 25.04.2018
 | 16.12.2019 | 09.01.2020 | § 7 Abs. 6 | eingefügt | KB 04.01.2020 |
 | 16.12.2019 | 09.01.2020 | § 14 Abs. 1, lit. r) | geändert | KB 04.01.2020 |
 | 16.12.2019 | 09.01.2020 | § 14 Abs. 1, lit. s) | eingefügt | KB 04.01.2020 |
+| 03.04.2020 | 05.05.2020 | § 21 Abs. 2 | geändert | KB 25.04.2020 |
+| 03.04.2020 | 05.05.2020 | § 23 Abs. 1 | geändert | KB 25.04.2020 |
+| 03.04.2020 | 05.05.2020 | § 23 Abs. 3 | geändert | KB 25.04.2020 |
+| 03.04.2020 | 05.05.2020 | § 24 | Titel geändert | KB 25.04.2020 |
+| 03.04.2020 | 05.05.2020 | § 24 Abs. 1 | geändert | KB 25.04.2020 |
+| 03.04.2020 | 05.05.2020 | § 24 Abs. 3 | geändert | KB 25.04.2020 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -672,10 +678,16 @@ KB 25.04.2018
 | § 7 Abs. 6 | 16.12.2019 | 09.01.2020 | eingefügt | KB 04.01.2020 |
 | § 14 Abs. 1, lit. r) | 16.12.2019 | 09.01.2020 | geändert | KB 04.01.2020 |
 | § 14 Abs. 1, lit. s) | 16.12.2019 | 09.01.2020 | eingefügt | KB 04.01.2020 |
+| § 21 Abs. 2 | 03.04.2020 | 05.05.2020 | geändert | KB 25.04.2020 |
+| § 23 Abs. 1 | 03.04.2020 | 05.05.2020 | geändert | KB 25.04.2020 |
 | § 23 Abs. 2 | 05.03.2019 | 01.04.2019 | aufgehoben | KB 23.03.2019 |
 | § 23 Abs. 3 | 05.03.2019 | 01.04.2019 | geändert | KB 23.03.2019 |
+| § 23 Abs. 3 | 03.04.2020 | 05.05.2020 | geändert | KB 25.04.2020 |
 | § 23 Abs. 4 | 05.03.2019 | 01.04.2019 | eingefügt | KB 23.03.2019 |
 | § 23 Abs. 5 | 05.03.2019 | 01.04.2019 | eingefügt | KB 23.03.2019 |
+| § 24 | 03.04.2020 | 05.05.2020 | Titel geändert | KB 25.04.2020 |
+| § 24 Abs. 1 | 03.04.2020 | 05.05.2020 | geändert | KB 25.04.2020 |
+| § 24 Abs. 3 | 03.04.2020 | 05.05.2020 | geändert | KB 25.04.2020 |
 
 [^1]: Vom Bau- und Verkehrsdepartement genehmigt am 29. März 2018.
 [^2]: SG 730.110
