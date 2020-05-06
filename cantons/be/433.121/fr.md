@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "433.121"
 title: "Mittelschulverordnung"
 lang: "fr"
-version: "2018-10-01"
-source: "https://www.lexfind.ch/tolv/131682/fr"
+version: "2020-05-07"
+source: "https://www.lexfind.ch/tolv/188265/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23415"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur les écoles moyennes (OEM)
-du 07.11.2007 (état au 01.10.2018)
+du 07.11.2007 (état au 07.05.2020)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 69 de la loi du 27 mars 2007 sur les écoles moyennes (LEM) 1),
@@ -419,7 +419,7 @@ L’admission à une formation en école de culture générale sanctionnée par 
 certificat d’école de culture générale est subordonnée, dans la partie germanophone du canton, à une recommandation de l’école obligatoire, et dans la partie francophone du canton, à une évaluation de l’école obligatoire, ou à un examen, ou à une formation préalable reconnue. *
 2
 
-Si le Conseil-exécutif a décidé de limiter les admissions et que les élèves recommandés ne puissent pas tous être acceptés, un examen a lieu pour l’ensemble des candidats et candidates.
+Si le Conseil-exécutif a décidé de limiter les admissions et que les élèves re commandés ne puissent pas tous être acceptés, un examen a lieu pour l’ensemble des candidats et candidates.
 3
 
 L’admission à la filière de maturité spécialisée est subordonnée aux notes du
@@ -853,7 +853,7 @@ Les membres des directions d’école responsables pour les formations cantonale
 forment la Conférence des directions d’école de culture générale (CDECG).
 2
 
-La Conférence des directions d’école de culture générale se dote d’un règle ment interne. Celui-ci est approuvé par l’Office de l’enseignement secondaire
+La Conférence des directions d’école de culture générale se dote d’un règlement interne. Celui-ci est approuvé par l’Office de l’enseignement secondaire
 du 2e degré et de la formation professionnelle.
 Art. 43
 2 Tâches
@@ -896,7 +896,7 @@ Commissions scolaires
 1 Composition et organisation
 1
 La composition des commissions scolaires s’inspire, pour l’ensemble du canton, de la représentation proportionnelle au Grand Conseil et tient compte
-d’une représentation équilibrée des hommes et des femmes, de la zone de re crutement des écoles, ainsi que des particularités régionales.
+d’une représentation équilibrée des hommes et des femmes, de la zone de recrutement des écoles, ainsi que des particularités régionales.
 2
 
 Le nombre de commissions scolaires, leurs compétences et le nombre de
@@ -991,7 +991,7 @@ Les enseignants et enseignantes spécialisés dans une discipline et leurs homol
 2
 
 Le collège cantonal est subordonné à la Conférence des directions de gymnase. Il la conseille sur toutes les questions relatives à l’enseignement de la
-discipline considérée et contribue à la mise en œuvre des plans d’études can tonaux.
+discipline considérée et contribue à la mise en œuvre des plans d’études cantonaux.
 Art. 49
 Fonction de maître ou de maîtresse de classe
 1
@@ -1738,36 +1738,38 @@ Ordonnance de Direction
 1
 La Direction de l’instruction publique règle par voie d’ordonnance
 a
-b
-c
-
-d
-e
-f*
-g
-h
-i
-k
-l
 
 l’admission aux formations gymnasiales ainsi que la sélection en fonction
 des aptitudes, les promotions et les possibilités de redoublement,
+b
 l’admission aux formations en école de culture générale ainsi que la sélection en fonction des aptitudes, les promotions et les possibilités de redoublement,
+c
 l’admission aux autres formations générales débouchant sur des titres de
 fin d’études reconnus et aux formations spéciales préparant à l’entrée
 dans des filières de hautes écoles déterminées ainsi que la procédure
 d’examen,
+d
 les examens de maturité,
+e
 les examens finaux des formations en école de culture générale,
-l’organisation de l'examen complémentaire en vue de l’admission dans les
+f * l’organisation de l'examen complémentaire en vue de l’admission dans les
 hautes écoles universitaires pour les titulaires d’un certificat de maturité
 professionnelle ou d’un certificat de maturité spécialisée,
+g
 les mesures d’appui et de soutien,
+h
 les détails relatifs à l’enseignement,
+i
 les absences et les dispenses,
+k
 le financement de cantines et d’internats de même que les indicateurs
 correspondants ainsi que
+l
 les indemnités et les frais.
+2
+En outre, la Direction de l’instruction publique et de la culture règle par voie
+d’ordonnance les dérogations à la présente ordonnance, en particulier aux articles 17 et 28, qui sont nécessaires pour les filières de formation en raison de
+la pandémie de coronavirus. *
 
 33
 
@@ -1815,7 +1817,7 @@ Ordonnance du 27 novembre 2002 sur l’organisation et les tâches de la
 Direction de l’instruction publique (Ordonnance d’organisation INS, OO
 INS):1)
 Ordonnance du 22 février 1995 fixant les émoluments de l’administration
-cantonale (Ordonnance sur les émoluments; OEmo):2)
+cantonale (Ordonnance sur les émoluments; OEmo): 2)
 Ordonnance du 23 mai 2001 sur les écolages (OE):3)
 
 RSB 152.221.181
@@ -1832,7 +1834,7 @@ Abrogée, actuellement O du 10.1.2013 sur l'école obligatoire (OEO); RSB 432.21
 
 Ordonnance du 28 mars 2007 sur le statut du corps enseignant (OSE): 4)
 Ordonnance du 4 août 1993 sur l’école obligatoire (OEO): 2)
-Ordonnance du 9 novembre 2005 sur la formation professionnelle, la formation continue et l’orientation professionnelle (OFOP):3)
+Ordonnance du 9 novembre 2005 sur la formation professionnelle, la formation continue et l’orientation professionnelle (OFOP): 3)
 Ordonnance du 5 avril 2006 sur l’octroi de subsides de formation (OSF): 4)
 
 Art. 94
@@ -1868,7 +1870,7 @@ sont effectués le 1er janvier 2012.
 T2 Dispositions transitoires de la modification du 21.05.2014 *
 Art. T2-1 *
 1
-Les commissions scolaires du Seeland Gymnasium Biel, du Gymnase français de Bienne, du Gymnase de la rue des Alpes, du Gymnasium Thun-Scha dau et du Gymnasium Seefeld sont dissoutes au 31 juillet 2014.
+Les commissions scolaires du Seeland Gymnasium Biel, du Gymnase français de Bienne, du Gymnase de la rue des Alpes, du Gymnasium Thun-Schadau et du Gymnasium Seefeld sont dissoutes au 31 juillet 2014.
 
 4)
 2)
@@ -1887,7 +1889,7 @@ RSB 438.312
 2
 
 Les commissions scolaires du Gymnasium Biel-Seeland, du Gymnase français de Bienne et du Gymnasium Thun sont nommées pour la première fois
-conformément à la présente modification au 1 er août 2014. La durée du premier
+conformément à la présente modification au 1er août 2014. La durée du premier
 mandat est fixée à un an. Le renouvellement de ce mandat au 1 er août 2015
 n'est pas pris en compte dans le calcul du nombre maximal de mandats défini
 à l'article 2, alinéa 2. En revanche, les renouvellements de mandats exercés
@@ -2797,6 +2799,10 @@ Entrée en vigueur
 01.10.2018
 01.10.2018
 
+06.05.2020
+
+07.05.2020
+
 Elément
 
 Modification
@@ -2827,6 +2833,7 @@ Titre T4
 Art. T4-1
 Art. A1-1 al. 1, Tableau, "Oberland"
 / "Formations"
+Art. 88 al. 2
 
 modifié
 
@@ -2881,6 +2888,10 @@ modifié
 18-059
 18-059
 18-059
+
+introduit
+
+20-047
 
 43
 
@@ -3293,8 +3304,8 @@ modifié
 introduit
 introduit
 abrogé
-modifié
 titre modifié
+modifié
 modifié
 introduit
 introduit
@@ -3382,6 +3393,7 @@ Art. 83 al. 1
 Art. 84 al. 2
 Art. 84 al. 2
 Art. 88 al. 1, f
+Art. 88 al. 2
 Titre T1
 Art. T1-1
 Titre T2
@@ -3392,7 +3404,6 @@ Titre T4
 Art. T4-1
 Titre A1
 Art. A1-1
-Art. A1-1 al. 1, Tableau, "Berne-Mittelland" / "Formations"
 
 15.02.2017
 05.07.2017
@@ -3424,6 +3435,7 @@ Art. A1-1 al. 1, Tableau, "Berne-Mittelland" / "Formations"
 21.09.2011
 15.02.2017
 15.02.2017
+06.05.2020
 21.09.2011
 21.09.2011
 21.05.2014
@@ -3434,7 +3446,6 @@ Art. A1-1 al. 1, Tableau, "Berne-Mittelland" / "Formations"
 22.08.2018
 15.02.2017
 21.05.2014
-15.02.2017
 
 Entrée en vigueur
 01.08.2017
@@ -3467,6 +3478,7 @@ Entrée en vigueur
 01.01.2012
 01.08.2017
 01.08.2017
+07.05.2020
 01.01.2012
 01.01.2012
 01.08.2014
@@ -3477,7 +3489,6 @@ Entrée en vigueur
 01.10.2018
 01.08.2017
 01.08.2014
-01.08.2017
 
 Modification
 
@@ -3521,7 +3532,7 @@ introduit
 introduit
 introduit
 introduit
-modifié
+introduit
 modifié
 modifié
 
@@ -3555,6 +3566,7 @@ modifié
 11-108
 17-010
 17-010
+20-047
 11-108
 11-108
 14-52
@@ -3565,7 +3577,6 @@ modifié
 18-059
 17-010
 14-52
-17-010
 
 433.121
 
@@ -3585,6 +3596,7 @@ Entrée en vigueur
 01.08.2017
 
 Art. A1-1 al. 1, Tableau, "Berne-Mittelland" / "Formations"
+Art. A1-1 al. 1, Tableau, "Berne-Mittelland" / "Formations"
 Art. A1-1 al. 1, Tableau, "Berne-Mittelland" / "Ecoles"
 Art. A1-1 al. 1, Tableau, "Berne-Mittelland" / "Formations"
 Art. A1-1 al. 1, Tableau, "BienneSeeland" / "Formations"
@@ -3601,6 +3613,14 @@ Art. A1-2 al. 1, f
 Art. A1-2 al. 1, g
 Art. A1-2 al. 1, k
 Art. A1-2 al. 1, l
+
+modifié
+
+17-010
+
+15.02.2017
+
+01.08.2017
 
 modifié
 
