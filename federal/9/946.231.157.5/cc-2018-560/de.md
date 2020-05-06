@@ -4,8 +4,8 @@ sr: "946.231.157.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/560"
 title: "Verordnung vom 17. Oktober 2018 über Massnahmen gegenüber Myanmar"
 lang: "de"
-version: "2019-05-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/560/20190521/de/pdf-a/fedlex-data-admin-ch-eli-cc-2018-560-20190521-de-pdf-a.pdf"
+version: "2020-05-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/560/20200507/de/pdf-a/fedlex-data-admin-ch-eli-cc-2018-560-20200507-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.157.5
 
-vom 17. Oktober 2018 (Stand am 21. Mai 2019)
+vom 17. Oktober 2018 (Stand am 7. Mai 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -85,10 +85,9 @@ Unternehmen und Organisationen, die sich im Eigentum oder unter Kontrolle der na
 
 sonen, Unternehmen und Organisationen Gelder zu überweisen oder Gelder und
 wirtschaftliche Ressourcen sonst wie direkt oder indirekt zur Verfügung zu stellen.
-3 Das
-
-Staatssekretariat für Wirtschaft (SECO) kann, nach Rücksprache mit den
+3 Das Staatssekretariat für Wirtschaft (SECO) kann, nach Rücksprache mit den
 zuständigen Stellen des Eidgenössischen Departements für auswärtige Angelegenheiten (EDA) und des Eidgenössischen Finanzdepartements, Zahlungen aus gesperrten Konten, Übertragungen gesperrter Vermögenswerte sowie die Freigabe gesperrter wirtschaftlicher Ressourcen ausnahmsweise bewilligen zur:
+
 a.
 
 Vermeidung von Härtefällen;
@@ -158,9 +157,8 @@ zur Verwendung in Myanmar sind verboten.
 tungen, Vermittlungsdienste oder technische Hilfe im Zusammenhang mit militärischen Aktivitäten in Myanmar sowie mit dem Verkauf, der Lieferung, der Ausfuhr,
 der Durchfuhr, der Herstellung, der Instandhaltung und der Verwendung von Gütern
 nach den Absätzen 1 und 2, ist verboten.
-4 Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA Ausnah-
+4 Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA Ausnahmen von den Verboten nach den Absätzen 1–3 bewilligen für:
 
-men von den Verboten nach den Absätzen 1–3 bewilligen für:
 a.
 
 nichtletale militärische Ausrüstung oder nichtletale Güter nach Anhang 2,
@@ -329,8 +327,8 @@ Meldepflichten
 lichen Ressourcen wissen, von denen anzunehmen ist, dass sie unter die Sperrung
 nach Artikel 2 Absatz 1 fallen, müssen dies dem SECO unverzüglich melden.
 2 Die Meldungen müssen die Namen der Begünstigten sowie Gegenstand und Wert
-
 der gesperrten Gelder und wirtschaftlichen Ressourcen enthalten.
+
 Art. 11
 
 Strafbestimmungen
@@ -390,10 +388,10 @@ Organisationen, gegen die sich die Finanzsanktionen richten
 
 8
 
-Dieser Anhang wird in der AS nicht veröffentlicht (AS 2019 227 1569). Sein Inhalt kann
-beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder unter
-www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos > Sanktionsmassnahmen eingesehen
-werden.
+Dieser Anhang wird in der AS nicht veröffentlicht (AS 2019 227 1569, 2020 1497).
+Sein Inhalt kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt
+oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit >
+Exportkontrollen und Sanktionen > Sanktionen/Embargos > Sanktionsmassnahmen eingesehen werden.
 
 7
 
@@ -620,17 +618,5 @@ Software, die allgemein zugänglich ist.
 946.231.157.5
 
 12
-
-Aussenhandel
-
-Massnahmen gegenüber Myanmar. V
-
-946.231.157.5
-
-13
-
-946.231.157.5
-
-14
 
 Aussenhandel

@@ -4,15 +4,15 @@ sr: "946.231.157.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/560"
 title: "Ordonnance du 17 octobre 2018 instituant des mesures à l'encontre du Myanmar"
 lang: "fr"
-version: "2019-05-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/560/20190521/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2018-560-20190521-fr-pdf-a.pdf"
+version: "2020-05-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/560/20200507/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2018-560-20200507-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.157.5
 Ordonnance
 instituant des mesures à l’encontre du Myanmar
-du 17 octobre 2018 (Etat le 21 mai 2019)
+du 17 octobre 2018 (Etat le 7 mai 2020)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)2,
@@ -147,7 +147,7 @@ utilisés à des fins de répression interne
 toute sorte, y compris les armes et les munitions, les véhicules et les équipements
 2
 
-Mesures à l'encontre du Myanmar. O
+Mesures à l’encontre du Myanmar. O
 
 946.231.157.5
 
@@ -201,7 +201,6 @@ Interdictions concernant les équipements, technologies et logiciels
 destinés à être utilisés pour la surveillance
 
 1 La vente, la livraison, l’exportation et le transit des équipements, technologies et
-
 logiciels visés à l’annexe 3, et pouvant servir à la surveillance ou à l’interception
 d’Internet ou des communications téléphoniques, à destination de personnes ou
 d’entités au Myanmar ou destinés à un usage au Myanmar sont interdits.
@@ -249,10 +248,10 @@ b.
 les biens sont destinés à un utilisateur final militaire, à la police des frontières ou à l’armée du Myanmar.
 
 2 La fourniture de services de toutes sortes, y compris les services financiers, les
-
 services de courtage et l’assistance technique en rapport avec la vente, la livraison,
 l’exportation, le transit, la mise à disposition, la fabrication, l’entretien ou
 l’utilisation des biens visés à l’al. 1, est interdite.
+
 Art. 7
 
 Interdiction d’honorer certaines créances
@@ -294,7 +293,7 @@ Coopération économique > Contrôles à l’exportation et sanctions > Produits
 biens militaires spécifiques > Bases légales et listes des biens.
 RO 2006 2759, 2008 4549, 2012 2885
 
-Mesures à l'encontre du Myanmar. O
+Mesures à l’encontre du Myanmar. O
 
 Art. 8
 
@@ -327,7 +326,6 @@ Contrôle et exécution
 
 SEM surveille l’exécution de l’interdiction d’entrée et de transit prévue à
 l’art. 3.
-
 3 Le contrôle à la frontière incombe à l’Administration fédérale des douanes.
 4 Sur instruction du SECO, les autorités compétentes prennent les mesures néces-
 
@@ -342,8 +340,8 @@ Déclaration obligatoire
 connaissance de ressources économiques dont il faut admettre qu’ils sont soumis au
 gel des avoirs et des ressources économiques prévu à l’art. 2, al. 1, doivent les déclarer sans délai au SECO.
 2 La déclaration doit mentionner le nom du bénéficiaire, l’objet et la valeur des
-avoirs et des ressources économiques gelés.
 
+avoirs et des ressources économiques gelés.
 Art. 11
 
 Dispositions pénales
@@ -400,7 +398,7 @@ La présente ordonnance entre en vigueur le 17 octobre 2018 à 18 heures.
 
 [RO 2006 2759, 2008 4549, 2012 2885]
 
-Mesures à l'encontre du Myanmar. O
+Mesures à l’encontre du Myanmar. O
 
 946.231.157.5
 Annexe 19
@@ -412,8 +410,8 @@ par les sanctions financières
 
 9
 
-Non publiée au RO (RO 2019 227 1569). Le texte de l’annexe peut être commandé au
-SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur
+Non publiée au RO (RO 2019 227 1569, 2020 1497). Le texte de l’annexe peut être
+commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur
 www.seco.admin.ch > Economie extérieure et Coopération économique > Relations économiques > Contrôles à l’exportation et sanction > Sanctions/Embargos > Sanctions de la
 Suisse.
 
@@ -479,7 +477,7 @@ L’annexe 3 de l’OCB peut être consultée sur www.seco.admin.ch > Économie 
 et Coopération économique > Contrôles à l’exportation et sanctions > Produits industriels
 et biens militaires spécifiques > Bases légales et listes des biens.
 
-Mesures à l'encontre du Myanmar. O
+Mesures à l’encontre du Myanmar. O
 
 d.
 e.
@@ -598,7 +596,7 @@ Message System; service de messages courts), GSM (Global System for Mobile Commu
 par paquets), UMTS (Universal Mobile Telecommunication System; système
 universel de télécommunications mobiles), CDMA (Code Division Multiple
 
-Mesures à l'encontre du Myanmar. O
+Mesures à l’encontre du Myanmar. O
 
 946.231.157.5
 
