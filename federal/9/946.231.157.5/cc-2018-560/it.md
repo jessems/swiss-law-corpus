@@ -4,15 +4,15 @@ sr: "946.231.157.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/560"
 title: "Ordinanza del 17 ottobre 2018 che istituisce provvedimenti nei confronti del Myanmar"
 lang: "it"
-version: "2019-05-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/560/20190521/it/pdf-a/fedlex-data-admin-ch-eli-cc-2018-560-20190521-it-pdf-a.pdf"
+version: "2020-05-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/560/20200507/it/pdf-a/fedlex-data-admin-ch-eli-cc-2018-560-20200507-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.157.5
 Ordinanza
 che istituisce provvedimenti nei confronti del Myanmar
-del 17 ottobre 2018 (Stato 21 maggio 2019)
+del 17 ottobre 2018 (Stato 7 maggio 2020)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -138,7 +138,6 @@ Myanmar o per un uso in Myanmar, di materiale d’armamento d’ogni genere, com
 Myanmar o per un uso in Myanmar, dei beni di cui all’allegato 2, che possono essere
 utilizzati per la repressione interna.
 3 Sono vietati la fornitura di servizi di ogni genere, compresi i servizi finanziari, i
-
 servizi di mediazione o la messa a disposizione di assistenza tecnica in relazione con
 
 2
@@ -186,6 +185,7 @@ Divieti concernenti le apparecchiature, la tecnologia e i software a
 fine di ispezione
 
 1 Sono vietati la vendita, la fornitura, l’esportazione e il transito, a destinazione di
+
 persone o organizzazioni in Myanmar o per un uso in Myanmar, di apparecchiature,
 tecnologie o software di cui all’allegato 3 destinati a operare controlli o intercettazioni sulle comunicazioni via Internet o telefoniche.
 2È
@@ -199,7 +199,6 @@ o l’aggiornamento di beni di cui al capoverso 1.
 
 cazioni telefoniche o via Internet a persone o organizzazioni in Myanmar o a qualsiasi persona o entità che agisce per loro conto.
 4 La SECO autorizza deroghe ai divieti di cui ai capoversi 1–3 procedendo secondo
-
 l’articolo 27 dell’ordinanza del 3 giugno 20164 sul controllo dei beni a duplice
 impiego (OBDI), purché sia accertato che i beni e i servizi interessati non siano
 utilizzati per il controllo o l’intercettazione sulle comunicazioni via Internet o telefoniche.
@@ -233,10 +232,10 @@ siano destinati a un utilizzatore finale militare, alla guardia di frontiera o a
 forze armate del Myanmar.
 
 2 Sono vietati la fornitura di servizi di ogni genere, compresi i servizi finanziari, i
-
 servizi di mediazione e l’assistenza tecnica concernenti la vendita, la fornitura,
 l’esportazione, il transito, la messa a disposizione, la fabbricazione, la manutenzione
 o l’impiego di beni di cui al capoverso 1.
+
 Art. 7
 
 Divieto di soddisfare determinati crediti
@@ -270,7 +269,6 @@ Divieto concernente determinati servizi di formazione
 
 die di frontiera del Myanmar nonché la cooperazione militare con esse.
 2 Il divieto di cui al capoverso 1 non vale per la formazione e la collaborazione al
-
 fine di sostenere il rispetto dei principi democratici, dello Stato di diritto, del diritto
 internazionale inclusa la legislazione internazionale sui diritti umani in Myanmar.
 
@@ -380,11 +378,11 @@ soggette alle sanzioni finanziarie
 
 8
 
-Non è pubblicato nella RU (RU 2019 227 1569). È possibile ordinarne il contenuto presso
-il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al
-seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e cooperazione
-economica > Relazioni economiche > Controlli all’esportazione e sanzioni >
-Sanzioni/Embarghi > Sanzioni della Svizzera.
+Non è pubblicato nella RU (RU 2019 227 1569, 2020 1497). È possibile ordinarne il
+contenuto presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure
+consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e
+cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni
+> Sanzioni/Embarghi > Sanzioni della Svizzera.
 
 7
 
