@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.64"
 title: "Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus durch Beiträge und Beratung für Unternehmen"
 lang: "de"
-version: "2020-04-24"
-source: "https://www.lexfind.ch/tolv/187547/de"
+version: "2020-05-08"
+source: "https://www.lexfind.ch/tolv/188247/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32490"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung über die wirtschaftlichen Massnahmen
 zur Abfederung der Auswirkungen des Coronavirus
 durch Beiträge und Beratung für Unternehmen (WMVUnternehmen-COVID-19)
-vom 21.04.2020 (Fassung in Kraft getreten am 24.04.2020)
+vom 21.04.2020 (Fassung in Kraft getreten am 08.05.2020)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf Artikel 117 der Verfassung des Kantons Freiburg vom 16. Mai
@@ -35,7 +35,10 @@ In Übereinstimmung mit dem Gesetz vom 3. Oktober 1996 über die
 Wirtschaftsförderung (WFG), dessen Revision der Grosse Rat im Herbst
 2018 verabschiedet hat, will der Staatsrat gewisse Lücken in den Massnahmen des Bundes im Bereich der Innovation schliessen, von denen insbesondere Start-ups und Jungunternehmen betroffen sind. Durch die Sicherung ihrer Arbeitsplätze will der Staatsrat diese Unternehmen dem Wirtschaftsgefü1
 
+COVID-19, Beiträge und Beratung für Unternehmen - V
+
 821.40.64
+
 ge erhalten und eine raschere Fortsetzung ihrer Tätigkeit im Kanton ermöglichen.
 Auf Antrag der Volkswirtschaftsdirektion,
 
@@ -58,37 +61,60 @@ Er wird dem vom Staatsrat gemäss Artikel 2 WMV-COVID-19 bereitgestellten Global
 Art. 3
 Bürgschaften des Kantons – Vom Staat verbürgte Bankkredite
 1
-In Abweichung von den Bedingungen nach Artikel 7 und 8 WFG und Artikel 7 bis 9 WFR gelten für staatlich verbürgte Bankkredite die folgenden Bedingungen:
-a) Empfängerkreis: Alle Freiburger Unternehmen, die zwischen dem 1. Januar 2017 und dem 31. Dezember 2019 gegründet wurden, und die aufgrund ihrer Technologie oder ihrer Produktionsprozesse als innovativ
-anerkannt sind oder im Rahmen der Prüfung des Dossiers für die Unterstützung nach diesem Absatz als innovativ anerkannt werden (Startups).
-b) Höchstbetrag des Kredits: 10 % des für 2020 erwarteten Umsatzes,
-höchstens jedoch 250'000 Franken pro Firma unter Einschluss des vom
-Bund verbürgten Überbrückungskredits.
-c) Frist für die Gesuchstellung: bis spätestens am 31. Juli 2020.
-d) Dauer: Die Bürgschaft wird für höchstens fünf Jahre gewährt.
+Gestützt auf die vom Bund aufgestellten Rahmenbedingungen für Start-upBürgschaften infolge der COVID-19-Pandemie, die der Staat Freiburg am
+5. Mai 2020 genehmigt hat, und gestützt auf das Bundesgesetz vom 6. Oktober 2006 über die Finanzhilfen an Bürgschaftsorganisationen für KMU und
+die dazugehörige Verordnung vom 12. Juni 2015 gelten für staatlich verbürgte Bankkredite die folgenden Bedingungen:
+a) Empfängerkreis: alle Freiburger Unternehmen, die zwischen dem 1. Januar 2010 und dem 1. März 2020 gegründet wurden und deren Geschäftsmodell skalierbar, wissenschafts- oder technologiebasiert und innovativ ist;
 
 2
 
+COVID-19, Beiträge und Beratung für Unternehmen - V
+
 821.40.64
+
+b)
+
+Höchstbetrag des Kredits: ein Drittel der laufenden Kosten des Unternehmens im Jahr 2019 oder 2018, höchstens jedoch 1 Million Franken.
+Die laufenden Kosten umfassen insbesondere die Löhne, die nicht aktivierungsfähigen Investitionen, die Mieten, die Kosten für Patente, und
+die Kosten für interne oder ausgelagerte Forschungs- und Entwicklungs-Prozesse. In begründeten Fällen kann vom Höchstbetrag nach
+dieser Berechnungsmethode abgewichen werden;
+c) Frist für die Gesuchstellung: 31. August 2020;
+d) Dauer: Die Laufzeit der Bürgschaft beträgt höchstens zehn Jahre. Bei
+Schwierigkeiten, den verbürgten Kredit zu amortisieren, kann die
+Amortisationsfrist auf höchstens 15 Jahre erstreckt werden;
+e) Komplementarität: Der Kanton verbürgt 35 % des Kredits in Ergänzung
+der Bürgschaft des Bundes, die 65 % des Kredits deckt;
+f)
+Nachrangigkeit: Hat das Unternehmen bereits einen vom Bund verbürgten COVID-19-Kredit erhalten, wird dieser vom Höchstbetrag des COVID-19-Start-up-Kredits abgezogen.
+2
 Die gestützt auf Absatz 1 gestellten Gesuche werden wie folgt bearbeitet:
-a) Die Gesuche sind zusammen mit den erforderlichen Beilagen an den
-Verein FriUp zu richten, der von der Wirtschaftsförderung Kanton Freiburg (WIF) mit ihrer Prüfung beauftragt wird.
-b) Über die Gewährung einer Bürgschaft entscheidet auf Stellungnahme
-von FriUp die Volkswirtschaftsdirektion bei Krediten bis höchstens
-50'000 Franken und der Staatsrat bei Krediten, die diesen Betrag übersteigen; gegen diesen Entscheid kann keine Beschwerde erhoben werden.
+a) Die Gesuche müssen zusammen mit den erforderlichen Belegen und
+Unterlagen über die Website covid19.easygov.swiss eingereicht werden;
+b) Der Verein FriUp, die vom Kanton dafür bezeichnete Stelle, prüft das
+Gesuch und leitet seine Beurteilung an die Volkswirtschaftsdirektion
+(VWD) zur Stellungnahme weiter. FriUp leitet ihre Beurteilung und die
+Stellungnahme der VWD zum Entscheid an die zuständige Bürgschaftsorganisation (Bürgschaftsgenossenschaft Westschweiz) weiter. Auf der
+Grundlage dieses Entscheids kann das Unternehmen bei einer beliebigen Bank einen verbürgten Kredit beantragen;
 c) Der Beitrag wird nicht zurückgefordert, falls die Firma ihre Tätigkeit
 aufgibt.
 3
 Der Staat stellt für die gewährten Bürgschaften keine Kosten für die Prüfung des Dossiers in Rechnung und erhebt auch keine jährliche Risikoprämie
 auf dem verbleibenden verbürgten Kredit.
-2
-
 Art. 4
 A-fonds-perdu-Beiträge – Beratung und Coaching
 1
 In Abweichung von den Bedingungen nach Artikel 7 und 8 WFG und Artikel 4 und 5 Abs. 3 WFR gelten für A-fonds-perdu-Beiträge in Form von Beratung und Coaching die folgenden Bedingungen:
 a) Empfängerkreis: spätestens am 1. Januar 2018 gegründete Unternehmen;
-b) Gegenstand der Unterstützung: die Umgestaltung der Prozesse (insbesondere die Digitalisierung und/oder die Umstellung der Versorgungsketten) mit der Unterstützung von Coachs des platinn-Netzwerks;
+
+3
+
+COVID-19, Beiträge und Beratung für Unternehmen - V
+
+821.40.64
+
+b)
+
+Gegenstand der Unterstützung: die Umgestaltung der Prozesse (insbesondere die Digitalisierung und/oder die Umstellung der Versorgungsketten) mit der Unterstützung von Coachs des platinn-Netzwerks;
 c) Höchstbetrag: 600 Franken pro Firma;
 d) Zeitraum: 6 Monate ab Gesuchstellung, längstens jedoch bis am
 31. Oktober 2020.
@@ -100,10 +126,6 @@ b) Die WIF entscheidet je nach den spezifischen Bedürfnissen des Unternehmens �
 gegen ihren Entscheid kann keine Beschwerde erhoben werden.
 c) Der Beitrag wird nicht zurückgefordert, falls die Firma ihre Tätigkeit
 aufgibt.
-
-3
-
-821.40.64
 Art. 5
 A-fonds-perdu-Beiträge – Cluster-Mitgliederbeiträge
 1
@@ -128,40 +150,143 @@ Art. 6
 Verschiedenes
 1
 Es besteht kein Anspruch auf diese Finanzhilfe.
-2
-Die WIF bearbeitet die Gesuche gemäss Artikel 36 Abs. 1 des Subventionsgesetzes vom 17. November 1999 (SubG).
-3
-Im Übrigen gelten Artikel 26 ff. WFG insbesondere für die Auskunftspflicht, die Rückforderung zu Unrecht ausgezahlter Beträge und eine allfällige strafrechtliche Verfolgung.
 
 4
 
+COVID-19, Beiträge und Beratung für Unternehmen - V
+
 821.40.64
+
+Die WIF bearbeitet die Gesuche gemäss Artikel 36 Abs. 1 des Subventionsgesetzes vom 17. November 1999 (SubG).
+3
+Im Übrigen gelten Artikel 26 ff. WFG insbesondere für die Auskunftspflicht, die Rückforderung zu Unrecht ausgezahlter Beträge und eine allfällige strafrechtliche Verfolgung.
+2
+
+5
+
+821.40.64
+
+COVID-19, Beiträge und Beratung für Unternehmen - V
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 21.04.2020
+05.05.2020
+05.05.2020
+05.05.2020
+05.05.2020
+05.05.2020
+05.05.2020
+05.05.2020
+05.05.2020
+05.05.2020
 
 Berührtes Element
 Erlass
+Art. 3 Abs. 1
+Art. 3 Abs. 1, a)
+Art. 3 Abs. 1, b)
+Art. 3 Abs. 1, c)
+Art. 3 Abs. 1, d)
+Art. 3 Abs. 1, e)
+Art. 3 Abs. 1, f)
+Art. 3 Abs. 2, a)
+Art. 3 Abs. 2, b)
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 24.04.2020
+08.05.2020
+08.05.2020
+08.05.2020
+08.05.2020
+08.05.2020
+08.05.2020
+08.05.2020
+08.05.2020
+08.05.2020
+
+Quelle (ASF seit 2002)
 2020_042
+2020_050
+2020_050
+2020_050
+2020_050
+2020_050
+2020_050
+2020_050
+2020_050
+2020_050
+
+Inkrafttreten
+24.04.2020
+08.05.2020
+08.05.2020
+08.05.2020
+08.05.2020
+08.05.2020
+08.05.2020
+08.05.2020
+08.05.2020
+08.05.2020
+
+Quelle (ASF seit 2002)
+2020_042
+2020_050
+2020_050
+2020_050
+2020_050
+2020_050
+2020_050
+2020_050
+2020_050
+2020_050
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 3 Abs. 1
+Art. 3 Abs. 1, a)
+Art. 3 Abs. 1, b)
+Art. 3 Abs. 1, c)
+Art. 3 Abs. 1, d)
+Art. 3 Abs. 1, e)
+Art. 3 Abs. 1, f)
+Art. 3 Abs. 2, a)
+Art. 3 Abs. 2, b)
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
 
 Beschluss
 21.04.2020
+05.05.2020
+05.05.2020
+05.05.2020
+05.05.2020
+05.05.2020
+05.05.2020
+05.05.2020
+05.05.2020
+05.05.2020
 
-5
-
-Inkrafttreten Quelle (ASF seit 2002)
-24.04.2020
-2020_042
+6
