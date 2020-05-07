@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.64"
 title: "Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus durch Beiträge und Beratung für Unternehmen"
 lang: "fr"
-version: "2020-04-24"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.64/versions/6501/show_as_json"
+version: "2020-05-08"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.64/versions/6518/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32490"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance sur les mesures économiques destinées à lutter contre les effets d
 
 (OME-entreprises COVID-19)
 
-du 21.04.2020 (version entrée en vigueur le 24.04.2020)
+du 21.04.2020 (version entrée en vigueur le 08.05.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -50,17 +50,19 @@ Arrête:
 
 ###### Art. 3 Cautionnement cantonal – Prêts bancaires garantis par l'Etat
 
-<sup>1</sup> En dérogation aux conditions prévues aux articles 7 et 8 LPEc en corrélation avec les articles 7 à 9 RPEc, les conditions d'octroi d'un prêt bancaire garanti par l'Etat sont les suivantes:
+<sup>1</sup> Conformément aux conditions-cadres émises par la Confédération pour des cautionnements en faveur des start-up à la suite de la pandémie de COVID-19, ratifiées par le canton de Fribourg en date du 5 mai 2020, et sur la base de la loi fédérale du 6 octobre 2006 sur les aides financières aux organisations de cautionnement en faveur des PME et de son ordonnance d'exécution du 12 juin 2015, les conditions d'octroi d'un prêt bancaire garanti par l'Etat sont les suivantes:
 
-- a) catégorie de bénéficiaires: toute entreprise fribourgeoise fondée entre le 1<sup>er</sup> janvier 2017 et le 31 décembre 2019 et dont le caractère innovant, portant sur sa technologie ou son processus de production, est reconnu ou susceptible de l'être au travers de la présente démarche d'aide (start-up);
-- b) montant maximal du prêt: 10 % du chiffre d'affaires projeté en 2020, plafonné à 250'000 francs au maximum par société, prêt cautionné par la Confédération compris;
-- c) délai de dépôt des demandes: au plus tard jusqu'au 31 juillet 2020;
-- d) durée: la durée maximale du cautionnement est de cinq ans.
+- a) catégorie de bénéficiaires: toute entreprise fribourgeoise fondée entre le 1<sup>er</sup> janvier 2010 et le 1<sup>er</sup> mars 2020 et dont le modèle d'affaires est évolutif, fondé sur les sciences ou les technologies, et novateur;
+- b) montant maximal du prêt: un tiers des frais courants 2019 ou 2018 de l'entreprise, mais au maximum 1 million de francs; les frais courants englobent en particulier les salaires, les investissements non portés à l'actif, les loyers, les frais relatifs aux brevets ainsi que les frais relatifs aux processus de R&D (internes et externalisés); dans des cas particuliers et motivés, le calcul peut diverger du montant maximal calculé sur la base susmentionnée;
+- c) délai de dépôt des demandes: au plus tard jusqu'au 31 août 2020;
+- d) durée: la durée maximale du cautionnement est de dix ans au plus; en cas de difficulté d'amortissement, le délai peut être étendu à quinze ans au plus;
+- e) complémentarité: le canton intervient en complément de la Confédération en cautionnant 35 % du prêt considéré, la Confédération cautionnant 65 %;
+- f) subsidiarité: si l'entreprise a déjà bénéficié d'un prêt COVID cautionné par la Confédération, ce dernier est déduit du montant maximal du prêt COVID start-up.
 
 <sup>2</sup> Les demandes d'aide au sens de l'alinéa 1 du présent article sont traitées selon les modalités suivantes:
 
-- a) les demandes, accompagnées des pièces et documents nécessaires, doivent être déposées auprès de FriUp, mandaté par la Promotion économique du canton de Fribourg (ci-après: la PromFR) pour en faire l'analyse;
-- b) sur le préavis de FriUp, la Direction de l'économie et de l'emploi pour un prêt jusqu'à hauteur maximale de 50'000 francs, le Conseil d'Etat pour un montant supérieur, décide de l'octroi de l'aide; cette décision ne peut pas faire l'objet d'un recours;
+- a) les demandes, accompagnées des pièces et documents nécessaires, doivent être déposées par le biais du portail covid19.easygov.swiss;
+- b) l'association FriUp, instance désignée par le canton, en fait l'analyse et transmet son évaluation à la Direction de l'économie et de l'emploi (DEE) pour préavis; FriUp transmet ensuite son analyse et le préavis de la DEE à l'organisme de cautionnement compétent (Cautionnement romand) pour décision; sur la base de cette décision, l'entreprise peut contacter la banque de son choix;
 - c) l'aide n'est pas conditionnée à une clause de restitution en cas de fermeture de la société.
 
 <sup>3</sup> L'Etat ne prélève ni frais d'expertise sur chaque cautionnement accordé ni prime de risque annuelle sur le solde ouvert du crédit cautionné.
@@ -112,9 +114,27 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 21.04.2020 | Acte | acte de base | 24.04.2020 | 2020_042 |
+| 05.05.2020 | Art. 3 al. 1 | modifié | 08.05.2020 | 2020_050 |
+| 05.05.2020 | Art. 3 al. 1, a) | modifié | 08.05.2020 | 2020_050 |
+| 05.05.2020 | Art. 3 al. 1, b) | modifié | 08.05.2020 | 2020_050 |
+| 05.05.2020 | Art. 3 al. 1, c) | modifié | 08.05.2020 | 2020_050 |
+| 05.05.2020 | Art. 3 al. 1, d) | modifié | 08.05.2020 | 2020_050 |
+| 05.05.2020 | Art. 3 al. 1, e) | introduit | 08.05.2020 | 2020_050 |
+| 05.05.2020 | Art. 3 al. 1, f) | introduit | 08.05.2020 | 2020_050 |
+| 05.05.2020 | Art. 3 al. 2, a) | modifié | 08.05.2020 | 2020_050 |
+| 05.05.2020 | Art. 3 al. 2, b) | modifié | 08.05.2020 | 2020_050 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 21.04.2020 | 24.04.2020 | 2020_042 |
+| Art. 3 al. 1 | modifié | 05.05.2020 | 08.05.2020 | 2020_050 |
+| Art. 3 al. 1, a) | modifié | 05.05.2020 | 08.05.2020 | 2020_050 |
+| Art. 3 al. 1, b) | modifié | 05.05.2020 | 08.05.2020 | 2020_050 |
+| Art. 3 al. 1, c) | modifié | 05.05.2020 | 08.05.2020 | 2020_050 |
+| Art. 3 al. 1, d) | modifié | 05.05.2020 | 08.05.2020 | 2020_050 |
+| Art. 3 al. 1, e) | introduit | 05.05.2020 | 08.05.2020 | 2020_050 |
+| Art. 3 al. 1, f) | introduit | 05.05.2020 | 08.05.2020 | 2020_050 |
+| Art. 3 al. 2, a) | modifié | 05.05.2020 | 08.05.2020 | 2020_050 |
+| Art. 3 al. 2, b) | modifié | 05.05.2020 | 08.05.2020 | 2020_050 |

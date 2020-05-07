@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.64"
 title: "Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus durch Beiträge und Beratung für Unternehmen"
 lang: "de"
-version: "2020-04-24"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.64/versions/6501/show_as_json"
+version: "2020-05-08"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.64/versions/6518/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32490"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen
 
 (WMV-Unternehmen-COVID-19)
 
-vom 21.04.2020 (Fassung in Kraft getreten am 24.04.2020)
+vom 21.04.2020 (Fassung in Kraft getreten am 08.05.2020)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -50,17 +50,19 @@ beschliesst:
 
 ###### Art. 3 Bürgschaften des Kantons – Vom Staat verbürgte Bankkredite
 
-<sup>1</sup> In Abweichung von den Bedingungen nach Artikel 7 und 8 WFG und Artikel 7 bis 9 WFR gelten für staatlich verbürgte Bankkredite die folgenden Bedingungen:
+<sup>1</sup> Gestützt auf die vom Bund aufgestellten Rahmenbedingungen für Start-up-Bürgschaften infolge der COVID-19-Pandemie, die der Staat Freiburg am 5. Mai 2020 genehmigt hat, und gestützt auf das Bundesgesetz vom 6. Oktober 2006 über die Finanzhilfen an Bürgschaftsorganisationen für KMU und die dazugehörige Verordnung vom 12. Juni 2015 gelten für staatlich verbürgte Bankkredite die folgenden Bedingungen:
 
-- a) Empfängerkreis: Alle Freiburger Unternehmen, die zwischen dem 1. Januar 2017 und dem 31. Dezember 2019 gegründet wurden, und die aufgrund ihrer Technologie oder ihrer Produktionsprozesse als innovativ anerkannt sind oder im Rahmen der Prüfung des Dossiers für die Unterstützung nach diesem Absatz als innovativ anerkannt werden (Start-ups).
-- b) Höchstbetrag des Kredits: 10 % des für 2020 erwarteten Umsatzes, höchstens jedoch 250'000 Franken pro Firma unter Einschluss des vom Bund verbürgten Überbrückungskredits.
-- c) Frist für die Gesuchstellung: bis spätestens am 31. Juli 2020.
-- d) Dauer: Die Bürgschaft wird für höchstens fünf Jahre gewährt.
+- a) Empfängerkreis: alle Freiburger Unternehmen, die zwischen dem 1. Januar 2010 und dem 1. März 2020 gegründet wurden und deren Geschäftsmodell skalierbar, wissenschafts- oder technologiebasiert und innovativ ist;
+- b) Höchstbetrag des Kredits: ein Drittel der laufenden Kosten des Unternehmens im Jahr 2019 oder 2018, höchstens jedoch 1 Million Franken. Die laufenden Kosten umfassen insbesondere die Löhne, die nicht aktivierungsfähigen Investitionen, die Mieten, die Kosten für Patente, und die Kosten für interne oder ausgelagerte Forschungs- und Entwicklungs-Prozesse. In begründeten Fällen kann vom Höchstbetrag nach dieser Berechnungsmethode abgewichen werden;
+- c) Frist für die Gesuchstellung: 31. August 2020;
+- d) Dauer: Die Laufzeit der Bürgschaft beträgt höchstens zehn Jahre. Bei Schwierigkeiten, den verbürgten Kredit zu amortisieren, kann die Amortisationsfrist auf höchstens 15 Jahre erstreckt werden;
+- e) Komplementarität: Der Kanton verbürgt 35 % des Kredits in Ergänzung der Bürgschaft des Bundes, die 65 % des Kredits deckt;
+- f) Nachrangigkeit: Hat das Unternehmen bereits einen vom Bund verbürgten COVID-19-Kredit erhalten, wird dieser vom Höchstbetrag des COVID-19-Start-up-Kredits abgezogen.
 
 <sup>2</sup> Die gestützt auf Absatz 1 gestellten Gesuche werden wie folgt bearbeitet:
 
-- a) Die Gesuche sind zusammen mit den erforderlichen Beilagen an den Verein FriUp zu richten, der von der Wirtschaftsförderung Kanton Freiburg (WIF) mit ihrer Prüfung beauftragt wird.
-- b) Über die Gewährung einer Bürgschaft entscheidet auf Stellungnahme von FriUp die Volkswirtschaftsdirektion bei Krediten bis höchstens 50'000 Franken und der Staatsrat bei Krediten, die diesen Betrag übersteigen; gegen diesen Entscheid kann keine Beschwerde erhoben werden.
+- a) Die Gesuche müssen zusammen mit den erforderlichen Belegen und Unterlagen über die Website covid19.easygov.swiss eingereicht werden;
+- b) Der Verein FriUp, die vom Kanton dafür bezeichnete Stelle, prüft das Gesuch und leitet seine Beurteilung an die Volkswirtschaftsdirektion (VWD) zur Stellungnahme weiter. FriUp leitet ihre Beurteilung und die Stellungnahme der VWD zum Entscheid an die zuständige Bürgschaftsorganisation (Bürgschaftsgenossenschaft Westschweiz) weiter. Auf der Grundlage dieses Entscheids kann das Unternehmen bei einer beliebigen Bank einen verbürgten Kredit beantragen;
 - c) Der Beitrag wird nicht zurückgefordert, falls die Firma ihre Tätigkeit aufgibt.
 
 <sup>3</sup> Der Staat stellt für die gewährten Bürgschaften keine Kosten für die Prüfung des Dossiers in Rechnung und erhebt auch keine jährliche Risikoprämie auf dem verbleibenden verbürgten Kredit.
@@ -112,9 +114,27 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 21.04.2020 | Erlass | Grunderlass | 24.04.2020 | 2020_042 |
+| 05.05.2020 | Art. 3 Abs. 1 | geändert | 08.05.2020 | 2020_050 |
+| 05.05.2020 | Art. 3 Abs. 1, a) | geändert | 08.05.2020 | 2020_050 |
+| 05.05.2020 | Art. 3 Abs. 1, b) | geändert | 08.05.2020 | 2020_050 |
+| 05.05.2020 | Art. 3 Abs. 1, c) | geändert | 08.05.2020 | 2020_050 |
+| 05.05.2020 | Art. 3 Abs. 1, d) | geändert | 08.05.2020 | 2020_050 |
+| 05.05.2020 | Art. 3 Abs. 1, e) | eingefügt | 08.05.2020 | 2020_050 |
+| 05.05.2020 | Art. 3 Abs. 1, f) | eingefügt | 08.05.2020 | 2020_050 |
+| 05.05.2020 | Art. 3 Abs. 2, a) | geändert | 08.05.2020 | 2020_050 |
+| 05.05.2020 | Art. 3 Abs. 2, b) | geändert | 08.05.2020 | 2020_050 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 21.04.2020 | 24.04.2020 | 2020_042 |
+| Art. 3 Abs. 1 | geändert | 05.05.2020 | 08.05.2020 | 2020_050 |
+| Art. 3 Abs. 1, a) | geändert | 05.05.2020 | 08.05.2020 | 2020_050 |
+| Art. 3 Abs. 1, b) | geändert | 05.05.2020 | 08.05.2020 | 2020_050 |
+| Art. 3 Abs. 1, c) | geändert | 05.05.2020 | 08.05.2020 | 2020_050 |
+| Art. 3 Abs. 1, d) | geändert | 05.05.2020 | 08.05.2020 | 2020_050 |
+| Art. 3 Abs. 1, e) | eingefügt | 05.05.2020 | 08.05.2020 | 2020_050 |
+| Art. 3 Abs. 1, f) | eingefügt | 05.05.2020 | 08.05.2020 | 2020_050 |
+| Art. 3 Abs. 2, a) | geändert | 05.05.2020 | 08.05.2020 | 2020_050 |
+| Art. 3 Abs. 2, b) | geändert | 05.05.2020 | 08.05.2020 | 2020_050 |
