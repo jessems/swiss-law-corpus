@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "189.150"
 title: "Decreto esecutivo concernente il funzionamento delle Autorità comunali, consortili e patriziali in tempo di emergenza epidemiologica da COVID-19"
 lang: "it"
-version: "2020-04-17"
-source: "https://www.lexfind.ch/tolv/186873/it"
+version: "2020-05-08"
+source: "https://www.lexfind.ch/tolv/188215/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32353"
 format: "pdf"
 ---
@@ -60,15 +60,14 @@ capoverso 2 LOC è sospeso dal 21 marzo 2020 al 31 maggio 2020.
 delle firme è depositata alla cancelleria comunale entro il 27 aprile 2020.
 3Gli articoli 3 e 4 dell’ordinanza concernente la sospensione dei termini per le domande di
 referendum e le iniziative popolari federali del 20 marzo 2020 sono applicabili per analogia.
-Art. 2
-Nell’impossibilità della tenuta di una seduta alla presenza dei suoi membri, il Municipio
-può indire sedute a distanza. Sono da salvaguardare le modalità decisionali e di verbalizzazione
-previste dalla legge organica comunale del 10 marzo 1987 (LOC). Va inoltre garantita la
-riservatezza, la sicurezza e l’integrità dei dati.
+Art. 1d5 Se deciso a maggioranza qualificata, nelle sedute costitutive dei Legislativi dei Comuni
+con elezioni tacite per il periodo 2020-2024 si può pure deliberare su oggetti già preavvisati dalle
+Commissioni della passata legislatura. È riservato l’ossequio delle norme della LOC.
 Art. modificato dal DE 17.4.2020; in vigore dal 17.4.2020 - BU 2020, 141.
 Art. introdotto dal DE 17.4.2020; in vigore dal 17.4.2020 - BU 2020, 141.
 3 Art. introdotto dal DE 17.4.2020; in vigore dal 17.4.2020 - BU 2020, 141.
 4 Art. introdotto dal DE 17.4.2020; in vigore dal 17.4.2020 - BU 2020, 141.
+5 Art. introdotto dal DE 6.5.2020; in vigore dal 8.5.2020 - BU 2020, 161.
 1
 2
 
@@ -76,6 +75,17 @@ Art. introdotto dal DE 17.4.2020; in vigore dal 17.4.2020 - BU 2020, 141.
 
 189.150
 
+Art. 1e6 1Per garantire il rispetto delle disposizioni superiori di sicurezza, le sedute dei Legislativi
+possono essere tenute in un luogo diverso da quello stabilito nel regolamento comunale ai sensi
+degli articoli 22 e 52 LOC.
+2Se per le disposizioni del capoverso 1 deve essere esclusa la presenza del pubblico giusta gli
+articoli 26 e 55 LOC, la pubblicità delle sedute può essere garantita tramite la pubblicazione sul sito
+internet di registrazioni audio o video durante il periodo di ricorso e di referendum, oppure tramite
+streaming audio o video in diretta.
+Art. 27
+Nell’impossibilità della tenuta di una seduta alla presenza dei suoi membri, il Municipio
+può indire sedute a distanza. Sono da salvaguardare le modalità decisionali e di verbalizzazione
+previste dalla LOC. Va inoltre garantita la riservatezza, la sicurezza e l’integrità dei dati.
 Art. 3
 Se la maggioranza assoluta dei suoi membri per assenza causata dal COVID-19 non
 può partecipare ad una seduta, anche tenuta secondo la modalità dell’art. 2, il Municipio può
@@ -98,16 +108,17 @@ Art. 7
 Restano riservate le disposizioni del decreto esecutivo concernente l’operato
 procedurale delle Autorità amministrative cantonali e comunali e delle Autorità giudiziarie in tempo
 di emergenza epidemiologica da COVID-19 del 20 marzo 2020.
-Art.85
+Art.88
 Il presente decreto esecutivo è pubblicato sul sito del Cantone (pubblicazione
-straordinaria ex art. 9 LPU), entra in vigore immediatamente6 e ha effetto fino al 30 giugno 2020.
+straordinaria ex art. 9 LPU), entra in vigore immediatamente9 e ha effetto fino al 30 giugno 2020.
 Pubblicato straordinariamente nel sito internet del Cantone il 20 marzo 2020 e ordinariamente nel
 BU 2020, 85.
 
-5
+Art. introdotto dal DE 6.5.2020; in vigore dal 8.5.2020 - BU 2020, 161.
+Art. modificato dal DE 6.5.2020; in vigore dal 8.5.2020 - BU 2020, 161.
+8 Art. modificato dal DE 17.4.2020; in vigore dal 17.4.2020 - BU 2020, 141.
+9 Entrata in vigore: 20 marzo 2020 - BU 2020, 85.
 6
+7
 
 2
-
-Art. modificato dal DE 17.4.2020; in vigore dal 17.4.2020 - BU 2020, 141.
-Entrata in vigore: 20 marzo 2020 - BU 2020, 85.
