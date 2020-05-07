@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.63"
 title: "Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus durch Beiträge an Miet- und Pachtzinsen von Gewerbeflächen"
 lang: "de"
-version: "2020-04-24"
-source: "https://www.lexfind.ch/tolv/187543/de"
+version: "2020-05-08"
+source: "https://www.lexfind.ch/tolv/188246/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32489"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung über die wirtschaftlichen Massnahmen zur
 Abfederung der Auswirkungen des Coronavirus durch
 Beiträge an Miet- und Pachtzinsen von Gewerbeflächen
 (WMMV-COVID-19)
-vom 21.04.2020 (Fassung in Kraft getreten am 24.04.2020)
+vom 21.04.2020 (Fassung in Kraft getreten am 08.05.2020)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf Artikel 117 der Verfassung des Kantons Freiburg vom 16. Mai
@@ -37,29 +37,31 @@ beschliesst:
 
 1
 
+COVID-19, Beiträge an Miet- und Pachtzinsen von Gewerbeflächen - V
+
 821.40.63
+
 Art. 1
 Zweck
 1
 Mit dieser Verordnung sollen die Folgen der COVID-19-Pandemie vor allem auf Kleinunternehmen und Selbstständigerwerbende des Freiburger
 Wirtschaftsgefüges abgeschwächt werden. Zu diesem Zweck sieht sie einen
-Individualbeitrag im Sinne von Artikel 5 des Subventionsgesetzes vom
-17. November 1999 (SubG) in Form eines Beitrags an den geschuldeten
-Miet- oder Pachtzins vor.
+Individualbeitrag im Sinne von Artikel 5 des Subventionsgesetzes vom 17.
+November 1999 (SubG) in Form eines Beitrags an den geschuldeten Mietoder Pachtzins oder an die Schuldzinsen für Fremdkapital (Hypothekarkredite) vor.
 Art. 2
 Finanzierung
 1
-Zu diesem Zweck wird ein Betrag von 12 Millionen Franken bereitgestellt.
+Zu diesem Zweck wird ein Betrag von 20 Millionen Franken bereitgestellt.
 2
 Er wird dem vom Staatsrat gemäss Artikel 2 WMV-COVID-19 bereitgestellten Globalbetrag entnommen.
 Art. 3
 Bedingungen für A-fonds-perdu-Beiträge
 1
 Für den Beitrag an den Miet- oder Pachtzins gemäss dieser Verordnung gelten die folgenden Bedingungen:
-a) Empfängerkreis: Ein Gesuch stellen können Unternehmen und Selbstständigerwerbende im Sinne von Artikel 12 des Bundesgesetzes vom
-6. Oktober 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, deren Tätigkeit durch die Auswirkungen von COVID-19 erheblich beeinträchtigt wurde und deren Jahresumsatz weniger als 500'000
-Franken beträgt, und öffentliche Gaststätten mit einem Patent des Typs
-A, B, C, D oder F im Sinne von Artikel 14 des Gesetzes vom 24. September 1991 über die öffentlichen Gaststätten, deren Jahresumsatz weniger als 1'000'000 Franken beträgt.
+a) Empfängerkreis: Ein Gesuch stellen können Unternehmen und Selbstständigerwerbende im Sinne von Artikel 12 des Bundesgesetzes vom 6.
+Oktober 2000 über den Allgemeinen Teil des Sozialversicherungsrechts, deren Tätigkeit durch die Auswirkungen von COVID-19 erheblich beeinträchtigt wurde, und öffentliche Gaststätten mit einem Patent
+des Typs A, B, C, D, F oder H im Sinne von Artikel 14 des Gesetzes
+vom 24. September 1991 über die öffentlichen Gaststätten;
 b) Gegenstand der Finanzhilfe: Der Miet- oder Pachtzins vom Juli 2020
 für die Geschäftsflächen der Empfängerin oder des Empfängers wird
 ganz oder teilweise übernommen. Von der Finanzhilfe ausgeschlossen
@@ -75,9 +77,11 @@ oder der Verpächter verzichtet auf die Miet- oder Pachtzinsforderung
 ohne Nebenkosten für die Monate Juni und Juli bis zum Höchstbetrag
 gemäss Buchstabe d oder e oder bis zum Pauschalbetrag gemäss Absatz
 2, falls es sich um eine Wohnungsmiete handelt.
+
 2
 
-821.40.63
+COVID-19, Beiträge an Miet- und Pachtzinsen von Gewerbeflächen - V
+
 d)
 
 e)
@@ -87,7 +91,6 @@ f)
 g)
 
 h)
-
 i)
 
 j)
@@ -97,6 +100,8 @@ k)
 l)
 
 m)
+
+821.40.63
 
 Umfang der Finanzhilfe: Der Staat übernimmt den Miet- oder Pachtzins
 vom Juli 2020 ohne Nebenkosten im Umfang des Forderungsverzichts
@@ -109,10 +114,10 @@ bzw. der Verpächterin oder des Verpächters und beläuft sich in Abweichung von
 Hinfälligkeitsklausel: Mit der Gewährung der Finanzhilfe des Staats in
 Form einer Rückerstattung an die Vermieterin oder den Vermieter bzw.
 die Verpächterin oder den Verpächter tritt der Forderungsverzicht gemäss Buchstabe c in Kraft.
-Unterschiedliche wirtschaftlich Berechtigte: Die Miet- bzw. Pachtparteien müssen zwei unterschiedliche Rechtspersonen sein und nicht denselben wirtschaftlich Berechtigten vertreten.
-Einmaliges Gesuch: Eine Empfängerin oder ein Empfänger kann nur
-ein Gesuch stellen, das für alle auf dem Kantonsgebiet gemieteten oder
-gepachteten Räumlichkeiten gilt. Der gesamte Beitrag ist auf den Beitrag nach Buchstabe d beziehungsweise e begrenzt.
+Wirtschaftlich Berechtigte: Der Eigentümer und der Mieter können die
+gleiche Rechtsperson sein und den gleichen wirtschaftlich Berechtigten
+vertreten.
+Begrenzung der Gesuche: keine Begrenzung.
 Kein Zahlungsverzug und keine Kündigung: Die Vermieterin oder der
 Vermieter bzw. die Verpächterin oder der Verpächter bestätigt, dass
 kein Miet- oder Pachtzinsverzug vorliegt und keine Kündigung des
@@ -126,25 +131,52 @@ Steuern: Die Empfängerinnen und Empfänger bestätigen, dass sie bei
 den Steuern nicht im Verzug sind, insbesondere was die Einhaltung der
 Frist für die Abgabe der Steuererklärung, die Steuerzahlungen und das
 Inkasso der Quellensteuern ihrer Angestellten betrifft.
-Frist für die Gesuchstellung: 31. Mai 2020.
+Frist für die Gesuchstellung: 30. Juni 2020.
 
 3
 
+COVID-19, Beiträge an Miet- und Pachtzinsen von Gewerbeflächen - V
+
 821.40.63
+
+Für den Beitrag an den Schuldzins für Fremdkapital gemäss dieser Verordnung gelten die gleichen Bedingungen wie für Absatz 1 dieses Artikels, jedoch mit den folgenden Ausnahmen:
+a) Gegenstand der Finanzhilfe: Der Schuldzins für Fremdkapital (Hypothekarkredite) zur Finanzierung der Geschäftsräumlichkeiten der Empfängerin oder des Empfängers wird ganz oder teilweise übernommen;
+Von der Finanzhilfe ausgeschlossen sind:
+1.
+die Schuldzinsen für Fremdkapital, das bereits Gegenstand einer
+Finanzhilfe in Anwendung der Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus im Tourismusbereich (WMT-COVID-19) ist;
+b) Umfang der Finanzhilfe: Der Staat übernimmt den effektiven Schuldzins für die Monate Juni und Juli 2020, insgesamt jedoch höchstens
+2500 Franken;
+c) Öffentliche Gaststätte: Der Beitrag an den Schuldzins für Fremdkapital
+zur Finanzierung der Räumlichkeiten von Empfängerinnen und Empfängern mit einem Patent nach Absatz 1 Bst. a dieses Artikels beläuft
+sich in Abweichung von Absatz 1a Bst. b auf höchstens 3500 Franken;
+d) Frist für die Gesuchstellung: 30. Juni 2020.
+2
 Wurde für die Fläche für die Geschäftstätigkeit der Empfängerin oder des
 Empfängers ein Mietvertrag für Wohnräume abgeschlossen, so beläuft sich
 der Beitrag des Staats auf einen Pauschalbetrag von 500 Franken. Für die Finanzhilfe, die gestützt auf diesen Absatz gewährt wird, gilt zusätzlich zu den
 Bedingungen nach Absatz 1 die Voraussetzung, dass mit der betreffenden
 Geschäftstätigkeit das Haupteinkommen erzielt wird.
+2a
+Ist die Geschäftsfläche der Empfängerin oder des Empfängers Teil eines
+von ihr oder ihm bewohnten Gebäudes, so beläuft sich der Beitrag des Staats
+auf 30 % der Schuldzinsen für zwei Monate, insgesamt jedoch höchstens auf
+1000 Franken. Im Übrigen gilt die Bedingung gemäss Absatz 2 dieses Artikels.
 3
 Der vom Staat gestützt auf diesen Artikel gewährte Beitrag wird in die kaufmännische Buchführung der Empfängerin oder des Empfängers aufgenommen.
-2
+1a
+
+4
+
+COVID-19, Beiträge an Miet- und Pachtzinsen von Gewerbeflächen - V
+
+821.40.63
 
 Art. 4
 Modalitäten
 1
-Für die Einreichung und Bearbeitung der Gesuche nach dieser Verordnung
-gelten die folgenden Modalitäten:
+Für die Einreichung und Bearbeitung der Gesuche gemäss Artikel 3 Abs. 1
+dieser Verordnung gelten die folgenden Modalitäten:
 a) Gemeinsam unterzeichnetes Formular: Das Gesuch wird mit einem
 vollständig ausgefüllten und von den Miet- oder Pachtparteien gemeinsam unterzeichneten Formular bei der WIF eingereicht. Die WIF stellt
 zu diesem Zweck auf ihrer Website www.promfr.ch ein Formular zur
@@ -152,17 +184,37 @@ Verfügung.
 b) Ergänzende Unterlagen: Dem Formular ist eine Kopie des Miet- oder
 Pachtvertrags beizulegen; bei Bedarf kann die WIF eine Kopie der letzten Jahresrechnung und oder der letzten Steuererklärung der Gesuchstellerin oder des Gesuchstellers verlangen.
 c) Gesuch um einen Pauschalbeitrag: Dem Gesuch um einen Beitrag im
-Sinne von Artikel 3 Abs. 2 ist die letzte Steuerveranlagung beizulegen.
+Sinne von Artikel 3 Abs. 2 dieser Verordnung ist die letzte Steuerveranlagung beizulegen.
+d) Gleicher wirtschaftlich Berechtigter: Sind Eigentümerin oder Eigentümer sowie Mieterin oder Mieter die gleiche Rechtsperson, wird eine
+Kopie der letzten Jahresrechnung verlangt.
 2
 Gibt es keine Immobilienverwaltung, wendet sich die Mieterin oder der
 Mieter bzw. die Pächterin oder der Pächter direkt an die Eigentümerin oder
 den Eigentümer.
+2a
+Für die Einreichung und Bearbeitung der Gesuche gemäss Artikel 3 Abs.
+1a dieser Verordnung gelten die folgenden Modalitäten:
+a) Unterzeichnetes Formular: Das Gesuch wird mit einem vollständig ausgefüllten und unterzeichneten Formular bei der WIF eingereicht. Die
+WIF stellt zu diesem Zweck auf ihrer Website www.promfr.ch ein Formular zur Verfügung.
+b) Ergänzende Unterlagen: Dem Formular ist eine Kopie der Belege über
+die Hypothekarschulden beizulegen; bei Bedarf kann die WIF eine Kopie der letzten Jahresrechnung und/oder der letzten Steuererklärung der
+Gesuchstellerin oder des Gesuchstellers verlangen.
 3
 Mit dem Ausfüllen des Gesuchformulars ermächtigen die Gesuchstellerinnen und Gesuchsteller die WIF, sämtliche im Gesuch enthaltenen Daten mit
 anderen Behörden (Bund, Kanton und Gemeinde) auszutauschen. Zu diesem
 Zweck entbinden sie diese von ihrem Amts-, Bank- und Steuergeheimnis im
 Zusammenhang mit der Bearbeitung dieser Daten. Es werden Kontrollen
 durchgeführt.
+4
+Falls eine ausserordentliche Bundeshilfe für den Zeitraum gewährt wird, für
+den diese Verordnung gilt, wird die kantonale Finanzhilfe um den für den
+gleichen Zeitraum gewährten Betrag der Bundeshilfe gekürzt.
+5
+
+COVID-19, Beiträge an Miet- und Pachtzinsen von Gewerbeflächen - V
+
+821.40.63
+
 Art. 5
 Verschiedenes
 1
@@ -174,35 +226,173 @@ Ist die Auszahlung eines Betrags zu Unrecht erfolgt, so fordert der Staat den
 Betrag gestützt auf Artikel 37 SubG ganz oder teilweise zurück.
 4
 Im Übrigen gelten die Strafbestimmungen gemäss Artikel 41 SubG.
-4
+
+6
+
+COVID-19, Beiträge an Miet- und Pachtzinsen von Gewerbeflächen - V
 
 821.40.63
+
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 21.04.2020
+05.05.2020
+05.05.2020
+05.05.2020
+05.05.2020
+05.05.2020
+05.05.2020
+05.05.2020
+05.05.2020
+05.05.2020
+05.05.2020
+05.05.2020
+05.05.2020
+05.05.2020
 
 Berührtes Element
 Erlass
+Art. 1 Abs. 1
+Art. 2 Abs. 1
+Art. 3 Abs. 1, a)
+Art. 3 Abs. 1, g)
+Art. 3 Abs. 1, h)
+Art. 3 Abs. 1, m)
+Art. 3 Abs. 1a
+Art. 3 Abs. 2a
+Art. 4 Abs. 1
+Art. 4 Abs. 1, c)
+Art. 4 Abs. 1, d)
+Art. 4 Abs. 2a
+Art. 4 Abs. 4
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 24.04.2020
+08.05.2020
+08.05.2020
+08.05.2020
+08.05.2020
+08.05.2020
+08.05.2020
+08.05.2020
+08.05.2020
+08.05.2020
+08.05.2020
+08.05.2020
+08.05.2020
+08.05.2020
+
+Quelle (ASF seit 2002)
 2020_041
+2020_049
+2020_049
+2020_049
+2020_049
+2020_049
+2020_049
+2020_049
+2020_049
+2020_049
+2020_049
+2020_049
+2020_049
+2020_049
+
+Inkrafttreten
+24.04.2020
+08.05.2020
+08.05.2020
+08.05.2020
+08.05.2020
+08.05.2020
+08.05.2020
+08.05.2020
+08.05.2020
+08.05.2020
+08.05.2020
+08.05.2020
+08.05.2020
+08.05.2020
+
+Quelle (ASF seit 2002)
+2020_041
+2020_049
+2020_049
+2020_049
+2020_049
+2020_049
+2020_049
+2020_049
+2020_049
+2020_049
+2020_049
+2020_049
+2020_049
+2020_049
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 1 Abs. 1
+Art. 2 Abs. 1
+Art. 3 Abs. 1, a)
+Art. 3 Abs. 1, g)
+Art. 3 Abs. 1, h)
+Art. 3 Abs. 1, m)
+Art. 3 Abs. 1a
+Art. 3 Abs. 2a
+Art. 4 Abs. 1
+Art. 4 Abs. 1, c)
+Art. 4 Abs. 1, d)
+Art. 4 Abs. 2a
+Art. 4 Abs. 4
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 
 Beschluss
 21.04.2020
+05.05.2020
+05.05.2020
+05.05.2020
+05.05.2020
+05.05.2020
+05.05.2020
+05.05.2020
+05.05.2020
+05.05.2020
+05.05.2020
+05.05.2020
+05.05.2020
+05.05.2020
 
-5
-
-Inkrafttreten Quelle (ASF seit 2002)
-24.04.2020
-2020_041
+7
