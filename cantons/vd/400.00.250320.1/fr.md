@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "400.00.250320.1"
 title: "ARRÊTÉ sur les mesures d’accompagnement dans le domaine de l’enseignement obligatoire visant à atténuer les conséquences des mesures prises pour lutter contre le coronavirus (COVID-19)"
 lang: "fr"
-version: "2020-04-17"
-source: "https://www.lexfind.ch/tolv/186860/fr"
+version: "2020-05-11"
+source: "https://www.lexfind.ch/tolv/188301/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32406"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 17.04.2020 (Actuelle)
-Document généré le : 20.04.2020
+Entrée en vigueur dès le 11.05.2020 (Actuelle)
+Document généré le : 15.05.2020
 
 ARRÊTÉ
 400.00.250320.1
@@ -59,7 +59,7 @@ Champ d'application
 
 Art. 3
 
-Mesures dérogatoires 1
+Mesures dérogatoires 1, 2
 
 1 Les mesures suivantes sont applicables immédiatement et jusqu'à la fin de l'année scolaire :
 
@@ -75,8 +75,7 @@ directive ;
 
 b.
 
-il n'est procédé à aucune évaluation notée du travail des élèves aussi longtemps que les activités
-présentielles dans les établissements de formation sont interdites ;
+il n'est procédé à aucune évaluation notée du travail des élèves ;
 
 c.
 
@@ -107,6 +106,39 @@ h.
 
 les examens finaux du certificat de fin d'études secondaires sont annulés.
 
+Art. 3a
+
+Reprise de l'activité en présentiel 2
+
+1 Le département édicte par voie de directive les mesures permettant la reprise progressive des
+
+activités en présentiel.
+
+2 La reprise doit s'effectuer dans le respect des règles fédérales relatives aux mesures sanitaires en la
+
+matière.
+
+3 La reprise doit s'effectuer dans le respect des règles fédérales relatives aux mesures sanitaires en la
+
+matière. Le département établit à cet effet un plan de protection cantonal.
+
+4 Le département peut prévoir, lorsque c'est nécessaire, l'enseignement à distance, l'alternance des
+
+jours de fréquentation de l'école, l'adaptation des horaires et de la durée des périodes d'enseignement
+et des effectifs partiels des classes.
+
+1
+2
+
+Modifié par le arrêté du 17.04.2020 entré en vigueur le 17.04.2020
+Modifié par le arrêté du 06.05.2020 entré en vigueur le 11.05.2020
+
+2
+
+5 Les préfets surveillent la mise en oeuvre dudit plan, conformément à l'article 5, alinéa 4 de
+
+l'ordonnance 2 COVID-19.
+
 Art. 4
 
 Examens d'admission en voie prégymnasiale
@@ -124,8 +156,4 @@ Entrée en vigueur
 
 1 Le présent arrêté entre en vigueur le 2 avril 2020 et est en vigueur jusqu'au 31 juillet 2020.
 
-1
-
-Modifié par le arrêté du 17.04.2020 entré en vigueur le 17.04.2020
-
-2
+3
