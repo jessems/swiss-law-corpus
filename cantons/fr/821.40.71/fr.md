@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.71"
 title: "Verordnung zur Einschränkung des Betriebs der familienergänzenden Tagesbetreuungseinrichtungen im Rahmen der Bekämpfung des Coronavirus (COVID-19)"
 lang: "fr"
-version: "2020-05-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.71/versions/6508/show_as_json"
+version: "2020-05-11"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.71/versions/6520/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32321"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance limitant l'exploitation des structures d'accueil extrafamilial de jou
 
 (OStE COVID-19)
 
-du 17.03.2020 (version entrée en vigueur le 01.05.2020)
+du 17.03.2020 (version entrée en vigueur le 11.05.2020)
 
 Le Conseil d'Etat du canton de Fribourg [^1]
 
@@ -44,19 +44,7 @@ Arrête:
 - c) protéger les personnes particulièrement vulnérables et les personnes à risque accru de complications;
 - d) soutenir les domaines professionnels essentiels au bon fonctionnement de la société par le maintien d'un service d'accueil d'urgence.
 
-###### Art. 2 Mesures de limitation d'accueil
-
-<sup>1</sup> Les structures d'accueil extrafamilial de jour destinées à la conciliation de la vie familiale et de la vie professionnelle (crèches, familles de jour et accueils extrascolaires) limitent les prestations comme il suit:
-
-- a) pour la durée de validité de l'ordonnance, l'exploitation ordinaire des structures d'accueil est interrompue;
-- b) les structures garantissent l'accueil pour les enfants de parents travaillant dans un domaine essentiel au bon fonctionnement de la société, notamment la santé, la sécurité, l'enseignement, les institutions socio-éducatives et l'approvisionnement de la population en biens et services vitaux;
-- c) les prestations d'accueil sont également accessibles pour les enfants dont la prise en charge ne saurait être assurée autrement que par des personnes à risque;
-- c1) les structures ouvrent l'accueil pour les enfants de parents dont le travail requiert une présence;
-- d) des exceptions peuvent être consenties dans des cas de rigueur.
-
-<sup>2</sup> Les autres structures d'accueil extrafamilial au sens de la LStE interrompent leur exploitation.
-
-<sup>3</sup> En application de l'article 5 al. 3 et 4 de l'ordonnance fédérale 2 COVID-19, l'accueil au sens de l'alinéa 1 du présent article est également proposé durant les vacances scolaires. Les structures peuvent se regrouper.
+###### Art. 2 …
 
 ###### Art. 3 Contrôles
 
@@ -87,6 +75,7 @@ Arrête:
 | 31.03.2020 | Art. 1 al. 2, d) | introduit | 01.04.2020 | 2020_035 |
 | 31.03.2020 | Art. 2 al. 3 | introduit | 01.04.2020 | 2020_035 |
 | 31.03.2020 | Art. 4 | introduit | 01.04.2020 | 2020_035 |
+| 28.04.2020 | Art. 2 | abrogé | 11.05.2020 | 2020_047 |
 | 28.04.2020 | Art. 2 al. 1, c1) | introduit | 01.05.2020 | 2020_047 |
 
 # Tableau des modifications – Par article
@@ -95,8 +84,9 @@ Arrête:
 |---|---|---|---|---|
 | Acte | acte de base | 17.03.2020 | 16.03.2020 | 2020_029 |
 | Art. 1 al. 2, d) | introduit | 31.03.2020 | 01.04.2020 | 2020_035 |
+| Art. 2 | abrogé | 28.04.2020 | 11.05.2020 | 2020_047 |
 | Art. 2 al. 1, c1) | introduit | 28.04.2020 | 01.05.2020 | 2020_047 |
 | Art. 2 al. 3 | introduit | 31.03.2020 | 01.04.2020 | 2020_035 |
 | Art. 4 | introduit | 31.03.2020 | 01.04.2020 | 2020_035 |
 
-[^1]: Cette ordonnance s'applique jusqu'au 30 avril 2020 (ROF 2020_029). Sa validité est toutefois prorogée jusqu'au 31 mai 2020, à l'exception de son article 2 dont la durée de validité est limitée au 10 mai 2020 (ROF 2020_047).
+[^1]: Cette ordonnance s'applique jusqu'au 30 avril 2020 (ROF 2020_029). Sa validité est toutefois prorogée jusqu'au 31 mai 2020 (ROF 2020_047).

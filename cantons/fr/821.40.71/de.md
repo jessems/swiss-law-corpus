@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.71"
 title: "Verordnung zur Einschränkung des Betriebs der familienergänzenden Tagesbetreuungseinrichtungen im Rahmen der Bekämpfung des Coronavirus (COVID-19)"
 lang: "de"
-version: "2020-05-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.71/versions/6508/show_as_json"
+version: "2020-05-11"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.71/versions/6520/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32321"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung zur Einschränkung des Betriebs der familienergänzenden Tagesbetreuu
 
 (FBV-COVID-19)
 
-vom 17.03.2020 (Fassung in Kraft getreten am 01.05.2020)
+vom 17.03.2020 (Fassung in Kraft getreten am 11.05.2020)
 
 Der Staatsrat des Kantons Freiburg [^1]
 
@@ -44,19 +44,7 @@ beschliesst:
 - c) besonders gefährdete Personen sowie Personen mit erhöhtem Komplikationsrisiko zu schützen;
 - d) Berufsbereiche von wesentlicher gesellschaftlicher Bedeutung durch die Aufrechterhaltung von Notbetreuungsangeboten zu unterstützen.
 
-###### Art. 2 Massnahmen zur Einschränkung des Betriebs
-
-<sup>1</sup> Die familienergänzenden Tagesbetreuungseinrichtungen zur Vereinbarkeit von Familie und Beruf (Kindertagesstätten, Tagesfamilien und ausserschulische Betreuung) schränken ihren Betrieb wie folgt ein:
-
-- a) während der Geltungsdauer der Verordnung wird der ordentliche Betrieb der Tagesbetreuungseinrichtungen unterbrochen;
-- b) die Einrichtungen gewährleisten ein Betreuungsangebot für Kinder von Eltern, die in Bereichen von wesentlicher gesellschaftlicher Bedeutung wie Gesundheit, Sicherheit, Unterricht, sozialpädagogische Institutionen und Versorgung der Bevölkerung mit lebenswichtigen Gütern und Dienstleistungen tätig sind;
-- c) das Betreuungsangebot steht auch Kindern offen, die andernfalls von Personen mit erhöhtem Komplikationsrisiko betreut würden;
-- c1) die Einrichtungen öffnen das Betreuungsangebot für Kinder von Eltern, deren Arbeit Anwesenheit erfordert;
-- d) in Härtefällen können Ausnahmen gewährt werden.
-
-<sup>2</sup> Die anderen familienergänzenden Tagesbetreuungseinrichtungen im Sinne des FBG unterbrechen ihren Betrieb.
-
-<sup>3</sup> Gemäss Artikel 5 Abs. 3 und 4 der COVID-19-Verordnung 2 des Bundesrats wird die Betreuung im Sinne von Absatz 1 des vorliegenden Artikels auch in den Schulferien angeboten. Die Einrichtungen können sich zusammenschliessen.
+###### Art. 2 …
 
 ###### Art. 3 Kontrollen
 
@@ -87,6 +75,7 @@ beschliesst:
 | 31.03.2020 | Art. 1 Abs. 2, d) | eingefügt | 01.04.2020 | 2020_035 |
 | 31.03.2020 | Art. 2 Abs. 3 | eingefügt | 01.04.2020 | 2020_035 |
 | 31.03.2020 | Art. 4 | eingefügt | 01.04.2020 | 2020_035 |
+| 28.04.2020 | Art. 2 | aufgehoben | 11.05.2020 | 2020_047 |
 | 28.04.2020 | Art. 2 Abs. 1, c1) | eingefügt | 01.05.2020 | 2020_047 |
 
 # Änderungstabelle – Nach Artikel
@@ -95,8 +84,9 @@ beschliesst:
 |---|---|---|---|---|
 | Erlass | Grunderlass | 17.03.2020 | 16.03.2020 | 2020_029 |
 | Art. 1 Abs. 2, d) | eingefügt | 31.03.2020 | 01.04.2020 | 2020_035 |
+| Art. 2 | aufgehoben | 28.04.2020 | 11.05.2020 | 2020_047 |
 | Art. 2 Abs. 1, c1) | eingefügt | 28.04.2020 | 01.05.2020 | 2020_047 |
 | Art. 2 Abs. 3 | eingefügt | 31.03.2020 | 01.04.2020 | 2020_035 |
 | Art. 4 | eingefügt | 31.03.2020 | 01.04.2020 | 2020_035 |
 
-[^1]: Diese Verordnung gilt bis 30. April 2020 (ASF 2020_029). Ihre Gültigkeit wird jedoch bis 31. Mai 2020 verlängert, mit Ausnahme von ihrem Artikel 2, dessen Gültigkeitsdauer bis 10. Mai 2020 begrenzt ist (ASF 2020_047).
+[^1]: Diese Verordnung gilt bis 30. April 2020 (ASF 2020_029). Ihre Gültigkeit wird jedoch bis 31. Mai 2020 verlängert (ASF 2020_047).
