@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "818.00.180320.1"
 title: "ARRÊTÉ d'application de l'ordonnance fédérale 2 sur les mesures destinées à lutter contre le coronavirus (COVID-19) et sur les mesures de protection de la population et de soutien aux entreprises face à la propagation du coronavirus (COVID-19)"
 lang: "fr"
-version: "2020-04-28"
-source: "https://www.lexfind.ch/tolv/188038/fr"
+version: "2020-05-11"
+source: "https://www.lexfind.ch/tolv/188428/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32331"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 28.04.2020 (Actuelle)
-Document généré le : 05.05.2020
+Entrée en vigueur dès le 11.05.2020 jusqu'au 05.06.2020 (Actuelle)
+Document généré le : 29.05.2020
 
 ARRÊTÉ
 818.00.180320.1
@@ -57,7 +57,7 @@ Modifié par le arrêté du 01.04.2020 entré en vigueur le 02.04.2020
 
 Art. 4
 
-1, 2
+1, 2, 4
 
 1 Le département en charge de l'économie est l'autorité compétente :
 
@@ -71,25 +71,24 @@ b.
 pour prononcer la fermeture d'entreprises ou de chantiers au sens de l'article 7d, alinéa 3 de
 l'ordonnance 2 COVID-19.
 
-2 Les entreprises non visées par l'article 7 de l'ordonnance 2 COVID-19 qui ne peuvent respecter les
-
-normes d'hygiène et de distance sociale communiquées par les autorités sanitaires, mettent
-immédiatement fin à l'activité concernée.
+2 ...
 
 Art. 5
-1 Les établissements autorisés au sens de l'article 6 de l'ordonnance 2 COVID-19 peuvent pratiquer les
 
-horaires suivants :
--
+4
 
-du lundi au vendredi : 7h à 20h ;
+1 ...
 
 -
 
-le samedi : 7h à 19h.
+...
 
-2 Les horaires dominicaux demeurent inchangés.
-3 L'alinéa 1er n'est pas applicable aux établissements bénéficiant déjà d'horaires plus étendus.
+-
+
+...
+
+2 ...
+3 ...
 
 Art. 6
 1 Les dérogations au sens de l'article 7 de l'ordonnance 2 COVID-19 ne peuvent en principe être
@@ -106,22 +105,21 @@ y relatives après consultation de la cheffe du département en charge de la san
 
 Art. 7
 
-2
+2, 4
 
 1 Les entreprises, institutions privées et administrations communales prennent toutes les mesures
 
 nécessaires permettant le respect des norme d'hygiène et de distance sociale communiquées par les
 autorités sanitaires.
-2 Les entreprises et les institutions privées et administrations communales sont exhortées à ne
-
-demander des certificats médicaux pour l'absence de leurs employés qu'à partir du 10ème jour
-d'absence.
+2 ...
 
 1
 2
+4
 
 Modifié par le arrêté du 01.04.2020 entré en vigueur le 02.04.2020
-Modifié par le arrêté du 24.04.2020 entré en vigueur le 24.04.2020
+Modifié par le arrêté du 24.04.2020 entré en vigueur le 27.04.2020
+Modifié par le arrêté du 06.05.2020 entré en vigueur le 11.05.2020
 
 2
 
@@ -147,13 +145,21 @@ d'hygiène et de distance sociale communiquées par les autorités sanitaires.
 3 ...
 
 Art. 9
+
+4
+
 1 Le département en charge de la formation et de la jeunesse est compétent pour mettre en œuvre
 
 l'article 5, alinéas 1 et 2 de l'ordonnance 2 COVID-19.
 
-2 Il met également en œuvre l'article 5, alinéa 3 de l'ordonnance 2 COVID-19, en concertation avec le
+2 Le département en charge de la formation organise l'offre de prise en charge des élèves prévue par
 
-département en charge des infrastructures et des ressources humaines.
+l'article 5, alinéa 1er de l'ordonnance 2 COVID-19, en concertation avec le département en charge de
+l'accueil de jour des enfants.
+
+3 Le département en charge de la formation surveille la mise en oeuvre des plans de protection établis
+
+par les hautes écoles, conformément à l'article 5a, alinéa 4 de l'ordonnance 2 COVID-19.
 
 Art. 9a
 
@@ -165,7 +171,7 @@ protection aux particuliers.
 
 Art. 10
 
-2
+2, 4
 
 1 Le département en charge des infrastructures et des ressources humaines organise et adapte la
 
@@ -174,6 +180,21 @@ prestation d'accueil de jour des enfants.
 2 La cheffe du département en charge des infrastructures et des ressources humaines est compétente
 
 pour édicter les dispositions précisant les modalités de cet accueil.
+
+3 Le département en charge des infrastructures et des ressources humaines surveille la mise en oeuvre
+
+des plans de protection des structures d'accueil de jour des enfants, conformément à l'article 5, alinéa
+4 de l'ordonnance 2 COVID-19.
+
+1
+2
+4
+
+Modifié par le arrêté du 01.04.2020 entré en vigueur le 02.04.2020
+Modifié par le arrêté du 24.04.2020 entré en vigueur le 27.04.2020
+Modifié par le arrêté du 06.05.2020 entré en vigueur le 11.05.2020
+
+3
 
 Art. 11
 1 Pour permettre la mise en œuvre de mesures d'accompagnement urgentes en faveur de l'emploi, il
@@ -186,13 +207,6 @@ Art. 12
 
 de santé du canton peuvent être dispensés. Le chef de l'EMCC peut prévoir d'autres catégories de
 dispenses.
-1
-2
-
-Modifié par le arrêté du 01.04.2020 entré en vigueur le 02.04.2020
-Modifié par le arrêté du 24.04.2020 entré en vigueur le 24.04.2020
-
-3
 
 Art. 13
 
@@ -241,6 +255,13 @@ est applicable.
 3 Les contraventions à l'ordonnance 2 COVID-19 qui ne sont pas réprimées selon la procédure
 
 d'amende d'ordre le sont par les préfets ou par le Ministère public.
+3
+1
+
+Modifié par le arrêté du 29.04.2020 entré en vigueur le 28.04.2020
+Modifié par le arrêté du 01.04.2020 entré en vigueur le 02.04.2020
+
+4
 
 Art. 17
 1 L'arrêté du 16 mars 2020 relatif aux mesures de protection de la population et de soutien aux
@@ -251,14 +272,6 @@ Art. 18
 1 Le présent arrêté entre en vigueur le 18 mars 2020 à 18 heures et est en vigueur jusqu'au 19 avril
 
 2020.
-
-3
-1
-
-Modifié par le arrêté du 29.04.2020 entré en vigueur le 28.04.2020
-Modifié par le arrêté du 01.04.2020 entré en vigueur le 02.04.2020
-
-4
 
 2 Si la validité des articles 5 à 9 de l'ordonnance 2 COVID-19, dans sa teneur au 17 mars 2020, est
 
