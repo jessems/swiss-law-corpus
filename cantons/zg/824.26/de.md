@@ -3,21 +3,23 @@ jurisdiction: "ZG"
 number: "824.26"
 title: "Gebührentarif für die Lebensmittelkontrolle"
 lang: "de"
-version: "2016-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/824.26/versions/1508/show_as_json"
+version: "2020-05-11"
+source: "https://bgs.zg.ch/api/de/texts_of_law/824.26/versions/2099/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20688"
 format: "lexwork"
 ---
 
 824.26
 
-Gebührentarif für die Lebensmittelkontrolle
+Gebührentarif für die Lebensmittelkontrolle \*
 
-Vom 20. Dezember 2005 (Stand 1. Januar 2016)
+(GebLMK)
+
+Vom 20. Dezember 2005 (Stand 11. Mai 2020)
 
 Die Gesundheitsdirektion des Kantons Zug,
 
-gestützt auf Art. 45 des Bundesgesetzes über Lebensmittel und Gebrauchsgegenstände (Lebensmittelgesetz, LMG) vom 9. Oktober 1992[^1], auf Art. 75 der Lebensmittel- und Gebrauchsgegenständeverordnung (LGV) vom 23. November 2005[^2] und § 8 der kantonalen Vollziehungsverordnung zum Bundesgesetz über Lebensmittel und Gebrauchsgegenstände (VV LMG) vom 13. Juni 1995[^3],
+gestützt auf Art. 58 des Bundesgesetzes über Lebensmittel und Gebrauchsgegenstände (Lebensmittelgesetz, LMG) vom 20. Juni 2014[^1], Art. 113 der Verordnung über den Vollzug der Lebensmittelgesetzgebung (LMVV) vom 16. Dezember 2016[^2] und § 8 der Vollziehungsverordnung zum Bundesgesetz über Lebensmittel und Gebrauchsgegenstände (VV LMG) vom 13. Juni 1995[^3], \*
 
 verfügt:
 
@@ -26,8 +28,8 @@ verfügt:
 <sup>1</sup> In der amtlichen Lebensmittelkontrolle unter der Leitung der Kantonschemikerin oder des Kantonschemikers werden folgende Gebühren in Taxpunkten (TP) erhoben: \*
 
 - 1. Inspektionen und Probenerhebungen
-  -  Grundtaxe (Abgeltung des Administrativaufwands der Kontrollorgane auf der Amtsstelle einschliesslich der Vorbereitung von Kontrollen): Pauschale: 35 TP
-  -  Wegpauschale: 35 TP
+  -  …
+  -  Wegpauschale: 20 TP
   -  Inspektionen und Probenerhebungen vor Ort: für jede angebrochene 1/4 Stunde: 15 TP
   -  Administrative Erfassung der erhobenen Proben durch das Sekretariat: für die erste Probe Pauschale: 20 TP, für jede weitere Probe zusätzlich Pauschale: 2 TP
 - 2. Technische Untersuchungen: nach Gebührentarif des Verbandes der Kantonschemiker der Schweiz
@@ -44,7 +46,7 @@ verfügt:
 
 ###### § 2 Gebührenverzicht
 
-<sup>1</sup> Liegen lediglich Bagatellbeanstandungen vor, kann auf die Erhebung von Gebühren verzichtet werden.
+<sup>1</sup> In besonders leichten Fällen von Beanstandungen wird auf das Erheben der Gebühr verzichtet. \*
 
 ###### § 3 Taxpunktwert
 
@@ -63,16 +65,26 @@ GS 28, 585
 | 20.12.2005 | 01.01.2006 | Erlass | Erstfassung | GS 28, 585 |
 | 09.12.2015 | 01.01.2016 | § 1 Abs. 1 | geändert | GS 2015/064 |
 | 09.12.2015 | 01.01.2016 | § 3 Abs. 1 | geändert | GS 2015/064 |
+| 04.05.2020 | 11.05.2020 | Erlasstitel | geändert | GS 2020/020 |
+| 04.05.2020 | 11.05.2020 | Ingress | geändert | GS 2020/020 |
+| 04.05.2020 | 11.05.2020 | § 1 Abs. 1, 1., a) | aufgehoben | GS 2020/020 |
+| 04.05.2020 | 11.05.2020 | § 1 Abs. 1, 1., b) | geändert | GS 2020/020 |
+| 04.05.2020 | 11.05.2020 | § 2 Abs. 1 | geändert | GS 2020/020 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 20.12.2005 | 01.01.2006 | Erstfassung | GS 28, 585 |
+| Erlasstitel | 04.05.2020 | 11.05.2020 | geändert | GS 2020/020 |
+| Ingress | 04.05.2020 | 11.05.2020 | geändert | GS 2020/020 |
 | § 1 Abs. 1 | 09.12.2015 | 01.01.2016 | geändert | GS 2015/064 |
+| § 1 Abs. 1, 1., a) | 04.05.2020 | 11.05.2020 | aufgehoben | GS 2020/020 |
+| § 1 Abs. 1, 1., b) | 04.05.2020 | 11.05.2020 | geändert | GS 2020/020 |
+| § 2 Abs. 1 | 04.05.2020 | 11.05.2020 | geändert | GS 2020/020 |
 | § 3 Abs. 1 | 09.12.2015 | 01.01.2016 | geändert | GS 2015/064 |
 
 [^1]: SR 817.0
-[^2]: SR 817.02
+[^2]: SR 817.042
 [^3]: BGS 824.2
 [^4]: nicht in GS
