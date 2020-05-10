@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII A/61/3"
 title: "Verordnung über Massnahmen zur Bekämpfung des Coronavirus (COVID-19) und dessen Auswirkungen im Kanton Glarus"
 lang: "de"
-version: "2020-04-27"
-source: "https://www.lexfind.ch/tolv/187877/de"
+version: "2020-05-11"
+source: "https://www.lexfind.ch/tolv/188143/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32379"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung über Massnahmen zur Bekämpfung des
 Coronavirus (COVID-19) und dessen Auswirkungen im
 Kanton Glarus
 (COVID-19-Verordnung GL)
-Vom 31. März 2020 (Stand 27. April 2020)
+Vom 31. März 2020 (Stand 11. Mai 2020)
 
 Der Regierungsrat,
 gestützt auf Artikel 99 Absatz 1 Buchstabe d der Verfassung des Kantons
@@ -77,16 +77,9 @@ Die zuständigen Instanzen können bei Gefahr in Verzug weitere Massnahmen ergre
 
 2. Massnahmen gegenüber der Bevölkerung, Organisationen und
 Institutionen
-Art. 3
+Art. 3 *
 
-Betreuungsangebote
-
-Die Gemeinden gewährleisten für die Lernenden der Kindergarten- und der
-Primarstufe (1. und 2. Kindergarten; 1.–6. Klasse) ein unentgeltliches Betreuungsangebot während der üblichen Schulzeiten. Die Tagesstrukturen sind
-offen zu halten.
-2
-…… *
-1
+……
 
 Art. 4
 
@@ -109,9 +102,12 @@ Treffsicherheit als Voraussetzung für die Erteilung der Jagdberechtigung verzic
 
 Art. 5a *
 
-Schliessung von Einrichtungen und Verbot von Veranstaltungen
+Überwachung der Schutzkonzepte *
 
 Zuständige kantonale Behörde für die Schliessung von einzelnen Einrichtungen oder das Verbieten von einzelnen Veranstaltungen gemäss Artikel 6a Absatz 5 COVID-19-Verordnung 2 ist das Departement Volkswirtschaft und Inneres.
+2
+Zuständige kantonale Behörde für die Überwachung der Umsetzung der
+Schutzkonzepte gemäss Artikel 5 Absatz 4 und Artikel 5a Absatz 4 COVID19-Verordnung 2 ist das Departement Bildung und Kultur. *
 1
 
 1)
@@ -141,22 +137,26 @@ Volkswirtschaft und Inneres.
 Gesundheitsversorgung
 Art. 7
 
-Besuchsverbot
+Besuchseinschränkungen *
 
-Der Besuch von Patientinnen und Patienten von Spitälern oder Bewohnerinnen und Bewohnern von Alters- und Pflegeheimen sowie von Einrichtungen für Menschen mit Behinderungen ist verboten.
+Der Besuch von Patientinnen und Patienten von Spitälern oder Bewohnerinnen und Bewohnern von Alters- und Pflegeheimen sowie von Einrichtungen für Menschen mit Behinderungen ist möglich, wenn er: *
+a. * angemeldet und kontrolliert erfolgt;
+b. * in einer definierten Begegnungszone stattfindet; und
+c. * die Präventionsmassnahmen gemäss den Empfehlungen des Bundesamtes für Gesundheit eingehalten werden.
 2
-Das Besuchsverbot gilt nicht für:
+Die Leitungen der Einrichtungen können bei folgenden Personen in Abweichung von Absatz 1 Buchstabe b Begegnungen an einem individuell definierten Ort der Einrichtung bewilligen: *
 a.
 Eltern, die ihre Kinder besuchen;
 b.
 Partner, die eine gebärende Frau besuchen;
-c.
-Angehörige, die eine sterbende Person besuchen.
+c. * Angehörige, die eine sterbende Person besuchen;
+d. * Angehörige von Personen, die sich in einer besonders schwierigen
+oder belastenden Situation befinden.
 3
-Die Leitungen der Einrichtungen können bei Personen, die sich in einer besonders schwierigen oder belastenden Situation befinden, weitere Ausnahmen vom Besuchsverbot bewilligen.
+Das zuständige Departement kann für einzelne Einrichtungen oder
+Standorte weitergehende Einschränkungen oder ein generelles Besuchsverbot erlassen. *
 4
-Die Einrichtungen stellen sicher, dass die Präventionsmassnahmen gemäss den Empfehlungen des Bundesamtes für Gesundheit bei Besuchen
-eingehalten werden.
+…… *
 1
 
 Art. 8
@@ -170,6 +170,9 @@ Die Leitungen der Einrichtungen können in besonderen Fällen Ausnahmen
 von diesem Verbot vorsehen.
 1
 
+3
+
+VIII A/61/3
 Art. 9
 
 Isolationspflicht
@@ -179,9 +182,6 @@ Behinderungen sind verpflichtet, Patientinnen und Patienten oder Bewohnerinnen u
 Empfehlungen des Bundesamtes für Gesundheit zu isolieren.
 1
 
-3
-
-VIII A/61/3
 4. Wirtschaftliche Massnahmen
 Art. 10
 
@@ -215,6 +215,13 @@ Rechts (Debitoren) beträgt 120 Tage. Vorbehalten bleiben die Zahlungsfristen f�
 Bei Ratenzahlungen oder der Stundung von Forderungen gemäss Artikel 10 Finanzhaushaltgesetz wird bis am 31. Dezember 2020 kein Zins erho ben.
 1
 
+1)
+
+4
+
+GS VI A/1/2
+
+VIII A/61/3
 5. Massnahmen in der kantonalen Verwaltung
 Art. 12
 
@@ -226,34 +233,11 @@ die angestellte Person hat pro Fall Anspruch auf bis zu fünf (anstatt
 drei) Tage bezahlten Urlaub bei Krankheit eigener Kinder oder bei
 Krankheit pflegebedürftiger Familienmitglieder, wenn die Hilfeleistung
 nicht von einer anderen Person wahrgenommen werden kann (in Abweichung zu Art. 16 Abs. 2 Bst. e PV);
-1
-
-1)
-2)
-
-4
-
-GS VI A/1/2
-GS II A/6/2
-
-VIII A/61/3
-die Erreichbarkeit der Organisationseinheiten vor Ort wird wie folgt
-angepasst (in Abweichung zu Art. 60 PV):
-1.
-Organisationseinheiten, bei denen eine persönliche Erreichbarkeit für die Erledigung von Verwaltungsaufgaben nicht notwendig
-ist, bleiben für die Öffentlichkeit geschlossen;
-2.
-Organisationseinheiten, bei denen eine persönliche Erreichbarkeit für die Erledigung von Verwaltungsaufgaben notwendig ist,
-sind für die Öffentlichkeit nur nach vorgängiger telefonischer,
-schriftlicher oder elektronischer Terminvereinbarung geöffnet;
-3.
-die telefonische Erreichbarkeit der Organisationseinheiten ist von
-8.00 bis 12.00 Uhr zu gewährleisten. Vorbehalten bleibt die telefonische Erreichbarkeit der Departemente und der Staatskanzlei
-sowie den von diesen bezeichneten nachgeordneten Organisationseinheiten, die auch am Nachmittag zu den ordentlichen Öffnungszeiten telefonisch erreichbar sein müssen.
+b. * ……
 c.
 für Dienstfahrten sind nach Möglichkeit private Motorfahrzeuge zu benützen (in Abweichung zu Art. 99 Abs. 1 PV);
 d. * die Parkgebühren von Angestellten werden als Spesen vergütet.
-b.
+1
 
 6. Strafbestimmungen
 Art. 13
@@ -280,10 +264,15 @@ Art. 15
 
 Geltungsdauer
 
-Die Bestimmungen von Artikel 1, 2, 4, 5, 10 und 11 gelten bis zum 31. Dezember 2020. *
+Die Bestimmungen von Artikel 1, 2, 4, 5, 10, 11 und 12 gelten bis zum
+31. Dezember 2020. *
 2
-Im Übrigen gilt die Verordnung bis am 10. Mai 2020. *
+Im Übrigen gilt die Verordnung bis am 8. Juni 2020. *
 1
+
+2)
+
+GS II A/6/2
 
 5
 
@@ -360,6 +349,166 @@ geändert
 
 SBE 2020 09
 
+05.05.2020
+
+11.05.2020
+
+Art. 3
+
+aufgehoben
+
+SBE 2020 15
+
+05.05.2020
+
+11.05.2020
+
+Art. 5a
+
+Sachüberschrift geänd.
+
+SBE 2020 15
+
+05.05.2020
+
+11.05.2020
+
+Art. 5a Abs. 2
+
+eingefügt
+
+SBE 2020 15
+
+05.05.2020
+
+11.05.2020
+
+Art. 7
+
+Sachüberschrift geänd.
+
+SBE 2020 15
+
+05.05.2020
+
+11.05.2020
+
+Art. 7 Abs. 1
+
+geändert
+
+SBE 2020 15
+
+05.05.2020
+
+11.05.2020
+
+Art. 7 Abs. 1, a.
+
+eingefügt
+
+SBE 2020 15
+
+05.05.2020
+
+11.05.2020
+
+Art. 7 Abs. 1, b.
+
+eingefügt
+
+SBE 2020 15
+
+05.05.2020
+
+11.05.2020
+
+Art. 7 Abs. 1, c.
+
+eingefügt
+
+SBE 2020 15
+
+05.05.2020
+
+11.05.2020
+
+Art. 7 Abs. 2
+
+geändert
+
+SBE 2020 15
+
+05.05.2020
+
+11.05.2020
+
+Art. 7 Abs. 2, c.
+
+geändert
+
+SBE 2020 15
+
+05.05.2020
+
+11.05.2020
+
+Art. 7 Abs. 2, d.
+
+eingefügt
+
+SBE 2020 15
+
+05.05.2020
+
+11.05.2020
+
+Art. 7 Abs. 3
+
+geändert
+
+SBE 2020 15
+
+05.05.2020
+
+11.05.2020
+
+Art. 7 Abs. 4
+
+aufgehoben
+
+SBE 2020 15
+
+05.05.2020
+
+11.05.2020
+
+Art. 12 Abs. 1, b.
+
+aufgehoben
+
+SBE 2020 15
+
+05.05.2020
+
+11.05.2020
+
+Art. 15 Abs. 1
+
+geändert
+
+SBE 2020 15
+
+05.05.2020
+
+11.05.2020
+
+Art. 15 Abs. 2
+
+geändert
+
+SBE 2020 15
+
 6
 
 VIII A/61/3
@@ -374,6 +523,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 3
+
+05.05.2020
+
+11.05.2020
+
+aufgehoben
+
+SBE 2020 15
 
 Art. 3 Abs. 2
 
@@ -395,6 +554,136 @@ eingefügt
 
 SBE 2020 09
 
+Art. 5a
+
+05.05.2020
+
+11.05.2020
+
+Sachüberschrift geänd.
+
+SBE 2020 15
+
+Art. 5a Abs. 2
+
+05.05.2020
+
+11.05.2020
+
+eingefügt
+
+SBE 2020 15
+
+Art. 7
+
+05.05.2020
+
+11.05.2020
+
+Sachüberschrift geänd.
+
+SBE 2020 15
+
+Art. 7 Abs. 1
+
+05.05.2020
+
+11.05.2020
+
+geändert
+
+SBE 2020 15
+
+Art. 7 Abs. 1, a.
+
+05.05.2020
+
+11.05.2020
+
+eingefügt
+
+SBE 2020 15
+
+Art. 7 Abs. 1, b.
+
+05.05.2020
+
+11.05.2020
+
+eingefügt
+
+SBE 2020 15
+
+Art. 7 Abs. 1, c.
+
+05.05.2020
+
+11.05.2020
+
+eingefügt
+
+SBE 2020 15
+
+Art. 7 Abs. 2
+
+05.05.2020
+
+11.05.2020
+
+geändert
+
+SBE 2020 15
+
+Art. 7 Abs. 2, c.
+
+05.05.2020
+
+11.05.2020
+
+geändert
+
+SBE 2020 15
+
+Art. 7 Abs. 2, d.
+
+05.05.2020
+
+11.05.2020
+
+eingefügt
+
+SBE 2020 15
+
+Art. 7 Abs. 3
+
+05.05.2020
+
+11.05.2020
+
+geändert
+
+SBE 2020 15
+
+Art. 7 Abs. 4
+
+05.05.2020
+
+11.05.2020
+
+aufgehoben
+
+SBE 2020 15
+
+Art. 12 Abs. 1, b.
+
+05.05.2020
+
+11.05.2020
+
+aufgehoben
+
+SBE 2020 15
+
 Art. 12 Abs. 1, d.
 
 21.04.2020
@@ -415,6 +704,16 @@ geändert
 
 SBE 2020 09
 
+Art. 15 Abs. 1
+
+05.05.2020
+
+11.05.2020
+
+geändert
+
+SBE 2020 15
+
 Art. 15 Abs. 2
 
 14.04.2020
@@ -434,5 +733,15 @@ Art. 15 Abs. 2
 geändert
 
 SBE 2020 09
+
+Art. 15 Abs. 2
+
+05.05.2020
+
+11.05.2020
+
+geändert
+
+SBE 2020 15
 
 7
