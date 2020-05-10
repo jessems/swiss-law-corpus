@@ -4,27 +4,27 @@ sr: "0.353.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/303"
 title: "Internationales Übereinkommen vom 9. Dezember 1999 zur Bekämpfung der Finanzierung des Terrorismus (mit Anlage)"
 lang: "de"
-version: "2016-08-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/303/20160817/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-303-20160817-de-pdf-a.pdf"
+version: "2020-05-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/303/20200511/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-303-20200511-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Übersetzung1
+Übersetzung
 
 0.353.22
 
 Internationales Übereinkommen
 zur Bekämpfung der Finanzierung des Terrorismus
 Abgeschlossen in New York am 9. Dezember 1999
-Von der Bundesversammlung genehmigt am 12. März 20032
+Von der Bundesversammlung genehmigt am 12. März 20031
 Schweizerische Ratifikationsurkunde hinterlegt am 23. September 2003
 Für die Schweiz in Kraft getreten am 23. Oktober 2003
 
-(Stand am 17. August 2016)
+(Stand am 11. Mai 2020)
 
 Präambel
 Die Vertragsstaaten dieses Übereinkommens,
-eingedenk der Ziele und Grundsätze der Charta der Vereinten Nationen3 betreffend
+eingedenk der Ziele und Grundsätze der Charta der Vereinten Nationen2 betreffend
 die Wahrung des Weltfriedens und der internationalen Sicherheit sowie die Förderung guter Nachbarschaft, freundschaftlicher Beziehungen und der Zusammenarbeit
 zwischen den Staaten,
 tief besorgt über die weltweite Eskalation terroristischer Handlungen aller Arten und
@@ -41,14 +41,12 @@ die freundschaftlichen Beziehungen zwischen den Staaten und den Völkern gefähr
 unmissverständlich als kriminell und nicht zu rechtfertigen verurteilen,
 im Hinblick darauf, dass die Staaten in der Erklärung über Massnahmen zur Beseitigung des internationalen Terrorismus auch aufgefordert werden, den Anwendungsbereich der bestehenden völkerrechtlichen Bestimmungen über die Verhütung,
 Bekämpfung und Beseitigung des Terrorismus in allen seinen Arten und Erscheinungsformen dringend zu überprüfen, um sicherzustellen, dass es einen umfassenden rechtlichen Rahmen gibt, der alle Aspekte der Frage erfasst,
-
+unter Hinweis auf Absatz 3 Buchstabe f der Resolution 51/210 der Generalversammlung vom 17. Dezember 1996, in der die Versammlung alle Staaten aufgefordert hat,
+Massnahmen zu ergreifen, um durch geeignete innerstaatliche Massnahmen die
 AS 2004 2535; BBl 2002 5390
 1
-Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
-dieser Sammlung.
-2
 Art. 1 Abs. 1 Bst. a des BB vom 12. März 2003 (AS 2004 2519).
-3
+2
 SR 0.120
 
 1
@@ -57,8 +55,6 @@ SR 0.120
 
 Auslieferung
 
-unter Hinweis auf Absatz 3 Buchstabe f der Resolution 51/210 der Generalversammlung vom 17. Dezember 1996, in der die Versammlung alle Staaten aufgefordert hat,
-Massnahmen zu ergreifen, um durch geeignete innerstaatliche Massnahmen die
 Finanzierung von Terroristen und terroristischen Organisationen zu verhindern und
 zu bekämpfen, gleichviel ob diese unmittelbar oder mittelbar durch Organisationen
 erfolgt, die auch wohltätigen, sozialen oder kulturellen Zielen dienen oder vorgeben,
@@ -89,14 +85,15 @@ Art. 1
 Im Sinne dieses Übereinkommens bedeutet der Ausdruck
 1. «finanzielle Mittel» Vermögenswerte jeder Art, materielle oder immaterielle,
 bewegliche oder unbewegliche, wie auch immer diese erworben wurden, sowie
-rechtserhebliche Schriftstücke oder Urkunden jedweder, einschliesslich elektroni2
+rechtserhebliche Schriftstücke oder Urkunden jedweder, einschliesslich elektronischer oder digitaler, Form, die das Recht auf solche Vermögenswerte oder Rechte
+daran belegen, darunter, ohne darauf beschränkt zu sein, Bankkredite, Reiseschecks,
+
+2
 
 Bekämpfung der Finanzierung des Terrorismus. Internationales Übereink.
 
 0.353.22
 
-scher oder digitaler, Form, die das Recht auf solche Vermögenswerte oder Rechte
-daran belegen, darunter, ohne darauf beschränkt zu sein, Bankkredite, Reiseschecks,
 Bankschecks, Zahlungsanweisungen, Aktien, Wertpapiere, Schuldverschreibungen,
 Wechsel und Akkreditive;
 2. «staatliche oder öffentliche Einrichtung» alle ständigen oder nichtständigen
@@ -136,16 +133,15 @@ Ist ein Vertragsstaat nicht mehr Vertragspartei eines in der Anlage aufgeführte
 Erklärung nach diesem Artikel abgeben.
 
 3. Die tatsächliche Verwendung der finanziellen Mittel zur Begehung einer in Absatz 1 Buchstabe a oder b genannten Straftat ist nicht Voraussetzung für die Einstufung einer Handlung als Straftat im Sinne von Absatz 1.
-
+4. Eine Straftat begeht auch, wer versucht, eine in Absatz 1 genannte Straftat zu
+begehen.
+5. Eine Straftat begeht ferner, wer
 3
 
 0.353.22
 
 Auslieferung
 
-4. Eine Straftat begeht auch, wer versucht, eine in Absatz 1 genannte Straftat zu
-begehen.
-5. Eine Straftat begeht ferner, wer
 a)
 
 als Mittäter oder Gehilfe an einer in Absatz 1 oder 4 genannten Straftat teilnimmt;
@@ -185,16 +181,15 @@ Sitz in seinem Hoheitsgebiet hat oder die nach seinem Recht gegründet wurde, zu
 Verantwortung ziehen zu können, wenn eine für die Leitung oder Kontrolle dieser
 juristischen Person zuständige Person in dieser Eigenschaft eine in Artikel 2 genannte Straftat begangen hat. Eine solche Verantwortlichkeit kann strafrechtlicher, zivilrechtlicher oder verwaltungsrechtlicher Art sein.
 2. Die Verantwortlichkeit besteht unabhängig von der strafrechtlichen Verantwortlichkeit von Einzelpersonen, welche die Straftaten begangen haben.
-
+3. Jeder Vertragsstaat stellt insbesondere sicher, dass gegen die nach Absatz 1 verantwortlichen juristischen Personen wirksame, angemessene und abschreckende
+strafrechtliche, zivilrechtliche oder verwaltungsrechtliche Sanktionen verhängt
+werden können. Diese können auch vermögensrechtliche Sanktionen einschliessen.
 4
 
 Bekämpfung der Finanzierung des Terrorismus. Internationales Übereink.
 
 0.353.22
 
-3. Jeder Vertragsstaat stellt insbesondere sicher, dass gegen die nach Absatz 1 verantwortlichen juristischen Personen wirksame, angemessene und abschreckende
-strafrechtliche, zivilrechtliche oder verwaltungsrechtliche Sanktionen verhängt
-werden können. Diese können auch vermögensrechtliche Sanktionen einschliessen.
 Art. 6
 Jeder Vertragsstaat trifft die erforderlichen Massnahmen, einschliesslich, wenn dies
 zweckmässig ist, Massnahmen der innerstaatlichen Gesetzgebung, um sicherzustellen, dass strafbare Handlungen im Sinne dieses Übereinkommens unter keinen
@@ -245,6 +240,10 @@ die Straftat an Bord eines Luftfahrzeugs begangen wird, das von der Regierung di
 
 3. Bei der Ratifikation, Annahme oder Genehmigung dieses Übereinkommens oder
 dem Beitritt zu diesem notifiziert jeder Vertragsstaat dem Generalsekretär der Vereinten Nationen, für welche Fälle er in Übereinstimmung mit Absatz 2 seine Gerichtsbarkeit begründet hat. Der betreffende Vertragsstaat notifiziert etwaige Änderungen umgehend dem Generalsekretär.
+4. Jeder Vertragsstaat trifft ferner die erforderlichen Massnahmen, um seine Gerichtsbarkeit über die in Artikel 2 genannten Straftaten für den Fall zu begründen,
+dass der Verdächtige sich in seinem Hoheitsgebiet befindet und er ihn nicht an einen
+der Vertragsstaaten ausliefert, die in Übereinstimmung mit Absatz 1 oder 2 ihre
+Gerichtsbarkeit begründet haben.
 
 5
 
@@ -252,10 +251,6 @@ dem Beitritt zu diesem notifiziert jeder Vertragsstaat dem Generalsekretär der 
 
 Auslieferung
 
-4. Jeder Vertragsstaat trifft ferner die erforderlichen Massnahmen, um seine Gerichtsbarkeit über die in Artikel 2 genannten Straftaten für den Fall zu begründen,
-dass der Verdächtige sich in seinem Hoheitsgebiet befindet und er ihn nicht an einen
-der Vertragsstaaten ausliefert, die in Übereinstimmung mit Absatz 1 oder 2 ihre
-Gerichtsbarkeit begründet haben.
 5. Beansprucht mehr als ein Vertragsstaat die Gerichtsbarkeit über die in Artikel 2
 genannten Straftaten, so bemühen sich die betreffenden Vertragsstaaten, ihre Massnahmen insbesondere in Bezug auf die Bedingungen für die Strafverfolgung und die
 Modalitäten der gegenseitigen Rechtshilfe in geeigneter Weise aufeinander abzustimmen.
@@ -281,25 +276,23 @@ genannte Straftat begangen hat oder verdächtigt wird, eine solche begangen zu
 haben, sich möglicherweise in seinem Hoheitsgebiet befindet, so trifft er die nach
 seinem innerstaatlichen Recht erforderlichen Massnahmen, um den Sachverhalt,
 über den er unterrichtet wurde, zu untersuchen.
-2. Hält der Vertragsstaat, in dessen Hoheitsgebiet sich der Täter oder der Verdächtige befindet, es in Anbetracht der Umstände für gerechtfertigt, so trifft er nach sei-
-
-6
-
-Bekämpfung der Finanzierung des Terrorismus. Internationales Übereink.
-
-0.353.22
-
-nem innerstaatlichen Recht die geeigneten Massnahmen, um die Anwesenheit dieser
+2. Hält der Vertragsstaat, in dessen Hoheitsgebiet sich der Täter oder der Verdächtige befindet, es in Anbetracht der Umstände für gerechtfertigt, so trifft er nach seinem innerstaatlichen Recht die geeigneten Massnahmen, um die Anwesenheit dieser
 Person zum Zweck der Strafverfolgung oder der Auslieferung sicherzustellen.
 3. Jede Person, gegen welche die in Absatz 2 genannten Massnahmen getroffen
 werden, ist berechtigt,
 a)
 
+6
+
 unverzüglich mit dem nächsten zuständigen Vertreter des Staates, dessen
 Staatsangehörige sie ist oder der sonst zur Wahrung ihrer Rechte befugt ist,
+
+Bekämpfung der Finanzierung des Terrorismus. Internationales Übereink.
+
+0.353.22
+
 oder, wenn die betreffende Person staatenlos ist, des Staates, in dem sie
 ihren gewöhnlichen Aufenthalt hat, in Verbindung zu treten;
-
 b)
 
 den Besuch eines Vertreters dieses Staates zu empfangen;
@@ -334,15 +327,16 @@ Recht dieses Staates.
 diesem Staat zurück überstellt wird, um dort die Strafe zu verbüssen, die als Ergebnis des Gerichts- oder anderen Verfahrens verhängt wird, dessentwegen um ihre
 Auslieferung oder Überstellung ersucht wurde, und sind dieser Staat und der um
 Auslieferung ersuchende Staat mit dieser Vorgehensweise und etwaigen anderen
+Bedingungen, die sie für zweckmässig erachten, einverstanden, so entbindet diese
+Auslieferung oder Überstellung unter Vorbehalt den ersuchenden Vertragsstaat von
+der in Absatz 1 genannten Verpflichtung.
+
 7
 
 0.353.22
 
 Auslieferung
 
-Bedingungen, die sie für zweckmässig erachten, einverstanden, so entbindet diese
-Auslieferung oder Überstellung unter Vorbehalt den ersuchenden Vertragsstaat von
-der in Absatz 1 genannten Verpflichtung.
 Art. 11
 1. Die in Artikel 2 genannten Straftaten gelten als in jeden zwischen Vertragsstaaten
 vor dem Inkrafttreten dieses Übereinkommens bestehenden Auslieferungsvertrag
@@ -375,6 +369,9 @@ das Bankgeheimnis ablehnen.
 3. Der ersuchende Vertragsstaat darf Informationen oder Beweismittel, die vom
 ersuchten Vertragsstaat zur Verfügung gestellt wurden, nicht ohne dessen vorherige
 Zustimmung für Ermittlungen, Strafverfolgungen oder Verfahren, die nicht im Ersuchen genannt sind, weitergeben oder verwenden.
+4. Jeder Vertragsstaat kann die Schaffung von Mechanismen erwägen, um Informationen oder Beweismittel, die zur Begründung strafrechtlicher, zivilrechtlicher oder
+verwaltungsrechtlicher Verantwortlichkeit nach Artikel 5 erforderlich sind, an
+andere Vertragsstaaten weiterzugeben.
 
 8
 
@@ -382,9 +379,6 @@ Bekämpfung der Finanzierung des Terrorismus. Internationales Übereink.
 
 0.353.22
 
-4. Jeder Vertragsstaat kann die Schaffung von Mechanismen erwägen, um Informationen oder Beweismittel, die zur Begründung strafrechtlicher, zivilrechtlicher oder
-verwaltungsrechtlicher Verantwortlichkeit nach Artikel 5 erforderlich sind, an
-andere Vertragsstaaten weiterzugeben.
 5. Die Vertragsstaaten erfüllen ihre Verpflichtungen nach den Absätzen 1 und 2 in
 Übereinstimmung mit den zwischen ihnen bestehenden Verträgen oder sonstigen
 Übereinkünften über die gegenseitige Rechtshilfe oder den Informationsaustausch.
@@ -412,13 +406,6 @@ Art. 16
 1. Eine Person, die im Hoheitsgebiet eines Vertragsstaats in Haft gehalten wird oder
 eine Strafe verbüsst und um deren Anwesenheit in einem anderen Vertragsstaat zum
 Zweck der Identifizierung, der Zeugenaussage oder einer sonstigen Form der Unterstützung bei der Beweiserhebung im Rahmen von Ermittlungen oder der Strafverfolgung wegen in Artikel 2 genannter Straftaten ersucht wird, darf unter den folgenden Bedingungen überstellt werden:
-
-9
-
-0.353.22
-
-Auslieferung
-
 a)
 
 Die Person willigt nach vorheriger Aufklärung aus freien Stücken ein;
@@ -429,6 +416,12 @@ die zuständigen Behörden beider Staaten stimmen unter den von diesen
 Staaten für geeignet erachteten Bedingungen zu.
 
 2. Für die Zwecke dieses Artikels gilt Folgendes:
+9
+
+0.353.22
+
+Auslieferung
+
 a)
 
 Der Staat, dem die betreffende Person überstellt wird, ist befugt und verpflichtet, die Person in Haft zu halten, sofern der Staat, von dem sie überstellt wurde, nichts anderes verlangt oder genehmigt;
@@ -465,23 +458,25 @@ Art. 18
 1. Die Vertragsstaaten arbeiten bei der Verhütung der in Artikel 2 genannten Straftaten zusammen, indem sie alle durchführbaren Massnahmen treffen, wozu erforderlichenfalls auch eine Anpassung ihrer innerstaatlichen Rechtsvorschriften gehört, um
 Vorbereitungen in ihren jeweiligen Hoheitsgebieten für die Begehung dieser Straftaten innerhalb oder ausserhalb ihrer Hoheitsgebiete zu verhindern und zu bekämpfen,
 einschliesslich
-a)
 
 10
+
+a)
 
 Massnahmen, um in ihren Hoheitsgebieten rechtswidrige Tätigkeiten von
 Personen und Organisationen zu verbieten, die wissentlich zur Begehung der
 in Artikel 2 genannten Straftaten ermutigen, anstiften, diese organisieren
 oder solche Straftaten selbst begehen;
 
-Bekämpfung der Finanzierung des Terrorismus. Internationales Übereink.
-
 b)
-
-0.353.22
 
 Massnahmen, durch die Finanzinstitute und andere mit Finanzgeschäften befasste Branchen verpflichtet werden, die wirksamsten zur Verfügung stehenden Massnahmen zu ergreifen, um ihre Stamm- und Gelegenheitskunden
 sowie Kunden, in deren Interesse Konten eröffnet werden, zu identifizieren
+
+Bekämpfung der Finanzierung des Terrorismus. Internationales Übereink.
+
+0.353.22
+
 sowie ihr besonderes Augenmerk auf ungewöhnliche oder verdächtige Geschäfte zu richten und Geschäfte zu melden, bei denen Verdacht besteht,
 dass sie auf eine kriminelle Tätigkeit zurückzuführen sind. Zu diesem Zweck
 erwägen die Vertragsstaaten,
@@ -502,7 +497,6 @@ dafür wegen Nichtbeachtung einer Beschränkung der Offenlegung von
 Informationen strafrechtlich oder zivilrechtlich zur Verantwortung gezogen werden;
 iv) die Finanzinstitute zu verpflichten, alle erforderlichen Unterlagen über
 Inlands- wie auch Auslandsgeschäfte mindestens fünf Jahre lang aufzubewahren.
-
 2. Die Vertragsstaaten arbeiten ferner bei der Verhütung der in Artikel 2 genannten
 Straftaten zusammen, indem sie Folgendes erwägen:
 a)
@@ -515,15 +509,15 @@ praktisch durchführbare Massnahmen zur Aufdeckung oder Überwachung
 des grenzüberschreitenden Transports von Bargeld und handelbaren Inhaberpapieren, die strengen Sicherheitsbestimmungen zur Gewährleistung der
 ordnungsgemässen Verwendung von Informationen unterliegen und in keiner Weise den freien Kapitalverkehr behindern.
 
-11
+3. Die Vertragsstaaten arbeiten ferner bei der Verhütung der in Artikel 2 genannten
+Straftaten zusammen, indem sie genaue, nachgeprüfte Informationen in Übereinstimmung mit ihrem innerstaatlichen Recht austauschen und Verwaltungs- und
+andere Massnahmen, die sie gegebenenfalls treffen, um die Begehung von in Arti11
 
 0.353.22
 
 Auslieferung
 
-3. Die Vertragsstaaten arbeiten ferner bei der Verhütung der in Artikel 2 genannten
-Straftaten zusammen, indem sie genaue, nachgeprüfte Informationen in Übereinstimmung mit ihrem innerstaatlichen Recht austauschen und Verwaltungs- und
-andere Massnahmen, die sie gegebenenfalls treffen, um die Begehung von in Artikel 2 genannten Straftaten zu verhindern, miteinander abstimmen; dies geschieht
+kel 2 genannten Straftaten zu verhindern, miteinander abstimmen; dies geschieht
 insbesondere durch
 a)
 
@@ -557,6 +551,7 @@ Dieses Übereinkommen berechtigt einen Vertragsstaat nicht, im Hoheitsgebiet ein
 anderen Vertragsstaats Gerichtsbarkeit auszuüben oder Aufgaben wahrzunehmen,
 die nach dem innerstaatlichen Recht dieses anderen Vertragsstaats ausschliesslich
 dessen Behörden vorbehalten sind.
+
 12
 
 Bekämpfung der Finanzierung des Terrorismus. Internationales Übereink.
@@ -640,7 +635,6 @@ wird beim Generalsekretär der Vereinten Nationen hinterlegt; dieser übermittel
 allen Staaten beglaubigte Abschriften.
 Zu Urkund dessen haben die von ihren Regierungen hierzu gehörig befugten Unterzeichneten dieses Übereinkommen, das am 10. Januar 2000 am Sitz der Vereinten
 Nationen in New York zur Unterzeichnung aufgelegt wurde, unterschrieben.
-
 (Es folgen die Unterschriften)
 
 14
@@ -650,6 +644,7 @@ Bekämpfung der Finanzierung des Terrorismus. Internationales Übereink.
 0.353.22
 Anlage
 
+3
 4
 5
 6
@@ -658,51 +653,50 @@ Anlage
 9
 10
 11
-12
 
 1.
 
 Übereinkommen zur Bekämpfung der widerrechtlichen Inbesitznahme von
-Luftfahrzeugen (Den Haag, 16. Dezember 1970)4.
+Luftfahrzeugen (Den Haag, 16. Dezember 1970)3.
 
 2.
 
 Übereinkommen zur Bekämpfung widerrechtlicher Handlungen gegen die
-Sicherheit der Zivilluftfahrt (Montreal, 23. September 1971)5.
+Sicherheit der Zivilluftfahrt (Montreal, 23. September 1971)4.
 
 3.
 
 Übereinkommen über die Verhütung, Verfolgung und Bestrafung von Straftaten gegen völkerrechtlich geschützte Personen einschliesslich Diplomaten,
 verabschiedet von der Generalversammlung der Vereinten Nationen am
-14. Dezember 19736.
+14. Dezember 19735.
 
 4.
 
 Internationales Übereinkommen gegen Geiselnahme, verabschiedet von der
-Generalversammlung der Vereinten Nationen am 17. Dezember 19797.
+Generalversammlung der Vereinten Nationen am 17. Dezember 19796.
 
 5.
 
 Übereinkommen über den physischen Schutz von Kernmaterial (Wien,
-3. März 1980)8.
+3. März 1980)7.
 
 6.
 
-Protokoll zur Bekämpfung widerrechtlicher Gewalthandlungen auf Flughäfen, die der internationalen Zivilluftfahrt dienen, in Ergänzung des Übereinkommens zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Zivilluftfahrt (Montreal, 24. Februar 1988)9.
+Protokoll zur Bekämpfung widerrechtlicher Gewalthandlungen auf Flughäfen, die der internationalen Zivilluftfahrt dienen, in Ergänzung des Übereinkommens zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Zivilluftfahrt (Montreal, 24. Februar 1988)8.
 
 7.
 
 Übereinkommen zur Bekämpfung widerrechtlicher Handlungen gegen die
-Sicherheit der Seeschifffahrt (Rom, 10. März 1988)10.
+Sicherheit der Seeschifffahrt (Rom, 10. März 1988)9.
 
 8.
 
 Protokoll zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit fester Plattformen, die sich auf dem Festlandsockel befinden (Rom,
-10. März 1988)11.
+10. März 1988)10.
 
 9.
 
-Internationales Übereinkommen zur Bekämpfung terroristischer Bombenanschläge, verabschiedet von der Generalversammlung der Vereinten Nationen am 15. Dezember 199712.
+Internationales Übereinkommen zur Bekämpfung terroristischer Bombenanschläge, verabschiedet von der Generalversammlung der Vereinten Nationen am 15. Dezember 199711.
 
 SR 0.748.710.2
 SR 0.748.710.3
@@ -720,7 +714,7 @@ SR 0.353.21
 
 Auslieferung
 
-Geltungsbereich am 17. August 201613
+Geltungsbereich am 11. Mai 202012
 Vertragsstaaten
 
 Ratifikation
@@ -766,7 +760,6 @@ Cook-Inseln*
 Costa Rica
 Côte d’Ivoire
 Dänemark* ** a
-Deutschland**
 
 24. September 2003 B
 1. März
@@ -831,8 +824,6 @@ Deutschland**
 2002 B
 27. August
 2002
-17. Juni
-2004
 
 24. Oktober
 2003
@@ -900,15 +891,15 @@ Deutschland**
 12. April
 2002
 26. September 2002
-17. Juli
-2004
 
-13
+12
 
 16
 
 AS 2004 2535, 2005 2333, 2006 783 3263, 2007 1391, 2008 2169, 2009 5665,
-2011 4611, 2013 1323, 2014 1017 und 2016 3093. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+2011 4611, 2013 1323, 2014 1017, 2016 3093, 2020 1797.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
+des EDA (www.eda.admin.ch/vertraege).
 
 Bekämpfung der Finanzierung des Terrorismus. Internationales Übereink.
 
@@ -922,12 +913,14 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Deutschland**
 Dominica
 Dominikanische Republik
 Dschibuti
 Ecuador*
 El Salvador*
 Estland**
+Eswatini
 Fidschi
 Finnland**
 Frankreich* **
@@ -963,9 +956,9 @@ Kasachstan*
 Katar*
 Kenia
 Kirgisistan
-Kiribati
-Kolumbien*
 
+17. Juni
+2004
 24. September 2004 B
 4. September 2008
 13. März
@@ -975,6 +968,8 @@ Kolumbien*
 2003 B
 22. Mai
 2002
+4. April
+2003 B
 15. Mai
 2008 B
 28. Juni
@@ -1037,9 +1032,9 @@ Kolumbien*
 2003
 2. Oktober
 2003 B
-15. September 2005
-14. September 2004
 
+17. Juli
+2004
 24. Oktober
 2004
 4. Oktober
@@ -1052,6 +1047,8 @@ Kolumbien*
 2003
 21. Juni
 2002
+4. Mai
+2003
 14. Juni
 2008
 28. Juli
@@ -1119,10 +1116,6 @@ Kolumbien*
 27. Juli
 2003
 1. November 2003
-15. Oktober
-2005
-14. Oktober
-2004
 
 17
 
@@ -1138,6 +1131,8 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Kiribati
+Kolumbien*
 Komoren
 Kongo (Brazzaville)
 Kongo (Kinshasa)
@@ -1149,6 +1144,7 @@ Kuwait*
 Laos
 Lesotho
 Lettland* **
+Libanon*
 Liberia
 Libyen
 Liechtenstein
@@ -1164,7 +1160,6 @@ Marokko
 Marshallinseln
 Mauretanien
 Mauritius*
-Mazedonien*
 Mexiko
 Mikronesien
 Moldau*
@@ -1178,10 +1173,9 @@ Nauru
 Nepal*
 Neuseeland* b
 Nicaragua*
-Niederlande* ** c
-Aruba*
-Curaçao*
 
+15. September 2005
+14. September 2004
 25. September 2003
 20. April
 2007
@@ -1198,6 +1192,8 @@ Curaçao*
 29. September 2008 B
 12. November 2001
 14. November 2002
+29. August
+2019 B
 5. März
 2003 B
 9. Juli
@@ -1223,8 +1219,6 @@ Curaçao*
 30. April
 2003 B
 14. Dezember 2004
-30. August
-2004
 20. Januar
 2003
 23. September 2002
@@ -1246,13 +1240,11 @@ Curaçao*
 23. Dezember 2011 B
 4. November 2002
 14. November 2002
-7. Februar
-2002
-23. März
-2005
-22. März
-2010
 
+15. Oktober
+2005
+14. Oktober
+2004
 25. Oktober
 2003
 20. Mai
@@ -1272,6 +1264,7 @@ Curaçao*
 10. April
 2002
 14. Dezember 2002
+28. September 2019
 4. April
 2003
 8. August
@@ -1300,7 +1293,6 @@ Curaçao*
 2003
 13. Januar
 2005
-29. September 2004
 19. Februar
 2003
 23. Oktober
@@ -1322,12 +1314,6 @@ Curaçao*
 2012
 4. Dezember 2002
 14. Dezember 2002
-10. April
-2002
-23. März
-2005
-22. März
-2010
 
 18
 
@@ -1335,12 +1321,20 @@ Bekämpfung der Finanzierung des Terrorismus. Internationales Übereink.
 
 Vertragsstaaten
 
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Niederlande* **
+Aruba*
+Curaçao*
 Karibische Gebiete (Bonaire,
 Sint Eustatius und Saba)*
 Sint Maarten*
 Niger
 Nigeria
 Niue
+Nordmazedonien*
 Norwegen* **
 Oman*
 Österreich**
@@ -1358,6 +1352,7 @@ Rumänien* **
 Russland*
 São Tomé und Príncipe
 Salomoninseln
+Sambia
 Samoa
 San Marino
 Saudi-Arabien*
@@ -1373,19 +1368,18 @@ Slowakei* **
 Slowenien
 Spanien* **
 Sri Lanka
-St. Kitts und Nevis
-St. Lucia*
-St. Vincent und die Grenadinen*
-Südafrika
-Sudan
+
+7. Februar
+23. März
+22. März
 
 0.353.22
 
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
-
 Inkrafttreten
+
+2002
+2005
+2010
 
 22. März
 2010
@@ -1396,6 +1390,8 @@ Inkrafttreten
 2003
 22. Juni
 2009 B
+30. August
+2004
 15. Juli
 2002
 10. November 2011 B
@@ -1422,6 +1418,8 @@ Inkrafttreten
 12. April
 2006 B
 24. September 2009 B
+7. April
+2017 B
 27. September 2002
 12. März
 2002
@@ -1444,14 +1442,14 @@ Inkrafttreten
 9. April
 2002
 8. September 2000
-16. November 2001
-18. November 2011 B
-28. März
+
+10. April
+23. März
+22. März
+
 2002
-1. Mai
-2003
-5. Mai
-2003
+2005
+2010
 
 22. März
 2010
@@ -1463,6 +1461,7 @@ Inkrafttreten
 2003
 22. Juli
 2009
+29. September 2004
 14. August
 2002
 10. Dezember 2011
@@ -1493,6 +1492,8 @@ Inkrafttreten
 2006
 24. Oktober
 2009
+7. Mai
+2017
 27. Oktober
 2002
 11. April
@@ -1521,15 +1522,6 @@ Inkrafttreten
 2002
 10. April
 2002
-10. April
-2002
-18. Dezember 2011
-27. April
-2002
-31. Mai
-2003
-4. Juni
-2003
 
 19
 
@@ -1545,8 +1537,12 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+St. Kitts und Nevis
+St. Lucia*
+St. Vincent und die Grenadinen*
+Südafrika
+Sudan
 Suriname*
-Swasiland
 Syrien*
 Tadschikistan
 Tansania
@@ -1572,17 +1568,22 @@ Vereinigtes Königreich**
 Anguilla
 Bermudas
 Britische Jungferninseln
+Gibraltar
 Guernsey
 Insel Man
 Jersey
 Vietnam*
-Zentralafrikanische Republik
-Zypern*
 
+16. November 2001
+18. November 2011 B
+28. März
+2002
+1. Mai
+2003
+5. Mai
+2003
 19. Juli
 2013 B
-4. April
-2003 B
 24. April
 2005 B
 16. Juli
@@ -1625,18 +1626,24 @@ Zypern*
 2014
 17. Mai
 2012
+23. März
+2020
 25. September 2008
 25. September 2008
 25. September 2008
 25. September 2002 B
-19. Februar
-2008
-30. November 2001
 
+10. April
+2002
+18. Dezember 2011
+27. April
+2002
+31. Mai
+2003
+4. Juni
+2003
 18. August
 2013
-4. Mai
-2003
 24. Mai
 2005
 15. August
@@ -1684,50 +1691,50 @@ Zypern*
 2014
 16. Juni
 2012
+23. März
+2020
 25. September 2008
 25. September 2008
 25. September 2008
 25. Oktober
 2002
-20. März
-2008
-10. April
-2002
-
-* Vorbehalte und Erklärungen.
-** Einwendungen.
-Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht,
-mit Ausnahme der Vorbehalte und Erklärungen der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen
-werden.
-a Das Übereink. gilt nicht für die Färöer und für Grönland.
-b Das Übereink. gilt nicht für Tokelau.
-c Für das Königreich in Europa.
 
 20
 
 Bekämpfung der Finanzierung des Terrorismus. Internationales Übereink.
 
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
+Zentralafrikanische Republik
+Zypern*
+
+19. Februar
+2008
+30. November 2001
+
+20. März
+10. April
+
 0.353.22
 
-Einwendung der Schweiz in Bezug auf einen Vorbehalt Namibias
-Am 11. Oktober 2013 hat die Schweiz die folgende Einwendung beim Generalsekretär der Vereinten Nationen hinterlegt:
-Der schweizerische Bundesrat hat den durch die Republik Namibia anlässlich ihres
-Beitritts zum Internationalen Übereinkommen vom 9. Dezember 1999 zur Bekämpfung der Finanzierung des Terrorismus formulierten Vorbehalt geprüft, der besagt,
-dass der gemäss den Prinzipien des Völkerrechts geführte Kampf zur Befreiung der
-Völker oder für ihr Recht auf Selbstbestimmung, darin eingeschlossen der bewaffnete Kampf gegen den Kolonialismus, die Besetzung, der Angriff und Herrschaft
-durch ausländische Truppen, nicht als terroristische Handlungen anzusehen seien.
-Der Bundesrat ist der Ansicht, dass der Vorbehalt den Geltungsbereich des Übereinkommens einengt, indem er die Definition der terroristischen Handlungen im
-Übereinkommen beschränkt. Der Bundesrat ist der Ansicht, dass solche Handlungen
-unter keinen Umständen durch das Selbstbestimmungsrecht der Völker gerechtfertigt werden können. Folglich ist der Vorbehalt nicht mit dem Ziel und Zweck des
-Übereinkommens vereinbar.
-Es liegt im gemeinsamen Interesse der Staaten, dass die Instrumente, denen sie
-beigetreten sind in Ziel und Zweck durch alle Vertragsparteien eingehalten werden
-und dass die Staaten bereit sind, ihre innerstaatliche Gesetzgebung zur Erfüllung
-ihrer vertraglichen Verpflichtungen anzupassen. Der Bundesrat ist der Ansicht, dass
-ein mit Ziel und Zweck des Übereinkommens nicht im Einklang stehender Vorbehalt ungültig ist und keine rechtliche Wirkung zeitigt.
-Der Schweizerische Bundesrat erhebt Einspruch gegen den Vorbehalt der Republik
-Namibia. Dieser Einspruch stellt kein Hindernis dar im Hinblick auf das In-KraftTreten des Übereinkommens in seiner Gesamtheit zwischen der Schweiz und der
-Republik Namibia.
+2008
+2002
+
+* Vorbehalte und Erklärungen.
+** Einwendungen.
+Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Die
+französischen und englischen Texte können auf der Internetseite der Vereinten Nationen:
+http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations
+Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003
+Bern, bezogen werden.
+a Das Übereink. gilt nicht für die Färöer und für Grönland.
+b Das Übereink. gilt nicht für Tokelau.
 
 21
 

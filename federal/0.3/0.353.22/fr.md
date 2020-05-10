@@ -4,8 +4,8 @@ sr: "0.353.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/303"
 title: "Convention internationale du 9 décembre 1999 pour la répression du financement du terrorisme (avec annexe)"
 lang: "fr"
-version: "2016-08-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/303/20160817/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-303-20160817-fr-pdf-a.pdf"
+version: "2020-05-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/303/20200511/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-303-20200511-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,9 +20,9 @@ Approuvée par l’Assemblée fédérale le 12 mars 20031
 Instrument de ratification déposé par la Suisse le 23 septembre 2003
 Entrée en vigueur pour la Suisse le 23 octobre 2003
 
-(Etat le 17
+(Etat le 11
 
-août 2016)
+mai 2020)
 
 Préambule
 Les États parties à la présente Convention,
@@ -91,7 +91,7 @@ cette énumération soit limitative.
 2. «Installation gouvernementale ou publique» s’entend de toute installation ou de
 tout moyen de transport, de caractère permanent ou temporaire, qui est utilisé ou oc2
 
-Répression du financement du terrorisme. Conv. internationale.
+Répression du financement du terrorisme. Conv. internationale
 
 0.353.22
 
@@ -198,7 +198,7 @@ motifs analogues.
 
 4
 
-Répression du financement du terrorisme. Conv. internationale.
+Répression du financement du terrorisme. Conv. internationale
 
 0.353.22
 
@@ -315,7 +315,7 @@ pleine réalisation des fins pour lesquelles les droits énoncés au par. 3 du p
 
 6
 
-Répression du financement du terrorisme. Conv. internationale.
+Répression du financement du terrorisme. Conv. internationale
 
 0.353.22
 
@@ -392,7 +392,7 @@ infraction politique, ou une infraction inspirée par des mobiles politiques.
 
 8
 
-Répression du financement du terrorisme. Conv. internationale.
+Répression du financement du terrorisme. Conv. internationale
 
 0.353.22
 
@@ -492,7 +492,7 @@ de bonne foi leurs soupçons;
 iv) d’exiger des institutions financières qu’elles conservent, pendant au
 moins cinq ans, toutes les pièces nécessaires se rapportant aux opérations tant internes qu’internationales.
 
-Répression du financement du terrorisme. Conv. internationale.
+Répression du financement du terrorisme. Conv. internationale
 
 0.353.22
 
@@ -587,7 +587,7 @@ par. 1 du présent article. Les autres États parties ne sont pas liés par lesd
 
 12
 
-Répression du financement du terrorisme. Conv. internationale.
+Répression du financement du terrorisme. Conv. internationale
 
 0.353.22
 
@@ -632,7 +632,7 @@ de l’Organisation des Nations Unies à New York, le 10 janvier 2000.
 
 14
 
-Répression du financement du terrorisme. Conv. internationale.
+Répression du financement du terrorisme. Conv. internationale
 
 0.353.22
 Annexe
@@ -706,11 +706,12 @@ RS 0.353.21
 
 Extradition
 
-Champ d’application le 17 août 201612
+Champ d’application le 11 mai 202012
 États parties
 
 Ratification
 Adhésion (A)
+Succession (S)
 
 Afghanistan
 Afrique du Sud
@@ -914,16 +915,17 @@ Entrée en vigueur
 2006
 
 RO 2004 2535, 2005 2333, 2006 783 3263, 2007 1391, 2008 2169, 2009 5665,
-2011 4611, 2013 1323, 2014 1017, 2016 3093.
+2011 4611, 2013 1323, 2014 1017, 2016 3093, 2020 1797.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
-Répression du financement du terrorisme. Conv. internationale.
+Répression du financement du terrorisme. Conv. internationale
 
 États parties
 
 Ratification
 Adhésion (A)
+Succession (S)
 
 Chypre*
 Colombie*
@@ -941,10 +943,11 @@ Djibouti
 Dominique
 Égypte*
 El Salvador*
-Emirats arabes unis*
+Émirats arabes unis*
 Équateur*
 Espagne* **
 Estonie **
+Eswatini
 États-Unis* **
 Éthiopie*
 Fidji
@@ -966,10 +969,8 @@ Honduras
 Hongrie* **
 Îles Cook*
 Îles Marshall
+Îles Salomon
 Inde
-Indonésie*
-Iraq
-Irlande**
 
 30 novembre
 14 septembre
@@ -991,6 +992,7 @@ Irlande**
 9 décembre
 9 avril
 22 mai
+4 avril
 26 juin
 20 mars
 15 mai
@@ -1012,10 +1014,8 @@ Irlande**
 14 octobre
 4 mars
 27 janvier
+24 septembre
 22 avril
-29 juin
-16 novembre
-30 juin
 
 0.353.22
 
@@ -1041,6 +1041,7 @@ Entrée en vigueur
 2003
 2002
 2002
+2003 A
 2002
 2012 A
 2008 A
@@ -1062,10 +1063,8 @@ Entrée en vigueur
 2002
 2004
 2003 A
+2009 A
 2003
-2006
-2012 A
-2005
 
 10 avril
 14 octobre
@@ -1087,6 +1086,7 @@ Entrée en vigueur
 8 janvier
 9 mai
 21 juin
+4 mai
 26 juillet
 19 avril
 14 juin
@@ -1108,10 +1108,8 @@ Entrée en vigueur
 13 novembre
 3 avril
 26 février
+24 octobre
 22 mai
-29 juillet
-16 décembre
-30 juillet
 
 2002
 2004
@@ -1133,6 +1131,7 @@ Entrée en vigueur
 2004
 2002
 2002
+2003
 2002
 2012
 2008
@@ -1154,10 +1153,8 @@ Entrée en vigueur
 2002
 2004
 2003
+2009
 2003
-2006
-2012
-2005
 17
 
 0.353.22
@@ -1168,7 +1165,11 @@ Extradition
 
 Ratification
 Adhésion (A)
+Succession (S)
 
+Indonésie*
+Iraq
+Irlande**
 Islande*
 Israël*
 Italie**
@@ -1183,12 +1184,13 @@ Koweït*
 Laos
 Lesotho
 Lettonie* **
+Liban*
 Libéria
 Libye
 Liechtenstein
 Lituanie*
 Luxembourg*
-Macédoine*
+Macédoine du Nord*
 Madagascar
 Malaisie*
 Malawi
@@ -1209,12 +1211,10 @@ Myanmar*
 Namibie*
 Nauru
 Népal*
-Nicaragua*
-Niger
-Nigéria
-Nioué
-Norvège* **
 
+29 juin
+16 novembre
+30 juin
 15 avril
 10 février
 27 mars
@@ -1229,6 +1229,7 @@ Norvège* **
 29 septembre
 12 novembre
 14 novembre
+29 août
 5 mars
 9 juillet
 9 juillet
@@ -1255,16 +1256,14 @@ Norvège* **
 18 octobre
 24 mai
 23 décembre
-14 novembre
-30 septembre
-16 juin
-22 juin
-15 juillet
 
 18
 
 Entrée en vigueur
 
+2006
+2012 A
+2005
 2002
 2003
 2003
@@ -1279,6 +1278,7 @@ Entrée en vigueur
 2008 A
 2001
 2002
+2019 A
 2003 A
 2002
 2003
@@ -1305,94 +1305,98 @@ Entrée en vigueur
 2012
 2005
 2011 A
-2002
-2004 A
-2003
-2009 A
-2002
 
+29 juillet
+16 décembre
+30 juillet
 15 mai
-2002
 12 mars
-2003
 26 avril
-2003
 16 octobre
-2005
 11 juillet
-2002
-27 septembre 2003
+27 septembre
 26 mars
-2003
 27 juillet
-2003
-1er novembre 2003
+1er novembre
 15 octobre
-2005
 10 août
-2013
 29 octobre
-2008
 10 avril
-2002
-14 décembre 2002
+14 décembre
+28 septembre
 4 avril
-2003
 8 août
-2002
 8 août
-2003
 22 mars
-2003
-5 décembre 2003
-29 septembre 2004
+5 décembre
+29 septembre
 24 octobre
-2003
 28 juin
-2007
-10 septembre 2003
+10 septembre
 20 mai
-2004
 27 avril
-2002
 10 avril
-2002
 19 octobre
-2002
 13 janvier
-2005
 30 mai
-2003
 19 février
-2003
 23 octobre
-2002
-9 novembre 2002
+9 novembre
 10 avril
-2002
 26 mars
-2004
 3 juin
-2006
 13 février
-2003
-15 septembre 2006
-17 novembre 2012
+15 septembre
+17 novembre
 23 juin
-2005
 22 janvier
-2012
-14 décembre 2002
-30 octobre
-2004
-16 juillet
-2003
-22 juillet
-2009
-14 août
-2002
 
-Répression du financement du terrorisme. Conv. internationale.
+2006
+2012
+2005
+2002
+2003
+2003
+2005
+2002
+2003
+2003
+2003
+2003
+2005
+2013
+2008
+2002
+2002
+2019
+2003
+2002
+2003
+2003
+2003
+2004
+2003
+2007
+2003
+2004
+2002
+2002
+2002
+2005
+2003
+2003
+2002
+2002
+2002
+2004
+2006
+2003
+2006
+2012
+2005
+2012
+
+Répression du financement du terrorisme. Conv. internationale
 
 0.353.22
 
@@ -1402,7 +1406,13 @@ Entrée en vigueur
 
 Ratification
 Adhésion (A)
+Succession (S)
 
+Nicaragua*
+Niger
+Nigéria
+Nioué
+Norvège* **
 Nouvelle-Zélande* b
 Oman*
 Ouganda
@@ -1412,7 +1422,7 @@ Palaos
 Panama
 Papouasie-Nouvelle-Guinée
 Paraguay
-Pays-Bas* ** c
+Pays-Bas* **
 Aruba*
 Curaçao*
 Partie caraïbe (Bonaire,
@@ -1430,6 +1440,7 @@ Roumanie* **
 Royaume-Uni**
 Anguilla
 Bermudes
+Gibraltar
 Guernesey
 Île de Man
 Îles Vierges britanniques
@@ -1441,14 +1452,12 @@ Saint-Marin
 Saint-Siège*
 Saint-Vincent-et-les Grenadines*
 Sainte-Lucie*
-Salomon, Îles
-Samoa
-Sao Tomé-et-Principe
-Sénégal
-Serbie
-Seychelles
-Sierra Leone
 
+14 novembre
+30 septembre
+16 juin
+22 juin
+15 juillet
 4 novembre
 10 novembre
 5 novembre
@@ -1463,6 +1472,11 @@ Sierra Leone
 22 mars
 
 2002
+2004 A
+2003
+2009 A
+2002
+2002
 2011 A
 2003
 2001
@@ -1475,6 +1489,11 @@ Sierra Leone
 2005
 2010
 
+14 décembre
+30 octobre
+16 juillet
+22 juillet
+14 août
 4 décembre
 10 décembre
 5 décembre
@@ -1488,6 +1507,11 @@ Sierra Leone
 23 mars
 22 mars
 
+2002
+2004
+2003
+2009
+2002
 2002
 2011
 2003
@@ -1515,6 +1539,7 @@ Sierra Leone
 7 mars
 20 avril
 3 octobre
+23 mars
 25 septembre
 25 septembre
 17 mai
@@ -1526,13 +1551,6 @@ Sierra Leone
 25 janvier
 28 mars
 18 novembre
-24 septembre
-27 septembre
-12 avril
-24 septembre
-10 octobre
-30 mars
-26 septembre
 
 2010
 2010
@@ -1548,6 +1566,7 @@ Sierra Leone
 2001
 2015
 2014
+2020
 2008
 2008
 2012
@@ -1559,13 +1578,6 @@ Sierra Leone
 2012 A
 2002
 2011 A
-2009 A
-2002
-2006 A
-2004 A
-2002
-2004
-2003
 
 22 mars
 22 mars
@@ -1581,6 +1593,7 @@ Sierra Leone
 10 avril
 20 avril
 3 octobre
+23 mars
 25 septembre
 25 septembre
 16 juin
@@ -1592,13 +1605,6 @@ Sierra Leone
 24 février
 27 avril
 18 décembre
-24 octobre
-27 octobre
-12 mai
-24 octobre
-9 novembre
-29 avril
-26 octobre
 
 2010
 2010
@@ -1614,6 +1620,7 @@ Sierra Leone
 2002
 2015
 2014
+2020
 2008
 2008
 2012
@@ -1625,13 +1632,6 @@ Sierra Leone
 2012
 2002
 2011
-2009
-2002
-2006
-2004
-2002
-2004
-2003
 19
 
 0.353.22
@@ -1642,7 +1642,14 @@ Extradition
 
 Ratification
 Adhésion (A)
+Succession (S)
 
+Samoa
+Sao Tomé-et-Principe
+Sénégal
+Serbie
+Seychelles
+Sierra Leone
 Singapour*
 Slovaquie* **
 Slovénie
@@ -1651,7 +1658,6 @@ Sri Lanka
 Suède**
 Suisse**
 Suriname*
-Swaziland
 Syrie*
 Tadjikistan
 Tanzanie
@@ -1669,8 +1675,15 @@ Vanuatu
 Venezuela*
 Vietnam*
 Yémen*
+Zambie
 Zimbabwe*
 
+27 septembre
+12 avril
+24 septembre
+10 octobre
+30 mars
+26 septembre
 30 décembre
 13 septembre
 23 septembre
@@ -1679,7 +1692,6 @@ Zimbabwe*
 6 juin
 23 septembre
 19 juillet
-4 avril
 24 avril
 16 juillet
 22 janvier
@@ -1697,10 +1709,17 @@ Zimbabwe*
 23 septembre
 25 septembre
 3 mars
+7 avril
 30 janvier
 
 Entrée en vigueur
 
+2002
+2006 A
+2004 A
+2002
+2004
+2003
 2002
 2002
 2004
@@ -1709,7 +1728,6 @@ Entrée en vigueur
 2002
 2003
 2013 A
-2003 A
 2005 A
 2004
 2003 A
@@ -1727,8 +1745,15 @@ Entrée en vigueur
 2003
 2002 A
 2010 A
+2017 A
 2013 A
 
+27 octobre
+12 mai
+24 octobre
+9 novembre
+29 avril
+26 octobre
 29 janvier
 13 octobre
 23 octobre
@@ -1737,7 +1762,6 @@ Entrée en vigueur
 6 juillet
 23 octobre
 18 août
-4 mai
 24 mai
 15 août
 21 février
@@ -1755,8 +1779,15 @@ Entrée en vigueur
 23 octobre
 25 octobre
 2 avril
+7 mai
 1er mars
 
+2002
+2006
+2004
+2002
+2004
+2003
 2003
 2002
 2004
@@ -1765,7 +1796,6 @@ Entrée en vigueur
 2002
 2003
 2013
-2003
 2005
 2004
 2003
@@ -1783,50 +1813,17 @@ Entrée en vigueur
 2003
 2002
 2010
+2017
 2013
 
 * Réserves et déclarations.
 ** Objections.
-Les réserves, déclarations et objections, à l’exception des réserves et déclarations de la
-Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être
-consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ ou obtenus à
-la Direction du droit international public (DDIP), Section des traités internationaux,
-3003 Berne.
+Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et
+en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies:
+http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations
+Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des
+traités internationaux, 3003 Berne.
 a La convention ne s’applique pas aux îles Féroé et au Groenland.
 b La convention ne s’applique pas aux Tokélau.
-c Pour le royaume en Europe.
 
 20
-
-Répression du financement du terrorisme. Conv. internationale.
-
-0.353.22
-
-Objection
-Objection de la Suisse à la réserve formulée par la Namibie
-Le 11 octobre 2013, la Suisse a déposée l’objection suivante auprès du Secrétaire
-général de l’Organisation des Nations Unies:
-Le Conseil fédéral suisse a examiné la réserve formulée par la République de Namibie lors de son adhésion à la Convention internationale pour la répression du financement du terrorisme du 9 décembre 1999 selon laquelle une lutte menée conformément aux principes du droit international pour la libération des peuples ou leur
-droit à l’autodétermination, y compris la lutte armée contre le colonialisme,
-l’occupation, l’agression et la domination par des forces étrangères, ne devrait pas
-être considérée comme acte terroriste.
-Le Conseil fédéral estime que la réserve émise restreint le champ d’application de la
-Convention dans la mesure où la définition des actes de terrorisme de la Convention
-est limitée. Le Conseil fédéral est d’avis qu’on ne peut en aucun cas, pour justifier
-pareils actes, invoquer l’exercice du droit des peuples à disposer d’eux-mêmes. En
-conséquence la réserve est incompatible avec l’objet et le but de la Convention.
-Il est dans l’intérêt commun des États que les instruments auxquels ils ont choisi de
-devenir parties soient respectés dans leur objet et dans leur but par toutes les parties
-et que les États soient prêts à modifier leur législation pour s’aquitter de leurs obligations conventionnelles. Le Conseil fédéral suisse estime qu’une réserve incompatible avec l’objet et le but de la Convention est invalide et ne porte pas d’effet
-juridique.
-Le Conseil fédéral suisse fait objection à la réserve de la République de Namibie.
-Cette objection ne fait pas obstacle à l’entrée en vigueur de la Convention, dans son
-intégralité, entre la Suisse et la République de Namibie.
-
-21
-
-0.353.22
-
-22
-
-Extradition
