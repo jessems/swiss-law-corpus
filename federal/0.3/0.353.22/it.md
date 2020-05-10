@@ -4,27 +4,27 @@ sr: "0.353.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/303"
 title: "Convenzione internazionale del 9 dicembre 1999 per la repressione del finanziamento del terrorismo (con all.)"
 lang: "it"
-version: "2016-08-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/303/20160817/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-303-20160817-it-pdf-a.pdf"
+version: "2020-05-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/303/20200511/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-303-20200511-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
+Traduzione
 
 0.353.22
 
 Convenzione internazionale
 per la repressione del finanziamento del terrorismo
 Conclusa a New York il 9 dicembre 1999
-Approvata dall’Assemblea federale il 12 marzo 20032
+Approvata dall’Assemblea federale il 12 marzo 20031
 Strumento di ratifica depositato dalla Svizzera il 23 settembre 2003
 Entrata in vigore per la Svizzera il 23 ottobre 2003
 
-(Stato 17 agosto 2016)
+(Stato 11 maggio 2020)
 
 Preambolo
 Gli Stati Parte della presente Convenzione,
-avendo presenti gli obiettivi e i principi della Carta delle Nazioni Unite3 relativi al
+avendo presenti gli obiettivi e i principi della Carta delle Nazioni Unite2 relativi al
 mantenimento della pace e della sicurezza internazionali nonché allo sviluppo di
 relazioni di buon vicinato, di amicizia e di cooperazione tra gli Stati;
 profondamente preoccupati dal moltiplicarsi, in tutto il mondo, degli atti di terrorismo in ogni sua forma e manifestazione;
@@ -44,12 +44,11 @@ aspetti della questione;
 ricordando la risoluzione 51/210 dell’Assemblea Generale, in data 17 dicembre
 1996, al cui comma f) paragrafo 3 l’Assemblea invita gli Stati a prendere provvedimenti per prevenire ed impedire, con adeguati mezzi interni, il finanziamento di
 terroristi o di organizzazioni terroristiche, che abbia luogo sia direttamente sia
+indirettamente per il tramite di organizzazioni aventi anche, o che pretendono di
 RU 2004 2535; FF 2002 4815
 1
-Dal testo originale francese.
-2
 Art. 1 cpv. 1 lett. a del DF del 12 mar. 2003 (RU 2004 2519).
-3
+2
 RS 0.120
 
 1
@@ -58,7 +57,6 @@ RS 0.120
 
 Estradizione
 
-indirettamente per il tramite di organizzazioni aventi anche, o che pretendono di
 avere, uno scopo di beneficenza, culturale o sociale o che sono altresì implicate in
 attività illegali quali il traffico illecito di armi, il traffico di stupefacenti e
 l’estorsione di fondi, ivi compreso lo sfruttamento di persone in vista di finanziare
@@ -91,7 +89,9 @@ viaggio, assegni bancari, vaglia, azioni, titoli, obbligazioni, cambiali e lette
 credito, tale enumerazione non essendo esauriente.
 2. Per «installazione governativa o pubblica» s’intende qualsiasi installazione o
 mezzo di trasporto di tipo permanente o temporaneo, utilizzato o occupato dai rappresentanti di uno Stato, da membri del governo, del parlamento o della magistratura
-o dagli agenti o dal personale di uno Stato o di qualsiasi altra autorità o ente pubbli2
+o dagli agenti o dal personale di uno Stato o di qualsiasi altra autorità o ente pubbli-
+
+2
 
 Repressione del finanziamento del terrorismo. Conv. internazionale
 
@@ -647,6 +647,7 @@ Estradizione
 
 Allegato
 
+3
 4
 5
 6
@@ -655,56 +656,55 @@ Allegato
 9
 10
 11
-12
 
 14
 
 1.
 
 Convenzione per la repressione della cattura illecita di aeromobili (L’Aja,
-16 dicembre 19704)
+16 dicembre 19703)
 
 2.
 
 Convenzione per la repressione d’atti illeciti contro la sicurezza
-dell’aviazione civile internazionale (Montreal, 23 settembre 19715).
+dell’aviazione civile internazionale (Montreal, 23 settembre 19714).
 
 3.
 
 Convenzione sulla prevenzione e sulla repressione dei reati contro le persone
 che godono di una protezione internazionale, ivi compresi gli agenti diplomatici, adottata dall’Assemblea generale delle Nazioni Unite il 14 dicembre
-19736.
+19735.
 
 4.
 
-Convenzione internazionale contro la presa d’ostaggi, adottata dall’Assemblea generale delle Nazioni Unite il 17 dicembre 19797.
+Convenzione internazionale contro la presa d’ostaggi, adottata dall’Assemblea generale delle Nazioni Unite il 17 dicembre 19796.
 
 5.
 
 Convenzione internazionale sulla protezione fisica delle materie nucleari
-(Vienna, 3 marzo 19808).
+(Vienna, 3 marzo 19807).
 
 6.
 
 Protocollo per la repressione degli atti illeciti di violenza negli aeroporti adibiti all’aviazione civile internazionale, complementare alla Convenzione per
 la repressione degli atti illeciti contro la sicurezza dell’aviazione civile
-(Montreal, 24 febbraio 19889).
+(Montreal, 24 febbraio 19888).
 
 7.
 
-Convenzione per la repressione di atti illeciti contro la sicurezza della navigazione marittima (Roma, 10 marzo 198810).
+Convenzione per la repressione di atti illeciti contro la sicurezza della navigazione marittima (Roma, 10 marzo 19889).
 
 8.
 
 Protocollo per la repressione di atti illeciti diretti contro la sicurezza delle
 piattaforme fisse situate sulla piattaforma continentale (Roma, 10 marzo
-198811).
+198810).
 
 9.
 
 Convenzione internazionale per la repressione degli attentati terroristici con
 esplosivo, adottata dall’Assemblea generale delle Nazioni Unite il
-15 dicembre 199712.
+15 dicembre 199711.
 
 RS 0.748.710.2
 RS 0.748.710.3
@@ -720,11 +720,13 @@ RS 0.353.21
 
 Repressione del finanziamento del terrorismo. Conv. internazionale
 
-Campo d’applicazione il 17 agosto 201613
+Campo d’applicazione l’11 maggio 202012
 Stati partecipanti
 
 Ratifica
 Adesione (A)
+
+Entrata in vigore
 
 Afghanistan
 Albania
@@ -765,87 +767,68 @@ Hong Kong*
 Macao*
 Cipro*
 
-24 settembre
+24 settembre 2003 A
 10 aprile
-8 novembre
+2002
+8 novembre 2001
 22 ottobre
-9 giugno
-11 marzo
-23 agosto
-22 agosto
-16 marzo
-26 settembre
-15 aprile
-26 ottobre
-1° novembre
-21 settembre
-26 agosto
-18 settembre
-6 ottobre
-17 maggio
-1° dicembre
-30 agosto
-22 marzo
-7 gennaio
-10 giugno
-8 settembre
-16 settembre
-4 dicembre
-15 aprile
-1° ottobre
-12 dicembre
-6 febbraio
-19 febbraio
-10 maggio
-27 dicembre
-10 novembre
-19 aprile
-19 aprile
-19 aprile
-30 novembre
-
-13
-
-Entrata in vigore
-
-2003 A
-2002
-2001
 2008
+9 giugno
 2011 A
+11 marzo
 2002 A
+23 agosto
 2007
+22 agosto
 2005
+16 marzo
 2004
+26 settembre 2002
+15 aprile
 2002
-2002
+26 ottobre
 2001
-2005
-2004
+1° novembre 2005
+21 settembre 2004
+26 agosto
 2005 A
+18 settembre 2002
+6 ottobre
+2004
+17 maggio
+2004
+1° dicembre 2003
+30 agosto
+2004
+22 marzo
+2004
+7 gennaio
 2002
-2004
-2004
+10 giugno
 2003
-2004
-2004
+8 settembre 2000
+16 settembre 2005
+4 dicembre 2002 A
+15 aprile
 2002
-2003
-2000
-2005
-2002 A
-2002
+1° ottobre
 2003 A
-2005
+12 dicembre 2005
+6 febbraio
 2006 A
+19 febbraio
 2002
+10 maggio
 2002
-2005
-2001
+27 dicembre 2005
+10 novembre 2001
+19 aprile
 2006
+19 aprile
 2006
+19 aprile
 2006
-2001
+30 novembre 2001
 
 24 ottobre
 10 maggio
@@ -886,6 +869,8 @@ Entrata in vigore
 19 maggio
 10 aprile
 
+12
+
 2003
 2002
 2002
@@ -925,8 +910,8 @@ Entrata in vigore
 2006
 2002
 
-RU 2004 2535, 2005 2333, 2006 783 3263, 2007 1391, 2008 2169, 2009 5665, 2011
-4611, 2013 1323, 2014 1017 e 2016 3093.
+Completa quelli in RU 2004 2535, 2005 2333, 2006 783 3263, 2007 1391, 2008 2169,
+2009 5665, 2011 4611, 2013 1323, 2014 1017, 2016 3093, 2020 1797.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -959,6 +944,7 @@ Egitto*
 El Salvador*
 Emirati Arabi Uniti*
 Estonia**
+Eswatini
 Etiopia*
 Figi
 Filippine*
@@ -985,7 +971,6 @@ Honduras
 India
 Indonesia*
 Iraq
-Irlanda**
 
 14 settembre
 25 settembre
@@ -1005,6 +990,7 @@ Irlanda**
 15 maggio
 23 settembre
 22 maggio
+4 aprile
 20 marzo
 15 maggio
 7 gennaio
@@ -1031,7 +1017,6 @@ Irlanda**
 22 aprile
 29 giugno
 16 novembre
-30 giugno
 
 16
 
@@ -1055,6 +1040,7 @@ Entrata in vigore
 2003 A
 2005 A
 2002
+2003 A
 2012 A
 2008 A
 2004
@@ -1081,7 +1067,6 @@ Entrata in vigore
 2003
 2006
 2012 A
-2005
 
 14 ottobre
 25 ottobre
@@ -1101,6 +1086,7 @@ Entrata in vigore
 14 giugno
 23 ottobre
 21 giugno
+4 maggio
 19 aprile
 14 giugno
 6 febbraio
@@ -1127,7 +1113,6 @@ Entrata in vigore
 22 maggio
 29 luglio
 16 dicembre
-30 luglio
 
 2004
 2003
@@ -1147,6 +1132,7 @@ Entrata in vigore
 2003
 2005
 2002
+2003
 2012
 2008
 2004
@@ -1173,7 +1159,6 @@ Entrata in vigore
 2003
 2006
 2012
-2005
 
 0.353.22
 
@@ -1184,6 +1169,7 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Irlanda**
 Islanda*
 Isole Cook*
 Isole Marshall
@@ -1197,12 +1183,13 @@ Kuwait*
 Laos
 Lesotho
 Lettonia* **
+Libano*
 Liberia
 Libia
 Liechtenstein
 Lituania*
 Lussemburgo*
-Macedonia*
+Macedonia del Nord*
 Madagascar
 Malawi
 Malaysia*
@@ -1227,9 +1214,8 @@ Nicaragua*
 Niger
 Nigeria
 Niue
-Norvegia* **
-Nuova Zelanda* b
 
+30 giugno
 15 aprile
 4 marzo
 27 gennaio
@@ -1243,6 +1229,7 @@ Nuova Zelanda* b
 29 settembre
 12 novembre
 14 novembre
+29 agosto
 5 marzo
 9 luglio
 9 luglio
@@ -1273,11 +1260,10 @@ Nuova Zelanda* b
 30 settembre
 16 giugno
 22 giugno
-15 luglio
-4 novembre
 
 Entrata in vigore
 
+2005
 2002
 2004
 2003 A
@@ -1291,6 +1277,7 @@ Entrata in vigore
 2008 A
 2001
 2002
+2019 A
 2003 A
 2002
 2003
@@ -1321,113 +1308,104 @@ Entrata in vigore
 2004 A
 2003
 2009 A
-2002
-2002
 
+30 luglio
+2005
 15 maggio
+2002
 3 aprile
+2004
 26 febbraio
+2003
 12 marzo
+2003
 26 aprile
+2003
 26 marzo
+2003
 27 luglio
-1° novembre
+2003
+1° novembre 2003
 15 ottobre
+2005
 10 agosto
-29 ottobre
-10 aprile
-14 dicembre
-4 aprile
-8 agosto
-8 agosto
-22 marzo
-5 dicembre
-29 settembre
-24 ottobre
-10 settembre
-28 giugno
-20 maggio
-27 aprile
-10 aprile
-19 ottobre
-30 maggio
-13 gennaio
-19 febbraio
-23 ottobre
-9 novembre
-10 aprile
-26 marzo
-3 giugno
-13 febbraio
-15 settembre
-17 novembre
-23 giugno
-22 gennaio
-14 dicembre
-30 ottobre
-16 luglio
-22 luglio
-14 agosto
-4 dicembre
-
-2002
-2004
-2003
-2003
-2003
-2003
-2003
-2003
-2005
 2013
+29 ottobre
 2008
+10 aprile
 2002
+14 dicembre 2002
+28 settembre 2019
+4 aprile
+2003
+8 agosto
 2002
+8 agosto
 2003
-2002
+22 marzo
 2003
+5 dicembre 2003
+29 settembre 2004
+24 ottobre
 2003
-2003
-2004
-2003
-2003
+10 settembre 2003
+28 giugno
 2007
+20 maggio
 2004
+27 aprile
 2002
+10 aprile
 2002
+19 ottobre
 2002
+30 maggio
 2003
+13 gennaio
 2005
+19 febbraio
 2003
+23 ottobre
 2002
+9 novembre 2002
+10 aprile
 2002
-2002
+26 marzo
 2004
+3 giugno
 2006
+13 febbraio
 2003
-2006
-2012
+15 settembre 2006
+17 novembre 2012
+23 giugno
 2005
+22 gennaio
 2012
-2002
+14 dicembre 2002
+30 ottobre
 2004
+16 luglio
 2003
+22 luglio
 2009
-2002
-2002
 17
 
 0.353.22
 
 Estradizione
 
+Entrata in vigore
+
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Norvegia* **
+Nuova Zelanda* b
 Oman*
-Paesi Bassi* ** c
+Paesi Bassi* **
 Aruba*
 Curaçao*
 Parte caraibica (Bonaire,
@@ -1445,6 +1423,7 @@ Qatar*
 Regno Unito**
 Anguilla
 Bermuda
+Gibilterra
 Guernesey
 Isola di Man
 Jersey
@@ -1468,25 +1447,30 @@ Sierra Leone
 Singapore*
 Siria*
 Slovacchia* **
-Slovenia
-Spagna* **
-Sri Lanka
 
+15 luglio
+4 novembre
 10 novembre
 7 febbraio
 23 marzo
 22 marzo
 
+2002
+2002
 2011 A
 2002
 2005
 2010
 
+14 agosto
+4 dicembre
 10 dicembre
 10 aprile
 23 marzo
 22 marzo
 
+2002
+2002
 2011
 2002
 2005
@@ -1506,6 +1490,7 @@ Sri Lanka
 7 marzo
 20 aprile
 3 ottobre
+23 marzo
 25 settembre
 25 settembre
 25 settembre
@@ -1529,9 +1514,6 @@ Sri Lanka
 30 dicembre
 24 aprile
 13 settembre
-23 settembre
-9 aprile
-8 settembre
 
 2010
 2010
@@ -1547,6 +1529,7 @@ Sri Lanka
 2001
 2015
 2014
+2020
 2008
 2008
 2008
@@ -1570,9 +1553,6 @@ Sri Lanka
 2002
 2005 A
 2002
-2004
-2002
-2000
 
 22 marzo
 22 marzo
@@ -1588,6 +1568,7 @@ Sri Lanka
 10 aprile
 20 aprile
 3 ottobre
+23 marzo
 25 settembre
 25 settembre
 25 settembre
@@ -1611,9 +1592,6 @@ Sri Lanka
 29 gennaio
 24 maggio
 13 ottobre
-23 ottobre
-9 maggio
-10 aprile
 
 2010
 2010
@@ -1629,6 +1607,7 @@ Sri Lanka
 2002
 2015
 2014
+2020
 2008
 2008
 2008
@@ -1652,13 +1631,8 @@ Sri Lanka
 2003
 2005
 2002
-2004
-2002
-2002
 
 18
-
-Entrata in vigore
 
 0.353.22
 
@@ -1669,13 +1643,15 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Slovenia
+Spagna* **
+Sri Lanka
 Stati Uniti* **
 Sudafrica
 Sudan
 Suriname*
 Svezia**
 Svizzera**
-Swaziland
 Tagikistan
 Tanzania
 Thailandia*
@@ -1695,15 +1671,18 @@ Vanuatu
 Venezuela*
 Vietnam*
 Yemen*
+Zambia
 Zimbabwe*
 
+23 settembre
+9 aprile
+8 settembre
 26 giugno
 1° maggio
 5 maggio
 19 luglio
 6 giugno
 23 settembre
-4 aprile
 16 luglio
 22 gennaio
 29 settembre
@@ -1723,17 +1702,20 @@ Zimbabwe*
 23 settembre
 25 settembre
 3 marzo
+7 aprile
 30 gennaio
 
 Entrata in vigore
 
+2004
+2002
+2000
 2002
 2003
 2003
 2013 A
 2002
 2003
-2003 A
 2004
 2003 A
 2004
@@ -1753,15 +1735,18 @@ Entrata in vigore
 2003
 2002 A
 2010 A
+2017 A
 2013 A
 
+23 ottobre
+9 maggio
+10 aprile
 26 luglio
 31 maggio
 4 giugno
 18 agosto
 6 luglio
 23 ottobre
-4 maggio
 15 agosto
 21 febbraio
 29 ottobre
@@ -1781,14 +1766,17 @@ Entrata in vigore
 23 ottobre
 25 ottobre
 2 aprile
+7 maggio
 1° marzo
 
+2004
+2002
+2002
 2002
 2003
 2003
 2013
 2002
-2003
 2003
 2004
 2003
@@ -1809,47 +1797,21 @@ Entrata in vigore
 2003
 2002
 2010
+2017
 2013
 
 * Riserve e dichiarazioni.
 ** Obiezioni.
-Le riserve, le dichiarazioni e le obiezioni non sono pubblicate nella RU, eccetto quelle
-della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet
-dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la
-Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali,
-3003 Berna.
+Le riserve, le dichiarazioni e le obiezioni non sono pubblicate nella RU. I testi, francese ed
+inglese, possono essere consultati sul sito Internet del Consiglio d’Europa: www.coe.int >
+Explorer > Bureau des Traités > Liste complète, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 a La Conv. non s’applica né alle Isole Faeröer né alla Groenlandia.
 b La Conv. non vale per Tokelau.
-c Per il Regno in Europa.
-
-Obiezione
-Obiezione della Svizzera riguardo alla riserva della Namibia
-L’11 ottobre 2013 la Svizzera ha depositato la seguente obiezione presso il Segretario generale delle Nazioni Unite:
 
 19
 
 0.353.22
 
-Estradizione
-
-il Consiglio federale svizzero ha esaminato la riserva formulata dalla Repubblica di
-Namibia in occasione dell’adesione alla Convenzione internazionale del 9 dicembre
-1999 per la repressione del finanziamento del terrorismo secondo cui, in base ai
-principi del diritto internazionale, la lotta per la liberazione dei popoli o per il loro
-diritto all’autodeterminazione, compresa la lotta armata contro il colonialismo,
-l’occupazione, l’aggressione e il dominio da parte di truppe straniere, non debbano
-essere considerate come atti terroristici.
-Il Consiglio federale ritiene che la riserva restringe il campo di applicazione della
-Convenzione poiché limita la definizione di atti terroristici della Convenzione. Il
-Consiglio federale è del parere che tali atti non possono essere giustificati in nessun
-caso attraverso il diritto all’autodeterminazione dei popoli. La riserva non è quindi
-compatibile con l’obiettivo e lo scopo della Convenzione.
-È nell’interesse comune degli Stati che gli strumenti a cui hanno aderito siano rispettati nel loro obiettivo e nel loro scopo da tutte le parti contraenti e che gli Stati siano
-disposti ad adeguare la legislazione nazionale per adempiere ai propri obblighi ai
-sensi dei trattati sottoscritti. Il Consiglio federale ritiene che una riserva incompatibile con l’obiettivo e lo scopo della Convenzione non sia valida e non produca alcun
-effetto giuridico.
-Il Consiglio federale svizzero formula un’obiezione alla riserva della Repubblica di
-Namibia. Tale obiezione non impedisce l’entrata in vigore della Convenzione, nella
-sua globalità, tra la Svizzera e la Repubblica di Namibia.
-
 20
+
+Estradizione
