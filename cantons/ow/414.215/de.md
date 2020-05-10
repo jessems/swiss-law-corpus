@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "414.215"
 title: "Ausführungsbestimmungen über die Maturitätsprüfungen"
 lang: "de"
-version: "2011-08-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/414.215/versions/183/show_as_json"
+version: "2020-05-11"
+source: "https://gdb.ow.ch/api/de/texts_of_law/414.215/versions/1425/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13055"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über die Maturitätsprüfungen \*
 
-vom 22.04.1997 (Stand 01.08.2011)
+vom 22.04.1997 (Stand 11.05.2020)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -330,6 +330,21 @@ beschliesst:
 
 <sup>2</sup> Für die 4., 5. und 6. Klassen ab Schuljahr 2008/09 gilt das bisherige Recht.
 
+###### Art. 32b \* Maturitätsprüfung 2020
+
+<sup>1</sup> In Abweichung der Bestimmungen dieser Ausführungsbestimmungen gelten für die Maturitätsprüfung im Jahr 2020 folgende Regeln:
+
+- a. Art. 16 Abs. 1: Die Fächer werden nur schriftlich geprüft.
+- b. Art. 16 Abs. 2: Es findet keine Prüfung im Ergänzungsfach statt.
+- c. Art. 23 Abs. 2: Die Prüfungsnote ergibt sich aus der schriftlichen Einzelnote.
+- d. Art. 25 Abs. 1: Die schriftlichen Prüfungsarbeiten sind durch die Fachlehrpersonen mit ihrer Korrektur, Bewertung und Begründung zu versehen und dem Rektorat einzureichen.
+
+<sup>2</sup> Folgende Bestimmungen dieser Ausführungsbestimmungen über die mündlichen Prüfungen gelangen bei der Maturitätsprüfung 2020 nicht zur Anwendung:
+
+- a. Art. 20, Art. 21, Art. 25 Abs. 2 und Art. 26;
+- b. Art. 23 Abs. 1 über die Prüfungsnoten bei mündlichen Teilnoten;
+- c. Art. 28 Abs. 3 über die Anhebung einer Note der mündlichen Maturitätsprüfung.
+
 ###### Art. 33 Inkrafttreten
 
 <sup>1</sup> Art. 1 bis Art. 7 sowie Art. 31 bis 33 dieses Reglementes treten sofort in Kraft.
@@ -347,7 +362,8 @@ geändert durch
 - die Ausführungsbestimmungen über die Bereinigung des Verordnungsrechts des Regierungsrats vom 1. Mai 2007, in Kraft seit 1. August 2007 (OGS 2007, 26 und 35)
 - das Einführungsgesetz zum Partnerschaftsgesetz vom 25. Oktober 2007, in Kraft seit 1. Januar 2008 (OGS 2007, 65)
 - Nachtrag vom 12. August 2008, in Kraft rückwirkend seit 1. August 2008 (OGS 2008, 61)
-- Nachtrag vom 20. Dezember 2011, in Kraft rückwirkend seit 1. August 2011 (OGS 2011, 82)
+- Nachtrag vom 20. Dezember 2011, in Kraft rückwirkend seit 1. August 2011 (OGS 2011, 82),
+- Nachtrag vom 28. April 2020, in Kraft seit 11. Mai 2020 (OGS 2020, 13)
 
 OGS 1997, 1
 
@@ -385,6 +401,7 @@ OGS 1997, 1
 | 20.12.2011 | 01.08.2011 | Art. 15 | totalrevidiert | OGS 2011, 82 |
 | 20.12.2011 | 01.08.2011 | Art. 16 | Titel geändert | OGS 2011, 82 |
 | 20.12.2011 | 01.08.2011 | Art. 16a | eingefügt | OGS 2011, 82 |
+| 28.04.2020 | 11.05.2020 | Art. 32b | eingefügt | OGS 2020, 13 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -420,6 +437,7 @@ OGS 1997, 1
 | Art. 30 Abs. 2 | 12.08.2008 | 01.08.2008 | geändert | OGS 2008, 61 |
 | Art. 31 Abs. 1 | 12.08.2008 | 01.08.2008 | geändert | OGS 2008, 61 |
 | Art. 32a | 12.08.2008 | 01.08.2008 | eingefügt | OGS 2008, 61 |
+| Art. 32b | 28.04.2020 | 11.05.2020 | eingefügt | OGS 2020, 13 |
 
 [^1]: SR 413.11
 [^2]: GDB 414.111
