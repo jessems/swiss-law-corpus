@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "814.05.1"
 title: "RÈGLEMENT sur le contrôle obligatoire des installations de chauffage à combustion"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/183820/fr"
+version: "2020-05-13"
+source: "https://www.lexfind.ch/tolv/188260/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22454"
 format: "pdf"
 ---
 
 Entrée en vigueur dès le 01.01.2011 (Actuelle)
-Document généré le : 22.02.2020
+Document généré le : 13.05.2020
 
 RÈGLEMENT
 814.05.1
@@ -296,16 +296,28 @@ contrôle, alors qu'il a été exécuté, est assimilé à un refus de laisser c
 2 Les frais de contrôle sont à la charge du propriétaire, et comprennent les honoraires de l'entreprise
 
 ainsi qu'un émolument pour les tâches administratives cantonales liées au contrôle des installations.
-3 Les honoraires de l'entreprise se composent des éléments suivants :
+3 Les honoraires de l'entreprise (hors taxe sur la valeur ajoutée, ci-après : TVA) se composent des
 
-a. le prix du test, comprenant deux mesures, du relevé sur la fiche d'installation et de
-l'établissement du rapport de mesure de l'installation Fr. 62.–
-b. supplément pour charge additionnelle Fr. 31.–
-c. supplément pour l'établissement d'une fiche d'installation Fr. 7.–
-d. le supplément pour contrôle de combustion sans travaux de ramonage simultanés est facturé
-selon l'article 3, alinéa 1, chiffre 1, de l'arrêté vaudois du 28 septembre 1990 concernant les
-fréquences et le tarif des frais du ramonage obligatoire [H] .
-Prix hors taxe sur la valeur ajoutée (ci-après : TVA).
+éléments suivants :
+a.
+
+le prix du test, comprenant deux mesures, du relevé sur la fiche d'installation et de l'établissement du
+rapport de mesure de l'installation Fr. 62.–
+
+b.
+
+supplément pour charge additionnelle Fr. 31.–
+
+c.
+
+supplément pour l'établissement d'une fiche d'installation Fr. 7.–
+
+d.
+
+le supplément pour contrôle de combustion sans travaux de ramonage simultanés est facturé selon
+l'article 3, alinéa 1, chiffre 1, de l'arrêté vaudois du 28 septembre 1990 concernant les fréquences et
+le tarif des frais du ramonage obligatoire[H].
+
 4 Les montants sont indexés automatiquement en début d'année pour autant que l'indice suisse des
 
 prix à la consommation ait subi une variation de plus de 1 point depuis la dernière adaptation. Ils sont
@@ -352,16 +364,24 @@ Art. 19
 
 Dispositions pénales
 
-1 Le propriétaire d'une installation soumise au contrôle, qui :
+1 Est passible d'une amende de Fr. 20'000.-- au maximum, le propriétaire d'une installation soumise au
 
-a. refuse l'accès à sa chaufferie à un contrôleur officiel ou à un inspecteur cantonal ou s'oppose
-sans motif valable au contrôle de son installation;
-b. ne fait pas exécuter les travaux de réglage ou d'assainissement prescrits par le service ou ne
-fournit pas de rapport de mesure qui atteste de la remise en état de son installation à l'issue du
-délai;
-c. n'obtempère pas à la restriction ou à l'interdiction d'usage de l'installation prévue à l'article 13
-du présent règlement;
-est passible d'une amende de Fr. 20'000.-- au maximum.
+contrôle, qui :
+a.
+
+refuse l'accès à sa chaufferie à un contrôleur officiel ou à un inspecteur cantonal ou s'oppose sans
+motif valable au contrôle de son installation;
+
+b.
+
+ne fait pas exécuter les travaux de réglage ou d'assainissement prescrits par le service ou ne fournit
+pas de rapport de mesure qui atteste de la remise en état de son installation à l'issue du délai;
+
+c.
+
+n'obtempère pas à la restriction ou à l'interdiction d'usage de l'installation prévue à l'article 13 du
+présent règlement;
+
 2 La poursuite s'exerce conformément à la loi sur les contraventions [I] .
 
 [I] Loi du 19.05.2009 sur les contraventions (BLV 312.11)
