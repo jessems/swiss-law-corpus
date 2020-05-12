@@ -4,8 +4,8 @@ sr: "0.814.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/467"
 title: "Convenzione di Minamata del 10 ottobre 2013 sul mercurio"
 lang: "it"
-version: "2020-01-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/467/20200115/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-467-20200115-it-pdf-a.pdf"
+version: "2020-05-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/467/20200513/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-467-20200513-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 18 dicembre 20151
 Strumento di ratifica depositato dalla Svizzera il 25 maggio 20162
 Entrata in vigore per la Svizzera il 16 agosto 2017
 
-(Stato 15 gennaio 2020)
+(Stato 13 maggio 2020)
 
 Le parti della presente convenzione,
 riconoscendo che il mercurio è una sostanza chimica che suscita preoccupazioni a
@@ -2289,18 +2289,19 @@ delle proprie spese e fornisce alle parti un rendiconto conclusivo.
 
 Mercurio. Conv. di Minamata
 
-Campo d’applicazione il 15 gennaio 20207
+Campo d’applicazione il 13 maggio 20207
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
-Arabia Saudita
 Afghanistan
 Antigua e Barbuda
+Arabia Saudita
 Argentina*
 Armenia*
 Austria*
+Bahama
 Belgio
 Benin
 Bolivia
@@ -2315,6 +2316,7 @@ Cile
 Cina
 Hong Kong
 Macao
+Cipro
 Colombia
 Comore
 Congo (Brazzaville)
@@ -2332,15 +2334,14 @@ Estonia
 Eswatini
 Finlandia
 Francia
-Gabon
-Gambia
 
-27 febbraio
 2 maggio
 23 settembre
+27 febbraio
 25 settembre
 13 dicembre
 12 giugno
+12 febbraio
 26 febbraio
 7 novembre
 26 gennaio
@@ -2355,6 +2356,7 @@ Gambia
 31 agosto
 31 agosto
 31 agosto
+25 febbraio
 26 agosto
 23 luglio
 6 agosto
@@ -2372,19 +2374,18 @@ Gambia
 21 settembre
 1° giugno
 15 giugno
-24 settembre
-7 novembre
 
 7
 
 Entrata in vigore
 
-2019 A
 2017 A
 2016 A
+2019 A
 2017
 2017
 2017
+2020 A
 2018
 2016
 2016
@@ -2399,6 +2400,7 @@ Entrata in vigore
 2016
 2016
 2016
+2020
 2019
 2019
 2019
@@ -2416,15 +2418,14 @@ Entrata in vigore
 2016 A
 2017
 2017
-2014
-2016
 
+16 agosto
+16 agosto
 28 maggio
-16 agosto
-16 agosto
 24 dicembre
 13 marzo
 10 settembre
+12 maggio
 27 maggio
 16 agosto
 16 agosto
@@ -2439,6 +2440,7 @@ Entrata in vigore
 16 agosto
 16 agosto
 16 agosto
+25 maggio
 24 novembre
 21 ottobre
 4 novembre
@@ -2456,29 +2458,29 @@ Entrata in vigore
 16 agosto
 30 agosto
 13 settembre
-16 agosto
-16 agosto
 
+2017
+2017
 2019
 2017
-2017
-2017
 2018
 2017
-2018
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
-2017
+2020
 2018
 2017
 2017
 2017
+2017
+2017
+2017
+2017
+2017
+2017
+2018
+2017
+2017
+2017
+2020
 2019
 2019
 2019
@@ -2496,10 +2498,8 @@ Entrata in vigore
 2017
 2017
 2017
-2017
-2017
 
-RU 2017 3917 5133, 2018 1353 3439, 2019 967 2557 e 2020 347.
+RU 2017 3917 5133, 2018 1353 3439, 2019 967 2557, 2020 347 1875.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -2514,6 +2514,8 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Gabon
+Gambia
 Germania*
 Ghana
 Giamaica*
@@ -2539,6 +2541,7 @@ Libano
 Liechtenstein
 Lituania
 Lussemburgo
+Macedonia del Nord
 Madagascar
 Mali
 Malta
@@ -2556,10 +2559,9 @@ Niger
 Nigeria
 Norvegia*
 Paesi Bassi* b
-Palau
-Palestina
-Panama
 
+24 settembre
+7 novembre
 15 settembre
 23 marzo
 19 luglio
@@ -2585,6 +2587,7 @@ Panama
 1° febbraio
 15 gennaio
 21 settembre
+12 marzo
 13 maggio
 27 maggio
 18 maggio
@@ -2602,14 +2605,13 @@ Panama
 1° febbraio
 12 maggio
 18 maggio
-21 giugno
-18 marzo
-29 settembre
 
 44
 
 Entrata in vigore
 
+2014
+2016
 2017
 2017
 2017
@@ -2635,6 +2637,7 @@ Entrata in vigore
 2017 A
 2018
 2017
+2020
 2015
 2016
 2017
@@ -2652,10 +2655,9 @@ Entrata in vigore
 2018
 2017
 2017
-2017
-2019 A
-2015
 
+16 agosto
+16 agosto
 14 dicembre
 16 agosto
 17 ottobre
@@ -2681,6 +2683,7 @@ Entrata in vigore
 16 agosto
 15 aprile
 20 dicembre
+10 giugno
 16 agosto
 16 agosto
 16 agosto
@@ -2698,10 +2701,9 @@ Entrata in vigore
 2 maggio
 16 agosto
 16 agosto
-19 settembre
-16 giugno
-16 agosto
 
+2017
+2017
 2017
 2017
 2017
@@ -2727,6 +2729,7 @@ Entrata in vigore
 2017
 2018
 2017
+2020
 2017
 2017
 2017
@@ -2744,9 +2747,6 @@ Entrata in vigore
 2018
 2017
 2017
-2017
-2019
-2017
 
 0.814.82
 
@@ -2759,6 +2759,9 @@ Adesione (A)
 
 Entrata in vigore
 
+Palau
+Palestina
+Panama
 Paraguay
 Perù*
 Portogallo
@@ -2793,6 +2796,11 @@ Vanuatu
 Vietnam
 Zambia
 
+21 giugno
+2017
+18 marzo
+2019 A
+29 settembre 2015
 26 giugno
 2018
 21 gennaio
@@ -2855,6 +2863,9 @@ Zambia
 11 marzo
 2016
 
+19 settembre
+16 giugno
+16 agosto
 24 settembre
 16 agosto
 26 novembre
@@ -2889,6 +2900,9 @@ Zambia
 21 settembre
 16 agosto
 
+2017
+2019
+2017
 2018
 2017
 2018
