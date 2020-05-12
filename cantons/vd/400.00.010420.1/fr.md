@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "400.00.010420.1"
 title: "ARRÊTÉ sur les mesures prises dans le domaine de l'enseignement postobligatoire dans le cadre de la lutte contre le coronavirus (COVID-19)"
 lang: "fr"
-version: "2020-04-02"
-source: "https://www.lexfind.ch/tolv/185777/fr"
+version: "2020-05-13"
+source: "https://www.lexfind.ch/tolv/188264/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32405"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 02.04.2020 (Actuelle)
-Document généré le : 07.04.2020
+Entrée en vigueur dès le 13.05.2020 (Actuelle)
+Document généré le : 15.05.2020
 
 ARRÊTÉ
 400.00.010420.1
@@ -43,11 +43,13 @@ arrête
 
 Art. 1
 
-But
+But 1
 
 1 Le présent arrêté vise à adapter, pour l'enseignement postobligatoire, le cadre et les mesures
 
-d'évaluation en vigueur dans les établissements de l'enseignement postobligatoire.
+d'évaluation, de réorientation d'une filière ou d'un niveau à l'autre, de promotion et de certification en
+vigueur dans les établissements de l'enseignement postobligatoire, suite aux mesures prises dans le
+cadre de la lutte contre le COVID-19.
 
 Art. 2
 
@@ -60,27 +62,102 @@ soumis au règlement des gymnases (RGY) et/ou à la loi vaudoise sur la formatio
 
 Art. 3
 
-Mesures dérogatoires
+Mesures dérogatoires 1
 
 1 Les mesures suivantes sont applicables immédiatement et jusqu'à la fin de l'année scolaire :
 
 a.
 
+1
+
 le département en charge de la formation et de la jeunesse (ci-après : le département) est autorisé à
 déroger, par voie de directive, à la loi sur l'enseignement secondaire supérieur (LESS), au règlement
-des gymnases (RGY), ainsi qu'à la loi vaudoise sur la formation profesionnelle (LVLFPr) et à son
-règlement d'application (RLVLFPr), s'agissant des modalités d'évaluation du travail scolaire, oral ou
-écrit, des élèves et de leur communication aux élèves et à leur représentants légaux et de la limite
-minimum de travaux significatifs par discipline ;
+des gymnases (RGY), ainsi qu'à la loi vaudoise sur la formation professionnelle (LVLFPr) et à son
+règlement d'application (RLVLFPr), s'agissant des domaines suivants :
+-
+
+les modalités d'évaluation du travail scolaire, oral ou écrit, des élèves ainsi que de leur
+communication aux élèves et à leurs représentants légaux ;
+
+-
+
+la limite minimum de travaux significatifs par discipline ;
+
+-
+
+la réorientation d'une filière ou d'un niveau à l'autre ;
+
+-
+
+les conditions de promotion et de redoublement ;
+
+-
+
+les modalités d'organisation et d'évaluation des examens et de l'obtention des certifications.
 
 b.
 
-il n'est procédé à aucune évaluation notée du travail scolaire, oral ou écrit, des élèves aussi
-longtemps que les activités présentielles dans les établissements de formation sont interdites ;
+il n'est procédé à aucune évaluation notée du travail scolaire, oral ou écrit, des élèves jusqu'au 3
+juillet 2020, exception faite des procédures de qualification imposées au plan fédéral dans le cadre
+des décisions prises en lien avec la pandémie de COVID-19.
 
 c.
 
 le département fixe, par voie de directive, les modalités des travaux à effectuer à domicile.
+
+d.
+
+le département fixe, par voie de directive, les modalités de la promotion, de la réorientation, de la
+certification, de la qualification, de redoublement, ainsi que les mesures de passage d'une école à
+une autre dans toutes les filières de formations placées sous sa compétence ;
+
+e.
+
+toutes les épreuves écrites ou orales de l'examen final de maturité gymnasiale sont annulées pour la
+session de juin 2020 ;
+
+f.
+
+la session d'examen de la maturité spécialisée orientation pédagogie aura lieu selon la procédure
+ordinaire au mois d'août 2020 ;
+
+g.
+
+toutes les épreuves écrites ou orales de l'examen de certificat d'Ecole de culture générale sont
+annulées pour la session de juin 2020 ;
+
+Modifié par le arrêté du 13.05.2020 entré en vigueur le 13.05.2020
+
+2
+
+h.
+
+toutes les épreuves écrites ou orales de l'examen de passage entre de l'Ecole de culture générale et
+de l'Ecole de maturité à l'issue de la 1re année sont annulées pour l'année scolaire 2019-2020.
+
+Art. 3a
+
+Reprise de l'activité en présentiel 1
+
+1 Le département édicte par voie de directive les mesures permettant la reprise progressive des
+
+activités en présentiel.
+
+2 La reprise doit s'effectuer dans le respect des règles fédérales relatives aux mesures sanitaires en la
+
+matière.
+
+3 Le département peut prévoir, lorsque c'est nécessaire, l'enseignement à distance, l'alternance des
+
+jours de fréquentation de l'école, l'adaptation des horaires et de la durée des périodes d'enseignement
+et des effectifs partiels des classes.
+4 Les établissements accueillant les élèves et apprentis visés par le présent arrêté organisent la mise
+
+en oeuvre et le suivi du plan de protection cantonal.
+
+5 Le département surveille la mise en oeuvre dudit plan, conformément à l'article 5a, alinéa 4 de
+
+l'ordonnance 2 COVID-19.
 
 Art. 4
 
@@ -99,4 +176,8 @@ Entrée en vigueur
 
 1 Le présent arrêté entre en vigueur le 2 avril 2020 et est en vigueur jusqu'au 31 juillet 2020.
 
-2
+1
+
+Modifié par le arrêté du 13.05.2020 entré en vigueur le 13.05.2020
+
+3
