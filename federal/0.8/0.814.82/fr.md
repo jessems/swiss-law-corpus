@@ -4,8 +4,8 @@ sr: "0.814.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/467"
 title: "Convention de Minamata du 10 octobre 2013 sur le mercure"
 lang: "fr"
-version: "2020-01-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/467/20200115/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-467-20200115-fr-pdf-a.pdf"
+version: "2020-05-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/467/20200513/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-467-20200513-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 18 décembre 20151
 Instrument de ratification déposé par la Suisse le 25 mai 20162
 Entrée en vigueur pour la Suisse le 16 août 2017
 
-(Etat le 15 janvier 2020)
+(Etat le 13 mai 2020)
 
 Les Parties à la présente Convention,
 reconnaissant que le mercure est une substance chimique préoccupante à l’échelle
@@ -2342,7 +2342,7 @@ relevé de tous ses frais et en fournit un état final aux parties.
 
 Protection de l’équilibre écologique
 
-Champ d’application le 15 janvier 20207
+Champ d’application le 13 mai 20207
 États parties
 
 Ratification
@@ -2356,6 +2356,7 @@ Arabie Saoudite
 Argentine*
 Arménie*
 Autriche*
+Bahamas
 Belgique
 Bénin
 Bolivie
@@ -2368,6 +2369,7 @@ Chili
 Chine
 Hong Kong
 Macao
+Chypre
 Colombie
 Comores
 Congo (Brazzaville)
@@ -2385,8 +2387,6 @@ Estonie
 Eswatini
 États-Unis*
 Finlande
-France
-Gabon
 
 2 mai
 29 avril
@@ -2396,6 +2396,7 @@ Gabon
 25 septembre
 13 décembre
 12 juin
+12 février
 26 février
 7 novembre
 26 janvier
@@ -2408,6 +2409,7 @@ Gabon
 31 août
 31 août
 31 août
+25 février
 26 août
 23 juillet
 6 août
@@ -2425,8 +2427,6 @@ Gabon
 21 septembre
 6 novembre
 1er juin
-15 juin
-24 septembre
 
 7
 
@@ -2442,6 +2442,7 @@ Entrée en vigueur
 2017
 2017
 2017
+2020 A
 2018
 2016
 2016
@@ -2454,6 +2455,7 @@ Entrée en vigueur
 2016
 2016
 2016
+2020
 2019
 2019
 2019
@@ -2471,8 +2473,6 @@ Entrée en vigueur
 2016 A
 2013
 2017
-2017
-2014
 
 16 août
 28 juillet
@@ -2482,6 +2482,7 @@ Entrée en vigueur
 24 décembre
 13 mars
 10 septembre
+12 mai
 27 mai
 16 août
 16 août
@@ -2494,6 +2495,7 @@ Entrée en vigueur
 16 août
 16 août
 16 août
+25 mai
 24 novembre
 21 octobre
 4 novembre
@@ -2511,8 +2513,6 @@ Entrée en vigueur
 16 août
 16 août
 30 août
-13 septembre
-16 août
 
 2017
 2019
@@ -2522,6 +2522,7 @@ Entrée en vigueur
 2017
 2018
 2017
+2020
 2018
 2017
 2017
@@ -2534,6 +2535,7 @@ Entrée en vigueur
 2017
 2017
 2017
+2020
 2019
 2019
 2019
@@ -2551,10 +2553,8 @@ Entrée en vigueur
 2017
 2017
 2017
-2017
-2017
 
-RO 2017 3917 5133, 2018 1353 3439, 2019 967 2557, 2020 347.
+RO 2017 3917 5133, 2018 1353 3439, 2019 967 2557, 2020 347 1875.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -2567,6 +2567,8 @@ Mercure. Conv. de Minamata
 Ratification
 Adhésion (A)
 
+France
+Gabon
 Gambie
 Ghana
 Guinée
@@ -2593,6 +2595,7 @@ Liban
 Liechtenstein
 Lituanie
 Luxembourg
+Macédoine du Nord
 Madagascar
 Mali
 Malte
@@ -2609,10 +2612,9 @@ Niger
 Nigéria
 Norvège*
 Palaos
-Palestine
-Panama
-Paraguay
 
+15 juin
+24 septembre
 7 novembre
 23 mars
 21 octobre
@@ -2639,6 +2641,7 @@ Paraguay
 1er février
 15 janvier
 21 septembre
+12 mars
 13 mai
 27 mai
 18 mai
@@ -2655,12 +2658,11 @@ Paraguay
 1er février
 12 mai
 21 juin
-18 mars
-29 septembre
-26 juin
 
 Entrée en vigueur
 
+2017
+2014
 2016
 2017
 2014
@@ -2687,6 +2689,7 @@ Entrée en vigueur
 2017 A
 2018
 2017
+2020
 2015
 2016
 2017
@@ -2703,10 +2706,9 @@ Entrée en vigueur
 2018
 2017
 2017
-2019 A
-2015
-2018
 
+13 septembre
+16 août
 16 août
 16 août
 16 août
@@ -2733,6 +2735,7 @@ Entrée en vigueur
 16 août
 15 avril
 20 décembre
+10 juin
 16 août
 16 août
 16 août
@@ -2749,10 +2752,9 @@ Entrée en vigueur
 2 mai
 16 août
 19 septembre
-16 juin
-16 août
-24 septembre
 
+2017
+2017
 2017
 2017
 2017
@@ -2779,6 +2781,7 @@ Entrée en vigueur
 2017
 2018
 2017
+2020
 2017
 2017
 2017
@@ -2795,9 +2798,6 @@ Entrée en vigueur
 2018
 2017
 2017
-2019
-2017
-2018
 45
 
 0.814.82
@@ -2809,6 +2809,9 @@ Protection de l’équilibre écologique
 Ratification
 Adhésion (A)
 
+Palestine
+Panama
+Paraguay
 Pays-Bas* b
 Pérou*
 Portugal
@@ -2843,6 +2846,9 @@ Vanuatu
 Vietnam
 Zambie
 
+18 mars
+29 septembre
+26 juin
 18 mai
 21 janvier
 28 août
@@ -2879,6 +2885,9 @@ Zambie
 
 Entrée en vigueur
 
+2019 A
+2015
+2018
 2017
 2016
 2018 A
@@ -2913,6 +2922,9 @@ Entrée en vigueur
 2017
 2016
 
+16 juin
+16 août
+24 septembre
 16 août
 16 août
 26 novembre
@@ -2947,6 +2959,9 @@ Entrée en vigueur
 21 septembre
 16 août
 
+2019
+2017
+2018
 2017
 2017
 2018
