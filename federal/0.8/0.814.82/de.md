@@ -4,8 +4,8 @@ sr: "0.814.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/467"
 title: "Übereinkommen von Minamata vom 10. Oktober 2013 über Quecksilber"
 lang: "de"
-version: "2020-01-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/467/20200115/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-467-20200115-de-pdf-a.pdf"
+version: "2020-05-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/467/20200513/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-467-20200513-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 18. Dezember 20151
 Schweizerische Ratifikationsurkunde hinterlegt am 25. Mai 20162
 In Kraft getreten für die Schweiz am 16. August 2017
 
-(Stand am 15. Januar 2020)
+(Stand am 13. Mai 2020)
 
 Die Vertragsparteien dieses Übereinkommens,
 in der Erkenntnis, dass Quecksilber aufgrund seines weiträumigen Transports in der
@@ -2296,7 +2296,7 @@ alle ihre Kosten Buch und legt den Parteien eine Schlussabrechnung vor.
 
 Quecksilber. Übereink. von Minamata
 
-Geltungsbereich am 15. Januar 20209
+Geltungsbereich am 13. Mai 20209
 Vertragsstaaten
 
 Ratifikation
@@ -2309,6 +2309,7 @@ Antigua und Barbuda
 Äquatorialguinea
 Argentinien*
 Armenien*
+Bahamas
 Benin
 Belgien
 Bolivien
@@ -2342,7 +2343,6 @@ Guyana
 Honduras
 Indien*
 Indonesien
-Iran*
 
 2. Mai
 2017 B
@@ -2350,6 +2350,8 @@ Iran*
 24. Dezember 2019 B
 25. September 2017
 13. Dezember 2017
+12. Februar
+2020 B
 7. November 2016
 26. Februar
 2018
@@ -2408,8 +2410,6 @@ Iran*
 18. Juni
 2018
 22. September 2017
-16. Juni
-2017
 
 16. August
 2017
@@ -2420,6 +2420,8 @@ Iran*
 24. Dezember 2017
 13. März
 2018
+12. Mai
+2020
 16. August
 2017
 27. Mai
@@ -2477,11 +2479,10 @@ Iran*
 2017
 16. September 2018
 21. Dezember 2017
-14. September 2017
 
 9
 
-AS 2017 3917 5133, 2018 1353 3439, 2019 967 2557 und 2020 347.
+AS 2017 3917 5133, 2018 1353 3439, 2019 967 2557, 2020 347 1875.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
@@ -2498,6 +2499,7 @@ Beitritt (B)
 
 Inkrafttreten
 
+Iran*
 Irland
 Island
 Jamaika*
@@ -2535,15 +2537,16 @@ Nicaragua
 Niederlande* b
 Niger
 Nigeria
+Nordmazedonien
 Norwegen*
 Österreich*
 Palästina
 Palau
 Panama
 Paraguay
-Peru*
-Portugal
 
+16. Juni
+2017
 18. März
 2019
 3. Mai
@@ -2606,6 +2609,8 @@ Portugal
 2017
 1. Februar
 2018
+12. März
+2020
 12. Mai
 2017
 12. Juni
@@ -2617,11 +2622,8 @@ Portugal
 29. September 2015
 26. Juni
 2018
-21. Januar
-2016
-28. August
-2018 B
 
+14. September 2017
 16. Juni
 2019
 1. August
@@ -2685,6 +2687,8 @@ Portugal
 7. September 2017
 2. Mai
 2018
+10. Juni
+2020
 16. August
 2017
 10. September 2017
@@ -2694,9 +2698,6 @@ Portugal
 16. August
 2017
 24. September 2018
-16. August
-2017
-26. November 2018
 
 48
 
@@ -2711,6 +2712,8 @@ Beitritt (B)
 
 Inkrafttreten
 
+Peru*
+Portugal
 Ruanda
 Rumänien
 Sambia
@@ -2744,7 +2747,12 @@ Vereinigte Arabische Emirate
 Vereinigtes Königreich
 Vereinigte Staaten*
 Vietnam
+Zypern
 
+21. Januar
+2016
+28. August
+2018 B
 29. Juni
 2017 B
 18. Mai
@@ -2805,7 +2813,12 @@ Vietnam
 6. November 2013
 23. Juni
 2017
+25. Februar
+2020
 
+16. August
+2017
+26. November 2018
 27. September 2017
 16. August
 2017
@@ -2863,6 +2876,8 @@ Vietnam
 16. August
 2017
 21. September 2017
+25. Mai
+2020
 
 * Vorbehalte und Erklärungen.
 Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des
