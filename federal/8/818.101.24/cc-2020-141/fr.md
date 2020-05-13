@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/141"
 title: "Ordonnance 2 du 13 mars 2020 sur les mesures destinées à lutter contre le coronavirus (COVID-19) (Ordonnance 2 COVID-19)"
 lang: "fr"
-version: "2020-05-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/141/20200511/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-141-20200511-fr-pdf-a.pdf"
+version: "2020-05-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/141/20200514/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-141-20200514-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance 2
 sur les mesures destinées à lutter contre le coronavirus
 (COVID-19)
 (Ordonnance 2 COVID-19)
-du 13 mars 2020 (Etat le 11 mai 2020)
+du 13 mars 2020 (Etat le 14 mai 2020)
 
 Le Conseil fédéral suisse,
 vu l’art. 7 de la loi du 28 septembre 2012 sur les épidémies (LEp)1,
@@ -2154,6 +2154,8 @@ Annexe 6163
 (art. 10b, al. 3)
 
 Catégories de personnes vulnérables
+Selon l’état actuel de la science, seules certaines catégories d’adultes sont vulnérables. Partant, les critères ci-après concernent uniquement les adultes.
+
 1. Hypertension artérielle
 –
 
@@ -2167,12 +2169,12 @@ Hypertension artérielle résistante au traitement
 2.1 Critères généraux
 –
 
-Classe fonctionnelle NYHA  II et NT-Pro BNP > 125 pg/ml
+Patients ayant une dyspnée de classe fonctionnelle NYHA II–IV et NT-Pro
+BNP > 125 pg/ml
 
 –
 
-Patients ayant  2 facteurs de risques cardiovasculaires (dont du diabète ou
-de l’hypertension artérielle)
+Patients ayant au moins 2 facteurs de risques cardiovasculaires (dont du diabète ou de l’hypertension artérielle)
 
 –
 
@@ -2186,33 +2188,43 @@ Insuffisance rénale chronique (stade 3, DFG <60ml/min)
 2.2.1 Maladie coronarienne
 –
 
-SCA (STEMI et NSTEMI) au cours des douze derniers mois
+Infarctus du myocarde (STEMI et NSTEMI) au cours des 12 derniers mois
 
 –
 
 Syndrome coronarien chronique symptomatique malgré un traitement médical (indépendamment de toute revascularisation préalable)
 
 2.2.2 Maladie des valves cardiaques
-–
 
-Sténose valvulaire congénitale et/ou régurgitation associée à au moins un
-critère général
+163
 
 –
 
-Sténose modérée ou sévère et/ou régurgitation
+Sténose modérée ou sévère et/ou régurgitation associée à au moins un critère
+général
 
 –
 
-Tout remplacement valvulaire chirurgical ou percutané
+Tout remplacement valvulaire chirurgical ou percutané associé à au moins
+un critère général
+
+Introduite par le ch. II de l’O du 16 avr. 2020 (Étape transitoire 1; employés vulnérables;
+obligations de l’employeur) (RO 2020 1249). Mise à jour par le ch. I de l’O du
+12 mai 2020 (Annexe 6: personnes vulnérables), en vigueur depuis le 14 mai 2020
+(RO 2020 1585).
+
+35
+
+818.101.24
+
+Lutte contre les maladies
 
 2.2.3 Insuffisance cardiaque
 –
 
-163
-
-Patient de la classe fonctionnelle NYHA  II ou NT-Pro BNP > 125pg/ml
-malgré un traitement médical de toute FEVG (ICFEP, ICFEI, ICFER)
+Patients ayant une dyspnée de classe fonctionnelle NYHA II–IV ou NT-Pro
+BNP > 125pg/ml malgré un traitement médical de toute FEVG (ICFEP,
+ICFEI, ICFER)
 
 –
 
@@ -2222,37 +2234,20 @@ Cardiomyopathie de toute origine
 
 Hypertension artérielle pulmonaire
 
-Introduite par le ch. II de l’O du 16 avr. 2020 (Étape transitoire 1; employés vulnérables;
-obligations de l’employeur), en vigueur depuis le 17 avr. 2020 (RO 2020 1249).
-
-35
-
-818.101.24
-
-Lutte contre les maladies
-
 2.2.4 Arythmie
 –
 
-Toute arythmie (bradycardie / tachycardie) associée à un critère général
-
-–
-
-Fibrillation atriale
+Fibrillation atriale avec un score CHA2DS2-VASc d’au moins 2 points
 
 –
 
 Implantation préalable dʼun stimulateur cardiaque (y c. implantation dʼun
 appareil dʼICD et/ou de CRT) associée à un critère général
 
-–
-
-Ablation préalable associée à un critère général
-
 2.2.5 Adultes atteints dʼune maladie cardiaque congénitale
 –
 
-Toute maladie cardiaque congénitale
+Maladie cardiaque congénitale selon l’évaluation individuelle par le cardiologue traitant
 
 3. Maladies respiratoires chroniques
 –
@@ -2299,22 +2294,21 @@ Infections pulmonaires chroniques (mycobactérioses atypiques, bronchectasies, e
 
 Patients sous assistance respiratoire
 
-–
-
-Apnée du sommeil en cas de présence dʼautres facteurs de risque (p. ex. obésité)
-
 4. Diabète
 –
 
 Diabète sucré, avec complications tardives ou une HbA1c > 8%
 
 5. Maladies/traitements qui affaiblissent le système immunitaire
+–
 
 36
 
-–
-
 Immunosuppression sévère (p. ex. CD4+< 200µl)
+
+O 2 COVID-19
+
+818.101.24
 
 –
 
@@ -2327,10 +2321,6 @@ Lymphocytopénie <0.2x109/L
 –
 
 Immunodéficiences héréditaires
-
-O 2 COVID-19
-
-818.101.24
 
 –
 
@@ -2394,6 +2384,11 @@ Drépanocytose
 –
 
 Cancer en traitement médical
+
+7. Obésité
+–
+
+Patients ayant un indice de masse corporelle (IMC) d’au moins 40 kg/m2
 
 37
 
