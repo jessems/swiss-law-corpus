@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/141"
 title: "Verordnung 2 vom 13. März 2020 über Massnahmen zur Bekämpfung des Coronavirus (COVID-19) (COVID-19-Verordnung 2)"
 lang: "de"
-version: "2020-05-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/141/20200511/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-141-20200511-de-pdf-a.pdf"
+version: "2020-05-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/141/20200514/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-141-20200514-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Coronavirus (COVID-19)
 818.101.24
 
 (COVID-19-Verordnung 2)
-vom 13. März 2020 (Stand am 11. Mai 2020)
+vom 13. März 2020 (Stand am 14. Mai 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 7 des Epidemiengesetzes vom 28. September 20121 (EpG),
@@ -914,7 +914,7 @@ angemessenes Betreuungsangebot für Schülerinnen und Schüler zur Verfügung.
 
 nalen Erziehungsdirektoren fest, mit welchen Massnahmen das Übertragungsrisiko
 für die Kinder und Jugendlichen sowie für die in der Schule tätigen Personen zu
-minimieren ist. Die Kantone stellen sich, dass die entsprechenden Vorgaben im
+minimieren ist. Die Kantone stellen sicher, dass die entsprechenden Vorgaben im
 Rahmen von Schutzkonzepten in den Schulen und den dazugehörigen Betreuungsangeboten umgesetzt werden.
 3 Kindertagesstätten und andere Betreuungsangebote müssen die Empfehlungen des
 
@@ -2133,6 +2133,9 @@ Anhang 6167
 (Art. 10b Abs. 3)
 
 Kategorien besonders gefährdeter Personen
+Gemäss aktuellem Stand der Wissenschaft ist nur bei bestimmten Kategorien
+erwachsener Personen von einer besonderen Gefährdung auszugehen. Die nachfolgenden Kriterien beziehen sich deshalb nur auf erwachsene Personen.
+
 1. Bluthochdruck
 –
 
@@ -2146,12 +2149,12 @@ Therapie-resistente arterielle Hypertonie
 2.1 Generelle Kriterien
 –
 
-Funktionelle Klasse NYHA  II und NT-Pro BNP > 125 pg/ml
+Patient/innen mit Dyspnoe funktionelle Klasse NYHA II–IV und NT-Pro
+BNP > 125 pg/ml
 
 –
 
-Patient/innen mit  2 kardiovaskulären Risikofaktoren (einer davon Diabetes
-oder arterielle Hypertonie)
+Patient/innen mit mindestens 2 kardiovaskulären Risikofaktoren (einer davon Diabetes oder arterielle Hypertonie)
 
 –
 
@@ -2165,7 +2168,7 @@ Chronische Niereninsuffizienz (Stadium 3, GFR <60ml/min)
 2.2.1 Koronare Herzkrankheit
 –
 
-ACS (STEMI und NSTEMI) in den letzten 12 Monaten
+Myokardinfarkt (STEMI und NSTEMI) in den letzten 12 Monaten
 
 –
 
@@ -2173,19 +2176,6 @@ Symptomatisches chronisches Koronarsyndrom trotz medizinischer Therapie
 (unabhängig von allfälliger vorheriger Revaskularisierung)
 
 2.2.2 Erkrankung der Herzklappen
-–
-
-Native Klappenstenose und/oder Regurgitation zusätzlich zu mindestens einem generellen Kriterium
-
-–
-
-Mittelschwere oder Schwere Stenose und/oder Regurgitation
-
-–
-
-Jeglicher chirurgischer oder perkutanter Klappenersatz
-
-2.2.3 Herzinsuffizienz
 
 167
 
@@ -2193,47 +2183,50 @@ Jeglicher chirurgischer oder perkutanter Klappenersatz
 
 –
 
-Patient/in mit funktioneller Klasse NYHA  II oder NT-Pro BNP >
-125pg/ml trotz medizinischer Therapie jeglicher LVEF (HFpEF, HFmrEF,
-HFrEF)
+Mittelschwere oder schwere Stenose und/oder Regurgitation zusätzlich zu
+mindestens einem generellen Kriterium
+
+–
+
+Jeglicher chirurgischer oder perkutaner Klappenersatz zusätzlich zu mindestens einem generellen Kriterium
+
+Eingefügt durch Ziff. II der V vom 16. April 2020 (Transitionsschritt 1; besonders
+gefährdete Arbeitnehmer/innen; Pflichten der Arbeitgeber) (AS 2020 1249). Bereinigt
+gemäss Ziff. I der V vom BAG vom 12. Mai 2020 (Anhang 6: Besonders gefährdete Personen), in Kraft seit 14. Mai 2020 (AS 2020 1585).
+
+COVID-19-Verordnung 2
+
+818.101.24
+
+2.2.3 Herzinsuffizienz
+–
+
+Patient/innen mit Dyspnoe funktionelle Klasse NYHA II–IV oder NT-Pro
+BNP > 125pg/ml trotz medizinischer Therapie jeglicher LVEF (HFpEF,
+HFmrEF, HFrEF)
 
 –
 
 Kardiomyopathie jeglicher Ursache
-Eingefügt durch Ziff. II der V vom 16. April 2020 (Transitionsschritt 1; besonders
-gefährdete Arbeitnehmer/innen; Pflichten der Arbeitgeber), in Kraft seit 17. April 2020
-(AS 2020 1249).
-
-COVID-19-Verordnung 2
 
 –
-
-818.101.24
 
 Pulmonalarterielle Hypertonie
 
 2.2.4 Arrhythmie
 –
 
-Jegliche Arrhythmie (Bradycardie / Tachycardie) zusätzlich zu einem generellen Kriterium
-
-–
-
-Vorhofflimmern
+Vorhofflimmern mit einem CHA2DS2-VASc Score von mindestens 2 Punkten
 
 –
 
 Vorgängige Schrittmachereinlage (inkl. ICD und/oder CRT Implantation)
 zusätzlich zu einem generellen Kriterium
 
-–
-
-Vorgängige Ablation zusätzlich zu einem generellen Kriterium
-
 2.2.5 Erwachsene mit kongenitaler Herzerkrankung
 –
 
-Jegliche kongenitale Herzerkrankung
+Kongenitale Herzerkrankung nach individueller Beurteilung durch den behandelnden Kardiologen / die behandelnde Kardiologin
 
 3. Chronische Atemwegserkrankungen
 –
@@ -2281,14 +2274,16 @@ etc.)
 
 Beatmete Patient/innen
 
-–
-
-Schlafapnoe bei Vorhandensein weiterer Risikofaktoren (z.B. Adipositas)
-
 4. Diabetes
 –
 
 Diabetes mellitus, mit Spätkomplikationen oder einem HbA1c von > 8%
+
+37
+
+818.101.24
+
+Krankheitsbekämpfung
 
 5. Erkrankungen/Therapien, die das Immunsystem schwächen
 –
@@ -2302,9 +2297,7 @@ Neutropenie ≥ 1 Woche
 –
 
 Lymphozytopenie <0.2x109/L
-37
 
-818.101.24
 –
 
 Hereditäre Immundefekte
@@ -2370,8 +2363,11 @@ Sichelzellkrankheit
 6. Krebs
 –
 
+Krebs unter medizinischer Behandlung
+
+7. Adipositas
+–
+
 38
 
-Krankheitsbekämpfung
-
-Krebs unter medizinischer Behandlung
+Patient/innen mit einem Body-Mass-Index (BMI) von 40 kg/m2 oder mehr
