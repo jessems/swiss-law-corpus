@@ -4,17 +4,19 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/141"
 title: "Ordinanza 2 del 13 marzo 2020 sui provvedimenti per combattere il coronavirus (COVID 19) (Ordinanza 2 COVID 19)"
 lang: "it"
-version: "2020-05-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/141/20200511/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-141-20200511-it-pdf-a.pdf"
+version: "2020-05-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/141/20200514/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-141-20200514-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-818.101.24
 Ordinanza 2
 sui provvedimenti per combattere il coronavirus
 (COVID-19)
+
+818.101.24
+
 (Ordinanza 2 COVID-19)
-del 13 marzo 2020 (Stato 11 maggio 2020)
+del 13 marzo 2020 (Stato 14 maggio 2020)
 
 Il Consiglio federale svizzero,
 visto l’articolo 7 della legge del 28 settembre 20121 sulle epidemie (LEp) ;
@@ -2107,6 +2109,10 @@ Allegato 6159
 (Art. 10b cpv. 3)
 
 Categorie di persone particolarmente a rischio
+Secondo l’attuale stato della scienza si presume un rischio particolare solo per
+determinate categorie di persone adulte. I criteri seguenti si riferiscono pertanto solo
+a persone adulte.
+
 1. Ipertensione arteriosa
 –
 
@@ -2120,12 +2126,12 @@ Ipertensione arteriosa resistente alla terapia
 2.1 Criteri generali
 –
 
-Cardiopatie della classe funzionale NYHA  II e NT-pro BNP > 125 pg/ml
+Pazienti con dispnea della classe funzionale NYHA II–IV e NT-Pro BNP >
+125 pg/ml
 
 –
 
-Pazienti con fattori di rischio cardiovascolare  2 (di cui uno è il diabete o
-l’ipertensione arteriosa)
+Pazienti con almeno 2 fattori di rischio cardiovascolare (di cui uno è il diabete o l’ipertensione arteriosa)
 
 –
 
@@ -2139,42 +2145,42 @@ Insufficienza renale cronica (stadio 3, GFR <60ml/min)
 2.2.1 Cardiopatie coronariche
 –
 
-Sindrome coronarica acuta (SCA) del tipo STEMI e NSTEMI negli ultimi
-12 mesi
+Infarto miocardico (STEMI e NSTEMI) negli ultimi 12 mesi
 
 –
 
 Sindrome coronarica cronica sintomatica, nonostante la terapia farmacologica (indipendentemente da un’eventuale precedente rivascolarizzazione)
 
 2.2.2 Malattie delle valvole cardiache
-–
-
-Stenosi della valvola nativa e/o rigurgito valvolare, in aggiunta ad almeno un
-criterio generale
-
-–
-
-Stenosi da moderata a severa o severa e/o rigurgito valvolare
-
-–
-
-Tutte le sostituzioni valvolari chirurgiche o percutanee
-
-2.2.3 Insufficienza cardiaca
-–
 
 159
 
-Cardiopatie della classe funzionale NYHA  II o NT-pro BNP > 125pg/ml,
-nonostante la terapia farmacologica per tutti i valori LVEF (HFpEF,
-HFmrEF, HFrEF)
+–
 
-Introdotto dal n. II dell’O del 16 apr. 2020 (Fase di transizione 1; lavoratori particolarmente a rischio; obblighi del datore di lavoro), in vigore dal 17 apr. 2020 (RU 2020
-1249).
+Stenosi da moderata a severa o severa e/o rigurgito valvolare, in aggiunta ad
+almeno un criterio generale
+
+–
+
+Tutte le sostituzioni valvolari chirurgiche o percutanee, in aggiunta ad almeno un criterio generale
+
+Introdotto dal n. II dell’O del 16 apr. 2020 (Fase di transizione 1; lavoratori particolarmente a rischio; obblighi del datore di lavoro) (RU 2020 1249). Aggiornato dal n. I dell’O
+del 12 mag. 2020 (Allegato 6: persone particolarmente a rischio), in vigore
+dal 14 mag. 2020 (RU 2020 1585).
 
 35
 
 818.101.24
+
+Lotta contro le malattie
+
+2.2.3 Insufficienza cardiaca
+–
+
+Pazienti con dispnea della classe funzionale NYHA II o NT-pro BNP >
+125 pg/ml, nonostante la terapia farmacologica per tutti i valori LVEF
+(HFpEF, HFmrEF, HFrEF)
+
 –
 
 Cardiomiopatie di tutte le eziologie
@@ -2183,30 +2189,20 @@ Cardiomiopatie di tutte le eziologie
 
 Ipertensione arteriosa polmonare
 
-Lotta contro le malattie
-
 2.2.4 Aritmie cardiache
 –
 
-Tutte le forme di aritmia cardiaca (bradicardia/tachicardia), in aggiunta a un
-criterio generale
-
-–
-
-Fibrillazione atriale
+Fibrillazione atriale con un punteggio CHA2DDS2-VASc pari ad almeno 2
 
 –
 
 Precedente impianto di un pacemaker cardiaco (incl. ICD e/o CRT), in aggiunta a un criterio generale
 
-–
-
-Precedente cardioablazione, in aggiunta a un criterio generale
-
 2.2.5 Cardiopatie congenite dell’adulto
 –
 
-Tutte le forme di cardiopatia congenita
+Cardiopatia congenita dopo valutazione individuale da parte del cardiologo
+curante
 
 3. Malattie croniche delle vie respiratorie
 –
@@ -2253,10 +2249,6 @@ Infezioni polmonari croniche (micobatteriosi atipiche, bronchiectasie ecc.)
 
 Pazienti sottoposti a respirazione artificiale
 
-–
-
-Apnea del sonno in concomitanza con altri fattori di rischio (p. es. adiposità)
-
 4. Diabete
 –
 
@@ -2274,13 +2266,13 @@ Immunodepressione severa (p. es. CD4+ < 200µl)
 
 Neutropenia ≥ 1 settimana
 
-–
-
-Linfocitopenia <0.2x109/L
-
 Ordinanza 2 COVID-19
 
 818.101.24
+
+–
+
+Linfocitopenia <0.2x109/L
 
 –
 
@@ -2348,6 +2340,11 @@ Anemia falciforme
 –
 
 Malattie tumorali in corso di trattamento medico
+
+7. Obesità
+–
+
+Pazienti con un indice di massa corporea (IMC) pari o superiore a 40 kg/m2
 
 37
 
