@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "410.111"
 title: "Ordonnance portant exécution de la loi scolaire"
 lang: "fr"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/47178/fr"
+version: "2020-05-15"
+source: "https://www.lexfind.ch/tolv/188329/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8860"
 format: "pdf"
 ---
@@ -2310,9 +2310,9 @@ année, de deuxième en troisième année et de troisième en quatrième année
 est en principe automatique; au cycle primaire 2, la promotion de cinquième
 en sixième année et de septième en huitième année est en principe
 automatique.
-2 Lorsque
+2
 
-les circonstances le justifient, la répétition de la première, de la
+Lorsque les circonstances le justifient, la répétition de la première, de la
 deuxième et de la troisième année peut être admise, à la demande des
 parents de l'élève ou moyennant leur accord; le consentement du conseiller
 pédagogique est nécessaire. Cette répétition n'est pas considérée comme
@@ -3312,7 +3312,9 @@ h) responsable de l'aménagement des horaires à l'école secondaire.
 coordination et de l'animation de l'enseignement des trois disciplines de base.
 Dans les grands établissements, cette fonction peut être étendue à d'autres
 disciplines ou groupes de disciplines.
-4 Le Département définit le cahier des charges de ces fonctions dans une
+4 Le Département définit
+
+le cahier des charges de ces fonctions dans une
 
 directive.
 Dispositions
@@ -3911,7 +3913,24 @@ discipline "projets" est mise en œuvre.
 
 A l'échéance de la période expérimentale, la discipline "projets" et les
 dérogations aux dispositions de la présente ordonnance sont caduques.
+Accès aux cours
+à niveaux de
+l'école
+secondaire à la
+rentrée scolaire
+2020
+
+Art. 285b72) 1 Les épreuves communes de huitième année primaire des
+25 au 27 mai 2020 sont annulées.
+2 En dérogation à l'article 37, l'orientation des élèves pour l'accès aux cours à
+
+niveaux de l'école secondaire à la rentrée scolaire du mois d'août 2020
+repose sur les résultats obtenus aux épreuves communes du mois de février
+2020 et la moyenne semestrielle du premier semestre, qui sont pris en
+compte sur une même échelle et à raison d'un tiers pour les premiers et de
+deux tiers pour la seconde.
 CHAPITRE IV : Entrée en vigueur
+
 Entrée en
 vigueur
 
@@ -3923,14 +3942,14 @@ REPUBLIQUE ET CANTON DU JURA
 Le président : François Lachat
 Le chancelier : Sigismond Jacquod
 
+70
+
+410.111
+
 Disposition transitoire de la modification du 7 mars 2006
 L'organisation de l'enseignement par modules selon l'article 98 déploie ses
 effets au septième degré de l'école secondaire dès l'année scolaire 20062007, aux septième et huitième degrés dès l'année scolaire 2007-2008 et
 pour l'ensemble du cycle secondaire dès l'année scolaire 2008-2009.
-
-70
-
-410.111
 
 Disposition finale et transitoire de la modification du 21 juin 2016
 …69)
@@ -4157,7 +4176,7 @@ dix-neuf élèves.
 
 RSJU 410.11
 RSJU 412.11
-3) Introduit par le ch. I de l'ordonnance du 12 janvier 1999, en vigueur depuis le 1er août 1999
+3) Introduit par le ch. I de l'ordonnance du 12 janvier 1999, en vigueur depuis le 1 er août 1999
 4) Nouvelle teneur selon le ch. I de l'ordonnance du 12 janvier 1999, en vigueur depuis le 1 er
 août 1999
 5) Nouvelle teneur selon le ch. I de l'ordonnance du 12 avril 1994, en vigueur depuis le 1 er
@@ -4225,7 +4244,7 @@ cadres pour les transports scolaires, en vigueur depuis le 1er janvier 2007 (RSJ
 teneur selon le ch. l de l'ordonnance du 25 mai 2010, en vigueur depuis le
 1er août 2010
 44) Introduit par le ch. l de l'ordonnance du 25 mai 2010, en vigueur depuis le 1 er août 2010
-45) Abrogé(s) par le ch. l de l'ordonnance du 25 mai 2010, en vigueur depuis le 1er août 2010
+45) Abrogé(s) par le ch. l de l'ordonnance du 25 mai 2010, en vigueur depuis le 1 er août 2010
 46) Abrogé par l'article 15 de l'ordonnance du 12 avril 2011 concernant l'intégration des
 étrangers et la lutte contre le racisme, en vigueur depuis le 15 mai 2011 (RSJU 144.1)
 47) Abrogé(s) par l'article 178 de l'ordonnance du 29 novembre 2011 sur le personnel de l'Etat,
@@ -4269,12 +4288,14 @@ versées aux employés de l'Etat pour inconvénients particuliers, en vigueur de
 68) Nouvelle teneur selon le ch. I de l'ordonnance du 12 mars 2019, en vigueur depuis le
 1er août 2019
 69) Abrogé(e) par le ch. I de l'ordonnance du 12 mars 2019, en vigueur depuis le 1 er août 2019
-70) Introduit par le ch. I de l'ordonnance du 12 mars 2019, en vigueur depuis le 1 er août 2019
+70) Introduit par le ch. I de l'ordonnance du 12 mars 2019, en vigueur depuis le 1er août 2019
 71) Nouvelle teneur selon le ch. I de l'ordonnance du 25 juin 2019, en vigueur depuis le
 1er août 2019
 
 75
 
 410.111
+
+72) Introduit par le ch. I de l'ordonnance du 7 avril 2020, en vigueur depuis le 15 mai 2020
 
 76
