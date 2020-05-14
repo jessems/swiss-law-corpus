@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "412.110"
 title: "Regolamento della scuola media"
 lang: "it"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/106632/it"
+version: "2020-05-15"
+source: "https://www.lexfind.ch/tolv/188281/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20253"
 format: "pdf"
 ---
@@ -1063,9 +1063,9 @@ scuole medie superiori tenendo conto del profilo delle note, delle potenzialità
 eventuali situazioni particolari.
 8
 
-16
-
 Cpv. modificato dal R 4.7.2018; in vigore dal 2.8.2018 - BU 2018, 265.
+
+16
 
 412.110
 5Le deroghe di cui ai cpv. 2 e 4 non sono cumulabili. La decisione del consiglio di classe viene
@@ -1092,6 +1092,18 @@ Art. 77
 
 Il regolamento della scuola media del 18 settembre 1996 è abrogato.
 
+Norma transitoria
+Art. 77a9 1Per l’anno scolastico 2019/2020, caratterizzato dalla sospensione della frequenza delle
+lezioni a causa della pandemia COVID-19:
+a) la facoltà del consiglio di classe di cui all’art. 66 cpv. 1 seconda frase è ammessa al di fuori dei
+limiti previsti dall’art. 66 cpv. 2. Parimenti, le facoltà del consiglio di classe di cui all’art. 67 cpv.
+3 e 75 cpv. 2 e 4 sono esercitate tenendo conto di un’approssimazione per eccesso, fermo
+restando che l’allievo abbia anche dimostrato impegno e un atteggiamento positivo durante
+l’insegnamento a distanza;
+b) le prove cantonali di cui all’art. 45 sono annullate.
+2In deroga all’art. 49 cpv. 1, gli allievi dei corsi di base in III e IV classe dell’anno scolastico
+2020/2021 possono essere ammessi ai corsi attitudinali per il periodo che va dall’inizio dell’anno
+scolastico alle vacanze autunnali in vista di un cambio di corso.
 Entrata in vigore
 1Il presente regolamento, unitamente al suo allegato, è pubblicato nel Bollettino ufficiale
 Art. 78
@@ -1100,7 +1112,7 @@ delle leggi ed entra in vigore il 2 agosto 2018.
 cui al piano settimanale allegato entra in vigore nell’anno scolastico 2018/2019 per le classi I e III e
 per le rimanenti classi nell’anno scolastico successivo.
 Pubblicato nel BU 2018, 222.
-Allegato9
+Allegato10
 Scuola media - Piano settimanale
 Discipline
 Italiano
@@ -1109,19 +1121,8 @@ Francese
 Tedesco
 Inglese
 StoriaB
-Ed. civica, alla cittadinanza e alla democraziaB
-Geografia
-Scienze naturali
-Ed. visiva
-Ed. musicale
-Ed. alle arti plastiche
-Ed. fisica
-Istruzione religiosa
-Storia delle religioni
-Ora di classe
-Opzione d’orientamento
-Opzione capacità espressive e tecniche
 9
+10
 
 Classi
 I
@@ -1138,25 +1139,6 @@ II
 –
 2
 2
-C
-
-C
-
-2
-3
-2
-2
-2
-3
-1
-
-2
-2
-2
-2
-2
-3
-1
 
 III
 6
@@ -1165,26 +1147,6 @@ III
 3
 2.5
 2
-0.5D
-2
-4E
-2
-1
-–
-3
-1
-
-1A
-–
-–
-
-1
-–
-–
-
-1
-–
-–
 
 IV
 6F
@@ -1193,22 +1155,24 @@ IV
 3
 3
 1.5
-0.5D
-2
-3F
-–
-–
-–
-3
-1
-1
-2
-2
 
+Art. introdotto dal R 13.5.2020; in vigore dal 15.5.2020 - BU 2020, 177.
 Allegato modificato dal R 3.7.2019; in vigore dal 1.8.2019 - BU 2019, 249.
 17
 
 412.110
+Ed. civica, alla cittadinanza e alla democraziaB
+Geografia
+Scienze naturali
+Ed. visiva
+Ed. musicale
+Ed. alle arti plastiche
+Ed. fisica
+Istruzione religiosa
+Storia delle religioni
+Ora di classe
+Opzione d’orientamento
+Opzione capacità espressive e tecniche
 Opzione latino
 Opzione francese
 Totale
@@ -1223,18 +1187,67 @@ F.
 
 18
 
+C
+
+C
+
+2
+3
+2
+2
+2
+3
+1
+
+2
+2
+2
+2
+2
+3
+1
+
+0.5D
+2
+4E
+2
+1
+–
+3
+1
+
+1A
+–
+–
 –
 –
 33
 
+1
+–
+–
 –
 –
 33
 
+1
+–
+–
 2
 2
 33
 
+0.5D
+2
+3F
+–
+–
+–
+3
+1
+1
+2
+2
 4
 2
 33
