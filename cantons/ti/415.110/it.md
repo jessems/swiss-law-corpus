@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "415.110"
 title: "Regolamento delle scuole professionali"
 lang: "it"
-version: "2019-03-15"
-source: "https://www.lexfind.ch/tolv/102227/it"
+version: "2020-05-15"
+source: "https://www.lexfind.ch/tolv/188283/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19834"
 format: "pdf"
 ---
@@ -70,14 +70,13 @@ minime per il riconoscimento dei cicli di formazione e degli studi postdiploma d
 specializzate superiori (SSS), dell’11 marzo 2005.
 Capitolo secondo
 Centri professionali e scuole
-
+Definizione e tipologia
 1
 
 Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
 1
 
 415.110
-Definizione e tipologia
 1Le scuole professionali del Cantone sono di regola riunite in centri professionali.
 Art. 2
 2Ogni centro professionale costituisce un istituto scolastico giusta l’art. 24 della legge della scuola
@@ -90,6 +89,7 @@ a) l’Istituto della transizione e del sostegno (ITS);
 b) la Scuola specializzata superiore alberghiera e del turismo (SSSAT);
 c) la Scuola specializzata superiore di economia (SSSE);
 d) l’Istituto della formazione continua (IFC).2
+
 Sedi e contenuti dei centri professionali tecnici
 1I centri professionali tecnici (CPT) hanno sede a Mendrisio, Lugano-Trevano,
 Art. 3
@@ -103,8 +103,8 @@ d) al CPT di Biasca la SPAI tecnica e la SAM della sartoria;
 e) al CPT di Locarno la SPAI tecnica;
 f) al CPT del settore tessile di Lugano-Viganello la SAM della sartoria e la SSS di abbigliamento
 e design della moda.
-Sedi e contenuti dei centri professionali agrario
-e artistico
+Sedi e contenuti dei centri professionali agrario e
+artistico
 1Il centro professionale agrario, denominato Centro professionale del verde (CPV), ha
 Art. 45
 sede a Coldrerio-Mezzana. Al CPV è affiliata la SPAI delle professioni della natura.
@@ -132,6 +132,7 @@ c) al CPS medico-tecnico di Locarno, la Scuola medico-tecnica (SMT) e la SSS med
 d) al CPS medico-tecnico di Lugano, la SMT e la SSSMT;
 e) al CPS di Mendrisio, la Scuola per operatori sociosanitari (SCOS) e la SSS per educatori
 dell’infanzia.7
+
 Cpv. modificato dal R 17.2.2016; in vigore dal 19.2.2016 - BU 2016, 88.
 Lett. modificata dal R 17.2.2016; in vigore dal 19.2.2016 - BU 2016, 88.
 4 Lett. modificata dal R 17.2.2016; in vigore dal 19.2.2016 - BU 2016, 88.
@@ -144,7 +145,6 @@ Lett. modificata dal R 17.2.2016; in vigore dal 19.2.2016 - BU 2016, 88.
 2
 
 415.110
-
 Professioni insegnate e comprensori
 Art. 7
 Il Consiglio di Stato definisce con decreto esecutivo le professioni insegnate nei vari
@@ -200,6 +200,9 @@ problemi posti dall’insegnamento. Un esperto può assumere l’incarico per pi
 2Gli esperti di materia sono di regola docenti di scuola universitaria professionale oppure operatori
 che svolgono la loro attività professionale in settori inerenti alla disciplina d’insegnamento.
 Funzioni e compiti
+Art. 15
+Gli esperti di materia, nell’ambito della disciplina di loro competenza, svolgono le
+seguenti funzioni:
 Art. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
 Art. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
 10 Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
@@ -209,13 +212,16 @@ Art. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
 3
 
 415.110
-Art. 15
-Gli esperti di materia, nell’ambito della disciplina di loro competenza, svolgono le
-seguenti funzioni:
-a) consulenza scientifica e didattica ai docenti;
-b) coordinamento e valutazione dell’insegnamento;
-c) vigilanza di carattere scientifico e didattico sull’insegnamento svolto dai docenti;
-d) collaborazione nelle procedure di qualificazione.
+a)
+b)
+c)
+d)
+
+consulenza scientifica e didattica ai docenti;
+coordinamento e valutazione dell’insegnamento;
+vigilanza di carattere scientifico e didattico sull’insegnamento svolto dai docenti;
+collaborazione nelle procedure di qualificazione.
+
 Durata della carica
 Art. 16
 L’incarico degli esperti di materia è quadriennale ed è rinnovabile.
@@ -261,6 +267,9 @@ a) a seguito di una condanna penale per reati non compatibili con la stessa;
 b) a seguito dello scioglimento, nell’arco degli ultimi tre anni, di un contratto di tirocinio per gravi
 inadempienze inconciliabili con le finalità della formazione.14
 Obbligo di frequenza
+1La persona in formazione è tenuta a frequentare regolarmente le lezioni e le procedure
+Art. 20
+di qualificazione previste dai vari cicli di studio delle scuole.
 Art. modificato dal R 15.6.2016; in vigore dal 1.8.2016 - BU 2016, 311.
 Art. modificato dal R 15.6.2016; in vigore dal 1.8.2016 - BU 2016, 311.
 13 Art. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
@@ -271,15 +280,12 @@ Art. modificato dal R 15.6.2016; in vigore dal 1.8.2016 - BU 2016, 311.
 4
 
 415.110
-1La persona in formazione è tenuta a frequentare regolarmente le lezioni e le procedure
-Art. 20
-di qualificazione previste dai vari cicli di studio delle scuole.
 2Nelle scuole professionali di base, in casi particolari, la direzione di istituto può concedere l’esonero
+
 dalla frequenza delle lezioni in determinate discipline, fermo restando l’obbligo di effettuare le
 verifiche decise dai docenti.
 3All’esonero parziale dalla procedura di qualificazione è applicabile per analogia l’art. 57 del
 regolamento sulla formazione professionale e continua del 1° luglio 2014.
-
 Assenze
 1Le assenze devono essere annunciate il più presto possibile e giustificate per iscritto al
 Art. 21
@@ -330,17 +336,16 @@ scuola e sulla pagella.
 prevista.
 5La persona in formazione esclusa da una scuola non può essere iscritta in nessun altro istituto
 scolastico cantonale senza il consenso del Dipartimento.
-
+6Ai casi di azioni illecite durante le procedure di qualificazione nelle scuole professionali di base è
+applicabile per analogia l’art. 61 del regolamento sulla formazione professionale e continua del 1°
+luglio 2014.
 15
 
 Cpv. modificato dal R 15.6.2016; in vigore dal 1.8.2016 - BU 2016, 311.
 5
 
 415.110
-6Ai casi di azioni illecite durante le procedure di qualificazione nelle scuole professionali di base è
 
-applicabile per analogia l’art. 61 del regolamento sulla formazione professionale e continua del 1°
-luglio 2014.
 TITOLO III
 Funzionamento dell’istituto scolastico
 Capitolo primo
@@ -392,6 +397,9 @@ organizzate uscite culturali o sportive della durata massima complessiva di 5 gi
 classe e per anno scolastico.
 2Il programma delle uscite culturali o sportive viene presentato per approvazione dal docente
 responsabile alla direzione di istituto, corredato delle necessarie informazioni.
+3La direzione di istituto autorizza le uscite culturali o sportive sulla base della loro attinenza con il
+piano di studio o della particolare rilevanza culturale e tenendo conto dei crediti disponibili per le
+indennità ai docenti accompagnatori.
 Cpv. modificato dal R 12.7.2016; in vigore dal 1.8.2016 - BU 2016, 346.
 Art. introdotto dal R 13.3.2019; in vigore dal 15.3.2019 - BU 2019, 95.
 18 Art. introdotto dal R 13.3.2019; in vigore dal 15.3.2019 - BU 2019, 95.
@@ -401,16 +409,21 @@ Art. introdotto dal R 13.3.2019; in vigore dal 15.3.2019 - BU 2019, 95.
 6
 
 415.110
-3La direzione di istituto autorizza le uscite culturali o sportive sulla base della loro attinenza con il
-piano di studio o della particolare rilevanza culturale e tenendo conto dei crediti disponibili per le
-indennità ai docenti accompagnatori.
 4Il regolamento interno stabilisce le norme relative ai seguenti punti:
-a) modi e tempi di presentazione delle richieste;
-b) durata e collocazione delle uscite durante l’anno scolastico e nel corso del ciclo degli studi;
-c) concessione di eventuali dispense;
-d) limite massimo di spesa per ogni partecipante per tutto il ciclo di studi;
-e) numero dei docenti accompagnatori;
-f) presentazione di un rapporto consuntivo.
+
+a)
+b)
+c)
+d)
+e)
+f)
+
+modi e tempi di presentazione delle richieste;
+durata e collocazione delle uscite durante l’anno scolastico e nel corso del ciclo degli studi;
+concessione di eventuali dispense;
+limite massimo di spesa per ogni partecipante per tutto il ciclo di studi;
+numero dei docenti accompagnatori;
+presentazione di un rapporto consuntivo.
 
 Formazione pratica
 Art. 29a19 1Se la formazione prevede periodi di formazione pratica (stage pratici) presso aziende,
@@ -456,19 +469,18 @@ valutazione sia frutto della collaborazione di più persone, il docente deve ess
 accertare l’apporto individuale dei singoli partecipanti.
 3Le prove di verifica devono essere tali da garantire la fondatezza del giudizio relativo al periodo
 valutato, per il quale si tiene anche conto dei progressi della persona in formazione.
-
+4Ogni valutazione viene comunicata con chiarezza alla persona in formazione. In particolare essa
+deve essere espressa sotto forma di nota tra l’1 e il 6, dove la nota 6 rappresenta il meglio e la nota
+4 la sufficienza; sono ammessi i quarti e i mezzi punti.21
+Art. introdotto dal R 12.7.2016; in vigore dal 1.8.2016 - BU 2016, 346.
+Art. introdotto dal R 12.7.2016; in vigore dal 1.8.2016 - BU 2016, 346.
+21 Cpv. modificato dal R 15.6.2016; in vigore dal 1.8.2016 - BU 2016, 311.
 19
 20
 
-Art. introdotto dal R 12.7.2016; in vigore dal 1.8.2016 - BU 2016, 346.
-Art. introdotto dal R 12.7.2016; in vigore dal 1.8.2016 - BU 2016, 346.
 7
 
 415.110
-4Ogni valutazione viene comunicata con chiarezza alla persona in formazione. In particolare essa
-
-deve essere espressa sotto forma di nota tra l’1 e il 6, dove la nota 6 rappresenta il meglio e la nota
-4 la sufficienza; sono ammessi i quarti e i mezzi punti.21
 5La persona in formazione deve conoscere i motivi della valutazione e ricevere indicazioni utili per
 migliorare il proprio profitto.
 6La correzione degli elaborati scritti avviene a breve termine dal loro svolgimento, e comunque in
@@ -480,6 +492,7 @@ programmate nell’arco del periodo di valutazione considerato, d’intesa con e
 consiglio di classe, in modo che non si verifichi per quanto possibile la concomitanza di più prove
 nello stesso giorno e che l’impegno globale richiesto sia comunque compatibile con le esigenze di
 una preparazione adeguata.
+
 Note e pagelle nelle scuole professionali di base
 Art. 3322 1Le note vengono assegnate alla fine di ogni semestre o periodo di formazione.
 2Le note vanno dall’1 al 6; la nota 6 rappresenta il meglio, la nota 4 la sufficienza. È concesso l’uso
@@ -520,19 +533,19 @@ all’organizzazione, agli obiettivi e ai contenuti della formazione;
 b) organo di vigilanza sull’andamento generale dei corsi.
 3La composizione delle diverse commissioni è stabilita dai regolamenti degli studi, fatte salve le
 disposizioni previste da specifiche convenzioni.
-
-21
-22
-
-8
-
-Cpv. modificato dal R 15.6.2016; in vigore dal 1.8.2016 - BU 2016, 311.
-Art. modificato dal R 12.7.2016; in vigore dal 1.8.2016 - BU 2016, 346.
-
-415.110
 4Le commissioni comprendono tra i loro membri il capo della sezione della formazione di riferimento
 e persone rappresentative delle organizzazioni del mondo del lavoro; i direttori delle scuole
 partecipano alle riunioni senza diritto di voto.23
+
+22
+23
+
+8
+
+Art. modificato dal R 12.7.2016; in vigore dal 1.8.2016 - BU 2016, 346.
+Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
+
+415.110
 5Le commissioni si riuniscono almeno una volta l’anno e quando ve ne sia bisogno; esse possono
 essere convocate dal presidente, da una maggioranza dei loro membri, dalla Divisione o dal
 Dipartimento.
@@ -571,8 +584,8 @@ regolamenti degli studi; in difetto della media qualificata le scuole possono pr
 integrativi e/o attitudinali anch’essi precisati nei regolamenti degli studi.
 6Gli esami di ammissione finalizzati ad allestire eventuali graduatorie sono organizzati, di regola,
 prima dell’inizio dell’anno scolastico.
-Ammissioni particolari e cambiamenti
-di percorso formativo
+Ammissioni particolari e cambiamenti di percorso
+formativo
 1La Divisione, sulla base del preavviso della direzione di istituto, decide la riduzione della
 Art. 39
 durata dei contratti di tirocinio, sentito la sezione di formazione di riferimento. A tale fine è analizzato
@@ -586,20 +599,19 @@ Promozione
 1La promozione alla fine del periodo di formazione è definita dalle norme federali e dai
 Art. 40
 piani di formazione specifici.
+2Nelle formazioni con pratica professionale in azienda, per casi segnalati dalla direzione di istituto,
+la decisione sulla continuazione o sul prolungamento del tirocinio compete alla sezione di
+formazione di riferimento. In tali casi, per la sua decisione, la sezione tiene conto del rapporto della
+
 Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
 Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
-25 Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
 26 Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
-23
 24
+25
 
 9
 
 415.110
-2Nelle formazioni con pratica professionale in azienda, per casi segnalati dalla direzione di istituto,
-
-la decisione sulla continuazione o sul prolungamento del tirocinio compete alla sezione di
-formazione di riferimento. In tali casi, per la sua decisione, la sezione tiene conto del rapporto della
 direzione di istituto, del parere dell’azienda di formazione, nonché dell’opinione della persona in
 formazione o del suo rappresentante legale se questa è minorenne.27
 Limite alle ripetizioni
@@ -651,6 +663,10 @@ proposta della Divisione e tenendo conto delle esigenze del mondo del lavoro.
 2Il singolo ciclo di formazione può essere attivato se vi sono al minimo 10 candidati provvisti dei
 requisiti per l’ammissione, a meno che particolari esigenze del mercato del lavoro richiedano
 diversamente.
+Tassa d’iscrizione
+Art. 45
+L’importo delle tasse scolastiche è deciso mediante decreto esecutivo dal Consiglio di
+Stato.
 
 27
 28
@@ -661,10 +677,6 @@ Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
 Art. modificato dal R 15.6.2016; in vigore dal 1.8.2016 - BU 2016, 311.
 
 415.110
-Tassa d’iscrizione
-Art. 45
-L’importo delle tasse scolastiche è deciso mediante decreto esecutivo dal Consiglio di
-Stato.
 Titoli rilasciati
 1Le scuole specializzate superiori rilasciano i diplomi federali relativi ai loro cicli di
 Art. 46
@@ -690,6 +702,17 @@ h) il regolamento della Scuola superiore di economia aziendale dell’8 maggio 2
 i)
 il regolamento della Scuola specializzata superiore alberghiera e sul turismo del 22 gennaio
 2014.
+Norma transitoria
+Art. 47a29 Per l’anno scolastico 2019/2020, caratterizzato dalla sospensione della frequenza delle
+lezioni nel corso del secondo semestre a causa della pandemia COVID-19:
+a) per tutte le norme del presente regolamento e dei regolamenti agli studi di cui all’art. 34 cpv. 1
+in contrasto con l’ordinanza COVID-19 procedure di qualificazione per la formazione
+professionale di base del 16 aprile 2020 e con l’ordinanza COVID-19 esami cantonali di
+maturità professionale del 29 aprile 2020 fanno stato queste ultime;
+b) il limite alle ripetizioni dell’anno scolastico di cui all’art. 41 e ai regolamenti degli studi di cui
+all’art. 34 cpv. 1 è sospeso;
+c) le direttive del Dipartimento sulla conclusione dell’anno scolastico 2019/2020 a seguito della
+pandemia COVID-19 disciplinano ulteriori dettagli.
 Entrata in vigore
 1Il presente regolamento, unitamente al suo allegato di modifica di altri regolamenti è
 Art. 48
@@ -698,7 +721,9 @@ il 1° agosto 2015.
 2Fino all’adozione da parte del Dipartimento dei regolamenti degli studi elaborati per singole scuole
 o gruppi di scuole, ma al massimo fino al 31 luglio 2016, è applicabile a titolo suppletivo il diritto
 previgente, sempre che non sia in contrasto con il presente regolamento.
-
 Pubblicato nel BU 2015, 384.
 
+29
+
+Art. introdotto dal R 13.5.2020; in vigore dal 15.5.2020 - BU 2020, 177.
 11
