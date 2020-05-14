@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "542a"
 title: "Studien- und Prüfungsordnung für die Bachelor- und Masterstufe der Kultur- und Sozialwissenschaftlichen Fakultät der Universität Luzern"
 lang: "de"
-version: "2019-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/542a/versions/3419/show_as_json"
+version: "2020-05-15"
+source: "https://srl.lu.ch/api/de/texts_of_law/542a/versions/3574/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9873"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Studien- und Prüfungsordnung<br>für die Bachelor- und Masterstufe der Kultur- und Sozialwissenschaftlichen Fakultät der Universität Luzern
 
-vom 29.06.2016 (Stand 01.08.2019)
+vom 29.06.2016 (Stand 15.05.2020)
 
 Der Universitätsrat der Universität Luzern,
 
@@ -85,6 +85,11 @@ beschliesst:
 <sup>2</sup> Er legt die Prüfungsmodalitäten der Aufnahmeprüfung für Personen ohne anerkannte Hochschulzulassung fest.
 
 <sup>3</sup> Der Prüfungsausschuss kann einzelne Aufgaben an die Dekanatsadministration delegieren.
+
+<sup>4</sup> Der Prüfungsausschuss ist zuständig für die Behandlung von schriftlichen Anträgen in studien- und prüfungsrelevanten Angelegenheiten: \*
+
+- a. Um Härtefälle zu vermeiden oder Nachteile auszugleichen, kann der Prüfungsausschuss ausnahmsweise von einzelnen Bestimmungen dieser Ordnung abweichen.
+- b. Dabei ist zu beachten, dass das definitive Nichtbestehen von Lehrveranstaltungen oder des Studiums als solches keinen Härtefall darstellt.
 
 # 3 Zulassungs- und Studienvoraussetzungen
 
@@ -504,6 +509,8 @@ beschliesst:
 
 <sup>4<sup>bis</sup></sup> Die Änderung vom 27. März 2019 gilt für Studienbeginn ab 1. August 2019. \*
 
+<sup>4<sup>ter</sup></sup> Die Änderung vom 15. Mai 2020 gilt für Studienbeginn ab 1. August 2016 und sinngemäss für die früheren Studien- und Prüfungsordnungen gemäss den Übergangsbestimmungen in § 53 dieses Reglements. \*
+
 <sup>5</sup> Teilzeitstudierenden können Ausnahmen erlaubt werden. \*
 
 ###### § 54 Inkrafttreten
@@ -517,6 +524,7 @@ G 2016 127
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 29.06.2016 | 01.08.2016 | Erstfassung | G 2016 127 |
+| § 10 Abs. 4 | 11.05.2020 | 15.05.2020 | eingefügt | G 2020-036 |
 | § 27 Abs. 1 | 28.06.2017 | 01.08.2017 | geändert | G 2017-077 |
 | § 30 Abs. 1, a. | 28.06.2017 | 01.08.2017 | geändert | G 2017-077 |
 | § 30 Abs. 1, b. | 28.06.2017 | 01.08.2017 | geändert | G 2017-077 |
@@ -547,6 +555,7 @@ G 2016 127
 | § 49 Abs. 1, e. | 28.06.2017 | 01.08.2017 | geändert | G 2017-077 |
 | § 53 Abs. 4 | 28.06.2017 | 01.08.2017 | geändert | G 2017-077 |
 | § 53 Abs. 4<sup>bis</sup> | 27.03.2019 | 01.08.2019 | eingefügt | G 2019-014 |
+| § 53 Abs. 4<sup>ter</sup> | 11.05.2020 | 15.05.2020 | eingefügt | G 2020-036 |
 | § 53 Abs. 5 | 28.06.2017 | 01.08.2017 | eingefügt | G 2017-077 |
 
 # Änderungstabelle - nach Beschlussdatum
@@ -585,6 +594,8 @@ G 2016 127
 | 27.03.2019 | 01.08.2019 | § 46 Abs. 2, e<sup>bis</sup>. | eingefügt | G 2019-014 |
 | 27.03.2019 | 01.08.2019 | § 46 Abs. 2, e<sup>ter</sup>. | eingefügt | G 2019-014 |
 | 27.03.2019 | 01.08.2019 | § 53 Abs. 4<sup>bis</sup> | eingefügt | G 2019-014 |
+| 11.05.2020 | 15.05.2020 | § 10 Abs. 4 | eingefügt | G 2020-036 |
+| 11.05.2020 | 15.05.2020 | § 53 Abs. 4<sup>ter</sup> | eingefügt | G 2020-036 |
 
 [^1]: SRL Nr. 539
 [^2]: SRL Nr. 539c
