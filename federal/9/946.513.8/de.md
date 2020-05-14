@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/350"
 title: "Verordnung vom 19. Mai 2010 über das Inverkehrbringen von nach ausländischen technischen Vorschriften hergestellten Produkten und über deren Überwachung auf dem Markt (Verordnung über das Inverkehrbringen von Produkten nach ausländischen Vorschriften, VIPaV)"
 short: "VIPaV"
 lang: "de"
-version: "2020-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20200401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20200401-de-pdf-a.pdf"
+version: "2020-05-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20200515/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20200515-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ technischen Vorschriften hergestellten Produkten und
 über deren Überwachung auf dem Markt
 (Verordnung über das Inverkehrbringen von Produkten
 nach ausländischen Vorschriften, VIPaV)
-vom 19. Mai 2010 (Stand am 1. April 2020)
+vom 19. Mai 2010 (Stand am 15. Mai 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 16a Absatz 2 Buchstabe e und 31 Absatz 1
@@ -73,7 +73,7 @@ Aussenhandel
 bleihaltige Anstrichfarben und Lacke sowie damit behandelte Produkte
 (Anhang 2.8 der Chemikalien-Risikoreduktions-Verordnung vom
 18. Mai 20052, ChemRRV),
-…
+...
 gefährliche Stoffe und Zubereitungen, die auf der Etikette keine Angabe zur Herstellerin nach Artikel 10 Absatz 3 Buchstabe a der Chemikalienverordnung vom 5. Juni 20155 (ChemV) enthalten, sowie Stoffe und
 Zubereitungen nach Artikel 19 ChemV, die im Sicherheitsdatenblatt
 nicht alle Angaben nach Anhang 2 Ziffer 3.2 ChemV enthalten,
@@ -109,7 +109,7 @@ b.
 
 die folgenden Lebensmittel:
 1.7 alkoholische Süssgetränke, welche keinen Hinweis auf den Alkoholgehalt nach Artikel 62 Absatz 1 der Verordnung des EDI vom 16. Dezember 20168 über Getränke aufweisen,
-2.9 …
+2.9 ...
 3. Tabakfabrikate und Ersatzprodukte, deren Detailverkaufspackung nicht
 mit dem Kleinhandelspreis in Schweizerfranken und der Firmenbezeichnung oder Reversnummer des inländischen Herstellers oder des
 Importeurs nach Artikel 16 Absatz 1 Buchstaben a und b des Tabaksteuergesetzes vom 21. März 196910 in Verbindung mit Artikel 31 der
@@ -141,7 +141,7 @@ nach Artikel 12 Absatz 5 der Tabakverordnung vom 27. Oktober
 200413 in Verbindung mit der Verordnung des EDI vom 10. Dezember
 200714 über kombinierte Warnhinweise auf Tabakprodukten versehen
 sind; vom Grundsatz nach Artikel 16a Absatz 1 THG nicht ausgenommen sind Zigaretten, Tabak zum Selbstdrehen und Wasserpfeifentabak,
-5.15 …
+5.15 ...
 6. Konsumeier in der Schale, Spiegeleier, gekochte Eier sowie gekochte
 und geschälte Eier (Traiteureier) aus in der Schweiz nicht zugelassener
 Käfighaltung von Hühnern und ohne Deklaration nach den Artikeln 2,
@@ -155,7 +155,7 @@ tragen, der den Anforderungen nach Artikel 7 Absätze 8 und 9 der Verordnung des
 Absatz 1 der Lebensmittel- und Gebrauchsgegenständeverordnung vom
 16. Dezember 201621 bewilligungspflichtig sind, sowie Lebensmittel,
 Zusatzstoffe und Verarbeitungshilfsstoffe, die GVO sind, solche enthalten oder daraus gewonnen wurden und die nach Artikel 31 der genannten Verordnung bewilligungspflichtig sind,
-10.22…
+10.22...
 11. Fleisch, Fleischzubereitungen und Fleischerzeugnisse von Hauskaninchen aus in der Schweiz nicht zugelassener Haltungsform und ohne
 Deklaration nach den Artikeln 2, 3 und 5 LDV;
 
@@ -213,7 +213,7 @@ c.
 Aussenhandel
 
 die folgenden übrigen Produkte:
-1.23 …
+1.23 ...
 2. Eisenbahninfrastruktur und Eisenbahnfahrzeuge, die nicht den schweizerischen sicherheitsrelevanten Produktevorschriften gemäss folgenden
 Erlassen entsprechen:
 – Eisenbahngesetz vom 20. Dezember 195724
@@ -227,10 +227,10 @@ von Bahnen
 die Anforderungen nach Anhang 4 der Luftreinhalte-Verordnung vom
 16. Dezember 198530 (LRV) nicht erfüllen, sie nicht von einer bezeichneten harmonisierten technischen Norm nach Artikel 12 des Bauproduktegesetzes vom 21. März 201431 (BauPG) erfasst werden und für sie
 keine Europäische Technische Bewertung nach Artikel 13 BauPG ausgestellt wurde:
-–32 …
-–33 …
-–34 …
-–35 …
+–32 ...
+–33 ...
+–34 ...
+–35 ...
 – Feuerungsanlagen für Holz und Kohle; für diese Anlagen gelten
 die beiden letztgenannten Voraussetzungen des Einleitungssatzes
 nicht, sofern Mitgliedstaaten des Europäischen Wirtschaftsraumes
@@ -267,13 +267,13 @@ dürfen,
 welche die Vorschriften betreffend Feingehalte und betreffend die Bezeichnung, Kennzeichnung und materielle Zusammensetzung nach den
 Artikeln 1–3 und 5–21 des Edelmetallkontrollgesetzes nicht erfüllen,
 5.38 die folgenden Geräte, welche die technischen Vorschriften gemäss den
-Artikeln 3–8 sowie den Anhängen 1.1, 1.3, 1.6, 1.15, 2.4 und 3.2 der
+Artikeln 3–8 sowie den Anhängen 1.1, 1.3, 1.15, 1.21, 2.4 und 3.2 der
 Energieeffizienzverordnung vom 1. November 201739 nicht einhalten:
 – netzbetriebene Kühl-, Tiefkühl- und Gefriergeräte sowie deren
 Kombinationen
 – netzbetriebene Haushaltswäschetrockner
-– netzbetriebene Elektrobacköfen
 – Warmwasserspeicher mit einem Speichervolumen von ≤ 500 Litern
+– netzbetriebene Getränkekühler mit Direktverkaufsfunktion, vertikale und kombinierte Kühlschränke für Supermärkte sowie vertikale und kombinierte Gefrierschränke für Supermärkte
 – netzbetriebene komplexe Set-Top-Boxen
 – netzbetriebene Haushaltskaffeemaschinen,
 6.40 der Verordnung vom 4. Juni 201041 über die Deklaration von Holz und
@@ -283,7 +283,6 @@ nach Anhang 4 Ziffer 3 LRV nicht erfüllen,
 8.43 der Pelzdeklarationsverordnung vom 7. Dezember 201244 unterstellte
 Pelze und Pelzprodukte, welche die Vorschriften zur Deklaration nach
 den Artikeln 2a–7 der genannten Verordnung nicht erfüllen,
-9.45 andere Elektrizitätszähler als Wirkenergiezähler, für die das Eidgenössische Justiz- und Polizeidepartement gestützt auf Artikel 33 der Mess-
 
 36
 
@@ -296,14 +295,13 @@ den Artikeln 2a–7 der genannten Verordnung nicht erfüllen,
 43
 
 44
-45
 
 Verordnung (EU) Nr. 2015/1185 der Kommission vom 24. April 2015 zur Durchführung
 der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates im Hinblick auf
 die Festlegung von Anforderungen an die umweltgerechte Gestaltung von FestbrennstoffEinzelraumheizgeräten, Fassung gemäss ABl. L 193 vom 21.7.2015, S. 1.
 SR 941.31
-Fassung gemäss Anhang 5 Ziff. 1 der Energieeffizienzverordnung vom 1. Nov. 2017, in
-Kraft seit 1. Jan. 2018 (AS 2017 6951).
+Fassung gemäss Ziff. III der V vom 22. April 2020, in Kraft seit 15. Mai 2020
+(AS 2020 1415).
 SR 730.02
 Eingefügt durch Art. 10 der V vom 4. Juni 2010 über die Deklaration von Holz und
 Holzprodukten, in Kraft seit 1. Okt. 2010 (AS 2010 2873).
@@ -314,8 +312,6 @@ Eingefügt durch Art. 13 der Pelzdeklarationsverordnung vom 7. Dez. 2012
 (AS 2013 579). Fassung gemäss Ziff. II der V vom 19. Febr. 2020, in Kraft seit
 1. April 2020 (AS 2020 611).
 SR 944.022
-Eingefügt durch Ziff. I der V vom 26. Aug. 2015, in Kraft seit 1. Okt. 2015
-(AS 2014 3121).
 
 5
 
@@ -323,7 +319,7 @@ Eingefügt durch Ziff. I der V vom 26. Aug. 2015, in Kraft seit 1. Okt. 2015
 
 Aussenhandel
 
-mittelverordnung vom 15. Februar 200646 Bestimmungen erlassen hat,
+9.45 andere Elektrizitätszähler als Wirkenergiezähler, für die das Eidgenössische Justiz- und Polizeidepartement gestützt auf Artikel 33 der Messmittelverordnung vom 15. Februar 200646 Bestimmungen erlassen hat,
 insbesondere Elektrizitätszähler für die Blindenergiemessung, die Leistungsmessung oder die Lastgangbildung,
 10.47naturbelassene Holzpellets und -briketts, sofern sie die Anforderungen
 nach Anhang 5 Ziffer 32 LRV nicht erfüllen.
@@ -370,22 +366,20 @@ Markt produzieren.
 
 2 Das Gesuch muss enthalten:
 
+a.
+
+45
 46
 47
 48
 
 6
 
-a.
-
 den Namen und die Adresse der Gesuchstellerin oder des Gesuchstellers und
 eine Zustelladresse in der Schweiz;
 
-b.
-
-ein Verpackungsmuster mit Etikette in Originalform oder eine Abbildung
-davon in gedruckter oder elektronischer Form;
-
+Eingefügt durch Ziff. I der V vom 26. Aug. 2015, in Kraft seit 1. Okt. 2015
+(AS 2014 3121).
 SR 941.210
 Eingefügt durch Ziff. III der V vom 14. Okt. 2015, in Kraft seit 16. Nov. 2015
 (AS 2015 4171).
@@ -395,6 +389,11 @@ Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 ang
 V über das Inverkehrbringen von Produkten nach ausländischen Vorschriften
 
 946.513.8
+
+b.
+
+ein Verpackungsmuster mit Etikette in Originalform oder eine Abbildung
+davon in gedruckter oder elektronischer Form;
 
 c.
 
@@ -447,8 +446,6 @@ Produktinformation
 Produktinformation nach Artikel 16e THG erfüllt.
 2 Erfüllt die Produktinformation die Anforderungen nach Absatz 1, so kann das BLV
 eine Änderung der Produktinformation einschliesslich der Sachbezeichnung nur
-verlangen, wenn das Lebensmittel sonst die Sicherheit oder die Gesundheit von
-Personen gefährden würde.
 
 49
 
@@ -461,6 +458,8 @@ Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2014 ang
 
 Aussenhandel
 
+verlangen, wenn das Lebensmittel sonst die Sicherheit oder die Gesundheit von
+Personen gefährden würde.
 3 Vorbehalten bleiben:
 
 a.
@@ -840,7 +839,7 @@ Anhang
 
 Änderung bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…66
+...66
 
 66
 
