@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/350"
 title: "Ordonnance du 19 mai 2010 réglant la mise sur le marché de produits fabriqués selon des prescriptions techniques étrangères et la surveillance du marché de ceux-ci (Ordonnance sur la mise sur le marché de produits fabriqués selon des prescriptions étrangères, OPPEtr)"
 short: "OPPEtr"
 lang: "fr"
-version: "2020-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20200401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20200401-fr-pdf-a.pdf"
+version: "2020-05-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20200515/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20200515-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ selon des prescriptions techniques étrangères et la
 surveillance du marché de ceux-ci
 (Ordonnance sur la mise sur le marché de produits fabriqués selon
 des prescriptions étrangères, OPPEtr)
-du 19 mai 2010 (Etat le 1er avril 2020)
+du 19 mai 2010 (Etat le 15 mai 2020)
 
 Le Conseil fédéral suisse,
 vu les art. 16a, al. 2, let. e, et 31, al. 1, de la loi fédérale du 6 octobre 1995 sur les
@@ -283,15 +283,17 @@ des prescriptions étrangères
 
 titres et à celles concernant la désignation, le marquage et la composition matérielle énumérées aux art. 1 à 3 et 5 à 21 de ladite loi,
 5.38 les appareils suivants qui ne respectent pas les prescriptions techniques
-prévues aux art. 3 à 8 et aux annexes 1.1, 1.3, 1.6, 1.15, 2.4 et 3.2 de
+prévues aux art. 3 à 8 et aux annexes 1.1, 1.3, 1.15, 1.21, 2.4 et 3.2 de
 l’ordonnance du 1er novembre 2017 sur les exigences relatives à
 l’efficacité énergétique39:
-– les réfrigérateurs et les congélateurs alimentés par le secteur et les
-combinaisons de tels appareils
+– les appareils de réfrigération et les congélateurs alimentés par le
+secteur et les combinaisons de tels appareils
 – les sèche-linge domestiques à tambour alimentés par le secteur
-– les fours alimentés par le secteur
 – les ballons d’eau chaude ayant un volume de stockage ≤500 litres
-– les décodeurs (set-top-box) complexes alimentés par le secteur
+– les appareils de réfrigération de boissons disposant d’une fonction
+de vente directe, les armoires frigorifiques verticales ou mixtes de
+supermarché et les congélateurs verticaux ou mixtes de supermarché
+– les décodeurs (set-top box) complexes alimentés par le secteur
 – les machines à café domestiques alimentées par le secteur,
 6.40 les bois et les produits en bois soumis à l’ordonnance du 4 juin 2010 sur
 la déclaration concernant le bois et les produits en bois41 qui ne satisfont pas aux prescriptions relatives à la déclaration énoncées aux art. 2
@@ -305,8 +307,6 @@ ordonnance,
 pour lesquels le Département fédéral de justice et police a édicté des
 prescriptions selon l’art. 33 de l’ordonnance du 15 février 2006 sur les
 instruments de mesure47, notamment les compteurs pour la mesure de
-l’énergie réactive, la mesure de la puissance ou l’établissement de la
-courbe de charge,
 
 38
 39
@@ -320,7 +320,8 @@ courbe de charge,
 46
 47
 
-Nouvelle teneur selon l’annexe 5 ch. I 1 de l’O du 1er nov. 2017 sur les exigences relatives à l’efficacité énergétique, en vigueur depuis le 1er janv. 2018 (RO 2017 6951).
+Nouvelle teneur selon le ch. III de l’O du 22 avr. 2020, en vigueur depuis le 15 mai 2020
+(RO 2020 1415).
 RS 730.02
 Introduit par l’art. 10 de l’O du 4 juin 2010 sur la déclaration concernant le bois et les
 produits en bois, en vigueur depuis le 1er oct. 2010 (RO 2010 2873).
@@ -342,6 +343,8 @@ RS 941.210
 
 Commerce extérieur
 
+l’énergie réactive, la mesure de la puissance ou l’établissement de la
+courbe de charge,
 10.48les granulés et les briquettes de bois à l’état naturel dans la mesure où
 ils ne remplissent pas les exigences au sens de l’annexe 5, ch. 32 OPair.
 Art. 3
@@ -413,9 +416,6 @@ d.
 les indications concernant les dispositions du droit suisse qui ne sont pas
 respectées;
 
-e.
-
-la preuve que la denrée alimentaire est conforme aux prescriptions techniques de l’UE et, lorsque le droit de l’UE n’est pas harmonisé ou ne fait
 Introduit par le ch. III de l’O du 14 oct. 2015, en vigueur depuis le 16 nov. 2015
 (RO 2015 4171).
 La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
@@ -427,8 +427,12 @@ des prescriptions étrangères
 
 946.513.8
 
+e.
+
+la preuve que la denrée alimentaire est conforme aux prescriptions techniques de l’UE et, lorsque le droit de l’UE n’est pas harmonisé ou ne fait
 l’objet que d’une harmonisation incomplète, la preuve qu’elle est conforme
 aux prescriptions techniques d’un État membre de l’UE ou de l’EEE;
+
 f.
 
 les documents ou les explications établissant de manière crédible que la denrée alimentaire est légalement sur le marché du pays aux prescriptions duquel il est fait référence; le requérant selon l’al. 1, let. d, doit établir de manière crédible que la denrée alimentaire correspondante est légalement sur le
@@ -469,26 +473,24 @@ l’OSAV ne peut exiger la modification de l’information sur le produit, déno
 spécifique incluse, que si, à défaut, la denrée alimentaire mettrait en danger la sécurité ou la santé des personnes.
 3 Sont réservées:
 
-a.
-
 50
-
-51
-
-les dispositions concernant la mise en avant de la provenance suisse selon la
-loi du 28 août 1992 sur la protection des marques51;
 
 La désignation de l’unité administrative a été adaptée au 1er janv. 2014 en application de
 l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a
 été tenu compte de cette mod. dans tout le texte.
-RS 232.11
 
 7
 
 946.513.8
-b.
 
 Commerce extérieur
+
+a.
+
+les dispositions concernant la mise en avant de la provenance suisse selon la
+loi du 28 août 1992 sur la protection des marques51;
+
+b.
 
 les dispositions concernant la protection des appellations d’origine et des indications géographiques des produits agricoles et des produits agricoles
 transformés de l’ordonnance du 28 mai 1997 sur les AOP et les IGP52.
@@ -537,6 +539,7 @@ Contenu des décisions de portée générale
 
 1 Les décisions de portée générale visées à l’art. 16d, al. 2, LETC contiennent:
 
+51
 52
 53
 54
@@ -551,11 +554,7 @@ b.
 
 la mention des actes législatifs étrangers auxquels satisfait la denrée alimentaire et de leurs références officielles;
 
-c.
-
-l’indication de l’État membre de l’UE ou de l’EEE dans lequel la denrée
-alimentaire est légalement sur le marché;
-
+RS 232.11
 RS 910.12
 Introduit par le ch. I de l’O du 29 juin 2016, en vigueur depuis le 1er janv. 2017
 (RO 2016 2701).
@@ -564,9 +563,14 @@ RS 172.021
 O sur la mise sur le marché de produits fabriqués selon
 des prescriptions étrangères
 
-d.
-
 946.513.8
+
+c.
+
+l’indication de l’État membre de l’UE ou de l’EEE dans lequel la denrée
+alimentaire est légalement sur le marché;
+
+d.
 
 une mention prescrivant que les dispositions suisses relatives à la protection
 des travailleurs et à la protection des animaux doivent être respectées si la
