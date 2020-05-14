@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "415.120"
 title: "Regolamento della maturità professionale"
 lang: "it"
-version: "2020-02-07"
-source: "https://www.lexfind.ch/tolv/182628/it"
+version: "2020-05-15"
+source: "https://www.lexfind.ch/tolv/188284/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20806"
 format: "pdf"
 ---
@@ -245,8 +245,8 @@ interdisciplinare.
 6Se nella preparazione alla ripetizione dell’esame vengono frequentate le lezioni per almeno due
 semestri, nel calcolo delle note si considerano solo le nuove note finali della disciplina.
 7L’autorità cantonale decide la data di ripetizione dell’esame.
-Passaggio dai corsi della maturità professionale
-alla formazione di base senza maturità professionale
+Passaggio dai corsi della maturità professionale alla formazione di base senza
+maturità professionale
 1La persona in formazione che passa dai corsi della maturità professionale a quelli di
 Art. 18
 cultura generale prima dell’ultimo anno di formazione professionale di base deve assolvere l’intera
@@ -288,12 +288,14 @@ Norme finali
 Reclamo
 Art. 202 In materia di valutazione dei periodi di formazione o d’esame è ammesso il reclamo alla
 direzione di istituto nel termine di 15 giorni.
-Norme transitorie
-1Ai maturandi che hanno iniziato la formazione di maturità professionale prima del 1°
-Art. 21
-gennaio 2015 si applica il diritto previgente.
-2La ripetizione dell’esame di maturità professionale secondo il diritto previgente si svolge per l’ultima
-volta nel 2019.
+Norma transitoria
+Art. 213 Per l’anno scolastico 2019/2020, caratterizzato dalla sospensione della frequenza delle
+lezioni nel corso del secondo semestre a causa della pandemia COVID-19:
+a) per tutte le norme del presente regolamento in contrasto con l’ordinanza COVID-19 esami
+cantonali di maturità professionale del 29 aprile 2020 fa stato quest’ultima;
+b) il limite alle ripetizioni degli esami di cui all’art. 17 è sospeso;
+c) le direttive del Dipartimento sulla conclusione dell’anno scolastico 2019/2020 a seguito della
+pandemia COVID-19 disciplinano ulteriori dettagli.
 Abrogazione ed entrata in vigore
 1È abrogato il Regolamento sulla maturità professionale del 4 aprile 2000.
 Art. 22
@@ -301,9 +303,10 @@ Art. 22
 Cantone Ticino ed entra in vigore il 1° agosto 2015.
 Pubblicato nel BU 2015, 396, 426.
 
+Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
+Art. modificato dal R 5.2.2020; in vigore dal 7.2.2020 - BU 2020, 27.
+3 Art. modificato dal R 13.5.2020; in vigore dal 15.5.2020 - BU 2020, 176.
 1
 2
 
-Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 464.
-Art. modificato dal R 5.2.2020; in vigore dal 7.2.2020 - BU 2020, 27.
 5
