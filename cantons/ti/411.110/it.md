@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "411.110"
 title: "Regolamento delle scuole comunali"
 lang: "it"
-version: "2020-02-07"
-source: "https://www.lexfind.ch/tolv/182625/it"
+version: "2020-05-15"
+source: "https://www.lexfind.ch/tolv/188280/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20956"
 format: "pdf"
 ---
@@ -135,8 +135,8 @@ Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279; precedent
 411.110
 Art. 1112 L’eventuale sospensione di allievi dalla frequenza scolastica, come provvedimento
 disciplinare, spetta all’ispettorato.
-Iscrizioni di allievi provenienti da scuole private,
-altri cantoni o paesi13
+Iscrizioni di allievi provenienti da scuole private, altri
+cantoni o paesi13
 Art. 1214 1Gli allievi provenienti da scuole dell’infanzia e elementari private parificate possono
 iscriversi alle scuole pubbliche secondo l’esito dell’ultima classe frequentata.15
 2Per gli allievi provenienti da scuole dell’infanzia e elementari private non parificate, la classe
@@ -403,8 +403,7 @@ Istituzione di sezioni affidate al doppio docente
 Art. 4055 1Il Municipio, sentito il direttore, ha la facoltà di affidare la conduzione di una sezione di
 scuola dell’infanzia o di scuola elementare a due docenti contitolari assunti a metà tempo.
 2La decisione avviene, di regola, entro il 15 maggio ed è comunicata all’ispettorato.
-Domanda di passare a un insegnamento
-a metà tempo
+Domanda di passare a un insegnamento a metà tempo
 1I docenti già nominati a tempo pieno che intendono passare a un insegnamento a metà
 Art. 41
 tempo inoltrano la domanda al Municipio entro il 15 marzo.56
@@ -430,6 +429,7 @@ Programmazione dell’attività scolastica
 1I due docenti contitolari di una sezione sono tenuti a programmare e a svolgere la loro
 Art. 45
 attività secondo intendimenti pedagogici e metodologici affini.
+
 Art. modificato dal R 23.5.2018; in vigore dal 1.8.2018 - BU 2018, 189.
 Cpv. abrogato dal R 23.5.2018; in vigore dal 1.8.2018 - BU 2018, 189.
 54 Cpv. modificato dal R 23.5.2018; in vigore dal 1.8.2018 - BU 2018, 189; precedenti modifiche: BU 2012,
@@ -589,8 +589,8 @@ d) proporre, preavvisare all’intenzione della Sezione delle scuole comunali o 
 specifiche di formazione e di aggiornamento.79
 c) presidenza e frequenza delle riunioni
 3La commissione, presieduta dall’ispettore, si riunisce di regola una volta ogni due mesi.
-Vigilanza durante le lezioni impartite
-da docenti di materie speciali
+Vigilanza durante le lezioni impartite da docenti di
+materie speciali
 1Il docente titolare è responsabile del buon andamento delle lezioni impartite dai docenti
 Art. 56
 di materie speciali (gestione della classe); a tale scopo egli valuta la necessità di assistere o di
@@ -903,8 +903,8 @@ Lett. modificata dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277.
 14
 
 411.110
-Onere di lavoro dei capigruppo, dei logopedisti
-e degli psicomotricisti
+Onere di lavoro dei capigruppo, dei logopedisti e degli
+psicomotricisti
 Art. 85a115 1Ai capigruppo si applica lo statuto lavorativo degli impiegati dello Stato.
 2Ai logopedisti e psicomotricisti si applica lo statuto lavorativo previsto dall’art. 79b della legge
 sull’ordinamento degli impiegati dello Stato e dei docenti del 15 marzo 1995.
@@ -1026,10 +1026,12 @@ Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279; precedent
 
 411.110
 Norme transitorie, abrogative e finali
-Art. 101
-
-…133
-
+Norma transitoria
+Art. 101133
+Per l’anno scolastico 2019/2020, caratterizzato dalla sospensione della frequenza
+delle lezioni a causa della pandemia COVID-19, in deroga all’art. 23, il passaggio del ciclo non
+necessita del raggiungimento delle competenze fondamentali per la prosecuzione del percorso
+scolastico; la decisione spetta comunque al docente.
 Entrata in vigore
 Art. 102 Il presente regolamento, unitamente al suo allegato, è pubblicato nel Bollettino ufficiale
 delle leggi e degli atti esecutivi del Cantone Ticino ed entra in vigore con l’anno scolastico 1996/97.
@@ -1051,7 +1053,7 @@ RG n. 4153 del 6 giugno 1989 concernente i compiti dei direttori didattici delle
 elementari.
 Pubblicato nel BU 1996, 195.
 
-133
+133 Art. reintrodotto dal R 13.5.2020; in vigore dal 15.5.2020 - BU 2020, 178; precedente modifica: BU
+2012, 277.
 
-Art. abrogato dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277.
 17
