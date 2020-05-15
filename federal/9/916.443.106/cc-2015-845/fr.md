@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordonnance du DFI du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "fr"
-version: "2020-04-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20200425/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20200425-fr-pdf-a.pdf"
+version: "2020-05-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20200516/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20200516-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ réglant les échanges d’importation, de transit
 et d’exportation d’animaux et de produits animaux
 avec les pays tiers
 (OITE-PT-DFI)
-du 18 novembre 2015 (Etat le 25 avril 2020)
+du 18 novembre 2015 (Etat le 16 mai 2020)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 5, al. 2 et 3, 8, al. 3, 13, al. 1, 15, al. 1, 20, al. 2, 21, al. 3, 30, al. 2,
@@ -210,7 +210,7 @@ Directive 88/407/CEE du Conseil du 14 juin 1988 fixant les exigences
 de police sanitaire applicables aux échanges intracommunautaires et
 aux importations de sperme surgelé d’animaux de l’espèce bovine
 JO L 194 du 22.7.1988, p. 10 ; modifiée en dernier lieu par la décision
-d’exécution 2011/629/UE, JO L 247 du 24.9.2011, p. 22.
+d’exécution 2011/629/UE, JO L 247 du 24.9.2011, p. 22
 
 2.
 
@@ -221,7 +221,7 @@ Directive 89/556/CEE du Conseil du 25 septembre 1989 fixant les
 conditions de police sanitaire régissant les échanges intra-communautaires et les importations en provenance des pays tiers d’embryons
 d’animaux domestiques de l’espèce bovine, JO L 302 du 19.10.1989,
 p. 1 ; modifiée en dernier lieu par la directive 2008/73/CE, JO L 219
-du 14.8.2008, p. 40.
+du 14.8.2008, p. 40
 
 3.
 
@@ -232,7 +232,7 @@ Directive 90/429/CEE du Conseil du 26 juin 1990 fixant les exigences
 de police sanitaire applicables aux échanges intracommunautaires et
 aux importations de sperme d’animaux de l’espèce porcine, JO L 224
 du 18.8.1990, p. 62 ; modifiée en dernier lieu par le règlement
-d’exécution (UE) 176/2012, JO L 61 du 2.3.2012, p. 1.
+d’exécution (UE) 176/2012, JO L 61 du 2.3.2012, p. 1
 
 4.
 
@@ -256,7 +256,7 @@ du 14 janv. 2016 (RO 2016 55), du 27 mai 2016 (RO 2016 1661), du 11 oct. 2016
 (RO 2019 3301), du 12 nov. 2019 (RO 2019 3535), du 18 nov. 2019 (RO 2019 3689),
 du 19 déc. 2019 (RO 2019 4727),du 23 déc. 2019 (RO 2019 5019), du 7 janv. 2020
 (RO 2020 35), du 5 mars 2020 (RO 2020 635), du 8 avr. 2020 (RO 2020 1205) et du
-23 avr. 2020, en vigueur depuis le 25 avr. 2020 (RO 2020 1343).
+14 mai 2020, en vigueur depuis le 16 mai 2020 (RO 2020 1599).
 
 4
 
@@ -266,7 +266,7 @@ d’embryons non soumis, en ce qui concerne les conditions de police
 sanitaire, aux réglementations communautaires spécifiques visées à
 l’annexe A section I de la directive 90/425/CEE, JO L 268
 du 14.9.1992, p. 54; modifiée en dernier lieu par la décision
-d’exécution (UE) 2019/1206, JO L 190 du 16.7.2019, p. 11.
+d’exécution (UE) 2019/1206, JO L 190 du 16.7.2019, p. 11
 
 Échanges d’importation, de transit et d’exportation d’animaux
 et de produits animaux avec les pays tiers. O du DFI
@@ -287,7 +287,7 @@ réglementations communautaires spécifiques visées à l’annexe A
 chapitre Ier de la directive 89/662/CEE et, en ce qui concerne les
 pathogènes, de la directive 90/425/CEE, JO L 62 du 15.3.1993, p. 49;
 modifiée en dernier lieu par la directive 2004/41/CE, JO L 195 du
-2.6.2004, p. 12.
+2.6.2004, p. 12
 
 Directive
 92/118/CEE
@@ -298,13 +298,13 @@ l’interdiction d’utilisation de certaines substances à effet hormonal ou
 thyréostatique et des substances β-agonistes dans les spéculations
 animales et abrogeant les directives 81/602/CEE, 88/146/CEE et
 88/299/CEE, JO L 125 du 23.5.1996, p. 3; modifiée en dernier lieu par
-la directive 2008/97/CE, JO L 318 du 28.11.2008, p. 9.
+la directive 2008/97/CE, JO L 318 du 28.11.2008, p. 9
 11. Directive 96/23/CE Directive 96/23/CE du Conseil, du 29 avril 1996, relative aux mesures
 de contrôle à mettre en œuvre à l’égard de certaines substances et de
 leurs résidus dans les animaux vivants et leurs produits et abrogeant
 les directives 85/358/CEE et 86/469/CEE et les décisions 89/187/CEE
 et 91/664/CEE, JO L 125 du 23.5.1996, p. 10; modifiée en dernier lieu
-par la directive 2013/20/UE, JO L 158 du 10.6.2013, p. 234.
+par la directive 2013/20/UE, JO L 158 du 10.6.2013, p. 234
 12. Décision
 2000/572/CE
 
@@ -313,7 +313,7 @@ certification vétérinaire pour les importations de viande hachée et de
 préparations de viandes en provenance de pays tiers et abrogeant la
 décision 97/29/CE, JO L 240 du 23.9.2000, p. 19; modifiée en dernier
 lieu par la décision d’exécution (UE) 2017/622, JO L 89 du 1.4.2017,
-p. 11.
+p. 11
 
 13. Règlement (CE)
 no 999/2001
@@ -321,7 +321,7 @@ no 999/2001
 Règlement (CE) no 999/2001 du Parlement européen et du Conseil
 du 22 mai 2001 fixant des règles pour la prévention, le contrôle
 et l’éradication de certaines encéphalopathies spongiformes transmissibles, JO L 147 du 31.5.2001, p. 1; modifié en dernier lieu par le
-règlement (UE) 2019/1091, JO L 173 du 27.6.2019, p. 42.
+règlement (UE) 2019/1091, JO L 173 du 27.6.2019, p. 42
 
 14. Règlement (CE)
 no 178/2002
@@ -331,7 +331,7 @@ Règlement (CE) no 178/2002 du Parlement européen et du Conseil du
 générales de la législation alimentaire, instituant l’Autorité européenne de sécurité des aliments et fixant des procédures relatives à la
 sécurité des denrées alimentaires, JO L 31 du 1.2.2002, p. 1; modifié
 en dernier lieu par le règlement (UE) 2019/1243, JO L 198 du
-25.7.2019, p. 241.
+25.7.2019, p. 241
 
 15. Décision
 2002/805/CE
@@ -339,7 +339,7 @@ en dernier lieu par le règlement (UE) 2019/1243, JO L 198 du
 Décision 2002/805/CE de la Commission du 15 octobre 2002 relative
 à certaines mesures de protection à l’égard de certains produits
 d’origine animale destinés à l’alimentation animale et importés
-d’Ukraine, version du JO L 278 du 16.10.2002, p. 24.
+d’Ukraine, version du JO L 278 du 16.10.2002, p. 24
 
 5
 
@@ -359,7 +359,7 @@ règles de police sanitaire régissant la production, la transformation, la
 distribution et l’introduction des produits d’origine animale destinés à
 la consommation humaine, JO L 18 du 23.1.2003, p. 11 ; modifiée en
 dernier lieu par la décision d’exécution 2013/417/UE, JO L 206 du
-2.8.2013, p. 13.
+2.8.2013, p. 13
 
 17. Décision
 2002/994/CE
@@ -368,7 +368,7 @@ Décision 2002/994/CE de la Commission du 20 décembre 2002
 relative à certaines mesures de protection à l’égard des produits
 d’origine animale importés de Chine, JO L 348 du 21.12.2002, p. 154;
 modifiée en dernier lieu par la décision d’exécution (UE) 2015/1068,
-JO L 174 du 3.7.2015, p. 30.
+JO L 174 du 3.7.2015, p. 30
 
 18. ...
 19. Décision
@@ -376,7 +376,7 @@ JO L 174 du 3.7.2015, p. 30.
 
 Décision 2003/459/CE de la Commission du 20 juin 2003 concernant
 certaines mesures de protection contre le virus de la variole du singe,
-version du JO L 154 du 21.6.2003, p. 112.
+version du JO L 154 du 21.6.2003, p. 112
 
 20. Décision
 2003/779/CE
@@ -384,7 +384,7 @@ version du JO L 154 du 21.6.2003, p. 112.
 Décision 2003/779/CE de la Commission du 31 octobre 2003 établissant les conditions sanitaires et la certification vétérinaire requises à
 l’importation de boyaux d’animaux en provenance de pays tiers,
 JO L 285 du 1.11.2003, p. 38; modifiée en dernier lieu par la décision
-2004/414/CE, JO L 151 du 30.4.2004, p. 65.
+2004/414/CE, JO L 151 du 30.4.2004, p. 65
 
 21. ...
 22. Règlement (CE)
@@ -394,7 +394,7 @@ Règlement (CE) no 2160/2003 du Parlement européen et du Conseil
 du 17 novembre 2003 sur le contrôle des salmonelles et d’autres
 agents zoonotiques spécifiques présents dans la chaîne alimentaire,
 JO L 325 du 12.12.2003, p. 1; modifié en dernier lieu par le règlement
-(UE) no 517/2013, JO L 158 du 10.6.2013, p. 1.
+(UE) no 517/2013, JO L 158 du 10.6.2013, p. 1
 
 23. Décision
 2003/845/CE
@@ -402,7 +402,7 @@ JO L 325 du 12.12.2003, p. 1; modifié en dernier lieu par le règlement
 Décision 2003/845/CE de la Commission du 5 décembre 2003 instituant des mesures de protection contre la fièvre catarrhale au regard
 des importations de certains animaux ainsi que de leur sperme, leurs
 embryons et leurs ovules, provenant d’Albanie, de l’ancienne République yougoslave de Macédoine et de la Serbie-et-Monténégro,
-version du JO L 321 du 6.12.2003, p. 61.
+version du JO L 321 du 6.12.2003, p. 61
 
 24. ...
 25. Règlement (CE)
@@ -413,7 +413,7 @@ fixant les procédures des contrôles vétérinaires aux postes
 d’inspection frontaliers de la Communauté lors de l’importation des
 produits en provenance de pays tiers, JO L 21 du 28.1.2004, p. 11;
 modifié en dernier lieu par le règlement d’exécution (UE)
-no 494/2014, JO L 139 du 14.5.2014, p. 11.
+no 494/2014, JO L 139 du 14.5.2014, p. 11
 
 26. Décision
 2004/225/CE
@@ -421,7 +421,7 @@ no 494/2014, JO L 139 du 14.5.2014, p. 11.
 Décision 2004/225/CE de la Commission du 2 mars 2004 relative à
 des mesures de protection à l’égard de certains animaux vivants et
 produits animaux originaires ou en provenance d’Albanie, version du
-JO L 68 du 6.3.2004, p. 34.
+JO L 68 du 6.3.2004, p. 34
 
 6
 
@@ -441,7 +441,7 @@ Directive 2004/68/CE du Conseil du 26 avril 2004 établissant les
 règles de police sanitaire relatives à l’importation et au transit, dans la
 Communauté, de certains ongulés vivants, modifiant les directives
 90/426/CEE et 92/65/CEE et abrogeant la directive 72/462/CEE;
-JO L 139 du 30.4.2004, p. 321; modifiée en dernier lieu par la décision d’exécution 2012/253/UE, JO L 125 du 12.5.2012, p. 51.
+JO L 139 du 30.4.2004, p. 321; modifiée en dernier lieu par la décision d’exécution 2012/253/UE, JO L 125 du 12.5.2012, p. 51
 
 28. Règlement (CE)
 no 852/2004
@@ -449,7 +449,7 @@ no 852/2004
 Règlement (CE) no 852/2004 du Parlement européen et du Conseil du
 29 avril 2004 relatif à l’hygiène des denrées alimentaires, JO L 139 du
 30.4.2004, p. 1; modifié en dernier lieu par le règlement (CE)
-no 219/2009, JO L 87 du 31.3.2009, p. 109.
+no 219/2009, JO L 87 du 31.3.2009, p. 109
 
 29. Règlement (CE)
 no 853/2004
@@ -458,7 +458,7 @@ Règlement (CE) no 853/2004 du Parlement européen et du Conseil du
 29 avril 2004 fixant des règles spécifiques d’hygiène applicables aux
 denrées alimentaires d’origine animale, JO L 139 du 30.4.2004, p. 55;
 modifié en dernier lieu par le règlement (UE) 2019/1243, JO L 198 du
-25.7.2019, p. 241.
+25.7.2019, p. 241
 
 30. ...
 30a.Règlement (CE)
@@ -468,7 +468,7 @@ Règlement (CE) no 1/2005 du Conseil du 22 décembre 2004 relatif
 à la protection des animaux pendant le transport et les opérations
 annexes et modifiant les directives 64/432/CEE et 93/119/CE
 et le règlement (CE) no 1255/97, JO L 3 du 5.1.2005, p. 1; modifié
-par le règlement (UE) 2017/625, JO L 95 du 7.4.2017, p. 1.
+par le règlement (UE) 2017/625, JO L 95 du 7.4.2017, p. 1
 
 31. ...
 32. Décision
@@ -479,14 +479,14 @@ des certificats simplifiés pour l’importation de sperme de l’espèce
 bovine et de viandes fraîches de l’espèce porcine en provenance du
 Canada et modifiant la décision 2004/639/CE, JO L 93 du 12.4.2005;
 p. 34; modifié en dernier lieu par la décision d’exécution
-2011/630/UE, JO L 247 du 24.9.2011, p. 32.
+2011/630/UE, JO L 247 du 24.9.2011, p. 32
 
 33. Règlement (CE)
 no 2073/2005
 
 Règlement (CE) no 2073/2005 de la Commission du
 15 novembre 2005 concernant les critères microbiologiques applicables aux denrées alimentaires, JO L 338 du 22.12.2005, p. 1; modifié en dernier lieu par le règlement (UE) 2020/205, JO L 43
-du 17.2.2020, p. 63.
+du 17.2.2020, p. 63
 
 34. Règlement (CE)
 no 2074/2005
@@ -501,7 +501,7 @@ dérogation au règlement (CE) no 852/2004 du Parlement européen
 et du Conseil et modifiant les règlements (CE) no 853/2004 et (CE)
 no 854/2004, JO L 338 du 22.12.2005, p. 27; modifié en dernier lieu
 par le règlement d’exécution (UE) 2019/1139, JO L 180 du 4.7.2019,
-p. 12.
+p. 12
 
 7
 
@@ -520,7 +520,7 @@ Décision 2006/168/CE de la Commission du 4 janvier 2006 établissant
 les conditions de police sanitaire et la certification vétérinaire relatives
 à l’importation dans la Communauté d’embryons de bovin et abrogeant la décision 2005/217/CE, JO L 57 du 28.2.2006, p. 19; modifiée
 en dernier lieu par le règlement (UE) no 519/2013, JO L 158 du
-10.6.2013, p. 74.
+10.6.2013, p. 74
 
 36. Décision
 2006/27/CE
@@ -528,7 +528,7 @@ en dernier lieu par le règlement (UE) no 519/2013, JO L 158 du
 Décision 2006/27/CE de la Commission du 16 janvier 2006 relative
 aux conditions spéciales régissant les viandes et produits à base de
 viande d’équidés importés du Mexique et destinés à la consommation
-humaine, version du JO L 19 du 24.1.2006, p. 30.
+humaine, version du JO L 19 du 24.1.2006, p. 30
 
 37. Décision
 2006/146/CE
@@ -536,7 +536,7 @@ humaine, version du JO L 19 du 24.1.2006, p. 30.
 Décision 2006/146/CE de la Commission du 21 février 2006 relative à
 certaines mesures de protection concernant certains chiens, chats et
 roussettes provenant de Malaisie (péninsule) et d’Australie, version du
-JO L 55 du 25.2.2006, p. 44.
+JO L 55 du 25.2.2006, p. 44
 
 38. Décision
 2006/199/CE
@@ -544,7 +544,7 @@ JO L 55 du 25.2.2006, p. 44.
 Décision 2006/199/CE de la Commission du 22 février 2006 fixant les
 conditions particulières pour l’importation des produits de la pêche
 originaires des États-Unis d’Amérique, version du JO L 71 du
-10.3.2006, p. 17.
+10.3.2006, p. 17
 
 39. Directive
 2006/88/CE
@@ -553,7 +553,7 @@ Directive 2006/88/CE du Conseil du 24 octobre 2006 relative aux
 conditions de police sanitaire applicables aux animaux et aux produits
 d’aquaculture, et relative à la prévention de certaines maladies chez
 les animaux aquatiques et aux mesures de lutte contre ces maladies
-JO L 328 du 24.11.2006, p. 14; modifiée en dernier lieu par la directive d’exécution 2014/22/UE, JO L 44 du 14.2.2014, p. 45.
+JO L 328 du 24.11.2006, p. 14; modifiée en dernier lieu par la directive d’exécution 2014/22/UE, JO L 44 du 14.2.2014, p. 45
 
 40. ...
 41. Décision
@@ -564,7 +564,7 @@ Décision 2007/25/CE de la Commission du 22 décembre 2006 relative
 hautement pathogène et l’introduction dans la Communauté d’oiseaux
 de compagnie accompagnant leur propriétaire, JO L 8 du 13.1.2007,
 p. 29; modifiée en dernier lieu par la décision d’exécution (UE)
-2019/2214, JO L 332 du 23.12.2019, p. 166.
+2019/2214, JO L 332 du 23.12.2019, p. 166
 
 42. Décision
 2007/82/CE
@@ -572,7 +572,7 @@ p. 29; modifiée en dernier lieu par la décision d’exécution (UE)
 Décision 2007/82/CE de la Commission du 2 février 2007 relative à
 des mesures d’urgence aux fins de la suspension des importations de
 produits de la pêche destinés à la consommation humaine en provenance de la République de Guinée, version du JO L 28 du 3.2.2007,
-p. 25.
+p. 25
 
 43. Décision
 2007/453/CE
@@ -580,14 +580,14 @@ p. 25.
 Décision 2007/453/CE de la Commission du 29 juin 2007 déterminant le statut au regard de l’ESB des États membres ou des pays tiers,
 ou de leurs régions, en fonction de leur risque d’ESB, JO L 172 du
 30.6.2007, p. 84; modifiée en dernier lieu par la décision d’exécution
-(UE) 2017/1396, JO L 197 du 28.7.2017, p. 9.
+(UE) 2017/1396, JO L 197 du 28.7.2017, p. 9
 
 44. Décision
 2007/642/CE
 
 Décision 2007/642/CE de la Commission du 4 octobre 2007 relative à
 des mesures d’urgence applicables aux produits de la pêche importés
-d’Albanie, version du JO L 260 du 5.10.2007, p. 21.
+d’Albanie, version du JO L 260 du 5.10.2007, p. 21
 
 8
 
@@ -616,7 +616,7 @@ du 10.3.2020, p. 1
 2008/636/CE
 
 Décision 2008/636/CE de la Commission du 22 juillet 2008 établissant la liste des pays tiers en provenance desquels les États membres
-autorisent les importations d’ovules et d’embryons de l’espèce porcine, version du JO L 206 du 2.8.2008, p. 32.
+autorisent les importations d’ovules et d’embryons de l’espèce porcine, version du JO L 206 du 2.8.2008, p. 32
 
 47. ...
 48. Décision
@@ -625,7 +625,7 @@ autorisent les importations d’ovules et d’embryons de l’espèce porcine, v
 Décision 2008/698/CE de la Commission du 8 août 2008 concernant
 l’admission temporaire et les importations dans la Communauté de
 chevaux enregistrés en provenance d’Afrique du Sud, version du
-JO L 235 du 2.9.2008, p. 16.
+JO L 235 du 2.9.2008, p. 16
 
 49. Règlement (CE)
 no 798/2008
@@ -635,7 +635,7 @@ Règlement (CE) no 798/2008 de la Commission du 8 août 2008
 en provenance desquels les volailles et les produits de volailles peuvent être importés dans la Communauté et transiter par celle-ci ainsi
 que les règles en matière de certification vétérinaire, JO L 226 du
 23.8.2008, p. 1; modifié en dernier lieu par le règlement d’exécution
-(UE) 2020/544, JO L 121I du 20.4.2020, p. 1
+(UE) 2020/626, JO L 146 du 8.5.2020, p. 1
 
 50. Décision
 2008/866/CE
@@ -644,7 +644,7 @@ Décision 2008/866/CE de la Commission du 12 novembre 2008
 concernant des mesures d’urgence suspendant l’importation de certains mollusques bivalves destinés à la consommation humaine en
 provenance du Pérou, JO L 307 du 18.11.2008, p. 9; modifiée en
 dernier lieu par la décision d’exécution (UE) 2017/1840, JO L 261 du
-11.10.2017, p. 24.
+11.10.2017, p. 24
 
 51. Décision
 2008/946/CE
@@ -652,7 +652,7 @@ dernier lieu par la décision d’exécution (UE) 2017/1840, JO L 261 du
 Décision 2008/946/CE de la Commission du 12 décembre 2008
 portant application de la directive 2006/88/CE du Conseil en ce qui
 concerne les exigences liées à la mise en quarantaine d’animaux
-d’aquaculture, JO L 337 du 16.12.2008, p. 94.
+d’aquaculture, JO L 337 du 16.12.2008, p. 94
 
 52. Règlement (CE)
 no 1251/2008
@@ -663,14 +663,14 @@ Conseil en ce qui concerne les conditions et les exigences de certification appl
 Communauté d’animaux d’aquaculture et de produits issus de ces
 animaux et établissant une liste des espèces vectrices, JO L 337 du
 16.12.2008, p. 41; modifié en dernier lieu par le règlement (UE)
-2019/2124, JO L 321 du 12.12.2019, p. 73.
+2019/2124, JO L 321 du 12.12.2019, p. 73
 
 53. Règlement (CE)
 no 1252/2008
 
 Règlement no 1252/2008 de la Commission du 12 décembre 2008
 dérogeant au règlement (CE) no 1251/2008 et suspendant les importations dans la Communauté de lots de certains animaux d’aquaculture
-en provenance de Malaisie, version du JO L 337 du 16.12.2008, p. 76.
+en provenance de Malaisie, version du JO L 337 du 16.12.2008, p. 76
 
 9
 
@@ -690,7 +690,7 @@ Règlement (CE) no 119/2009 de la Commission du 9 février 2009
 l’importation dans la Communauté ou le transit par celle-ci de viandes
 de léporidés sauvages, de certains mammifères terrestres sauvages et
 de lapins d’élevage, ainsi que les exigences applicables à la certification vétérinaire, JO L 39 du 10.2.2009, p. 12; modifié en dernier lieu
-par le règlement (UE) 2019/2124, JO L 321 du 12.12.2019, p. 73.
+par le règlement (UE) 2019/2124, JO L 321 du 12.12.2019, p. 73
 
 55. Règlement (CE)
 no 1069/2009
@@ -701,7 +701,7 @@ aux sous-produits animaux et produits dérivés non destinés à la
 consommation humaine et abrogeant le règlement (CE) no 1774/2002
 (règlement relatif aux sous-produits animaux) JO L 300
 du 14.11.2009, p. 1 ; modifié en dernier lieu par le règlement (UE)
-2019/1009, JO L 170 du 25.6.2019, p. 1.
+2019/1009, JO L 170 du 25.6.2019, p. 1
 
 56. Directive
 2009/156/CE
@@ -710,7 +710,7 @@ Directive 2009/156/CE du Conseil du 30 novembre 2009 relative aux
 conditions de police sanitaire régissant les mouvements d’équidés et
 les importations d’équidés en provenance des pays tiers, JO L 192 du
 23.7.2010, p. 1; modifiée en dernier lieu par la décision d’exécution
-(UE) 2016/1840, JO L 280 du 18.10.2016, p. 33.
+(UE) 2016/1840, JO L 280 du 18.10.2016, p. 33
 
 57. Directive
 2009/158/CE
@@ -719,7 +719,7 @@ Directive 2009/158/CE du Conseil du 30 novembre 2009 relative aux
 conditions de police sanitaire régissant les échanges intracommunautaires et les importations en provenance des pays tiers de volailles et
 d’œufs à couver, JO L 343 du 22.12.2009, p. 74; modifiée en dernier
 lieu par la décision d’exécution 2011/879/UE, JO L 343 du
-23.12.2011, p. 105.
+23.12.2011, p. 105
 
 58. ...
 59. Règlement (CE)
@@ -742,7 +742,7 @@ exigences en matière de certification vétérinaire pour l’introduction
 dans l’Union européenne de lait cru et de produits laitiers destinés
 à la consommation humaine, JO L 175 du 10.7.2010, p. 1; modifié
 en dernier lieu par le règlement (UE) 2019/2124, JO L 321 du
-12.12.2019, p. 73.
+12.12.2019, p. 73
 
 61. Décision
 2010/381/UE
@@ -750,7 +750,7 @@ en dernier lieu par le règlement (UE) 2019/2124, JO L 321 du
 Décision 2010/381/UE de la Commission du 8 juillet 2010 relative à
 des mesures d’urgence applicables aux lots de produits de l’aquaculture importés d’Inde et destinés à la consommation humaine,
 JO L 174 du 9.7.2010, p. 51; modifiée en dernier lieu par la décision
-d’exécution (UE) 2016/1774, JO L 271 du 6.10.2016, p. 7.
+d’exécution (UE) 2016/1774, JO L 271 du 6.10.2016, p. 7
 
 62. ...
 
@@ -772,7 +772,7 @@ Décision 2010/472/UE de la Commission du 26 août 2010 relative aux
 importations dans l’Union de sperme, d’ovules et d’embryons d’ovins
 et de caprins, JO L 228 du 31.8.2010, p. 74; modifiée en dernier lieu
 par la décision d’exécution (UE) 2016/2002, JO L 308 du 16.11.2016,
-p. 29.
+p. 29
 
 64. Règlement (UE)
 no 142/2011
@@ -784,7 +784,7 @@ sous-produits animaux et produits dérivés non destinés à la consommation hum
 Conseil en ce qui concerne certains échantillons et articles exemptés
 des contrôles vétérinaires effectués aux frontières en vertu de cette
 directive, JO L 54 du 26.2.2011, p. 1; modifié en dernier lieu par le
-règlement (UE) 2020/207, JO L 43 du 17.2.2020, p. 69.
+règlement (UE) 2020/207, JO L 43 du 17.2.2020, p. 69
 
 65. Décision
 2011/163/UE
@@ -793,7 +793,7 @@ Décision 2011/163/UE de la Commission du 16 mars 2011 relative
 à l’approbation des plans soumis par les pays tiers conformément
 à l’art. 29 de la directive 96/23/CE du Conseil, JO L 70 du 17.3.2011,
 p. 40; modifiée en dernier lieu par la décision d’exécution (UE)
-2019/525, JO L 86 du 28.3.2019, p. 72.
+2019/525, JO L 86 du 28.3.2019, p. 72
 
 66. Décision
 d’exécution
@@ -802,7 +802,7 @@ d’exécution
 Décision d’exécution 2011/630/UE de la Commission du 20 septembre 2011 relative aux importations dans l’Union de sperme
 d’animaux domestiques de l’espèce bovine, JO L 247 du 24.9.2011,
 p. 32; modifiée en dernier lieu par la décision d’exécution (UE)
-2015/569, JO L 93 du 9.4.2015, p. 72.
+2015/569, JO L 93 du 9.4.2015, p. 72
 
 67. Règlement (UE)
 no 28/2012
@@ -811,7 +811,7 @@ Règlement (UE) no 28/2012 de la Commission du 11 janvier 2012
 fixant les exigences de certification applicables à certains produits
 composés importés dans l’Union ou transitant par celle-ci, et modifiant la décision 2007/275/CE et le règlement (CE) no 1162/2009,
 JO L 12 du 14.1.2012, p. 1; modifié en dernier lieu par le règlement
-Délégué (UE) 2019/2124, JO L 321 du 12.12.2019, p. 73.
+Délégué (UE) 2019/2124, JO L 321 du 12.12.2019, p. 73
 
 68. Décision
 d’exécution
@@ -820,7 +820,7 @@ d’exécution
 Décision d’exécution 2012/137/UE de la Commission du 1er mars
 2012 relative à l’importation dans l’Union de sperme d’animaux
 domestiques de l’espèce porcine, version du JO L 64 du 3.3.2012,
-p. 29.
+p. 29
 
 69. Règlement
 d’exécution (UE)
@@ -829,7 +829,7 @@ no 139/2013
 Règlement d’exécution (UE) no 139/2013 de la Commission du
 7 janvier 2013 fixant les conditions de police sanitaire applicables aux
 importations de certains oiseaux dans l’Union et les conditions de
-quarantaine qui leur sont applicables, JO L 47 du 20.2.2013, p. 1.
+quarantaine qui leur sont applicables, JO L 47 du 20.2.2013, p. 1
 
 70. Règlement
 d’exécution (UE)
@@ -842,7 +842,7 @@ furets, l’établissement de listes de territoires et de pays tiers ainsi que
 les exigences en matière de format, de présentation et de langues
 applicables aux déclarations attestant la conformité à certaines conditions prévues par le règlement (UE) no 576/2013 du Parlement européen et du Conseil, JO L 178 du 28.6.2013, p. 109; modifié en dernier
 lieu par le règlement d’exécution (UE) 2019/1293, JO L 204
-du 2.8.2019, p. 3.
+du 2.8.2019, p. 3
 
 11
 
@@ -862,7 +862,7 @@ Règlement d’exécution (UE) no 743/2013 de la Commission du
 31 juillet 2013 concernant des mesures de protection sur les importations de mollusques bivalves de Turquie destinés à la consommation
 humaine, JO L 205 du 1.8.2013, p. 1; modifié en dernier lieu par
 le règlement d’exécution (UE) 2017/2369, JO L 337 du 19.12.2017,
-p. 26.
+p. 26
 
 72. Décision
 d’exécution
@@ -875,7 +875,7 @@ obligatoires dans le cadre des échanges à l’intérieur de l’Union et des
 importations pour la protection du statut officiellement indemne de
 varroase, JO L 273 du 15.10.2013, p. 38; modifiée en dernier lieu par
 la décision d’exécution (UE) 2019/1895, JO L 291 du 12.11.2019,
-p. 54.
+p. 54
 
 73. à 77. ...
 78. Règlement
@@ -886,7 +886,7 @@ Règlement d’exécution (UE) 2015/262 de la Commission du
 17 février 2015 établissant des règles conformément aux directives du
 Conseil 90/427/CEE et 2009/156/CE en ce qui concerne les méthodes
 d’identification des équidés (règlement sur le passeport équin), version
-du JO L 59 du 3.3.2015, p. 1.
+du JO L 59 du 3.3.2015, p. 1
 
 79. Décision
 d’éxecution (UE)
@@ -897,7 +897,7 @@ Décision d’exécution (UE) 2015/1901 de la Commission du
 certificat sanitaire pour l’importation dans l’Union de lots d’animaux
 vivants et de produits animaux en provenance de Nouvelle-Zélande et
 abrogeant la décision 2003/56/CE, version du JO L 277 du
-22.10.2015, p. 32.
+22.10.2015, p. 32
 
 80. ...
 81. Règlement
@@ -911,7 +911,7 @@ provenance du Japon à la suite de l’accident survenu à la centrale
 nucléaire de Fukushima, et abrogeant le règlement d’exécution (UE)
 no 322/2014, JO L 3 du 6.1.2016, p. 5; modifié en dernier lieu par le
 règlement d’exécution (UE) 2019/1787 JO L 272 du 25.10.2019,
-p. 140.
+p. 140
 
 82. Règlement
 d’exécution (UE)
@@ -925,7 +925,7 @@ animale destinés à la consommation humaine, fixant les exigences en
 matière de certification, modifiant le règlement (CE) no 2074/2005 et
 abrogeant la décision 2003/812/CE, JO L 126 du 14.5.2016, p. 13;
 modifié en dernier lieu par le règlement (UE) 2019/2124, JO L 321 du
-12.12.2019, p. 73.
+12.12.2019, p. 73
 
 82a.Décision
 d’exécution (UE)
@@ -935,7 +935,7 @@ Décision d’exécution (UE) 2016/1918 de la Commission du
 28 octobre 2016 relative à certaines mesures de sauvegarde concernant
 la maladie du dépérissement chronique, JO L 296 du 1.11.2016, p. 21;
 modifiée par la décision d’exécution (UE) 2017/2181, JO L 307
-du 23.11.2017, p. 58.
+du 23.11.2017, p. 58
 
 12
 
@@ -954,7 +954,7 @@ Titre et date de publication du texte législatif et de l’acte modificateur
 Règlement (UE) 2017/185 de la Commission du 2 février 2017 portant
 dispositions d’application transitoires pour certaines dispositions des
 règlements du Parlement européen et du Conseil (CE) no 853/2004 et
-(CE) no 854/2004, version du JO L 29 du 3.2.2017, p. 21.
+(CE) no 854/2004, version du JO L 29 du 3.2.2017, p. 21
 
 84. ...
 85. ...
@@ -966,7 +966,7 @@ Décision d’exécution (UE) 2018/320 de la Commission du
 28 février 2018 relative à certaines mesures de protection zoosanitaire
 applicables aux échanges et à l’introduction de salamandres dans
 l’Union en ce qui concerne le champignon Batrachochytrium salamandrivorans, JO L 62 du 5.3.2018, p. 18; modifiée par la décision
-d’exécution (UE) 2019/1998, JO L 310 du 2.12.2019, p. 35.
+d’exécution (UE) 2019/1998, JO L 310 du 2.12.2019, p. 35
 
 87. ...
 88. Règlement
@@ -977,7 +977,7 @@ Règlement d’exécution (UE) 2018/659 de la Commission du
 12 avril 2018 relatif aux conditions d’entrée dans l’Union d’équidés
 vivants et de sperme, d’ovules et d’embryons d’équidés, JO L 110 du
 30.4.2018, p. 1 ; modifié en dernier lieu par le règlement d’exécution
-(UE) 2020/485, JO L 103 du 3.4.2020, p. 10
+(UE) 2020/581, JO L 133 du 28.4.2020, p. 52
 
 89. Décision
 d’exécution (UE)
@@ -987,7 +987,7 @@ Décision d’exécution (UE) 2019/294 de la Commission du 18 février
 2019 établissant la liste des territoires et pays tiers en provenance
 desquels les importations dans l’Union de chiens, de chats et de furets
 sont autorisées ainsi que le modèle de certificat sanitaire pour ces
-importations, version du JO L 48 du 20.2.2019, p. 41.
+importations, version du JO L 48 du 20.2.2019, p. 41
 
 90. Règlement (UE)
 2019/759
@@ -996,7 +996,7 @@ Règlement (UE) 2019/759 de la Commission du 13 mai 2019
 portant dispositions d’application transitoires relatives aux conditions
 sanitaires d’importation des denrées alimentaires contenant à la fois
 des produits d’origine végétale et des produits transformés d’origine
-animale (produits composés), version du JO L 125 du 14.5.2019, p. 11.
+animale (produits composés), version du JO L 125 du 14.5.2019, p. 11
 
 91. Décision
 d’exécution (UE)
@@ -1009,13 +1009,13 @@ que d’estomacs, de vessies et de boyaux traités obtenus à partir
 d’animaux de l’espèce porcine provenant de la République de Serbie à
 la suite de l’apparition de la peste porcine africaine dans ce pays, et
 modifiant la décision d’exécution 2013/426/UE, version du JO L 216I
-du 20.8.2019, p. 1.
+du 20.8.2019, p. 1
 
 92. Règlement délégué Règlement délégué (UE) 2019/625 de la Commission du 4 mars 2019
 (UE) 2019/625
 complétant le règlement (UE) 2017/625 du Parlement européen et du
 Conseil en ce qui concerne les exigences applicables à l’entrée dans
-l’Union d’envois de certains animaux et biens destinés à la consommation humaine, version du JO L 131 du 17.5.2019, p. 18.
+l’Union d’envois de certains animaux et biens destinés à la consommation humaine, version du JO L 131 du 17.5.2019, p. 18
 
 13
 
@@ -1037,7 +1037,7 @@ provenance desquels l’entrée dans l’Union européenne de certains
 animaux et biens destinés à la consommation humaine est autorisée,
 modifiant le règlement d’exécution (UE) 2016/759 en ce qui concerne
 ces listes, JO L 131 du 17.5.2019, p. 31; modifié par le règlement
-d’exécution (UE) 2019/1981, JO L 308 du 29.11.2019, p. 72.
+d’exécution (UE) 2019/1981, JO L 308 du 29.11.2019, p. 72
 
 94. Règlement
 d’exécution (UE)
@@ -1047,7 +1047,7 @@ Règlement d’exécution (UE) 2019/628 de la Commission du 8 avril
 2019 concernant les modèles de certificats officiels relatifs à certains
 animaux et biens et modifiant le règlement (CE) n° 2074/2005 et le
 règlement d’exécution (UE) 2016/759 en ce qui concerne ces modèles
-de certificats, version du JO L 131 du 17.5.2019, p. 101.
+de certificats, version du JO L 131 du 17.5.2019, p. 101
 
 14
 
