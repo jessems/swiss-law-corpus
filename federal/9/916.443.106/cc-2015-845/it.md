@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "it"
-version: "2020-04-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20200425/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20200425-it-pdf-a.pdf"
+version: "2020-05-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20200516/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20200516-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 concernente l’importazione, il transito e l’esportazione
 di animali e prodotti animali nel traffico con Paesi terzi
 (OITE-PT-DFI)
-del 18 novembre 2015 (Stato 25 aprile 2020)
+del 18 novembre 2015 (Stato 16 maggio 2020)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 5 capoversi 2 e 3, 8 capoverso 3, 13 capoverso 1, 15 capoverso 1,
@@ -248,8 +248,8 @@ Aggiornato dai n. I delle O dell’USAV del 21 dic. 2015 (RU 2015 5939), del
 25 lug. 2019 (RU 2019 2271), del 22 ago. 2019 (RU 2019 2631), del 31 ott. 2019
 (RU 2019 3301), del 12 nov. 2019 (RU 2019 3535), del 18 nov. 2019 (RU 2019 3689),
 del 19 dic. 2019 (RU 2019 4727), del 23 dic. 2019 (RU 2019 5019), del 7 gen. 2020
-(RU 2020 35), del 5 mar. 2020 (RU 2020 635), dell’8 apr. 2020 (RU 2020 1205) e del 23
-apr. 2020, in vigore dal 25 apr. 2020 (RU 2020 1343).
+(RU 2020 35), del 5 mar. 2020 (RU 2020 635), dell’8 apr. 2020 (RU 2020 1205) e del
+14 mag. 2020, in vigore dal 16 mag. 2020 (RU 2020 1599).
 
 4
 
@@ -601,12 +601,7 @@ L 235 del 2.9.2008, pag. 16.
 Importazione, transito ed esportazione di animali
 e prodotti animali nel traffico con Paesi terzi. O del DFI
 
-Atto normativo di base UE
-
 916.443.106
-
-Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con
-date di pubblicazione
 
 49. Regolamento (CE) Regolamento (CE) n. 798/2008 della Commissione,
 n. 798/2008
@@ -615,7 +610,7 @@ zone o compartimenti da cui sono consentiti le importazioni e
 il transito nella Comunità di pollame e prodotti a base di pollame e
 che definisce le condizioni di certificazione veterinaria, GU L 226 del
 23.8.2008, pag. 1; modificato da ultimo dal regolamento di esecuzione
-(UE) 2020/544, GU L 121I del 20.4.2020, pag. 1.
+(UE) 2020/626, GU L 146 dell’8.5.2020, pag. 1.
 50. Decisione
 2008/866/CE
 
@@ -666,6 +661,14 @@ al consumo umano e che abroga il regolamento (CE) n. 1774/2002
 (regolamento sui sottoprodotti di origine animale), GU L 300
 del 14.11.2009, pag. 1; modificato da ultimo dal regolamento (UE)
 2019/1009, GU L 170 del 25.6.2019, pag. 1.
+56. Direttiva
+2009/156/CE
+
+Direttiva 2009/156/CE del Consiglio, del 30 novembre 2009, relativa
+alle condizioni di polizia sanitaria che disciplinano i movimenti di
+equidi e le importazioni di equidi in provenienza dai paesi terzi,
+GU L 192 del 23.7.2010, pag. 1; modificata da ultimo dalla decisione
+di esecuzione (UE) 2016/1840, GU L 280 del 18.10.2016, pag. 33.
 
 9
 
@@ -677,15 +680,6 @@ Atto normativo di base UE
 
 Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con
 date di pubblicazione
-
-56. Direttiva
-2009/156/CE
-
-Direttiva 2009/156/CE del Consiglio, del 30 novembre 2009, relativa
-alle condizioni di polizia sanitaria che disciplinano i movimenti di
-equidi e le importazioni di equidi in provenienza dai paesi terzi,
-GU L 192 del 23.7.2010, pag. 1; modificata da ultimo dalla decisione
-di esecuzione (UE) 2016/1840, GU L 280 del 18.10.2016, pag. 33.
 
 57. Direttiva
 2009/158/CE
@@ -740,8 +734,16 @@ ai prodotti derivati non destinati al consumo umano, e della direttiva
 non sottoposti a controlli veterinari alla frontiera, GU L 54 del
 26.2.2011, pag. 1, modificato da ultimo dal regolamento (UE)
 2020/207, GU L 43 del 17.2.2020, pag. 69.
+65. Decisione
+2011/163/UE
 
 10
+
+Decisione 2011/163/UE della Commissione, del 16 marzo 2011,
+relativa all’approvazione dei piani presentati da paesi terzi a norma
+dell’articolo 29 della direttiva 96/23/CE del Consiglio, GU L 70 del
+17.3.2011, pag. 40; modificata da ultimo dalla decisione di esecuzione
+(UE) 2019/525, GU L 86 del 28.3.2019, pag. 72.
 
 Importazione, transito ed esportazione di animali
 e prodotti animali nel traffico con Paesi terzi. O del DFI
@@ -752,15 +754,6 @@ Atto normativo di base UE
 
 Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con
 date di pubblicazione
-
-65. Decisione
-2011/163/UE
-
-Decisione 2011/163/UE della Commissione, del 16 marzo 2011,
-relativa all’approvazione dei piani presentati da paesi terzi a norma
-dell’articolo 29 della direttiva 96/23/CE del Consiglio, GU L 70 del
-17.3.2011, pag. 40; modificata da ultimo dalla decisione di esecuzione
-(UE) 2019/525, GU L 86 del 28.3.2019, pag. 72.
 
 66. Decisione di
 esecuzione
@@ -832,6 +825,15 @@ del 15.10.2013, pag. 38; modificata da ultimo dalla decisione
 di esecuzione (UE) 2019/1895, GU L 291 del 12.11.2019, pag. 54.
 
 73. a 77 ...
+78. Regolamento di
+esecuzione (UE)
+2015/262
+
+Regolamento di esecuzione (UE) 2015/262 della Commissione, del
+17 febbraio 2015, recante disposizioni a norma delle direttive
+90/427/CEE e 2009/156/CE del Consiglio per quanto riguarda i
+metodi di identificazione degli equidi (regolamento sul passaporto
+equino), versione della GU L 59 del 3.3.2015, pag. 1.
 
 11
 
@@ -843,16 +845,6 @@ Atto normativo di base UE
 
 Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con
 date di pubblicazione
-
-78. Regolamento di
-esecuzione (UE)
-2015/262
-
-Regolamento di esecuzione (UE) 2015/262 della Commissione, del
-17 febbraio 2015, recante disposizioni a norma delle direttive
-90/427/CEE e 2009/156/CE del Consiglio per quanto riguarda i
-metodi di identificazione degli equidi (regolamento sul passaporto
-equino), versione della GU L 59 del 3.3.2015, pag. 1.
 
 79. Decisione di
 esecuzione (UE)
@@ -915,6 +907,8 @@ del 3.2.2017, pag. 21.
 esecuzione (UE)
 2018/320
 
+87. ...
+
 12
 
 Decisione di esecuzione (UE) 2018/320 della Commissione, del
@@ -928,21 +922,15 @@ del 2.12.2019, pag. 35.
 Importazione, transito ed esportazione di animali
 e prodotti animali nel traffico con Paesi terzi. O del DFI
 
-Atto normativo di base UE
-
 916.443.106
 
-Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con
-date di pubblicazione
-
-87. ...
 88. Regolamento
 Regolamento di esecuzione (UE) 2018/659 della Commissione, del
 di esecuzione (UE) 12 aprile 2018, relativo alle condizioni per l’introduzione nell’Unione
 2018/659
 di equidi vivi e di sperma, ovuli ed embrioni di equidi, GU L 110 del
 30.4.2018, pag. 1; modificato da ultimo dal regolamento di esecuzione
-(UE) 2020/485, GU L 103 del 3.4.2020, pag 10.
+(UE) 2020/581, GU L 133 del 28.4.2020, pag. 52.
 89. Decisione di
 esecuzione (UE)
 2019/294
