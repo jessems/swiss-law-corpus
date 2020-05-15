@@ -4,8 +4,8 @@ sr: "916.443.102.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/28"
 title: "Ordinanza dell'USAV del 16 gennaio 2020 che istituisce provvedimenti per evitare l'introduzione dell'influenza aviaria da taluni Stati membri dell'Unione europea"
 lang: "it"
-version: "2020-05-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/28/20200508/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-28-20200508-it-pdf-a.pdf"
+version: "2020-05-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/28/20200516/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-28-20200516-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza dell’USAV
 che istituisce provvedimenti per evitare l’introduzione
 dell’influenza aviaria da taluni Stati membri
 dell’Unione europea
-del 16 gennaio 2020 (Stato 8 maggio 2020)
+del 16 gennaio 2020 (Stato 16 maggio 2020)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 visto l’articolo 24 capoverso 3 lettera a della legge del 1° luglio 19661
@@ -126,8 +126,8 @@ Decisione di esecuzione Decisione di esecuzione (UE) 2020/47 della Commissione d
 20 gennaio 2020 relativa a misure di protezione contro l’influenza
 aviaria ad alta patogenicità del sottotipo H5N8 in alcuni Stati
 membri, GU L 16 del 21.1.2020, pag. 31; modificata da ultimo dalla
-decisione di esecuzione (UE) 2020/604, GU L 139 del 4.5.2020,
-pag. 67.
+decisione di esecuzione (UE) 2020/627, GU L 146 dell’8.5.2020,
+pag. 4.
 
 L’allegato della decisione di esecuzione (UE) 2020/47 elenca le zone di protezione e
 le zone di sorveglianza come segue:
@@ -145,13 +145,14 @@ Stati membri dell’UE colpiti
 
 Nei seguenti Stati membri dell’UE vi sono zone di protezione e zone di sorveglianza
 secondo la decisione di esecuzione (UE) 2020/47:
-Polonia
+Germania
+Romania
 Ungheria
 
 6
 
-Nuovo testo giusta il n. I dell’O dell’USAV del 6 mag. 2020, in vigore dall’8 mag. 2020
-(RU 2020 1495).
+Nuovo testo giusta il n. I dell’O dell’USAV del 14 mag. 2020, in vigore dal 16 mag. 2020
+(RU 2020 1597).
 
 3
 
