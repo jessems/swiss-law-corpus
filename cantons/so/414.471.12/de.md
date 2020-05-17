@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "414.471.12"
 title: "Reglement über die Fachmaturitäten"
 lang: "de"
-version: "2013-08-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/414.471.12/versions/4054/show_as_json"
+version: "2020-05-18"
+source: "https://bgs.so.ch/api/de/texts_of_law/414.471.12/versions/4935/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16388"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement über die Fachmaturitäten
 
-Vom 26.06.2007 (Stand 01.08.2013)
+Vom 26.06.2007 (Stand 18.05.2020)
 
 Das Departement für Bildung und Kultur des Kantons Solothurn
 
@@ -199,6 +199,15 @@ verfügt:
 
 <sup>3</sup> …\*
 
+# 5<sup>bis</sup>. Spezialbestimmung zur Fachmaturität 2020\*
+
+###### § 22<sup>bis</sup>\* Fachmaturitätsarbeit im Schuljahr 2019/2020 in den Berufsfeldern Gesundheit und Soziale Arbeit
+
+<sup>1</sup> In Abweichung zu den § 11 Absatz 2 und § 12 Absatz 4 gilt:
+
+- a) Auf die mündliche Präsentation der Fachmaturitätsarbeit wird verzichtet;
+- b) Die Gesamtnote der Fachmaturitätsarbeit entspricht der Bewertung der schriftlichen Arbeit.
+
 # 6. Schlussbestimmung
 
 ###### § 23 Inkrafttreten
@@ -238,6 +247,8 @@ GS 102, 166
 | 19.11.2012 | 01.08.2013 | § 19 | Sachüberschrift geändert | GS 2012, 77 |
 | 19.11.2012 | 01.08.2013 | § 19 Abs. 1 | geändert | GS 2012, 77 |
 | 19.11.2012 | 01.08.2013 | § 19 Abs. 2 | geändert | GS 2012, 77 |
+| 18.05.2020 | 18.05.2020 | Titel 5<sup>bis</sup>. | eingefügt | GS 2020, 25 |
+| 18.05.2020 | 18.05.2020 | § 22<sup>bis</sup> | eingefügt | GS 2020, 25 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -268,6 +279,8 @@ GS 102, 166
 | § 19 Abs. 1 | 19.11.2012 | 01.08.2013 | geändert | GS 2012, 77 |
 | § 19 Abs. 2 | 19.11.2012 | 01.08.2013 | geändert | GS 2012, 77 |
 | § 22 Abs. 3 | 11.03.2009 | 01.01.2009 | aufgehoben | - |
+| Titel 5<sup>bis</sup>. | 18.05.2020 | 18.05.2020 | eingefügt | GS 2020, 25 |
+| § 22<sup>bis</sup> | 18.05.2020 | 18.05.2020 | eingefügt | GS 2020, 25 |
 
 [^1]: BGS 414.11.
 [^2]: Die Empfehlung kann unter folgender Adresse eingesehen werden: www.bbt.admin.ch.
