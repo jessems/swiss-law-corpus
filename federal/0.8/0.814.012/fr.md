@@ -4,8 +4,8 @@ sr: "0.814.012"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/619"
 title: "Accord de Paris du 12 décembre 2015 (Accord sur le climat)"
 lang: "fr"
-version: "2019-07-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/619/20190730/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-619-20190730-fr-pdf-a.pdf"
+version: "2020-05-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/619/20200518/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-619-20200518-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvé par l’Assemblée fédérale le 16 juin 20171
 Instrument de ratification déposé par la Suisse le 6 octobre 2017
 Entré en vigueur pour la Suisse le 5 novembre 2017
 
-(Etat le 30 juillet 2019)
+(Etat le 18 mai 2020)
 
 Les Parties au présent Accord,
 étant Parties à la Convention-cadre des Nations Unies sur les changements climatiques2, ci-après dénommée «la Convention»,
@@ -909,7 +909,7 @@ Accord.
 
 Climat. Ac. de Paris
 
-Champ d’application le 30 juillet 20193
+Champ d’application le 18 mai 20203
 États parties
 
 Ratification
@@ -1123,7 +1123,7 @@ Entrée en vigueur
 2017
 2018
 
-RO 2017 5735, 2018 3895, 2019 2463.
+RO 2017 5735, 2018 3895, 2019 2463, 2020 1873.
 Une version du champ d’application mise à jour est publiée sur le site Internet du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -1156,7 +1156,6 @@ El Salvador
 Espagne*
 Estonie
 Eswatini
-États-Unis*
 Éthiopie
 Fidji
 Finlande
@@ -1183,6 +1182,7 @@ Indonésie
 Irlande
 Islande
 Israël*
+Italie
 
 23 novembre
 21 avril
@@ -1203,7 +1203,6 @@ Israël*
 12 janvier
 4 novembre
 21 septembre
-3 septembre
 9 mars
 22 avril
 14 novembre
@@ -1230,6 +1229,7 @@ Israël*
 4 novembre
 21 septembre
 22 novembre
+11 novembre
 
 22
 
@@ -1254,7 +1254,6 @@ Entrée en vigueur
 2017
 2016
 2016
-2016
 2017
 2016
 2016
@@ -1271,6 +1270,7 @@ Entrée en vigueur
 2018
 2016
 2017
+2016
 2016
 2016
 2016
@@ -1301,7 +1301,6 @@ Entrée en vigueur
 11 février
 4 décembre
 4 novembre
-4 novembre
 8 avril
 4 novembre
 14 décembre
@@ -1328,6 +1327,7 @@ Entrée en vigueur
 4 décembre
 4 novembre
 22 décembre
+11 décembre
 
 2016
 2017
@@ -1348,7 +1348,6 @@ Entrée en vigueur
 2017
 2016
 2016
-2016
 2017
 2016
 2016
@@ -1365,6 +1364,7 @@ Entrée en vigueur
 2018
 2016
 2017
+2016
 2016
 2016
 2016
@@ -1384,17 +1384,18 @@ Climat. Ac. de Paris
 
 Ratification
 
-Italie
 Jamaïque
 Japon
 Jordanie
 Kazakhstan
 Kenya
+Kirghizistan
 Kiribati
 Koweït
 Laos
 Lesotho
 Lettonie
+Liban
 Libéria
 Liechtenstein
 Lituanie
@@ -1429,19 +1430,19 @@ Nouvelle-Zélande b
 Oman
 Ouganda
 Ouzbékistan
-Pakistan
 
-11 novembre
 10 avril
 8 novembre
 4 novembre
 6 décembre
 28 décembre
+18 février
 21 septembre
 23 avril
 7 septembre
 20 janvier
 16 mars
+5 février
 27 août
 20 septembre
 2 février
@@ -1476,21 +1477,21 @@ Pakistan
 22 mai
 21 septembre
 9 novembre
-10 novembre
 
 Entrée en vigueur
 
-2016
 2017
 2016
 2016
 2016
 2016
+2020
 2016
 2018
 2016
 2017
 2017
+2020
 2018
 2017
 2017
@@ -1525,19 +1526,19 @@ Entrée en vigueur
 2019
 2016
 2018
-2016
 
-11 décembre
 10 mai
 8 décembre
 4 décembre
 5 janvier
 27 janvier
+19 mars
 4 novembre
 23 mai
 4 novembre
 19 février
 15 avril
+6 mars
 26 septembre
 20 octobre
 4 mars
@@ -1572,19 +1573,19 @@ Entrée en vigueur
 21 juin
 4 novembre
 9 décembre
-10 décembre
 
-2016
 2017
 2016
 2016
 2017
 2017
+2020
 2016
 2018
 2016
 2017
 2017
+2020
 2018
 2017
 2017
@@ -1619,7 +1620,6 @@ Entrée en vigueur
 2019
 2016
 2018
-2016
 23
 
 0.814.012
@@ -1630,6 +1630,7 @@ Protection de l’équilibre écologique
 
 Ratification
 
+Pakistan
 Palaos
 Palestine
 Panama
@@ -1646,6 +1647,7 @@ République dominicaine
 République tchèque
 Roumanie
 Royaume-Uni
+Russie*
 Rwanda
 Saint-Kitts-et-Nevis
 Saint-Marin
@@ -1674,9 +1676,8 @@ Thaïlande
 Timor-Leste
 Togo
 Tonga
-Trinité-et-Tobago
-Tunisie
 
+10 novembre
 22 avril
 22 avril
 21 septembre
@@ -1693,6 +1694,7 @@ Tunisie
 5 octobre
 1er juin
 18 novembre
+7 octobre
 6 octobre
 22 avril
 26 septembre
@@ -1721,8 +1723,6 @@ Tunisie
 16 août
 28 juin
 21 septembre
-22 février
-10 février
 
 24
 
@@ -1733,17 +1733,19 @@ Entrée en vigueur
 2016
 2016
 2016
-2017
-2016
-2017
-2016
 2016
 2017
 2016
 2017
+2016
+2016
+2017
+2016
+2017
 2017
 2017
 2016
+2019
 2016
 2016
 2018
@@ -1772,9 +1774,8 @@ Entrée en vigueur
 2017
 2017
 2016
-2018
-2017
 
+10 décembre
 4 novembre
 4 novembre
 4 novembre
@@ -1791,6 +1792,7 @@ Entrée en vigueur
 4 novembre
 1er juillet
 18 décembre
+6 novembre
 5 novembre
 4 novembre
 26 octobre
@@ -1819,25 +1821,25 @@ Entrée en vigueur
 15 septembre
 28 juillet
 4 novembre
-24 mars
-12 mars
 
 2016
 2016
 2016
 2016
 2016
-2017
-2016
-2017
-2016
 2016
 2017
 2016
 2017
+2016
+2016
+2017
+2016
+2017
 2017
 2017
 2016
+2019
 2016
 2016
 2018
@@ -1866,8 +1868,6 @@ Entrée en vigueur
 2017
 2017
 2016
-2018
-2017
 
 0.814.012
 
@@ -1877,6 +1877,8 @@ Climat. Ac. de Paris
 
 Ratification
 
+Trinité-et-Tobago
+Tunisie
 Turkménistan
 Tuvalu*
 Ukraine
@@ -1888,6 +1890,8 @@ Vietnam
 Zambie
 Zimbabwe
 
+22 février
+10 février
 20 octobre
 22 avril
 19 septembre
@@ -1901,6 +1905,8 @@ Zimbabwe
 
 Entrée en vigueur
 
+2018
+2017
 2016
 2016
 2016
@@ -1912,6 +1918,8 @@ Entrée en vigueur
 2016
 2017
 
+24 mars
+12 mars
 19 novembre
 4 novembre
 4 novembre
@@ -1923,6 +1931,8 @@ Entrée en vigueur
 8 janvier
 6 septembre
 
+2018
+2017
 2016
 2016
 2016
