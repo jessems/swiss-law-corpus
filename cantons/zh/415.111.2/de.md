@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.111.2"
 title: "Reglement für die Wahl der Delegierten der Stände in die Organe und weitere Gremien der Universität Zürich"
 lang: "de"
-version: "2020-04-01"
-source: "https://www.lexfind.ch/tolv/185629/de"
+version: "2020-05-18"
+source: "https://www.lexfind.ch/tolv/188368/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32390"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ erlöschen das Wahlrecht und die Wählbarkeit.
 Verteilung auf die Organisationseinheiten richten sich nach den mass- Delegierter
 gebenden Regelungen für die entsprechenden Gremien.
 
-1. 4. 20 - 108
+1. 7. 20 - 109
 
 1
 
@@ -138,7 +138,7 @@ zurückzusenden. Ohne Wahlausweis ist die Stimme ungültig.
 3 Die Wahlzettel müssen spätestens am Wahltag bei der zuständigen
 Standesorganisation eintreffen.
 
-1. 4. 20 - 108
+1. 7. 20 - 109
 
 3
 
@@ -228,7 +228,7 @@ einer Ersatz- oder Neuwahl kann der Vorstand der Standesorganisation
 eine interimistische Vertretung bestimmen. Er informiert das betroffene
 Gremium sowie die Standesangehörigen darüber.
 
-1. 4. 20 - 108
+1. 7. 20 - 109
 
 5
 
@@ -260,8 +260,23 @@ Inkrafttreten
 
 Erste ordentliche Wahl
 
-§ 27. 1 Die erste ordentliche Wahl nach dem vorliegenden Reglement erfolgt im Juni 2020.
-2 Bis dahin bleiben die bisherigen Amtsinhaberinnen und Amtsinhaber im Amt. Ersatzwahlen erfolgen nach bisherigem Recht.
+§ 27.5 1 Die erste ordentliche Wahl nach dem vorliegenden Reglement erfolgt im Juni 2020.
+2 In Abweichung von Abs. 1 werden im Juni 2021 erstmals nach diesem Reglement gewählt:
+a. die Vertreterinnen und Vertreter des Standes der fortgeschrittenen
+Forschenden und Lehrenden in die Organe und Gremien der Institute,
+b. die Vertreterinnen und Vertreter aller Stände in die Organe und Gremien der Fachbereiche der Medizinischen Fakultät.
+3 Bis dahin bleiben die bisherigen Amtsinhaberinnen und Amtsinhaber im Amt. Ersatzwahlen erfolgen nach bisherigem Recht.
+
+6
+
+Wahlreglement
+
+415.111.2
+
+4 Bis zur ersten ordentlichen Wahl nach diesem Reglement sind die
+bisherigen Delegierten des administrativen und technischen Personals
+wie Ständevertreterinnen und -vertreter zur Mitbestimmung berechtigt,
+wenn sie in einem Organ oder Gremium bereits vorher vertreten waren.
 
 1
 
@@ -269,6 +284,10 @@ OS 75, 148; Begründung siehe ABl 2020-01-17.
 Inkrafttreten: 1. April 2020.
 3 LS 175.2.
 4 LS 415.11.
+5 Fassung gemäss B vom 18. Mai 2020 (OS 75, 275; ABl 2020-05-22). In Kraft seit
+18. Mai 2020.
 2
 
-6
+1. 7. 20 - 109
+
+7
