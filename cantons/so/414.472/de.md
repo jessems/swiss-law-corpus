@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "414.472"
 title: "Reglement über die gymnasialen Maturitätsprüfungen"
 lang: "de"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/81272/de"
+version: "2020-05-18"
+source: "https://www.lexfind.ch/tolv/188308/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16459"
 format: "pdf"
 ---
@@ -12,36 +12,43 @@ format: "pdf"
 414.472
 Reglement über die gymnasialen
 Maturitätsprüfungen
-Vom 1. Juli 2013 (Stand 1. August 2018)
+Vom 1. Juli 2013 (Stand 18. Mai 2020)
 
 Das Departement für Bildung und Kultur des Kantons Solothurn
-gestützt auf § 10 des Mittelschulgesetzes vom 29. Juni 2005 1)
+gestützt auf § 10 des Mittelschulgesetzes vom 29. Juni 20051)
 erlässt:
 
 1. Organisatorisches
 § 1
 Organisation
-1
 Die Schulleitung ist für die Gesamtorganisation der Maturitätsprüfungen
 zuständig.
+
+1
+
 § 2
 Zeitpunkt
-1
 Die Maturitätsprüfungen finden vor den Sommerferien des letzten Schuljahres statt.
 2
 …*
+
+1
+
 § 3
 Zulassung
-1
 Zur Maturitätsprüfung wird zugelassen, wer die Schule mindestens während des letzten Jahres besucht und eine Maturaarbeit verfasst hat.
 2
 Wer zweimal eine Maturitätsprüfung nicht bestanden hat, wird zu keiner
 weiteren Maturitätsprüfung zugelassen.
+
+1
+
 § 4
 Information über das Prüfungsverfahren
-1
 Die Fachlehrperson orientiert die Schüler und Schülerinnen spätestens
 zwei Monate vor einer Prüfung über das Prüfungsverfahren.
+1
+
 § 5
 Verhinderung
 1
@@ -50,7 +57,8 @@ nicht ablegen können, haben ein Arztzeugnis vorzulegen und werden zu
 einer Nachprüfung aufgeboten. Nachträgliche Krankmeldungen werden
 nicht berücksichtigt.
 2
-Die Schüler und Schülerinnen sind vor Beginn der Prüfung über diese Bestimmung schriftlich in Kenntnis zu setzen.
+Die Schüler und Schülerinnen sind vor Beginn der Prüfung über diese
+Bestimmung schriftlich in Kenntnis zu setzen.
 
 1)
 
@@ -64,7 +72,6 @@ GS 2013, 24
 2. Maturitätsprüfungen
 § 6
 Massgebende Leistungen für die Maturität
-1
 Für das Bestehen der Maturität entscheiden die Leistungen in
 a)
 den zehn Grundlagenfächern;
@@ -74,9 +81,11 @@ c)
 dem gewählten Ergänzungsfach;
 d)
 der Maturaarbeit.
+
+1
+
 § 7
 Prüfungsfächer und Prüfungsart
-1
 Die Grundlagenfächer werden wie folgt geprüft:
 a)*
 Deutsch (Erstsprache): schriftlich und mündlich;
@@ -101,6 +110,9 @@ mündlich-praktisch geprüft.
 …*
 4
 …*
+
+1
+
 § 8
 Prüfungsaufgaben
 1
@@ -113,20 +125,25 @@ der Regel von den unterrichtenden Fachlehrpersonen erarbeitet und unter
 Beizug von Fachexperten und Fachexpertinnen durchgeführt.
 § 9
 Schriftliche Prüfungen
-1
-Die schriftlichen Prüfungen dauern im Grundlagenfach Deutsch vier Stunden, in den Grundlagenfächern Geschichte und Physik sowie im Schwerpunktfach Bildnerisches Gestalten zwei Stunden. In allen übrigen Fächern
-dauern die schriftlichen Prüfungen drei Stunden.
+Die schriftlichen Prüfungen dauern im Grundlagenfach Deutsch vier
+Stunden, in den Grundlagenfächern Geschichte und Physik sowie im
+Schwerpunktfach Bildnerisches Gestalten zwei Stunden. In allen übrigen
+Fächern dauern die schriftlichen Prüfungen drei Stunden.
 *
 2
 Die erlaubten Hilfsmittel werden von der Mittelschulkonferenz in den
 kantonalen fachlichen Rahmenvorgaben festgelegt.
+
+1
+
 § 10
 Mündliche Prüfungen
-1
 Die mündliche Prüfung dauert pro Schüler oder Schülerin 15 Minuten.
 2
 Die erlaubten Hilfsmittel werden von den Fachschaften in Absprache mit
 der Schulleitung festgelegt.
+1
+
 2
 
 414.472
@@ -140,7 +157,7 @@ Mündlich-praktische Prüfungen
 Im Schwerpunktfach Musik dauert die mündlich-praktische Prüfung 30
 Minuten. Der praktische Teil der Prüfung besteht aus einem Instrumentalvortrag oder Sologesang.
 2
-Im Schwerpunktfach Bildnerisches Gestalten dauert die mündlich-praktische Prüfung sechs Stunden und die mündliche Prüfung 15 Minuten.*
+Im Schwerpunktfach Bildnerisches Gestalten dauert die mündlichpraktische Prüfung sechs Stunden und die mündliche Prüfung 15 Minuten.*
 3
 Der Fachexperte oder die Fachexpertin hält den Verlauf der mündlichen
 Prüfung sowie des Instrumentalvortrags oder Sologesangs beziehungsweise der Präsentation der Arbeiten schriftlich fest.
@@ -148,11 +165,12 @@ Prüfung sowie des Instrumentalvortrags oder Sologesangs beziehungsweise der Pr�
 3. Bewerten und Berechnen der Leistungen
 § 12
 Maturitätsnoten
-1
 Für die Maturitätsnoten zählen die Erfahrungsnoten und die Prüfungsnoten.
 2
 Die Maturaarbeit wird aufgrund des Arbeitsprozesses, der schriftlichen
 Arbeit und deren Präsentation bewertet.
+1
+
 § 13
 Erfahrungsnoten
 1
@@ -164,54 +182,56 @@ Im Grundlagenfach Musik entspricht die Erfahrungsnote dem auf
 halbe und ganze Noten gerundeten arithmetischen Mittel aus der
 letzten Zeugnisnote im Fach Musik und der Note im Instrumentalunterricht.
 c)
-Im Schwerpunktfach Musik entspricht die Erfahrungsnote dem arithmetischen Mittel aus der letzten Zeugnisnote im Fach Musik und der
-Note im Instrumentalunterricht.
+Im Schwerpunktfach Musik entspricht die Erfahrungsnote dem
+arithmetischen Mittel aus der letzten Zeugnisnote im Fach Musik
+und der Note im Instrumentalunterricht.
 2
 Für die Ermittlung der Erfahrungsnoten von Schülerinnen und Schülern,
 welche im Verlauf des dritten Ausbildungsjahres aus einer anderen Schule
 übertreten, kann die Schulleitung eine Sonderregelung treffen.
 § 14
 Bewerten der schriftlichen Prüfungsarbeiten
-1
 Die Fachlehrpersonen korrigieren und bewerten die Prüfungsarbeiten. Sie
 sind verantwortlich für eine einheitliche Korrektur und Bewertung im
 Team.
 2
 Die Schulleitung entscheidet im Bedarfsfall über die Zweitkorrektur durch
 Fachexperten oder Fachexpertinnen.
+1
+
+3
+
+414.472
 § 15
 
 Bewerten der mündlichen und der mündlich-praktischen Prüfungsleistungen
 1
-In allen Fällen, bei denen sich Fachlehrperson und Fachexperte oder Fachexpertin über die Bewertung bei den mündlichen und mündlich-praktischen Prüfungen nicht einigen können, entscheidet der Fachexperte oder
-die Fachexpertin.
-3
-
-414.472
+In allen Fällen, bei denen sich Fachlehrperson und Fachexperte oder Fachexpertin über die Bewertung bei den mündlichen und mündlichpraktischen Prüfungen nicht einigen können, entscheidet der Fachexperte
+oder die Fachexpertin.
 § 16
 Berechnen der Prüfungsnoten
-1
-Die Noten der schriftlichen, der mündlichen und der mündlich-praktischen Prüfungen werden in ganzen und halben Noten ausgedrückt. 6 ist
-die beste Note, 1 die schlechteste.
+Die Noten der schriftlichen, der mündlichen und der mündlichpraktischen Prüfungen werden in ganzen und halben Noten ausgedrückt.
+6 ist die beste Note, 1 die schlechteste.
 2
 Die Prüfungsnote eines Fachs entspricht dem arithmetischen Mittel der
 Noten der schriftlichen und der mündlichen oder der mündlich-praktischen
 Prüfung. Die Note wird nicht gerundet.
 3
 Wird nur schriftlich oder mündlich geprüft, zählt die Note als Prüfungsnote.
+1
+
 § 17
 Berechnen der Maturitätsnoten
-1
 Die Maturitätsnote in Fächern mit Prüfung entspricht dem auf halbe und
 ganze Noten gerundeten arithmetischen Mittel aus Prüfungsnote und Erfahrungsnote. Liegt es genau zwischen einer ganzen und einer halben
 Note, so wird aufgerundet.
 2
-In Fächern, in denen keine Prüfung abgelegt wird, entsprechen die Matu ritätsnoten den Erfahrungsnoten.
+In Fächern, in denen keine Prüfung abgelegt wird, entsprechen die Maturitätsnoten den Erfahrungsnoten.
+1
 
 4. Bestehen oder Nichtbestehen
 § 18
 Bestehen der Maturitätsprüfung
-1
 Die Maturitätsprüfung ist bestanden, wenn in den zwölf Maturitätsfächern und der Maturaarbeit
 a)
 nicht mehr als vier Noten unter 4 erteilt wurden; und
@@ -219,32 +239,36 @@ b)
 die doppelte Summe aller Notenabweichungen von 4 nach unten
 nicht grösser ist als die Summe aller Notenabweichungen von 4 nach
 oben.
+
+1
+
 § 19
 Unregelmässigkeiten und Verweigern der Leistung
-1
 Wer unerlaubte Hilfsmittel verwendet, sich anderweitig unerlaubte Vorteile verschafft oder sich weigert, eine verlangte bewertbare Prüfungsleistung zu erbringen, hat die Maturitätsprüfung nicht bestanden.
+
+1
+
 § 20
 Entscheid
-1
 Das zuständige Konrektorat verfügt den Entscheid der Maturitätskommission über Bestehen oder Nichtbestehen der Maturitätsprüfung in deren
 Namen.
+
+1
+
+4
+
+414.472
+
 § 21
 Maturitätsausweis
 1
 Form und Inhalt des Maturitätsausweises richten sich nach Artikel 20 der
 Verordnung vom 15. Februar 1995 über die Anerkennung von gymnasialen
-Maturitätsausweisen (Maturitäts-Anerkennungsverordnung, MAV) 1).
+Maturitätsausweisen (Maturitäts-Anerkennungsverordnung, MAV)1).
 2
 Zusätzlich im Maturitätsausweis aufgeführt wird das Thema der Maturaarbeit.
 3
 Auf Antrag der Schülerin oder des Schülers werden vollständig absolvierte fakultative Kurse im Maturitätsausweis eingetragen.
-1)
-
-4
-
-SR 413.11.
-
-414.472
 § 22
 Wiederholung
 1
@@ -272,19 +296,79 @@ Eine weitere Maturitätsarbeit kann verfasst werden, sofern die erste ungenügen
 5
 Die Schulleitung bestimmt die Prüfungsmodalitäten der Nachprüfungen.
 
+4bis. Spezialbestimmungen für die
+Maturitätsprüfungen im Schuljahr 2019/2020*
+§ 23bis* Leistungsnachweise im letzten Ausbildungsjahr
+In Abweichung von § 24 Absatz 2 des Reglements über Aufnahme, Zeugnisse, Promotion und Entlassung für die Maturitätsschulen des Kantons
+Solothurn (Promotionsreglement Maturitätsschulen) vom 30. März 19982)
+gilt für die Mindestanzahl an Bewertungen für die Beurteilung der Leistungen im letzten Ausbildungsjahr Folgendes:
+a)
+In Fächern, in denen die Mindestanzahl an Bewertungen bis zum
+13. März 2020 erreicht worden ist, wird keine weitere Leistungsbeurteilung durchgeführt;
+1
+
+1)
+2)
+
+SR 413.11.
+BGS 414.441.5.
+
+5
+
+414.472
+b)
+
+Für Schüler und Schülerinnen, welche eine Leistungsbeurteilung vor
+dem 13. März 2020 verpasst haben und infolge der Schulschliessung
+keine Nachprüfung absolvieren konnten, wird die Möglichkeit einer
+Nachprüfung angeboten. Die Nachprüfung erfolgt vor der Notenabgabe vom 12. Juni 2020;
+c)
+In Fächern, in denen die Mindestanzahl an Bewertungen bis zum
+13. März 2020 nicht erreicht worden ist, wird eine einzige Leistungsbeurteilung im Fernunterricht durchgeführt.
+2
+Für die Zeugnisnoten am Ende des Schuljahres 2019/2020 werden berücksichtigt:
+a)
+die bis zum 13. März 2020 erbrachten und beurteilten Leistungen;
+b)
+die während des Fernunterrichts bewertete Leistung, sofern diese
+die bisherigen Leistungen bestätigt oder verbessert.
+§ 23ter* Maturitätsprüfungen im Schuljahr 2019/2020
+In Abweichung zu den Bestimmungen dieses Reglements gilt für die Maturitätsprüfungen im Schuljahr 2019/2020 Folgendes:
+a)
+Es finden keine mündlichen und keine schriftlichen Maturitätsprüfungen statt.
+b)
+Die Maturitätsnoten werden in allen Fächern aufgrund der Leistungen im letzten Ausbildungsjahr, in dem das Fach unterrichtet wird,
+gesetzt. Die Maturitätsnote entspricht:
+1.
+in Fächern, die vorzeitig abgeschlossen wurden, der Zeugnisnote am Ende des entsprechenden Jahres;
+2.
+in Fächern, die bis zum Ende des Abschlussjahres unterrichtet
+werden, der Zeugnisnote im Abschlusszeugnis.
+c)
+Wer die Voraussetzungen für die Erteilung des Maturitätszeugnisses
+basierend auf den Maturitätsnoten gemäss Buchstabe b nicht erfüllt,
+erhält die Möglichkeit, die Maturitätsprüfung gemäss den Bestimmungen dieses Reglements zu absolvieren. Dabei gilt als Fehlversuch, wenn ein Kandidat oder eine Kandidatin
+1.
+die Prüfung nicht besteht;
+2.
+die Prüfung nicht absolviert.
+
+1
+
 5. Übergangsbestimmungen*
 § 24* Übergangsbestimmung
-1
 Die §§ 2, 7, 9 und 11 in der Fassung vom 1. Juli 2013 gelten im Schuljahr
 2018/2019 noch für die vierten Klassen des Gymnasiums.
 2
 Die §§ 2, 7, 9 und 11 in der Fassung vom 1. Juli 2013 gelten im Schuljahr
 2019/2020 noch für Schüler und Schülerinnen, die das letzte Schuljahr wiederholen müssen (§ 22), und für Schüler und Schülerinnen, die eine Nachprüfung absolvieren (§ 23).
+1
+
 Beschlossen vom Departement für Bildung und Kultur am 1. Juli 2013.
 Inkrafttreten am 1. August 2013.
 Publiziert im Amtblatt vom 5. Juli 2013.
 
-5
+6
 
 414.472
 * Änderungstabelle - Nach Beschluss
@@ -301,8 +385,9 @@ Beschluss
 27.03.2018
 27.03.2018
 27.03.2018
-
-6
+18.05.2020
+18.05.2020
+18.05.2020
 
 Inkrafttreten
 01.08.2018
@@ -317,6 +402,9 @@ Inkrafttreten
 01.08.2018
 01.08.2018
 01.08.2018
+18.05.2020
+18.05.2020
+18.05.2020
 
 Element
 § 2 Abs. 2
@@ -331,6 +419,9 @@ Element
 § 11 Abs. 2
 Titel 5.
 § 24
+Titel 4bis.
+§ 23bis
+§ 23ter
 
 Änderung
 aufgehoben
@@ -343,6 +434,9 @@ aufgehoben
 aufgehoben
 geändert
 geändert
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 
@@ -359,6 +453,11 @@ GS 2018, 6
 GS 2018, 6
 GS 2018, 6
 GS 2018, 6
+GS 2020, 24
+GS 2020, 24
+GS 2020, 24
+
+7
 
 414.472
 * Änderungstabelle - Nach Artikel
@@ -373,8 +472,13 @@ Element
 § 7 Abs. 4
 § 9 Abs. 1
 § 11 Abs. 2
+Titel 4bis.
+§ 23bis
+§ 23ter
 Titel 5.
 § 24
+
+8
 
 Beschluss
 27.03.2018
@@ -387,6 +491,9 @@ Beschluss
 27.03.2018
 27.03.2018
 27.03.2018
+18.05.2020
+18.05.2020
+18.05.2020
 27.03.2018
 27.03.2018
 
@@ -401,6 +508,9 @@ Inkrafttreten
 01.08.2018
 01.08.2018
 01.08.2018
+18.05.2020
+18.05.2020
+18.05.2020
 01.08.2018
 01.08.2018
 
@@ -417,6 +527,9 @@ geändert
 geändert
 eingefügt
 eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 GS Fundstelle
 GS 2018, 6
@@ -429,7 +542,8 @@ GS 2018, 6
 GS 2018, 6
 GS 2018, 6
 GS 2018, 6
+GS 2020, 24
+GS 2020, 24
+GS 2020, 24
 GS 2018, 6
 GS 2018, 6
-
-7
