@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "416.113.1"
 title: "Reglement über die Berufsmaturität"
 lang: "de"
-version: "2015-08-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/416.113.1/versions/4383/show_as_json"
+version: "2020-05-18"
+source: "https://bgs.so.ch/api/de/texts_of_law/416.113.1/versions/4932/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16466"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement über die Berufsmaturität
 
-Vom 05.06.2013 (Stand 01.08.2015)
+Vom 05.06.2013 (Stand 18.05.2020)
 
 Das Departement für Bildung und Kultur des Kantons Solothurn
 
@@ -201,13 +201,28 @@ erlässt:
 
 <sup>2</sup> Sie findet in der Regel frühestens nach einem und spätestens nach drei Jahren an der gleichen Schule statt, an welcher die erste Prüfung absolviert wurde.
 
+# 4<sup>bis</sup>. Spezialbestimmungen für die Berufsmaturitätsprüfungen im Schuljahr 2019/2020\*
+
+###### § 25<sup>bis</sup>\* Berufsmaturitätsprüfungen
+
+<sup>1</sup> Im Schuljahr 2019/2020 finden keine Abschlussprüfungen statt.
+
+<sup>2</sup> Für die Berechnung der Noten, das Erteilen des Berufsmaturitätszeugnisses sowie für die Möglichkeit, eine Prüfung zu absolvieren, gelten die Artikel 1 - 8 der Verordnung vom 29. April 2020 über die Durchführung der kantonalen Prüfungen 2020 der eidgenössischen Berufsmaturität und die Promotion angesichts der Pandemie des Coronavirus (COVID-19-Verordnung kantonale Berufsmaturitätsprüfungen)[^10].
+
+<sup>3</sup> Für die Berechnung einer Semesterzeugnisnote müssen mindestens zwei Noten vorliegen. Noten aus dem Fernunterricht werden für die Berechnung der Semesterzeugnisnote im zweiten Semester 2019/2020 berücksichtigt. Falls die Semesternote des zweiten Semesters mit den Noten aus dem Fernunterricht schlechter ist als die Note des ersten Semesters oder falls keine Note für das zweite Semester gesetzt werden kann, wird diejenige des ersten Semesters für das zweite Semester übernommen.
+
+<sup>4</sup> Die Prüfungen für Schüler und Schülerinnen sowie für Repetierende, denen auf Grund der Noten oder infolge fehlender Erfahrungsnoten gemäss den Artikeln 3 - 7 der COVID-19-Verordnung kantonale Berufsmaturitätsprüfungen[^11] das Berufsmaturitätszeugnis nicht erteilt werden kann, finden bis spätestens 14. August 2020 statt. Dabei gilt als Fehlversuch, wenn ein Kandidat oder eine Kandidatin
+
+- 1. die Prüfung nicht besteht;
+- 2. die Prüfung nicht absolviert.
+
 # 5. Übergangsbestimmung
 
 ###### § 26 Übergangsbestimmung
 
 <sup>1</sup> Die §§ 12–25 gelten für die Lehrgänge, welche ab dem 1. August 2015 beginnen.
 
-<sup>2</sup> Für die Lehrgänge, welche vor dem 1. August 2015 beginnen, gelten noch die §§ 1 Absätze 1 und 2, 2, 7, 14 Absätze 1 und 2 sowie 15–28 der alten Verordnung über die Berufsmaturität vom 7. Juli 2000[^10].
+<sup>2</sup> Für die Lehrgänge, welche vor dem 1. August 2015 beginnen, gelten noch die §§ 1 Absätze 1 und 2, 2, 7, 14 Absätze 1 und 2 sowie 15–28 der alten Verordnung über die Berufsmaturität vom 7. Juli 2000[^12].
 
 Beschlossen vom Departement für Bildung und Kultur am 5. Juni 2013.
 
@@ -226,6 +241,8 @@ GS 2013, 21
 | 31.03.2015 | 01.08.2015 | § 3 Abs. 3 | eingefügt | GS 2015, 14 |
 | 31.03.2015 | 01.08.2015 | § 10 Abs. 2 | geändert | GS 2015, 14 |
 | 31.03.2015 | 01.08.2015 | § 10 Abs. 2<sup>bis</sup> | eingefügt | GS 2015, 14 |
+| 18.05.2020 | 18.05.2020 | Titel 4<sup>bis</sup>. | eingefügt | GS 2020, 23 |
+| 18.05.2020 | 18.05.2020 | § 25<sup>bis</sup> | eingefügt | GS 2020, 23 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -236,6 +253,8 @@ GS 2013, 21
 | § 3 Abs. 3 | 31.03.2015 | 01.08.2015 | eingefügt | GS 2015, 14 |
 | § 10 Abs. 2 | 31.03.2015 | 01.08.2015 | geändert | GS 2015, 14 |
 | § 10 Abs. 2<sup>bis</sup> | 31.03.2015 | 01.08.2015 | eingefügt | GS 2015, 14 |
+| Titel 4<sup>bis</sup>. | 18.05.2020 | 18.05.2020 | eingefügt | GS 2020, 23 |
+| § 25<sup>bis</sup> | 18.05.2020 | 18.05.2020 | eingefügt | GS 2020, 23 |
 
 [^1]: SR 412.103.1.
 [^2]: BGS 416.111.
@@ -246,4 +265,6 @@ GS 2013, 21
 [^7]: SR 412.103.1.
 [^8]: BGS 416.144.
 [^9]: SR 412.103.1.
-[^10]: BGS 416.113.
+[^10]: SR 412.103.2.
+[^11]: SR 412.103.2.
+[^12]: BGS 416.113.
