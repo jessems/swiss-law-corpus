@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "414.471.12"
 title: "Reglement über die Fachmaturitäten"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/80934/de"
+version: "2020-05-18"
+source: "https://www.lexfind.ch/tolv/188321/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16388"
 format: "pdf"
 ---
 
 414.471.12
 Reglement über die Fachmaturitäten
-Vom 26. Juni 2007 (Stand 1. August 2013)
+Vom 26. Juni 2007 (Stand 18. Mai 2020)
 
 Das Departement für Bildung und Kultur des Kantons Solothurn
 gestützt auf § 10 des Mittelschulgesetzes vom 25. Juni 2005 1)
@@ -125,13 +125,14 @@ Zulassung zur mündlichen Präsentation.
 2
 
 414.471.12
+3
+
 Wird die schriftliche Arbeit als ungenügend bewertet, kann sie in der von
 der Schule festgesetzten Frist verbessert werden. Die verbesserte Arbeit
 wird höchstens mit der Note 4 bewertet.
 4
 Für die Gesamtnote zählt die schriftliche Arbeit zu zwei Dritteln, die
 mündliche Präsentation zu einem Drittel.*
-3
 
 3. Berufsfeld Pädagogik
 § 13
@@ -190,14 +191,14 @@ www.bbt.admin.ch.
 3
 
 414.471.12
+3
+
 Wird die schriftliche Arbeit als ungenügend bewertet, kann sie in der von
 der Schule festgesetzten Frist verbessert werden. Die verbesserte Arbeit
 wird höchstens mit der Note 4 bewertet.
 4
 Für die Gesamtnote zählt die schriftliche Arbeit zu zwei Dritteln, die
 mündliche Präsentation zu einem Drittel.*
-3
-
 § 16
 Prüfungen
 1
@@ -284,6 +285,17 @@ Die Bewertung der mündlichen Präsentation der Fachmaturitätsarbeit ist
 nur im Rahmen der Gesamtnote anfechtbar.
 3
 …*
+
+5bis. Spezialbestimmung zur Fachmaturität 2020*
+§ 22bis* Fachmaturitätsarbeit im Schuljahr 2019/2020 in den Berufsfeldern
+Gesundheit und Soziale Arbeit
+1
+In Abweichung zu den § 11 Absatz 2 und § 12 Absatz 4 gilt:
+a)
+Auf die mündliche Präsentation der Fachmaturitätsarbeit wird verzichtet;
+b)
+Die Gesamtnote der Fachmaturitätsarbeit entspricht der Bewertung
+der schriftlichen Arbeit.
 
 6. Schlussbestimmung
 § 23
@@ -391,12 +403,18 @@ Element
 
 19.11.2012
 19.11.2012
+18.05.2020
+18.05.2020
 
 01.08.2013
 01.08.2013
+18.05.2020
+18.05.2020
 
 § 19 Abs. 1
 § 19 Abs. 2
+Titel 5bis.
+§ 22bis
 
 6
 
@@ -449,6 +467,8 @@ Sachüberschrift
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
 
 GS 2012, 77
 GS 2012, 77
@@ -459,6 +479,8 @@ GS 2012, 77
 GS 2012, 77
 GS 2012, 77
 GS 2012, 77
+GS 2020, 25
+GS 2020, 25
 
 414.471.12
 * Änderungstabelle - Nach Artikel
@@ -594,14 +616,20 @@ GS 2012, 77
 § 19 Abs. 1
 § 19 Abs. 2
 § 22 Abs. 3
+Titel 5bis.
+§ 22bis
 
 19.11.2012
 19.11.2012
 11.03.2009
+18.05.2020
+18.05.2020
 
 01.08.2013
 01.08.2013
 01.01.2009
+18.05.2020
+18.05.2020
 
 geändert
 Sachüberschrift
@@ -616,6 +644,8 @@ geändert
 geändert
 geändert
 aufgehoben
+eingefügt
+eingefügt
 
 GS 2012, 77
 GS 2012, 77
@@ -624,6 +654,7 @@ GS 2012, 77
 GS 2012, 77
 GS 2012, 77
 GS 2012, 77
--
+GS 2020, 25
+GS 2020, 25
 
 7
