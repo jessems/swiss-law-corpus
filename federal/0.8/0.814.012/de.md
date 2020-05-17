@@ -4,8 +4,8 @@ sr: "0.814.012"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/619"
 title: "Übereinkommen von Paris vom 12. Dezember 2015 (Klimaübereinkommen)"
 lang: "de"
-version: "2019-07-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/619/20190730/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-619-20190730-de-pdf-a.pdf"
+version: "2020-05-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/619/20200518/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-619-20200518-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Von der Bundesversammlung genehmigt am 16. Juni 20171
 Ratifikationsurkunde von der Schweiz hinterlegt am 6. Oktober 2017
 In Kraft getreten für die Schweiz am 5. November 2017
 
-(Stand am 30. Juli 2019)
+(Stand am 18. Mai 2020)
 
 Die Vertragsparteien dieses Übereinkommens,
 als Vertragsparteien des Rahmenübereinkommens der Vereinten Nationen über
@@ -907,7 +907,7 @@ Zu Urkunde dessen haben die hierzu gehörig befugten Unterzeichneten dieses Übe
 
 Klimaübereinkommen von Paris
 
-Geltungsbereich am 30. Juli 20193
+Geltungsbereich am 18. Mai 20203
 Vertragsstaaten
 
 Ratifikation
@@ -954,7 +954,6 @@ Dänemark a
 Deutschland
 Dominica
 Dominikanische Republik
-Dschibuti
 
 15. Februar
 2017
@@ -1016,7 +1015,6 @@ Dschibuti
 2016
 21. September 2016
 21. September 2017
-11. November 2016
 
 17. März
 2017
@@ -1071,11 +1069,12 @@ Dschibuti
 4. November 2016
 21. Oktober
 2017
-11. Dezember 2016
 
 3
 
-AS 2017 5735, 2018 3895 und 2019 2463. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2017 5735, 2018 3895, 2019 2463, 2020 1873.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
 
 23
 
@@ -1089,6 +1088,7 @@ Ratifikation
 
 Inkrafttreten
 
+Dschibuti
 Ecuador
 El Salvador
 Estland
@@ -1125,6 +1125,7 @@ Kap Verde
 Kasachstan
 Katar
 Kenia
+Kirgisistan
 Kiribati
 Kolumbien
 Komoren
@@ -1133,9 +1134,8 @@ Kongo (Kinshasa)
 Korea (Nord-)
 Korea (Süd-)
 Kroatien
-Kuba
-Kuwait
 
+11. November 2016
 20. September 2017
 27. März
 2017
@@ -1190,6 +1190,8 @@ Kuwait
 23. Juni
 2017
 28. Dezember 2016
+18. Februar
+2020
 21. September 2016
 12. Juli
 2018
@@ -1202,10 +1204,8 @@ Kuwait
 3. November 2016
 24. Mai
 2017
-28. Dezember 2016
-23. April
-2018
 
+11. Dezember 2016
 20. Oktober
 2017
 26. April
@@ -1253,6 +1253,8 @@ Kuwait
 2017
 27. Januar
 2017
+19. März
+2020
 4. November 2016
 11. August
 2018
@@ -1265,10 +1267,6 @@ Kuwait
 3. Dezember 2016
 23. Juni
 2017
-27. Januar
-2017
-23. Mai
-2018
 
 24
 
@@ -1282,9 +1280,12 @@ Ratifikation
 
 Inkrafttreten
 
+Kuba
+Kuwait
 Laos
 Lesotho
 Lettland
+Libanon
 Liberia
 Liechtenstein
 Litauen
@@ -1325,15 +1326,17 @@ Palau
 Palästina
 Panama
 Papua-Neuguinea
-Paraguay
-Peru
-Philippinen*
 
+28. Dezember 2016
+23. April
+2018
 7. September 2016
 20. Januar
 2017
 16. März
 2017
+5. Februar
+2020
 27. August
 2018
 20. September 2017
@@ -1398,18 +1401,18 @@ Philippinen*
 2016
 21. September 2016
 21. September 2016
-14. Oktober
-2016
-25. Juli
-2016
-23. März
-2017
 
+27. Januar
+2017
+23. Mai
+2018
 4. November 2016
 19. Februar
 2017
 15. April
 2017
+6. März
+2020
 26. September 2018
 20. Oktober
 2017
@@ -1462,10 +1465,6 @@ Philippinen*
 4. November 2016
 4. November 2016
 4. November 2016
-13. November 2016
-4. November 2016
-22. April
-2017
 25
 
 0.814.012
@@ -1478,10 +1477,14 @@ Ratifikation
 
 Inkrafttreten
 
+Paraguay
+Peru
+Philippinen*
 Polen*
 Portugal
 Ruanda
 Rumänien
+Russland*
 Salomoninseln*
 Sambia
 Samoa
@@ -1520,11 +1523,13 @@ Tschechische Republik
 Tunesien
 Turkmenistan
 Tuvalu*
-Uganda
-Ukraine
-Ungarn
-Uruguay
 
+14. Oktober
+2016
+25. Juli
+2016
+23. März
+2017
 7. Oktober
 2016
 5. Oktober
@@ -1533,6 +1538,8 @@ Uruguay
 2016
 1. Juni
 2017
+7. Oktober
+2019
 21. September 2016
 9. Dezember 2016
 22. April
@@ -1595,18 +1602,17 @@ Uruguay
 2016
 22. April
 2016
-21. September 2016
-19. September 2016
-5. Oktober
-2016
-19. Oktober
-2016
 
+13. November 2016
+4. November 2016
+22. April
+2017
 6. November 2016
 4. November 2016
 5. November 2016
 1. Juli
 2017
+6. November 2019
 4. November 2016
 8. Januar
 2017
@@ -1657,10 +1663,6 @@ Uruguay
 2017
 19. November 2016
 4. November 2016
-4. November 2016
-4. November 2016
-4. November 2016
-18. November 2016
 
 26
 
@@ -1674,22 +1676,30 @@ Ratifikation
 
 Inkrafttreten
 
+Uganda
+Ukraine
+Ungarn
+Uruguay
 Usbekistan
 Vanuatu*
 Venezuela
 Vereinigte Arabische Emirate
-Vereinigte Staaten*
 Vereinigtes Königreich
 Vietnam
 Zentralafrikanische Republik
 Zypern
 
+21. September 2016
+19. September 2016
+5. Oktober
+2016
+19. Oktober
+2016
 9. November 2018
 21. September 2016
 21. Juli
 2017
 21. September 2016
-3. September 2016
 18. November 2016
 3. November 2016
 11. Oktober
@@ -1697,11 +1707,14 @@ Zypern
 4. Januar
 2017
 
+4. November 2016
+4. November 2016
+4. November 2016
+18. November 2016
 9. Dezember 2018
 4. November 2016
 20. August
 2017
-4. November 2016
 4. November 2016
 18. Dezember 2016
 3. Dezember 2016
@@ -1710,9 +1723,11 @@ Zypern
 2017
 
 * Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht.
-Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003
-Bern bezogen werden.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internetseite der Vereinten Nationen:
+http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations
+Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge,
+3003 Bern, bezogen werden.
 a Das Abkommen gilt nicht für Groenland.
 b Das Abkommen gilt nicht für Tokelau.
 c Für den europäischen Teil der Niederlande.

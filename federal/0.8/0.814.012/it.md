@@ -4,8 +4,8 @@ sr: "0.814.012"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/619"
 title: "Accordo di Parigi del 12 dicembre 2015 (Accordo sul clima)"
 lang: "it"
-version: "2019-07-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/619/20190730/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-619-20190730-it-pdf-a.pdf"
+version: "2020-05-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/619/20200518/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-619-20200518-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Approvato dall’Assemblea federale il 16 giugno 20171
 Ratificato con strumenti depositati dalla Svizzera il 6 ottobre 2017
 Entrato in vigore per la Svizzera il 5 novembre 2017
 
-(Stato 30 luglio 2019)
+(Stato 18 maggio 2020)
 
 Le Parti del presente Accordo,
 in qualità di Parti alla Convenzione quadro delle Nazioni Unite sui cambiamenti
@@ -896,7 +896,7 @@ In fede di che i sottoscritti, debitamente autorizzati a tal fine hanno firmato 
 
 Protezione dell’equilibrio ecologico
 
-Campo d’applicazione il 30 luglio 20193
+Campo d’applicazione il 18 maggio 20203
 Stati partecipanti
 
 Ratifica
@@ -1071,9 +1071,9 @@ Entrata in vigore
 11 agosto
 23 dicembre
 
-RU 2017 5735, 2018 3895, 2019 2463.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.dfae.admin.ch/trattati).
+RU 2017 5735, 2018 3895, 2019 2463 e 2020 1873.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (www.dfae.admin.ch/trattati).
 
 2017
 2016
@@ -1351,11 +1351,13 @@ Israele*
 Italia
 Kazakstan
 Kenya
+Kirghizistan
 Kiribati
 Kuwait
 Laos
 Lesotho
 Lettonia
+Libano
 Liberia
 Liechtenstein
 Lituania
@@ -1391,18 +1393,18 @@ Oman
 Paesi Bassi* c
 Pakistan
 Palau
-Palestina
-Panama
 
 22 novembre
 11 novembre
 6 dicembre
 28 dicembre
+18 febbraio
 21 settembre
 23 aprile
 7 settembre
 20 gennaio
 16 marzo
+5 febbraio
 27 agosto
 20 settembre
 2 febbraio
@@ -1438,8 +1440,6 @@ Panama
 28 luglio
 10 novembre
 22 aprile
-22 aprile
-21 settembre
 
 22
 
@@ -1449,11 +1449,13 @@ Entrata in vigore
 2016
 2016
 2016
+2020
 2016
 2018
 2016
 2017
 2017
+2020
 2018
 2017
 2017
@@ -1489,18 +1491,18 @@ Entrata in vigore
 2017
 2016
 2016
-2016
-2016
 
 22 dicembre
 11 dicembre
 5 gennaio
 27 gennaio
+19 marzo
 4 novembre
 23 maggio
 4 novembre
 19 febbraio
 15 aprile
+6 marzo
 26 settembre
 20 ottobre
 4 marzo
@@ -1536,18 +1538,18 @@ Entrata in vigore
 27 agosto
 10 dicembre
 4 novembre
-4 novembre
-4 novembre
 
 2016
 2016
 2017
 2017
+2020
 2016
 2018
 2016
 2017
 2017
+2020
 2018
 2017
 2017
@@ -1583,8 +1585,6 @@ Entrata in vigore
 2017
 2016
 2016
-2016
-2016
 
 0.814.012
 
@@ -1596,6 +1596,8 @@ Ratifica
 
 Entrata in vigore
 
+Palestina
+Panama
 Papua Nuova Guinea
 Paraguay
 Perù
@@ -1608,6 +1610,7 @@ Repubblica Centrafricana
 Repubblica Dominicana
 Romania
 Ruanda
+Russia*
 Saint Kitts e Nevis
 Saint Lucia
 Saint Vincent e Grenadine
@@ -1625,7 +1628,6 @@ Slovenia
 Somalia
 Spagna*
 Sri Lanka
-Stati Uniti*
 Sudafrica
 Sudan
 Suriname
@@ -1640,9 +1642,10 @@ Tonga
 Trinidad e Tobago
 Tunisia
 Turkmenistan
-Tuvalu*
-Ucraina
 
+22 aprile
+2016
+21 settembre 2016
 21 settembre 2016
 14 ottobre
 2016
@@ -1664,6 +1667,8 @@ Ucraina
 2017
 6 ottobre
 2016
+7 ottobre
+2019
 22 aprile
 2016
 22 aprile
@@ -1690,7 +1695,6 @@ Ucraina
 12 gennaio
 2017
 21 settembre 2016
-3 settembre 2016
 1° novembre 2016
 2 agosto
 2017
@@ -1716,10 +1720,9 @@ Ucraina
 2017
 20 ottobre
 2016
-22 aprile
-2016
-19 settembre 2016
 
+4 novembre
+4 novembre
 4 novembre
 13 novembre
 4 novembre
@@ -1732,6 +1735,7 @@ Ucraina
 21 ottobre
 1° luglio
 5 novembre
+6 novembre
 4 novembre
 4 novembre
 4 novembre
@@ -1749,7 +1753,6 @@ Ucraina
 4 novembre
 11 febbraio
 4 novembre
-4 novembre
 1° dicembre
 1° settembre
 15 marzo
@@ -1764,21 +1767,22 @@ Ucraina
 24 marzo
 12 marzo
 19 novembre
-4 novembre
-4 novembre
 
 2016
 2016
 2016
 2016
 2016
-2017
+2016
 2016
 2017
 2016
 2017
+2016
+2017
 2017
 2016
+2019
 2016
 2016
 2016
@@ -1795,7 +1799,6 @@ Ucraina
 2017
 2016
 2017
-2016
 2016
 2016
 2017
@@ -1811,8 +1814,6 @@ Ucraina
 2018
 2017
 2016
-2016
-2016
 23
 
 0.814.012
@@ -1823,6 +1824,8 @@ Stati partecipanti
 
 Ratifica
 
+Tuvalu*
+Ucraina
 Uganda
 Ungheria
 Unione europea*
@@ -1834,6 +1837,8 @@ Vietnam
 Zambia
 Zimbabwe
 
+22 aprile
+19 settembre
 21 settembre
 5 ottobre
 5 ottobre
@@ -1851,6 +1856,8 @@ Entrata in vigore
 2016
 2016
 2016
+2016
+2016
 2018
 2016
 2017
@@ -1858,6 +1865,8 @@ Entrata in vigore
 2016
 2017
 
+4 novembre
+4 novembre
 4 novembre
 4 novembre
 4 novembre
@@ -1873,6 +1882,8 @@ Entrata in vigore
 2016
 2016
 2016
+2016
+2016
 2018
 2016
 2017
@@ -1881,10 +1892,10 @@ Entrata in vigore
 2017
 
 * Riserve e dichiarazioni.
-Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, francese ed inglese, può
-essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
-http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations
-Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
+può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
+http://untreaty.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations
+Unies oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 a L’Acc. non si applica alla Groenlandia.
 b L’Acc. si applica a Tokelau.
 c Per il territorio europeo dei Paesi Bassi.
