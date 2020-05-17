@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.111.2"
 title: "Reglement für die Wahl der Delegierten der Stände in die Organe und weitere Gremien der Universität Zürich"
 lang: "de"
-version: "2020-04-01"
-source: "https://zh.odat.ch/cc/415.111.2-108.html"
+version: "2020-05-18"
+source: "https://zh.odat.ch/cc/415.111.2-109.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32390"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -220,13 +220,21 @@ Die Kandidaturen werden spätestens eine Woche vor der Wahlversammlung bekannt g
 
 <sup>2</sup> Zum Zeitpunkt des Inkrafttretens werden die bisherigen Wahlreglemente der einzelnen Stände aufgehoben.
 
-###### § 27 Erste ordentliche Wahl
+###### § 27[^5] Erste ordentliche Wahl
 
 <sup>1</sup> Die erste ordentliche Wahl nach dem vorliegenden Reglement erfolgt im Juni 2020.
 
-<sup>2</sup> Bis dahin bleiben die bisherigen Amtsinhaberinnen und Amtsinhaber im Amt. Ersatzwahlen erfolgen nach bisherigem Recht.
+<sup>2</sup> In Abweichung von Abs. 1 werden im Juni 2021 erstmals nach diesem Reglement gewählt:
+
+- a. die Vertreterinnen und Vertreter des Standes der fortgeschrittenen Forschenden und Lehrenden in die Organe und Gremien der Institute,
+- b. die Vertreterinnen und Vertreter aller Stände in die Organe und Gremien der Fachbereiche der Medizinischen Fakultät.
+
+<sup>3</sup> Bis dahin bleiben die bisherigen Amtsinhaberinnen und Amtsinhaber im Amt. Ersatzwahlen erfolgen nach bisherigem Recht.
+
+<sup>4</sup> Bis zur ersten ordentlichen Wahl nach diesem Reglement sind die bisherigen Delegierten des administrativen und technischen Personals wie Ständevertreterinnen und -vertreter zur Mitbestimmung berechtigt, wenn sie in einem Organ oder Gremium bereits vorher vertreten waren.
 
 [^1]: OS 75, 148; Begründung siehe ABl 2020-01-17.
 [^2]: Inkrafttreten: 1. April 2020.
 [^3]: LS 415.11.
 [^4]: LS 175.2.
+[^5]: Fassung gemäss B vom 18. Mai 2020 (OS 75, 275; ABl 2020-05-22). In Kraft seit 18. Mai 2020.
