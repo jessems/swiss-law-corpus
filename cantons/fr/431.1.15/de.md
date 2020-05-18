@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "431.1.15"
 title: "Verordnung über die Beschränkung der Studienplätze 2020/21 für den Studiengang Bachelor of Science in Sport- und Bewegungswissenschaften an der Universität Freiburg"
 lang: "de"
-version: "2019-11-12"
-source: "https://www.lexfind.ch/tolv/32102/de"
+version: "2020-05-19"
+source: "https://www.lexfind.ch/tolv/188344/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6587"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 431.1.15
 Verordnung über die Beschränkung der Studienplätze
 2020/21 für den Studiengang Bachelor of Science in Sportund Bewegungswissenschaften an der Universität Freiburg
-vom 12.11.2019 (Fassung in Kraft getreten am 12.11.2019)
+vom 19.05.2020 (Fassung in Kraft getreten am 19.05.2020)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf Artikel 24 des Gesetzes vom 19. November 1997 über die Universität (UniG);
@@ -98,8 +98,9 @@ Universität, Bachelor of Science in Sport- und Bewegungswissenschaften – V
 
 431.1.15
 
-Der Entscheid über die Zuteilung eines Studienplatzes wird den Studienanwärterinnen und -anwärtern bis spätestens 30. Juli 2020 vom Dekanat der
-Mathematisch-Naturwissenschaftlichen und Medizinischen Fakultät schriftlich mitgeteilt.
+Der Entscheid über die Zuteilung eines Studienplatzes wird den Studienanwärterinnen und -anwärtern bis spätestens 1. September 2020 vom Dekanat
+der Mathematisch-Naturwissenschaftlichen und Medizinischen Fakultät
+schriftlich mitgeteilt.
 3
 Damit ein Studienplatz zugeteilt werden kann, müssen alle übrigen allgemeinen Zulassungsbedingungen der Universität Freiburg erfüllt sein. Die
 Dienststelle für Zulassung und Einschreibung erlässt ihren Entscheid unabhängig vom Verfahren, das in dieser Verordnung beschrieben wird.
@@ -133,7 +134,8 @@ einschreiben.
 Art. 8
 Datum des TKMF
 1
-Der TKMF findet am 29. und 30. Juni 2020 statt.
+Angesichts der aktuellen Situation im Zusammenhang mit der COVID-19Pandemie wird der ursprünglich für den 29. und 30. Juni 2020 geplante
+TKMF auf den 22. und 23. August 2020 verschoben.
 
 3
 
@@ -161,7 +163,7 @@ Universität, Bachelor of Science in Sport- und Bewegungswissenschaften – V
 
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
-12.11.2019
+19.05.2020
 
 Berührtes Element
 Erlass
@@ -170,8 +172,8 @@ Erlass
 Grunderlass
 
 Inkrafttreten Quelle (ASF seit 2002)
-12.11.2019
-2019_086
+19.05.2020
+2020_054
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -181,10 +183,10 @@ Erlass
 Grunderlass
 
 Beschluss
-12.11.2019
+19.05.2020
 
 5
 
 Inkrafttreten Quelle (ASF seit 2002)
-12.11.2019
-2019_086
+19.05.2020
+2020_054

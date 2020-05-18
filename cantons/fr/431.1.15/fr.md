@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "431.1.15"
 title: "Verordnung über die Beschränkung der Studienplätze 2020/21 für den Studiengang Bachelor of Science in Sport- und Bewegungswissenschaften an der Universität Freiburg"
 lang: "fr"
-version: "2019-11-12"
-source: "https://www.lexfind.ch/tolv/32102/fr"
+version: "2020-05-19"
+source: "https://www.lexfind.ch/tolv/188344/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6587"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance limitant le nombre de places d'études
 au niveau bachelor en sciences du sport et de la motricité
 à l'Université de Fribourg pour l'année académique 2020/21
-du 12.11.2019 (version entrée en vigueur le 12.11.2019)
+du 19.05.2020 (version entrée en vigueur le 19.05.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu l'article 24 de la loi du 19 novembre 1997 sur l'Université (LUni);
@@ -95,7 +95,7 @@ au nombre de places d'études disponibles, celles-ci sont attribuées selon
 l'ordre des résultats obtenus au test.
 2
 La décision relative à l'attribution de la place d'études est communiquée aux
-candidats et candidates par le Décanat de la Faculté des sciences et de médecine, par écrit, au plus tard le 30 juillet 2020.
+candidats et candidates par le Décanat de la Faculté des sciences et de médecine, par écrit, au plus tard le 1er septembre 2020.
 2
 
 Université, bachelor en sciences du sport et de la motricité – O
@@ -135,7 +135,9 @@ pour un second et dernier essai au TCPM.
 Art. 8
 Dates du TCPM
 1
-Le TCPM a lieu les 29 et 30 juin 2020.
+Compte tenu de la situation actuelle liée à la pandémie de COVID-19, le
+TCPM, initialement prévu les 29 et 30 juin 2020, est reporté aux 22 et 23
+août 2020.
 Art. 9
 Voies de droit
 1
@@ -158,7 +160,7 @@ Adoption
 
 Elément touché
 
-12.11.2019
+19.05.2020
 
 Acte
 
@@ -168,17 +170,17 @@ acte de base
 
 Entrée en
 vigueur
-12.11.2019
+19.05.2020
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
-12.11.2019
+19.05.2020
 
 Source (ROF depuis 2002)
 
-2019_086
+2020_054
 
 Tableau des modifications – Par article
 Elément touché
@@ -189,8 +191,8 @@ modification
 acte de base
 
 Adoption
-12.11.2019
+19.05.2020
 
 4
 
-2019_086
+2020_054
