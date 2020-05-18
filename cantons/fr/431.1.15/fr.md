@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "431.1.15"
 title: "Verordnung über die Beschränkung der Studienplätze 2020/21 für den Studiengang Bachelor of Science in Sport- und Bewegungswissenschaften an der Universität Freiburg"
 lang: "fr"
-version: "2019-11-12"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/431.1.15/versions/6197/show_as_json"
+version: "2020-05-19"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/431.1.15/versions/6525/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6587"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance limitant le nombre de places d'études au niveau bachelor en sciences du sport et de la motricité à l'Université de Fribourg pour l'année académique 2020/21
 
-du 12.11.2019 (version entrée en vigueur le 12.11.2019)
+du 19.05.2020 (version entrée en vigueur le 19.05.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -61,7 +61,7 @@ Arrête:
 
 <sup>1</sup> Si le nombre de candidats et candidates ayant réussi le TCPM est supérieur au nombre de places d'études disponibles, celles-ci sont attribuées selon l'ordre des résultats obtenus au test.
 
-<sup>2</sup> La décision relative à l'attribution de la place d'études est communiquée aux candidats et candidates par le Décanat de la Faculté des sciences et de médecine, par écrit, au plus tard le 30 juillet 2020.
+<sup>2</sup> La décision relative à l'attribution de la place d'études est communiquée aux candidats et candidates par le Décanat de la Faculté des sciences et de médecine, par écrit, au plus tard le 1<sup>er</sup> septembre 2020.
 
 <sup>3</sup> L'attribution de la place d'études est soumise à la réserve que les autres conditions générales d'admission à l'Université de Fribourg soient remplies. Le Service d'admission et d'inscription rend sa décision indépendamment de la procédure réglée par la présente ordonnance.
 
@@ -83,7 +83,7 @@ Arrête:
 
 ###### Art. 8 Dates du TCPM
 
-<sup>1</sup> Le TCPM a lieu les 29 et 30 juin 2020.
+<sup>1</sup> Compte tenu de la situation actuelle liée à la pandémie de COVID-19, le TCPM, initialement prévu les 29 et 30 juin 2020, est reporté aux 22 et 23 août 2020.
 
 ###### Art. 9 Voies de droit
 
@@ -93,18 +93,18 @@ Arrête:
 
 <sup>3</sup> Les décisions du Rectorat peuvent faire l'objet d'un recours auprès de la Commission de recours de l'Université de Fribourg.
 
-2019_086
+2020_054
 
 # Tableau des modifications – Par date d'adoption
 
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
-| 12.11.2019 | Acte | acte de base | 12.11.2019 | 2019_086 |
+| 19.05.2020 | Acte | acte de base | 19.05.2020 | 2020_054 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
-| Acte | acte de base | 12.11.2019 | 12.11.2019 | 2019_086 |
+| Acte | acte de base | 19.05.2020 | 19.05.2020 | 2020_054 |
 
 [^1]: Note d'auteur – Actuellement: Faculté des sciences et de médecine.

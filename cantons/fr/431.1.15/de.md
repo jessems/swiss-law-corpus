@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "431.1.15"
 title: "Verordnung über die Beschränkung der Studienplätze 2020/21 für den Studiengang Bachelor of Science in Sport- und Bewegungswissenschaften an der Universität Freiburg"
 lang: "de"
-version: "2019-11-12"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/431.1.15/versions/6197/show_as_json"
+version: "2020-05-19"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/431.1.15/versions/6525/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6587"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Beschränkung der Studienplätze 2020/21 für den Studiengang Bachelor of Science in Sport- und Bewegungswissenschaften an der Universität Freiburg
 
-vom 12.11.2019 (Fassung in Kraft getreten am 12.11.2019)
+vom 19.05.2020 (Fassung in Kraft getreten am 19.05.2020)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -61,7 +61,7 @@ beschliesst:
 
 <sup>1</sup> Übersteigt die Anzahl Studienanwärterinnen und ‑anwärter, die den TKMF bestanden haben, die Anzahl zur Verfügung stehender Studienplätze, so werden die Plätze in der Reihenfolge der beim TKMF erzielten Resultate zugeteilt.
 
-<sup>2</sup> Der Entscheid über die Zuteilung eines Studienplatzes wird den Studienanwärterinnen und ‑anwärtern bis spätestens 30. Juli 2020 vom Dekanat der Mathematisch-Naturwissenschaftlichen und Medizinischen Fakultät schriftlich mitgeteilt.
+<sup>2</sup> Der Entscheid über die Zuteilung eines Studienplatzes wird den Studienanwärterinnen und ‑anwärtern bis spätestens 1. September 2020 vom Dekanat der Mathematisch-Naturwissenschaftlichen und Medizinischen Fakultät schriftlich mitgeteilt.
 
 <sup>3</sup> Damit ein Studienplatz zugeteilt werden kann, müssen alle übrigen allgemeinen Zulassungsbedingungen der Universität Freiburg erfüllt sein. Die Dienststelle für Zulassung und Einschreibung erlässt ihren Entscheid unabhängig vom Verfahren, das in dieser Verordnung beschrieben wird.
 
@@ -83,7 +83,7 @@ beschliesst:
 
 ###### Art. 8 Datum des TKMF
 
-<sup>1</sup> Der TKMF findet am 29. und 30. Juni 2020 statt.
+<sup>1</sup> Angesichts der aktuellen Situation im Zusammenhang mit der COVID-19-Pandemie wird der ursprünglich für den 29. und 30. Juni 2020 geplante TKMF auf den 22. und 23. August 2020 verschoben.
 
 ###### Art. 9 Rechtsmittel
 
@@ -93,18 +93,18 @@ beschliesst:
 
 <sup>3</sup> Gegen Entscheide des Rektorats kann bei der Rekurskommission der Universität Freiburg Beschwerde eingereicht werden.
 
-2019_086
+2020_054
 
 # Änderungstabelle – Nach Beschlussdatum
 
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
-| 12.11.2019 | Erlass | Grunderlass | 12.11.2019 | 2019_086 |
+| 19.05.2020 | Erlass | Grunderlass | 19.05.2020 | 2020_054 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
-| Erlass | Grunderlass | 12.11.2019 | 12.11.2019 | 2019_086 |
+| Erlass | Grunderlass | 19.05.2020 | 19.05.2020 | 2020_054 |
 
 [^1]: Anmerkung des Autors – Heute: Mathematisch-Naturwissenschaftliche und Medizinische Fakultät.
