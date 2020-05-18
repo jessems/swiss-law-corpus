@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "104.2"
 title: "Besondere Bestimmungen über die Aufnahme, Zeugnisse und Promotionen in Schulen der Sekundarstufe II"
 lang: "de"
-version: "2020-04-24"
-source: "https://www.lexfind.ch/tolv/187408/de"
+version: "2020-05-19"
+source: "https://www.lexfind.ch/tolv/188373/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32485"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Besondere Bestimmungen über die
 Aufnahme, Zeugnisse und Promotionen
 in Schulen der Sekundarstufe II (COVID19-Reglement Sekundarstufe II)
-Vom 21. April 2020 (Stand 24. April 2020)
+Vom 21. April 2020 (Stand 19. Mai 2020)
 
 Das Departement für Bildung und Kultur des Kantons Solothurn
 gestützt auf Artikel 5 Absatz 1 der Verordnung 2 vom 13. März 2020 über
@@ -100,7 +100,10 @@ Prüfungskandidatinnen
 § 3
 Aufnahmeprüfungen
 1
-Es finden im Schuljahr 2019/2020 keine Aufnahmeprüfungen statt.
+Mit Ausnahme der Berufsmaturität 2 (BM 2) finden im Schuljahr
+2019/2020 keine Aufnahmeprüfungen statt.*
+2
+Die Aufnahmeprüfungen in die BM 2 finden am 3./4. Juni 2020 statt.*
 
 1)
 2)
@@ -170,18 +173,60 @@ Anderes EFZ: Gesamtnote von mindestens 5.0.
 b)
 Für alle anderen Berufsmaturitäts-Ausrichtungen: EFZ mit einer Gesamtnote von mindestens 5.0.
 2
-Kandidaten und Kandidatinnen, die sich für die Aufnahmeprüfung angemeldet haben und die Voraussetzungen gemäss Absatz 1 Buchstaben a
-und b nicht erfüllen, werden nicht aufgenommen.
+Kandidaten und Kandidatinnen, die sich für die Aufnahmeprüfung im
+März 2020 angemeldet hatten und die Voraussetzungen gemäss Absatz 1
+Buchstaben a und b nicht erfüllen, können am 3./4. Juni 2020 die Aufnahmeprüfung absolvieren und werden aufgenommen, wenn sie diese bestehen.*
 
 3
 
 104.2
+Ebenfalls aufgenommen werden Kandidaten und Kandidatinnen, die sich
+für die Aufnahmeprüfung im März 2020 angemeldet hatten und die Auf nahmeprüfung vom 3./4. Juni 2020 nicht bestehen, aber im Sommer 2020
+im EFZ einen Notendurchschnitt beziehungsweise eine Gesamtnote gemäss
+Absatz 1 Buchstaben a und b aufweisen.*
+3
+
+§ 6bis*
+
+Ausserordentliche Anmeldung für die Aufnahmeprüfung vom
+3./4. Juni 2020
+1
+Die Berufsmaturitätskonferenz legt einen ausserordentlichen Anmeldetermin für Personen fest, die über ein EFZ verfügen oder das EFZ im Sommer 2020 erlangen werden und sich bisher nicht für die Aufnahmeprüfung
+im März 2020 angemeldet hatten.
+2
+Personen gemäss Absatz 1 können am 3./4. Juni 2020 die Aufnahmeprüfung absolvieren und werden aufgenommen, wenn sie diese bestehen.
+Eine prüfungsfreie Aufnahme gemäss § 6 Absatz 1 Buchstaben a und b ist
+nicht möglich.
+§ 6ter* Aufnahmeprüfung in die BM 2
+1
+Die Aufnahmeprüfung umfasst die Fächer Deutsch, Fremdsprachen (Französisch und Englisch) und Mathematik. Für die Ausrichtung Wirtschaft und
+Dienstleistungen (Typ Wirtschaft) wird anstelle von Mathematik das Fach
+Wirtschaft und Gesellschaft geprüft. Für die Ausrichtung Gestaltung und
+Kunst wird kein zusätzlicher Fachbereich geprüft.
+2
+Die Prüfung besteht, wer in den Fächern Deutsch (einfach gezählt),
+Fremdsprachen (ungerundeter Durchschnitt aus Französisch und Englisch)
+und Mathematik (doppelt gezählt) mindestens 16 Punkte erreicht. Für die
+Ausrichtung Wirtschaft und Dienstleistungen (Typ Wirtschaft) wird anstelle
+von Mathematik das Fach Wirtschaft und Gesellschaft doppelt gezählt.
+3
+Das Prüfungsergebnis wird schriftlich eröffnet.
+§ 6quater* Nachprüfung
+1
+Für Kandidaten und Kandidatinnen, welche krankheits- oder unfallbedingt oder wegen der Teilnahme an einer anderen Prüfung nicht an der
+Aufnahmeprüfung vom 3./4. Juni 2020 teilnehmen können, besteht die
+Möglichkeit einer Nachprüfung. Die Nachprüfung findet bis spätestens
+31. Juli 2020 statt.
 § 7
 Aufnahmebestätigung
 1
 Alle zur Prüfung angemeldeten und aufgrund des COVID-19-Reglements
-Sekundarstufe II aufgenommenen Schüler, Schülerinnen und Lernenden erhalten eine Aufnahmebestätigung.
+Sekundarstufe II prüfungsfrei aufgenommenen Schüler, Schülerinnen und
+Lernenden erhalten eine Aufnahmebestätigung.*
 
+4
+
+104.2
 3. Leistungsnachweise (Prüfungen), Zeugnisse
 und Promotionen
 § 8
@@ -226,13 +271,117 @@ in die nächsthöhere Klasse ein.
 3
 Im Zeugnis erfolgt der Vermerk: "Bisheriger Promotionsstand wird beibehalten gestützt auf § 10 Absatz 1 des COVID-19-Reglements Sekundarstufe
 II".
-
-4
-
-104.2
 Beschluss Departement für Bildung und Kultur vom 21. April 2020.
 Dieses Reglement tritt am 24. April 2020 in Kraft und gilt bis zum 31. Juli
 2021.
 Publiziert im Amtsblatt vom 24. April 2020.
 
 5
+
+104.2
+* Änderungstabelle - Nach Beschluss
+Beschluss
+19.05.2020
+19.05.2020
+19.05.2020
+19.05.2020
+19.05.2020
+19.05.2020
+19.05.2020
+19.05.2020
+
+6
+
+Inkrafttreten
+19.05.2020
+19.05.2020
+19.05.2020
+19.05.2020
+19.05.2020
+19.05.2020
+19.05.2020
+19.05.2020
+
+Element
+§ 3 Abs. 1
+§ 3 Abs. 2
+§ 6 Abs. 2
+§ 6 Abs. 3
+§ 6bis
+§ 6ter
+§ 6quater
+§ 7 Abs. 1
+
+Änderung
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+
+GS Fundstelle
+GS 2020, 30
+GS 2020, 30
+GS 2020, 30
+GS 2020, 30
+GS 2020, 30
+GS 2020, 30
+GS 2020, 30
+GS 2020, 30
+
+104.2
+* Änderungstabelle - Nach Artikel
+Element
+§ 3 Abs. 1
+§ 3 Abs. 2
+§ 6 Abs. 2
+§ 6 Abs. 3
+§ 6bis
+§ 6ter
+§ 6quater
+§ 7 Abs. 1
+
+Beschluss
+19.05.2020
+19.05.2020
+19.05.2020
+19.05.2020
+19.05.2020
+19.05.2020
+19.05.2020
+19.05.2020
+
+Inkrafttreten
+19.05.2020
+19.05.2020
+19.05.2020
+19.05.2020
+19.05.2020
+19.05.2020
+19.05.2020
+19.05.2020
+
+Änderung
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+
+GS Fundstelle
+GS 2020, 30
+GS 2020, 30
+GS 2020, 30
+GS 2020, 30
+GS 2020, 30
+GS 2020, 30
+GS 2020, 30
+GS 2020, 30
+
+7
