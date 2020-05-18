@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "104.2"
 title: "Besondere Bestimmungen über die Aufnahme, Zeugnisse und Promotionen in Schulen der Sekundarstufe II"
 lang: "de"
-version: "2020-04-24"
-source: "https://bgs.so.ch/api/de/texts_of_law/104.2/versions/4912/show_as_json"
+version: "2020-05-19"
+source: "https://bgs.so.ch/api/de/texts_of_law/104.2/versions/4951/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32485"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Besondere Bestimmungen über die Aufnahme, Zeugnisse und Promotionen in Schulen 
 
 (COVID-19-Reglement Sekundarstufe II)
 
-Vom 21.04.2020 (Stand 24.04.2020)
+Vom 21.04.2020 (Stand 19.05.2020)
 
 Das Departement für Bildung und Kultur des Kantons Solothurn
 
@@ -50,7 +50,9 @@ beschliesst:
 
 ###### § 3 Aufnahmeprüfungen
 
-<sup>1</sup> Es finden im Schuljahr 2019/2020 keine Aufnahmeprüfungen statt.
+<sup>1</sup> Mit Ausnahme der Berufsmaturität 2 (BM 2) finden im Schuljahr 2019/2020 keine Aufnahmeprüfungen statt.\*
+
+<sup>2</sup> Die Aufnahmeprüfungen in die BM 2 finden am 3./4. Juni 2020 statt.\*
 
 ###### § 4 Aufnahme in die Maturitätsschule, Fachmittelschule und in die Berufsmaturität 1 (BM 1)
 
@@ -77,11 +79,31 @@ beschliesst:
   -  Anderes EFZ: Gesamtnote von mindestens 5.0.
 - b) Für alle anderen Berufsmaturitäts-Ausrichtungen: EFZ mit einer Gesamtnote von mindestens 5.0.
 
-<sup>2</sup> Kandidaten und Kandidatinnen, die sich für die Aufnahmeprüfung angemeldet haben und die Voraussetzungen gemäss Absatz 1 Buchstaben a und b nicht erfüllen, werden nicht aufgenommen.
+<sup>2</sup> Kandidaten und Kandidatinnen, die sich für die Aufnahmeprüfung im März 2020 angemeldet hatten und die Voraussetzungen gemäss Absatz 1 Buchstaben a und b nicht erfüllen, können am 3./4. Juni 2020 die Aufnahmeprüfung absolvieren und werden aufgenommen, wenn sie diese bestehen.\*
+
+<sup>3</sup> Ebenfalls aufgenommen werden Kandidaten und Kandidatinnen, die sich für die Aufnahmeprüfung im März 2020 angemeldet hatten und die Aufnahmeprüfung vom 3./4. Juni 2020 nicht bestehen, aber im Sommer 2020 im EFZ einen Notendurchschnitt beziehungsweise eine Gesamtnote gemäss Absatz 1 Buchstaben a und b aufweisen.\*
+
+###### § 6<sup>bis</sup>\* Ausserordentliche Anmeldung für die Aufnahmeprüfung vom 3./4. Juni 2020
+
+<sup>1</sup> Die Berufsmaturitätskonferenz legt einen ausserordentlichen Anmeldetermin für Personen fest, die über ein EFZ verfügen oder das EFZ im Sommer 2020 erlangen werden und sich bisher nicht für die Aufnahmeprüfung im März 2020 angemeldet hatten.
+
+<sup>2</sup> Personen gemäss Absatz 1 können am 3./4. Juni 2020 die Aufnahmeprüfung absolvieren und werden aufgenommen, wenn sie diese bestehen. Eine prüfungsfreie Aufnahme gemäss § 6 Absatz 1 Buchstaben a und b ist nicht möglich.
+
+###### § 6<sup>ter</sup>\* Aufnahmeprüfung in die BM 2
+
+<sup>1</sup> Die Aufnahmeprüfung umfasst die Fächer Deutsch, Fremdsprachen (Französisch und Englisch) und Mathematik. Für die Ausrichtung Wirtschaft und Dienstleistungen (Typ Wirtschaft) wird anstelle von Mathematik das Fach Wirtschaft und Gesellschaft geprüft. Für die Ausrichtung Gestaltung und Kunst wird kein zusätzlicher Fachbereich geprüft.
+
+<sup>2</sup> Die Prüfung besteht, wer in den Fächern Deutsch (einfach gezählt), Fremdsprachen (ungerundeter Durchschnitt aus Französisch und Englisch) und Mathematik (doppelt gezählt) mindestens 16 Punkte erreicht. Für die Ausrichtung Wirtschaft und Dienstleistungen (Typ Wirtschaft) wird anstelle von Mathematik das Fach Wirtschaft und Gesellschaft doppelt gezählt.
+
+<sup>3</sup> Das Prüfungsergebnis wird schriftlich eröffnet.
+
+###### § 6<sup>quater</sup>\* Nachprüfung
+
+<sup>1</sup> Für Kandidaten und Kandidatinnen, welche krankheits- oder unfallbedingt oder wegen der Teilnahme an einer anderen Prüfung nicht an der Aufnahmeprüfung vom 3./4. Juni 2020 teilnehmen können, besteht die Möglichkeit einer Nachprüfung. Die Nachprüfung findet bis spätestens 31. Juli 2020 statt.
 
 ###### § 7 Aufnahmebestätigung
 
-<sup>1</sup> Alle zur Prüfung angemeldeten und aufgrund des COVID-19-Reglements Sekundarstufe II aufgenommenen Schüler, Schülerinnen und Lernenden erhalten eine Aufnahmebestätigung.
+<sup>1</sup> Alle zur Prüfung angemeldeten und aufgrund des COVID-19-Reglements Sekundarstufe II prüfungsfrei aufgenommenen Schüler, Schülerinnen und Lernenden erhalten eine Aufnahmebestätigung.\*
 
 # 3. Leistungsnachweise (Prüfungen), Zeugnisse und Promotionen
 
@@ -121,12 +143,28 @@ GS 2020, 15
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 21.04.2020 | 24.04.2020 | Erlass | Erstfassung | GS 2020, 15 |
+| 19.05.2020 | 19.05.2020 | § 3 Abs. 1 | geändert | GS 2020, 30 |
+| 19.05.2020 | 19.05.2020 | § 3 Abs. 2 | eingefügt | GS 2020, 30 |
+| 19.05.2020 | 19.05.2020 | § 6 Abs. 2 | geändert | GS 2020, 30 |
+| 19.05.2020 | 19.05.2020 | § 6 Abs. 3 | eingefügt | GS 2020, 30 |
+| 19.05.2020 | 19.05.2020 | § 6<sup>bis</sup> | eingefügt | GS 2020, 30 |
+| 19.05.2020 | 19.05.2020 | § 6<sup>ter</sup> | eingefügt | GS 2020, 30 |
+| 19.05.2020 | 19.05.2020 | § 6<sup>quater</sup> | eingefügt | GS 2020, 30 |
+| 19.05.2020 | 19.05.2020 | § 7 Abs. 1 | geändert | GS 2020, 30 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 21.04.2020 | 24.04.2020 | Erstfassung | GS 2020, 15 |
+| § 3 Abs. 1 | 19.05.2020 | 19.05.2020 | geändert | GS 2020, 30 |
+| § 3 Abs. 2 | 19.05.2020 | 19.05.2020 | eingefügt | GS 2020, 30 |
+| § 6 Abs. 2 | 19.05.2020 | 19.05.2020 | geändert | GS 2020, 30 |
+| § 6 Abs. 3 | 19.05.2020 | 19.05.2020 | eingefügt | GS 2020, 30 |
+| § 6<sup>bis</sup> | 19.05.2020 | 19.05.2020 | eingefügt | GS 2020, 30 |
+| § 6<sup>ter</sup> | 19.05.2020 | 19.05.2020 | eingefügt | GS 2020, 30 |
+| § 6<sup>quater</sup> | 19.05.2020 | 19.05.2020 | eingefügt | GS 2020, 30 |
+| § 7 Abs. 1 | 19.05.2020 | 19.05.2020 | geändert | GS 2020, 30 |
 
 [^1]: SR 818.101.24.
 [^2]: BGS 411.241.
