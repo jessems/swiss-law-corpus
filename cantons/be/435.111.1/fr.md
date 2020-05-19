@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "435.111.1"
 title: "Direktionsverordnung über die Berufsbildung, die Weiterbildung und die Berufsberatung"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/115104/fr"
+version: "2020-05-20"
+source: "https://www.lexfind.ch/tolv/188663/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21090"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance de Direction
 sur la formation professionnelle, la formation continue et l'orientation
 professionnelle (ODFOP)
-du 06.04.2006 (état au 01.01.2020)
+du 06.04.2006 (état au 20.05.2020)
 
 La Direction de l’instruction publique du canton de Berne,
 vu l’article 141 de l’ordonnance du 9 novembre 2005 sur la formation professionnelle, la formation continue et l’orientation professionnelle (OFOP) 1),
@@ -2741,13 +2741,64 @@ Les nouvelles règles d’indemnisation des experts et expertes en chef entrent
 pour la première fois en vigueur à l’occasion de la procédure de qualification de
 2015.
 
-Berne, le 20 octobre 2016
+T5 Dispositions transitoires de la modification du 19.05.2020 *
+Art. T5-1 * Subventions attribuées aux formations continues destinées à un
+public spécifique et aux formations continues portant sur des
+thèmes spécifiques durant l'année de cours 2020.
+1
+Les subventions définitives attribuées aux formations continues proposées
+durant l'année de cours 2020 conformément à l'article 76 sont calculées sur la
+base du pourcentage des frais totaux en vigueur pour la formation considérée.
+Les montants maximaux par heure de cours ne s'appliquent pas.
+2
 
-Le Directeur de l'instruction publique: Pulver
+Les subventions définitives qui sont attribuées aux formations continues proposées durant l'année de cours 2020 conformément à l'article 77 et qui sont
+supérieures à 20'000 francs sont calculées sur la base du pourcentage des
+frais totaux en vigueur. Les montants maximaux par heure de cours ne s'appliquent pas.
+3
+
+Le plafond promis pour une subvention attribuée au moment de l'entrée en vigueur de la présente modification est maintenu.
+Art. T5-2 * Subventions attribuées aux mesures d’atténuation de disparités
+régionales durant l'année de cours 2020
+1
+Durant l'année de cours 2020, une subvention supplémentaire pour l'émolument de cours (EC) est attribuée, conformément au tableau suivant, aux formations continues proposées en vertu de l'article 78:
 
 435.111.1
 
 48
+
+Nombre de participants et
+participantes
+
+Formations destinées à un
+public spécifique
+
+Formations portant sur des
+thèmes spécifiques
+
+4
+
+4 x 80% de l'EC
+
+6 x 80% de l'EC
+
+5
+
+3 x 80% de l'EC
+
+5 x 80% de l'EC
+
+2
+
+Au surplus, l'article 78 s'applique aussi à l'année de cours 2020.
+
+Berne, le 20 octobre 2016
+
+Le Directeur de l'instruction publique: Pulver
+
+49
+
+435.111.1
 
 Tableau des modifications par date de décision
 Décision
@@ -2968,7 +3019,7 @@ abrogé
 11-87
 11-87
 
-49
+435.111.1
 Décision
 27.05.2011
 27.05.2011
@@ -3015,7 +3066,7 @@ Décision
 18.06.2013
 18.06.2013
 
-435.111.1
+50
 Entrée en vigueur
 01.08.2011
 01.08.2011
@@ -3203,7 +3254,7 @@ titre modifié
 13-57
 13-57
 
-435.111.1
+51
 Décision
 18.06.2013
 18.06.2013
@@ -3250,7 +3301,7 @@ Décision
 12.12.2014
 12.12.2014
 
-50
+435.111.1
 Entrée en vigueur
 01.01.2014
 01.01.2014
@@ -3438,7 +3489,7 @@ titre modifié
 15-8
 15-8
 
-51
+435.111.1
 Décision
 12.12.2014
 12.12.2014
@@ -3485,7 +3536,7 @@ Décision
 12.12.2014
 12.12.2014
 
-435.111.1
+52
 Entrée en vigueur
 01.01.2015
 01.01.2015
@@ -3673,7 +3724,7 @@ modifié
 15-8
 15-8
 
-435.111.1
+53
 Décision
 12.12.2014
 12.12.2014
@@ -3720,7 +3771,7 @@ Décision
 20.10.2016
 20.10.2016
 
-52
+435.111.1
 Entrée en vigueur
 01.01.2015
 01.01.2015
@@ -3908,7 +3959,7 @@ introduit
 16-066
 16-066
 
-53
+435.111.1
 Décision
 20.10.2016
 20.10.2016
@@ -3955,7 +4006,7 @@ Décision
 30.06.2017
 30.06.2017
 
-435.111.1
+54
 Entrée en vigueur
 01.11.2016
 01.11.2016
@@ -4143,7 +4194,7 @@ modifié
 17-034
 17-034
 
-435.111.1
+55
 Décision
 30.06.2017
 30.06.2017
@@ -4190,7 +4241,7 @@ Décision
 30.06.2017
 30.06.2017
 
-54
+435.111.1
 Entrée en vigueur
 01.08.2017
 01.08.2017
@@ -4378,10 +4429,10 @@ modifié
 17-034
 17-034
 
-55
+435.111.1
 Décision
 
-435.111.1
+56
 
 30.06.2017
 30.06.2017
@@ -4577,10 +4628,10 @@ introduit
 17-034
 17-034
 
-435.111.1
+57
 Décision
 
-56
+435.111.1
 
 30.06.2017
 30.06.2017
@@ -4783,7 +4834,7 @@ modifié
 18-014
 18-014
 
-57
+435.111.1
 Décision
 06.02.2018
 06.02.2018
@@ -4830,7 +4881,7 @@ Décision
 25.01.2019
 25.01.2019
 
-435.111.1
+58
 Entrée en vigueur
 01.02.2018
 01.02.2018
@@ -5018,7 +5069,7 @@ introduit
 19-007
 19-007
 
-435.111.1
+59
 Décision
 25.01.2019
 25.01.2019
@@ -5037,8 +5088,11 @@ Décision
 25.01.2019
 04.12.2019
 04.12.2019
+19.05.2020
+19.05.2020
+19.05.2020
 
-58
+435.111.1
 Entrée en vigueur
 01.03.2019
 01.03.2019
@@ -5057,6 +5111,9 @@ Entrée en vigueur
 01.03.2019
 01.01.2020
 01.01.2020
+20.05.2020
+20.05.2020
+20.05.2020
 
 Elément
 
@@ -5081,6 +5138,9 @@ Art. 92a
 Art. 95 al. 2
 Art. 91 al. 1
 Art. 92 al. 1
+Titre T5
+Art. T5-1
+Art. T5-2
 
 modifié
 modifié
@@ -5099,6 +5159,9 @@ introduit
 introduit
 modifié
 modifié
+introduit
+introduit
+introduit
 
 19-007
 19-007
@@ -5117,10 +5180,13 @@ modifié
 19-007
 19-085
 19-085
-
-59
+20-051
+20-051
+20-051
 
 435.111.1
+
+60
 
 Tableau des modifications par disposition
 Elément
@@ -5342,9 +5408,9 @@ modifié
 19-007
 15-39
 
-435.111.1
+61
 
-60
+435.111.1
 
 Elément
 
@@ -5580,9 +5646,9 @@ modifié
 16-066
 17-034
 
-61
-
 435.111.1
+
+62
 
 Elément
 
@@ -5818,9 +5884,9 @@ modifié
 17-034
 18-014
 
-435.111.1
+63
 
-62
+435.111.1
 
 Elément
 
@@ -6045,9 +6111,9 @@ introduit
 19-007
 19-007
 
-63
-
 435.111.1
+
+64
 
 Elément
 
@@ -6283,9 +6349,9 @@ introduit
 13-57
 13-57
 
-435.111.1
+65
 
-64
+435.111.1
 
 Elément
 
@@ -6521,9 +6587,9 @@ introduit
 17-034
 15-8
 
-65
-
 435.111.1
+
+66
 
 Elément
 
@@ -6729,9 +6795,9 @@ modifié
 15-8
 15-8
 
-435.111.1
+67
 
-66
+435.111.1
 
 Elément
 
@@ -6939,9 +7005,9 @@ titre modifié
 15-8
 17-034
 
-67
-
 435.111.1
+
+68
 
 Elément
 
@@ -7177,9 +7243,9 @@ abrogé
 11-87
 11-87
 
-435.111.1
+69
 
-68
+435.111.1
 
 Elément
 
@@ -7415,9 +7481,9 @@ modifié
 15-8
 15-47
 
-69
-
 435.111.1
+
+70
 
 Elément
 
@@ -7436,6 +7502,9 @@ Titre T3
 Art. T3-1
 Titre T4
 Art. T4-1
+Titre T5
+Art. T5-1
+Art. T5-2
 Annexe 1
 Annexe 2
 Annexe 2
@@ -7454,6 +7523,9 @@ Annexe 3
 12.12.2014
 01.05.2015
 01.05.2015
+19.05.2020
+19.05.2020
+19.05.2020
 27.05.2011
 12.12.2014
 30.06.2017
@@ -7473,6 +7545,9 @@ Entrée en vigueur
 01.01.2015
 01.07.2015
 01.07.2015
+20.05.2020
+20.05.2020
+20.05.2020
 01.08.2011
 01.01.2015
 01.08.2017
@@ -7486,6 +7561,9 @@ modifié
 modifié
 modifié
 modifié
+introduit
+introduit
+introduit
 introduit
 introduit
 introduit
@@ -7513,6 +7591,9 @@ introduit
 15-8
 15-39
 15-39
+20-051
+20-051
+20-051
 11-87
 15-8
 17-034
