@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "435.111.1"
 title: "Direktionsverordnung über die Berufsbildung, die Weiterbildung und die Berufsberatung"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/115104/de"
+version: "2020-05-20"
+source: "https://www.lexfind.ch/tolv/188663/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21090"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Direktionsverordnung
 über die Berufsbildung, die Weiterbildung und die Berufsberatung
 (BerDV)
-vom 06.04.2006 (Stand 01.01.2020)
+vom 06.04.2006 (Stand 20.05.2020)
 
 Die Erziehungsdirektion des Kantons Bern,
 gestützt auf Artikel 141 der Verordnung vom 9. November 2005 über die
@@ -2706,13 +2706,62 @@ Die Bestimmungen zum Angebot, zur Aufnahme und zur Abschlussbeurteilung für die
 Die neuen Entschädigungsregelungen für Chefexpertinnen und Chefexperten
 gelten erstmals für die Qualifikationsverfahren 2015.
 
-Bern, 6. April 2006
+T5 Übergangsbestimmungen der Änderung vom 19.5.2020 *
+Art. T5-1 * Beiträge an zielgruppen- und themenspezifische Weiterbildungsangebote im Kursjahr 2020
+1
+Die definitiven Beiträge an die Weiterbildungsangebote des Kursjahres 2020
+gemäss Artikel 76 berechnen sich aufgrund der jeweils geltenden Prozentsätze
+an die Gesamtkosten. Die Höchstbeträge je Kursstunde finden keine Anwendung.
+2
 
-Der Erziehungsdirektor: Annoni
+Die definitiven Beiträge an die Weiterbildungsangebote des Kursjahres 2020
+gemäss Artikel 77, die 20'000 Franken übersteigen, berechnen sich aufgrund
+des geltenden Prozentsatzes an die Gesamtkosten. Die Höchstbeträge je
+Kursstunde finden keine Anwendung.
+3
+
+Das zugesicherte Kostendach für einen im Zeitpunkt der Inkraftsetzung dieser
+Änderung gewährten Beitrag bleibt unverändert bestehen.
+Art. T5-2 * Beiträge an Massnahmen zum Ausgleich regionaler Unterschiede
+im Kursjahr 2020
+1
+Im Kursjahr 2020 erhalten Weiterbildungsangebote gemäss Artikel 78 einen
+zusätzlichen Beitrag an die Kursgebühr (KG) gemäss folgender Tabelle:
 
 47
 
 435.111.1
+
+Anzahl Kursteilnehmende
+
+Zielgruppenspezifische
+Angebote
+
+Themenspezifische Angebote
+
+4
+
+4 x 80% der KG
+
+6 x 80% der KG
+
+5
+
+3 x 80% der KG
+
+5 x 80% der KG
+
+2
+
+Im Übrigen gilt auch im Kursjahr 2020 Artikel 78.
+
+Bern, 6. April 2006
+
+Der Erziehungsdirektor: Annoni
+
+435.111.1
+
+48
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -2935,7 +2984,7 @@ BAG-Fundstelle
 11-87
 11-87
 
-435.111.1
+49
 Beschluss
 27.05.2011
 27.05.2011
@@ -2983,7 +3032,7 @@ Beschluss
 18.06.2013
 18.06.2013
 
-48
+435.111.1
 Inkrafttreten
 01.08.2011
 01.08.2011
@@ -3172,7 +3221,7 @@ BAG-Fundstelle
 13-57
 13-57
 
-49
+435.111.1
 Beschluss
 18.06.2013
 18.06.2013
@@ -3220,7 +3269,7 @@ Beschluss
 12.12.2014
 12.12.2014
 
-435.111.1
+50
 Inkrafttreten
 01.08.2013
 01.08.2013
@@ -3409,7 +3458,7 @@ BAG-Fundstelle
 15-8
 15-8
 
-435.111.1
+51
 Beschluss
 12.12.2014
 12.12.2014
@@ -3457,7 +3506,7 @@ Beschluss
 12.12.2014
 12.12.2014
 
-50
+435.111.1
 Inkrafttreten
 01.01.2015
 01.01.2015
@@ -3646,9 +3695,9 @@ BAG-Fundstelle
 15-8
 15-8
 
-51
-
 435.111.1
+
+52
 
 Beschluss
 12.12.2014
@@ -3885,7 +3934,7 @@ geändert
 16-066
 16-066
 
-435.111.1
+53
 Beschluss
 20.10.2016
 20.10.2016
@@ -3933,7 +3982,7 @@ Beschluss
 30.06.2017
 30.06.2017
 
-52
+435.111.1
 Inkrafttreten
 01.11.2016
 01.11.2016
@@ -4122,7 +4171,7 @@ BAG-Fundstelle
 17-034
 17-034
 
-53
+435.111.1
 Beschluss
 30.06.2017
 30.06.2017
@@ -4170,7 +4219,7 @@ Beschluss
 30.06.2017
 30.06.2017
 
-435.111.1
+54
 Inkrafttreten
 01.08.2017
 01.08.2017
@@ -4359,9 +4408,9 @@ BAG-Fundstelle
 17-034
 17-034
 
-435.111.1
+55
 
-54
+435.111.1
 
 Beschluss
 30.06.2017
@@ -4567,9 +4616,9 @@ aufgehoben
 17-034
 18-014
 
-55
-
 435.111.1
+
+56
 
 Beschluss
 06.02.2018
@@ -4771,7 +4820,7 @@ eingefügt
 19-007
 19-007
 
-435.111.1
+57
 Beschluss
 25.01.2019
 25.01.2019
@@ -4819,7 +4868,7 @@ Beschluss
 25.01.2019
 25.01.2019
 
-56
+435.111.1
 Inkrafttreten
 01.03.2019
 01.03.2019
@@ -5008,7 +5057,7 @@ BAG-Fundstelle
 19-007
 19-007
 
-57
+435.111.1
 Beschluss
 25.01.2019
 25.01.2019
@@ -5017,8 +5066,11 @@ Beschluss
 25.01.2019
 04.12.2019
 04.12.2019
+19.05.2020
+19.05.2020
+19.05.2020
 
-435.111.1
+58
 Inkrafttreten
 01.03.2019
 01.03.2019
@@ -5027,6 +5079,9 @@ Inkrafttreten
 01.03.2019
 01.01.2020
 01.01.2020
+20.05.2020
+20.05.2020
+20.05.2020
 
 Element
 Art. 77 Abs. 3
@@ -5036,6 +5091,9 @@ Art. 92a
 Art. 95 Abs. 2
 Art. 91 Abs. 1
 Art. 92 Abs. 1
+Titel T5
+Art. T5-1
+Art. T5-2
 
 Änderung
 geändert
@@ -5045,6 +5103,9 @@ eingefügt
 eingefügt
 geändert
 geändert
+eingefügt
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 19-007
@@ -5054,10 +5115,13 @@ BAG-Fundstelle
 19-007
 19-085
 19-085
+20-051
+20-051
+20-051
+
+59
 
 435.111.1
-
-58
 
 Änderungstabelle - nach Artikel
 Element
@@ -5280,7 +5344,7 @@ BAG-Fundstelle
 15-39
 16-066
 
-59
+435.111.1
 Element
 Art. 3 Abs. 3
 Art. 3 Abs. 3
@@ -5328,7 +5392,7 @@ Art. 4d Abs. 3
 Art. 4d Abs. 4
 Art. 4e
 
-435.111.1
+60
 Beschluss
 01.05.2015
 20.10.2016
@@ -5517,7 +5581,7 @@ BAG-Fundstelle
 19-007
 15-8
 
-435.111.1
+61
 Element
 Art. 4f
 Art. 4f Abs. 2
@@ -5565,7 +5629,7 @@ Art. 21a Abs. 2
 Art. 21a Abs. 3
 Art. 21b
 
-60
+435.111.1
 Beschluss
 12.12.2014
 20.10.2016
@@ -5754,7 +5818,7 @@ BAG-Fundstelle
 17-034
 15-8
 
-61
+435.111.1
 Element
 Art. 21c
 Art. 21d
@@ -5798,7 +5862,7 @@ Art. 27 Abs. 1
 Art. 27 Abs. 1
 Art. 27 Abs. 2
 
-435.111.1
+62
 Beschluss
 12.12.2014
 12.12.2014
@@ -5979,7 +6043,7 @@ geändert
 17-034
 17-034
 
-435.111.1
+63
 Element
 Art. 27 Abs. 3
 Art. 28 Abs. 1
@@ -6027,7 +6091,7 @@ Art. 33s
 Art. 33t
 Titel 2.5
 
-62
+435.111.1
 Beschluss
 30.06.2017
 18.06.2013
@@ -6216,7 +6280,7 @@ BAG-Fundstelle
 13-57
 17-034
 
-63
+435.111.1
 Element
 Art. 34
 Art. 34 Abs. 2
@@ -6262,7 +6326,7 @@ Art. 39 Abs. 1
 Art. 40
 Art. 40 Abs. 1
 
-435.111.1
+64
 Beschluss
 30.06.2017
 27.05.2011
@@ -6443,7 +6507,7 @@ BAG-Fundstelle
 15-8
 18-014
 
-435.111.1
+65
 Element
 Art. 40 Abs. 1, Tabelle, "Erste Landessprache"
 Art. 40 Abs. 1, Tabelle, "Prüfungsdauer schriftlich"
@@ -6483,7 +6547,7 @@ Art. 47 Abs. 3
 Art. 47 Abs. 4
 Art. 47 Abs. 5
 
-64
+435.111.1
 Beschluss
 06.02.2018
 
@@ -6652,7 +6716,7 @@ eingefügt
 17-034
 18-014
 
-65
+435.111.1
 Element
 Art. 47a
 Art. 47a Abs. 1
@@ -6699,7 +6763,7 @@ Art. 59 Abs. 2
 Art. 59 Abs. 2, a
 Art. 59 Abs. 2, a
 
-435.111.1
+66
 Beschluss
 12.12.2014
 30.06.2017
@@ -6868,7 +6932,7 @@ aufgehoben
 18-014
 19-007
 
-435.111.1
+67
 Element
 Art. 59 Abs. 2, b
 Art. 59 Abs. 2, b
@@ -6916,7 +6980,7 @@ Art. 75
 Art. 76
 Art. 76 Abs. 1
 
-66
+435.111.1
 Beschluss
 06.02.2018
 25.01.2019
@@ -7105,7 +7169,7 @@ BAG-Fundstelle
 17-034
 13-57
 
-67
+435.111.1
 Element
 Art. 76 Abs. 1, b
 Art. 76 Abs. 2
@@ -7153,7 +7217,7 @@ Art. T1-1
 Titel T2
 Art. T2-1
 
-435.111.1
+68
 Beschluss
 30.06.2017
 18.06.2013
@@ -7342,23 +7406,29 @@ eingefügt
 13-57
 13-57
 
-435.111.1
+69
 Element
 Titel T3
 Art. T3-1
 Titel T4
 Art. T4-1
+Titel T5
+Art. T5-1
+Art. T5-2
 Anhang 1
 Anhang 2
 Anhang 2
 Anhang 3
 
-68
+435.111.1
 Beschluss
 12.12.2014
 12.12.2014
 01.05.2015
 01.05.2015
+19.05.2020
+19.05.2020
+19.05.2020
 27.05.2011
 12.12.2014
 30.06.2017
@@ -7369,12 +7439,18 @@ Inkrafttreten
 01.01.2015
 01.07.2015
 01.07.2015
+20.05.2020
+20.05.2020
+20.05.2020
 01.08.2011
 01.01.2015
 01.08.2017
 01.07.2015
 
 Änderung
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -7389,6 +7465,9 @@ BAG-Fundstelle
 15-8
 15-39
 15-39
+20-051
+20-051
+20-051
 11-87
 15-8
 17-034
