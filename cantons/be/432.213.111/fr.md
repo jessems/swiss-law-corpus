@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.213.111"
 title: "Direktionsverordnung über Beurteilungen, Schullaufbahnentscheide und Aufnahmen in Schulen während der Coronavirus-Krise"
 lang: "fr"
-version: "2020-05-01"
-source: "https://www.lexfind.ch/tolv/188050/fr"
+version: "2020-05-20"
+source: "https://www.lexfind.ch/tolv/188662/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32546"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance de Direction
 sur les évaluations, les décisions d’orientation et les admissions dans les
 écoles pendant la crise du coronavirus (ODEDC)
-du 30.04.2020 (état au 01.05.2020)
+du 30.04.2020 (état au 20.05.2020)
 
 La Direction de l’instruction publique et de la culture du canton de Berne,
 vu l’article 27, alinéa 1, lettres c et d de l’ordonnance du 10 janvier 2013 sur
@@ -30,11 +30,13 @@ Champ d'application
 1
 La présente ordonnance de Direction s’applique
 a
-b
+b*
 
 aux évaluations et aux décisions d’orientation à l’école obligatoire établies
 entre le 16 mars 2020 et le 31 juillet 2020,
-aux admissions dans les écoles au 1er août 2020.
+aux décisions concernant les admissions, les évaluations, les promotions
+et les examens rendues entre le 16 mars 2020 et le 31 juillet 2020 dans le
+domaine de la formation professionnelle.
 
 Art. 2
 But
@@ -47,7 +49,6 @@ Evaluation
 1
 Durant la période d’interdiction de l’enseignement présentiel à l’école obligatoire, l’évaluation a pour objectif de donner à l’élève des informations qui
 l’aident à faire des progrès (évaluation formative).
-
 1)
 
 RSB 432.211.1
@@ -157,14 +158,28 @@ RSB 432.213.11
 
 4
 
-3 Formation professionnelle
+3 Formation professionnelle initiale *
+3.1 Généralités *
+Art. 10a * Droit supplétif
+1
+Sauf dispositions contraires prévues dans la présente section, l’ordonnance
+de Direction du 6 avril 2006 sur la formation professionnelle, la formation continue et l’orientation professionnelle (ODFOP)2) s'applique.
+2
+
+Au surplus, il convient de respecter en particulier la législation fédérale sur la
+formation professionnelle liée à la crise du coronavirus.
+Art. 10b * Justes motifs
+1
+Pour de justes motifs, il est possible de déroger aux dispositions de la présente section si la personne en formation majeure ou les représentants légaux
+de la personne en formation mineure sont d'accord.
+
+3.2 Admission dans les écoles moyennes d'informatique *
 Art. 11
-Admission dans les écoles moyennes d’informatique
+*
 1
 Les examens d’aptitude pour entrer dans les écoles moyennes d’informatique
 ne sont pas organisés pour les candidats et les candidates qui ne remplissent
-pas les conditions énoncées à l’article 33k, alinéa 1, lettres a et b de l’ordonnance de Direction du 6 avril 2006 sur la formation professionnelle, la formation
-continue et l’orientation professionnelle (ODFOP) 1).
+pas les conditions énoncées à l’article 33k, alinéa 1, lettres a et b ODFOP. *
 2
 
 Ces candidats et candidates sont admis dans les écoles moyennes d’informatique s’ils ont réussi l’examen d’admission conformément à l’article 33n, alinéa
@@ -173,6 +188,129 @@ Ces candidats et candidates sont admis dans les écoles moyennes d’informatiqu
 
 Si les candidats et les candidates remplissant les conditions d’admission sont
 plus nombreux que les places disponibles, l’admission est effectuée en fonction du résultat à l’examen d’admission.
+
+3.3 Evaluation des prestations dans les bulletins semestriels *
+Art. 11a * Principe
+1
+Les notes semestrielles des bulletins semestriels sont calculées à partir des
+différentes notes individuelles obtenues à l’écrit et à l’oral.
+2
+
+Pour calculer la note de bulletin semestrielle, au moins deux notes individuelles doivent avoir été obtenues.
+
+2)
+
+RSB 435.111.1
+
+5
+
+432.213.111
+
+3
+
+Les notes obtenues dans le cadre de l'enseignement à distance sont prises
+en compte.
+4
+
+Les notes semestrielles sont calculées selon la procédure ordinaire, sauf
+dans les cas prévus aux articles 11b à 11d.
+Art. 11b * Détérioration des notes ou nombre de notes insuffisant
+1
+La note de bulletin du premier semestre de l'année scolaire 2019-2020 est reprise dans le bulletin du second semestre dans les cas suivants:
+a
+
+la note de bulletin du second semestre serait inférieure à celle du premier
+semestre;
+b
+le nombre de notes individuelles obtenues est inférieur à deux.
+2
+Si le nombre de notes individuelles obtenues est inférieur à deux et si aucune
+note de bulletin n'a été attribuée au premier semestre de l'année scolaire 20192020, la mention «suivi» est inscrite dans le certificat semestriel.
+Art. 11c * Organisation particulière de l’enseignement
+1
+En cas d’organisation particulière de l’enseignement,
+a
+b
+
+la note obtenue est reprise dans le bulletin semestriel si l'enseignement
+modulaire ou l'enseignement sous forme de blocs a été mené à terme
+avant le 16 mars 2020;
+la mention «suivi» est inscrite dans le bulletin semestriel si l'enseignement
+modulaire n'a pas été mené à terme avant le 16 mars 2020.
+
+Art. 11d * Cours de culture générale étendue (cours CGE)
+1
+Si une note semestrielle figurant dans un certificat sanctionnant la formation
+professionnelle initiale doit être reprise dans le bulletin semestriel du cours
+CGE, la mention «suivi» est inscrite dans le bulletin semestriel.
+
+3.4 Promotions dans les cours CGE et les écoles de commerce *
+Art. 11e *
+1
+Quiconque ne remplit pas, au terme d'une admission ou d'une promotion provisoires, les conditions de promotion dans un cours CGE ou une école de commerce sans maturité professionnelle est admis provisoirement au semestre suivant. Ce bulletin semestriel insuffisant n'est pas pris en compte pour les promotions suivantes.
+
+432.213.111
+
+6
+
+2
+
+Quiconque ne remplit pas, au terme d'une admission ou d'une promotion provisoires, les conditions de promotion en école moyenne d'informatique ou en
+école de commerce avec maturité professionnelle est exclu de la formation.
+
+3.5 Evaluation des prestations dans les certificats sanctionnant une
+formation *
+Art. 11f *
+1
+Aucune note semestrielle n'est inscrite dans les certificats sanctionnant une
+formation. Seule la mention «suivi» est indiquée.
+
+3.6 Attestation de cours de culture générale étendue (attestation de
+cours CGE) *
+Art. 11g *
+1
+Si la mention «suivi» figure dans le bulletin semestriel du cours CGE dans
+une branche, la note de branche attribuée dans l'attestation de cours CGE est
+calculée sur la base des notes des deux derniers bulletins semestriels dans la
+branche en question. Si une seule note semestrielle a été attribuée, celle-ci
+sert de base au calcul de la note de branche.
+
+3.7 Procédure de qualification en culture générale *
+Art. 11h *
+1
+La procédure de qualification en culture générale est régie par l'ordonnance
+fédérale du 16 avril 2020 relative à l’organisation des procédures de qualification de la formation professionnelle initiale en 2020 dans le contexte du coronavirus (ordonnance COVID-19 procédures de qualification formation professionnelle initiale)1).
+2
+
+L'article 70a, alinéa 1 et l'article 70c, alinéa 1 ODFOP ne s'appliquent pas.
+
+3.8 Admission à l'examen de maturité professionnelle pour les
+professionnels qualifiés *
+Art. 11i *
+1
+L'admission à l'examen de maturité professionnelle pour les professionnels
+qualifiés (EMP 2) n'est pas soumise à la condition énoncée à l'article 52, alinéa
+1, lettre a ODFOP.
+1)
+
+RS 412.101.243
+
+7
+
+432.213.111
+
+3.9 Organisation des examens de maturité professionnelle *
+Art. 11k *
+1
+La Commission cantonale de maturité professionnelle statue sur la date d'organisation des examens prévus aux articles 6 à 8 de l'ordonnance fédérale du
+29 avril 2020 relative à l’organisation des examens cantonaux de la maturité
+professionnelle fédérale et à la promotion en 2020 dans le contexte de la pandémie de coronavirus (ordonnance COVID-19 examens cantonaux de maturité
+professionnelle)1).
+2
+
+Elle rend toutes les autres décisions qui sont liées à ces examens et qui n'ont
+pas été attribuées à un autre organe. Elle peut déléguer cette compétence à
+son président ou à sa présidente.
 
 4 Entrée en vigueur et durée de validité
 Art. 12
@@ -188,22 +326,72 @@ Berne, le 30 avril 2020
 1)
 2)
 
-RSB 435.111.1
+RS 412.103.2
 RSB 103.1
 
 La directrice de l’instruction publique et de la
 culture: Häsler
 
-5
-
 432.213.111
+
+8
 
 Tableau des modifications par date de décision
 Décision
 30.04.2020
+19.05.2020
+19.05.2020
+19.05.2020
+19.05.2020
+19.05.2020
+19.05.2020
+19.05.2020
+19.05.2020
+19.05.2020
+19.05.2020
+19.05.2020
+19.05.2020
+19.05.2020
+19.05.2020
+19.05.2020
+19.05.2020
+19.05.2020
+19.05.2020
+19.05.2020
+19.05.2020
+19.05.2020
+19.05.2020
+19.05.2020
+19.05.2020
+19.05.2020
 
 Entrée en vigueur
 01.05.2020
+20.05.2020
+20.05.2020
+20.05.2020
+20.05.2020
+20.05.2020
+20.05.2020
+20.05.2020
+20.05.2020
+20.05.2020
+20.05.2020
+20.05.2020
+20.05.2020
+20.05.2020
+20.05.2020
+20.05.2020
+20.05.2020
+20.05.2020
+20.05.2020
+20.05.2020
+20.05.2020
+20.05.2020
+20.05.2020
+20.05.2020
+20.05.2020
+20.05.2020
 
 Elément
 
@@ -212,14 +400,89 @@ Modification
 Référence ROB
 
 Texte législatif
+Art. 1 al. 1, b
+Titre 3
+Titre 3.1
+Art. 10a
+Art. 10b
+Titre 3.2
+Art. 11
+Art. 11 al. 1
+Titre 3.3
+Art. 11a
+Art. 11b
+Art. 11c
+Art. 11d
+Titre 3.4
+Art. 11e
+Titre 3.5
+Art. 11f
+Titre 3.6
+Art. 11g
+Titre 3.7
+Art. 11h
+Titre 3.8
+Art. 11i
+Titre 3.9
+Art. 11k
 
 première version
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+titre modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
 
 20-039
+20-051
+20-051
+20-051
+20-051
+20-051
+20-051
+20-051
+20-051
+20-051
+20-051
+20-051
+20-051
+20-051
+20-051
+20-051
+20-051
+20-051
+20-051
+20-051
+20-051
+20-051
+20-051
+20-051
+20-051
+20-051
+
+9
 
 432.213.111
-
-6
 
 Tableau des modifications par disposition
 Elément
@@ -227,16 +490,141 @@ Elément
 Décision
 
 Texte législatif
+Art. 1 al. 1, b
+Titre 3
+Titre 3.1
+Art. 10a
+Art. 10b
+Titre 3.2
+Art. 11
+Art. 11 al. 1
+Titre 3.3
+Art. 11a
+Art. 11b
+Art. 11c
+Art. 11d
+Titre 3.4
+Art. 11e
+Titre 3.5
+Art. 11f
+Titre 3.6
+Art. 11g
+Titre 3.7
+Art. 11h
+Titre 3.8
+Art. 11i
+Titre 3.9
+Art. 11k
 
 30.04.2020
+19.05.2020
+19.05.2020
+19.05.2020
+19.05.2020
+19.05.2020
+19.05.2020
+19.05.2020
+19.05.2020
+19.05.2020
+19.05.2020
+19.05.2020
+19.05.2020
+19.05.2020
+19.05.2020
+19.05.2020
+19.05.2020
+19.05.2020
+19.05.2020
+19.05.2020
+19.05.2020
+19.05.2020
+19.05.2020
+19.05.2020
+19.05.2020
+19.05.2020
 
 Entrée en vigueur
 01.05.2020
+20.05.2020
+20.05.2020
+20.05.2020
+20.05.2020
+20.05.2020
+20.05.2020
+20.05.2020
+20.05.2020
+20.05.2020
+20.05.2020
+20.05.2020
+20.05.2020
+20.05.2020
+20.05.2020
+20.05.2020
+20.05.2020
+20.05.2020
+20.05.2020
+20.05.2020
+20.05.2020
+20.05.2020
+20.05.2020
+20.05.2020
+20.05.2020
+20.05.2020
 
 Modification
 
 Référence ROB
 
 première version
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+titre modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
 
 20-039
+20-051
+20-051
+20-051
+20-051
+20-051
+20-051
+20-051
+20-051
+20-051
+20-051
+20-051
+20-051
+20-051
+20-051
+20-051
+20-051
+20-051
+20-051
+20-051
+20-051
+20-051
+20-051
+20-051
+20-051
+20-051
