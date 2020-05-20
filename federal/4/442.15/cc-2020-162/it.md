@@ -4,8 +4,8 @@ sr: "442.15"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/162"
 title: "Ordinanza del 20 marzo 2020 per attenuare l'impatto economico del coronavirus (COVID-19) nel settore della cultura (Ordinanza COVID cultura)"
 lang: "it"
-version: "2020-03-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/162/20200321/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-162-20200321-it-pdf-a.pdf"
+version: "2020-05-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/162/20200521/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-162-20200521-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,10 @@ per attenuare l’impatto economico del coronavirus
 442.15
 
 (Ordinanza COVID cultura)
-del 20 marzo 2020 (Stato 21 marzo 2020)
+del 20 marzo 2020 (Stato 21 maggio 2020)
 
 Il Consiglio federale svizzero,
-visto l’articolo 185 capoverso 3 della Costituzione federale1;
-visto l’articolo 46 della legge dell’11 dicembre 20092 sulla promozione della cultura,
+visto l’articolo 185 capoverso 3 della Costituzione federale1,2
 ordina:
 
 Sezione 1: Disposizioni generali
@@ -72,23 +71,22 @@ RU 2020 855
 1
 RS 101
 2
-RS 442.1
+Nuovo testo giusta il n. I dell’O del 13 mag. 2020, in vigore dal 21 mag. 2020
+(RU 2020 1583).
 
 1
 
 442.15
-Art. 3
 
 Promozione della cultura
+
+Art. 3
 
 Misure di sostegno
 
 1 La presente ordinanza prevede le seguenti misure di sostegno:
 
-a.
-
-aiuti finanziari immediati per imprese culturali e operatori culturali;
-
+a.3 aiuti finanziari immediati per operatori culturali;
 b.
 
 indennità per perdita di guadagno per imprese culturali e operatori culturali;
@@ -100,35 +98,7 @@ sostegno di organizzazioni culturali amatoriali.
 2 Non sussiste alcun diritto a prestazioni ai sensi della presente ordinanza.
 
 Sezione 2: Aiuti finanziari immediati
-Art. 4
-
-Aiuti finanziari immediati per le imprese culturali
-
-1 Alle imprese culturali sono assegnati su richiesta prestiti rimborsabili senza inte-
-
-ressi per assicurarne la liquidità, nella misura in cui quest’ultima sia messa a rischio
-da provvedimenti statali volti a combattere il coronavirus (COVID-19).
-2 Le imprese culturali a scopo di lucro sono escluse dai prestiti di cui al capoverso 1.
-3 I prestiti ammontano al massimo al 30 per cento dei ricavi dell’impresa culturale
-
-conformemente all’ultimo conto annuale rivisto.
-4 Dai ricavi di cui al capoverso 3 vengono detratte eventuali sovvenzioni pubbliche.
-
-Art. 5
-
-Procedura per ottenere gli aiuti finanziari immediati per imprese
-culturali
-
-1 Le
-
-richieste devono essere presentate presso gli uffici competenti definiti dai
-rispettivi Cantoni.
-
-2 Il Cantone competente è quello in cui ha sede l’impresa culturale.
-3 I Cantoni decidono in merito alle richieste.
-4 La Confederazione mette a disposizione dei Cantoni tutti mezzi finanziari necessa-
-
-ri per gli aiuti finanziari immediati.
+Art. 4 e 54
 Art. 6
 
 Aiuti finanziari immediati per operatori culturali
@@ -146,17 +116,10 @@ l’imposta federale diretta e dalla prova di una situazione di bisogno.
 3 Gli aiuti finanziari d’emergenza ammontano al massimo a 196 franchi al giorno.
 
 Sono calcolati sulla base dell’attuale prassi dell’associazione Suisseculture Sociale.
+4 Le indennità per perdita di guadagno percepite da lavoratori indipendenti confor-
 
-2
-
-Ordinanza COVID cultura
-
-442.15
-
-4 Gli aiuti finanziari immediati sono detratti dalle indennità per perdita di guadagno
-
-percepite da lavoratori indipendenti conformemente all’ordinanza del 24 novembre
-20043 sulle indennità di perdita di guadagno.
+memente all’ordinanza COVID-19 perdita di guadagno del 20 marzo 20205 sono
+computate sugli aiuti finanziari d’emergenza.6
 Art. 7
 
 Procedura per ottenere gli aiuti finanziari immediati per operatori
@@ -167,6 +130,24 @@ culturali
 3 La Confederazione mette a disposizione di Suisseculture Sociale tutti mezzi finanziari necessari per gli aiuti finanziari immediati.
 4 La Confederazione rimborsa l’associazione Suisseculture Sociale per le spese
 legate all’erogazione di aiuti finanziari immediati.
+
+3
+4
+5
+6
+
+2
+
+Nuovo testo giusta il n. I dell’O del 13 mag. 2020, in vigore dal 21 mag. 2020
+(RU 2020 1583).
+Abrogati dal n. I dell’O del 13 mag. 2020, con effetto dal 21 mag. 2020 (RU 2020 1583).
+RS 830.31
+Nuovo testo giusta il n. I dell’O del 13 mag. 2020, in vigore dal 21 mag. 2020
+(RU 2020 1583).
+
+Ordinanza COVID cultura
+
+442.15
 
 Sezione 3: Indennità per perdita di guadagno
 Art. 8
@@ -202,16 +183,6 @@ Cantoni.
 
 te dai Cantoni.
 
-3
-
-RS 834.11
-
-3
-
-442.15
-
-Promozione della cultura
-
 Sezione 4: Organizzazioni culturali amatoriali
 Art. 10
 1 Su richiesta, alle organizzazioni culturali amatoriali sono assegnati aiuti finanziari
@@ -227,6 +198,12 @@ tutti i mezzi finanziari necessari per le indennità.
 5 La Confederazione rimborsa le associazioni di cui al capoverso 2 per le spese
 legate all’erogazione delle indennità.
 
+3
+
+442.15
+
+Promozione della cultura
+
 Sezione 5: Esecuzione
 Art. 11
 1 L’Ufficio federale della cultura esegue la presente ordinanza.
@@ -241,5 +218,12 @@ Sezione 6: Entrata in vigore
 Art. 12
 1 La presente ordinanza entra in vigore il 21 marzo 2020.
 2 Si applica per la durata di due mesi a partire dalla data d’entrata in vigore.
+3 La durata di validità della presente ordinanza è prorogata fino al 20 settembre
+
+2020.7
+
+7
 
 4
+
+Introdotto dal n. I dell’O del 13 mag. 2020, in vigore dal 21 mag. 2020 (RU 2020 1583).

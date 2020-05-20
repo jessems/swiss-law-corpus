@@ -4,8 +4,8 @@ sr: "442.15"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/162"
 title: "Verordnung vom 20. März 2020 über die Abfederung der wirtschaftlichen Auswirkungen des Coronavirus (COVID-19) im Kultursektor (COVID-Verordnung Kultur)"
 lang: "de"
-version: "2020-03-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/162/20200321/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-162-20200321-de-pdf-a.pdf"
+version: "2020-05-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/162/20200521/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-162-20200521-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,11 +14,10 @@ Verordnung
 über die Abfederung der wirtschaftlichen Auswirkungen
 des Coronavirus (COVID-19) im Kultursektor
 (COVID-Verordnung Kultur)
-vom 20. März 2020 (Stand am 21. März 2020)
+vom 20. März 2020 (Stand am 21. Mai 2020)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 185 Absatz 3 der Bundesverfassung1
-und auf Artikel 46 des Kulturförderungsgesetzes vom 11. Dezember 20092,
+gestützt auf Artikel 185 Absatz 3 der Bundesverfassung1,2
 verordnet:
 
 1. Abschnitt: Allgemeine Bestimmungen
@@ -62,7 +61,8 @@ AS 2020 855
 1
 SR 101
 2
-SR 442.1
+Fassung gemäss Ziff. I der V vom 13. Mai 2020, in Kraft seit 21. Mai 2020
+(AS 2020 1583).
 
 1
 
@@ -86,10 +86,7 @@ Unterstützungsmassnahmen
 
 1 Diese Verordnung sieht folgende Unterstützungsmassnahmen vor:
 
-a.
-
-Soforthilfen für Kulturunternehmen und für Kulturschaffende;
-
+a.3 Soforthilfen für Kulturschaffende;
 b.
 
 Ausfallsentschädigungen für Kulturunternehmen und für Kulturschaffende;
@@ -101,34 +98,7 @@ Unterstützung von Kulturvereinen im Laienbereich.
 2 Es besteht kein Rechtsanspruch auf Leistungen nach dieser Verordnung.
 
 2. Abschnitt: Soforthilfen
-Art. 4
-
-Soforthilfen für Kulturunternehmen
-
-1 Kulturunternehmen erhalten auf Gesuch rückzahlbare zinslose Darlehen zur Si-
-
-cherstellung ihrer Liquidität, sofern diese durch staatliche Massnahmen zur Bekämpfung des Coronavirus (COVID-19) gefährdet ist.
-2 Ausgenommen von den Darlehen nach Absatz 1 sind gewinnorientierte Kulturun-
-
-ternehmen.
-3 Die Darlehen belaufen sich auf höchstens 30 Prozent der Erträge des Kulturunter-
-
-nehmens gemäss der letzten revidierten Jahresrechnung.
-4 Von den Erträgen nach Absatz 3 werden Subventionen der öffentlichen Hand
-
-abgezogen.
-Art. 5
-
-Verfahren für Soforthilfen für Kulturunternehmen
-
-1 Gesuche sind bei den von den Kantonen bezeichneten zuständigen Stellen einzu-
-
-reichen.
-2 Örtlich zuständig ist der Kanton am Sitz des Kulturunternehmens.
-3 Die Kantone entscheiden über die Gesuche.
-4 Der Bund stellt den Kantonen die für die Soforthilfen notwendigen Finanzmittel
-
-vollumfänglich zur Verfügung.
+Art. 4 und 54
 Art. 6
 
 Soforthilfen für Kulturschaffende
@@ -137,12 +107,6 @@ Soforthilfen für Kulturschaffende
 
 der unmittelbaren Lebenshaltungskosten, sofern diese aufgrund staatlicher Massnahmen zur Bekämpfung des Coronavirus (COVID-19) nicht selber gedeckt werden
 können.
-2
-
-COVID-Verordnung Kultur
-
-442.15
-
 2 Grundlage für die Beurteilung des Anspruchs ist die letzte Veranlagung der direk-
 
 ten Bundessteuer und der Nachweis einer wirtschaftlichen Notlage.
@@ -151,14 +115,33 @@ ten Bundessteuer und der Nachweis einer wirtschaftlichen Notlage.
 gen nach der geltenden Praxis des Vereins Suisseculture Sociale.
 4 Entschädigungen für den Erwerbsausfall von Selbstständigerwerbenden gemäss
 
-der Verordnung vom 24. November 20043 zum Erwerbsersatzgesetz werden an die
-Nothilfe angerechnet.
+der COVID-19-Verordnung Erwerbsausfall vom 20. März 20205 werden an die
+Nothilfe angerechnet.6
 Art. 7
 
 Verfahren für Soforthilfen für Kulturschaffende
 
 1 Gesuche sind beim Verein Suisseculture Sociale einzureichen.
 2 Suisseculture Sociale entscheidet über die Gesuche.
+3
+4
+5
+6
+
+2
+
+Fassung gemäss Ziff. I der V vom 13. Mai 2020, in Kraft seit 21. Mai 2020
+(AS 2020 1583).
+Aufgehoben durch Ziff. I der V vom 13. Mai 2020, mit Wirkung seit 21. Mai 2020
+(AS 2020 1583).
+SR 830.31
+Fassung gemäss Ziff. I der V vom 13. Mai 2020, in Kraft seit 21. Mai 2020
+(AS 2020 1583).
+
+COVID-Verordnung Kultur
+
+442.15
+
 3 Der Bund stellt Suisseculture Sociale die für die Soforthilfen notwendigen Finanzmittel vollumfänglich zur Verfügung.
 4 Er entschädigt Suisseculture Sociale für den Aufwand in Zusammenhang mit der
 Ausrichtung der Soforthilfen.
@@ -190,16 +173,6 @@ am Wohnsitz der Kulturschaffenden.
 3 Die Kantone entscheiden über die Gesuche.
 4 Der Bund beteiligt sich zur Hälfte an den von den Kantonen zugesagten Ausfallentschädigungen.
 
-3
-
-SR 834.11
-
-3
-
-442.15
-
-Kulturförderung
-
 4. Abschnitt: Kulturvereine im Laienbereich
 Art. 10
 1 Kulturvereine im Laienbereich erhalten auf Gesuch Finanzhilfen für den mit der
@@ -212,6 +185,13 @@ bereich, abhängig von der Zahl der vertretenen Aktiven.
 4 Der Bund stellt den Verbänden nach Absatz 2 die für die Entschädigungen not-
 
 wendigen Finanzmittel vollumfänglich zur Verfügung.
+
+3
+
+442.15
+
+Kulturförderung
+
 5 Er entschädigt die Verbände nach Absatz 2 für den Aufwand in Zusammenhang
 mit der Ausrichtung der Entschädigungen.
 
@@ -227,5 +207,13 @@ lich die Gesuchs- und die Zahlungsmodalitäten.
 Art. 12
 1 Diese Verordnung tritt am 21. März 2020 in Kraft.
 2 Sie gilt für die Dauer von zwei Monaten ab Inkrafttreten.
+3 Die Geltungsdauer dieser Verordnung wird bis zum 20. September 2020 verlän-
+
+gert.7
+
+7
 
 4
+
+Eingefügt durch Ziff. I der V vom 13. Mai 2020, in Kraft seit 21. Mai 2020
+(AS 2020 1583).
