@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "101.5"
 title: "Verordnung über die Unterstützungsmassnahmen zur Abfederung der wirtschaftlichen Auswirkungen des Coronavirus (COVID-19) im Kultursektor"
 lang: "de"
-version: "2020-04-08"
-source: "https://www.lexfind.ch/tolv/185882/de"
+version: "2020-05-21"
+source: "https://www.lexfind.ch/tolv/189169/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32453"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Verordnung
 über die Unterstützungsmassnahmen zur Abfederung der
 wirtschaftlichen Auswirkungen des Coronavirus (COVID-19) im
 Kultursektor (CKKV)
-vom 08.04.2020 (Stand 08.04.2020)
+vom 08.04.2020 (Stand 21.05.2020)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 91 Absatz 1 der Kantonsverfassung (KV)1),
@@ -27,10 +27,10 @@ Art. 1
 Gegenstand
 1
 Diese Verordnung regelt den Vollzug der folgenden Unterstützungsmassnahmen nach der eidgenössischen Verordnung vom 20. März 2020 über die Abfederung der wirtschaftlichen Auswirkungen des Coronavirus (COVID-19) im Kultursektor (COVID-Verordnung Kultur)2):
-a
+a*
 b
 
-Soforthilfen für Kulturunternehmen,
+…
 Ausfallentschädigungen für Kulturunternehmen und für Kulturschaffende.
 
 Art. 2
@@ -43,8 +43,7 @@ Gesuchseinreichung
 Gesuche um Unterstützungsmassnahmen sind elektronisch durch das Gesuchsportal der Kulturförderung des Kantons Bern einzureichen.
 2
 
-Sie sind umgehend, spätestens aber bis am 20. Mai 2020 einzureichen.
-
+Sie sind umgehend, spätestens aber bis am 20. September 2020 einzureichen. *
 3
 
 Wird das Gesuch nach Ablauf dieser Frist eingereicht, ist das Recht auf Prü fung des Gesuchs verwirkt.
@@ -95,14 +94,20 @@ Art. 5
 Zuständigkeit
 1
 Das Amt für Kultur entscheidet über die Gesuche.
-Art. 6
-Laufzeit der Darlehen für die Soforthilfen
-1
-Die Laufzeit der Darlehen für Soforthilfen beträgt höchstens 60 Monate.
+Art. 6 *
+
+…
+
 Art. 7
-Finanzierung
 1
-Die Soforthilfen werden mit den vom Bund zur Verfügung gestellten Finanzmitteln finanziert.
+…*
+
+Finanzierung
+
+2
+
+Die Ausfallentschädigungen werden mit den von Bund und Kanton zur Verfügung gestellten Finanzmitteln finanziert. Der Regierungsrat bewilligt abschliessend und mit separatem Beschluss einen Rahmenkredit zur Finanzierung des
+kantonalen Teils der Ausfallentschädigungen.
 
 1)
 
@@ -112,10 +117,6 @@ SR 951.261
 
 101.5
 
-2
-
-Die Ausfallentschädigungen werden mit den von Bund und Kanton zur Verfügung gestellten Finanzmitteln finanziert. Der Regierungsrat bewilligt abschliessend und mit separatem Beschluss einen Rahmenkredit zur Finanzierung des
-kantonalen Teils der Ausfallentschädigungen.
 Art. 8
 Inkrafttreten und Befristung
 1
@@ -126,7 +127,7 @@ b
 Artikel 7 tritt am 8. April 2020 in Kraft;
 die übrigen Artikel treten am 9. April 2020 in Kraft.
 2
-Sie gilt bis am 31. Oktober 2020.
+Sie gilt bis am 28. Februar 2021. *
 3
 
 Sie wird dem Grossen Rat zur Genehmigung unterbreitet.
@@ -135,6 +136,14 @@ Sie wird dem Grossen Rat zur Genehmigung unterbreitet.
 
 Sie ist in Anwendung der Artikel 7 und 8 des Publikationsgesetzes vom 18.
 Januar 1993 (PuG)1) amtlich zu veröffentlichen (ausserordentliche Veröffentlichung).
+
+T1 Übergangsbestimmung der Änderung vom 17.06.2020 *
+Art. T1-1 *
+1
+Auf die bis am 20. Mai 2020 eingereichten Gesuche um Soforthilfe ist das bisherige Recht anwendbar.
+2
+
+Auf beim Inkrafttreten dieser Änderung hängige Gesuche um Ausfallentschädigungen ist das neue Verfahrensrecht anwendbar.
 
 Bern, 8. April 2020
 
@@ -153,18 +162,53 @@ Der Staatsschreiber: Auer
 Änderungstabelle - nach Beschluss
 Beschluss
 08.04.2020
+17.06.2020
+17.06.2020
+17.06.2020
+17.06.2020
+17.06.2020
+17.06.2020
+17.06.2020
 
 Inkrafttreten
 08.04.2020
+21.05.2020
+21.05.2020
+21.05.2020
+21.05.2020
+21.05.2020
+21.05.2020
+21.05.2020
 
 Element
 Erlass
+Art. 1 Abs. 1, a
+Art. 3 Abs. 2
+Art. 6
+Art. 7 Abs. 1
+Art. 8 Abs. 2
+Titel T1
+Art. T1-1
 
 Änderung
 Erstfassung
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 20-028
+20-062
+20-062
+20-062
+20-062
+20-062
+20-062
+20-062
 
 5
 
@@ -173,15 +217,50 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 1 Abs. 1, a
+Art. 3 Abs. 2
+Art. 6
+Art. 7 Abs. 1
+Art. 8 Abs. 2
+Titel T1
+Art. T1-1
 
 Beschluss
 08.04.2020
+17.06.2020
+17.06.2020
+17.06.2020
+17.06.2020
+17.06.2020
+17.06.2020
+17.06.2020
 
 Inkrafttreten
 08.04.2020
+21.05.2020
+21.05.2020
+21.05.2020
+21.05.2020
+21.05.2020
+21.05.2020
+21.05.2020
 
 Änderung
 Erstfassung
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 20-028
+20-062
+20-062
+20-062
+20-062
+20-062
+20-062
+20-062
