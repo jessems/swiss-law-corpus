@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "101.5"
 title: "Verordnung über die Unterstützungsmassnahmen zur Abfederung der wirtschaftlichen Auswirkungen des Coronavirus (COVID-19) im Kultursektor"
 lang: "fr"
-version: "2020-04-08"
-source: "https://www.lexfind.ch/tolv/185882/fr"
+version: "2020-05-21"
+source: "https://www.lexfind.ch/tolv/189169/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32453"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Ordonnance
 sur les mesures de soutien visant l’atténuation des conséquences
 économiques du coronavirus (COVID-19) dans le secteur de la culture
 (OCCVC)
-du 08.04.2020 (état au 08.04.2020)
+du 08.04.2020 (état au 21.05.2020)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 91, alinéa 1 de la Constitution cantonale (ConstC) 1),
@@ -30,10 +30,10 @@ La présente ordonnance règle l’exécution des mesures de soutien ci-après
 conformément à l’ordonnance fédérale du 20 mars 2020 sur l’atténuation des
 conséquences économiques du coronavirus (COVID-19) dans le secteur de la
 culture (ordonnance COVID dans le secteur de la culture)2):
-a
+a*
 b
 
-aides d’urgence aux entreprises culturelles,
+…
 indemnités pour pertes financières en faveur des entreprises culturelles et
 des acteurs et actrices culturels.
 
@@ -50,7 +50,7 @@ culturelles du canton de Berne.
 2
 
 Elles doivent être déposées immédiatement, mais au plus tard jusqu’au 20
-mai 2020.
+septembre 2020. *
 3
 
 Si la demande est envoyée après échéance de ce délai, le droit à l’examen
@@ -106,15 +106,20 @@ Art. 5
 Compétence
 1
 L’Office de la culture statue sur les demandes.
-Art. 6
-Durée des prêts pour les aides d’urgence
-1
-La durée des prêts pour les aides d’urgence est fixée à 60 mois au plus.
-Art. 7
-Financement
-1
-Les aides d’urgence sont financées grâce aux moyens financiers mis à disposition par la Confédération.
+Art. 6 *
 
+…
+
+Art. 7
+1
+…*
+
+Financement
+
+2
+
+Les indemnités pour pertes financières sont financées grâce aux moyens financiers mis à disposition par la Confédération et par le canton. Le Conseilexécutif est seul compétent pour autoriser un crédit-cadre par arrêté distinct
+pour le financement de la part cantonale des indemnités pour pertes financières.
 1)
 
 RS 951.261
@@ -123,10 +128,6 @@ RS 951.261
 
 101.5
 
-2
-
-Les indemnités pour pertes financières sont financées grâce aux moyens financiers mis à disposition par la Confédération et par le canton. Le Conseilexécutif est seul compétent pour autoriser un crédit-cadre par arrêté distinct
-pour le financement de la part cantonale des indemnités pour pertes financières.
 Art. 8
 Entrée en vigueur et durée de validité
 1
@@ -137,7 +138,7 @@ b
 l’article 7 entre en vigueur le 8 avril 2020;
 les autres articles entrent en vigueur le 9 avril 2020.
 2
-La validité de la présente ordonnance est limitée au 31 octobre 2020.
+La validité de la présente ordonnance est limitée au 28 février 2021. *
 3
 
 La présente ordonnance est soumise à l’approbation du Grand Conseil.
@@ -146,6 +147,16 @@ La présente ordonnance est soumise à l’approbation du Grand Conseil.
 
 Elle est publiée en application des articles 7 et 8 de la loi du 18 janvier 1993
 sur les publications officielles (LPO)1) (publication extraordinaire).
+
+T1 Disposition transitoire de la modification du 17.06.2020 *
+Art. T1-1 *
+1
+L’ancien droit s’applique aux demandes d’aides d’urgence déposées jusqu'au
+20 mai 2020.
+2
+
+Le nouveau droit procédural s’applique aux demandes d’indemnités pour
+pertes financières en cours à la date d’entrée en vigueur de la présente modifi cation.
 
 Berne, le 8 avril 2020
 
@@ -164,9 +175,23 @@ le chancelier: Auer
 Tableau des modifications par date de décision
 Décision
 08.04.2020
+17.06.2020
+17.06.2020
+17.06.2020
+17.06.2020
+17.06.2020
+17.06.2020
+17.06.2020
 
 Entrée en vigueur
 08.04.2020
+21.05.2020
+21.05.2020
+21.05.2020
+21.05.2020
+21.05.2020
+21.05.2020
+21.05.2020
 
 Elément
 
@@ -175,10 +200,31 @@ Modification
 Référence ROB
 
 Texte législatif
+Art. 1 al. 1, a
+Art. 3 al. 2
+Art. 6
+Art. 7 al. 1
+Art. 8 al. 2
+Titre T1
+Art. T1-1
 
 première version
+abrogé
+modifié
+abrogé
+abrogé
+modifié
+introduit
+introduit
 
 20-028
+20-062
+20-062
+20-062
+20-062
+20-062
+20-062
+20-062
 
 5
 
@@ -190,16 +236,51 @@ Elément
 Décision
 
 Texte législatif
+Art. 1 al. 1, a
+Art. 3 al. 2
+Art. 6
+Art. 7 al. 1
+Art. 8 al. 2
+Titre T1
+Art. T1-1
 
 08.04.2020
+17.06.2020
+17.06.2020
+17.06.2020
+17.06.2020
+17.06.2020
+17.06.2020
+17.06.2020
 
 Entrée en vigueur
 08.04.2020
+21.05.2020
+21.05.2020
+21.05.2020
+21.05.2020
+21.05.2020
+21.05.2020
+21.05.2020
 
 Modification
 
 Référence ROB
 
 première version
+abrogé
+modifié
+abrogé
+abrogé
+modifié
+introduit
+introduit
 
 20-028
+20-062
+20-062
+20-062
+20-062
+20-062
+20-062
+20-062
