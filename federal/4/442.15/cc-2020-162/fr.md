@@ -4,8 +4,8 @@ sr: "442.15"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/162"
 title: "Ordonnance du 20 mars 2020 sur l'atténuation des conséquences économiques du coronavirus (COVID-19) dans le secteur de la culture (Ordonnance COVID dans le secteur de la culture)"
 lang: "fr"
-version: "2020-03-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/162/20200321/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-162-20200321-fr-pdf-a.pdf"
+version: "2020-05-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/162/20200521/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-162-20200521-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,11 +14,10 @@ Ordonnance
 sur l’atténuation des conséquences économiques
 du coronavirus (COVID-19) dans le secteur de la culture
 (Ordonnance COVID dans le secteur de la culture)
-du 20 mars 2020 (Etat le 21 mars 2020)
+du 20 mars 2020 (Etat le 21 mai 2020)
 
 Le Conseil fédéral suisse,
-vu l’art. 185, al. 3, de la Constitution1,
-vu l’art. 46 de la loi du 11 décembre 2009 sur l’encouragement de la culture2,
+vu l’art. 185, al. 3, de la Constitution1,2
 arrête:
 
 Section 1
@@ -64,7 +63,8 @@ RO 2020 855
 1
 RS 101
 2
-RS 442.1
+Nouvelle teneur selon le ch. I de l’O du 13 mai 2020, en vigueur depuis le 21 mai 2020
+(RO 2020 1583).
 
 1
 
@@ -88,10 +88,7 @@ Mesures de soutien
 
 1 La présente ordonnance prévoit les mesures de soutien suivantes:
 
-a.
-
-aides d’urgence aux entreprises culturelles et aux acteurs culturels;
-
+a.3 aides d’urgence aux acteurs culturels;
 b.
 
 indemnités pour pertes financières en faveur des entreprises culturelles et
@@ -107,29 +104,7 @@ Section 2
 
 Aides d’urgence
 
-Art. 4
-
-Aides d’urgence aux entreprises culturelles
-
-1 Les entreprises culturelles reçoivent, sur demande, des prêts remboursables sans
-
-intérêts pour assurer leur liquidité, pour autant que les mesures prises par le gouvernement pour lutter contre l’épidémie de coronavirus (COVID-19) mettent cette
-dernière en péril.
-2 Les entreprises culturelles à but lucratif sont exclues des prêts visés à l’al. 1.
-3 Les prêts s’élèvent au maximum à 30 % des revenus de l’entreprise culturelle
-
-conformément aux derniers comptes annuels révisés.
-4 Les subventions des pouvoirs publics sont déduites des revenus définis à l’al. 3.
-
-Art. 5
-
-Aides d’urgence aux entreprises culturelles: procédure
-
-1 Les demandes sont à adresser aux services désignés par les cantons.
-2 Le canton compétent est celui dans lequel l’entreprise culturelle a son siège.
-3 Les cantons statuent sur les demandes.
-4 La Confédération met à la disposition des cantons la totalité des ressources financières nécessaires aux aides d’urgence.
-
+Art. 4 et 54
 Art. 6
 
 Aides d’urgence aux acteurs culturels
@@ -139,27 +114,38 @@ Aides d’urgence aux acteurs culturels
 sables pour couvrir leurs frais d’entretien immédiats, pour autant qu’ils ne soient pas
 en mesure de le faire eux-mêmes en raison des mesures prises par le gouvernement
 pour lutter contre l’épidémie de coronavirus (COVID-19).
-
-2
-
-O COVID dans le secteur de la culture
-
-442.15
-
 2 La dernière taxation de l’impôt fédéral direct et la preuve de difficultés économiques servent de base à l’examen de la demande.
 3 L’aide d’urgence ne peut excéder 196 francs par jour. Elle est calculée selon la
 
 pratique en vigueur de l’association Suisseculture Sociale.
 4 Les allocations pour perte de gain des personnes exerçant une activité lucrative
 
-indépendante au sens du règlement du 24 novembre 2004 sur les allocations pour
-perte de gain3 sont imputées sur l’aide d’urgence.
+indépendante au sens de l’ordonnance du 20 mars 2020 sur les pertes de gain
+COVID-195 sont imputées sur l’aide d’urgence.6
 Art. 7
 
 Aides d’urgence aux acteurs culturels: procédure
 
 1 Les demandes sont à adresser à l’association Suisseculture Sociale.
 2 Suisseculture Sociale statue sur les demandes.
+3
+4
+5
+6
+
+2
+
+Nouvelle teneur selon le ch. I de l’O du 13 mai 2020, en vigueur depuis le 21 mai 2020
+(RO 2020 1583).
+Abrogés par le ch. I de l’O du 13 mai 2020, avec effet au 21 mai 2020 (RO 2020 1583).
+RS 830.31
+Nouvelle teneur selon le ch. I de l’O du 13 mai 2020, en vigueur depuis le 21 mai 2020
+(RO 2020 1583).
+
+O COVID dans le secteur de la culture
+
+442.15
+
 3 La Confédération met à la disposition de Suisseculture Sociale la totalité des
 
 ressources financières nécessaires aux aides d’urgence.
@@ -195,17 +181,7 @@ siège ou l’acteur culturel son domicile.
 3 Les cantons statuent sur les demandes.
 4 La Confédération contribue pour moitié aux indemnités accordées par les cantons.
 
-3
-
-RS 834.11
-
-3
-
-442.15
-
 Section 4
-
-Encouragement de la culture
 
 Associations d’amateurs actifs dans le domaine culturel
 
@@ -224,6 +200,13 @@ maximum à 10 000 francs par association culturelle.
 
 4 La Confédération met à la disposition des associations visées à l’al. 2 la totalité des
 ressources financières nécessaires à l’indemnisation.
+
+3
+
+442.15
+
+Encouragement de la culture
+
 5 Elle indemnise les associations visées à l’al. 2 pour le travail en lien avec l’octroi
 des indemnités.
 
@@ -247,5 +230,11 @@ Entrée en vigueur
 Art. 12
 1 La présente ordonnance entre en vigueur le 21 mars 2020.
 2 Elle a effet pendant pendant deux mois à compter de la date de l’entrée en vigueur.
+3 La durée de validité de la présente ordonnance est prolongée jusqu’au 20 septembre 2020.7
+
+7
 
 4
+
+Introduit par le ch. I de l’O du 13 mai 2020, en vigueur depuis le 21 mai 2020
+(RO 2020 1583).
