@@ -4,8 +4,8 @@ sr: "0.747.363.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/454"
 title: "Internationales Übereinkommen vom 18. Mai 2007 von Nairobi von 2007 über die Beseitigung von Wracks (mit Anhang)"
 lang: "de"
-version: "2019-07-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/454/20190724/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-454-20190724-de-pdf-a.pdf"
+version: "2020-05-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/454/20200527/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-454-20200527-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Abgeschlossen in Nairobi am 18. Mai 2007
 Beitrittsurkunde von der Schweiz hinterlegt am 16. Mai 2016
 In Kraft getreten für die Schweiz am 16. August 2016
 
-(Stand am 24. Juli 2019)
+(Stand am 27. Mai 2020)
 
 Die Vertragsstaaten dieses Übereinkommens,
 in dem Bewusstsein, dass Wracks, die nicht beseitigt werden, eine Gefahr für die
@@ -902,7 +902,7 @@ oder sonstige Sicherheit abgeschlossen wurde.
 
 Schifffahrt
 
-Geltungsbereich am 24. Juli 20199
+Geltungsbereich am 27. Mai 20209
 Vertragsstaaten
 
 Ratifikation
@@ -913,6 +913,7 @@ Inkrafttreten
 Albanien*
 Antigua und Barbuda*
 Bahamas*
+Belarus
 Belgien
 Belize*
 Bulgarien*
@@ -934,21 +935,20 @@ Kongo (Kinshasa)
 Korea (Nord-)
 Kroatien
 Liberia*
+Madagaskar
 Malaysia
 Malta*
 Marokko
 Marshallinseln*
+Nauru
 Niederlande* b
 Karibische Gebiete (Bonaire,
 Sint Eustatius und Saba)
 Nigeria
 Niue*
+Oman
 Palau
 Panama*
-Portugal
-Rumänien
-Schweden*
-Schweiz
 
 27. April
 2015 B
@@ -956,6 +956,7 @@ Schweiz
 2015 B
 5. Juni
 2015 B
+5. September 2019 B
 17. Januar
 2017 B
 17. Januar
@@ -995,6 +996,8 @@ Schweiz
 2017 B
 8. Januar
 2015 B
+26. Juli
+2019 B
 28. November 2013 B
 18. Januar
 2015 B
@@ -1002,6 +1005,8 @@ Schweiz
 2013 B
 27. Oktober
 2014 B
+23. März
+2020 B
 19. Januar
 2016
 
@@ -1010,6 +1015,7 @@ Schweiz
 14. April
 2015
 5. September 2015
+5. Dezember 2019
 17. April
 2017
 17. April
@@ -1051,6 +1057,8 @@ Schweiz
 2017
 14. April
 2015
+26. Oktober
+2019
 14. April
 2015
 18. April
@@ -1059,6 +1067,8 @@ Schweiz
 2015
 14. April
 2015
+23. Juni
+2020
 19. April
 2016
 
@@ -1067,39 +1077,30 @@ Schweiz
 2009 B
 27. April
 2015 B
+30. April
+2020 B
 29. September 2011 B
 18. August
 2015 B
-19. Oktober
-2017 B
-20. September 2016 B
-3. November 2017 B
-16. Mai
-2016 B
 
 20. Dezember 2017
 14. April
 2015
 27. Juli
 2015
+30. Juli
+2020
 14. Mai
 2015
 18. November 2015
-19. Januar
-2018
-20. Dezember 2016
-3. Februar
-2018
-16. August
-2016
 
 9
 
 18
 
-AS 2016 2777, 2017 2287, 2018 29 und 2019 2455.
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
-des EDA www.eda.admin.ch/vertraege).
+AS 2016 2777, 2017 2287, 2018 29, 2019 2455, 2020 2183.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
 
 Beseitigung von Wracks. Internationales Übereink. von Nairobi von 2007
 
@@ -1112,6 +1113,12 @@ Beitritt (B)
 
 Inkrafttreten
 
+Portugal
+Rumänien
+Saudi-Arabien
+Schweden*
+Schweiz
+Sierra Leone
 Singapur
 St. Kitts und Nevis
 Südafrika
@@ -1123,6 +1130,15 @@ Insel Man
 Kaimaninseln
 Zypern*
 
+19. Oktober
+2017 B
+20. September 2016 B
+18. Juli
+2019 B
+3. November 2017 B
+16. Mai
+2016 B
+22. November 2019 B
 8. Juni
 2017 B
 31. März
@@ -1142,6 +1158,17 @@ Zypern*
 22. Juli
 2015 B
 
+19. Januar
+2018
+20. Dezember 2016
+18. Oktober
+2019
+3. Februar
+2018
+16. August
+2016
+22. Februar
+2020
 8. September 2017
 30. Juni
 2016
@@ -1163,8 +1190,8 @@ Zypern*
 
 * Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht.
-Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI): www.imo.org/ > Publications > Catalogue & Code Listings oder bei der
-Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI): www.imo.org/ > Publications > Catalogue & Code Listings oder bei
+der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 a Das Übereink. gilt nicht für die Besonderen Verwaltungsregionen (SAR) Hong Kong und
 Macao.
 b Das Übereink. gilt nur für den europäischen Teil der Niederlande.

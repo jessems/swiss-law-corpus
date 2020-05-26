@@ -4,8 +4,8 @@ sr: "0.747.363.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/454"
 title: "Convenzione internazionale del 18 maggio 2007 di Nairobi del 2007 sulla rimozione dei relitti (con all.)"
 lang: "it"
-version: "2019-07-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/454/20190724/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-454-20190724-it-pdf-a.pdf"
+version: "2020-05-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/454/20200527/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-454-20200527-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Conclusa a Nairobi il 18 maggio 2007
 Strumento di adesione depositato dalla Svizzera il 16 maggio 2016
 Entrata in vigore per la Svizzera il 16 agosto 2016
 
-(Stato 24 luglio 2019)
+(Stato 27 maggio 2020)
 
 Gli Stati Parti contraenti della presente Convenzione,
 consapevoli del fatto che i relitti, se non rimossi, possono rappresentare un pericolo
@@ -924,7 +924,7 @@ indicata la sede di attività presso la quale è stata stipulata l’assicurazio
 
 Navigazione
 
-Campo d’applicazione il 24 luglio 20199
+Campo d’applicazione il 27 maggio 20209
 Stati partecipanti
 
 Ratifica
@@ -932,9 +932,11 @@ Adesione (A)
 
 Albania*
 Antigua e Barbuda*
+Arabia Saudita
 Bahamas*
 Belgio
 Belize*
+Belarus
 Bulgaria*
 Canada
 Cina* a
@@ -956,23 +958,26 @@ Isole Cook
 Isole Marshall*
 Kenya*
 Liberia*
+Madagascar
 Malaysia
 Malta*
 Marocco
+Nauru
 Nigeria
 Niue*
+Oman
 Paesi Bassi* b
 Parte caraibica (Bonaire,
 Sant’Eustachio e Saba)
 Palau
-Panama*
-Portogallo
 
 27 aprile
 9 gennaio
+18 luglio
 5 giugno
 17 gennaio
 17 gennaio
+5 settembre
 8 febbraio
 30 aprile
 11 novembre
@@ -994,18 +999,23 @@ Portogallo
 27 ottobre
 14 aprile
 8 gennaio
+26 luglio
 28 novembre
 18 gennaio
 13 giugno
+23 marzo
 23 luglio
 27 aprile
+30 aprile
 19 gennaio
 
 2015 A
 2015 A
+2019 A
 2015 A
 2017 A
 2018 A
+2019 A
 2012 A
 2019 A
 2016 A
@@ -1027,18 +1037,23 @@ Portogallo
 2014 A
 2015 A
 2015 A
+2019 A
 2013 A
 2015 A
 2013 A
+2020 A
 2009 A
 2015 A
+2020 A
 2016
 
 27 luglio
 14 aprile
+18 ottobre
 5 settembre
 17 aprile
 17 aprile
+5 dicembre
 14 aprile
 30 luglio
 11 febbraio
@@ -1060,18 +1075,23 @@ Portogallo
 14 aprile
 14 luglio
 14 aprile
+26 ottobre
 14 aprile
 18 aprile
 14 aprile
+23 giugno
 14 aprile
 27 luglio
+30 luglio
 19 aprile
 
 2015
 2015
+2019
 2015
 2017
 2018
+2019
 2015
 2019
 2017
@@ -1093,32 +1113,27 @@ Portogallo
 2015
 2015
 2015
+2019
 2015
 2015
 2015
+2020
 2015
 2015
+2020
 2016
 
 20 dicembre
 29 settembre
-18 agosto
-19 ottobre
 
 2017
 2011 A
-2015 A
-2017 A
 
 20 dicembre
 14 maggio
-18 novembre
-19 gennaio
 
 2017
 2015
-2015
-2018
 
 9
 
@@ -1126,9 +1141,9 @@ Portogallo
 
 Entrata in vigore
 
-RU 2016 2777, 2017 2287, 2018 29 e 2019 2455.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
-del DFAE (www.dfae.admin.ch/trattati).
+RU 2016 2777, 2017 2287, 2018 29, 2019 2455 e 2020 2183.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 
 Rimozione dei relitti. Conv. internazionale di Nairobi del 2007
 
@@ -1137,12 +1152,15 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Panama*
+Portogallo
 Regno Unito*
 Cayman, Isole
 Gibilterra
 Isola di Man
 Romania
 Saint Kitts e Nevis
+Sierra Leone
 Singapore
 Sudafrica
 Svezia*
@@ -1150,12 +1168,15 @@ Svizzera
 Tonga
 Tuvalu
 
+18 agosto
+19 ottobre
 30 novembre
 7 febbraio
 16 aprile
 14 aprile
 20 settembre
 31 marzo
+22 novembre
 8 giugno
 4 settembre
 3 novembre
@@ -1167,12 +1188,15 @@ Tuvalu
 
 Entrata in vigore
 
+2015 A
+2017 A
 2012 A
 2017
 2015
 2015
 2016 A
 2016 A
+2019 A
 2017 A
 2015 A
 2017 A
@@ -1180,12 +1204,15 @@ Entrata in vigore
 2015 A
 2015 A
 
+18 novembre
+19 gennaio
 14 aprile
 7 luglio
 16 aprile
 14 aprile
 20 dicembre
 30 giugno
+22 febbraio
 8 settembre
 4 dicembre
 3 febbraio
@@ -1194,11 +1221,14 @@ Entrata in vigore
 17 maggio
 
 2015
+2018
+2015
 2017
 2015
 2015
 2016
 2016
+2020
 2017
 2015
 2018
