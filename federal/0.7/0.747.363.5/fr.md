@@ -4,8 +4,8 @@ sr: "0.747.363.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/454"
 title: "Convention internationale du 18 mai 2007 de Nairobi sur l'enlèvement des épaves, 2007 (avec annexe)"
 lang: "fr"
-version: "2019-07-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/454/20190724/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-454-20190724-fr-pdf-a.pdf"
+version: "2020-05-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/454/20200527/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-454-20200527-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Conclue à Nairobi le 18 mai 2007
 Instrument d’adhésion déposé par la Suisse le 16 mai 2016
 Entrée en vigueur pour la Suisse le 16 août 2016
 
-(Etat le 24 juillet 2019)
+(Etat le 27 mai 2020)
 
 Les États parties à la présente Convention,
 conscients du fait que les épaves, si elles ne sont pas enlevées, risquent de présenter
@@ -932,7 +932,7 @@ l’assureur (ou des assureurs) et/ou du garant (ou des garants). Si nécessaire
 
 Navigation
 
-Champ d’application le 24 juillet 20199
+Champ d’application le 27 mai 20209
 États parties
 
 Ratification
@@ -942,7 +942,9 @@ Afrique du Sud
 Albanie*
 Allemagne
 Antigua-et-Barbuda*
+Arabie Saoudite
 Bahamas*
+Bélarus
 Belgique
 Belize*
 Bulgarie*
@@ -965,24 +967,24 @@ Iran
 Jordanie
 Kenya*
 Libéria*
+Madagascar
 Malaisie
 Malte*
 Maroc
+Nauru
 Nigéria
 Nioué*
+Oman
 Palaos
 Panama*
-Pays-Bas* b
-Partie caraïbe (Bonaire,
-Sint Eustatius et Saba)
-Portugal
-Roumanie
 
 4 septembre
 27 avril
 20 juin
 9 janvier
+18 juillet
 5 juin
+5 septembre
 17 janvier
 17 janvier
 8 février
@@ -1005,14 +1007,16 @@ Roumanie
 16 septembre
 14 avril
 8 janvier
+26 juillet
 28 novembre
 18 janvier
 13 juin
+23 mars
 23 juillet
 27 avril
+30 avril
 29 septembre
 18 août
-19 janvier
 
 9
 
@@ -1024,7 +1028,9 @@ Entrée en vigueur
 2015 A
 2013
 2015 A
+2019 A
 2015 A
+2019 A
 2017 A
 2018 A
 2012 A
@@ -1047,20 +1053,24 @@ Entrée en vigueur
 2016 A
 2015 A
 2015 A
+2019 A
 2013 A
 2015 A
 2013 A
+2020 A
 2009 A
 2015 A
+2020 A
 2011 A
 2015 A
-2016
 
 4 décembre
 27 juillet
 14 avril
 14 avril
+18 octobre
 5 septembre
+5 décembre
 17 avril
 17 avril
 14 avril
@@ -1083,20 +1093,24 @@ Entrée en vigueur
 16 décembre
 14 juillet
 14 avril
+26 octobre
 14 avril
 18 avril
 14 avril
+23 juin
 14 avril
 27 juillet
+30 juillet
 14 mai
 18 novembre
-19 avril
 
 2015
 2015
 2015
 2015
+2019
 2015
+2019
 2017
 2018
 2015
@@ -1119,92 +1133,111 @@ Entrée en vigueur
 2016
 2015
 2015
+2019
 2015
 2015
 2015
+2020
 2015
 2015
+2020
 2015
 2015
-2016
 
-20 décembre 2017
-19 octobre
-2017 A
-20 septembre 2016 A
-
-20 décembre
-19 janvier
-20 décembre
-
-2017
-2018
-2016
-
-RO 2016 2777, 2017 2287, 2018 29, 2019 2455.
+RO 2016 2777, 2017 2287, 2018 29, 2019 2455, 2020 2183.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
+0.747.363.5
+
 Enlèvement des épaves. Conv. internationale de Nairobi 2007
+
+Entrée en vigueur
 
 États parties
 
 Ratification
 Adhésion (A)
 
+Pays-Bas* b
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+Portugal
+Roumanie
 Royaume-Uni*
 Gibraltar
 Île de Man
 Îles Cayman
 Saint-Kitts-et-Nevis
+Sierra Leone
 Singapour
 Suisse
 Suède*
 Tonga
 Tuvalu
 
+19 janvier
+
+2016
+
+19 avril
+
+2016
+
+20 décembre
+19 octobre
+20 septembre
 30 novembre
 16 avril
 14 avril
 7 février
 31 mars
+22 novembre
 8 juin
 16 mai
 3 novembre
 20 mars
 17 février
 
-0.747.363.5
-
-Entrée en vigueur
-
+2017
+2017 A
+2016 A
 2012 A
 2015
 2015
 2017
 2016 A
+2019 A
 2017 A
 2016 A
 2017 A
 2015 A
 2015 A
 
+20 décembre
+19 janvier
+20 décembre
 14 avril
 16 avril
 14 avril
 7 juillet
 30 juin
+22 février
 8 septembre
 16 août
 3 février
 20 juin
 17 mai
 
+2017
+2018
+2016
 2015
 2015
 2015
 2017
 2016
+2020
 2017
 2016
 2018
@@ -1214,7 +1247,7 @@ Entrée en vigueur
 * Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être
 obtenus à l’adresse du site Internet l’Organisation maritime internationale (OMI):
-www.imo.org/ > Publications > Catalogue & Code Listings, ou auprès de la Direction du
+www.imo.org > Publications > Catalogue & Code Listings, ou auprès de la Direction du
 droit international public (DDIP), Section des traités internationaux, 3003 Berne.
 a La Conv. ne s’applique pas aux régions administratives spéciales (SAR) de Hong Kong et
 Macao.
