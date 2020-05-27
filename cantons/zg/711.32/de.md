@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "711.32"
 title: "Kantonaler Richtplan, Richtplankarte"
 lang: "de"
-version: "2018-09-06"
-source: "https://www.lexfind.ch/tolv/118712/de"
+version: "2020-05-28"
+source: "https://www.lexfind.ch/tolv/188782/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21527"
 format: "pdf"
 ---
@@ -43,14 +43,13 @@ Stadtlandschaft
 Zwischenlandschaft
 
 Massstab 1:150'000
+Regionales Zentrum
+Zentrum in Stadtlandschaft
 
 Teilkarte S 7.3: Archäologische Fundstätten
 
 NEAT
 Hirzeltunnel
-
-Regionales Zentrum
-Zentrum in Stadtlandschaft
 
 Massstab 1:150'000
 
@@ -83,7 +82,7 @@ Naherholungsgebiet
 
 Kantonaler Richtplan
 Richtplankarte
-Kantonsratsbeschlüsse bis: 6. September 2018
+Kantonsratsbeschlüsse bis: 28. Mai 2020
 Vom Bundesrat genehmigt sind Kantonsratsbeschlüsse bis: 6. September 2018
 
 C
@@ -291,21 +290,21 @@ K
 
 K
 
+L
+
+L
+
+M
+
+M
+
+N
+
+N
+
+L
+
 1 225 000
-
-L
-
-L
-
-M
-
-M
-
-N
-
-N
-
-L
 
 1 225 000
 
@@ -313,6 +312,8 @@ V 2 - V 3 National-/Kantonsstrasse (offene Strecke / Tunnel)
 V 4 - V 5 Bahnverkehr/Grob- und Mittelverteiler (offene Strecke / Tunnel)
 
 O
+
+P
 
 V5
 
@@ -388,11 +389,13 @@ Raumfreihaltung Erdverlegung Hochspannungsleitung (Stollen)
 
 P
 
-P
-
 V
 
 O
+
+1 220 000
+
+1 220 000
 
 Q
 
@@ -446,13 +449,6 @@ Teilkarte V9: Radstreckennetz
 24
 
 25
-
-E
-
-1 220 000
-
-1 220 000
-
 Massstab 1:150'000
 
 Radstreckennetz
@@ -460,6 +456,7 @@ Radstreckennetz
 T
 
 T
+
 Daten der Nachbarkantone (Stand 2013): © Kantone Aargau, Luzern, Schwyz, Zürich
 Die dargestellten Inhalte der Nachbarkantone dienen zur Information und entsprechen sinngemäss etwa den Bezeichnungen
 in der Richtplankarte des Kantons Zug. Die genauen Definitionen sind den kantonalen und regionalen Richtplänen der Nachbarkantone zu entnehmen. Die Richtplaninhalte der Nachbarkantone sind nicht vollständig dargestellt.
@@ -489,7 +486,7 @@ U
 
 1152
 
-Nachführung:
+Stand des Karteninhalts:
 
 1110: 2013 1111: 2013 1112: 2013
 1130: 2013 1131: 2013 1132: 2013
@@ -503,13 +500,14 @@ Massstab 1:25'000
 V
 
 V
+
 0
 
 500
 
 1000
 
-© Amt für Raum und Verkehr | Druckdatum 1. Mai 2019 | wa
+© Amt für Raum und Verkehr | Druckdatum 8. Juni 2020 | wa
 
 680000
 
@@ -565,11 +563,11 @@ F
 
 2000
 
+3000m
+
 Ver- und Entsorgung
 
 F
-
-3000m
 
 E
 
