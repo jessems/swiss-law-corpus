@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "711.31"
 title: "Kantonaler Richtplan, Richtplantext"
 lang: "de"
-version: "2018-09-06"
-source: "https://www.lexfind.ch/tolv/118661/de"
+version: "2020-05-28"
+source: "https://www.lexfind.ch/tolv/188766/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21522"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ BGS 711.31
 
 Kantonaler Richtplan
 Richtplantext
-Kantonsratsbeschlüsse bis: 6. September 2018
+Kantonsratsbeschlüsse bis: 28. Mai 2020
 Vom Bundesrat genehmigt sind Kantonsratsbeschlüsse bis: 6. September 2018
 
 Amt für Raum und Verkehr
@@ -28,9 +28,9 @@ T 041 728 54 80
 info.arv@zg.ch
 
 Stand der Nachführung:
-Kantonsratsbeschlüsse bis: 6. September 2018
+Kantonsratsbeschlüsse bis: 28. Mai 2020
 Vom Bundesrat genehmigt sind Kantonsratsbeschlüsse bis: 6. September 2018
-Gedruckt am 6. Mai 2019
+Erstellt am 4. Juni 2020
 
 Vorwort
 Im Januar 2004 beschloss der Zuger Kantonsrat den kantonalen Richtplan (Kantonsratsbeschluss
@@ -162,7 +162,6 @@ V1
 V2
 V3
 V4
-V5
 V6
 V7
 V8
@@ -175,11 +174,10 @@ Zuger Verkehrspolitik
 Nationalstrassen
 Kantonsstrassen
 Nationaler und internationaler Bahnverkehr / Grobverteiler 
-Regionaler Bahnverkehr / Mittelverteiler 
 Busverkehr / Feinverteiler, u. a. auf Eigentrassee
 Bahn-Güterverkehr 
 Flugverkehr
-Veloverkehr
+Radverkehr
 Kantonales Wanderwegnetz
 Flankierende Massnahmen im Verkehr
 Prioritäten bei den Verkehrsvorhaben
@@ -187,8 +185,7 @@ Prioritäten bei den Verkehrsvorhaben
 34
 34
 35
-37
-39
+38
 40
 42
 42
@@ -236,10 +233,10 @@ Energie
 48
 48
 48
-49
+48
 50
 50
-51
+50
 51
 
 P
@@ -293,7 +290,7 @@ Der Regierungsrat erstattet dem Kantonsrat alle vier Jahre Bericht über den Sta
 planung. Dazu gehören Aussagen zur Erfüllung der im Richtplan festgelegten Aufträge sowie eine
 Wirkungskontrolle betreffend der Ziele der räumlichen Entwicklung.
 A 6.1.2
-Das Amt für Raumplanung führt in Zusammenarbeit mit den Gemeinden und den kantonalen
+Das Amt für Raum und Verkehr führt in Zusammenarbeit mit den Gemeinden und den kantonalen
 Fachstellen eine einfache Raumbeobachtung durch. Diese ist Grundlage für die Berichterstattung
 des Regierungsrates.
 A7
@@ -312,7 +309,7 @@ arbeit über die Kantonsgrenzen hinweg.
 A 7.1.3
 Der Bund nimmt bei Planungen und Vorhaben aller Art frühzeitig Kontakt mit den zuständigen
 Behörden des Kantons auf. Ansprechpartner für die Richt- und Sachplanung ist das Amt für
-Raumplanung.
+Raum und Verkehr.
 A 7.1.4
 Der Regierungsrat bezieht, wo sinnvoll, die Organisationen und Verbände sowie die Grund­
 eigentümerinnen und Grundeigentümer in seine Planungen ein.
@@ -2328,34 +2325,24 @@ Vorhaben
 L 11.4.1
 Folgende Vorhaben ausserhalb des Siedlungsgebiets werden in den Richtplan aufgenommen:
 Nr.
-
-Gemeinde
-
-Bezeichnung
-
-Stand
-
-Planquadrat
-
-1
 2
 
-Baar
+Gemeinde
 Menzingen
 
-Neubau Golfplatz
+Bezeichnung
 Lenkwaffenstellung Gubel. Bei
 Wegfall der militärischen Nutzung
 setzt sich der Kanton Zug für eine
 sanfte Umnutzung ein.
 
-Festsetzung
+Stand
 Zwischenergebnis
 
-E 11–F 13
-M 15
-
 Richtplankarte L 11
+
+Planquadrat
+M 15
 
 33
 
@@ -2431,6 +2418,18 @@ Ost/Sihlbrugg.
 
 F 13–E 15
 
+2
+
+Neubau Autobahn-Halbanschluss Rotkreuz Süd mit Massnahmen zur
+O5
+Verflüssigung des Verkehrs zwischen Halbanschluss Rotkreuz Süd und Vollanschluss Rotkreuz
+Der Kanton Zug setzt sich für die Sanierung und die Funktionstüchtigkeit des Autobahnanschlusses Küssnacht ein. Die Eröffnung des neuen Autobahn-Halbanschlusses Rotkreuz Süd darf erst nach der Sanierung
+des Autobahnanschlusses Küssnacht erfolgen.
+Der Kanton und die Gemeinde Risch treffen gleichzeitig mit der Realisierung flankierende Massnahmen auf
+Kantons-, Gemeinde- und Quartierstrassen zur Minimierung des Zusatzverkehrs durch die verschiedenen
+Ortsteile sowie zur Verhinderung ortsfremden Durchgangsverkehrs.
+Der Kanton bindet den Bund, die betroffenen Gemeinden und die Bevölkerung in den Prozess ein.
+
 V 2.3
 An der Weiterbearbeitung der nachfolgenden Vorhaben besteht ein kantonales Interesse. Sie
 werden daher als Zwischenergebnis aufgenommen:
@@ -2442,16 +2441,12 @@ Planquadrat
 
 1
 
-Neubau Autobahn-Halbanschluss Steinhausen Süd mit Verbindung nach
-Baar oder Zug
+Neubau Autobahn-Halbanschluss Steinhausen Süd
 
 J8
 
 Richtplankarte V 2
 
-Der Neubau Autobahn-Halbanschluss Steinhausen Süd ist mit dem Bund und den Gemeinden zu
-koordinieren. Der Kanton zeigt in einer verkehrlichen Gesamtstudie bis 2018 auf, wie sich der
-Autobahn-Halbanschluss mit einer Verbindung nach Baar oder Zug auf die Verkehrs- und Siedlungsstruktur im Raum Zug/Baar/Steinhausen/Cham (Verdichtungsgebiet) auswirkt.
 V 2.4
 An den Optionen für die folgenden Projekte besteht ein kantonales Interesse:
 Nr.
@@ -2475,12 +2470,12 @@ Der Kanton Zug richtet den Bau und Unterhalt der Kantonsstrassen auf fol­gen­d
 a. stark beeinträchtigte Ortszentren vom Durchgangsverkehr entlasten, um die Lebensqualität
 zu verbessern, den öffentlichen Verkehr zu fördern und die Verkehrsräume auf die Ortsbilder
 abzustimmen;
-b. verkehrsmässige Anbindung rechtsgültig eingezonter und zukünftiger Siedlungsgebiete
-­verbessern;
-c. den motorisierten Individualverkehr direkter auf die Nationalstrassen führen.
 
 35
 
+b. verkehrsmässige Anbindung rechtsgültig eingezonter und zukünftiger Siedlungsgebiete
+­verbessern;
+c. den motorisierten Individualverkehr direkter auf die Nationalstrassen führen.
 V 3.2
 Richtplankarte V 3
 
@@ -2497,15 +2492,16 @@ Planquadrat
 Neubau Tangente Zug–Baar zwischen Knoten Neufeld und Anschluss
 Margel mit einem Anschluss an der Rigistrasse und Anschlussmöglichkeiten Baarermatte / Göbli / verlängerte Industriestrasse
 Neubau Umfahrung Cham–Hünenberg
-Neubau Ostumfahrung Rotkreuz
+Kapazitätssteigerung Chamer- und Nordstrasse (inkl. Knoten Autobahnanschluss Baar)
 
 J 11–J 12
 
 3
-7
+8
 
 H 6–L 4
-N 4–O 5
+J 8–K 10,
+H 10–J 10
 
 V 3.3
 Richtplankarte V 3
@@ -2522,57 +2518,76 @@ Planquadrat
 
 Neubau Verbindung Autobahn-Halbanschluss Steinhausen Süd nach
 Baar oder Zug
-Neubau Umfahrung Unterägeri
-Erschliessung Industriegebiete Rotkreuz und Bösch (Hünenberg)
 
 J 8–J 10/K 9
 
+Im Jahr 2035 prüft der Kanton den Erfolg der Massnahme «Kapazitätssteigerung» Chamer- und Nordstrasse.
+Verfehlt die Ertüchtigung der beiden Strassen die Ziele V 3.1 b) und c), ist dem Kantonsrat innert 2 Jahren
+eine Anpassung des Richtplans zur Festsetzung des Autobahn-Halbanschlusses Steinhausen Süd mit Verbindung nach Baar oder Zug zu unterbreiten (Vorhaben V 2.3 Nr. 1 und V 3.3 Nr. 2). Der Kanton bindet den
+Bund und die betroffenen Gemeinden in den Prozess ein.
+
 3
-4
+
+Neubau Umfahrung Unterägeri
 
 N 14–O 16
+
+Der Kanton untersucht die verschiedenen Varianten einer Umfahrung Unterägeri. Bis spätestens 2024
+unterbreitet er die Bestvariante dem Kantonsrat.
+
+5
+
+Neubau Ostumfahrung Rotkreuz
+
+N 4–O 5
+
+6
+
+Verbindung Autobahnanschluss Rotkreuz an die Holzhäusernstrasse/
+Bösch mit Bügel zur Industriestrasse (1. Teil Bügel zur Industriestrasse
+und 2. Teil Verbindung Holzhäusernstrasse/Bösch)
+
 M 4–N 4
 
-Im Rahmen der Verkehrsstudie zur Verbindung Autobahn-Halbanschluss Steinhausen Süd nach
-Baar oder Zug (Kapitel V 2.3) überprüft der Kanton auch die Kapazitäten der Zubringerrouten auf
-die A4a (Nord- und Chamerstrasse). Bis 2018 unterbreitet er die Bestvariante dem Kantonsrat
-zur Beschlussfassung.
-Der Kanton untersucht die verschiedenen Varianten einer Umfahrung Unterägeri. Bis spätestens
-2024 unterbreitet er die Bestvariante dem Kantonsrat.
-Der Kanton untersucht die verschiedenen Varianten zur besseren Erschliessung der Industriegebiete Rotkreuz und Bösch (Hünenberg) an die A4 und an die Umfahrung Cham – Hünenberg.
-Der öffentliche Verkehr und der Langsamverkehr sind in die Überlegungen miteinzubeziehen. Bis
-2018 unterbreitet er die Bestvariante dem Kantonsrat zur Beschlussfassung. Er arbeitet mit Bund
-und Gemeinden zusammen.
+Der Kanton unterbreitet dem Kantonsrat bis 2023 einen Antrag zur weiteren Planung des 1. Teils des Bügels
+zur Industriestrasse. Mit Gemeinden, Bund und Betroffenen evaluiert er die Machbarkeit, die Kosten und die
+verkehrlichen Wirkungen des 1. Teils des Bügels mit Unterbindung des Durchgangsverkehrs. Ein Trassee für
+den Feinverteiler des öffenlichen Verkehrs ist einzubeziehen.
+Bis spätestens 2035 prüft der Kanton den Erfolg der realisierten verkehrlichen Massnahmen im Raum
+Rotkreuz/Hünenberg. Verfehlen diese Massnahmen die Ziele V 3.1 a), b) und c), ist dem Kantonsrat innert
+2 Jahren eine Anpassung des Richtplans zur Festsetzung der Vorhaben V 3.3 Nr. 5 und V 3.3 Nr. 6 zu unterbreiten. Der Kanton bindet den Bund und die betroffenen Gemeinden in den Prozess ein.
+
+36
+
 V 3.6
 Der Kanton Zug und die Gemeinden treffen gleichzeitig mit der Realisierung der vorgenannten
 Kantonsstrassen flankierende Massnahmen (z.  B. verkehrsdosierende Massnahmen, verkehrsverlagernde, gestalterische Aufwertung der Strassenräume, Erhöhung der Aufenthaltsqualität,
 Förderung des Langsamverkehrs und des öffentlichen Verkehrs), um die Ziele der Gesamtentwicklung zu unterstützen. Damit entspricht der Beschluss wiederum dem heutigen Stand der
 Technik. Die flankierenden Massnahmen stellen immer einen Abwägungsprozess zwischen den
 unterschiedlichen Nutzergruppen dar. Im Fokus stehen Gesamtlösungen, welche allen dienen.
-
-36
-
 Nr.
 
 Vorhaben
 
 1
+2
 
 Zuger- und Baarerstrasse mit der Realisierung der Tangente Zug/Baar
-
-Nr.
-2
-3
-4
-6
-
-Vorhaben
 Steinhauserstrasse zwischen Chamerstrasse und Ammannsmatt mit der Realisierung des
 Neubaus Verbindung Autobahn-Halbanschluss Steinhausen Süd nach Baar oder Zug
 Zentrum von Unterägeri mit der Realisierung der Umfahrung Unterägeri
 Zentrum Cham mit der Realisierung der Umfahrungen Cham–Hünenberg
-Chamerstrasse zwischen Kreisel Holzhäusern, Kreisel Rotkreuz Forren und dem Autobahnanschluss Rotkreuz mit der Realisierung der neuen Erschliessung Industriegebiete
-Rotkreuz und Bösch (Hünenberg)
+Rotkreuz / Risch / Buonas mit der Realisierung des Autobahn-Halbanschlusses Rotkreuz
+Süd mit Massnahmen zur Verflüssigung des Verkehrs zwischen Halbanschluss Rotkreuz
+Süd und Vollanschluss Rotkreuz
+Rotkreuz / Risch / Buonas / Holzhäusern / Bösch mit der Realisierung der Verbindung
+Autobahnanschluss Rotkreuz an die Holzhäusernstrasse/Bösch mit Bügel zur Industriestrasse
+
+3
+4
+7
+
+8
 
 V 3.8
 Das langfristige Kantonsstrassennetz wird festgesetzt.
@@ -2596,6 +2611,9 @@ Steinhausen.
 f. Abtreten der Kantonalen Autobahn A4a, KS 4 Sihlbruggstrasse/Zugerstrasse und KS 338
 Zugerstrasse von Autobahnanschluss Baar–Walterswil–Kantonsgrenze/Hirzel an den Bund,
 sofern die Abschnitte ins Nationalstrassennetz aufgenommen werden.
+
+37
+
 V 3.10
 Der Kanton erarbeitet mit den betroffenen Gemeinden bis Ende 2016 eine Vertragsgrundlage für
 die Abtretung der Kantonsstrassen.
@@ -2608,9 +2626,6 @@ Der Kanton Zug setzt sich beim Bund und der SBB AG dafür ein, dass sein Gebiet 
 marktgerecht mit dem nationalen und internationalen Bahnverkehr erschlossen wird. Besonders
 ist in den Hauptverkehrszeiten ein 15-Minuten-Schnellzugtakt zwischen Luzern und Zürich zu
 realisieren.
-
-37
-
 V 4.2
 Der Kanton Zug setzt sich beim Bund und bei der SBB AG dafür ein, dass auch zukünftig alle
 durch den Bahnhof Zug fahrenden Fernverkehrszüge halten.
@@ -2640,10 +2655,10 @@ dass Standorte für einen NEAT-Bahnhof Zentralschweiz eva­luiert und raumplaner
 werden. Dabei unterstützt der Kanton Zug einen NEAT-Bahnhof in Zug. Bis zur Entscheidung
 und zum Eintrag in den Sachplan Verkehr sind keine Präjudizien für einen anderen Standort zu
 schaffen.
+
+38
+
 V 4.7
-
-Richtplankarte V 4, V 5
-
 An den nachfolgenden Vorhaben besteht ein kantonales oder nationales Inte­resse. Sie sind
 räumlich abgestimmt und werden festgesetzt. Sofern notwendig, sichert der Bund auf Antrag des
 Kantons Zug die Trassees mittels Projektierungszonen.
@@ -2667,21 +2682,10 @@ H 11–K 10
 4
 5
 
-38
+Richtplankarte V 4, V 5
 
 Planquadrat
 
-Nr.
-6
-
-Vorhaben
-Doppelspurinsel Walchwil
-
-Planquadrat
-R 9–S 10
-
-Der Bund arbeitet bei der Weiterführung des Projektes Doppelspurinsel Walchwil eng mit den
-betroffenen Zuger Gemeinden und dem Kanton Zug zusammen.
 V 4.8
 An der Weiterbearbeitung der nachfolgenden Vorhaben besteht ein kantonales oder nationales Interesse. Sie sind räumlich noch nicht abschliessend abgestimmt und werden daher als
 Zwischenergebnis aufgenommen:
@@ -2692,22 +2696,27 @@ Vorhaben
 Planquadrat
 
 4
-5
 
 Doppelspurinsel Oberwil
-Ausbau SBB-Trassee zwischen Zug und Chollermüli auf drei Spuren
 
 N 10–P 9
-K 8–K 10
 
 Richtplankarte V 4 , V 5
 
-Der Bund und die SBB konkretisieren zusammen mit dem Kanton die Vorhaben Nr. 4 und 5 mit
-Interessenlinien und schaffen damit bis 2015 die Voraussetzungen für die räumliche Festsetzung.
-Sofern notwendig, sichert der Bund auf Antrag des Kantons die Trassees mittels Projektierungszonen.
-Das Vorhaben Nr. 5 ist siedlungsverträglich zu erstellen. Es ist mit dem Langsamverkehr und
-Landschaftsschutz (BLN-Gebiet) abzustimmen. Die Grundeigentümerinnen und Grundeigentümer
-sowie die ENHK sind in den weiteren Prozess einzubinden.
+Der Bund und die SBB konkretisieren zusammen mit dem Kanton die Vorhaben Nr. 4 und 5 mit Interessenlinien und schaffen damit bis 2015 die Voraussetzungen für die räumliche Festsetzung. Sofern notwendig,
+sichert der Bund auf Antrag des Kantons die Trassees mittels Projektierungszonen.
+
+5
+
+Ausbau SBB-Trassee zwischen Zug und Chollermüli auf drei Spuren
+
+K 8–K 10
+
+Der Bund und die SBB konkretisieren zusammen mit dem Kanton die Vorhaben Nr. 4 und 5 mit Interessenlinien und schaffen damit bis 2015 die Voraussetzungen für die räumliche Festsetzung. Sofern notwendig,
+sichert der Bund auf Antrag des Kantons die Trassees mittels Projektierungszonen.
+Das Vorhaben Nr. 5 ist siedlungsverträglich zu erstellen. Es ist mit dem Langsamverkehr und Landschaftsschutz (BLN-Gebiet) abzustimmen. Die Grundeigentümerinnen und Grundeigentümer sowie die ENHK sind in
+den weiteren Prozess einzubinden.
+
 V5
 
 Regionaler Bahnverkehr / Mittelverteiler
@@ -2723,7 +2732,12 @@ Der Kanton prüft spätestens nach dem Ausbau des SBB-Trassees zwischen Freudenb
 Rotkreuz auf Doppelspur (Vorhaben V 4.7, Nr. 3) und dem Ausbau des SBB-Trassees zwischen
 Zug und Chollermüli auf drei Spuren (Vorhaben V 4.8, Nr. 5) Direktverbindungen zwischen Zug
 und dem Freiamt. Dazu arbeitet er mit den Nachbarkantonen und den SBB zusammen.
+
+39
+
 V 5.2
+Richtplankarte V 5
+
 An den nachfolgenden Vorhaben besteht ein kantonales Interesse. Sie sind räumlich abgestimmt
 und werden festgesetzt:
 Nr.
@@ -2737,10 +2751,6 @@ Planquadrat
 Abstellanlage Zug Bahnhof (Zug) / Unterfeld (Baar)
 
 K 10, J 10
-
-Richtplankarte V 5
-
-39
 
 V 5.3
 Richtplankarte V 4, V 5
@@ -2794,17 +2804,21 @@ V 6.3
 Richtplankarte
 Teilkarte V 6.3
 
+40
+
 Das Hauptnetz des öffentlichen Feinverteilers wird festgesetzt. Es bildet das Rückgrat des
 öffentlichen Feinverteilers. Dieser zirkuliert auf dem Hauptnetz möglichst ungehindert und mit
 hoher Priorität und erreicht konkurrenzfähige Reisezeiten. Das Hauptnetz soll zu einem Pneutram- oder Tramsystem weiterentwickelt werden können.
+
+Der Kanton überprüft zwischen Unterfeld (Baar) und Feldstrasse (Zug), ob eine Linienführung via
+Feldstrasse technisch machbar und mit den Zielen zum Feinverteiler (V 6.1 und V 6.3) vereinbar
+ist. Dazu erteilt er dem Kantonsrat im Rahmen der Beschlussfassung zur Kapazitätssteigerung
+der Nordstrasse (Vorhaben V 3.2 Nr. 8) umfassend Bericht.
 V 6.4
 Treten verkehrliche Behinderungen auf, trifft der Kanton Massnahmen zur Verbesserung des
 öffentlichen Verkehrs. Neben baulichen Massnahmen für den öffentlichen Verkehr sind allenfalls auch Ausbauten beim Individualverkehr zu prüfen. Bei steuerungstechnischen Massnahmen
 für den öffentlichen Verkehr (Busbevorzugung an den Knoten, Lichtsignalsteuerungen) sind die
 konkreten Auswirkungen auf den Individualverkehr gering zu halten.
-
-40
-
 V 6.5
 Der Kanton optimiert gemeinsam mit den Gemeinden das Netz der Haltestellen und Fahrzeuge,
 welche einen schnellen Fahrgastwechsel erlauben.
@@ -2851,6 +2865,9 @@ qualifiziertes städtebauliches Studium ist Voraussetzung für eine Umzonung. Da
 sich mindestens mit folgenden Punkten auseinander:
 a. Städtebau, Nutzungsart, -verteilung und -mass;
 b. Vernetzung der Beziehungen des Langsamverkehrs;
+
+41
+
 c. Zugänge zur Stadtbahnhaltestelle;
 d. Freiraum und landschaftliche Einbettung.
 Der Standort ist räumlich abgestimmt und wird festgesetzt:
@@ -2865,8 +2882,6 @@ Planquadrat
 Hauptstützpunkt Feinverteiler an der Aa
 
 K 10
-
-41
 
 V7
 
@@ -2909,21 +2924,21 @@ V 8.1
 Der Kanton Zug ist vom Kanton Zürich und vom Bund frühzeitig in die Bearbeitung des Sachplanes Infrastruktur Luftfahrt (SIL) und des neuen Betriebs­reglementes des Flughafens Zürich
 Kloten einzubeziehen. Die Auswirkungen des neuen Betriebsreglementes auf die Militärflugplätze
 Emmen und Dübendorf sowie die Auswirkungen auf den Kanton Zug sind aufzuzeigen.
+
+42
+
 V 8.2
 Der Kanton Zug setzt sich beim Bund dafür ein, dass mit der Festlegung eines neuen An- und
 Abflugregimes für den Flughafen Zürich die Zuger Bevölkerung lärmmässig im geringstmöglichen
 Mass belastet wird. Er spricht sich mit den betroffenen Deutschschweizer Kantonen ab.
-
-42
-
 V 8.3
 Der Kanton Zug ist frühzeitig in die Planung einer allfälligen zivilen Mitbenutzung der Militärflugplätze in der deutschsprachigen Schweiz einzubeziehen.
 V9
 
-Veloverkehr
+Radverkehr
 
 V 9.1
-An der Verbesserung der Sicherheit und Attraktivität des Veloverkehrs besteht ein kantonales
+An der Verbesserung der Sicherheit und Attraktivität des Radverkehrs besteht ein kantonales
 Interesse.
 V 9.2
 Die neuen Radstrecken sind räumlich abgestimmt und werden festgesetzt. Sie ergänzen das
@@ -2954,11 +2969,11 @@ V 11.1
 Der Kanton Zug und die Gemeinden realisieren verkehrsleitende und -dosierende Massnahmen
 zur Entlastung der Zentren der Zuger Gemeinden und zur Steigerung der Attraktivität des öffent­
 lichen Verkehrs.
-V 11.2
-Die Gemeinden ergänzen in Zusammenarbeit mit dem Kanton und dem Betreiber des öffentlichen Verkehrsmittels das bestehende Park&Ride-Angebot an bestehenden und geplanten Bahnhaltestellen.
 
 43
 
+V 11.2
+Die Gemeinden ergänzen in Zusammenarbeit mit dem Kanton und dem Betreiber des öffentlichen Verkehrsmittels das bestehende Park&Ride-Angebot an bestehenden und geplanten Bahnhaltestellen.
 V 11.3
 Der Kanton Zug fördert den Ausbau des Mobilitätsmanagements.
 V 12
@@ -2971,64 +2986,66 @@ Prioritätenliste für die verschiedenen im Richtplan auf­geführten Bauvorhabe
 stützt sich auf verkehrs- und siedlungsplanerische, wirtschaftliche, finanz- und regionalpolitische
 Kriterien.
 V 12.2
-Die Liste Stand 2011 sieht folgende Prioritäten vor:
-Priorität 1: Baubeginn bis 2018
+Die Liste Stand 2020 sieht folgende Prioritäten vor:
+Priorität 1: Baubeginn bis 2027
 Art
-Nr.
 Kantonsstrasse
+Öffentlicher Verkehr
+Radverkehr
+
+Nr.
 V 3.2-3
-Öffentlicher Verkehr V 4.7-5
-Öffentlicher Verkehr V 4.7-6
-Öffentlicher Verkehr V 6.7-2
-Öffentlicher Verkehr V 7.4-2
-Veloverkehr
+V 7.4-1
 V 9.2
 
 Vorhaben
 Neubau Umfahrung Cham–Hünenberg (L 4–H 6)
-Ausbau SBB-Trassee zwischen Baar und Zug auf vier
-Spuren, Teil 1 (H 11–K 10)
-Doppelspurinsel Walchwil (R 9–S 10)
-ÖV-Feinverteilertrassee Steinhausen Bahnhof–EKZ Zugerland (H 7)
-Güterumladestation Bahnhofareal Rotkreuz (Risch) (O 4)
+Güterumladestation Bahnhof Zug (Zug) (K 10)
 Fertigstellung des festgesetzten Radstreckennetzes
 (1. Teil)
 
-Priorität 2: Baubeginn bis 2024
+Priorität 2: Baubeginn bis 2035
 Art
+Nationalstrasse
+Kantonsstrasse
+
 Nr.
-Öffentlicher Verkehr V 4.7-1
+V 2.2-2
+V 3.2-8
+
+Kantonsstrasse
+
+V 3.3-6
+
 Öffentlicher Verkehr V 4.7-2
 
 Öffentlicher Verkehr V 4.7-5
-Öffentlicher Verkehr V 4.8-4
-Öffentlicher Verkehr V 4.8-5
-Öffentlicher Verkehr V 5.2-15
 Öffentlicher Verkehr V 5.2-17
-Öffentlicher Verkehr V 7.4-1
-Veloverkehr
-V 9.2
+Öffentlicher Verkehr V 6.7-2
+Radverkehr
 
 44
 
+V 9.2
+
 Vorhaben
-Neubau Gleis 8 beim Bahnhof Zug (K 10)
+Neubau Autobahn-Halbanschluss Rotkreuz Süd (O 5)
+Kapazitätssteigerung Chamer- und Nordstrasse (inkl.
+Knoten Autobahnanschluss Baar) (K 8–K 9 / H 10–J 10)
+Verbindung Autobahnanschluss Rotkreuz an die Holzhäusernstrasse/Bösch mit Bügel zur Industriestrasse (1. Teil
+Bügel zur Industriestrasse) (M 4)
 Neubau Zimmerberg-Basistunnel zwischen Litti (Baar) und
 dem unterirdischen Anschluss Nidelbad (Thalwil)
 (F 12–A 15)
 Ausbau SBB-Trassee zwischen Baar und Zug auf vier
-Spuren, Teil 2 (H 11–K 10)
-Doppelspurinsel Oberwil (N 10–P 9)
-Ausbau SBB-Trassee zwischen Zug und Chollermüli auf
-drei Spuren (K 8–K 10)
-Neubau Haltestelle Sennweid (G 11)
-Abstellanlage Zug Bahnhof (Zug) / Unterfeld (Baar)
+Spuren, Teil 1 (H 11–K 10)
+Abstellanlage Zug Bahnhof / Unterfeld (Baar) (Teil 1)
 (K 10, J 10)
-Güterumladestation Bahnhof Zug (Zug) (K 10)
+ÖV-Feinverteilertrassee Steinhausen Bahnhof–EKZ Zugerland (H 7)
 Fertigstellung des festgesetzten Radstreckennetzes
 (2. Teil)
 
-Priorität 3: Baubeginn nach 2024
+Priorität 3: Baubeginn nach 2035
 Art
 
 Nr.
@@ -3040,34 +3057,40 @@ Nationalstrasse
 V 2.2-1
 
 Nationalstrasse
+Kantonsstrasse
 
 V 2.3-1
-
-Kantonsstrasse
-Kantonsstrasse
-
-V 3.2-7
 V 3.3-2
 
 Kantonsstrasse
 Kantonsstrasse
+Kantonsstrasse
 
 V 3.3-3
-V 3.3-4
+V 3.3-5
+V 3.3-6
 
 Neubau Umfahrung von Walterswil und Sihlbrugg (mit
 2-streifigem Tunnel) mit Halbanschluss Walterswil West
 und Vollanschluss Walterswil Ost/Sihlbrugg. (F 12–E15)
-Neubau Autobahn-Halbanschluss Steinhausen Süd mit
-Verbindung nach Baar oder Zug (J 8)
-Neubau Ostumfahrung Rotkreuz (N 4–O 5)
+Neubau Autobahn-Halbanschluss Steinhausen Süd (J 8)
 Neubau Verbindung Autobahn-Halbanschluss Steinhausen
 Süd nach Baar oder Zug (J 8–J 10/K 9)
 Neubau Umfahrung Unterägeri (O 15–O 16)
-Erschliessung Industriegebiete Rotkreuz und Bösch
-(Hünenberg) (M 4–N 4)
+Neubau Ostumfahrung Rotkreuz (N 4–O 5)
+Verbindung Autobahnanschluss Rotkreuz an die Holzhäusernstrasse/Bösch mit Bügel zur Industriestrasse (2. Teil
+Verbindung Holzhäusernstrasse/Bösch) (N 4)
+Neubau Gleis 8 beim Bahnhof Zug (K 10)
 Neubau einer landschaftsverträglichen, direkten Verbindung zwischen Cham und Immensee (Spange Rotkreuz)
 (M 5–O 5)
+Ausbau SBB-Trassee zwischen Baar und Zug auf vier
+Spuren, Teil 2 (H 11–K 10)
+Doppelspurinsel Oberwil (N 10–P 9)
+Ausbau SBB-Trassee zwischen Zug und Chollermüli auf
+drei Spuren (K 8–K 10)
+Neubau Haltestelle Sennweid (G 11)
+Abstellanlage Zug Bahnhof / Unterfeld (Baar) (Teil 2)
+(K 10, J 10) (Teil 2)
 Durchgehender Bau des Gleises 1 beim Bahnhof Zug
 (K 10)
 Doppelspurausbau Chollermüli–Kantonsgrenze Zürich
@@ -3075,17 +3098,24 @@ Doppelspurausbau Chollermüli–Kantonsgrenze Zürich
 Doppelspurinsel Raum Casino–Fridbach (L 10–M 10)
 Verlängerung der Haltestelle Schutzengel für Züge mit
 grosser Kapazität (K 9)
+Güterumladestation Bahnhofareal Rotkreuz (Risch) (O 4)
 Fertigstellung des festgesetzten Radstreckennetzes
 (3. Teil)
 
+Öffentlicher Verkehr V 4.7-1
 Öffentlicher Verkehr V 4.7-4
 
+Öffentlicher Verkehr V 4.7-5
+Öffentlicher Verkehr V 4.8-4
+Öffentlicher Verkehr V 4.8-5
+Öffentlicher Verkehr V 5.2-15
+Öffentlicher Verkehr V 5.2-17
 Öffentlicher Verkehr V 5.3-1
 Öffentlicher Verkehr V 5.3-8
 Öffentlicher Verkehr V 5.3-10
 Öffentlicher Verkehr V 5.3-11
-Veloverkehr
-
+Öffentlicher Verkehr V 7.4-2
+Radverkehr
 V 9.2
 
 45
@@ -3199,16 +3229,11 @@ ca. 0,2 Mio. m3 G 6
 ca. 0,5 Mio. m3 E 13–E 14
 ca. 0,7 Mio. m3 P 5–P 6
 
-a) Die Einsehbarkeit der neu
-geschaffenen Landschaftselemente vom Zugersee aus ist
-möglichst gering zu halten.
-b) Die Einbindung der veränderten Landschaft in den betroffenen Landschaftsraum erfolgt
-mit zweckmässigen Massnahmen
-der Landschaftsgestaltung,
-der ökologischen Aufwertung
-und, wo möglich, des Rückbaus
-bestehender störender Bauten
-und Anlagen.
+a) Die Einsehbarkeit der neu geschaffenen Landschaftselemente vom
+Zugersee aus ist möglichst gering zu halten.
+b) Die Einbindung der veränderten Landschaft in den betroffenen
+Landschaftsraum erfolgt mit zweckmässigen Massnahmen der Landschaftsgestaltung, der ökologischen Aufwertung und, wo möglich, des
+Rückbaus bestehender störender Bauten und Anlagen.
 
 6
 
@@ -3263,12 +3288,12 @@ E 4.1.2
 Der Kanton sichert die Standorte für den Umschlag und die Aufbereitung von mineralischen
 Bauabfällen im Richtplan. Dabei strebt er eine regionale Verteilung an. Die Bauunternehmen
 planen, errichten und betreiben die Umschlag- und Aufbereitungsplätze für Bauabfälle.
-
-47
-
 E 4.1.3
 Innerhalb der Industrie- und Gewerbezonen sind Umschlag- und Aufbereitungsplätze für
 Bau­abfälle zonenkonform und bedingen keine kantonalen Nutzungszonen.
+
+47
+
 E 4.2
 
 Richtplankarte E 4
@@ -3339,9 +3364,6 @@ Die Karte mit den Konsultationsgebieten Raumplanung und Störfallvorsorge dient 
 für die Beurteilung von Störfallrisiken bei Planungen. Gemeinden, Kanton und Bund berücksichtigen die Karte. Die zuständige Planungsbehörde beurteilt das Risiko. In ihren Interessenabwägungen zieht sie die Stellungnahme der Vollzugsbehörde als eine Grundlage mit ein.
 E 10.1.3
 Im Rahmen von Baugesuchen innerhalb der Konsultationsgebiete trifft die Baubewilligungsbehörde die notwendigen Abklärungen. Sie kann die kantonale Fachstelle einbeziehen.
-
-48
-
 E 11
 
 Abbau Steine und Erden
@@ -3353,6 +3375,9 @@ Planungsgrundsätze
 E 11.1.1
 An der mittel- (2025) und langfristigen (2040) Sicherung der Versorgung des Kantons mit mineralischen Rohstoffen, Steinen und Erden besteht ein kantonales Interesse. Der Kanton geht bis
 2025 von jährlich rund 400 000 m3 Kiesabbauvolumen innerhalb des Kantons Zug aus.
+
+48
+
 E 11.1.2
 Um die natürlichen Ressourcen zu schonen, unterstützt der Kanton die Ver­wendung von Holz
 und Recyclingmaterialien sowie die Wiederverwertung von Aushubmaterial.
@@ -3438,10 +3463,6 @@ L 15
 F6
 E 5–F 6
 
-49
-
-Richtplankarte E 11
-
 E 11.2.2
 Für die langfristige Kiesversorgung wird in den kantonalen Richtplan folgender Standort als
 Zwischenergebnis aufgenommen:
@@ -3460,6 +3481,10 @@ Cham
 Hatwil/Hubletzen
 
 E 4–F 4
+
+Richtplankarte E 11
+
+49
 
 Der Kanton nimmt in Zusammenarbeit mit der Standortgemeinde und den betroffenen Grundeigentümern die definitive Abgrenzung vor. Diese legt er dem Kantonsrat im Zeitraum zwischen
 2015 und 2020 zur Festsetzung im Richtplan vor. Der dazugehörige raumplanerische Bericht
@@ -3498,8 +3523,6 @@ E 13.2
 
 Richtplankarte E 13
 
-50
-
 Vorhaben
 
 E 13.2.1
@@ -3535,6 +3558,9 @@ Planungsgrundsatz
 E 14.1.1
 Bund, Kanton und Gemeinden unterstützen die gute Versorgung des Kantons mit Infrastruktur für
 die Kommunikation.
+
+50
+
 E 15
 
 Energie
@@ -3571,9 +3597,6 @@ Dies in folgenden Gebieten:
 a. in und entlang von Siedlungen;
 b. in den kantonalen Landschaftsschongebieten;
 c. in den BLN-Gebieten.
-
-51
-
 E 15.2.2
 Der Bund und die Leitungsbetreiber ziehen den Kanton frühzeitig in die Planung und Evaluation
 von neuen Trassees und Leistungserhöhungen von elektrischen Übertragungsleitungen ein.
@@ -3581,6 +3604,9 @@ Zukunftsweisende Technologien sind anzuwenden.
 E 15.2.3
 Die Gemeinden prüfen ihre unbebauten Bauzonen auf die minimalen Abstände von Hoch­
 spannungsleitungen und Unterwerken und veranlassen Auszonungen, raumplanerische Optimierung oder Verlegungen der Leitungen in enger Zusammenarbeit mit den Leitungsbetreibern.
+
+51
+
 Im Rahmen von Bebauungsplänen oder Arealbebauungen ist der Sorge vor nichtionisierenden
 Strahlen grosses Gewicht beizumessen.
 E 15.2.4
@@ -3594,9 +3620,12 @@ Richtplankarte E 15
 E 15.2.5
 Folgende Vorhaben werden in den Richtplan aufgenommen:
 Nr.
+2
 3
 
 Gemeinde
+Risch, Zug, Baar,
+Menzingen
 Steinhausen, Baar
 
 4
@@ -3609,15 +3638,20 @@ Richtplantext
 Kap. L 5, L 7, L 8
 
 Vorhaben
+Raumfreihaltung Erdverlegung Hochspannungsleitung
 Neubau 380-kV-NOK-Leitung
 Obfelden–Altgass
 Ausbau 66-kV-SBB-Leitung Steinen–
 Immensee–Rotkreuz auf 132 kV
 
 Stand
-Vororientierung
+Festsetzung
 
 Planquadrat
+K 20–P 3
+
+Vororientierung
+
 F 7–H 9
 
 Vororientierung
@@ -3644,12 +3678,12 @@ E 15.4.3
 Kleine Einzelanlagen (Gesamthöhe < 25 Meter) benötigen keinen Eintrag im Richtplan. Für
 Anlagen ausserhalb der Bauzone ist im Rahmen des Baubewilligungsverfahrens eine Interessenabwägung zwischen folgenden Interessen durchzuführen:
 a. Eingliederung in die Landschaft;
-
-52
-
 b. Auswirkungen auf Mensch und Umwelt;
 c. Windpotential und Einspeisemöglichkeiten.
 Mit einer optimalen Wahl des kleinräumigen Standortes sind allfällige Auswirkungen zu minimieren.
+
+52
+
 E 15.5 Gasleitungen
 E 15.5.1
 Bei Rohrleitungen mit einem Betriebsdruck ab 5‑bar zieht die Bewilligungs­behörde (Bund) den
