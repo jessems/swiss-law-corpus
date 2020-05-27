@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/78"
 title: "Sprengstoffverordnung vom 27. November 2000 (SprstV)"
 short: "SprstV"
 lang: "de"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/78/20170501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-78-20170501-de-pdf-a.pdf"
+version: "2020-05-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/78/20200528/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-78-20200528-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 941.411
 
 (Sprengstoffverordnung, SprstV)
-vom 27. November 2000 (Stand am 1. Mai 2017)
+vom 27. November 2000 (Stand am 28. Mai 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 34a und 42 des Sprengstoffgesetzes vom 25. März 19771
@@ -206,6 +206,7 @@ Pyrotechnische Gegenstände
 Ihre Energie ist dazu bestimmt, Licht, Wärme, Schall, Rauch, Gas, Druck, eine
 Bewegung oder ähnliche Wirkungen zu erzeugen.20
 2 Zündsätze brennen ab, Explosivsätze erzeugen eine mit einem Knall verbundene
+
 Druck- oder Stosswelle.
 3 Als pyrotechnische Gegenstände gelten auch solche, die mit einer Abschussvor-
 
@@ -246,9 +247,9 @@ Fachkenntnissen abgegeben werden.
 
 die Einfuhr eine Bewilligung erforderlich. Die übrigen Vorschriften für pyrotechnische Gegenstände gelten für sie nicht.
 5 Die Zentralstelle für Sprengstoff und Pyrotechnik (ZSP) kann in besonderen Fällen
-
 einen pyrotechnischen Gegenstand einer anderen Kategorie zuweisen, wenn es aus
 Gründen der Ordnung, der Sicherheit oder des Umweltschutzes erforderlich ist.
+
 Art. 722
 
 Feuerwerkskörper
@@ -262,10 +263,8 @@ abgegeben werden. Für sie ist nur für die Herstellung und die Einfuhr eine Bew
 erforderlich. Die übrigen Vorschriften für pyrotechnische Gegenstände gelten für sie
 nicht.
 3 Feuerwerkskörper der Kategorie F2 dürfen nicht an Personen unter 16 Jahren
-
 abgegeben werden.
 4 Feuerwerkskörper der Kategorie F3 dürfen nicht an Personen unter 18 Jahren
-
 abgegeben werden.
 5 Feuerwerkskörper der Kategorie F4 sind dem gewerblichen Gebrauch vorbehalten.
 
@@ -301,11 +300,8 @@ Verordnung ergeben, nach den Artikeln 5–8 und den darin genannten Anhängen II
 und III der Richtlinie 2014/28/EU24 sowie nach den Artikeln 8, 12 und 13 und den
 darin genannten Anhängen I und II der Richtlinie 2013/29/EU25. Die ZSP ist die
 zuständige nationale Behörde.
-2 Die
-
-Pflicht, die CE-Kennzeichnung anzubringen, gilt nicht. Sind CE-Kennzeichnungen bereits angebracht, so können sie belassen werden, sofern sie den
+2 Die Pflicht, die CE-Kennzeichnung anzubringen, gilt nicht. Sind CE-Kennzeichnungen bereits angebracht, so können sie belassen werden, sofern sie den
 Vorschriften der EU entsprechen.
-
 3 Ein Importeur oder ein Händler gilt als Hersteller im Sinne dieser Verordnung und
 
 unterliegt den Pflichten eines Herstellers, wenn er:
@@ -331,15 +327,6 @@ Voraussetzungen für die Bereitstellung auf dem Markt26
 
 a.28 den grundlegenden Sicherheitsanforderungen nach Anhang II der Richtlinie
 2014/28/EU29 entsprechen;
-b.
-
-die Anforderungen an die Kennzeichnung und Rückverfolgbarkeit nach Anhang 14 erfüllen;
-
-c.
-
-die Anforderungen nach den Artikeln 18–23 erfüllen.30
-
-2 Die Bestimmungen dieses Kapitels gelten nicht:
 
 23
 24
@@ -349,6 +336,14 @@ die Anforderungen nach den Artikeln 18–23 erfüllen.30
 28
 29
 30
+
+b.
+
+die Anforderungen an die Kennzeichnung und Rückverfolgbarkeit nach Anhang 14 erfüllen;
+
+c.
+
+die Anforderungen nach den Artikeln 18–23 erfüllen.30
 
 Eingefügt durch Ziff. I der V vom 25. Nov. 2015, in Kraft seit 20. April 2016
 (AS 2016 247).
@@ -370,13 +365,15 @@ Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
 
 Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
+2 Die Bestimmungen dieses Kapitels gelten nicht:
+
 a.31 für Sprengmittel, die in geringen Mengen Zwecken der Wissenschaft, Forschung oder Entwicklung oder für Prüfungen dienen;
 b.
 
 mit Ausnahme von Artikel 19 für Sprengmittel, die für den Verkehr bei der
 Polizei bestimmt sind;
 
-c. 32 ….
+c. 32 ...
 Art. 933
 Art. 1034
 
@@ -418,9 +415,6 @@ b.
 eine vollständige Beschreibung der Sprengmittel mit Identifizierungsdaten
 einschliesslich Identifikationsnummer der Vereinten Nationen39;
 
-c.
-
-die angewandten technischen Vorschriften, Normen oder anderen Spezifikationen;
 Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
 (AS 2010 2229).
 Aufgehoben durch Ziff. I der V vom 12. Mai 2010, mit Wirkung seit 1. Juli 2010
@@ -440,6 +434,10 @@ werden.
 Sprengstoffverordnung
 
 941.411
+
+c.
+
+die angewandten technischen Vorschriften, Normen oder anderen Spezifikationen;
 
 d.
 
@@ -470,10 +468,10 @@ sind.42
 
 kel 10 hergestellt, so wird vermutet, dass sie den grundlegenden Anforderungen entsprechen.
 3 Stimmen die Sprengmittel nicht oder nur teilweise mit den technischen Normen
+
 überein, ist nachzuweisen, dass die grundlegenden Anforderungen auf andere Weise
 eingehalten werden.
 4 Hersteller und Importeure müssen den Bewilligungs- und Vollzugsbehörden auf
-
 Verlangen technische Unterlagen vorlegen können, die es erlauben, die Einhaltung
 der grundlegenden Anforderungen zu überprüfen.
 5 Die Tatsache der Konformität entbindet nicht von der Verpflichtung, die erforder-
@@ -500,11 +498,6 @@ b.
 Entwürfe, Fertigungszeichnungen und -pläne von Bauteilen, Baugruppen,
 Schaltkreisen usw.;
 
-c.
-
-Beschreibungen und Erläuterungen, die zum Verständnis der genannten
-Zeichnungen und Pläne sowie der Funktionsweise des Produkts erforderlich
-sind;
 Fassung gemäss Ziff. I der V vom 25. Nov. 2015, in Kraft seit 20. April 2016
 (AS 2016 247).
 Siehe Fussnote zu Art. 1a Abs. 2.
@@ -514,9 +507,16 @@ Fassung gemäss Ziff. I der V vom 25. Nov. 2015, in Kraft seit 20. April 2016
 7
 
 941.411
-d.
 
 Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
+
+c.
+
+Beschreibungen und Erläuterungen, die zum Verständnis der genannten
+Zeichnungen und Pläne sowie der Funktionsweise des Produkts erforderlich
+sind;
+
+d.
 
 eine Liste der nach Artikel 10 bezeichneten, ganz oder teilweise angewandten Normen sowie eine Beschreibung der zur Erfüllung der grundlegenden
 Anforderungen gewählten Lösungen, soweit diese Normen nicht angewandt
@@ -566,6 +566,7 @@ Prüf- und Konformitätsbewertungsstellen
 1 Prüf- oder Konformitätsbewertungsstellen, die Berichte oder Bescheinigungen auf
 
 Grund der Verfahren nach Artikel 14 ausstellen, müssen:
+a.
 
 43
 44
@@ -573,18 +574,8 @@ Grund der Verfahren nach Artikel 14 ausstellen, müssen:
 
 8
 
-a.
-
 nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni
 199645 akkreditiert;
-
-b.
-
-von der Schweiz im Rahmen von internationalen Übereinkommen anerkannt; oder
-
-c.
-
-durch das Bundesrecht anderweitig ermächtigt sein.
 Fassung gemäss Ziff. I der V vom 25. Nov. 2015, in Kraft seit 20. April 2016
 (AS 2016 247).
 Siehe Fussnote zu Art. 1a Abs. 2.
@@ -593,6 +584,14 @@ SR 946.512
 Sprengstoffverordnung
 
 941.411
+
+b.
+
+von der Schweiz im Rahmen von internationalen Übereinkommen anerkannt; oder
+
+c.
+
+durch das Bundesrecht anderweitig ermächtigt sein.
 
 2 Wer sich auf die Unterlagen einer anderen als der in Absatz 1 erwähnten Stellen
 
@@ -616,9 +615,9 @@ sie auf nicht konforme Sprengmittel stossen.
 üblichen Arbeitszeit unangemeldet Betriebs- und Lagerräume zu betreten und zu
 besichtigen, Unterlagen einzusehen, Auskünfte einzuholen, Prüfungen zu veranlassen sowie Proben zu fordern oder zu entnehmen.
 4 Die ZSP kann von der Zollverwaltung für eine festgesetzte Dauer Meldungen über
-
 die Einfuhr von Sprengmittelsendungen verlangen. Sie muss die Sendungen genau
 bezeichnen.
+
 Art. 17
 
 Massnahmen bei nicht konformen Sprengmitteln48
@@ -629,21 +628,15 @@ auf dem Markt bereitgestellte Sprengmittel den Konformitätsanforderungen nach
 dieser Verordnung nicht entsprechen, so weist sie den Hersteller oder Importeur an,
 die Sprengmittel in Einklang mit den Vorschriften zu bringen, unter der Androhung,
 dass sie andernfalls aus dem Verkehr zu gezogen würden.49
-2 Können
-
-nicht konforme Sprengmittel bei bestimmungsgemässer Verwendung
+2 Können nicht konforme Sprengmittel bei bestimmungsgemässer Verwendung
 Leben oder Gut gefährden, trifft die ZSP die gebotenen Massnahmen, um die fraglichen Sprengmittel sicherzustellen, aus dem Verkehr zu ziehen und ihr weiteres
 Inverkehrbringen zu unterbinden.
+3 Die ZSP ist zuständig für die Gewährung der internationalen Amtshilfe. Sie informiert insbesondere die Europäische Kommission und die Mitgliedstaaten der EU
 
-3 Die ZSP ist zuständig für die Gewährung der internationalen Amtshilfe. Sie infor-
-
-miert insbesondere die Europäische Kommission und die Mitgliedstaaten der EU
-über die gestützt auf diesen Artikel getroffenen Massnahmen. Es gelten die Einschränkungen nach Artikel 22 THG.50
 46
 47
 48
 49
-50
 
 Fassung gemäss Ziff. I der V vom 25. Nov. 2015, in Kraft seit 20. April 2016
 (AS 2016 247).
@@ -653,15 +646,15 @@ Fassung gemäss Ziff. I der V vom 25. Nov. 2015, in Kraft seit 20. April 2016
 (AS 2016 247).
 Fassung gemäss Ziff. I der V vom 25. Nov. 2015, in Kraft seit 20. April 2016
 (AS 2016 247).
-Fassung gemäss Ziff. I der V vom 25. Nov. 2015, in Kraft seit 20. April 2016
-(AS 2016 247).
 
 9
 
 941.411
-Art. 18
 
 Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
+
+über die gestützt auf diesen Artikel getroffenen Massnahmen. Es gelten die Einschränkungen nach Artikel 22 THG.50
+Art. 18
 
 Identifikationsmarkierung
 
@@ -708,10 +701,8 @@ Verpackung, Angaben und Bezeichnungen52
 gefährlicher Güter auf der Strasse (ADR) entsprechen und gekennzeichnet sein. Sie
 müssen zudem die Angaben nach Artikel 19 Absatz 3 SprstG und nach Anhang 14
 aufweisen.54
-2 Zusätzlich zu den Angaben nach Absatz 1 muss jede weitere Verpackungseinheit
 
-mindestens folgende Angaben und Bezeichnungen aufweisen:
-
+50
 51
 52
 53
@@ -719,15 +710,8 @@ mindestens folgende Angaben und Bezeichnungen aufweisen:
 
 10
 
-a.
-
-bei Sprengstoffen den allfälligen Anteil Nitroglyzerin oder Nitroglykol und
-die kritische Gefriergrenze;
-
-b.
-
-bei Sprengzündern die Kenndaten, aus denen die wesentlichen Eigenschaften hervorgehen;
-
+Fassung gemäss Ziff. I der V vom 25. Nov. 2015, in Kraft seit 20. April 2016
+(AS 2016 247).
 Eingefügt durch Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
 (AS 2010 2229).
 Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
@@ -739,6 +723,18 @@ Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
 Sprengstoffverordnung
 
 941.411
+
+2 Zusätzlich zu den Angaben nach Absatz 1 muss jede weitere Verpackungseinheit
+
+mindestens folgende Angaben und Bezeichnungen aufweisen:
+a.
+
+bei Sprengstoffen den allfälligen Anteil Nitroglyzerin oder Nitroglykol und
+die kritische Gefriergrenze;
+
+b.
+
+bei Sprengzündern die Kenndaten, aus denen die wesentlichen Eigenschaften hervorgehen;
 
 c.
 
@@ -758,10 +754,9 @@ Sprengzünder
 1 Sprengzünder müssen so beschaffen sein, dass eine ungewollte Auslösung durch
 
 Streuströme, elektrostatische oder induktive Belastung ausgeschlossen ist.
-2 An
-
-Verbraucherinnen und Verbraucher dürfen grundsätzlich nur elektrische
+2 An Verbraucherinnen und Verbraucher dürfen grundsätzlich nur elektrische
 Sprengzünder abgegeben werden, die den Anforderungen für elektrische Brückensprengzünder nach dem Anhang 3 entsprechen oder mindestens die gleiche Sicherheit bieten. Für andere elektrische Sprengzünder bedarf es einer schriftlichen Bewilligung der Schweizerischen Unfallversicherungsanstalt (SUVA).
+
 Art. 23
 
 Kennzeichnung der Sprengzünder und Sprengkapseln
@@ -783,6 +778,17 @@ ist die Zündleitung entsprechend zu kennzeichnen.
 
 forderungen an die technischen Normen nach Anhang 14 erfüllen.55
 
+55
+
+Eingefügt durch Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
+(AS 2010 2229).
+
+11
+
+941.411
+
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
+
 2. Kapitel: Pyrotechnische Gegenstände
 Art. 2456
 
@@ -791,27 +797,6 @@ Voraussetzungen für die Bereitstellung auf dem Markt57
 1 Pyrotechnische Gegenstände dürfen auf dem Markt bereitgestellt werden, wenn
 
 sie:58
-
-55
-56
-57
-58
-
-Eingefügt durch Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
-(AS 2010 2229).
-Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
-(AS 2010 2229).
-Fassung gemäss Ziff. I der V vom 25. Nov. 2015, in Kraft seit 20. April 2016
-(AS 2016 247).
-Fassung gemäss Ziff. I der V vom 25. Nov. 2015, in Kraft seit 20. April 2016
-(AS 2016 247).
-
-11
-
-941.411
-
-Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
-
 a.59 den grundlegenden Sicherheitsanforderungen nach Anhang I der Richtlinie
 2013/29/EU60 entsprechen;
 b.
@@ -826,7 +811,6 @@ die Anforderungen von Artikel 26 erfüllen.
 
 der Kategorien F1–F3 müssen zusätzlich mit einer CHIdentifikationsnummer versehen sein. Wurde keine solche Nummer zugewiesen, so
 muss sie bei der ZSP beantragt werden.
-
 3 Die Bestimmungen dieses Kapitels gelten nicht für:
 
 a.
@@ -850,8 +834,9 @@ Konformitätsbewertungsverfahren
 
 Für den Nachweis der Konformität pyrotechnischer Gegenstände mit den grundlegenden Anforderungen muss eines der folgenden Verfahren nach Anhang II der
 Richtlinie 2013/29/EU65 durchgeführt werden:
-a.
-
+56
+57
+58
 59
 60
 61
@@ -862,12 +847,12 @@ a.
 
 12
 
-die EU-Baumusterprüfung (Modul B) in Verbindung mit einem der folgenden Verfahren:
-1. Konformität mit der Bauart auf der Grundlage einer internen Fertigungskontrolle mit überwachten Produktprüfungen in unregelmässigen
-Abständen (Modul C2),
-2. Konformität mit der Bauart auf der Grundlage einer Qualitätssicherung
-bezogen auf den Produktionsprozess (Modul D),
-
+Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
+(AS 2010 2229).
+Fassung gemäss Ziff. I der V vom 25. Nov. 2015, in Kraft seit 20. April 2016
+(AS 2016 247).
+Fassung gemäss Ziff. I der V vom 25. Nov. 2015, in Kraft seit 20. April 2016
+(AS 2016 247).
 Fassung gemäss Ziff. I der V vom 25. Nov. 2015, in Kraft seit 20. April 2016
 (AS 2016 247).
 Siehe Fussnote zu Art. 1a Abs. 2.
@@ -881,11 +866,16 @@ Siehe Fussnote zu Art. 1a Abs. 2.
 
 Sprengstoffverordnung
 
-3.
-
 941.411
 
-Konformität mit der Bauart auf der Grundlage der Qualitätssicherung
+a.
+
+die EU-Baumusterprüfung (Modul B) in Verbindung mit einem der folgenden Verfahren:
+1. Konformität mit der Bauart auf der Grundlage einer internen Fertigungskontrolle mit überwachten Produktprüfungen in unregelmässigen
+Abständen (Modul C2),
+2. Konformität mit der Bauart auf der Grundlage einer Qualitätssicherung
+bezogen auf den Produktionsprozess (Modul D),
+3. Konformität mit der Bauart auf der Grundlage der Qualitätssicherung
 bezogen auf das Produkt (Modul E);
 
 b.
@@ -912,6 +902,11 @@ des ADR68 entsprechen und gekennzeichnet sein.
 
 Sortimentverpackung) und wenn möglich auf jedem pyrotechnischen Gegenstand
 sind mindestens anzugeben:
+
+66
+67
+68
+
 a.
 
 die Bezeichnung, der Typ und die Kategorie des Gegenstandes sowie die Altersbeschränkung;
@@ -941,19 +936,6 @@ g.
 
 bei pyrotechnischen Gegenständen zu gewerblichen Zwecken: der Verwendungszweck und das vom Hersteller festgelegte Verfalldatum;
 
-h.
-
-bei Feuerwerkskörpern der Kategorien F1–F3: die von ZSP zugewiesene
-CH-Identifikationsnummer.
-
-3 Die Angaben müssen in übersichtlicher Form in den drei Amtssprachen aufgeführt
-
-werden.
-
-66
-67
-68
-
 Eingefügt durch Ziff. I der V vom 25. Nov. 2015, in Kraft seit 20. April 2016
 (AS 2016 247).
 Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
@@ -963,8 +945,16 @@ SR 0.741.621
 13
 
 941.411
+h.
 
 Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
+
+bei Feuerwerkskörpern der Kategorien F1–F3: die von ZSP zugewiesene
+CH-Identifikationsnummer.
+
+3 Die Angaben müssen in übersichtlicher Form in den drei Amtssprachen aufgeführt
+
+werden.
 
 3. Titel: Berechtigung zum Verkehr
 1. Kapitel: Herstellung und Einfuhr69
@@ -1015,10 +1005,6 @@ Bewilligung zur Herstellung neuer Produkte
 1 Wer als Inhaber einer Herstellungsbewilligung noch nicht bewilligte Produkte her-
 
 stellen will, muss dafür ein neues Gesuch stellen.
-2 Im Gesuch sind die Angaben nach Artikel 28 zu machen. Zu Anordnung und Bau-
-
-art der Betriebs- und Lagergebäude und zu Rechtsform und Leitung des Unternehmens sind nur die Änderungen aufzuführen, die seit der Erteilung der letzten Bewilligung eingetreten sind.
-
 69
 70
 71
@@ -1036,9 +1022,12 @@ Bundesamt für Bauten und Logistik (BBL), Verkauf Bundespublikationen, 3003 Bern
 
 Sprengstoffverordnung
 
-Art. 30
-
 941.411
+
+2 Im Gesuch sind die Angaben nach Artikel 28 zu machen. Zu Anordnung und Bau-
+
+art der Betriebs- und Lagergebäude und zu Rechtsform und Leitung des Unternehmens sind nur die Änderungen aufzuführen, die seit der Erteilung der letzten Bewilligung eingetreten sind.
+Art. 30
 
 Ausnahmebewilligungen
 
@@ -1064,13 +1053,17 @@ b.
 pyrotechnische Gegenstände, die in Produkte verbaut sind, die ihrerseits einer anerkannten Prüfungspflicht unterliegen.
 
 3 Dem Kanton, in dem sich die geschäftliche Niederlassung des Importeurs befindet,
-
 ist eine Kopie der Einfuhrbewilligung zuzustellen.
+
 Art. 3274
 
 Gesuch um Einfuhrbewilligung
 
 1 Im Gesuch um Einfuhrbewilligung sind anzugeben:
+
+72
+73
+74
 
 a.
 
@@ -1092,12 +1085,20 @@ e.
 
 Transportart.
 
-2 Dem Gesuch beizulegen sind:
+Fassung gemäss Ziff. I der V vom 25. Nov. 2015, in Kraft seit 20. April 2016
+(AS 2016 247).
+Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
+(AS 2010 2229).
+Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
+(AS 2010 2229).
 
-72
-73
-74
-75
+15
+
+941.411
+
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
+
+2 Dem Gesuch beizulegen sind:
 
 a.
 
@@ -1107,21 +1108,6 @@ Identifikationsnummer der Vereinten Nationen75;
 b.
 
 die Konformitätserklärung, gegebenenfalls die Konformitätsbescheinigung;
-
-Fassung gemäss Ziff. I der V vom 25. Nov. 2015, in Kraft seit 20. April 2016
-(AS 2016 247).
-Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
-(AS 2010 2229).
-Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
-(AS 2010 2229).
-Enthalten in Anlage A des ADR (SR 0.741.621). Diese wird in der AS nicht veröffentlicht. Separatdrucke können beim Bundesamt für Bauten und Logistik (BBL), Verkauf
-Bundespublikationen, 3003 Bern bezogen werden.
-
-15
-
-941.411
-
-Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 3 Für Sprengmittel sind zusätzlich der Code der Markiersubstanz nach Artikel 18
 
@@ -1169,25 +1155,25 @@ Zuständige Behörde
 
 Absatz 2 SprstG. Bei Niederlassungen in mehreren Kantonen holt der Kanton, der
 die Bewilligung erteilt, die Zustimmung der anderen Kantone ein. Stimmt ein Kanton nicht zu, so wird die Bewilligung nicht erteilt oder entsprechend beschränkt.
-2 Nach Erteilung der Bewilligung informiert der Kanton die ZSP mittels einer Ko-
-
-pie.77
+75
 
 76
-77
 
 16
 
+Enthalten in Anlage A des ADR (SR 0.741.621). Diese wird in der AS nicht veröffentlicht. Separatdrucke können beim Bundesamt für Bauten und Logistik (BBL), Verkauf
+Bundespublikationen, 3003 Bern bezogen werden.
 Aufgehoben durch Ziff. I der V vom 21. Nov. 2001, mit Wirkung seit 1. März 2002
 (AS 2002 347).
-Eingefügt durch Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
-(AS 2010 2229).
 
 Sprengstoffverordnung
 
-Art. 37
-
 941.411
+
+2 Nach Erteilung der Bewilligung informiert der Kanton die ZSP mittels einer Ko-
+
+pie.77
+Art. 37
 
 Bewilligung zur Abgabe von Sprengmitteln
 durch militärische Stellen
@@ -1232,17 +1218,13 @@ ist oder die Voraussetzungen für ihre Erteilung nicht mehr erfüllt sind.
 2 Sie kann dauernd oder vorübergehend entzogen werden, wenn ihr Inhaber oder
 
 eine für ihn handelnde Person wegen grober Verletzung von Schutz- oder Sicherheitsvorschriften bestraft worden ist.
-Art. 42
-
-Erlöschen der Bewilligung
-
-Die Bewilligung erlischt, wenn:
-a.
+77
 78
 
 79
 
-sie während eines Jahres nicht benützt wird;
+Eingefügt durch Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
+(AS 2010 2229).
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst.
 Fassung gemäss Ziff. I der V vom 25. Nov. 2015, in Kraft seit 20. April 2016
@@ -1251,8 +1233,16 @@ Fassung gemäss Ziff. I der V vom 25. Nov. 2015, in Kraft seit 20. April 2016
 17
 
 941.411
+Art. 42
 
 Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
+
+Erlöschen der Bewilligung
+
+Die Bewilligung erlischt, wenn:
+a.
+
+sie während eines Jahres nicht benützt wird;
 
 b.
 
@@ -1295,10 +1285,7 @@ Besondere Bestimmungen für Kleinverbraucher
 
 ist, wer in drei Monaten höchstens 25 kg Sprengstoff und
 100 Sprengkapseln oder Sprengzünder bezieht. Er muss die Sprengmittel vorschriftsgemäss aufbewahren können.
-
-2 Im Erwerbsschein werden ihm die voraussichtlich benötigten Sprengmittel, höchs-
-
-tens aber die Menge nach Absatz 1 bewilligt.
+2 Im Erwerbsschein werden ihm die voraussichtlich benötigten Sprengmittel, höchstens aber die Menge nach Absatz 1 bewilligt.
 3 Der Erwerbsschein für Kleinverbraucher ist drei Monate gültig.
 
 Art. 4781
@@ -1309,10 +1296,6 @@ Erwerbsschein für pyrotechnische Gegenstände
 
 Erwerbsschein ist für den Erwerb von pyrotechnischen Gegenständen der
 Kategorien T2, P2 und F4 erforderlich.
-
-2 Wer einen Erwerbsschein für pyrotechnische Gegenstände erhalten will, hat die in
-
-Anhang 4 vorgesehenen Angaben zu machen und mit seiner Unterschrift zu bestätigen. Das Gesuch ist bei der vom Kanton bezeichneten Behörde einzureichen.
 80
 81
 
@@ -1327,6 +1310,9 @@ Sprengstoffverordnung
 
 941.411
 
+2 Wer einen Erwerbsschein für pyrotechnische Gegenstände erhalten will, hat die in
+
+Anhang 4 vorgesehenen Angaben zu machen und mit seiner Unterschrift zu bestätigen. Das Gesuch ist bei der vom Kanton bezeichneten Behörde einzureichen.
 3 Der Erwerbsschein muss alle für seine Erteilung erforderlichen Angaben enthalten.
 4 Der Erwerbsschein ist höchstens ein Jahr gültig.
 5 Liegt eine vom Kanton oder von der Gemeinde ausgestellte und diesem Artikel
@@ -1477,11 +1463,8 @@ Sprengarbeiten gelten Sprengungen wie Lawinen-, Bauwerk- und Unterwassersprengun
 3 Das Schadenrisiko wird in die Bereiche «gering» «erhöht» und «hoch» aufgeteilt.
 
 Die Grenzen der Bereiche werden in Form eines Planungsbehelfs vom Staatssekretariat für Bildung, Forschung und Innovation (SBFI)88 festgelegt. Dieser berücksichtigt dabei die Anforderungen an die Ausbildung für die einzelnen Berechtigungen.
-4 Eine Sprengung umfasst das gleichzeitige oder verzögerte Zünden einer oder meh-
-
-rerer Ladungen.
+4 Eine Sprengung umfasst das gleichzeitige oder verzögerte Zünden einer oder mehrerer Ladungen.
 5 Als ausgewiesene Fachperson gilt, wer auf Grund eines überdurchschnittlichen,
-
 besonderen Wissens und Könnens sowie auf Grund eigener Erfahrung ein hohes
 Risiko beurteilen und seinen Projektteil einer Sprengung entsprechend planen kann.
 
@@ -1548,7 +1531,7 @@ Abgabe des Ausweises
 
 Präsidenten eines Kreises der Prüfungskommission und von einer Vertreterin oder
 einem Vertreter des SBFI unterzeichnet.89
-3 …90
+3 ...90
 
 Art. 57a91
 
@@ -1627,11 +1610,20 @@ weisinhaberin das letzte Mal eine Berechtigung erlangt oder eine ergänzende Sch
 teilzunehmen.92
 3 Das SBFI regelt mittels Weisungen den Inhalt der ergänzenden Schulung.
 
+Art. 58a93
+
+Befreiung von der Pflicht zur Teilnahme an einer ergänzenden
+Schulung während der Covid-19-Pandemie
+
+Die Pflicht nach Artikel 58 Absatz 2 zur Teilnahme an einer ergänzenden Schulung
+gilt nicht für Ausweisinhaberinnen und -inhaber, die nach dem 31. Dezember 2014
+das letzte Mal eine Berechtigung erlangt oder eine ergänzende Schulung absolviert
+haben.
 Art. 59
 
 Anerkennung anderer Ausweise
 
-1 Die Prüfungskommission93 entscheidet im Einzelfall:
+1 Die Prüfungskommission94 entscheidet im Einzelfall:
 
 a.
 
@@ -1655,12 +1647,30 @@ Entzug des Ausweises
 wegen grober Missachtung von Schutz- oder Sicherheitsvorschriften oder wegen
 eines Sprengstoffdeliktes rechtskräftig verurteilt worden ist.
 2 Er kann den Ausweis entziehen, wenn Anhaltspunkte dafür vorliegen, dass der
-
 Inhaber für eine zulässige und fachgemässe Verwendung der Sprengmittel oder
 pyrotechnischen Gegenstände nicht mehr Gewähr bietet.
-3 Der Ausweis wird auf unbestimmte Zeit entzogen. Auf Grund der Umstände,
+3 Der Ausweis wird auf unbestimmte
 
+Zeit entzogen. Auf Grund der Umstände,
 namentlich unter Berücksichtigung des Verschuldens und des bisherigen Verhaltens
+
+92
+93
+94
+
+Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
+(AS 2010 2229).
+Eingefügt durch Ziff. I der V vom 27. Mai 2020, in Kraft vom 28. Mai 2020 bis zum
+27. Jan. 2021 (AS 2020 1829).
+Ausdruck gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
+(AS 2010 2229). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+
+23
+
+941.411
+
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
+
 des Inhabers, kann jedoch die Entzugsbehörde die Dauer des Entzugs beschränken
 oder an dessen Stelle eine Verwarnung aussprechen.
 4 Im Hinblick auf ein allfälliges Entzugsverfahren stellen die Vollzugsorgane den
@@ -1671,20 +1681,6 @@ Während dieser Zeit sind die Spreng- und Verwendungsberechtigungen entzogen.
 
 Ausweisentzug führen können.
 6 Der Kanton teilt Ausweisentzüge dem SBFI schriftlich und ohne Verzug mit.
-
-92
-93
-
-Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
-(AS 2010 2229).
-Ausdruck gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
-(AS 2010 2229). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-
-23
-
-941.411
-
-Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 3. Abschnitt: Durchführung von Ausbildung und Prüfungen
 Art. 61
@@ -1698,9 +1694,9 @@ gesamtschweizerisch nur eine Trägerschaft gebildet. Für den Vollzug setzt die
 Trägerschaft eine Prüfungskommission ein. Die Prüfungskommission kann für
 einzelne Aufgaben Kreise bilden.
 2 Bestehen in der betreffenden Berechtigung neben dem sich um die Durchführung
-
 der Kurse oder Prüfungen Bewerbenden noch andere Verbände oder Wirtschaftskreise, so sind diese auf Gesuch hin in die Trägerschaft aufzunehmen. Es ist ihnen
 eine angemessene Vertretung in der Prüfungskommission einzuräumen.
+
 Art. 62
 
 Reglemente
@@ -1738,8 +1734,14 @@ Genehmigung der Ausbildungs- und der Prüfungsreglemente
 
 SBFI zur Genehmigung ein.
 2 Entspricht das Reglement den Vorschriften, so gibt das SBFI dessen Einreichung
-
 im Bundesblatt bekannt.
+
+24
+
+Sprengstoffverordnung
+
+941.411
+
 3 Gegen das Reglement kann innerhalb von 30 Tagen ab der Bekanntgabe schriftlich
 
 beim SBFI Einsprache erhoben werden.
@@ -1749,19 +1751,7 @@ Anpassung der Reglemente und Widerruf der Genehmigung
 
 1 Das SBFI kann von den Trägerschaften die Anpassung des Reglements verlangen,
 
-wenn dies die Entwicklung erfordert, namentlich wenn sich die allgemein anerkannten Regeln der Technik geändert haben.94
-
-94
-
-24
-
-Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
-(AS 2010 2229).
-
-Sprengstoffverordnung
-
-941.411
-
+wenn dies die Entwicklung erfordert, namentlich wenn sich die allgemein anerkannten Regeln der Technik geändert haben.95
 2 Das SBFI kann die Genehmigung des Reglements widerrufen, wenn die Träger-
 
 schaft Kurse oder Prüfungen nicht den Vorschriften entsprechend durchführt.
@@ -1776,13 +1766,19 @@ Kursteilnehmer und Prüfungskandidaten erhalten die Ausbildungs- beziehungsweise
 2 Die Unterlagen müssen den allgemein anerkannten Regeln der Technik sowie dem
 
 Inhalt der Berechtigung der Reglemente entsprechen und von einem entsprechenden
-Fachausschuss geprüft sein.95
+Fachausschuss geprüft sein.96
 
-4. Abschnitt: Fachausschüsse96
+4. Abschnitt: Fachausschüsse97
 Art. 66
 1 Die Fachausschüsse sind Ad-hoc-Organe und beraten das SBFI insbesondere in
 
-folgenden Bereichen:97
+folgenden Bereichen:98
+
+95
+96
+97
+98
+
 a.
 
 Koordinierung von Ausbildungs- und Prüfungsvorschriften;
@@ -1805,19 +1801,6 @@ e.
 
 Anerkennung von Ausweisen.
 
-2 Das SBFI entscheidet je nach Aufgabe und Sachgebiet über die Einberufung und
-
-Zusammensetzung eines Fachausschusses. Es führt den Vorsitz sowie das Sekretariat.98
-
-5. Abschnitt: Erleichterter Verkehr
-Art. 67
-In den Fällen, da Sprengmittel oder pyrotechnische Gegenstände in geringen Mengen für die Wissenschaft, Forschung oder Entwicklung oder für Prüfungen im Sinne
-
-95
-96
-97
-98
-
 Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
 (AS 2010 2229).
 Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
@@ -1833,14 +1816,21 @@ Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
 
 Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
-der Artikel 8 Absatz 2 und 24 Absatz 3 dienen, gelten die nachfolgenden Bestimmungen:99
+2 Das SBFI entscheidet je nach Aufgabe und Sachgebiet über die Einberufung und
+
+Zusammensetzung eines Fachausschusses. Es führt den Vorsitz sowie das Sekretariat.99
+
+5. Abschnitt: Erleichterter Verkehr
+Art. 67
+In den Fällen, da Sprengmittel oder pyrotechnische Gegenstände in geringen Mengen für die Wissenschaft, Forschung oder Entwicklung oder für Prüfungen im Sinne
+der Artikel 8 Absatz 2 und 24 Absatz 3 dienen, gelten die nachfolgenden Bestimmungen:100
 a.
 
 Einfuhrbewilligungen dürfen auch für Sprengmittel, die den Zulassungsbestimmungen der Artikel 8–23 nicht entsprechen, erteilt werden.
 
-abis.100Einfuhrbewilligungen dürfen auch für pyrotechnische Gegenstände erteilt
+abis.101Einfuhrbewilligungen dürfen auch für pyrotechnische Gegenstände erteilt
 werden, die den Bestimmungen nach den Artikeln 24–26 nicht entsprechen.
-b.101 Die Ausstellung des Erwerbsscheines darf nicht vom Vorliegen eines Ausweises abhängig gemacht werden.
+b.102 Die Ausstellung des Erwerbsscheines darf nicht vom Vorliegen eines Ausweises abhängig gemacht werden.
 c.
 
 Dem Bezüger von Sprengmitteln ist es gestattet, diese ohne zeitliche Beschränkung nach den gültigen Lagervorschriften dieser Verordnung aufzubewahren.
@@ -1850,9 +1840,32 @@ d.
 Der Bezüger unterliegt der Buchführungspflicht, analog derjenigen für
 Grossverbraucher.
 
-e.102 Für die zweckgebundene Verwendung von Sprengmitteln oder pyrotechnischen Gegenständen bedarf es keines Ausweises. Deren Handhabung ist jedoch nur Personen oder unter Aufsicht von Personen gestattet, die sich über
+e.103 Für die zweckgebundene Verwendung von Sprengmitteln oder pyrotechnischen Gegenständen bedarf es keines Ausweises. Deren Handhabung ist jedoch nur Personen oder unter Aufsicht von Personen gestattet, die sich über
 ausreichende technische Kenntnisse im Umgang mit explosionsgefährlichen
 Stoffen ausweisen können.
+
+99
+100
+101
+102
+103
+
+26
+
+Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
+(AS 2010 2229).
+Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
+(AS 2010 2229).
+Eingefügt durch Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
+(AS 2010 2229).
+Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
+(AS 2010 2229).
+Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
+(AS 2010 2229).
+
+Sprengstoffverordnung
+
+941.411
 
 4. Titel: Allgemeine Verhaltensvorschriften
 Art. 68
@@ -1875,24 +1888,6 @@ Massnahmen gegen Vergiftungen
 weisungen, dass Sprengmittel oder pyrotechnische Gegenstände giftige Substanzen
 enthalten oder bei Verwendung giftige Rückstände erzeugen oder hinterlassen, sind
 unbedingt zu beachten.
-
-99
-
-Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
-(AS 2010 2229).
-100 Eingefügt durch Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
-(AS 2010 2229).
-101 Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
-(AS 2010 2229).
-102 Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
-(AS 2010 2229).
-
-26
-
-Sprengstoffverordnung
-
-941.411
-
 2 Giftigen Gasen ist insbesondere in geschlossenen Räumen, Stollen, Schächten und
 
 Gräben Rechnung zu tragen.
@@ -1905,7 +1900,7 @@ Artikel 26 SprstG und 107 dieser Verordnung zu beachten.
 Art. 70
 Bauart, Einrichtung und Betrieb von Anlagen und Gebäuden, in denen Sprengmittel,
 pyrotechnische Gegenstände oder Schiesspulver hergestellt werden, richten sich
-nach dem Arbeitsgesetz und den zugehörigen Verordnungen 3 und 4 vom 18. August 1993103.
+nach dem Arbeitsgesetz und den zugehörigen Verordnungen 3 und 4 vom 18. August 1993104.
 
 6. Titel: Lagerung
 1. Kapitel: Fabrikationsbetriebe
@@ -1915,9 +1910,20 @@ Art. 71
 
 ser Verordnung entsprechen. Weist der Hersteller, zum Beispiel anhand einer dem
 Stand der Wissenschaft und der Technik entsprechenden Berechnung und Beurteilung des Risikos, nach, dass die Sicherheit auf andere Weise gewährleistet ist, so
+104
+
+SR 822.113/.114
+
+27
+
+941.411
+
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
+
 kann die nach der Arbeitsgesetzgebung zuständige Plangenehmigungsbehörde
 geringere als die im Anhang 5 genannten Mindestabstände bewilligen.
 2 Sprengmittel, die nicht aus eigener Produktion stammen, dürfen in Herstellerlagern
+
 aufbewahrt werden.
 3 Bei Inkrafttreten des SprstG bestehende Lager dürfen weiter benutzt werden, wenn:
 
@@ -1939,17 +1945,7 @@ durch ständige Überwachung oder automatische Meldeanlagen ersetzt sind.
 nung anzupassen, wenn:
 a.
 
-103
-
 sie erweitert oder wesentlich verändert werden;
-
-SR 822.113/.114
-
-27
-
-941.411
-
-Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 b.
 
@@ -1961,7 +1957,7 @@ sich die Anpassung zum Schutz von sonstigen erheblichen Gefahren für die
 öffentliche Sicherheit als notwendig erweist.
 
 2. Abschnitt: Pyrotechnische Gegenstände
-Art. 72104
+Art. 72105
 
 Herstellerlager für pyrotechnische Gegenstände
 zu gewerblichen Zwecken
@@ -1980,11 +1976,25 @@ Lagerung von Feuerwerkskörpern in Fabrikationsbetrieben
 
 stehenden Bauten zu lagern, die vom gefährlichen Betriebsteil mindestens 15 m und
 von Nachbargrundstücken mindestens 20 m entfernt sind. Zwischen Lagergebäuden
-darf der gegenseitige Abstand auf 7,5 m verkürzt werden, sofern die Brandschutzvorschriften der Vereinigung Kantonaler Feuerversicherungen (VKF)105 eingehalten
-werden.106
+darf der gegenseitige Abstand auf 7,5 m verkürzt werden, sofern die Brandschutzvorschriften der Vereinigung Kantonaler Feuerversicherungen (VKF)106 eingehalten
+werden.107
 2 Türen und Fenster der Lagerräume dürfen nicht auf Türen oder Fenster anderer
 
 Gebäude gerichtet sein.
+105
+
+Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
+(AS 2010 2229).
+106 Der Text dieser Vorschriften kann bestellt werden bei der Vereinigung Kantonaler Feuerversicherungen, Bundesgasse 20, 3001 Bern; www.vkf.ch
+107 Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
+(AS 2010 2229).
+
+28
+
+Sprengstoffverordnung
+
+941.411
+
 3 Wo die Mindestabstände nicht eingehalten werden können, sind die Lagergebäude
 
 mit hinreichend hohen und starken Schutzwällen oder -wänden abzuschirmen.
@@ -2000,20 +2010,6 @@ massiver Bauweise mit Erdüberschüttung und/oder Ausblasewand höchstens
 6 Bei Inkrafttreten des SprstG bestehende Lager sind anzupassen, wenn sie erweitert
 
 oder wesentlich verändert werden oder wenn Angestellte oder Dritte gefährdet sind.
-
-104
-
-Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
-(AS 2010 2229).
-105 Der Text dieser Vorschriften kann bestellt werden bei der Vereinigung Kantonaler Feuerversicherungen, Bundesgasse 20, 3001 Bern; www.vkf.ch
-106 Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
-(AS 2010 2229).
-
-28
-
-Sprengstoffverordnung
-
-941.411
 
 2. Kapitel: Verkauf, Import und Verbrauch
 1. Abschnitt: Sprengmittel
@@ -2034,9 +2030,7 @@ der Skizze in Anhang 6 besteht, der mindestens gleich R ist.
 
 unterirdischen Einrichtungen, wie Tankanlagen, Rohrleitungen, Kabeln, sind in jedem Fall angemessene Abstände zu wahren.
 
-4 Werden mehrere Lager- oder Magazingebäude errichtet, so muss deren gegenseiti-
-
-ger Abstand mindestens dem Kraterradius (siehe Anhang 7) entsprechen; die Gebäude sind unter sich durch einen Schutzwall zu trennen, der keinen Durchgang haben darf.
+4 Werden mehrere Lager- oder Magazingebäude errichtet, so muss deren gegenseitiger Abstand mindestens dem Kraterradius (siehe Anhang 7) entsprechen; die Gebäude sind unter sich durch einen Schutzwall zu trennen, der keinen Durchgang haben darf.
 5 Können die Distanzen nach den Anhängen 5 und 6 nicht eingehalten werden, so
 
 kann die zuständige Bewilligungsbehörde im Einvernehmen mit der ZSP Abweichungen zulassen, sofern die Gesuchstellerin oder der Gesuchsteller, zum Beispiel
@@ -2051,16 +2045,20 @@ Bauliche Mindestanforderungen; Belüftung
 und Magazingebäude dürfen nur eingeschossig ausgeführt werden. Sie
 dürfen ausser der Eingangstüre und den Lüftungskanälen keine Öffnung aufweisen.
 
+29
+
+941.411
+
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
+
 2 Sie müssen belüftet sein. Lüftungskanäle sind Z-förmig und nach innen ansteigend
 
 anzulegen. Sie sind aussen und beim Übergang zum steigenden Schenkel fest zu
 vergittern; die äussere Öffnung ist zudem mit einer Schutzkappe zu versehen (siehe
 Anhänge 8.2 und 9.1).
 3 Lager aus Stahlbeton müssen mindestens 15 cm starke Aussenwände, Decken und
-
 Sohlen sowie 10 cm starke Trennwände aufweisen.
 4 Bei Magazinen darf die Betonstärke um 5 cm vermindert werden; die Trennwände
-
 können aus anderen feuerwiderständigen Baustoffen von mindestens 4 cm Stärke
 bestehen. Für Magazine ortsgebundener Betriebe, wie z. B. Kieswerke, Steinbrüche
 und Zementfabriken gilt Absatz 3.
@@ -2068,15 +2066,7 @@ und Zementfabriken gilt Absatz 3.
 
 unterirdischen oder eingegrabenen Lagern und Magazinen. In standfestem Fels muss
 nur die Stirnwand aus Stahlbeton bestehen.
-
-29
-
-941.411
-
-Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
-
 6 Lager und Magazine dürfen aus vorfabrizierten Betonelementen erstellt werden,
-
 wenn die einzelnen Elemente die vorgeschriebene Qualität, Stärke und Armierung
 aufweisen und nicht kleiner sind als 2 × 2 m; sie müssen innen miteinander fest verschraubbar sein.
 7 Andere Bauarten sind nur zulässig, wenn sie die Sprengmittel gegen Diebstahl,
@@ -2090,20 +2080,15 @@ Zugänge
 1 Zugänge sind so anzulegen, dass im Explosionsfall mit möglichst geringen Aus-
 
 wirkungen auf die Umgebung zu rechnen ist.
-2 Der Durchgang im frei stehenden Schutzwall zu oberirdischen Lagern oder Maga-
-
-zinen ist quer zur Eingangstüre anzubringen (siehe Anhang 9.2). Bei einem an die
+2 Der Durchgang im frei stehenden Schutzwall zu oberirdischen Lagern oder Magazinen ist quer zur Eingangstüre anzubringen (siehe Anhang 9.2). Bei einem an die
 Aussenwand geschütteten Wall ist vor dem Durchgang ein Vorwall aufzuschütten
 (siehe Anhang 9.1).
-3 Der Eingang zu unterirdischen Lagern oder Magazinen ist auf der von schutz-
-
-bedürftigen Bauten und Anlagen abgekehrten Seite anzubringen. Wo dies nicht
+3 Der Eingang zu unterirdischen Lagern oder Magazinen ist auf der von schutzbedürftigen Bauten und Anlagen abgekehrten Seite anzubringen. Wo dies nicht
 möglich ist, muss vor dem Eingang ein Schutzwall aufgeschüttet werden, der die
 Aussentüre überragt.
-4 Über den Zugangsstollen (L) dürfen Lager und Magazine mit unterirdischen Ver-
-
-kehrswegen oder Arbeitsstellen verbunden werden, wenn der Verbindungsgang
+4 Über den Zugangsstollen (L) dürfen Lager und Magazine mit unterirdischen Verkehrswegen oder Arbeitsstellen verbunden werden, wenn der Verbindungsgang
 durch einen Explosionsverschluss, der dem im Ereignisfall zu erwartenden dynamischen Druck stand hält, gesichert ist (siehe Anhang 6).
+
 Art. 77
 
 Schutzwall
@@ -2112,6 +2097,13 @@ Schutzwall
 
 wenn sie nicht durch natürliche Geländeerhebungen, die über die Sichtlinie reichen,
 nach aussen abgeschirmt sind.
+
+30
+
+Sprengstoffverordnung
+
+941.411
+
 2 Ein frei stehender Wall ist nach den Anhängen 5 und 9.2 auszuführen. Innen-
 
 böschung und Wallkrone, die mindestens 1 m breit sein muss, sind mit einer 30 cm
@@ -2126,17 +2118,10 @@ Art. 78
 Türen
 
 1 Alle Türen von Lager- und Magazingebäuden müssen nach aussen aufschlagen.
-
-30
-
-Sprengstoffverordnung
-
-941.411
-
 2 Die Aussentüren müssen mindestens der Einbruch-Widerstandsklasse 5 nach euro-
 
-päischer Vornorm (ENV) 1627107 und der Anforderung EI60108 gemäss den Brandschutzvorschriften der VKF entsprechen und vierseitig einen verdeckten Anschlag
-haben.109
+päischer Vornorm (ENV) 1627108 und der Anforderung EI60109 gemäss den Brandschutzvorschriften der VKF entsprechen und vierseitig einen verdeckten Anschlag
+haben.110
 3 Innentüren
 
 zwischen der Zünderkammer, einem allfälligen Vorraum und dem
@@ -2151,7 +2136,7 @@ Türschliessungen
 
 einem innen liegenden Doppelbartschloss, einem nach aussen verlängerten, ausreichend gepanzerten Doppelzylinderschloss oder einem Schloss der neuen Generation
 mit gleichwertigem Sicherheitsschutz versehen werden. Die Vorrichtung zur Betätigung der Stangen (Riegelantrieb) muss abnehmbar sein oder eine Sollbruchstelle
-aufweisen.110
+aufweisen.111
 2 Zum Doppelbartschloss gehört ein Doppelbartschlüssel, der mindestens 9 präzise
 
 Zuhaltungen bewegt und einen verlängerten Schaft aufweisen muss.
@@ -2160,34 +2145,35 @@ Zuhaltungen bewegt und einen verlängerten Schaft aufweisen muss.
 sel. Die Zylinderpanzerung ist aussen anzubringen, und deren Schlitz muss so geformt sein, dass der Zylinder nur mit dem verlängerten Zylinderschlüssel bedient
 werden kann.
 4 Die Türschliessung ist aussen mit einer Vorsicherung zu versehen, welche die
+Schlüsselführung oder die Zylinderpanzerung und den Riegelantrieb des Haupt-
 
-Schlüsselführung oder die Zylinderpanzerung und den Riegelantrieb des Hauptschlosses abdeckt. Die Schliessvorrichtung der Vorsicherung selbst muss möglichst
-angriffsicher eingebaut sein.
-
-107
+108
 
 Der Text dieser Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden
 bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur;
 www.snv.ch.
-108 Der Text dieser Vorschriften kann bestellt werden bei der Vereinigung Kantonaler Feuerversicherungen, Bundesgasse 20, 3001 Bern; www.vkf.ch
-109 Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
+109 Der Text dieser Vorschriften kann bestellt werden bei der Vereinigung Kantonaler Feuerversicherungen, Bundesgasse 20, 3001 Bern; www.vkf.ch
+110 Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
 (AS 2010 2229).
-110 Fassung gemäss Ziff. I der V vom 25. Nov. 2015, in Kraft seit 20. April 2016
+111 Fassung gemäss Ziff. I der V vom 25. Nov. 2015, in Kraft seit 20. April 2016
 (AS 2016 247).
 
 31
 
 941.411
-Art. 80
 
 Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
+
+schlosses abdeckt. Die Schliessvorrichtung der Vorsicherung selbst muss möglichst
+angriffsicher eingebaut sein.
+Art. 80
 
 Elektrische Einrichtungen
 
 1 Elektrische
 
 Einrichtungen sind nach den anerkannten Regeln der Technik für
-feuergefährdete Räume zu erstellen. Als anerkannte Regeln der Technik gelten insbesondere die Normen von IEC111 und CENELEC112. Wo international harmonisierte Normen fehlen, gelten die schweizerischen Normen.
+feuergefährdete Räume zu erstellen. Als anerkannte Regeln der Technik gelten insbesondere die Normen von IEC112 und CENELEC113. Wo international harmonisierte Normen fehlen, gelten die schweizerischen Normen.
 
 2 Als Beleuchtung ist nur die elektrische zulässig.
 3 Zum Heizen dürfen nur Einrichtungen verwendet werden, welche das Lagergut
@@ -2196,7 +2182,7 @@ weder entzünden noch zersetzen können.
 4 Alle metallischen Konstruktionsteile der Lager- und Magazingebäude und deren
 
 Einrichtungen sind gegen elektrostatische Einflüsse untereinander gut elektrisch
-leitend zu verbinden und gemeinsam zu erden. Der Blitzschutz ist nach den Leitsätzen des Schweizerischen Elektrotechnischen Vereins (SEV)113 zu erstellen.
+leitend zu verbinden und gemeinsam zu erden. Der Blitzschutz ist nach den Leitsätzen des Schweizerischen Elektrotechnischen Vereins (SEV)114 zu erstellen.
 Art. 81
 
 Besondere Einrichtungen und Aufschriften
@@ -2224,15 +2210,14 @@ haben.
 4 In unterirdischen Lagern und Magazinen ist ein allseitiger Minimalabstand von
 
 30 cm zwischen dem Lagergut und Decke/Wänden einzuhalten.
-
-111
+112
 
 International Electrotechnical Commission; der Text dieser Normen kann kostenlos
 eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen NormenVereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-112 Comité Européen de Normalisation Electrotechnique; der Text dieser Normen kann
+113 Comité Européen de Normalisation Electrotechnique; der Text dieser Normen kann
 kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen
 Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-113 Die Leitsätze können bezogen werden beim Schweizerischen Elektrotechnischen Verein,
+114 Die Leitsätze können bezogen werden beim Schweizerischen Elektrotechnischen Verein,
 Luppmenstrasse 1, 8320 Fehraltorf, www.electrosuisse.ch.
 
 32
@@ -2250,7 +2235,6 @@ Schrankmagazine
 Sprengverzögerer oder Sprengzünder aufnehmen. Sie müssen den baulichen Mindestanforderungen (Art. 75) von Magazingebäuden entsprechen, mit der dafür vorgeschriebenen Aussentüre (Art. 78 und 79) ausgerüstet sein und die Mindestabstände nach Artikel 74 wahren; das Zündmittelfach muss gesondert verschliessbar
 sein (siehe Anhang 10.1).
 2 Sie sind mit einer festen Unterlage zu verbinden und gemäss Artikel 80 Absatz 4
-
 zu erden, über Tag in standfestem Boden einzubauen und mit einer mindestens
 50 cm dicken Schutzschicht aus Feinmaterial zu überdecken. Bei Einbau in festen
 Fels sind sie mit diesem zu verankern (siehe Anhang 10.2).
@@ -2283,7 +2267,6 @@ Sprengmittelbehälter
 dürfen höchstens 25 kg Sprengstoff und 100 Sprengkapseln,
 Sprengverzögerer oder Sprengzünder in einem verschliessbaren und widerstandsfähigen Behälter mit getrennten Fächern aufbewahren (siehe Anhänge 11.1 und 11.2).
 Grossverbrauchern kann in begründeten Fällen die Aufbewahrung von Sprengmitteln in einem Sprengmittelbehälter unter den für Kleinverbraucher geltenden Beschränkungen bewilligt werden.
-
 2 Das Innere des Zündmittelfaches muss mit dämpfendem Material ausgestattet sein,
 
 das elektrische Aufladungen ausschliesst und bei Reibung keine Funken bildet.
@@ -2306,17 +2289,17 @@ Nachschubwegen (z. B. im Winter) bewilligt werden.
 Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 2. Abschnitt: Pyrotechnische Gegenstände
-Art. 86114
+Art. 86115
 
 Pyrotechnische Gegenstände zu gewerblichen Zwecken
 
 1 Pyrotechnische Gegenstände der Kategorie P2 sind wie pyrotechnische Gegen-
 
-stände zu lagern und aufzubewahren (Art. 87–89).115
+stände zu lagern und aufzubewahren (Art. 87–89).116
 1bis Die ZSP kann auch verlangen, dass bestimmte Gegenstände wie Sprengmittel
 gelagert und aufbewahrt werden (Art. 74–84). Sie kann die Aufbewahrung in
 Sprengmittelbehältern (Art. 84) bis maximal 25 kg Nettoinhalt an Spreng- oder
-Explosivstoffen gegebenenfalls ohne zeitliche Beschränkung bewilligen.116
+Explosivstoffen gegebenenfalls ohne zeitliche Beschränkung bewilligen.117
 2 Pyrotechnische Gegenstände der Kategorien T1, T2 und P1 dürfen wie Feuer-
 
 werkskörper (Art. 87–89) gelagert und aufbewahrt werden.
@@ -2333,25 +2316,24 @@ und mit einer Druckentlastungsöffnung versehen sein. Die Gebäude dürfen nicht
 einer Wohnzone liegen, und es dürfen sich weder dauernd noch vorübergehend viele
 Personen darin aufhalten.
 3 Die Lager müssen mindestens eine in Fluchtrichtung aufschlagende Türe haben,
-
 die als Notausgang gekennzeichnet ist.
 4 Elektrische
 
 Einrichtungen sind nach den anerkannten Regeln der Technik für
-feuergefährdete Räume zu erstellen. Als anerkannte Regeln der Technik gelten insbesondere die Normen von IEC117 und CENELEC118. Wo international harmonisierte Normen fehlen, gelten die schweizerischen Normen. Die Bauten sind mit einem
-Blitzschutz nach den Leitsätzen des SEV119 auszusrüsten.
+feuergefährdete Räume zu erstellen. Als anerkannte Regeln der Technik gelten insbesondere die Normen von IEC118 und CENELEC119. Wo international harmonisierte Normen fehlen, gelten die schweizerischen Normen. Die Bauten sind mit einem
+Blitzschutz nach den Leitsätzen des SEV120 auszusrüsten.
 
 5 Räume zum Aufbewahren von Feuerwerkskörpern bis zu 300 kg Bruttogewicht
-
 gelten als Kleinlager. Sie dürfen in einer Wohnzone liegen, müssen jedoch feuerbeständig und frei von andern feuergefährlichen Waren oder Stoffen sein.
-114
+
 115
 116
 117
-
 118
 
 119
+
+120
 
 34
 
@@ -2374,7 +2356,6 @@ Sprengstoffverordnung
 941.411
 
 6 Räume, in denen Feuerwerkskörper bis zu 50 kg Bruttogewicht vorübergehend
-
 aufbewahrt werden, müssen lediglich feuerhemmend ausgebaut sein und dürfen,
 sofern das Brandrisiko gering ist, auch anderen Zwecken dienen.
 7 Für die kurzfristige Aufbewahrung oder die Vorbereitung von Grossfeuerwerk vor
@@ -2388,7 +2369,7 @@ Betriebsvorschriften für Gross- und Kleinlager
 1 In den Lagerräumen dürfen nur allgemeine Lager- und Speditionsarbeiten aus-
 
 geführt werden. Auf das Verbot des Rauchens und der Verwendung von Feuer und
-offener Flamme ist durch nicht zu übersehende Anschläge hinzuweisen. Pyrotechnische Gegenstände sind kühl und trocken und soweit als möglich in den Versandbeziehungsweise Verpackungseinheiten zu lagern.120
+offener Flamme ist durch nicht zu übersehende Anschläge hinzuweisen. Pyrotechnische Gegenstände sind kühl und trocken und soweit als möglich in den Versandbeziehungsweise Verpackungseinheiten zu lagern.121
 2 Der Zutritt zu den Räumen ist nur Personen gestattet, die darin nach Weisung der
 
 verantwortlichen Aufsichtspersonen beschäftigt sind. Beim Verlassen der Räume
@@ -2416,14 +2397,13 @@ packungseinheit oder hinter Glas aufgelegt werden. In Schaufenstern und Schaukä
 
 bedarf nicht übersteigen und muss von entsprechend instruiertem Personal überwacht werden.
 4 An Ein- und Ausgängen sowie an Durchgängen, die als Rettungswege in Frage
-
 kommen, dürfen keine Verkaufsstände für Feuerwerkskörper aufgestellt werden. Im
 Innern von Warenhäusern, welche eine Verkaufsfläche von über 1000 m2 aufweisen,
 ist der Verkauf verboten.
 5 An Verkaufsstellen ist das Rauchen durch eine deutlich lesbare Anschrift zu ver-
 
 bieten. Werden die Feuerwerkskörper in einem besonderen Raum feilgeboten, so ist
-120
+121
 
 Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
 (AS 2010 2229).
@@ -2444,14 +2424,12 @@ und Verkauf pyrotechnischer Gegenstände verantwortliche Aufsichtspersonen zu
 bezeichnen, die im Umgang mit explosionsgefährlichen Stoffen Erfahrung haben,
 die gesetzlichen Vorschriften kennen und im Falle einer Explosion oder eines Brandes die notwendigen Sicherheitsvorkehrungen treffen können.
 
-7. Titel: Transport von Sprengmitteln121
+7. Titel: Transport von Sprengmitteln122
 Art. 91
 
-Transport auf Werkstrassen und zur Verwendungsstelle122
+Transport auf Werkstrassen und zur Verwendungsstelle123
 
-1 Auf Strassen und Wegen, die ausschliesslich dem privaten Gebrauch dienen, dür-
-
-fen Sprengstoffe und Zündmittel auf dem gleichen Fahrzeug befördert werden. Sie
+1 Auf Strassen und Wegen, die ausschliesslich dem privaten Gebrauch dienen, dürfen Sprengstoffe und Zündmittel auf dem gleichen Fahrzeug befördert werden. Sie
 sind in den Versandverpackungen in getrennten Abteilen des Fahrzeuges unterzubringen.
 2 Fehlen die Versandpackungen, so sind die Sprengmittel in geschlossenen Behäl-
 
@@ -2465,20 +2443,20 @@ müssen dicht schliessen.
 4 Auch beim Transport geringer Mengen und beim Handtransport auf die Verwen-
 
 dungsstelle ist die Beförderung von Sprengmitteln nur in geschlossenen, widerstandsfähigen Verpackungen oder Behältern gestattet.
-Art. 91a123
+Art. 91a124
 
-Begleitformular für innergemeinschaftliche Transporte124
+Begleitformular für innergemeinschaftliche Transporte125
 
 1 Die
 
 beförderten Sprengmittel müssen von dem in der Entscheidung
-2004/388/EG125 vorgesehenen «Begleitformular für die innergemeinschaftliche
+2004/388/EG126 vorgesehenen «Begleitformular für die innergemeinschaftliche
 
-121
 122
 123
 124
 125
+126
 
 36
 
@@ -2500,9 +2478,7 @@ Sprengstoffverordnung
 
 Verbringung von Explosivstoffen» ausschliesslich der EU-Hoheitszeichen begleitet
 sein.
-2 Soweit
-
-EU-Hoheitszeichen in Übereinstimmung mit den Vorschriften der EU
+2 Soweit EU-Hoheitszeichen in Übereinstimmung mit den Vorschriften der EU
 bereits angebracht sind, können sie belassen werden.
 
 8. Titel: Verwendung und Vernichtung
@@ -2520,17 +2496,17 @@ die allgemein anerkannten Regeln der Technik zu beachten.
 unterlagen sowie die Herstellerangaben und die Gebrauchsanweisungen heranzuziehen.
 Art. 93
 
-Verantwortung der Ausweisinhaberinnen und -inhaber126
+Verantwortung der Ausweisinhaberinnen und -inhaber127
 
 1 Sprengarbeiten und Arbeiten, bei denen pyrotechnische Gegenstände der Katego-
 
 rien T2, P2 oder F4 verwendet werden, sind, unter Vorbehalt von Artikel 52 Absätze
 6bis und 7, von einer Ausweisinhaberin oder einem Ausweisinhaber zu leiten. Diese
 oder dieser ist verantwortlich für die Einhaltung der Vorschriften und der allgemein
-anerkannten Regeln der Technik.127
+anerkannten Regeln der Technik.128
 2 Werden ausgewiesene Fachleute beigezogen, sind diese dafür verantwortlich, dass
-
 die Arbeiten ihres Projektteils nach ihren Vorgaben ausgeführt werden.
+
 Art. 94
 
 Verwendbare Sprengmittel
@@ -2548,11 +2524,11 @@ sind zulässig.
 Sprengmittel dürfen nicht bearbeitet werden. Das Vorbereiten von
 Ladungen und das Laden bei Umgebungstemperaturen unter der kritischen Gefriergrenze müssen so vorgenommen werden, dass die Sprengmittel nicht gefrieren.
 
-126
+127
 
 Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
 (AS 2010 2229).
-127 Fassung gemäss Ziff. I der V vom 12. April 2017, in Kraft seit 1. Mai 2017
+128 Fassung gemäss Ziff. I der V vom 12. April 2017, in Kraft seit 1. Mai 2017
 (AS 2017 2627).
 
 37
@@ -2626,8 +2602,8 @@ Sprengstoffverordnung
 
 4 Die Geräte müssen ausserdem den grundlegenden Anforderungen an die Betriebs-
 
-sicherheit gemäss dem Bundesgesetz vom 12. Juni 2009128 über die Produktesicherheit und der Verordnung vom 19. Mai 2010129 über die Produktesicherheit
-entsprechen.130
+sicherheit gemäss dem Bundesgesetz vom 12. Juni 2009129 über die Produktesicherheit und der Verordnung vom 19. Mai 2010130 über die Produktesicherheit
+entsprechen.131
 Art. 99
 
 Sicherheitsabstände zu elektrischen Energieanlagen
@@ -2660,7 +2636,6 @@ Beachtung der Absperr- und Warnvorschriften schnellstens zu zünden. Ist das nic
 mehr möglich, so muss die Sprengstelle verlassen und abgesperrt werden, bis das
 Gewitter vorüber ist.
 3 Bei Untertagbauten sind der Entfernung der Sprengstelle zum Portal und ihrer
-
 Gebirgsüberdeckung sowie den Stolleneinrichtungen, wie Leitungen für Luft und
 Wasser, Ventilations- und Geleiseanlagen, Rechnung zu tragen.
 
@@ -2672,9 +2647,9 @@ Absprachen
 Sprengarbeiten im Bereiche öffentlicher Verkehrs- oder Versorgungsanlagen, wie
 Strassen, Eisenbahnen, Luft- und Standseilbahnen, Starkstrom- und Rohrleitungen
 sowie Fernmeldeanlagen, sind mit den zuständigen Stellen abzusprechen.
-128
 129
 130
+131
 
 SR 930.11
 SR 930.111
@@ -2699,7 +2674,7 @@ b.
 
 alle in den Gefahrenbereich der Sprengung führenden Strassen und Zugänge
 für die Dauer der Gefahr gesperrt und bewacht werden; für die Absperrung
-öffentlicher Verkehrswege gelten die Vorschriften der Verkehrsregelnverordnung vom 13. November 1962131;
+öffentlicher Verkehrswege gelten die Vorschriften der Verkehrsregelnverordnung vom 13. November 1962132;
 
 c.
 
@@ -2756,7 +2731,7 @@ die Brenndauer der Sicherheitsanzündschnur mit der Uhr und zählt die Detonatio
 
 rend 15 Minuten nach der Anzündung der letzten Sicherheitsanzündschnur niemand
 die Deckung verlassen. Dies gilt auch, wenn eine Sicherheitsanzündschnur scheinbar
-131
+132
 
 40
 
@@ -2835,14 +2810,14 @@ Vernichtung
 1 Kleine Mengen von Sprengmitteln, wie einzelne Sprengstoffpatronen oder einzelne
 
 Sprengzünder, dürfen von Ausweisinhaberinnen oder Ausweisinhabern auch ohne
-ausdrückliche Berechtigung im Ausweis durch Sprengen vernichtet werden.132
+ausdrückliche Berechtigung im Ausweis durch Sprengen vernichtet werden.133
 2 Das Vernichten grösserer Mengen Sprengmittel gilt als besondere Sprengarbeit
 
 und muss gemäss Anleitung der SUVA durchgeführt werden.
 3 Pyrotechnische Gegenstände dürfen nur vom Hersteller oder von einer dafür aus-
 
 gebildeten Person vernichtet werden. Die Wirtschaftsakteure sind verpflichtet,
-pyrotechnische Gegenstände zurückzunehmen und sie zur Vernichtung einer sachverständigen Person im Sinne dieses Absatzes zu übergeben.133
+pyrotechnische Gegenstände zurückzunehmen und sie zur Vernichtung einer sachverständigen Person im Sinne dieses Absatzes zu übergeben.134
 Art. 109
 
 Entsorgung oder Rückgabe
@@ -2852,7 +2827,7 @@ werden dürfen, sind von der Inhaberin oder vom Inhaber umweltverträglich zu en
 
 9. Titel:
 Buchführung, Überwachung, Gebühren und
-wissenschaftlich-technische Zusammenarbeit134
+wissenschaftlich-technische Zusammenarbeit135
 1. Kapitel: Buchführung
 Art. 110
 1 Als Verbraucherin oder Verbraucher von Sprengmitteln ist buchführungspflichtig,
@@ -2863,7 +2838,7 @@ Sprengkapseln oder Sprengzündern bezieht.
 
 pflichtigen Verbraucherinnen und Verbraucher von Sprengmitteln müssen ersichtlich sein:
 
-132
+133
 
 a.
 
@@ -2876,9 +2851,9 @@ sowie die Daten der Geschäfte;
 
 Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
 (AS 2010 2229).
-133 Fassung gemäss Ziff. I der V vom 25. Nov. 2015, in Kraft seit 20. April 2016
+134 Fassung gemäss Ziff. I der V vom 25. Nov. 2015, in Kraft seit 20. April 2016
 (AS 2016 247).
-134 Fassung gemäss Beilage 2 Ziff. 3 der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013
+135 Fassung gemäss Beilage 2 Ziff. 3 der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013
 (AS 2012 6781).
 
 42
@@ -2887,15 +2862,14 @@ Sprengstoffverordnung
 
 941.411
 
-c.135 die Angaben nach Anhang 14.
-2bis Die Verzeichnisse müssen die Anforderungen von Anhang 14 erfüllen.136
+c.136 die Angaben nach Anhang 14.
+2bis Die Verzeichnisse müssen die Anforderungen von Anhang 14 erfüllen.137
 3 Die Verzeichnisse geben Auskunft über die täglichen Mutationen und über den
-
 Monatsabschluss.
 4 Zur Ergänzung der Buchführung müssen die Rechnungen und Erwerbsscheine
 
 jederzeit vorgewiesen werden können. Die Verbraucherinnen und Verbraucher
-müssen zudem die von einer Person mit Fachkenntnissen unterzeichneten Bestätigungen über die täglichen Lieferungen an die Sprengstelle vorweisen können.137
+müssen zudem die von einer Person mit Fachkenntnissen unterzeichneten Bestätigungen über die täglichen Lieferungen an die Sprengstelle vorweisen können.138
 5 Werden Sprengstoffe erst an der Verwendungsstelle in Mischladegeräten herge-
 
 stellt, so ist über die Art und Menge ihrer Bestandteile ein Verzeichnis zu führen.
@@ -2906,7 +2880,7 @@ der für den Detailhandel bestimmten Feuerwerkskörper der Kategorien F1–F3, e
 Verzeichnis zu führen; Verbraucherinnen und Verbraucher müssen ein solches
 Verzeichnis nur über pyrotechnische Gegenstände der Kategorien T2, P2 und F4
 führen. Die Verzeichnisse, die Erwerbsscheine und die Abbrandbewilligung sind
-zehn Jahre geordnet aufzubewahren.138
+zehn Jahre geordnet aufzubewahren.139
 
 2. Kapitel: Überwachung
 Art. 111
@@ -2929,15 +2903,15 @@ Die Prüfung ist im Verzeichnis unter Angabe des Datums zu vermerken.
 
 ständen durch Bundesorgane gestützt auf andere Gesetze bleibt vorbehalten. Diese
 Organe haben ihre Tätigkeit mit derjenigen der kantonalen Kontrollorgane zu koordinieren.
-135
+136
 
 Eingefügt durch Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
 (AS 2010 2229).
-136 Eingefügt durch Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
-(AS 2010 2229).
-137 Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
+137 Eingefügt durch Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
 (AS 2010 2229).
 138 Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
+(AS 2010 2229).
+139 Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
 (AS 2010 2229).
 
 43
@@ -2952,7 +2926,6 @@ Kontrolle durch die Zollorgane
 
 1 Die Kontrolle an der Grenze ist Sache der Zollorgane.
 2 Sendungen, für die keine Einfuhrbewilligung vorliegt, sind anzuhalten und der
-
 ZSP zu melden.
 3 Sendungen sind anzuhalten und dem SECO zu melden wenn:
 
@@ -2963,14 +2936,14 @@ dafür keine Ausfuhrbewilligung vorliegt;
 b.
 
 für die Durchfuhr kein Nachweis über den rechtmässigen Versand (Art. 25
-der Güterkontrollverordnung vom 25. Juni 1977139) vorliegt.
+der Güterkontrollverordnung vom 25. Juni 1977140) vorliegt.
 
 3. Kapitel: Gebühren
-Art. 112a140
+Art. 112a141
 
 Anwendbarkeit der Allgemeinen Gebührenverordnung
 
-Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004141.
+Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004142.
 Art. 113
 
 Für Bewilligungen
@@ -3002,22 +2975,22 @@ Erwerbsscheine (Art. 45)
 
 20– 200
 
-e.142 Erwerbsscheine für Kleinverbraucher (Art. 46)
+e.143 Erwerbsscheine für Kleinverbraucher (Art. 46)
 
 5– 200
 
-f.143 Erwerbsscheine für die Kategorien T2, P2 und F4
+f.144 Erwerbsscheine für die Kategorien T2, P2 und F4
 
 5– 200
 
 g.
 
-139
-
 140
+
 141
 142
 143
+144
 
 44
 
@@ -3042,28 +3015,25 @@ Sprengstoffverordnung
 941.411
 
 2 Die Gebühren für Ausweise (Art. 57) richten sich nach der Gebührenverordnung
-SBFI vom 16. Juni 2006144.145
 
-Art. 114146
+SBFI vom 16. Juni 2006145.146
+Art. 114147
 
 Für kantonale Fähigkeitsprüfungen
 
 Für Prüfungen, die zur Erlangung von Ausweisen durch die Kantone abgenommen
 werden, beträgt die Gebühr 300–1000 Franken.
-Art. 115147
+Art. 115148
 
 Für Kontrollen
 
 1 Für Verfügungen betreffend Massnahmen wegen nicht konformer Sprengmittel
 
 oder pyrotechnischer Gegenstände (Art. 17 und 25b) beträgt die Gebühr 100–5000
-Franken.148
-2 Für
-
-nachträgliche Kontrollen im Sinne von Artikel 16 können Gebühren von
+Franken.149
+2 Für nachträgliche Kontrollen im Sinne von Artikel 16 können Gebühren von
 50–5000 Franken erhoben werden, wenn die Sprengmittel als nicht konform oder
 die Konformitätserklärung bzw. -bescheinigung als nicht genügend befunden wird.
-
 3 Für besondere Kontrollen können Gebühren von 100–10 000 Franken erhoben
 
 werden. Als besondere Kontrollen gelten solche, die wegen Widerhandlungen gegen
@@ -3090,18 +3060,18 @@ c.
 Kosten für Arbeiten, welche die zuständige Behörde durch Dritte erstellen
 lässt.
 
-144
 145
+146
 
 SR 412.109.3
 Eingefügt durch Anhang Ziff. 5 der Gebührenverordnung SBFI vom 16. Juni 2006
 (AS 2006 2639). Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit
 1. Juli 2010 (AS 2010 2229).
-146 Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
+147 Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
 (AS 2010 2229).
-147 Fassung gemäss Beilage 2 Ziff. 3 der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013
+148 Fassung gemäss Beilage 2 Ziff. 3 der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013
 (AS 2012 6781).
-148 Fassung gemäss Ziff. I der V vom 25. Nov. 2015, in Kraft seit 20. April 2016
+149 Fassung gemäss Ziff. I der V vom 25. Nov. 2015, in Kraft seit 20. April 2016
 (AS 2016 247).
 
 45
@@ -3110,12 +3080,12 @@ Eingefügt durch Anhang Ziff. 5 der Gebührenverordnung SBFI vom 16. Juni 2006
 
 Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
-4. Kapitel: Wissenschaftlich-technische Zusammenarbeit149
-Art. 117150
+4. Kapitel: Wissenschaftlich-technische Zusammenarbeit150
+Art. 117151
 Die ZSP kann mit wissenschaftlich-technisch tätigen Stellen zusammenarbeiten,
 insbesondere mit dem Wissenschaftlichen Forschungsdienst des Forensischen Institutes Zürich. Die Zusammenarbeit wird vertraglich geregelt.
 
-9a. Titel:151 Datenbank BARBARA
+9a. Titel:152 Datenbank BARBARA
 Art. 117a
 
 Zweck
@@ -3157,7 +3127,7 @@ Inhalt
 
 Die ZSP bearbeitet in BARBARA folgende personenbezogene Angaben:
 
-149
+150
 
 a.
 
@@ -3181,9 +3151,9 @@ erteilte Verkaufsbewilligungen (Art. 35);
 
 Eingefügt durch Beilage 2 Ziff. 3 der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013
 (AS 2012 6781).
-150 Fassung gemäss Beilage 2 Ziff. 3 der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013
+151 Fassung gemäss Beilage 2 Ziff. 3 der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013
 (AS 2012 6781).
-151 Eingefügt durch Beilage 2 Ziff. 3 der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013
+152 Eingefügt durch Beilage 2 Ziff. 3 der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013
 (AS 2012 6781).
 
 46
@@ -3220,8 +3190,8 @@ die ZSP und die Stellen der Kantone, die für den Vollzug der Sprengstoffgesetzg
 
 b.
 
-die Bundeskriminalpolizei zur Erfüllung der Aufgaben nach dem Bundesgesetz vom 7. Oktober 1994152 über kriminalpolizeiliche Zentralstellen des
-Bundes, der Strafprozessordnung153 und dem Bundesgesetz vom 23. Dezember 2011154 über den ausserprozessualen Zeugenschutz.
+die Bundeskriminalpolizei zur Erfüllung der Aufgaben nach dem Bundesgesetz vom 7. Oktober 1994153 über kriminalpolizeiliche Zentralstellen des
+Bundes, der Strafprozessordnung154 und dem Bundesgesetz vom 23. Dezember 2011155 über den ausserprozessualen Zeugenschutz.
 
 c.
 
@@ -3256,12 +3226,12 @@ c.
 
 der SUVA;
 
-d.155 dem SBFI.
+d.156 dem SBFI.
 
-152
 153
 154
 155
+156
 
 SR 360
 SR 312.0
@@ -3294,16 +3264,16 @@ Art. 117i
 
 Archivierung
 
-Das Anbieten der Daten an das Bundesarchiv richtet sich nach Artikel 21 des Bundesgesetzes vom 19. Juni 1992156 über den Datenschutz und nach Artikel 6 des
-Archivierungsgesetzes vom 26. Juni 1998157.
+Das Anbieten der Daten an das Bundesarchiv richtet sich nach Artikel 21 des Bundesgesetzes vom 19. Juni 1992157 über den Datenschutz und nach Artikel 6 des
+Archivierungsgesetzes vom 26. Juni 1998158.
 Art. 117j
 
 Datensicherheit
 
 1 Für die Gewährleistung der Datensicherheit gelten Artikel 7 des Bundesgesetzes
 
-vom 19. Juni 1992158 über den Datenschutz, die Bundesinformatikverordnung vom
-9. Dezember 2011159 sowie die Weisungen des IRB vom 27. September 2004160
+vom 19. Juni 1992159 über den Datenschutz, die Bundesinformatikverordnung vom
+9. Dezember 2011160 sowie die Weisungen des IRB vom 27. September 2004161
 über die Informatiksicherheit in der Bundesverwaltung.
 2 Die ZSP trifft die erforderlichen organisatorischen Massnahmen, um den unbefug-
 
@@ -3313,18 +3283,18 @@ Art. 117k
 Auskunftsrecht
 
 Das Recht auf Auskunft, Berichtigung und Vernichtung von Daten richtet sich nach
-den Bestimmungen des Bundesgesetzes vom 19. Juni 1992161 über den Datenschutz.
+den Bestimmungen des Bundesgesetzes vom 19. Juni 1992162 über den Datenschutz.
 Art. 117l
 
 Bearbeitungsreglement
 
 Fedpol erlässt ein Reglement für die Bearbeitung der Daten in BARBARA.
 
-156
 157
 158
 159
 160
+161
 
 SR 235.1
 SR 152.1
@@ -3332,7 +3302,7 @@ SR 235.1
 SR 172.010.58
 Der Text der Weisungen abrufbar unter www.isb.admin.ch > Themen > Sicherheit >
 Sicherheitsgrundlagen > Weisung Informatiksicherheit
-161 SR 235.1
+162 SR 235.1
 
 48
 
@@ -3341,18 +3311,18 @@ Sprengstoffverordnung
 941.411
 
 10. Titel: Schlussbestimmungen
-Art. 118162
+Art. 118163
 
 Anhänge
 
 Das Eidgenössische Justiz- und Polizeidepartement kann die Anhänge 1–16 neuen
 Verhältnissen anpassen.
-Art. 119163
-Art. 119a164
+Art. 119164
+Art. 119a165
 
 Übergangsbestimmungen zur Änderung vom 12. Mai 2010
 
-1 und 2 …165
+1 und 2 ...166
 3 Beim
 
 Inkrafttreten der Änderung vom 12. Mai 2010 muss für pyrotechnische
@@ -3361,10 +3331,8 @@ abgelaufen ist, keine Konformitätserklärung vorgelegt werden. Die Befreiung vo
 dieser Pflicht gilt bis zum Ablauf der Zulassung, längstens jedoch bis zum 3. Juli
 2017.
 
-4 …166
-5 Gibt es für einen pyrotechnischen Gegenstand die für das Konformitätsbewer-
-
-tungsverfahren nach Artikel 25 erforderlichen Normen noch nicht, so ist die ZSP für
+4 ...167
+5 Gibt es für einen pyrotechnischen Gegenstand die für das Konformitätsbewertungsverfahren nach Artikel 25 erforderlichen Normen noch nicht, so ist die ZSP für
 die Zulassung nach Anhang 16 zuständig.
 6 Pyrotechnische Gegenstände der Kategorie T2 dürfen ohne Ausweis an die Ver-
 
@@ -3372,21 +3340,19 @@ braucherin oder den Verbraucher abgegeben werden, solange keine entsprechenden
 Verwendungsausweise für pyrotechnische Gegenstände und der Erwerbsschein
 erhältlich sind, längstens jedoch bis zum 1. Januar 2014.
 7 Pyrotechnische Gegenstände der Kategorie F4 dürfen nach der entsprechenden
-
 Information über die Handhabung und die Sicherheitsvorkehrungen durch die Verkäuferin oder den Verkäufer an die Käuferin oder den Käufer abgegeben werden,
 solange keine entsprechenden Verwendungsausweise für pyrotechnische Gegen
 stände und kein Erwerbsschein für diese Kategorie erhältlich sind, längstens jedoch
 bis zum 1. Januar 2014.
 8 Ausweise im Sinne von Artikel 14 SprstG, die vor dem Inkrafttreten der Änderung
-
 vom 12. Mai 2010 abgegeben worden sind, bleiben gültig. Die Ausweiseinträge
 richten sich jedoch nach den Bestimmungen dieser Änderung.
 
-162
 163
 164
 165
 166
+167
 
 Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
 (AS 2010 2229).
@@ -3405,25 +3371,24 @@ Aufgehoben durch Ziff. I der V vom 21. März 2012, mit Wirkung seit 4. April 201
 
 Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
-9 Ausweiseinträge A, die mit einem Prüfungsdatum vor dem 1. Januar 1991 ausge-
-
-stellt worden sind, und der Eintrag für besondere Sprengarbeiten zum Auslösen von
+9 Ausweiseinträge A, die mit einem Prüfungsdatum vor dem 1. Januar 1991 ausgestellt worden sind, und der Eintrag für besondere Sprengarbeiten zum Auslösen von
 Lawinen, bei dem das Prüfungsdatum vor dem 1. Januar 1988 liegt, berechtigen
 ausschliesslich zur Verwendung der Sprengmittel im bisherigen Umfang.
-Art. 119b167
+
+Art. 119b168
 
 Übergangsbestimmung zur Kennzeichnung und
 Rückverfolgbarkeit von Sprengstoffen
 
 Die Anforderungen an die Kennzeichnung und die Rückverfolgbarkeit von Sprengstoffen nach den Artikeln 20, 21 und 23 und nach Anhang 14 müssen ab dem
 5. April 2013 erfüllt sein. Die Anforderungen nach Anhang 14 Ziffer 2 Absatz 10
-sowie Ziffern 12 und 13 müssen jedoch erst ab dem 5. April 2015 erfüllt sein.168
-Art. 119c169
+sowie Ziffern 12 und 13 müssen jedoch erst ab dem 5. April 2015 erfüllt sein.169
+Art. 119c170
 
 Übergangsbestimmung zu Etiketten pyrotechnischer Gegenstände
 
 Etiketten pyrotechnischer Gegenstände, die die bisherige Bezeichnung der Kategorien (1–4) tragen, bleiben auf dem Markt bis spätestens 31. Januar 2026 zugelassen.
-Art. 119d170
+Art. 119d171
 
 Übergangsbestimmungen zur Änderung vom 12. April 2017
 
@@ -3450,13 +3415,13 @@ Art. 120
 
 Aufhebung bisherigen Rechts
 
-Die Sprengstoffverordnung vom 26. März 1980171 wird aufgehoben.
+Die Sprengstoffverordnung vom 26. März 1980172 wird aufgehoben.
 
-167
 168
 169
 170
 171
+172
 
 50
 
@@ -3486,7 +3451,7 @@ Diese Verordnung tritt am 1. Februar 2001 in Kraft.
 
 Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
-Anhang 1172
+Anhang 1173
 (Art. 6 und 7)
 
 Kategorieneinteilung der pyrotechnischen Gegenstände
@@ -3542,7 +3507,7 @@ Kategorie F2
 Feuerwerkskörper, die eine geringe Gefahr darstellen, die einen geringen Lärmpegel
 erzeugen und die für die Verwendung in eingegrenzten Bereichen im Freien vorgesehen sind.
 
-172
+173
 
 52
 
@@ -3579,7 +3544,7 @@ keine pyrotechnischen Gegenstände im Sinne des SprstG.
 
 Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
-Anhang 2173
+Anhang 2174
 (Art. 26 Abs. 2)
 
 Zusätzliche Angaben und Bezeichnungen
@@ -3626,7 +3591,7 @@ Feuerwerkskörper der Kategorie F3:
 «Darf nicht an Personen unter 18 Jahren abgegeben werden.», «Nur im
 Freien zu verwenden» und gegebenenfalls ein oder mehrere minimale Sicherheitsabstände;
 
-173
+174
 
 54
 
@@ -3670,7 +3635,7 @@ gleichwertig, über den zu prüfenden Zünder und einen Vorwiderstand von zusamm
 
 Sprengstoffverordnung
 
-Anhang 4174
+Anhang 4175
 (Art. 45 Abs. 1 und 47 Abs. 2)
 
 Angaben für die Erteilung Erwerbsscheins für Sprengmittel oder
@@ -3741,7 +3706,7 @@ Kategorie (bei pyrotechnischen Gegenständen)
 Verkaufsstelle
 Verwendung
 
-174
+175
 
 –
 
@@ -3793,7 +3758,7 @@ Berechnungsformel
 5 000
 10 000
 20 000
-…
+...
 
 E = 7·M(1/3)
 
@@ -3809,7 +3774,7 @@ E = 35·M(1/3)
 120
 150
 190
-…
+...
 
 85
 105
@@ -3819,7 +3784,7 @@ E = 35·M(1/3)
 305
 390
 490
-…
+...
 
 160
 205
@@ -3829,7 +3794,7 @@ E = 35·M(1/3)
 600
 755
 950
-…
+...
 
 Die Zahlen in der Tabelle sind auf die nächste Fünfereinheit gerundet.
 Legende:
@@ -3899,7 +3864,7 @@ Berechnungsformel
 10 000
 15 000
 20 000
-…
+...
 
 L = 3·M(1/2)
 
@@ -3915,7 +3880,7 @@ E = 2,3 M(1/3)
 300
 365
 425
-…
+...
 
 45
 65
@@ -3925,7 +3890,7 @@ E = 2,3 M(1/3)
 200
 245
 285
-…
+...
 
 20
 25
@@ -3935,7 +3900,7 @@ E = 2,3 M(1/3)
 50
 55
 60
-…
+...
 
 Die Zahlen in der Tabelle sind auf die nächste Fünfereinheit gerundet.
 
@@ -3958,7 +3923,7 @@ rK = 0,7·L(1/3)
 
 Sprengstoffverordnung
 
-Anhang 8.1175
+Anhang 8.1176
 (Art. 75 Abs. 4)
 
 Lager- oder Magazingebäude aus Stahlbeton
@@ -3976,7 +3941,7 @@ Armierung:
 B500B (Norm SIA 262) Mindestdurchmesser 10 mm
 Maschenweite höchstens 10 cm (auch Netz)
 
-175
+176
 
 Bereinigt gemäss Ziff. II Abs. 1 der V vom 25. Nov. 2015, in Kraft seit 20. April 2016
 (AS 2016 247).
@@ -4032,7 +3997,7 @@ Sprengstoffverordnung
 
 Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
-Anhang 10.1176
+Anhang 10.1177
 (Art. 83 Abs. 1)
 
 Schrankmagazin
@@ -4054,7 +4019,7 @@ Maschenweite höchstens 10 cm (auch Netz)
 
 Über Tag mit Erdmaterial überdeckt oder in festem Fels.
 
-176
+177
 
 68
 
@@ -4065,7 +4030,7 @@ Bereinigt gemäss Ziff. II Abs. 1 der V vom 25. Nov. 2015, in Kraft seit 20. Apr
 
 Sprengstoffverordnung
 
-Anhang 10.2177
+Anhang 10.2178
 (Art. 83 Abs. 2)
 
 Schrankmagazin
@@ -4095,7 +4060,7 @@ Armierung:
 B500B (Norm SIA 262) Mindestdurchmesser 10 mm
 Maschenweite höchstens 10 cm (auch Netz)
 
-177
+178
 
 Bereinigt gemäss Ziff. II Abs. 1 der V vom 25. Nov. 2015, in Kraft seit 20. April 2016
 (AS 2016 247).
@@ -4165,9 +4130,9 @@ Sprengstoff
 
 Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
-Anhänge 12.1–13178
+Anhänge 12.1–13179
 
-178
+179
 
 72
 
@@ -4178,7 +4143,7 @@ Aufgehoben durch Ziff. II Abs. 2 der V vom 25. Nov. 2015, mit Wirkung seit
 
 Sprengstoffverordnung
 
-Anhang 14179
+Anhang 14180
 (Art. 8 Abs. 1 Bst. abis, 20 Abs. 3, 21 Abs. 1, 23 Abs. 4 sowie
 110 Abs. 2 Bst. c und 2bis)
 
@@ -4221,18 +4186,16 @@ Kennzeichnung
 
 oder die Sprengzünder bauen, müssen auf den Explosivstoffen und auf jeder kleinsten Verpackungseinheit eine eindeutige Kennzeichnung anbringen.
 2 Wenn ein Explosivstoff weiteren Verarbeitungsprozessen unterzogen wird, muss
-
 der Hersteller den Explosivstoff nicht mit einer neuen eindeutigen Kennzeichnung
 versehen, ausser wenn die ursprüngliche eindeutige Kennzeichnung nach Ziffer 3
 nicht mehr vorhanden ist.
 3 Absatz 1 gilt nicht, wenn der Explosivstoff für den Export hergestellt wird und mit
-
 einer Kennzeichnung versehen ist, die den Anforderungen des Einfuhrlandes entspricht und die Rückverfolgung des Explosivstoffs ermöglicht.
 4 Die eindeutige Kennzeichnung umfasst:
 
 a.
 
-179
+180
 
 einen von blossem Auge lesbaren Teil mit dem Namen des Herstellers und
 einem alphanumerischen Code mit den Buchstaben CH zur Kennzeichnung
@@ -4271,7 +4234,6 @@ zur Bezeichnung des Herstellungsstandorts (wird von der ZSP zugeteilt) dauerhaft
 und gut leserlich sind. Die Zahl der enthaltenen Sprengkapseln oder Booster wird
 auf die Verpackungseinheit gedruckt.
 9 Jede Sprengschnur, die unter die Ausnahmeregelung nach Absatz 6 fällt, wird auf
-
 der Rolle oder Spule und gegebenenfalls auf der Verpackungseinheit mit der eindeutigen Kennzeichnung versehen.
 10 Vertreiber, die Explosivstoffe umverpacken, müssen gewährleisten, dass die
 eindeutige Kennzeichnung auf dem Explosivstoff und auf jeder Verpackungseinheit
@@ -4338,9 +4300,7 @@ elektronische Etikette für jeden Behälter mit Sprengkapseln.
 Elektrische, nichtelektrische und elektronische
 Sprengzünder
 
-1 Bei
-
-elektrischen, nichtelektrischen und elektronischen Sprengzündern steht die
+1 Bei elektrischen, nichtelektrischen und elektronischen Sprengzündern steht die
 eindeutige Kennzeichnung entweder auf einer Klebeetikette, die auf den Drähten,
 auf dem Anzündschlauch oder auf der Kapselhülse angebracht wird, oder sie wird
 direkt auf die Kapselhülse gedruckt oder darauf angebracht. Eine entsprechende
@@ -4440,21 +4400,16 @@ einschliesslich der Art des Explosivstoffs und des Unternehmens oder der Privatp
 ihrem Besitz oder ihrer Obhut ist und bis er einer anderen Person zum Besitz oder
 zur Verwendung übergeben wird.
 3 Sie überprüfen ihr Datenerfassungssystem in regelmässigen Abständen, um seine
-
 Leistungsfähigkeit und die Qualität der erfassten Daten sicherzustellen.
 4 Sie
 
 speichern die Daten einschliesslich der eindeutigen Kennzeichnungen und
 bewahren sie während des Zeitraums nach Ziffer 12 Absatz 3 auf.
 
-5 Sie schützen die erfassten Daten vor unabsichtlicher und mutwilliger Beschädi-
-
-gung und Zerstörung.
+5 Sie schützen die erfassten Daten vor unabsichtlicher und mutwilliger Beschädigung und Zerstörung.
 6 Sie teilen den zuständigen Behörden auf Anfrage die Herkunft und den Lagerort
-
 aller Explosivstoffe während deren Lebenszyklus und der gesamten Lieferkette mit.
 7 Sie teilen den verantwortlichen Bundesbehörden die Kontaktdaten einer Person
-
 mit, die die Auskünfte nach Absatz 6 ausserhalb der normalen Geschäftszeiten
 erteilen kann.
 
@@ -4464,12 +4419,12 @@ erteilen kann.
 
 Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
-Anhang 15180
+Anhang 15181
 (Art. 1a Abs. 2)
 
 Entsprechungen von Ausdrücken
-Für die korrekte Auslegung der Ausdrücke, die in den Richtlinien 2014/28/EU181,
-2013/29/EU182 und 2008/43/EG183, auf die in dieser Verordnung verwiesen wird,
+Für die korrekte Auslegung der Ausdrücke, die in den Richtlinien 2014/28/EU182,
+2013/29/EU183 und 2008/43/EG184, auf die in dieser Verordnung verwiesen wird,
 genannt werden, gelten die folgenden Entsprechungen von Ausdrücken:
 
 1. Deutsche Ausdrücke
@@ -4521,13 +4476,13 @@ marché de l’Union
 Suisse
 marché suisse
 
-180
+181
 
 Eingefügt durch Ziff. II Abs. 4 der V vom 12. Mai 2010 (AS 2010 2229). Fassung gemäss
 Ziff. II Abs. 3 der V vom 25. Nov. 2015, in Kraft seit 20. April 2016 (AS 2016 247).
-181 Siehe Fussnote zu Art. 1a Abs. 2.
 182 Siehe Fussnote zu Art. 1a Abs. 2.
 183 Siehe Fussnote zu Art. 1a Abs. 2.
+184 Siehe Fussnote zu Art. 1a Abs. 2.
 
 78
 
@@ -4617,7 +4572,7 @@ d’utilizzazione
 
 Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
-Anhang 16184
+Anhang 16185
 (Art. 119a Abs. 5)
 
 Zulassung
@@ -4657,7 +4612,7 @@ Gebühr
 
 Für die Zulassung ist eine Gebühr von 50–3000 Franken zu entrichten.
 
-184
+185
 
 80
 
@@ -4668,7 +4623,7 @@ Eingefügt durch Ziff. II Abs. 4 der V vom 12. Mai 2010, in Kraft seit 1. Juli 2
 
 Sprengstoffverordnung
 
-Anhang 17185
+Anhang 17186
 (Art. 117e)
 
 Zugriffsrechte auf BARBARA
@@ -4806,7 +4761,7 @@ Spezialeinsätze
 Abteilung Ermittlungen
 Staatsschutz
 
-185
+186
 
 Eingefügt durch Beilage 2 Ziff. 3 der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013
 (AS 2012 6781).
