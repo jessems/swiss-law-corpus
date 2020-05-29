@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "721.11"
 title: "Verordnung des Regierungsrates zum Gesetz über den Wasserbau und den Schutz vor gravitativen Naturgefahren"
 lang: "de"
-version: "2019-03-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/721.11/versions/1596/show_as_json"
+version: "2020-05-30"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/721.11/versions/2210/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18458"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung des Regierungsrates zum Gesetz über den Wasserbau und den Schutz vor
 
 (WBSNV)
 
-vom 12.12.2017 (Stand 01.03.2019)
+vom 12.12.2017 (Stand 30.05.2020)
 
 # 1. Allgemeine Bestimmungen
 
@@ -31,7 +31,7 @@ vom 12.12.2017 (Stand 01.03.2019)
 
 <sup>1</sup> Das Departement erstellt die Grundlagen gemäss § 2 des Gesetzes. Sie werden mit der Genehmigung durch den Regierungsrat behördenverbindlich.
 
-<sup>1<sup>bis</sup></sup> Nachführungen der Naturgefahrenkarten gemäss § 2 Absatz 1 Ziffer 5 des Gesetzes erfolgen durch das Amt für Umwelt. Sie werden mit der Genehmigung durch das Departement behördenverbindlich. \*
+<sup>1<sup>bis</sup></sup> Nachführungen der Naturgefahrenkarten gemäss § 2 Abs. 1 Ziff. 5 des Gesetzes erfolgen durch das Amt für Umwelt. Sie werden mit der Genehmigung durch das Departement behördenverbindlich. \*
 
 <sup>2</sup> Entwürfe sind den betroffenen Gemeinden zur Stellungnahme zu unterbreiten.
 
@@ -56,18 +56,18 @@ vom 12.12.2017 (Stand 01.03.2019)
 
 <sup>1</sup> Der Regierungsrat ist zuständig für:
 
-- 1. den Abschluss von Verträgen über den Unterhalt und die Korrektion von Flüssen im Grenzbereich gemäss § 7 Absatz 1 des Gesetzes;
-- 2. die Genehmigung von Verträgen der Gemeinden mit ausserkantonalen Behörden über den Unterhalt und die Korrektion von Bächen im Grenzbereich gemäss § 7 Absatz 2 des Gesetzes.
+- 1. den Abschluss von Verträgen über den Unterhalt und die Korrektion von Flüssen im Grenzbereich gemäss § 7 Abs. 1 des Gesetzes;
+- 2. die Genehmigung von Verträgen der Gemeinden mit ausserkantonalen Behörden über den Unterhalt und die Korrektion von Bächen im Grenzbereich gemäss § 7 Abs. 2 des Gesetzes.
 
-<sup>2</sup> Die Genehmigung nach Absatz 1 Ziffer 2 erfolgt, wenn die Verträge den Grundlagen gemäss § 2 des Gesetzes entsprechen und die Interessen des Kantons angemessen berücksichtigt sind.
+<sup>2</sup> Die Genehmigung nach Abs. 1 Ziff. 2 erfolgt, wenn die Verträge den Grundlagen gemäss § 2 des Gesetzes entsprechen und die Interessen des Kantons angemessen berücksichtigt sind.
 
 ###### § 6 Unterhaltskonzept
 
 <sup>1</sup> Das Departement ist zuständig für die Erstellung der Unterhaltskonzepte für Flüsse gemäss § 10 des Gesetzes.
 
-<sup>2</sup> Unterhaltskonzepte der Gemeinden sind dem Amt für Umwelt zur Stellungnahme zu unterbreiten. Das Amt prüft insbesondere, ob die Unterhaltskonzepte im Hinblick auf die Ausrichtung von Beiträgen des Kantons an die Kosten für den Unterhalt den Anforderungen von § 10 Absatz 1 des Gesetzes entsprechen.
+<sup>2</sup> Unterhaltskonzepte der Gemeinden sind dem Amt für Umwelt zur Stellungnahme zu unterbreiten. Das Amt prüft insbesondere, ob die Unterhaltskonzepte im Hinblick auf die Ausrichtung von Beiträgen des Kantons an die Kosten für den Unterhalt den Anforderungen von § 10 Abs. 1 des Gesetzes entsprechen.
 
-<sup>3</sup> Flächen, welche die Gemeinden gestützt auf § 9 Absatz 2 des Gesetzes zu mähen haben, sind im Unterhaltskonzept auszuweisen.
+<sup>3</sup> Flächen, welche die Gemeinden gestützt auf § 9 Abs. 2 des Gesetzes zu mähen haben, sind im Unterhaltskonzept auszuweisen.
 
 <sup>4</sup> Unterhaltskonzepte sind periodisch sowie in der Folge von Korrektionsprojekten zu überprüfen und bei erheblich veränderten Verhältnissen nötigenfalls anzupassen.
 
@@ -75,9 +75,9 @@ vom 12.12.2017 (Stand 01.03.2019)
 
 <sup>1</sup> Das Amt für Umwelt ist zuständig für den Unterhalt der Flüsse.
 
-<sup>2</sup> Das Departement ist unter Vorbehalt von Absatz 3 zuständig für die Korrektion der Flüsse.
+<sup>2</sup> Das Departement ist unter Vorbehalt von Abs. 3 zuständig für die Korrektion der Flüsse.
 
-<sup>3</sup> Der Regierungsrat gibt Korrektionsprojekte zur Durchführung des Verfahrens nach den §§ 18 und 19 des Gesetzes frei.
+<sup>3</sup> Korrektionsprojekte, deren veranschlagte Ausführungskosten Fr. 100'000 übersteigen, bedürfen vor der Durchführung des Verfahrens nach § 18 und § 19 des Gesetzes der Freigabe durch den Regierungsrat. \*
 
 ###### § 8 Korrektion der Bäche
 
@@ -125,15 +125,15 @@ vom 12.12.2017 (Stand 01.03.2019)
 
 ###### § 11 UVP-pflichtige Vorhaben
 
-<sup>1</sup> Ist für ein Korrektionsprojekt eine Umweltverträglichkeitsprüfung nach Artikel 10a ff. des Bundesgesetzes über den Umweltschutz[^2] erforderlich, hat die zuständige Behörde nach Durchführung der öffentlichen Auflage und nach der Bereinigung allfälliger Einsprachen einen Feststellungsentscheid betreffend die Umweltverträglichkeit des Vorhabens zu fällen und öffentlich bekannt zu machen.
+<sup>1</sup> Ist für ein Korrektionsprojekt eine Umweltverträglichkeitsprüfung nach Art. 10a ff. des Bundesgesetzes über den Umweltschutz[^2] erforderlich, hat die zuständige Behörde nach Durchführung der öffentlichen Auflage und nach der Bereinigung allfälliger Einsprachen einen Feststellungsentscheid betreffend die Umweltverträglichkeit des Vorhabens zu fällen und öffentlich bekannt zu machen.
 
 ###### § 12 Finanzierung
 
 <sup>1</sup> Das Departement ist im Rahmen von Voranschlag und Finanzplan zuständig für:
 
-- 1. den Entscheid über die Reduktion des Gemeindeanteils an Flussunterhalt gemäss § 22 Absatz 2 des Gesetzes;
-- 2. den Entscheid über Kantonsbeiträge gemäss den §§ 26, 32 Absatz 3, 33, 42 Absatz 2, 44 und 45 des Gesetzes;
-- 3. den Entscheid über Beiträge Dritter und von Inhaberinnen und Inhabern von Anlagen an den Unterhalt und die Korrektion von Flüssen gemäss den §§ 27 Absatz 1, 28 und 29 des Gesetzes.
+- 1. den Entscheid über die Reduktion des Gemeindeanteils an Flussunterhalt gemäss § 22 Abs. 2 des Gesetzes;
+- 2. den Entscheid über Kantonsbeiträge gemäss § 26, § 32 Abs. 3, § 33, § 42 Abs. 2, § 44 und § 45 des Gesetzes;
+- 3. den Entscheid über Beiträge Dritter und von Inhaberinnen und Inhabern von Anlagen an den Unterhalt und die Korrektion von Flüssen gemäss § 27 Abs. 1, § 28 und § 29 des Gesetzes.
 
 <sup>2</sup> Das Amt für Umwelt ist im Rahmen von Voranschlag und Finanzplan zuständig für den Entscheid über Kantonsbeiträge gemäss § 25 des Gesetzes.
 
@@ -163,11 +163,11 @@ vom 12.12.2017 (Stand 01.03.2019)
 - 7. Meliorationen und raumplanerische Massnahmen, soweit diese im Rahmen des Projektes unabdingbar sind;
 - 8. technische Installationen für die Alarmierung und Warnung.
 
-<sup>3</sup> Von den beitragsberechtigten Kosten nach den Absätzen 1 und 2 werden allfällige Beiträge des Kantons aufgrund anderer gesetzlicher Bestimmungen abgezogen.
+<sup>3</sup> Von den beitragsberechtigten Kosten nach Abs. 1 und Abs. 2 werden allfällige Beiträge des Kantons aufgrund anderer gesetzlicher Bestimmungen abgezogen.
 
 ###### § 14 Erhöhte Beiträge
 
-<sup>1</sup> Wer erhöhte Beiträge gemäss § 26 Absatz 2 des Gesetzes in Anspruch nehmen will, hat im Technischen Bericht die Erfüllung erhöhter Anforderungen zum Nutzen von Natur und Landschaft darzulegen und zu begründen.
+<sup>1</sup> Wer erhöhte Beiträge gemäss § 26 Abs. 2 des Gesetzes in Anspruch nehmen will, hat im Technischen Bericht die Erfüllung erhöhter Anforderungen zum Nutzen von Natur und Landschaft darzulegen und zu begründen.
 
 ###### § 15 Beiträge der Gemeinden an die Kosten für die Korrektion von Flüssen
 
@@ -192,32 +192,32 @@ vom 12.12.2017 (Stand 01.03.2019)
 
 ###### § 18 Verfahrenskoordination
 
-<sup>1</sup> Korrektionsverfahren nach § 18 des Gesetzes sind mit dem Verfahren zur Festlegung der Gewässerraumlinien nach § 34 Absatz 3 des Gesetzes zur inhaltlichen und zeitlichen Abstimmung der Entscheide zu koordinieren.
+<sup>1</sup> Korrektionsverfahren nach § 18 des Gesetzes sind mit dem Verfahren zur Festlegung der Gewässerraumlinien nach § 34 Abs. 3 des Gesetzes zur inhaltlichen und zeitlichen Abstimmung der Entscheide zu koordinieren.
 
 <sup>2</sup> Bereits erfolgte Festlegungen der Gewässerraumlinien sind im Rahmen von Korrektionsprojekten zu überprüfen und nötigenfalls anzupassen.
 
 ###### § 19 Gestaltung und Bewirtschaftung des Gewässerraumes
 
-<sup>1</sup> Das Amt für Umwelt entscheidet nach Anhörung der massgebenden kantonalen Fachstellen über die Zustimmung zur Errichtung, Änderung oder Erweiterung von Bauten und Anlagen im Gewässerraum gemäss § 35 Absatz 2 des Gesetzes.
+<sup>1</sup> Das Amt für Umwelt entscheidet nach Anhörung der massgebenden kantonalen Fachstellen über die Zustimmung zur Errichtung, Änderung oder Erweiterung von Bauten und Anlagen im Gewässerraum gemäss § 35 Abs. 2 des Gesetzes.
 
 ###### § 20 Hochwasserprofil
 
 <sup>1</sup> Das Hochwasserprofil am Bodensee liegt auf 397.10 m.ü.M., am Untersee auf 396.80 m.ü.M.
 
-<sup>2</sup> Bei den übrigen Gewässern wird das Hochwasserprofil nach den Kriterien von § 36 Absatz 1 des Gesetzes durch das Amt für Umwelt festgelegt.
+<sup>2</sup> Bei den übrigen Gewässern wird das Hochwasserprofil nach den Kriterien von § 36 Abs. 1 des Gesetzes durch das Amt für Umwelt festgelegt.
 
 ###### § 21 Wasserbaupolizeiliche Bewilligung, Pflichtstrecken
 
 <sup>1</sup> Das Amt für Umwelt ist zuständig für:
 
-- 1. die Erteilung der Bewilligung für Eingriffe im Hochwasserprofil und in wasserbauliche Anlagen gemäss § 37 Absatz 1 des Gesetzes;
-- 2. das Festlegen von Pflichtstrecken gemäss § 38 Absatz 1 des Gesetzes.
+- 1. die Erteilung der Bewilligung für Eingriffe im Hochwasserprofil und in wasserbauliche Anlagen gemäss § 37 Abs. 1 des Gesetzes;
+- 2. das Festlegen von Pflichtstrecken gemäss § 38 Abs. 1 des Gesetzes.
 
 # 4. Gravitative Naturgefahren
 
 ###### § 22 Messstellen
 
-<sup>1</sup> Das Einrichten und Betreiben der im Interesse des Hochwasserschutzes erforderlichen Messstellen gemäss § 41 Absatz 1 und 2 des Gesetzes erfolgt durch das Amt für Umwelt in Absprache mit den Gemeinden.
+<sup>1</sup> Das Einrichten und Betreiben der im Interesse des Hochwasserschutzes erforderlichen Messstellen gemäss § 41 Abs. 1 und Abs. 2 des Gesetzes erfolgt durch das Amt für Umwelt in Absprache mit den Gemeinden.
 
 ###### § 23 Uferbegehung
 
@@ -261,8 +261,8 @@ vom 12.12.2017 (Stand 01.03.2019)
 
 <sup>1</sup> Das Amt für Umwelt ist zuständig für:
 
-- 1. die Anordnung der erforderlichen Massnahmen zur Abwehr unmittelbarer Gefahren bei Flüssen gemäss § 43 Absatz 2 des Gesetzes;
-- 2. die Unterstützung der Gemeinden bei der Bewältigung ihrer Aufgaben gemäss § 43 Absatz 3 des Gesetzes;
+- 1. die Anordnung der erforderlichen Massnahmen zur Abwehr unmittelbarer Gefahren bei Flüssen gemäss § 43 Abs. 2 des Gesetzes;
+- 2. die Unterstützung der Gemeinden bei der Bewältigung ihrer Aufgaben gemäss § 43 Abs. 3 des Gesetzes;
 - 3. die Beseitigung von Schwemmholz gemäss § 46 des Gesetzes.
 
 # 6. Besondere Bestimmungen
@@ -278,24 +278,24 @@ vom 12.12.2017 (Stand 01.03.2019)
 
 <sup>1</sup> Der Regierungsrat ist zuständig für:
 
-- 1. die Ermächtigung zur Einleitung des Enteignungsverfahrens gemäss § 49 Absatz 1 des Gesetzes;
-- 2. die Anordnung einer Landumlegung gemäss § 49 Absatz 2 des Gesetzes;
-- 3. den Abschluss von Verträgen über den vorsorglichen Landerwerb gemäss § 49 Absatz 3 des Gesetzes.
+- 1. die Ermächtigung zur Einleitung des Enteignungsverfahrens gemäss § 49 Abs. 1 des Gesetzes;
+- 2. die Anordnung einer Landumlegung gemäss § 49 Abs. 2 des Gesetzes;
+- 3. den Abschluss von Verträgen über den vorsorglichen Landerwerb gemäss § 49 Abs. 3 des Gesetzes.
 
 <sup>2</sup> Das Departement ist zuständig für:
 
-- 1. den Abschluss von Verträgen für den freihändigen Landerwerb gemäss § 49 Absatz 1 des Gesetzes bis zu einem Erwerbspreis von Fr. 100 000.–;
-- 2. die Vertretung des Kantons im Enteignungsverfahren gemäss § 49 Absatz 1 des Gesetzes.
+- 1. den Abschluss von Verträgen für den freihändigen Landerwerb gemäss § 49 Abs. 1 des Gesetzes bis zu einem Erwerbspreis von Fr. 100'000;
+- 2. die Vertretung des Kantons im Enteignungsverfahren gemäss § 49 Abs. 1 des Gesetzes.
 
 <sup>3</sup> Das Amt für Umwelt ist zuständig für:
 
-- 1. den Abschluss von Verträgen für den freihändigen Landerwerb gemäss § 49 Absatz 1 des Gesetzes bis zu einem Erwerbspreis von Fr. 50 000.–.
+- 1. den Abschluss von Verträgen für den freihändigen Landerwerb gemäss § 49 Abs. 1 des Gesetzes bis zu einem Erwerbspreis von Fr. 50'000.
 
 # 7. Übergangs- und Schlussbestimmungen
 
 ###### § 30 Naturgefahrenkarten
 
-<sup>1</sup> Das Departement für Bau und Umwelt entscheidet über Gesuche um Fristverlängerungen für die Überführung der Naturgefahrenkarten in die Kommunalplanung gemäss § 56 Absatz 2 des Gesetzes.
+<sup>1</sup> Das Departement für Bau und Umwelt entscheidet über Gesuche um Fristverlängerungen für die Überführung der Naturgefahrenkarten in die Kommunalplanung gemäss § 56 Abs. 2 des Gesetzes.
 
 ###### § 31 Übergangsrecht
 
@@ -303,7 +303,7 @@ vom 12.12.2017 (Stand 01.03.2019)
 
 ###### § 32 Hängige Verfahren
 
-<sup>1</sup> Bei Inkrafttreten der Gewässerraumlinien nach § 34 Absätze 1 und 3 des Gesetzes hängige Gesuche für Bauten und Anlagen sind erstinstanzlich nach Massgabe des neuen Gewässerraumlinienplans zu beurteilen.
+<sup>1</sup> Bei Inkrafttreten der Gewässerraumlinien nach § 34 Abs. 1 und Abs. 3 des Gesetzes hängige Gesuche für Bauten und Anlagen sind erstinstanzlich nach Massgabe des neuen Gewässerraumlinienplans zu beurteilen.
 
 <sup>2</sup> Die Hängigkeit bestimmt sich bei Baugesuchen nach dem Zeitpunkt der Einreichung.
 
@@ -316,7 +316,8 @@ vom 12.12.2017 (Stand 01.03.2019)
 | Erlass | 12.12.2017 | 01.01.2018 | Erstfassung | 50/2017 |
 | § 1 Abs. 3 | 26.02.2019 | 01.03.2019 | aufgehoben | 9/2019 |
 | § 2 Abs. 1<sup>bis</sup> | 05.02.2019 | 09.02.2019 | eingefügt | 6/2019 |
+| § 7 Abs. 3 | 19.05.2020 | 30.05.2020 | geändert | 22/2020 |
 
 [^1]: SR 721.101
 [^2]: SR 814.01
-[^3]: 530.1
+[^3]: RB 530.1
