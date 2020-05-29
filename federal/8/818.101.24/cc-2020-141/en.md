@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/141"
 title: "Verordnung 2 vom 13. März 2020 über Massnahmen zur Bekämpfung des Coronavirus (COVID-19) (COVID-19-Verordnung 2)"
 lang: "en"
-version: "2020-05-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/141/20200528/en/pdf-a/fedlex-data-admin-ch-eli-cc-2020-141-20200528-en-pdf-a.pdf"
+version: "2020-05-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/141/20200530/en/pdf-a/fedlex-data-admin-ch-eli-cc-2020-141-20200530-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Ordinance
 on Measures to Combat the
 Coronavirus (COVID-19)
 (COVID-19 Ordinance 2)
-of 13 March 2020 (Status as of 28 May 2020)
+of 13 March 2020 (Status as of 30 May 2020)
 
 The Swiss Federal Council,
 on the basis of Article 7 of the Epidemics Act of 28 September 20121 (EpidA),
@@ -1335,17 +1335,17 @@ Art. 7c98
 
 Ban on gatherings of people in public areas
 
-1 Gatherings of more than five persons in public areas, in particular in public places,
+1 Gatherings of more than 30 persons in public areas, in particular in public places,
 
 on footpaths or in parks are prohibited. The foregoing does not apply to gatherings
 of school children in school playgrounds.99
-2 In the case of gatherings of up to five persons, each person must keep a distance of
+2 In the case of gatherings of up to 30 persons, the FOPH recommendations on
+hygiene and social distancing must be complied with; the recommendations on
+social distancing do not apply to persons for whom compliance is not expedient, in
+particular schoolchildren, parents with their children, or persons who demonstrably
+live in the same household.100
+3 The police and enforcement bodies authorised by the cantons shall ensure compliance with the requirements that apply in public areas.
 
-at least two metres from the others.100
-
-3 The police and enforcement bodies authorised by the cantons shall ensure compli-
-
-ance with the requirements that apply in public areas.
 Art. 7d101
 
 Preventive measures on construction sites and in industry
@@ -1354,8 +1354,6 @@ Preventive measures on construction sites and in industry
 
 are required to comply with the recommendations issued by the FOPH relating to
 hygiene and social distancing. In particular, the number of persons present on construction sites or in other workplaces must be limited accordingly, the organisation
-of construction sites and other workplaces must be adapted and the use in particular
-of break rooms and canteens must be suitably restricted.102
 
 95
 96
@@ -1369,12 +1367,12 @@ SR 783.0
 Inserted by No I of the O of 20 March 2020, in force since 21 March 2020
 (AS 2020 863).
 99
-Amended by No I of the O of 29 April 2020 (Transitional Phase 2: Schools, Shops and
-Sport), in force since 11 May 2020 (AS 2020 1401).
-100 Amended by No I of the O of 1 April 2020, in force since 2 April 2020 (AS 2020 1131).
+Amended by No I of the O of 27 May 2020 (Transitional Phase 3: Further Easing of
+Measures), in force since 30 May 2020 (AS 2020 1815).
+100 Amended by No I of the O of 27 May 2020 (Transitional Phase 3: Further Easing of
+Measures), in force since 30 May 2020 (AS 2020 1815).
 101 Inserted by No I of the O of 20 March 2020, in force since 21 March 2020
 (AS 2020 863).
-102 Amended by No I of the O of 1 April 2020, in force since 2 April 2020 (AS 2020 1131).
 
 19
 
@@ -1382,6 +1380,8 @@ Sport), in force since 11 May 2020 (AS 2020 1401).
 
 Disease Control
 
+of construction sites and other workplaces must be adapted and the use in particular
+of break rooms and canteens must be suitably restricted.102
 2 Pursuant to the health protection provisions in Article 6 of the Employment Act of
 
 13 March 1964103, the executive authorities under the Employment Act and the
@@ -1430,10 +1430,12 @@ services from the restriction or suspension of their activities.107
 inspectorate that they are implementing the preventive measures under Article 7d
 paragraph 1 may continue to operate.
 
+102
 103
 104
 105
 
+Amended by No I of the O of 1 April 2020, in force since 2 April 2020 (AS 2020 1131).
 SR 822.11
 SR 832.20
 Inserted by No I of the O of 27 March 2020, paras 1–3 in force since 21 March 2020,
@@ -1547,18 +1549,16 @@ to restrict or suspend non-urgent medical procedures and treatments.120
 4 The hospitals and clinics must ensure that supplies of medicinal products for
 
 COVID-19 patients and for other urgently required medical examinations and treatments is guaranteed in their outpatient and inpatient departments.121
-5 In hospital departments that experience a substantial increase in work as a result of
+5 ...122
 
-COVID-19, the application of the provisions of the Employment Act of 13 March
-1964122 relating to working hours and rest periods shall be suspended for as long as
-the exceptional situation requires. Time off in compensation or financial compensation shall however continue to be granted. Employers however remain responsible
-for protecting the health of their employees and must in particular ensure that they
-are given sufficient rest periods.123
-Art. 10abis 124 Assumption of costs for diagnostic molecular-biological analyses
+Art. 10abis 123 Assumption of costs for diagnostic molecular-biological analyses
 1 Where the costs of diagnostic molecular-biological analyses for SARS-CoV-2 in
 
 the case of persons displaying symptoms that meet the FOPH clinical criteria for
-suspicion, sampling and reporting of 22 April 2020125 are not covered under the
+suspicion, sampling and reporting of 22 April 2020124 are not covered under the
+provisions of the Federal Act of 18 March 1994125 on Health Insurance or the Federal Act of 20 March 1981126 on Accident Insurance, the analyses shall be deemed to
+be medical investigations ordered in accordance with Articles 31 paragraph 1 and 36
+EpidA.
 116
 117
 118
@@ -1568,9 +1568,12 @@ suspicion, sampling and reporting of 22 April 2020125 are not covered under the
 121
 
 122
+
 123
 124
+
 125
+126
 
 22
 
@@ -1588,26 +1591,25 @@ since 27 April 2020 (AS 2020 1333).
 Inserted by No I of the O of 20 March 2020 (AS 2020 863). Amended by No I of the O of
 22 April 2020 (Transitional Phase 1; Easing Measures in the Healthcare Sector), in force
 since 27 April 2020 (AS 2020 1333).
-SR 822.11
-Inserted by No I of the O of 20 March 2020 (AS 2020 867). Amended by No I of the O of
-27 March 2020, in force since 28 March 2020 (AS 2020 1101).
+Inserted by No I of the O of 20 March 2020 (AS 2020 867). Repealed by No I of the O of
+20 May 2020 (Religious Services and other Religious Events including Funerals), with
+effect from 30 May 2020 (AS 2020 1751).
 Inserted by No I of the O of 29 April 2020 (Transitional Phase 2: Schools, Shops and
 Sport), in force since 30 April 2020 (AS 2020 1401).
 Available at www.bag.admin.ch > Krankheiten > Infektionskrankheiten bekämpfen >
 Meldesysteme für Infektionskrankheiten > Meldepflichtige Infektionskrankheiten > Meldeformulare.
+SR 832.10
+SR 832.20
 
 COVID-19 Ordinance 2
 
 818.101.24
 
-provisions of the Federal Act of 18 March 1994126 on Health Insurance or the Federal Act of 20 March 1981127 on Accident Insurance, the analyses shall be deemed to
-be medical investigations ordered in accordance with Articles 31 paragraph 1 and 36
-EpidA.
 2 In these cases, in accordance with Article 71 letter a EpidA, the costs shall be paid
 
 by the canton in which the person concerned is resident.
 
-Chapter 5128 Persons at High Risk129
+Chapter 5127 Persons at High Risk128
 Art. 10b
 
 Principle
@@ -1615,20 +1617,21 @@ Principle
 1 Persons at high risk should remain at home and avoid gatherings of people. If they
 
 leave home, they shall take special precautions to be able to comply with the FOPH
-recommendations on hygiene and social distancing.130
+recommendations on hygiene and social distancing.129
+
 2 Persons at high risk are persons aged 65 and over and persons suffering from any
 
 of the following diseases in particular: high blood pressure, diabetes, cardio-vascular
 diseases, chronic respiratory diseases, diseases and treatments that weaken the
 immune system, cancer.
-
 3 The categories mentioned in paragraph 2 shall be specified according to medical
 
 criteria in Annex 6. This list is not exhaustive; the clinical assessment of the risk in
-individual cases is reserved.131
-4 The FOPH shall regularly update Annex 6.132
+individual cases is reserved.130
 
-Art. 10c133
+4 The FOPH shall regularly update Annex 6.131
+
+Art. 10c132
 
 Employers’ obligations related to protecting the health of employees
 at high risk
@@ -1637,22 +1640,23 @@ at high risk
 
 their work from home. They shall take the required organisational and technical
 measures to achieve this.
-
 2 If it is not possible for an employee to carry out normal working duties from home,
 
 the employer shall in derogation from the contract of employment assign the employee concerned equivalent alternative work that can be carried out from home for
+the same pay. The employer shall take the organisational and technical measures
+required to do this.
+3 If for operational reasons the presence of employees at high risk in the normal
 
-126
+workplace is essential, the employees may carry out their normal working duties in
+their normal workplace provided the following requirements are met:
+
 127
 128
 129
 130
 131
 132
-133
 
-SR 832.10
-SR 832.20
 Inserted by No I of the O of 16 March 2020, in force since 17 March 2020
 (AS 2020 783).
 Amended by No I of the O of 1 April 2020, in force since 2 April 2020 (AS 2020 1131).
@@ -1671,12 +1675,6 @@ Risk; Employers’ Obligations), in force since 17 April 2020 (AS 2020 1249).
 
 Disease Control
 
-the same pay. The employer shall take the organisational and technical measures
-required to do this.
-3 If for operational reasons the presence of employees at high risk in the normal
-
-workplace is essential, the employees may carry out their normal working duties in
-their normal workplace provided the following requirements are met:
 a.
 
 The workplace is organised so as to prevent any close contact with other
@@ -1694,7 +1692,6 @@ equipment).
 graphs 1–3, the employer shall in derogation from the contract of employment
 assign them equivalent alternative work in their normal workplace for the same pay
 in conditions which meet the requirements of paragraph 3 letters a and b.
-
 5 Before the employer takes any measures, he or she shall consult the employees
 
 concerned.
@@ -1710,65 +1707,76 @@ the employer shall furlough the employee while continuing to pay his or her sala
 8 Employees shall give notice that they are at high risk by making a personal decla-
 
 ration. The employer may request a medical certificate.
-Art. 10d and 10e134
+Art. 10d and 10e133
 
+Chapter 6134 Criminal Provisions135
+Art. 10f
+1 Unless a more serious offence under the Criminal Code136 has been committed,
+
+any person who wilfully fails to comply with any measures under Article 6 is liable
+to a custodial sentence not exceeding three years or to a monetary penalty.137
+2 A fine shall be imposed on any person who:
+
+133
 134
+135
+136
+137
 
 24
 
 Repealed by No I of the O of 1 April 2020, with effect from 2 April 2020
 (AS 2020 1131).
-
-COVID-19 Ordinance 2
-
-818.101.24
-
-Chapter 6135 Criminal Provisions136
-Art. 10f
-1 Unless a more serious offence under the Criminal Code137 has been committed,
-any person who wilfully fails to comply with any measures under Article 6 is liable
-to a custodial sentence not exceeding three years or to a monetary penalty.138
-2 A fine shall be imposed on any person who:
-
-a.139 violates the ban on gatherings of people in public areas under Article 7c;
-b.140 exports protective equipment or essential medical goods for which a licence
-is required under Article 4b paragraph 1 without holding such a licence;
-c.141 violates restrictions on cross-border passenger and goods transport at border
-crossings in accordance with Article 4 paragraph 4;
-d.142 violates the ban on shopping tourism in Article 3d.143
-3 The following offences carry a fixed penalty fine of 100 francs pursuant to the
-
-procedure under the Fixed Penalties Act of 18 March 2016144.
-a.145 violations of the ban on gatherings of people in public areas under Article
-7c;
-b.146 violations of restrictions on cross-border passenger and goods transport at
-border crossings in accordance with Article 4 paragraph 4.
-c.147 Violations of the ban on shopping tourism in Article 3d.148
-4 ...149
-
-135
-136
-137
-138
-139
-140
-141
-
-142
-
-143
-144
-145
-146
-147
-148
-
 Inserted by No I of the O of 16 March 2020, in force since 17 March 2020
 (AS 2020 783).
 Amended by No I of the O of 1 April 2020, in force since 2 April 2020 (AS 2020 1131).
 SR 311.0
 In force until 8 June 2020 (AS 2020 1401).
-In force until 8 June 2020 (AS 2020 1401).
+
+COVID-19 Ordinance 2
+
+818.101.24
+
+a.138 violates the ban on gatherings of people in public areas under Article 7c paragraph 1;
+b.139 exports protective equipment or essential medical goods for which a licence
+is required under Article 4b paragraph 1 without holding such a licence;
+c.140 violates restrictions on cross-border passenger and goods transport at border
+crossings in accordance with Article 4 paragraph 4;
+d.141 violates the ban on shopping tourism in Article 3d.142
+3 The following offences carry a fixed penalty fine of 100 francs pursuant to the
+
+procedure under the Fixed Penalties Act of 18 March 2016143.
+
+a.144 violations of the ban on gatherings of people in public areas under Article 7c
+paragraph 1;
+b.145 violations of restrictions on cross-border passenger and goods transport at
+border crossings in accordance with Article 4 paragraph 4.
+c.146 Violations of the ban on shopping tourism in Article 3d.147
+4 ...148
+5 The FCA is authorised within the scope of its controlling powers to impose fixed
+
+penalty fines for violations of Articles 3d and 4 paragraph 4. If the fine is not paid
+immediately, it shall refer the matter to the competent prosecution authority.149
+
+138
+139
+140
+
+141
+
+142
+143
+144
+145
+146
+147
+
+148
+
+149
+
+Amended by No I of the O of 27 May 2020 (Transitional Phase 3: Further Easing of
+Measures), in force since 30 May 2020 (AS 2020 1815 1835).
 Amended by No I of the O of 3 April 2020 (Provision of Essential Medical Goods), in
 force since 4 April 2020 (AS 2020 1155).
 Inserted by No I of the O of 1 April 2020 (Channelling of Border Traffic)
@@ -1780,7 +1788,8 @@ Relaxation of Migration Measures), in force since 11 May 2020 (AS 2020 1505).
 Inserted by No I of the O of 20 March 2020 (AS 2020 863). Amended by No I of the O of
 25 March 2020, in force since 26 March 2020 (AS 2020 1065).
 SR 314.1
-In force until 8 June 2020 (AS 2020 1401).
+Amended by No I of the O of 27 May 2020 (Transitional Phase 3: Further Easing of
+Measures), in force since 30 May 2020 (AS 2020 1815 1835).
 Amended by No I of the O of 16 April 2020 (Restrictions on the Import and Export of
 Goods), in force since 17 April 2020 (AS 2020 1245).
 Inserted by No I of the O of 8 May 2020 (Transitional Phase 2: Relaxation of Migration
@@ -1788,6 +1797,11 @@ Measures), in force since 11 May 2020 (AS 2020 1505).
 Inserted by No I of the O of 20 March 2020 (AS 2020 863). Amended by No I of the O of
 1 April 2020 (Channelling of Border Traffic), in force since 2 April 2020 (AS 2020
 1137).
+Inserted by No I of the O of 1 April 2020 (Channelling of Border Traffic)
+(AS 2020 1137). Repealed by No I of the O of 8 May 2020 (Transitional Phase 2: Relaxation of Migration Measures), with effect from 11 May 2020 (AS 2020 1505).
+Inserted by No I of the O of 16 April 2020 (Restrictions on the Import and Export of
+Goods) (AS 2020 1245). Amended by No I of the O of 8 May 2020 (Transitional Phase 2:
+Relaxation of Migration Measures), in force since 11 May 2020 (AS 2020 1505).
 
 25
 
@@ -1795,20 +1809,15 @@ Inserted by No I of the O of 20 March 2020 (AS 2020 863). Amended by No I of the
 
 Disease Control
 
-5 The FCA is authorised within the scope of its controlling powers to impose fixed
-
-penalty fines for violations of Articles 3d and 4 paragraph 4. If the fine is not paid
-immediately, it shall refer the matter to the competent prosecution authority.150
-
 Chapter 7
 
-Final Provisions151
+Final Provisions150
 
 Art. 11
 
 Repeal of another enactment
 
-The Ordinance of 28 February 2020152 on Measures to Combat the Coronavirus
+The Ordinance of 28 February 2020151 on Measures to Combat the Coronavirus
 (COVID-19) is repealed.
 Art. 12
 
@@ -1817,41 +1826,39 @@ Commencement and duration
 1 Subject to paragraph 2, this Ordinance comes into force on 13 March 2020 at
 
 15.30.
+
 2 Article 5 comes into force on 16 March 2020 at 06.00.
 3 Subject the following paragraphs, this Ordinance applies for a maximum of 6
 
-months from its commencement in accordance with paragraph 1.153
+months from its commencement in accordance with paragraph 1.152
+4 Article 4a applies until 15 June 2020.153
+5 ...154
+6 ...155
+7 ...156
 
-4 Article 4a applies until 15 June 2020.154
-5 ...155
-6 ...156
-7 ...157
-
-8 ...158
+8 ...157
 9 Chapter 3 (Arts 5–8) and Article 10f paragraphs 1, 2 letter a and 3 letter a apply,
 
-subject to the following paragraphs, until 7 June 2020.159
-149
+subject to the following paragraphs, until 7 June 2020.158
+
+10 Article 6b applies until 30 June 2020.159
 
 150
-
 151
 152
 153
 154
 155
 156
+
 157
 
 158
 
+159
+
 26
 
-Inserted by No I of the O of 1 April 2020 (Channelling of Border Traffic)
-(AS 2020 1137). Repealed by No I of the O of 8 May 2020 (Transitional Phase 2: Relaxation of Migration Measures), with effect from 11 May 2020 (AS 2020 1505).
-Inserted by No I of the O of 16 April 2020 (Restrictions on the Import and Export of
-Goods) (AS 2020 1245). Amended by No I of the O of 8 May 2020 (Transitional Phase 2:
-Relaxation of Migration Measures), in force since 11 May 2020 (AS 2020 1505).
 Amended by No I of the O of 1 April 2020, in force since 2 April 2020 (AS 2020 1131).
 [AS 2020 573]
 Amended by No I of the O of 1 April 2020, in force since 2 April 2020 (AS 2020 1131).
@@ -1868,28 +1875,16 @@ Inserted by No I of the O of 16 April 2020 (Transitional Phase 1; Employees at H
 Risk; Employers’ Obligations) (AS 2020 1249). Repealed by No I of the O of 29 April
 2020 (Transitional Phase 2: Schools, Shops and Sport), with effect from 11 May 2020
 (AS 2020 1401).
+Inserted by No I of the O of 29 April 2020 (Transitional Phase 2: Schools, Shops and
+Sport) (AS 2020 1401). Amended by No I of the O of 8 May 2020 (Transitional Phase 2:
+Restaurants and Bars), in force since 11 May 2020 (AS 2020 1499).
+Inserted by No I of the O of 29 April 2020 (Transitional Phase 2: Schools, Shops and
+Sport), in force since 11 May 2020 (AS 2020 1401).
 
 COVID-19 Ordinance 2
 
 818.101.24
-
-10 Article 6b applies until 30 June 2020.160
-
-159
-
-Inserted by No I of the O of 29 April 2020 (Transitional Phase 2: Schools, Shops and
-Sport) (AS 2020 1401). Amended by No I of the O of 8 May 2020 (Transitional Phase 2:
-Restaurants and Bars), in force since 11 May 2020 (AS 2020 1499).
-160 Inserted by No I of the O of 29 April 2020 (Transitional Phase 2: Schools, Shops and
-Sport), in force since 11 May 2020 (AS 2020 1401).
-
-27
-
-818.101.24
-
-Disease Control
-
-Annex 1161
+Annex 1160
 (Art. 2 para. 2)
 
 List of high-risk countries and areas
@@ -1897,23 +1892,26 @@ All Schengen states (with the exception of the Principality of Liechtenstein), i
 case including civil aviation from such States)
 All other states (civil aviation from such States)
 
-161
-
-28
+160
 
 Originally Annex. Amended by No I of the FDJP O of 24 March 2020, in force since
 25 March 2020 (AS 2020 1059).
 
-COVID-19 Ordinance 2
+27
 
 818.101.24
-Annex 2162
+
+Disease Control
+
+Annex 2161
 (Art. 4 para. 3)
 
 Restrictions on cross-border passenger transport
 The following applies to flights from abroad:
 
-162
+161
+
+28
 
 1.
 
@@ -1932,19 +1930,17 @@ Inserted by No I of the O of 18 March 2020 (AS 2020 841). Amended by No I of the
 FDJP O of 24 March 2020 (AS 2020 1059) and by No I of the O of 8 May 2020 (Transitional Phase 2: Relaxation of Migration Measures), in force since 11 May 2020 (AS 2020
 1505).
 
-29
-
 818.101.24
 
-Disease Control
+COVID-19 Ordinance 2
 
-Annex 3163
+Annex 3162
 (Art. 4b para. 1)
 
 Goods requiring an export licence
 1. Protective equipment
 The protective equipment listed in this Annex corresponds to the provisions the PPE
-Ordinance164 or the MedDO165.
+Ordinance163 or the MedDO164.
 Category
 
 Description
@@ -1980,19 +1976,19 @@ disinfected) and single-use items
 – Can include a face shield
 – With or without a replaceable filter
 
-163
+162
 
 Inserted by No II of the O of 25 March 2020 (AS 2020 1065). Amended by No II of the O
 of 8 May 2020 (Relaxation of Export Controls), in forces since 11 May 2020
 (AS 2020 1501).
-164 SR 930.115
-165 SR 812.213
+163 SR 930.115
+164 SR 812.213
 
-30
+29
 
 818.101.24
 
-COVID-19 Ordinance 2
+Disease Control
 
 Protective clothing – Non-sterile clothing (e.g. gowns,
 suits) intended to protect the wearer
@@ -2050,13 +2046,12 @@ ex 3004.9000)
 3. (ex 3003.9000,
 ex 3004.9000)
 
-31
+30
+
+COVID-19 Ordinance 2
 
 818.101.24
-
-Disease Control
-
-Annex 4166
+Annex 4165
 (Art. 4d para. 1)
 
 List of important medicinal products, medical devices and
@@ -2089,16 +2084,16 @@ substances
 24. Co-Amoxicillin
 25. Piperacillin/Tazobactam
 26. Meropenem
-166
-
-32
+165
 
 Inserted by No II para.2 of the O of 3 April 2020 (Provision of Essential Medical Goods),
 in force since 4 April 2020 (AS 2020 1155).
 
-COVID-19 Ordinance 2
+31
 
 818.101.24
+
+Disease Control
 
 27. Imipenem/Cilastatin
 28. Cefuroxime
@@ -2131,13 +2126,12 @@ COVID-19 Ordinance 2
 
 faecal collectors, oral hygiene items)
 
-33
+32
+
+COVID-19 Ordinance 2
 
 818.101.24
-
-Disease Control
-
-Annex 5167
+Annex 5166
 (Art. 4l)
 
 List of active substances for the treatment of COVID-19
@@ -2146,17 +2140,18 @@ List of active substances for the treatment of COVID-19
 3. Remdesivir
 4. Tocilizumab i.v.in mg
 
-167
-
-34
+166
 
 Inserted by No II para.2 of the O of 3 April 2020 (Provision of Essential Medical Goods),
 in force since 4 April 2020 (AS 2020 1155).
 
-COVID-19 Ordinance 2
+33
 
 818.101.24
-Annex 6168
+
+Disease Control
+
+Annex 6167
 (Art. 10b para. 3)
 
 Categories of persons at high risk
@@ -2205,7 +2200,9 @@ Symptomatic chronic coronary syndrome despite medical treatment (irrespective of
 
 2.2.2 Disease of the heart valves
 
-168
+167
+
+34
 
 –
 
@@ -2222,11 +2219,9 @@ Risk; Employers’ Obligations) (AS 2020 1249). Revised by No I of the FOPH O of
 12 May 2020 (Annex 6: Persons at High Risk), in force since 14 May 2020 (AS 2020
 1585).
 
-35
+COVID-19 Ordinance 2
 
 818.101.24
-
-Disease Control
 
 2.2.3 Cardiac insufficiency
 –
@@ -2311,12 +2306,11 @@ Diabetes mellitus, with long-term complications or a HbA1c von > 8%
 5. Diseases/Therapies that weaken the immune system
 –
 
-36
-
 Serious immunosuppression (e.g. CD4+< 200µl)
 
-COVID-19 Ordinance 2
+35
 
+818.101.24
 –
 
 Neutropenia ≥ 1 week
@@ -2324,8 +2318,6 @@ Neutropenia ≥ 1 week
 –
 
 Lymphocytopenia <0.2x109/L
-
-818.101.24
 
 –
 
@@ -2396,12 +2388,8 @@ Cancer undergoing medical treatment
 7. Obesity
 –
 
-Patients with a body-mass index (BMI) of 40 kg/m2 or more
-
-37
-
-818.101.24
-
-38
+36
 
 Disease Control
+
+Patients with a body-mass index (BMI) of 40 kg/m2 or more
