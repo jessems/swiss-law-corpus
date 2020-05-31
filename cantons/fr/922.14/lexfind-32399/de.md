@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.14"
 title: "Verordnung über die Jagd auf das Wildschwein"
 lang: "de"
-version: "2019-06-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.14/versions/6046/show_as_json"
+version: "2020-06-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.14/versions/6530/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32399"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Jagd auf das Wildschwein
 
-vom 14.05.2019 (Fassung in Kraft getreten am 01.06.2019)
+vom 25.05.2020 (Fassung in Kraft getreten am 01.06.2020)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -31,13 +31,13 @@ beschliesst:
 
 ###### Art. 1 Zweck und Geltungsbereich
 
-<sup>1</sup> Mit dieser Verordnung wird bezweckt, die Jagd auf das Wildschwein in den Monaten Juli und August 2019 zu gestatten, um die Wildschäden in der Landwirtschaft zu reduzieren.
+<sup>1</sup> Mit dieser Verordnung wird bezweckt, die Jagd auf das Wildschwein in den Monaten Juli und August 2020 zu gestatten, um die Wildschäden in der Landwirtschaft zu reduzieren.
 
 <sup>2</sup> Im Übrigen gelten die eidgenössische und die kantonale Jagdgesetzgebung.
 
 ###### Art. 2 Orte
 
-<sup>1</sup> Die Wildschweinjagd findet im Flachland und im Gebirge in folgenden Sektoren statt: 0202, 0504, 0701, 0702, 0703, 0704, 0705, 0706, 0801, 0802, 1001, 1002, 1004, 1005, 1101, 1103, 1302, 1303, 1305, 1306, 1401, 1405, 1406, 1501, 1502 und 1503 (siehe Anhang 1).
+<sup>1</sup> Die Wildschweinjagd findet im Flachland und im Gebirge in folgenden Sektoren statt: 0202, 0701, 0702, 0703, 0704, 0705, 0706, 0801, 0802, 1001, 1002, 1004, 1005, 1101, 1103, 1302, 1303, 1305, 1306, 1401, 1405, 1406, 1501, 1502 und 1503 (siehe Anhang 1).
 
 <sup>2</sup> Im Wald und in allen Wildschutzgebieten gemäss den Artikeln 29 und 36 der Verordnung vom 21. Juni 2016 über den Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume ist die Jagd verboten.
 
@@ -47,13 +47,15 @@ beschliesst:
 
 ###### Art. 4 Jagdtage
 
-<sup>1</sup> Die Jagd ist am Mittwoch, Donnerstag und Samstag gestattet.
+<sup>1</sup> Die Jagd ist am Dienstag, Donnerstag und Samstag gestattet.
+
+<sup>2</sup> Die Jagd ist am Bundesfeiertag (1. August) und an Maria Himmelfahrt (15. August) verboten.
 
 ###### Art. 5 Jagdzeiten
 
-<sup>1</sup> Bei genügender Sicht ist die Jagd auf Wildschweine eine Stunde vor und bis zu zwei Stunden nach Sonnenaufgang gemäss den offiziellen Sonnenaufgangszeiten gestattet.
+<sup>1</sup> Bei genügender Sicht ist die Jagd auf Wildschweine eine Stunde vor und bis zu zwei Stunden nach Sonnenaufgang gemäss den offiziellen Sonnenaufgangszeiten von Bern gestattet.
 
-<sup>2</sup> Bei genügender Sicht ist die Jagd auf Wildschweine zwei Stunden vor und bis zu einer Stunde nach Sonnenuntergang gemäss den offiziellen Sonnenuntergangszeiten gestattet.
+<sup>2</sup> Bei genügender Sicht ist die Jagd auf Wildschweine zwei Stunden vor und bis zu einer Stunde nach Sonnenuntergang gemäss den offiziellen Sonnenuntergangszeiten von Bern gestattet.
 
 <sup>3</sup> An Jagdtagen dürfen sich die Jägerinnen und Jäger den ganzen Tag mit ihren Waffen im Jagdgebiet aufhalten.
 
@@ -61,11 +63,11 @@ beschliesst:
 
 <sup>1</sup> Wer an der Sommerjagd auf das Wildschwein teilnehmen will, muss ein Grundpatent und ein Spezialpatent, für das eine Taxe von 50 Franken bezahlt werden muss, erwerben.
 
-<sup>2</sup> Das Spezialpatent muss zwischen dem 1. und dem 30. Juni 2019 beim Oberamt bezogen werden.
+<sup>2</sup> Das Spezialpatent muss zwischen dem 1. und dem 30. Juni 2020 beim Oberamt bezogen werden.
 
 ###### Art. 7 Meldung und Kontrolle der erlegten Tiere
 
-<sup>1</sup> Der Abschuss eines Wildschweins muss bis spätestens zum Ende der in Artikel 5 Abs. 1 und 2 erwähnten Jagdzeiten per Telefon der Wildhüterin-Fischereiaufseherin oder dem Wildhüter-Fischereiaufseher der Region gemeldet werden; diese oder dieser beschliesst und organisiert falls nötig die Kontrolle.
+<sup>1</sup> Der Abschuss eines Wildschweins muss bis spätestens zum Ende der Jagdzeiten gemäss Artikel 5 Abs. 1 und 2 per Telefon der Wildhüterin-Fischereiaufseherin oder dem Wildhüter-Fischereiaufseher der Region gemeldet werden; diese oder dieser beschliesst und organisiert falls nötig die Kontrolle.
 
 <sup>2</sup> Jeder Schuss muss unverzüglich der Einsatz- und Alarmzentrale der Kantonspolizei (EAZ, T +41 26 304 17 17) gemeldet werden.
 
@@ -73,20 +75,20 @@ beschliesst:
 
 <sup>1</sup> Als Übertretungen im Sinne von Artikel 54 Abs. 1 Bst. b und Abs. 3 JaG gelten Widerhandlungen gegen Artikel 2–7 dieser Verordnung.
 
-2019_032
+2020_058
 
 # ANHÄNGE IN DER FORM SEPARATER DOKUMENTE
 
-- [Anhang 1: Sektoren für die Sommerjagd auf das Wildschwein (Art. 2)](https://bdlf.fr.ch/api/annex_document_dictionaries/812)
+- [Anhang 1: Sektoren für die Sommerjagd auf das Wildschwein (Art. 2)](https://bdlf.fr.ch/api/annex_document_dictionaries/1720)
 
 # Änderungstabelle – Nach Beschlussdatum
 
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
-| 14.05.2019 | Erlass | Grunderlass | 01.06.2019 | 2019_032 |
+| 25.05.2020 | Erlass | Grunderlass | 01.06.2020 | 2020_058 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
-| Erlass | Grunderlass | 14.05.2019 | 01.06.2019 | 2019_032 |
+| Erlass | Grunderlass | 25.05.2020 | 01.06.2020 | 2020_058 |

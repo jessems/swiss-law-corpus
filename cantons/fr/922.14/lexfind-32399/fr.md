@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.14"
 title: "Verordnung über die Jagd auf das Wildschwein"
 lang: "fr"
-version: "2019-06-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.14/versions/6046/show_as_json"
+version: "2020-06-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.14/versions/6530/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32399"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance concernant la chasse du sanglier
 
-du 14.05.2019 (version entrée en vigueur le 01.06.2019)
+du 25.05.2020 (version entrée en vigueur le 01.06.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -31,13 +31,13 @@ Arrête:
 
 ###### Art. 1 But et champ d'application
 
-<sup>1</sup> La présente ordonnance a pour but d'ouvrir la période de chasse du sanglier aux mois de juillet et août 2019, afin de réduire les dommages causés dans le domaine agricole.
+<sup>1</sup> La présente ordonnance a pour but d'ouvrir la période de chasse du sanglier aux mois de juillet et août 2020, afin de réduire les dommages causés dans le domaine agricole.
 
 <sup>2</sup> Pour le reste, les législations fédérale et cantonale sur la chasse sont applicables.
 
 ###### Art. 2 Lieux
 
-<sup>1</sup> La chasse du sanglier a lieu en plaine et en montagne dans les secteurs suivants: 0202, 0504, 0701, 0702, 0703, 0704, 0705, 0706, 0801, 0802, 1001, 1002, 1004, 1005, 1101, 1103, 1302, 1303, 1305, 1306, 1401, 1405, 1406, 1501, 1502 et 1503 (voir Annexe 1).
+<sup>1</sup> La chasse du sanglier a lieu en plaine et en montagne dans les secteurs suivants: 0202, 0701, 0702, 0703, 0704, 0705, 0706, 0801, 0802, 1001, 1002, 1004, 1005, 1101, 1103, 1302, 1303, 1305, 1306, 1401, 1405, 1406, 1501, 1502 et 1503 (voir Annexe 1).
 
 <sup>2</sup> La chasse est interdite en forêt ainsi que dans toutes les zones protégées pour les animaux sauvages mentionnées aux articles 29 et 36 de l'ordonnance du 21 juin 2016 concernant la protection des mammifères, des oiseaux sauvages et de leurs biotopes.
 
@@ -47,13 +47,15 @@ Arrête:
 
 ###### Art. 4 Jours de chasse
 
-<sup>1</sup> La chasse est ouverte les mercredis, jeudis et samedis.
+<sup>1</sup> La chasse est ouverte les mardis, jeudis et samedis.
+
+<sup>2</sup> La chasse est interdite à la Fête nationale (1<sup>er</sup> août) et à l'Assomption (15 août).
 
 ###### Art. 5 Heures de chasse
 
-<sup>1</sup> Par visibilité suffisante, la chasse du sanglier est autorisée une heure avant et jusqu'à deux heures après le lever du soleil, selon les éphémérides.
+<sup>1</sup> Par visibilité suffisante, la chasse du sanglier est autorisée une heure avant et jusqu'à deux heures après le lever du soleil, selon les éphémérides de Berne.
 
-<sup>2</sup> Par visibilité suffisante, la chasse du sanglier est autorisée deux heures avant et jusqu'à une heure après le coucher du soleil, selon les éphémérides.
+<sup>2</sup> Par visibilité suffisante, la chasse du sanglier est autorisée deux heures avant et jusqu'à une heure après le coucher du soleil, selon les éphémérides de Berne.
 
 <sup>3</sup> La présence des chasseurs et chasseuses avec leurs armes est autorisée durant toute la journée, les jours de chasse.
 
@@ -61,7 +63,7 @@ Arrête:
 
 <sup>1</sup> La participation à la chasse d'été du sanglier est subordonnée à l'acquisition du permis de base ainsi que d'un permis spécial, moyennant paiement d'une taxe de 50 francs.
 
-<sup>2</sup> Le permis spécial doit être retiré auprès de la préfecture du 1<sup>er</sup> au 30 juin 2019.
+<sup>2</sup> Le permis spécial doit être retiré auprès de la préfecture du 1<sup>er</sup> au 30 juin 2020.
 
 ###### Art. 7 Annonce et contrôle des animaux abattus
 
@@ -73,20 +75,20 @@ Arrête:
 
 <sup>1</sup> Constituent des contraventions, au sens de l'article 54 al. 1 let. b et al. 3 LCha, les infractions aux articles 2 à 7 de la présente ordonnance.
 
-2019_032
+2020_058
 
 # ANNEXES SOUS FORME DE DOCUMENTS SÉPARÉS
 
-- [Annexe 1: Secteurs pour la chasse d&amp;#39;été du sanglier (art. 2)](https://bdlf.fr.ch/api/annex_document_dictionaries/811)
+- [Annexe 1: Secteurs pour la chasse d&amp;#39;été du sanglier (art. 2)](https://bdlf.fr.ch/api/annex_document_dictionaries/1719)
 
 # Tableau des modifications – Par date d'adoption
 
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
-| 14.05.2019 | Acte | acte de base | 01.06.2019 | 2019_032 |
+| 25.05.2020 | Acte | acte de base | 01.06.2020 | 2020_058 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
-| Acte | acte de base | 14.05.2019 | 01.06.2019 | 2019_032 |
+| Acte | acte de base | 25.05.2020 | 01.06.2020 | 2020_058 |
