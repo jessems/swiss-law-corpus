@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "481.13"
 title: "Verordnung über den Online-Zugriff auf die Fahrzeugzulassungsdaten der Motorfahrzeugkontrolle"
 lang: "de"
-version: "2018-07-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/481.13/versions/2665/show_as_json"
+version: "2020-06-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/481.13/versions/2666/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3900"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über den Online-Zugriff auf die Fahrzeugzulassungsdaten der Motorfahrzeugkontrolle
 
-Vom 11.02.2014 (Stand 01.07.2018)
+Vom 11.02.2014 (Stand 01.06.2020)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -36,14 +36,15 @@ beschliesst:
 - a. die Polizei Basel-Landschaft;
 - b. die Motorfahrzeugprüfstation beider Basel;
 - c. die Motorfahrzeugkontrolle Basel-Stadt;
-- d. die Steuerwaltung Basel-Landschaft;
+- d. \* die Steuerverwaltung Basel-Landschaft;
 - e. die Hauptabteilung Betreibungs- und Konkursamt und die Abteilung Erbschaftsamt der Zivilrechtsverwaltung Basel-Landschaft;
 - f. \* die kommunalen Sozialhilfebehörden des Kantons Basel-Landschaft;
-- g. \* die Gemeindepolizeien des Kantons Basel-Landschaft.
+- g. \* die Gemeindepolizeien des Kantons Basel-Landschaft;
+- h. \* die Vollzugsstelle ARV des KIGA Basel-Landschaft.
 
 <sup>2</sup> Die Suche erfolgt:
 
-- a. \* für die Polizei Basel-Landschaft, die Gemeindepolizeien des Kantons Basel-Landschaft, die Motorfahrzeugprüfstation beider Basel und die Motorfahrzeugkontrolle Basel-Stadt nach Vorname, Name und Geburtsdatum respektive nach Firmenbezeichnung gemäss Handelsregistereintrag, nach Stammnummer, nach Kontrollschildnummer oder nach Fahrgestellnummer des Fahrzeugs;
+- a. \* für die Polizei Basel-Landschaft, die Gemeindepolizeien des Kantons Basel-Landschaft, die Vollzugsstelle ARV des KIGA Basel-Landschaft, die Motorfahrzeugprüfstation beider Basel und die Motorfahrzeugkontrolle Basel-Stadt nach Vorname, Name und Geburtsdatum respektive nach Firmenbezeichnung gemäss Handelsregistereintrag, nach Stammnummer, nach Kontrollschildnummer oder nach Fahrgestellnummer des Fahrzeugs;
 - b. für die Steuerverwaltung Basel-Landschaft, die Hauptabteilung Betreibungs- und Konkursamt und die Abteilung Erbschaftsamt der Zivilrechtsverwaltung Basel-Landschaft sowie die kommunalen Sozialhilfebehörden des Kantons Basel-Landschaft nach Vorname, Name und Geburtsdatum respektive nach Firmenbezeichnung gemäss Handelsregistereintrag oder nach Kontrollschildnummer des Fahrzeugs.
 
 ###### § 3 Bewilligung und Modalitäten des Online-Datenbezugs durch Amtsstellen
@@ -84,15 +85,23 @@ GS 2014.014
 | 05.06.2018 | 01.07.2018 | § 2 Abs. 1, Bst. f. | geändert | GS 2018.039 |
 | 05.06.2018 | 01.07.2018 | § 2 Abs. 1, Bst. g. | eingefügt | GS 2018.039 |
 | 05.06.2018 | 01.07.2018 | § 2 Abs. 2, Bst. a. | geändert | GS 2018.039 |
+| 19.05.2020 | 01.06.2020 | § 2 Abs. 1, Bst. d. | geändert | GS 2020.047 |
+| 19.05.2020 | 01.06.2020 | § 2 Abs. 1, Bst. g. | geändert | GS 2020.047 |
+| 19.05.2020 | 01.06.2020 | § 2 Abs. 1, Bst. h. | eingefügt | GS 2020.047 |
+| 19.05.2020 | 01.06.2020 | § 2 Abs. 2, Bst. a. | geändert | GS 2020.047 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 11.02.2014 | 01.03.2014 | Erstfassung | GS 2014.014 |
+| § 2 Abs. 1, Bst. d. | 19.05.2020 | 01.06.2020 | geändert | GS 2020.047 |
 | § 2 Abs. 1, Bst. f. | 05.06.2018 | 01.07.2018 | geändert | GS 2018.039 |
 | § 2 Abs. 1, Bst. g. | 05.06.2018 | 01.07.2018 | eingefügt | GS 2018.039 |
+| § 2 Abs. 1, Bst. g. | 19.05.2020 | 01.06.2020 | geändert | GS 2020.047 |
+| § 2 Abs. 1, Bst. h. | 19.05.2020 | 01.06.2020 | eingefügt | GS 2020.047 |
 | § 2 Abs. 2, Bst. a. | 05.06.2018 | 01.07.2018 | geändert | GS 2018.039 |
+| § 2 Abs. 2, Bst. a. | 19.05.2020 | 01.06.2020 | geändert | GS 2020.047 |
 
 [^1]: SGS 100
 [^2]: SGS 481
