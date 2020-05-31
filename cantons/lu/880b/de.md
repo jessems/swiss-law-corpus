@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "880b"
 title: "Geschäftsreglement des Sozialversicherungszentrums"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/184890/de"
+version: "2020-06-01"
+source: "https://www.lexfind.ch/tolv/214909/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11932"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 880b
 Geschäftsreglement
 des Sozialversicherungszentrums
-vom 21. November 2018 (Stand 1. Januar 2019)
+vom 21. November 2018 (Stand 1. Juni 2020)
 
 Der Verwaltungsrat des Sozialversicherungszentrums des Kantons Luzern,
 gestützt auf die §§ 3 Absatz 1d, 7 Absatz 2d und 9 Absatz 1d des Gesetzes über das
@@ -40,7 +40,7 @@ das Geschäftsfeld Wirtschaft und Arbeit,
 d.
 das Geschäftsfeld Personal und Dienste.
 2
-Im Übrigen gilt das vom Verwaltugsrat genehmigte Organigramm des Sozialversicherungszentrums.
+Im Übrigen gilt das vom Verwaltungsrat genehmigte Organigramm des Sozialversicherungszentrums. *
 1
 
 1
@@ -59,8 +59,8 @@ Nr. 880b
 § 3
 
 Zuweisung von Aufgaben
-Der Vollzug der Ergänzungsleistungen zur AHV/IV, der Prämienverbilligung sowie die
-Führung der Stelle für ausstehende Prämien und Kostenbeteiligungen der obligatorischen Krankenpflegeversicherung wird der Ausgleichskasse zugewiesen.
+Der Vollzug der Ergänzungsleistungen zur AHV/IV, der Prämienverbilligung sowie
+die Führung der Stelle für ausstehende Prämien und Kostenbeteiligungen der obligatorischen Krankenpflegeversicherung wird der Ausgleichskasse zugewiesen.
 1
 
 § 4
@@ -73,7 +73,7 @@ geben.
 
 2
 
-Im Übrigen gelten die §§ 10 Absatz 1 und 18 Absatz 1.
+Im Übrigen gelten die §§ 11 Absatz 1 und 19 Absatz 1. *
 
 3 Verwaltungsrat
 § 5
@@ -112,10 +112,9 @@ f.
 erlässt die notwendigen Reglemente, wie das Geschäftsreglement und das Personalreglement,
 
 Nr. 880b
+g.
 
 3
-
-g.
 
 stellt Gesuche für die Ausführung von Aufgaben der Ausgleichskasse durch Dritte
 nach Artikel 63 Absatz 5 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung (AHVG) vom 20. Dezember 19462,
@@ -138,14 +137,14 @@ sind, und prüft deren Auswirkungen auf den Kanton.
 3
 Der Verwaltungsrat kann die Vorbereitung und Ausführung seiner Beschlüsse und die
 Überwachung von Geschäften Ausschüssen oder einzelnen Mitgliedern übertragen. Er
-kann Kommissionen bestellen. Der Verwaltungsrat legt die Aufgaben, Kompetenzen und
-Verantwortlichkeiten der Ausschüsse und Kommissionen bei deren Bestellung schriftlich fest. Er sorgt für eine angemessene Berichterstattung unter seinen Mitgliedern.
+kann Kommissionen bestellen. Der Verwaltungsrat legt die Aufgaben, Kompetenzen
+und Verantwortlichkeiten der Ausschüsse und Kommissionen bei deren Bestellung
+schriftlich fest. Er sorgt für eine angemessene Berichterstattung unter seinen Mitgliedern.
 
 § 7
 
 Sitzungen, Einberufung und Traktandierung
-Der Verwaltungsrat tagt, sooft es die Geschäfte erfordern, mindestens aber viermal
-jährlich.
+Der Verwaltungsrat tagt, sooft es die Geschäfte erfordern, in der Regel dreimal jährlich. *
 1
 
 2
@@ -157,7 +156,8 @@ Einberufung einer Sitzung verlangen.
 3
 
 Die Einberufung erfolgt in der Regel 14 Tage im Voraus schriftlich und unter Angabe
-der Traktanden. Vorbehalten bleibt eine dringende Einberufung in ausserordentlichen Situationen.
+der Traktanden. Vorbehalten bleibt eine dringende Einberufung in ausserordentlichen
+Situationen.
 4
 
 Über Geschäfte, die nicht in der Traktandenliste aufgeführt sind, darf nur mit Zustimmung aller anwesenden Mitglieder des Verwaltungsrates Beschluss gefasst werden.
@@ -195,9 +195,7 @@ ist.
 Für Änderungen des Reglementes muss eine Mehrheit von zwei Dritteln der stimmberechtigten Mitglieder anwesend sein.
 3
 
-Der Verwaltungsrat fasst seine Beschlüsse mit der Mehrheit der abgegebenen Stimmen.
-Es besteht Stimmpflicht. Bei Stimmengleichheit hat der Präsident oder die Präsidentin
-den Stichentscheid.
+Der Verwaltungsrat fasst seine Beschlüsse mit der Mehrheit der abgegebenen Stimmen. Es besteht Stimmpflicht. Bei Stimmengleichheit hat der Präsident oder die Präsidentin den Stichentscheid.
 4
 
 Auf Anordnung des Präsidenten oder der Präsidentin können Beschlüsse des Verwaltungsrates auf dem Zirkularweg gefasst werden, ausser ein Mitglied verlangt die mündliche Beratung.
@@ -277,9 +275,8 @@ Die Geschäftsleitung führt das Sozialversicherungszentrum.
 2
 
 Sie erfüllt diejenigen Aufgaben, die nach der Gesetzgebung des Bundes und des
-Kantons und nach einem Reglement des Verwaltungsrates nicht der Ausgleichskasse, der
-IV-Stelle, dem Geschäftsfeld Wirtschaft und Arbeit oder dem Geschäftsfeld Personal
-und Dienste zur selbständigen Erledigung zugewiesen sind.
+Kantons und nach einem Reglement des Verwaltungsrates nicht der Ausgleichskasse,
+der IV-Stelle, dem Geschäftsfeld Wirtschaft und Arbeit oder dem Geschäftsfeld Personal und Dienste zur selbständigen Erledigung zugewiesen sind.
 3
 
 SRL Nr. 880a
@@ -307,10 +304,10 @@ Entscheide der Geschäftsleitung werden nach aussen solidarisch vertreten.
 
 Sitzungen, Einberufung, Teilnahmepflicht und Traktandierung
 Der oder die Vorsitzende der Geschäftsleitung legt die ordentlichen Sitzungsdaten nach
-Rücksprache mit der Ausgleichskasse, der IV-Stelle und den Geschäftsfeldern Wirtschaft
-und Arbeit sowie Personal und Dienste in einem Sitzungsplan fest. Die Mitglieder der
-Geschäftsleitung sind zur Teilnahme an den Sitzungen verpflichtet. Im Verhinderungsfall nimmt der Stellvertreter oder die Stellvertreterin an den Sitzungen teil. Der oder die
-Vorsitzende der Geschäftsleitung entscheidet, ob weitere Personen an den Sitzungen teilnehmen.
+Rücksprache mit der Ausgleichskasse, der IV-Stelle und den Geschäftsfeldern
+Wirtschaft und Arbeit sowie Personal und Dienste in einem Sitzungsplan fest. Die Mitglieder der Geschäftsleitung sind zur Teilnahme an den Sitzungen verpflichtet. Im Verhinderungsfall nimmt der Stellvertreter oder die Stellvertreterin an den Sitzungen teil.
+Der oder die Vorsitzende der Geschäftsleitung entscheidet, ob weitere Personen an den
+Sitzungen teilnehmen.
 1
 
 2
@@ -321,7 +318,8 @@ Jedes Mitglied der Geschäftsleitung kann unter Angabe der Gründe die Einberufu
 3
 
 Die Einberufung erfolgt in der Regel 5 Tage im Voraus schriftlich und unter Angabe
-der Traktanden. Vorbehalten bleibt eine dringende Einberufung in ausserordentlichen Situationen.
+der Traktanden. Vorbehalten bleibt eine dringende Einberufung in ausserordentlichen
+Situationen.
 4
 
 Über Geschäfte, die nicht in der Traktandenliste aufgeführt sind, darf nur mit Zustimmung aller Mitglieder der Geschäftsleitung Beschluss gefasst werden.
@@ -389,18 +387,33 @@ Nr. 880b
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+§ 2 Abs. 2
+§ 4 Abs. 2
+§ 7 Abs. 1
 
 Beschlussdatum
 21.11.2018
+04.05.2020
+04.05.2020
+04.05.2020
 
 Inkrafttreten
 01.01.2019
+01.06.2020
+01.06.2020
+01.06.2020
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
 
 Fundstelle G
 G 2018-095
+G 2022-015
+G 2022-015
+G 2022-015
 
 Nr. 880b
 
@@ -409,15 +422,30 @@ Nr. 880b
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
 21.11.2018
+04.05.2020
+04.05.2020
+04.05.2020
 
 Inkrafttreten
 01.01.2019
+01.06.2020
+01.06.2020
+01.06.2020
 
 Element
 Erlass
+§ 2 Abs. 2
+§ 4 Abs. 2
+§ 7 Abs. 1
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
 
 Fundstelle G
 G 2018-095
+G 2022-015
+G 2022-015
+G 2022-015
