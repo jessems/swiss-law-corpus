@@ -1,83 +1,189 @@
 ---
 jurisdiction: "JU"
 number: "173.441"
-title: "Directives concernant la rétribution des jeunes gens et des jeunes filles affectés, durant leurs vacances, à des travaux que leur confient certaines écoles cantonales ou d’autres services de I’Etat jurassien"
+title: "Ordonnance concernant la rétribution des employés dont l’activité ne figure pas dans la classification des fonctions"
 lang: "fr"
-version: "1981-06-09"
-source: "https://www.lexfind.ch/tolv/47492/fr"
+version: "2020-06-01"
+source: "https://www.lexfind.ch/tolv/188518/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8919"
 format: "pdf"
 ---
 
 173.441
 
-Directives
-concernant la rétribution des jeunes gens et des jeunes
-filles affectés, durant leurs vacances, à des travaux que
-leur confient certaines écoles cantonales ou d’autres
-services de I’Etat jurassien
-du 9 juin 1981
+Ordonnance
+concernant la rétribution des employés dont l’activité ne
+figure pas dans la classification des fonctions
+du 21 avril 2020
 
 Le Gouvernement de la République et Canton du Jura,
-vu l'article 4, alinéa 2, du décret du 6 décembre 1978 concernant le
-traitement des magistrats et fonctionnaires de la République et Canton
-du Jura1),
+vu l’article 8 du décret du 18 décembre 2013 sur les traitements du
+personnel de l’Etat1),
 arrête :
-Article premier Le tarif de rétribution des jeunes gens et des jeunes
-filles affectés, durant leurs vacances, à des travaux que leur confient
-certaines écoles cantonales ou d'autres services de l'Etat jurassien est
-fixé de la façon suivante :
-SALAIRE BRUT ARRETE A L’INDICE 110,9 OFIAMT
-AGE
 
-MENSUEL
+Champ
+d’application
 
-JOURNALIER
+Article premier La présente ordonnance règle la rétribution des employés
+dont l’activité ne figure pas dans l’arrêté du 5 avril 2016 fixant la
+classification des fonctions et des tâches particulières du personnel de
+l’Etat2).
 
-HORAIRE
+Terminologie
 
-16 ans
+Art. 2 Les termes utilisés dans la présente ordonnance pour désigner des
+personnes s’appliquent indifféremment aux femmes et aux hommes.
 
-Fr. 1'240.--
+Fixation
 
-Fr. 57.--
+Art. 3 1 Les rétributions sont définies dans les annexes I et II.
+2 Elles sont exprimées en salaire brut.
 
-Fr. 6.50
+Versement
 
-17 ans
+Art. 4 Les rétributions sont versées chaque mois. Demeurent réservées
+les situations particulières pour lesquelles d'autres échéances peuvent être
+appliquées.
 
-Fr. 1'468.--
+Adaptation au
+coût de la vie
 
-Fr. 68.--
+Art. 5 L’adaptation des traitements au coût de la vie arrêtée par le
+Gouvernement en application du décret sur les traitements du personnel de
+l’Etat1) n’est pas appliquée automatiquement aux rétributions définies dans
+les annexes.
 
-Fr. 7.70
+Autres éléments
+de la rétribution
 
-18 ans et plus Fr. 1'716.--
-
-Fr. 79.--
-
-Fr. 9.--
-
-Art. 2 Les rétributions ainsi définies seront adaptées à l'évolution du
-coût de la vie dans la proportion appliquée aux magistrats et
-fonctionnaires.
-Art. 3 L'indemnité de vacances et la part proportionnelle de treizième
-mois de traitement sont comprises dans le tarif ci-dessus.
+Art. 6 L’article 4, lettres b et d, du décret sur les traitements du personnel
+de l’Etat1) s’applique par analogie. Le cas échéant, les montants
+correspondants sont versés en sus.
 
 1
 
 173.441
 
-Art. 4 Les présentes directives entrent en vigueur immédiatement.
-Delémont, le 9 juin 1981
+Abrogation
+
+Art. 7 Les directives du 9 juin 1981 concernant la rétribution des jeunes
+gens et des jeunes filles affectés, durant leurs vacances, à des travaux que
+leur confient certaines écoles cantonales ou d’autres services de l’Etat
+jurassien sont abrogées.
+
+Entrée en
+vigueur
+
+Art. 8 La présente ordonnance entre en vigueur le 1er juin 2020.
+
+Delémont, le 21 avril 2020
 
 AU NOM DU GOUVERNEMENT DE LA
 REPUBLIQUE ET CANTON DU JURA
-Le président : François Mertenat
-Le chancelier : Joseph Boinay
-
-1)
-
-RSJU 173.411
+Le président : Martial Courtet
+La chancelière : Gladys Winkler Docourt
 
 2
+
+173.441
+
+Annexe I
+Rétributions mensuelles
+Les montants s’entendent pour un taux d’occupation de 100%.
+Un treizième salaire est versé en sus.
+Les vacances sont prises en nature.
+1. Apprenti
+Pré-apprentissage
+
+620 francs
+
+1ère année
+
+770 francs
+
+2ème année
+
+980 francs
+
+3ème année
+
+1’480 francs
+
+4ème année
+
+1’620 francs
+
+2. Stagiaire
+Modèle EC 3+1, pré-HEG/HES/ES,
+autres
+
+1’620 francs
+
+Universitaire/HEG/HES durant les
+études
+
+1’800 francs
+
+Universitaire post Bachelor (stage
+obligatoire)
+
+2’000 francs
+
+Universitaire post Master (stage
+obligatoire)
+
+2’200 francs
+
+3. Stagiaire HEG en emploi
+1ère année
+
+3’600 francs
+
+2ème année
+
+4’000 francs
+
+3ème année
+
+4’400 francs
+
+4ème année
+
+4’800 francs
+
+3
+
+173.441
+
+Annexe II
+Rétributions horaires
+Les montants incluent la part au treizième salaire.
+1. Personnel auxiliaire
+
+26 francs, indemnité afférente
+aux vacances comprise.
+
+2. Médecin scolaire
+
+90 francs, indemnité afférente
+aux vacances comprise.
+
+3. Jeune occupé à titre ponctuel
+
+Déterminée selon l’article 5 de
+la loi du 22 novembre 2017 sur
+le salaire minimum cantonal3),
+indemnité
+afférente
+aux
+vacances en sus.
+
+1)
+2)
+3)
+
+RSJU 173.411
+RSJU 173.411.21
+RSJU 822.41
+
+4
