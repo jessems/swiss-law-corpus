@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "121.11"
 title: "Verordnung über das St.Galler Bürgerrecht"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/185172/de"
+version: "2020-06-01"
+source: "https://www.lexfind.ch/tolv/188437/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14091"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 über das St.Galler Bürgerrecht
-vom 19. Oktober 2010 (Stand 1. Januar 2018)
+vom 19. Oktober 2010 (Stand 1. Juni 2020)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -91,8 +91,8 @@ i)* Erklärung über die Respektierung der rechtsstaatlichen Ordnung, insbesonde
 1
 
 Die gesuchstellende Person und die in die Einbürgerung einbezogenen Personen
-reichen dem Einbürgerungsrat und dem Amt für Bürgerrecht und Zivilstand auf
-Verlangen weitere Unterlagen zur Feststellung der für die Einbürgerung massgebenden Sachverhalte ein.
+reichen dem Einbürgerungsrat und dem Amt für Gemeinden und Bürgerrecht auf
+Verlangen weitere Unterlagen zur Feststellung der für die Einbürgerung massgebenden Sachverhalte ein.*
 2
 
 Art. 5
@@ -114,7 +114,7 @@ Art. 13 Abs. 1 Bst. g BRG, sGS 121.1.
 Art. 13 Abs. 1bis BRG, sGS 121.1.
 
 121.11
-Die gesuchstellende Person lässt das Personenstandsregister betreffende Änderungen, die während des Einbürgerungsverfahrens eintreten, unverzüglich beurkunden. Sie informiert den Einbürgerungsrat oder, nach Erteilung des Gemeindebürgerrechts, das Amt für Bürgerrecht und Zivilstand.
+Die gesuchstellende Person lässt das Personenstandsregister betreffende Änderungen, die während des Einbürgerungsverfahrens eintreten, unverzüglich beurkunden. Sie informiert den Einbürgerungsrat oder, nach Erteilung des Gemeindebürgerrechts, das Amt für Gemeinden und Bürgerrecht.*
 2
 
 Art. 6
@@ -129,14 +129,15 @@ Schweizern auf den Erhebungsbericht verzichten und die für die Einbürgerung
 massgebenden Sachverhalte im Einbürgerungsbeschluss festhalten.
 2
 
-Die Erhebungsberichte werden auf Verlangen des Amtes für Bürgerrecht und Zivilstand aktualisiert.
+Die Erhebungsberichte werden auf Verlangen des Amtes für Gemeinden
+und Bürgerrecht aktualisiert.*
 3
 
 Art. 7
 
 Weiterleitung der Unterlagen
 
-Der Einbürgerungsrat leitet dem Amt für Bürgerrecht und Zivilstand weiter:
+Der Einbürgerungsrat leitet dem Amt für Gemeinden und Bürgerrecht weiter:*
 a) das Einbürgerungsgesuch mit Gesuchsunterlagen;
 b) den Erhebungsbericht;
 c) eine Zusammenfassung des Einbürgerungsgesprächs;
@@ -144,16 +145,15 @@ d) den rechtskräftigen Beschluss über die Erteilung des Gemeindebürgerrechts
 mit den Akten eines allfälligen Einspracheverfahrens.
 1
 
-Das Amt für Bürgerrecht und Zivilstand kann vom Einbürgerungsrat zusätzliche
-Auskünfte einholen oder ihn mit zusätzlichen Erhebungen beauftragen.
+Das Amt für Gemeinden und Bürgerrecht kann vom Einbürgerungsrat zusätzliche Auskünfte einholen oder ihn mit zusätzlichen Erhebungen beauftragen.*
 2
 
 Art. 8
 
 Eidgenössische Einbürgerungsbewilligung
 
-Das Amt für Bürgerrecht und Zivilstand koordiniert das Verfahren mit den
-Bundesbehörden und beantragt die eidgenössische Einbürgerungsbewilligung.
+Das Amt für Gemeinden und Bürgerrecht koordiniert das Verfahren mit den
+Bundesbehörden und beantragt die eidgenössische Einbürgerungsbewilligung.*
 1
 
 Art. 8a*
@@ -161,8 +161,8 @@ Art. 8a*
 Sistierung des Einbürgerungsverfahrens
 
 Der Einbürgerungsrat oder, nach erfolgter Weiterleitung der Unterlagen nach
-Art. 7 Abs. 1 dieses Erlasses, das Amt für Bürgerrecht und Zivilstand sistiert bei
-hängigem Strafverfahren das Einbürgerungsverfahren bis zum rechtskräftigen Abschluss des Strafverfahrens.
+Art. 7 Abs. 1 dieses Erlasses, das Amt für Gemeinden und Bürgerrecht sistiert bei
+hängigem Strafverfahren das Einbürgerungsverfahren bis zum rechtskräftigen Abschluss des Strafverfahrens.*
 1
 
 8
@@ -203,7 +203,7 @@ diese mit ihrer Ehegattin oder ihrem Ehegatten, ihrer eingetragenen Partnerin
 oder ihrem eingetragenen Partner oder mit den im Zeitpunkt des Einbürgerungsbeschlusses minderjährigen Kindern eingebürgert oder aus dem Bürgerrecht entlassen wird.
 1
 
-Das Amt für Bürgerrecht und Zivilstand besorgt den Einzug der Gebühr. Es erhebt einen Kostenvorschuss.
+Das Amt für Gemeinden und Bürgerrecht besorgt den Einzug der Gebühr. Es erhebt einen Kostenvorschuss.*
 2
 
 IV. Mitteilungen
@@ -228,9 +228,9 @@ st.gallisches Bürgerrecht besitzt.
 121.11
 Art. 12
 
-Amt für Bürgerrecht und Zivilstand
+Amt für Gemeinden und Bürgerrecht*
 
-Das Amt für Bürgerrecht und Zivilstand teilt mit:
+Das Amt für Gemeinden und Bürgerrecht teilt mit:*
 a) dem Zivilstandsamt des neuen Heimatorts die Erteilung des Kantonsbürgerrechts;
 b) dem Zivilstandsamt des bisherigen Heimatorts die Entlassung aus dem Bürgerrecht;
 c) dem Zivilstandsamt des bisherigen oder neuen Heimatorts die Bürgerrechtsfeststellung.
@@ -298,9 +298,19 @@ Erlass
 Art. 3
 Art. 4, Abs. 1, g)
 Art. 4, Abs. 1, i)
+Art. 4, Abs. 2
+Art. 5, Abs. 2
+Art. 6, Abs. 3
+Art. 7, Abs. 1
+Art. 7, Abs. 2
+Art. 8, Abs. 1
 Art. 8a
+Art. 8a, Abs. 1
 Art. 10
+Art. 10, Abs. 2
 Gliederungstitel 4.1.
+Art. 12
+Art. 12, Abs. 1
 Gliederungstitel 4.2.
 Art. 12a
 
@@ -309,9 +319,19 @@ Grunderlass
 geändert
 aufgehoben
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
+geändert
 aufgehoben
+geändert
 eingefügt
+Artikeltitel geändert
+geändert
 eingefügt
 eingefügt
 
@@ -320,55 +340,66 @@ nGS-Fundstelle
 48–47
 2017-053
 2017-053
+2020-017
+2020-017
+2020-017
+2020-017
+2020-017
+2020-017
 2017-053
+2020-017
 48–47
+2020-017
 2017-053
-2017-053
-2017-053
+2020-017
 
 Erlassdatum
 19.10.2010
 11.12.2012
 05.09.2017
 05.09.2017
+24.03.2020
+24.03.2020
+24.03.2020
+24.03.2020
+24.03.2020
+24.03.2020
 05.09.2017
+24.03.2020
 11.12.2012
+24.03.2020
 05.09.2017
-05.09.2017
-05.09.2017
+24.03.2020
 
 Vollzugsbeginn
 01.01.2011
 01.01.2013
 01.01.2018
 01.01.2018
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
 01.01.2018
+01.06.2020
 01.01.2013
+01.06.2020
 01.01.2018
-01.01.2018
-01.01.2018
+01.06.2020
 
-Änderungstyp
-Grunderlass
-geändert
-aufgehoben
-aufgehoben
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
+2020-017
+2017-053
+2017-053
 
-nGS-Fundstelle
-45–82
-48–47
-48–47
-2017-053
-2017-053
-2017-053
-2017-053
-2017-053
-2017-053
+24.03.2020
+05.09.2017
+05.09.2017
+
+01.06.2020
+01.01.2018
+01.01.2018
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -381,6 +412,12 @@ Erlassdatum
 05.09.2017
 05.09.2017
 05.09.2017
+24.03.2020
+24.03.2020
+24.03.2020
+24.03.2020
+24.03.2020
+24.03.2020
 
 6
 
@@ -394,6 +431,12 @@ Vollzugsbeginn
 01.01.2018
 01.01.2018
 01.01.2018
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
 
 Bestimmung
 Erlass
@@ -405,6 +448,82 @@ Art. 8a
 Gliederungstitel 4.1.
 Gliederungstitel 4.2.
 Art. 12a
+Art. 4, Abs. 2
+Art. 5, Abs. 2
+Art. 6, Abs. 3
+Art. 7, Abs. 1
+Art. 7, Abs. 2
+Art. 8, Abs. 1
+
+Änderungstyp
+Grunderlass
+geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+nGS-Fundstelle
+45–82
+48–47
+48–47
+2017-053
+2017-053
+2017-053
+2017-053
+2017-053
+2017-053
+2020-017
+2020-017
+2020-017
+2020-017
+2020-017
+2020-017
+
+121.11
+Erlassdatum
+24.03.2020
+24.03.2020
+24.03.2020
+
+Vollzugsbeginn
+01.06.2020
+01.06.2020
+01.06.2020
+
+Bestimmung
+Art. 8a, Abs. 1
+Art. 10, Abs. 2
+Art. 12
+
+24.03.2020
+
+01.06.2020
+
+Art. 12, Abs. 1
+
+Änderungstyp
+geändert
+geändert
+Artikeltitel geändert
+geändert
+
+nGS-Fundstelle
+2020-017
+2020-017
+2020-017
+2020-017
+
+7
 
 121.11
 Anhang
