@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "800a"
 title: "Spitalgesetz"
 lang: "de"
-version: "2019-07-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/800a/versions/3412/show_as_json"
+version: "2020-06-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/800a/versions/3577/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11625"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Spitalgesetz
 
-vom 11.09.2006 (Stand 01.07.2019)
+vom 11.09.2006 (Stand 01.06.2020)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -28,7 +28,7 @@ beschliesst:
 <sup>1</sup> Dieses Gesetz bezweckt,
 
 - a. die Gewährleistung einer wirksamen, zweckmässigen und wirtschaftlichen Spitalversorgung für die Kantonseinwohnerinnen und -einwohner,
-- b. die Verselbständigung der kantonalen Spitäler.
+- b. \* die Umwandlung der kantonalen Spitäler in Aktiengesellschaften.
 
 ###### § 2 \* Spitalversorgung
 
@@ -178,41 +178,53 @@ beschliesst:
 
 ## 3.1 Allgemeines
 
-###### § 7 Rechtsform, Leistungsangebot und Betriebsstandorte
+###### § 7 Umwandlung \*
 
-<sup>1</sup> Die kantonalen Spitäler werden unter der Bezeichnung «Luzerner Kantonsspital» und «Luzerner Psychiatrie» in zwei öffentlich-rechtlichen Anstalten mit eigener Rechtspersönlichkeit (im Folgenden Unternehmen genannt) zusammengefasst.
+<sup>1</sup> Die selbständigen öffentlich-rechtlichen Anstalten «Luzerner Kantonsspital» und «Luzerner Psychiatrie» werden gemäss den Artikeln 99 ff. des Fusionsgesetzes vom 3. Oktober 2003[^8] in je eine gemeinnützige Aktiengesellschaft gemäss den Artikeln 620 ff. des Schweizerischen Obligationenrechts (OR) vom 30. März 1911[^9] unter der Firma «Luzerner Kantonsspital AG» mit Sitz in Luzern und unter der Firma «Luzerner Psychiatrie AG» mit Sitz in Pfaffnau (im Folgenden Unternehmen genannt) umgewandelt. \*
 
-<sup>2</sup> Das «Luzerner Kantonsspital» mit Sitz in Luzern bietet Leistungen der Akut- und Rehabilitationsmedizin an. Die «Luzerner Psychiatrie» mit Sitz in St. Urban (Gemeinde Pfaffnau) bietet Leistungen der Psychiatrie an.
+<sup>2</sup> Auf den Zeitpunkt der Umwandlung gehen die Rechte und Pflichten der Anstalten, insbesondere die bestehenden Arbeitsverhältnisse, auf die jeweilige Aktiengesellschaft über. Das im Umwandlungszeitpunkt ausgewiesene Dotationskapital der Anstalten wird in voll liberiertes Aktienkapital umgewandelt. \*
 
-<sup>3</sup> Der Kantonsrat[^8] beschliesst die Errichtung neuer und die Aufhebung bestehender Spitalbetriebe durch Dekret.
+<sup>3</sup> Der Regierungsrat trifft die notwendigen Vorkehrungen für die Umwandlung. Insbesondere wählt er den Präsidenten oder die Präsidentin und die übrigen Mitglieder des ersten Verwaltungsrates, bestimmt die erste Revisionsstelle und beschliesst die ersten Statuten. Diese bedürfen der Genehmigung durch den Kantonsrat. \*
 
-<sup>4</sup> Die Unternehmen können ambulante Leistungen ausserhalb der Spitalbetriebe anbieten.
+<sup>4</sup> … \*
 
-###### § 8 \* Grundauftrag
+###### § 8 \* Zweck \*
 
-<sup>1</sup> Die Unternehmen stellen im Rahmen der Leistungsaufträge und -vereinbarungen für die Kantonseinwohnerinnen und -einwohner die Spitalversorgung gemäss § 2 wirksam, zweckmässig und wirtschaftlich sicher. Vorbehalten bleibt die Sicherstellung der Spitalversorgung durch andere Spitäler gestützt auf § 4a Absatz 1.
+<sup>1</sup> Die Unternehmen stellen im Rahmen der Leistungsaufträge und -vereinbarungen des Kantons Luzern für alle Kantonseinwohnerinnen und -einwohner die Spitalversorgung gemäss § 2 wirksam, zweckmässig und wirtschaftlich sicher. \*
+
+<sup>2</sup> Die Luzerner Kantonsspital AG bietet Leistungen der Akut- und der Rehabilitationsmedizin mit Spitalbetrieben in Luzern, Montana, Sursee und Wolhusen an, die Luzerner Psychiatrie AG Leistungen der Psychiatrie mit Spitalbetrieben in Luzern, Kriens und St. Urban (Gemeinde Pfaffnau). \*
+
+<sup>3</sup> Sie können \*
+
+- a. alle Tätigkeiten ausüben, die geeignet sind, ihren Zweck zu fördern, oder die mit diesem Zweck zusammenhängen; insbesondere können sie ambulante Leistungen ausserhalb der Spitalbetriebe anbieten,
+- b. im Rahmen des Gesellschaftszwecks Zweigniederlassungen und Tochtergesellschaften errichten und betreiben und sich an anderen Unternehmen beteiligen,
+- c. im Rahmen des Gesellschaftszwecks Mittel am Kredit- und Kapitalmarkt aufnehmen sowie Grundstücke erwerben, belasten und veräussern.
+
+###### § 8a \* Aktionärsrechte des Kantons
+
+<sup>1</sup> Der Kanton Luzern ist alleiniger Aktionär der Unternehmen.
+
+<sup>2</sup> Der Regierungsrat übt die Aktionärsrechte des Kantons aus. Ein Mitglied des Regierungsrates kann den Verwaltungsräten der Unternehmen angehören, jedoch nicht als Präsident oder Präsidentin.
+
+<sup>3</sup> Beschlüsse über die Änderung der Statuten bedürfen vor ihrer Verabschiedung in der Generalversammlung der Zustimmung des Kantonsrates. Vorbehalten bleiben Änderungen, die einer Änderung dieses Gesetzes bedürfen.
+
+<sup>4</sup> Der Regierungsrat sorgt dafür, dass die Unternehmen an Spitalbetrieben gemäss § 8 Absatz 2, die in selbständige Tochtergesellschaften ausgelagert werden, eine Beteiligung von 100 Prozent halten. Ausnahmen für einzelne Bereiche dieser Spitalbetriebe kann der Regierungsrat zulassen, sofern dies der Versorgungssicherheit dient oder zu einer höheren Qualität oder besseren Wirtschaftlichkeit der Versorgung beiträgt. Er konsultiert dazu vorgängig die zuständige Kommission.
 
 ###### § 9 \* …
 
 ###### § 10 \* …
 
-###### § 11 Unternehmerische Tätigkeit
+###### § 11 \* …
 
-<sup>1</sup> Die Unternehmen sind in ihrer unternehmerischen Tätigkeit frei, soweit damit die Bestimmungen dieses Gesetzes sowie die Erfüllung der Leistungsaufträge und ‑vereinbarungen nach den §§ 5 und 5a nicht beeinträchtigt werden. \*
+## 3.2 Kantonale Behörden \*
 
-<sup>2</sup> Sie können im Spitalbereich gewerbliche Leistungen an Dritte erbringen, mit Dritten zusammenarbeiten und gemeinsame Dienstleistungsbetriebe führen, einzelne Betriebsbereiche in rechtlich eigenständige Einheiten überführen sowie sich an anderen Unternehmen beteiligen.
-
-<sup>3</sup> Die Überführung einzelner Betriebsbereiche in rechtlich eigenständige Einheiten und die Beteiligung an anderen Unternehmen bedürfen der Genehmigung des Regierungsrates.
-
-## 3.2 Organisation
-
-### 3.2.1 Kantonale Behörden
+### 3.2.1 … \*
 
 ###### § 12 Kantonsrat
 
 <sup>1</sup> Der Kantonsrat
 
-- a. setzt durch Kantonsratsbeschluss[^9] das Dotationskapital der Unternehmen fest,
+- a. \* genehmigt die ersten Statuten der Unternehmen sowie Statutenänderungen,
 - b. \* …
 - c. genehmigt die Eigentumsübertragung der Spitalbauten an die Unternehmen,
 - d. nimmt die Geschäftsberichte der Unternehmen zur Kenntnis,
@@ -224,15 +236,15 @@ beschliesst:
 
 - a. \* …
 - b. \* …
-- c. \* stellt dem Kantonsrat Antrag zur Festsetzung des Dotationskapitals,
+- c. \* übt die Aktionärsrechte des Kantons aus,
 - d. schliesst mit den Unternehmen die Verträge zur Eigentumsübertragung der Spitalbauten ab,
-- e. genehmigt die Überführung einzelner Betriebsbereiche in rechtlich eigenständige Einheiten und die Beteiligung an anderen Unternehmen,
-- f. \* genehmigt die Jahresrechnung der Unternehmen und beschliesst über die Verteilung von Gewinnen und die Tragung von Verlusten der Unternehmen,
-- g. wählt den Präsidenten oder die Präsidentin sowie die weiteren Mitglieder der Spitalräte und legt deren Entschädigung fest,
-- h. spricht die Entlastung der Spitalräte aus,
-- i. wählt die Revisionsstelle,
+- e. \* …
+- f. \* …
+- g. \* …
+- h. \* …
+- i. \* …
 - j. \* …
-- k. \* unterbreitet dem Kantonsrat jährlich die Finanz- und Entwicklungspläne und die rollende Investitionsplanung der Unternehmen zur Kenntnisnahme.
+- k. \* unterbreitet dem Kantonsrat jährlich die Geschäftsberichte, die Finanz- und Entwicklungspläne und die rollende Investitionsplanung der Unternehmen zur Kenntnisnahme.
 
 ###### § 14 \* Gesundheits- und Sozialdepartement
 
@@ -240,120 +252,45 @@ beschliesst:
 
 <sup>2</sup> Es erfüllt alle Aufgaben im Zusammenhang mit den Leistungen, die der Kanton bei den Unternehmen einkauft, soweit die Gesetzgebung nicht ausdrücklich etwas anderes bestimmt.
 
-###### § 15 Revisionsstelle
+<sup>3</sup> Eine Vertretung des Gesundheits- und Sozialdepartementes nimmt in der Regel an den Sitzungen der Verwaltungsräte der Unternehmen mit beratender Stimme teil. Das Recht, Anträge zu stellen, steht ihr nicht zu. \*
 
-<sup>1</sup> Die Revisionsstelle kann aus einer oder mehreren Personen bestehen. Es kann eine externe Revisionsstelle oder die Finanzkontrolle gewählt werden.
+###### § 15 \* …
 
-<sup>2</sup> Die Revisionsstelle prüft, ob die Buchführung und die Jahresrechnungen den gesetzlichen Anforderungen entsprechen. Die Spitalräte übergeben der Revisionsstelle alle erforderlichen Unterlagen und erteilen die benötigten Auskünfte, auf Verlangen auch schriftlich.
+### 3.2.2 … \*
 
-<sup>3</sup> Die Revisionsstelle erstattet dem Regierungsrat Bericht über die Prüfung der Jahresrechnungen und die Einhaltung der gesetzlichen Vorschriften. Sie empfiehlt Abnahme mit oder ohne Einschränkungen oder Rückweisung der Jahresrechnungen.
+#### 3.2.2.1 … \*
 
-### 3.2.2 Organe
+###### § 16 \* …
 
-#### 3.2.2.1 Spitalrat
+###### § 17 \* …
 
-###### § 16 Funktion und Aufgaben
+#### 3.2.2.2 … \*
 
-<sup>1</sup> Jedes Unternehmen verfügt über einen Spitalrat.
+###### § 18 \* …
 
-<sup>2</sup> Der Spitalrat ist das oberste Organ des Unternehmens und verantwortlich für die strategische Unternehmensführung. Der Spitalrat
+## 3.3 Controlling \*
 
-- a. \* wird zum Leistungsauftrag angehört,
-- b. \* schliesst mit dem Gesundheits- und Sozialdepartement die Leistungsvereinbarungen ab,
-- c. \* bringt dem Gesundheits- und Sozialdepartement das Jahresbudget zur Kenntnis,
-- d. \* unterbreitet dem Gesundheits- und Sozialdepartement den Finanz- und Entwicklungsplan zur Abstimmung mit dem Aufgaben- und Finanzplan des Kantons sowie die rollende Investitionsplanung,
-- e. \* stellt dem Regierungsrat Antrag zur Höhe und zum Bezug des Dotationskapitals,
-- f. erstellt den Geschäftsbericht,
-- g. erlässt die notwendigen Reglemente, wie das Spitalreglement, das Patientenreglement, das Personalreglement, das Finanzreglement und das Tarifreglement,
-- h. wählt den Direktor oder die Direktorin und übt die Aufsicht über diese aus,
-- i. wählt die Chefärztinnen und -ärzte auf Antrag des Direktors oder der Direktorin,
-- j. entscheidet über Beschwerden gegen Entscheide des Direktors oder der Direktorin,
-- k. regelt die erstinstanzlichen Entscheidbefugnisse der Organe und Organisationseinheiten des Unternehmens,
-- l. erstattet dem Gesundheits- und Sozialdepartement im Rahmen des Controllings Bericht,
-- m. \* stellt dem Regierungsrat Antrag zur Verteilung der Gewinne und zur Tragung der Verluste.
-
-<sup>3</sup> Der Spitalrat kann die Vorbereitung und die Ausführung seiner Beschlüsse und die Überwachung von Geschäften Ausschüssen oder einzelnen Mitgliedern zuweisen. Er sorgt für eine angemessene Berichterstattung an seine Mitglieder.
-
-<sup>4</sup> Die Reglemente des Spitalrates sind in der Gesetzessammlung des Kantons Luzern zu veröffentlichen.
-
-###### § 17 Zusammensetzung
-
-<sup>1</sup> Der Spitalrat besteht aus fünf bis neun Mitgliedern. Wählbar sind Persönlichkeiten mit Erfahrung im Gesundheitswesen, in der Wirtschaft und in der Politik. Ein Mitglied kann dem Regierungsrat angehören.
-
-<sup>2</sup> Die Amtsdauer beträgt zwei Jahre. Die Wiederwahl ist möglich. \*
-
-<sup>3</sup> Der Direktor oder die Direktorin und eine Vertretung des Gesundheits- und Sozialdepartementes nehmen in der Regel an den Sitzungen des Spitalrates mit beratender Stimme teil. Sie haben das Recht, Anträge zu stellen.
-
-<sup>4</sup> Der Regierungsrat regelt das Nähere, insbesondere die Einzelheiten der Wahl und die Abberufung, durch Verordnung.
-
-#### 3.2.2.2 Direktor oder Direktorin
-
-###### § 18 Funktion und Aufgaben
-
-<sup>1</sup> Jedes Unternehmen verfügt über einen Direktor oder eine Direktorin.
-
-<sup>2</sup> Der Direktor oder die Direktorin übernimmt die operative und betriebliche Leitung und vertritt das Unternehmen nach aussen. Der Direktor oder die Direktorin
-
-- a. stellt die Betriebsführung nach anerkannten betriebswirtschaftlichen Grundsätzen sicher,
-- b. schliesst nach Rücksprache mit dem Gesundheits- und Sozialdepartement Tarifverträge ab,
-- c. wählt die Co-Chefärztinnen und Co-Chefärzte sowie die Leitenden Ärztinnen und Ärzte,
-- d. führt alle weiteren Geschäfte, die keinem anderen Organ übertragen sind.
-
-<sup>3</sup> Im Übrigen richtet sich die Geschäftsführung nach den Reglementen des Spitalrates.
-
-## 3.3 Betriebsführung und -organisation, Controlling
-
-###### § 19 Betriebsführung und -organisation
-
-<sup>1</sup> Die Unternehmen sind im Rahmen dieses Gesetzes in ihrer Betriebsführung und ‑organisation frei.
-
-<sup>2</sup> Sie sind nach anerkannten betriebswirtschaftlichen Grundsätzen zu führen.
+###### § 19 \* …
 
 ###### § 20 \* Beteiligungscontrolling
 
 <sup>1</sup> Die Unternehmen sind verpflichtet, dem Gesundheits- und Sozialdepartement alle für das Beteiligungscontrolling erforderlichen Unterlagen bereitzustellen. Die Einzelheiten sind im Leistungsauftrag oder in der Leistungsvereinbarung zu regeln.
 
-## 3.4 Finanzierung
+## 3.4 … \*
 
-###### § 21 Dotationskapital
+###### § 21 \* …
 
-<sup>1</sup> Der Kanton stellt jedem Unternehmen ein Dotationskapital zur Verfügung. Dieses kann aus Bar- und Sacheinlagen bestehen. Der Regierungsrat kann im Leistungsauftrag eine Verzinsung des Dotationskapitals vorsehen. \*
+###### § 22 \* …
 
-<sup>2</sup> Der Kantonsrat legt fest, wie viel Dotationskapital jedem Unternehmen auf den Zeitpunkt der Verselbständigung in bar zur Verfügung gestellt wird. Bei ausgewiesenem Bedarf kann der Kantonsrat später weiteres Dotationskapital in bar zur Verfügung stellen. Vorbehalten bleibt § 28 Absatz 3.
+###### § 23 \* …
 
-<sup>3</sup> Die Unternehmen können die Bareinlage ganz oder teilweise beziehen.
+###### § 24 \* …
 
-###### § 22 Finanzierung der Leistungen
+###### § 24a \* …
 
-<sup>1</sup> Die Unternehmen finanzieren ihre Leistungen namentlich mit
+## 3.5 Finanz- und Entwicklungsplan \*
 
-- a. den Vergütungen der Patientinnen und Patienten, der Versicherer sowie anderer Kantone,
-- b. den Einnahmen aus Dienstleistungen für Dritte,
-- c. Eigenleistungen,
-- d. Fremdmitteln,
-- e. \* den Abgeltungen des Kantons für stationäre und für gemeinwirtschaftliche Leistungen gemäss den §§ 6c und 6d.
-
-###### § 23 Tarife
-
-<sup>1</sup> Die Leistungen der Unternehmen an Patientinnen und Patienten sowie an Dritte sind kostenpflichtig.
-
-<sup>2</sup> Vorbehalten bleiben die Bestimmungen des Sozialversicherungsrechts.
-
-###### § 24 \* Pflichtreserven
-
-<sup>1</sup> Die Unternehmen weisen mindestens einen Fünftel des Betriebsgewinns der Pflichtreserve zu, bis diese einen Fünftel des Dotationskapitals erreicht.
-
-<sup>2</sup> Die Pflichtreserve dient der Deckung von Verlusten und für Massnahmen, die geeignet sind, die Folgen schlechten Geschäftsganges zu mildern.
-
-###### § 24a \* Gewinnverteilung und Verlusttragung
-
-<sup>1</sup> Der Regierungsrat beschliesst mit der Genehmigung der Jahresrechnungen über die Verteilung der Gewinne und die Tragung der Verluste der Unternehmen.
-
-## 3.5 Finanzhaushalt und Rechnungsführung
-
-###### § 25 Finanzhaushalt
-
-<sup>1</sup> Der Finanzhaushalt ist nach anerkannten Grundsätzen zu führen. Die Einzelheiten sind im Finanzreglement zu regeln.
+###### § 25 \* …
 
 ###### § 26 Finanz- und Entwicklungsplan
 
@@ -361,35 +298,21 @@ beschliesst:
 
 <sup>2</sup> Die Unternehmen bringen dem Gesundheits- und Sozialdepartement ihre Finanz- und Entwicklungspläne rechtzeitig zur Kenntnis. Diese dienen als Grundlage für den Aufgaben- und Finanzplan des Kantons. \*
 
-###### § 27 Geschäftsbericht
-
-<sup>1</sup> Die Unternehmen erstellen für jedes Jahr einen Geschäftsbericht mit Jahresrechnung und Jahresbericht.
-
-<sup>2</sup> Die Jahresrechnung umfasst
-
-- a. die Bilanz,
-- b. die Erfolgsrechnung,
-- c. die Mittelflussrechnung,
-- d. einen Bericht über den Geschäftsverlauf,
-- e. einen Anhang, bestehend aus den Rechnungslegungsgrundsätzen und zusätzlichen Erläuterungen.
+###### § 27 \* …
 
 ## 3.6 Spitalbauten und Betriebseinrichtungen
 
 ###### § 28 Spitalbauten
 
-<sup>1</sup> Der Kanton bleibt Eigentümer der Spitalbauten. Er stellt sie den Unternehmen gegen Bezahlung eines angemessenen Mietzinses zur Verfügung.
+<sup>1</sup> … \*
 
 <sup>2</sup> ... \*
 
-<sup>3</sup> Der Regierungsrat kann den Unternehmen die Spitalbauten als Sacheinlage im Sinn von § 21 Absatz 1 zu Eigentum übertragen. Die Übertragung bedarf der Genehmigung des Kantonsrates. In diesem Fall sind Neu-, Um- und Erweiterungsbauten sowie die notwendigen Unterhaltsarbeiten Sache der Unternehmen.
+<sup>3</sup> Der Regierungsrat kann den Unternehmen mit Genehmigung des Kantonsrates das Eigentum an den Spitalbauten als Sacheinlage übertragen. Die Bewertung erfolgt nach anerkannten Bewertungsgrundsätzen. Bei den übertragenen Spitalbauten sind Neu-, Um- und Erweiterungsbauten sowie die notwendigen Unterhaltsarbeiten Sache der Unternehmen. \*
 
-<sup>4</sup> Für nicht zu Eigentum übertragene Spitalbauten erstellt der Kanton im Rahmen der verfügbaren Kredite und unter Berücksichtigung der verfassungsmässigen Finanzkompetenzen Neu-, Um- und Erweiterungsbauten und führt die notwendigen Unterhaltsarbeiten durch. Die Unternehmen haben ein Antragsrecht. \*
+<sup>4</sup> Nicht zu Eigentum übertragene Spitalbauten stellt der Kanton den Unternehmen gegen Bezahlung eines angemessenen Mietzinses zur Verfügung. Er erstellt im Rahmen der verfügbaren Kredite und unter Berücksichtigung der verfassungsmässigen Finanzkompetenzen Neu-, Um- und Erweiterungsbauten und führt die notwendigen Unterhaltsarbeiten durch. Die Unternehmen haben ein Antragsrecht. \*
 
-###### § 29 Betriebseinrichtungen
-
-<sup>1</sup> Die Betriebseinrichtungen der heutigen Spitäler gehen mit dem Inkrafttreten dieses Gesetzes als Sacheinlage im Sinn von § 21 Absatz 1 in das Eigentum der Unternehmen über.
-
-<sup>2</sup> Ersatz- und Neuinvestitionen sowie der Unterhalt der Betriebseinrichtungen sind Sache der Unternehmen.
+###### § 29 \* …
 
 ###### § 29a \* Investitionsplanung
 
@@ -403,23 +326,23 @@ beschliesst:
 
 ###### § 30
 
-<sup>1</sup> Für das Personal der Unternehmen gilt das Gesetz über das öffentlich-rechtliche Arbeitsverhältnis (Personalgesetz) vom 26. Juni 2001[^10] mit Ausnahme der §§ 3, 42, 43 und 69. Die §§ 31–36 und 60 sind sinngemäss anwendbar.
+<sup>1</sup> Das Arbeitsverhältnis des Personals ist privatrechtlicher Natur. \*
 
-<sup>2</sup> Soweit das Personalgesetz[^11] gilt, kann der Spitalrat in einem Personalreglement aus betrieblichen Gründen hinsichtlich des Besoldungsanspruchs, der Arbeitszeit, der Ferien, der beruflichen Vorsorge sowie der Beendigung des Arbeitsverhältnisses davon abweichen. Er kann in besonderen Fällen die Begründung des Arbeitsverhältnisses mit zivilrechtlichem Vertrag vorsehen.
+<sup>2</sup> Die Unternehmen versichern ihr Personal und jenes von in selbständige Tochtergesellschaften ausgegliederten Betriebsbereichen bei der Luzerner Pensionskasse im Sinn des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) vom 25. Juni 1982[^10] gegen die wirtschaftlichen Folgen von Alter, Invalidität und Tod. Sie können das Personal von eingegliederten Organisationen, an denen sie beteiligt sind, sowie in besonderen Fällen klar umschriebene Gruppen von Angestellten bei einer anderen Vorsorgeeinrichtung versichern. \*
 
-<sup>3</sup> Das zuständige Organ kann den Kaderärztinnen und -ärzten bewilligen, in angemessenem Umfang im Namen und auf Rechnung des Unternehmens privatärztlich tätig zu sein.
+<sup>3</sup> … \*
 
-## 3.8 Rechtsbeziehungen, Haftung und Rechtsschutz
+## 3.8 Rechtsbeziehungen und Haftung \*
 
 ###### § 31 Allgemeines
 
-<sup>1</sup> Die Rechtsbeziehungen zwischen den Unternehmen und Dritten richten sich nach der Gesundheits- und Spitalgesetzgebung.
+<sup>1</sup> Die Rechtsbeziehungen zwischen den Unternehmen und Dritten richten sich nach den Bestimmungen des Privatrechts. \*
 
-<sup>2</sup> Kann der Gesundheits- und Spitalgesetzgebung keine Regelung entnommen werden, sind die Bestimmungen des Privatrechts anzuwenden.
+<sup>2</sup> … \*
 
 ###### § 32 Rechtsstellung der Patientinnen und Patienten
 
-<sup>1</sup> Das Rechtsverhältnis zwischen den Patientinnen und Patienten und den Unternehmen ist öffentlich-rechtlich.
+<sup>1</sup> Das Rechtsverhältnis zwischen den Patientinnen und Patienten und den Unternehmen ist privatrechtlicher Natur. \*
 
 <sup>2</sup> Die Unternehmen sorgen für einen hinreichenden Schutz der Patientenrechte. Namentlich sind die Aufklärungspflicht, das Selbstbestimmungsrecht und das Einsichtsrecht in die eigene Krankengeschichte zu beachten. Die Unternehmen regeln die Rechte und Pflichten ihrer Patientinnen und Patienten in ihren Patientenreglementen.
 
@@ -438,61 +361,55 @@ beschliesst:
 
 <sup>3</sup> Die Herausgabe nach Absatz 2a kann mit Rücksicht auf schutzwürdige Interessen Dritter eingeschränkt werden.
 
-<sup>4</sup> Die Benutzung der archivierten Behandlungsdokumentationen richtet sich nach den Bestimmungen des Archivgesetzes vom 18. Juni 2003[^12].
+<sup>4</sup> Die Benutzung der archivierten Behandlungsdokumentationen richtet sich nach den Bestimmungen des Archivgesetzes vom 18. Juni 2003[^11].
 
 <sup>5</sup> Die Luzerner Psychiatrie vernichtet Behandlungsdokumentationen nach Ablauf der Aufbewahrungsfrist, wenn sie weder im Staatsarchiv archiviert noch herausgegeben werden.
 
 ###### § 33 Haftung
 
-<sup>1</sup> Die Haftung der Unternehmen und ihres Personals richtet sich nach dem Haftungsgesetz vom 13. September 1988[^13]. Dabei sind Forderungen nach Schadenersatz und Rückgriff aus rechtswidriger Schädigung von Patientinnen und Patienten innert fünf Jahren geltend zu machen.
+<sup>1</sup> Die Haftung der Unternehmen, ihrer Organe und ihres Personals richtet sich nach den Bestimmungen des Privatrechts. \*
 
-<sup>2</sup> Die Unternehmen haften für ihre Verbindlichkeiten ausschliesslich mit dem eigenen Vermögen. Sie schliessen entsprechend der Art und des Umfangs der Risiken eine Haftpflichtversicherung ab.
+<sup>2</sup> … \*
 
-<sup>3</sup> Die Mitglieder des Spitalrates haften dem Unternehmen für den Schaden, den sie durch absichtliche oder fahrlässige Verletzung ihrer Pflichten verursachen. Ansprüche sind vom Regierungsrat im Klageverfahren gemäss dem Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972[^14] geltend zu machen.
+<sup>3</sup> … \*
 
-###### § 34 Rechtsschutz
-
-<sup>1</sup> Entscheide des Direktors oder der Direktorin können beim Spitalrat mit Verwaltungsbeschwerde angefochten werden.
-
-<sup>2</sup> Entscheide des Spitalrates können beim Kantonsgericht[^15] mit Verwaltungsgerichtsbeschwerde angefochten werden.
-
-<sup>3</sup> Im Übrigen gilt das Gesetz über die Verwaltungsrechtspflege.
+###### § 34 \* …
 
 # 4 Schlussbestimmungen
 
 ###### § 35 \* …
 
-###### § 36 Übergangsregelungen
+###### § 36 Übergangsbestimmung zur Änderung vom 27. Januar 2020 \*
 
-<sup>1</sup> Mit Inkrafttreten dieses Gesetzes
+<sup>1</sup> Die Sozialpartner unterbreiten dem Personal der Unternehmen innert zwei Jahren seit Inkrafttreten der Änderung vom 27. Januar 2020 den Entwurf eines Gesamtarbeitsvertrages zur Urabstimmung, der mindestens den bisherigen Anstellungsbedingungen entspricht. \*
 
-- a. führen die Unternehmen die Betriebe weiter,
-- b. gehen die Rechte und Pflichten des Kantons in Bezug auf die kantonalen Spitäler auf die jeweiligen Unternehmen über; vorbehalten bleibt das Eigentum an den Spitalbauten gemäss § 28 Absatz 1.
+- a. \* …
+- b. \* …
 
-<sup>2</sup> Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes legt der Regierungsrat für jedes Unternehmen eine Eröffnungsbilanz fest und wählt die Spitalräte.
+<sup>2</sup> … \*
 
-<sup>3</sup> Über Verwaltungsbeschwerden, die im Zeitpunkt des Inkrafttretens dieses Gesetzes hängig sind, entscheidet der jeweils zuständige Spitalrat.
+<sup>3</sup> … \*
 
 ###### § 37 Aufhebung von Bestimmungen
 
-<sup>1</sup> Die §§ 62–66 sowie 74 des Gesundheitsgesetzes vom 29. Juni 1981[^16] werden aufgehoben.
+<sup>1</sup> Die §§ 62–66 sowie 74 des Gesundheitsgesetzes vom 29. Juni 1981[^12] werden aufgehoben.
 
 ###### § 38 Änderung von Erlassen
 
-<sup>1</sup> Folgende Erlasse werden gemäss Anhang[^17] geändert:
+<sup>1</sup> Folgende Erlasse werden gemäss Anhang[^13] geändert:
 
-- a. Personalgesetz vom 26. Juni 2001[^18],
-- b. Finanzhaushaltgesetz vom 13. September 1977[^19].
+- a. Personalgesetz vom 26. Juni 2001[^14],
+- b. Finanzhaushaltgesetz vom 13. September 1977[^15].
 
 ###### § 39 Weitergeltendes Recht
 
-<sup>1</sup> Bis zum Erlass neuer Regelungen gelten die bisherigen Verordnungen und Reglemente, soweit sie diesem Gesetz nicht widersprechen.
+<sup>1</sup> Bis zum Zeitpunkt der Umwandlung der selbständigen öffentlich-rechtlichen Anstalten «Luzerner Kantonsspital» und «Luzerner Psychiatrie» in Aktiengesellschaften gelten jeweils die bisherigen Regelungen weiter. \*
 
 ###### § 40 Inkrafttreten
 
-<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten.[^20]
+<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten.[^16]
 
-<sup>2</sup> Das Gesetz unterliegt der Volksabstimmung.[^21]
+<sup>2</sup> Das Gesetz unterliegt der Volksabstimmung.[^17]
 
 K 2006 2129 | G 2007 95
 
@@ -501,6 +418,7 @@ K 2006 2129 | G 2007 95
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 11.09.2006 | 01.07.2007 | Erstfassung | K 2006 2129 \| G 2007 95 |
+| § 1 Abs. 1, b. | 27.01.2020 | 01.06.2020 | geändert | G 2020-032 |
 | § 2 | 12.09.2011 | 01.01.2012 | geändert | G 2011 290 |
 | § 3 | 12.09.2011 | 01.01.2012 | geändert | G 2011 290 |
 | Titel 2 | 12.09.2011 | 01.01.2012 | eingefügt | G 2011 290 |
@@ -524,37 +442,99 @@ K 2006 2129 | G 2007 95
 | § 6h | 12.09.2011 | 01.01.2012 | eingefügt | G 2011 290 |
 | § 6i | 12.09.2011 | 01.01.2012 | eingefügt | G 2011 290 |
 | § 6j | 12.09.2011 | 01.01.2012 | eingefügt | G 2011 290 |
+| § 7 | 27.01.2020 | 01.06.2020 | Titel geändert | G 2020-032 |
+| § 7 Abs. 1 | 27.01.2020 | 01.06.2020 | geändert | G 2020-032 |
+| § 7 Abs. 2 | 27.01.2020 | 01.06.2020 | geändert | G 2020-032 |
+| § 7 Abs. 3 | 27.01.2020 | 01.06.2020 | geändert | G 2020-032 |
+| § 7 Abs. 4 | 27.01.2020 | 01.06.2020 | aufgehoben | G 2020-032 |
 | § 8 | 12.09.2011 | 01.01.2012 | geändert | G 2011 290 |
+| § 8 | 27.01.2020 | 01.06.2020 | Titel geändert | G 2020-032 |
+| § 8 Abs. 1 | 27.01.2020 | 01.06.2020 | geändert | G 2020-032 |
+| § 8 Abs. 2 | 27.01.2020 | 01.06.2020 | eingefügt | G 2020-032 |
+| § 8 Abs. 3 | 27.01.2020 | 01.06.2020 | eingefügt | G 2020-032 |
+| § 8a | 27.01.2020 | 01.06.2020 | eingefügt | G 2020-032 |
 | § 9 | 12.09.2011 | 01.01.2012 | aufgehoben | G 2011 290 |
 | § 10 | 12.09.2011 | 01.01.2012 | aufgehoben | G 2011 290 |
+| § 11 | 27.01.2020 | 01.06.2020 | aufgehoben | G 2020-032 |
 | § 11 Abs. 1 | 12.09.2011 | 01.01.2012 | geändert | G 2011 290 |
+| Titel 3.2 | 27.01.2020 | 01.06.2020 | geändert | G 2020-032 |
+| Titel 3.2.1 | 27.01.2020 | 01.06.2020 | aufgehoben | G 2020-032 |
+| § 12 Abs. 1, a. | 27.01.2020 | 01.06.2020 | geändert | G 2020-032 |
 | § 12 Abs. 1, b. | 12.09.2011 | 01.01.2012 | aufgehoben | G 2011 290 |
 | § 12 Abs. 1, e. | 12.09.2011 | 01.01.2012 | eingefügt | G 2011 290 |
 | § 13 Abs. 1, a. | 12.09.2011 | 01.01.2012 | aufgehoben | G 2011 290 |
 | § 13 Abs. 1, b. | 12.09.2011 | 01.01.2012 | aufgehoben | G 2011 290 |
 | § 13 Abs. 1, c. | 12.09.2011 | 01.01.2012 | geändert | G 2011 290 |
+| § 13 Abs. 1, c. | 27.01.2020 | 01.06.2020 | geändert | G 2020-032 |
+| § 13 Abs. 1, e. | 27.01.2020 | 01.06.2020 | aufgehoben | G 2020-032 |
 | § 13 Abs. 1, f. | 12.09.2011 | 01.01.2012 | geändert | G 2011 290 |
+| § 13 Abs. 1, f. | 27.01.2020 | 01.06.2020 | aufgehoben | G 2020-032 |
+| § 13 Abs. 1, g. | 27.01.2020 | 01.06.2020 | aufgehoben | G 2020-032 |
+| § 13 Abs. 1, h. | 27.01.2020 | 01.06.2020 | aufgehoben | G 2020-032 |
+| § 13 Abs. 1, i. | 27.01.2020 | 01.06.2020 | aufgehoben | G 2020-032 |
 | § 13 Abs. 1, j. | 12.09.2011 | 01.01.2012 | aufgehoben | G 2011 290 |
 | § 13 Abs. 1, k. | 12.09.2011 | 01.01.2012 | eingefügt | G 2011 290 |
+| § 13 Abs. 1, k. | 27.01.2020 | 01.06.2020 | geändert | G 2020-032 |
 | § 14 | 12.09.2011 | 01.01.2012 | geändert | G 2011 290 |
+| § 14 Abs. 3 | 27.01.2020 | 01.06.2020 | eingefügt | G 2020-032 |
+| § 15 | 27.01.2020 | 01.06.2020 | aufgehoben | G 2020-032 |
+| Titel 3.2.2 | 27.01.2020 | 01.06.2020 | aufgehoben | G 2020-032 |
+| Titel 3.2.2.1 | 27.01.2020 | 01.06.2020 | aufgehoben | G 2020-032 |
+| § 16 | 27.01.2020 | 01.06.2020 | aufgehoben | G 2020-032 |
 | § 16 Abs. 2, a. | 12.09.2011 | 01.01.2012 | geändert | G 2011 290 |
 | § 16 Abs. 2, b. | 12.09.2011 | 01.01.2012 | geändert | G 2011 290 |
 | § 16 Abs. 2, c. | 12.09.2011 | 01.01.2012 | geändert | G 2011 290 |
 | § 16 Abs. 2, d. | 12.09.2011 | 01.01.2012 | geändert | G 2011 290 |
 | § 16 Abs. 2, e. | 12.09.2011 | 01.01.2012 | geändert | G 2011 290 |
 | § 16 Abs. 2, m. | 12.09.2011 | 01.01.2012 | eingefügt | G 2011 290 |
+| § 17 | 27.01.2020 | 01.06.2020 | aufgehoben | G 2020-032 |
 | § 17 Abs. 2 | 12.09.2011 | 01.01.2012 | geändert | G 2011 290 |
+| Titel 3.2.2.2 | 27.01.2020 | 01.06.2020 | aufgehoben | G 2020-032 |
+| § 18 | 27.01.2020 | 01.06.2020 | aufgehoben | G 2020-032 |
+| Titel 3.3 | 27.01.2020 | 01.06.2020 | geändert | G 2020-032 |
+| § 19 | 27.01.2020 | 01.06.2020 | aufgehoben | G 2020-032 |
 | § 20 | 12.09.2011 | 01.01.2012 | geändert | G 2011 290 |
+| Titel 3.4 | 27.01.2020 | 01.06.2020 | aufgehoben | G 2020-032 |
+| § 21 | 27.01.2020 | 01.06.2020 | aufgehoben | G 2020-032 |
 | § 21 Abs. 1 | 12.09.2011 | 01.01.2012 | geändert | G 2011 290 |
+| § 22 | 27.01.2020 | 01.06.2020 | aufgehoben | G 2020-032 |
 | § 22 Abs. 1, e. | 12.09.2011 | 01.01.2012 | geändert | G 2011 290 |
+| § 23 | 27.01.2020 | 01.06.2020 | aufgehoben | G 2020-032 |
 | § 24 | 12.09.2011 | 01.01.2012 | geändert | G 2011 290 |
+| § 24 | 27.01.2020 | 01.06.2020 | aufgehoben | G 2020-032 |
 | § 24a | 12.09.2011 | 01.01.2012 | eingefügt | G 2011 290 |
+| § 24a | 27.01.2020 | 01.06.2020 | aufgehoben | G 2020-032 |
+| Titel 3.5 | 27.01.2020 | 01.06.2020 | geändert | G 2020-032 |
+| § 25 | 27.01.2020 | 01.06.2020 | aufgehoben | G 2020-032 |
 | § 26 Abs. 2 | 13.09.2010 | 01.01.2011 | geändert | G 2010 252 |
+| § 27 | 27.01.2020 | 01.06.2020 | aufgehoben | G 2020-032 |
+| § 28 Abs. 1 | 27.01.2020 | 01.06.2020 | aufgehoben | G 2020-032 |
 | § 28 Abs. 2 | 12.09.2011 | 01.01.2012 | aufgehoben | G 2011 290 |
+| § 28 Abs. 3 | 27.01.2020 | 01.06.2020 | geändert | G 2020-032 |
 | § 28 Abs. 4 | 12.09.2011 | 01.01.2012 | eingefügt | G 2011 290 |
+| § 28 Abs. 4 | 27.01.2020 | 01.06.2020 | geändert | G 2020-032 |
+| § 29 | 27.01.2020 | 01.06.2020 | aufgehoben | G 2020-032 |
 | § 29a | 12.09.2011 | 01.01.2012 | eingefügt | G 2011 290 |
+| § 30 Abs. 1 | 27.01.2020 | 01.06.2020 | geändert | G 2020-032 |
+| § 30 Abs. 2 | 27.01.2020 | 01.06.2020 | geändert | G 2020-032 |
+| § 30 Abs. 3 | 27.01.2020 | 01.06.2020 | aufgehoben | G 2020-032 |
+| Titel 3.8 | 27.01.2020 | 01.06.2020 | geändert | G 2020-032 |
+| § 31 Abs. 1 | 27.01.2020 | 01.06.2020 | geändert | G 2020-032 |
+| § 31 Abs. 2 | 27.01.2020 | 01.06.2020 | aufgehoben | G 2020-032 |
+| § 32 Abs. 1 | 27.01.2020 | 01.06.2020 | geändert | G 2020-032 |
 | § 32a | 03.12.2018 | 01.07.2019 | eingefügt | G 2019-004 |
+| § 33 Abs. 1 | 27.01.2020 | 01.06.2020 | geändert | G 2020-032 |
+| § 33 Abs. 2 | 27.01.2020 | 01.06.2020 | aufgehoben | G 2020-032 |
+| § 33 Abs. 3 | 27.01.2020 | 01.06.2020 | aufgehoben | G 2020-032 |
+| § 34 | 27.01.2020 | 01.06.2020 | aufgehoben | G 2020-032 |
 | § 35 | 12.09.2011 | 01.01.2012 | aufgehoben | G 2011 290 |
+| § 36 | 27.01.2020 | 01.06.2020 | Titel geändert | G 2020-032 |
+| § 36 Abs. 1 | 27.01.2020 | 01.06.2020 | geändert | G 2020-032 |
+| § 36 Abs. 1, a. | 27.01.2020 | 01.06.2020 | aufgehoben | G 2020-032 |
+| § 36 Abs. 1, b. | 27.01.2020 | 01.06.2020 | aufgehoben | G 2020-032 |
+| § 36 Abs. 2 | 27.01.2020 | 01.06.2020 | aufgehoben | G 2020-032 |
+| § 36 Abs. 3 | 27.01.2020 | 01.06.2020 | aufgehoben | G 2020-032 |
+| § 39 Abs. 1 | 27.01.2020 | 01.06.2020 | geändert | G 2020-032 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -615,6 +595,69 @@ K 2006 2129 | G 2007 95
 | 12.09.2011 | 01.01.2012 | § 35 | aufgehoben | G 2011 290 |
 | 12.12.2016 | 01.01.2018 | § 6d Abs. 2 | eingefügt | G 2017-024 |
 | 03.12.2018 | 01.07.2019 | § 32a | eingefügt | G 2019-004 |
+| 27.01.2020 | 01.06.2020 | § 1 Abs. 1, b. | geändert | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 7 | Titel geändert | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 7 Abs. 1 | geändert | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 7 Abs. 2 | geändert | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 7 Abs. 3 | geändert | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 7 Abs. 4 | aufgehoben | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 8 | Titel geändert | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 8 Abs. 1 | geändert | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 8 Abs. 2 | eingefügt | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 8 Abs. 3 | eingefügt | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 8a | eingefügt | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 11 | aufgehoben | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | Titel 3.2 | geändert | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | Titel 3.2.1 | aufgehoben | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 12 Abs. 1, a. | geändert | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 13 Abs. 1, c. | geändert | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 13 Abs. 1, e. | aufgehoben | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 13 Abs. 1, f. | aufgehoben | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 13 Abs. 1, g. | aufgehoben | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 13 Abs. 1, h. | aufgehoben | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 13 Abs. 1, i. | aufgehoben | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 13 Abs. 1, k. | geändert | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 14 Abs. 3 | eingefügt | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 15 | aufgehoben | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | Titel 3.2.2 | aufgehoben | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | Titel 3.2.2.1 | aufgehoben | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 16 | aufgehoben | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 17 | aufgehoben | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | Titel 3.2.2.2 | aufgehoben | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 18 | aufgehoben | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | Titel 3.3 | geändert | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 19 | aufgehoben | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | Titel 3.4 | aufgehoben | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 21 | aufgehoben | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 22 | aufgehoben | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 23 | aufgehoben | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 24 | aufgehoben | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 24a | aufgehoben | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | Titel 3.5 | geändert | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 25 | aufgehoben | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 27 | aufgehoben | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 28 Abs. 1 | aufgehoben | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 28 Abs. 3 | geändert | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 28 Abs. 4 | geändert | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 29 | aufgehoben | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 30 Abs. 1 | geändert | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 30 Abs. 2 | geändert | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 30 Abs. 3 | aufgehoben | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | Titel 3.8 | geändert | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 31 Abs. 1 | geändert | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 31 Abs. 2 | aufgehoben | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 32 Abs. 1 | geändert | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 33 Abs. 1 | geändert | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 33 Abs. 2 | aufgehoben | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 33 Abs. 3 | aufgehoben | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 34 | aufgehoben | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 36 | Titel geändert | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 36 Abs. 1 | geändert | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 36 Abs. 1, a. | aufgehoben | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 36 Abs. 1, b. | aufgehoben | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 36 Abs. 2 | aufgehoben | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 36 Abs. 3 | aufgehoben | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 39 Abs. 1 | geändert | G 2020-032 |
 
 [^1]: GR 2006 968
 [^2]: SRL Nr. 800. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
@@ -623,17 +666,13 @@ K 2006 2129 | G 2007 95
 [^5]: SRL Nr. 38
 [^6]: SR 311.0
 [^7]: SRL Nr. 25
-[^8]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den §§ 7, 12, 13, 21, 24 und 28 die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
-[^9]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Grossratsbeschluss» durch «Kantonsratsbeschluss» ersetzt.
-[^10]: SRL Nr. 51
-[^11]: SRL Nr. 51
-[^12]: SRL Nr. 585
-[^13]: SRL Nr. 23
-[^14]: SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^15]: Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
-[^16]: SRL Nr. 800
-[^17]: Die Erlassänderungen, die der Grosse Rat am 11. September 2006 zusammen mit dem Spitalgesetz beschlossen hat, bilden gemäss § 38 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 23. Juni 2007 in der Gesetzessammlung veröffentlicht wurde (G 2007 107). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.
-[^18]: SRL Nr. 51
-[^19]: SRL Nr. 600
-[^20]: Der Regierungsrat beschloss am 5. Juni 2007, die §§ 5, 7 Absatz 3, 9, 10, 12 Unterabsätze a und b, 13 Unterabsätze a–c, g, i und j, 14, 15 Absatz 1, 16 Absätze 2a–e, g, h und k sowie Absätze 3 und 4, 17, 18 Absätze 2a und d, 21, 24 Absatz 1, 26, 33 Absatz 3, 35 und 36 Absatz 2 des Spitalgesetzes auf den 1. Juli 2007 in Kraft zu setzen. Die übrigen Bestimmungen setzte der Regierungsrat auf den 1. Januar 2008 in Kraft (K 2007 1622).
-[^21]: Das Spitalgesetz wurde in der Volksabstimmung vom 26. November 2006 angenommen (K 2006 2875).
+[^8]: SR 221.301
+[^9]: SR 220
+[^10]: SR 831.40
+[^11]: SRL Nr. 585
+[^12]: SRL Nr. 800
+[^13]: Die Erlassänderungen, die der Grosse Rat am 11. September 2006 zusammen mit dem Spitalgesetz beschlossen hat, bilden gemäss § 38 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 23. Juni 2007 in der Gesetzessammlung veröffentlicht wurde (G 2007 107). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.
+[^14]: SRL Nr. 51
+[^15]: SRL Nr. 600
+[^16]: Der Regierungsrat beschloss am 5. Juni 2007, die §§ 5, 7 Absatz 3, 9, 10, 12 Unterabsätze a und b, 13 Unterabsätze a–c, g, i und j, 14, 15 Absatz 1, 16 Absätze 2a–e, g, h und k sowie Absätze 3 und 4, 17, 18 Absätze 2a und d, 21, 24 Absatz 1, 26, 33 Absatz 3, 35 und 36 Absatz 2 des Spitalgesetzes auf den 1. Juli 2007 in Kraft zu setzen. Die übrigen Bestimmungen setzte der Regierungsrat auf den 1. Januar 2008 in Kraft (K 2007 1622).
+[^17]: Das Spitalgesetz wurde in der Volksabstimmung vom 26. November 2006 angenommen (K 2006 2875).
