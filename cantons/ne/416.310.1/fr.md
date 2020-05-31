@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.310.1"
 title: "Règlement d'études et d'examens de la Faculté des lettres et sciences humaines"
 lang: "fr"
-version: "2018-09-18"
-source: "https://www.lexfind.ch/tolv/60865/fr"
+version: "2020-06-01"
+source: "https://www.lexfind.ch/tolv/189147/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11516"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ d'études et d'examens de la Faculté des lettres et
 sciences humaines
 
 Etat au
-18 septembre 2018
+1er juin 2020
 
 Le Conseil de faculté,
 vu les articles 32, alinéa 2 et 71, alinéa 2 de la loi sur l’Université (LUNE), du 2
@@ -33,10 +33,11 @@ Objet
 
 Article premier2) 1Le présent règlement fixe les conditions et la procédure
 d'obtention du Bachelor of Arts en lettres et sciences humaines (Bachelor of
-Arts, ci-après: Bachelor), du Master of Arts en lettres et sciences humaines et
-du Master of Arts en sciences sociales (Master of Arts, ci-après: Master),
-délivrés par l'Université de Neuchâtel (ci-après: l'Université), sur proposition de
-la Faculté des lettres et sciences humaines (ci-après: la Faculté).
+Arts, ci-après: Bachelor), du Master of Arts en lettres et sciences humaines, du
+Master of Arts en sciences sociales et du Master of Arts en sciences
+historiques (Master of Arts, ci-après: Master), délivrés par l'Université de
+Neuchâtel (ci-après: l'Université), sur proposition de la Faculté des lettres et
+sciences humaines (ci-après: la Faculté).
 2
 
 La Faculté peut proposer au rectorat des cursus d'études conduisant à la
@@ -59,33 +60,29 @@ universitaire (Bachelor ou Master) et dont les détails, en particulier les
 conditions d’admission, les conditions d’obtention du grade et la dénomination
 du grade sont fixés par un règlement. Un cursus peut être composé d’un ou de
 plusieurs programmes d’études.
-3
-
 Par "pilier", il faut entendre un programme d’études constituant une partie d’un
 cursus.
-4
+3
 
 Par "plan d’études", il faut entendre l’énoncé de la structure et du contenu
 d’un programme d’études; y sont définies les prestations générales requises et
-les conditions d’obtention des crédits ECTS (European Credit Transfer
-System).
+4
 
-o
-
-FO 2015 N 38
-1)
-Teneur selon A du 11 avril 2017 (FO 2017 N° 34) avec effet au 19 septembre 2017; RSN
+FO 2015 No 38
+1) Teneur selon A du 11 avril 2017 (FO 2017 N° 34) avec effet au 19 septembre 2017; RSN
 416.100
-2)
-Teneur selon A du 11 avril 2017 (FO 2017 N° 34) avec effet au 19 septembre 2017
+2) Teneur selon A du 11 avril 2017 (FO 2017 N° 34) avec effet au 19 septembre 2017 et A du 3
+mars 2020 (FO 2020 N° 16) avec effet au 1er juin 2020
 
 1
 
 416.310.1
-5
-
+les conditions d’obtention des crédits ECTS (European Credit Transfer
+System).
 Par "programme des cours", il faut entendre la liste et l’horaire de tous les
 enseignements dispensés pour une année académique.
+5
+
 6
 
 Par "module", il faut entendre un ensemble d'enseignements présentant une
@@ -150,30 +147,30 @@ comptabilisés qu'une seule fois.
 
 crédits sont acquis lorsque sont remplies les conditions de réussite
 prévues par le présent règlement.
-Langue
-d’enseignement
 
 2
+
+416.310.1
+Langue
+d’enseignement
 
 Art. 5 1En règle générale, l’enseignement est dispensé en français. Toutefois,
 sur requête de la personne titulaire de l’enseignement et avec l’accord du
 décanat, les enseignements peuvent être dispensés dans une autre langue.
-
-416.310.1
-2
-
 L’enseignement des disciplines portant sur une langue vivante est en principe
 dispensé dans cette langue.
+2
+
 Crédits ECTS
 
 Art. 6 1Le Bachelor comporte 180 crédits et le Master 90 ou 120 crédits
 ECTS. Le titre correspondant s’obtient en satisfaisant les exigences du cursus.
-2
-
 Le nombre de crédits prévu par les plans d’études peut être dépassé sur
 l’initiative de l’étudiant ou de l’étudiante ou lorsque des compléments d’études
 sont exigés par la Faculté pour l’acquisition du Master. Les crédits
 supplémentaires figureront sur le Supplément au diplôme.
+2
+
 Durée maximale
 des études et
 études à temps
@@ -182,15 +179,14 @@ partiel
 Art. 7 1La durée maximale des études est de 10 semestres pour un Bachelor
 et de 6 semestres pour un Master à 90 ou 120 crédits. Le délai court dès
 l’inscription dans le cursus.
-2
-
 Le dépassement de la durée maximale des études entraîne l’élimination du
 cursus.
-3
+2
 
 Sur requête de l’étudiant ou de l’étudiante et pour de justes motifs (p. ex.
 études à temps partiel), le décanat peut prolonger la durée maximale des
 études. Cette disposition fait l’objet d’un contrat pédagogique.
+3
 
 TITRE II
 Bachelor
@@ -209,32 +205,27 @@ Art. 9
 
 a) 2 piliers principaux et 1 pilier secondaire ou;
 b) 2 piliers principaux renforcés.
-2
-
 Le choix des deux piliers principaux s’effectue tout au début des études. Le
 choix du pilier secondaire doit, le cas échéant, s’effectuer au plus tard à la fin
 du deuxième semestre. Les deux, respectivement trois piliers se suivent en
 parallèle.
+2
+
 3
 
 Un seul pilier peut être choisi en dehors de la liste prévue par la Faculté, soit
 en dehors de la Faculté ou de l'Université. Ce programme d'études fait l'objet
 d'un contrat pédagogique, approuvé par le décanat.
-4
-
 Le plan d’études d’un pilier donné se suit en principe dans un ordre
 chronologique. Pour un cours avancé, l’enseignant ou l’enseignante peut
 exiger un certain nombre de prérequis.
+4
+
 Types de piliers
 
 Art. 103) 1Le pilier principal comporte 70 crédits. Il peut être renforcé à
 hauteur de 20 crédits. Il s’agit alors d’un pilier principal renforcé. Le plan
 d’études du pilier principal, renforcé ou non, est prévu sur six semestres.
-2
-
-Le pilier secondaire comporte 40 crédits. Les enseignements du pilier
-secondaire sont en principe suivis dès le troisième semestre. Le plan d’études
-du pilier secondaire est prévu sur quatre semestres.
 
 3)
 
@@ -243,6 +234,11 @@ Teneur selon A du 10 mai 2016 (FO 2016 N° 25) avec effet au 20 septembre 2016
 3
 
 416.310.1
+2
+
+Le pilier secondaire comporte 40 crédits. Les enseignements du pilier
+secondaire sont en principe suivis dès le troisième semestre. Le plan d’études
+du pilier secondaire est prévu sur quatre semestres.
 3
 
 La Faculté établit la liste des piliers principaux, principaux renforcés et
@@ -261,10 +257,10 @@ plans d’études, le grec peut se substituer au latin.
 Si les deux piliers principaux (respectivement les deux piliers principaux et le
 pilier secondaire) prévoient le latin, les crédits sont répartis à raison de 5
 crédits dans chacun des piliers principaux, sous réserve de l’alinéa 3.
-3
-
 Si l’un des piliers principaux choisis est "Civilisations et langues de l’Antiquité
 et du Moyen Âge", les 10 crédits de latin sont validés dans ce pilier.
+3
+
 4
 
 Un étudiant ou une étudiante au bénéfice d'un titre avec latin au début de ses
@@ -302,14 +298,20 @@ toutefois être conditionnée à l’acquisition de connaissances et compétence
 supplémentaires jugées nécessaires. La Faculté fixe dans un contrat
 pédagogique le contenu de ce complément et, le cas échéant, les conditions
 particulières de réussite y attenantes.
-4
-
 L’admission dans le pilier "Pathologie du langage" du Master of Arts en lettres
 et sciences humaines nécessite l’obtention d’un premier diplôme dans la
 discipline "logopédie".
+4
+
 Organisation du
 cursus
+4)
 
+4
+
+Teneur selon A du 11 avril 2017 (FO 2017 N° 34) avec effet au 19 septembre 2017
+
+416.310.1
 5)
 
 1
@@ -319,22 +321,15 @@ Le Master comprend dans tous les cas un pilier principal de 60
 crédits, dont un mémoire de Master de 30 crédits. Le reste des crédits est
 réparti comme suit:
 1. Pour le Master à 90 crédits, un bloc à choix parmi:
-4)
-5)
-
-4
-
-Teneur selon A du 11 avril 2017 (FO 2017 N° 34) avec effet au 19 septembre 2017
-Teneur selon A du 10 mai 2016 (FO 2016 N° 25) avec effet au 20 septembre 2016
-
-416.310.1
 a) un renforcement de 30 crédits dans le pilier principal;
 b) un pilier secondaire de 30 crédits.
-2. Pour le master à 120 crédits, deux blocs différents à choix parmi:
-a) un renforcement de 30 crédits dans le pilier principal;
-b) un pilier secondaire de 30 crédits;
-c) un bloc libre totalisant 30 crédits;
-d) abrogée.
+2. Pour le master à 120 crédits, un bloc à choix parmi:
+a) un renforcement de 30 crédits dans le pilier principal et un pilier
+secondaire de 30 crédits;
+b) un renforcement de 30 crédits dans le pilier principal et un bloc libre
+totalisant 30 crédits;
+c) un pilier secondaire de 30 crédits et un bloc libre totalisant 30 crédits;
+d) un renforcement de 60 crédits dans le pilier principal.
 2
 
 Le pilier secondaire peut être choisi hors de la Faculté ou de l'Université. Ce
@@ -342,20 +337,26 @@ programme d'études fait alors l'objet d'un contrat pédagogique.
 Dénomination du
 titre délivré
 
-Art. 15 1Suivant le pilier principal choisi, le titre délivré est un Master of Arts
-en lettres et sciences humaines ou un Master of Arts en sciences sociales.
-2
+6)
 
+Art. 15 1Suivant le pilier principal choisi, le titre délivré est un Master of Arts
+en lettres et sciences humaines, un Master of Arts en sciences sociales ou un
+Master of Arts en sciences historiques.
 L’indication du type de Master délivré est donnée par les plans d’études.
+
+2
 
 Eléments
 constitutifs du
 cursus
 
-Art. 16 1Le pilier principal comporte 60 crédits. Il peut être renforcé à hauteur
-de 30 crédits. On l’appelle alors pilier principal renforcé (90 crédits). Le plan
-d’études du pilier principal, renforcé ou non, est prévu sur 4 semestres ou
-moins et comprend la rédaction et la soutenance du mémoire de Master.
+7)
+
+Art. 16 1Le pilier principal comporte 60 crédits. Il peut être renforcé à
+hauteur de 30 ou 60 crédits. On l’appelle alors pilier principal renforcé (90 ou
+120 crédits). Le plan d’études du pilier principal, renforcé ou non, est prévu sur
+4 semestres ou moins et comprend la rédaction et la soutenance du mémoire
+de Master.
 2
 
 Le pilier secondaire comporte 30 crédits. Il peut être suivi hors de la Faculté
@@ -366,9 +367,10 @@ ou de l’Université conformément à l’article 14, alinéa 2.
 alinéa 3 peuvent être validés dans le cadre du bloc libre à hauteur de 15 ECTS
 au maximum. Le reste des crédits du bloc libre doivent être pris dans l’offre de
 cours au niveau master.
-4La Faculté établit la liste des piliers du Master. Les possibilités (30, 60 ou 90
+4
 
-crédits) peuvent être limitées par les plans d’études.
+La Faculté établit la liste des piliers du Master. Les possibilités (30, 60, 90 ou
+120 crédits) peuvent être limitées par les plans d’études.
 5
 
 La Faculté peut proposer des programmes intégrés à 90 ou 120 crédits qui ne
@@ -377,42 +379,50 @@ règlements spéciaux ratifiés par le rectorat.
 Mémoire de
 Master
 
-Art. 176) 1Avant la fin de ses études de Master, l’étudiant ou l’étudiante
+Art. 178) 1Avant la fin de ses études de Master, l’étudiant ou l’étudiante
 présente un mémoire sur un sujet de son choix, dans le cadre du pilier
 principal. Le sujet doit préalablement être agréé par une personne, titulaire du
-doctorat, intervenant dans le cursus, qui fonctionnera comme directeur ou
-directrice de mémoire.
-2
+5)
 
-Le mémoire est rédigé en français, dans la langue de l’enseignement ou dans
-une autre langue avec l’accord du ou de la titulaire de l’enseignement. Il est
-soutenu oralement devant un jury de deux membres, dont le directeur ou la
-directrice du mémoire, lors d’une séance publique de 45 à 60 minutes qui peut
-avoir lieu hors session d’examens. L’article 31 est applicable par analogie.
-3
-
-Un exemplaire du mémoire doit être remis à chaque membre du jury dans un
-délai raisonnable avant la date prévue pour la soutenance.
-4
-
-La note est attribuée à l’issue de la soutenance et tient compte de la
-prestation écrite et orale de l’étudiant ou l’étudiante. Toute note inférieure à 4
-constitue un échec et implique une nouvelle rédaction et une nouvelle
-soutenance du mémoire conformément à la procédure du présent article.
 6)
+7)
+8)
 
+Teneur selon A du 10 mai 2016 (FO 2016 N° 25) avec effet au 20 septembre 2016 et A du 3
+mars 2020 (FO 2020 N° 16) avec effet au 1er juin 2020
+Teneur selon A du 3 mars 2020 (FO 2020 N° 16) avec effet au 1er juin 2020
+Teneur selon A du 3 mars 2020 (FO 2020 N° 16) avec effet au 1 er juin 2020
 Teneur selon A du 11 avril 2017 (FO 2017 N° 34) avec effet au 19 septembre 2017
 
 5
 
 416.310.1
+doctorat, intervenant dans le cursus, qui fonctionnera comme directeur ou
+directrice de mémoire.
+Le mémoire est rédigé en français, dans la langue de l’enseignement ou dans
+une autre langue avec l’accord du ou de la titulaire de l’enseignement. Il est
+soutenu oralement devant un jury de deux membres, dont le directeur ou la
+directrice du mémoire, lors d’une séance publique de 45 à 60 minutes qui peut
+avoir lieu hors session d’examens. L’article 31 est applicable par analogie.
+2
+
+3
+
+Un exemplaire du mémoire doit être remis à chaque membre du jury dans un
+délai raisonnable avant la date prévue pour la soutenance.
+La note est attribuée à l’issue de la soutenance et tient compte de la
+prestation écrite et orale de l’étudiant ou l’étudiante. Toute note inférieure à 4
+constitue un échec et implique une nouvelle rédaction et une nouvelle
+soutenance du mémoire conformément à la procédure du présent article.
 L’étudiant ou l’étudiante a droit à deux tentatives en tout, sous peine
 d’élimination.
-5
+4
 
 Après la validation du mémoire de Master et d’éventuels amendements
 demandés à l’issue de la soutenance, un exemplaire supplémentaire du
 mémoire doit être déposé à la bibliothèque de la Faculté.
+5
+
 6
 
 Le décanat peut édicter des directives complémentaires sur la manière de
@@ -437,10 +447,10 @@ Plans d’études
 
 Art. 19 1Le Conseil de faculté adopte les plans d'études des différents piliers
 de Bachelor et de Master et les soumet à la ratification du rectorat.
-2
-
 Les plans d’études précisent les conditions générales de réussite des piliers,
 notamment en déterminant:
+2
+
 a) la valeur en crédits des enseignements, isolés ou non, et des modules;
 b) les modalités d'évaluation des connaissances et des compétences, ainsi
 que les conditions de validation des crédits;
@@ -449,14 +459,18 @@ d) s’il y a lieu, la composition des modules.
 Programme des
 cours
 
+6
+
 Art. 20 1Le programme des cours est publié au plus tard dans le courant du
 semestre de printemps précédant l’année académique au cours de laquelle il
 doit entrer en vigueur. Sont réservés les changements d’horaire ou
 d’enseignants ou enseignantes responsables.
-2
 
+416.310.1
 Il détermine les enseignements auxquels il sera possible de s’inscrire durant
 une année académique donnée et précise:
+2
+
 a) les enseignements pour chacun des semestres avec leur dotation en
 heures d'enseignement et en crédits;
 b) les enseignants et enseignantes responsables.
@@ -465,22 +479,19 @@ en début de chaque semestre.
 
 Descriptif de cours Art. 21
 
-6
-
-416.310.1
 Modules
 
-Art. 227) 1Les plans d’études peuvent comporter des modules, dont la taille ne
+Art. 229) 1Les plans d’études peuvent comporter des modules, dont la taille ne
 peut excéder 20 crédits.
-2
-
 Les enseignements d’un même module doivent en principe être offerts sur
 une année académique.
+2
+
 Changement et
 abandon de pilier
 
-Art. 238) 1Sous réserve des cas d’échec, tout changement concernant un pilier
-doit être annoncé au secrétariat de la Faculté au plus tard:
+Art. 2310) 1Sous réserve des cas d’échec, tout changement concernant un
+pilier doit être annoncé au secrétariat de la Faculté au plus tard:
 a) au début du cinquième semestre pour les piliers principaux du Bachelor;
 b) au début du troisième semestre pour les piliers du Master, à l’exclusion des
 piliers du Master en sciences sociales. L’article 13, alinéas 2 et 3 s’applique,
@@ -492,63 +503,60 @@ titre délivré.
 L'abandon d'un pilier ne donne pas droit à la reconnaissance automatique,
 dans un autre pilier, des crédits acquis. Lors d’un changement de pilier, ces
 crédits peuvent faire l'objet d'une demande d'équivalences.
-3
-
 Tous les crédits obtenus figurent dans le Supplément au diplôme, qu’ils aient
 été acquis dans le cadre ou en dehors du plan d’études.
+3
 
 CHAPITRE 2
 Inscription aux enseignements et retrait des enseignements
 Inscription aux
 enseignements
 
-Art. 249) 1L’inscription aux enseignements est obligatoire. Seule l’inscription
+Art. 2411) 1L’inscription aux enseignements est obligatoire. Seule l’inscription
 effectuée sur l’outil de gestion IS-Academia fait foi. Elle doit être effectuée au
 plus tard durant la quatrième semaine suivant le début de l’enseignement
 concerné. Les plans d’études peuvent prévoir des exceptions, notamment pour
 les enseignements dispensés sous forme de blocs.
-2
-
 L’inscription à un enseignement de la Faculté engendre une inscription
 automatique à l’évaluation correspondante.
+2
+
 3L’inscription aux enseignements et/ou aux évaluations dans une autre faculté
 
 ou université est régie par les dispositions propres à la faculté ou à l’université
 qui les dispense.
-Retrait d’un
-l’enseignement
 
-Art. 2510) 1Le retrait d’un enseignement est possible moyennant un avis écrit
-qui doit parvenir au secrétariat de la Faculté au plus tard 21 jours avant la fin
-des cours.
-2
-
-Le retrait d’un enseignement entraîne le retrait de l’évaluation correspondante.
-
-3
-
-Le retrait n’est possible que si aucune évaluation n’a encore été passée.
-
-7)
+9)
 
 Teneur selon A du 10 mai 2016 (FO 2016 N° 25) avec effet au 20 septembre 2016
 Teneur selon A du 5 décembre 2017 (FO 2018 N° 15) avec effet au 18 septembre 2018
-9)
-Teneur selon A du 10 mai 2016 (FO 2016 N° 25) avec effet au 20 septembre 2016
+11) Teneur selon A du 10 mai 2016 (FO 2016 N° 25) avec effet au 20 septembre 2016
 10)
-Teneur selon A du 10 mai 2016 (FO 2016 N° 25) avec effet au 20 septembre 2016
-8)
 
 7
 
 416.310.1
+Retrait d’un
+l’enseignement
+
+Art. 2512) 1Le retrait d’un enseignement est possible moyennant un avis écrit
+qui doit parvenir au secrétariat de la Faculté au plus tard 21 jours avant la fin
+des cours.
+Le retrait d’un enseignement entraîne le retrait de l’évaluation correspondante.
+
+2
+
+Le retrait n’est possible que si aucune évaluation n’a encore été passée.
+
+3
+
 CHAPITRE 3
 Modes d'évaluation, systèmes de notation et acquisition des
 crédits
 Modes
 d’évaluation
 
-Art. 2611) 1Chaque enseignement fait l’objet d’une évaluation dont la forme est
+Art. 2613) 1Chaque enseignement fait l’objet d’une évaluation dont la forme est
 précisée dans les plans d’études et dans le descriptif des cours. Il peut s’agir:
 a) d’un examen oral ou écrit, organisé par la Faculté durant les sessions
 d’examens;
@@ -556,23 +564,22 @@ b) d’une évaluation interne, organisée par les responsables de l’enseignem
 concerné. Elle a lieu en cours de semestre et peut notamment se présenter
 sous forme d’exercices, de tests oraux ou écrits (contrôle continu), de
 présentation orale et/ou de travail écrit.
-2
-
 Plusieurs enseignements peuvent, ensemble, faire l’objet d’une seule
 évaluation.
-3
+2
 
 Tout examen est sanctionné par une note conformément à l’article 28.
 
+3
 4
 
 Les évaluations internes peuvent être sanctionnées par une note ou une
 appréciation "réussi" ou "échec", pour autant qu’elles ne fassent pas partie
 d’un module, auquel cas elles doivent être notées.
-5
-
 Chaque pilier doit comprendre au minimum un examen au sens de l’alinéa 1,
 lettre a.
+5
+
 Nombre de
 tentatives
 
@@ -580,12 +587,12 @@ Art. 27 Aucune évaluation ne peut être répétée plus d'une fois.
 
 Notes
 
-Art. 2812) 1L’échelle de notation va de 1 (la plus mauvaise) à 6 (la meilleure).
+Art. 2814) 1L’échelle de notation va de 1 (la plus mauvaise) à 6 (la meilleure).
 Seule la fraction 0.5 est admise. Une note inférieure à 4 représente une
 prestation insuffisante.
-2
-
 Tout enseignement composant un module fait l’objet d’évaluations notées.
+
+2
 
 Acquisition des
 crédits
@@ -597,17 +604,28 @@ celle-ci.
 Session
 d’examens
 
-Art. 3013) 1Les sessions ordinaires d’examens ont lieu trois fois par année.
+Art. 3015) 1Les sessions ordinaires d’examens ont lieu trois fois par année.
 Les trois sessions sont organisées par la Faculté.
 En début d’année universitaire, le décanat annonce les dates de sessions
 d’examens et les délais à respecter pour demander le report d’un examen de
 session au sens de l’article 34, alinéa 2.
 2
 
-3
+12)
 
+Teneur selon A du 10 mai 2016 (FO 2016 N° 25) avec effet au 20 septembre 2016
+Teneur selon A du 10 mai 2016 (FO 2016 N° 25) avec effet au 20 septembre 2016
+14) Teneur selon A du 10 mai 2016 (FO 2016 N° 25) avec effet au 20 septembre 2016
+15) Teneur selon A du 10 mai 2016 (FO 2016 N° 25) avec effet au 20 septembre 2016
+13)
+
+8
+
+416.310.1
 Une période, d’une semaine en principe, spécifiquement consacrée à la
 préparation des examens est prévue à la fin du semestre de printemps.
+3
+
 4
 
 Sur dérogation du rectorat, la Faculté peut organiser des sessions
@@ -616,44 +634,33 @@ Examens oraux
 
 Art. 31
 
-11)
-
 1
 
 Les examens oraux sont publics et durent 15, 20 ou 30 minutes.
 
-Teneur selon A du 10 mai 2016 (FO 2016 N° 25) avec effet au 20 septembre 2016
-Teneur selon A du 10 mai 2016 (FO 2016 N° 25) avec effet au 20 septembre 2016
-13)
-Teneur selon A du 10 mai 2016 (FO 2016 N° 25) avec effet au 20 septembre 2016
-12)
-
-8
-
-416.310.1
-2
-
 L’examen a lieu en français, dans la langue de l’enseignement ou dans une
 autre langue avec l’accord de la ou des personne(s) titulaire(s) de
 l’enseignement.
+2
+
 3
 
 L'examen est évalué par un jury de deux membres au moins, dont la ou les
 personne(s) titulaire(s) de l'enseignement ou des enseignements concerné(s).
 Un membre du jury au moins doit être titulaire d’un doctorat.
-4
-
 S'il n'y a qu'un enseignant ou qu’une enseignante dans le genre
 d’enseignement concerné, l’autre membre du jury est désigné par le décanat
 sur proposition et avec l’accord de la personne titulaire de l’enseignement.
+4
+
 Examens écrits
 
-Art. 3214) 1Les examens écrits durent au moins 1 heure, mais n’excèdent pas
+Art. 3216) 1Les examens écrits durent au moins 1 heure, mais n’excèdent pas
 4 heures.
-2
-
 L’examen a lieu en français, dans la langue de l’enseignement ou dans une
 autre langue avec l’accord de la personne titulaire de l’enseignement.
+2
+
 3
 
 L'examen a lieu sous la surveillance d'un membre du corps professoral et/ou
@@ -666,7 +673,7 @@ Un membre du jury au moins doit être titulaire d’un doctorat.
 Evaluations
 internes
 
-Art. 3315) 1Les évaluations internes sont organisées dans le cadre d’un
+Art. 3317) 1Les évaluations internes sont organisées dans le cadre d’un
 enseignement. Les modalités d’évaluation (dates, délais, etc.) sont clairement
 inscrites dans les descriptifs des cours.
 2
@@ -682,46 +689,45 @@ CHAPITRE 4
 Modalités concernant les examens et les évaluations internes
 Principes
 
-Art. 3416) 1Tout étudiant ou toute étudiante inscrit-e à un enseignement est
+Art. 3418) 1Tout étudiant ou toute étudiante inscrit-e à un enseignement est
 obligatoirement inscrit-e à l’évaluation correspondante suivant immédiatement
 la fin de cet enseignement, sous réserve de l’alinéa 2.
 2
 
 Dans les délais prescrits par la Faculté, tout étudiant ou toute étudiante peut
 différer un examen de session d’au maximum une session (juin au lieu de
+
+16)
+
+Teneur selon A du 11 avril 2017 (FO 2017 N° 34) avec effet au 19 septembre 2017
+Teneur selon A du 10 mai 2016 (FO 2016 N° 25) avec effet au 20 septembre 2016
+18) Teneur selon A du 10 mai 2016 (FO 2016 N° 25) avec effet au 20 septembre 2016
+17)
+
+9
+
+416.310.1
 janvier; septembre au lieu de juin; janvier au lieu de septembre). Une
 évaluation interne ne peut être différée.
 3
 
 Aucune évaluation ne peut être passée sans inscription préalable à
 l’enseignement correspondant.
-4
-
 La non-présentation à un examen ou la non-remise d’un travail pour une
 évaluation interne entraîne un échec.
+4
 
-14)
-
-Teneur selon A du 11 avril 2017 (FO 2017 N° 34) avec effet au 19 septembre 2017
-Teneur selon A du 10 mai 2016 (FO 2016 N° 25) avec effet au 20 septembre 2016
-16)
-Teneur selon A du 10 mai 2016 (FO 2016 N° 25) avec effet au 20 septembre 2016
-15)
-
-9
-
-416.310.1
 Répétition d’un
 examen de
 session
 
-Art. 3517) 1La répétition d’un examen de session peut être différée pour autant
+Art. 3519) 1La répétition d’un examen de session peut être différée pour autant
 que celui-ci soit passé au plus tard dans la troisième session suivant
 l’enseignement.
-2
-
 L’étudiant ou l’étudiante doit veiller à s’inscrire à la répétition d’un examen de
 session.
+2
+
 Obligation liée à
 une évaluation
 interne
@@ -734,7 +740,7 @@ notamment dans les délais indiqués par celui-ci, sous peine d’échec.
 Répétition d’une
 évaluation interne
 
-Art. 3718) La répétition d’une évaluation interne se fait d’entente avec
+Art. 3720) La répétition d’une évaluation interne se fait d’entente avec
 l’enseignant ou l’enseignante concerné-e dans les délais prévus à l’article 33,
 alinéa 2, selon les modalités définies dans le descriptif des cours.
 
@@ -752,9 +758,7 @@ Les notes des examens qui auraient été passés avant la survenance du juste
 motif sont maintenues.
 1
 Absence pour
-Art.
-39
-Toute absence à une évaluation interne doit être justifiée sans délai
+Art. 39 Toute absence à une évaluation interne doit être justifiée sans délai
 justes motifs à une
 évaluation interne au décanat, sous peine d’échec. Seuls des justes motifs tels que par ex.
 
@@ -770,31 +774,29 @@ CHAPITRE 5
 Fraude
 Fraude
 
-Art. 4019) 1Toute fraude à un examen entraîne l’échec à tous les examens
+Art. 4021) 1Toute fraude à un examen entraîne l’échec à tous les examens
 inscrits à la session concernée, y compris ceux déjà présentés et quel que soit
 leur résultat.
-2
-
 Toute fraude à une évaluation interne entraîne l’échec à l’évaluation
 concernée.
+2
+
+19)
+
+Teneur selon A du 10 mai 2016 (FO 2016 N° 25) avec effet au 20 septembre 2016 et A du
+11 avril 2017 (FO 2017 N° 34) avec effet au 19 septembre 2017
+20) Teneur selon A du 10 mai 2016 (FO 2016 N° 25) avec effet au 20 septembre 2016
+21) Teneur selon A du 10 mai 2016 (FO 2016 N° 25) avec effet au 20 septembre 2016
+
+10
+
+416.310.1
 3
 
 En cas de fraude, une procédure disciplinaire est réservée. Des sanctions
 allant jusqu'à l'exclusion peuvent être proposées par la Faculté et décidées par
 le rectorat. Le plagiat est considéré comme un cas de fraude.
 
-17)
-
-Teneur selon A du 10 mai 2016 (FO 2016 N° 25) avec effet au 20 septembre 2016 et A du
-11 avril 2017 (FO 2017 N° 34) avec effet au 19 septembre 2017
-18)
-Teneur selon A du 10 mai 2016 (FO 2016 N° 25) avec effet au 20 septembre 2016
-19)
-Teneur selon A du 10 mai 2016 (FO 2016 N° 25) avec effet au 20 septembre 2016
-
-10
-
-416.310.1
 CHAPITRE 6
 Résultats
 Section 1: Conditions de réussite
@@ -803,15 +805,15 @@ l’évaluation d’un
 enseignement
 isolé
 
-Art. 4120) 1L’évaluation d’un enseignement isolé est réussie lorsque sa note
+Art. 4122) 1L’évaluation d’un enseignement isolé est réussie lorsque sa note
 est égale ou supérieure à 4 ou que l’appréciation attribuée est "réussi". Elle est
 alors considérée comme acquise et ne peut être répétée.
-2
-
 Une note inférieure à 4 ou la mention "échec" à l’évaluation d’un
 enseignement isolé ne peut pas être compensée et constitue un échec. Dans
 ce cas, elle doit être répétée conformément à l’article 35, s’il s’agit d’un
 examen de session ou à l’article 37, s’il s’agit d’une évaluation interne.
+2
+
 3
 
 Abrogé.
@@ -821,7 +823,7 @@ l’évaluation d’un
 enseignement au
 sein d’un module
 
-Art. 4221) 1L’évaluation d’un enseignement au sein d’un module est réussie
+Art. 4223) 1L’évaluation d’un enseignement au sein d’un module est réussie
 lorsque sa note est égale ou supérieure à 4. Elle est alors considérée comme
 acquise et ne peut être répétée.
 2
@@ -831,53 +833,54 @@ la mention "échec" doit être répétée, conformément à l’article 35, s’
 examen de session ou à l’article 37, s’il s’agit d’une évaluation interne. La
 meilleure des deux notes ainsi obtenue devient définitive et est prise en
 compte pour le calcul de la moyenne du module.
-3
-
 En dérogation à l’alinéa précédent, si le module peut être réussi au sens de
 l’alinéa 4, la dernière note insuffisante obtenue au sein du module ne doit pas
 nécessairement être répétée.
+3
+
 4
 
 Un module est réussi si la moyenne des notes définitives qui le composent,
 pondérée par le nombre de crédits attribués aux enseignements, est de 4 au
 moins et si aucune évaluation n'a obtenu une note inférieure à 3 ou la mention
 "échec".
-5
-
 La moyenne d'un module est calculée au centième et n’est pas arrondie. Les
 équivalences accordées sont également prises en considération, si elles sont
 notées.
+5
+
 Obtention de la
 mention "échec"
 
-Art. 4322) Obtient la mention "échec", l’étudiant ou l’étudiante qui:
+Art. 4324) Obtient la mention "échec", l’étudiant ou l’étudiante qui:
 a) ne se présente pas, sans justes motifs, à une évaluation à laquelle il ou elle
 est inscrit-e;
 b) ne réussit pas une évaluation non notée;
 c) se rend coupable de fraude ou de plagiat.
 
-Section 2: Obtention du titre23)
-Art. 4424)
-20)
+22)
 
 Teneur selon A du 10 mai 2016 (FO 2016 N° 25) avec effet au 20 septembre 2016 et A du
 11 avril 2017 (FO 2017 N° 34) avec effet au 19 septembre 2017
-21)
-Teneur selon A du 10 mai 2016 (FO 2016 N° 25) avec effet au 20 septembre 2016, A du 11
+23) Teneur selon A du 10 mai 2016 (FO 2016 N° 25) avec effet au 20 septembre 2016, A du 11
 avril 2017 (FO 2017 N° 34) avec effet au 19 septembre 2017 et A du 2 octobre 2018 (FO
 2018 N° 43) avec effet rétroactif au 19 septembre 2017
-22)
-Teneur selon A du 10 mai 2016 (FO 2016 N° 25) avec effet au 20 septembre 2016
-23)
-Teneur selon A du 10 mai 2016 (FO 2016 N° 25) avec effet au 20 septembre 2016
+24) Teneur selon A du 10 mai 2016 (FO 2016 N° 25) avec effet au 20 septembre 2016
 
 11
 
 416.310.1
+Section 2: Obtention du titre25)
+Art. 4426)
 Obtention du titre
 
-Art. 45 1Le Bachelor est décerné à toute personne remplissant les conditions
-suivantes:
+27
+
+1
+Art. 45
+Le Bachelor est décerné à toute personne remplissant les
+conditions suivantes:
+
 a) être immatriculée en Bachelor;
 b) avoir acquis 180 crédits au moins, conformément aux dispositions du
 présent règlement;
@@ -890,11 +893,11 @@ a) être immatriculée en Master;
 b) avoir acquis au moins 90 crédits (respectivement 120 crédits), dans le
 respect des dispositions du présent règlement;
 c) avoir obtenu une moyenne générale de 4 au moins.
+Le ou la titulaire d’un Master of Arts en lettres et sciences humaines ne peut ni
+obtenir un Master of Arts en sciences sociales ni un Master of Arts en sciences
+historiques dans les mêmes piliers et inversement.
 3
 
-Le ou la titulaire d’un Master of Arts en lettres et sciences humaines ne peut
-obtenir un Master of Arts en sciences sociales dans les mêmes piliers et
-inversement.
 4Le
 
 ou la titulaire d'un Master à 120 crédits conformément au présent
@@ -907,10 +910,13 @@ Master à 120 crédits dans les mêmes piliers.
 ou l’étudiante qui ne peut plus atteindre les 120 crédits pour le
 Master, mais qui satisfait les conditions de celui à 90 crédits peut demander la
 délivrance du Master à 90 crédits.
-Moyenne générale Art. 46 1La moyenne générale du titre est le résultat de la pondération des
+Moyenne générale Art. 46
 du titre
-moyennes de modules et des notes des enseignements isolés par le nombre
 
+1
+
+La moyenne générale du titre est le résultat de la pondération des
+moyennes de modules et des notes des enseignements isolés par le nombre
 de crédits attribués à chacun d’eux.
 2
 
@@ -925,10 +931,23 @@ Section 3: Elimination et procédure d’évaluation spéciale
 Elimination d’un
 pilier
 
-Art. 4725) 1Est éliminée d'un pilier toute personne qui échoue deux fois à un
+Art. 4728) 1Est éliminée d'un pilier toute personne qui échoue deux fois à un
 enseignement isolé obligatoire ou qui ne satisfait pas aux conditions de
 réussite d’un module au sens de l’article 42, sous réserve des conditions de
 réussite différentes prévues dans des enseignements suivis hors faculté.
+
+25)
+
+Teneur selon A du 10 mai 2016 (FO 2016 N° 25) avec effet au 20 septembre 2016
+Abrogé par A du 10 mai 2016 (FO 2016 N° 25) avec effet au 20 septembre 2016
+27) Teneur selon A du 3 mars 2020 (FO 2020 N° 16) avec effet au 1 er juin 2020
+28) Teneur selon A du 10 mai 2016 (FO 2016 N° 25) avec effet au 20 septembre 2016 et A du
+11 avril 2017 (FO 2017 N° 34) avec effet au 19 septembre 2017
+26)
+
+12
+
+416.310.1
 2
 
 L'étudiant ou l’étudiante éliminé-e d'un pilier peut en changer conformément à
@@ -938,28 +957,18 @@ cursus
 
 Art. 48
 
-24)
-25)
-
-12
-
 1
 
 Est éliminée du cursus, toute personne qui:
 
-Abrogé par A du 10 mai 2016 (FO 2016 N° 25) avec effet au 20 septembre 2016
-Teneur selon A du 10 mai 2016 (FO 2016 N° 25) avec effet au 20 septembre 2016 et A du
-11 avril 2017 (FO 2017 N° 34) avec effet au 19 septembre 2017
-
-416.310.1
 a) a été éliminée de deux piliers du même cursus, conformément à l'article
 précédent et/ou;
 b) ne respecte pas la durée maximale des études prévue à l’article 7.
-2
-
 En cas d’élimination, la Faculté délivre un relevé de notes complet et une
 attestation mentionnant les prestations pour lesquelles l’étudiant ou l’étudiante
 a obtenu des crédits, les notes obtenues et les crédits acquis.
+2
+
 Procédure
 d’évaluation
 spéciale
@@ -985,15 +994,15 @@ Section 4: Communication des résultats, remise du titre et mention
 Communication
 des résultats
 
-Art. 5026) 1La notification des résultats se fait par voie électronique à la fin de
+Art. 5029) 1La notification des résultats se fait par voie électronique à la fin de
 chaque session et vaut décision.
-2
-
 Les décisions d’élimination de pilier ou de cursus sont communiquées par
 courrier postal recommandé, accompagné du relevé de notes.
+2
+
 Remise du titre
 
-Art. 5127) 1Le titre correspondant est conféré à toute personne remplissant
+Art. 5130) 1Le titre correspondant est conféré à toute personne remplissant
 toutes les conditions de réussite conformément à l'article 45.
 2Le
 
@@ -1007,30 +1016,28 @@ jusqu'à la remise du titre et du Supplément au diplôme.
 Supplément au
 diplôme
 
-Art. 5228) Un Supplément au diplôme, contenant un descriptif du cursus
+Art. 5231) Un Supplément au diplôme, contenant un descriptif du cursus
 d’études suivi avec succès par l’étudiant ou l’étudiante est délivré en même
 temps que le titre. Pour le Master, il indique également la ou les orientation(s)
 ou spécialisation(s) choisie(s) pour chaque pilier ainsi que le titre du mémoire
 de Master.
 
 Mention
+29)
 
+Teneur selon A du 10 mai 2016 (FO 2016 N° 25) avec effet au 20 septembre 2016
+Teneur selon A du 10 mai 2016 (FO 2016 N° 25) avec effet au 20 septembre 2016
+31) Teneur selon A du 10 mai 2016 (FO 2016 N° 25) avec effet au 20 septembre 2016
+30)
+
+13
+
+416.310.1
 Art. 53 Le titre délivré porte la mention "excellent" si la moyenne générale est
 de 5,75 au moins, la mention "très bien" si la moyenne est de 5,5 au moins et
 la mention "bien" si la moyenne générale est de 5 au moins. Aucune mention
 n'est accordée si la moyenne est inférieure à 5.
 
-26)
-
-Teneur selon A du 10 mai 2016 (FO 2016 N° 25) avec effet au 20 septembre 2016
-Teneur selon A du 10 mai 2016 (FO 2016 N° 25) avec effet au 20 septembre 2016
-28)
-Teneur selon A du 10 mai 2016 (FO 2016 N° 25) avec effet au 20 septembre 2016
-27)
-
-13
-
-416.310.1
 CHAPITRE 7
 Equivalences et mobilité
 Equivalences
@@ -1056,12 +1063,12 @@ pour lesquelles l'étudiant ou l’étudiante souhaite faire valoir une
 e) une attestation officielle de l'établissement d'origine certifiant les
 enseignements suivis, les modes d'évaluation appliqués, ainsi que les notes
 et les crédits obtenus.
-3
-
 Les équivalences accordées sont validées en crédits et, pour autant qu’elles
 le soient dans la faculté d’origine, notées. Le cas échéant, pour les résultats
 formulés dans un système de notation différent de celui défini dans le présent
 règlement, le décanat a pouvoir de décision.
+3
+
 4Les
 
 personnes au bénéfice d’un titre délivré par l’Institut de langue et
@@ -1083,26 +1090,26 @@ La Faculté peut proposer au rectorat de conclure des conventions
 d'équivalences avec d'autres établissements d'enseignement supérieur.
 Mobilité
 
+14
+
 Art. 55 1Tout projet de mobilité, pour un semestre au moins et deux semestres
 au plus, fait l'objet d'un contrat d'études en mobilité.
-2
 
+416.310.1
 La Faculté accorde à l'étudiant ou l’étudiante, à son retour, l'équivalence des
 prestations prévues dans le contrat d'études, pour autant qu’elles soient
 considérées comme réussies.
+2
 
-14
-
-416.310.1
 TITRE V
 Dispositions finales et transitoires
-Procédure et voies Art. 5629) 1Les mesures prises en application du présent règlement font l’objet
+Procédure et voies Art. 5632) 1Les mesures prises en application du présent règlement font l’objet
 de droit
 d’une décision du décanat.
 2
 
 Au surplus, sont applicables les règles de procédure de la loi sur la procédure
-et la juridiction administratives (LPJA), du 27 juin 197930).
+et la juridiction administratives (LPJA), du 27 juin 197933).
 3
 
 Les décisions prises en application du présent règlement sont considérées
@@ -1112,10 +1119,10 @@ finales
 
 Art. 57 1Le présent règlement entre en vigueur au début de l’année
 académique 2016-2017, soit le 20 septembre 2016.
+Il abroge et remplace le règlement d’études et d’examens de la Faculté des
+lettres et sciences humaines, du 24 février 201034).
 2
 
-Il abroge et remplace le règlement d’études et d’examens de la Faculté des
-lettres et sciences humaines, du 24 février 201031).
 3
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
@@ -1123,7 +1130,7 @@ neuchâteloise.
 Dispositions
 transitoires
 
-Art. 5832) 1Les étudiants et étudiantes qui auront validé 120 crédits ECTS dans
+Art. 5835) 1Les étudiants et étudiantes qui auront validé 120 crédits ECTS dans
 le cadre de leur cursus de Bachelor ou 60 respectivement 90 crédits ECTS
 dans le cadre de leur cursus de Master à 90 respectivement 120 crédits ECTS
 au début de l’année académique 2016-2017, pourront, sur demande écrite
@@ -1133,8 +1140,6 @@ académique 2016-2017. Le cas échéant, les dispositions du présent règlement
 sur le report d’un examen de session (art. 34, al. 2) ou de sa répétition (art. 35)
 ne leur seront pas applicables, celles du règlement, du 24 février 2010, sur
 l’obligation de se présenter aux examens (art. 32 et 37) restant valables.
-2
-
 L’étudiant ou l’étudiante qui a présenté ou aurait dû présenter un examen
 sous le "régime" des trois tentatives conserve pour l’examen en question ses
 trois tentatives, indépendamment de l’entrée en vigueur du présent règlement.
@@ -1142,7 +1147,7 @@ Dans ce cas, les dispositions du présent règlement sur le report d’un examen
 de session (art. 34, al. 2) ou de sa répétition (art. 35) ne lui sont pas
 applicables, celles du règlement, du 24 février 2010, sur l’obligation de
 présenter l’examen (art. 32 et 37) restant valables.
-3
+2
 
 L’étudiant ou l’étudiante qui a été autorisé-e à rester au bénéfice de trois
 tentatives selon l’alinéa 1 ci-dessus et qui a présenté ou aurait dû présenter un
@@ -1151,29 +1156,28 @@ question ses trois tentatives, même après la fin de l’année académique 201
 examen de session (art. 34, al. 2) ou de sa répétition (art. 35) ne sont pas
 applicables, celles du règlement du 24 février 2010 sur l’obligation de
 présenter l’examen (art. 32) restant valables.
-4
+3
 
-Les étudiants et étudiantes ayant débuté un cursus en vue de l’obtention d’un
-Master of Arts en lettres et sciences humaines avant la rentrée académique
-2012-2013 peuvent demander d’obtenir un Master of Arts en sciences
-sociales, selon les termes de l’article 15.
-29)
+32)
 
 Teneur selon A du 11 avril 2017 (FO 2017 N° 34) avec effet au 19 septembre 2017
 RSN 152.130
-31)
-FO 2010 N° 31
-32)
-Teneur selon A du 10 mai 2016 (FO 2016 N° 25) avec effet au 20 septembre 2016
-30)
+34) FO 2010 N° 31
+35) Teneur selon A du 10 mai 2016 (FO 2016 N° 25) avec effet au 20 septembre 2016
+33)
 
 15
 
 416.310.1
+Les étudiants et étudiantes ayant débuté un cursus en vue de l’obtention d’un
+Master of Arts en lettres et sciences humaines avant la rentrée académique
+2012-2013 peuvent demander d’obtenir un Master of Arts en sciences
+sociales, selon les termes de l’article 15.
+4
 
 Ratifié par le rectorat le 29 juin 2015
 
-Disposition transitoire liée à la modification du 10 mai 201633)
+Disposition transitoire liée à la modification du 10 mai 201636)
 Les articles 41 et 42 du présent arrêté ne sont pas applicables aux étudiants et
 étudiantes qui ont été autorisés à rester au bénéfice de trois tentatives au sens
 de l’article 58. Les conditions de réussite des articles 36, 38 et 43, alinéa 1 du
@@ -1183,8 +1187,16 @@ de répétition de l’évaluation d’un enseignement au sein d’un module, ce
 répètent une note comprise entre 3 et 4, seule la nouvelle note obtenue est
 prise en considération, la précédente étant considérée comme un échec.
 
-33)
+Disposition transitoire liée à la modification du 3 mars 202037)
+Les étudiants et étudiantes ayant débuté un cursus en vue de l’obtention d’un
+Master of Arts en lettres et sciences humaines avant la rentrée académique
+2020-2021 peuvent demander d’obtenir un Master of Arts en sciences
+historiques, selon les termes de l’article 15.
+
+36)
+37)
 
 16
 
 FO 2016 N° 25
+FO 2020 N° 16
