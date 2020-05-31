@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "212.81"
 title: "Gesetz über das Sozialversicherungsgericht"
 lang: "de"
-version: "2020-04-01"
-source: "https://www.lexfind.ch/tolv/185621/de"
+version: "2020-06-01"
+source: "https://www.lexfind.ch/tolv/188472/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22135"
 format: "pdf"
 ---
@@ -41,10 +41,9 @@ h. die Familienzulagen in der Landwirtschaft (FLG)24,
 i. die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (AVIG)26,
 j. die Familienzulagen (FamZG)25.
 2 Im Weiteren ist das Sozialversicherungsgericht, soweit es das Bundesrecht vorschreibt oder zulässt, als einzige kantonale Gerichtsinstanz
-zuständig für:37
-a. Klagen nach Art. 73 des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG)18 einschliesslich die freiwillige Vorsorge der Personalvorsorgestiftungen gemäss
-Art. 89bis Abs. 5 und 6 des Schweizerischen Zivilgesetzbuches
-1. 4. 20 - 108
+zuständig für:
+a.40 Klagen nach Art. 73 des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG)18 einschliesslich der freiwilligen Vorsorge der Personalfürsorgestiftungen gemäss Art. 89 a Abs. 5 und 6 des Schweizerischen Zivilgesetzbuches
+1. 7. 20 - 109
 
 1
 
@@ -56,9 +55,8 @@ c.
 
 Gesetz über das Sozialversicherungsgericht (GSVGer)
 
-(ZGB)11 und Klagen nach Art. 142 ZGB11 in Verbindung mit
-Art. 25 a des Freizügigkeitsgesetzes (FZG)19 sowie nach Art. 25
-FZG19,
+(ZGB)11 und Klagen nach Art. 281 Abs. 3 der Schweizerischen
+Zivilprozessordnung (ZPO)12 in Verbindung mit Art. 25 a des Freizügigkeitsgesetzes (FZG)19 sowie nach Art. 25 FZG,
 Klagen über Streitigkeiten aus Zusatzversicherungen zur sozialen
 Krankenversicherung nach dem Bundesgesetz vom 18. März 1994
 über die Krankenversicherung20 im Sinne von Art. 7 ZPO12,
@@ -137,7 +135,7 @@ sich das Gericht gliedert.
 3 Jedes anwesende Mitglied ist verpflichtet, seine Stimme abzugeben.
 Bei Stimmengleichheit zählt die Stimme der Vorsitzenden oder des Vorsitzenden doppelt.
 
-1. 4. 20 - 108
+1. 7. 20 - 109
 
 3
 
@@ -150,8 +148,8 @@ Verordnungsrecht
 § 7. 1 Das Gesamtgericht regelt durch Verordnung
 a. die Organisation und den Geschäftsgang,
 b. die Gebühren, Kosten und Entschädigungen,
-c.31 die Organisation und die Aufgaben des juristischen Sekretariats
-und der Kanzlei.
+c.40 die Organisation und die Aufgaben der Gerichtsschreiberinnen
+und Gerichtsschreiber sowie der Kanzlei.
 2 Die Verordnungen gemäss lit. a und b bedürfen der Genehmigung
 des Kantonsrates.31
 
@@ -171,24 +169,23 @@ Spruchkörper
 Richterinnen und Richtern besetzt.
 2 In der Regel führt die Präsidentin, der Präsident, eine Vizepräsidentin oder ein Vizepräsident den Vorsitz.
 3 Die Referentin oder der Referent erlässt Erledigungsverfügungen, ausgenommen Nichteintretensentscheide.
-4 An den Verhandlungen und Beratungen nimmt ein Mitglied des
-juristischen Sekretariats teil. Es hat beratende Stimme.
+4 An den Verhandlungen und Beratungen nimmt eine Gerichtsschreiberin oder ein Gerichtsschreiber teil. Sie oder er hat beratende Stimme.40
 5 Entscheide können bei Einstimmigkeit auf dem Zirkulationsweg
 getroffen werden.
 
 Vorsitz
 
-§ 10.31 1 Das vorsitzende Mitglied trifft die prozessleitenden Anordnungen. Es kann diese Befugnis einem Mitglied des Gerichts oder
-des juristischen Sekretariats übertragen.
+§ 10. 1 Das vorsitzende Mitglied trifft die prozessleitenden Anordnungen. Es kann diese Befugnis einem Mitglied des Gerichts oder
+einer Gerichtsschreiberin oder einem Gerichtsschreiber übertragen.40
 2 Das vorsitzende Mitglied kann Verweise erteilen und Ordnungsbussen auferlegen. Es kann diese Befugnisse einem Mitglied des Gerichts übertragen.
 
 Einzelrichterliche
 Zuständigkeit
 
-§ 11.31 1 Die voll- und teilamtlichen Mitglieder des Gerichts entscheiden als Einzelrichterinnen und Einzelrichter Streitigkeiten, deren
-Streitwert Fr. 20 000 nicht übersteigt.
+§ 11.40 1 Die voll- und teilamtlichen Mitglieder des Gerichts entscheiden als Einzelrichterinnen und Einzelrichter Streitigkeiten, deren
+Streitwert Fr. 30 000 nicht übersteigt.
 2 Sie treffen in diesem Bereich die prozessleitenden Anordnungen.
-Diese Befugnisse können sie einem Mitglied des juristischen Sekretariats übertragen.
+Diese Befugnisse können sie einer Gerichtsschreiberin oder einem Gerichtsschreiber übertragen.
 3 Sie können Verweise erteilen und Ordnungsbussen auferlegen.
 
 4
@@ -202,7 +199,7 @@ Kammer zur Behandlung in ordentlicher Besetzung überwiesen werden.
 
 § 12.37 Ergänzend finden sinngemäss Anwendung:
 a. § 5 a VRG3 zum Ausstand,
-b. Art. 191 und 193 ZPO12 zur Rechtshilfe.
+b.40 Art. 194 und 196 ZPO zur Rechtshilfe.
 
 Ergänzende
 Bestimmungen
@@ -223,9 +220,9 @@ Ausgang des Verfahrens haben oder wenn eine Partei ein schutzwürdiges Interesse
 3 Die prozessleitenden Anordnungen sowie der Entscheid in der
 Sache selber sind auch für die Beigeladenen verbindlich.
 § 15. Die Parteien können sich vertreten oder verbeiständen lassen. Vertretung
-§ 16.36 1 Einer Partei, der die nötigen Mittel fehlen und deren Be- Unentgeltliche
-gehren nicht offensichtlich aussichtslos erscheint, wird in kostenpflich- Rechtspflege
-tigen Verfahren auf Gesuch die Bezahlung von Verfahrenskosten erlassen.
+§ 16. 1 Einer Partei, der die nötigen Mittel fehlen und deren Be- Unentgeltliche
+gehren nicht aussichtslos erscheint, wird in kostenpflichtigen Verfahren Rechtspflege
+auf Gesuch die Bezahlung von Verfahrenskosten und Kostenvorschüssen erlassen.40
 2 Es wird ihr überdies auf Gesuch eine unentgeltliche Rechtsvertretung bestellt, wenn sie nicht in der Lage ist, ihre Rechte im Verfahren
 selbst zu wahren.
 3 Juristischen Personen wird die unentgeltliche Rechtspflege nicht
@@ -233,7 +230,7 @@ gewährt.
 4 Eine Partei, der die unentgeltliche Rechtspflege gewährt wurde,
 ist zur Nachzahlung verpflichtet, sobald sie dazu in der Lage ist. Der
 Anspruch des Kantons verjährt zehn Jahre nach Abschluss des Verfahrens.
-1. 4. 20 - 108
+1. 7. 20 - 109
 
 5
 
@@ -277,12 +274,12 @@ Stellungnahmen
 die Umstände rechtfertigen, zur mündlichen Verhandlung vorgeladen
 werden.31
 4 Die Parteien werden zur Ergänzung ihrer Ausführungen aufgefordert, soweit letztere unvollständig oder unklar sind.
-§ 20.31
 
 Rechtsauskünfte
-Vorinstanz
 
-Das juristische Sekretariat erteilt Rechtsauskünfte.
+§ 20.40 Die Gerichtsschreiberinnen und Gerichtsschreiber erteilen Rechtsauskünfte.
+
+Vorinstanz
 
 § 21.31 1 Die Vorinstanz reicht die massgeblichen Akten systematisch erfasst ein.
 2 Sie kann sich vernehmen lassen. Das Gericht kann sie dazu verpflichten.
@@ -326,7 +323,7 @@ die Besetzung des Gerichts, eine Begründung, das Dispositiv und eine Mitteilung
 Entscheide
 Rechtsmittelbelehrung.31
 
-1. 4. 20 - 108
+1. 7. 20 - 109
 
 7
 
@@ -342,16 +339,9 @@ Rechtsmittelfristen beginnen mit der Zustellung des begründeten Entscheids zu l
 Ergänzende
 Bestimmungen
 
-a.
-b.
-c.
-d.
-
-§ 28.37 Ergänzend finden sinngemäss Anwendung:
-1. Teil, 3. bis 10. Titel der ZPO12,
-2. Teil, 3. Titel der ZPO12,
-2. Teil, 10. Titel, 1. Kapitel der ZPO12,
-§§ 121 f. und 133–136 GOG4.
+§ 28.40 Ergänzend finden sinngemäss Anwendung:
+a. die Zivilprozessordnung,
+b. §§ 121 f., 124 f. und 132–136 GOG4.
 
 D. Revision
 Revisionsgründe
@@ -388,6 +378,7 @@ Bestimmungen
 
 § 32. Das Revisionsverfahren richtet sich im Übrigen sinngemäss
 nach der Zivilprozessordnung12.
+
 8
 
 Gesetz über das Sozialversicherungsgericht (GSVGer)
@@ -400,10 +391,13 @@ setzen so vorgeschrieben ist.
 2 Einer Partei, die sich mutwillig oder leichtsinnig verhält, kann in
 kostenlosen Verfahren jedoch eine Gerichtskostenpauschale auferlegt
 werden.36
-§ 33 a.35 1 In kostenpflichtigen Verfahren richtet sich die Pflicht Sicherstellung
-zur Sicherstellung der Gerichtskosten sinngemäss nach § 15 des Verwal- der Gerichtskosten
-tungsrechtspflegegesetzes vom 24. Mai 19593.
-2 Wird kein Kostenvorschuss geleistet, tritt das Gericht auf die Beschwerde nicht ein. Diesfalls werden keine Kosten erhoben.
+3 Wenn die Umstände es rechtfertigen, werden in kostenpflichtigen
+Verfahren keine Kosten auferlegt.39
+§ 33 a.40 1 Die Partei, die das Gericht anruft, kann in kostenpflich- Sicherstellung
+tigen Verfahren zu einem Kostenvorschuss bis zur Höhe der mutmass- der Gerichtskosten
+lichen Gerichtskosten verpflichtet werden.
+2 Wird der Kostenvorschuss nicht geleistet, tritt das Gericht auf die
+Eingabe nicht ein. Diesfalls werden keine Kosten auferlegt.
 § 34.31 1 Stellt die obsiegende Partei einen entsprechenden Antrag Entschädigunoder ist dies von andern Gesetzen so vorgesehen, verpflichtet das Ge- gen
 richt die unterliegende Partei zum Ersatz der Parteikosten.
 2 Den Versicherungsträgern und den Gemeinwesen steht dieser Anspruch nur zu, soweit er von andern Gesetzen nicht ausgeschlossen ist.
@@ -422,17 +416,19 @@ angegliedert und untersteht seiner administrativen Aufsicht.
 leitende Mitglied des Schiedsgerichts noch seine Stellvertretung angehören.36
 3 Das Sozialversicherungsgericht erlässt eine Verordnung gemäss den
 §§ 38 Abs. 3 und 47 Abs. 2. Die Verordnung unterliegt der Genehmigung durch den Kantonsrat.
-§ 37.31 Die §§ 4, 5 a, 8–10 und 12–32 kommen ergänzend zur An- 3. Ergänzendes
-Recht
-wendung.
 
-1. 4. 20 - 108
+1. 7. 20 - 109
 
 9
 
 212.81
 
 Gesetz über das Sozialversicherungsgericht (GSVGer)
+
+3. Ergänzendes
+Recht
+
+§ 37.31 Die §§ 4, 5 a, 8–10 und 12–32 kommen ergänzend zur Anwendung.
 
 Organisation
 1. Bestand
@@ -471,8 +467,7 @@ Mitglied
 
 § 42.31 Das leitende Mitglied des Schiedsgerichts
 a. trifft unter Vorbehalt von § 50 die prozessleitenden Anordnungen,
-wobei es diese Befugnis einem Mitglied des juristischen Sekretariats
-übertragen kann,
+wobei es diese Befugnis einer Gerichtsschreiberin oder einem Gerichtsschreiber übertragen kann,
 b. leitet die Sühnverhandlung und führt das Instruktionsverfahren
 durch,
 c. erlässt Erledigungsverfügungen, ausgenommen Nichteintretensentscheide.
@@ -488,6 +483,8 @@ Verfahrenseinleitung
 der Kanzlei des Sozialversicherungsgerichts eingereicht.
 2 Die Gegenpartei erhält Gelegenheit zur freiwilligen vorläufigen
 Stellungnahme.
+
+40
 
 10
 
@@ -522,7 +519,7 @@ Beweis2 Im Übrigen richten sich der Schriftenwechsel und die Durchfüh- verfahr
 rung eines Beweisverfahrens nach den Bestimmungen, wie sie vor dem
 Sozialversicherungsgericht gelten.
 
-1. 4. 20 - 108
+1. 7. 20 - 109
 
 11
 
@@ -614,7 +611,7 @@ LS 161.
 19 SR 831.42.
 2
 
-1. 4. 20 - 108
+1. 7. 20 - 109
 
 13
 
@@ -654,6 +651,10 @@ und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessg
 In Kraft seit 1. Januar 2011.
 38 Fassung gemäss Einführungsgesetz zum Krankenversicherungsgesetz vom
 29. April 2019 (OS 75, 174; ABl 2016-10-07). In Kraft seit 1. April 2020.
+39 Eingefügt durch G vom 25. November 2019 (OS 75, 270; ABl 2018-06-01). In
+Kraft seit 1. Juni 2020.
+40 Fassung gemäss G vom 25. November 2019 (OS 75, 270; ABl 2018-06-01). In
+Kraft seit 1. Juni 2020.
 21
 
 14
