@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "131.11"
 title: "Geschäftsreglement des Kantonsrates"
 lang: "de"
-version: "2019-09-18"
-source: "https://www.lexfind.ch/tolv/76906/de"
+version: "2020-06-01"
+source: "https://www.lexfind.ch/tolv/195165/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15413"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 131.11
 
 Geschäftsreglement des Kantonsrates*
-vom 24. Oktober 1979 (Stand 18. September 2019)
+vom 24. Oktober 1979 (Stand 1. Juni 2020)
 
 Der Grosse Rat des Kantons St.Gallen
 hat den Bericht des Büros und der Fraktionspräsidenten 1 vom 21. April 19772 und
@@ -162,9 +162,9 @@ bzw. die Auflösung des Dienstverhältnisses;
 d) legt das Reglement aus und überwacht dessen Anwendung;
 e) unterbreitet dem Kantonsrat auf Mitte der vierjährigen Amtsdauer einen Bericht über die Tätigkeit des Parlamentes und schlägt gegebenenfalls Verbesserungen von Organisation und Verfahren vor;
 f) bereitet Reglementsänderungen und Beschlüsse vor, welche die Geschäftsordnung des Kantonsrates betreffen;
-g)* bereitet den Abschnitt «Kantonsrat» des Budgets vor und überwacht diese
-Ausgaben;
-h)* vereinbart mit dem Staatssekretär die unterstützenden Leistungen der Staatskanzlei im Aufgabenbereich der Parlamentsdienste.
+g)* erstellt die Abschnitte «Kantonsrat» und «Parlamentsdienste» des Budgets;
+gbis)* überwacht die Verwendung der Kredite, soweit es diese Aufgabe nicht der
+Leiterin oder dem Leiter der Parlamentsdienste überträgt;
 1
 
 8
@@ -174,6 +174,7 @@ Art. 116 Abs. 4 des BG über die Bundesversammlung vom 13. Dezember 2002, SR 171
 3
 
 131.11
+h)* vereinbart mit dem Staatssekretär die unterstützenden Leistungen der Staatskanzlei im Aufgabenbereich der Parlamentsdienste.
 2
 
 Entscheide des Präsidiums können an den Kantonsrat weitergezogen werden.
@@ -201,9 +202,8 @@ Er vertritt den Kantonsrat nach aussen, wacht über dessen Rechte sowie über di
 Befolgung des Reglementes und sorgt für Ruhe und Ordnung im Sitzungssaal.
 2
 
+Er unterzeichnet zusammen mit der Leiterin oder dem Leiter der Parlamentsdienste im Namen des Kantonsrates.*
 3
-
-Er unterzeichnet zusammen mit dem Staatssekretär im Namen des Kantonsrates.
 
 Er kann anstelle des Präsidiums dringliche Ersatzwahlen in Kommissionen treffen.
 4
@@ -233,14 +233,14 @@ Stimmenzähler
 Die Stimmenzähler führen die Anwesenheitskontrolle des Kantonsrates und ermitteln die Abstimmungs- und Wahlergebnisse.
 1
 
+4
+
+131.11
 Ist ein Stimmenzähler während der Ratsverhandlungen verhindert, so bezeichnet
 der Präsident einen früheren Stimmenzähler als Stellvertreter. Dieser soll nach
 Möglichkeit der gleichen Fraktion angehören wie der verhinderte Stimmenzähler.
 2
 
-4
-
-131.11
 Sind in einer Session zeitraubende geheime Wahlen durchzuführen, so kann das
 Präsidium zusätzliche Stimmenzählergruppen einsetzen. Nach Möglichkeit werden frühere Stimmenzähler beigezogen.
 3
@@ -286,26 +286,17 @@ d)* …
 e)* …
 1
 
-1bis
-
-a)
-b)
-c)
-d)
-
 Sie berät insbesondere vor:*
-die Gültigkeit der Wahl der Mitglieder des Kantonsrates;
-die Geschäftsberichte der kantonalen Gerichte;
-die Wahlvorschläge der Fraktionen für die kantonalen Gerichte;
-Berichte und Anträge aus Administrativuntersuchungen, Disziplinarfällen sowie Straf- und Verantwortlichkeitsklagen betreffend oberste kantonale Behörden;
+a) die Gültigkeit der Wahl der Mitglieder des Kantonsrates;
+b) die Geschäftsberichte der kantonalen Gerichte;
+1bis
 
 5
 
 131.11
-e)
-
-an den Kantonsrat gerichtete Petitionen.
-
+c) die Wahlvorschläge der Fraktionen für die kantonalen Gerichte;
+d) Berichte und Anträge aus Administrativuntersuchungen, Disziplinarfällen sowie Straf- und Verantwortlichkeitsklagen betreffend oberste kantonale Behörden;
+e) an den Kantonsrat gerichtete Petitionen.
 Sie behandelt an den Kantonsrat gerichtete Eingaben, soweit sie diese nicht einer anderen ständigen Kommission überweist.*
 1ter
 
@@ -353,13 +344,13 @@ a)* den Geschäftsbericht der Regierung;
 b)* die Jahres- und Geschäftsberichte der selbständigen öffentlich-rechtlichen
 Anstalten;
 c)* den Tätigkeitsbericht der kantonalen Fachstelle für Datenschutz;
-d)* die Strategie der Aussenbeziehungen;
-e)* Berichte und Anträge der Regierung über Fristverlängerungen zur Behandlung von Initiativbegehren.
 3
 
 6
 
 131.11
+d)* die Strategie der Aussenbeziehungen;
+e)* Berichte und Anträge der Regierung über Fristverlängerungen zur Behandlung von Initiativbegehren.
 4
 
 …*
@@ -878,13 +869,12 @@ a) Aufgaben
 
 …*
 
-Der Staatssekretär nimmt an den Sitzungen des Kantonsrates teil, steht dem Präsidenten in der Amtsführung zur Seite und hat das Recht, sich in Angelegenheiten
-der Staatskanzlei an der Diskussion zu beteiligen. 12*
+Der Staatssekretär nimmt an den Sitzungen des Kantonsrates teil und hat das
+Recht, sich in Angelegenheiten der Staatskanzlei an der Diskussion zu beteiligen.*
 2
 
+Er hat im Präsidium beratende Stimme, soweit der Geschäftskreis der Staatskanzlei oder die Zusammenarbeit zwischen Regierung und Kantonsrat betroffen sind.*
 3
-
-Er hat im Präsidium beratende Stimme.
 
 Art. 44*
 
@@ -901,26 +891,23 @@ Art. 45bis*
 
 Leiterin oder Leiter der Parlamentsdienste
 
-Die Leiterin oder der Leiter der Parlamentsdienste führt unter Aufsicht des Präsidiums und nach dessen Weisungen die Parlamentsdienste. Sie oder er ist dem Präsidenten unterstellt.
+Die Leiterin oder der Leiter der Parlamentsdienste führt unter Aufsicht des Präsidiums und nach dessen Weisungen die Parlamentsdienste. Sie oder er ist dem Präsidenten unterstellt und hat die Stellung einer Generalsekretärin oder eines Generalsekretärs.*
 1
 
 Die Leiterin oder der Leiter der Parlamentsdienste:
-a) steht dem Kantonsrat unmittelbar zur Verfügung;
-b) ist für die Protokollführung im Kantonsrat verantwortlich;
-c) führt Geschäfte und Protokoll des Präsidiums.
+a)* steht dem Kantonsrat und dem Präsidium unmittelbar zur Verfügung;
+abis)* steht dem Präsidenten in der Amtsführung zur Seite;
+b)* sorgt für die Protokollführung im Kantonsrat und im Präsidium;
+c)* führt die Geschäfte des Präsidiums und nimmt an den Sitzungen mit beratender Stimme teil.
 2
-
-3
-
-Das Präsidium regelt die Stellvertretung.
-
-12
-
-Art. 8 Abs. 3 dieses Erlasses.
 
 15
 
 131.11
+3
+
+Das Präsidium regelt die Stellvertretung.
+
 Art. 45ter*
 
 Ratsdienst
@@ -965,6 +952,9 @@ f) weitere ihm vom Präsidium und im Einzelfall vom Kommissionspräsidenten
 übertragene Aufgaben erfüllt.
 1
 
+16
+
+131.11
 Art. 47
 1
 
@@ -972,9 +962,6 @@ Finanzkontrolle
 
 Die kantonale Finanzkontrolle besorgt das Sekretariat der Finanzkommission.
 
-16
-
-131.11
 Sie unterstützt die Finanzkommission. Insbesondere stellt sie ihre Revisionsberichte zur Verfügung und führt Revisionsaufträge aus.
 2
 
@@ -1159,11 +1146,11 @@ Vertraulichkeit
 Die Kommissionsberatungen dienen der freien Meinungsbildung.
 
 Nicht bekannt gegeben werden dürfen:*
-a) dem Amtsgeheimnis13 unterstehende Gegenstände der Kommissionsberatungen;
+a) dem Amtsgeheimnis12 unterstehende Gegenstände der Kommissionsberatungen;
 b) die Urheber einzelner Meinungsäusserungen.
 2
 
-13
+12
 
 Art. 320 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937, SR 311.0.
 
@@ -2316,10 +2303,10 @@ Abgestimmt wird mit der elektronischen Abstimmungsanlage.
 
 Das Präsidium kann Richtlinien erlassen.
 
-Vorbehalten bleiben die Bestimmungen über die Abstimmung ohne elektronische Abstimmungsanlage.14
+Vorbehalten bleiben die Bestimmungen über die Abstimmung ohne elektronische Abstimmungsanlage.13
 3
 
-14
+13
 
 Siehe Art. 133quinquies ff. dieses Erlasses.
 
@@ -2513,7 +2500,7 @@ Art. 144*
 
 Kurzprotokoll
 
-Die Parlamentsdienste veröffentlichen nach Sessionsschluss im Amtsblatt 15 ein
+Die Parlamentsdienste veröffentlichen nach Sessionsschluss im Amtsblatt 14 ein
 Kurzprotokoll über die Verhandlungen des Kantonsrates.*
 1
 
@@ -2565,7 +2552,7 @@ c) Berichtigungen
 Einsprachen können innert vierzehn Tagen, nachdem das Protokoll zur Verfügung gestellt wurde, den Parlamentsdiensten schriftlich eingereicht werden.*
 2
 
-15
+14
 
 Art. 7 GGA, sGS 0.1.
 
@@ -2604,48 +2591,55 @@ Kantonsratsprotokoll massgeblich geworden ist, anschliessend gelöscht.*
 
 IV. Entschädigungen
 1. Mitglieder des Kantonsrates*
-Art. 150*
 
 (4.)
 (4.1.)
 
-Sitzungen
-
-Die Mitglieder des Kantonsrates erhalten für jede Sitzung des Kantonsrates und
-seiner Kommissionen, an der sie teilnehmen, ein Taggeld.
+Art. 149ter* Grundentschädigung
 1
 
-Wer am gleichen Tag an zwei Sitzungen teilnimmt, erhält ein erhöhtes Taggeld,
-wenn jede Sitzung mindestens zwei Stunden dauert.
+Die Mitglieder des Kantonsrates erhalten eine Grundentschädigung je Jahr.
+
+Bei unterjährigem Eintritt in den Rat oder unterjährigem Austritt aus dem Rat
+wird die Grundentschädigung anteilmässig ausgerichtet.
+2
+
+Art. 150*
+
+Sitzungen
+
+Die Mitglieder des Kantonsrates erhalten für jede Sitzung des Kantonsrates, des
+Präsidiums und der Kommissionen, an der sie teilnehmen, ein Taggeld.*
+1
+
+Wer am gleichen Tag an wenigstens zwei Sitzungen von jeweils zwei Stunden
+Dauer oder mehr teilnimmt, erhält ein erhöhtes Taggeld.*
 2
 
 3
 
-Wer wenigstens an der Hälfte der Sitzung teilnimmt, erhält ein halbes Taggeld.
-
-Mitglieder, die ausserhalb des Sitzungsorts wohnen, erhalten je Sitzungstag einen
-Entfernungszuschlag je Strassenkilometer der Hin- und der Rückfahrt von und zu
-ihrem Wohnort.
-4
-
-Art. 150bis* Infrastruktur
-1
-
-Die Mitglieder des Kantonsrates erhalten einen Infrastrukturbeitrag je Jahr.
+…*
 
 42
 
 131.11
+Mitglieder, die ausserhalb des Sitzungsorts wohnen, erhalten je Sitzungstag einen
+Entfernungszuschlag je Strassenkilometer der Hin- und der Rückfahrt von und zu
+ihrem Wohnort. Findet die Sitzung ausserhalb des Kantons St.Gallen statt, wird
+anstelle des Entfernungszuschlags eine Fahrtentschädigung in Höhe der Fahrtkosten erster Klasse mit dem öffentlichen Verkehr vom Wohnort zum Sitzungsort
+und zurück ausgerichtet.*
+4
+
+Art. 150bis* …
 Art. 151*
 
-Besondere Aufträge
+Besondere Aufträge und Anlässe*
 
-Kommissionsmitglieder, die im Auftrag der Kommission Besichtigungen und
-Besprechungen durchführen, erhalten Taggeld und Entfernungszuschlag wie für
-Sitzungen.
+Mitglieder des Kantonsrates, die im Auftrag des Präsidiums oder einer Kommission Besichtigungen, Befragungen und Besprechungen durchführen, erhalten Taggeld und Entfernungszuschlag oder Fahrtentschädigung wie für Sitzungen.*
 1
 
-Mitglieder des Präsidiums, die den Kantonsrat an einem Anlass vertreten, erhalten Taggeld und Entfernungszuschlag.
+Mitglieder des Präsidiums, die keine Funktions- oder Aufwandentschädigung erhalten, erhalten Taggeld und Entfernungszuschlag oder Fahrtentschädigung, wenn
+sie den Kantonsrat an einem Anlass vertreten.*
 2
 
 Art. 152*
@@ -2655,22 +2649,20 @@ Kontrolle
 Die Entschädigungen für Sitzungen des Kantonsrates werden aufgrund der Anwesenheitskontrolle ausgerichtet.
 1
 
-Die Entschädigungen für Kommissionssitzungen und für besondere Aufträge
-werden aufgrund der vom Kommissionspräsidenten, von der Geschäftsführerin
-oder vom Geschäftsführer oder von den Parlamentsdiensten geprüften Listen ausgerichtet.*
+Die weiteren Entschädigungen werden aufgrund der vom Kommissionspräsidenten, von der Geschäftsführerin oder vom Geschäftsführer oder von den Parlamentsdiensten geprüften Listen ausgerichtet.*
 2
 
 Art. 153
 
 Verpflegung und Unterkunft
 
-Dauert eine Kommissionssitzung mindestens drei Stunden, so gehen die Kosten
-der gemeinsamen Verpflegung zulasten des Staates.
+Dauert eine Kommissionssitzung wenigstens drei Stunden, gehen die Kosten der
+gemeinsamen Verpflegung zulasten des Staates.*
 1
 
 Bei mehrtägigen Kommissionssitzungen trägt der Staat auch die Kosten der
 gemeinsam bestellten Unterkunft. In diesem Fall wird der Entfernungszuschlag
-nur einmal ausgerichtet.
+oder die Fahrtentschädigung nur einmal ausgerichtet.*
 2
 
 Art. 154*
@@ -2685,17 +2677,16 @@ ausgerichtet.
 Die Ausrichtung der zusätzlichen Entschädigung ordnet der Präsident der Fraktion an, der das Mitglied angehört.
 2
 
+43
+
+131.11
 Art. 154bis* Mitglieder der Vertretungen
 Die Mitglieder des Kantonsrates werden für ihre Tätigkeit in Vertretungen entschädigt.
 1
 
-Die Entschädigung richtet sich nach den Bestimmungen dieses Reglementes über
-die Entschädigung der Mitglieder des Kantonsrates.
+Die Entschädigung richtet sich nach den Bestimmungen von Art. 150 dieses Reglementes.*
 2
 
-43
-
-131.11
 2. Präsidenten und Berichterstatter
 Art. 155*
 
@@ -2711,7 +2702,7 @@ Art. 156*
 
 Funktionsentschädigung
 
-Präsident und Vizepräsident des Kantonsrates erhalten eine Repräsentationsentschädigung je Amtsjahr.
+Präsident und Vizepräsident des Kantonsrates erhalten eine Aufwandentschädigung je Amtsjahr.*
 1
 
 Die Präsidenten der ständigen Kommissionen erhalten eine Aufwandentschädigung je Jahr.
@@ -2748,6 +2739,9 @@ Sie werden für eine Fort- und Weiterbildung der Fraktion von einem Tag je Jahr
 entschädigt.
 2
 
+44
+
+131.11
 Zur Vorbereitung der Beratung anspruchsvoller Vorlagen kann das Präsidium
 die Ausrichtung der Entschädigung für eine zusätzliche Fraktionssitzung beschliessen.
 3
@@ -2756,9 +2750,6 @@ Art. 158bis* b) Präsidenten
 Die Fraktionspräsidenten erhalten für die von ihnen geleiteten Fraktionssitzungen das doppelte Taggeld.
 1
 
-44
-
-131.11
 2
 
 Sie erhalten eine Aufwandentschädigung je Jahr.
@@ -2770,23 +2761,27 @@ Das Präsidium legt die Höhe der Aufwandentschädigung fest.
 Art. 158ter* c) Berechnung
 Für die ausserhalb der Sitzungstage des Kantonsrates stattfindende vorbereitende
 Fraktionssitzung erhalten die teilnehmenden Mitglieder des Kantonsrates Taggeld
-und Entfernungszuschlag wie für die Sitzungen des Kantonsrates.
+und Entfernungszuschlag oder Fahrtentschädigung wie für die Sitzungen des
+Kantonsrates.*
 1
 
-Für die an einem Sitzungstag des Kantonsrates stattfindende vorbereitende Fraktionssitzung erhalten die teilnehmenden Mitglieder des Kantonsrates das erhöhte
-Taggeld für zwei Sitzungen am gleichen Tag, wenn die vorbereitende Sitzung wenigstens eine Stunde dauert.
+Für die an einem Sitzungstag des Kantonsrates stattfindende vorbereitende Fraktionssitzung und die Sitzung des Kantonsrates erhalten die teilnehmenden Mitglieder des Kantonsrates das erhöhte Taggeld für zwei Sitzungen am gleichen Tag,
+wenn die vorbereitende Sitzung wenigstens zwei Stunden dauert.*
 2
 
-Für die Fort- und Weiterbildung der Fraktion erhalten die teilnehmenden Mitglieder des Kantonsrates Taggeld und Entfernungszuschlag wie für die Sitzungen
-des Kantonsrates.
+Für die Fort- und Weiterbildung der Fraktion erhalten die teilnehmenden Mitglieder des Kantonsrates Taggeld und Entfernungszuschlag oder Fahrtentschädigung wie für die Sitzungen des Kantonsrates.*
 3
+
+Für die ausserhalb der Sitzungstage des Kantonsrates stattfindende vorbereitende
+Fraktionsvorstandssitzung erhalten die teilnehmenden Mitglieder des Kantonsrates Taggeld und Entfernungszuschlag oder Fahrtentschädigung wie für die Sitzungen des Kantonsrates, sofern nicht am gleichen Tag eine Fraktionssitzung stattfindet.*
+4
 
 b) übrige Fraktionstätigkeit
 Art. 159
 
 (4.3.2.)
 
-Fraktionsvergütung16
+Fraktionsvergütung15
 
 Die Fraktion erhält vom Staat eine jährliche Vergütung für die Vorbereitung der
 Ratsgeschäfte.
@@ -2796,6 +2791,14 @@ Die Vergütung erstreckt sich auf den Personal- und Sachaufwand des Sekretariats
 sowie auf die Beschaffung von Unterlagen für die Fraktionstätigkeit.
 2
 
+15
+
+Siehe Ziff. 2 des KRB über die Entschädigung der Mitglieder und der Fraktionen des
+Kantonsrates, sGS 131.12.
+
+45
+
+131.11
 Art. 160*
 
 Festsetzung
@@ -2809,16 +2812,7 @@ Mitglieder des Kantonsrates, die keiner Fraktion angehören, erhalten eine jähr
 
 Art. 161*
 
-16
-
 …
-
-Siehe Ziff. 2 des KRB über die Entschädigung der Mitglieder und der Fraktionen des
-Kantonsrates, sGS 131.12.
-
-45
-
-131.11
 
 V. Schlussbestimmungen
 Art. 162
@@ -2826,7 +2820,7 @@ Art. 162
 
 Aufhebung bisherigen Rechts
 
-Das Reglement des Grossen Rates vom 5. Mai 195317 wird aufgehoben.
+Das Reglement des Grossen Rates vom 5. Mai 195316 wird aufgehoben.
 
 Art. 163
 1
@@ -2845,7 +2839,7 @@ Für die vor Vollzugsbeginn dieses Erlasses gutgeheissenen Motionen und Postulat
 Erlasses zu laufen.
 1
 
-17
+16
 
 46
 
@@ -2872,10 +2866,13 @@ Art. 7, Abs. 1, cquater
 Art. 7, Abs. 1, cquinquies)
 Art. 7, Abs. 1, g)
 Art. 7, Abs. 1, g)
+Art. 7, Abs. 1, g)
+Art. 7, Abs. 1, gbis)
 Art. 7, Abs. 1, h)
 Art. 7, Abs. 4
 Art. 7, Abs. 5
 Art. 8
+Art. 8, Abs. 3
 Art. 10
 Art. 11
 Art. 12
@@ -2892,9 +2889,6 @@ Art. 14, Abs. 1, d)
 Art. 14, Abs. 1, e)
 Art. 14, Abs. 1bis
 Art. 14, Abs. 1ter
-Art. 14, Abs. 2
-Art. 14bis
-Art. 14bis, Abs. 1
 
 Änderungstyp
 Grunderlass
@@ -2914,9 +2908,12 @@ eingefügt
 eingefügt
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -2934,9 +2931,6 @@ aufgehoben
 aufgehoben
 eingefügt
 eingefügt
-aufgehoben
-geändert
-geändert
 
 nGS-Fundstelle
 14–85
@@ -2956,10 +2950,13 @@ nGS-Fundstelle
 2019-064
 2016-036
 2016-054
+2020-040
+2020-040
 2016-036
 2016-054
 2019-064
 37–76
+2020-040
 37–76
 37–76
 43–82
@@ -2975,9 +2972,6 @@ nGS-Fundstelle
 2019-064
 2019-064
 2019-064
-2019-064
-2019-064
-37–76
 2019-064
 
 Erlassdatum
@@ -2998,10 +2992,13 @@ Erlassdatum
 18.09.2019
 03.06.2015
 26.04.2016
+20.05.2020
+20.05.2020
 03.06.2015
 26.04.2016
 18.09.2019
 25.09.2002
+20.05.2020
 25.09.2002
 25.09.2002
 16.04.2008
@@ -3017,9 +3014,6 @@ Erlassdatum
 18.09.2019
 18.09.2019
 18.09.2019
-18.09.2019
-18.09.2019
-25.09.2002
 18.09.2019
 
 Vollzugsbeginn
@@ -3040,10 +3034,13 @@ keine Angabe
 18.09.2019
 01.06.2016
 01.06.2016
+01.06.2020
+01.06.2020
 01.06.2016
 01.06.2016
 18.09.2019
 keine Angabe
+01.06.2020
 keine Angabe
 keine Angabe
 keine Angabe
@@ -3060,14 +3057,14 @@ keine Angabe
 18.09.2019
 18.09.2019
 18.09.2019
-18.09.2019
-keine Angabe
-18.09.2019
 
 47
 
 131.11
 Bestimmung
+Art. 14, Abs. 2
+Art. 14bis
+Art. 14bis, Abs. 1
 Art. 14bis, Abs. 2
 Art. 14ter
 Art. 15
@@ -3108,13 +3105,13 @@ Art. 16ter
 Art. 16quater
 Art. 16quater
 Art. 17
-Art. 18
-Art. 18, Abs. 2
-Art. 19
 
 48
 
 Änderungstyp
+aufgehoben
+geändert
+geändert
 geändert
 aufgehoben
 geändert
@@ -3155,11 +3152,11 @@ aufgehoben
 eingefügt
 aufgehoben
 aufgehoben
-geändert
-eingefügt
-geändert
 
 nGS-Fundstelle
+2019-064
+37–76
+2019-064
 2019-064
 37–76
 46–50
@@ -3200,11 +3197,11 @@ nGS-Fundstelle
 43–82
 2016-054
 30–2
-45–83
-2016-054
-43–82
 
 Erlassdatum
+18.09.2019
+25.09.2002
+18.09.2019
 18.09.2019
 25.09.2002
 14.02.2011
@@ -3245,13 +3242,13 @@ Erlassdatum
 16.04.2008
 26.04.2016
 01.12.1994
-22.09.2010
-26.04.2016
-16.04.2008
 
 Vollzugsbeginn
 18.09.2019
 keine Angabe
+18.09.2019
+18.09.2019
+keine Angabe
 keine Angabe
 18.09.2019
 18.09.2019
@@ -3287,15 +3284,15 @@ keine Angabe
 01.06.2016
 keine Angabe
 01.06.2016
-keine Angabe
-01.06.2016
-keine Angabe
 keine Angabe
 01.06.2016
 keine Angabe
 
 131.11
 Bestimmung
+Art. 18
+Art. 18, Abs. 2
+Art. 19
 Art. 19, Abs. 1
 Art. 19bis
 Art. 19ter
@@ -3335,13 +3332,13 @@ Art. 40
 Art. 41
 Art. 41
 Art. 42
-Art. 42
-Art. 42, Abs. 1
-Art. 42, Abs. 2
 
 Änderungstyp
 geändert
 eingefügt
+geändert
+geändert
+eingefügt
 eingefügt
 aufgehoben
 geändert
@@ -3378,12 +3375,12 @@ geändert
 geändert
 geändert
 aufgehoben
-geändert
-Artikeltitel geändert
-geändert
 geändert
 
 nGS-Fundstelle
+45–83
+2016-054
+43–82
 2016-054
 43–82
 43–82
@@ -3392,6 +3389,9 @@ nGS-Fundstelle
 2019-064
 
 Erlassdatum
+22.09.2010
+26.04.2016
+16.04.2008
 26.04.2016
 16.04.2008
 16.04.2008
@@ -3400,6 +3400,9 @@ Erlassdatum
 18.09.2019
 
 Vollzugsbeginn
+keine Angabe
+01.06.2016
+keine Angabe
 01.06.2016
 keine Angabe
 keine Angabe
@@ -3440,7 +3443,6 @@ keine Angabe
 37–76
 2016-036
 37–76
-2019-064
 
 18.09.2019
 18.09.2019
@@ -3475,7 +3477,6 @@ keine Angabe
 25.09.2002
 03.06.2015
 25.09.2002
-18.09.2019
 
 18.09.2019
 18.09.2019
@@ -3510,28 +3511,28 @@ keine Angabe
 keine Angabe
 01.06.2016
 keine Angabe
-18.09.2019
-
-2019-064
-2019-064
-
-18.09.2019
-18.09.2019
-
-18.09.2019
-18.09.2019
 
 49
 
 131.11
 Bestimmung
+Art. 42
+Art. 42, Abs. 1
+Art. 42, Abs. 2
 Art. 43
 Art. 43, Abs. 1
 Art. 43, Abs. 2
+Art. 43, Abs. 2
+Art. 43, Abs. 3
 Art. 44
 Art. 45
 Art. 45
 Art. 45bis
+Art. 45bis, Abs. 1
+Art. 45bis, Abs. 2, a)
+Art. 45bis, Abs. 2, abis)
+Art. 45bis, Abs. 2, b)
+Art. 45bis, Abs. 2, c)
 Art. 45ter
 Art. 46
 Art. 46
@@ -3557,26 +3558,27 @@ Art. 51, Abs. 2, b)
 Art. 51, Abs. 3
 Art. 51, Abs. 3
 Art. 52, Abs. 1
-Art. 52, Abs. 2
-Art. 52, Abs. 2
-Art. 52, Abs. 2
-Art. 53, Abs. 2
-Art. 53, Abs. 2
-Art. 54
-Art. 54
-Art. 55
-Art. 55
 
 50
 
 Änderungstyp
+Artikeltitel geändert
+geändert
+geändert
 geändert
 aufgehoben
+geändert
+geändert
 geändert
 geändert
 geändert
 aufgehoben
 eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
 eingefügt
 geändert
 aufgehoben
@@ -3602,24 +3604,30 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-Artikeltitel geändert
-Artikeltitel geändert
 
 nGS-Fundstelle
+2019-064
+
+Erlassdatum Vollzugsbeginn
+18.09.2019
+18.09.2019
+
+2019-064
+2019-064
 37–76
 2016-036
 2016-036
+2020-040
+2020-040
 37–76
 45–83
 2016-036
 2016-036
+2020-040
+2020-040
+2020-040
+2020-040
+2020-040
 2016-036
 43–82
 2016-036
@@ -3635,14 +3643,22 @@ nGS-Fundstelle
 43–82
 2019-064
 
-Erlassdatum
+18.09.2019
+18.09.2019
 25.09.2002
 03.06.2015
 03.06.2015
+20.05.2020
+20.05.2020
 25.09.2002
 22.09.2010
 03.06.2015
 03.06.2015
+20.05.2020
+20.05.2020
+20.05.2020
+20.05.2020
+20.05.2020
 03.06.2015
 16.04.2008
 03.06.2015
@@ -3658,14 +3674,22 @@ Erlassdatum
 16.04.2008
 18.09.2019
 
-Vollzugsbeginn
+18.09.2019
+18.09.2019
 keine Angabe
 01.06.2016
 01.06.2016
+01.06.2020
+01.06.2020
 keine Angabe
 keine Angabe
 01.06.2016
 01.06.2016
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
 01.06.2016
 keine Angabe
 01.06.2016
@@ -3692,14 +3716,6 @@ keine Angabe
 2016-036
 2019-064
 34–1
-34–1
-2016-036
-2019-064
-34–1
-2019-064
-43–82
-2016-054
-22–1
 
 03.06.2015
 18.09.2019
@@ -3712,14 +3728,6 @@ keine Angabe
 03.06.2015
 18.09.2019
 03.12.1998
-03.12.1998
-03.06.2015
-18.09.2019
-03.12.1998
-18.09.2019
-16.04.2008
-26.04.2016
-27.11.1986
 
 01.06.2016
 18.09.2019
@@ -3732,23 +3740,18 @@ keine Angabe
 01.06.2016
 18.09.2019
 keine Angabe
-keine Angabe
-01.06.2016
-18.09.2019
-keine Angabe
-18.09.2019
-keine Angabe
-01.06.2016
-keine Angabe
-
-2015-002
-
-26.11.2014
-
-26.11.2014
 
 131.11
 Bestimmung
+Art. 52, Abs. 2
+Art. 52, Abs. 2
+Art. 52, Abs. 2
+Art. 53, Abs. 2
+Art. 53, Abs. 2
+Art. 54
+Art. 54
+Art. 55
+Art. 55
 Art. 55, Abs. 1
 Art. 55, Abs. 2
 Art. 55, Abs. 2
@@ -3781,20 +3784,20 @@ Art. 65, Abs. 2
 Art. 65, Abs. 2, a)
 Art. 65, Abs. 2, b)
 Art. 65, Abs. 2, c)
-Art. 65, Abs. 3
-Art. 65, Abs. 4
-Art. 66
-Art. 66
-Art. 66, Abs. 1
-Art. 66bis
-Art. 66bis, Abs. 1
-Art. 66bis, Abs. 2
-Art. 67
 
 Änderungstyp
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+aufgehoben
+Artikeltitel geändert
+Artikeltitel geändert
+geändert
+geändert
+geändert
 eingefügt
 geändert
 eingefügt
@@ -3824,17 +3827,43 @@ geändert
 eingefügt
 eingefügt
 eingefügt
-geändert
-eingefügt
-geändert
-Artikeltitel geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
 
 nGS-Fundstelle
+34–1
+2016-036
+2019-064
+34–1
+2019-064
+43–82
+2016-054
+22–1
+
+Erlassdatum
+03.12.1998
+03.06.2015
+18.09.2019
+03.12.1998
+18.09.2019
+16.04.2008
+26.04.2016
+27.11.1986
+
+Vollzugsbeginn
+keine Angabe
+01.06.2016
+18.09.2019
+keine Angabe
+18.09.2019
+keine Angabe
+01.06.2016
+keine Angabe
+
+2015-002
+
+26.11.2014
+
+26.11.2014
+
 2015-002
 2015-002
 2019-064
@@ -3862,7 +3891,6 @@ nGS-Fundstelle
 26–30
 2015-002
 
-Erlassdatum
 26.11.2014
 26.11.2014
 18.09.2019
@@ -3890,7 +3918,6 @@ Erlassdatum
 20.02.1991
 26.11.2014
 
-Vollzugsbeginn
 26.11.2014
 26.11.2014
 18.09.2019
@@ -3924,10 +3951,6 @@ keine Angabe
 2015-002
 2015-002
 2015-002
-2015-002
-2015-002
-45–83
-2015-002
 
 26.11.2014
 01.12.1994
@@ -3935,10 +3958,6 @@ keine Angabe
 26.11.2014
 26.11.2014
 26.11.2014
-26.11.2014
-26.11.2014
-22.09.2010
-26.11.2014
 
 26.11.2014
 keine Angabe
@@ -3946,33 +3965,20 @@ keine Angabe
 26.11.2014
 26.11.2014
 26.11.2014
-26.11.2014
-26.11.2014
-keine Angabe
-26.11.2014
-
-2015-002
-2015-002
-2019-064
-2019-064
-43–82
-
-26.11.2014
-26.11.2014
-18.09.2019
-18.09.2019
-16.04.2008
-
-26.11.2014
-26.11.2014
-18.09.2019
-18.09.2019
-keine Angabe
 
 51
 
 131.11
 Bestimmung
+Art. 65, Abs. 3
+Art. 65, Abs. 4
+Art. 66
+Art. 66
+Art. 66, Abs. 1
+Art. 66bis
+Art. 66bis, Abs. 1
+Art. 66bis, Abs. 2
+Art. 67
 Art. 67
 Art. 67, Abs. 1, a)
 Art. 67, Abs. 1, b)
@@ -4005,18 +4011,19 @@ Art. 82, Abs. 3
 Art. 83
 Art. 83
 Art. 83, Abs. 2, b)
-Art. 84
-Art. 84
-Art. 84, Abs. 1
-Art. 84, Abs. 2
-Art. 84, Abs. 2
-Art. 85
-Art. 85, Abs. 1
-Art. 85, Abs. 1bis
 
 52
 
 Änderungstyp
+geändert
+eingefügt
+geändert
+Artikeltitel geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
 Artikeltitel geändert
 geändert
 geändert
@@ -4049,20 +4056,44 @@ geändert
 geändert
 Artikeltitel geändert
 geändert
-geändert
-Artikeltitel geändert
-geändert
-geändert
-geändert
-Artikeltitel geändert
-geändert
-eingefügt
 
 nGS-Fundstelle
+2015-002
+2015-002
+45–83
+2015-002
+
+Erlassdatum
+26.11.2014
+26.11.2014
+22.09.2010
+26.11.2014
+
+Vollzugsbeginn
+26.11.2014
+26.11.2014
+keine Angabe
+26.11.2014
+
+2015-002
+2015-002
+2019-064
+2019-064
+43–82
 2019-064
 
-Erlassdatum Vollzugsbeginn
+26.11.2014
+26.11.2014
 18.09.2019
+18.09.2019
+16.04.2008
+18.09.2019
+
+26.11.2014
+26.11.2014
+18.09.2019
+18.09.2019
+keine Angabe
 18.09.2019
 
 2019-064
@@ -4159,43 +4190,21 @@ keine Angabe
 26.11.2014
 
 2019-064
-41–35
-2015-002
 
 18.09.2019
-04.04.2006
-26.11.2014
 
 18.09.2019
-keine Angabe
-26.11.2014
-
-2015-002
-2016-036
-2019-064
-2015-002
-
-26.11.2014
-03.06.2015
-18.09.2019
-26.11.2014
-
-26.11.2014
-01.06.2016
-18.09.2019
-26.11.2014
-
-2015-002
-2015-002
-
-26.11.2014
-26.11.2014
-
-26.11.2014
-26.11.2014
 
 131.11
 Bestimmung
+Art. 84
+Art. 84
+Art. 84, Abs. 1
+Art. 84, Abs. 2
+Art. 84, Abs. 2
+Art. 85
+Art. 85, Abs. 1
+Art. 85, Abs. 1bis
 Art. 85bis
 Art. 87
 Art. 88, Abs. 1
@@ -4229,18 +4238,16 @@ Art. 111
 Art. 111, Abs. 1
 Art. 112
 Art. 112, Abs. 1
-Art. 113, Abs. 2
-Art. 114
-Art. 114
-Art. 114, Abs. 1
-Art. 115
-Art. 115, Abs. 1
-Art. 115, Abs. 2
-Art. 115, Abs. 3
-Art. 117
-Art. 118
 
 Änderungstyp
+geändert
+Artikeltitel geändert
+geändert
+geändert
+geändert
+Artikeltitel geändert
+geändert
+eingefügt
 eingefügt
 geändert
 geändert
@@ -4274,18 +4281,34 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
 
 nGS-Fundstelle
+41–35
+2015-002
+
+Erlassdatum Vollzugsbeginn
+04.04.2006
+keine Angabe
+26.11.2014
+26.11.2014
+
+2015-002
+2016-036
+2019-064
+2015-002
+
+26.11.2014
+03.06.2015
+18.09.2019
+26.11.2014
+
+26.11.2014
+01.06.2016
+18.09.2019
+26.11.2014
+
+2015-002
+2015-002
 2015-002
 45–83
 34–1
@@ -4307,7 +4330,8 @@ nGS-Fundstelle
 43–82
 2016-054
 
-Erlassdatum
+26.11.2014
+26.11.2014
 26.11.2014
 22.09.2010
 03.12.1998
@@ -4329,7 +4353,8 @@ Erlassdatum
 16.04.2008
 26.04.2016
 
-Vollzugsbeginn
+26.11.2014
+26.11.2014
 26.11.2014
 keine Angabe
 keine Angabe
@@ -4364,16 +4389,6 @@ keine Angabe
 2016-054
 37–76
 2016-054
-30–2
-22–1
-34–1
-34–1
-41–65
-2019-064
-2019-064
-2019-064
-30–2
-45–83
 
 26.04.2016
 25.09.2002
@@ -4388,16 +4403,6 @@ keine Angabe
 26.04.2016
 25.09.2002
 26.04.2016
-01.12.1994
-27.11.1986
-03.12.1998
-03.12.1998
-26.09.2006
-18.09.2019
-18.09.2019
-18.09.2019
-01.12.1994
-22.09.2010
 
 01.06.2016
 keine Angabe
@@ -4412,21 +4417,21 @@ keine Angabe
 01.06.2016
 keine Angabe
 01.06.2016
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-18.09.2019
-18.09.2019
-18.09.2019
-keine Angabe
-keine Angabe
 
 53
 
 131.11
 Bestimmung
+Art. 113, Abs. 2
+Art. 114
+Art. 114
+Art. 114, Abs. 1
+Art. 115
+Art. 115, Abs. 1
+Art. 115, Abs. 2
+Art. 115, Abs. 3
+Art. 117
+Art. 118
 Art. 118, Abs. 1
 Art. 119, Abs. 1
 Art. 119, Abs. 3
@@ -4460,16 +4465,6 @@ Art. 133quater
 Gliederungstitel 3.3.3.
 Art. 133quinquies
 Art. 135, Abs. 1
-Art. 135, Abs. 1, abis)
-Art. 135, Abs. 1, b)
-Art. 135, Abs. 1, c)
-Art. 136
-Art. 137
-Art. 137, Abs. 1
-Art. 138
-Art. 139, Abs. 2
-Art. 140
-Art. 141, Abs. 1
 
 54
 
@@ -4480,6 +4475,16 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -4506,19 +4511,19 @@ eingefügt
 aufgehoben
 geändert
 eingefügt
-geändert
-eingefügt
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 
 nGS-Fundstelle
+30–2
+22–1
+34–1
+34–1
+41–65
+2019-064
+2019-064
+2019-064
+30–2
+45–83
 2016-054
 26–30
 30–2
@@ -4552,18 +4557,18 @@ nGS-Fundstelle
 37–1
 37–1
 22–1
-22–1
-30–2
-30–2
-37–1
-43–82
-2016-054
-43–82
-2019-064
-45–83
-34–1
 
 Erlassdatum
+01.12.1994
+27.11.1986
+03.12.1998
+03.12.1998
+26.09.2006
+18.09.2019
+18.09.2019
+18.09.2019
+01.12.1994
+22.09.2010
 26.04.2016
 20.02.1991
 01.12.1994
@@ -4597,18 +4602,18 @@ Erlassdatum
 29.11.2001
 29.11.2001
 27.11.1986
-27.11.1986
-01.12.1994
-01.12.1994
-29.11.2001
-16.04.2008
-26.04.2016
-16.04.2008
-18.09.2019
-22.09.2010
-03.12.1998
 
 Vollzugsbeginn
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+18.09.2019
+18.09.2019
+18.09.2019
+keine Angabe
+keine Angabe
 01.06.2016
 keine Angabe
 keine Angabe
@@ -4640,21 +4645,21 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-01.06.2016
-keine Angabe
-18.09.2019
 keine Angabe
 keine Angabe
 
 131.11
 Bestimmung
+Art. 135, Abs. 1, abis)
+Art. 135, Abs. 1, b)
+Art. 135, Abs. 1, c)
+Art. 136
+Art. 137
+Art. 137, Abs. 1
+Art. 138
+Art. 139, Abs. 2
+Art. 140
+Art. 141, Abs. 1
 Art. 141, Abs. 1
 Art. 141, Abs. 3
 Art. 143bis
@@ -4675,24 +4680,30 @@ Art. 149bis
 Art. 149bis
 Art. 149bis, Abs. 1
 Gliederungstitel 4.1.
+Art. 149ter
 Art. 150
+Art. 150, Abs. 1
+Art. 150, Abs. 2
+Art. 150, Abs. 3
+Art. 150, Abs. 4
+Art. 150bis
 Art. 150bis
 Art. 151
-Art. 152
-Art. 152, Abs. 2
-Art. 152, Abs. 2
-Art. 154
-Art. 154bis
-Art. 155
-Art. 156
-Art. 158
-Art. 158bis
-Art. 158ter
-Art. 160
-Art. 161
-Art. 164
+Art. 151
+Art. 151, Abs. 1
+Art. 151, Abs. 2
 
 Änderungstyp
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -4713,24 +4724,30 @@ geändert
 Artikeltitel geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 eingefügt
+geändert
+geändert
 geändert
 aufgehoben
-eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+Artikeltitel geändert
+geändert
+geändert
 
 nGS-Fundstelle
+22–1
+30–2
+30–2
+37–1
+43–82
+2016-054
+43–82
+2019-064
+45–83
+34–1
 2019-064
 2019-064
 37–76
@@ -4751,6 +4768,16 @@ nGS-Fundstelle
 2015-002
 
 Erlassdatum
+27.11.1986
+01.12.1994
+01.12.1994
+29.11.2001
+16.04.2008
+26.04.2016
+16.04.2008
+18.09.2019
+22.09.2010
+03.12.1998
 18.09.2019
 18.09.2019
 25.09.2002
@@ -4771,6 +4798,16 @@ Erlassdatum
 26.11.2014
 
 Vollzugsbeginn
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+01.06.2016
+keine Angabe
+18.09.2019
+keine Angabe
+keine Angabe
 18.09.2019
 18.09.2019
 keine Angabe
@@ -4792,57 +4829,171 @@ keine Angabe
 
 2015-002
 37–76
+2020-038
 37–76
+2020-038
+2020-038
+2020-038
+2020-038
 41–65
+2020-038
 37–76
+2020-038
+
+26.11.2014
+25.09.2002
+19.02.2020
+25.09.2002
+19.02.2020
+19.02.2020
+19.02.2020
+19.02.2020
+26.09.2006
+19.02.2020
+25.09.2002
+19.02.2020
+
+26.11.2014
+keine Angabe
+01.06.2020
+keine Angabe
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+keine Angabe
+01.06.2020
+keine Angabe
+01.06.2020
+
+2020-038
+2020-038
+
+19.02.2020
+19.02.2020
+
+01.06.2020
+01.06.2020
+
+55
+
+131.11
+Bestimmung
+Art. 152
+Art. 152, Abs. 2
+Art. 152, Abs. 2
+Art. 152, Abs. 2
+Art. 153, Abs. 1
+Art. 153, Abs. 2
+Art. 154
+Art. 154bis
+Art. 154bis, Abs. 2
+Art. 155
+Art. 156
+Art. 156, Abs. 1
+Art. 158
+Art. 158bis
+Art. 158ter
+Art. 158ter, Abs. 1
+Art. 158ter, Abs. 2
+Art. 158ter, Abs. 3
+Art. 158ter, Abs. 4
+Art. 160
+Art. 161
+Art. 164
+
+Änderungstyp
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+eingefügt
+
+nGS-Fundstelle
 37–76
 2016-036
 2019-064
+2020-038
+2020-038
+2020-038
 37–76
 39–98
+2020-038
 37–76
 41–65
+2020-038
 41–65
 41–65
 41–65
+2020-038
+2020-038
+2020-038
+2020-038
 37–76
 22–1
 2016-054
 
-26.11.2014
-25.09.2002
-25.09.2002
-26.09.2006
-25.09.2002
+Erlassdatum
 25.09.2002
 03.06.2015
 18.09.2019
+19.02.2020
+19.02.2020
+19.02.2020
 25.09.2002
 21.09.2004
+19.02.2020
 25.09.2002
 26.09.2006
+19.02.2020
 26.09.2006
 26.09.2006
 26.09.2006
+19.02.2020
+19.02.2020
+19.02.2020
+19.02.2020
 26.09.2002
 27.11.1986
 26.04.2016
 
-26.11.2014
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
+Vollzugsbeginn
 keine Angabe
 01.06.2016
 18.09.2019
+01.06.2020
+01.06.2020
+01.06.2020
+keine Angabe
+keine Angabe
+01.06.2020
+keine Angabe
+keine Angabe
+01.06.2020
 keine Angabe
 keine Angabe
 keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
 keine Angabe
 keine Angabe
 01.06.2016
@@ -4850,101 +5001,56 @@ keine Angabe
 Änderungstyp
 Grunderlass
 geändert
+Artikeltitel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
 
 nGS-Fundstelle
 14–85
 22–1
+22–1
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn Bestimmung
+Erlassdatum
 24.10.1979
+27.11.1986
+27.11.1986
+
+Vollzugsbeginn
 01.05.1980
+keine Angabe
+keine Angabe
+
+Bestimmung
 Erlass
-27.11.1986
-keine Angabe
 Art. 22
-
-55
-
-131.11
-Erlassdatum Vollzugsbeginn Bestimmung
-27.11.1986
-keine Angabe
 Art. 55
-27.11.1986
-27.11.1986
-27.11.1986
-27.11.1986
-27.11.1986
-27.11.1986
-27.11.1986
-20.02.1991
-20.02.1991
-20.02.1991
-20.02.1991
-20.02.1991
-20.02.1991
-20.02.1991
-20.02.1991
-20.02.1991
-20.02.1991
-01.12.1994
-01.12.1994
-01.12.1994
-01.12.1994
-01.12.1994
-01.12.1994
-01.12.1994
-01.12.1994
-01.12.1994
-03.12.1998
-03.12.1998
-03.12.1998
-03.12.1998
-03.12.1998
-03.12.1998
-03.12.1998
-03.12.1998
-03.12.1998
-03.12.1998
-03.12.1998
-03.12.1998
-03.12.1998
-03.12.1998
-03.12.1998
-03.12.1998
 
-56
+27.11.1986
+27.11.1986
+27.11.1986
+27.11.1986
+27.11.1986
+27.11.1986
+27.11.1986
+20.02.1991
+20.02.1991
+20.02.1991
+20.02.1991
+20.02.1991
+20.02.1991
 
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -4972,6 +5078,115 @@ Art. 109, Abs. 1, b)
 Art. 119, Abs. 1
 Art. 120
 Art. 120
+
+56
+
+22–1
+22–1
+22–1
+22–1
+22–1
+22–1
+22–1
+26–30
+26–30
+26–30
+26–30
+26–30
+26–30
+
+131.11
+Erlassdatum
+20.02.1991
+20.02.1991
+20.02.1991
+20.02.1991
+01.12.1994
+01.12.1994
+01.12.1994
+01.12.1994
+01.12.1994
+01.12.1994
+01.12.1994
+01.12.1994
+01.12.1994
+03.12.1998
+03.12.1998
+03.12.1998
+03.12.1998
+03.12.1998
+03.12.1998
+03.12.1998
+03.12.1998
+03.12.1998
+03.12.1998
+03.12.1998
+03.12.1998
+03.12.1998
+03.12.1998
+03.12.1998
+03.12.1998
+03.12.1998
+03.12.1998
+03.12.1998
+03.12.1998
+03.12.1998
+29.11.2001
+29.11.2001
+29.11.2001
+29.11.2001
+29.11.2001
+29.11.2001
+29.11.2001
+29.11.2001
+29.11.2001
+
+Vollzugsbeginn
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+
+Bestimmung
 Art. 121
 Art. 121
 Art. 125
@@ -5001,189 +5216,6 @@ Art. 99, Abs. 2
 Art. 100, Abs. 1
 Art. 110, Abs. 1
 Art. 114
-
-Änderungstyp
-Artikeltitel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-nGS-Fundstelle
-22–1
-22–1
-22–1
-22–1
-22–1
-22–1
-22–1
-22–1
-26–30
-26–30
-26–30
-26–30
-26–30
-26–30
-26–30
-26–30
-26–30
-26–30
-30–2
-30–2
-30–2
-30–2
-30–2
-30–2
-30–2
-30–2
-30–2
-34–1
-34–1
-34–1
-34–1
-34–1
-34–1
-34–1
-34–1
-34–1
-34–1
-34–1
-34–1
-34–1
-34–1
-34–1
-34–1
-
-131.11
-Erlassdatum
-03.12.1998
-03.12.1998
-03.12.1998
-03.12.1998
-03.12.1998
-29.11.2001
-29.11.2001
-29.11.2001
-29.11.2001
-29.11.2001
-29.11.2001
-29.11.2001
-29.11.2001
-29.11.2001
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-
-Vollzugsbeginn
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-
-Bestimmung
 Art. 114, Abs. 1
 Art. 120, Abs. 1
 Art. 124, Abs. 1
@@ -5198,59 +5230,21 @@ Gliederungstitel 3.3.3.
 Art. 133quinquies
 Art. 136
 Gliederungstitel 3.5.
-Gliederungstitel 1.1.
-Art. 1
-Art. 3
-Art. 4
-Art. 8
-Art. 10
-Art. 11
-Art. 14bis
-Art. 14ter
-Art. 16bis
-Art. 21
-Art. 23bis
-Art. 24
-Art. 26
-Art. 28
-Art. 31ter
-Art. 32
-Art. 35
-Art. 36
-Art. 37
-Art. 38
-Art. 39
-Art. 40
-Art. 41
-Art. 42
-Art. 43
-Art. 44
-Art. 48
-Art. 49
 
 Änderungstyp
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 geändert
 geändert
+aufgehoben
 geändert
+aufgehoben
 geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
+aufgehoben
 aufgehoben
 geändert
 geändert
@@ -5272,13 +5266,51 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
 
 nGS-Fundstelle
+26–30
+26–30
+26–30
+26–30
+30–2
+30–2
+30–2
+30–2
+30–2
+30–2
+30–2
+30–2
+30–2
 34–1
 34–1
 34–1
 34–1
 34–1
+34–1
+34–1
+34–1
+34–1
+34–1
+34–1
+34–1
+34–1
+34–1
+34–1
+34–1
+34–1
+34–1
+34–1
+34–1
+34–1
 37–1
 37–1
 37–1
@@ -5288,35 +5320,6 @@ nGS-Fundstelle
 37–1
 37–1
 37–1
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
 
 57
 
@@ -5353,18 +5356,18 @@ Erlassdatum
 25.09.2002
 25.09.2002
 25.09.2002
-26.09.2002
-21.09.2004
-21.09.2004
-21.09.2004
-21.09.2004
-21.09.2004
-04.04.2006
-04.04.2006
-04.04.2006
-04.04.2006
-04.04.2006
-04.04.2006
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
 
 58
 
@@ -5414,6 +5417,35 @@ keine Angabe
 keine Angabe
 
 Bestimmung
+Gliederungstitel 1.1.
+Art. 1
+Art. 3
+Art. 4
+Art. 8
+Art. 10
+Art. 11
+Art. 14bis
+Art. 14ter
+Art. 16bis
+Art. 21
+Art. 23bis
+Art. 24
+Art. 26
+Art. 28
+Art. 31ter
+Art. 32
+Art. 35
+Art. 36
+Art. 37
+Art. 38
+Art. 39
+Art. 40
+Art. 41
+Art. 42
+Art. 43
+Art. 44
+Art. 48
+Art. 49
 Gliederungstitel 2.3.
 Art. 60
 Art. 61
@@ -5428,6 +5460,189 @@ Art. 91
 Art. 93
 Art. 101
 Art. 105
+
+Änderungstyp
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+
+nGS-Fundstelle
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+
+131.11
+Erlassdatum
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+26.09.2002
+21.09.2004
+21.09.2004
+21.09.2004
+21.09.2004
+21.09.2004
+04.04.2006
+04.04.2006
+04.04.2006
+04.04.2006
+04.04.2006
+04.04.2006
+04.04.2006
+04.04.2006
+26.09.2006
+26.09.2006
+26.09.2006
+26.09.2006
+26.09.2006
+26.09.2006
+26.09.2006
+26.09.2006
+26.09.2006
+26.09.2006
+26.09.2006
+26.09.2006
+
+Vollzugsbeginn
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+
+Bestimmung
 Art. 111
 Art. 112
 Art. 123
@@ -5457,22 +5672,22 @@ Art. 84
 Art. 107
 Art. 133quater
 Art. 146
+Art. 147bis
+Art. 149
+Art. 89
+Art. 94
+Art. 108
+Art. 115
+Art. 122
+Art. 145
+Art. 147
+Art. 150bis
+Art. 156
+Art. 158
+Art. 158bis
+Art. 158ter
 
 Änderungstyp
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -5502,6 +5717,20 @@ geändert
 geändert
 aufgehoben
 geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 
 nGS-Fundstelle
 37–76
@@ -5522,20 +5751,6 @@ nGS-Fundstelle
 37–76
 37–76
 37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
 39–98
 39–98
 39–98
@@ -5547,23 +5762,25 @@ nGS-Fundstelle
 41–35
 41–35
 41–35
+41–35
+41–35
+41–65
+41–65
+41–65
+41–65
+41–65
+41–65
+41–65
+41–65
+41–65
+41–65
+41–65
+41–65
+
+59
 
 131.11
 Erlassdatum
-04.04.2006
-04.04.2006
-26.09.2006
-26.09.2006
-26.09.2006
-26.09.2006
-26.09.2006
-26.09.2006
-26.09.2006
-26.09.2006
-26.09.2006
-26.09.2006
-26.09.2006
-26.09.2006
 16.04.2008
 16.04.2008
 16.04.2008
@@ -5593,6 +5810,22 @@ Erlassdatum
 22.09.2010
 22.09.2010
 22.09.2010
+22.09.2010
+22.09.2010
+22.09.2010
+22.09.2010
+22.09.2010
+22.09.2010
+22.09.2010
+22.09.2010
+14.02.2011
+14.02.2011
+28.09.2011
+26.11.2014
+26.11.2014
+26.11.2014
+
+60
 
 Vollzugsbeginn
 keine Angabe
@@ -5634,26 +5867,12 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
+01.06.2012
+26.11.2014
+26.11.2014
+26.11.2014
 
 Bestimmung
-Art. 147bis
-Art. 149
-Art. 89
-Art. 94
-Art. 108
-Art. 115
-Art. 122
-Art. 145
-Art. 147
-Art. 150bis
-Art. 156
-Art. 158
-Art. 158bis
-Art. 158ter
 Erlasstitel
 Art. 12
 Art. 16
@@ -5683,135 +5902,6 @@ Art. 14
 Art. 18
 Art. 31bis
 Art. 45
-
-Änderungstyp
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-nGS-Fundstelle
-41–35
-41–35
-41–65
-41–65
-41–65
-41–65
-41–65
-41–65
-41–65
-41–65
-41–65
-41–65
-41–65
-41–65
-43–82
-43–82
-43–82
-43–82
-43–82
-43–82
-43–82
-43–82
-43–82
-43–82
-43–82
-43–82
-43–82
-43–82
-43–82
-43–82
-43–82
-43–82
-43–82
-43–82
-43–82
-43–82
-43–82
-45–83
-45–83
-45–83
-45–83
-45–83
-45–83
-
-59
-
-131.11
-Erlassdatum
-22.09.2010
-22.09.2010
-22.09.2010
-22.09.2010
-22.09.2010
-22.09.2010
-22.09.2010
-22.09.2010
-14.02.2011
-14.02.2011
-28.09.2011
-26.11.2014
-26.11.2014
-26.11.2014
-26.11.2014
-
-Vollzugsbeginn
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-01.06.2012
-26.11.2014
-26.11.2014
-26.11.2014
-26.11.2014
-
-Bestimmung
 Art. 58
 Art. 66
 Art. 70
@@ -5826,8 +5916,102 @@ Art. 68
 Art. 2, Abs. 1, f)
 Art. 7, Abs. 1, cquater
 Art. 14, Abs. 1, d)
-Art. 55
 
+Änderungstyp
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+
+nGS-Fundstelle
+43–82
+43–82
+43–82
+43–82
+43–82
+43–82
+43–82
+43–82
+43–82
+43–82
+43–82
+43–82
+43–82
+43–82
+43–82
+43–82
+43–82
+43–82
+43–82
+43–82
+43–82
+43–82
+43–82
+45–83
+45–83
+45–83
+45–83
+45–83
+45–83
+45–83
+45–83
+45–83
+45–83
+45–83
+45–83
+45–83
+45–83
+46–50
+46–50
+46–99
+2015-002
+2015-002
+2015-002
+
+131.11
+Erlassdatum Vollzugsbeginn Bestimmung
+26.11.2014
+26.11.2014
+Art. 55
 26.11.2014
 26.11.2014
 26.11.2014
@@ -5907,7 +6091,15 @@ Art. 85
 26.11.2014
 26.11.2014
 26.11.2014
+26.11.2014
+26.11.2014
+26.11.2014
+26.11.2014
 
+26.11.2014
+26.11.2014
+26.11.2014
+26.11.2014
 26.11.2014
 26.11.2014
 26.11.2014
@@ -5917,105 +6109,6 @@ Art. 85, Abs. 1
 Art. 85, Abs. 1bis
 Art. 85bis
 Art. 93, Abs. 2
-
-60
-
-Änderungstyp
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-Artikeltitel geändert
-geändert
-geändert
-eingefügt
-eingefügt
-Artikeltitel geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-Artikeltitel geändert
-geändert
-eingefügt
-geändert
-Artikeltitel geändert
-Artikeltitel geändert
-geändert
-Artikeltitel geändert
-geändert
-eingefügt
-eingefügt
-geändert
-
-nGS-Fundstelle
-45–83
-45–83
-45–83
-45–83
-45–83
-45–83
-45–83
-45–83
-46–50
-46–50
-46–99
-2015-002
-2015-002
-2015-002
-2015-002
-2015-002
-2015-002
-2015-002
-2015-002
-2015-002
-2015-002
-2015-002
-2015-002
-2015-002
-2015-002
-2015-002
-2015-002
-2015-002
-2015-002
-2015-002
-2015-002
-2015-002
-2015-002
-2015-002
-2015-002
-2015-002
-2015-002
-2015-002
-2015-002
-
-131.11
-Erlassdatum
-26.11.2014
-26.11.2014
-26.11.2014
-26.11.2014
-
-Vollzugsbeginn
-26.11.2014
-26.11.2014
-26.11.2014
-26.11.2014
-
-Bestimmung
 Art. 124bis, Abs. 3
 Art. 124ter, Abs. 2
 Art. 149, Abs. 1
@@ -6030,68 +6123,8 @@ Art. 149bis
 03.06.2015
 03.06.2015
 03.06.2015
-03.06.2015
-03.06.2015
-03.06.2015
-03.06.2015
-03.06.2015
-03.06.2015
-03.06.2015
-03.06.2015
-03.06.2015
-03.06.2015
-03.06.2015
-03.06.2015
-03.06.2015
-03.06.2015
-03.06.2015
-03.06.2015
-03.06.2015
-03.06.2015
-03.06.2015
-03.06.2015
-03.06.2015
-03.06.2015
-03.06.2015
-03.06.2015
-03.06.2015
-03.06.2015
-03.06.2015
-03.06.2015
-26.04.2016
-26.04.2016
 
 26.11.2014
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
 01.06.2016
 01.06.2016
 01.06.2016
@@ -6110,6 +6143,183 @@ Art. 35
 Art. 41
 Art. 43, Abs. 1
 Art. 43, Abs. 2
+
+Änderungstyp
+Artikeltitel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+Artikeltitel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+Artikeltitel geändert
+geändert
+eingefügt
+geändert
+Artikeltitel geändert
+Artikeltitel geändert
+geändert
+Artikeltitel geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+Artikeltitel geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+
+nGS-Fundstelle
+2015-002
+2015-002
+2015-002
+2015-002
+2015-002
+2015-002
+2015-002
+2015-002
+2015-002
+2015-002
+2015-002
+2015-002
+2015-002
+2015-002
+2015-002
+2015-002
+2015-002
+2015-002
+2015-002
+2015-002
+2015-002
+2015-002
+2015-002
+2015-002
+2015-002
+2015-002
+2015-002
+2015-002
+2015-002
+2015-002
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+
+61
+
+131.11
+Erlassdatum
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+26.04.2016
+26.04.2016
+26.04.2016
+26.04.2016
+26.04.2016
+26.04.2016
+26.04.2016
+26.04.2016
+26.04.2016
+26.04.2016
+26.04.2016
+26.04.2016
+26.04.2016
+26.04.2016
+26.04.2016
+
+62
+
+Vollzugsbeginn
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+
+Bestimmung
 Art. 45
 Art. 45bis
 Art. 45ter
@@ -6140,137 +6350,6 @@ Art. 147, Abs. 2
 Art. 152, Abs. 2
 Art. 2, Abs. 1, g)
 Art. 7, Abs. 1, g)
-
-Änderungstyp
-eingefügt
-eingefügt
-geändert
-Artikeltitel geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-eingefügt
-eingefügt
-aufgehoben
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-nGS-Fundstelle
-2015-002
-2015-002
-2015-002
-2015-002
-2015-002
-2016-036
-2016-036
-2016-036
-2016-036
-2016-036
-2016-036
-2016-036
-2016-036
-2016-036
-2016-036
-2016-036
-2016-036
-2016-036
-2016-036
-2016-036
-2016-036
-2016-036
-2016-036
-2016-036
-2016-036
-2016-036
-2016-036
-2016-036
-2016-036
-2016-036
-2016-036
-2016-036
-2016-036
-2016-036
-2016-036
-2016-036
-2016-036
-2016-036
-2016-036
-2016-036
-2016-036
-2016-054
-2016-054
-
-61
-
-131.11
-Erlassdatum
-26.04.2016
-26.04.2016
-26.04.2016
-26.04.2016
-26.04.2016
-26.04.2016
-26.04.2016
-26.04.2016
-26.04.2016
-26.04.2016
-26.04.2016
-26.04.2016
-26.04.2016
-26.04.2016
-26.04.2016
-26.04.2016
-
-Vollzugsbeginn
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-
-Bestimmung
 Art. 7, Abs. 4
 Art. 12, Abs. 1, dbis)
 Art. 15, Abs. 1, abis)
@@ -6284,6 +6363,109 @@ Art. 18, Abs. 2
 Art. 19, Abs. 1
 Art. 23quater, Abs. 2
 Art. 54
+
+Änderungstyp
+aufgehoben
+eingefügt
+eingefügt
+aufgehoben
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+geändert
+aufgehoben
+
+nGS-Fundstelle
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-054
+2016-054
+2016-054
+2016-054
+2016-054
+2016-054
+2016-054
+2016-054
+2016-054
+2016-054
+2016-054
+2016-054
+2016-054
+2016-054
+2016-054
+
+131.11
+Erlassdatum
+26.04.2016
+26.04.2016
+26.04.2016
+
+Vollzugsbeginn
+01.06.2016
+01.06.2016
+01.06.2016
+
+Bestimmung
 Art. 62, Abs. 3
 Art. 68, Abs. 1
 Art. 104
@@ -6315,6 +6497,19 @@ Art. 104
 18.09.2019
 18.09.2019
 18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
 
 01.06.2016
 01.06.2016
@@ -6322,6 +6517,19 @@ Art. 104
 01.06.2016
 01.06.2016
 01.06.2016
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
 18.09.2019
 18.09.2019
 18.09.2019
@@ -6371,23 +6579,21 @@ Art. 15, Abs. 1, abis)
 Art. 15, Abs. 1, b)
 Art. 15, Abs. 1, bbis)
 Art. 15, Abs. 1, c)
-
-62
+Art. 15, Abs. 2
+Art. 15, Abs. 3
+Art. 15, Abs. 3, a)
+Art. 15, Abs. 3, b)
+Art. 15, Abs. 3, c)
+Art. 15, Abs. 3, d)
+Art. 15, Abs. 3, e)
+Art. 15, Abs. 4
+Art. 16, Abs. 1
+Art. 16, Abs. 1, a)
+Art. 16, Abs. 1, b)
+Art. 16, Abs. 1, c)
+Art. 16, Abs. 2
 
 Änderungstyp
-eingefügt
-aufgehoben
-eingefügt
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-geändert
-geändert
-aufgehoben
 geändert
 geändert
 Artikeltitel geändert
@@ -6418,6 +6624,19 @@ geändert
 geändert
 aufgehoben
 geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 
 nGS-Fundstelle
 2016-054
@@ -6429,19 +6648,19 @@ nGS-Fundstelle
 2016-054
 2016-054
 2016-054
-2016-054
-2016-054
-2016-054
-2016-054
-2016-054
-2016-054
-2016-054
-2016-054
-2016-054
-2016-054
-2016-054
-2016-054
-2016-054
+2019-064
+2019-064
+2019-064
+2019-064
+2019-064
+2019-064
+2019-064
+2019-064
+2019-064
+2019-064
+2019-064
+2019-064
+2019-064
 2019-064
 2019-064
 2019-064
@@ -6464,21 +6683,10 @@ nGS-Fundstelle
 2019-064
 2019-064
 
+63
+
 131.11
 Erlassdatum
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
 18.09.2019
 18.09.2019
 18.09.2019
@@ -6495,34 +6703,8 @@ Vollzugsbeginn
 18.09.2019
 18.09.2019
 18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
 
 Bestimmung
-Art. 15, Abs. 2
-Art. 15, Abs. 3
-Art. 15, Abs. 3, a)
-Art. 15, Abs. 3, b)
-Art. 15, Abs. 3, c)
-Art. 15, Abs. 3, d)
-Art. 15, Abs. 3, e)
-Art. 15, Abs. 4
-Art. 16, Abs. 1
-Art. 16, Abs. 1, a)
-Art. 16, Abs. 1, b)
-Art. 16, Abs. 1, c)
-Art. 16, Abs. 2
 Art. 16, Abs. 3
 Art. 16, Abs. 3, a)
 Art. 16, Abs. 3, b)
@@ -6582,7 +6764,19 @@ Art. 51
 18.09.2019
 18.09.2019
 18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
 
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
 18.09.2019
 18.09.2019
 18.09.2019
@@ -6602,21 +6796,37 @@ Art. 52, Abs. 2
 Art. 53, Abs. 2
 Art. 55, Abs. 2
 Art. 55, Abs. 3
+Art. 55bis, Abs. 1
+Art. 57, Abs. 1
+Art. 61, Abs. 1
+Art. 66bis, Abs. 1
+Art. 66bis, Abs. 2
+Art. 67
+
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+
+Art. 67, Abs. 1, a)
+Art. 67, Abs. 1, b)
+Art. 67, Abs. 1, c)
+Art. 67, Abs. 2
+Art. 67, Abs. 2, a)
+Art. 67, Abs. 2, b)
+
+64
 
 Änderungstyp
-aufgehoben
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
 geändert
 eingefügt
 eingefügt
@@ -6645,6 +6855,18 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Artikeltitel geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
 
 nGS-Fundstelle
 2019-064
@@ -6687,9 +6909,6 @@ nGS-Fundstelle
 2019-064
 2019-064
 2019-064
-2019-064
-
-63
 
 131.11
 Erlassdatum
@@ -6699,6 +6918,24 @@ Erlassdatum
 18.09.2019
 18.09.2019
 18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+19.02.2020
+19.02.2020
+19.02.2020
+19.02.2020
+19.02.2020
+19.02.2020
+19.02.2020
 
 Vollzugsbeginn
 18.09.2019
@@ -6707,69 +6944,26 @@ Vollzugsbeginn
 18.09.2019
 18.09.2019
 18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+18.09.2019
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
 
 Bestimmung
-Art. 55bis, Abs. 1
-Art. 57, Abs. 1
-Art. 61, Abs. 1
-Art. 66bis, Abs. 1
-Art. 66bis, Abs. 2
-Art. 67
-
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-18.09.2019
-
-Art. 67, Abs. 1, a)
-Art. 67, Abs. 1, b)
-Art. 67, Abs. 1, c)
-Art. 67, Abs. 2
-Art. 67, Abs. 2, a)
-Art. 67, Abs. 2, b)
 Art. 75, Abs. 2
 Art. 83, Abs. 2, b)
 Art. 84, Abs. 2
@@ -6787,22 +6981,75 @@ Art. 139, Abs. 2
 Art. 141, Abs. 1
 Art. 141, Abs. 3
 Art. 152, Abs. 2
+Art. 149ter
+Art. 150, Abs. 1
+Art. 150, Abs. 2
+Art. 150, Abs. 3
+Art. 150, Abs. 4
+Art. 150bis
+Art. 151
 
-64
+19.02.2020
+19.02.2020
+19.02.2020
+19.02.2020
+19.02.2020
+19.02.2020
+19.02.2020
+19.02.2020
+19.02.2020
+19.02.2020
+19.02.2020
+20.05.2020
+20.05.2020
+20.05.2020
+20.05.2020
+20.05.2020
+20.05.2020
+20.05.2020
+20.05.2020
+
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+
+Art. 151, Abs. 1
+Art. 151, Abs. 2
+Art. 152, Abs. 2
+Art. 153, Abs. 1
+Art. 153, Abs. 2
+Art. 154bis, Abs. 2
+Art. 156, Abs. 1
+Art. 158ter, Abs. 1
+Art. 158ter, Abs. 2
+Art. 158ter, Abs. 3
+Art. 158ter, Abs. 4
+Art. 7, Abs. 1, g)
+Art. 7, Abs. 1, gbis)
+Art. 8, Abs. 3
+Art. 43, Abs. 2
+Art. 43, Abs. 3
+Art. 45bis, Abs. 1
+Art. 45bis, Abs. 2, a)
+Art. 45bis, Abs. 2, abis)
 
 Änderungstyp
-geändert
-geändert
-geändert
-geändert
-geändert
-Artikeltitel geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
 geändert
 geändert
 geändert
@@ -6820,6 +7067,32 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+Artikeltitel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 
 nGS-Fundstelle
 2019-064
@@ -6839,15 +7112,50 @@ nGS-Fundstelle
 2019-064
 2019-064
 2019-064
-2019-064
-2019-064
-2019-064
-2019-064
-2019-064
-2019-064
-2019-064
-2019-064
-2019-064
-2019-064
-2019-064
-2019-064
+2020-038
+2020-038
+2020-038
+2020-038
+2020-038
+2020-038
+2020-038
+2020-038
+2020-038
+2020-038
+2020-038
+2020-038
+2020-038
+2020-038
+2020-038
+2020-038
+2020-038
+2020-038
+2020-040
+2020-040
+2020-040
+2020-040
+2020-040
+2020-040
+2020-040
+2020-040
+
+65
+
+131.11
+Erlassdatum Vollzugsbeginn Bestimmung
+20.05.2020
+01.06.2020
+Art. 45bis, Abs. 2, b)
+20.05.2020
+01.06.2020
+Art. 45bis, Abs. 2, c)
+
+66
+
+Änderungstyp
+geändert
+geändert
+
+nGS-Fundstelle
+2020-040
+2020-040
