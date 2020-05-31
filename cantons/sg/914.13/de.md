@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "914.13"
 title: "Verordnung über das Grundbuch"
 lang: "de"
-version: "2017-10-01"
-source: "https://www.lexfind.ch/tolv/185361/de"
+version: "2020-06-01"
+source: "https://www.lexfind.ch/tolv/238244/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17206"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 über das Grundbuch
-vom 7. Januar 2014 (Stand 1. Oktober 2017)
+vom 7. Januar 2014 (Stand 1. Juni 2020)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -63,11 +63,10 @@ Art. 3
 
 Grundbuchführung
 
-Das Grundbuch wird informatisiert mit dem System TERRIS geführt. Das
-Grundbuchinspektorat legt den Funktionsumfang fest.
+Das Grundbuch wird informatisiert mit dem System TERRIS geführt. Die Abteilung Grundbuchaufsicht legt den Funktionsumfang fest.*
 1
 
-Zusatzanwendungen, Schnittstellen und Programmänderungen bedürfen der Bewilligung des Grundbuchinspektorats.
+Zusatzanwendungen, Schnittstellen und Programmänderungen bedürfen der Bewilligung der Abteilung Grundbuchaufsicht.*
 2
 
 Das Departement des Innern schliesst mit den Anbietern Rahmenverträge über
@@ -132,7 +131,7 @@ eingelesenen Belege, dürfen nur innerhalb der schweizerischen Landesgrenzen bea
 1
 
 Das Grundbuchamt sichert die Daten jährlich auf Datenträgern und liefert diese
-dem Grundbuchinspektorat ab.
+der Abteilung Grundbuchaufsicht ab.*
 2
 
 Art. 8
@@ -184,18 +183,19 @@ Elektronischer Geschäftsverkehr
 a) Meldung (Art. 39 GBV; Art. 175bis EG-ZGB)
 
 Die politische Gemeinde, die den elektronischen Geschäftsverkehr für einen
-Grundbuchkreis zulässt, meldet dies dem Grundbuchinspektorat.
+Grundbuchkreis zulässt, meldet dies der Abteilung Grundbuchaufsicht.*
 1
 
-Das Grundbuchinspektorat führt das Verzeichnis der Grundbuchkreise, für die
-der elektronische Geschäftsverkehr zugelassen ist, und veröffentlicht dieses im Internet.
+Die Abteilung Grundbuchaufsicht führt das Verzeichnis der Grundbuchkreise,
+für die der elektronische Geschäftsverkehr zugelassen ist, und veröffentlicht dieses
+im Internet.*
 2
 
 Art. 12
 
 b) qualifizierte Zertifikate (Art. 44 Abs. 3 GBV)
 
-Das Grundbuchinspektorat bestätigt:
+Die Abteilung Grundbuchaufsicht bestätigt:*
 a) die Funktionsbezeichnung der Zertifikatinhaberin oder des Zertifikatinhabers;
 b) die Bezeichnung der Organisation.
 1
@@ -209,7 +209,7 @@ Art. 13
 Rechtsgrundausweise (Art. 62 ff. GBV)
 a) freiwillige öffentliche Versteigerung
 
-Bei der freiwilligen öffentlichen Versteigerung 8 enthält der Rechtsgrundausweis:
+Bei der freiwilligen öffentlichen Versteigerung8 enthält der Rechtsgrundausweis:
 a) Bezeichnung der Versteigerin oder des Versteigerers und der Ersteigerin oder
 des Ersteigerers;
 b) Bezeichnung des Versteigerungsgegenstandes mit allen Rechten und Lasten;
@@ -245,7 +245,7 @@ Art. 53 des BG über die Enteignung vom 20. Juni 1930, SR 711; Art. 30 EntG, sGS
 914.13
 c)
 
-der Entscheid der Schätzungskommission oder das Urteil der Rechtsmittelinstanz mit Rechtskraftbescheinigung 11.
+der Entscheid der Schätzungskommission oder das Urteil der Rechtsmittelinstanz mit Rechtskraftbescheinigung11.
 
 Konnten Dritte eine Schätzung verlangen, wird zusätzlich die Bestätigung der
 Präsidentin oder des Präsidenten der Schätzungskommission beigebracht, dass
@@ -264,7 +264,7 @@ Art. 16
 
 d) Stockwerkeigentum
 
-Die für die Grundstückschätzung zuständige Fachperson 13 stellt die amtliche Bestätigung nach Art. 68 Abs. 2 und Art. 69 Abs. 3 GBV14 aus.
+Die für die Grundstückschätzung zuständige Fachperson13 stellt die amtliche Bestätigung nach Art. 68 Abs. 2 und Art. 69 Abs. 3 GBV14 aus.
 1
 
 Art. 17
@@ -393,7 +393,7 @@ Beim zuständigen Grundbuchamt werden entrichtet:
 a) die Entschädigung im Zusammenhang mit:
 1. Güterzusammenlegung;
 2. Landumlegung;
-3.* Grenzbereinigung nach dem Planungs- und Baugesetz vom 5. Juli 2016 17.
+3.* Grenzbereinigung nach dem Planungs- und Baugesetz vom 5. Juli 201617.
 b) weitere Entschädigungen, soweit die Entrichtung beim Grundbuchamt durch
 Gesetz oder Verordnung vorgesehen ist.
 1
@@ -521,17 +521,17 @@ Art. 32
 
 (4.)
 
-Grundbuchinspektorat
+Grundbuchaufsicht*
 
 Das Departement des Innern übt die Aufsicht über die Grundbuchführung nach
-Art. 182 EG-ZGB18 durch das Grundbuchinspektorat aus.
+Art. 182 EG-ZGB18 durch die Abteilung Grundbuchaufsicht aus.*
 1
 
-Das Grundbuchinspektorat meldet dem Departement des Innern bedeutsame
-Fehler in der Grundbuchführung unverzüglich nach deren Feststellung.
+Die Abteilung Grundbuchaufsicht meldet dem Departement des Innern bedeutsame Fehler in der Grundbuchführung unverzüglich nach deren Feststellung.*
 2
 
-Das Grundbuchinspektorat kann im Rahmen der Aufsicht über die Grundbuchführung Weisungen erlassen.
+Die Abteilung Grundbuchaufsicht kann im Rahmen der Aufsicht über die
+Grundbuchführung Weisungen erlassen.*
 3
 
 V. Schlussbestimmungen
@@ -637,7 +637,8 @@ Art. 42
 
 Sicherung
 
-Das Grundbuchamt sichert das Papiergrundbuch alle fünf Jahre auf unveränderbaren Bild- oder Datenträgern und liefert diese dem Grundbuchinspektorat ab.
+Das Grundbuchamt sichert das Papiergrundbuch alle fünf Jahre auf unveränderbaren Bild- oder Datenträgern und liefert diese der Abteilung Grundbuchaufsicht
+ab.*
 1
 
 b) Aufbewahrung der Hilfsregister
@@ -754,9 +755,8 @@ sGS 911.1.
 Die Protokolle werden wenigstens alle zehn Jahre verfilmt. Die Daten der provisorischen Grundbuchblätter werden jährlich auf Datenträger gesichert.
 2
 
+Die Filme und Datenträger werden der Abteilung Grundbuchaufsicht abgeliefert.*
 3
-
-Die Filme und Datenträger werden dem Grundbuchinspektorat abgeliefert.
 
 d) Einführung des Grundbuches
 Art. 53
@@ -765,15 +765,16 @@ Art. 53
 
 Berichterstattung
 
-Die Grundbuchämter der Gemeinden, in denen das eidgenössische Grundbuch 31
-noch nicht eingeführt ist, erstatten dem Grundbuchinspektorat Bericht über:
+Die Grundbuchämter der Gemeinden, in denen das eidgenössische Grundbuch31
+noch nicht eingeführt ist, erstatten der Abteilung Grundbuchaufsicht Bericht
+über:*
 a) Stand und Fortgang der Grundbuchbereinigung32;
 b) allfällige Verzögerungsgründe;
 c) Personalveränderungen im Grundbuchamt;
 d) Übertragung von Zusatzaufgaben an das Grundbuchpersonal.
 1
 
-Die Berichterstattung erfolgt jährlich und ausnahmsweise auf besonderes Begehren des Grundbuchinspektorats.
+Die Berichterstattung erfolgt jährlich und ausnahmsweise auf besonderes Begehren der Abteilung Grundbuchaufsicht.*
 2
 
 Art. 54
@@ -781,8 +782,8 @@ Art. 54
 Massnahmen
 
 Gegenüber Gemeinden, in denen die Grundbuchbereinigung in Verzug ist oder
-der geordnete Fortgang der Einführung des eidgenössischen Grundbuches 33 nicht
-gesichert erscheint, kann die Regierung 34 nach Anhören des Gemeinderates:
+der geordnete Fortgang der Einführung des eidgenössischen Grundbuches33 nicht
+gesichert erscheint, kann die Regierung34 nach Anhören des Gemeinderates:
 a) Sachverständige auf Kosten der Gemeinde zur Anleitung, Kontrolle und Unterstützung des Grundbuchamtes einsetzen;
 b) die Bereinigungstätigkeit des Grundbuchamtes und deren Umfang vorschreiben;
 c) den Einsatz von Hilfskräften und die Entlastung des Grundbuchpersonals von
@@ -831,45 +832,106 @@ Dieser Erlass wird ab 1. März 2014 angewendet.
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 3, Abs. 1
+Art. 3, Abs. 2
+Art. 7, Abs. 2
+Art. 11, Abs. 1
+Art. 11, Abs. 2
+Art. 12, Abs. 1
 Art. 15, Abs. 1
 Art. 22, Abs. 1, b)
 Art. 24, Abs. 1, a), 3.
+Art. 32
+Art. 32, Abs. 1
+Art. 32, Abs. 2
+Art. 32, Abs. 3
+Art. 42, Abs. 1
+Art. 52, Abs. 3
+Art. 53, Abs. 1
+Art. 53, Abs. 2
 
 Änderungstyp
 Grunderlass
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Artikeltitel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 nGS-Fundstelle
 2014–041
+2020-017
+2020-017
+2020-017
+2020-017
+2020-017
+2020-017
 2017-050
 2017-043
 2017-050
+2020-017
 
 Erlassdatum
 07.01.2014
+24.03.2020
+24.03.2020
+24.03.2020
+24.03.2020
+24.03.2020
+24.03.2020
 27.06.2017
 16.05.2017
 27.06.2017
+24.03.2020
 
 Vollzugsbeginn
 01.03.2014
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
 01.10.2017
 01.07.2017
 01.10.2017
+01.06.2020
 
-Änderungstyp
-Grunderlass
-geändert
-geändert
-geändert
+2020-017
+2020-017
+2020-017
+2020-017
+2020-017
+2020-017
+2020-017
 
-nGS-Fundstelle
-2014–041
-2017-043
-2017-050
-2017-050
+24.03.2020
+24.03.2020
+24.03.2020
+24.03.2020
+24.03.2020
+24.03.2020
+24.03.2020
+
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -877,17 +939,111 @@ Erlassdatum
 16.05.2017
 27.06.2017
 27.06.2017
+24.03.2020
+24.03.2020
+24.03.2020
+24.03.2020
+24.03.2020
+24.03.2020
+24.03.2020
 
 Vollzugsbeginn
 01.03.2014
 01.07.2017
 01.10.2017
 01.10.2017
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
 
 Bestimmung
 Erlass
 Art. 22, Abs. 1, b)
 Art. 15, Abs. 1
 Art. 24, Abs. 1, a), 3.
+Art. 3, Abs. 1
+Art. 3, Abs. 2
+Art. 7, Abs. 2
+Art. 11, Abs. 1
+Art. 11, Abs. 2
+Art. 12, Abs. 1
+Art. 32
+
+24.03.2020
+24.03.2020
+24.03.2020
+24.03.2020
+24.03.2020
+
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+
+Art. 32, Abs. 1
+Art. 32, Abs. 2
+Art. 32, Abs. 3
+Art. 42, Abs. 1
+Art. 52, Abs. 3
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Artikeltitel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+nGS-Fundstelle
+2014–041
+2017-043
+2017-050
+2017-050
+2020-017
+2020-017
+2020-017
+2020-017
+2020-017
+2020-017
+2020-017
+2020-017
+2020-017
+2020-017
+2020-017
+2020-017
 
 15
+
+914.13
+Erlassdatum Vollzugsbeginn Bestimmung
+24.03.2020
+01.06.2020
+Art. 53, Abs. 1
+24.03.2020
+01.06.2020
+Art. 53, Abs. 2
+
+16
+
+Änderungstyp
+geändert
+geändert
+
+nGS-Fundstelle
+2020-017
+2020-017
