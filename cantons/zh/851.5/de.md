@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "851.5"
 title: "Beschluss des Regierungsrates über den Beitritt zur Interkantonalen Vereinbarung für soziale Einrichtungen (IVSE)"
 lang: "de"
-version: "2008-01-01"
-source: "https://zh.odat.ch/cc/851.5-059.html"
+version: "2020-06-01"
+source: "https://zh.odat.ch/cc/851.5-118.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23523"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -43,7 +43,7 @@ In Anbetracht dessen,
 
 ### 2. Geltungsbereich
 
-###### Art. 2 Bereiche
+###### Art. 2[^2] Bereiche
 
 <sup>1</sup> Die IVSE bezieht sich auf Einrichtungen der folgenden Bereiche:
 
@@ -51,11 +51,11 @@ In Anbetracht dessen,
 
 Stationäre Einrichtungen, die gestützt auf eidgenössisches oder kantonales Recht Personen bis zum vollendeten 20. Altersjahr, längstens jedoch bis nach Abschluss der Erstausbildung beherbergen, sofern sie vor Erreichen der Volljährigkeit in eine Einrichtung eingetreten oder dort untergebracht worden sind.
 
-Im Fall von Massnahmen gemäss dem Bundesgesetz über das Jugendstrafrecht[^2] liegt die Altersgrenze unabhängig vom Eintrittsalter beim vollendeten 22. Altersjahr.
+Im Fall von Massnahmen gemäss dem Bundesgesetz über das Jugendstrafrecht[^3] liegt die Altersgrenze unabhängig vom Eintrittsalter beim vollendeten 25. Altersjahr.
 
 ### B
 
-Einrichtungen für erwachsene, invalide Personen oder Einheiten solcher Einrichtungen gemäss dem Bundesgesetz über die Institutionen zur Förderung der Eingliederung von invaliden Personen (IFEG)[^3]:
+Einrichtungen für erwachsene, invalide Personen oder Einheiten solcher Einrichtungen gemäss dem Bundesgesetz über die Institutionen zur Förderung der Eingliederung von invaliden Personen (IFEG)[^4]:
 
 - a. Werkstätten, die dauernd intern oder an dezentral ausgelagerten Arbeitsplätzen invalide Personen beschäftigen, die unter üblichen Bedingungen keine Erwerbstätigkeit ausüben können,
 - b. Wohnheime und andere betreute kollektive Wohnformen für invalide Personen,
@@ -91,7 +91,7 @@ Einrichtungen der externen Sonderschulung:
 
 ###### Art. 4
 
-Die folgenden Begriffe werden im Rahmen der IVSE auf Grund der nachstehenden Definitionen verwendet:
+Die folgenden Begriffe werden im Rahmen der IVSE aufgrund der nachstehenden Definitionen verwendet:
 
 - a. Vereinbarungskonferenz (VK) Die Versammlung all jener Mitglieder der SODK, deren Kanton der IVSE beigetreten ist, bildet die Vereinbarungskonferenz.
 - b. Vorstand der VK Der Vorstand VK entspricht den Vorstandsmitgliedern SODK, soweit deren Kanton der IVSE beigetreten ist.
@@ -106,6 +106,8 @@ Die folgenden Begriffe werden im Rahmen der IVSE auf Grund der nachstehenden Def
 ###### Art. 5 Besondere Zuständigkeit
 
 <sup>1</sup> Der Aufenthalt in einer Einrichtung gemäss Art. 2 Abs. 1 Bereich B Bst. b bewirkt keine Änderung der bisherigen Zuständigkeit für das Leisten der Kostenübernahmegarantie.
+
+<sup>1bis</sup> Begründet eine Person mit dem Aufenthalt oder während des Aufenthaltes in einer Einrichtung gemäss Art. 2 Abs. 1 Bereich A ihren zivilrechtlichen Wohnsitz am Standort der Einrichtung, ist der Kanton des letzten von den Eltern oder eines Elternteils abgeleiteten zivilrechtlichen Wohnsitzes für das Leisten der Kostenübernahmegarantie zuständig.[^5]
 
 <sup>2</sup> Für Vergütungen von Leistungen der externen Sonderschulung hat derjenige Kanton die Kostenübernahmegarantie zu leisten, in dem sich der Schüler oder die Schülerin aufhält.
 
@@ -252,7 +254,7 @@ Die Rechnungsprüfungskommission der SODK revidiert die Jahresrechnung der IVSE 
 
 ###### Art. 19
 
-<sup>1</sup> Der Wohnkanton sichert der Einrichtung des Standortkantons mittels der Kostenübernahmegarantie die Leistungsabgeltung zu Gunsten der Person für die zu garantierende Periode zu.
+<sup>1</sup> Der Wohnkanton sichert der Einrichtung des Standortkantons mittels der Kostenübernahmegarantie die Leistungsabgeltung zugunsten der Person für die zu garantierende Periode zu.
 
 <sup>2</sup> Die zahlungspflichtigen Stellen und Personen des Wohnkantons schulden der Einrichtung des Standortkantons die Leistungsabgeltung für die Leistungsdauer.
 
@@ -302,7 +304,7 @@ Die Rechnungsprüfungskommission der SODK revidiert die Jahresrechnung der IVSE 
 
 <sup>1</sup> Die Einrichtung des Standortkantons kann den zahlungspflichtigen Stellen und Personen monatlich Rechnung stellen. Die Rechnungen sind innert 30 Tagen nach Eingang zu bezahlen.
 
-<sup>2</sup> Bleiben nach Ablauf der Zahlungsfrist die Überweisungen der Zahlungspflichtigen aus, mahnt die Einrichtung schriftlich. 10 Tage nach Eintreffen der Mahnung beginnt ein Verzugszins von 5% zu laufen.
+<sup>2</sup> Slungspflichtigen aus, mahnt die Einrichtung schriftlich. 10 Tage nach Eintreffen der Mahnung beginnt ein Verzugszins von 5% zu laufen.
 
 <sup>3</sup> Bei Inkassoproblemen leistet der Wohnkanton Hilfe.
 
@@ -320,7 +322,7 @@ Die Rechnungsprüfungskommission der SODK revidiert die Jahresrechnung der IVSE 
 
 <sup>2</sup> Unbefristete Kostenübernahmegarantien können mit einer Frist von 6 Monaten gekündigt werden.
 
-<sup>3</sup> Gesuche um eine Kostenübernahmegarantie zu Gunsten von erwachsenen Personen erfordern deren Einwilligung.
+<sup>3</sup> Gesuche um eine Kostenübernahmegarantie zugunsten von erwachsenen Personen erfordern deren Einwilligung.
 
 ### 4. Regeln für erwachsene Personen mit Behinderungen gemäss Bereich B
 
@@ -334,7 +336,7 @@ Die Rechnungsprüfungskommission der SODK revidiert die Jahresrechnung der IVSE 
 
 ###### Art. 29 Kostenbeteiligung und Leistungsabgeltung
 
-<sup>1</sup> Die Kostenbeteiligung wird von der Einrichtung bei der Person oder deren gesetzlichen Vertretung auf Grund der Kostenübernahmegarantie des Wohnkantons eingefordert.
+<sup>1</sup> Die Kostenbeteiligung wird von der Einrichtung bei der Person oder deren gesetzlichen Vertretung aufgrund der Kostenübernahmegarantie des Wohnkantons eingefordert.
 
 <sup>2</sup> Verbleibt nach Abzug der Kostenbeteiligung von der Leistungsabgeltung ein ungedeckter Betrag, so gilt der Wohnkanton diesen der Einrichtung ab.
 
@@ -380,7 +382,7 @@ Für das Verfahren im Bereich C kann der Vorstand VK eine spezielle Richtlinie e
 
 ###### Art. 35 Streitbeilegung
 
-Kantone und Organe bemühen sich, Streitigkeiten aus der IVSE durch Verhandlungen oder Vermittlung beizulegen. Sie befolgen hierbei die Vorschriften der Streitbeilegung gemäss Art. 31 ff. der Rahmenvereinbarung für die interkantonale Zusammenarbeit mit Lastenausgleich (Rahmenvereinbarung, IRV) vom 24. Juni 2005[^4].
+Kantone und Organe bemühen sich, Streitigkeiten aus der IVSE durch Verhandlungen oder Vermittlung beizulegen. Sie befolgen hierbei die Vorschriften der Streitbeilegung gemäss Art. 31 ff. der Rahmenvereinbarung für die interkantonale Zusammenarbeit mit Lastenausgleich (Rahmenvereinbarung, IRV) vom 24. Juni 2005[^6].
 
 ###### Art. 35<sup>bis</sup> Sitz
 
@@ -430,6 +432,14 @@ Es gilt das Recht des Sitzkantons.
 
 <sup>2</sup> Das Inkraftsetzen hat spätestens zwölf Monate nach Erreichen des Quorums zu erfolgen.
 
+###### Art. 39<sup>bis</sup>[^5] Inkrafttreten der Teilrevision vom – 23. November 2018
+
+<sup>1</sup> Die Teilrevision vom 23. November 2018 ist ab ihrem Inkrafttreten auf alle bestehenden und neuen Platzierungen anwendbar.
+
+<sup>2</sup> Sie tritt spätestens nach 12 Monaten in Kraft, nachdem ihr mindestens 18 Kantone beigetreten sind.
+
+<sup>3</sup> Der Vorstand VK legt das Datum des Inkrafttretens[^1] fest.
+
 ### 4. Aufhebung der IVSE
 
 ###### Art. 40 IVSE
@@ -446,7 +456,7 @@ Vor der Aufhebung der IVSE erteilte Kostenübernahmegarantien behalten ihre Gül
 
 ### 5. Übergangsregelung IHV/IVSE
 
-###### Art. 42 Kostengutsprachen/Kostenübernahmegarantien
+###### Art. 42 Kostengutsprachen/ Kostenübernahmegarantien
 
 <sup>1</sup> Bestehende Kostengutsprachen der IHV behalten für Vereinbarungskantone die Gültigkeit als Kostenübernahmegarantie. Art. 27 Abs. 2 gilt analog.
 
@@ -459,6 +469,9 @@ Vor der Aufhebung der IVSE erteilte Kostenübernahmegarantien behalten ihre Gül
 <sup>2</sup> Die Vereinbarungskantone reichen innerhalb von sechs Monaten nach dem Beitritt ihre gemäss Art. 2 und 23 angepasste und bereinigte Liste der Einrichtungen dem Sekretariat der SODK ein. Der vorliegende Text wurde von der Vereinbarungskonferenz am 14. September 2007 in Lausanne genehmigt und dem Bund, der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren (GDK), der Konferenz der kantonalen Justiz- und Polizeidirektorinnen und -direktoren (KKJPD), der Konferenz der kantonalen Erziehungsdirektorinnen und -direktoren (EDK) sowie der Konferenz der Kantonsregierungen (KdK) zur Kenntnis gebracht.
 
 [^1]: OS 62, 502.
-[^2]: SR 311.1.
-[^3]: SR 831.26.
-[^4]: LS 615.
+[^2]: Fassung gemäss B vom 23. November 2018 (OS 77, 454; ABl 2019-03-22). In Kraft seit 1. Juni 2020.
+[^3]: SR 311.1.
+[^4]: SR 831.26.
+[^5]: Eingefügt durch B vom 23. November 2018 (OS 77, 454; ABl 2019-03-22). In Kraft seit 1. Juni 2020.
+[^6]: LS 615.
+[^7]: Inkrafttreten: 1. Juni 2020.
