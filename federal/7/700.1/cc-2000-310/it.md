@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/310"
 title: "Ordinanza del 28 giugno 2000 sulla pianificazione del territorio (OPT)"
 short: "OPT"
 lang: "it"
-version: "2020-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/310/20200301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-310-20200301-it-pdf-a.pdf"
+version: "2020-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/310/20200601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-310-20200601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla pianificazione del territorio
 700.1
 
 (OPT)
-del 28 giugno 2000 (Stato 1° marzo 2020)
+del 28 giugno 2000 (Stato 1° giugno 2020)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 22 giugno 19791 sulla pianificazione del territorio (LPT),
@@ -894,9 +894,9 @@ f.
 
 oggetti che, nel piano direttore approvato dalla Confederazione, sono designati quali monumenti culturali di importanza cantonale ai sensi dell’articolo 18a capoverso 3 LPT.
 
-Nuovo testo giusta il n. II 3 dell’all. all’O del 29 ott. 2014 sulla protezione dei beni
-culturali in caso di conflitti armati, catastrofi e situazioni d’emergenza, in vigore dal
-1° gen. 2015 (RU 2014 3555).
+Nuovo testo giusta l’all. n. II 3 dell’O del 29 ott. 2014 sulla protezione dei beni culturali
+in caso di conflitti armati, catastrofi e situazioni d’emergenza, in vigore dal 1° gen. 2015
+(RU 2014 3555).
 RS 520.31
 I singoli oggetti possono essere visualizzati presso l’Organo di coordinamento nel settore
 della geoinformazione della Confederazione a questo indirizzo: map.geo.admin.ch >
@@ -1855,7 +1855,7 @@ non è ammessa:
 
 1.
 
-Cantone di Ginevra
+...
 
 2.
 
@@ -1863,17 +1863,15 @@ Cantone di Ginevra
 
 3.
 
-Cantone di Svitto, finché non è entrata in vigore la modifica del 23 ottobre
-2019 della legge del 14 maggio 1987 sulla pianificazione e sulle costruzioni
-del Cantone di Svitto (Planungs- und Baugesetz [PBG; SRSZ 400.100])
+...
 
 4.
 
 Cantone di Zurigo
 
 Introdotto dal n. I dell’O del 10 apr. 2019 (RU 2019 1309). Aggiornato dai n. I delle O
-del 13 nov. 2019 (RU 2019 3565) e del 29 gen. 2020, in vigore dal 1° mar. 2020 (RU
-2020 405).
+del 13 nov. 2019 (RU 2019 3565), del 29 gen. 2020 (RU 2020 405) e del 29 apr. 2020,
+in vigore dal 1° giu. 2020 (RU 2020 1651).
 
 27
 
