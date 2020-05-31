@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "311.1"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/185276/de"
+version: "2020-06-01"
+source: "https://www.lexfind.ch/tolv/238170/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15469"
 format: "pdf"
 ---
@@ -14,14 +14,14 @@ Gesetzessammlung des Kantons St.Gallen
 311.1
 
 Gesundheitsgesetz
-vom 28. Juni 1979 (Stand 1. Januar 2019)
+vom 28. Juni 1979 (Stand 1. Juni 2020)
 
 Der Grosse Rat des Kantons St.Gallen
 hat von der Botschaft des Regierungsrates vom 4. April 19781 Kenntnis genommen
 und
 erlässt
 in Ausführung von Art. 11 der Kantonsverfassung vom 16. November 18902, in
-Vollzug der eidgenössischen Gesundheitsgesetzgebung 3,*
+Vollzug der eidgenössischen Gesundheitsgesetzgebung3,*
 als Gesetz:4
 
 I. Allgemeine Bestimmungen
@@ -83,7 +83,7 @@ d) trifft zur Abwehr und Bekämpfung übertragbarer Krankheiten und anderer
 Gefährdungen der Gesundheit befristete gesundheitspolizeiliche Massnahmen.
 1
 
-Im Übrigen vollzieht das zuständige Departement 6 die eidgenössischen, interkantonalen und kantonalen Erlasse, soweit kein anderes Organ zuständig ist.*
+Im Übrigen vollzieht das zuständige Departement6 die eidgenössischen, interkantonalen und kantonalen Erlasse, soweit kein anderes Organ zuständig ist.*
 2
 
 Art. 4
@@ -141,7 +141,7 @@ cc) Ausschüsse
 
 Ausschüsse des Gesundheitsrates mit drei bis fünf Mitgliedern:
 a) erteilen Bewilligungen zur Offenlegung eines Berufsgeheimnisses gemäss
-Art. 321 Ziff. 2 des Schweizerischen Strafgesetzbuches; 8
+Art. 321 Ziff. 2 des Schweizerischen Strafgesetzbuches;8
 b) begutachten strittige Forderungen aus selbständiger Ausübung medizinischer
 Berufe und anderer Berufe der Gesundheitspflege.
 1
@@ -163,7 +163,7 @@ Art. 8
 e) Kantonsarzt
 
 Der Kantonsarzt erfüllt die ihm durch die Bundesgesetzgebung übertragenen
-Aufgaben. Er berät das zuständige Departement 10 in medizinischen Fragen.
+Aufgaben. Er berät das zuständige Departement10 in medizinischen Fragen.
 1
 
 Durch Verordnung können ihm selbständige Befugnisse übertragen werden, vor
@@ -213,7 +213,7 @@ i) Kantonschemiker
 Der Kantonschemiker ist Leiter des Amtes für Lebensmittelkontrolle.*
 
 Er erfüllt die ihm durch die Bundesgesetzgebung übertragenen Aufgaben und
-berät das zuständige Departement 11 in besonderen gesundheitspolizeilichen Fragen.
+berät das zuständige Departement11 in besonderen gesundheitspolizeilichen Fragen.
 2
 
 3
@@ -255,7 +255,7 @@ Gesetzgebung übertragenen weiteren Aufgaben.
 Gesundheitsdepartement; Art. 26bis GeschR, sGS 141.3.
 
 311.1
-Die näheren Vorschriften werden nach Anhören des Gesundheits- und des Erziehungsrates durch Verordnung erlassen.
+Die näheren Vorschriften werden nach Anhören des Gesundheits- und des Bildungsrates durch Verordnung erlassen.*
 3
 
 Art. 17
@@ -468,7 +468,7 @@ werden.
 1
 
 Die Obduktion unterbleibt, wenn der Patient oder die nächsten Angehörigen
-Einspruch erhoben haben. Das zuständige Departement 12 kann die Obduktion anordnen, wenn Verdacht auf eine übertragbare Krankheit besteht.
+Einspruch erhoben haben. Das zuständige Departement12 kann die Obduktion anordnen, wenn Verdacht auf eine übertragbare Krankheit besteht.
 2
 
 3
@@ -564,7 +564,7 @@ Aufgaben
 a) Gesundheitserziehung und Krankheitsverhütung
 
 Der Präventivmediziner erfüllt in der Gesundheitserziehung und in der Krankheitsverhütung folgende Aufgaben:
-a) Ausarbeitung von Vorschlägen zuhanden des zuständigen Departementes 16
+a) Ausarbeitung von Vorschlägen zuhanden des zuständigen Departementes16
 und des Gesundheitsrates. Er kann bei der Durchführung mitwirken;
 b) Beratung von kantonalen und Gemeindeorganen;
 c) Unterstützung und Koordination von Aufklärung, Beratung und Schulung;
@@ -633,7 +633,7 @@ Art. 41*
 Begriff
 a) medizinische Berufe
 
-Medizinische Berufe sind die universitären Medizinalberufe nach der Bundesgesetzgebung über die Medizinalberufe. 17 Wer einen medizinischen Beruf ausübt, ist
+Medizinische Berufe sind die universitären Medizinalberufe nach der Bundesgesetzgebung über die Medizinalberufe.17 Wer einen medizinischen Beruf ausübt, ist
 Medizinalperson.*
 1
 
@@ -676,7 +676,7 @@ Art. 44*
 b) medizinische Berufe
 
 Die selbständige Ausübung der medizinischen Berufe richtet sich nach der
-Bundesgesetzgebung über die Medizinalberufe. 19
+Bundesgesetzgebung über die Medizinalberufe.19
 1
 
 Wer einen medizinischen Beruf unselbständig ausübt, bedarf der Bewilligung.
@@ -951,7 +951,7 @@ Art. 54bis*
 
 Vollzug
 
-Die eidgenössische Heilmittelgesetzgebung 24 wird vollzogen durch:
+Die eidgenössische Heilmittelgesetzgebung24 wird vollzogen durch:
 a) die Kantonsapotheke;
 b) das Amt für Gesundheits- und Verbraucherschutz, soweit dies die eidgenössische Heilmittelgesetzgebung vorsieht.25
 1
@@ -966,9 +966,9 @@ Verordnungsrecht
 
 Die Regierung regelt durch Verordnung den Vollzug der eidgenössischen Heilmittelgesetzgebung26, namentlich:
 a) Abgabe von Arzneimitteln im Detailhandel;27
-b) Abgabe und Anwendung bei der Berufsausübung; 28
+b) Abgabe und Anwendung bei der Berufsausübung;28
 c) Abgabe von Tierarzneimitteln;29
-d) Herstellung von Arzneimitteln in kleinen Mengen; 30
+d) Herstellung von Arzneimitteln in kleinen Mengen;30
 e) Lagerung von Blut und Blutprodukten;31
 f) klinische Versuche mit Heilmitteln.32
 1
@@ -1100,10 +1100,10 @@ Art. 57
 Aufhebung bisherigen Rechts
 
 Es werden aufgehoben:
-a) das Gesetz über das Sanitätswesen vom 1. Januar 1894; 36
+a) das Gesetz über das Sanitätswesen vom 1. Januar 1894;36
 b) das Nachtragsgesetz zum Gesetz über das Sanitätswesen vom 27. Dezember
 1926;37
-c) das Gesetz betreffend Schutzpockenimpfung vom 4. Januar 1886; 38
+c) das Gesetz betreffend Schutzpockenimpfung vom 4. Januar 1886;38
 d) der Grossratsbeschluss betreffend Einteilung der Physikatsbezirke vom 14.
 Mai 1945.39
 1
@@ -1199,6 +1199,7 @@ Art. 11
 Art. 12, Abs. 1
 Art. 14
 Art. 15
+Art. 16, Abs. 3
 Art. 18
 Art. 18bis
 Art. 19bis
@@ -1225,7 +1226,6 @@ Art. 36ter
 Art. 36quater
 Gliederungstitel 2.4.
 Art. 40bis
-Art. 41
 
 20
 
@@ -1244,32 +1244,32 @@ geändert
 aufgehoben
 aufgehoben
 geändert
-eingefügt
 geändert
 eingefügt
-eingefügt
 geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
 eingefügt
 eingefügt
 geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
 
 nGS-Fundstelle
 15–33
@@ -1285,6 +1285,7 @@ nGS-Fundstelle
 31–79
 31–79
 31–79
+2019-045
 47–44
 39–117
 43–40
@@ -1311,7 +1312,6 @@ nGS-Fundstelle
 46–71
 2019-006
 2019-006
-44–81
 
 Erlassdatum
 28.06.1979
@@ -1327,6 +1327,7 @@ Erlassdatum
 09.06.1996
 09.06.1996
 09.06.1996
+14.08.2018
 31.01.2012
 29.06.2004
 23.09.2007
@@ -1353,7 +1354,6 @@ Erlassdatum
 13.02.2011
 20.11.2018
 20.11.2018
-28.07.2009
 
 Vollzugsbeginn
 01.07.1980
@@ -1369,6 +1369,7 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.06.2020
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1395,10 +1396,10 @@ keine Angabe
 keine Angabe
 01.01.2019
 01.01.2019
-keine Angabe
 
 311.1
 Bestimmung
+Art. 41
 Art. 41, Abs. 1
 Art. 42
 Art. 43
@@ -1441,6 +1442,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 geändert
 aufgehoben
@@ -1475,6 +1477,7 @@ geändert
 geändert
 
 nGS-Fundstelle
+44–81
 2017-060
 44–81
 44–81
@@ -1488,6 +1491,7 @@ nGS-Fundstelle
 2017-060
 
 Erlassdatum
+28.07.2009
 27.06.2017
 28.07.2009
 28.07.2009
@@ -1501,6 +1505,7 @@ Erlassdatum
 27.06.2017
 
 Vollzugsbeginn
+keine Angabe
 01.01.2018
 keine Angabe
 keine Angabe
@@ -1593,25 +1598,21 @@ keine Angabe
 
 Änderungstyp
 Grunderlass
-geändert
 
 nGS-Fundstelle
 15–33
-25–47
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum Vollzugsbeginn Bestimmung
 28.06.1979
 01.07.1980
 Erlass
-21.06.1990
-keine Angabe
-Ingress
 
 21
 
 311.1
 Erlassdatum
+21.06.1990
 02.06.1991
 09.06.1996
 09.06.1996
@@ -1635,7 +1636,6 @@ Erlassdatum
 22.01.2008
 22.01.2008
 15.04.2008
-28.07.2009
 28.07.2009
 28.07.2009
 28.07.2009
@@ -1704,6 +1704,7 @@ keine Angabe
 keine Angabe
 
 Bestimmung
+Ingress
 Art. 24
 Art. 12, Abs. 1
 Art. 14
@@ -1746,9 +1747,9 @@ Art. 54ter
 Gliederungstitel 3.6.
 Art. 54quater
 Art. 54quinquies
-Art. 54sexies
 
 Änderungstyp
+geändert
 aufgehoben
 geändert
 aufgehoben
@@ -1789,11 +1790,11 @@ geändert
 geändert
 eingefügt
 geändert
-eingefügt
 eingefügt
 eingefügt
 
 nGS-Fundstelle
+25–47
 26–126
 31–79
 31–79
@@ -1836,10 +1837,10 @@ nGS-Fundstelle
 44-81
 44–81
 44–81
-44–81
 
 311.1
 Erlassdatum
+28.07.2009
 27.09.2009
 27.09.2009
 14.12.2010
@@ -1878,6 +1879,7 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+keine Angabe
 01.01.2013
 01.01.2014
 01.01.2014
@@ -1888,6 +1890,7 @@ keine Angabe
 01.01.2018
 
 Bestimmung
+Art. 54sexies
 Art. 52quater
 Art. 52quinquies
 Art. 36ter
@@ -1917,6 +1920,7 @@ Art. 50
 27.06.2017
 27.06.2017
 27.06.2017
+14.08.2018
 20.11.2018
 20.11.2018
 20.11.2018
@@ -1927,6 +1931,7 @@ Art. 50
 01.01.2018
 01.01.2018
 01.01.2018
+01.06.2020
 01.01.2019
 01.01.2019
 01.01.2019
@@ -1937,11 +1942,13 @@ Art. 50ter
 Art. 50quater
 Art. 50quinquies
 Art. 50sexies
+Art. 16, Abs. 3
 Art. 21a
 Gliederungstitel 2.4.
 Art. 40bis
 
 Änderungstyp
+eingefügt
 geändert
 aufgehoben
 geändert
@@ -1970,11 +1977,13 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
 eingefügt
 eingefügt
 eingefügt
 
 nGS-Fundstelle
+44–81
 45–44
 45–44
 46–7
@@ -2003,6 +2012,7 @@ nGS-Fundstelle
 2017-060
 2017-060
 2017-060
+2019-045
 2019-006
 2019-006
 2019-006
