@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/757"
 title: "Verordnung des BLW vom 29. November 2019 über phytosanitäre Massnahmen für die Landwirtschaft und den produzierenden Gartenbau (VpM-BLW)"
 short: "VpM-BLW"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/757/20200101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2019-757-20200101-de-pdf-a.pdf"
+version: "2020-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/757/20200601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2019-757-20200601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des BLW
 über phytosanitäre Massnahmen für die Landwirtschaft
 und den produzierenden Gartenbau
 (VpM-BLW)
-vom 29. November 2019 (Stand am 1. Januar 2020)
+vom 29. November 2019 (Stand am 1. Juni 2020)
 
 Das Bundesamt für Landwirtschaft (BLW),
 gestützt auf die Artikel 3 Buchstabe b, 22, 23, 31 Absatz 1, 32 und 36 der
@@ -31,9 +31,9 @@ Entsprechung von Ausdrücken und anwendbares Recht
 Ausdrücken zwischen den in dieser Verordnung genannten EU-Rechtsakten und
 dieser Verordnung gemäss Anhang 1 Ziffer 1.
 2 Wird in dieser Verordnung auf EU-Rechtsakte verwiesen, die ihrerseits auf anderes
-
 EU-Recht verweisen, so gilt statt dieses EU-Rechts das schweizerische Recht nach
 Anhang 1 Ziffer 2.
+
 Art. 2
 
 Vorübergehende Aufhebung des Einfuhrverbots
@@ -400,17 +400,17 @@ Die Ausnahme vom Einfuhrverbot wird spätestens am 31. Dezember 2020 überprüft
 
 8
 
+916.202.1
+
 Phytosanitäre Massnahmen für die Landwirtschaft und den produzierenden
 Gartenbau. V des BLW
 
-916.202.1
-
-Anhang 3
+Anhang 312
 (Art. 3)
 
-Massnahmen gegen die Einschleppung und Ausbreitung von
-neuen, potenziell besonders gefährlichen Schadorganismen,
-die nicht in Anhang 1 PGesV-WBF-UVEK12 aufgeführt sind
+Massnahmen gegen die Einschleppung und Ausbreitung
+von neuen, potenziell besonders gefährlichen Schadorganismen,
+die nicht in Anhang 1 PGesV-WBF-UVEK13 aufgeführt sind
 1
 1.1
 
@@ -418,7 +418,7 @@ Pepino Mosaic Virus
 Massnahmen gegen die Einschleppung und Ausbreitung
 
 Zum Schutz gegen die Einschleppung und Ausbreitung von Pepino Mosaic Virus
-gelten die Artikel 1–4 der Entscheidung 2004/200/EG13 sowie der darin genannte
+gelten die Artikel 1–4 der Entscheidung 2004/200/EG14 sowie der darin genannte
 Anhang.
 
 1.2
@@ -445,14 +445,17 @@ Massnahmen gegen die Einschleppung und Ausbreitung
 
 Zum Schutz gegen die Einschleppung und Ausbreitung von Epitrix cucumeris
 (Harris), Epitrix similaris (Gentner), Epitrix subcrinita (Lec.) und Epitrix tuberis
-(Gentner) gelten die Artikel 1–5 des Durchführungsbeschlusses 2012/270/EU14
+(Gentner) gelten die Artikel 1–5 des Durchführungsbeschlusses 2012/270/EU15
 sowie die darin genannten Anhänge I und II.
 
 12
 13
-
 14
 
+15
+
+Bereinigt gemäss Ziff. I der V des BLW vom 26. Mai 2020, in Kraft seit 1. Juni 2020
+(AS 2020 1831).
 SR 916.201
 Entscheidung der Kommission 2004/200/EG vom 27. Februar 2004 mit Massnahmen
 zum Schutz der Gemeinschaft gegen die Einschleppung und Ausbreitung des Pepino Mosaic Virus, Fassung gemäss ABl. L 64 vom 2.3.2004, S. 43.
@@ -491,7 +494,7 @@ Massnahmen gegen die Einschleppung und Ausbreitung
 
 Zum Schutz gegen die Einschleppung und Ausbreitung der Schneckenarten der
 Gattung Pomacea (Perry) gelten die Artikel 1–5 des Durchführungsbeschlusses
-2012/697/EU15 sowie die darin genannten Anhänge I und II.
+2012/697/EU16 sowie die darin genannten Anhänge I und II.
 
 3.2
 
@@ -517,12 +520,12 @@ Massnahmen gegen die Einschleppung und Ausbreitung
 4.1
 
 Zum Schutz gegen die Einschleppung und Ausbreitung von Pseudomonas syringae
-pv. actinidiae Takikawa, Serizawa, Ichikawa, Tsuyumu & Goto gelten die Artikel 1–5 des Durchführungsbeschlusses (EU) 2017/19816 und die darin genannten
+pv. actinidiae Takikawa, Serizawa, Ichikawa, Tsuyumu & Goto gelten die Artikel 1–5 des Durchführungsbeschlusses (EU) 2017/19817 und die darin genannten
 Anhänge I und II.
 
-15
-
 16
+
+17
 
 10
 
@@ -561,7 +564,76 @@ Massnahmen gegen die Einschleppung und Ausbreitung
 
 Zum Schutz gegen die Einschleppung und Ausbreitung des Tomato brown rugose
 fruit virus (ToBRFV) gelten die Artikel 1–7 und 9 des Durchführungsbeschlusses
-(EU) 2019/161517.
+(EU) 2019/161518.
+
+5.2
+
+Besondere Bestimmungen betreffend den Befall von Pflanzen
+von Solanum lycopersicum L. und Capsicum annuum L.
+
+5.2.1
+
+Wer den Verdacht hat oder feststellt, dass Pflanzen von Solanum lycopersicum L. oder Capsicum annuum L. vom ToBRFV befallen sind, muss dies so
+schnell wie möglich dem zuständigen kantonalen Dienst melden. Betrifft der
+Befallsverdacht oder die Feststellung des Befalls einen zugelassenen Betrieb
+nach Artikel 76 oder 89 der Pflanzengesundheitsverordnung vom 31. Oktober 201819 (PGesV), so muss der Verdacht beziehungsweise die Feststellung
+dem EPSD gemeldet werden
+
+5.2.2
+
+Hat der zuständige kantonale Dienst Kenntnis davon, dass Pflanzen von
+Solanum lycopersicum L. oder Capsicum annuum L. vom ToBRFV befallen
+sind, so meldet er dies so schnell wie möglich dem EPSD.
+
+5.2.3
+
+Wird aufgrund einer Verdachtsmeldung oder aus anderen Gründen vermutet,
+dass Pflanzen von Solanum lycopersicum L. oder Capsicum annuum L. vom
+ToBRFV befallen sind, so müssen die folgenden Massnahmen angeordnet
+werden:
+a. das Unterquarantänestellen der betroffenen Kulturen sowie der in solchen Kulturen geernteten Früchte und Samen;
+b. Hygienemassnahmen, insbesondere eine Zutrittsregelung, wie Schleusen und die Verwendung von persönlichen Schutzausrüstungen, sowie
+die Desinfektion der Arbeitsgeräte und Räumlichkeiten im potenziell
+
+18
+
+19
+
+Durchführungsbeschluss (EU) 2019/1615 der Kommission vom 26. September 2019 über
+Dringlichkeitsmassnahmen zum Schutz der Union gegen die Einschleppung und Ausbreitung des Tomato brown rugose fruit virus (ToBRFV), Fassung gemäss ABl. L 250 vom
+30.9.2019, S. 91.
+SR 916.20
+
+11
+
+916.202.1
+
+Landwirtschaftliche Produktion
+
+befallenen Betriebsteil einerseits und in den anderen Betriebsteilen anderseits.
+5.2.4
+
+Bestätigt die Diagnose eines vom EPSD benannten Laboratoriums, dass der
+nach Ziffer 5.2.3 vermutete Befall nicht nachweisbar ist, werden die Quarantäne und die Hygienemassnahmen aufgehoben.
+
+5.2.5
+
+Wird bei Pflanzen von Solanum lycopersicum L. oder Capsicum annuum L.
+ein ToBRFV-Befallsherd festgestellt, so sind geeignete Massnahmen zur
+Tilgung des Schadorganismus anzuordnen. Zu diesen Massnahmen gehören
+insbesondere:
+a. die Vernichtung aller Pflanzenmaterialien von Solanum lycopersicum L. und Capsicum annuum L., die befallen sind oder bei denen davon auszugehen ist, dass sie befallen sind, in einer Kehrichtverbrennungsanlage oder mit einem anderen Verfahren, das die erforderliche
+phytosanitäre Sicherheit gewährleistet;
+b. die Desinfektion des Standortes sowie der Geräte und Gegenstände, die
+mit dem Pflanzenmaterial in Berührung gekommen sind;
+c. das Verbot des Anbaus oder des Anpflanzens von Solanum lycopersicum L. und Capsicum annuum L. auf den betroffenen Betriebsteilen solange diese nicht als saniert gelten.
+
+5.2.6
+
+Auf Betrieben, die vom EPSD für die Ausstellung von Pflanzenpässen
+zugelassen sind, ist der EPSD für die Anordnung der Massnahmen nach den
+Ziffern 5.2.3 und 5.2.5 zuständig. Auf anderen Betrieben sowie an allen anderen Standorten wie privaten Gärten ist der zuständige kantonale Dienst für
+die Anordnung der Massnahmen nach den Ziffern 5.2.3 und 5.25 zuständig.
 
 6
 6.1
@@ -570,30 +642,26 @@ Rose-rosette-Virus
 Massnahmen gegen die Einschleppung und Ausbreitung
 
 Zum Schutz gegen die Einschleppung und Ausbreitung des Rose-rosette-Virus
-gelten die Artikel 1–7 und 9 des Durchführungsbeschlusses (EU) 2019/173918.
+gelten die Artikel 1–7 und 9 des Durchführungsbeschlusses (EU) 2019/173920.
 
-17
+20
 
-18
+12
 
-Durchführungsbeschluss (EU) 2019/1615 der Kommission vom 26. September 2019 über
-Dringlichkeitsmassnahmen zum Schutz der Union gegen die Einschleppung und Ausbreitung des Tomato brown rugose fruit virus (ToBRFV), Fassung gemäss ABl. L 250 vom
-30.9.2019, S. 91.
 Durchführungsbeschluss (EU) 2019/1739 der Kommission vom 16. Oktober 2019 zur
 Festlegung von Massnahmen zum Schutz der Union gegen die Einschleppung und Ausbreitung von Rose-rosette-virus, Fassung gemäss ABl. L 265 vom 18.10.2019, S. 12.
 
-11
+Phytosanitäre Massnahmen für die Landwirtschaft und den produzierenden
+Gartenbau. V des BLW
 
 916.202.1
-
-Landwirtschaftliche Produktion
 
 Anhang 4
 (Art. 4)
 
 Besondere Massnahmen gegen die Einschleppung
 und Ausbreitung von Schadorganismen nach Anhang 1
-PGesV-WBF-UVEK19 bei erhöhtem phytosanitärem Risiko
+PGesV-WBF-UVEK21 bei erhöhtem phytosanitärem Risiko
 1
 1.1
 
@@ -601,7 +669,7 @@ Thrips palmi Karny mit Ursprung in Thailand
 Massnahmen gegen die Einschleppung und Ausbreitung
 
 Zum Schutz gegen die Einschleppung und Ausbreitung von Thrips palmi Karny gilt
-für die Einfuhr von Schnittblumen von Orchidaceae mit Ursprung in Thailand Artikel 1 der Entscheidung 98/109/EG20 und der darin genannte Anhang.
+für die Einfuhr von Schnittblumen von Orchidaceae mit Ursprung in Thailand Artikel 1 der Entscheidung 98/109/EG22 und der darin genannte Anhang.
 
 1.2
 
@@ -619,7 +687,7 @@ Massnahmen gegen die Einschleppung und Ausbreitung
 Zum Schutz gegen die Einschleppung und Ausbreitung von Xylella fastidiosa (Wells
 et al.) gelten die Artikel 1, 2, 3 Absätze 1 und 2, 3a Absätze 1–3, 4 Absätze 1–3
 und 5–7, die Artikel 5–7, 9 Absätze 1–8 und Absatz 9 Unterabsatz 2 und die Artikel
-9a–18 des Durchführungsbeschlusses (EU) 2015/78921 sowie die Anhänge I–III.
+9a–18 des Durchführungsbeschlusses (EU) 2015/78923 sowie die Anhänge I–III.
 
 2.2
 
@@ -630,18 +698,10 @@ Besondere Bestimmungen
 Anstelle der in den Artikeln 3 Absatz 1 und 6 Absatz 7 des Durchführungsbeschlusses (EU) 2015/789 genannten technischen Leitlinien haben die Kantone für die Durchführung der Erhebungen die entsprechende Richtlinie des
 EPSD zu beachten.
 
-2.2.2
-
-Die in Artikel 3 Absatz 2 des Durchführungsbeschlusses (EU) 2015/789
-erwähnten Bestätigungstests im Fall eines positiven Befunds sind unter der
-Oberaufsicht des EPSD durchzuführen.
-
-19
-20
-
 21
+22
 
-12
+23
 
 SR 916.201
 Entscheidung der Kommission 98/109/EG vom 2. Februar 1998 zur Ermächtigung der
@@ -651,10 +711,17 @@ S. 47.
 Durchführungsbeschluss (EU) 2015/789 der Kommission vom 18. Mai 2015 über Massnahmen zum Schutz der Union gegen die Einschleppung und Ausbreitung von Xylella
 fastidiosa (Wells et al.), ABl. L 125 vom 21.5.2015, S. 36; zuletzt geändert durch Durchführungsbeschluss (EU) 2018/1511, ABl. L 255 vom 11.10.2018, S. 16.
 
-Phytosanitäre Massnahmen für die Landwirtschaft und den produzierenden
-Gartenbau. V des BLW
+13
 
 916.202.1
+
+Landwirtschaftliche Produktion
+
+2.2.2
+
+Die in Artikel 3 Absatz 2 des Durchführungsbeschlusses (EU) 2015/789
+erwähnten Bestätigungstests im Fall eines positiven Befunds sind unter der
+Oberaufsicht des EPSD durchzuführen.
 
 2.2.3
 
@@ -708,18 +775,19 @@ Pflanzen, ausser Samen:
 a. Wirtspflanzen von Xylella fastidiosa subsp. fastidiosa:
 Cistus mospeliensis L.
 Erysimum
-Juglans regia L.
-Streptocarpus
-Vitis vinifera L.
-13
-
-916.202.1
-b.
 
 14
 
-Landwirtschaftliche Produktion
+Phytosanitäre Massnahmen für die Landwirtschaft und den produzierenden
+Gartenbau. V des BLW
 
+b.
+
+916.202.1
+
+Juglans regia L.
+Streptocarpus
+Vitis vinifera L.
 Wirtspflanzen von Xylella fastidiosa subsp. multiplex:
 Acacia dealbata Link
 Acacia saligna (Labill.) Wendl
@@ -763,21 +831,20 @@ Pelargonium graveolens L’Hér
 Phagnalon saxatile (L.) Cass.
 Prunus armeniaca L.
 Prunus cerasifera Ehrh.
+15
+
+916.202.1
+
+c.
+
+16
+
+Landwirtschaftliche Produktion
+
 Prunus domestica L.
 Prunus cerasus L.
 Quercus suber L.
 Rhamnus alaternus L.
-
-Phytosanitäre Massnahmen für die Landwirtschaft und den produzierenden
-Gartenbau. V des BLW
-
-c.
-
-3
-3.1
-
-916.202.1
-
 Rosa canina L.
 Spartium junceum L.
 Ulex europaeus L.
@@ -813,23 +880,20 @@ Vinca
 Westringia fruticosa (Willd.) Druce
 Westringia glabra L.
 
+Phytosanitäre Massnahmen für die Landwirtschaft und den produzierenden
+Gartenbau. V des BLW
+
+3
+3.1
+
+916.202.1
+
 Phyllosticta citricarpa (McAlpine) Van der Aa
 Massnahmen gegen die Einschleppung und Ausbreitung
 
 Zum Schutz gegen die Einschleppung und Ausbreitung von Phyllosticta citricarpa
 (McAlpine) Van der Aa gelten die Artikel 1–10, 11 Absatz 1, 12–13 und 15–17 des
-Durchführungsbeschlusses (EU) 2016/71522.
-
-22
-
-Durchführungsbeschluss (EU) 2016/715 der Kommission vom 11. Mai 2016 über Massnahmen hinsichtlich bestimmter Früchte mit Ursprung in bestimmten Drittländern zum
-Schutz der Union gegen die Einschleppung und Ausbreitung des Schadorganismus Phyl-
-
-15
-
-916.202.1
-
-Landwirtschaftliche Produktion
+Durchführungsbeschlusses (EU) 2016/71524.
 
 3.2
 
@@ -863,7 +927,7 @@ Spodoptera frugiperda (Smith)
 Massnahmen gegen die Einschleppung und Ausbreitung
 
 Zum Schutz gegen die Einschleppung und Ausbreitung von Spodoptera frugiperda
-(Smith) gelten die Artikel 1–5, 6 Absätze 1 und 2 sowie Artikel 8 des Durchführungsbeschlusses (EU) 2018/63823.
+(Smith) gelten die Artikel 1–5, 6 Absätze 1 und 2 sowie Artikel 8 des Durchführungsbeschlusses (EU) 2018/63825.
 
 4.2
 
@@ -874,9 +938,26 @@ Besondere Bestimmungen
 In der Schweiz ist die in den Artikeln 2 Absätze 1–3 und 6 Absatz 2 des
 Durchführungsbeschlusses (EU) 2018/638 genannte zuständige amtliche
 Stelle der jeweils zuständige kantonale Pflanzenschutzdienst. Ausgenommen
+
+24
+
+25
+
+Durchführungsbeschluss (EU) 2016/715 der Kommission vom 11. Mai 2016 über Massnahmen hinsichtlich bestimmter Früchte mit Ursprung in bestimmten Drittländern zum
+Schutz der Union gegen die Einschleppung und Ausbreitung des Schadorganismus Phyllosticta citricarpa (McAlpine) Van der Aa, ABl. L 125 vom 13.5.2016, S. 16; zuletzt geändert durch Durchführungsbeschluss (EU) 2019/449, ABl. L 77 vom 20.3.2019, S. 76.
+Durchführungsbeschluss (EU) 2018/638 der Kommission vom 23. April 2018 über
+Dringlichkeitsmassnahmen zum Schutz der Union gegen die Einschleppung und Ausbreitung des Schadorganismus Spodoptera frugiperda (Smith), ABl. L 105 vom 25.4.2018,
+S. 31; zuletzt geändert durch Durchführungsbeschluss (EU) 2019/1598, ABl. L 248 vom
+26.9.2019, S. 86.
+
+17
+
+916.202.1
+
+Landwirtschaftliche Produktion
+
 sind die Erhebungen auf zugelassenen Betrieben im Sinne von Artikel 76
 PGesV; diese werden vom EPSD sichergestellt.
-
 4.2.2
 
 In den Artikeln 3 und 5 des Durchführungsbeschlusses (EU) 2018/638 ist
@@ -886,24 +967,8 @@ EU oder in die Schweiz gemeint.
 4.2.3
 
 Die in den Artikeln 3 Buchstabe c und 5 Absatz 2 des Durchführungsbeschlusses (EU) 2018/638 genannte zuständige amtliche Stelle ist die nationale Pflanzenschutzorganisation des EU-Mitgliedstaates, in dem sich für
-die spezifizierten Pflanzen der Ort des Eingangs in die EU befindet. In Fäl-
+die spezifizierten Pflanzen der Ort des Eingangs in die EU befindet. In Fällen, in denen kein Kontrollnachweis nach Artikel 46 Absatz 2 PGesV beiliegt, ist die zuständige amtliche Stelle der EPSD.
 
-23
-
-16
-
-losticta citricarpa (McAlpine) Van der Aa, ABl. L 125 vom 13.5.2016, S. 16; zuletzt geändert durch Durchführungsbeschluss (EU) 2019/449, ABl. L 77 vom 20.3.2019, S. 76.
-Durchführungsbeschluss (EU) 2018/638 der Kommission vom 23. April 2018 über
-Dringlichkeitsmassnahmen zum Schutz der Union gegen die Einschleppung und Ausbreitung des Schadorganismus Spodoptera frugiperda (Smith), ABl. L 105 vom 25.4.2018,
-S. 31; zuletzt geändert durch Durchführungsbeschluss (EU) 2019/1598, ABl. L 248 vom
-26.9.2019, S. 86.
-
-Phytosanitäre Massnahmen für die Landwirtschaft und den produzierenden
-Gartenbau. V des BLW
-
-916.202.1
-
-len, in denen kein Kontrollnachweis nach Artikel 46 Absatz 2 PGesV beiliegt, ist die zuständige amtliche Stelle der EPSD.
 4.2.4
 
 Die Kantone teilen dem EPSD jeweils bis zum 31. März die Ergebnisse der
@@ -915,7 +980,7 @@ im vorangegangenen Kalenderjahr durchgeführten Erhebungen mit.
 Aromia bungii (Faldermann)
 Massnahmen gegen die Einschleppung und Ausbreitung
 
-Zum Schutz gegen die Einschleppung und Ausbreitung von Aromia bungii (Faldermann) gelten die Artikel 1–13 des Durchführungsbeschlusses (EU) 2018/150324.
+Zum Schutz gegen die Einschleppung und Ausbreitung von Aromia bungii (Faldermann) gelten die Artikel 1–13 des Durchführungsbeschlusses (EU) 2018/150326.
 
 5.2
 
@@ -941,22 +1006,29 @@ innerhalb der EU gemäss dem Durchführungsbeschluss (EU) 2018/1503 erfüllen, d
 Spezifiziertes Holz und spezifiziertes Verpackungsholz, das in der EU die
 Anforderungen an die Verbringung innerhalb der EU gemäss dem Durchführungsbeschluss (EU) 2018/1503 erfüllen, dürfen auch in die Schweiz eingeführt werden.
 
-5.2.5
+26
 
-Anstelle der Frist nach Artikel 10 Absatz 1 des Durchführungsbeschlusses
-(EU) 2018/1503 gilt die vom EPSD festgelegte Frist. Dieser gibt die Frist
-den Kantonen in geeigneter Form bekannt.
-
-24
+18
 
 Durchführungsbeschluss (EU) 2018/1503 der Kommission vom 8. Oktober 2018 zur
 Festlegung von Massnahmen zum Schutz der Union gegen die Einschleppung und Ausbreitung von Aromia bungii (Faldermann), Fassung gemäss ABl. L 254 vom 10.10.2018,
 S. 9.
 
-17
+Phytosanitäre Massnahmen für die Landwirtschaft und den produzierenden
+Gartenbau. V des BLW
+
+5.2.5
 
 916.202.1
 
-18
+Anstelle der Frist nach Artikel 10 Absatz 1 des Durchführungsbeschlusses
+(EU) 2018/1503 gilt die vom EPSD festgelegte Frist. Dieser gibt die Frist
+den Kantonen in geeigneter Form bekannt.
+
+19
+
+916.202.1
+
+20
 
 Landwirtschaftliche Produktion
