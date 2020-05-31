@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Verordnung vom 18. Mai 2005 zur Reduktion von Risiken beim Umgang mit bestimmten besonders gefährlichen Stoffen, Zubereitungen und Gegenständen (Chemikalien-Risikoreduktions-Verordnung, ChemRRV)"
 short: "ChemRRV"
 lang: "de"
-version: "2020-02-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20200225/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20200225-de-pdf-a.pdf"
+version: "2020-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20200601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20200601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ Zubereitungen und Gegenständen
 814.81
 
 (Chemikalien-Risikoreduktions-Verordnung, ChemRRV)
-vom 18. Mai 2005 (Stand am 25. Februar 2020)
+vom 18. Mai 2005 (Stand am 1. Juni 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 2 Absatz 4, 19, 22 Absatz 2, 24, 38, 39 Absatz 2,
@@ -51,10 +51,6 @@ b.
 regelt die persönlichen und fachlichen Voraussetzungen für den Umgang mit
 bestimmten besonders gefährlichen Stoffen, Zubereitungen und Gegenständen.
 
-2 Für Stoffe, Zubereitungen und Gegenstände, die nach Artikel 7 Absatz 6 USG
-
-Abfälle sind, gelten unter Vorbehalt spezifischer Entsorgungsvorschriften dieser
-Verordnung:
 AS 2005 2917
 1
 SR 813.1
@@ -76,12 +72,16 @@ Fassung gemäss Ziff. I der V vom 25. Okt. 2017, in Kraft seit 1. Jan. 2018
 
 Schutz des ökologischen Gleichgewichts
 
+2 Für Stoffe, Zubereitungen und Gegenstände, die nach Artikel 7 Absatz 6 USG
+
+Abfälle sind, gelten unter Vorbehalt spezifischer Entsorgungsvorschriften dieser
+Verordnung:
 a.7 die Abfallverordnung vom 4. Dezember 20158;
 b.9 die Verordnung vom 22. Juni 200510 über den Verkehr mit Abfällen; und
-c.
-
 die Verordnung vom 14. Januar 199811 über die Rückgabe, die Rücknahme
 und die Entsorgung elektrischer und elektronischer Geräte.
+
+c.
 
 3 Diese Verordnung gilt nicht für:
 
@@ -1766,14 +1766,18 @@ Verbot
 
 Die Herstellung von teilhalogenierten Fluorkohlenwasserstoffen nach Ziffer 1 Buchstabe a ist verboten.
 
-48
+3.2
 
+Ausnahme
+
+Vom Verbot nach Ziffer 3.1 ausgenommen ist die Herstellung von regenerierten
+teilhalogenierten Fluorkohlenwasserstoffen.
+48
 49
 50
 
 Fassung gemäss Ziff. I der V vom 17. April 2019, in Kraft seit 1. Juni 2019
-(AS 2019 1495). Die Berichtigung vom 25. Febr. 2020 betrifft nur den französischen Text
-(AS 2020 565).
+(AS 2019 1495).
 SR 0.814.021
 Die Liste der gebräuchlichsten anderen fluorhaltigen organischen Verbindungen kann
 unter www.bafu.admin.ch > Chemikalien > Fachinformationen > Bestimmungen und
@@ -1783,17 +1787,10 @@ Verfahren > in der Luft stabile Stoffe abgerufen werden.
 
 814.81
 
-3.2
-
-Schutz des ökologischen Gleichgewichts
-
-Ausnahme
-
-Vom Verbot nach Ziffer 3.1 ausgenommen ist die Herstellung von regenerierten
-teilhalogenierten Fluorkohlenwasserstoffen.
-
 4
 4.1
+
+Schutz des ökologischen Gleichgewichts
 
 Inverkehrbringen
 Verbot
@@ -1839,14 +1836,10 @@ ausländischen Exporteurinnen bestimmte Mengen teilhalogenierter Fluorkohlenwass
 3 Das BAFU informiert die Kantone und die Eidgenössische Zollverwaltung über
 die Erteilung und den Entzug von Generaleinfuhrbewilligungen.
 
-28
-
-Chemikalien-Risikoreduktions-Verordnung
-
-814.81
-
 4.3.4 Gesuch
 1 Ein Gesuch muss enthalten:
+
+28
 
 a.
 
@@ -1859,12 +1852,23 @@ die Namen und die Adressen der ausländischen Exporteurinnen;
 c.
 
 zu jedem Stoff, der eingeführt werden soll:
-1. den chemischen Namen nach einer international anerkannten Nomenklatur,
-2. die Zolltarifnummer gemäss den Anhängen des Zolltarifgesetzes vom
+
+Chemikalien-Risikoreduktions-Verordnung
+
+1.
+2.
+3.
+4.
+5.
+
+814.81
+
+den chemischen Namen nach einer international anerkannten Nomenklatur,
+die Zolltarifnummer gemäss den Anhängen des Zolltarifgesetzes vom
 9. Oktober 198651 (ZTG),
-3. die vorgesehene Menge in Kilogramm pro Kalenderjahr,
-4. seine Qualität (neu, gebraucht, regeneriert),
-5. die Verwendungszwecke.
+die vorgesehene Menge in Kilogramm pro Kalenderjahr,
+seine Qualität (neu, gebraucht, regeneriert),
+die Verwendungszwecke.
 
 2 Das BAFU kann weitere Angaben über Herkunft und Bestimmung der Stoffe
 
@@ -1899,10 +1903,22 @@ Bewilligungspflicht
 Einer Ausfuhrbewilligung des BAFU bedarf, wer teilhalogenierte Fluorkohlenwasserstoffe nach Ziffer 1 Absatz 1 Buchstabe a mit einem Bruttogewicht von mehr als
 20 kg:
 a.
-51
-52
 
 ausführen will; oder
+
+b.
+
+aus einem offenen Zolllager, einem Lager für Massengüter oder einem Zollfreilager in einen anderen Staat verbringen will.
+
+5.2
+
+Bewilligungsvoraussetzung
+
+Eine Ausfuhrbewilligung wird erteilt, wenn die Gesuchstellerin ein vollständiges
+Gesuch gemäss Ziffer 5.4 stellt.
+
+51
+52
 
 SR 632.10
 SR 631.0
@@ -1910,20 +1926,10 @@ SR 631.0
 29
 
 814.81
-b.
-
-5.2
-
-Schutz des ökologischen Gleichgewichts
-
-aus einem offenen Zolllager, einem Lager für Massengüter oder einem Zollfreilager in einen anderen Staat verbringen will.
-
-Bewilligungsvoraussetzung
-
-Eine Ausfuhrbewilligung wird erteilt, wenn die Gesuchstellerin ein vollständiges
-Gesuch gemäss Ziffer 5.4 stellt.
 
 5.3
+
+Schutz des ökologischen Gleichgewichts
 
 Grundsätze
 
@@ -1977,21 +1983,21 @@ die Nummer der Ausfuhrbewilligung angeben.
 oder einem Zollfreilager muss die Lagerhalterin oder die Einlagerin die Nummer der
 Ausfuhrbewilligung in einer Bestandesaufzeichnung vermerken.
 
-30
-
-Chemikalien-Risikoreduktions-Verordnung
-
 6
 6.1
-
-814.81
 
 Verwendung
 Verbot
 
 In der Luft stabile Stoffe dürfen nicht verwendet werden.
 
+30
+
+Chemikalien-Risikoreduktions-Verordnung
+
 6.2
+
+814.81
 
 Ausnahmen
 
@@ -2057,6 +2063,11 @@ b.
 die Menge und das Treibhauspotenzial der eingesetzten in der Luft stabilen
 Stoffe nicht grösser sind, als nach dem Stand der Technik für den angestrebten Zweck nötig ist; und
 
+c.
+
+die Emissionen von in der Luft stabilen Stoffen während des ganzen Lebenszyklus der vorgesehenen Verwendung so gering wie möglich gehalten
+werden.
+
 Diese Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der
 Schweizerischen Normenvereinigung (SNV), Sulzerallee 70, 8404 Winterthur;
 www.snv.ch.
@@ -2064,12 +2075,8 @@ www.snv.ch.
 31
 
 814.81
-c.
 
 Schutz des ökologischen Gleichgewichts
-
-die Emissionen von in der Luft stabilen Stoffen während des ganzen Lebenszyklus der vorgesehenen Verwendung so gering wie möglich gehalten
-werden.
 
 6.3
 Ausnahmebewilligungen
@@ -3522,12 +3529,17 @@ Nr. 1272/200881 übersteigt.
 
 amt für Umwelt (BAFU) sowie dem SECO Absatz 1 an Änderungen von Anhang
 XVII Anlagen 1–6 der Verordnung (EG) Nr. 1907/2006 an.
+3 Verboten
+
+ist die Verwendung von Thermopapier mit einem Massengehalt an
+Bisphenol A (CAS-Nr. 80-05-7) oder Bisphenol S (CAS-Nr. 80-09-1) von 0,02
+Prozent oder mehr.
 
 2
 
 Ausnahmen
 
-1 Das Verbot nach Ziffer 1 gilt nicht für:
+1 Das Verbot nach Ziffer 1 Absatz 1 gilt nicht für:
 
 79
 
@@ -3549,14 +3561,11 @@ c.
 
 Motorkraftstoffe;
 
-d.
-
-Mineralölerzeugnisse als Brennstoffe in beweglichen oder ortsfesten Feuerungsanlagen sowie Brennstoffe in geschlossenen Systemen;
-
 Fassung gemäss Ziff. II Abs. 2 der V vom 7. Nov. 2012 (AS 2012 6161). Bereinigt
 gemäss Ziff. II Abs. 2 der V vom 1. Juli 2015 (AS 2015 2367), Ziff. I der V vom
-25. Okt. 2017 (AS 2017 5963), Ziff. I der V des BAG vom 5. Febr. 2018 (AS 2018 715)
-und vom 31. Okt. 2018, in Kraft seit 1. Dez. 2018 (AS 2018 4069).
+25. Okt. 2017 (AS 2017 5963), Ziff. I der V des BAG vom 5. Febr. 2018 (AS 2018 715),
+vom 31. Okt. 2018 (AS 2018 4069) und Ziff. I der V vom 17. April 2019, in Kraft seit
+1. Juni 2020 (AS 2019 1495).
 Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates vom
 18. Dezember 2006 zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer Stoffe (REACH), zur Schaffung einer Europäischen Agentur für chemische Stoffe,
 zur Änderung der Richtlinie 1999/45/EG und zur Aufhebung der Verordnung (EWG)
@@ -3573,9 +3582,13 @@ und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und
 
 Chemikalien-Risikoreduktions-Verordnung
 
-e.
-
 814.81
+
+d.
+
+Mineralölerzeugnisse als Brennstoffe in beweglichen oder ortsfesten Feuerungsanlagen sowie Brennstoffe in geschlossenen Systemen;
+
+e.
 
 in Anhang XVII Anlage 11 Spalte 1 der Verordnung (EG) Nr. 1907/200682
 aufgeführte Stoffe mit den dort in Spalte 2 aufgeführten Anwendungen und
@@ -3824,7 +3837,7 @@ oder mehr Toluol in Klebstoffen und Sprühfarben, die für die Abgabe an die bre
 Fassung gemäss Ziff. I 2 der V vom 15. Dez. 2006, in Kraft seit 1. März 2007
 (AS 2007 111).
 SR 814.318.142.1
-In Kraft ab 1. Sept. 2008 (AS 2007 111).
+In Kraft seit 1. Sept. 2008 (AS 2007 111).
 
 814.81
 
@@ -5265,8 +5278,7 @@ a.
 113
 
 ein ziviles Luftfahrzeug, das entsprechend einer nach der Verordnung (EU)
-Nr. 2018/1139114 ausgestellten Musterzulassung oder einer nach den nationalen Vorschriften eines Vertragsstaats des Übereinkommens
-vom
+Nr. 2018/1139114 ausgestellten Musterzulassung oder einer nach den nationalen Vorschriften eines Vertragsstaats des Übereinkommens vom
 7. Dezember 1944115 über die internationale Zivilluftfahrt der Internationalen Zivilluftfahrtorganisation (ICAO) erteilten Konstruktionsgenehmigung
 produziert worden ist, oder für das ein Lufttüchtigkeitszeugnis von einem
 
@@ -8192,24 +8204,33 @@ oder Wärmeverteilrohrleitung fest verbunden ist. Fest eingebaute Geräte gelten
 Geräte und nicht als Anlagen.
 7 Pluskühlung ist die Kühlung von Lebensmitteln oder verderblichen Waren, wenn
 
-die Nutzungstemperatur nicht tiefer als 0 °C liegt oder wenn keine Gefrierung auftritt.
+die Nutzungstemperatur nicht tiefer als 0 °C liegt oder wenn keine Gefrierung auftritt.167
 8 Minuskühlung ist die Kühlung von Lebensmitteln oder verderblichen Waren mit
-einer Nutzungstemperatur nicht tiefer als –25 °C.
+einer Nutzungstemperatur nicht tiefer als –25 °C.168
 9 Tiefkühlung ist die Kühlung von Lebensmitteln oder verderblichen Waren mit
 
-einer Nutzungstemperatur tiefer als –25 °C.
+einer Nutzungstemperatur tiefer als –25 °C.169
 10 Die Kälteleistung einer Anlage ist ihre Nutzkälteleistung bei Spitzenverbrauch
 
-und einer Anlagenauslegung gemäss dem Stand der Technik.
+und einer Anlagenauslegung gemäss dem Stand der Technik.170
 
 166
+
+167
+168
+169
+170
 
 122
 
 Bereinigt gemäss Ziff. I 6 der V vom 10. Dez. 2010 (AS 2011 113), Ziff. II Abs. 3 der V
 vom 7. Nov. 2012 (AS 2012 6161), Ziff. II Abs. 2 der V vom 1. Juli 2015
-(AS 2015 2367) und Ziff. I der V vom 17. April 2019, in Kraft seit 1. Jan. 2020
+(AS 2015 2367) und Ziff. I der V vom 17. April 2019, in Kraft seit 1. Juni 2019
 (AS 2019 1495).
+In Kraft seit 1. Jan. 2020 (AS 2019 1495).
+In Kraft seit 1. Jan. 2020 (AS 2019 1495).
+In Kraft seit 1. Jan. 2020 (AS 2019 1495).
+In Kraft seit 1. Jan. 2020 (AS 2019 1495).
 
 Chemikalien-Risikoreduktions-Verordnung
 
@@ -8287,17 +8308,19 @@ c.
 
 Industriekälteanlagen für die Prozesskühlung und alle anderen Kühlanwendungen:
 1. mit einer Kälteleistung von mehr als 400 kW, oder
-2. wenn bei einer Kälteleistung von höchstens 100 kW das verwendete in
-der Luft stabile Kältemittel ein Treibhauspotenzial von mehr als 2100
-aufweist, oder
+
 123
 
 814.81
 
 Schutz des ökologischen Gleichgewichts
 
+2.
 3.
 
+wenn bei einer Kälteleistung von höchstens 100 kW das verwendete in
+der Luft stabile Kältemittel ein Treibhauspotenzial von mehr als 2100
+aufweist, oder
 wenn bei einer Kälteleistung von mehr als 100 kW das verwendete in
 der Luft stabile Kältemittel ein Treibhauspotenzial von mehr als 1500
 aufweist;
@@ -8310,7 +8333,7 @@ Wärmepumpen für die Nah- und Fernverteilung von Wärme:
 
 e.
 
-Kunsteisbahnen, ausser temporäre Anlagen.
+Kunsteisbahnen, ausser temporäre Anlagen.171
 
 4 Verboten ist das Inverkehrbringen von Anlagen zur Nutzung von Kaltluft, die mit
 
@@ -8320,10 +8343,7 @@ a.
 mindestens drei Verdampfereinheiten verwenden und eine Kälteleistung von
 mehr als 80 kW aufweisen; oder
 
-b.
-
-mehr als 40 Verdampfereinheiten verwenden.
-
+b.172 mehr als 40 Verdampfereinheiten verwenden.
 5 Verboten ist das Inverkehrbringen von Anlagen mit luftgekühltem Verflüssiger,
 
 die ein in der Luft stabiles Kältemittel mit einem Treibhauspotenzial von mehr als
@@ -8354,19 +8374,25 @@ Luftwärmeaustauscher verfügen, und pro kW Kälteleistung mehr als 0,37 kg
 eines in der Luft stabilen Kältemittels mit einem Treibhauspotenzial von
 mehr als 1900 enthalten.
 
+171
+172
+
+124
+
+In Kraft seit 1. Jan. 2020 (AS 2019 1495).
+In Kraft seit 1. Jan. 2020 (AS 2019 1495).
+
+Chemikalien-Risikoreduktions-Verordnung
+
+814.81
+
 7 Verboten ist das Inverkehrbringen von Anlagen für die Plus-, Minus- oder kombi-
 
 nierbare Plus-Minuskühlung (Heissgasverbund) mit einer Kälteleistung von mehr als
 10 kW, wenn sie pro kW Kälteleistung mehr als 2 kg eines in der Luft stabilen
 Kältemittels enthalten und nicht mit einer Technologie zur Reduktion des Kältemittelinhaltes um mindestens 15 % ausgestattet sind.
 
-124
-
-Chemikalien-Risikoreduktions-Verordnung
-
 2.2
-
-814.81
 
 Ausnahmen
 
@@ -8424,7 +8450,7 @@ nach dem Stand der Technik das in der Luft stabile Kältemittel mit der geringst
 d.
 
 die nach dem Stand der Technik verfügbaren Massnahmen zur Vermeidung
-von Emissionen des Kältemittels getroffen worden sind.
+von Emissionen des Kältemittels getroffen worden sind.173
 
 5 Bestehende rechtmässig in Verkehr gebrachte Anlagen, deren Inverkehrbringen
 
@@ -8433,8 +8459,16 @@ werden, wenn sie nicht umgebaut werden und ihr Standort nicht verändert wird.
 6 Das Verbot nach Ziffer 2.1 Absatz 1 Buchstabe b gilt nicht, wenn:
 
 a.
+173
 
 nach dem Stand der Technik ein Ersatz fehlt;
+In Kraft seit 1. Jan. 2020 (AS 2019 1495).
+
+125
+
+814.81
+
+Schutz des ökologischen Gleichgewichts
 
 b.
 
@@ -8451,11 +8485,6 @@ nach Ziffer 2.1 Absatz 2 Buchstaben a und b gewähren, wenn:
 a.
 
 nach dem Stand der Technik ein Ersatz fehlt;
-125
-
-814.81
-
-Schutz des ökologischen Gleichgewichts
 
 b.
 
@@ -8471,7 +8500,7 @@ von Emissionen des Kältemittels getroffen worden sind.
 a.
 
 nach dem Stand der Technik die Normen SN EN 378-1:2017, SN EN
-378-2:2017 und SN EN 378-3:2017167 nicht eingehalten werden können ohne die Anwendung eines in der Luft stabilen Kältemittels;
+378-2:2017 und SN EN 378-3:2017174 nicht eingehalten werden können ohne die Anwendung eines in der Luft stabilen Kältemittels;
 
 b.
 
@@ -8493,7 +8522,7 @@ Ausnahmebewilligungen
 
 1 Eine Anlage, die nur in Verkehr gebracht werden darf, wenn dafür eine Ausnah-
 
-mebewilligung gemäss Ziffer 2.2 Absatz 8168 erteilt worden ist, darf nur betrieben
+mebewilligung gemäss Ziffer 2.2 Absatz 8175 erteilt worden ist, darf nur betrieben
 werden, wenn sich der Betreiber dieser Anlage zuvor vergewissert hat, dass diese
 Bewilligung vorliegt.
 2 Wer eine solche Anlage in Verkehr bringt, hat dem Betreiber dieser Anlage unent-
@@ -8507,29 +8536,27 @@ Besondere Kennzeichnung für die Fachleute
 1 Herstellerinnen von Geräten und Anlagen müssen die Arten und Mengen der
 
 verwendeten Kältemittel unmissverständlich auf dem Gerät oder der Anlage angeben.
-2 Für Geräte und Anlagen, die Kältemittel enthalten oder enthalten werden, die in
-Anhang I der Verordnung (EU) Nr. 517/2014169 aufgeführt sind, muss die Kennzeichnung folgende Angaben enthalten:
 
-a.
-
-167
-
-Aufschrift: «Enthält fluorierte Treibhausgase»;
+174
 
 Diese Normen können kostenlos eingesehen oder gegen Bezahlung bezogen werden bei
 der Schweizerischen Normenvereinigung (SNV), Sulzerallee 70, 8404 Winterthur;
 www.snv.ch.
-168 Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom
+175 Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom
 18. Juni 2004 (SR 170.512) auf den 1. Juni 2019 angepasst.
-169 Verordnung (EU) Nr. 517/2014 des Europäischen Parlaments und des Rates vom
-16. April 2014 über fluorierte Treibhausgase und zur Aufhebung der Verordnung (EG)
-Nr. 842/2006, Fassung gemäss ABl. L 150 vom 20.5.2014, S. 195.
 
 126
 
 Chemikalien-Risikoreduktions-Verordnung
 
 814.81
+
+2 Für Geräte und Anlagen, die Kältemittel enthalten oder enthalten werden, die in
+Anhang I der Verordnung (EU) Nr. 517/2014176 aufgeführt sind, muss die Kennzeichnung folgende Angaben enthalten:
+
+a.
+
+Aufschrift: «Enthält fluorierte Treibhausgase»;
 
 b.
 
@@ -8584,6 +8611,9 @@ Sorgfaltspflicht
 Wer mit Kältemitteln oder mit Geräten oder Anlagen, die Kältemittel enthalten,
 umgeht oder solche verwendet, muss dafür sorgen, dass die Kältemittel die Umwelt
 nicht gefährden können, insbesondere:
+
+176
+
 a.
 
 indem Emissionen dieser Kältemittel vermieden werden; und
@@ -8591,6 +8621,16 @@ indem Emissionen dieser Kältemittel vermieden werden; und
 b.
 
 indem die vorschriftsgemässe Entsorgung von Abfällen solcher Stoffe sichergestellt wird.
+
+Verordnung (EU) Nr. 517/2014 des Europäischen Parlaments und des Rates vom
+16. April 2014 über fluorierte Treibhausgase und zur Aufhebung der Verordnung (EG)
+Nr. 842/2006, Fassung gemäss ABl. L 150 vom 20.5.2014, S. 195.
+
+127
+
+814.81
+
+Schutz des ökologischen Gleichgewichts
 
 3.2
 Nachfüllen von ozonschichtabbauenden Kältemitteln
@@ -8602,17 +8642,11 @@ verboten.
 1 Das Verbot nach Ziffer 3.2.1 gilt nicht für das Nachfüllen in Anlagen, welche auf
 
 Grund der Ausnahme gemäss Ziffer 2.2 Absatz 6 in Verkehr gebracht worden sind.
-127
-
-814.81
-
-Schutz des ökologischen Gleichgewichts
-
 2 Soweit dies die Sicherheit eines Kernkraftwerks oder einer anderen besonders
-komplexen Anlage fördert, kann eine Ausnahmebewilligung nach Anhang 2.10
-Ziffer 3.2.2 zur ChemRRV in der Fassung vom 1. Juli 2015170 verlängert werden,
-wenn:
 
+komplexen Anlage fördert, kann eine Ausnahmebewilligung nach Anhang 2.10
+Ziffer 3.2.2 zur ChemRRV in der Fassung vom 1. Juli 2015177 verlängert werden,
+wenn:
 a.
 
 technische, betriebliche und wirtschaftliche Gründe die fristgerechte Einhaltung des Verbots verunmöglichen; und
@@ -8665,6 +8699,16 @@ enthalten, müssen dafür sorgen, dass ein Wartungsheft geführt wird.
 2 Auf dem Wartungsheft muss der Name der Inhaberin des Gerätes oder der Anlage
 
 stehen.
+177
+
+128
+
+AS 2015 2367
+
+Chemikalien-Risikoreduktions-Verordnung
+
+814.81
+
 3 Im Wartungsheft muss die Fachperson, welche die Arbeiten durchführt, nach
 jedem Eingriff oder jeder Wartung am Gerät oder an der Anlage folgende Angaben
 eintragen:
@@ -8685,14 +8729,6 @@ d.
 
 Menge und Art des entnommenen Kältemittels;
 
-170
-
-128
-
-AS 2015 2367
-
-Chemikalien-Risikoreduktions-Verordnung
-
 e.
 
 Menge und Art des in die Anlage eingefüllten Kältemittels;
@@ -8702,8 +8738,6 @@ f.
 die Firma sowie den eigenen Namen und die Unterschrift.
 
 4
-
-814.81
 
 Entsorgung
 
@@ -8751,7 +8785,13 @@ genommen hat oder in Betrieb nimmt, mit.
 
 sichtbar, leicht lesbar und dauerhaft auf der Anlage anzubringen.
 
+129
+
+814.81
+
 5.2
+
+Schutz des ökologischen Gleichgewichts
 
 Ausnahmen
 
@@ -8774,13 +8814,7 @@ c.
 
 zum Wartungsheft nach Ziffer 3.5.
 
-129
-
-814.81
-
 7
-
-Schutz des ökologischen Gleichgewichts
 
 Übergangsbestimmungen
 
@@ -8792,12 +8826,12 @@ sind.
 2 Wurde eine Bewilligung für das Erstellen einer stationären Anlagen mit mehr als
 
 3 kg in der Luft stabilen Kältemitteln vor dem 1. Dezember 2013 gemäss Ziffer 3.3
-in der Fassung vom 18. Mai 2005171 erteilt, so darf die betreffende Anlage nur noch
+in der Fassung vom 18. Mai 2005178 erteilt, so darf die betreffende Anlage nur noch
 bis zum 31. Dezember 2016 erstellt werden.
 3 Für Geräte und Anlagen, die in der Luft stabile Kältemittel enthalten oder enthalten
-werden, die in Anhang A des Protokolls von Kyoto vom 11. Dezember 1997172 zum
+werden, die in Anhang A des Protokolls von Kyoto vom 11. Dezember 1997179 zum
 Rahmenübereinkommen der Vereinten Nationen über Klimaänderungen (KyotoProtokoll) aufgeführt sind, ist bis zum 31. Mai 2020 auch eine Kennzeichnung nach
-Ziffer 2.3bis zur ChemRRV in der Fassung vom 10. Dezember 2010173 zulässig.
+Ziffer 2.3bis zur ChemRRV in der Fassung vom 10. Dezember 2010180 zulässig.
 4 Anlagen und Geräte, für die Ziffer 2.2 Absätze 2–4 und 6 nicht anzuwenden sind,
 
 weil wegen einer Änderung des Standes der Technik ein Ersatz besteht, dürfen noch
@@ -8807,9 +8841,9 @@ während 6 Monate hergestellt, zu beruflichen oder gewerblichen Zwecken eingefü
 Luft stabilen Kältemitteln mit einem Treibhauspotenzial von 2500 oder mehr bis
 zum 31. Dezember 2029.
 
-171
-172
-173
+178
+179
+180
 
 130
 
@@ -8821,7 +8855,7 @@ AS 2011 113
 
 Chemikalien-Risikoreduktions-Verordnung
 
-Anhang 2.11174
+Anhang 2.11181
 (Art. 3)
 
 Löschmittel
@@ -8868,7 +8902,7 @@ Ausnahmen
 
 Die Verbote nach Ziffer 2.1 gelten nicht:
 
-174
+181
 
 a.
 
@@ -8952,12 +8986,12 @@ c.
 
 zu jedem ozonschichtabbauenden Löschmittel, das ausgeführt werden soll:
 1. den chemischen Namen nach einer international anerkannten Nomenklatur,
-2. die Zolltarifnummer gemäss den Anhängen des ZTB175,
+2. die Zolltarifnummer gemäss den Anhängen des ZTB182,
 3. den Namen und die Adresse der vorherigen Inhaberin,
 4. die vorgesehene Ausfuhrmenge in Kilogramm,
 5. die Bestätigung nach Absatz 3 Buchstabe b.
 
-175
+182
 
 132
 
@@ -8972,10 +9006,10 @@ Chemikalien-Risikoreduktions-Verordnung
 a.
 
 die Ausfuhr in Staaten erfolgt, die sich an die von der Schweiz genehmigten
-Bestimmungen des Montrealer Protokolls vom 16. September 1987176 über
+Bestimmungen des Montrealer Protokolls vom 16. September 1987183 über
 Stoffe, die zu einem Abbau der Ozonschicht führen, und seiner Änderungen
-vom 29. Juni 1990177, 25. November 1992178, 17. September 1997179 und
-3. Dezember 1999180 (Montrealer Protokoll) halten; und
+vom 29. Juni 1990184, 25. November 1992185, 17. September 1997186 und
+3. Dezember 1999187 (Montrealer Protokoll) halten; und
 
 b.
 
@@ -9014,11 +9048,11 @@ Empfehlungen
 Das BAFU erlässt für die Vollzugsbehörden Empfehlungen über die Ausfuhr und
 die sachgerechte Entsorgung ozonschichtabbauender Löschmittel.
 
-176
-177
-178
-179
-180
+183
+184
+185
+186
+187
 
 SR 0.814.021
 SR 0.814.021.1
@@ -9136,7 +9170,7 @@ Besondere Kennzeichnung
 
 1 Herstellerinnen müssen Löschgeräte und -anlagen, die Löschmittel enthalten oder
 
-enthalten werden, die in Anhang I der Verordnung (EU) Nr. 517/2014181 aufgeführt
+enthalten werden, die in Anhang I der Verordnung (EU) Nr. 517/2014188 aufgeführt
 sind, mit folgenden Angaben versehen:
 a.
 
@@ -9163,17 +9197,17 @@ sprachen abgefasst, sichtbar, gut lesbar und dauerhaft sein.
 
 Für Löschgeräte und -anlagen, die in der Luft stabile Löschmittel enthalten oder
 enthalten werden, die in Anhang A des Protokolls von Kyoto vom 11. Dezember
-1997182 zum Rahmenübereinkommen der Vereinten Nationen über Klimaänderungen (Kyoto-Protokoll) aufgeführt sind, ist bis zum 31. Mai 2020 auch eine Kennzeichnung nach Ziffer 8 zur ChemRRV in der Fassung vom 10. Dezember 2010183
+1997189 zum Rahmenübereinkommen der Vereinten Nationen über Klimaänderungen (Kyoto-Protokoll) aufgeführt sind, ist bis zum 31. Mai 2020 auch eine Kennzeichnung nach Ziffer 8 zur ChemRRV in der Fassung vom 10. Dezember 2010190
 zulässig.
 
-181
+188
 
 Verordnung (EU) Nr. 517/2014 des Europäischen Parlaments und des Rates vom
 16. April 2014 über fluorierte Treibhausgase und zur Aufhebung der Verordnung (EG)
 Nr. 842/2006 des Europäischen Parlaments und des Rates, Fassung gemäss ABl L 150
 vom 20.5.2014, S. 195.
-182 SR 0.814.011
-183 AS 2011 113
+189 SR 0.814.011
+190 AS 2011 113
 
 135
 
@@ -9181,7 +9215,7 @@ vom 20.5.2014, S. 195.
 
 Schutz des ökologischen Gleichgewichts
 
-Anhang 2.12184
+Anhang 2.12191
 (Art. 3)
 
 Aerosolpackungen
@@ -9249,7 +9283,7 @@ sind die Herstellung, das Inverkehrbringen, die Einfuhr zu privaten
 Zwecken und die Verwendung von Aerosolpackungen, wenn sie:
 a.
 
-184
+191
 
 136
 
@@ -9265,7 +9299,7 @@ b.
 
 814.81
 
-Basen oder Säuren in flüssiger Phase oder Lösungsmittel enthalten und gemäss Anlage III der Richtlinie 67/548/EWG185 oder Anhang III der Verordnung (EG) Nr. 1272/2008186 wie folgt gekennzeichnet werden müssen:
+Basen oder Säuren in flüssiger Phase oder Lösungsmittel enthalten und gemäss Anlage III der Richtlinie 67/548/EWG192 oder Anhang III der Verordnung (EG) Nr. 1272/2008193 wie folgt gekennzeichnet werden müssen:
 1. R23, R26, oder
 2. H330, H331.
 
@@ -9318,12 +9352,12 @@ b.
 die Menge und das Treibhauspotential der eingesetzten in der Luft stabilen
 Stoffe nicht grösser sind, als nach dem Stand der Technik für den angestrebten Zweck nötig ist.
 
-185
+192
 
 Richtlinie 67/548/EWG des Rates vom 27. Juni 1967 zur Angleichung der Rechts- und
 Verwaltungsvorschriften für die Einstufung, Verpackung und Kennzeichnung gefährlicher Stoffe, ABl. L 196 vom 16.8.1967, S. 1, zuletzt geändert durch Richtlinie
 2009/2/EG, ABl. L 11 vom 16.1.2009, S. 6.
-186 Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates vom
+193 Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates vom
 16. Dez. 2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und
 Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und 1999/45/EG
 und zur Änderung der Verordnung (EG) Nr. 1907/2006, ABl. L 353 vom 31.12.2008,
@@ -9353,7 +9387,7 @@ Stoffe nicht grösser sind, als nach dem Stand der Technik für den angestrebten
 3 Das Verbot der Abgabe an die breite Öffentlichkeit nach Ziffer 2 Absatz 3 gilt
 
 nicht für Aerosolpackungen, die in Artikel 8 Absatz 1a der Richtlinie
-75/324/EWG187 genannt sind und die den dort aufgeführten Anforderungen entsprechen.
+75/324/EWG194 genannt sind und die den dort aufgeführten Anforderungen entsprechen.
 
 4
 
@@ -9374,7 +9408,7 @@ Wer Aerosolpackungen mit in der Luft stabilen Stoffen selber abfüllt oder impor
 einzelnen Stoffe melden; die Angaben sind aufzuschlüsseln nach Einfuhr, Verbrauch
 im Inland und Ausfuhr sowie nach Verwendungszwecken.
 
-187
+194
 
 138
 
@@ -9419,9 +9453,9 @@ dauerhaft sein.
 Beigabe zu Brennstoffen
 
 Für die Beigabe von Brennstoffzusätzen zu Brennstoffen gelten die Anforderungen
-nach Anhang 5 der Luftreinhalte-Verordnung vom 16. Dezember 1985188.
+nach Anhang 5 der Luftreinhalte-Verordnung vom 16. Dezember 1985195.
 
-188
+195
 
 SR 814.318.142.1
 
@@ -9431,7 +9465,7 @@ SR 814.318.142.1
 
 Schutz des ökologischen Gleichgewichts
 
-Anhang 2.14189
+Anhang 2.14196
 (Art. 3)
 
 Kondensatoren und Transformatoren
@@ -9476,7 +9510,7 @@ schadstoffhaltigen Transformatoren.
 
 Überwachung
 
-1 Die in Artikel 26 Absatz 1 der Verordnung vom 7. November 2001190 über elektri-
+1 Die in Artikel 26 Absatz 1 der Verordnung vom 7. November 2001197 über elektri-
 
 sche Niederspannungsinstallationen bezeichneten Kontrollorgane überprüfen im
 Rahmen der ihnen zugewiesenen Vollzugsaufgaben auch, ob schadstoffhaltige
@@ -9488,18 +9522,18 @@ Entsorgung an.
 4 Die Kosten der in Absatz 1 genannten Überprüfung sind vom Eigentümer der
 
 Installation zu tragen.
-189
+196
 
 Bereinigt gemäss Ziff. I 6 der V vom 10. Dez. 2010, in Kraft seit 1. Febr. 2011
 (AS 2011 113).
-190 SR 734.27
+197 SR 734.27
 
 140
 
 Chemikalien-Risikoreduktions-Verordnung
 
 814.81
-Anhang 2.15191
+Anhang 2.15198
 (Art. 3)
 
 Batterien
@@ -9542,7 +9576,7 @@ gewerbliche Zwecke oder für den Antrieb von Elektrofahrzeugen jeder Art bestimm
 sind sowie andere Batterien, die nicht als Gerätebatterien oder als Fahrzeugbatterien
 gelten.
 6 Als Geräte gelten elektrische und elektronische Geräte im Sinne des Artikels 3
-Buchstabe a der Richtlinie 2002/96/EG192, die vollständig oder teilweise mit Batterien betrieben werden oder betrieben werden können.
+Buchstabe a der Richtlinie 2002/96/EG199, die vollständig oder teilweise mit Batterien betrieben werden oder betrieben werden können.
 
 2
 
@@ -9552,13 +9586,13 @@ Verbote
 
 Verkehr gebracht werden, wenn sie mehr als 5 mg Quecksilber pro kg enthalten.
 
-191
+198
 
 Fassung gemäss Ziff. I 5 der V vom 10. Dez. 2010 (AS 2011 113). Bereinigt gemäss Ziff.
 II Abs. 3 der V vom 7. Nov. 2012 (AS 2012 6161), Ziff. II Abs. 2 der V vom 1. Juli 2015,
 (AS 2015 2367) und Ziff. I der V vom 17. April 2019, in Kraft seit 1. Juni 2019
 (AS 2019 1495).
-192 Richtlinie 2002/96/EG des europäischen Parlaments und des Rates vom 27. Jan. 2003
+199 Richtlinie 2002/96/EG des europäischen Parlaments und des Rates vom 27. Jan. 2003
 über Elektro- und Elektronik-Altgeräte, ABl. L 37 vom 13.2.2003, S. 24. Die Texte der in
 diesem Anhang erwähnten Rechtsakte der EU sind unter www.cheminfo.ch abrufbar.
 
@@ -9604,22 +9638,22 @@ oder mehr als 40 mg Blei pro kg enthalten, muss zusätzlich das chemische Zeiche
 Hg, Cd oder Pb für das betreffende Metall angegeben sein.
 2 Wie die Angaben nach Absatz 1 gemacht werden müssen, richtet sich nach Arti-
 
-kel 21 der Richtlinie 2006/66/EG193.
+kel 21 der Richtlinie 2006/66/EG200.
 3 Herstellerinnen von Fahrzeugbatterien und von wiederaufladbaren Gerätebatterien
 
 sowie von Fahrzeugen und Geräten, die solche Batterien enthalten, müssen sicherstellen, dass auf den Fahrzeug- und Gerätebatterien deren Kapazität sichtbar, gut
 lesbar und dauerhaft angegeben ist.
-4 Absatz 3 gilt nicht für die in Anhang I der Verordnung (EU) Nr. 1103/2010194
+4 Absatz 3 gilt nicht für die in Anhang I der Verordnung (EU) Nr. 1103/2010201
 
 aufgeführten wiederaufladbaren Gerätebatterien.
 
-193
+200
 
 Richtlinie 2006/66/EG des Europäischen Parlaments und des Rates vom 6. Sept. 2006
 über Batterien und Akkumulatoren sowie Altbatterien und Altakkumulatoren und zur
 Aufhebung der Richtlinie 91/157/EWG, ABl. L 266 vom 26.9.2006, S. 1; zuletzt geändert
 durch Richtlinie 2008/103/EG, ABl. L 327 vom 5.12.2008, S. 7.
-194 Verordnung (EU) Nr. 1103/2010 der Kommission vom 29. November 2010 zur Festlegung – gemäss der Richtlinie 2006/66/EG des Europäischen Parlaments und des Rates –
+201 Verordnung (EU) Nr. 1103/2010 der Kommission vom 29. November 2010 zur Festlegung – gemäss der Richtlinie 2006/66/EG des Europäischen Parlaments und des Rates –
 von Vorschriften für die Angabe der Kapazität auf sekundären (wiederaufladbaren)
 Gerätebatterien und -akkumulatoren sowie auf Fahrzeugbatterien und -akkumulatoren,
 ABl. L 313 vom 30.11.2010, S. 3.
@@ -9665,7 +9699,7 @@ Rückgabepflicht
 Verbraucherinnen müssen Batterien zur Entsorgung einer rücknahmepflichtigen
 Händlerin oder Herstellerin oder einer für Batterien vorgesehenen Sammlung oder
 Sammelstelle übergeben. Fahrzeugbatterien dürfen auch an Entsorgungsunternehmen, die aufgrund einer Bewilligung nach Artikel 10 der Verordnung vom 22. Juni
-2005195 über den Verkehr mit Abfällen zur Entgegennahme von Batterien berechtigt
+2005202 über den Verkehr mit Abfällen zur Entgegennahme von Batterien berechtigt
 sind, übergeben werden, sofern diese Entsorgungsunternehmen der Annahme zustimmen.
 
 5.2
@@ -9683,7 +9717,7 @@ Verkaufsstelle die Arten von Batterien, die sie dort im Sortiment führen, von V
 3 Für die Herstellerin gelten die Pflichten nach den Absätzen 1 und 2 gegenüber
 Verbraucherinnen, Händlerinnen und Betreiberinnen von Sammlungen oder Sammelstellen.
 
-195
+202
 
 SR 814.610
 
@@ -9965,7 +9999,7 @@ Verkehr gebrachten Batterien mit einem Gewicht über 5 kg.
 
 Schutz des ökologischen Gleichgewichts
 
-Anhang 2.16196
+Anhang 2.16203
 (Art. 3)
 
 Besondere Bestimmungen zu Metallen
@@ -9999,7 +10033,7 @@ Zements bezogenen Massengehalt von mehr als 0,0002 Prozent an löslichem
 Chrom(VI) enthalten, müssen mit folgender Aufschrift versehen sein: «Enthält
 Chrom(VI). Kann allergische Reaktionen hervorrufen.».
 
-196
+203
 
 148
 
@@ -10015,9 +10049,9 @@ Chemikalien-Risikoreduktions-Verordnung
 
 2 Absatz 1 gilt nicht für Zement und zementhaltige Zubereitungen, die nach den
 
-Kriterien in Anhang I der Verordnung (EG) Nr. 1272/2008197 oder nach den Kriterien in Anhang II Teil A der Richtlinie 1999/45/EG198 als sensibilisierend eingestuft
+Kriterien in Anhang I der Verordnung (EG) Nr. 1272/2008204 oder nach den Kriterien in Anhang II Teil A der Richtlinie 1999/45/EG205 als sensibilisierend eingestuft
 und mit H317 gemäss Anhang III der Verordnung (EG) Nr. 1272/2008 oder mit R43
-gemäss Anlage III der Richtlinie 67/548/EWG199 zu kennzeichnen sind.
+gemäss Anlage III der Richtlinie 67/548/EWG206 zu kennzeichnen sind.
 3 Bei Zementen und zementhaltigen Zubereitungen, die Reduktionsmittel enthalten,
 ist auf der Verpackung anzugeben:
 
@@ -10053,7 +10087,7 @@ Cadmierte Gegenstände
 Begriff
 
 Cadmierte Gegenstände sind:
-197
+204
 
 Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates vom
 16. Dez. 2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und
@@ -10061,11 +10095,11 @@ Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und 1999/45/EG
 und zur Änderung der Verordnung (EG) Nr. 1907/2006, ABl. L 353 vom 31.12.2008,
 S. 1; zuletzt geändert durch Verordnung (EU) Nr. 618/2012, ABl. L 179 vom 11.7.2012,
 S. 3.
-198 Richtlinie 1999/45/EG des Europäischen Parlaments und des Rates vom 31. Mai 1999 zur
+205 Richtlinie 1999/45/EG des Europäischen Parlaments und des Rates vom 31. Mai 1999 zur
 Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten für die Einstufung, Verpackung und Kennzeichnung gefährlicher Zubereitungen, ABl. L 200 vom
 30.7.1999, S. 1; zuletzt geändert durch Verordnung (EG) Nr. 1272/2008, ABl. L 353 vom
 31.12.2008, S. 1.
-199 Richtlinie 67/548/EWG des Rates vom 27. Juni 1967 zur Angleichung der Rechts- und
+206 Richtlinie 67/548/EWG des Rates vom 27. Juni 1967 zur Angleichung der Rechts- und
 Verwaltungsvorschriften für die Einstufung, Verpackung und Kennzeichnung gefährlicher Stoffe, ABl. L 196 vom 16.8.1967, S. 1; zuletzt geändert durch die Richtlinie
 2009/2/EG, ABl. L 11 vom 16.1.2009, S. 6.
 
@@ -10211,7 +10245,7 @@ die Blei oder Bleiverbindungen enthalten, gelten Ziffer 4 sowie die Anhänge 2.8
 Schutz des ökologischen Gleichgewichts
 
 3ter.3 Verhältnis zur Lebensmittel- und
-Gebrauchsgegenständeverordnung vom 16. Dezember 2016200
+Gebrauchsgegenständeverordnung vom 16. Dezember 2016207
 (LGV)
 Für das Inverkehrbringen von Blei oder Bleiverbindungen enthaltenden Bedarfsgegenständen, Spielzeugen, Schmuckwaren und Kerzendochten, die zur Abgabe an die
 breite Öffentlichkeit bestimmt sind und die oder deren zugängliche Teile unter
@@ -10224,7 +10258,7 @@ Kindern in den Mund genommen werden können, gilt die LGV.
 a.
 
 Kristallglas gemäss Anhang I (Kristallglasarten 1, 2, 3 und 4) der Richtlinie
-69/493/ EWG201;
+69/493/ EWG208;
 
 b.
 
@@ -10274,8 +10308,8 @@ beschichtete bleihaltige Gegenstände, wenn sie die Freisetzungsrate nach
 Buchstabe a nachweislich nicht überschreiten und die Beschichtung ausreicht, damit diese Rate für einen Zeitraum von mindestens zwei Jahren bei
 normalen oder vernünftigerweise vorhersehbaren Bedingungen der Verwendung des Gegenstandes nicht überschritten wird.
 
-200
-201
+207
+208
 
 152
 
@@ -10341,10 +10375,10 @@ Stoffen sich auf das technisch notwendige Mindestmass, höchstens jedoch auf ein
 
 nahmen für weitere Verpackungen zulassen. Es berücksichtigt dabei die auf Artikel
 11 Absatz 3 der Richtlinie 94/62/EG des Europäischen Parlaments und des Rates
-vom 20. Dezember 1994202 über Verpackungen und Verpackungsabfälle gestützten
+vom 20. Dezember 1994209 über Verpackungen und Verpackungsabfälle gestützten
 Entscheidungen der Europäischen Kommission sowie den Stand der Technik.
 
-202
+209
 
 ABl. L 365 vom 31.12.1994, S. 10. Die Texte der in diesem Anhang erwähnten
 Rechtsakte der EU sind unter www.cheminfo.ch abrufbar.
@@ -10362,8 +10396,8 @@ Schwermetalle in Fahrzeugen
 Begriffe
 
 Fahrzeuge sind Personenkraftwagen und leichte Nutzfahrzeuge nach der Richtlinie
-2000/53/EG203, die unter die Klassen M1 oder N1 von Anhang II Teil A Ziffer 1 der
-Richtlinie 2007/46/EG204 fallen.
+2000/53/EG210, die unter die Klassen M1 oder N1 von Anhang II Teil A Ziffer 1 der
+Richtlinie 2007/46/EG211 fallen.
 
 5.2
 
@@ -10384,7 +10418,7 @@ Ausnahmen
 
 a.
 
-in Anhang II der Richtlinie 2000/53/EG205 ohne Befristung aufgeführte
+in Anhang II der Richtlinie 2000/53/EG212 ohne Befristung aufgeführte
 Fahrzeugwerkstoffe und -bauteile unter den dort genannten Bedingungen;
 
 b.
@@ -10404,18 +10438,18 @@ dürfen.
 
 Besondere Kennzeichnung
 
-Fahrzeugwerkstoffe und -bauteile sind nach Anhang II der Richtlinie 2000/53/EG206
+Fahrzeugwerkstoffe und -bauteile sind nach Anhang II der Richtlinie 2000/53/EG213
 zu kennzeichnen oder auf andere Weise kenntlich zu machen.
 
-203
+210
 
 Richtlinie 2000/53/EG des Europäischen Parlaments und des Rates vom 18. September 2000 über Altfahrzeuge, Fassung gemäss ABl. L 269 vom 21.10.2000, S. 34.
-204 Richtlinie 2007/46/EG des Europäischen Parlaments und des Rates vom 5. September 2007 zur Schaffung eines Rahmens für die Genehmigung von Kraftfahrzeugen
+211 Richtlinie 2007/46/EG des Europäischen Parlaments und des Rates vom 5. September 2007 zur Schaffung eines Rahmens für die Genehmigung von Kraftfahrzeugen
 und Kraftfahrzeuganhängern sowie von Systemen, Bauteilen und selbstständigen technischen Einheiten für diese Fahrzeuge (Rahmenrichtlinie), ABl. L 263 vom 9.10.2007, S. 1;
 zuletzt geändert durch Verordnung (EU) 2015/45, ABl. L 9 vom 15.1.2015, S. 1.
-205 Richtlinie 2000/53/EG des Europäischen Parlaments und des Rates vom 18. September
+212 Richtlinie 2000/53/EG des Europäischen Parlaments und des Rates vom 18. September
 2000 über Altfahrzeuge, ABl. L 269 vom 21.10.2000, S. 34; zuletzt geändert durch Richtlinie (EU) 2017/2096, ABl. L 299 vom 16.11.2017, S. 24.
-206 Siehe Fussnote zu Ziffer 5.3 Absatz 1.
+213 Siehe Fussnote zu Ziffer 5.3 Absatz 1.
 
 154
 
@@ -10429,7 +10463,7 @@ Anpassung der Ausnahmen und Kennzeichnung
 
 1 Das BAFU kann im Einvernehmen mit dem BAG Ziffer 5.3 Absatz 1, Ziffer 5.4
 
-und Ziffer 7 Absatz 2 an die jeweils geltende Fassung von Anhang II der Richtlinie 2000/53/EG207 anpassen.
+und Ziffer 7 Absatz 2 an die jeweils geltende Fassung von Anhang II der Richtlinie 2000/53/EG214 anpassen.
 2 Liegt
 
 in Anhang II der Richtlinie 2000/53/EG die Ablauffrist eines originalen
@@ -10452,7 +10486,7 @@ gen Lederwaren, die vor dem 1. September 2016 erstmals an Endverbraucher abgegeb
 2 Das
 
 Verbot nach Ziffer 5.2 Absatz 1 gilt nicht für Fahrzeugwerkstoffe und
--bauteile, wenn diese in Anhang II der Richtlinie 2000/53/EG208 aufgeführt sind und
+-bauteile, wenn diese in Anhang II der Richtlinie 2000/53/EG215 aufgeführt sind und
 innerhalb der in diesem Anhang genannten Fristen und unter den dort genannten
 Bedingungen erstmals in Verkehr gebracht werden.
 3 Das Verbot nach Ziffer 5.2 Absatz 2 gilt nicht für in der Schweiz oder in einem
@@ -10460,8 +10494,8 @@ Mitgliedstaat der EU oder EFTA erstmals in Verkehr gebrachte Fahrzeuge, die
 Werkstoffe oder Bauteile enthalten, die nach Absatz 2 in Verkehr gebracht werden
 dürfen.
 
-207
-208
+214
+215
 
 Siehe Fussnote zu Ziffer 5.3 Absatz 1.
 Siehe Fussnote zu Ziffer 5.3 Absatz 1.
@@ -10472,7 +10506,7 @@ Siehe Fussnote zu Ziffer 5.3 Absatz 1.
 
 Schutz des ökologischen Gleichgewichts
 
-Anhang 2.17209
+Anhang 2.17216
 (Art. 3)
 
 Holzwerkstoffe
@@ -10542,7 +10576,7 @@ b.
 Holzwerkstoffe nicht mehr der aufgeführten Stoffe enthalten, als für die
 Herstellung aus technischen Gründen erforderlich oder für die bestimmungsgemässe Verwendung nötig ist.
 
-209
+216
 
 156
 
@@ -10565,7 +10599,7 @@ Die Verbote nach Ziffer 2 treten am 1. August 2006 in Kraft.
 
 Schutz des ökologischen Gleichgewichts
 
-Anhang 2.18210
+Anhang 2.18217
 (Art. 3)
 
 Elektro- und Elektronikgeräte
@@ -10575,7 +10609,7 @@ Begriffe
 
 1 Elektro- und Elektronikgeräte sind Geräte nach Artikel 3 Nummer 1 in Verbindung
 
-mit Nummer 2 der Richtlinie 2011/65/EU211, wenn sie unter die in Anhang I dieser
+mit Nummer 2 der Richtlinie 2011/65/EU218, wenn sie unter die in Anhang I dieser
 Richtlinie aufgeführten Kategorien fallen. Geräte, die für den Schutz der wesentlichen Sicherheitsinteressen der Schweiz erforderlich sind, einschliesslich Waffen,
 Munition und Kriegsmaterial für militärische Zwecke, sowie die unter Artikel 2
 Absatz 4 Buchstaben b bis k der Richtlinie 2011/65/EU aufgeführten Gegenstände,
@@ -10600,12 +10634,12 @@ Elektronikgerät herstellt oder entwickeln oder herstellen lässt und unter ihre
 
 ein Elektro- oder Elektronikgerät aus dem Ausland in die Schweiz in Verkehr bringt.
 
-210
+217
 
 Eingefügt durch Ziff. II Abs. 1 der V vom 7. Nov. 2012 (AS 2012 6161). Bereinigt
 gemäss Ziff. I der V des BAFU vom 27. Okt. 2016 (AS 2016 4051) und Ziff. I der V vom
 17. April 2019, in Kraft seit 1. Juni 2019 (AS 2019 1495).
-211 Richtlinie 2011/65/EU des Europäischen Parlaments und des Rates vom 8. Juni 2011 zur
+218 Richtlinie 2011/65/EU des Europäischen Parlaments und des Rates vom 8. Juni 2011 zur
 Beschränkung der Verwendung bestimmter gefährlicher Stoffe in Elektro- und Elektronikgeräten, ABl. L 174 vom 1.7.2011, S. 88; zuletzt geändert durch Richtlinie (EU)
 2017/2102 des Europäischen Parlaments und des Rates, ABl. L 305 vom 21.11.2017,
 S. 8.
@@ -10642,7 +10676,7 @@ Verbote
 
 und Elektronikgeräte, Kabel und Ersatzteile dürfen nicht in Verkehr
 gebracht werden, wenn der Massengehalt folgender in Anhang II der Richtlinie
-2011/65/EU212 aufgelisteten Stoffe die nachstehend aufgeführten Konzentrationshöchstwerte im homogenen Werkstoff übersteigt:
+2011/65/EU219 aufgelisteten Stoffe die nachstehend aufgeführten Konzentrationshöchstwerte im homogenen Werkstoff übersteigt:
 Nr.
 
 Stoffe
@@ -10681,7 +10715,7 @@ Benzylbutylphthalat (BBP)
 0,1 Prozent
 
 CAS-Nr. 85-68-7
-212
+219
 
 Richtlinie 2011/65/EU des Europäischen Parlaments und des Rates vom 8. Juni 2011 zur
 Beschränkung der Verwendung bestimmter gefährlicher Stoffe in Elektro- und Elektronikgeräten, ABl. L 174 vom 1.7.2011, S. 88; zuletzt geändert durch Delegierte Richtlinie
@@ -10722,7 +10756,7 @@ schen Vorschriften gemäss Artikel 4 Absatz 2 Satz 2 der Richtlinie 2011/65/EU.
 Ausnahmen
 
 Die Verbote nach Ziffer 2 gelten nicht für Elektro- und Elektronikgeräte, Kabel und
-Ersatzteile, die in den Anhängen III und IV der Richtlinie 2011/65/EU213 aufgeführte Stoffe für die dort genannten Verwendungen enthalten.
+Ersatzteile, die in den Anhängen III und IV der Richtlinie 2011/65/EU220 aufgeführte Stoffe für die dort genannten Verwendungen enthalten.
 
 4
 4.1
@@ -10734,7 +10768,7 @@ Pflichten der Herstellerin
 vorbehältlich der Ziffern 3 und 8, zu gewährleisten, dass dieses gemäss den Anforderungen von Ziffer 2 entworfen und hergestellt wurde.
 2 Die Herstellerin muss die erforderlichen technischen Unterlagen erstellen; sie muss
 
-eine interne Fertigungskontrolle in Übereinstimmung mit dem Modul A in Anhang II des Beschlusses Nr. 768/2008/EG214 durchführen oder sie durchführen
+eine interne Fertigungskontrolle in Übereinstimmung mit dem Modul A in Anhang II des Beschlusses Nr. 768/2008/EG221 durchführen oder sie durchführen
 lassen.
 3 Wurde mit dem in Absatz 2 genannten Verfahren nachgewiesen, dass das Elektro-
 
@@ -10744,15 +10778,15 @@ Rahmen dieses Verfahrens nachgewiesen werden. Es können einheitliche technische
 Unterlagen erstellt werden.
 4 Die Konformitätserklärung muss in ihrem Aufbau dem Muster nach Anhang VI
 
-der Richtlinie 2011/65/EU215 entsprechen, hat die in diesem Anhang VI angegebe213
+der Richtlinie 2011/65/EU222 entsprechen, hat die in diesem Anhang VI angegebe220
 
 Richtlinie 2011/65/EU des Europäischen Parlaments und des Rates vom 8. Juni 2011 zur
 Beschränkung der Verwendung bestimmter gefährlicher Stoffe in Elektro- und Elektronikgeräten, ABl. L 174 vom 1.7.2011, S. 88; zuletzt geändert durch Delegierte Richtlinie
 (EU) 2018/742 des Europäischen Parlaments und des Rates, ABl. L 123 vom 18.5.2018,
 S. 112.
-214 Beschluss Nr. 768/2008/EG des Europäischen Parlaments und des Rates vom 9. Juli 2008
+221 Beschluss Nr. 768/2008/EG des Europäischen Parlaments und des Rates vom 9. Juli 2008
 über einen gemeinsamen Rechtsrahmen für die Vermarktung von Produkten und zur Aufhebung des Beschlusses 93/465/EWG des Rates, ABl. L 218 vom 13.8.2008, S. 82.
-215 Siehe Fussnote zu Ziffer 1 Absatz 1.
+222 Siehe Fussnote zu Ziffer 1 Absatz 1.
 
 160
 
@@ -10933,7 +10967,7 @@ und dem SECO die Bestimmungen dieses Anhangs wie folgt an:
 a.
 
 Ziffer 2 gemäss
-2011/65/EU216;
+2011/65/EU223;
 
 den
 
@@ -10976,8 +11010,8 @@ Gerät
 
 b.
 
-216
-217
+223
+224
 
 Datum
 
@@ -11000,8 +11034,8 @@ bestimmt sind
 22. Juli 2017
 
 sonstige Geräte, die nicht unter den Geltungsbereich der
-Richtlinie 2002/95/EG217 gefallen sind (Art. 4 Abs. 3 der
-Richtlinie 2011/65/EU218)
+Richtlinie 2002/95/EG224 gefallen sind (Art. 4 Abs. 3 der
+Richtlinie 2011/65/EU225)
 
 22. Juli 2019
 
@@ -11013,7 +11047,7 @@ Richtlinie 2002/95/EG des Europäischen Parlaments und des Rates vom 27. Januar 
 zur Beschränkung der Verwendung bestimmter gefährlicher Stoffe in Elektro- und Elektronikgeräten, ABl. L 37 vom 13.2.2003, S. 19; zuletzt geändert durch Beschluss
 2011/534/EU, ABl. L 234 vom 10.9.2011, S. 44; aufgehoben durch Richtlinie
 2011/65/EU, ABl. L 174 vom 1.7.2011, S. 88.
-218 Siehe Fussnote zu Ziffer 1 Absatz 1.
+225 Siehe Fussnote zu Ziffer 1 Absatz 1.
 
 164
 

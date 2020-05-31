@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Ordinanza del 18 maggio 2005 concernente la riduzione dei rischi nell'utilizzazione di determinate sostanze, preparati e oggetti particolarmente pericolosi (Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici, ORRPChim)"
 short: "ORRPChim"
 lang: "it"
-version: "2020-02-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20200225/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20200225-it-pdf-a.pdf"
+version: "2020-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20200601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20200601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ determinate sostanze, preparati e oggetti
 particolarmente pericolosi
 (Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici,
 ORRPChim)
-del 18 maggio 2005 (Stato 25 febbraio 2020)
+del 18 maggio 2005 (Stato 1° giugno 2020)
 
 Il Consiglio federale svizzero,
 visti gli articoli 2 capoverso 4, 19, 22 capoverso 2, 24, 38, 39 capoverso 2, 44
@@ -691,7 +691,7 @@ Catrami
 
 1.16
 
-Composti alchilici per- e polifluorurati
+Sostanze per- e polifluoroalchiliche
 
 1.17
 
@@ -1825,8 +1825,8 @@ parzialmente alogenati rigenerati.
 
 28
 
-Nuovo testo giusta il n. I dell’O del 17 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019
-1495). La correzione del 25 feb. 2020 concerne soltanto il testo francese (RU 2020 565).
+Nuovo testo giusta il n. I dell’O del 17 apr. 2019, in vigore dal 1° giu. 2019
+(RU 2019 1495).
 RS 0.814.021
 L’elenco degli altri composti organici fluorurati più usati è disponibile sul sito
 www.bafu.admin.ch > Prodotti chimici > Informazioni per gli specialisti > Disposizioni e
@@ -2641,7 +2641,7 @@ professionale o commerciale:
 8. picnometri,
 9. strumenti per la determinazione del punto di rammollimento;
 
-c.59 …
+c.59 ...
 d.
 
 58
@@ -3633,20 +3633,21 @@ il valore soglia determinante di cui all’allegato I punto 1.1.2.2 del regolame
 n. 1272/200880.
 2 L’UFSP, d’intesa con l’UFAM e con la SECO, adegua il capoverso 1 alle modifiche
 dell’allegato XVII appendici 1–6 del regolamento (CE) n. 1907/2006.
+3 È vietato l’impiego di carta termica con un contenuto in massa di bisfenolo A
+
+(n. CAS 80-05-7) o bisfenolo S (n. CAS 80-09-1) dello 0,02 per cento o superiore.
 
 2
 
 Deroghe
 
-1 Il divieto di cui al numero 1 non si applica a:
+1 Il divieto di cui al numero 1 capoverso 1 non si applica a:
 
 78
 
 79
 
 80
-
-81
 
 56
 
@@ -3667,15 +3668,11 @@ d.
 prodotti derivati da oli minerali utilizzati come combustibili in impianti di
 combustione mobili o fissi e come combustibili in sistemi chiusi;
 
-e.
-
-sostanze di cui all’allegato XVII appendice 11 colonna 1 del regolamento
-(CE) n. 1907/200681 con le applicazioni ivi elencate alla colonna 2 ed eventuali limitazioni.
-
 Nuovo testo giusta il n. II cpv. 2 dell’O del 7 nov. 2012 (RU 2012 6161). Aggiornato dal n.
 II cpv. 2 dell’O del 1° lug. 2015 (RU 2015 2367), dal n. I dell’O del 25 ott. 2017
-(RU 2017 5963), dai n. I delle O dell’UFSP del 5 feb. 2018 (RU 2018 715) e del
-31 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4069).
+(RU 2017 5963), dai n. I delle O dell’UFSP del 5 feb. 2018 (RU 2018 715), del
+31 ott. 2018 (RU 2018 4069) e dal n. I dell’O del 17 apr. 2019, in vigore dal 1° giu. 2020
+(RU 2019 1495).
 Regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio, del 18 dic. 2006,
 concernente la registrazione, la valutazione, l’autorizzazione e la restrizione delle sostanze
 chimiche (REACH), che istituisce un’Agenzia europea per le sostanze chimiche, che modifica la direttiva 1999/45/CE e che abroga il regolamento (CEE) n. 793/93 del Consiglio e
@@ -3688,11 +3685,15 @@ Regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio, del 16 dic
 delle miscele che modifica e abroga le direttive 67/548/CEE e 1999/45/CE e che reca
 modifica al regolamento (CE) n. 1907/2006, GU L 353 del 31.12.2008, pag. 1; modificato
 da ultimo dal regolamento (UE) 2018/669, GU L 115 del 4.5.2018, pag. 1.
-Cfr. nota al n. 1 cpv. 1.
 
 O sulla riduzione dei rischi inerenti ai prodotti chimici
 
+e.
+
 814.81
+
+sostanze di cui all’allegato XVII appendice 11 colonna 1 del regolamento
+(CE) n. 1907/200681 con le applicazioni ivi elencate alla colonna 2 ed eventuali limitazioni.
 
 2 L’UFSP, d’intesa con l’UFAM e con la SECO, adegua il capoverso 1 lettera e alle
 
@@ -3718,9 +3719,11 @@ Disposizione transitoria della modifica del 31 ottobre 2018
 
 Le sostanze che in virtù del regolamento (UE) 2018/67583 sono ora elencate nell’allegato XVII appendici 1–6 del regolamento EU-REACH nonché le sostanze e i preparati che contengono sostanze di questo tipo possono essere forniti al grande pubblico fino al 31 maggio 2019.
 
+81
 82
 83
 
+Cfr. nota al n. 1 cpv. 1.
 RS 817.02
 Regolamento (UE) 2018/675 della Commissione, del 2 maggio 2018, recante modifica
 delle appendici dell’allegato XVII del regolamento (CE) n. 1907/2006 del Parlamento
@@ -4366,7 +4369,7 @@ Protezione dell’equilibrio ecologico
 Allegato 1.16102
 (art. 3)
 
-Composti alchilici per- e polifluorurati
+Sostanze per- e polifluoroalchiliche
 1
 1.1
 
@@ -8530,8 +8533,8 @@ temperatura utile inferiore a –25 °C.167
 
 Aggiornato dal n. I 6 dell’O del 10 dic. 2010 (RU 2011 113), dal n. II cpv. 3 dell’O del
 7 nov. 2012 (RU 2012 6161), dal n. II cpv. 2 dell’O del 1° lug. 2015 (RU 2015 2367), dalla
-correzione del 18 set. 2018 (RU 2018 3215) dal n. I dell’O del 17 apr. 2019 (RU 2019 1495)
-e dalla correzione del 3 dic. 2019, in vigore dal 1° gen. 2020 (RU 2019 4087).
+correzione del 18 set. 2018 (RU 2018 3215), dal n. I dell’O del 17 apr. 2019 (RU 2019
+1495) e dalla correzione del 3 dic. 2019, in vigore dal 1° gen. 2020 (RU 2019 4087).
 165 In vigore dal 1° gen. 2020 (RU 2019 1495).
 166 In vigore dal 1° gen. 2020 (RU 2019 1495).
 167 In vigore dal 1° gen. 2020 (RU 2019 1495).
@@ -8543,7 +8546,7 @@ O sulla riduzione dei rischi inerenti ai prodotti chimici
 814.81
 
 10 La capacità di raffreddamento di un impianto è la sua effettiva capacità di raffreddamento ai picchi di consumo e per un impianto progettato secondo lo stato della
-tecnica. 168
+tecnica.168
 
 2
 
@@ -10864,7 +10867,7 @@ componente originale un termine di scadenza antecedente il 1° agosto 2006, per 
 loro immissione sul mercato come pezzi di ricambio si applica la disposizione di cui al
 numero 5.3 capoverso 1 lettera b.
 
-6…
+6 ...
 7
 
 Disposizioni transitorie

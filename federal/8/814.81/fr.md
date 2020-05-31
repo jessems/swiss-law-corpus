@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Ordonnance du 18 mai 2005 sur la réduction des risques liés à l'utilisation de substances, de préparations et d'objets particulièrement dangereux (Ordonnance sur la réduction des risques liés aux produits chimiques, ORRChim)"
 short: "ORRChim"
 lang: "fr"
-version: "2020-02-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20200225/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20200225-fr-pdf-a.pdf"
+version: "2020-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20200601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20200601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ particulièrement dangereux
 
 (Ordonnance sur la réduction des risques liés aux produits chimiques,
 ORRChim)
-du 18 mai 2005 (Etat le 25 février 2020)
+du 18 mai 2005 (Etat le 1er juin 2020)
 
 Le Conseil fédéral suisse,
 vu les art. 2, al. 4, 19, 22, al. 2, 24, 38, 39, al. 2, 44, al. 2, 45, al. 2 et 5, et 46, al. 1,
@@ -708,7 +708,7 @@ Goudrons
 
 1.16
 
-Composés alkyliques perfluorés et polyfluorés
+Substances per- et polyfluoroalkylées
 
 1.17
 
@@ -2638,7 +2638,7 @@ les dispositifs de mesure suivants qui contiennent du mercure (no CAS
 8. pycnomètres,
 9. dispositifs pour la détermination du point de ramollissement;
 
-c.57 …
+c.57 ...
 d.
 
 56
@@ -3549,7 +3549,7 @@ du décaBDE.
 
 375
 
-…
+...
 
 4
 
@@ -3623,20 +3623,22 @@ ou toxiques pour la reproduction visées à l’annexe XVII, appendices 1 à 6, 
 préparations qui en contiennent, lorsque leur titre massique dépasse la valeur déterminante selon l’annexe I, section 1.1.2.2, du règlement (CE) no 1272/200878 (règlement UE-CLP).
 2 Après entente avec l’OFEV et le SECO, l’OFSP adapte l’al. 1 aux modifications de
 l’annexe XVII, appendices 1 à 6, du règlement (CE) no 1907/2006.
+3 Il
+
+est interdit d’employer du papier thermique dont la teneur en bisphénol A
+(no CAS 80-05-7) ou en bisphénol S (no CAS 80-09-1) est de 0,02 % masse ou plus.
 
 2
 
 Exceptions
 
-1 L’interdiction au sens du ch. 1 ne s’applique pas:
+1 L’interdiction au sens du ch. 1, al. 1, ne s’applique pas:
 
 76
 
 77
 
 78
-
-79
 
 56
 
@@ -3656,15 +3658,11 @@ d
 
 aux produits dérivés d’huiles minérales, aux combustibles dans des installations de combustion mobiles ou fixes, et aux combustibles dans des systèmes fermés;
 
-e.
-
-aux substances énumérées à l’annexe XVII, appendice 11, première colonne,
-du règlement (CE) no 1907/200679, pour les applications mentionnées dans
-la deuxième colonne, jusqu’à la date qui y figure.
 Nouvelle teneur selon le ch. II al. 2 de l’O du 7 nov. 2012 (RO 2012 6161). Mise à jour
 selon le ch. II al. 2 de l’O du 1er juil. 2015 (RO 2015 2367), le ch. I de l’O du
-25 oct. 2017 (RO 2017 5963), le ch. I des O de l’OFSP du 5 fév. 2018 (RO 2018 715) et
-du 31 oct. 2018, en vigueur depuis le 1er déc. 2018 (RO 2018 4069).
+25 oct. 2017 (RO 2017 5963), le ch. I des O de l’OFSP du 5 fév. 2018 (RO 2018 715), du
+31 oct. 2018 (RO 2018 4069) et le ch. I de l’O du 17 avr. 2019, en vigueur depuis le
+1er juin 2020 (RO 2019 1495).
 Règlement (CE) no 1907/2006 du Parlement européen et du Conseil du 18 décembre 2006
 concernant l’enregistrement, l’évaluation et l’autorisation des substances chimiques, ainsi
 que les restrictions applicables à ces substances (REACH), instituant une agence européenne des produits chimiques, modifiant la directive 1999/45/CE et abrogeant le règlement (CEE) no 793/93 du Conseil et le règlement (CE) no 1488/94 de la Commission ainsi que la directive 76/769/CEE du Conseil et les directives 91/155/CEE, 93/67/CEE,
@@ -3674,11 +3672,16 @@ Règlement (CE) no 1272/2008 du Parlement européen et du Conseil du 16 décembr
 relatif à la classification, à l’étiquetage et à l’emballage des substances et des mélanges,
 modifiant et abrogeant les directives 67/548/CEE et 1999/45/CE et modifiant le règlement
 (CE) no 1907/2006, JO L 353 du 31.12.2008, p. 1; modifié en dernier lieu par le règlement (UE) 2018/669, JO L 115 du 4.5.2018, p. 1.
-Voir la note relative au ch. 1, al. 1.
 
 O sur la réduction des risques liés aux produits chimiques
 
+e.
+
 814.81
+
+aux substances énumérées à l’annexe XVII, appendice 11, première colonne,
+du règlement (CE) no 1907/200679, pour les applications mentionnées dans
+la deuxième colonne, jusqu’à la date qui y figure.
 
 2 Après entente avec l’OFEV et le SECO, l’OFSP adapte l’al. 1, let. e, aux modifications de l’annexe XVII, appendice 11, du règlement (CE) no 1907/2006.
 3 L’ordonnance du 16 décembre 2016 sur les denrées alimentaires et les objets
@@ -3704,9 +3707,11 @@ Les substances qui, en vertu du règlement (UE) 2018/67581 sont désormais menti
 substances et préparations qui en contiennent peuvent être remises au grand public
 jusqu’au 31 mai 2019.
 
+79
 80
 81
 
+Voir la note relative au ch. 1, al. 1.
 RS 817.02
 Règlement (UE) 2018/675 de la Commission du 2 mai 2018 modifiant les appendices de
 l’annexe XVII du règlement (CE) no 1907/2006 du Parlement européen et du Conseil
@@ -3779,7 +3784,7 @@ décorative.
 Nouvelle teneur selon le ch. II al. 2 de l’O du 7 nov. 2012 (RO 2012 6161). Mise à jour
 selon le ch. I de l’O du 17 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1495).
 Directive 1999/45/CE du Parlement européen et du Conseil du 31 mai 1999 concernant le
-rapprochement des dispositions législatives, réglementaires et administratives des Etats
+rapprochement des dispositions législatives, réglementaires et administratives des États
 membres relatives à la classification, à l’emballage et à l’étiquetage des préparations dangereuses, JO L 200 du 30.7.1999, p. 1; modifiée en dernier lieu par le R (CE)
 no 1272/2008, JO L 353 du 31.12.2008, p. 1. Les textes des actes de l’UE mentionnés
 dans la présente annexe peuvent être consultés à l’adresse http://eur-lex.europa.eu.
@@ -3906,7 +3911,7 @@ les peintures par pulvérisation destinés à être remis au grand public.
 Nouvelle teneur selon le ch. I 2 de l’O du 15 déc. 2006, en vigueur depuis le
 1er mars 2007 (RO 2007 111).
 RS 814.318.142.1
-En vigueur depuis le 1er sept. 2008
+En vigueur depuis le 1er sept. 2008 (RO 2007 111).
 
 814.81
 
@@ -4344,7 +4349,7 @@ Protection de l’équilibre écologique
 Annexe 1.16100
 (art. 3)
 
-Composés alkyliques perfluorés et polyfluorés
+Substances per- et polyfluoroalkylées
 1
 1.1
 
@@ -4706,7 +4711,7 @@ sens des al. 1 et 1bis.
 
 4
 
-…
+...
 
 5
 
@@ -4761,15 +4766,15 @@ No CAS: 101-77-9
 
 3.
 
-…
+...
 
-…
+...
 
-…
+...
 
-…
+...
 
-…
+...
 
 73
 
@@ -7253,8 +7258,8 @@ sur les talus et les bandes de verdure le long des routes et des voies ferrées.
 
 Mise à jour selon le ch. I 3 de l’O du 29 juin 2011 (RO 2011 3379), le ch. II al. 3 de l’O
 du 7 nov. 2012 (RO 2012 6161), l’annexe 9 ch. 1 de l’O du 23 oct. 2013 sur les paiements
-directs (RO 2013 4145) et l’annexe ch. 2 de l’O du 4 nov. 2015, en vigueur depuis le 1er
-janv. 2016 (RO 2015 4791).
+directs (RO 2013 4145) et l’annexe ch. 2 de l’O du 4 nov. 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 4791).
 146 RS 814.201
 147 La brochure peut être obtenue auprès d’Agridea 1000 Lausanne 6.
 
@@ -7443,10 +7448,10 @@ dépasser les valeurs limites suivantes:
 149
 
 Mise à jour selon l’annexe de l’O du 14 nov. 2007 (RO 2007 6295), l’annexe 9 ch. 1 de
-l’O du 23 oct. 2013 sur les paiements directs (RO 2013 4145), l’annexe ch. 2 de l’O du 4
-nov. 2015 (RO 2015 4791), l’annexe 6 ch. 11 de l’O du 4 déc. 2015 sur les déchets (RO
-2015 5699), l’annexe ch. 2 de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019
-(RO 2018 4205) et l’erratum du 7 mai 2019 (RO 2019 1339).
+l’O du 23 oct. 2013 sur les paiements directs (RO 2013 4145), l’annexe ch. 2 de l’O du
+4 nov. 2015 (RO 2015 4791), l’annexe 6 ch. 11 de l’O du 4 déc. 2015 sur les déchets
+(RO 2015 5699), l’annexe ch. 2 de l’O du 31 oct. 2018, en vigueur depuis le
+1er janv. 2019 (RO 2018 4205) et l’erratum du 7 mai 2019 (RO 2019 1339).
 150 RS 916.171
 
 109
@@ -8080,9 +8085,9 @@ supérieure à 0,01 % masse;
 
 Mise à jour selon le ch. I 3 de l’O du 15 déc. 2006 (RO 2007 111), le ch. I 6 de l’O du
 10 déc. 2010 (RO 2011 113), le ch. II al. 3 de l’O du 7 nov. 2012 (RO 2012 6161), le
-ch. II al. 2 de l’O du 1er juil. 2015 (RO 2015 2367) et l’annexe ch. 3 de l’O du 16 déc.
-2016 sur les denrées alimentaires et les objets usuels (RO 2017 283) et le ch. I de l’O du
-25 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5963).
+ch. II al. 2 de l’O du 1er juil. 2015 (RO 2015 2367) et l’annexe ch. 3 de l’O du
+16 déc. 2016 sur les denrées alimentaires et les objets usuels (RO 2017 283) et le ch. I de
+l’O du 25 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5963).
 156 Directive 2007/46/CE du Parlement européen et du Conseil du 5 sept. 2007 établissant un
 cadre pour la réception des véhicules à moteur, de leurs remorques et des systèmes, des
 composants et des entités techniques destinés à ces véhicules (directive cadre), JO L 263
@@ -9863,7 +9868,7 @@ contenues dans des appareils, contenant plus de 20 mg de cadmium par kilogramme.
 
 Exceptions
 
-1…
+1 ...
 2 L’interdiction au sens du ch. 2, al. 2, ne s’applique pas aux piles portables destinées à être utilisées dans:
 
 a.
@@ -10744,7 +10749,7 @@ de rechange.
 
 6
 
-…
+...
 
 7
 
