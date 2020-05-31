@@ -5,1651 +5,703 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/580"
 title: "Ordinanza del 21 agosto 2013 sul controllo dei composti chimici utilizzabili a scopi civili e militari (Ordinanza sul controllo dei composti chimici, OCCC)"
 short: "OCCC"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/580/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-580-20170101-it-pdf-a.pdf"
-format: "pdf"
+version: "2020-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/580/20200601/it/xml/fedlex-data-admin-ch-eli-cc-2013-580-20200601-it-xml-1.xml"
+format: "akn"
 ---
 
-Ordinanza
-sul controllo dei composti chimici
-utilizzabili a scopi civili e militari
-
 946.202.21
+
+Ordinanza<br>sul controllo dei composti chimici<br>utilizzabili a scopi civili e militari
 
 (Ordinanza sul controllo dei composti chimici, OCCC)
-del 21 agosto 2013 (Stato 1° gennaio 2017)
+
+del 21 agosto 2013 (Stato 1° giugno 2020)
 
 Il Consiglio federale svizzero,
-visti gli articoli 4, 11 e 22 capoverso 1 della legge del 13 dicembre 19961
-sul controllo dei beni a duplice impiego,
+
+visti gli articoli 4, 11 e 22 capoverso 1 della legge del 13 dicembre 1996[^1] <br>sul controllo dei beni a duplice impiego,
+
 ordina:
 
-Capitolo 1: Disposizioni generali
-Art. 1
+# Capitolo 1: Disposizioni generali
 
-Scopo e campo d’applicazione
+###### Art. 1 Scopo e campo d’applicazione
 
-1 La presente ordinanza disciplina l’attuazione della Convenzione del 13 gennaio
+<sup>1</sup> La presente ordinanza disciplina l’attuazione della Convenzione del 13 gennaio 1993<sup>[^2]</sup> sulle armi chimiche (CAC).
 
-19932 sulle armi chimiche (CAC).
-2 La presente ordinanza si applica ai composti chimici di cui all’allegato (tabelle dei
+<sup>2</sup> La presente ordinanza si applica ai composti chimici di cui all’allegato (tabelle dei composti chimici).
 
-composti chimici).
-3 Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)
+<sup>3</sup> Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR) aggiorna le tabelle dei composti chimici se lo esigono gli obblighi internazionali della Svizzera.
 
-aggiorna le tabelle dei composti chimici se lo esigono gli obblighi internazionali
-della Svizzera.
-Art. 2
-
-Definizioni
+###### Art. 2 Definizioni
 
 Nella presente ordinanza si intende per:
-a.
 
-produzione: formazione di un composto chimico mediante una reazione chimica o biochimica oppure un processo biologico;
+- a. *produzione*: formazione di un composto chimico mediante una reazione chimica o biochimica oppure un processo biologico;
+- b. *lavorazione*: processo fisico, come la formulazione, l’estrazione o la purificazione, in cui un composto chimico non è trasformato in un altro composto chimico;
+- c. *consumo*: trasformazione di un composto chimico in un altro composto chimico mediante una reazione chimica o biochimica oppure un processo biologico;
+- d. *sito d’impianti:*più impianti situati nel medesimo luogo;
+- e. *impianto:*settore autonomo comprendente una o più unità;
+- f. *unità*: installazione per la produzione, la lavorazione o il consumo di un composto chimico, comprese le attrezzature a ciò necessarie;
+- g. *composti DOC:*tutti i composti chimici organici secondo la definizione conforme allo stato delle conoscenze scientifiche, eccettuati i polimeri con un peso molecolare superiore a 1 000 e i composti chimici formati unicamente da idrocarburi o da carbonio e metalli;
+- h. *composto PSF*: composto DOC che contiene uno o più tra gli elementi fosforo, zolfo o fluoro, e che non figura nelle tabelle;
+- i *sottoprodotto inevitabile:* composto chimico che si forma per effetto di una reazione chimica o biochimica oppure di un processo biologico, in mancanza di un adeguato procedimento alternativo;
+- j. *Stato contraente:*Stato che ha ratificato la CAC<sup>[^3]</sup>;
+- k. *Paese di origine:* Paese in cui un composto chimico è stato prodotto;
+- l. *Paese di provenienza*: Paese in cui è avvenuto l’ultimo sdoganamento di un composto chimico.
 
-b.
+###### Art. 3 Rappresentanze diplomatiche o consolari e organizzazioni internazionali
 
-lavorazione: processo fisico, come la formulazione, l’estrazione o la purificazione, in cui un composto chimico non è trasformato in un altro composto
-chimico;
+Le forniture da e per rappresentanze diplomatiche o consolari nonché organizzazioni internazionali in Svizzera e nel Principato del Liechtenstein sono equiparate a importazioni rispettivamente esportazioni ai sensi della presente ordinanza e sottostanno ai medesimi obblighi d’autorizzazione e dichiarazione.
 
-c.
+# Capitolo 2: Competenze
 
-consumo: trasformazione di un composto chimico in un altro composto chimico mediante una reazione chimica o biochimica oppure un processo biologico;
+###### Art. 4[^4] Autorizzazioni
 
-d.
+<sup>1</sup> Il Consiglio federale rilascia le autorizzazioni ai sensi dell’articolo 11 su proposta del DEFR.
 
-sito d’impianti: più impianti situati nel medesimo luogo;
+<sup>2</sup> La Segreteria di Stato dell’economia (SECO) approva le domande di autorizzazioni singole in assenza di indizi di uno dei motivi di rifiuto di cui all’articolo 6 della legge del 13 dicembre 1996 sul controllo dei beni a duplice impiego o all’articolo 20 capoverso 1 della presente ordinanza.
 
-e.
+<sup>3</sup> Essa respinge le domande di autorizzazione in presenza di uno dei motivi di rifiuto di cui all’articolo 6 della legge sul controllo dei beni a duplice impiego o all’articolo 20 della presente ordinanza.
 
-impianto: settore autonomo comprendente una o più unità;
+<sup>4</sup> Per l’esame materiale delle domande di autorizzazione, essa può consultare altre unità della Confederazione, segnatamente il Laboratorio Spiez, nonché organizzazioni e associazioni specializzate come pure periti.
 
-RU 2013 2083
-1
-RS 946.202
-2
-RS 0.515.08
+<sup>5</sup> Negli altri casi essa decide d’intesa con le unità competenti del Dipartimento federale degli affari esteri (DFAE), del Dipartimento federale della difesa, della protezione della popolazione e dello sport e del Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni e dopo aver sentito il Servizio delle attività informative della Confederazione. In mancanza di accordo, decide il Consiglio federale su proposta del DEFR.
 
-1
+###### Art. 5 Dichiarazioni
 
-946.202.21
+<sup>1</sup> Il Laboratorio Spiez riceve le dichiarazioni ai sensi della presente ordinanza, le esamina secondo le direttive della SECO e le classifica conformemente alle disposizioni della CAC<sup>[^5]</sup>.
 
-Commercio con l’estero
+<sup>2</sup> Stabilisce il termine per l’inoltro delle dichiarazioni e fornisce i moduli necessari.
 
-f.
+###### Art. 6 Autorità nazionale CAC
 
-unità: installazione per la produzione, la lavorazione o il consumo di un
-composto chimico, comprese le attrezzature a ciò necessarie;
+<sup>1</sup> L’attuazione della CAC<sup>[^6]</sup> in Svizzera è di competenza di un gruppo di lavoro costituito all’interno dell’Amministrazione federale e denominato «Autorità nazionale CAC».
 
-g.
+<sup>2</sup> L’Autorità nazionale CAC è il corrispondente nazionale per l’Organizzazione per la proibizione delle armi chimiche[^7] (OPAC) secondo l’articolo VII paragrafo 4 CAC, per gli Stati contraenti, per le associazioni nonché per le ditte soggette ad obblighi di autorizzazione, dichiarazione o ispezione ai sensi della CAC.
 
-composti DOC: tutti i composti chimici organici secondo la definizione conforme allo stato delle conoscenze scientifiche, eccettuati i polimeri con un
-peso molecolare superiore a 1 000 e i composti chimici formati unicamente
-da idrocarburi o da carbonio e metalli;
+<sup>3</sup> L’Autorità nazionale CAC è formata da rappresentanti della SECO, dello Stato maggiore dell’esercito e del Laboratorio Spiez.
 
-h.
+<sup>4</sup> La direzione dell’Autorità nazionale CAC spetta alla Direzione politica del DFAE.
 
-composto PSF: composto DOC che contiene uno o più tra gli elementi
-fosforo, zolfo o fluoro, e che non figura nelle tabelle;
+<sup>5</sup> I membri del gruppo di lavoro si riuniscono almeno una volta all’anno.
 
-i
+# Capitolo 3: Divieti
 
-sottoprodotto inevitabile: composto chimico che si forma per effetto di una
-reazione chimica o biochimica oppure di un processo biologico, in mancanza
-di un adeguato procedimento alternativo;
+###### Art. 7 Composti chimici della tabella 1 presenti come prodotti intermedi o sottoprodotti
 
-j.
+<sup>1</sup> Sono vietati i composti chimici della tabella 1 che si formano come prodotti intermedi o sottoprodotti. Fanno eccezione i composti chimici della tabella 1 che si formano come prodotti intermedi e la cui velocità di reazione è così elevata da renderne impossibile la separazione anche cambiando o interrompendo il processo.
 
-Stato contraente: Stato che ha ratificato la CAC3;
+<sup>2</sup> Se un composto chimico della tabella 1 si forma come sottoprodotto inevitabile, una concentrazione totale inferiore allo 0,5 per cento in peso è considerata quantità nulla.
 
-k.
+###### Art. 8 Divieto di importazione e di esportazione di composti chimici della tabella 1
 
-Paese di origine: Paese in cui un composto chimico è stato prodotto;
+<sup>1</sup> L’importazione di composti chimici della tabella 1 da Stati non contraenti come pure l’esportazione verso questi ultimi sono vietate. Il divieto vale anche per miscele con composti chimici della tabella 1, indipendentemente dalla loro concentrazione.
 
-l.
+<sup>2</sup> Se un composto chimico della tabella 1 si forma come sottoprodotto inevitabile, una concentrazione totale inferiore allo 0,5 per cento in peso è considerata quantità nulla.
 
-Paese di provenienza: Paese in cui è avvenuto l’ultimo sdoganamento di un
-composto chimico.
-
-Art. 3
-
-Rappresentanze diplomatiche o consolari e organizzazioni
-internazionali
-
-Le forniture da e per rappresentanze diplomatiche o consolari nonché organizzazioni
-internazionali in Svizzera e nel Principato del Liechtenstein sono equiparate a
-importazioni rispettivamente esportazioni ai sensi della presente ordinanza e sottostanno ai medesimi obblighi d’autorizzazione e dichiarazione.
-
-Capitolo 2: Competenze
-Art. 44
-
-Autorizzazioni
-
-1 Il Consiglio federale rilascia le autorizzazioni ai sensi dell’articolo 11 su proposta
-
-del DEFR.
-2 La Segreteria di Stato dell’economia (SECO) approva le domande di autorizza-
-
-zioni singole in assenza di indizi di uno dei motivi di rifiuto di cui all’articolo 6 della
-legge del 13 dicembre 1996 sul controllo dei beni a duplice impiego o all’articolo 20
-capoverso 1 della presente ordinanza.
-3 Essa respinge le domande di autorizzazione in presenza di uno dei motivi di rifiuto
-
-di cui all’articolo 6 della legge sul controllo dei beni a duplice impiego o all’articolo
-20 della presente ordinanza.
-
-3
-4
-
-2
-
-RS 0.515.08
-Nuovo testo giusta il n. 3 dell’all. 8 all’O del 3 giu. 2016 sul controllo dei beni a duplice
-impiego, in vigore dal 1° lug. 2016 (RU 2016 2195).
-
-O sul controllo dei composti chimici
-
-946.202.21
-
-4 Per l’esame materiale delle domande di autorizzazione, essa può consultare altre
-
-unità della Confederazione, segnatamente il Laboratorio Spiez, nonché organizzazioni e associazioni specializzate come pure periti.
-5 Negli altri casi essa decide d’intesa con le unità competenti del Dipartimento
-
-federale degli affari esteri (DFAE), del Dipartimento federale della difesa, della
-protezione della popolazione e dello sport e del Dipartimento federale dell’ambiente,
-dei trasporti, dell’energia e delle comunicazioni e dopo aver sentito il Servizio delle
-attività informative della Confederazione. In mancanza di accordo, decide il Consiglio federale su proposta del DEFR.
-Art. 5
-
-Dichiarazioni
-
-1 Il Laboratorio Spiez riceve le dichiarazioni ai sensi della presente ordinanza, le
-
-esamina secondo le direttive della SECO e le classifica conformemente alle disposizioni della CAC5.
-2 Stabilisce il termine per l’inoltro delle dichiarazioni e fornisce i moduli necessari.
-
-Art. 6
-
-Autorità nazionale CAC
-
-1 L’attuazione della CAC6 in Svizzera è di competenza di un gruppo di lavoro costi-
-
-tuito all’interno dell’Amministrazione federale e denominato «Autorità nazionale
-CAC».
-2 L’Autorità nazionale CAC è il corrispondente nazionale per l’Organizzazione per
-
-la proibizione delle armi chimiche7 (OPAC) secondo l’articolo VII paragrafo 4
-CAC, per gli Stati contraenti, per le associazioni nonché per le ditte soggette ad
-obblighi di autorizzazione, dichiarazione o ispezione ai sensi della CAC.
-3 L’Autorità nazionale CAC è formata da rappresentanti della SECO, dello Stato
-
-maggiore dell’esercito e del Laboratorio Spiez.
-4 La direzione dell’Autorità nazionale CAC spetta alla Direzione politica del DFAE.
-5 I membri del gruppo di lavoro si riuniscono almeno una volta all’anno.
-
-Capitolo 3: Divieti
-Art. 7
-
-Composti chimici della tabella 1 presenti come prodotti intermedi o
-sottoprodotti
-
-1 Sono vietati i composti chimici della tabella 1 che si formano come prodotti intermedi o sottoprodotti. Fanno eccezione i composti chimici della tabella 1 che si formano come prodotti intermedi e la cui velocità di reazione è così elevata da renderne
-impossibile la separazione anche cambiando o interrompendo il processo.
-
-5
-6
-7
-
-RS 0.515.08
-RS 0.515.08
-www.opcw.org
-
-3
-
-946.202.21
-
-Commercio con l’estero
-
-2 Se un composto chimico della tabella 1 si forma come sottoprodotto inevitabile,
-
-una concentrazione totale inferiore allo 0,5 per cento in peso è considerata quantità
-nulla.
-Art. 8
-
-Divieto di importazione e di esportazione di composti chimici della
-tabella 1
-
-1 L’importazione di composti chimici della tabella 1 da Stati non contraenti come
-
-pure l’esportazione verso questi ultimi sono vietate. Il divieto vale anche per miscele
-con composti chimici della tabella 1, indipendentemente dalla loro concentrazione.
-2 Se un composto chimico della tabella 1 si forma come sottoprodotto inevitabile,
-
-una concentrazione totale inferiore allo 0,5 per cento in peso è considerata quantità
-nulla.
-Art. 9
-
-Divieto di riesportazione di composti chimici della tabella 1
+###### Art. 9 Divieto di riesportazione di composti chimici della tabella 1
 
 La riesportazione di composti chimici della tabella 1 è vietata.
-Art. 10
 
-Divieto di importazione e di esportazione di composti chimici della
-tabella 2
+###### Art. 10 Divieto di importazione e di esportazione di composti chimici della tabella 2
 
-1 L’importazione di composti chimici della tabella 2 da Stati non contraenti come
+<sup>1</sup> L’importazione di composti chimici della tabella 2 da Stati non contraenti come pure l’esportazione verso questi ultimi sono vietate.
 
-pure l’esportazione verso questi ultimi sono vietate.
-2 Il divieto suddetto vale anche per miscele con composti chimici della tabella 2.
+<sup>2</sup>
 
-Fanno eccezione:
-a.
+Il divieto suddetto vale anche per miscele con composti chimici della tabella 2. Fanno eccezione:
 
-le miscele con composti chimici della tabella 2A, se questi sono presenti in
-quantità inferiore all’1 per cento in peso;
+- a. le miscele con composti chimici della tabella 2A, se questi sono presenti in quantità inferiore all’1 per cento in peso;
+- b. le miscele con composti chimici della tabella 2B, se questi sono presenti in quantità inferiore al 10 per cento in peso;
+- c. i prodotti contenenti composti chimici della tabella 2 come ingredienti abituali e che sono imballati per la vendita al dettaglio e destinati ad un uso personale, oppure i prodotti contenenti composti chimici della tabella 2 come ingredienti abituali e che sono imballati per uso individuale.
 
-b.
+# Capitolo 4: Obblighi di autorizzazione
 
-le miscele con composti chimici della tabella 2B, se questi sono presenti in
-quantità inferiore al 10 per cento in peso;
+## Sezione 1: Produzione, lavorazione e consumo
 
-c.
+###### Art. 11 Composti chimici della tabella 1
 
-i prodotti contenenti composti chimici della tabella 2 come ingredienti abituali e che sono imballati per la vendita al dettaglio e destinati ad un uso personale, oppure i prodotti contenenti composti chimici della tabella 2 come
-ingredienti abituali e che sono imballati per uso individuale.
+<sup>1</sup> La produzione, la lavorazione e il consumo di composti chimici della tabella 1 sono soggetti ad autorizzazione.
 
-Capitolo 4: Obblighi di autorizzazione
-Sezione 1: Produzione, lavorazione e consumo
-Art. 11
+<sup>2</sup>
 
-Composti chimici della tabella 1
+L’autorizzazione può essere rilasciata:
 
-1 La produzione, la lavorazione e il consumo di composti chimici della tabella 1
+- a. per le finalità di un impianto statale su scala ridotta connesse alla ricerca, alla medicina o alla farmaceutica, oppure alla sicurezza;
+- b. per le finalità degli impianti connessi alla ricerca, alla medicina o alla farmaceutica, se il quantitativo totale annuo per impianto è di 10 kg al massimo.
 
-sono soggetti ad autorizzazione.
-2 L’autorizzazione può essere rilasciata:
+<sup>3</sup>
 
-a.
+La domanda deve essere inoltrata alla SECO almeno 200 giorni prima che l’attività soggetta ad autorizzazione sia avviata per la prima volta, e deve contenere le indicazioni seguenti:
 
-4
+- a. nome e indirizzo del richiedente;
+- b. una descrizione tecnica dettagliata dell’unità e delle sue parti interessate;
+- c. una descrizione dell’attività prevista.
 
-per le finalità di un impianto statale su scala ridotta connesse alla ricerca,
-alla medicina o alla farmaceutica, oppure alla sicurezza;
+<sup>4</sup>
 
-O sul controllo dei composti chimici
+Sono esenti dall’obbligo di autorizzazione la lavorazione e il consumo di composti chimici della tabella 1 ai seguenti scopi, se il quantitativo totale annuo per impianto è di 100 g al massimo:
 
-b.
+- a. per le finalità connesse alla ricerca, alla medicina o alla farmaceutica;
+- b. per le finalità connesse alla sicurezza di un impianto dell’Amministrazione federale centrale.[^8]
 
-946.202.21
+###### Art. 12 Limitazioni quantitative
 
-per le finalità degli impianti connessi alla ricerca, alla medicina o alla farmaceutica, se il quantitativo totale annuo per impianto è di 10 kg al massimo.
+<sup>1</sup> Per finalità connesse alla protezione dai composti chimici tossici e dalle armi chimiche, il Laboratorio Spiez può produrre annualmente un quantitativo massimo totale di 10 kg di composti chimici della tabella 1, come pure trattare, consumare o immagazzinare composti chimici della tabella 1.
 
-3 La domanda deve essere inoltrata alla SECO almeno 200 giorni prima che l’attività
+<sup>2</sup> Il quantitativo di composti chimici della tabella 1 che si può produrre, immagazzinare o importare in Svizzera complessivamente in un anno è di al massimo 1 t.
 
-soggetta ad autorizzazione sia avviata per la prima volta, e deve contenere le indicazioni seguenti:
-a.
+## Sezione 2: Importazione, esportazione e transito
 
-nome e indirizzo del richiedente;
+###### Art. 13 Composti chimici della tabella 1
 
-b.
+<sup>1</sup> L’importazione di composti chimici della tabella 1 da Stati contraenti come pure l’esportazione verso questi ultimi sono soggette ad autorizzazione. L’obbligo di autorizzazione vale anche per miscele con composti chimici della tabella 1, indipendentemente dalla loro concentrazione.
 
-una descrizione tecnica dettagliata dell’unità e delle sue parti interessate;
+<sup>2</sup> Se un composto chimico della tabella 1 si forma come sottoprodotto inevitabile, una sua concentrazione totale inferiore allo 0,5 per cento in peso è considerata quantità nulla.
 
-c.
+<sup>3</sup>
 
-una descrizione dell’attività prevista.
+La domanda ai sensi del capoverso 1 va inoltrata alla SECO almeno 40 giorni prima dell’importazione o dell’esportazione e deve contenere le indicazioni seguenti:
 
-4 Sono esenti dall’obbligo di autorizzazione la lavorazione e il consumo di composti
+- a. la denominazione chimica con il numero del *Chemical Abstract Service* (numero CAS)[^9] e il quantitativo esatto del composto chimico;
+- b. nome e indirizzo del consumatore finale;
+- c. una descrizione dettagliata della prevista utilizzazione del composto chimico;
+- d. la conferma che il composto chimico sarà utilizzato esclusivamente per finalità connesse alla ricerca o alla sicurezza, alla medicina o alla farmaceutica;
+- e. la conferma che il composto chimico non sarà riesportato.
 
-chimici della tabella 1 ai seguenti scopi, se il quantitativo totale annuo per impianto
-è di 100 g al massimo:
-a.
+<sup>4</sup> In caso di esportazione l’esportatore è tenuto a far certificare dal Paese di destinazione le indicazioni di cui al capoverso 3.
 
-per le finalità connesse alla ricerca, alla medicina o alla farmaceutica;
+###### Art. 14 Composti chimici della tabella 2
 
-b.
+<sup>1</sup>
 
-per le finalità connesse alla sicurezza di un impianto dell’Amministrazione
-federale centrale.8
+L’esportazione di composti chimici della tabella 2 è soggetta ad autorizzazione. Sono esenti da autorizzazione le esportazioni di:
 
-Art. 12
+- a. composti chimici della tabella 2B verso Stati contraenti, se i composti chimici costituiscono campioni di merce e il quantitativo totale per partita è inferiore a 100 g;
+- b. miscele con composti chimici della tabella 2A, se questi sono presenti in quantità inferiore all’1 per cento in peso;
+- c. miscele con composti chimici della tabella 2B, se questi sono presenti in quantità inferiore al 30 per cento in peso.
 
-Limitazioni quantitative
+<sup>2</sup> ...[^10]
 
-1 Per finalità connesse alla protezione dai composti chimici tossici e dalle armi
+<sup>3</sup> La SECO può chiedere la conferma al richiedente che il composto chimico non sarà riesportato.
 
-chimiche, il Laboratorio Spiez può produrre annualmente un quantitativo massimo
-totale di 10 kg di composti chimici della tabella 1, come pure trattare, consumare o
-immagazzinare composti chimici della tabella 1.
-2 Il quantitativo di composti chimici della tabella 1 che si può produrre, immagazzi-
+###### Art. 15 Composti chimici della tabella 3
 
-nare o importare in Svizzera complessivamente in un anno è di al massimo 1 t.
+<sup>1</sup>
 
-Sezione 2: Importazione, esportazione e transito
-Art. 13
+L’esportazione di composti chimici della tabella 3 è soggetta ad autorizzazione. Sono esenti da autorizzazione le esportazioni di:
 
-Composti chimici della tabella 1
+- a. composti chimici della tabella 3, se essi costituiscono campioni di merce e il quantitativo totale per partita è inferiore a 1 kg;
+- b. miscele con composti chimici della tabella 3, se questi sono presenti in quantità inferiore al 30 per cento in peso.
 
-1 L’importazione di composti chimici della tabella 1 da Stati contraenti come pure
+<sup>2</sup>
 
-l’esportazione verso questi ultimi sono soggette ad autorizzazione. L’obbligo di
-autorizzazione vale anche per miscele con composti chimici della tabella 1, indipendentemente dalla loro concentrazione.
-2 Se un composto chimico della tabella 1 si forma come sottoprodotto inevitabile,
+Se l’esportazione è destinata a uno Stato non contraente, la domanda va inoltrata alla SECO unitamente a un certificato del Paese di destinazione che contenga le indicazioni seguenti:[^11]
 
-una sua concentrazione totale inferiore allo 0,5 per cento in peso è considerata
-quantità nulla.
-3 La domanda ai sensi del capoverso 1 va inoltrata alla SECO almeno 40 giorni
+- a. la denominazione chimica con il numero CAS e il quantitativo esatto del composto chimico;
+- b. nome e indirizzo del consumatore finale;
+- c. una descrizione dettagliata della prevista utilizzazione del composto chimico;
+- d. la conferma che il composto chimico sarà utilizzato esclusivamente per finalità non vietate dalla CAC<sup>[^12]</sup>;
+- e.[^13] la conferma che il composto chimico non sarà riesportato.
 
-prima dell’importazione o dell’esportazione e deve contenere le indicazioni seguenti:
-a.
+<sup>3</sup> ... [^14]
 
-8
+###### Art. 16 Prove interlaboratorio
 
-la denominazione chimica con il numero del Chemical Abstract Service
-(numero CAS)9 e il quantitativo esatto del composto chimico;
-Introdotto dal n. I dell’O del 28 gen. 2015, in vigore il 1° mar. 2015 (RU 2015 517).
+<sup>1</sup> L’importazione da Stati contraenti e l’esportazione verso questi ultimi di campioni analitici contenenti composti chimici delle tabelle 1 o 2A possono essere autorizzate se finalizzate al controllo della qualità dei laboratori (prove interlaboratorio) da parte di organizzazioni internazionali o istituti scientifici riconosciuti.
 
-5
+<sup>2</sup> Il divieto di riesportazione di cui all’articolo 9 non è applicabile.
 
-946.202.21
+###### Art. 17 Esportazione esente da autorizzazione
 
-Commercio con l’estero
+<sup>1</sup> Chi esporta composti chimici figuranti nei capitoli 28–30 (voci di tariffa 3002.1100–9000), 34, 36–40 e 81 della tariffa doganale<sup>[^15]</sup> non soggetti ad autorizzazione di esportazione è tenuto ad apporre la menzione «esente da autorizzazione» sulla dichiarazione di esportazione.[^16]
 
-b.
+<sup>2</sup> Su richiesta della SECO, l’esportatore deve poter provare in qualsiasi momento la regolarità dell’esportazione in esenzione da autorizzazione. L’obbligo della prova cessa dieci anni dopo l’imposizione doganale.
 
-nome e indirizzo del consumatore finale;
+###### Art. 18 Transito
 
-c.
+<sup>1</sup> Gli agenti di dogana possono fermare per accertamenti i trasporti di composti chimici in transito.
 
-una descrizione dettagliata della prevista utilizzazione del composto chimico;
+<sup>2</sup> Il transito è consentito unicamente se l’esportazione è conforme alle prescrizioni del Paese di origine o del Paese di provenienza.
 
-d.
+<sup>3</sup> All’entrata nel territorio doganale l’impresa incaricata del transito è tenuta a presentare la prova della conformità secondo il capoverso 2. In casi motivati, d’intesa con le autorità competenti la prova può essere presentata successivamente.
 
-la conferma che il composto chimico sarà utilizzato esclusivamente per
-finalità connesse alla ricerca o alla sicurezza, alla medicina o alla farmaceutica;
+<sup>4</sup> La SECO vieta il transito se vi è motivo di ritenere che quest’ultimo contravvenga alle disposizioni della CAC<sup>[^17]</sup>.
 
-e.
+<sup>5</sup> L’uscita da un deposito doganale aperto, da un deposito di merci di gran consumo o da un deposito franco doganale è equiparata al transito.
 
-la conferma che il composto chimico non sarà riesportato.
+## Sezione 3: Procedura
 
-4 In caso di esportazione l’esportatore è tenuto a far certificare dal Paese di destina-
+###### Art. 19 Domande di autorizzazione
 
-zione le indicazioni di cui al capoverso 3.
-Art. 14
+<sup>1</sup> Le domande di autorizzazione vanno inoltrate mediante il modulo emesso dalla SECO.
 
-Composti chimici della tabella 2
+<sup>2</sup> I certificati del Paese di destinazione di cui agli articoli 13 capoverso 4 e 15 capoverso 2 possono essere redatti in tedesco, francese, italiano o in inglese. Le traduzioni da altre lingue devono essere autenticate.[^18]
 
-1 L’esportazione di composti chimici della tabella 2 è soggetta ad autorizzazione.
+###### Art. 20 Rifiuto delle autorizzazioni
 
-Sono esenti da autorizzazione le esportazioni di:
-a.
+<sup>1</sup> Se l’attività prevista è in contrasto con la CAC<sup>[^19]</sup> l’autorizzazione non viene concessa.
 
-composti chimici della tabella 2B verso Stati contraenti, se i composti chimici costituiscono campioni di merce e il quantitativo totale per partita è
-inferiore a 100 g;
+<sup>2</sup>
 
-b.
+Il permesso generale d’esportazione (PG) non viene concesso se nei due anni che precedono l’inoltro della domanda il richiedente o un membro dei suoi organi è stato oggetto di una condanna passata in giudicato per infrazioni:
 
-miscele con composti chimici della tabella 2A, se questi sono presenti in
-quantità inferiore all’1 per cento in peso;
+- a. alla legge del 13 dicembre 1996 sul controllo dei beni a duplice impiego;
+- b. alle disposizioni in materia di esportazione, importazione e transito della legge del 13 dicembre 1996<sup>[^20]</sup> sul materiale bellico, della legge del 21 marzo 2003[^21] sull’energia nucleare o della legge federale del 25 giugno 1982<sup>[^22]</sup> sulle misure economiche esterne.
 
-c.
+###### Art. 21 Autorizzazioni singole
 
-miscele con composti chimici della tabella 2B, se questi sono presenti in
-quantità inferiore al 30 per cento in peso.
+<sup>1</sup> La SECO può rilasciare un’autorizzazione singola per l’importazione e l’esportazione di composti chimici che figurano nelle tabelle dei composti chimici ad una persona fisica o giuridica avente domicilio o sede in territorio doganale svizzero oppure in una enclave doganale svizzera.
 
-2 ...10
-3 La SECO può chiedere la conferma al richiedente che il composto chimico non
+<sup>2</sup> L’autorizzazione singola non è trasferibile.
 
-sarà riesportato.
-Art. 15
+<sup>3</sup> È valida due anni. La sua validità può essere prorogata una volta di due anni.[^23]
 
-Composti chimici della tabella 3
+<sup>4</sup> L’autorizzazione singola può essere vincolata a condizioni ed oneri.
 
-1 L’esportazione di composti chimici della tabella 3 è soggetta ad autorizzazione.
+<sup>5</sup>
 
-Sono esenti da autorizzazione le esportazioni di:
-a.
+La SECO revoca l’autorizzazione se:
 
-composti chimici della tabella 3, se essi costituiscono campioni di merce e il
-quantitativo totale per partita è inferiore a 1 kg;
+- a non sussistono più i presupposti per il rilascio;
+- b. le condizioni e gli oneri vincolati all’autorizzazione non sono adempiuti.
 
-b.
+###### Art. 22 Permesso generale d’esportazione
 
-miscele con composti chimici della tabella 3, se questi sono presenti in quantità inferiore al 30 per cento in peso.
+<sup>1</sup> Ad una persona fisica o giuridica iscritta al registro di commercio svizzero o del Liechtenstein la SECO può rilasciare un PG per l’esportazione di composti chimici delle tabelle 2B e 3.
 
-2 Se l’esportazione è destinata a uno Stato non contraente, la domanda va inoltrata
-alla SECO unitamente a un certificato del Paese di destinazione che contenga le
-indicazioni seguenti:11
+<sup>2</sup> Un PG può essere rilasciato anche per prove interlaboratorio ai sensi dell’articolo 16.
 
-9
-10
-11
+<sup>3</sup> Un PG non è trasferibile.
 
-6
+<sup>4</sup> È valido due anni.
 
-Si tratta del numero di identificazione delle sostanze stabilito dal Chemical Abstract
-Service (www.cas.org).
-Abrogato dal n. I dal n. I dell’O del 28 gen. 2015, con effetto dal 1° mar. 2015
-(RU 2015 517).
-Nuovo testo giusta il n. I dell’O del 28 gen. 2015, in vigore il 1° mar. 2015
-(RU 2015 517).
+<sup>5</sup>
 
-O sul controllo dei composti chimici
+La SECO revoca il permesso se:
 
-946.202.21
+- a non sussistono più i presupposti per il rilascio;
+- b. le condizioni e gli oneri ad esso vincolati non sono adempiuti.
 
-a.
+###### Art. 23 Presupposti per il rilascio di un PG
 
-la denominazione chimica con il numero CAS e il quantitativo esatto del
-composto chimico;
+Un PG può essere rilasciato se i composti chimici sono destinati a consumatori finali con sede o domicilio in uno Stato contraente della CAC[^24] e se il richiedente può dimostrare che:
 
-b.
+- a. l’attività del consumatore finale è compatibile con la CAC;
+- b. svolge in modo regolamentare le sue attività transfrontaliere; e
+- c. assicura l’attuazione di controlli affidabili in seno all’azienda all’atto dell’esportazione.
 
-nome e indirizzo del consumatore finale;
-
-c.
-
-una descrizione dettagliata della prevista utilizzazione del composto chimico;
-
-d.
-
-la conferma che il composto chimico sarà utilizzato esclusivamente per finalità non vietate dalla CAC12;
-
-e.13 la conferma che il composto chimico non sarà riesportato.
-3 ... 14
-
-Art. 16
-
-Prove interlaboratorio
-
-1 L’importazione da Stati contraenti e l’esportazione verso questi ultimi di campioni
-
-analitici contenenti composti chimici delle tabelle 1 o 2A possono essere autorizzate
-se finalizzate al controllo della qualità dei laboratori (prove interlaboratorio) da parte
-di organizzazioni internazionali o istituti scientifici riconosciuti.
-2 Il divieto di riesportazione di cui all’articolo 9 non è applicabile.
-
-Art. 17
-
-Esportazione esente da autorizzazione
-
-1 Chi
-
-esporta composti chimici figuranti nei capitoli 28–30 (voci di tariffa
-3002.1100–9000), 34, 36–40 e 81 della tariffa doganale15 non soggetti ad autorizzazione di esportazione è tenuto ad apporre la menzione «esente da autorizzazione»
-sulla dichiarazione di esportazione.16
-
-2 Su richiesta della SECO, l’esportatore deve poter provare in qualsiasi momento la
-
-regolarità dell’esportazione in esenzione da autorizzazione. L’obbligo della prova
-cessa dieci anni dopo l’imposizione doganale.
-Art. 18
-
-Transito
-
-1 Gli agenti di dogana possono fermare per accertamenti i trasporti di composti
-
-chimici in transito.
-2 Il transito è consentito unicamente se l’esportazione è conforme alle prescrizioni
-
-del Paese di origine o del Paese di provenienza.
-3 All’entrata nel territorio doganale l’impresa incaricata del transito è tenuta a pre-
-
-sentare la prova della conformità secondo il capoverso 2. In casi motivati, d’intesa
-con le autorità competenti la prova può essere presentata successivamente.
-
-12
-13
-14
-15
-16
-
-RS 0.515.08
-Introdotta dal n. I dell’O del 28 gen. 2015, in vigore il 1° mar. 2015 (RU 2015 517).
-Abrogato dal n. I dal n. I dell’O del 28 gen. 2015, con effetto dal 1° mar. 2015
-(RU 2015 517).
-RS 632.10, allegato
-Nuovo testo giusta il n. 15 dell’all. 3 all’O del 10 giu. 2016 concernente la modifica della
-tariffa doganale, in vigore dal 1° gen. 2017 (RU 2016 2445).
-
-7
-
-946.202.21
-
-Commercio con l’estero
-
-4 La SECO vieta il transito se vi è motivo di ritenere che quest’ultimo contravvenga
-
-alle disposizioni della CAC17.
-5 L’uscita da un deposito doganale aperto, da un deposito di merci di gran consumo
-
-o da un deposito franco doganale è equiparata al transito.
-
-Sezione 3: Procedura
-Art. 19
-
-Domande di autorizzazione
-
-1 Le domande di autorizzazione vanno inoltrate mediante il modulo emesso dalla
-
-SECO.
-2 I certificati del Paese di destinazione di cui agli articoli 13 capoverso 4 e 15 capo-
-
-verso 2 possono essere redatti in tedesco, francese, italiano o in inglese. Le traduzioni da altre lingue devono essere autenticate.18
-Art. 20
-
-Rifiuto delle autorizzazioni
-
-1 Se l’attività prevista è in contrasto con la CAC19 l’autorizzazione non viene con-
-
-cessa.
-2 Il permesso generale d’esportazione (PG) non viene concesso se nei due anni che
-
-precedono l’inoltro della domanda il richiedente o un membro dei suoi organi è stato
-oggetto di una condanna passata in giudicato per infrazioni:
-a.
-
-alla legge del 13 dicembre 1996 sul controllo dei beni a duplice impiego;
-
-b.
-
-alle disposizioni in materia di esportazione, importazione e transito della
-legge del 13 dicembre 199620 sul materiale bellico, della legge del 21 marzo
-200321 sull’energia nucleare o della legge federale del 25 giugno 198222 sulle misure economiche esterne.
-
-Art. 21
-
-Autorizzazioni singole
-
-1 La SECO può rilasciare un’autorizzazione singola per l’importazione e l’esporta-
-
-zione di composti chimici che figurano nelle tabelle dei composti chimici ad una
-persona fisica o giuridica avente domicilio o sede in territorio doganale svizzero
-oppure in una enclave doganale svizzera.
-2 L’autorizzazione singola non è trasferibile.
-3 È valida due anni. La sua validità può essere prorogata una volta di due anni.23
-17
-18
-19
-20
-21
-22
-23
-
-8
-
-RS 0.515.08
-Nuovo testo giusta il n. I dell’O del 28 gen. 2015, in vigore il 1° mar. 2015
-(RU 2015 517).
-RS 0.515.08
-RS 514.51
-RS 732.1
-RS 946.201
-Nuovo testo giusta il n. 3 dell’all. 8 all’O del 3 giu. 2016 sul controllo dei beni a duplice
-impiego, in vigore dal 1° lug. 2016 (RU 2016 2195).
-
-O sul controllo dei composti chimici
-
-946.202.21
-
-4 L’autorizzazione singola può essere vincolata a condizioni ed oneri.
-5 La SECO revoca l’autorizzazione se:
-
-a
-
-non sussistono più i presupposti per il rilascio;
-
-b.
-
-le condizioni e gli oneri vincolati all’autorizzazione non sono adempiuti.
-
-Art. 22
-
-Permesso generale d’esportazione
-
-1 Ad una persona fisica o giuridica iscritta al registro di commercio svizzero o del
-
-Liechtenstein la SECO può rilasciare un PG per l’esportazione di composti chimici
-delle tabelle 2B e 3.
-2 Un PG può essere rilasciato anche per prove interlaboratorio ai sensi dell’arti-
-
-colo 16.
-3 Un PG non è trasferibile.
-4 È valido due anni.
-5 La SECO revoca il permesso se:
-
-a
-
-non sussistono più i presupposti per il rilascio;
-
-b.
-
-le condizioni e gli oneri ad esso vincolati non sono adempiuti.
-
-Art. 23
-
-Presupposti per il rilascio di un PG
-
-Un PG può essere rilasciato se i composti chimici sono destinati a consumatori finali
-con sede o domicilio in uno Stato contraente della CAC24 e se il richiedente può
-dimostrare che:
-a.
-
-l’attività del consumatore finale è compatibile con la CAC;
-
-b.
-
-svolge in modo regolamentare le sue attività transfrontaliere; e
-
-c.
-
-assicura l’attuazione di controlli affidabili in seno all’azienda all’atto
-dell’esportazione.
-
-Art. 24
-
-Oneri a carico dei titolari di un PG
+###### Art. 24 Oneri a carico dei titolari di un PG
 
 Il titolare di un PG deve adempiere agli oneri seguenti:
 
-24
+- a. indicare il numero del PG nella dichiarazione doganale;
+- b. apporre sui documenti commerciali relativi all’esportazione l’indicazione «Questi beni sottostanno ai controlli internazionali delle esportazioni» o un’indicazione ad essa equivalente per contenuto;
+- c. conservare per dieci anni a decorrere dalla data dell’imposizione doganale tutti i documenti essenziali in relazione all’esportazione e, dietro richiesta, presentarli alle autorità competenti.
 
-a.
+# Capitolo 5: Obblighi di dichiarazione
 
-indicare il numero del PG nella dichiarazione doganale;
+## Sezione 1: Produzione, lavorazione e consumo
 
-b.
+###### Art. 25 Composti chimici della tabella 1
 
-apporre sui documenti commerciali relativi all’esportazione l’indicazione
-«Questi beni sottostanno ai controlli internazionali delle esportazioni» o
-un’indicazione ad essa equivalente per contenuto;
+<sup>1</sup>
 
-c.
+Il Laboratorio Spiez e il titolare di un’autorizzazione ai sensi dell’articolo 11 sono tenuti a dichiarare al Laboratorio Spiez quanto segue:
 
-conservare per dieci anni a decorrere dalla data dell’imposizione doganale
-tutti i documenti essenziali in relazione all’esportazione e, dietro richiesta,
-presentarli alle autorità competenti.
+- a produzione, lavorazione e consumo di composti chimici della tabella 1 dell’anno civile precedente, indicando i quantitativi esatti, inclusi i quantitativi immagazzinati;
+- b. tutte le modifiche apportate all’unità nell’anno civile precedente;
+- c. prima della fine dell’anno: le attività previste nell’anno civile successivo.
 
-RS 0.515.08
+<sup>2</sup> Le modifiche dell’unità previste vanno dichiarate al Laboratorio Spiez almeno 200 giorni prima della loro realizzazione.
 
-9
+###### Art. 26 Composti chimici della tabella 2
 
-946.202.21
+<sup>1</sup>
 
-Commercio con l’estero
+La produzione, la lavorazione e il consumo di composti chimici della tabella 2 vanno dichiarati al Laboratorio Spiez ogni anno, se in uno dei tre anni civili precedenti in sito d’impianti sono stati superati i quantitativi seguenti, o se ciò è previsto per l’anno civile successivo:
 
-Capitolo 5: Obblighi di dichiarazione
-Sezione 1: Produzione, lavorazione e consumo
-Art. 25
+- a. 1 kg di un composto chimico della tabella 2A contrassegnato con «*»;
+- b. 100 kg di un composto chimico della tabella 2A non contrassegnato con «*»;
+- c. 1 t di un composto chimico della tabella 2B.
 
-Composti chimici della tabella 1
+<sup>2</sup>
 
-1 Il Laboratorio Spiez e il titolare di un’autorizzazione ai sensi dell’articolo 11 sono
+Le dichiarazioni annuali comprendono:
 
-tenuti a dichiarare al Laboratorio Spiez quanto segue:
-a
+- a. all’inizio dell’anno, una dichiarazione sulle attività svolte durante l’anno civile precedente;
+- b. prima della fine dell’anno, una dichiarazione sulle attività previste nell’anno civile successivo.
 
-produzione, lavorazione e consumo di composti chimici della tabella 1
-dell’anno civile precedente, indicando i quantitativi esatti, inclusi i quantitativi immagazzinati;
+<sup>3</sup>
 
-b.
+Le dichiarazioni devono contenere le indicazioni seguenti:
 
-tutte le modifiche apportate all’unità nell’anno civile precedente;
+- a. una descrizione del sito d’impianti, la sua esatta ubicazione con l’indirizzo e la denominazione della ditta che lo gestisce;
+- b. l’indicazione di tutti gli impianti all’interno del sito d’impianti in cui è stata svolta o è prevista un’attività soggetta a dichiarazione secondo il capoverso 1, con le esatte ubicazioni e la denominazione delle ditte che li gestiscono, nonché l’indicazione delle loro attività principali e delle loro capacità di produzione relative ai composti chimici dichiarati;
+- c. l’esatta denominazione dei composti chimici, con l’indicazione dei loro quantitativi e degli usi previsti;
+- d. in caso di attività soggette a dichiarazione: il periodo in cui verranno svolte.
 
-c.
+<sup>4</sup> Se dopo l’inoltro della dichiarazione ai sensi del capoverso 2 lettera b si pianifica un’attività supplementare, quest’ultima va dichiarata almeno dieci giorni prima del suo inizio.
 
-prima della fine dell’anno: le attività previste nell’anno civile successivo.
+###### Art. 27 Composti chimici della tabella 2 presenti in miscele e come prodotti intermedi o sottoprodotti
 
-2 Le modifiche dell’unità previste vanno dichiarate al Laboratorio Spiez almeno 200
+<sup>1</sup>
 
-giorni prima della loro realizzazione.
-Art. 26
+Gli obblighi di dichiarazione di cui all’articolo 26 valgono anche per i composti chimici:
 
-Composti chimici della tabella 2
+- a.
+  della tabella 2A in miscele, se:
+  - 1. presenti in quantità inferiore al 10 per cento in peso e se il quantitativo totale è superiore a 10 kg,
+  - 2. presenti in quantità superiore al 10 per cento in peso e se il quantitativo totale è superiore a 1 kg;
+- b. della tabella 2A, se presenti soltanto come sottoprodotti o prodotti intermedi, se immediatamente distrutti e se in un qualsiasi momento nel corso del processo la loro concentrazione è superiore all’1 per cento in peso;
+- c. della tabella 2B in miscele, se presenti in quantità superiore al 30 per cento in peso;
+- d. della tabella 2B, presenti soltanto come sottoprodotti o prodotti intermedi e immediatamente distrutti, se in un qualsiasi momento nel corso del processo la loro concentrazione è superiore al 30 per cento in peso.
 
-1 La produzione, la lavorazione e il consumo di composti chimici della tabella 2
+<sup>2</sup> Fanno eccezione i prodotti intermedi la cui velocità di reazione è così elevata da renderne impossibile la separazione anche cambiando o interrompendo il processo.
 
-vanno dichiarati al Laboratorio Spiez ogni anno, se in uno dei tre anni civili precedenti in sito d’impianti sono stati superati i quantitativi seguenti, o se ciò è previsto
-per l’anno civile successivo:
-a.
+###### Art. 28 Composti chimici della tabella 3
 
-1 kg di un composto chimico della tabella 2A contrassegnato con «*»;
+<sup>1</sup> La produzione di composti chimici della tabella 3 va dichiarata al Laboratorio Spiez ogni anno se nell’anno civile precedente in un sito d’impianti ne sono state prodotte più di 30 t, o se ciò è previsto per l’anno civile successivo.
 
-b.
+<sup>2</sup>
 
-100 kg di un composto chimico della tabella 2A non contrassegnato con
-«*»;
+Le dichiarazioni annuali comprendono:
 
-c.
+- a. all’inizio dell’anno, una dichiarazione sulle attività svolte durante l’anno civile precedente;
+- b. prima della fine dell’anno, una dichiarazione sulle attività previste nell’anno civile successivo.
 
-1 t di un composto chimico della tabella 2B.
+<sup>3</sup>
 
-2 Le dichiarazioni annuali comprendono:
+Le dichiarazioni devono contenere le indicazioni seguenti:
 
-a.
+- a. una descrizione del sito d’impianti, la sua esatta ubicazione con l’indirizzo e la denominazione della ditta che lo gestisce;
+- b. l’indicazione di tutti gli impianti all’interno del sito d’impianti in cui sono state prodotte o si prevede di produrre più di 30 t di un composto chimico della tabella 3, con le esatte ubicazioni e la denominazione delle ditte che li gestiscono, nonché l’indicazione delle loro attività principali;
+- c. l’esatta denominazione dei composti chimici, con l’indicazione approssimativa dei quantitativi di produzione e degli usi previsti.
 
-all’inizio dell’anno, una dichiarazione sulle attività svolte durante l’anno
-civile precedente;
+<sup>4</sup> Se dopo l’inoltro della dichiarazione ai sensi del capoverso 2 lettera b si pianifica un’attività supplementare, quest’ultima va dichiarata almeno dieci giorni prima del suo inizio.
 
-b.
+###### Art. 29 Composti chimici della tabella 3 presenti in miscele e come prodotti intermedi o sottoprodotti
 
-prima della fine dell’anno, una dichiarazione sulle attività previste nell’anno
-civile successivo.
+<sup>1</sup>
 
-3 Le dichiarazioni devono contenere le indicazioni seguenti:
+Gli obblighi di dichiarazione di cui all’articolo 28 valgono anche per i composti chimici:
 
-10
+- a. in miscele, se presenti in quantità superiore al 30 per cento in peso;
+- b. presenti soltanto come prodotti intermedi o sottoprodotti anche se immediatamente distrutti, se in un qualsiasi momento nel corso del processo la loro concentrazione è superiore al 30 per cento in peso.
 
-a.
+<sup>2</sup> Fanno eccezione i prodotti intermedi la cui velocità di reazione è così elevata da renderne impossibile la separazione anche cambiando o interrompendo il processo.
 
-una descrizione del sito d’impianti, la sua esatta ubicazione con l’indirizzo e
-la denominazione della ditta che lo gestisce;
+###### Art. 30 Siti d’impianti che producono composti DOC
 
-b.
+<sup>1</sup>
 
-l’indicazione di tutti gli impianti all’interno del sito d’impianti in cui è stata
-svolta o è prevista un’attività soggetta a dichiarazione secondo il capoverso
-1, con le esatte ubicazioni e la denominazione delle ditte che li gestiscono,
-nonché l’indicazione delle loro attività principali e delle loro capacità di
-produzione relative ai composti chimici dichiarati;
+I produttori di composti DOC sono tenuti a dichiarare ogni anno al Laboratorio Spiez:
 
-c.
+- a. in quale sito d’impianti nell’anno civile precedente sono state prodotte complessivamente più di 200 t di composti DOC;
+- b. in quale impianto o in quali impianti del sito d’impianti oggetto della dichiarazione, nell’anno civile precedente sono state prodotte più di 30 t di un composto PSF.
 
-l’esatta denominazione dei composti chimici, con l’indicazione dei loro
-quantitativi e degli usi previsti;
+<sup>2</sup> I siti d’impianti che producono esclusivamente esplosivi o idrocarburi non devono essere oggetto di dichiarazione.
 
-d.
+<sup>3</sup>
 
-in caso di attività soggette a dichiarazione: il periodo in cui verranno svolte.
+Le dichiarazioni devono contenere le indicazioni seguenti:
 
-O sul controllo dei composti chimici
+- a. una descrizione del sito d’impianti;
+- b. le sue attività principali;
+- c. la sua esatta ubicazione con l’indirizzo;
+- d. la denominazione della ditta che lo gestisce.
 
-946.202.21
+## Sezione 2: Importazione ed esportazione
 
-4 Se dopo l’inoltro della dichiarazione ai sensi del capoverso 2 lettera b si pianifica
+###### Art. 31 Importazione ed esportazione di composti chimici della tabella 1
 
-un’attività supplementare, quest’ultima va dichiarata almeno dieci giorni prima del
-suo inizio.
-Art. 27
+<sup>1</sup> Ad inizio anno il titolare di un’autorizzazione ai sensi dell’articolo 21 o 22 è tenuto a dichiarare al Laboratorio Spiez i quantitativi di composti chimici della tabella 1 effettivamente importati ed esportati nell’anno civile precedente, indicando i Paesi di provenienza e di destinazione.
 
-Composti chimici della tabella 2 presenti in miscele e come prodotti
-intermedi o sottoprodotti
+<sup>2</sup> Per le miscele va indicata la quantità presente di composto chimico soggetto ad autorizzazione.
 
-1 Gli obblighi di dichiarazione di cui all’articolo 26 valgono anche per i composti
+###### Art. 32 Importazione ed esportazione di composti chimici delle tabelle 2 e 3
 
-chimici:
-a.
+<sup>1</sup>
 
-della tabella 2A in miscele, se:
-1. presenti in quantità inferiore al 10 per cento in peso e se il quantitativo
-totale è superiore a 10 kg,
-2. presenti in quantità superiore al 10 per cento in peso e se il quantitativo
-totale è superiore a 1 kg;
+All’inizio dell’anno il titolare di un’autorizzazione ai sensi dell’articolo 21 o 22 è tenuto a dichiarare al Laboratorio Spiez i quantitativi di composti chimici delle tabelle 2 e 3 effettivamente esportati nell’anno civile precedente, indicando i Paesi di destinazione, se i quantitativi seguenti vengono superati:
 
-b.
+- a. 1 kg di un composto chimico della tabella 2A contrassegnato con «*»;
+- b. 100 kg di un composto chimico della tabella 2A non contrassegnato con «*»;
+- c 100 kg di un composto chimico della tabella 2B;
+- d. 100 kg di un composto chimico della tabella 3.
 
-della tabella 2A, se presenti soltanto come sottoprodotti o prodotti intermedi,
-se immediatamente distrutti e se in un qualsiasi momento nel corso del processo la loro concentrazione è superiore all’1 per cento in peso;
+<sup>2</sup>
 
-c.
+All’inizio dell’anno è tenuto a dichiarare al Laboratorio Spiez i quantitativi di composti chimici delle tabelle 2 e 3 effettivamente importati nell’anno civile precedente, indicando i Paesi di provenienza, se i quantitativi seguenti vengono superati:
 
-della tabella 2B in miscele, se presenti in quantità superiore al 30 per cento
-in peso;
+- a. 1 kg di un composto chimico della tabella 2A contrassegnato con «*»;
+- b. 100 kg di un composto chimico della tabella 2A non contrassegnato con «*»;
+- c 100 kg di un composto chimico della tabella 2B;
+- d. 100 kg di un composto chimico della tabella 3.
 
-d.
+<sup>3</sup> Per le miscele va indicato il peso effettivo del composto chimico soggetto ad autorizzazione.
 
-della tabella 2B, presenti soltanto come sottoprodotti o prodotti intermedi e
-immediatamente distrutti, se in un qualsiasi momento nel corso del processo
-la loro concentrazione è superiore al 30 per cento in peso.
+## Sezione 3: Misure di protezione
 
-2 Fanno eccezione i prodotti intermedi la cui velocità di reazione è così elevata da
+###### Art. 33 Agenti per il controllo dell’ordine pubblico
 
-renderne impossibile la separazione anche cambiando o interrompendo il processo.
-Art. 28
+<sup>1</sup> L’acquisizione di sostanze irritanti utilizzate in caso di disordini e di missioni speciali, nonché l’acquisizione di agenti chimici da utilizzare a fini di coercizione di polizia, vanno dichiarate al Laboratorio Spiez entro dieci giorni dall’acquisizione indicando la denominazione chimica dei componenti attivi e il numero CAS.
 
-Composti chimici della tabella 3
+<sup>2</sup>
 
-1 La produzione di composti chimici della tabella 3 va dichiarata al Laboratorio
+Non sono da dichiarare gli agenti che come componenti attivi contengono unicamente le seguenti sostanze:
 
-Spiez ogni anno se nell’anno civile precedente in un sito d’impianti ne sono state
-prodotte più di 30 t, o se ciò è previsto per l’anno civile successivo.
-2 Le dichiarazioni annuali comprendono:
+- a. CS, o-clorobenzilidenemalodinitrile, n. CAS 2698-41-1;
+- b. CN, ω-cloroacetofenone, n. CAS 532-27-4;
+- c. capsaicina, n. CAS 404-86-4;
+- d. capsaicina sintetica, vanillilammide dell’acido pelargonico, n. CAS 2444-46-4.
 
-a.
-
-all’inizio dell’anno, una dichiarazione sulle attività svolte durante l’anno
-civile precedente;
-
-b.
-
-prima della fine dell’anno, una dichiarazione sulle attività previste nell’anno
-civile successivo.
-
-3 Le dichiarazioni devono contenere le indicazioni seguenti:
-
-a.
-
-una descrizione del sito d’impianti, la sua esatta ubicazione con l’indirizzo e
-la denominazione della ditta che lo gestisce;
-
-b.
-
-l’indicazione di tutti gli impianti all’interno del sito d’impianti in cui sono
-state prodotte o si prevede di produrre più di 30 t di un composto chimico
-della tabella 3, con le esatte ubicazioni e la denominazione delle ditte che li
-gestiscono, nonché l’indicazione delle loro attività principali;
-
-11
-
-946.202.21
-c.
-
-Commercio con l’estero
-
-l’esatta denominazione dei composti chimici, con l’indicazione approssimativa dei quantitativi di produzione e degli usi previsti.
-
-4 Se dopo l’inoltro della dichiarazione ai sensi del capoverso 2 lettera b si pianifica
-
-un’attività supplementare, quest’ultima va dichiarata almeno dieci giorni prima del
-suo inizio.
-Art. 29
-
-Composti chimici della tabella 3 presenti in miscele e come prodotti
-intermedi o sottoprodotti
-
-1 Gli obblighi di dichiarazione di cui all’articolo 28 valgono anche per i composti
-
-chimici:
-a.
-
-in miscele, se presenti in quantità superiore al 30 per cento in peso;
-
-b.
-
-presenti soltanto come prodotti intermedi o sottoprodotti anche se immediatamente distrutti, se in un qualsiasi momento nel corso del processo la loro
-concentrazione è superiore al 30 per cento in peso.
-
-2 Fanno eccezione i prodotti intermedi la cui velocità di reazione è così elevata da
-
-renderne impossibile la separazione anche cambiando o interrompendo il processo.
-Art. 30
-
-Siti d’impianti che producono composti DOC
-
-1 I produttori di composti DOC sono tenuti a dichiarare ogni anno al Laboratorio
-
-Spiez:
-a.
-
-in quale sito d’impianti nell’anno civile precedente sono state prodotte complessivamente più di 200 t di composti DOC;
-
-b.
-
-in quale impianto o in quali impianti del sito d’impianti oggetto della dichiarazione, nell’anno civile precedente sono state prodotte più di 30 t di un
-composto PSF.
-
-2 I siti d’impianti che producono esclusivamente esplosivi o idrocarburi non devono
-
-essere oggetto di dichiarazione.
-3 Le dichiarazioni devono contenere le indicazioni seguenti:
-
-a.
-
-una descrizione del sito d’impianti;
-
-b.
-
-le sue attività principali;
-
-c.
-
-la sua esatta ubicazione con l’indirizzo;
-
-d.
-
-la denominazione della ditta che lo gestisce.
-
-Sezione 2: Importazione ed esportazione
-Art. 31
-
-Importazione ed esportazione di composti chimici della tabella 1
-
-1 Ad inizio anno il titolare di un’autorizzazione ai sensi dell’articolo 21 o 22 è tenuto
-
-a dichiarare al Laboratorio Spiez i quantitativi di composti chimici della tabella 1
-
-12
-
-O sul controllo dei composti chimici
-
-946.202.21
-
-effettivamente importati ed esportati nell’anno civile precedente, indicando i Paesi di
-provenienza e di destinazione.
-2 Per le miscele va indicata la quantità presente di composto chimico soggetto ad
-
-autorizzazione.
-Art. 32
-
-Importazione ed esportazione di composti chimici delle tabelle 2 e 3
-
-1 All’inizio dell’anno il titolare di un’autorizzazione ai sensi dell’articolo 21 o 22 è
-
-tenuto a dichiarare al Laboratorio Spiez i quantitativi di composti chimici delle
-tabelle 2 e 3 effettivamente esportati nell’anno civile precedente, indicando i Paesi di
-destinazione, se i quantitativi seguenti vengono superati:
-a.
-
-1 kg di un composto chimico della tabella 2A contrassegnato con «*»;
-
-b.
-
-100 kg di un composto chimico della tabella 2A non contrassegnato con «*»;
-
-c
-
-100 kg di un composto chimico della tabella 2B;
-
-d.
-
-100 kg di un composto chimico della tabella 3.
-
-2 All’inizio dell’anno è tenuto a dichiarare al Laboratorio Spiez i quantitativi di com-
-
-posti chimici delle tabelle 2 e 3 effettivamente importati nell’anno civile precedente,
-indicando i Paesi di provenienza, se i quantitativi seguenti vengono superati:
-a.
-
-1 kg di un composto chimico della tabella 2A contrassegnato con «*»;
-
-b.
-
-100 kg di un composto chimico della tabella 2A non contrassegnato con «*»;
-
-c
-
-100 kg di un composto chimico della tabella 2B;
-
-d.
-
-100 kg di un composto chimico della tabella 3.
-
-3 Per le miscele va indicato il peso effettivo del composto chimico soggetto ad
-
-autorizzazione.
-
-Sezione 3: Misure di protezione
-Art. 33
-
-Agenti per il controllo dell’ordine pubblico
-
-1 L’acquisizione di sostanze irritanti utilizzate in caso di disordini e di missioni
-
-speciali, nonché l’acquisizione di agenti chimici da utilizzare a fini di coercizione di
-polizia, vanno dichiarate al Laboratorio Spiez entro dieci giorni dall’acquisizione
-indicando la denominazione chimica dei componenti attivi e il numero CAS.
-2 Non sono da dichiarare gli agenti che come componenti attivi contengono unica-
-
-mente le seguenti sostanze:
-a.
-
-CS, o-clorobenzilidenemalodinitrile, n. CAS 2698-41-1;
-
-b.
-
-CN, -cloroacetofenone, n. CAS 532-27-4;
-
-c.
-
-capsaicina, n. CAS 404-86-4;
-
-d.
-
-capsaicina sintetica, vanillilammide dell’acido pelargonico, n. CAS 244446-4.
-13
-
-946.202.21
-Art. 34
-
-Commercio con l’estero
-
-Programmi e misure di protezione dalle armi chimiche
+###### Art. 34 Programmi e misure di protezione dalle armi chimiche
 
 Ogni anno vanno dichiarati al Laboratorio Spiez i programmi e le misure di protezione dalle armi chimiche attuati durante l’anno civile precedente.
 
-Capitolo 6: Obblighi in materia d’ispezione
-Art. 35
+# Capitolo 6: Obblighi in materia d’ispezione
 
-Ispezioni
+###### Art. 35 Ispezioni
 
-1 L’OPAC può verificare le dichiarazioni ai sensi degli articoli 3, 25, 26, 28 e 30–34
+<sup>1</sup> L’OPAC può verificare le dichiarazioni ai sensi degli articoli 3, 25, 26, 28 e 30–34 nel quadro di ispezioni in loco.
 
-nel quadro di ispezioni in loco.
-2 L’OPAC può verificare le dichiarazioni concernenti la produzione di composti
+<sup>2</sup> L’OPAC può verificare le dichiarazioni concernenti la produzione di composti chimici della tabella 1 anche mediante un’apposita strumentazione installata in loco.
 
-chimici della tabella 1 anche mediante un’apposita strumentazione installata in loco.
-Art. 36
+###### Art. 36 Svolgimento delle ispezioni
 
-Svolgimento delle ispezioni
+<sup>1</sup> Le ispezioni sono svolte da rappresentanti della OPAC (squadra ispettiva).
 
-1 Le ispezioni sono svolte da rappresentanti della OPAC (squadra ispettiva).
-2 La
+<sup>2</sup> La squadra ispettiva è coadiuvata da personale dell’Autorità nazionale CAC (gruppo d’accompagnamento). Il gruppo d’accompagnamento opera in stretta collaborazione con i rappresentanti del sito d’impianti.
 
-squadra ispettiva è coadiuvata da personale dell’Autorità nazionale CAC
-(gruppo d’accompagnamento). Il gruppo d’accompagnamento opera in stretta collaborazione con i rappresentanti del sito d’impianti.
+<sup>3</sup> Il gruppo d’accompagnamento è diretto dalla SECO. Le ispezioni a unità militari sono dirette dallo Stato maggiore dell’esercito. Il potere decisionale spetta alla direzione del gruppo d’accompagnamento.
 
-3 Il gruppo d’accompagnamento è diretto dalla SECO. Le ispezioni a unità militari
-sono dirette dallo Stato maggiore dell’esercito. Il potere decisionale spetta alla direzione del gruppo d’accompagnamento.
-4 La direzione del gruppo d’accompagnamento prende i provvedimenti necessari ai
+<sup>4</sup> La direzione del gruppo d’accompagnamento prende i provvedimenti necessari ai fini dello svolgimento dell’ispezione e provvede alla tutela di interessi legittimi.
 
-fini dello svolgimento dell’ispezione e provvede alla tutela di interessi legittimi.
-Art. 37
+###### Art. 37 Compiti del gruppo d’accompagnamento
 
-Compiti del gruppo d’accompagnamento
+<sup>1</sup>
 
-1 Il gruppo di accompagnamento svolge, tra gli altri, i compiti seguenti:
+Il gruppo di accompagnamento svolge, tra gli altri, i compiti seguenti:
 
-14
+- a. provvede affinché al settore ispezionato siano arrecati soltanto i disagi inevitabili ai fini dell’ispezione;
+- b. provvede alla tutela di dati e impianti confidenziali;
+- c. provvede alla classificazione delle informazioni accessibili;
+- d. decide d’intesa con i rappresentanti del sito d’impianti quali informazioni confidenziali debbano essere accessibili alla squadra ispettiva;
+- e. provvede, dietro richiesta dei rappresentanti del sito d’impianti, affinché nel rapporto non vengano menzionate informazioni confidenziali;
+- f. definisce in collaborazione con la squadra ispettiva procedure e modalità operative volte alla tutela di parti di unità e oggetti sensibili;
+- g. decide in merito ai ricorsi e alle eventuali misure che ne derivano;
+- h. riceve il rapporto con le constatazioni provvisorie della squadra ispettiva e provvede affinché questo sia a disposizione dei rappresentanti del sito d’impianti.
 
-a.
+<sup>2</sup> In materia di responsabilità per danni riconducibili ad un comportamento illecito da parte di rappresentanti della Confederazione in seno al gruppo d’accompagnamento, si applica la legge del 14 marzo 1958[^25] sulla responsabilità.
 
-provvede affinché al settore ispezionato siano arrecati soltanto i disagi inevitabili ai fini dell’ispezione;
+###### Art. 38 Accordi d’ispezione
 
-b.
+<sup>1</sup> La direzione del gruppo d’accompagnamento stipula accordi concernenti ispezioni ricorrenti delle unità in cui sono prodotti composti chimici della tabella 1.
 
-provvede alla tutela di dati e impianti confidenziali;
+<sup>2</sup> Prima della stipulazione dell’accordo consulta un rappresentante del sito d’impianti.
 
-c.
+###### Art. 39 Annuncio di ispezioni e obbligo di cooperazione
 
-provvede alla classificazione delle informazioni accessibili;
+<sup>1</sup> Quando l’OPAC annuncia un’ispezione, la direzione del gruppo d’accompagnamento informa senza indugio i responsabili del sito d’impianti. Comunica i tempi e i luoghi dell’ispezione, la composizione della squadra ispettiva nonché i nomi dei membri del gruppo d’accompagnamento.
 
-d.
+<sup>2</sup>
 
-decide d’intesa con i rappresentanti del sito d’impianti quali informazioni
-confidenziali debbano essere accessibili alla squadra ispettiva;
+In caso di ispezione i rappresentanti del sito d’impianti sono tenuti a cooperare, provvedendo in particolare a:
 
-e.
+- a. designare una persona autorizzata a impartire le istruzioni interne necessarie per lo svolgimento dell’ispezione e dotata di facoltà decisionali;
+- b. informare la squadra ispettiva sul sito d’impianti interessato, sulle attività che vi si svolgono, sulle misure di sicurezza necessarie ai fini dell’ispezione nonché sui pertinenti aspetti amministrativi e logistici;
+- c. mettere a disposizione della squadra ispettiva e del gruppo d’accompagnamento installazioni di telecomunicazione, locali di lavoro dotati di corrente elettrica e mezzi di trasporto da utilizzare all’interno del sito d’impianti, se ciò è necessario ai fini di un regolare svolgimento dell’ispezione;
+- d. garantire l’assistenza necessaria all’adempimento del mandato ispettivo;
+- e. su richiesta della squadra ispettiva, prelevare campioni e fotografare oggetti o edifici all’interno del sito d’impianti, o assistere il gruppo d’accompagnamento nello svolgimento di queste attività;
+- f. su richiesta della squadra ispettiva e in presenza di quest’ultima, effettuare analisi o prestare assistenza in relazione a tale attività, se ciò è necessario per lo svolgimento dell’ispezione e non vi si oppongono considerazioni di sicurezza;
+- g. dimostrare alla squadra ispettiva, esibendo la documentazione necessaria o in altro modo, che le parti e gli oggetti del sito d’impianti ai quali è stato negato l’accesso nel corso dell’ispezione o dell’inchiesta non sono stati e non sono impiegati per scopi vietati ai sensi della CAC[^26];
+- h. contribuire alla verifica di quanto accertato in via provvisoria dall’ispezione e al chiarimento di eventuali dubbi;
+- i. fornire alle autorità federali le informazioni necessarie alla definizione e alla stipulazione di accordi d’ispezione.
 
-provvede, dietro richiesta dei rappresentanti del sito d’impianti, affinché nel
-rapporto non vengano menzionate informazioni confidenziali;
+<sup>3</sup> I rappresentanti del complesso industriale assumono i costi loro derivanti dallo svolgimento dell’ispezione. Possono chiedere un rimborso all’OPAC. La domanda va inoltrata alla SECO.
 
-f.
+<sup>4</sup> Se nel quadro di ispezioni i rappresentanti del sito d’impianti subiscono danni provocati da terzi, la Confederazione, nei limiti delle sue competenze legali, li assiste nell’attuazione delle loro pretese giuridiche.
 
-definisce in collaborazione con la squadra ispettiva procedure e modalità
-operative volte alla tutela di parti di unità e oggetti sensibili;
+###### Art. 40 Prerogative in materia d’ispezione
 
-g.
+<sup>1</sup>
 
-decide in merito ai ricorsi e alle eventuali misure che ne derivano;
+Se necessario ai fini dello svolgimento delle ispezioni ai sensi degli articoli VI e IX CAC[^27], la squadra ispettiva è in particolare autorizzata a:
 
-h.
+- a. accedere a terreni e locali e ispezionarli durante gli orari d’esercizio e di lavoro usuali;
+- b. utilizzare un’attrezzatura approvata ai sensi della CAC tenuto conto delle prescrizioni di sicurezza vigenti nell’unità;
+- c. intervistare il personale;
+- d. esaminare documenti, incartamenti e registrazioni;;
+- e. prelevare campioni, previo accordo del rappresentante del complesso industriale o della direzione del gruppo d’accompagnamento;
+- f. analizzare all’interno del complesso industriale i campioni mediante l’attrezzatura approvata oppure farli analizzare da un laboratorio designato dall’OPAC;
+- g. installare in unità in cui sono prodotti composti chimici della tabella 1 strumentazione per la sorveglianza continua, se ciò non ostacola il funzionamento delle unità interessate, e depositarvi fotografie, piani e altri documenti.
 
-riceve il rapporto con le constatazioni provvisorie della squadra ispettiva e
-provvede affinché questo sia a disposizione dei rappresentanti del sito
-d’impianti.
+<sup>2</sup>
 
-O sul controllo dei composti chimici
+Se necessario ai fini dello svolgimento delle ispezioni ai sensi dell’articolo IX CAC, la squadra ispettiva è inoltre autorizzata in particolare a:
 
-946.202.21
+- a. accedere a terreni e locali e ispezionarli anche al di fuori degli orari d’esercizio e di lavoro usuali;
+- b. richiedere dati relativi a tutti i movimenti di veicoli del complesso industriale adibiti a trasporto via terra, acqua o aria;
+- c. sorvegliare e ispezionare i veicoli di trasporto che lasciano il complesso industriale, eccettuate le automobili private.
 
-2 In materia di responsabilità per danni riconducibili ad un comportamento illecito
+# Capitolo 7: Disposizioni penali
 
-da parte di rappresentanti della Confederazione in seno al gruppo d’accompagnamento, si applica la legge del 14 marzo 195825 sulla responsabilità.
-Art. 38
+###### Art. 41
 
-Accordi d’ispezione
+Secondo l’articolo 15 della legge del 13 dicembre 1996 sul controllo dei beni a duplice impiego, è punito con la multa fino a 100 000 franchi chiunque:
 
-1 La direzione del gruppo d’accompagnamento stipula accordi concernenti ispezioni
+- a intenzionalmente o per negligenza trasgredisce gli obblighi di dichiarazione di cui agli articoli 3, 25, 26, 28 e 30–34;
+- b. impedisce le ispezioni di cui all’articolo 35 o si rifiuta di adempiere agli obblighi di cooperazione di cui all’articolo 39 in occasione di dette ispezioni.
 
-ricorrenti delle unità in cui sono prodotti composti chimici della tabella 1.
-2 Prima della stipulazione dell’accordo consulta un rappresentante del sito d’im-
+# Capitolo 8: Disposizioni finali
 
-pianti.
-Art. 39
+###### Art. 42 Diritto previgente: abrogazione
 
-Annuncio di ispezioni e obbligo di cooperazione
+L’ordinanza del 17 ottobre 2007[^28] sul controllo dei prodotti chimici è abrogata.
 
-1 Quando l’OPAC annuncia un’ispezione, la direzione del gruppo d’accompagna-
-
-mento informa senza indugio i responsabili del sito d’impianti. Comunica i tempi e i
-luoghi dell’ispezione, la composizione della squadra ispettiva nonché i nomi dei
-membri del gruppo d’accompagnamento.
-2 In caso di ispezione i rappresentanti del sito d’impianti sono tenuti a cooperare,
-
-provvedendo in particolare a:
-
-25
-26
-
-a.
-
-designare una persona autorizzata a impartire le istruzioni interne necessarie
-per lo svolgimento dell’ispezione e dotata di facoltà decisionali;
-
-b.
-
-informare la squadra ispettiva sul sito d’impianti interessato, sulle attività
-che vi si svolgono, sulle misure di sicurezza necessarie ai fini dell’ispezione
-nonché sui pertinenti aspetti amministrativi e logistici;
-
-c.
-
-mettere a disposizione della squadra ispettiva e del gruppo d’accompagnamento installazioni di telecomunicazione, locali di lavoro dotati di corrente
-elettrica e mezzi di trasporto da utilizzare all’interno del sito d’impianti, se
-ciò è necessario ai fini di un regolare svolgimento dell’ispezione;
-
-d.
-
-garantire l’assistenza necessaria all’adempimento del mandato ispettivo;
-
-e.
-
-su richiesta della squadra ispettiva, prelevare campioni e fotografare oggetti
-o edifici all’interno del sito d’impianti, o assistere il gruppo d’accompagnamento nello svolgimento di queste attività;
-
-f.
-
-su richiesta della squadra ispettiva e in presenza di quest’ultima, effettuare
-analisi o prestare assistenza in relazione a tale attività, se ciò è necessario per
-lo svolgimento dell’ispezione e non vi si oppongono considerazioni di sicurezza;
-
-g.
-
-dimostrare alla squadra ispettiva, esibendo la documentazione necessaria o
-in altro modo, che le parti e gli oggetti del sito d’impianti ai quali è stato negato l’accesso nel corso dell’ispezione o dell’inchiesta non sono stati e non
-sono impiegati per scopi vietati ai sensi della CAC26;
-
-RS 170.32
-RS 0.515.08
-
-15
-
-946.202.21
-
-Commercio con l’estero
-
-h.
-
-contribuire alla verifica di quanto accertato in via provvisoria dall’ispezione
-e al chiarimento di eventuali dubbi;
-
-i.
-
-fornire alle autorità federali le informazioni necessarie alla definizione e alla
-stipulazione di accordi d’ispezione.
-
-3 I rappresentanti del complesso industriale assumono i costi loro derivanti dallo
-
-svolgimento dell’ispezione. Possono chiedere un rimborso all’OPAC. La domanda
-va inoltrata alla SECO.
-4 Se nel quadro di ispezioni i rappresentanti del sito d’impianti subiscono danni
-
-provocati da terzi, la Confederazione, nei limiti delle sue competenze legali, li
-assiste nell’attuazione delle loro pretese giuridiche.
-Art. 40
-
-Prerogative in materia d’ispezione
-
-1 Se necessario ai fini dello svolgimento delle ispezioni ai sensi degli articoli VI e IX
-
-CAC27, la squadra ispettiva è in particolare autorizzata a:
-a.
-
-accedere a terreni e locali e ispezionarli durante gli orari d’esercizio e di
-lavoro usuali;
-
-b.
-
-utilizzare un’attrezzatura approvata ai sensi della CAC tenuto conto delle
-prescrizioni di sicurezza vigenti nell’unità;
-
-c.
-
-intervistare il personale;
-
-d.
-
-esaminare documenti, incartamenti e registrazioni;;
-
-e.
-
-prelevare campioni, previo accordo del rappresentante del complesso industriale o della direzione del gruppo d’accompagnamento;
-
-f.
-
-analizzare all’interno del complesso industriale i campioni mediante l’attrezzatura approvata oppure farli analizzare da un laboratorio designato
-dall’OPAC;
-
-g.
-
-installare in unità in cui sono prodotti composti chimici della tabella 1 strumentazione per la sorveglianza continua, se ciò non ostacola il funzionamento delle unità interessate, e depositarvi fotografie, piani e altri documenti.
-
-2 Se necessario ai fini dello svolgimento delle ispezioni ai sensi dell’articolo IX
-
-CAC, la squadra ispettiva è inoltre autorizzata in particolare a:
-
-27
-
-16
-
-a.
-
-accedere a terreni e locali e ispezionarli anche al di fuori degli orari d’esercizio e di lavoro usuali;
-
-b.
-
-richiedere dati relativi a tutti i movimenti di veicoli del complesso industriale adibiti a trasporto via terra, acqua o aria;
-
-c.
-
-sorvegliare e ispezionare i veicoli di trasporto che lasciano il complesso
-industriale, eccettuate le automobili private.
-
-RS 0.515.08
-
-O sul controllo dei composti chimici
-
-946.202.21
-
-Capitolo 7: Disposizioni penali
-Art. 41
-Secondo l’articolo 15 della legge del 13 dicembre 1996 sul controllo dei beni a
-duplice impiego, è punito con la multa fino a 100 000 franchi chiunque:
-a
-
-intenzionalmente o per negligenza trasgredisce gli obblighi di dichiarazione
-di cui agli articoli 3, 25, 26, 28 e 30–34;
-
-b.
-
-impedisce le ispezioni di cui all’articolo 35 o si rifiuta di adempiere agli obblighi di cooperazione di cui all’articolo 39 in occasione di dette ispezioni.
-
-Capitolo 8: Disposizioni finali
-Art. 42
-
-Diritto previgente: abrogazione
-
-L’ordinanza del 17 ottobre 200728 sul controllo dei prodotti chimici è abrogata.
-Art. 43
-
-Entrata in vigore
+###### Art. 43 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 2013.
 
-28
-
-[RU 2007 5057, 2009 6937 all. 4 n. II 23]
-
-17
-
-946.202.21
-
-Commercio con l’estero
-
 Allegato
+
 (art. 1 cpv. 2 e 3)
 
-Tabelle dei composti chimici29
-(cfr. anche il numero di controllo 1C350 dell’allegato 2 parte 2 dell’ordinanza del 25
-giugno 199730 sul controllo dei beni a duplice impiego)
-Tabella 1A Composti chimici tossici
-
-1.
-
-N. CAS
-
-Alchile (Me, Et, n-Pr o i-Pr) fosfonofluoridati di O-alchile
-( C10, compreso il cicloalchile)
-Ad es. Sarin: metilfosfonofluoridato di O-isopropile
-Soman: metilfosfonofluoridato di O-pinacolile
-
-107-44-8
-96-64-0
-
-2.
-
-N, N-dialchile (Me, Et, n-Pr o i-Pr) fosforamidocianidati di
-O-alchile ( C10, compreso il cicloalchile)
-Ad es. Tabun: N, N-dimetilfosforamidocianidati di O-etile
-
-77-81-6
-
-3.
-
-Alchile (Me, Et, n-Pr o i-Pr) fosfonotiolati di O-alchile (H o
- C10, compreso il cicloalchile) e di S-2-dialchile (Me, Et, nPr o i-Pr) amminoetile (Me, Et, n-Pr o i-Pr) e sali alchilati o
-protonati corrispondenti
-Ad es. VX: metilfosfonotiolati di O-etile e di S-2-diisopropilamminoetile
-
-50782-69-9
-
-4.
-
-Iprite allo zolfo:
-Solfuro di 2-cloroetile e di clorometile
-Iprite: solfuro di bis-(2-cloroetile)
-Bis (2-cloretiltio) metano
-Sesquiprite (Q): 1,2-bis (2-cloretiltio) etano
-1,3-bis-(2-cloretiltio)-n-propano
-1,4-bis-(2-cloretiltio)-n-butano
-1,5-bis-(2-cloretiltio)-n-pentano
-Ossido di bis (2-cloroetiltiometile)
-Iprite-O: ossido di bis (2-cloroetiltioetile)
-
-2625-76-5
-505-60-2
-63869-13-6
-3563-36-8
-63905-10-2
-142868-93-7
-142868-94-8
-63918-90-1
-63918-89-8
-
-Lewisiti:
-Lewisite 1: 2-clorovinildicloroarsina
-Lewisite 2: bis (2-chlorovinil) cloroarsina
-Lewisite 3: tris (2-clorvinil) arsina
-
-541-25-3
-40334-69-8
-40334-70-1
-
-5.
-
-6.
-
-29
-
-30
-
-18
-
-Ipriti all’azoto:
-HN1: bis (2-cloroetil) etilammina
-HN1: bis (2-cloroetil) metilammina
-
-538-07-8
-51-75-2
-
-Determinanti per i controlli sono le denominazioni die composti chimici. Un composto
-non può essere identificato unicamente alla luce del numero CAS. Diverse iscrizioni nelle
-tabelle si riferiscono a «categorie» comprendenti centinaia di sostanze simili sotto il profilo della struttura.
-RS 946.202.1
-
-O sul controllo dei composti chimici
-
-Tabella 1A Composti chimici tossici
-
-HN3: tris (2-cloroetil) ammina
-
-946.202.21
-
-N. CAS
-
-555-77-1
-
-7.
-
-Saxitossina
-
-35523-89-8
-
-8.
-
-Ricina
-
-9009-86-3
-
-Tabella 1B Precursori
-
-N. CAS
-
-9.
-
-Difluoruri di alchile (Me, Et, n-Pr o i-Pr) fosfonile
-Ad es. DF: difluoruro di metilfosfonile
-
-676-99-3
-
-10.
-
-Alchile (Me, Et, n-Pr o i-Pr) fosfoniti di O-alchile (H o  C10,
-compreso il cicloalchile) e di O-2-dialchile (Me, Et, n-Pr o iPr) amminoetile e sali alchilati o protonati corrispondenti
-Ad es. QL: metilfosfonite di O-etile e di O-2-diisopro57856-11-8
-pilamminoetile
-
-11.
-
-Cloro Sarin:
-metilfosfonocloridato di O-isopropile
-
-1445-76-7
-
-12.
-
-Cloro Soman:
-metilfosfonocloridato di O-pinacolile
-
-7040-57-5
-
-Tabella 2A Composti chimici tossici
-
-N. CAS
-
-1.
-
-Amitono: fosforotioato di O,O-dietile e di S-[2(dietilammino) etile] e sali alchilati o protonati corrispondenti
-
-78-53-5
-
-2.
-
-PFIB: 1,1,3,3,3-pentafluoro-2-(triflurometil)-1-propene
-
-382-21-8
-
-3.
-
-BZ: benzilato di 3-chinuclidinile*
-
-6581-06-2
-
-Tabella 2B Precursori
-
-4.
-
-Composti chimici, tranne quelli che figurano nella tabella 1,
-contenenti un atomo di fosforo legato a un gruppo metile,
-etile o propile (normale o iso), ma non ad altri atomi di carbonio
-Ad es. Dicloruro di metilfosfonile
-Metilfosfonato di dimetile
-Eccezione: Fonofos: etilditiofosfonato di O-etile e di S-fenile
-
-5.
-
-Dialogenuri N,N-dialchil (Me, Et, n-Pr o i-Pr)-fosforamidici
-
-6.
-
-N, N-dialchil (Me, Et, n-Pr o i-Pr)-fosforamidati di dialchile
-(Me, Et, n-Pr o i-Pr)
-
-7.
-
-Tricloruro di arsenico
-
-8.
-
-Acido 2,2-difenil-2-idrossiacetico
-
-N. CAS
-
-676-97-1
-756-79-6
-944-22-9
-
-7784-34-1
-76-93-7
-19
-
-946.202.21
-
-Commercio con l’estero
-
-Tabella 2B Precursori
-
-9.
-
-Chinuclidin-3-olo
-
-10.
-
-Cloruri di N, N-2-dialchil (Me, Et, n-Pr o i-Pr) amminoetile e
-sali protonati corrispondenti
-
-11.
-
-N, N-2-dialchil (Me, Et, n-Pr o i-Pr) amminoetanolo e i sali
-protonati corrispondenti
-Eccezioni:
-N, N-dimetilamminoetanolo e sali protonati corrispondenti
-N, N-dietilamminoetanolo e sali protonati corrispondenti
-
-N. CAS
-
-1619-34-7
-
-108-01-0
-100-37-8
-
-12.
-
-N, N-2-dialchil (Me, Et, n-PR o i-Pr) amminoetantiolo e sali
-protonati corrispondenti
-
-13.
-
-Tiodiglicole: solfuro di bis (2-idrossietile)
-
-111-48-8
-
-14.
-
-Alcol pinacolilico: 3,3-dimetilbutan-2-olo
-
-464-07-3
-
-Tabella 3A Composti chimici tossici
-
-1.
-
-N. CAS
-
-Fosgene: dicloruro di carbonile
-
-75-44-5
-
-2.
-
-Cloruro di cianogeno
-
-506-77-4
-
-3.
-
-Acido cianidrico
-
-74-90-8
-
-4.
-
-Cloropicrina: tricloronitrometano
-
-76-06-2
-
-Tabella 3B Precursori
-
-5.
-
-Ossicloruro di fosforo
-
-N. CAS
-
-10025-87-3
-
-6.
-
-Tricloruro di fosforo
-
-7719-12-2
-
-7.
-
-Pentacloruro di fosforo
-
-10026-13-8
-
-8.
-
-Fosfito di trimetile
-
-121-45-9
-
-9.
-
-Fosfito di trietile
-
-122-52-1
-
-10.
-
-Fosfito di dimetile
-
-868-85-9
-
-11.
-
-Fosfito di dietile
-
-762-04-9
-
-12.
-
-Monocloruro di zolfo
-
-10025-67-9
-
-13.
-
-Dicloruro di zolfo
-
-10545-99-0
-
-14.
-
-Cloruro di tionile
-
-7719-09-7
-
-15.
-
-Etildietanolammina
-
-139-87-7
-
-16.
-
-Metildietanolammina
-
-105-59-9
-
-17.
-
-Trietanolammina
-
-102-71-6
-
-20
+# Tabelle dei composti chimici[^29]
+
+(cfr. anche il numero di controllo 1C350 dell’allegato 2 parte 2 dell’ordinanza del 3 giugno 2016<sup>[^30]</sup> sul controllo dei beni a duplice impiego)
+
+| Tabella 1A | Composti chimici tossici | N. CAS |
+|---|---|---|
+| 1. | Alchile (Me, Et, n-Pr o i-Pr) fosfonofluoridati di O-alchile (≤ C<sub>10</sub>, compreso il cicloalchile) |  |
+|  | Ad es. Sarin: metilfosfonofluoridato di O-isopropile | 107-44-8 |
+|  | Soman: metilfosfonofluoridato di O-pinacolile | 96-64-0 |
+| 2. | N, N-dialchile (Me, Et, n-Pr o i-Pr) fosforamidocianidati di O-alchile (≤ C<sub>10</sub>, compreso il cicloalchile) |  |
+|  | Ad es. Tabun: N, N-dimetilfosforamidocianidati di O-etile | 77-81-6 |
+| 3. | Alchile (Me, Et, n-Pr o i-Pr) fosfonotiolati di O-alchile (H o ≤ C<sub>10</sub>, compreso il cicloalchile) e di S-2-dialchile (Me, Et, n-Pr o i-Pr) amminoetile (Me, Et, n-Pr o i-Pr) e sali alchilati o protonati corrispondenti |  |
+|  | Ad es. VX: metilfosfonotiolati di O-etile e di S-2-diisopropilamminoetile | <br>50782-69-9 |
+| 4. | Iprite allo zolfo: |  |
+|  | Solfuro di 2-cloroetile e di clorometile | 2625-76-5 |
+|  | Iprite: solfuro di bis-(2-cloroetile) | 505-60-2 |
+|  | Bis (2-cloretiltio) metano | 63869-13-6 |
+|  | Sesquiprite (Q): 1,2-bis (2-cloretiltio) etano | 3563-36-8 |
+|  | 1,3-bis-(2-cloretiltio)-n-propano | 63905-10-2 |
+|  | 1,4-bis-(2-cloretiltio)-n-butano | 142868-93-7 |
+|  | 1,5-bis-(2-cloretiltio)-n-pentano | 142868-94-8 |
+|  | Ossido di bis (2-cloroetiltiometile) | 63918-90-1 |
+|  | Iprite-O: ossido di bis (2-cloroetiltioetile) | 63918-89-8 |
+| 5. | Lewisiti: |  |
+|  | Lewisite 1: 2-clorovinildicloroarsina | 541-25-3 |
+|  | Lewisite 2: bis (2-chlorovinil) cloroarsina | 40334-69-8 |
+|  | Lewisite 3: tris (2-clorvinil) arsina | 40334-70-1 |
+| 6. | Ipriti all’azoto: |  |
+|  | HN1: bis (2-cloroetil) etilammina | 538-07-8 |
+|  | HN1: bis (2-cloroetil) metilammina | 51-75-2 |
+|  | HN3: tris (2-cloroetil) ammina | 555-77-1 |
+| 7. | Saxitossina | 35523-89-8 |
+| 8. | Ricina | 9009-86-3 |
+| 13. | Р-alchil (H o ≤C10, incl. cicloalchil) N-(1-(dialchil(≤C10, incl. cicloalchil)ammino))alchilidene(H o ≤C10, incl. cicloalchil) fluoruri fosfonammidici e sali alchilati o protonati corrispondenti Ad es. |  |
+|  | N-(1-(di-n-decilammino)-n-decilidene)-P-decilfosfonammidofluoruro | 2387495-99-8 |
+|  | Metil-(1-(dietilammino)etilidene)fosfonammidofluoruro | 2387496-12-8 |
+| 14. | O-alchil (H o ≤C10, incl. cicloalchil) N-(1-(dialchil(≤C10, incl. cicloalchil)ammino)) alchilidene (H o ≤C10, incl. cicloalchil) fosforammidofluoruri e sali alchilati o protonati corrispondenti Ad es. |  |
+|  | O-n-decil N-(1-(di-n-decilammino)-n-decilidene)fosforammidofluoruro | 2387496-00-4 |
+|  | Metil (1-(dietilammino)etilidene)fosforammidofluoruro | 2387496-04-8 |
+|  | Etil (1-(dietilammino)etilidene)fosforammidofluoruro | 2387496-06-0 |
+| 15. | Metil-(bis(dietilammino)metilene)fosfonammidofluoruro | 2387496-14-0 |
+| 16. | Carbammati (quaternari e bisquaternari di dimetilcarbamoilossipiridine) Quaternari di dimetilcarbamoilossipiridine: 1-[N,N-dialchil(≤C10)-N-(n-(idrossi, ciano, acetossi)alchil(≤C10)) ammonio]-n-[N-(3-dimetilcarbamossia-α-picolinil)-N,N-dialchil(≤C10) ammonio]decano dibromuro (n=1-8) Ad es. |  |
+|  | 1-[N,N-dimetil-N-(2-idrossi)etilammonio]-10-[N-(3-dimetilcarbamossi-α-picolinil)-N,N-dimetilammonio]decano dibromuro | 77104-62-2 |
+|  | Bisquaternari di dimetilcarbamoilossipiridine:1,n-Bis[N-(3-dimetilcarbamossi-α-picolil)-N,N-dialchil(≤C10) ammonio]-alcano-(2,(n-1)-dione) dibromuro (n=2-12) Ad es. 1,10-Bis[N-(3-dimetilcarbamossi-α-picolil)-N-etil-N-metilammonio]decano-2,9-dione dibromuro | 77104-00-8 |
+
+| Tabella 1B | Precursori | N. CAS |
+|---|---|---|
+| 9. | Difluoruri di alchile (Me, Et, n-Pr o i-Pr) fosfonile |  |
+|  | Ad es. DF: difluoruro di metilfosfonile | 676-99-3 |
+| 10. | Alchile (Me, Et, n-Pr o i-Pr) fosfoniti di O-alchile (H o ≤ C<sub>10</sub>, compreso il cicloalchile) e di O-2-dialchile (Me, Et, n-Pr o i-Pr) amminoetile e sali alchilati o protonati corrispondenti |  |
+|  | Ad es. QL: metilfosfonite di O-etile e di O-2-diisopropilamminoetile | 57856-11-8 |
+| 11. | Cloro Sarin: |  |
+|  | metilfosfonocloridato di O-isopropile | 1445-76-7 |
+| 12. | Cloro Soman: |  |
+|  | metilfosfonocloridato di O-pinacolile | 7040-57-5 |
+
+| Tabella 2A | Composti chimici tossici | N. CAS |
+|---|---|---|
+| 1. | Amitono: fosforotioato di O,O-dietile e di S-[2-(dietilammino) etile] e sali alchilati o protonati corrispondenti | 78-53-5 |
+| 2. | PFIB: 1,1,3,3,3-pentafluoro-2-(triflurometil)-1-propene | 382-21-8 |
+| 3. | BZ: benzilato di 3-chinuclidinile* | 6581-06-2 |
+
+| Tabella 2B | Precursori | N. CAS |
+|---|---|---|
+| 4. | Composti chimici, tranne quelli che figurano nella tabella 1, contenenti un atomo di fosforo legato a un gruppo metile, etile o propile (normale o iso), ma non ad altri atomi di carbonio |  |
+|  | Ad es. Dicloruro di metilfosfonile | 676-97-1 |
+|  | Metilfosfonato di dimetile | 756-79-6 |
+|  | *Eccezione:* Fonofos: etilditiofosfonato di O-etile e di S-fenile | 944-22-9 |
+| 5. | Dialogenuri N,N-dialchil (Me, Et, n-Pr o i-Pr)-fosforamidici |  |
+| 6. | N, N-dialchil (Me, Et, n-Pr o i-Pr)-fosforamidati di dialchile (Me, Et, n-Pr o i-Pr) |  |
+| 7. | Tricloruro di arsenico | 7784-34-1 |
+| 8. | Acido 2,2-difenil-2-idrossiacetico | 76-93-7 |
+| 9. | Chinuclidin-3-olo | 1619-34-7 |
+| 10. | Cloruri di N, N-2-dialchil (Me, Et, n-Pr o i-Pr) amminoetile e sali protonati corrispondenti |  |
+| 11. | N, N-2-dialchil (Me, Et, n-Pr o i-Pr) amminoetanolo e i sali protonati corrispondenti |  |
+|  | *Eccezioni*: |  |
+|  | N, N-dimetilamminoetanolo e sali protonati corrispondenti | 108-01-0 |
+|  | N, N-dietilamminoetanolo e sali protonati corrispondenti | 100-37-8 |
+| 12. | N, N-2-dialchil (Me, Et, n-PR o i-Pr) amminoetantiolo e sali protonati corrispondenti |  |
+| 13. | Tiodiglicole: solfuro di bis (2-idrossietile) | 111-48-8 |
+| 14. | Alcol pinacolilico: 3,3-dimetilbutan-2-olo | 464-07-3 |
+
+| Tabella 3A | Composti chimici tossici | N. CAS |
+|---|---|---|
+| 1. | Fosgene: dicloruro di carbonile | 75-44-5 |
+| 2. | Cloruro di cianogeno | 506-77-4 |
+| 3. | Acido cianidrico | 74-90-8 |
+| 4. | Cloropicrina: tricloronitrometano | 76-06-2 |
+
+| Tabella 3B | Precursori | N. CAS |
+|---|---|---|
+| 5. | Ossicloruro di fosforo | 10025-87-3 |
+| 6. | Tricloruro di fosforo | 7719-12-2 |
+| 7. | Pentacloruro di fosforo | 10026-13-8 |
+| 8. | Fosfito di trimetile | 121-45-9 |
+| 9. | Fosfito di trietile | 122-52-1 |
+| 10. | Fosfito di dimetile | 868-85-9 |
+| 11. | Fosfito di dietile | 762-04-9 |
+| 12. | Monocloruro di zolfo | 10025-67-9 |
+| 13. | Dicloruro di zolfo | 10545-99-0 |
+| 14. | Cloruro di tionile | 7719-09-7 |
+| 15. | Etildietanolammina | 139-87-7 |
+| 16. | Metildietanolammina | 105-59-9 |
+| 17. | Trietanolammina | 102-71-6 |
+
+[^1]: RS 946.202
+[^2]: RS 0.515.08
+[^3]: RS 0.515.08
+[^4]: Nuovo testo giusta l’all. 8 n. 3 dell’O del 3 giu. 2016 sul controllo dei beni a duplice impiego, in vigore dal 1° lug. 2016 (RU 2016 2195).
+[^5]: RS 0.515.08
+[^6]: RS 0.515.08
+[^7]: www.opcw.org
+[^8]: Introdotto dal n. I dell’O del 28 gen. 2015, in vigore il 1° mar. 2015 (RU 2015 517).
+[^9]: Si tratta del numero di identificazione delle sostanze stabilito dal Chemical Abstract Service (www.cas.org).
+[^10]: Abrogato dal n. I dell’O del 28 gen. 2015, con effetto dal 1° mar. 2015 (RU 2015 517).
+[^11]: Nuovo testo giusta il n. I dell’O del 28 gen. 2015, in vigore il 1° mar. 2015 (RU 2015 517).
+[^12]: RS 0.515.08
+[^13]: Introdotta dal n. I dell’O del 28 gen. 2015, in vigore il 1° mar. 2015 (RU 2015 517).
+[^14]: Abrogato dal n. I dell’O del 28 gen. 2015, con effetto dal 1° mar. 2015 (RU 2015 517).
+[^15]: RS 632.10, allegato
+[^16]: Nuovo testo giusta l’all. 3 n. 15 dell’O del 10 giu. 2016 concernente la modifica della tariffa doganale, in vigore dal 1° gen. 2017 (RU 2016 2445).
+[^17]: RS 0.515.08
+[^18]: Nuovo testo giusta il n. I dell’O del 28 gen. 2015, in vigore il 1° mar. 2015 (RU 2015 517).
+[^19]: RS 0.515.08
+[^20]: RS 514.51
+[^21]: RS 732.1
+[^22]: RS 946.201
+[^23]: Nuovo testo giusta l’all. 8 n. 3 dell’O del 3 giu. 2016 sul controllo dei beni a duplice impiego, in vigore dal 1° lug. 2016 (RU 2016 2195).
+[^24]: RS 0.515.08
+[^25]: RS 170.32
+[^26]: RS 0.515.08
+[^27]: RS 0.515.08
+[^28]: [RU 2007 5057, 2009 6937 all. 4 n. II 23]
+[^29]: Determinanti per i controlli sono le denominazioni dei composti chimici. Un composto non può essere identificato unicamente alla luce del numero CAS. Diverse iscrizioni nelle tabelle si riferiscono a «categorie» comprendenti centinaia di sostanze simili sotto il profilo della struttura.
+[^30]: RS 946.202.1
