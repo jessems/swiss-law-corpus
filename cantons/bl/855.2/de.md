@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "855.2"
 title: "Interkantonale Vereinbarung für soziale Einrichtungen"
 lang: "de"
-version: "2008-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/855.2/versions/3111/show_as_json"
+version: "2020-06-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/855.2/versions/4314/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3403"
 format: "lexwork"
 ---
@@ -15,16 +15,15 @@ Interkantonale Vereinbarung<br>für soziale Einrichtungen
 
 (IVSE)
 
-Vom 13.12.2002 (Stand 01.01.2008)
+Vom 13.12.2002 (Stand 01.06.2020)
 
 In Anbetracht dessen,
 
-- dass soziale Einrichtungen Kindern, Jugendlichen und Erwachsenen mit Wohnsitz in einem anderen Kanton offen stehen sollen
-- dass die hierfür nötige Angebotsoffenheit nur spielen kann, wenn die Kostenübernahme zwischen den Kantonen auf der Grundlage einheitlicher Berechnungsmethoden gesichert ist
+- dass soziale Einrichtungen Kindern, Jugendlichen und Erwachsenen mit Wohnsitz in einem anderen Kanton offen stehen sollen,
+- dass die hierfür nötige Angebotsoffenheit nur spielen kann, wenn die Kostenübernahme zwischen den Kantonen auf der Grundlage einheitlicher Berechnungsmethoden gesichert ist,
+- dass eine enge interkantonale Zusammenarbeit im Bereiche der sozialen Einrichtungen anzustreben ist,
 
--dass eine enge interkantonale Zusammenarbeit im Bereiche der sozialen Einrichtungen anzustreben ist
-
-beschliessen die Kantone, gestützt auf den Vorschlag der Konferenz der kantonalen Sozialdirektoren (SODK) im Einvernehmen mit der Schweizerischen Konferenz der kantonalen Justiz- und Polizeidirektoren (KKJPD) und der Schweizerischen Konferenz der kantonalen Sanitätsdirektoren (SDK) folgende Vereinbarung:[^1]
+beschliessen die Kantone, gestützt auf den Vorschlag der Konferenz der kantonalen Sozialdirektoren (SODK) im Einvernehmen mit der Schweizerischen Konferenz der kantonalen Justiz- und Polizeidirektoren (KKJPD) und der Schweizerischen Konferenz der kantonalen Sanitätsdirektoren (SDK), folgende Vereinbarung:[^1]
 
 # 1 Grundlagen
 
@@ -42,7 +41,7 @@ beschliessen die Kantone, gestützt auf den Vorschlag der Konferenz der kantonal
 
 <sup>1</sup> Die IVSE bezieht sich auf Einrichtungen der folgenden Bereiche: \*
 
-- A Stationäre Einrichtungen, die gestützt auf eidgenössisches oder kantonales Recht Personen bis zum vollendeten 20. Altersjahr, längstens jedoch bis nach Abschluss der Erstausbildung beherbergen, sofern sie vor Erreichen der Volljährigkeit in eine Einrichtung eingetreten oder dort untergebracht worden sind. Im Fall von Massnahmen gemäss dem Bundesgesetz über das Jugendstrafrecht[^2] liegt die Altersgrenze unabhängig vom Eintrittsalter beim vollendeten 22. Altersjahr.
+- A \* Stationäre Einrichtungen, die gestützt auf eidgenössisches oder kantonales Recht Personen bis zum vollendeten 20. Altersjahr, längstens jedoch bis nach Abschluss der Erstausbildung beherbergen, sofern sie vor Erreichen der Volljährigkeit in eine Einrichtung eingetreten oder dort untergebracht worden sind. Im Fall von Massnahmen gemäss dem Bundesgesetz über das Jugendstrafrecht[^2] liegt die Altersgrenze unabhängig vom Eintrittsalter beim vollendeten 25. Altersjahr.
 - B Einrichtungen für erwachsene, invalide Personen oder Einheiten solcher Einrichtungen gemäss dem Bundesgesetz über die Institution zur Förderung der Eingliederung von invaliden Personen (IFEG)[^3]:
   -  Werkstätten, die dauernd intern oder an dezentral ausgelagerten Arbeitsplätzen invalide Personen beschäftigen, die unter üblichen Bedingungen keine Erwerbstätigkeit ausüben können;
   -  Wohnheime und andere betreute kollektive Wohnformen für invalide Personen;
@@ -87,6 +86,8 @@ beschliessen die Kantone, gestützt auf den Vorschlag der Konferenz der kantonal
 ###### Art. 5 Besondere Zuständigkeit \*
 
 <sup>1</sup> Der Aufenthalt in einer Einrichtung gemäss Art. 2 Abs. 1 Bereich B Bst. b bewirkt keine Änderung der bisherigen Zuständigkeit für das Leisten der Kostenübernahmegarantie.
+
+<sup>1<sup>bis</sup></sup> Begründet eine Person mit dem Aufenthalt oder während des Aufenthaltes in einer Einrichtung gemäss Art. 2 Abs. 1 Bereich A ihren zivilrechtlichen Wohnsitz am Standort der Einrichtung, ist der Kanton des letzten von den Eltern oder eines Elternteils abgeleiteten zivilrechtlichen Wohnsitzes für das Leisten der Kostenübernahmegarantie zuständig. \*
 
 <sup>2</sup> Für Vergütungen von Leistungen der externen Sonderschulung hat derjenige Kanton die Kostenübernahmegarantie zu leisten, in dem sich der Schüler oder die Schülerin aufhält.
 
@@ -385,7 +386,7 @@ beschliessen die Kantone, gestützt auf den Vorschlag der Konferenz der kantonal
 
 <sup>1</sup> Der Beitritt zu dieser Vereinbarung kann auf Beginn eines jeden Quartals erklärt werden.
 
-<sup>2</sup> Die schriftliche Beitrittserklärung muss dem Zentralsekretariat der SODK zu Handen des Vorstandes VK mindestens 30 Tage vor dem Beitrittstermin zugehen.
+<sup>2</sup> Die schriftliche Beitrittserklärung muss dem Zentralsekretariat der SODK zuhanden des Vorstandes VK mindestens 30 Tage vor dem Beitrittstermin zugehen.
 
 <sup>3</sup> In der Beitrittserklärung wird angegeben, für welche Bereiche gemäss Art. 2 der Beitritt erfolgt.
 
@@ -395,7 +396,7 @@ beschliessen die Kantone, gestützt auf den Vorschlag der Konferenz der kantonal
 
 ###### Art. 38
 
-<sup>1</sup> Die Kündigung der IVSE ist dem Zentralsekretariat SODK zu Handen des Vorstandes VK schriftlich einzureichen.
+<sup>1</sup> Die Kündigung der IVSE ist dem Zentralsekretariat SODK zuhanden des Vorstandes VK schriftlich einzureichen.
 
 <sup>2</sup> Der Austritt wird auf das Ende des dem Kündigungsschreiben folgenden Kalenderjahres rechtswirksam.
 
@@ -407,9 +408,17 @@ beschliessen die Kantone, gestützt auf den Vorschlag der Konferenz der kantonal
 
 ###### Art. 39 Inkrafttreten der IVSE vom 13. Dezember 2002
 
-<sup>1</sup> Sobald in drei Regionen mindestens je zwei Kantone mindestens zwei Bereichen beigetreten sind, bestellt die SODK die Organe. Der Vorstand VK legt anschliessend den Zeitpunkt für das Inkrafttreten fest und orientiert die Kantone und das Fürstentum Liechtenstein.
+<sup>1</sup> Sobald in 3 Regionen mindestens je 2 Kantone mindestens 2 Bereichen beigetreten sind, bestellt die SODK die Organe. Der Vorstand VK legt anschliessend den Zeitpunkt für das Inkrafttreten fest und orientiert die Kantone und das Fürstentum Liechtenstein.
 
-<sup>2</sup> Das Inkraftsetzen hat spätestens zwölf Monate nach Erreichen des Quorums zu erfolgen.[^6]
+<sup>2</sup> Das Inkraftsetzen hat spätestens 12 Monate nach Erreichen des Quorums zu erfolgen.[^6]
+
+###### Art. 39a \* Inkrafttreten der Teilrevision vom 23. November 2018
+
+<sup>1</sup> Die Teilrevision vom 23. November 2018 ist ab ihrem Inkrafttreten auf alle bestehenden und neuen Platzierungen anwendbar.
+
+<sup>2</sup> Sie tritt spätestens nach 12 Monaten in Kraft, nachdem ihr mindestens 18 Kantone beigetreten sind.
+
+<sup>3</sup> Der Vorstand VK legt das Datum des Inkrafttretens fest.
 
 ## 6.4 Aufhebung der IVSE
 
@@ -431,13 +440,13 @@ beschliessen die Kantone, gestützt auf den Vorschlag der Konferenz der kantonal
 
 <sup>1</sup> Bestehende Kostengutsprachen der IHV behalten für Vereinbarungskantone die Gültigkeit als Kostenübernahmegarantie. Art. 27 Abs. 2 gilt analog.
 
-<sup>2</sup> Für bestehende Kostenübernahmegarantien, bei denen sich die Leistungsabgeltung infolge des Wegfalls der Beiträge der IV verändert, müssen dem Wohnkanton bis zum 31.3.2008 neue Gesuche unterbreitet werden. Dies gilt auch betreffend Leistungen, für welche bis zum 31.12.2007 noch keine Kostenübernahmegarantien geleistet wurden, sofern sich die Berechnung der Leistungsabgeltung verändert. \*
+<sup>2</sup> Für bestehende Kostenübernahmegarantien, bei denen sich die Leistungsabgeltung infolge des Wegfalls der Beiträge der IV verändert, müssen dem Wohnkanton bis zum 31. März 2008 neue Gesuche unterbreitet werden. Dies gilt auch betreffend Leistungen, für welche bis zum 31. Dezember 2007 noch keine Kostenübernahmegarantien geleistet wurden, sofern sich die Berechnung der Leistungsabgeltung verändert. \*
 
 ###### Art. 43 Liste
 
 <sup>1</sup> Die Liste der Heime und Einrichtungen gemäss Art. 8 der IHV wird für die Beitrittskantone in die Liste der Einrichtungen gemäss Art. 31 und 32 IVSE überführt.
 
-<sup>2</sup> Die Vereinbarungskantone reichen innerhalb von sechs Monaten nach dem Beitritt ihre gemäss Art. 2 und 23 angepasste und bereinigte Liste der Einrichtungen dem Sekretariat der SODK ein.
+<sup>2</sup> Die Vereinbarungskantone reichen innerhalb von 6 Monaten nach dem Beitritt ihre gemäss Art. 2 und 23 angepasste und bereinigte Liste der Einrichtungen dem Sekretariat der SODK ein.
 
 GS 35.0726
 
@@ -472,6 +481,9 @@ GS 35.0726
 | 14.09.2007 | 01.01.2008 | Art. 35<sup>ter</sup> | eingefügt | GS 36.370 |
 | 14.09.2007 | 01.01.2008 | Art. 40 Abs. 3 | eingefügt | GS 36.370 |
 | 14.09.2007 | 01.01.2008 | Art. 42 Abs. 2 | eingefügt | GS 36.370 |
+| 23.11.2018 | 01.06.2020 | Art. 2 Abs. 1, Bst. A | geändert | GS 2021.087 |
+| 23.11.2018 | 01.06.2020 | Art. 5 Abs. 1<sup>bis</sup> | eingefügt | GS 2021.087 |
+| 23.11.2018 | 01.06.2020 | Art. 39a | eingefügt | GS 2021.087 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -479,10 +491,12 @@ GS 35.0726
 |---|---|---|---|---|
 | Erlass | 13.12.2002 | 01.01.2006 | Erstfassung | GS 35.0726 |
 | Art. 2 Abs. 1 | 14.09.2007 | 01.01.2008 | geändert | GS 36.370 |
+| Art. 2 Abs. 1, Bst. A | 23.11.2018 | 01.06.2020 | geändert | GS 2021.087 |
 | Art. 3 | 14.09.2007 | 01.01.2008 | totalrevidiert | GS 36.370 |
 | Art. 4 Abs. 1, Bst. d. | 14.09.2007 | 01.01.2008 | geändert | GS 36.370 |
 | Art. 4 Abs. 1, Bst. e. | 14.09.2007 | 01.01.2008 | geändert | GS 36.370 |
 | Art. 5 | 14.09.2007 | 01.01.2008 | Titel geändert | GS 36.370 |
+| Art. 5 Abs. 1<sup>bis</sup> | 23.11.2018 | 01.06.2020 | eingefügt | GS 2021.087 |
 | Art. 17 Abs. 3 | 14.09.2007 | 01.01.2008 | aufgehoben | GS 36.370 |
 | Art. 19 | 14.09.2007 | 01.01.2008 | Titel geändert | GS 36.370 |
 | Art. 20 Abs. 1 | 14.09.2007 | 01.01.2008 | geändert | GS 36.370 |
@@ -502,6 +516,7 @@ GS 35.0726
 | Art. 35 | 14.09.2007 | 01.01.2008 | Titel geändert | GS 36.370 |
 | Art. 35<sup>bis</sup> | 14.09.2007 | 01.01.2008 | eingefügt | GS 36.370 |
 | Art. 35<sup>ter</sup> | 14.09.2007 | 01.01.2008 | eingefügt | GS 36.370 |
+| Art. 39a | 23.11.2018 | 01.06.2020 | eingefügt | GS 2021.087 |
 | Art. 40 Abs. 3 | 14.09.2007 | 01.01.2008 | eingefügt | GS 36.370 |
 | Art. 42 Abs. 2 | 14.09.2007 | 01.01.2008 | eingefügt | GS 36.370 |
 
