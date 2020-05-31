@@ -4,8 +4,8 @@ sr: "415.021"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/161"
 title: "Ordonnance du 20 mars 2020 sur les mesures d'accompagnement dans le domaine du sport visant à atténuer les conséquences des mesures prises par la Confédération pour lutter contre le coronavirus (Ordonnance COVID-19 sport)"
 lang: "fr"
-version: "2020-03-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/161/20200321/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-161-20200321-fr-pdf-a.pdf"
+version: "2020-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/161/20200601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-161-20200601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur les mesures d’accompagnement dans le domaine du
 sport visant à atténuer les conséquences des mesures prises
 par la Confédération pour lutter contre le coronavirus
 (Ordonnance COVID-19 sport)
-du 20 mars 2020 (Etat le 21 mars 2020)
+du 20 mars 2020 (Etat le 1er juin 2020)
 
 Le Conseil fédéral suisse,
 vu l’art. 185, al. 3, de la Constitution1,
@@ -33,15 +33,7 @@ a.
 
 l’octroi d’aides financières;
 
-b.
-
-des adaptations d’une durée limitée dans les programmes «Jeunesse et sport»
-et «Sport des adultes Suisse»;
-
-c.
-
-des adaptations d’une durée limitée dans les filières d’études de la Haute
-école fédérale de sport de Macolin.
+b. et c.4 ...
 
 Section 2
 
@@ -61,6 +53,7 @@ Prêts à des conditions préférentielles
 
 der à des organisations des prêts sans intérêts sans sûretés telles que des garanties
 immobilières ou des cautionnements lorsque ces organisations:
+a.5 ...
 
 RO 2020 851
 1
@@ -69,19 +62,17 @@ RS 101
 RS 415.0
 3
 RS 818.101.24
+4
+Abrogées par le ch. I de l’O du 20 mai 2020, avec effet au 1er juin 2020 (RO 2020 1761).
+5
+Abrogée par le ch. I de l’O du 20 mai 2020, avec effet au 1er juin 2020 (RO 2020 1761).
 
 1
 
 415.021
+b.
 
 Sport et activité physique
-
-a.
-
-entretiennent une équipe appartenant à une ligue dont les compétitions sont
-principalement professionnelles, ou
-
-b.
 
 réalisent des compétitions relevant en premier lieu du sport d’élite professionnel et dépendent dans une large mesure de la collaboration de bénévoles.
 
@@ -90,14 +81,28 @@ réalisent des compétitions relevant en premier lieu du sport d’élite profes
 4 Si le remboursement entraîne une rigueur excessive, ce délai peut être prolongé de
 
 deux ans.
-Art. 4
+Art. 46
 
 Contributions à fonds perdu
 
-L’OFSPO peut, dans le cadre des crédits alloués, allouer des aides financières sous
-la forme de contributions à fonds perdu à des organisations prenant la forme
-d’associations et dont le but est d’organiser et de réaliser des manifestations et des
-compétitions dans le domaine du sport populaire.
+1 L’OFSPO peut, dans le cadre des crédits alloués, accorder des aides financières
+
+sous la forme de contributions à fonds perdu à:
+a.
+
+des associations sportives qui réalisent régulièrement des activités et des
+manifestations associatives ainsi qu’à des clubs de sport qui ne sont pas
+constitués en association mais qui réalisent des activités et des manifestations à la manière d’une association sportive;
+
+b.
+
+des organisations à but non lucratif dont le but premier consiste à réaliser des
+compétitions relevant soit du sport populaire, soit du sport d’élite principalement non professionnel.
+
+2 Aucune aide financière n’est accordée aux clubs des ligues relevant de fédérations
+sportives nationales bénéficiant de prêts au sens de l’art. 41a de l’ordonnance du
+23 mai 2012 sur l’encouragement du sport7.
+
 Art. 5
 
 Conditions
@@ -116,20 +121,36 @@ c.
 
 peut attester de manière crédible qu’elle a épuisé les mesures d’autofinancement que l’on peut raisonnablement exiger d’elle.
 
-Art. 6
+Art. 68
 
-Montant de l’aide financière
+Montant des aides financières
 
-L’aide financière unique couvre les manques de liquidités pouvant aller jusqu’à deux
-mois.
-Art. 7
+Les aides financières couvrent uniquement les manques de liquidités dus aux mesures prises par la Confédération pour lutter contre le coronavirus.
 
-Demande d’aide financière
-
-1 Les demandes d’aides financières doivent être adressées par écrit à l’OFSPO.
-2 Toute demande doit contenir:
+6
+7
+8
 
 2
+
+Nouvelle teneur selon le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er juin 2020
+(RO 2020 1761).
+RS 415.01
+Nouvelle teneur selon le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er juin 2020
+(RO 2020 1761).
+
+O COVID-19 sport
+
+Art. 79
+
+415.021
+
+Demandes d’aide financière
+
+1 Les demandes d’aide financière doivent être adressées à l’OFSPO sous forme
+
+électronique avec un fac-similé de signature.
+2 Toute demande doit contenir:
 
 a.
 
@@ -142,23 +163,21 @@ une justification, documents à l’appui, attestant que les conditions énoncé
 
 c.
 
-le nom et la signature d’un mandataire commercial au sein de l’organisation
-et pouvant être contactée pour tout complément d’information;
-
-O COVID-19 sport
+le nom d’un mandataire commercial au sein de l’organisation, qui peut être
+contacté pour tout complément d’information;
 
 d.
 
-415.021
-
 l’avis d’une société de révision mandatée par la fédération faîtière du sport
 suisse concernant:
-1. l’urgence de l’aide financière, sur la base d’une analyse de la situation
-financière du requérant,
-2. les perspectives de redressement financier du requérant,
-3. en cas de demande de prêt: le délai de remboursement possible.
+1. le respect des conditions fixées à l’art. 5,
+2. l’ampleur des pertes financières dues aux mesures prises par la Confédération pour lutter contre le coronavirus,
+3. les perspectives de redressement financier du requérant,
+4. en cas de demande d’aides financières au sens de l’art. 3: le délai de
+remboursement possible.
 
 3 L’OFSPO peut exiger des documents complémentaires.
+4 Les demandes d’aides financières peuvent être déposées jusqu’au 30 juin 2020.
 
 Art. 8
 
@@ -168,34 +187,25 @@ En règle générale, l’OFSPO rend sa décision concernant les demandes compl�
 dans un délai de trois semaines.
 
 Section 3
-Programmes «Jeunesse et sport» et «Sport des adultes Suisse»
-Art. 9
 
-Prolongation de reconnaissances
+...
 
-Les personnes qui, en vue de remplir leur obligation de formation continue en tant
-que cadres J+S ou esa, se sont inscrites dans les délais prescrits à un module de
-formation continue dont la réalisation n’est pas possible en raison des mesures prises
-par la Confédération pour lutter contre le coronavirus voient leur reconnaissance
-prolongée jusqu’à fin 2021.
-Art. 10
-
-Nombre minimal d’activités dans les cours et les camps J+S
-
-Si le nombre minimal d’activités ne peut pas être respecté dans les cours et les
-camps J+S en raison des mesures prises par la Confédération pour lutter contre le
-coronavirus, l’OFSPO octroie des aides financières en fonction des activités effectivement réalisées.
+Art. 9 et 1010
 
 Section 4
 
-Haute école fédérale de sport de Macolin
+...
 
-Art. 11
-La Haute école fédérale de sport de Macolin peut adapter le contenu, la date, la
-forme et le volume des filières d’études, des formations continues et des évaluations
-de compétences qui ne peuvent pas être réalisées conformément aux exigences des
-livrets des modules en vigueur en raison des mesures prises par la Confédération
-pour lutter contre le coronavirus, tant que cela correspond aux objectifs des études.
+Art. 1111
+
+9
+10
+11
+
+Nouvelle teneur selon le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er juin 2020
+(RO 2020 1761).
+Abrogés par le ch. I de l’O du 20 mai 2020, avec effet au 1er juin 2020 (RO 2020 1761).
+Abrogé par le ch. I de l’O du 20 mai 2020, avec effet au 1er juin 2020 (RO 2020 1761).
 
 3
 
