@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/310"
 title: "Raumplanungsverordnung vom 28. Juni 2000 (RPV)"
 short: "RPV"
 lang: "de"
-version: "2020-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/310/20200301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-310-20200301-de-pdf-a.pdf"
+version: "2020-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/310/20200601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-310-20200601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Raumplanungsverordnung
 700.1
 
 (RPV)
-vom 28. Juni 2000 (Stand am 1. März 2020)
+vom 28. Juni 2000 (Stand am 1. Juni 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Raumplanungsgesetz vom 22. Juni 19791 (RPG),
@@ -1805,7 +1805,7 @@ In folgenden Kantonen ist die Ausscheidung neuer Bauzonen gestützt auf Artikel 
 
 1.
 
-Kanton Genf
+...
 
 2.
 
@@ -1813,16 +1813,15 @@ Kanton Genf
 
 3.
 
-Kanton Schwyz, solange die Änderung vom 23. Oktober 2019 des Planungsund Baugesetzes des Kantons Schwyz vom 14. Mai 1987 (PBG; SRSZ
-400.100) nicht in Kraft getreten ist
+...
 
 4.
 
 Kanton Zürich
 
 Eingefügt durch Ziff. I der V vom 10. April 2019 (AS 2019 1309). Bereinigt gemäss
-Ziff. I der V vom 13. Nov. 2019 (AS 2019 3565) und vom 29. Jan. 2020, in Kraft seit
-1. März 2020 (AS 2020 405).
+Ziff. I der V vom 13. Nov. 2019 (AS 2019 3565), vom 29. Jan. 2020 (AS 2020 405) und
+vom 29. April 2020, in Kraft seit 1. Juni 2020 (AS 2020 1651).
 
 27
 
