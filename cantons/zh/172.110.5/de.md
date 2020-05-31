@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.110.5"
 title: "Organisationsverordnung der Gesundheitsdirektion"
 lang: "de"
-version: "2019-05-01"
-source: "https://www.lexfind.ch/tolv/133673/de"
+version: "2020-06-01"
+source: "https://www.lexfind.ch/tolv/190863/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23844"
 format: "pdf"
 ---
@@ -34,8 +34,8 @@ ten (Organigramm siehe Anhang 1):9
 a. Geschäftsfelder:
 1. Generalsekretariat (GS),
 2. Gesundheitsversorgung (GV),
-3. Medizin (MED),
-4. Dienstleistung (DL).
+3. Medizin (MED).
+4. . . .12
 b. Ämter:
 1. Kantonsapotheke (KAZ),
 2. Kantonale Heilmittelkontrolle (KHZ),
@@ -43,7 +43,7 @@ b. Ämter:
 4. Veterinäramt (VETA).
 2 Untereinheiten der Geschäftsfelder gemäss lit. a werden als Abteilungen, Untereinheiten der Abteilungen als Bereiche bezeichnet.
 
-1. 7. 19 - 105
+1. 10. 20 - 110
 
 1
 
@@ -110,9 +110,8 @@ Organisationsverordnung der Gesundheitsdirektion
 § 7. 1 Die Direktionsvorsteherin oder der Direktionsvorsteher, die GeschäftsGeneralsekretärin oder der Generalsekretär, die Stellvertretende Gene- leitung
 ralsekretärin oder der Stellvertretende Generalsekretär, die Leiterinnen
 und Leiter der Geschäftsfelder, die oder der Personalbeauftragte, die
-oder der Kommunikationsbeauftragte sowie die Leiterin oder der Leiter
-der Abteilung Projekte und Entwicklung bilden die Geschäftsleitung.
-Bei Bedarf können weitere Personen beigezogen werden. Die Direktionsvorsteherin oder der Direktionsvorsteher hat den Vorsitz.9
+oder der Kommunikationsbeauftragte sowie die Leiterin oder der Leiter der Abteilung Finanzen & Dienstleistungen bilden die Geschäftsleitung. Bei Bedarf können weitere Personen beigezogen werden. Die
+Direktionsvorsteherin oder der Direktionsvorsteher hat den Vorsitz.11
 2 Die Geschäftsleitung
 a. unterstützt und berät die Direktionsvorsteherin oder den Direktionsvorsteher in Fragen der Organisation, Führung und Aufgabenerfüllung der Direktion,
 b. dient dem Informationsaustausch unter den Geschäftsfeldern.
@@ -136,7 +135,7 @@ nicht beeinträchtigt wird,
 b. der Auftraggeber oder andere Dritte die dadurch entstehenden Kosten decken.
 2 Vorbehalten bleiben §§ 13 Abs. 1 lit. c und 14 Abs. 1 lit. e.
 
-1. 7. 19 - 105
+1. 10. 20 - 110
 
 3
 
@@ -221,7 +220,7 @@ Geschäfte unterschriftsberechtigt.
 2 Im Kantonsärztlichen und im Kantonszahnärztlichen Dienst, in der
 Abteilung Gesundheitsberufe und Bewilligungen (Kernaufgaben Bewilligungswesen und Aufsicht) sowie in den Ämtern erfolgt die Unterzeichnung in deren Namen. In den übrigen Fällen erfolgt die Unterzeichnung
 im Namen der Direktion.
-1. 7. 19 - 105
+1. 10. 20 - 110
 
 5
 
@@ -238,29 +237,27 @@ Spezialbestimmungen oder Regelungen im Organisationsreglement.
 
 Ausgabenkompetenz
 
-§ 16.9 1 Die Leiterinnen und Leiter der Geschäftsfelder, der Abteilungen und der Ämter sowie die oder der Personalbeauftragte bzw. bei
-deren Abwesenheit deren Stellvertreterinnen und Stellvertreter verfügen über die Ausgabenkompetenzen nach Anhang 5.
-2 Die Leiterinnen und Leiter regeln die Ausgabenkompetenz im Geschäftsfeld oder im Amt schriftlich. Die Regelungen werden der Abteilung Controlling und Logistik der Direktion mitgeteilt.
-3 Einmalige und wiederkehrende Ausgaben ab Fr. 100 000, bei denen
-die Ausgabenhöhe nicht in einem schriftlichen Vertrag geregelt ist,
-werden durch Verfügung der anweisungsberechtigten Person bewilligt.
-In den übrigen Fällen erfolgt die Ausgabenbewilligung durch Unterzeichnung des Rechnungsbelegs.
+§ 16.11 1 Die Leiterinnen und Leiter der Geschäftsfelder, der Abteilungen und der Ämter sowie die oder der Personalbeauftragte (Leitungen) bzw. bei deren Abwesenheit deren Stellvertreterinnen und Stellvertreter verfügen in ihren Aufgabenbereichen über die Ausgabenkompetenzen nach Anhang 5.
+2 Die Leitungen können die Ausgabenkompetenz an Mitarbeitende
+ihres Geschäftsfeldes, ihrer Abteilung oder ihres Amtes delegieren. Die
+Delegation erfolgt schriftlich. Die Delegationsregelung ist der Abteilung
+Finanzen & Dienstleistungen mitzuteilen.
+3 Ausgabenbewilligungen über Fr. 1000 erfolgen schriftlich. Sie können in anderer Form erfolgen, wenn die Klarheit und Nachvollziehbarkeit der Ausgabenbewilligung sicherstellt ist.
+
+Anweisungsberechtigung
+
+§ 16 a.10 1 Die Leitungen nach § 16 Abs. 1 können im Rahmen ihrer
+Ausgabenkompetenz die Anweisung zur Freigabe einer Zahlung erteilen. Ist die Höhe einer Ausgabe in der Ausgabenbewilligung genau bestimmt oder bestimmbar, besteht die Anweisungsberechtigung in unbeschränkter Höhe.
+2 Für die Delegation der Anweisungsberechtigung gilt § 16 Abs. 2.
+3 Die Anweisung zur Freigabe einer Zahlung erfolgt durch Unterzeichnung des Rechnungsbelegs. Sie kann in anderer Form erfolgen,
+wenn die Klarheit und Nachvollziehbarkeit der Anweisung sichergestellt
+ist. Sie kann automatisiert erfolgen, wenn die Zuverlässigkeit des Automatismus gewährleistet ist.
+4 Wird der Direktion ohne vorgängige Ausgabenbewilligung Rechnung gestellt, gilt die Zahlungsanweisung als Ausgabenbewilligung.
 
 Budgetdeckung
 
 § 17. 1 Ausgaben dürfen nur getätigt werden, wenn sie durch das
 Budget gedeckt sind.
-2 Reicht das Budget einer Leistungsgruppe voraussichtlich nicht aus,
-ist der Direktionsvorsteherin oder dem Direktionsvorsteher frühzeitig
-ein Antrag für einen Nachtragskredit oder eine Kreditüberschreitung
-zu unterbreiten. Der Antrag ist über die Abteilung Controlling und
-Logistik der Direktion einzureichen.
-
-F.9 Kommunikation und Öffentlichkeitsprinzip
-Zuständigkeit
-
-§ 18. 1 Zu Sachverhalten von grosser politischer Tragweite, insbesondere zu Gesetzesvorhaben, Grossprojekten und zu besonderen Vorkommnissen äussern sich gegenüber den Medien die Direktionsvorsteherin oder der Direktionsvorsteher, die Generalsekretärin oder der
-Generalsekretär sowie die Mitarbeiterinnen und Mitarbeiter der Kommunikationsabteilung der Direktion. Vorbehalten bleibt die ausdrückliche Delegation durch die Vorgenannten an weitere Personen im Einzelfall.
 
 6
 
@@ -268,6 +265,15 @@ Organisationsverordnung der Gesundheitsdirektion
 
 172.110.5
 
+2 Reicht das Budget einer Leistungsgruppe voraussichtlich nicht aus,
+ist der Direktionsvorsteherin oder dem Direktionsvorsteher frühzeitig
+ein Antrag für einen Nachtragskredit oder eine Kreditüberschreitung zu
+unterbreiten. Der Antrag ist über die Abteilung Finanzen & Dienstleistungen einzureichen.11
+
+F.9 Kommunikation und Öffentlichkeitsprinzip
+§ 18. 1 Zu Sachverhalten von grosser politischer Tragweite, insbe- Zuständigkeit
+sondere zu Gesetzesvorhaben, Grossprojekten und zu besonderen Vorkommnissen äussern sich gegenüber den Medien die Direktionsvorsteherin oder der Direktionsvorsteher, die Generalsekretärin oder der
+Generalsekretär sowie die Mitarbeiterinnen und Mitarbeiter der Kommunikationsabteilung der Direktion. Vorbehalten bleibt die ausdrückliche Delegation durch die Vorgenannten an weitere Personen im Einzelfall.
 2 Ohne ausdrückliche Delegation im Einzelfall äussern sich die Leiterinnen und Leiter der Verwaltungseinheiten sowie die Präsidentinnen
 und Präsidenten der administrativ angegliederten Einheiten gegenüber
 den Medien zu reinen Fachfragen im jeweiligen Zuständigkeitsbereich.
@@ -280,7 +286,6 @@ Parteien erfolgt grundsätzlich über die Direktionsvorsteherin oder den
 Direktionsvorsteher bzw. in ihrem oder seinem Auftrag. Soweit es sich
 nicht um reine Fachfragen handelt, sind entsprechende Kontakte an
 die Direktionsvorsteherin oder den Direktionsvorsteher weiterzuleiten.
-
 § 19.9 Die Ämter und die administrativ angegliederten Einheiten Medienmitteistellen Medienmitteilungen und Einladungen zu Medienkonferenzen zu lungen und
 Sachverhalten nach § 18 Abs. 1 vorgängig der Kommunikationsabtei- -konferenzen
 lung der Direktion zur Prüfung zu. Diese leitet sie an die Kommunikationsabteilung des Regierungsrates zur zentralen Verbreitung weiter.
@@ -288,12 +293,23 @@ lung der Direktion zur Prüfung zu. Diese leitet sie an die Kommunikationsabteil
 tionszugang gemäss IDG3 in ihrem Aufgabenbereich. Sie informieren
 die IDG-Ansprechperson der Direktion jährlich über die behandelten
 Gesuche.
+
+1. 10. 20 - 110
+
+7
+
+172.110.5
+
+Organisationsverordnung der Gesundheitsdirektion
+
 2 Betrifft ein Gesuch Belange der gesamten Direktion oder den
 Aufgabenbereich mehrerer Verwaltungseinheiten, ist es der IDG-Ansprechperson der Direktion zu überweisen.
 
 G.9 Übergangsbestimmungen
-§ 21. Bis zum Erlass neuer Regelungen betreffend die Unter- Bisherige
-schriftsberechtigung und die Ausgabenkompetenz im Geschäftsfeld, in Regelungen
+Bisherige
+Regelungen
+
+§ 21. Bis zum Erlass neuer Regelungen betreffend die Unterschriftsberechtigung und die Ausgabenkompetenz im Geschäftsfeld, in
 der Abteilung, im Betrieb oder Amt im Sinne von §§ 15 Abs. 2 und 16
 Abs. 2, längstens aber bis ein Jahr nach Inkrafttreten der vorliegenden
 Verordnung, gelten die bisherigen Regelungen.
@@ -303,151 +319,148 @@ Verordnung, gelten die bisherigen Regelungen.
 OS 66, 927; Begründung siehe ABl 2011, 3185.
 Inkrafttreten: 1. November 2011.
 3 LS 170.4.
-2
-
-1. 7. 19 - 105
-
-7
-
-172.110.5
-
-4
-
-Organisationsverordnung der Gesundheitsdirektion
-
-LS 172.11.
-LS 611.2.
+4 LS 172.11.
+5 LS 611.2.
 6 SR 311.0.
 7 SR 832.10.
 8 Eingefügt durch Vfg. vom 2. April 2019 (OS 74, 202; ABl 2019-04-18). In Kraft
 seit 1. Mai 2019.
 9 Fassung gemäss Vfg. vom 2. April 2019 (OS 74, 202; ABl 2019-04-18). In Kraft
 seit 1. Mai 2019.
-5
+10 Eingefügt durch Vfg. vom 12. Mai 2020 (OS 75, 339; ABl 2020-06-05). In Kraft
+seit 1. Juni 2020.
+11 Fassung gemäss Vfg. vom 12. Mai 2020 (OS 75, 339; ABl 2020-06-05). In Kraft
+seit 1. Juni 2020.
+12 Aufgehoben durch Vfg. vom 12. Mai 2020 (OS 75, 339; ABl 2020-06-05). In Kraft
+seit 1. Juni 2020.
+2
 
 8
 
-1. 7. 19 - 105
+1. 10. 20 - 110
+
+Stand: Mai 2020
+
+Peter Kleist
+(Eva Brombacher)
+
+Kantonale
+Ethikkommission
+
+Generalsekretär
+
+Anita Ruf
+
+Vorzimmer
+
+Datenanalyse
+
+Personal
+
+Rechtsmittel
 
 9
 
-Kommunikation
- .20
+Christoph Mosimann*
+(Donat Kofmehl)
 
-Personal
- +5
+Finanzen & Dienstleistungen
 
-Finanzierung
- ),
+Marianne Gussmann
+(Tanja Schärer)
 
-Datenanalyse
- '$
+Christiane Meier / Bettina Bally
 
-Versorgungsplanung
- 93
+Prävention
 
-*9
+Gesundheitsberufe &
+Bewilligung
+Kathrin Müller
 
-Gesundheitsversorgung
+Finanzierung
+Tobias Wolf
+(Tobias Grisiger/Leonie Risch)
 
-Projekte & Entwicklung
- 3(
+Recht
 
-Politik & Aufsicht
- 32/
+Christian Schuhmacher*
+(Luca Albertin)
 
-*6
+Marcell Hungerbühler
 
-Generalsekretariat
+Stefan Neubert
+(Christoph Altherr)
 
-Geschäftsfelder
+Maja Zimmermann*
+(Walter Dietrich)
 
-Prävention
- 35b9
+Kantonszahnärztl. Dienst
 
-*(%
+Kantonsärztl. Dienst
+Bettina Bally / Christiane Meier
 
-Gesundheitsberufe
-& Bewilligungen
+Versorgungsplanung
+Jörg Gruber
+(Nadja Weir)
 
-./=+
+Politik & Aufsicht
 
-Controlling & Logistik
-&/
+Walter Dietrich
+(Christian Schuhmacher)
 
-9(7$
+Lorenz Ineichen
+(Walter Dietrich)
 
 Veterinäramt
 
-.$=
+Bernhard Schütz*
+(Tobias Wolf)
+
+*Mitglied der Geschäftsleitung
+
+Andreas Hintermann
+(Heinz Obertüfer)
 
 Kantonsapotheke
 
-.+=
+Regula Vogel
+(Ruth Baumgartner/
+Urte Hinrichs
+
+Stefan Burkard
+(Reto Locher)
+
+Medizin
+Christiane Meier* (ad interim)
+(Bettina Bally)
+
+Gesundheitsversorgung
 
 Kantonale
 Heilmittelkontrolle
 
-Kantonszahnärztl. Dienst
-.='
-
- 50
-
-Ämter
+Martin Brunner
+(Nadine Gerber)
 
 Kantonales Labor
 
-Rechtsmittel
+Generalsekretariat
 
-Recht
- 5$
+Barbara Suter Ammann
 
-'/
+Marcel Odermatt* /Patrick Borer
 
-Dienstleistung
+Kommunikation
 
-Kantonsärztl. Dienst
- .$'
-
-0('
-
-Medizin
-
-Geschäftsleitung
-
-DirektionsvorsteherLQ
+Direktionsvorsteherin
+Natalie Rickli*
 
 Gesundheitsdirektion
 
-* Wahrnehmung der Eigentümerinteressen durch die GD (§ 3 a)
+Walter Dietrich*
+(Stv. GS: Christian Schuhmacher)
 
-LSZ
-
-Integrierte
-Psychiatrie
-Winterthur ²
-Zürcher Unterland
-
-38.
-
-Psychiatrische
-Universitätsklinik
-Zürich
-
-.6:
-
-Kantonsspital
-Winterthur
-
-86=
-
-Universitätsspital
-Zürich
-
-Selbständige
-Anstalten*
-
-Anhang 1: Organigramm (§§ 2 und 3 a)9
+Anhang 1: Organigramm (§ 2)11
 
 Organisationsverordnung der Gesundheitsdirektion
 
@@ -459,8 +472,8 @@ Organisationsverordnung der Gesundheitsdirektion
 
 Anhang 2: Übersicht über die administrativ angegliederten
 Einheiten (Kommissionen des Regierungsrates
-und Konsultativorgane der Gesundheitsdirektion) (§ 3)9
-Kommissionen des Regierungsrates
+und Konsultativorgane der Gesundheitsdirektion) (§ 3)11
+1. Kommissionen des Regierungsrates
 
 Geschäftsfeld/Amt
 
@@ -476,7 +489,7 @@ Veterinäramt
 Veterinäramt
 Medizin
 
-Konsultativorgane der Gesundheitsdirektion
+2. Konsultativorgane der Gesundheitsdirektion
 
 Geschäftsfeld/Amt
 
@@ -493,7 +506,7 @@ Regionale Psychiatriekommission (RPK)
 – RPK Horgen-Affoltern
 – RPK Zürcher Oberland
 
-Dienstleistung
+Medizin
 
 10
 
@@ -502,7 +515,7 @@ Generalsekretariat
 Medizin
 Medizin
 Medizin
-Gesundheitsversorgung
+Medizin
 
 Organisationsverordnung der Gesundheitsdirektion
 
@@ -514,7 +527,7 @@ Verwaltungseinheit
 
 Kernaufgaben
 
-1. Generalsekretariat
+1. Generalsekretariat11
 a. Politik und Aufsicht
 
 –
@@ -523,20 +536,15 @@ a. Politik und Aufsicht
 –
 –
 –
-b. Projekte und Entwicklung
-
 –
-–
-–
-
-c. Personal
+b. Personal
 
 –
 –
 –
 –
 
-d. Kommunikation
+c. Kommunikation
 
 HR-seitige Zuständigkeit für das GD-interne
 Personal
@@ -558,7 +566,7 @@ Konzeption und Betreuung des Intranetund Internetauftritts
 
 –
 
-1. 7. 19 - 105
+1. 10. 20 - 110
 
 Beratung und Unterstützung der Direktionsvorsteherin / des Direktionsvorstehers in
 fachlicher, politischer und administrativer
@@ -570,9 +578,6 @@ Geschäfte mit strategisch-politischer
 Bedeutung
 Ansprechpartner für die Ethikkommission
 und deren Geschäftsstelle
-Strategische Projekte
-Unterstützung von Entwicklungen des
-Gesundheitswesens
 Vernetzung
 
 11
@@ -582,6 +587,64 @@ Vernetzung
 Organisationsverordnung der Gesundheitsdirektion
 
 Verwaltungseinheit
+
+Kernaufgaben
+
+d. Recht
+
+–
+–
+–
+–
+–
+–
+
+Rechtsetzung
+Rechtsberatung
+Vertretung der Direktion in Rechtsmittelverfahren
+Befreiung der Medizinalpersonen vom
+Berufsgeheimnis
+Prämienverbilligung (Recht)
+Befreiung vom OKP-Versicherungsobligatorium
+
+e. Rechtsmittel
+
+–
+
+Verwaltungsinterne Rechtspflege
+
+f.
+
+–
+
+Budget, Finanzplanung und Geschäftsbericht
+Prämienverbilligung (Finanzen)
+Projektmanagement und -controlling
+Eigentümercontrolling der Beteiligungen
+Rechnungswesen
+Rechnungswesen und Kodierrevision
+Informationsverwaltung
+Digitalisierung
+Digital Health
+
+Finanzen und Dienstleistungen
+
+–
+–
+–
+–
+–
+–
+–
+–
+
+12
+
+Organisationsverordnung der Gesundheitsdirektion
+
+Verwaltungseinheit
+
+172.110.5
 
 Kernaufgaben
 
@@ -623,7 +686,7 @@ Datenanalysen und Kostenvergleiche
 Berichterstattung und Publikationen
 SPLG-Grouper
 
-c. Finanzierung
+c.11 Finanzierung
 
 –
 –
@@ -631,8 +694,6 @@ c. Finanzierung
 Kredite
 Abrechnung und Kontrolle Kantonsanteil der
 stationären IV- und KVG-Leistungen
-Abrechnung von Subventionen und weiteren
-Staatsbeiträgen
 Eigentümerbeiträge
 Wirtschaftlichkeitsvergleiche
 Tarifwesen
@@ -646,15 +707,20 @@ Langzeitpflege
 –
 –
 –
-–
+d.11 Subventionen und Darlehen –
 
-12
+1. 10. 20 - 110
+
+Abrechnung von Subventionen und weiteren
+Staatsbeiträgen
+
+13
+
+172.110.5
 
 Organisationsverordnung der Gesundheitsdirektion
 
 Verwaltungseinheit
-
-172.110.5
 
 Kernaufgaben
 
@@ -686,71 +752,26 @@ c. Prävention
 Prävention und Gesundheitsförderung
 (delegiert an EBPI)
 
-–
-–
-–
-
-Rechtsetzung
-Rechtsberatung
-Vertretung der Direktion in Rechtsmittelverfahren
-Befreiung der Medizinalpersonen vom
-Berufsgeheimnis
-Prämienverbilligung
-Befreiung vom OKP-Versicherungsobligatorium
-
-4. Dienstleistung
-a. Recht
-
-–
-–
-–
-b. Rechtsmittel
-
-–
-
-Verwaltungsinterne Rechtspflege
-
-c. Kantonszahnärztlicher
+d.10 Kantonszahnärztlicher
 Dienst
 
 –
-–
-–
 
-Bewilligungswesen Personen/
+Bewilligungswesen Personen /
 Institutionen
 Aufsicht Medizinalpersonen
 Aufsicht Schulzahnpflege
 
 –
 –
-–
-–
-–
-–
-–
-–
 
-Budget und Finanzplanung
-Geschäftsbericht
-Projektmanagement und -controlling
-Eigentümercontrolling der Beteiligungen
-Rechnungswesen
-Rechnungs- und Kodierrevision
-Registratur
-Informatik
-
-d. Controlling und Logistik
-
-1. 7. 19 - 105
-
-13
-
-172.110.5
+14
 
 Organisationsverordnung der Gesundheitsdirektion
 
-Anhang 4: Kernauftrag der Ämter (§ 8)9
+172.110.5
+
+Anhang 4: Kernauftrag der Ämter (§ 8)
 Amt
 
 Kernaufgaben
@@ -763,24 +784,16 @@ Kernaufgaben
 –
 –
 –
-2. Kantonale
+2.11 Kantonale
 Heilmittelkontrolle
 
 –
 
 –
-–
-
-3. Kantonales Labor
 
 –
 
-–
-
-–
-–
-
-14
+1. 10. 20 - 110
 
 Arzneimittelversorgung: Beschaffung,
 Lagerung und Verkauf/Abgabe
@@ -791,26 +804,24 @@ Klinische Studien
 Vorhalteleistungen (Notfallleistungen)
 Pharmazeutische Fachberatung und
 Wissensvermittlung
-Kontrolle der Heilmittelherstellung,
-des Heilmittelgrosshandels und der
-Heilmittelabgabe
-Marktüberwachung von Heilmitteln
-Erteilen verschiedener Bewilligungen:
-– Detailhandelsbewilligungen
-– Versandhandelsbewilligungen
-für öffentliche Apotheken
-– Kantonale Herstellungsbewilligungen
-– Berufsausübungsbewilligungen
-– Betäubungsmittelbewilligungen
-– Bewilligungen zur Lagerung von Blut
-und Blutprodukten
-Vollzug der Lebensmittelgesetzgebung:
-Chemische, mikrobiologische und physikalische Untersuchung von Lebensmitteln
-und Gebrauchsgegenständen, Betriebskontrollen in den der Lebensmittelgesetzgebung unterstellten Betrieben
-Vollzug der Chemikaliengesetzgebung:
-Sicherheit von Chemikalien durch Betriebsund Marktkontrollen
-Kontrolle des Badewassers in Oberflächengewässern
-Umsetzung des Werbeverbots für Suchtmittel
+Vollzug der Heilmittelgesetzgebung:
+Bewilligungserteilung für Herstellung,
+Abgabe und Versandhandel von Arzneimitteln sowie für Lagerung von Blut und
+Blutprodukten. Kontrolle der Arzneimittelherstellung, des Arzneimittelgrosshandels
+und der Heilmittelabgabe; Marktüberwachung von Heilmitteln
+Vollzug der Betäubungsmittelgesetzgebung:
+Bewilligungserteilung für Umgang mit
+Betäubungsmitteln, Betriebskontrollen,
+Abgabe amtlicher Formulare für Betäubungsmittelrezepte
+Vollzug der Medizinalberufegesetzgebung:
+Bewilligungserteilung an Apothekerinnen
+und Apotheker, Drogistinnen und Drogisten,
+Optometristinnen und Optometristen
+sowie deren Aufsicht
+
+15
+
+172.110.5
 
 Organisationsverordnung der Gesundheitsdirektion
 
@@ -818,6 +829,14 @@ Amt
 
 Kernaufgaben
 
+3.11 Kantonales Labor
+
+–
+
+–
+
+–
+–
 4. Veterinäramt
 
 –
@@ -830,10 +849,16 @@ Kernaufgaben
 –
 –
 
-1. 7. 19 - 105
+16
 
-172.110.5
-
+Vollzug der Lebensmittelgesetzgebung:
+Chemische, mikrobiologische und physikalische Untersuchung von Lebensmitteln
+und Gebrauchsgegenständen, Betriebskontrollen in den der Lebensmittelgesetzgebung unterstellten Betrieben
+Vollzug der Chemikaliengesetzgebung:
+Sicherheit von Chemikalien durch Betriebsund Marktkontrollen
+Kontrolle des Badewassers in Oberflächengewässern
+Umsetzung der Werbebeschränkungen für
+Suchtmittel
 Prävention und Bekämpfung von Tierseuchen oder anderen übertragbaren
 Krankheiten
 Tierschutz und Wahrnehmung der Parteirechte in Strafverfahren
@@ -847,15 +872,13 @@ Heilmittel und Medizinalberufe, soweit sie
 Tiere und Tätigkeiten mit Tieren betreffen
 Findeltiermeldestelle
 
-15
-
 172.110.5
 
 Organisationsverordnung der Gesundheitsdirektion
 
 Anhang 5: Ausgabenkompetenzen (§ 16)9
 1. Die Leitungen der Geschäftsfelder, der Abteilungen und der Ämter sowie die
-oder der Personalbeauftragte bzw. bei deren Abwesenheit deren Stellvertreterinnen und Stellvertreter verfügen im Rahmen des Budgets über folgende Ausgabenkompetenzen:
+oder der Personalbeauftragte bzw. bei deren Abwesenheit deren Stellvertreterinnen und Stellvertreter verfügen im Rahmen des Budgets über folgende Ausgabenkompetenzen (gestützt auf § 39 der Finanzcontrollingverordnung, FCV5):11
 Art der Ausgabe
 
 Betrag
@@ -880,10 +903,7 @@ FCV5 aufgeführten Bestimmungen bewilligt werden
 
 unbegrenzt
 
-e. Ausgaben, deren Höhe sich aus einem Vertrag
-exakt ergibt
-
-unbegrenzt
+e. . . .12
 
 2. Die Leiterin oder der Leiter des Geschäftsfeldes Gesundheitsversorgung bzw.
 bei deren Abwesenheit deren Stellvertreterinnen und Stellvertreter verfügen im
@@ -900,4 +920,6 @@ und 6400
 
 bis Fr. 1 000 000
 
-16
+1. 10. 20 - 110
+
+17
