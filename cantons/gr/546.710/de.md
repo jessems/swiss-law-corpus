@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "546.710"
 title: "Interkantonale Vereinbarung für soziale Einrichtungen"
 lang: "de"
-version: "2009-04-01"
-source: "https://www.lexfind.ch/tolv/51886/de"
+version: "2020-06-01"
+source: "https://www.lexfind.ch/tolv/188421/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9803"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Interkantonale Vereinbarung für soziale
 Einrichtungen (IVSE)
-Vom 13. Dezember 2002 (Stand 1. Januar 2008)
+Vom 13. Dezember 2002 (Stand 1. Juni 2020)
 
 Präambel
 In Anbetracht dessen,
@@ -51,8 +51,6 @@ Art. 2
 1
 Die IVSE bezieht sich auf Einrichtungen der folgenden Bereiche:
 
-1.07.2009
-
 Bereiche
 
 1
@@ -67,7 +65,7 @@ jedoch bis nach Abschluss der Erstausbildung beherbergen, sofern sie
 vor Erreichen der Volljährigkeit in eine Einrichtung eingetreten oder
 dort untergebracht worden sind.
 Im Fall von Massnahmen gemäss dem Bundesgesetz über das Jugendstrafrecht liegt die Altersgrenze unabhängig vom Eintrittsalter
-beim vollendeten 22. Altersjahr.
+beim vollendeten 25. Altersjahr.
 B Einrichtungen für erwachsene, invalide Personen oder Einheiten solcher Einrichtungen gemäss dem Bundesgesetz über die Institutionen
 zur Förderung der Eingliederung von invaliden Personen (IFEG) 1):
 a) Werkstätten, die dauernd intern oder an dezentral ausgelagerten
@@ -103,8 +101,6 @@ sind, fallen nicht unter diese Vereinbarung.
 1) SR 831.26
 
 2
-
-1.07.2009
 
 Interkantonale Vereinbarung für soziale Einrichtungen (IVSE)
 
@@ -153,8 +149,6 @@ Sie wird durch den Vorstand VK erlassen.
 
 1) SR 831.20
 
-1.07.2009
-
 3
 
 546.710
@@ -180,6 +174,11 @@ Art. 5
 Der Aufenthalt in einer Einrichtung gemäss Artikel 2 Absatz 1 Bereich
 B Litera b) bewirkt keine Änderung der bisherigen Zuständigkeit für das
 Leisten der Kostenübernahmegarantie.
+1bis
+Begründet eine Person mit dem Aufenthalt oder während des Aufenthaltes in einer Einrichtung gemäss Artikel 2 Absatz 1 Bereich A ihren
+zivilrechtlichen Wohnsitz am Standort der Einrichtung, ist der Kanton des
+letzten von den Eltern oder eines Elternteils abgeleiteten zivilrechtlichen
+Wohnsitzes für das Leisten der Kostenübernahmegarantie zuständig.
 2
 Für Vergütungen von Leistungen der externen Sonderschulung hat derjenige Kanton die Kostenübernahmegarantie zu leisten, in dem sich der
 Schüler oder die Schülerin aufhält.
@@ -214,21 +213,17 @@ Art. 7
 Organe der IVSE sind:
 a) Die VK
 b) Der Vorstand VK
-c) Die Schweizerische Konferenz der Verbindungsstellen IVSE
-d) Die Regionalkonferenzen
-e) Die Rechnungsprüfungskommission
-2
-Wahlen und Abstimmungen:
-
-1.07.2009
 
 Interkantonale Vereinbarung für soziale Einrichtungen (IVSE)
 
 546.710
 
-a)
-
-Rechtsgültige Beschlüsse und Wahlen bedürfen der Anwesenheit der
+c) Die Schweizerische Konferenz der Verbindungsstellen IVSE
+d) Die Regionalkonferenzen
+e) Die Rechnungsprüfungskommission
+2
+Wahlen und Abstimmungen:
+a) Rechtsgültige Beschlüsse und Wahlen bedürfen der Anwesenheit der
 Hälfte der in der IVSE für die Besetzung der Organe vorgesehenen
 stimmberechtigten Mitglieder unter Vorbehalt von Artikel 8 Buchstabe a).
 b) Bei Abstimmungen entscheidet das Mehr der abgegebenen gültigen
@@ -265,22 +260,21 @@ Rahmenrichtlinien zur Qualität gemäss Artikel 33 Absatz 2
 •
 Zur Kostenrechnung gemäss Artikel 34 Absatz 2
 h) Die Verabschiedung von Empfehlungen
-i) Die Abstimmung der Angebote zwischen den Regionen und deren
-periodische Erörterung mit ihnen
-k) Alle Entscheide, die nicht in die Kompetenz eines anderen Organs
-fallen.
-
-1.07.2009
 
 5
 
 546.710
 
 Interkantonale Vereinbarung für soziale Einrichtungen (IVSE)
+i)
+
+Die Abstimmung der Angebote zwischen den Regionen und deren
+periodische Erörterung mit ihnen
+k) Alle Entscheide, die nicht in die Kompetenz eines anderen Organs
+fallen.
+2
 An den Sitzungen des Vorstandes VK nimmt der Präsident oder die Präsidentin der Schweizerischen Konferenz der Verbindungsstellen IVSE zu
 den Geschäften der IVSE mit beratender Stimme teil.
-
-2
 
 2.
 Bezeichnung
@@ -326,14 +320,10 @@ weiteren Regionalkonferenzen mit beratender Stimme angehören.
 Der Vorstand VK legt die Regionen fest.
 Art. 13
 Die Regionalkonferenzen sind zuständig für:
-a) Die Wahl von zwei Vertretern beziehungsweise Vertreterinnen als
-Mitglieder der Schweizerischen Konferenz der Verbindungsstellen
-IVSE.
-b) Die Abstimmung der Angebote an Einrichtungen zwischen den Kantonen im Rahmen der Region.
-
-1.07.2009
 
 Interkantonale Vereinbarung für soziale Einrichtungen (IVSE)
+a)
+b)
 c)
 d)
 
@@ -341,6 +331,10 @@ d)
 
 546.710
 
+Die Wahl von zwei Vertretern beziehungsweise Vertreterinnen als
+Mitglieder der Schweizerischen Konferenz der Verbindungsstellen
+IVSE.
+Die Abstimmung der Angebote an Einrichtungen zwischen den Kantonen im Rahmen der Region.
 Den Austausch von Informationen im Sinne von Artikel 1 Absatz 2
 und die Weiterleitung derselben an die Schweizerische Konferenz der
 Verbindungsstellen IVSE.
@@ -378,29 +372,26 @@ Art. 17
 Das Zentralsekretariat der Schweizerischen Konferenz der kantonalen Sekretariat
 Sozialdirektoren führt die Geschäfte der IVSE, soweit nicht die Kantone
 dafür zuständig sind.
-2
-Es besorgt auch die Sekretariate der Schweizerischen Konferenz der
-Verbindungsstellen sowie in der Regel von Ad-hoc-Fachgruppen.
-3
-gestrichen
-
-1.07.2009
-
 7
 
 546.710
 
+Interkantonale Vereinbarung für soziale Einrichtungen (IVSE)
+Es besorgt auch die Sekretariate der Schweizerischen Konferenz der
+Verbindungsstellen sowie in der Regel von Ad-hoc-Fachgruppen.
+3
+gestrichen
+2
+
 Kosten
 
-Interkantonale Vereinbarung für soziale Einrichtungen (IVSE)
-
 Art. 18
-1
 Die Kosten, welche durch die Anwendung dieser Vereinbarung entstehen, werden von der VK getragen.
 2
 Das Zentralsekretariat der Schweizerischen Konferenz der kantonalen
 Sozialdirektoren stellt den Vereinbarungskantonen hierfür Rechnung und
 sorgt für das Inkasso.
+1
 
 III.
 
@@ -428,9 +419,6 @@ anrechenbarer
 Aufwand und
 Ertrag
 
-Beiträge der
-Unterhaltspflichtigen
-
 8
 
 LEISTUNGSABGELTUNG
@@ -441,6 +429,7 @@ Die Leistungsabgeltung berechnet sich aus dem anrechenbaren Nettoaufwand abzügl
 2
 Der anrechenbare Nettoaufwand ergibt sich aus dem anrechenbaren Aufwand abzüglich des anrechenbaren Ertrages.
 Art. 21
+1
 Als anrechenbarer Aufwand gelten die für die Leistung erforderlichen
 Personal- und Sach- inkl. Kapitalkosten und Abschreibungen.
 2
@@ -449,22 +438,18 @@ inkl. Kapitalerträge sowie freiwillige Zuwendungen, soweit diese für den
 Betrieb bestimmt sind.
 3
 Der Vorstand VK erlässt eine Richtlinie zu den Artikel 20 und 21.
-1
-
-Art. 22
-1
-Die Höhe der Beiträge der Unterhaltspflichtigen im Rahmen der IVSE
-entspricht den mittleren Tagesaufwendungen für Kost und Logis für eine
-Person in einfachen Verhältnissen.
-1.07.2009
 
 Interkantonale Vereinbarung für soziale Einrichtungen (IVSE)
 
 546.710
 
-Von Unterhaltspflichtigen nicht geleistete Beiträge können der Sozialhilfe belastet werden.
+Art. 22
+1
+Die Höhe der Beiträge der Unterhaltspflichtigen im Rahmen der IVSE Beiträge der
+entspricht den mittleren Tagesaufwendungen für Kost und Logis für eine Unterhaltspflichtigen
+Person in einfachen Verhältnissen.
 2
-
+Von Unterhaltspflichtigen nicht geleistete Beiträge können der Sozialhilfe belastet werden.
 Art.
 23
 1
@@ -494,7 +479,6 @@ Therapie- oder Beratungsstunde als Verrechnungseinheit.
 2
 Bei der Methode P kann von den Verrechnungseinheiten gemäss Absätzen 1, 1bis, 1ter und 1quater abgewichen werden.
 Art. 25
-1
 Die Einrichtung des Standortkantons kann den zahlungspflichtigen Stel- Inkasso
 len und Personen monatlich Rechnung stellen. Die Rechnungen sind innert 30 Tagen nach Eingang zu bezahlen.
 2
@@ -502,32 +486,30 @@ Bleiben nach Ablauf der Zahlungsfrist die Überweisungen der Zahlungspflichtigen
 der Mahnung beginnt ein Verzugszins von 5 Prozent zu laufen.
 3
 Bei Inkassoproblemen leistet der Wohnkanton Hilfe.
-
-3.
-
-KOSTENÜBERNAHMEGARANTIE
-
-Art. 26
 1
-Die Verbindungsstelle des Standortkantons holt vor der Unterbringung Ablauf
-oder vor dem Eintritt der Person bei der Verbindungsstelle des Wohnkantons die Kostenübernahmegarantie ein.
-1.07.2009
 
 9
 
 546.710
 
 Interkantonale Vereinbarung für soziale Einrichtungen (IVSE)
+
+3.
+Ablauf
+
+Modalitäten
+
+Art. 26
+1
+Die Verbindungsstelle des Standortkantons holt vor der Unterbringung
+oder vor dem Eintritt der Person bei der Verbindungsstelle des Wohnkantons die Kostenübernahmegarantie ein.
+2
 Kann das Gesuch um die Kostenübernahmegarantie wegen zeitlicher
 Dringlichkeit nicht vor Beginn der Unterbringung oder des Eintritts der
 Person in die Einrichtung gestellt werden, so ist es so rasch als möglich
 nachzuholen.
-
-2
-
-Modalitäten
-
 Art. 27
+1
 Die Kostenübernahmegarantie kann befristet und mit Auflagen versehen
 sein. Bei einem Wechsel des Wohnkantons holt der Standortkanton eine
 neue Kostenübernahmegarantie ein.
@@ -536,7 +518,6 @@ Unbefristete Kostenübernahmegarantien können mit einer Frist von 6
 Monaten gekündigt werden.
 3
 Gesuche um eine Kostenübernahmegarantie zu Gunsten von erwachsenen Personen erfordern deren Einwilligung.
-1
 
 4.
 
@@ -545,6 +526,10 @@ Grundsätze
 
 Kostenbeteiligung und
 Leistungsabgeltung
+
+10
+
+KOSTENÜBERNAHMEGARANTIE
 
 REGELN FÜR ERWACHSENE PERSONEN MIT
 BEHINDERUNGEN GEMÄSS BEREICH B
@@ -562,26 +547,25 @@ Vermögens.
 Die Berechnung der Kostenbeteiligung erfolgt nach den im Wohnkanton
 geltenden Regeln.
 Art. 29
+1
 Die Kostenbeteiligung wird von der Einrichtung bei der Person oder deren gesetzlichen Vertretung auf Grund der Kostenübernahmegarantie des
 Wohnkantons eingefordert.
 2
 Verbleibt nach Abzug der Kostenbeteiligung von der Leistungsabgeltung
 ein ungedeckter Betrag, so gilt der Wohnkanton diesen der Einrichtung
 ab.
-1
+
+Interkantonale Vereinbarung für soziale Einrichtungen (IVSE)
 
 5.
+
+546.710
 
 REGELN FÜR DEN BEREICH C
 
 Art. 30
 Für das Verfahren im Bereich C kann der Vorstand VK eine spezielle
 Richtlinie erlassen.
-10
-
-1.07.2009
-
-Interkantonale Vereinbarung für soziale Einrichtungen (IVSE)
 
 IV.
 
@@ -590,8 +574,6 @@ Einrichtungen
 1.
 
 LISTE DER EINRICHTUNGEN
-
-546.710
 
 Art. 31
 1
@@ -623,6 +605,12 @@ einwandfreien Betrieb.
 2
 Der Vorstand VK erlässt Rahmenrichtlinien zu den Qualitätsanforderungen.
 
+11
+
+546.710
+
+Interkantonale Vereinbarung für soziale Einrichtungen (IVSE)
+
 3.
 
 KOSTENRECHNUNG
@@ -632,14 +620,6 @@ Art. 34
 Die Standortkantone sorgen dafür, dass die ihnen unterstellten Einrichtungen eine Kostenrechnung führen.
 2
 Der Vorstand VK erlässt Richtlinien zur Kostenrechnung.
-
-1.07.2009
-
-11
-
-546.710
-
-Interkantonale Vereinbarung für soziale Einrichtungen (IVSE)
 
 V.
 Streitbeilegung
@@ -690,18 +670,18 @@ SODK zuhanden des Vorstandes VK mindestens 30 Tage vor dem Beitrittstermin zugeh
 3
 In der Beitrittserklärung wird angegeben, für welche Bereiche gemäss
 Artikel 2 der Beitritt erfolgt.
-4
+
+Interkantonale Vereinbarung für soziale Einrichtungen (IVSE)
+
+546.710
+
 Die Beitrittserklärung ist nur gültig, wenn gleichzeitig die Mitgliedschaft
 bei der IHV, soweit diese in den Bereichen A und B besteht, gekündigt
 wird.
 
-1.07.2009
-
-Interkantonale Vereinbarung für soziale Einrichtungen (IVSE)
+4
 
 2.
-
-546.710
 
 KÜNDIGUNG DER IVSE
 
@@ -731,6 +711,22 @@ VK legt anschliessend den Zeitpunkt für das Inkrafttreten fest und orientiert d
 2
 Das Inkraftsetzen hat spätestens zwölf Monate nach Erreichen des Quorums zu erfolgen.
 
+Inkrafttreten der
+IVSE vom 13.
+Dezember 2002
+
+Art. 39bis
+1
+Die Teilrevision vom 23. November 2018 ist ab ihrem Inkrafttreten auf Inkrafttreten der
+Teilrevision vom
+alle bestehenden und neuen Platzierungen anwendbar.
+23. November
+2
+Sie tritt spätestens nach 12 Monaten in Kraft, nachdem ihr mindestens 18 2018
+Kantone beigetreten sind.
+3
+Der Vorstand VK legt das Datum des Inkrafttretens fest.
+
 4.
 
 AUFHEBUNG DER IVSE
@@ -743,20 +739,20 @@ IVSE aufzuheben.
 Der Vorstand VK meldet die Unterschreitung des Quorums an die
 SODK. Die SODK legt den Zeitpunkt für die Aufhebung fest und teilt ihn
 den Kantonen sowie dem Fürstentum Liechtenstein mit.
-3
-Ein allfälliger Liquidationsgewinn ist der SODK zu überweisen.
-Art. 41
-Vor der Aufhebung der IVSE erteilte Kostenübernahmegarantien behalten Kostenübernahme
-garantien
-ihre Gültigkeit.
-
-1.07.2009
-
 13
 
 546.710
 
 Interkantonale Vereinbarung für soziale Einrichtungen (IVSE)
+
+3
+
+Ein allfälliger Liquidationsgewinn ist der SODK zu überweisen.
+
+Art. 41
+Kostenübernahme Vor der Aufhebung der IVSE erteilte Kostenübernahmegarantien behalten
+garantien
+ihre Gültigkeit.
 
 V.
 Kostengutsprachen/Kostenübernahmegarantien
@@ -785,8 +781,6 @@ dem Beitritt ihre gemäss Artikel 2 und 23 angepasste und bereinigte Liste
 der Einrichtungen dem Sekretariat der SODK ein.
 1
 
-1.07.2009
-
 Interkantonale Vereinbarung für soziale Einrichtungen (IVSE)
 
 546.710
@@ -796,7 +790,7 @@ Inkrafttreten der IVSE:
 A)
 
 BESTÄTIGUNG, DASS DIE VORAUSSETZUNGEN
-FÜR DAS INKRAFTTRETEN DER IVSE, ERFÜLLT
+FÜR DAS INKRAFTTRETEN DER IVSE ERFÜLLT
 SIND:
 
 Der Vorstand der SODK hat an seiner Sitzung vom 28.1.2005 davon
@@ -832,8 +826,6 @@ Die Präsidentin
 sig. K. Hilber
 Kathrin Hilber, Regierungsrätin
 
-1.07.2009
-
 15
 
 546.710
@@ -866,61 +858,42 @@ Regierungsrätin
 
 Margrith Hanselmann
 
-1.07.2009
-
 Interkantonale Vereinbarung für soziale Einrichtungen (IVSE)
 
 546.710
 
 Anhang 2 zur IVSE
 Abkürzungen
-AE
-ANA
-BU
 EDK
-FDK
 GDK
 
-KKJPD
+IFEG
+
 IHV
-IV
-IVG
+IRV
 IVSE
-KüG
-LA
-LSMG
-RK
+KKJPD
+NFA
 SKV IVSE
 SODK
-StGB
 VK
-ZUG
 
-1.07.2009
-
-Anrechenbarer Ertrag
-Anrechenbarer Nettoaufwand
-Beiträge der Unterhaltspflichtigen
 Schweizerische Konferenz der kantonalen Erziehungsdirektoren
-Schweizerische Konferenz der kantonalen Finanzdirektoren
 Schweizerische Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren (früher Sanitätsdirektoren genannt)
+Bundesgesetz vom 6. Oktober 2006 über die
+Institutionen zur Förderung der Eingliederung von
+invaliden Personen
+Interkantonale Heimvereinbarung
+Rahmenvereinbarung vom 24. Juni 2005 für die
+interkantonale Zusammenarbeit mit Lastenausgleich
+Interkantonale Vereinbarung für soziale Einrichtungen
 Schweizerische Konferenz der kantonalen Justiz- und
 Polizeidirektoren
-Interkantonale Heimvereinbarung
-Invalidenversicherung
-Bundesgesetz über die Invalidenversicherung
-Interkantonale Vereinbarung für soziale Einrichtungen
-Kostenübernahmegarantie
-Leistungsabgeltung
-Bundesgesetz vom 5. Okt. 1984 über die Leistungen
-des Bundes für den Straf- und Massnahmenvollzug
-Regionalkonferenz
+Neugestaltung des Finanzausgleichs und der Aufgabenteilung
 Schweizerische Konferenz der Verbindungsstellen
 IVSE
 Schweizerische Konferenz der kantonalen Sozialdirektoren
-Schweizerisches Strafgesetzbuch
 Vereinbarungskonferenz
-Bundesgesetz über die Zuständigkeit für die Unterstützung Bedürftiger
 
 17
 
@@ -931,7 +904,7 @@ Interkantonale Vereinbarung für soziale Einrichtungen (IVSE)
 Anhang 3 zur IVSE
 Liste der Vereinbarungskantone mit den Bereichen für die der
 Beitritt gilt (in der Reihenfolge der Beschlüsse)
-Stand vom 1.1.2008:
+Stand vom 1.1.2015:
 
 18
 
@@ -1127,8 +1100,6 @@ ZG
 
 A, B, C, D
 
-1.07.2009
-
 Interkantonale Vereinbarung für soziale Einrichtungen (IVSE)
 
 Kanton:
@@ -1195,8 +1166,253 @@ GE
 
 A, B, C, D
 
-1.07.2009
+GR
+
+22.10.2008
+
+01.04.2009
+
+A, B, C, D
+
+SH
+
+27.10.2008
+
+01.01.2009
+
+A, D
+
+BS
+
+10.03.2009
+
+01.07.2009
+
+C
+
+FL
+
+10.11.2009
+
+01.01.2010
+
+A, D
+
+SG
+
+08.10.2013
+
+01.01.2015
+
+C
+
+NW
+
+26.11.2014
+
+01.01.2015
+
+C
 
 546.710
 
 19
+
+546.710
+
+Interkantonale Vereinbarung für soziale Einrichtungen (IVSE)
+
+Anhang 4 zur IVSE
+Ratifizierung der Anpassungen der IVSE an die NFA mit
+Inkrafttreten per 1. Januar 2008
+Alle Kantone sowie das Fürstentum Liechtenstein haben die an die NFA
+angepasste IVSE mit Inkrafttreten per 1. Januar 2008 ratifiziert (in der
+chronologischen Reihenfolge der Beschlüsse):
+
+20
+
+Kanton:
+
+Beschluss vom:
+
+BL
+
+06.11.2007
+
+AG
+
+07.11.2007
+
+ZH
+
+14..11.2007
+
+AR
+
+11.12.2007
+
+AI
+
+01.01.2008
+
+SO
+
+01.01.2008
+
+FL
+
+01.01.2008
+
+TI
+
+01.01.2008
+
+SH
+
+08.01.2008
+
+OW
+
+15.01.2008
+
+UR
+
+22.01.2008
+
+GL
+
+23.01.2008
+
+NE
+
+06.02.2008
+
+VD
+
+20.02.2008
+
+NW
+
+26.02.2008
+
+TG
+
+15.04.2008
+
+LU
+
+06.05.2008
+
+VS
+
+07.05.2008
+
+SZ
+
+01.07.2008
+
+GR
+
+22.10.2008
+
+ZG
+
+16.12.2008
+
+Interkantonale Vereinbarung für soziale Einrichtungen (IVSE)
+
+Kanton:
+
+Beschluss vom:
+
+BS
+
+10.03.2009
+
+BE
+
+25.03.2009
+
+SG
+
+26.01.2010
+
+GE
+
+15.05.2010
+
+FR
+
+10.12.2010
+
+JU
+
+23.03.2011
+
+546.710
+
+21
+
+546.710
+
+Interkantonale Vereinbarung für soziale Einrichtungen (IVSE)
+
+Anhang 5 zur IVSE
+Ratifizierung der Änderung der IVSE:
+Anpassung Zuständigkeitsregelung für den Bereich A
+Stand: 12. Mai 2020
+Folgende Kantone/FL haben die Änderung der IVSE vom 23. November
+2018 ratifiziert (in der chronologischen Reihenfolge der Beschlüsse):
+Kanton
+LU
+SO
+ZH
+AI
+TI
+BE
+OW
+BS
+UR
+AG
+GL
+NW
+SZ
+JU
+TG
+SH
+AR
+GR
+BL
+SG
+ZG
+NE
+
+22
+
+Beschluss
+Regierungsratsbeschluss vom 22. Februar 2019
+Regierungsratsbeschluss vom 26. Februar 2019
+Regierungsratsbeschluss vom 13. März 2019
+Beschluss der Standeskommission vom 19. März 2019
+Beschluss des Staatsrates (Consiglio di Stato)
+vom 27. März 2019
+Regierungsratsbeschluss vom 24. April 2019
+Regierungsratsbeschluss vom 30. April 2019
+Regierungsratsbeschluss vom 14. Mai 2019
+Regierungsratsbeschluss vom 14. Mai 2019
+Regierungsratsbeschluss vom 26. Juni 2019
+Beschluss des Landrates vom 28. August 2019
+Beschluss des Landrates vom 28. August 2019
+Regierungsratsbeschluss vom 10. September 2019
+Beschluss des Parlamentes vom 2. Oktober 2019
+Beschluss des Grossen Rates vom 23. Oktober 2019
+Beschluss des Kantonsrates vom 28. Oktober 2019;
+Inkrafttreten am 1. April 2020
+Beschluss des Kantonsrates vom 28. Oktober 2019
+Beschluss des Grossen Rates vom 4. Dezember 2019;
+Inkrafttreten am 17. März 2020
+Regierungsratsbeschluss vom 28. Januar 2020
+Beschluss des Kantonsrates vom 18. Februar 2020;
+Inkrafttreten am 21. April 2020
+Regierungsratsbeschluss vom 25. Februar 2020
+Regierungsratsbeschluss vom 23. März 2020

@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "546.710"
 title: "Interkantonale Vereinbarung für soziale Einrichtungen"
 lang: "rm"
-version: "2009-04-01"
-source: "https://www.lexfind.ch/tolv/51886/rm"
+version: "2020-06-01"
+source: "https://www.lexfind.ch/tolv/188421/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9803"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Cunvegna interchantunala davart las instituziuns
 socialas (CIIS)
-dals 13 da december 2002 (stadi dal 1. da schaner 2008)
+dals 13 da december 2002 (stadi dal 1. da zercladur 2020)
 
 Preambel
 En vista al fatg
@@ -59,9 +59,7 @@ Art. 2
 Secturs
 La CIIS cumpiglia las instituziuns dals suandants secturs:
 A Instituziuns staziunaras che dattan – sin basa dal dretg federal u
-chantunal – alloschi a persunas fin a la cumplenida da lur 20avel onn
-1-1-2011
-
+chantunal – alloschi a persunas fin a la cumplenida da lur 25avel onn
 1
 
 546.710
@@ -119,8 +117,6 @@ medicinala na fan betg part da questa cunvegna.
 
 2
 
-1-1-2011
-
 Cunvegna interchantunala davart las instituziuns socialas (CIIS)
 
 546.710
@@ -169,8 +165,6 @@ relaschada da la suprastanza da la CC.
 
 1) CS 831.20
 
-1-1-2011
-
 3
 
 546.710
@@ -194,6 +188,13 @@ Art. 5
 La dimora en ina instituziun tenor l'artitgel 2 alinea 1 sectur B litera b na
 mida betg la cumpetenza vertenta areguard la prestaziun da la garanzia da
 surpigliar ils custs.
+1bis
+Sch'ina persuna che ha sia dimora en ina instituziun tenor l'artitgel 2
+alinea 1 sectur A stabilescha ses domicil da dretg civil al lieu da
+l'instituziun u sch'ella fa quai durant sia dimora en ina instituziun tenor
+l'artitgel 2 alinea 1 sectur A, è il chantun, nua ch'ils geniturs u in dals
+geniturs avevan l'ultim domicil da dretg civil responsabel da prestar la
+garanzia da surpigliar ils custs.
 2
 Per indemnisaziuns da prestaziuns da la scolaziun speziala externa sto
 quel chantun prestar la garanzia da surpigliar ils custs, en il qual la scolara
@@ -229,24 +230,22 @@ La CC consultescha la CDEP, la CDCGP e la CDS per las decisiuns
 ch'ella sto prender sin basa da l'artitgel 8 litera a e da l'artitgel 9 literas g e
 h CIIS.
 Art. 7
-1
 Ils organs da la CC èn:
 a) la CC;
 b) la suprastanza da la CC;
 c) la conferenza svizra dals posts da contact da la CIIS;
+1
+
+Cunvegna interchantunala davart las instituziuns socialas (CIIS)
+
+546.710
+
 d) las conferenzas regiunalas;
 e) la cumissiun da revisiun da quints.
 2
 Elecziuns e votaziuns:
 a) Per che conclus ed elecziuns sajan valaivels, sto – cun resalva da
 l'artitgel 8 litera a – esser preschenta la mesadad da las commembras
-
-1-1-2011
-
-Cunvegna interchantunala davart las instituziuns socialas (CIIS)
-
-546.710
-
 e dals commembers che han il dretg da votar e ch'èn previs tenor la
 CIIS per occupar ils organs.
 b) Tar votaziuns decida la maioritad da las vuschs valaivlas ch'èn
@@ -292,20 +291,21 @@ directivas generalas davart la qualitad tenor l'artitgel 33 alinea 2,
 •
 directivas per la calculaziun dals custs tenor l'artitgel 34 alinea 2;
 h) deliberar recumandaziuns;
-i) coordinar las purschidas tranter las regiuns ed evaluar periodicamain
-las purschidas cun las regiuns;
-k) prender tut las decisiuns che n'èn betg chaussa d'in auter organ.
-2
-La presidenta u il president da la conferenza svizra dals posts da contact
-da la CIIS sa participescha a las sesidas da la suprastanza da la CC, e quai
-cun vusch consultativa per las fatschentas da la CIIS.
-1-1-2011
 
 5
 
 546.710
 
 Cunvegna interchantunala davart las instituziuns socialas (CIIS)
+i)
+
+coordinar las purschidas tranter las regiuns ed evaluar periodicamain
+las purschidas cun las regiuns;
+k) prender tut las decisiuns che n'èn betg chaussa d'in auter organ.
+2
+La presidenta u il president da la conferenza svizra dals posts da contact
+da la CIIS sa participescha a las sesidas da la suprastanza da la CC, e quai
+cun vusch consultativa per las fatschentas da la CIIS.
 
 2.
 Designaziun
@@ -357,22 +357,24 @@ Las conferenzas regiunalas èn cumpetentas per:
 a) eleger duas represchentantas u dus represchentants sco commembras
 e sco commembers da la conferenza svizra dals posts da contact da la
 CIIS;
-b) coordinar las purschidas d'instituziuns tranter ils chantuns entaifer lur
-regiun;
-c) barattar infurmaziuns en il senn da l'artitgel 1 alinea 2 e trametter
-vinavant quellas a la conferenza svizra dals posts da contact da la
-CIIS;
-d) far propostas a la conferenza svizra dals posts da contact da la CIIS,
-en spezial areguard la recepziun d'ina instituziun u areguard la
-stritgada d'ina instituziun da la glista da las instituziuns.
-
-1-1-2011
 
 Cunvegna interchantunala davart las instituziuns socialas (CIIS)
+b)
+c)
+d)
 
 4.
 
 546.710
+
+coordinar las purschidas d'instituziuns tranter ils chantuns entaifer lur
+regiun;
+barattar infurmaziuns en il senn da l'artitgel 1 alinea 2 e trametter
+vinavant quellas a la conferenza svizra dals posts da contact da la
+CIIS;
+far propostas a la conferenza svizra dals posts da contact da la CIIS,
+en spezial areguard la recepziun d'ina instituziun u areguard la
+stritgada d'ina instituziun da la glista da las instituziuns.
 
 CONFERENZA SVIZRA DALS POSTS DA CONTACT
 DA LA CIIS
@@ -414,21 +416,22 @@ la CIIS sco er – per regla – ils secretariats da gruppas spezialisadas ad
 hoc.
 3
 stritgà
-Art. 18
-1
-Ils custs che resultan tras l'applicaziun da questa cunvegna vegnan Custs
-surpigliads da la CC.
-2
-Il secretariat central da la CDAS metta a quint quests custs als chantuns
-da cunvegna e procura per l'incassament.
-
-1-1-2011
 
 7
 
 546.710
 
+Custs
+
 Cunvegna interchantunala davart las instituziuns socialas (CIIS)
+
+Art. 18
+Ils custs che resultan tras l'applicaziun da questa cunvegna vegnan
+surpigliads da la CC.
+2
+Il secretariat central da la CDAS metta a quint quests custs als chantuns
+da cunvegna e procura per l'incassament.
+1
 
 III.
 
@@ -489,23 +492,21 @@ quellas èn destinadas al manaschi.
 3
 La suprastanza da la CC relascha ina directiva tar ils artitgels 20 e 21.
 Art. 22
-1
 L'autezza da las contribuziuns da las persunas che han obligaziuns da
 mantegniment en il rom da la CIIS correspunda a la media da las expensas
-quotidianas per la dunsena e per l'alloschi per ina persuna che viva en
-relaziuns simplas.
-2
-Contribuziuns che na vegnan betg pajadas da las persunas che han
-obligaziuns da mantegniment pon vegnir messas a quint a l'agid social.
 
-1-1-2011
+1
 
 Cunvegna interchantunala davart las instituziuns socialas (CIIS)
 
 546.710
 
+quotidianas per la dunsena e per l'alloschi per ina persuna che viva en
+relaziuns simplas.
+2
+Contribuziuns che na vegnan betg pajadas da las persunas che han
+obligaziuns da mantegniment pon vegnir messas a quint a l'agid social.
 Art. 23
-1
 Las prestaziuns pon vegnir indemnisadas tant tras la metoda D (cuvrida Metoda
 dal deficit) sco er tras la metoda P (pauschalas).
 2
@@ -515,8 +516,9 @@ instituziun areguard la metoda P, vegn applitgada la metoda D.
 Ils chantuns da cunvegna prendan en mira da midar da la metoda D a la
 metoda P. La suprastanza da la CC promova quest process en il rom da
 l'artitgel 1 alinea 2.
-Art. 24
 1
+
+Art. 24
 Unitad da
 Sco unitad da calculaziun vala il di chalendar.
 calculaziun
@@ -535,7 +537,10 @@ d'instrucziun, da terapia u da cussegliaziun sco unitad da calculaziun.
 2
 Tar la metoda P poi vegnir divergià da las unitads da calculaziun tenor
 ils alineas 1, 1bis, 1ter ed 1quater.
+1
+
 Art. 25
+1
 L'instituziun dal chantun da staziunament po metter a quint mensilmain Incassament
 ils custs als posts ed a las persunas ch'èn obligads da pajar. Ils quints ston
 vegnir pajads entaifer 30 dis suenter lur entrada.
@@ -546,7 +551,6 @@ ils quints entaifer il termin da pajament, admonescha l'instituziun en scrit.
 5 pertschient.
 3
 En cas da problems cun l'incassament gida il chantun da domicil.
-1
 
 3.
 
@@ -556,26 +560,22 @@ Art. 26
 1
 Il post da contact dal chantun da staziunament procura per la garanzia da Andament
 surpigliar ils custs tar il post da contact dal chantun da domicil, e quai
-avant che la persuna vegn collocada en l'instituziun u avant ch'ella entra
-en l'instituziun.
-2
-Sche la dumonda davart la garanzia da surpigliar ils custs na po – per
-motivs d'urgenza – betg vegnir fatga avant che la persuna vegn collocada
-
-1-1-2011
-
 9
 
 546.710
 
 Cunvegna interchantunala davart las instituziuns socialas (CIIS)
+avant che la persuna vegn collocada en l'instituziun u avant ch'ella entra
+en l'instituziun.
+2
+Sche la dumonda davart la garanzia da surpigliar ils custs na po – per
+motivs d'urgenza – betg vegnir fatga avant che la persuna vegn collocada
 en l'instituziun u avant ch'ella entra en l'instituziun, sto questa dumonda
 vegnir prendida suenter uschè svelt sco pussaivel.
 
 Modalitads
 
 Art. 27
-1
 La garanzia da surpigliar ils custs po vegnir limitada e po vegnir
 cumbinada cun cundiziuns. En cas d'ina midada dal chantun da domicil
 procura il chantun da staziunament per ina nova garanzia da surpigliar ils
@@ -586,6 +586,7 @@ observond in termin da 6 mais.
 3
 Dumondas davart la garanzia da surpigliar ils custs a favur da persunas
 creschidas dovran il consentiment da questas persunas.
+1
 
 4.
 
@@ -596,6 +597,8 @@ Participaziun als
 custs ed
 indemnisaziun da
 las prestaziuns
+
+10
 
 REGLAS PER PERSUNAS CRESCHIDAS CUN
 IMPEDIMENTS TENOR IL SECTUR B
@@ -615,27 +618,25 @@ las prestaziuns.
 La participaziun als custs vegn calculada tenor las reglas che valan en il
 chantun da domicil.
 Art. 29
-1
 La participaziun als custs vegn incassada da l'instituziun tar la persuna
 pertutgada u tar sia represchentanza legala sin basa da la garanzia da
 surpigliar ils custs ch'è vegnida concedida dal chantun da domicil.
 2
 Sch'i resta in import betg cuvrì suenter la deducziun da la participaziun
 als custs, indemnisescha il chantun da domicil quest import a l'instituziun.
+1
+
+Cunvegna interchantunala davart las instituziuns socialas (CIIS)
 
 5.
+
+546.710
 
 REGLAS PER IL SECTUR C
 
 Art. 30
 Per la procedura en il sectur C po la suprastanza da la CC relaschar ina
 directiva speziala.
-
-10
-
-1-1-2011
-
-Cunvegna interchantunala davart las instituziuns socialas (CIIS)
 
 IV.
 
@@ -644,8 +645,6 @@ Instituziuns
 1.
 
 GLISTA DA LAS INSTITUZIUNS
-
-546.710
 
 Art. 31
 1
@@ -660,6 +659,7 @@ Sche tschertas partiziuns d'ina instituziun na fan betg part da la CIIS,
 designescha il chantun da staziunament expressivamain quellas partiziuns,
 per las qualas la CIIS duai vegnir applitgada.
 Art. 32
+1
 Il secretariat central da la CDAS maina ina glista da las instituziuns Glista
 respectivamain da quellas partiziuns ch'èn suttamessas a la CIIS. El maina
 questa glista confurm als secturs tenor l'artitgel 2 alinea 1 sco er confurm
@@ -669,7 +669,6 @@ CIIS.
 Ils posts da contact communitgeschan immediatamain tut las mutaziuns
 al secretariat central da la CDAS, che actualisescha permanentamain la
 glista.
-1
 
 2.
 
@@ -685,6 +684,12 @@ economica.
 La suprastanza da la CC relascha directivas generalas davart las
 pretensiuns da qualitad.
 
+11
+
+546.710
+
+Cunvegna interchantunala davart las instituziuns socialas (CIIS)
+
 3.
 
 CALCULAZIUN DALS CUSTS
@@ -696,14 +701,6 @@ suttamessas mainian ina calculaziun dals custs.
 2
 La suprastanza da la CC relascha directivas davart la calculaziun dals
 custs.
-
-1-1-2011
-
-11
-
-546.710
-
-Cunvegna interchantunala davart las instituziuns socialas (CIIS)
 
 V.
 Regulaziun
@@ -733,6 +730,8 @@ Participaziun
 
 Procedura
 
+12
+
 VI.
 
 Disposiziuns finalas e transitoricas
@@ -749,7 +748,6 @@ realisescha la procedura da participaziun.
 Sa participar pon ils chantuns da la Svizra sco er il principadi da
 Liechtenstein.
 Art. 37
-1
 La participaziun a la CIIS po vegnir declerada per il cumenzament da
 mintga quartal.
 2
@@ -759,6 +757,12 @@ central da la CDAS per mauns da la suprastanza da la CC, e quai almain
 3
 En la decleraziun da participaziun vegnan inditgads ils secturs tenor
 l'artitgel 2, als quals il chantun vul sa participar.
+1
+
+Cunvegna interchantunala davart las instituziuns socialas (CIIS)
+
+546.710
+
 4
 La decleraziun da participaziun è mo valaivla, sche la commembranza
 tar la CIC vegn desditga per ils secturs A e B.
@@ -771,14 +775,6 @@ Art. 38
 1
 La desditga da la CIIS sto vegnir inoltrada en scrit al secretariat central
 da la CDAS per mauns da la suprastanza da la CC.
-12
-
-1-1-2011
-
-Cunvegna interchantunala davart las instituziuns socialas (CIIS)
-
-546.710
-
 2
 L'extrada daventa valaivla a la fin da l'onn chalendar che suonda l'onn
 che la desditga è vegnida inoltrada.
@@ -794,13 +790,28 @@ ENTRADA EN VIGUR DA LA CIIS
 
 Art. 39
 1
-Uschespert che mintgamai almain dus chantuns d'almain trais regiuns èn
-sa participads ad almain dus secturs, nominescha la CDAS ils organs. La
-suprastanza da la CC fixescha alura il termin da l'entrada en vigur da la
+Uschespert che mintgamai almain dus chantuns d'almain trais regiuns èn Entrada en vigur
+la CIIS dals 13
+sa participads ad almain dus secturs, nominescha la CDAS ils organs. La da
+da december
+suprastanza da la CC fixescha alura il termin da l'entrada en vigur da la 2002
 CIIS ed infurmescha ils chantuns ed il principadi da Liechtenstein.
 2
 La CIIS sto vegnir messa en vigur il pli tard 12 mais, suenter ch'il
 quorum è vegnì cuntanschì.
+Art. 39bis
+1
+A partir da sia entrada en vigur è la revisiun parziala dals 23 da Entrada en vigur
+la revisiun
+november 2018 applitgabla per tut ils plazzaments existents u per tut ils da
+parziala dals 23
+plazzaments novs.
+da november
+2
+Ella entra en vigur il pli tard 12 mais suenter che almain 18 chantuns èn 2018
+sa participads.
+3
+La suprastanza da la CC fixescha la data da l'entrada en vigur.
 
 4.
 
@@ -817,43 +828,44 @@ communitgescha quest termin als chantuns ed al principadi da
 Liechtenstein.
 3
 In eventual gudogn da liquidaziun sto vegnir pajà a la CDAS.
-Art. 41
-Las garanzias da surpigliar ils custs ch'èn vegnidas concedidas avant Garanzias da
+13
+
+546.710
+
+Garanzias da
 surpigliar ils custs
+
+Cunvegna interchantunala davart las instituziuns socialas (CIIS)
+
+Art. 41
+Las garanzias da surpigliar ils custs ch'èn vegnidas concedidas avant
 l'aboliziun da la CIIS restan en vigur.
 
 V.
+Garanzias per ils
+custs; garanzias
+da surpigliar ils
+custs
+
+Glista
+
+14
 
 REGULAZIUNS TRANSITORICAS PER LA CIC/CIIS
 
 Art. 42
 1
-Las garanzias existentas per ils custs, ch'èn vegnidas concedidas sin basa Garanzias per ils
-garanzias
-da la CIC, restan en vigur per ils chantuns da cunvegna sco garanzias da custs;
-da surpigliar ils
+Las garanzias existentas per ils custs, ch'èn vegnidas concedidas sin basa
+da la CIC, restan en vigur per ils chantuns da cunvegna sco garanzias da
 surpigliar ils custs. L'artitgel 27 alinea 2 vala analogamain.
-custs
 2
 Per garanzias existentas da surpigliar ils custs, tar las qualas
 l'indemnisaziun da las prestaziuns vegn midada pervia da l'aboliziun da
 las contribuziuns da la AI, ston vegnir inoltradas fin ils 31 da mars 2008
 novas dumondas al chantun da domicil. Quai vala er per prestaziuns, per
 las qualas i n'èn anc vegnidas prestadas naginas garanzias da surpigliar ils
-1-1-2011
-
-13
-
-546.710
-
-Cunvegna interchantunala davart las instituziuns socialas (CIIS)
 custs fin ils 31 da december 2007, premess che la calculaziun da
 l'indemnisaziun da las prestaziuns sa midia.
-
-Glista
-
-14
-
 Art. 43
 1
 La glista da las chasas da dimora e da las instituziuns tenor l'artitgel 8
@@ -863,8 +875,6 @@ instituziuns tenor ils artitgels 31 e 32 CIIS.
 Entaifer 6 mais suenter lur participaziun inoltreschan ils chantuns da
 cunvegna al secretariat da la CDAS la glista da lur instituziuns ch'els han
 adattà e rectifitgà tenor ils artitgels 2 e 23.
-
-1-1-2011
 
 Cunvegna interchantunala davart las instituziuns socialas (CIIS)
 
@@ -924,8 +934,6 @@ sig. K. Hilber
 Kathrin Hilber,
 guvernativa
 
-1-1-2011
-
 cussegliera
 
 15
@@ -962,68 +970,47 @@ cussegliera guvernativa
 
 Margrith Hanselmann
 
-1-1-2011
-
 Cunvegna interchantunala davart las instituziuns socialas (CIIS)
 
 546.710
 
 Agiunta 2 da la CIIS
 Scursanidas
-RI
-ENI
-CPOM
 CDEP
-CDF
 CDS
+LIPInv
 
-CDCGP
-OIM
-AI
-LAI
+OLIM
+CBI
+
 CIIS
-GSC
-IP
-LPCM
-CR
+CDCGP
+NGF
 CPC CIIS
 CDAS
-CP
 CC
-LFS
 
-1-1-2011
-
-retgav imputabel
-expensas nettas imputablas
-contribuziuns da las persunas che han obligaziuns da
-mantegniment
-conferenza svizra da las directuras e dals directurs
-chantunals da l'educaziun publica
-conferenza svizra da las directuras e dals directurs
-chantunals da finanzas
-conferenza svizra da las directuras e dals directurs
-chantunals da sanadad (pli baud: directuras e directurs
-da sanitad)
-conferenza svizra da las directuras e dals directurs
-chantunals da giustia e polizia
+conferenza svizra dals directurs chantunals da
+l'educaziun publica
+conferenza da las directuras e dals directurs chantunals
+da sanadad (pli baud numnads directurs da sanitad)
+lescha federala dals 6 d'october 2006 davart las
+instituziuns per promover l'integraziun da persunas
+invalidas
 cunvegna interchantunala davart las chasas da dimora
-assicuranza d'invaliditad
-lescha federala davart l'assicuranza d'invaliditad
+cunvegna da basa dals 24 da zercladur 2005 per la
+collavuraziun interchantunala cun gulivaziun da las
+grevezzas
 cunvegna interchantunala davart las instituziuns
 socialas
-garanzia da surpigliar ils custs
-indemnisaziun da las prestaziuns
-lescha federala davart las prestaziuns da la
-confederaziun per l'execuziun da chastis e da mesiras
-conferenza regiunala
-conferenza svizra dals posts da contact da la CIIS
 conferenza svizra da las directuras e dals directurs
-chantunals dals affars socials
-cudesch penal svizzer
+chantunals da giustia e polizia
+refurma da la gulivaziun da finanzas e da la
+repartiziun da las incumbensas
+conferenza svizra dals posts da contact da la CIIS
+conferenza da las directuras e dals directurs chantunals
+dals affars socials
 conferenza da la cunvegna
-lescha federala davart la cumpetenza per il sustegn da
-persunas basegnusas
 
 17
 
@@ -1034,7 +1021,7 @@ Cunvegna interchantunala davart las instituziuns socialas (CIIS)
 Agiunta 3 da la CIIS
 Glista dals chantuns da cunvegna cun ils secturs, als quals ils
 chantuns èn sa participads (tenor la successiun dals conclus)
-Stadi dal 1. da schaner 2008
+Stadi dal 1. da schaner 2015
 
 18
 
@@ -1222,7 +1209,6 @@ AI
 01-01-2007
 
 A, B
-1-1-2011
 
 Cunvegna interchantunala davart las instituziuns socialas (CIIS)
 
@@ -1299,8 +1285,264 @@ GE
 
 A, B, C, D
 
-1-1-2011
+GR
+
+22-10-2008
+
+01-04-2009
+
+A, B, C, D
+
+SH
+
+27-10-2008
+
+01-01-2009
+
+A, D
+
+BS
+
+10-03-2009
+
+01-07-2009
+
+C
+
+FL
+
+10-11-2009
+
+01-01-2010
+
+A, D
+
+SG
+
+08-10-2013
+
+01-01-2015
+
+C
+
+NW
+
+26-11-2014
+
+01-01-2015
+
+C
 
 546.710
 
 19
+
+546.710
+
+Cunvegna interchantunala davart las instituziuns socialas (CIIS)
+
+Agiunta 4 da la CIIS
+
+Ratificaziun da las adattaziuns da la CIIS a la NGF che entran
+en vigur il 1. da schaner 2008
+Tut ils chantuns sco er il Principadi da Liechtenstein han ratifitgà la CIIS
+adattada a la NGF ch'è entrada en vigur il 1. da schaner 2008 (en la
+successiun cronologica dals conclus):
+
+20
+
+Chantun:
+
+Conclus dals:
+
+BL
+
+06-11-2007
+
+AG
+
+07-11-2007
+
+ZH
+
+14-11-2007
+
+AR
+
+11-12-2007
+
+AI
+
+01-01-2008
+
+SO
+
+01-01-2008
+
+FL
+
+01-01-2008
+
+TI
+
+01-01-2008
+
+SH
+
+08-01-2008
+
+OW
+
+15-01-2008
+
+UR
+
+22-01-2008
+
+GL
+
+23-01-2008
+
+NE
+
+06-02-2008
+
+VD
+
+20-02-2008
+
+NW
+
+26-02-2008
+
+TG
+
+15-04-2008
+
+LU
+
+06-05-2008
+
+VS
+
+07-05-2008
+
+SZ
+
+01-07-2008
+
+GR
+
+22-10-2008
+
+ZG
+
+16-12-2008
+
+Cunvegna interchantunala davart las instituziuns socialas (CIIS)
+
+Chantun:
+
+Conclus dals:
+
+BS
+
+10-03-2009
+
+BE
+
+25-03-2009
+
+SG
+
+26-01-2010
+
+GE
+
+15-05-2010
+
+FR
+
+10-12-2010
+
+JU
+
+23-03-2011
+
+546.710
+
+21
+
+546.710
+
+Cunvegna interchantunala davart las instituziuns socialas (CIIS)
+
+Agiunta 5 da la CIIS
+Ratificaziun da las midadas da la CIIS:
+Adattaziun da la regulaziun da las cumpetenzas per il sectur A
+Versiun: 12 da matg 2020
+Ils suandants chantuns ed il Principadi da Liechtenstein han ratifitgà la
+midada da la CIIS dals 23 da november 2018 (en la successiun
+cronologica dals conclus):
+Chantun
+LU
+SO
+ZH
+AI
+TI
+BE
+OW
+BS
+UR
+AG
+GL
+NW
+SZ
+JU
+TG
+SH
+AR
+GR
+BL
+SG
+
+22
+
+Conclus
+conclus da la Regenza dals 22 da favrer 2019
+conclus da la Regenza dals 26 da favrer 2019
+conclus da la Regenza dals 13 da mars 2019
+conclus da la Regenza (Standeskommission)
+dals 19 da mars 2019
+conclus da la Regenza (Consiglio di Stato)
+dals 27 da mars 2019
+conclus da la Regenza dals 24 d'avrigl 2019
+conclus da la Regenza dals 30 d'avrigl 2019
+conclus da la Regenza dals 14 da matg 2019
+conclus da la Regenza dals 14 da matg 2019
+conclus da la Regenza dals 26 da zercladur 2019
+conclus dal parlament (Landrat) dals 28 d'avust 2019
+conclus dal parlament (Landrat) dals 28 d'avust 2019
+conclus da la Regenza dals 10 da settember 2019
+conclus dal parlament dals 2 d'october 2019
+conclus dal Cussegl grond dals 23 d'october 2019
+conclus dal Cussegl grond (Kantonsrat)
+dals 28 d'october 2019; entrada en vigur il 1. d'avrigl 2020
+conclus dal Cussegl grond (Kantonsrat)
+dals 28 d'october 2019
+conclus dal Cussegl grond dals 4 da december 2019;
+entrada en vigur ils 17 da mars 2020
+conclus da la Regenza dals 28 da schaner 2020
+conclus dal Cussegl grond (Kantonsrat)
+dals 18 da favrer 2020; entrada en vigur ils 21 d'avrigl 2020
+
+Cunvegna interchantunala davart las instituziuns socialas (CIIS)
+ZG
+NE
+
+546.710
+
+conclus da la Regenza dals 25 da favrer 2020
+conclus da la Regenza dals 23 da mars 2020
+
+23
