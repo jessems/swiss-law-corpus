@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "400.120"
 title: "Reglement über die Übernahme der Fahrkosten im öffentlichen Verkehr der Lernenden und Schüler der Sekundarstufe II"
 lang: "de"
-version: "2018-06-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/400.120/versions/2449/show_as_json"
+version: "2020-06-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/400.120/versions/2668/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19527"
 format: "lexwork"
 ---
@@ -13,19 +13,19 @@ format: "lexwork"
 
 Reglement<br>über die Übernahme der Fahrkosten im öffentlichen Verkehr der Lernenden und Schüler der Sekundarstufe II \*
 
-vom 06.06.2012 (Stand 01.06.2018)
+vom 06.06.2012 (Stand 01.06.2020)
 
 Der Staatsrat des Kantons Wallis
 
 eingesehen den Artikel 57 der Verfassung des Kantons Wallis vom 8. März 1907;
 
-eingesehen den Artikel 12 Absatz 3 des Gesetzes über das öffentliche Unterrichtswesen vom 4. Juli 1962;
+eingesehen den Artikel 12 Absatz 3 des Gesetzes über das öffentliche Unterrichtswesen vom 4. Juli 1962 (GUW);
 
-eingesehen das Gemeindegesetz vom 5. Februar 2004;
+eingesehen das Gemeindegesetz vom 5. Februar 2004 (GemG);
 
 eingesehen das Gesetz über die 2. Etappe der Umsetzung der Neuordnung des Finanzausgleichs und der Aufgabenteilung zwischen Bund, Kanton und Gemeinden vom 15. September 2011;
 
-auf Antrag des Departements für Verkehr, Bau und Umwelt und des Departements für Erziehung, Kultur und Sport,
+auf Antrag des für die Mobillität zuständigen Departements und des für die Bildung zuständigen Departements, \*
 
 beschliesst:[^1]
 
@@ -59,7 +59,7 @@ beschliesst:[^1]
 - b) \* Schüler, die vom Departement, das für Bildung zuständig ist, eine Bewilligung haben, eine Ausbildung in einer öffentlichen Schule, ausserhalb des Kantons, zu absolvieren;
 - c) \* Schüler, die vom Departement, das für die Bildung zuständig ist, eine Bewilligung haben, einen Sprachaustausch von mindestens sechs Monaten in einer öffentlichen Schule eines anderen Kantons zu besuchen.
 
-<sup>6</sup> Die Fahrkosten mit den öffentlichen Verkehrsmitteln an den Arbeits- oder den Praktikumsort (Fachmaturitäten Gesundheit-Sozialarbeit, kaufmännische Berufsmaturität (KBM) und weitere) werden nicht berücksichtigt.
+<sup>6</sup> Die Fahrkosten mit den öffentlichen Verkehrsmitteln an den Arbeits- oder den Praktikumsort (Fachmaturität "Soziale Arbeit FM SA", Fachmaturität "Gesundheit FM Ges", Berufsmaturität "Wirtschaft und Dienstleistungen BM-W" und andere) werden nicht berücksichtigt. \*
 
 <sup>7</sup> Für die Lernenden, die die integrierte Berufsmaturität absolvieren (mit verschiedenen Schulorten), entsprechen die Fahrkosten mit den öffentlichen Verkehrsmitteln der Strecke zwischen dem Wohnort und dem am weitesten entfernten Schulort.
 
@@ -80,9 +80,9 @@ beschliesst:[^1]
 
 <sup>2</sup> Die Direktionen der Mittelschulen erledigen die Aktualisierung der Schülerlisten fristgerecht. Sie bestätigen die Richtigkeit der Angaben. \*
 
-<sup>3</sup> Die jeweiligen Dienststellen des für Bildung zuständigen Departements leiten die Listen mit den Lernenden und Schülern, die eine der unter Artikel 3 Buchstabe b des vorliegenden Reglements aufgeführten Schulen besuchen, zur Validierung des Wohnsitzes an die Gemeinden weiter. Für die Überprüfung der Daten gilt als Stichdatum der 31. März des Kalenderjahres. \*
+<sup>3</sup> Die zuständigen Dienststellen des für die Bildung zuständigen Departements kontrollieren die Adressen der Ansässigen, die eine unter Artikel 3 Buchstabe b dieses Reglements definierte Einrichtung besuchen. Für die Überprüfung der Daten gilt als Stichdatum der 31. März des laufenden Jahres. \*
 
-<sup>4</sup> Die jeweiligen Dienststellen des für Bildung zuständigen Departements leiten die von den Gemeinden validierten Listen an den Rail-check-Verantwortlichen weiter. \*
+<sup>4</sup> … \*
 
 <sup>5</sup> Der Rail-Check-Verantwortliche überprüft, ob die auf der Liste aufgeführten Lernenden und Schüler die in Artikel 3 Buchstabe c des vorliegenden Reglements beschriebenen Anspruchsvoraussetzungen erfüllen. Sie erstellt einen Gutschein (nachstehend: Rail-Check) in Zusammenarbeit mit der SBB, auf welchem der Wohnort und der Schulort der Berechtigten aufgeführt werden. \*
 
@@ -106,7 +106,7 @@ beschliesst:[^1]
 
 <sup>1</sup> Die Fahrkosten werden in Form eines Rail-Checks übernommen, der direkt an die Berechtigten versandt wird. Grundsätzlich kann mit dem Rail-Check ein persönliches und nicht-übertragbares Streckenabonnement erworben werden. \*
 
-<sup>1<sup>bis</sup></sup> Die Höhe des Rail-Checks, berechnet vom Transportunternehmen, entspricht im Prinzip der Hälfte des Betrages eines Streckenabonnements 2. Klasse zwischen dem Wohnort und dem Schulort. In jedem Fall entspricht der Maximal-Betrag des Rail-Checks dem halben Preis, auf Basis des Alters des Berechtigten, einen Generalabonnements 2. Klasse. Die Differenz des gewählten Abonnements geht zu Lasten der Eltern. \*
+<sup>1<sup>bis</sup></sup> Die Höhe des Rail-Checks, berechnet vom Transportunternehmen, entspricht im Prinzip der Hälfte des Betrages eines Streckenabonnements 2. Klasse zwischen dem Wohnort und dem Schulort (nächstgelegener Bahnhof). In jedem Fall entspricht der Maximal-Betrag des Rail-Checks dem halben Preis, auf Basis des Alters des Berechtigten, einen Generalabonnements 2. Klasse. Die Differenz des gewählten Abonnements geht zu Lasten der Eltern. \*
 
 <sup>1<sup>ter</sup></sup> Für Lernende, die nur einen Tag in der Woche die Schule besuchen oder zwei - drei Mal pro Jahr einen Blockkurs sowie für Studenten, die während der Woche in einem anerkannten und im Wallis gelegenen Internat wohnen, können maximal 13 Mehrfachfahrkarten zum halben Preis mit dem Rail-Check erwerben. Das in diesem Fall notwendige Halbtaxabonnement, das auch für private Zwecke benutzt werden kann, geht zulasten der Eltern und muss beim Kauf der Mehrfachfahrkarten vorgewiesen werden. \*
 
@@ -118,7 +118,7 @@ beschliesst:[^1]
 
 <sup>4</sup> Je nach Art des gewählten Abonnements oder falls Jugendliche aufgrund der beruflichen Tätigkeit, des Generalabonnements der Eltern oder aus anderen Gründen Vergünstigungen auf die Tarife der Transportunternehmen erhalten, muss der Betrag des Rail-Checks nicht vollständig verwendet werden. \*
 
-<sup>5</sup> Für Anspruchsberechtige, die ihren Rail-Check ab dem Monat November des Schuljahres benutzen, für das er ausgestellt wurde, entspricht der Wert des Rail-Checks der Hälfte des monatlichen Streckenabonnements bis zum Ende des Schuljahres. \*
+<sup>5</sup> Für Anspruchsberechtige, die ihren Rail-Check ab dem Monat November des Schuljahres benutzen, für das er ausgestellt wurde, entspricht der Wert des Rail-Checks der Hälfte des monatlichen Streckenabonnements prorata zur Anzahl der verbleibenden Monate bis zum Ende des Schuljahres. \*
 
 ###### Art. 8 Ausgabedaten der Rail-Checks
 
@@ -140,7 +140,7 @@ beschliesst:[^1]
 
 <sup>2<sup>ter</sup></sup> Im Streitfall ist der steuerrechtliche Wohnsitz der Eltern ausschlaggebend. \*
 
-<sup>3</sup> Es ist möglich, dass die Gemeinden Rückerstattungsanträge von Personen erhalten, die ihren Fahrausweis bereits vor Erhalt des Rail-Checks erworben haben. Diese Beträge erstatten die Gemeinden auf Vorweisen der Belege zurück. Danach stellen sie an das für Bildung zuständige Departement einen Antrag auf Überweisung des Kantonsanteils. \*
+<sup>3</sup> Es ist möglich, dass die Gemeinden Rückerstattungsanträge von Personen erhalten, die ihren Fahrausweis bereits vor Erhalt des Rail-Checks erworben haben. Diese Beträge erstatten die Gemeinden auf Vorweisen der Belege zurück. Danach stellen sie an das für Bildung zuständige Departement einen Antrag auf Überweisung des Kantonsanteils. Die anspruchsberechtigten Personen können die Rückerstattung ihres Rail-Checks bis spätestens zum Ablauf von dessen Gültigkeit einfordern. \*
 
 <sup>4</sup> Nehmen Lernende oder Schüler während des Schuljahres im Kanton Wohnsitz, kommen die Bestimmung in Artikel 4 zur Anwendung; als Stichdatum gilt das Meldedatum bei der Gemeinde. Die Wohnsitzgemeinde muss die entsprechenden Rechnungen fristgerecht bezahlen und sendet daraufhin ihren Antrag auf Überweisung des Kantonsanteils an das für Bildung zuständige Departement. \*
 
@@ -231,6 +231,13 @@ CSW BO/Abl. 24/2012
 | 20.06.2018 | 01.06.2018 | Art. 11 | Titel geändert | BO/Abl. 26/2018 |
 | 20.06.2018 | 01.06.2018 | Art. 11 Abs. 1 | geändert | BO/Abl. 26/2018 |
 | 20.06.2018 | 01.06.2018 | Art. 11 Abs. 3 | eingefügt | BO/Abl. 26/2018 |
+| 10.06.2020 | 01.06.2020 | Ingress | geändert | RO/AGS 2020-045 |
+| 10.06.2020 | 01.06.2020 | Art. 2 Abs. 6 | geändert | RO/AGS 2020-045 |
+| 10.06.2020 | 01.06.2020 | Art. 4 Abs. 3 | geändert | RO/AGS 2020-045 |
+| 10.06.2020 | 01.06.2020 | Art. 4 Abs. 4 | aufgehoben | RO/AGS 2020-045 |
+| 10.06.2020 | 01.06.2020 | Art. 7 Abs. 1<sup>bis</sup> | geändert | RO/AGS 2020-045 |
+| 10.06.2020 | 01.06.2020 | Art. 7 Abs. 5 | geändert | RO/AGS 2020-045 |
+| 10.06.2020 | 01.06.2020 | Art. 9 Abs. 3 | geändert | RO/AGS 2020-045 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -238,12 +245,14 @@ CSW BO/Abl. 24/2012
 |---|---|---|---|---|
 | Erlass | 06.06.2012 | 01.09.2012 | Erstfassung | BO/Abl. 24/2012 |
 | Erlasstitel | 19.06.2013 | 01.06.2013 | geändert | BO/Abl. 26/2013 |
+| Ingress | 10.06.2020 | 01.06.2020 | geändert | RO/AGS 2020-045 |
 | Art. 2 Abs. 1 | 19.06.2013 | 01.06.2013 | geändert | BO/Abl. 26/2013 |
 | Art. 2 Abs. 1<sup>bis</sup> | 21.06.2017 | 01.06.2017 | eingefügt | BO/Abl. 27/2017 |
 | Art. 2 Abs. 4, g) | 19.06.2013 | 01.06.2013 | geändert | BO/Abl. 26/2013 |
 | Art. 2 Abs. 5, a) | 19.06.2013 | 01.06.2013 | geändert | BO/Abl. 26/2013 |
 | Art. 2 Abs. 5, b) | 19.06.2013 | 01.06.2013 | geändert | BO/Abl. 26/2013 |
 | Art. 2 Abs. 5, c) | 28.05.2014 | 01.06.2014 | eingefügt | BO/Abl. 23/2014 |
+| Art. 2 Abs. 6 | 10.06.2020 | 01.06.2020 | geändert | RO/AGS 2020-045 |
 | Art. 2 Abs. 8 | 19.06.2013 | 01.06.2013 | eingefügt | BO/Abl. 26/2013 |
 | Art. 3 Abs. 1, a) | 27.05.2015 | 01.06.2015 | geändert | BO/Abl. 23/2015 |
 | Art. 3 Abs. 1, a) | 20.06.2018 | 01.06.2018 | geändert | BO/Abl. 26/2018 |
@@ -251,8 +260,10 @@ CSW BO/Abl. 24/2012
 | Art. 4 | 19.06.2013 | 01.06.2013 | Titel geändert | BO/Abl. 26/2013 |
 | Art. 4 Abs. 2 | 19.06.2013 | 01.06.2013 | geändert | BO/Abl. 26/2013 |
 | Art. 4 Abs. 3 | 19.06.2013 | 01.06.2013 | eingefügt | BO/Abl. 26/2013 |
+| Art. 4 Abs. 3 | 10.06.2020 | 01.06.2020 | geändert | RO/AGS 2020-045 |
 | Art. 4 Abs. 4 | 19.06.2013 | 01.06.2013 | eingefügt | BO/Abl. 26/2013 |
 | Art. 4 Abs. 4 | 21.06.2017 | 01.06.2017 | geändert | BO/Abl. 27/2017 |
+| Art. 4 Abs. 4 | 10.06.2020 | 01.06.2020 | aufgehoben | RO/AGS 2020-045 |
 | Art. 4 Abs. 5 | 19.06.2013 | 01.06.2013 | eingefügt | BO/Abl. 26/2013 |
 | Art. 4 Abs. 5 | 22.06.2016 | 01.06.2016 | geändert | BO/Abl. 27/2016 |
 | Art. 4 Abs. 5 | 21.06.2017 | 01.06.2017 | geändert | BO/Abl. 27/2017 |
@@ -263,12 +274,14 @@ CSW BO/Abl. 24/2012
 | Art. 7 Abs. 1<sup>bis</sup> | 19.06.2013 | 01.06.2013 | eingefügt | BO/Abl. 26/2013 |
 | Art. 7 Abs. 1<sup>bis</sup> | 28.05.2014 | 01.06.2014 | geändert | BO/Abl. 23/2014 |
 | Art. 7 Abs. 1<sup>bis</sup> | 22.06.2016 | 01.06.2016 | geändert | BO/Abl. 27/2016 |
+| Art. 7 Abs. 1<sup>bis</sup> | 10.06.2020 | 01.06.2020 | geändert | RO/AGS 2020-045 |
 | Art. 7 Abs. 1<sup>ter</sup> | 19.06.2013 | 01.06.2013 | eingefügt | BO/Abl. 26/2013 |
 | Art. 7 Abs. 1<sup>ter</sup> | 28.05.2014 | 01.06.2014 | geändert | BO/Abl. 23/2014 |
 | Art. 7 Abs. 2<sup>bis</sup> | 27.05.2015 | 01.06.2015 | eingefügt | BO/Abl. 23/2015 |
 | Art. 7 Abs. 4 | 19.06.2013 | 01.06.2013 | geändert | BO/Abl. 26/2013 |
 | Art. 7 Abs. 5 | 22.06.2016 | 01.06.2016 | eingefügt | BO/Abl. 27/2016 |
 | Art. 7 Abs. 5 | 20.06.2018 | 01.06.2018 | geändert | BO/Abl. 26/2018 |
+| Art. 7 Abs. 5 | 10.06.2020 | 01.06.2020 | geändert | RO/AGS 2020-045 |
 | Art. 8 Abs. 1 | 19.06.2013 | 01.06.2013 | geändert | BO/Abl. 26/2013 |
 | Art. 8 Abs. 1<sup>bis</sup> | 19.06.2013 | 01.06.2013 | eingefügt | BO/Abl. 26/2013 |
 | Art. 8 Abs. 2 | 19.06.2013 | 01.06.2013 | geändert | BO/Abl. 26/2013 |
@@ -280,6 +293,7 @@ CSW BO/Abl. 24/2012
 | Art. 9 Abs. 2<sup>bis</sup> | 19.06.2013 | 01.06.2013 | eingefügt | BO/Abl. 26/2013 |
 | Art. 9 Abs. 2<sup>ter</sup> | 27.05.2015 | 01.06.2015 | eingefügt | BO/Abl. 23/2015 |
 | Art. 9 Abs. 3 | 19.06.2013 | 01.06.2013 | geändert | BO/Abl. 26/2013 |
+| Art. 9 Abs. 3 | 10.06.2020 | 01.06.2020 | geändert | RO/AGS 2020-045 |
 | Art. 9 Abs. 4 | 19.06.2013 | 01.06.2013 | eingefügt | BO/Abl. 26/2013 |
 | Art. 10 Abs. 1 | 19.06.2013 | 01.06.2013 | geändert | BO/Abl. 26/2013 |
 | Art. 11 | 20.06.2018 | 01.06.2018 | Titel geändert | BO/Abl. 26/2018 |

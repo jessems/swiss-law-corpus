@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "400.120"
 title: "Reglement über die Übernahme der Fahrkosten im öffentlichen Verkehr der Lernenden und Schüler der Sekundarstufe II"
 lang: "fr"
-version: "2018-06-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/400.120/versions/2449/show_as_json"
+version: "2020-06-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/400.120/versions/2668/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19527"
 format: "lexwork"
 ---
@@ -13,19 +13,19 @@ format: "lexwork"
 
 Règlement<br>concernant les modalités de prise en charge des frais de déplacement en transport public pour les apprentis et étudiants du secondaire du deuxième degré général \*
 
-du 06.06.2012 (état 01.06.2018)
+du 06.06.2012 (état 01.06.2020)
 
 Le Conseil d'Etat du canton du Valais
 
 vu l’article 57 de la Constitution du canton du Valais du 8 mars 1907;
 
-vu l’article 12 alinéa 3 de la loi sur l’instruction publique du 4 juillet 1962;
+vu l’article 12 alinéa 3 de la loi sur l’instruction publique du 4 juillet 1962 (LIP);
 
-vu la loi sur les communes du 5 février 2004;
+vu la loi sur les communes du 5 février 2004 (LCo);
 
 vu la loi concernant la deuxième étape de la mise en œuvre de la réforme de la péréquation financière et de la répartition des tâches entre la Confédération, le canton et les communes du 15 septembre 2011;
 
-sur la proposition du Département des transports, de l’équipement et de l’environnement et du Département de l’éducation, de la culture et du sport,
+sur la proposition du Département en charge de la mobilité et du Département en charge de la formation, \*
 
 arrête:[^1]
 
@@ -59,7 +59,7 @@ arrête:[^1]
 - b) \* les étudiants autorisés par le Département en charge de la formation à suivre une formation dans une école publique hors canton;
 - c) \* les étudiants autorisés par le Département en charge de la formation à effectuer un échange linguistique d'au moins six mois dans une école publique hors canton.
 
-<sup>6</sup> Les frais de déplacement en transport public pour se rendre sur le lieu de travail ou de stage (maturités spécialisées santé-social, maturité professionnelle commerciale (MPC) ou autres) ne sont pas pris en compte.
+<sup>6</sup> Les frais de déplacement en transports publics pour se rendre sur le lieu de travail ou de stage (maturité spécialisée "social" MS So, maturité spécialisée "santé" MS Sa, maturité professionnelle "économies et services" MP-E ou autres) ne sont pas pris en compte. \*
 
 <sup>7</sup> Pour les apprentis qui effectuent la maturité professionnelle intégrée (avec des lieux de cours différents), les frais de déplacement en transport public correspondent au trajet entre le lieu de domicile et le lieu de cours le plus éloigné.
 
@@ -80,9 +80,9 @@ arrête:[^1]
 
 <sup>2</sup> Les directions des écoles du secondaire du deuxième degré effectuent la mise à jour de la liste des étudiants dans les délais requis. Elles attestent de l'exactitude des données. \*
 
-<sup>3</sup> Les services concernés du département en charge de la formation transmettent aux communes pour validation du domicile les listes des apprentis et des étudiants fréquentant un établissement défini à l'article 3 lettre b du présent règlement. La date de référence pour le contrôle des données est le 31 mars de l'année en cours. \*
+<sup>3</sup> Les services concernés du département en charge de la formation contrôlent les adresses des domiciliés fréquentant un établissement défini à l'article 3 lettre b du présent règlement. La date de référence pour le contrôle des données est le 31 mars de l'année en cours. \*
 
-<sup>4</sup> Les services concernés du département en charge de la formation transmettent les listes validées par les communes au responsable rail-check. \*
+<sup>4</sup> … \*
 
 <sup>5</sup> Le responsable rail-check vérifie que les apprentis et les étudiants figurant sur les listes remplissent la condition d'octroi prévue à l'article 3 lettre c du présent règlement. Il émet les bons (ci-après: rail-check) en collaboration avec les CFF sur lesquels figurent les lieux de domicile et de cours de l'ayant droit. \*
 
@@ -106,7 +106,7 @@ arrête:[^1]
 
 <sup>1</sup> La prise en charge des frais de déplacement en transport public se fait sous la forme d'un rail-check envoyé aux ayants droit. Le rail-check permet, en principe, d'acquérir un abonnement de parcours personnel et intransmissible. \*
 
-<sup>1<sup>bis</sup></sup> Le montant du rail-check, calculé par les entreprises de transport, correspond en principe à la moitié de l'abonnement de parcours deuxième classe entre les lieux de domicile et de cours. En tous les cas, le montant maximum du rail-check s'élève à la moitié du prix, déterminé selon l'âge de l'ayant droit, de l'abonnement général deuxième classe, le solde du prix de l'abonnement choisi étant à la charge des parents. \*
+<sup>1<sup>bis</sup></sup> Le montant du rail-check, calculé par les entreprises de transport, correspond en principe à la moitié de l'abonnement de parcours deuxième classe entre les lieux de domicile et de cours (gare la plus proche). En tous les cas, le montant maximum du rail-check s'élève à la moitié du prix, déterminé selon l'âge de l'ayant droit, de l'abonnement général deuxième classe, le solde du prix de l'abonnement choisi étant à la charge des parents. \*
 
 <sup>1<sup>ter</sup></sup> Pour les apprentis qui n'ont qu'un seul jour de cours par semaine ou des cours-blocs deux ou trois fois l'an, ainsi que pour les étudiants résidant en semaine dans un internat agréé, situé en Valais, l'acquisition d'un maximum de 13 cartes multicourses demi-tarif couverte par le rail-check reste possible. Dans ce cas, l'abonnement demi-tarif obligatoire couvrant également la partie "loisir" est à la charge des parents et doit être présenté au guichet lors de l'achat de cartes multicourses. \*
 
@@ -118,7 +118,7 @@ arrête:[^1]
 
 <sup>4</sup> Selon le type d'abonnement choisi et pour les jeunes qui bénéficient de réductions sur les tarifs des entreprises de transport de par l'activité professionnelle, la détention d'un abonnement général des parents ou autres, le montant du rail-check peut ne pas être totalement utilisé. \*
 
-<sup>5</sup> Pour les ayants droit qui utilisent leur rail-check à partir du mois de novembre de l’année scolaire pour laquelle il a été émis, la valeur du rail-check correspond à la moitié du prix mensuel de l'abonnement de parcours jusqu'à la fin de l'année scolaire. \*
+<sup>5</sup> Pour les ayants droit qui utilisent leur rail-check à partir du mois de novembre de l’année scolaire pour laquelle il a été émis, la valeur du rail-check correspond à la moitié du prix mensuel de l'abonnement de parcours au prorata du nombre de mois restant jusqu'à la fin de l'année scolaire. \*
 
 ###### Art. 8 Dates d'émission des rail-check
 
@@ -140,7 +140,7 @@ arrête:[^1]
 
 <sup>2<sup>ter</sup></sup> En cas de litige, le domicile fiscal des parents fait foi. \*
 
-<sup>3</sup> Les communes reçoivent les éventuelles demandes de remboursement de la part des ayants droit qui auraient acquis préalablement un titre de transport avant la réception du rail-check. Elles effectuent le remboursement sur la base des justificatifs requis et transmettent ensuite les demandes de versement de la participation cantonale au Département en charge de la formation. \*
+<sup>3</sup> Les communes reçoivent les éventuelles demandes de remboursement de la part des ayants droit qui auraient acquis préalablement un titre de transport avant la réception du rail-check. Elles effectuent le remboursement sur la base des justificatifs requis et transmettent ensuite les demandes de versement de la participation cantonale au Département en charge de la formation. Les ayants droit peuvent réclamer le remboursement de leur rail-check au plus tard jusqu’au terme de la validité de celui-ci. \*
 
 <sup>4</sup> Pour les apprentis et les étudiants arrivant dans le canton en cours d'année, les dispositions de l'article 4 sont applicables, la date de référence étant celle de l'annonce d'arrivée dans la commune. La commune de domicile est tenue de payer les factures dans les délais impartis et de transmettre ensuite les demandes de versement de la participation cantonale au Département en charge de la formation. \*
 
@@ -231,6 +231,13 @@ RCV BO/Abl. 24/2012
 | 20.06.2018 | 01.06.2018 | Art. 11 | titre modifié | BO/Abl. 26/2018 |
 | 20.06.2018 | 01.06.2018 | Art. 11 al. 1 | modifié | BO/Abl. 26/2018 |
 | 20.06.2018 | 01.06.2018 | Art. 11 al. 3 | introduit | BO/Abl. 26/2018 |
+| 10.06.2020 | 01.06.2020 | Préambule | modifié | RO/AGS 2020-045 |
+| 10.06.2020 | 01.06.2020 | Art. 2 al. 6 | modifié | RO/AGS 2020-045 |
+| 10.06.2020 | 01.06.2020 | Art. 4 al. 3 | modifié | RO/AGS 2020-045 |
+| 10.06.2020 | 01.06.2020 | Art. 4 al. 4 | abrogé | RO/AGS 2020-045 |
+| 10.06.2020 | 01.06.2020 | Art. 7 al. 1<sup>bis</sup> | modifié | RO/AGS 2020-045 |
+| 10.06.2020 | 01.06.2020 | Art. 7 al. 5 | modifié | RO/AGS 2020-045 |
+| 10.06.2020 | 01.06.2020 | Art. 9 al. 3 | modifié | RO/AGS 2020-045 |
 
 # Tableau des modifications par disposition
 
@@ -238,12 +245,14 @@ RCV BO/Abl. 24/2012
 |---|---|---|---|---|
 | Acte législatif | 06.06.2012 | 01.09.2012 | première version | BO/Abl. 24/2012 |
 | Titre de l'acte législatif | 19.06.2013 | 01.06.2013 | modifié | BO/Abl. 26/2013 |
+| Préambule | 10.06.2020 | 01.06.2020 | modifié | RO/AGS 2020-045 |
 | Art. 2 al. 1 | 19.06.2013 | 01.06.2013 | modifié | BO/Abl. 26/2013 |
 | Art. 2 al. 1<sup>bis</sup> | 21.06.2017 | 01.06.2017 | introduit | BO/Abl. 27/2017 |
 | Art. 2 al. 4, g) | 19.06.2013 | 01.06.2013 | modifié | BO/Abl. 26/2013 |
 | Art. 2 al. 5, a) | 19.06.2013 | 01.06.2013 | modifié | BO/Abl. 26/2013 |
 | Art. 2 al. 5, b) | 19.06.2013 | 01.06.2013 | modifié | BO/Abl. 26/2013 |
 | Art. 2 al. 5, c) | 28.05.2014 | 01.06.2014 | introduit | BO/Abl. 23/2014 |
+| Art. 2 al. 6 | 10.06.2020 | 01.06.2020 | modifié | RO/AGS 2020-045 |
 | Art. 2 al. 8 | 19.06.2013 | 01.06.2013 | introduit | BO/Abl. 26/2013 |
 | Art. 3 al. 1, a) | 27.05.2015 | 01.06.2015 | modifié | BO/Abl. 23/2015 |
 | Art. 3 al. 1, a) | 20.06.2018 | 01.06.2018 | modifié | BO/Abl. 26/2018 |
@@ -251,8 +260,10 @@ RCV BO/Abl. 24/2012
 | Art. 4 | 19.06.2013 | 01.06.2013 | titre modifié | BO/Abl. 26/2013 |
 | Art. 4 al. 2 | 19.06.2013 | 01.06.2013 | modifié | BO/Abl. 26/2013 |
 | Art. 4 al. 3 | 19.06.2013 | 01.06.2013 | introduit | BO/Abl. 26/2013 |
+| Art. 4 al. 3 | 10.06.2020 | 01.06.2020 | modifié | RO/AGS 2020-045 |
 | Art. 4 al. 4 | 19.06.2013 | 01.06.2013 | introduit | BO/Abl. 26/2013 |
 | Art. 4 al. 4 | 21.06.2017 | 01.06.2017 | modifié | BO/Abl. 27/2017 |
+| Art. 4 al. 4 | 10.06.2020 | 01.06.2020 | abrogé | RO/AGS 2020-045 |
 | Art. 4 al. 5 | 19.06.2013 | 01.06.2013 | introduit | BO/Abl. 26/2013 |
 | Art. 4 al. 5 | 22.06.2016 | 01.06.2016 | modifié | BO/Abl. 27/2016 |
 | Art. 4 al. 5 | 21.06.2017 | 01.06.2017 | modifié | BO/Abl. 27/2017 |
@@ -263,12 +274,14 @@ RCV BO/Abl. 24/2012
 | Art. 7 al. 1<sup>bis</sup> | 19.06.2013 | 01.06.2013 | introduit | BO/Abl. 26/2013 |
 | Art. 7 al. 1<sup>bis</sup> | 28.05.2014 | 01.06.2014 | modifié | BO/Abl. 23/2014 |
 | Art. 7 al. 1<sup>bis</sup> | 22.06.2016 | 01.06.2016 | modifié | BO/Abl. 27/2016 |
+| Art. 7 al. 1<sup>bis</sup> | 10.06.2020 | 01.06.2020 | modifié | RO/AGS 2020-045 |
 | Art. 7 al. 1<sup>ter</sup> | 19.06.2013 | 01.06.2013 | introduit | BO/Abl. 26/2013 |
 | Art. 7 al. 1<sup>ter</sup> | 28.05.2014 | 01.06.2014 | modifié | BO/Abl. 23/2014 |
 | Art. 7 al. 2<sup>bis</sup> | 27.05.2015 | 01.06.2015 | introduit | BO/Abl. 23/2015 |
 | Art. 7 al. 4 | 19.06.2013 | 01.06.2013 | modifié | BO/Abl. 26/2013 |
 | Art. 7 al. 5 | 22.06.2016 | 01.06.2016 | introduit | BO/Abl. 27/2016 |
 | Art. 7 al. 5 | 20.06.2018 | 01.06.2018 | modifié | BO/Abl. 26/2018 |
+| Art. 7 al. 5 | 10.06.2020 | 01.06.2020 | modifié | RO/AGS 2020-045 |
 | Art. 8 al. 1 | 19.06.2013 | 01.06.2013 | modifié | BO/Abl. 26/2013 |
 | Art. 8 al. 1<sup>bis</sup> | 19.06.2013 | 01.06.2013 | introduit | BO/Abl. 26/2013 |
 | Art. 8 al. 2 | 19.06.2013 | 01.06.2013 | modifié | BO/Abl. 26/2013 |
@@ -280,6 +293,7 @@ RCV BO/Abl. 24/2012
 | Art. 9 al. 2<sup>bis</sup> | 19.06.2013 | 01.06.2013 | introduit | BO/Abl. 26/2013 |
 | Art. 9 al. 2<sup>ter</sup> | 27.05.2015 | 01.06.2015 | introduit | BO/Abl. 23/2015 |
 | Art. 9 al. 3 | 19.06.2013 | 01.06.2013 | modifié | BO/Abl. 26/2013 |
+| Art. 9 al. 3 | 10.06.2020 | 01.06.2020 | modifié | RO/AGS 2020-045 |
 | Art. 9 al. 4 | 19.06.2013 | 01.06.2013 | introduit | BO/Abl. 26/2013 |
 | Art. 10 al. 1 | 19.06.2013 | 01.06.2013 | modifié | BO/Abl. 26/2013 |
 | Art. 11 | 20.06.2018 | 01.06.2018 | titre modifié | BO/Abl. 26/2018 |
