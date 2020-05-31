@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "2.3221"
 title: "GESETZ über die Organisation der richterlichen Behörden"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/182823/de"
+version: "2020-06-01"
+source: "https://www.lexfind.ch/tolv/189243/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18129"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 GESETZ
 über die Organisation der richterlichen Behörden
 (Gerichtsorganisationsgesetz; GOG)
-(vom 17. Mai 19921; Stand am 1. Juni 2019)
+(vom 17. Mai 19921; Stand am 1. Januar 2020)
 
 Das Volk des Kantons Uri,
 gestützt auf Artikel 103 und Artikel 24 Buchstabe b der Kantonsverfassung2,
@@ -469,20 +469,19 @@ richtspräsidium I, aus dem Landgerichtspräsidium II und aus acht Richtern. 46
 3 Der Amtssitz des Landgerichts ist Altdorf.47
 
 Artikel 2148
-Der Regierungsrat wählt die Gerichtsschreiber und das Kanzleipersonal.
-Das Gericht ist vorher anzuhören49
 Artikel 22
 
 Organisation
 
 1 Das Landgericht tagt als Gesamtgericht und in Abteilungen am Amtssitz in
 
-Altdorf.50
+Altdorf.49
 
-2 Es gliedert sich in eine zivilrechtliche und eine strafrechtliche Abteilung. 51
+2 Es gliedert sich in eine zivilrechtliche und eine strafrechtliche Abteilung. 50
 3 Jede Abteilung besteht aus einem Vorsitzenden, seinem Stellvertreter und
 
-drei Richtern.52
+drei Richtern.51
+4 …52
 
 Aufgehoben durch VA vom 25. November 2018, in Kraft gesetzt auf den 1. Juni 2019
 (AB vom 14. September 2018).
@@ -499,7 +498,8 @@ vom 14. September 2018).
 Fassung gemäss VA vom 25. November 2018, in Kraft gesetzt auf den 1. Juni 2019 (AB
 vom 14. September 2018).
 48
-Aufhebung auf den 1. Juni 2023 gemäss VA vom 25. November 2018 (AB vom 14. September 2019)
+Aufgehoben durch VA vom 25. November 2018, in Kraft gesetzt auf den 1. Januar 2020
+(AB vom 14. September 2018).
 49
 Fassung gemäss VA vom 25. November 2018, in Kraft gesetzt auf den 1. Juni 2019 (AB
 vom 14. September 2018).
@@ -510,15 +510,13 @@ vom 14. September 2018).
 Fassung gemäss VA vom 25. November 2018, in Kraft gesetzt auf den 1. Juni 2019 (AB
 vom 14. September 2018).
 52
-Fassung gemäss VA vom 25. November 2018, in Kraft gesetzt auf den 1. Juni 2019 (AB
-vom 14. September 2018).
+Aufgehoben durch VA vom 25. November 2018, in Kraft gesetzt auf den 1. Juni 2019
+(AB vom 14. September 2018).
 43
 
 9
 
 2.3221
-4 …53
-
 Artikel 23
 
 Besetzung
@@ -526,10 +524,10 @@ Besetzung
 1 Um gültig verhandeln, beraten und entscheiden zu können, muss das
 
 Landgericht als Gesamtgericht mit fünf Mitgliedern und als Abteilung mit drei
-Mitgliedern besetzt sein.54
+Mitgliedern besetzt sein.53
 2 Besondere Vorschriften in den Rechtspflegeerlassen bleiben vorbehalten.
 
-Artikel 2455
+Artikel 2454
 
 Vertretung
 
@@ -548,7 +546,7 @@ Artikel 25
 
 Aufgaben
 
-1 Als Gesamtgericht hat das Landgericht56:
+1 Als Gesamtgericht hat das Landgericht55:
 
 a) sich zu konstituieren und zu organisieren;
 b) die Abteilungen zu bilden;
@@ -556,10 +554,14 @@ c) weitere Aufgaben zu erfüllen, die die Gesetzgebung dem Gesamtgericht
 überträgt.
 2 Die Abteilungen des Landgericht erledigen alle Streitigkeiten und
 
-Aufgaben, die die Gesetzgebung dem Landgericht zuweist.57
+Aufgaben, die die Gesetzgebung dem Landgericht zuweist.56
 
-Aufgehoben durch VA vom 25. November 2018, in Kraft gesetzt auf den 1. Juni 2019
-(AB vom 14. September 2018).
+3 Die zivilrechtliche Abteilung beurteilt Zivilrechtsstreitigkeiten, die strafrecht-
+
+liche Abteilung Straffälle.57
+
+Fassung gemäss VA vom 25. November 2018, in Kraft gesetzt auf den 1. Juni 2019 (AB
+vom 14. September 2018).
 54
 Fassung gemäss VA vom 25. November 2018, in Kraft gesetzt auf den 1. Juni 2019 (AB
 vom 14. September 2018).
@@ -577,71 +579,66 @@ vom 14. September 2018).
 10
 
 2.3221
-3 Die zivilrechtliche Abteilung beurteilt Zivilrechtsstreitigkeiten, die strafrecht-
-
-liche Abteilung Straffälle.58
-
-Artikel 25a59 Zuständigkeit im Zivilprozess
+Artikel 25a58 Zuständigkeit im Zivilprozess
 1 Die zivilrechtliche Abteilung des Landgerichts beurteilt als erstinstanzli-
 
 ches Gericht Zivilfälle, soweit nicht das Landgerichtspräsidium zuständig
-ist.60
+ist.59
 2 Es beurteilt namentlich:
 
 a) Streitigkeiten, deren Streitwert 30 000 Franken übersteigt oder nach der
 Natur der Sache nicht geschätzt werden kann;
 b) Streitigkeiten über die Zuweisung eines landwirtschaftlichen Gewerbes;
 c) Scheidungen auf gemeinsames Begehren mit Teileinigung (Art. 112
-ZGB61) und Scheidungsbegehren auf Klage eines Ehegatten (Art. 114
-und 115 ZGB62);
+ZGB60) und Scheidungsbegehren auf Klage eines Ehegatten (Art. 114
+und 115 ZGB61);
 d) Auflösungen eingetragener Partnerschaften auf gemeinsames Begehren
-mit Teileinigung (Art. 29 Abs. 3 PartG63) und Auflösungsbegehren auf
-Klage einer Partnerin oder eines Partners (Art. 30 PartG64);
+mit Teileinigung (Art. 29 Abs. 3 PartG62) und Auflösungsbegehren auf
+Klage einer Partnerin oder eines Partners (Art. 30 PartG63);
 e) Änderungen von Scheidungsurteilen und von Auflösungsurteilen eingetragener Partnerschaften.
-3 Der oder die Vorsitzende der zivilrechtlichen Abteilung ist zuständig 65:
+3 Der oder die Vorsitzende der zivilrechtlichen Abteilung ist zuständig 64:
 
 a) prozessleitende Verfügungen zu treffen, um das Verfahren vorzubereiten
 und durchzuführen;
 b) Prozessentscheide ohne Sachurteil zu fällen (wie die Erledigung des
 Prozesses durch Rückzug, Abschreibung zufolge Vergleichs, Nichteintreten wegen Nichtleistung des Kostenvorschusses und dergleichen).
-
-Fassung gemäss VA vom 25. November 2018, in Kraft gesetzt auf den 1. Juni 2019 (AB
-vom 14. September 2018).
-59
-Eingefügt durch VA vom 26. September 2010, in Kraft gesetzt auf den 1. Januar 2011
-(AB vom 16. Juli 2010).
-60
-Fassung gemäss VA vom 25. November 2018, in Kraft gesetzt auf den 1. Juni 2019 (AB
-vom 14. September 2018).
-61
-SR 210
-62
-SR 210
-63
-SR 211.231
-64
-SR 211.231
-65
-Eingefügt durch VA vom 25. November 2018, in Kraft gesetzt auf den 1. Juni 2019 (AB
-vom 14. September 2018).
-58
-
-11
-
-2.3221
-Artikel 25b66 Zuständigkeit im Strafprozess
+Artikel 25b65 Zuständigkeit im Strafprozess
 1 Die strafrechtliche Abteilung des Landgerichts beurteilt als erstinstanzli-
 
 ches Gericht Straffälle, soweit nicht das Landgerichtspräsidium zuständig
 ist.
 2 Artikel 25a Absatz 3 ist sinngemäss anzuwenden.
 
+Eingefügt durch VA vom 26. September 2010, in Kraft gesetzt auf den 1. Januar 2011
+(AB vom 16. Juli 2010).
+59
+Fassung gemäss VA vom 25. November 2018, in Kraft gesetzt auf den 1. Juni 2019 (AB
+vom 14. September 2018).
+60
+SR 210
+61
+SR 210
+62
+SR 211.231
+63
+SR 211.231
+64
+Eingefügt durch VA vom 25. November 2018, in Kraft gesetzt auf den 1. Juni 2019 (AB
+vom 14. September 2018).
+65
+Fassung gemäss VA vom 25. November 2018, in Kraft gesetzt auf den 1. Juni 2019 (AB
+vom 14. September 2018).
+58
+
+11
+
+2.3221
 2. Unterabschnitt:
 Artikel 26
 
-L a n d g e r i c h t U r s e r n 67
+L a n d g e r i c h t U r s e r n 66
 
-Wahl und Amtssitz68
+Wahl und Amtssitz67
 
 1 Die Stimmberechtigten des Gerichtsbezirks Ursern wählen das Landge-
 
@@ -655,20 +652,29 @@ Präsidenten, dem Vizepräsidenten und fünf Richtern.
 
 Artikel 27
 
-Gerichtsschreiber und Kanzleipersonal69
+Gerichtsschreiber und Kanzleipersonal68
 
 Der Regierungsrat wählt die Gerichtsschreiber und das Kanzleipersonal.
 Das Gericht ist vorher anzuhören.
 Artikel 28
 
-Organisation70
+Organisation69
 
 Das Landgericht Ursern tagt als Gesamtgericht mit dem Präsidenten, dem
 Vizepräsidenten und fünf Richtern. Als Zivil- und Strafgericht tagt es mit
 dem Präsidenten, dem Vizepräsidenten und drei Richtern.
+Artikel 29
 
-Fassung gemäss VA vom 25. November 2018, in Kraft gesetzt auf den 1. Juni 2019 (AB
-vom 14. September 2018).
+Besetzung70
+
+1 Um gültig verhandeln, beraten und entscheiden zu können, muss das
+
+Landgericht Ursern als Gesamtgericht mit fünf Mitgliedern und als Zivil- und
+Strafgericht vollständig besetzt sein.
+2 Besondere Vorschriften in den Rechtspflegeerlassen bleiben vorbehalten.
+
+Aufhebung auf den 1. Juni 2023, gemäss VA vom 25. November 2018 (AB vom
+14. September 2018).
 67
 Aufhebung auf den 1. Juni 2023, gemäss VA vom 25. November 2018 (AB vom
 14. September 2018).
@@ -686,19 +692,9 @@ Aufhebung auf den 1. Juni 2023, gemäss VA vom 25. November 2018 (AB vom
 12
 
 2.3221
-Artikel 29
-
-Besetzung71
-
-1 Um gültig verhandeln, beraten und entscheiden zu können, muss das
-
-Landgericht Ursern als Gesamtgericht mit fünf Mitgliedern und als Zivil- und
-Strafgericht vollständig besetzt sein.
-2 Besondere Vorschriften in den Rechtspflegeerlassen bleiben vorbehalten.
-
 Artikel 30
 
-Verweisung auf die Regelung beim Landgericht Uri72
+Verweisung auf die Regelung beim Landgericht Uri71
 
 Im übrigen gelten für das Landgericht Ursern die gleichen Bestimmungen
 wie für das Landgericht Uri.
@@ -717,7 +713,7 @@ höchste kantonale richterliche Behörde.
 1a Für das Präsidium und das Vizepräsidium wählbar sind nur Personen, die
 
 ein juristisches Studium mit einem Lizentiat oder Master einer schweizerischen Hochschule oder einem gleichwertigen Hochschuldiplom eines
-anderen Staats abgeschlossen haben.73
+anderen Staats abgeschlossen haben.72
 
 2 Das Obergericht besteht aus dreizehn Mitgliedern, nämlich aus dem Präsi-
 
@@ -725,34 +721,12 @@ denten, dem Vizepräsidenten und elf Richtern. Der Obergerichtspräsident
 ist im Vollamt tätig.
 3 Der Amtssitz des Obergerichts ist Altdorf.
 
-Artikel 32
-
-Gerichtsschreiber und Kanzleipersonal74
-
-Der Regierungsrat wählt die Gerichtsschreiber und das Kanzleipersonal.
-Das Gericht ist vorher anzuhören.
+Artikel 3273
 Artikel 33
 
 Organisation
 
 1 Das Obergericht tagt als Gesamtgericht und in Abteilungen.
-
-Aufhebung auf den 1. Juni 2023, gemäss VA vom 25. November 2018 (AB vom
-14. September 2018).
-72
-Aufhebung auf den 1. Juni 2023, gemäss VA vom 25. November 2018 (AB vom
-14. September 2018).
-73
-Eingefügt durch VA vom 25. November 2018, in Kraft gesetzt auf den 1. Juni 2019 (AB
-vom 14. September 2018).
-74
-Aufhebung auf den 1. Januar 2020, gemäss VA vom 25. November 2018 (AB vom
-14. September 2018).
-71
-
-13
-
-2.3221
 2 Es gliedert sich in eine zivilrechtliche, eine strafrechtliche und in eine
 
 verwaltungsrechtliche Abteilung. Zudem bildet es aus seiner Mitte die
@@ -761,11 +735,28 @@ vorsehen.
 
 3 Jede Abteilung besteht aus dem Vorsitzenden, einer Stellvertretung und
 
-drei Richtern.75
+drei Richtern.74
 
 4 Die Zusammensetzung der Kommissionen richtet sich nach den Bestim-
 
 mungen dieses Gesetzes oder nach der besonderen Gesetzgebung.
+
+Aufhebung auf den 1. Juni 2023, gemäss VA vom 25. November 2018 (AB vom
+14. September 2018).
+72
+Eingefügt durch VA vom 25. November 2018, in Kraft gesetzt auf den 1. Juni 2019 (AB
+vom 14. September 2018).
+73
+Aufgehoben durch VA vom 25. November 2018, in Kraft gesetzt auf den 1. Januar 2020
+(AB vom 14. September 2018).
+74
+Fassung gemäss VA vom 25. November 2018, in Kraft gesetzt auf den 1. Juni 2019 (AB
+vom 14. September 2018).
+71
+
+13
+
+2.3221
 Artikel 34
 
 Besetzung
@@ -773,10 +764,10 @@ Besetzung
 1 Um gültig verhandeln, beraten und entscheiden zu können, muss das
 
 Obergericht als Gesamtgericht mit fünf Mitgliedern und als Abteilung oder
-als Kommission mit drei Mitgliedern besetzt sein.76
+als Kommission mit drei Mitgliedern besetzt sein.75
 2 Besondere Vorschriften in den Rechtspflegeerlassen bleiben vorbehalten.
 
-Artikel 3577
+Artikel 3576
 
 Vertretung
 
@@ -797,6 +788,19 @@ a) sich zu konstituieren und zu organisieren;
 b) die Abteilungen zu bilden und die Kommissionen zu wählen;
 c) weitere Aufgaben zu erfüllen, die die Gesetzgebung dem Gesamtgericht
 zuweist.
+Artikel 37
+
+b) Abteilungen
+
+1 Die Abteilungen des Obergerichts erledigen alle Streitigkeiten und
+
+Aufgaben, die die Gesetzgebung dem Obergericht zuweist.77
+
+2 Die zivilrechtliche Abteilung beurteilt Zivilstreitigkeiten, insbesondere auch
+
+jene, die nach der Gesetzgebung des Bundes oder des Kantons von einer
+einzigen Gerichtsinstanz zu entscheiden sind. Die strafrechtliche Abteilung
+beurteilt Straffälle und die verwaltungsrechtliche Abteilung Verwaltungssachen und verwaltungsrechtliche Klagen. In Zweifelsfällen verteilt der Obergerichtspräsident die Geschäfte auf die Abteilungen.
 
 Fassung gemäss VA vom 25. November 2018, in Kraft gesetzt auf den 1. Juni 2019 (AB
 vom 14. September 2018).
@@ -804,27 +808,14 @@ vom 14. September 2018).
 Fassung gemäss VA vom 25. November 2018, in Kraft gesetzt auf den 1. Juni 2019 (AB
 vom 14. September 2018).
 77
-Fassung gemäss VA vom 25. November 2018, in Kraft gesetzt auf den 1. Juni 2019 (AB
-vom 14. September 2018).
+Fassung gemäss VA vom 26. September 2010, in Kraft gesetzt auf den 1. Januar 2011
+(AB vom 16. Juli 2010).
 75
 
 14
 
 2.3221
-Artikel 37
-
-b) Abteilungen
-
-1 Die Abteilungen des Obergerichts erledigen alle Streitigkeiten und
-
-Aufgaben, die die Gesetzgebung dem Obergericht zuweist.78
-
-2 Die zivilrechtliche Abteilung beurteilt Zivilstreitigkeiten, insbesondere auch
-
-jene, die nach der Gesetzgebung des Bundes oder des Kantons von einer
-einzigen Gerichtsinstanz zu entscheiden sind. Die strafrechtliche Abteilung
-beurteilt Straffälle und die verwaltungsrechtliche Abteilung Verwaltungssachen und verwaltungsrechtliche Klagen. In Zweifelsfällen verteilt der Obergerichtspräsident die Geschäfte auf die Abteilungen.
-Artikel 37a79 Zuständigkeit im Zivilprozess
+Artikel 37a78 Zuständigkeit im Zivilprozess
 a) allgemeine Zuständigkeit
 1 Die zivilrechtliche Abteilung des Obergerichts entscheidet alle Streitig-
 
@@ -835,8 +826,8 @@ b) die im Einverständnis der beteiligten Parteien unmittelbar bei ihm
 anhängig gemacht werden, soweit nicht zwingende Vorschriften entgegenstehen.
 2 Als Rechtsmittelinstanz entscheidet das Obergericht über Berufungen und
 
-Beschwerden nach der Zivilprozessordnung80 sowie über Aufsichtsbeschwerden nach diesem Gesetz.
-Artikel 37b81 b) Rechtshilfegesuche
+Beschwerden nach der Zivilprozessordnung79 sowie über Aufsichtsbeschwerden nach diesem Gesetz.
+Artikel 37b80 b) Rechtshilfegesuche
 
 1 Die zivilrechtliche Abteilung des Obergerichts erledigt Rechtshilfegesuche,
 
@@ -844,23 +835,8 @@ soweit Staatsverträge oder das Bundesrecht dieses als zuständig erklären.
 2 Das Gericht kann einen Gerichtsschreiber oder eine Gerichtsschreiberin
 
 beauftragen, Rechtshilfegesuche zu erledigen.
+Artikel 37c81 c) Schiedsgerichtsbarkeit
 
-Fassung gemäss VA vom 26. September 2010, in Kraft gesetzt auf den 1. Januar 2011
-(AB vom 16. Juli 2010).
-79
-Eingefügt durch VA vom 26. September 2010, in Kraft gesetzt auf den 1. Januar 2011
-(AB vom 16. Juli 2010).
-80
-SR 272
-81
-Eingefügt durch VA vom 26. September 2010, in Kraft gesetzt auf den 1. Januar 2011
-(AB vom 16. Juli 2010).
-78
-
-15
-
-2.3221
-Artikel 37c82 c) Schiedsgerichtsbarkeit
 1 Im Rahmen der Schiedsgerichtsbarkeit ist die zivilrechtliche Abteilung des
 
 Obergerichts zuständig für:
@@ -872,7 +848,23 @@ Bescheinigung der Vollstreckbarkeit.
 a) die Ernennung, Ablehnung, Abberufung und Ersetzung der Schiedsrichterinnen und Schiedsrichter;
 b) die Verlängerung der Amtsdauer des Schiedsgerichts;
 c) die Unterstützung des Schiedsgerichts bei den Verfahrenshandlungen.
-Artikel 37d83 Zuständigkeit im Strafprozess
+
+Eingefügt durch VA vom 26. September 2010, in Kraft gesetzt auf den 1. Januar 2011
+(AB vom 16. Juli 2010).
+79
+SR 272
+80
+Eingefügt durch VA vom 26. September 2010, in Kraft gesetzt auf den 1. Januar 2011
+(AB vom 16. Juli 2010).
+81
+Eingefügt durch VA vom 26. September 2010, in Kraft gesetzt auf den 1. Januar 2011
+(AB vom 16. Juli 2010).
+78
+
+15
+
+2.3221
+Artikel 37d82 Zuständigkeit im Strafprozess
 a) Beschwerdeinstanz
 1 Das Obergericht wählt aus seiner Mitte eine Person als Beschwerdein-
 
@@ -880,14 +872,18 @@ stanz sowie eine weitere als Stellvertretung.
 
 2 Die Beschwerdeinstanz entscheidet in Einerbesetzung.
 
-Artikel 37e84 b) Berufungsgericht
+Artikel 37e83 b) Berufungsgericht
 Die strafrechtliche Abteilung entscheidet als Berufungsgericht in Strafsachen. Bei einer vorgängigen Beschwerde darf die Person, die als Beschwerdeinstanz handelte, nicht Mitglied des Berufungsgerichts sein.
-Artikel 37f85
+Artikel 37f84
 
 Zuständigkeit im Verwaltungsverfahren
 
 Die verwaltungsrechtliche Abteilung entscheidet, wo die Verordnung über
-die Verwaltungsrechtspflege86 es vorsieht.
+die Verwaltungsrechtspflege85 es vorsieht.
+Artikel 37g86 Prozessleitende Verfügungen und Prozessentscheideohne
+Sachurteil
+Artikel 25a Absatz 3 ist für alle Abteilungen des Obergerichts sinngemäss
+anzuwenden.
 
 Eingefügt durch VA vom 26. September 2010, in Kraft gesetzt auf den 1. Januar 2011
 (AB vom 16. Juli 2010).
@@ -898,25 +894,21 @@ Eingefügt durch VA vom 26. September 2010, in Kraft gesetzt auf den 1. Januar 2
 Eingefügt durch VA vom 26. September 2010, in Kraft gesetzt auf den 1. Januar 2011
 (AB vom 16. Juli 2010).
 85
-Eingefügt durch VA vom 26. September 2010, in Kraft gesetzt auf den 1. Januar 2011
-(AB vom 16. Juli 2010).
-86
 RB 2.2345
+86
+Eingefügt durch VA vom 25. November 2018, in Kraft gesetzt auf den 1. Juni 2019 (AB
+vom 14. September 2018).
 82
 
 16
 
 2.3221
-Artikel 37g87 Prozessleitende Verfügungen und Prozessentscheideohne
-Sachurteil
-Artikel 25a Absatz 3 ist für alle Abteilungen des Obergerichts sinngemäss
-anzuwenden.
-5. Abschnitt:88
-Artikel 38-4089
-6. Abschnitt:90
-Artikel 41-4391
-7. Abschnitt:92
-Artikel 44-4693
+5. Abschnitt:87
+Artikel 38-4088
+6. Abschnitt:89
+Artikel 41-4390
+7. Abschnitt:91
+Artikel 44-4692
 8. Abschnitt:
 
 Jugendgericht
@@ -925,44 +917,46 @@ Artikel 47
 
 Wahl und Amtssitz
 
-1 Der Landrat wählt, auf Antrag des Obergerichts, das Jugendgericht. 94
+1 Der Landrat wählt, auf Antrag des Obergerichts, das Jugendgericht. 93
 1a Für das Präsidium wählbar sind nur Personen, die ein juristisches
 
 Studium mit einem Lizentiat oder Master einer schweizerischen Hochschule
+oder einem gleichwertigen Hochschuldiplom eines anderen Staats abgeschlossen haben.94
+2 Das Jugendgericht besteht aus drei Mitgliedern, nämlich aus dem Präsi-
 
-Eingefügt durch VA vom 25. November 2018, in Kraft gesetzt auf den 1. Juni 2019 (AB
-vom 14. September 2018).
+denten oder der Präsidentin und aus zwei Richtern oder Richterinnen. Die
+Mitglieder des Jugendgerichts können den ordentlichen Gerichten angehören.95
+Aufgehoben durch VA vom 25. November 2018, in Kraft gesetzt auf den 1. Juni 2019
+(AB vom 14. September 2018).
 88
 Aufgehoben durch VA vom 25. November 2018, in Kraft gesetzt auf den 1. Juni 2019
 (AB vom 14. September 2018).
 89
-Aufgehoben durch VA vom 25. November 2018, in Kraft gesetzt auf den 1. Juni 2019
-(AB vom 14. September 2018).
+Aufgehoben durch VA vom 26. September 2010, in Kraft gesetzt auf den 1. Januar 2011
+(AB vom 16. Juli 2010).
 90
 Aufgehoben durch VA vom 26. September 2010, in Kraft gesetzt auf den 1. Januar 2011
 (AB vom 16. Juli 2010).
 91
-Aufgehoben durch VA vom 26. September 2010, in Kraft gesetzt auf den 1. Januar 2011
-(AB vom 16. Juli 2010).
+Aufgehoben durch VA vom 25. November 2018, in Kraft gesetzt auf den 1. Juni 2019
+(AB vom 14. September 2018).
 92
 Aufgehoben durch VA vom 25. November 2018, in Kraft gesetzt auf den 1. Juni 2019
 (AB vom 14. September 2018).
 93
-Aufgehoben durch VA vom 25. November 2018, in Kraft gesetzt auf den 1. Juni 2019
-(AB vom 14. September 2018).
-94
 Fassung gemäss VA vom 25. November 2018, in Kraft gesetzt auf den 1. Juni 2020 (AB
 vom 14. September 2018).
+94
+Eingefügt durch VA vom 25. November 2018, in Kraft gesetzt auf den 1. Juni 2020 (AB
+vom 14. September 2018).
+95
+Fassung gemäss VA vom 26. September 2010, in Kraft gesetzt auf den 1. Januar 2011
+(AB vom 16. Juli 2010).
 87
 
 17
 
 2.3221
-oder einem gleichwertigen Hochschuldiplom eines anderen Staats abgeschlossen haben.95
-2 Das Jugendgericht besteht aus drei Mitgliedern, nämlich aus dem Präsi-
-
-denten oder der Präsidentin und aus zwei Richtern oder Richterinnen. Die
-Mitglieder des Jugendgerichts können den ordentlichen Gerichten angehören.96
 3 Der Amtssitz des Jugendgerichts ist Altdorf.
 
 Artikel 48
@@ -970,7 +964,7 @@ Artikel 48
 Gerichtsschreiber und Kanzleipersonal
 
 Das Landgericht stellt den Gerichtsschreiber und das Kanzleipersonal zur
-Verfügung.97
+Verfügung.96
 Artikel 49
 
 Besetzung
@@ -981,40 +975,18 @@ Jugendgericht vollständig besetzt sein.
 
 2 Besondere Vorschriften in den Rechtspflegeerlassen bleiben vorbehalten.
 
-Artikel 5098
+Artikel 5097
 
 Vertretung
 
 Ist das Jugendgerichtspräsidium oder ein Mitglied des Jugendgerichts
 ausstandspflichtig oder aus zwingenden Gründen verhindert, sind die
 Regeln sinngemäss anzuwenden, die für das Landgericht gelten.
-Artikel 5199
+Artikel 5198
 
 Aufgaben
 
-Das Jugendgericht beurteilt alle Straffälle von Jugendlichen, die die Schweizerische Jugendstrafprozessordnung100 ihm zuweist.
-
-Eingefügt durch VA vom 25. November 2018, in Kraft gesetzt auf den 1. Juni 2020 (AB
-vom 14. September 2018).
-96
-Fassung gemäss VA vom 26. September 2010, in Kraft gesetzt auf den 1. Januar 2011
-(AB vom 16. Juli 2010).
-97
-Fassung gemäss VA vom 25. November 2018, in Kraft gesetzt auf den 1. Juni 2020 (AB
-vom 14. September 2018).
-98
-Fassung gemäss VA vom 25. November 2018, in Kraft gesetzt auf den 1. Juni 2019 (AB
-vom 14. September 2018).
-99
-Fassung gemäss VA vom 26. September 2010, in Kraft gesetzt auf den 1. Januar 2011
-(AB vom 16. Juli 2010).
-100
-SR 312.1
-95
-
-18
-
-2.3221
+Das Jugendgericht beurteilt alle Straffälle von Jugendlichen, die die Schweizerische Jugendstrafprozessordnung99 ihm zuweist.
 9. Abschnitt:
 
 Jugendgerichtskommission des Obergerichts
@@ -1030,7 +1002,26 @@ Stellvertreter und drei Richtern.
 2 Um gültig verhandeln, beraten und entscheiden zu können, muss die
 
 Jugendgerichtskommission mit drei Richtern besetzt sein. Besondere
-Vorschriften in den Rechtspflegeerlassen bleiben vorbehalten. 101
+Vorschriften in den Rechtspflegeerlassen bleiben vorbehalten. 100
+
+Fassung gemäss VA vom 25. November 2018, in Kraft gesetzt auf den 1. Juni 2020 (AB
+vom 14. September 2018).
+97
+Fassung gemäss VA vom 25. November 2018, in Kraft gesetzt auf den 1. Juni 2019 (AB
+vom 14. September 2018).
+98
+Fassung gemäss VA vom 26. September 2010, in Kraft gesetzt auf den 1. Januar 2011
+(AB vom 16. Juli 2010).
+99
+SR 312.1
+100
+Fassung gemäss VA vom 25. November 2018, in Kraft gesetzt auf den 1. Juni 2019
+(AB vom 14. September 2018).
+96
+
+18
+
+2.3221
 Artikel 53
 
 Vertretung
@@ -1038,8 +1029,8 @@ Vertretung
 Ist der Vorsitzende oder ein Mitglied der Jugendgerichtskommission des
 Obergerichts ausstandspflichtig oder aus zwingenden Gründen verhindert,
 sein Amt auszuüben, sind Mitglieder des Obergerichts beizuziehen. Dabei
-sind die Regeln sinngemäss anzuwenden, die für das Landgericht gelten. 102
-Artikel 54103
+sind die Regeln sinngemäss anzuwenden, die für das Landgericht gelten. 101
+Artikel 54102
 
 Aufgaben
 
@@ -1051,7 +1042,7 @@ Jugendstrafsachen.
 
 dessen Stellvertretung.
 
-3a. Kapitel:104 STAATSANWALTSCHAFT UND
+3a. Kapitel:103 STAATSANWALTSCHAFT UND
 JUGENDANWALTSCHAFT
 1. Abschnitt:
 
@@ -1065,22 +1056,6 @@ Wahl
 
 a) der Landrat, auf Antrag des Regierungsrats, den Oberstaatsanwalt
 sowie dessen Stellvertretung;
-Fassung gemäss VA vom 25. November 2018, in Kraft gesetzt auf den 1. Juni 2019
-(AB vom 14. September 2018).
-102
-Fassung gemäss VA vom 25. November 2018, in Kraft gesetzt auf den 1. Juni 2019
-(AB vom 14. September 2018).
-103
-Fassung gemäss VA vom 26. September 2010, in Kraft gesetzt auf den 1. Januar 2011
-(AB vom 16. Juli 2010).
-104
-Eingefügt gemäss VA vom 25. November 2018, in Kraft gesetzt auf den 1. Juni 2019
-(AB vom 14. September 2018).
-101
-
-19
-
-2.3221
 b) der Regierungsrat die Staatsanwälte sowie allfällige UntersuchungsSachbearbeiter und Assistenzstaatsanwälte.
 2 Unter Vorbehalt von Absatz 1 Buchstabe a handelt der Regierungsrat als
 
@@ -1094,6 +1069,20 @@ Vertretung
 auszuüben, übernimmt die Stellvertretung dessen Aufgaben. Lässt sich die
 Oberstaatsanwaltschaft so nicht ordnungsgemäss bestellen, kann der
 Regierungsrat in dringenden Fällen für den Einzelfall einen ausserordentlichen Ersatz ernennen.
+
+Fassung gemäss VA vom 25. November 2018, in Kraft gesetzt auf den 1. Juni 2019
+(AB vom 14. September 2018).
+102
+Fassung gemäss VA vom 26. September 2010, in Kraft gesetzt auf den 1. Januar 2011
+(AB vom 16. Juli 2010).
+103
+Eingefügt gemäss VA vom 25. November 2018, in Kraft gesetzt auf den 1. Juni 2019
+(AB vom 14. September 2018).
+101
+
+19
+
+2.3221
 2 Ist ein Staatsanwalt ausstandspflichtig oder aus zwingenden Gründen
 
 verhindert, sein Amt auszuüben, bestimmt der Oberstaatsanwalt einen nicht
@@ -1134,11 +1123,9 @@ das erfordert.
 
 die Verfolgung und Beurteilung von Übertretungen. Sie führen im Auftrag
 eines Staatsanwalts Untersuchungen wegen Vergehen und Verbrechen
-20
-
-2.3221
 durch. Ihnen stehen unter Vorbehalt von Absatz 3 die Befugnisse eines
 Staatsanwalts zu.
+
 3 Die folgenden Befugnisse bleiben bei Untersuchungen wegen Vergehen
 
 und Verbrechen in jedem Fall dem Staatsanwalt vorbehalten:
@@ -1149,6 +1136,9 @@ d) der Antrag auf Haftverlängerung;
 e) die Anordnung oder Beantragung von Zwangsmassnahmen, die vom
 Zwangsmassnahmengericht genehmigt werden müssen;
 f) die Einstellung des Verfahrens aus materiellen Gründen;
+20
+
+2.3221
 g) die Anklageerhebung in Verfahren, in denen die beantragte Strafe
 ausserhalb der Strafbefehlskompetenz liegt;
 h) die Vertretung der Anklage vor Gerichten.
@@ -1171,7 +1161,7 @@ Anklage, wenn sie nicht eine Einstellungsverfügung oder einen Strafbefehl
 erlässt.
 3 Im Übrigen erledigt die Staatsanwaltschaft alle Aufgaben, die ihr die
 
-Gesetzgebung, namentlich die schweizerische Strafprozessordnung 105,
+Gesetzgebung, namentlich die schweizerische Strafprozessordnung 104,
 überträgt.
 2. Abschnitt:
 
@@ -1187,13 +1177,6 @@ einen oder mehrere Stellvertretungen.
 
 2 Der Regierungsrat gestaltet das Arbeitsverhältnis.
 
-105
-
-SR 312.0
-
-21
-
-2.3221
 Artikel 54g
 
 Vertretung
@@ -1211,6 +1194,14 @@ einen ausserordentlichen Jugendanwalt ernennen.
 3 Der Jugendanwalt kann sich auch vertreten lassen, wenn das zu seiner
 
 Entlastung nötig ist.
+
+104
+
+SR 312.0
+
+21
+
+2.3221
 Artikel 54h
 
 Aufgaben
@@ -1222,7 +1213,7 @@ und den Vollzugsbehörden zustehen, soweit die Gesetzgebung nichts
 anderes bestimmt.
 2 Sie erlässt Strafbefehle und erledigt alle weiteren Aufgaben, die ihr die
 
-Gesetzgebung, namentlich die schweizerische Jugendstrafprozessordnung106, überträgt.
+Gesetzgebung, namentlich die schweizerische Jugendstrafprozessordnung105, überträgt.
 3. Abschnitt:
 Artikel 54
 
@@ -1240,7 +1231,7 @@ sind anzuwenden.
 
 AUFSICHT
 
-Artikel 55107
+Artikel 55106
 
 Zuständigkeit und Wahrung der Unabhängigkeit
 
@@ -1248,15 +1239,6 @@ Zuständigkeit und Wahrung der Unabhängigkeit
 
 Gerichtsschreiber und das Kanzleipersonal der richterlichen Behörden.
 
-SR 312.1
-Fassung gemäss VA vom 25. November 2018, in Kraft gesetzt auf den 1. Juni 2019
-(AB vom 14. September 2018).
-106
-107
-
-22
-
-2.3221
 2 Der Regierungsrat übt die Aufsicht aus über die Staatsanwaltschaft, die
 
 Jugendanwaltschaft und deren Kanzleipersonal. Die unmittelbare Aufsicht
@@ -1265,7 +1247,17 @@ soweit das notwendig erscheint, um die Aufsicht gehörig auszuüben.
 3 Die Unabhängigkeit der beaufsichtigten Behörde bzw. Funktionäre im
 
 Einzelfall ist in jedem Fall zu wahren.
-Artikel 56108
+
+SR 312.1
+Fassung gemäss VA vom 25. November 2018, in Kraft gesetzt auf den 1. Juni 2019
+(AB vom 14. September 2018).
+105
+106
+
+22
+
+2.3221
+Artikel 56107
 
 Massnahmen
 
@@ -1295,33 +1287,37 @@ besteht aus fünf Mitgliedern, nämlich aus dem Vorsitzenden, seinem Stellvertre
 2 Um gültig verhandeln, beraten und entscheiden zu können, muss die
 
 Aufsichtskommission mit drei Mitgliedern besetzt sein. Besondere
-Vorschriften in den Rechtspflegeerlassen bleiben vorbehalten. 109
+Vorschriften in den Rechtspflegeerlassen bleiben vorbehalten. 108
 3 Für die Vertretung gilt Artikel 53 sinngemäss.
 
+4 Die Aufsichtskommission übt für das Obergericht die Aufsicht aus über die
+
+richterlichen Behörden, über die Gerichtsschreiber und über das Kanzleipersonal.109
+
+Fassung gemäss VA vom 25. November 2018, in Kraft gesetzt auf den 1. Juni 2019
+(AB vom 14. September 2018).
+108
 Fassung gemäss VA vom 25. November 2018, in Kraft gesetzt auf den 1. Juni 2019
 (AB vom 14. September 2018).
 109
 Fassung gemäss VA vom 25. November 2018, in Kraft gesetzt auf den 1. Juni 2019
 (AB vom 14. September 2018).
-108
+107
 
 23
 
 2.3221
-4 Die Aufsichtskommission übt für das Obergericht die Aufsicht aus über die
-
-richterlichen Behörden, über die Gerichtsschreiber und über das Kanzleipersonal.110
 Artikel 58
 
 Aufsichtsbeschwerde
 
 1 Gegen Amtshandlungen und Unterlassungen der richterlichen Behörden
 
-kann jedermann beim Obergericht Aufsichtsbeschwerde erheben; Aufsichtsbeschwerden gegen die Staatsanwaltschaft und gegen die Jugendanwaltschaft sind beim Regierungsrat einzureichen.111
+kann jedermann beim Obergericht Aufsichtsbeschwerde erheben; Aufsichtsbeschwerden gegen die Staatsanwaltschaft und gegen die Jugendanwaltschaft sind beim Regierungsrat einzureichen.110
 1a Die Aufsichtsbeschwerde steht nur zur Verfügung, sofern keine andere
 
 Anfechtungsmöglichkeit gegeben ist. Gegen instanzabschliessende Urteile
-ist die Aufsichtsbeschwerde unzulässig.112
+ist die Aufsichtsbeschwerde unzulässig.111
 2 Im Aufsichtsbeschwerdeverfahren stehen dem Beschwerdeführer
 
 (Anzeiger) keine Parteirechte zu.
@@ -1334,7 +1330,7 @@ Vorsitzender es anordnet.
 4 Ist zweifelhaft, in wessen Zuständigkeit die Behandlung der Aufsichtsbe-
 
 schwerde fällt, verständigen sich die entsprechenden Behörden darüber.
-4a. Kapitel:113 WEITERE BESTIMMUNGEN
+4a. Kapitel:112 WEITERE BESTIMMUNGEN
 1. Abschnitt:
 
 Ordnungsbussen
@@ -1350,23 +1346,6 @@ auf der Stelle erheben, wenn die fehlbare Person damit einverstanden ist.
 
 ermächtigen, Ordnungsbussen zu erheben. Die Bestimmungen dieses
 Abschnitts gelten auch dort.
-
-Fassung gemäss VA vom 25. November 2018, in Kraft gesetzt auf den 1. Juni 2019
-(AB vom 14. September 2018).
-111
-Fassung gemäss VA vom 25. November 2018, in Kraft gesetzt auf den 1. Juni 2019
-(AB vom 14. September 2018).
-112
-Eingefügt durch VA vom 25. November 2018, in Kraft gesetzt auf den 1. Juni 2019 (AB
-vom 14. September 2018).
-113
-Eingefügt durch VA vom 26. September 2010, in Kraft gesetzt auf den 1. Januar 2011
-(AB vom 16. Juli 2010).
-110
-
-24
-
-2.3221
 3 Das Ordnungsbussenverfahren ist ausgeschlossen:
 
 a) bei Widerhandlungen, durch die ein Schaden verursacht oder Personen
@@ -1375,12 +1354,25 @@ b) bei Widerhandlungen durch Jugendliche, die das 15. Altersjahr nicht
 erfüllt haben;
 c) wenn der fehlbaren Person zusätzlich eine Widerhandlung vorgeworfen
 wird, die nicht im Bussenkatalog aufgeführt ist;
+Fassung gemäss VA vom 25. November 2018, in Kraft gesetzt auf den 1. Juni 2019
+(AB vom 14. September 2018).
+111
+Eingefügt durch VA vom 25. November 2018, in Kraft gesetzt auf den 1. Juni 2019 (AB
+vom 14. September 2018).
+112
+Eingefügt durch VA vom 26. September 2010, in Kraft gesetzt auf den 1. Januar 2011
+(AB vom 16. Juli 2010).
+110
+
+24
+
+2.3221
 d) wenn Gründe für eine Strafbefreiung bestehen (Art. 52 ff. StGB).
 Artikel 58b
 
 Grundsätze und Verfahren
 
-1 Der Regierungsrat bestimmt in einem Reglement114 jene geringfügigen
+1 Der Regierungsrat bestimmt in einem Reglement113 jene geringfügigen
 
 Übertretungen, die im Ordnungsbussenverfahren geahndet werden können.
 2 Die Höchstbusse im Ordnungsbussenverfahren beträgt Fr. 300.–. Der
@@ -1410,14 +1402,6 @@ Artikel 58c
 Ausführungsbestimmungen
 
 Der Regierungsrat erlässt dazu ergänzende Bestimmungen.
-
-114
-
-RB 3.9223
-
-25
-
-2.3221
 2. Abschnitt:
 
 Übertretungsstrafbehörden
@@ -1425,6 +1409,14 @@ RB 3.9223
 Artikel 58d
 Die besondere Gesetzgebung bezeichnet die Verwaltungsbehörden, die
 Übertretungen verfolgen und beurteilen.
+
+113
+
+RB 3.9223
+
+25
+
+2.3221
 3. Abschnitt:
 
 Weitere Verfahrensbestimmungen
@@ -1458,18 +1450,22 @@ Umfang
 Durch den Gnadenerlass können alle von einer kantonalen Behörde durch
 Urteil oder Strafbefehl auferlegten Strafen ganz oder teilweise erlassen oder
 in mildere Strafen umgewandelt werden.
-
-26
-
-2.3221
 Artikel 58i
 
 Begnadigungsinstanz
 
-Zuständig für die Begnadigung ist unter Vorbehalt von Artikel 381 StGB115:
+Zuständig für die Begnadigung ist unter Vorbehalt von Artikel 381 StGB114:
 a) der Regierungsrat bei Busse, Geldstrafe von höchstens 180 Tagessätzen, Freiheitsstrafe bis zu sechs Monaten und bei gemeinnütziger
 Arbeit;
 b) der Landrat bei Geldstrafen von mehr als 180 Tagessätzen und Freiheitsentzug von mehr als sechs Monaten.
+
+114
+
+SR 311.0
+
+26
+
+2.3221
 Artikel 58j
 
 Begnadigungsgesuch und dessen Behandlung
@@ -1514,29 +1510,30 @@ Aufhebung bisherigen Rechts
 Folgende Gesetze werden aufgehoben:
 a) Gesetz vom 4. Mai 1851 über die Öffentlichkeit der Landrats- und
 Gerichtsverhandlungen;
-
-115
-
-SR 311.0
-
-27
-
-2.3221
-b) Organisationsgesetz vom 26. Januar 1958 für die urnerischen Gerichtsbehörden116.
+b) Organisationsgesetz vom 26. Januar 1958 für die urnerischen Gerichtsbehörden115.
 Artikel 60
 
 Änderung bisherigen Rechts
 
 1 Die Änderungen und Ergänzungen weiterer Gesetze finden sich im
 
-Anhang, der Bestandteil dieses Gesetzes ist.117
+Anhang, der Bestandteil dieses Gesetzes ist.116
 
+115
+116
+
+RB 2.3221
+Die Änderungen wurden in die entsprechenden Erlasse eingefügt.
+
+27
+
+2.3221
 2 Der Landrat wird ermächtigt, weitere Vorschriften über die Zuständigkeiten
 
 in Gesetzen zu ändern, soweit das aus organisatorischen Gründen sinnvoll
 erscheint und der Weiterzug an die obere Instanz gewährleistet ist.
-Artikel 60a118 Änderungen bisherigen Rechts gemäss Revision 2010
-…119
+Artikel 60a117 Änderungen bisherigen Rechts gemäss Revision 2010
+…118
 Artikel 61
 
 Übergangsbestimmungen
@@ -1553,28 +1550,9 @@ abgelaufen sind, richten sich nach dem Recht, das für den Rechtsuchenden
 günstiger ist.
 3 Das Verfahren richtet sich nach dem neuen Recht.
 
-Artikel 61a120 Änderung bisherigen Rechts zur Revision 2018
-…121
-
-RB 2.3221
-Die Änderungen wurden in die entsprechenden Erlasse eingefügt.
-Fassung gemäss VA vom 26. September 2010, in Kraft gesetzt auf den 1. Januar 2011
-(AB vom 16. Juli 2010).
-119
-Die Änderung wurde in die entsprechenden Erlasse eingefügt.
-120
-Eingefügt durch VA vom 25. November 2018, in Kraft gesetzt auf den 1. Juni 2019 (AB
-vom 14. September 2018).
-121
-Die Änderung wurde in die entsprechenden Erlasse eingefügt.
-116
-117
-118
-
-28
-
-2.3221
-Artikel 61b122 Übergangsbestimmungen zur Revision 2018
+Artikel 61a119 Änderung bisherigen Rechts zur Revision 2018
+…120
+Artikel 61b121 Übergangsbestimmungen zur Revision 2018
 Für die Revision 2018 gelten folgende Übergangsbestimmungen:
 a) Das Landgericht Ursern übt seine Rechtsprechungstätigkeit bis zum
 31. Mai 2023 aus.
@@ -1582,6 +1560,24 @@ b) Die Bestimmungen über das Landgericht Ursern und seine Mitglieder
 über deren Wahl und Entschädigung bleiben bis zum Zeitpunkt gemäss
 Buchstabe a anwendbar.
 c) Das Landgericht ist für die Weiterführung und Erledigung eines Verfahrens zuständig, wenn es am 31. Mai 2023 noch hängig ist.
+
+Fassung gemäss VA vom 26. September 2010, in Kraft gesetzt auf den 1. Januar 2011
+(AB vom 16. Juli 2010).
+118
+Die Änderung wurde in die entsprechenden Erlasse eingefügt.
+119
+Eingefügt durch VA vom 25. November 2018, in Kraft gesetzt auf den 1. Juni 2019 (AB
+vom 14. September 2018).
+120
+Die Änderung wurde in die entsprechenden Erlasse eingefügt.
+121
+Eingefügt durch VA vom 25. November 2018, in Kraft gesetzt auf den 1. Juni 2019 (AB
+vom 14. September 2018).
+117
+
+28
+
+2.3221
 d) Die Artikel 8a, 8b und 8c zur Justizverwaltung treten am 1. Januar 2020
 in Kraft. Bis dahin gilt das bisherige Recht.
 Artikel 62
@@ -1600,20 +1596,17 @@ Artikel 64
 
 Inkrafttreten
 
-Der Regierungsrat bestimmt, wann das Gesetz in Kraft tritt 123. Er kann es
-schrittweise in Kraft setzen.124
+Der Regierungsrat bestimmt, wann das Gesetz in Kraft tritt 122. Er kann es
+schrittweise in Kraft setzen.123
 Im Namen des Volkes
 Der Landammann: Ambros Gisler
 Der Kanzleidirektor: Dr. Peter Huber
 
-Eingefügt durch VA vom 25. November 2018, in Kraft gesetzt auf den 1. Juni 2019 (AB
-vom 14. September 2018).
-123
 Vom Regierungsrat in Kraft gesetzt auf den 1. Juni 1995
-124
 Art. 60 Abs. 2 wurde vom Regierungsrat auf den 15. September 1993 in Kraft gesetzt;
 Art. 20 Abs. 2, 26 Abs. 2, 31 Abs. 2 wurden vom Regierungsrat auf den 1. März 1995 in
 Kraft gesetzt.
 122
+123
 
 29
