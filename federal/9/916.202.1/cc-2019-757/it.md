@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/757"
 title: "Ordinanza dell'UFAG del 29 novembre 2019 concernente le misure fitosanitarie per l'agricoltura e l'ortoflorovivaismo esercitato a titolo professionale (OMF-UFAG)"
 short: "OMF-UFAG"
 lang: "it"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/757/20200101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2019-757-20200101-it-pdf-a.pdf"
+version: "2020-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/757/20200601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2019-757-20200601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza dell’UFAG
 concernente le misure fitosanitarie per l’agricoltura
 e l’ortoflorovivaismo esercitato a titolo professionale
 (OMF-UFAG)
-del 29 novembre 2019 (Stato 1° gennaio 2020)
+del 29 novembre 2019 (Stato 1° giugno 2020)
 
 L’Ufficio federale dell’agricoltura (UFAG),
 visti gli articoli 3 lettera b, 22, 23, 31 capoverso 1, 32 e 36 dell’ordinanza
@@ -30,8 +30,8 @@ Equivalenze terminologiche e diritto applicabile
 
 gli atti normativi dell’UE menzionati nella presente ordinanza e la presente ordinanza figurano nell’allegato 1 numero 1.
 2 Se la presente ordinanza rimanda ad atti normativi dell’UE che, a loro volta,
-
 rimandano ad altri atti dell’UE, in luogo di tali atti dell’UE si applica il diritto svizzero di cui all’allegato 1 numero 2.
+
 Art. 2
 
 Esclusione temporanea dal divieto d’importazione
@@ -413,12 +413,12 @@ esercitato a titolo professionale. O dell’UFAG
 
 916.202.1
 
-Allegato 3
+Allegato 312
 (art. 3)
 
 Misure volte a impedire l’introduzione e la diffusione di nuovi
 organismi nocivi che potrebbero rivelarsi particolarmente
-pericolosi e non figurano nell’allegato 1 OSalV-DEFR-DATEC12
+pericolosi e non figurano nell’allegato 1 OSalV-DEFR-DATEC13
 1
 1.1
 
@@ -426,7 +426,7 @@ Virus del mosaico del pepino
 Misure volte a impedire l’introduzione e la diffusione
 
 Per prevenire l’introduzione e la diffusione del virus del mosaico del pepino si
-applicano gli articoli 1–4 della decisione 2004/200/CE13 e l’allegato ivi menzionato.
+applicano gli articoli 1–4 della decisione 2004/200/CE14 e l’allegato ivi menzionato.
 
 1.2
 
@@ -452,14 +452,17 @@ Misure volte a impedire l’introduzione e la diffusione
 2.1
 
 Per prevenire l’introduzione e la diffusione di Epitrix cucumeris (Harris), Epitrix
-similaris (Gentner), Epitrix subcrinita (Lec.) ed Epitrix tuberis (Gentner) si applicano gli articoli 1–5 della decisione di esecuzione (UE) 2012/27014 e gli allegati I e
+similaris (Gentner), Epitrix subcrinita (Lec.) ed Epitrix tuberis (Gentner) si applicano gli articoli 1–5 della decisione di esecuzione (UE) 2012/27015 e gli allegati I e
 II ivi menzionati.
 
 12
 13
-
 14
 
+15
+
+Aggiornato dal n. I dell’O dell’UFAG del 26 mag. 2020, in vigore dal 1° giu. 2020
+(RU 2020 1831).
 RS 916.201
 Decisione 2004/200/CE della Commissione, del 27 febbraio 2004, relativa a misure
 di lotta contro l’introduzione e la propagazione nella Comunità del virus del mosaico del
@@ -499,7 +502,7 @@ comunica il termine ai Cantoni in forma adeguata.
 Specie di lumache del genere Pomacea (Perry)
 Misure volte a impedire l’introduzione e la diffusione
 
-Per prevenire l’introduzione e la diffusione di specie di lumache del genere Pomacea (Perry) si applicano gli articoli 1–5 della decisione di esecuzione 2012/697/UE15
+Per prevenire l’introduzione e la diffusione di specie di lumache del genere Pomacea (Perry) si applicano gli articoli 1–5 della decisione di esecuzione 2012/697/UE16
 e gli allegati I e II ivi menzionati.
 
 3.2
@@ -527,11 +530,11 @@ Misure volte a impedire l’introduzione e la diffusione
 
 Per prevenire l’introduzione e la diffusione di Pseudomonas syringae pv. actinidiae
 Takikawa, Serizawa, Ichikawa, Tsuyumu & Goto si applicano gli articoli 1–5 della
-decisione di esecuzione (UE) 2017/19816 e gli allegati I e II ivi menzionati.
-
-15
+decisione di esecuzione (UE) 2017/19817 e gli allegati I e II ivi menzionati.
 
 16
+
+17
 
 10
 
@@ -570,7 +573,77 @@ Tomato brown rugose fruit virus (ToBRFV)
 Misure volte a impedire l’introduzione e la diffusione
 
 Per prevenire l’introduzione e la diffusione del virus ToBRFV si applicano gli
-articoli 1–7 e 9 della decisione di esecuzione (UE) 2019/161517.
+articoli 1–7 e 9 della decisione di esecuzione (UE) 2019/161518.
+
+5.2
+
+Disposizioni speciali concernenti l’infestazione di piante
+di Solanum lycopersicum L. e Capsicum annuum L.
+
+5.2.1
+
+Chi ha il sospetto o constata che piante di Solanum lycopersicum L. o Capsicum annuum L. sono infestate dal virus ToBRFV, deve notificarlo senza indugio al servizio cantonale competente. Se il sospetto d’infestazione o la
+presenza dell’infestazione riguarda un’azienda omologata ai sensi dell’articolo 76 o 89 dell’ordinanza del 31 ottobre 201819 sulla salute dei vegetali
+(OSalV), il sospetto o la presenza va notificata al SFF.
+
+5.2.2
+
+Se il servizio cantonale competente prende conoscenza del fatto che piante
+di Solanum lycopersicum L. o Capsicum annuum L. sono infestate dal virus
+ToBRFV, ne dà notifica senza indugio al SFF.
+
+5.2.3
+
+Se in base a una notifica di sospetto o per altri motivi si suppone che piante
+di Solanum lycopersicum L. o Capsicum annuum L. siano infestate dal virus
+ToBRFV, devono essere disposte le seguenti misure:
+a. la messa in quarantena delle colture interessate nonché dei frutti e dei
+semi raccolti in tali colture;
+b. misure d’igiene, in particolare una regolamentazione degli accessi (unità di decontaminazione, utilizzo di attrezzature di protezione personali)
+e la disinfezione degli attrezzi di lavoro e dei locali nel sito di produzione potenzialmente infestato da un lato e negli altri siti di produzione
+dall’altro.
+
+18
+
+19
+
+Decisione di esecuzione (UE) 2019/1615 della Commissione, del 26 settembre 2019, che
+istituisce misure d’emergenza per impedire l’introduzione e la diffusione nell’Unione del
+virus ToBRFV (Tomato brown rugose fruit virus), GU L 250 del 30.09.2019, pag. 91.
+RS 916.20
+
+11
+
+916.202.1
+
+Produzione agricola
+
+5.2.4
+
+Qualora la diagnosi di un laboratorio designato dal SFF confermi che il
+sospetto d’infestazione secondo il numero 5.2.3 non è comprovabile, la quarantena e le misure d’igiene disposte vengono revocate.
+
+5.2.5
+
+Se su piante di Solanum lycopersicum L. o Capsicum annuum L. si constata
+un focolaio d’infestazione del virus ToBRFV, vanno disposte misure
+d’igiene adeguate per l’eradicazione dell’organismo nocivo. Rientrano in
+queste misure in particolare:
+a. la distruzione di tutti i materiali vegetali di Solanum lycopersicum L. e
+Capsicum annuum L., infestati o per i quali si deve partire dal presupposto che siano infestati, in un impianto di incenerimento dei rifiuti urbani o con un’altra procedura che fornisca le necessarie garanzie fitosanitarie;
+b. la disinfezione del luogo nonché degli attrezzi e degli oggetti entrati in
+contatto con il materiale vegetale;
+c. il divieto di coltivazione o di piantagione di Solanum lycopersicum L. e
+Capsicum annuum L. nei siti di produzione interessati finché questi non
+siano da considerarsi risanati.
+
+5.2.6
+
+Nelle aziende omologate dal SFF per il rilascio di passaporti fitosanitari, il
+SFF è responsabile della disposizione delle misure di cui ai numeri 5.2.3 e
+5.2.5. In altre aziende e in tutti gli altri luoghi, come i giardini privati, spetta
+al servizio cantonale competente disporre le misure di cui ai numeri 5.2.3 e
+5.2.5.
 
 6
 6.1
@@ -579,31 +652,27 @@ Virus Rose Rosette
 Misure volte a impedire l’introduzione e la diffusione
 
 Per prevenire l’introduzione e la diffusione del virus Rose Rosette si applicano gli
-articoli 1–7 e 9 della decisione di esecuzione (UE) 2019/173918.
+articoli 1–7 e 9 della decisione di esecuzione (UE) 2019/173920.
 
-17
+20
 
-18
+12
 
-Decisione di esecuzione (UE) 2019/1615 della Commissione, del 26 settembre 2019, che
-istituisce misure d’emergenza per impedire l’introduzione e la diffusione nell’Unione del
-virus ToBRFV (Tomato brown rugose fruit virus), GU L 250 del 30.09.2019, pag. 91.
 Decisione di esecuzione (UE) 2019/1739 della Commissione, del 16 ottobre 2019, che
 stabilisce misure d’emergenza per evitare l’introduzione e la diffusione nell’Unione del
 virus Rose Rosette, GU L 265 del 18.10.2019, pag. 12.
 
-11
+Misure fitosanitarie per l’agricoltura e l’ortoflorovivaismo
+esercitato a titolo professionale. O dell’UFAG
 
 916.202.1
-
-Produzione agricola
 
 Allegato 4
 (art. 4)
 
 Misure speciali adottate in caso di rischio fitosanitario elevato
 per impedire l’introduzione e la diffusione di organismi nocivi
-di cui all’allegato 1 OSalV-DEFR-DATEC19
+di cui all’allegato 1 OSalV-DEFR-DATEC21
 1
 1.1
 
@@ -612,7 +681,7 @@ Misure volte a impedire l’introduzione e la diffusione
 
 Per prevenire l’introduzione e la diffusione di Thrips palmi Karny nell’importazione
 di fiori recisi di Orchidaceae originari della Thailandia si applica l’articolo 1 della
-decisione 98/109/CE20 e l’allegato ivi menzionato.
+decisione 98/109/CE22 e l’allegato ivi menzionato.
 
 1.2
 
@@ -630,7 +699,7 @@ Misure volte a impedire l’introduzione e la diffusione
 Per prevenire l’introduzione e la diffusione di Xylella fastidiosa (Wells et al.) si
 applicano gli articoli 1, 2, 3 paragrafi 1 e 2, 3bis paragrafi 1–3, 4 paragrafi 1–3 e
 5–7, gli articoli 5–7, 9 paragrafi 1–8 e 9 secondo comma e gli articoli 9bis–18 della
-decisione di esecuzione (UE) 2015/78921 nonché gli allegati I–III.
+decisione di esecuzione (UE) 2015/78923 nonché gli allegati I–III.
 
 2.2
 
@@ -645,12 +714,10 @@ Invece delle direttive tecniche di cui agli articoli 3 paragrafo 1 e 6 paragrafo
 In caso di risultati positivi i test di conferma di cui all’articolo 3 paragrafo 2
 della decisione di esecuzione (UE) 2015/789 vanno effettuati sotto l’alta vigilanza del SFF.
 
-19
-20
-
 21
+22
 
-12
+23
 
 RS 916.201
 Decisione 98/109/CE della Commissione, del 2 febbraio 1998, che autorizza gli Stati
@@ -661,10 +728,11 @@ alle misure per impedire l’introduzione e la diffusione nell’Unione della Xy
 (Wells et al.), GU L 125, del 21.5.2015, pag. 36, modificata da ultimo dalla decisione di
 esecuzione (UE) 2018/1511, GU L 255 del 11.10.2018, pag. 16.
 
-Misure fitosanitarie per l’agricoltura e l’ortoflorovivaismo
-esercitato a titolo professionale. O dell’UFAG
+13
 
 916.202.1
+
+Produzione agricola
 
 2.2.3
 
@@ -727,16 +795,15 @@ Erysimum
 Juglans regia L.
 Streptocarpus
 Vitis vinifera L.
-13
-
-916.202.1
-b.
+b. piante ospiti di Xylella fastidiosa subsp. multiplex:
 
 14
 
-Produzione agricola
+Misure fitosanitarie per l’agricoltura e l’ortoflorovivaismo
+esercitato a titolo professionale. O dell’UFAG
 
-piante ospiti di Xylella fastidiosa subsp. multiplex:
+916.202.1
+
 Acacia dealbata Link
 Acacia saligna (Labill.) Wendl
 Acer pseudoplatanus L.
@@ -783,18 +850,18 @@ Prunus domestica L.
 Prunus cerasus L.
 Quercus suber L.
 Rhamnus alaternus L.
+Rosa canina L.
+15
 
-Misure fitosanitarie per l’agricoltura e l’ortoflorovivaismo
-esercitato a titolo professionale. O dell’UFAG
+916.202.1
 
 c.
 
 3
 3.1
 
-916.202.1
+Produzione agricola
 
-Rosa canina L.
 Spartium junceum L.
 Ulex europaeus L.
 Veronica elliptica L.
@@ -834,18 +901,20 @@ Misure volte a impedire l’introduzione e la diffusione
 
 Per prevenire l’introduzione e la diffusione di Phyllosticta citricarpa (McAlpine)
 Van der Aa si applicano gli articoli 1–10, 11 paragrafo 1, 12–13 e 15–17 della
-decisione di esecuzione (UE) 2016/71522.
+decisione di esecuzione (UE) 2016/71524.
 
-22
+24
+
+16
 
 Decisione di esecuzione (UE) 2016/715 della Commissione, dell’11 maggio 2016, che
-stabilisce misure per quanto concerne taluni frutti originari di taluni Paesi terzi per impedire l’introduzione e la diffusione nell’Unione dell’organismo nocivo Phyllosticta citri-
+stabilisce misure per quanto concerne taluni frutti originari di taluni Paesi terzi per impedire l’introduzione e la diffusione nell’Unione dell’organismo nocivo Phyllosticta citricarpa (McAlpine) Van der Aa, GU L 125, del 13.5.2016, pag. 16, modificata da ultimo
+dalla decisione di esecuzione (UE) 2019/449, GU L 77 del 20.3.2019, pag. 76.
 
-15
+Misure fitosanitarie per l’agricoltura e l’ortoflorovivaismo
+esercitato a titolo professionale. O dell’UFAG
 
 916.202.1
-
-Produzione agricola
 
 3.2
 
@@ -879,7 +948,7 @@ Misure volte a impedire l’introduzione e la diffusione
 
 Per prevenire l’introduzione e la diffusione di Spodoptera frugiperda (Smith) si
 applicano gli articoli 1–5, 6 paragrafi 1 e 2, nonché 8 della decisione di esecuzione
-(UE) 2018/63823.
+(UE) 2018/63825.
 
 4.2
 
@@ -905,22 +974,19 @@ paragrafo 2 della decisione di esecuzione (UE) 2018/638 è l’organizzazione
 fitosanitaria nazionale dello Stato membro dell’UE in cui si trova il punto di
 entrata nell’UE del vegetale specificato. Nei casi di cui all’articolo 46 capoverso 2 OSalV l’organismo ufficiale responsabile è il SFF.
 
-23
+25
 
-16
-
-carpa (McAlpine) Van der Aa, GU L 125, del 13.5.2016, pag. 16, modificata da ultimo
-dalla decisione di esecuzione (UE) 2019/449, GU L 77 del 20.3.2019, pag. 76.
 Decisione di esecuzione (UE) 2018/638 della Commissione, del 23 aprile 2018, che
 istituisce misure d’emergenza per impedire l’introduzione e la diffusione nell’Unione
 dell’organismo nocivo Spodoptera frugiperda (Smith), GU L 105 del 25.4.2018, pag. 31,
 modificata da ultimo dalla decisione di esecuzione (UE) 2019/1598, GU L 248 del
 26.9.2019, pag. 86.
 
-Misure fitosanitarie per l’agricoltura e l’ortoflorovivaismo
-esercitato a titolo professionale. O dell’UFAG
+17
 
 916.202.1
+
+Produzione agricola
 
 4.2.4
 
@@ -933,7 +999,7 @@ effettuati nell’anno civile precedente.
 Aromia bungii (Faldermann)
 Misure volte a impedire l’introduzione e la diffusione
 
-Per prevenire l’introduzione e la diffusione di Aromia bungii (Faldermann) si applicano gli articoli 1–13 della decisione di esecuzione (UE) 2018/150324.
+Per prevenire l’introduzione e la diffusione di Aromia bungii (Faldermann) si applicano gli articoli 1–13 della decisione di esecuzione (UE) 2018/150326.
 
 5.2
 
@@ -969,16 +1035,10 @@ Invece del termine menzionato nell’articolo 10 paragrafo 1 della decisione di
 esecuzione (UE) 2015/1503 si applica quello stabilito dal SFF. Quest’ultimo
 comunica il termine ai Cantoni in forma adeguata.
 
-24
+26
+
+18
 
 Decisione di esecuzione (UE) 2018/1503 della Commissione, dell’8 ottobre 2018, che
 stabilisce misure per evitare l’introduzione e la diffusione nell’Unione dell’Aromia bungii
 (Faldermann), GU L 254 del 10.10.2018, pag. 9.
-
-17
-
-916.202.1
-
-18
-
-Produzione agricola
