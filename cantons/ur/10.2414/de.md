@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "10.2414"
 title: "REGLEMENT über die Maturitätsprüfungen an der Kantonalen Mittelschule Uri"
 lang: "de"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/89947/de"
+version: "2020-06-01"
+source: "https://www.lexfind.ch/tolv/189254/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18132"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 REGLEMENT
 über die Maturitätsprüfungen an der Kantonalen Mittelschule Uri
 (MPR)
-(vom 5. September 20021; Stand am 1. August 2018)
+(vom 5. September 20021; Stand am 1. Juni 2020)
 
 Der Mittelschulrat,
 gestützt auf Artikel 27 Buchstabe b der Mittelschulverordnung vom
@@ -594,14 +594,6 @@ im Schuljahr 2008/2009 oder in den Folgejahren die dritte Gymnasialklasse
 besuchen.
 2 Für die übrigen Schülerinnen und Schüler gilt das bisherige Recht.
 
-Artikel 37
-
-Inkrafttreten
-
-1 Dieses Reglement tritt am 1. Januar 2003 in Kraft. Absatz 2 bleibt vorbe-
-
-halten.
-
 RB 2.2345
 RB 10.2414
 Eingefügt durch MSRB vom 24. Januar 2008, in Kraft gesetzt auf den 1. August 2008
@@ -613,6 +605,24 @@ Eingefügt durch MSRB vom 24. Januar 2008, in Kraft gesetzt auf den 1. August 20
 11
 
 10.2414
+Artikel 36b32 Besondere Bestimmungen zu den Maturitätsprüfungen 2020
+1 In Abweichung der Bestimmungen dieses Reglements finden die Maturi-
+
+tätsprüfungen im Jahr 2020 ausschliesslich schriftlich statt.
+
+2 In Abweichung von Artikel 27 Absatz 1 dieses Reglements berechnen sich
+
+die Maturitätsnoten für die Maturitätsprüfungen im Jahr 2020 zu zwei Drittel
+anhand der Jahresnote (in Zehnteln) und zu einem Drittel anhand der Note
+der schriftlichen Prüfung (in Zehnteln).
+Artikel 37
+
+Inkrafttreten
+
+1 Dieses Reglement tritt am 1. Januar 2003 in Kraft. Absatz 2 bleibt vorbe-
+
+halten.
+
 2 Artikel 30 Absatz 2 Buchstabe h tritt am 1. August 2003 in Kraft. Bis zu
 
 diesem Zeitpunkt gelten für Artikel 31 Ingress und Artikel 33 Buchstabe f
@@ -620,5 +630,9 @@ nicht zehn, sondern neun Maturitätsfächer.
 Im Namen des Mittelschulrates
 Der Präsident: Josef Arnold
 Der Rektor: Dr. Josef Arnold
+
+Eingefügt durch MSRB vom 15. Mai 2020, in Kraft gesetzt auf den 1. Juni 2020 (AB vom
+29. Mai 2020).
+32
 
 12
