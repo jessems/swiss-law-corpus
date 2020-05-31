@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "800"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/59142/de"
+version: "2020-06-01"
+source: "https://www.lexfind.ch/tolv/188424/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11186"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 800
 Gesundheitsgesetz
 (GesG)
-vom 13. September 2005 (Stand 1. Januar 2020)
+vom 13. September 2005 (Stand 1. Juni 2020)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 19. Oktober 2004 1,
@@ -65,8 +65,11 @@ Der Regierungsrat ist die oberste Gesundheitsbehörde des Kantons.
 Er wählt die kantonalen Organe gemäss den §§ 5–12 dieses Gesetzes. Er kann die Aufgaben der in den §§ 6–12 dieses Gesetzes genannten kantonalen Organe ganz oder teilweise Dritten übertragen.
 3
 
-Er erstellt mindestens alle acht Jahre einen Planungsbericht über die ambulante und die
-stationäre Gesundheitsversorgung im Kanton und legt diesen dem Kantonsrat zur Stellungnahme im Sinn von § 79 des Kantonsratsgesetzes vom 28. Juni 19763 vor. *
+Er erstellt mindestens alle sechs Jahre einen Planungsbericht über die Gesundheitsversorgung im Kanton und legt diesen dem Kantonsrat zur Stellungnahme im Sinn von § 79
+des Kantonsratsgesetzes vom 28. Juni 19763 vor. Der Bericht enthält die strategischen
+Ziele und Grundsätze des Kantons im Gesundheitswesen und zeigt den Bedarf für die
+ambulante und die stationäre Gesundheitsversorgung der Bevölkerung und die Mittel für
+deren Sicherstellung auf. Bei der Erarbeitung sind die Leistungserbringer in angemessener Weise miteinzubeziehen. *
 
 § 4
 
@@ -87,14 +90,6 @@ Der Regierungsrat kann für die fachliche Beratung oder für bestimmte Sachaufga
 Kommissionen bestellen.
 1
 
-§ 6
-
-Kantonsarzt oder -ärztin
-Der Kantonsarzt oder die Kantonsärztin erfüllt die Aufgaben, die ihm oder ihr durch
-die eidgenössische und die kantonale Gesetzgebung übertragen sind. Er oder sie berät
-das Gesundheits- und Sozialdepartement.
-1
-
 2
 
 3
@@ -106,6 +101,14 @@ SRL Nr. 30
 Nr. 800
 
 3
+
+§ 6
+
+Kantonsarzt oder -ärztin
+Der Kantonsarzt oder die Kantonsärztin erfüllt die Aufgaben, die ihm oder ihr durch
+die eidgenössische und die kantonale Gesetzgebung übertragen sind. Er oder sie berät
+das Gesundheits- und Sozialdepartement.
+1
 
 § 7*
 
@@ -1178,6 +1181,7 @@ Nr. 800
 Element
 Erlass
 § 3 Abs. 3
+§ 3 Abs. 3
 §7
 §8
 § 22 Abs. 1
@@ -1211,6 +1215,7 @@ Titel 6.2
 Beschlussdatum
 13.09.2005
 12.09.2011
+27.01.2020
 08.11.2010
 08.11.2010
 16.06.2008
@@ -1244,6 +1249,7 @@ Beschlussdatum
 Inkrafttreten
 01.01.2006
 01.01.2012
+01.06.2020
 01.02.2011
 01.02.2011
 01.01.2009
@@ -1282,6 +1288,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 aufgehoben
 geändert
@@ -1310,6 +1317,7 @@ geändert
 Fundstelle G
 K 2005 2263 | G 2005 445
 G 2011 290
+G 2020-032
 G 2011 25
 G 2011 25
 G 2008 333
@@ -1377,6 +1385,7 @@ Beschlussdatum
 09.09.2019
 09.09.2019
 09.09.2019
+27.01.2020
 
 Inkrafttreten
 01.01.2006
@@ -1410,6 +1419,7 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2020
+01.06.2020
 
 Element
 Erlass
@@ -1443,6 +1453,7 @@ Titel 4.3
 § 47 Abs. 1
 § 47 Abs. 2
 § 61 Abs. 1
+§ 3 Abs. 3
 
 Änderung
 Erstfassung
@@ -1475,6 +1486,7 @@ aufgehoben
 geändert
 geändert
 eingefügt
+geändert
 geändert
 
 Fundstelle G
@@ -1509,3 +1521,4 @@ G 2018-003
 G 2019-059
 G 2019-059
 G 2019-059
+G 2020-032
