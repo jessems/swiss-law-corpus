@@ -1,18 +1,18 @@
 ---
 jurisdiction: "TG"
 number: "172.1"
-title: "Reglement des Regierungsrates"
+title: "Geschäftsreglement des Regierungsrates"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/184608/de"
+version: "2020-06-01"
+source: "https://www.lexfind.ch/tolv/188425/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17717"
 format: "pdf"
 ---
 
 172.1
 
-Reglement des Regierungsrates (Geschäftsreglement)
-vom 19. Dezember 1989 (Stand 1. Januar 2018)
+Geschäftsreglement des Regierungsrates * (GRR)
+vom 19. Dezember 1989 (Stand 1. Juni 2020)
 
 1. Regierungsrat
 1.1. Allgemeines
@@ -45,7 +45,7 @@ an.
 
 172.1
 
-Geschäftsreglement des Regierungsrates
+GRR
 
 1.2. Geschäfte
 § 5
@@ -88,7 +88,7 @@ Departement die gemäss Gesetz über die Verwaltungsrechtspflege 1) dem Regierun
 
 170.1
 
-Geschäftsreglement des Regierungsrates
+GRR
 
 172.1
 
@@ -130,7 +130,7 @@ Sinn dieser zu überarbeiten ist.
 172.1
 § 16
 
-Geschäftsreglement des Regierungsrates
+GRR
 
 Behandlung der Korrespondenzen
 
@@ -164,11 +164,11 @@ Aufgaben
 
 4
 
-Geschäftsreglement des Regierungsrates
+172.1
+
+GRR
 
 § 21
-
-172.1
 
 Staatsschreiber
 
@@ -189,28 +189,25 @@ Organisation
 1 Der Regierungsrat regelt die Organisation der Departemente und der Staatskanzlei
 in Ämter und Anstalten und entscheidet über die Zuständigkeiten.
 
-4. Schlussbestimmungen
-§ 24
+4. … *
+§ 24 *
 
-...1)
+…
 
-§ 25
-Inkrafttreten
-1 Dieses Reglement tritt am 1. Januar 1990 in Kraft.
+§ 25 *
 
-1)
-
-Aufhebung bisherigen Rechtes, ABl. 1990, Seite 6.
+…
 
 5
 
 172.1
 
-Geschäftsreglement des Regierungsrates
+GRR
 
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+Erlasstitel
 § 1 Abs. 1
 § 1 Abs. 2
 § 2 Abs. 1
@@ -236,6 +233,10 @@ Erlass
 § 21 Abs. 2
 § 21 Abs. 2
 § 21 Abs. 3
+Titel 4.
+§ 24
+§ 25
+Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -249,6 +250,7 @@ Anhang 2
 
 Beschluss
 19.12.1989
+24.03.2020
 29.05.2012
 29.05.2012
 29.05.2012
@@ -274,9 +276,13 @@ Beschluss
 28.11.2000
 29.05.2012
 29.05.2012
+24.03.2020
+24.03.2020
+24.03.2020
 29.04.2014
 31.03.2015
 23.03.2016
+24.03.2020
 10.12.2013
 29.04.2014
 08.12.2015
@@ -285,6 +291,7 @@ Beschluss
 
 Inkrafttreten
 01.01.1990
+01.06.2020
 01.06.2012
 01.06.2012
 01.06.2012
@@ -310,9 +317,13 @@ Inkrafttreten
 01.01.2001
 01.06.2012
 01.06.2012
+01.06.2020
+01.06.2020
+01.06.2020
 01.06.2014
 01.06.2015
 01.06.2016
+01.06.2020
 01.01.2014
 01.06.2014
 01.01.2016
@@ -325,27 +336,32 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 eingefügt
 geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -357,6 +373,7 @@ Inhalt geändert
 
 Amtsblatt
 keine Angabe
+ABl. 13/2020
 ABl. 22/2012
 ABl. 22/2012
 ABl. 22/2012
@@ -382,9 +399,13 @@ ABl. 48/2000
 ABl. 48/2000
 ABl. 22/2012
 ABl. 22/2012
+ABl. 13/2020
+ABl. 13/2020
+ABl. 13/2020
 ABl. 19/2014
 ABl. 14/2015
 ABl. 13/2016
+ABl. 13/2020
 ABl. 50/2013
 ABl. 19/2014
 ABl. 50/2015
@@ -393,10 +414,8 @@ ABl. 50/2017
 
 172.1
 
-Anhang 11)
-
+Anhang 1
 Departementsverteilung
-
 Departement für Inneres und Volkswirtschaft (DIV)
 Chef:
 Stellvertreterin:
@@ -409,7 +428,7 @@ Chefin:
 Stellvertreter:
 
 Monika Knill
-Jakob Stark, Dr. phil.
+Urs Martin
 
 Departement für Justiz und Sicherheit (DJS)
 Chefin:
@@ -429,10 +448,8 @@ Departement für Finanzen und Soziales (DFS)
 Chef:
 Stellvertreterin:
 
-Jakob Stark, Dr. phil.
+Urs Martin
 Cornelia Komposch
-
-1) Fassung gemäss RRB vom 23. März 2016, in Kraft gesetzt auf den 1. Juni 2016.
 
 1
 
