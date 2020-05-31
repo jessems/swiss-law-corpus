@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "914.13"
 title: "Verordnung über das Grundbuch"
 lang: "de"
-version: "2017-10-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/914.13/versions/2293/show_as_json"
+version: "2020-06-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/914.13/versions/2943/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17206"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über das Grundbuch
 
 (VGB)
 
-vom 07.01.2014 (Stand 01.10.2017)
+vom 07.01.2014 (Stand 01.06.2020)
 
 Die Regierung des Kantons St.Gallen
 
@@ -44,9 +44,9 @@ als Verordnung:[^3]
 
 ###### Art. 3 Grundbuchführung
 
-<sup>1</sup> Das Grundbuch wird informatisiert mit dem System TERRIS geführt. Das Grundbuchinspektorat legt den Funktionsumfang fest.
+<sup>1</sup> Das Grundbuch wird informatisiert mit dem System TERRIS geführt. Die Abteilung Grundbuchaufsicht legt den Funktionsumfang fest.\*
 
-<sup>2</sup> Zusatzanwendungen, Schnittstellen und Programmänderungen bedürfen der Bewilligung des Grundbuchinspektorats.
+<sup>2</sup> Zusatzanwendungen, Schnittstellen und Programmänderungen bedürfen der Bewilligung der Abteilung Grundbuchaufsicht.\*
 
 <sup>3</sup> Das Departement des Innern schliesst mit den Anbietern Rahmenverträge über Bereitstellung, Betrieb und Unterhalt des Systems ab.
 
@@ -72,7 +72,7 @@ als Verordnung:[^3]
 
 <sup>1</sup> Die Daten des informatisierten Grundbuches, einschliesslich der elektronisch eingelesenen Belege, dürfen nur innerhalb der schweizerischen Landesgrenzen bearbeitet werden.
 
-<sup>2</sup> Das Grundbuchamt sichert die Daten jährlich auf Datenträgern und liefert diese dem Grundbuchinspektorat ab.
+<sup>2</sup> Das Grundbuchamt sichert die Daten jährlich auf Datenträgern und liefert diese der Abteilung Grundbuchaufsicht ab.\*
 
 ###### Art. 8 b) langfristige Sicherung (Art. 35 GBV)
 
@@ -94,13 +94,13 @@ als Verordnung:[^3]
 
 ###### Art. 11 Elektronischer Geschäftsverkehr a) Meldung (Art. 39 GBV; Art. 175bis EG-ZGB)
 
-<sup>1</sup> Die politische Gemeinde, die den elektronischen Geschäftsverkehr für einen Grundbuchkreis zulässt, meldet dies dem Grundbuchinspektorat.
+<sup>1</sup> Die politische Gemeinde, die den elektronischen Geschäftsverkehr für einen Grundbuchkreis zulässt, meldet dies der Abteilung Grundbuchaufsicht.\*
 
-<sup>2</sup> Das Grundbuchinspektorat führt das Verzeichnis der Grundbuchkreise, für die der elektronische Geschäftsverkehr zugelassen ist, und veröffentlicht dieses im Internet.
+<sup>2</sup> Die Abteilung Grundbuchaufsicht führt das Verzeichnis der Grundbuchkreise, für die der elektronische Geschäftsverkehr zugelassen ist, und veröffentlicht dieses im Internet.\*
 
 ###### Art. 12 b) qualifizierte Zertifikate (Art. 44 Abs. 3 GBV)
 
-<sup>1</sup> Das Grundbuchinspektorat bestätigt:
+<sup>1</sup> Die Abteilung Grundbuchaufsicht bestätigt:\*
 
 - a) die Funktionsbezeichnung der Zertifikatinhaberin oder des Zertifikatinhabers;
 - b) die Bezeichnung der Organisation.
@@ -264,13 +264,13 @@ als Verordnung:[^3]
 
 # (4.) IV. Aufsicht
 
-###### Art. 32 Grundbuchinspektorat
+###### Art. 32 Grundbuchaufsicht\*
 
-<sup>1</sup> Das Departement des Innern übt die Aufsicht über die Grundbuchführung nach Art. 182 EG-ZGB[^18] durch das Grundbuchinspektorat aus.
+<sup>1</sup> Das Departement des Innern übt die Aufsicht über die Grundbuchführung nach Art. 182 EG-ZGB[^18] durch die Abteilung Grundbuchaufsicht aus.\*
 
-<sup>2</sup> Das Grundbuchinspektorat meldet dem Departement des Innern bedeutsame Fehler in der Grundbuchführung unverzüglich nach deren Feststellung.
+<sup>2</sup> Die Abteilung Grundbuchaufsicht meldet dem Departement des Innern bedeutsame Fehler in der Grundbuchführung unverzüglich nach deren Feststellung.\*
 
-<sup>3</sup> Das Grundbuchinspektorat kann im Rahmen der Aufsicht über die Grundbuchführung Weisungen erlassen.
+<sup>3</sup> Die Abteilung Grundbuchaufsicht kann im Rahmen der Aufsicht über die Grundbuchführung Weisungen erlassen.\*
 
 # (5.) V. Schlussbestimmungen
 
@@ -321,7 +321,7 @@ als Verordnung:[^3]
 
 ###### Art. 42 Sicherung
 
-<sup>1</sup> Das Grundbuchamt sichert das Papiergrundbuch alle fünf Jahre auf unveränderbaren Bild- oder Datenträgern und liefert diese dem Grundbuchinspektorat ab.
+<sup>1</sup> Das Grundbuchamt sichert das Papiergrundbuch alle fünf Jahre auf unveränderbaren Bild- oder Datenträgern und liefert diese der Abteilung Grundbuchaufsicht ab.\*
 
 ### (5.3.2.) b) Aufbewahrung der Hilfsregister
 
@@ -374,20 +374,20 @@ als Verordnung:[^3]
 
 <sup>2</sup> Die Protokolle werden wenigstens alle zehn Jahre verfilmt. Die Daten der provisorischen Grundbuchblätter werden jährlich auf Datenträger gesichert.
 
-<sup>3</sup> Die Filme und Datenträger werden dem Grundbuchinspektorat abgeliefert.
+<sup>3</sup> Die Filme und Datenträger werden der Abteilung Grundbuchaufsicht abgeliefert.\*
 
 ### (5.3.4.) d) Einführung des Grundbuches
 
 ###### Art. 53 Berichterstattung
 
-<sup>1</sup> Die Grundbuchämter der Gemeinden, in denen das eidgenössische Grundbuch[^31] noch nicht eingeführt ist, erstatten dem Grundbuchinspektorat Bericht über:
+<sup>1</sup> Die Grundbuchämter der Gemeinden, in denen das eidgenössische Grundbuch[^31] noch nicht eingeführt ist, erstatten der Abteilung Grundbuchaufsicht Bericht über:\*
 
 - a) Stand und Fortgang der Grundbuchbereinigung[^32];
 - b) allfällige Verzögerungsgründe;
 - c) Personalveränderungen im Grundbuchamt;
 - d) Übertragung von Zusatzaufgaben an das Grundbuchpersonal.
 
-<sup>2</sup> Die Berichterstattung erfolgt jährlich und ausnahmsweise auf besonderes Begehren des Grundbuchinspektorats.
+<sup>2</sup> Die Berichterstattung erfolgt jährlich und ausnahmsweise auf besonderes Begehren der Abteilung Grundbuchaufsicht.\*
 
 ###### Art. 54 Massnahmen
 
@@ -414,9 +414,23 @@ nGS 2014–041
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 2014–041 | 07.01.2014 | 01.03.2014 |
+| Art. 3, Abs. 1 | geändert | 2020-017 | 24.03.2020 | 01.06.2020 |
+| Art. 3, Abs. 2 | geändert | 2020-017 | 24.03.2020 | 01.06.2020 |
+| Art. 7, Abs. 2 | geändert | 2020-017 | 24.03.2020 | 01.06.2020 |
+| Art. 11, Abs. 1 | geändert | 2020-017 | 24.03.2020 | 01.06.2020 |
+| Art. 11, Abs. 2 | geändert | 2020-017 | 24.03.2020 | 01.06.2020 |
+| Art. 12, Abs. 1 | geändert | 2020-017 | 24.03.2020 | 01.06.2020 |
 | Art. 15, Abs. 1 | geändert | 2017-050 | 27.06.2017 | 01.10.2017 |
 | Art. 22, Abs. 1, b) | geändert | 2017-043 | 16.05.2017 | 01.07.2017 |
 | Art. 24, Abs. 1, a), 3. | geändert | 2017-050 | 27.06.2017 | 01.10.2017 |
+| Art. 32 | Artikeltitel geändert | 2020-017 | 24.03.2020 | 01.06.2020 |
+| Art. 32, Abs. 1 | geändert | 2020-017 | 24.03.2020 | 01.06.2020 |
+| Art. 32, Abs. 2 | geändert | 2020-017 | 24.03.2020 | 01.06.2020 |
+| Art. 32, Abs. 3 | geändert | 2020-017 | 24.03.2020 | 01.06.2020 |
+| Art. 42, Abs. 1 | geändert | 2020-017 | 24.03.2020 | 01.06.2020 |
+| Art. 52, Abs. 3 | geändert | 2020-017 | 24.03.2020 | 01.06.2020 |
+| Art. 53, Abs. 1 | geändert | 2020-017 | 24.03.2020 | 01.06.2020 |
+| Art. 53, Abs. 2 | geändert | 2020-017 | 24.03.2020 | 01.06.2020 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -426,6 +440,20 @@ nGS 2014–041
 | 16.05.2017 | 01.07.2017 | Art. 22, Abs. 1, b) | geändert | 2017-043 |
 | 27.06.2017 | 01.10.2017 | Art. 15, Abs. 1 | geändert | 2017-050 |
 | 27.06.2017 | 01.10.2017 | Art. 24, Abs. 1, a), 3. | geändert | 2017-050 |
+| 24.03.2020 | 01.06.2020 | Art. 3, Abs. 1 | geändert | 2020-017 |
+| 24.03.2020 | 01.06.2020 | Art. 3, Abs. 2 | geändert | 2020-017 |
+| 24.03.2020 | 01.06.2020 | Art. 7, Abs. 2 | geändert | 2020-017 |
+| 24.03.2020 | 01.06.2020 | Art. 11, Abs. 1 | geändert | 2020-017 |
+| 24.03.2020 | 01.06.2020 | Art. 11, Abs. 2 | geändert | 2020-017 |
+| 24.03.2020 | 01.06.2020 | Art. 12, Abs. 1 | geändert | 2020-017 |
+| 24.03.2020 | 01.06.2020 | Art. 32 | Artikeltitel geändert | 2020-017 |
+| 24.03.2020 | 01.06.2020 | Art. 32, Abs. 1 | geändert | 2020-017 |
+| 24.03.2020 | 01.06.2020 | Art. 32, Abs. 2 | geändert | 2020-017 |
+| 24.03.2020 | 01.06.2020 | Art. 32, Abs. 3 | geändert | 2020-017 |
+| 24.03.2020 | 01.06.2020 | Art. 42, Abs. 1 | geändert | 2020-017 |
+| 24.03.2020 | 01.06.2020 | Art. 52, Abs. 3 | geändert | 2020-017 |
+| 24.03.2020 | 01.06.2020 | Art. 53, Abs. 1 | geändert | 2020-017 |
+| 24.03.2020 | 01.06.2020 | Art. 53, Abs. 2 | geändert | 2020-017 |
 
 [^1]: sGS 911.1.
 [^2]: SR 211.432.1.
