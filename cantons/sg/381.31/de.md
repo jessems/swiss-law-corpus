@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "381.31"
 title: "Interkantonale Vereinbarung für soziale Einrichtungen IVSE"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/381.31/versions/1582/show_as_json"
+version: "2020-06-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/381.31/versions/2966/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15949"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Interkantonale Vereinbarung<br>für soziale Einrichtungen IVSE
 
-vom 20.09.2002 (Stand 14.09.2007)
+vom 20.09.2002 (Stand 01.06.2020)
 
 In Anbetracht dessen,
 
@@ -41,8 +41,8 @@ beschliessen die Kantone, gestützt auf den Vorschlag der Konferenz der kantonal
 
 <sup>1</sup> Die IVSE bezieht sich auf Einrichtungen der folgenden Bereiche:
 
-- A Stationäre Einrichtungen, die gestützt auf eidgenössisches oder kantonales Recht Personen bis zum vollendeten 20. Altersjahr, längstens jedoch bis nach Abschluss der Erstausbildung beherbergen, sofern sie vor Erreichen der Volljährigkeit in eine Einrichtung eingetreten oder dort untergebracht worden sind. Im Fall von Massnahmen gemäss dem Bundesgesetz über das Jugendstrafrecht liegt die Altersgrenze unabhängig vom Eintrittsalter beim vollendeten 22. Altersjahr.
-- B Einrichtungen für erwachsene, invalide Personen oder Einheiten solcher Einrichtungen gemäss dem Bundesgesetz über die Institutionen zur Förderung der Eingliederung von invaliden Personen (IFEG): [Einheiten von Einrichtungen, welche die gleichen Leistungen wie die Einrichtungen gemäss Buchstaben a bis c erfüllen, sind gleichgestellt.][^2]
+- A\* Stationäre Einrichtungen, die gestützt auf eidgenössisches oder kantonales Recht Personen bis zum vollendeten 20. Altersjahr, längstens jedoch bis nach Abschluss der Erstausbildung beherbergen, sofern sie vor Erreichen der Volljährigkeit in eine Einrichtung eingetreten oder dort untergebracht worden sind. Im Fall von Massnahmen gemäss dem Bundesgesetz über das Jugendstrafrecht[^2] liegt die Altersgrenze unabhängig vom Eintrittsalter beim vollendeten 25. Altersjahr.
+- B Einrichtungen für erwachsene, invalide Personen oder Einheiten solcher Einrichtungen gemäss dem Bundesgesetz über die Institutionen zur Förderung der Eingliederung von invaliden Personen (IFEG): [Einheiten von Einrichtungen, welche die gleichen Leistungen wie die Einrichtungen gemäss Buchstaben a bis c erfüllen, sind gleichgestellt.][^3]
   -  Werkstätten, die dauernd intern oder an dezentral ausgelagerten Arbeitsplätzen invalide Personen beschäftigen, die unter üblichen Bedingungen keine Erwerbstätigkeit ausüben können;
   -  Wohnheime und andere betreute kollektive Wohnformen für invalide Personen;
   -  Tagesstätten, in denen invalide Personen Gemeinschaft pflegen und an Freizeit- und Beschäftigungsprogrammen teilnehmen können.
@@ -85,6 +85,8 @@ beschliessen die Kantone, gestützt auf den Vorschlag der Konferenz der kantonal
 ###### Art. 5\* Besondere Zuständigkeit
 
 <sup>1</sup> Der Aufenthalt in einer Einrichtung nach Art. 2 Abs. 1 Bereich B Bst. b bewirkt keine Änderung der bisherigen Zuständigkeit für das Leisten der Kostenübernahmegarantie.
+
+<sup>1<sup>bis</sup></sup> Begründet eine Person mit dem Aufenthalt oder während des Aufenthaltes in einer Einrichtung gemäss Art. 2 Abs. 1 Bereich A ihren zivilrechtlichen Wohnsitz am Standort der Einrichtung, ist der Kanton des letzten von den Eltern oder eines Elternteils abgeleiteten zivilrechtlichen Wohnsitzes für das Leisten der Kostenübernahmegarantie zuständig.\*
 
 <sup>2</sup> Für Vergütungen von Leistungen der externen Sonderschulung hat derjenige Kanton die Kostenübernahmegarantie zu leisten, in dem sich der Schüler oder die Schülerin aufhält.
 
@@ -357,7 +359,7 @@ beschliessen die Kantone, gestützt auf den Vorschlag der Konferenz der kantonal
 
 ###### Art. 35\* Streitbeilegung
 
-<sup>1</sup> Kantone und Organe bemühen sich, Streitigkeiten aus der IVSE durch Verhandlungen oder Vermittlung beizulegen. Sie befolgen hierbei die Vorschriften der Streitbeilegung nach Art. 31 ff. der Rahmenvereinbarung für die interkantonale Zusammenarbeit mit Lastenausgleich (Rahmenvereinbarung, IRV) vom 24. Juni 2005.[^3]
+<sup>1</sup> Kantone und Organe bemühen sich, Streitigkeiten aus der IVSE durch Verhandlungen oder Vermittlung beizulegen. Sie befolgen hierbei die Vorschriften der Streitbeilegung nach Art. 31 ff. der Rahmenvereinbarung für die interkantonale Zusammenarbeit mit Lastenausgleich (Rahmenvereinbarung, IRV) vom 24. Juni 2005.[^4]
 
 ###### Art. 35<sup>bis</sup>\* Sitz
 
@@ -407,6 +409,14 @@ beschliessen die Kantone, gestützt auf den Vorschlag der Konferenz der kantonal
 
 <sup>2</sup> Das Inkraftsetzen hat spätestens zwölf Monate nach Erreichen des Quorums zu erfolgen.
 
+###### Art. 39<sup>bis</sup>\* Inkrafttreten der Teilrevision vom 23. November 2018
+
+<sup>1</sup> Die Teilrevision vom 23. November 2018 ist ab ihrem Inkrafttreten auf alle bestehenden und neuen Platzierungen anwendbar.
+
+<sup>2</sup> Sie tritt spätestens nach 12 Monaten in Kraft, nachdem ihr mindestens 18 Kantone beigetreten sind.
+
+<sup>3</sup> Der Vorstand VK legt das Datum des Inkrafttretens fest.[^5]
+
 ## (6.4.) VI.IV. Aufhebung der IVSE
 
 ###### Art. 40
@@ -439,9 +449,11 @@ nGS 41-30
 |---|---|---|---|---|
 | Erlass | Grunderlass | 41-30 | 20.09.2002 | 01.01.2006 |
 | Art. 2 | geändert | 45–33 | 14.09.2007 | *keine Angabe* |
+| Art. 2, Abs. 1, A | geändert | - | 23.11.2018 | 01.06.2020 |
 | Art. 3 | geändert | 45–33 | 14.09.2007 | *keine Angabe* |
 | Art. 4 | geändert | 45–33 | 14.09.2007 | *keine Angabe* |
 | Art. 5 | geändert | 45–33 | 14.09.2007 | *keine Angabe* |
+| Art. 5, Abs. 1<sup>bis</sup> | eingefügt | - | 23.11.2018 | 01.06.2020 |
 | Art. 17 | geändert | 45–33 | 14.09.2007 | *keine Angabe* |
 | Art. 20 | geändert | 45–33 | 14.09.2007 | *keine Angabe* |
 | Art. 24 | geändert | 45–33 | 14.09.2007 | *keine Angabe* |
@@ -449,6 +461,7 @@ nGS 41-30
 | Art. 35 | geändert | 45–33 | 14.09.2007 | *keine Angabe* |
 | Art. 35<sup>bis</sup> | eingefügt | 45–33 | 14.09.2007 | *keine Angabe* |
 | Art. 35<sup>ter</sup> | eingefügt | 45–33 | 14.09.2007 | *keine Angabe* |
+| Art. 39<sup>bis</sup> | eingefügt | - | 23.11.2018 | 01.06.2020 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -466,7 +479,12 @@ nGS 41-30
 | 14.09.2007 | *keine Angabe* | Art. 35 | geändert | 45–33 |
 | 14.09.2007 | *keine Angabe* | Art. 35<sup>bis</sup> | eingefügt | 45–33 |
 | 14.09.2007 | *keine Angabe* | Art. 35<sup>ter</sup> | eingefügt | 45–33 |
+| 23.11.2018 | 01.06.2020 | Art. 2, Abs. 1, A | geändert | - |
+| 23.11.2018 | 01.06.2020 | Art. 5, Abs. 1<sup>bis</sup> | eingefügt | - |
+| 23.11.2018 | 01.06.2020 | Art. 39<sup>bis</sup> | eingefügt | - |
 
 [^1]: nGS 41–30. Von der Plenarversammlung SODK genehmigt am 20. September 2002; Beitritt des Kantons St.Gallen durch RRB vom 16. August 2005 (sGS 381.30); für den Kanton St.Gallen in Vollzug ab 1. Januar 2006.
-[^2]: Im ursprünglichen Erlasstext war der in Klammern gesetzte abschliessende Text nach der Aufzählung in Bst. B platziert. Dieser wurde im September 2013 aus technischen Gründen in den Ingress der Aufzählung verschoben.
-[^3]: sGS 813.31.
+[^2]: SR 311.1.
+[^3]: Im ursprünglichen Erlasstext war der in Klammern gesetzte abschliessende Text nach der Aufzählung in Bst. B platziert. Dieser wurde im September 2013 aus technischen Gründen in den Ingress der Aufzählung verschoben.
+[^4]: sGS 813.31.
+[^5]: 1. Juni 2020.
