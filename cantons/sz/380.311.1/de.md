@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "380.311.1"
 title: "Interkantonale Vereinbarung für soziale Einrichtungen"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/81635/de"
+version: "2020-06-01"
+source: "https://www.lexfind.ch/tolv/255161/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16562"
 format: "pdf-layout"
 ---
@@ -17,9 +17,9 @@ Präambel
 
 In Anbetracht dessen,
 
-- - dass soziale Einrichtungen Kindern, Jugendlichen und Erwachsenen mit Wohnsitz in einem anderen Kanton offen stehen sollen,
-- - dass die hierfür nötige Angebotsoffenheit nur spielen kann, wenn die Kostenübernahme zwischen den Kantonen auf der Grundlage einheitlicher Berechnungsmethoden gesichert ist,
-- - dass eine enge interkantonale Zusammenarbeit im Bereiche der sozialen Einrichtungen anzustreben ist,
+- – dass soziale Einrichtungen Kindern, Jugendlichen und Erwachsenen mit Wohnsitz in einem anderen Kanton offen stehen sollen,
+- – dass die hierfür nötige Angebotsoffenheit nur spielen kann, wenn die Kostenübernahme zwischen den Kantonen auf der Grundlage einheitlicher Berechnungsmethoden gesichert ist,
+- – dass eine enge interkantonale Zusammenarbeit im Bereiche der sozialen Einrichtungen anzustreben ist,
 
 beschliessen die Kantone,
 
@@ -37,15 +37,15 @@ I.I Zweck
 
 <sup>2</sup> Die Vereinbarungskantone arbeiten in allen Belangen der IVSE zusammen. Sie tauschen insbesondere Informationen über Massnahmen, Erfahrungen sowie Ergebnisse aus, stimmen ihre Angebote an Einrichtungen aufeinander ab und fördern die Qualität derselben.
 
-I.II Geltungsbereich
+## I.II Geltungsbereich
 
-###### Art. 2 Bereiche
+###### Art. 2[^3] Bereiche
 
 <sup>1</sup> Die IVSE bezieht sich auf Einrichtungen der folgenden Bereiche:
 
 A Stationäre Einrichtungen, die gestützt auf eidgenössisches oder kantonales Recht Personen bis zum vollendeten 20. Altersjahr, längstens jedoch bis nach Abschluss der Erstausbildung beherbergen, sofern sie vor Erreichen der Volljährigkeit in eine Einrichtung eingetreten oder dort untergebracht worden sind.
 
-Im Fall von jugendstrafrechtlichen Massnahmen kann der Eintritt auch nach Erreichen der Volljährigkeit erfolgen. Hier liegt die Altersgrenze unabhängig vom Eintrittsalter beim vollendeten 22. Altersjahr.
+Im Fall von Massnahmen gemäss dem Bundesgesetz über das Jugendstrafrecht liegt die Altersgrenze unabhängig vom Eintrittsalter beim vollendeten 25. Altersjahr.
 
 B Einrichtungen für erwachsene, invalide Personen oder Einheiten solcher Einrichtungen gemäss dem Bundesgesetz über die Institutionen zur Förderung der Eingliederung von invaliden Personen (IFEG):
 
@@ -53,7 +53,9 @@ B Einrichtungen für erwachsene, invalide Personen oder Einheiten solcher Einric
 - b) Wohnheime und andere betreute kollektive Wohnformen für invalide Personen;
 - c) Tagesstätten, in denen invalide Personen Gemeinschaft pflegen und an Freizeit- und Beschäftigungsprogrammen teilnehmen können.
 
-Einheiten von Einrichtungen, welche die gleichen Leistungen wie die Einrichtungen gemäss Buchstaben a) bis c) erfüllen, sind gleichgestellt. C Stationäre Therapie- und Rehabilitationsangebote im Suchtbereich. D Einrichtungen der externen Sonderschulung:
+Einheiten von Einrichtungen, welche die gleichen Leistungen wie die Einrichtungen gemäss Buchstaben a) bis c) erfüllen, sind gleichgestellt.
+
+C Stationäre Therapie- und Rehabilitationsangebote im Suchtbereich. D Einrichtungen der externen Sonderschulung:
 
 - a) Sonderschulen für Unterricht, Beratung und Unterstützung inklusive integrativer Sonderschulung sowie für die Tagesbetreuung, sofern diese Leistung von der Einrichtung erbracht wird;
 - b) Früherziehungsdienste für Kinder mit Behinderungen und von Behinderung bedrohte Kinder;
@@ -73,7 +75,7 @@ Einheiten von Einrichtungen, welche die gleichen Leistungen wie die Einrichtunge
 
 <sup>4</sup> Einrichtungen fallen nicht unter diese Vereinbarung für Leistungen, die sie zur beruflichen Eingliederung im Sinne der Bestimmungen des Bundesgesetzes über die Invalidenversicherung erbringen.
 
-I.III Begriffe
+## I.III Begriffe
 
 ###### Art. 4
 
@@ -87,17 +89,19 @@ Die folgenden Begriffe werden im Rahmen der IVSE aufgrund der nachstehenden Defi
 - f) Einrichtung Die Einrichtung ist eine Struktur, die als juristische oder natürliche Person Leistungen in einem Bereich nach Art. 2 Abs. 1 erbringt.
 - g) Richtlinie Die Richtlinie stellt eine verbindliche Sekundärnorm der IVSE dar. Sie wird durch den Vorstand VK erlassen.
 
-I.IV Nachträgliche Wohnsitznahme und Aufenthalt
+## I.IV Nachträgliche Wohnsitznahme und Aufenthalt
 
-###### Art. 5 Besondere Zuständigkeit
+###### Art. 5[^4] Besondere Zuständigkeit
 
 <sup>1</sup> Der Aufenthalt in einer Einrichtung gemäss Art. 2 Abs. 1 Bereich B lit. b bewirkt keine Änderung der bisherigen Zuständigkeit für das Leisten der Kostenübernahmegarantie.
+
+<sup>1bis</sup> Begründet eine Person mit dem Aufenthalt oder während des Aufenthaltes in einer Einrichtung gemäss Artikel 2 Absatz 1 Bereich A ihren zivilrechtlichen Wohnsitz am Standort der Einrichtung, ist der Kanton des letzten von den Eltern oder eines Elternteils abgeleiteten zivilrechtlichen Wohnsitzes für das Leisten der Kostenübernahmegarantie zuständig.
 
 <sup>2</sup> Für Vergütungen von Leistungen der externen Sonderschulung hat derjenige Kanton die Kostenübernahmegarantie zu leisten, in dem sich der Schüler oder die Schülerin aufhält.
 
 # II. Organisation
 
-II.I Konstituierung der IVSE, Vollzug, Organe
+## II.I Konstituierung der IVSE, Vollzug, Organe
 
 ###### Art. 6 Vollzug
 
@@ -107,9 +111,9 @@ II.I Konstituierung der IVSE, Vollzug, Organe
 
 <sup>3</sup> Sie arbeitet dabei mit den weiteren im Bereich der sozialen Einrichtungen zuständigen Fachdirektorenkonferenzen und der Schweizerischen Konferenz der kantonalen Finanzdirektoren zusammen. Zu den weiteren zuständigen Fachdirektorenkonferenzen gehören:
 
-- - die Schweizerische Konferenz der kantonalen Erziehungsdirektoren (EDK),
-- - die Konferenz der kantonalen Justiz- und Polizeidirektorinnen und -direktoren (KKJPD),
-- - die Schweizerische Konferenz der kantonalen Gesundheitsdirektorinnen und - direktoren (GDK).
+- – die Schweizerische Konferenz der kantonalen Erziehungsdirektoren (EDK),
+- – die Konferenz der kantonalen Justiz- und Polizeidirektorinnen und -direktoren (KKJPD),
+- – die Schweizerische Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren (GDK).
 
 <sup>4</sup> Die VK konsultiert die EDK, die KKJPD und die GDK in Bezug auf die von ihr gestützt auf die Art. 8 Bst. a und 9 Bst. g und h der IVSE zu fällenden Entscheide.
 
@@ -149,17 +153,17 @@ Die VK ist zuständig für:
 - e) die Festlegung der Regionen gemäss Art. 12 Abs. 3,
 - f) die Verweigerung der Aufnahme oder Streichung einer Einrichtung von der Liste bei Nichterfüllen der Anforderungen der IVSE auf Antrag der Schweizerischen Konferenz der Verbindungsstellen IVSE,
 - g) den Erlass folgender Richtlinien:
-  - - zur Leistungsabgeltung gemäss den Art. 20 und 21,
-  - - zum Verfahren im Bereich C gemäss Art. 30,
-  - - Rahmenrichtlinien zur Qualität gemäss Art. 33 Abs. 2,
-  - - zur Kostenrechnung gemäss Art. 34 Abs. 2,
+  - – zur Leistungsabgeltung gemäss den Art. 20 und 21,
+  - – zum Verfahren im Bereich C gemäss Art. 30,
+  - – Rahmenrichtlinien zur Qualität gemäss Art. 33 Abs. 2,
+  - – zur Kostenrechnung gemäss Art. 34 Abs. 2,
 - h) die Verabschiedung von Empfehlungen,
 - i) die Abstimmung der Angebote zwischen den Regionen und deren periodische Erörterung mit ihnen,
 - k) alle Entscheide, die nicht in die Kompetenz eines anderen Organs fallen.
 
 <sup>2</sup> An den Sitzungen des Vorstandes VK nimmt der Präsident oder die Präsidentin der Schweizerischen Konferenz der Verbindungsstellen IVSE zu den Geschäften der IVSE mit beratender Stimme teil.
 
-II.II Verbindungsstellen
+## II.II Verbindungsstellen
 
 ###### Art. 10 Bezeichnung
 
@@ -177,7 +181,7 @@ Jeder Vereinbarungskanton bezeichnet eine Verbindungsstelle.
 
 <sup>2</sup> Die Verbindungsstellen nehmen an den Sitzungen der Regionalkonferenzen teil.
 
-II.III Regionalkonferenzen
+## II.III Regionalkonferenzen
 
 ###### Art. 12 Zusammenschluss
 
@@ -196,7 +200,7 @@ Die Regionalkonferenzen sind zuständig für:
 - c) den Austausch von Informationen im Sinne von Art. 1 Abs. 2 und die Weiterleitung derselben an die Schweizerische Konferenz der Verbindungsstellen IVSE,
 - d) Anträge an die Schweizerische Konferenz der Verbindungsstellen IVSE, insbesondere in Bezug auf die Aufnahme oder Streichung einer Einrichtung von der Liste der Einrichtungen.
 
-II.IV Schweizerische Konferenz der Verbindungsstellen IVSE
+## II.IV Schweizerische Konferenz der Verbindungsstellen IVSE
 
 ###### Art. 14 Zusammensetzung
 
@@ -210,13 +214,13 @@ Die Schweizerische Konferenz der Verbindungsstellen IVSE ist zuständig für:
 - b) den Austausch von Informationen im Sinne von Art. 1 Abs. 2;
 - c) die Instruktion der Verbindungsstellen.
 
-II.V Rechnungsprüfungskommission
+## II.V Rechnungsprüfungskommission
 
 ###### Art. 16
 
 Die Rechnungsprüfungskommission der SODK revidiert die Jahresrechnung der IVSE und erstattet der VK Bericht und Antrag.
 
-II.VI Geschäftsführung
+## II.VI Geschäftsführung
 
 ###### Art. 17 Sekretariat
 
@@ -232,7 +236,7 @@ II.VI Geschäftsführung
 
 # III. Leistungsabgeltung und Kostenübernahmegarantie
 
-III.I Grundsatz
+## III.I Grundsatz
 
 ###### Art. 19
 
@@ -240,7 +244,7 @@ III.I Grundsatz
 
 <sup>2</sup> Die zahlungspflichtigen Stellen und Personen des Wohnkantons schulden der Einrichtung des Trägerkantons die Leistungsabgeltung für die Leistungsdauer.
 
-III.II Leistungsabgeltung
+## III.II Leistungsabgeltung
 
 ###### Art. 20 Definition Leistungsabgeltung
 
@@ -290,7 +294,7 @@ III.II Leistungsabgeltung
 
 <sup>3</sup> Bei Inkassoproblemen leistet der Wohnkanton Hilfe.
 
-III.III Kostenübernahmegarantie
+## III.III Kostenübernahmegarantie
 
 ###### Art. 26 Ablauf
 
@@ -306,7 +310,7 @@ III.III Kostenübernahmegarantie
 
 <sup>3</sup> Gesuche um eine Kostenübernahmegarantie zugunsten von erwachsenen Personen erfordern deren Einwilligung.
 
-III.IV Regeln für erwachsene Personen mit Behinderungen gemäss Bereich B
+## III.IV Regeln für erwachsene Personen mit Behinderungen gemäss Bereich B
 
 ###### Art. 28 Kostenbeteiligung; Grundsätze
 
@@ -322,7 +326,7 @@ III.IV Regeln für erwachsene Personen mit Behinderungen gemäss Bereich B
 
 <sup>2</sup> Verbleibt nach Abzug der Kostenbeteiligung von der Leistungsabgeltung ein ungedeckter Betrag, so gilt der Wohnkanton diesen der Einrichtung ab.
 
-III.V Regeln für den Bereich C
+## III.V Regeln für den Bereich C
 
 ###### Art. 30
 
@@ -330,7 +334,7 @@ Für das Verfahren im Bereich C kann der Vorstand VK eine spezielle Richtlinie e
 
 # IV. Einrichtungen
 
-IV.I Liste der Einrichtungen
+## IV.I Liste der Einrichtungen
 
 ###### Art. 31 Bezeichnen der Einrichtungen
 
@@ -344,7 +348,7 @@ IV.I Liste der Einrichtungen
 
 <sup>2</sup> Die Verbindungsstellen melden alle Mutationen umgehend dem Zentralsekretariat der SODK, welches diese Liste laufend nachführt.
 
-IV.II Qualität und Wirtschaftlichkeit
+## IV.II Qualität und Wirtschaftlichkeit
 
 ###### Art. 33
 
@@ -352,7 +356,7 @@ IV.II Qualität und Wirtschaftlichkeit
 
 <sup>2</sup> Der Vorstand VK erlässt Rahmenrichtlinien zu den Qualitätsanforderungen.
 
-IV.III Kostenrechnung
+## IV.III Kostenrechnung
 
 ###### Art. 34
 
@@ -376,7 +380,7 @@ Es gilt das Recht des Sitzkantons.
 
 # VI. Schluss- und Übergangsbestimmungen
 
-VI.I Beitritt zur IVSE
+## VI.I Beitritt zur IVSE
 
 ###### Art. 36 Beitritt
 
@@ -394,7 +398,7 @@ VI.I Beitritt zur IVSE
 
 <sup>4</sup> Die Beitrittserklärung ist nur gültig, wenn gleichzeitig die Mitgliedschaft bei der IHV, soweit diese in den Bereichen A und B besteht, gekündigt wird.
 
-VI.II Kündigung der IVSE
+## VI.II Kündigung der IVSE
 
 ###### Art. 38
 
@@ -406,15 +410,23 @@ VI.II Kündigung der IVSE
 
 <sup>4</sup> Vor der Kündigung erteilte Kostenübernahmegarantien behalten ihre Gültigkeit.
 
-VI.III Inkrafttreten der IVSE
+## VI.III Inkrafttreten der IVSE
 
 ###### Art. 39
 
-<sup>1</sup> Sobald in drei Regionen mindestens je zwei Kantone mindestens zwei Bereichen beigetreten sind, bestellt die SODK die Organe. Der Vorstand VK legt anschliessend den Zeitpunkt für das Inkrafttreten[^3] fest und orientiert die Kantone und das Fürstentum Liechtenstein.
+<sup>1</sup> Sobald in drei Regionen mindestens je zwei Kantone mindestens zwei Bereichen beigetreten sind, bestellt die SODK die Organe. Der Vorstand VK legt anschliessend den Zeitpunkt für das Inkrafttreten[^5] fest und orientiert die Kantone und das Fürstentum Liechtenstein.
 
 <sup>2</sup> Das Inkraftsetzen hat spätestens zwölf Monate nach Erreichen des Quorums zu erfolgen.
 
-VI.IV Aufhebung der IVSE
+###### Art. 39<sup>bis</sup>[^6] Inkrafttreten der Teilrevision vom 23. November 2018
+
+<sup>1</sup> Die Teilrevision vom 23. November 2018 ist ab ihrem Inkrafttreten auf alle bestehenden und neuen Platzierungen anwendbar.
+
+<sup>2</sup> Sie tritt spätestens nach 12 Monaten in Kraft, nachdem ihr mindestens 18 Kantone beigetreten sind.
+
+<sup>3</sup> Der Vorstand VK legt das Datum des Inkrafttretens fest.
+
+## VI.IV Aufhebung der IVSE
 
 ###### Art. 40 IVSE
 
@@ -426,7 +438,7 @@ VI.IV Aufhebung der IVSE
 
 Vor der Aufhebung der IVSE erteilte Kostenübernahmegarantien behalten ihre Gültigkeit.
 
-VI.V Übergangsregelung IHV/IVSE
+## VI.V Übergangsregelung IHV/IVSE
 
 ###### Art. 42 Kostengutsprachen/Kostenübernahmegarantien
 
@@ -446,9 +458,10 @@ Liste der Vereinbarungskantone mit den Bereichen für die der Beitritt gilt (in 
 
 Stand 1. Januar 2008:
 
-| Kanton: | Beschluss vom: | Beitritt per: | Bereiche: |
-|---|---|---|---|
+# Kanton: Beschluss vom: Beitritt per: Bereiche:
+
 | BS | 20.05.2003 | 01.01.2006 | A, B, D |
+|---|---|---|---|
 | AG | 04.11.2003 | 01.01.2006 | A, D |
 | BE | 10.12.2003 | 01.01.2006 | A, B, C, D |
 | UR | 16.12.2003 | 01.01.2006 | A, B |
@@ -458,29 +471,40 @@ Stand 1. Januar 2008:
 | SO | 24.08.2004 | 01.01.2006 | A, B, C, D |
 | LU | 07.09.2004 | 01.01.2006 | A, B, C, D |
 | OW | 19.10.2004 | 01.01.2006 | A, B, D |
-| SZ[^4] | 30.11.2004 | 01.01.2006 | A, B, D |
+| SZ[^7] | 30.11.2004 | 01.01.2006 | A, B, D |
 | NE | 22.12.2004 | 01.01.2006 | A, B, C, D |
 | VD | 19.01.2005 | 01.01.2006 | A, B, C, D |
 | TI | 05.04.2005 | 01.01.2006 | A, B, C, D |
-| UR | 31.05.2005 | 01.01.2006 | D |
+
+UR 31.05.2005 01.01.2006 D
+
 | VS | 22.06.2005 | 01.01.2006 | A, B, C, D |
+|---|---|---|---|
 | SG | 16.08.2005 | 01.01.2006 | A, B |
 | NW | 18.10.2005 | 01.01.2006 | A, B, D |
 | JU | 26.10.2005 | 01.01.2006 | A, B, C, D |
-| FL | 02.12.2005 | 01.01.2006 | B |
-| SZ[^5] | 20.09.2006 | 01.01.2007 | C |
-| AI | 26.09.2006 | 01.01.2007 | A, B |
-| ZG | 24.10.2006 | 01.01.2007 | A, B, C, D |
-| AG | 08.11.2006 | 01.01.2007 | B |
-| SG | 13.02.2007 | 01.01.2008 | D |
+
+FL 02.12.2005 01.01.2006 B
+
+| SZ[^8] |  | 20.09.2006 01.01.2007 C |
+|---|---|---|
+| AI | 26.09.2006 | 01.01.2007 A, B |
+| ZG | 24.10.2006 | 01.01.2007 A, B, C, D |
+
+AG 08.11.2006 01.01.2007 B SG 13.02.2007 01.01.2008 D
+
 | TG | 20.08.2007 | 01.01.2008 | A, B, D |
+|---|---|---|---|
 | SH | 17.09.2007 | 01.01.2008 | B, C |
 | AR | 29.10.2007 | 01.01.2008 | A, B, C, D |
 | ZH | 14.11.2007 | 01.01.2008 | A, B, C, D |
 | GE | 20.11.2007 | 01.01.2008 | A, B, C, D |
 
-[^1]: GS 21-56 mit Anpassung vom 14. September 2007 (Abl 2008 1890).
-[^2]: Der vorliegende Text wurde von der Vereinbarungskonferenz am 14. September 2007 in Lausanne genehmigt und dem Bund, der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und –direktoren (GDK), der Konferenz der kantonalen Justiz- und Polizeidirektorinnen und –direktoren (KKJPD), der Konferenz der kantonalen Erziehungsdirektorinnen und –direktoren (EDK) sowie der Konferenz der Kantonsregierungen (KdK) zur Kenntnis gebracht. Der Regierungsrat des Kantons Schwyz hat mit Beschluss Nr. 740 vom 1. Juli 2008 diesen Anpassungen zugestimmt.
-[^3]: Der Vorstand der Vereinbarungskonferenz hat an seiner Sitzung vom 22. September 2005 das Inkrafttreten der IVSE per 1. Januar 2006 festgelegt (Abl 2006 132). Mit Zustimmung der Vereinbarungskonferenz treten die Anpassung vom 14. September 2007 per 1. Januar 2008 (Abl 2008 1900) in Kraft.
-[^4]: Der Regierungsrat des Kantons Schwyz hat mit Beschluss Nr. 1634 vom 30. November 2004 den Beitritt zu den Bereichen A, B und D beschlossen.
-[^5]: Der Kantonsrat des Kantons Schwyz hat mit Beschluss vom 20. September 2006 den Beitritt zum Bereich C beschlossen.
+[^1]: GS 21-56 mit Anpassungen vom 14. September 2007 (Abl 2008 1890) und vom 23. November 2018 (Abl 2019 2219).
+[^2]: Der vorliegende Text wurde von der Vereinbarungskonferenz am 14. September 2007 in Lausanne genehmigt und dem Bund, der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren (GDK), der Konferenz der kantonalen Justiz- und Polizeidirektorinnen und -direktoren (KKJPD), der Konferenz der kantonalen Erziehungsdirektorinnen und -direktoren (EDK) sowie der Konferenz der Kantonsregierungen (KdK) zur Kenntnis gebracht. Der Regierungsrat des Kantons Schwyz hat mit Beschluss Nr. 740 vom 1. Juli 2008 den Anpassungen vom 14. September 2007 und mit Beschluss Nr. 618 vom 10. September 2019 den Anpassungen vom 23. November 2018 zugestimmt.
+[^3]: Abs. 1 Bst. A in der Fassung vom 23. November 2018.
+[^4]: Abs. 1<sup>bis</sup> neu eingefügt am 23. November 2018.
+[^5]: Der Vorstand der Vereinbarungskonferenz hat an seiner Sitzung vom 22. September 2005 das Inkrafttreten der IVSE per 1. Januar 2006 festgelegt (Abl 2006 132). Mit Zustimmung der Vereinbarungskonferenz treten die Anpassung vom 14. September 2007 per 1. Januar 2008 (Abl 2008 1900) in Kraft.
+[^6]: Neu eingefügt am 23. November 2018.
+[^7]: Der Regierungsrat des Kantons Schwyz hat mit Beschluss Nr. 1634 vom 30. November 2004 den Beitritt zu den Bereichen A, B und D beschlossen.
+[^8]: Der Kantonsrat des Kantons Schwyz hat mit Beschluss vom 20. September 2006 den Beitritt zum Bereich C beschlossen.
