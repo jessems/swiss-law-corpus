@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "869.100"
 title: "Interkantonale Vereinbarung für soziale Einrichtungen"
 lang: "de"
-version: "2009-03-01"
-source: "https://www.lexfind.ch/tolv/214502/de"
+version: "2020-06-01"
+source: "https://www.lexfind.ch/tolv/240716/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4315"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Interkantonale Vereinbarung für soziale Einrichtungen
 
 1)
 
-Vom 13. Dezember 2002 (Stand 1. März 2009)
+Vom 13. Dezember 2002 (Stand 1. Juni 2020)
 Präambel
 In Anbetracht dessen,
 – dass soziale Einrichtungen Kindern, Jugendlichen und Erwachsenen mit Wohnsitz in einem anderen Kanton offenstehen sollen
@@ -40,35 +40,31 @@ Einrichtungen aufeinander ab und fördern die Qualität derselben.
 
 I. 2. Geltungsbereich
 Artikel 2
-
-Bereiche 3)
-
 1
 
-Die IVSE bezieht sich auf Einrichtungen der folgenden Bereiche:
-A
-Stationäre Einrichtungen, die gestützt auf eidgenössisches oder kantonales Recht Personen bis zum vollendeten 20. Altersjahr, längstens jedoch bis nach Abschluss der Erstaus bildung beherbergen, sofern sie vor Erreichen der Volljährigkeit in eine Einrichtung eingetreten oder dort untergebracht worden sind. Im Fall von Massnahmen gemäss dem
-Bundesgesetz über das Jugendstrafrecht liegt die Altersgrenze unabhängig vom Eintrittsalter beim vollendeten 22. Altersjahr.
-
 1)
+2)
 
+Bereiche *
+
+Die IVSE bezieht sich auf Einrichtungen der folgenden Bereiche:
+A*
+Stationäre Einrichtungen, die gestützt auf eidgenössisches oder kantonales Recht Personen bis zum vollendeten 20. Altersjahr, längstens jedoch bis nach Abschluss der Erstausbildung beherbergen, sofern sie vor Erreichen der Volljährigkeit in eine Einrichtung ein getreten oder dort untergebracht worden sind. Im Fall von Massnahmen gemäss dem
+Bundesgesetz über das Jugendstrafrecht liegt die Altersgrenze unabhängig vom Eintrittsalter beim vollendeten 25. Altersjahr.
+B
+Einrichtungen für erwachsene, invalide Personen oder Einheiten solcher Einrichtungen
+gemäss dem Bundesgesetz über die Institution zur Förderung der Eingliederung von invaliden Personen (IFEG):
+a)
+Werkstätten, die dauernd intern oder an dezentral ausgelagerten Arbeitsplätzen invalide Personen beschäftigen, die unter üblichen Bedingungen keine Erwerbstätigkeit ausüben können;
+b)
+Wohnheime und andere betreute kollektive Wohnformen für invalide Personen;
 Beitritt vom Regierungsrat des Kantons Basel-Stadt genehmigt am 20. 5. 2003.
 Softwarebedingte, redaktionelle Einfügung von Gliederungszeichen, -ziffern oder -buchstaben.
-Artikel 2 in der Fassung des Beschlusses der Vereinbarungskonferenz vom 14. 9. 2007 (genehmigt durch RRB vom 10. 3. 2009, wirksam seit 1.
-3. 2009).
-
-2)
-3)
 
 1
 
 Soziale Einrichtungen: Interkantonale Vereinbarung
 
-B
-
-a)
-
-b)
 c)
 '
 C
@@ -78,14 +74,8 @@ d)
 e)
 f)
 
-Artikel 3
-
 869.100
 
-Einrichtungen für erwachsene, invalide Personen oder Einheiten solcher Einrichtungen
-gemäss dem Bundesgesetz über die Institution zur Förderung der Eingliederung von invaliden Personen (IFEG):
-Werkstätten, die dauernd intern oder an dezentral ausgelagerten Arbeitsplätzen invalide Personen beschäftigen, die unter üblichen Bedingungen keine Erwerbstätigkeit ausüben können;
-Wohnheime und andere betreute kollektive Wohnformen für invalide Personen;
 Tagesstätten, in denen invalide Personen Gemeinschaft pflegen und an Freizeit- und
 Beschäftigungsprogrammen teilnehmen können.
 Einheiten von Einrichtungen, welche die gleichen Leistungen wie die Einrichtungen gemäss Buchstaben a) bis c) erfüllen, sind gleichgestellt.
@@ -96,7 +86,10 @@ Sonderschulung sowie für die Tagesbetreuung, sofern diese Leistung von der Einr
 Früherziehungsdienste für Kinder mit Behinderungen und von Behinderung bedrohte
 Kinder;
 Pädagogisch-therapeutische Dienste für Logopädie oder Psychomotoriktherapie, sofern diese Leistungen nicht innerhalb des Regelschulangebotes erbracht werden.
-Ausnahmen 4)
+
+Artikel 3
+
+Ausnahmen *
 
 Einrichtungen, die einem Konkordat über den Vollzug von Strafen und Massnahmen (Straf- und
 Massnahmenvollzugskonkordate) unterstellt sind, fallen nicht unter diese Vereinbarung.
@@ -123,18 +116,6 @@ ist.
 d) Wohnkanton
 Der Wohnkanton ist derjenige Kanton, in dem die Person, welche die Leistungen beansprucht, ihren
 zivilrechtlichen Wohnsitz hat.
-1
-
-4)
-
-Artikel 3 samt Titel in der Fassung des Beschlusses der Vereinbarungskonferenz vom 14. 9. 2007 (genehmigt durch RRB vom 10. 3. 2009, wirksam seit 1. 3. 2009).
-
-2
-
-Soziale Einrichtungen: Interkantonale Vereinbarung
-
-869.100
-
 e) Standortkanton
 Standortkanton ist der Kanton, in dem die Einrichtung ihren Standort hat. Wird die unternehmerische
 und finanzielle Herrschaft über die Einrichtung in einem anderen Kanton ausgeübt, so kann dieser als
@@ -142,15 +123,27 @@ Standortkanton vereinbart werden.
 f) Einrichtung
 Die Einrichtung ist eine Struktur, die als juristische oder natürliche Person Leistungen in einem Be reich nach Art. 2 Abs. 1 erbringt.
 g) Richtlinie
+1
+
+2
+
+Soziale Einrichtungen: Interkantonale Vereinbarung
+
+869.100
+
 Die Richtlinie stellt eine verbindliche Sekundärnorm der IVSE dar. Sie wird durch den Vorstand VK
-erlassen. 5)
+erlassen. *
 I. 4. Nachträgliche Wohnsitznahme und Aufenthalt
 Artikel 5
 
-Besondere Zuständigkeit 6)
+Besondere Zuständigkeit *
 
 Der Aufenthalt in einer Einrichtung gemäss Art. 2 Abs. 1 Bereich B lit. b) bewirkt keine Änderung
 der bisherigen Zuständigkeit für das Leisten der Kostenübernahmegarantie.
+1bis
+Begründet eine Person mit dem Aufenthalt oder während des Aufenthaltes in einer Einrichtung gemäss Artikel 2 Absatz 1 Bereich A ihren zivilrechtlichen Wohnsitz am Standort der Einrichtung, ist
+der Kanton des letzten von den Eltern oder eines Elternteils abgeleiteten zivilrechtlichen Wohnsitzes
+für das Leisten der Kostenübernahmegarantie zuständig. *
 2
 Für Vergütungen von Leistungen der externen Sonderschulung hat derjenige Kanton die Kostenübernahmegarantie zu leisten, in dem sich der Schüler oder die Schülerin aufhält.
 1
@@ -195,28 +188,20 @@ Die Rechnungsprüfungskommission
 Wahlen und Abstimmungen
 – Rechtsgültige Beschlüsse und Wahlen bedürfen der Anwesenheit der Hälfte der in der IVSE für die
 Besetzung der Organe vorgesehenen stimmberechtigten Mitglieder unter Vorbehalt von Art. 8 Buchstabe a).
+– Bei Abstimmungen entscheidet das Mehr der abgegebenen gültigen Stimmen. Bei Stimmengleichheit entscheidet die Präsidentin oder der Präsident mit Stichentscheid.
+– Bei Wahlen gilt das absolute Mehr der abgegebenen gültigen Stimmen. Bei Stimmengleichheit ent scheidet das Los.
+3
+Die VK erlässt ein Reglement zu Konstituierung und Tätigkeit der Organe.
 2
-
-5)
-6)
-
-Artikel 4 lit. d) und e) in der Fassung des Beschlusses der Vereinbarungskonferenz vom 14. 9. 2007 (genehmigt durch RRB vom 10. 3. 2009,
-wirksam seit 1. 3. 2009).
-Art. 5 samt Titel in der Fassung des Beschlusses der Vereinbarungskonferenz vom 14. 9. 2007 (genehmigt durch RRB vom 10. 3. 2009, wirksam
-seit 1. 3. 2009).
 
 3
 
 Soziale Einrichtungen: Interkantonale Vereinbarung
 
-869.100
-
-– Bei Abstimmungen entscheidet das Mehr der abgegebenen gültigen Stimmen. Bei Stimmengleichheit entscheidet die Präsidentin oder der Präsident mit Stichentscheid.
-– Bei Wahlen gilt das absolute Mehr der abgegebenen gültigen Stimmen. Bei Stimmengleichheit entscheidet das Los.
-3
-Die VK erlässt ein Reglement zu Konstituierung und Tätigkeit der Organe.
 Artikel 8
 1
+
+VK
 
 Die VK ist zuständig für:
 a)
@@ -229,7 +214,7 @@ Abs. 3.
 Artikel 9
 1
 
-VK
+869.100
 
 Vorstand VK
 
@@ -274,14 +259,15 @@ II. 2. Verbindungsstellen
 Artikel 10
 1
 
+Bezeichnung
+
 Jeder Vereinbarungskanton bezeichnet eine Verbindungsstelle.
 
 Artikel 11
-1
-
-Bezeichnung
 
 Zuständigkeit
+
+1
 
 Die Verbindungsstellen sind zuständig für:
 a)
@@ -292,21 +278,21 @@ den Entscheid über dieselben
 c)
 Die Koordination der Information und der Geschäftsbearbeitung mit Verwaltungen sowie
 Einrichtungen und deren Vertretungen innerhalb des Kantons
+d)
+Den Informationsaustausch und die Geschäftsbearbeitung mit Verbindungsstellen anderer
+Vereinbarungskantone
+e)
+Die Führung eines Registers über die erteilten Kostenübernahmegarantien.
+
+2
+
+Die Verbindungsstellen nehmen an den Sitzungen der Regionalkonferenzen teil.
+
 4
 
 Soziale Einrichtungen: Interkantonale Vereinbarung
 
-d)
-e)
-2
-
 869.100
-
-Den Informationsaustausch und die Geschäftsbearbeitung mit Verbindungsstellen anderer
-Vereinbarungskantone
-Die Führung eines Registers über die erteilten Kostenübernahmegarantien.
-
-Die Verbindungsstellen nehmen an den Sitzungen der Regionalkonferenzen teil.
 
 II. 3. Regionalkonferenzen
 Artikel 12
@@ -356,7 +342,7 @@ Zuständigkeit
 Die Schweizerische Konferenz der Verbindungsstellen IVSE ist zuständig für:
 a)
 Die Ausarbeitung von Bericht und Antrag zu den Geschäften des Vorstandes VK gemäss
-Art. 9 lit. e)–h). Anträge gemäss Art. 9 lit. f) dürfen nur auf Antrag einer Regionalkonferenz erfolgen.
+Art. 9 lit. e)–h). Anträge gemäss Art. 9 lit. f) dürfen nur auf Antrag einer Regionalkonfe renz erfolgen.
 b)
 Den Austausch von Informationen im Sinne von Art. 1 Abs. 2
 c)
@@ -368,30 +354,31 @@ Die Rechnungsprüfungskommission der SODK revidiert die Jahresrechnung der IVSE 
 der VK Bericht und Antrag.
 1
 
+II. 6. Geschäftsführung
+Artikel 17
+
+Sekretariat
+
+Das Zentralsekretariat der Schweizerischen Konferenz der kantonalen Sozialdirektoren führt die Geschäfte der IVSE, soweit nicht die Kantone dafür zuständig sind.
+1
+
 5
 
 Soziale Einrichtungen: Interkantonale Vereinbarung
 
 869.100
 
-II. 6. Geschäftsführung
-Artikel 17
-
-Sekretariat
-
-Das Zentralsekretariat der Schweizerischen Konferenz der kantonalen Sozialdirektoren führt die Ge schäfte der IVSE, soweit nicht die Kantone dafür zuständig sind.
-2
 Es besorgt auch die Sekretariate der Schweizerischen Konferenz der Verbindungsstellen sowie in der
 Regel von Ad-hoc-Fachgruppen.
 3
-... 7)
-1
+... *
+2
 
 Artikel 18
 
 Kosten
 
-Die Kosten, welche durch die Anwendung dieser Vereinbarung entstehen, werden von der VK getra gen.
+Die Kosten, welche durch die Anwendung dieser Vereinbarung entstehen, werden von der VK getragen.
 2
 Das Zentralsekretariat der Schweizerischen Konferenz der kantonalen Sozialdirektoren stellt den
 Vereinbarungskantonen hierfür Rechnung und sorgt für das Inkasso.
@@ -399,7 +386,7 @@ Vereinbarungskantonen hierfür Rechnung und sorgt für das Inkasso.
 
 III. Leistungsabgeltung und Kostenübernahmegarantie
 III. 1. Grundsatz
-Artikel 19 8)
+Artikel 19 *
 Der Wohnkanton sichert der Einrichtung des Standortkantons mittels der Kostenübernahmegarantie
 die Leistungsabgeltung zu Gunsten der Person für die zu garantierende Periode zu.
 2
@@ -411,7 +398,7 @@ III. 2. Leistungsabgeltung
 Artikel 20
 Die Leistungsabgeltung berechnet sich aus dem anrechenbaren Nettoaufwand abzüglich der Bau- und
 Betriebsbeiträge des Bundes. Der verbleibende Betrag wird auf die Person pro Verrechnungseinheit
-umgerechnet. 9)
+umgerechnet. *
 2
 Der anrechenbare Nettoaufwand ergibt sich aus dem anrechenbaren Aufwand abzüglich des anrechenbaren Ertrages.
 1
@@ -437,48 +424,38 @@ Die Höhe der Beiträge der Unterhaltspflichtigen im Rahmen der IVSE entspricht 
 Von Unterhaltspflichtigen nicht geleistete Beiträge können der Sozialhilfe belastet werden.
 1
 
-7)
-8)
-9)
-
-Artikel 17 Abs. 3 aufgehoben durch Beschluss der Vereinbarungskonferenz vom 14. 9. 2007 (genehmigt durch RRB vom 10. 3. 2009, wirksam
-seit 1. 3. 2009).
-Artikel 19 in der Fassung des Beschlusses der Vereinbarungskonferenz vom 14. 9. 2007 (genehmigt durch RRB vom 10. 3. 2009, wirksam seit 1.
-3. 2009).
-Artikel 20 Abs. 1 in der Fassung des Beschlusses der Vereinbarungskonferenz vom 14. 9. 2007 (genehmigt durch RRB vom 10. 3. 2009, wirk sam seit 1. 3. 2009).
-
-6
-
-Soziale Einrichtungen: Interkantonale Vereinbarung
-
 Artikel 23
-
-869.100
 
 Methode
 
 Die Leistungsabgeltung kann sowohl durch Methode D (Defizitdeckung) als auch Methode P
 (Pauschalen) erfolgen.
 2
-Besteht zwischen dem Standortkanton und seiner Einrichtung keine Abmachung bezüglich der Methode P, so kommt die Methode D zur Anwendung. 10)
+Besteht zwischen dem Standortkanton und seiner Einrichtung keine Abmachung bezüglich der Methode P, so kommt die Methode D zur Anwendung. *
 3
 Die Vereinbarungskantone streben den Übergang von der Methode D zur Methode P an. Der Vor stand VK fördert diesen Prozess im Rahmen von Art. 1 Abs. 2.
 1
 
+6
+
+Soziale Einrichtungen: Interkantonale Vereinbarung
+
 Artikel 24
+
+869.100
 
 Verrechnungseinheit
 
 Als Verrechnungseinheit gilt der Kalendertag.
 Für Leistungen von Werkstätten gemäss Art. 2 Abs. 1 Bereich B lit. a) gelten die vereinbarten
-Arbeitsstunden als Verrechnungseinheit. 11)
+Arbeitsstunden als Verrechnungseinheit. *
 1ter
-Für Leistungen von Tagesstätten gemäss Art. 2 Abs. 1 Bereich B gilt der Aufenthaltstag als Ver rechnungseinheit. Der Vorstand VK erlässt eine Richtlinie zur Definition des Aufenthaltstages. 12)
+Für Leistungen von Tagesstätten gemäss Art. 2 Abs. 1 Bereich B gilt der Aufenthaltstag als Ver rechnungseinheit. Der Vorstand VK erlässt eine Richtlinie zur Definition des Aufenthaltstages. *
 1quater
 Für Leistungen, die von Sonderschulen ausserhalb der Einrichtung erbracht werden, sowie für
-Leistungen von Sonderschuleinrichtungen gemäss Art. 2 Abs. 1 Bereich D lit. b) und c) gilt die Unter richts-, Therapie- oder Beratungsstunde als Verrechnungseinheit. 13)
+Leistungen von Sonderschuleinrichtungen gemäss Art. 2 Abs. 1 Bereich D lit. b) und c) gilt die Unter richts-, Therapie- oder Beratungsstunde als Verrechnungseinheit. *
 2
-Bei der Methode P kann von denVerrechnungseinheiten gemäss Absätzen 1, 1 bis, 1ter und 1quater abgewichen werden. 14)
+Bei der Methode P kann von denVerrechnungseinheiten gemäss Absätzen 1, 1 bis, 1ter und 1quater abgewichen werden. *
 1
 
 1bis
@@ -488,7 +465,7 @@ Artikel 25
 Inkasso
 
 Die Einrichtung des Standortkantons kann den zahlungspflichtigen Stellen und Personen monatlich
-Rechnung stellen. Die Rechnungen sind innert 30 Tagen nach Eingang zu bezahlen. 15)
+Rechnung stellen. Die Rechnungen sind innert 30 Tagen nach Eingang zu bezahlen. *
 2
 Bleiben nach Ablauf der Zahlungsfrist die Überweisungen der Zahlungspflichtigen aus, mahnt die
 Einrichtung schriftlich. 10 Tage nach Eintreffen der Mahnung beginnt ein Verzugszins von 5% zu laufen.
@@ -501,44 +478,19 @@ Artikel 26
 
 Ablauf
 
-Die Verbindungsstelle des Standortkantons holt vor der Unterbringung oder vor dem Eintritt der Person bei der Verbindungsstelle des Wohnkantons die Kostenübernahmegarantie ein. 16)
+Die Verbindungsstelle des Standortkantons holt vor der Unterbringung oder vor dem Eintritt der Person bei der Verbindungsstelle des Wohnkantons die Kostenübernahmegarantie ein. *
 2
 Kann das Gesuch um die Kostenübernahmegarantie wegen zeitlicher Dringlichkeit nicht vor Beginn
 der Unterbringung oder des Eintritts der Person in die Einrichtung gestellt werden, so ist es so rasch
 als möglich nachzuholen.
 1
 
-10)
-11)
-12)
-13)
-14)
-15)
-16)
-
-Artikel 23 Abs. 2 in der Fassung des Beschlusses der Vereinbarungskonferenz vom 14. 9. 2007 (genehmigt durch RRB vom 10. 3. 2009, wirk sam seit 1. 3. 2009).
-Artikel 24 Abs. 1bis eingefügt durch Beschluss der Vereinbarungskonferenz vom 14. 9. 2007 (genehmigt durch RRB vom 10. 3. 2009, wirksam
-seit 1. 3. 2009).
-Artikel 24 Abs. 1ter eingefügt durch Beschluss der Vereinbarungskonferenz vom 14. 9. 2007 (genehmigt durch RRB vom 10. 3. 2009, wirksam
-seit 1. 3. 2009).
-Artikel 24 Abs. 1quater eingefügt durch Beschluss der Vereinbarungskonferenz vom 14. 9. 2007 (genehmigt durch RRB vom 10. 3. 2009, wirksam
-seit 1. 3. 2009).
-Artikel 24 Abs. 2 in der Fassung des Beschlusses der Vereinbarungskonferenz vom 14. 9. 2007 (genehmigt durch RRB vom 10. 3. 2009, wirk sam seit 1. 3. 2009).
-Artikel 25 Abs. 1 in der Fassung des Beschlusses der Vereinbarungskonferenz vom 14. 9. 2007 (genehmigt durch RRB vom 10. 3. 2009, wirk sam seit 1. 3. 2009).
-Artikel 26 Abs. 1 in der Fassung des Beschlusses der Vereinbarungskonferenz vom 14. 9. 2007 (genehmigt durch RRB vom 10. 3. 2009, wirk sam seit 1. 3. 2009).
-
-7
-
-Soziale Einrichtungen: Interkantonale Vereinbarung
-
 Artikel 27
-
-869.100
 
 Modalitäten
 
 Die Kostenübernahmegarantie kann befristet und mit Auflagen versehen sein. Bei einem Wechsel des
-Wohnkantons holt der Standortkanton eine neue Kostenübernahmegarantie ein. 17)
+Wohnkantons holt der Standortkanton eine neue Kostenübernahmegarantie ein. *
 2
 Unbefristete Kostenübernahmegarantien können mit einer Frist von 6 Monaten gekündigt werden.
 3
@@ -553,16 +505,22 @@ Kostenbeteiligung; Grundsätze
 
 Für erwachsene, invalide Personen gemäss Art. 2 Abs. 1 Bereich B lit. b) und c) gelten in teilweiser
 Abweichung von Kapitel III (Leistungsabgeltung und Kostenübernahmegarantie) die nachfolgenden
-Regeln. 18)
+Regeln. *
 2
 Die erwachsene, invalide Person in Einrichtungen gemäss Art. 2 Abs. 1 Bereich B lit. b) und c) trägt
 die Kosten der Leistungsabgeltung teilweise oder vollständig aus ihrem Einkommen und aus Anteilen
-des Vermögens. 19)
+des Vermögens. *
 3
 Die Berechnung der Kostenbeteiligung erfolgt nach den im Wohnkanton geltenden Regeln.
 1
 
+7
+
+Soziale Einrichtungen: Interkantonale Vereinbarung
+
 Artikel 29
+
+869.100
 
 Kostenbeteiligung und Leistungsabgeltung
 
@@ -581,7 +539,10 @@ Für das Verfahren im Bereich C kann der Vorstand VK eine spezielle Richtlinie e
 
 IV. Einrichtungen
 IV. 1. Liste der Einrichtungen
-Artikel 31 20) Bezeichnen der Einrichtungen
+Artikel 31 *
+
+Bezeichnen der Einrichtungen
+
 Der Standortkanton bezeichnet die Einrichtungen in seiner Zuständigkeit, welche er der IVSE zu unterstellen beabsichtigt, teilt sie im Sinne des Art. 2 Abs. 1 den entsprechenden Bereichen zu, bezeich net die von der Einrichtung angewandte Methode der Leistungsabgeltung gemäss Art. 23 und meldet
 diese Angaben dem Zentralsekretariat der SODK.
 2
@@ -589,24 +550,7 @@ Fallen nicht alle Abteilungen einer Einrichtung unter die IVSE, so bezeichnet de
 ausdrücklich jene Abteilungen, auf welche die IVSE Anwendung finden soll.
 1
 
-17)
-18)
-19)
-20)
-
-Artikel 27 Abs. 1 in der Fassung des Beschlusses der Vereinbarungskonferenz vom 14. 9. 2007 (genehmigt durch RRB vom 10. 3. 2009, wirk sam seit 1. 3. 2009).
-Artikel 28 Abs. 1 in der Fassung des Beschlusses der Vereinbarungskonferenz vom 14. 9. 2007 (genehmigt durch RRB vom 10. 3. 2009, wirk sam seit 1. 3. 2009).
-Artikel 28 Abs. 2 in der Fassung des Beschlusses der Vereinbarungskonferenz vom 14. 9. 2007 (genehmigt durch RRB vom 10. 3. 2009, wirk sam seit 1. 3. 2009).
-Artikel 31 in der Fassung des Beschlusses der Vereinbarungskonferenz vom 14. 9. 2007 (genehmigt durch RRB vom 10. 3. 2009, wirksam seit 1.
-3. 2009).
-
-8
-
-Soziale Einrichtungen: Interkantonale Vereinbarung
-
 Artikel 32
-
-869.100
 
 Liste
 
@@ -616,7 +560,7 @@ Die Verbindungsstellen melden alle Mutationen umgehend dem Zentralsekretariat de
 1
 
 IV. 2. Qualität und Wirtschaftlichkeit
-Artikel 33 21)
+Artikel 33 *
 Die Standortkantone gewährleisten in den dieser Vereinbarung unterstellten Einrichtungen einen
 therapeutisch, pädagogisch und wirtschaftlich einwandfreien Betrieb.
 1
@@ -626,23 +570,32 @@ Artikel 34
 Kostenrechnung
 
 Die Standortkantone sorgen dafür, dass die ihnen unterstellten Einrichtungen eine Kostenrechnung
-führen. 22)
+führen. *
 2
 Der Vorstand VK erlässt Richtlinien zur Kostenrechnung.
 1
 
-V. Rechtsschutz und Streitbeilegung 23)
-Artikel 35 24) Streitbeilegung
-Kantone und Organe bemühen sich, Streitigkeiten aus der IVSE durch Verhandlungen oder Vermittlung beizulegen. Sie befolgen hierbei die Vorschriften der Streitbeilegung gemäss Art. 31ff. der Rahmenvereinbarung für die interkantonale Zusammenarbeit mit Lastenausgleich (Rahmenvereinbarung,
+V. Rechtsschutz und Streitbeilegung *
+Artikel 35 *
+
+Streitbeilegung
+
+Kantone und Organe bemühen sich, Streitigkeiten aus der IVSE durch Verhandlungen oder Vermittlung beizulegen. Sie befolgen hierbei die Vorschriften der Streitbeilegung gemäss Art. 31ff. der Rah menvereinbarung für die interkantonale Zusammenarbeit mit Lastenausgleich (Rahmenvereinbarung,
 IRV) vom 24. Juni 2005.
 1
 
-Artikel 35.bis 25) Sitz
+8
+
+Soziale Einrichtungen: Interkantonale Vereinbarung
+
+869.100
+
+Artikel 35.bis * Sitz
 1
 
 Der Sitz der IVSE ist am Standort des Zentralsekretariates der SODK.
 
-Artikel 35.ter 26) Anwendbares Recht
+Artikel 35.ter * Anwendbares Recht
 1
 
 Es gilt das Recht des Sitzkantons.
@@ -658,32 +611,7 @@ Der Vorstand SODK gibt die vorliegende Vereinbarung zum Beitritt frei und führt
 Beitreten können die Kantone der Schweiz sowie das Fürstentum Liechtenstein.
 1
 
-21)
-22)
-23)
-24)
-25)
-26)
-
-Artikel 33 in der Fassung des Beschlusses der Vereinbarungskonferenz vom 14. 9. 2007 (genehmigt durch RRB vom 10. 3. 2009, wirksam seit 1.
-3. 2009).
-Artikel 34 Abs. 1 in der Fassung des Beschlusses der Vereinbarungskonferenz vom 14. 9. 2007 (genehmigt durch RRB vom 10. 3. 2009, wirk sam seit 1. 3. 2009).
-Titel V in der Fassung des Beschlusses der Vereinbarungskonferenz vom 14. 9. 2007 (genehmigt durch RRB vom 10. 3. 2009, wirksam seit 1. 3.
-2009).
-Artikel 35 samt Titel in der Fassung des Beschlusses der Vereinbarungskonferenz vom 14. 9. 2007 (genehmigt durch RRB vom 10. 3. 2009,
-wirksam seit 1. 3. 2009).
-Artikel 35bis beigefügt durch Beschluss der Vereinbarungskonferenz vom 14. 9. 2007 (genehmigt durch RRB vom 10. 3. 2009, wirksam seit 1. 3.
-2009).
-Artikel 35ter beigefügt durch Beschluss der Vereinbarungskonferenz vom 14. 9. 2007 (genehmigt durch RRB vom 10. 3. 2009, wirksam seit 1. 3.
-2009).
-
-9
-
-Soziale Einrichtungen: Interkantonale Vereinbarung
-
 Artikel 37
-
-869.100
 
 Verfahren
 
@@ -719,6 +647,21 @@ fest und orientiert die Kantone und das Fürstentum Liechtenstein.
 Das Inkraftsetzen hat spätestens zwölf Monate nach Erreichen des Quorums zu erfolgen.
 1
 
+Artikel 39bis * Inkrafttreten der Teilrevision vom 23. November 2018
+Die Teilrevision vom 23. November 2018 ist ab ihrem Inkrafttreten auf alle bestehenden und neuen
+Platzierungen anwendbar.
+2
+Sie tritt spätestens nach 12 Monaten in Kraft, nachdem ihr mindestens 18 Kantone beigetreten sind.
+3
+Der Vorstand VK legt das Datum des Inkrafttretens fest.
+1
+
+9
+
+Soziale Einrichtungen: Interkantonale Vereinbarung
+
+869.100
+
 VI. 4. Aufhebung der IVSE
 Artikel 40
 
@@ -727,7 +670,7 @@ IVSE
 Sobald das Quorum gem. Art. 39 Abs. 1 unterschritten wird, ist die IVSE aufzuheben.
 Der Vorstand VK meldet die Unterschreitung des Quorums an die SODK. Die SODK legt den Zeitpunkt für die Aufhebung fest und teilt ihn den Kantonen sowie dem Fürstentum Liechtenstein mit.
 3
-Ein allfälliger Liquidationsgewinn ist der SODK zu überweisen. 27)
+Ein allfälliger Liquidationsgewinn ist der SODK zu überweisen. *
 1
 2
 
@@ -745,22 +688,10 @@ Kostengutsprachen/Kostenübernahmegarantien
 
 Bestehende Kostengutsprachen der IHV behalten für Vereinbarungskantone die Gültigkeit als
 Kostenübernahmegarantie. Art. 27 Abs. 2 gilt analog.
-1
-
-27)
-
-Artikel 40 Abs. 3 beigefügt durch Beschluss der Vereinbarungskonferenz vom 14. 9. 2007 (genehmigt durch RRB vom 10. 3. 2009, wirksam seit
-1. 3. 2009).
-
-10
-
-Soziale Einrichtungen: Interkantonale Vereinbarung
-
-869.100
-
-Für bestehende Kostenübernahmegarantien, bei denen sich die Leistungsabgeltung infolge des Wegfalls der Beiträge der IV verändert, müssen dem Wohnkanton bis zum 31. 3. 2008 neue Gesuche unterbreitet werden. Dies gilt auch betreffend Leistungen, für welche bis zum 31. Dezember 2007 noch
-keine Kostenübernahmegarantien geleistet wurden, sofern sich die Berechnung der Leistungsabgeltung verändert. 28)
 2
+Für bestehende Kostenübernahmegarantien, bei denen sich die Leistungsabgeltung infolge des Wegfalls der Beiträge der IV verändert, müssen dem Wohnkanton bis zum 31. 3. 2008 neue Gesuche unterbreitet werden. Dies gilt auch betreffend Leistungen, für welche bis zum 31. Dezember 2007 noch
+keine Kostenübernahmegarantien geleistet wurden, sofern sich die Berechnung der Leistungsabgeltung verändert. *
+1
 
 Artikel 43
 
@@ -780,12 +711,673 @@ Konferenz der Kantonsregierungen (KdK) zur Kenntnis gebracht.
 Die Präsidentin: Regierungsrätin Kathrin Hilber
 Die Generalsekretärin SODK: Margrith Hanselmann
 
-28)
+10
 
-Artikel 42 Abs. 2 beigefügt durch Beschluss der Vereinbarungskonferenz vom 14. 9. 2007 (genehmigt durch RRB vom 10. 3. 2009, wirksam seit
-1. 3. 2009).
+869.100
+
+Soziale Einrichtungen: Interkantonale Vereinbarung
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+13.12.2002
+
+01.01.2006
+
+Erlass
+
+Erstfassung
+
+KB 28.05.2003
+
+10.03.2009
+
+01.03.2009
+
+Artikel 2
+
+Titel geändert
+
+-
+
+10.03.2009
+
+01.03.2009
+
+Artikel 3
+
+Titel geändert
+
+-
+
+10.03.2009
+
+01.03.2009
+
+Artikel 4 Abs. 1
+
+geändert
+
+-
+
+10.03.2009
+
+01.03.2009
+
+Artikel 5
+
+Titel geändert
+
+-
+
+10.03.2009
+
+01.03.2009
+
+Artikel 17 Abs. 3
+
+aufgehoben
+
+-
+
+10.03.2009
+
+01.03.2009
+
+Artikel 19
+
+totalrevidiert
+
+-
+
+10.03.2009
+
+01.03.2009
+
+Artikel 20 Abs. 1
+
+geändert
+
+-
+
+10.03.2009
+
+01.03.2009
+
+Artikel 23 Abs. 2
+
+geändert
+
+-
+
+10.03.2009
+
+01.03.2009
+
+Artikel 24 Abs. 1bis
+
+eingefügt
+
+-
+
+10.03.2009
+
+01.03.2009
+
+Artikel 24 Abs. 1
+
+eingefügt
+
+-
+
+10.03.2009
+
+01.03.2009
+
+Artikel 24 Abs. 1quater
+
+eingefügt
+
+-
+
+10.03.2009
+
+01.03.2009
+
+Artikel 24 Abs. 2
+
+geändert
+
+-
+
+10.03.2009
+
+01.03.2009
+
+Artikel 25 Abs. 1
+
+geändert
+
+-
+
+10.03.2009
+
+01.03.2009
+
+Artikel 26 Abs. 1
+
+geändert
+
+-
+
+10.03.2009
+
+01.03.2009
+
+Artikel 27 Abs. 1
+
+geändert
+
+-
+
+10.03.2009
+
+01.03.2009
+
+Artikel 28 Abs. 1
+
+geändert
+
+-
+
+10.03.2009
+
+01.03.2009
+
+Artikel 28 Abs. 2
+
+geändert
+
+-
+
+10.03.2009
+
+01.03.2009
+
+Artikel 31
+
+totalrevidiert
+
+-
+
+10.03.2009
+
+01.03.2009
+
+Artikel 33
+
+totalrevidiert
+
+-
+
+10.03.2009
+
+01.03.2009
+
+Artikel 34 Abs. 1
+
+geändert
+
+-
+
+10.03.2009
+
+01.03.2009
+
+Titel V.
+
+geändert
+
+-
+
+10.03.2009
+
+01.03.2009
+
+Artikel 35
+
+totalrevidiert
+
+-
+
+10.03.2009
+
+01.03.2009
+
+Artikel 35.bis
+
+eingefügt
+
+-
+
+10.03.2009
+
+01.03.2009
+
+Artikel 35.
+
+eingefügt
+
+-
+
+10.03.2009
+
+01.03.2009
+
+Artikel 40 Abs. 3
+
+eingefügt
+
+-
+
+10.03.2009
+
+01.03.2009
+
+Artikel 42 Abs. 2
+
+eingefügt
+
+-
+
+23.11.2018
+
+01.06.2020
+
+Artikel 2 Abs. 1, lit. A
+
+geändert
+
+KB 05.06.2019
+
+23.11.2018
+
+01.06.2020
+
+Artikel 5 Abs. 1
+
+eingefügt
+
+KB 05.06.2019
+
+23.11.2018
+
+01.06.2020
+
+Artikel 39bis
+
+eingefügt
+
+KB 05.06.2019
+
+23.11.2018
+
+01.06.2020
+
+Anhang 1
+
+Inhalt geändert
+
+KB 05.06.2019
+
+ter
+
+ter
+
+bis
 
 11
+
+869.100
+
+Soziale Einrichtungen: Interkantonale Vereinbarung
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+13.12.2002
+
+01.01.2006
+
+Erstfassung
+
+KB 28.05.2003
+
+Artikel 2
+
+10.03.2009
+
+01.03.2009
+
+Titel geändert
+
+-
+
+Artikel 2 Abs. 1, lit. A
+
+23.11.2018
+
+01.06.2020
+
+geändert
+
+KB 05.06.2019
+
+Artikel 3
+
+10.03.2009
+
+01.03.2009
+
+Titel geändert
+
+-
+
+Artikel 4 Abs. 1
+
+10.03.2009
+
+01.03.2009
+
+geändert
+
+-
+
+Artikel 5
+
+10.03.2009
+
+01.03.2009
+
+Titel geändert
+
+-
+
+bis
+
+23.11.2018
+
+01.06.2020
+
+eingefügt
+
+KB 05.06.2019
+
+Artikel 17 Abs. 3
+
+10.03.2009
+
+01.03.2009
+
+aufgehoben
+
+-
+
+Artikel 19
+
+10.03.2009
+
+01.03.2009
+
+totalrevidiert
+
+-
+
+Artikel 20 Abs. 1
+
+10.03.2009
+
+01.03.2009
+
+geändert
+
+-
+
+Artikel 23 Abs. 2
+
+10.03.2009
+
+01.03.2009
+
+geändert
+
+-
+
+Artikel 24 Abs. 1bis
+
+10.03.2009
+
+01.03.2009
+
+eingefügt
+
+-
+
+Artikel 24 Abs. 1
+
+Artikel 5 Abs. 1
+
+10.03.2009
+
+01.03.2009
+
+eingefügt
+
+-
+
+Artikel 24 Abs. 1quater
+
+10.03.2009
+
+01.03.2009
+
+eingefügt
+
+-
+
+Artikel 24 Abs. 2
+
+10.03.2009
+
+01.03.2009
+
+geändert
+
+-
+
+Artikel 25 Abs. 1
+
+10.03.2009
+
+01.03.2009
+
+geändert
+
+-
+
+Artikel 26 Abs. 1
+
+10.03.2009
+
+01.03.2009
+
+geändert
+
+-
+
+Artikel 27 Abs. 1
+
+10.03.2009
+
+01.03.2009
+
+geändert
+
+-
+
+Artikel 28 Abs. 1
+
+10.03.2009
+
+01.03.2009
+
+geändert
+
+-
+
+Artikel 28 Abs. 2
+
+10.03.2009
+
+01.03.2009
+
+geändert
+
+-
+
+Artikel 31
+
+10.03.2009
+
+01.03.2009
+
+totalrevidiert
+
+-
+
+Artikel 33
+
+10.03.2009
+
+01.03.2009
+
+totalrevidiert
+
+-
+
+Artikel 34 Abs. 1
+
+10.03.2009
+
+01.03.2009
+
+geändert
+
+-
+
+Titel V.
+
+10.03.2009
+
+01.03.2009
+
+geändert
+
+-
+
+Artikel 35
+
+10.03.2009
+
+01.03.2009
+
+totalrevidiert
+
+-
+
+Artikel 35.bis
+
+10.03.2009
+
+01.03.2009
+
+eingefügt
+
+-
+
+Artikel 35.
+
+ter
+
+10.03.2009
+
+01.03.2009
+
+eingefügt
+
+-
+
+Artikel 39bis
+
+23.11.2018
+
+01.06.2020
+
+eingefügt
+
+KB 05.06.2019
+
+Artikel 40 Abs. 3
+
+10.03.2009
+
+01.03.2009
+
+eingefügt
+
+-
+
+Artikel 42 Abs. 2
+
+10.03.2009
+
+01.03.2009
+
+eingefügt
+
+-
+
+Anhang 1
+
+23.11.2018
+
+01.06.2020
+
+Inhalt geändert
+
+KB 05.06.2019
+
+ter
+
+12
 
 Soziale Einrichtungen: Interkantonale Vereinbarung
 
@@ -805,8 +1397,8 @@ Bern, 28. Januar 2005
 Die Präsidentin SODK: Staatsrätin Dr. Ruth Lüthi
 Der Zentralsekretär SODK: Ernst Zürcher
 B) Genehmigung des Inkrafttretens der IVSE durch den Vorstand der VK:
-Der Vorstand der VK hat an seiner Sitzung vom 22. September 2005 das Inkrafttreten der IVSE per 1.
-Januar 2006 festgelegt.
+Der Vorstand der VK hat an seiner Sitzung vom 22. September 2005 das Inkrafttreten der IVSE per
+1. Januar 2006 festgelegt.
 Damit tritt die IVSE in Kraft per 1. Januar 2006.
 Bern, 22. September 2005
 Vorstand der Vereinbarungskonferenz IVSE
@@ -818,6 +1410,16 @@ Damit tritt die angepasste IVSE in Kraft per 1. Januar 2008.
 Bern, 14. September 2007
 Die Präsidentin der Vereinbarungskonferenz IVSE: Kathrin Hilber
 Die Generalsekretärin SODK: Regierungsrätin Margrith Hanselmann
+D) Inkrafttreten der am 23. November 2018 beschlossenen Änderungen: 1)
+Die Änderungen der IVSE vom 23. November 2018 treten am 1. Juni 2020 in Kraft.
+Bern, 5. März 2020
+Der Präsident des Vorstandes der Vereinbarungskonferenz IVSE
+Martin Klöti, Regierungsrat
+Die Generalsekretärin SODK
+Gaby Szöllösy
+1)
+
+Gemäss: https://www.sodk.ch/de/ivse/sammlung-erlasse-ivse/ (aufgerufen am 23. 5. 2022)
 
 1
 
