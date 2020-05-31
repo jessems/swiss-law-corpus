@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "672.11"
 title: "Verordnung zum Einführungsgesetz zur eidgenössischen Umweltschutzgesetzgebung"
 lang: "de"
-version: "2017-07-01"
-source: "https://www.lexfind.ch/tolv/185273/de"
+version: "2020-06-01"
+source: "https://www.lexfind.ch/tolv/188583/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14094"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetzessammlung des Kantons St.Gallen
 Verordnung
 zum Einführungsgesetz zur eidgenössischen
 Umweltschutzgesetzgebung
-vom 13. Dezember 2011 (Stand 1. Juli 2017)
+vom 13. Dezember 2011 (Stand 1. Juni 2020)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -197,9 +197,8 @@ Art. 11
 
 Einholung von Stellungnahmen
 
-Das Amt für Umwelt und Energie holt vor Abgabe der Gesamtbeurteilung die
-Stellungnahme anderer kantonaler Stellen ein, welche die Vorschriften über den
-Schutz der Umwelt vollziehen.
+Das Amt für Umwelt holt vor Abgabe der Gesamtbeurteilung die Stellungnahme
+anderer kantonaler Stellen ein, welche die Vorschriften über den Schutz der Umwelt vollziehen.*
 1
 
 2
@@ -210,8 +209,7 @@ Art. 12
 
 Einigungsverhandlung bei Widersprüchen
 
-Das Amt für Umwelt und Energie führt Einigungsverhandlungen durch, wenn es
-Widersprüche zwischen den Stellungnahmen feststellt.
+Das Amt für Umwelt führt Einigungsverhandlungen durch, wenn es Widersprüche zwischen den Stellungnahmen feststellt.*
 1
 
 Es gibt eine widerspruchsfreie Gesamtbeurteilung ab, wenn keine Einigung erzielt wird, und weist auf die abweichenden Stellungnahmen hin.
@@ -224,8 +222,7 @@ Art. 13
 
 Informationsstufe
 
-Das Amt für Umwelt und Energie sorgt in Absprache mit den Nachbarkantonen
-für die Auslösung der Informationsstufe, wenn:
+Das Amt für Umwelt sorgt in Absprache mit den Nachbarkantonen für die Auslösung der Informationsstufe, wenn:*
 a) wenigstens zwei Standorte des Ostschweizer Immissionsmessnetzes 24Stunden-Mittelwerte über 75 µg/m³ Feinstaub (PM10) verzeichnen;
 b) die meteorologischen Vorhersagen ein Anhalten der Belastungssituation während mehrerer Tage erwarten lassen.
 1
@@ -330,62 +327,36 @@ Art. 22
 
 (5.)
 
-Sonder- und Giftabfälle
-a) Annahmepflicht der regionalen Sammelstellen
+Sonderabfälle
+a) Annahmepflicht der regionalen Sammelstellen*
 
-Die regionalen Sammelstellen nehmen Sonder- und Giftabfälle aus gewerblichen
-und industriellen Betrieben an.
+Die regionalen Sammelstellen nehmen nicht betriebsspezifische Sonderabfälle
+aus Unternehmen und öffentlichen Verwaltungen mit weniger als zehn Vollzeitstellen unentgeltlich an.*
 1
 
-Von der Annahmepflicht sind die im Anhang zu diesem Erlass aufgeführten
-Sonder- und Giftabfälle ausgenommen.
+Von der Annahmepflicht sind die im Anhang 1 zu diesem Erlass aufgeführten
+Sonderabfälle ausgenommen.*
 2
 
 Art. 23
 
 b) Beschränkung der Annahmepflicht
 
-Die Annahmepflicht ist je Betrieb und Kalenderjahr auf höchstens 1000 kg
-Sonder- und Giftabfälle einschliesslich Verpackung und Behälter beschränkt.
+Die Annahmepflicht ist bei den Unternehmen je Anlieferung auf höchstens 20 kg
+Sonderabfälle einschliesslich Verpackung und Behälter beschränkt.*
 1
+
+Art. 24*
 
 6
 
+…
+
 672.11
-Art. 24
-
-c) Gebühren
-
-Die regionale Sammelstelle erhebt für die Annahme von Sonder- und Giftabfällen mit bekannter Zusammensetzung:7
-a) Nr. 1 Grundgebühr: Fr. 10.–
-b) Nr. 2 Zuschlag je kg einschliesslich Verpackung und Behälter:
-1. Nr. 21 Altöle und Altfette: Fr. 1.–
-2. Nr. 22 nicht chlorierte Lösungsmittel, Emulsionen, Fotochemikalien:
-Fr. 1.50
-3. Nr. 23 wässrige Lösungsmittel, Säuren und Laugen (flüssig): Fr. 2.–
-4. Nr. 24 Farb-, Lack- und Klebstoffabfälle, chlorierte Lösungsmittel:
-Fr. 2.50
-5. Nr. 25 Medikamente (ausgenommen Quecksilberabfälle), Spraydosen:
-Fr. 5.–
-6. Nr. 26 Pestizide: Fr. 8.–
-7. Nr. 27 Laborchemikalien, andere Laborabfälle, Cyanide, Säuren und Laugen (fest), Polychlorierte Biphenyle (PCB), Quecksilberabfälle: Fr. 10.–
-1
-
-Die regionale Sammelstelle erhebt für die Annahme von Sonder- und Giftabfällen mit unbekannter Zusammensetzung Gebühren nach Aufwand.
-2
-
-3
-
-Die Mehrwertsteuer ist eingeschlossen.
-
-Gewerbliche und industrielle Betriebe mit Sitz im Kanton St.Gallen sind von der
-Gebührenpflicht im Ausmass von Fr. 50.– je Kalenderjahr befreit.
-4
-
 Art. 25
 
 Betriebsbewilligung für Abfallanlagen
-a) Bewilligungspflicht8
+a) Bewilligungspflicht7
 
 Einer Betriebsbewilligung bedürfen:
 a) Anlagen zur Verbrennung von Siedlungsabfällen;
@@ -396,16 +367,6 @@ d) Bauschuttsortieranlagen;
 e) Zwischenlager für vermischte Abfälle und Strassenwischgut mit einer jährlichen Umschlagsmenge von mehr als 50 Tonnen.
 1
 
-7
-8
-
-Im ursprünglichen Erlasstext war die tabellarische Auflistung nur mit Nummern versehen.
-Die Buchstaben und Ziffern wurden im September 2013 aus technischen Gründen hinzugefügt.
-Art. 48 und 66 EG-USG, sGS 672.1.
-
-7
-
-672.11
 Art. 26
 
 b) Bewilligungsgesuch
@@ -420,21 +381,22 @@ Der Betreiber legt im Betriebsreglement dar, wie er mit betrieblichen und organi
 Technik sicherstellt.
 2
 
-Das Amt für Umwelt und Energie stellt ein Musterbetriebsreglement zur Verfügung.
 3
+
+Das Amt für Umwelt stellt ein Musterbetriebsreglement zur Verfügung.*
 
 VI. Schlussbestimmungen
 Art. 27
 
-9
+8
 
 Art. 28
 
-10
+9
 
 Art. 29
 
-11
+10
 
 Art. 30
 
@@ -443,57 +405,57 @@ Aufhebung bisherigen Rechts
 (6.)
 
 Aufgehoben wird:
-a) der Regierungsbeschluss zum Grossratsbeschluss über die Umweltverträglichkeitsprüfung vom 12. März 1996;12
-b) der Regierungsratsbeschluss über die Bezeichnung der zuständigen Stelle des
-Staates für den Vollzug des Grossratsbeschlusses über Luftreinhaltemassnahmen vom 20. Januar 1987;13
-c) der Regierungsratsbeschluss zum Grossratsbeschluss über Luftreinhaltemassnahmen vom 17. Mai 1994;14
-d) der Regierungsratsbeschluss über die Bezeichnung der zuständigen Stellen des
-Staates für den Vollzug der eidgenössischen Lärmschutz-Verordnung vom
-13. November 1990;15
-e) der Regierungsratsbeschluss zum Grossratsbeschluss über den Lärmschutz
-vom 17. Mai 1994;16
+a) der Regierungsbeschluss zum Grossratsbeschluss über die Umweltverträglichkeitsprüfung vom 12. März 1996;11
 1
 
+7
+8
 9
 10
 11
+
+Art. 48 und 66 EG-USG, sGS 672.1.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+nGS 42–127 (sGS 672.11).
+
+7
+
+672.11
+b) der Regierungsratsbeschluss über die Bezeichnung der zuständigen Stelle des
+Staates für den Vollzug des Grossratsbeschlusses über Luftreinhaltemassnahmen vom 20. Januar 1987;12
+c) der Regierungsratsbeschluss zum Grossratsbeschluss über Luftreinhaltemassnahmen vom 17. Mai 1994;13
+d) der Regierungsratsbeschluss über die Bezeichnung der zuständigen Stellen des
+Staates für den Vollzug der eidgenössischen Lärmschutz-Verordnung vom
+13. November 1990;14
+e) der Regierungsratsbeschluss zum Grossratsbeschluss über den Lärmschutz
+vom 17. Mai 1994;15
+f) der Regierungsbeschluss über umweltgefährdende Stoffe und Anlagen vom
+3. Oktober 1989;16
+g) der Regierungsbeschluss über Sonder- und Giftabfälle für regionale Sammelstellen vom 16. November 1999.17
+Art. 31
+1
+
+Dieser Erlass wird ab 1. Januar 2012 angewendet.
+
 12
 13
 14
 15
 16
+17
 
 8
 
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-nGS 42–127 (sGS 672.11).
+Vollzugsbeginn
+
 nGS 42–128 (sGS 672.33).
 nGS 29–39 (sGS 672.351).
 nGS 43–26 (sGS 672.431).
 nGS 29–41 (sGS 672.432).
-
-672.11
-f)
-
-der Regierungsbeschluss über umweltgefährdende Stoffe und Anlagen vom
-3. Oktober 1989;17
-g) der Regierungsbeschluss über Sonder- und Giftabfälle für regionale Sammelstellen vom 16. November 1999.18
-Art. 31
-1
-
-Vollzugsbeginn
-
-Dieser Erlass wird ab 1. Januar 2012 angewendet.
-
-17
-18
-
 nGS 43–73 (sGS 672.513).
 nGS 34–112 (sGS 672.533).
-
-9
 
 672.11
 
@@ -512,6 +474,16 @@ Art. 7
 Gliederungstitel 1.3.
 Art. 9a
 Art. 10, Abs. 1
+Art. 11, Abs. 1
+Art. 12, Abs. 1
+Art. 13, Abs. 1
+Art. 22
+Art. 22, Abs. 1
+Art. 22, Abs. 2
+Art. 23, Abs. 1
+Art. 24
+Art. 26, Abs. 3
+Anhang 1
 Anhang 1
 Anhang 2
 
@@ -529,7 +501,17 @@ Artikeltitel geändert
 eingefügt
 eingefügt
 geändert
+geändert
+geändert
+geändert
+Artikeltitel geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
 Inhalt geändert
+Name und Inhalt geändert
 eingefügt
 
 nGS-Fundstelle
@@ -583,19 +565,55 @@ Vollzugsbeginn
 2016-096
 2016-096
 2017-041
-2017-041
-2017-041
+2020-044
+2020-044
+2020-044
+2020-044
 
 27.09.2016
 27.09.2016
 16.05.2017
-16.05.2017
-16.05.2017
+26.05.2020
+26.05.2020
+26.05.2020
+26.05.2020
 
 01.11.2016
 01.11.2016
 01.07.2017
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+
+2020-044
+2020-044
+2020-044
+2020-044
+2020-044
+2017-041
+2020-044
+
+26.05.2020
+26.05.2020
+26.05.2020
+26.05.2020
+26.05.2020
+16.05.2017
+26.05.2020
+
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
 01.07.2017
+01.06.2020
+
+2017-041
+
+16.05.2017
+
 01.07.2017
 
 * Änderungstabelle - Nach Erlassdatum
@@ -605,18 +623,12 @@ Erlassdatum
 27.09.2016
 27.09.2016
 16.05.2017
-16.05.2017
-16.05.2017
-16.05.2017
 
 Vollzugsbeginn
 01.01.2012
 01.01.2016
 01.11.2016
 01.11.2016
-01.07.2017
-01.07.2017
-01.07.2017
 01.07.2017
 
 Bestimmung
@@ -625,6 +637,35 @@ Art. 6, Abs. 1, e)
 Gliederungstitel 1.3.
 Art. 9a
 Art. 1, Abs. 1
+
+Änderungstyp
+Grunderlass
+geändert
+eingefügt
+eingefügt
+geändert
+
+nGS-Fundstelle
+47–22
+2016-014
+2016-096
+2016-096
+2017-041
+
+9
+
+672.11
+Erlassdatum
+16.05.2017
+16.05.2017
+16.05.2017
+
+Vollzugsbeginn
+01.07.2017
+01.07.2017
+01.07.2017
+
+Bestimmung
 Art. 2, Abs. 1
 Art. 2a
 Art. 3
@@ -653,98 +694,138 @@ Art. 6
 
 Art. 7
 
-10
-
-Änderungstyp
-Grunderlass
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-Artikeltitel geändert
-Artikeltitel geändert
-Artikeltitel geändert
-Artikeltitel geändert
-Artikeltitel geändert
-
-nGS-Fundstelle
-47–22
-2016-014
-2016-096
-2016-096
-2017-041
-2017-041
-2017-041
-2017-041
-2017-041
-2017-041
-2017-041
-2017-041
-
-672.11
-Erlassdatum
 16.05.2017
 16.05.2017
 16.05.2017
+26.05.2020
+26.05.2020
+26.05.2020
+26.05.2020
 
-Vollzugsbeginn
 01.07.2017
 01.07.2017
 01.07.2017
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
 
-Bestimmung
 Art. 10, Abs. 1
 Anhang 1
 Anhang 2
+Art. 11, Abs. 1
+Art. 12, Abs. 1
+Art. 13, Abs. 1
+Art. 22
+
+26.05.2020
+26.05.2020
+26.05.2020
+26.05.2020
+26.05.2020
+26.05.2020
+
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+
+Art. 22, Abs. 1
+Art. 22, Abs. 2
+Art. 23, Abs. 1
+Art. 24
+Art. 26, Abs. 3
+Anhang 1
+
+10
 
 Änderungstyp
 geändert
+eingefügt
+Artikeltitel geändert
+Artikeltitel geändert
+Artikeltitel geändert
+Artikeltitel geändert
+Artikeltitel geändert
+geändert
 Inhalt geändert
 eingefügt
+geändert
+geändert
+geändert
+Artikeltitel geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+Name und Inhalt geändert
 
 nGS-Fundstelle
 2017-041
 2017-041
 2017-041
-
-11
+2017-041
+2017-041
+2017-041
+2017-041
+2017-041
+2017-041
+2017-041
+2020-044
+2020-044
+2020-044
+2020-044
+2020-044
+2020-044
+2020-044
+2020-044
+2020-044
+2020-044
 
 672.11
 Anhang 1
-Sonder- und Giftabfälle ohne Annahmepflicht (Art. 22 Abs. 2)
+Sonderabfälle ohne Annahmepflicht (Art. 22 Abs. 2)1
 Nr.
 
-1	Alle Abfälle, die dem normalen Haushalt-Abfall beigefügt ­werden können, wie
+1	Alle Abfälle, die dem normalen Haushalt-Abfall beigefügt w
+­ erden können, wie
 z. B. gereinigte Leergebinde
 2 Alle Arten von Schlämmen
-3	Elektro- und Elektronikschrott (einschliesslich Haushalt­batterien)
+31	Elektro- und Elektronikschrott
 4 Radioaktive Stoffe
-5 Abfälle aus Fettabscheidern
+52 …
 6 Abfälle mit freien oder sich freisetzenden Asbestfasern
-7 Hochofenschlacken und Flugaschen
-8 Filterstäube aus der Abluftreinigung
-9	Fehlchargen, Ausschussware und Nebenprodukte aus organischen Synthesen
-10	Verunreinigte Kalziumsulfatrückstände, wie Phosphorgips oder Gips aus der
-Rauchgasentschwefelung
-11 Verbrauchte Katalysatoren aus chemischen Prozessen
-12 Verunreinigte Materialien und Geräte
-13 Mit PCB oder PCT verunreinigte Materialien und Geräte
-14 Mit Mineralölprodukten verunreinigtes Erdreich
-15 Mit anderen Substanzen verunreinigtes Erdreich
+72 …
+82 …
+92	…
+102	…
+112 …
+122 …
+132 …
+141 Verunreinigtes Erdreich
+152 …
 16 Verunreinigte Putzfäden und Putzlappen
 17	Verunreinigte leere Verpackungen und Gebinde, die Sonder­abfälle enthalten
 haben
-18	Fehlchargen und Ausschusswaren, die in den vorangehenden Rubriken nicht
-erfasst wurden
+182 …
 19	Sprengstoffabfälle und Abfälle mit explosiven Eigenschaften
-20	Infektiöse Abfälle und Abfälle mit Verletzungsgefahr aus dem Humanmedizinund Veterinärbereich, insbesondere aus Spitälern, medizinischen Laboratorien
-und Arztpraxen
-21 Zytostatika-Abfälle
-22 Druckgefässe, Gasflaschen und Gaskartuschen, Feuerlöscher
-23 Altöle und Altfette aus Haushaltungen
+202 …
+212 …
+221 Gasflaschen und Gaskartuschen, Feuerlöscher
+231 Altöle und Altfette
 24 Asche aus Holzfeuerungen
+253 Bauabfälle
+
+1
+2
+3
+
+Geändert durch IV. Nachtrag vom 26. Mai 2020, nGS 2020-044.
+Aufgehoben durch IV. Nachtrag vom 26. Mai 2020, nGS 2020-044.
+Eingefügt durch IV. Nachtrag vom 26. Mai 2020, nGS 2020-044.
 
 672.11
 Anhang 21
