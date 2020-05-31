@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "435.111.1"
 title: "Direktionsverordnung über die Berufsbildung, die Weiterbildung und die Berufsberatung"
 lang: "fr"
-version: "2020-05-20"
-source: "https://www.lexfind.ch/tolv/188663/fr"
+version: "2020-06-01"
+source: "https://www.lexfind.ch/tolv/189203/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21090"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance de Direction
 sur la formation professionnelle, la formation continue et l'orientation
 professionnelle (ODFOP)
-du 06.04.2006 (état au 20.05.2020)
+du 06.04.2006 (état au 01.06.2020)
 
 La Direction de l’instruction publique du canton de Berne,
 vu l’article 141 de l’ordonnance du 9 novembre 2005 sur la formation professionnelle, la formation continue et l’orientation professionnelle (OFOP) 1),
@@ -2589,6 +2589,54 @@ l’Office de l’enseignement secondaire du 2e degré et de la formation profes
 Lors des visites d’examens, les membres de la CCMP ainsi que les experts
 principaux et les expertes principales de MP sont indemnisés selon les dispositions cantonales relatives aux indemnités journalières et de déplacement des
 membres des commissions cantonales.2)
+Art. 93a *
+
+3a. Indemnités et frais pour les examens de MP du printemps et
+de l’été 2020
+1
+Les indemnités et frais visés à l’article 93 s’appliquent également aux examens du printemps et de l’été 2020, en tenant compte néanmoins des précisions et restrictions suivantes:
+a
+
+sont réputés examens au sens de l’article 93, alinéas 1 et 2 les examens
+qui ont effectivement eu lieu;
+b
+les indemnités minimales visées à l'article 93, alinéas 1 et 2 ne s’appliquent pas à la répétition des examens au sens de l’article 63.
+2
+Les experts et expertes de MP sont indemnisés pour les travaux de préparation des examens de MP si des indemnités sont versées uniquement pour les
+répétitions des examens qui ont effectivement eu lieu ou si aucune indemnité
+au sens de l’alinéa 1 n’est versée. Le montant des indemnités est fixé en vertu
+des alinéas 3 et 4.
+
+1)
+2)
+
+Anciens alinéas 3 à 5
+Anciens alinéas 3 à 5
+
+45
+
+435.111.1
+
+3
+
+Les règles suivantes s’appliquent pour les travaux de préparation des examens écrits de MP:
+a
+
+l’indemnité accordée est fonction du nombre d’examens attribués par
+école et par discipline, à concurrence de trois examens au total;
+b
+le montant s’élève à 40 francs par demi-heure d’examen, la durée des
+examens étant basée sur le plan d’études cadre pour la maturité professionnelle, édicté par le Secrétariat d'Etat à la formation, à la recherche et
+à l'innovation (SEFRI) le 18 décembre 20121);
+c
+si les examens ont été préparés pour plusieurs orientations de la MP dans
+les disciplines Arts appliqués, arts, culture, Information et communication,
+Mathématiques (domaine spécifique), Sciences naturelles ou Sciences
+sociales, ils sont considérés comme examens séparés pour chaque orientation; dans les autres disciplines, chaque examen est considéré comme
+un seul examen, indépendamment de l’orientation de la MP.
+4
+Pour les travaux de préparation des examens oraux de MP, une indemnité de
+144 francs par école est accordée, à concurrence de trois écoles au total.
 Art. 94
 4. Corps enseignant
 1
@@ -2607,22 +2655,19 @@ Les indemnités suivantes sont également versées:
 a
 b
 
-1)
-2)
-
 président ou présidente de la CCMP: 3000 francs par année,
 président ou présidente de la Conférence des écoles professionnelles du
 canton de Berne: 3000 francs par année.
-Anciens alinéas 3 à 5
-Anciens alinéas 3 à 5
+2
+Une indemnité de 60 francs par heure peut être versée aux experts et expertes ainsi qu'aux experts principaux et expertes principales pour des mandats spéciaux en lien avec la maturité professionnelle. *
+1)
 
-45
+https://www.sbfi.admin.ch/dam/sbfi/fr/dokumente/rahmenlehrplan_fuerdieberufsmaturitaet.1.pdf.
+download.pdf/plan_d_etudes_cadrepourlamaturiteprofessionnelle.pdf
 
 435.111.1
 
-2
-
-Une indemnité de 60 francs par heure peut être versée aux experts et expertes ainsi qu'aux experts principaux et expertes principales pour des mandats spéciaux en lien avec la maturité professionnelle. *
+46
 
 7 Dispositions transitoires et dispositions finales
 Art. 96
@@ -2664,15 +2709,14 @@ défini à l'article 50, alinéa 2 ne s'applique pas à ces catégories d'élèv
 
 En cas de répétition, les élèves de la dernière volée ayant débuté la formation
 selon l'ancien droit continuent leur formation selon le nouveau droit. Les modules de formation manquants doivent être rattrapés.
-
-435.111.1
-
-46
-
 3
 
 Les élèves de la dernière volée ayant débuté la formation selon l'ancien droit
 qui échouent à l'examen de diplôme répètent cet examen selon l'ancien droit.
+
+47
+
+435.111.1
 
 T2 Dispositions transitoires de la modification du 18.06.2013 *
 Art. T2-1 *
@@ -2718,11 +2762,6 @@ dernière fois en 2019.
 En ce qui concerne l'admission sans examen en MP 2 de type «économie »
 selon l'article 46, l'ancien droit s'applique jusqu'au 30 juin 2020 aux personnes
 qui ont obtenu un CFC ou un diplôme de commerce avant 2015.
-
-47
-
-435.111.1
-
 4
 
 Les émoluments pour les filières de formation en école supérieure dont les
@@ -2730,6 +2769,10 @@ cours ont débuté avant le 1er août 2015 sont calculés selon l'ancien droit.
 5
 
 Les émoluments pour les cours préparatoires qui ont débuté avant le 1 er janvier 2015 sont calculés selon l'ancien droit.
+
+435.111.1
+
+48
 
 T4 Dispositions transitoires de la modification du 01.05.2015 *
 Art. T4-1 *
@@ -2762,11 +2805,6 @@ Art. T5-2 * Subventions attribuées aux mesures d’atténuation de disparités
 régionales durant l'année de cours 2020
 1
 Durant l'année de cours 2020, une subvention supplémentaire pour l'émolument de cours (EC) est attribuée, conformément au tableau suivant, aux formations continues proposées en vertu de l'article 78:
-
-435.111.1
-
-48
-
 Nombre de participants et
 participantes
 
@@ -2792,13 +2830,15 @@ thèmes spécifiques
 
 Au surplus, l'article 78 s'applique aussi à l'année de cours 2020.
 
+49
 Berne, le 20 octobre 2016
 
+435.111.1
 Le Directeur de l'instruction publique: Pulver
 
-49
-
 435.111.1
+
+50
 
 Tableau des modifications par date de décision
 Décision
@@ -3019,7 +3059,7 @@ abrogé
 11-87
 11-87
 
-435.111.1
+51
 Décision
 27.05.2011
 27.05.2011
@@ -3066,7 +3106,7 @@ Décision
 18.06.2013
 18.06.2013
 
-50
+435.111.1
 Entrée en vigueur
 01.08.2011
 01.08.2011
@@ -3254,7 +3294,7 @@ titre modifié
 13-57
 13-57
 
-51
+435.111.1
 Décision
 18.06.2013
 18.06.2013
@@ -3301,7 +3341,7 @@ Décision
 12.12.2014
 12.12.2014
 
-435.111.1
+52
 Entrée en vigueur
 01.01.2014
 01.01.2014
@@ -3489,7 +3529,7 @@ titre modifié
 15-8
 15-8
 
-435.111.1
+53
 Décision
 12.12.2014
 12.12.2014
@@ -3536,7 +3576,7 @@ Décision
 12.12.2014
 12.12.2014
 
-52
+435.111.1
 Entrée en vigueur
 01.01.2015
 01.01.2015
@@ -3724,7 +3764,7 @@ modifié
 15-8
 15-8
 
-53
+435.111.1
 Décision
 12.12.2014
 12.12.2014
@@ -3771,7 +3811,7 @@ Décision
 20.10.2016
 20.10.2016
 
-435.111.1
+54
 Entrée en vigueur
 01.01.2015
 01.01.2015
@@ -3959,7 +3999,7 @@ introduit
 16-066
 16-066
 
-435.111.1
+55
 Décision
 20.10.2016
 20.10.2016
@@ -4006,7 +4046,7 @@ Décision
 30.06.2017
 30.06.2017
 
-54
+435.111.1
 Entrée en vigueur
 01.11.2016
 01.11.2016
@@ -4194,7 +4234,7 @@ modifié
 17-034
 17-034
 
-55
+435.111.1
 Décision
 30.06.2017
 30.06.2017
@@ -4241,7 +4281,7 @@ Décision
 30.06.2017
 30.06.2017
 
-435.111.1
+56
 Entrée en vigueur
 01.08.2017
 01.08.2017
@@ -4429,10 +4469,10 @@ modifié
 17-034
 17-034
 
-435.111.1
+57
 Décision
 
-56
+435.111.1
 
 30.06.2017
 30.06.2017
@@ -4628,10 +4668,10 @@ introduit
 17-034
 17-034
 
-57
+435.111.1
 Décision
 
-435.111.1
+58
 
 30.06.2017
 30.06.2017
@@ -4834,7 +4874,7 @@ modifié
 18-014
 18-014
 
-435.111.1
+59
 Décision
 06.02.2018
 06.02.2018
@@ -4881,7 +4921,7 @@ Décision
 25.01.2019
 25.01.2019
 
-58
+435.111.1
 Entrée en vigueur
 01.02.2018
 01.02.2018
@@ -5069,7 +5109,7 @@ introduit
 19-007
 19-007
 
-59
+435.111.1
 Décision
 25.01.2019
 25.01.2019
@@ -5091,8 +5131,9 @@ Décision
 19.05.2020
 19.05.2020
 19.05.2020
+09.07.2020
 
-435.111.1
+60
 Entrée en vigueur
 01.03.2019
 01.03.2019
@@ -5114,6 +5155,7 @@ Entrée en vigueur
 20.05.2020
 20.05.2020
 20.05.2020
+01.06.2020
 
 Elément
 
@@ -5141,6 +5183,7 @@ Art. 92 al. 1
 Titre T5
 Art. T5-1
 Art. T5-2
+Art. 93a
 
 modifié
 modifié
@@ -5159,6 +5202,7 @@ introduit
 introduit
 modifié
 modifié
+introduit
 introduit
 introduit
 introduit
@@ -5183,10 +5227,11 @@ introduit
 20-051
 20-051
 20-051
+20-070
+
+61
 
 435.111.1
-
-60
 
 Tableau des modifications par disposition
 Elément
@@ -5408,9 +5453,9 @@ modifié
 19-007
 15-39
 
-61
-
 435.111.1
+
+62
 
 Elément
 
@@ -5646,9 +5691,9 @@ modifié
 16-066
 17-034
 
-435.111.1
+63
 
-62
+435.111.1
 
 Elément
 
@@ -5884,9 +5929,9 @@ modifié
 17-034
 18-014
 
-63
-
 435.111.1
+
+64
 
 Elément
 
@@ -6111,9 +6156,9 @@ introduit
 19-007
 19-007
 
-435.111.1
+65
 
-64
+435.111.1
 
 Elément
 
@@ -6349,9 +6394,9 @@ introduit
 13-57
 13-57
 
-65
-
 435.111.1
+
+66
 
 Elément
 
@@ -6587,9 +6632,9 @@ introduit
 17-034
 15-8
 
-435.111.1
+67
 
-66
+435.111.1
 
 Elément
 
@@ -6795,9 +6840,9 @@ modifié
 15-8
 15-8
 
-67
-
 435.111.1
+
+68
 
 Elément
 
@@ -7005,9 +7050,9 @@ titre modifié
 15-8
 17-034
 
-435.111.1
+69
 
-68
+435.111.1
 
 Elément
 
@@ -7243,9 +7288,9 @@ abrogé
 11-87
 11-87
 
-69
-
 435.111.1
+
+70
 
 Elément
 
@@ -7481,9 +7526,9 @@ modifié
 15-8
 15-47
 
-435.111.1
+71
 
-70
+435.111.1
 
 Elément
 
@@ -7493,6 +7538,7 @@ Art. 93 al. 2
 Art. 93 al. 3
 Art. 93 al. 3
 Art. 93 al. 5
+Art. 93a
 Art. 95 al. 2
 Titre T1
 Art. T1-1
@@ -7514,6 +7560,7 @@ Annexe 3
 18.06.2013
 27.05.2015
 30.06.2017
+09.07.2020
 25.01.2019
 27.05.2011
 27.05.2011
@@ -7536,6 +7583,7 @@ Entrée en vigueur
 01.08.2013
 01.01.2016
 01.08.2017
+01.06.2020
 01.03.2019
 01.08.2011
 01.08.2011
@@ -7573,6 +7621,7 @@ introduit
 introduit
 introduit
 introduit
+introduit
 abrogé
 Contenu modifié
 Contenu modifié
@@ -7582,6 +7631,7 @@ introduit
 13-57
 15-47
 17-034
+20-070
 19-007
 11-87
 11-87

@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "435.111.1"
 title: "Direktionsverordnung über die Berufsbildung, die Weiterbildung und die Berufsberatung"
 lang: "de"
-version: "2020-05-20"
-source: "https://www.lexfind.ch/tolv/188663/de"
+version: "2020-06-01"
+source: "https://www.lexfind.ch/tolv/189203/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21090"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Direktionsverordnung
 über die Berufsbildung, die Weiterbildung und die Berufsberatung
 (BerDV)
-vom 06.04.2006 (Stand 20.05.2020)
+vom 06.04.2006 (Stand 01.06.2020)
 
 Die Erziehungsdirektion des Kantons Bern,
 gestützt auf Artikel 141 der Verordnung vom 9. November 2005 über die
@@ -2556,6 +2556,53 @@ zwischen der Berner Fachhochschule und dem Mittelschul- und Berufsbildungsamt ri
 
 Bei Prüfungsbesuchen gelten für die Mitglieder der KBMK und für die BMHauptexpertinnen und -Hauptexperten die kantonalen Bestimmungen über die
 Taggelder und Reiseentschädigungen der Mitglieder staatlicher Kommissionen.2)
+Art. 93a *
+
+3a. Entschädigungen und Spesen für die BM-Prüfungen im Frühling und Sommer 2020
+1
+Die Entschädigungen und Spesen gemäss Artikel 93 gelten auch für die Prüfungen im Frühling und Sommer 2020, allerdings mit folgenden Präzisierungen
+und Vorbehalten
+a
+b
+
+1)
+2)
+
+als Prüfungen gemäss Artikel 93 Absätze 1 und 2 gelten die tatsächlich
+durchgeführten Prüfungen,
+für Wiederholungsprüfungen gemäss Artikel 63 gelten die Mindestentschädigungen gemäss Artikel 93 Absätze 1 und 2 nicht.
+
+Absätze 4 - 6 entsprechen den bisherigen Absätzen 3 - 5
+Absätze 4 - 6 entsprechen den bisherigen Absätzen 3 - 5
+
+435.111.1
+
+44
+
+2
+
+Die BM-Expertinnen und -Experten werden für die Vorbereitungsarbeiten der
+BM-Prüfungen entschädigt, falls nur Entschädigungen für tatsächlich durchgeführte Wiederholungsprüfungen oder gar keine Entschädigungen gemäss Absatz 1 ausgerichtet werden. Die Höhe der Entschädigungen richtet sich nach
+den Absätzen 3 und 4.
+3
+
+Für die Vorbereitungsarbeiten der schriftlichen BM-Prüfungen gilt Folgendes:
+
+a
+
+die Entschädigung wird nach der Anzahl der pro Schule zugeteilten Prüfungen pro Fach, höchstens aber für drei Prüfungen insgesamt ausgerichtet,
+b
+der Ansatz beträgt 40 Franken pro halbe Prüfungsstunde, wobei sich die
+Prüfungszeit nach dem Rahmenlehrplan für die Berufsmaturität des
+Staatssekretariats für Bildung, Forschung und Innovation (SBFI) vom 18.
+Dezember 20121) richtet,
+c
+wurden die Prüfungen für die Fächer Gestaltung/Kunst/Kultur, Information
+und Kommunikation, Mathematik (Schwerpunktbereich), Naturwissenschaften oder Sozialwissenschaften für mehrere BM-Ausrichtungen vorbereitet, gelten sie je Ausrichtung als separate Prüfung; die Prüfungen der
+übrigen Fächer gelten unbeachtlich der BM-Ausrichtungen als jeweils eine
+Prüfung.
+4
+Für die Vorbereitungsarbeiten der mündlichen BM-Prüfungen wird eine Entschädigung von 144 Franken pro Schule, höchstens aber für drei Schulen, ausgerichtet.
 Art. 94
 4. Lehrkräfte
 1
@@ -2571,15 +2618,14 @@ Art. 95
 Es werden folgende übrige Entschädigungen ausgerichtet:
 a
 1)
-2)
 
 Präsidentin bzw. Präsident KBMK: 3000 Franken pro Jahr,
-Absätze 4 - 6 entsprechen den bisherigen Absätzen 3 - 5
-Absätze 4 - 6 entsprechen den bisherigen Absätzen 3 - 5
+https://www.sbfi.admin.ch/dam/sbfi/de/dokumente/rahmenlehrplan_fuerdieberufsmaturitaet.1.pdf
+.download.pdf/rahmenlehrplan_fuerdieberufsmaturitaet.pdf
+
+45
 
 435.111.1
-
-44
 
 b
 
@@ -2627,9 +2673,9 @@ Für Lernende an der HMS, die das Handelsdiplom nach bisherigem Recht erwerben, 
 2003. Die Anzahl der Promotionsfächer von Artikel 50 Absatz 2 kommt nicht zur
 Anwendung.
 
-45
-
 435.111.1
+
+46
 
 2
 
@@ -2677,9 +2723,9 @@ Art. T3-1 *
 1
 Für Berufsmaturandinnen und Berufsmaturanden, die ihre Berufsmaturitätsausbildung vor dem 1. Januar 2015 begonnen haben, gilt das bisherige Recht.
 
-435.111.1
+47
 
-46
+435.111.1
 
 2
 
@@ -2728,9 +2774,9 @@ im Kursjahr 2020
 Im Kursjahr 2020 erhalten Weiterbildungsangebote gemäss Artikel 78 einen
 zusätzlichen Beitrag an die Kursgebühr (KG) gemäss folgender Tabelle:
 
-47
-
 435.111.1
+
+48
 
 Anzahl Kursteilnehmende
 
@@ -2759,9 +2805,9 @@ Bern, 6. April 2006
 
 Der Erziehungsdirektor: Annoni
 
-435.111.1
+49
 
-48
+435.111.1
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -2984,7 +3030,7 @@ BAG-Fundstelle
 11-87
 11-87
 
-49
+435.111.1
 Beschluss
 27.05.2011
 27.05.2011
@@ -3032,7 +3078,7 @@ Beschluss
 18.06.2013
 18.06.2013
 
-435.111.1
+50
 Inkrafttreten
 01.08.2011
 01.08.2011
@@ -3221,7 +3267,7 @@ BAG-Fundstelle
 13-57
 13-57
 
-435.111.1
+51
 Beschluss
 18.06.2013
 18.06.2013
@@ -3269,7 +3315,7 @@ Beschluss
 12.12.2014
 12.12.2014
 
-50
+435.111.1
 Inkrafttreten
 01.08.2013
 01.08.2013
@@ -3458,7 +3504,7 @@ BAG-Fundstelle
 15-8
 15-8
 
-51
+435.111.1
 Beschluss
 12.12.2014
 12.12.2014
@@ -3506,7 +3552,7 @@ Beschluss
 12.12.2014
 12.12.2014
 
-435.111.1
+52
 Inkrafttreten
 01.01.2015
 01.01.2015
@@ -3695,9 +3741,9 @@ BAG-Fundstelle
 15-8
 15-8
 
-435.111.1
+53
 
-52
+435.111.1
 
 Beschluss
 12.12.2014
@@ -3934,7 +3980,7 @@ geändert
 16-066
 16-066
 
-53
+435.111.1
 Beschluss
 20.10.2016
 20.10.2016
@@ -3982,7 +4028,7 @@ Beschluss
 30.06.2017
 30.06.2017
 
-435.111.1
+54
 Inkrafttreten
 01.11.2016
 01.11.2016
@@ -4171,7 +4217,7 @@ BAG-Fundstelle
 17-034
 17-034
 
-435.111.1
+55
 Beschluss
 30.06.2017
 30.06.2017
@@ -4219,7 +4265,7 @@ Beschluss
 30.06.2017
 30.06.2017
 
-54
+435.111.1
 Inkrafttreten
 01.08.2017
 01.08.2017
@@ -4408,9 +4454,9 @@ BAG-Fundstelle
 17-034
 17-034
 
-55
-
 435.111.1
+
+56
 
 Beschluss
 30.06.2017
@@ -4616,9 +4662,9 @@ aufgehoben
 17-034
 18-014
 
-435.111.1
+57
 
-56
+435.111.1
 
 Beschluss
 06.02.2018
@@ -4820,7 +4866,7 @@ eingefügt
 19-007
 19-007
 
-57
+435.111.1
 Beschluss
 25.01.2019
 25.01.2019
@@ -4868,7 +4914,7 @@ Beschluss
 25.01.2019
 25.01.2019
 
-435.111.1
+58
 Inkrafttreten
 01.03.2019
 01.03.2019
@@ -5057,7 +5103,7 @@ BAG-Fundstelle
 19-007
 19-007
 
-435.111.1
+59
 Beschluss
 25.01.2019
 25.01.2019
@@ -5069,8 +5115,9 @@ Beschluss
 19.05.2020
 19.05.2020
 19.05.2020
+09.07.2020
 
-58
+435.111.1
 Inkrafttreten
 01.03.2019
 01.03.2019
@@ -5082,6 +5129,7 @@ Inkrafttreten
 20.05.2020
 20.05.2020
 20.05.2020
+01.06.2020
 
 Element
 Art. 77 Abs. 3
@@ -5094,6 +5142,7 @@ Art. 92 Abs. 1
 Titel T5
 Art. T5-1
 Art. T5-2
+Art. 93a
 
 Änderung
 geändert
@@ -5103,6 +5152,7 @@ eingefügt
 eingefügt
 geändert
 geändert
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -5118,10 +5168,11 @@ BAG-Fundstelle
 20-051
 20-051
 20-051
-
-59
+20-070
 
 435.111.1
+
+60
 
 Änderungstabelle - nach Artikel
 Element
@@ -5344,7 +5395,7 @@ BAG-Fundstelle
 15-39
 16-066
 
-435.111.1
+61
 Element
 Art. 3 Abs. 3
 Art. 3 Abs. 3
@@ -5392,7 +5443,7 @@ Art. 4d Abs. 3
 Art. 4d Abs. 4
 Art. 4e
 
-60
+435.111.1
 Beschluss
 01.05.2015
 20.10.2016
@@ -5581,7 +5632,7 @@ BAG-Fundstelle
 19-007
 15-8
 
-61
+435.111.1
 Element
 Art. 4f
 Art. 4f Abs. 2
@@ -5629,7 +5680,7 @@ Art. 21a Abs. 2
 Art. 21a Abs. 3
 Art. 21b
 
-435.111.1
+62
 Beschluss
 12.12.2014
 20.10.2016
@@ -5818,7 +5869,7 @@ BAG-Fundstelle
 17-034
 15-8
 
-435.111.1
+63
 Element
 Art. 21c
 Art. 21d
@@ -5862,7 +5913,7 @@ Art. 27 Abs. 1
 Art. 27 Abs. 1
 Art. 27 Abs. 2
 
-62
+435.111.1
 Beschluss
 12.12.2014
 12.12.2014
@@ -6043,7 +6094,7 @@ geändert
 17-034
 17-034
 
-63
+435.111.1
 Element
 Art. 27 Abs. 3
 Art. 28 Abs. 1
@@ -6091,7 +6142,7 @@ Art. 33s
 Art. 33t
 Titel 2.5
 
-435.111.1
+64
 Beschluss
 30.06.2017
 18.06.2013
@@ -6280,7 +6331,7 @@ BAG-Fundstelle
 13-57
 17-034
 
-435.111.1
+65
 Element
 Art. 34
 Art. 34 Abs. 2
@@ -6326,7 +6377,7 @@ Art. 39 Abs. 1
 Art. 40
 Art. 40 Abs. 1
 
-64
+435.111.1
 Beschluss
 30.06.2017
 27.05.2011
@@ -6507,7 +6558,7 @@ BAG-Fundstelle
 15-8
 18-014
 
-65
+435.111.1
 Element
 Art. 40 Abs. 1, Tabelle, "Erste Landessprache"
 Art. 40 Abs. 1, Tabelle, "Prüfungsdauer schriftlich"
@@ -6547,7 +6598,7 @@ Art. 47 Abs. 3
 Art. 47 Abs. 4
 Art. 47 Abs. 5
 
-435.111.1
+66
 Beschluss
 06.02.2018
 
@@ -6716,7 +6767,7 @@ eingefügt
 17-034
 18-014
 
-435.111.1
+67
 Element
 Art. 47a
 Art. 47a Abs. 1
@@ -6763,7 +6814,7 @@ Art. 59 Abs. 2
 Art. 59 Abs. 2, a
 Art. 59 Abs. 2, a
 
-66
+435.111.1
 Beschluss
 12.12.2014
 30.06.2017
@@ -6932,7 +6983,7 @@ aufgehoben
 18-014
 19-007
 
-67
+435.111.1
 Element
 Art. 59 Abs. 2, b
 Art. 59 Abs. 2, b
@@ -6980,7 +7031,7 @@ Art. 75
 Art. 76
 Art. 76 Abs. 1
 
-435.111.1
+68
 Beschluss
 06.02.2018
 25.01.2019
@@ -7169,7 +7220,7 @@ BAG-Fundstelle
 17-034
 13-57
 
-435.111.1
+69
 Element
 Art. 76 Abs. 1, b
 Art. 76 Abs. 2
@@ -7211,13 +7262,13 @@ Art. 93 Abs. 2
 Art. 93 Abs. 3
 Art. 93 Abs. 3
 Art. 93 Abs. 5
+Art. 93a
 Art. 95 Abs. 2
 Titel T1
 Art. T1-1
 Titel T2
-Art. T2-1
 
-68
+435.111.1
 Beschluss
 30.06.2017
 18.06.2013
@@ -7316,10 +7367,10 @@ BAG-Fundstelle
 18.06.2013
 27.05.2015
 30.06.2017
+09.07.2020
 25.01.2019
 27.05.2011
 27.05.2011
-18.06.2013
 18.06.2013
 
 01.08.2011
@@ -7344,10 +7395,10 @@ BAG-Fundstelle
 01.08.2013
 01.01.2016
 01.08.2017
+01.06.2020
 01.03.2019
 01.08.2011
 01.08.2011
-01.08.2013
 01.08.2013
 
 geändert
@@ -7400,14 +7451,15 @@ eingefügt
 13-57
 15-47
 17-034
+20-070
 19-007
 11-87
 11-87
 13-57
-13-57
 
-69
+435.111.1
 Element
+Art. T2-1
 Titel T3
 Art. T3-1
 Titel T4
@@ -7420,8 +7472,9 @@ Anhang 2
 Anhang 2
 Anhang 3
 
-435.111.1
+70
 Beschluss
+18.06.2013
 12.12.2014
 12.12.2014
 01.05.2015
@@ -7435,6 +7488,7 @@ Beschluss
 01.05.2015
 
 Inkrafttreten
+01.08.2013
 01.01.2015
 01.01.2015
 01.07.2015
@@ -7455,12 +7509,14 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
 aufgehoben
 Inhalt geändert
 Inhalt geändert
 eingefügt
 
 BAG-Fundstelle
+13-57
 15-8
 15-8
 15-39
