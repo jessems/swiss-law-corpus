@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "311.1"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/311.1/versions/2511/show_as_json"
+version: "2020-06-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/311.1/versions/3217/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15469"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesundheitsgesetz
 
 (GesG)
 
-vom 28.06.1979 (Stand 01.01.2019)
+vom 28.06.1979 (Stand 01.06.2020)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -133,7 +133,7 @@ als Gesetz:[^4]
 
 <sup>2</sup> Schularzt und Schulzahnarzt unterstützen Schulbehörden und Lehrer in der Gesundheitserziehung. Sie untersuchen die Schüler und erfüllen die ihnen durch die Gesetzgebung übertragenen weiteren Aufgaben.
 
-<sup>3</sup> Die näheren Vorschriften werden nach Anhören des Gesundheits- und des Erziehungsrates durch Verordnung erlassen.
+<sup>3</sup> Die näheren Vorschriften werden nach Anhören des Gesundheits- und des Bildungsrates durch Verordnung erlassen.\*
 
 ###### Art. 17 Zusammenarbeit
 
@@ -628,6 +628,7 @@ nGS 15–33
 | Art. 12, Abs. 1 | geändert | 31–79 | 09.06.1996 | *keine Angabe* |
 | Art. 14 | aufgehoben | 31–79 | 09.06.1996 | *keine Angabe* |
 | Art. 15 | aufgehoben | 31–79 | 09.06.1996 | *keine Angabe* |
+| Art. 16, Abs. 3 | geändert | 2019-045 | 14.08.2018 | 01.06.2020 |
 | Art. 18 | geändert | 47–44 | 31.01.2012 | *keine Angabe* |
 | Art. 18<sup>bis</sup> | eingefügt | 39–117 | 29.06.2004 | *keine Angabe* |
 | Art. 19<sup>bis</sup> | geändert | 43–40 | 23.09.2007 | *keine Angabe* |
@@ -769,6 +770,7 @@ nGS 15–33
 | 27.06.2017 | 01.01.2018 | Art. 50<sup>quater</sup> | eingefügt | 2017-060 |
 | 27.06.2017 | 01.01.2018 | Art. 50<sup>quinquies</sup> | eingefügt | 2017-060 |
 | 27.06.2017 | 01.01.2018 | Art. 50<sup>sexies</sup> | eingefügt | 2017-060 |
+| 14.08.2018 | 01.06.2020 | Art. 16, Abs. 3 | geändert | 2019-045 |
 | 20.11.2018 | 01.01.2019 | Art. 21a | eingefügt | 2019-006 |
 | 20.11.2018 | 01.01.2019 | Gliederungstitel 2.4. | eingefügt | 2019-006 |
 | 20.11.2018 | 01.01.2019 | Art. 40<sup>bis</sup> | eingefügt | 2019-006 |
