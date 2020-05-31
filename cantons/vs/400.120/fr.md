@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "400.120"
 title: "Reglement über die Übernahme der Fahrkosten im öffentlichen Verkehr der Lernenden und Schüler der Sekundarstufe II"
 lang: "fr"
-version: "2018-06-01"
-source: "https://www.lexfind.ch/tolv/99987/fr"
+version: "2020-06-01"
+source: "https://www.lexfind.ch/tolv/188745/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19527"
 format: "pdf"
 ---
@@ -16,16 +16,16 @@ concernant les modalités de prise en charge
 des frais de déplacement en transport public
 pour les apprentis et étudiants du secondaire
 du deuxième degré général *
-du 06.06.2012 (état 01.06.2018)
+du 06.06.2012 (état 01.06.2020)
 
 Le Conseil d'Etat du canton du Valais
 vu l’article 57 de la Constitution du canton du Valais du 8 mars 1907;
-vu l’article 12 alinéa 3 de la loi sur l’instruction publique du 4 juillet 1962;
-vu la loi sur les communes du 5 février 2004;
+vu l’article 12 alinéa 3 de la loi sur l’instruction publique du 4 juillet 1962
+(LIP);
+vu la loi sur les communes du 5 février 2004 (LCo);
 vu la loi concernant la deuxième étape de la mise en œuvre de la réforme
 de la péréquation financière et de la répartition des tâches entre la Confédération, le canton et les communes du 15 septembre 2011;
-sur la proposition du Département des transports, de l’équipement et de
-l’environnement et du Département de l’éducation, de la culture et du sport,
+sur la proposition du Département en charge de la mobilité et du Département en charge de la formation, *
 arrête: 1)
 Art. 1
 
@@ -43,10 +43,6 @@ Champ d'application
 Le présent règlement s'applique à la prise en charge des frais de déplacement en transport public entre les lieux de domicile et de cours des apprentis et des étudiants du secondaire du deuxième degré général. *
 1
 
-Le lieu de cours (l'arrêt de destination) correspond à la gare principale
-du lieu où se déroule la formation. *
-1bis
-
 1)
 
 Dans le présent règlement, toute désignation de personne ou de statut vise indifférement l'homme ou la femme.
@@ -55,6 +51,10 @@ Dans le présent règlement, toute désignation de personne ou de statut vise in
 1
 
 400.120
+Le lieu de cours (l'arrêt de destination) correspond à la gare principale
+du lieu où se déroule la formation. *
+1bis
+
 Un "apprenti" est une personne au bénéfice d'un contrat d'apprentissage
 approuvé par l'autorité cantonale compétente, suivant une formation duale
 ou à plein temps dans les écoles professionnelles cantonales ou reconnues
@@ -100,8 +100,8 @@ b) * les étudiants autorisés par le Département en charge de la formation
 c) * les étudiants autorisés par le Département en charge de la formation
 à effectuer un échange linguistique d'au moins six mois dans une
 école publique hors canton.
-Les frais de déplacement en transport public pour se rendre sur le lieu de
-travail ou de stage (maturités spécialisées santé-social, maturité professionnelle commerciale (MPC) ou autres) ne sont pas pris en compte.
+Les frais de déplacement en transports publics pour se rendre sur le lieu
+de travail ou de stage (maturité spécialisée "social" MS So, maturité spécialisée "santé" MS Sa, maturité professionnelle "économies et services" MPE ou autres) ne sont pas pris en compte. *
 6
 
 2
@@ -148,14 +148,15 @@ mise à jour de la liste des étudiants dans les délais requis. Elles attestent
 de l'exactitude des données. *
 2
 
-Les services concernés du département en charge de la formation trans mettent aux communes pour validation du domicile les listes des apprentis
-et des étudiants fréquentant un établissement défini à l'article 3 lettre b du
-présent règlement. La date de référence pour le contrôle des données est
-le 31 mars de l'année en cours. *
+Les services concernés du département en charge de la formation
+contrôlent les adresses des domiciliés fréquentant un établissement défini à
+l'article 3 lettre b du présent règlement. La date de référence pour le
+contrôle des données est le 31 mars de l'année en cours. *
 3
 
-Les services concernés du département en charge de la formation trans mettent les listes validées par les communes au responsable rail-check. *
 4
+
+…*
 
 3
 
@@ -216,10 +217,9 @@ en principe, d'acquérir un abonnement de parcours personnel et intransmissible.
 
 400.120
 Le montant du rail-check, calculé par les entreprises de transport, correspond en principe à la moitié de l'abonnement de parcours deuxième
-classe entre les lieux de domicile et de cours. En tous les cas, le montant
-maximum du rail-check s'élève à la moitié du prix, déterminé selon l'âge de
-l'ayant droit, de l'abonnement général deuxième classe, le solde du prix de
-l'abonnement choisi étant à la charge des parents. *
+classe entre les lieux de domicile et de cours (gare la plus proche). En tous
+les cas, le montant maximum du rail-check s'élève à la moitié du prix, déterminé selon l'âge de l'ayant droit, de l'abonnement général deuxième
+classe, le solde du prix de l'abonnement choisi étant à la charge des parents. *
 1bis
 
 Pour les apprentis qui n'ont qu'un seul jour de cours par semaine ou des
@@ -248,7 +248,7 @@ montant du rail-check peut ne pas être totalement utilisé. *
 4
 
 Pour les ayants droit qui utilisent leur rail-check à partir du mois de novembre de l’année scolaire pour laquelle il a été émis, la valeur du railcheck correspond à la moitié du prix mensuel de l'abonnement de parcours
-jusqu'à la fin de l'année scolaire. *
+au prorata du nombre de mois restant jusqu'à la fin de l'année scolaire. *
 5
 
 Art. 8
@@ -306,7 +306,7 @@ En cas de litige, le domicile fiscal des parents fait foi. *
 Les communes reçoivent les éventuelles demandes de remboursement
 de la part des ayants droit qui auraient acquis préalablement un titre de
 transport avant la réception du rail-check. Elles effectuent le remboursement sur la base des justificatifs requis et transmettent ensuite les demandes de versement de la participation cantonale au Département en
-charge de la formation. *
+charge de la formation. Les ayants droit peuvent réclamer le rembourse ment de leur rail-check au plus tard jusqu’au terme de la validité de celuici. *
 3
 
 Pour les apprentis et les étudiants arrivant dans le canton en cours d'année, les dispositions de l'article 4 sont applicables, la date de référence
@@ -657,6 +657,13 @@ Décision
 20.06.2018
 20.06.2018
 20.06.2018
+10.06.2020
+10.06.2020
+10.06.2020
+10.06.2020
+10.06.2020
+10.06.2020
+10.06.2020
 
 Entrée en
 vigueur
@@ -667,6 +674,13 @@ vigueur
 01.06.2018
 01.06.2018
 01.06.2018
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
 
 Elément
 
@@ -681,6 +695,13 @@ Art. 7 al. 5
 Art. 11
 Art. 11 al. 1
 Art. 11 al. 3
+Préambule
+Art. 2 al. 6
+Art. 4 al. 3
+Art. 4 al. 4
+Art. 7 al. 1bis
+Art. 7 al. 5
+Art. 9 al. 3
 
 modifié
 modifié
@@ -689,6 +710,13 @@ modifié
 titre modifié
 modifié
 introduit
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
 
 BO/Abl. 27/2017
 BO/Abl. 26/2018
@@ -697,6 +725,13 @@ BO/Abl. 26/2018
 BO/Abl. 26/2018
 BO/Abl. 26/2018
 BO/Abl. 26/2018
+RO/AGS 2020-045
+RO/AGS 2020-045
+RO/AGS 2020-045
+RO/AGS 2020-045
+RO/AGS 2020-045
+RO/AGS 2020-045
+RO/AGS 2020-045
 
 9
 
@@ -717,12 +752,14 @@ vigueur
 
 Titre de l'acte
 législatif
+Préambule
 Art. 2 al. 1
 Art. 2 al. 1bis
 Art. 2 al. 4, g)
 Art. 2 al. 5, a)
 Art. 2 al. 5, b)
 Art. 2 al. 5, c)
+Art. 2 al. 6
 Art. 2 al. 8
 Art. 3 al. 1, a)
 Art. 3 al. 1, a)
@@ -730,6 +767,8 @@ Art. 3 al. 1, c)
 Art. 4
 Art. 4 al. 2
 Art. 4 al. 3
+Art. 4 al. 3
+Art. 4 al. 4
 Art. 4 al. 4
 Art. 4 al. 4
 Art. 4 al. 5
@@ -743,12 +782,14 @@ Art. 6
 
 01.06.2013
 
+10.06.2020
 19.06.2013
 21.06.2017
 19.06.2013
 19.06.2013
 19.06.2013
 28.05.2014
+10.06.2020
 19.06.2013
 27.05.2015
 20.06.2018
@@ -756,8 +797,10 @@ Art. 6
 19.06.2013
 19.06.2013
 19.06.2013
+10.06.2020
 19.06.2013
 21.06.2017
+10.06.2020
 19.06.2013
 22.06.2016
 21.06.2017
@@ -765,12 +808,14 @@ Art. 6
 22.06.2016
 19.06.2013
 
+01.06.2020
 01.06.2013
 01.06.2017
 01.06.2013
 01.06.2013
 01.06.2013
 01.06.2014
+01.06.2020
 01.06.2013
 01.06.2015
 01.06.2018
@@ -778,8 +823,10 @@ Art. 6
 01.06.2013
 01.06.2013
 01.06.2013
+01.06.2020
 01.06.2013
 01.06.2017
+01.06.2020
 01.06.2013
 01.06.2016
 01.06.2017
@@ -791,10 +838,12 @@ Art. 7 al. 1
 Art. 7 al. 1bis
 Art. 7 al. 1bis
 Art. 7 al. 1bis
+Art. 7 al. 1bis
 Art. 7 al. 1ter
 Art. 7 al. 1ter
 Art. 7 al. 2bis
 Art. 7 al. 4
+Art. 7 al. 5
 Art. 7 al. 5
 Art. 7 al. 5
 Art. 8 al. 1
@@ -805,23 +854,19 @@ Art. 8 al. 3
 Art. 9 al. 1
 Art. 9 al. 1
 Art. 9 al. 2
-Art. 9 al. 2bis
-Art. 9 al. 2ter
-Art. 9 al. 3
-Art. 9 al. 4
-Art. 10 al. 1
-Art. 11
 
 19.06.2013
 19.06.2013
 28.05.2014
 22.06.2016
+10.06.2020
 19.06.2013
 28.05.2014
 27.05.2015
 19.06.2013
 22.06.2016
 20.06.2018
+10.06.2020
 19.06.2013
 19.06.2013
 19.06.2013
@@ -830,23 +875,19 @@ Art. 11
 19.06.2013
 28.05.2014
 19.06.2013
-19.06.2013
-27.05.2015
-19.06.2013
-19.06.2013
-19.06.2013
-20.06.2018
 
 01.06.2013
 01.06.2013
 01.06.2014
 01.06.2016
+01.06.2020
 01.06.2013
 01.06.2014
 01.06.2015
 01.06.2013
 01.06.2016
 01.06.2018
+01.06.2020
 01.06.2013
 01.06.2013
 01.06.2013
@@ -855,12 +896,6 @@ Art. 11
 01.06.2013
 01.06.2014
 01.06.2013
-01.06.2013
-01.06.2015
-01.06.2013
-01.06.2013
-01.06.2013
-01.06.2018
 
 10
 
@@ -875,11 +910,13 @@ modifié
 BO/Abl. 24/2012
 
 modifié
-introduit
-modifié
-modifié
 modifié
 introduit
+modifié
+modifié
+modifié
+introduit
+modifié
 introduit
 modifié
 modifié
@@ -887,8 +924,10 @@ modifié
 titre modifié
 modifié
 introduit
+modifié
 introduit
 modifié
+abrogé
 introduit
 modifié
 modifié
@@ -900,12 +939,14 @@ modifié
 introduit
 modifié
 modifié
-introduit
 modifié
 introduit
 modifié
 introduit
 modifié
+introduit
+modifié
+modifié
 modifié
 introduit
 modifié
@@ -914,19 +955,15 @@ modifié
 modifié
 modifié
 modifié
-introduit
-introduit
-modifié
-introduit
-modifié
-titre modifié
 
+RO/AGS 2020-045
 BO/Abl. 26/2013
 BO/Abl. 27/2017
 BO/Abl. 26/2013
 BO/Abl. 26/2013
 BO/Abl. 26/2013
 BO/Abl. 23/2014
+RO/AGS 2020-045
 BO/Abl. 26/2013
 BO/Abl. 23/2015
 BO/Abl. 26/2018
@@ -934,8 +971,10 @@ BO/Abl. 26/2018
 BO/Abl. 26/2013
 BO/Abl. 26/2013
 BO/Abl. 26/2013
+RO/AGS 2020-045
 BO/Abl. 26/2013
 BO/Abl. 27/2017
+RO/AGS 2020-045
 BO/Abl. 26/2013
 BO/Abl. 27/2016
 BO/Abl. 27/2017
@@ -949,12 +988,14 @@ BO/Abl. 26/2013
 BO/Abl. 26/2013
 BO/Abl. 23/2014
 BO/Abl. 27/2016
+RO/AGS 2020-045
 BO/Abl. 26/2013
 BO/Abl. 23/2014
 BO/Abl. 23/2015
 BO/Abl. 26/2013
 BO/Abl. 27/2016
 BO/Abl. 26/2018
+RO/AGS 2020-045
 BO/Abl. 26/2013
 BO/Abl. 26/2013
 BO/Abl. 26/2013
@@ -963,18 +1004,19 @@ BO/Abl. 27/2017
 BO/Abl. 26/2013
 BO/Abl. 23/2014
 BO/Abl. 26/2013
-BO/Abl. 26/2013
-BO/Abl. 23/2015
-BO/Abl. 26/2013
-BO/Abl. 26/2013
-BO/Abl. 26/2013
-BO/Abl. 26/2018
 
 400.120
 Elément
 
 Décision
 
+Art. 9 al. 2
+Art. 9 al. 2ter
+Art. 9 al. 3
+Art. 9 al. 3
+Art. 9 al. 4
+Art. 10 al. 1
+Art. 11
 Art. 11 al. 1
 Art. 11 al. 1
 Art. 11 al. 1
@@ -982,6 +1024,15 @@ Art. 11 al. 2
 Art. 11 al. 3
 Art. 12
 
+bis
+
+19.06.2013
+27.05.2015
+19.06.2013
+10.06.2020
+19.06.2013
+19.06.2013
+20.06.2018
 19.06.2013
 21.06.2017
 20.06.2018
@@ -991,6 +1042,13 @@ Art. 12
 
 Entrée en
 vigueur
+01.06.2013
+01.06.2015
+01.06.2013
+01.06.2020
+01.06.2013
+01.06.2013
+01.06.2018
 01.06.2013
 01.06.2017
 01.06.2018
@@ -1002,6 +1060,13 @@ Modification
 
 Source publication
 
+introduit
+introduit
+modifié
+modifié
+introduit
+modifié
+titre modifié
 modifié
 modifié
 modifié
@@ -1010,6 +1075,13 @@ introduit
 révisé
 totalement
 
+BO/Abl. 26/2013
+BO/Abl. 23/2015
+BO/Abl. 26/2013
+RO/AGS 2020-045
+BO/Abl. 26/2013
+BO/Abl. 26/2013
+BO/Abl. 26/2018
 BO/Abl. 26/2013
 BO/Abl. 27/2017
 BO/Abl. 26/2018

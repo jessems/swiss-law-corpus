@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "400.120"
 title: "Reglement über die Übernahme der Fahrkosten im öffentlichen Verkehr der Lernenden und Schüler der Sekundarstufe II"
 lang: "de"
-version: "2018-06-01"
-source: "https://www.lexfind.ch/tolv/99987/de"
+version: "2020-06-01"
+source: "https://www.lexfind.ch/tolv/188745/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19527"
 format: "pdf"
 ---
@@ -15,16 +15,17 @@ Reglement
 über die Übernahme der Fahrkosten im
 öffentlichen Verkehr der Lernenden und
 Schüler der Sekundarstufe II *
-vom 06.06.2012 (Stand 01.06.2018)
+vom 06.06.2012 (Stand 01.06.2020)
 
 Der Staatsrat des Kantons Wallis
 eingesehen den Artikel 57 der Verfassung des Kantons Wallis vom 8. März
 1907;
-eingesehen den Artikel 12 Absatz 3 des Gesetzes über das öffentliche Unterrichtswesen vom 4. Juli 1962;
-eingesehen das Gemeindegesetz vom 5. Februar 2004;
+eingesehen den Artikel 12 Absatz 3 des Gesetzes über das öffentliche Unterrichtswesen vom 4. Juli 1962 (GUW);
+eingesehen das Gemeindegesetz vom 5. Februar 2004 (GemG);
 eingesehen das Gesetz über die 2. Etappe der Umsetzung der Neuordnung des Finanzausgleichs und der Aufgabenteilung zwischen Bund,
 Kanton und Gemeinden vom 15. September 2011;
-auf Antrag des Departements für Verkehr, Bau und Umwelt und des Departements für Erziehung, Kultur und Sport,
+auf Antrag des für die Mobillität zuständigen Departements und des für die
+Bildung zuständigen Departements, *
 beschliesst: 1)
 Art. 1
 
@@ -102,7 +103,9 @@ Monaten in einer öffentlichen Schule eines anderen Kantons zu besuchen.
 
 400.120
 Die Fahrkosten mit den öffentlichen Verkehrsmitteln an den Arbeits- oder
-den Praktikumsort (Fachmaturitäten Gesundheit-Sozialarbeit, kaufmännische Berufsmaturität (KBM) und weitere) werden nicht berücksichtigt.
+den Praktikumsort (Fachmaturität "Soziale Arbeit FM SA", Fachmaturität
+"Gesundheit FM Ges", Berufsmaturität "Wirtschaft und Dienstleistungen
+BM-W" und andere) werden nicht berücksichtigt. *
 6
 
 Für die Lernenden, die die integrierte Berufsmaturität absolvieren (mit verschiedenen Schulorten), entsprechen die Fahrkosten mit den öffentlichen
@@ -138,18 +141,18 @@ Die Schuldirektionen der Sekundarstufe II haben ihre Schüler über die Bestimmu
 Die Direktionen der Mittelschulen erledigen die Aktualisierung der Schülerlisten fristgerecht. Sie bestätigen die Richtigkeit der Angaben. *
 2
 
-Die jeweiligen Dienststellen des für Bildung zuständigen Departements
-leiten die Listen mit den Lernenden und Schülern, die eine der unter Artikel
-3 Buchstabe b des vorliegenden Reglements aufgeführten Schulen besuchen, zur Validierung des Wohnsitzes an die Gemeinden weiter. Für die
-Überprüfung der Daten gilt als Stichdatum der 31. März des Kalenderjahres. *
+Die zuständigen Dienststellen des für die Bildung zuständigen Departements kontrollieren die Adressen der Ansässigen, die eine unter Artikel 3
+Buchstabe b dieses Reglements definierte Einrichtung besuchen. Für die
+Überprüfung der Daten gilt als Stichdatum der 31. März des laufenden
+Jahres. *
 3
 
 3
 
 400.120
-Die jeweiligen Dienststellen des für Bildung zuständigen Departements
-leiten die von den Gemeinden validierten Listen an den Rail-check-Verantwortlichen weiter. *
 4
+
+…*
 
 Der Rail-Check-Verantwortliche überprüft, ob die auf der Liste aufgeführten Lernenden und Schüler die in Artikel 3 Buchstabe c des vorliegenden
 Reglements beschriebenen Anspruchsvoraussetzungen erfüllen. Sie erstellt
@@ -199,9 +202,8 @@ Die Fahrkosten werden in Form eines Rail-Checks übernommen, der direkt an die B
 1
 
 Die Höhe des Rail-Checks, berechnet vom Transportunternehmen, entspricht im Prinzip der Hälfte des Betrages eines Streckenabonnements 2.
-Klasse zwischen dem Wohnort und dem Schulort. In jedem Fall entspricht
-der Maximal-Betrag des Rail-Checks dem halben Preis, auf Basis des Alters des Berechtigten, einen Generalabonnements 2. Klasse. Die Differenz
-des gewählten Abonnements geht zu Lasten der Eltern. *
+Klasse zwischen dem Wohnort und dem Schulort (nächstgelegener Bahnhof). In jedem Fall entspricht der Maximal-Betrag des Rail-Checks dem halben Preis, auf Basis des Alters des Berechtigten, einen Generalabonnements 2. Klasse. Die Differenz des gewählten Abonnements geht zu Lasten
+der Eltern. *
 1bis
 
 Für Lernende, die nur einen Tag in der Woche die Schule besuchen oder
@@ -232,8 +234,8 @@ anderen Gründen Vergünstigungen auf die Tarife der Transportunternehmen erhalt
 
 Für Anspruchsberechtige, die ihren Rail-Check ab dem Monat November
 des Schuljahres benutzen, für das er ausgestellt wurde, entspricht der Wert
-des Rail-Checks der Hälfte des monatlichen Streckenabonnements bis zum
-Ende des Schuljahres. *
+des Rail-Checks der Hälfte des monatlichen Streckenabonnements prorata
+zur Anzahl der verbleibenden Monate bis zum Ende des Schuljahres. *
 5
 
 5
@@ -290,7 +292,7 @@ Im Streitfall ist der steuerrechtliche Wohnsitz der Eltern ausschlaggebend. *
 
 400.120
 Es ist möglich, dass die Gemeinden Rückerstattungsanträge von Personen erhalten, die ihren Fahrausweis bereits vor Erhalt des Rail-Checks er worben haben. Diese Beträge erstatten die Gemeinden auf Vorweisen der
-Belege zurück. Danach stellen sie an das für Bildung zuständige Departement einen Antrag auf Überweisung des Kantonsanteils. *
+Belege zurück. Danach stellen sie an das für Bildung zuständige Departement einen Antrag auf Überweisung des Kantonsanteils. Die anspruchsberechtigten Personen können die Rückerstattung ihres Rail-Checks bis spätestens zum Ablauf von dessen Gültigkeit einfordern. *
 3
 
 Nehmen Lernende oder Schüler während des Schuljahres im Kanton
@@ -334,6 +336,9 @@ Spezialfälle
 
 Spezialfälle können durch einen Staatsratsentscheid geregelt werden.
 
+7
+
+400.120
 Art. 13
 
 Inkrafttreten
@@ -341,9 +346,6 @@ Inkrafttreten
 Dieses Reglement wird im Amtsblatt veröffentlicht und tritt am 1. September 2012 in Kraft.
 1
 
-7
-
-400.120
 Art. 14
 
 Aufhebung bisherigen Rechts
@@ -636,24 +638,59 @@ BO/Abl. 26/2018
 Beschluss
 20.06.2018
 20.06.2018
+10.06.2020
+10.06.2020
+10.06.2020
+10.06.2020
+10.06.2020
+10.06.2020
+10.06.2020
 
 10
 
 Inkrafttreten
 01.06.2018
 01.06.2018
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
 
 Element
 Art. 11 Abs. 1
 Art. 11 Abs. 3
+Ingress
+Art. 2 Abs. 6
+Art. 4 Abs. 3
+Art. 4 Abs. 4
+Art. 7 Abs. 1bis
+Art. 7 Abs. 5
+Art. 9 Abs. 3
 
 Änderung
 geändert
 eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
 
 Quelle Publikation
 BO/Abl. 26/2018
 BO/Abl. 26/2018
+RO/AGS 2020-045
+RO/AGS 2020-045
+RO/AGS 2020-045
+RO/AGS 2020-045
+RO/AGS 2020-045
+RO/AGS 2020-045
+RO/AGS 2020-045
 
 400.120
 
@@ -661,12 +698,14 @@ BO/Abl. 26/2018
 Element
 Erlass
 Erlasstitel
+Ingress
 Art. 2 Abs. 1
 Art. 2 Abs. 1bis
 Art. 2 Abs. 4, g)
 Art. 2 Abs. 5, a)
 Art. 2 Abs. 5, b)
 Art. 2 Abs. 5, c)
+Art. 2 Abs. 6
 Art. 2 Abs. 8
 Art. 3 Abs. 1, a)
 Art. 3 Abs. 1, a)
@@ -674,6 +713,8 @@ Art. 3 Abs. 1, c)
 Art. 4
 Art. 4 Abs. 2
 Art. 4 Abs. 3
+Art. 4 Abs. 3
+Art. 4 Abs. 4
 Art. 4 Abs. 4
 Art. 4 Abs. 4
 Art. 4 Abs. 5
@@ -686,10 +727,12 @@ Art. 7 Abs. 1
 Art. 7 Abs. 1bis
 Art. 7 Abs. 1bis
 Art. 7 Abs. 1bis
+Art. 7 Abs. 1bis
 Art. 7 Abs. 1ter
 Art. 7 Abs. 1ter
 Art. 7 Abs. 2bis
 Art. 7 Abs. 4
+Art. 7 Abs. 5
 Art. 7 Abs. 5
 Art. 7 Abs. 5
 Art. 8 Abs. 1
@@ -703,6 +746,224 @@ Art. 9 Abs. 2
 Art. 9 Abs. 2bis
 Art. 9 Abs. 2ter
 Art. 9 Abs. 3
+Art. 9 Abs. 3
+
+Beschluss
+06.06.2012
+19.06.2013
+10.06.2020
+19.06.2013
+21.06.2017
+19.06.2013
+19.06.2013
+19.06.2013
+28.05.2014
+10.06.2020
+19.06.2013
+27.05.2015
+20.06.2018
+20.06.2018
+19.06.2013
+19.06.2013
+19.06.2013
+10.06.2020
+19.06.2013
+21.06.2017
+10.06.2020
+19.06.2013
+22.06.2016
+21.06.2017
+19.06.2013
+22.06.2016
+19.06.2013
+19.06.2013
+19.06.2013
+28.05.2014
+22.06.2016
+10.06.2020
+19.06.2013
+28.05.2014
+27.05.2015
+19.06.2013
+22.06.2016
+20.06.2018
+10.06.2020
+19.06.2013
+19.06.2013
+19.06.2013
+19.06.2013
+21.06.2017
+19.06.2013
+28.05.2014
+19.06.2013
+19.06.2013
+27.05.2015
+19.06.2013
+10.06.2020
+
+Inkrafttreten
+01.09.2012
+01.06.2013
+01.06.2020
+01.06.2013
+01.06.2017
+01.06.2013
+01.06.2013
+01.06.2013
+01.06.2014
+01.06.2020
+01.06.2013
+01.06.2015
+01.06.2018
+01.06.2018
+01.06.2013
+01.06.2013
+01.06.2013
+01.06.2020
+01.06.2013
+01.06.2017
+01.06.2020
+01.06.2013
+01.06.2016
+01.06.2017
+01.06.2013
+01.06.2016
+01.06.2013
+01.06.2013
+01.06.2013
+01.06.2014
+01.06.2016
+01.06.2020
+01.06.2013
+01.06.2014
+01.06.2015
+01.06.2013
+01.06.2016
+01.06.2018
+01.06.2020
+01.06.2013
+01.06.2013
+01.06.2013
+01.06.2013
+01.06.2017
+01.06.2013
+01.06.2014
+01.06.2013
+01.06.2013
+01.06.2015
+01.06.2013
+01.06.2020
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+totalrevidiert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+
+Quelle Publikation
+BO/Abl. 24/2012
+BO/Abl. 26/2013
+RO/AGS 2020-045
+BO/Abl. 26/2013
+BO/Abl. 27/2017
+BO/Abl. 26/2013
+BO/Abl. 26/2013
+BO/Abl. 26/2013
+BO/Abl. 23/2014
+RO/AGS 2020-045
+BO/Abl. 26/2013
+BO/Abl. 23/2015
+BO/Abl. 26/2018
+BO/Abl. 26/2018
+BO/Abl. 26/2013
+BO/Abl. 26/2013
+BO/Abl. 26/2013
+RO/AGS 2020-045
+BO/Abl. 26/2013
+BO/Abl. 27/2017
+RO/AGS 2020-045
+BO/Abl. 26/2013
+BO/Abl. 27/2016
+BO/Abl. 27/2017
+BO/Abl. 26/2013
+BO/Abl. 27/2016
+BO/Abl. 26/2013
+BO/Abl. 26/2013
+BO/Abl. 26/2013
+BO/Abl. 23/2014
+BO/Abl. 27/2016
+RO/AGS 2020-045
+BO/Abl. 26/2013
+BO/Abl. 23/2014
+BO/Abl. 23/2015
+BO/Abl. 26/2013
+BO/Abl. 27/2016
+BO/Abl. 26/2018
+RO/AGS 2020-045
+BO/Abl. 26/2013
+BO/Abl. 26/2013
+BO/Abl. 26/2013
+BO/Abl. 26/2013
+BO/Abl. 27/2017
+BO/Abl. 26/2013
+BO/Abl. 23/2014
+BO/Abl. 26/2013
+BO/Abl. 26/2013
+BO/Abl. 23/2015
+BO/Abl. 26/2013
+RO/AGS 2020-045
+
+11
+
+400.120
+Element
 Art. 9 Abs. 4
 Art. 10 Abs. 1
 Art. 11
@@ -710,240 +971,51 @@ Art. 11 Abs. 1
 Art. 11 Abs. 1
 Art. 11 Abs. 1
 Art. 11 Abs. 2
-
-Beschluss
-06.06.2012
-19.06.2013
-19.06.2013
-21.06.2017
-19.06.2013
-19.06.2013
-19.06.2013
-28.05.2014
-19.06.2013
-27.05.2015
-20.06.2018
-20.06.2018
-19.06.2013
-19.06.2013
-19.06.2013
-19.06.2013
-21.06.2017
-19.06.2013
-22.06.2016
-21.06.2017
-19.06.2013
-22.06.2016
-19.06.2013
-19.06.2013
-19.06.2013
-28.05.2014
-22.06.2016
-19.06.2013
-28.05.2014
-27.05.2015
-19.06.2013
-22.06.2016
-20.06.2018
-19.06.2013
-19.06.2013
-19.06.2013
-19.06.2013
-21.06.2017
-19.06.2013
-28.05.2014
-19.06.2013
-19.06.2013
-27.05.2015
-19.06.2013
-19.06.2013
-19.06.2013
-20.06.2018
-19.06.2013
-21.06.2017
-20.06.2018
-19.06.2013
-
-Inkrafttreten
-01.09.2012
-01.06.2013
-01.06.2013
-01.06.2017
-01.06.2013
-01.06.2013
-01.06.2013
-01.06.2014
-01.06.2013
-01.06.2015
-01.06.2018
-01.06.2018
-01.06.2013
-01.06.2013
-01.06.2013
-01.06.2013
-01.06.2017
-01.06.2013
-01.06.2016
-01.06.2017
-01.06.2013
-01.06.2016
-01.06.2013
-01.06.2013
-01.06.2013
-01.06.2014
-01.06.2016
-01.06.2013
-01.06.2014
-01.06.2015
-01.06.2013
-01.06.2016
-01.06.2018
-01.06.2013
-01.06.2013
-01.06.2013
-01.06.2013
-01.06.2017
-01.06.2013
-01.06.2014
-01.06.2013
-01.06.2013
-01.06.2015
-01.06.2013
-01.06.2013
-01.06.2013
-01.06.2018
-01.06.2013
-01.06.2017
-01.06.2018
-01.06.2013
-
-Änderung
-Erstfassung
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-totalrevidiert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-
-Quelle Publikation
-BO/Abl. 24/2012
-BO/Abl. 26/2013
-BO/Abl. 26/2013
-BO/Abl. 27/2017
-BO/Abl. 26/2013
-BO/Abl. 26/2013
-BO/Abl. 26/2013
-BO/Abl. 23/2014
-BO/Abl. 26/2013
-BO/Abl. 23/2015
-BO/Abl. 26/2018
-BO/Abl. 26/2018
-BO/Abl. 26/2013
-BO/Abl. 26/2013
-BO/Abl. 26/2013
-BO/Abl. 26/2013
-BO/Abl. 27/2017
-BO/Abl. 26/2013
-BO/Abl. 27/2016
-BO/Abl. 27/2017
-BO/Abl. 26/2013
-BO/Abl. 27/2016
-BO/Abl. 26/2013
-BO/Abl. 26/2013
-BO/Abl. 26/2013
-BO/Abl. 23/2014
-BO/Abl. 27/2016
-BO/Abl. 26/2013
-BO/Abl. 23/2014
-BO/Abl. 23/2015
-BO/Abl. 26/2013
-BO/Abl. 27/2016
-BO/Abl. 26/2018
-BO/Abl. 26/2013
-BO/Abl. 26/2013
-BO/Abl. 26/2013
-BO/Abl. 26/2013
-BO/Abl. 27/2017
-BO/Abl. 26/2013
-BO/Abl. 23/2014
-BO/Abl. 26/2013
-BO/Abl. 26/2013
-BO/Abl. 23/2015
-BO/Abl. 26/2013
-BO/Abl. 26/2013
-BO/Abl. 26/2013
-BO/Abl. 26/2018
-BO/Abl. 26/2013
-BO/Abl. 27/2017
-BO/Abl. 26/2018
-BO/Abl. 26/2013
-
-11
-
-400.120
-Element
 Art. 11 Abs. 3
 Art. 12
 
 12
 
 Beschluss
+19.06.2013
+19.06.2013
+20.06.2018
+19.06.2013
+21.06.2017
+20.06.2018
+19.06.2013
 20.06.2018
 19.06.2013
 
 Inkrafttreten
+01.06.2013
+01.06.2013
+01.06.2018
+01.06.2013
+01.06.2017
+01.06.2018
+01.06.2013
 01.06.2018
 01.06.2013
 
 Änderung
 eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 totalrevidiert
 
 Quelle Publikation
+BO/Abl. 26/2013
+BO/Abl. 26/2013
+BO/Abl. 26/2018
+BO/Abl. 26/2013
+BO/Abl. 27/2017
+BO/Abl. 26/2018
+BO/Abl. 26/2013
 BO/Abl. 26/2018
 BO/Abl. 26/2013
