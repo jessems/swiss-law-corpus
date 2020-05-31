@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "231.12"
 title: "Gebührentarif für die Berufsbildung"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/82768/de"
+version: "2020-06-01"
+source: "https://www.lexfind.ch/tolv/188454/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16771"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Gebührentarif
 für die Berufsbildung
-vom 9. März 2010 (Stand 1. August 2015)
+vom 9. März 2010 (Stand 1. Juni 2020)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -95,12 +95,14 @@ Anhang –
 Anhang –
 Anhang –
 Anhang –
+Anhang –
 
 Änderungstyp
 Grunderlass
 geändert
 Inhalt geändert
 aufgehoben
+Inhalt geändert
 eingefügt
 Inhalt geändert
 Inhalt geändert
@@ -117,6 +119,7 @@ nGS-Fundstelle
 2015-060
 2015-082
 2015-082
+2020-027
 
 Erlassdatum
 09.03.2010
@@ -128,23 +131,26 @@ Erlassdatum
 17.03.2015
 22.09.2015
 22.09.2015
+28.04.2020
 
 Vollzugsbeginn
 01.08.2010
 01.08.2014
 01.08.2014
 01.01.2015
-01.01.2015
-01.08.2015
 01.08.2015
 01.01.2015
 01.08.2015
+01.08.2015
+01.01.2015
+01.06.2020
 
 Änderungstyp
 Grunderlass
 geändert
 Inhalt geändert
 aufgehoben
+Inhalt geändert
 eingefügt
 Inhalt geändert
 Inhalt geändert
@@ -161,6 +167,7 @@ nGS-Fundstelle
 2015-060
 2015-082
 2015-082
+2020-027
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -173,23 +180,26 @@ Erlassdatum
 17.03.2015
 22.09.2015
 22.09.2015
+28.04.2020
 
 Vollzugsbeginn
 01.08.2010
 01.08.2014
 01.08.2014
 01.01.2015
-01.01.2015
-01.08.2015
 01.08.2015
 01.01.2015
 01.08.2015
+01.08.2015
+01.01.2015
+01.06.2020
 
 Bestimmung
 Erlass
 Art. 2, Abs. 1, a)
 Anhang 1
 Anhang 1
+Anhang –
 Anhang –
 Anhang –
 Anhang –
@@ -289,7 +299,7 @@ der Abschlussprüfung  . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 15.2 bei Wiederholung der Abschlussprüfung  . . . . . . . . . . . . . .  50.– bis   500.–
 Teilnehmende an anderen Qualifikationsverfahren bezahlen
 16 1	
-10 Prozent der Kosten, jedoch wenigstens oder höchstens 100.– bis 1 000.–
+10 Prozent der Kosten, jedoch wenigstens oder höchstens 100.– bis 1 500.–
 Private Anbieter der schulisch organisierten Grundbildung
 17	Private Anbieter der schulisch organisierten Grundbildung
 bezahlen für die Aufsichts- und Revisionstätigkeit je Lernende bzw. Lernenden und je Jahr . . . . . . . . . . . . . . . . . . . .
@@ -302,13 +312,18 @@ Berufsbildner bezahlen Teilnehmende
 17 bis.1	mit Wohnsitz oder Anstellung in einem Lehrbetrieb im
 Kanton St.Gallen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 17 bis.2 ohne Wohnsitz oder Anstellung im Kanton St.Gallen . . . .
+17 bis.33 bei Fernbleiben oder kurzfristiger Abmeldung  . . . . . . . . .
 
 450.–
 650.–
+50.–
 
-1
-Geändert durch II. Nachtrag vom 14. Oktober 2014, nGS 2015-010; in Vollzug ab 1. Januar 2015.
+1	Geändert durch Abschnitt II der Berufsbildungsverordnung vom 28. April 2020, nGS 2020-027
+(sGS 231.11).
 2	Ganzer Abschnitt eingefügt durch II. Nachtrag vom 14. Oktober 2014, nGS 2015-010; in Vollzug ab 1. Januar 2015.
+3	
+Eingefügt durch Abschnitt II der Berufsbildungsverordnung vom 28. April 2020, nGS
+2020-027 (sGS 231.11).
 
 231.12
 2. Höhere Berufsbildung
@@ -370,8 +385,7 @@ Vorkurses für Erwachsene (Propädeutikum) bezahlen Teilnehmende
 21.2 ohne stipendienrechtlichen Wohnsitz im Kanton St.Gallen
 22	Als Gebühr für den berufsbegleitenden Lehrgang des Gestalterischen Vorkurses für Erwachsene (Propädeutikum) bezahlenTeilnehmende
 22.1 mit stipendienrechtlichem Wohnsitz im Kanton St.Gallen
-22.2	ohne stipendienrechtlichen Wohnsitz im Kanton St.Gallen
-je Semester  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+22.22	ohne stipendienrechtlichen Wohnsitz im Kanton St.Gallen
 
 Fr.
 
@@ -379,6 +393,9 @@ Fr.
 13 800.–
 
 9 750.–
-4 500.–
+18 000.–
 
 1	Ganzer Abschnitt eingefügt durch II. Nachtrag vom 14. Oktober 2014, nGS 2015-010; in Vollzug ab 1. August 2014.
+2	
+Geändert durch Abschnitt II der Berufsbildungsverordnung vom 28. April 2020, nGS
+2020-027 (sGS 231.11).
