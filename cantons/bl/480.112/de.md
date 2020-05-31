@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "480.112"
 title: "Verordnung über die Beitragsleistung an Fahrten von mobilitätseingeschränkten Personen"
 lang: "de"
-version: "2018-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/480.112/versions/2601/show_as_json"
+version: "2020-06-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/480.112/versions/2602/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4125"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Beitragsleistung an Fahrten von mobilitätseingeschränkten Personen
 
-Vom 05.07.2016 (Stand 01.01.2018)
+Vom 05.07.2016 (Stand 01.06.2020)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -49,12 +49,12 @@ beschliesst:
 
 |  | Anrechenbares Einkommen \* |  |
 |---|---|---|
-| a. | CHF 80'000.– | 1. Personen im erwerbsfähigen Alter |
-|  |  | 2. Elternteile mit behinderten Kindern |
-| b. | CHF 100'000.– | 1. Ehepaare im erwerbsfähigen Alter |
-|  |  | 2. Eltern mit behinderten Kindern |
-| c. | CHF 50'000.– | 1. Personen im AHV-Alter |
-| d. | CHF 59'000.– | 1. Ehepaare im AHV-Alter |
+| a. | CHF 104'000.– \* | 1. Personen im erwerbsfähigen Alter; \* |
+|  |  | 2. Elternteile mit behinderten Kindern; \* |
+| b. | CHF 130'000.– \* | 1. Ehepaare im erwerbsfähigen Alter; \* |
+|  |  | 2. Eltern mit behinderten Kindern; \* |
+| c. | CHF 65'000.– \* | 1. Personen im AHV-Alter; \* |
+| d. | CHF 77'000.– \* | 1. Ehepaare im AHV-Alter. \* |
 
 # 3 Beiträge an Fahrten
 
@@ -129,6 +129,16 @@ GS 2016.028
 | 28.11.2017 | 01.01.2018 | § 4 Abs. 1, Tabelle, "s." / "Selbstbehalt Fahrgast" | geändert | GS 2017.068 |
 | 28.11.2017 | 01.01.2018 | § 4 Abs. 1, Tabelle, "t." / "Selbstbehalt Fahrgast" | geändert | GS 2017.068 |
 | 28.11.2017 | 01.01.2018 | § 4 Abs. 1, Tabelle, "u." / "Selbstbehalt Fahrgast" | geändert | GS 2017.068 |
+| 10.03.2020 | 01.06.2020 | § 2 Abs. 5, Tabelle, "a." / "Anrechenbares Einkommen" | geändert | GS 2020.022 |
+| 10.03.2020 | 01.06.2020 | § 2 Abs. 5, Tabelle, "a." / "" | geändert | GS 2020.022 |
+| 10.03.2020 | 01.06.2020 | § 2 Abs. 5, Tabelle, "" / "" | geändert | GS 2020.022 |
+| 10.03.2020 | 01.06.2020 | § 2 Abs. 5, Tabelle, "b." / "Anrechenbares Einkommen" | geändert | GS 2020.022 |
+| 10.03.2020 | 01.06.2020 | § 2 Abs. 5, Tabelle, "b." / "" | geändert | GS 2020.022 |
+| 10.03.2020 | 01.06.2020 | § 2 Abs. 5, Tabelle, "" / "" | geändert | GS 2020.022 |
+| 10.03.2020 | 01.06.2020 | § 2 Abs. 5, Tabelle, "c." / "Anrechenbares Einkommen" | geändert | GS 2020.022 |
+| 10.03.2020 | 01.06.2020 | § 2 Abs. 5, Tabelle, "c." / "" | geändert | GS 2020.022 |
+| 10.03.2020 | 01.06.2020 | § 2 Abs. 5, Tabelle, "d." / "Anrechenbares Einkommen" | geändert | GS 2020.022 |
+| 10.03.2020 | 01.06.2020 | § 2 Abs. 5, Tabelle, "d." / "" | geändert | GS 2020.022 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -139,6 +149,16 @@ GS 2016.028
 | § 2 Abs. 4, Bst. d. | 06.12.2016 | 01.01.2017 | geändert | GS 2016.074 |
 | § 2 Abs. 4, Bst. e. | 06.12.2016 | 01.01.2017 | eingefügt | GS 2016.074 |
 | § 2 Abs. 5, Tabelle, "Anrechenbares Einkommen" | 06.12.2016 | 01.01.2017 | umbenannt | GS 2016.074 |
+| § 2 Abs. 5, Tabelle, "a." / "Anrechenbares Einkommen" | 10.03.2020 | 01.06.2020 | geändert | GS 2020.022 |
+| § 2 Abs. 5, Tabelle, "a." / "" | 10.03.2020 | 01.06.2020 | geändert | GS 2020.022 |
+| § 2 Abs. 5, Tabelle, "" / "" | 10.03.2020 | 01.06.2020 | geändert | GS 2020.022 |
+| § 2 Abs. 5, Tabelle, "b." / "Anrechenbares Einkommen" | 10.03.2020 | 01.06.2020 | geändert | GS 2020.022 |
+| § 2 Abs. 5, Tabelle, "b." / "" | 10.03.2020 | 01.06.2020 | geändert | GS 2020.022 |
+| § 2 Abs. 5, Tabelle, "" / "" | 10.03.2020 | 01.06.2020 | geändert | GS 2020.022 |
+| § 2 Abs. 5, Tabelle, "c." / "Anrechenbares Einkommen" | 10.03.2020 | 01.06.2020 | geändert | GS 2020.022 |
+| § 2 Abs. 5, Tabelle, "c." / "" | 10.03.2020 | 01.06.2020 | geändert | GS 2020.022 |
+| § 2 Abs. 5, Tabelle, "d." / "Anrechenbares Einkommen" | 10.03.2020 | 01.06.2020 | geändert | GS 2020.022 |
+| § 2 Abs. 5, Tabelle, "d." / "" | 10.03.2020 | 01.06.2020 | geändert | GS 2020.022 |
 | § 3 Abs. 1 | 28.11.2017 | 01.01.2018 | geändert | GS 2017.068 |
 | § 4 Abs. 1, Tabelle, "a." / "Selbstbehalt Fahrgast" | 28.11.2017 | 01.01.2018 | geändert | GS 2017.068 |
 | § 4 Abs. 1, Tabelle, "b." / "Selbstbehalt Fahrgast" | 28.11.2017 | 01.01.2018 | geändert | GS 2017.068 |
