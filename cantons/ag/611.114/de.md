@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "611.114"
 title: "Verordnung über die Verwendung der Mittel des Swisslos-Sportfonds"
 lang: "de"
-version: "2020-04-20"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/611.114/versions/2842/show_as_json"
+version: "2020-06-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/611.114/versions/2847/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1718"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Verwendung der Mittel des Swisslos-Sportfonds
 
 (Swisslos-Sportfonds-Verordnung, SLSFV)
 
-Vom 20.05.2015 (Stand 20.04.2020)
+Vom 20.05.2015 (Stand 01.06.2020)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -58,7 +58,7 @@ beschliesst:
 
 ###### § 4 Höhe der Beiträge
 
-<sup>1</sup> Die Beiträge betragen 40 % der anrechenbaren Kosten, jedoch höchstens Fr. 250'000.– pro Baute oder Anlage innert fünf Jahren. Aufwendungen, die im Kostenvoranschlag nicht enthalten sind, und Überschreitungen des Kostenvoranschlags von über 15 % können nicht angerechnet werden.
+<sup>1</sup> Die Beiträge betragen maximal 40 % der anrechenbaren Kosten, jedoch höchstens Fr. 200'000.– pro Baute oder Anlage innert fünf Jahren. Aufwendungen, die im Kostenvoranschlag nicht enthalten sind, und Überschreitungen des Kostenvoranschlags von über 15 % können nicht angerechnet werden. \*
 
 <sup>2</sup> An Bauten und Anlagen, die von mindestens überregionalem Interesse sind, können höhere Beiträge gewährt werden. Die Vorgaben gemäss Absatz 1 müssen dabei nicht beachtet werden.
 
@@ -216,17 +216,17 @@ beschliesst:
 
 # 3. Übergangs- und Schlussbestimmungen
 
-###### § 23 Übergangsbestimmung
-
-<sup>1</sup> Die im Zeitpunkt des Inkrafttretens dieser Verordnung hängigen Beitragsgesuche werden vorbehältlich Absatz 2 nach neuem Recht behandelt.
-
-<sup>2</sup> Rechnungen für Sportgeräte und -material, die vor dem 1. August 2011 ausgestellt wurden, können dem BKS innert fünf Jahren seit der Ausstellung eingereicht werden. Rechnungen, die zwischen dem 1. August 2011 und dem 31. Juli 2013 ausgestellt wurden, können bis am 31. Juli 2016 eingereicht werden.
+###### § 23 \* …
 
 ###### § 23a \* Sonderregelung COVID-19
 
 <sup>1</sup> Zur subsidiären Abfederung der durch die Bekämpfung des Coronavirus (COVID-19) entstandenen finanziellen Schäden von natürlichen und juristischen Personen können unter der Voraussetzung von § 1 Abs. 1 Unterstützungsbeiträge geleistet werden.
 
 <sup>2</sup> Dasselbe gilt für Athletinnen und Athleten des Nachwuchsleistungs- und des Spitzensports gemäss § 13 Abs. 1 sowie für regionale und nationale Trainingsstützpunkte im Kanton Aargau gemäss § 13 Abs. 3.
+
+###### § 23b \* Übergangsbestimmung zur Änderung vom 20. Mai 2020
+
+<sup>1</sup> Die im Zeitpunkt des Inkrafttretens der Rechtsänderung hängigen Gesuche werden nach neuem Recht beurteilt.
 
 ###### § 24 Inkrafttreten
 
@@ -252,13 +252,19 @@ Grünenfelder
 |---|---|---|---|---|
 | 20.05.2015 | 01.08.2015 | Erlass | Erstfassung | 2015/3-18 |
 | 15.04.2020 | 20.04.2020 | § 23a | eingefügt | 2020/5-10 |
+| 20.05.2020 | 01.06.2020 | § 4 Abs. 1 | geändert | 2020/8-01 |
+| 20.05.2020 | 01.06.2020 | § 23 | aufgehoben | 2020/8-01 |
+| 20.05.2020 | 01.06.2020 | § 23b | eingefügt | 2020/8-01 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 20.05.2015 | 01.08.2015 | Erstfassung | 2015/3-18 |
+| § 4 Abs. 1 | 20.05.2020 | 01.06.2020 | geändert | 2020/8-01 |
+| § 23 | 20.05.2020 | 01.06.2020 | aufgehoben | 2020/8-01 |
 | § 23a | 15.04.2020 | 20.04.2020 | eingefügt | 2020/5-10 |
+| § 23b | 20.05.2020 | 01.06.2020 | eingefügt | 2020/8-01 |
 
 [^1]: SAR 612.310
 [^2]: SR 415.0
