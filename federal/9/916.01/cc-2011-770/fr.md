@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordonnance du 26 octobre 2011 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2020-05-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20200505/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20200505-fr-pdf-a.pdf"
+version: "2020-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20200601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20200601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 26 octobre 2011 (Etat le 5 mai 2020)
+du 26 octobre 2011 (Etat le 1er juin 2020)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2 et 4, 24, al. 1, 177 et 185, al. 3, de la loi
@@ -7876,41 +7876,41 @@ douane par tarifaire
 
 4.70
 3.70
-6.00 *
-0.60 *
-7.00 *
-7.00 *
-0.60 *
-7.00 *
-7.00 *
-0.70 *
-6.00 *
+6.00
+0.60
+7.00
+7.00
+0.60
+7.00
+7.00
+0.70
+6.00
 0.00
 0.00
 0.70
 0.70
 3.70
 0.00
-0.90 *
-0.90 *
+1.00 *
+1.00 *
 1.00
-2.75 *
+3.20 *
 42.00
 0.00
-10.00 *
-12.00
-12.00
+11.00 *
+14.00 *
+14.00 *
 0.20
-12.00
+14.00 *
 3.00
-0.25 *
+0.30 *
 57.00
-12.00
-20.00 *
+14.00 *
+21.00 *
 16.00
-19.00 *
+20.00 *
 19.00
-17.00 *
+18.00 *
 18.00
 
 0508.0091
@@ -7959,16 +7959,16 @@ douane par tarifaire
 [1]
 
 4.70
-7.00 *
-0.60 *
-6.00 *
-7.00 *
-0.70 *
-6.00 *
-7.00 *
-0.70 *
-7.00 *
-7.00 *
+7.00
+0.60
+6.00
+7.00
+0.70
+6.00
+7.00
+0.70
+7.00
+7.00
 0.00
 0.00
 0.00
@@ -7978,23 +7978,23 @@ douane par tarifaire
 40.00
 55.00
 51.50
-12.00
+14.00 *
 0.00
 43.00
-1.00 *
+1.10 *
 0.00
 0.00
-12.00
+14.00 *
 0.00
 0.10
-12.00
-12.00
-9.00 *
-23.55 *
+14.00 *
+14.00 *
+10.00 *
+23.95 *
 14.00
-17.00 *
+18.00 *
 17.00
-16.00 *
+17.00 *
 20.00
 
 0511.9110
@@ -8043,43 +8043,43 @@ douane par tarifaire
 [1]
 
 0.00
-10.00 *
-6.00 *
+11.00 *
+6.00
+7.00
+0.70
+7.00
+7.00
+0.70
+7.00
+6.00
+0.70
+0.00
+0.00
+0.00
+0.00
+0.00
+14.00 *
+14.00 *
+14.00 *
 7.00 *
-0.70 *
-7.00 *
-7.00 *
-0.70 *
-7.00 *
-6.00 *
-0.70 *
-0.00
-0.00
-0.00
-0.00
-0.00
-12.00
-12.00
-12.00
-6.00 *
-12.00 *
-12.00
-2.50 *
-12.00
-12.00
-12.00
+14.00 *
+14.00 *
+2.75 *
+14.00 *
+14.00 *
+14.00 *
 3.00
 0.00
-12.00
-9.00 *
+14.00 *
+10.00 *
 11.00
-0.25 *
-16.00 *
-1.70
+0.30 *
 17.00 *
+1.70
+18.00 *
 20.00
 16.00
-17.00 *
+18.00 *
 
 0511.9911
 0712.9070
@@ -8127,46 +8127,46 @@ douane par
 [1]
 
 3.70
-10.00 *
-6.00 *
-0.70 *
-7.00 *
-6.00 *
-0.70 *
-7.00 *
-7.00 *
-0.60 *
-7.00 *
+11.00 *
+6.00
+0.70
+7.00
+6.00
+0.70
+7.00
+7.00
+0.60
+7.00
 0.00
 0.00
 0.00
 0.00
 3.70
-9.00 *
-9.00 *
+10.00 *
+10.00 *
 10.00
-0.35
-1.80 *
+0.40 *
+2.10 *
 0.00
-12.00
+14.00 *
 0.00
 0.00
 7.00
 0.10
-12.00
-9.00 *
-0.25 *
+14.00 *
+10.00 *
+0.30 *
 1.10
-16.00 *
+17.00 *
 22.00
-20.00 *
-25.00 *
-0.00
-16.00 *
 21.00 *
+25.50 *
+0.00
+17.00 *
+23.00 *
 
-Nouvelle teneur selon le ch. I de l’O de l’OFAG du 20 avril 2020, en vigueur depuis le
-1er mai 2020 (RO 2020 1355).
+Nouvelle teneur selon le ch. I de l’O de l’OFAG du 18 mai 2020, en vigueur depuis le
+1er juin 2020 (RO 2020 1781).
 
 61
 
@@ -8240,11 +8240,11 @@ douane par tarifaire
 (CHF)
 [1]
 
-23.95 *
+24.55 *
 5.00
-23.95 *
+24.55 *
 2.70
-9.00 *
+9.00
 1.70
 0.00
 3.70
@@ -8356,9 +8356,9 @@ douane par tarifaire
 (CHF)
 [1]
 
-17.00 *
-26.95 *
-20.00 *
+18.00 *
+27.65 *
+22.00 *
 0.00
 0.00
 1.70
@@ -8473,8 +8473,8 @@ douane par tarifaire
 [1]
 
 20.00
-17.00 *
-15.00 *
+18.00 *
+16.00 *
 8.70
 19.70
 1.70
@@ -8691,7 +8691,7 @@ douane par tarifaire
 14.00
 0.00
 0.00
-0.00 *
+0.00
 11.70
 8.70
 0.00
@@ -8739,10 +8739,10 @@ douane par tarifaire
 0.00
 6.00
 0.00
-0.00 *
+0.00
 0.00
 5.00
-161.25 *
+161.35 *
 11.70
 0.00
 
@@ -8784,12 +8784,12 @@ douane par tarifaire
 0.00
 13.00
 0.00
-0.00 *
+0.00
 0.00
 0.00
 2.70
 0.00
-6.65 *
+7.55 *
 17.70
 
 1513.2991
@@ -8834,8 +8834,8 @@ douane par
 0.00
 0.00
 0.00
-6.65 *
-6.65 *
+7.55 *
+7.55 *
 0.00
 
 [1] Les droits de douane peuvent s’écarter du tarif général. Les droits de douane modifiés
@@ -8926,8 +8926,9 @@ Mise à jour par le ch. I de l’O du 20 mai 2015 (RO 2015 1759), le ch. I al. 1
 9 déc. 2016 (RO 2016 4947), le ch II de l’O du 18 oct. 2017 (RO 2017 6107), le ch. I de
 l’O du 18 oct. 2017 (RO 2017 6113), le ch. II de l’O du 31 oct. 2018 (RO 2018 4191) et
 le ch. I des O de l’OFAG du 13 janv. 2020 (RO 2020 175), du 3 fév. 2020
-(RO 2020 483), du 23 mars 2020 (RO 2020 1119), le ch. I 1 de l’O COVID-19 agriculture du 1er avr. 2020, en vigueur du 2 avr. au 31 déc. 2020 (RO 2020 1141) et le ch. I de
-l’O de l’OFAG du 14 avr. 2020, en vigueur depuis le 1er mai 2020 (RO 2020 1319).
+(RO 2020 483), du 23 mars 2020 (RO 2020 1119), le ch. I 1 de l’O COVID-19 agriculture du 1er avr. 2020, en vigueur du 2 avr. au 31 déc. 2020 (RO 2020 1141), le ch. I des O
+de l’OFAG du 14 avr. 2020 (RO 2020 1319) et du 15 mai 2020, en vigueur depuis le
+1er juin 2020 (RO 2020 1779).
 
 O sur les importations agricoles
 
@@ -9105,11 +9106,14 @@ Lait provenant des zones franches
 07.2
 07.3
 07.4
+07.4.1
 07.5
 
 Poudre de lait
 Divers produits laitiers
 Beurre et autres matières grasses du lait
+Augmentation temporaire du contingent tarifaire
+partiel pour 2020: dès le 1 juin et jusqu’au 31 décembre
 «Contingent de fontal»
 
 07.6
@@ -9121,6 +9125,7 @@ Caséine
 300
 210
 100
+1000
 2624
 [4]
 [5]
