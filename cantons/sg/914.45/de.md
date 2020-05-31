@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "914.45"
 title: "Verordnung über die Prüfung und den Fähigkeitsausweis der Grundbuchverwalter"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/914.45/versions/2183/show_as_json"
+version: "2020-06-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/914.45/versions/2945/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15747"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Prüfung und den Fähigkeitsausweis der Grundbuchverwalter
 
-vom 30.03.1976 (Stand 01.01.2017)
+vom 30.03.1976 (Stand 01.06.2020)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 
@@ -38,13 +38,13 @@ als Verordnung:[^2]
 
 <sup>1</sup> Vorbereitung, Durchführung und Bewertung der Prüfung obliegen einer Prüfungskommission.
 
-<sup>2</sup> Die Prüfungskommission besteht aus drei Mitgliedern, nämlich einem vom Kantonsgericht bestimmten Kantonsrichter als Präsident, dem kantonalen Grundbuchinspektor als Vizepräsident und einem weiteren Mitglied. Dieses sowie mindestens zwei Ersatzmitglieder werden vom Regierungsrat gewählt.
+<sup>2</sup> Die Prüfungskommission besteht aus drei Mitgliedern, nämlich einem vom Kantonsgericht bestimmten Kantonsrichter als Präsident, dem Leiter der kantonalen Abteilung Grundbuchaufsicht als Vizepräsident und einem weiteren Mitglied. Dieses sowie mindestens zwei Ersatzmitglieder werden vom Regierungsrat gewählt.\*
 
 ###### Art. 4 Anmeldung und Prüfungsgebühr
 
-<sup>1</sup> Die Durchführung der Prüfung wird im kantonalen Amtsblatt angekündigt. Die Anmeldung ist innert angesetzter Frist unter Beilage der erforderlichen Ausweise beim kantonalen Grundbuchinspektorat einzureichen.
+<sup>1</sup> Die Durchführung der Prüfung wird im kantonalen Amtsblatt angekündigt. Die Anmeldung ist innert angesetzter Frist unter Beilage der erforderlichen Ausweise bei der kantonalen Abteilung Grundbuchaufsicht einzureichen.\*
 
-<sup>2</sup> Vor der Zulassung zur Prüfung ist die Prüfungsgebühr[^4] einzuzahlen. Sie wird bei rechtzeitigem Rückzug der Anmeldung oder bei Nichtzulassung zur schriftlichen oder mündlichen Prüfung teilweise zurückerstattet. Über die Höhe der Rückerstattung entscheidet die Prüfungskommission.
+<sup>2</sup> Vor der Zulassung zur Prüfung ist die Prüfungsgebühr[^4] einzuzahlen. Sie wird bei rechtzeitigem Rückzug der Anmeldung oder bei Nichtzulassung zur schriftlichen oder mündlichen Prüfung teilweise zurückerstattet. Über die Höhe der Rückerstattung entscheidet die Prüfungskommission.\*
 
 ###### Art. 5\* Zulassung zur Prüfung
 
@@ -172,6 +172,9 @@ nGS 46–98
 |---|---|---|---|---|
 | Erlass | Grunderlass | 46–98 | 30.03.1976 | 01.05.1976 |
 | Art. 2 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
+| Art. 3, Abs. 2 | geändert | 2020-017 | 24.03.2020 | 01.06.2020 |
+| Art. 4, Abs. 1 | geändert | 2020-017 | 24.03.2020 | 01.06.2020 |
+| Art. 4, Abs. 2 | geändert | 2020-017 | 24.03.2020 | 01.06.2020 |
 | Art. 5 | geändert | 46–38 | 23.11.2010 | *keine Angabe* |
 | Art. 6 | geändert | 46–38 | 23.11.2010 | *keine Angabe* |
 | Art. 6, Abs. 1 | geändert | 2017-012 | 13.12.2016 | 01.01.2017 |
@@ -213,11 +216,14 @@ nGS 46–98
 | 13.12.2016 | 01.01.2017 | Art. 11b | eingefügt | 2017-012 |
 | 13.12.2016 | 01.01.2017 | Art. 11c | eingefügt | 2017-012 |
 | 13.12.2016 | 01.01.2017 | Art. 12, Abs. 1 | geändert | 2017-012 |
+| 24.03.2020 | 01.06.2020 | Art. 3, Abs. 2 | geändert | 2020-017 |
+| 24.03.2020 | 01.06.2020 | Art. 4, Abs. 1 | geändert | 2020-017 |
+| 24.03.2020 | 01.06.2020 | Art. 4, Abs. 2 | geändert | 2020-017 |
 
 [^1]: sGS 911.1.
 [^2]: In Vollzug ab 1. Mai 1976.
 [^3]: Art. 179 EG zum Schweizerischen Zivilgesetzbuch, sGS 911.1.
-[^4]: Nrn. 27.14.1–3 GebT, sGS 821.5 (Fassung gemäss Art. 17 dieser Verordnung).
+[^4]: Nrn. 22.80.01–03 GebT, sGS 821.5.
 [^5]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^6]: bGS 5, 194, nGS 3, 539, und nGS 5, 332.
 [^7]: bGS 5, 196, und nGS 7, 638.
