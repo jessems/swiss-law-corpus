@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "311.5"
 title: "Verordnung über die Entschädigung der Ärzte für amtliche Verrichtungen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/185292/de"
+version: "2020-06-01"
+source: "https://www.lexfind.ch/tolv/238180/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13955"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 über die Entschädigung der Ärzte für amtliche Verrichtungen
-vom 10. Januar 1989 (Stand 1. Januar 2013)
+vom 10. Januar 1989 (Stand 1. Juni 2020)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 erlassen
@@ -31,11 +31,11 @@ Geltungsbereich
 
 Für amtliche Verrichtungen werden nach dieser Verordnung entschädigt:
 a) Amtsärzte;6
-b) Ärzte mit einer Bewilligung zur selbständigen Berufsausübung; 7
+b) Ärzte mit einer Bewilligung zur selbständigen Berufsausübung;7
 c) Spitalverbunde und psychiatrische Kliniken.
 1
 
-Die Entschädigung der Schulärzte und des Instituts für Rechtsmedizin am Kantonsspital St.Gallen richtet sich nach besonderen Vorschriften. 8
+Die Entschädigung der Schulärzte und des Instituts für Rechtsmedizin am Kantonsspital St.Gallen richtet sich nach besonderen Vorschriften.8
 2
 
 Art. 2*
@@ -140,17 +140,18 @@ Taggeld
 
 Für die Teilnahme an behördlich angeordneten Veranstaltungen wie Sitzungen,
 Konferenzen, Kursen, einschliesslich Hin- und Rückreise, wird ein Taggeld von
-Fr. 140.– ausgerichtet.
+Fr. 250.– ausgerichtet.*
 1
 
 Es werden vergütet:
-a) ein volles Taggeld, wenn der Zeitaufwand wenigstens fünf Stunden beträgt;
-b) ein halbes Taggeld, wenn der Zeitaufwand zwei bis fünf Stunden beträgt;
-c) ein Viertel des Taggeldes, wenn der Zeitaufwand weniger als zwei Stunden beträgt.
+a)* ein Viertel eines Taggelds für bis zu zwei Stunden;
+b)* ein halbes Taggeld für mehr als zwei bis zu vier Stunden;
+c)* ein volles Taggeld für mehr als vier bis zu sechs Stunden;
+d)* anderthalb Taggelder für mehr als sechs Stunden.
 2
 
 Die Entschädigung für Reise, Unterkunft und Verpflegung richtet sich nach der
-Verordnung über die Vergütungen an Kommissionen und Experten der staatlichen Verwaltung12. Kursgelder übernimmt der Staat.
+Verordnung über die Vergütungen an Mitglieder von Kommissionen sowie Expertinnen und Experten der kantonalen Verwaltung (Vergütungsverordnung KomEx) vom 12. Mai 202012. Kursgelder übernimmt der Staat.*
 3
 
 Art. 9
@@ -205,6 +206,12 @@ Art. 4
 Art. 5
 Art. 6
 Art. 7
+Art. 8, Abs. 1
+Art. 8, Abs. 2, a)
+Art. 8, Abs. 2, b)
+Art. 8, Abs. 2, c)
+Art. 8, Abs. 2, d)
+Art. 8, Abs. 3
 Art. 9, Abs. 2
 Art. 10
 
@@ -218,6 +225,12 @@ geändert
 geändert
 geändert
 aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
 aufgehoben
 aufgehoben
 
@@ -231,6 +244,12 @@ nGS-Fundstelle
 43–97
 43–97
 38–98
+2020-032
+2020-032
+2020-032
+2020-032
+2020-032
+2020-032
 30–9
 38–98
 
@@ -244,6 +263,12 @@ Erlassdatum
 29.04.2008
 29.04.2008
 30.09.2003
+12.05.2020
+12.05.2020
+12.05.2020
+12.05.2020
+12.05.2020
+12.05.2020
 10.01.1995
 30.09.2003
 
@@ -257,6 +282,12 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
 keine Angabe
 keine Angabe
 
@@ -272,6 +303,12 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
 
 nGS-Fundstelle
 24–8
@@ -285,6 +322,12 @@ nGS-Fundstelle
 43–97
 43–97
 48–47
+2020-032
+2020-032
+2020-032
+2020-032
+2020-032
+2020-032
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -299,6 +342,12 @@ Erlassdatum
 29.04.2008
 29.04.2008
 11.12.2012
+12.05.2020
+12.05.2020
+12.05.2020
+12.05.2020
+12.05.2020
+12.05.2020
 
 4
 
@@ -314,6 +363,12 @@ keine Angabe
 keine Angabe
 keine Angabe
 01.01.2013
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
 
 Bestimmung
 Erlass
@@ -327,3 +382,9 @@ Art. 4
 Art. 5
 Art. 6
 Art. 2
+Art. 8, Abs. 1
+Art. 8, Abs. 2, a)
+Art. 8, Abs. 2, b)
+Art. 8, Abs. 2, c)
+Art. 8, Abs. 2, d)
+Art. 8, Abs. 3
