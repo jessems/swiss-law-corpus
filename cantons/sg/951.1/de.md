@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "951.1"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/74073/de"
+version: "2020-06-01"
+source: "https://www.lexfind.ch/tolv/208615/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14652"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Gesetz
 über die Verwaltungsrechtspflege
-vom 16. Mai 1965 (Stand 1. Januar 2020)
+vom 16. Mai 1965 (Stand 1. Juni 2020)
 
 Der Grosse Rat des Kantons St.Gallen
 hat von der Botschaft des Regierungsrats vom 26. April 19631 Kenntnis genommen und
@@ -981,7 +981,7 @@ Sofern nicht der Weiterzug an die Verwaltungsrekurskommission, an das Versicheru
 a)* Verfügungen und Entscheide der obersten Verwaltungsbehörde einer öffentlich-rechtlichen Körperschaft oder einer selbständigen öffentlich-rechtlichen
 Anstalt, ausgenommen des Verwaltungsrates der Gebäudeversicherung und
 des Kooperationsgremiums der E-Government St.Gallen (eGovSG);
-b)* Verfügungen und Entscheide der Verwaltungsbehörden des Staates, ausgenommen des Erziehungsrates, des Universitätsrates, des Rates der Pädagogischen Hochschule St.Gallen und des Gesundheitsrates.
+b)* Verfügungen und Entscheide der Verwaltungsbehörden des Staates, ausgenommen des Bildungsrates, des Universitätsrates, des Rates der Pädagogischen Hochschule St.Gallen und des Gesundheitsrates.
 1
 
 Der Vorsteher des zuständigen Departementes:*
@@ -1264,9 +1264,11 @@ Art. 59bis*
 
 b) gegen Verwaltungsbehörden
 
-Sofern kein ordentliches Rechtsmittel an eine Verwaltungsbehörde oder eine verwaltungsunabhängige Kommission des Bundes oder an das Bundesverwaltungsgericht offensteht, beurteilt das Verwaltungsgericht Beschwerden gegen Verfügungen und Entscheide der Regierung, der Departemente, der Rekursstellen Volksschule, des Erziehungsrates, des Universitätsrates, des Rates der Pädagogischen
+Sofern kein ordentliches Rechtsmittel an eine Verwaltungsbehörde oder eine verwaltungsunabhängige Kommission des Bundes oder an das Bundesverwaltungsgericht offensteht, beurteilt das Verwaltungsgericht Beschwerden gegen Verfügungen und Entscheide der Regierung, der Departemente, der Rekursstellen Volksschule, des Bildungsrates, des Universitätsrates, des Rates der Pädagogischen
 Hochschule St.Gallen, der Organe der Ost – Ostschweizer Fachhochschule, des
-Verwaltungsrates der Gebäudeversicherung, des Kooperationsgremiums der EGovernment St.Gallen (eGovSG) und des Gesundheitsrates sowie der obersten Behörden der als öffentlich-rechtliche Körperschaft anerkannten Religionsgemeinschaften.*
+Verwaltungsrates der Gebäudeversicherung, des Kooperationsgremiums der
+E-Government St.Gallen (eGovSG) und des Gesundheitsrates sowie der obersten
+Behörden der als öffentlich-rechtliche Körperschaft anerkannten Religionsgemeinschaften.*
 1
 
 Die Beschwerde ist unzulässig:
@@ -2765,6 +2767,7 @@ keine Angabe
 951.1
 Bestimmung
 Art. 43bis, Abs. 1, b)
+Art. 43bis, Abs. 1, b)
 Art. 43bis, Abs. 2
 Art. 43bis, Abs. 3
 Art. 43ter
@@ -2790,6 +2793,7 @@ Art. 59bis, Abs. 1
 Art. 59bis, Abs. 1
 Art. 59bis, Abs. 1
 Art. 59bis, Abs. 1
+Art. 59bis, Abs. 1
 Art. 59bis, Abs. 2, a), 3.
 Art. 59bis, Abs. 2, a), 3bis.
 Art. 59bis, Abs. 2, a), 4.
@@ -2805,10 +2809,9 @@ Art. 60, Abs. 1, b)
 Art. 60bis
 Art. 60bis
 Art. 60bis, Abs. 1
-Art. 61, Abs. 1
-Art. 64
 
 Änderungstyp
+geändert
 geändert
 eingefügt
 eingefügt
@@ -2825,6 +2828,7 @@ eingefügt
 geändert
 geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -2850,11 +2854,10 @@ eingefügt
 geändert
 eingefügt
 geändert
-geändert
-geändert
 
 nGS-Fundstelle
 2016-053
+2019-045
 2017-032
 2017-032
 31–27
@@ -2878,6 +2881,7 @@ nGS-Fundstelle
 47–85
 2016-053
 2018-062
+2019-045
 2019-003
 2019-069
 2016-053
@@ -2892,6 +2896,7 @@ nGS-Fundstelle
 
 Erlassdatum
 04.08.2015
+14.08.2018
 31.01.2017
 31.01.2017
 09.11.1995
@@ -2915,6 +2920,7 @@ Erlassdatum
 26.06.2012
 04.08.2015
 14.08.2018
+14.08.2018
 20.11.2018
 17.11.2019
 04.08.2015
@@ -2929,6 +2935,7 @@ Erlassdatum
 
 Vollzugsbeginn
 01.06.2016
+01.06.2020
 01.06.2017
 01.06.2017
 keine Angabe
@@ -2952,6 +2959,7 @@ keine Angabe
 01.09.2012
 01.06.2016
 01.01.2019
+01.06.2020
 01.01.2019
 01.01.2020
 01.06.2016
@@ -2970,8 +2978,6 @@ keine Angabe
 31–27
 35–35
 31–27
-31–27
-45–99
 
 31.01.2017
 31.01.2017
@@ -2979,14 +2985,10 @@ keine Angabe
 09.11.1995
 26.05.2000
 09.11.1995
-09.11.1995
-15.06.2010
 
 01.06.2017
 01.06.2017
 01.06.2017
-keine Angabe
-keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -2995,6 +2997,8 @@ keine Angabe
 
 951.1
 Bestimmung
+Art. 61, Abs. 1
+Art. 64
 Art. 65
 Art. 69
 Art. 70
@@ -3036,22 +3040,22 @@ Art. 87
 Art. 89
 Art. 89, Abs. 1, c)
 Art. 89, Abs. 1, cbis)
-Art. 89, Abs. 1, d)
-Art. 89, Abs. 2
 
 42
 
 Änderungstyp
 geändert
-aufgehoben
-aufgehoben
 geändert
-eingefügt
-aufgehoben
+geändert
 aufgehoben
 aufgehoben
 geändert
 eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+eingefügt
 geändert
 eingefügt
 eingefügt
@@ -3083,10 +3087,10 @@ geändert
 geändert
 geändert
 eingefügt
-aufgehoben
-geändert
 
 nGS-Fundstelle
+31–27
+45–99
 47–31
 42–55
 29–44
@@ -3128,10 +3132,10 @@ nGS-Fundstelle
 45–99
 2017-032
 2019-043
-2017-032
-2017-032
 
 Erlassdatum
+09.11.1995
+15.06.2010
 25.01.2011
 23.01.2007
 11.11.1993
@@ -3173,10 +3177,10 @@ Erlassdatum
 15.06.2010
 31.01.2017
 25.06.2019
-31.01.2017
-31.01.2017
 
 Vollzugsbeginn
+keine Angabe
+keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -3218,11 +3222,11 @@ keine Angabe
 keine Angabe
 01.06.2017
 25.06.2019
-01.06.2017
-01.06.2017
 
 951.1
 Bestimmung
+Art. 89, Abs. 1, d)
+Art. 89, Abs. 2
 Art. 89, Abs. 2, a)
 Art. 89, Abs. 2, b)
 Art. 89, Abs. 2, b)
@@ -3258,6 +3262,8 @@ Art. 133, Abs. 3
 Art. 134, Abs. 1
 
 Änderungstyp
+aufgehoben
+geändert
 eingefügt
 eingefügt
 geändert
@@ -3295,6 +3301,8 @@ geändert
 nGS-Fundstelle
 2017-032
 2017-032
+2017-032
+2017-032
 2019-043
 31–27
 45–99
@@ -3330,6 +3338,8 @@ nGS-Fundstelle
 Erlassdatum
 31.01.2017
 31.01.2017
+31.01.2017
+31.01.2017
 25.06.2019
 09.11.1995
 15.06.2010
@@ -3363,6 +3373,8 @@ Erlassdatum
 09.11.1995
 
 Vollzugsbeginn
+01.06.2017
+01.06.2017
 01.06.2017
 01.06.2017
 25.06.2019
@@ -3402,16 +3414,12 @@ Grunderlass
 aufgehoben
 aufgehoben
 aufgehoben
-aufgehoben
-geändert
 
 nGS-Fundstelle
 3, 477
 23–24
 4, 421
 5, 511
-7, 559
-19–91
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -3419,13 +3427,9 @@ Erlassdatum
 20.03.1966
 16.10.1966
 18.06.1968
-25.04.1971
-31.05.1984
 
 Vollzugsbeginn
 01.07.1966
-keine Angabe
-keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -3435,13 +3439,13 @@ Erlass
 Art. 115
 Art. 113
 Art. 126
-Art. 110
-Art. 3, Abs. 2
 
 43
 
 951.1
 Erlassdatum
+25.04.1971
+31.05.1984
 31.05.1984
 31.05.1984
 12.06.1988
@@ -3477,8 +3481,6 @@ Erlassdatum
 26.05.2000
 26.05.2000
 15.06.2000
-23.01.2007
-23.01.2007
 23.01.2007
 23.01.2007
 23.01.2007
@@ -3534,6 +3536,8 @@ keine Angabe
 keine Angabe
 
 Bestimmung
+Art. 110
+Art. 3, Abs. 2
 Art. 98bis
 Art. 133, Abs. 3
 Art. 96bis
@@ -3575,19 +3579,19 @@ Art. 26
 Art. 40
 Art. 42
 Art. 43
-Art. 43bis
-Art. 49
 
 Änderungstyp
-eingefügt
-eingefügt
-eingefügt
-geändert
-aufgehoben
 aufgehoben
 geändert
 eingefügt
 eingefügt
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -3618,12 +3622,12 @@ geändert
 geändert
 geändert
 geändert
-geändert
-aufgehoben
 geändert
 aufgehoben
 
 nGS-Fundstelle
+7, 559
+19–91
 19–91
 19–91
 23–81
@@ -3665,11 +3669,11 @@ nGS-Fundstelle
 42–55
 42–55
 42–55
-42–55
-42–55
 
 951.1
 Erlassdatum
+23.01.2007
+23.01.2007
 23.01.2007
 23.01.2007
 23.01.2007
@@ -3711,10 +3715,10 @@ Erlassdatum
 15.06.2010
 15.06.2010
 15.06.2010
-15.06.2010
-15.06.2010
 
 Vollzugsbeginn
+keine Angabe
+keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -3756,10 +3760,10 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
-keine Angabe
-keine Angabe
 
 Bestimmung
+Art. 43bis
+Art. 49
 Art. 51
 Art. 51bis
 Art. 53
@@ -3801,11 +3805,11 @@ Art. 56
 Art. 64
 Art. 74
 Art. 87
-Art. 89
-Art. 93
 
 Änderungstyp
 geändert
+aufgehoben
+geändert
 eingefügt
 geändert
 geändert
@@ -3842,8 +3846,6 @@ eingefügt
 aufgehoben
 geändert
 eingefügt
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -3856,14 +3858,14 @@ nGS-Fundstelle
 42–55
 42–55
 42–55
+42–55
+42–55
 42–99
 44–52
 44–52
 44–52
 44–102
 44–102
-45–99
-45–99
 45–99
 45–99
 45–99
@@ -3907,6 +3909,8 @@ Erlassdatum
 15.06.2010
 15.06.2010
 15.06.2010
+15.06.2010
+15.06.2010
 25.01.2011
 25.01.2011
 25.01.2011
@@ -3939,12 +3943,12 @@ Erlassdatum
 04.08.2015
 04.08.2015
 31.01.2017
-31.01.2017
-31.01.2017
 
 46
 
 Vollzugsbeginn
+keine Angabe
+keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -3986,10 +3990,10 @@ keine Angabe
 01.06.2016
 01.06.2016
 01.06.2017
-01.06.2017
-01.06.2017
 
 Bestimmung
+Art. 89
+Art. 93
 Art. 93ter
 Art. 93quater
 Art. 93quinquies
@@ -4031,11 +4035,11 @@ Art. 59bis, Abs. 2, a), 3bis.
 Art. 59bis, Abs. 2, a), 4.
 Art. 59bis, Abs. 2, b), 4.
 Art. 7, Abs. 1
-Art. 7, Abs. 1, bbis)
-Art. 7, Abs. 2
 
 Änderungstyp
 geändert
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -4076,10 +4080,10 @@ aufgehoben
 geändert
 aufgehoben
 geändert
-eingefügt
-aufgehoben
 
 nGS-Fundstelle
+45–99
+45–99
 45–99
 45–99
 45–99
@@ -4121,11 +4125,11 @@ nGS-Fundstelle
 2016-053
 2016-053
 2017-032
-2017-032
-2017-032
 
 951.1
 Erlassdatum
+31.01.2017
+31.01.2017
 31.01.2017
 31.01.2017
 31.01.2017
@@ -4148,8 +4152,12 @@ Vollzugsbeginn
 01.06.2017
 01.06.2017
 01.06.2017
+01.06.2017
+01.06.2017
 
 Bestimmung
+Art. 7, Abs. 1, bbis)
+Art. 7, Abs. 2
 Art. 7bis, Abs. 1, b)
 Art. 7bis, Abs. 3
 Art. 27, Abs. 2
@@ -4230,11 +4238,7 @@ Art. 60
 31.01.2017
 31.01.2017
 31.01.2017
-31.01.2017
-31.01.2017
 
-01.06.2017
-01.06.2017
 01.06.2017
 01.06.2017
 01.06.2017
@@ -4260,10 +4264,10 @@ Art. 78
 Art. 79, Abs. 1
 Art. 79, Abs. 2
 Art. 89, Abs. 1, c)
-Art. 89, Abs. 1, d)
-Art. 89, Abs. 2
 
 Änderungstyp
+eingefügt
+aufgehoben
 geändert
 eingefügt
 eingefügt
@@ -4301,8 +4305,6 @@ aufgehoben
 aufgehoben
 aufgehoben
 geändert
-geändert
-aufgehoben
 geändert
 
 nGS-Fundstelle
@@ -4356,9 +4358,13 @@ Erlassdatum
 31.01.2017
 31.01.2017
 31.01.2017
+31.01.2017
+31.01.2017
 25.04.2017
 25.04.2017
 27.06.2017
+14.08.2018
+14.08.2018
 14.08.2018
 14.08.2018
 14.08.2018
@@ -4385,11 +4391,15 @@ Vollzugsbeginn
 01.06.2017
 01.06.2017
 01.06.2017
+01.06.2017
+01.06.2017
 01.01.2018
 01.01.2018
 01.01.2018
 01.01.2019
 01.01.2019
+01.06.2020
+01.06.2020
 01.01.2019
 01.01.2019
 01.01.2019
@@ -4407,6 +4417,8 @@ Vollzugsbeginn
 01.01.2020
 
 Bestimmung
+Art. 89, Abs. 1, d)
+Art. 89, Abs. 2
 Art. 89, Abs. 2, a)
 Art. 89, Abs. 2, b)
 Art. 95, Abs. 2
@@ -4417,6 +4429,8 @@ Art. 42, Abs. 1, ater)
 Art. 42, Abs. 1, c)
 Art. 1, Abs. 1, a)
 Art. 1, Abs. 1, abis)
+Art. 43bis, Abs. 1, b)
+Art. 59bis, Abs. 1
 Art. 59bis, Abs. 1
 Art. 59bis, Abs. 2, b)
 Art. 59bis, Abs. 2, b), 1.
@@ -4434,6 +4448,8 @@ Art. 59bis, Abs. 1
 Art. 79quater
 
 Änderungstyp
+aufgehoben
+geändert
 eingefügt
 eingefügt
 geändert
@@ -4444,6 +4460,8 @@ geändert
 aufgehoben
 geändert
 eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -4466,11 +4484,15 @@ nGS-Fundstelle
 2017-032
 2017-032
 2017-032
+2017-032
+2017-032
 2017-064
 2017-064
 2017-063
 2018-062
 2018-062
+2019-045
+2019-045
 2018-062
 2018-062
 2018-062
