@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "512.11"
 title: "Verordnung zur eidgenössischen Entsendegesetzgebung"
 lang: "de"
-version: "2016-06-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/512.11/versions/2112/show_as_json"
+version: "2020-06-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/512.11/versions/2957/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15020"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zur eidgenössischen Entsendegesetzgebung
 
-vom 16.12.2003 (Stand 01.06.2016)
+vom 16.12.2003 (Stand 01.06.2020)
 
 Die Regierung des Kantons St.Gallen
 
@@ -67,7 +67,7 @@ als Verordnung:[^3]
 
 ###### Art. 8 Entschädigung
 
-<sup>1</sup> Die Entschädigung der Mitglieder der tripartiten Kommission richtet sich nach der Verordnung über die Vergütungen an Kommissionen und Experten der staatlichen Verwaltung vom 10. Februar 1970.[^8]
+<sup>1</sup> Die Entschädigung der Mitglieder der tripartiten Kommission richtet sich nach der Verordnung über die Vergütungen an Mitglieder von Kommissionen sowie Expertinnen und Experten der kantonalen Verwaltung (Vergütungsverordnung KomEx) vom 12. Mai 2020[^8].\*
 
 ###### Art. 9 [^9]
 
@@ -93,6 +93,7 @@ nGS 39–21
 | Art. 6 | geändert | 43–153 | 07.10.2008 | *keine Angabe* |
 | Art. 6, Abs. 1 | geändert | 48–60 | 22.01.2013 | 01.01.2013 |
 | Art. 7 | geändert | 48–60 | 22.01.2013 | 01.01.2013 |
+| Art. 8, Abs. 1 | geändert | 2020-032 | 12.05.2020 | 01.06.2020 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -106,6 +107,7 @@ nGS 39–21
 | 22.01.2013 | 01.01.2013 | Art. 7 | geändert | 48–60 |
 | 03.05.2016 | 01.06.2016 | Art. 1, Abs. 1 | geändert | 2016-067 |
 | 03.05.2016 | 01.06.2016 | Art. 3, Abs. 2 | geändert | 2016-067 |
+| 12.05.2020 | 01.06.2020 | Art. 8, Abs. 1 | geändert | 2020-032 |
 
 [^1]: SR 823.20 und 823.201.
 [^2]: BG vom 30. März 1911 betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht), SR 220.
