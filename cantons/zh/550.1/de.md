@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "550.1"
 title: "Polizeigesetz"
 lang: "de"
-version: "2019-01-01"
-source: "https://zh.odat.ch/cc/550.1-103.html"
+version: "2020-06-01"
+source: "https://zh.odat.ch/cc/550.1-109.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23646"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -531,11 +531,11 @@ Die Polizei ist befugt, im öffentlichen Interesse und im Rahmen ihrer Zuständi
 
 <sup>1</sup> Die Polizei ist befugt, zur Erfüllung ihrer Aufgaben und zur Führung ihrer Geschäftskontrolle Daten zu bearbeiten und dazu geeignete Datenbearbeitungssysteme zu betreiben.
 
-<sup>2</sup> Die Polizei kann Personendaten, einschliesslich besonderer Personendaten, und Persönlichkeitsprofile bearbeiten, soweit es zur Erfüllung der ihr gesetzlich übertragenen Aufgaben unentbehrlich ist.
+<sup>2</sup> Die Polizei kann Personendaten, einschliesslich besonderer Personendaten, und Persönlichkeitsprofile bearbeiten sowie Profiling vornehmen, soweit es zur Erfüllung der ihr gesetzlich übertragenen Aufgaben unentbehrlich ist.[^22]
 
 <sup>3</sup> Die Kantonspolizei und die kommunalen Polizeien gewähren einander Zugriff auf ihre Datenbestände, soweit dies zur Erfüllung der polizeilichen Aufgaben notwendig ist.
 
-<sup>4</sup> Die Polizei kann Personendaten, einschliesslich besonderer Personendaten, anderen öffentlichen Organen sowie den Organen anderer Kantone oder des Bundes und Dritten unter den Voraussetzungen von §§ 16 und 17 IDG bekannt geben.
+<sup>4</sup> Die Polizei kann Personendaten, einschliesslich besonderer Personendaten, anderen öffentlichen Organen sowie den Organen anderer Kantone oder des Bundes und Dritten von Amtes wegen oder auf Ersuchen im Einzelfall unter den Voraussetzungen von §§ 16 und 17 IDG[^21] bekannt geben.[^22]
 
 <sup>5</sup> Öffentliche Organe geben der Polizei Personendaten, einschliesslich besonderer Personendaten, im Rahmen ihrer Verpflichtungen zur Leistung von Amts- und Rechtshilfe sowie überdies unter den Voraussetzungen von §§ 16 und 17 IDG bekannt.
 
@@ -573,9 +573,21 @@ Ergreift die Polizei technische Überwachungsmassnahmen, trifft sie Vorkehrungen
 
 ###### § 54b[^8] ViCLAS-Datenbank
 
-<sup>1</sup> Die Polizei meldet der für den Justizvollzug zuständigen Direktion Personen, deren Ermittlungsdaten gemäss Art. 4 der Interkantonalen Vereinbarung über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten vom 2. April 2009 (ViCLAS-Konkordat)[^22] in die ViCLAS-Datenbank aufgenommen werden.
+<sup>1</sup> Die Polizei meldet der für den Justizvollzug zuständigen Direktion Personen, deren Ermittlungsdaten gemäss Art. 4 der Interkantonalen Vereinbarung über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten vom 2. April 2009 (ViCLAS-Konkordat)[^23] in die ViCLAS-Datenbank aufgenommen werden.
 
 <sup>2</sup> Diese Direktion teilt der Polizei den Vollzug von Freiheitsstrafen oder stationären Massnahmen gegenüber solchen Personen innert 14 Tagen nach Antritt der Freiheitsstrafe oder Beginn der Massnahme mit.
+
+###### § 54c[^24] Datenschutzberatung
+
+<sup>1</sup> Die Polizeien bezeichnen je eine für die Datenschutzberatung zuständige Person.
+
+<sup>2</sup> Diese hat folgende Aufgaben:
+
+- a. Sie berät und unterstützt die Polizeien bei der Bearbeitung von Personendaten.
+- b. Sie nimmt Datenschutz-Folgenabschätzungen gemäss § 10 Abs. 1 IDG[^21] vor.
+- c. Sie ist Ansprechperson der oder des Beauftragten für den Datenschutz und arbeitet mit dieser oder diesem zusammen.
+
+<sup>3</sup> Die für die Datenschutzberatung zuständige Person einer Polizei kann diese Aufgabe für mehrere Polizeien erfüllen. Die beteiligten Polizeien regeln die Einzelheiten.
 
 # 8. Abschnitt: Haftung und Kostenersatz
 
@@ -616,9 +628,9 @@ Fallen bei Sicherstellung, Fernhaltung, Wegschaffung, Aufbewahrung, Vorkehrungen
 - a. am Tier, am Fahrzeug oder am sonstigen Gegenstand berechtigt ist oder
 - b. die polizeiliche Massnahme verursacht hat.
 
-# 9. Abschnitt: Private Sicherheitsdienstleistungen[^23]
+# 9. Abschnitt: Private Sicherheitsdienstleistungen[^25]
 
-###### § 59a[^23] Begriff
+###### § 59a[^25] Begriff
 
 <sup>1</sup> Sicherheitsdienstleistungen umfassen die Tätigkeiten von Kontroll- und Aufsichtsdiensten, insbesondere
 
@@ -629,13 +641,13 @@ Fallen bei Sicherstellung, Fernhaltung, Wegschaffung, Aufbewahrung, Vorkehrungen
 
 <sup>2</sup> Nicht darunter fallen Kontroll-, Aufsichts- und Verkehrsdienste von untergeordneter Bedeutung, namentlich Ticketkontrollen, Kassadienste, Besucherleitdienste und Besucherbetreuungsdienste.
 
-###### § 59b[^24] Bewilligungspflicht
+###### § 59b[^26] Bewilligungspflicht
 
 <sup>1</sup> Natürliche und juristische Personen, die gewerbsmässig Sicherheitsdienstleistungen erbringen (Sicherheitsunternehmen), benötigen eine Betriebsbewilligung des Kantons.
 
 <sup>2</sup> Sicherheitsunternehmen, die über eine Bewilligung eines anderen Kantons verfügen, sind von der Bewilligungspflicht ausgenommen.
 
-###### § 59c[^23] Bewilligungsvoraussetzungen
+###### § 59c[^25] Bewilligungsvoraussetzungen
 
 <sup>1</sup> Sicherheitsunternehmen wird die Bewilligung erteilt, wenn die gesuchstellende bzw. bei juristischen Personen die geschäftsführende Person nachweist, dass
 
@@ -652,7 +664,7 @@ Fallen bei Sicherstellung, Fernhaltung, Wegschaffung, Aufbewahrung, Vorkehrungen
 
 <sup>4</sup> Für die Behandlung der Bewilligungsgesuche sind kostendeckende Gebühren zu entrichten.
 
-###### § 59d[^23] Angestellte von Sicherheitsunternehmen
+###### § 59d[^25] Angestellte von Sicherheitsunternehmen
 
 Sicherheitsunternehmen dürfen für das Erbringen von Sicherheitsdienstleistungen nur Personen anstellen, die folgende Voraussetzungen erfüllen:
 
@@ -660,11 +672,11 @@ Sicherheitsunternehmen dürfen für das Erbringen von Sicherheitsdienstleistunge
 - b. Sie sind handlungsfähig.
 - c. Es erscheint keine Verurteilung wegen eines Verbrechens oder Vergehens in ihrem Strafregisterauszug für Privatpersonen.
 
-###### § 59e[^23] Aus- und Weiterbildung
+###### § 59e[^25] Aus- und Weiterbildung
 
 Die Sicherheitsunternehmen stellen sicher, dass die für sie tätigen Personen, die Sicherheitsdienstleistungen erbringen, über eine den Aufgaben entsprechende praktische und theoretische Ausbildung verfügen und sich regelmässig weiterbilden.
 
-###### § 59f[^23] Verhaltenspflichten der Sicherheitsunternehmen und ihrer Angestellten
+###### § 59f[^25] Verhaltenspflichten der Sicherheitsunternehmen und ihrer Angestellten
 
 Sicherheitsunternehmen und ihre Angestellten sind verpflichtet,
 
@@ -672,7 +684,7 @@ Sicherheitsunternehmen und ihre Angestellten sind verpflichtet,
 - b. über ihre Wahrnehmungen aus dem Bereich der Tätigkeit der Polizei Stillschweigen zu bewahren,
 - c. alles zu unterlassen, was zu ihrer Verwechslung mit Polizeiorganen führen oder die Erfüllung der Aufgabe der Polizei beeinträchtigen könnte.
 
-###### § 59g[^23] Sanktionen
+###### § 59g[^25] Sanktionen
 
 <sup>1</sup> Die Bewilligung wird befristet oder definitiv entzogen, wenn
 
@@ -687,11 +699,11 @@ Sicherheitsunternehmen und ihre Angestellten sind verpflichtet,
 
 <sup>3</sup> Erscheint ein Entzug gemäss Abs. 1 oder ein Berufsverbot gemäss Abs. 2 nicht als angemessen, kann eine Verwarnung ausgesprochen werden.
 
-###### § 59h[^23] Meldepflicht
+###### § 59h[^25] Meldepflicht
 
 Gerichts- und Verwaltungsbehörden melden der Bewilligungsbehörde Umstände, die zum Entzug der Bewilligung oder zu einem Berufsverbot führen können.
 
-###### § 59i[^23] Datenbearbeitung durch die Bewilligungsbehörde
+###### § 59i[^25] Datenbearbeitung durch die Bewilligungsbehörde
 
 <sup>1</sup> Die Bewilligungsbehörde ist befugt, zur Erfüllung ihrer Aufgaben Personendaten, einschliesslich besonderer Personendaten, zu bearbeiten.
 
@@ -699,7 +711,7 @@ Gerichts- und Verwaltungsbehörden melden der Bewilligungsbehörde Umstände, di
 
 <sup>3</sup> Sie kann den Sicherheitsunternehmen auf Ersuchen Auskunft erteilen, ob über die Person, die das Unternehmen anzustellen gedenkt, ein Berufsverbot verfügt wurde.
 
-###### § 59j[^23] Strafbestimmungen
+###### § 59j[^25] Strafbestimmungen
 
 <sup>1</sup> Mit Busse wird bestraft, wer
 
@@ -725,13 +737,13 @@ Gerichts- und Verwaltungsbehörden melden der Bewilligungsbehörde Umstände, di
 
 Die nachstehenden Gesetze werden wie folgt geändert:
 
-- a. Das Gesetz über die Haftung des Staates und der Gemeinden sowie ihrer Behörden und Beamten vom 14. September 1969[^19]: . . .[^25]
-- b. Das Polizeiorganisationsgesetz vom 29. November 2004[^14]: . . .[^25]
+- a. Das Gesetz über die Haftung des Staates und der Gemeinden sowie ihrer Behörden und Beamten vom 14. September 1969[^19]: . . .[^27]
+- b. Das Polizeiorganisationsgesetz vom 29. November 2004[^14]: . . .[^27]
 - c. Die
 
 # Strafprozessordnung
 
-vom 4. Mai 1919[^26]: . . .[^25]
+vom 4. Mai 1919[^28]: . . .[^27]
 
 [^1]: OS 64, 324.
 [^2]: Inkrafttreten: 1. Juli 2009.
@@ -754,8 +766,10 @@ vom 4. Mai 1919[^26]: . . .[^25]
 [^19]: LS 170.1; heute: Haftungsgesetz.
 [^20]: Aufgehoben durch G über die Anforderungen an private Sicherheitsdienstleistungen vom 4. April 2016 (OS 72, 141; ABl 2015-11-13). In Kraft seit 1. Januar 2018.
 [^21]: LS 170.4.
-[^22]: LS 551.104.
-[^23]: Eingefügt durch G über die Anforderungen an private Sicherheitsdienstleistungen vom 4. April 2016 (OS 72, 141; ABl 2015-11-13). In Kraft seit 1. Januar 2018.
-[^24]: Eingefügt durch G über die Anforderungen an private Sicherheitsdienstleistungen vom 4. April 2016 (OS 72, 141; ABl 2015-11-13). In Kraft seit 1. Januar 2019.
-[^25]: Text siehe OS 64, 324.
-[^26]: Aufgehoben.
+[^22]: Fassung gemäss G über die Information und den Datenschutz vom 25. November 2019 (OS 75, 263; ABl 2018-07-13). In Kraft seit 1. Juni 2020.
+[^23]: LS 551.104.
+[^24]: Eingefügt durch G über die Information und den Datenschutz vom 25. November 2019 (OS 75, 263; ABl 2018-07-13). In Kraft seit 1. Juni 2020.
+[^25]: Eingefügt durch G über die Anforderungen an private Sicherheitsdienstleistungen vom 4. April 2016 (OS 72, 141; ABl 2015-11-13). In Kraft seit 1. Januar 2018.
+[^26]: Eingefügt durch G über die Anforderungen an private Sicherheitsdienstleistungen vom 4. April 2016 (OS 72, 141; ABl 2015-11-13). In Kraft seit 1. Januar 2019.
+[^27]: Text siehe OS 64, 324.
+[^28]: Aufgehoben.
