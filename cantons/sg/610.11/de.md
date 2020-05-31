@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "610.11"
 title: "Landwirtschaftsverordnung"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/185446/de"
+version: "2020-06-01"
+source: "https://www.lexfind.ch/tolv/189278/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14623"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 610.11
 
 Landwirtschaftsverordnung
-vom 17. September 2002 (Stand 1. Januar 2019)
+vom 17. September 2002 (Stand 1. Juni 2020)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -1365,6 +1365,7 @@ Art. 47, Abs. 1, b)
 Art. 47, Abs. 1, c)
 Gliederungstitel 6.
 Art. 48, Abs. 1
+Anhang A
 Anhang B
 Anhang Bbis
 Anhang C
@@ -1389,6 +1390,7 @@ aufgehoben
 geändert
 geändert
 Inhalt geändert
+Inhalt geändert
 eingefügt
 eingefügt
 
@@ -1411,6 +1413,7 @@ nGS-Fundstelle
 2015-041
 2015-041
 2015-041
+2020-056
 2016-013
 2016-013
 2015-041
@@ -1434,6 +1437,7 @@ Erlassdatum
 09.12.2014
 09.12.2014
 09.12.2014
+23.06.2020
 10.11.2015
 10.11.2015
 09.12.2014
@@ -1457,6 +1461,7 @@ keine Angabe
 01.01.2015
 01.01.2015
 01.01.2015
+01.06.2020
 01.01.2016
 01.01.2016
 01.01.2015
@@ -1472,7 +1477,6 @@ eingefügt
 eingefügt
 aufgehoben
 aufgehoben
-geändert
 geändert
 geändert
 geändert
@@ -1499,13 +1503,11 @@ nGS-Fundstelle
 45–94
 45–94
 45–94
-45–94
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
 17.09.2002
 16.06.2009
-17.08.2010
 17.08.2010
 17.08.2010
 17.08.2010
@@ -1542,7 +1544,6 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
-keine Angabe
 
 Bestimmung
 Erlass
@@ -1562,10 +1563,10 @@ Art. 37
 Art. 38
 Art. 39
 Art. 40
-Art. 41
 
 610.11
 Erlassdatum
+17.08.2010
 17.08.2010
 17.08.2010
 17.08.2010
@@ -1617,6 +1618,7 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+keine Angabe
 01.01.2015
 01.01.2015
 01.01.2015
@@ -1648,6 +1650,7 @@ keine Angabe
 01.07.2017
 
 Bestimmung
+Art. 41
 Art. 41a
 Art. 41b
 Art. 42
@@ -1701,6 +1704,7 @@ Art. 46
 Art. 47
 
 Änderungstyp
+geändert
 eingefügt
 eingefügt
 aufgehoben
@@ -1754,6 +1758,7 @@ nGS-Fundstelle
 45–94
 45–94
 45–94
+45–94
 46–90
 2015-041
 2015-041
@@ -1791,11 +1796,18 @@ nGS-Fundstelle
 21
 
 610.11
+Erlassdatum Vollzugsbeginn Bestimmung
+23.06.2020
+01.06.2020
+Anhang A
 
 22
 
-610.11
-Anhang A1
+Änderungstyp nGS-Fundstelle
+Inhalt geändert 2020-056
+
+610.11
+Anhang A1, 2
 Bestimmung des natürlichen Mindestzuckergehalts je Rebsorte und des Höchst­
 ertrags je Flächeneinheit und Rebsorte für die Verarbeitung zu AOC-Wein
 Der natürliche Mindestzuckergehalt je Rebsorte beträgt:
@@ -1837,7 +1849,7 @@ Blauburgunder
 
 Rote Sorten
 
-Die Umrechnung von Brixgraden und Oechslegraden richtet sich nach Anhang 2 der eidgenössischen Weinverordnung vom 14. November 2007 2.
+Die Umrechnung von Brixgraden und Oechslegraden richtet sich nach Anhang 2 der eidgenössischen Weinverordnung vom 14. November 2007 3.
 
 Der Höchstertrag je Flächeneinheit und Rebsorte beträgt:
 Weinbezeichnung
@@ -1853,46 +1865,48 @@ Weisse Sorten
 Müller-Thurgau
 (Riesling-Silvaner)
 
-1,3 kg / m2
+1,2 kg / m2
 
-1,04 l / m2
+0,96 l / m2
 
 Seyval blanc
 
-1,3 kg / m2
+1,2 kg / m2
 
-1,04 l / m2
+0,96 l / m2
 
 Rudelin
 
-1,3 kg / m2
+1,2 kg / m2
 
-1,04 l / m2
+0,96 l / m2
 
 Übrige weisse Sorten
 
-1,3 kg / m2
+1,2 kg / m2
 
-1,04 l / m2
+0,96 l / m2
 
 Blauburgunder
 
-1,1 kg / m2
+1,0 kg / m2
 
-0,88 l / m2
+0,80 l / m2
 
 Übrige rote Sorten
 
-1,1 kg / m2
+1,0 kg / m2
 
-0,88 l / m2
+0,80 l / m2
 
 Rote Sorten
 
 1
 2
+3
 
 Art. 38 dieser Verordnung.
+Geändert durch VII. Nachtrag vom 23. Juni 2020, nGS 2020-056.
 SR 916.140.
 
 610.11
