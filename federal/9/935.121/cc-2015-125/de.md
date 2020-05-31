@@ -4,672 +4,278 @@ sr: "935.121"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/125"
 title: "Verordnung vom 18. Februar 2015 über die Förderung der Beherbergungswirtschaft"
 lang: "de"
-version: "2018-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/125/20180701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-125-20180701-de-pdf-a.pdf"
-format: "pdf"
+version: "2020-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/125/20200601/de/xml/fedlex-data-admin-ch-eli-cc-2015-125-20200601-de-xml-1.xml"
+format: "akn"
 ---
-
-Verordnung
-über die Förderung der Beherbergungswirtschaft
 
 935.121
 
-vom 18. Februar 2015 (Stand am 1. Juli 2018)
+Verordnung <br>über die Förderung der Beherbergungswirtschaft
+
+vom 18. Februar 2015 (Stand am 1. Juni 2020)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 5 Absatz 2, 7 Absatz 2 und 12 Absatz 1 des Bundesgesetzes
-vom 20. Juni 20031 über die Förderung der Beherbergungswirtschaft (Gesetz),
+
+gestützt auf die Artikel 5 Absatz 2, 7 Absatz 2 und 12 Absatz 1 des Bundesgesetzes vom 20. Juni 2003[^1] über die Förderung der Beherbergungswirtschaft (Gesetz),
+
 verordnet:
 
-1. Abschnitt: Begriffe
-Art. 1
+# 1. Abschnitt: Begriffe
 
-Beherbergungswirtschaft
+###### Art. 1 Beherbergungswirtschaft
 
-1 Die Beherbergungswirtschaft im Sinne von Artikel 1 Absatz 1 des Gesetzes um-
+<sup>1</sup>
 
-fasst:
-a.
+Die Beherbergungswirtschaft im Sinne von Artikel 1 Absatz 1 des Gesetzes umfasst:
 
-Hotels;
+- a. Hotels;
+- b. strukturierte Beherbergungsbetriebe;
+- c. Grundstücke, Bauten, Räumlichkeiten, Installationen und Einrichtungen, die zu Hotels oder strukturierten Beherbergungsbetrieben gehören.
 
-b.
+<sup>2</sup>
 
-strukturierte Beherbergungsbetriebe;
+Strukturierte Beherbergungsbetriebe sind Beherbergungsbetriebe, die:
 
-c.
+- a. auf die professionelle und kurzzeitige Beherbergung von Gästen ausgerichtet sind;
+- b. direkt oder über Kooperationspartner weitere hotelmässige Infrastrukturen und Leistungen sicherstellen, die von der Mehrheit der Kundinnen und Kunden beansprucht werden;
+- c. entsprechend positioniert sind und gezielt Kurzzeitgäste bewerben;
+- d. in der Regel mindestens 15 Zimmer oder 30 Betten aufweisen, die in Bezug auf Konzept oder Standort einheitlich sind.
 
-Grundstücke, Bauten, Räumlichkeiten, Installationen und Einrichtungen, die
-zu Hotels oder strukturierten Beherbergungsbetrieben gehören.
+<sup>3</sup>
 
-2 Strukturierte Beherbergungsbetriebe sind Beherbergungsbetriebe, die:
+Als strukturierte Beherbergungsbetriebe gelten auch:
 
-a.
+- a. gemischtwirtschaftliche Betriebe, die einen eigenständigen wirtschaftlichen Hotelteil aufweisen;
+- b. hybride Beherbergungsformen, die als einheitlicher Betrieb genutzt werden.
 
-auf die professionelle und kurzzeitige Beherbergung von Gästen ausgerichtet
-sind;
-
-b.
-
-direkt oder über Kooperationspartner weitere hotelmässige Infrastrukturen
-und Leistungen sicherstellen, die von der Mehrheit der Kundinnen und Kunden beansprucht werden;
-
-c.
-
-entsprechend positioniert sind und gezielt Kurzzeitgäste bewerben;
-
-d.
-
-in der Regel mindestens 15 Zimmer oder 30 Betten aufweisen, die in Bezug
-auf Konzept oder Standort einheitlich sind.
-
-3 Als strukturierte Beherbergungsbetriebe gelten auch:
-
-a.
-
-gemischtwirtschaftliche Betriebe, die einen eigenständigen wirtschaftlichen
-Hotelteil aufweisen;
-
-b.
-
-hybride Beherbergungsformen, die als einheitlicher Betrieb genutzt werden.
-
-Art. 2
-
-Fremdenverkehrsgebiete und Badekurorte
+###### Art. 2 Fremdenverkehrsgebiete und Badekurorte
 
 Die Fremdenverkehrsgebiete und Badekurorte sind im Anhang aufgeführt.
 
-AS 2015 727
-1
-SR 935.12
+###### Art. 3 Fusionen von Gemeinden der Fremdenverkehrsgebiete <br>und von Badekurorten
 
-1
+<sup>1</sup> Fusionieren Gemeinden der Fremdenverkehrsgebiete und Badekurorte mit Gemeinden der Agglomerationen Zürich, Basel, Bern, Lausanne oder Genf, so wird die zukünftige Gemeindekategorisierung durch das Bundesamt für Statistik (BFS) übernommen.
 
-935.121
-Art. 3
+<sup>2</sup> Fusionieren Gemeinden der Fremdenverkehrsgebiete und Badekurorte mit Gemeinden, die nicht in Fremdenverkehrsgebieten liegen, die keine Badekurorte sind und die ausserhalb der Agglomerationen Zürich, Basel, Bern, Lausanne und Genf liegen, so entscheidet das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF) über die Zuordnung der fusionierten Gemeinden.
 
-Dienstleistungsgewerbe
+<sup>3</sup> Bei Gemeindefusionen passt das WBF den Anhang entsprechend an.
 
-Fusionen von Gemeinden der Fremdenverkehrsgebiete
-und von Badekurorten
+<sup>4</sup> Die Schweizerische Gesellschaft für Hotelkredit (SGH) kann Darlehen, die im Zeitpunkt der Gemeindefusion bereits bestehen und die Betrieben gewährt worden sind, die nach der Gemeindefusion ausserhalb der Fremdenverkehrsgebiete und der Badekurorte liegen, weiterführen und Anpassungen der Konditionen bewilligen.
 
-1 Fusionieren
+<sup>5</sup> Sie kann für Betriebe nach Absatz 4 ausnahmsweise auch zusätzliche Darlehensentscheide fällen, soweit dies zur Sicherstellung der Finanzierung der Betriebe und zur Stützung der Werthaltigkeit der Darlehen nötig ist, längstens jedoch bis zehn Jahre nach der Gemeindefusion.
 
-Gemeinden der Fremdenverkehrsgebiete und Badekurorte mit Gemeinden der Agglomerationen Zürich, Basel, Bern, Lausanne oder Genf, so wird die
-zukünftige Gemeindekategorisierung durch das Bundesamt für Statistik (BFS)
-übernommen.
+# 2. Abschnitt: Gewährung von Darlehen
 
-2 Fusionieren
+###### Art. 4 Aufgaben der SGH
 
-Gemeinden der Fremdenverkehrsgebiete und Badekurorte mit Gemeinden, die nicht in Fremdenverkehrsgebieten liegen, die keine Badekurorte sind
-und die ausserhalb der Agglomerationen Zürich, Basel, Bern, Lausanne und Genf
-liegen, so entscheidet das Eidgenössische Departement für Wirtschaft, Bildung und
-Forschung (WBF) über die Zuordnung der fusionierten Gemeinden.
+<sup>1</sup> Die SGH gewährt die Darlehen nach Artikel 4 des Gesetzes subsidiär zu privaten Kapitalgebern.
 
-3 Bei Gemeindefusionen passt das WBF den Anhang entsprechend an.
-4 Die Schweizerische Gesellschaft für Hotelkredit (SGH) kann Darlehen, die im
+<sup>2</sup> Es besteht kein Anspruch auf Gewährung von Darlehen.
 
-Zeitpunkt der Gemeindefusion bereits bestehen und die Betrieben gewährt worden
-sind, die nach der Gemeindefusion ausserhalb der Fremdenverkehrsgebiete und der
-Badekurorte liegen, weiterführen und Anpassungen der Konditionen bewilligen.
-5 Sie kann für Betriebe nach Absatz 4 ausnahmsweise auch zusätzliche Darlehens-
+<sup>3</sup> Sie kann private Akteure und öffentliche Gebietskörperschaften in Investitions-, Finanzierungs- und damit verbundenen Strategiefragen zur Beherbergungswirtschaft beraten.
 
-entscheide fällen, soweit dies zur Sicherstellung der Finanzierung der Betriebe und
-zur Stützung der Werthaltigkeit der Darlehen nötig ist, längstens jedoch bis zehn
-Jahre nach der Gemeindefusion.
+<sup>4</sup> Die Einnahmen aus der Beratung müssen deren Kosten decken.
 
-2. Abschnitt: Gewährung von Darlehen
-Art. 4
+###### Art. 5 Berechnung des Ertragswerts
 
-Aufgaben der SGH
+<sup>1</sup> Der Ertragswert nach Artikel 7 Absatz 1 des Gesetzes berechnet sich anhand der Discounted-Cash-Flow-Methode aus der Kapitalisierung der für die Kapitaldienste freien Mittel. Die Kosten der Wiederbeschaffung der im Laufe der Zeit entwerteten Anlagen sind von den freien Mitteln abzuziehen.
 
-1 Die SGH gewährt die Darlehen nach Artikel 4 des Gesetzes subsidiär zu privaten
+<sup>2</sup> Bei Investitionsprojekten werden zur Ermittlung des Ertragswerts sowohl der detaillierte Unternehmensplan als auch die Erfahrungszahlen von Betrieben gleicher Art, Grösse und Umsatzstruktur herangezogen.
 
-Kapitalgebern.
-2 Es besteht kein Anspruch auf Gewährung von Darlehen.
-3 Sie kann private Akteure und öffentliche Gebietskörperschaften in Investitions-,
+<sup>3</sup> Erträge aus Nebenbetrieben und nicht betriebsnotwendige Vermögensteile wie Umschwung oder Gebäulichkeiten sind zu berücksichtigen.
 
-Finanzierungs- und damit verbundenen Strategiefragen zur Beherbergungswirtschaft
-beraten.
-4 Die Einnahmen aus der Beratung müssen deren Kosten decken.
+<sup>4</sup> Kann der Ertragswert nicht oder nicht zuverlässig ermittelt werden, so ist die Tragbarkeit der Zins- und Amortisationslasten massgebend für die maximale Belehnung.
 
-Art. 5
+<sup>5</sup> Die SGH bestimmt die Einzelheiten der Berechnungsmethode in ihrem Geschäftsreglement.
 
-Berechnung des Ertragswerts
+###### Art. 6 Darlehensbetrag
 
-1 Der Ertragswert nach Artikel 7 Absatz 1 des Gesetzes berechnet sich anhand der
+<sup>1</sup> Das Darlehen pro Vorhaben beträgt in der Regel zwischen 100 000 und 6 Millionen Franken. Es darf nicht mehr als 40 Prozent des Ertragswerts betragen.
 
-Discounted-Cash-Flow-Methode aus der Kapitalisierung der für die Kapitaldienste
-freien Mittel. Die Kosten der Wiederbeschaffung der im Laufe der Zeit entwerteten
-Anlagen sind von den freien Mitteln abzuziehen.
-2 Bei
+<sup>2</sup>
 
-Investitionsprojekten werden zur Ermittlung des Ertragswerts sowohl der
-detaillierte Unternehmensplan als auch die Erfahrungszahlen von Betrieben gleicher
-Art, Grösse und Umsatzstruktur herangezogen.
+Ausnahmsweise können Darlehen von über 6 Millionen Franken gewährt werden, insbesondere für Projekte, die:
 
-2
+- a. zur Stärkung von Tourismusdestinationen beitragen, wie Lead-Betriebe oder Kooperationsvorhaben;
+- b. einen innovativen, nachhaltigen und exemplarischen Charakter haben.
 
-Förderung der Beherbergungswirtschaft. V
+<sup>3</sup> Ausnahmsweise können Darlehen mit einem Anteil von über 40 Prozent des Ertragswerts gewährt werden insbesondere für Investitionsprojekte in peripheren oder strukturschwachen Regionen.
 
-935.121
+###### Art. 7 Übernahme bestehender Darlehen
 
-3 Erträge
+<sup>1</sup> Die SGH kann bestehende Darlehen übernehmen, wenn sich dadurch für den Betrieb die Zins- und Amortisationslasten reduzieren.
 
-aus Nebenbetrieben und nicht betriebsnotwendige Vermögensteile wie
-Umschwung oder Gebäulichkeiten sind zu berücksichtigen.
+<sup>2</sup> Für die Übernahme bestehender Darlehen gelten die gleichen Voraussetzungen wie für die Gewährung neuer Darlehen.
 
-4 Kann der Ertragswert nicht oder nicht zuverlässig ermittelt werden, so ist die
+<sup>3</sup> Darlehen für finanzielle Sanierungen werden nicht übernommen.
 
-Tragbarkeit der Zins- und Amortisationslasten massgebend für die maximale Belehnung.
-5 Die SGH bestimmt die Einzelheiten der Berechnungsmethode in ihrem Geschäfts-
+###### Art. 8 Zinsen und Amortisationen
 
-reglement.
-Art. 6
+<sup>1</sup> Die SGH legt die Zinsen so fest, dass die Administrations‑, die Risiko- und die Refinanzierungskosten ihres Darlehensgeschäfts über einen Konjunkturzyklus hinweg gedeckt sind. Bei der Festlegung berücksichtigt sie die Finanzerträge und den Ertrag aus den Leistungen, die sie den Darlehensnehmern in Rechnung gestellt hat.
 
-Darlehensbetrag
+<sup>2</sup> Gewährt sie Darlehen mit Gewinnbeteiligung, so kann sie den Zinssatz reduzieren.
 
-1 Das Darlehen pro Vorhaben beträgt in der Regel zwischen 100 000 und 6 Millio-
+<sup>3</sup> Sie kann den Schuldner für einen begrenzten Zeitraum von der Amortisationspflicht befreien.
 
-nen Franken. Es darf nicht mehr als 40 Prozent des Ertragswerts betragen.
-2 Ausnahmsweise können Darlehen von über 6 Millionen Franken gewährt werden,
+###### Art. 9 Massnahmen zur Vermeidung von Darlehensverlusten
 
-insbesondere für Projekte, die:
-a.
+Zur Vermeidung von Darlehensverlusten kann die SGH im Einzelfall besondere Zins- und Amortisationsbedingungen gewähren sowie weitere Massnahmen ergreifen.
 
-zur Stärkung von Tourismusdestinationen beitragen, wie Lead-Betriebe oder
-Kooperationsvorhaben;
-
-b.
-
-einen innovativen, nachhaltigen und exemplarischen Charakter haben.
-
-3 Ausnahmsweise können Darlehen mit einem Anteil von über 40 Prozent des Er-
-
-tragswerts gewährt werden insbesondere für Investitionsprojekte in peripheren oder
-strukturschwachen Regionen.
-Art. 7
-
-Übernahme bestehender Darlehen
-
-1 Die
-
-SGH kann bestehende Darlehen übernehmen, wenn sich dadurch für den
-Betrieb die Zins- und Amortisationslasten reduzieren.
-
-2 Für die Übernahme bestehender Darlehen gelten die gleichen Voraussetzungen wie
-
-für die Gewährung neuer Darlehen.
-3 Darlehen für finanzielle Sanierungen werden nicht übernommen.
-
-Art. 8
-
-Zinsen und Amortisationen
-
-1 Die SGH legt die Zinsen so fest, dass die Administrations-, die Risiko- und die
-
-Refinanzierungskosten ihres Darlehensgeschäfts über einen Konjunkturzyklus hinweg gedeckt sind. Bei der Festlegung berücksichtigt sie die Finanzerträge und den
-Ertrag aus den Leistungen, die sie den Darlehensnehmern in Rechnung gestellt hat.
-2 Gewährt sie Darlehen mit Gewinnbeteiligung, so kann sie den Zinssatz reduzieren.
-3 Sie kann den Schuldner für einen begrenzten Zeitraum von der Amortisations-
-
-pflicht befreien.
-Art. 9
-
-Massnahmen zur Vermeidung von Darlehensverlusten
-
-Zur Vermeidung von Darlehensverlusten kann die SGH im Einzelfall besondere Zinsund Amortisationsbedingungen gewähren sowie weitere Massnahmen ergreifen.
-
-3
-
-935.121
-Art. 10
-
-Dienstleistungsgewerbe
-
-Sicherstellung
+###### Art. 10 Sicherstellung
 
 Die SGH legt fest:
-a.
 
-welche Sicherheiten neben den üblichen Grundpfändern zur Sicherung eingesetzt werden können und wie diese zu bewerten sind;
+- a. welche Sicherheiten neben den üblichen Grundpfändern zur Sicherung eingesetzt werden können und wie diese zu bewerten sind;
+- b. unter welchen Voraussetzungen ausnahmsweise Darlehen ohne Sicherheiten gewährt werden können.
 
-b.
+# 3. Abschnitt: Aufnahme durch die SGH von Fremdkapital und Übernahme <br>durch den Bund von Verlusten aus der Darlehenstätigkeit
 
-unter welchen Voraussetzungen ausnahmsweise Darlehen ohne Sicherheiten
-gewährt werden können.
+###### Art. 11 Aufnahme von Fremdkapital
 
-3. Abschnitt:
-Aufnahme durch die SGH von Fremdkapital und Übernahme
-durch den Bund von Verlusten aus der Darlehenstätigkeit
-Art. 11
+Fremdkapital darf bei interessierten Kreisen oder am Kapitalmarkt gemäss Artikel 14 Absatz 2 des Gesetzes nur beschafft werden, wenn es unmittelbar für die Darlehensgewährung verwendet wird. Die Administrations-, die Risiko- und die Refinanzierungskosten, die durch die Verwendung von Fremdkapital entstehen, müssen von den mit dem Fremdkapital erwirtschafteten Erträgen vollständig gedeckt sein.
 
-Aufnahme von Fremdkapital
+###### Art. 12 Übernahme von Verlusten aus der Darlehenstätigkeit
 
-Fremdkapital darf bei interessierten Kreisen oder am Kapitalmarkt gemäss Artikel 14 Absatz 2 des Gesetzes nur beschafft werden, wenn es unmittelbar für die
-Darlehensgewährung verwendet wird. Die Administrations-, die Risiko- und die
-Refinanzierungskosten, die durch die Verwendung von Fremdkapital entstehen,
-müssen von den mit dem Fremdkapital erwirtschafteten Erträgen vollständig gedeckt
-sein.
-Art. 12
+<sup>1</sup> Über die Übernahme durch den Bund von Verlusten aus der Darlehenstätigkeit gemäss Artikel 14 Absatz 3 des Gesetzes entscheidet das Staatssekretariat für Wirtschaft im Einvernehmen mit der Eidgenössischen Finanzverwaltung.
 
-Übernahme von Verlusten aus der Darlehenstätigkeit
+<sup>2</sup> Vom Bund übernommene Verluste aus der Darlehenstätigkeit werden von den Guthaben, die er bei der SGH hat, abgeschrieben. Vom Bund nicht übernommene Verluste aus der Darlehenstätigkeit hat die SGH aus eigenen Mitteln zu decken.
 
-1 Über die Übernahme durch den Bund von Verlusten aus der Darlehenstätigkeit
+# 4. Abschnitt: Organisation
 
-gemäss Artikel 14 Absatz 3 des Gesetzes entscheidet das Staatssekretariat für Wirtschaft im Einvernehmen mit der Eidgenössischen Finanzverwaltung.
-2 Vom Bund übernommene Verluste aus der Darlehenstätigkeit werden von den
+###### Art. 13 Organe der Gesellschaft
 
-Guthaben, die er bei der SGH hat, abgeschrieben. Vom Bund nicht übernommene
-Verluste aus der Darlehenstätigkeit hat die SGH aus eigenen Mitteln zu decken.
+Die Organe der Gesellschaft sind die Generalversammlung, die Verwaltung und die Revisionsstelle.
 
-4. Abschnitt: Organisation
-Art. 13
-
-Organe der Gesellschaft
-
-Die Organe der Gesellschaft sind die Generalversammlung, die Verwaltung und die
-Revisionsstelle.
-Art. 14
-
-Generalversammlung: Stellung
+###### Art. 14 Generalversammlung: Stellung
 
 Die Generalversammlung ist das oberste Organ der SGH.
-Art. 15
 
-Generalversammlung: Aufgaben
+###### Art. 15 Generalversammlung: Aufgaben
 
-1 Die Generalversammlung hat neben den Aufgaben nach den Artikeln 16 Absatz 4,
+<sup>1</sup>
 
-19 Absatz 1 und 20 Absatz 2 folgende Aufgaben:
-4
+Die Generalversammlung hat neben den Aufgaben nach den Artikeln 16 Absatz 4, 19 Absatz 1 und 20 Absatz 2 folgende Aufgaben:
 
-Förderung der Beherbergungswirtschaft. V
+- a. Beschluss über die Festlegung und die Änderung der Statuten;
+- b. Entgegennahme des Berichtes der Revisionsstelle und Beschlussfassung über die Genehmigung der Jahresrechnung;
+- c. Beschlussfassung über die Entlastung der Verwaltung;
+- d. Beschlussfassung über die Verwendung des Jahresergebnisses, insbesondere über den Anteil des Jahresergebnisses, der den Reserven zugewiesen wird;
+- e. Beschlussfassung über alle Gegenstände, die der Generalversammlung durch das Gesetz, der Verordnung oder die Statuten vorbehalten sind oder ihr von der Verwaltung zur endgültigen Beschlussfassung überwiesen werden;
+- f. Entscheid bei Beschwerden über die endgültige Aufnahme von Mitgliedern und über den endgültigen Ausschluss von Mitgliedern;
+- g. Beschlussfassung über die Auflösung der Gesellschaft.
 
-935.121
+<sup>2</sup> Die Beschlüsse nach Absatz 1 Buchstabe a bedürfen der Genehmigung durch den Bundesrat. Die Genehmigung der entsprechenden Anträge ist vor der Beschlussfassung durch die Generalversammlung einzuholen.
 
-a.
+###### Art. 16 Verwaltung: Zusammensetzung und Wahl der Mitglieder
 
-Beschluss über die Festlegung und die Änderung der Statuten;
+<sup>1</sup> Die Verwaltung besteht aus dem Präsidenten oder der Präsidentin und acht weiteren Mitgliedern.
 
-b.
+<sup>2</sup> Bei der Wahl der Mitglieder der Verwaltung ist auf eine angemessene Vertretung der Beherbergungswirtschaft, der Banken, der Sprachregionen und der Geschlechter zu achten.
 
-Entgegennahme des Berichtes der Revisionsstelle und Beschlussfassung
-über die Genehmigung der Jahresrechnung;
+<sup>3</sup> Das WBF wählt den Präsidenten oder die Präsidentin auf Vorschlag der Verwaltung sowie vier weitere Mitglieder auf der Basis eines von ihm erstellten Anforderungsprofils.
 
-c.
+<sup>4</sup> Die anderen vier Mitglieder werden von der Generalversammlung gewählt. Die Vertreterinnen und Vertreter des Bundes stimmen bei dieser Wahl nicht mit.
 
-Beschlussfassung über die Entlastung der Verwaltung;
+###### Art. 17 Verwaltung: Aufgaben
 
-d.
+<sup>1</sup>
 
-Beschlussfassung über die Verwendung des Jahresergebnisses, insbesondere
-über den Anteil des Jahresergebnisses, der den Reserven zugewiesen wird;
+Die Verwaltung besorgt alle Geschäfte, die nicht ausdrücklich durch das Gesetz, die Verordnung oder die Statuten anderen Organen übertragen sind. Sie hat folgende Aufgaben:
 
-e.
+- a. Leitung der Geschäfte der SGH und Erteilung der nötigen Weisungen;
+- b. Festlegung der Organisation;
+- c. Beschlussfassung über die Zeichnungsberechtigung für die Gesellschaft;
+- d. Wahl des Vizepräsidenten oder der Vizepräsidentin;
+- e. Ausgestaltung des Rechnungswesens, der Finanzkontrolle sowie der Finanzplanung;
+- f. Begründung, Änderung und Beendigung der Arbeitsverhältnisse mit den Mitgliedern der Direktion und den leitenden Angestellten;
+- g. Aufsicht über die Direktion, namentlich im Hinblick auf die Befolgung der Gesetze, der Statuten, der Reglemente und der Weisungen;
+- h. Festlegung der Vergütung der Mitglieder der Direktion;
+- i. Erstellung des Geschäftsberichtes;
+- j. Einberufung und Vorbereitung der Generalversammlung sowie Ausführung ihrer Beschlüsse;
+- k. Genehmigung der Mitgliedschaft durch Zeichnung oder Übernahme von Anteilscheinen;
+- l. Ausschluss von Mitgliedern.
 
-Beschlussfassung über alle Gegenstände, die der Generalversammlung durch
-das Gesetz, der Verordnung oder die Statuten vorbehalten sind oder ihr von
-der Verwaltung zur endgültigen Beschlussfassung überwiesen werden;
+<sup>2</sup> Sie beschliesst über die Festlegung und die Änderung des Geschäftsreglements. Die Beschlüsse über die Festlegung und die Änderung des Geschäftsreglements bedürfen der Genehmigung durch den Bundesrat. Die Genehmigung der entsprechenden Anträge ist vor der Beschlussfassung durch die Verwaltung einzuholen.
 
-f.
+<sup>3</sup> Sie kann Entscheidbefugnisse sowie die Vorbereitung und die Ausführung ihrer Beschlüsse oder die Überwachung von Geschäften Ausschüssen, einzelnen Mitgliedern oder der Direktion übertragen.
 
-Entscheid bei Beschwerden über die endgültige Aufnahme von Mitgliedern
-und über den endgültigen Ausschluss von Mitgliedern;
+<sup>4</sup> Sie stellt sicher, dass die freien Mittel der SGH mit dem Minimalziel der mittelfristigen Realwerterhaltung angelegt werden und die SGH jederzeit in der Lage ist, ihre finanziellen Verpflichtungen zu erfüllen.
 
-g.
+<sup>5</sup> Sie hat dem WBF Einblick in die Geschäfte der SGH zu gewähren und den Geschäftsbericht zuzustellen.
 
-Beschlussfassung über die Auflösung der Gesellschaft.
+###### Art. 18 Verwaltung: Pflichten der Mitglieder
 
-2 Die Beschlüsse nach Absatz 1 Buchstabe a bedürfen der Genehmigung durch den
+<sup>1</sup> Die Mitglieder der Verwaltung müssen ihre Aufgaben und ihre Pflichten mit aller Sorgfalt erfüllen und die Interessen der SGH in guten Treuen wahren. Die Verwaltung trifft die organisatorischen Vorkehren zur Wahrung der Interessen der SGH und zur Verhinderung von Interessenkollisionen.
 
-Bundesrat. Die Genehmigung der entsprechenden Anträge ist vor der Beschlussfassung durch die Generalversammlung einzuholen.
-Art. 16
+<sup>2</sup> Die Mitglieder der Verwaltung legen ihre Interessenbindungen gegenüber dem Wahlorgan offen. Sie melden Veränderungen während der Mitgliedschaft laufend. Die Verwaltung informiert darüber im Rahmen des jährlichen Geschäftsberichtes.
 
-Verwaltung: Zusammensetzung und Wahl der Mitglieder
+###### Art. 19 Verwaltung: Vergütung der Mitglieder
 
-1 Die Verwaltung besteht aus dem Präsidenten oder der Präsidentin und acht wei-
+<sup>1</sup> Die Generalversammlung genehmigt die Vergütung der Mitglieder der Verwaltung mindestens einmal pro Amtsdauer.
 
-teren Mitgliedern.
-2 Bei der Wahl der Mitglieder der Verwaltung ist auf eine angemessene Vertretung
+<sup>2</sup> Die Vergütung wird im Geschäftsbericht der SGH ausgewiesen.
 
-der Beherbergungswirtschaft, der Banken, der Sprachregionen und der Geschlechter
-zu achten.
-3 Das WBF wählt den Präsidenten oder die Präsidentin auf Vorschlag der Verwal-
+###### Art. 20 Revisionsstelle und Rechnungslegung
 
-tung sowie vier weitere Mitglieder auf der Basis eines von ihm erstellten Anforderungsprofils.
-4 Die anderen vier Mitglieder werden von der Generalversammlung gewählt. Die
+<sup>1</sup> Die Revisionsstelle muss ein zugelassenes Revisionsunternehmen sein.
 
-Vertreterinnen und Vertreter des Bundes stimmen bei dieser Wahl nicht mit.
-Art. 17
+<sup>2</sup> Die Generalversammlung wählt die Revisionsstelle im Einvernehmen mit dem WBF.
 
-Verwaltung: Aufgaben
+<sup>3</sup> Auf die Revisionsstelle und die Revision sind die Vorschriften des Aktienrechts zur ordentlichen Revision sinngemäss anzuwenden.
 
-1 Die Verwaltung besorgt alle Geschäfte, die nicht ausdrücklich durch das Gesetz,
+<sup>4</sup> Die Jahresrechnung wird nach Swiss GAAP FER erstellt.
 
-die Verordnung oder die Statuten anderen Organen übertragen sind. Sie hat folgende
-Aufgaben:
-a.
+# 5. Abschnitt: Personal
 
-Leitung der Geschäfte der SGH und Erteilung der nötigen Weisungen;
+###### Art. 21
 
-b.
+Das Personal der SGH wird nach dem Obligationenrecht[^2] angestellt.
 
-Festlegung der Organisation;
+# 6. Abschnitt: Schlussbestimmungen
 
-c.
+###### Art. 22 Aufhebung eines anderen Erlasses
 
-Beschlussfassung über die Zeichnungsberechtigung für die Gesellschaft;
+Die Verordnung vom 26. November 2003[^3] zum Bundesgesetz über die Förderung der Beherbergungswirtschaft wird aufgehoben.
 
-d.
+###### Art. 23 Übergangsbestimmung
 
-Wahl des Vizepräsidenten oder der Vizepräsidentin;
+<sup>1</sup> Die SGH kann bei Darlehen, die im Zeitpunkt des Inkrafttretens dieser Verordnung bereits bestehen und Betriebe betreffen, die mit Inkrafttreten dieser Verordnung ausserhalb der Fremdenverkehrsgebiete und der Badekurorte nach Artikel 2 liegen, weiterführen und Anpassungen der Konditionen bewilligen.
 
-e.
+<sup>2</sup> Die SGH kann für diese Betriebe ausnahmsweise auch zusätzliche Darlehensentscheide fällen, soweit dies zur Sicherstellung der Finanzierung der Betriebe und zur Stützung der Werthaltigkeit der Darlehen nötig ist, längstens jedoch bis zehn Jahre nach Inkrafttreten dieser Verordnung.
 
-Ausgestaltung des Rechnungswesens, der Finanzkontrolle sowie der Finanzplanung;
-
-5
-
-935.121
-
-Dienstleistungsgewerbe
-
-f.
-
-Begründung, Änderung und Beendigung der Arbeitsverhältnisse mit den
-Mitgliedern der Direktion und den leitenden Angestellten;
-
-g.
-
-Aufsicht über die Direktion, namentlich im Hinblick auf die Befolgung der
-Gesetze, der Statuten, der Reglemente und der Weisungen;
-
-h.
-
-Festlegung der Vergütung der Mitglieder der Direktion;
-
-i.
-
-Erstellung des Geschäftsberichtes;
-
-j.
-
-Einberufung und Vorbereitung der Generalversammlung sowie Ausführung
-ihrer Beschlüsse;
-
-k.
-
-Genehmigung der Mitgliedschaft durch Zeichnung oder Übernahme von Anteilscheinen;
-
-l.
-
-Ausschluss von Mitgliedern.
-
-2 Sie beschliesst über die Festlegung und die Änderung des Geschäftsreglements.
-
-Die Beschlüsse über die Festlegung und die Änderung des Geschäftsreglements
-bedürfen der Genehmigung durch den Bundesrat. Die Genehmigung der entsprechenden Anträge ist vor der Beschlussfassung durch die Verwaltung einzuholen.
-3 Sie kann Entscheidbefugnisse sowie die Vorbereitung und die Ausführung ihrer
-
-Beschlüsse oder die Überwachung von Geschäften Ausschüssen, einzelnen Mitgliedern oder der Direktion übertragen.
-4 Sie stellt sicher, dass die freien Mittel der SGH mit dem Minimalziel der mittel-
-
-fristigen Realwerterhaltung angelegt werden und die SGH jederzeit in der Lage ist,
-ihre finanziellen Verpflichtungen zu erfüllen.
-5 Sie hat dem WBF Einblick in die Geschäfte der SGH zu gewähren und den Ge-
-
-schäftsbericht zuzustellen.
-Art. 18
-
-Verwaltung: Pflichten der Mitglieder
-
-1 Die Mitglieder der Verwaltung müssen ihre Aufgaben und ihre Pflichten mit aller
-
-Sorgfalt erfüllen und die Interessen der SGH in guten Treuen wahren. Die Verwaltung trifft die organisatorischen Vorkehren zur Wahrung der Interessen der SGH und
-zur Verhinderung von Interessenkollisionen.
-2 Die Mitglieder der Verwaltung legen ihre Interessenbindungen gegenüber dem
-
-Wahlorgan offen. Sie melden Veränderungen während der Mitgliedschaft laufend.
-Die Verwaltung informiert darüber im Rahmen des jährlichen Geschäftsberichtes.
-Art. 19
-
-Verwaltung: Vergütung der Mitglieder
-
-1 Die Generalversammlung genehmigt die Vergütung der Mitglieder der Verwaltung
-
-mindestens einmal pro Amtsdauer.
-2 Die Vergütung wird im Geschäftsbericht der SGH ausgewiesen.
-
-6
-
-Förderung der Beherbergungswirtschaft. V
-
-Art. 20
-
-935.121
-
-Revisionsstelle und Rechnungslegung
-
-1 Die Revisionsstelle muss ein zugelassenes Revisionsunternehmen sein.
-2 Die Generalversammlung wählt die Revisionsstelle im Einvernehmen mit dem
-
-WBF.
-3 Auf die Revisionsstelle und die Revision sind die Vorschriften des Aktienrechts
-
-zur ordentlichen Revision sinngemäss anzuwenden.
-4 Die Jahresrechnung wird nach Swiss GAAP FER erstellt.
-
-5. Abschnitt: Personal
-Art. 21
-Das Personal der SGH wird nach dem Obligationenrecht2 angestellt.
-
-6. Abschnitt: Schlussbestimmungen
-Art. 22
-
-Aufhebung eines anderen Erlasses
-
-Die Verordnung vom 26. November 20033 zum Bundesgesetz über die Förderung
-der Beherbergungswirtschaft wird aufgehoben.
-Art. 23
-
-Übergangsbestimmung
-
-1 Die SGH kann bei Darlehen, die im Zeitpunkt des Inkrafttretens dieser Verordnung
-
-bereits bestehen und Betriebe betreffen, die mit Inkrafttreten dieser Verordnung
-ausserhalb der Fremdenverkehrsgebiete und der Badekurorte nach Artikel 2 liegen,
-weiterführen und Anpassungen der Konditionen bewilligen.
-2 Die SGH kann für diese Betriebe ausnahmsweise auch zusätzliche Darlehensent-
-
-scheide fällen, soweit dies zur Sicherstellung der Finanzierung der Betriebe und zur
-Stützung der Werthaltigkeit der Darlehen nötig ist, längstens jedoch bis zehn Jahre
-nach Inkrafttreten dieser Verordnung.
-Art. 24
-
-Inkrafttreten
+###### Art. 24 Inkrafttreten
 
 Diese Verordnung tritt am 1. April 2015 in Kraft.
 
-2
-3
+Anhang
 
-SR 220
-[AS 2003 4317, 2010 3175 Anhang 3 Ziff. 8]
-
-7
-
-935.121
-
-Dienstleistungsgewerbe
-
-Anhang4
 (Art. 2)
 
-Fremdenverkehrsgebiete und Badekurorte
+# Fremdenverkehrsgebiete und Badekurorte
+
 Als Fremdenverkehrsgebiete und Badekurorte gelten:
-1.
 
-die Kantone Appenzell Ausserrhoden, Appenzell Innerrhoden, Glarus,
-Graubünden, Jura, Luzern, Neuenburg, Nidwalden, Obwalden, St. Gallen,
-Thurgau, Tessin, Uri, Wallis;
+- 1. die Kantone Appenzell Ausserrhoden, Appenzell Innerrhoden, Glarus, Graubünden, Jura, Luzern, Neuenburg, Nidwalden, Obwalden, St. Gallen, Thurgau, Tessin, Uri, Wallis;
+- 2. im Kanton Aargau die Gemeinden
+  - – Aarau, Aarburg, Abtwil, Ammerswil, Aristau, Auenstein, Auw, Baden, Bad Zurzach, Baldingen, Beinwil am See, Beinwil (Freiamt), Bettwil, Biberstein, Birmenstorf (AG), Birr, Birrhard, Birrwil, Böbikon, Böttstein, Bözberg, Bözen, Boniswil, Boswil, Bottenwil, Brittnau, Brugg, Brunegg, Buchs (AG), Bünzen, Burg (AG), Buttwil, Densbüren, Dietwil, Dintikon, Döttingen, Dürrenäsch, Effingen, Egliswil, Ehrendingen, Eiken, Elfingen, Endingen, Ennetbaden, Erlinsbach (AG), Fahrwangen, Fislisbach, Freienwil, Frick, Full-Reuenthal, Gansingen, Gebenstorf, Geltwil, Gipf-Oberfrick, Gontenschwil, Gränichen, Habsburg, Hallwil, Hausen (AG), Hendschiken, Herznach, Hirschthal, Holderbank (AG), Holziken, Hornussen, Hunzenschwil, Kaisten, Kallern, Klingnau, Koblenz, Kölliken, Küttigen, Laufenburg, Leibstadt, Leimbach (AG), Lengnau (AG), Lenzburg, Leuggern, Leutwil, Lupfig, Mägenwil, Mandach, Meisterschwanden, Mellikon, Menziken, Merenschwand, Mettauertal, Mönthal, Möriken-Wildegg, Mühlau, Mülligen, Münchwilen (AG), Muhen, Murgenthal, Muri (AG), Neuenhof, Niederlenz, Niederrohrdorf, Oberentfelden, Oberhof, Oberkulm, Oberrohrdorf, Oberrüti, Obersiggenthal, Oeschgen, Oftringen, Othmarsingen, Reinach (AG), Rekingen (AG), Remigen, Rheinfelden, Rietheim, Riniken, Rothrist, Rüfenach, Rümikon, Rupperswil, Safenwil, Schafisheim, Schinznach, Schupfart, Schwaderloch, Seengen, Seon, Sins, Sisseln, Staufen, Stein (AG), Strengelbach, Suhr, Tegerfelden, Teufenthal (AG), Thalheim (AG), Turgi, Ueken, Uerkheim, Unterentfelden, Unterkulm, Untersiggenthal, Veltheim (AG), Villigen, Villnachern, Vordemwald, Waltenschwil, Wettingen, Windisch, Wislikofen, Wittnau, Wölflinswil, Würenlingen, Zeihen, Zetzwil, Zofingen;
+- 3. im Kanton Basel-Landschaft die Gemeinden
+  - – Anwil, Eptingen, Häfelfingen, Kilchberg (BL), Läufelfingen, Langenbruck, Liedertswil, Liesberg, Oltingen, Roggenburg, Rothenfluh, Waldenburg, Zeglingen;
+- 4. im Kanton Bern die Gemeinden
+  - – Aarberg, Aarwangen, Adelboden, Aefligen, Aegerten, Aeschi bei Spiez, Affoltern im Emmental, Alchenstorf, Amsoldingen, Arch, Arni (BE), Attiswil, Auswil, Bannwil, Bargen (BE), Bätterkinden, Beatenberg, Bellmund, Belprahon, Berken, Bettenhausen, Biel/Bienne, Bleienbach, Blumenstein, Boltigen, Bönigen, Bowil, Brenzikofen, Brienz (BE), Brienzwiler, Brügg, Brüttelen, Buchholterberg, Büetigen, Bühl, Büren an der Aare, Burgdorf, Burgistein, Busswil bei Melchnau, Champoz, Clavaleyres, Corcelles (BE), Corgémont, Cormoret, Cortébert, Court, Courtelary, Crémines, Därligen, Därstetten, Diemtigen, Diessbach bei Büren, Dotzigen, Dürrenroth, Eggiwil, Epsach, Eriswil, Eriz, Erlach, Erlenbach im Simmental, Ersigen, Eschert, Evilard, Fahrni, Farnern, Finsterhennen, Forst-Längenbühl, Freimettigen, Frutigen, Gals, Gampelen, Gondiswil, Graben, Grandval, Grindelwald, Grossaffoltern, Gsteig, Gsteigwiler, Guggisberg, Gündlischwand, Gurbrü, Gurzelen, Guttannen, Habkern, Hagneck, Hasle bei Burgdorf, Hasliberg, Heiligenschwendi, Heimberg, Heimenhausen, Heimiswil, Hellsau, Hermrigen, Herzogenbuchsee, Hilterfingen, Höchstetten, Hofstetten bei Brienz, Homberg, Horrenbach-Buchen, Huttwil, Inkwil, Innertkirchen, Ins, Interlaken, Ipsach, Iseltwald, Jens, Kallnach, Kandergrund, Kandersteg, Kappelen, Kernenried, Kirchberg (BE), Koppigen, Krattigen, La Ferrière, La Neuveville, Landiswil, Langenthal, Langnau im Emmental, Lauenen, Lauperswil, Lauterbrunnen, Leissigen, Lengnau (BE), Lenk, Leuzigen, Ligerz, Linden, Lotzwil, Loveresse, Lüscherz, Lütschental, Lützelflüh, Lyss, Lyssach, Madiswil, Matten bei Interlaken, Meienried, Meinisberg, Meiringen, Melchnau, Merzligen, Mirchel, Mont-Tramelan, Mörigen, Mötschwil, Moutier, Münchenwiler, Müntschemier, Nidau, Niederbipp, Niederönz, Niederried bei Interlaken, Nods, Oberbipp, Oberburg, Oberdiessbach, Oberhofen am Thunersee, Oberhünigen, Oberlangenegg, Oberried am Brienzersee, Obersteckholz, Oberthal, Oberwil bei Büren, Oberwil im Simmental, Ochlenberg, Oeschenbach, Orpund, Orvin, Perrefitte, Péry-La Heutte, Petit-Val, Pieterlen, Plateau de Diesse, Pohlern, Port, Rebévelier, Reconvilier, Reichenbach im Kandertal, Reisiswil, Renan (BE), Reutigen, Riggisberg, Ringgenberg (BE), Roches (BE), Roggwil (BE), Rohrbach, Rohrbachgraben, Romont (BE), Röthenbach im Emmental, Rüderswil, Rüdtligen-Alchenflüh, Rüeggisberg, Rüegsau, Rumendingen, Rumisberg, Rüschegg, Rüti bei Büren, Rüti bei Lyssach, Rütschelen, Saanen, Safnern, Saicourt, Saint-Imier, Sauge, Saules (BE), Saxeten, Schangnau, Schattenhalb, Schelten, Scheuren, Schwadernau, Schwanden bei Brienz, Schwarzhäusern, Seeberg, Seedorf (BE), Seehof, Seftigen, Signau, Sigriswil, Siselen, Sonceboz-Sombeval, Sonvilier, Sorvilier, Spiez, St. Stephan, Steffisburg, Stocken-Höfen, Studen (BE), Sumiswald, Sutz-Lattrigen, Täuffelen, Tavannes, Teuffenthal (BE), Thierachern, Thörigen, Thun, Thunstetten, Trachselwald, Tramelan, Treiten, Trub, Trubschachen, Tschugg, Twann-Tüscherz, Uebeschi, Uetendorf, Unterlangenegg, Unterseen, Ursenbach, Utzenstorf, Valbirse, Villeret, Vinelz, Wachseldorn, Walkringen, Walliswil bei Niederbipp, Walliswil bei Wangen, Walperswil, Walterswil (BE), Wangen an der Aare, Wangenried, Wattenwil, Wengi, Wiedlisbach, Wilderswil, Wiler bei Utzenstorf, Wileroltigen, Willadingen, Wimmis, Worben, Wynau, Wynigen, Wyssachen, Zielebach, Zweisimmen, Zwieselberg;
+- 5. im Kanton Freiburg die Gemeinden
+  - – Alterswil, Arconciel, Attalens, Autigny, Avry, Bas-Intyamon, Belfaux, Belmont-Broye, Billens-Hennens, Bossonnens, Botterens, Broc, Brünisried, Bulle Châtel-Saint-Denis, Châtel-sur-Montsalvens, Châtillon (FR), Châtonnaye, Cheiry, Chénens, Cheyers-Châbles, Corbières, Corminboeuf, Cottens (FR), Courgevaux, Courtepin, Cressier (FR), Crésuz, Cugy (FR), Delley-Portalban, Düdingen, Echarlens, Ependes (FR), Estavayer, Ferpicloz, Fétigny, Fräschels, Fribourg, Galmiz, Gibloux, Giffers, Givisiez, Gletterens, Grandvillard, Granges (Veveyse), Granges-Paccot, Grangettes, Greng, Grolley, Gruyères, Gurmels, Hauterive (FR), Hauteville, Haut-Intyamon, Heitenried, Jaun, Kerzers, Kleinbösingen, La Brillaz, La Roche, La Sonnaz, La Verrerie, Le Châtelard, Le Flon, Le Mouret, Le Pâquier (FR), Léchelles, Les Montets, Lully (FR), Marly, Marsens, Massonnens, Matran, Ménières, Meyriez, Mézières (FR), Misery-Courtion, Montagny (FR), Mont-Vully, Morlon, Muntelier, Murten, Neyruz (FR), Nuvilly, Pierrafortscha, Plaffeien, Plasselb, Pont-en-Ogoz, Ponthaux, Pont-la-Ville, Prévondavaux, Prez, Rechthalten, Remaufens, Riaz, Ried bei Kerzers, Romont (FR), Rue, Saint-Aubin (FR), Saint-Martin (FR), Sâles, Schmitten (FR), Semsales, Senèdes, Sévaz, Siviriez, Sorens, St. Antoni, St. Silvester, St. Ursen, Surpierre, Tafers, Tentlingen, Torny, Treyvaux, Ursy, Val-de-Charmey, Vallon, Vaulruz, Villarsel-sur-Marly, Villars-sur-Glâne, Villaz, Villorsonnens, Vuadens, Vuisternens-devant-Romont;
+- 6. im Kanton Schaffhausen die Gemeinden
+  - – Bargen (SH), Beggingen, Beringen, Buch (SH), Büttenhardt, Dörflingen, Gächlingen, Hallau, Hemishofen, Lohn (SH), Löhningen, Merishausen, Neuhausen am Rheinfall, Neunkirch, Oberhallau, Ramsen, Schaffhausen, Schleitheim, Siblingen, Stein am Rhein, Stetten (SH), Thayngen, Trasadingen, Wilchingen;
+- 7. im Kanton Schwyz die Gemeinden
+  - – Alpthal, Altendorf, Arth, Einsiedeln, Galgenen, Gersau, Illgau, Ingenbohl, Innerthal, Küssnacht (SZ), Lachen, Lauerz, Morschach, Muotathal, Oberiberg, Reichenburg, Riemenstalden, Rothenthurm, Sattel, Schübelbach, Schwyz, Steinen, Steinerberg, Tuggen, Unteriberg, Vorderthal, Wangen (SZ);
+- 8. im Kanton Waadt die Gemeinden
+  - – Agiez, Aigle, Allaman, Arnex-sur-Orbe, Aubonne, Avenches, Ballaigues, Baulmes, Belmont-sur-Yverdon, Berolle, Bex, Bière, Blonay, Bofflens, Bonvillars, Bougy-Villars, Bretonnières, Buchillon, Bullet, Burtigny, Chamblon, Champagne, Champtauroz, Champvent, Chardonne, Château-d’Oex, Chavannes-le-Chêne, Chêne-Pâquier, Cheseaux-Noréaz, Chessel, Chevroux, Concise, Corbeyrier, Corcelles-près-Concise, Corcelles-près-Payerne, Corseaux, Corsier-sur-Vevey, Cronay, Cuarny, Cudrefin, Curtilles, Démoret, Dompierre (VD), Donneloye, Ependes (VD), Essertines-sur-Rolle, Essertines-sur-Yverdon, Etoy, Faoug, Féchy, Fiez, Fontaines-sur-Grandson, Giez, Gimel, Grandcour, Grandevent, Grandson, Gryon, Henniez, Jongny, Juriens, La Praz, La Tour-de-Peilz, L’Abbaye, L’Abergement, Lavey-Morcles, Lavigny, Le Chenit, Le Lieu, Les Clées, Leysin, Lignerolle, Lovatens, Lucens, Mathod, Mauborget, Missy, Moiry, Molondin, Montagny-près-Yverdon, Montcherand, Montherod, Mont-la-Ville, Montreux, Moudon, Mutrux, Novalles, Noville, Ollon, Onnens (VD), Oppens, Orbe, Orges, Ormont-Dessous, Ormont-Dessus, Orzens, Pailly, Payerne, Perroy, Pompaples, Pomy, Premier, Prévonloup, Provence, Rances, Rennaz, Roche (VD), Romainmôtier-Envy, Rossinière, Rougemont, Rovray, Sainte-Croix, Saint-Légier-La Chiésaz, Saint-Livres, Saint-Oyens, Saubraz, Sergey, Suchy, Suscévaz, Tartegnin, Tévenon, Trey, Treycovagnes, Treytorrens (Payerne), Ursins, Valbroye, Valeyres-sous-Montagny, Valeyres-sous-Rances, Valeyres-sous-Ursins, Vallorbe, Vaulion, Vevey, Veytaux, Villars-Epeney, Villars-le-Comte, Villarzel, Villeneuve (VD), Vugelles-La Mothe, Vuiteboeuf, Vully-les-Lacs, Yverdon-les-Bains, Yvonand, Yvorne;
+- 9. im Kanton Zürich die Gemeinden
+  - – Bauma, Fischenthal, Elgg, Schlatt, Turbenthal, Wald, Wila;
+- 10. im Kanton Zug die Gemeinden
+  - – Oberägeri, Unterägeri, Walchwil.
 
-2.
-
-im Kanton Aargau die Gemeinden:
-– Aarau, Aarburg, Abtwil, Ammerswil, Aristau, Auenstein, Auw, Baden,
-Bad Zurzach, Baldingen, Beinwil am See, Beinwil (Freiamt), Bettwil,
-Biberstein, Birmenstorf (AG), Birr, Birrhard, Birrwil, Böbikon, Böttstein, Bözberg, Bözen, Boniswil, Boswil, Bottenwil, Brittnau, Brugg,
-Brunegg, Buchs (AG), Bünzen, Burg (AG), Buttwil, Densbüren, Dietwil, Dintikon, Döttingen, Dürrenäsch, Effingen, Egliswil, Ehrendingen,
-Eiken, Elfingen, Endingen, Ennetbaden, Erlinsbach (AG), Fahrwangen,
-Fislisbach, Freienwil, Frick, Full-Reuenthal, Gansingen, Gebenstorf,
-Geltwil, Gipf-Oberfrick, Gontenschwil, Gränichen, Habsburg, Hallwil,
-Hausen (AG), Hendschiken, Herznach, Hirschthal, Holderbank (AG),
-Holziken, Hornussen, Hunzenschwil, Kaisten, Kallern, Klingnau, Koblenz, Kölliken, Küttigen, Laufenburg, Leibstadt, Leimbach (AG),
-Lengnau (AG), Lenzburg, Leuggern, Leutwil, Lupfig, Mägenwil, Mandach, Meisterschwanden, Mellikon, Menziken, Merenschwand,
-Mettauertal, Mönthal, Möriken-Wildegg, Mühlau, Mülligen, Münchwilen (AG), Muhen, Murgenthal, Muri (AG), Neuenhof, Niederlenz, Niederrohrdorf, Oberentfelden, Oberhof, Oberkulm, Oberrohrdorf, Oberrüti, Obersiggenthal, Oeschgen, Oftringen, Othmarsingen, Reinach
-(AG), Rekingen (AG), Remigen, Rheinfelden, Rietheim, Riniken, Rothrist, Rüfenach, Rümikon, Rupperswil, Safenwil, Schafisheim, Schinznach, Schinznach-Bad, Schupfart, Schwaderloch, Seengen, Seon, Sins,
-Sisseln, Staufen, Stein (AG), Strengelbach, Suhr, Tegerfelden, Teufenthal (AG), Thalheim (AG), Turgi, Ueken, Uerkheim, Unterentfelden,
-Unterkulm, Untersiggenthal, Veltheim (AG), Villigen, Villnachern,
-Vordemwald, Waltenschwil, Wettingen, Windisch, Wislikofen, Wittnau, Wölflinswil, Würenlingen, Zeihen, Zetzwil, Zofingen;
-
-3.
-
-im Kanton Basel-Landschaft die Gemeinden:
-– Anwil, Eptingen, Häfelfingen, Kilchberg (BL), Läufelfingen, Langenbruck, Liedertswil, Liesberg, Oltingen, Roggenburg, Rothenfluh,
-Waldenburg, Zeglingen;
-
-4.
-
-im Kanton Bern die Gemeinden:
-
-4
-
-8
-
-Fassung gemäss Ziff. I der V des WBF vom 7. Mai 2018, in Kraft seit 1. Juli 2018
-(AS 2018 2289).
-
-Förderung der Beherbergungswirtschaft. V
-
-–
-
-935.121
-
-Aarberg, Aarwangen, Adelboden, Aefligen, Aegerten, Aeschi bei
-Spiez, Affoltern im Emmental, Alchenstorf, Amsoldingen, Arch, Arni
-(BE), Attiswil, Auswil, Bannwil, Bargen (BE), Bätterkinden, Beatenberg, Bellmund, Belprahon, Berken, Bettenhausen, Biel/Bienne, Bleienbach, Blumenstein, Boltigen, Bönigen, Bowil, Brenzikofen, Brienz
-(BE), Brienzwiler, Brügg, Brüttelen, Buchholterberg, Büetigen, Bühl,
-Büren an der Aare, Burgdorf, Burgistein, Busswil bei Melchnau,
-Champoz, Clavaleyres, Corcelles (BE), Corgémont, Cormoret,
-Cortébert, Court, Courtelary, Crémines, Därligen, Därstetten, Diemtigen, Diessbach bei Büren, Dotzigen, Dürrenroth, Eggiwil, Epsach,
-Eriswil, Eriz, Erlach, Erlenbach im Simmental, Ersigen, Eschert,
-Evilard, Fahrni, Farnern, Finsterhennen, Forst-Längenbühl, Freimettigen, Frutigen, Gals, Gampelen, Golaten, Gondiswil, Graben, Grandval,
-Grindelwald, Grossaffoltern, Gsteig, Gsteigwiler, Guggisberg, Gündlischwand, Gurbrü, Gurzelen, Guttannen, Habkern, Hagneck, Hasle bei
-Burgdorf, Hasliberg, Heiligenschwendi, Heimberg, Heimenhausen,
-Heimiswil, Hellsau, Hermrigen, Herzogenbuchsee, Hilterfingen,
-Höchstetten, Hofstetten bei Brienz, Homberg, Horrenbach-Buchen,
-Huttwil, Inkwil, Innertkirchen, Ins, Interlaken, Ipsach, Iseltwald, Jens,
-Kallnach, Kandergrund, Kandersteg, Kappelen, Kernenried, Kirchberg
-(BE), Koppigen, Krattigen, La Ferrière, La Neuveville, Landiswil, Langenthal, Langnau im Emmental, Lauenen, Lauperswil, Lauterbrunnen,
-Leissigen, Lengnau (BE), Lenk, Leuzigen, Ligerz, Linden, Lohnstorf,
-Lotzwil, Loveresse, Lüscherz, Lütschental, Lützelflüh, Lyss, Lyssach,
-Madiswil, Matten bei Interlaken, Meienried, Meinisberg, Meiringen,
-Melchnau, Merzligen, Mirchel, Mont-Tramelan, Mörigen, Mötschwil,
-Moutier, Münchenwiler, Müntschemier, Nidau, Niederbipp, Niederönz,
-Niederried bei Interlaken, Nods, Oberbipp, Oberburg, Oberdiessbach,
-Oberhofen am Thunersee, Oberhünigen, Oberlangenegg, Oberried am
-Brienzersee, Obersteckholz, Oberthal, Oberwil bei Büren, Oberwil im
-Simmental, Ochlenberg, Oeschenbach, Orpund, Orvin, Perrefitte, PéryLa Heutte, Petit-Val, Pieterlen, Plateau de Diesse, Pohlern, Port,
-Rebévelier, Reconvilier, Reichenbach im Kandertal, Reisiswil, Renan
-(BE), Reutigen, Riggisberg, Ringgenberg (BE), Roches (BE), Roggwil
-(BE), Rohrbach, Rohrbachgraben, Romont (BE), Röthenbach im Emmental, Rüderswil, Rüdtligen-Alchenflüh, Rüeggisberg, Rüegsau, Rumendingen, Rumisberg, Rüschegg, Rüti bei Büren, Rüti bei Lyssach,
-Rütschelen, Saanen, Safnern, Saicourt, Saint-Imier, Sauge, Saules (BE),
-Saxeten, Schangnau, Schattenhalb, Schelten, Scheuren, Schwadernau,
-Schwanden bei Brienz, Schwarzhäusern, Schwendibach, Seeberg, Seedorf (BE), Seehof, Seftigen, Signau, Sigriswil, Siselen, SoncebozSombeval, Sonvilier, Sorvilier, Spiez, St. Stephan, Steffisburg, Stocken-Höfen, Studen (BE), Sumiswald, Sutz-Lattrigen, Täuffelen, Tavannes, Teuffenthal (BE), Thierachern, Thörigen, Thun, Thunstetten,
-Trachselwald, Tramelan, Treiten, Trub, Trubschachen, Tschugg,
-Twann-Tüscherz, Uebeschi, Uetendorf, Unterlangenegg, Unterseen,
-Ursenbach, Utzenstorf, Valbirse, Villeret, Vinelz, Wachseldorn, Walk9
-
-935.121
-
-Dienstleistungsgewerbe
-
-ringen, Walliswil bei Niederbipp, Walliswil bei Wangen, Walperswil,
-Walterswil (BE), Wangen an der Aare, Wangenried, Wattenwil, Wengi,
-Wiedlisbach, Wilderswil, Wiler bei Utzenstorf, Wileroltigen, Willadingen, Wimmis, Wolfisberg, Worben, Wynau, Wynigen, Wyssachen, Zielebach, Zweisimmen, Zwieselberg;
-5.
-
-im Kanton Freiburg die Gemeinden:
-– Alterswil, Arconciel, Attalens, Autigny, Avry, Bas-Intyamon, Belfaux,
-Belmont-Broye, Billens-Hennens, Bossonnens, Botterens, Broc,
-Brünisried, Bulle Châtel-Saint-Denis, Châtel-sur-Montsalvens, Châtillon (FR), Châtonnaye, Cheiry, Chénens, Cheyers-Châbles, Corbières,
-Corminboeuf, Corserey, Cottens (FR), Courgevaux, Courtepin, Cressier
-(FR), Crésuz, Cugy (FR), Delley-Portalban, Düdingen, Echarlens, Ependes (FR), Estavayer, Ferpicloz, Fétigny, Fräschels, Fribourg, Galmiz, Gibloux, Giffers, Givisiez, Gletterens, Grandvillard, Granges
-(Veveyse), Granges-Paccot, Grangettes, Greng, Grolley, Gruyères,
-Gurmels, Hauterive (FR), Hauteville, Haut-Intyamon, Heitenried, Jaun,
-Kerzers, Kleinbösingen, La Brillaz, La Folliaz, La Roche, La Sonnaz,
-La Verrerie, Le Châtelard, Le Flon, Le Mouret, Le Pâquier (FR),
-Léchelles, Les Montets, Lully (FR), Marly, Marsens, Massonnens, Matran, Ménières, Meyriez, Mézières (FR), Misery-Courtion, Montagny
-(FR), Mont-Vully, Morlon, Muntelier, Murten, Neyruz (FR), Noréaz,
-Nuvilly, Pierrafortscha, Plaffeien, Plasselb, Pont-en-Ogoz, Ponthaux,
-Pont-la-Ville, Prévondavaux, Prez-vers-Noréaz, Rechthalten, Remaufens, Riaz, Ried bei Kerzers, Romont (FR), Rue, Saint-Aubin (FR),
-Saint-Martin (FR), Sâles, Schmitten (FR), Semsales, Senèdes, Sévaz,
-Siviriez, Sorens, St. Antoni, St. Silvester, St. Ursen, Surpierre, Tafers,
-Tentlingen, Torny, Treyvaux, Ursy, Val-de-Charmey, Vallon, Vaulruz,
-Villarsel-sur-Marly, Villars-sur-Glâne, Villaz-Saint-Pierre, Villorsonnens, Vuadens, Vuisternens-devant-Romont;
-
-6.
-
-im Kanton Schaffhausen die Gemeinden:
-– Bargen (SH), Beggingen, Beringen, Buch (SH), Büttenhardt, Dörflingen, Gächlingen, Hallau, Hemishofen, Lohn (SH), Löhningen, Merishausen, Neuhausen am Rheinfall, Neunkirch, Oberhallau, Ramsen,
-Schaffhausen, Schleitheim, Siblingen, Stein am Rhein, Stetten (SH),
-Thayngen, Trasadingen, Wilchingen;
-
-7.
-
-im Kanton Schwyz die Gemeinden:
-– Alpthal, Altendorf, Arth, Einsiedeln, Galgenen, Gersau, Illgau, Ingenbohl, Innerthal, Küssnacht (SZ), Lachen, Lauerz, Morschach, Muotathal, Oberiberg, Reichenburg, Riemenstalden, Rothenthurm, Sattel,
-Schübelbach, Schwyz, Steinen, Steinerberg, Tuggen, Unteriberg, Vorderthal, Wangen (SZ);
-
-8.
-
-im Kanton Waadt die Gemeinden:
-– Agiez, Aigle, Allaman, Arnex-sur-Orbe, Aubonne, Avenches, Ballaigues, Baulmes, Belmont-sur-Yverdon, Berolle, Bex, Bière, Blonay,
-Bofflens, Bonvillars, Bougy-Villars, Bretonnières, Buchillon, Bullet,
-
-10
-
-Förderung der Beherbergungswirtschaft. V
-
-935.121
-
-Burtigny, Chamblon, Champagne, Champtauroz, Champvent, Chardonne, Château-d’Oex, Chavannes-le-Chêne, Chêne-Pâquier, Cheseaux-Noréaz, Chessel, Chevroux, Concise, Corbeyrier, Corcelles-prèsConcise, Corcelles-près-Payerne, Corseaux, Corsier-sur-Vevey, Cronay, Cuarny, Cudrefin, Curtilles, Démoret, Dompierre (VD), Donneloye, Ependes (VD), Essertines-sur-Rolle, Essertines-sur-Yverdon, Etoy, Faoug, Féchy, Fiez, Fontaines-sur-Grandson, Giez, Gimel,
-Grandcour, Grandevent, Grandson, Gryon, Henniez, Jongny, Juriens,
-La Praz, La Tour-de-Peilz, L’Abbaye, L’Abergement, Lavey-Morcles,
-Lavigny, Le Chenit, Le Lieu, Les Clées, Leysin, Lignerolle, Lovatens,
-Lucens, Mathod, Mauborget, Missy, Moiry, Molondin, Montagny-prèsYverdon, Montcherand, Montherod, Mont-la-Ville, Montreux, Moudon, Mutrux, Novalles, Noville, Ollon, Onnens (VD), Oppens, Orbe,
-Orges, Ormont-Dessous, Ormont-Dessus, Orzens, Pailly, Payerne, Perroy, Pompaples, Pomy, Premier, Prévonloup, Provence, Rances, Rennaz, Roche (VD), Romainmôtier-Envy, Rossinière, Rougemont, Rovray, Sainte-Croix, Saint-Légier-La Chiésaz, Saint-Livres, Saint-Oyens,
-Saubraz, Sergey, Suchy, Suscévaz, Tartegnin, Tévenon, Trey,
-Treycovagnes, Treytorrens (Payerne), Ursins, Valbroye, Valeyres-sousMontagny, Valeyres-sous-Rances, Valeyres-sous-Ursins, Vallorbe,
-Vaulion, Vevey, Veytaux, Villars-Epeney, Villars-le-Comte, Villarzel,
-Villeneuve (VD), Vugelles-La Mothe, Vuiteboeuf, Vully-les-Lacs,
-Yverdon-les-Bains, Yvonand, Yvorne;
-9.
-
-im Kanton Zürich die Gemeinden:
-– Bauma, Fischenthal, Elgg, Schlatt, Turbenthal, Wald, Wila;
-
-10.
-
-im Kanton Zug die Gemeinden:
-– Oberägeri, Unterägeri, Walchwil.
-
-11
-
-935.121
-
-12
-
-Dienstleistungsgewerbe
+[^1]: SR 935.12
+[^2]: SR 220
+[^3]: [AS 2003 4317, 2010 3175 Anhang 3 Ziff. 8]
