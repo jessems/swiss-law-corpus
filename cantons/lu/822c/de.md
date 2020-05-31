@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "822c"
 title: "Finanzreglement der Luzerner Psychiatrie"
 lang: "de"
-version: "2017-07-01"
-source: "https://www.lexfind.ch/tolv/61852/de"
+version: "2020-06-01"
+source: "https://www.lexfind.ch/tolv/188431/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11686"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 822c
 Finanzreglement
 der Luzerner Psychiatrie
-vom 18. Januar 2008 (Stand 1. Juli 2017)
+vom 18. Januar 2008 (Stand 1. Juni 2020)
 
 Der Spitalrat der Luzerner Psychiatrie,
 gestützt auf § 16 Absatz 2g des Spitalgesetzes vom 11. September 2006 1,
@@ -124,8 +124,7 @@ Die Rechte und Pflichten im Zusammenhang mit der Nutzung der Liegenschaften sind
 in den entsprechenden Vereinbarungen mit dem Kanton Luzern geregelt. *
 1
 
-3 Mittelherkunft, Mittelverwendung, finanzielle
-Kompetenzen
+3 Mittelherkunft und -verwendung *
 § 7
 
 Mittelherkunft und Mittelverwendung
@@ -202,34 +201,73 @@ Direktorin sämtliche bestehenden Fonds, Drittmittel und übrigen Zuwendungen zu
 Für die Annahme oder Ablehnung, die Aufsicht über die Verwaltung und Verwendung
 von Fonds, Drittmitteln und finanziellen Zuwendungen ist der Direktor oder die Direktorin zuständig.
 
+3a Finanzielle Kompetenzen *
 § 10
 
-Finanzielle Kompetenzen und Zeichnungsbefugnisse
-Der Direktor oder die Direktorin kann
-a.
-im Rahmen des Budgets gebundene Ausgaben tätigen,
-b.
-im Rahmen des Budgets Lieferungen, Dienstleistungen sowie Arbeiten vergeben
-und sonstige Verpflichtungen eingehen, sofern im Einzelfall der Gesamtbetrag
-von 500 000 Franken nicht überschritten wird,
-c.
-Zivilprozesse führen und Vergleiche abschliessen, sofern der Streitwert 100 000
-Franken nicht übersteigt.
+Zeichnungsbefugnisse im Zahlungsverkehr *
+Für den gesamten Zahlungsverkehr in der Luzerner Psychiatrie gilt grundsätzlich die
+Kollektivunterschrift zu zweien. Dies gilt insbesondere auch für den elektronischen Zahlungsverkehr. Die hierfür notwendigen Zeichnungsbefugnisse innerhalb der Kader regelt
+der Direktor oder die Direktorin. *
+a. * …
+b. * …
+c. * …
 2
-Über die Gewährung, Aufnahme und Rückzahlung von Darlehen sowie über Kapitalanlagen entscheidet der Spitalrat. Ausgenommen sind kurzfristige Festgeldanlagen in
-Schweizer Franken, über die der Direktor oder die Direktorin im Rahmen des Liquiditätsmanagements beschliesst.
+…*
 1
 
 3
 
-Der Direktor oder die Direktorin kann ihre Ausgabenkompetenz ganz oder teilweise
-delegieren. Er oder sie regelt die Zeichnungsbefugnis der Mitarbeiter und Mitarbeiterinnen im Unterschriftenreglement beziehungsweise in den Stellenbeschreibungen.
+…*
+
 4
 
-Für alle finanziellen Verpflichtungen, die die Kompetenz des Direktors oder der Direktorin übersteigen, ist der Spitalrat zuständig.
+…*
+
 5
 
-Der Direktor oder die Direktorin regelt die Zeichnungsberechtigungen für den Zahlungsverkehr. Es gilt grundsätzlich die Kollektivunterschrift zu zweien.
+…*
+
+§ 10a *
+
+Kompetenzen im operativen Geschäft
+Im Rahmen des Versorgungsauftrages, des Budgets und des branchenüblichen Tagesgeschäftes kann der Direktor oder die Direktorin Einkäufe und Verkäufe tätigen, Dienstleistungen und Arbeiten vergeben sowie sonstige Verpflichtungen eingehen. Er kann diese Kompetenz delegieren.
+1
+
+Nr. 822c
+
+5
+
+§ 10b *
+
+Neu- und Ersatzinvestitionen
+Neu- und Ersatzinvestitionen über 500 000 Franken sind durch den Spitalrat zu beschliessen.
+1
+
+§ 10c *
+
+Zivilprozesse
+Der Direktor oder die Direktorin kann Zivilprozesse führen und Vergleiche abschliessen, sofern der Streitwert 100 000 Franken nicht übersteigt
+1
+
+§ 10d *
+
+Darlehen und Anlagen
+Über die Gewährung, Aufnahme und Rückzahlung von Darlehen sowie über Kapitalanlagen entscheidet der Spitalrat. Ausgenommen sind kurzfristige Festgeldanlagen in
+Schweizer Franken, über die der Direktor oder die Direktorin im Rahmen des Liquidiätsmanagements beschliesst
+1
+
+§ 10e *
+
+Eventualverpflichtungen
+Der Direktor kann über Eventualverpflichtungen beschliessen, sofern der Wert im Einzelfall 150 000 Franken und gesamthaft 300 000 Franken pro Jahr nicht übersteigt.
+1
+
+§ 10f *
+
+Projekte
+Projekte können durch den Spitalrat sowie durch den Direktor oder die Direktorin in
+Auftrag gegeben werden. Projektierungskosten über 200 000 Franken bedürfen der Zustimmung des Spitalrates.
+1
 
 § 11
 
@@ -237,10 +275,6 @@ Der Direktor oder die Direktorin regelt die Zeichnungsberechtigungen für den Za
 Der Direktor oder die Direktorin stellt die Einhaltung der gesetzlichen Bestimmungen
 für die Vergabe von öffentlichen Aufträgen sicher.
 1
-
-Nr. 822c
-
-5
 
 4 Leistungserfassung und Fakturierung
 § 12
@@ -256,6 +290,10 @@ Fakturierung, Mahn- und Inkassowesen
 Der Direktor oder die Direktorin regelt die Fakturierung sowie das Mahn- und Inkassowesen und die Einhaltung der rechtlichen Vorschriften. Das Inkassowesen kann ganz
 oder teilweise an Dritte delegiert werden.
 1
+
+6
+
+Nr. 822c
 
 5 Geschäftsbericht und Revision
 § 14
@@ -295,9 +333,9 @@ Der Spitalrat und der Direktor oder die Direktorin stellen der Revisionsstelle a
 Inkrafttreten
 Das Finanzreglement tritt am 1. Februar 2008 in Kraft. Es ist zu veröffentlichen.
 
-6
-
 Nr. 822c
+
+7
 
 Änderungstabelle - nach Paragraf
 Element
@@ -313,11 +351,28 @@ Erlass
 § 5 Abs. 1
 §6
 § 6 Abs. 1
+Titel 3
 § 7 Abs. 1, c.
 § 7 Abs. 1, g.
 § 7 Abs. 2
 § 7 Abs. 2
 § 8 Abs. 3
+Titel 3a
+§ 10
+§ 10 Abs. 1
+§ 10 Abs. 1, a.
+§ 10 Abs. 1, b.
+§ 10 Abs. 1, c.
+§ 10 Abs. 2
+§ 10 Abs. 3
+§ 10 Abs. 4
+§ 10 Abs. 5
+§ 10a
+§ 10b
+§ 10c
+§ 10d
+§ 10e
+§ 10f
 § 15 Abs. 1
 
 Beschlussdatum
@@ -333,11 +388,28 @@ Beschlussdatum
 18.05.2017
 15.12.2011
 18.05.2017
+13.05.2020
 18.05.2017
 15.12.2011
 15.12.2011
 18.05.2017
 18.05.2017
+13.05.2020
+13.05.2020
+13.05.2020
+13.05.2020
+13.05.2020
+13.05.2020
+13.05.2020
+13.05.2020
+13.05.2020
+13.05.2020
+13.05.2020
+13.05.2020
+13.05.2020
+13.05.2020
+13.05.2020
+13.05.2020
 18.05.2017
 
 Inkrafttreten
@@ -353,11 +425,28 @@ Inkrafttreten
 01.07.2017
 01.01.2012
 01.07.2017
+01.06.2020
 01.07.2017
 01.01.2012
 01.01.2012
 01.07.2017
 01.07.2017
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
 01.07.2017
 
 Änderung
@@ -379,6 +468,23 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
 
 Fundstelle G
 G 2008 58
@@ -393,16 +499,33 @@ G 2011 406
 G 2017-065
 G 2011 406
 G 2017-065
+G 2020-038
 G 2017-065
 G 2011 406
 G 2011 406
 G 2017-065
 G 2017-065
+G 2020-038
+G 2020-038
+G 2020-038
+G 2020-038
+G 2020-038
+G 2020-038
+G 2020-038
+G 2020-038
+G 2020-038
+G 2020-038
+G 2020-038
+G 2020-038
+G 2020-038
+G 2020-038
+G 2020-038
+G 2020-038
 G 2017-065
+
+8
 
 Nr. 822c
-
-7
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -424,6 +547,23 @@ Beschlussdatum
 18.05.2017
 18.05.2017
 18.05.2017
+13.05.2020
+13.05.2020
+13.05.2020
+13.05.2020
+13.05.2020
+13.05.2020
+13.05.2020
+13.05.2020
+13.05.2020
+13.05.2020
+13.05.2020
+13.05.2020
+13.05.2020
+13.05.2020
+13.05.2020
+13.05.2020
+13.05.2020
 
 Inkrafttreten
 01.02.2008
@@ -444,6 +584,23 @@ Inkrafttreten
 01.07.2017
 01.07.2017
 01.07.2017
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
 
 Element
 Erlass
@@ -464,6 +621,23 @@ Erlass
 § 7 Abs. 2
 § 8 Abs. 3
 § 15 Abs. 1
+Titel 3
+Titel 3a
+§ 10
+§ 10 Abs. 1
+§ 10 Abs. 1, a.
+§ 10 Abs. 1, b.
+§ 10 Abs. 1, c.
+§ 10 Abs. 2
+§ 10 Abs. 3
+§ 10 Abs. 4
+§ 10 Abs. 5
+§ 10a
+§ 10b
+§ 10c
+§ 10d
+§ 10e
+§ 10f
 
 Änderung
 Erstfassung
@@ -484,6 +658,23 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 Fundstelle G
 G 2008 58
@@ -504,3 +695,20 @@ G 2017-065
 G 2017-065
 G 2017-065
 G 2017-065
+G 2020-038
+G 2020-038
+G 2020-038
+G 2020-038
+G 2020-038
+G 2020-038
+G 2020-038
+G 2020-038
+G 2020-038
+G 2020-038
+G 2020-038
+G 2020-038
+G 2020-038
+G 2020-038
+G 2020-038
+G 2020-038
+G 2020-038
