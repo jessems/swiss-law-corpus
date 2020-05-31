@@ -4,8 +4,8 @@ sr: "700.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/310"
 title: "Raumplanungsverordnung vom 28. Juni 2000 (RPV)"
 lang: "rm"
-version: "2020-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/310/20200301/rm/pdf-a/fedlex-data-admin-ch-eli-cc-2000-310-20200301-rm-pdf-a.pdf"
+version: "2020-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/310/20200601/rm/pdf-a/fedlex-data-admin-ch-eli-cc-2000-310-20200601-rm-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ La translaziun d’in decret federal serva a l’infurmaziun, n’ha dentant nag
 Ordinaziun
 davart la planisaziun dal territori
 (OPT)
-dals 28 da zercladur 2000 (versiun dal 1. da mars 2020)
+dals 28 da zercladur 2000 (versiun dal 1. da zercladur 2020)
 
 Il Cussegl federal svizzer,
 sa basond sin la Lescha federala dals 22 da zercladur 19791 davart la planisaziun dal
@@ -1991,7 +1991,7 @@ ordinaziun:
 
 1.
 
-chantun Genevra
+...
 
 2.
 
@@ -1999,14 +1999,12 @@ chantun Genevra
 
 3.
 
-chantun Sviz, uschè ditg che la midada dals 23 d’october 2019 da la Lescha
-da planisaziun e da construcziun dal chantun Sviz dals 14 da matg 1987
-(Planungs- und Baugesetz [PBG; SRSZ 400.100]) n’è betg entrada en vigur
+...
 
 4.
 
 chantun Turitg
 
 Integrà tras la cifra I da l’O dals 10 d’avr. 2019 (AS 2019 1309). Rectifitgà tenor la cifra I
-da l’O dals 13 da nov. 2019 (AS 2019 3565) e dals 29 da schan. 2020, en vigur dapi il
-1. da mars 2020 (AS 2020 405).
+da l’O dals 13 da nov. 2019 (AS 2019 3565), dals 29 da schan. 2020 (AS 2020 405) e dals
+29 d’avr. 2020, en vigur dapi il 1. da zer. 2020 (AS 2020 1651).

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/310"
 title: "Ordonnance du 28 juin 2000 sur l'aménagement du territoire (OAT)"
 short: "OAT"
 lang: "fr"
-version: "2020-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/310/20200301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-310-20200301-fr-pdf-a.pdf"
+version: "2020-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/310/20200601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-310-20200601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’aménagement du territoire
 700.1
 
 (OAT)
-du 28 juin 2000 (Etat le 1er mars 2020)
+du 28 juin 2000 (Etat le 1er juin 2020)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 22 juin 1979 sur l’aménagement du territoire (LAT)1;
@@ -1957,7 +1957,7 @@ Vu l’art. 38a, al. 5, LAT et l’art. 52a, al. 5, de la présente ordonnance, 
 
 1.
 
-Canton de Genève
+...
 
 2.
 
@@ -1965,17 +1965,15 @@ Canton de Genève
 
 3.
 
-Canton de Schwyz, tant que la modification du 23 octobre 2019 de la loi du
-14 mai 1987 sur l’aménagement et les constructions du canton de Schwyz
-(Planungs- und Baugesetz [PBG; SRSZ 400.100]) n’est pas entrée en vigueur
+...
 
 4.
 
 Canton de Zurich
 
 Introduite par le ch. I de l’O du 10 avr. 2019 (RO 2019 1309). Mise à jour par le ch. I des
-O du 13 nov. 2019 (RO 2019 3565) et du 29 janv. 2020, en vigueur depuis le
-1er mars 2020 (RO 2020 405).
+O du 13 nov. 2019 (RO 2019 3565), du 29 janv. 2020 (RO 2020 405) et du 29 avr. 2020,
+en vigueur depuis le 1er juin 2020 (RO 2020 1651).
 
 29
 
