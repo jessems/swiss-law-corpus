@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/141"
 title: "Verordnung 2 vom 13. März 2020 über Massnahmen zur Bekämpfung des Coronavirus (COVID-19) (COVID-19-Verordnung 2)"
 lang: "de"
-version: "2020-05-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/141/20200530/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-141-20200530-de-pdf-a.pdf"
+version: "2020-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/141/20200601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-141-20200601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Coronavirus (COVID-19)
 818.101.24
 
 (COVID-19-Verordnung 2)
-vom 13. März 2020 (Stand am 30. Mai 2020)
+vom 13. März 2020 (Stand am 1. Juni 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 7 des Epidemiengesetzes vom 28. September 20121 (EpG),
@@ -1053,7 +1053,8 @@ j.
 Hotels und Beherbergungsbetriebe sowie Stellplätze für Wohnwagen und
 Wohnmobile, die für eine Dauermiete oder für Fahrende vorgesehen sind;
 
-k.77 Gottesdienste und andere religiöse Veranstaltungen sowie Bestattungen.78
+k.77 Gottesdienste und andere religiöse Veranstaltungen sowie Bestattungen;
+l.78 Unterschriftensammlungen im öffentlichen Raum.79
 3bis Für
 
 die Restaurationsbetriebe nach Absatz 3 Buchstabe bbis gilt nebst dem
@@ -1079,29 +1080,26 @@ Zwischen 00.00 Uhr und 06.00 Uhr müssen die Restaurationsbetriebe geschlossen b
 
 e.
 
-Den Betrieben ist nur die Abgabe von Speisen und Getränken erlaubt; weitere Angebote wie Konzerte oder Spiele sind untersagt.79
+Den Betrieben ist nur die Abgabe von Speisen und Getränken erlaubt; weitere Angebote wie Konzerte oder Spiele sind untersagt.80
 
 3ter Für Gottesdienste und andere religiöse Veranstaltungen sowie Bestattungen nach
 
 Absatz 3 Buchstabe k muss eine verantwortliche Person bezeichnet werden (Organisator). Besteht keine genügende Gewähr dafür, dass die Distanzregeln eingehalten
 werden können, gilt nebst dem Schutzkonzept nach Artikel 6a Folgendes:
+a.
 
 77
 78
 79
-
-a.
+80
 
 Der Organisator muss nach entsprechender Information von allen Teilnehmerinnen und Teilnehmern Vorname, Nachname und Telefonnummer in
 einer Präsenzliste erfassen.
 
-b.
-
-Er muss die Präsenzliste zwecks Identifizierung und Benachrichtigung ansteckungsverdächtiger Personen (Art. 33 EpG) der zuständigen kantonalen
-Stelle auf deren Anfrage hin weiterleiten.
-
 Fassung gemäss Ziff. I der V vom 20. Mai 2020 (Gottesdienste und andere religiöse
 Veranstaltungen sowie Bestattungen), in Kraft seit 28. Mai 2020 (AS 2020 1751).
+Eingefügt durch Ziff. I der V vom 27. Mai 2020 (Unterschriftensammlungen), in Kraft
+seit 1. Juni 2020 (AS 2020 1827).
 Fassung gemäss Ziff. I der V vom 29. April 2020 (Transitionsschritt 2: Schulen und
 Einkaufsläden sowie Sportbereich), in Kraft seit 11. Mai 2020 (AS 2020 1401).
 Eingefügt durch Ziff. I der V vom 8. Mai 2020 (Transitionsschritt 2: Restaurationsbetriebe), in Kraft seit 11. Mai 2020 (AS 2020 1499).
@@ -1109,12 +1107,18 @@ Eingefügt durch Ziff. I der V vom 8. Mai 2020 (Transitionsschritt 2: Restaurati
 17
 
 818.101.24
-c.
 
 Krankheitsbekämpfung
 
+b.
+
+Er muss die Präsenzliste zwecks Identifizierung und Benachrichtigung ansteckungsverdächtiger Personen (Art. 33 EpG) der zuständigen kantonalen
+Stelle auf deren Anfrage hin weiterleiten.
+
+c.
+
 Er darf die Daten der Präsenzliste zu keinen anderen Zwecken bearbeiten
-und muss sie spätestens nach 14 Tagen löschen.80
+und muss sie spätestens nach 14 Tagen löschen.81
 
 4 Im Bereich des Sports sind folgende Aktivitäten zulässig, einschliesslich der Nut-
 
@@ -1131,7 +1135,7 @@ nationalen Kaders eines nationalen Sportverbands sind und als Einzelpersonen, in
 
 c.
 
-Trainings von Angehörigen der Teams, die einer Liga mit überwiegend professionellem Spielbetrieb angehören.81
+Trainings von Angehörigen der Teams, die einer Liga mit überwiegend professionellem Spielbetrieb angehören.82
 
 5 Für Aktivitäten nach Absatz 4 muss ein Schutzkonzept nach Artikel 6a erarbeitet
 
@@ -1142,9 +1146,9 @@ Betreibern von Anlagen, die für solche Aktivitäten genutzt werden; und
 
 b.
 
-Organisatoren solcher Aktivitäten, namentlich Vereinen.82
+Organisatoren solcher Aktivitäten, namentlich Vereinen.83
 
-Art. 6a83
+Art. 6a84
 
 Schutzkonzept
 
@@ -1152,7 +1156,7 @@ Schutzkonzept
 
 gen nach Artikel 6 Absätze 3 und 4 müssen durch die Erarbeitung und Umsetzung
 eines Schutzkonzepts gewährleisten, dass das Übertragungsrisiko minimiert wird
-für:84
+für:85
 a.
 
 Kundinnen und Kunden, Besucherinnen und Besucher sowie Teilnehmerinnen und Teilnehmer; und
@@ -1164,15 +1168,12 @@ die im Betrieb oder an der Veranstaltung tätigen Personen.
 2 Das BAG legt in Zusammenarbeit mit dem SECO die gesundheits- und arbeits-
 
 rechtlichen Vorgaben bezüglich der Schutzkonzepte fest. Es legt in Zusammenarbeit
-mit dem BASPO die Vorgaben für die Schutzkonzepte nach Artikel 6 Absatz 5
-fest.85
 
-80
 81
 82
 83
-
 84
+
 85
 
 18
@@ -1188,24 +1189,24 @@ gefährdete Arbeitnehmer/innen; Pflichten der Arbeitgeber), in Kraft vom 27. Apr
 bis zum 8. Juni 2020 (AS 2020 1249 1401).
 Fassung gemäss Ziff. I der V vom 29. April 2020 (Transitionsschritt 2: Schulen und
 Einkaufsläden sowie Sportbereich), in Kraft seit 11. Mai 2020 (AS 2020 1401).
-Fassung gemäss Ziff. I der V vom 29. April 2020 (Transitionsschritt 2: Schulen und
-Einkaufsläden sowie Sportbereich), in Kraft seit 11. Mai 2020 (AS 2020 1401).
 
 COVID-19-Verordnung 2
 
 818.101.24
 
+mit dem BASPO die Vorgaben für die Schutzkonzepte nach Artikel 6 Absatz 5
+fest.86
 3 Die Branchen-, Berufs- oder Sportverbände erarbeiten nach Möglichkeit branchenoder bereichsbezogene Grobkonzepte, welche die Vorgaben nach Absatz 2 beachten.
-Sie hören hierzu die Sozialpartner an.86
+Sie hören hierzu die Sozialpartner an.87
 4 Die Betreiber und Organisatoren stützen ihre Schutzkonzepte vorzugsweise auf die
 Grobkonzepte ihrer Branchen oder Verbände nach Absatz 3 ab oder direkt auf die
-Vorgaben nach Absatz 2.87
+Vorgaben nach Absatz 2.88
 5 Die
 
 zuständigen kantonalen Behörden schliessen einzelne Einrichtungen oder
 verbieten einzelne Veranstaltungen, falls kein ausreichendes Schutzkonzept vorliegt
 oder dieses nicht eingehalten wird.
-Art. 6b88
+Art. 6b89
 
 Versammlungen von Gesellschaften
 
@@ -1225,14 +1226,15 @@ durch einen vom Veranstalter bezeichneten unabhängigen Stimmrechtvertreter.
 
 2 Der Veranstalter entscheidet während der Frist gemäss Artikel 12 Absatz 10. Die
 Anordnung muss spätestens vier Tage vor der Veranstaltung schriftlich mitgeteilt
-oder elektronisch veröffentlicht werden.89
+oder elektronisch veröffentlicht werden.90
 
-Art. 790
+Art. 791
 
 Ausnahmen
 
 Die zuständige kantonale Behörde kann Ausnahmen von den Verboten nach den
-Artikeln 5–6 bewilligen, wenn:91
+Artikeln 5–6 bewilligen, wenn:92
+a.
 
 86
 87
@@ -1240,18 +1242,12 @@ Artikeln 5–6 bewilligen, wenn:91
 89
 90
 91
-
-a.
+92
 
 überwiegende öffentliche Interessen dies gebieten, beispielsweise für Bildungseinrichtungen und bei Versorgungproblemen; und
 
-b.
-
-von der Ausbildungsinstitution, dem Veranstalter oder dem Betreiber ein
-Schutzkonzept vorgelegt wird, das folgende Präventionsmassnahmen umfasst:
-1. Massnahmen zum Ausschluss von Personen, die krank sind oder sich
-krank fühlen,
-
+Fassung gemäss Ziff. I der V vom 29. April 2020 (Transitionsschritt 2: Schulen und
+Einkaufsläden sowie Sportbereich), in Kraft seit 11. Mai 2020 (AS 2020 1401).
 Fassung gemäss Ziff. I der V vom 29. April 2020 (Transitionsschritt 2: Schulen und
 Einkaufsläden sowie Sportbereich), in Kraft seit 11. Mai 2020 (AS 2020 1401).
 Fassung gemäss Ziff. I der V vom 29. April 2020 (Transitionsschritt 2: Schulen und
@@ -1266,23 +1262,26 @@ Fassung gemäss Ziff. I der V vom 8. Mai 2020 (Transitionsschritt 2: Restauratio
 19
 
 818.101.24
+b.
 
 Krankheitsbekämpfung
 
-2.
-3.
-
-Massnahmen zum Schutz von besonders gefährdeten Personen,
-Massnahmen zur Information der anwesenden Personen über allgemeine Schutzmassnahmen wie Händehygiene, Abstandhalten oder Hustenund Schnupfenhygiene,
-4.92 Anpassungen der räumlichen Verhältnisse so, dass die Empfehlungen
+von der Ausbildungsinstitution, dem Veranstalter oder dem Betreiber ein
+Schutzkonzept vorgelegt wird, das folgende Präventionsmassnahmen umfasst:
+1. Massnahmen zum Ausschluss von Personen, die krank sind oder sich
+krank fühlen,
+2. Massnahmen zum Schutz von besonders gefährdeten Personen,
+3. Massnahmen zur Information der anwesenden Personen über allgemeine Schutzmassnahmen wie Händehygiene, Abstandhalten oder Hustenund Schnupfenhygiene,
+4.93 Anpassungen der räumlichen Verhältnisse so, dass die Empfehlungen
 des BAG betreffend Hygiene und soziale Distanz eingehalten werden.
-Art. 7a93
+
+Art. 7a94
 
 Versorgung der Bevölkerung mit Lebensmitteln
 
 1 Postanbieterinnen im Sinne von Artikel 1 Buchstabe a der Postverordnung vom
 
-29. August 201294 sind ermächtigt, der Bevölkerung online bestellte Lebensmittel
+29. August 201295 sind ermächtigt, der Bevölkerung online bestellte Lebensmittel
 und Gegenstände für den täglichen Bedarf an sieben Tagen pro Woche in allen
 Landesteilen zuzustellen.
 2 Eine Ausnahmebewilligung des SECO für Sonntagsarbeit und eine Ausnahmebewilligung vom Sonntagsfahrverbot für entsprechende Versorgungsfahrten sind dafür
@@ -1290,22 +1289,22 @@ nicht erforderlich, vorausgesetzt die Postanbieterin ist bei der Eidgenössische
 Postkommission gemeldet.
 3 In Anwendung von Artikel 3 Absatz 3 des Strassenverkehrsgesetzes vom 19. De-
 
-zember 195895 sind die Postanbieterinnen für Fahrten nach Absatz 1 zudem von der
+zember 195896 sind die Postanbieterinnen für Fahrten nach Absatz 1 zudem von der
 Einhaltung von Fahrverboten und anderen Verkehrsbeschränkungen, insbesondere
 in Innenstädten und Fussgängerzonen, befreit.
-Art. 7b96
+Art. 7b97
 
 Grundversorgung durch die Post
 
-Das UVEK kann auf begründeten Antrag der Post die lokale, regionale oder überregionale vorübergehende Einschränkung oder die vorübergehende punktuelle Einstellung von Diensten der Grundversorgung in den Bereichen Postdienst und Dienstleistungen des Zahlungsverkehrs gemäss Postgesetz vom 17. Dezember 201097 (PG)
+Das UVEK kann auf begründeten Antrag der Post die lokale, regionale oder überregionale vorübergehende Einschränkung oder die vorübergehende punktuelle Einstellung von Diensten der Grundversorgung in den Bereichen Postdienst und Dienstleistungen des Zahlungsverkehrs gemäss Postgesetz vom 17. Dezember 201098 (PG)
 genehmigen. Der Waren- und Zahlungsverkehr gemäss PG muss wenn immer möglich aufrechterhalten werden.
 
-92
 93
 94
 95
 96
 97
+98
 
 20
 
@@ -1321,7 +1320,7 @@ SR 783.0
 
 COVID-19-Verordnung 2
 
-Art. 7c98
+Art. 7c99
 
 818.101.24
 
@@ -1329,37 +1328,36 @@ Verbot von Menschenansammlungen im öffentlichen Raum
 
 1 Menschenansammlungen von mehr als 30 Personen im öffentlichen Raum, na-
 
-mentlich auf öffentlichen Plätzen, auf Spazierwegen und in Parkanlagen, sind verboten; ausgenommen sind Ansammlungen von Schulkindern auf Pausenplätzen.99
+mentlich auf öffentlichen Plätzen, auf Spazierwegen und in Parkanlagen, sind verboten; ausgenommen sind Ansammlungen von Schulkindern auf Pausenplätzen.100
 2 Bei Ansammlungen von bis zu 30 Personen sind die Empfehlungen des BAG
 betreffend Hygiene und soziale Distanz zu beachten; die Empfehlungen zur Distanz
 sind nicht anwendbar bei Personen, bei denen die Einhaltung unzweckmässig ist,
-namentlich bei Schulkindern, Eltern mit ihren Kindern oder Personen, die nachweislich im gleichen Haushalt leben.100
+namentlich bei Schulkindern, Eltern mit ihren Kindern oder Personen, die nachweislich im gleichen Haushalt leben.101
 3 Die Polizei und weitere durch die Kantone ermächtigte Vollzugsorgane sorgen für
 die Einhaltung der Vorgaben im öffentlichen Raum.
 
-Art. 7d101
+Art. 7d102
 
 Präventionsmassnahmen auf Baustellen und in der Industrie
 
 1 Die Arbeitgeber im Bauhaupt- und -nebengewerbe und in der Industrie sind ver-
 
 pflichtet, die Empfehlungen des BAG betreffend Hygiene und soziale Distanz einzuhalten. Hierzu sind namentlich die Anzahl der anwesenden Personen auf Baustellen oder in Betrieben entsprechend zu limitieren, die Baustellen- und Betriebsorganisation anzupassen und die Nutzung namentlich von Pausenräumen und Kantinen in
-geeigneter Weise zu beschränken.102
+geeigneter Weise zu beschränken.103
 2 In Anwendung der Gesundheitsschutzbestimmungen von Artikel 6 des Arbeitsge-
 
-setzes vom 13. März 1964103 obliegt der Vollzug von Absatz 1 den Vollzugsbehörden des Arbeitsgesetzes und des Bundesgesetzes vom 20. März 1981104 über die
+setzes vom 13. März 1964104 obliegt der Vollzug von Absatz 1 den Vollzugsbehörden des Arbeitsgesetzes und des Bundesgesetzes vom 20. März 1981105 über die
 Unfallversicherung.
 3 Die zuständigen kantonalen Behörden können einzelne Betriebe oder Baustellen
 schliessen, falls die Pflichten nach Absatz 1 nicht eingehalten werden.
 
-Art. 7e105
+Art. 7e106
 
 Ausnahmen für Kantone in besonderen Gefährdungslagen
 
 1 Besteht in einem Kanton aufgrund der epidemiologischen Situation eine besondere
 
 Gefahr für die Gesundheit der Bevölkerung, so kann der Bundesrat ihn auf begründetes Gesuch hin ermächtigen, für eine begrenzte Zeit und für bestimmte Regionen
-98
 99
 100
 101
@@ -1367,6 +1365,7 @@ Gefahr für die Gesundheit der Bevölkerung, so kann der Bundesrat ihn auf begr�
 103
 104
 105
+106
 
 Eingefügt durch Ziff. I der V vom 20. März 2020, in Kraft vom 21. März 2020 bis zum
 8. Juni 2020 (AS 2020 863 1401).
@@ -1409,7 +1408,7 @@ c.
 Die Sozialpartner stimmen den in Absatz 1 vorgesehenen Massahmen nach
 Anhörung zu.
 
-d.106 Die Versorgung der Bevölkerung mit Gütern des täglichen Bedarfs und mit
+d.107 Die Versorgung der Bevölkerung mit Gütern des täglichen Bedarfs und mit
 wesentlichen Dienstleistungen und die Versorgung der Gesundheitseinrichtungen sowie von deren Zuliefererbetrieben bleiben gewährleistet.
 e.
 
@@ -1421,12 +1420,12 @@ Ausbleibens von Grenzgängern beeinträchtigt.
 Bundesrates hinaus, so entfällt für diesen die Kurzarbeitszeitentschädigung des
 Bundes.
 4 Der Bundesrat kann einzelne für die Verfügbarkeit von Gütern des täglichen Bedarfs und von wesentlichen Dienstleistungen relevante Wirtschaftsbranchen oder
-Betriebe von der Beschränkung oder Einstellung der Tätigkeit ausnehmen.107
+Betriebe von der Beschränkung oder Einstellung der Tätigkeit ausnehmen.108
 5 Betriebe, die dem kantonalen Arbeitsinspektorat gegenüber glaubhaft machen, dass
 
 sie die Präventionsmassnahmen nach Artikel 7d Absatz 1 umsetzen, können ihren
 Betrieb weiterführen.
-Art. 8108
+Art. 8109
 
 Kontrollen der Vollzugsorgane und Mitwirkungspflichten
 
@@ -1435,19 +1434,19 @@ Kontrollen der Vollzugsorgane und Mitwirkungspflichten
 ten jederzeit unangemeldet Kontrollen durchführen.
 2 Die Betreiber, Veranstalter und Arbeitgeber haben den zuständigen kantonalen
 
-Behörden den Zutritt zu den Räumlichkeiten und Örtlichkeiten zu gewähren.109
+Behörden den Zutritt zu den Räumlichkeiten und Örtlichkeiten zu gewähren.110
 3 Die Anordnungen der zuständigen kantonalen Behörden bei deren Kontrollen vor
 
 Ort sind unverzüglich umzusetzen.
 
-106
+107
 
 Fassung gemäss Ziff. I der V vom 1. April 2020, in Kraft seit 2. April 2020
 (AS 2020 1131).
-107 Fassung gemäss Ziff. I der V vom 1. April 2020, in Kraft seit 2. April 2020
+108 Fassung gemäss Ziff. I der V vom 1. April 2020, in Kraft seit 2. April 2020
 (AS 2020 1131).
-108 In Kraft bis zum 8. Juni 2020 (AS 2020 1401).
-109 Fassung gemäss Ziff. I der V vom 1. April 2020, in Kraft seit 2. April 2020
+109 In Kraft bis zum 8. Juni 2020 (AS 2020 1401).
+110 Fassung gemäss Ziff. I der V vom 1. April 2020, in Kraft seit 2. April 2020
 (AS 2020 1131).
 
 22
@@ -1456,27 +1455,27 @@ COVID-19-Verordnung 2
 
 818.101.24
 
-Art. 9110
+Art. 9111
 
-4. Kapitel: Gesundheitsversorgung111
+4. Kapitel: Gesundheitsversorgung112
 Art. 10
 
-Meldepflicht112
+Meldepflicht113
 
 Die Kantone sind verpflichtet, dem KSD regelmässig Folgendes zu melden:
 a.
 
 Gesamtzahl und Auslastung der Spitalbetten;
 
-b.113 Gesamtzahl und Auslastung der Spitalbetten, die für die Behandlung von
+b.114 Gesamtzahl und Auslastung der Spitalbetten, die für die Behandlung von
 COVID-19-Erkrankungen bestimmt sind, sowie Anzahl der aktuell behandelten Patientinnen und Patienten mit einer COVID-19-Erkrankung;
-c.114 Gesamtzahl und Auslastung der Spitalbetten der Intensivpflege sowie Anzahl der aktuell in Intensivpflege behandelten und beatmeten Patientinnen
+c.115 Gesamtzahl und Auslastung der Spitalbetten der Intensivpflege sowie Anzahl der aktuell in Intensivpflege behandelten und beatmeten Patientinnen
 und Patienten mit einer COVID-19-Erkrankung;
 d.
 
 Gesamtzahl und Auslastung von Geräten zur extrakorporalen Membranoxygenierung (ECMO);
 
-e.115 ...
+e.116 ...
 f.
 
 Angaben zur Verfügbarkeit von Medizinal- und Pflegepersonal in Spitälern;
@@ -1485,13 +1484,12 @@ g.
 
 maximale Kapazität, namentlich Gesamtzahl aller Patientinnen und Patienten und Gesamtzahl von COVID-19-Patientinnen und -Patienten, die von ihren Spitälern unter Berücksichtigung der verfügbaren Betten und des verfügbaren Personals behandelt werden können.
 
-Art. 10a116
+Art. 10a117
 
-Spitäler und Kliniken117
+Spitäler und Kliniken118
 
-1 ...118
+1 ...119
 
-110
 111
 112
 113
@@ -1500,6 +1498,7 @@ Spitäler und Kliniken117
 116
 117
 118
+119
 
 Aufgehoben durch Ziff. I der V vom 1. April 2020, mit Wirkung seit 2. April 2020
 (AS 2020 1131).
@@ -1529,7 +1528,7 @@ Krankheitsbekämpfung
 2 Die Kantone stellen sicher, dass in Spitälern und Kliniken im stationären Bereich
 
 für COVID-19-Patientinnen und -Patienten sowie für weitere medizinisch dringend
-angezeigte Untersuchungen und Behandlungen ausreichende Kapazitäten (namentlich Betten und Fachpersonal) zur Verfügung stehen, insbesondere in den Abteilungen der Intensivpflege und der Allgemeinen Inneren Medizin.119
+angezeigte Untersuchungen und Behandlungen ausreichende Kapazitäten (namentlich Betten und Fachpersonal) zur Verfügung stehen, insbesondere in den Abteilungen der Intensivpflege und der Allgemeinen Inneren Medizin.120
 3 Sie können zu diesem Zweck die Spitäler und Kliniken verpflichten:
 
 a.
@@ -1540,36 +1539,36 @@ Abruf bereitzuhalten; und
 b.
 
 medizinisch nicht dringend angezeigte Untersuchungen und Behandlungen
-zu beschränken oder einzustellen.120
+zu beschränken oder einzustellen.121
 
 4 Die Spitäler und Kliniken müssen dafür sorgen, dass im ambulanten und im statio-
 
 nären Bereich die Versorgung mit Arzneimitteln für COVID-19-Patientinnen und
 -Patienten sowie für weitere medizinisch dringend angezeigte Untersuchungen und
-Behandlungen gewährleistet ist.121
-5 ...122
+Behandlungen gewährleistet ist.122
+5 ...123
 
-Art. 10abis 123 Kostenübernahme für diagnostische molekularbiologische Analysen
+Art. 10abis 124 Kostenübernahme für diagnostische molekularbiologische Analysen
 1 Soweit die Kosten von diagnostischen molekularbiologischen Analysen auf SARSCoV-2 bei symptomatischen Personen, welche die klinischen Kriterien gemäss den
-Verdachts-, Beprobungs- und Meldekriterien des BAG vom 22. April 2020124 erfüllen, nicht nach dem Bundesgesetz vom 18. März 1994125 über die Krankenversicherung und dem Bundesgesetz vom 20. März 1981126 über die Unfallversicherung
+Verdachts-, Beprobungs- und Meldekriterien des BAG vom 22. April 2020125 erfüllen, nicht nach dem Bundesgesetz vom 18. März 1994126 über die Krankenversicherung und dem Bundesgesetz vom 20. März 1981127 über die Unfallversicherung
 vergütet werden, gelten die Analysen als angeordnete ärztliche Untersuchungen
 nach den Artikeln 31 Absatz 1 sowie 36 EpG.
 2 In diesen Fällen erfolgt die Kostenübernahme nach Artikel 71 Buchstabe a EpG
 
 durch den Kanton, in dem die betroffene Person Wohnsitz hat.
 
-119
 120
-
 121
 
 122
 
 123
-124
 
+124
 125
+
 126
+127
 
 24
 
@@ -1594,7 +1593,7 @@ COVID-19-Verordnung 2
 
 818.101.24
 
-5. Kapitel:127 Besonders gefährdete Personen128
+5. Kapitel:128 Besonders gefährdete Personen129
 Art. 10b
 
 Grundsatz
@@ -1603,17 +1602,17 @@ Grundsatz
 
 lungen meiden. Verlassen sie das Haus, so treffen sie besondere Vorkehrungen, um
 die Empfehlungen des BAG betreffend Hygiene und soziale Distanz einhalten zu
-können.129
+können.130
 2 Als besonders gefährdete Personen gelten Personen ab 65 Jahren und Personen, die
 
 insbesondere folgende Erkrankungen aufweisen: Bluthochdruck, Diabetes, HerzKreislauf-Erkrankungen, chronische Atemwegserkrankungen, Erkrankungen und
 Therapien, die das Immunsystem schwächen, Krebs.
 3 Die Kategorien nach Absatz 2 werden in Anhang 6 anhand medizinischer Kriterien
 
-präzisiert. Diese Liste ist nicht abschliessend. Eine klinische Beurteilung der Gefährdung im Einzelfall bleibt vorbehalten.130
-4 Das BAG führt Anhang 6 laufend nach.131
+präzisiert. Diese Liste ist nicht abschliessend. Eine klinische Beurteilung der Gefährdung im Einzelfall bleibt vorbehalten.131
+4 Das BAG führt Anhang 6 laufend nach.132
 
-Art. 10c132
+Art. 10c133
 
 Pflichten des Arbeitgebers betreffend Schutz der Gesundheit
 von besonders gefährdeten Arbeitnehmerinnen und Arbeitnehmern
@@ -1627,15 +1626,15 @@ eine gleichwertige Ersatzarbeit zu, die von zu Hause aus erledigt werden kann. E
 trifft zu diesem Zweck die geeigneten organisatorischen und technischen Massnahmen.
 3 Ist aus betrieblichen Gründen die Präsenz besonders gefährdeter Arbeitnehmerinnen und Arbeitnehmer vor Ort ganz oder teilweise unabdingbar, so dürfen diese in
 
-127
 128
 129
-
 130
 
 131
 
 132
+
+133
 
 Eingefügt durch Ziff. I der V vom 16. März 2020, in Kraft seit 17. März 2020
 (AS 2020 783).
@@ -1696,9 +1695,9 @@ Sinne von Absatz 6 ab, so stellt der Arbeitgeber sie unter Lohnfortzahlung frei.
 
 eine persönliche Erklärung geltend. Der Arbeitgeber kann ein ärztliches Attest
 verlangen.
-Art. 10d und 10e133
+Art. 10d und 10e134
 
-133
+134
 
 26
 
@@ -1709,40 +1708,40 @@ COVID-19-Verordnung 2
 
 818.101.24
 
-6. Kapitel:134 Strafbestimmungen135
+6. Kapitel:135 Strafbestimmungen136
 Art. 10f
-1 Sofern keine schwerere strafbare Handlung nach dem Strafgesetzbuch136 vorliegt,
-wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft, wer sich vorsätzlich Massnahmen nach Artikel 6 widersetzt.137
+1 Sofern keine schwerere strafbare Handlung nach dem Strafgesetzbuch137 vorliegt,
+wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft, wer sich vorsätzlich Massnahmen nach Artikel 6 widersetzt.138
 2 Mit Busse wird bestraft, wer:
 
-a.138 gegen das Verbot von Menschenansammlungen im öffentlichen Raum nach
+a.139 gegen das Verbot von Menschenansammlungen im öffentlichen Raum nach
 Artikel 7c Absatz 1 verstösst;
-b.139 Schutzausrüstung oder wichtige medizinische Güter ausführt, ohne dass die
+b.140 Schutzausrüstung oder wichtige medizinische Güter ausführt, ohne dass die
 nach Artikel 4b Absatz 1 erforderliche Bewilligung vorliegt;
-c.140 gegen Einschränkungen des grenzüberschreitenden Personen- und Warenverkehrs an den Grenzübergängen nach Artikel 4 Absatz 4 verstösst;
-d.141 gegen das Verbot von Einkaufstourismus nach Artikel 3d verstösst.142
+c.141 gegen Einschränkungen des grenzüberschreitenden Personen- und Warenverkehrs an den Grenzübergängen nach Artikel 4 Absatz 4 verstösst;
+d.142 gegen das Verbot von Einkaufstourismus nach Artikel 3d verstösst.143
 3 Folgende Verstösse können im Verfahren nach dem Ordnungsbussengesetz vom
 
-18. März 2016143 mit einer Ordnungsbusse von 100 Franken geahndet werden:
-a.144 Verstösse gegen das Verbot von Menschenansammlungen im öffentlichen
+18. März 2016144 mit einer Ordnungsbusse von 100 Franken geahndet werden:
+a.145 Verstösse gegen das Verbot von Menschenansammlungen im öffentlichen
 Raum nach Artikel 7c Absatz 1;
-b.145 Verstösse gegen Einschränkungen des grenzüberschreitenden Personen- und
+b.146 Verstösse gegen Einschränkungen des grenzüberschreitenden Personen- und
 Warenverkehrs an den Grenzübergängen nach Artikel 4 Absatz 4;
 
-134
 135
 136
 137
 138
 139
 140
-
 141
 
 142
+
 143
 144
 145
+146
 
 Eingefügt durch Ziff. I der V vom 16. März 2020, in Kraft seit 17. März 2020
 (AS 2020 783).
@@ -1770,18 +1769,18 @@ von Waren), in Kraft seit 17. April 2020 (AS 2020 1245).
 
 Krankheitsbekämpfung
 
-c.146 Verstösse gegen das Verbot von Einkaufstourismus nach Artikel 3d.147
-4 ...148
+c.147 Verstösse gegen das Verbot von Einkaufstourismus nach Artikel 3d.148
+4 ...149
 5 Die EZV ist im Umfang ihrer Kontrollkompetenzen ermächtigt, bei Verstössen
 
-gegen die Artikel 3d und 4 Absatz 4 Ordnungsbussen zu erheben. Wird die Ordnungsbusse nicht sofort bezahlt, so überweist sie die Sache an die zuständige Strafverfolgungsbehörde.149
+gegen die Artikel 3d und 4 Absatz 4 Ordnungsbussen zu erheben. Wird die Ordnungsbusse nicht sofort bezahlt, so überweist sie die Sache an die zuständige Strafverfolgungsbehörde.150
 
-7. Kapitel: Schlussbestimmungen150
+7. Kapitel: Schlussbestimmungen151
 Art. 11
 
 Aufhebung eines anderen Erlasses
 
-Die Verordnung vom 28. Februar 2020151 über Massnahmen zur Bekämpfung des
+Die Verordnung vom 28. Februar 2020152 über Massnahmen zur Bekämpfung des
 Coronavirus (COVID-19) wird aufgehoben.
 Art. 12
 
@@ -1793,24 +1792,24 @@ Uhr in Kraft.
 2 Artikel 5 tritt am 16. März 2020 um 06.00 Uhr in Kraft.
 3 Diese Verordnung gilt unter dem Vorbehalt der nachfolgenden Absätze höchstens
 
-für die Dauer von 6 Monaten ab Inkrafttreten nach Absatz 1.152
-4 Artikel 4a gilt bis zum 15. Juni 2020.153
-5 ...154
-6 ...155
+für die Dauer von 6 Monaten ab Inkrafttreten nach Absatz 1.153
+4 Artikel 4a gilt bis zum 15. Juni 2020.154
+5 ...155
+6 ...156
 
-146
 147
-
 148
 
 149
 
 150
+
 151
 152
 153
 154
 155
+156
 
 28
 
@@ -1840,27 +1839,27 @@ COVID-19-Verordnung 2
 
 818.101.24
 
-7 ...156
+7 ...157
 
-8 ...157
+8 ...158
 9 Das 3. Kapitel (Art. 5–8) sowie Artikel 10f Absätze 1, 2 Buchstabe a und 3 Buch-
 
-stabe a gelten unter dem Vorbehalt der folgenden Absätze bis zum 7. Juni 2020.158
-10 Artikel 6b gilt bis zum 30. Juni 2020.159
+stabe a gelten unter dem Vorbehalt der folgenden Absätze bis zum 7. Juni 2020.159
+10 Artikel 6b gilt bis zum 30. Juni 2020.160
 
-156
+157
 
 Eingefügt durch Ziff. I der V vom 8. April 2020 (AS 2020 1199). Aufgehoben durch
 Ziff. I der V vom 16. April 2020 (Transitionsschritt 1; besonders gefährdete Arbeitnehmer/innen; Pflichten der Arbeitgeber), mit Wirkung seit 27. April 2020 (AS 2020 1249).
-157 Eingefügt durch Ziff. I der V vom 16. April 2020 (Transitionsschritt 1; besonders
+158 Eingefügt durch Ziff. I der V vom 16. April 2020 (Transitionsschritt 1; besonders
 gefährdete Arbeitnehmer/innen; Pflichten der Arbeitgeber) (AS 2020 1249). Aufgehoben
 durch Ziff. I der V vom 29. April 2020 (Transitionsschritt 2: Schulen und Einkaufsläden
 sowie Sportbereich), mit Wirkung seit 11. Mai 2020 (AS 2020 1401).
-158 Eingefügt durch Ziff. I der V vom 29. April 2020 (Transitionsschritt 2: Schulen und
+159 Eingefügt durch Ziff. I der V vom 29. April 2020 (Transitionsschritt 2: Schulen und
 Einkaufsläden sowie Sportbereich) (AS 2020 1401). Fassung gemäss Ziff. I der V vom
 8. Mai 2020 (Transitionsschritt 2: Restaurationsbetriebe), in Kraft seit 11. Mai 2020
 (AS 2020 1499).
-159 Eingefügt durch Ziff. I der V vom 29. April 2020 (Transitionsschritt 2: Schulen und
+160 Eingefügt durch Ziff. I der V vom 29. April 2020 (Transitionsschritt 2: Schulen und
 Einkaufsläden sowie Sportbereich), in Kraft seit 11. Mai 2020 (AS 2020 1401).
 
 29
@@ -1869,14 +1868,14 @@ Einkaufsläden sowie Sportbereich), in Kraft seit 11. Mai 2020 (AS 2020 1401).
 
 Krankheitsbekämpfung
 
-Anhang 1160
+Anhang 1161
 (Art. 2 Abs. 2)
 
 Liste der Risikoländer und -regionen
 Alle Schengen-Staaten (ausser Fürstentum Liechtenstein), jeweils inkl. Luftverkehr
 Alle anderen Staaten (Luftverkehr)
 
-160
+161
 
 30
 
@@ -1886,13 +1885,13 @@ Kraft seit 25. März 2020 (AS 2020 1059).
 COVID-19-Verordnung 2
 
 818.101.24
-Anhang 2161
+Anhang 2162
 (Art. 4 Abs. 3)
 
 Einschränkungen des grenzüberschreitenden Personenverkehrs
 Für Flüge aus dem Ausland gilt:
 
-161
+162
 
 1.
 
@@ -1919,13 +1918,13 @@ seit 11. Mai 2020 (AS 2020 1505).
 
 Krankheitsbekämpfung
 
-Anhang 3162
+Anhang 3163
 (Art. 4b Abs. 1)
 
 Güter, für deren Ausfuhr eine Bewilligung erforderlich ist
 1. Schutzausrüstung
 Die in diesem Anhang aufgeführte Schutzausrüstung entspricht den Bestimmungen
-der PSAV163 oder der MepV164.
+der PSAV164 oder der MepV165.
 Kategorie
 
 Beschreibung
@@ -1967,13 +1966,13 @@ umfassen
 – Mit oder ohne austauschbaren
 Filter
 
-162
+163
 
 Eingefügt durch Ziff. II der V vom 25. März 2020 (AS 2020 1065). Fassung gemäss
 Ziff. II der V von 8. Mai 2020 (Lockerungen bei der Ausfuhrkontrolle), in Kraft seit
 11. Mai 2020 (AS 2020 1501).
-163 SR 930.115
-164 SR 812.213
+164 SR 930.115
+165 SR 812.213
 
 32
 
@@ -2052,7 +2051,7 @@ ex 3004.9000)
 
 Krankheitsbekämpfung
 
-Anhang 4165
+Anhang 4166
 (Art. 4d Abs. 1)
 
 Liste der wichtigen Arzneimittel, Medizinprodukte und
@@ -2084,7 +2083,7 @@ Schutzausrüstungen (wichtige medizinische Güter)
 24. Co-Amoxicillin
 25. Piperacillin/Tazobactam
 26. Meropenem
-165
+166
 
 34
 
@@ -2131,7 +2130,7 @@ Rectalkollektoren, Artikel zur Mund- und Rachenhygiene)
 
 Krankheitsbekämpfung
 
-Anhang 5166
+Anhang 5167
 (Art. 4l)
 
 Liste der Wirkstoffe für die Behandlung von COVID-19
@@ -2140,7 +2139,7 @@ Liste der Wirkstoffe für die Behandlung von COVID-19
 3. Remdesivir
 4. Tocilizumab i.v.in mg
 
-166
+167
 
 36
 
@@ -2150,7 +2149,7 @@ Eingefügt durch Ziff. II Abs. 2 der V vom 3. April 2020 (Versorgung mit wichtig
 
 COVID-19-Verordnung 2
 
-Anhang 6167
+Anhang 6168
 (Art. 10b Abs. 3)
 
 Kategorien besonders gefährdeter Personen
@@ -2197,7 +2196,7 @@ Symptomatisches chronisches Koronarsyndrom trotz medizinischer Therapie
 
 2.2.2 Erkrankung der Herzklappen
 
-167
+168
 
 –
 
