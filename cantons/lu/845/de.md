@@ -3,19 +3,19 @@ jurisdiction: "LU"
 number: "845"
 title: "Kantonale Tierseuchenverordnung"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/58612/de"
+version: "2020-06-01"
+source: "https://www.lexfind.ch/tolv/237158/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11077"
 format: "pdf"
 ---
 
 Nr. 845
 Kantonale Tierseuchenverordnung
-vom 22. November 2011 (Stand 1. Januar 2020)
+vom 22. November 2011 (Stand 1. Juni 2020)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf Artikel 59 Absatz 1 des Tierseuchengesetzes vom 1. Juli 1966 1 und auf die
-§§ 4 und 6 des Gesetzes über die Tierseuchenkasse vom 26. November 1968 2,
+gestützt auf Artikel 59 Absatz 1 des Tierseuchengesetzes vom 1. Juli 19661 und auf die
+§§ 4 und 6 des Gesetzes über die Tierseuchenkasse vom 26. November 19682,
 auf Antrag des Gesundheits- und Sozialdepartementes, *
 beschliesst:
 
@@ -30,9 +30,8 @@ b.
 wählt den Kantonstierarzt oder die Kantonstierärztin,
 c.
 erlässt Sömmerungs- und Winterungsvorschriften,
-d. * bezeichnet die Anlagen für die Entsorgung von tierischen Nebenprodukten gemäss
-Artikel 37 der Verordnung über tierische Nebenprodukte (VTNP) vom 25. Mai
-20113,
+d. * bezeichnet die Anlagen für die Entsorgung von tierischen Nebenprodukten gemäss Artikel 37 der Verordnung über tierische Nebenprodukte (VTNP) vom 25.
+Mai 20113,
 e. * …
 1
 
@@ -195,7 +194,8 @@ c. * übermittelt die Pläne für regionale Sammelstellen für tierische Nebenpr
 dem Veterinärdienst zur Genehmigung,
 d.
 trifft mit Ausnahme der Anordnungen für die seuchenpolizeiliche Überwachung
-alle für die Durchführung von Viehmärkten, Viehausstellungen und ähnlichen Veranstaltungen notwendigen Massnahmen,
+alle für die Durchführung von Viehmärkten, Viehausstellungen und ähnlichen
+Veranstaltungen notwendigen Massnahmen,
 e.
 unterstützt die Seuchenbekämpfung, insbesondere mit der Bekanntmachung von
 Massnahmen und der Bereitstellung des erforderlichen Personals und Materials,
@@ -214,7 +214,8 @@ und Herkunft der tierischen Nebenprodukte und melden diese dem Veterinärdienst.
 2
 
 Bei Seuchengefahr oder bei Ausbruch von Tierseuchen können die Wasenmeisterinnen
-und -meister vom Veterinärdienst zur Erledigung weiterer Aufgaben im Bereich der Seuchenbekämpfung eingesetzt werden.
+und -meister vom Veterinärdienst zur Erledigung weiterer Aufgaben im Bereich der
+Seuchenbekämpfung eingesetzt werden.
 
 2 Tierregistrierung und -verkehr
 § 11
@@ -230,8 +231,7 @@ notwendigen Daten und gibt sie dem Bundesamt für Landwirtschaft und dem Veterin
 
 Kennzeichnung und Registrierung der Tiere
 Wer Klauentiere und Equiden hält, hat diese nach der Tierseuchengesetzgebung und
-den technischen Weisungen des Bundes zu kennzeichnen und der Tierverkehrsdatenbank
-zu melden.
+den technischen Weisungen des Bundes zu kennzeichnen und der Tierverkehrsdatenbank zu melden.
 1
 
 Nr. 845
@@ -308,9 +308,9 @@ den §§ 184 ff. des Planungs- und Baugesetzes (PBG) vom 7. März 198912 Anwendu
 § 17
 
 Entsorgung
-Tierische Nebenprodukte der Kategorie 1 (Art. 5 VTNP), insbesondere Tierkörper, sind
-bei der regionalen Sammelstelle abzuliefern, soweit nichts anderes bestimmt ist. Sie sind
-von den Gemeinden dem zentralen Sammeldienst der für die Entsorgung tierischer
+Tierische Nebenprodukte der Kategorie 1 (Art. 5 VTNP), insbesondere Tierkörper,
+sind bei der regionalen Sammelstelle abzuliefern, soweit nichts anderes bestimmt ist. Sie
+sind von den Gemeinden dem zentralen Sammeldienst der für die Entsorgung tierischer
 Nebenprodukte bezeichneten Anlage zu übergeben.
 1
 
@@ -341,7 +341,8 @@ Die Gemeinden können für das Verbringen von tierischen Nebenprodukten in die S
 4
 
 Vorbehältlich Absatz 2 werden der Transport von tierischen Nebenprodukten der Kategorie 1 (Art. 5 VTNP), einschliesslich des spezifizierten Risikomaterials gemäss den Artikeln 179d und 180c der eidgenössischen Tierseuchenverordnung, von den regionalen
-Sammelstellen zu den Entsorgungsanlagen und die Entsorgung, einschliesslich der Abholung und Entsorgung der Tierkörper nach § 17 Absatz 2, von der Tierseuchenkasse bezahlt.
+Sammelstellen zu den Entsorgungsanlagen und die Entsorgung, einschliesslich der Abholung und Entsorgung der Tierkörper nach § 17 Absatz 2, von der Tierseuchenkasse
+bezahlt.
 
 12
 
@@ -349,12 +350,13 @@ SRL Nr. 735
 
 Nr. 845
 
-§ 19
-
 7
 
+§ 19
+
 Wasenplätze
-Wasenplätze zum Vergraben von Tierkörpern müssen den Anforderungen der eidgenössischen Tierseuchenverordnung und der Verordnung über tierische Nebenprodukte 13 genügen. *
+Wasenplätze zum Vergraben von Tierkörpern müssen den Anforderungen der eidgenössischen Tierseuchenverordnung und der Verordnung über tierische Nebenprodukte13
+genügen. *
 1
 
 4 Tierseuchenkasse
@@ -369,8 +371,7 @@ a. * Beiträge des Kantons
 Fr. 0.– zusätzlicher Beitrag
 b. * Beitrag der Einwohnergemeinde: Fr. 2.– je Einwohner und Einwohnerin
 c. * Beitrag für Tiere der Rindergattung, inkl. Büffel, Yak, Bisons usw.: Fr. 4.– je Tier
-gemäss Durchschnittsbestand in den letzten 12 Monaten vor dem Stichtag bzw.
-für Bisons je Tier gemäss Bestand am Stichtag.
+gemäss Durchschnittsbestand in den letzten 12 Monaten vor dem Stichtag.
 d. * Beitrag für Schweine
 1.
 Zuchtsauen und Zuchteber: Fr. 2.– je Tier gemäss Durchschnittsbestand in
@@ -378,35 +379,40 @@ den letzten 12 Monaten vor dem Stichtag
 2.
 Mastschweine und Remonten: Fr. 1.– je Tier gemäss Durchschnittsbestand
 in den letzten 12 Monaten vor dem Stichtag
-e. * Beitrag für Ziegen ab 12 Monaten: Fr. 2.– je Tier gemäss Bestand am Stichtag
-f. * Beitrag für Schafe ab 12 Monaten: Fr. 1.– je Tier gemäss Bestand am Stichtag
-g. * Beitrag für Hirsche in Gehegen: Fr. 1.– je Tier gemäss Bestand am Stichtag
-h. * Beitrag für Tiere der Equiden: Fr. 10.– je Tier gemäss Bestand am Stichtag
+e. * Beitrag für Ziegen ab 12 Monaten: Fr. 2.– je Tier gemäss Durchschnittsbestand in
+den letzten 12 Monaten vor dem Stichtag
+f. * Beitrag für Schafe ab 12 Monaten: Fr. 1.– je Tier gemäss Durchschnittsbestand in
+den letzten 12 Monaten vor dem Stichtag
+g. * Beitrag für Hirsche in Gehegen: Fr. 1.– je Tier gemäss Durchschnittsbestand in
+den letzten 12 Monaten vor dem Stichtag
+h. * Beitrag für Tiere der Equiden: Fr. 10.– je Tier gemäss Durchschnittsbestand in
+den letzten 12 Monaten vor dem Stichtag
 i. * Beitrag für Geflügel: Fr. –.05 je Tier gemäss Durchschnittsbestand in den letzten
 12 Monaten vor dem Stichtag
-j. * Beitrag für Lamas und Alpakas: Fr. 2.– je Tier gemäss Bestand am Stichtag
-k. * Beitrag für Bienen: Fr. 5.– je Volk gemäss Bestand am Stichtag
+j. * Beitrag für Lamas und Alpakas: Fr. 2.– je Tier gemäss Durchschnittsbestand in
+den letzten 12 Monaten vor dem Stichtag
+k. * Beitrag für Bienen: Fr. 20.– Grundgebühr pro Imker und Imkerin sowie Fr. 4.–
+pro besetzten Bienenstand in den letzten 12 Monaten vor dem Stichtag
 2
 Die Beiträge der Einwohnergemeinden werden jeweils aufgrund der ständigen Wohnbevölkerung des Vorjahres, jene der Tierhalterinnen und -halter aufgrund der aktuellen
 Daten der Dienststelle Landwirtschaft und Wald festgesetzt. Beiträge unter 20 Franken
 werden nicht eingezogen.
 1
 
+13
+
+SR 916.441.22
+
+8
 3
 
+Nr. 845
 Der Veterinärdienst sorgt für den Einzug der Beiträge. *
 
 4
 
 Wird die Angabe der Tierzahlen anlässlich der ordentlichen Erhebung der Tierzahlen
 verweigert, werden die Kosten für den dadurch verursachten Zusatzaufwand zur Erhebung der Tierzahlen dem Tierhalter oder der Tierhalterin überbunden.
-13
-
-SR 916.441.22
-
-8
-
-Nr. 845
 
 5 Tierentschädigungen und Bekämpfungskosten
 § 21
@@ -415,7 +421,7 @@ Höhe und Voraussetzungen der Tierentschädigungen
 Die Entschädigungen für Tierverluste infolge hochansteckender Seuchen werden gemäss der eidgenössischen Tierseuchenverordnung vom Bund geleistet.
 1
 
-Für Tierverluste gemäss Artikel 32 des Tierseuchengesetzes vom 1. Juli 1966 14 gelten
+Für Tierverluste gemäss Artikel 32 des Tierseuchengesetzes vom 1. Juli 196614 gelten
 folgende Entschädigungen:
 a.
 90 Prozent des Schatzungswertes bei Milzbrand, Tollwut, Brucellose, Tuberkulose, Enzootischer Leukose der Rinder, IBR-IPV, BVD, BSE und Traberkrankheit,
@@ -445,13 +451,6 @@ erleidet.
 § 21 Absatz 3 gilt sinngemäss.
 1
 
-§ 23
-
-Schatzung
-Wird die Schlachtung oder Tötung und Entsorgung von höchstens zwei Tieren angeordnet, ist die Schatzung durch einen Schatzungsexperten oder eine Schatzungsexpertin
-vorzunehmen. Ab drei Tieren ist die Schatzung durch mindestens zwei Schatzungsexpertinnen oder -experten vorzunehmen.
-1
-
 14
 
 SR 916.40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
@@ -459,6 +458,13 @@ SR 916.40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 Nr. 845
 
 9
+
+§ 23
+
+Schatzung
+Wird die Schlachtung oder Tötung und Entsorgung von höchstens zwei Tieren angeordnet, ist die Schatzung durch einen Schatzungsexperten oder eine Schatzungsexpertin
+vorzunehmen. Ab drei Tieren ist die Schatzung durch mindestens zwei Schatzungsexpertinnen oder -experten vorzunehmen.
+1
 
 2
 
@@ -506,25 +512,25 @@ Die Staatsanwaltschaft und die Gerichte melden dem Veterinärdienst die Strafurt
 Sachen Tierseuchenpolizei, Viehhandel und Fleischkontrolle.
 1
 
+10
+
+Nr. 845
+
 § 28
 
 Aufhebung eines Erlasses
 Die Vollzugsverordnung zum Bundesgesetz über Tierseuchen (Kantonale Tierseuchenverordnung) vom 14. Dezember 199915 wird aufgehoben.
 1
 
-15
-
-G 1999 354 (SRL Nr. 845)
-
-10
-
 § 29
 1
+
+15
 
 Inkrafttreten
 Die Verordnung tritt am 1. Januar 2012 in Kraft. Sie ist zu veröffentlichen.
 
-Nr. 845
+G 1999 354 (SRL Nr. 845)
 
 Nr. 845
 
@@ -560,13 +566,20 @@ Ingress
 § 20 Abs. 1, b.
 § 20 Abs. 1, b.
 § 20 Abs. 1, c.
+§ 20 Abs. 1, c.
 § 20 Abs. 1, d.
 § 20 Abs. 1, e.
+§ 20 Abs. 1, e.
+§ 20 Abs. 1, f.
 § 20 Abs. 1, f.
 § 20 Abs. 1, g.
+§ 20 Abs. 1, g.
+§ 20 Abs. 1, h.
 § 20 Abs. 1, h.
 § 20 Abs. 1, i.
 § 20 Abs. 1, j.
+§ 20 Abs. 1, j.
+§ 20 Abs. 1, k.
 § 20 Abs. 1, k.
 § 20 Abs. 3
 § 22
@@ -609,14 +622,21 @@ Beschlussdatum
 21.08.2012
 29.10.2019
 02.11.2012
+28.04.2020
 02.11.2012
 02.11.2012
+28.04.2020
+02.11.2012
+28.04.2020
+02.11.2012
+28.04.2020
+02.11.2012
+28.04.2020
 02.11.2012
 02.11.2012
-02.11.2012
-02.11.2012
-02.11.2012
+28.04.2020
 29.10.2019
+12.03.2021
 22.01.2019
 22.01.2019
 22.01.2019
@@ -658,13 +678,20 @@ Inkrafttreten
 01.01.2012
 01.01.2020
 01.01.2012
+01.06.2020
 01.01.2012
 01.01.2012
+01.06.2020
+01.01.2012
+01.06.2020
+01.01.2012
+01.06.2020
+01.01.2012
+01.06.2020
 01.01.2012
 01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
+01.06.2020
+01.01.2020
 01.01.2020
 01.03.2019
 01.03.2019
@@ -714,7 +741,14 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
+geändert
 geändert
 Titel geändert
 geändert
@@ -756,14 +790,21 @@ G 2019-048
 G 2012 218
 G 2019-048
 G 2012 270
+G 2020-033
 G 2012 270
 G 2012 270
+G 2020-033
+G 2012 270
+G 2020-033
+G 2012 270
+G 2020-033
+G 2012 270
+G 2020-033
 G 2012 270
 G 2012 270
-G 2012 270
-G 2012 270
-G 2012 270
+G 2020-033
 G 2019-048
+G 2021-017
 G 2019-002
 G 2019-002
 G 2019-002
@@ -829,6 +870,13 @@ Beschlussdatum
 29.10.2019
 29.10.2019
 29.10.2019
+28.04.2020
+28.04.2020
+28.04.2020
+28.04.2020
+28.04.2020
+28.04.2020
+12.03.2021
 
 Inkrafttreten
 01.01.2012
@@ -877,6 +925,13 @@ Inkrafttreten
 01.03.2019
 01.01.2020
 01.01.2020
+01.01.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
 01.01.2020
 
 Element
@@ -927,6 +982,13 @@ Ingress
 § 20 Abs. 1, a., 1.
 § 20 Abs. 1, b.
 § 20 Abs. 1, k.
+§ 20 Abs. 1, c.
+§ 20 Abs. 1, e.
+§ 20 Abs. 1, f.
+§ 20 Abs. 1, g.
+§ 20 Abs. 1, h.
+§ 20 Abs. 1, j.
+§ 20 Abs. 1, k.
 
 Änderung
 Erstfassung
@@ -976,6 +1038,13 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 Fundstelle G
 G 2011 345
@@ -1025,3 +1094,10 @@ G 2019-002
 G 2019-048
 G 2019-048
 G 2019-048
+G 2020-033
+G 2020-033
+G 2020-033
+G 2020-033
+G 2020-033
+G 2020-033
+G 2021-017
