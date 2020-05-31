@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "850.110"
 title: "Verordnung über die amtlichen Immobilienbewertungen"
 lang: "it"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/41116/it"
+version: "2020-06-01"
+source: "https://www.lexfind.ch/tolv/188423/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7874"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 850.110
 
 Ordinanza sulle valutazioni immobiliari ufficiali (OVI)
-del 26 settembre 2017 (stato 1 gennaio 2018)
+del 26 settembre 2017 (stato 1 giugno 2020)
 
 emanata dal Governo il 26 settembre 2017
 visto l'art. 45 cpv. 1 della Costituzione cantonale1)
@@ -43,7 +43,7 @@ gli atti normativi concernenti la protezione antincendio 5);
 d)
 le prescrizioni edilizie e di pianificazione cantonali e comunali;
 e)
-la legislazione cantonale sulle imposte 6);
+la legislazione cantonale sulle imposte6);
 
 1)
 2)
@@ -67,8 +67,8 @@ CSC 720.000
 f)
 g)
 
-la legislazione cantonale sulle foreste 1) nonché le direttive sulla stima dei valori forestali della Società forestale svizzera;
-le relative raccomandazioni e norme di associazioni professionali 2).
+la legislazione cantonale sulle foreste6) nonché le direttive sulla stima dei valori forestali della Società forestale svizzera;
+le relative raccomandazioni e norme di associazioni professionali 7).
 
 Art. 3
 Valutazione per singolo oggetto
@@ -106,17 +106,17 @@ g)
 il pregiudizio causato da rumori, odori, fumo, polvere, radiazioni, materiale
 contaminato nonché da privazione di luce e sole;
 h)
-la funzionalità di impianti e attrezzature destinati esclusivamente o prevalente mente a scopi commerciali o industriali, la possibilità di alienazione o di altro
+la funzionalità di impianti e attrezzature destinati esclusivamente o prevalentemente a scopi commerciali o industriali, la possibilità di alienazione o di altro
 uso;
 i)
 la forma, la topografia, l'estensione e la configurazione del terreno.
-1)
-2)
+6)
+7)
 
 2
 
 CSC 920.100
-Società svizzera degli ingegneri e degli architetti (SIA), Unione svizzera degli esperti canto nali in materia di stime immobiliari (SVKG/USECE), Associazione svizzera dei fiduciari
+Società svizzera degli ingegneri e degli architetti (SIA), Unione svizzera degli esperti cantonali in materia di stime immobiliari (SVKG/USECE), Associazione svizzera dei fiduciari
 immobiliari (SVIT), Associazione svizzera dell'economia immobiliare (SVIT), Associazione svizzera valutatori immobiliari (SIV)
 
 850.110
@@ -141,7 +141,7 @@ Ispezione
 In caso di valutazioni su richiesta di norma viene effettuata un'ispezione. Non vengono ispezionati oggetti di valutazione con un valore a nuovo inferiore a
 100 000 franchi.
 2
-In caso di valutazioni di revisione viene effettuata un'ispezione se è soddisfatta almeno una delle seguenti condizioni:
+In caso di valutazioni di revisione, di norma viene effettuata un'ispezione se è soddisfatta almeno una delle seguenti condizioni: *
 a)
 il valore a nuovo indicizzato per oggetto di valutazione è superiore a 2 milioni
 di franchi (indice dei prezzi delle costruzioni nell'edilizia Svizzera orientale);
@@ -156,6 +156,9 @@ alcuna ispezione e il valore a nuovo dell'oggetto di valutazione è superiore a
 100 000 franchi;
 e)
 quest'ultima è necessaria per il rilevamento di dati di mercato.
+3
+L'Ufficio può rinunciare a un'ispezione se le basi a disposizione (atti, dati, informazioni pubbliche e interne, prescrizioni dell'Assicurazione fabbricati dei Grigioni,
+ecc.) permettono di effettuare una valutazione adeguata. *
 Art. 7
 Notifica della valutazione
 1
@@ -167,17 +170,18 @@ Il valore a nuovo corrisponde alle spese necessarie per la costruzione nello ste
 luogo di un fabbricato uguale per genere, dimensione e strutturazione.
 2
 Il conteggio delle spese di costruzione costituisce la base per la valutazione di nuove costruzioni e di modifiche edilizie.
+
 3
+
+850.110
+3
+
 Non si tiene conto di costi eccezionalmente bassi o alti dovuti a prezzi di favore, a
 ribassi, a prestazioni proprie, a modifiche nella pianificazione e nell'esecuzione dei
 lavori e neppure dei costi di demolizione.
 4
 Sono determinanti i prezzi di costo medi nell'ubicazione del fabbricato.
-3
-
-850.110
 5
-
 Il valore a nuovo di vecchie costruzioni nonché di edifici importanti dal punto di
 vista storico o della conservazione dei monumenti corrisponde ai costi valutati per la
 ricostruzione dello stesso genere o di genere paragonabile.
@@ -210,7 +214,7 @@ del valore attuale delle parti costitutive e degli accessori che non sono compre
 Art. 11
 Deprezzamento economico
 1
-Nel valore effettivo si deve tenere conto del deprezzamento economico che può subentrare in particolare a seguito di nuove conoscenze sui materiali da costruzione,
+Nel valore effettivo si deve tenere conto del deprezzamento economico che può su bentrare in particolare a seguito di nuove conoscenze sui materiali da costruzione,
 nel comfort o per via di nuovi metodi di fabbricazione, nonché in seguito alla perdita
 di potenziale di sfruttamento.
 Art. 12
@@ -219,7 +223,12 @@ Valore del terreno
 Il valore del terreno deve essere equiparato al valore commerciale di un terreno paragonabile non edificato che corrisponde al prezzo realizzabile sul mercato in condi zioni normali.
 2
 Rafforzamenti del terreno di fondazione e fondamenta speciali devono essere adeguatamente considerati nella valutazione del valore del terreno.
+
+4
+
+850.110
 3
+
 Per determinare il valore del terreno possono essere applicati i seguenti metodi ausiliari:
 a)
 metodo di classificazione per centralità;
@@ -227,9 +236,6 @@ b)
 calcolo a ritroso partendo dal valore di reddito o dal prezzo di vendita;
 c)
 metodo del valore attuale.
-4
-
-850.110
 Art. 13
 Valore locativo
 1
@@ -261,6 +267,10 @@ possibilità individuali dei proprietari.
 4
 La direzione dell'Ufficio comunica agli organi di valutazione i tassi d'interesse sul
 capitale da applicare.
+
+5
+
+850.110
 Art. 16
 Costi di gestione
 1
@@ -277,9 +287,6 @@ le spese di manutenzione e di riparazione del fabbricato e delle adiacenze con
 lo 0,7 fino al 2,2 per cento;
 c)
 le spese di amministrazione con lo 0,1 fino allo 0,3 per cento;
-5
-
-850.110
 d)
 il rischio di perdita delle pigioni con lo 0,1 fino allo 0,4 per cento;
 e)
@@ -302,7 +309,11 @@ Art. 19
 Artigianato e industria in generale
 1
 In caso di oggetti artigianali e industriali si prendono a riferimento valori comparativi. Inoltre, per il calcolo del reddito locativo netto è possibile fare riferimento
-all'andamento degli affari, alla rendita, al grado di occupazione, alla riserva di terre no e alla prospettive future.
+all'andamento degli affari, alla rendita, al grado di occupazione, alla riserva di terreno e alla prospettive future.
+
+6
+
+850.110
 Art. 20
 
 Impianti sostanziali per la produzione, la trasmissione e la distribuzione di energia
@@ -319,17 +330,8 @@ b)
 trasferimento di energia: linee elettriche dei livelli di rete 1 e 2;
 c)
 distribuzione di energia: linee elettriche dei livelli di rete da 3 a 7.
-
-1)
-
-6
-
-RS 730.0
-
-850.110
 2
-
-Il valore a nuovo e il valore attuale dei fabbricati facenti parte degli impianti ven gono determinati separatamente in occasione della valutazione di revisione nei singoli comuni. Il valore di reddito e il valore commerciale vengono valutati complessi vamente come unità economica e ciò avviene all'incirca contemporaneamente per
+Il valore a nuovo e il valore attuale dei fabbricati facenti parte degli impianti vengono determinati separatamente in occasione della valutazione di revisione nei sin goli comuni. Il valore di reddito e il valore commerciale vengono valutati complessivamente come unità economica e ciò avviene all'incirca contemporaneamente per
 tutti gli impianti a livello cantonale (art. 8 cpv. 4 della legge).
 Art. 21
 2. Entità della valutazione per impianti di produzione sostanziali
@@ -353,6 +355,14 @@ Le aliquote dei valori di reddito e dei valori commerciali che ricadono sui terr
 dei singoli comuni vengono notificate ai singoli comuni. La ripartizione dei valori
 viene effettuata sulla base degli investimenti nei comuni interessati. I gestori sono
 tenuti a mettere a disposizione degli organi di valutazione i dati corrispondenti.
+
+1)
+
+RS 730.0
+
+7
+
+850.110
 Art. 24
 5. Proventi per impianti di produzione sostanziali
 1
@@ -366,14 +376,10 @@ Art. 25
 6. Costi di gestione per impianti di produzione sostanziali
 1
 Tra i costi di gestione rientrano le spese ordinarie, le tasse, l'imposta sugli immobili
-e gli investimenti sostitutivi. Le imposte sul reddito e sul capitale non sono considerate costi di gestione.
+e gli investimenti sostitutivi. Le imposte sul reddito e sul capitale non sono conside rate costi di gestione.
 2
 Se gli investimenti sostitutivi effettivi non possono essere presentati in maniera
 credibile dal gestore, essi vengono calcolati in percentuale dei costi di costruzione.
-
-7
-
-850.110
 Art. 26
 
 7. Conteggio delle spese di costruzione e investimenti sostitutivi per
@@ -402,6 +408,10 @@ per impianti di produzione sostanziali. Per determinare la redditività della ce
 prima degli accantonamenti per investimenti sostitutivi vanno dedotte le spese per il
 personale, per le prestazioni in termini di materiale, per le prestazioni di terzi, per le
 ulteriori spese d'esercizio, per le tasse e per le imposte sugli immobili. Non sono deducibili le spese per interessi su capitale in prestito e capitale proprio, nonché i dividendi agli azionisti.
+
+8
+
+850.110
 Art. 28
 9. Accantonamenti per impianti di produzione sostanziali
 1
@@ -412,7 +422,7 @@ terreno.
 2
 L'ammontare degli accantonamenti (versamento annuo nel fondo di rinnovamento)
 viene determinato dividendo gli importi da ottenere per il coefficiente del rispettivo
-valore finale della redditività. La somma di tutti i versamenti nel fondo di rinnovamento viene dedotta dalla redditività della centrale idroelettrica. Ne risulta l'ammon tare a disposizione per la capitalizzazione (ricavo netto).
+valore finale della redditività. La somma di tutti i versamenti nel fondo di rinnovamento viene dedotta dalla redditività della centrale idroelettrica. Ne risulta l'ammontare a disposizione per la capitalizzazione (ricavo netto).
 Art. 29
 10. Determinazione del valore per impianti di produzione sostanziali
 1
@@ -425,24 +435,18 @@ orizzonte temporale: in linea di principio è previsto un orizzonte temporale di
 100 anni;
 c)
 valore attuale / interessi capitalizzati del capitale: il valore attuale viene calcolato moltiplicando il ricavo netto per il coefficiente del valore attuale;
-8
-
-850.110
 d)
-
-e)
-f)
-
 valore di reddito: tale valore viene calcolato deducendo il valore attuale del
 fondo medio di rinnovamento per impianti rinnovati nel lungo ciclo dagli interessi capitalizzati del capitale. Da quest'ultimo viene dedotto un supplemento
 di rischio adeguato. Se dalla valutazione del valore di reddito risulta un importo negativo, il valore di reddito viene fissato a zero;
+e)
 tasso d'interesse sul capitale: quest'ultimo corrisponde all'interesse di cassa
 delle obbligazioni federali con una scadenza di 10 anni, tuttavia almeno al
 2,5 per cento;
+f)
 valore commerciale: quest'ultimo di norma corrisponde al valore di reddito da
 notificare, tuttavia non deve essere inferiore al valore contabile degli impianti
 e non presenta alcun legame con una valutazione del valore di riversione.
-
 Art. 30
 11. Impianti di trasmissione e di distribuzione di energia
 1
@@ -454,7 +458,12 @@ Impianti di trasporto
 1
 Sono considerati impianti di trasporto in particolare seggiovie, sciovie, ferrovie a
 cremagliera e telecabine, nonché funicolari e funivie.
+
+9
+
+850.110
 2
+
 Il valore effettivo si compone dei costi d'investimento, incluso il terreno e le co struzioni necessarie all'esercizio, come impianti di innevamento, ponti, sottopassaggi
 e cavalcavia, gallerie, sentieri, strade e parcheggi, nonché dei costi di urbanizzazione.
 3
@@ -489,9 +498,6 @@ b)
 rifugi di club alpini, dormitori pubblici, pensioni di vacanza, ostelli per la gio ventù;
 c)
 locande, bar, ristoranti, caffè;
-9
-
-850.110
 d)
 campeggi;
 e)
@@ -520,20 +526,25 @@ b)
 spese per il personale;
 c)
 altre spese necessarie all'esercizio;
+10
+
+850.110
 d)
-imposte e tasse per l'esercizio;
 e)
-spese amministrative;
 f)
-spese della direzione d'impresa;
 g)
-manutenzione e sostituzione dell'inventario;
 h)
-piccola manutenzione dell'immobile;
 i)
-interesse medio sul capitale aziendale;
 j)
+
+imposte e tasse per l'esercizio;
+spese amministrative;
+spese della direzione d'impresa;
+manutenzione e sostituzione dell'inventario;
+piccola manutenzione dell'immobile;
+interesse medio sul capitale aziendale;
 ammortamenti sull'inventario d'acquisto.
+
 Art. 35
 Pozzi, cave di pietra, di ghiaia e di pietrisco
 1
@@ -553,9 +564,7 @@ le valutazioni dei boschi e notificano i valori.
 2
 I fondi edificati con singoli alberi o piccoli gruppi di alberi che non sono oggetto di
 sfruttamento forestale vengono valutati direttamente dagli organi di valutazione.
-10
 
-850.110
 4. Tasse e partecipazioni ai costi
 Art. 37
 Tasse per proprietari e richiedenti
@@ -577,16 +586,20 @@ c)
 1,1 per mille del valore a nuovo per:
 1.
 una prima valutazione e richieste senza obbligo di valutazione, se vengono valutati solo il valore a nuovo e il valore attuale;
-2.
-ripartizioni di fondi con obbligo di valutazione.
-d)
-0,3 per mille del valore a nuovo in caso di trasformazione in:
-1.
-proprietà per piani;
-2.
-comproprietà con regolamento per l'uso e l'amministrazione;
-3.
-diritto di superficie.
+2. * ripartizioni di fondi con obbligo di valutazione, se l'ultima valutazione
+risale a più di 3 anni prima e/o da allora si sono verificati cambiamenti
+sostanziali;
+3. * richieste senza obbligo di valutazione in caso di azienda agricola.
+
+11
+
+850.110
+d) * 0,3 per mille del valore a nuovo per:
+1. * trasformazione in proprietà per piani;
+2. * trasformazione in comproprietà con regolamento per l'uso e l'amministrazione;
+3. * trasformazione in diritto di superficie;
+4. * ripartizioni di fondi con obbligo di valutazione, se l'ultima valutazione
+risale a 3 anni prima o meno e da allora non si sono verificati cambiamenti sostanziali.
 2
 Per tasse conformemente al capoverso 1 viene concesso uno sconto pari al 25 per
 cento per la quota della tassa eccedente 5000 franchi.
@@ -596,8 +609,7 @@ Tasse per la consegna di atti
 L'onere amministrativo per la consegna di copie di atti viene fatturato come segue:
 a)
 notifica di valutazione: 30 franchi per fondo;
-b)
-stampa interna B: 35 franchi per fondo;
+b) * …
 c)
 documenti di valutazione: 50 franchi per fondo;
 d)
@@ -616,47 +628,174 @@ Tasse e partecipazioni ai costi per altri beneficiari di prestazioni
 In caso di valutazioni di revisione, l'Ufficio riscuote dai comuni una tassa pari allo
 0,1475 per mille del valore a nuovo. Le tasse vengono fatturate ai comuni su base
 trimestrale. Su richiesta la fatturazione può avvenire anche su base mensile.
+1bis
+L'Ufficio riscuote le partecipazioni ai costi per la valutazione del valore a nuovo e
+del valore attuale conformemente all'articolo 20 capoverso 2 integralmente dall'Assicurazione fabbricati dei Grigioni. *
+1ter
+Le tasse e le partecipazioni ai costi per la valutazione di impianti per la produzione, la trasmissione e la distribuzione di energia senza determinazione di un valore a
+nuovo e di un valore attuale conformemente all'articolo 23 della legge e per le successive valutazioni di revisione conformemente all'articolo 13 della legge vengono
+determinate secondo il dispendio e l'Ufficio le riscuote in ragione della metà ciascuno dall'Amministrazione delle imposte e dai comuni. *
 2
 Le partecipazioni ai costi vengono fatturate su base trimestrale.
 
-11
+12
 
 850.110
 
 Tabella modifiche - Secondo decisione
 Decisione
 26.09.2017
-
-12
+12.05.2020
+12.05.2020
+12.05.2020
+12.05.2020
+12.05.2020
+12.05.2020
+12.05.2020
+12.05.2020
+12.05.2020
+12.05.2020
+12.05.2020
+12.05.2020
 
 Entrata in vigore
 01.01.2018
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
 
 Elemento
 atto normativo
+Art. 6 cpv. 2
+Art. 6 cpv. 3
+Art. 37 cpv. 1, c), 2.
+Art. 37 cpv. 1, c), 3.
+Art. 37 cpv. 1, d)
+Art. 37 cpv. 1, d), 1.
+Art. 37 cpv. 1, d), 2.
+Art. 37 cpv. 1, d), 3.
+Art. 37 cpv. 1, d), 4.
+Art. 38 cpv. 1, b)
+Art. 39 cpv. 1bis
+Art. 39 cpv. 1ter
 
 Cambiamento
 prima versione
+modifica
+introduzione
+modifica
+introduzione
+modifica
+modifica
+modifica
+modifica
+introduzione
+abrogazione
+introduzione
+introduzione
 
 Rimando AGS
 2017-035
+2020-026
+2020-026
+2020-026
+2020-026
+2020-026
+2020-026
+2020-026
+2020-026
+2020-026
+2020-026
+2020-026
+2020-026
+
+13
 
 850.110
 
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 6 cpv. 2
+Art. 6 cpv. 3
+Art. 37 cpv. 1, c), 2.
+Art. 37 cpv. 1, c), 3.
+Art. 37 cpv. 1, d)
+Art. 37 cpv. 1, d), 1.
+Art. 37 cpv. 1, d), 2.
+Art. 37 cpv. 1, d), 3.
+Art. 37 cpv. 1, d), 4.
+Art. 38 cpv. 1, b)
+Art. 39 cpv. 1bis
+Art. 39 cpv. 1ter
+
+14
 
 Decisione
 26.09.2017
+12.05.2020
+12.05.2020
+12.05.2020
+12.05.2020
+12.05.2020
+12.05.2020
+12.05.2020
+12.05.2020
+12.05.2020
+12.05.2020
+12.05.2020
+12.05.2020
 
 Entrata in vigore
 01.01.2018
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
 
 Cambiamento
 prima versione
+modifica
+introduzione
+modifica
+introduzione
+modifica
+modifica
+modifica
+modifica
+introduzione
+abrogazione
+introduzione
+introduzione
 
 Rimando AGS
 2017-035
-
-13
+2020-026
+2020-026
+2020-026
+2020-026
+2020-026
+2020-026
+2020-026
+2020-026
+2020-026
+2020-026
+2020-026
+2020-026

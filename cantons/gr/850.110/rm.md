@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "850.110"
 title: "Verordnung über die amtlichen Immobilienbewertungen"
 lang: "rm"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/41116/rm"
+version: "2020-06-01"
+source: "https://www.lexfind.ch/tolv/188423/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7874"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinaziun davart las valitaziuns uffizialas d'immobiglias
 (OVI)
-dals 26-09-2017 (versiun dals 01-01-2018)
+dals 26-09-2017 (versiun dals 01-06-2020)
 
 Sa basond sin l'art. 45 al. 1 da la constituziun chantunala 1)
 relaschada da la regenza ils 26 da settember 2017
@@ -28,6 +28,15 @@ Scuol.
 L'uffizi fixescha la successiun da las valitaziuns da revisiun che ston vegnir fatgas
 vischnanca per vischnanca.
 
+1)
+
+DG 110.100
+
+* tabellas da las modificaziuns a la fin dal relasch
+
+1
+
+850.110
 2. Realisaziun da las valitaziuns
 Art. 2
 Basas
@@ -35,42 +44,21 @@ Basas
 Ultra da la lescha davart las valitaziuns uffizialas d'immobiglias ston vegnir
 resguardadas en spezial las suandantas basas:
 a)
-la lescha federala davart il dretg funsil puril2) e l'ordinaziun respectiva3);
+la lescha federala davart il dretg funsil puril1) e l'ordinaziun respectiva2);
 b)
 ils relaschs davart l'assicuranza d'edifizis sco er la cunvegna da prestaziun che
-l'uffizi ha concludì cun l'assicuranza d'edifizis 4);
+l'uffizi ha concludì cun l'assicuranza d'edifizis3);
 c)
-ils relaschs davart la protecziun cunter incendis 5);
+ils relaschs davart la protecziun cunter incendis 4);
 d)
 las prescripziuns chantunalas e communalas da construcziun e da planisaziun;
 e)
-la legislaziun chantunala da taglia 6);
-1)
-2)
-3)
-4)
-5)
-6)
-
-DG 110.100
-CS 211.412.11
-CS 211.412.110
-DG 830.100, 830.110 e disposiziuns cumplementaras tar l'ordinaziun
-DG 840.100, 840.110
-DG 720.000
-
-* tabellas da las modificaziuns a la fin dal relasch
-
-1
-
-850.110
+la legislaziun chantunala da taglia5);
 f)
-g)
-
-la legislaziun forestala chantunala1) sco er las directivas concernent la
+la legislaziun forestala chantunala6) sco er las directivas concernent la
 stimaziun dal guaud da l'uniun forestala svizra;
-las recumandaziuns e las normas respectivas da federaziuns professiunalas 2).
-
+g)
+las recumandaziuns e las normas respectivas da federaziuns professiunalas 7).
 Art. 3
 Valitaziun object per object
 1
@@ -94,7 +82,30 @@ b)
 il dumber, la grondezza, la construcziun, il stadi, l'isolaziun termica, la
 protecziun cunter la canera, la funcziunalitad e las relaziuns dal retgav dals
 singuls locals;
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+
+2
+
+CS 211.412.11
+CS 211.412.110
+DG 830.100, 830.110 e disposiziuns cumplementaras tar l'ordinaziun
+DG 840.100, 840.110
+DG 720.000
+DG 920.100
+societad svizra dals inschigners ed architects (SIA), uniun svizra dals experts chantunals per
+la valitaziun da bains immobigliars (USECV), chombra svizra d'experts da stimaziun
+(CSES), associaziun svizra da l'economia immobigliara (SVIT), associaziun svizra dals
+experts da stimaziuns immobigliaras (ASESI)
+
+850.110
 c)
+
 ils dretgs e las grevezzas dal dretg privat e dal dretg public (restricziuns da
 proprietad u d'utilisaziun ed obligaziuns);
 d)
@@ -118,20 +129,7 @@ spezialmain ad intents commerzials u industrials, la pussaivladad d'ina
 alienaziun u d'ina autra utilisaziun;
 i)
 la furma, la topografia, la dimensiun e la cumposiziun dal terren.
-1)
-2)
-
 2
-
-DG 920.100
-societad svizra dals inschigners ed architects (SIA), uniun svizra dals experts chantunals per
-la valitaziun da bains immobigliars (USECV), chombra svizra d'experts da stimaziun
-(CSES), associaziun svizra da l'economia immobigliara (SVIT), associaziun svizra dals
-experts da stimaziuns immobigliaras (ASESI)
-
-850.110
-2
-
 Per eruir la valur è decisiv il stadi dals objects da valitaziun il mument da la
 valitaziun.
 Art. 5
@@ -152,8 +150,8 @@ En cas da valitaziuns sin dumonda vegn fatga per regla ina inspecziun. Nagina
 inspecziun na vegn fatga en cas d'objects da valitaziun cun ina valur da nov da main
 che 100 000 francs.
 2
-En cas da valitaziuns da revisiun vegn fatga ina inspecziun, sche almain ina da las
-suandantas premissas è ademplida:
+En cas da valitaziuns da revisiun vegn per regla fatga ina inspecziun, sche almain
+ina da las suandantas premissas è ademplida: *
 a)
 la valur da nov indexada per object da valitaziun importa passa 2 milliuns
 francs (index dals custs da construcziun per construcziuns autas da la Svizra
@@ -165,12 +163,21 @@ pertschient da la valur da nov e la valur da nov da l'edifizi importa passa
 c)
 dapi l'ultima inspecziun èn vegnids impundids passa 100 000 francs per object
 da valitaziun;
+
+3
+
+850.110
 d)
+
 a chaschun da l'ultima valitaziun da revisiun u pli tard n'è vegnida fatga
 nagina inspecziun e la valur da nov da l'object da valitaziun importa passa
 100 000 francs;
 e)
 l'inspecziun è necessaria per eruir las datas dal martgà.
+3
+L'uffizi po desister da far ina inspecziun, sche las basas che stattan a disposiziun
+(actas, datas, infurmaziuns publicas ed internas, prescripziuns da l'Assicuranza
+d'edifizis dal Grischun e.u.v.) permettan da far ina valitaziun adequata. *
 Art. 7
 Communicaziun da la valitaziun
 1
@@ -188,12 +195,9 @@ rendaquint da construcziun.
 Custs extraordinariamain bass u auts che resultan tras reducziuns da pretsch, tras
 offertas, tras atgnas prestaziuns, tras modificaziuns cun planisar e cun construir sco
 er custs per disfar na vegnan betg resguardads.
-3
-
-850.110
 4
-
 Decisiva è la media dals pretschs da construcziun al lieu da l'edifizi.
+5
 La valur da nov d'edifizis vegls sco er d'edifizis che han ina impurtanza istorica u
 ina impurtanza per la tgira da monuments correspunda als custs che vegnan valitads
 per la reconstrucziun en la moda da construcziun existenta u en ina moda da
@@ -202,8 +206,6 @@ construcziun cumparegliabla.
 Tar edifizis vegls senza impurtanza istorica u senza impurtanza per la tgira da
 monuments ston vegnir resguardadas las reglas vertentas da la scienza da
 construcziun ed il stadi actual da la tecnica.
-5
-
 Art. 9
 Valur actuala
 1
@@ -222,15 +224,20 @@ b)
 la valur dal terren;
 c)
 las lavurs da preparaziun e dal stgav dal fundament;
+4
+
+850.110
 d)
+e)
+f)
+
 la valur actuala da las lavurs da conturn e dals conducts ordaifer l'edifizi,
 spezialmain per aua, electricitad, gas e chanalisaziun;
-e)
 las taxas da colliaziun per il provediment e per la dismessa (aua, electricitad,
 gas, chanalisaziun e chaussas sumegliantas);
-f)
 la valur actuala da las parts integralas ed accessoricas che n'èn betg
 cuntegnidas en la valur da nov da l'edifizi.
+
 Art. 11
 Svalitaziun economica
 1
@@ -247,12 +254,7 @@ martgà sut relaziuns normalas.
 2
 Rinforzaments dal sulom e fundaments spezials ston vegnir resguardads
 adequatamain tar la valitaziun da la valur dal terren.
-
-4
-
-850.110
 3
-
 Per eruir la valur dal terren pon vegnir applitgadas las suandantas metodas
 auxiliaras:
 a)
@@ -281,6 +283,10 @@ necessari per il manaschi.
 4
 Sche la rendita da locaziun netta na correspunda betg a las relaziuns dal martgà,
 vegni sa basà sin la productivitad.
+
+5
+
+850.110
 Art. 14
 Valur da rendita
 1
@@ -300,10 +306,6 @@ pussaivladads individualas da la proprietaria u dal proprietari.
 4
 La direcziun da l'uffizi communitgescha als organs da valitaziun las tariffas dal
 tschains da chapital che ston vegnir applitgadas.
-
-5
-
-850.110
 Art. 16
 Custs da gestiun
 1
@@ -338,6 +340,10 @@ effectivs.
 Sche la cumprova dals custs da gestiun effectivs è avant maun, resulta la valur da
 rendita or da la chapitalisaziun dal retgav net cun la tariffa dal tschains da chapital
 correspundenta.
+
+6
+
+850.110
 Art. 18
 Valur commerziala
 1
@@ -353,10 +359,6 @@ En cas d'objects da mastergn e d'industria che vegnan manads sezs vegni sa basà
 sin valurs da cumparegliaziun. Ultra da quai pon vegnir resguardads l'andament da
 las fatschentas, la rendita, la situaziun da l'occupaziun, la reserva da terren e las
 perspectivas per calcular la rendita da locaziun netta.
-
-6
-
-850.110
 Art. 20
 
 Stabiliments essenzials da la producziun, dal transport e da la
@@ -393,7 +395,15 @@ la valitaziun.
 2
 Ils manaschis accessorics sco per exempel las fatschentas da vendita u las chasas
 d'abitar e da persunal ston vegnir valitads separadamain tenor las normas ordinarias.
+1)
+
+CS 730.0
+
+7
+
+850.110
 3
+
 Da resguardar è la svieuta da la fatschenta en la media da 10 onns ch'è resultada
 suenter la perioda da temp che ha servì sco basa per l'ultima valitaziun.
 Art. 22
@@ -411,13 +421,6 @@ singuls territoris communals vegnan communitgadas vischnanca per vischnanca. Las
 valurs vegnan repartidas sin fundament da las investiziuns en las vischnancas
 respectivas. Las gestiunarias ed ils gestiunaris ston metter a disposiziun als organs
 da valitaziun las datas correspundentas.
-1)
-
-CS 730.0
-
-7
-
-850.110
 Art. 24
 5. retgav per stabiliments essenzials da producziun
 1
@@ -446,7 +449,12 @@ stabiliments essenzials da producziun
 Per ils custs da construcziun è decisiv il rendaquint da construcziun detaglià. Sche
 indicaziuns fidadas mancan, ston ils custs da construcziun vegnir valitads tenor la
 prestaziun installada.
+
+8
+
+850.110
 2
+
 En cas da stabiliments da producziun essenzials vegnan gruppas substitutivas
 transfurmadas en pertschients dals custs da construcziun. Per regla valan las
 suandantas tariffas:
@@ -470,10 +478,6 @@ da material, las prestaziuns furnidas da terzas persunas, ils ulteriurs custs da
 manaschi, las taxas e la taglia sin immobiglias. Betg deduciblas n'èn las expensas
 per tschains sin chapital ester e sin agen chapital sco er dividendas a las acziunarias
 ed als acziunaris.
-
-8
-
-850.110
 Art. 28
 9. retenziuns per stabiliments essenzials da producziun
 1
@@ -506,15 +510,20 @@ chapitalisà la valur en daners dal fond da renovaziun mesaun per stabiliments
 che vegnan renovads en in grond ciclus. Da quella vegn deducì in supplement
 da ristga adequat. Sche la valitaziun da la valur da rendita mussa in import
 negativ, vegn scritta ina nulla;
+9
+
+850.110
 e)
+f)
+
 tariffa dal tschains dal chapital: quella correspunda a la tariffa dal tschains da
 cassa da las obligaziuns da la confederaziun da 10 onns, dentant almain 2,5
 pertschient;
-f)
 valur commerziala: quella correspunda per regla a la valur da rendita che sto
 vegnir communitgada, na dastga però betg sutpassar la valur cudeschada dals
 stabiliments e na stat betg en connex cun ina valitaziun en cas d'in return dals
 implants.
+
 Art. 30
 11. stabiliments dal transport e da la repartiziun d'energia
 1
@@ -526,12 +535,7 @@ Implants da transport
 1
 Sco implants da transport valan spezialmain sutgeras, runals, denticularas e
 telefericas sco er funicularas e pendicularas.
-
-9
-
-850.110
 2
-
 La valur materiala sa cumpona dals custs d'investiziun inclusiv il terren ed ils
 edifizis necessaris per il manaschi sco indrizs d'ennavar, punts, sutpassadis e
 surpassadis, tunnels, sendas, vias e parcadis sco er dals custs d'avertura.
@@ -572,7 +576,12 @@ d)
 plazzas da campar;
 e)
 locals per sautar, nightclubs.
+
+10
+
+850.110
 2
+
 Stabiliments che servan mo al manaschi da l'hotelleria, sco chasas da persunal,
 stabiliments da sport, garaschas, irals da tgeiels, bogns cuverts, parcs ed ierts
 d'hotels, ston vegnir valitads sco part dal manaschi.
@@ -599,23 +608,18 @@ c)
 ulteriuras expensas necessarias per il manaschi;
 d)
 taglias e taxas dal manaschi;
-10
-
-850.110
 e)
-f)
-g)
-h)
-i)
-j)
-
 custs d'administraziun;
+f)
 expensas da la direcziun da l'interpresa;
+g)
 mantegniment e remplazzament da l'inventari;
+h)
 pitschen mantegniment da l'immobiglia;
+i)
 media dal tschains sin il chapital dal manaschi;
+j)
 amortisaziuns sin l'inventari cumprà.
-
 Art. 35
 Minieras, chavas, implants da gera ed implants da crappa
 1
@@ -638,7 +642,9 @@ las valitaziuns forestalas e communitgeschan las valurs.
 Bains immobigliars surbajegiads cun singuls bostgs u cun pitschnas gruppas da
 bostgs che n'èn betg objects da la cultivaziun forestala, vegnan valitads directamain
 dals organs da valitaziun.
+11
 
+850.110
 4. Taxas e parts dals custs
 Art. 37
 Taxas per proprietarias, proprietaris, petentas e petents
@@ -661,21 +667,19 @@ c)
 1.
 in'emprima valitaziun e dumondas senza obligaziun da valitaziun, sche
 mo la valur da nov e la valur actuala vegnan valitadas;
-2.
-partiziuns da bains immobigliars cun obligaziun da valitaziun.
-d)
-0,3 promils da la valur da nov en cas d'ina transfurmaziun en:
-1.
-proprietad en condomini;
-2.
-cumproprietad cun urden d'utilisaziun e d'administraziun;
-3.
-dretg da construcziun.
-11
-
-850.110
+2. * partiziuns da bains immobigliars cun obligaziun da valitaziun, sche
+l'ultima valitaziun ha gì lieu avant passa 3 onns e/u sch'i ha dà midadas
+decisivas dapi lura;
+3. * dumondas senza obligaziun da valitaziun per in manaschi agricul.
+d) * 0,3 promils da la valur da nov en cas da:
+1. * la transfurmaziun en proprietad en condomini;
+2. * la transfurmaziun en cumproprietad cun urden d'utilisaziun e
+d'administraziun;
+3. * la transfurmaziun en dretg da construcziun;
+4. * partiziuns da bains immobigliars cun obligaziun da valitaziun, sche
+l'ultima valitaziun ha gì lieu avant 3 u main onns e sch'i n'ha dà naginas
+midadas decisivas dapi lura.
 2
-
 A partir d'ina taxa da 5000 francs vegn concedì in rabat da 25 pertschient sin las
 taxas tenor l'alinea 1.
 Art. 38
@@ -685,8 +689,7 @@ La lavur administrativa impundida per consegnar copias d'actas vegn messa a quin
 sco suonda:
 a)
 communicaziun da la valitaziun: 30 francs per bain immobigliar;
-b)
-document B intern: 35 francs per bain immobigliar;
+b) * …
 c)
 documents da valitaziun: 50 francs per bain immobigliar;
 d)
@@ -700,53 +703,188 @@ accessorics, sco per exempel da hallas da parcar en proprietad en condomini,
 scrodan las taxas per ils bains immobigliars accessorics.
 3
 L'uffizi n'incassescha betg taxas da las autoritads chantunalas u communalas.
+
+12
+
+850.110
 Art. 39
 Taxas e parts dals custs per ulteriurs retschaviders da prestaziuns
 1
 En cas da valitaziuns da revisiun incassescha l'uffizi da las vischnancas ina taxa da
 0,1475 promils da la valur da nov. Las taxas vegnan messas a quint a las vischnancas
 quartal per quartal. Sin dumonda po il quint er vegnir tramess mintga mais.
+1bis
+Las parts dals custs per la valitaziun da las valurs da nov e da las valurs actualas
+tenor l'artitgel 20 alinea 2 incassescha l'uffizi cumplainamain da l'Assicuranza
+d'edifizis dal Grischun. *
+1ter
+Las taxas e las parts dals custs per la valitaziun da stabiliments da la producziun,
+dal transport e da la repartiziun d'energia senza fixaziun d'ina valur da nov e d'ina
+valur actuala tenor l'artitgel 23 da la lescha e per las valitaziuns da revisiun che
+suondan tenor l'artitgel 13 da la lescha vegnan eruidas tenor la lavur impundida ed
+incassadas da l'uffizi mintgamai per la mesadad da l'Administraziun chantunala da
+taglia e da las vischnancas. *
 2
 Las parts dals custs vegnan messas a quint quartal per quartal.
 
-12
+13
 
 850.110
 
 Tabella da las modificaziuns - tenor conclus
 Conclus
 26-09-2017
+12-05-2020
+12-05-2020
+12-05-2020
+12-05-2020
+12-05-2020
+12-05-2020
+12-05-2020
+12-05-2020
+12-05-2020
+12-05-2020
+12-05-2020
+12-05-2020
+
+14
 
 Entrada en vigur
 01-01-2018
+01-06-2020
+01-06-2020
+01-06-2020
+01-06-2020
+01-06-2020
+01-06-2020
+01-06-2020
+01-06-2020
+01-06-2020
+01-06-2020
+01-06-2020
+01-06-2020
 
 Element
 relasch
+Art. 6 al. 2
+Art. 6 al. 3
+Art. 37 al. 1, c), 2.
+Art. 37 al. 1, c), 3.
+Art. 37 al. 1, d)
+Art. 37 al. 1, d), 1.
+Art. 37 al. 1, d), 2.
+Art. 37 al. 1, d), 3.
+Art. 37 al. 1, d), 4.
+Art. 38 al. 1, b)
+Art. 39 al. 1bis
+Art. 39 al. 1ter
 
 Modificaziun
 emprima versiun
+midada
+integraziun
+midada
+integraziun
+midada
+midada
+midada
+midada
+integraziun
+aboliziun
+integraziun
+integraziun
 
 Publicaziun en la CUL
 2017-035
-
-13
+2020-026
+2020-026
+2020-026
+2020-026
+2020-026
+2020-026
+2020-026
+2020-026
+2020-026
+2020-026
+2020-026
+2020-026
 
 850.110
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
-
-14
+Art. 6 al. 2
+Art. 6 al. 3
+Art. 37 al. 1, c), 2.
+Art. 37 al. 1, c), 3.
+Art. 37 al. 1, d)
+Art. 37 al. 1, d), 1.
+Art. 37 al. 1, d), 2.
+Art. 37 al. 1, d), 3.
+Art. 37 al. 1, d), 4.
+Art. 38 al. 1, b)
+Art. 39 al. 1bis
+Art. 39 al. 1ter
 
 Conclus
 26-09-2017
+12-05-2020
+12-05-2020
+12-05-2020
+12-05-2020
+12-05-2020
+12-05-2020
+12-05-2020
+12-05-2020
+12-05-2020
+12-05-2020
+12-05-2020
+12-05-2020
 
 Entrada en vigur
 01-01-2018
+01-06-2020
+01-06-2020
+01-06-2020
+01-06-2020
+01-06-2020
+01-06-2020
+01-06-2020
+01-06-2020
+01-06-2020
+01-06-2020
+01-06-2020
+01-06-2020
 
 Modificaziun
 emprima versiun
+midada
+integraziun
+midada
+integraziun
+midada
+midada
+midada
+midada
+integraziun
+aboliziun
+integraziun
+integraziun
 
 Publicaziun en la CUL
 2017-035
+2020-026
+2020-026
+2020-026
+2020-026
+2020-026
+2020-026
+2020-026
+2020-026
+2020-026
+2020-026
+2020-026
+2020-026
+
+15

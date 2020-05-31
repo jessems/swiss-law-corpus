@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "850.110"
 title: "Verordnung über die amtlichen Immobilienbewertungen"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/41116/de"
+version: "2020-06-01"
+source: "https://www.lexfind.ch/tolv/188423/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7874"
 format: "pdf"
 ---
@@ -13,9 +13,9 @@ format: "pdf"
 
 Verordnung über die amtlichen Immobilienbewertungen
 (VAIB)
-Vom 26. September 2017 (Stand 1. Januar 2018)
+Vom 26. September 2017 (Stand 1. Juni 2020)
 
-Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung 1)
+Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung1)
 von der Regierung erlassen am 26. September 2017
 
 1. Behörden
@@ -26,45 +26,35 @@ Das Amt betreibt zusätzlich zum Standort Chur Aussenstellen in Davos, Ilanz, Th
 2
 Das Amt bestimmt die Reihenfolge der gemeindeweise vorzunehmenden Revisionsbewertungen.
 
-2. Durchführung der Bewertungen
-Art. 2
-Grundlagen
-1
-Zusätzlich zum Gesetz über die amtlichen Immobilienbewertungen sind insbesondere folgende Grundlagen zu beachten:
-a)
-das Bundesgesetz über das bäuerliche Bodenrecht 2) und die dazugehörige Verordnung3);
-b)
-die Erlasse über die Gebäudeversicherung sowie die vom Amt mit der Gebäudeversicherung abgeschlossene Leistungsvereinbarung 4);
-c)
-die Erlasse über den Brandschutz5);
-d)
-die kantonalen und kommunalen Bau- und Planungsvorschriften;
 1)
-2)
-3)
-4)
-5)
 
 BR 110.100
-SR 211.412.11
-SR 211.412.110
-BR 830.100, 830.110 und ergänzende Bestimmungen zur Verordnung
-BR 840.100, 840.110
 
 * Änderungstabellen am Schluss des Erlasses
 
 1
 
 850.110
+2. Durchführung der Bewertungen
+Art. 2
+Grundlagen
+1
+Zusätzlich zum Gesetz über die amtlichen Immobilienbewertungen sind insbesondere folgende Grundlagen zu beachten:
+a)
+das Bundesgesetz über das bäuerliche Bodenrecht 1) und die dazugehörige Verordnung2);
+b)
+die Erlasse über die Gebäudeversicherung sowie die vom Amt mit der Gebäudeversicherung abgeschlossene Leistungsvereinbarung3);
+c)
+die Erlasse über den Brandschutz4);
+d)
+die kantonalen und kommunalen Bau- und Planungsvorschriften;
 e)
+die kantonale Steuergesetzgebung5);
 f)
-g)
-
-die kantonale Steuergesetzgebung 1);
-die kantonale Waldgesetzgebung2) sowie die Richtlinien zur Schätzung von
+die kantonale Waldgesetzgebung6) sowie die Richtlinien zur Schätzung von
 Waldwerten des Schweizerischen Forstvereins;
-die einschlägigen Empfehlungen und Normen von Fachverbänden 3).
-
+g)
+die einschlägigen Empfehlungen und Normen von Fachverbänden7).
 Art. 3
 Objektweise Bewertung
 1
@@ -84,7 +74,29 @@ a)
 Bauart, Alter, Zustand und Zweckbestimmung der Gebäude;
 b)
 Anzahl, Grösse, Ausbau, Zustand, Wärme- und Schalldämmung, Zweckmässigkeit und Ertragsverhältnisse der einzelnen Räume;
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+
+2
+
+SR 211.412.11
+SR 211.412.110
+BR 830.100, 830.110 und ergänzende Bestimmungen zur Verordnung
+BR 840.100, 840.110
+BR 720.000
+BR 920.100
+Schweizer Ingenieur- und Architektenverein (SIA), Schweizerische Vereinigung kantonaler
+Grundstückbewertungsexperten (SVKG), Schweizerische Schätzungsexpertenkammer
+(SEK), Schweizerischer Verband der Immobilienwirtschaft (SVIT), Schweizer Immobilienschätzer-Verband (SIV)
+
+850.110
 c)
+
 Rechte und Lasten des privaten und öffentlichen Rechts (Eigentums- /Nutzungsbeschränkungen und Auflagen);
 d)
 Klima, Lage und Verkehrsverhältnisse, Erschliessungsgrad durch Zufahrten,
@@ -102,21 +114,7 @@ Zweckmässigkeit von Anlagen und Einrichtungen, welche ausschliesslich
 oder vorwiegend gewerblichen oder industriellen Zwecken dienen, Möglichkeit einer Veräusserung oder anderweitigen Verwendung;
 i)
 Form, Topographie, Umfang und Beschaffenheit des Bodens.
-1)
-2)
-3)
-
 2
-
-BR 720.000
-BR 920.100
-Schweizer Ingenieur- und Architektenverein (SIA), Schweizerische Vereinigung kantonaler
-Grundstückbewertungsexperten (SVKG), Schweizerische Schätzungsexpertenkammer
-(SEK), Schweizerischer Verband der Immobilienwirtschaft (SVIT), Schweizer Immobilienschätzer-Verband (SIV)
-
-850.110
-2
-
 Für die Wertermittlung ist der Zustand der Bewertungsobjekte zum Zeitpunkt der
 Bewertung massgebend.
 Art. 5
@@ -137,8 +135,7 @@ Besichtigung
 Bei Antragsbewertungen erfolgt in der Regel eine Besichtigung. Nicht besichtigt
 werden Bewertungsobjekte mit einem Neuwert unter 100 000 Franken.
 2
-Bei Revisionsbewertungen erfolgt eine Besichtigung, wenn mindestens eine der
-folgenden Bedingungen erfüllt ist:
+Bei Revisionsbewertungen erfolgt in der Regel eine Besichtigung, wenn mindestens eine der folgenden Bedingungen erfüllt ist: *
 a)
 der indexierte Neuwert pro Bewertungsobjekt beträgt mehr als 2 Millionen
 Franken (Baupreisindex Hochbau Ostschweiz);
@@ -153,6 +150,12 @@ bei der letzten Revisionsbewertung oder später erfolgte keine Besichtigung
 und der Neuwert des Bewertungsobjekts beträgt mehr als 100 000 Franken;
 e)
 diese ist für die Erhebung von Marktdaten notwendig.
+3
+
+850.110
+3
+
+Das Amt kann auf eine Besichtigung verzichten, wenn die vorhandenen Grundlagen (Akten, Daten, öffentliche und interne Informationen, Vorgaben der Gebäudeversicherung Graubünden usw.) eine sachgerechte Bewertung zulassen. *
 Art. 7
 Eröffnung der Bewertung
 1
@@ -169,11 +172,7 @@ Bauabrechnung.
 Aussergewöhnlich niedrige oder hohe Kosten, entstanden durch Preisvergünstigungen, Abgebote, Eigenleistungen, Umdispositionen bei der Planung und Bauausführung sowie Kosten für den Abbruch, werden nicht berücksichtigt.
 4
 Massgebend sind die mittleren Gestehungspreise am Standort der Gebäude.
-3
-
-850.110
 5
-
 Der Neuwert von Altbauten sowie von Gebäuden, die von historischer und denkmalpflegerischer Bedeutung sind, entspricht den bewerteten Kosten für den Wiederaufbau in der vorhandenen Bauweise oder in vergleichbarer Ausführung.
 6
 Bei Altbauten ohne historische und denkmalpflegerische Bedeutung sind die geltenden Regeln der Baukunde und der aktuelle Stand der Technik zu berücksichtigen.
@@ -200,6 +199,9 @@ e)
 den Anschlussgebühren für Ver- und Entsorgung wie Wasser, Strom, Gas, Kanalisation und dergleichen;
 f)
 dem Zeitwert der Bestandteile und des Zugehörs, die nicht im Gebäudeneuwert enthalten sind.
+4
+
+850.110
 Art. 11
 Wirtschaftliche Entwertung
 1
@@ -222,16 +224,12 @@ b)
 Rückwärtsrechnung aus Ertragswert oder Verkaufspreis;
 c)
 Strukturwertmethode.
-
-4
-
-850.110
 Art. 13
 Mietwert
 1
-Der Mietwert entspricht dem jährlich nachhaltig erzielbaren Ertrag einer Liegen schaft.
+Der Mietwert entspricht dem jährlich nachhaltig erzielbaren Ertrag einer Liegenschaft.
 2
-Für das Ermitteln des Mietwerts wird in der Regel auf den Nettomieterertrag abge stellt. Dieser ergibt sich aus dem Bruttomietertrag abzüglich der Nebenkosten.
+Für das Ermitteln des Mietwerts wird in der Regel auf den Nettomieterertrag abgestellt. Dieser ergibt sich aus dem Bruttomietertrag abzüglich der Nebenkosten.
 Nebenkosten sind Aufwendungen, die dem Mieter separat in Rechnung gestellt werden können. Dazu gehören Aufwendungen wie Heizung, Wasser, Warmwasser, Treppenhausreinigung, Strom allgemein, Benützungsgebühren und die für die Erstellung
 der Abrechnung entstehenden Verwaltungskosten. Nicht dazu gehören die Vergütungen für die Benützung von Mobiliar.
 3
@@ -252,7 +250,11 @@ prozentualen Zuschlägen der Bewirtschaftungskosten.
 2
 Der Kapitalzinssatz widerspiegelt die Kapitalkosten (Fremd- und Eigenkapital) und
 die Kapitalrisiken.
+5
+
+850.110
 3
+
 Er variiert je nach Objektart und wird unabhängig von den individuellen Möglichkeiten der Eigentümerinnen oder Eigentümer angewendet.
 4
 Die Amtsleitung gibt den Bewertungsorganen die anzuwendenden Kapitalzinssätze
@@ -271,9 +273,6 @@ Unterhalts- und Instandhaltungskosten für Gebäude und Umgebung mit 0,7
 bis 2,2 Prozent;
 c)
 Verwaltungskosten mit 0,1 bis 0,3 Prozent;
-5
-
-850.110
 d)
 Risiko für Mietzinsausfälle 0,1 bis 0,4 Prozent;
 e)
@@ -283,7 +282,7 @@ Von den in Absatz 1 vorgegebenen Bandbreiten kann in begründeten Fällen abgewi
 Art. 17
 Nettoertrag
 1
-Der Nettoertrag entspricht dem Nettomietertrag abzüglich der effektiven Bewirt schaftungskosten.
+Der Nettoertrag entspricht dem Nettomietertrag abzüglich der effektiven Bewirtschaftungskosten.
 2
 Liegt der Nachweis der effektiven Bewirtschaftungskosten vor, ergibt sich der Ertragswert aus der Kapitalisierung des Nettoertrages mit dem entsprechenden Kapitalzinssatz.
 Art. 18
@@ -291,6 +290,9 @@ Verkehrswert
 1
 Der Verkehrswert richtet sich nach dem bei gleichen oder ähnlichen Bewertungsobjekten unter normalen Verhältnissen am Markt erzielten Preis. Es können Vergleichsobjekte im gesamten Kantonsgebiet herangezogen werden.
 
+6
+
+850.110
 3. Besondere Bewertungsobjekte
 Art. 19
 Gewerbe und Industrie im Allgemeinen
@@ -313,16 +315,7 @@ b)
 Energieübertragung: elektrische Leitungen der Netzebenen 1 und 2;
 c)
 Energieverteilung: elektrische Leitungen der Netzebenen 3 bis 7.
-
-1)
-
-6
-
-SR 730.0
-
-850.110
 2
-
 Die Neu- und Zeitwerte der zu den Anlagen gehörenden Gebäude werden bei der
 gemeindeweisen Revisionsbewertung separat ermittelt. Der Ertrags- und Verkehrswert wird gesamthaft als wirtschaftliche Einheit bewertet und erfolgt kantonsweit
 für alle Anlagen in etwa zeitgleich (Art. 8 Abs. 4 des Gesetzes).
@@ -339,7 +332,14 @@ gelegt wurde.
 Art. 22
 3. Geschäftsberichte für wesentliche Produktionsanlagen
 1
-Die Betreiber haben den zuständigen Bewertungsorganen die detaillierten und revidierten Geschäftsberichte einzureichen. Diese müssen die Bilanz, die Erfolgsrech nung, die Mittelflussrechnung samt Anhang sowie die Betriebsrechnung der Nebenbetriebe und die detaillierte Spartenrechnung enthalten.
+Die Betreiber haben den zuständigen Bewertungsorganen die detaillierten und revidierten Geschäftsberichte einzureichen. Diese müssen die Bilanz, die Erfolgsrechnung, die Mittelflussrechnung samt Anhang sowie die Betriebsrechnung der Nebenbetriebe und die detaillierte Spartenrechnung enthalten.
+1)
+
+SR 730.0
+
+7
+
+850.110
 Art. 23
 4. Wertaufteilung für wesentliche Produktionsanlagen
 1
@@ -362,9 +362,6 @@ Liegenschaftensteuer und die Ersatzinvestitionen. Die Ertrags- und Kapitalsteuer
 gelten nicht als Bewirtschaftungskosten.
 2
 Sofern die effektiven Ersatzinvestitionen durch den Betreiber nicht glaubhaft aufgezeigt werden können, werden diese in Prozenten der Baukosten ermittelt.
-7
-
-850.110
 Art. 26
 
 7. Bauabrechnung und Ersatzinvestitionen für wesentliche Produktionsanlagen
@@ -389,6 +386,9 @@ wird vom Betriebsertrag ausgegangen. Für die Ermittlung der Kraftwerksrente vor
 Rückstellungen für Ersatzinvestitionen sind Personalaufwand, Materialleistungen,
 Fremdleistungen, übriger Betriebsaufwand, Abgaben und Liegenschaftensteuer in
 Abzug zu bringen. Nicht abzugsfähig sind Aufwendungen für Zinsen auf Fremdund Eigenkapital sowie Dividenden an die Aktionäre.
+8
+
+850.110
 Art. 28
 9. Rückstellungen für wesentliche Produktionsanlagen
 1
@@ -410,21 +410,14 @@ Betrachtungshorizont: Es gilt grundsätzlich ein Betrachtungshorizont von 100
 Jahren;
 c)
 Barwert / kapitalisierte Kapitalverzinsung: Der Barwert wird durch die Multiplikation des Nettoerlöses mit dem Barwertfaktor errechnet;
-
-8
-
-850.110
 d)
-
-e)
-f)
-
 Ertragswert: Dieser errechnet sich, indem von der kapitalisierten Kapitalverzinsung der Barwert des mittleren Erneuerungsfonds für grosszyklisch erneuerte Anlagen abgezogen wird. Von diesem wird ein angemessener Risikozuschlag abgezogen. Wenn die Bewertung des Ertragswertes einen negativen
 Betrag ergibt, wird dieser auf Null angesetzt;
+e)
 Kapitalzinssatz: Dieser entspricht dem Kassazinssatz der zehnjährigen Bundesobligationen, mindestens jedoch 2,5 Prozent;
+f)
 Verkehrswert: Dieser entspricht in der Regel dem zu eröffnenden Ertragswert,
 darf jedoch den Buchwert der Anlagen nicht unterschreiten und steht in kei nem Zusammenhang mit einer Heimfallbewertung.
-
 Art. 30
 11. Anlagen der Energieübertragung und Energieverteilung
 1
@@ -437,7 +430,12 @@ Transportanlagen
 Als Transportanlagen gelten insbesondere Sesselbahnen, Skiliftanlagen, Zahnradund Gondelbahnen sowie Stand- und Luftseilbahnen.
 2
 Der Sachwert setzt sich zusammen aus den Anlagekosten inklusive betriebsnotwendigem Land und Bauten wie Beschneiungsanlagen, Brücken, Unter- und Überführungen, Tunnels, Wege, Strassen und Parkplätze sowie aus den Erschliessungskosten.
+
+9
+
+850.110
 3
+
 Der Ertragswert ergibt sich aus der Kapitalisierung des Reingewinnes
 a)
 zuzüglich:
@@ -471,11 +469,7 @@ d)
 Campingplätze;
 e)
 Tanzlokale, Nachtclubs.
-9
-
-850.110
 2
-
 Anlagen, welche nur dem Gastgewerbebetrieb dienen, wie Personalhäuser, Sportanlagen, Garagen, Kegelbahnen, Hallenbäder, Parks und Hotelgärten, sind als Teil
 desselben zu bewerten.
 Art. 33
@@ -508,10 +502,15 @@ g)
 Unterhalt und Ersatz des Inventars;
 h)
 kleiner Liegenschaftsunterhalt;
+10
+
+850.110
 i)
-durchschnittlicher Zins auf Betriebskapital;
 j)
+
+durchschnittlicher Zins auf Betriebskapital;
 Abschreibungen auf das Kaufinventar.
+
 Art. 35
 Gruben, Steinbrüche, Kieswerke und Schotterwerke
 1
@@ -530,9 +529,6 @@ Waldbewertungen und eröffnen die Werte.
 Bebaute Grundstücke mit einzelnen Bäumen oder kleinen Baumgruppen, die nicht
 Gegenstand forstlicher Bewirtschaftung bilden, werden direkt von den Bewertungsorganen bewertet.
 
-10
-
-850.110
 4. Gebühren und Kostenanteile
 Art. 37
 Gebühren für Eigentümerinnen, Eigentümer und Antragsstellende
@@ -556,16 +552,21 @@ c)
 1.
 einer erstmaligen Bewertung und Anträgen ohne Bewertungspflicht,
 wenn nur der Neu- und Zeitwert bewertet werden;
-2.
-Grundstücksteilungen mit Bewertungspflicht.
-d)
-0,3 Promille des Neuwerts bei Umwandlung in:
-1.
-Stockwerkeigentum;
-2.
-Miteigentum mit Nutzungs- und Verwaltungsordnung;
-3.
-Baurecht.
+2. * Grundstücksteilungen mit Bewertungspflicht, wenn die letzte Bewertung mehr als 3 Jahre zurückliegt und/oder seither massgebliche Veränderungen eingetreten sind;
+3. * Anträgen ohne Bewertungspflicht bei einem landwirtschaftlichen
+Gewerbe.
+d) * 0,3 Promille des Neuwerts bei:
+1. * Umwandlung in Stockwerkeigentum;
+2. * Umwandlung in Miteigentum mit Nutzungs- und Verwaltungsordnung;
+11
+
+850.110
+3. *
+4. *
+
+Umwandlung in Baurecht;
+Grundstücksteilungen mit Bewertungspflicht, wenn die letzte Bewertung 3 Jahre oder weniger zurückliegt und seither keine massgeblichen
+Veränderungen eingetreten sind.
 2
 Auf die Gebühren gemäss Absatz 1 wird für den Gebührenanteil ab 5000 Franken
 ein Rabatt von 25 Prozent gewährt.
@@ -576,8 +577,7 @@ Der administrative Aufwand für die Herausgabe von Aktenkopien wird wie folgt
 verrechnet:
 a)
 Bewertungseröffnung: 30 Franken pro Grundstück;
-b)
-Ausdruck B intern: 35 Franken pro Grundstück;
+b) * …
 c)
 Bewertungsunterlagen: 50 Franken pro Grundstück;
 d)
@@ -594,46 +594,173 @@ Gebühren und Kostenanteile für weitere Leistungsempfänger
 Das Amt erhebt von den Gemeinden bei Revisionsbewertungen eine Gebühr von
 0,1475 Promille des Neuwerts. Die Gebühren werden den Gemeinden quartalsweise
 in Rechnung gestellt. Auf Anfrage kann die Rechnungsstellung auch monatlich erfolgen.
+1bis
+Die Kostenanteile für die Bewertung der Neu- und Zeitwerte gemäss Artikel 20 Absatz 2 erhebt das Amt vollumfänglich von der Gebäudeversicherung Graubünden. *
+1ter
+Die Gebühren und Kostenanteile für die Bewertung von Anlagen der Energieproduktion, Energieübertragung und Energieverteilung ohne Festlegung eines Neu- und
+Zeitwerts gemäss Artikel 23 des Gesetzes und für die nachfolgenden Revisionsbewertungen gemäss Artikel 13 des Gesetzes werden nach Aufwand ermittelt und vom
+Amt je zur Hälfte von der kantonalen Steuerverwaltung und den Gemeinden erhoben. *
 2
 Die Kostenanteile werden quartalsweise in Rechnung gestellt.
-11
+
+12
 
 850.110
 
 Änderungstabelle - Nach Beschluss
 Beschluss
 26.09.2017
-
-12
+12.05.2020
+12.05.2020
+12.05.2020
+12.05.2020
+12.05.2020
+12.05.2020
+12.05.2020
+12.05.2020
+12.05.2020
+12.05.2020
+12.05.2020
+12.05.2020
 
 Inkrafttreten
 01.01.2018
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
 
 Element
 Erlass
+Art. 6 Abs. 2
+Art. 6 Abs. 3
+Art. 37 Abs. 1, c), 2.
+Art. 37 Abs. 1, c), 3.
+Art. 37 Abs. 1, d)
+Art. 37 Abs. 1, d), 1.
+Art. 37 Abs. 1, d), 2.
+Art. 37 Abs. 1, d), 3.
+Art. 37 Abs. 1, d), 4.
+Art. 38 Abs. 1, b)
+Art. 39 Abs. 1bis
+Art. 39 Abs. 1ter
 
 Änderung
 Erstfassung
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
 
 AGS Fundstelle
 2017-035
+2020-026
+2020-026
+2020-026
+2020-026
+2020-026
+2020-026
+2020-026
+2020-026
+2020-026
+2020-026
+2020-026
+2020-026
+
+13
 
 850.110
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 6 Abs. 2
+Art. 6 Abs. 3
+Art. 37 Abs. 1, c), 2.
+Art. 37 Abs. 1, c), 3.
+Art. 37 Abs. 1, d)
+Art. 37 Abs. 1, d), 1.
+Art. 37 Abs. 1, d), 2.
+Art. 37 Abs. 1, d), 3.
+Art. 37 Abs. 1, d), 4.
+Art. 38 Abs. 1, b)
+Art. 39 Abs. 1bis
+Art. 39 Abs. 1ter
+
+14
 
 Beschluss
 26.09.2017
+12.05.2020
+12.05.2020
+12.05.2020
+12.05.2020
+12.05.2020
+12.05.2020
+12.05.2020
+12.05.2020
+12.05.2020
+12.05.2020
+12.05.2020
+12.05.2020
 
 Inkrafttreten
 01.01.2018
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
 
 Änderung
 Erstfassung
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
 
 AGS Fundstelle
 2017-035
-
-13
+2020-026
+2020-026
+2020-026
+2020-026
+2020-026
+2020-026
+2020-026
+2020-026
+2020-026
+2020-026
+2020-026
+2020-026
