@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "912.1"
 title: "Zivilstandsverordnung"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/912.1/versions/2309/show_as_json"
+version: "2020-06-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/912.1/versions/2942/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16174"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Zivilstandsverordnung
 
 (ZStV)
 
-vom 14.06.2005 (Stand 01.01.2018)
+vom 14.06.2005 (Stand 01.06.2020)
 
 Die Regierung des Kantons St.Gallen
 
@@ -49,7 +49,7 @@ als Verordnung:[^4]
 
 ###### Art. 3\* Sonderzivilstandsamt
 
-<sup>1</sup> Das Amt für Bürgerrecht und Zivilstand führt ein Sonderzivilstandsamt.
+<sup>1</sup> Das Amt für Gemeinden und Bürgerrecht führt ein Sonderzivilstandsamt.\*
 
 <sup>2</sup> Das Sonderzivilstandsamt beurkundet:
 
@@ -60,7 +60,7 @@ als Verordnung:[^4]
 
 ###### Art. 4 Aufsichtsbehörde
 
-<sup>1</sup> Das Amt für Bürgerrecht und Zivilstand ist Aufsichtsbehörde.
+<sup>1</sup> Das Amt für Gemeinden und Bürgerrecht ist Aufsichtsbehörde.\*
 
 ###### Art. 5\* Aufsichtsrechtliche Aktenprüfung
 
@@ -79,7 +79,7 @@ als Verordnung:[^4]
 
 ###### Art. 7 Kosten
 
-<sup>1</sup> Das Amt für Bürgerrecht und Zivilstand stellt die jährlichen Betriebskosten für die zentrale Datenbank Infostar der politischen Gemeinde des Standortes des Zivilstandskreises im Verhältnis der Einwohnerzahl des jeweiligen Zivilstandskreises in Rechnung.[^12]
+<sup>1</sup> Das Amt für Gemeinden und Bürgerrecht stellt die jährlichen Betriebskosten für die zentrale Datenbank Infostar der politischen Gemeinde des Standortes des Zivilstandskreises im Verhältnis der Einwohnerzahl des jeweiligen Zivilstandskreises in Rechnung.[^12]\*
 
 ###### Art. 7a\* Sprache
 
@@ -131,7 +131,7 @@ als Verordnung:[^4]
 
 ###### Art. 14 Beschwerdeverfahren
 
-<sup>1</sup> Gegen Verfügungen der Zivilstandsbeamtin oder des Zivilstandsbeamten kann innert vierzehn Tagen beim Amt für Bürgerrecht und Zivilstand schriftlich und begründet Beschwerde[^18] geführt werden.
+<sup>1</sup> Gegen Verfügungen der Zivilstandsbeamtin oder des Zivilstandsbeamten kann innert vierzehn Tagen beim Amt für Gemeinden und Bürgerrecht schriftlich und begründet Beschwerde[^18] geführt werden.\*
 
 <sup>2</sup> Im Übrigen werden die Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai 1965[^19] über den Rekurs sachgemäss angewendet.
 
@@ -159,13 +159,17 @@ nGS 40–62
 |---|---|---|---|---|
 | Erlass | Grunderlass | 40–62 | 14.06.2005 | 01.07.2005 |
 | Art. 3 | geändert | 46–36 | 23.11.2010 | *keine Angabe* |
+| Art. 3, Abs. 1 | geändert | 2020-017 | 24.03.2020 | 01.06.2020 |
+| Art. 4, Abs. 1 | geändert | 2020-017 | 24.03.2020 | 01.06.2020 |
 | Art. 5 | geändert | 46–36 | 23.11.2010 | *keine Angabe* |
+| Art. 7, Abs. 1 | geändert | 2020-017 | 24.03.2020 | 01.06.2020 |
 | Art. 7a | eingefügt | 46–36 | 23.11.2010 | *keine Angabe* |
 | Art. 11 | geändert | 42–28 | 21.11.2006 | *keine Angabe* |
 | Art. 11 | aufgehoben | 2017-053 | 05.09.2017 | 01.01.2018 |
 | Art. 12 | geändert | 46–36 | 23.11.2010 | *keine Angabe* |
 | Art. 12 | geändert | 48–47 | 11.12.2012 | 01.01.2013 |
 | Art. 13 | geändert | 46–36 | 23.11.2010 | *keine Angabe* |
+| Art. 14, Abs. 1 | geändert | 2020-017 | 24.03.2020 | 01.06.2020 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -180,6 +184,10 @@ nGS 40–62
 | 23.11.2010 | *keine Angabe* | Art. 13 | geändert | 46–36 |
 | 11.12.2012 | 01.01.2013 | Art. 12 | geändert | 48–47 |
 | 05.09.2017 | 01.01.2018 | Art. 11 | aufgehoben | 2017-053 |
+| 24.03.2020 | 01.06.2020 | Art. 3, Abs. 1 | geändert | 2020-017 |
+| 24.03.2020 | 01.06.2020 | Art. 4, Abs. 1 | geändert | 2020-017 |
+| 24.03.2020 | 01.06.2020 | Art. 7, Abs. 1 | geändert | 2020-017 |
+| 24.03.2020 | 01.06.2020 | Art. 14, Abs. 1 | geändert | 2020-017 |
 
 [^1]: SR 210.
 [^2]: SR 211.112.2.
