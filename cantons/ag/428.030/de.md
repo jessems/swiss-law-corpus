@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "428.030"
 title: "Interkantonale Vereinbarung für Soziale Einrichtungen"
 lang: "de"
-version: "2008-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/428.030/versions/2697/show_as_json"
+version: "2020-06-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/428.030/versions/3731/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/929"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Interkantonale Vereinbarung<br>für Soziale Einrichtungen
 
 (IVSE)
 
-Vom 13.12.2002 (Stand 01.01.2008)
+Vom 13.12.2002 (Stand 01.06.2020)
 
 In Anbetracht dessen,
 
@@ -45,7 +45,7 @@ folgende Vereinbarung:
 
 <sup>1</sup> Die IVSE bezieht sich auf Einrichtungen der folgenden Bereiche:
 
-- A) \* Stationäre Einrichtungen, die gestützt auf eidgenössisches oder kantonales Recht Personen bis zum vollendeten 20. Altersjahr, längstens jedoch bis nach Abschluss der Erstausbildung beherbergen, sofern sie vor Erreichen der Volljährigkeit in eine Einrichtung eingetreten oder dort untergebracht worden sind. Im Fall von Massnahmen gemäss dem Bundesgesetz über das Jugendstrafrecht[^1] liegt die Altersgrenze unabhängig vom Eintrittsalter beim vollendeten 22. Altersjahr.
+- A) \* Stationäre Einrichtungen, die gestützt auf eidgenössisches oder kantonales Recht Personen bis zum vollendeten 20. Altersjahr, längstens jedoch bis nach Abschluss der Erstausbildung beherbergen, sofern sie vor Erreichen der Volljährigkeit in eine Einrichtung eingetreten oder dort untergebracht worden sind. Im Fall von Massnahmen gemäss dem Bundesgesetz über das Jugendstrafrecht[^1] liegt die Altersgrenze unabhängig vom Eintrittsalter beim vollendeten 25. Altersjahr.
 - B) \* Einrichtungen für erwachsene, invalide Personen oder Einheiten solcher Einrichtungen gemäss dem Bundesgesetz über die Institutionen zur Förderung der Eingliederung von invaliden Personen (IFEG)[^2]:
   -  Werkstätten, die dauernd intern oder an dezentral ausgelagerten Arbeitsplätzen invalide Personen beschäftigen, die unter üblichen Bedingungen keine Erwerbstätigkeit ausüben können;
   -  Wohnheime und andere betreute kollektive Wohnformen für invalide Personen;
@@ -89,6 +89,8 @@ folgende Vereinbarung:
 ###### Art. 5 \* Besondere Zuständigkeit
 
 <sup>1</sup> Der Aufenthalt in einer Einrichtung gemäss Art. 2 Abs. 1 Bereich B lit. b bewirkt keine Änderung der bisherigen Zuständigkeit für das Leisten der Kostenübernahmegarantie.
+
+<sup>1<sup>bis</sup></sup> Begründet eine Person mit dem Aufenthalt oder während des Aufenthaltes in einer Einrichtung gemäss Artikel 2 Absatz 1 Bereich A ihren zivilrechtlichen Wohnsitz am Standort der Einrichtung, ist der Kanton des letzten von den Eltern oder eines Elternteils abgeleiteten zivilrechtlichen Wohnsitzes für das Leisten der Kostenübernahmegarantie zuständig. \*
 
 <sup>2</sup> Für Vergütungen von Leistungen der externen Sonderschulung hat derjenige Kanton die Kostenübernahmegarantie zu leisten, in dem sich der Schüler oder die Schülerin aufhält.
 
@@ -347,7 +349,7 @@ folgende Vereinbarung:
 
 ###### Art. 33
 
-<sup>1</sup> Die Standortkantone gewährleisten in den dieser Vereinbarung unter-stellten Einrichtungen einen therapeutisch, pädagogisch und wirtschaftlich einwandfreien Betrieb. \*
+<sup>1</sup> Die Standortkantone gewährleisten in den dieser Vereinbarung unterstellten Einrichtungen einen therapeutisch, pädagogisch und wirtschaftlich einwandfreien Betrieb. \*
 
 <sup>2</sup> Der Vorstand VK erlässt Rahmenrichtlinien zu den Qualitätsanforderungen.
 
@@ -407,11 +409,19 @@ folgende Vereinbarung:
 
 ## 6.3. Inkrafttreten der IVSE \*
 
-###### Art. 39
+###### Art. 39 Inkrafttreten der IVSE vom 13. Dezember 2002 \*
 
 <sup>1</sup> Sobald in drei Regionen mindestens je zwei Kantone mindestens zwei Bereichen beigetreten sind, bestellt die SODK die Organe. Der Vorstand VK legt anschliessend den Zeitpunkt für das Inkrafttreten fest und orientiert die Kantone und das Fürstentum Liechtenstein.
 
 <sup>2</sup> Das Inkraftsetzen hat spätestens zwölf Monate nach Erreichen des Quorums zu erfolgen.
+
+###### Art. 39<sup>bis</sup> \* Inkrafttreten der Teilrevision vom 23. November 2018
+
+<sup>1</sup> Die Teilrevision vom 23. November 2018 ist ab ihrem Inkrafttreten auf alle bestehenden und neuen Platzierungen anwendbar.
+
+<sup>2</sup> Sie tritt spätestens nach 12 Monaten in Kraft, nachdem ihr mindestens 18 Kantone beigetreten sind.
+
+<sup>3</sup> Der Vorstand VK legt das Datum des Inkrafttretens fest.
 
 ## 6.4. Aufhebung der IVSE \*
 
@@ -519,6 +529,11 @@ Der Vorstand der Vereinbarungskonferenz hat an seiner Sitzung vom 22. September 
 | 14.09.2007 | 01.01.2008 | Art. 40 Abs. 3 | eingefügt | 2007 S. 372 |
 | 14.09.2007 | 01.01.2008 | Titel 6.5. | geändert | 2007 S. 372 |
 | 14.09.2007 | 01.01.2008 | Art. 42 Abs. 2 | eingefügt | 2007 S. 372 |
+| 23.11.2018 | 01.06.2020 | Art. 2 Abs. 1, lit. A) | geändert | 2020/5-02 |
+| 23.11.2018 | 01.06.2020 | Art. 5 Abs. 1<sup>bis</sup> | eingefügt | 2020/5-02 |
+| 23.11.2018 | 01.06.2020 | Art. 33 Abs. 1 | geändert | 2020/5-02 |
+| 23.11.2018 | 01.06.2020 | Art. 39 | Titel geändert | 2020/5-02 |
+| 23.11.2018 | 01.06.2020 | Art. 39<sup>bis</sup> | eingefügt | 2020/5-02 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -528,6 +543,7 @@ Der Vorstand der Vereinbarungskonferenz hat an seiner Sitzung vom 22. September 
 | Titel 1.1. | 14.09.2007 | 01.01.2008 | geändert | 2007 S. 372 |
 | Titel 1.2. | 14.09.2007 | 01.01.2008 | geändert | 2007 S. 372 |
 | Art. 2 Abs. 1, lit. A) | 14.09.2007 | 01.01.2008 | geändert | 2007 S. 372 |
+| Art. 2 Abs. 1, lit. A) | 23.11.2018 | 01.06.2020 | geändert | 2020/5-02 |
 | Art. 2 Abs. 1, lit. B) | 14.09.2007 | 01.01.2008 | geändert | 2007 S. 372 |
 | Art. 2 Abs. 1, lit. D) | 14.09.2007 | 01.01.2008 | geändert | 2007 S. 372 |
 | Art. 3 | 14.09.2007 | 01.01.2008 | totalrevidiert | 2007 S. 372 |
@@ -535,6 +551,7 @@ Der Vorstand der Vereinbarungskonferenz hat an seiner Sitzung vom 22. September 
 | Art. 4 Abs. 1, lit. e) | 14.09.2007 | 01.01.2008 | geändert | 2007 S. 372 |
 | Titel 1.4. | 14.09.2007 | 01.01.2008 | geändert | 2007 S. 372 |
 | Art. 5 | 14.09.2007 | 01.01.2008 | totalrevidiert | 2007 S. 372 |
+| Art. 5 Abs. 1<sup>bis</sup> | 23.11.2018 | 01.06.2020 | eingefügt | 2020/5-02 |
 | Titel 2.1. | 14.09.2007 | 01.01.2008 | geändert | 2007 S. 372 |
 | Titel 2.2. | 14.09.2007 | 01.01.2008 | eingefügt | 2007 S. 372 |
 | Titel 2.3. | 14.09.2007 | 01.01.2008 | geändert | 2007 S. 372 |
@@ -563,6 +580,7 @@ Der Vorstand der Vereinbarungskonferenz hat an seiner Sitzung vom 22. September 
 | Art. 31 | 14.09.2007 | 01.01.2008 | totalrevidiert | 2007 S. 372 |
 | Titel 4.2. | 14.09.2007 | 01.01.2008 | geändert | 2007 S. 372 |
 | Art. 33 Abs. 1 | 14.09.2007 | 01.01.2008 | geändert | 2007 S. 372 |
+| Art. 33 Abs. 1 | 23.11.2018 | 01.06.2020 | geändert | 2020/5-02 |
 | Titel 4.3. | 14.09.2007 | 01.01.2008 | geändert | 2007 S. 372 |
 | Art. 34 Abs. 1 | 14.09.2007 | 01.01.2008 | geändert | 2007 S. 372 |
 | Titel 5. | 14.09.2007 | 01.01.2008 | geändert | 2007 S. 372 |
@@ -572,6 +590,8 @@ Der Vorstand der Vereinbarungskonferenz hat an seiner Sitzung vom 22. September 
 | Titel 6.1. | 14.09.2007 | 01.01.2008 | geändert | 2007 S. 372 |
 | Titel 6.2. | 14.09.2007 | 01.01.2008 | geändert | 2007 S. 372 |
 | Titel 6.3. | 14.09.2007 | 01.01.2008 | geändert | 2007 S. 372 |
+| Art. 39 | 23.11.2018 | 01.06.2020 | Titel geändert | 2020/5-02 |
+| Art. 39<sup>bis</sup> | 23.11.2018 | 01.06.2020 | eingefügt | 2020/5-02 |
 | Titel 6.4. | 14.09.2007 | 01.01.2008 | geändert | 2007 S. 372 |
 | Art. 40 Abs. 3 | 14.09.2007 | 01.01.2008 | eingefügt | 2007 S. 372 |
 | Titel 6.5. | 14.09.2007 | 01.01.2008 | geändert | 2007 S. 372 |
