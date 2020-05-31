@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "480.112"
 title: "Verordnung über die Beitragsleistung an Fahrten von mobilitätseingeschränkten Personen"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/184049/de"
+version: "2020-06-01"
+source: "https://www.lexfind.ch/tolv/222319/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4125"
 format: "pdf"
 ---
@@ -16,14 +16,12 @@ format: "pdf"
 Verordnung
 über die Beitragsleistung an Fahrten von
 mobilitätseingeschränkten Personen
-Vom 5. Juli 2016 (Stand 1. Januar 2018)
-
+Vom 5. Juli 2016 (Stand 1. Juni 2020)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf die Vereinbarung vom 25. August 20151) über die Beitragsleistung
 an Fahrten von mobilitätseingeschränkten Personen, § 2 Abs. 2 und 3 und
 § 3 Abs. 1,
 beschliesst:
-
 1 Allgemeine Bestimmungen
 § 1
 Regelungsbereich
@@ -56,7 +54,6 @@ GS 2016.028
 480.112
 
 2
-4
 
 Das anrechenbare Einkommen setzt sich zusammen aus:
 a.
@@ -77,27 +74,31 @@ e.
 abzüglich der abzugsberechtigten Kosten für Krankheit, Unfall und behinderungsbedingte Kosten (Positionen 720, 730).
 5
 Werden die folgenden Einkommensgrenzen überschritten, besteht keine Anspruchsberechtigung:
+4
+
 a.
 
 Anrechenbares Einkommen *
-CHF 80'000.–
+CHF 104'000.– *
 
 b.
 
-CHF 100'000.–
+CHF 130'000.–
 
 c.
 d.
 
-CHF 50'000.–
-CHF 59'000.–
+CHF 65'000.– *
+CHF 77'000.– *
 
-1. Personen im erwerbsfähigen Alter
-2. Elternteile mit behinderten Kindern
-1. Ehepaare im erwerbsfähigen Alter
-2. Eltern mit behinderten Kindern
-1. Personen im AHV-Alter
-1. Ehepaare im AHV-Alter
+*
+
+1. Personen im erwerbsfähigen Alter; *
+2. Elternteile mit behinderten Kindern; *
+1. Ehepaare im erwerbsfähigen Alter; *
+2. Eltern mit behinderten Kindern; *
+1. Personen im AHV-Alter; *
+1. Ehepaare im AHV-Alter. *
 
 3 Beiträge an Fahrten
 § 3
@@ -194,11 +195,10 @@ CHF 32.–; *
 CHF 35.–; *
 CHF 40.–. *
 
-2
-
 Übersteigt der Taxameterbetrag die Grenze von CHF 120.–, setzt sich der
 Selbstbehalt des Fahrgastes wie folgt zusammen:
 CHF 50.– + Betrag, der CHF 120.– übersteigt = Selbstbehalt.
+2
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -208,8 +208,8 @@ GS 2016.028
 
 4
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -489,6 +489,106 @@ geändert
 
 GS 2017.068
 
+10.03.2020
+
+01.06.2020
+
+§ 2 Abs. 5, Tabelle, "a." / "Anrechenbares Einkommen"
+
+geändert
+
+GS 2020.022
+
+10.03.2020
+
+01.06.2020
+
+§ 2 Abs. 5, Tabelle, "a." / ""
+
+geändert
+
+GS 2020.022
+
+10.03.2020
+
+01.06.2020
+
+§ 2 Abs. 5, Tabelle, "" / ""
+
+geändert
+
+GS 2020.022
+
+10.03.2020
+
+01.06.2020
+
+§ 2 Abs. 5, Tabelle, "b." / "Anrechenbares Einkommen"
+
+geändert
+
+GS 2020.022
+
+10.03.2020
+
+01.06.2020
+
+§ 2 Abs. 5, Tabelle, "b." / ""
+
+geändert
+
+GS 2020.022
+
+10.03.2020
+
+01.06.2020
+
+§ 2 Abs. 5, Tabelle, "" / ""
+
+geändert
+
+GS 2020.022
+
+10.03.2020
+
+01.06.2020
+
+§ 2 Abs. 5, Tabelle, "c." / "Anrechenbares Einkommen"
+
+geändert
+
+GS 2020.022
+
+10.03.2020
+
+01.06.2020
+
+§ 2 Abs. 5, Tabelle, "c." / ""
+
+geändert
+
+GS 2020.022
+
+10.03.2020
+
+01.06.2020
+
+§ 2 Abs. 5, Tabelle, "d." / "Anrechenbares Einkommen"
+
+geändert
+
+GS 2020.022
+
+10.03.2020
+
+01.06.2020
+
+§ 2 Abs. 5, Tabelle, "d." / ""
+
+geändert
+
+GS 2020.022
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2016.028
@@ -500,7 +600,7 @@ GS 2016.028
 Änderungstabelle - Nach Artikel
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -557,6 +657,106 @@ GS 2016.074
 umbenannt
 
 GS 2016.074
+
+§ 2 Abs. 5, Tabelle, "a." / "Anrechenbares Einkommen"
+
+10.03.2020
+
+01.06.2020
+
+geändert
+
+GS 2020.022
+
+§ 2 Abs. 5, Tabelle, "a." / ""
+
+10.03.2020
+
+01.06.2020
+
+geändert
+
+GS 2020.022
+
+§ 2 Abs. 5, Tabelle, "" / ""
+
+10.03.2020
+
+01.06.2020
+
+geändert
+
+GS 2020.022
+
+§ 2 Abs. 5, Tabelle, "b." / "Anrechenbares Einkommen"
+
+10.03.2020
+
+01.06.2020
+
+geändert
+
+GS 2020.022
+
+§ 2 Abs. 5, Tabelle, "b." / ""
+
+10.03.2020
+
+01.06.2020
+
+geändert
+
+GS 2020.022
+
+§ 2 Abs. 5, Tabelle, "" / ""
+
+10.03.2020
+
+01.06.2020
+
+geändert
+
+GS 2020.022
+
+§ 2 Abs. 5, Tabelle, "c." / "Anrechenbares Einkommen"
+
+10.03.2020
+
+01.06.2020
+
+geändert
+
+GS 2020.022
+
+§ 2 Abs. 5, Tabelle, "c." / ""
+
+10.03.2020
+
+01.06.2020
+
+geändert
+
+GS 2020.022
+
+§ 2 Abs. 5, Tabelle, "d." / "Anrechenbares Einkommen"
+
+10.03.2020
+
+01.06.2020
+
+geändert
+
+GS 2020.022
+
+§ 2 Abs. 5, Tabelle, "d." / ""
+
+10.03.2020
+
+01.06.2020
+
+geändert
+
+GS 2020.022
 
 § 3 Abs. 1
 
