@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "231.1"
 title: "Einführungsgesetz zur Bundesgesetzgebung über die Berufsbildung"
 lang: "de"
-version: "2018-04-24"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/231.1/versions/2414/show_as_json"
+version: "2020-06-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/231.1/versions/2924/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15661"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz<br>zur Bundesgesetzgebung über die Berufsbildung
 
 (EG-BB)
 
-vom 23.09.2007 (Stand 24.04.2018)
+vom 23.09.2007 (Stand 01.06.2020)
 
 Der Kantonsrat des Kantons St.Gallen
 
@@ -117,6 +117,18 @@ als Gesetz:[^3]
 
 <sup>3</sup> Die Regierung kann den Berufsfachschulunterricht Dritten übertragen, wenn diese alle Lernenden im Kanton unterrichten und die Kosten in einem angemessenen Umfang mittragen.
 
+###### Art. 9a\* Wahl von Rektorin oder Rektor und Leiterin oder Leiter der Verwaltung der Berufsfachschule
+
+<sup>1</sup> Das zuständige Departement wählt die Rektorin oder den Rektor der Berufsfachschule.
+
+<sup>2</sup> Die zuständige Stelle des Kantons wählt die Leiterin oder den Leiter der Verwaltung der Berufsfachschule.
+
+###### Art. 9b\* Steuerung und Beaufsichtigung der Berufsfachschule
+
+<sup>1</sup> Die zuständige Stelle des Kantons steuert und beaufsichtigt die Berufsfachschule.
+
+<sup>2</sup> Vorbehalten bleibt die gesetzliche Zuständigkeit der Berufsfachschulkommission.[^9]
+
 ###### Art. 10 Zuteilung
 
 <sup>1</sup> Die zuständige Stelle des Kantons teilt die Lernenden den Berufsfachschulen zu.
@@ -133,9 +145,9 @@ als Gesetz:[^3]
 
 ###### Art. 12 Unentgeltlichkeit des Unterrichts
 
-<sup>1</sup> Für Lernende, die ihre Qualifikationen ausserhalb eines geregelten Bildungsgangs erworben haben und sich ohne Lehrvertrag auf ein Qualifikationsverfahren vorbereiten[^9], ist der obligatorische Unterricht unentgeltlich. Massgebend ist der stipendienrechtliche Wohnsitz der Lernenden.
+<sup>1</sup> Für Lernende, die ihre Qualifikationen ausserhalb eines geregelten Bildungsgangs erworben haben und sich ohne Lehrvertrag auf ein Qualifikationsverfahren vorbereiten[^10], ist der obligatorische Unterricht unentgeltlich. Massgebend ist der stipendienrechtliche Wohnsitz der Lernenden.
 
-<sup>2</sup> Stütz- und Freikurse[^10] an Berufsfachschulen sind in der Regel unentgeltlich.
+<sup>2</sup> Stütz- und Freikurse[^11] an Berufsfachschulen sind in der Regel unentgeltlich.
 
 <sup>3</sup> Die Lernenden tragen die Kosten für Lehrmittel, Schulmaterial, Exkursionen und Schulweg, soweit der Lehrvertrag nichts anderes bestimmt.
 
@@ -169,46 +181,84 @@ als Gesetz:[^3]
 
 <sup>3</sup> Als schwerste Disziplinarmassnahmen können verfügen:
 
-- 1. die zuständige Stelle des Kantons die Aufhebung des Lehrvertrags;[^11]
+- 1. die zuständige Stelle des Kantons die Aufhebung des Lehrvertrags;[^12]
 - 2. die Berufsfachschule den Ausschluss von Lernenden, welche die Schule unabhängig von einem Lehrvertrag besuchen.
 
 ###### Art. 17 Berufsfachschulkommission a) Wahl
 
-<sup>1</sup> Das zuständige Departement wählt die Berufsfachschulkommissionen der kantonalen Berufsfachschulen.
+<sup>1</sup> Das zuständige Departement wählt je Berufsfachschule eine Berufsfachschulkommission mit fünf bis sieben Mitgliedern. Für die Wahl der Präsidentin oder des Präsidenten und der übrigen Mitglieder stellt die Berufsfachschulkommission Antrag.\*
 
 <sup>2</sup> Die Träger wählen die Berufsfachschulkommissionen von Berufsfachschulen nach Art. 9 Abs. 3 dieses Erlasses.
 
-<sup>3</sup> Die Organisationen der Arbeitswelt sind angemessen vertreten.
+<sup>3</sup> …\*
 
-###### Art. 18\* b) Aufgaben
+<sup>4</sup> Für die Mitgliedschaft werden berücksichtigt:\*
 
-<sup>1</sup> Die Berufsfachschulkommission übt die unmittelbare Aufsicht über die Berufsfachschule aus.
+- a) wirtschaftlicher Hintergrund;
+- b) Zubringer- und Empfängerstufen;
+- c) Bezug zu Hauptberufen der Berufsfachschule;
+- d) regionale Vernetzung (Politik).
 
-<sup>2</sup> Sie erlässt ein Schulreglement sowie ein Benützungsreglement, legt die Schulorganisation fest und stellt die Qualitätsentwicklung sicher.
+###### Art. 17a\* b) Steuerung und Beaufsichtigung
 
-<sup>3</sup> Sie wählt die Rektorin oder den Rektor und ist für die Begründung des Arbeitsverhältnisses der Lehrpersonen zuständig. Die Zuständigkeit für die Begründung des Arbeitsverhältnisses der Lehrpersonen kann im Schulreglement an untere Organe delegiert werden.
+<sup>1</sup> Die zuständige Stelle des Kantons steuert und beaufsichtigt die Berufsfachschulkommission.
 
-<sup>4</sup> Schulreglement, Benützungsreglement und Wahl der Rektorin oder des Rektors bedürfen der Genehmigung durch das zuständige Departement.
+<sup>2</sup> Vorbehalten bleibt die gesetzliche Zuständigkeit der Berufsfachschulkommission.[^13]
 
-###### Art. 19 c) Konferenz der Präsidentinnen und Präsidenten der Berufsfachschulkommissionen
+###### Art. 18\* c) Aufgaben\*
+
+<sup>1</sup> Die Berufsfachschulkommission unterstützt die zuständige Stelle des Kantons nach Massgabe von deren Weisungen und Aufträgen bei der Steuerung und Beaufsichtigung der Berufsfachschule.\*
+
+<sup>2</sup> Sie: \*
+
+- a)\* erlässt ein Schulreglement. Es bedarf der Genehmigung des zuständigen Departementes;
+- b)\* leitet die Qualitäts- und Organisationsentwicklung;
+- c)\* bestimmt das Angebot in der höheren Berufsbildung sowie in der Weiterbildung und stellt die Rechnungsführung nach Art. 13 Abs. 1 dieses Erlasses sicher;
+- d)\* beantragt dem zuständigen Departement die Wahl ihrer Mitglieder, einschliesslich die Wahl ihrer Präsidentin oder ihres Präsidenten;
+- e)\* beantragt dem zuständigen Departement die Wahl der Rektorin oder des Rektors;
+- f)\* beantragt der zuständigen Stelle des Kantons die Wahl der Leiterin oder des Leiters der Verwaltung;
+- g)\* begründet das Arbeitsverhältnis der übrigen Schulleitungsmitglieder, der Lehrpersonen und des Verwaltungspersonals. Die zuständige Stelle des Kantons bestimmt auf Antrag der Berufsfachschulkommission den Lohn.
+
+<sup>3</sup> …\*
+
+<sup>3<sup>bis</sup></sup> An ihren Sitzungen nehmen mit beratender Stimme insbesondere die Rektorin oder der Rektor und eine von der Lehrerschaft bestimmte Vertretung teil.\*
+
+<sup>4</sup> …\*
+
+###### Art. 18a\* d) Vorschriften der Regierung
+
+<sup>1</sup> Die Regierung regelt durch Verordnung:
+
+- a) Aufgabenerfüllung und Berichterstattung durch die Berufsfachschulkommission;
+- b) welche Zuständigkeiten die Berufsfachschulkommission durch Reglement der Schulleitung übertragen kann.
+
+###### Art. 19 e) Konferenz der Präsidentinnen und Präsidenten der Berufsfachschulkommissionen\*
 
 <sup>1</sup> Die Präsidentinnen und Präsidenten der Berufsfachschulkommissionen bilden eine Konferenz.
 
-<sup>2</sup> Die Vorsteherin oder der Vorsteher des zuständigen Departementes hat den Vorsitz.
+<sup>2</sup> Die Leiterin oder der Leiter der zuständigen Stelle des Kantons hat den Vorsitz.\*
 
-<sup>3</sup> Die Konferenz berät das zuständige Departement in Angelegenheiten der Berufsfachschulen. Sie dient insbesondere dem Informationsaustausch.
+<sup>3</sup> Die Konferenz wirkt insbesondere bei der Koordination überschulischer Themen mit.\*
+
+###### Art. 19a\* Kantonale Fachkommissionen
+
+<sup>1</sup> Je Beruf oder Berufsfeld mit Beschulung im Kanton besteht eine kantonale Fachkommission.
+
+<sup>2</sup> Die kantonalen Fachkommissionen überwachen die Umsetzung der Bildungsverordnungen nach Art. 19 des Bundesgesetzes über die Berufsbildung vom 13. Dezember 2002[^14], wirken bei deren Weiterentwicklung in der Verbundpartnerschaft[^15] mit und fördern die Vernetzung zwischen den Organisationen der Arbeitswelt und den Berufsfachschulen.
+
+<sup>3</sup> Die zuständige Stelle des Kantons erlässt ein Pflichtenheft.
 
 ###### Art. 20 Private Anbieterinnen und Anbieter
 
-<sup>1</sup> Private Anbieterinnen und Anbieter der schulisch organisierten Grundbildung, die Lernende auf das Qualifikationsverfahren zum eidgenössischen Fähigkeitszeugnis oder Berufsattest vorbereiten, bedürfen einer Anerkennung[^12] der zuständigen Stelle des Kantons.
+<sup>1</sup> Private Anbieterinnen und Anbieter der schulisch organisierten Grundbildung, die Lernende auf das Qualifikationsverfahren zum eidgenössischen Fähigkeitszeugnis oder Berufsattest vorbereiten, bedürfen einer Anerkennung[^16] der zuständigen Stelle des Kantons.
 
 <sup>2</sup> Die Anerkennung setzt voraus, dass bundesrechtliche Vorgaben, insbesondere die Anforderungen an die Berufsbildungsverantwortlichen und an das Bildungsangebot, eingehalten werden und die Mitwirkung im Qualifikationsverfahren sichergestellt ist.
 
-## (2.5.) 5. Abschlussprüfung[^13]
+## (2.5.) 5. Abschlussprüfung[^17]
 
 ###### Art. 21 Übertragung
 
-<sup>1</sup> Die Regierung kann die Durchführung von Abschlussprüfungen[^14] Dritten übertragen.
+<sup>1</sup> Die Regierung kann die Durchführung von Abschlussprüfungen[^18] Dritten übertragen.
 
 <sup>2</sup> Diese erlassen ein Reglement über die Organisation der Prüfungen. Das Reglement bedarf der Genehmigung durch das zuständige Departement.
 
@@ -219,15 +269,15 @@ als Gesetz:[^3]
 <sup>1</sup> Eine nicht bestandene Abschlussprüfung kann:
 
 - a) frühestens nach einem halben Jahr wiederholt werden;
-- b) frühestens nach einem weiteren Jahr[^15] ein zweites Mal wiederholt werden.
+- b) frühestens nach einem weiteren Jahr[^19] ein zweites Mal wiederholt werden.
 
-<sup>2</sup> Vorbehalten bleibt die eidgenössische Berufsmaturitätsverordnung.[^16]
+<sup>2</sup> Vorbehalten bleibt die eidgenössische Berufsmaturitätsverordnung.[^20]
 
 # (3.) III. Höhere Berufsbildung und Weiterbildung
 
 ###### Art. 23 Höhere Berufsbildung
 
-<sup>1</sup> Der Kanton kann Institutionen führen, die höhere Berufsbildung[^17] anbieten.
+<sup>1</sup> Der Kanton kann Institutionen führen, die höhere Berufsbildung[^21] anbieten.
 
 <sup>2</sup> Die Regierung legt das Angebot fest.
 
@@ -271,7 +321,7 @@ als Gesetz:[^3]
 
 ###### Art. 28 Kostentragung a) private Berufsfachschulen
 
-<sup>1</sup> Der Kanton trägt nach Abzug der Einnahmen und eines angemessenen Trägerbeitrags die Kosten für den Pflichtunterricht sowie die Stütz- und Freikurse an privaten Berufsfachschulen.[^18]
+<sup>1</sup> Der Kanton trägt nach Abzug der Einnahmen und eines angemessenen Trägerbeitrags die Kosten für den Pflichtunterricht sowie die Stütz- und Freikurse an privaten Berufsfachschulen.[^22]
 
 ###### Art. 29 b) ausserkantonale Angebote
 
@@ -293,7 +343,7 @@ als Gesetz:[^3]
 - a) Vorbereitungskurse auf eidgenössische Berufsprüfungen und eidgenössische höhere Fachprüfungen. Ein Beitrag beträgt höchstens 50 Prozent der Kosten;
 - b) Bildungsgänge an Höheren Fachschulen. Ein Beitrag beträgt höchstens 90 Prozent der Kosten.
 
-<sup>2</sup> Beiträge an ausserkantonale Angebote werden geleistet, wenn im Kanton kein gleichwertiges Angebot besteht. Massgebend ist der stipendienrechtliche Wohnsitz[^19] der Lernenden. Die zuständige Stelle des Kantons bezeichnet die beitragsberechtigten Angebote.
+<sup>2</sup> Beiträge an ausserkantonale Angebote werden geleistet, wenn im Kanton kein gleichwertiges Angebot besteht. Massgebend ist der stipendienrechtliche Wohnsitz[^23] der Lernenden. Die zuständige Stelle des Kantons bezeichnet die beitragsberechtigten Angebote.
 
 <sup>3</sup> Vorbehalten bleiben interkantonale Vereinbarungen.
 
@@ -349,7 +399,7 @@ als Gesetz:[^3]
 
 ###### Art. 37a\* Gebühren von höchstens 80 Prozent der Kosten
 
-<sup>1</sup> Der Kanton erhebt Gebühren von höchstens 80 Prozent der Kosten für die Bildung der Berufsbildnerinnen und Berufsbildner.[^20]
+<sup>1</sup> Der Kanton erhebt Gebühren von höchstens 80 Prozent der Kosten für die Bildung der Berufsbildnerinnen und Berufsbildner.[^24]
 
 ###### Art. 38 Kostendeckende Gebühren
 
@@ -370,35 +420,21 @@ als Gesetz:[^3]
 
 ###### Art. 39a\* Gebühren und Schulgelder
 
-<sup>1</sup> Gebühren und Schulgelder an einer Informatikmittelschule richten sich nach dem Mittelschulgesetz vom 12. Juni 1980[^21].
+<sup>1</sup> Gebühren und Schulgelder an einer Informatikmittelschule richten sich nach dem Mittelschulgesetz vom 12. Juni 1980[^25].
 
 # (6.) VI. Rechtspflege
 
 ###### Art. 40 Grundsatz
 
-<sup>1</sup> Verwaltungsverfahren und Rechtsschutz richten sich nach dem Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965[^22], soweit dieser Erlass nichts anderes bestimmt.
+<sup>1</sup> Verwaltungsverfahren und Rechtsschutz richten sich nach dem Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965[^26], soweit dieser Erlass nichts anderes bestimmt.
 
-###### Art. 41 Rekurs a) Rektorin oder Rektor
+###### Art. 41 Verfügungen unterer Organe\*
 
 <sup>1</sup> Verfügungen unterer Organe der Berufsfachschule können mit Rekurs bei der Rektorin oder beim Rektor angefochten werden.
 
-###### Art. 42 b) Berufsfachschulkommission
+###### Art. 42\* …
 
-<sup>1</sup> Verfügungen und Entscheide der Rektorin oder des Rektors können mit Rekurs bei der Berufsfachschulkommission angefochten werden, soweit dieser Erlass nicht die Anfechtung beim zuständigen Departement vorsieht.
-
-<sup>2</sup> Die Berufsfachschulkommission entscheidet endgültig über:
-
-- a) Zeugnisnoten;
-- b) Disziplinarmassnahmen der Lehrpersonen gegen Lernende;
-- c) Urlaub von Lernenden.
-
-###### Art. 43 c) Departement
-
-<sup>1</sup> Mit Rekurs beim zuständigen Departement können angefochten werden:
-
-- a) Verfügungen und Entscheide der Berufsfachschulkommission;
-- b) Verfügungen über die Aufnahme in die Berufsmittelschule und den Ausschluss davon;
-- c) Verfügungen über das Ergebnis der Abschlussprüfung der beruflichen Grundbildung und der Berufsmittelschule, einschliesslich Noten.
+###### Art. 43\* …
 
 ###### Art. 44 Zivilrechtliche Streitigkeiten
 
@@ -406,17 +442,21 @@ als Gesetz:[^3]
 
 ###### Art. 45 Akteneinsicht im Strafverfahren
 
-<sup>1</sup> Die Strafbehörden gewähren der zuständigen Stelle des Kantons Akteneinsicht in Strafverfahren nach Art. 62 oder 63 des eidgenössischen Berufsbildungsgesetzes.[^23]
+<sup>1</sup> Die Strafbehörden gewähren der zuständigen Stelle des Kantons Akteneinsicht in Strafverfahren nach Art. 62 oder 63 des eidgenössischen Berufsbildungsgesetzes.[^27]
 
 # (7.) VII. Schlussbestimmungen
 
-###### Art. 46 [^24]
+###### Art. 46 [^28]
 
-###### Art. 47 [^25]
+###### Art. 47 [^29]
+
+###### Art. 47a\* Übergangsbestimmung des V. Nachtrags vom 25. November 2018
+
+<sup>1</sup> Die Amtsdauer der für die Amtsdauer 2016/2020 gewählten Mitglieder der Berufsfachschulkommissionen endet am 31. Dezember 2018.
 
 ###### Art. 48 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Das Einführungsgesetz zur Bundesgesetzgebung über die Berufsbildung vom 19. Juni 1983[^26] wird aufgehoben.
+<sup>1</sup> Das Einführungsgesetz zur Bundesgesetzgebung über die Berufsbildung vom 19. Juni 1983[^30] wird aufgehoben.
 
 ###### Art. 49 Vollzugsbeginn
 
@@ -424,7 +464,7 @@ als Gesetz:[^3]
 
 ###### Art. 50 Referendum
 
-<sup>1</sup> Dieser Beschluss untersteht dem obligatorischen Finanzreferendum.[^27]
+<sup>1</sup> Dieser Beschluss untersteht dem obligatorischen Finanzreferendum.[^31]
 
 nGS 42-115
 
@@ -438,7 +478,31 @@ nGS 42-115
 | Art. 5, Abs. 2 | aufgehoben | 2018-047 | 24.04.2018 | 24.04.2018 |
 | Art. 5, Abs. 3 | geändert | 2018-047 | 24.04.2018 | 24.04.2018 |
 | Art. 9, Abs. 2 | geändert | 2014–051 | 29.04.2014 | 01.08.2014 |
+| Art. 9a | eingefügt | 2020-002 | 25.11.2018 | 01.06.2020 |
+| Art. 9b | eingefügt | 2020-002 | 25.11.2018 | 01.06.2020 |
+| Art. 17, Abs. 1 | geändert | 2020-002 | 25.11.2018 | 01.06.2020 |
+| Art. 17, Abs. 3 | aufgehoben | 2020-002 | 25.11.2018 | 01.06.2020 |
+| Art. 17, Abs. 4 | eingefügt | 2020-002 | 25.11.2018 | 01.06.2020 |
+| Art. 17a | eingefügt | 2020-002 | 25.11.2018 | 01.06.2020 |
 | Art. 18 | geändert | 47–31 | 25.01.2011 | *keine Angabe* |
+| Art. 18 | Artikeltitel geändert | 2020-002 | 25.11.2018 | 01.06.2020 |
+| Art. 18, Abs. 1 | geändert | 2020-002 | 25.11.2018 | 01.06.2020 |
+| Art. 18, Abs. 2 | geändert | 2020-002 | 25.11.2018 | 01.06.2020 |
+| Art. 18, Abs. 2, a) | eingefügt | 2020-002 | 25.11.2018 | 01.06.2020 |
+| Art. 18, Abs. 2, b) | eingefügt | 2020-002 | 25.11.2018 | 01.06.2020 |
+| Art. 18, Abs. 2, c) | eingefügt | 2020-002 | 25.11.2018 | 01.06.2020 |
+| Art. 18, Abs. 2, d) | eingefügt | 2020-002 | 25.11.2018 | 01.06.2020 |
+| Art. 18, Abs. 2, e) | eingefügt | 2020-002 | 25.11.2018 | 01.06.2020 |
+| Art. 18, Abs. 2, f) | eingefügt | 2020-002 | 25.11.2018 | 01.06.2020 |
+| Art. 18, Abs. 2, g) | eingefügt | 2020-002 | 25.11.2018 | 01.06.2020 |
+| Art. 18, Abs. 3 | aufgehoben | 2020-002 | 25.11.2018 | 01.06.2020 |
+| Art. 18, Abs. 3<sup>bis</sup> | eingefügt | 2020-002 | 25.11.2018 | 01.06.2020 |
+| Art. 18, Abs. 4 | aufgehoben | 2020-002 | 25.11.2018 | 01.06.2020 |
+| Art. 18a | eingefügt | 2020-002 | 25.11.2018 | 01.06.2020 |
+| Art. 19 | Artikeltitel geändert | 2020-002 | 25.11.2018 | 01.06.2020 |
+| Art. 19, Abs. 2 | geändert | 2020-002 | 25.11.2018 | 01.06.2020 |
+| Art. 19, Abs. 3 | geändert | 2020-002 | 25.11.2018 | 01.06.2020 |
+| Art. 19a | eingefügt | 2020-002 | 25.11.2018 | 01.06.2020 |
 | Gliederungstitel 4.1 | eingefügt | 2014–051 | 29.04.2014 | 01.08.2014 |
 | Art. 27a | eingefügt | 2014–051 | 29.04.2014 | 01.08.2014 |
 | Art. 27b | eingefügt | 2014–051 | 29.04.2014 | 01.08.2014 |
@@ -447,6 +511,10 @@ nGS 42-115
 | Art. 37a | eingefügt | 2014-066 | 05.08.2014 | 01.01.2015 |
 | Gliederungstitel 5.4. | eingefügt | 2016-071 | 09.08.2016 | 01.08.2016 |
 | Art. 39a | eingefügt | 2016-071 | 09.08.2016 | 01.08.2016 |
+| Art. 41 | Artikeltitel geändert | 2020-002 | 25.11.2018 | 01.06.2020 |
+| Art. 42 | aufgehoben | 2020-002 | 25.11.2018 | 01.06.2020 |
+| Art. 43 | aufgehoben | 2020-002 | 25.11.2018 | 01.06.2020 |
+| Art. 47a | eingefügt | 2020-002 | 25.11.2018 | 01.06.2020 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -467,6 +535,34 @@ nGS 42-115
 | 09.08.2016 | 01.08.2016 | Art. 39a | eingefügt | 2016-071 |
 | 24.04.2018 | 24.04.2018 | Art. 5, Abs. 2 | aufgehoben | 2018-047 |
 | 24.04.2018 | 24.04.2018 | Art. 5, Abs. 3 | geändert | 2018-047 |
+| 25.11.2018 | 01.06.2020 | Art. 9a | eingefügt | 2020-002 |
+| 25.11.2018 | 01.06.2020 | Art. 9b | eingefügt | 2020-002 |
+| 25.11.2018 | 01.06.2020 | Art. 17, Abs. 1 | geändert | 2020-002 |
+| 25.11.2018 | 01.06.2020 | Art. 17, Abs. 3 | aufgehoben | 2020-002 |
+| 25.11.2018 | 01.06.2020 | Art. 17, Abs. 4 | eingefügt | 2020-002 |
+| 25.11.2018 | 01.06.2020 | Art. 17a | eingefügt | 2020-002 |
+| 25.11.2018 | 01.06.2020 | Art. 18 | Artikeltitel geändert | 2020-002 |
+| 25.11.2018 | 01.06.2020 | Art. 18, Abs. 1 | geändert | 2020-002 |
+| 25.11.2018 | 01.06.2020 | Art. 18, Abs. 2 | geändert | 2020-002 |
+| 25.11.2018 | 01.06.2020 | Art. 18, Abs. 2, a) | eingefügt | 2020-002 |
+| 25.11.2018 | 01.06.2020 | Art. 18, Abs. 2, b) | eingefügt | 2020-002 |
+| 25.11.2018 | 01.06.2020 | Art. 18, Abs. 2, c) | eingefügt | 2020-002 |
+| 25.11.2018 | 01.06.2020 | Art. 18, Abs. 2, d) | eingefügt | 2020-002 |
+| 25.11.2018 | 01.06.2020 | Art. 18, Abs. 2, e) | eingefügt | 2020-002 |
+| 25.11.2018 | 01.06.2020 | Art. 18, Abs. 2, f) | eingefügt | 2020-002 |
+| 25.11.2018 | 01.06.2020 | Art. 18, Abs. 2, g) | eingefügt | 2020-002 |
+| 25.11.2018 | 01.06.2020 | Art. 18, Abs. 3 | aufgehoben | 2020-002 |
+| 25.11.2018 | 01.06.2020 | Art. 18, Abs. 3<sup>bis</sup> | eingefügt | 2020-002 |
+| 25.11.2018 | 01.06.2020 | Art. 18, Abs. 4 | aufgehoben | 2020-002 |
+| 25.11.2018 | 01.06.2020 | Art. 18a | eingefügt | 2020-002 |
+| 25.11.2018 | 01.06.2020 | Art. 19 | Artikeltitel geändert | 2020-002 |
+| 25.11.2018 | 01.06.2020 | Art. 19, Abs. 2 | geändert | 2020-002 |
+| 25.11.2018 | 01.06.2020 | Art. 19, Abs. 3 | geändert | 2020-002 |
+| 25.11.2018 | 01.06.2020 | Art. 19a | eingefügt | 2020-002 |
+| 25.11.2018 | 01.06.2020 | Art. 41 | Artikeltitel geändert | 2020-002 |
+| 25.11.2018 | 01.06.2020 | Art. 42 | aufgehoben | 2020-002 |
+| 25.11.2018 | 01.06.2020 | Art. 43 | aufgehoben | 2020-002 |
+| 25.11.2018 | 01.06.2020 | Art. 47a | eingefügt | 2020-002 |
 
 [^1]: ABl 2006, 2733 ff.
 [^2]: Bundesgesetz über die Berufsbildung vom 13. Dezember 2002 (SR 412.10; abgekürzt BBG); eidgenössische Verordnung über die Berufsbildung vom 19. November 2003 (SR 412.101; abgekürzt BBV).
@@ -476,22 +572,26 @@ nGS 42-115
 [^6]: sGS 213.1.
 [^7]: Vgl. Art. 16 Abs. Bst. a und Art. 20 BBG.
 [^8]: Vgl. Art. 20 Abs. 2 BBG.
-[^9]: Vgl. Art. 32 BBV.
-[^10]: Vgl. Art. 22 Abs. 3 und 4 BBG.
-[^11]: Vgl. Art. 24 Abs. 5 Bst. b BBG.
-[^12]: Vgl. Art. 16 Abs. 2 Bst. a BBG.
-[^13]: Vgl. Art. 33 ff. BBG.
-[^14]: Vgl. Art. 37 ff. BBG.
-[^15]: Vgl. Art. 33 BBV.
-[^16]: Vgl. Art. 29 Abs. 1 der eidgenössischen Berufsmaturitätsverordnung vom 30. November 1998 (SR 412.103.1).
-[^17]: Vgl. Art. 42 ff. BBG, Art. 23 ff. BBV.
-[^18]: Art. 9 Abs. 3 dieses Erlasses.
-[^19]: Vgl. Art. 6 ff. StipG, sGS 211.5.
-[^20]: Art. 45 BBG, SR 412.10.
-[^21]: sGS 215.1.
-[^22]: sGS 951.1.
-[^23]: SR 412.10.
-[^24]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^25]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^26]: nGS 36–76 (sGS 231.1)
-[^27]: Art. 6 RIG, sGS 125.1.
+[^9]: Art. 18 Abs. 2 dieses Erlasses.
+[^10]: Vgl. Art. 32 BBV.
+[^11]: Vgl. Art. 22 Abs. 3 und 4 BBG.
+[^12]: Vgl. Art. 24 Abs. 5 Bst. b BBG.
+[^13]: Art. 18 Abs. 2 dieses Erlasses.
+[^14]: SR 412.10.
+[^15]: vgl. Art. 1 BBG.
+[^16]: Vgl. Art. 16 Abs. 2 Bst. a BBG.
+[^17]: Vgl. Art. 33 ff. BBG.
+[^18]: Vgl. Art. 37 ff. BBG.
+[^19]: Vgl. Art. 33 BBV.
+[^20]: Vgl. Art. 29 Abs. 1 der eidgenössischen Berufsmaturitätsverordnung vom 30. November 1998 (SR 412.103.1).
+[^21]: Vgl. Art. 42 ff. BBG, Art. 23 ff. BBV.
+[^22]: Art. 9 Abs. 3 dieses Erlasses.
+[^23]: Vgl. Art. 6 ff. StipG, sGS 211.5.
+[^24]: Art. 45 BBG, SR 412.10.
+[^25]: sGS 215.1.
+[^26]: sGS 951.1.
+[^27]: SR 412.10.
+[^28]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^29]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^30]: nGS 36–76 (sGS 231.1)
+[^31]: Art. 6 RIG, sGS 125.1.
