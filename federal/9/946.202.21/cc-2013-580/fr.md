@@ -5,1767 +5,703 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/580"
 title: "Ordonnance du 21 août 2013 sur le contrôle des produits chimiques utilisables à des fins civiles et militaires (Ordonnance sur le contrôle des produits chimiques, OCPCh)"
 short: "OCPCh"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/580/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-580-20170101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2020-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/580/20200601/fr/xml/fedlex-data-admin-ch-eli-cc-2013-580-20200601-fr-xml-1.xml"
+format: "akn"
 ---
 
-Ordonnance
-sur le contrôle des produits chimiques utilisables
-à des fins civiles et militaires
-
 946.202.21
+
+Ordonnance<br>sur le contrôle des produits chimiques utilisables<br>à des fins civiles et militaires
 
 (Ordonnance sur le contrôle des produits chimiques, OCPCh)
-du 21 août 2013 (Etat le 1er janvier 2017)
+
+du 21 août 2013 (Etat le 1<sup>er</sup> juin 2020)
 
 Le Conseil fédéral suisse,
-vu les art. 4, 11 et 22, al. 1, de la loi du 13 décembre 1996 sur le contrôle des biens1,
+
+vu les art. 4, 11 et 22, al. 1, de la loi du 13 décembre 1996 sur le contrôle des biens[^1],
+
 arrête:
 
-Chapitre 1
+# Chapitre 1 Dispositions générales
 
-Dispositions générales
+###### Art. 1 But et champ d’application
 
-Art. 1
+<sup>1</sup> La présente ordonnance règle l’exécution de la Convention du 13 janvier 1993 sur les armes chimiques (CAC)[^2].
 
-But et champ d’application
+<sup>2</sup> Elle s’applique aux produits chimiques mentionnés dans l’annexe (tableaux de produits chimiques).
 
-1 La présente ordonnance règle l’exécution de la Convention du 13 janvier 1993 sur
+<sup>3</sup> Le Département fédéral de l’économie, de la formation et de la recherche (DEFR) met à jour les tableaux de produits chimiques lorsque des obligations internationales de la Suisse l’exigent.
 
-les armes chimiques (CAC)2.
-2 Elle s’applique aux produits chimiques mentionnés dans l’annexe (tableaux de
-
-produits chimiques).
-3 Le Département fédéral de l’économie, de la formation et de la recherche (DEFR)
-
-met à jour les tableaux de produits chimiques lorsque des obligations internationales
-de la Suisse l’exigent.
-Art. 2
-
-Définitions
+###### Art. 2 Définitions
 
 Au sens de la présente ordonnance, on entend par:
-a.
 
-fabrication: l’obtention d’un produit chimique par le biais d’une réaction
-chimique ou biochimique, ou d’un processus biologique;
+- a. *fabrication:* l’obtention d’un produit chimique par le biais d’une réaction chimique ou biochimique, ou d’un processus biologique;
+- b. *traitement:* un processus physique tel que la préparation, l’extraction ou la purification, où le produit chimique n’est pas transformé en un autre;
+- c. *consommation:* la transformation d’un produit chimique en un autre par le biais d’une réaction chimique ou biochimique, ou d’un processus biologique;
+- d. *site d’usines:* plusieurs usines localisées au même endroit;
+- e. *usine:* une zone autonome abritant une ou plusieurs unités;
+- f. *unité:* une installation destinée à la fabrication, au traitement ou à la consommation d’un produit chimique, y compris le matériel nécessaire à cet effet;
+- g. *produit chimique organique défini (PCOD):* tout produit chimique organique selon la définition correspondant à l’état des connaissances scientifiques, à l’exception des polymères d’un poids moléculaire supérieur à 1000 et des produits chimiques contenant seulement des hydrocarbures ou du carbone et des métaux;
+- h. *produit chimique PSF:* un PCOD qui contient un ou plusieurs éléments de phosphore, de soufre ou de fluor et qui n’est pas mentionné dans les tableaux de produits chimiques;
+- i. *sous-produit inévitable:* un produit chimique qui se forme, à défaut d’un autre procédé approprié, lors d’une réaction chimique ou biochimique, ou d’un processus biologique;
+- j. *État partie:* un État qui a ratifié la CAC[^3];
+- k. *pays d’origine:* le pays dans lequel un produit chimique a été fabriqué;
+- l. *pays de provenance:* le pays dans lequel un produit chimique a été dédouané en dernier.
 
-b.
+###### Art. 3 Représentations diplomatiques ou consulaires et organisations internationales
 
-traitement: un processus physique tel que la préparation, l’extraction ou la
-purification, où le produit chimique n’est pas transformé en un autre;
+Les livraisons en provenance de représentations diplomatiques ou consulaires, ou d’organisations internationales sises en Suisse ou dans la Principauté de Liechtenstein et les livraisons qui leur sont destinées sont assimilées respectivement, selon la présente ordonnance, à des importations et à des exportations; elles sont soumises aux mêmes obligations en matière de permis et de déclaration.
 
-c.
+# Chapitre 2 Compétences
 
-consommation: la transformation d’un produit chimique en un autre par le
-biais d’une réaction chimique ou biochimique, ou d’un processus biologique;
+###### Art. 4[^4] Permis
 
-d.
+<sup>1</sup> Le Conseil fédéral délivre les permis prévus à l’art. 11 sur proposition du DEFR.
 
-site d’usines: plusieurs usines localisées au même endroit;
+<sup>2</sup> Le Secrétariat d’État à l’économie (SECO) autorise les demandes de permis individuels lorsque rien n’indique qu’il existe un motif de refus selon l’art. 6 de la loi du 13 décembre 1996 sur le contrôle des biens (LCB) ou l’art. 20, al. 1, de la présente ordonnance.
 
-e.
+<sup>3</sup> Il rejette les demandes de permis lorsqu’il existe un motif de refus visé à l’art. 6 LCB ou à l’art. 20 de la présente ordonnance.
 
-usine: une zone autonome abritant une ou plusieurs unités;
+<sup>4</sup> Pour l’examen matériel des demandes de permis, il peut faire appel à d’autres services fédéraux, notamment au Laboratoire Spiez, ainsi qu’à des organisations spécialisées, des associations professionnelles et à des experts.
 
-RO 2013 2803
-1
-RS 946.202
-2
-RS 0.515.08
+<sup>5</sup> Dans tous les autres cas, il décide en accord avec les services compétents du Département fédéral des affaires étrangères (DFAE), du Département fédéral de la défense, de la protection de la population et des sports et du Département fédéral de l’environnement, des transports, de l’énergie et de la communication, après avoir consulté le Service de renseignement de la Confédération. Faute d’accord, le Conseil fédéral tranche sur proposition du DEFR.
 
-1
+###### Art. 5 Déclarations
 
-946.202.21
+<sup>1</sup> Le Laboratoire Spiez collecte les déclarations prévues par la présente ordonnance, les examine selon les instructions du SECO et les classe conformément à la CAC[^5].
 
-Commerce extérieur
+<sup>2</sup> Il fixe le délai dans lequel les déclarations doivent être présentées et établit les formulaires nécessaires.
 
-f.
+###### Art. 6 Autorité nationale CAC
 
-unité: une installation destinée à la fabrication, au traitement ou à la consommation d’un produit chimique, y compris le matériel nécessaire à cet effet;
+<sup>1</sup> La mise en œuvre de la CAC[^6] en Suisse incombe à un groupe de travail interne à l’administration (désigné par «Autorité nationale CAC»).
 
-g.
+<sup>2</sup> L’Autorité nationale CAC est le point de contact national de l’Organisation pour l’interdiction des armes chimiques (OIAC)[^7] conformément à l’art. VII, par. 4, CAC, des États parties, des associations et des entreprises concernées par les obligations de la CAC en matière de permis, de déclaration ou d’inspection.
 
-produit chimique organique défini (PCOD): tout produit chimique organique selon la définition correspondant à l’état des connaissances scientifiques, à l’exception des polymères d’un poids moléculaire supérieur à 1000
-et des produits chimiques contenant seulement des hydrocarbures ou du carbone et des métaux;
+<sup>3</sup> Elle compte également des représentants du SECO, de l’État-major de l’armée et du Laboratoire Spiez.
 
-h.
+<sup>4</sup> La direction de l’Autorité nationale CAC est assurée par la Direction politique du DFAE.
 
-produit chimique PSF: un PCOD qui contient un ou plusieurs éléments de
-phosphore, de soufre ou de fluor et qui n’est pas mentionné dans les tableaux
-de produits chimiques;
+<sup>5</sup> Les membres du groupe de travail se réunissent au moins une fois par an.
 
-i.
+# Chapitre 3 Interdictions
 
-sous-produit inévitable: un produit chimique qui se forme, à défaut d’un
-autre procédé approprié, lors d’une réaction chimique ou biochimique, ou
-d’un processus biologique;
+###### Art. 7 Produits chimiques du tableau 1 sous forme de produits intermédiaires ou de sous-produits
 
-j.
+<sup>1</sup> Les produits chimiques du tableau 1 qui apparaissent sous la forme de produits intermédiaires ou de sous-produits sont interdits. Font exception les produits chimiques du tableau 1 qui apparaissent sous la forme de produits intermédiaires et qui continuent de réagir à une vitesse telle qu’il n’est pas possible de les isoler même en cas de modification ou d’interruption du processus.
 
-Etat partie: un Etat qui a ratifié la CAC3;
+<sup>2</sup> Si un produit chimique du tableau 1 apparaît sous la forme d’un sous-produit inévitable et que sa concentration totale est inférieure à 0,5 % en poids, la quantité est considérée comme nulle.
 
-k.
+###### Art. 8 Interdiction d’importer et d’exporter des produits chimiques du tableau 1
 
-pays d’origine: le pays dans lequel un produit chimique a été fabriqué;
+<sup>1</sup> L’importation de produits chimiques du tableau 1 en provenance d’États non parties et leur exportation à destination de ces États sont interdites. Cette interdiction s’applique aussi aux mélanges contenant des produits chimiques du tableau 1, quelle que soit leur concentration.
 
-l.
+<sup>2</sup> Si un produit chimique du tableau 1 apparaît sous la forme d’un sous-produit inévitable et que sa concentration totale est inférieure à 0,5 % en poids, la quantité est considérée comme nulle.
 
-pays de provenance: le pays dans lequel un produit chimique a été dédouané
-en dernier.
-
-Art. 3
-
-Représentations diplomatiques ou consulaires et organisations
-internationales
-
-Les livraisons en provenance de représentations diplomatiques ou consulaires, ou
-d’organisations internationales sises en Suisse ou dans la Principauté de Liechtenstein et les livraisons qui leur sont destinées sont assimilées respectivement, selon la
-présente ordonnance, à des importations et à des exportations; elles sont soumises
-aux mêmes obligations en matière de permis et de déclaration.
-
-Chapitre 2
-
-Compétences
-
-Art. 44
-
-Permis
-
-1 Le Conseil fédéral délivre les permis prévus à l’art. 11 sur proposition du DEFR.
-2 Le Secrétariat d’Etat à l’économie (SECO) autorise les demandes de permis indi-
-
-viduels lorsque rien n’indique qu’il existe un motif de refus selon l’art. 6 de la loi du
-13 décembre 1996 sur le contrôle des biens (LCB) ou l’art. 20, al. 1, de la présente
-ordonnance.
-3 Il rejette les demandes de permis lorsqu’il existe un motif de refus visé à l’art. 6
-
-LCB ou à l’art. 20 de la présente ordonnance.
-
-3
-4
-
-2
-
-RS 0.515.08
-Nouvelle teneur selon le ch. 3 de l’annexe 8 à l’O du 3 juin 2016 sur le contrôle des biens,
-en vigueur depuis le 1er juil. 2016 (RO 2016 2195).
-
-O sur le contrôle des produits chimiques
-
-946.202.21
-
-4 Pour l’examen matériel des demandes de permis, il peut faire appel à d’autres
-
-services fédéraux, notamment au Laboratoire Spiez, ainsi qu’à des organisations
-spécialisées, des associations professionnelles et à des experts.
-5 Dans tous les autres cas, il décide en accord avec les services compétents du
-
-Département fédéral des affaires étrangères (DFAE), du Département fédéral de la
-défense, de la protection de la population et des sports et du Département fédéral de
-l’environnement, des transports, de l’énergie et de la communication, après avoir
-consulté le Service de renseignement de la Confédération. Faute d’accord, le Conseil
-fédéral tranche sur proposition du DEFR.
-Art. 5
-
-Déclarations
-
-1 Le Laboratoire Spiez collecte les déclarations prévues par la présente ordonnance,
-
-les examine selon les instructions du SECO et les classe conformément à la CAC5.
-2 Il fixe le délai dans lequel les déclarations doivent être présentées et établit les
-
-formulaires nécessaires.
-Art. 6
-
-Autorité nationale CAC
-
-1 La mise en œuvre de la CAC6 en Suisse incombe à un groupe de travail interne à
-
-l’administration (désigné par «Autorité nationale CAC»).
-2 L’Autorité nationale CAC est le point de contact national de l’Organisation pour
-
-l’interdiction des armes chimiques (OIAC)7 conformément à l’art. VII, par. 4, CAC,
-des Etats parties, des associations et des entreprises concernées par les obligations de
-la CAC en matière de permis, de déclaration ou d’inspection.
-3 Elle compte également des représentants du SECO, de l’Etat-major de l’armée et
-
-du Laboratoire Spiez.
-4 La direction de l’Autorité nationale CAC est assurée par la Direction politique du
-
-DFAE.
-5 Les membres du groupe de travail se réunissent au moins une fois par an.
-
-Chapitre 3
-
-Interdictions
-
-Art. 7
-
-Produits chimiques du tableau 1 sous forme de produits
-intermédiaires ou de sous-produits
-
-1 Les produits chimiques du tableau 1 qui apparaissent sous la forme de produits
-
-intermédiaires ou de sous-produits sont interdits. Font exception les produits chimiques du tableau 1 qui apparaissent sous la forme de produits intermédiaires et qui
-continuent de réagir à une vitesse telle qu’il n’est pas possible de les isoler même en
-cas de modification ou d’interruption du processus.
-5
-6
-7
-
-RS 0.515.08
-RS 0.515.08
-www.opcw.org
-
-3
-
-946.202.21
-
-Commerce extérieur
-
-2 Si un produit chimique du tableau 1 apparaît sous la forme d’un sous-produit
-
-inévitable et que sa concentration totale est inférieure à 0,5 % en poids, la quantité
-est considérée comme nulle.
-Art. 8
-
-Interdiction d’importer et d’exporter des produits chimiques du
-tableau 1
-
-1 L’importation
-
-de produits chimiques du tableau 1 en provenance d’Etats non
-parties et leur exportation à destination de ces Etats sont interdites. Cette interdiction
-s’applique aussi aux mélanges contenant des produits chimiques du tableau 1, quelle
-que soit leur concentration.
-
-2 Si un produit chimique du tableau 1 apparaît sous la forme d’un sous-produit
-
-inévitable et que sa concentration totale est inférieure à 0,5 % en poids, la quantité
-est considérée comme nulle.
-Art. 9
-
-Interdiction de réexporter des produits chimiques du tableau 1
+###### Art. 9 Interdiction de réexporter des produits chimiques du tableau 1
 
 La réexportation de produits chimiques du tableau 1 est interdite.
-Art. 10
 
-Interdiction d’importer et d’exporter des produits chimiques du
-tableau 2
+###### Art. 10 Interdiction d’importer et d’exporter des produits chimiques du tableau 2
 
-1 L’importation
+<sup>1</sup> L’importation de produits chimiques du tableau 2 en provenance d’États non parties et leur exportation à destination de ces États sont interdites.
 
-de produits chimiques du tableau 2 en provenance d’Etats non
-parties et leur exportation à destination de ces Etats sont interdites.
+<sup>2</sup>
 
-2 Cette interdiction s’applique aussi aux mélanges contenant des produits chimiques
+Cette interdiction s’applique aussi aux mélanges contenant des produits chimiques du tableau 2. Font exception:
 
-du tableau 2. Font exception:
-a.
+- a. les mélanges contenant des produits chimiques du tableau 2A, pour autant que leur proportion soit inférieure à 1 % en poids;
+- b. les mélanges contenant des produits chimiques du tableau 2B, pour autant que leur proportion soit inférieure à 10 % en poids;
+- c. les produits dont la composition usuelle comprend des produits chimiques du tableau 2 et qui sont conditionnés pour la vente au détail en vue d’un usage personnel, ou les produits dont la composition usuelle comprend des produits chimiques du tableau 2 et qui sont conditionnés pour un usage individuel.
 
-les mélanges contenant des produits chimiques du tableau 2A, pour autant
-que leur proportion soit inférieure à 1 % en poids;
+# Chapitre 4 Obligations en matière de permis
 
-b.
+## Section 1 Fabrication, traitement et consommation
 
-les mélanges contenant des produits chimiques du tableau 2B, pour autant
-que leur proportion soit inférieure à 10 % en poids;
+###### Art. 11 Produits chimiques du tableau 1
 
-c.
+<sup>1</sup> La fabrication, le traitement et la consommation de produits chimiques du tableau 1 requièrent un permis.
 
-les produits dont la composition usuelle comprend des produits chimiques
-du tableau 2 et qui sont conditionnés pour la vente au détail en vue d’un
-usage personnel, ou les produits dont la composition usuelle comprend des
-produits chimiques du tableau 2 et qui sont conditionnés pour un usage individuel.
+<sup>2</sup>
 
-Chapitre 4
-Section 1
+Le permis peut être délivré:
 
-Obligations en matière de permis
-Fabrication, traitement et consommation
+- a. à des fins de recherche, à des fins médicales ou pharmaceutiques ou à des fins de protection dans une usine étatique à petite échelle;
+- b. à des fins de recherche ou à des fins médicales ou pharmaceutiques dans des usines, pour autant que la quantité totale par usine ne dépasse pas 10 kg par an.
 
-Art. 11
+<sup>3</sup>
 
-Produits chimiques du tableau 1
+La demande doit être présentée au SECO au plus tard 200 jours avant que l’activité soumise au permis ne commence pour la première fois, et contenir les indications suivantes:
 
-1 La fabrication, le traitement et la consommation de produits chimiques du tab-
+- a. le nom et l’adresse du requérant;
+- b. une description technique détaillée de l’unité et des parties concernées de celle-ci;
+- c. une description de l’activité prévue.
 
-leau 1 requièrent un permis.
-2 Le permis peut être délivré:
+<sup>4</sup>
 
-4
+Ne sont pas soumis au permis, pour autant que la quantité totale par usine ne dépasse pas 100 g par an, le traitement et la consommation de produits chimiques du tableau 1:
 
-O sur le contrôle des produits chimiques
+- a. à des fins de recherche ou à des fins médicales ou pharmaceutiques;
+- b. à des fins de protection dans une usine de l’administration fédérale centrale.[^8]
 
-946.202.21
+###### Art. 12 Restrictions de quantité
 
-a.
+<sup>1</sup> Le Laboratoire Spiez peut, à des fins de protection contre les produits chimiques toxiques et les armes chimiques, fabriquer une quantité totale de produits chimiques du tableau 1 ne dépassant pas 10 kg par an, et traiter, consommer et stocker des produits chimiques du tableau 1.
 
-à des fins de recherche, à des fins médicales ou pharmaceutiques ou à des
-fins de protection dans une usine étatique à petite échelle;
+<sup>2</sup> La quantité de produits chimiques du tableau 1 qui sont fabriqués, stockés ou importés en Suisse ne doit pas dépasser 1 t par an au total.
 
-b.
+## Section 2 Importation, exportation et transit
 
-à des fins de recherche ou à des fins médicales ou pharmaceutiques dans des
-usines, pour autant que la quantité totale par usine ne dépasse pas 10 kg par
-an.
+###### Art. 13 Produits chimiques du tableau 1
 
-3 La demande doit être présentée au SECO au plus tard 200 jours avant que l’activité
+<sup>1</sup> L’importation de produits chimiques du tableau 1 en provenance d’États parties et leur exportation à destination de ces États sont soumises au permis. L’obligation de détenir un permis s’applique aussi aux mélanges contenant des produits chimiques du tableau 1, quelle que soit leur concentration.
 
-soumise au permis ne commence pour la première fois, et contenir les indications
-suivantes:
-a.
+<sup>2</sup> Si un produit chimique du tableau 1 apparaît sous la forme d’un sous-produit inévitable et que sa concentration totale est inférieure à 0,5 % en poids, la quantité est considérée comme nulle.
 
-le nom et l’adresse du requérant;
+<sup>3</sup>
 
-b.
+La demande visée à l’al. 1 doit être présentée au SECO au plus tard 40 jours avant l’importation ou l’exportation, et contenir les indications suivantes:
 
-une description technique détaillée de l’unité et des parties concernées de
-celle-ci;
+- a. la désignation chimique, y compris le numéro du *Chemical Abstract Service* (numéro CAS)[^9], et la quantité exacte du produit chimique;
+- b. le nom et l’adresse de l’utilisateur final;
+- c. une description détaillée de l’utilisation prévue du produit chimique;
+- d. une confirmation que le produit chimique sera utilisé exclusivement à des fins de recherche ou de protection, ou dans le domaine médical ou pharmaceutique;
+- e. une confirmation que le produit chimique ne sera pas réexporté.
 
-c.
+<sup>4</sup> En cas d’exportation, l’exportateur doit faire certifier les indications visées à l’al. 3 par l’État destinataire.
 
-une description de l’activité prévue.
+###### Art. 14 Produits chimiques du tableau 2
 
-4 Ne sont pas soumis au permis, pour autant que la quantité totale par usine ne
+<sup>1</sup>
 
-dépasse pas 100 g par an, le traitement et la consommation de produits chimiques du
-tableau 1:
-a.
+L’exportation de produits chimiques du tableau 2 requiert un permis. Ne sont pas soumises au permis les exportations:
 
-à des fins de recherche ou à des fins médicales ou pharmaceutiques;
+- a. de produits chimiques du tableau 2B à destination des États parties, pour autant que les produits chimiques soient utilisés comme échantillons et que la quantité totale par envoi soit inférieure à 100 g;
+- b. de mélanges contenant des produits chimiques du tableau 2A, pour autant que leur proportion soit inférieure à 1 % en poids;
+- c. de mélanges contenant des produits chimiques du tableau 2B, pour autant que leur proportion soit inférieure à 30 % en poids.
 
-b.
+<sup>2</sup> …[^10]
 
-à des fins de protection dans une usine de l’administration fédérale centrale.8
+<sup>3</sup> Le SECO peut exiger du requérant une confirmation que le produit chimique ne sera pas réexporté.
 
-Art. 12
+###### Art. 15 Produits chimiques du tableau 3
 
-Restrictions de quantité
+<sup>1</sup>
 
-1 Le Laboratoire Spiez peut, à des fins de protection contre les produits chimiques
+L’exportation de produits chimiques du tableau 3 requiert un permis. Ne sont pas soumises au permis les exportations:
 
-toxiques et les armes chimiques, fabriquer une quantité totale de produits chimiques
-du tableau 1 ne dépassant pas 10 kg par an, et traiter, consommer et stocker des
-produits chimiques du tableau 1.
-2 La quantité de produits chimiques du tableau 1 qui sont fabriqués, stockés ou
+- a. de produits chimiques du tableau 3, pour autant qu’ils soient utilisés comme échantillons et que la quantité totale par envoi soit inférieure à 1 kg;
+- b. de mélanges contenant des produits chimiques du tableau 3, pour autant que leur proportion soit inférieure à 30 % en poids.
 
-importés en Suisse ne doit pas dépasser 1 t par an au total.
+<sup>2</sup>
 
-Section 2
+En cas d’exportation vers un État non partie, la demande doit être présentée au SECO, accompagnée d’un certificat de l’État destinataire, qui doit contenir les indications suivantes:[^11]
 
-Importation, exportation et transit
+- a. la désignation chimique, y compris le numéro CAS, et la quantité exacte du produit chimique;
+- b. le nom et l’adresse de l’utilisateur final;
+- c. une description détaillée de l’utilisation prévue du produit chimique;
+- d. une confirmation que le produit chimique ne sera utilisé qu’à des fins non interdites par la CAC<sup>[^12]</sup>;
+- e.[^13] une confirmation que le produit chimique ne sera pas réexporté.
 
-Art. 13
+<sup>3</sup> …[^14]
 
-Produits chimiques du tableau 1
+###### Art. 16 Épreuves de compétence
 
-1 L’importation de produits chimiques du tableau 1 en provenance d’Etats parties et
+<sup>1</sup> L’importation d’échantillons analytiques contenant des produits chimiques des tableaux 1 ou 2A en provenance d’États parties et l’exportation à destination de ces États peuvent bénéficier d’un permis à des fins de vérification de la qualité de laboratoires (épreuves de compétence) par des organisations internationales ou des instituts scientifiques certifiés.
 
-leur exportation à destination de ces Etats sont soumises au permis. L’obligation de
-détenir un permis s’applique aussi aux mélanges contenant des produits chimiques
-du tableau 1, quelle que soit leur concentration.
-2 Si un produit chimique du tableau 1 apparaît sous la forme d’un sous-produit
+<sup>2</sup> L’interdiction de réexporter fixée à l’art. 9 n’est pas applicable.
 
-inévitable et que sa concentration totale est inférieure à 0,5 % en poids, la quantité
-est considérée comme nulle.
+###### Art. 17 Exportation exempte de permis
 
-8
+<sup>1</sup> Quiconque exporte des produits chimiques relevant des chap. 28 à 30 (n<sup>os</sup> 3002.1100–9000 du tarif), 34, 36 à 40 et 81 du tarif des douanes<sup>[^15]</sup> et dont l’exportation ne requiert pas de permis est tenu de faire figurer la mention «exempt de permis» dans la déclaration d’exportation.[^16]
 
-Introduit par le ch. I de l’O du 28 janv. 2015, en vigueur depuis le 1er mars 2015
-(RO 2015 517).
+<sup>2</sup> Sur demande du SECO, il doit pouvoir être prouvé à tout moment que l’exportation sans permis a eu lieu conformément au droit. L’obligation de fournir cette preuve expire dix ans après le placement sous régime douanier.
 
-5
+###### Art. 18 Transit
 
-946.202.21
+<sup>1</sup> Les services douaniers peuvent, à des fins de clarification, retenir des transports de produits chimiques en transit.
 
-Commerce extérieur
+<sup>2</sup> Le transit n’est autorisé que si l’exportation répond aux prescriptions du pays d’origine ou du pays de provenance.
 
-3 La demande visée à l’al. 1 doit être présentée au SECO au plus tard 40 jours avant
+<sup>3</sup> L’entreprise chargée du transit doit fournir la preuve prévue à l’al. 2 lors de l’introduction sur le territoire douanier. Dans des cas dûment motivés et après entente avec l’autorité compétente, la preuve peut être fournie plus tard.
 
-l’importation ou l’exportation, et contenir les indications suivantes:
-a.
+<sup>4</sup> Le SECO interdit le transit s’il y a des raisons de supposer qu’il contrevient à la CAC<sup>[^17]</sup>.
 
-la désignation chimique, y compris le numéro du Chemical Abstract Service
-(numéro CAS)9, et la quantité exacte du produit chimique;
+<sup>5</sup> La sortie d’un entrepôt douanier ouvert, d’un entrepôt de marchandises de grande consommation ou d’un dépôt franc sous douane est assimilée au transit.
 
-b.
+## Section 3 Procédure
 
-le nom et l’adresse de l’utilisateur final;
+###### Art. 19 Demandes de permis
 
-c.
+<sup>1</sup> Les demandes de permis doivent être présentées au moyen du formulaire établi par le SECO.
 
-une description détaillée de l’utilisation prévue du produit chimique;
+<sup>2</sup> Les certificats fournis par l’État destinataire en application des art. 13, al. 4, et 15, al. 2, peuvent être rédigés en allemand, en français, en italien ou en anglais. Les traductions à partir d’autres langues doivent être accompagnées d’une authentification officielle.[^18]
 
-d.
+###### Art. 20 Refus de permis
 
-une confirmation que le produit chimique sera utilisé exclusivement à des
-fins de recherche ou de protection, ou dans le domaine médical ou pharmaceutique;
+<sup>1</sup> Le permis n’est pas délivré si l’activité envisagée est contraire à la CAC<sup>[^19]</sup>.
 
-e.
+<sup>2</sup>
 
-une confirmation que le produit chimique ne sera pas réexporté.
+La licence générale d’exportation (LG) n’est pas délivrée si le requérant ou un membre de ses organes a fait l’objet, au cours des deux années précédant la présentation de la demande, d’une condamnation exécutoire prononcée pour infraction:
 
-4 En cas d’exportation, l’exportateur doit faire certifier les indications visées à l’al. 3
+- a. à la loi du 13 décembre 1996 sur le contrôle des biens;
+- b. aux dispositions en matière d’exportation, d’importation ou de transit de la loi fédérale du 13 décembre 1996 sur le matériel de guerre<sup>[^20]</sup>, de la loi du 21 mars 2003 sur l’énergie nucléaire[^21] ou de la loi fédérale du 25 juin 1982 sur les mesures économiques extérieures<sup>[^22]</sup>.
 
-par l’Etat destinataire.
-Art. 14
+###### Art. 21 Permis individuels
 
-Produits chimiques du tableau 2
+<sup>1</sup> Le SECO peut délivrer un permis individuel à une personne physique ou morale ayant son domicile ou un établissement sur le territoire douanier suisse ou dans une enclave douanière suisse pour l’importation de produits chimiques mentionnés dans les tableaux de produits chimiques et leur exportation.
 
-1 L’exportation de produits chimiques du tableau 2 requiert un permis. Ne sont pas
+<sup>2</sup> Le permis individuel n’est pas transmissible.
 
-soumises au permis les exportations:
-a.
+<sup>3</sup> Il est valable deux ans. Sa durée de validité peut être prolongée une fois de deux ans.[^23]
 
-de produits chimiques du tableau 2B à destination des Etats parties, pour
-autant que les produits chimiques soient utilisés comme échantillons et que
-la quantité totale par envoi soit inférieure à 100 g;
+<sup>4</sup> Il peut être assorti de charges et de conditions.
 
-b.
+<sup>5</sup>
 
-de mélanges contenant des produits chimiques du tableau 2A, pour autant
-que leur proportion soit inférieure à 1 % en poids;
+Le SECO retire le permis:
 
-c.
+- a. si les conditions préalables à son octroi ne sont plus remplies;
+- b. si les conditions et les charges liées au permis ne sont pas respectées.
 
-de mélanges contenant des produits chimiques du tableau 2B, pour autant
-que leur proportion soit inférieure à 30 % en poids.
+###### Art. 22 Licence générale d’exportation
 
-2 …10
-3 Le SECO peut exiger du requérant une confirmation que le produit chimique ne
+<sup>1</sup> Le SECO peut délivrer une LG à une personne physique ou morale inscrite au registre suisse ou liechtensteinois du commerce pour l’exportation de produits chimiques des tableaux 2B et 3.
 
-sera pas réexporté.
-Art. 15
+<sup>2</sup> Une LG peut aussi être délivrée pour des épreuves de compétence selon l’art. 16.
 
-Produits chimiques du tableau 3
+<sup>3</sup> Une LG n’est pas transmissible.
 
-1 L’exportation de produits chimiques du tableau 3 requiert un permis. Ne sont pas
+<sup>4</sup> Elle est valable deux ans.
 
-soumises au permis les exportations:
-a.
+<sup>5</sup>
 
-de produits chimiques du tableau 3, pour autant qu’ils soient utilisés comme
-échantillons et que la quantité totale par envoi soit inférieure à 1 kg;
+Le SECO retire la licence:
 
-b.
+- a. si les conditions préalables à son octroi ne sont plus remplies;
+- b. si les conditions et les charges liées à la licence ne sont pas respectées.
 
-de mélanges contenant des produits chimiques du tableau 3, pour autant que
-leur proportion soit inférieure à 30 % en poids.
+###### Art. 23 Condition préalable à l’octroi d’une LG
 
-2 En cas d’exportation vers un Etat non partie, la demande doit être présentée au
+Une LG peut être délivrée lorsque les produits chimiques sont destinés à des utilisateurs finaux ayant leur siège ou leur domicile dans un État partie à la CAC[^24] ou que le requérant peut prouver:
 
-SECO, accompagnée d’un certificat de l’Etat destinataire, qui doit contenir les indications suivantes:11
-9
-10
+- a. que l’activité de l’utilisateur final est compatible avec la CAC;
+- b. qu’il assure une exécution réglementaire des affaires transfrontalières, et
+- c. qu’il effectue un contrôle interne fiable lors de l’exportation.
 
-6
-
-Numéro attribué par le Chemical Abstract Service (www.cas.org) pour identifier les
-substances.
-Abrogé par le ch. I de l’O du 28 janv. 2015, avec effet au 1er mars 2015 (RO 2015 517).
-
-O sur le contrôle des produits chimiques
-
-946.202.21
-
-a.
-
-la désignation chimique, y compris le numéro CAS, et la quantité exacte du
-produit chimique;
-
-b.
-
-le nom et l’adresse de l’utilisateur final;
-
-c.
-
-une description détaillée de l’utilisation prévue du produit chimique;
-
-d.
-
-une confirmation que le produit chimique ne sera utilisé qu’à des fins non
-interdites par la CAC12;
-
-e.13 une confirmation que le produit chimique ne sera pas réexporté.
-3 …14
-
-Art. 16
-
-Epreuves de compétence
-
-1 L’importation
-
-d’échantillons analytiques contenant des produits chimiques des
-tableaux 1 ou 2A en provenance d’Etats parties et l’exportation à destination de ces
-Etats peuvent bénéficier d’un permis à des fins de vérification de la qualité de laboratoires (épreuves de compétence) par des organisations internationales ou des
-instituts scientifiques certifiés.
-
-2 L’interdiction de réexporter fixée à l’art. 9 n’est pas applicable.
-
-Art. 17
-
-Exportation exempte de permis
-
-1 Quiconque
-
-exporte des produits chimiques relevant des chap. 28 à 30
-(nos 3002.1100–9000 du tarif), 34, 36 à 40 et 81 du tarif des douanes15 et dont
-l’exportation ne requiert pas de permis est tenu de faire figurer la mention «exempt
-de permis» dans la déclaration d’exportation.16
-2 Sur
-
-demande du SECO, il doit pouvoir être prouvé à tout moment que
-l’exportation sans permis a eu lieu conformément au droit. L’obligation de fournir
-cette preuve expire dix ans après le placement sous régime douanier.
-Art. 18
-
-Transit
-
-1 Les services douaniers peuvent, à des fins de clarification, retenir des transports de
-
-produits chimiques en transit.
-2 Le transit n’est autorisé que si l’exportation répond aux prescriptions du pays
-
-d’origine ou du pays de provenance.
-
-11
-12
-13
-14
-15
-16
-
-Nouvelle teneur selon le ch. I de l’O du 28 janv. 2015, en vigueur depuis le 1er mars 2015
-(RO 2015 517).
-RS 0.515.08
-Introduite par le ch. I de l’O du 28 janv. 2015, en vigueur depuis le 1er mars 2015
-(RO 2015 517).
-Abrogé par le ch. I de l’O du 28 janv. 2015, avec effet au 1er mars 2015 (RO 2015 517).
-RS 632.10, annexe
-Nouvelle teneur selon le ch. 15 de l’annexe 3 à l’O du 10 juin 2016 modifiant le tarif des
-douanes, en vigueur depuis le 1er janv. 2017 (RO 2016 2445).
-
-7
-
-946.202.21
-
-Commerce extérieur
-
-3 L’entreprise
-
-chargée du transit doit fournir la preuve prévue à l’al. 2 lors de
-l’introduction sur le territoire douanier. Dans des cas dûment motivés et après entente avec l’autorité compétente, la preuve peut être fournie plus tard.
-
-4 Le SECO interdit le transit s’il y a des raisons de supposer qu’il contrevient à la
-
-CAC17.
-5 La sortie d’un entrepôt douanier ouvert, d’un entrepôt de marchandises de grande
-
-consommation ou d’un dépôt franc sous douane est assimilée au transit.
-
-Section 3
-
-Procédure
-
-Art. 19
-
-Demandes de permis
-
-1 Les demandes de permis doivent être présentées au moyen du formulaire établi par
-
-le SECO.
-2 Les certificats fournis par l’Etat destinataire en application des art. 13, al. 4, et 15,
-
-al. 2, peuvent être rédigés en allemand, en français, en italien ou en anglais. Les
-traductions à partir d’autres langues doivent être accompagnées d’une authentification officielle.18
-Art. 20
-
-Refus de permis
-
-1 Le permis n’est pas délivré si l’activité envisagée est contraire à la CAC19.
-2 La licence générale d’exportation (LG) n’est pas délivrée si le requérant ou un
-
-membre de ses organes a fait l’objet, au cours des deux années précédant la présentation de la demande, d’une condamnation exécutoire prononcée pour infraction:
-a.
-
-à la loi du 13 décembre 1996 sur le contrôle des biens;
-
-b.
-
-aux dispositions en matière d’exportation, d’importation ou de transit de la
-loi fédérale du 13 décembre 1996 sur le matériel de guerre20, de la loi du
-21 mars 2003 sur l’énergie nucléaire21 ou de la loi fédérale du 25 juin 1982
-sur les mesures économiques extérieures22.
-
-Art. 21
-
-Permis individuels
-
-1 Le SECO peut délivrer un permis individuel à une personne physique ou morale
-
-ayant son domicile ou un établissement sur le territoire douanier suisse ou dans une
-enclave douanière suisse pour l’importation de produits chimiques mentionnés dans
-les tableaux de produits chimiques et leur exportation.
-17
-18
-19
-20
-21
-22
-
-8
-
-RS 0.515.08
-Nouvelle teneur selon le ch. I de l’O du 28 janv. 2015, en vigueur depuis le 1er mars 2015
-(RO 2015 517).
-RS 0.515.08
-RS 514.51
-RS 732.1
-RS 946.201
-
-O sur le contrôle des produits chimiques
-
-946.202.21
-
-2 Le permis individuel n’est pas transmissible.
-3 Il est valable deux ans. Sa durée de validité peut être prolongée une fois de deux
-
-ans.23
-4 Il peut être assorti de charges et de conditions.
-5 Le SECO retire le permis:
-
-a.
-
-si les conditions préalables à son octroi ne sont plus remplies;
-
-b.
-
-si les conditions et les charges liées au permis ne sont pas respectées.
-
-Art. 22
-
-Licence générale d’exportation
-
-1 Le SECO peut délivrer une LG à une personne physique ou morale inscrite au
-
-registre suisse ou liechtensteinois du commerce pour l’exportation de produits
-chimiques des tableaux 2B et 3.
-2 Une LG peut aussi être délivrée pour des épreuves de compétence selon l’art. 16.
-3 Une LG n’est pas transmissible.
-4 Elle est valable deux ans.
-5 Le SECO retire la licence:
-
-a.
-
-si les conditions préalables à son octroi ne sont plus remplies;
-
-b.
-
-si les conditions et les charges liées à la licence ne sont pas respectées.
-
-Art. 23
-
-Condition préalable à l’octroi d’une LG
-
-Une LG peut être délivrée lorsque les produits chimiques sont destinés à des utilisateurs finaux ayant leur siège ou leur domicile dans un Etat partie à la CAC24 ou que
-le requérant peut prouver:
-a.
-
-que l’activité de l’utilisateur final est compatible avec la CAC;
-
-b.
-
-qu’il assure une exécution réglementaire des affaires transfrontalières; et
-
-c.
-
-qu’il effectue un contrôle interne fiable lors de l’exportation.
-
-Art. 24
-
-Charges liées à la LG
+###### Art. 24 Charges liées à la LG
 
 Le titulaire d’une LG doit remplir les charges suivantes:
 
-23
-24
+- a. indiquer le numéro de la LG dans la déclaration en douane;
+- b. faire figurer, dans les documents commerciaux relatifs à l’exportation, la mention «Ces biens sont soumis aux contrôles internationaux à l’exportation» ou une mention de teneur équivalente;
+- c. conserver tous les documents essentiels à l’exportation, pendant dix ans à compter de la date du placement sous régime douanier, et les remettre sur demande aux autorités compétentes.
 
-a.
+# Chapitre 5 Obligations en matière de déclaration
 
-indiquer le numéro de la LG dans la déclaration en douane;
+## Section 1 Fabrication, traitement et consommation
 
-b.
+###### Art. 25 Produits chimiques du tableau 1
 
-faire figurer, dans les documents commerciaux relatifs à l’exportation, la
-mention «Ces biens sont soumis aux contrôles internationaux à l’exportation» ou une mention de teneur équivalente;
+<sup>1</sup>
 
-Nouvelle teneur selon le ch. 3 de l’annexe 8 à l’O du 3 juin 2016 sur le contrôle des biens,
-en vigueur depuis le 1er juil. 2016 (RO 2016 2195).
-RS 0.515.08
+Le Laboratoire Spiez et le titulaire d’un permis selon l’art. 11 sont tenus de déclarer au Laboratoire Spiez:
 
-9
+- a. la fabrication, le traitement et la consommation de produits chimiques du tableau 1 pendant l’année civile écoulée, en indiquant les quantités exactes, y compris les quantités stockées;
+- b. toutes les modifications apportées à l’unité pendant l’année civile écoulée;
+- c. avant la fin de l’année, les activités prévues pendant l’année civile suivante.
 
-946.202.21
-c.
+<sup>2</sup> Les modifications qu’il est prévu d’apporter à l’unité doivent être déclarées au Laboratoire Spiez 200 jours au plus tard avant qu’elles ne soient réalisées.
 
-Commerce extérieur
+###### Art. 26 Produits chimiques du tableau 2
 
-conserver tous les documents essentiels à l’exportation, pendant dix ans à
-compter de la date du placement sous régime douanier, et les remettre sur
-demande aux autorités compétentes.
+<sup>1</sup>
 
-Chapitre 5
-Section 1
+La fabrication, le traitement et la consommation de produits chimiques du tableau 2 doivent être déclarés chaque année au Laboratoire Spiez si, sur un site d’usines, les quantités suivantes ont été dépassées pendant l’une des trois dernières années civiles ou, selon les prévisions, le seront au cours de l’année civile suivante:
 
-Obligations en matière de déclaration
-Fabrication, traitement et consommation
+- a. 1 kg d’un produit chimique du tableau 2A suivi d’un «*»;
+- b. 100 kg d’un produit chimique du tableau 2A non suivi d’un «*»;
+- c. 1 t d’un produit chimique du tableau 2B.
 
-Art. 25
+<sup>2</sup>
 
-Produits chimiques du tableau 1
+Les déclarations annuelles comprennent:
 
-1 Le Laboratoire Spiez et le titulaire d’un permis selon l’art. 11 sont tenus de décla-
+- a. au début de l’année, une déclaration sur les activités pratiquées pendant l’année civile écoulée;
+- b. avant la fin de l’année, une déclaration sur les activités prévues au cours de l’année civile suivante.
 
-rer au Laboratoire Spiez:
-a.
+<sup>3</sup>
 
-la fabrication, le traitement et la consommation de produits chimiques du
-tableau 1 pendant l’année civile écoulée, en indiquant les quantités exactes,
-y compris les quantités stockées;
+Les déclarations doivent contenir les indications suivantes:
 
-b.
+- a. la description du site d’usines, son emplacement exact, y compris son adresse, et la désignation de l’entreprise qui le gère;
+- b. l’énumération de toutes les usines à l’intérieur du site dans lesquelles une activité soumise à déclaration conformément à l’al. 1 a été pratiquée ou le sera selon les prévisions, ainsi que leurs emplacements exacts, la désignation des entreprises qui les gèrent, leurs activités principales et leurs capacités de fabrication des produits chimiques déclarés;
+- c. la désignation exacte des produits chimiques, ainsi que l’indication de leurs quantités respectives et des fins auxquelles ils ont été ou seront fabriqués;
+- d. s’agissant de la déclaration d’activités prévues: la période pendant laquelle elles seront pratiquées.
 
-toutes les modifications apportées à l’unité pendant l’année civile écoulée;
+<sup>4</sup> Si, après la présentation de la déclaration visée à l’al. 2, let. b, une activité supplémentaire est prévue, elle doit être déclarée dix jours au plus tard avant qu’elle ne commence.
 
-c.
+###### Art. 27 Produits chimiques du tableau 2 sous forme de mélanges, de produits intermédiaires ou de sous-produits
 
-avant la fin de l’année, les activités prévues pendant l’année civile suivante.
+<sup>1</sup>
 
-2 Les modifications qu’il est prévu d’apporter à l’unité doivent être déclarées au
+Les obligations en matière de déclaration fixées à l’art. 26 s’appliquent aussi aux produits chimiques:
 
-Laboratoire Spiez 200 jours au plus tard avant qu’elles ne soient réalisées.
-Art. 26
+- a.
+  du tableau 2A sous forme de mélanges, pour autant:
+  - 1. que leur proportion soit inférieure à 10 % en poids et que la quantité totale soit supérieure à 10 kg,
+  - 2. que leur proportion soit supérieure à 10 % en poids et que la quantité totale soit supérieure à 1 kg;
+- b. du tableau 2A, pour autant qu’ils n’apparaissent que sous la forme de produits intermédiaires ou de sous-produits, qu’ils soient immédiatement détruits et que leur concentration au cours du processus soit, à un moment donné, supérieure à 1 % en poids;
+- c. du tableau 2B sous forme de mélanges, pour autant que leur proportion soit supérieure à 30 % en poids;
+- d. du tableau 2B qui n’apparaissent que sous la forme de produits intermédiaires ou de sous-produits et sont immédiatement détruits, pour autant que leur concentration au cours du processus soit, à un moment donné, supérieure à 30 % en poids.
 
-Produits chimiques du tableau 2
+<sup>2</sup> Font exception les produits intermédiaires qui continuent de réagir à une vitesse telle que, même en cas de modification ou d’interruption du processus, il n’est pas possible de les isoler.
 
-1 La
+###### Art. 28 Produits chimiques du tableau 3
 
-fabrication, le traitement et la consommation de produits chimiques du
-tableau 2 doivent être déclarés chaque année au Laboratoire Spiez si, sur un site
-d’usines, les quantités suivantes ont été dépassées pendant l’une des trois dernières
-années civiles ou, selon les prévisions, le seront au cours de l’année civile suivante:
-a.
+<sup>1</sup> La fabrication de produits chimiques du tableau 3 doit être déclarée chaque année au Laboratoire Spiez si plus de 30 t ont été fabriquées sur un site d’usines pendant l’année civile écoulée ou, selon les prévisions, le seront au cours de l’année civile suivante.
 
-1 kg d’un produit chimique du tableau 2A suivi d’un «*»;
+<sup>2</sup>
 
-b.
+Les déclarations annuelles comprennent:
 
-100 kg d’un produit chimique du tableau 2A non suivi d’un «*»;
+- a. au début de l’année, une déclaration sur les activités pratiquées pendant l’année civile écoulée;
+- b. avant la fin de l’année, une déclaration sur les activités prévues au cours de l’année civile suivante.
 
-c.
+<sup>3</sup>
 
-1 t d’un produit chimique du tableau 2B.
+Les déclarations doivent contenir les indications suivantes:
 
-2 Les déclarations annuelles comprennent:
+- a. la description du site d’usines, son emplacement exact, y compris son adresse, et la désignation de l’entreprise qui le gère;
+- b. l’énumération de toutes les usines à l’intérieur du site dans lesquelles plus de 30 t d’un produit chimique du tableau 3 ont été fabriquées ou le seront selon les prévisions, ainsi que leurs emplacements exacts, la désignation des entreprises qui les gèrent et leurs activités principales;
+- c. la désignation exacte des produits chimiques, ainsi que l’indication des quantités approximatives fabriquées et des fins auxquelles les produits chimiques ont été ou seront fabriqués.
 
-a.
+<sup>4</sup> Si, après la présentation de la déclaration visée l’al. 2, let. b, une activité supplémentaire est prévue, elle doit être déclarée dix jours au plus tard avant qu’elle ne commence.
 
-au début de l’année, une déclaration sur les activités pratiquées pendant
-l’année civile écoulée;
+###### Art. 29 Produits chimiques du tableau 3 sous forme de mélanges, de produits intermédiaires ou de sous-produits
 
-b.
+<sup>1</sup>
 
-avant la fin de l’année, une déclaration sur les activités prévues au cours de
-l’année civile suivante.
+Les obligations en matière de déclaration fixées à l’art. 28 s’appliquent aussi aux produits chimiques:
 
-3 Les déclarations doivent contenir les indications suivantes:
+- a. sous forme de mélanges, pour autant que leur proportion soit supérieure à 30 % en poids;
+- b. qui n’apparaissent que sous la forme de produits intermédiaires ou de sous-produits, même s’ils sont immédiatement détruits, pour autant que leur concentration au cours du processus soit, à un moment donné, supérieure à 30 % en poids.
 
-10
+<sup>2</sup> Font exception les produits intermédiaires qui continuent de réagir à une vitesse telle qu’il n’est pas possible de les isoler même en cas de modification ou d’interruption du processus.
 
-a.
+###### Art. 30 Sites d’usines fabriquant des PCOD
 
-la description du site d’usines, son emplacement exact, y compris son
-adresse, et la désignation de l’entreprise qui le gère;
+<sup>1</sup>
 
-b.
+Les fabricants de PCOD sont tenus de déclarer chaque année au Laboratoire Spiez:
 
-l’énumération de toutes les usines à l’intérieur du site dans lesquelles une
-activité soumise à déclaration conformément à l’al. 1 a été pratiquée ou le
-sera selon les prévisions, ainsi que leurs emplacements exacts, la désignation
-des entreprises qui les gèrent, leurs activités principales et leurs capacités de
-fabrication des produits chimiques déclarés;
+- a. sur quel site d’usines plus de 200 t de PCOD ont été fabriquées au total pendant l’année civile écoulée;
+- b. dans quelle usine ou quelles usines du site déclaré plus de 30 t d’un produit chimique PSF ont été fabriquées au total pendant l’année civile écoulée.
 
-O sur le contrôle des produits chimiques
+<sup>2</sup> Les sites d’usines qui fabriquent exclusivement des explosifs et des hydrocarbures ne doivent pas être déclarés.
 
-946.202.21
+<sup>3</sup>
 
-c.
+Les déclarations doivent comporter les indications suivantes:
 
-la désignation exacte des produits chimiques, ainsi que l’indication de leurs
-quantités respectives et des fins auxquelles ils ont été ou seront fabriqués;
+- a. une description du site d’usines;
+- b. ses activités principales;
+- c. son emplacement exact, y compris son adresse;
+- d. la désignation de l’entreprise qui gère le site d’usines.
 
-d.
+## Section 2 Importation et exportation
 
-s’agissant de la déclaration d’activités prévues: la période pendant laquelle
-elles seront pratiquées.
+###### Art. 31 Importation et exportation de produits chimiques du tableau 1
 
-4 Si, après la présentation de la déclaration visée à l’al. 2, let. b, une activité supplé-
+<sup>1</sup> Le titulaire d’un permis selon l’art. 21 ou 22 est tenu de déclarer au Laboratoire Spiez, au début de l’année, les quantités de produits chimiques du tableau 1 effectivement importées et exportées pendant l’année civile écoulée, en indiquant le pays de provenance et le pays de destination.
 
-mentaire est prévue, elle doit être déclarée dix jours au plus tard avant qu’elle ne
-commence.
-Art. 27
+<sup>2</sup> Dans le cas de mélanges, il convient d’indiquer la proportion du produit chimique soumis au permis.
 
-Produits chimiques du tableau 2 sous forme de mélanges, de produits
-intermédiaires ou de sous-produits
+###### Art. 32 Importation et exportation de produits chimiques des tableaux 2 et 3
 
-1 Les obligations en matière de déclaration fixées à l’art. 26 s’appliquent aussi aux
+<sup>1</sup>
 
-produits chimiques:
-a.
+Le titulaire d’un permis selon l’art. 21 ou 22 est tenu de déclarer au Laboratoire Spiez, au début de l’année, les quantités de produits chimiques des tableaux 2 et 3 effectivement exportées pendant l’année civile écoulée, en indiquant le pays de destination, lorsque les quantités suivantes sont dépassées:
 
-du tableau 2A sous forme de mélanges, pour autant:
-1. que leur proportion soit inférieure à 10 % en poids et que la quantité
-totale soit supérieure à 10 kg,
-2. que leur proportion soit supérieure à 10 % en poids et que la quantité
-totale soit supérieure à 1 kg;
+- a. 1 kg d’un produit chimique du tableau 2A suivi d’un «*»;
+- b. 100 kg d’un produit chimique du tableau 2A non suivi d’un «*»;
+- c. 100 kg d’un produit chimique du tableau 2B;
+- d. 100 kg d’un produit chimique du tableau 3.
 
-b.
+<sup>2</sup>
 
-du tableau 2A, pour autant qu’ils n’apparaissent que sous la forme de produits intermédiaires ou de sous-produits, qu’ils soient immédiatement
-détruits et que leur concentration au cours du processus soit, à un moment
-donné, supérieure à 1 % en poids;
+Il est tenu de déclarer au Laboratoire Spiez, au début de l’année, les quantités de produits chimiques des tableaux 2 et 3 effectivement importées pendant l’année civile écoulée, en indiquant le pays de provenance, lorsque les quantités suivantes sont dépassées:
 
-c.
+- a. 1 kg d’un produit chimique du tableau 2A suivi d’un «*»;
+- b. 100 kg d’un produit chimique du tableau 2A non suivi d’un «*»;
+- c. 100 kg d’un produit chimique du tableau 2B;
+- d. 100 kg d’un produit chimique du tableau 3.
 
-du tableau 2B sous forme de mélanges, pour autant que leur proportion soit
-supérieure à 30 % en poids;
+<sup>3</sup> Dans le cas de mélanges, il convient d’indiquer le poids effectif du produit chimique soumis à déclaration.
 
-d.
+## Section 3 Mesures de protection
 
-du tableau 2B qui n’apparaissent que sous la forme de produits intermédiaires ou de sous-produits et sont immédiatement détruits, pour autant que
-leur concentration au cours du processus soit, à un moment donné, supérieure à 30 % en poids.
+###### Art. 33 Agents de lutte antiémeute
 
-2 Font exception les produits intermédiaires qui continuent de réagir à une vitesse
+<sup>1</sup> L’acquisition de substances irritantes utilisées en cas d’émeute ou de missions spéciales et l’acquisition de moyens auxiliaires chimiques pour faire usage de la contrainte policière doivent être déclarées au Laboratoire Spiez dans un délai de dix jours à compter de l’acquisition, en indiquant la désignation chimique des composants actifs et les numéros CAS.
 
-telle que, même en cas de modification ou d’interruption du processus, il n’est pas
-possible de les isoler.
-Art. 28
+<sup>2</sup>
 
-Produits chimiques du tableau 3
+Ne doivent pas être déclarés les agents qui, en tant que composants actifs, contiennent exclusivement les substances suivantes:
 
-1 La fabrication de produits chimiques du tableau 3 doit être déclarée chaque année
+- a. CS, o-chlorobenzylidène-malononitrile, n<sup>o</sup> CAS 2698-41-1;
+- b. CN, chloroacétophénone, n<sup>o</sup> CAS 532-27-4;
+- c. capsaïcine, n<sup>o</sup> CAS 404-86-4;
+- d. capsaïcine synthétique, amide vanillique de l’acide pélargonique, n<sup>o</sup> CAS 2444-46-4.
 
-au Laboratoire Spiez si plus de 30 t ont été fabriquées sur un site d’usines pendant
-l’année civile écoulée ou, selon les prévisions, le seront au cours de l’année civile
-suivante.
-2 Les déclarations annuelles comprennent:
+###### Art. 34 Programmes et mesures de protection contre les armes chimiques
 
-a.
+Les programmes et les mesures de protection contre les armes chimiques mis en œuvre pendant l’année civile écoulée doivent être déclarés chaque année au Laboratoire Spiez.
 
-au début de l’année, une déclaration sur les activités pratiquées pendant
-l’année civile écoulée;
+# Chapitre 6 Obligations en matière d’inspection
 
-b.
+###### Art. 35 Inspections
 
-avant la fin de l’année, une déclaration sur les activités prévues au cours de
-l’année civile suivante.
-11
+<sup>1</sup> L’OIAC peut vérifier les déclarations visées aux art. 3, 25, 26, 28 et 30 à 34 en procédant à des inspections sur place.
 
-946.202.21
+<sup>2</sup> Elle peut vérifier les déclarations concernant la fabrication de produits chimiques du tableau 1 à l’aide d’instruments installés sur place à cet effet.
 
-Commerce extérieur
+###### Art. 36 Conduite des inspections
 
-3 Les déclarations doivent contenir les indications suivantes:
+<sup>1</sup> Les inspections sont effectuées par des représentants de l’OIAC (équipe d’inspection).
 
-a.
+<sup>2</sup> L’équipe d’inspection est accompagnée par une équipe de l’Autorité nationale CAC (équipe d’accompagnement). L’équipe d’accompagnement collabore étroitement avec les représentants du site d’usines.
 
-la description du site d’usines, son emplacement exact, y compris son
-adresse, et la désignation de l’entreprise qui le gère;
+<sup>3</sup> La direction de l’équipe d’accompagnement est assurée par le SECO. Les inspections d’installations militaires sont dirigées par l’État-major de l’armée. Le responsable de l’équipe d’accompagnement détient le pouvoir décisionnel.
 
-b.
+<sup>4</sup> Le responsable de l’équipe d’accompagnement prend les dispositions nécessaires à la conduite de l’inspection et veille à la sauvegarde des intérêts dignes de protection.
 
-l’énumération de toutes les usines à l’intérieur du site dans lesquelles plus de
-30 t d’un produit chimique du tableau 3 ont été fabriquées ou le seront selon
-les prévisions, ainsi que leurs emplacements exacts, la désignation des entreprises qui les gèrent et leurs activités principales;
+###### Art. 37 Tâches de l’équipe d’accompagnement
 
-c.
+<sup>1</sup>
 
-la désignation exacte des produits chimiques, ainsi que l’indication des
-quantités approximatives fabriquées et des fins auxquelles les produits chimiques ont été ou seront fabriqués.
+L’équipe d’accompagnement assume, entre autres, les tâches suivantes:
 
-4 Si, après la présentation de la déclaration visée l’al. 2, let. b, une activité supplé-
+- a. veiller à ce que la zone inspectée ne soit perturbée que dans la mesure nécessaire à l’inspection;
+- b. veiller à la protection des données confidentielles et des installations;
+- c. veiller à la classification des informations accessibles;
+- d. décider, après entente avec les représentants du site d’usines, des informations confidentielles devant être mises à la disposition de l’équipe d’inspection;
+- e. veiller, sur demande des représentants du site d’usines, à ce que les informations confidentielles ne soient pas mentionnées dans le rapport;
+- f. établir, en collaboration avec l’équipe d’inspection, la procédure et la marche à suivre pour protéger les parties d’unités et les objets sensibles;
+- g. statuer sur les réclamations et les éventuelles mesures qui en découlent;
+- h. recevoir le rapport contenant les constatations préliminaires de l’équipe d’inspection et veiller à ce que les représentants du site d’usines y aient accès.
 
-mentaire est prévue, elle doit être déclarée dix jours au plus tard avant qu’elle ne
-commence.
-Art. 29
+<sup>2</sup> La responsabilité pour dommages imputables au comportement illicite des représentants de la Confédération au sein de l’équipe d’accompagnement est régie par la loi du 14 mars 1958 sur la responsabilité[^25].
 
-Produits chimiques du tableau 3 sous forme de mélanges, de produits
-intermédiaires ou de sous-produits
+###### Art. 38 Accords d’inspection
 
-1 Les obligations en matière de déclaration fixées à l’art. 28 s’appliquent aussi aux
+<sup>1</sup> Le responsable de l’équipe d’accompagnement conclut des accords sur les inspections de routine dans les unités où sont fabriqués des produits chimiques du tableau 1.
 
-produits chimiques:
-a.
+<sup>2</sup> Il consulte un représentant du site d’usines avant de conclure l’accord.
 
-sous forme de mélanges, pour autant que leur proportion soit supérieure à
-30 % en poids;
+###### Art. 39 Annonce des inspections et obligation de coopérer
 
-b.
+<sup>1</sup> Lorsque l’OIAC annonce une inspection, le responsable de l’équipe d’accompagnement en informe immédiatement les responsables du site d’usines. Il communique le moment et le lieu de l’inspection, la composition de l’équipe d’inspection et les noms des personnes qui forment l’équipe d’accompagnement.
 
-qui n’apparaissent que sous la forme de produits intermédiaires ou de sousproduits, même s’ils sont immédiatement détruits, pour autant que leur concentration au cours du processus soit, à un moment donné, supérieure à 30 %
-en poids.
+<sup>2</sup>
 
-2 Font exception les produits intermédiaires qui continuent de réagir à une vitesse
+Les représentants du site d’usines sont tenus de coopérer lors des inspections, et en particulier:
 
-telle qu’il n’est pas possible de les isoler même en cas de modification ou d’interruption du processus.
-Art. 30
+- a. de désigner une personne autorisée à donner toutes les instructions internes nécessaires à la conduite de l’inspection et à prendre des décisions;
+- b. de renseigner l’équipe d’inspection sur le site d’usines concerné, les activités qui y sont pratiquées, les mesures de sécurité nécessaires pour l’inspection et les aspects administratifs et logistiques de celle-ci;
+- c. de mettre à la disposition de l’équipe d’inspection et de l’équipe d’accompagnement des moyens de communication, des locaux de travail équipés de raccordements électriques et les moyens de locomotion nécessaires aux déplacements à l’intérieur du site d’usines, dans la mesure où ceux-ci sont nécessaires au bon déroulement de l’inspection;
+- d. de fournir le soutien nécessaire à l’exécution du mandat d’inspection;
+- e. sur demande de l’équipe d’inspection, de prélever des échantillons et de prendre des photographies d’objets ou de bâtiments à l’intérieur du site d’usines, ou d’aider l’équipe d’accompagnement à le faire;
+- f. sur demande de l’équipe d’inspection et en sa présence, de procéder à des analyses ou de l’aider à le faire, pour autant que ce soit nécessaire à la conduite de l’inspection et qu’aucune considération de sécurité ne s’y oppose;
+- g. de démontrer à l’équipe d’inspection, en produisant des documents appropriés ou par d’autres moyens, que les parties ou les objets du site d’usines auxquels l’accès a été refusé au cours de l’inspection ou de l’enquête n’ont pas été ni ne sont utilisés à des fins interdites par la CAC[^26];
+- h. de prendre part à l’examen des résultats provisoires de l’inspection et à la levée des éventuelles ambiguïtés;
+- i. de fournir aux autorités fédérales les renseignements nécessaires à la négociation et à la conclusion d’accords d’inspection.
 
-Sites d’usines fabriquant des PCOD
+<sup>3</sup> Ils supportent les coûts résultant, pour eux, de la conduite de l’inspection. Ils peuvent demander leur remboursement à l’OIAC. La demande doit être présentée au SECO.
 
-1 Les fabricants de PCOD sont tenus de déclarer chaque année au Laboratoire Spiez:
+<sup>4</sup> Si des représentants du site d’usines sont lésés par des tiers dans le cadre d’inspections, la Confédération les aide, dans la mesure de ses attributions légales, à faire valoir leurs prétentions.
 
-a.
+###### Art. 40 Prérogatives en matière d’inspection
 
-sur quel site d’usines plus de 200 t de PCOD ont été fabriquées au total pendant l’année civile écoulée;
+<sup>1</sup>
 
-b.
+Si la conduite des inspections prévues aux art. VI et IX de la CAC[^27] l’exige, l’équipe d’inspection est habilitée notamment:
 
-dans quelle usine ou quelles usines du site déclaré plus de 30 t d’un produit
-chimique PSF ont été fabriquées au total pendant l’année civile écoulée.
+- a. à pénétrer sur les biens-fonds et dans les locaux et à les visiter pendant les heures de travail habituelles;
+- b. à utiliser le matériel approuvé au sens de la CAC, compte tenu des prescriptions de sécurité en vigueur dans l’unité;
+- c. à poser des questions au personnel;
+- d. à consulter des documents, dossiers et illustrations;
+- e. à prélever des échantillons, avec le consentement des représentants du site d’usines ou du responsable de l’équipe d’accompagnement;
+- f. à analyser des échantillons à l’intérieur du site d’usines au moyen du matériel approuvé, ou à les faire analyser dans un laboratoire externe désigné par l’OIAC;
+- g. à installer, dans des unités où sont fabriqués des produits chimiques du tableau 1, des instruments de surveillance continue, pour autant que le fonctionnement de ces unités n’en soit pas entravé, et à y conserver des photographies, plans et autres documents.
 
-2 Les sites d’usines qui fabriquent exclusivement des explosifs et des hydrocarbures
+<sup>2</sup>
 
-ne doivent pas être déclarés.
-3 Les déclarations doivent comporter les indications suivantes:
+Si la conduite des inspections prévues à l’art. IX de la CAC l’exige, elle est également habilitée notamment:
 
-12
+- a. à pénétrer sur les biens-fonds et dans les locaux et à les visiter en dehors des heures de travail habituelles;
+- b. à exiger des données sur l’ensemble des mouvements de véhicules du site d’usines servant au transport terrestre, aérien, fluvial ou maritime;
+- c. à surveiller et à inspecter les véhicules qui quittent le site d’usines, à l’exception des voitures privées.
 
-a.
+# Chapitre 7 Dispositions pénales
 
-une description du site d’usines;
+###### Art. 41
 
-b.
+Est puni d’une amende de 100 000 francs au plus, conformément à l’art. 15 de la loi du 13 décembre 1996 sur le contrôle des biens, quiconque:
 
-ses activités principales;
+- a. enfreint, intentionnellement ou par négligence, les obligations en matière de déclaration fixées aux art. 3, 25, 26, 28 et 30 à 34;
+- b. empêche les inspections prévues à l’art. 35 ou refuse de s’acquitter des obligations de coopérer prévues à l’art. 39 lors de telles inspections.
 
-c.
+# Chapitre 8 Dispositions finales
 
-son emplacement exact, y compris son adresse;
+###### Art. 42 Abrogation d’un autre acte
 
-O sur le contrôle des produits chimiques
+L’ordonnance du 17 octobre 2007 sur le contrôle des produits chimiques[^28] est abrogée.
 
-d.
+###### Art. 43 Entrée en vigueur
 
-946.202.21
-
-la désignation de l’entreprise qui gère le site d’usines.
-
-Section 2
-
-Importation et exportation
-
-Art. 31
-
-Importation et exportation de produits chimiques du tableau 1
-
-1 Le titulaire d’un permis selon l’art. 21 ou 22 est tenu de déclarer au Laboratoire
-
-Spiez, au début de l’année, les quantités de produits chimiques du tableau 1 effectivement importées et exportées pendant l’année civile écoulée, en indiquant le pays
-de provenance et le pays de destination.
-2 Dans le cas de mélanges, il convient d’indiquer la proportion du produit chimique
-
-soumis au permis.
-Art. 32
-
-Importation et exportation de produits chimiques des tableaux 2 et 3
-
-1 Le titulaire d’un permis selon l’art. 21 ou 22 est tenu de déclarer au Laboratoire
-
-Spiez, au début de l’année, les quantités de produits chimiques des tableaux 2 et 3
-effectivement exportées pendant l’année civile écoulée, en indiquant le pays de
-destination, lorsque les quantités suivantes sont dépassées:
-a.
-
-1 kg d’un produit chimique du tableau 2A suivi d’un «*»;
-
-b.
-
-100 kg d’un produit chimique du tableau 2A non suivi d’un «*»;
-
-c.
-
-100 kg d’un produit chimique du tableau 2B;
-
-d.
-
-100 kg d’un produit chimique du tableau 3.
-
-2 Il est tenu de déclarer au Laboratoire Spiez, au début de l’année, les quantités de
-
-produits chimiques des tableaux 2 et 3 effectivement importées pendant l’année
-civile écoulée, en indiquant le pays de provenance, lorsque les quantités suivantes
-sont dépassées:
-a.
-
-1 kg d’un produit chimique du tableau 2A suivi d’un «*»;
-
-b.
-
-100 kg d’un produit chimique du tableau 2A non suivi d’un «*»;
-
-c.
-
-100 kg d’un produit chimique du tableau 2B;
-
-d.
-
-100 kg d’un produit chimique du tableau 3.
-
-3 Dans le cas de mélanges, il convient d’indiquer le poids effectif du produit chi-
-
-mique soumis à déclaration.
-
-Section 3
-
-Mesures de protection
-
-Art. 33
-
-Agents de lutte antiémeute
-
-1 L’acquisition de substances irritantes utilisées en cas d’émeute ou de missions
-
-spéciales et l’acquisition de moyens auxiliaires chimiques pour faire usage de la
-contrainte policière doivent être déclarées au Laboratoire Spiez dans un délai de dix
-13
-
-946.202.21
-
-Commerce extérieur
-
-jours à compter de l’acquisition, en indiquant la désignation chimique des composants actifs et les numéros CAS.
-2 Ne doivent pas être déclarés les agents qui, en tant que composants actifs, contien-
-
-nent exclusivement les substances suivantes:
-a.
-
-CS, o-chlorobenzylidène-malononitrile, no CAS 2698-41-1;
-
-b.
-
-CN, chloroacétophénone, no CAS 532-27-4;
-
-c.
-
-capsaïcine, no CAS 404-86-4;
-
-d.
-
-capsaïcine synthétique, amide vanillique de l’acide pélargonique, no CAS
-2444-46-4.
-
-Art. 34
-
-Programmes et mesures de protection contre les armes chimiques
-
-Les programmes et les mesures de protection contre les armes chimiques mis en
-œuvre pendant l’année civile écoulée doivent être déclarés chaque année au Laboratoire Spiez.
-
-Chapitre 6
-
-Obligations en matière d’inspection
-
-Art. 35
-
-Inspections
-
-1 L’OIAC peut vérifier les déclarations visées aux art. 3, 25, 26, 28 et 30 à 34 en
-
-procédant à des inspections sur place.
-2 Elle peut vérifier les déclarations concernant la fabrication de produits chimiques
-
-du tableau 1 à l’aide d’instruments installés sur place à cet effet.
-Art. 36
-
-Conduite des inspections
-
-1 Les inspections sont effectuées par des représentants de l’OIAC (équipe d’inspec-
-
-tion).
-2 L’équipe d’inspection est accompagnée par une équipe de l’Autorité nationale
-
-CAC (équipe d’accompagnement). L’équipe d’accompagnement collabore étroitement avec les représentants du site d’usines.
-3 La direction de l’équipe d’accompagnement est assurée par le SECO. Les inspec-
-
-tions d’installations militaires sont dirigées par l’Etat-major de l’armée. Le responsable de l’équipe d’accompagnement détient le pouvoir décisionnel.
-4 Le responsable de l’équipe d’accompagnement prend les dispositions nécessaires à
-
-la conduite de l’inspection et veille à la sauvegarde des intérêts dignes de protection.
-Art. 37
-
-Tâches de l’équipe d’accompagnement
-
-1 L’équipe d’accompagnement assume, entre autres, les tâches suivantes:
-
-a.
-
-14
-
-veiller à ce que la zone inspectée ne soit perturbée que dans la mesure nécessaire à l’inspection;
-
-O sur le contrôle des produits chimiques
-
-946.202.21
-
-b.
-
-veiller à la protection des données confidentielles et des installations;
-
-c.
-
-veiller à la classification des informations accessibles;
-
-d.
-
-décider, après entente avec les représentants du site d’usines, des informations confidentielles devant être mises à la disposition de l’équipe d’inspection;
-
-e.
-
-veiller, sur demande des représentants du site d’usines, à ce que les informations confidentielles ne soient pas mentionnées dans le rapport;
-
-f.
-
-établir, en collaboration avec l’équipe d’inspection, la procédure et la
-marche à suivre pour protéger les parties d’unités et les objets sensibles;
-
-g.
-
-statuer sur les réclamations et les éventuelles mesures qui en découlent;
-
-h.
-
-recevoir le rapport contenant les constatations préliminaires de l’équipe
-d’inspection et veiller à ce que les représentants du site d’usines y aient
-accès.
-
-2 La responsabilité pour dommages imputables au comportement illicite des représentants de la Confédération au sein de l’équipe d’accompagnement est régie par la
-loi du 14 mars 1958 sur la responsabilité25.
-
-Art. 38
-
-Accords d’inspection
-
-1 Le responsable de l’équipe d’accompagnement conclut des accords sur les inspec-
-
-tions de routine dans les unités où sont fabriqués des produits chimiques du
-tableau 1.
-2 Il consulte un représentant du site d’usines avant de conclure l’accord.
-
-Art. 39
-
-Annonce des inspections et obligation de coopérer
-
-1 Lorsque l’OIAC annonce une inspection, le responsable de l’équipe d’accompag-
-
-nement en informe immédiatement les responsables du site d’usines. Il communique
-le moment et le lieu de l’inspection, la composition de l’équipe d’inspection et les
-noms des personnes qui forment l’équipe d’accompagnement.
-2 Les représentants du site d’usines sont tenus de coopérer lors des inspections, et en
-
-particulier:
-
-25
-
-a.
-
-de désigner une personne autorisée à donner toutes les instructions internes
-nécessaires à la conduite de l’inspection et à prendre des décisions;
-
-b.
-
-de renseigner l’équipe d’inspection sur le site d’usines concerné, les activités
-qui y sont pratiquées, les mesures de sécurité nécessaires pour l’inspection et
-les aspects administratifs et logistiques de celle-ci;
-
-c.
-
-de mettre à la disposition de l’équipe d’inspection et de l’équipe d’accompagnement des moyens de communication, des locaux de travail équipés de
-raccordements électriques et les moyens de locomotion nécessaires aux
-
-RS 170.32
-
-15
-
-946.202.21
-
-Commerce extérieur
-
-déplacements à l’intérieur du site d’usines, dans la mesure où ceux-ci sont
-nécessaires au bon déroulement de l’inspection;
-d.
-
-de fournir le soutien nécessaire à l’exécution du mandat d’inspection;
-
-e.
-
-sur demande de l’équipe d’inspection, de prélever des échantillons et de
-prendre des photographies d’objets ou de bâtiments à l’intérieur du site
-d’usines, ou d’aider l’équipe d’accompagnement à le faire;
-
-f.
-
-sur demande de l’équipe d’inspection et en sa présence, de procéder à des
-analyses ou de l’aider à le faire, pour autant que ce soit nécessaire à la conduite de l’inspection et qu’aucune considération de sécurité ne s’y oppose;
-
-g.
-
-de démontrer à l’équipe d’inspection, en produisant des documents appropriés ou par d’autres moyens, que les parties ou les objets du site d’usines
-auxquels l’accès a été refusé au cours de l’inspection ou de l’enquête n’ont
-pas été ni ne sont utilisés à des fins interdites par la CAC26;
-
-h.
-
-de prendre part à l’examen des résultats provisoires de l’inspection et à la
-levée des éventuelles ambiguïtés;
-
-i.
-
-de fournir aux autorités fédérales les renseignements nécessaires à la négociation et à la conclusion d’accords d’inspection.
-
-3 Ils supportent les coûts résultant, pour eux, de la conduite de l’inspection. Ils
-
-peuvent demander leur remboursement à l’OIAC. La demande doit être présentée au
-SECO.
-4 Si
-
-des représentants du site d’usines sont lésés par des tiers dans le cadre
-d’inspections, la Confédération les aide, dans la mesure de ses attributions légales, à
-faire valoir leurs prétentions.
-Art. 40
-
-Prérogatives en matière d’inspection
-
-1 Si la conduite des inspections prévues aux art. VI et IX de la CAC27 l’exige,
-
-l’équipe d’inspection est habilitée notamment:
-
-26
-27
-
-16
-
-a.
-
-à pénétrer sur les biens-fonds et dans les locaux et à les visiter pendant les
-heures de travail habituelles;
-
-b.
-
-à utiliser le matériel approuvé au sens de la CAC, compte tenu des prescriptions de sécurité en vigueur dans l’unité;
-
-c.
-
-à poser des questions au personnel;
-
-d.
-
-à consulter des documents, dossiers et illustrations;
-
-e.
-
-à prélever des échantillons, avec le consentement des représentants du site
-d’usines ou du responsable de l’équipe d’accompagnement;
-
-f.
-
-à analyser des échantillons à l’intérieur du site d’usines au moyen du matériel approuvé, ou à les faire analyser dans un laboratoire externe désigné par
-l’OIAC;
-RS 0.515.08
-RS 0.515.08
-
-O sur le contrôle des produits chimiques
-
-g.
-
-946.202.21
-
-à installer, dans des unités où sont fabriqués des produits chimiques du
-tableau 1, des instruments de surveillance continue, pour autant que le
-fonctionnement de ces unités n’en soit pas entravé, et à y conserver des
-photographies, plans et autres documents.
-
-2 Si la conduite des inspections prévues à l’art. IX de la CAC l’exige, elle est égale-
-
-ment habilitée notamment:
-a.
-
-à pénétrer sur les biens-fonds et dans les locaux et à les visiter en dehors des
-heures de travail habituelles;
-
-b.
-
-à exiger des données sur l’ensemble des mouvements de véhicules du site
-d’usines servant au transport terrestre, aérien, fluvial ou maritime;
-
-c.
-
-à surveiller et à inspecter les véhicules qui quittent le site d’usines, à
-l’exception des voitures privées.
-
-Chapitre 7
-
-Dispositions pénales
-
-Art. 41
-Est puni d’une amende de 100 000 francs au plus, conformément à l’art. 15 de la loi
-du 13 décembre 1996 sur le contrôle des biens, quiconque:
-a.
-
-enfreint, intentionnellement ou par négligence, les obligations en matière de
-déclaration fixées aux art. 3, 25, 26, 28 et 30 à 34;
-
-b.
-
-empêche les inspections prévues à l’art. 35 ou refuse de s’acquitter des obligations de coopérer prévues à l’art. 39 lors de telles inspections.
-
-Chapitre 8
-
-Dispositions finales
-
-Art. 42
-
-Abrogation d’un autre acte
-
-L’ordonnance du 17 octobre 2007 sur le contrôle des produits chimiques28 est abrogée.
-Art. 43
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er octobre 2013.
-
-28
-
-[RO 2007 5057, 2009 6937 annexe 4 ch. II 23]
-
-17
-
-946.202.21
-
-Commerce extérieur
+La présente ordonnance entre en vigueur le 1<sup>er</sup> octobre 2013.
 
 Annexe
+
 (art. 1, al. 2 et 3)
 
-Tableaux de produits chimiques29
-(v. aussi le numéro de contrôle à l’exportation 1C350 à l’ann. 2, partie 2, de l’ordonnance du 25 juin 1997 sur le contrôle des biens30)
-Tableau
-1A
-
-Produits chimiques toxiques
-
-1.
-
-Alkyl(Me, Et, n-Pr ou i-Pr)phosphonofluoridates de
-O-alkyle( C10, y compris cycloalkyle)
-ex. Sarin: méthylphosphonofluoridate de O-isopropyle
-Soman: méthylphosphonofluoridate de O-pinacolyle
-
-107-44-8
-96-64-0
-
-2.
-
-N,N-dialkyl(Me, Et, n-Pr ou i-Pr)phosphoramidocyanidates de
-O-alkyle( C10, y compris cycloalkyle)
-ex. Tabun: N,N-diméthylphosphoramidocyanidate de O-éthyle
-
-77-81-6
-
-3.
-
-Alkyl(Me, Et, n-Pr ou i-Pr)phosphonothioates de
-O-alkyle(H ou  C10, y compris cycloalkyle) et de
-S-2-dialkyl(Me, Et, n-Pr ou i-Pr)aminoéthyle et les sels alkylés ou protonés correspondants
-ex. VX: méthylphosphonothioate de O-éthyle et de
-S-2-diisopropylaminoéthyle
-
-4.
-
-5.
-
-6.
-
-29
-
-30
-
-18
-
-No CAS
-
-50782-69-9
-
-Moutardes au soufre:
-Sulfure de 2-chloroéthyle et de chlorométhyle
-Ypérite (gaz moutarde): sulfure de bis(2-chloroéthyle)
-Bis(2-chloroéthylthio)méthane
-Sesqui-ypérite (Q): 1,2-bis(2-chloroéthylthio)éthane
-1,3-Bis(2-chloroéthylthio)-n-propane
-1,4-Bis(2-chloroéthylthio)-n-butane
-1,5-Bis(2-chloroéthylthio)-n-pentane
-Oxyde de bis(2-chloroéthylthiométhyle)
-Moutarde-O: oxyde de bis(2-chloroéthylthioéthyle)
-
-2625-76-5
-505-60-2
-63869-13-6
-3563-36-8
-63905-10-2
-142868-93-7
-142868-94-8
-63918-90-1
-63918-89-8
-
-Lewisites:
-Lewisite 1: 2-chlorovinyldichlorarsine
-Lewisite 2: bis(2-chlorovinyl)chlorarsine
-Lewisite 3: tris(2-chlorovinyl)arsine
-
-541-25-3
-40334-69-8
-40334-70-1
-
-Moutardes à l’azote:
-HN1: bis(2-chloroéthyl)éthylamine
-
-538-07-8
-
-Les noms des produits chimiques sont déterminants pour le contrôle. Le numéro CAS ne
-doit pas être utilisé comme identifiant unique du composé. Plusieurs inscriptions correspondent à des «familles», comptant des centaines de substances dont la composition chimique est similaire.
-RS 946.202.1
-
-O sur le contrôle des produits chimiques
-
-Tableau
-1A
-
-Produits chimiques toxiques
-
-HN2: bis(2-chloroéthyl)méthylamine
-HN3: tris(2-chloroéthyl)amine
-
-946.202.21
-
-No CAS
-
-51-75-2
-555-77-1
-
-7.
-
-Saxitoxine
-
-35523-89-8
-
-8.
-
-Ricine
-
-9009-86-3
-
-Tableau
-1B
-
-Précurseurs
-
-9.
-
-Difluorures d’alkyl(Me, Et, n-Pr ou i-Pr)phosphonyle
-ex. DF: difluorure de méthylphosphonyle
-
-10.
-
-11.
-12.
-
-Alkyl(Me, Et, n-Pr ou i-Pr)phosphonites de O-alkyle(H ou
- C10, y compris cycloalkyle) et de O-2-dialkyl(Me, Et, n-Pr
-ou i-Pr)aminoéthyle et les sels alkylés ou protonés correspondants
-ex. QL: méthylphosphonite de O-éthyle et de
-O-2-diisopropylaminoéthyle
-
-No CAS
-
-676-99-3
-
-57856-11-8
-
-Chloro Sarin:
-méthylphosphonochloridate de O-isopropyle
-
-1445-76-7
-
-Chloro Soman:
-méthylphosphonochloridate de O-pinacolyle
-
-7040-57-5
-
-Tableau
-2A
-
-Produits chimiques toxiques
-
-No CAS
-
-1.
-
-Amiton: phosphorothioate de O,O-diéthyle et de
-S-[2-(diéthylamino)éthyle] et les sels alkylés ou protonés
-correspondants
-
-2.
-
-PFIB: 1,1,3,3,3-pentafluoro-2-(trifluorométhyl)propène
-
-382-21-8
-
-3.
-
-BZ: benzilate de 3-quinuclidinyle *
-
-6581-06-2
-
-Tableau
-2B
-
-Précurseurs
-
-4.
-
-Produits chimiques, hormis ceux qui sont inscrits au tableau 1,
-contenant un atome de phosphore auquel est lié un groupe
-méthyle, éthyle ou propyle (normal ou iso), sans autres atomes
-de carbone
-ex. Dichlorure de méthylphosphonyle
-Méthylphosphonate de diméthyle
-
-78-53-5
-
-No CAS
-
-676-97-1
-756-79-6
-
-19
-
-946.202.21
-
-Tableau
-2B
-
-Commerce extérieur
-
-Précurseurs
-
-Sauf: Fonofos: éthyldithiophosphonate de O-éthyle et de
-S-phényle
-5.
-
-Dihalogénures N, N-dialkyl(Me, Et, n-Pr ou i-Pr) phosphoramidiques
-
-6.
-
-N,N-dialkyl(Me, Et, n-Pr ou i-Pr)phosphoramidates de dialkyle(Me, Et, n-Pr ou i-Pr)
-
-7.
-
-Trichlorure d’arsenic
-
-8.
-
-Acide 2,2-diphényl-2-hydroxyacétique
-
-9.
-
-Quinuclidin-3-ol
-
-10.
-
-Chlorures de N,N-2-dialkyl(Me, Et, n-Pr ou i-Pr)aminoéthyle
-et les sels protonés correspondants
-
-11.
-
-N,N-2-dialkyl(Me, Et, n-Pr ou i-Pr)aminoéthanol et les sels
-protonés correspondants
-Sauf:
-N,N-diméthylaminoéthanol et les sels protonés correspondants
-N,N-diéthylaminoéthanol et les sels protonés correspondants
-
-No CAS
-
-944-22-9
-
-7784-34-1
-76-93-7
-1619-34-7
-
-108-01-0
-100-37-8
-
-12.
-
-N,N-2-dialkyl(Me, Et, n-Pr ou i-Pr)aminoéthanethiol et les
-sels protonés correspondants
-
-13.
-
-Thiodiglycol: sulfure de bis(2-hydroxyéthyle)
-
-111-48-8
-
-14.
-
-Alcool pinacolique: 3,3-diméthylbutan-2-ol
-
-464-07-3
-
-Tableau
-3A
-
-Produits chimiques toxiques
-
-No CAS
-
-1.
-
-Phosgène: dichlorure de carbonyle
-
-75-44-5
-
-2.
-
-Chlorure de cyanogène
-
-506-77-4
-
-3.
-
-Cyanure d’hydrogène
-
-74-90-8
-
-4.
-
-Chloropicrine: trichloronitrométhane
-
-76-06-2
-
-Tableau
-3B
-
-Précurseurs
-
-5.
-
-Oxychlorure de phosphore
-
-6.
-
-Trichlorure de phosphore
-
-7719-12-2
-
-7.
-
-Pentachlorure de phosphore
-
-10026-13-8
-
-8.
-
-Phosphite de triméthyle
-
-121-45-9
-
-9.
-
-Phosphite de triéthyle
-
-122-52-1
-
-20
-
-No CAS
-
-10025-87-3
-
-O sur le contrôle des produits chimiques
-
-946.202.21
-
-Tableau
-3B
-
-Précurseurs
-
-No CAS
-
-10.
-
-Phosphite de diméthyle
-
-868-85-9
-
-11.
-
-Phosphite de diéthyle
-
-762-04-9
-
-12.
-
-Monochlorure de soufre
-
-10025-67-9
-
-13.
-
-Dichlorure de soufre
-
-10545-99-0
-
-14.
-
-Chlorure de thionyle
-
-7719-09-7
-
-15.
-
-Ethyldiéthanolamine
-
-139-87-7
-
-16.
-
-Méthyldiéthanolamine
-
-105-59-9
-
-17.
-
-Triéthanolamine
-
-102-71-6
-
-21
-
-946.202.21
-
-22
-
-Commerce extérieur
+# Tableaux de produits chimiques[^29]
+
+(v. aussi le numéro de contrôle à l’exportation 1C350 à l’ann. 2, partie 2, de l’ordonnance du 3 juin 2016 sur le contrôle des biens<sup>[^30]</sup>)
+
+| Tableau 1A | Produits chimiques toxiques | N<sup>o</sup> CAS |
+|---|---|---|
+| 1. | Alkyl(Me, Et, n-Pr ou i-Pr)phosphonofluoridates de <br>O-alkyle(≤ C<sub>10</sub>, y compris cycloalkyle) |  |
+|  | ex. Sarin: méthylphosphonofluoridate de O-isopropyle | 107-44-8 |
+|  | Soman: méthylphosphonofluoridate de O-pinacolyle | 96-64-0 |
+| 2. | N,N-dialkyl(Me, Et, n-Pr ou i-Pr)phosphoramidocyanidates de O-alkyle(≤ C<sub>10</sub>, y compris cycloalkyle) |  |
+|  | ex. Tabun: N,N-diméthylphosphoramidocyanidate de<br>O-éthyle | 77-81-6 |
+| 3. | Alkyl(Me, Et, n-Pr ou i-Pr)phosphonothioates de O-alkyle(H ou ≤ C<sub>10</sub>, y compris cycloalkyle) et de S-2-dialkyl(Me, Et, n-Pr ou i-Pr)aminoéthyle et les sels alkylés ou protonés correspondants |  |
+|  | ex. VX: méthylphosphonothioate de O-éthyle et de S-2-diisopropylaminoéthyle | 50782-69-9 |
+| 4. | Moutardes au soufre: |  |
+|  | Sulfure de 2-chloroéthyle et de chlorométhyle | 2625-76-5 |
+|  | Ypérite (gaz moutarde): sulfure de bis(2-chloroéthyle) | 505-60-2 |
+|  | Bis(2-chloroéthylthio)méthane | 63869-13-6 |
+|  | Sesqui-ypérite (Q): 1,2-bis(2-chloroéthylthio)éthane | 3563-36-8 |
+|  | 1,3-Bis(2-chloroéthylthio)-n-propane | 63905-10-2 |
+|  | 1,4-Bis(2-chloroéthylthio)-n-butane | 142868-93-7 |
+|  | 1,5-Bis(2-chloroéthylthio)-n-pentane | 142868-94-8 |
+|  | Oxyde de bis(2-chloroéthylthiométhyle) | 63918-90-1 |
+|  | Moutarde-O: oxyde de bis(2-chloroéthylthioéthyle) | 63918-89-8 |
+| 5. | Lewisites: |  |
+|  | Lewisite 1: 2-chlorovinyldichlorarsine | 541-25-3 |
+|  | Lewisite 2: bis(2-chlorovinyl)chlorarsine | 40334-69-8 |
+|  | Lewisite 3: tris(2-chlorovinyl)arsine | 40334-70-1 |
+| 6. | Moutardes à l’azote: |  |
+|  | HN1: bis(2-chloroéthyl)éthylamine | 538-07-8 |
+|  | HN2: bis(2-chloroéthyl)méthylamine | 51-75-2 |
+|  | HN3: tris(2-chloroéthyl)amine | 555-77-1 |
+| 7. | Saxitoxine | 35523-89-8 |
+| 8. | Ricine | 9009-86-3 |
+| 13. | Phosphonamidofluoridates de P-alkyle (H ou ≤C10, y compris cycloalkyle) N-(1-(dialkyle (≤C10, y compris cycloalkyle)amino))alkylidène(H ou ≤C10, y compris cycloalkyle) et les sels alkylés ou protonés correspondants ex. |  |
+|  | Phosphonamidofluoridate de <br>P-décyle N-(1-(di-n-décylamino)-n-décylidène) | 2387495-99-8 |
+|  | Phosphonamidofluoridate <br>de méthyl-(1-diéthylamino)éthylidène) | 2387496-12-8 |
+| 14. | Phosphoramidofluoridates de O-alkyle (H ou ≤C10, y compris cycloalkyle) N-(1-(dialkyle (≤C10, y compris cycloalkyle)amino))alkylidène(H ou ≤C10, y compris cycloalkyle) et les sels alkylés ou protonés correspondants ex. |  |
+|  | Phosphoramidofluoridate de O-n-décyle N-(1-(di-n-décylamino)-n-décylidène) | 2387496-00-4 |
+|  | Phosphoramidofluoridate de méthyl (1-(diéthylamino)éthylidène) | 2387496-04-8 |
+|  | Phosphoramidofluoridate d’éthyl (1-(diéthylamino)éthylidène) | 2387496-06-0 |
+| 15. | (Bis(diéthylamino)méthylène)phosphonamidofluoridate de méthyle | 2387496-14-0 |
+| 16. | Carbamates (quaternaires et biquaternaires de diméthylcarbamoyloxypyridines) Quaternaires de diméthylcarbamoyloxypyridines: 1-[N,N-Dialkyl(С≤10)-N-(n-(hydroxyl, cyano, acétoxy)alkyl(С≤10)) ammonio]-n-[N-(3-diméthyl-carbamoxy-α-picolinyl)-N,N-dialkyl(С≤10) ammonio]décane dibromide (n=1-8) ex. |  |
+|  | 1-[N,N-Diméthyl-N-(2-hydroxy)éthylammonio]-10-[N-(3-diméthylcarbamoxy-α-picolinyl)-N,N-diméthylammonio]décane dibromide | 77104-62-2 |
+|  | Biquaternaires de diméthylcarbamoyloxypyridines: 1,n-Bis[N-(3-diméthylcarbamoxy-α-picolyl)-N,N-dialkyl(С≤10) ammonio]-alkane-(2,(n-1)-dione) dibromide (n=2-12) ex. 1,10-Bis[N-(3-diméthylcarbamoxy-α-picolyl)-N-éthyl-N-méthylammonio]-décane-2,9-dione dibromide | 77104-00-8 |
+
+| Tableau 1B | Précurseurs | N<sup>o</sup> CAS |
+|---|---|---|
+| 9. | Difluorures d’alkyl(Me, Et, n-Pr ou i-Pr)phosphonyle |  |
+|  | ex. DF: difluorure de méthylphosphonyle | 676-99-3 |
+| 10. | Alkyl(Me, Et, n-Pr ou i-Pr)phosphonites de O-alkyle(H ou ≤ C<sub>10</sub>, y compris cycloalkyle) et de O-2-dialkyl(Me, Et, n-Pr ou i-Pr)aminoéthyle et les sels alkylés ou protonés correspondants |  |
+|  | ex. QL: méthylphosphonite de O-éthyle et de O-2-diisopropylaminoéthyle | 57856-11-8 |
+| 11. | Chloro Sarin: |  |
+|  | méthylphosphonochloridate de O-isopropyle | 1445-76-7 |
+| 12. | Chloro Soman: |  |
+|  | méthylphosphonochloridate de O-pinacolyle | 7040-57-5 |
+
+| Tableau 2A | Produits chimiques toxiques | N<sup>o</sup> CAS |
+|---|---|---|
+| 1. | Amiton: phosphorothioate de O,O-diéthyle et de S-[2-(diéthylamino)éthyle] et les sels alkylés ou protonés correspondants | 78-53-5 |
+| 2. | PFIB: 1,1,3,3,3-pentafluoro-2-(trifluorométhyl)propène | 382-21-8 |
+| 3. | BZ: benzilate de 3-quinuclidinyle * | 6581-06-2 |
+
+| Tableau 2B | Précurseurs | N<sup>o</sup> CAS |
+|---|---|---|
+| 4. | Produits chimiques, hormis ceux qui sont inscrits au tableau 1, contenant un atome de phosphore auquel est lié un groupe méthyle, éthyle ou propyle (normal ou iso), sans autres atomes de carbone |  |
+|  | ex. Dichlorure de méthylphosphonyle | 676-97-1 |
+|  | Méthylphosphonate de diméthyle | 756-79-6 |
+|  | *Sauf:* Fonofos: éthyldithiophosphonate de O-éthyle et de S-phényle | 944-22-9 |
+| 5. | Dihalogénures N, N-dialkyl(Me, Et, n-Pr ou i-Pr) phosphoramidiques |  |
+| 6. | N,N-dialkyl(Me, Et, n-Pr ou i-Pr)phosphoramidates de dialkyle(Me, Et, n-Pr ou i-Pr) |  |
+| 7. | Trichlorure d’arsenic | 7784-34-1 |
+| 8. | Acide 2,2-diphényl-2-hydroxyacétique | 76-93-7 |
+| 9. | Quinuclidin-3-ol | 1619-34-7 |
+| 10. | Chlorures de N,N-2-dialkyl(Me, Et, n-Pr ou i-Pr)aminoéthyle et les sels protonés correspondants |  |
+| 11. | N,N-2-dialkyl(Me, Et, n-Pr ou i-Pr)aminoéthanol et les sels protonés correspondants |  |
+|  | Sauf: |  |
+|  | N,N-diméthylaminoéthanol et les sels protonés correspondants | 108-01-0 |
+|  | N,N-diéthylaminoéthanol et les sels protonés correspondants | 100-37-8 |
+| 12. | N,N-2-dialkyl(Me, Et, n-Pr ou i-Pr)aminoéthanethiol et les sels protonés correspondants |  |
+| 13. | Thiodiglycol: sulfure de bis(2-hydroxyéthyle) | 111-48-8 |
+| 14. | Alcool pinacolique: 3,3-diméthylbutan-2-ol | 464-07-3 |
+
+| Tableau 3A | Produits chimiques toxiques | N<sup>o</sup> CAS |
+|---|---|---|
+| 1. | Phosgène: dichlorure de carbonyle | 75-44-5 |
+| 2. | Chlorure de cyanogène | 506-77-4 |
+| 3. | Cyanure d’hydrogène | 74-90-8 |
+| 4. | Chloropicrine: trichloronitrométhane | 76-06-2 |
+
+| Tableau 3B | Précurseurs | N<sup>o</sup> CAS |
+|---|---|---|
+| 5. | Oxychlorure de phosphore | 10025-87-3 |
+| 6. | Trichlorure de phosphore | 7719-12-2 |
+| 7. | Pentachlorure de phosphore | 10026-13-8 |
+| 8. | Phosphite de triméthyle | 121-45-9 |
+| 9. | Phosphite de triéthyle | 122-52-1 |
+| 10. | Phosphite de diméthyle | 868-85-9 |
+| 11. | Phosphite de diéthyle | 762-04-9 |
+| 12. | Monochlorure de soufre | 10025-67-9 |
+| 13. | Dichlorure de soufre | 10545-99-0 |
+| 14. | Chlorure de thionyle | 7719-09-7 |
+| 15. | Ethyldiéthanolamine | 139-87-7 |
+| 16. | Méthyldiéthanolamine | 105-59-9 |
+| 17. | Triéthanolamine | 102-71-6 |
+
+[^1]: RS 946.202
+[^2]: RS 0.515.08
+[^3]: RS 0.515.08
+[^4]: Nouvelle teneur selon le ch. 3 de l’annexe 8 à l’O du 3 juin 2016 sur le contrôle des biens, en vigueur depuis le 1er juil. 2016 (RO 2016 2195).
+[^5]: RS 0.515.08
+[^6]: RS 0.515.08
+[^7]: www.opcw.org
+[^8]: Introduit par le ch. I de l’O du 28 janv. 2015, en vigueur depuis le 1er mars 2015 (RO 2015 517).
+[^9]: Numéro attribué par le Chemical Abstract Service (www.cas.org) pour identifier les substances.
+[^10]: Abrogé par le ch. I de l’O du 28 janv. 2015, avec effet au 1er mars 2015 (RO 2015 517).
+[^11]: Nouvelle teneur selon le ch. I de l’O du 28 janv. 2015, en vigueur depuis le 1er mars 2015 (RO 2015 517).
+[^12]: RS 0.515.08
+[^13]: Introduite par le ch. I de l’O du 28 janv. 2015, en vigueur depuis le 1er mars 2015 (RO 2015 517).
+[^14]: Abrogé par le ch. I de l’O du 28 janv. 2015, avec effet au 1er mars 2015 (RO 2015 517).
+[^15]: RS 632.10, annexe
+[^16]: Nouvelle teneur selon le ch. 15 de l’annexe 3 à l’O du 10 juin 2016 modifiant le tarif des douanes, en vigueur depuis le 1er janv. 2017 (RO 2016 2445).
+[^17]: RS 0.515.08
+[^18]: Nouvelle teneur selon le ch. I de l’O du 28 janv. 2015, en vigueur depuis le 1er mars 2015 (RO 2015 517).
+[^19]: RS 0.515.08
+[^20]: RS 514.51
+[^21]: RS 732.1
+[^22]: RS 946.201
+[^23]: Nouvelle teneur selon le ch. 3 de l’annexe 8 à l’O du 3 juin 2016 sur le contrôle des biens, en vigueur depuis le 1er juil. 2016 (RO 2016 2195).
+[^24]: RS 0.515.08
+[^25]: RS 170.32
+[^26]: RS 0.515.08
+[^27]: RS 0.515.08
+[^28]: [RO 2007 5057, 2009 6937 annexe 4 ch. II 23]
+[^29]: Les noms des produits chimiques sont déterminants pour le contrôle. Le numéro CAS ne doit pas être utilisé comme identifiant unique du composé. Plusieurs inscriptions correspondent à des «familles», comptant des centaines de substances dont la composition chimique est similaire.
+[^30]: RS 946.202.1
