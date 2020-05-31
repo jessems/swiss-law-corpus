@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "210.100"
 title: "Einführungsgesetz zum schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/84130/de"
+version: "2020-06-01"
+source: "https://www.lexfind.ch/tolv/188502/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17030"
 format: "pdf-layout"
 ---
@@ -787,7 +787,7 @@ Der Regierungsrat legt den höchstens zulässigen Jahreszins fest. Er darf jedoc
 
 <sup>1</sup> Das Grundbuch wird nach politischen Gemeinden angelegt.
 
-<sup>2</sup> Der Notar ist der Grundbuchverwalter.
+<sup>2</sup> Der Notar ist der Grundbuchverwalter. Er führt das Grundbuchamt.
 
 <sup>3</sup> Das Grundbuch kann in elektronischer Form (informatisiertes Grundbuch) geführt werden. Die Kosten für die Einführung und den Betrieb des informatisierten Grundbuches tragen die Bezirke nach verhältnismässigen Anteilen.
 
@@ -846,21 +846,29 @@ Der Regierungsrat legt den höchstens zulässigen Jahreszins fest. Er darf jedoc
 
 Der Bezirksrat hat für Schäden, die Dritte durch die Amtsausübung des Notars und seiner Hilfspersonen erleiden und für die der Bezirk einstehen muss, eine angemessene Haftpflichtversicherung abzuschliessen.
 
-###### § 85[^93]
+###### § 85[^93] VIII. Aufsicht – 1. Kantonsgericht
 
-###### § 86[^94] VIII. Aufsicht
+<sup>1</sup> Das Kantonsgericht übt die Fach- und Dienstaufsicht über den Grundbuchinspektor und die Fachaufsicht über die Notare aus.
 
-<sup>1</sup> Das Kantonsgericht übt die Fachaufsicht und der Bezirksrat die Dienstaufsicht über die Notare aus.
+<sup>2</sup> Es berichtet dem Kantonsrat über die Tätigkeit des Grundbuchinspektors und der Notare im Rechenschaftsbericht.
 
-<sup>2</sup> Der Grundbuchinspektor steht unter der Fach- und Dienstaufsicht des Kantonsgerichtes. Er prüft die von den Notaren geführten Bücher und Register und erstattet dem Kantonsgericht über das Ergebnis seiner Prüfung Bericht.
+###### § 86[^94] 2. Grundbuchinspektor
 
-<sup>3</sup> Das Kantonsgericht erstattet im Rechenschaftsbericht dem Kantonsrat Bericht über die Tätigkeit der Notare und des Grundbuchinspektors.
+<sup>1</sup> Das Kantonsgericht stellt den Grundbuchinspektor an. Es kann seine Aufgaben stattdessen einem Privaten übertragen.
+
+<sup>2</sup> Der Grundbuchinspektor prüft die von den Notaren geführten Bücher und Register und erstattet dem Kantonsgericht über das Ergebnis seiner Prüfung Bericht.
+
+<sup>3</sup> Er kann den Notaren fachliche Weisungen erteilen oder dem Kantonsgericht den Erlass von Weisungen beantragen.
+
+###### § 86a[^95] 3. Bezirksrat
+
+Der Bezirksrat übt die Dienstaufsicht über die Notare aus.
 
 # III. Titel:
 
 # Schluss- und Übergangsbestimmungen
 
-###### § 87[^95]
+###### § 87[^96]
 
 ###### § 88 II. Vollzugsverordnung des Regierungsrates
 
@@ -870,9 +878,9 @@ Der Bezirksrat hat für Schäden, die Dritte durch die Amtsausübung des Notars 
 
 ###### § 89 III. Abänderung geltender Erlasse
 
-<sup>1</sup> Geltende Erlasse werden gemäss Anhang, welcher Bestandteil dieses Gesetzes ist, abgeändert.[^96]
+<sup>1</sup> Geltende Erlasse werden gemäss Anhang, welcher Bestandteil dieses Gesetzes ist, abgeändert.[^97]
 
-<sup>2</sup> Der Regierungsrat passt die von ihm erlassenen Vorschriften diesem Gesetze an.[^97]
+<sup>2</sup> Der Regierungsrat passt die von ihm erlassenen Vorschriften diesem Gesetze an.[^98]
 
 ###### § 90 IV. Aufhebung geltenden Rechts
 
@@ -880,12 +888,12 @@ Der Bezirksrat hat für Schäden, die Dritte durch die Amtsausübung des Notars 
 
 <sup>2</sup> Insbesondere werden aufgehoben:
 
-- a) das Gesetz betreffend die Einführung des schweizerischen Zivilgesetzbuches im Kanton Schwyz, vom 29. November 1910,[^98]
-- b) die Vollziehungsverordnung zum kantonalen Gesetz vom 29. November 1910 betreffend die Einführung des schweizerischen Zivilgesetzbuches, vom 9. September 1911,[^99]
-- c) die Verordnung betreffend die Viehverpfändung, vom 26. Oktober 1911,[^100]
-- d) die Einführungsverordnung zu einer Änderung des Schweizerischen Zivilgesetzbuches (Adoptionsrecht und Kindesverhältnis), vom 2. Dezember 1977.[^101]
+- a) das Gesetz betreffend die Einführung des schweizerischen Zivilgesetzbuches im Kanton Schwyz, vom 29. November 1910,[^99]
+- b) die Vollziehungsverordnung zum kantonalen Gesetz vom 29. November 1910 betreffend die Einführung des schweizerischen Zivilgesetzbuches, vom 9. September 1911,[^100]
+- c) die Verordnung betreffend die Viehverpfändung, vom 26. Oktober 1911,[^101]
+- d) die Einführungsverordnung zu einer Änderung des Schweizerischen Zivilgesetzbuches (Adoptionsrecht und Kindesverhältnis), vom 2. Dezember 1977.[^102]
 
-###### § 91[^102] V. Beschränkte dingliche Rechte des bisherigen Privatrechtes – 1. Zehnten, Grundzinse und Grunddienstbarkeiten
+###### § 91[^103] V. Beschränkte dingliche Rechte des bisherigen Privatrechtes – 1. Zehnten, Grundzinse und Grunddienstbarkeiten
 
 <sup>1</sup> Zehnten und Grundzinse des kantonalen Privatrechtes bleiben bis zu ihrer Ablösung in Kraft.
 
@@ -893,7 +901,7 @@ Der Bezirksrat hat für Schäden, die Dritte durch die Amtsausübung des Notars 
 
 <sup>3</sup> Der Kantonsrat regelt die Ablösung der Grunddienstbarkeiten alten Rechts.
 
-###### § 92[^103] 2. Grundpfandrechte
+###### § 92[^104] 2. Grundpfandrechte
 
 <sup>1</sup> Grundversicherungen des kantonalen Privatrechtes, wie Versicherungen (Obligationen), Gülten und Schuldbriefe, Kautionsurkunden, Widerlagsbriefe, Ausrichtungs- oder Auskaufbriefe und Kaufschuldbriefe sind dem Schuldbrief des neuen Rechtes gleichgestellt.
 
@@ -905,27 +913,27 @@ Der Bezirksrat hat für Schäden, die Dritte durch die Amtsausübung des Notars 
 
 <sup>2</sup> Das Konzeptprotokoll und das Handänderungsprotokoll für die Handänderungen und das Konzeptprotokoll sowie das Hypothekenprotokoll für das Hypothekarwesen der bisherigen Grundbuchordnung sind dem Tagebuch des neuen Rechtes gleichgestellt, ebenso das bisherige Grundbuch für die Handänderungen und für das Hypothekarwesen dem Hauptbuch des neuen Rechtes.
 
-###### § 94[^104] VII. Eidgenössisches Grundbuch
+###### § 94[^105] VII. Eidgenössisches Grundbuch
 
 Mit der Einführung des Eidgenössischen Grundbuches in einer Gemeinde treten die in den §§ 91-93 enthaltenen Übergangsbestimmungen ausser Kraft.
 
-###### § 95[^105] VIII. Güterrechtsregister
+###### § 95[^106] VIII. Güterrechtsregister
 
 Das Güterrechtsregister wird beim Handelsregisteramt aufbewahrt.
 
-###### § 96[^106] IX. Verfahrensregelung
+###### § 96[^107] IX. Verfahrensregelung
 
 <sup>1</sup> Die nach bisherigem Recht zuständigen Instanzen führen jene Verfahren zu Ende, die bei Inkrafttreten dieses Gesetzes bei ihnen rechtshängig sind. Vorbehalten bleiben erstinstanzlich hängige Ungültigkeits-, Scheidungs- und Trennungsverfahren, die formlos und von Amtes wegen an die zuständige Instanz überwiesen werden; den Parteien wird Frist angesetzt, um neue Anträge, Tatsachen und Beweismittel vorzubringen.
 
 <sup>2</sup> Verfügungen und Entscheide, die nach Inkrafttreten dieses Gesetzes eröffnet werden, können an die nach neuem Recht zuständige Rechtsmittelinstanz weitergezogen werden.
 
-###### § 97[^107] X. Referendum, Publikation, Inkrafttreten
+###### § 97[^108] X. Referendum, Publikation, Inkrafttreten
 
 <sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
-<sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten und Genehmigung durch den Bundesrat[^108] in die Gesetzsammlung aufgenommen.
+<sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten und Genehmigung durch den Bundesrat[^109] in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^109]
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^110]
 
 ## Übergangsbestimmung zur Änderung vom 24. Mai 2000
 
@@ -957,7 +965,7 @@ Mit Inkrafttreten der vollständigen Änderung vom 14. September 2011 wird § 36
 
 Eine vor dem Inkrafttreten dieses Beschlusses von einer Urkundsperson errichtete Urkunde oder vorgenommene Beglaubigung ist gültig, wenn sie die Voraussetzungen des bisherigen oder des neuen Rechts erfüllt.
 
-[^1]: GS 17-79 mit Änderungen vom 20. November 1980 (GS 17-272), vom 30. November 1983 (GS 17-459), vom 7. März 1985 (GS 17-538), vom 24. April 1985 (GS 17-553), vom 14. Mai 1987 (GS 17-662), vom 26. Oktober 1994 (GS 18-537), vom 26. Oktober 1994 (GS 19-10), vom 4. Februar 1998 (GS 19-372), vom 27. Oktober 1999 (GS 19-445), vom 24. Mai 2000 (GS 19-595), vom 28. Mai 2003 (GS 20-407), vom 17. Dezember 2003 (GS 20-478), vom 16. Februar 2005 (GS 21-7), vom 22. November 2006 (Umsetzung Partnerschaftsgesetz, GS 21-98b), vom 28. Juni 2007 (Polizeiverordnung, GS 21-131a) vom 28. Juni 2007 (GS 21-154), vom 18. November 2009 (Justizverordnung, GS 22-82q), vom 14. September 2011 (GS 23-14), vom 23. November 2011 (GS 23-18a), vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80i), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 25. Oktober 2017 (KRB Nachführung der Justizgesetzgebung und Optimierung der Organisation der Strafverfolgungsbehörden, GS 25-9f) und vom 14. März 2018 (KRB betr. die Zusammenarbeit der Gemeinden und Bezirke, GS 25-25d).
+[^1]: GS 17-79 mit Änderungen vom 20. November 1980 (GS 17-272), vom 30. November 1983 (GS 17-459), vom 7. März 1985 (GS 17-538), vom 24. April 1985 (GS 17-553), vom 14. Mai 1987 (GS 17-662), vom 26. Oktober 1994 (GS 18-537), vom 26. Oktober 1994 (GS 19-10), vom 4. Februar 1998 (GS 19-372), vom 27. Oktober 1999 (GS 19-445), vom 24. Mai 2000 (GS 19-595), vom 28. Mai 2003 (GS 20-407), vom 17. Dezember 2003 (GS 20-478), vom 16. Februar 2005 (GS 21-7), vom 22. November 2006 (Umsetzung Partnerschaftsgesetz, GS 21-98b), vom 28. Juni 2007 (Polizeiverordnung, GS 21-131a) vom 28. Juni 2007 (GS 21-154), vom 18. November 2009 (Justizverordnung, GS 22-82q), vom 14. September 2011 (GS 23-14), vom 23. November 2011 (GS 23-18a), vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80i), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 25. Oktober 2017 (KRB Nachführung der Justizgesetzgebung und Optimierung der Organisation der Strafverfolgungsbehörden, GS 25-9f), vom 14. März 2018 (KRB betr. die Zusammenarbeit der Gemeinden und Bezirke, GS 25-25d) und vom 18. September 2019 (KRB betr. Organisation des Grundbuch- sowie des Betreibungs- und Konkursinspektorats, GS 25-61a).
 [^2]: Angenommen in der Volksabstimmung vom 3. Dezember 1978 mit 13 245 Ja gegen 8482 Nein (Abl 1978 1075); Änderungen vom 4. Februar 1998 in der Volksabstimmung vom 7. Juni 1998 mit 18 117 Ja gegen 7100 Nein (Abl 1998 784), vom 28. Juni 2007 in der Volksabstimmung vom 24. Februar 2008 mit 25 360 Ja gegen 7965 Nein (Abl 2008 485).
 [^3]: Fassung vom 18. November 2009.
 [^4]: Fassung vom 18. November 2009; Abs. 1 Bst. b in der Fassung vom, Bst. c, Ziff. 2 und 3 neu eingefügt (bisherige Ziff. 2 bis 8 werden zu Ziff. 4 bis 10) am, Abs. 2 in der Fassung vom 14. September 2011; Abs. 1 Bst. d Ziff. 2, 6 und 7 in der Fassung vom sowie Ziff. 9 und 10 neu eingefügt am 23. November 2011.
@@ -1043,26 +1051,27 @@ Eine vor dem Inkrafttreten dieses Beschlusses von einer Urkundsperson errichtete
 [^84]: Neu eingefügt am 28. Juni 2007.
 [^85]: Neu eingefügt am 28. Juni 2007.
 [^86]: Neu eingefügt am 28. Juni 2007.
-[^87]: Abs. 3 in der Fassung vom und Abs. 4 und 5 neu eingefügt am 23. November 2011.
+[^87]: Abs. 3 in der Fassung vom und Abs. 4 und 5 neu eingefügt am 23. November 2011; Abs. 2 in der Fassung vom 19. September 2019.
 [^88]: Abs. 3 in der Fassung vom 14. März 2018.
 [^89]: Neu eingefügt am 14. März 2018.
 [^90]: Abs. 3 in der Fassung vom 24. Mai 2000; Überschrift in der Fassung vom 14. März 2018.
 [^91]: Abs. 1 in der Fassung vom 24. Mai 2000; Überschrift in der Fassung vom 14. März 2018.
 [^92]: Neu eingefügt am 24. Mai 2000; Überschrift in der Fassung vom 14. März 2018.
-[^93]: Aufgehoben am 23. November 2011.
-[^94]: Abs. 1 und 2 in der Fassung vom 14. Mai 1987; Überschrift in der Fassung vom 14. März 2018.
-[^95]: Aufgehoben am 25. September 2013.
-[^96]: In der systematischen Sammlung nicht mehr aufgeführt, sondern durch Änderung der entsprechenden Erlasse berücksichtigt.
-[^97]: Abl 1979 741.
-[^98]: GS 7-16.
-[^99]: GS 7-160.
-[^100]: GS 7-203.
-[^101]: GS 16-871.
-[^102]: Abs. 3 in der Fassung vom 25. September 2013.
-[^103]: Abs. 1 in der Fassung vom 23. November 2011.
-[^104]: § 94 wurde vom Bundesrat nicht genehmigt, soweit er die Ausserkraftsetzung des § 92 betrifft.
-[^105]: § 95 neu, Fassung vom 14. Mai 1987. Bisherige §§ 95 und 96 werden zu §§ 96 und 97; ihre Randtitel VIII. und IX. zu IX. und X.
-[^106]: § 95 neu, Fassung vom 14. Mai 1987. Bisherige §§ 95 und 96 werden zu §§ 96 und 97; ihre Randtitel VIII. und IX. zu IX. und X; Abs. 1 Fassung vom 27. Oktober 1999.
-[^107]: § 95 neu, Fassung vom 14. Mai 1987. Bisherige §§ 95 und 96 werden zu §§ 96 und 97; ihre Randtitel VIII. und IX. zu IX. und X; Überschrift, Abs. 1 und 3 in der Fassung vom 17. Dezember 2013.
-[^108]: Vom Bundesrat genehmigt am 22. Februar 1979; Änderungen vom 24. Mai 2000 vom Eidg. Justiz- und Polizeidepartement am 11. September 2000 und vom 28. Mai 2003 am 17. Juli 2003.
-[^109]: Am 1. September 1979 in Kraft getreten (Abl 1979 740); Änderungen vom 20. November 1980 am 1. Januar 1981 (GS 17-273), vom 30. November 1983 am 1. Januar 1984 (Abl 1984 90), vom 7. März 1985 am 1. Juli 1985 (GS 17-539), vom 24. April 1985 am 1. Januar 1987 (GS 17-554), vom 14. Mai 1987 am 1. Januar 1988 (Abl 1987 1212), vom 26. Oktober 1994 am 1. Januar 1996 (GS 18-538) bzw. am 1. November 1995 (§ 77, Abl 1995 1525), vom 27. Oktober 1999 am 1. Januar 2000 (Abl 1999 1846), vom 4. Februar 1998 am 1. Juli 2000 (Abl 2000 1002), vom 24. Mai 2000 am 1. Januar 2001 (Abl 2000 1684), vom 28. Mai 2003 am 1. August 2003 (Abl 2003 1284), vom 17. Dezember 2003 am 1. März 2004 (Abl 2004 435), vom 16. Februar 2005 am 1. Juli 2005 (Abl 2005 1675), vom 22. November 2006 am 1. Januar 2007 (Abl 2007 51), vom 28. Juni 2007 am 1. September 2007 (Abl 2007 1569) sowie am 1. September 2008 (Abl 2008 1746), vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508), § 36a Abs. 3 vom 14. September 2011 am 1. November 2011 (Abl 2011 2236), vom 14. November 2011 (mit Ausnahme von § 36a Abs. 3) am 1. Januar 2013 (Abl 2012 2962), vom 23. November 2011 am 1. Januar 2012 (Abl 2012 238), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 25. Oktober 2017 am 1. Februar 2018 (Abl 2018 83) und vom 14. März 2018 am 1. Januar 2019 (Abl 2018 2836) in Kraft getreten.
+[^93]: Neu eingefügt am 18. September 2019.
+[^94]: Überschrift, Abs. 1, 2 und 3 in der Fassung vom 18. September 2019.
+[^95]: Neu eingefügt am 18. September 2019.
+[^96]: Aufgehoben am 25. September 2013.
+[^97]: In der systematischen Sammlung nicht mehr aufgeführt, sondern durch Änderung der entsprechenden Erlasse berücksichtigt.
+[^98]: Abl 1979 741.
+[^99]: GS 7-16.
+[^100]: GS 7-160.
+[^101]: GS 7-203.
+[^102]: GS 16-871.
+[^103]: Abs. 3 in der Fassung vom 25. September 2013.
+[^104]: Abs. 1 in der Fassung vom 23. November 2011.
+[^105]: § 94 wurde vom Bundesrat nicht genehmigt, soweit er die Ausserkraftsetzung des § 92 betrifft.
+[^106]: § 95 neu, Fassung vom 14. Mai 1987. Bisherige §§ 95 und 96 werden zu §§ 96 und 97; ihre Randtitel VIII. und IX. zu IX. und X.
+[^107]: § 95 neu, Fassung vom 14. Mai 1987. Bisherige §§ 95 und 96 werden zu §§ 96 und 97; ihre Randtitel VIII. und IX. zu IX. und X; Abs. 1 Fassung vom 27. Oktober 1999.
+[^108]: § 95 neu, Fassung vom 14. Mai 1987. Bisherige §§ 95 und 96 werden zu §§ 96 und 97; ihre Randtitel VIII. und IX. zu IX. und X; Überschrift, Abs. 1 und 3 in der Fassung vom 17. Dezember 2013.
+[^109]: Vom Bundesrat genehmigt am 22. Februar 1979; Änderungen vom 24. Mai 2000 vom Eidg. Justiz- und Polizeidepartement am 11. September 2000 und vom 28. Mai 2003 am 17. Juli 2003.
+[^110]: Am 1. September 1979 in Kraft getreten (Abl 1979 740); Änderungen vom 20. November 1980 am 1. Januar 1981 (GS 17-273), vom 30. November 1983 am 1. Januar 1984 (Abl 1984 90), vom 7. März 1985 am 1. Juli 1985 (GS 17-539), vom 24. April 1985 am 1. Januar 1987 (GS 17-554), vom 14. Mai 1987 am 1. Januar 1988 (Abl 1987 1212), vom 26. Oktober 1994 am 1. Januar 1996 (GS 18-538) bzw. am 1. November 1995 (§ 77, Abl 1995 1525), vom 27. Oktober 1999 am 1. Januar 2000 (Abl 1999 1846), vom 4. Februar 1998 am 1. Juli 2000 (Abl 2000 1002), vom 24. Mai 2000 am 1. Januar 2001 (Abl 2000 1684), vom 28. Mai 2003 am 1. August 2003 (Abl 2003 1284), vom 17. Dezember 2003 am 1. März 2004 (Abl 2004 435), vom 16. Februar 2005 am 1. Juli 2005 (Abl 2005 1675), vom 22. November 2006 am 1. Januar 2007 (Abl 2007 51), vom 28. Juni 2007 am 1. September 2007 (Abl 2007 1569) sowie am 1. September 2008 (Abl 2008 1746), vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508), § 36a Abs. 3 vom 14. September 2011 am 1. November 2011 (Abl 2011 2236), vom 14. November 2011 (mit Ausnahme von § 36a Abs. 3) am 1. Januar 2013 (Abl 2012 2962), vom 23. November 2011 am 1. Januar 2012 (Abl 2012 238), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 25. Oktober 2017 am 1. Februar 2018 (Abl 2018 83), vom 14. März 2018 am 1. Januar 2019 (Abl 2018 2836) und vom 18. September 2019 am 1. Juni 2020 (Abl 2020 1252) in Kraft getreten.
