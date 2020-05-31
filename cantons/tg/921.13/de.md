@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "921.13"
 title: "Verordnung des Regierungsrates betreffend die rechtliche Stellung und die Aufgaben der Revierförsterinnen und Revierförster"
 lang: "de"
-version: "2013-11-02"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/921.13/versions/1396/show_as_json"
+version: "2020-06-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/921.13/versions/2310/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18557"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung des Regierungsrates betreffend die rechtliche Stellung und die Aufgaben der Revierförsterinnen und Revierförster
 
-vom 29.10.2013 (Stand 02.11.2013)
+vom 29.10.2013 (Stand 01.06.2020)
 
 # 1. Rechtliche Stellung, Anstellung und Besoldung
 
@@ -35,17 +35,32 @@ vom 29.10.2013 (Stand 02.11.2013)
 
 <sup>1</sup> Die Revierförsterinnen oder Revierförster werden von der Forstrevierkörperschaft angestellt.
 
-<sup>2</sup> Es dürfen nur Inhaberinnen oder Inhaber eines Diploms einer interkantonalen Försterschule oder eines kantonalen Wählbarkeitsausweises angestellt werden.
+<sup>2</sup> Es dürfen nur Inhaberinnen oder Inhaber eines Diploms einer interkantonalen Försterschule oder einer kantonalen Wählbarkeitsbescheinigung angestellt werden. \*
 
-<sup>3</sup> Die Anstellung der Revierförsterinnen oder Revierförster ist gemäss § 6 Absatz 3 der Verordnung zum Waldgesetz (Waldverordnung)[^1] vom Forstamt zu genehmigen.
+<sup>3</sup> Die Anstellung der Revierförsterinnen oder Revierförster ist gemäss § 6 Abs. 3 der Verordnung zum Waldgesetz (Waldverordnung)[^1] vom Forstamt zu genehmigen.
 
 <sup>4</sup> Jede Revierförsterin und jeder Revierförster erhält vom Forstrevier ein Pflichtenheft, in welchem insbesondere der Holzverkauf geregelt wird. Das Pflichtenheft ist dem Forstamt zur Kenntnis zu bringen.
+
+###### § 2a \* Kantonale Wählbarkeit
+
+<sup>1</sup> Das Forstamt entscheidet über die kantonale Wählbarkeit.
+
+<sup>2</sup> Die kantonale Wählbarkeit wird erteilt, wenn die Gesuchstellerin oder der Gesuchsteller die folgenden beruflichen Qualifikationen nachweist:
+
+- 1. Grundausbildung als Forstwartin oder Forstwart EFZ oder andere praktische, fachbezogene Berufserfahrungen, Abschlüsse oder Ausbildungen in vergleichbarem Umfang; und
+- 2. höhere Ausbildung im Bereich Wald.
+
+<sup>3</sup> Personen, die ihre beruflichen Qualifikationen im Ausland erworben haben, haben zusätzlich zu den Voraussetzungen in Abs. 2 ein forstliches Praktikum im Kanton Thurgau zu absolvieren. Es gelten folgende Anforderungen:
+
+- 1. Das Praktikum dauert mindestens drei Monate, bei reduziertem Beschäftigungsgrad entsprechend länger.
+- 2. Das Praktikum ist in einem Forstrevier zu absolvieren, in der Regel jedoch nicht in jenem Revier, in welchem eine Anstellung erfolgen soll.
+- 3. Betreuung und Beurteilung erfolgen durch die Revierförsterin oder den Revierförster und die Kreisforstingenieurin oder den Kreisforstingenieur.
 
 ###### § 3 Anstellungsbedingungen
 
 <sup>1</sup> Für die Anstellung sind die Bestimmungen der Verordnung des Grossen Rats über die Besoldung des Staatspersonals[^2], der Verordnung des Regierungsrates zur Besoldungsverordnung[^3] sowie der Verordnung des Regierungsrates über die Rechtsstellung des Staatspersonals[^4] massgebend, soweit dieses Reglement keine besonderen Vorschriften enthält.
 
-<sup>2</sup> Zur Einreihung in die Besoldungsklassen sind die Reviere nach den Kriterien gemäss § 34 Absatz 2 Waldverordnung[^5] sowie den betrieblichen Aufgaben der Revierförsterinnen oder Revierförster zu bewerten.
+<sup>2</sup> Zur Einreihung in die Besoldungsklassen sind die Reviere nach den Kriterien gemäss § 34 Abs. 2 Waldverordnung sowie den betrieblichen Aufgaben der Revierförsterinnen oder Revierförster zu bewerten.
 
 <sup>3</sup> Kosten für notwendige Räumlichkeiten und Büroauslagen geben Anrecht auf Ersatz durch den Arbeitgeber.
 
@@ -89,7 +104,7 @@ vom 29.10.2013 (Stand 02.11.2013)
 
 ###### § 11 Verantwortlichkeit
 
-<sup>1</sup> Für die Dienstverrichtungen der Revierförsterinnen oder Revierförster im hoheitlichen Aufgabenbereich ist das Verantwortlichkeitsgesetz[^6] massgebend.
+<sup>1</sup> Für die Dienstverrichtungen der Revierförsterinnen oder Revierförster im hoheitlichen Aufgabenbereich ist das Verantwortlichkeitsgesetz[^5] massgebend.
 
 ###### § 12 Allgemeine Dienstpflicht
 
@@ -129,9 +144,9 @@ vom 29.10.2013 (Stand 02.11.2013)
 
 <sup>1</sup> Die Revierförsterinnen oder Revierförster fördern die Zusammenarbeit zwischen Waldeigentümern und Jagdberechtigten.
 
-<sup>2</sup> Sie üben gemäss § 36 des Gesetzes über die Jagd und den Schutz wildlebender Säugetiere und Vögel[^7] die Jagdpolizei aus und wirken gemäss § 30 Absatz 2 bei Wildzählungen mit.
+<sup>2</sup> Sie üben gemäss § 36 des Gesetzes über die Jagd und den Schutz wildlebender Säugetiere und Vögel[^6] die Jagdpolizei aus und wirken gemäss § 30 Abs. 2 bei Wildzählungen mit.
 
-<sup>3</sup> Sie übernehmen Pflichten gemäss der Verordnung des Regierungsrates über die Beitragsleistungen der Gemeinden an die Kosten von Wildschadenverhütungsmassnahmen[^8].
+<sup>3</sup> Sie übernehmen Pflichten gemäss der Verordnung des Regierungsrates über die Beitragsleistungen der Gemeinden an die Kosten von Wildschadenverhütungsmassnahmen[^7].
 
 ###### § 18 Holzschutz
 
@@ -171,7 +186,7 @@ vom 29.10.2013 (Stand 02.11.2013)
 
 <sup>1</sup> In kommunalen Planungsfragen und Vollzugsaufgaben, die den Wald betreffen, stehen die Revierförsterinnen oder Revierförster den Gemeindebehörden mit ihrem Fachwissen zur Verfügung.
 
-## 2.4. Aufgaben im Wald mit gesondert ausgewiesenen Daten im Ausführungsplan gemäss § 24 Absatz 3 der Waldverordnung
+## 2.4. Aufgaben im Wald mit gesondert ausgewiesenen Daten im Ausführungsplan gemäss § 24 Abs. 3 der Waldverordnung
 
 ###### § 24 Mitwirkung bei der forstlichen Planung
 
@@ -187,7 +202,7 @@ vom 29.10.2013 (Stand 02.11.2013)
 
 <sup>1</sup> Die Revierförsterinnen oder Revierförster organisieren Holzschläge und Pflegearbeiten.
 
-## 2.5. Aufgaben im Wald ohne gesondert ausgewiesene Daten im Ausführungsplan gemäss § 24 Absatz 3 der Waldverordnung
+## 2.5. Aufgaben im Wald ohne gesondert ausgewiesene Daten im Ausführungsplan gemäss § 24 Abs. 3 der Waldverordnung
 
 ###### § 27 Beratung, Planung und Organisation von forstlichen Aufgaben
 
@@ -197,7 +212,7 @@ vom 29.10.2013 (Stand 02.11.2013)
 
 - 1. fördern die Zusammenarbeit unter den Waldeigentümern;
 - 2. beraten die Waldeigentümer bei der Bestandesbegründung, bei der Pflege und Nutzung sowie bei Naturschutz-Massnahmen;
-  -  zeichnen die Durchforstungen und die in der waldbaulichen Planung vorgesehenen Verjüngungen gemäss § 25 Absatz 2 des Waldgesetzes an. Bei den übrigen Eingriffen handeln sie in Absprache mit der Kreisforstingenieurin oder dem Kreisforstingenieur;
+  -  zeichnen die Durchforstungen und die in der waldbaulichen Planung vorgesehenen Verjüngungen gemäss § 25 Abs. 2 des Waldgesetzes an. Bei den übrigen Eingriffen handeln sie in Absprache mit der Kreisforstingenieurin oder dem Kreisforstingenieur;
   -  leiten zur waldschonenden Holzerei und zur zweckmässigen Holzsortierung an;
   -  vermitteln und koordinieren Arbeiten, vermitteln Arbeitskräfte, Maschinen und Geräte sowie Forstpflanzen auf Wunsch des Waldeigentümers.
 
@@ -248,7 +263,7 @@ vom 29.10.2013 (Stand 02.11.2013)
 
 ###### § 34 Bestandteil der Försteranstellung
 
-<sup>1</sup> Die §§ 1 bis 27 sind Bestandteil des Anstellungsvertrages für Revierförsterinnen oder Revierförster im Kanton Thurgau.
+<sup>1</sup> § 1 bis § 27 sind Bestandteil des Anstellungsvertrages für Revierförsterinnen oder Revierförster im Kanton Thurgau.
 
 ###### § 35 Aufhebung bisherigen Rechtes
 
@@ -265,12 +280,13 @@ vom 29.10.2013 (Stand 02.11.2013)
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 29.10.2013 | 02.11.2013 | Erstfassung | 44/2013 |
+| § 2 Abs. 2 | 19.05.2020 | 01.06.2020 | geändert | 22/2020 |
+| § 2a | 19.05.2020 | 01.06.2020 | eingefügt | 22/2020 |
 
-[^1]: 921.11
-[^2]: 177.22
-[^3]: 177.223
-[^4]: 177.112
-[^5]: 921.11
-[^6]: 170.3
-[^7]: 922.1
-[^8]: 922.12
+[^1]: RB 921.11
+[^2]: RB 177.22
+[^3]: RB 177.223
+[^4]: RB 177.112
+[^5]: RB 170.3
+[^6]: RB 922.1
+[^7]: RB 922.12. Heute: § 44 Abs. 3 und § 51 Abs. 4 der Verordnung zum Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel (JGRV; RB 922.11)
