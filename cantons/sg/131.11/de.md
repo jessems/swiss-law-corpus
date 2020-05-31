@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "131.11"
 title: "Geschäftsreglement des Kantonsrates"
 lang: "de"
-version: "2019-09-18"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/131.11/versions/2795/show_as_json"
+version: "2020-06-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/131.11/versions/3108/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15413"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Geschäftsreglement des Kantonsrates\*
 
 (GeschKR)
 
-vom 24.10.1979 (Stand 18.09.2019)
+vom 24.10.1979 (Stand 01.06.2020)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -95,7 +95,8 @@ als Reglement:[^7]
 - d) legt das Reglement aus und überwacht dessen Anwendung;
 - e) unterbreitet dem Kantonsrat auf Mitte der vierjährigen Amtsdauer einen Bericht über die Tätigkeit des Parlamentes und schlägt gegebenenfalls Verbesserungen von Organisation und Verfahren vor;
 - f) bereitet Reglementsänderungen und Beschlüsse vor, welche die Geschäftsordnung des Kantonsrates betreffen;
-- g)\* bereitet den Abschnitt «Kantonsrat» des Budgets vor und überwacht diese Ausgaben;
+- g)\* erstellt die Abschnitte «Kantonsrat» und «Parlamentsdienste» des Budgets;
+- g<sup>bis</sup>)\* überwacht die Verwendung der Kredite, soweit es diese Aufgabe nicht der Leiterin oder dem Leiter der Parlamentsdienste überträgt;
 - h)\* vereinbart mit dem Staatssekretär die unterstützenden Leistungen der Staatskanzlei im Aufgabenbereich der Parlamentsdienste.
 
 <sup>2</sup> Entscheide des Präsidiums können an den Kantonsrat weitergezogen werden.
@@ -112,7 +113,7 @@ als Reglement:[^7]
 
 <sup>2</sup> Er vertritt den Kantonsrat nach aussen, wacht über dessen Rechte sowie über die Befolgung des Reglementes und sorgt für Ruhe und Ordnung im Sitzungssaal.
 
-<sup>3</sup> Er unterzeichnet zusammen mit dem Staatssekretär im Namen des Kantonsrates.
+<sup>3</sup> Er unterzeichnet zusammen mit der Leiterin oder dem Leiter der Parlamentsdienste im Namen des Kantonsrates.\*
 
 <sup>4</sup> Er kann anstelle des Präsidiums dringliche Ersatzwahlen in Kommissionen treffen.
 
@@ -480,9 +481,9 @@ als Reglement:[^7]
 
 <sup>1</sup> …\*
 
-<sup>2</sup> Der Staatssekretär nimmt an den Sitzungen des Kantonsrates teil, steht dem Präsidenten in der Amtsführung zur Seite und hat das Recht, sich in Angelegenheiten der Staatskanzlei an der Diskussion zu beteiligen.[^12]\*
+<sup>2</sup> Der Staatssekretär nimmt an den Sitzungen des Kantonsrates teil und hat das Recht, sich in Angelegenheiten der Staatskanzlei an der Diskussion zu beteiligen.\*
 
-<sup>3</sup> Er hat im Präsidium beratende Stimme.
+<sup>3</sup> Er hat im Präsidium beratende Stimme, soweit der Geschäftskreis der Staatskanzlei oder die Zusammenarbeit zwischen Regierung und Kantonsrat betroffen sind.\*
 
 ###### Art. 44\* b) Pflichteid
 
@@ -492,13 +493,14 @@ als Reglement:[^7]
 
 ###### Art. 45<sup>bis</sup>\* Leiterin oder Leiter der Parlamentsdienste
 
-<sup>1</sup> Die Leiterin oder der Leiter der Parlamentsdienste führt unter Aufsicht des Präsidiums und nach dessen Weisungen die Parlamentsdienste. Sie oder er ist dem Präsidenten unterstellt.
+<sup>1</sup> Die Leiterin oder der Leiter der Parlamentsdienste führt unter Aufsicht des Präsidiums und nach dessen Weisungen die Parlamentsdienste. Sie oder er ist dem Präsidenten unterstellt und hat die Stellung einer Generalsekretärin oder eines Generalsekretärs.\*
 
 <sup>2</sup> Die Leiterin oder der Leiter der Parlamentsdienste:
 
-- a) steht dem Kantonsrat unmittelbar zur Verfügung;
-- b) ist für die Protokollführung im Kantonsrat verantwortlich;
-- c) führt Geschäfte und Protokoll des Präsidiums.
+- a)\* steht dem Kantonsrat und dem Präsidium unmittelbar zur Verfügung;
+- a<sup>bis</sup>)\* steht dem Präsidenten in der Amtsführung zur Seite;
+- b)\* sorgt für die Protokollführung im Kantonsrat und im Präsidium;
+- c)\* führt die Geschäfte des Präsidiums und nimmt an den Sitzungen mit beratender Stimme teil.
 
 <sup>3</sup> Das Präsidium regelt die Stellvertretung.
 
@@ -637,7 +639,7 @@ als Reglement:[^7]
 
 <sup>2</sup> Nicht bekannt gegeben werden dürfen:\*
 
-- a) dem Amtsgeheimnis[^13] unterstehende Gegenstände der Kommissionsberatungen;
+- a) dem Amtsgeheimnis[^12] unterstehende Gegenstände der Kommissionsberatungen;
 - b) die Urheber einzelner Meinungsäusserungen.
 
 ## (2.3.) 3. Anträge und Berichte an den Kantonsrat\*
@@ -1239,7 +1241,7 @@ als Reglement:[^7]
 
 <sup>2</sup> Das Präsidium kann Richtlinien erlassen.
 
-<sup>3</sup> Vorbehalten bleiben die Bestimmungen über die Abstimmung ohne elektronische Abstimmungsanlage.[^14]
+<sup>3</sup> Vorbehalten bleiben die Bestimmungen über die Abstimmung ohne elektronische Abstimmungsanlage.[^13]
 
 ###### Art. 133<sup>ter</sup>\* Bekanntgabe des Ergebnisses a) Anzeige
 
@@ -1346,7 +1348,7 @@ als Reglement:[^7]
 
 ###### Art. 144\* Kurzprotokoll
 
-<sup>1</sup> Die Parlamentsdienste veröffentlichen nach Sessionsschluss im Amtsblatt[^15] ein Kurzprotokoll über die Verhandlungen des Kantonsrates.\*
+<sup>1</sup> Die Parlamentsdienste veröffentlichen nach Sessionsschluss im Amtsblatt[^14] ein Kurzprotokoll über die Verhandlungen des Kantonsrates.\*
 
 <sup>2</sup> Für Beschlüsse, die nicht in der Gesetzessammlung veröffentlicht werden, ist das Kurzprotokoll massgebend.
 
@@ -1398,37 +1400,41 @@ als Reglement:[^7]
 
 ## (4.1.) 1. Mitglieder des Kantonsrates\*
 
+###### Art. 149<sup>ter</sup>\* Grundentschädigung
+
+<sup>1</sup> Die Mitglieder des Kantonsrates erhalten eine Grundentschädigung je Jahr.
+
+<sup>2</sup> Bei unterjährigem Eintritt in den Rat oder unterjährigem Austritt aus dem Rat wird die Grundentschädigung anteilmässig ausgerichtet.
+
 ###### Art. 150\* Sitzungen
 
-<sup>1</sup> Die Mitglieder des Kantonsrates erhalten für jede Sitzung des Kantonsrates und seiner Kommissionen, an der sie teilnehmen, ein Taggeld.
+<sup>1</sup> Die Mitglieder des Kantonsrates erhalten für jede Sitzung des Kantonsrates, des Präsidiums und der Kommissionen, an der sie teilnehmen, ein Taggeld.\*
 
-<sup>2</sup> Wer am gleichen Tag an zwei Sitzungen teilnimmt, erhält ein erhöhtes Taggeld, wenn jede Sitzung mindestens zwei Stunden dauert.
+<sup>2</sup> Wer am gleichen Tag an wenigstens zwei Sitzungen von jeweils zwei Stunden Dauer oder mehr teilnimmt, erhält ein erhöhtes Taggeld.\*
 
-<sup>3</sup> Wer wenigstens an der Hälfte der Sitzung teilnimmt, erhält ein halbes Taggeld.
+<sup>3</sup> …\*
 
-<sup>4</sup> Mitglieder, die ausserhalb des Sitzungsorts wohnen, erhalten je Sitzungstag einen Entfernungszuschlag je Strassenkilometer der Hin- und der Rückfahrt von und zu ihrem Wohnort.
+<sup>4</sup> Mitglieder, die ausserhalb des Sitzungsorts wohnen, erhalten je Sitzungstag einen Entfernungszuschlag je Strassenkilometer der Hin- und der Rückfahrt von und zu ihrem Wohnort. Findet die Sitzung ausserhalb des Kantons St.Gallen statt, wird anstelle des Entfernungszuschlags eine Fahrtentschädigung in Höhe der Fahrtkosten erster Klasse mit dem öffentlichen Verkehr vom Wohnort zum Sitzungsort und zurück ausgerichtet.\*
 
-###### Art. 150<sup>bis</sup>\* Infrastruktur
+###### Art. 150<sup>bis</sup>\* …
 
-<sup>1</sup> Die Mitglieder des Kantonsrates erhalten einen Infrastrukturbeitrag je Jahr.
+###### Art. 151\* Besondere Aufträge und Anlässe\*
 
-###### Art. 151\* Besondere Aufträge
+<sup>1</sup> Mitglieder des Kantonsrates, die im Auftrag des Präsidiums oder einer Kommission Besichtigungen, Befragungen und Besprechungen durchführen, erhalten Taggeld und Entfernungszuschlag oder Fahrtentschädigung wie für Sitzungen.\*
 
-<sup>1</sup> Kommissionsmitglieder, die im Auftrag der Kommission Besichtigungen und Besprechungen durchführen, erhalten Taggeld und Entfernungszuschlag wie für Sitzungen.
-
-<sup>2</sup> Mitglieder des Präsidiums, die den Kantonsrat an einem Anlass vertreten, erhalten Taggeld und Entfernungszuschlag.
+<sup>2</sup> Mitglieder des Präsidiums, die keine Funktions- oder Aufwandentschädigung erhalten, erhalten Taggeld und Entfernungszuschlag oder Fahrtentschädigung, wenn sie den Kantonsrat an einem Anlass vertreten.\*
 
 ###### Art. 152\* Kontrolle
 
 <sup>1</sup> Die Entschädigungen für Sitzungen des Kantonsrates werden aufgrund der Anwesenheitskontrolle ausgerichtet.
 
-<sup>2</sup> Die Entschädigungen für Kommissionssitzungen und für besondere Aufträge werden aufgrund der vom Kommissionspräsidenten, von der Geschäftsführerin oder vom Geschäftsführer oder von den Parlamentsdiensten geprüften Listen ausgerichtet.\*
+<sup>2</sup> Die weiteren Entschädigungen werden aufgrund der vom Kommissionspräsidenten, von der Geschäftsführerin oder vom Geschäftsführer oder von den Parlamentsdiensten geprüften Listen ausgerichtet.\*
 
 ###### Art. 153 Verpflegung und Unterkunft
 
-<sup>1</sup> Dauert eine Kommissionssitzung mindestens drei Stunden, so gehen die Kosten der gemeinsamen Verpflegung zulasten des Staates.
+<sup>1</sup> Dauert eine Kommissionssitzung wenigstens drei Stunden, gehen die Kosten der gemeinsamen Verpflegung zulasten des Staates.\*
 
-<sup>2</sup> Bei mehrtägigen Kommissionssitzungen trägt der Staat auch die Kosten der gemeinsam bestellten Unterkunft. In diesem Fall wird der Entfernungszuschlag nur einmal ausgerichtet.
+<sup>2</sup> Bei mehrtägigen Kommissionssitzungen trägt der Staat auch die Kosten der gemeinsam bestellten Unterkunft. In diesem Fall wird der Entfernungszuschlag oder die Fahrtentschädigung nur einmal ausgerichtet.\*
 
 ###### Art. 154\* Härtefälle
 
@@ -1440,7 +1446,7 @@ als Reglement:[^7]
 
 <sup>1</sup> Die Mitglieder des Kantonsrates werden für ihre Tätigkeit in Vertretungen entschädigt.
 
-<sup>2</sup> Die Entschädigung richtet sich nach den Bestimmungen dieses Reglementes über die Entschädigung der Mitglieder des Kantonsrates.
+<sup>2</sup> Die Entschädigung richtet sich nach den Bestimmungen von Art. 150 dieses Reglementes.\*
 
 ## (4.2.) 2. Präsidenten und Berichterstatter
 
@@ -1450,7 +1456,7 @@ als Reglement:[^7]
 
 ###### Art. 156\* Funktionsentschädigung
 
-<sup>1</sup> Präsident und Vizepräsident des Kantonsrates erhalten eine Repräsentationsentschädigung je Amtsjahr.
+<sup>1</sup> Präsident und Vizepräsident des Kantonsrates erhalten eine Aufwandentschädigung je Amtsjahr.\*
 
 <sup>2</sup> Die Präsidenten der ständigen Kommissionen erhalten eine Aufwandentschädigung je Jahr.
 
@@ -1485,15 +1491,17 @@ als Reglement:[^7]
 
 ###### Art. 158<sup>ter</sup>\* c) Berechnung
 
-<sup>1</sup> Für die ausserhalb der Sitzungstage des Kantonsrates stattfindende vorbereitende Fraktionssitzung erhalten die teilnehmenden Mitglieder des Kantonsrates Taggeld und Entfernungszuschlag wie für die Sitzungen des Kantonsrates.
+<sup>1</sup> Für die ausserhalb der Sitzungstage des Kantonsrates stattfindende vorbereitende Fraktionssitzung erhalten die teilnehmenden Mitglieder des Kantonsrates Taggeld und Entfernungszuschlag oder Fahrtentschädigung wie für die Sitzungen des Kantonsrates.\*
 
-<sup>2</sup> Für die an einem Sitzungstag des Kantonsrates stattfindende vorbereitende Fraktionssitzung erhalten die teilnehmenden Mitglieder des Kantonsrates das erhöhte Taggeld für zwei Sitzungen am gleichen Tag, wenn die vorbereitende Sitzung wenigstens eine Stunde dauert.
+<sup>2</sup> Für die an einem Sitzungstag des Kantonsrates stattfindende vorbereitende Fraktionssitzung und die Sitzung des Kantonsrates erhalten die teilnehmenden Mitglieder des Kantonsrates das erhöhte Taggeld für zwei Sitzungen am gleichen Tag, wenn die vorbereitende Sitzung wenigstens zwei Stunden dauert.\*
 
-<sup>3</sup> Für die Fort- und Weiterbildung der Fraktion erhalten die teilnehmenden Mitglieder des Kantonsrates Taggeld und Entfernungszuschlag wie für die Sitzungen des Kantonsrates.
+<sup>3</sup> Für die Fort- und Weiterbildung der Fraktion erhalten die teilnehmenden Mitglieder des Kantonsrates Taggeld und Entfernungszuschlag oder Fahrtentschädigung wie für die Sitzungen des Kantonsrates.\*
+
+<sup>4</sup> Für die ausserhalb der Sitzungstage des Kantonsrates stattfindende vorbereitende Fraktionsvorstandssitzung erhalten die teilnehmenden Mitglieder des Kantonsrates Taggeld und Entfernungszuschlag oder Fahrtentschädigung wie für die Sitzungen des Kantonsrates, sofern nicht am gleichen Tag eine Fraktionssitzung stattfindet.\*
 
 ### (4.3.2.) b) übrige Fraktionstätigkeit
 
-###### Art. 159 Fraktionsvergütung[^16]
+###### Art. 159 Fraktionsvergütung[^15]
 
 <sup>1</sup> Die Fraktion erhält vom Staat eine jährliche Vergütung für die Vorbereitung der Ratsgeschäfte.
 
@@ -1511,7 +1519,7 @@ als Reglement:[^7]
 
 ###### Art. 162 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Das Reglement des Grossen Rates vom 5. Mai 1953[^17] wird aufgehoben.
+<sup>1</sup> Das Reglement des Grossen Rates vom 5. Mai 1953[^16] wird aufgehoben.
 
 ###### Art. 163 Vollzugsbeginn
 
@@ -1544,10 +1552,13 @@ nGS 14–85
 | Art. 7, Abs. 1, c<sup>quinquies</sup>) | eingefügt | 2019-064 | 18.09.2019 | 18.09.2019 |
 | Art. 7, Abs. 1, g) | geändert | 2016-036 | 03.06.2015 | 01.06.2016 |
 | Art. 7, Abs. 1, g) | geändert | 2016-054 | 26.04.2016 | 01.06.2016 |
+| Art. 7, Abs. 1, g) | geändert | 2020-040 | 20.05.2020 | 01.06.2020 |
+| Art. 7, Abs. 1, g<sup>bis</sup>) | eingefügt | 2020-040 | 20.05.2020 | 01.06.2020 |
 | Art. 7, Abs. 1, h) | eingefügt | 2016-036 | 03.06.2015 | 01.06.2016 |
 | Art. 7, Abs. 4 | eingefügt | 2016-054 | 26.04.2016 | 01.06.2016 |
 | Art. 7, Abs. 5 | eingefügt | 2019-064 | 18.09.2019 | 18.09.2019 |
 | Art. 8 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
+| Art. 8, Abs. 3 | geändert | 2020-040 | 20.05.2020 | 01.06.2020 |
 | Art. 10 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 11 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 12 | geändert | 43–82 | 16.04.2008 | *keine Angabe* |
@@ -1655,10 +1666,17 @@ nGS 14–85
 | Art. 43 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 43, Abs. 1 | aufgehoben | 2016-036 | 03.06.2015 | 01.06.2016 |
 | Art. 43, Abs. 2 | geändert | 2016-036 | 03.06.2015 | 01.06.2016 |
+| Art. 43, Abs. 2 | geändert | 2020-040 | 20.05.2020 | 01.06.2020 |
+| Art. 43, Abs. 3 | geändert | 2020-040 | 20.05.2020 | 01.06.2020 |
 | Art. 44 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 45 | geändert | 45–83 | 22.09.2010 | *keine Angabe* |
 | Art. 45 | aufgehoben | 2016-036 | 03.06.2015 | 01.06.2016 |
 | Art. 45<sup>bis</sup> | eingefügt | 2016-036 | 03.06.2015 | 01.06.2016 |
+| Art. 45<sup>bis</sup>, Abs. 1 | geändert | 2020-040 | 20.05.2020 | 01.06.2020 |
+| Art. 45<sup>bis</sup>, Abs. 2, a) | geändert | 2020-040 | 20.05.2020 | 01.06.2020 |
+| Art. 45<sup>bis</sup>, Abs. 2, a<sup>bis</sup>) | eingefügt | 2020-040 | 20.05.2020 | 01.06.2020 |
+| Art. 45<sup>bis</sup>, Abs. 2, b) | geändert | 2020-040 | 20.05.2020 | 01.06.2020 |
+| Art. 45<sup>bis</sup>, Abs. 2, c) | geändert | 2020-040 | 20.05.2020 | 01.06.2020 |
 | Art. 45<sup>ter</sup> | eingefügt | 2016-036 | 03.06.2015 | 01.06.2016 |
 | Art. 46 | geändert | 43–82 | 16.04.2008 | *keine Angabe* |
 | Art. 46 | aufgehoben | 2016-036 | 03.06.2015 | 01.06.2016 |
@@ -1880,19 +1898,37 @@ nGS 14–85
 | Art. 149<sup>bis</sup> | Artikeltitel geändert | 2015-002 | 26.11.2014 | 26.11.2014 |
 | Art. 149<sup>bis</sup>, Abs. 1 | geändert | 2015-002 | 26.11.2014 | 26.11.2014 |
 | Gliederungstitel 4.1. | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
+| Art. 149<sup>ter</sup> | eingefügt | 2020-038 | 19.02.2020 | 01.06.2020 |
 | Art. 150 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
+| Art. 150, Abs. 1 | geändert | 2020-038 | 19.02.2020 | 01.06.2020 |
+| Art. 150, Abs. 2 | geändert | 2020-038 | 19.02.2020 | 01.06.2020 |
+| Art. 150, Abs. 3 | aufgehoben | 2020-038 | 19.02.2020 | 01.06.2020 |
+| Art. 150, Abs. 4 | geändert | 2020-038 | 19.02.2020 | 01.06.2020 |
 | Art. 150<sup>bis</sup> | geändert | 41–65 | 26.09.2006 | *keine Angabe* |
+| Art. 150<sup>bis</sup> | aufgehoben | 2020-038 | 19.02.2020 | 01.06.2020 |
 | Art. 151 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
+| Art. 151 | Artikeltitel geändert | 2020-038 | 19.02.2020 | 01.06.2020 |
+| Art. 151, Abs. 1 | geändert | 2020-038 | 19.02.2020 | 01.06.2020 |
+| Art. 151, Abs. 2 | geändert | 2020-038 | 19.02.2020 | 01.06.2020 |
 | Art. 152 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 152, Abs. 2 | geändert | 2016-036 | 03.06.2015 | 01.06.2016 |
 | Art. 152, Abs. 2 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 152, Abs. 2 | geändert | 2020-038 | 19.02.2020 | 01.06.2020 |
+| Art. 153, Abs. 1 | geändert | 2020-038 | 19.02.2020 | 01.06.2020 |
+| Art. 153, Abs. 2 | geändert | 2020-038 | 19.02.2020 | 01.06.2020 |
 | Art. 154 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 154<sup>bis</sup> | geändert | 39–98 | 21.09.2004 | *keine Angabe* |
+| Art. 154<sup>bis</sup>, Abs. 2 | geändert | 2020-038 | 19.02.2020 | 01.06.2020 |
 | Art. 155 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 156 | geändert | 41–65 | 26.09.2006 | *keine Angabe* |
+| Art. 156, Abs. 1 | geändert | 2020-038 | 19.02.2020 | 01.06.2020 |
 | Art. 158 | geändert | 41–65 | 26.09.2006 | *keine Angabe* |
 | Art. 158<sup>bis</sup> | geändert | 41–65 | 26.09.2006 | *keine Angabe* |
 | Art. 158<sup>ter</sup> | eingefügt | 41–65 | 26.09.2006 | *keine Angabe* |
+| Art. 158<sup>ter</sup>, Abs. 1 | geändert | 2020-038 | 19.02.2020 | 01.06.2020 |
+| Art. 158<sup>ter</sup>, Abs. 2 | geändert | 2020-038 | 19.02.2020 | 01.06.2020 |
+| Art. 158<sup>ter</sup>, Abs. 3 | geändert | 2020-038 | 19.02.2020 | 01.06.2020 |
+| Art. 158<sup>ter</sup>, Abs. 4 | eingefügt | 2020-038 | 19.02.2020 | 01.06.2020 |
 | Art. 160 | geändert | 37–76 | 26.09.2002 | *keine Angabe* |
 | Art. 161 | aufgehoben | 22–1 | 27.11.1986 | *keine Angabe* |
 | Art. 164 | eingefügt | 2016-054 | 26.04.2016 | 01.06.2016 |
@@ -2270,6 +2306,34 @@ nGS 14–85
 | 18.09.2019 | 18.09.2019 | Art. 141, Abs. 1 | geändert | 2019-064 |
 | 18.09.2019 | 18.09.2019 | Art. 141, Abs. 3 | geändert | 2019-064 |
 | 18.09.2019 | 18.09.2019 | Art. 152, Abs. 2 | geändert | 2019-064 |
+| 19.02.2020 | 01.06.2020 | Art. 149<sup>ter</sup> | eingefügt | 2020-038 |
+| 19.02.2020 | 01.06.2020 | Art. 150, Abs. 1 | geändert | 2020-038 |
+| 19.02.2020 | 01.06.2020 | Art. 150, Abs. 2 | geändert | 2020-038 |
+| 19.02.2020 | 01.06.2020 | Art. 150, Abs. 3 | aufgehoben | 2020-038 |
+| 19.02.2020 | 01.06.2020 | Art. 150, Abs. 4 | geändert | 2020-038 |
+| 19.02.2020 | 01.06.2020 | Art. 150<sup>bis</sup> | aufgehoben | 2020-038 |
+| 19.02.2020 | 01.06.2020 | Art. 151 | Artikeltitel geändert | 2020-038 |
+| 19.02.2020 | 01.06.2020 | Art. 151, Abs. 1 | geändert | 2020-038 |
+| 19.02.2020 | 01.06.2020 | Art. 151, Abs. 2 | geändert | 2020-038 |
+| 19.02.2020 | 01.06.2020 | Art. 152, Abs. 2 | geändert | 2020-038 |
+| 19.02.2020 | 01.06.2020 | Art. 153, Abs. 1 | geändert | 2020-038 |
+| 19.02.2020 | 01.06.2020 | Art. 153, Abs. 2 | geändert | 2020-038 |
+| 19.02.2020 | 01.06.2020 | Art. 154<sup>bis</sup>, Abs. 2 | geändert | 2020-038 |
+| 19.02.2020 | 01.06.2020 | Art. 156, Abs. 1 | geändert | 2020-038 |
+| 19.02.2020 | 01.06.2020 | Art. 158<sup>ter</sup>, Abs. 1 | geändert | 2020-038 |
+| 19.02.2020 | 01.06.2020 | Art. 158<sup>ter</sup>, Abs. 2 | geändert | 2020-038 |
+| 19.02.2020 | 01.06.2020 | Art. 158<sup>ter</sup>, Abs. 3 | geändert | 2020-038 |
+| 19.02.2020 | 01.06.2020 | Art. 158<sup>ter</sup>, Abs. 4 | eingefügt | 2020-038 |
+| 20.05.2020 | 01.06.2020 | Art. 7, Abs. 1, g) | geändert | 2020-040 |
+| 20.05.2020 | 01.06.2020 | Art. 7, Abs. 1, g<sup>bis</sup>) | eingefügt | 2020-040 |
+| 20.05.2020 | 01.06.2020 | Art. 8, Abs. 3 | geändert | 2020-040 |
+| 20.05.2020 | 01.06.2020 | Art. 43, Abs. 2 | geändert | 2020-040 |
+| 20.05.2020 | 01.06.2020 | Art. 43, Abs. 3 | geändert | 2020-040 |
+| 20.05.2020 | 01.06.2020 | Art. 45<sup>bis</sup>, Abs. 1 | geändert | 2020-040 |
+| 20.05.2020 | 01.06.2020 | Art. 45<sup>bis</sup>, Abs. 2, a) | geändert | 2020-040 |
+| 20.05.2020 | 01.06.2020 | Art. 45<sup>bis</sup>, Abs. 2, a<sup>bis</sup>) | eingefügt | 2020-040 |
+| 20.05.2020 | 01.06.2020 | Art. 45<sup>bis</sup>, Abs. 2, b) | geändert | 2020-040 |
+| 20.05.2020 | 01.06.2020 | Art. 45<sup>bis</sup>, Abs. 2, c) | geändert | 2020-040 |
 
 [^1]: Nunmehr als Präsidium bezeichnet.
 [^2]: Vgl. Schriftenreihe «Der Kanton St.Gallen heute und morgen» Nr. 6: «Parlamentsreform?», Staatskanzlei St.Gallen 1977.
@@ -2282,9 +2346,8 @@ nGS 14–85
 [^9]: Art. 68 f. StVG, sGS 140.1; Art. 320 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937, SR 311.0.
 [^10]: Siehe auch Art. 12 Abs. 2 Bst. a DG, sGS 161.3; Art. 23 Abs. 2 EG-StPO; Art. 10 Abs. 2 VG, sGS 161.1.
 [^11]: Art. 61 KV.
-[^12]: Art. 8 Abs. 3 dieses Erlasses.
-[^13]: Art. 320 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937, SR 311.0.
-[^14]: Siehe Art. 133<sup>quinquies</sup> ff. dieses Erlasses.
-[^15]: Art. 7 GGA, sGS 0.1.
-[^16]: Siehe Ziff. 2 des KRB über die Entschädigung der Mitglieder und der Fraktionen des Kantonsrates, sGS 131.12.
-[^17]: nGS 11–11 (sGS 131.11).
+[^12]: Art. 320 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937, SR 311.0.
+[^13]: Siehe Art. 133<sup>quinquies</sup> ff. dieses Erlasses.
+[^14]: Art. 7 GGA, sGS 0.1.
+[^15]: Siehe Ziff. 2 des KRB über die Entschädigung der Mitglieder und der Fraktionen des Kantonsrates, sGS 131.12.
+[^16]: nGS 11–11 (sGS 131.11).
