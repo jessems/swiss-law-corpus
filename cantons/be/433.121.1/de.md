@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "433.121.1"
 title: "Mittelschuldirektionsverordnung"
 lang: "de"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/131857/de"
+version: "2020-06-01"
+source: "https://www.lexfind.ch/tolv/189202/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23441"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 433.121.1
 
 Mittelschuldirektionsverordnung (MiSDV)
-vom 16.06.2017 (Stand 01.08.2019)
+vom 16.06.2017 (Stand 01.06.2020)
 
 Die Erziehungsdirektion des Kantons Bern,
 gestützt auf Artikel 88 Absatz 1 der Mittelschulverordnung vom 7. November
@@ -2628,21 +2628,51 @@ Kalkulationsschema einzureichen.
 Bei Internaten müssen die direkten Kosten (ohne Mietwert) gedeckt sein.
 
 6.2 Entschädigungen und Spesen
+Art. 135a * Entschädigungen und Spesen für die Prüfungen im Frühling und
+Sommer 2020
+1
+Die Bestimmungen über die Entschädigungen und Spesen gemäss Artikel
+136 bis 140 gelten auch für die Prüfungen im Frühling und Sommer 2020, allerdings mit folgenden Präzisierungen und Vorbehalten:
+a
+b
+c
+
+als Anzahl der zu Prüfenden gemäss Artikel 136 Absatz 4 gilt die Anzahl
+aller zu Prüfenden, unabhängig von den tatsächlich durchgeführten Prüfungen,
+als Prüfungen gemäss Artikel 137 gelten die tatsächlich durchgeführten
+Prüfungen,
+die Mindestentschädigung gemäss Artikel 137 Absatz 1 gilt nicht,
+
+53
+
+433.121.1
+
+d
+
+die Mindestentschädigungen gemäss Artikel 137 Absatz 2 werden ausgerichtet, wenn mindestens eine Prüfung tatsächlich durchgeführt wird.
+2
+Zusätzlich zu den allfälligen Entschädigungen gemäss Absatz 1 werden den
+von der Prüfungskommission eingesetzten Expertinnen und Experten folgende
+Entschädigungen für die Vorbereitungsarbeiten im Hinblick auf die nicht durchgeführten schriftlichen Prüfungen ausgerichtet:
+a
+b
+c
+
+112 Franken pro begutachtete Prüfungsserie für zweistündige Prüfungen,
+160 Franken pro begutachtete Prüfungsserie für dreistündige Prüfungen,
+208 Franken pro begutachtete Prüfungsserie für vierstündige Prüfungen.
+3
+Zusätzlich zu den allfälligen Entschädigungen gemäss Absatz 1 wird den von
+der Prüfungskommission eingesetzten Expertinnen und Experten, die keine
+schriftlichen Prüfungsserien begutachtet haben, eine Entschädigung von 144
+Franken pro Schule ausgerichtet für die Vorbereitungsarbeiten im Hinblick auf
+die nicht durchgeführten mündlichen Prüfungen.
 Art. 136
 Prüfungskommissionen
 1
 Der Präsidentin oder dem Präsidenten der KMK werden die Taggelder und
 Spesen nach der Verordnung vom 2. Juli 1980 über die Taggelder und Reiseentschädigungen der Mitglieder staatlicher Kommissionen 1) sowie pro Jahr
 eine Entschädigung von 3000 Franken für die Betreuung der gymnasialen Maturitätsprüfung sowie von 900 Franken für die Betreuung der Ergänzungsprüfung ausgerichtet.
-
-1)
-
-BSG 152.256
-
-53
-
-433.121.1
-
 2
 
 Der Präsidentin oder dem Präsidenten der KPFMS werden die Taggelder und
@@ -2656,6 +2686,15 @@ Gesundheit bzw. Soziale Arbeit werden die Taggelder und Spesen nach der
 Verordnung über die Taggelder und Reiseentschädigungen der Mitglieder
 staatlicher Kommissionen sowie eine Entschädigung von 2200 Franken pro
 Jahr ausgerichtet.
+
+1)
+
+BSG 152.256
+
+433.121.1
+
+54
+
 4
 
 Den Hauptexpertinnen und Hauptexperten für die weiteren Prüfungsfächer
@@ -2685,11 +2724,6 @@ zweistündige Prüfung, 20 Franken für eine dreistündige Prüfung und 26 Frank
 Die Entschädigung der Expertinnen und Experten beträgt für alle mündlich
 geprüften Fächer pro Kandidatin oder Kandidaten 18 Franken, wobei pro Prüfungshalbtag mindestens der Betrag für sechs Prüfungen ausgerichtet wird.
 Pro Schule wird mindestens die Entschädigung für acht Prüfungen ausgerichtet.
-
-433.121.1
-
-54
-
 3
 
 Die Entschädigung der Expertinnen und Experten für die Korrektur der Fachmaturitätsarbeit und die Teilnahme an der Fachmaturitätsprüfung in den Berufsfeldern Gesundheit oder Soziale Arbeit beträgt pauschal 250 Franken pro Kandidatin oder Kandidaten.
@@ -2702,6 +2736,11 @@ Weitere Entschädigungen
 Für Besprechungen, die von einer Hauptexpertin oder einem Hauptexperten
 einberufen werden, richtet sich die Entschädigung der Expertinnen und Experten nach der Verordnung über die Taggelder und Reiseentschädigungen der
 Mitglieder staatlicher Kommissionen.
+
+55
+
+433.121.1
+
 2
 
 Für von der Prüfungskommission oder der zuständigen Stelle der Erziehungsdirektion angeordnete Evaluationsberichte wird pro Prüfungsserie eine Entschädigung von 300 Franken ausgerichtet.
@@ -2730,11 +2769,6 @@ Gymnasien wird eine Entschädigung von 3000 Franken pro Jahr ausgerichtet.
 
 Der Sekretärin oder dem Sekretär wird eine Entschädigung von 1500 Franken
 pro Jahr ausgerichtet.
-
-55
-
-433.121.1
-
 Art. 142
 Schulkommissionen
 1
@@ -2747,6 +2781,11 @@ Aufnahmen
 1
 Die Aufnahmen in das zweite Jahr des gymnasialen Bildungsgangs im
 deutschsprachigen Kantonsteil für das Schuljahr 2017/18 erfolgen nach bisherigem Recht.
+
+433.121.1
+
+56
+
 Art. 144
 Promotionen
 1
@@ -2769,16 +2808,6 @@ Inkrafttreten
 1
 Diese Direktionsverordnung tritt am 1. August 2017 in Kraft.
 
-1)
-2)
-
-BSG 432.213.11
-BSG 433.121.1
-
-433.121.1
-
-56
-
 T1 Übergangsbestimmungen der Änderung vom 26.06.2019 *
 Art. T1-1 *
 1
@@ -2794,11 +2823,23 @@ des FMS-Bildungsgangs im deutschsprachigen Kantonsteil.
 2
 Die Bestimmung zum Fach Informatik (Art. 50 Abs. 1 Bst. g1) ist wie folgt anwendbar:
 a
+b
+
+1)
+2)
 
 für das erste gymnasiale Ausbildungsjahr im deutschsprachigen Kantonsteil: ab dem 1. August 2019,
-b
 für das zweite gymnasiale Ausbildungsjahr: ab dem 1. August 2020.
+
+BSG 432.213.11
+BSG 433.121.1
+
+57
+
+433.121.1
+
 3
+
 Die Bestimmung zu den basalen fachlichen Studierkompetenzen (Art. 59a) ist
 wie folgt anwendbar:
 a
@@ -2841,16 +2882,6 @@ Letztes Jahr des Bildungsgangs
 
 «Zeugnis ungenügend»
 
-57
-
-433.121.1
-
-Zeitpunkt
-
-Zeugnis genügend
-
-Zeugnis ungenügend
-
 Übrige Jahre des Bildungsgangs ohne vorherige Wiederholung
 
 «Zeugnis genügend, promoviert»
@@ -2870,6 +2901,10 @@ Die Zeugnisbemerkung bei unvollständigem Zeugnis lautet: «Zeugnis unvollständ
 
 Die Bestimmungen zu den Zeugnisbemerkungen bei Bildungsgängen, die
 speziell auf die Bedürfnisse von Erwachsenen ausgerichtet sind, gelten sinngemäss.
+
+433.121.1
+
+58
 
 A2 Anhang 2: Einzelheiten zum Empfehlungsverfahren für den
 Besuch des ersten Jahrs des gymnasialen Bildungsgangs im
@@ -2892,11 +2927,6 @@ Empfehlung mit folgenden Stufen (ohne Zwischenstufen):
 2
 Diese Grundsätze entbinden die Lehrkräfte nicht von der Verpflichtung, im
 Rahmen der Beurteilung den einzelnen Fall sorgfältig zu prüfen und gegebenenfalls zu begründen.
-
-433.121.1
-
-58
-
 Art. A2-2 Empfehlung im Bereich fachliche Kompetenzen *
 1
 Massgebend für die Empfehlung sind die Anforderungen im Hinblick auf den
@@ -2905,6 +2935,11 @@ gymnasialen Unterricht im entsprechenden Fach. Die Empfehlung im jeweiligen Fach
 
 Für Schülerinnen und Schüler, die einen Teil der Volksschule in einer anderen
 Sprache als der Unterrichtssprache absolviert bzw. weniger als drei Jahre Unterricht in der zweiten Landessprache besucht haben, ist dies bei der Beurteilung der fachlichen Kompetenzen in der Erstsprache bzw. der zweiten Landessprache angemessen zu berücksichtigen. *
+
+59
+
+433.121.1
+
 Art. A2-3
 
 Empfehlung im Bereich methodische und personale Kompetenzen *
@@ -2937,11 +2972,6 @@ Die Ermittlung des Antrags stützt sich auf die Einzelempfehlungen in den Bereic
 2
 
 Die Empfehlungen in den vier Fächern bezüglich fachliche Kompetenzen sowie methodische und personale Kompetenzen werden aufsummiert. *
-
-59
-
-433.121.1
-
 3
 
 Für eine Qualifikation zum ersten Jahr des gymnasialen Bildungsgangs muss
@@ -2951,10 +2981,13 @@ A3 Anhang 3: Prüfungsverfahren für die Aufnahme in das erste
 Jahr des gymnasialen Bildungsgangs im deutschsprachigen
 Kantonsteil (Artikel 25)
 Art. A3-1
+1
 
 Prüfungsart, Prüfungsdauer
 
-1
+433.121.1
+
+60
 
 Nr.
 
@@ -3009,6 +3042,20 @@ Note 6 für eine mündliche Aufnahmeprüfung in Französisch *
 a
 b
 
+mindestens 16 Punkte erreicht und
+nicht mehr als zwei Noten unter 4 hat.
+3
+Die Prüfungsnote in Französisch ist *
+a
+
+für Kandidatinnen und Kandidaten, die nicht zur mündlichen Prüfung zugelassen sind, die Note der schriftlichen Prüfung,
+b
+für Kandidatinnen und Kandidaten, die zur mündlichen Prüfung zugelassen sind, das arithmetische Mittel der Noten der schriftlichen und der
+mündlichen Prüfung (0,25 und 0,75 werden aufgerundet).
+4
+Wer mindestens 16 Punkte erreicht und nicht mehr als zwei Noten unter 4
+aufweist, wird in den gymnasialen Bildungsgang aufgenommen. *
+
 1)
 
 2)
@@ -3016,9 +3063,6 @@ b
 3)
 4)
 5)
-
-mindestens 16 Punkte erreicht und
-nicht mehr als zwei Noten unter 4 hat.
 
 Kandidatinnen und Kandidaten mit geringen Deutschkenntnissen (Unterricht in der Erstsprache
 seit dem letzten Schuljahr der Primarstufe oder später) können wählen, ob sie nur in «Texte
@@ -3030,22 +3074,10 @@ Prüfung in einer Dreiergruppe während 15 Minuten; vorbehalten ist Art. A3-2.
 Prüfung von Operieren und Benennen.
 Prüfung von Erforschen und Argumentieren sowie Mathematisieren und Darstellen.
 
+61
+
 433.121.1
-3
 
-60
-
-Die Prüfungsnote in Französisch ist *
-
-a
-
-für Kandidatinnen und Kandidaten, die nicht zur mündlichen Prüfung zugelassen sind, die Note der schriftlichen Prüfung,
-b
-für Kandidatinnen und Kandidaten, die zur mündlichen Prüfung zugelassen sind, das arithmetische Mittel der Noten der schriftlichen und der
-mündlichen Prüfung (0,25 und 0,75 werden aufgerundet).
-4
-Wer mindestens 16 Punkte erreicht und nicht mehr als zwei Noten unter 4
-aufweist, wird in den gymnasialen Bildungsgang aufgenommen. *
 Art. A3-3 Prüfungspensen
 1
 Die Prüfungspensen richten sich nach dem Lehrplan der Volksschule Primarstufe und Sekundarstufe I und orientieren sich an den Anforderungen des Sekundarschulniveaus. Sie werden jährlich publiziert.
@@ -3090,21 +3122,6 @@ Erstsprache (Französisch)2)
 
 15 Min.
 
-1)
-
-Es kann eine Vorbereitungszeit von 15 Minuten vorgesehen werden.
-
-61
-
-433.121.1
-Schriftliche Prüfung
-
-mündlich)
-
-Nr.
-
-Prüfungsfach
-
 2
 
 Zweite Landessprache 60 Min.
@@ -3118,7 +3135,22 @@ Mathematik
 
 15 Min.
 
+1)
+2)
+
+3)
+
 120 Min.
+
+Es kann eine Vorbereitungszeit von 15 Minuten vorgesehen werden.
+Kandidatinnen und Kandidaten mit geringen Französischkenntnissen (Unterricht in der Erstsprache seit dem letzten Schuljahr der Primarstufe oder später) können wählen, ob sie nur in «Texte
+schreiben» geprüft werden sollen, wobei die Beurteilung die Dauer des Unterrichts in der Erstsprache berücksichtigt.
+Kandidatinnen und Kandidaten mit geringen Deutschkenntnissen (Unterricht in der zweiten Landessprache seit dem letzten Schuljahr der Primarstufe oder später) können wählen, ob sie in
+Deutsch oder in Englisch geprüft werden sollen.
+
+433.121.1
+
+62
 
 2
 
@@ -3140,19 +3172,6 @@ den sechs Prüfungsnoten zuzüglich von zwei Punkten bei gesprochener Empfehlung
 Art. A4-4 Prüfungspensen
 1
 Die Prüfungspensen richten sich nach dem «plan d'études pour les écoles secondaires de langue française» und entsprechen den Anforderungen von Niveau A. Sie werden jährlich publiziert.
-2)
-
-3)
-
-Kandidatinnen und Kandidaten mit geringen Französischkenntnissen (Unterricht in der Erstsprache seit dem letzten Schuljahr der Primarstufe oder später) können wählen, ob sie nur in «Texte
-schreiben» geprüft werden sollen, wobei die Beurteilung die Dauer des Unterrichts in der Erstsprache berücksichtigt.
-Kandidatinnen und Kandidaten mit geringen Deutschkenntnissen (Unterricht in der zweiten Landessprache seit dem letzten Schuljahr der Primarstufe oder später) können wählen, ob sie in
-Deutsch oder in Englisch geprüft werden sollen.
-
-433.121.1
-
-62
-
 2
 
 Die Prüfungspensen berücksichtigen, dass die Ziele und Inhalte des Lehrplans für das letzte Schuljahr der Sekundarstufe I zum Zeitpunkt der Aufnahmeprüfung erst zur Hälfte bearbeitet wurden.
@@ -3160,10 +3179,13 @@ Die Prüfungspensen berücksichtigen, dass die Ziele und Inhalte des Lehrplans f
 A5 Anhang 5: Prüfungsverfahren für die Aufnahme in das dritte
 Jahr des gymnasialen Bildungsgangs (Artikel 42)
 Art. A5-1
+1
 
 Prüfungsart, Prüfungsdauer
 
-1
+63
+
+433.121.1
 
 Nr.
 
@@ -3216,6 +3238,13 @@ Die Prüfungspensen richten sich im deutschsprachigen und im französischsprachi
 
 Sie umfassen den Stoff bis und mit des zweiten Jahrs des gymnasialen Bildungsgangs.
 
+A6a Anhang 6a: Prüfungsverfahren für Aufnahme und
+Promotionen im gymnasialen Bildungsgang, der spezifisch auf die
+Bedürfnisse Erwachsener ausgerichtet ist (Artikel 49): Zweites
+Semester
+Art. A6a-1 Prüfungsart, Prüfungsdauer
+1
+
 1)
 2)
 
@@ -3226,16 +3255,9 @@ Kandidatinnen und Kandidaten mit geringen Kenntnissen in der Erstsprache (Unterr
 werden sollen, wobei die Beurteilung die Dauer des Unterrichts in der Erstsprache berücksichtigt.
 Kandidatinnen und Kandidaten mit geringen Kenntnissen in der zweiten Landessprache (Unterricht seit Beginn der Sekundarstufe I oder später) können wählen, ob sie in der zweiten Landes sprache oder in Englisch geprüft werden sollen.
 
-63
-
 433.121.1
 
-A6a Anhang 6a: Prüfungsverfahren für Aufnahme und
-Promotionen im gymnasialen Bildungsgang, der spezifisch auf die
-Bedürfnisse Erwachsener ausgerichtet ist (Artikel 49): Zweites
-Semester
-Art. A6a-1 Prüfungsart, Prüfungsdauer
-1
+64
 
 Nr.
 
@@ -3324,18 +3346,6 @@ Englisch
 
 15 Min.
 
-433.121.1
-
-64
-
-Nr.
-
-Prüfungsfach
-
-Schriftliche Prüfung
-
-Mündliche Prüfung
-
 4
 
 Mathematik
@@ -3359,6 +3369,10 @@ Geographie
 60 Min.
 
 15 Min.
+
+65
+
+433.121.1
 
 2
 
@@ -3405,9 +3419,25 @@ Erstsprache
 
 -
 
-65
+2
+
+Zweite Landessprache (Französisch)2)
+
+1)
+
+2)
+
+15 Min.
+
+Bei Kandidatinnen und Kandidaten mit geringen Deutschkenntnissen (Unterricht in der Erstsprache seit dem letzten Schuljahr der Primarstufe oder später) wird bei der Beurteilung die Dauer
+des Unterrichts in der Erstsprache berücksichtigt.
+Kandidatinnen und Kandidaten mit geringen Französischkenntnissen (Unterricht in der zweiten
+Landessprache seit dem letzten Schuljahr der Primarstufe oder später) können wählen, ob sie
+in Französisch oder in Englisch geprüft werden sollen.
 
 433.121.1
+
+66
 
 Nr.
 
@@ -3416,12 +3446,6 @@ Prüfungsfach
 Schriftliche Prüfung
 
 Mündliche Prüfung
-
-2
-
-Zweite Landessprache (Französisch)1)
-
-15 Min.
 
 3
 
@@ -3466,41 +3490,15 @@ Mündliche Prüfung
 1
 
 Erstsprache
-(Deutsch)2)
+(Deutsch)1)
 
 120 Min.
 
 -
 
-1)
-
-1)
-
-2)
-
-Bei Kandidatinnen und Kandidaten mit geringen Deutschkenntnissen (Unterricht in der Erstsprache seit dem letzten Schuljahr der Primarstufe oder später) wird bei der Beurteilung die Dauer
-des Unterrichts in der Erstsprache berücksichtigt.
-Kandidatinnen und Kandidaten mit geringen Französischkenntnissen (Unterricht in der zweiten
-Landessprache seit dem letzten Schuljahr der Primarstufe oder später) können wählen, ob sie
-in Französisch oder in Englisch geprüft werden sollen.
-Bei Kandidatinnen und Kandidaten mit geringen Deutschkenntnissen (Unterricht in der Erstsprache seit dem letzten Schuljahr der Primarstufe oder später) wird bei der Beurteilung die Dauer
-des Unterrichts in der Erstsprache berücksichtigt.
-
-433.121.1
-
-66
-
-Nr.
-
-Prüfungsfach
-
-Schriftliche Prüfung
-
-Mündliche Prüfung
-
 2
 
-Zweite Landessprache (Französisch)1)
+Zweite Landessprache (Französisch)2)
 
 15 Min.
 
@@ -3519,6 +3517,28 @@ Biologie
 60 Min. *
 
 -
+
+1)
+
+2)
+
+Bei Kandidatinnen und Kandidaten mit geringen Deutschkenntnissen (Unterricht in der Erstsprache seit dem letzten Schuljahr der Primarstufe oder später) wird bei der Beurteilung die Dauer
+des Unterrichts in der Erstsprache berücksichtigt.
+Kandidatinnen und Kandidaten mit geringen Französischkenntnissen (Unterricht in der zweiten
+Landessprache seit dem letzten Schuljahr der Primarstufe oder später) können wählen, ob sie
+in Französisch oder in Englisch geprüft werden sollen.
+
+67
+
+433.121.1
+
+Nr.
+
+Prüfungsfach
+
+Schriftliche Prüfung
+
+Mündliche Prüfung
 
 5
 
@@ -3548,40 +3568,16 @@ Schriftliche Prüfung
 
 1
 
-Erstsprache (Französisch)2)
+Erstsprache (Französisch)1)
 
 90 Min.
 
 2
 
 Zweite Landessprache
-(Deutsch)3)
+(Deutsch)2)
 
 60 Min.
-
-1)
-
-2)
-
-3)
-
-Kandidatinnen und Kandidaten mit geringen Französischkenntnissen (Unterricht in der zweiten
-Landessprache seit dem letzten Schuljahr der Primarstufe oder später) können wählen, ob sie
-in Französisch oder in Englisch geprüft werden sollen.
-Kandidatinnen und Kandidaten mit geringen Französischkenntnissen (Unterricht in der Erstsprache seit dem letzten Schuljahr der Primarstufe oder später) können wählen, ob sie nur in «Texte
-schreiben» geprüft werden sollen, wobei die Beurteilung die Dauer des Unterrichts in der Erstsprache berücksichtigt.
-Kandidatinnen und Kandidaten mit geringen Deutschkenntnissen (Unterricht in der zweiten Landessprache seit dem letzten Schuljahr der Primarstufe oder später) können wählen, ob sie in
-Deutsch oder in Englisch geprüft werden sollen.
-
-67
-
-433.121.1
-
-Nr.
-
-Prüfungsfach
-
-Schriftliche Prüfung
 
 3
 
@@ -3593,6 +3589,20 @@ Art. A7c-2 Aufnahmebedingungen
 1
 Aus der Aufnahmeprüfung ergeben sich drei Noten. Wer mindestens zwölf
 Punkte erreicht, wird aufgenommen.
+
+1)
+
+2)
+
+Kandidatinnen und Kandidaten mit geringen Französischkenntnissen (Unterricht in der Erstsprache seit dem letzten Schuljahr der Primarstufe oder später) können wählen, ob sie nur in «Texte
+schreiben» geprüft werden sollen, wobei die Beurteilung die Dauer des Unterrichts in der Erstsprache berücksichtigt.
+Kandidatinnen und Kandidaten mit geringen Deutschkenntnissen (Unterricht in der zweiten Landessprache seit dem letzten Schuljahr der Primarstufe oder später) können wählen, ob sie in
+Deutsch oder in Englisch geprüft werden sollen.
+
+433.121.1
+
+68
+
 Art. A7c-3 Prüfungspensen
 1
 Die Prüfungspensen für Aufnahmeprüfungen in das erste Schuljahr des FMSBildungsgangs richten sich nach dem Lehrplan Volksschule bis und mit dem
@@ -3639,36 +3649,17 @@ Deutsch)
 
 Mathematik
 
-4
-1)
+240 Min.
 
-2)
+15 Min.
+
+4
 
 Schwerpunktfach
 
-240 Min.
-180 Min.
-
-15 Min.
-2)
+180 Min.2)
 
 15 Min.3)
-
-Bei Durchführung der mündlichen Prüfung in den modernen Fremdsprachen als Gruppenprüfung wird die Prüfungsdauer für die Gruppe so festgelegt, dass pro Kandidatin oder Kandidat 15
-Minuten zur Verfügung stehen.
-Die schriftliche Prüfung für Bildnerisches Gestalten als Schwerpunktfach oder als Ergänzungsfach dauert 240 Minuten.
-
-433.121.1
-
-68
-
-Nr.
-
-Prüfungsfach
-
-Schriftliche Prüfung
-
-Mündliche Prüfung
 
 5
 
@@ -3676,12 +3667,31 @@ Ergänzungsfach oder
 dritte Sprache (Englisch bzw. Italienisch
 bzw. Latein)
 
-120 Min.1) oder 180
+120 Min.4) oder 180
 Min. (dritte Sprache)
 
-15 Min.2)
+15 Min.5)
 
+1)
+
+2)
+
+3)
+4)
+
+5)
+
+Bei Durchführung der mündlichen Prüfung in den modernen Fremdsprachen als Gruppenprüfung wird die Prüfungsdauer für die Gruppe so festgelegt, dass pro Kandidatin oder Kandidat 15
+Minuten zur Verfügung stehen.
+Die schriftliche Prüfung für Bildnerisches Gestalten als Schwerpunktfach oder als Ergänzungsfach dauert 240 Minuten.
+Wird die mündliche Prüfung praktisch durchgeführt, dauert sie 20 Minuten.
+Die schriftliche Prüfung für Bildnerisches Gestalten als Schwerpunktfach oder als Ergänzungsfach dauert 240 Minuten.
+Wird die mündliche Prüfung praktisch durchgeführt, dauert sie 20 Minuten.
+
+69
 2
+
+433.121.1
 
 Vorbehalten bleiben Sonderregelungen für die Prüfungen gemäss Artikel 11.
 
@@ -3761,19 +3771,7 @@ Pädagogik / Entwicklungspsychologie
 
 2
 
-3)
-1)
-
-2)
-
 Vorbehalten bleiben Sonderregelungen für die Prüfungen gemäss Artikel 11.
-Wird die mündliche Prüfung praktisch durchgeführt, dauert sie 20 Minuten.
-Die schriftliche Prüfung für Bildnerisches Gestalten als Schwerpunktfach oder als Ergänzungsfach dauert 240 Minuten.
-Wird die mündliche Prüfung praktisch durchgeführt, dauert sie 20 Minuten.
-
-69
-
-433.121.1
 
 A9.2 Französischsprachiger Kantonsteil
 Art. A9-2
@@ -3783,6 +3781,7 @@ FMS-Ausweisprüfungen mit Berufsfeld Gesundheit
 1
 
 Nr.
+1
 
 Lernbereich
 
@@ -3792,13 +3791,23 @@ Schriftliche Prüfung
 
 Mündliche Prüfung
 
-1
-
 Französisch
 
 240 Min.
 
 15 Min.
+
+433.121.1
+Nr.
+
+70
+Lernbereich
+
+Prüfungsfach
+
+Schriftliche Prüfung
+
+Mündliche Prüfung
 
 2
 
@@ -3913,33 +3922,23 @@ Psychologie
 
 -
 
-433.121.1
-
-70
-
-Nr.
-
-Lernbereich
-
 6
 
 Berufsfeld Soziale Soziologie oder
 Arbeit
 Pädagogik
 
-2
-
-Prüfungsfach
-
-Schriftliche Prüfung
-
-Mündliche Prüfung
-
 -
 
 15 Min.
 
+2
+
 Vorbehalten bleiben Sonderregelungen für die Prüfungen gemäss Artikel 11.
+
+71
+
+433.121.1
 
 A10 Anhang 10: Prüfungsfächer, Prüfungsart und Prüfungsdauer
 der Fachmaturitätsprüfungen Pädagogik (Artikel 111)
@@ -4029,9 +4028,9 @@ Bern,
 
 Der Erziehungsdirektor: Pulver
 
-71
-
 433.121.1
+
+72
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -4254,9 +4253,9 @@ geändert
 19-045
 19-045
 
-433.121.1
+73
 
-72
+433.121.1
 
 Beschluss
 26.06.2019
@@ -4322,6 +4321,10 @@ Inkrafttreten
 01.08.2019
 01.08.2019
 
+09.07.2020
+
+01.06.2020
+
 Element
 Art. A2-1 Abs. 1, b
 Art. A2-1 Abs. 1, c
@@ -4356,6 +4359,7 @@ Art. A3-2 Abs. 4
 Art. A7b-1 Abs. 1,
 Tabelle, "4" /
 "Schriftliche Prüfung"
+Art. 135a
 
 Änderung
 geändert
@@ -4421,9 +4425,13 @@ geändert
 19-045
 19-045
 
-73
+eingefügt
+
+20-070
 
 433.121.1
+
+74
 
 Änderungstabelle - nach Artikel
 Element
@@ -4465,10 +4473,10 @@ Art. 110 Abs. 2
 Art. 110 Abs. 2a
 Art. 127 Abs. 1
 Art. 128 Abs. 1
+Art. 135a
 Art. 137 Abs. 1
 Titel T1
 Art. T1-1
-Art. A2-1 Abs. 1, a
 
 Beschluss
 16.06.2017
@@ -4611,7 +4619,7 @@ BAG-Fundstelle
 26.06.2019
 26.06.2019
 26.06.2019
-26.06.2019
+09.07.2020
 26.06.2019
 26.06.2019
 26.06.2019
@@ -4621,7 +4629,7 @@ BAG-Fundstelle
 01.08.2019
 01.08.2019
 01.08.2019
-01.08.2019
+01.06.2020
 01.08.2019
 01.08.2019
 01.08.2019
@@ -4631,23 +4639,24 @@ geändert
 eingefügt
 geändert
 geändert
+eingefügt
 geändert
 eingefügt
 eingefügt
-geändert
 
 19-045
 19-045
 19-045
 19-045
 19-045
-19-045
+20-070
 19-045
 19-045
 19-045
 
-433.121.1
+75
 Element
+Art. A2-1 Abs. 1, a
 Art. A2-1 Abs. 1, b
 Art. A2-1 Abs. 1, c
 Art. A2-1 Abs. 1, d
@@ -4682,8 +4691,9 @@ Art. A7b-1 Abs. 1,
 Tabelle, "4" /
 "Schriftliche Prüfung"
 
-74
+433.121.1
 Beschluss
+26.06.2019
 26.06.2019
 26.06.2019
 26.06.2019
@@ -4722,8 +4732,10 @@ Inkrafttreten
 01.08.2019
 01.08.2019
 01.08.2019
+01.08.2019
 
 Änderung
+geändert
 geändert
 geändert
 geändert
@@ -4744,6 +4756,7 @@ geändert
 eingefügt
 
 BAG-Fundstelle
+19-045
 19-045
 19-045
 19-045
