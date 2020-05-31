@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "921.13"
 title: "Verordnung des Regierungsrates betreffend die rechtliche Stellung und die Aufgaben der Revierförsterinnen und Revierförster"
 lang: "de"
-version: "2013-11-02"
-source: "https://www.lexfind.ch/tolv/184643/de"
+version: "2020-06-01"
+source: "https://www.lexfind.ch/tolv/214275/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18557"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung des Regierungsrates betreffend die rechtliche
 Stellung und die Aufgaben der Revierförsterinnen und
 Revierförster
-vom 29. Oktober 2013 (Stand 2. November 2013)
+vom 29. Oktober 2013 (Stand 1. Juni 2020)
 
 1. Rechtliche Stellung, Anstellung und Besoldung
 § 1
@@ -35,35 +35,53 @@ dieser Funktion den Betriebsinhaberinnen oder -inhabern.
 Anstellung
 1 Die Revierförsterinnen oder Revierförster werden von der Forstrevierkörperschaft
 angestellt.
-2 Es dürfen nur Inhaberinnen oder Inhaber eines Diploms einer interkantonalen Försterschule oder eines kantonalen Wählbarkeitsausweises angestellt werden.
-3 Die Anstellung der Revierförsterinnen oder Revierförster ist gemäss § 6 Absatz 3
-der Verordnung zum Waldgesetz (Waldverordnung)1) vom Forstamt zu genehmigen.
-4 Jede Revierförsterin und jeder Revierförster erhält vom Forstrevier ein Pflichtenheft, in welchem insbesondere der Holzverkauf geregelt wird. Das Pflichtenheft
-ist dem Forstamt zur Kenntnis zu bringen.
+2 Es dürfen nur Inhaberinnen oder Inhaber eines Diploms einer interkantonalen Försterschule oder einer kantonalen Wählbarkeitsbescheinigung angestellt werden. *
+3 Die Anstellung der Revierförsterinnen oder Revierförster ist gemäss § 6 Abs. 3 der
+Verordnung zum Waldgesetz (Waldverordnung)1) vom Forstamt zu genehmigen.
+4 Jede Revierförsterin und jeder Revierförster erhält vom Forstrevier ein Pflichtenheft, in welchem insbesondere der Holzverkauf geregelt wird. Das Pflichtenheft ist
+dem Forstamt zur Kenntnis zu bringen.
+§ 2a *
+Kantonale Wählbarkeit
+1 Das Forstamt entscheidet über die kantonale Wählbarkeit.
 
 1)
 
-921.11
+RB 921.11
 
 * Änderungstabelle am Schluss des Erlasses
 
 1
 
 921.13
+
+Revierförsterverordnung
+
+Die kantonale Wählbarkeit wird erteilt, wenn die Gesuchstellerin oder der Gesuchsteller die folgenden beruflichen Qualifikationen nachweist:
+1.
+Grundausbildung als Forstwartin oder Forstwart EFZ oder andere praktische,
+fachbezogene Berufserfahrungen, Abschlüsse oder Ausbildungen in vergleichbarem Umfang; und
+2.
+höhere Ausbildung im Bereich Wald.
+3 Personen, die ihre beruflichen Qualifikationen im Ausland erworben haben, haben
+zusätzlich zu den Voraussetzungen in Abs. 2 ein forstliches Praktikum im Kanton
+Thurgau zu absolvieren. Es gelten folgende Anforderungen:
+1.
+Das Praktikum dauert mindestens drei Monate, bei reduziertem Beschäftigungsgrad entsprechend länger.
+2.
+Das Praktikum ist in einem Forstrevier zu absolvieren, in der Regel jedoch
+nicht in jenem Revier, in welchem eine Anstellung erfolgen soll.
+3.
+Betreuung und Beurteilung erfolgen durch die Revierförsterin oder den Revierförster und die Kreisforstingenieurin oder den Kreisforstingenieur.
+2
+
 § 3
-
-RRV Revierförsterinnen und -förster (Revierförsterverordnung)
-
 Anstellungsbedingungen
-
-Für die Anstellung sind die Bestimmungen der Verordnung des Grossen Rats über
+1 Für die Anstellung sind die Bestimmungen der Verordnung des Grossen Rats über
 die Besoldung des Staatspersonals1), der Verordnung des Regierungsrates zur Besoldungsverordnung2) sowie der Verordnung des Regierungsrates über die Rechtsstellung des Staatspersonals3) massgebend, soweit dieses Reglement keine besonderen
 Vorschriften enthält.
-2 Zur Einreihung in die Besoldungsklassen sind die Reviere nach den Kriterien ge mäss § 34 Absatz 2 Waldverordnung 4) sowie den betrieblichen Aufgaben der Revierförsterinnen oder Revierförster zu bewerten.
+2 Zur Einreihung in die Besoldungsklassen sind die Reviere nach den Kriterien ge mäss § 34 Abs. 2 Waldverordnung sowie den betrieblichen Aufgaben der Revierförsterinnen oder Revierförster zu bewerten.
 3 Kosten für notwendige Räumlichkeiten und Büroauslagen geben Anrecht auf
 Ersatz durch den Arbeitgeber.
-1
-
 § 4
 Alters- und Invalidenvorsorge
 1 Soweit der Anstellungsvertrag die Alters- und Invalidenvorsorge nicht speziell regelt, gelten die Bestimmungen der Vorsorgekasse des Verbandes Thurgauer Forstpersonal.
@@ -71,7 +89,23 @@ Alters- und Invalidenvorsorge
 Bekleidung öffentlicher Ämter und Nebenbeschäftigungen
 1 Für die Bekleidung eines öffentlichen Amtes und für die Annahme von Nebenbeschäftigungen bedürfen die Revierförsterinnen oder Revierförster der Ermächtigung
 des Arbeitgebers.
-2 Für Nebenbeschäftigungen, die sie in der Erfüllung ihrer dienstlichen Aufgaben beeinträchtigen können, bedarf es überdies einer Ermächtigung der Kreisforstingenieurin oder des Kreisforstingenieurs.
+1)
+2)
+3)
+
+2
+
+RB 177.22
+RB 177.223
+RB 177.112
+
+Revierförsterverordnung
+
+921.13
+
+Für Nebenbeschäftigungen, die sie in der Erfüllung ihrer dienstlichen Aufgaben beeinträchtigen können, bedarf es überdies einer Ermächtigung der Kreisforstingenieurin oder des Kreisforstingenieurs.
+2
+
 § 6
 Inpflichtnahme und Legitimation
 1 Die Revierförsterinnen oder Revierförster sind durch die Kantonsforstingenieurin
@@ -80,33 +114,12 @@ oder den Kantonsforstingenieur in Pflicht zu nehmen.
 § 7
 Aberkennung der Hoheitsaufgabe
 1 Bei wiederholter Verletzung der Dienstpflichten kann das Forstamt die Revierförsterinnen oder Revierförster ihrer hoheitlichen Aufgaben entheben.
-
-1)
-2)
-3)
-4)
-
-2
-
-177.22
-177.223
-177.112
-921.11
-
-RRV Revierförsterinnen und -förster (Revierförsterverordnung)
-
 § 8
-
-921.13
-
 Abwesenheit und Stellvertretung
-
-Jede Abwesenheit von mehr als fünf Arbeitstagen ist der Kreisforstingenieurin oder
+1 Jede Abwesenheit von mehr als fünf Arbeitstagen ist der Kreisforstingenieurin oder
 dem Kreisforstingenieur zu melden.
 2 Die Kreisforstingenieurin oder der Kreisforstingenieur bestimmt für jedes Revier
 eine Stellvertreterin oder einen Stellvertreter. Die betroffenen Reviere sind anzuhören.
-1
-
 § 9
 Arbeitsrapport
 1 Die Revierförsterinnen oder Revierförster führen einen Arbeitsrapport, aus dem die
@@ -118,9 +131,19 @@ besorgten Arbeiten und die geleistete Arbeitszeit ersichtlich sind.
 Forstrevier
 1 Das Forstrevier umfasst das Gebiet der revierbildenden Körperschaft, in welchem
 die Revierförsterinnen oder Revierförster beim Vollzug der Waldgesetzgebung selbständig Aufgaben ausführen oder mitverantwortlich sind.
+
+3
+
+921.13
 § 11
+
+Revierförsterverordnung
+
 Verantwortlichkeit
-1 Für die Dienstverrichtungen der Revierförsterinnen oder Revierförster im hoheitlichen Aufgabenbereich ist das Verantwortlichkeitsgesetz 1) massgebend.
+
+Für die Dienstverrichtungen der Revierförsterinnen oder Revierförster im hoheitlichen Aufgabenbereich ist das Verantwortlichkeitsgesetz 1) massgebend.
+1
+
 § 12
 Allgemeine Dienstpflicht
 1 Die Revierförsterinnen oder Revierförster sind zu sorgfältiger Dienstverrichtung
@@ -133,46 +156,50 @@ Selbständige Aufgaben
 1 Die Revierförsterinnen oder Revierförster
 1.
 beraten die Waldeigentümer und fördern die überbetriebliche Zusammenarbeit;
-1)
-
-170.3
-
-3
-
-921.13
 2.
-3.
-4.
-5.
-6.
-7.
-8.
-9.
-
-RRV Revierförsterinnen und -förster (Revierförsterverordnung)
-
 überwachen die Einhaltung der gesetzlichen Vorschriften im und um den
 Wald;
+3.
 zeigen Widerhandlungen gegen die Waldgesetzgebung an;
+4.
 beaufsichtigen die Holzschläge und beraten bezüglich der Einhaltung der Sicherheitsvorschriften;
+5.
 messen das Holz ein, erstellen die Holzlisten, organisieren und koordinieren
 den Holzverkauf;
+6.
 führen ein Waldeigentümerverzeichnis;
+7.
 melden drohende oder eingetretene Schäden am Wald, an Erschliessungen
 und anderen forstlichen Werken;
+8.
 unterstützen Bestrebungen im Bereich Natur-, Tier-, Gewässer- und Landschaftsschutz im und am Wald;
+9.
 kontrollieren die Ausführung beitragsberechtigter Massnahmen sowie den Unterhalt beitragsberechtigter Anlagen im Wald.
-
 § 14
 Übertragene Aufgaben
 1 Die Revierförsterinnen oder Revierförster sind zuständig für alle gesetzlich dem
 Forstdienst übertragenen Aufgaben, soweit sie vom Forstamt oder Forstkreis an sie
 delegiert werden.
 2 Sie wirken bei der forstlichen Planung mit.
+
+1)
+
+4
+
+RB 170.3
+
+Revierförsterverordnung
+
 § 15
+
+921.13
+
 Grenzen
-1 Die Revierförsterinnen oder Revierförster sorgen in Zusammenarbeit mit den
+
+Die Revierförsterinnen oder Revierförster sorgen in Zusammenarbeit mit den
 Waldeigentümern für die Sichtbarmachung der Grenzzeichen.
+1
+
 § 16
 Waldschatzung
 1 Die Revierförsterinnen oder Revierförster sind befugt, Waldschatzungen durchzuführen. Die Kreisforstingenieurin oder der Kreisforstingenieur ist mit dem Schatzungsprotokoll zu bedienen.
@@ -181,23 +208,9 @@ Wald und Wild
 1 Die Revierförsterinnen oder Revierförster fördern die Zusammenarbeit zwischen
 Waldeigentümern und Jagdberechtigten.
 2 Sie üben gemäss § 36 des Gesetzes über die Jagd und den Schutz wildlebender
-Säugetiere und Vögel1) die Jagdpolizei aus und wirken gemäss § 30 Absatz 2 bei
-Wildzählungen mit.
-
-1)
-
-4
-
-922.1
-
-RRV Revierförsterinnen und -förster (Revierförsterverordnung)
-
-921.13
-
-Sie übernehmen Pflichten gemäss der Verordnung des Regierungsrates über die
-Beitragsleistungen der Gemeinden an die Kosten von Wildschadenverhütungsmassnahmen1).
-3
-
+Säugetiere und Vögel1) die Jagdpolizei aus und wirken gemäss § 30 Abs. 2 bei Wildzählungen mit.
+3 Sie übernehmen Pflichten gemäss der Verordnung des Regierungsrates über die
+Beitragsleistungen der Gemeinden an die Kosten von Wildschadenverhütungsmassnahmen2).
 § 18
 Holzschutz
 1 Die Revierförsterinnen oder Revierförster organisieren und überwachen die Behandlung des liegenden Holzes mit Pflanzenschutzmitteln.
@@ -207,14 +220,30 @@ Aus- und Weiterbildung
 2 Sie können im Einverständnis mit der Kreisforstingenieurin oder dem Kreisforstingenieur und der Revierkörperschaft zusätzliche Weiterbildungsveranstaltungen besuchen.
 3 Sie können im Einverständnis mit der Revierkörperschaft verpflichtet werden, an
 der Aus- und Weiterbildung von Personen in forstlichen Berufen mitzuwirken.
+
+1)
+2)
+
+RB 922.1
+RB 922.12. Heute: § 44 Abs. 3 und § 51 Abs. 4 der Verordnung zum Gesetz über die Jagd
+und den Schutz wildlebender Säugetiere und Vögel (JGRV; RB 922.11)
+
+5
+
+921.13
 § 20
+
+Revierförsterverordnung
+
 Öffentlichkeitsarbeit
-1 Die Revierförsterinnen oder Revierförster informieren die Gemeinden, die Waldeigentümer und die Revierträger über Wald und Holz.
+
+Die Revierförsterinnen oder Revierförster informieren die Gemeinden, die Waldeigentümer und die Revierträger über Wald und Holz.
 2 Durch Waldumgänge und Führungen fördern sie das Verständnis für den Wald.
+1
+
 § 21
 Erhebungen
 1 Die Revierförsterinnen oder Revierförster führen die Statistiken und Kontrollunterlagen und liefern die notwendigen Daten dem Forstamt.
-.
 
 2.3. Aufgaben im kommunalen Bereich
 § 22
@@ -226,21 +255,10 @@ in allen Belangen von Wald und Holz;
 beim Unterhalt von Gewässern einschliesslich der Pflege der Ufergehölze;
 3.
 bei der Pflege von Hecken und Waldrändern sowie anderen Naturschutzfragen;
-1)
-
-922.12
-
-5
-
-921.13
 4.
-5.
-
-RRV Revierförsterinnen und -förster (Revierförsterverordnung)
-
 beim Unterhalt von Waldstrassen;
+5.
 bei der Kontrolle und Abrechung von Wildschadenverhütungsmassnahmen.
-
 § 23
 Mithilfe in Gemeindeaufgaben
 1 In kommunalen Planungsfragen und Vollzugsaufgaben, die den Wald betreffen,
@@ -248,43 +266,45 @@ stehen die Revierförsterinnen oder Revierförster den Gemeindebehörden mit ihr
 Fachwissen zur Verfügung.
 
 2.4. Aufgaben im Wald mit gesondert ausgewiesenen Daten im
-Ausführungsplan gemäss § 24 Absatz 3 der Waldverordnung
+Ausführungsplan gemäss § 24 Abs. 3 der Waldverordnung
 § 24
 Mitwirkung bei der forstlichen Planung
 1 Die Revierförsterinnen oder Revierförster wirken bei der Erarbeitung der Ausführungsplanung nach den Weisungen der Kreisforstingenieurin oder des Kreisforstingenieurs mit.
 2 Sie erstellen in Zusammenarbeit mit der Kreisforstingenieurin oder dem Kreisforstingenieur und der Verwaltung die Jahrespläne.
+
+6
+
+Revierförsterverordnung
+
 § 25
+
+921.13
+
 Holzanzeichnung
-1 Die Revierförsterinnen oder Revierförster zeichnen Holz in Zusammenarbeit oder
+
+Die Revierförsterinnen oder Revierförster zeichnen Holz in Zusammenarbeit oder
 in Absprache mit der Kreisforstingenieurin oder dem Kreisforstingenieur an.
+1
+
 § 26
 Weitere Aufgaben
 1 Die Revierförsterinnen oder Revierförster organisieren Holzschläge und Pflegearbeiten.
 
 2.5. Aufgaben im Wald ohne gesondert ausgewiesene Daten im
-Ausführungsplan gemäss § 24 Absatz 3 der Waldverordnung
+Ausführungsplan gemäss § 24 Abs. 3 der Waldverordnung
 § 27
 Beratung, Planung und Organisation von forstlichen Aufgaben
 1 Die Revierförsterinnen oder Revierförster wirken bei der Erarbeitung der Ausführungsplanung nach den Weisungen der Kreisforstingenieurin oder des Kreisforstingenieurs mit.
 2 Die Revierförsterinnen oder Revierförster
 1.
 fördern die Zusammenarbeit unter den Waldeigentümern;
-
-6
-
-RRV Revierförsterinnen und -förster (Revierförsterverordnung)
-
 2.
-
-921.13
-
 beraten die Waldeigentümer bei der Bestandesbegründung, bei der Pflege und
 Nutzung sowie bei Naturschutz-Massnahmen;
 a.
 zeichnen die Durchforstungen und die in der waldbaulichen Planung
-vorgesehenen Verjüngungen gemäss § 25 Absatz 2 des Waldgesetzes
-an. Bei den übrigen Eingriffen handeln sie in Absprache mit der
-Kreisforstingenieurin oder dem Kreisforstingenieur;
+vorgesehenen Verjüngungen gemäss § 25 Abs. 2 des Waldgesetzes an.
+Bei den übrigen Eingriffen handeln sie in Absprache mit der Kreisforstingenieurin oder dem Kreisforstingenieur;
 b.
 leiten zur waldschonenden Holzerei und zur zweckmässigen Holzsortierung an;
 c.
@@ -295,9 +315,17 @@ vermitteln und koordinieren Arbeiten, vermitteln Arbeitskräfte, Maschinen und G
 Stellung im Betrieb
 1 Die Rechte und Pflichten der Revierförsterinnen oder Revierförster als Betriebsleiterinnen oder Betriebsleiter im Forstbetrieb werden, soweit sie nicht durch die
 kantonalen oder kommunalen Aufgaben festgelegt sind, durch den Arbeitgeber in einem Pflichtenheft bestimmt.
+
+7
+
+921.13
 § 29
+
+Revierförsterverordnung
+
 Umfang des Pflichtenheftes
-1 Das Pflichtenheft kann den Betriebsleiterinnen oder Betriebsleitern insbesondere
+
+Das Pflichtenheft kann den Betriebsleiterinnen oder Betriebsleitern insbesondere
 folgende Zuständigkeiten zuweisen:
 1.
 Vollzug der Jahrespläne;
@@ -320,18 +348,9 @@ Führung der von der Verwaltung, vom Kanton oder von der Kreisforstingenieurin o
 9.
 Führung einer Inventarliste;
 10. Anschaffung von Material im Rahmen des Budgets;
-.
-
-7
-
-921.13
-11.
-12.
-
-RRV Revierförsterinnen und -förster (Revierförsterverordnung)
-
-Verrichtung praktischer Facharbeiten nach Möglichkeit; insbesondere Jungwaldpflege, Spezialholzerei und Arbeiten zu Ausbildungszwecken;
-Holzverkauf.
+11. Verrichtung praktischer Facharbeiten nach Möglichkeit; insbesondere Jungwaldpflege, Spezialholzerei und Arbeiten zu Ausbildungszwecken;
+12. Holzverkauf.
+1
 
 § 30
 Arbeitssicherheit
@@ -345,10 +364,21 @@ Kontrollbücher über die Maschinen und besprechen ausserordentliche Reparaturar
 2 Laufende Unterhaltsarbeiten an den Betriebsanlagen und Arbeitsmitteln werden
 nach Möglichkeit durch die betriebseigenen Arbeitskräfte ausgeführt. Die Vergabe
 ausserordentlicher Massnahmen ist Sache der Verwaltung.
+
+8
+
+Revierförsterverordnung
+
 § 32
+
+921.13
+
 Personalanstellung
-1 Die Anstellung, Entlassung und Besoldung der Arbeitskräfte ist Sache der
+
+Die Anstellung, Entlassung und Besoldung der Arbeitskräfte ist Sache der
 Betriebsinhaberin oder des Betriebsinhabers. Die Betriebsleiterinnen oder Betriebsleiter beraten die Verwaltung und stellen dazu einen Antrag.
+1
+
 § 33
 Lehrlingsausbildung
 1 Die Betriebsleiterinnen oder Betriebsleiter sind für die Ausbildung der Lehrlinge
@@ -358,47 +388,49 @@ können diese Aufgabe an fachlich ausgebildete Arbeitskräfte delegieren.
 4. Schlussbestimmungen
 § 34
 Bestandteil der Försteranstellung
-1 Die §§ 1 bis 27 sind Bestandteil des Anstellungsvertrages für Revierförsterinnen
-oder Revierförster im Kanton Thurgau.
-
-8
-
-RRV Revierförsterinnen und -förster (Revierförsterverordnung)
-
+1 § 1 bis § 27 sind Bestandteil des Anstellungsvertrages für Revierförsterinnen oder
+Revierförster im Kanton Thurgau.
 § 35
-
-921.13
-
 Aufhebung bisherigen Rechtes
-
-Das Reglement des Departementes für Bau und Umwelt über die rechtliche Stel lung und die Aufgaben der Revierförsterinnen oder Revierförster (Försterinnen- und
+1 Das Reglement des Departementes für Bau und Umwelt über die rechtliche Stel lung und die Aufgaben der Revierförsterinnen oder Revierförster (Försterinnen- und
 Försterreglement) vom 31. Mai 1996 wird aufgehoben.
+§ 36
 1
 
-§ 36
 Inkrafttreten
-1 Diese Verordnung tritt mit der Publikation im Amtsblatt in Kraft.
+
+Diese Verordnung tritt mit der Publikation im Amtsblatt in Kraft.
 
 9
 
 921.13
 
-RRV Revierförsterinnen und -förster (Revierförsterverordnung)
+Revierförsterverordnung
 
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+§ 2 Abs. 2
+§ 2a
 
 10
 
 Beschluss
 29.10.2013
+19.05.2020
+19.05.2020
 
 Inkrafttreten
 02.11.2013
+01.06.2020
+01.06.2020
 
 Änderung
 Erstfassung
+geändert
+eingefügt
 
 Amtsblatt
 44/2013
+22/2020
+22/2020
