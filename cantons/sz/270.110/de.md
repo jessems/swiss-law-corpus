@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "270.110"
 title: "Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/82300/de"
+version: "2020-06-01"
+source: "https://www.lexfind.ch/tolv/206669/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16695"
 format: "pdf-layout"
 ---
@@ -98,19 +98,27 @@ Die Kantonalbank ist Hinterlegungsstelle gemäss SchKG. Der Regierungsrat kann w
 
 ###### § 11[^18] Betreibungs- und Konkursinspektor
 
-<sup>1</sup> Der Regierungsrat ernennt einen Betreibungs- und Konkursinspektor, welcher unter seiner Aufsicht steht.
+<sup>1</sup> Das Kantonsgericht stellt den Betreibungs- und Konkursinspektor an, welcher unter seiner Aufsicht steht. Es kann seine Aufgaben stattdessen einem Privaten übertragen.
 
 <sup>2</sup> Der Betreibungs- und Konkursinspektor übt in Zusammenarbeit mit den Aufsichtsbehörden die unmittelbare Kontrolle über die Betreibungs- und Konkursämter aus und berät diese, insbesondere auch bei der Wahl der Betreibungs- und Konkursbeamten. Er unterstützt die Aufsichtsbehörden bei der Wahrnehmung ihrer Aufsichtspflicht und erstattet ihnen regelmässig Bericht über seine Kontrolltätigkeit.
 
-<sup>3</sup> Der Betreibungs- und Konkursinspektor kann einzelne Fälle, nach Anhörung der betreffenden Ämter, einem andern Kreis zuweisen.
+<sup>3</sup> Der Betreibungs- und Konkursinspektor kann fachliche Weisungen an die Betreibungs- und Konkursämter erteilen oder diese bei der oberen oder der unteren Aufsichtsbehörde beantragen sowie einzelne Fälle nach Anhörung der betroffenen Ämter einem anderen Kreis zuweisen.
+
+<sup>4</sup> Das Kantonsgericht berichtet dem Kantonsrat über die Tätigkeit des Betreibungs- und Konkursinspektors im Rechenschaftsbericht.
+
+###### § 11a[^19] Informatik
+
+<sup>1</sup> Das Kantonsgericht koordiniert den Einsatz von Informatikmitteln in den Betreibungs- und den Konkursämtern.
+
+<sup>2</sup> Es kann dazu den Bezirken und Gemeinden verbindliche Vorgaben machen.
 
 # III. Gerichtsbehörden
 
-###### § 12[^19] Richterliche Behörden
+###### § 12[^20] Richterliche Behörden
 
 Zuständigkeit und Verfahren für gerichtliche Entscheidungen beurteilen sich nach dem Justizgesetz und der Schweizerischen Zivilprozessordnung, soweit nichts anderes bestimmt ist.
 
-###### § 13[^20] Ordentliches und vereinfachtes Verfahren
+###### § 13[^21] Ordentliches und vereinfachtes Verfahren
 
 Das Bezirksgericht beurteilt einzelrichterlich ohne Rücksicht auf den Streitwert die folgenden Betreibungs- und Konkursstreitigkeiten:
 
@@ -123,50 +131,48 @@ Das Bezirksgericht beurteilt einzelrichterlich ohne Rücksicht auf den Streitwer
 - g) Anfechtungsklagen (Art. 214, 286-288 SchKG);
 - h) Klagen auf Anhebung oder Einstellung der Betreibung (Art. 85a SchKG).
 
-###### § 14[^21] Summarisches Verfahren
+###### § 14[^22] Summarisches Verfahren
 
 Das Bezirksgericht beurteilt einzelrichterlich im summarischen Verfahren nebst den in Art. 251 der Schweizerischen Zivilprozessordnung erwähnten Angelegenheiten:
 
 - a) Anerkennung eines ausländischen Konkursdekretes sowie Anordnung sichernder Massnahmen, Anerkennung eines ausländischen Kollokationsplanes, eines ausländischen Nachlassvertrages oder eines ähnlichen Verfahrens (Art. 166 bis 175 IPRG);
 - b) einseitige Vollstreckbarerklärung im Sinne von Art. 31 LugÜ, sofern diese ausserhalb des Betreibungsverfahrens beantragt wird; der Rekurs bleibt vorbehalten.
 
-###### § 15[^22]
+###### § 15[^23]
 
-###### § 15a[^23]
+###### § 15a[^24]
 
-###### § 16[^24] Betreibung gegen öffentlich-rechtliche Körperschaften
+###### § 16[^25] Betreibung gegen öffentlich-rechtliche Körperschaften
 
 Das Sicherheitsdepartement besorgt die Verrichtungen des Betreibungsamtes bei Betreibungen gegen Körperschaften des kantonalen öffentlichen Rechts.
 
-###### § 17[^25] Formulare
+###### § 17[^26]
 
-Der Betreibungs- und Konkursinspektor beschafft die Formulare für häufige Vorkehren in Schuldbetreibungs- und Konkurssachen für alle Stellen des Kantons.
-
-###### § 18[^26] Vorbehalt des Justizgesetzes und der Schweizerischen Zivilprozessordnung
+###### § 18[^27] Vorbehalt des Justizgesetzes und der Schweizerischen Zivilprozessordnung
 
 Im Übrigen gelten die Bestimmungen des Justizgesetzes und der Schweizerischen Zivilprozessordnung.
 
 # IV. Schlussbestimmungen
 
-###### § 19[^27] Aufhebung bisherigen Rechts
+###### § 19[^28] Aufhebung bisherigen Rechts
 
 Mit Inkrafttreten dieses Erlasses werden aufgehoben:
 
-- a) das Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs, vom 31. Mai 1912;[^28]
-- b) der Beschluss vom 11. August 1894 betreffend die kostenfreie Abgabe der Protokolle und Formulare für die Betreibungs- und Konkursämter;[^29]
-- c) die kantonale Vollzugsverordnung vom 10. Mai 1971 zum Bundesgesetz über die Schuldbetreibung gegen Gemeinden und andere Körperschaften des kantonalen öffentlichen Rechts.[^30]
+- a) das Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs, vom 31. Mai 1912;[^29]
+- b) der Beschluss vom 11. August 1894 betreffend die kostenfreie Abgabe der Protokolle und Formulare für die Betreibungs- und Konkursämter;[^30]
+- c) die kantonale Vollzugsverordnung vom 10. Mai 1971 zum Bundesgesetz über die Schuldbetreibung gegen Gemeinden und andere Körperschaften des kantonalen öffentlichen Rechts.[^31]
 
-###### § 20[^31] Referendum, Publikation, Inkrafttreten
+###### § 20[^32] Referendum, Publikation, Inkrafttreten
 
 <sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^32]
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^33]
 
-###### § 21[^33]
+###### § 21[^34]
 
-[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 16-545 mit Änderungen vom 27. Oktober 1993 (GS 18-361), vom 12. Dezember 1996 (GS 19-165), vom 27. Oktober 1999 (GS 19-448) vom 18. November 2009 (Justizverordnung, GS 22-82x), vom 14. September 2011 (Einführungsgesetz zum schweizerischen Zivilgesetzbuch, GS 23-14f), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 21. Mai 2014 (GS 24-9) und vom 14. März 2018 (KRB betr. die Zusammenarbeit der Justizbehörden der Gemeinden und Bezirke, GS 25-25g).
+[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 16-545 mit Änderungen vom 27. Oktober 1993 (GS 18-361), vom 12. Dezember 1996 (GS 19-165), vom 27. Oktober 1999 (GS 19-448) vom 18. November 2009 (Justizverordnung, GS 22-82x), vom 14. September 2011 (Einführungsgesetz zum schweizerischen Zivilgesetzbuch, GS 23-14f), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 21. Mai 2014 (GS 24-9), vom 14. März 2018 (KRB betr. die Zusammenarbeit der Justizbehörden der Gemeinden und Bezirke, GS 25-25g) und vom 18. September 2019 (KRB betr. Organisation des Grundbuch- sowie des Betreibungs- und Konkursinspektorats, GS 25-61c).
 [^2]: Ingress in der Fassung vom 27. Oktober 1993.
 [^3]: SR 281.1.
 [^4]: SR 282.11.
@@ -183,19 +189,20 @@ Mit Inkrafttreten dieses Erlasses werden aufgehoben:
 [^15]: Bisheriger § 7 wurde zu § 9, Fassung (neu) vom 12. Dezember 1996.
 [^16]: Gliederungstitel in der Fassung vom 12. Dezember 1996.
 [^17]: Bisheriger § 8 wurde zu § 10, Fassung, Randtitel und Abs. 2 neu eingefügt am 12. Dezember 1996; Abs. 1 in der Fassung vom 21. Mai 2014; Abs. 1 Bst. d neu eingefügt am 14. März 2018.
-[^18]: § 11 neu eingefügt am 12. Dezember 1996, in Kraft getreten am 1. Januar 1998 (Abl 1997 1828).
-[^19]: Fassung vom 18. November 2009.
-[^20]: Fassung vom 18. November 2009; Abs. 1 Bst. d in der Fassung vom 14. September 2011.
-[^21]: Fassung vom 18. November 2009.
-[^22]: Aufgehoben am 21. Mai 2014.
-[^23]: Aufgehoben am 18. November 2009.
-[^24]: Fassung vom 18. November 2009.
-[^25]: Fassung vom 12. Dezember 1996.
-[^26]: Fassung vom 18. November 2009.
-[^27]: Bisherige §§ 17-19 wurden zu §§ 19-21, Fassung vom 12. Dezember 1996.
-[^28]: GS 8-47, 9-204, 13-77, 162, 14-82.
-[^29]: GS 2-291.
-[^30]: GS 16-56.
-[^31]: Überschrift, Abs. 1, 2 und 3 in der Fassung vom 17. Dezember 2013.
-[^32]: Am 1. Januar 1975 in Kraft getreten (GS 16-614); Änderungen vom 27. Oktober 1993 am 1. Januar 1994 (GS 18-362), vom 12. Dezember 1996 am 1. April 1997 (Abl 1997 391), vom 27. Oktober 1999 am 1. Januar 2000 (Abl 1999 1846), vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508), vom 14. November 2011 am 1. Januar 2013 (Abl 2012 2962), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 21. Mai 2014 am 1. September 2014 (Abl 2014 1907) und vom 14. März 2018 am 1. Januar 2019 (Abl 2018 2836) in Kraft getreten.
-[^33]: Aufgehoben am 17. Dezember 2013.
+[^18]: § 11 neu eingefügt am 12. Dezember 1996, in Kraft getreten am 1. Januar 1998 (Abl 1997 1828); Abs. 1 und 3 in der Fassung vom und Abs. 4 neu eingefügt am 18. September 2019.
+[^19]: Neu eingefügt am 18. September 2019.
+[^20]: Fassung vom 18. November 2009.
+[^21]: Fassung vom 18. November 2009; Abs. 1 Bst. d in der Fassung vom 14. September 2011.
+[^22]: Fassung vom 18. November 2009.
+[^23]: Aufgehoben am 21. Mai 2014.
+[^24]: Aufgehoben am 18. November 2009.
+[^25]: Fassung vom 18. November 2009.
+[^26]: Aufgehoben am 18. September 2019.
+[^27]: Fassung vom 18. November 2009.
+[^28]: Bisherige §§ 17-19 wurden zu §§ 19-21, Fassung vom 12. Dezember 1996.
+[^29]: GS 8-47, 9-204, 13-77, 162, 14-82.
+[^30]: GS 2-291.
+[^31]: GS 16-56.
+[^32]: Überschrift, Abs. 1, 2 und 3 in der Fassung vom 17. Dezember 2013.
+[^33]: Am 1. Januar 1975 in Kraft getreten (GS 16-614); Änderungen vom 27. Oktober 1993 am 1. Januar 1994 (GS 18-362), vom 12. Dezember 1996 am 1. April 1997 (Abl 1997 391), vom 27. Oktober 1999 am 1. Januar 2000 (Abl 1999 1846), vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508), vom 14. November 2011 am 1. Januar 2013 (Abl 2012 2962), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 21. Mai 2014 am 1. September 2014 (Abl 2014 1907), vom 14. März 2018 am 1. Januar 2019 (Abl 2018 2836) und vom 18. September 2019 am 1. Juni 2020 (Abl 2020 1252) in Kraft getreten.
+[^34]: Aufgehoben am 17. Dezember 2013.
