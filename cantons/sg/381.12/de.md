@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "381.12"
 title: "Asylverordnung"
 lang: "de"
-version: "2019-07-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/381.12/versions/2765/show_as_json"
+version: "2020-06-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/381.12/versions/2959/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14369"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Asylverordnung
 
-vom 02.07.2019 (Stand 01.07.2019)
+vom 02.07.2019 (Stand 01.06.2020)
 
 Die Regierung des Kantons St.Gallen
 
@@ -196,6 +196,30 @@ als Verordnung:[^3]
 
 <sup>3</sup> Die zuständigen Gemeindebehörden oder beauftragte Dritte gewähren dem Kanton auf Anfrage Einsicht in die Buchhaltung und erteilen die erforderlichen Auskünfte.
 
+## (1.5.) 5. Videoüberwachung\*
+
+###### Art. 22\* Videoüberwachung der Kollektivunterkünfte mit Minimalstandards
+
+<sup>1</sup> Der Kanton überwacht das Areal der Kollektivunterkünfte mit Minimalstandards mit Videokameras.
+
+<sup>2</sup> Er kann die Gemeinschaftsräume dieser Unterkünfte mit Videokameras überwachen.
+
+<sup>3</sup> Die Videoüberwachung und -aufzeichnung dient zur:
+
+- a) Sicherstellung des geordneten Betriebs;
+- b) Prävention von strafbaren Handlungen;
+- c) Identifikation von Personen.
+
+###### Art. 23\* Ausgestaltung der Videoüberwachung
+
+<sup>1</sup> Die Videoüberwachung erfolgt in erkennbarer Weise. Auf dem Areal und in den Räumlichkeiten der Kollektivunterkünfte mit Minimalstandards machen Hinweistafeln oder Piktogramme auf den Einsatz der Videokameras aufmerksam.
+
+<sup>2</sup> Die Videokameras werden technisch so eingerichtet, dass eine Erfassung weiterer als für die Überwachung notwendiger Bereiche ausgeschlossen ist.
+
+<sup>3</sup> Die Videoüberwachung wird nur durch Mitarbeitende der Kollektivunterkunft mit Minimalstandards sowie durch Personen, die vom Migrationsamt für Sicherheitsaufgaben beauftragt sind, eingesehen und ausgewertet. Vorbehalten bleiben die Befugnisse der Strafverfolgungsbehörden nach den Bestimmungen der Schweizerischen Strafprozessordnung vom 5. Oktober 2007[^15].
+
+<sup>4</sup> Die Aufzeichnungen werden nach 100 Tagen gelöscht.
+
 nGS 2019-052
 
 # \* Änderungstabelle - Nach Bestimmung
@@ -203,12 +227,18 @@ nGS 2019-052
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 2019-052 | 02.07.2019 | 01.07.2019 |
+| Gliederungstitel 1.5. | eingefügt | 2020-033 | 12.05.2020 | 01.06.2020 |
+| Art. 22 | eingefügt | 2020-033 | 12.05.2020 | 01.06.2020 |
+| Art. 23 | eingefügt | 2020-033 | 12.05.2020 | 01.06.2020 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 02.07.2019 | 01.07.2019 | Erlass | Grunderlass | 2019-052 |
+| 12.05.2020 | 01.06.2020 | Gliederungstitel 1.5. | eingefügt | 2020-033 |
+| 12.05.2020 | 01.06.2020 | Art. 22 | eingefügt | 2020-033 |
+| 12.05.2020 | 01.06.2020 | Art. 23 | eingefügt | 2020-033 |
 
 [^1]: SR 142.31; abgekürzt AsylG.
 [^2]: sGS 381.1.
@@ -224,3 +254,4 @@ nGS 2019-052
 [^12]: SR 142.31.
 [^13]: Art. 729 ff. des Obligationenrechts, SR 220.
 [^14]: Art. 728 ff. des Obligationenrechts, SR 220.
+[^15]: SR 312.0.
