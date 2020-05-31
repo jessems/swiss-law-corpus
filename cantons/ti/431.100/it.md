@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "431.100"
 title: "Legge sugli aiuti allo studio"
 lang: "it"
-version: "2019-02-05"
-source: "https://www.lexfind.ch/tolv/121135/it"
+version: "2020-06-01"
+source: "https://www.lexfind.ch/tolv/188444/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21909"
 format: "pdf"
 ---
@@ -132,7 +132,7 @@ con il richiedente può destinare ad esso.
 
 2
 
-Cpv. modificato dalla L 25.6.2019; in vigore dal 1.9.2019 - BU 2019, 311.
+Cpv. modificato dalla L 25.6.2019; in vigore dal 1.9.2019 – BU 2019, 311.
 
 431.100
 
@@ -224,8 +224,8 @@ Limiti
 Art. 14
 d’inizio della formazione per la quale è richiesto il sostegno allo studio, non hanno ancora compiuto
 o non compiono il quarantesimo anno d’età.
-2Le borse di studio per i richiedenti che seguono un master possono essere convertite fino a un
-massimo di un terzo in prestiti per decisione del Consiglio di Stato.
+2Le borse di studio per i richiedenti che seguono un master sono convertite in prestiti almeno in
+misura di un quarto ma fino a un massimo di un terzo. 2
 Condizioni particolari
 Art. 15
 Per le formazioni di grado terziario, il salario netto del richiedente che eccede fr. 6’000.–
@@ -249,14 +249,16 @@ formazione riconosciuti ai sensi della presente legge e la tassa scolastica ecce
 massimo riconosciuto per studi all’estero meno l’eventuale importo a disposizione della famiglia per
 il finanziamento dell’istruzione dei figli. Il regolamento può prevedere eccezioni.
 Condizioni
-1Il prestito di studio è concesso per un massimo di tre anni oltre la durata minima prevista
-Art. 17
-per l’intero ciclo di formazione, ritenuto che un determinato anno può essere ripetuto o comportare
-una formazione di pari grado una sola volta.
+
+2 Cpv. modificato dalla L 25.6.2019; in vigore dal 1.6.2020 – BU 2019, 311.
 
 4
 
 431.100
+1Il prestito di studio è concesso per un massimo di tre anni oltre la durata minima prevista
+Art. 17
+per l’intero ciclo di formazione, ritenuto che un determinato anno può essere ripetuto o comportare
+una formazione di pari grado una sola volta.
 2Il prestito di studio è concesso da un importo minimo di fr. 1’000.– annuali fino ad un massimo di
 fr. 50’000.– per l’assolvimento dell’intera formazione. Di regola l’importo annuo non supera i fr.
 10’000.–.
@@ -279,7 +281,7 @@ sette anni, prorogabili fino a dieci per motivi giustificati, la restituzione de
 3A contare dal 1° gennaio dell’anno successivo alla conclusione o all’interruzione degli studi:
 a) i primi due anni sono esenti da interesse;
 b) dal terzo anno viene conteggiato un interesse sull’importo ancora scoperto al tasso d’interesse
-di ritardo per l’ammontare delle imposte ancora scoperte definito dal Consiglio di Stato.2
+di ritardo per l’ammontare delle imposte ancora scoperte definito dal Consiglio di Stato.3
 4Un periodo di tre anni consecutivi fuori corso viene considerato al pari di un’interruzione degli studi.
 5Il reddito percepito durante la formazione può comportare l’inizio del rimborso del prestito di studio.
 6Nel caso di oggettive difficoltà economiche, il prestito di studio può essere trasformato in borsa di
@@ -309,15 +311,16 @@ Art. 21
 secondo.
 2Il salario netto del richiedente che eccede fr. 6’000.– annui viene computato quale suo contributo
 ai costi dello studio.
-Sezione 3
-Assegno di riqualificazione professionale
-2
+
+3
 
 Lett. modificata dalla L 13.12.2018; in vigore dal 5.2.2019 – BU 2019, 36.
 5
 
 431.100
 
+Sezione 3
+Assegno di riqualificazione professionale
 Principi
 1L’assegno di riqualificazione è concesso annualmente ai richiedenti che hanno maturato
 Art. 22
@@ -373,16 +376,15 @@ dalle federazioni sportive sullo statuto di sportivo d’élite.
 2Il Dipartimento competente definisce tramite direttive la qualifica di sportivo d’élite e di talento
 artistico e accerta la necessità di uno studio fuori Cantone.
 Condizioni particolari
-1L’assegno per sportivi d’élite o talenti artistici viene concesso secondo i parametri ed i
-Art. 27
-criteri previsti al capitolo secondo.
-
 6
 
 431.100
+1L’assegno per sportivi d’élite o talenti artistici viene concesso secondo i parametri ed i
+Art. 27
+criteri previsti al capitolo secondo.
 2Il salario netto del richiedente che eccede fr. 6’000.– annui viene computato quale suo contributo
-
 ai costi dello studio.
+
 Sezione 3
 Aiuto al perfezionamento professionale
 Principi
@@ -435,7 +437,6 @@ allo stage ed il certificato d’esame conseguito.
 5La mancata trasmissione della documentazione richiesta comporta la restituzione immediata del
 prestito.
 Limite d’età
-
 7
 
 431.100
@@ -540,11 +541,11 @@ Entrata in vigore
 1Trascorsi i termini per l’esercizio del diritto di referendum la presente legge è pubblicata
 Art. 43
 nel Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato ne fissa l’entrata in vigore.3
+2Il Consiglio di Stato ne fissa l’entrata in vigore.4
 
 Pubblicata nel BU 2015, 184.
 
-3
+4
 
 Entrata in vigore: 1° giugno 2015 - BU 2015, 184.
 9
