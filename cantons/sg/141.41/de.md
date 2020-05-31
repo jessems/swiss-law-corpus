@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "141.41"
 title: "Ermächtigungsverordnung"
 lang: "de"
-version: "2020-04-08"
-source: "https://www.lexfind.ch/tolv/188116/de"
+version: "2020-06-01"
+source: "https://www.lexfind.ch/tolv/188584/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15975"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 141.41
 
 Ermächtigungsverordnung
-vom 4. Januar 2011 (Stand 8. April 2020)
+vom 4. Januar 2011 (Stand 1. Juni 2020)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -192,6 +192,7 @@ Art. 5a
 Art. 6
 Art. 6, Abs. 1
 Art. 6a
+Anhang 1
 Anhang 2
 Anhang 2
 Anhang 2
@@ -199,6 +200,7 @@ Anhang 2
 Anhang 2
 Anhang 2
 Anhang 2
+Anhang 3
 Anhang 3
 Anhang 3
 Anhang 3
@@ -218,8 +220,6 @@ Anhang 5
 Anhang 5
 Anhang 5
 Anhang 5
-Anhang 5
-Anhang 6
 
 4
 
@@ -298,6 +298,7 @@ Vollzugsbeginn
 
 2018-001
 2018-001
+2020-030
 2014-020
 2015-042
 2015-041
@@ -317,6 +318,7 @@ Vollzugsbeginn
 2019-036
 2019-048
 2019-047
+2020-017
 2020-028
 2015-020
 2018-001
@@ -324,11 +326,10 @@ Vollzugsbeginn
 2016-055
 2017-023
 2018-001
-2020-020
-2017-033
 
 05.12.2017
 05.12.2017
+05.05.2020
 03.12.2013
 09.12.2014
 09.12.2014
@@ -348,6 +349,7 @@ Vollzugsbeginn
 16.04.2019
 18.06.2019
 18.06.2019
+24.03.2020
 05.05.2020
 03.02.2015
 05.12.2017
@@ -355,11 +357,10 @@ Vollzugsbeginn
 17.05.2016
 14.03.2017
 05.12.2017
-04.04.2020
-16.05.2017
 
 01.01.2018
 01.01.2018
+01.06.2020
 01.01.2014
 01.01.2015
 01.01.2015
@@ -379,6 +380,7 @@ Vollzugsbeginn
 01.06.2019
 01.08.2019
 01.08.2019
+01.06.2020
 16.03.2020
 01.01.2015
 01.01.2018
@@ -386,20 +388,21 @@ Vollzugsbeginn
 01.06.2016
 01.04.2017
 01.01.2018
-08.04.2020
-01.07.2017
 
 141.41
 Bestimmung
+Anhang 5
 Anhang 6
 Anhang 6
 Anhang 6
+Anhang 6
 Anhang 7
 Anhang 7
 Anhang 7
 Anhang 7
 Anhang 7
 Anhang 7
+Anhang 8
 Anhang 8
 Anhang 8
 Anhang 8
@@ -417,8 +420,13 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
+2020-020
+2017-033
 2017-046
 2018-001
 2019-102
@@ -431,8 +439,11 @@ nGS-Fundstelle
 2017-017
 2018-001
 2019-089
+2020-042
 
 Erlassdatum
+04.04.2020
+16.05.2017
 27.06.2017
 05.12.2017
 10.12.2019
@@ -445,8 +456,11 @@ Erlassdatum
 13.12.2016
 05.12.2017
 03.12.2019
+19.05.2020
 
 Vollzugsbeginn
+08.04.2020
+01.07.2017
 01.10.2017
 01.01.2018
 01.02.2020
@@ -459,6 +473,7 @@ Vollzugsbeginn
 01.06.2017
 01.01.2018
 01.01.2020
+01.06.2020
 
 Änderungstyp
 Grunderlass
@@ -485,8 +500,6 @@ Inhalt geändert
 eingefügt
 geändert
 geändert
-Artikeltitel geändert
-geändert
 
 nGS-Fundstelle
 46–2
@@ -510,7 +523,6 @@ nGS-Fundstelle
 2017-046
 2017-046
 2017-046
-2018-001
 2018-001
 2018-001
 2018-001
@@ -541,7 +553,6 @@ Erlassdatum
 05.12.2017
 05.12.2017
 05.12.2017
-05.12.2017
 
 Vollzugsbeginn
 01.02.2011
@@ -565,7 +576,6 @@ Vollzugsbeginn
 01.10.2017
 01.10.2017
 01.10.2017
-01.01.2018
 01.01.2018
 01.01.2018
 01.01.2018
@@ -595,15 +605,6 @@ Anhang 6
 Art. 1, Abs. 3
 Art. 2, Abs. 1
 Art. 2, Abs. 1, a)
-Art. 5
-
-05.12.2017
-
-01.01.2018
-
-Art. 5, Abs. 1, b)
-
-2018-001
 
 5
 
@@ -611,10 +612,19 @@ Art. 5, Abs. 1, b)
 Erlassdatum Vollzugsbeginn Bestimmung
 05.12.2017
 01.01.2018
-Art. 5a
+Art. 5
 05.12.2017
+05.12.2017
+05.12.2017
+
 01.01.2018
+01.01.2018
+01.01.2018
+
+Art. 5, Abs. 1, b)
+Art. 5a
 Art. 6
+
 05.12.2017
 05.12.2017
 05.12.2017
@@ -635,10 +645,11 @@ Art. 6
 03.12.2019
 10.12.2019
 07.01.2020
+24.03.2020
 04.04.2020
 05.05.2020
-
-6
+05.05.2020
+19.05.2020
 
 01.01.2018
 01.01.2018
@@ -660,8 +671,11 @@ Art. 6
 01.01.2020
 01.02.2020
 01.01.2020
+01.06.2020
 08.04.2020
+01.06.2020
 16.03.2020
+01.06.2020
 
 Art. 6, Abs. 1
 Art. 6a
@@ -683,14 +697,24 @@ Anhang 3
 Anhang 8
 Anhang 6
 Anhang 7
-Anhang 5
 Anhang 3
+Anhang 5
+Anhang 1
+Anhang 3
+Anhang 8
+
+6
 
 Änderungstyp
+Artikeltitel geändert
+geändert
 eingefügt
 Artikeltitel geändert
 geändert
 eingefügt
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -719,7 +743,9 @@ nGS-Fundstelle
 2018-001
 2018-001
 2018-001
+2018-001
 2018-017
+2018-001
 2018-001
 2018-001
 2018-001
@@ -735,13 +761,16 @@ nGS-Fundstelle
 2019-089
 2019-102
 2020-004
+2020-017
 2020-020
+2020-030
 2020-028
+2020-042
 
 141.41
 Anhang
 Ermächtigte Mitarbeiterinnen und Mitarbeiter nach Art. 27
-des Staatsverwaltungsgesetzes vom 16. Juni 1994 1
+des Staatsverwaltungsgesetzes vom 16. Juni 19941
 Staatskanzlei (SK)
 Angelegenheit
 Nr.
@@ -749,7 +778,7 @@ Nr.
 Zuständige
 Dienststelle
 
-SK.A.01
+SK.A.012
 
 Ermächtigte
 Mitarbeiterinnen
@@ -775,10 +804,13 @@ Beurkundung und
 die Beglaubigung
 
 Sachbearbeiterin
-oder Sachbearbeiter der
-Zentralen Dienste
+oder Sachbearbeiter Legalisa­
+tionen der
+Dienststelle
+Informatik und
+Infrastruktur
 
-SK.A.02
+SK.A.022
 
 Staatskanzlei
 
@@ -787,88 +819,86 @@ der Gebühren
 der Regierung und
 der Staatskanzlei
 
-Bundesgesetz über
-Schuldbetreibung
-und Konkurs;
-Einführungsgesetz
-zum Bundesgesetz
-über Schuldbetreibung und Konkurs
+…
 
 Rechnungsführerin
-oder Rechnungsführer der
-Staatskanzlei
-
-SK.A.03
-
-Staatskanzlei
-
-Abschluss
-von Verträgen
-im Bereich
-Drucksachen
-
-1
-
-sGS 140.1.
-
+oder Rechnungsführer der Staatskanzlei, Sachbe­
+arbeiterin oder
+Sachbearbeiter
+Legalisationen,
 Sachbearbeiterin
-oder Sachbearbeiter Publikationen
-des Ratsdienstes:
-Abschluss
-von Verträgen
-bis Fr. 100 000.–
+oder Sachbearbeiter Raumnutzung
+der Dienststelle
+Informatik und
+Infrastruktur
 
-141.41
-Angelegenheit
+SK.A.033
 
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
+…
 
-Nr.
+…
 
-Zuständige
-Dienststelle
+…
 
-SK.A.04
+SK.A.043
 
-Staatskanzlei
+…
 
-Abschluss
-von Verträgen über
-den Einkauf
-von Büromaterial,
-einschliesslich
-Abschluss von
-Miet- und Leasingverträgen
+…
 
-SK.A.05 2
+…
+
+SK.A.052
 
 Staatskanzlei
 
 Erteilung der
 Bewilligung für
 die Nutzung von
-Räumen im Regierungsgebäude,
-ausgenommen
-bei Verzicht auf
-Erhebung der
-Benützungsgebühr
+Räumen im Regierungsgebäude
 
 Verordnung über
 die Raumnutzung
 im Regierungs­
 gebäude
 
-Sachbearbeiterin
-oder
-Sachbear­beiter
-Raumnutzung der
-Zentralen Dienste
+1
+sGS 140.1.
+2
+Geändert durch XIII. Nachtrag vom 5. Mai 2020, nGS 2020-030.
+3	Aufgehoben durch XIII. Nachtrag vom 5. Mai 2020, nGS 2020-030.
 
-SK.A.06 3
+Sachbearbeiterin
+oder Sachbear­
+beiter Raum­
+nutzung, bei
+Verzicht auf
+Erhebung der
+Benützungsgebühr
+Leiterin oder Leiter
+Informatik und
+Infrastruktur
+
+141.41
+Angelegenheit
+Nr.
+
+Zuständige
+Dienststelle
+
+SK.A.06 4
 
 Staatskanzlei
+
+4
+
+Umschreibung
+
+Grundlage
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
 
 Erteilung der
 Bewilligung über
@@ -882,33 +912,10 @@ den Klosterplatz
 in St.Gallen
 
 Leiterin oder
-Leiter der
-Zentralen Dienste
+Leiter Informatik
+und Infrastruktur
 
-Umschreibung
-
-Grundlage
-
-– Leiterin oder
-Leiter der
-Materialzentrale:
-Abschluss
-von Verträgen
-bis Fr. 100 000.–
-– Sachbearbeiterin
-oder Sachbearbeiter Büromaterial und Sachbearbeiterin oder
-Sachbearbeiter
-Druckbereich:
-Abschluss von
-Verträgen bis
-Fr. 10 000.–
-Vorbehalten bleiben höhere Limiten
-für Bezüge aus
-Rahmenverträgen.
-
-2	Eingefügt durch Art. 24 der V über die Raumnutzung im Regierungsgebäude vom 20. September 2011, nGS 46–101 (sGS 141.81).
-3	Eingefügt durch Art. 27 der V über den Klosterplatz in St.Gallen vom 29. Mai 2012, nGS 47–143
-(sGS 732.12).
+Geändert durch XIII. Nachtrag vom 5. Mai 2020, nGS 2020-030.
 
 141.41
 Anhang
@@ -2128,7 +2135,7 @@ Umschreibung
 
 Grundlage
 
-DI.A.01
+DI.A.012
 
 Departement
 des Innern
@@ -2145,10 +2152,16 @@ Zivilgesetzbuch
 
 Leiterin oder
 Leiter des Amtes
-für Bürgerrecht
-und Zivilstand
+für Gemeinden
+und Bürgerrecht,
+Mitarbeiterin oder
+Mitarbeiter des
+juristischen Stabs
+des Amtes für
+Gemeinden und
+Bürgerrecht
 
-DI.A.02
+DI.A.022
 
 Departement
 des Innern
@@ -2163,14 +2176,18 @@ des Einführungsgesetzes zum
 Schweizerischen
 Zivilgesetzbuch
 
-Leiterin oder Leiter
-des Amtes für Bürgerrecht und Zivilstand, juristische
+Leiterin oder
+Leiter des Amtes
+für Gemeinden
+und Bürgerrecht,
 Mitarbeiterin oder
-juristischer Mitarbeiter des Amtes
-für Bürgerrecht
-und Zivilstand
+Mitarbeiter des
+juristischen Stabs
+des Amtes für
+Gemeinden und
+Bürgerrecht
 
-DI.A.03
+DI.A.03 2
 
 Departement
 des Innern
@@ -2187,24 +2204,49 @@ Einführungsgesetzes zum
 Schweizerischen
 Zivilgesetzbuch
 
-Leiterin oder Leiter
-des Amtes für Bürgerrecht und Zivilstand, juristische
+Leiterin oder
+Leiter des Amtes
+für Gemeinden
+und Bürgerrecht,
 Mitarbeiterin oder
-juristischer Mitarbeiter des Amtes
-für Bürgerrecht
-und Zivilstand
+Mitarbeiter des
+juristischen Stabs
+des Amtes für
+Gemeinden und
+Bürgerrecht
 
-DI.A.042
-
-…
-
-…
+DI.A.043
 
 …
 
 …
 
-DI.A.04.013
+…
+
+…
+
+1
+sGS 140.1.
+2
+Geändert durch XII. Nachtrag vom 24. März 2020, nGS 2020-017.
+3	Aufgehoben durch Abschnitt II Ziff. 2 des XI. Nachtrags zur EV zum Schweizerischen Zivilgesetzbuch vom 5. Dezember 2017, nGS 2018-017 (sGS 911.11).
+
+141.41
+Angelegenheit
+Nr.
+
+Zuständige
+Dienststelle
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Umschreibung
+
+Grundlage
+
+DI.A.04.014
 
 Departement
 des Innern
@@ -2222,34 +2264,18 @@ Einführungsverordnung zum
 Schweizerischen
 Zivilgesetzbuch
 
-Leiterin oder Leiter
-und juristische
+Leiterin oder
+Leiter des Amtes
+für Gemeinden
+und Bürgerrecht,
 Mitarbeiterin oder
-juristischer Mitar­beiter des Amtes
-für Bürgerrecht
-und Zivilstand
+Mitarbeiter des
+juristischen Stabs
+des Amtes für
+Gemeinden und
+Bürgerrecht
 
-1
-sGS 140.1.
-2	Aufgehoben durch Abschnitt II Ziff. 2 des XI. Nachtrags zur EV zum Schweizerischen Zivilgesetzbuch vom 5. Dezember 2017, nGS 2018-017 (sGS 911.11).
-3	Eingefügt durch Abschnitt II Ziff. 2 des XI. Nachtrags zur EV zum Schweizerischen Zivilgesetzbuch vom 5. Dezember 2017, nGS 2018-017 (sGS 911.11).
-
-141.41
-Angelegenheit
-Nr.
-
-Zuständige
-Dienststelle
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-Umschreibung
-
-Grundlage
-
-DI.A.04.024
+DI.A.04.02 4
 
 Departement
 des Innern
@@ -2260,20 +2286,26 @@ urteilsfähigen
 Kindes zur
 Adoption
 
-Art. 268abis Abs. 3
-des Schweizerischen Zivilgesetzbuches und Art. 4
-der Einführungsverordnung zum
+Art. 268abis des
+Schweizerischen
+Zivilgesetzbuches
+und Art. 4 der
+Einführungsverordnung zum
 Schweizerischen
 Zivilgesetzbuch
 
-Leiterin oder Leiter
-und juristische
+Leiterin oder
+Leiter des Amtes
+für Gemeinden
+und Bürgerrecht,
 Mitarbeiterin oder
-juristischer Mitarbeiter des Amtes
-für Bürgerrecht
-und Zivilstand
+Mitarbeiter des
+juristischen Stabs
+des Amtes für
+Gemeinden und
+Bürgerrecht
 
-DI.A.04.034
+DI.A.04.03 4
 
 Departement
 des Innern
@@ -2292,12 +2324,16 @@ Einführungsverordnung zum
 Schweizerischen
 Zivilgesetzbuch
 
-Leiterin oder Leiter
-und juristische
+Leiterin oder
+Leiter des Amtes
+für Gemeinden
+und Bürgerrecht,
 Mitarbeiterin oder
-juristischer Mitarbeiter des Amtes
-für Bürgerrecht
-und Zivilstand
+Mitarbeiter des
+juristischen Stabs
+des Amtes für
+Gemeinden und
+Bürgerrecht
 
 DI.A.04.045
 
@@ -2309,7 +2345,7 @@ DI.A.04.045
 
 …
 
-DI.A.04.054
+DI.A.04.05 4
 
 Departement
 des Innern
@@ -2332,12 +2368,12 @@ Einführungsverordnung zum
 Schweizerischen
 Zivilgesetzbuch
 
-Leiterin oder Leiter
-des Amtes für
-Bürgerrecht und
-Zivilstand
+Leiterin oder
+Leiter des Amtes
+für Gemeinden
+und Bürgerrecht
 
-DI.A.05
+DI.A.05 4
 
 Departement
 des Innern
@@ -2347,36 +2383,26 @@ des Bürgerrechts
 eines Findelkindes
 
 Art. 52 Abs. 2 des
-Gesetzes über das
-St.Galler
+Gesetzes über
+das St.Galler
 Bürgerrecht
 
-Leiterin oder Leiter
-des Amtes
-für Bürgerrecht
-und Zivilstand
+Leiterin oder
+Leiter des Amtes
+für Gemeinden
+und Bürgerrecht
 
-DI.A.066
-
-…
-
-…
-
-…
-
-…
-
-4	Eingefügt durch Abschnitt II Ziff. 2 des XI. Nachtrags zur EV zum Schweizerischen Zivilgesetzbuch vom 5. Dezember 2017, nGS 2018-017 (sGS 911.11).
+4	Geändert durch XII. Nachtrag vom 24. März 2020, nGS 2020-017.
 5	Aufgehoben durch X. Nachtrag vom 30. Oktober 2018, nGS 2019-002.
-6	Aufgehoben durch Abschnitt II Ziff. 2 des XI. Nachtrags zur EV zum Schweizerischen Zivilgesetzbuch vom 5. Dezember 2017, nGS 2018-017 (sGS 911.11).
 
 141.41
-Angelegenheit
+
 Nr.
 
 Zuständige
 Dienststelle
 
+Angelegenheit
 Umschreibung
 
 Grundlage
@@ -2384,6 +2410,16 @@ Grundlage
 Ermächtigte
 Mitarbeiterinnen
 und Mitarbeiter
+
+DI.A.06 6
+
+…
+
+…
+
+…
+
+…
 
 DI.A.06.017
 
@@ -2399,20 +2435,22 @@ den in Bürgerrechtsfragen und Übermittlung der Einbürgerungsgesuche
 an die zuständige
 Bundesbehörde
 
-Leiterin oder Leiter
+Leiterin oder
+Leiter des Amtes
+für Gemeinden
+und Bürgerrecht,
+Mitarbeiterin oder
+Mitarbeiter des
+juristischen Stabs
 des Amtes für
-Bürgerrecht und
-Zivilstand, juristische Mitarbeiterin oder juristischer Mitarbeiter
-des Amtes für
-Bürgerrecht und
-Zivilstand, Leiterin
-oder Leiter und
-Sachbearbeiterin
-oder Sachbearbeiter der Abteilung
-Bürgerrecht und
-Namensänderungen
+Gemeinden
+und Bürgerrecht,
+Leiterin oder
+Leiter und Sachbearbeiterin oder
+Sachbearbeiter der
+Abteilung Bürgerrecht und Namensänderungen
 
-DI.A.06.027
+DI.A.06.02 7
 
 Departement
 des Innern
@@ -2426,12 +2464,12 @@ Art. 44 Abs. 2 des
 Gesetzes über das
 St.Galler Bürgerrecht
 
-Leiterin oder Leiter
-des Amtes für
-Bürgerrecht und
-Zivilstand
+Leiterin oder
+Leiter des Amtes
+für Gemeinden
+und Bürgerrecht
 
-DI.A.07
+DI.A.07 7
 
 Departement
 des Innern
@@ -2446,13 +2484,13 @@ Bürgerrecht
 
 Leiterin oder
 Leiter des Amtes
-für Bürgerrecht
-und Zivilstand,
+für Gemeinden
+und Bürgerrecht,
 Leiterin oder
 Leiter der Abteilung Bürgerrecht
 und Namensänderungen
 
-DI.A.08
+DI.A.08 7
 
 Departement
 des Innern
@@ -2467,10 +2505,10 @@ Bürgerrecht
 
 Leiterin oder
 Leiter des Amtes
-für Bürgerrecht
-und Zivilstand
+für Gemeinden
+und Bürgerrecht
 
-DI.A.09
+DI.A.09 7
 
 Departement
 des Innern
@@ -2485,10 +2523,12 @@ Bürgerrecht
 
 Leiterin oder
 Leiter des Amtes
-für Bürgerrecht
-und Zivilstand
+für Gemeinden
+und Bürgerrecht
 
-7	Eingefügt durch Abschnitt II Ziff. 2 des XI. Nachtrags zur EV zum Schweizerischen Zivilgesetzbuch vom 5. Dezember 2017, nGS 2018-017 (sGS 911.11).
+6	Aufgehoben durch Abschnitt II Ziff. 2 des XI. Nachtrags zur EV zum Schweizerischen Zivilgesetzbuch vom 5. Dezember 2017, nGS 2018-017 (sGS 911.11).
+7
+Geändert durch XII. Nachtrag vom 24. März 2020, nGS 2020-017.
 
 141.41
 
@@ -2504,7 +2544,7 @@ Ermächtigte
 Mitarbeiterinnen
 und Mitarbeiter
 
-DI.A.10
+DI.A.10 8
 
 Departement
 des Innern
@@ -2519,10 +2559,10 @@ Bürgerrecht
 
 Leiterin oder
 Leiter des Amtes
-für Bürgerrecht
-und Zivilstand
+für Gemeinden
+und Bürgerrecht
 
-DI.A.11
+DI.A.118
 
 Departement
 des Innern
@@ -2538,8 +2578,9 @@ Gemeindevereinigungsgesetzes
 Leiterin oder
 Leiter des Amtes
 für Gemeinden
+und Bürgerrecht
 
-DI.A.12
+DI.A.128
 
 Departement
 des Innern
@@ -2555,69 +2596,78 @@ und Gemeindeverbände
 Leiterin oder
 Leiter des Amtes
 für Gemeinden
+und Bürgerrecht
 
-DI.A.13
+DI.A.13 9
+
+…
+
+…
+
+…
+
+…
+
+DI.A.13.0110
 
 Departement
 des Innern
 
-AusnahmeArt. 84 Abs. 2 des
+Ausnahmebewilligung für Wohnsitz
+ausserhalb der
+Gemeinde
+
+Art. 84 Abs. 2 des
 Gemeindegesetzes
-bewilligung für
-Wohnsitz ausserhalb
-der Gemeinde
 
 Leiterin oder
 Leiter des Amtes
 für Gemeinden
+und Bürgerrecht
 
-DI.A.14
-
-Departement
+DI.A.13.0210 Departement
 des Innern
 
-Genehmigung der
-Art. 111 Abs. 2
-Ausnahmen von der zweiter Satz des
-Abschreibungsdauer Gemeindegesetzes
+Verfügungen infolge
+aufsichtsrechtlicher
+Prüfungen
+
+Art. 158 Abs. 1
+Bst. b des
+Gemeindegesetzes
 
 Leiterin oder
 Leiter des Amtes
 für Gemeinden
+und Bürgerrecht
 
-DI.A.15
+DI.A.14 9
+
+…
+
+…
+
+…
+
+…
+
+DI.A.15 8
 
 Departement
 des Innern
 
-Kontenrahmen
+Kontenrahmen und
+Finanzkennzahlen
 
-Art. 7 Abs. 2 und 3
-der Verordnung
-über den Finanzhaushalt der
-Gemeinden
+Art. 124a Abs. 2 des
+Gemeindegesetzes
 
 Leiterin oder
 Leiter des Amtes
 für Gemeinden
+und Bürgerrecht
 
-DI.A.16
-
-Departement
-des Innern
-
-Anrechnung
-von Ausgaben im
-Finanzausgleich
-bis Fr. 200 000.–
-
-Art. 36 Abs. 1 Bst. b Leiterin oder
-und Art. 39 Abs. 1
-Leiter des Amtes
-der Vollzugsverord- für Gemeinden
-nung zum Finanzausgleichsgesetz
-
-DI.A.17 8
+DI.A.16 9
 
 …
 
@@ -2627,7 +2677,17 @@ DI.A.17 8
 
 …
 
-DI.A.189
+DI.A.17 11
+
+…
+
+…
+
+…
+
+…
+
+DI.A.18 12
 
 …
 
@@ -2639,9 +2699,12 @@ DI.A.189
 
 Nr.
 
-8	Aufgehoben durch Abschnitt II Ziff. 1 des XIV. Nachtrags zur VV zum Gesetz über die Urnenabstimmungen vom 11. Dezember 2018, nGS 2019-020.
+8	Geändert durch XII. Nachtrag vom 24. März 2020, nGS 2020-017.
 9
-Aufgehoben durch III. Nachtrag vom 11. Juni 2013, nGS 2013-001.
+Aufgehoben durch XII. Nachtrag vom 24. März 2020, nGS 2020-017.
+10 Eingefügt durch XII. Nachtrag vom 24. März 2020, nGS 2020-017.
+11	Aufgehoben durch Abschnitt II Ziff. 1 des XIV. Nachtrags zur VV zum Gesetz über die Urnenabstimmungen vom 11. Dezember 2018, nGS 2019-020 (sGS 125.31).
+12 Aufgehoben durch III. Nachtrag vom 11. Juni 2013, nGS 2013-001.
 
 141.41
 Angelegenheit
@@ -2658,7 +2721,7 @@ Umschreibung
 
 Grundlage
 
-DI.A.1910
+DI.A.1913
 
 Departement
 des Innern
@@ -2770,7 +2833,7 @@ Leiter der Abteilung Familie und
 Sozialhilfe des
 Amtes für Soziales
 
-10	Geändert durch Art. 49 der V über die soziale Sicherung und Integration von Menschen mit
+13	Geändert durch Art. 49 der V über die soziale Sicherung und Integration von Menschen mit
 Behinderung vom 11. Dezember 2012, nGS 48–38 (sGS 381.41).
 
 141.41
@@ -2788,7 +2851,7 @@ Umschreibung
 
 Grundlage
 
-DI.A.2411
+DI.A.2414
 
 Departement
 des Innern
@@ -2812,7 +2875,7 @@ der Abteilung
 Behinderung des
 Amtes für Soziales
 
-DI.A.2512
+DI.A.2515
 
 Departement
 des Innern
@@ -2838,7 +2901,7 @@ Abteilung
 Alter des Amtes
 für Soziales
 
-DI.A.2612
+DI.A.2615
 
 Departement
 des Innern
@@ -2899,9 +2962,9 @@ Zivilgesetzbuch
 Leiterin oder
 Leiter Rechtsdienst
 
-11	Geändert durch Art. 49 der V über die soziale Sicherung und Integration von Menschen mit
+14	Geändert durch Art. 49 der V über die soziale Sicherung und Integration von Menschen mit
 Behinderung vom 11. Dezember 2012, nGS 48–38 (sGS 381.41).
-12 Fassung gemäss II. Nachtrag vom 10. Januar 2012, nGS 47–1.
+15 Fassung gemäss II. Nachtrag vom 10. Januar 2012, nGS 47–1.
 
 141.41
 Angelegenheit
@@ -2945,7 +3008,7 @@ im Ausland
 Leiterin oder
 Leiter Rechtsdienst
 
-DI.A.3013
+DI.A.3016
 
 Departement
 des Innern
@@ -2965,7 +3028,7 @@ Familie und
 Sozialhilfe des
 Amtes für Soziales
 
-DI.A.3114
+DI.A.3117
 
 Departement
 des Innern
@@ -2986,7 +3049,7 @@ Leiterin oder Leiter
 des Amtes für
 Soziales
 
-DI.A.3214
+DI.A.3217
 
 Departement
 des Innern
@@ -3006,7 +3069,7 @@ Integration von
 Menschen mit
 Behinderung
 
-DI.A.3314
+DI.A.3317
 
 Departement
 des Innern
@@ -3029,8 +3092,8 @@ der Abteilung
 Behinderung des
 Amtes für Soziales
 
-13	Geändert durch Art. 10 der V über die Entschädigung und den Spesenersatz bei Beistandschaften vom 11. Dezember 2012, nGS 48–47 (sGS 912.51).
-14	Eingefügt durch Art. 49 der V über die soziale Sicherung und Integration von Menschen mit
+16	Geändert durch Art. 10 der V über die Entschädigung und den Spesenersatz bei Beistandschaften vom 11. Dezember 2012, nGS 48–47 (sGS 912.51).
+17	Eingefügt durch Art. 49 der V über die soziale Sicherung und Integration von Menschen mit
 Behinderung vom 11. Dezember 2012, nGS 48–38 (sGS 381.41).
 
 141.41
@@ -3048,7 +3111,7 @@ Umschreibung
 
 Grundlage
 
-DI.A.3415
+DI.A.3418
 
 Departement
 des Innern
@@ -3069,7 +3132,7 @@ der Abteilung
 Behinderung des
 Amtes für Soziales
 
-DI.A.3516
+DI.A.3519
 
 Departement
 des Innern
@@ -3087,7 +3150,7 @@ Leiterin oder Leiter
 des Amtes für
 Soziales
 
-DI.A.3617
+DI.A.36 20
 
 Departement
 des Innern
@@ -3115,11 +3178,11 @@ Adoptiv- und
 Pflegefamilien des
 Amtes für Soziales
 
-DI.B.01.01
+DI.B.01.0121
 
 Amt für
-Bürgerrecht
-und Zivilstand
+Gemeinden
+und Bürgerrecht
 
 Führung des
 Sonderzivilstandsamtes
@@ -3130,16 +3193,15 @@ Zivilstandsverordnung (Art. 3 Abs. 1
 der kantonalen
 Zivilstandsverordnung)
 
-Leiterin oder
-Leiter der
-Abteilung
-Zivilstand
+Leiterin oder Leiter
+der Abteilung
+Zivilstandswesen
 
-DI.B.01.02
+DI.B.01.0221
 
 Amt für
-Bürgerrecht
-und Zivilstand
+Gemeinden
+und Bürgerrecht
 
 Verfügungen betreffend ausländische
 Entscheidungen
@@ -3149,22 +3211,22 @@ und Urkunden
 Art. 23 der
 eidgenössischen
 Zivilstandsverordnung
+(Art. 4 der kantonalen Zivilstandsverordnung)
 
-Leiterin oder
-Leiter der Abteilung Zivilstand
-und juristische
-Sachbearbeiterin
-oder juristischer
-Sachbearbeiter
-des Amtes für
-Bürgerrecht und
-Zivilstand
+Leiterin oder Leiter
+der Abteilung
+Zivilstandswesen
+und Mitarbeiterin
+oder Mitarbeiter
+des juristischen
+Stabs
 
-15	Eingefügt durch Art. 49 der V über die soziale Sicherung und Integration von Menschen mit
+18	Eingefügt durch Art. 49 der V über die soziale Sicherung und Integration von Menschen mit
 Behinderung vom 11. Dezember 2012, nGS 48–38 (sGS 381.41).
-16	Eingefügt durch Art. 12 der V über gemischte Einrichtungen vom 11. Dezember 2012, nGS
+19	Eingefügt durch Art. 12 der V über gemischte Einrichtungen vom 11. Dezember 2012, nGS
 48–37 (sGS 381.11).
-17	Eingefügt durch X. Nachtrag vom 30. Oktober 2018, nGS 2019-002.
+20	Eingefügt durch X. Nachtrag vom 30. Oktober 2018, nGS 2019-002.
+21 Geändert durch XII. Nachtrag vom 24. März 2020, nGS 2020-017.
 
 141.41
 Angelegenheit
@@ -3181,11 +3243,11 @@ Umschreibung
 
 Grundlage
 
-DI.B.01.03
+DI.B.01.03 22
 
 Amt für
-Bürgerrecht
-und Zivilstand
+Gemeinden
+und Bürgerrecht
 
 Beurkundungen
 von ausländischen
@@ -3206,13 +3268,14 @@ der kantonalen
 Zivilstandsverordnung)
 
 Sonderzivilstandsbeamtin oder
-Sonderzivilstandsbeamter der Abteilung Zivilstand
+Sonderzivilstandsbeamter der
+Abteilung Zivilstandswesen
 
-DI.B.01.04
+DI.B.01.04 22
 
 Amt für
-Bürgerrecht
-und Zivilstand
+Gemeinden
+und Bürgerrecht
 
 Weitere Verfügungen Art. 5 der kantoals Aufsichtsbehörde nalen Zivilstandsim Zivilstandswesen verordnung,
 Art. 17 Abs. 1 und 3,
@@ -3231,13 +3294,17 @@ Leiterin oder
 Leiter und Sachbearbeiterin oder
 Sachbearbeiter
 der Abteilung
-Zivilstand
+Zivilstandswesen
+und Mitarbeiterin
+oder Mitarbeiter
+des juristischen
+Stabs
 
-DI.B.01.05
+DI.B.01.05 22
 
 Amt für
-Bürgerrecht
-und Zivilstand
+Gemeinden
+und Bürgerrecht
 
 Erhebung der
 Gebühren in
@@ -3286,6 +3353,8 @@ Sachbearbeiterin
 oder
 Sachbearbeiter
 
+22	Geändert durch XII. Nachtrag vom 24. März 2020, nGS 2020-017.
+
 141.41
 Angelegenheit
 
@@ -3321,7 +3390,7 @@ Sachbearbeiterin
 oder
 Sachbearbeiter
 
-DI.B.03.0118
+DI.B.03.0123
 
 Amt für
 Soziales
@@ -3345,7 +3414,7 @@ beiterin oder
 Sachbearbeiter der
 IVSE-Verbindungsstelle
 
-DI.B.03.0218
+DI.B.03.02 23
 
 Amt für
 Soziales
@@ -3409,7 +3478,7 @@ Abteilung Kinder
 und Jugend des
 Amtes für Soziales
 
-18	Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+23	Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
 
 141.41
 Angelegenheit
@@ -3426,7 +3495,7 @@ Umschreibung
 
 Grundlage
 
-DI.B.03.0419
+DI.B.03.04 24
 
 Amt für
 Soziales
@@ -3452,7 +3521,7 @@ der Abteilung
 Behinderung des
 Amtes für Soziales
 
-DI.B.03.0520
+DI.B.03.05 25
 
 Amt für
 Soziales
@@ -3471,7 +3540,7 @@ Leiterin oder
 Leiter der
 Abteilung Alter
 
-DI.B.03.0621
+DI.B.03.06 26
 
 Amt für
 Soziales
@@ -3492,7 +3561,7 @@ Leiterin oder Leiter
 des Amtes für
 Soziales
 
-DI.B.03.07 22
+DI.B.03.07 27
 
 Amt für
 Soziales
@@ -3517,7 +3586,7 @@ der Abteilung
 Familie und
 Sozialhilfe
 
-DI.B.03.0823
+DI.B.03.08 28
 
 Amt für
 Soziales
@@ -3539,14 +3608,14 @@ Sachbearbeiter
 der Sozialhilfe des
 Amtes für Soziales
 
-19	Geändert durch Art. 49 der V über die soziale Sicherung und Integration von Menschen mit
+24	Geändert durch Art. 49 der V über die soziale Sicherung und Integration von Menschen mit
 Behinderung vom 11. Dezember 2012, nGS 48–38 (sGS 381.41).
-20 Fassung gemäss II. Nachtrag vom 10. Januar 2012, nGS 47–1.
-21	Eingefügt durch Art. 12 der V über gemischte Einrichtungen vom 11. Dezember 2012, nGS
+25 Fassung gemäss II. Nachtrag vom 10. Januar 2012, nGS 47–1.
+26	Eingefügt durch Art. 12 der V über gemischte Einrichtungen vom 11. Dezember 2012, nGS
 48–37 (sGS 381.11).
-22	Eingefügt durch Art. 19 der V über die Aufnahme von Pflege- und Tagespflege­kindern vom
+27	Eingefügt durch Art. 19 der V über die Aufnahme von Pflege- und Tagespflege­kindern vom
 4. Dezember 2012, nGS 48–46 (sGS 912.3).
-23	Eingefügt durch Abschnitt II des XII. Nachtrags zur EV zum Schweizerischen Zivilgesetzbuch
+28	Eingefügt durch Abschnitt II des XII. Nachtrags zur EV zum Schweizerischen Zivilgesetzbuch
 vom 16. April 2019, nGS 2019-036 (sGS 911.11).
 
 141.41
@@ -3564,7 +3633,7 @@ Umschreibung
 
 Grundlage
 
-DI.B.03.0924
+DI.B.03.0929
 
 Amt für
 Soziales
@@ -3587,9 +3656,9 @@ Controlling, IVSE
 und Informatik des
 Amtes für Soziales
 
-DI.B.0425
+DI.B.04 30
 
-Grundbuchinspektorat
+Grundbuchaufsicht
 
 Entscheid über
 Bewilligungspflicht,
@@ -3605,31 +3674,32 @@ Bst. a des Bundesgesetzes über
 den Erwerb von
 Grundstücken
 durch Personen im
-Ausland (BewG)26;
+Ausland (BewG);
 Art. 6 Abs. 1 des Einführungs­gesetzes
 zum Bundesgesetz
 über den Erwerb
 von Grundstücken
 durch Personen im
-Ausland 26
+Ausland
 
 Juristische
 Mitarbeiterin
 oder juristischer
 Mitarbeiter
-des Grundbuchinspektorats
+der Abteilung
+Grundbuchaufsicht
 
-DI.B.0528
-
-…
-
-…
+DI.B.05 31
 
 …
 
 …
 
-DI.B.05.0129
+…
+
+…
+
+DI.B.05.0132
 
 Amt für Kultur
 
@@ -3646,15 +3716,12 @@ Leiterin oder Leiter
 der Abteilung
 Denkmalpflege
 
-24	Eingefügt durch Abschnitt II der V über die Finanzierung der familienergänzenden Kinderbetreuung im Zusammenhang mit dem Coronavirus vom 5. Mai 2020, nGS 2020-028
+29	Eingefügt durch Abschnitt II der V über die Finanzierung der familienergänzenden Kinderbetreuung im Zusammenhang mit dem Coronavirus vom 5. Mai 2020, nGS 2020-028
 (sGS 221.201).
-25 Eingefügt durch III. Nachtrag vom 11. Juni 2013, nGS 2013-001.
-26 SR 211.412.41.
-27 sGS 914.1.
-28	Aufgehoben durch Abschnitt II der V über Kantonsbeiträge an unbewegliche Kulturgüter
-vom 19. Juni 2018, nGS 2018-052.
-29	Aufgehoben durch Abschnitt II Ziff. 2 der Kulturerbeverordnung vom 18. Juni 2019, nGS
-2019-048.
+30	Geändert durch XII. Nachtrag vom 24. März 2020, nGS 2020-017.
+31	Aufgehoben durch Abschnitt II der V über Kantonsbeiträge an unbewegliche Kulturgüter
+vom 19. Juni 2018, nGS 2018-052 (sGS 277.11).
+32	Eingefügt durch VIII. Nachtrag vom 27. Juni 2017, nGS 2017-046.
 
 141.41
 Angelegenheit
@@ -3668,7 +3735,7 @@ Nr.
 Zuständige
 Dienststelle
 
-DI.B.05.0230
+DI.B.05.0233
 
 Amt für Kultur
 
@@ -3687,7 +3754,7 @@ Leiterin oder Leiter
 der Abteilung
 Archäologie
 
-DI.B.05.0330
+DI.B.05.0334
 
 …
 
@@ -3697,7 +3764,7 @@ DI.B.05.0330
 
 …
 
-DI.B.05.0431
+DI.B.05.04 35
 
 Amt für Kultur
 
@@ -3715,7 +3782,7 @@ Leiterin oder Leiter
 der Abteilung
 Archäologie
 
-DI.B.05.0532
+DI.B.05.05 35
 
 Amt für Kultur
 
@@ -3733,7 +3800,7 @@ Leiterin oder Leiter
 der Abteilung
 Archäologie
 
-DI.B.05.0632
+DI.B.05.06 35
 
 Amt für Kultur
 
@@ -3758,12 +3825,11 @@ Umschreibung
 
 Grundlage
 
-30	Aufgehoben durch Abschnitt II Ziff. 2 der Kulturerbeverordnung vom 18. Juni 2019, nGS
-2019-048.
-31	Eingefügt durch Abschnitt II Ziff. 2 der Kulturerbeverordnung vom 18. Juni 2019, nGS
-2019-048.
-32	Eingefügt durch Abschnitt II Ziff. 2 der Kulturerbeverordnung vom 18. Juni 2019, nGS
-2019-048.
+33	Eingefügt durch VIII. Nachtrag vom 27. Juni 2017, nGS 2017-046.
+34	Aufgehoben durch Abschnitt II Ziff. 2 der Kulturerbeverordnung vom 18. Juni 2019, nGS
+2019-048 (sGS 277.12).
+35	Eingefügt durch Abschnitt II Ziff. 2 der Kulturerbeverordnung vom 18. Juni 2019, nGS
+2019-048 (sGS 277.12).
 
 141.41
 Anhang
@@ -7856,11 +7922,11 @@ departement
 Verfügung von
 Verwarnung,
 Verweis oder Busse
-gegenüber
+sowie von anderweitigen Massnahmen gegenüber
 Medizinalpersonen
 
-Art. 43 des
-eidgenössischen
+Art. 43 und Art. 41
+Abs. 2 des eidgenössischen
 Medizinalberufe­
 gesetzes
 
@@ -7874,12 +7940,12 @@ Gesundheitsdepartement
 Verfügung von
 Verwarnung,
 Verweis oder Busse
-gegenüber
+sowie von anderweitigen Massnahmen gegenüber
 Psychotherapeutinnen und
 Psychotherapeuten
 
-Art. 30 des
-eidgenössischen
+Art. 30 und Art. 28
+Abs. 2 des eidgenössischen
 Psychologieberufegesetzes
 
 Leiterin oder Leiter
@@ -7890,21 +7956,22 @@ GD.A.176
 Gesundheitsdepartement
 
 Verfügung von
-Art. 46 Abs. 3
 Verwarnung,
-des Gesundheits­
 Verweis oder Busse
+sowie von anderweitigen Massnahmen gegenüber
+Personen, die
+selbständig einen
+Beruf der Gesundheitspflege ausüben
+
+Art. 19 und Art. 17 Leiterin oder Leiter
+Abs. 2 des eidgeRechtsdienst
+nössischen
+Gesundheitsberufegesetzes sowie
+Art. 46 Abs. 3
+des Gesundheits­
 gesetzes
-gegenüber Personen,
-die selbständig
-einen Beruf der
-Gesundheitspflege
-ausüben
 
-Leiterin oder Leiter
-Rechtsdienst
-
-GD.A.186
+GD.A.187
 
 Gesundheitsdepartement
 
@@ -7921,9 +7988,103 @@ Generalsekretärin
 oder General­
 sekretär
 
-GD.B.01.015
+GD.A.198
 
-Amt für
+Gesundheitsdepartement
+
+Erteilung von
+Berufsausübungs­
+bewilligungen für
+Medizinalpersonen
+
+Art. 34 des
+eidgenössischen
+Medizinal­berufegesetzes
+
+Leiterin oder Leiter
+Rechtsdienst
+
+5
+6
+7
+8
+
+Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+Geändert durch XIV. Nachtrag vom 19. Mai 2020, nGS 2020-042.
+Eingefügt durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+Eingefügt durch XIV. Nachtrag vom 19. Mai 2020, nGS 2020-042.
+
+141.41
+Angelegenheit
+Zuständige
+Dienststelle
+
+Nr.
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Umschreibung
+
+Grundlage
+
+GD.A.209
+
+Gesundheitsdepartement
+
+Erteilung von
+Berufsausübungs­
+bewilligungen für
+Psychotherapeutinnen und Psychotherapeuten
+
+Art. 22 des
+eidgenössischen
+Psychologieberufegesetzes
+
+Leiterin oder Leiter
+Rechtsdienst
+
+GD.A.219
+
+Gesundheitsdepartement
+
+Erteilung von
+Berufsausübungs­
+bewilligungen für
+Personen, die
+selbständig einen
+Beruf der Gesundheitspflege ausüben
+
+Art. 11 des
+eidgenössischen
+Gesundheitsberufegesetzes
+sowie Art. 46 des
+Gesundheits­
+gesetzes
+
+Leiterin oder Leiter
+Rechtsdienst
+
+GD.A.229
+
+Gesundheitsdepartement
+
+Erteilung von
+Betriebsbewilligungen für medizinische Laboratorien,
+medizinische
+Institute, Rettungsund Transportdienste sowie
+Organisationen der
+Hilfe und Pflege zu
+Hause
+
+Art. 51 des
+Gesundheits­gesetzes
+
+Leiterin oder Leiter
+Rechtsdienst
+
+GD.B.01.0110 Amt für
 Verbraucherschutz und
 Veterinärwesen
 
@@ -7947,10 +8108,6 @@ Fachassistent
 
 GD.B.01.02
 
-Amt für
-Verbraucherschutz und
-Veterinärwesen
-
 Verfügungen
 im Rahmen
 der Lebensmittelkontrolle
@@ -7964,29 +8121,32 @@ Kantonschemikerin
 oder
 Kantonschemiker
 
-5
-6
+9
+10
 
+Amt für
+Verbraucherschutz und
+Veterinärwesen
+
+Eingefügt durch XIV. Nachtrag vom 19. Mai 2020, nGS 2020-042.
 Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
-Eingefügt durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
 
 141.41
 Angelegenheit
+Nr.
+
+Zuständige
+Dienststelle
 
 Ermächtigte
 Mitarbeiterinnen
 und Mitarbeiter
 
-Zuständige
-Dienststelle
-
 Umschreibung
 
 Grundlage
 
-GD.B.01.037
-
-Amt für
+GD.B.01.0311 Amt für
 Verbraucherschutz und
 Veterinärwesen
 
@@ -8007,9 +8167,7 @@ leitende Mitar­
 beitende des
 kantonalen Labors
 
-GD.B.01.047
-
-Amt für
+GD.B.01.0411 Amt für
 Verbraucherschutz und
 Veterinärwesen
 
@@ -8031,10 +8189,6 @@ inspektor
 
 GD.B.01.05
 
-Amt für
-Verbraucherschutz und
-Veterinärwesen
-
 Vollzug
 eidgenössische
 Chemikaliengesetzgebung
@@ -8050,12 +8204,6 @@ Kantonschemikerin
 oder Kantonschemiker und
 Chemikalieninspektorin
 oder Chemikalieninspektor
-
-GD.B.01.068
-
-Amt für
-Verbraucherschutz und
-Veterinär­­wesen
 
 Verfügungen im
 Rahmen der
@@ -8075,9 +8223,33 @@ amtlicher Fachexperte sowie
 amtliche Fachassistentin oder
 amtlicher Fachassistent
 
-GD.B.01.078
-
 Amt für
+Verbraucherschutz und
+Veterinärwesen
+
+GD.B.01.0612 Amt für
+Verbraucherschutz und
+Veterinär­­wesen
+
+11 Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+12	Eingefügt durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+
+141.41
+Angelegenheit
+Nr.
+
+Zuständige
+Dienststelle
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Umschreibung
+
+Grundlage
+
+GD.B.01.0713 Amt für
 Verbraucherschutz und
 Veterinär­wesen
 
@@ -8098,32 +8270,7 @@ Fachassistentin
 oder amtlicher
 Fachassistent
 
-Nr.
-
-7
-8
-
-Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
-Eingefügt durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
-
-141.41
-Angelegenheit
-Nr.
-
-Zuständige
-Dienststelle
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-Umschreibung
-
-Grundlage
-
-GD.B.01.089
-
-Amt für
+GD.B.01.0813 Amt für
 Verbraucherschutz und
 Veterinär­wesen
 
@@ -8142,9 +8289,7 @@ Fachassistentin
 oder amtlicher
 Fachassistent
 
-GD.B.01.099
-
-Amt für
+GD.B.01.0913 Amt für
 Verbraucherschutz und
 Veterinär-­
 wesen
@@ -8176,6 +8321,10 @@ amtlicher Fachassistent: Tierschutz, Tierseuchen,
 Tierarzneimittel
 und Lebensmittel
 
+GD.B.01.1014 Amt für
+Verbraucherschutz und
+Veterinärwesen
+
 Verfügung
 betreffend
 Einschränkung der
@@ -8192,11 +8341,6 @@ sowie Fachbearbeiterin oder Fach­bearbeiter der Abteilung Tierschutz
 und auffällige
 Hunde
 
-GD.B.01.1010 Amt für
-Verbraucherschutz und
-Veterinärwesen
-
-9
-Eingefügt durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
-10	Eingefügt durch Abschnitt II Ziff. 1 der Hundeverordnung vom 3. Dezember 2019, nGS
+13 Eingefügt durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+14	Eingefügt durch Abschnitt II Ziff. 1 der Hundeverordnung vom 3. Dezember 2019, nGS
 2019-089.
