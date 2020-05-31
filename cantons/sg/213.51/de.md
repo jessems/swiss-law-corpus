@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "213.51"
 title: "Gesetz über den Lohn der Volksschul-Lehrpersonen"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/213.51/versions/2434/show_as_json"
+version: "2020-06-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/213.51/versions/3215/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15348"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über den Lohn der Volksschul-Lehrpersonen
 
 (LLG)
 
-vom 16.09.2014 (Stand 01.08.2015)
+vom 16.09.2014 (Stand 01.06.2020)
 
 Der Kantonsrat des Kantons St.Gallen
 
@@ -105,7 +105,7 @@ als Gesetz:[^4]
 
 <sup>1</sup> Die Lehrperson erhält nach Vollendung des 10. und 20. Arbeitsjahrs eine Treueprämie von je einem halben Monatslohn. Die Vorschriften für das Staatspersonal werden sachgemäss angewendet.[^14]
 
-<sup>2</sup> Die Lehrperson[^15] mit unbefristetem Arbeitsverhältnis und einem Beschäftigungsgrad von wenigstens 40 Prozent im Kindergarten oder wenigstens 50 Prozent in der Primarschlule oder auf der Oberstufe absolviert nach Vollendung des 15. und 25. Arbeitsjahrs unter Lohnfortzahlung eine Intensivweiterbildung von je einem halben Semester. Der Erziehungsrat erlässt nähere Vorschriften.
+<sup>2</sup> Die Lehrperson[^15] mit unbefristetem Arbeitsverhältnis und einem Beschäftigungsgrad von wenigstens 40 Prozent im Kindergarten oder wenigstens 50 Prozent in der Primarschlule oder auf der Oberstufe absolviert nach Vollendung des 15. und 25. Arbeitsjahrs unter Lohnfortzahlung eine Intensivweiterbildung von je einem halben Semester. Der Bildungsrat erlässt nähere Vorschriften.\*
 
 nGS 2015-059
 
@@ -114,12 +114,14 @@ nGS 2015-059
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 2015-059 | 16.09.2014 | 01.08.2015 |
+| Art. 6, Abs. 2 | geändert | 2019-045 | 14.08.2018 | 01.06.2020 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 16.09.2014 | 01.08.2015 | Erlass | Grunderlass | 2015-059 |
+| 14.08.2018 | 01.06.2020 | Art. 6, Abs. 2 | geändert | 2019-045 |
 
 [^1]: ABl 2014, 127 ff.
 [^2]: sGS 111.1.
