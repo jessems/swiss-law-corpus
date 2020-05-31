@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "331"
 title: "Straf- und Justizvollzugsgesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://zh.odat.ch/cc/331-108.html"
+version: "2020-06-01"
+source: "https://zh.odat.ch/cc/331-109.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22445"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -148,6 +148,16 @@ Die für das Ausländerrecht zuständige Direktion des Regierungsrates vollzieht
 
 Der Regierungsrat ist für die Wahl der Kommission im Sinne von Art. 62 d und 64 b StGB[^3] zuständig. Er regelt die Einzelheiten in einer Verordnung.
 
+###### § 18a[^13] Datenschutzberatung
+
+<sup>1</sup> Die für den Vollzug zuständige Amtsstelle bezeichnet eine für die Datenschutzberatung zuständige Person.
+
+<sup>2</sup> Diese hat folgende Aufgaben:
+
+- a. Sie berät und unterstützt die Strafvollzugsbehörden bei der Bearbeitung von Personendaten.
+- b. Sie nimmt Datenschutz-Folgenabschätzungen gemäss § 10 Abs. 1 des Gesetzes über die Information und den Datenschutz vom 12. Februar 2007[^14] vor.
+- c. Sie ist Ansprechperson der oder des Beauftragten für den Datenschutz und arbeitet mit dieser oder diesem zusammen.
+
 ###### § 19 Justizvollzugskommission
 
 Der Regierungsrat kann zur Beratung in grundsätzlichen Fragen eine Justizvollzugskommission bestellen, die sich aus Vertreterinnen und Vertretern der Strafjustiz und der Politik zusammensetzt.
@@ -162,7 +172,7 @@ Der Regierungsrat kann zur Beratung in grundsätzlichen Fragen eine Justizvollzu
 
 <sup>3</sup> Die verurteilte Person hat daran mitzuwirken, das Vollzugsziel zu erreichen.
 
-###### § 21[^13]
+###### § 21[^15]
 
 ###### § 22[^11] Sicherheitshaft – a. Vor nachträglichen Entscheiden des Gerichts
 
@@ -256,7 +266,7 @@ Zur Aufrechterhaltung oder Wiederherstellung der betrieblichen Sicherheit oder O
 
 <sup>2</sup> Der Rekurs hat keine aufschiebende Wirkung, es sei denn, diese werde ausdrücklich erteilt.
 
-<sup>3</sup> Im Übrigen richtet sich das Verfahren nach dem Verwaltungsrechtspflegegesetz[^14].
+<sup>3</sup> Im Übrigen richtet sich das Verfahren nach dem Verwaltungsrechtspflegegesetz[^16].
 
 ###### § 24 Dienstleistungen
 
@@ -282,7 +292,7 @@ Zur Aufrechterhaltung oder Wiederherstellung der betrieblichen Sicherheit oder O
 
 <sup>3</sup> Lautet das Urteil oder der Vollzugsentscheid auf eine ambulante oder stationäre Massnahme und ist die verurteilte Person mit dem sofortigen Vollzugsantritt einverstanden, teilt das Gericht dem Amt diesen Entscheid unter Beilage der Akten unverzüglich mit.
 
-###### § 26[^15] Bekanntgabe von Personendaten an Amtsstellen und Betroffene
+###### § 26[^17] Bekanntgabe von Personendaten an Amtsstellen und Betroffene
 
 <sup>1</sup> Nach rechtskräftiger Verurteilung einer Person und bei Vollzugsanordnungen in hängigen Verfahren stellen Strafverfolgungsbehörden und Gerichte der für den Vollzug zuständigen Amtsstelle auf deren Verlangen sämtliche für den Vollzug erforderlichen Akten zu.
 
@@ -294,22 +304,22 @@ Zur Aufrechterhaltung oder Wiederherstellung der betrieblichen Sicherheit oder O
 
 <sup>5</sup> Die Vollzugsakten umfassen nebst den grundlegenden Akten des Untersuchungs- und Gerichtsverfahrens die für das Vollzugsverfahren wesentlichen Gutachten, Berichte, Protokolle und Verfügungen.
 
-###### § 27[^16]
+###### § 27[^18]
 
-###### § 27a[^17] Aktenaufbewahrung
+###### § 27a[^19] Aktenaufbewahrung
 
 <sup>1</sup> Die für den Vollzug zuständige Amtsstelle bewahrt ihre Akten nach Abschluss des Vollzugsverfahrens während 15 Jahren auf.
 
 <sup>2</sup> Der Regierungsrat beschränkt durch Verordnung die Zugriffsrechte für die Zeit nach Ablauf von zehn Jahren.
 
-###### § 27b[^17] Zugriff auf Vollzugsdaten – a. Zugriffsberechtigte
+###### § 27b[^19] Zugriff auf Vollzugsdaten – a. Zugriffsberechtigte
 
 Die für den Vollzug zuständige Amtsstelle gewährt folgenden Stellen direkten elektronischen Zugriff auf die Vollzugsdaten, einschliesslich Personendaten und besonderer Personendaten, von hängigen und abgeschlossenen Verfahren:
 
 - a. den Strafverfolgungsbehörden gemäss § 86 Abs. 1 lit. b und c GOG[^9],
 - b. der Kantonspolizei und den kommunalen Polizeien.
 
-###### § 27c[^17] b. Voraussetzungen und Umfang des Zugriffs
+###### § 27c[^19] b. Voraussetzungen und Umfang des Zugriffs
 
 <sup>1</sup> Der Zugriff ist zulässig, wenn die Daten der berechtigten Amtsstelle wesentliche Aufschlüsse geben können, insbesondere zur Erforschung des Aufenthaltsortes von Personen.
 
@@ -323,11 +333,11 @@ Der verurteilten Person zustehende Versicherungsleistungen für Behandlungen wer
 
 ###### § 29[^11] Rechtsmittel
 
-<sup>1</sup> Anordnungen der Verwaltungsbehörden können gemäss dem Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^14] angefochten werden.[^18]
+<sup>1</sup> Anordnungen der Verwaltungsbehörden können gemäss dem Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^16] angefochten werden.[^20]
 
 <sup>2</sup> Betrifft eine Anordnung Vollzugsöffnungen gemäss Art. 75 a Abs. 2 StGB[^3] gegenüber einer verwahrten oder zu lebenslänglicher Freiheitsstrafe verurteilten Person, ist die Oberstaatsanwaltschaft zur Erhebung von Rechtsmitteln legitimiert.
 
-<sup>3</sup> Betrifft die Anordnung der Vollzugsöffnung eine Person, die eine Tat gemäss Art. 64 Abs. 1 StGB[^3] begangen hat, hat die Oberstaatsanwaltschaft im Beschwerdeverfahren vor Verwaltungsgericht Parteistellung.[^19]
+<sup>3</sup> Betrifft die Anordnung der Vollzugsöffnung eine Person, die eine Tat gemäss Art. 64 Abs. 1 StGB[^3] begangen hat, hat die Oberstaatsanwaltschaft im Beschwerdeverfahren vor Verwaltungsgericht Parteistellung.[^21]
 
 ###### § 30 Aufsichtsbeschwerde
 
@@ -365,11 +375,11 @@ Der Regierungsrat kann mit andern Kantonen Vereinbarungen treffen
 
 <sup>2</sup> Die Jugendanwältin oder der Jugendanwalt zieht die Organe der Jugendhilfe bei, namentlich wenn diese sich mit dem Fall schon befasst haben.
 
-###### § 34[^13]
+###### § 34[^15]
 
 ###### § 35[^11] Rechtsmittel
 
-Entscheide, die nicht gemäss Art. 43 JStPO[^12] anfechtbar sind, können gemäss dem Verwaltungsrechtspflegegesetz[^14] angefochten werden.
+Entscheide, die nicht gemäss Art. 43 JStPO[^12] anfechtbar sind, können gemäss dem Verwaltungsrechtspflegegesetz[^16] angefochten werden.
 
 ###### § 35a[^7] Sicherung des Sanktionenvollzugs
 
@@ -461,12 +471,13 @@ Mit Inkrafttreten dieses Gesetzes wird das Gesetz über das kantonale Strafrecht
 [^10]: Eingefügt durch G vom 7. November 2016 (OS 71, 459; ABl 2016-06-24). In Kraft seit 7. November 2016 (ABl 2016-11-18).
 [^11]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 577; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
 [^12]: SR 312.1.
-[^13]: Aufgehoben durch G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 577; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
-[^14]: LS 175.2.
-[^15]: Fassung gemäss G über die in der Direktion der Justiz und des Innern verwendeten Personendaten vom 27. Oktober 2014 (OS 71, 163; ABl 2013-11-15). In Kraft seit 1. Juli 2016.
-[^16]: Aufgehoben durch G vom 6. Juni 2016 (OS 71, 461; ABl 2015-11-20). In Kraft seit 1. Januar 2017.
-[^17]: Eingefügt durch G über die in der Direktion der Justiz und des Innern verwendeten Personendaten vom 27. Oktober 2014 (OS 71, 163; ABl 2013-11-15). In Kraft seit 1. Juli 2016.
-[^18]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
-[^19]: Eingefügt durch G vom 6. Juni 2016 (OS 71, 461; ABl 2015-11-20). In Kraft seit 1. Januar 2017.
-[^20]: Obsolet.
-[^21]: Fassung gemäss G vom 6. Juni 2016 (OS 71, 461; ABl 2015-11-20). In Kraft seit 1. Januar 2017.
+[^13]: Eingefügt durch G über die Information und den Datenschutz vom 25. November 2019 (OS 75, 263; ABl 2018-07-13). In Kraft seit 1. Juni 2020.
+[^14]: LS 170.4.
+[^15]: Aufgehoben durch G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 577; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
+[^16]: LS 175.2.
+[^17]: Fassung gemäss G über die in der Direktion der Justiz und des Innern verwendeten Personendaten vom 27. Oktober 2014 (OS 71, 163; ABl 2013-11-15). In Kraft seit 1. Juli 2016.
+[^18]: Aufgehoben durch G vom 6. Juni 2016 (OS 71, 461; ABl 2015-11-20). In Kraft seit 1. Januar 2017.
+[^19]: Eingefügt durch G über die in der Direktion der Justiz und des Innern verwendeten Personendaten vom 27. Oktober 2014 (OS 71, 163; ABl 2013-11-15). In Kraft seit 1. Juli 2016.
+[^20]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^21]: Eingefügt durch G vom 6. Juni 2016 (OS 71, 461; ABl 2015-11-20). In Kraft seit 1. Januar 2017.
+[^22]: Fassung gemäss G vom 6. Juni 2016 (OS 71, 461; ABl 2015-11-20). In Kraft seit 1. Januar 2017.
