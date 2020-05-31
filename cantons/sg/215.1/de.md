@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "215.1"
 title: "Mittelschulgesetz"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/185443/de"
+version: "2020-06-01"
+source: "https://www.lexfind.ch/tolv/208617/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14310"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 215.1
 
 Mittelschulgesetz
-vom 12. Juni 1980 (Stand 1. Januar 2019)
+vom 12. Juni 1980 (Stand 1. Juni 2020)
 
 Der Grosse Rat des Kantons St.Gallen
 hat von der Botschaft des Regierungsrates vom 11. September 19791 Kenntnis genommen und
@@ -354,7 +354,7 @@ und Prorektoren, Rektoratskommission und anderen Kommissionen.
 
 2
 
-Die Führungsstruktur bedarf der Genehmigung des Erziehungsrates.
+Die Führungsstruktur bedarf der Genehmigung des Bildungsrates.*
 
 Art. 24*
 
@@ -375,14 +375,14 @@ Art. 25*
 
 Wahl
 
-Der Erziehungsrat wählt die Rektorin oder den Rektor. Die Wahl bedarf der Genehmigung der Regierung.
+Der Bildungsrat wählt die Rektorin oder den Rektor. Die Wahl bedarf der Genehmigung der Regierung.*
 1
 
-Die Rektorin oder der Rektor wählt die Prorektorinnen und Prorektoren. Rektoratskommission und Konvent sind vorschlagsberechtigt. Die Wahl bedarf der Genehmigung des Erziehungsrates.
+Die Rektorin oder der Rektor wählt die Prorektorinnen und Prorektoren. Rektoratskommission und Konvent sind vorschlagsberechtigt. Die Wahl bedarf der Genehmigung des Bildungsrates.*
 2
 
 Die Wahl erfolgt auf eine Amtsdauer von vier Jahren. Die Amtsdauer beginnt am
-1. August des Jahres, in dem die Amtsdauer des Erziehungsrates beginnt.
+1. August des Jahres, in dem die Amtsdauer des Bildungsrates beginnt.*
 3
 
 6
@@ -408,8 +408,8 @@ Wahrung der Mitwirkungsrechte der Konvente Schulangelegenheiten, die mehrere Mit
 Schulen sowie der Vorbereitung der Lehrpläne in Zusammenarbeit mit den Fachgruppen.
 2
 
-Der Erziehungsrat erlässt durch Reglement Vorschriften über Organisation und
-Aufgaben.
+Der Bildungsrat erlässt durch Reglement Vorschriften über Organisation und
+Aufgaben.*
 3
 
 3. Schulbetrieb
@@ -426,7 +426,7 @@ am 1. Februar.
 
 2
 
-Der Erziehungsrat setzt den Unterrichtsbeginn im Semesters fest.
+Der Bildungsrat setzt den Unterrichtsbeginn im Semesters fest.*
 
 Art. 29*
 
@@ -438,7 +438,7 @@ nicht mehr als sechs Wochen dauern.
 
 2
 
-Sie werden vom Erziehungsrat festgesetzt.
+Sie werden vom Bildungsrat festgesetzt.*
 
 Art. 30
 
@@ -448,7 +448,7 @@ a) im Allgemeinen
 Die Lehrpläne bestimmen Unterrichtsfächer, Lehrziele, Lehrinhalte und Lektionenzahl der Fächer.
 1
 
-Sie werden vom Erziehungsrat erlassen und bedürfen der Genehmigung der Regierung.*
+Sie werden vom Bildungsrat erlassen und bedürfen der Genehmigung der Regierung.*
 2
 
 7
@@ -467,7 +467,8 @@ Art. 32
 
 Lehrmittel
 
-Der Erziehungsrat kann auf Vorschlag oder nach Anhören der Rektorenkonferenz für einzelne Fächer die verbindlichen oder die zugelassenen Lehrmittel bezeichnen.
+Der Bildungsrat kann auf Vorschlag oder nach Anhören der Rektorenkonferenz
+für einzelne Fächer die verbindlichen oder die zugelassenen Lehrmittel bezeichnen.*
 1
 
 Art. 33
@@ -478,8 +479,8 @@ Abweichend vom Lehrplan können an einzelnen Mittelschulen Schulversuche
 durchgeführt werden. Sie dürfen das Erreichen der Lehrziele nicht gefährden.
 1
 
-Der Erziehungsrat ordnet die Versuche an. Sie werden befristet, überwacht und
-ausgewertet.
+Der Bildungsrat ordnet die Versuche an. Sie werden befristet, überwacht und
+ausgewertet.*
 2
 
 Art. 34*
@@ -491,10 +492,10 @@ Am Ende des Semesters oder des Schuljahres werden die Leistungen der Schülerinn
 
 Art. 35*
 
-Reglemente des Erziehungsrates
+Reglemente des Bildungsrates*
 
-Reglemente des Erziehungsrates ordnen Aufnahme, Beförderung, Übertritt und
-Abschlussprüfung. Rektorenkonferenz und Konvente werden vor Erlass angehört.
+Reglemente des Bildungsrates ordnen Aufnahme, Beförderung, Übertritt und
+Abschlussprüfung. Rektorenkonferenz und Konvente werden vor Erlass angehört.*
 1
 
 Für die Aufnahme ist die Beurteilung der Schülerin oder des Schülers durch die
@@ -754,7 +755,7 @@ Art. 57bis*
 
 Berufsauftrag
 
-Der Erziehungsrat erlässt den Berufsauftrag.
+Der Bildungsrat erlässt den Berufsauftrag.*
 
 Art. 58*
 
@@ -822,8 +823,9 @@ Zur Behandlung besonderer Angelegenheiten einer Abteilung oder einer Klasse
 bilden die Lehrpersonen Abteilungs- oder Klassenkonferenzen.
 1
 
-Sie organisieren sich selbst. Vorbehalten bleiben Vorschriften des Erziehungsrates.
 2
+
+Sie organisieren sich selbst. Vorbehalten bleiben Vorschriften des Bildungsrates.*
 
 Art. 63*
 
@@ -921,23 +923,28 @@ Art. 69*
 …
 
 215.1
-2. Erziehungsrat
+2. Bildungsrat*
 Art. 70*
-1
 
 (6.2.)
 
 Stellung und Aufgaben
 
-Der Erziehungsrat leitet und beaufsichtigt die Mittelschulen.
+1
+
+Der Bildungsrat leitet und beaufsichtigt die Mittelschulen.*
+
+2
+
+…*
 
 Neben den durch Gesetz und Verordnung übertragenen Aufgaben obliegt ihm
-insbesondere:
-a) …
-b) Beaufsichtigung des Unterrichts;
-c) Behandlung der Jahres- und Zwischenberichte der Mittelschulen und Anordnung von Massnahmen;
-d) Vorbereitung der der Regierung zustehenden Geschäfte.
-2
+die strategische Schulentwicklung im Sinn des Staatsziels zur Bildung 6 und des Bildungsauftrags nach Art. 3 dieses Gesetzes.*
+2bis
+
+Er arbeitet in Zusammenarbeit mit den zuständigen Stellen des Kantons Steuerungswissen in Monitoringberichten auf. Regierung und Kantonsrat nehmen von
+den Berichten Kenntnis.*
+3
 
 Art. 71*
 
@@ -949,7 +956,7 @@ Fachkommissionen
 
 1
 
-Für besondere Aufgaben kann der Erziehungsrat Fachkommissionen bestellen.
+Für besondere Aufgaben kann der Bildungsrat Fachkommissionen bestellen.*
 
 3. Aufsichtskommission
 Art. 73*
@@ -969,8 +976,18 @@ Art. 75
 
 Stellung und Aufgaben
 
-Das zuständige Departement6 erfüllt die Aufgaben, die ihm durch Gesetz, Verordnung oder Beschluss der Regierung übertragen werden.*
+Das zuständige Departement7 erfüllt die Aufgaben, die ihm durch Gesetz, Verordnung oder Beschluss der Regierung übertragen werden.*
 1
+
+6
+7
+
+Art. 10 KV, sGS 111.1.
+Bildungsdepartement, Art. 23 GeschR, sGS 141.3.
+
+15
+
+215.1
 
 VII. Verwaltungsverfahren und Rechtsschutz
 Art. 76
@@ -980,25 +997,16 @@ Art. 76
 Grundsatz
 
 Verwaltungsverfahren und Rechtsschutz richten sich nach den Vorschriften des
-Gesetzes über die Verwaltungsrechtspflege7, soweit dieses Gesetz nichts anderes
+Gesetzes über die Verwaltungsrechtspflege8, soweit dieses Gesetz nichts anderes
 bestimmt.
 1
 
-6
-7
-
-Bildungsdepartement, Art. 23 GeschR, sGS 141.3.
-sGS 951.1.
-
-15
-
-215.1
 Art. 77*
 
 Beschwerden
 
 Beschwerden gegen Lehrpersonen sowie Prorektorinnen und Prorektoren sind
-an die Rektorin oder den Rektor, Beschwerden gegen die Rektorin oder den Rektor und die Rektoratskommission an den Erziehungsrat zu richten.
+an die Rektorin oder den Rektor, Beschwerden gegen die Rektorin oder den Rektor und die Rektoratskommission an den Bildungsrat zu richten.*
 1
 
 Art. 78*
@@ -1007,7 +1015,7 @@ Rekurs
 a) Rektorin oder Rektor
 
 Verfügungen unterer Organe können mit Rekurs bei der Rektorin oder beim
-Rektor angefochten werden, soweit dieses Gesetz nicht den Weiterzug an den Erziehungsrat vorsieht.
+Rektor angefochten werden, soweit dieses Gesetz nicht den Weiterzug an den Bildungsrat vorsieht.*
 1
 
 Art. 79*
@@ -1016,9 +1024,9 @@ Art. 79*
 
 Art. 80*
 
-c) Erziehungsrat
+c) Bildungsrat*
 
-Mit Rekurs beim Erziehungsrat können angefochten werden:
+Mit Rekurs beim Bildungsrat können angefochten werden:*
 a) …
 abis) Verfügungen und Entscheide der Rektorin oder des Rektors;
 b) Verfügungen der Rektoratskommission;
@@ -1038,15 +1046,22 @@ wenn:
 a) die Schule im Kanton St.Gallen geführt wird;
 b) Ausbildung und Abschluss jenen der staatlichen Mittelschulen gleichwertig
 sind;
-c) die kantonale Anerkennung Voraussetzung der eidgenössischen Anerkennung ist.
 1
 
-Über die Anerkennung beschliesst der Erziehungsrat auf Gesuch des Schulträgers.
-2
+8
 
 16
 
+sGS 951.1.
+
 215.1
+c)
+2
+
+die kantonale Anerkennung Voraussetzung der eidgenössischen Anerkennung ist.
+
+Über die Anerkennung beschliesst der Bildungsrat auf Gesuch des Schulträgers.*
+
 Art. 82
 
 Staatsbeiträge
@@ -1096,6 +1111,9 @@ d) die Schülerin oder der Schüler nachweist, dass sie oder er die Aufnahmevora
 e) der Schülerbestand die zweckmässige Weiterführung bestehender Abteilungen der staatlichen Mittelschule gewährleistet.
 1
 
+17
+
+215.1
 Art. 84ter*
 
 b) Vereinbarung
@@ -1103,9 +1121,6 @@ b) Vereinbarung
 Die Regierung schliesst mit dem Standortkanton der ausserkantonalen Mittelschule eine Vereinbarung über den Schulbesuch ab.*
 1
 
-17
-
-215.1
 Die Vereinbarung regelt insbesondere die Höhe des Schulgeldes und die Aufnahmebedingungen nach Art. 84bis Bst. d dieses Gesetzes.
 2
 
@@ -1128,11 +1143,11 @@ e) die Disziplinarordnung für Schülerinnen und Schüler.
 
 Art. 86
 
-8
+9
 
 Art. 87
 
-9
+10
 
 Art. 88*
 
@@ -1146,12 +1161,12 @@ Art. 89
 
 Vollzugsbeginn
 
-Dieses Gesetz wird gleichzeitig mit dem Gesetz über die Pädagogische Hochschule10 in Vollzug gesetzt. Die Regierung bestimmt den Vollzugsbeginn.*
+Dieses Gesetz wird gleichzeitig mit dem Gesetz über die Pädagogische Hochschule11 in Vollzug gesetzt. Die Regierung bestimmt den Vollzugsbeginn.*
 1
 
-8
 9
 10
+11
 
 18
 
@@ -1201,7 +1216,7 @@ Art. 21ter
 Art. 21quater
 Art. 22
 Art. 23
-Art. 24
+Art. 23, Abs. 2
 
 Änderungstyp
 Grunderlass
@@ -1342,7 +1357,7 @@ keine Angabe
 34–61
 47–38
 47–38
-47–38
+2019-045
 
 17.06.1999
 17.06.1999
@@ -1355,7 +1370,7 @@ keine Angabe
 17.06.1999
 29.11.2011
 29.11.2011
-29.11.2011
+14.08.2018
 
 keine Angabe
 keine Angabe
@@ -1368,21 +1383,33 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
-keine Angabe
+01.06.2020
 
 19
 
 215.1
 Bestimmung
+Art. 24
 Art. 25
+Art. 25, Abs. 1
+Art. 25, Abs. 2
+Art. 25, Abs. 3
 Art. 26
 Art. 27
+Art. 27, Abs. 3
 Art. 28
+Art. 28, Abs. 2
 Art. 29
+Art. 29, Abs. 2
+Art. 30, Abs. 2
 Art. 30, Abs. 2
 Art. 31, Abs. 1
+Art. 32, Abs. 1
+Art. 33, Abs. 2
 Art. 34
 Art. 35
+Art. 35
+Art. 35, Abs. 1
 Art. 36
 Gliederungstitel 2.4.
 Art. 36bis
@@ -1404,18 +1431,6 @@ Art. 48
 Art. 49
 Art. 50
 Art. 51
-Art. 51
-Art. 52
-Art. 53
-Art. 54
-Art. 55
-Art. 55
-Art. 56
-Art. 57
-Art. 57bis
-Art. 58
-Art. 59
-Art. 60
 
 20
 
@@ -1431,6 +1446,18 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Artikeltitel geändert
+geändert
+geändert
+geändert
 eingefügt
 aufgehoben
 aufgehoben
@@ -1450,29 +1477,74 @@ geändert
 geändert
 geändert
 Artikeltitel geändert
-aufgehoben
-aufgehoben
-Artikeltitel geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
 
 nGS-Fundstelle
 47–38
 47–38
+2019-045
+2019-045
+2019-045
 47–38
+47–38
+2019-045
 47–86
+2019-045
 47–86
+2019-045
 30–89
+2019-045
 2018-062
+2019-045
+2019-045
 47–38
 47–38
+2019-045
+
+Erlassdatum
+29.11.2011
+29.11.2011
+14.08.2018
+14.08.2018
+14.08.2018
+29.11.2011
+29.11.2011
+14.08.2018
+07.08.2012
+14.08.2018
+07.08.2012
+14.08.2018
+06.04.1995
+14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
+29.11.2011
+29.11.2011
+14.08.2018
+
+Vollzugsbeginn
+keine Angabe
+keine Angabe
+01.06.2020
+01.06.2020
+01.06.2020
+keine Angabe
+keine Angabe
+01.06.2020
+keine Angabe
+01.06.2020
+keine Angabe
+01.06.2020
+keine Angabe
+01.06.2020
+01.01.2019
+01.06.2020
+01.06.2020
+keine Angabe
+keine Angabe
+01.06.2020
+
+2019-045
 47–38
 47-38
 47–38
@@ -1495,16 +1567,7 @@ nGS-Fundstelle
 47–38
 47–31
 
-Erlassdatum
-29.11.2011
-29.11.2011
-29.11.2011
-07.08.2012
-07.08.2012
-06.04.1995
 14.08.2018
-29.11.2011
-29.11.2011
 29.11.2011
 29.11.2011
 29.11.2011
@@ -1527,14 +1590,7 @@ Erlassdatum
 29.11.2011
 25.01.2011
 
-Vollzugsbeginn
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-01.01.2019
+01.06.2020
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1547,50 +1603,6 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-
-47–38
-47–38
-47–38
-
-29.11.2011
-29.11.2011
-29.11.2011
-
-keine Angabe
-keine Angabe
-keine Angabe
-
-47–38
-47–31
-47–38
-47–38
-47–38
-47–38
-47–38
-47–38
-47–38
-
-29.11.2011
-25.01.2011
-29.11.2011
-29.11.2011
-29.11.2011
-29.11.2011
-29.11.2011
-29.11.2011
-29.11.2011
-
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1603,8 +1615,22 @@ keine Angabe
 
 215.1
 Bestimmung
+Art. 51
+Art. 52
+Art. 53
+Art. 54
+Art. 55
+Art. 55
+Art. 56
+Art. 57
+Art. 57bis
+Art. 57bis, Abs. 1
+Art. 58
+Art. 59
+Art. 60
 Art. 61
 Art. 62
+Art. 62, Abs. 2
 Art. 63
 Gliederungstitel 5.
 Art. 64
@@ -1615,28 +1641,39 @@ Gliederungstitel 6.1.
 Art. 67, Abs. 1
 Art. 68, Abs. 1
 Art. 69
+Gliederungstitel 6.2.
 Art. 70
+Art. 70, Abs. 1
+Art. 70, Abs. 2
+Art. 70, Abs. 2bis
+Art. 70, Abs. 3
 Art. 71
+Art. 72, Abs. 1
 Art. 73
 Art. 74
 Art. 75, Abs. 1
 Art. 77
+Art. 77, Abs. 1
 Art. 78
+Art. 78, Abs. 1
 Art. 79
 Art. 80
-Art. 80
-Art. 82, Abs. 2
-Art. 84
-Gliederungstitel 8bis.
-Art. 84bis
-Art. 84ter
-Art. 84ter, Abs. 1
-Art. 84quater
-Art. 85
-Art. 88
-Art. 89, Abs. 1
 
 Änderungstyp
+aufgehoben
+aufgehoben
+Artikeltitel geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1650,13 +1687,183 @@ geändert
 geändert
 aufgehoben
 geändert
+geändert
+geändert
 aufgehoben
+eingefügt
+eingefügt
+aufgehoben
+geändert
 aufgehoben
 aufgehoben
 geändert
 geändert
 geändert
+geändert
+geändert
 aufgehoben
+geändert
+
+nGS-Fundstelle
+47–38
+47–38
+47–38
+
+Erlassdatum
+29.11.2011
+29.11.2011
+29.11.2011
+
+Vollzugsbeginn
+keine Angabe
+keine Angabe
+keine Angabe
+
+47–38
+47–31
+47–38
+47–38
+47–38
+47–38
+2019-045
+47–38
+47–38
+47–38
+47–38
+47–38
+2019-045
+47–38
+47-38
+47–38
+47–38
+47–38
+47–38
+30-89
+30–89
+30–89
+47–38
+2019-045
+47–38
+2019-045
+2019-045
+2019-045
+2019-045
+29–31
+2019-045
+47–38
+47–38
+30–89
+47–38
+2019-045
+47–38
+2019-045
+47–38
+47–31
+
+29.11.2011
+25.01.2011
+29.11.2011
+29.11.2011
+29.11.2011
+29.11.2011
+14.08.2018
+29.11.2011
+29.11.2011
+29.11.2011
+29.11.2011
+29.11.2011
+14.08.2018
+29.11.2011
+29.11.2011
+29.11.2011
+29.11.2011
+29.11.2011
+29.11.2011
+06.04.1995
+06.04.1995
+06.04.1995
+29.11.2011
+14.08.2018
+29.11.2011
+14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
+12.08.1993
+14.08.2018
+29.11.2011
+29.11.2011
+06.04.1995
+29.11.2011
+14.08.2018
+29.11.2011
+14.08.2018
+29.11.2011
+25.01.2011
+
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+01.06.2020
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+01.06.2020
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+01.06.2020
+keine Angabe
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+keine Angabe
+01.06.2020
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+01.06.2020
+keine Angabe
+01.06.2020
+keine Angabe
+keine Angabe
+
+21
+
+215.1
+Bestimmung
+Art. 80
+Art. 80
+Art. 80, Abs. 1
+Art. 81, Abs. 2
+Art. 82, Abs. 2
+Art. 84
+Gliederungstitel 8bis.
+Art. 84bis
+Art. 84ter
+Art. 84ter, Abs. 1
+Art. 84quater
+Art. 85
+Art. 88
+Art. 89, Abs. 1
+
+Änderungstyp
+geändert
+Artikeltitel geändert
 geändert
 geändert
 geändert
@@ -1672,27 +1879,16 @@ geändert
 
 nGS-Fundstelle
 47–38
-47–38
-47–38
-47-38
-47–38
-47–38
-47–38
-47–38
-30-89
-30–89
-30–89
-47–38
-47–38
-29–31
-47–38
-47–38
-30–89
-47–38
-47–38
-47–38
-47–31
-47–38
+2019-045
+
+Erlassdatum Vollzugsbeginn
+29.11.2011
+keine Angabe
+14.08.2018
+01.06.2020
+
+2019-045
+2019-045
 30–89
 47–38
 24-20
@@ -1704,29 +1900,8 @@ nGS-Fundstelle
 47–38
 30–89
 
-Erlassdatum
-29.11.2011
-29.11.2011
-29.11.2011
-29.11.2011
-29.11.2011
-29.11.2011
-29.11.2011
-29.11.2011
-06.04.1995
-06.04.1995
-06.04.1995
-29.11.2011
-29.11.2011
-12.08.1993
-29.11.2011
-29.11.2011
-06.04.1995
-29.11.2011
-29.11.2011
-29.11.2011
-25.01.2011
-29.11.2011
+14.08.2018
+14.08.2018
 06.04.1995
 29.11.2011
 26.05.1988
@@ -1738,29 +1913,8 @@ Erlassdatum
 29.11.2011
 06.04.1995
 
-Vollzugsbeginn
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
+01.06.2020
+01.06.2020
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1780,6 +1934,22 @@ eingefügt
 geändert
 aufgehoben
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 
 nGS-Fundstelle
 16-17
@@ -1789,6 +1959,22 @@ nGS-Fundstelle
 29–31
 29–31
 30–89
+30-89
+30–89
+30–89
+30–89
+30–89
+30–89
+30–89
+34–61
+34–60
+34–61
+34-61
+34–61
+34–61
+34–61
+34–61
+34–61
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -1799,9 +1985,43 @@ Erlassdatum
 12.08.1993
 12.08.1993
 06.04.1995
+06.04.1995
+06.04.1995
+06.04.1995
+06.04.1995
+06.04.1995
+06.04.1995
+06.04.1995
+17.06.1999
+17.06.1999
+17.06.1999
+17.06.1999
+17.06.1999
+17.06.1999
+17.06.1999
+17.06.1999
+17.06.1999
+
+22
 
 Vollzugsbeginn
 01.08.1981
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1817,49 +2037,6 @@ Art. 84ter
 Art. 4
 Art. 71
 Art. 30, Abs. 2
-
-21
-
-215.1
-Erlassdatum
-06.04.1995
-06.04.1995
-06.04.1995
-06.04.1995
-06.04.1995
-06.04.1995
-06.04.1995
-17.06.1999
-17.06.1999
-17.06.1999
-17.06.1999
-17.06.1999
-17.06.1999
-17.06.1999
-17.06.1999
-17.06.1999
-17.06.1999
-
-Vollzugsbeginn
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-
-Bestimmung
 Gliederungstitel 6.1.
 Art. 67, Abs. 1
 Art. 68, Abs. 1
@@ -1876,8 +2053,12 @@ Art. 14
 Art. 15
 Art. 16
 Art. 17
-Art. 18
 
+215.1
+Erlassdatum Vollzugsbeginn Bestimmung
+17.06.1999
+keine Angabe
+Art. 18
 17.06.1999
 17.06.1999
 17.06.1999
@@ -1936,7 +2117,39 @@ Art. 51
 29.11.2011
 29.11.2011
 29.11.2011
+29.11.2011
+29.11.2011
+29.11.2011
+29.11.2011
+29.11.2011
+29.11.2011
+29.11.2011
+29.11.2011
+29.11.2011
+29.11.2011
+29.11.2011
+29.11.2011
+29.11.2011
+29.11.2011
+29.11.2011
+29.11.2011
 
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1958,26 +2171,24 @@ Art. 5
 Art. 6
 Art. 7
 Art. 11
-
-22
+Art. 22
+Art. 23
+Art. 24
+Art. 25
+Art. 26
+Art. 27
+Art. 34
+Art. 35
+Art. 36
+Gliederungstitel 2.4.
+Art. 36bis
+Art. 37
+Art. 38
+Art. 39
+Gliederungstitel 3.
+Art. 41
 
 Änderungstyp
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
 Artikeltitel geändert
 aufgehoben
 aufgehoben
@@ -2002,26 +2213,26 @@ geändert
 aufgehoben
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
 geändert
 geändert
 
 nGS-Fundstelle
-30-89
-30–89
-30–89
-30–89
-30–89
-30–89
-30–89
-34–61
-34–60
-34–61
-34-61
-34–61
-34–61
-34–61
-34–61
-34–61
 34–61
 34–61
 34-61
@@ -2048,25 +2259,27 @@ nGS-Fundstelle
 47–38
 47–38
 47–38
+47–38
+47–38
+47–38
+47–38
+47–38
+47–38
+47–38
+47–38
+47–38
+47-38
+47–38
+47–38
+47–38
+47–38
+47-38
+47–38
+
+23
 
 215.1
 Erlassdatum
-29.11.2011
-29.11.2011
-29.11.2011
-29.11.2011
-29.11.2011
-29.11.2011
-29.11.2011
-29.11.2011
-29.11.2011
-29.11.2011
-29.11.2011
-29.11.2011
-29.11.2011
-29.11.2011
-29.11.2011
-29.11.2011
 29.11.2011
 29.11.2011
 29.11.2011
@@ -2093,40 +2306,8 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
 
 Bestimmung
-Art. 22
-Art. 23
-Art. 24
-Art. 25
-Art. 26
-Art. 27
-Art. 34
-Art. 35
-Art. 36
-Gliederungstitel 2.4.
-Art. 36bis
-Art. 37
-Art. 38
-Art. 39
-Gliederungstitel 3.
-Art. 41
 Art. 42
 Art. 43
 Art. 44
@@ -2155,7 +2336,39 @@ Art. 53
 29.11.2011
 29.11.2011
 29.11.2011
+29.11.2011
+29.11.2011
+29.11.2011
+29.11.2011
+29.11.2011
+29.11.2011
+29.11.2011
+29.11.2011
+29.11.2011
+29.11.2011
+29.11.2011
+29.11.2011
+29.11.2011
+29.11.2011
+07.08.2012
+07.08.2012
 
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -2187,24 +2400,26 @@ Gliederungstitel 5.
 Art. 64
 Art. 65
 Art. 66
+Art. 66bis
+Art. 69
+Art. 70
+Art. 73
+Art. 74
+Art. 77
+Art. 78
+Art. 79
+Art. 80
+Art. 84
+Art. 84bis
+Art. 84quater
+Art. 85
+Art. 88
+Art. 28
+Art. 29
+
+24
 
 Änderungstyp
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -2232,6 +2447,22 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
 
 nGS-Fundstelle
 47–38
@@ -2243,22 +2474,6 @@ nGS-Fundstelle
 47–38
 47–38
 47–38
-47-38
-47–38
-47–38
-47–38
-47–38
-47-38
-47–38
-47–38
-47–38
-47–38
-47–38
-47–38
-47–38
-47–38
-47–38
-47–38
 47–38
 47–38
 47–38
@@ -2277,123 +2492,188 @@ nGS-Fundstelle
 47–38
 47–38
 47–38
-
-23
+47–38
+47–38
+47–38
+47–38
+47–38
+47–38
+47–38
+47–38
+47–38
+47–38
+47–38
+47–38
+47–38
+47–38
+47–86
+47–86
 
 215.1
 Erlassdatum
-29.11.2011
-29.11.2011
-29.11.2011
-29.11.2011
-29.11.2011
-29.11.2011
-29.11.2011
-29.11.2011
-29.11.2011
-29.11.2011
-29.11.2011
-29.11.2011
-29.11.2011
-29.11.2011
-07.08.2012
-07.08.2012
 09.08.2016
 09.08.2016
 09.08.2016
 15.08.2017
 14.08.2018
-
-24
+14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
 
 Vollzugsbeginn
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
 01.08.2016
 01.08.2016
 01.08.2016
 01.08.2018
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
 01.01.2019
+01.06.2020
+01.06.2020
+01.06.2020
 
 Bestimmung
-Art. 66bis
-Art. 69
-Art. 70
-Art. 73
-Art. 74
-Art. 77
-Art. 78
-Art. 79
-Art. 80
-Art. 84
-Art. 84bis
-Art. 84quater
-Art. 85
-Art. 88
-Art. 28
-Art. 29
 Art. 2, Abs. 1, bbis)
 Art. 7, Abs. 1, bbis)
 Art. 10bis
 Art. 11bis
+Art. 23, Abs. 2
+Art. 25, Abs. 1
+Art. 25, Abs. 2
+Art. 25, Abs. 3
+Art. 27, Abs. 3
+Art. 28, Abs. 2
+Art. 29, Abs. 2
+Art. 30, Abs. 2
 Art. 31, Abs. 1
+Art. 32, Abs. 1
+Art. 33, Abs. 2
+Art. 35
+
+14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
+
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+
+Art. 35, Abs. 1
+Art. 57bis, Abs. 1
+Art. 62, Abs. 2
+Gliederungstitel 6.2.
+Art. 70, Abs. 1
+Art. 70, Abs. 2
+Art. 70, Abs. 2bis
+Art. 70, Abs. 3
+Art. 72, Abs. 1
+Art. 77, Abs. 1
+Art. 78, Abs. 1
+Art. 80
+
+14.08.2018
+14.08.2018
+
+01.06.2020
+01.06.2020
+
+Art. 80, Abs. 1
+Art. 81, Abs. 2
 
 Änderungstyp
 eingefügt
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Artikeltitel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
 eingefügt
+eingefügt
+geändert
+geändert
+geändert
+Artikeltitel geändert
+geändert
 geändert
 
 nGS-Fundstelle
-47–38
-47–38
-47–38
-47–38
-47–38
-47–38
-47–38
-47–38
-47–38
-47–38
-47–38
-47–38
-47–38
-47–38
-47–86
-47–86
 2016-069
 2016-069
 2016-069
 2018-043
+2019-045
+2019-045
+2019-045
+2019-045
+2019-045
+2019-045
+2019-045
+2019-045
 2018-062
+2019-045
+2019-045
+2019-045
+2019-045
+2019-045
+2019-045
+2019-045
+2019-045
+2019-045
+2019-045
+2019-045
+2019-045
+2019-045
+2019-045
+2019-045
+2019-045
+2019-045
+
+25
