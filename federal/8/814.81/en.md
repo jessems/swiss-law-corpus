@@ -4,8 +4,8 @@ sr: "814.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Verordnung vom 18. Mai 2005 zur Reduktion von Risiken beim Umgang mit bestimmten besonders gefährlichen Stoffen, Zubereitungen und Gegenständen (Chemikalien-Risikoreduktions-Verordnung, ChemRRV)"
 lang: "en"
-version: "2020-02-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20200225/en/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20200225-en-pdf-a.pdf"
+version: "2020-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20200601/en/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20200601-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ on the Reduction of Risks relating to
 the Use of Certain Particularly Dangerous
 Substances, Preparations and Articles
 (Chemical Risk Reduction Ordinance, ORRChem)
-of 18 May 2005 (Status as of 1 January 2020)
+of 18 May 2005 (Status as of 1 June 2020)
 
 The Swiss Federal Council,
 on the basis of Articles 2 paragraph 4, 19, 22 paragraph 2, 24, 38, 39 paragraph 2,
@@ -899,7 +899,7 @@ a.
 
 Halogenated aliphates
 – Hexachlorobutadine (CAS no 87-68-3);
-– Alkane C10-C13, chloro (CAS no 85535-84-8);
+– Alkanes C10-C13, chloro (CAS no 85535-84-8);
 – Perfluorooctane sulfonic acid and its derivatives (PFOS);
 – Hexachlorocyclohexane (HCH, all isomers);
 – Hexabromocyclododecane (HBCDD, isomers of CAS no 25637-99-4,
@@ -1824,7 +1824,8 @@ prohibited.
 Amended by No I of the O of 17 April 2019, in force since 1 June 2019 (AS 2019 1495).
 SR 0.814.021
 The list of the most common other fluorinated organic compounds may be obtained at
-www.bafu.admin.ch > Chemikalien > Fachinformationen > Bestimmungen und Verfahren > in der Luft stabile Stoffe.
+www.bafu.admin.ch > Chemikalien > Fachinformationen > Bestimmungen and Verfahren
+> in der Luft stabile Stoffe.
 
 27
 
@@ -3498,7 +3499,7 @@ b.
 
 a military aircraft.
 
-Revised by No II para. 3 of the O of 7 Nov. 2012 (AS 2012 6161) and No. I of the O of
+Revised by No II para. 3 of the O of 7 Nov. 2012 (AS 2012 6161) and No I of the O of
 17 April 2019, in force since 1 Dec. 2019 (AS 2019 1495).
 Regulation (EU) 2018/1139 of the European Parliament and of the Council of 4 July 2018
 on common rules in the field of civil aviation and establishing a European Union Aviation
@@ -3616,19 +3617,21 @@ preparations containing them, if they have a content by mass exceeding the conce
 
 Office for the Environment (FOEN) and SECO, shall amend the provisions of paragraph 1 to comply with amendments to Annex XVII, Appendices 1 – 6 of Regulation (EC) No 1907/2006.
 
+3 The use of thermal paper with a content by mass of bisphenol A (CAS No 80-05-7)
+
+or bisphenol S (CAS No 80-09-1) of 0.02 per cent or more.
+
 2
 
 Exemptions
 
-1 The prohibition specified in Number 1 does not apply to:
+1 The prohibition specified in Number 1 paragraph 1 does not apply to:
 
 79
 
 80
 
 81
-
-82
 
 54
 
@@ -3649,16 +3652,11 @@ d.
 mineral oil products used as heating fuels in mobile or fixed combustion
 plants, and heating fuels in closed systems;
 
-e.
-
-substances listed in Annex XVII, Appendix 11, Column 1 of Regulation
-(EC) No 1907/200682, with the applications and any time limits listed in
-Column 2.
-
 Amended by No II para. 2 of the O of 7 Nov. 2012 (AS 2012 6161). Revised by No II
 para. 2 of the O of 1 July 2015 (AS 2015 2367), No I of the O of 25 Oct. 2017
-(AS 2017 5963), No I of the FOPH Ordinance of 5 Feb. 2018 (AS 2018 715) and
-of 31 Oct 2018, in force since 1 Dec. 2018 (AS 2018 4069).
+(AS 2017 5963), No I of the FOPH Ordinance of 5 Feb. 2018 (AS 2018 715), of 31 Oct
+2018 (AS 2018 4069) and No I of the O of 17 April 2019, in force since 1 June 2020
+(AS 2019 1495).
 Regulation (EC) No 1907/2006 of the European Parliament and of the Council of
 18 December 2006 concerning the Registration, Evaluation, Authorisation and Restriction
 of Chemicals (REACH), establishing a European Chemicals Agency, amending Directive
@@ -3668,11 +3666,16 @@ Regulation (EC) No 1272/2008 of the European Parliament and of the Council of
 16 December 2008 on classification, labelling and packaging of substances and mixtures,
 amending and repealing Directives 67/548/EEC and 1999/45/EC and amending Regulation (EC) No 1907/2006, OJ L 353, 31.12.2008, p. 1; last amended by Regulation (EU)
 2018/669, OJ L 115 of 4.5.2018, p. 1.
-See footnote to No 1 para. 1.
 
 Chemical Risk Reduction Ordinance
 
+e.
+
 814.81
+
+substances listed in Annex XVII, Appendix 11, Column 1 of Regulation
+(EC) No 1907/200682, with the applications and any time limits listed in
+Column 2.
 
 2 The FOPH, with the agreement of the FOEN and SECO, shall amend the provisions of paragraph 1 letter e to comply with amendments to Annex XVII, Appendix 11 of Regulation (EC) No 1907/2006.
 3 For carcinogens, mutagens or substances toxic to reproduction in cosmetic prod-
@@ -3686,6 +3689,7 @@ Special labelling
 1 The packaging of substances and preparations subject to the prohibition specified
 
 in Number 1 must be marked as follows: «Restricted to professional users».
+
 2 This marking must appear in at least two official languages, be clearly legible and
 
 indelible.
@@ -3698,9 +3702,11 @@ Substances included by Regulation (EU) 2018/67584 in Annex XVII Appendices 1–
 6 of the EU REACH Regulation, and substances and preparations that contain such
 substances may not be supplied to the general public before 31 May 2019.
 
+82
 83
 84
 
+See footnote to No 1 para. 1.
 SR 817.02
 Commission Regulation (EU) 2018/675 of 2 May 2018 amending the Appendices to
 Annex XVII to Regulation (EC) No 1907/2006 of the European Parliament and of the
@@ -4390,7 +4396,7 @@ c.
 
 mist suppressants for non-decorative hard chromium (VI) plating in closed
 loop systems where the amount of PFOS released into the environment is
-minimised;
+minimised.
 
 1.4
 
@@ -6081,6 +6087,7 @@ the provisions on the data sheet specified in Number 5.
 
 1 letter g and were already on the market before 8 October 2005 may continue to be
 produced for personal use or placed on the market until 7 October 2007 at the latest.
+
 3 From 8 October 2007, laundry detergents as specified in paragraph 2 may only be
 
 produced for personal use or placed on the market if:
@@ -6093,6 +6100,7 @@ a.
 evidence has been presented to the FOEN showing that a request for an exemption for the area of use concerned was submitted in an EU member state
 before this date in accordance with the procedure specified in Regulation
 (EC) No 648/2004; or
+
 SR 813.12
 
 Chemical Risk Reduction Ordinance
@@ -9645,7 +9653,7 @@ a.
 vinyl chloride; or
 
 Amended by No II para. 2 of the O of 7 Nov. 2012 (AS 2012 6161). Revised by Annex
-No 3 of the Ordinance on Foodstuffs and Utility Articles of 16 Dec. 2016 (AS 2017 283).
+No 3 of the Ordinance on Foodstuffs and Utility Articles of 16 Dec. 2016 (AS 2017 283),
 and No I of the O of 17 April 2019, in force since 1 June 2019 (AS 2019 1495).
 
 Chemical Risk Reduction Ordinance
