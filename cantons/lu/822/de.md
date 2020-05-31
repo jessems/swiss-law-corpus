@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "822"
 title: "Reglement über die Organisation der Luzerner Psychiatrie"
 lang: "de"
-version: "2017-07-01"
-source: "https://www.lexfind.ch/tolv/184847/de"
+version: "2020-06-01"
+source: "https://www.lexfind.ch/tolv/188430/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11659"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 822
 Reglement
 über die Organisation der Luzerner Psychiatrie
-vom 23. Oktober 2007 (Stand 1. Juli 2017)
+vom 23. Oktober 2007 (Stand 1. Juni 2020)
 
 Der Spitalrat der Luzerner Psychiatrie,
 gestützt auf § 16 Absatz 2g des Spitalgesetzes vom 11. September 2006 1,
@@ -235,8 +235,9 @@ Nr. 822
 § 10
 
 Zeichnungsberechtigung
-Für den Spitalrat zeichnet der Präsident oder die Präsidentin mit einem vom Spitalrat
-bezeichneten weiteren Mitglied. Ist der Präsident oder die Präsidentin verhindert, zeichnet der Vizepräsident oder die Vizepräsidentin. Vorbehalten bleiben die Absätze 2 und 3.
+Für den Abschluss von Rechtsgeschäften gilt grundsätzlich Kollektivunterschrift zu
+zweien. Der Präsident oder die Präsidentin des Spitalrates zeichnet mit einem Mitglied
+des Spitalrates oder dem Direktor oder der Direktorin. *
 1
 
 2
@@ -247,8 +248,8 @@ zeichnet der Präsident oder die Präsidentin einzeln. Im Verhinderungsfall zeic
 Vizepräsident oder die Vizepräsidentin einzeln.
 3
 
-Die Zeichnungsberechtigung im Zahlungsverkehr und die finanziellen Kompetenzen
-sind im Finanzreglement geregelt.
+Die finanziellen Kompetenzen sowie die Zeichnungsbefugnisse im Zahlungsverkehr
+sind im Finanzreglement geregelt. *
 
 3 Direktion
 § 11
@@ -329,12 +330,16 @@ führt alle weiteren Geschäfte, die keinem anderen Organ übertragen sind.
 
 § 14
 
-Zeichnungsbefugnisse
-Für Entscheide, Weisungen, Korrespondenz und Ähnliches im Zusammenhang mit der
-Führung und Organisation der Unternehmung besitzt der Direktor oder die Direktorin im
-Rahmen der Kompetenzen die Einzelzeichnungsbefugnis.
+Zeichnungsberechtigung *
+Für den Abschluss von Rechtsgeschäften gilt grundsätzlich Kollektivunterschrift zu
+zweien. Der Direktor oder die Direktorin zeichnet mit einem Mitglied des Spitalrates
+oder der Geschäftsleitung. *
 1
 
+1bis
+
+Für Entscheide, Weisungen, Korrespondenz und Ähnliches im Zusammenhang mit
+der Führung und Organisation der Unternehmung besitzt der Direktor oder die Direktorin im Rahmen der Kompetenzen die Einzelzeichnungsbefugnis. *
 2
 
 Die Zeichnungsbefugnisse der Kader im operativen Geschäft werden vom Direktor
@@ -347,17 +352,18 @@ sind im Finanzreglement geregelt.
 4 Geschäftsleitung
 § 15
 1
-2
 
 Funktion
 Die Geschäftsleitung ist das beratende Gremium des Direktors oder der Direktorin.
 
-Die Mitglieder der Geschäftsleitung wahren bei ihrer Tätigkeit die Gesamtinteressen
-des Betriebs.
-
 Nr. 822
 
 7
+
+2
+
+Die Mitglieder der Geschäftsleitung wahren bei ihrer Tätigkeit die Gesamtinteressen
+des Betriebs.
 
 § 16
 
@@ -455,10 +461,15 @@ Erlass
 § 6 Abs. 3
 § 7 Abs. 6
 § 9 Abs. 1, d.
+§ 10 Abs. 1
+§ 10 Abs. 3
 § 13 Abs. 1, c.
 § 13 Abs. 1, d.
 § 13 Abs. 1, f.
 § 13 Abs. 1, i.
+§ 14
+§ 14 Abs. 1
+§ 14 Abs. 1bis
 § 16 Abs. 1
 § 16 Abs. 1
 Titel 5
@@ -481,10 +492,15 @@ Beschlussdatum
 18.05.2017
 18.05.2017
 18.05.2017
+13.05.2020
+13.05.2020
 18.05.2017
 18.05.2017
 18.05.2017
 18.05.2017
+13.05.2020
+13.05.2020
+13.05.2020
 13.12.2012
 18.05.2017
 13.12.2012
@@ -507,10 +523,15 @@ Inkrafttreten
 01.07.2017
 01.07.2017
 01.07.2017
+01.06.2020
+01.06.2020
 01.07.2017
 01.07.2017
 01.07.2017
 01.07.2017
+01.06.2020
+01.06.2020
+01.06.2020
 01.01.2013
 01.07.2017
 01.01.2013
@@ -539,6 +560,11 @@ geändert
 geändert
 geändert
 geändert
+Titel geändert
+geändert
+eingefügt
+geändert
+geändert
 eingefügt
 eingefügt
 
@@ -559,10 +585,15 @@ G 2017-062
 G 2017-062
 G 2017-062
 G 2017-062
+G 2020-038
+G 2020-038
 G 2017-062
 G 2017-062
 G 2017-062
 G 2017-062
+G 2020-038
+G 2020-038
+G 2020-038
 G 2012 398
 G 2017-062
 G 2012 398
@@ -598,6 +629,11 @@ Beschlussdatum
 18.05.2017
 18.05.2017
 18.05.2017
+13.05.2020
+13.05.2020
+13.05.2020
+13.05.2020
+13.05.2020
 
 Inkrafttreten
 01.01.2008
@@ -624,6 +660,11 @@ Inkrafttreten
 01.07.2017
 01.07.2017
 01.07.2017
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
 
 Element
 Erlass
@@ -650,6 +691,11 @@ Titel 5
 § 13 Abs. 1, f.
 § 13 Abs. 1, i.
 § 16 Abs. 1
+§ 10 Abs. 1
+§ 10 Abs. 3
+§ 14
+§ 14 Abs. 1
+§ 14 Abs. 1bis
 
 Änderung
 Erstfassung
@@ -676,6 +722,11 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
 
 Fundstelle G
 G 2007 612
@@ -702,3 +753,8 @@ G 2017-062
 G 2017-062
 G 2017-062
 G 2017-062
+G 2020-038
+G 2020-038
+G 2020-038
+G 2020-038
+G 2020-038
