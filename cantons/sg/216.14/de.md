@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "216.14"
 title: "Studienordnung der Pädagogischen Hochschule St.Gallen"
 lang: "de"
-version: "2019-09-01"
-source: "https://www.lexfind.ch/tolv/82871/de"
+version: "2020-06-01"
+source: "https://www.lexfind.ch/tolv/190907/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16787"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 216.14
 
 Studienordnung der Pädagogischen Hochschule St.Gallen*
-vom 11. April 2008 (Stand 1. September 2019)
+vom 11. April 2008 (Stand 1. Juni 2020)
 
 Der Rat der Pädagogischen Hochschule des Kantons St.Gallen
 erlässt
@@ -159,7 +159,8 @@ Art. 7
 
 Studienjahr und Semesterstrukturen
 
-Ein Studienjahr umfasst Herbstsemester und Frühjahrssemester. Das Herbstsemester beginnt in den Kalenderwochen 36 bis 38 (September), das Frühjahrssemester in Kalenderwoche 8 (Februar).*
+Ein Studienjahr umfasst Herbstsemester (1. August bis 31. Januar) und Frühjahrssemester (1. Februar bis 31. Juli). Der Vorlesungsbetrieb beginnt im Herbstsemester in den Kalenderwochen 36 bis 38 (September), im Frühjahrssemester in
+Kalenderwoche 8 (Februar).*
 1
 
 Herbstsemester und Frühjahrssemester werden durch Blockwochen unterbrochen.*
@@ -397,8 +398,9 @@ a) Bachelorabschluss Studiengänge Kindergarten- und Primarstufe*
 Mit Abschluss der Studiengänge nach Art. 2 Abs. 1 Bst. a und b dieses Erlasses
 werden folgende akademische Titel6 und Diplomtitel7 verliehen:*
 a)* Lehrperson für Kindergarten und Primarschule Unterstufe (Diplomtyp A):
-«Bachelor of Arts PHSG in Pre-Primary and Primary Education» und Lehrdiplom für die Vorschulstufe und die Primarstufe;
-b)* Lehrperson für Primarschule Unter- und Mittelstufe (Diplomtyp B): «Bachelor of Arts PHSG in Primary Education» und Lehrdiplom für die Primarstufe.
+«Bachelor of Arts PHSG in Primary Education» und Lehrdiplom für die Primarstufe 1–5 (EDK);
+b)* Lehrperson für Primarschule Unter- und Mittelstufe (Diplomtyp B): «Bachelor of Arts PHSG in Primary Education» und Lehrdiplom für die Primarstufe
+3–8 (EDK).
 1
 
 Art. 22
@@ -406,28 +408,34 @@ Art. 22
 b) Bachelorabschluss Studiengänge Sekundarstufe I
 
 Mit Abschluss der Studiengänge nach Art. 2 Abs. 1 Bst. c und d dieses Erlasses
-werden auf Bachelorstufe folgende akademische Titel verliehen: 8
+werden auf Bachelorstufe folgende akademische Titel verliehen: 8*
 a) Lehrperson für die Sekundarstufe I, phil. I: «Bachelor of Arts PHSG in Secondary Education»;
 b) Lehrperson für die Sekundarstufe I, phil. II: «Bachelor of Science PHSG in Secondary Education».
 1
 
-Auf der Urkunde wird der folgende Zusatz angebracht: «Der vorliegende akademische Titel beinhaltet keine Lehrbefähigung.» 9
+Auf der Urkunde wird der folgende Zusatz angebracht: «Der vorliegende akademische Titel beinhaltet keine Lehrbefähigung.» 9*
 2
 
 6
 
 7
+
 8
+
 9
 
-Reglement über die Benennung der Diplome und Weiterbildungsmaster im Bereich der Lehrerinnen- und Lehrerbildung im Rahmen der Bologna-Reform (Titelreglement) vom 28. Oktober 2005 der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren EDK, sGS
-230.326.
-Art. 10 Abs. 1 Bst. c des Reglements über die Anerkennung von Hochschuldiplomen für
-Lehrkräfte der Vorschulstufe und der Primarstufe vom 10. Juni 1999 der Schweizerischen
-Konferenz der kantonalen Erziehungsdirektoren EDK, sGS 230.323.
-Reglement über die Benennung der Diplome und Weiterbildungsmaster im Bereich der Lehrerinnen- und Lehrerbildung im Rahmen der Bologna-Reform (Titelreglement) der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren EDK, sGS 230.326.
-Art. 3 Abs. des 3 Reglements über die Benennung der Diplome und Weiterbildungsmaster
-im Bereich der Lehrerinnen- und Lehrerbildung im Rahmen der Bologna-Reform (Titelreglement) der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren EDK (EDKErlasssammlung Nr. 4.3.2.6).
+Art. 18 Abs. 2 des Reglements über die Anerkennung von Lehrdiplomen für den Unterricht
+auf der Primarstufe, der Sekundarstufe I und an Maturitätsschulen vom 28. März 2019 der
+Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK), EDK-Erlasssammlung 4.2.2.10.
+Art. 18 Abs. 1 des Reglements über die Anerkennung von Lehrdiplomen für den Unterricht
+auf der Primarstufe, der Sekundarstufe I und an Maturitätsschulen vom 28. März 2019 der
+Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK), EDK-Erlasssammlung 4.2.2.10.
+Art. 18 Abs. 2 des Reglements über die Anerkennung von Lehrdiplomen für den Unterricht
+auf der Primarstufe, der Sekundarstufe I und an Maturitätsschulen vom 28. März 2019 der
+Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK), EDK-Erlasssammlung 4.2.2.10.
+Art. 8 Abs. 2 des Reglements über die Anerkennung von Lehrdiplomen für den Unterricht
+auf der Primarstufe, der Sekundarstufe I und an Maturitätsschulen vom 28. März 2019 der
+Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK), EDK-Erlasssammlung 4.2.2.10.
 
 7
 
@@ -467,17 +475,19 @@ Dieser Erlass wird ab 1. September 2007 angewendet.
 10
 
 11
+
 12
 
 8
 
 Vollzug
 
-Reglement über die Benennung der Diplome und Weiterbildungsmaster im Bereich der Lehrerinnen- und Lehrerbildung im Rahmen der Bologna-Reform (Titelreglement) vom 28. Oktober 2005 der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren EDK, sGS
-230.326.
-Art. 11 Abs. 1 Bst. c des Reglements über die Anerkennung von Hochschuldiplomen für
-Lehrkräfte der Sekundarstufe I vom 26. August 1999 der Schweizerischen Konferenz der
-kantonalen Erziehungsdirektoren EDK, sGS 230.324.
+Art. 18 Abs. 2 des Reglements über die Anerkennung von Lehrdiplomen für den Unterricht
+auf der Primarstufe, der Sekundarstufe I und an Maturitätsschulen vom 28. März 2019 der
+Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK), EDK-Erlasssammlung 4.2.2.10.
+Art. 18 Abs. 1 des Reglements über die Anerkennung von Lehrdiplomen für den Unterricht
+auf der Primarstufe, der Sekundarstufe I und an Maturitätsschulen vom 28. März 2019 der
+Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK), EDK-Erlasssammlung 4.2.2.10.
 sGS 216.0.
 
 216.14
@@ -499,6 +509,7 @@ Gliederungstitel 2.2.
 Art. 5
 Art. 6
 Art. 7, Abs. 1
+Art. 7, Abs. 1
 Art. 7, Abs. 2
 Art. 7, Abs. 3
 Art. 9
@@ -516,13 +527,12 @@ Gliederungstitel 4.
 Art. 21
 Art. 21
 Art. 21, Abs. 1
+Art. 21, Abs. 1
+Art. 21, Abs. 1, a)
 Art. 21, Abs. 1, a)
 Art. 21, Abs. 1, b)
-Art. 23, Abs. 1
-Art. 23, Abs. 1, a)
-Art. 23, Abs. 1, b)
-Art. 23bis
-Art. 23bis
+Art. 21, Abs. 1, b)
+Art. 22, Abs. 1
 
 Änderungstyp
 Grunderlass
@@ -537,6 +547,7 @@ geändert
 eingefügt
 geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -562,7 +573,6 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
 geändert
 
 nGS-Fundstelle
@@ -581,6 +591,7 @@ nGS-Fundstelle
 47–120
 47–120
 2016-087
+2020-062
 2016-087
 2016-087
 47–120
@@ -614,6 +625,7 @@ Erlassdatum
 14.06.2012
 14.06.2012
 01.07.2016
+24.06.2020
 01.07.2016
 01.07.2016
 14.06.2012
@@ -647,6 +659,7 @@ keine Angabe
 01.09.2012
 01.09.2012
 01.08.2016
+01.06.2020
 01.08.2016
 01.08.2016
 01.09.2012
@@ -665,52 +678,150 @@ keine Angabe
 01.09.2019
 
 2019-066
+2020-062
 2019-066
+2020-062
 2019-066
-2019-066
-2019-066
-2019-066
-45–87
-47–120
+2020-062
+2020-062
 
 13.09.2019
+24.06.2020
 13.09.2019
+24.06.2020
 13.09.2019
-13.09.2019
-13.09.2019
-13.09.2019
-29.04.2010
-14.06.2012
+24.06.2020
+24.06.2020
 
 01.09.2019
+01.06.2020
 01.09.2019
+01.06.2020
 01.09.2019
-01.09.2019
-01.09.2019
-01.09.2019
-keine Angabe
-01.09.2012
+01.06.2020
+01.06.2020
 
 9
 
 216.14
 Bestimmung
+Art. 22, Abs. 2
+Art. 23, Abs. 1
+Art. 23, Abs. 1
+Art. 23, Abs. 1, a)
+Art. 23, Abs. 1, b)
+Art. 23bis
+Art. 23bis
 Gliederungstitel 5.
 Art. 24
 
 Änderungstyp
 geändert
 geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
 
 nGS-Fundstelle
+2020-062
+2019-066
+2020-062
+2019-066
+2019-066
+45–87
+47–120
 47–120
 47–120
 
-Erlassdatum Vollzugsbeginn
+Erlassdatum
+24.06.2020
+13.09.2019
+24.06.2020
+13.09.2019
+13.09.2019
+29.04.2010
 14.06.2012
-01.09.2012
 14.06.2012
+14.06.2012
+
+Vollzugsbeginn
+01.06.2020
+01.09.2019
+01.06.2020
+01.09.2019
+01.09.2019
+keine Angabe
 01.09.2012
+01.09.2012
+01.09.2012
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+
+nGS-Fundstelle
+43–113
+45–87
+45–87
+45–87
+47–120
+47–120
+47–120
+47–120
+47–120
+47–120
+47–120
+47–120
+47–120
+47–120
+47–120
+47–120
+47–120
+47–120
+47–120
+47–120
+47–120
+47–120
+47–120
+47–120
+47–120
+47–120
+47–120
+47–120
+2014-064
+2014-064
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -744,11 +855,8 @@ Erlassdatum
 14.06.2012
 18.06.2014
 18.06.2014
-18.06.2014
-01.07.2016
-01.07.2016
-01.07.2016
-13.09.2019
+
+10
 
 Vollzugsbeginn
 01.09.2007
@@ -781,11 +889,6 @@ keine Angabe
 01.09.2012
 01.09.2014
 01.09.2014
-01.09.2014
-01.08.2016
-01.08.2016
-01.08.2016
-01.09.2019
 
 Bestimmung
 Erlass
@@ -818,6 +921,23 @@ Gliederungstitel 5.
 Art. 24
 Art. 13, Abs. 1
 Art. 16, Abs. 1, b)
+
+216.14
+Erlassdatum
+18.06.2014
+01.07.2016
+01.07.2016
+01.07.2016
+13.09.2019
+
+Vollzugsbeginn
+01.09.2014
+01.08.2016
+01.08.2016
+01.08.2016
+01.09.2019
+
+Bestimmung
 Art. 18, Abs. 1, c)
 Art. 7, Abs. 1
 Art. 7, Abs. 2
@@ -825,112 +945,61 @@ Art. 7, Abs. 3
 Art. 21
 
 13.09.2019
+13.09.2019
+13.09.2019
+13.09.2019
+13.09.2019
+13.09.2019
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
 
 01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+01.09.2019
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
+01.06.2020
 
 Art. 21, Abs. 1
-
-10
+Art. 21, Abs. 1, a)
+Art. 21, Abs. 1, b)
+Art. 23, Abs. 1
+Art. 23, Abs. 1, a)
+Art. 23, Abs. 1, b)
+Art. 7, Abs. 1
+Art. 21, Abs. 1
+Art. 21, Abs. 1, a)
+Art. 21, Abs. 1, b)
+Art. 22, Abs. 1
+Art. 22, Abs. 2
+Art. 23, Abs. 1
 
 Änderungstyp
-Grunderlass
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
 aufgehoben
 geändert
 geändert
 geändert
 Artikeltitel geändert
 geändert
-
-nGS-Fundstelle
-43–113
-45–87
-45–87
-45–87
-47–120
-47–120
-47–120
-47–120
-47–120
-47–120
-47–120
-47–120
-47–120
-47–120
-47–120
-47–120
-47–120
-47–120
-47–120
-47–120
-47–120
-47–120
-47–120
-47–120
-47–120
-47–120
-47–120
-47–120
-2014-064
-2014-064
-2014-064
-2016-087
-2016-087
-2016-087
-2019-066
-2019-066
-
-216.14
-Erlassdatum
-13.09.2019
-13.09.2019
-13.09.2019
-13.09.2019
-13.09.2019
-
-Vollzugsbeginn
-01.09.2019
-01.09.2019
-01.09.2019
-01.09.2019
-01.09.2019
-
-Bestimmung
-Art. 21, Abs. 1, a)
-Art. 21, Abs. 1, b)
-Art. 23, Abs. 1
-Art. 23, Abs. 1, a)
-Art. 23, Abs. 1, b)
-
-Änderungstyp
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -938,10 +1007,23 @@ geändert
 geändert
 
 nGS-Fundstelle
+2014-064
+2016-087
+2016-087
+2016-087
 2019-066
 2019-066
 2019-066
 2019-066
 2019-066
+2019-066
+2019-066
+2020-062
+2020-062
+2020-062
+2020-062
+2020-062
+2020-062
+2020-062
 
 11
