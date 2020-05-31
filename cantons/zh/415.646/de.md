@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.646"
 title: "Verordnung über den Weiterbildungsstudiengang MAS in European and Chinese Business Management an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich"
 lang: "de"
-version: "2017-06-01"
-source: "https://www.lexfind.ch/tolv/134230/de"
+version: "2020-06-01"
+source: "https://www.lexfind.ch/tolv/188474/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24016"
 format: "pdf"
 ---
@@ -28,7 +28,8 @@ der Universität Zürich (UZH). Der Leitende Ausschuss erlässt ausführende Bes
 Fakultät der Universität Zürich. Sie verleiht den erfolgreichen Absol- und verliehener
 ventinnen und Absolventen den Titel «Master of Advanced Studies Titel
 UZH in European and Chinese Business Management» (MAS UZH).
-2 Der Studiengang wird in Kooperation mit der New Huadu Business School Switzerland (NBS Switzerland) durchgeführt.
+2 Der Studiengang wird in Kooperation mit der Xinrui Business
+School (XBS)5 durchgeführt.
 § 3. 1 Der Studiengang ist eine universitäre Weiterbildung für Stu- Zielsetzung
 dierende aus China und Europa, die zum Ziel hat, den Studierenden
 einen Zugang zum Thema «Doing Business in Europe» (chinesische
@@ -42,7 +43,7 @@ mit der Praxis und fördert gleichzeitig fachliche, methodische, sprachliche sow
 auf Masterstufe. In Ausnahmefällen können Personen entweder mit Studiengang
 einem vierjährigen Hochschulbachelor oder einem dreijährigen Hochschulbachelor und mindestens einem Jahr Berufserfahrung oder mit
 einer gleichwertigen Qualifikation zugelassen werden. Über die Gleichwertigkeit entscheidet der Leitende Ausschuss «sur dossier» und abschliessend. Er kann für Studienbewerberinnen und -bewerber, welche
-1. 7. 17 - 97
+1. 7. 20 - 109
 
 1
 
@@ -70,14 +71,13 @@ Wirtschaftswissenschaftliche
 Fakultät
 
 § 5. 1 Die Wirtschaftswissenschaftliche Fakultät übt die Aufsicht
-über den Studiengang aus. Sie nimmt dabei Rücksprache mit der NBS
-Switzerland. Der Studiengang unterliegt den Qualitätsanforderungen
-der Universität Zürich.
+über den Studiengang aus. Sie nimmt dabei Rücksprache mit der XBS5.
+Der Studiengang unterliegt den Qualitätsanforderungen der Universität Zürich.
 2 Die Wirtschaftswissenschaftliche Fakultät wählt die Präsidentin
 oder den Präsidenten des Leitenden Ausschusses aus ihren Reihen und
 auf deren oder dessen Vorschlag die übrigen Mitglieder. Der Vorschlag
 der Präsidentin bzw. des Präsidenten erfolgt nach Rücksprache mit der
-NBS Switzerland.
+XBS5.
 3 Die Wirtschaftswissenschaftliche Fakultät verleiht den Titel «Master of Advanced Studies UZH in European and Chinese Business Management».
 
 Leitender
@@ -92,8 +92,9 @@ MAS in European and Chinese Business Management
 
 415.646
 
-2 Mindestens zwei Mitglieder sind ordentliche oder ausserordentliche Professorinnen oder Professoren der Wirtschaftswissenschaftlichen Fakultät und mindestens zwei Mitglieder sind ordentliche Professorinnen oder Professoren der NBS Switzerland. Die übrigen sind
-anerkannte Fachleute mit beruflicher oder wissenschaftlicher Erfahrung in der Kooperation zwischen China und Europa, welche an Universitäten oder in der Praxis tätig sind.
+2 Mindestens zwei Mitglieder sind ordentliche oder ausserordentliche Professorinnen oder Professoren der Wirtschaftswissenschaftlichen Fakultät und mindestens zwei Mitglieder sind ordentliche Professorinnen oder Professoren der XBS5. Die übrigen sind anerkannte
+Fachleute mit beruflicher oder wissenschaftlicher Erfahrung in der Kooperation zwischen China und Europa, welche an Universitäten oder in
+der Praxis tätig sind.
 3 Die Präsidentin oder der Präsident wird von der Wirtschaftswissenschaftlichen Fakultät gewählt. Sie oder er ist Mitglied der Wirtschaftswissenschaftlichen Fakultät und hat bei Stimmengleichheit den
 Stichentscheid. Sie oder er beruft die Sitzungen des Leitenden Ausschusses ein und leitet diese.
 4 Die Mitglieder werden auf vier Jahre gewählt. Wiederwahl ist zulässig.
@@ -119,7 +120,7 @@ m. Entscheid über die Annahme und die Vergabe von gestifteten Stipendien von pr
 Leitlinien der Stipendiengeber,
 n. Genehmigung des Rechenschaftsberichts,
 
-1. 7. 17 - 97
+1. 7. 20 - 109
 
 3
 
@@ -145,10 +146,10 @@ Ausschuss sowie die Direktion.
 
 Direktion
 
-§ 8. 1 Die Direktion ist für die operative Führung des Weiterbildungsstudiengangs verantwortlich. Sie setzt sich zusammen aus einer
-Person, die in der Regel Mitglied der Wirtschaftswissenschaftlichen
-Fakultät ist, und einem Mitglied der NBS Switzerland. Zusammen mit
-der Präsidentin oder dem Präsidenten des Leitenden Ausschusses vertritt die Direktion den Studiengang nach aussen.
+§ 8. 1 Die Direktion ist für die operative Führung des Weiterbildungsstudiengangs verantwortlich. Sie besteht in der Regel aus einem
+Mitglied der Wirtschaftswissenschaftlichen Fakultät. Zusammen mit der
+Präsidentin oder dem Präsidenten des Leitenden Ausschusses vertritt
+sie den Studiengang nach aussen.5
 2 Die Direktion ist insbesondere verantwortlich für:
 a. Organisation und Durchführung des Studiengangs,
 b. Beratung der Studierenden in Bezug auf den Weiterbildungsstudiengang und den damit verbundenen Studienleistungen,
@@ -175,9 +176,10 @@ l. Vorbereitung der Sitzungen des Leitenden Ausschusses,
 m. Pflege des Kontaktes mit den Ehemaligen der Weiterbildung sowie
 mit den entsprechenden Verbänden.
 § 9. 1 Der Lehrkörper besteht aus Dozierenden der Universität Lehrkörper
-Zürich und der NBS Switzerland sowie aus beigezogenen Referentinnen und Referenten anderer Hochschulen und weiteren Fachpersonen
-mit beruflicher und/oder wissenschaftlicher Erfahrung in der Kooperation zwischen Europa und China. Die Kernthemen werden vorwiegend von Dozierenden der Universität Zürich und der NBS Switzerland übernommen. Die Auswahl des Lehrkörpers gewährleistet die
-inhaltliche Verbindung mit der Forschung an der Universität Zürich.
+Zürich und der XBS5 sowie aus beigezogenen Referentinnen und Referenten anderer Hochschulen und weiteren Fachpersonen mit beruflicher und/oder wissenschaftlicher Erfahrung in der Kooperation zwischen Europa und China. Die Kernthemen werden vorwiegend von
+Dozierenden der Universität Zürich und der XBS5 übernommen. Die
+Auswahl des Lehrkörpers gewährleistet die inhaltliche Verbindung
+mit der Forschung an der Universität Zürich.
 2 Der Lehrkörper wird für seine Tätigkeit separat entschädigt.
 3 Für die Dozierenden der Universität Zürich besteht weder ein Anspruch noch eine Verpflichtung zur Mitwirkung am Weiterbildungsstudiengang.
 
@@ -198,7 +200,7 @@ für die angenommene Abschlussarbeit vergeben.
 Hochschule.
 6 Angerechnet werden nur ECTS Credits, jedoch keine Noten.
 
-1. 7. 17 - 97
+1. 7. 20 - 109
 
 5
 
@@ -280,7 +282,7 @@ Chinese Business
 Management
 (MAS UZH)
 
-1. 7. 17 - 97
+1. 7. 20 - 109
 
 7
 
@@ -355,7 +357,6 @@ zehn Tagen ohne Kostenfolge vom Studiengang zurückgetreten werden. Danach gelte
 einem späteren Rücktritt werden die Studiengebühren nicht zurückerstattet. In Härtefällen entscheidet der Leitende Ausschuss.
 2 Kursgebühren für den Besuch von einzelnen Modulen oder Teilen
 davon werden bei schriftlicher Abmeldung bis zum Ablauf der Bewerbungsfrist zurückerstattet. Bei Abmeldung nach diesem Datum verfällt der Anspruch auf Rückerstattung.
-
 1
 
 OS 71, 142; Begründung siehe ABl 2016-02-05.
@@ -363,8 +364,10 @@ Inkrafttreten: 1. Mai 2016.
 3 LS 415.112.
 4 Fassung gemäss URB vom 6. März 2017 (OS 72, 356; ABl 2017-03-17). In Kraft
 seit 1. Juni 2017.
+5 Fassung gemäss URB vom 2. März 2020 (OS 75, 279; ABl 2020-03-13). In Kraft
+seit 1. Juni 2020.
 2
 
-1. 7. 17 - 97
+1. 7. 20 - 109
 
 9
