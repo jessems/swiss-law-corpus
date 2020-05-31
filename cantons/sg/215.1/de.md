@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "215.1"
 title: "Mittelschulgesetz"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/215.1/versions/2468/show_as_json"
+version: "2020-06-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/215.1/versions/3216/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14310"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Mittelschulgesetz
 
 (MSG)
 
-vom 12.06.1980 (Stand 01.01.2019)
+vom 12.06.1980 (Stand 01.06.2020)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -200,7 +200,7 @@ als Gesetz:[^3]
 
 <sup>1</sup> Die Rektorin oder der Rektor legt die Führungsstruktur fest. Diese regelt insbesondere Aufgaben und Zuständigkeiten von Rektorin oder Rektor, Prorektorinnen und Prorektoren, Rektoratskommission und anderen Kommissionen.
 
-<sup>2</sup> Die Führungsstruktur bedarf der Genehmigung des Erziehungsrates.
+<sup>2</sup> Die Führungsstruktur bedarf der Genehmigung des Bildungsrates.\*
 
 ###### Art. 24\* Rektoratskommission
 
@@ -212,11 +212,11 @@ als Gesetz:[^3]
 
 ###### Art. 25\* Wahl
 
-<sup>1</sup> Der Erziehungsrat wählt die Rektorin oder den Rektor. Die Wahl bedarf der Genehmigung der Regierung.
+<sup>1</sup> Der Bildungsrat wählt die Rektorin oder den Rektor. Die Wahl bedarf der Genehmigung der Regierung.\*
 
-<sup>2</sup> Die Rektorin oder der Rektor wählt die Prorektorinnen und Prorektoren. Rektoratskommission und Konvent sind vorschlagsberechtigt. Die Wahl bedarf der Genehmigung des Erziehungsrates.
+<sup>2</sup> Die Rektorin oder der Rektor wählt die Prorektorinnen und Prorektoren. Rektoratskommission und Konvent sind vorschlagsberechtigt. Die Wahl bedarf der Genehmigung des Bildungsrates.\*
 
-<sup>3</sup> Die Wahl erfolgt auf eine Amtsdauer von vier Jahren. Die Amtsdauer beginnt am 1. August des Jahres, in dem die Amtsdauer des Erziehungsrates beginnt.
+<sup>3</sup> Die Wahl erfolgt auf eine Amtsdauer von vier Jahren. Die Amtsdauer beginnt am 1. August des Jahres, in dem die Amtsdauer des Bildungsrates beginnt.\*
 
 ###### Art. 26\* Verwaltung
 
@@ -228,7 +228,7 @@ als Gesetz:[^3]
 
 <sup>2</sup> Die Rektorenkonferenz behandelt zuhanden der zuständigen Behörden unter Wahrung der Mitwirkungsrechte der Konvente Schulangelegenheiten, die mehrere Mittelschulen betreffen. Sie dient insbesondere der Koordination unter den Schulen sowie der Vorbereitung der Lehrpläne in Zusammenarbeit mit den Fachgruppen.
 
-<sup>3</sup> Der Erziehungsrat erlässt durch Reglement Vorschriften über Organisation und Aufgaben.
+<sup>3</sup> Der Bildungsrat erlässt durch Reglement Vorschriften über Organisation und Aufgaben.\*
 
 ## (2.3.) 3. Schulbetrieb
 
@@ -236,19 +236,19 @@ als Gesetz:[^3]
 
 <sup>1</sup> Das Schuljahr umfasst zwei Semester mit zusammen wenigstens 39 Schulwochen. Es beginnt mit dem ersten Semester am 1. August. Das zweite Semester beginnt am 1. Februar.
 
-<sup>2</sup> Der Erziehungsrat setzt den Unterrichtsbeginn im Semesters fest.
+<sup>2</sup> Der Bildungsrat setzt den Unterrichtsbeginn im Semesters fest.\*
 
 ###### Art. 29\* Schulferien
 
 <sup>1</sup> Die Schulferien betragen gesamthaft 13 Wochen. Sie dürfen ununterbrochen nicht mehr als sechs Wochen dauern.
 
-<sup>2</sup> Sie werden vom Erziehungsrat festgesetzt.
+<sup>2</sup> Sie werden vom Bildungsrat festgesetzt.\*
 
 ###### Art. 30 Lehrpläne a) im Allgemeinen
 
 <sup>1</sup> Die Lehrpläne bestimmen Unterrichtsfächer, Lehrziele, Lehrinhalte und Lektionenzahl der Fächer.
 
-<sup>2</sup> Sie werden vom Erziehungsrat erlassen und bedürfen der Genehmigung der Regierung.\*
+<sup>2</sup> Sie werden vom Bildungsrat erlassen und bedürfen der Genehmigung der Regierung.\*
 
 ###### Art. 31 b) Religionsunterricht
 
@@ -256,21 +256,21 @@ als Gesetz:[^3]
 
 ###### Art. 32 Lehrmittel
 
-<sup>1</sup> Der Erziehungsrat kann auf Vorschlag oder nach Anhören der Rektorenkonferenz für einzelne Fächer die verbindlichen oder die zugelassenen Lehrmittel bezeichnen.
+<sup>1</sup> Der Bildungsrat kann auf Vorschlag oder nach Anhören der Rektorenkonferenz für einzelne Fächer die verbindlichen oder die zugelassenen Lehrmittel bezeichnen.\*
 
 ###### Art. 33 Schulversuche
 
 <sup>1</sup> Abweichend vom Lehrplan können an einzelnen Mittelschulen Schulversuche durchgeführt werden. Sie dürfen das Erreichen der Lehrziele nicht gefährden.
 
-<sup>2</sup> Der Erziehungsrat ordnet die Versuche an. Sie werden befristet, überwacht und ausgewertet.
+<sup>2</sup> Der Bildungsrat ordnet die Versuche an. Sie werden befristet, überwacht und ausgewertet.\*
 
 ###### Art. 34\* Zeugnis
 
 <sup>1</sup> Am Ende des Semesters oder des Schuljahres werden die Leistungen der Schülerinnen und Schüler in einem Zeugnis mit Noten bewertet.
 
-###### Art. 35\* Reglemente des Erziehungsrates
+###### Art. 35\* Reglemente des Bildungsrates\*
 
-<sup>1</sup> Reglemente des Erziehungsrates ordnen Aufnahme, Beförderung, Übertritt und Abschlussprüfung. Rektorenkonferenz und Konvente werden vor Erlass angehört.
+<sup>1</sup> Reglemente des Bildungsrates ordnen Aufnahme, Beförderung, Übertritt und Abschlussprüfung. Rektorenkonferenz und Konvente werden vor Erlass angehört.\*
 
 <sup>2</sup> Für die Aufnahme ist die Beurteilung der Schülerin oder des Schülers durch die bisherigen Lehrpersonen zu berücksichtigen.
 
@@ -406,7 +406,7 @@ als Gesetz:[^3]
 
 ###### Art. 57<sup>bis</sup>\* Berufsauftrag
 
-<sup>1</sup> Der Erziehungsrat erlässt den Berufsauftrag.
+<sup>1</sup> Der Bildungsrat erlässt den Berufsauftrag.\*
 
 ###### Art. 58\* Zusätzliche Aufgaben
 
@@ -441,7 +441,7 @@ als Gesetz:[^3]
 
 <sup>1</sup> Zur Behandlung besonderer Angelegenheiten einer Abteilung oder einer Klasse bilden die Lehrpersonen Abteilungs- oder Klassenkonferenzen.
 
-<sup>2</sup> Sie organisieren sich selbst. Vorbehalten bleiben Vorschriften des Erziehungsrates.
+<sup>2</sup> Sie organisieren sich selbst. Vorbehalten bleiben Vorschriften des Bildungsrates.\*
 
 ###### Art. 63\* c) Fachgruppen
 
@@ -487,24 +487,23 @@ als Gesetz:[^3]
 
 ###### Art. 69\* …
 
-## (6.2.) 2. Erziehungsrat
+## (6.2.) 2. Bildungsrat\*
 
 ###### Art. 70\* Stellung und Aufgaben
 
-<sup>1</sup> Der Erziehungsrat leitet und beaufsichtigt die Mittelschulen.
+<sup>1</sup> Der Bildungsrat leitet und beaufsichtigt die Mittelschulen.\*
 
-<sup>2</sup> Neben den durch Gesetz und Verordnung übertragenen Aufgaben obliegt ihm insbesondere:
+<sup>2</sup> …\*
 
-- a) …
-- b) Beaufsichtigung des Unterrichts;
-- c) Behandlung der Jahres- und Zwischenberichte der Mittelschulen und Anordnung von Massnahmen;
-- d) Vorbereitung der der Regierung zustehenden Geschäfte.
+<sup>2<sup>bis</sup></sup> Neben den durch Gesetz und Verordnung übertragenen Aufgaben obliegt ihm die strategische Schulentwicklung im Sinn des Staatsziels zur Bildung[^6] und des Bildungsauftrags nach Art. 3 dieses Gesetzes.\*
+
+<sup>3</sup> Er arbeitet in Zusammenarbeit mit den zuständigen Stellen des Kantons Steuerungswissen in Monitoringberichten auf. Regierung und Kantonsrat nehmen von den Berichten Kenntnis.\*
 
 ###### Art. 71\* …
 
 ###### Art. 72 Fachkommissionen
 
-<sup>1</sup> Für besondere Aufgaben kann der Erziehungsrat Fachkommissionen bestellen.
+<sup>1</sup> Für besondere Aufgaben kann der Bildungsrat Fachkommissionen bestellen.\*
 
 ## (6.3.) 3. Aufsichtskommission
 
@@ -516,27 +515,27 @@ als Gesetz:[^3]
 
 ###### Art. 75 Stellung und Aufgaben
 
-<sup>1</sup> Das zuständige Departement[^6] erfüllt die Aufgaben, die ihm durch Gesetz, Verordnung oder Beschluss der Regierung übertragen werden.\*
+<sup>1</sup> Das zuständige Departement[^7] erfüllt die Aufgaben, die ihm durch Gesetz, Verordnung oder Beschluss der Regierung übertragen werden.\*
 
 # (7.) VII. Verwaltungsverfahren und Rechtsschutz
 
 ###### Art. 76 Grundsatz
 
-<sup>1</sup> Verwaltungsverfahren und Rechtsschutz richten sich nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege[^7], soweit dieses Gesetz nichts anderes bestimmt.
+<sup>1</sup> Verwaltungsverfahren und Rechtsschutz richten sich nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege[^8], soweit dieses Gesetz nichts anderes bestimmt.
 
 ###### Art. 77\* Beschwerden
 
-<sup>1</sup> Beschwerden gegen Lehrpersonen sowie Prorektorinnen und Prorektoren sind an die Rektorin oder den Rektor, Beschwerden gegen die Rektorin oder den Rektor und die Rektoratskommission an den Erziehungsrat zu richten.
+<sup>1</sup> Beschwerden gegen Lehrpersonen sowie Prorektorinnen und Prorektoren sind an die Rektorin oder den Rektor, Beschwerden gegen die Rektorin oder den Rektor und die Rektoratskommission an den Bildungsrat zu richten.\*
 
 ###### Art. 78\* Rekurs a) Rektorin oder Rektor
 
-<sup>1</sup> Verfügungen unterer Organe können mit Rekurs bei der Rektorin oder beim Rektor angefochten werden, soweit dieses Gesetz nicht den Weiterzug an den Erziehungsrat vorsieht.
+<sup>1</sup> Verfügungen unterer Organe können mit Rekurs bei der Rektorin oder beim Rektor angefochten werden, soweit dieses Gesetz nicht den Weiterzug an den Bildungsrat vorsieht.\*
 
 ###### Art. 79\* …
 
-###### Art. 80\* c) Erziehungsrat
+###### Art. 80\* c) Bildungsrat\*
 
-<sup>1</sup> Mit Rekurs beim Erziehungsrat können angefochten werden:
+<sup>1</sup> Mit Rekurs beim Bildungsrat können angefochten werden:\*
 
 - a) …
 - a<sup>bis</sup>) Verfügungen und Entscheide der Rektorin oder des Rektors;
@@ -554,7 +553,7 @@ als Gesetz:[^3]
 - b) Ausbildung und Abschluss jenen der staatlichen Mittelschulen gleichwertig sind;
 - c) die kantonale Anerkennung Voraussetzung der eidgenössischen Anerkennung ist.
 
-<sup>2</sup> Über die Anerkennung beschliesst der Erziehungsrat auf Gesuch des Schulträgers.
+<sup>2</sup> Über die Anerkennung beschliesst der Bildungsrat auf Gesuch des Schulträgers.\*
 
 ###### Art. 82 Staatsbeiträge a) Mittelschulen
 
@@ -605,9 +604,9 @@ als Gesetz:[^3]
 - d) die Fortbildung und die Beurlaubung der Lehrpersonen;
 - e) die Disziplinarordnung für Schülerinnen und Schüler.
 
-###### Art. 86 [^8]
+###### Art. 86 [^9]
 
-###### Art. 87 [^9]
+###### Art. 87 [^10]
 
 ###### Art. 88\* Übergangsbestimmung
 
@@ -615,7 +614,7 @@ als Gesetz:[^3]
 
 ###### Art. 89 Vollzugsbeginn
 
-<sup>1</sup> Dieses Gesetz wird gleichzeitig mit dem Gesetz über die Pädagogische Hochschule[^10] in Vollzug gesetzt. Die Regierung bestimmt den Vollzugsbeginn.\*
+<sup>1</sup> Dieses Gesetz wird gleichzeitig mit dem Gesetz über die Pädagogische Hochschule[^11] in Vollzug gesetzt. Die Regierung bestimmt den Vollzugsbeginn.\*
 
 nGS 16-17
 
@@ -661,16 +660,28 @@ nGS 16-17
 | Art. 21<sup>quater</sup> | aufgehoben | 34–61 | 17.06.1999 | *keine Angabe* |
 | Art. 22 | geändert | 47–38 | 29.11.2011 | *keine Angabe* |
 | Art. 23 | geändert | 47–38 | 29.11.2011 | *keine Angabe* |
+| Art. 23, Abs. 2 | geändert | 2019-045 | 14.08.2018 | 01.06.2020 |
 | Art. 24 | geändert | 47–38 | 29.11.2011 | *keine Angabe* |
 | Art. 25 | geändert | 47–38 | 29.11.2011 | *keine Angabe* |
+| Art. 25, Abs. 1 | geändert | 2019-045 | 14.08.2018 | 01.06.2020 |
+| Art. 25, Abs. 2 | geändert | 2019-045 | 14.08.2018 | 01.06.2020 |
+| Art. 25, Abs. 3 | geändert | 2019-045 | 14.08.2018 | 01.06.2020 |
 | Art. 26 | geändert | 47–38 | 29.11.2011 | *keine Angabe* |
 | Art. 27 | geändert | 47–38 | 29.11.2011 | *keine Angabe* |
+| Art. 27, Abs. 3 | geändert | 2019-045 | 14.08.2018 | 01.06.2020 |
 | Art. 28 | geändert | 47–86 | 07.08.2012 | *keine Angabe* |
+| Art. 28, Abs. 2 | geändert | 2019-045 | 14.08.2018 | 01.06.2020 |
 | Art. 29 | geändert | 47–86 | 07.08.2012 | *keine Angabe* |
+| Art. 29, Abs. 2 | geändert | 2019-045 | 14.08.2018 | 01.06.2020 |
 | Art. 30, Abs. 2 | geändert | 30–89 | 06.04.1995 | *keine Angabe* |
+| Art. 30, Abs. 2 | geändert | 2019-045 | 14.08.2018 | 01.06.2020 |
 | Art. 31, Abs. 1 | geändert | 2018-062 | 14.08.2018 | 01.01.2019 |
+| Art. 32, Abs. 1 | geändert | 2019-045 | 14.08.2018 | 01.06.2020 |
+| Art. 33, Abs. 2 | geändert | 2019-045 | 14.08.2018 | 01.06.2020 |
 | Art. 34 | geändert | 47–38 | 29.11.2011 | *keine Angabe* |
 | Art. 35 | geändert | 47–38 | 29.11.2011 | *keine Angabe* |
+| Art. 35 | Artikeltitel geändert | 2019-045 | 14.08.2018 | 01.06.2020 |
+| Art. 35, Abs. 1 | geändert | 2019-045 | 14.08.2018 | 01.06.2020 |
 | Art. 36 | geändert | 47–38 | 29.11.2011 | *keine Angabe* |
 | Gliederungstitel 2.4. | geändert | 47-38 | 29.11.2011 | *keine Angabe* |
 | Art. 36<sup>bis</sup> | eingefügt | 47–38 | 29.11.2011 | *keine Angabe* |
@@ -701,11 +712,13 @@ nGS 16-17
 | Art. 56 | geändert | 47–38 | 29.11.2011 | *keine Angabe* |
 | Art. 57 | geändert | 47–38 | 29.11.2011 | *keine Angabe* |
 | Art. 57<sup>bis</sup> | eingefügt | 47–38 | 29.11.2011 | *keine Angabe* |
+| Art. 57<sup>bis</sup>, Abs. 1 | geändert | 2019-045 | 14.08.2018 | 01.06.2020 |
 | Art. 58 | geändert | 47–38 | 29.11.2011 | *keine Angabe* |
 | Art. 59 | geändert | 47–38 | 29.11.2011 | *keine Angabe* |
 | Art. 60 | geändert | 47–38 | 29.11.2011 | *keine Angabe* |
 | Art. 61 | geändert | 47–38 | 29.11.2011 | *keine Angabe* |
 | Art. 62 | geändert | 47–38 | 29.11.2011 | *keine Angabe* |
+| Art. 62, Abs. 2 | geändert | 2019-045 | 14.08.2018 | 01.06.2020 |
 | Art. 63 | geändert | 47–38 | 29.11.2011 | *keine Angabe* |
 | Gliederungstitel 5. | geändert | 47-38 | 29.11.2011 | *keine Angabe* |
 | Art. 64 | geändert | 47–38 | 29.11.2011 | *keine Angabe* |
@@ -716,16 +729,27 @@ nGS 16-17
 | Art. 67, Abs. 1 | geändert | 30–89 | 06.04.1995 | *keine Angabe* |
 | Art. 68, Abs. 1 | geändert | 30–89 | 06.04.1995 | *keine Angabe* |
 | Art. 69 | aufgehoben | 47–38 | 29.11.2011 | *keine Angabe* |
+| Gliederungstitel 6.2. | geändert | 2019-045 | 14.08.2018 | 01.06.2020 |
 | Art. 70 | geändert | 47–38 | 29.11.2011 | *keine Angabe* |
+| Art. 70, Abs. 1 | geändert | 2019-045 | 14.08.2018 | 01.06.2020 |
+| Art. 70, Abs. 2 | aufgehoben | 2019-045 | 14.08.2018 | 01.06.2020 |
+| Art. 70, Abs. 2<sup>bis</sup> | eingefügt | 2019-045 | 14.08.2018 | 01.06.2020 |
+| Art. 70, Abs. 3 | eingefügt | 2019-045 | 14.08.2018 | 01.06.2020 |
 | Art. 71 | aufgehoben | 29–31 | 12.08.1993 | *keine Angabe* |
+| Art. 72, Abs. 1 | geändert | 2019-045 | 14.08.2018 | 01.06.2020 |
 | Art. 73 | aufgehoben | 47–38 | 29.11.2011 | *keine Angabe* |
 | Art. 74 | aufgehoben | 47–38 | 29.11.2011 | *keine Angabe* |
 | Art. 75, Abs. 1 | geändert | 30–89 | 06.04.1995 | *keine Angabe* |
 | Art. 77 | geändert | 47–38 | 29.11.2011 | *keine Angabe* |
+| Art. 77, Abs. 1 | geändert | 2019-045 | 14.08.2018 | 01.06.2020 |
 | Art. 78 | geändert | 47–38 | 29.11.2011 | *keine Angabe* |
+| Art. 78, Abs. 1 | geändert | 2019-045 | 14.08.2018 | 01.06.2020 |
 | Art. 79 | aufgehoben | 47–38 | 29.11.2011 | *keine Angabe* |
 | Art. 80 | geändert | 47–31 | 25.01.2011 | *keine Angabe* |
 | Art. 80 | geändert | 47–38 | 29.11.2011 | *keine Angabe* |
+| Art. 80 | Artikeltitel geändert | 2019-045 | 14.08.2018 | 01.06.2020 |
+| Art. 80, Abs. 1 | geändert | 2019-045 | 14.08.2018 | 01.06.2020 |
+| Art. 81, Abs. 2 | geändert | 2019-045 | 14.08.2018 | 01.06.2020 |
 | Art. 82, Abs. 2 | geändert | 30–89 | 06.04.1995 | *keine Angabe* |
 | Art. 84 | aufgehoben | 47–38 | 29.11.2011 | *keine Angabe* |
 | Gliederungstitel 8<sup>bis</sup>. | eingefügt | 24-20 | 26.05.1988 | *keine Angabe* |
@@ -853,15 +877,41 @@ nGS 16-17
 | 09.08.2016 | 01.08.2016 | Art. 7, Abs. 1, b<sup>bis</sup>) | eingefügt | 2016-069 |
 | 09.08.2016 | 01.08.2016 | Art. 10<sup>bis</sup> | eingefügt | 2016-069 |
 | 15.08.2017 | 01.08.2018 | Art. 11<sup>bis</sup> | eingefügt | 2018-043 |
+| 14.08.2018 | 01.06.2020 | Art. 23, Abs. 2 | geändert | 2019-045 |
+| 14.08.2018 | 01.06.2020 | Art. 25, Abs. 1 | geändert | 2019-045 |
+| 14.08.2018 | 01.06.2020 | Art. 25, Abs. 2 | geändert | 2019-045 |
+| 14.08.2018 | 01.06.2020 | Art. 25, Abs. 3 | geändert | 2019-045 |
+| 14.08.2018 | 01.06.2020 | Art. 27, Abs. 3 | geändert | 2019-045 |
+| 14.08.2018 | 01.06.2020 | Art. 28, Abs. 2 | geändert | 2019-045 |
+| 14.08.2018 | 01.06.2020 | Art. 29, Abs. 2 | geändert | 2019-045 |
+| 14.08.2018 | 01.06.2020 | Art. 30, Abs. 2 | geändert | 2019-045 |
 | 14.08.2018 | 01.01.2019 | Art. 31, Abs. 1 | geändert | 2018-062 |
+| 14.08.2018 | 01.06.2020 | Art. 32, Abs. 1 | geändert | 2019-045 |
+| 14.08.2018 | 01.06.2020 | Art. 33, Abs. 2 | geändert | 2019-045 |
+| 14.08.2018 | 01.06.2020 | Art. 35 | Artikeltitel geändert | 2019-045 |
+| 14.08.2018 | 01.06.2020 | Art. 35, Abs. 1 | geändert | 2019-045 |
+| 14.08.2018 | 01.06.2020 | Art. 57<sup>bis</sup>, Abs. 1 | geändert | 2019-045 |
+| 14.08.2018 | 01.06.2020 | Art. 62, Abs. 2 | geändert | 2019-045 |
+| 14.08.2018 | 01.06.2020 | Gliederungstitel 6.2. | geändert | 2019-045 |
+| 14.08.2018 | 01.06.2020 | Art. 70, Abs. 1 | geändert | 2019-045 |
+| 14.08.2018 | 01.06.2020 | Art. 70, Abs. 2 | aufgehoben | 2019-045 |
+| 14.08.2018 | 01.06.2020 | Art. 70, Abs. 2<sup>bis</sup> | eingefügt | 2019-045 |
+| 14.08.2018 | 01.06.2020 | Art. 70, Abs. 3 | eingefügt | 2019-045 |
+| 14.08.2018 | 01.06.2020 | Art. 72, Abs. 1 | geändert | 2019-045 |
+| 14.08.2018 | 01.06.2020 | Art. 77, Abs. 1 | geändert | 2019-045 |
+| 14.08.2018 | 01.06.2020 | Art. 78, Abs. 1 | geändert | 2019-045 |
+| 14.08.2018 | 01.06.2020 | Art. 80 | Artikeltitel geändert | 2019-045 |
+| 14.08.2018 | 01.06.2020 | Art. 80, Abs. 1 | geändert | 2019-045 |
+| 14.08.2018 | 01.06.2020 | Art. 81, Abs. 2 | geändert | 2019-045 |
 
 [^1]: ABl 1979, 1537.
 [^2]: Aufgehoben; nGS 25–61 (sGS 111.1).
 [^3]: Abgekürzt MSG. nGS 16–17; nGS 25–24; nGS 32–89; nGS 37–68; nGS 43–112. Vom Grossen Rat erlassen am 22. April 1980; nach unbenützter Referendumsfrist rechtsgültig geworden am 12. Juni 1980; in Vollzug ab Beginn des Schuljahres 1981/82.
 [^4]: SR 442.1.
 [^5]: sGS 143.1.
-[^6]: Bildungsdepartement, Art. 23 GeschR, sGS 141.3.
-[^7]: sGS 951.1.
-[^8]: Überholt.
+[^6]: Art. 10 KV, sGS 111.1.
+[^7]: Bildungsdepartement, Art. 23 GeschR, sGS 141.3.
+[^8]: sGS 951.1.
 [^9]: Überholt.
-[^10]: sGS 215.2.
+[^10]: Überholt.
+[^11]: sGS 215.2.
