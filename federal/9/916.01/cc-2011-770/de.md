@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Verordnung vom 26. Oktober 2011 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2020-05-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20200505/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20200505-de-pdf-a.pdf"
+version: "2020-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20200601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20200601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Einfuhr von landwirtschaftlichen Erzeugnissen
 (Agrareinfuhrverordnung, AEV)
-vom 26. Oktober 2011 (Stand am 5. Mai 2020)
+vom 26. Oktober 2011 (Stand am 1. Juni 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absätze 1–3, 21 Absätze 2 und 4, 24 Absatz 1, 177
@@ -419,7 +419,7 @@ Zuschlagspreis und Zahlungsfrist
 
 1 Der Zuschlagspreis entspricht dem Gebotspreis.
 2 Die Zahlungsfrist beträgt 150 Tage ab dem Ausstelldatum der Verfügung.23
-3 und 4 …24
+3 und 4 ...24
 5 Ausnahmen sind in den marktordnungsspezifischen Produkteverordnungen gere-
 
 gelt.
@@ -7850,8 +7850,8 @@ Anhang 262
 
 Zollansätze der Marktordnungen Saatgetreide, Futtermittel,
 Ölsaaten, Zollansätze von Waren, bei deren Verarbeitung
-Futtermittel anfallen, sowie Zollansätze von Grobgetreide zur
-menschlichen Ernährung
+Futtermittel anfallen, sowie Zollansätze von Grobgetreide
+zur menschlichen Ernährung
 Tarifnummer Zollansatz
 je 100 kg
 brutto
@@ -8046,56 +8046,56 @@ brutto
 
 4.70
 3.70
-6.00 *
-0.60 *
-7.00 *
-7.00 *
-0.60 *
-7.00 *
-7.00 *
-0.70 *
-6.00 *
+6.00
+0.60
+7.00
+7.00
+0.60
+7.00
+7.00
+0.70
+6.00
 0.00
 0.00
 0.70
 0.70
 3.70
 0.00
-0.90 *
-0.90 *
+1.00 *
+1.00 *
 1.00
-2.75 *
+3.20 *
 42.00
 0.00
-10.00 *
-12.00
-12.00
+11.00 *
+14.00 *
+14.00 *
 0.20
-12.00
+14.00 *
 3.00
-0.25 *
+0.30 *
 57.00
-12.00
-20.00 *
+14.00 *
+21.00 *
 16.00
-19.00 *
+20.00 *
 19.00
-17.00 *
+18.00 *
 18.00
-23.95 *
+24.55 *
 5.00
 
 4.70
-7.00 *
-0.60 *
-6.00 *
-7.00 *
-0.70 *
-6.00 *
-7.00 *
-0.70 *
-7.00 *
-7.00 *
+7.00
+0.60
+6.00
+7.00
+0.70
+6.00
+7.00
+0.70
+7.00
+7.00
 0.00
 0.00
 0.00
@@ -8105,111 +8105,111 @@ brutto
 40.00
 55.00
 51.50
-12.00
+14.00 *
 0.00
 43.00
-1.00 *
+1.10 *
 0.00
 0.00
-12.00
+14.00 *
 0.00
 0.10
-12.00
-12.00
-9.00 *
-23.55 *
+14.00 *
+14.00 *
+10.00 *
+23.95 *
 14.00
-17.00 *
+18.00 *
 17.00
-16.00 *
-20.00
 17.00 *
-26.95 *
+20.00
+18.00 *
+27.65 *
 
 0.00
-10.00 *
-6.00 *
+11.00 *
+6.00
+7.00
+0.70
+7.00
+7.00
+0.70
+7.00
+6.00
+0.70
+0.00
+0.00
+0.00
+0.00
+0.00
+14.00 *
+14.00 *
+14.00 *
 7.00 *
-0.70 *
-7.00 *
-7.00 *
-0.70 *
-7.00 *
-6.00 *
-0.70 *
-0.00
-0.00
-0.00
-0.00
-0.00
-12.00
-12.00
-12.00
-6.00 *
-12.00 *
-12.00
-2.50 *
-12.00
-12.00
-12.00
+14.00 *
+14.00 *
+2.75 *
+14.00 *
+14.00 *
+14.00 *
 3.00
 0.00
-12.00
-9.00 *
+14.00 *
+10.00 *
 11.00
-0.25 *
-16.00 *
-1.70
+0.30 *
 17.00 *
+1.70
+18.00 *
 20.00
 16.00
-17.00 *
+18.00 *
 20.00
-17.00 *
+18.00 *
 
 3.70
-10.00 *
-6.00 *
-0.70 *
-7.00 *
-6.00 *
-0.70 *
-7.00 *
-7.00 *
-0.60 *
-7.00 *
+11.00 *
+6.00
+0.70
+7.00
+6.00
+0.70
+7.00
+7.00
+0.60
+7.00
 0.00
 0.00
 0.00
 0.00
 3.70
-9.00 *
-9.00 *
+10.00 *
+10.00 *
 10.00
-0.35
-1.80 *
+0.40 *
+2.10 *
 0.00
-12.00
+14.00 *
 0.00
 0.00
 7.00
 0.10
-12.00
-9.00 *
-0.25 *
+14.00 *
+10.00 *
+0.30 *
 1.10
-16.00 *
+17.00 *
 22.00
-20.00 *
-25.00 *
-0.00
-16.00 *
 21.00 *
+25.50 *
+0.00
+17.00 *
+23.00 *
 17.00
 0.70
 
-Fassung gemäss Ziff. I der V des BLW vom 20. April 2020, in Kraft seit 1. Mai 2020
-(AS 2020 1355).
+Fassung gemäss Ziff. I der V des BLW vom 18. Mai 2020, in Kraft seit 1. Juni 2020
+(AS 2020 1781).
 
 916.01
 
@@ -8459,9 +8459,9 @@ brutto
 1513.2991
 1514.9910
 
-23.95 *
+24.55 *
 2.70
-9.00 *
+9.00
 1.70
 0.00
 3.70
@@ -8514,7 +8514,7 @@ brutto
 0.00
 0.00
 
-20.00 *
+22.00 *
 0.00
 0.00
 1.70
@@ -8569,7 +8569,7 @@ brutto
 0.00
 0.00
 
-15.00 *
+16.00 *
 8.70
 19.70
 1.70
@@ -8795,7 +8795,7 @@ brutto
 14.00
 0.00
 0.00
-0.00 *
+0.00
 11.70
 8.70
 0.00
@@ -8814,10 +8814,10 @@ brutto
 0.00
 6.00
 0.00
-0.00 *
+0.00
 0.00
 5.00
-161.25 *
+161.35 *
 11.70
 0.00
 
@@ -8831,12 +8831,12 @@ brutto
 0.00
 13.00
 0.00
-0.00 *
+0.00
 0.00
 0.00
 2.70
 0.00
-6.65 *
+7.55 *
 17.70
 
 0.00
@@ -8853,8 +8853,8 @@ brutto
 0.00
 0.00
 0.00
-6.65 *
-6.65 *
+7.55 *
+7.55 *
 0.00
 
 [1] Die Zollansätze können vom Generaltarif abweichen. Neu festgelegte Zollansätze sind
@@ -8964,8 +8964,9 @@ vom 9. Dez. 2016 (AS 2016 4947), Ziff. II der V vom 18. Okt. 2017 (AS 2017 6107)
 Ziff. I der V vom 18. Okt. 2017 (AS 2017 6113), Ziff. II der V vom 31. Okt. 2018
 (AS 2018 4191), Ziff. I der V des BLW vom 13. Jan. 2020 (AS 2020 175), vom
 3. Febr. 2020 (AS 2020 483), vom 23. März 2020 (AS 2020 1119), Ziff. I 1 der COVID19-Verordnung Landwirtschaft vom 1. April 2020, in Kraft vom 2. April 2020 bis zum
-31. Dez. 2020 (AS 2020 1141) und Ziff. I der V des BLW vom 14. April 2020, in Kraft
-seit 1. Mai 2020 (AS 2020 1319).
+31. Dez. 2020 (AS 2020 1141), Ziff. I der V des BLW vom 14. April 2020, in Kraft seit
+1. Mai 2020 (AS 2020 1319) und vom 15. Mai 2020, in Kraft seit 1. Juni 2020
+(AS 2020 1779).
 
 63
 
@@ -9130,11 +9131,14 @@ Milch aus den Freizonen
 07.2
 07.3
 07.4
+07.4.1
 07.5
 
 Milchpulver
 Verschiedene Milchprodukte
 Butter und andere Fettstoffe aus der Milch
+Vorübergehende Erhöhung des Teilzollkontingents
+für 2020: ab 1 Juni bis 31. Dezember 2020
 «Fontalkontingent»
 
 07.6
@@ -9156,6 +9160,7 @@ Umfang des Zollkontingents (Tonnen)
 300
 210
 100
+1000
 2624
 [4]
 [5]
@@ -9559,7 +9564,7 @@ Warenpartie
 a. Früchte und Gemüse, inklusive Tiefkühlgemüse und Setzzwiebeln
 b. Früchte zu Most- und Brennzwecken, inklusive Obstprodukte
 c. Kartoffeln, inklusive Saatkartoffeln und Kartoffelprodukte
-d. …
+d. ...
 e. Milchprodukte (ohne Käse und Quark)
 f. Geflügel, Geflügelfleisch inklusive Zubereitungen
 g. Lebende Tiere der Rindvieh-, Schweine-, Schaf- und Ziegengattung
@@ -9592,7 +9597,7 @@ Anhang 7
 
 Änderung bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…67
+...67
 
 67
 
