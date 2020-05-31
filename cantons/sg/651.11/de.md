@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "651.11"
 title: "Verordnung zum Einführungsgesetz zur eidgenössischen Waldgesetzgebung"
 lang: "de"
-version: "2016-04-01"
-source: "https://www.lexfind.ch/tolv/185202/de"
+version: "2020-06-01"
+source: "https://www.lexfind.ch/tolv/188460/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14024"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 zum Einführungsgesetz zur eidgenössischen Waldgesetzgebung
-vom 7. Dezember 1999 (Stand 1. April 2016)
+vom 7. Dezember 1999 (Stand 1. Juni 2020)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -140,8 +140,9 @@ Art. 8*
 Entschädigung9
 
 Die Mitglieder und der Präsident des Waldrates werden nach der Verordnung
-über die Vergütungen an Kommissionen und Experten der staatlichen Verwaltung
-vom 10. Februar 197010 entschädigt.
+über die Vergütungen an Mitglieder von Kommissionen sowie Expertinnen und
+Experten der kantonalen Verwaltung (Vergütungsverordnung KomEx) vom
+12. Mai 202010 entschädigt.*
 1
 
 Art. 9*
@@ -877,6 +878,7 @@ Art. 5
 Art. 6
 Art. 7
 Art. 8
+Art. 8, Abs. 1
 Art. 9
 Art. 10
 Art. 11
@@ -903,6 +905,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -929,6 +932,7 @@ nGS-Fundstelle
 41–81
 41–81
 41–81
+2020-032
 41–81
 41–81
 41–81
@@ -955,6 +959,7 @@ Erlassdatum
 07.11.2006
 07.11.2006
 07.11.2006
+12.05.2020
 07.11.2006
 07.11.2006
 07.11.2006
@@ -981,6 +986,7 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.06.2020
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1012,11 +1018,9 @@ aufgehoben
 aufgehoben
 geändert
 geändert
-geändert
 
 nGS-Fundstelle
 35-10
-41–81
 41–81
 41–81
 41–81
@@ -1039,11 +1043,9 @@ Erlassdatum
 07.11.2006
 07.11.2006
 07.11.2006
-07.11.2006
 
 Vollzugsbeginn
 01.01.2000
-keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1065,7 +1067,6 @@ Art. 10
 Art. 11
 Art. 20
 Art. 22
-Art. 25
 
 15
 
@@ -1079,11 +1080,13 @@ Erlassdatum
 07.11.2006
 07.11.2006
 07.11.2006
+07.11.2006
 11.12.2007
 11.12.2007
 11.12.2007
 19.05.2015
 19.05.2015
+12.05.2020
 
 16
 
@@ -1092,6 +1095,7 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+keine Angabe
 01.01.2009
 01.01.2009
 01.01.2009
@@ -1101,8 +1105,10 @@ keine Angabe
 keine Angabe
 01.04.2016
 01.04.2016
+01.06.2020
 
 Bestimmung
+Art. 25
 Art. 27
 Art. 33
 Art. 35
@@ -1116,12 +1122,14 @@ Art. 35ter
 Art. 35quater
 Art. 35ter, Abs. 1, c)
 Art. 35ter, Abs. 1, d)
+Art. 8, Abs. 1
 
 Änderungstyp
 geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -1131,6 +1139,7 @@ eingefügt
 eingefügt
 geändert
 eingefügt
+geändert
 
 nGS-Fundstelle
 41–81
@@ -1141,11 +1150,13 @@ nGS-Fundstelle
 41–81
 41–81
 41–81
+41–81
 43–24
 43–24
 43–24
 2015-064
 2015-064
+2020-032
 
 651.11
 Anhang
