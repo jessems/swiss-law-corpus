@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "852.5"
 title: "Interkantonale Vereinbarung für soziale Einrichtungen"
 lang: "de"
-version: "2008-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/852.5/versions/1316/show_as_json"
+version: "2020-06-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/852.5/versions/1317/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2565"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Interkantonale Vereinbarung<br>für soziale Einrichtungen
 
 (IVSE)
 
-vom 13.12.2002 (Stand 01.01.2008)
+vom 13.12.2002 (Stand 01.06.2020)
 
 Präambel
 
@@ -25,7 +25,7 @@ In Anbetracht dessen,
 - dass die hierfür nötige Angebotsoffenheit nur spielen kann, wenn die Kostenübernahme zwischen den Kantonen auf der Grundlage einheitlicher Berechnungsmethoden gesichert ist,
 - dass eine enge interkantonale Zusammenarbeit im Bereiche der sozialen Einrichtungen anzustreben ist,
 
-beschliessen die Kantone, gestützt auf den Vorschlag der Konferenz der kantonalen Sozialdirektoren (SODK), im Einvernehmen mit der Konferenz der kantonalen Justiz- und Polizeidirektorinnen und -direktoren (KKJPD) und der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren (GDK), folgende Vereinbarung[^1][^2]:
+beschliessen die Kantone, gestützt auf den Vorschlag der Konferenz der kantonalen Sozialdirektoren (SODK), im Einvernehmen mit der Konferenz der kantonalen Justiz- und Polizeidirektorinnen und -direktoren (KKJPD) und der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren (GDK), folgende Vereinbarung[^1][^2][^3]:
 
 # (1.) I. Grundlagen
 
@@ -43,7 +43,7 @@ beschliessen die Kantone, gestützt auf den Vorschlag der Konferenz der kantonal
 
 <sup>1</sup> Die IVSE bezieht sich auf Einrichtungen der folgenden Bereiche:
 
-- A Stationäre Einrichtungen, die gestützt auf eidgenössisches oder kantonales Recht Personen bis zum vollendeten 20. Altersjahr, längstens jedoch bis nach Abschluss der Erstausbildung beherbergen, sofern sie vor Erreichen der Volljährigkeit in eine Einrichtung eingetreten oder dort untergebracht worden sind. Im Fall von Massnahmen gemäss dem Bundesgesetz über das Jugendstrafrecht[^3] liegt die Altersgrenze unabhängig vom Eintrittsalter beim vollendeten 22. Altersjahr[^4].
+- A \* Stationäre Einrichtungen, die gestützt auf eidgenössisches oder kantonales Recht Personen bis zum vollendeten 20. Altersjahr, längstens jedoch bis nach Abschluss der Erstausbildung beherbergen, sofern sie vor Erreichen der Volljährigkeit in eine Einrichtung eingetreten oder dort untergebracht worden sind. Im Fall von Massnahmen gemäss dem Bundesgesetz über das Jugendstrafrecht[^4] liegt die Altersgrenze unabhängig vom Eintrittsalter beim vollendeten 25. Altersjahr.
 - B Einrichtungen für erwachsene, invalide Personen oder Einheiten solcher Einrichtungen gemäss dem Bundesgesetz über die Institutionen zur Förderung der Eingliederung von invaliden Personen (IFEG)[^5]:
   -  Werkstätten, die dauernd intern oder an dezentral ausgelagerten Arbeitsplätzen invalide Personen beschäftigen, die unter üblichen Bedingungen keine Erwerbstätigkeit ausüben können;
   -  Wohnheime und andere betreute kollektive Wohnformen für invalide Personen;
@@ -88,6 +88,8 @@ beschliessen die Kantone, gestützt auf den Vorschlag der Konferenz der kantonal
 ###### Art. 5 Besondere Zuständigkeit
 
 <sup>1</sup> Der Aufenthalt in einer Einrichtung gemäss Art. 2 Abs. 1 Bereich B Bst. b bewirkt keine Änderung der bisherigen Zuständigkeit für das Leisten der Kostenübernahmegarantie.
+
+<sup>1<sup>bis</sup></sup> Begründet eine Person mit dem Aufenthalt oder während des Aufenthaltes in einer Einrichtung gemäss Art. 2 Abs. 1 Bereich A ihren zivilrechtlichen Wohnsitz am Standort der Einrichtung, ist der Kanton des letzten von den Eltern oder eines Elternteils abgeleiteten zivilrechtlichen Wohnsitzes für das Leisten der Kostenübernahmegarantie zuständig. \*
 
 <sup>2</sup> Für Vergütungen von Leistungen der externen Sonderschulung hat derjenige Kanton die Kostenübernahmegarantie zu leisten, in dem sich der Schüler oder die Schülerin aufhält.
 
@@ -216,11 +218,11 @@ beschliessen die Kantone, gestützt auf den Vorschlag der Konferenz der kantonal
 
 ###### Art. 17 Sekretariat
 
-<sup>1</sup> Das Zentralsekretariat der SODK führt die Geschäfte der IVSE, soweit nicht die Kantone dafür zuständig sind.
+<sup>1</sup> Das Zentralsekretariat der SODK[^7] führt die Geschäfte der IVSE, soweit nicht die Kantone dafür zuständig sind. \*
 
 <sup>2</sup> Es besorgt auch die Sekretariate der Schweizerischen Konferenz der Verbindungsstellen sowie in der Regel von Ad-hoc-Fachgruppen.
 
-<sup>3</sup> ...[^7]
+<sup>3</sup> ...[^8]
 
 ###### Art. 18 Kosten
 
@@ -406,11 +408,19 @@ beschliessen die Kantone, gestützt auf den Vorschlag der Konferenz der kantonal
 
 ## (6.3.) VI.III. Inkrafttreten der IVSE
 
-###### Art. 39
+###### Art. 39 Inkrafttreten der IVSE vom 13. Dezember 2002 \*
 
 <sup>1</sup> Sobald in drei Regionen mindestens je zwei Kantone mindestens zwei Bereichen beigetreten sind, bestellt die SODK die Organe. Der Vorstand VK legt anschliessend den Zeitpunkt für das Inkrafttreten fest und orientiert die Kantone und das Fürstentum Liechtenstein.
 
 <sup>2</sup> Das Inkraftsetzen hat spätestens zwölf Monate nach Erreichen des Quorums zu erfolgen.
+
+###### Art. 39<sup>bis</sup> \* Inkrafttreten der Teilrevision vom 23. November 2018
+
+<sup>1</sup> Die Teilrevision vom 23. November 2018 ist ab ihrem Inkrafttreten auf alle bestehenden und neuen Platzierungen anwendbar.
+
+<sup>2</sup> Sie tritt spätestens nach 12 Monaten in Kraft, nachdem ihr mindestens 18 Kantone beigetreten sind.
+
+<sup>3</sup> Der Vorstand VK legt das Datum des Inkrafttretens fest.
 
 ## (6.4.) VI.IV. Aufhebung der IVSE
 
@@ -447,17 +457,28 @@ Lf. Nr. / Abl. 998 / 2007, S. 1122
 | Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | 13.12.2002 | 01.01.2008 | Erlass | Erstfassung | 998 / 2007, S. 1122 |
+| 23.11.2018 | 01.06.2020 | Art. 2 Abs. 1, A | geändert | 1386 / 2019, S. 1425 |
+| 23.11.2018 | 01.06.2020 | Art. 5 Abs. 1<sup>bis</sup> | eingefügt | 1386 / 2019, S. 1425 |
+| 23.11.2018 | 01.06.2020 | Art. 17 Abs. 1 | geändert | 1386 / 2019, S. 1425 |
+| 23.11.2018 | 01.06.2020 | Art. 39 | Titel geändert | 1386 / 2019, S. 1425 |
+| 23.11.2018 | 01.06.2020 | Art. 39<sup>bis</sup> | eingefügt | 1386 / 2019, S. 1425 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 13.12.2002 | 01.01.2008 | Erstfassung | 998 / 2007, S. 1122 |
+| Art. 2 Abs. 1, A | 23.11.2018 | 01.06.2020 | geändert | 1386 / 2019, S. 1425 |
+| Art. 5 Abs. 1<sup>bis</sup> | 23.11.2018 | 01.06.2020 | eingefügt | 1386 / 2019, S. 1425 |
+| Art. 17 Abs. 1 | 23.11.2018 | 01.06.2020 | geändert | 1386 / 2019, S. 1425 |
+| Art. 39 | 23.11.2018 | 01.06.2020 | Titel geändert | 1386 / 2019, S. 1425 |
+| Art. 39<sup>bis</sup> | 23.11.2018 | 01.06.2020 | eingefügt | 1386 / 2019, S. 1425 |
 
 [^1]: Der Kantonsrat hat am 29. Oktober 2007 dem Beitritt zur IVSE vom 13. Dezember 2002 zugestimmt.
 [^2]: Der Regierungsrat hat am 20. November 2007 den Beitrittszeitpunkt des Kantons Appenzell Ausserrhoden auf den 1. Januar 2008 zu den Bereichen A, B, C und D bestimmt.
-[^3]: SR 311.1
-[^4]: Seit Inkrafttreten der Änderung des Art. 19 Abs. 2 des Bundesgesetzes über das Jugendstrafrecht vom 20. Juni 2003 (AS 2016 1256) liegt die Altersgrenze beim vollendeten 25. Altersjahr. Der Vorstand empfiehlt den Vereinbarungskantonen mit Beschluss vom 27. Januar 2017, die Leistungsabgeltung bis zum vollendeten 25. Altersjahr zu garantieren
+[^3]: Der Kantonsrat hat am 28. Oktober 2019 der Änderung der IVSE vom 23. November 2018 zugestimmt.
+[^4]: SR 311.1
 [^5]: SR 831.26
 [^6]: SR 831.20
-[^7]: Aufgehoben am 14. September 2007
+[^7]: Gemäss Statuten der Konferenz der kantonalen Sozialdirektorinnen und Sozialdirektoren vom 19. Juni 2009 nimmt diese Aufgabe das Generalsekretariat SODK wahr.
+[^8]: Aufgehoben am 14. September 2007
