@@ -4,8 +4,8 @@ sr: "415.021"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/161"
 title: "Ordinanza del 20 marzo 2020 sulle misure di accompagnamento nel campo dello sport per l'attenuazione delle conseguenze delle misure prese dal Consiglio federale per combattere il Coronavirus (Ordinanza COVID-19 sport)"
 lang: "it"
-version: "2020-03-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/161/20200321/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-161-20200321-it-pdf-a.pdf"
+version: "2020-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/161/20200601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-161-20200601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sulle misure di accompagnamento nel campo dello sport
 per l’attenuazione delle conseguenze delle misure prese
 dal Consiglio federale per combattere il Coronavirus
 (Ordinanza COVID-19 sport)
-del 20 marzo 2020 (Stato 21 marzo 2020)
+del 20 marzo 2020 (Stato 1° giugno 2020)
 
 Il Consiglio federale svizzero,
 visto l’articolo 185 capoverso 3 della Costituzione federale1;
@@ -30,14 +30,7 @@ a.
 
 l’attribuzione di aiuti finanziari;
 
-b.
-
-adattamenti di durata limitata per i programmi «Gioventù+Sport» e «Sport
-per gli adulti Svizzera»;
-
-c.
-
-adattamenti di durata limitata per i cicli di studio presso la Scuola universitaria federale dello sport di Macolin.
+b. e c.4 ...
 
 Sezione 2: Aiuti finanziari
 Art. 2
@@ -50,11 +43,12 @@ Art. 3
 
 Prestiti a condizioni concessionali
 
-1 Nel quadro dei crediti approvati l’Ufficio federale dello sport (UFSPO) può conce-
+1 ...5
+2 L’UFSPO può concedere relegazioni a un grado inferiore per i prestiti.
+3 I prestiti devono essere restituiti entro cinque anni.
+4 Se la restituzione dovesse risultare troppo onerosa, la scadenza può essere prolun-
 
-dere a organizzazioni prestiti a tasso zero senza garanzie come pegni immobiliari o
-fideiussioni se queste:
-
+gata di due anni.
 RU 2020 851
 1
 RS 101
@@ -62,34 +56,37 @@ RS 101
 RS 415.0
 3
 RS 818.101.24
+4
+Abrogate dal n. I dell’O del 20 mag. 2020, con effetto dal 1° giu. 2020 (RU 2020 1761).
+5
+Abrogato dal n. I dell’O del 20 mag. 2020, con effetto dal 1° giu. 2020 (RU 2020 1761).
 
 1
 
 415.021
+Art. 46
 
 Sport e attività fisica
 
+Prestazioni in denaro a fondo perso
+
+1 Nel quadro dei crediti approvati, l’UFSPO può concedere aiuti finanziari sotto
+
+forma di prestazioni in denaro a fondo perso a:
 a.
 
-gestiscono una squadra che fa parte di una lega prevalentemente professionistica; o
+società sportive che svolgono regolarmente attività e manifestazioni societarie e club sportivi non organizzati come associazioni che però svolgono attività e manifestazioni come una società sportiva;
 
 b.
 
-svolgono competizioni per lo sport di competizione prevalentemente professionistico e a questo scopo dipendono in larga misura dall’apporto di volontari.
+organizzazioni a scopo non lucrativo che hanno come scopo principale lo
+svolgimento di competizioni nello sport popolare e nello sport di prestazione
+non prevalentemente professionistico.
 
-2 L’UFSPO può concedere relegazioni a un grado inferiore per i prestiti.
-3 I prestiti devono essere restituiti entro cinque anni.
-4 Se la restituzione dovesse risultare troppo onerosa, la scadenza può essere prolun-
+2 Non si concedono aiuti finanziari a club delle leghe le cui federazioni sportive
 
-gata di due anni.
-Art. 4
-
-Prestazioni in denaro a fondo perso
-
-Nel quadro dei crediti approvati, l’UFSPO può concedere aiuti finanziari sotto forma
-di prestazioni in denaro a fondo perso a organizzazioni costituite come associazioni,
-il cui scopo è l’organizzazione e lo svolgimento di manifestazioni e gare nel campo
-dello sport popolare.
+nazionali ricevono prestiti giusta l’articolo 41a dell’ordinanza del 23 maggio 20127
+sulla promozione dello sport.
 Art. 5
 
 Presupposti
@@ -109,17 +106,24 @@ c.
 
 l’organizzazione può rendere verosimile di aver esaurito tutte misure di autofinanziamento ragionevolmente esigibili.
 
-Art. 6
+Art. 68
 
 Importo degli aiuti finanziari
 
-Gli aiuti finanziari una tantum servono a superare crisi di liquidità fino a due mesi.
-Art. 7
+Gli aiuti finanziari servono esclusivamente a superare crisi di liquidità sorte a seguito delle misure della Confederazione per combattere il coronavirus.
+Art. 79
 
 Richiesta di aiuti finanziari
 
-1 Le richieste di aiuti finanziari devono essere presentate per scritto all’UFSPO.
-2 La richiesta deve contenere:
+1 Le richieste di aiuti finanziari devono essere presentate all’UFSPO mediante mezzi
+
+di comunicazione elettronici con firma facsimile.
+2 Le richieste devono contenere:
+
+6
+7
+8
+9
 
 2
 
@@ -131,24 +135,35 @@ b.
 
 una motivazione, compresa la documentazione comprovante che sono soddisfatti i presupposti di cui all’articolo 5;
 
-c.
-
-il nome e la firma di un mandatario commerciale presso l’organizzazione,
-disponibile per eventuali richieste di chiarimenti;
+Nuovo testo giusta il n. I dell’O del 20 mag. 2020, in vigore dal 1° giu. 2020
+(RU 2020 1761).
+RS 415.01
+Nuovo testo giusta il n. I dell’O del 20 mag. 2020, in vigore dal 1° giu. 2020
+(RU 2020 1761).
+Nuovo testo giusta il n. I dell’O del 20 mag. 2020, in vigore dal 1° giu. 2020
+(RU 2020 1761).
 
 Ordinanza COVID-19 sport
 
-d.
-
 415.021
 
-la presa di posizione di una società di revisione esterna incaricata
-dall’associazione mantello delle federazioni sportive svizzere riguardante:
-1. l’urgenza di un aiuto finanziario, basata sull’analisi della situazione finanziaria del richiedente,
-2. le prospettive di un risanamento finanziario del richiedente,
-3. nelle richieste di prestiti, la possibile scadenza per la restituzione.
+c.
+
+il nome di un mandatario commerciale presso l’organizzazione, disponibile
+per eventuali richieste di chiarimenti;
+
+d.
+
+la presa di posizione di una società di revisione esterna incaricata dall’associazione mantello delle federazioni sportive svizzere riguardante:
+1. l’adempimento dei presupposti di cui all’articolo 5,
+2. l’ammontare delle perdite finanziarie sorte a seguito delle misure della
+Confederazione per combattere il Coronavirus,
+3. le prospettive di un risanamento finanziario del richiedente,
+4. nelle richieste di prestiti giusta l’articolo 3, la possibile scadenza per la
+restituzione.
 
 3 L’UFSPO può richiedere documentazione complementare.
+4 Le richieste di aiuti finanziari possono essere presentate fino al 30 giugno 2020.
 
 Art. 8
 
@@ -156,40 +171,27 @@ Decisione
 
 L’UFSPO decide in merito alle richieste complete di regola entro tre settimane.
 
-Sezione 3:
-Programmi «Gioventù+Sport» e «Sport per gli adulti Svizzera»
-Art. 9
+Sezione 3: ...
+Art. 9 e 1010
 
-Prolungamento dei riconoscimenti
-
-I riconoscimenti di quanti, per adempiere all’obbligo di formazione continua come
-quadri G+S o quadri esa, si sono iscritti per tempo a un modulo di perfezionamento
-che non può essere svolto in conseguenza dei provvedimenti della Confederazione
-per la lotta al coronavirus sono prorogati sino alla fine del 2021.
-Art. 10
-
-Numero minimo di attività in corsi G+S e campi G+S
-
-Se a seguito dei provvedimenti della Confederazione per la lotta al coronavirus in
-corsi G+S e campi G+S non si può rispettare il numero minimo richiesto di attività,
-l’UFSPO attribuisce aiuti finanziari per le attività effettivamente svolte.
-
-Sezione 4: Scuola universitaria federale dello sport Macolin
-Art. 11
-La Scuola universitaria federale dello sport Macolin può svolgere con altre modalità,
-rispondenti agli obiettivi del ciclo di studio, cicli di studio, perfezionamenti e verifiche delle competenze, che a seguito dei provvedimenti della Confederazione per la
-lotta al coronavirus non è stato possibile svolgere rispettando le indicazioni previste
-nei rispettivi manuali in merito a contenuti, scadenze, forma e entità.
-
-3
-
-415.021
-
-Sport e attività fisica
+Sezione 4: ...
+Art. 1111
 
 Sezione 5: Entrata in vigore e durata di validità
 Art. 12
 1 La presente ordinanza entra in vigore il 21 marzo 2020 alle ore 00.00.
 2 Si applica per la durata di sei mesi a partire dalla data d’entrata in vigore.
 
+10
+11
+
+Abrogati dal n. I dell’O del 20 mag. 2020, con effetto dal 1° giu. 2020 (RU 2020 1761).
+Abrogato dal n. I dell’O del 20 mag. 2020, con effetto dal 1° giu. 2020 (RU 2020 1761).
+
+3
+
+415.021
+
 4
+
+Sport e attività fisica
