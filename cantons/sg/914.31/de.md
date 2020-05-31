@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "914.31"
 title: "Grundbuchbereinigungsverordnung"
 lang: "de"
-version: "2014-03-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/914.31/versions/1513/show_as_json"
+version: "2020-06-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/914.31/versions/2944/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14619"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Grundbuchbereinigungsverordnung
 
 (GBBV)
 
-vom 29.08.1978 (Stand 01.03.2014)
+vom 29.08.1978 (Stand 01.06.2020)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 
@@ -61,9 +61,9 @@ als Verordnung:[^3]
 
 ###### Art. 6\* c) Aufsicht
 
-<sup>1</sup> Die Aufsicht über die Bereinigung obliegt dem Departement des Innern.[^8]
+<sup>1</sup> Die Aufsicht über die Bereinigung obliegt dem Departement des Innern.[^8]\*
 
-<sup>2</sup> Das Grundbuchinspektorat übt die unmittelbare Aufsicht aus und erlässt die erforderlichen Weisungen.
+<sup>2</sup> Die Abteilung Grundbuchaufsicht übt die unmittelbare Aufsicht aus und erlässt die erforderlichen Weisungen.\*
 
 ###### Art. 7 Mitwirkungspflicht
 
@@ -211,7 +211,7 @@ als Verordnung:[^3]
 
 ###### Art. 25 Bereinigungsabschluss
 
-<sup>1</sup> Nach Abschluss der Bereinigungsarbeiten nimmt das Grundbuchamt die erforderlichen Kontrollen vor und erstattet dem Grundbuchinspektorat Meldung. Dieses ordnet die Anlegung des Grundbuches und den Schlussaufruf an.
+<sup>1</sup> Nach Abschluss der Bereinigungsarbeiten nimmt das Grundbuchamt die erforderlichen Kontrollen vor und erstattet der Abteilung Grundbuchaufsicht Meldung. Diese ordnet die Anlegung des Grundbuches und den Schlussaufruf an.\*
 
 ###### Art. 26 Schlussaufruf
 
@@ -229,7 +229,7 @@ als Verordnung:[^3]
 
 ###### Art. 27 Inkraftsetzung
 
-<sup>1</sup> Das Grundbuchinspektorat prüft den Abschluss der Bereinigung und die Anlegung des Grundbuches.
+<sup>1</sup> Die Abteilung Grundbuchaufsicht prüft den Abschluss der Bereinigung und die Anlegung des Grundbuches.\*
 
 <sup>2</sup> Der Regierungsrat setzt das eidgenössische Grundbuch[^32] in Kraft.
 
@@ -273,11 +273,15 @@ nGS 13–53
 |---|---|---|---|---|
 | Erlass | Grunderlass | 13–53 | 29.08.1978 | 01.11.1978 |
 | Art. 6 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
+| Art. 6, Abs. 1 | geändert | 2020-017 | 24.03.2020 | 01.06.2020 |
+| Art. 6, Abs. 2 | geändert | 2020-017 | 24.03.2020 | 01.06.2020 |
 | Art. 15, Abs. 1 | geändert | 2014-041 | 07.01.2014 | 01.03.2014 |
 | Art. 15, Abs. 1, a) | aufgehoben | 2014-041 | 07.01.2014 | 01.03.2014 |
 | Art. 15, Abs. 1, b) | aufgehoben | 2014-041 | 07.01.2014 | 01.03.2014 |
 | Art. 15, Abs. 1, c) | aufgehoben | 2014-041 | 07.01.2014 | 01.03.2014 |
 | Art. 15, Abs. 2 | geändert | 2014-041 | 07.01.2014 | 01.03.2014 |
+| Art. 25, Abs. 1 | geändert | 2020-017 | 24.03.2020 | 01.06.2020 |
+| Art. 27, Abs. 1 | geändert | 2020-017 | 24.03.2020 | 01.06.2020 |
 | Art. 28 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
 
 # \* Änderungstabelle - Nach Erlassdatum
@@ -292,6 +296,10 @@ nGS 13–53
 | 07.01.2014 | 01.03.2014 | Art. 15, Abs. 1, b) | aufgehoben | 2014-041 |
 | 07.01.2014 | 01.03.2014 | Art. 15, Abs. 1, c) | aufgehoben | 2014-041 |
 | 07.01.2014 | 01.03.2014 | Art. 15, Abs. 2 | geändert | 2014-041 |
+| 24.03.2020 | 01.06.2020 | Art. 6, Abs. 1 | geändert | 2020-017 |
+| 24.03.2020 | 01.06.2020 | Art. 6, Abs. 2 | geändert | 2020-017 |
+| 24.03.2020 | 01.06.2020 | Art. 25, Abs. 1 | geändert | 2020-017 |
+| 24.03.2020 | 01.06.2020 | Art. 27, Abs. 1 | geändert | 2020-017 |
 
 [^1]: SR 210.
 [^2]: sGS 911.1.
@@ -300,7 +308,7 @@ nGS 13–53
 [^5]: RRB über Massnahmen zur Beschleunigung der Einführung des eidgenössischen Grundbuches, sGS 914.311, und Art. 140 EV zum Schweizerischen Zivilgesetzbuch, sGS 911.11.
 [^6]: SR 210.
 [^7]: Art. 8 und 121 StrG, sGS 732.1.
-[^8]: Siehe auch Art. 26 lit. b GeschR, sGS 141.3; RRB über das Justiz- und Polizeidepartement, sGS 141.35.
+[^8]: Siehe auch Art. 22 Bst. d<sup>bis</sup> GeschR, sGS 141.3.
 [^9]: sGS 951.1.
 [^10]: Schweizerisches Strafgesetzbuch vom 13. November 1973, SR 311.0.
 [^11]: Nr. 71 des Gebührentarifs für die Grundbuchämter und die Grundstückschätzungskommissionen, sGS 914.5.
