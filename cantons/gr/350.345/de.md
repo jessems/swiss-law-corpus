@@ -3,119 +3,92 @@ jurisdiction: "GR"
 number: "350.345"
 title: "Ausführungsbestimmungen zum Bundesgesetz über Waffen, Waffenzubehör und Munition"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/48069/de"
+version: "2020-06-01"
+source: "https://www.lexfind.ch/tolv/263093/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9050"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-350.345
+Ausführungsbestimmungen zum Bundesgesetz über Waffen, Waffenzubehör und Munition \* (RABzWG)
 
-Ausführungsbestimmungen zum Bundesgesetz über
-Waffen, Waffenzubehör und Munition * (RABzWG)
-Vom 27. April 1999 (Stand 1. Januar 2011)
+Vom 27. April 1999 (Stand 1. Juni 2020)
 
-Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung1) *
+Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung[^1] \*
+
 von der Regierung erlassen am 27. April 1999
-Art. 1 *
-Aufsicht
-1
-Zuständiges Departement zur Ausübung der Aufsicht über den Vollzug des Bundesgesetzes über Waffen, Waffenzubehör und Munition und der gestützt darauf erlassenen Verordnung2) ist das Departement für Justiz, Sicherheit und Gesundheit.
-Art. 2
-Waffenhandelsbewilligung
-1
-Das Departement ist zuständig für die Erteilung von Waffenhandelsbewilligungen
-nach Massgabe von Artikel 17 Waffengesetz3) und Artikel 184) Waffenverordnung sowie für den Entzug von Waffenhandelsbewilligungen gemäss Artikel 30 Waffengesetz.
-Art. 3
-Übriger Vollzug
-1
-Im Übrigen ist die Kantonspolizei zuständige kantonale Behörde für den Vollzug
-des Waffengesetzes, der Waffenverordnung und der gestützt darauf erlassenen Reglemente sowie für die Ausübung von Kontrollen.
-2
-Sie kann für die Durchführung des praktischen Teils der Waffenhändlerprüfung private Sachverständige beiziehen.
-Art. 4
-In-Kraft-Treten
-1
-Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 
-1)
-2)
-3)
-4)
+###### Art. 1 \* Aufsicht
 
-BR 110.100
-SR 514.541
-SR 514.54
-Neu nach Art. 28 der Waffenverordnung; SR 514.541
+<sup>1</sup> Zuständiges Departement zur Ausübung der Aufsicht über den Vollzug des Bundesgesetzes über Waffen, Waffenzubehör und Munition[^2] und der Waffenverordnung[^3] ist das Departement für Justiz, Sicherheit und Gesundheit. \*
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>2</sup> Die Kantonspolizei erstattet dem Departement jährlich Bericht über ihre Tätigkeit als waffenrechtliche Vollzugsbehörde. Sie informiert das Departement umgehend über besondere Vorkommnisse. \*
 
-1
+###### Art. 2 \*…
 
-350.345
+###### Art. 3 Vollzug \*
+
+<sup>1</sup> Die Kantonspolizei ist zuständig für den Vollzug des Waffengesetzes und der Waffenverordnung sowie für die Ausübung von Kontrollen. \*
+
+<sup>1bis</sup> Sie führt ein elektronisches Informationssystem über den Erwerb und den Besitz von Feuerwaffen gemäss Artikel 32a Absatz 2 des Waffengesetzes[^4] und registriert die im Kanton erteilten Bewilligungen. \*
+
+<sup>2</sup> Sie kann für die Durchführung des praktischen Teils der Waffenhändlerprüfung private Sachverständige beiziehen.
+
+<sup>3</sup> Die Polizeikommandantin oder der Polizeikommandant ist zuständig für die Erteilung und den Entzug der Waffenhandelsbewilligungen. Im Übrigen ist die Fachstelle Waffen der Kantonspolizei die zuständige Bewilligungsbehörde. \*
+
+###### Art. 3a \* Meldepflicht
+
+<sup>1</sup> Inhaberinnen und Inhaber von Waffenhandelsbewilligungen übermitteln der Kantonspolizei die Meldungen nach Artikel 21 Absatz 1<sup>bis</sup> und Absatz 1<sup>ter</sup> des Waffengesetzes[^5] sowie Kopien von Verträgen, Waffenerwerbsscheinen und Ausnahmebewilligungen in elektronischer Form.
+
+###### Art. 3b \* Sammlertätigkeit
+
+<sup>1</sup> Als Sammlerin und Sammler im Sinne des Bundesrechts gilt, wer:
+
+- a) seit mindestens fünf Jahren Feuerwaffen besitzt;
+- b) im Besitz von mindestens zehn Feuerwaffen ist; und
+- c) sich für historische, kulturelle, wissenschaftliche, technische, bildungsbezogene oder das Kulturerbe betreffende Zwecke mit der Sammlung und Bewahrung von Feuerwaffen befasst.
+
+###### Art. 4 In-Kraft-Treten
+
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 
 Änderungstabelle - Nach Beschluss
-Beschluss
-27.04.1999
-24.10.2006
-21.12.2010
-21.12.2010
 
-2
-
-Inkrafttreten
-01.01.1999
-01.01.2007
-01.01.2011
-01.01.2011
-
-Element
-Erlass
-Art. 1
-Erlasstitel
-Ingress
-
-Änderung
-Erstfassung
-totalrevidiert
-geändert
-geändert
-
-AGS Fundstelle
-2006, 4284
-2010, 4815
-2010, 4815
-
-350.345
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 27.04.1999 | 01.01.1999 | Erlass | Erstfassung | - |
+| 24.10.2006 | 01.01.2007 | Art. 1 | totalrevidiert | 2006, 4284 |
+| 21.12.2010 | 01.01.2011 | Erlasstitel | geändert | 2010, 4815 |
+| 21.12.2010 | 01.01.2011 | Ingress | geändert | 2010, 4815 |
+| 26.05.2020 | 01.06.2020 | Art. 1 Abs. 1 | geändert | 2020-032 |
+| 26.05.2020 | 01.06.2020 | Art. 1 Abs. 2 | eingefügt | 2020-032 |
+| 26.05.2020 | 01.06.2020 | Art. 2 | aufgehoben | 2020-032 |
+| 26.05.2020 | 01.06.2020 | Art. 3 | Titel geändert | 2020-032 |
+| 26.05.2020 | 01.06.2020 | Art. 3 Abs. 1 | geändert | 2020-032 |
+| 26.05.2020 | 01.06.2020 | Art. 3 Abs. 1<sup>bis</sup> | eingefügt | 2020-032 |
+| 26.05.2020 | 01.06.2020 | Art. 3 Abs. 3 | eingefügt | 2020-032 |
+| 26.05.2020 | 01.06.2020 | Art. 3a | eingefügt | 2020-032 |
+| 26.05.2020 | 01.06.2020 | Art. 3b | eingefügt | 2020-032 |
 
 Änderungstabelle - Nach Artikel
-Element
-Erlass
-Erlasstitel
-Ingress
-Art. 1
 
-Beschluss
-27.04.1999
-21.12.2010
-21.12.2010
-24.10.2006
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 27.04.1999 | 01.01.1999 | Erstfassung | - |
+| Erlasstitel | 21.12.2010 | 01.01.2011 | geändert | 2010, 4815 |
+| Ingress | 21.12.2010 | 01.01.2011 | geändert | 2010, 4815 |
+| Art. 1 | 24.10.2006 | 01.01.2007 | totalrevidiert | 2006, 4284 |
+| Art. 1 Abs. 1 | 26.05.2020 | 01.06.2020 | geändert | 2020-032 |
+| Art. 1 Abs. 2 | 26.05.2020 | 01.06.2020 | eingefügt | 2020-032 |
+| Art. 2 | 26.05.2020 | 01.06.2020 | aufgehoben | 2020-032 |
+| Art. 3 | 26.05.2020 | 01.06.2020 | Titel geändert | 2020-032 |
+| Art. 3 Abs. 1 | 26.05.2020 | 01.06.2020 | geändert | 2020-032 |
+| Art. 3 Abs. 1<sup>bis</sup> | 26.05.2020 | 01.06.2020 | eingefügt | 2020-032 |
+| Art. 3 Abs. 3 | 26.05.2020 | 01.06.2020 | eingefügt | 2020-032 |
+| Art. 3a | 26.05.2020 | 01.06.2020 | eingefügt | 2020-032 |
+| Art. 3b | 26.05.2020 | 01.06.2020 | eingefügt | 2020-032 |
 
-Inkrafttreten
-01.01.1999
-01.01.2011
-01.01.2011
-01.01.2007
-
-Änderung
-Erstfassung
-geändert
-geändert
-totalrevidiert
-
-AGS Fundstelle
-2010, 4815
-2010, 4815
-2006, 4284
-
-3
+[^1]: BR 110.100
+[^2]: SR 514.54
+[^3]: SR 514.541
+[^4]: SR 514.54
+[^5]: SR 514.54
