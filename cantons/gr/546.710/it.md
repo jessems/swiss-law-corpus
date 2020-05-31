@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "546.710"
 title: "Interkantonale Vereinbarung für soziale Einrichtungen"
 lang: "it"
-version: "2009-04-01"
-source: "https://www.lexfind.ch/tolv/51886/it"
+version: "2020-06-01"
+source: "https://www.lexfind.ch/tolv/188421/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9803"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Convenzione intercantonale per le istituzioni sociali
 (CIIS)
-del 13 dicembre 2002 (stato 1° gennaio 2008)
+del 13 dicembre 2002 (stato 1° giugno 2020)
 
 Preambolo
 Considerato
@@ -56,15 +56,13 @@ A Istituzioni stazionarie che, in virtù del diritto federale o cantonale,
 ospitano persone fino ai 20 anni compiuti, tuttavia al massimo fino
 alla conclusione di una prima formazione, se sono entrate o sono
 state collocate in un'istituzione prima del raggiungimento della
-1.7.2009
-
 1
 
 546.710
 
 Convenzione intercantonale per le istituzioni sociali (CIIS)
 maggiore età.
-In caso di misure secondo la legge federale sul diritto penale minorile, il limite di età è fissato al compimento del 22° anno d'età, indipendentemente dall'età di entrata.
+In caso di misure secondo la legge federale sul diritto penale minorile, il limite di età è fissato al compimento del 25° anno d'età, indipendentemente dall'età di entrata.
 B Strutture per adulti invalidi o unità di tali strutture conformemente
 alla legge federale sulle istituzioni che promuovono l'integrazione
 degli invalidi (LIPIn) 1):
@@ -94,7 +92,6 @@ I Cantoni possono aderire a singoli settori, a più settori o a tutti i settori.
 Eccezioni
 
 Art. 3
-1
 Strutture subordinate a un concordato sull'esecuzione delle pene e delle
 misure non rientrano nel campo d'applicazione della presente Convenzione.
 2
@@ -104,11 +101,11 @@ rientrano nel campo d'applicazione della presente Convenzione.
 Unità di strutture conformemente al capoverso 2 con una propria contabilità e direzione possono anch'esse essere assoggettate alla CIIS, se ne
 soddisfano le condizioni.
 4
-Le strutture sono escluse dal campo d'applicazione della presente Convenzione per le prestazioni che forniscono in vista dell'inserimento profes1) RS 831.26
+Le strutture sono escluse dal campo d'applicazione della presente Convenzione per le prestazioni che forniscono in vista dell'inserimento profes1
+
+1) RS 831.26
 
 2
-
-1.7.2009
 
 Convenzione intercantonale per le istituzioni sociali (CIIS)
 
@@ -155,25 +152,29 @@ Art. 5
 La permanenza in una struttura conformemente all'articolo 2 capoverso 1 Competenza
 settore B lettera b) non comporta alcuna modifica nella competenza particolare
 attuale per la garanzia di assunzione delle spese.
-2
-La garanzia di assunzione delle spese per il rimborso di prestazioni
-dell'istruzione scolastica speciale in esternato deve essere fornita dal
-Cantone in cui soggiorna l'allievo.
+1bis Se con la permanenza o durante la permanenza in una struttura
+conformemente all'articolo 2 capoverso 1 settore A una persona
+costituisce il proprio domicilio civile presso la struttura, per la garanzia di
 1) RS 831.20
-
-1.7.2009
 
 3
 
 546.710
+
+Convenzione intercantonale per le istituzioni sociali (CIIS)
+assunzione delle spese è competente il Cantone dell'ultimo domicilio
+civile derivato dai genitori a o da uno dei genitori.
+La garanzia di assunzione delle spese per il rimborso di prestazioni
+dell'istruzione scolastica speciale in esternato deve essere fornita dal
+Cantone in cui soggiorna l'allievo.
+
+2
 
 Esecuzione
 
 Organi
 
 4
-
-Convenzione intercantonale per le istituzioni sociali (CIIS)
 
 II.
 
@@ -204,6 +205,7 @@ La CC consulta la CDPE, la CDCGP e la CDS in merito alle decisioni
 che sono chiamate a prendere in virtù degli articoli 8 lettera a) e 9 lettere
 g) e h) della CIIS.
 Art. 7
+1
 Sono organi della CIIS:
 a) la CC
 b) il Comitato della CC
@@ -217,19 +219,18 @@ della metà dei membri aventi diritto di voto previsti dalla CIIS per
 sedere negli organi, fatto salvo l'articolo 8 lettera a).
 b) In caso di votazioni decide la maggioranza dei voti validi espressi. In
 caso di parità di voti decide il presidente.
-c) In caso di nomine fa stato la maggioranza assoluta dei voti validi
+
+Convenzione intercantonale per le istituzioni sociali (CIIS)
+
+546.710
+
+c)
+
+In caso di nomine fa stato la maggioranza assoluta dei voti validi
 espressi. In caso di parità di voti si decide tramite sorteggio.
 3
 La CC emana un regolamento sulla costituzione e sull'attività degli
 organi.
-1
-
-1.7.2009
-
-546.710
-
-Convenzione intercantonale per le istituzioni sociali (CIIS)
-
 Art. 8
 CC
 La CC è competente per:
@@ -238,7 +239,6 @@ richiedono una maggioranza di due terzi.
 b) L'emanazione di un regolamento sulla costituzione e sull'attività degli
 organi conformemente all'articolo 7 capoverso 3.
 Art. 9
-1
 Comitato della
 Il Comitato della CC è competente per:
 CC
@@ -274,25 +274,21 @@ organo.
 Il presidente della Conferenza svizzera degli uffici di collegamento CIIS
 partecipa alle sedute del Comitato della CC per affari della CIIS con voto
 consultivo.
-
-2.
-
-UFFICI DI COLLEGAMENTO
-
-Art. 10
-Ogni Cantone firmatario designa un ufficio di collegamento.
-1.7.2009
-
-Designazione
+1
 
 5
 
 546.710
 
-Competenza
-
 Convenzione intercantonale per le istituzioni sociali (CIIS)
 
+2.
+Designazione
+
+Competenza
+
+Art. 10
+Ogni Cantone firmatario designa un ufficio di collegamento.
 Art. 11
 1
 Gli uffici di collegamento sono competenti per:
@@ -313,6 +309,8 @@ Unione
 Competenza
 
 6
+
+UFFICI DI COLLEGAMENTO
 
 CONFERENZE REGIONALI
 
@@ -337,8 +335,6 @@ CIIS.
 d) La formulazione di proposte alla Conferenza svizzera degli uffici di
 collegamento CIIS, in particolare in relazione all'ammissione o alla
 cancellazione di una struttura dall'elenco delle strutture.
-
-1.7.2009
 
 Convenzione intercantonale per le istituzioni sociali (CIIS)
 
@@ -394,8 +390,6 @@ carico della CC.
 Il segretariato centrale della Conferenza delle direttrici e dei direttori
 cantonali delle opere sociali fattura le proprie prestazioni ai Cantoni firmatari e si occupa dell'incasso.
 
-1.7.2009
-
 7
 
 546.710
@@ -425,6 +419,20 @@ Definizione di
 indennizzo delle
 prestazioni
 
+Definizione di
+spesa e ricavo
+computabili
+
+Contributi delle
+persone tenute al
+mantenimento
+
+Metodo
+
+8
+
+INDENNIZZO DELLE PRESTAZIONI
+
 Art. 20
 1
 L'indennizzo delle prestazioni si calcola dalla spesa netta computabile
@@ -433,6 +441,7 @@ meno i sussidi edilizi e d'esercizio della Confederazione. L'importo rimanente v
 La spesa netta computabile risulta dalla spesa computabile meno il
 ricavo computabile.
 Art. 21
+1
 Vengono definite spese computabili le spese per il personale e per il
 materiale, inclusi costi del capitale e ammortamenti, necessari per la prestazione.
 2
@@ -440,28 +449,8 @@ Vengono definiti ricavi computabili le entrate dal settore delle prestazioni, in
 all'esercizio.
 3
 Il Comitato della CC emana una direttiva in merito agli articoli 20 e 21.
-
-Definizione di
-spesa e ricavo
-computabili
-
-1
-
-Contributi delle
-persone tenute al
-mantenimento
-
-1
-
-Metodo
-
-1
-
-8
-
-INDENNIZZO DELLE PRESTAZIONI
-
 Art. 22
+1
 L'ammontare dei contributi delle persone tenute al mantenimento nel
 quadro della CIIS corrisponde alla spesa giornaliera media per vitto e
 alloggio di una persona che vive in condizioni modeste.
@@ -470,22 +459,21 @@ I contributi non prestati dalle persone tenute al mantenimento possono
 venire addebitati all'assistenza sociale.
 Art.
 23
+1
 L'indennizzo per le prestazioni può avvenire sia con il metodo D
 (copertura del disavanzo), che con il metodo F (forfetarie).
-
-1.7.2009
 
 Convenzione intercantonale per le istituzioni sociali (CIIS)
 
 546.710
 
+2
 Se tra il Cantone di ubicazione e la sua struttura non vi è un accordo
 relativo al metodo F, trova applicazione il metodo D.
 3
 I Cantoni firmatari mirano a un passaggio dal metodo D al metodo F. Il
 Comitato della CC promuove questo processo nel quadro dell'articolo 1
 capoverso 2.
-2
 
 Art. 24
 1
@@ -530,18 +518,17 @@ assunzione delle spese all'ufficio di collegamento del Cantone di domicilio.
 2
 Se in caso di urgenza la domanda di garanzia di assunzione delle spese
 non può essere presentata prima del collocamento o dell'entrata della persona nella struttura, essa deve essere recuperata il prima possibile.
-1.7.2009
-
 9
 
 546.710
 
-Modalità
-
 Convenzione intercantonale per le istituzioni sociali (CIIS)
 
-Art. 27
+Modalità
+
 1
+
+Art. 27
 La garanzia di assunzione delle spese può essere a termine e vincolata a
 condizioni. In caso di cambiamento del Cantone di domicilio, il Cantone
 di ubicazione chiede una nuova garanzia di assunzione delle spese.
@@ -596,8 +583,6 @@ direttiva speciale.
 
 10
 
-1.7.2009
-
 Convenzione intercantonale per le istituzioni sociali (CIIS)
 
 IV.
@@ -621,7 +606,6 @@ Se non tutti i reparti di una struttura rientrano nella CIIS, il Cantone di
 ubicazione designa esplicitamente i reparti per i quali troverà applicazione
 la CIIS.
 Art. 32
-1
 Il segretariato centrale della CDOS tiene un elenco delle strutture, Elenco
 rispettivamente dei reparti assoggettati alla CIIS. Esso tiene un elenco per
 settori conformemente all'articolo 2 capoverso 1, nonché per metodo d'indennizzo delle prestazioni conformemente all'articolo 23 della CIIS.
@@ -629,6 +613,7 @@ settori conformemente all'articolo 2 capoverso 1, nonché per metodo d'indennizz
 Gli uffici di collegamento notificano immediatamente tutti i
 cambiamenti al segretariato centrale della CDOS, il quale aggiorna
 costantemente l'elenco.
+1
 
 2.
 
@@ -652,8 +637,6 @@ I Cantoni di ubicazione provvedono a che le strutture a loro subordinate
 tengano una contabilità analitica.
 2
 Il Comitato della CC emana direttive in merito alla contabilità analitica.
-
-1.7.2009
 
 11
 
@@ -705,6 +688,7 @@ Il Comitato della CDOS dà il via libera all'adesione alla presente Convenzione 
 2
 Possono aderire i Cantoni svizzeri, nonché il Principato del Liechtenstein.
 Art. 37
+1
 L'adesione alla presente Convenzione può essere dichiarata per l'inizio di
 ogni trimestre.
 2
@@ -715,9 +699,6 @@ Nella dichiarazione di adesione viene indicato per quali settori conformemente a
 4
 La dichiarazione di adesione è valida unicamente se viene al contempo
 denunciata l'affiliazione alla CII nei settori A e B.
-1
-
-1.7.2009
 
 Convenzione intercantonale per le istituzioni sociali (CIIS)
 
@@ -745,12 +726,26 @@ rimangono valide.
 ENTRATA IN VIGORE DELLA CIIS
 
 Art. 39
-1
-La CDOS nomina gli organi non appena almeno due Cantoni in tre
-regioni avranno aderito ad almeno due settori. Il Comitato della CC stabilisce in seguito il momento dell'entrata in vigore e informa i Cantoni e il
+La CDOS nomina gli organi non appena almeno due Cantoni in tre Entrata in vigore
+CIIS del 13
+regioni avranno aderito ad almeno due settori. Il Comitato della CC stabi- della
+dicembre 2002
+lisce in seguito il momento dell'entrata in vigore e informa i Cantoni e il
 Principato del Liechtenstein.
 2
 L'entrata in vigore deve avvenire al più tardi dodici mesi dopo il raggiungimento del quorum.
+1
+
+Art. 39bis
+1 A partire dalla sua entrata in vigore, la revisione parziale del 23 Entrata in vigore
+revisione
+novembre 2018 è applicabile a tutti i collocamenti esistenti e a tutti i della
+parziale del 23
+nuovi collocamenti.
+novembre 2018
+2 Essa entra in vigore al più tardi 12 mesi dopo che vi hanno aderito
+almeno 18 Cantoni.
+3 Il Comitato della CC stabilisce la data dell'entrata in vigore.
 
 4.
 
@@ -766,19 +761,20 @@ del quorum. La CDOS fissa il termine per l'abrogazione e lo comunica ai
 Cantoni e al Principato del Liechtenstein.
 3
 Un eventuale utile da liquidazione deve essere versato alla CDOS.
-Art. 41
-Le garanzie di assunzione delle spese concesse prima dell'abrogazione Garanzie di
-assunzione delle
-della CIIS mantengono la loro validità.
-spese
-
-1.7.2009
 
 13
 
 546.710
 
 Convenzione intercantonale per le istituzioni sociali (CIIS)
+
+Garanzie di
+assunzione delle
+spese
+
+Art. 41
+Le garanzie di assunzione delle spese concesse prima dell'abrogazione
+della CIIS mantengono la loro validità.
 
 V.
 
@@ -808,8 +804,6 @@ conformemente agli articoli 31 e 32 CIIS.
 I Cantoni firmatari inoltrano al segretariato della CDOS, entro sei mesi
 dall'adesione, il loro elenco adeguato e corretto delle strutture conformemente agli articoli 2 e 23.
 
-1.7.2009
-
 Convenzione intercantonale per le istituzioni sociali (CIIS)
 
 546.710
@@ -818,7 +812,7 @@ Appendice 1 alla CIIS
 Entrata in vigore della CIIS:
 A)
 
-CONFERMA, DELL'ADEMPIMENTO DEI
+CONFERMA DELL'ADEMPIMENTO DEI
 PRESUPPOSTI PER L'ENTRATA IN VIGORE DELLA
 CIIS:
 
@@ -861,8 +855,6 @@ Comitato della Conferenza della Convenzione CIIS
 La Presidente
 firma K. Hilber
 
-1.7.2009
-
 15
 
 546.710
@@ -901,44 +893,28 @@ Consigliera di Stato
 
 Margrith Hanselmann
 
-1.7.2009
-
 Convenzione intercantonale per le istituzioni sociali (CIIS)
 
 546.710
 
 Appendice 2 alla CIIS
 Abbreviazioni
-AI
 CC
 CDCGP
-CDF
 CDOS
 CDPE
 CDS
 
 CII
 CIIS
-CP
-CPTM
-CR
+CQI
+
 CSUC CIIS
-GAS
-IP
-LAI
-LAS
-LPPM
+LIPIn
+NPC
 
-RC
-SNC
-
-1.7.2009
-
-Assicurazione invalidità
 Conferenza della Convenzione
 Conferenza delle direttrici e dei direttori dei dipartimenti cantonali di giustizia e polizia
-Conferenza delle direttrici e dei direttori cantonali
-delle finanze
 Conferenza svizzera delle direttrici e dei direttori
 cantonali delle opere sociali
 Conferenza svizzera delle direttrici e dei direttori
@@ -947,19 +923,14 @@ Conferenza svizzera delle direttrici e dei direttori
 cantonali della sanità (prima chiamati direttori cantonali degli affari sanitari)
 Convenzione intercantonale relativa agli istituti
 Convenzione intercantonale per le istituzioni sociali
-Codice penale svizzero
-Contributi delle persone tenute al mantenimento
-Conferenza regionale
+Convenzione quadro del 24 giugno 2005 per la
+collaborazione intercantonale con compensazione
+degli oneri
 Conferenza svizzera degli uffici di collegamento CIIS
-Garanzia di assunzione delle spese
-Indennizzo delle prestazioni
-Legge federale sull'assicurazione per l'invalidità
-Legge federale sulla competenza ad assistere le persone nel bisogno
-Legge federale del 5 ottobre 1984 sulle prestazioni
-della Confederazione nel campo dell'esecuzione delle
-pene e delle misure
-Ricavi computabili
-Spesa netta computabile
+Legge federale del 6 ottobre 2006 sulle istituzioni che
+promuovono l'integrazione degli invalidi
+Nuova impostazione della perequazione finanziaria e
+della ripartizione dei compiti
 
 17
 
@@ -970,7 +941,7 @@ Convenzione intercantonale per le istituzioni sociali (CIIS)
 Appendice 3 alla CIIS
 Elenco dei Cantoni firmatari con i settori per i quali vale
 l'adesione (secondo l'ordine dei decreti)
-Stato 1.1.2008:
+Stato 1.1.2015:
 
 18
 
@@ -1158,8 +1129,6 @@ AI
 
 A, B
 
-1.7.2009
-
 Convenzione intercantonale per le istituzioni sociali (CIIS)
 
 Cantone:
@@ -1234,8 +1203,253 @@ GE
 
 A, B, C, D
 
-1.7.2009
+GR
+
+22.10.2008
+
+01.04.2009
+
+A, B, C, D
+
+SH
+
+27.10.2008
+
+01.01.2009
+
+A, D
+
+BS
+
+10.03.2009
+
+01.07.2009
+
+C
+
+FL
+
+10.11.2009
+
+01.01.2010
+
+A, D
+
+SG
+
+08.10.2013
+
+01.01.2015
+
+C
+
+NW
+
+26.11.2014
+
+01.01.2015
+
+C
 
 546.710
 
 19
+
+546.710
+
+Convenzione intercantonale per le istituzioni sociali (CIIS)
+
+Appendice 4 alla CIIS
+Ratifica degli adeguamenti della CIIS alla NPC con entrata in
+vigore il 1° gennaio 2008
+Tutti i Cantoni e il Principato del Liechtenstein hanno ratificato la CIIS
+adeguata alla NPC con entrata in vigore il 1° gennaio 2008 (in ordine
+cronologico dei rispettivi decreti):
+
+20
+
+Cantone:
+
+Decreto del:
+
+BL
+
+06.11.2007
+
+AG
+
+07.11.2007
+
+ZH
+
+14..11.2007
+
+AR
+
+11.12.2007
+
+AI
+
+01.01.2008
+
+SO
+
+01.01.2008
+
+FL
+
+01.01.2008
+
+TI
+
+01.01.2008
+
+SH
+
+08.01.2008
+
+OW
+
+15.01.2008
+
+UR
+
+22.01.2008
+
+GL
+
+23.01.2008
+
+NE
+
+06.02.2008
+
+VD
+
+20.02.2008
+
+NW
+
+26.02.2008
+
+TG
+
+15.04.2008
+
+LU
+
+06.05.2008
+
+VS
+
+07.05.2008
+
+SZ
+
+01.07.2008
+
+GR
+
+22.10.2008
+
+ZG
+
+16.12.2008
+
+Convenzione intercantonale per le istituzioni sociali (CIIS)
+
+Cantone:
+
+Decreto del:
+
+BS
+
+10.03.2009
+
+BE
+
+25.03.2009
+
+SG
+
+26.01.2010
+
+GE
+
+15.05.2010
+
+FR
+
+10.12.2010
+
+JU
+
+23.03.2011
+
+546.710
+
+21
+
+546.710
+
+Convenzione intercantonale per le istituzioni sociali (CIIS)
+
+Appendice 5 alla CIIS
+Ratifica della modifica della CIIS:
+adeguamento della regolamentazione delle competenze per il
+settore A
+Stato: 12 maggio 2020
+I seguenti Cantoni/il FL hanno ratificato la modifica della IVSE del 23
+novembre 2018 (in ordine cronologico dei rispettivi decreti):
+Cantone
+LU
+SO
+ZH
+AI
+TI
+BE
+OW
+BS
+UR
+AG
+GL
+NW
+SZ
+JU
+TG
+SH
+AR
+GR
+BL
+SG
+ZG
+NE
+
+22
+
+Decreto
+Decreto governativo del 22 febbraio 2019
+Decreto governativo del 26 febbraio 2019
+Decreto governativo del 13 marzo 2019
+Decisione della Commissione di Stato del 19 marzo 2019
+Decisione del Consiglio di Stato del 27 marzo 2019
+Decreto governativo del 24 aprile 2019
+Decreto governativo del 30 aprile 2019
+Decreto governativo del 14 maggio 2019
+Decreto governativo del 14 maggio 2019
+Decreto governativo del 26 giugno 2019
+Decisione del Gran Consiglio del 28 agosto 2019
+Decisione del Gran Consiglio del 28 agosto 2019
+Decreto governativo del 10 settembre 2019
+Decisione del Parlamento del 2 ottobre 2019
+Decisione del Gran Consiglio del 23 ottobre 2019
+Decisione del Gran Consiglio del 28 ottobre 2019;
+entrata in vigore il 1° aprile 2020
+Decisione del Parlamento del 28 ottobre 2019
+Decisione del Gran Consiglio del 4 dicembre 2019;
+entrata in vigore il 17 marzo 2020
+Decreto governativo del 28 gennaio 2020
+Decisione del Gran Consiglio del 18 febbraio 2020;
+entrata in vigore il 21 aprile 2020
+Decreto governativo del 25 febbraio 2020
+Decreto governativo del 23 marzo 2020
