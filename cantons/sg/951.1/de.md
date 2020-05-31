@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "951.1"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/951.1/versions/2831/show_as_json"
+version: "2020-06-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/951.1/versions/3218/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14652"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Verwaltungsrechtspflege
 
 (VRP)
 
-vom 16.05.1965 (Stand 01.01.2020)
+vom 16.05.1965 (Stand 01.06.2020)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -497,7 +497,7 @@ als Gesetz:[^2]
 <sup>1</sup> Sofern nicht der Weiterzug an die Verwaltungsrekurskommission, an das Versicherungsgericht oder an die Regierung offensteht, können mit Rekurs beim zuständigen Departement angefochten werden:
 
 - a)\* Verfügungen und Entscheide der obersten Verwaltungsbehörde einer öffentlich-rechtlichen Körperschaft oder einer selbständigen öffentlich-rechtlichen Anstalt, ausgenommen des Verwaltungsrates der Gebäudeversicherung und des Kooperationsgremiums der E-Government St.Gallen (eGovSG);
-- b)\* Verfügungen und Entscheide der Verwaltungsbehörden des Staates, ausgenommen des Erziehungsrates, des Universitätsrates, des Rates der Pädagogischen Hochschule St.Gallen und des Gesundheitsrates.
+- b)\* Verfügungen und Entscheide der Verwaltungsbehörden des Staates, ausgenommen des Bildungsrates, des Universitätsrates, des Rates der Pädagogischen Hochschule St.Gallen und des Gesundheitsrates.
 
 <sup>2</sup> Der Vorsteher des zuständigen Departementes:\*
 
@@ -632,7 +632,7 @@ als Gesetz:[^2]
 
 ###### Art. 59<sup>bis</sup>\* b) gegen Verwaltungsbehörden
 
-<sup>1</sup> Sofern kein ordentliches Rechtsmittel an eine Verwaltungsbehörde oder eine verwaltungsunabhängige Kommission des Bundes oder an das Bundesverwaltungsgericht offensteht, beurteilt das Verwaltungsgericht Beschwerden gegen Verfügungen und Entscheide der Regierung, der Departemente, der Rekursstellen Volksschule, des Erziehungsrates, des Universitätsrates, des Rates der Pädagogischen Hochschule St.Gallen, der Organe der Ost – Ostschweizer Fachhochschule, des Verwaltungsrates der Gebäudeversicherung, des Kooperationsgremiums der E-Government St.Gallen (eGovSG) und des Gesundheitsrates sowie der obersten Behörden der als öffentlich-rechtliche Körperschaft anerkannten Religionsgemeinschaften.\*
+<sup>1</sup> Sofern kein ordentliches Rechtsmittel an eine Verwaltungsbehörde oder eine verwaltungsunabhängige Kommission des Bundes oder an das Bundesverwaltungsgericht offensteht, beurteilt das Verwaltungsgericht Beschwerden gegen Verfügungen und Entscheide der Regierung, der Departemente, der Rekursstellen Volksschule, des Bildungsrates, des Universitätsrates, des Rates der Pädagogischen Hochschule St.Gallen, der Organe der Ost – Ostschweizer Fachhochschule, des Verwaltungsrates der Gebäudeversicherung, des Kooperationsgremiums der E‑Government St.Gallen (eGovSG) und des Gesundheitsrates sowie der obersten Behörden der als öffentlich-rechtliche Körperschaft anerkannten Religionsgemeinschaften.\*
 
 <sup>2</sup> Die Beschwerde ist unzulässig:
 
@@ -1222,6 +1222,7 @@ nGS 3, 477
 | Art. 43<sup>bis</sup>, Abs. 1, a) | geändert | 2016-053 | 04.08.2015 | 01.06.2016 |
 | Art. 43<sup>bis</sup>, Abs. 1, a) | geändert | 2019-003 | 20.11.2018 | 01.01.2019 |
 | Art. 43<sup>bis</sup>, Abs. 1, b) | geändert | 2016-053 | 04.08.2015 | 01.06.2016 |
+| Art. 43<sup>bis</sup>, Abs. 1, b) | geändert | 2019-045 | 14.08.2018 | 01.06.2020 |
 | Art. 43<sup>bis</sup>, Abs. 2 | eingefügt | 2017-032 | 31.01.2017 | 01.06.2017 |
 | Art. 43<sup>bis</sup>, Abs. 3 | eingefügt | 2017-032 | 31.01.2017 | 01.06.2017 |
 | Art. 43<sup>ter</sup> | eingefügt | 31–27 | 09.11.1995 | *keine Angabe* |
@@ -1245,6 +1246,7 @@ nGS 3, 477
 | Art. 59<sup>bis</sup> | geändert | 47–85 | 26.06.2012 | 01.09.2012 |
 | Art. 59<sup>bis</sup>, Abs. 1 | geändert | 2016-053 | 04.08.2015 | 01.06.2016 |
 | Art. 59<sup>bis</sup>, Abs. 1 | geändert | 2018-062 | 14.08.2018 | 01.01.2019 |
+| Art. 59<sup>bis</sup>, Abs. 1 | geändert | 2019-045 | 14.08.2018 | 01.06.2020 |
 | Art. 59<sup>bis</sup>, Abs. 1 | geändert | 2019-003 | 20.11.2018 | 01.01.2019 |
 | Art. 59<sup>bis</sup>, Abs. 1 | geändert | 2019-069 | 17.11.2019 | 01.01.2020 |
 | Art. 59<sup>bis</sup>, Abs. 2, a), 3. | aufgehoben | 2016-053 | 04.08.2015 | 01.06.2016 |
@@ -1530,7 +1532,9 @@ nGS 3, 477
 | 27.06.2017 | 01.01.2018 | Art. 42, Abs. 1, c) | aufgehoben | 2017-063 |
 | 14.08.2018 | 01.01.2019 | Art. 1, Abs. 1, a) | geändert | 2018-062 |
 | 14.08.2018 | 01.01.2019 | Art. 1, Abs. 1, a<sup>bis</sup>) | eingefügt | 2018-062 |
+| 14.08.2018 | 01.06.2020 | Art. 43<sup>bis</sup>, Abs. 1, b) | geändert | 2019-045 |
 | 14.08.2018 | 01.01.2019 | Art. 59<sup>bis</sup>, Abs. 1 | geändert | 2018-062 |
+| 14.08.2018 | 01.06.2020 | Art. 59<sup>bis</sup>, Abs. 1 | geändert | 2019-045 |
 | 14.08.2018 | 01.01.2019 | Art. 59<sup>bis</sup>, Abs. 2, b) | geändert | 2018-062 |
 | 14.08.2018 | 01.01.2019 | Art. 59<sup>bis</sup>, Abs. 2, b), 1. | geändert | 2018-062 |
 | 14.08.2018 | 01.01.2019 | Art. 71e, Abs. 1, a) | geändert | 2018-062 |
