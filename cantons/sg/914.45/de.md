@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "914.45"
 title: "Verordnung über die Prüfung und den Fähigkeitsausweis der Grundbuchverwalter"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/185491/de"
+version: "2020-06-01"
+source: "https://www.lexfind.ch/tolv/188465/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15747"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetzessammlung des Kantons St.Gallen
 Verordnung
 über die Prüfung und den Fähigkeitsausweis der
 Grundbuchverwalter
-vom 30. März 1976 (Stand 1. Januar 2017)
+vom 30. März 1976 (Stand 1. Juni 2020)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 erlassen
@@ -47,7 +47,9 @@ Vorbereitung, Durchführung und Bewertung der Prüfung obliegen einer Prüfungsk
 1
 
 Die Prüfungskommission besteht aus drei Mitgliedern, nämlich einem vom
-Kantonsgericht bestimmten Kantonsrichter als Präsident, dem kantonalen Grundbuchinspektor als Vizepräsident und einem weiteren Mitglied. Dieses sowie mindestens zwei Ersatzmitglieder werden vom Regierungsrat gewählt.
+Kantonsgericht bestimmten Kantonsrichter als Präsident, dem Leiter der kantonalen Abteilung Grundbuchaufsicht als Vizepräsident und einem weiteren Mitglied.
+Dieses sowie mindestens zwei Ersatzmitglieder werden vom Regierungsrat
+gewählt.*
 2
 
 1
@@ -67,12 +69,12 @@ Anmeldung und Prüfungsgebühr
 
 Die Durchführung der Prüfung wird im kantonalen Amtsblatt angekündigt. Die
 Anmeldung ist innert angesetzter Frist unter Beilage der erforderlichen Ausweise
-beim kantonalen Grundbuchinspektorat einzureichen.
+bei der kantonalen Abteilung Grundbuchaufsicht einzureichen.*
 1
 
 Vor der Zulassung zur Prüfung ist die Prüfungsgebühr 4 einzuzahlen. Sie wird bei
 rechtzeitigem Rückzug der Anmeldung oder bei Nichtzulassung zur schriftlichen
-oder mündlichen Prüfung teilweise zurückerstattet. Über die Höhe der Rückerstattung entscheidet die Prüfungskommission.
+oder mündlichen Prüfung teilweise zurückerstattet. Über die Höhe der Rückerstattung entscheidet die Prüfungskommission.*
 2
 
 Art. 5*
@@ -118,7 +120,7 @@ Schuldbetreibung und Konkurs;
 
 2
 
-Nrn. 27.14.1–3 GebT, sGS 821.5 (Fassung gemäss Art. 17 dieser Verordnung).
+Nrn. 22.80.01–03 GebT, sGS 821.5.
 
 914.45
 e)
@@ -311,6 +313,9 @@ bGS 5, 196, und nGS 7, 638.
 Bestimmung
 Erlass
 Art. 2
+Art. 3, Abs. 2
+Art. 4, Abs. 1
+Art. 4, Abs. 2
 Art. 5
 Art. 6
 Art. 6, Abs. 1
@@ -319,6 +324,9 @@ Art. 10
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -354,6 +362,9 @@ Art. 15
 nGS-Fundstelle
 46–98
 42–101
+2020-017
+2020-017
+2020-017
 46–38
 46–38
 2017-012
@@ -363,6 +374,9 @@ nGS-Fundstelle
 Erlassdatum
 30.03.1976
 30.10.2007
+24.03.2020
+24.03.2020
+24.03.2020
 23.11.2010
 23.11.2010
 13.12.2016
@@ -372,6 +386,9 @@ Erlassdatum
 Vollzugsbeginn
 01.05.1976
 keine Angabe
+01.06.2020
+01.06.2020
+01.06.2020
 keine Angabe
 keine Angabe
 01.01.2017
@@ -430,9 +447,6 @@ geändert
 geändert
 Artikeltitel geändert
 geändert
-geändert
-eingefügt
-aufgehoben
 
 nGS-Fundstelle
 46–98
@@ -488,25 +502,13 @@ Art. 6, Abs. 1
 Art. 10
 
 13.12.2016
-13.12.2016
-13.12.2016
-13.12.2016
 
-01.01.2017
-01.01.2017
-01.01.2017
 01.01.2017
 
 Art. 10, Abs. 1
-Art. 10, Abs. 2
-Art. 10, Abs. 3
-Art. 11
 
 6
 
-2017-012
-2017-012
-2017-012
 2017-012
 
 914.45
@@ -515,23 +517,47 @@ Erlassdatum
 13.12.2016
 13.12.2016
 13.12.2016
+13.12.2016
+13.12.2016
+13.12.2016
+24.03.2020
+24.03.2020
+24.03.2020
 
 Vollzugsbeginn
 01.01.2017
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.06.2020
+01.06.2020
+01.06.2020
 
 Bestimmung
+Art. 10, Abs. 2
+Art. 10, Abs. 3
+Art. 11
 Art. 11a
 Art. 11b
 Art. 11c
 Art. 12, Abs. 1
+Art. 3, Abs. 2
+Art. 4, Abs. 1
+Art. 4, Abs. 2
 
 Änderungstyp
+geändert
+eingefügt
+aufgehoben
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
 geändert
 
 nGS-Fundstelle
@@ -539,5 +565,11 @@ nGS-Fundstelle
 2017-012
 2017-012
 2017-012
+2017-012
+2017-012
+2017-012
+2020-017
+2020-017
+2020-017
 
 7
