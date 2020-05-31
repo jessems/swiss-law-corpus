@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/757"
 title: "Ordonnance de l'OFAG du 29 novembre 2019 sur les mesures phytosanitaires pour l'agriculture et l'horticulture productrice (OMP-OFAG)"
 short: "OMP-OFAG"
 lang: "fr"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/757/20200101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2019-757-20200101-fr-pdf-a.pdf"
+version: "2020-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/757/20200601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2019-757-20200601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance de l’OFAG
 sur les mesures phytosanitaires pour l’agriculture et
 l’horticulture productrice
 (OMP-OFAG)
-du 29 novembre 2019 (Etat le 1er janvier 2020)
+du 29 novembre 2019 (Etat le 1er juin 2020)
 
 L’Office fédéral de l’agriculture (OFAG),
 vu les art. 3, let. b, 22, 23, 31, al. 1, 32 et 36 de l’ordonnance du 31 octobre 2018
@@ -30,10 +30,9 @@ Correspondances terminologiques et droit applicable
 
 équivalences entre les expressions utilisées dans les actes juridiques de l’UE et
 celles utilisées dans la présente ordonnance sont définies à l’annexe 1, ch. 1.
-2 Lorsque la présente ordonnance renvoie à des actes juridiques de l’UE qui eux-
-
-mêmes renvoient à d’autres actes juridiques de l’UE, le droit applicable est le droit
+2 Lorsque la présente ordonnance renvoie à des actes juridiques de l’UE qui euxmêmes renvoient à d’autres actes juridiques de l’UE, le droit applicable est le droit
 suisse sur la base des correspondances indiquées à l’annexe 1, ch. 2.
+
 Art. 2
 
 Levée temporaire de l’interdiction d’importation
@@ -421,20 +420,20 @@ O de l’OFAG
 
 916.202.1
 
-Annexe 3
+Annexe 312
 (art. 3)
 
 Mesures contre l’introduction et la propagation de nouveaux
 organismes nuisibles pouvant s’avérer particulièrement
 dangereux qui ne figurent ni à l’annexe 1 ni à l’annexe 2
-OSaVé-DEFR-DETEC12
+OSaVé-DEFR-DETEC13
 1
 1.1
 
 Virus de la mosaïque du pépino
 Mesures contre l’introduction et la propagation
 
-Les art. 1 à 4 de la décision 2004/200/CE13 et l’annexe qui y est mentionnée
+Les art. 1 à 4 de la décision 2004/200/CE14 et l’annexe qui y est mentionnée
 s’appliquent afin de prévenir l’introduction et la propagation du virus de la mosaïque
 du pépino.
 
@@ -462,16 +461,18 @@ Mesures contre l’introduction et la propagation
 
 2.1
 
-Les art. 1 à 5 de la décision d'exécution (UE) 2012/27014 et les annexes I et II qui y
+Les art. 1 à 5 de la décision d'exécution (UE) 2012/27015 et les annexes I et II qui y
 sont mentionnées s’appliquent afin de prévenir l’introduction et la propagation
 d’Epitrix cucumeris (Harris), d’Epitrix similaris (Gentner), d’Epitrix subcrinita
 (Lec.) et d’Epitrix tuberis (Gentner).
-
 12
 13
-
 14
 
+15
+
+Mise à jour par le ch. I de l’O de l’OFAG du 26 mai 2020, en vigueur depuis le
+1er juin 2020 (RO 2020 1831).
 RS 916.201
 Décision 2004/200/CE de la Commission du 27 février 2004 relative à des mesures visant
 à éviter l’introduction et la propagation dans la Communauté du virus de la mosaïque du
@@ -511,7 +512,7 @@ ce délai aux cantons sous une forme appropriée.
 Escargots du genre Pomacea (Perry)
 Mesures contre l’introduction et la propagation
 
-Les art. 1 à 5 de la décision d’exécution 2012/697/UE15 et les annexes I et II qui y
+Les art. 1 à 5 de la décision d’exécution 2012/697/UE16 et les annexes I et II qui y
 sont mentionnées s’appliquent afin de prévenir l’introduction et la propagation des
 escargots du genre Pomacea (Perry).
 
@@ -539,14 +540,14 @@ Mesures contre l’introduction et la propagation
 
 4.1
 
-Les art. 1 à 5 de la décision d’exécution (UE) 2017/19816 et les annexes I et II qui y
+Les art. 1 à 5 de la décision d’exécution (UE) 2017/19817 et les annexes I et II qui y
 sont mentionnées s’appliquent afin de prévenir l’introduction et la propagation de
 Pseudomonas syringae pv. actinidiae Takikawa, Serizawa, Ichikawa, Tsuyumu et
 Goto.
 
-15
-
 16
+
+17
 
 10
 
@@ -585,30 +586,47 @@ ce délai aux cantons sous une forme appropriée.
 Virus du fruit de la tomate brune (ToBRFV)
 Mesures contre l’introduction et la propagation
 
-Les art. 1 à 7 et 9 de la décision d'exécution (UE) 2019/161517 s’appliquent afin de
+Les art. 1 à 7 et 9 de la décision d'exécution (UE) 2019/161518 s’appliquent afin de
 prévenir l’introduction et la propagation du virus du fruit rugueux de la tomate brune
 (ToBRFV).
 
-6
-6.1
+5.2.
 
-Virus de la rosette de la rose
-Mesures contre l’introduction et la propagation
+Dispositions spéciales concernant l’infestation de végétaux
+des espèces Solanum lycopersicum L. et Capsicum annuum L.
 
-Les art. 1 à 7 et 9 de la décision d'exécution (UE) 2019/173918 s’appliquent afin de
-prévenir l’introduction et la propagation du virus de la rosette de la rose.
+5.2.1
 
-17
+Quiconque soupçonne ou constate que des végétaux des espèces Solanum
+lycopersicum L. et Capsicum annuum L. sont contaminés par le ToBRFV est
+tenu de l’annoncer sans tarder au service cantonal compétent. Lorsque le
+soupçon ou le constat d’infestation concerne une entreprise agréée selon
+l’art. 76 ou 89 de l’ordonnance du 31 octobre 2018 sur la santé des végétaux
+(OSaVé)19, le soupçon ou le constat doit être annoncé au SPF.
+
+5.2.2
+
+Lorsque le service cantonal compétent a connaissance du fait que des végétaux des espèces Solanum lycopersicum L. et Capsicum annuum L. sont contaminées par le ToBRFV, il l’annonce sans tarder au SPF.
+
+5.2.3
+
+Si, en raison d’un soupçon signalé ou pour d’autres raisons, il y a lieu de
+présumer que des végétaux des espèces Solanum lycopersicum L. ou Capsicum annuum L. sont infestés par le ToBRFV, les mesures suivantes doivent
+être prises:
+a. mise en quarantaine des cultures concernées, ainsi que des fruits et, des
+graines récoltés dans ces cultures;
+b. mesures d’hygiène, notamment la réglementation des accès (sas, utilisation d’équipements personnels de protection) et la désinfection des
+outils de travail et des locaux dans les parties de l’entreprise potentiellement infestées, d’une part, et les autres parties de l’entreprise, d’autre
+part.
 
 18
+
+19
 
 Décision d’exécution (UE) 2019/1615 de la Commission du 26 septembre 2019 établissant des mesures d’urgence destinées à éviter l’introduction et la propagation du virus du
 fruit rugueux de la tomate brune (ToBRFV) dans l’Union, version du JO L 250 du
 30.9.2019, p. 91.
-Décision d’exécution (UE) 2019/1739 de la Commission du 16 octobre 2019 établissant
-des mesures d’urgence destinées à prévenir l’introduction dans l’Union et la propagation
-à l’intérieur de celle-ci du virus de la rosette de la rose, version du JO L 265 du
-18.10.2019, p. 12.
+RS 916.20
 
 11
 
@@ -616,18 +634,69 @@ des mesures d’urgence destinées à prévenir l’introduction dans l’Union 
 
 Production agricole
 
+5.2.4
+
+Si le diagnostic d’un laboratoire désigné par le SPF ne confirme pas la
+présence de l’infestation supposée visée au ch. 5.2.3, la quarantaine et les
+mesures d’hygiène sont levées.
+
+5.2.5
+
+Si un foyer de contamination de ToBRFV est découvert sur des végétaux des
+espèces Solanum lycopersicum L. et Capsicum annuum L., les mesures appropriées pour l’éradication de l’organisme nuisible doivent être ordonnées.
+Ces mesures comprennent en particulier:
+a. la destruction de l’intégralité du matériel végétal des espèces Solanum
+lycopersicum L. et Capsicum annuum L. qui est infesté ou dont il y a
+lieu de présumer qu’il est infesté, dans une usine d’incinération des
+déchets ou au moyen d’une autre procédure fournissant les garanties
+phytosanitaires requises;
+b. la désinfection du site, des appareils et des objets qui sont entrés en
+contact avec le matériel végétal;
+c. l’interdiction de planter ou de cultiver des végétaux des espèces Solanum lycopersicum L. et Capsicum annuum L. dans les parties concernées de l’entreprise tant que celles-ci ne sont pas considérées comme
+assainies.
+
+5.2.6
+Dans les entreprises agréées par le SPF pour l’établissement des passeports
+phytosanitaires, le SPF est responsable de l’édiction des mesures visées aux ch. 5.2.3
+et 5.2.5. En ce qui concerne les autres entreprises, ainsi que tous les autres sites tels
+que les jardins privés, le service cantonal compétent est responsable de l’édiction des
+mesures visées aux ch. 5.2.3 et 5.2.5.
+
+6
+6.1
+
+Virus de la rosette de la rose
+Mesures contre l’introduction et la propagation
+
+Les art. 1 à 7 et 9 de la décision d'exécution (UE) 2019/173920 s’appliquent afin de
+prévenir l’introduction et la propagation du virus de la rosette de la rose.
+
+20
+
+12
+
+Décision d’exécution (UE) 2019/1739 de la Commission du 16 octobre 2019 établissant
+des mesures d’urgence destinées à prévenir l’introduction dans l’Union et la propagation
+à l’intérieur de celle-ci du virus de la rosette de la rose, version du JO L 265 du
+18.10.2019, p. 12.
+
+Mesures phytosanitaires pour l’agriculture et l’horticulture productrice.
+O de l’OFAG
+
+916.202.1
+
 Annexe 4
 (art. 4)
 
 Mesures particulières contre l’introduction et la propagation
-d’organismes nuisibles visés à l’annexe 1 OSaVé-DEFRDETEC19 en cas de risque phytosanitaire accru
+d’organismes nuisibles visés à l’annexe 1 OSaVé-DEFRDETEC21 en cas de risque phytosanitaire accru
 1
 1.1
 
 Thrips palmi Karny originaire de Thaïlande
 Mesures contre l’introduction et la propagation
 
-L’art. 1 de la décision 98/109/CE20 et l’annexe qui y est mentionnée s’appliquent à
+L’art. 1 de la décision 98/109/CE22 et l’annexe qui y est mentionnée s’appliquent à
 l’importation de fleurs coupées d’Orchidaceae en provenance de Thaïlande, afin de
 prévenir l’introduction et la propagation de Thrips palmi Karny.
 
@@ -645,7 +714,7 @@ Xylella fastidiosa (Wells et al.)
 Mesures contre l’introduction et la propagation
 
 Les art. 1, 2, 3, al. 1 et 2, 3bis, al. 1 à 3, 4, al. 1 à 3 et 5 à 7, art. 5 à 7, 9, al. 1 à 8 et 9,
-2e sous-al., et 9bis à 18 de la décision d’exécution (UE) 2015/78921 et les annexes I à
+2e sous-al., et 9bis à 18 de la décision d’exécution (UE) 2015/78923 et les annexes I à
 III qui y sont mentionnées s’appliquent afin de prévenir l’introduction et la propagation de Xylella fastidiosa (Wells et al.).
 
 2.2
@@ -658,12 +727,10 @@ directive correspondante du SPF pour la réalisation des enquêtes.
 
 2.2.2
 
-19
-20
-
 21
+22
 
-12
+23
 
 Les tests supplémentaires visés à l’art. 3, al. 2, de la décision d’exécution
 (UE) 2015/789 en cas de résultats positifs sont réalisés sous la supervision
@@ -678,10 +745,11 @@ mesures visant à éviter l’introduction et la propagation dans l’Union de X
 (Wells et al.), JO L 125 du 21.5.2015, p. 36, modifiée en dernier lieu par la décision
 d’exécution (UE) 2018/1511, JO L 255 du 11.10.18, p. 16.
 
-Mesures phytosanitaires pour l’agriculture et l’horticulture productrice.
-O de l’OFAG
+13
 
 916.202.1
+
+Production agricole
 
 2.2.3
 
@@ -742,16 +810,15 @@ Erysimum
 Juglans regia L.
 Streptocarpus
 Vitis vinifera L.
-13
-
-916.202.1
-b.
+b. Plantes hôtes de Xylella fastidiosa subsp. multiplex:
 
 14
 
-Production agricole
+Mesures phytosanitaires pour l’agriculture et l’horticulture productrice.
+O de l’OFAG
 
-Plantes hôtes de Xylella fastidiosa subsp. multiplex:
+916.202.1
+
 Acacia dealbata Link
 Acacia saligna (Labill.) Wendl
 Acer pseudoplatanus L.
@@ -798,15 +865,17 @@ Prunus domestica L.
 Prunus cerasus L.
 Quercus suber L.
 Rhamnus alaternus L.
-
-Mesures phytosanitaires pour l’agriculture et l’horticulture productrice.
-O de l’OFAG
-
-c.
+Rosa canina L.
+15
 
 916.202.1
 
-Rosa canina L.
+c.
+
+16
+
+Production agricole
+
 Spartium junceum L.
 Ulex europaeus L.
 Veronica elliptica L.
@@ -841,20 +910,19 @@ Vinca
 Westringia fruticosa (Willd.) Druce
 Westringia glabra L.
 
-15
-
-916.202.1
+Mesures phytosanitaires pour l’agriculture et l’horticulture productrice.
+O de l’OFAG
 
 3
 3.1
 
-Production agricole
+916.202.1
 
 Phyllosticta citricarpa (McAlpine) Van der Aa
 Mesures contre l’introduction et la propagation
 
 Les art. 1 à 10, 11, al. 1, 12, 13 et 15 à 17 de la décision d’exécution (UE)
-2016/71522 s’appliquent afin de prévenir l’introduction et la propagation de Phyllosticta citricarpa (McAlpine) Van der Aa.
+2016/71524 s’appliquent afin de prévenir l’introduction et la propagation de Phyllosticta citricarpa (McAlpine) Van der Aa.
 
 3.2
 
@@ -886,7 +954,7 @@ d’exécution (UE) 2016/715 est le SPF.
 Spodoptera frugiperda (Smith)
 Mesures contre l’introduction et la propagation
 
-Les art. 1 à 5, 6, al. 1 et 2, et 8 de la décision d’exécution (UE) 2018/63823
+Les art. 1 à 5, 6, al. 1 et 2, et 8 de la décision d’exécution (UE) 2018/63825
 s’appliquent afin de prévenir l’introduction et la propagation de Spodoptera frugiperda (Smith).
 
 4.2
@@ -897,14 +965,10 @@ Dispositions spéciales
 
 En Suisse, l’organisme officiel responsable visé aux art. 2, al. 1 à 3, et 6,
 al. 2, de la décision d’exécution (UE) 2018/638 est le service phytosanitaire
-cantonal. Font exception les enquêtes dans les entreprises agréées au sens de
-l’art. 76 OSaVé, qui sont menées par le SPF.
 
-22
+24
 
-23
-
-16
+25
 
 Décision d’exécution (UE) 2016/715 de la Commission du 11 mai 2016 établissant des
 mesures à l’égard de certains fruits originaires de certains pays tiers visant à éviter
@@ -914,11 +978,14 @@ Décision d’exécution (UE) 2018/638 de la Commission du 23 avril 2018 établi
 mesures d’urgence destinées à éviter l’introduction et la propagation de l’organisme nuisible Spodoptera frugiperda (Smith) dans l’Union, JO L 105 du 25.4.2018, p. 31; modifiée en dernier lieu par la décision d’exécution (UE) 2019/1598, JO L 248 du 26.9.2019,
 p. 86.
 
-Mesures phytosanitaires pour l’agriculture et l’horticulture productrice.
-O de l’OFAG
+17
 
 916.202.1
 
+Production agricole
+
+cantonal. Font exception les enquêtes dans les entreprises agréées au sens de
+l’art. 76 OSaVé, qui sont menées par le SPF.
 4.2.2
 
 Aux art. 3 et 5 de la décision d’exécution (UE) 2018/638, on entend par
@@ -942,7 +1009,7 @@ les résultats des enquêtes effectuées au cours de l’année civile précéde
 Aromia bungii (Faldermann)
 Mesures contre l’introduction et la propagation
 
-Les art. 1 à 13 de la décision d’exécution (UE) 2018/150324 s’appliquent afin de
+Les art. 1 à 13 de la décision d’exécution (UE) 2018/150326 s’appliquent afin de
 prévenir l’introduction et la propagation d’Aromia bungii (Faldermann).
 
 5.2
@@ -978,17 +1045,11 @@ d’exécution (UE) 2018/1503 peuvent également être importés en Suisse.
 Le délai fixé par le SPF s’applique en lieu et place du délai figurant à
 l’art. 10, par. 1, de la décision d’exécution (UE) 2018/1503. Le SPF communique ce délai aux cantons sous une forme appropriée.
 
-24
+26
+
+18
 
 Décision d’exécution (UE) 2018/1503 de la Commission du 8 octobre 2018 établissant
 des mesures destinées à prévenir l’introduction dans l’Union et la propagation à
 l’intérieur de celle-ci d’Aromia bungii (Faltermann), version du JO L 254 du 10.10.2018,
 p. 9.
-
-17
-
-916.202.1
-
-18
-
-Production agricole
