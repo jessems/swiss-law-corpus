@@ -1,227 +1,386 @@
 ---
 jurisdiction: "ZH"
 number: "700.4"
-title: "Strassenabstandsverordnung"
+title: "Verkehrserschliessungsverordnung"
 lang: "de"
-version: "2010-07-01"
-source: "https://zh.odat.ch/cc/700.4-069.html"
+version: "2020-06-01"
+source: "https://zh.odat.ch/cc/700.4-109.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22434"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Strassenabstandsverordnung (StrAV)[^1]
+Verkehrserschliessungsverordnung (VErV)
 
-(vom 19. April 1978)[^2]
+(vom 17. April 2019)[^1][^2]
 
-Der Regierungsrat beschliesst:
+Der Regierungsrat,
 
-# I. Geltungsbereich
+gestützt auf §§ 237 Abs. 2, 265 Abs. 3 sowie 359 Abs. 1 lit. i und k des Planungs- und Baugesetzes vom 7. September 1975 (PBG)[^3],
 
-###### § 1 Umfang
+beschliesst:
 
-<sup>1</sup> Die Verordnung gilt für das ganze Kantonsgebiet mit Ausnahme der Städte Zürich und Winterthur.
+# A. Allgemeine Bestimmungen
 
-<sup>2</sup> Vorbehalten bleiben insbesondere die Bestimmungen über die Baulinien und das Forstwesen.
+###### § 1 Gegenstand
 
-# II. Begriffe
+Diese Verordnung regelt:
 
-###### § 2 Mauern und Einfriedigungen
+- a. die technischen Anforderungen an die Ausgestaltung der Strassen der Feinerschliessung als Zufahrten,
+- b. die technischen Anforderungen an Ausfahrten und die zulässigen Auswirkungen der Nutzung von Grundstücken auf Strassen der Fein- und Groberschliessung,
+- c. die Abstandsvorschriften von Mauern, Einfriedigungen und Pflanzen im Bereich von Strassen der Fein- und Groberschliessung.
 
-Mauern und Einfriedigungen im Sinne dieser Verordnung sind
+###### § 2 Geltungsbereich
 
-- a. Mauern aller Art, wie Zier-, Stütz-, Futter-, Flügel- und Lärmschutzmauern;
-- b. sonstige künstlich errichtete Abgrenzungen und Abschirmungen von Grundstücken, die höher als Stellriemen in Erscheinung treten, wie
-  - Wände aus Brettern, Kunststoff und ähnlichen Materialien,
-  - Abschrankungen aus Spundeisen, Pfählen, Eisenbahnschwellen und dergleichen,
-  - Zäune aus Holz, wie Latten- und Staketenzäune, oder Draht sowie Drahtgeflechte und -gitter.
+<sup>1</sup> Diese Verordnung gilt für öffentliche Strassen und private Strassen, die nicht ausschliesslich privatem Gebrauch dienen. Sie gilt nicht für Hauszufahrten, mit Ausnahme von § 13.
 
-###### § 3 Pflanzen
+<sup>2</sup> Die Bestimmungen des Abschnitts D gelten nicht für die Städte Zürich und Winterthur.
 
-Pflanzen im Sinne dieser Verordnung sind Gewächse, die geeignet sind, je nach ihrem Abstand von Strassen die Verkehrssicherheit zu beeinträchtigen, wie
+###### § 3 Begriffe
 
-- Bäume aller Art,
-- Sträucher,
-- Grünhecken,
-- hochwachsende Halbsträucher, Blumen und Feldgewächse.
+In dieser Verordnung bedeuten:
 
-###### § 4 Strassen
+- a. Strassen: Strassen, Wege und Plätze der Fein- und Groberschliessung,
+- b. Zufahrten: Strassen der Feinerschliessung als Verbindung ab der Grundstückgrenze mit dem Strassennetz der Groberschliessung,
+- c. Hauszufahrten: private grundstücks- oder arealinterne Strassen, Wege, Fahrspuren und Pfade für die Erreichbarkeit von Grundstücken und der darauf bestehenden oder vorgesehenen Bauten und Anlagen,
+- d. Ausfahrten: die für die Benützung mit Fahrzeugen bestimmten Verbindungen zwischen einem Grundstück und einer Strasse,
+- e. Strassenkörper: der Ober- und Unterbau sowie die weiteren nach der Strassengesetzgebung für den Bau und Betrieb der Strasse erforderlichen Bestandteile,
+- f. Auswirkungen: alle sich aus der Grundstücknutzung ergebenden Emissionen körperlicher und unkörperlicher Art, namentlich durch Gegenstände, Wasser, Schnee, Staub, Verschmutzungen, Lärm, Licht und Gase,
+- g. Mauern: Mauern aller Art wie Zier-, Stütz-, Futter-, Flügelmauern und Steinkörbe,
+- h. Einfriedigungen: Abgrenzungen und Abschirmungen gegenüber Strassen, die höher als Stellriemen sind, wie Wände, Abschrankungen, Zäune, Draht, Geflechte und Gitter.
 
-<sup>1</sup> Strassen im Sinne dieser Verordnung sind öffentliche und private Strassen und Plätze, Rad- und Fusswege, die nicht ausschliesslich privatem Gebrauch dienen; grundstückinterne Strassen jedoch nur, soweit sie als gesetzliche Zufahrt Verwendung finden.
+###### § 4 Grundsätze
 
-<sup>2</sup> Vorbehalten bleibt die Gesetzgebung über die Nationalstrassen.
+Zufahrten und Ausfahrten sind so zu gestalten, dass
 
-###### § 5 Strassengrenze
+- a. sie ihren Zweck erfüllen und der vollständigen Nutzung der Grundstücke genügen,
+- b. die Verkehrssicherheit für alle Verkehrsteilnehmerinnen und Verkehrsteilnehmer jederzeit gewährleistet ist und die Bedürfnisse von mobilitäts- und sehbehinderten Menschen sowie von Kindern, insbesondere auf Schulwegen, berücksichtigt werden,
+- c. der Einsatz der öffentlichen Dienste, insbesondere für Notfalleinsätze, jederzeit gewährleistet ist,
+- d. Mauern, Einfriedigungen, Pflanzen und Auswirkungen von Grundstücknutzungen die Verkehrssicherheit sowie die Sicherheit des Strassenkörpers nicht beeinträchtigen.
 
-<sup>1</sup> Die Strassengrenze wird nach den Grundsätzen von § 267 PBG[^3] in Verbindung mit § 15 ABV[^4] ermittelt.
+###### § 5 Technische Anforderungen – a. Regelfall
 
-<sup>2</sup> Ist eine Strasse noch nicht dem Planungsrecht entsprechend ausgebaut und steht in absehbarer Zeit kein Ausbau bevor, kann ab hinterkant Gehweg bzw. unter Beachtung eines Schutzstreifens von 0,5–1 m – je nach der Art der Strasse und den örtlichen Verhältnissen – gemessen werden. In diesen Fällen ist für Mauern und Einfriedigungen im Grundbuch ein Beseitigungs-, Anpassungs- und Minderwertrevers anzumerken.
+<sup>1</sup> Für Zufahrten und Ausfahrten gelten die technischen Anforderungen gemäss Anhängen 1–6.
 
-###### § 6 Höhe
+<sup>2</sup> Für die Bedürfnisse von mobilitäts- und sehbehinderten Menschen ist die Norm SN 640 075 / Hindernisfreier Verkehrsraum (Ausgabe 2014)[^1] zu beachten.
 
-Die Höhe wird ab der maximalen Höhenlage der dem fahrenden oder ruhenden Verkehr dienenden Fläche auf der jeweiligen Anstösserseite bestimmt.
+<sup>3</sup> Bei der Verzweigung von Strassen sowie bei Einmündungen in Strassen der Groberschliessung gelten die technischen Anforderungen gemäss Anhang 2 und die Sichtbereiche gemäss Anhängen 3 und 4 sinngemäss.
 
-# III. Vorschriften für Mauern und Einfriedigungen
+###### § 6 b. geringere Anforderungen
 
-## 1. Abstände
+<sup>1</sup> Für Zufahrten und Ausfahrten können in Einzelfällen in Abweichung von § 5 aus wichtigen Gründen geringere Anforderungen gestellt werden
 
-###### § 7 Grundsatz
+- a. aufgrund besonderer topografischer Verhältnisse,
+- b. im Interesse von Objekten des Natur- und Heimatschutzes oder bei anderen überwiegenden öffentlichen Interessen,
+- c. bei landwirtschaftlichen Betrieben.
 
-Sofern die Verkehrssicherheit nicht beeinträchtigt wird, dürfen an die Strassengrenze gestellt werden:
+<sup>1</sup> Die Norm kann bei den örtlichen Baubehörden eingesehen und unter www.vss.ch bezogen werden.
+
+<sup>2</sup> Für Zufahrten können in Einzelfällen in Abweichung von § 5 aus wichtigen Gründen zudem geringere Anforderungen gestellt werden bei
+
+- a. gemeinschaftlichen Parkierungsanlagen und Nutzungen mit verminderter Verkehrserzeugung,
+- b. stark verminderten Geschwindigkeiten, insbesondere in Fussgängerzonen, Begegnungszonen und Tempo-30-Zonen,
+- c. getrennt geführter Velo- oder Fusswegerschliessung.
+
+<sup>3</sup> Die Notzufahrt und die Verkehrssicherheit müssen immer gewährleistet sein.
+
+###### § 7 c. erhöhte Anforderungen
+
+Sind die Notzufahrt oder die Verkehrssicherheit trotz Erfüllung der technischen Anforderungen gemäss Anhängen 1–6 nicht gewährleistet, können erhöhte Anforderungen gestellt werden
+
+- a. aufgrund besonderer topografischer Verhältnisse oder der ortsbaulichen Situation,
+- b. bei Einmündungen von Flurwegen oder bei Ausfahrten von landwirtschaftlichen Betrieben,
+- c. bei Schulwegen oder stärkerem Fussgänger- oder Veloverkehr.
+
+###### § 8 Andere Massnahmen
+
+Kann eine verkehrssichere Ausgestaltung nicht durch bauliche Massnahmen erreicht werden, sind andere Massnahmen anzuordnen.
+
+###### § 9 Besondere Vorkehren bei ungewöhnlich starkem Verkehr
+
+<sup>1</sup> Ob besondere Vorkehren gemäss § 240 Abs. 2 PBG erforderlich sind, wird nach Art, Intensität und Geschwindigkeit des Verkehrs unter Berücksichtigung der örtlichen Verhältnisse beurteilt.
+
+<sup>2</sup> Besondere Vorkehren sind insbesondere:
+
+- a. Abbiegespuren, Verzögerungs- und Beschleunigungsspuren,
+- b. Verkehrsregelungs- und Beleuchtungsanlagen,
+- c. Massnahmen der Strassenraumgestaltung,
+- d. Personenübergänge.
+
+# B. Zufahrten
+
+###### § 10 Bestimmung der Zufahrtsart und technische Anforderungen
+
+<sup>1</sup> Die mögliche Zufahrtsart und die technischen Anforderungen an diese richten sich nach Anhang 1. Die Unterteilung von Zufahrten in Abschnitte ist zulässig.
+
+<sup>2</sup> Für die Bestimmung der Zufahrtsart ist das voraussichtliche Verkehrsaufkommen aufgrund der Nutzung mit Wohneinheiten gemäss den Ausgangswerten in Anhang 1 massgebend. Andere Nutzweisen werden nach Massgabe des voraussichtlichen Verkehrsaufkommens in Wohneinheiten umgerechnet.
+
+<sup>3</sup> Der Gemeindevorstand kann für dicht besiedelte Siedlungsteile, die mit öffentlichen Verkehrsmitteln gut erschlossen sind, die zulässigen Wohneinheiten für die jeweilige Zufahrtsart bis zu den Höchstwerten gemäss Anhang 1 festlegen. Er publiziert seinen Beschluss.
+
+<sup>4</sup> Er kann für Siedlungsteile das voraussichtliche Verkehrsaufkommen und die Leistungsfähigkeit der Zufahrt planerisch ermitteln. Dabei kann er die zulässigen Wohneinheiten für die jeweilige Zufahrtsart bis zu den Höchstwerten gemäss Anhang 1 festlegen.
+
+###### § 11 Feinerschliessungsplanung – a. massgebende Kriterien
+
+Legt der Gemeindevorstand das voraussichtliche Verkehrsaufkommen zur Erschliessung eines Beizugsgebietes aufgrund planerischer Ermittlung fest, berücksichtigt er insbesondere folgende Kriterien:
+
+- a. Ausbaustand der Zufahrt,
+- b. Erschliessungsgüte mit öffentlichen Verkehrsmitteln,
+- c. Art des Verkehrs,
+- d. Vorgaben der Bau- und Zonenordnung zu Ausnützung, Nutzweise und Abstellplätzen,
+- e. vorhandene Verkehrsberuhigungsmassnahmen,
+- f. Bedeutung als Schulweg, Velo- und Fusswegverbindung.
+
+###### § 12 b. Inhalt und Verfahren des Feinerschliessungsplans
+
+<sup>1</sup> Der Gemeindevorstand setzt das Ergebnis der planerischen Ermittlung in einem Feinerschliessungsplan fest.
+
+<sup>2</sup> Der Feinerschliessungsplan besteht aus einem Plan mit dem Beizugsgebiet und der Anzahl der Wohneinheiten sowie einem technischen Bericht, in dem die planerische Ermittlung unter Abwägung der betroffenen öffentlichen und privaten Interessen ausgewiesen wird.
+
+<sup>3</sup> Im Übrigen richtet sich das Verfahren nach §§ 5–7 PBG.
+
+###### § 13 Notzufahrt
+
+Ausfahrten und Hauszufahrten werden nach der Richtlinie für Feuerwehrzufahrten, Bewegungs- und Stellflächen (FKS-Richtlinie, Ausgabe 2015)[^2] für den Notfalleinsatz der öffentlichen Dienste ausgestaltet.
+
+###### § 14 Ausweichstellen
+
+Wenn es die geordnete Verkehrsabwicklung erfordert, können Ausweichstellen vorgesehen werden. Für ihre Lage und Ausgestaltung sind insbesondere folgende Kriterien massgebend:
+
+- a. Länge der Zufahrt,
+- b. Sichtbeziehungen,
+- c. erwartetes Verkehrsaufkommen.
+
+<sup>2</sup> Die Richtlinie kann unter www.feukos.ch unentgeltlich heruntergeladen werden.
+
+###### § 15 Einbahnsysteme
+
+<sup>1</sup> Wird ein Einbahnsystem vorgesehen, werden die Ausbaugrössen gesondert festgelegt.
+
+<sup>2</sup> Massgebend ist dabei insbesondere:
+
+- a. die Zufahrtsart,
+- b. die Bedeutung der Zufahrt als Schul-, Fuss- oder Veloweg,
+- c. die Öffnung des Einbahnsystems für Velofahrende im Gegenverkehr.
+
+###### § 16 Unzulässige Ausfahrten
+
+Im Bereich von Verzweigungen und Haltestellen der öffentlichen Verkehrsmittel sind Ausfahrten in der Regel nicht zulässig.
+
+###### § 17 Fusswegverbindungen
+
+Fusswegverbindungen sind im Bereich von Trottoirs an Strassen anzuschliessen. Ist dies nicht möglich, werden bei der Anschlussstelle genügende Sichtbereiche und bei Bedarf ein Warteraum vorgesehen.
+
+###### § 18 Nutzung von privatem Grund durch die Öffentlichkeit
+
+Kann privater Grund durch die Öffentlichkeit genutzt werden, ist dieser ausreichend tragfähig zu gestalten.
+
+# C. Auswirkungen von Grundstücknutzungen und Anforderungen an Ausfahrten
+
+###### § 19 Zulässige Auswirkungen
+
+<sup>1</sup> Die Verkehrssicherheit und die Sicherheit des Strassenkörpers dürfen durch Auswirkungen, die von Grundstücken ausgehen, nicht beeinträchtigt werden. Es sind die notwendigen Schutzvorkehrungen zu treffen.
+
+<sup>2</sup> Die Zulässigkeit der Auswirkungen von Grundstücknutzungen ist nach folgenden Gesichtspunkten zu beurteilen:
+
+- a. Bedeutung und Ausbaugrad der Strasse,
+- b. Signalisationsvorschriften,
+- c. örtliche Verhältnisse, insbesondere die Art der Überbauung, die Zonenordnung und der Strassenverlauf.
+
+###### § 20 Lichtraum
+
+<sup>1</sup> Der Lichtraum in der Höhe beträgt
+
+- a. vorbehältlich der Ausnahmetransportrouten mindestens 4,5 m im Fahrbahngebiet,
+- b. mindestens 2,65 m im Bereich von Trottoirs, Fuss- und Velowegen.
+
+<sup>2</sup> Der Lichtraum ist dauernd freizuhalten. Baulinien-, Abstands- und Sondergebrauchsvorschriften bleiben vorbehalten.
+
+###### § 21 Abtrennungen von der Strasse
+
+<sup>1</sup> Durch bauliche Massnahmen sind von der Strasse abzugrenzen:
+
+- a. Abstell- und Wendeplätze, die gemäss Anhang 2 nur vorwärts befahren werden dürfen,
+- b. parallel zur Strasse verlaufende Zufahrten,
+- c. Vorplätze und Vorgärten.
+
+<sup>2</sup> Aus wichtigen Gründen kann davon abgewichen werden.
+
+###### § 22 Abfliessen von Wasser und anderen Flüssigkeiten
+
+<sup>1</sup> Regen- und Schmelzwasser und andere Flüssigkeiten dürfen nicht auf die Strasse abfliessen oder abgeleitet werden.
+
+<sup>2</sup> Bei besonderen topografischen Verhältnissen und kleinen Teilflächen kann davon abgewichen werden.
+
+###### § 23 Sichtbereiche
+
+Die erforderlichen Sichtbereiche sind dauernd freizuhalten.
+
+###### § 24 Anforderungen an Tankstellen
+
+<sup>1</sup> Die Wegfahrtachse bei Tankstellen muss zur Strassenachse einen Winkel von 45–90° einhalten.
+
+<sup>2</sup> Zwischen der Zu- und Wegfahrt der Tankstelle muss entlang der Strassengrenze ein mindestens 0,5 m breiter und 12 m langer Trennstreifen erstellt werden, der nicht überfahren werden kann.
+
+<sup>3</sup> Die Anlagen werden so gestaltet, dass die Fahrzeuge ausserhalb der Strasse und der notwendigen Sichtbereiche bei Kurven, Verzweigungen und Ausfahrten aufgestellt werden können.
+
+<sup>4</sup> Die Zapfsäulen müssen einen lichten Abstand von mindestens 4 m zur Strasse aufweisen.
+
+###### § 25 Ausnahmetransportrouten
+
+<sup>1</sup> Die Volkswirtschaftsdirektion setzt nach Anhörung der Gemeinden Routen für Ausnahmetransporte in einem Plan fest.
+
+<sup>2</sup> Es gelten die Anforderungen gemäss Anhang 6.
+
+# D. Abstände von Mauern, Einfriedigungen und Pflanzen
+
+###### § 26 Abstände von Mauern und Einfriedigungen
+
+<sup>1</sup> Sofern die Verkehrssicherheit nicht beeinträchtigt wird, dürfen an die Strassengrenze gestellt werden:
 
 - a. offene Einfriedigungen,
-- b. Mauern und geschlossene Einfriedigungen bis zu 0,8 m Höhe in allen Strassenbereichen,
-- c. Mauern und geschlossene Einfriedigungen von über 0,8 m Höhe an geraden Strassenstrecken und an der Aussenseite von Kurven.
+- b. in allen Strassenbereichen Mauern und geschlossene Einfriedigungen bis zu 0,8 m Höhe,
+- c. an geraden Strassenstrecken und an der Aussenseite von Kurven, Mauern und geschlossene Einfriedigungen von über 0,8 m Höhe.
 
-###### § 8 Regelung im Einzelfall
+<sup>2</sup> Fehlt in Strassenabschnitten ein normgerechter Schutz für Fussgängerinnen und Fussgänger, kann zur Gewährleistung der Verkehrssicherheit die Einhaltung eines Abstandes von bis zu 0,5 m angeordnet werden.
 
-<sup>1</sup> Bei Mauern und geschlossenen Einfriedigungen von über 0,8 m Höhe an der Innenseite von Kurven sowie im Bereich sich verzweigender Strassen und von Ein- und Ausfahrten entscheidet die örtliche Baubehörde über die Pflicht zur Einhaltung eines Abstandes und über dessen Mass.
+###### § 27 Abstände von Pflanzen
 
-<sup>2</sup> Die Verkehrssicherheit beurteilt sie dabei insbesondere nach folgenden Gesichtspunkten:
+<sup>1</sup> Bei Pflanzen gelten folgende Abstände von der Strassengrenze:
 
-- Verkehrsbedeutung sowie Ausbaugrad und -geschwindigkeit unter Berücksichtigung verkehrspolizeilicher Signalisationsvorschriften,
-- Örtliche Verhältnisse (Siedlungsgebiet, freie Landschaft, Wald, Topografie des angrenzenden Landes),
-- Innenradius der Kurven bzw. Winkel der sich verzweigenden Strassen.
+- a. bei Bäumen 4 m, gemessen ab der Mitte des Stammes,
+- b. bei anderen Pflanzen ein Abstand, bei dem sie nicht in den Lichtraum hineinragen, bei Sträuchern und Hecken aber mindestens 0,5 m.
 
-<sup>3</sup> Die Anordnungen haben sich an das verhältnismässig Notwendige zu halten.
+<sup>2</sup> Der Abstand von Bäumen kann auf 2 m verringert werden:
 
-###### § 9 Sonderfälle
+- a. gegenüber Fusswegen, freigeführten Trottoirs, Velowegen und Strassen, die vorwiegend dem Quartierverkehr oder dem Verkehr der Anwohnerinnen und Anwohner dienen,
+- b. im Interesse des Ortsbildes.
 
-<sup>1</sup> Mauern und Einfriedigungen, die dem bestimmungsgemässen Gebrauch der Strasse dienen, wie Stützmauern, Lärmschutzeinrichtungen oder Abschrankungen, sind im Rahmen dieser Funktionen unter Beachtung der Verkehrssicherheit von festen Massvorschriften befreit.
+<sup>3</sup> Der Werkträger kann die Verringerung des Abstandes von einem Unterhaltsvertrag abhängig machen.
 
-<sup>2</sup> Für Bauabschrankungen bleibt die Verordnung über die Ausführung von Bauarbeiten vorbehalten.
+<sup>4</sup> In den Fällen von Abs. 2 kann die entschädigungslose Beseitigung von Bäumen verlangt werden, wenn die Verkehrssicherheit nicht gewährleistet ist.
 
-## 2. Gestaltung und Konstruktion
+###### § 28 Abstände auf der Innenseite von Kurven
 
-###### § 10 Gestaltung
+Bei Mauern, geschlossenen Einfriedigungen und dichter Bepflanzung von über 0,8 m Höhe an der Innenseite von Kurven kann aus Gründen der Verkehrssicherheit ein angemessener Abstand verlangt werden.
 
-Mauern und Einfriedigungen haben den Anforderungen von § 238 PBG[^3] zu genügen.
+###### § 29 Befreiung von festem Abstandsmass
 
-###### § 11 Vorsprünge
+Soweit die Verkehrssicherheit gewährleistet ist, sind von festen Abstandsvorschriften befreit:
 
-<sup>1</sup> Auf der strassenzugewandten Seite dürfen Mauern und Einfriedigungen keine vorspringenden Bestandteile aufweisen, welche die Verkehrssicherheit beeinträchtigen können.
+- a. Ausstattungen und Ausrüstungen für den bestimmungsgemässen Gebrauch der Strasse,
+- b. inventarisierte Schutzobjekte bei Strassen und Plätzen.
 
-<sup>2</sup> Eingebaute Türen und Tore dürfen sich in der Regel nicht in den Abstandsbereich öffnen lassen.
+# E. Übergangsbestimmung
 
-###### § 12 Gefährliche Materialien
+Diese Verordnung gilt für alle Bauvorhaben, die nach ihrem Inkrafttreten bei den örtlichen Baubehörden eingereicht werden.
 
-Die Verwendung von spitzen oder scharfen Materialien zur Grundstückabgrenzung gegenüber Strassen ist bis zu einer Höhe von 2,5 m untersagt.
+# Technische Anforderungen an Zufahrten
 
-## 3.[^5]
+*Zufahrtsarten1*
 
-###### § 13[^5]
+| Anwendungsbereiche | Massgebender Begegnungsfall<sup>3</sup> | Ausbaugrössen Fahrbahn |  | Strassentypen<sup>3</sup> | Bemerkungen zum Fussgängerschutz |
+|---|---|---|---|---|---|
+| Nutzung WE |  | R min m | Breite (b) m | Querschnitt |  |
+| Zufahrtsweg bis 50 (100<sup>2</sup>) | PW/VF | 5,00 (10,00)<sup>4</sup> | 3,00<sup>5</sup>–4,00 | Typ 1 Typ 2<sup>8</sup>Typ 3<sup>3</sup> | – Begegnungszone<sup>8</sup>, eventuell verbreitertes Bankett oder Trottoir teilweise befahrbar bei Ausweichstellen<sup>3</sup>– Die Bedürfnisse von mobilitäts- und sehbehinderten Menschen sind zu berücksichtigen. |
+| Zufahrtsstrasse 1 bis 150 (300<sup>2</sup>) | PW/PW | 10,00 | 4,00<sup>6</sup>–5,70<sup>7</sup> | Typ 2<sup>8</sup>Typ 3<sup>4</sup> |  |
+| Zufahrtsstrasse 2 bis 300 (600<sup>2</sup>) | LW/PW | 10,00 | 4,80<sup>6</sup>–7,20<sup>7</sup> | Typ 4 Typ 2<sup>8</sup>Typ 3<sup>3</sup> | – In Abhängigkeit von Bedeutung als Fusswegverbindung oder Schulweg eventuell beidseitiges Trottoir – Begegnungszone<sup>8</sup> oder Trottoir (teilweise befahrbar bei Ausweichstellen)<sup>4</sup>– Die Bedürfnisse von mobilitäts- und sehbehinderten Menschen sind zu berücksichtigen. |
+| Erschliessungsstrasse bis 600 (1200<sup>2</sup>) | LW/PW | 15,00 | 4,80<sup>6</sup>–6,10 | Typ 4 | – Eventuell beidseitiges Trottoir – Die Bedürfnisse von mobilitäts- und sehbehinderten Menschen sind zu berücksichtigen. |
+|  |  |  | Typ 1 Typ 2 |  |  |
+| Typ 3 Typ 4 |  |  |  |  |  |
 
-# IV. Vorschriften für Pflanzen
+*Anforderungen: bei Stichstrassen ist ein Höchstwert gemäss bei Ausweichstellen befahrbar mindestens 1,2 m sofern Notzufahrt für sofern Notzufahrt für Feuerwehr (vgl. mindestens 3,5 m bei Gewerbe-/Industriezonen oder öffentlichem destens 6,10 m einschliesslich Fläche teilweise befahrbarer Fussgängerschutz bei Ausweichstellen (Typ 3) oder Begegnungszone (Typ nach Massgabe der*
 
-## 1. Abstände
+# Abkürzungen:
 
-###### § 14 Grundsatz
+# Anhang 2: Technische Anforderungen an Ausfahrten
 
-<sup>1</sup> Unter Vorbehalt der nachstehenden Bestimmungen sind mindestens folgende Pflanzabstände von der Strassengrenze gemäss § 5 Abs. 1 einzuhalten:
+*Übergeordnete Strasse*
 
-- a. Bäume aller Art: 4 m, gemessen ab Mitte Stamm,
-- b. andere Pflanzen: ein Abstand, bei dem sie im Verlaufe ihres natürlichen Wachstums nicht über die Strassengrenze hinausragen, es sei denn, sie würden üblicherweise entsprechend unter der Schere gehalten; Sträucher und Hecken aber mindestens 0,5 m.
+| Anwendung verschiedener Ausfahrtstypen Anschluss an von | Zufahrtsweg | Zufahrtsstrasse | Erschliessungsstrasse |
+|---|---|---|---|
+| Ausfahrten mit der verkehrstechnischen Bedeutung von: |  |  |  |
+| B B B/C B/C Einzelner Abstellplatz | A | A | A |
+| Zufahrtsweg | A | A | B |
+| Zufahrtsstrasse 1 und 2 | – | A/B | B/C |
+| Erschliessungsstrasse | – | – | B/C |
+| Anforderungen 1 |  |  |  |
+| Kriterium | Ausfahrtstyp | Typ C Ja unterbrochen oder durchgehend Typ A | Typ B |
+| Aus- und Einfahrt nur vorwärts |  | Nein | Ja |
+| Trottoir entlang übergeordneter Strasse (falls vorhanden) |  | (durchgehend) | in der Regel durchgehend |
+| Maximale Neigung innerhalb 5 m ab Strassengrenze | ±5 % | ±8 | ±5 |
+| Maximaler Gefällsbruch ohne Vertikalausrundung (an der Strassengrenze) | <sup>6</sup> % | 6 | 6 |
+| 6–12 2,5 Einlenkradius | m | 3 | 5 |
+| Beobachtungsdistanz ab Fahrbahnrand | m | 2,5 | 2,5 |
+| Breite der Ausfahrt – mit Gegenverkehr | m | 3 | 5–6 3 4–5 |
+| – mit Einbahnverkehr |  | 3 | 3 |
 
-<sup>2</sup> Gegenüber Fusswegen, freigeführten Trottoirs, Radwegen und Strassen, die vorwiegend dem Quartier oder Anstösserverkehr dienen, oder im Interesse des Ortsbildes kann der Abstand von Bäumen auf 2 m vermindert werden.
+<sup>1</sup> Bei Notzufahrten sind die Mindestwerte einzuhalten (vgl. § 13).
 
-###### § 15[^6] Erleichterungen
+# Anhang 3: Sichtbereiche auf Fahrbahn
 
-Wählt der Grundeigentümer den Abstand von § 14 Abs. 2 oder misst er die Abstände von der Grenze einer noch nicht dem Planungsrecht entsprechend ausgebauten Strasse gemäss § 5 Abs. 2, kann die entschädigungslose Beseitigung von Pflanzen verfügt werden, wenn die Verkehrssicherheit nicht gewahrt bleibt.
+| Erforderliche Sichtbereiche je nach Geschwindigkeit Signalisierte Geschwindigkeit (km/h) | 20 | 30 | 40 | der vortrittsberechtigten Motorfahrzeuge 50 | 60 | 70 | 80 |
+|---|---|---|---|---|---|---|---|
+| Sichtbereiche (m)<sup>1</sup> | 10±20 | 20±35 | 35±50 | 50±70 | 70–90 | 90–110 | 110–140 |
 
-###### § 16[^6] Sichtbereiche
+<sup>1</sup>
 
-<sup>1</sup> Auf der Innenseite von Kurven sowie bei Strassenverzweigungen und Ausfahrten sind Sichtbereiche gemäss dem Anhang zu dieser Verordnung freizuhalten.
+*bei Trottoirs, Fuss- und Velowegen bzw.*
 
-<sup>2</sup> In diesen Sichtbereichen dürfen Pflanzen eine Höhe von 0,8 m nicht überschreiten; zwischen 0,8 m und 3 m Höhe dürfen auch keine Teile von ausserhalb wurzelnden Pflanzen hineinragen.
+Die Sichtbereiche müssen vertikal in einem Bereich zwischen 0,8 m und 2,65 m bei Trottoirs, Fuss- und Velowegen bzw. in den übrigen Fällen 3 m frei sein.
 
-<sup>3</sup> Der Grundeigentümer oder Bewirtschafter kann die Grenze des Sichtbereichs bei Gemeindestrassen durch die örtliche Baubehörde, bei Staatsstrassen durch das Amt für Verkehr unentgeltlich bestimmen lassen.[^1]
+# Anhang 4: Sichtbereiche auf Velowege <sup>1</sup>
 
-###### § 17 Lichtraumprofil
+| Längsneigung der vortrittsberechtigten Anlage mit Veloverkehr |  |  |  |
+|---|---|---|---|
+| ≥ –5% | –4% | –2% | 0 ≤ |
+| Sichtbereiche (m)2 ≥ 50 | 45 | 35 | 30 |
 
-<sup>1</sup> Das Ast- und Blattwerk von Bäumen hat über der bestehenden Strasse einen Lichtraum von 4,5 m Höhe zu wahren.
+*Separat geführt. Die Sichtbereiche müssen vertikal in einem*
 
-<sup>2</sup> An den von der Volkswirtschaftsdirektion festgesetzten Versorgungs- und Exportrouten[^7] ist der Lichtraum bis auf eine Höhe von 4,8 bzw. 5,2 m zu vergrössern.[^1]
+Die Sichtbereiche müssen vertikal in einem Bereich zwischen 0,8 m und 2,65 m frei sein.
 
-<sup>3</sup> Bei Rad- und Fusswegen kann der Lichtraum bis auf eine Höhe von 2,5 m verkleinert werden.[^6]
+# Anhang 5: Messweisen
 
-<sup>4</sup> Diese Lichtraumprofile sind durch den Grundeigentümer dauernd freizuhalten.
+*Mauer Bankett*
 
-## 2. Beseitigungspflicht
+Fahrbahn b Strassengebiet
 
-###### § 18 Beseitigungspflicht
+Lichtraumprofil in der Höhe h: 4,5 m h: 2,65 m
 
-<sup>1</sup> Morsche oder dürre Bäume oder Äste sind zu beseitigen, wenn sie auf die Strasse stürzen könnten.
+*Strassengrenze*
 
-<sup>2</sup> Besteht eine unmittelbare Gefährdung, kann der Strasseneigentümer notfalls selber die erforderlichen Massnahmen treffen.
+Strassengrenze Trottoir
 
-# V. Inkrafttreten
+# Sichtbereiche auf Fahrbahn
 
-###### § 19 Inkrafttreten
+Sichtbereich (m) Fahrbahnmitte Grenze des Sichtbereichs Breite FaKrbahnrand Einlenkradius Beobachtungsdistanz
 
-Diese Verordnung tritt nach der Genehmigung durch den Kantonsrat[^8] und der Veröffentlichung im Amtsblatt auf den vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^9].
+Sichtbereich (m)
 
-# Anhang[^10]
+# Sichtbereiche auf Velowege
 
-# Sichtbereiche auf der Innenseite von Kurven sowie bei Strassenverzweigungen und Ausfahrten (§ 16)
+Sichtbereich (m)
 
-## A. Innenseite von Kurven
+Grenze des Sichtbereichs Breite Beobachtungsdistanz
 
-### 1. Abgrenzung des Sichtbereichs
+Sichtbereich (m)
 
-Der Sichtbereich wird in der Horizontalen mithilfe der Sichtweite S, d. h. der einfachen Anhaltestrecke, bestimmt. Die Strecke S ist in regelmässigen Abständen in einer Entfernung von 1,50 m vom inneren Fahrbahnrand abzutragen. Die Grenze des Sichtbereichs ergibt sich gemäss Abb. 1 aufgrund aller abgetragenen Strecken.
+*Veloweg Fahrbahnrand Fahrbahnmitte Fahrbahnrand*
 
-Abb. 1
+Veloweg (separat geführt)
 
-### 2. Bestimmung der erforderlichen Sichtweite im Besonderen
+Einlenkradius
 
-- a) Allgemein Für Kurven, die mit der erlaubten Höchstgeschwindigkeit befahren werden können (innerorts: Radius 75 m und grösser; ausserorts: Radius 240 m und grösser), sind folgende Sichtweiten erforderlich:
+# Anforderungen an Ausnahmetransportrouten
 
-| innerorts | S<sub>i</sub>= 50 m |
-|---|---|
-| ausserorts | S<sub>a</sub>= 120 m |
+|  | **Typ I** | **Typ II** |
+|---|---|---|
+|  | Exportrouten | Versorgungsrouten |
+| Lichtraum in der Höhe mindestens | 5,20 m | 4,80 m |
+| Lichte Breite mindestens | 7,50 m | 6,50 m |
+| Totalgewicht höchstens | 480 t | 240 t |
+| Achslast höchstens | 30 t | 20 t |
 
-- b) Für engere Kurven, die nicht mit der erlaubten Höchstgeschwindigkeit befahren werden können, ist die erforderliche Sichtweite kleiner:
-  - sie beträgt bei bekanntem Radius: innerorts:
-
-| Radius R (m) | 30 | 40 | 50 | 60 | 70 | 75 und mehr |
-|---|---|---|---|---|---|---|
-| Sichtweite S<sub>i</sub> (m) |  | 3034394347 |  |  |  | 50 |
-
-ausserorts:
-
-| Radius R (m) | 30 | 40 | 50 | 60 | 70 | 80 100 | 120 | 140 | 160 | 180 200 220 | 240 und mehr |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| Sichtweite S<sub>a</sub> (m) | 30 | 34 | 39 | 43 | 47 | 51 60 | 68 | 77 | 86 | 94 103 111 | 120 |
-
-- bei unbekanntem Radius kann sie näherungsweise wie folgt bestimmt werden: Abstand H: innerorts: H<sub>i</sub> = 2,50 m, ausserorts: H<sub>a</sub> = 6,00 m. Die Grenze des Sichtbereichs ist anschliessend gemäss Abb. 1 zu ermitteln.
-
-## B. Strassenverzweigungen und Ausfahrten
-
-### 1. Übergeordnete Strasse ohne Nebenfahrbahn:
-
-Knotensichtweite:
-
-innerorts
-
-A<sub>i</sub>
-
-= 90 m ausserorts A
-
-<sub>a</sub> = 150 m
-
-### 2. Übergeordnete Strasse mit begleitendem Radweg:
-
-Knotensichtweite A<sub>R</sub>
-
-= 50 m
-
-[^1]: Fassung gemäss RRB vom 19. Mai 2010 (OS 65, 289; ABl 2010, 1127). In Kraft seit 1. Juli 2010.
-[^2]: OS 46, 802 und GS V, 109.
-[^3]: LS 700.1.
-[^4]: LS 700.2.
-[^5]: Aufgehoben durch RRB vom 19. Mai 2010 (OS 65, 289; ABl 2010, 1127). In Kraft seit 1. Juli 2010.
-[^6]: Fassung gemäss RRB vom 12. Februar 1986 (OS 49, 680). In Kraft seit 1. Januar 1987 (OS 49, 689).
-[^7]: Vgl. Verkehrssicherheitsverordnung vom 15. Juni 1983 (LS 722.15).
-[^8]: Vom Kantonsrat genehmigt am 22. Mai 1978 (OS 46, 807).
-[^9]: In Kraft seit 1. Juli 1978 (OS 46, 833).
-[^10]: Eingefügt durch RRB vom 12. Februar 1986 (OS 49, 680). In Kraft seit 1. Januar 1987 (OS 49, 689).
+[^1]: OS 75, 281; Begründung siehe ABl 2019-05-03. §§ 1–4 und 26–29 vom Kantonsrat am 20. April 2020 genehmigt.
+[^2]: Inkrafttreten: 1. Juni 2020.
+[^3]: LS 700.1. bei Stichstrassen ist ein Wendeplatz oder eine Wendemöglichkeit notwendig WE Wohneinheiten Höchstwert gemäss § 10 Abs. 3 und 4 VF Velofahrende PW Personenwagen bei Ausweichstellen nach § 14 für andere Begegnungsfälle: Trottoirbereich nicht befahrbar mindestens 1,2 m LW Lastwagen Notzufahrt für Feuerwehr (vgl. § 13) R Radius in der Achse Notzufahrt für Feuerwehr (vgl. § 13), Fahrbahn (mit befahrbarem Bankett) B Bankett begehbar (mindestens 0,3 m) bei Gewerbe-/Industriezonen oder öffentlichem Busverkehr Fahrbahnbreite minT Trottoir mindestens 2 m einschliesslich Fläche teilweise befahrbarer Fussgängerschutz bei Ausweichstel (Typ 3) oder Begegnungszone (Typ 2) nach Massgabe der Verkehrsanordnungen
