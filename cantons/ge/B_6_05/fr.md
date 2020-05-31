@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 6 05"
 title: "Loi sur l’administration des communes"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/190269/fr"
+version: "2020-06-01"
+source: "https://www.lexfind.ch/tolv/191051/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31471"
 format: "pdf"
 ---
@@ -229,12 +229,10 @@ d’obéir à la constitution et aux lois et de remplir consciencieusement les d
 de garder le secret de fonction sur toutes les informations que la loi ne me permet pas de divulguer. » (23)
 
 Chapitre II Organisation
-Art. 9 Présidence et bureau
-1 Dans les communes jusqu’à 800 habitants, le conseil municipal est présidé par le maire ou, en cas d’absence, par un des adjoints. Il peut élire chaque année les autres membres de
-son bureau qui doivent être choisis parmi les conseillers municipaux.
-2 Dans les autres communes, le conseil municipal élit chaque année les membres de son bureau choisis parmi les conseillers municipaux. Le président de l’assemblée porte le titre de
-président du conseil municipal.
-3 Les fonctions de secrétaire du conseil municipal peuvent être remplies par un secrétaire du conseil administratif ou de la mairie ne faisant pas partie du conseil municipal. Dans ce
+Art. 9 (60) Présidence et bureau
+1 Le conseil municipal élit chaque année les membres de son bureau choisis parmi les conseillers municipaux. Le président de l’assemblée porte le titre de président du conseil
+municipal.
+2 Les fonctions de secrétaire du conseil municipal peuvent être remplies par un secrétaire du conseil administratif ou de la mairie ne faisant pas partie du conseil municipal. Dans ce
 cas, il assiste aux séances du conseil avec voix consultative.
 Art. 10 Commissions
 1 Le conseil municipal peut désigner dans son sein des commissions nommées pour la durée de la législature (commissions permanentes) ou pour étudier un objet déterminé
@@ -291,9 +289,9 @@ Section 2 Procédure
 Art. 17 Règlement
 Le conseil municipal édicte un règlement fixant la procédure des délibérations. Ce règlement doit être approuvé par le Conseil d’Etat.
 Art. 18(23) Publicité des séances
-
 1 Les séances sont publiques.
 2 Le conseil municipal siège à huis clos :
+
 a) pour délibérer sur les demandes de naturalisation d’étrangers de plus de 25 ans;
 b) pour délibérer sur les demandes de levée du secret dans les cas où la loi impose une obligation de secret aux conseillers municipaux;
 c) lorsqu’il en décide ainsi en raison d’un intérêt prépondérant.
@@ -378,9 +376,9 @@ placements du patrimoine financier sous réserve de l’article 48, lettre j; (9
 f) les comptes annuels de la commune dans leur intégralité; (49)
 g) les emprunts et les cautionnements communaux, les mises en gage de biens communaux ainsi que les prêts en espèces qui n’ont pas un but social sous réserve de l’article
 48, lettre j;
-
 h) la garantie financière accordée à des entreprises privées ou à des personnes morales de droit public;
 i) les comptes annuels des institutions dont l’administration ou la surveillance incombe à la commune;
+
 j) l’acceptation des donations et les legs à la commune avec ou sans destination mais avec charges et conditions sous réserve de l’article 48, lettre i;
 k) les achats ou ventes d’immeubles, les échanges ou partages de biens communaux, l’exercice d’un droit de préemption, la constitution de servitudes ou d’autres droits réels;
 toutefois, le conseil municipal peut, par délégation révocable en tout temps, charger le conseil administratif ou le maire de passer tous les actes authentiques concernant :
@@ -463,9 +461,9 @@ Art. 35 Droit de préemption en faveur des communes
 Chapitre V(40) Initiative populaire communale
 Art. 36 Objets soumis au droit d’initiative
 1 Dans les limites des lois fédérales et cantonales, le droit d’initiative s’exerce sur les objets suivants :
-
 a) la construction, la démolition et l’acquisition d’immeubles communaux;
 b) l’ouverture ou la suppression de rues ou de chemins communaux;
+
 c) les travaux d’utilité publique communaux;
 d) les études d’aménagement du territoire communal;
 e) la constitution de fondations d’intérêt communal de droit public ou privé;
@@ -540,9 +538,9 @@ Répartition
 
 2 La répartition des fonctions doit figurer au procès-verbal de la première séance de la législature.
 3 Les adjoints rendent compte au maire de leurs activités déléguées.
-
 4 Dans le cadre de ses fonctions déléguées, l’adjoint agit au nom du maire, à moins qu’il n’en soit stipulé autrement.
 5 Le Conseil d’Etat est informé de la répartition des fonctions entre le maire et ses adjoints, ainsi que des délégations de compétences du maire à ceux-ci.
+
 Art. 45 Remplacement
 1 En cas d’absence ou d’empêchement momentané, le maire doit déléguer ses fonctions à l’un de ses adjoints.
 2 Cette délégation doit être approuvée par le Conseil d’Etat.
@@ -621,9 +619,9 @@ Art. 52 Constitution
 2 Les statuts et leurs modifications sont soumis à l’approbation des conseils municipaux. Lorsque le groupement compte 30 communes ou plus, les modifications des statuts doivent
 être approuvées par au moins deux tiers des communes membres.(56)
 3 Les statuts ne peuvent contenir de restrictions à l’exercice du droit de référendum municipal.
-
 Art. 53 Personnalité juridique
 L’arrêté du Conseil d’Etat, qui approuve la délibération créant le groupement, confère à ce dernier le caractère de corporation de droit public.
+
 Art. 54 Responsabilité civile
 1 La loi sur la responsabilité de l’Etat et des communes, du 24 février 1989, (2) est applicable par analogie.
 2 Les communes membres sont toutefois solidairement responsables des dettes découlant de la responsabilité civile du groupement.
@@ -700,9 +698,9 @@ mesure du possible, à une représentation complète et proportionnelle des dive
 4 Le nombre initial des délégués par commune est fixé, en principe, en proportion du nombre d'habitants au 31 décembre de l'année précédant la création de la communauté; il est
 revu à chaque début de législature municipale. D'autres clés de répartition peuvent être prévues par les statuts.
 5 Les compétences, la périodicité des séances et la procédure de décision du conseil sont fixées par les statuts ou par le règlement du conseil.
-
 6 Le conseil édicte un règlement fixant les modalités de son fonctionnement.
 7 L'article 29, alinéa 2, de la présente loi concernant les délibérations soumises à référendum est applicable aux délibérations du conseil. Pour le surplus et sauf dispositions contraires
+
 des statuts en matière de quorum, les dispositions des chapitres III et IV du titre II sont applicables par analogie aux délibérations du conseil.
 Art. 67(46) Fonctions délibérative et consultative
 Le conseil dispose des fonctions délibératives et consultatives prévues au chapitre IV du titre II dans les domaines qui sont de la compétence de la communauté.
@@ -775,6 +773,7 @@ développement de l’intercommunalité, du 3 avril 2009.
 
 Chapitre IV(46) Autres formes d'intercommunalité
 Art. 81 Contrat de droit administratif
+
 1 Pour déléguer à l’une d’elles l’exécution de tâches administratives ou collaborer entre elles à cet effet, les communes peuvent conclure entre elles des contrats de droit administratif.
 2 En aucun cas, ces contrats ne peuvent instituer des structures dotées de la personnalité juridique.
 3 Ces contrats sont portés à la connaissance des conseils municipaux pour information. Ils ne peuvent d’aucune manière porter atteinte aux compétences de ces conseils.
@@ -847,10 +846,10 @@ la commune, qui peut recourir à la chambre administrative de la Cour de justice
 Art. 92(46) Naturalisations
 Les délibérations relatives aux naturalisations sont approuvées par le Conseil d’Etat.
 Art. 93(46) Approbation en vertu d’une loi
-
 La création de fondations d’intérêt public communal ne peut être autorisée qu’en vertu d’une loi.
 
 Chapitre III(49) Sommation – Suspension – Administration provisoire
+
 Art. 94(49) Sommation
 Lorsque le conseil municipal sort de ses attributions légales ou ne se conforme pas aux lois, le Conseil d’Etat le somme de respecter la légalité.
 Art. 95(49) Suspension des débats
@@ -929,9 +928,9 @@ budget vaut comme base légale pour les charges de fonctionnement qu’il prévo
 Non-affectation des impôts généraux
 
 7 L'affectation d'une part fixe des impôts généraux pour couvrir directement le financement de dépenses déterminées n'est pas autorisée.
-
 Art. 105 (49) Référentiel comptable
 1 Les principes et méthodes comptables applicables en matière de présentation du budget et des comptes annuels sont définis par le modèle comptable harmonisé pour les cantons et
+
 les communes MCH2 publié par la Conférence des directeurs cantonaux des finances.
 2 Demeurent réservées une interprétation spécifique ou une exception résultant de la présente loi et de son règlement d'application.
 Art. 106 (49) Principes régissant l'établissement du budget et des comptes
@@ -1005,10 +1004,10 @@ Art. 116 (49) Recours au Grand Conseil
 jours qui suivent la notification de l’arrêté et doit être porté à l’ordre du jour d’une des prochaines séances.
 2 Si le recours est renvoyé à une commission, celle-ci doit entendre 2 délégués désignés par la commune intéressée.
 3 Le recours a un effet suspensif.
-
 Art. 117 (49) Informations aux communes
 1 Le département des finances et des ressources humaines (54) transmet au conseil administratif, au maire et à ses adjoints les informations de nature fiscale nécessaires à
 l’établissement du budget. Le conseil administratif, le maire et ses adjoints peuvent transmettre ces informations aux conseils municipaux.
+
 2 Le département et le département des finances et des ressources humaines (54) coordonnent leurs actions d'information aux communes dans le cadre d'un centre de compétences.
 Art. 118 (49) Evaluation des recettes fiscales
 1 Les communes demeurent responsables de leurs évaluations budgétaires en matière fiscale.
@@ -1080,9 +1079,9 @@ Art. 128 (49) Clause abrogatoire
 La loi sur l’administration des communes, du 3 juillet 1954, est abrogée, à l’exception des articles 6 et 10 qui demeurent en vigueur jusqu’à la fin de la législature 1983-1987.
 Art. 129 (49) Entrée en vigueur
 1 Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi sous réserve des articles 5, 7 et 9, alinéa 2.
-
 2 L’article 5 entre en vigueur par arrêté du Conseil d’Etat pour l’organisation des élections municipales prévues en 1987.
 3 Les articles 7 et 9, alinéa 2, entrent en vigueur après les élections municipales prévues en 1987.
+
 Art. 130 (49) Dispositions transitoires
 1 Le Conseil d’Etat fixe le délai dans lequel le règlement du conseil municipal prévu à l’article 17 doit être adopté.
 Modification du 19 novembre 2010
@@ -1293,7 +1292,9 @@ a. : chap. III du titre V ( d. : chap. IV-V du titre V >> chap. III-IV du titre 
 57. n. : 131
 58. n.t. : rectification selon 7C/1, B 2 05 (49, 81/4)
 59. n.t. : 113
+60. n.t. : 9
 
 31.01.2019 15.06.2019
 14.05.2019 14.05.2019
 18.10.2019 01.01.2020
+26.06.2020 01.06.2020
