@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "822"
 title: "Reglement über die Organisation der Luzerner Psychiatrie"
 lang: "de"
-version: "2017-07-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/822/versions/3074/show_as_json"
+version: "2020-06-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/822/versions/3579/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11659"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>über die Organisation der Luzerner Psychiatrie
 
-vom 23.10.2007 (Stand 01.07.2017)
+vom 23.10.2007 (Stand 01.06.2020)
 
 Der Spitalrat der Luzerner Psychiatrie,
 
@@ -121,11 +121,11 @@ beschliesst:
 
 ###### § 10 Zeichnungsberechtigung
 
-<sup>1</sup> Für den Spitalrat zeichnet der Präsident oder die Präsidentin mit einem vom Spitalrat bezeichneten weiteren Mitglied. Ist der Präsident oder die Präsidentin verhindert, zeichnet der Vizepräsident oder die Vizepräsidentin. Vorbehalten bleiben die Absätze 2 und 3.
+<sup>1</sup> Für den Abschluss von Rechtsgeschäften gilt grundsätzlich Kollektivunterschrift zu zweien. Der Präsident oder die Präsidentin des Spitalrates zeichnet mit einem Mitglied des Spitalrates oder dem Direktor oder der Direktorin. \*
 
 <sup>2</sup> Bei protokollierten Beschlüssen, Entscheiden über Verwaltungsbeschwerden und Rechtskraftbescheinigungen betreffend Verfügungen des Direktors oder der Direktorin zeichnet der Präsident oder die Präsidentin einzeln. Im Verhinderungsfall zeichnet der Vizepräsident oder die Vizepräsidentin einzeln.
 
-<sup>3</sup> Die Zeichnungsberechtigung im Zahlungsverkehr und die finanziellen Kompetenzen sind im Finanzreglement geregelt.
+<sup>3</sup> Die finanziellen Kompetenzen sowie die Zeichnungsbefugnisse im Zahlungsverkehr sind im Finanzreglement geregelt. \*
 
 # 3 Direktion
 
@@ -167,9 +167,11 @@ beschliesst:
 - v. stellt der Revisionsstelle im Auftrag des Spitalrates alle erforderlichen Unterlagen zur Verfügung und erteilt die notwendigen Auskünfte,
 - w. führt alle weiteren Geschäfte, die keinem anderen Organ übertragen sind.
 
-###### § 14 Zeichnungsbefugnisse
+###### § 14 Zeichnungsberechtigung \*
 
-<sup>1</sup> Für Entscheide, Weisungen, Korrespondenz und Ähnliches im Zusammenhang mit der Führung und Organisation der Unternehmung besitzt der Direktor oder die Direktorin im Rahmen der Kompetenzen die Einzelzeichnungsbefugnis.
+<sup>1</sup> Für den Abschluss von Rechtsgeschäften gilt grundsätzlich Kollektivunterschrift zu zweien. Der Direktor oder die Direktorin zeichnet mit einem Mitglied des Spitalrates oder der Geschäftsleitung. \*
+
+<sup>1<sup>bis</sup></sup> Für Entscheide, Weisungen, Korrespondenz und Ähnliches im Zusammenhang mit der Führung und Organisation der Unternehmung besitzt der Direktor oder die Direktorin im Rahmen der Kompetenzen die Einzelzeichnungsbefugnis. \*
 
 <sup>2</sup> Die Zeichnungsbefugnisse der Kader im operativen Geschäft werden vom Direktor oder der Direktorin festgelegt.
 
@@ -247,10 +249,15 @@ G 2007 612
 | § 6 Abs. 3 | 18.05.2017 | 01.07.2017 | geändert | G 2017-062 |
 | § 7 Abs. 6 | 18.05.2017 | 01.07.2017 | geändert | G 2017-062 |
 | § 9 Abs. 1, d. | 18.05.2017 | 01.07.2017 | geändert | G 2017-062 |
+| § 10 Abs. 1 | 13.05.2020 | 01.06.2020 | geändert | G 2020-038 |
+| § 10 Abs. 3 | 13.05.2020 | 01.06.2020 | geändert | G 2020-038 |
 | § 13 Abs. 1, c. | 18.05.2017 | 01.07.2017 | geändert | G 2017-062 |
 | § 13 Abs. 1, d. | 18.05.2017 | 01.07.2017 | geändert | G 2017-062 |
 | § 13 Abs. 1, f. | 18.05.2017 | 01.07.2017 | geändert | G 2017-062 |
 | § 13 Abs. 1, i. | 18.05.2017 | 01.07.2017 | geändert | G 2017-062 |
+| § 14 | 13.05.2020 | 01.06.2020 | Titel geändert | G 2020-038 |
+| § 14 Abs. 1 | 13.05.2020 | 01.06.2020 | geändert | G 2020-038 |
+| § 14 Abs. 1<sup>bis</sup> | 13.05.2020 | 01.06.2020 | eingefügt | G 2020-038 |
 | § 16 Abs. 1 | 13.12.2012 | 01.01.2013 | geändert | G 2012 398 |
 | § 16 Abs. 1 | 18.05.2017 | 01.07.2017 | geändert | G 2017-062 |
 | Titel 5 | 13.12.2012 | 01.01.2013 | eingefügt | G 2012 398 |
@@ -284,6 +291,11 @@ G 2007 612
 | 18.05.2017 | 01.07.2017 | § 13 Abs. 1, f. | geändert | G 2017-062 |
 | 18.05.2017 | 01.07.2017 | § 13 Abs. 1, i. | geändert | G 2017-062 |
 | 18.05.2017 | 01.07.2017 | § 16 Abs. 1 | geändert | G 2017-062 |
+| 13.05.2020 | 01.06.2020 | § 10 Abs. 1 | geändert | G 2020-038 |
+| 13.05.2020 | 01.06.2020 | § 10 Abs. 3 | geändert | G 2020-038 |
+| 13.05.2020 | 01.06.2020 | § 14 | Titel geändert | G 2020-038 |
+| 13.05.2020 | 01.06.2020 | § 14 Abs. 1 | geändert | G 2020-038 |
+| 13.05.2020 | 01.06.2020 | § 14 Abs. 1<sup>bis</sup> | eingefügt | G 2020-038 |
 
 [^1]: SRL Nr. 800a
 [^2]: SRL Nr. 800b. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
