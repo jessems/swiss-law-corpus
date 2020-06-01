@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/515"
 title: "Geschäftsreglement des Ständerates vom 20. Juni 2003 (GRS)"
 short: "GRS"
 lang: "de"
-version: "2020-05-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/515/20200504/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-515-20200504-de-pdf-a.pdf"
+version: "2020-06-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/515/20200602/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-515-20200602-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Geschäftsreglement des Ständerates
 171.14
 
 (GRS)
-vom 20. Juni 2003 (Stand am 4. Mai 2020)
+vom 20. Juni 2003 (Stand am 2. Juni 2020)
 
 Der Ständerat,
 gestützt auf Artikel 36 des Parlamentsgesetzes vom 13. Dezember 20021 (ParlG),
@@ -640,49 +640,43 @@ Art. 30
 
 Protokoll
 
-1 Die Ratssekretärin oder der Ratssekretär erstellt für jede Sitzung ein Protokoll in
+1 In den Fällen nach Artikel 44 Absatz 2 erstellt die Ratssekretärin oder der Rats-
 
-der Sprache der Präsidentin oder des Präsidenten. Das Protokoll nennt:
-
-12
-
-10
-
+sekretär ein Protokoll in der Sprache der Präsidentin oder des Präsidenten. Das
+Protokoll nennt:
 a.
 
-die behandelten und zurückgezogenen Beratungsgegenstände;
+die behandelten Beratungsgegenstände;
 
 b.
 
-die Namen der Rednerinnen und Redner;
+die Anträge;
 
 c.
 
-die Anträge;
+das Ergebnis der Abstimmungen und Wahlen;
 
 d.
 
-das Ergebnis der Abstimmungen und Wahlen;
+die entschuldigten Ratsmitglieder.13
 
-e.
+2 Die Präsidentin oder der Präsident genehmigt das Protokoll.
+12
 
-die entschuldigten Ratsmitglieder;
+13
+
+10
 
 Eingefügt durch Ziff. I des Beschlusses vom 17. Juni 2011 (Für die Behandlung von
 Gesuchen um die Aufhebung der Immunität zuständiges Ratsorgan), in Kraft seit
 5. Dez. 2011 (AS 2011 4635; BBl 2010 7345 7385).
+Fassung gemäss Ziff. I des Beschlusses vom 22. März 2013 (Elektronische Abstimmungsanlage), in Kraft seit 1. März 2014 (AS 2014 251; BBl 2012 9463).
 
 Geschäftsreglement des Ständerates
 
-f.
+Art. 31
 
 171.14
-
-die Mitteilungen der Präsidentin oder des Präsidenten.13
-
-2 Die Präsidentin oder der Präsident genehmigt das Protokoll.
-
-Art. 31
 
 Verhandlungsfähigkeit
 
@@ -740,13 +734,15 @@ Wortmeldung und -erteilung
 1 Im Rat kann nur sprechen, wer von der Präsidentin oder dem Präsidenten das Wort
 
 erhält.
-13
+2 Wer sprechen will, meldet sich per Handzeichen bei der Präsidentin oder beim
+Präsidenten.15
 
 14
+15
 
+SR 101
 Fassung gemäss Ziff. I des Beschlusses des S vom 4. Mai 2020 (Beratungen ausserhalb
 des Parlamentsgebäudes), in Kraft seit 4. Mai 2020, bis der S wieder im Parlamentsgebäude tagt (AS 2020 1605; BBl 2020 4315).
-SR 101
 
 11
 
@@ -754,8 +750,6 @@ SR 101
 
 Bundesversammlung
 
-2 Wer sprechen will, meldet sich per Handzeichen bei der Präsidentin oder beim
-Präsidenten.15
 3 Die Präsidentin oder der Präsident erteilt das Wort in nachstehender Reihenfolge:
 
 a.
@@ -808,7 +802,11 @@ Frist setzen.17
 3 Ein Antrag wird von der zuständigen Kommission vorberaten, wenn der Rat es
 
 beschliesst.
-15
+Art. 39
+
+Ordnungsanträge
+
+1 Der Rat behandelt einen Ordnungsantrag in der Regel sofort.
 
 16
 
@@ -818,20 +816,13 @@ beschliesst.
 
 Fassung gemäss Ziff. I des Beschlusses des S vom 4. Mai 2020 (Beratungen ausserhalb
 des Parlamentsgebäudes), in Kraft seit 4. Mai 2020, bis der S wieder im Parlamentsgebäude tagt (AS 2020 1605; BBl 2020 4315).
-Fassung gemäss Ziff. I des Beschlusses des S vom 4. Mai 2020 (Beratungen ausserhalb
-des Parlamentsgebäudes), in Kraft seit 4. Mai 2020, bis der S wieder im Parlamentsgebäude tagt (AS 2020 1605; BBl 2020 4315).
 Eingefügt durch Ziff. I des Beschlusses des S vom 4. Mai 2020 (Beratungen ausserhalb
 des Parlamentsgebäudes), in Kraft seit 4. Mai 2020, bis der S wieder im Parlamentsgebäude tagt (AS 2020 1605; BBl 2020 4315).
 
 Geschäftsreglement des Ständerates
 
-Art. 39
-
 171.14
 
-Ordnungsanträge
-
-1 Der Rat behandelt einen Ordnungsantrag in der Regel sofort.
 2 Er beschliesst ohne Diskussion über einen Rückkommensantrag, nachdem er eine
 kurze Begründung des Antrages und eines allfälligen Gegenantrages gehört hat.
 3 Stimmt der Rat dem Rückkommensantrag zu, so wird der betreffende Artikel oder
@@ -874,14 +865,20 @@ Art. 4419
 
 Stimmabgabe
 
-Die Stimmabgabe erfolgt durch Aufstehen.
+1 Jedes Ratsmitglied stimmt in der Regel an seinem Platz im Ratssaal mit dem
+
+elektronischen Abstimmungssystem ab.20
+2 Bei geheimer Beratung oder falls die elektronische Abstimmungsanlage defekt ist,
+erfolgt die Stimmabgabe durch Handerheben oder unter Namensaufruf.
 
 18
 19
+20
 
 SR 101
-Fassung gemäss Ziff. I des Beschlusses des S vom 4. Mai 2020 (Beratungen ausserhalb
-des Parlamentsgebäudes), in Kraft seit 4. Mai 2020, bis der S wieder im Parlamentsgebäude tagt (AS 2020 1605; BBl 2020 4315).
+Fassung gemäss Ziff. I des Beschlusses vom 22. März 2013 (Elektronische Abstimmungsanlage), in Kraft seit 1. März 2014 (AS 2014 251; BBl 2012 9463).
+Fassung gemäss Ziff. II des Beschlusses des S vom 2. Juni 2020 (Beratungen ausserhalb
+des Parlamentsgebäudes II), in Kraft seit 2. Juni 2020, bis der S wieder im Parlamentsgebäude tagt (AS 2020 2119; BBl 2020 4769).
 
 13
 
@@ -889,14 +886,95 @@ des Parlamentsgebäudes), in Kraft seit 4. Mai 2020, bis der S wieder im Parlame
 
 Bundesversammlung
 
-Art. 44a20
+Art. 44a21
+
+Erfassung und Veröffentlichung der Abstimmungsdaten
+
+1 Das
+
+elektronische Abstimmungssystem zählt und speichert die abgegebenen
+Stimmen bei jeder Abstimmung.
+2 Das Stimmverhalten der Ratsmitglieder und das Ergebnis werden auf elektroni-
+
+schen Anzeigetafeln angezeigt.
+3 Die Präsidentin oder der Präsident gibt das Ergebnis bekannt.
+4 Das Ergebnis wird in Form einer Namensliste veröffentlicht:
+
+a.
+
+bei Gesamtabstimmungen;
+
+b.
+
+bei Schlussabstimmungen;
+
+c.
+
+bei Abstimmungen über Bestimmungen, für deren Annahme die Mehrheit
+der Ratsmitglieder gemäss Artikel 159 Absatz 3 der Bundesverfassung22 erforderlich ist;
+
+d.
+
+wenn mindestens zehn Ratsmitglieder dies verlangen.
+
+5 Auf der Namensliste wird für jedes Ratsmitglied vermerkt, ob es:
+
+a.
+
+Ja stimmt;
+
+b.
+
+Nein stimmt;
+
+c.
+
+sich der Stimme enthält;
+
+d.
+
+an der Abstimmung nicht teilnimmt; oder
+
+e.
+
+entschuldigt ist.
+
+6 Als entschuldigt gilt, wer sich spätestens bis zu Sitzungsbeginn für einen ganzen
+
+Sitzungstag aufgrund eines Auftrages einer ständigen Delegation gemäss Artikel 60
+ParlG oder wegen Todesfalls im engen Familienkreis, Mutterschaft, Unfall oder
+Krankheit abgemeldet hat.23
+6bis Als teilweise entschuldigt gilt, wer sich spätestens bis zu Sitzungsbeginn für
+Teile des Sitzungstages aufgrund eines Auftrages eines parlamentarischen Organes
+abgemeldet hat.24
+7 Das Büro kann auf Gesuch hin eine wissenschaftliche Auswertung der nicht veröf-
+
+fentlichten Abstimmungsergebnisse bewilligen.
+
+21
+22
+23
+24
+
+14
+
+Eingefügt durch Ziff. I des Beschlusses vom 22. März 2013 (Elektronische Abstimmungsanlage), in Kraft seit 1. März 2014 (AS 2014 251; BBl 2012 9463).
+SR 101
+Fassung gemäss Ziff. I des Beschlusses vom 20. März 2015 (Anpassung der Entschuldigungsgründe), in Kraft seit 1. Juni 2015 (AS 2015 1295; BBl 2015 2239).
+Eingefügt durch Ziff. I des Beschlusses vom 20. März 2015 (Anpassung der Entschuldigungsgründe), in Kraft seit 1. Juni 2015 (AS 2015 1295; BBl 2015 2239).
+
+Geschäftsreglement des Ständerates
+
 Art. 45
 
-Feststellung des Ergebnisses21
+171.14
 
-1 Auf das Zählen der Stimmen kann verzichtet werden, wenn das Ergebnis einer
+Stimmabgabe durch Handerheben25
 
-Abstimmung offensichtlich ist.22
+1 Bei Stimmabgabe durch Handerheben nach Artikel 44 Absatz 2 kann auf das
+
+Zählen der Stimmen verzichtet werden, wenn das Ergebnis einer Abstimmung
+offensichtlich ist.26
 2 Die Stimmenzahlen und die Enthaltungen sind in jedem Fall zu ermitteln bei:
 
 a.
@@ -910,15 +988,15 @@ Schlussabstimmungen;
 c.
 
 Abstimmungen, bei denen die Zustimmung der Mehrheit der Ratsmitglieder
-gemäss Artikel 159 Absatz 3 der Bundesverfassung23 erforderlich ist.
+gemäss Artikel 159 Absatz 3 der Bundesverfassung27 erforderlich ist.
 
-Art. 4624
+Art. 4628
 
 Namensaufruf
 
-1 Die Abstimmung findet unter Namensaufruf statt, wenn mindestens zehn Ratsmit-
+1 Die Stimmabgabe findet in den Fällen nach Artikel 44 Absatz 2 unter Namens-
 
-glieder es verlangen.25
+aufruf statt, wenn einem entsprechenden Ordnungsantrag mindestens zehn Ratsmitglieder zustimmen.
 2 Bei der Stimmabgabe unter Namensaufruf ruft die Ratssekretärin oder der Rats-
 
 sekretär die Ratsmitglieder in der alphabetischen Reihenfolge ihrer Namen auf.
@@ -928,40 +1006,9 @@ abgegeben wird.
 4 Nach jeder Antwort teilt die Ratssekretärin oder der Ratssekretär das Zwischen-
 
 ergebnis mit.
-5 ...26
+5 Das Ergebnis wird in Form einer Namensliste veröffentlicht; ausgenommen sind
 
-20
-
-21
-
-22
-
-23
-24
-25
-
-26
-
-14
-
-Eingefügt durch Ziff. I des Beschlusses vom 22. März 2013 (Elektronische Abstimmungsanlage) (AS 2014 251; BBl 2012 9463). Aufgehoben durch Ziff. I des Beschlusses
-des S vom 4. Mai 2020 (Beratungen ausserhalb des Parlamentsgebäudes), mit Wirkung
-seit 4. Mai 2020, bis der S wieder im Parlamentsgebäude tagt (AS 2020 1605;
-BBl 2020 4315).
-Fassung gemäss Ziff. I des Beschlusses des S vom 4. Mai 2020 (Beratungen ausserhalb
-des Parlamentsgebäudes), in Kraft seit 4. Mai 2020, bis der S wieder im Parlamentsgebäude tagt (AS 2020 1605; BBl 2020 4315).
-Fassung gemäss Ziff. I des Beschlusses des S vom 4. Mai 2020 (Beratungen ausserhalb
-des Parlamentsgebäudes), in Kraft seit 4. Mai 2020, bis der S wieder im Parlamentsgebäude tagt (AS 2020 1605; BBl 2020 4315).
-SR 101
-Fassung gemäss Ziff. I des Beschlusses vom 22. März 2013 (Elektronische Abstimmungsanlage), in Kraft seit 1. März 2014 (AS 2014 251; BBl 2012 9463).
-Fassung gemäss Ziff. I des Beschlusses des S vom 4. Mai 2020 (Beratungen ausserhalb
-des Parlamentsgebäudes), in Kraft seit 4. Mai 2020, bis der S wieder im Parlamentsgebäude tagt (AS 2020 1605; BBl 2020 4315).
-Aufgehoben durch Ziff. I des Beschlusses des S vom 4. Mai 2020 (Beratungen ausserhalb
-des Parlamentsgebäudes), mit Wirkung seit 4. Mai 2020, bis der S wieder im Parlamentsgebäude tagt (AS 2020 1605; BBl 2020 4315).
-
-Geschäftsreglement des Ständerates
-
-171.14
+geheime Beratungen.
 
 4. Kapitel: Hausrecht
 Art. 47
@@ -970,6 +1017,11 @@ Zutritt zum Ratssaal und zu seinen Vorzimmern
 
 1 Zum Ratssaal und zu seinen Vorzimmern haben während der Sessionen Zutritt:
 
+25
+26
+27
+28
+
 a.
 
 die Mitglieder der eidgenössischen Räte;
@@ -977,6 +1029,17 @@ die Mitglieder der eidgenössischen Räte;
 b.
 
 die Mitglieder des Bundesrates und die Bundeskanzlerin oder der Bundeskanzler;
+
+Fassung gemäss Ziff. I des Beschlusses vom 22. März 2013 (Elektronische Abstimmungsanlage), in Kraft seit 1. März 2014 (AS 2014 251; BBl 2012 9463).
+Fassung gemäss Ziff. I des Beschlusses vom 22. März 2013 (Elektronische Abstimmungsanlage), in Kraft seit 1. März 2014 (AS 2014 251; BBl 2012 9463).
+SR 101
+Fassung gemäss Ziff. I des Beschlusses vom 22. März 2013 (Elektronische Abstimmungsanlage), in Kraft seit 1. März 2014 (AS 2014 251; BBl 2012 9463).
+
+15
+
+171.14
+
+Bundesversammlung
 
 c.
 
@@ -1028,22 +1091,21 @@ Ratssaal.
 
 dem Ratssaal oder Besucherinnen und Besucher von der Tribüne, wenn sie sich trotz
 Mahnung weiterhin ungebührlich benehmen oder die Ruhe stören.
-
-15
-
-171.14
-
-Bundesversammlung
-
 4 Die Präsidentin oder der Präsident unterbricht die Sitzung, wenn die Ordnung im
 Ratssaal oder auf den Tribünen nicht unverzüglich wiederhergestellt werden kann.
+
+16
+
+Geschäftsreglement des Ständerates
+
+171.14
 
 5. Kapitel: Schlussbestimmungen
 Art. 49
 
 Aufhebung bisherigen Rechts
 
-Das Geschäftsreglement des Ständerates vom 24. September 198627 wird aufgehoben.
+Das Geschäftsreglement des Ständerates vom 24. September 198629 wird aufgehoben.
 Art. 50
 
 Inkrafttreten
@@ -1051,9 +1113,15 @@ Inkrafttreten
 Dieses Reglement tritt zusammen mit dem Parlamentsgesetz auf den 1. Dezember
 2003 in Kraft.
 
-27
-
-16
+29
 
 [AS 1987 2, 1991 2340, 1994 2151, 1995 4360, 1997 1475, 1998 785, 1999 2614,
 2000 1 und 241]
+
+17
+
+171.14
+
+18
+
+Bundesversammlung

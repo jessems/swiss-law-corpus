@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/515"
 title: "Règlement du Conseil des États du 20 juin 2003 (RCE)"
 short: "RCE"
 lang: "fr"
-version: "2020-05-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/515/20200504/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-515-20200504-fr-pdf-a.pdf"
+version: "2020-06-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/515/20200602/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-515-20200602-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Règlement du Conseil des États
 171.14
 
 (RCE)
-du 20 juin 2003 (Etat le 4 mai 2020)
+du 20 juin 2003 (Etat le 2 juin 2020)
 
 Le Conseil des États,
 vu l’art. 36 de la loi du 13 décembre 2002 sur l’Assemblée fédérale
@@ -559,10 +559,15 @@ Cosignataires
 1 Une initiative parlementaire ou une intervention peut être signée par plusieurs dé-
 
 putés. Le premier signataire en est considéré l’auteur.
+1bis Quiconque cosigne une initiative parlementaire ou une intervention le commu-
 
+nique par courrier électronique au Secrétariat central. Il le fait au plus tard jusqu’à la
+fin du jour de séance suivant le dépôt de l’initiative ou de l’intervention.9
 7
 
 8
+
+9
 
 8
 
@@ -572,15 +577,14 @@ le CE siège de nouveau au Palais du Parlement (RO 2020 1605; FF 2020 4209).
 Nouvelle teneur selon le ch. I de l’A du CE du 21 juin 2013 (Amélioration de
 l’organisation et des procédures du Parlement), en vigueur depuis le 25 nov. 2013
 (RO 2013 3695; FF 2011 6261 6297).
+Introduit par le ch. I de l’A du CE du 4 mai 2020 (Délibérations ayant lieu ailleurs que
+dans le Palais du Parlement), en vigueur depuis le 4 mai 2020 jusqu’à ce que le CE siège
+de nouveau au Palais du Parlement (RO 2020 1605; FF 2020 4209).
 
 Conseil des États. R
 
 171.14
 
-1bis Quiconque cosigne une initiative parlementaire ou une intervention le commu-
-
-nique par courrier électronique au Secrétariat central. Il le fait au plus tard jusqu’à la
-fin du jour de séance suivant le dépôt de l’initiative ou de l’intervention.9
 2 L’auteur d’une initiative ou d’une intervention peut la retirer sans le consentement
 
 des cosignataires.
@@ -621,15 +625,10 @@ Déclarations du Conseil fédéral
 un problème important de politique extérieure ou intérieure.
 2 Sur proposition d’un député, le conseil peut décider de débattre de la déclaration.
 
-9
-
 10
 
 11
 
-Introduit par le ch. I de l’A du CE du 4 mai 2020 (Délibérations ayant lieu ailleurs que
-dans le Palais du Parlement), en vigueur depuis le 4 mai 2020 jusqu’à ce que le CE siège
-de nouveau au Palais du Parlement (RO 2020 1605; FF 2020 4209).
 Nouvelle teneur selon le ch. I de l’A du CE du 21 juin 2013 (Amélioration de
 l’organisation et des procédures du Parlement), en vigueur depuis le 25 nov. 2013
 (RO 2013 3695; FF 2011 6261 6297).
@@ -676,62 +675,52 @@ Art. 30
 
 Procès-verbal
 
-1 Le secrétaire du conseil établit un procès-verbal de chaque séance, dans la langue
+1 Dans les cas prévus à l’art. 44, al. 2, le secrétaire du conseil établit un procès-
 
-du président. Ce procès-verbal indique:
+verbal dans la langue du président. Ce procès-verbal indique:
 a.
 
-les objets traités ou retirés de l’ordre du jour;
+les objets traités;
 
 b.
 
-le nom des orateurs;
+les propositions déposées;
 
 c.
 
-les propositions déposées;
+le résultat des votes et des élections;
 
 d.
 
-le résultat des votes et des élections;
-
-e.
-
-le nom des députés excusés;
-
-f.
-
-les communications faites par le président.13
+le nom des députés excusés.13
 
 2 Le procès-verbal est soumis à l’approbation du président.
 
-12
-
-13
-
-10
-
-Introduite par le ch. I de l’A du CE du 17 juin 2011 (Organe du conseil compétent en
-matière d’examen des requêtes visant à lever l’immunité), en vigueur depuis le
-5 déc. 2011 (RO 2011 4635; FF 2010 6719 6759).
-Nouvelle teneur selon le ch. I de l’A du CE du 4 mai 2020 (Délibérations ayant lieu
-ailleurs que dans le Palais du Parlement), en vigueur depuis le 4 mai 2020 jusqu’à ce que
-le CE siège de nouveau au Palais du Parlement (RO 2020 1605; FF 2020 4209).
-
-Conseil des États. R
-
 Art. 31
-
-171.14
 
 Quorum
 
 Le président vérifie que le quorum est atteint:
 a.
 
+12
+
+13
+14
+
+10
+
 avant une élection, un vote sur l’ensemble, un vote final ou un vote sur une
 disposition dont l’adoption requiert l’approbation de la majorité des députés,
 conformément à l’art. 159, al. 3, de la Constitution14;
+Introduite par le ch. I de l’A du CE du 17 juin 2011 (Organe du conseil compétent en
+matière d’examen des requêtes visant à lever l’immunité), en vigueur depuis le
+5 déc. 2011 (RO 2011 4635; FF 2010 6719 6759).
+Nouvelle teneur selon le ch. I de la D du CE du 22 mars 2013 (Système de vote
+électronique), en vigueur depuis le 1er mars 2014 (RO 2014 251; FF 2012 8733).
+RS 101
+
+Conseil des États. R
 
 b.
 
@@ -740,6 +729,8 @@ si un député le demande.
 Art. 32
 
 Présence
+
+171.14
 
 1 Le président ouvre la séance. L’appel nominal a lieu sitôt après.
 2 Le député qui est empêché en informe le secrétaire du conseil, si possible avant la
@@ -784,9 +775,6 @@ Demande et attribution de parole
 la main.15
 3 La parole est donnée, dans l’ordre, aux:
 
-14
-15
-
 a.
 
 rapporteurs de la commission;
@@ -795,17 +783,7 @@ b.
 
 membres de la commission;
 
-RS 101
-Nouvelle teneur selon le ch. I de l’A du CE du 4 mai 2020 (Délibérations ayant lieu
-ailleurs que dans le Palais du Parlement), en vigueur depuis le 4 mai 2020 jusqu’à ce que
-le CE siège de nouveau au Palais du Parlement (RO 2020 1605; FF 2020 4209).
-
-11
-
-171.14
 c.
-
-Assemblée fédérale
 
 députés.
 
@@ -813,6 +791,19 @@ députés.
 5 La parole est donnée aux rapporteurs des commissions et aux représentants du
 
 Conseil fédéral dès qu’ils la demandent.
+
+15
+
+Nouvelle teneur selon le ch. I de l’A du CE du 4 mai 2020 (Délibérations ayant lieu
+ailleurs que dans le Palais du Parlement), en vigueur depuis le 4 mai 2020 jusqu’à ce que
+le CE siège de nouveau au Palais du Parlement (RO 2020 1605; FF 2020 4209).
+
+11
+
+171.14
+
+Assemblée fédérale
+
 6 Un député obtient la parole en dehors de l’ordre des inscriptions lorsqu’il souhaite
 
 déposer une motion d’ordre ou faire une déclaration personnelle.
@@ -854,12 +845,20 @@ champ.
 2 Lorsqu’une proposition de réexamen est déposée, le conseil se prononce sans
 
 discussion, après avoir donné à son auteur et, le cas échéant, à l’auteur d’une contreproposition, la possibilité de les développer brièvement.18
+3 Lorsque le conseil approuve une proposition de réexamen, il réexamine l’article ou
 
+le chapitre concerné. 19
+Art. 40
+
+Clôture de la discussion
+
+Le président déclare close la discussion lorsque la parole n’est plus demandée.
 16
 
 17
 
 18
+19
 
 12
 
@@ -870,20 +869,13 @@ Introduit par le ch. I de l’A du CE du 4 mai 2020 (Délibérations ayant lieu 
 dans le Palais du Parlement), en vigueur depuis le 4 mai 2020 jusqu’à ce que le CE siège
 de nouveau au Palais du Parlement (RO 2020 1605; FF 2020 4209).
 RO 2009 6919
+RO 2009 6919
 
 Conseil des États. R
 
-171.14
-
-3 Lorsque le conseil approuve une proposition de réexamen, il réexamine l’article ou
-
-le chapitre concerné. 19
-Art. 40
-
-Clôture de la discussion
-
-Le président déclare close la discussion lorsque la parole n’est plus demandée.
 Art. 41
+
+171.14
 
 Mise au net du texte
 
@@ -915,17 +907,38 @@ Art. 4421
 
 Mode de scrutin
 
-Le vote a lieu par assis et levé.
+1 Chaque député vote dans la salle où siège le conseil, sauf exception de sa place, au
 
-19
+moyen du système électronique.22
+2 Lorsque les délibérations ont lieu à huis clos ou que le système électronique tombe
+
+en panne, le vote a lieu à main levée ou par appel nominal.
+Art. 44a23
+
+Saisie et publication des données relatives aux votes
+
+1 Le système de vote électronique compte et enregistre les suffrages exprimés à
+
+chaque scrutin.
+2 Les suffrages des députés et le résultat du vote sont affichés sur des panneaux
+
+électroniques.
+3 Le président communique le résultat du vote.
+
 20
 21
+22
 
-RO 2009 6919
+23
+
 RS 101
-Nouvelle teneur selon le ch. I de l’A du CE du 4 mai 2020 (Délibérations ayant lieu
-ailleurs que dans le Palais du Parlement), en vigueur depuis le 4 mai 2020 jusqu’à ce que
-le CE siège de nouveau au Palais du Parlement (RO 2020 1605; FF 2020 4209).
+Nouvelle teneur selon le ch. I de la D du CE du 22 mars 2013 (Système de vote
+électronique), en vigueur depuis le 1er mars 2014 (RO 2014 251; FF 2012 8733).
+Nouvelle teneur selon le ch. II de l’A du CE du 2 juin 2020 (Délibérations ayant lieu
+ailleurs que dans le Palais du Parlement [II]), en vigueur depuis le 2 juin 2020
+(RO 2020 2119; FF 2020 4641).
+Introduit par le ch. ch. I de la D du CE du 22 mars 2013 (Système de vote électronique),
+en vigueur depuis le 1er mars 2014 (RO 2014 251; FF 2012 8733).
 
 13
 
@@ -933,15 +946,7 @@ le CE siège de nouveau au Palais du Parlement (RO 2020 1605; FF 2020 4209).
 
 Assemblée fédérale
 
-Art. 44a22
-Art. 45
-
-Détermination du résultat23
-
-1 Lorsque le résultat d’un vote est évident, il n’est pas nécessaire de procéder au
-
-dénombrement des voix.24
-2 Les voix et les abstentions sont toujours comptées:
+4 Le résultat du vote est publié sous la forme d’une liste nominative:
 
 a.
 
@@ -955,13 +960,98 @@ c.
 
 lorsqu’il s’agit d’un vote sur une disposition dont l’adoption requiert
 l’approbation de la majorité des députés, conformément à l’art. 159, al. 3, de
-la Constitution25.
+la Constitution24;
 
-Art. 4626
+d.
+
+lorsque dix députés au moins en font la demande.
+
+5 Pour chacun des députés, une des mentions suivantes figure sur la liste nominative:
+
+a.
+
+oui;
+
+b.
+
+non;
+
+c.
+
+abstention;
+
+d.
+
+n’a pas participé au vote;
+
+e.
+
+excusé.
+
+6 Le député qui, avant le début de la séance, a annoncé son absence pour une journée
+
+entière en raison d’un mandat qui lui a été confié par une délégation permanente au
+sens de l’art. 60 LParl ou pour cause de décès d’un parent proche, de maternité,
+d’accident ou de maladie est considéré comme excusé.25
+6bis Le député qui, avant le début de la séance, a annoncé son absence pour une
+partie de la journée en raison d’un mandat qui lui a été confié par un organe parlementaire est considéré comme excusé pour cette partie de la journée.26
+7 Le bureau peut autoriser, sur demande, l’exploitation scientifique des résultats des
+
+votes non publiés.
+Art. 45
+
+Vote à main levée27
+
+1 Lorsqu’un vote a lieu à main levée selon l’art. 44, al. 2, et que son résultat est
+
+évident, le comptage des voix est facultatif.28
+2 Les voix et les abstentions sont toujours comptées:
+
+24
+25
+
+26
+27
+28
+
+14
+
+a.
+
+lorsqu’il s’agit d’un vote sur l’ensemble;
+
+b.
+
+lorsqu’il s’agit d’un vote final;
+
+RS 101
+Nouvelle teneur selon le ch. I de la D du CE du 20 mars 2015 (Modification de la liste des
+motifs d’empêchement), en vigueur depuis le 1er juin 2015 (RO 2015 1295;
+FF 2015 2073).
+Introduit par le ch. I de la D du CE du 20 mars 2015 (Modification de la liste des motifs
+d’empêchement), en vigueur depuis le 1er juin 2015 (RO 2015 1295; FF 2015 2073).
+Nouvelle teneur selon le ch. I de la D du CE du 22 mars 2013 (Système de vote
+électronique), en vigueur depuis le 1er mars 2014 (RO 2014 251; FF 2012 8733).
+Nouvelle teneur selon le ch. I de la D du CE du 22 mars 2013 (Système de vote
+électronique), en vigueur depuis le 1er mars 2014 (RO 2014 251; FF 2012 8733)..
+
+Conseil des États. R
+
+c.
+
+171.14
+
+lorsqu’il s’agit d’un vote sur une disposition dont l’adoption requiert
+l’approbation de la majorité des députés, conformément à l’art. 159, al. 3, de
+la Constitution29.
+
+Art. 4630
 
 Vote par appel nominal
 
-1 Le vote a lieu à l’appel nominal si dix députés au moins le demandent.27
+1 Le vote a lieu par appel nominal selon l’art. 44, al. 2, si la demande en est faite au
+
+moyen d’une motion d’ordre approuvée par dix députés au moins.
 2 Lorsqu’un vote a lieu par appel nominal, le secrétaire du conseil procède à l’appel
 
 des députés par ordre alphabétique. Ces derniers répondent de leur place par «oui»,
@@ -970,41 +1060,9 @@ des députés par ordre alphabétique. Ces derniers répondent de leur place par
 4 Après chaque réponse, le secrétaire du conseil indique le total des voix que réunit
 
 la dernière opinion exprimée.
-5 ...28
+5 Le résultat du vote est publié sous la forme d’une liste nominative, sauf en cas de
 
-22
-
-23
-
-24
-
-25
-26
-27
-
-28
-
-14
-
-Introduit par le ch. ch. I de l’A du CE du 22 mars 2013 (Système de vote électronique)
-(RO 2014 251; FF 2012 8733). Abrogé par le ch. I de l’A du CE du 4 mai 2020 (Délibérations ayant lieu ailleurs que dans le Palais du Parlement), avec effet au 4 mai 2020 jusqu’à
-ce que le CE siège de nouveau au Palais du Parlement (RO 2020 1605; FF 2020 4209).
-Nouvelle teneur selon le ch. I de l’A du CE du 4 mai 2020 (Délibérations ayant lieu
-ailleurs que dans le Palais du Parlement), en vigueur depuis le 4 mai 2020 jusqu’à ce que
-le CE siège de nouveau au Palais du Parlement (RO 2020 1605; FF 2020 4209).
-Nouvelle teneur selon le ch. I de l’A du CE du 4 mai 2020 (Délibérations ayant lieu
-ailleurs que dans le Palais du Parlement), en vigueur depuis le 4 mai 2020 jusqu’à ce que
-le CE siège de nouveau au Palais du Parlement (RO 2020 1605; FF 2020 4209).
-RS 101
-Nouvelle teneur selon le ch. I de l’A du CE du 22 mars 2013 (Système de vote
-électronique), en vigueur depuis le 1er mars 2014 (RO 2014 251; FF 2012 8733).
-Nouvelle teneur selon le ch. I de l’A du CE du 4 mai 2020 (Délibérations ayant lieu
-ailleurs que dans le Palais du Parlement), en vigueur depuis le 4 mai 2020 jusqu’à ce que
-le CE siège de nouveau au Palais du Parlement (RO 2020 1605; FF 2020 4209).
-Abrogé par le ch. I de l’A du CE du 4 mai 2020 (Délibérations ayant lieu ailleurs que
-dans le Palais du Parlement), avec effet au 4 mai 2020 jusqu’à ce que le CE siège de nouveau au Palais du Parlement (RO 2020 1605; FF 2020 4209).
-
-Conseil des États. R
+délibération à huis clos.
 
 Chapitre 4
 
@@ -1013,8 +1071,6 @@ Droit de disposer des locaux
 Art. 47
 
 Accès à la salle du conseil et aux salles adjacentes
-
-171.14
 
 1 Pendant les sessions, l’accès à la salle du conseil et aux salles adjacentes est
 
@@ -1052,6 +1108,19 @@ crédités et les porteurs d’une carte d’accès au sens de l’art. 69, al. 
 3 Le public et les journalistes accrédités peuvent assister aux débats depuis les tribu-
 
 nes qui leur sont réservées.
+29
+30
+
+RS 101
+Nouvelle teneur selon le ch. I de l’A du CE du 22 mars 2013 (Système de vote
+électronique), en vigueur depuis le 1er mars 2014 (RO 2014 251; FF 2012 8733).
+
+15
+
+171.14
+
+Assemblée fédérale
+
 4 Lorsque les délibérations ont lieu à huis clos (art. 4, al. 2 et 3, LParl), l’accès à la
 
 salle du conseil et aux salles adjacentes est réservé aux personnes visées à al. 1, let. a
@@ -1076,12 +1145,6 @@ de manière inconvenante ou à troubler les débats.
 
 ment dans la salle du conseil ou dans les tribunes.
 
-15
-
-171.14
-
-Assemblée fédérale
-
 Chapitre 5
 
 Dispositions finales
@@ -1090,7 +1153,7 @@ Art. 49
 
 Abrogation du droit en vigueur
 
-Le règlement du Conseil des États du 24 septembre 198629 est abrogé.
+Le règlement du Conseil des États du 24 septembre 198631 est abrogé.
 Art. 50
 
 Entrée en vigueur
@@ -1098,7 +1161,7 @@ Entrée en vigueur
 Le présent règlement entre en vigueur le 1er décembre 2003 en même temps que la
 loi sur le Parlement.
 
-29
+31
 
 16
 
