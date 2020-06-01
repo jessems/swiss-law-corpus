@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/515"
 title: "Regolamento del Consiglio degli Stati del 20 giugno 2003 (RCS)"
 short: "RCS"
 lang: "it"
-version: "2020-05-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/515/20200504/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-515-20200504-it-pdf-a.pdf"
+version: "2020-06-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/515/20200602/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-515-20200602-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Regolamento del Consiglio degli Stati
 171.14
 
 (RCS)
-del 20 giugno 2003 (Stato 4 maggio 2020)
+del 20 giugno 2003 (Stato 2 giugno 2020)
 
 Il Consiglio degli Stati,
 visto l’articolo 36 della legge del 13 dicembre 20021 sul Parlamento (LParl);
@@ -681,32 +681,24 @@ Art. 30
 
 Processo verbale
 
-1 Per ogni seduta, il segretario della Camera redige un verbale nella lingua del presi-
+1 Nei casi di cui all’articolo 44 capoverso 2, il segretario della Camera redige un
 
-dente. Il verbale menziona:
+verbale nella lingua del presidente. Il verbale menziona:
 a.
 
-gli oggetti in deliberazione trattati o ritirati;
+gli oggetti in deliberazione trattati;
 
 b.
 
-i nomi degli oratori;
+le proposte;
 
 c.
 
-le proposte;
+il risultato di votazioni ed elezioni;
 
 d.
 
-il risultato di votazioni ed elezioni;
-
-e.
-
-i nomi dei deputati scusati;
-
-f.
-
-le comunicazioni del presidente.13
+i nomi dei deputati scusati.13
 
 2 Il verbale va sottoposto per approvazione al presidente.
 
@@ -715,27 +707,28 @@ Art. 31
 Numero legale
 
 Il presidente accerta se la Camera è in numero legale:
+a.
+
 12
 
 13
 
 10
 
+prima che si proceda ad elezioni, votazioni sul complesso o votazioni finali
+nonché a votazioni per cui è richiesto il consenso della maggioranza dei de-
+
 Introdotto dal n. I del D del CS del 17 giu. 2011 (Organo della Camera competente per
 la trattazione delle richieste di soppressione dell’immunità), in vigore dal 5 dic. 2011
 (RU 2011 4635; FF 2010 6497 6537).
-Nuovo testo giusta il n. I della D del CS del 4 mag. 2020 (Deliberazioni in una sede
-diversa dal Palazzo del Parlamento), in vigore dal 4 mag. 2020 sino a che il CS non tornerà a riunirsi nel Palazzo del Parlamento (RU 2020 1605; FF 2020 3911).
+Nuovo testo giusta il n. I del D del CS del 22 mar. 2013 (Sistema di voto elettronico), in
+vigore dal 1° mar. 2014 (RU 2014 251; FF 2012 8313).
 
 Consiglio degli Stati. R
 
 171.14
 
-a.
-
-prima che si proceda ad elezioni, votazioni sul complesso o votazioni finali
-nonché a votazioni per cui è richiesto il consenso della maggioranza dei deputati conformemente all’articolo 159 capoverso 3 della Costituzione federale14;
-
+putati conformemente all’articolo 159 capoverso 3 della Costituzione federale14;
 b.
 
 a richiesta di un deputato.
@@ -910,14 +903,32 @@ Art. 4419
 
 Espressione del voto
 
-La votazione avviene per alzata e seduta.
+1 Ogni deputato vota di norma dal proprio posto nell’aula della Camera mediante il
 
+sistema di voto elettronico.20
+2 In caso di deliberazione segreta o di difetto del sistema di voto elettronico, la
+votazione avviene per alzata di mano o per appello nominale.
+
+Art. 44a21
+
+Rilevamento e pubblicazione dei dati relativi alle votazioni
+
+1 Il sistema di voto elettronico conta e registra i voti emessi durante ogni votazione.
+2 I voti dei deputati e il risultato della votazione appaiono su tabelloni elettronici.
 18
 19
+20
+
+21
 
 RS 101
-Nuovo testo giusta il n. I della D del CS del 4 mag. 2020 (Deliberazioni in una sede
-diversa dal Palazzo del Parlamento), in vigore dal 4 mag. 2020 sino a che il CS non tornerà a riunirsi nel Palazzo del Parlamento (RU 2020 1605; FF 2020 3911).
+Nuovo testo giusta il n. I del D del CS del 22 mar. 2013 (Sistema di voto elettronico), in
+vigore dal 1° mar. 2014 (RU 2014 251; FF 2012 8313).
+Nuovo testo giusta il n. I del D del CS del 2 giu. 2020 (Deliberazioni in una sede diversa
+dal Palazzo del Parlamento [II]), in vigore dal 2 giu. 2020 sino a che il CS non tornerà a
+riunirsi nel Palazzo del Parlamento (RU 2020 2119; FF 2020 4279).
+Introdotto dal n. I del D del CS del 22 mar. 2013 (Sistema di voto elettronico), in vigore
+dal 1° mar. 2014 (RU 2014 251; FF 2012 8313).
 
 13
 
@@ -925,15 +936,8 @@ diversa dal Palazzo del Parlamento), in vigore dal 4 mag. 2020 sino a che il CS 
 
 Assemblea federale
 
-Art. 44a20
-Art. 45
-
-Accertamento del risultato21
-
-1 Si può rinunciare al conteggio dei voti qualora il risultato della votazione sia mani-
-
-festo.22
-2 I voti e le astensioni sono conteggiati in ogni caso:
+3 Il presidente comunica il risultato della votazione.
+4 Il risultato è pubblicato sotto forma di elenco nominativo:
 
 a.
 
@@ -945,14 +949,100 @@ nelle votazioni finali;
 
 c.
 
-nelle votazioni in cui è richiesto il consenso della maggioranza dei deputati
-conformemente all’articolo 159 capoverso 3 della Costituzione federale23.
+nelle votazioni su disposizioni per la cui accettazione è richiesto il consenso
+della maggioranza dei deputati conformemente all’articolo 159 capoverso 3
+della Costituzione federale22;
 
-Art. 4624
+d.
+
+a richiesta di almeno dieci deputati.
+
+5 Sull’elenco nominativo si menziona per ogni deputato se:
+
+a.
+
+ha votato «sì»;
+
+b.
+
+ha votato «no»;
+
+c.
+
+si è astenuto;
+
+d.
+
+non ha partecipato al voto; o
+
+e.
+
+è scusato.
+
+6 È considerato scusato il deputato che, al più tardi entro l’inizio della seduta, ha
+
+annunciato la sua assenza per l’intera giornata a causa di un mandato conferitogli da
+una delegazione permanente conformemente all’articolo 60 LParl, a causa di un
+decesso avvenuto nella stretta cerchia familiare o a causa di maternità, infortunio o
+malattia.23
+6bis Il deputato che, al più tardi entro l’inizio della seduta, ha annunciato la sua
+assenza per una parte della giornata a causa di un mandato conferitogli da un organo
+parlamentare è considerato scusato per quella parte della giornata.24
+7 L’Ufficio
+
+può autorizzare, su richiesta, un’analisi scientifica dei risultati della
+votazione non pubblicati.
+Art. 45
+
+Votazione per alzata di mano25
+
+1 Nelle votazioni per alzata di mano di cui all’articolo 44 capoverso 2 si può rinun-
+
+ciare al conteggio dei voti qualora il risultato della votazione sia manifesto.26
+2 I voti e le astensioni sono conteggiati in ogni caso:
+
+22
+23
+24
+25
+26
+
+14
+
+a.
+
+nelle votazioni sul complesso;
+
+b.
+
+nelle votazioni finali;
+
+RS 101
+Nuovo testo giusta il n. I del D del CS del 20 mar. 2015 (Modifica dell’elenco dei motivi
+di impedimento), in vigore dal 1° giu. 2015 (RU 2015 1295; FF 2015 1889).
+Introdotto dal n. I del D del CS del 20 mar. 2015 (Modifica dell’elenco dei motivi di
+impedimento), in vigore dal 1° giu. 2015 (RU 2015 1295; FF 2015 1889).
+Nuovo testo giusta il n. I del D del CS del 22 mar. 2013 (Sistema di voto elettronico), in
+vigore dal 1° mar. 2014 (RU 2014 251; FF 2012 8313).
+Nuovo testo giusta il n. I del D del CS del 22 mar. 2013 (Sistema di voto elettronico), in
+vigore dal 1° mar. 2014 (RU 2014 251; FF 2012 8313).
+
+Consiglio degli Stati. R
+
+c.
+
+171.14
+
+nelle votazioni in cui è richiesto il consenso della maggioranza dei deputati
+conformemente all’articolo 159 capoverso 3 della Costituzione federale27.
+
+Art. 4628
 
 Votazione per appello nominale
 
-1 La votazione si svolge per appello nominale a richiesta di almeno dieci deputati.25
+1 Nei casi di cui all’articolo 44 capoverso 2 la votazione si svolge per appello nomi-
+
+nale se la mozione d’ordine presentata a tal fine è accolta da almeno dieci deputati.
 2 Nelle votazioni per appello nominale il segretario della Camera chiama i deputati
 in ordine alfabetico. Questi rispondono dal loro banco con «sì» o «no» oppure con
 «astensione» al quesito posto dal presidente.
@@ -960,41 +1050,9 @@ in ordine alfabetico. Questi rispondono dal loro banco con «sì» o «no» oppu
 
 loro chiamata.
 4 Dopo ogni risposta, il segretario della Camera comunica il risultato intermedio.
-5 ...26
+5 Il risultato è pubblicato sotto forma di elenco nominativo; sono eccettuate le de-
 
-20
-
-21
-
-22
-
-23
-24
-25
-
-26
-
-14
-
-Introdotto dal n. I del D del CS del 22 mar. 2013 (Sistema di voto elettronico) (RU 2014
-251; FF 2012 8313). Abrogato dal n. I della D del CS del 4 mag. 2020 (Deliberazioni in
-una sede diversa dal Palazzo del Parlamento), con effetto dal 4 mag. 2020 sino a che il CS
-non tornerà a riunirsi nel Palazzo del Parlamento (RU 2020 1605; FF 2020 3911).
-Nuovo testo giusta il n. I della D del CS del 4 mag. 2020 (Deliberazioni in una sede
-diversa dal Palazzo del Parlamento), in vigore dal 4 mag. 2020 sino a che il CS non tornerà a riunirsi nel Palazzo del Parlamento (RU 2020 1605; FF 2020 3911).
-Nuovo testo giusta il n. I della D del CS del 4 mag. 2020 (Deliberazioni in una sede
-diversa dal Palazzo del Parlamento), in vigore dal 4 mag. 2020 sino a che il CS non tornerà a riunirsi nel Palazzo del Parlamento (RU 2020 1605; FF 2020 3911).
-RS 101
-Nuovo testo giusta il n. I del D del CS del 22 mar. 2013 (Sistema di voto elettronico), in
-vigore dal 1° mar. 2014 (RU 2014 251; FF 2012 8313).
-Nuovo testo giusta il n. I della D del CS del 4 mag. 2020 (Deliberazioni in una sede
-diversa dal Palazzo del Parlamento), in vigore dal 4 mag. 2020 sino a che il CS non tornerà a riunirsi nel Palazzo del Parlamento (RU 2020 1605; FF 2020 3911).
-Abrogato dal n. I della D del CS del 4 mag. 2020 (Deliberazioni in una sede diversa dal
-Palazzo del Parlamento), con effetto dal 4 mag. 2020 sino a che il CS non tornerà a riunirsi nel Palazzo del Parlamento (RU 2020 1605; FF 2020 3911).
-
-Consiglio degli Stati. R
-
-171.14
+liberazioni segrete.
 
 Capitolo 4: Polizia della Camera
 Art. 47
@@ -1037,8 +1095,20 @@ accreditati e le persone provviste di una tessera di libero accesso ai sensi del
 3 Per il pubblico è a disposizione un’apposita tribuna; per i giornalisti accreditati, la
 
 tribuna per la stampa.
-4 In caso di deliberazione segreta (art. 4 cpv. 2 e 3 LParl) hanno accesso all’aula e
+27
+28
 
+RS 101
+Nuovo testo giusta il n. I del D del CS del 22 mar. 2013 (Sistema di voto elettronico), in
+vigore dal 1° mar. 2014 (RU 2014 251; FF 2012 8313).
+
+15
+
+171.14
+
+Assemblea federale
+
+4 In caso di deliberazione segreta (art. 4 cpv. 2 e 3 LParl) hanno accesso all’aula e
 alle sale laterali soltanto le persone di cui al capoverso 1 lettere a–d. Le tribune
 vengono fatte sgombrare.
 5 Il presidente può prendere ulteriori disposizioni per regolare l’accesso all’aula, alle
@@ -1063,18 +1133,12 @@ richiamo, a comportarsi in modo indecoroso o a turbare l’ordine.
 
 presidente sospende la seduta.
 
-15
-
-171.14
-
-Assemblea federale
-
 Capitolo 5: Disposizioni finali
 Art. 49
 
 Diritto previgente: abrogazione
 
-Il regolamento del Consiglio degli Stati del 24 settembre 198627 è abrogato.
+Il regolamento del Consiglio degli Stati del 24 settembre 198629 è abrogato.
 Art. 50
 
 Entrata in vigore
@@ -1082,7 +1146,7 @@ Entrata in vigore
 Il presente regolamento entra in vigore il 1° dicembre 2003, simultaneamente alla
 legge sul Parlamento.
 
-27
+29
 
 16
 

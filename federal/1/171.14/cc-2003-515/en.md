@@ -4,8 +4,8 @@ sr: "171.14"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/515"
 title: "Geschäftsreglement des Ständerates vom 20. Juni 2003 (GRS)"
 lang: "en"
-version: "2020-05-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/515/20200504/en/pdf-a/fedlex-data-admin-ch-eli-cc-2003-515-20200504-en-pdf-a.pdf"
+version: "2020-06-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/515/20200602/en/pdf-a/fedlex-data-admin-ch-eli-cc-2003-515-20200602-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ provided for information purposes only and has no legal force.
 
 Standing Orders of the Council of States
 (SO-CS)
-of 20 June 2003 (Status as of 1 June 2015)
+of 20 June 2003 (Status as of 2 June 2020)
 
 The Council of States,
 on the basis of Article 36 of the Parliament Act of 13 December 20021 (ParlA),
@@ -23,7 +23,7 @@ and having considered the report of the Political Institutions Committee of the
 Council of States of 31 March 20032,
 decrees:
 
-Chapter 1:
+Chapter 1
 
 Accession to the Council
 
@@ -45,6 +45,7 @@ the oath or make the solemn promise. Council members who have been directly reel
 3 The President shall request the Secretary-General to read out the solemn promise
 
 or oath.
+
 4 Persons swearing the oath raise shall three fingers of their right hand and say the
 
 words “I swear”; persons making the solemn promise say the words “I solemnly
@@ -62,8 +63,8 @@ BBl 2003 3508
 
 Federal Assembly
 
-Chapter 2:
-Section 1:
+Chapter 2
+Section 1
 
 Organs
 Election of the Presiding College and of the Bureau
@@ -80,7 +81,7 @@ accordance with Article 5 paragraph 1 letter d.
 the Council shall elect a substitute member for the remaining period; if the post of
 President becomes vacant, the Council shall hold a substitute election if the President leaves office before the start of the summer session.
 
-Section 2:
+Section 2
 
 President and Presiding College
 
@@ -108,6 +109,7 @@ represent the Council in its external dealings.
 2 If the President is unable to chair the meeting, or wishes by way of exception to
 
 participate in a debate, he or she shall be replaced provisionally by the First VicePresident, or if need be by the Second Vice-President.
+
 3 If neither Vice-President is able to chair the meeting, the presidency shall be as-
 
 sumed by the following persons:
@@ -138,7 +140,7 @@ law.
 
 Standing Orders of the Council of States
 
-Section 3:
+Section 3
 
 The Bureau
 
@@ -219,7 +221,7 @@ and, if necessary, requests the Council to confirm the existence of any incompat
 
 j.
 
-handles all other issues of organisation and procedure in the Council;
+handles all other issues of organisation and procedure in the Council.
 
 2 The Bureau shall consult the presidents of the committees before taking decisions
 
@@ -233,7 +235,7 @@ on matters concerning paragraph 1 letters b, c, and f.
 
 Federal Assembly
 
-Section 4:
+Section 4
 
 Committees and Delegations
 
@@ -281,7 +283,7 @@ Economic Affairs and Taxation Committee (EATC);
 
 10. Political Institutions Committee (PIC);
 11. Legal Affairs Committee (LAC);
-12. ...3
+12.3 ...
 2 The standing committees have 13 members.4
 
 Art. 8
@@ -310,10 +312,10 @@ examination of the Federal Council’s report on the legislature plan.
 
 4
 
-Repealed by No I of the Decree of 20 March 2008 (AS 2008 1215;
-BBl 2008 1861 1863).
-Amended by No I of the Decree of 20 March 2008 (AS 2008 1215;
-BBl 2008 1861 1863).
+Repealed by No I of the Decree of 20 March 2008, with effect from 1 April 2008
+(AS 2008 1215; BBl 2008 1861 1863).
+Amended by No I of the Decree of 20 March 2008, in force since 1 April 2008
+(AS 2008 1215; BBl 2008 1861 1863).
 
 Standing Orders of the Council of States
 
@@ -326,6 +328,7 @@ Sub-committees
 1 Every committee may, with the approval of the Bureau, establish its own sub-
 
 committees.
+
 2 The committee shall issue the sub-committee with an assignment that specifies its
 
 task and sets a deadline for the submission of its reports.
@@ -335,10 +338,22 @@ Tasks of the President
 
 1 The President of the committee:
 
-a. plans the work of the committee;
-b. sets the agenda, subject to contrary decisions by the committee;
-c. chairs the meetings of the committee;
-d. represents the committee in its external dealings.
+a.
+
+plans the work of the committee;
+
+b.
+
+sets the agenda, subject to contrary decisions by the committee;
+
+c.
+
+chairs the meetings of the committee;
+
+d.
+
+represents the committee in its external dealings.
+
 2 If the President is unable to act, Article 4 paragraph 2 and 3 applies mutatis mutan-
 
 dis.
@@ -356,9 +371,11 @@ of the new legislative period. Re-election is possible.
 2 The term of office of presidents and vice-presidents of the standing committees is
 
 two years. Immediate re-election to the same office is not possible.
+
 3 The term of office of the members of a special committee corresponds to the
 
 duration of the committee’s activity.
+
 4 If a seat on the committee becomes vacant, the person elected to fill the seat on the
 
 committee serves out the remainder of the term of office.
@@ -369,9 +386,11 @@ Substitution
 1 A committee member may be substituted for a single meeting or individual meet-
 
 ing days.
+
 2 If a committee member leaves the Council, the parliamentary group shall nominate
 
 a replacement, as long as the Bureau has not assigned another member to the position.
+
 3 The
 
 committee secretariat shall be notified of the replacement member under
@@ -417,8 +436,8 @@ report to the Council and to present the proposals of the committee.
 
 no other official explanatory document exists.
 
-Chapter 3: Procedure
-Section 1:
+Chapter 3 Procedure
+Section 1
 Preliminary Examination, Allocation and Examination of Items of
 Business
 Art. 17
@@ -452,9 +471,6 @@ other items of business stipulated by law or by these Standing Orders.
 
 with regard to the feasibility of implementation of legislation enacted by the Federal
 Assembly.
-3 A procedural request may be subjected to preliminary examination if the responsi-
-
-ble committee or the Council so decides.
 
 6
 
@@ -462,7 +478,10 @@ Standing Orders of the Council of States
 
 171.14
 
-4 …5
+3 A procedural request may be subjected to preliminary examination if the responsi-
+
+ble committee or the Council so decides.
+4 ...5
 
 Art. 18
 
@@ -471,6 +490,7 @@ Allocation
 1 New items of business are generally allocated to a committee for preliminary
 
 examination as soon as possible.
+
 2 A Federal Council report may be allocated directly to the responsible committee.
 
 The committee may request the Bureau to include the report in the session programme.
@@ -497,30 +517,42 @@ examination
 responsible for the preliminary examination of a legislative bill put forward by the
 Federal Council must be sent to members of the Council at least fourteen days
 before they are due to come before the Council; this rule does not apply to legislative bills examined by both chambers in the same session (Art. 85 ParlA).
+
 2 If the documents are not submitted in time, the Bureau shall consider removing the
 
 item of business from the session programme.
+Art. 20a6
 
-Section 2: Business and Procedure
-a. Parliamentary Initiatives and Procedural Requests
-Art. 21
+Council documents
 
-Submission
-
-A member of the Council may submit a parliamentary initiative or a procedural
-request in writing during the Council sitting.
+1 Council documents are normally provided in electronic form.
+2 During the Council sitting, no documents are distributed apart from ballot papers.
 
 5
 
+6
+
 Repealed by No I of the Decree of 17 June 2011 (Council body responsible for application to lift immunity), with effect from 5 Dec. 2011 (AS 2011 4635; BBl 2010 7345
 7385).
+Inserted by No I of the CS Decree of 4 May 2020 (Sessions outside the Parliament Building), in force from 4 May 2020 until the CS sits in the Parliament Building again
+(AS 2020 1605; BBl 2020 4315).
 
 7
 
 171.14
-Art. 22
 
 Federal Assembly
+
+Section 2
+Business and Procedure
+a. Parliamentary Initiatives and Procedural Requests
+Art. 217
+
+Submission
+
+A member of the Council may submit a parliamentary initiative or a procedural
+request by email to the Central Secretariat during the session.
+Art. 22
 
 Statement of reasons
 
@@ -529,7 +561,7 @@ Statement of reasons
 contain a statement of reasons.
 2 The Council member must add a statement of reasons to a parliamentary initiative.
 
-motion or a postulate.6
+motion or a postulate.8
 Art. 23
 
 Answering of procedural requests
@@ -558,6 +590,31 @@ Co-signatories
 1 A parliamentary initiative or procedural request may be signed by more than one
 
 council member. The member signing first is considered the author.
+1bis Any member who co-signs a parliamentary initiative or a procedural request
+
+shall notify the Central Secretariat of this by email. This may be done at any time
+before the end of the day of the sitting following the day of submission.9
+7
+
+8
+
+9
+
+8
+
+Amended by No I of the CS Decree of 4 May 2020 (Sessions outside the Parliament
+Building), in force from 4 May 2020 until the CS sits in the Parliament Building again
+(AS 2020 1605; BBl 2020 4315).
+Amended by No I of the Decree of 21 June 2013 (Improvements in the Organisation and
+Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3695; BBl 2011 6793
+6829).
+Inserted by No I of the CS Decree of 4 May 2020 (Sessions outside the Parliament Building), in force from 4 May 2020 until the CS sits in the Parliament Building again (AS
+2020 1605; BBl 2020 4315).
+
+Standing Orders of the Council of States
+
+171.14
+
 2 The author may withdraw the initiative or request without approval of the co-
 
 signatories.
@@ -567,33 +624,12 @@ Urgent treatment
 
 1 An interpellation or a question may be declared urgent.
 2 The Bureau is responsible for the declaration of urgency.
-3 An urgent interpellation or an urgent question must be submitted at the latest by
+3 An urgent question must be submitted at the latest one week before the close of the
 
-the beginning of the third sitting of a three-week session. It shall be answered by the
-Federal Council in the same session.
-4 An urgent question must be submitted at the latest one week before the close of the
-
-session, and in one-week sessions on the first day. It shall be answered by the Federal Council in writing within three weeks.7
-6
-
-7
-
-8
-
-Amended by No I of the Decree of 21 June 2013 (Improvements in the Organisation and
-Procedures of Parliament)), in force since 25 Nov. 2013 (AS 2013 3695; BBl 2011 6793
-6829).
-Amended by No I of the Decree of 21 June 2013 (Improvements in the Organisation and
-Procedures of Parliament)), in force since 25 Nov. 2013 (AS 2013 3695; BBl 2011 6793
-6829).
-
-Standing Orders of the Council of States
-
-171.14
-
+session, and in one-week sessions on the first day. It shall be answered by the Federal Council in writing within three weeks.10
 4 The Bureau may with the consent of its author convert an urgent interpellation into
 
-an urgent question.8
+an urgent question.11
 
 b. Statements
 Art. 27
@@ -620,13 +656,30 @@ on foreign or domestic policy matters.
 
 statement.
 
+10
+
+11
+
+Amended by No I of the Decree of 21 June 2013 (Improvements in the Organisation and
+Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3695; BBl 2011 6793
+6829).
+Amended by No I of the Decree of 21 June 2013 (Improvements in the Organisation and
+Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3695; BBl 2011 6793
+6829).
+
+9
+
+171.14
+
+Federal Assembly
+
 c. Lifting Immunity
-Art. 28a9
+Art. 28a12
 The Legal Affairs Committee is responsible for dealing with requests to lift the
 immunity of a Council member, a member of the Federal Council, the Federal
 Chancellor or federal judges, or similar requests.
 
-Section 3:
+Section 3
 
 Organisation of Council Sittings
 
@@ -645,22 +698,6 @@ b.
 for other sittings: at the end of the preceding sitting.
 
 2 The agenda lists all items of business.
-8
-
-9
-
-Amended by No I of the Decree of 21 June 2013 (Improvements in the Organisation and
-Procedures of Parliament)), in force since 25 Nov. 2013 (AS 2013 3695; BBl 2011 6793
-6829).
-Inserted by No I of the Decree of 17 June 2011 (Council body responsible for application
-to lift immunity), in force since 5 Dec. 2011 (AS 2011 4635; BBl 2010 7345 7385).
-
-9
-
-171.14
-
-Federal Assembly
-
 3 The President may exceptionally add items to the agenda during the sitting, in
 
 particular in order to deal with differences and deferred matters for consideration.
@@ -668,9 +705,9 @@ Art. 30
 
 Minutes
 
-1 The Clerk to the Council shall take the minutes of each sitting in the language of
+1 In the cases under Article 44 paragraph 2, the Clerk to the Council shall take the
 
-the President. The minutes shall state:
+minutes in the language of the President. The minutes shall state:
 a.
 
 the matters that have been discussed;
@@ -685,7 +722,7 @@ the result of the votes and elections;
 
 d.
 
-the members of the Council who have been excused.10
+the members of the Council who have been excused.13
 
 2 The President shall approve the minutes.
 
@@ -694,17 +731,34 @@ Art. 31
 Quorum
 
 The President shall verify whether the Council is quorate:
+
+12
+13
+14
+
+10
+
 a.
 
 before elections, votes on entire bills and final votes as well as votes on provisions that require the approval of a majority of the members of the Council
-in accordance with Article 159 paragraph 3 of the Federal Constitution11 in
+in accordance with Article 159 paragraph 3 of the Federal Constitution14 in
 order to be accepted;
 
 b.
 
 at the request of a member of the Council.
 
+Inserted by No I of the Decree of 17 June 2011 (Council body responsible for application
+to lift immunity), in force since 5 Dec. 2011 (AS 2011 4635; BBl 2010 7345 7385).
+Amended by No I of the Decree of 22 March 2013 (Electronic Voting Equipment), in
+force since 1 March 2014 (AS 2014 251; BBl 2012 9463).
+SR 101
+
+Standing Orders of the Council of States
+
 Art. 32
+
+171.14
 
 Attendance
 
@@ -736,24 +790,11 @@ by their conduct disrupt Council proceedings.
 the call to order is disregarded, the President may order that disciplinary
 measures be taken in accordance with Article 13 paragraph 1 ParlA.
 
-10
-11
-
-10
-
-Amended by No I of the Decree of 22 March 2013 (Electronic Voting Equipment), in
-force since 1 March 2014 (AS 2014 251; BBl 2012 9463).
-SR 101
-
-Standing Orders of the Council of States
-
-171.14
-
 3 The Council shall decide without discussion on objections made by the person
 
 concerned.
 
-Section 4:
+Section 4
 
 Council Debates
 
@@ -762,7 +803,9 @@ Art. 35
 Requesting and granting the right to speak
 
 1 In the Council, no one may speak unless granted the right to do so by the President.
-2 Anyone who wishes to speak must submit a request to do so to the President.
+2 Anyone who wishes to speak must indicate to the President that they wish to do so
+
+by raising their hand.15
 3 The President shall normally grant the right to speak in the following order:
 
 a.
@@ -786,7 +829,19 @@ allowed to speak when they request to do so.
 6 Members of the Council shall be granted the right to speak out of turn if they wish
 
 to make a point of order or personal statement.
+
+15
+
+Amended by No I of the CS Decree of 4 May 2020 (Sessions outside the Parliament
+Building), in force from 4 May 2020 until the CS sits in the Parliament Building again
+(AS 2020 1605; BBl 2020 4315).
+
+11
+
+171.14
 Art. 36
+
+Federal Assembly
 
 Personal statement
 
@@ -806,22 +861,18 @@ Art. 38
 
 Proposals
 
-1 A proposed amendment must be submitted to the President in writing and normally
+1 A proposed amendment must be submitted to the President by sending an email to
 
-before the debate on the item of business concerned.
+the Council Secretariat before the debate on the item of business concerned.16
+1bis The President may set a time limit for submitting proposed amendments.17
 2 He or she shall examine the proposed amendments on their filing to confirm that
 
 they fulfil the formal requirements.
+
 3 A proposed amendment shall be subject to a preliminary examination by the com-
 
 mittee responsible if the Council so decides.
-
-11
-
-171.14
 Art. 39
-
-Federal Assembly
 
 Points of order
 
@@ -844,9 +895,25 @@ Second reading
 1 An item of business that has been substantially amended due to proposals from the
 
 floor of the Council shall be returned for editorial revision to the committee responsible for the preliminary examination, if the Council so decides.
+16
+
+17
+
+12
+
+Amended by No I of the CS Decree of 4 May 2020 (Sessions outside the Parliament
+Building), in force from 4 May 2020 until the CS sits in the Parliament Building again
+(AS 2020 1605; BBl 2020 4315).
+Inserted by No I of the CS Decree of 4 May 2020 (Sessions outside the Parliament Building), in force from 4 May 2020 until the CS sits in the Parliament Building again (AS
+2020 1605; BBl 2020 4315).
+
+Standing Orders of the Council of States
+
+171.14
+
 2 The revised text shall be submitted to the Council for approval as a whole.
 
-Section 5:
+Section 5
 
 Voting
 
@@ -864,33 +931,19 @@ Abstention and statement of reasons for the vote
 1 No member of the Council is obliged to vote.
 2 Prior to votes on entire bills and final votes on legislative bills, as well as votes in
 
-which the approval of a majority of members of the Council is required under Article 159 paragraph 3 of the Federal Constitution12, each member of the Council shall
+which the approval of a majority of members of the Council is required under Article 159 paragraph 3 of the Federal Constitution18, each member of the Council shall
 be entitled to state briefly the reasons for his or her vote or abstention.
-Art. 4413
+Art. 4419
 
 Voting
 
 1 Each member of the Council votes from his or her desk using the electronic voting
 
-system.
+system.20
 2 If sittings are held in camera or if the electronic voting equipment is defective,
 
 voting is by show of hands or roll call.
-
-12
-13
-
-12
-
-SR 101
-Amended by No I of the Decree of 22 March 2013 (Electronic Voting Equipment), in
-force since 1 March 2014 (AS 2014 251; BBl 2012 9463).
-
-Standing Orders of the Council of States
-
-Art. 44a14
-
-171.14
+Art. 44a21
 
 Recordings and publishing voting data
 
@@ -898,8 +951,15 @@ Recordings and publishing voting data
 2 The way in which the members of the Council vote and the result are shown on
 
 electronic display panels.
+
 3 The President announces the result.
 4 The result is published in the form of a list of names:
+
+18
+19
+20
+
+21
 
 a.
 
@@ -909,11 +969,26 @@ b.
 
 in the case of final votes;
 
+SR 101
+Amended by No I of the Decree of 22 March 2013 (Electronic Voting Equipment), in
+force since 1 March 2014 (AS 2014 251; BBl 2012 9463).
+Amended by No II of the CS Decree of 2 June 2020 (Sessions outside the Parliament
+Building II), in force from 2 June 2020 until the CS sits in the Parliament Building again
+(AS 2020 2119; BBl 2020 4769).
+Inserted by No I of the Decree of 22 March 2013 (Electronic Voting Equipment), in force
+since 1 March 2014 (AS 2014 251; BBl 2012 9463).
+
+13
+
+171.14
+
+Federal Assembly
+
 c.
 
 in the case of votes on provisions that require the approval of a majority of
 the members of the Council in accordance with Article 159 paragraph 3 of
-the Federal Constitution 15 in order to be accepted
+the Federal Constitution 22 in order to be accepted;
 
 d.
 
@@ -945,45 +1020,33 @@ is excused.
 
 an entire day's sitting at the latest by the start of the sitting due to an assignment
 from a permanent delegation in accordance with Article 60 ParlA or due to close
-family bereavement, maternity, accident or illness.16
+family bereavement, maternity, accident or illness.23
 6bis A person is regarded as partially excused if he or she gives notice of being
 unable to attend part of a day's sitting at the latest by the start of the sitting due to an
-assignment from a parliamentary body.17
+assignment from a parliamentary body.24
 7 The office may on request authorise a scientific evaluation of unpublished voting
 
 results.
 Art. 45
 
-Voting by a show of hands18
+Voting by a show of hands25
 
 1 When voting by a show of hands in accordance with Article 44 paragraph 2, the
 
-votes need not be counted if the result of the vote is obvious.19
-14
-15
-16
-17
-18
-
-Inserted by No I of the Decree of 22 March 2013 (Electronic Voting Equipment), in force
-since 1 March 2014 (AS 2014 251; BBl 2012 9463).
-SR 101
-Amended by No I of the Decree of 20 March 2015 (Amendment of the Grounds for being
-excused), in force since 1 June 2015 (AS 2015 1295; BBl 2015 2239).
-Inserted by No I of the Decree of 20 March 2015 (Amendment of the Grounds for being
-excused), in force since 1 June 2015 (AS 2015 1295; BBl 2015 2239).
-Amended by No I of the Decree of 22 March 2013 (Electronic Voting Equipment), in
-force since 1 March 2014 (AS 2014 251; BBl 2012 9463).
-
-13
-
-171.14
-
-Federal Assembly
-
+votes need not be counted if the result of the vote is obvious.26
 2 The number of votes cast and the number of abstentions must be counted in every
 
 case in the case of:
+
+22
+23
+24
+25
+26
+27
+
+14
+
 a.
 
 votes on entire bills;
@@ -995,20 +1058,37 @@ final votes;
 c.
 
 votes that require the approval of a majority of the members of the Council
-in accordance with Article 159 paragraph 3 of the Federal Constitution 20 in
+in accordance with Article 159 paragraph 3 of the Federal Constitution27 in
 order to be accepted.
 
-Art. 4621
+SR 101
+Amended by No I of the Decree of 20 March 2015 (Amendment of the Grounds for being
+excused), in force since 1 June 2015 (AS 2015 1295; BBl 2015 2239).
+Inserted by No I of the Decree of 20 March 2015 (Amendment of the Grounds for being
+excused), in force since 1 June 2015 (AS 2015 1295; BBl 2015 2239).
+Amended by No I of the Decree of 22 March 2013 (Electronic Voting Equipment), in
+force since 1 March 2014 (AS 2014 251; BBl 2012 9463).
+Amended by No I of the Decree of 22 March 2013 (Electronic Voting Equipment), in
+force since 1 March 2014 (AS 2014 251; BBl 2012 9463).
+SR 101
+
+Standing Orders of the Council of States
+
+Art. 4628
+
+171.14
 
 Roll call voting
 
 1 Voting takes place in the cases under Article 44 paragraph 2 by calling the roll if
 
 this is requested by at least 10 members of the Council.
+
 2 In a vote by calling the roll, the members of the Council respond from their seats in
 
 alphabetical order of their names to question put to the vote by the President with a
-"Yes", "No" or "Abstain".
+«Yes», «No» or «Abstain».
+
 3 The only vote that counts is that cast immediately after the member's name is read
 
 out.
@@ -1017,7 +1097,7 @@ out.
 
 sittings held in camera.
 
-Chapter 4:
+Chapter 4
 
 House Rules
 
@@ -1028,13 +1108,6 @@ Access to the chamber and its antechambers
 1 The following persons are allowed access to the Chamber and its anterooms (the
 
 Lobby and Antechamber) during the sessions:
-
-19
-20
-21
-
-14
-
 a.
 
 members of the Federal Assembly;
@@ -1060,15 +1133,6 @@ or members of the Federal Supreme Court, as their duties require;
 f.
 
 photographers and camera crew bearing a pass issued by Parliamentary Services.
-Amended by No I of the Decree of 22 March 2013 (Electronic Voting Equipment), in
-force since 1 March 2014 (AS 2014 251; BBl 2012 9463).
-SR 101
-Amended by No I of the Decree of 22 March 2013 (Electronic Voting Equipment), in
-force since 1 March 2014 (AS 2014 251; BBl 2012 9463).
-
-Standing Orders of the Council of States
-
-171.14
 
 2 During sessions, accredited journalists and the persons holding an entry pass in
 
@@ -1083,6 +1147,18 @@ specified in paragraph 1 letters a–d have access to the Chamber and to its ant
 
 chambers and the galleries; in particular he or she may impose time limits on the
 right to visit the gallery when there are large numbers of visitors.
+
+28
+
+Amended by No I of the Decree of 22 March 2013 (Electronic Voting Equipment), in
+force since 1 March 2014 (AS 2014 251; BBl 2012 9463).
+
+15
+
+171.14
+
+Federal Assembly
+
 6 The President may issue regulations on the use of the rooms while the Council is
 
 not in session.
@@ -1102,7 +1178,7 @@ been warned, they continue to behave inappropriately or to cause a disturbance.
 
 galleries cannot be restored immediately.
 
-Chapter 5:
+Chapter 5
 
 Final Provisions
 
@@ -1110,22 +1186,16 @@ Art. 49
 
 Repeal of current legislation
 
-The Standing Orders of the Council of States of 24 September 198622 are repealed.
+The Standing Orders of the Council of States of 24 September 198629 are repealed.
 Art. 50
 
 Commencement
 
 These Standing Orders come into force together with the Parliament Act on 1 December 2003.
 
-22
-
-[AS 1987 2, 1991 2340, 1994 2151, 1995 4360, 1997 1475, 1998 785, 1999 2614,
-2000 1 and 241]
-
-15
-
-171.14
+29
 
 16
 
-Federal Assembly
+[AS 1987 2, 1991 2340, 1994 2151, 1995 4360, 1997 1475, 1998 785, 1999 2614,
+2000 1 and 241]
