@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "101.2"
 title: "Verordnung über Sofortmassnahmen zur Bewältigung der Coronavirus-Krise"
 lang: "fr"
-version: "2020-04-01"
-source: "https://www.lexfind.ch/tolv/185880/fr"
+version: "2020-06-03"
+source: "https://www.lexfind.ch/tolv/188658/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32335"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur les mesures urgentes destinées à maîtriser la crise du coronavirus *
 (OCCV)
-du 20.03.2020 (état au 01.04.2020)
+du 20.03.2020 (état au 03.06.2020)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 91, alinéa 1 de la Constitution cantonale (ConstC) 1),
@@ -144,7 +144,9 @@ Suspension de l’amortissement de prêts
 1
 La Promotion économique peut suspendre, sur demande, entièrement ou partiellement, les paiements d’amortissements de prêts de la Nouvelle politique régionale exigibles en 2020.
 Art. 8a *
-Sursis au paiement de la taxe d'hébergement
+
+Sursis au paiement de la taxe d'hébergement et remise de cette
+dernière. *
 1
 Il est sursis à la perception de toutes les taxes d'hébergement dues en vertu
 de la loi du 20 juin 2005 sur le développement du tourisme (LDT) 2) jusqu'au 31
@@ -159,6 +161,11 @@ RSB 935.211
 
 4
 
+1a
+
+Une remise des taxes d'hébergement dues pour les nuitées enregistrées
+entre le 1er avril et le 31 décembre 2020 est octroyée pour autant que ces taxes
+ne soient pas payées sous forme forfaitaire. *
 2
 
 L'obligation faite aux logeurs et logeuses d'annoncer les nuitées en vertu de
@@ -200,10 +207,6 @@ Instruments de promotion économique
 1
 La Promotion économique peut mettre en place des instruments de promotion
 économique supplémentaires, notamment pour soutenir les activités d’innovation des entreprises ou en assurer la continuité.
-2
-
-Elle tient compte du principe de subsidiarité, notamment par rapport aux instruments de promotion économique de la Confédération, dans la mise en place
-de ces nouveaux instruments.
 
 2)
 3)
@@ -215,6 +218,10 @@ RSB 910.111
 
 101.2
 
+2
+
+Elle tient compte du principe de subsidiarité, notamment par rapport aux instruments de promotion économique de la Confédération, dans la mise en place
+de ces nouveaux instruments.
 3
 
 Elle peut compenser l’arrêt de contributions versées par des tiers à des organisations partenaires, notamment BE! Tourismus AG et les destinations, qui
@@ -256,30 +263,20 @@ Les compétences en matière d’autorisation de dépenses pour l’octroi de pr
 aux institutions fournissant des prestations de santé selon les articles 3 et 4
 sont déléguées aux services compétents de la Direction de la santé, des affaires sociales et de l’intégration. *
 
+101.2
+
+6
+
 7 Organisation
 Art. 14
 1
 Le Conseil-exécutif peut arrêter une décision en conférence téléphonique, en
 visioconférence ou par voie de circulation.
 
-101.2
-
-6
-
-7a Heures d'ouverture des points de vente de restauration à
-l'emporter et des points de collecte des restaurants *
+7a … *
 Art. 14a *
-1
-Les points de vente de restauration à l'emporter au sens de l'article 9, alinéa
-3 de la loi du 4 novembre 1992 sur le commerce et l'industrie (LCI) 1) peuvent
-ouvrir tous les jours de 05h00 à 21h00.
-2
 
-Les mêmes heures d'ouverture s'appliquent aux points de collecte de restauration à l'emporter proposés par les restaurants.
-3
-
-Les services de livraison à domicile appliquent les heures d'ouverture prévues
-par la LCI.
+…
 
 8 Dispositions finales
 Art. 15
@@ -291,9 +288,9 @@ b
 
 les articles 1 à 8 et 12 à 15: le 21 mars 2020,
 les articles 9 à 11: à une date ultérieure qui sera fixée par arrêté du
-Conseil-exécutif.2)
+Conseil-exécutif.1)
 2
-La validité de la présente ordonnance est limitée au 31 juillet 2020.
+La validité de la présente ordonnance est limitée au 20 mars 2021. *
 3
 
 La présente ordonnance est soumise à l'approbation du Grand Conseil.
@@ -301,19 +298,17 @@ La présente ordonnance est soumise à l'approbation du Grand Conseil.
 4
 
 Elle est publiée en application des articles 7 et 8 de la loi du 18 janvier 1993
-sur les publications officielles (LPO)3) (publication extraordinaire).
+sur les publications officielles (LPO)2) (publication extraordinaire).
 
 Berne, le 20 mars 2020
 
 1)
 2)
-3)
 
 Au nom du Conseil-exécutif,
 le président: Ammann
 le chancelier: Auer
 
-RSB 930.1
 Entrés en vigueur le 26.03.2020 (ROB 20-025; ACE n° 336 du 26.03.2020)
 RSB 103.1
 
@@ -375,8 +370,18 @@ Entrée en vigueur
 01.04.2020
 
 15.04.2020
+27.05.2020
+27.05.2020
+03.06.2020
+03.06.2020
+03.06.2020
 
 01.04.2020
+27.05.2020
+27.05.2020
+03.06.2020
+03.06.2020
+03.06.2020
 
 Elément
 
@@ -407,6 +412,11 @@ Titre 7a
 Art. 14a
 Titre de l'acte législatif
 Art. 8c
+Art. 8a
+Art. 8a al. 1a
+Titre 7a
+Art. 14a
+Art. 15 al. 2
 
 première version
 modifié
@@ -459,8 +469,18 @@ modifié
 20-030
 
 introduit
+titre modifié
+introduit
+abrogé
+abrogé
+modifié
 
 20-030
+20-057
+20-057
+20-058
+20-058
+20-058
 
 101.2
 
@@ -500,11 +520,16 @@ Art. 5 al. 1
 Art. 5 al. 1
 Art. 5 al. 3
 Art. 8a
+Art. 8a
+Art. 8a al. 1a
 Art. 8b
 Art. 8c
 Art. 13 al. 2
 Titre 7a
+Titre 7a
 Art. 14a
+Art. 14a
+Art. 15 al. 2
 
 première version
 modifié
@@ -542,11 +567,16 @@ modifié
 08.04.2020
 01.04.2020
 01.04.2020
+27.05.2020
+27.05.2020
 01.04.2020
 15.04.2020
 01.04.2020
 08.04.2020
+03.06.2020
 08.04.2020
+03.06.2020
+03.06.2020
 
 01.04.2020
 01.04.2020
@@ -562,11 +592,16 @@ modifié
 01.04.2020
 01.04.2020
 01.04.2020
+27.05.2020
+27.05.2020
 01.04.2020
 01.04.2020
 01.04.2020
 01.04.2020
+03.06.2020
 01.04.2020
+03.06.2020
+03.06.2020
 
 introduit
 introduit
@@ -582,11 +617,16 @@ modifié
 modifié
 introduit
 introduit
+titre modifié
 introduit
 introduit
 introduit
 introduit
 introduit
+abrogé
+introduit
+abrogé
+modifié
 
 20-027
 20-027
@@ -602,8 +642,13 @@ introduit
 20-029
 20-027
 20-027
+20-057
+20-057
 20-027
 20-030
 20-027
 20-029
+20-058
 20-029
+20-058
+20-058

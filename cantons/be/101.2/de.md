@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "101.2"
 title: "Verordnung über Sofortmassnahmen zur Bewältigung der Coronavirus-Krise"
 lang: "de"
-version: "2020-04-01"
-source: "https://www.lexfind.ch/tolv/185880/de"
+version: "2020-06-03"
+source: "https://www.lexfind.ch/tolv/188658/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32335"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über Sofortmassnahmen zur Bewältigung der Coronavirus-Krise * (CKV)
-vom 20.03.2020 (Stand 01.04.2020)
+vom 20.03.2020 (Stand 03.06.2020)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 91 Absatz 1 der Kantonsverfassung (KV)1),
@@ -133,30 +133,34 @@ Sistierung der Amortisation von Darlehen
 1
 Die Wirtschaftsförderung kann die im Jahr 2020 fälligen Amortisationszahlungen von Darlehen der Neuen Regionalpolitik auf Gesuch hin ganz oder teilweise sistieren.
 Art. 8a *
-Stundung der Beherbergungsabgabe
+Stundung und Erlass der Beherbergungsabgabe *
 1
 Sämtliche Beherbergungsabgaben gemäss Tourismusentwicklungsgesetz
 vom 20. Juni 2005 (TEG)2) sind bis zum 31. Dezember 2020 gestundet.
+1a
+
+Für sämtliche zwischen 1. April 2020 und 31. Dezember 2020 anfallenden
+Übernachtungen wird die Beherbergungsabgabe erlassen, sofern sie nicht als
+Pauschale bezahlt wird. *
 2
 
 Die Pflicht der Beherbergerinnen und Beherberger zu Meldung der Übernachtungen gemäss Artikel 23 Absatz 2 TEG bleibt bestehen.
-Art. 8b *
-Erlass der Alkoholabgabe
-1
-Betrieben mit einer Betriebsbewilligung A und C wird die Alkoholabgabe gemäss Gastgewerbegesetz von 11. November 1993 (GGG) 3) für das Jahr 2020
-erlassen.
+
 1)
 2)
-3)
 
 BSG 661.733
 BSG 935.211
-BSG 935.11
 
 101.2
 
 4
 
+Art. 8b *
+Erlass der Alkoholabgabe
+1
+Betrieben mit einer Betriebsbewilligung A und C wird die Alkoholabgabe gemäss Gastgewerbegesetz von 11. November 1993 (GGG) 1) für das Jahr 2020
+erlassen.
 Art. 8c *
 Vermarktungsbeiträge
 1
@@ -198,20 +202,21 @@ Auftrag der Wirtschaftsförderung handeln oder Leistungsvereinbarungen mit
 dieser abgeschlossen haben.
 4
 
-Sie legt hierzu die Beitragshöhen und Bedingungen fest.
-
-Art. 11
-Rahmenkredit Wirtschaftsförderung
-1
-Zur Finanzierung der Massnahmen nach Artikel 9 und 10 bewilligt der Regierungsrat mit separatem Beschluss einen Rahmenkredit.
-
+1)
 2)
 
+Sie legt hierzu die Beitragshöhen und Bedingungen fest.
+BSG 935.11
 BSG 910.111
 
 5
 
 101.2
+
+Art. 11
+Rahmenkredit Wirtschaftsförderung
+1
+Zur Finanzierung der Massnahmen nach Artikel 9 und 10 bewilligt der Regierungsrat mit separatem Beschluss einen Rahmenkredit.
 
 5 Schuldenbremsen
 Art. 12
@@ -240,26 +245,10 @@ Art. 14
 1
 Der Regierungsrat kann einen Beschluss an einer Telefon- oder Videokonferenz oder im Zirkulationsverfahren fassen.
 
-7a Öffnungszeiten von Imbissständen und Abholstellen in der
-Gastronomie *
+7a … *
 Art. 14a *
-1
-Imbissstände gemäss Artikel 9 Absatz 3 des Gesetzes vom 4. November
-1992 über Handel und Gewerbe (HGG) 1) dürfen ihre Geschäfte täglich von
-05:00 Uhr bis 21:00 Uhr offen halten.
-2
 
-Die gleichen Öffnungszeiten gelten für Abholstellen von Restaurationsbetrieben.
-3
-
-1)
-
-Für Hauslieferdienste gelten die Öffnungszeiten gemäss HGG.
-BSG 930.1
-
-101.2
-
-6
+…
 
 8 Schlussbestimmung
 Art. 15
@@ -267,13 +256,19 @@ Inkrafttreten und Befristung
 1
 Diese Verordnung tritt wie folgt in Kraft:
 a
-b
 
 Artikel 1 bis 8 und 12 bis 15: am 21. März 2020,
+
+101.2
+
+6
+
+b
+
 Artikel 9 bis 11: zu einem späteren Zeitpunkt, den der Regierungsrat
 durch Beschluss festlegt.1)
 2
-Sie gilt bis zum 31. Juli 2020.
+Sie gilt bis zum 20. März 2021. *
 3
 
 Sie wird dem Grossen Rat zur Genehmigung unterbreitet.
@@ -324,6 +319,11 @@ Beschluss
 08.04.2020
 15.04.2020
 15.04.2020
+27.05.2020
+27.05.2020
+03.06.2020
+03.06.2020
+03.06.2020
 
 Inkrafttreten
 21.03.2020
@@ -349,6 +349,11 @@ Inkrafttreten
 01.04.2020
 01.04.2020
 01.04.2020
+27.05.2020
+27.05.2020
+03.06.2020
+03.06.2020
+03.06.2020
 
 Element
 Erlass
@@ -374,6 +379,11 @@ Titel 7a
 Art. 14a
 Erlasstitel
 Art. 8c
+Art. 8a
+Art. 8a Abs. 1a
+Titel 7a
+Art. 14a
+Art. 15 Abs. 2
 
 Änderung
 Erstfassung
@@ -399,6 +409,11 @@ eingefügt
 eingefügt
 geändert
 eingefügt
+Titel geändert
+eingefügt
+aufgehoben
+aufgehoben
+geändert
 
 BAG-Fundstelle
 20-022
@@ -424,6 +439,11 @@ BAG-Fundstelle
 20-029
 20-030
 20-030
+20-057
+20-057
+20-058
+20-058
+20-058
 
 101.2
 
@@ -449,11 +469,16 @@ Art. 5 Abs. 1
 Art. 5 Abs. 1
 Art. 5 Abs. 3
 Art. 8a
+Art. 8a
+Art. 8a Abs. 1a
 Art. 8b
 Art. 8c
 Art. 13 Abs. 2
 Titel 7a
+Titel 7a
 Art. 14a
+Art. 14a
+Art. 15 Abs. 2
 
 Beschluss
 20.03.2020
@@ -474,11 +499,16 @@ Beschluss
 08.04.2020
 01.04.2020
 01.04.2020
+27.05.2020
+27.05.2020
 01.04.2020
 15.04.2020
 01.04.2020
 08.04.2020
+03.06.2020
 08.04.2020
+03.06.2020
+03.06.2020
 
 Inkrafttreten
 21.03.2020
@@ -499,11 +529,16 @@ Inkrafttreten
 01.04.2020
 01.04.2020
 01.04.2020
+27.05.2020
+27.05.2020
 01.04.2020
 01.04.2020
 01.04.2020
 01.04.2020
+03.06.2020
 01.04.2020
+03.06.2020
+03.06.2020
 
 Änderung
 Erstfassung
@@ -524,11 +559,16 @@ geändert
 geändert
 eingefügt
 eingefügt
+Titel geändert
 eingefügt
 eingefügt
 eingefügt
 eingefügt
 eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+geändert
 
 BAG-Fundstelle
 20-022
@@ -549,8 +589,13 @@ BAG-Fundstelle
 20-029
 20-027
 20-027
+20-057
+20-057
 20-027
 20-030
 20-027
 20-029
+20-058
 20-029
+20-058
+20-058
