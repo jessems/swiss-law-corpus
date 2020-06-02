@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.32"
 title: "Ausführungsverordnung der Bundesverordnung über die Abfederung der wirtschaftlichen Auswirkungen des Coronavirus (COVID-19) im Kultursektor"
 lang: "de"
-version: "2020-04-14"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.32/versions/6514/show_as_json"
+version: "2020-06-03"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.32/versions/6544/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32454"
 format: "lexwork"
 ---
@@ -13,9 +13,9 @@ format: "lexwork"
 
 Ausführungsverordnung der Bundesverordnung über die Abfederung der wirtschaftlichen Auswirkungen des Coronavirus (COVID-19) im Kultursektor
 
-vom 14.04.2020 (Fassung in Kraft getreten am 14.04.2020)
+vom 14.04.2020 (Fassung in Kraft getreten am 03.06.2020)
 
-Der Staatsrat des Kantons Freiburg [^1]
+Der Staatsrat des Kantons Freiburg
 
 gestützt auf die Artikel 79 Abs. 1 und 117 der Verfassung des Kantons Freiburg vom 16. Mai 2004 (KV);
 
@@ -35,17 +35,15 @@ beschliesst:
 
 ###### Art. 1 Zweck
 
-<sup>1</sup> In dieser Verordnung werden die Kriterien, das Verfahren und die Zuständigkeiten für die Gewährung von Soforthilfen und Ausfallentschädigungen für Kulturunternehmen und Kulturschaffende im Sinne von Artikel 2 Bst. c und d der COVID-Verordnung Kultur festgelegt.
+<sup>1</sup> In dieser Verordnung werden die Kriterien, das Verfahren und die Zuständigkeiten für die Ausfallentschädigungen für Kulturunternehmen und Kulturschaffende im Sinne von Artikel 2 Bst. c und d der eidgenössischen COVID-Verordnung Kultur festgelegt.
 
-###### Art. 2 Soforthilfen (Art. 4 ff. der COVID-Verordnung Kultur)
-
-<sup>1</sup> Die Darlehen müssen spätestens innerhalb von fünf Jahren zurückbezahlt werden.
+###### Art. 2 …
 
 ###### Art. 3 Ausfallentschädigungen (Art. 8 ff. der COVID-Verordnung Kultur)
 
-<sup>1</sup> Bei der Festlegung der Höhe der Ausfallentschädigung berücksichtigt das Amt für Kultur in den Grenzen/im Rahmen der verfügbaren Finanzmittel unter anderem:
+<sup>1</sup> Bei der Festlegung der Höhe der Ausfallentschädigung berücksichtigt das Amt für Kultur in den Grenzen der verfügbaren Finanzmittel unter anderem:
 
-- a) die mittelfristige Überlebensfähigkeit von Kulturunternehmen oder Kulturschaffenden;
+- a) die mittelfristige Überlebensfähigkeit des Kulturunternehmens oder des Kulturschaffens
 - b) die Aufgaben des Staates gemäss Artikel 79 Abs. 1 KV;
 - c) die Erhaltung der Kompetenzen im professionellen Kultur- und Kunstschaffen, die für das kulturelle Leben des Kantons wesentlich und/oder charakteristisch sind;
 - d) die Kulturpolitik des Staates.
@@ -56,7 +54,7 @@ beschliesst:
 
 ###### Art. 4 Verfahren und Frist für das Einreichen der Gesuche
 
-<sup>1</sup> Die Gesuche müssen über das Internetportal des Amts für Kultur in der Regel bis zum 30. April 2020, jedoch spätestens bis zum 20. Mai 2020 eingereicht werden.
+<sup>1</sup> Die Gesuche müssen über das Internetportal des Amts für Kultur in der Regel bis zum 20. August 2020, jedoch spätestens bis zum 20. September 2020 eingereicht werden.
 
 <sup>2</sup> Sie werden von einer Ad-Hoc-Kommission vorberaten, die sich aus zwei Mitgliedern der Kommission für kulturelle Angelegenheiten und dem Vorsteher des Amts für Kultur, der den Vorsitz innehat, zusammensetzt (Art. 15 des Gesetzes vom 24. Mai 1991 über die kulturellen Angelegenheiten).
 
@@ -82,16 +80,20 @@ beschliesst:
 
 ###### Art. 8 Fonds
 
-<sup>1</sup> Für den Vollzug dieser Verordnung werden zwei neue Fonds geschaffen:
+<sup>1</sup> Es wird ein Fonds für die Ausfallentschädigungen geschaffen, der je zur Hälfte vom Bund (Art. 9 Abs. 4 der COVID-Verordnung Kultur) und vom Staat gespiesen wird.
 
-- a) ein vom Bund finanzierter Fonds für die den Kulturunternehmen gewährten Soforthilfen (Art. 5 Abs. 4 der COVID-Verordnung Kultur);
-- b) ein Fonds für die Ausfallentschädigungen, der je zur Hälfte vom Bund (Art. 9 Abs. 4 der COVID-Verordnung Kultur) und vom Staat gespiesen wird.
+- a) …
+- b) …
 
 ###### Art. 9 Rückforderung
 
 <sup>1</sup> Stellt sich heraus, dass die Auszahlung eines Betrags aufgrund falscher Angaben erfolgt ist, so fordert der Staat dessen Rückerstattung.
 
 <sup>2</sup> Strafrechtliche Bestimmungen bleiben vorbehalten.
+
+###### Art. 10 Geltungsdauer
+
+<sup>1</sup> Diese Verordnung gilt bis 20. September 2020.
 
 2020_039
 
@@ -100,11 +102,27 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 14.04.2020 | Erlass | Grunderlass | 14.04.2020 | 2020_039 |
+| 09.06.2020 | Art. 1 Abs. 1 | geändert | 03.06.2020 | 2020_075 |
+| 09.06.2020 | Art. 2 | aufgehoben | 03.06.2020 | 2020_075 |
+| 09.06.2020 | Art. 3 Abs. 1 | geändert | 03.06.2020 | 2020_075 |
+| 09.06.2020 | Art. 3 Abs. 1, a) | geändert | 03.06.2020 | 2020_075 |
+| 09.06.2020 | Art. 4 Abs. 1 | geändert | 03.06.2020 | 2020_075 |
+| 09.06.2020 | Art. 8 Abs. 1 | geändert | 03.06.2020 | 2020_075 |
+| 09.06.2020 | Art. 8 Abs. 1, a) | aufgehoben | 03.06.2020 | 2020_075 |
+| 09.06.2020 | Art. 8 Abs. 1, b) | aufgehoben | 03.06.2020 | 2020_075 |
+| 09.06.2020 | Art. 10 | eingefügt | 03.06.2020 | 2020_075 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 14.04.2020 | 14.04.2020 | 2020_039 |
-
-[^1]: Diese Verordnung gilt bis 30. Juni 2020 (ASF 2020_039).
+| Art. 1 Abs. 1 | geändert | 09.06.2020 | 03.06.2020 | 2020_075 |
+| Art. 2 | aufgehoben | 09.06.2020 | 03.06.2020 | 2020_075 |
+| Art. 3 Abs. 1 | geändert | 09.06.2020 | 03.06.2020 | 2020_075 |
+| Art. 3 Abs. 1, a) | geändert | 09.06.2020 | 03.06.2020 | 2020_075 |
+| Art. 4 Abs. 1 | geändert | 09.06.2020 | 03.06.2020 | 2020_075 |
+| Art. 8 Abs. 1 | geändert | 09.06.2020 | 03.06.2020 | 2020_075 |
+| Art. 8 Abs. 1, a) | aufgehoben | 09.06.2020 | 03.06.2020 | 2020_075 |
+| Art. 8 Abs. 1, b) | aufgehoben | 09.06.2020 | 03.06.2020 | 2020_075 |
+| Art. 10 | eingefügt | 09.06.2020 | 03.06.2020 | 2020_075 |
