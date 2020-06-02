@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.61"
 title: "Verordnung über die wirtschaftlichen Massnahmen infolge des Coronavirus"
 lang: "fr"
-version: "2020-03-13"
-source: "https://www.lexfind.ch/tolv/188243/fr"
+version: "2020-06-03"
+source: "https://www.lexfind.ch/tolv/188669/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32419"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 821.40.61
 Ordonnance sur les mesures économiques à la suite
 du coronavirus (OME COVID-19)
-du 06.04.2020 (version entrée en vigueur le 13.03.2020)
+du 06.04.2020 (version entrée en vigueur le 03.06.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu l'ordonnance fédérale 2 du 13 mars 2020 sur les mesures destinées à lutter
@@ -41,7 +41,7 @@ a) l'octroi d'une enveloppe financière globale;
 
 821.40.61
 
-COVID-19, mesures économiques - O
+COVID-19, mesures économiques – O
 
 b)
 c)
@@ -55,7 +55,7 @@ fribourgeoise une fois la pandémie passée.
 Art. 2
 Moyens financiers
 1
-Une enveloppe financière maximale de 50 millions de francs est mise à disposition pour le financement de mesures de soutien à l'économie.
+Une enveloppe financière maximale de 60'200'000 francs est mise à disposition pour le financement de mesures de soutien à l'économie.
 2
 Les montants alloués au travers des différentes mesures font l'objet d'ordonnances séparées.
 3
@@ -89,7 +89,7 @@ d'octroi des aides et leurs modalités.
 
 821.40.61
 
-COVID-19, mesures économiques - O
+COVID-19, mesures économiques – O
 
 Des aides supplémentaires en faveur des entreprises et autres acteurs culturels peuvent être accordées conformément aux dispositions fédérales spécifiques applicables dans le secteur de la culture. Une ordonnance séparée règle
 les conditions d'octroi des aides et leurs modalités.
@@ -118,45 +118,55 @@ sous réserve de l'alinéa 1.
 
 821.40.61
 
-COVID-19, mesures économiques - O
+COVID-19, mesures économiques – O
 Tableau des modifications – Par date d'adoption
 Adoption
 
 Elément touché
 
 06.04.2020
+03.06.2020
 
 Acte
+Art. 2 al. 1
 
 Type de
 modification
 acte de base
+modifié
 
 Entrée en
 vigueur
 13.03.2020
+03.06.2020
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 13.03.2020
+03.06.2020
 
 Source (ROF depuis 2002)
 
 2020_037
+2020_071
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 2 al. 1
 
 Type de
 modification
 acte de base
+modifié
 
 Adoption
 06.04.2020
+03.06.2020
 
 4
 
 2020_037
+2020_071

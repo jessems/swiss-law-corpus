@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.61"
 title: "Verordnung über die wirtschaftlichen Massnahmen infolge des Coronavirus"
 lang: "de"
-version: "2020-03-13"
-source: "https://www.lexfind.ch/tolv/188243/de"
+version: "2020-06-03"
+source: "https://www.lexfind.ch/tolv/188669/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32419"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 821.40.61
 Verordnung über die wirtschaftlichen Massnahmen infolge
 des Coronavirus (WMV-COVID-19)
-vom 06.04.2020 (Fassung in Kraft getreten am 13.03.2020)
+vom 06.04.2020 (Fassung in Kraft getreten am 03.06.2020)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf die Bundesverordnung 2 vom 13. März 2020 über Massnahmen
@@ -40,7 +40,7 @@ beschliesst:
 
 821.40.61
 
-COVID-19, wirtschaftliche Massnahmen - V
+COVID-19, wirtschaftliche Massnahmen – V
 
 Art. 1
 Zweck
@@ -59,7 +59,7 @@ Art. 2
 Finanzielle Mittel
 1
 Für Massnahmen zur Unterstützung der Wirtschaft wird ein Kreditrahmen
-im Umfang von höchstens 50 Millionen Franken zur Verfügung gestellt.
+im Umfang von höchstens 60'200'000 Franken zur Verfügung gestellt.
 2
 Die in Form verschiedener Massnahmen gewährten Beträge werden in getrennten Verordnungen geregelt.
 3
@@ -88,7 +88,7 @@ ermächtigt, die A-Fonds-Perdu-Beiträge im Sinn von Artikel 19b des Gesetzes vo
 
 821.40.61
 
-COVID-19, wirtschaftliche Massnahmen - V
+COVID-19, wirtschaftliche Massnahmen – V
 
 Art. 5
 
@@ -127,33 +127,43 @@ bleibt vorbehalten.
 
 821.40.61
 
-COVID-19, wirtschaftliche Massnahmen - V
+COVID-19, wirtschaftliche Massnahmen – V
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 06.04.2020
+03.06.2020
 
 Berührtes Element
 Erlass
+Art. 2 Abs. 1
 
 Änderungstyp
 Grunderlass
+geändert
 
 Inkrafttreten Quelle (ASF seit 2002)
 13.03.2020
 2020_037
+03.06.2020
+2020_071
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 2 Abs. 1
 
 Änderungstyp
 Grunderlass
+geändert
 
 Beschluss
 06.04.2020
+03.06.2020
 
 4
 
 Inkrafttreten Quelle (ASF seit 2002)
 13.03.2020
 2020_037
+03.06.2020
+2020_071
