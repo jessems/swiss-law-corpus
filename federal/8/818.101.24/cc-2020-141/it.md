@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/141"
 title: "Ordinanza 2 del 13 marzo 2020 sui provvedimenti per combattere il coronavirus (COVID 19) (Ordinanza 2 COVID 19)"
 lang: "it"
-version: "2020-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/141/20200601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-141-20200601-it-pdf-a.pdf"
+version: "2020-06-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/141/20200603/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-141-20200603-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui provvedimenti per combattere il coronavirus
 818.101.24
 
 (Ordinanza 2 COVID-19)
-del 13 marzo 2020 (Stato 1° giugno 2020)
+del 13 marzo 2020 (Stato 3 giugno 2020)
 
 Il Consiglio federale svizzero,
 visto l’articolo 7 della legge del 28 settembre 20121 sulle epidemie (LEp) ;
@@ -364,19 +364,30 @@ dell’importazione e dell’esportazione di merci), in vigore dal 17 apr. 2020
 5
 
 818.101.24
-Art. 433
+Art. 3e33
 
 Lotta contro le malattie
 
+Provvedimenti sanitari di confine
+
+1 Previo accordo con il DFGP e il Dipartimento federale delle finanze (DFF), il DFI
+
+può imporre a persone che provengono da un Paese o una zona a rischio e vogliono
+entrare in Svizzera provvedimenti sanitari di confine secondo gli articoli 35 e 41
+capoversi 2 e 4 LEp.
+2 I provvedimenti sono elencati nell’allegato 7.
+
+Art. 434
+
 Disposizioni sul traffico transfrontaliero delle persone e delle
-merci34
+merci35
 
 1 Il
 
 DFGP, sentiti il DFI, il Dipartimento federale dell’ambiente, dei trasporti,
-dell’energia e delle comunicazioni (DATEC), il Dipartimento federale delle finanze
-(DFF) e il DFAE, decide in merito a restrizioni del traffico stradale, ferroviario,
-navale e aereo di persone in provenienza da Paesi o regioni a rischio.
+dell’energia e delle comunicazioni (DATEC), il DFF e il DFAE, decide in merito a
+restrizioni del traffico stradale, ferroviario, navale e aereo di persone in provenienza
+da Paesi o regioni a rischio.
 
 2 Può in particolare limitare il traffico delle persone, per singoli tipi di traffico, a
 determinate corse, linee o voli, chiudere singoli valichi, porti o aeroporti di frontiera
@@ -389,25 +400,24 @@ nomamente la chiusura di piccoli valichi di frontiera terrestri secondari per il
 delle persone e delle merci, se e fino a quando la situazione lo richiede. Comunica
 immediatamente al DFGP, al DATEC e al DFAE le chiusure ordinate. Contrassegna
 i valichi chiusi come tali e pubblica l’elenco aggiornato dei valichi terrestri aperti sul
-suo sito Internet35.36
+suo sito Internet36.37
 5 L’AFD stabilisce presso quali valichi di frontiera nel traffico stradale introdurre
 corsie prioritarie (green lanes) per il trasporto di merci importanti al fine di mantenere l’approvvigionamento nazionale e per le persone di gruppi professionali prioritari,
 in particolare per le persone che operano nel settore sanitario. L’AFD determina le
 condizioni di utilizzo delle corsie prioritarie per quanto concerne le merci importanti
 d’intesa con il settore specializzato nella logistica dell’organizzazione dell’approvvigionamento economico del Paese. Consulta i Cantoni riguardo all’utilizzo delle
-corsie prioritarie da parte di persone di gruppi professionali prioritari. L’AFD pubblica l’elenco aggiornato delle corsie prioritarie nonché le condizioni per il loro
-utilizzo sul suo sito Internet37.38
+corsie prioritarie da parte di persone di gruppi professionali prioritari. L’AFD pub-
 
 33
 34
 35
 36
-
 37
-38
 
 6
 
+Introdotto dal n. I dell’O del 27 mag. 2020 (Fase transitoria 3: allentamento delle
+restrizioni nel settore della migrazione), in vigore dal 3 giu. 2020 (RU 2020 1823).
 Nuovo testo giusta il n. I dell’O del 18 mar. 2020, in vigore dal 19 mar. 2020
 (RU 2020 841).
 Nuovo testo giusta il n. I dell’O del 16 apr. 2020 (Limitazione dell’importazione e
@@ -417,15 +427,14 @@ Introdotto dal n. I dell’O del 1° apr. 2020 (Canalizzazione del traffico di c
 vigore dal 2 apr. 2020 (RU 2020 1137). Nuovo testo giusta il n. I dell’O del 16 apr. 2020
 (Limitazione dell’importazione e dell’esportazione di merci), in vigore dal 17 apr. 2020
 (RU 2020 1245).
-www.ezv.admin.ch > Green Lanes
-Introdotto dal n. I dell’O del 1° apr. 2020 (Canalizzazione del traffico di confine), in
-vigore dal 2 apr. 2020 (RU 2020 1137).
 
 Ordinanza 2 COVID-19
 
-Art. 4a39
-
 818.101.24
+
+blica l’elenco aggiornato delle corsie prioritarie nonché le condizioni per il loro
+utilizzo sul suo sito Internet38.39
+Art. 4a40
 
 Rilascio di visti
 
@@ -435,29 +444,31 @@ salve le domande di persone che sono ammesse secondo gli articoli 3a capoverso 1
 lettera b, 3b capoverso 1 lettere b e c oppure 3c o che adempiono le condizioni di cui
 all’articolo 3 capoverso 1 lettera f o g.
 
-Sezione 3: Controllo delle esportazioni40
-Art. 4b41
+Sezione 3: Controllo delle esportazioni41
+Art. 4b42
 
 Controllo delle esportazioni
 
 1 Per l’esportazione dal territorio doganale dei beni di cui all’allegato 3 è necessaria
 
-l’autorizzazione della Segreteria di Stato dell’economia (SECO), oltre all’autorizzazione eventualmente prevista dalla legislazione sugli agenti terapeutici e sugli stupefacenti.42
-2 Il capoverso 1 non si applica alle esportazioni di beni:43
+l’autorizzazione della Segreteria di Stato dell’economia (SECO), oltre all’autorizzazione eventualmente prevista dalla legislazione sugli agenti terapeutici e sugli stupefacenti.43
+2 Il capoverso 1 non si applica alle esportazioni di beni:44
 
+38
 39
-
 40
 
 41
+
 42
 43
 44
+45
 
 a.
 
 nella misura in cui è garantita la reciprocità, negli Stati membri dell’UE, nei
-Paesi e Territori d’oltremare elencati nell’allegato II del Trattato del 13 dicembre 200744 sul funzionamento dell’Unione europea (versione consolidata), in Norvegia, in Islanda, nel Regno Unito, nelle Isole Färöer e verso Andorra, San Marino e Città del Vaticano;
+Paesi e Territori d’oltremare elencati nell’allegato II del Trattato del 13 dicembre 200745 sul funzionamento dell’Unione europea (versione consolidata), in Norvegia, in Islanda, nel Regno Unito, nelle Isole Färöer e verso Andorra, San Marino e Città del Vaticano;
 
 b.
 
@@ -472,12 +483,9 @@ d.
 come attrezzature per il pronto soccorso o per altri casi urgenti in autobus,
 treni, aerei o navi nel traffico internazionale;
 
-e.
-
-per la fornitura di:
-1. rappresentanze svizzere all’estero, missioni all’estero e operazioni presso la guardia di frontiera e costiera europea Frontex,
-2. istituzioni pubbliche svizzere all’estero,
-
+www.ezv.admin.ch > Green Lanes
+Introdotto dal n. I dell’O del 1° apr. 2020 (Canalizzazione del traffico di confine), in
+vigore dal 2 apr. 2020 (RU 2020 1137).
 Introdotto dal n. I dell’O del 18 mar. 2020 (RU 2020 841). Nuovo testo giusta il n. I
 dell’O dell’8 mag. 2020 (Fase transitoria 2: allentamento delle restrizioni nel settore
 della migrazione), in vigore dall’11 mag. 2020 (RU 2020 1505).
@@ -495,17 +503,18 @@ GU C 326 del 26.10.2012, pag. 47.
 7
 
 818.101.24
+e.
 
 Lotta contro le malattie
 
-3.
-4.
-
-membri dell’esercito in missione all’estero,
-membri svizzeri di missioni internazionali di polizia o di missioni civili
+per la fornitura di:
+1. rappresentanze svizzere all’estero, missioni all’estero e operazioni presso la guardia di frontiera e costiera europea Frontex,
+2. istituzioni pubbliche svizzere all’estero,
+3. membri dell’esercito in missione all’estero,
+4. membri svizzeri di missioni internazionali di polizia o di missioni civili
 internazionali di pace.
 
-Art. 4c45
+Art. 4c46
 
 Procedura e decisione
 
@@ -520,24 +529,24 @@ può essere prolungato di altri cinque giorni lavorativi.
 4 L’autorizzazione è rilasciata se il fabbisogno di beni di cui all’allegato 3 delle
 
 strutture sanitarie, del personale medico, dei pazienti, della protezione della popolazione e della protezione civile, delle autorità e delle organizzazioni di salvataggio e
-di sicurezza in Svizzera è sufficientemente coperto.46
+di sicurezza in Svizzera è sufficientemente coperto.47
 5 Prima di prendere una decisione, la SECO consulta l’Ufficio federale per
 l’approvvigionamento economico del Paese, l’Ufficio federale della sanità pubblica
 (UFSP), l’Ufficio federale della protezione della popolazione e il Servizio sanitario
 coordinato (SSC). In particolare, i servizi competenti comunicano la quantità di
 dispositivi di protezione o di materiale medico importante segnalata nell’ambito
-dell’obbligo di notifica ai sensi dell’articolo 4e capoversi 24.47
+dell’obbligo di notifica ai sensi dell’articolo 4e capoversi 24.48
 5bis La SECO può decidere in merito alle domande di esportazione di beni di cui
 all’elenco 1 dell’allegato 3 (dispositivi di protezione) fino a 10 000 pezzi senza la
-consultazione di cui al capoverso 5.48
+consultazione di cui al capoverso 5.49
 6 La SECO può consultare le autorità estere, fornire loro informazioni pertinenti e
 
 tener conto delle informazioni ricevute da queste ultime nella sua valutazione.
 7 La decisione di concedere un’autorizzazione si basa su tutte le considerazioni
 
 pertinenti, incluso ove opportuno, se l’esportazione è destinata a sostenere:
+a.
 
-45
 46
 47
 48
@@ -545,19 +554,9 @@ pertinenti, incluso ove opportuno, se l’esportazione è destinata a sostenere:
 
 8
 
-a.
-
 Stati o organizzazioni internazionali che hanno presentato una richiesta alla
 Svizzera;
 
-b.
-
-organizzazioni umanitarie all’estero protette dalla Convenzione di Ginevra
-sui rifugiati49;
-
-c.
-
-la rete globale di allarme e risposta alle epidemie (Global Alert and Response Network, GOARN) dell’Organizzazione mondiale della sanità (OMS).
 Originario art. 10e. Introdotto dal n. I dell’O del 25 mar. 2020, in vigore dal 26 mar. 2020
 (RU 2020 1065).
 Nuovo testo giusta il n. I dell’O dell’8 mag. 2020 (Allentamento dei controlli delle
@@ -566,13 +565,21 @@ Nuovo testo giusta il n. I dell’O del 3 apr. 2020 (Approvvigionamento di mater
 medico importante), in vigore dal 4 apr. 2020 (RU 2020 1155).
 Introdotto dal n. I dell’O dell’8 mag. 2020 (Allentamento dei controlli delle esportazioni),
 in vigore dall’11 mag. 2020 (RU 2020 1501).
-Convenzione del 28 luglio 1951 sullo statuto dei rifugiati (RS 0.142.30).
 
 Ordinanza 2 COVID-19
 
 818.101.24
 
-Sezione 4:50 Approvvigionamento di materiale medico importante
+b.
+
+organizzazioni umanitarie all’estero protette dalla Convenzione di Ginevra
+sui rifugiati50;
+
+c.
+
+la rete globale di allarme e risposta alle epidemie (Global Alert and Response Network, GOARN) dell’Organizzazione mondiale della sanità (OMS).
+
+Sezione 4:51 Approvvigionamento di materiale medico importante
 Art. 4d
 
 Definizione
@@ -617,6 +624,20 @@ trasmessi secondo l’articolo 4e.
 3 Per l’acquisto di materiale medico importante secondo il capoverso 1 sono compe-
 
 tenti, su incarico dell’UFSP:
+
+50
+51
+
+Convenzione del 28 luglio 1951 sullo statuto dei rifugiati (RS 0.142.30).
+Introdotta dal n. I dell’O del 3 apr. 2020 (Approvvigionamento di materiale medico
+importante), in vigore dal 4 apr. 2020 (RU 2020 1155).
+
+9
+
+818.101.24
+
+Lotta contro le malattie
+
 a.
 
 per i dispositivi medici e i dispositivi di protezione: la Farmacia dell’esercito;
@@ -627,23 +648,12 @@ per i medicamenti: l’UFSP, d’intesa con il settore Agenti terapeutici dell�
 
 4 Le autorità competenti possono incaricare terzi dell’acquisto di materiale medico
 importante.
-50
-
-Introdotta dal n. I dell’O del 3 apr. 2020 (Approvvigionamento di materiale medico
-importante), in vigore dal 4 apr. 2020 (RU 2020 1155).
-
-9
-
-818.101.24
-
-Lotta contro le malattie
-
 5 Nell’acquisto di materiale medico importante, la Farmacia dell’esercito può assu-
 
 mere rischi calcolabili e, previa approvazione dell’Amministrazione federale delle
-finanze, derogare alle istruzioni vigenti e alla legge federale del 7 ottobre 200551
+finanze, derogare alle istruzioni vigenti e alla legge federale del 7 ottobre 200552
 sulle finanze della Confederazione per quanto riguarda i rischi, concedendo per
-esempio acconti senza garanzie o copertura dei rischi valutari.52
+esempio acconti senza garanzie o copertura dei rischi valutari.53
 Art. 4g
 
 Attribuzione di materiale medico importante
@@ -673,25 +683,15 @@ servizi di consegna cantonali e li notificano alle autorità federali competenti
 
 necessario, provvedono rapidamente all’ulteriore distribuzione sul proprio
 territorio del materiale medico importante fornito.
-Art. 4hbis53
+Art. 4hbis54
 
 Commercializzazione diretta da parte della Confederazione
 
 La Confederazione può distribuire il materiale medico importante di cui
 all’articolo 4d contro pagamento sul mercato, direttamente o tramite terzi.
-Art. 4i
-
-Spese
-
-1 Le spese per l’acquisto di materiale medico importante sono anticipate dalla Con-
-
-federazione se l’acquisto è effettuato da quest’ultima.
-2 I Cantoni, le organizzazioni di utilità pubblica e terzi rimborsano alla Confedera-
-
-zione il più rapidamente possibile le spese per l’acquisto del materiale medico
-51
 52
 53
+54
 
 10
 
@@ -703,8 +703,18 @@ sportivo), in vigore dal 30 apr. 2020 (RU 2020 1401).
 
 Ordinanza 2 COVID-19
 
+Art. 4i
+
 818.101.24
 
+Spese
+
+1 Le spese per l’acquisto di materiale medico importante sono anticipate dalla Con-
+
+federazione se l’acquisto è effettuato da quest’ultima.
+2 I Cantoni, le organizzazioni di utilità pubblica e terzi rimborsano alla Confedera-
+
+zione il più rapidamente possibile le spese per l’acquisto del materiale medico
 importante fornito loro e acquistato dalla Confederazione conformemente all’articolo 4f capoverso 1.
 3 La Confederazione assume le spese di fornitura ai Cantoni del materiale medico
 
@@ -748,13 +758,6 @@ ha emanato una decisione in merito al rilascio dell’omologazione. Nel quadro
 dell’esame delle domande di omologazione, sulla base di un’analisi dei rischi e dei
 benefici Swissmedic può, per questi medicamenti, autorizzare deroghe alle vigenti
 disposizioni del diritto in materia di agenti terapeutici.
-2 Le modifiche all’omologazione di un medicamento omologato in Svizzera, conte-
-
-nente uno dei principi attivi elencati nell’allegato 4 numero 1, impiegato in Svizzera
-per prevenire e combattere il coronavirus, possono essere attuate immediatamente
-dopo che è stata presentata una corrispondente domanda. Sulla base di un’analisi dei
-rischi e dei benefici Swissmedic può, per queste modifiche, autorizzare deroghe alle
-vigenti disposizioni del diritto in materia di agenti terapeutici.
 
 11
 
@@ -762,6 +765,13 @@ vigenti disposizioni del diritto in materia di agenti terapeutici.
 
 Lotta contro le malattie
 
+2 Le modifiche all’omologazione di un medicamento omologato in Svizzera, conte-
+
+nente uno dei principi attivi elencati nell’allegato 4 numero 1, impiegato in Svizzera
+per prevenire e combattere il coronavirus, possono essere attuate immediatamente
+dopo che è stata presentata una corrispondente domanda. Sulla base di un’analisi dei
+rischi e dei benefici Swissmedic può, per queste modifiche, autorizzare deroghe alle
+vigenti disposizioni del diritto in materia di agenti terapeutici.
 3 L’UFSP aggiorna costantemente l’elenco di cui all’allegato 5 dopo consultazione
 
 di Swissmedic.
@@ -796,7 +806,7 @@ Deroghe per i dispositivi medici
 1 Swissmedic può, su richiesta, autorizzare l’immissione in commercio e la messa in
 
 esercizio di dispositivi medici non sottoposti a una procedura di valutazione della
-conformità secondo l’articolo 10 dell’ordinanza del 17 ottobre 200154 relativa ai
+conformità secondo l’articolo 10 dell’ordinanza del 17 ottobre 200155 relativa ai
 dispositivi medici (ODmed) se il loro impiego per prevenire e combattere il coronavirus in Svizzera è nell’interesse della salute pubblica oppure della sicurezza o della
 salute dei pazienti e se, tenendo conto dello scopo cui sono destinati, ne sono dimostrati in misura sufficiente l’adempimento delle esigenze fondamentali, nonché
 l’efficacia e la prestazione.
@@ -804,12 +814,8 @@ l’efficacia e la prestazione.
 
 conto in particolare del fabbisogno d’acquisto stabilito dall’UFSP per prevenire e
 combattere il coronavirus in Svizzera.
-3 L’autorizzazione è concessa a chi li immette in commercio in Svizzera oppure
-all’istituzione o alla struttura sanitaria richiedente. L’autorizzazione può essere concessa a tempo determinato e subordinata a oneri o condizioni.
-3bis Le mascherine facciali che non sono state sottoposte a una procedura di valutazione della conformità di cui all’articolo 10 ODmed possono essere immesse in
-commercio senza autorizzazione secondo il capoverso 1 se:
 
-54
+55
 
 12
 
@@ -819,6 +825,11 @@ Ordinanza 2 COVID-19
 
 818.101.24
 
+3 L’autorizzazione è concessa a chi li immette in commercio in Svizzera oppure
+all’istituzione o alla struttura sanitaria richiedente. L’autorizzazione può essere concessa a tempo determinato e subordinata a oneri o condizioni.
+3bis Le mascherine facciali che non sono state sottoposte a una procedura di valutazione della conformità di cui all’articolo 10 ODmed possono essere immesse in
+commercio senza autorizzazione secondo il capoverso 1 se:
+
 a.
 
 sono immesse in commercio esclusivamente per un uso non medico; e
@@ -826,12 +837,12 @@ sono immesse in commercio esclusivamente per un uso non medico; e
 b.
 
 il loro funzionamento è stato dimostrato da un laboratorio svizzero di prova
-accreditato secondo la norma europea SN EN ISO/IEC 17025, 2005, «Requisiti generali per la competenza dei laboratori di prova e di taratura»55.56
+accreditato secondo la norma europea SN EN ISO/IEC 17025, 2005, «Requisiti generali per la competenza dei laboratori di prova e di taratura»56.57
 
 3ter Le mascherine facciali immesse in commercio secondo il capoverso 3bis non
 
 devono essere usate negli ospedali o negli studi medici per il contatto diretto con i
-pazienti.57
+pazienti.58
 4 Restano in vigore gli obblighi di sorveglianza sui dispositivi secondo l’ODmed, in
 particolare gli obblighi di raccolta e di notifica degli eventi gravi.
 
@@ -843,7 +854,7 @@ Deroghe per i dispositivi di protezione individuale
 
 e immessi in commercio in Svizzera oppure importati e messi in commercio in
 Svizzera, è possibile derogare ai principi e alle procedure per la valutazione della
-conformità secondo l’articolo 3 capoverso 2 dell’ordinanza del 25 ottobre 201758 sui
+conformità secondo l’articolo 3 capoverso 2 dell’ordinanza del 25 ottobre 201759 sui
 DPI (ODPI) se il loro impiego per prevenire e combattere il coronavirus in Svizzera
 è nell’interesse della salute pubblica oppure della sicurezza o della salute dei pazienti.
 2 Sono ammesse deroghe secondo il capoverso 1 se è garantito un livello di sicurezza adeguato conformemente ai requisiti legali previsti dall’ODPI e se la fabbricazione avviene secondo:
@@ -862,17 +873,13 @@ un’altra norma non europea o un’altra soluzione tecnica.
 
 3 Gli organi di controllo che, secondo l’articolo 3 dell’ordinanza del DEFR del
 
-18 giugno 201059 concernente l’esecuzione della sorveglianza del mercato secondo
-la sezione 5 dell’ordinanza sulla sicurezza dei prodotti, sono responsabili dei DPI di
-cui all’allegato 4 numero 3 controllano e autorizzano soluzioni tecniche specifiche
-secondo il capoverso 2.
-
-55
-
+18 giugno 201060 concernente l’esecuzione della sorveglianza del mercato secondo
 56
+
 57
 58
 59
+60
 
 Il testo di questa norma può essere consultato all’Istituto svizzero per gli agenti
 terapeutici, Hallerstrasse 7, 3000 Berna 9; può inoltre essere richiesto, contro pagamento,
@@ -891,10 +898,14 @@ RS 930.111.5
 
 Lotta contro le malattie
 
+la sezione 5 dell’ordinanza sulla sicurezza dei prodotti, sono responsabili dei DPI di
+cui all’allegato 4 numero 3 controllano e autorizzano soluzioni tecniche specifiche
+secondo il capoverso 2.
+
 Capitolo 3:
 Provvedimenti nei confronti della popolazione, delle organizzazioni e
-delle istituzioni60
-Art. 561
+delle istituzioni61
+Art. 562
 
 Scuola dell’obbligo e offerta di servizi di custodia parascolastica
 
@@ -913,7 +924,7 @@ parascolastica devono rispettare le raccomandazioni dell’UFSP concernenti l’
 e il distanziamento sociale. L’articolo 6a si applica per analogia.
 4 L’autorità cantonale competente controlla l’attuazione dei piani di protezione.
 
-Art. 5a62
+Art. 5a63
 
 Scuole del livello secondario II e del livello terziario e altri centri
 di formazione
@@ -925,11 +936,9 @@ partecipano fino a cinque persone.
 3 Gli esami nei centri di formazione secondo il capoverso 1 possono essere svolti se
 
 sono rispettate le raccomandazioni dell’UFSP concernenti l’igiene e il distanziamento sociale e le prescrizioni di cui al capoverso 2.
-4 L’autorità cantonale competente controlla l’attuazione dei piani di protezione.
-
-60
 61
 62
+63
 
 14
 
@@ -942,9 +951,11 @@ sportivo), in vigore dall’11 mag. 2020 (RU 2020 1401).
 
 Ordinanza 2 COVID-19
 
-Art. 663
-
 818.101.24
+
+4 L’autorità cantonale competente controlla l’attuazione dei piani di protezione.
+
+Art. 664
 
 Manifestazioni e strutture
 
@@ -953,15 +964,15 @@ Manifestazioni e strutture
 stazioni sportive e le attività societarie.
 2 Le strutture accessibili al pubblico sono chiuse, segnatamente:
 
-a.64 ...
-b.65 ...
-c.66 discoteche, locali notturni, locali erotici e offerte di prostituzione, incluse
+a.65 ...
+b.66 ...
+c.67 discoteche, locali notturni, locali erotici e offerte di prostituzione, incluse
 quelle in locali privati;
-d. 67 strutture ricreative e per il tempo libero, segnatamente sale cinematografiche, sale per concerti, teatri, case da gioco, centri sportivi, palestre, piscine,
+d. 68 strutture ricreative e per il tempo libero, segnatamente sale cinematografiche, sale per concerti, teatri, case da gioco, centri sportivi, palestre, piscine,
 centri benessere, stazioni sciistiche, giardini botanici e zoologici e parchi di
 animali;
-e.68 ...
-f.69 campeggi.
+e.69 ...
+f.70 campeggi.
 3 I capoversi 1 e 2 non si applicano alle seguenti strutture e manifestazioni, a condi-
 
 zione che dispongano di un piano di protezione secondo l’articolo 6a e che lo mettano in atto:
@@ -969,36 +980,28 @@ a.
 
 negozi e mercati;
 
-b.70
+b.71
 
 negozi di cibi da asporto (take-away) e servizi di fornitura di pasti;
 
-bbis.71 strutture di ristorazione, inclusi i bar e la ristorazione collettiva (mense
+bbis.72 strutture di ristorazione, inclusi i bar e la ristorazione collettiva (mense
 aziendali e mense scolastiche);
+c.
 
-63
 64
 65
 66
 67
 68
-
 69
+
 70
 71
-
-c.
+72
 
 esercizi o strutture che offrono servizi quali banche, uffici postali, agenzie di
 viaggio; fanno eccezione le strutture di cui al capoverso 2 lettere b–d;
 
-d.
-
-strutture che offrono servizi alla persona con contatto corporeo quali parrucchieri, saloni di massaggio, studi di tatuaggio e centri estetici;
-
-e.
-
-musei, nonché biblioteche e archivi, ad eccezione delle sale di lettura;
 Nuovo testo giusta il n. I dell’O del 16 mar. 2020, in vigore dal 17 mar. 2020
 (RU 2020 783).
 Abrogata dal n. I dell’O del 29 apr. 2020 (Fase di transizione 2: scuole, negozi e settore
@@ -1021,8 +1024,15 @@ in vigore dall’11 mag. 2020 (RU 2020 1499).
 15
 
 818.101.24
+d.
 
 Lotta contro le malattie
+
+strutture che offrono servizi alla persona con contatto corporeo quali parrucchieri, saloni di massaggio, studi di tatuaggio e centri estetici;
+
+e.
+
+musei, nonché biblioteche e archivi, ad eccezione delle sale di lettura;
 
 f.
 
@@ -1045,10 +1055,11 @@ j.
 
 alberghi e strutture ricettive, nonché aree di sosta per roulotte e camper previste per la locazione di lunga durata o destinate ai nomadi;
 
-k.72 funzioni e altre manifestazioni religiose, nonché funerali;
-l.73 raccolta di firme nello spazio pubblico.74
-3bis Oltre al piano di protezione ai sensi dell’articolo 6a, per le strutture di ristorazione di cui al capoverso 3 lettera bbis si applica quanto segue:
+k.73 funzioni e altre manifestazioni religiose, nonché funerali;
+l.74 raccolta di firme nello spazio pubblico.75
+3bis Oltre al piano di protezione ai sensi dell’articolo 6a, per le strutture di ristorazio-
 
+ne di cui al capoverso 3 lettera bbis si applica quanto segue:
 a.
 
 la dimensione dei gruppi di clienti può comprendere al massimo quattro persone per tavolo; questa limitazione non si applica ai genitori con figli e alle
@@ -1070,29 +1081,23 @@ le strutture di ristorazione devono rimanere chiuse tra le ore 00.00 e le 06.00;
 
 e.
 
-le strutture sono autorizzate esclusivamente a servire cibo e bevande; ulteriori offerte quali concerti o giochi sono vietate.75
+le strutture sono autorizzate esclusivamente a servire cibo e bevande; ulteriori offerte quali concerti o giochi sono vietate.76
 
 3ter Per le funzioni e altre manifestazioni religiose, nonché i funerali di cui al capoverso 3 lettera k deve essere designata una persona responsabile (organizzatore). Se
 non vi è una garanzia sufficiente che possano essere rispettate le regole del distanziamento sociale, oltre al piano di protezione ai sensi dell’articolo 6a si applica
 quanto segue:
 
-72
+a.
+
 73
 74
 75
+76
 
 16
 
-a.
-
 l’organizzatore deve iscrivere in un elenco dei presenti il nome, il cognome e
 il numero di telefono di tutti i partecipanti dopo averli debitamente informati;
-
-b.
-
-deve inoltrare su richiesta al servizio cantonale competente l’elenco dei
-presenti ai fini dell’identificazione e informazione delle persone sospette
-contagiate (art. 33 LEp);
 
 Nuovo testo giusta il n. I dell’O del 20 mag. 2020 (Funzioni e altre manifestazioni religiose, nonché funerali), in vigore dal 28 mag. 2020 (RU 2020 1751).
 Introdotta dal n. I dell’O del 27 mag. 2020 (Raccolta di firme), in vigore dal 1° giu. 2020
@@ -1103,12 +1108,18 @@ Introdotto dal n. I dell’O dell’8 mag. 2020 (Fase di transizione 2: struttur
 
 Ordinanza 2 COVID-19
 
-c.
-
 818.101.24
 
+b.
+
+deve inoltrare su richiesta al servizio cantonale competente l’elenco dei
+presenti ai fini dell’identificazione e informazione delle persone sospette
+contagiate (art. 33 LEp);
+
+c.
+
 non può utilizzare i dati dell’elenco dei presenti per nessun altro motivo e
-deve distruggerli al più tardi dopo 14 giorni.76
+deve distruggerli al più tardi dopo 14 giorni.77
 
 4 Nel settore dello sport sono consentite le attività seguenti, compreso l’uso delle
 
@@ -1124,7 +1135,7 @@ gli allenamenti di atleti di punta membri dei quadri nazionali di una federazion
 
 c.
 
-gli allenamenti di membri delle squadre che fanno parte di una lega prevalentemente professionistica;77
+gli allenamenti di membri delle squadre che fanno parte di una lega prevalentemente professionistica;78
 
 5 Per le attività secondo il capoverso 4 deve essere elaborato un piano di protezione
 
@@ -1135,9 +1146,9 @@ dei gestori degli impianti utilizzati per dette attività; e
 
 b.
 
-degli organizzatori di dette attività, segnatamente delle società.78
+degli organizzatori di dette attività, segnatamente delle società.79
 
-Art. 6a79
+Art. 6a80
 
 Piano di protezione
 
@@ -1145,7 +1156,7 @@ Piano di protezione
 
 gestori di strutture e gli organizzatori di attività e manifestazioni di cui
 all’articolo 6 capoversi 3 e 4 devono garantire, mediante l’elaborazione e l’attuazione di un piano di protezione, che sia ridotto al minimo il rischio di trasmissione
-per:80
+per:81
 a.
 
 i clienti, i visitatori e i partecipanti; e
@@ -1155,18 +1166,17 @@ b.
 le persone che lavorano nella struttura o per la manifestazione.
 
 2 L’UFSP definisce in collaborazione con la SECO le prescrizioni legali in materia
-
 di salute e lavoro per i piani di protezione. Definisce in collaborazione con l’Ufficio
 federale dello sport le prescrizioni per i piani di protezione secondo l’articolo 6
-capoverso 5.81
+capoverso 5.82
 
-76
 77
 78
 79
-
 80
+
 81
+82
 
 Introdotto dal n. I dell’O del 20 mag. 2020 (Funzioni e altre manifestazioni religiose,
 nonché funerali), in vigore dal 28 mag. 2020 (RU 2020 1751).
@@ -1190,14 +1200,14 @@ Lotta contro le malattie
 
 3 Le associazioni di categoria, professionali o sportive elaborano per quanto possibi-
 
-le piani generali per il rispettivo settore o ambito che tengano conto delle prescrizioni di cui al capoverso 2. A tal fine consultano le parti sociali.82
-4 Per l’elaborazione dei loro piani di protezione, i gestori e gli organizzatori si basano di preferenza sui piani generali del loro settore di cui al capoverso 3 o direttamente sulle prescrizioni di cui al capoverso 2.83
+le piani generali per il rispettivo settore o ambito che tengano conto delle prescrizioni di cui al capoverso 2. A tal fine consultano le parti sociali.83
+4 Per l’elaborazione dei loro piani di protezione, i gestori e gli organizzatori si basano di preferenza sui piani generali del loro settore di cui al capoverso 3 o direttamente sulle prescrizioni di cui al capoverso 2.84
 5 Le
 
 autorità cantonali competenti chiudono singole strutture o vietano singole
 manifestazioni se non dispongono di un piano di protezione adeguato o non lo
 rispettano.
-Art. 6b84
+Art. 6b85
 
 Assemblee di società
 
@@ -1215,21 +1225,21 @@ mediante un rappresentante indipendente designato dall’organizzatore.
 
 2 L’organizzatore decide durante il termine di cui all’articolo 12 capoverso 10. La
 disposizione deve essere comunicata per scritto o pubblicata in forma elettronica al
-più tardi quattro giorni prima della manifestazione.85
+più tardi quattro giorni prima della manifestazione.86
 
-Art. 786
+Art. 787
 
 Deroghe
 
 L’autorità cantonale competente può autorizzare deroghe ai divieti di cui agli articoli
-5–6 se:87
+5–6 se:88
 
-82
 83
 84
 85
 86
 87
+88
 
 18
 
@@ -1266,16 +1276,16 @@ Ordinanza 2 COVID-19
 
 provvedimenti per l’informazione delle persone presenti sui provvedimenti di protezione generali come igiene delle mani, tenersi a distanza
 o igiene in caso di tosse e raffreddore;
-4.88 adeguamento degli spazi in modo che possano essere rispettate le raccomandazioni dell’UFSP concernenti l’igiene e il distanziamento sociale.
+4.89 adeguamento degli spazi in modo che possano essere rispettate le raccomandazioni dell’UFSP concernenti l’igiene e il distanziamento sociale.
 
-Art. 7a89
+Art. 7a90
 
 Approvvigionamento della popolazione con derrate alimentari
 
 1I
 
 fornitori di servizi postali ai sensi dell’articolo 1 lettera a dell’ordinanza del
-29 agosto 201290 sulle poste sono autorizzati a distribuire alla popolazione, sette
+29 agosto 201291 sulle poste sono autorizzati a distribuire alla popolazione, sette
 giorni alla settimana in tutte le parti del Paese, le derrate alimentari e gli oggetti
 d’uso quotidiano ordinati online.
 2 Un’autorizzazione derogatoria della SECO per il lavoro domenicale e
@@ -1284,26 +1294,25 @@ trasporti di approvvigionamento non sono necessarie, a condizione che il fornito
 servizi postali sia registrato presso la Commissione federale delle poste.
 3 In
 
-applicazione dell’articolo 3 capoverso 3 della legge federale del 19 dicembre 195891 sulla circolazione stradale, per i trasporti di cui al capoverso 1 i fornitori
+applicazione dell’articolo 3 capoverso 3 della legge federale del 19 dicembre 195892 sulla circolazione stradale, per i trasporti di cui al capoverso 1 i fornitori
 di servizi postali sono inoltre esonerati dall’obbligo di rispettare i divieti di circolazione e altre limitazioni alla circolazione, in particolare nei centri urbani e nelle zone
 pedonali.
-Art. 7b92
+Art. 7b93
 
 Servizio universale della posta
 
 Il DATEC autorizza, su richiesta della Posta, la limitazione o la temporanea soppressione locale, regionale o sovraregionale del servizio universale nei settori dei
 servizi postali e del traffico dei pagamenti. Il traffico delle merci e dei pagamenti ai
-sensi della legge sulle poste del 17 dicembre 201093 va nel limite del possibile
+sensi della legge sulle poste del 17 dicembre 201094 va nel limite del possibile
 mantenuto.
-Art. 7c94
+Art. 7c95
 
 Divieto di assembramento di persone nello spazio pubblico
 
 1 Sono vietati gli assembramenti di più di 30 persone nello spazio pubblico, segna-
 
-tamente nei luoghi pubblici, sui sentieri e nei parchi; sono fatti salvi gli assembramenti di allievi nelle aree per la ricreazione.95
+tamente nei luoghi pubblici, sui sentieri e nei parchi; sono fatti salvi gli assembramenti di allievi nelle aree per la ricreazione.96
 
-88
 89
 90
 91
@@ -1311,6 +1320,7 @@ tamente nei luoghi pubblici, sui sentieri e nei parchi; sono fatti salvi gli ass
 93
 94
 95
+96
 
 Nuovo testo giusta il n. I dell’O del 1° apr. 2020, in vigore dal 2 apr. 2020
 (RU 2020 1131).
@@ -1332,11 +1342,11 @@ Lotta contro le malattie
 
 ni dell’UFSP concernenti l’igiene e il distanziamento sociale; le raccomandazioni di
 distanziamento sociale non si applicano nei casi in cui il loro rispetto non è opportuno, segnatamente per gli allievi, i genitori e i loro figli o le persone che vivono
-comprovatamente nella stessa economia domestica.96
+comprovatamente nella stessa economia domestica.97
 3 La polizia e altri organi di esecuzione autorizzati dai Cantoni provvedono a far
 
 rispettare le prescrizioni nello spazio pubblico.
-Art. 7d97
+Art. 7d98
 
 Provvedimenti di prevenzione nei cantieri e nell’industria
 
@@ -1344,15 +1354,15 @@ Provvedimenti di prevenzione nei cantieri e nell’industria
 
 gati a rispettare le raccomandazioni dell’UFSP concernenti l’igiene e il distanziamento sociale. Devono segnatamente limitare il numero delle persone presenti nei
 cantieri o nelle aziende, adeguare l’organizzazione dei cantieri e delle aziende e
-limitare adeguatamente l’utilizzo in particolare dei locali per la pausa e delle mense.98
+limitare adeguatamente l’utilizzo in particolare dei locali per la pausa e delle mense.99
 2 In applicazione delle disposizioni sulla protezione della salute di cui all’articolo 6
-della legge del 13 marzo 196499 sul lavoro, l’esecuzione del capoverso 1 compete
+della legge del 13 marzo 1964100 sul lavoro, l’esecuzione del capoverso 1 compete
 alle autorità di esecuzione della legge sul lavoro e della legge federale del 20 marzo
-1981100 sull’assicurazione contro gli infortuni.
+1981101 sull’assicurazione contro gli infortuni.
 3 Le autorità cantonali competenti possono chiudere singoli cantieri o aziende se non
 sono adempiuti gli obblighi di cui al capoverso 1.
 
-Art. 7e101
+Art. 7e102
 
 Deroga per Cantoni in particolari situazioni di pericolo
 
@@ -1365,7 +1375,7 @@ dell’economia.
 
 parzialmente dal Consiglio federale se sono adempiute le seguenti condizioni:
 
-96
+97
 
 a.
 
@@ -1377,15 +1387,14 @@ b.
 provvedimenti di prevenzione di cui all’articolo 7d capoverso 1;
 
 Nuovo testo giusta il n. I dell’O del 27 mag. 2020 (Fase di transizione 3: ulteriori allentamenti), in vigore dal 30 mag. 2020 (RU 2020 1815).
-97
-Introdotto dal n. I dell’O del 20 mar. 2020, in vigore dal 21 mar. 2020 (RU 2020 863).
 98
+Introdotto dal n. I dell’O del 20 mar. 2020, in vigore dal 21 mar. 2020 (RU 2020 863).
+99
 Nuovo testo giusta il n. I dell’O del 1° apr. 2020, in vigore dal 2 apr. 2020
 (RU 2020 1131).
-99
-RS 822.11
-100 RS 832.20
-101 Introdotto dal n. I dell’O del 27 mar. 2020, cpv. 1-3 in vigore dal 21 mar. 2020, cpv. 4 e 5
+100 RS 822.11
+101 RS 832.20
+102 Introdotto dal n. I dell’O del 27 mar. 2020, cpv. 1-3 in vigore dal 21 mar. 2020, cpv. 4 e 5
 in vigore dal 28 mar. 2020 (RU 2020 1101).
 
 20
@@ -1398,7 +1407,7 @@ c.
 
 le parti sociali approvano i provvedimenti previsti nel capoverso 1 dopo essere state sentite;
 
-d.102 l’approvvigionamento della popolazione con beni d’uso quotidiano e servizi
+d.103 l’approvvigionamento della popolazione con beni d’uso quotidiano e servizi
 essenziali e l’approvvigionamento delle strutture sanitarie e delle loro aziende fornitrici sono garantiti;
 e.
 
@@ -1411,7 +1420,7 @@ Consiglio federale, per questo Cantone decade il diritto all’indennità per la
 ridotto della Confederazione.
 4 Il Consiglio federale può prevedere deroghe alla limitazione o alla cessazione delle
 attività per singoli settori dell’economia o aziende rilevanti ai fini della disponibilità
-di beni d’uso quotidiano e servizi essenziali.103
+di beni d’uso quotidiano e servizi essenziali.104
 5 Le aziende che rendono verosimile all’Ispettorato cantonale del lavoro l'attuazione
 dei provvedimenti di prevenzione di cui all’articolo 7d capoverso 1 possono continuare a esercitare la loro attività.
 
@@ -1426,25 +1435,25 @@ preavviso controlli nelle strutture e nei luoghi.
 
 2 I gestori, gli organizzatori e i datori di lavoro devono garantire l’accesso ai locali e
 
-ai luoghi alle autorità cantonali competenti.104
+ai luoghi alle autorità cantonali competenti.105
 3 Durante i controlli in loco le disposizioni delle autorità cantonali competenti devo-
 
 no essere attuate immediatamente.
-Art. 9105
+Art. 9106
 
-Capitolo 4: Assistenza sanitaria106
+Capitolo 4: Assistenza sanitaria107
 Art. 10
 
-Obbligo di notifica107
+Obbligo di notifica108
 
 I Cantoni sono tenuti a notificare regolarmente al SSC segue:
 a.
-102
 103
 104
 105
 106
 107
+108
 
 numero totale e occupazione dei posti letto ospedalieri;
 Nuovo testo giusta il n. I dell’O del 1° apr. 2020, in vigore dal 2 apr. 2020
@@ -1464,14 +1473,14 @@ Introdotta dal n. I dell’O del 16 mar. 2020, in vigore dal 17 mar. 2020 (RU 20
 
 Lotta contro le malattie
 
-b.108 numero totale e occupazione dei posti letto ospedalieri destinati al trattamento dei malati di COVID-19, nonché numero dei degenti malati di COVID19;
-c.109 numero totale e occupazione dei posti letto ospedalieri di cure intense nonché numero dei malati di COVID-19 degenti in tale reparto e sottoposti a
+b.109 numero totale e occupazione dei posti letto ospedalieri destinati al trattamento dei malati di COVID-19, nonché numero dei degenti malati di COVID19;
+c.110 numero totale e occupazione dei posti letto ospedalieri di cure intense nonché numero dei malati di COVID-19 degenti in tale reparto e sottoposti a
 ventilazione meccanica;
 d.
 
 numero totale e occupazione degli apparecchi per l’ossigenazione extracorporea a membrana (ECMO);
 
-e.110 ...
+e.111 ...
 f.
 
 indicazioni sulla disponibilità di personale medico e infermieristico negli
@@ -1483,19 +1492,18 @@ capacità massima, segnatamente numero totale di tutti i pazienti e numero
 totale di pazienti affetti da COVID-19 che possono essere trattati dai loro
 ospedali, tenendo conto della disponibilità di posti letto e di personale.
 
-Art. 10a111
+Art. 10a112
 
-Ospedali e cliniche112
+Ospedali e cliniche113
 
-1 ...113
+1 ...114
 2 I Cantoni assicurano che nel settore stazionario degli ospedali e delle cliniche siano
 
 disponibili capacità sufficienti (segnatamente posti letto e personale specializzato)
 per i pazienti COVID-19 e per altri esami e trattamenti urgenti dal punto di vista
-medico, in particolare nei reparti di cure intense e di medicina interna generale.114
+medico, in particolare nei reparti di cure intense e di medicina interna generale.115
 3 Possono a tal fine obbligare gli ospedali e le cliniche a:
 
-108
 109
 110
 111
@@ -1503,6 +1511,7 @@ medico, in particolare nei reparti di cure intense e di medicina interna general
 113
 114
 115
+116
 
 22
 
@@ -1513,7 +1522,7 @@ nel settore stazionario; e
 
 b.
 
-limitare o sospendere gli esami e i trattamenti medici non urgenti.115
+limitare o sospendere gli esami e i trattamenti medici non urgenti.116
 
 Nuovo testo giusta il n. I dell’O del 1° apr. 2020, in vigore dal 2 apr. 2020
 (RU 2020 1131).
@@ -1538,22 +1547,22 @@ Ordinanza 2 COVID-19
 4 Gli ospedali e le cliniche devono provvedere affinché nei settori ambulatoriale e
 
 stazionario sia garantito l’approvvigionamento di medicamenti per i pazienti
-COVID-19 e per altri esami e trattamenti urgenti dal punto di vista medico.116
-5 ...117
+COVID-19 e per altri esami e trattamenti urgenti dal punto di vista medico.117
+5 ...118
 
-Art. 10abis118 Assunzione delle spese per le analisi diagnostiche
+Art. 10abis119 Assunzione delle spese per le analisi diagnostiche
 di biologica molecolare
 1 Se le spese per le analisi diagnostiche di biologica molecolare per il SARS-CoV-2
 
 effettuate su persone sintomatiche che soddisfano i requisiti clinici conformemente
 ai criteri di sospetto, di prelievo di campioni e di dichiarazione dell’UFSP del
-22 aprile 2020119 non sono rimborsate secondo la legge federale del 18 marzo
-1994120 sull’assicurazione malattie e la legge federale del 20 marzo 1981121
+22 aprile 2020120 non sono rimborsate secondo la legge federale del 18 marzo
+1994121 sull’assicurazione malattie e la legge federale del 20 marzo 1981122
 sull’assicurazione contro gli infortuni, le analisi sono considerate come visite mediche ordinate secondo gli articoli 31 capoverso 1 e 36 LEp.
 2 In questi casi, conformemente all’articolo 71 lettera a LEp, le spese sono assunte
 dal Cantone in cui la persona è domiciliata.
 
-Capitolo 5:122 Persone particolarmente a rischio123
+Capitolo 5:123 Persone particolarmente a rischio124
 Art. 10b
 
 Principio
@@ -1562,23 +1571,23 @@ Principio
 
 assembramenti. Se escono di casa, prendono provvedimenti particolari per poter
 rispettare le raccomandazioni dell’UFSP concernenti l’igiene e il distanziamento
-sociale.124
+sociale.125
 2 Sono considerate particolarmente a rischio le persone a partire dai 65 anni e le
 
 persone che soffrono in particolare delle seguenti patologie: ipertensione arteriosa,
 
-116
-
 117
 
 118
-119
 
+119
 120
+
 121
 122
 123
 124
+125
 
 Introdotto dal n. I dell’O del 20 mar. 2020 (RU 2020 863). Nuovo testo giusta il n. I
 dell’O del 22 apr. 2020 (Fase di transizione 1; allentamenti nel settore dell’assistenza sanitaria), in vigore dal 27 apr. 2020 (RU 2020 1333).
@@ -1609,10 +1618,10 @@ diabete, malattie cardiovascolari, malattie croniche delle vie respiratorie, mal
 terapie che indeboliscono il sistema immunitario, cancro.
 3 Le categorie di persone di cui al capoverso 2 sono precisate nell’allegato 6 in base
 a criteri medici. L’elenco non è esaustivo. È fatta salva la valutazione clinica del
-rischio nel singolo caso.125
-4 L’UFSP aggiorna costantemente l’allegato 6.126
+rischio nel singolo caso.126
+4 L’UFSP aggiorna costantemente l’allegato 6.127
 
-Art. 10c127
+Art. 10c128
 
 Obblighi del datore di lavoro concernenti la protezione della salute
 dei lavoratori particolarmente a rischio
@@ -1650,15 +1659,15 @@ interessati.
 6 I lavoratori interessati possono rifiutare un lavoro assegnato loro se il datore di
 
 lavoro non adempie le condizioni di cui ai capoversi 14 o se, per motivi particolari,
-considerano per sé stessi troppo elevato il rischio di contagio da coronavirus mal125
+considerano per sé stessi troppo elevato il rischio di contagio da coronavirus mal126
 
 Introdotto dal il n. I dell’O del 16 apr. 2020 (Fase di transizione 1; lavoratori
 particolarmente a rischio; obblighi del datore di lavoro), in vigore dal 17 apr. 2020
 (RU 2020 1249).
-126 Introdotto dal il n. I dell’O del 16 apr. 2020 (Fase di transizione 1; lavoratori
+127 Introdotto dal il n. I dell’O del 16 apr. 2020 (Fase di transizione 1; lavoratori
 particolarmente a rischio; obblighi del datore di lavoro), in vigore dal 17 apr. 2020
 (RU 2020 1249).
-127 Nuovo testo giusta il n. I dell’O del 16 apr. 2020 (Fase di transizione 1; lavoratori
+128 Nuovo testo giusta il n. I dell’O del 16 apr. 2020 (Fase di transizione 1; lavoratori
 particolarmente a rischio; obblighi del datore di lavoro), in vigore dal 17 apr. 2020
 (RU 2020 1249).
 
@@ -1676,23 +1685,22 @@ se questi rifiutano il lavoro loro assegnato ai sensi del capoverso 6, il datore
 lavoro li pone in congedo con continuazione del pagamento dello stipendio.
 8 I lavoratori attestano la loro condizione di persone particolarmente a rischio mediante un’autodichiarazione. Il datore di lavoro può esigere un certificato medico.
 
-Art. 10d e 10e128
+Art. 10d e 10e129
 
-Capitolo 6:129 Disposizioni penali130
+Capitolo 6:130 Disposizioni penali131
 Art. 10f
 1 È punito con una pena detentiva sino a tre anni o una pena pecuniaria, sempreché
 
-non si tratti di un reato più grave secondo il Codice penale131, chiunque intenzionalmente si oppone ai provvedimenti di cui all’articolo 6.
-2 È punito con la multa chi:132
+non si tratti di un reato più grave secondo il Codice penale132, chiunque intenzionalmente si oppone ai provvedimenti di cui all’articolo 6.
+2 È punito con la multa chi:133
 
-a.133 viola il divieto di assembramento nello spazio pubblico secondo l’articolo 7c
+a.134 viola il divieto di assembramento nello spazio pubblico secondo l’articolo 7c
 capoverso 1;
-b.134 esporta dispositivi di protezione o materiale medico importante senza
+b.135 esporta dispositivi di protezione o materiale medico importante senza
 l’autorizzazione richiesta dall’articolo 4b capoverso 1;
-c.135 viola le restrizioni del traffico transfrontaliero delle persone e delle merci
+c.136 viola le restrizioni del traffico transfrontaliero delle persone e delle merci
 ai valichi di frontiera ai sensi dell’articolo 4 capoverso 4;
-d.136 viola il divieto del turismo degli acquisti ai sensi dell’articolo 3d.137
-128
+d.137 viola il divieto del turismo degli acquisti ai sensi dell’articolo 3d.138
 129
 130
 131
@@ -1700,10 +1708,11 @@ d.136 viola il divieto del turismo degli acquisti ai sensi dell’articolo 3d.13
 133
 134
 135
-
 136
 
 137
+
+138
 
 Abrogati dal n. I dell’O del 1° apr. 2020, con effetto dal 2 apr. 2020 (RU 2020 1131).
 Introdotta dal n. I dell’O del 16 mar. 2020, in vigore dal 17 mar. 2020 (RU 2020 783).
@@ -1735,25 +1744,25 @@ Lotta contro le malattie
 3 Le
 
 seguenti violazioni possono essere punite con una multa disciplinare di
-100 franchi secondo la procedura di cui alla legge del 18 marzo 2016138 sulle multe
+100 franchi secondo la procedura di cui alla legge del 18 marzo 2016139 sulle multe
 disciplinari:
-a.139 violazioni del divieto di assembramento di persone nello spazio pubblico secondo l’articolo 7c capoverso 1;
-b.140 violazioni delle restrizioni del traffico transfrontaliero delle persone e delle
+a.140 violazioni del divieto di assembramento di persone nello spazio pubblico secondo l’articolo 7c capoverso 1;
+b.141 violazioni delle restrizioni del traffico transfrontaliero delle persone e delle
 merci ai sensi dell’articolo 4 capoverso 4;
-c.141 violazioni del divieto del turismo degli acquisti ai sensi dell’articolo 3d.142
+c.142 violazioni del divieto del turismo degli acquisti ai sensi dell’articolo 3d.143
 
-4 ...143
+4 ...144
 5 Nell’ambito delle sue competenze di controllo, l’AFD è autorizzata a riscuotere
 multe disciplinari in caso di violazione degli articoli 3d e 4 capoverso 4. Se la multa
 disciplinare non è pagata immediatamente, l’AFD trasmette il caso alla competente
-autorità di perseguimento penale.144
+autorità di perseguimento penale.145
 
-Capitolo 7: Disposizioni finali145
+Capitolo 7: Disposizioni finali146
 Art. 11
 
 Abrogazione di un altro atto normativo
 
-L’ordinanza del 28 febbraio 2020146 sui provvedimenti per combattere il coronavirus
+L’ordinanza del 28 febbraio 2020147 sui provvedimenti per combattere il coronavirus
 (COVID-19) è abrogata.
 Art. 12
 
@@ -1764,18 +1773,18 @@ Entrata in vigore e durata di validità
 alle ore 15.30.
 2 L’articolo 5 entra in vigore il 16 marzo 2020 alle ore 06.00.
 
-138
 139
 140
 141
 142
-
 143
 
 144
 
 145
+
 146
+147
 
 26
 
@@ -1804,28 +1813,28 @@ Ordinanza 2 COVID-19
 818.101.24
 
 3 Fatti salvi i capoversi seguenti, la presente ordinanza si applica per un periodo di
-sei mesi al massimo dalla data di entrata in vigore di cui al capoverso 1.147
-4 L’articolo 4a si applica fino al 15 giugno 2020.148
-5 ...149
-6 ...150
-7 ...151
-8 ...152
+sei mesi al massimo dalla data di entrata in vigore di cui al capoverso 1.148
+4 L’articolo 4a si applica fino al 15 giugno 2020.149
+5 ...150
+6 ...151
+7 ...152
+8 ...153
 9 Fatti salvi i capoversi seguenti, il capitolo 3 (art. 5–8) e l’articolo 10f capoversi 1, 2
 
-lettera a e 3 lettera a si applicano fino al 7 giugno 2020.153
-10 L’articolo 6b si applica fino al 30 giugno 2020.154
+lettera a e 3 lettera a si applicano fino al 7 giugno 2020.154
+10 L’articolo 6b si applica fino al 30 giugno 2020.155
 
-147
 148
 149
 150
 151
-
 152
 
 153
 
 154
+
+155
 
 Nuovo testo giusta il n. I dell’O del 1° apr. 2020, in vigore dal 2 apr. 2020
 (RU 2020 1131).
@@ -1852,7 +1861,7 @@ sportivo), in vigore dall’11 mag. 2020 (RU 2020 1401).
 
 Lotta contro le malattie
 
-Allegato 1155
+Allegato 1156
 (art. 2 cpv. 2)
 
 Elenco dei Paesi e delle regioni a rischio
@@ -1860,7 +1869,7 @@ Tutti gli Stati Schengen (eccettuato il Principato del Liechtenstein), compreso 
 traffico aereo
 Tutti gli altri Stati (traffico aereo)
 
-155
+156
 
 28
 
@@ -1870,13 +1879,13 @@ vigore dal 25 mar. 2020 (RU 2020 1059).
 Ordinanza 2 COVID-19
 
 818.101.24
-Allegato 2156
+Allegato 2157
 (art. 4 cpv. 3)
 
 Restrizioni del traffico transfrontaliero delle persone
 Nei confronti dei voli provenienti dall’estero si applica quanto segue:
 
-156
+157
 
 1.
 
@@ -1904,12 +1913,12 @@ della migrazione), in vigore dall’11 mag. 2020 (RU 2020 1505).
 
 Lotta contro le malattie
 
-Allegato 3157
+Allegato 3158
 (art. 4b cpv. 1)
 
 Materiale soggetto al controllo delle esportazioni
 1. Dispositivi di protezione
-I dispositivi di protezione elencati nel presente allegato sono conformi alle disposizioni dell’ODPI158 o dell’ODmed159.
+I dispositivi di protezione elencati nel presente allegato sono conformi alle disposizioni dell’ODPI159 o dell’ODmed160.
 Categoria
 
 Descrizione
@@ -1953,13 +1962,13 @@ e disinfezione) o monouso,
 visiera o uno schermo facciale,
 – con o senza filtro sostituibile.
 
-157
+158
 
 Introdotto dal n. II dell’O del 25 mar. 2020 (RU 2020 1065). Nuovo testo giusta il
 n. II dell’O dell’8 mag. 2020 (Allentamento dei controlli delle esportazioni), in vigore
 dall’11 mag. 2020 (RU 2020 1501).
-158 RS 930.115
-159 RS 812.213
+159 RS 930.115
+160 RS 812.213
 
 30
 
@@ -2032,7 +2041,7 @@ ex 3004.9000)
 
 Lotta contro le malattie
 
-Allegato 4160
+Allegato 4161
 (art. 4d cpv. 1)
 
 Elenco dei medicamenti, dei dispositivi medici e dei dispositivi
@@ -2064,7 +2073,7 @@ di protezione importanti (materiale medico importante)
 24. Amoxicillina-acido clavulanico
 25. Piperacillina/Tazobactam
 26. Meropenem
-160
+161
 
 32
 
@@ -2111,7 +2120,7 @@ per incontinenza, collettori rettali, articoli per l’igiene del cavo orofaring
 
 Lotta contro le malattie
 
-Allegato 5161
+Allegato 5162
 (art. 4l)
 
 Elenco dei principi attivi per il trattamento della COVID-19
@@ -2120,7 +2129,7 @@ Elenco dei principi attivi per il trattamento della COVID-19
 3. Remdesivir
 4. Tocilizumab somm. intravenosa in mg
 
-161
+162
 
 34
 
@@ -2131,7 +2140,7 @@ medico importante), in vigore dal 4 apr. 2020 (RU 2020 1155).
 
 Ordinanza 2 COVID-19
 
-Allegato 6162
+Allegato 6163
 (Art. 10b cpv. 3)
 
 Categorie di persone particolarmente a rischio
@@ -2179,7 +2188,7 @@ Sindrome coronarica cronica sintomatica, nonostante la terapia farmacologica (in
 
 2.2.2 Malattie delle valvole cardiache
 
-162
+163
 
 –
 
@@ -2376,6 +2385,16 @@ Pazienti con un indice di massa corporea (IMC) pari o superiore a 40 kg/m2
 
 818.101.24
 
+Lotta contro le malattie
+
+Allegato 7164
+(art. 3e cpv. 2)
+
+Provvedimenti sanitari di confine
+
+164
+
 38
 
-Lotta contro le malattie
+Introdotto dal n. II cpv. 2 dell'O del 27 mag. 2020 (Fase transitoria 3: allentamento delle
+restrizioni nel settore della migrazione), in vigore dal 3 giu. 2020 (RU 2020 1823).
