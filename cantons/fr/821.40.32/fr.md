@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.32"
 title: "Ausführungsverordnung der Bundesverordnung über die Abfederung der wirtschaftlichen Auswirkungen des Coronavirus (COVID-19) im Kultursektor"
 lang: "fr"
-version: "2020-04-14"
-source: "https://www.lexfind.ch/tolv/188206/fr"
+version: "2020-06-03"
+source: "https://www.lexfind.ch/tolv/188762/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32454"
 format: "pdf"
 ---
@@ -13,9 +13,9 @@ format: "pdf"
 Ordonnance d'application de l'ordonnance fédérale
 sur l'atténuation des conséquences économiques
 du coronavirus (COVID-19) dans le secteur de la culture
-du 14.04.2020 (version entrée en vigueur le 14.04.2020)
+du 14.04.2020 (version entrée en vigueur le 03.06.2020)
 
-Le Conseil d'Etat du canton de Fribourg 1)
+Le Conseil d'Etat du canton de Fribourg
 Vu les articles 79 al. 1 et 117 de la Constitution du canton de Fribourg du
 16 mai 2004 (Cst.);
 Vu l'ordonnance fédérale du 20 mars 2020 sur l'atténuation des conséquences
@@ -36,9 +36,6 @@ Sur la proposition de la Direction de l'instruction publique, de la culture et d
 sport,
 
 Arrête:
-1)
-
-Cette ordonnance s'applique jusqu'au 30 juin 2020 (ROF 2020_039).
 
 1
 
@@ -49,15 +46,11 @@ COVID-19, conséquences économiques dans le secteur de la culture - O
 Art. 1
 But
 1
-La présente ordonnance vise à fixer les critères, la procédure et les compétences pour l'octroi des aides d'urgence ainsi que l'indemnisation des pertes
-financières des entreprises et des acteurs culturels au sens de l'article 2 let. c
-et d de l'ordonnance fédérale COVID dans le secteur de la culture.
+La présente ordonnance vise à fixer les critères, la procédure et les compétences pour l'indemnisation des pertes financières des entreprises et des acteurs culturels au sens de l'article 2 let. c et d de l'ordonnance fédérale COVID dans le secteur de la culture.
 Art. 2
 
-Aides d'urgence (art. 4ss de l'ordonnance fédérale COVID dans
-le secteur de la culture)
-1
-Les prêts doivent être remboursés au plus tard dans un délai de cinq ans.
+…
+
 Art. 3
 
 Indemnisation des pertes financières (art. 8ss de l'ordonnance fédérale COVID dans le secteur de la culture)
@@ -81,8 +74,8 @@ Art. 4
 Procédure et délai
 1
 Les demandes doivent être adressées au Service de la culture par le biais de
-son portail électronique, en principe jusqu'au 30 avril 2020, mais au plus tard
-jusqu'au 20 mai 2020.
+son portail électronique, en principe jusqu'au 20 août 2020, mais au plus tard
+jusqu'au 20 septembre 2020.
 2
 Elles sont préavisées par une commission ad hoc, présidée par le chef du
 Service de la culture et composée de deux membres de la Commission des affaires culturelles (art. 15 de la loi du 24 mai 1991 sur les affaires culturelles).
@@ -124,22 +117,23 @@ c) le Conseil d'Etat pour décider de l'octroi d'une subvention dont le montant 
 2
 Une indemnisation des pertes financières dépassant 100'000 francs ne sera
 accordée que sous réserve d'une disponibilité financière à l'issue du traitement de toutes les demandes.
-
+Art. 8
+Fonds
+1
+Un fonds est créé pour l'indemnisation des pertes financières, alimenté pour
+moitié par la Confédération (art. 9 al. 4 de l'ordonnance fédérale COVID dans
+le secteur de la culture) et pour moitié par l'Etat.
+a) …
 3
 
 COVID-19, conséquences économiques dans le secteur de la culture - O
 
+b)
+
 821.40.32
 
-Art. 8
-Fonds
-1
-Deux nouveaux fonds sont créés pour l'application de la présente ordonnance:
-a) un fonds pour les aides d'urgence aux entreprises culturelles, alimenté
-par la Confédération (art. 5 al. 4 de l'ordonnance fédérale COVID dans
-le secteur de la culture);
-b) un fonds pour l'indemnisation des pertes financières, alimenté pour
-moitié par la Confédération (art. 9 al. 4 de l'ordonnance fédérale COVID dans le secteur de la culture) et pour moitié par l'Etat.
+…
+
 Art. 9
 Restitution de l'indu
 1
@@ -147,6 +141,10 @@ En cas de versement d'un montant indu sur la base de fausses déclarations,
 l'Etat en exigera la restitution.
 2
 Les dispositions pénales sont réservées.
+Art. 10
+Durée de validité
+1
+Cette ordonnance porte effet jusqu'au 20 septembre 2020.
 
 4
 
@@ -160,38 +158,128 @@ Adoption
 Elément touché
 
 14.04.2020
+09.06.2020
+09.06.2020
+09.06.2020
+09.06.2020
+09.06.2020
+09.06.2020
+09.06.2020
+09.06.2020
+09.06.2020
 
 Acte
+Art. 1 al. 1
+Art. 2
+Art. 3 al. 1
+Art. 3 al. 1, a)
+Art. 4 al. 1
+Art. 8 al. 1
+Art. 8 al. 1, a)
+Art. 8 al. 1, b)
+Art. 10
 
 Type de
 modification
 acte de base
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+introduit
 
 Entrée en
 vigueur
 14.04.2020
+03.06.2020
+03.06.2020
+03.06.2020
+03.06.2020
+03.06.2020
+03.06.2020
+03.06.2020
+03.06.2020
+03.06.2020
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 14.04.2020
+03.06.2020
+03.06.2020
+03.06.2020
+03.06.2020
+03.06.2020
+03.06.2020
+03.06.2020
+03.06.2020
+03.06.2020
 
 Source (ROF depuis 2002)
 
 2020_039
+2020_075
+2020_075
+2020_075
+2020_075
+2020_075
+2020_075
+2020_075
+2020_075
+2020_075
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 1 al. 1
+Art. 2
+Art. 3 al. 1
+Art. 3 al. 1, a)
+Art. 4 al. 1
+Art. 8 al. 1
+Art. 8 al. 1, a)
+Art. 8 al. 1, b)
+Art. 10
 
 Type de
 modification
 acte de base
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+introduit
 
 Adoption
 14.04.2020
+09.06.2020
+09.06.2020
+09.06.2020
+09.06.2020
+09.06.2020
+09.06.2020
+09.06.2020
+09.06.2020
+09.06.2020
 
 5
 
 2020_039
+2020_075
+2020_075
+2020_075
+2020_075
+2020_075
+2020_075
+2020_075
+2020_075
+2020_075

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.32"
 title: "Ausführungsverordnung der Bundesverordnung über die Abfederung der wirtschaftlichen Auswirkungen des Coronavirus (COVID-19) im Kultursektor"
 lang: "de"
-version: "2020-04-14"
-source: "https://www.lexfind.ch/tolv/188206/de"
+version: "2020-06-03"
+source: "https://www.lexfind.ch/tolv/188762/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32454"
 format: "pdf"
 ---
@@ -13,9 +13,9 @@ format: "pdf"
 Ausführungsverordnung der Bundesverordnung
 über die Abfederung der wirtschaftlichen Auswirkungen
 des Coronavirus (COVID-19) im Kultursektor
-vom 14.04.2020 (Fassung in Kraft getreten am 14.04.2020)
+vom 14.04.2020 (Fassung in Kraft getreten am 03.06.2020)
 
-Der Staatsrat des Kantons Freiburg 1)
+Der Staatsrat des Kantons Freiburg
 gestützt auf die Artikel 79 Abs. 1 und 117 der Verfassung des Kantons Freiburg vom 16. Mai 2004 (KV);
 gestützt auf die Bundesverordnung vom 20. März 2020 über die Abfederung
 der wirtschaftlichen Auswirkungen des Coronavirus (COVID-19) im Kultursektor (COVID-Verordnung Kultur);
@@ -32,9 +32,6 @@ die Erläuterungen und die Richtlinien zu dieser Verordnung.
 Auf Antrag der Direktion für Erziehung, Kultur und Sport.
 
 beschliesst:
-1)
-
-Diese Verordnung gilt bis 30. Juni 2020 (ASF 2020_039).
 
 1
 
@@ -45,22 +42,19 @@ COVID-19, Abfederung der wirtschaftlichen Auswirkungen im Kultursektor - V
 Art. 1
 Zweck
 1
-In dieser Verordnung werden die Kriterien, das Verfahren und die Zuständigkeiten für die Gewährung von Soforthilfen und Ausfallentschädigungen
-für Kulturunternehmen und Kulturschaffende im Sinne von Artikel 2 Bst. c
-und d der COVID-Verordnung Kultur festgelegt.
+In dieser Verordnung werden die Kriterien, das Verfahren und die Zuständigkeiten für die Ausfallentschädigungen für Kulturunternehmen und Kulturschaffende im Sinne von Artikel 2 Bst. c und d der eidgenössischen COVIDVerordnung Kultur festgelegt.
 Art. 2
-Soforthilfen (Art. 4 ff. der COVID-Verordnung Kultur)
-1
-Die Darlehen müssen spätestens innerhalb von fünf Jahren zurückbezahlt
-werden.
+
+…
+
 Art. 3
 
 Ausfallentschädigungen (Art. 8 ff. der COVID-Verordnung Kultur)
 1
 Bei der Festlegung der Höhe der Ausfallentschädigung berücksichtigt das
-Amt für Kultur in den Grenzen/im Rahmen der verfügbaren Finanzmittel unter anderem:
-a) die mittelfristige Überlebensfähigkeit von Kulturunternehmen oder
-Kulturschaffenden;
+Amt für Kultur in den Grenzen der verfügbaren Finanzmittel unter anderem:
+a) die mittelfristige Überlebensfähigkeit des Kulturunternehmens oder des
+Kulturschaffens
 b) die Aufgaben des Staates gemäss Artikel 79 Abs. 1 KV;
 c) die Erhaltung der Kompetenzen im professionellen Kultur- und Kunstschaffen, die für das kulturelle Leben des Kantons wesentlich und/oder
 charakteristisch sind;
@@ -77,7 +71,8 @@ spricht sich das Amt für Kultur, unter Aufsicht des Bundesamts für Kultur
 Art. 4
 Verfahren und Frist für das Einreichen der Gesuche
 1
-Die Gesuche müssen über das Internetportal des Amts für Kultur in der Regel bis zum 30. April 2020, jedoch spätestens bis zum 20. Mai 2020 eingereicht werden.
+Die Gesuche müssen über das Internetportal des Amts für Kultur in der Regel bis zum 20. August 2020, jedoch spätestens bis zum 20. September 2020
+eingereicht werden.
 2
 Sie werden von einer Ad-Hoc-Kommission vorberaten, die sich aus zwei
 Mitgliedern der Kommission für kulturelle Angelegenheiten und dem Vorsteher des Amts für Kultur, der den Vorsitz innehat, zusammensetzt (Art. 15 des
@@ -120,29 +115,31 @@ Franken übersteigt.
 Eine Ausfallentschädigung von über 100'000 Franken wird nur gewährt,
 wenn nach der Bearbeitung sämtlicher Gesuche genügend finanzielle Mittel
 verbleiben.
-Art. 8
-Fonds
-1
-Für den Vollzug dieser Verordnung werden zwei neue Fonds geschaffen:
-a) ein vom Bund finanzierter Fonds für die den Kulturunternehmen
-gewährten Soforthilfen (Art. 5 Abs. 4 der COVID-Verordnung Kultur);
+
 3
 
 COVID-19, Abfederung der wirtschaftlichen Auswirkungen im Kultursektor - V
 
-b)
-
 821.40.32
 
-ein Fonds für die Ausfallentschädigungen, der je zur Hälfte vom Bund
-(Art. 9 Abs. 4 der COVID-Verordnung Kultur) und vom Staat gespiesen wird.
-
+Art. 8
+Fonds
+1
+Es wird ein Fonds für die Ausfallentschädigungen geschaffen, der je zur
+Hälfte vom Bund (Art. 9 Abs. 4 der COVID-Verordnung Kultur) und vom
+Staat gespiesen wird.
+a) …
+b) …
 Art. 9
 Rückforderung
 1
 Stellt sich heraus, dass die Auszahlung eines Betrags aufgrund falscher Angaben erfolgt ist, so fordert der Staat dessen Rückerstattung.
 2
 Strafrechtliche Bestimmungen bleiben vorbehalten.
+Art. 10
+Geltungsdauer
+1
+Diese Verordnung gilt bis 20. September 2020.
 
 4
 
@@ -153,29 +150,123 @@ COVID-19, Abfederung der wirtschaftlichen Auswirkungen im Kultursektor - V
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 14.04.2020
+09.06.2020
+09.06.2020
+09.06.2020
+09.06.2020
+09.06.2020
+09.06.2020
+09.06.2020
+09.06.2020
+09.06.2020
 
 Berührtes Element
 Erlass
+Art. 1 Abs. 1
+Art. 2
+Art. 3 Abs. 1
+Art. 3 Abs. 1, a)
+Art. 4 Abs. 1
+Art. 8 Abs. 1
+Art. 8 Abs. 1, a)
+Art. 8 Abs. 1, b)
+Art. 10
 
 Änderungstyp
 Grunderlass
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 14.04.2020
+03.06.2020
+03.06.2020
+03.06.2020
+03.06.2020
+03.06.2020
+03.06.2020
+03.06.2020
+03.06.2020
+03.06.2020
+
+Quelle (ASF seit 2002)
 2020_039
+2020_075
+2020_075
+2020_075
+2020_075
+2020_075
+2020_075
+2020_075
+2020_075
+2020_075
+
+Inkrafttreten
+14.04.2020
+03.06.2020
+03.06.2020
+03.06.2020
+03.06.2020
+03.06.2020
+03.06.2020
+03.06.2020
+03.06.2020
+03.06.2020
+
+Quelle (ASF seit 2002)
+2020_039
+2020_075
+2020_075
+2020_075
+2020_075
+2020_075
+2020_075
+2020_075
+2020_075
+2020_075
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 1 Abs. 1
+Art. 2
+Art. 3 Abs. 1
+Art. 3 Abs. 1, a)
+Art. 4 Abs. 1
+Art. 8 Abs. 1
+Art. 8 Abs. 1, a)
+Art. 8 Abs. 1, b)
+Art. 10
 
 Änderungstyp
 Grunderlass
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
 
 Beschluss
 14.04.2020
+09.06.2020
+09.06.2020
+09.06.2020
+09.06.2020
+09.06.2020
+09.06.2020
+09.06.2020
+09.06.2020
+09.06.2020
 
 5
-
-Inkrafttreten Quelle (ASF seit 2002)
-14.04.2020
-2020_039
