@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.61"
 title: "Verordnung über die wirtschaftlichen Massnahmen infolge des Coronavirus"
 lang: "fr"
-version: "2020-03-13"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.61/versions/6521/show_as_json"
+version: "2020-06-03"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.61/versions/6539/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32419"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance sur les mesures économiques à la suite du coronavirus
 
 (OME COVID-19)
 
-du 06.04.2020 (version entrée en vigueur le 13.03.2020)
+du 06.04.2020 (version entrée en vigueur le 03.06.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -48,7 +48,7 @@ Arrête:
 
 ###### Art. 2 Moyens financiers
 
-<sup>1</sup> Une enveloppe financière maximale de 50 millions de francs est mise à disposition pour le financement de mesures de soutien à l'économie.
+<sup>1</sup> Une enveloppe financière maximale de 60'200'000 francs est mise à disposition pour le financement de mesures de soutien à l'économie.
 
 <sup>2</sup> Les montants alloués au travers des différentes mesures font l'objet d'ordonnances séparées.
 
@@ -89,9 +89,11 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 06.04.2020 | Acte | acte de base | 13.03.2020 | 2020_037 |
+| 03.06.2020 | Art. 2 al. 1 | modifié | 03.06.2020 | 2020_071 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 06.04.2020 | 13.03.2020 | 2020_037 |
+| Art. 2 al. 1 | modifié | 03.06.2020 | 03.06.2020 | 2020_071 |

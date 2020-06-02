@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.61"
 title: "Verordnung über die wirtschaftlichen Massnahmen infolge des Coronavirus"
 lang: "de"
-version: "2020-03-13"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.61/versions/6521/show_as_json"
+version: "2020-06-03"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.61/versions/6539/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32419"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die wirtschaftlichen Massnahmen infolge des Coronavirus
 
 (WMV-COVID-19)
 
-vom 06.04.2020 (Fassung in Kraft getreten am 13.03.2020)
+vom 06.04.2020 (Fassung in Kraft getreten am 03.06.2020)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -48,7 +48,7 @@ beschliesst:
 
 ###### Art. 2 Finanzielle Mittel
 
-<sup>1</sup> Für Massnahmen zur Unterstützung der Wirtschaft wird ein Kreditrahmen im Umfang von höchstens 50 Millionen Franken zur Verfügung gestellt.
+<sup>1</sup> Für Massnahmen zur Unterstützung der Wirtschaft wird ein Kreditrahmen im Umfang von höchstens 60'200'000 Franken zur Verfügung gestellt.
 
 <sup>2</sup> Die in Form verschiedener Massnahmen gewährten Beträge werden in getrennten Verordnungen geregelt.
 
@@ -89,9 +89,11 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 06.04.2020 | Erlass | Grunderlass | 13.03.2020 | 2020_037 |
+| 03.06.2020 | Art. 2 Abs. 1 | geändert | 03.06.2020 | 2020_071 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 06.04.2020 | 13.03.2020 | 2020_037 |
+| Art. 2 Abs. 1 | geändert | 03.06.2020 | 03.06.2020 | 2020_071 |
