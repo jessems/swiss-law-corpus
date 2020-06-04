@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 31"
 title: "Loi sur les taxis et les voitures de transport avec chauffeur"
 lang: "fr"
-version: "2018-05-19"
-source: "https://www.lexfind.ch/tolv/180470/fr"
+version: "2020-06-05"
+source: "https://www.lexfind.ch/tolv/199739/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32030"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ H 1 31
 
 Tableau historique
 du 13 octobre 2016
-(Entrée en vigueur : 1 er juillet 2017)
+(Entrée en vigueur : 1er juillet 2017)
 
 Le GRAND CONSEIL de la République et canton de Genève
 décrète ce qui suit :
@@ -94,10 +94,10 @@ Art. 9 Obligation générale de s'annoncer
 2 Les diffuseurs de courses doivent avoir leur domicile, respectivement leur siège, en Suisse.
 
 Section 4 Limitation du nombre de taxis
+
 Art. 10 Principe
 1 Les voitures de taxis sont au bénéfice d'une autorisation d'usage accru du domaine public. Chaque autorisation correspond à une immatriculation.
 2 Le nombre des autorisations est limité en vue d'assurer un bon fonctionnement des services de taxis, par une utilisation optimale du domaine public, et en vue de garantir la sécurité
-
 publique.
 3 Le Conseil d'Etat fixe le nombre maximal d'autorisations en fonction des besoins évalués périodiquement.
 Art. 11 Critères d'attribution
@@ -175,6 +175,7 @@ prévu à l'alinéa 1. Ce montant doit respecter les limites maximales imposées
 Section 2 Droits et obligations spécifiques aux taxis
 Art. 19 Utilisation du domaine public
 1 Tout taxi bénéficiant d’une autorisation conformément à la présente loi et en service dispose d’un droit d’usage accru du domaine public lui permettant, aux endroits où la mention
+
 « Taxi » ou « Taxis exceptés » est spécifiquement indiquée :(2)
 a) de s'arrêter aux stations de taxis dans l'attente de clients;
 b) d’utiliser les voies réservées au transport en commun; (2)
@@ -182,7 +183,6 @@ c) d’emprunter les zones ou les rues dans lesquelles la circulation est restre
 2 Les stations de taxis sont aménagées de telle sorte à être utilisables par toute personne en situation de handicap. Le Conseil d’Etat définit les modalités techniques.
 3 Tout taxi bénéficiant d'une autorisation conformément à la présente loi, qui circule à l'allure normale du trafic et qui se fait héler par un client, peut prendre celui-ci en charge, à
 condition de ne pas entraver la circulation. Il lui est toutefois interdit de circuler dans le dessein de rechercher des clients.
-
 Art. 20 Exigences relatives aux voitures de taxis
 1 Tout taxi est muni en permanence d'un équipement composé :
 a) d'un compteur horokilométrique ou d'un dispositif reconnu pour calculer le prix des courses;
@@ -257,6 +257,7 @@ clients tous les jours de l’année et à toute heure. Le département fixe les
 3 Le diffuseur de courses veille à offrir aux clients en situation de handicap un égal accès aux services qu’il propose.
 4 Le diffuseur de courses qui propose différents types de services doit prendre toutes dispositions utiles afin que l'exercice de ses activités ne crée aucune confusion pour les usagers
 entre les différents services.
+
 Art. 30 Tenue d'un registre
 1 Tout diffuseur de courses doit tenir à jour un registre contenant les informations utiles relatives :
 a) aux chauffeurs et aux entreprises de transport avec lesquels il collabore;
@@ -267,7 +268,6 @@ b) aux voitures dont les chauffeurs et les entreprises de transport font usage.
 
 Chapitre IV Accès à l'Aéroport international de Genève
 Art. 31 Conditions d'accès
-
 1 L'Aéroport international de Genève a la compétence de réguler l'accès des taxis et des voitures de transport avec chauffeur à son périmètre.
 2 Il dispose de la compétence de réglementer les aspects suivants pour les services de taxis :
 a) définir une zone de son périmètre, avec un accès prioritaire, exclusivement réservée aux taxis (zone réservée), et fixer une taxe d'accès à cette zone, servant à son
@@ -342,6 +342,7 @@ l'encontre du bénéficiaire correspond au moins à cette part. En dérogation �
 préjudice de l'amende qui peut être prononcée contre la personne physique à laquelle le manquement peut être imputé. Les limites maximales fixées aux alinéas 1 et 3 ne sont pas
 applicables.
 5 Pour fixer la quotité de l'amende, outre les seuils prévus par le présent article, l'autorité tient compte notamment de la gravité de la faute, des antécédents et de leur gravité, ainsi que
+
 des gains ou des économies réalisés grâce au comportement incriminé.
 6 L’action pénale et la peine se prescrivent par 5 ans. Les dispositions du code pénal sur le point de départ de la prescription sont applicables à titre de droit cantonal supplétif.
 
@@ -355,7 +356,6 @@ Art. 41 Entrée en vigueur
 Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
 Section 2 Dispositions transitoires
-
 Art. 42 Bilan de l’impact de la loi
 Le Conseil d’Etat présente au Grand Conseil un rapport écrit circonstancié sur l’application de la présente loi et notamment son impact sur le revenu des chauffeurs de taxis et de
 voitures de transport avec chauffeur 2 ans après l’entrée en vigueur de la présente loi.
@@ -396,6 +396,10 @@ original est obligatoirement remis au département, avant l'échéance du délai
 immatriculations est informé par le département, les démarches administratives de mise en conformité des documents officiels incombant exclusivement aux parties à la cession.
 4 La cession de l'autorisation éteint définitivement toute prétention, du cédant ou du cessionnaire, au paiement du montant compensatoire de la taxe unique au sens de la loi sur les
 taxis et limousines, du 21 janvier 2005.
+Art. 48(3) Dérogation temporaire à l'article 11A, alinéa 1
+1 En raison du manque à gagner résultant de la situation sanitaire et des prescriptions en matière d'hygiène et de distance sociale en vue de contenir et d'atténuer l'épidémie du
+coronavirus, à laquelle la Suisse est confrontée depuis le mois de mars 2020, la taxe annuelle 2020 prélevée en contrepartie du droit d'usage accru du domaine public est supprimée.
+2 Les montants versés à ce titre sont restitués aux ayants droit concernés.
 
 RSG
 
@@ -415,10 +419,13 @@ Entrée en vigueur
 
 13.10.2016
 23.03.2018
+05.06.2020
 
 01.07.2017
 19.05.2018
+05.06.2020
 
 Modifications :
 1. n. : 11A, 46/1 (phr. 2), 46/2 (phr. 2)
 2. n.t. : 19/1 phr. 1, 19/1b, 19/1c
+3. n. : 48
