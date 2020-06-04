@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 22"
 title: "Loi sur la restauration, le débit de boissons, l’hébergement et le divertissement"
 lang: "fr"
-version: "2020-02-13"
-source: "https://www.lexfind.ch/tolv/182811/fr"
+version: "2020-06-05"
+source: "https://www.lexfind.ch/tolv/188674/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31996"
 format: "pdf"
 ---
@@ -626,6 +626,16 @@ comme correspondant au diplôme prévu par la présente loi,sous réserve de cou
 les titulaires du titre de formation qui, au moment de l'entrée en vigueur de la présente loi, n'ont pas encore subi avec succès tous les modules d'examens existants sous l'égide de la
 loi sur la restauration, le débit de boissons et l’hébergement, du 17 décembre 1987. Le Conseil d'Etat détermine par règlement les dispositions applicables pour l'organisation des cours
 de sensibilisation. L'article 16, alinéa 3, est applicable par analogie.
+Art. 71(6) Dérogation temporaire aux articles 57, alinéa 1, et 59B
+1 En raison du manque à gagner résultant de la situation sanitaire et des prescriptions en matière d'hygiène et de distance sociale en vue de contenir et d'atténuer l'épidémie du
+coronavirus, à laquelle la Suisse est confrontée depuis le mois de mars 2020, la taxe annuelle 2020 prélevée auprès des entreprises visées à l'article 59D est supprimée. Les montants
+versés à ce titre sont restitués aux ayants droit concernés.
+2 Les émoluments perçus par l'administration dans le cadre des requêtes en dérogation horaire et autorisations d'animation sont entièrement restitués aux ayants droit aux conditions
+suivantes :
+a) requêtes ponctuelles : lorsque les dates pour lesquelles elles ont été sollicitées coïncident avec la période d'interdiction au sens de l'article 6 de l'ordonnance 2 sur les mesures
+destinées à lutter contre le coronavirus (COVID-19), du 13 mars 2020;
+b) requêtes trimestrielles : lorsqu'elles concernent le deuxième trimestre 2020;
+c) requêtes annuelles : lorsqu'elles ont été déposées avant la période d'interdiction susmentionnée.
 
 RSG
 
@@ -651,11 +661,13 @@ Entrée en vigueur
 03.09.2019
 12.09.2019
 13.09.2019
+05.06.2020
 
 19.05.2018
 03.09.2019
 01.01.2020
 13.02.2020
+05.06.2020
 
 Modifications :
 1. n. : titre IVA, 59A, 59B, 59C, 59D;
@@ -664,3 +676,4 @@ n.t. : 14
 3. n.t. : rectification selon 7C/1, B 2 05 (2/3, 59B/1)
 4. n.t. : 2/1b
 5. n.t. : 2°cons.
+6. n. : 71
