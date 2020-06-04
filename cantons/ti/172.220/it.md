@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "172.220"
 title: "Regolamento sulle deleghe di competenze decisionali"
 lang: "it"
-version: "2020-03-17"
-source: "https://www.lexfind.ch/tolv/184138/it"
+version: "2020-06-05"
+source: "https://www.lexfind.ch/tolv/188545/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22192"
 format: "pdf"
 ---
@@ -1267,6 +1267,21 @@ no
 
 R
 
+341.100
+
+3
+
+emanare ordini di accompagnamento di condannati e
+disporre il loro collocamento in carcere
+
+DG
+
+UIPA
+
+no
+
+R
+
 341.110
 
 12 cpv. 1
@@ -1315,14 +1330,17 @@ L
 
 10 cpv. 4
 
-istituzione delle formazioni specialistiche
-
 CdS
 
 SMPP
 
 no
 
+istituzione delle formazioni specialistiche
+
+11
+
+172.220
 L
 
 520.100
@@ -1350,9 +1368,7 @@ DI
 SMPP
 
 no
-11
 
-172.220
 L
 
 520.100
@@ -1580,11 +1596,20 @@ generale
 
 sì
 
+12
+
+172.220
 L
 
 520.100
 
 53 lett. a
+
+R
+
+520.110
+
+R
 
 perseguimento delle infrazioni alla legislazione sulla
 protezione civile
@@ -1595,13 +1620,6 @@ SMPP
 
 sì
 
-12
-
-172.220
-R
-
-520.110
-
 2 cpv. 2 lett. organizzazione e coordinamento degli enti che
 a
 applicano la legislazione in materia di protezione civile
@@ -1611,8 +1629,6 @@ DI
 SMPP
 
 no
-
-R
 
 520.110
 
@@ -1781,14 +1797,17 @@ R
 
 16 cpv. 3
 
-decisioni sull’alienazione di materiale
-
 DI
 
 SMPP
 
 no
 
+decisioni sull’alienazione di materiale
+
+13
+
+172.220
 R
 
 520.110
@@ -1804,9 +1823,6 @@ SMPP
 
 no
 
-13
-
-172.220
 R
 
 520.110
@@ -1965,9 +1981,14 @@ CdS
 - fino a fr. 30’000: Comandante
 - fino a fr. 100’000: Dipartimento
 
+14
+
+172.220
 R
 
 561.360
+
+2
 
 acquisto e manutenzione apparecchi tecnici
 
@@ -1977,11 +1998,6 @@ CdS
 - fino a fr. 30’000: Comandante
 - fino a fr. 100’000: Dipartimento
 
-14
-
-2
-
-172.220
 L
 
 710.100
@@ -2060,17 +2076,9 @@ Art.
 
 L
 
-173.170
-
 4
 
-L
-
 173.170
-
-L
-
-482.100
 
 Oggetto
 
@@ -2089,6 +2097,13 @@ Sezione delle risorse umane
 
 no
 
+15
+
+172.220
+L
+
+173.170
+
 4
 
 la responsabilità per l’assunzione, la gestione e la firma di SRU
@@ -2100,19 +2115,20 @@ cantonale
 
 no
 
+L
+
+482.100
+
 11 cpv. 2
 
 multe
+
+DSS
 
 Ufficio del veterinario cantonale
 
 no
 
-DSS
-
-15
-
-172.220
 L
 
 801.100
@@ -4906,6 +4922,9 @@ ordini di risanamento e revisione impianti
 
 DT
 
+Ufficio della protezione delle acque
+e dell’approvigionamento idrico
+
 sì
 
 L
@@ -4919,9 +4938,9 @@ depurazione delle acque e di smaltimento dei rifiuti
 
 CdS
 
-Ufficio della protezione delle acque
-e dell’approvigionamento idrico
 fino a fr. 100’000: DA
+
+no
 
 L
 
@@ -5090,8 +5109,6 @@ DA
 no
 
 34
-
-no
 
 172.220
 L
@@ -6156,7 +6173,7 @@ BU 2010, 187; BU 2010, 190; BU 2010, 196; BU 2010, 502; BU 2011, 73; BU 2011, 10
 2013, 138; BU 2013, 300; BU 2013, 427; BU 2014, 50; BU 2014, 68; BU 2014, 115; BU 2014, 126-127; BU 2014, 285-286; BU 2014, 301; BU 2014, 366; BU
 2014, 440; BU 2014, 445; BU 2014, 456; BU 2015, 56; BU 2015, 139; BU 2015, 449; BU 2015, 472; BU 2015, 485; BU 2015, 589; BU 2016, 19; BU 2016,
 54-55; BU 2016, 184; BU 2016, 199; BU 2016, 409; BU 2016, 510; BU 2016, 524; BU 2017, 79; BU 2017, 209; BU 2017, 227; BU 2017, 313; BU 2017,
-337; BU 2018, 90; BU 2018, 206; BU 2018, 250; BU 2018, 286; BU 2018, 414; BU 2019, 433 BU 2019, 148; BU 2019, 342; BU 2019, 394; BU 2019,
-453; BU 2020, 80.
+337; BU 2018, 90; BU 2018, 206; BU 2018, 250; BU 2018, 286; BU 2018, 414; BU 2019, 43; BU 2019, 148; BU 2019, 342; BU 2019, 394; BU 2019, 453;
+BU 2020, 80; BU 2020, 192.
 
 41
