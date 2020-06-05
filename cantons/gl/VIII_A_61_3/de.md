@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII A/61/3"
 title: "Verordnung über Massnahmen zur Bekämpfung des Coronavirus (COVID-19) und dessen Auswirkungen im Kanton Glarus"
 lang: "de"
-version: "2020-05-20"
-source: "https://www.lexfind.ch/tolv/188316/de"
+version: "2020-06-06"
+source: "https://www.lexfind.ch/tolv/188536/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32379"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung über Massnahmen zur Bekämpfung des
 Coronavirus (COVID-19) und dessen Auswirkungen im
 Kanton Glarus
 (COVID-19-Verordnung GL)
-Vom 31. März 2020 (Stand 20. Mai 2020)
+Vom 31. März 2020 (Stand 6. Juni 2020)
 
 Der Regierungsrat,
 gestützt auf Artikel 99 Absatz 1 Buchstabe d der Verfassung des Kantons
@@ -104,10 +104,11 @@ Art. 5a *
 
 Überwachung der Schutzkonzepte *
 
-Zuständige kantonale Behörde für die Schliessung von einzelnen Einrichtungen oder das Verbieten von einzelnen Veranstaltungen gemäss Artikel 6a Absatz 5 COVID-19-Verordnung 2 ist das Departement Volkswirtschaft und Inneres.
+Zuständige kantonale Behörde für die Schliessung von einzelnen Einrichtungen oder das Verbieten von einzelnen Veranstaltungen gemäss Artikel 6d Absatz 5 COVID-19-Verordnung 2 ist das Departement Volkswirtschaft und Inneres. *
 2
 Zuständige kantonale Behörde für die Überwachung der Umsetzung der
-Schutzkonzepte gemäss Artikel 5 Absatz 4 und Artikel 5a Absatz 4 COVID19-Verordnung 2 ist das Departement Bildung und Kultur. *
+Schutzkonzepte gemäss Artikel 5 Absatz 4 COVID-19-Verordnung 2 ist das
+Departement Bildung und Kultur. *
 1
 
 1)
@@ -124,13 +125,10 @@ Art. 6
 Ausnahmebewilligungen
 
 Zuständige kantonale Behörde für die Bewilligung von Ausnahmen gemäss
-Artikel 7 COVID-19-Verordnung 2 ist:
-a.
-für Verbote nach Artikel 5 COVID-19-Verordnung 2 das Departement
-Bildung und Kultur;
-b.
-für Verbote nach Artikel 6 COVID-19-Verordnung 2 das Departement
-Volkswirtschaft und Inneres.
+Artikel 7 COVID-19-Verordnung 2 ist das Departement Volkswirtschaft und
+Inneres. *
+a. * ……
+b. * ……
 1
 
 3. Massnahmen gegenüber Einrichtungen der
@@ -216,29 +214,25 @@ Rechts (Debitoren) beträgt 120 Tage. Vorbehalten bleiben die Zahlungsfristen f�
 Bei Ratenzahlungen oder der Stundung von Forderungen gemäss Artikel 10 Finanzhaushaltgesetz wird bis am 31. Dezember 2020 kein Zins erho ben.
 1
 
+Art. 11a * Ausfallentschädigungen für Institutionen der familienergänzenden Kinderbetreuung
+Über Gesuche um Ausfallentschädigungen gestützt auf die Verordnung
+des Bundesrates über die Abfederung der wirtschaftlichen Auswirkungen
+der Massnahmen zur Bekämpfung des Coronavirus auf die institutionelle familienergänzende Kinderbetreuung (Covid-19-Verordnung familienergänzende Kinderbetreuung)2) entscheidet das Departement Bildung und Kultur.
+1
+
 1)
+2)
 
 4
 
 GS VI A/1/2
+SR 862.1
 
 VIII A/61/3
 5. Massnahmen in der kantonalen Verwaltung
-Art. 12
+Art. 12 *
 
-Abweichungen von der Personalverordnung
-
-In Abweichung von der Personalverordnung (PV)2) gelten für die Angestellten des Kantons folgende Bestimmungen:
-a.
-die angestellte Person hat pro Fall Anspruch auf bis zu fünf (anstatt
-drei) Tage bezahlten Urlaub bei Krankheit eigener Kinder oder bei
-Krankheit pflegebedürftiger Familienmitglieder, wenn die Hilfeleistung
-nicht von einer anderen Person wahrgenommen werden kann (in Abweichung zu Art. 16 Abs. 2 Bst. e PV);
-b. * ……
-c.
-für Dienstfahrten sind nach Möglichkeit private Motorfahrzeuge zu benützen (in Abweichung zu Art. 99 Abs. 1 PV);
-d. * die Parkgebühren von Angestellten werden als Spesen vergütet.
-1
+……
 
 6. Strafbestimmungen
 Art. 13
@@ -265,15 +259,11 @@ Art. 15
 
 Geltungsdauer
 
-Die Bestimmungen von Artikel 1, 2, 4, 5, 10, 11 und 12 gelten bis zum
+Die Bestimmungen von Artikel 1, 2, 4, 5, 10, 11 und 11a gelten bis zum
 31. Dezember 2020. *
 2
-Im Übrigen gilt die Verordnung bis am 8. Juni 2020. *
+Im Übrigen gilt die Verordnung bis am 5. Juli 2020. *
 1
-
-2)
-
-GS II A/6/2
 
 5
 
@@ -530,6 +520,96 @@ geändert
 
 SBE 2020 17
 
+02.06.2020
+
+06.06.2020
+
+Art. 5a Abs. 1
+
+geändert
+
+SBE 2020 19
+
+02.06.2020
+
+06.06.2020
+
+Art. 5a Abs. 2
+
+geändert
+
+SBE 2020 19
+
+02.06.2020
+
+06.06.2020
+
+Art. 6 Abs. 1
+
+geändert
+
+SBE 2020 19
+
+02.06.2020
+
+06.06.2020
+
+Art. 6 Abs. 1, a.
+
+aufgehoben
+
+SBE 2020 19
+
+02.06.2020
+
+06.06.2020
+
+Art. 6 Abs. 1, b.
+
+aufgehoben
+
+SBE 2020 19
+
+02.06.2020
+
+06.06.2020
+
+Art. 11a
+
+eingefügt
+
+SBE 2020 19
+
+02.06.2020
+
+06.06.2020
+
+Art. 12
+
+aufgehoben
+
+SBE 2020 19
+
+02.06.2020
+
+06.06.2020
+
+Art. 15 Abs. 1
+
+geändert
+
+SBE 2020 19
+
+02.06.2020
+
+06.06.2020
+
+Art. 15 Abs. 2
+
+geändert
+
+SBE 2020 19
+
 6
 
 VIII A/61/3
@@ -585,6 +665,16 @@ Sachüberschrift geänd.
 
 SBE 2020 15
 
+Art. 5a Abs. 1
+
+02.06.2020
+
+06.06.2020
+
+geändert
+
+SBE 2020 19
+
 Art. 5a Abs. 2
 
 05.05.2020
@@ -594,6 +684,46 @@ Art. 5a Abs. 2
 eingefügt
 
 SBE 2020 15
+
+Art. 5a Abs. 2
+
+02.06.2020
+
+06.06.2020
+
+geändert
+
+SBE 2020 19
+
+Art. 6 Abs. 1
+
+02.06.2020
+
+06.06.2020
+
+geändert
+
+SBE 2020 19
+
+Art. 6 Abs. 1, a.
+
+02.06.2020
+
+06.06.2020
+
+aufgehoben
+
+SBE 2020 19
+
+Art. 6 Abs. 1, b.
+
+02.06.2020
+
+06.06.2020
+
+aufgehoben
+
+SBE 2020 19
 
 Art. 7
 
@@ -715,6 +845,26 @@ geändert
 
 SBE 2020 17
 
+Art. 11a
+
+02.06.2020
+
+06.06.2020
+
+eingefügt
+
+SBE 2020 19
+
+Art. 12
+
+02.06.2020
+
+06.06.2020
+
+aufgehoben
+
+SBE 2020 19
+
 Art. 12 Abs. 1, b.
 
 05.05.2020
@@ -755,6 +905,16 @@ geändert
 
 SBE 2020 15
 
+Art. 15 Abs. 1
+
+02.06.2020
+
+06.06.2020
+
+geändert
+
+SBE 2020 19
+
 Art. 15 Abs. 2
 
 14.04.2020
@@ -784,5 +944,15 @@ Art. 15 Abs. 2
 geändert
 
 SBE 2020 15
+
+Art. 15 Abs. 2
+
+02.06.2020
+
+06.06.2020
+
+geändert
+
+SBE 2020 19
 
 7
