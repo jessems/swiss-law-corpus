@@ -1,157 +1,154 @@
 ---
 jurisdiction: "ZG"
 number: "154.29"
-title: "Reglement über die Nutzung von Telefongeräten in der kantonalen Verwaltung und bei den Gerichten"
+title: "Verordnung über die Nutzung von Mobil- und Festnetztelefonen"
 lang: "de"
-version: "2016-08-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/154.29/versions/1550/show_as_json"
+version: "2020-06-06"
+source: "https://bgs.zg.ch/api/de/texts_of_law/154.29/versions/2105/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21263"
 format: "lexwork"
 ---
 
 154.29
 
-Reglement<br>über die Nutzung von Telefongeräten in der kantonalen Verwaltung und bei den Gerichten \*
+Verordnung<br>über die Nutzung von Mobil- und Festnetztelefonen
 
-Vom 8. Juni 2010 (Stand 1. August 2016)
+(Telefonnutzungsverordnung, TNV)
+
+Vom 2. Juni 2020 (Stand 6. Juni 2020)
 
 Der Regierungsrat des Kantons Zug,
 
-gestützt auf § 6 Abs. 1 des Organisationsgesetzes vom 29. Oktober 1998[^1], §§ 1 Abs. 3 und 56 des Personalgesetzes vom 1. September 1994[^2], § 3a Abs. 1 der Personalverordnung vom 12. Dezember 1994[^3] sowie im Einvernehmen mit dem Obergericht und dem Verwaltungsgericht, \*
+gestützt auf § 6 Abs. 1 des Gesetzes über die Organisation der Staatsverwaltung (Organisationsgesetz, OG) vom 29. Oktober 1998[^1] und §§ 1 Abs. 3 und 56 des Gesetzes über das Arbeitsverhältnis des Staatspersonals (Personalgesetz, PG) vom 1. September 1994[^2] sowie im Einvernehmen mit dem Obergericht und dem Verwaltungsgericht,
 
 beschliesst:
 
-###### § 1 Festnetz-Telefonie; Zweck, Nutzung und Datenbearbeitung
+# 1. Allgemeines
 
-<sup>1</sup>
+###### § 1 Gegenstand
 
-- a) Festnetz-Telefone des Kantons stehen den Mitarbeitenden für ihre dienstliche Tätigkeit zur Verfügung.
-- b) Aus wichtigen Gründen dürfen Mitarbeitende während der Arbeitszeit private Gespräche über die Festnetz-Telefone führen. Nicht gestattet ist die Nutzung des Telefons zu privaten gewerblichen Zwecken.
-- c) \* …
-- d) \* Die Dienststelle Telefonie des Amtes für Informatik und Organisation übernimmt die Randdaten aller ein- und ausgehenden Verbindungen über Festnetz-Telefonie vom Provider der Fernmeldedienste (anrufende und angerufene Nummer, Zeitpunkt und Datum, Dauer der Verbindung, anfallende Gebühren).
-- e) \* Die Dienststelle Telefonie löscht die Randdaten gemäss Bst. d nach sechs Monaten.
+<sup>1</sup> Diese Verordnung regelt:
 
-###### § 2 Mobilnetz-Verbindungen; Zweck, Nutzung und Datenbearbeitung \*
+- a) die Nutzung von Mobil- und Festnetztelefonen;
+- b) die Synchronisation von Exchange-Daten des Kantons (E-Mail, Kalender und Kontakte);
+- c) die Berechtigung für den Bezug eines kantonalen Mobiltelefons; und
+- d) die Kostentragung bzw. Entschädigung durch den Kanton.
 
-<sup>1</sup>
+###### § 2 Geltungsbereich
 
-- a) \* Geräte für den örtlich ungebundenen Sprach- und Datenverkehr stehen den Mitarbeitenden für ihre Tätigkeit zur Verfügung, wenn ein erhebliches dienstliches Interesse nachgewiesen wird. Die Antragstellung hat mittels Formulars der Dienststelle Telefonie zu erfolgen. Es besteht kein Rechtsanspruch auf Erteilung einer Bewilligung.
-- b) \* Im Streitfall entscheidet die Direktionsvorsteherin bzw. der Direktionsvorsteher über die Berechtigung. Bei den Gerichten entscheidet die Präsidentin bzw. der Präsident des Obergerichts resp. des Verwaltungsgerichts.
-- c) Die Nutzung dieser Geräte zu privaten Zwecken ist im Sinne der Verordnung über die Benutzung von elektronischen Kommunikationsmitteln im Arbeitsverhältnis (E-Mail und Abruf von Webseiten) vom 17. Dezember 2002[^4] erlaubt. Die Vorschriften bezüglich Datenschutz und Datensicherheit sind einzuhalten.
-- d) \* Der Verlust eines Gerätes ist sofort der Dienststelle Telefonie bzw. bei Geräten von Polizeiangehörigen der Zuger Polizei zu melden. Ausserhalb der Servicezeiten der Dienststelle Telefonie ist der Verlust der Zuger Polizei zu melden.
-- e) \* Mitarbeitende der Verwaltung und der Gerichte ohne kantonales Mobiltelefon können nach Möglichkeit eine private Mobiltelefonnummer in den Vertrag zwischen dem Kanton und dem Provider der Fernmeldedienste betreffend CorporateMobile Network einbringen. Die Rechnungstellung erfolgt in diesem Fall durch den Provider der Fernmeldedienste an die private Adresse der Mitarbeiterin bzw. des Mitarbeiters.
-- f) \* Die Dienststelle Telefonie übernimmt die Randdaten aller ein- und ausgehenden Mobil-Telefonie-Verbindungen vom Provider der Fernmeldedienste (anrufende und angerufene Nummer, Zeitpunkt und Datum, Dauer der Verbindung, anfallende Gebühren).
-- g) \* Die Dienststelle Telefonie löscht die Randdaten gemäss Bst. f nach sechs Monaten.
+<sup>1</sup> Die Verordnung gilt für die kantonale Verwaltung, die Justiz (Obergericht und Verwaltungsgericht inklusive unterstellte Stellen), die Datenschutzstelle und die Ombudsstelle.
 
-###### § 3 Technische Betreuung
+<sup>2</sup> Sie gilt nicht für die vom Kanton zur Verfügung gestellten mobilen Arbeitsplatzgeräte, die mobilen Geräte der Zuger Polizei sowie mobile Geräte, die zur Steuerung technischer Prozesse oder die Dateneingabe in Fachanwendungen benötigt werden.
 
-<sup>1</sup>
+###### § 3 Private Nutzung während der Arbeitszeit
 
-- a) \* Die Dienststelle Telefonie überwacht die Abgabe und den technischen Betrieb sowohl der Festnetz-Telefone als auch der örtlich ungebundenen Geräte. Der Zuger Polizei kommt diese Aufgabe zu, soweit es sich um örtlich ungebundene Geräte ihrer Mitarbeitenden handelt.
-- b) \* …
+<sup>1</sup> Eine zeitlich geringfügige private Nutzung von Mobil- und Festnetztelefonen ist erlaubt.
 
-###### § 4 Missbrauchsbekämpfung
+<sup>2</sup> Die private Nutzung darf die Arbeitsleistung nicht beeinträchtigen.
 
-<sup>1</sup>
+# 2. Mobiltelefone zur Synchronisation von Exchange-Daten
 
-- a) \* Über ungewöhnliche Vorkommnisse darf die Finanzdirektion mit schriftlicher Einwilligung des Personalamtes die Vorgesetzte bzw. den Vorgesetzten der Mitarbeiterin oder des Mitarbeiters informieren. Vorbehalten bleibt die Einsichtnahme der Dienststelle Telefonie in Randdaten zur Behebung von technischen Störungen.
-- b) \* Bei konkretem Verdacht auf übermässiges privates Telefonieren während der Arbeitszeit kann die Vorgesetzte bzw. der Vorgesetzte mit schriftlicher Einwilligung des Personalamtes im Einzelfall die Auswertung der Randdaten des Telefonanschlusses anordnen. Die letzten vier Ziffern der angewählten Rufnummer dürfen der Vorgesetzten bzw. dem Vorgesetzten nicht bekannt gegeben werden. Die Randdaten dürfen ab dem Zeitpunkt der Anordnung rückwirkend für einen Zeitraum bis maximal vier Wochen und zukünftig bis maximal drei Monate ausgewertet werden. In beiden Fällen ist die Mitarbeiterin bzw. der Mitarbeiter im Zeitpunkt der Anordnung durch das Personalamt zu informieren.
-- c) \* Im Übrigen richtet sich die Überwachung des Fernmeldeverkehrs nach den Bestimmungen der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (StPO)[^5] und dem Bundesgesetz betreffend die Überwachung des Post- und Fernmeldeverkehrs vom 6. Oktober 2000 (BÜPF)[^6].
+###### § 4 Private und kantonale Mobiltelefone
 
-###### § 5 Hinweis auf Beschaffungen
+<sup>1</sup> Alle Mitarbeitenden können den Anschluss eines privaten Mobiltelefons an das Verwaltungsnetzwerk zur Synchronisation von Exchange-Daten beantragen.
 
-<sup>1</sup>
+<sup>2</sup> Bestätigt die vorgesetzte Stelle eine dienstliche Notwendigkeit des Gebrauchs, können Mitarbeitende zur Synchronisation von Exchange-Daten:
 
-- a) \* Alle Festnetzgeräte und örtlich ungebundenen Geräte beschafft die Dienststelle Telefonie, mit Ausnahme von privaten Mobiltelefonen und den örtlich ungebundenen Geräten der Zuger Polizei, die in den Vertrag zwischen dem Kanton und dem Provider der Fernmeldedienste eingebunden sind.
-- b) Die Geräte bleiben im Eigentum des Kantons, private Geräte übernimmt der Kanton nicht.
-- c) \* Die Dienststelle Telefonie stellt technische Anleitungen für den Betrieb der Geräte zur Verfügung, soweit diese für eine effiziente und sichere Nutzung sinnvoll und nötig sind.
+- a) ein vom Amt für Informatik und Organisation (AIO) bestimmtes kantonales Mobiltelefon mit kantonalem Standardabonnement beantragen; oder
+- b) den Anschluss ihres privaten Mobiltelefons beantragen und entweder bei ihrem privaten Provider bleiben oder den Wechsel ihrer privaten Mobiltelefonnummer auf das kantonale Standardabonnement beantragen.
 
-###### § 6 Verrechnung von Kosten
+<sup>3</sup> Eine dienstliche Notwendigkeit des Gebrauchs liegt vor, wenn die Mitarbeiterin bzw. der Mitarbeiter:
 
-<sup>1</sup>
+- a) das Mobiltelefon als Arbeitsinstrument benötigt; oder
+- b) ganzjährig auch ausserhalb des Arbeitsplatzes oder des üblichen Arbeitszeitrahmens erreichbar sein muss.
 
-- a) \* Die Kosten für die Nutzung von Festnetz-Telefonen übernimmt der Kanton.
-- b) \* Die Kosten für die Nutzung von Geräten für den örtlich ungebundenen Sprach- und Datenverkehr übernimmt der Kanton bis zu einer maximalen, monatlichen Limite. Die Limiten werden von der Finanzdirektion nach Geräteart festgelegt. Sie richten sich nach der Kostenentwicklung im entsprechenden Markt.
-- c) \* Die Dienststelle Telefonie kann Rufnummern, die erhöhte Gebühren verursachen sperren.
-- d) \* Mittels Formulars der Dienststelle Telefonie kann bei entsprechender geschäftlicher Notwendigkeit eine befristete oder unbefristete Erhöhung der monatlichen Limiten beantragt werden. Eine rückwirkende Erhöhung ist nicht möglich.
-- e) \* Die Dienststelle Telefonie erstellt für die interne Leistungsverrechnung für jede Kostenstelle Auszüge über die monatlichen, pro örtlich ungebundenem Gerät angefallenen Gesamtgebühren. Die Mitarbeitenden erhalten einen monatlichen Auszug über die Gebühren ihres Anschlusses. Gebühren, welche die monatlichen Limiten übersteigen, werden den Mitarbeitenden belastet.
-- f) \* Die Kosten für Geräte, welche lediglich den Datenverkehr ermöglichen, übernimmt der Kanton.
+###### § 5 Bewilligungspflicht
 
-###### § 7 Übergangs- und Schlussbestimmung
+<sup>1</sup> Bewilligungspflichtig sind:
 
-<sup>1</sup>
+- a) der erstmalige Anschluss eines privaten Mobiltelefons an das Verwaltungsnetzwerk, sofern eine dienstliche Notwendigkeit des Gebrauchs geltend gemacht wird;
+- b) die erstmalige Zurverfügungstellung eines kantonalen Mobiltelefons; und
+- c) der erstmalige Ersatz eines bei Inkrafttreten der vorliegenden Verordnung bereits bewilligten kantonalen Mobiltelefons.
 
-- a) Der Beschluss des Regierungsrats vom 16. September 2003 betreffend Nutzung des Telefons am Arbeitsplatz; Handhabung der Telefonranddaten, wird aufgehoben[^7].
-- b) Dieser Beschluss tritt am 1. Juli 2010 in Kraft. Er wird ins Personalhandbuch (elektronische Form) integriert und in die Gesetzessammlung aufgenommen.
+###### § 6 Antragstellung und Bewilligungsverfahren
 
-GS 30, 503
+<sup>1</sup> Die Antragstellung und der Nachweis der dienstlichen Notwendigkeit des Gebrauchs haben mittels elektronischen Formulars der Dienststelle Telefonie des AIO zu erfolgen.
+
+<sup>2</sup> Bei bewilligungspflichtigen Anträgen erfolgt der Entscheid durch die Amtsleitung des AIO, bei der Justiz durch die Präsidien des Obergerichts resp. des Verwaltungsgerichts, bei der Datenschutzstelle und der Ombudsstelle durch deren Leitung. Vor einem ablehnenden Entscheid wird die beantragende Stelle angehört.
+
+###### § 7 Ersatz und Wechsel von Mobiltelefonen
+
+<sup>1</sup> Kantonale Mobiltelefone werden erst am Ende ihrer Lebensdauer durch ein anderes kantonales Mobiltelefon ersetzt. Ein Wechsel auf ein privates Mobiltelefon ist jederzeit möglich
+
+###### § 8 Beschaffung, Betrieb und Support
+
+<sup>1</sup> Die Dienststelle Telefonie ist zuständig für die Beschaffung der kantonalen Mobiltelefone und überwacht deren Abgabe. Die kantonalen Mobiltelefone bleiben im Eigentum des Kantons. Private Mobiltelefone werden nicht übernommen.
+
+<sup>2</sup> Die Dienststelle Telefonie stellt den technischen Betrieb und Support für die kantonalen Mobiltelefone sicher. Für kantonale und private Mobiltelefone leistet sie Support beim Anschluss an das Verwaltungsnetzwerk.
+
+###### § 9 Abonnementsverwaltung
+
+<sup>1</sup> Bei Mobiltelefonen mit kantonalem Abonnement erfolgt die Rechnungstellung für die Abonnementsgebühren durch den Provider der Fernmeldedienste direkt an die private Adresse.
+
+<sup>2</sup> Die Dienststelle Telefonie kann in der Abonnementsverwaltung den PUK (elektronischer Schlüssel für die Entsperrung der SIM-Karte) abfragen, die SIM-Karte sperren oder ersetzen. Ferner kann sie Rufnummern sperren, die erhöhte Gebühren verursachen.
+
+###### § 10 Abonnements- und Geräteentschädigung
+
+<sup>1</sup> Bei Mitarbeitenden mit kantonalem Mobiltelefon vergütet der Kanton die Kosten des von der Finanzdirektion festgelegten kantonalen Standardabonnements. Bei Mitarbeitenden mit angeschlossenem privaten Mobiltelefon und nachgewiesener dienstlicher Notwendigkeit des Gebrauchs entrichtet der Kanton zudem eine monatliche Geräteentschädigung.
+
+<sup>2</sup> Die Geräteentschädigung wird von der Finanzdirektion festgelegt und richtet sich nach der Kostenentwicklung im entsprechenden Markt.
+
+<sup>3</sup> Sofern aus dienstlichen Gründen notwendig, kann die vorgesetzte Stelle eine befristete oder unbefristete Erhöhung der Abonnementsentschädigung beantragen. Der Entscheid über die Erhöhung erfolgt durch die Amtsleitung des AIO, bei der Justiz durch die Präsidien des Obergerichts resp. des Verwaltungsgerichts, bei der Datenschutzstelle und der Ombudsstelle durch deren Leitung. Eine rückwirkende Erhöhung ist nicht möglich.
+
+###### § 11 Überwachung der IT-Infrastruktur
+
+<sup>1</sup> Um die Sicherheit der Systeme sicherzustellen, führt die Dienststelle Telefonie laufend automatisierte, anonymisierte Überwachungen der IT-Infrastruktur in Form von Protokollierungen durch.
+
+<sup>2</sup> Überwacht wird, ob die Mobiltelefone die verlangte Betriebssystemversion und die korrekten App-Versionen aufweisen. Überwacht wird ferner die Anzahl gescheiterter Anmeldeversuche.
+
+###### § 12 Verlust, Diebstahl oder Veräusserung
+
+<sup>1</sup> Der Verlust oder Diebstahl eines an das kantonale Netzwerk angeschlossenen Mobiltelefons ist sofort der Dienststelle Telefonie zu melden. Das Gleiche gilt bei beabsichtigter Veräusserung eines angeschlossenen privaten Mobiltelefons. Ausserhalb der Servicezeiten der Dienststelle Telefonie hat die Meldung an die Zuger Polizei zu erfolgen.
+
+<sup>2</sup> Bei einem Mobiltelefon mit privatem Abonnement ist von den Mitarbeitenden zudem die SIM-Karte beim jeweiligen Provider sperren zu lassen.
+
+<sup>3</sup> Bei einem kantonalen Mobiltelefon haben die Dienststelle Telefonie und die Zuger Polizei das Recht zur Fernlöschung des kompletten Geräts. Bei einem privaten Mobiltelefon werden nur die vom Kanton bereitgestellten Apps und Daten gelöscht. Sofern die Mitarbeiterin bzw. der Mitarbeiter dies ausdrücklich verlangt, ist auch eine Komplettlöschung möglich.
+
+###### § 13 Wegfall der dienstlichen Notwendigkeit des Gebrauchs
+
+<sup>1</sup> Kantonale Mobiltelefone sind bei Beendigung des Arbeitsverhältnisses, bei einem Wechsel auf ein privates Mobiltelefon oder bei Wegfall der dienstlichen Notwendigkeit des Gebrauchs inklusive SIM-Karte der Dienststelle Telefonie zurückzugeben.
+
+<sup>2</sup> Bei privaten Mobiltelefonen sperrt die Dienststelle Telefonie im Falle einer Beendigung des Arbeitsverhältnisses die Synchronisation von Exchange-Daten und löscht die vom Kanton bereitgestellten Apps und Daten.
+
+<sup>3</sup> Wird die Mobiltelefonnummer bei kantonalen Mobiltelefonen bzw. bei privaten Mobiltelefonen mit kantonalem Abonnement von der jeweiligen Mitarbeiterin bzw. vom jeweiligen Mitarbeiter nicht in einen anderen Vertrag portiert, beendet die Dienststelle Telefonie das entsprechende Abonnement und deaktiviert die Mobiltelefonnummer spätestens nach 30 Tagen.
+
+# 3. Festnetztelefone
+
+###### § 14 Beschaffung, Betrieb, Support und Vergütung
+
+<sup>1</sup> Die Dienststelle Telefonie beschafft die Festnetztelefone, überwacht deren Abgabe und stellt den technischen Betrieb und Support sicher.
+
+<sup>2</sup> Die Kosten für die Nutzung von Festnetztelefonen trägt der Kanton. Die Dienststelle Telefonie kann Rufnummern sperren, die erhöhte Gebühren verursachen.
+
+###### § 15 Randdatenerhebung
+
+<sup>1</sup> Die Dienststelle Telefonie übernimmt die Randdaten aller ein- und ausgehenden Verbindungen vom Provider der Fernmeldedienste (anrufende und angerufene Nummer, Zeitpunkt und Datum, Dauer der Verbindung, angefallene Gebühren).
+
+<sup>2</sup> Sie kann zur Behebung von technischen Störungen und zu Verrechnungszwecken Einsicht in die Randdaten nehmen. Sie löscht die übernommenen Randdaten nach sechs Monaten.
+
+GS 2020/027
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
-| 08.06.2010 | 01.07.2010 | Erlass | Erstfassung | GS 30, 503 |
-| 07.06.2016 | 01.08.2016 | Erlasstitel | geändert | GS 2016/020 |
-| 07.06.2016 | 01.08.2016 | Ingress | geändert | GS 2016/020 |
-| 07.06.2016 | 01.08.2016 | § 1 Abs. 1, c) | aufgehoben | GS 2016/020 |
-| 07.06.2016 | 01.08.2016 | § 1 Abs. 1, d) | geändert | GS 2016/020 |
-| 07.06.2016 | 01.08.2016 | § 1 Abs. 1, e) | geändert | GS 2016/020 |
-| 07.06.2016 | 01.08.2016 | § 2 | Titel geändert | GS 2016/020 |
-| 07.06.2016 | 01.08.2016 | § 2 Abs. 1, a) | geändert | GS 2016/020 |
-| 07.06.2016 | 01.08.2016 | § 2 Abs. 1, b) | geändert | GS 2016/020 |
-| 07.06.2016 | 01.08.2016 | § 2 Abs. 1, d) | geändert | GS 2016/020 |
-| 07.06.2016 | 01.08.2016 | § 2 Abs. 1, e) | geändert | GS 2016/020 |
-| 07.06.2016 | 01.08.2016 | § 2 Abs. 1, f) | eingefügt | GS 2016/020 |
-| 07.06.2016 | 01.08.2016 | § 2 Abs. 1, g) | eingefügt | GS 2016/020 |
-| 07.06.2016 | 01.08.2016 | § 3 Abs. 1, a) | geändert | GS 2016/020 |
-| 07.06.2016 | 01.08.2016 | § 3 Abs. 1, b) | aufgehoben | GS 2016/020 |
-| 07.06.2016 | 01.08.2016 | § 4 Abs. 1, a) | geändert | GS 2016/020 |
-| 07.06.2016 | 01.08.2016 | § 4 Abs. 1, b) | geändert | GS 2016/020 |
-| 07.06.2016 | 01.08.2016 | § 4 Abs. 1, c) | geändert | GS 2016/020 |
-| 07.06.2016 | 01.08.2016 | § 5 Abs. 1, a) | geändert | GS 2016/020 |
-| 07.06.2016 | 01.08.2016 | § 5 Abs. 1, c) | geändert | GS 2016/020 |
-| 07.06.2016 | 01.08.2016 | § 6 Abs. 1, a) | geändert | GS 2016/020 |
-| 07.06.2016 | 01.08.2016 | § 6 Abs. 1, b) | geändert | GS 2016/020 |
-| 07.06.2016 | 01.08.2016 | § 6 Abs. 1, c) | geändert | GS 2016/020 |
-| 07.06.2016 | 01.08.2016 | § 6 Abs. 1, d) | eingefügt | GS 2016/020 |
-| 07.06.2016 | 01.08.2016 | § 6 Abs. 1, e) | eingefügt | GS 2016/020 |
-| 07.06.2016 | 01.08.2016 | § 6 Abs. 1, f) | eingefügt | GS 2016/020 |
+| 02.06.2020 | 06.06.2020 | Erlass | Erstfassung | GS 2020/027 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
-| Erlass | 08.06.2010 | 01.07.2010 | Erstfassung | GS 30, 503 |
-| Erlasstitel | 07.06.2016 | 01.08.2016 | geändert | GS 2016/020 |
-| Ingress | 07.06.2016 | 01.08.2016 | geändert | GS 2016/020 |
-| § 1 Abs. 1, c) | 07.06.2016 | 01.08.2016 | aufgehoben | GS 2016/020 |
-| § 1 Abs. 1, d) | 07.06.2016 | 01.08.2016 | geändert | GS 2016/020 |
-| § 1 Abs. 1, e) | 07.06.2016 | 01.08.2016 | geändert | GS 2016/020 |
-| § 2 | 07.06.2016 | 01.08.2016 | Titel geändert | GS 2016/020 |
-| § 2 Abs. 1, a) | 07.06.2016 | 01.08.2016 | geändert | GS 2016/020 |
-| § 2 Abs. 1, b) | 07.06.2016 | 01.08.2016 | geändert | GS 2016/020 |
-| § 2 Abs. 1, d) | 07.06.2016 | 01.08.2016 | geändert | GS 2016/020 |
-| § 2 Abs. 1, e) | 07.06.2016 | 01.08.2016 | geändert | GS 2016/020 |
-| § 2 Abs. 1, f) | 07.06.2016 | 01.08.2016 | eingefügt | GS 2016/020 |
-| § 2 Abs. 1, g) | 07.06.2016 | 01.08.2016 | eingefügt | GS 2016/020 |
-| § 3 Abs. 1, a) | 07.06.2016 | 01.08.2016 | geändert | GS 2016/020 |
-| § 3 Abs. 1, b) | 07.06.2016 | 01.08.2016 | aufgehoben | GS 2016/020 |
-| § 4 Abs. 1, a) | 07.06.2016 | 01.08.2016 | geändert | GS 2016/020 |
-| § 4 Abs. 1, b) | 07.06.2016 | 01.08.2016 | geändert | GS 2016/020 |
-| § 4 Abs. 1, c) | 07.06.2016 | 01.08.2016 | geändert | GS 2016/020 |
-| § 5 Abs. 1, a) | 07.06.2016 | 01.08.2016 | geändert | GS 2016/020 |
-| § 5 Abs. 1, c) | 07.06.2016 | 01.08.2016 | geändert | GS 2016/020 |
-| § 6 Abs. 1, a) | 07.06.2016 | 01.08.2016 | geändert | GS 2016/020 |
-| § 6 Abs. 1, b) | 07.06.2016 | 01.08.2016 | geändert | GS 2016/020 |
-| § 6 Abs. 1, c) | 07.06.2016 | 01.08.2016 | geändert | GS 2016/020 |
-| § 6 Abs. 1, d) | 07.06.2016 | 01.08.2016 | eingefügt | GS 2016/020 |
-| § 6 Abs. 1, e) | 07.06.2016 | 01.08.2016 | eingefügt | GS 2016/020 |
-| § 6 Abs. 1, f) | 07.06.2016 | 01.08.2016 | eingefügt | GS 2016/020 |
+| Erlass | 02.06.2020 | 06.06.2020 | Erstfassung | GS 2020/027 |
 
 [^1]: BGS 153.1
 [^2]: BGS 154.21
-[^3]: BGS 154.211
-[^4]: BGS 154.28
-[^5]: SR 312.0
-[^6]: SR 780.1
-[^7]: nicht in GS
