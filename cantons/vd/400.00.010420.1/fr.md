@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "400.00.010420.1"
 title: "ARRÊTÉ sur les mesures prises dans le domaine de l'enseignement postobligatoire dans le cadre de la lutte contre le coronavirus (COVID-19)"
 lang: "fr"
-version: "2020-05-13"
-source: "https://www.lexfind.ch/tolv/188264/fr"
+version: "2020-06-06"
+source: "https://www.lexfind.ch/tolv/188549/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32405"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 13.05.2020 (Actuelle)
-Document généré le : 15.05.2020
+Entrée en vigueur dès le 06.06.2020 (Actuelle)
+Document généré le : 06.06.2020
 
 ARRÊTÉ
 400.00.010420.1
@@ -137,7 +137,7 @@ de l'Ecole de maturité à l'issue de la 1re année sont annulées pour l'année
 
 Art. 3a
 
-Reprise de l'activité en présentiel 1
+Reprise de l'activité en présentiel 1, 2
 
 1 Le département édicte par voie de directive les mesures permettant la reprise progressive des
 
@@ -155,7 +155,7 @@ et des effectifs partiels des classes.
 
 en oeuvre et le suivi du plan de protection cantonal.
 
-5 Le département surveille la mise en oeuvre dudit plan, conformément à l'article 5a, alinéa 4 de
+5 Le département surveille la mise en oeuvre dudit plan, conformément à l'article 5, alinéa 7 de
 
 l'ordonnance 2 COVID-19.
 
@@ -177,7 +177,9 @@ Entrée en vigueur
 1 Le présent arrêté entre en vigueur le 2 avril 2020 et est en vigueur jusqu'au 31 juillet 2020.
 
 1
+2
 
 Modifié par le arrêté du 13.05.2020 entré en vigueur le 13.05.2020
+Modifié par le arrêté du 03.06.2020 entré en vigueur le 06.06.2020
 
 3
