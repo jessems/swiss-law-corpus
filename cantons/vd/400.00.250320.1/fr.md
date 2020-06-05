@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "400.00.250320.1"
 title: "ARRÊTÉ sur les mesures d’accompagnement dans le domaine de l’enseignement obligatoire visant à atténuer les conséquences des mesures prises pour lutter contre le coronavirus (COVID-19)"
 lang: "fr"
-version: "2020-05-11"
-source: "https://www.lexfind.ch/tolv/188301/fr"
+version: "2020-06-06"
+source: "https://www.lexfind.ch/tolv/211074/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32406"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 11.05.2020 (Actuelle)
-Document généré le : 15.05.2020
+Entrée en vigueur dès le 06.06.2020 (Actuelle)
+Document généré le : 06.12.2021
 
 ARRÊTÉ
 400.00.250320.1
@@ -20,22 +20,43 @@ des mesures prises pour lutter contre le coronavirus (COVID19)
 du 25 mars 2020
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 vu l'article 40, alinéa 2, lettre b de la loi fédérale sur la lutte contre les maladies transmissibles
-de l'homme (loi sur les épidémies)
+de l'homme (loi sur les épidémies) [A]
 vu l'ordonnance 2 du Conseil fédéral sur les mesures destinées à lutter contre le coronavirus
-(COVID-19) (Ordonnance 2 – COVID-19)
-vu l'article 125 de la Constitution du Canton de Vaud
-vu l'article 26a de la loi du sur l'organisation du Conseil d'Etat
-vu la loi sur la protection de la population
-vu la loi sur l'enseignement obligatoire
-vu le règlement d'application de la loi sur l'enseignement obligatoire
-vu les articles 86 du règlement des gymnases et 112 du règlement d'application de la loi sur la
-formation professionnelle
+(COVID-19) (Ordonnance 2 – COVID-19) [B]
+vu l'article 125 de la Constitution du Canton de Vaud [C]
+vu l'article 26a de la loi du sur l'organisation du Conseil d'Etat [D]
+vu la loi sur la protection de la population [E]
+vu la loi sur l'enseignement obligatoire [F]
+vu le règlement d'application de la loi sur l'enseignement obligatoire [G]
+vu les articles 86 du règlement des gymnases [H] et 112 du règlement d'application de la loi sur
+la formation professionnelle [H]
 vu l'arrêté du 18 mars 2020 d'application de l'ordonnance fédérale 2 sur les mesures destinées
 à lutter contre le coronavirus (COVID-19) et sur les mesures de protection de la population et
-de soutien aux entreprises face à la propagation du coronavirus (COVID-19)
+de soutien aux entreprises face à la propagation du coronavirus (COVID-19) [I]
 vu le préavis du Département de la formation, de la jeunesse et de la culture
-
 arrête
+
+1
+
+[A] Loi fédérale du 28.09.2012 sur la lutte contre les maladies transmissibles de l'homme, RS
+
+818.101
+[B] Ordonnance 2 du 13.03 2020 sur les mesures destinées à lutter contre le coronavirus (COVID-
+
+19) (RS 818.101.24)
+[C] Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
+[D] Loi du 11.02.1970 sur l'organisation du Conseil d’Etat (BLV 172.115)
+[E] Loi du 23.11.2004 sur la protection de la population (BLV 510.11)
+[F] Loi du 07.06.2011 sur l'enseignement obligatoire (BLV 400.02)
+[G] Règlement du 02.07.2012 d'application de la loi du 07.06.2011 sur l'enseignement obligatoire
+
+(BLV 400.02.1)
+[H] Règlement des gymnases du 13.08.2008 (BLV 412.11.1)
+[I] Arrêté du 18.03.2020 d'application de l'ordonnance fédérale 2 sur les mesures destinées à lutter
+
+contre le coronavirus (COVID-19) et sur les mesures de protection de la population et de soutien
+aux entreprises face à la propagation du coronavirus (COVID-19) (BLV 818.00.180320.1)
+
 Art. 1
 
 But
@@ -46,8 +67,6 @@ de promotion, d'orientation, de réorientation d'une voie ou d'un niveau à l'au
 d'accès aux classes de raccordement ou de rattrapage ainsi qu'aux Ecoles de culture générale et de
 commerce des gymnases ou de maturité professionnelle, aux conséquences dans ces domaines des
 mesures prises pour lutter contre l'épidémie de coronavirus (COVID-19).
-
-1
 
 Art. 2
 
@@ -63,10 +82,13 @@ Mesures dérogatoires 1, 2
 
 1 Les mesures suivantes sont applicables immédiatement et jusqu'à la fin de l'année scolaire :
 
+1
+2
+
 a.
 
-Le département en charge de la formation et de la jeunesse (ci-après : le département) est autorisé à
-déroger à la loi sur l'enseignement obligatoire (LEO) et à son règlement d'application (RLEO)
+Le département en charge de la formation et de la jeunesse (ci-après : le département)[J] est autorisé
+à déroger à la loi sur l'enseignement obligatoire (LEO) et à son règlement d'application (RLEO)
 s'agissant du cadre général de l'évaluation et, plus spécialement, des modalités d'évaluation du
 travail des élèves et de sa communication aux élèves et aux parents, de la limite minimum de
 travaux significatifs par discipline, des conditions de promotion d'une année à l'autre, ainsi que des
@@ -84,6 +106,11 @@ le département fixe les modalités des devoirs à domicile ;
 d.
 
 toutes les épreuves cantonales de référence (ECR) sont annulées ;
+
+Modifié par le arrêté du 17.04.2020 entré en vigueur le 17.04.2020
+Modifié par le arrêté du 06.05.2020 entré en vigueur le 11.05.2020
+
+2
 
 e.
 
@@ -105,10 +132,11 @@ différenciée.
 h.
 
 les examens finaux du certificat de fin d'études secondaires sont annulés.
+[J] Voir l'organigramme de l'Etat de Vaud
 
 Art. 3a
 
-Reprise de l'activité en présentiel 2
+Reprise de l'activité en présentiel 2, 3
 
 1 Le département édicte par voie de directive les mesures permettant la reprise progressive des
 
@@ -126,18 +154,13 @@ matière. Le département établit à cet effet un plan de protection cantonal.
 
 jours de fréquentation de l'école, l'adaptation des horaires et de la durée des périodes d'enseignement
 et des effectifs partiels des classes.
+5 Les préfets surveillent la mise en œuvre dudit plan, conformément à l'article 5, alinéa 7 de
 
-1
-2
+l'ordonnance 2 COVID-19[B].
 
-Modifié par le arrêté du 17.04.2020 entré en vigueur le 17.04.2020
-Modifié par le arrêté du 06.05.2020 entré en vigueur le 11.05.2020
+[B] Ordonnance 2 du 13.03 2020 sur les mesures destinées à lutter contre le coronavirus (COVID-
 
-2
-
-5 Les préfets surveillent la mise en oeuvre dudit plan, conformément à l'article 5, alinéa 4 de
-
-l'ordonnance 2 COVID-19.
+19) (RS 818.101.24)
 
 Art. 4
 
@@ -155,5 +178,11 @@ Art. 5
 Entrée en vigueur
 
 1 Le présent arrêté entre en vigueur le 2 avril 2020 et est en vigueur jusqu'au 31 juillet 2020.
+
+2
+3
+
+Modifié par le arrêté du 06.05.2020 entré en vigueur le 11.05.2020
+Modifié par le arrêté du 03.06.2020 entré en vigueur le 06.06.2020
 
 3
