@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "818.00.180320.1"
 title: "ARRÊTÉ d'application de l'ordonnance fédérale 2 sur les mesures destinées à lutter contre le coronavirus (COVID-19) et sur les mesures de protection de la population et de soutien aux entreprises face à la propagation du coronavirus (COVID-19)"
 lang: "fr"
-version: "2020-05-11"
-source: "https://www.lexfind.ch/tolv/188428/fr"
+version: "2020-06-06"
+source: "https://www.lexfind.ch/tolv/188551/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32331"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 11.05.2020 jusqu'au 05.06.2020 (Actuelle)
-Document généré le : 29.05.2020
+Entrée en vigueur dès le 06.06.2020 jusqu'au 18.06.2020 (Actuelle)
+Document généré le : 06.06.2020
 
 ARRÊTÉ
 818.00.180320.1
@@ -42,29 +42,29 @@ Art. 2
 
 Art. 3
 
-1
+1, 5
 
-1 Les rassemblements privés non visés par l'ordonnance 2 COVID-19 sont limités à 10 personnes.
-2 Ces rassemblements sont conditionnés au respect strict des normes d'hygiène et de distance sociale
-
-communiquées par les autorités sanitaires.
+1 ...
+2 ...
 
 1
+5
 
 Modifié par le arrêté du 01.04.2020 entré en vigueur le 02.04.2020
+Modifié par le arrêté du 27.05.2020 entré en vigueur le 06.06.2020
 
 1
 
 Art. 4
 
-1, 2, 4
+1, 2, 4, 5
 
 1 Le département en charge de l'économie est l'autorité compétente :
 
 a.
 
-pour fermer les établissements ou interdire les manifestations au sens de l'article 6a, alinéa 5, de
-l'ordonnance 2 COVID-19;
+pour fermer les établissements ou interdire les manifestations au sens de l'article 6d, alinéa 5, de
+l'ordonnance 2 COVID-19 ;
 
 b.
 
@@ -91,10 +91,10 @@ Art. 5
 3 ...
 
 Art. 6
-1 Les dérogations au sens de l'article 7 de l'ordonnance 2 COVID-19 ne peuvent en principe être
 
-octroyées que si un intérêt public prépondérant le justifie et pour des manifestations limitées à 10
-personnes.
+5
+
+1 ...
 2 Les chefs des départements en charge de l'économie et de la santé sont compétents, en concertation,
 
 pour octroyer, par voie de directives, les dérogations au sens de l'article 7 de l'ordonnance 2 COVID-19.
@@ -113,16 +113,6 @@ nécessaires permettant le respect des norme d'hygiène et de distance sociale c
 autorités sanitaires.
 2 ...
 
-1
-2
-4
-
-Modifié par le arrêté du 01.04.2020 entré en vigueur le 02.04.2020
-Modifié par le arrêté du 24.04.2020 entré en vigueur le 27.04.2020
-Modifié par le arrêté du 06.05.2020 entré en vigueur le 11.05.2020
-
-2
-
 Art. 7a
 
 1
@@ -132,6 +122,18 @@ Art. 7a
 sur l'aménagement du territoire et les constructions qui courent à la date d'entrée en vigueur du
 présent arrêté et arrivent à échéance avant le 30 novembre 2020 sont automatiquement prolongés
 jusqu'à cette date.
+
+1
+2
+4
+5
+
+Modifié par le arrêté du 01.04.2020 entré en vigueur le 02.04.2020
+Modifié par le arrêté du 24.04.2020 entré en vigueur le 27.04.2020
+Modifié par le arrêté du 06.05.2020 entré en vigueur le 11.05.2020
+Modifié par le arrêté du 27.05.2020 entré en vigueur le 06.06.2020
+
+2
 
 Art. 8
 
@@ -146,7 +148,7 @@ d'hygiène et de distance sociale communiquées par les autorités sanitaires.
 
 Art. 9
 
-4
+4, 5, 6
 
 1 Le département en charge de la formation et de la jeunesse est compétent pour mettre en œuvre
 
@@ -154,12 +156,12 @@ l'article 5, alinéas 1 et 2 de l'ordonnance 2 COVID-19.
 
 2 Le département en charge de la formation organise l'offre de prise en charge des élèves prévue par
 
-l'article 5, alinéa 1er de l'ordonnance 2 COVID-19, en concertation avec le département en charge de
+l'article 5, alinéa 3 de l'ordonnance 2 COVID-19, en concertation avec le département en charge de
 l'accueil de jour des enfants.
 
 3 Le département en charge de la formation surveille la mise en oeuvre des plans de protection établis
 
-par les hautes écoles, conformément à l'article 5a, alinéa 4 de l'ordonnance 2 COVID-19.
+par les hautes écoles, conformément à l'article 5, alinéa 7 de l'ordonnance 2 COVID-19.
 
 Art. 9a
 
@@ -171,7 +173,7 @@ protection aux particuliers.
 
 Art. 10
 
-2, 4
+2, 4, 5
 
 1 Le département en charge des infrastructures et des ressources humaines organise et adapte la
 
@@ -184,23 +186,25 @@ pour édicter les dispositions précisant les modalités de cet accueil.
 3 Le département en charge des infrastructures et des ressources humaines surveille la mise en oeuvre
 
 des plans de protection des structures d'accueil de jour des enfants, conformément à l'article 5, alinéa
-4 de l'ordonnance 2 COVID-19.
-
-1
-2
-4
-
-Modifié par le arrêté du 01.04.2020 entré en vigueur le 02.04.2020
-Modifié par le arrêté du 24.04.2020 entré en vigueur le 27.04.2020
-Modifié par le arrêté du 06.05.2020 entré en vigueur le 11.05.2020
-
-3
+7 de l'ordonnance 2 COVID-19.
 
 Art. 11
 1 Pour permettre la mise en œuvre de mesures d'accompagnement urgentes en faveur de l'emploi, il
 
 peut être dérogé aux dispositions du règlement d'application sur l'utilisation du Fonds cantonal de lutte
 contre le chômage.
+
+2
+4
+5
+6
+
+Modifié par le arrêté du 24.04.2020 entré en vigueur le 27.04.2020
+Modifié par le arrêté du 06.05.2020 entré en vigueur le 11.05.2020
+Modifié par le arrêté du 27.05.2020 entré en vigueur le 06.06.2020
+Modifié par le arrêté du 03.06.2020 entré en vigueur le 06.06.2020
+
+3
 
 Art. 12
 1 La protection civile est mise sur pied dans son ensemble. Seuls les membres appartenant au système
@@ -242,39 +246,43 @@ présent arrêté sous la coordination de l'EMCC.
 
 Art. 16
 
-1
+1, 5
 
-1 Les contraventions aux articles 3 à 5 du présent arrêté sont punies d'une amende de 20'000 francs au
-
-plus. En cas de récidive, l'amende peut être de 50'000 francs au plus.
-
-Les préfets sont compétents pour prononcer l'amende. La loi du 19 mai 2009 sur les contraventions
-est applicable.
-2
-
+1 ...
+2 ...
 3 Les contraventions à l'ordonnance 2 COVID-19 qui ne sont pas réprimées selon la procédure
 
 d'amende d'ordre le sont par les préfets ou par le Ministère public.
-3
-1
-
-Modifié par le arrêté du 29.04.2020 entré en vigueur le 28.04.2020
-Modifié par le arrêté du 01.04.2020 entré en vigueur le 02.04.2020
-
-4
 
 Art. 17
 1 L'arrêté du 16 mars 2020 relatif aux mesures de protection de la population et de soutien aux
 
 entreprises face à la propagation du coronavirus COVID-19 est abrogé.
 
+3
+1
+5
+
+Modifié par le arrêté du 29.04.2020 entré en vigueur le 28.04.2020
+Modifié par le arrêté du 01.04.2020 entré en vigueur le 02.04.2020
+Modifié par le arrêté du 27.05.2020 entré en vigueur le 06.06.2020
+
+4
+
 Art. 18
+
+5
+
 1 Le présent arrêté entre en vigueur le 18 mars 2020 à 18 heures et est en vigueur jusqu'au 19 avril
 
 2020.
 
-2 Si la validité des articles 5 à 9 de l'ordonnance 2 COVID-19, dans sa teneur au 17 mars 2020, est
+2 Le présent arrêté demeurera en vigueur tant que les articles 5 à 9 de l'ordonnance 2 COVID-19 le
 
-prolongée, celle du présent arrêté est automatiquement prolongée dans la même mesure.
+seront également.
+
+5
+
+Modifié par le arrêté du 27.05.2020 entré en vigueur le 06.06.2020
 
 5
