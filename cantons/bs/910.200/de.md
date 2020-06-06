@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "910.200"
 title: "Standortförderungsgesetz"
 lang: "de"
-version: "2012-12-30"
-source: "https://www.lexfind.ch/tolv/186493/de"
+version: "2020-06-07"
+source: "https://www.lexfind.ch/tolv/188623/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4613"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Standortförderung: Gesetz
 910.200
 
 Standortförderungsgesetz
-Vom 29. Juni 2006 (Stand 30. Dezember 2012)
+Vom 29. Juni 2006 (Stand 7. Juni 2020)
 Der Grosse Rat des Kantons Basel-Stadt,
 in Ausführung von § 29 der Verfassung des Kantons Basel-Stadt vom 23. März 2005 1), nach Einsichtnahme in den Ratschlag des Regierungsrates Nr. 05.1980.01 vom 20. Dezember 2005 sowie in
 den Bericht der Wirtschafts- und Abgabekommission Nr. 05.1980.02 vom 31. Mai 2006,
@@ -87,7 +87,7 @@ Standortförderung: Gesetz
 
 910.200
 
-Ergänzende Massnahmen zur Zielerreichung
+Ergänzende Projekte zur Zielerreichung 3)
 
 In Ergänzung zu den §§ 2 und 3 kann der Regierungsrat kurzfristig in der Regel einmalige Projekte
 zur Entwicklung des Standorts Basel finanzieren.
@@ -104,7 +104,7 @@ Das Fondsvermögen wird auf den Zeitpunkt des Wirksamwerdens dieses Gesetzes auf
 5'000'000 festgesetzt.
 3
 Der Fonds wird aus allgemeinen Staatsmitteln geäufnet durch
-a) 3) eine ordentliche jährliche Zuweisung von CHF 2'000'000,
+a) 4) eine ordentliche jährliche Zuweisung von CHF 2'000'000,
 b) allfällige ausserordentliche Zuweisungen.
 1
 2
@@ -115,13 +115,38 @@ des Grossen Rates.
 Der Regierungsrat erlässt die erforderlichen Ausführungsbestimmungen zum Standortförderungsfonds.
 4
 
-§ 5a 4)
+§ 5a 5)
 
 Gründung von und Beteiligung an Instituten, Organisationen und Gesellschaften zu
 Standortförderungszwecken:
 
 Der Kanton kann zu Standortförderungszwecken im Sinne dieses Gesetzes öffentlich-rechtliche und
 privatrechtliche Institute, Organisationen und Gesellschaften gründen oder sich an solchen beteiligen.
+1
+
+§ 5b 6)
+
+Gewährung von Bürgschaften
+
+Der Regierungsrat wird ermächtigt, in wirtschaftlichen Krisen Kredite bis zu einer Höhe von
+CHF 125‘000‘000 zu verbürgen.
+2
+Die Bürgschaft deckt maximal 90% der Kreditsumme. Bis zu einem Betrag von CHF 50‘000 pro Unternehmen kann bis zu 100% verbürgt werden. Zinsen und Nebenkosten sind von der Bürgschaft ausgeschlossen.
+3
+Die Laufzeit der Bürgschaft ist in der Regel nicht länger als fünf Jahre. Ausnahmsweise kann die
+Laufzeit bis zu zehn Jahre betragen.
+4
+Es besteht kein Rechtsanspruch auf die Gewährung einer Bürgschaft.
+5
+Der Regierungsrat entscheidet abschliessend über die Gewährung oder Nichtgewährung von Bürgschaften. Er kann diese Kompetenz an ein Departement oder eine von ihm gewählte Kommission dele gieren.
+6
+Der Regierungsrat berücksichtigt bei der Gewährung von Bürgschaften allfällige Massnahmen des
+Bundes.
+7
+Der Regierungsrat berichtet der Finanzkommission des Grossen Rates jährlich unter Einhaltung des
+Bankgeheimnisses über die gewährten Bürgschaften und die damit erzielten Resultate.
+8
+Der Regierungsrat regelt das Nähere auf Verordnungsstufe.
 1
 
 § 6
@@ -132,32 +157,15 @@ Der Regierungsrat arbeitet im Rahmen dieses Gesetzes aktiv mit der Wirtschaft so
 und mit regionalen und lokalen Gemeinwesen im In- und Ausland zusammen. Der Regierungsrat koordiniert Massnahmen im Rahmen der Standortförderung, wo immer sinnvoll, mit dem Kanton BaselLandschaft.
 1
 
-Ia. Übergangsbestimmung zur Änderung vom 14. November 2012 5)
-§ 7 6)
-Die Zuweisung von CHF 2'000'000 erfolgt erstmals per Rechnung 2012.
-Die einmalige Zuweisung von CHF 5'000'000 aus dem Fonds zur Bekämpfung der Arbeitslosigkeit
-(Krisenfonds) erfolgt im Jahr 2012.
-1
-2
-
-II. Änderung anderer Erlasse:
-Das Gesetz betreffend den Fonds zur Bekämpfung der Arbeitslosigkeit vom 6. Dezember 1995 7) wird
-wie folgt geändert: 8)
-III. Wirksamkeit
-
 3)
 4)
 5)
 6)
-7)
-8)
 
+Fassung vom 3. Juni 2020, in Kraft seit 7. Juni 2020 (KB 06.06.2020)
 § 5 Abs. 3 lit. a in der Fassung des GRB 14. 11. 2012 (wirksam seit 30. 12. 2012; Geschäftsnr. 12.1031.
 § 5a eingefügt durch GRB vom 8. 9. 2010 (wirksam seit 24. 10. 2010; Geschäftsnr. 10.0860).
-Titel eingefügt durch GRB vom 14. 11. 2012 (wirksam seit 30. 12. 2012; Geschäftsnr. 12.1031).
-§ 7 eingefügt durch GRB vom 14. 11. 2012 (wirksam seit 30. 12. 2012; Geschäftsnr. 12.1031).
-SG 835.200.
-Diese Änderungen werden hier nicht abgedruckt.
+Eingefügt am 3. Juni 2020, in Kraft seit 7. Juni 2020 (KB 06.06.2020)
 
 2
 
@@ -165,10 +173,30 @@ Standortförderung: Gesetz
 
 910.200
 
-Dieses Gesetz ist zu publizieren. Es unterliegt dem Referendum. Nach Eintritt der Rechtskraft be stimmt der Regierungsrat den Zeitpunkt der Wirksamkeit. 9)
+Ia. Übergangsbestimmung zur Änderung vom 14. November 2012 7)
+§ 7 8)
+Die Zuweisung von CHF 2'000'000 erfolgt erstmals per Rechnung 2012.
+Die einmalige Zuweisung von CHF 5'000'000 aus dem Fonds zur Bekämpfung der Arbeitslosigkeit
+(Krisenfonds) erfolgt im Jahr 2012.
+1
+2
 
+II. Änderung anderer Erlasse:
+Das Gesetz betreffend den Fonds zur Bekämpfung der Arbeitslosigkeit vom 6. Dezember 1995 9) wird
+wie folgt geändert: 10)
+III. Wirksamkeit
+Dieses Gesetz ist zu publizieren. Es unterliegt dem Referendum. Nach Eintritt der Rechtskraft be stimmt der Regierungsrat den Zeitpunkt der Wirksamkeit. 11)
+
+7)
+8)
 9)
+10)
+11)
 
+Titel eingefügt durch GRB vom 14. 11. 2012 (wirksam seit 30. 12. 2012; Geschäftsnr. 12.1031).
+§ 7 eingefügt durch GRB vom 14. 11. 2012 (wirksam seit 30. 12. 2012; Geschäftsnr. 12.1031).
+SG 835.200.
+Diese Änderungen werden hier nicht abgedruckt.
 Wirksam seit 1. 12. 2006
 
 3
