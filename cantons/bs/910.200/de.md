@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "910.200"
 title: "Standortförderungsgesetz"
 lang: "de"
-version: "2012-12-30"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/910.200/versions/3481/show_as_json"
+version: "2020-06-07"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/910.200/versions/4900/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4613"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Standortförderungsgesetz
 
-Vom 29. Juni 2006 (Stand 30. Dezember 2012)
+Vom 29. Juni 2006 (Stand 7. Juni 2020)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -53,7 +53,7 @@ beschliesst:
 
 <sup>2</sup> Zu diesem Zweck kann er Institutionen, die Aufgaben gemäss Abs. 1 erfüllen, unterstützen.
 
-###### § 4 Ergänzende Massnahmen zur Zielerreichung
+###### § 4 Ergänzende Projekte zur Zielerreichung \*
 
 <sup>1</sup> In Ergänzung zu den §§ 2 und 3 kann der Regierungsrat kurzfristig in der Regel einmalige Projekte zur Entwicklung des Standorts Basel finanzieren.
 
@@ -77,6 +77,24 @@ beschliesst:
 ###### § 5a \* Gründung von und Beteiligung an Instituten, Organisationen und Gesellschaften zu Standortförderungszwecken:
 
 <sup>1</sup> Der Kanton kann zu Standortförderungszwecken im Sinne dieses Gesetzes öffentlich-rechtliche und privatrechtliche Institute, Organisationen und Gesellschaften gründen oder sich an solchen beteiligen.
+
+###### § 5b \* Gewährung von Bürgschaften
+
+<sup>1</sup> Der Regierungsrat wird ermächtigt, in wirtschaftlichen Krisen Kredite bis zu einer Höhe von CHF 125‘000‘000 zu verbürgen.
+
+<sup>2</sup> Die Bürgschaft deckt maximal 90% der Kreditsumme. Bis zu einem Betrag von CHF 50‘000 pro Unternehmen kann bis zu 100% verbürgt werden. Zinsen und Nebenkosten sind von der Bürgschaft ausgeschlossen.
+
+<sup>3</sup> Die Laufzeit der Bürgschaft ist in der Regel nicht länger als fünf Jahre. Ausnahmsweise kann die Laufzeit bis zu zehn Jahre betragen.
+
+<sup>4</sup> Es besteht kein Rechtsanspruch auf die Gewährung einer Bürgschaft.
+
+<sup>5</sup> Der Regierungsrat entscheidet abschliessend über die Gewährung oder Nichtgewährung von Bürgschaften. Er kann diese Kompetenz an ein Departement oder eine von ihm gewählte Kommission delegieren.
+
+<sup>6</sup> Der Regierungsrat berücksichtigt bei der Gewährung von Bürgschaften allfällige Massnahmen des Bundes.
+
+<sup>7</sup> Der Regierungsrat berichtet der Finanzkommission des Grossen Rates jährlich unter Einhaltung des Bankgeheimnisses über die gewährten Bürgschaften und die damit erzielten Resultate.
+
+<sup>8</sup> Der Regierungsrat regelt das Nähere auf Verordnungsstufe.
 
 ###### § 6 Zusammenarbeit mit Dritten
 
@@ -110,6 +128,8 @@ KB 01.07.2006
 | 14.11.2012 | 30.12.2012 | § 5 Abs. 3, lit. a) | geändert | - |
 | 14.11.2012 | 30.12.2012 | Titel Ia. | eingefügt | - |
 | 14.11.2012 | 30.12.2012 | § 7 | eingefügt | - |
+| 03.06.2020 | 07.06.2020 | § 4 | Titel geändert | KB 06.06.2020 |
+| 03.06.2020 | 07.06.2020 | § 5b | eingefügt | KB 06.06.2020 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -117,8 +137,10 @@ KB 01.07.2006
 |---|---|---|---|---|
 | Erlass | 29.06.2006 | 01.12.2006 | Erstfassung | KB 01.07.2006 |
 | § 2a | 16.09.2009 | 01.01.2011 | eingefügt | - |
+| § 4 | 03.06.2020 | 07.06.2020 | Titel geändert | KB 06.06.2020 |
 | § 5 Abs. 3, lit. a) | 14.11.2012 | 30.12.2012 | geändert | - |
 | § 5a | 08.09.2010 | 24.10.2010 | eingefügt | - |
+| § 5b | 03.06.2020 | 07.06.2020 | eingefügt | KB 06.06.2020 |
 | Titel Ia. | 14.11.2012 | 30.12.2012 | eingefügt | - |
 | § 7 | 14.11.2012 | 30.12.2012 | eingefügt | - |
 
