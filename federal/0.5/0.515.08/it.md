@@ -5,12 +5,12 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/335_335_335"
 title: "Convenzione del 13 gennaio 1993 sulla proibizione dello sviluppo, produzione, immagazzinaggio ed uso di armi chimiche e sulla loro distruzione (Convenzione sulle armi chimiche, CAC) (con allegati)"
 short: "CAC"
 lang: "it"
-version: "2016-06-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/335_335_335/20160614/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-335_335_335-20160614-it-pdf-a.pdf"
+version: "2020-06-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/335_335_335/20200607/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-335_335_335-20200607-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
+Traduzione
 
 0.515.08
 
@@ -20,11 +20,11 @@ immagazzinaggio ed uso di armi chimiche
 e sulla loro distruzione
 (Convenzione sulle armi chimiche, CAC)
 Conclusa a Parigi il 13 gennaio 1993
-Approvata dall’Assemblea federale il 7 ottobre 19942
+Approvata dall’Assemblea federale il 7 ottobre 19941
 Ratificata dalla Svizzera con strumento depositato il 10 marzo 1995
 Entrata in vigore per la Svizzera il 29 aprile 1997
 
-(Stato 14 giugno 2016)
+(Stato 7 giugno 2020)
 
 Preambolo
 Gli Stati Parti alla presente Convenzione,
@@ -32,30 +32,29 @@ determinati ad agire al fine di raggiungere un effettivo progresso verso il disa
 generale e completo sotto uno stretto ed effettivo controllo internazionale, inclusa la
 proibizione e l’eliminazione di tutti i tipi di armi di distruzione di massa;
 desiderando contribuire alla realizzazione degli scopi e dei principi della Carta delle
-Nazioni Unite3;
+Nazioni Unite2;
 ribadendo che l’Assemblea Generale delle Nazioni Unite ha ripetutamente condannato tutte le azioni contrarie ai principi ed obiettivi del Protocollo per la proibizione
 dell’uso in guerra di gas asfissianti velenosi o di altri gas e dei metodi batteriologici
-di guerra, firmato a Ginevra il 17 giugno 19254 (Protocollo di Ginevra del 1925);
+di guerra, firmato a Ginevra il 17 giugno 19253 (Protocollo di Ginevra del 1925);
 riconoscendo che la presente Convenzione ribadisce i principi e gli obiettivi assunti
 in base al Protocollo di Ginevra del 1925, nonché alla Convenzione sulla proibizione
 dello sviluppo, produzione ed immagazzinaggio delle armi batteriologiche (biologiche) e tossiche e loro distruzione, firmata a Londra, Mosca e Washington il 10 aprile
-19725, nonché gli obblighi contratti in virtù di tali strumenti;
+19724, nonché gli obblighi contratti in virtù di tali strumenti;
 tenendo presente l’obiettivo contenuto nell’articolo IX della Convenzione sulla
 proibizione dello sviluppo, produzione ed immagazzinaggio di armi batteriologiche/biologiche e tossiche e loro distruzione;
 determinati, per il bene di tutta l’umanità, ad escludere completamente la possibilità
 dell’uso di armi chimiche attraverso l’attuazione delle disposizioni della presente
 Convenzione, integrando in tal modo gli obblighi assunti in base al Protocollo di
 Ginevra del 1925;
+
 RU 1998 335; FF 1994 III 1
 1
-Dal testo originale francese.
-2
 RU 1998 334
-3
+2
 RS 0.120
-4
+3
 RS 0.515.105
-5
+4
 RS 0.515.07
 
 1
@@ -114,7 +113,7 @@ quale metodo di guerra.
 
 2
 
-Conv. sulle armi chimiche
+Convenzione sulle armi chimiche
 
 Art. II
 
@@ -222,7 +221,7 @@ a)
 gli scopi industriali, agricoli, di ricerca, medici, farmaceutici o altri scopi
 pacifici;
 
-Conv. sulle armi chimiche
+Convenzione sulle armi chimiche
 
 0.515.08
 
@@ -335,7 +334,7 @@ equipaggiamento, in conformità con la Parte V, paragrafo 3 a 5 dell’Annesso s
 v) fornirà il suo piano generale per la distruzione di qualunque impianto di
 produzione di armi chimiche di sua proprietà o in suo possesso, o che è
 
-Conv. sulle armi chimiche
+Convenzione sulle armi chimiche
 
 0.515.08
 
@@ -437,7 +436,7 @@ sue norme nazionali per la sicurezza e le emissioni.
 
 8
 
-Conv. sulle armi chimiche
+Convenzione sulle armi chimiche
 
 0.515.08
 
@@ -535,7 +534,7 @@ rapido.
 
 10
 
-Conv. sulle armi chimiche
+Convenzione sulle armi chimiche
 
 0.515.08
 
@@ -637,7 +636,7 @@ luogo posto sotto la sua giurisdizione o il suo controllo.
 
 12
 
-Conv. sulle armi chimiche
+Convenzione sulle armi chimiche
 
 0.515.08
 
@@ -730,7 +729,7 @@ di tutte le sue funzioni ed in particolare a fornire assistenza al Segretariato 
 
 14
 
-Conv. sulle armi chimiche
+Convenzione sulle armi chimiche
 
 Art. VIII
 
@@ -818,7 +817,7 @@ sia di sapere se la questione concerne il merito o meno, la questione sarà trat
 
 16
 
-Conv. sulle armi chimiche
+Convenzione sulle armi chimiche
 
 0.515.08
 
@@ -939,7 +938,7 @@ Stato Parte avente l’industria chimica nazionale più significativa nella
 regione, come determinato da dati riportati e pubblicati a livello internazionale; inoltre, il gruppo regionale converrà di tener conto di altri fattori
 regionali nella designazione di questo singolo membro;
 
-Conv. sulle armi chimiche
+Convenzione sulle armi chimiche
 
 0.515.08
 
@@ -1046,7 +1045,7 @@ b)
 
 sottoporrà il problema o la questione all’attenzione della Conferenza;
 
-Conv. sulle armi chimiche
+Convenzione sulle armi chimiche
 
 c)
 
@@ -1153,7 +1152,7 @@ personale e non tenterà di influenzarli nell’adempimento delle loro funzioni.
 
 22
 
-Conv. sulle armi chimiche
+Convenzione sulle armi chimiche
 
 0.515.08
 
@@ -1252,7 +1251,7 @@ Esecutivo risponderà fornendo tutta l’assistenza appropriata.
 7. Se i dubbi o la preoccupazione di uno Stato Parte circa un’eventuale non-conformità non sono stati risolti entro 60 giorni dopo la presentazione della domanda di
 24
 
-Conv. sulle armi chimiche
+Convenzione sulle armi chimiche
 
 0.515.08
 
@@ -1355,7 +1354,7 @@ ogni ragionevole sforzo, attraverso consultazioni con la squadra ispettiva, per 
 
 26
 
-Conv. sulle armi chimiche
+Convenzione sulle armi chimiche
 
 0.515.08
 
@@ -1467,7 +1466,7 @@ tutti gli Stati Parti. Il Direttore Generale inoltrerà immediatamente la richie
 Stati Parti che si sono offerti, in conformità con i paragrafi 7 b) e c), di inviare un’assistenza di emergenza in caso di uso di armi chimiche e di uso di agenti di controllo
 28
 
-Conv. sulle armi chimiche
+Convenzione sulle armi chimiche
 
 0.515.08
 
@@ -1569,7 +1568,7 @@ delle Nazioni Unite e del Consiglio di sicurezza della Nazioni Unite.
 
 30
 
-Conv. sulle armi chimiche
+Convenzione sulle armi chimiche
 
 Art. XIII
 
@@ -1580,9 +1579,9 @@ Corrispondenza con altri accordi internazionali
 Nulla nella presente Convenzione sarà interpretato nel senso di limitare in qualsiasi
 maniera o di diminuire gli obblighi assunti da ogni Stato in base al Protocollo per la
 proibizione dell’uso in guerra di gas asfissianti, velenosi o di altri gas, e di metodi
-batteriologici di guerra, firmato a Ginevra il 17 giugno 19256, ed in base alla Convenzione sulla proibizione dello sviluppo, produzione e immagazzinaggio di armi
+batteriologici di guerra, firmato a Ginevra il 17 giugno 19255, ed in base alla Convenzione sulla proibizione dello sviluppo, produzione e immagazzinaggio di armi
 batteriologiche (biologiche) e tossiche e sulla loro distruzione, firmata a Londra,
-Mosca e Washington il 10 aprile 19727.
+Mosca e Washington il 10 aprile 19726.
 Art. XIV
 
 Soluzione delle controversie
@@ -1610,8 +1609,8 @@ accordo tra l’Organizzazione e le Nazioni Unite sarà concluso a tal fine in c
 6. Il presente Articolo non pregiudica l’Articolo IX o le disposizioni relative a
 misure volte a risolvere determinati problemi ed assicurare l’osservanza della Convenzione, comprese le sanzioni.
 
+5
 6
-7
 
 RS 0.515.105
 RS 0.515.07
@@ -1678,7 +1677,7 @@ non oltre 60 giorni dopo aver ricevuto la proposta, il Direttore Generale la
 valuterà per determinare tutte le sue possibili conseguenze sulle disposizioni
 e sull’attuazione della presente Convenzione e comunicherà tali informazioni a tutti gli Stati Parti ed al Consiglio Esecutivo;
 
-Conv. sulle armi chimiche
+Convenzione sulle armi chimiche
 
 0.515.08
 
@@ -1800,7 +1799,7 @@ c)
 registrare la presente Convenzione in conformità con l’Articolo 102 della
 Carta delle Nazioni Unite.
 
-Conv. sulle armi chimiche
+Convenzione sulle armi chimiche
 
 Art. XXIV
 
@@ -1821,7 +1820,7 @@ Fatto a Parigi, il 13 gennaio 1993.
 
 Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
-Annesso 1
+Annesso 17
 
 Annesso sui composti chimici
 A. Direttive per la classificazione dei composti chimici
@@ -1854,6 +1853,8 @@ Direttive per la Tabella 2
 composto chimico elencato alla Tabella 2, Parte A debbano essere inclusi nella
 Tabella 2:
 
+7
+
 36
 
 a)
@@ -1867,17 +1868,20 @@ può essere usato come precursore in una delle reazioni chimiche nella fase
 finale di formazione di un composto chimico elencato alla Tabella 1 o alla
 Tabella 2, Parte A;
 
+Aggiornato dalla mod. del 27 nov. 2019, entrata in vigore per la Svizzera il 7 giu. 2020
+(RU 2020 1801).
+
+Convenzione sulle armi chimiche
+
+0.515.08
+
 c)
 
 costituisce un rischio significativo per l’oggetto e lo scopo della presente
 Convenzione a causa della sua importanza nella produzione di un composto
 chimico elencato alla Tabella 1 o alla Tabella 2, Parte A;
 
-Conv. sulle armi chimiche
-
 d)
-
-0.515.08
 
 non è prodotto in vaste quantità industriali per scopi non proibiti dalla presente Convenzione.
 
@@ -1998,6 +2002,39 @@ Ricina
 (35523-89-8)
 (9009-86-3)
 
+13) Р-alchil (H o ≤C10, incl. cicloalchil) N-(1-(dialchil(≤C10, incl. cicloalchil)ammino))alchilidene(H o ≤C10, incl. cicloalchil) fluoruri fosfonammidici e sali alchilati o protonati corrispondenti
+es. N-(1-(di-n-decilammino)-n-decilidene)-P-decilfosfonammidofluoruro (2387495-99-8)
+Metil-(1-(dietilammino)etilidene)fosfonammidofluoruro
+(2387496-12-8)
+14) O-alchil (H o ≤C10, incl. cicloalchil) N-(1-(dialchil(≤C10, incl. cicloalchil)ammino)) alchilidene (H o ≤C10, incl. cicloalchil) fosforammidofluoruri e sali alchilati o protonati corrispondenti
+(2387496-00-4)
+es. O-n-decil N-(1-(di-n-decilammino)-ndecilidene)fosforammidofluoruro
+Metil (1-(dietilammino)etilidene)fosforammidofluoruro
+(2387496-04-8)
+Etil (1-(dietilammino)etilidene)fosforammidofluoruro
+(2387496-06-0)
+15) Metil-(bis(dietilammino)metilene)fosfonammidofluoruro
+(2387496-14-0)
+16) Carbammati (quaternari e bisquaternari di dimetilcarbamoilossipiridine)
+Quaternari di dimetilcarbamoilossipiridine:
+1-[N,N-dialchil(≤C10)-N-(n-(idrossi, ciano, acetossi)alchil(≤C10))
+ammonio]-n-[N-(3-dimetilcarbamossia-α-picolinil)-N,N-dialchil(≤C10)
+ammonio]decano dibromuro (n=1-8)
+
+38
+
+Convenzione sulle armi chimiche
+
+es. 1-[N,N-dimetil-N-(2-idrossi)etilammonio]-10-[N-(3dimetilcarbamossi-α-picolinil)-N,N-dimetilammonio]decano dibromuro
+Bisquaternari di dimetilcarbamoilossipiridine:
+1,n-Bis[N-(3-dimetilcarbamossi-α-picolil)-N,N-dialchil(≤C10) ammonio]-alcano-(2,(n-1)-dione) dibromuro (n=2-12)
+es. 1,10-Bis[N-(3-dimetilcarbamossi-α-picolil)-N-etil-Nmetilammonio]decano-2,9-dione dibromuro
+
+0.515.08
+(77104-62-2)
+
+(77104-00-8)
+
 B. Precursori
 9)
 
@@ -2010,19 +2047,13 @@ es: QL: metilfosfonite di O-etile e di O-2 diiso-propilaminoetile
 11) Cloro Sarin: metilfosfonocloridrato di O-isopropile
 12) Cloro Soman: metilfosfonocloridrato di O-pinacolile
 
-38
-
 (676-99-3)
 
 (57856-11-8)
 (1445-76-7)
 (7040-57-5)
 
-Conv. sulle armi chimiche
-
-0.515.08
 Tabella 2
-
 A. Composti chimici tossici
 1)
 2)
@@ -2161,7 +2192,7 @@ Trietanolamina
 (105-59-9)
 (102-71-6)
 
-Conv. sulle armi chimiche
+Convenzione sulle armi chimiche
 
 0.515.08
 Annesso 28
@@ -2260,7 +2291,7 @@ i) uffici amministrativi e altri;
 ii) ateliers di riparazione e manutenzione;
 iii) servizio medico;
 
-Conv. sulle armi chimiche
+Convenzione sulle armi chimiche
 
 0.515.08
 
@@ -2364,7 +2395,7 @@ fra il momento in cui la squadra ispettiva arriva sul sito d’ispezione e il mo
 
 44
 
-Conv. sulle armi chimiche
+Convenzione sulle armi chimiche
 
 0.515.08
 
@@ -2461,7 +2492,7 @@ ispettiva, godranno dell’inviolabilità concessa a tutti i documenti ed alla c
 
 RS 0.191.01
 
-Conv. sulle armi chimiche
+Convenzione sulle armi chimiche
 
 0.515.08
 
@@ -2563,7 +2594,7 @@ provvedimenti eventualmente richiesti ad uno Stato Parte ispezionato ed ad uno
 Stato Parte ospite per garantire che le ispezioni di tali impianti o zone possano essere
 48
 
-Conv. sulle armi chimiche
+Convenzione sulle armi chimiche
 
 0.515.08
 
@@ -2650,7 +2681,7 @@ squadra ispettiva sul luogo d’ingresso e nell’ambito dei tempi previsti, qua
 
 50
 
-Conv. sulle armi chimiche
+Convenzione sulle armi chimiche
 
 0.515.08
 
@@ -2753,7 +2784,7 @@ parti da ispezionare saranno selezionate dagli ispettori.
 
 52
 
-Conv. sulle armi chimiche
+Convenzione sulle armi chimiche
 
 0.515.08
 
@@ -2837,7 +2868,7 @@ Proroga della durata dell’ispezione
 
 54
 
-Conv. sulle armi chimiche
+Convenzione sulle armi chimiche
 
 0.515.08
 
@@ -2923,7 +2954,7 @@ vigore della presente Convenzione nei confronti dello Stato Parte.
 
 56
 
-Conv. sulle armi chimiche
+Convenzione sulle armi chimiche
 
 0.515.08
 
@@ -3018,7 +3049,7 @@ a)
 
 i composti chimici sono dichiarati in conformità con le tabelle figuranti nell’Annesso sui composti chimici;
 
-Conv. sulle armi chimiche
+Convenzione sulle armi chimiche
 
 0.515.08
 
@@ -3133,7 +3164,7 @@ un programma generale di distruzione, indicante i tipi e le quantità approssima
 distruzione in ogni impianto di distruzione esistente e, se possibile, per ogni
 impianto di distruzione di armi chimiche previsto;
 
-Conv. sulle armi chimiche
+Convenzione sulle armi chimiche
 
 0.515.08
 
@@ -3238,7 +3269,7 @@ con le seguenti scadenze di distruzione:
 i) Fase 1: non oltre due anni dopo l’entrata in vigore della presente Convenzione, dovranno essere terminate le prove del primo impianto di
 distruzione. Almeno l’1 per cento delle armi chimiche della Categoria 1
 
-Conv. sulle armi chimiche
+Convenzione sulle armi chimiche
 
 0.515.08
 
@@ -3347,7 +3378,7 @@ b)
 
 un esposto dettagliato delle ragioni per le quali si richiede una proroga;
 
-Conv. sulle armi chimiche
+Convenzione sulle armi chimiche
 
 c)
 
@@ -3471,7 +3502,7 @@ se questo materiale è già stato fornito in precedenza.
 35. Dopo aver esaminato le informazioni dettagliate in ciascun impianto di distruzione dello Stato Parte, il Segretariato Tecnico inizia, se del caso, consultazioni con
 66
 
-Conv. sulle armi chimiche
+Convenzione sulle armi chimiche
 
 0.515.08
 
@@ -3570,7 +3601,7 @@ a)
 hanno liberamente accesso a tutte le parti degli impianti di stoccaggio, comprese le munizioni, i dispositivi, i contenitori alla rinfusa o altri contenitori.
 Nello svolgere la loro attività, gli ispettori dovranno attenersi ai regolamenti
 
-Conv. sulle armi chimiche
+Convenzione sulle armi chimiche
 
 0.515.08
 
@@ -3668,7 +3699,7 @@ tempo minimo necessario e al massimo 60 giorni. In base ai risultati delle prove
 dell’esame, lo Stato Parte ed il Segretariato Tecnico possono convenire di completare l’accordo di impianto dettagliato o apportarvi modifiche.
 70
 
-Conv. sulle armi chimiche
+Convenzione sulle armi chimiche
 
 0.515.08
 
@@ -3777,7 +3808,7 @@ lo Stato Parte presenterà al Segretariato Tecnico un dichiarazione secondo l’
 nella Parte IV (A), paragrafi 1 a 3, del presente Annesso.
 72
 
-Conv. sulle armi chimiche
+Convenzione sulle armi chimiche
 
 0.515.08
 
@@ -3864,7 +3895,7 @@ l’attuazione delle disposizioni relative alla distruzione, qualora determini c
 non rappresenta un pericolo per gli scopi e l’obiettivo della presente Convenzione.
 74
 
-Conv. sulle armi chimiche
+Convenzione sulle armi chimiche
 
 0.515.08
 
@@ -3977,7 +4008,7 @@ specifica delle misure adottate dallo Stato Parte per la chiusura dell’impiant
 e descrizione delle misure adottate o che saranno adottate per disattivare
 l’impianto;
 
-Conv. sulle armi chimiche
+Convenzione sulle armi chimiche
 
 0.515.08
 
@@ -4139,7 +4170,7 @@ l’impianto è o è stato localizzato di adottare i provvedimenti richiesti aff
 
 78
 
-Conv. sulle armi chimiche
+Convenzione sulle armi chimiche
 
 0.515.08
 
@@ -4244,7 +4275,7 @@ oltre 10 anni dopo l’entrata in vigore della presente Convenzione.
 
 80
 
-Conv. sulle armi chimiche
+Convenzione sulle armi chimiche
 
 0.515.08
 
@@ -4353,7 +4384,7 @@ Piani di distruzione dettagliati
 32. Almeno 180 giorni prima di intraprendere la distruzione di un impianto di produzione di armi chimiche, lo Stato Parte dovrà presentare al Segretariato Tecnico i
 piani dettagliati per la distruzione dell’impianto, nei quali saranno enunciati in parti82
 
-Conv. sulle armi chimiche
+Convenzione sulle armi chimiche
 
 0.515.08
 
@@ -4481,7 +4512,7 @@ dopo l’entrata in vigore della Convenzione nei confronti dello Stato Parte.
 
 84
 
-Conv. sulle armi chimiche
+Convenzione sulle armi chimiche
 
 0.515.08
 
@@ -4588,7 +4619,7 @@ monitoraggio installati dagli ispettori.
 
 86
 
-Conv. sulle armi chimiche
+Convenzione sulle armi chimiche
 
 0.515.08
 
@@ -4688,7 +4719,7 @@ iv) quali edifici o strutture sono stati distrutti o si prevede di distruggere e
 piani di distruzione;
 v) quali equipaggiamenti si propone di utilizzare nell’impianto;
 
-Conv. sulle armi chimiche
+Convenzione sulle armi chimiche
 
 0.515.08
 
@@ -4772,7 +4803,7 @@ qualunque Stato Parte oppone obiezioni all’accettazione delle domande ed alle 
 condizioni inerenti, saranno intraprese consultazioni tra gli Stati Parti aventi una
 90
 
-Conv. sulle armi chimiche
+Convenzione sulle armi chimiche
 
 0.515.08
 
@@ -4889,7 +4920,7 @@ con il paragrafo 19 dell’Articolo V.
 
 92
 
-Conv. sulle armi chimiche
+Convenzione sulle armi chimiche
 
 0.515.08
 
@@ -4989,7 +5020,7 @@ modifiche che prevede di apportare in relazione alla dichiarazione iniziale. Tal
 
 94
 
-Conv. sulle armi chimiche
+Convenzione sulle armi chimiche
 
 0.515.08
 
@@ -5111,7 +5142,7 @@ i) la denominazione chimica, formula strutturale e numero di registro del
 Chemical Abstracts Service, se attribuito;
 ii) i quantitativi di produzione previsti ed il fine della produzione;
 
-Conv. sulle armi chimiche
+Convenzione sulle armi chimiche
 
 c)
 
@@ -5212,7 +5243,7 @@ produrranno, tratteranno o consumeranno durante il successivo anno civile oltre:
 
 98
 
-Conv. sulle armi chimiche
+Convenzione sulle armi chimiche
 
 0.515.08
 
@@ -5357,7 +5388,7 @@ a)
 denominazione del sito di impianti e nome del proprietario, della società o
 dell’impresa che lo gestisce;
 
-Conv. sulle armi chimiche
+Convenzione sulle armi chimiche
 
 0.515.08
 
@@ -5487,7 +5518,7 @@ la carica di composti chimici tossici nel sito ispezionato e possibilità di con
 
 102
 
-Conv. sulle armi chimiche
+Convenzione sulle armi chimiche
 
 0.515.08
 
@@ -5605,7 +5636,7 @@ nome(i) e indirizzo(i) dell’utilizzatore(i) finale(i).
 
 104
 
-Conv. sulle armi chimiche
+Convenzione sulle armi chimiche
 
 0.515.08
 
@@ -5744,7 +5775,7 @@ per ciascun composto chimico della Tabella 3 prodotto per armi chimiche:
 
 106
 
-Conv. sulle armi chimiche
+Convenzione sulle armi chimiche
 
 0.515.08
 
@@ -5755,6 +5786,7 @@ utilizzata nel sito di impianti per scopi di produzione di armi chimiche,
 formula di struttura e numero di registro del Chemical Abstracts Service, se attribuito;
 ii) date di produzione del composto chimico e quantitativo prodotto;
 iii) luogo dove il composto chimico è stato consegnato ed il composto finale è stato prodotto, se è noto.
+
 Informazioni da trasmettere agli Stati Parti
 11. Un elenco dei siti di impianti dichiarati in virtù della presente sezione, nonché le
 informazioni fornite in conformità con i paragrafi 6, 7 a), 7 c), 8 a) e 10 dovrà essere
@@ -5853,7 +5885,7 @@ l’equipaggiamento e le zone per la gestione dei detriti e degli effluenti;
 
 108
 
-Conv. sulle armi chimiche
+Convenzione sulle armi chimiche
 
 h)
 
@@ -5969,7 +6001,7 @@ paragrafo 1, comprese le informazioni fornite secondo il paragrafo 4, saranno tr
 
 110
 
-Conv. sulle armi chimiche
+Convenzione sulle armi chimiche
 
 0.515.08
 
@@ -6071,7 +6103,7 @@ decidere riguardo alla ripartizione delle risorse disponibili per la verifica in
 
 112
 
-Conv. sulle armi chimiche
+Convenzione sulle armi chimiche
 
 0.515.08
 
@@ -6171,7 +6203,7 @@ non attraversa nessuna recinzione di sicurezza esistente;
 
 114
 
-Conv. sulle armi chimiche
+Convenzione sulle armi chimiche
 
 c)
 
@@ -6262,7 +6294,7 @@ finale.
 
 116
 
-Conv. sulle armi chimiche
+Convenzione sulle armi chimiche
 
 0.515.08
 
@@ -6352,7 +6384,7 @@ proseguire queste attività fino al completamento dell’ispezione su sfida.
 
 118
 
-Conv. sulle armi chimiche
+Convenzione sulle armi chimiche
 
 0.515.08
 
@@ -6456,7 +6488,7 @@ la copertura di parti di attrezzature delicate, come calcolatori o sistemi elett
 
 120
 
-Conv. sulle armi chimiche
+Convenzione sulle armi chimiche
 
 0.515.08
 
@@ -6558,7 +6590,7 @@ proteggere le informazioni sensibili.
 
 122
 
-Conv. sulle armi chimiche
+Convenzione sulle armi chimiche
 
 0.515.08
 
@@ -6664,7 +6696,7 @@ gli Stati Parti dei motivi di questo ritardo.
 
 124
 
-Conv. sulle armi chimiche
+Convenzione sulle armi chimiche
 
 0.515.08
 
@@ -6757,7 +6789,7 @@ dei campioni prelevati, informazioni che potrebbero aiutare ad identificare l’
 di qualunque arma chimica utilizzata, essa includerà queste informazioni nel rapporto.
 126
 
-Conv. sulle armi chimiche
+Convenzione sulle armi chimiche
 
 0.515.08
 
@@ -6828,7 +6860,7 @@ della presente Convenzione;
 
 128
 
-Conv. sulle armi chimiche
+Convenzione sulle armi chimiche
 
 0.515.08
 
@@ -6921,7 +6953,7 @@ sotto il profilo della protezione delle informazioni riservate.
 
 130
 
-Conv. sulle armi chimiche
+Convenzione sulle armi chimiche
 
 0.515.08
 
@@ -6984,7 +7016,7 @@ sessione.
 
 0.515.08
 
-Conv. sulle armi chimiche
+Convenzione sulle armi chimiche
 
 Campo d’applicazione il 14 giugno 201610
 Stati partecipanti
@@ -7437,7 +7469,7 @@ Entrata in vigore
 
 0.515.08
 
-Conv. sulle armi chimiche
+Convenzione sulle armi chimiche
 
 Stati partecipanti
 
@@ -7680,11 +7712,6 @@ Stati partecipanti
 
 Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
-Ratifica
-Adesione (A)
-Dichiarazione di
-successione (S)
-
 Norvegia
 7 aprile
 Nuova Zelanda
@@ -7770,6 +7797,11 @@ Russia
 136
 
 Entrata in vigore
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
 
 1994
 1996
@@ -7908,7 +7940,7 @@ Entrata in vigore
 
 0.515.08
 
-Conv. sulle armi chimiche
+Convenzione sulle armi chimiche
 
 Stati partecipanti
 
