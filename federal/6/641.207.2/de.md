@@ -4,8 +4,8 @@ sr: "641.207.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/163"
 title: "Verordnung vom 20. März 2020 über den befristeten Verzicht auf Verzugszinsen bei verspäteter Zahlung von Steuern, Lenkungsabgaben und Zollabgaben sowie Verzicht auf die Darlehensrückerstattung durch die Schweizerische Gesellschaft für Hotelkredit"
 lang: "de"
-version: "2020-03-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/163/20200321/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-163-20200321-de-pdf-a.pdf"
+version: "2020-06-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/163/20200609/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-163-20200609-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Verordnung
 Zahlung von Steuern, Lenkungsabgaben und Zollabgaben
 sowie Verzicht auf die Darlehensrückerstattung durch die
 Schweizerische Gesellschaft für Hotelkredit
-vom 20. März 2020 (Stand am 21. März 2020)
+vom 20. März 2020 (Stand am 9. Juni 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 108 des Mehrwertsteuergesetzes vom 12. Juni 20091,
@@ -47,8 +47,7 @@ und Zollabgaben
 
 Vom 20. März 2020 bis zum 31. Dezember 2020 ist bei verspäteter Zahlung der
 Mehrwertsteuer, der besonderen Verbrauchssteuern, der Lenkungsabgaben und der
-Zollabgaben kein Verzugszins geschuldet.
-
+Zollabgaben kein Verzugszins geschuldet.10
 AS 2020 861
 1
 SR 641.20
@@ -68,6 +67,9 @@ SR 680
 SR 641.31
 9
 SR 641.51
+10
+Die Berichtigung vom 9. Juni 2020 betrifft nur den französischen und den italienischen
+Text (AS 2020 2093).
 
 1
 
@@ -86,7 +88,7 @@ Verzicht auf Rückzahlung des Darlehens durch die SGH
 
 1 Der Bund verzichtet auf die Rückzahlung des Restbetrags von 5 481 181 Franken
 
-des der SGH mit dem Bundesbeschluss vom 21. September 201110 über den Nachtrag IIa zum Voranschlag 2011 gewährten Darlehens.
+des der SGH mit dem Bundesbeschluss vom 21. September 201111 über den Nachtrag IIa zum Voranschlag 2011 gewährten Darlehens.
 2 Mit dem Restbetrag nach Absatz 1 beteiligt sich der Bund an den Kosten der
 
 rückwirkenden Finanzierung von Investitionen, welche die SGH unterstützt.
@@ -97,7 +99,7 @@ Inkrafttreten und Geltungsdauer
 Diese Verordnung tritt am 21. März 2020 in Kraft und gilt bis zum 31. Dezember
 2020.
 
-10
+11
 
 2
 
