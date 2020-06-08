@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.63"
 title: "Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus durch Beiträge an Miet- und Pachtzinsen von Gewerbeflächen"
 lang: "fr"
-version: "2020-05-08"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.63/versions/6517/show_as_json"
+version: "2020-06-09"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.63/versions/6545/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32489"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance sur les mesures économiques destinées à lutter contre les effets d
 
 (OMEB COVID-19)
 
-du 21.04.2020 (version entrée en vigueur le 08.05.2020)
+du 21.04.2020 (version entrée en vigueur le 09.06.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -54,8 +54,8 @@ Arrête:
   -  les loyers ou fermages faisant déjà l'objet d'un soutien au travers des aides particulières dans le domaine du tourisme en application de l'ordonnance sur les mesures économiques destinées à lutter contre les effets du coronavirus dans le domaine du tourisme (MET COVID-19);
   -  les loyers ou fermages conclus par des collectivités publiques;
 - c) renonciation du bailleur: le bailleur renonce, sous forme d'abandon de créance, à percevoir les loyers ou fermages de juin et juillet 2020, hors charges, jusqu'à concurrence des montants prévus aux lettres d ou e ou à hauteur du montant forfaitaire de l'alinéa 2 s'il s'agit d'un bail d'habitation;
-- d) étendue de la prise en charge: l'Etat prend en charge le loyer ou le fermage du mois de juillet 2020, hors charges, à hauteur de celui auquel le bailleur aura renoncé; le montant de l'aide ne peut toutefois excéder 2500 francs;
-- e) établissements publics: le montant de l'aide portant sur le loyer ou le fermage de locaux soumis à une patente au sens de la lettre a, en dérogation à la lettre d, correspond à de celui auquel le bailleur aura renoncé; le montant de l'aide ne peut toutefois excéder 3500 francs;
+- d) étendue de la prise en charge: l'Etat prend en charge le loyer ou le fermage du mois de juillet 2020, hors charges, à hauteur de celui auquel le bailleur aura renoncé; le montant de l'aide ne peut toutefois excéder 5000 francs;
+- e) établissements publics: le montant de l'aide portant sur le loyer ou le fermage de locaux soumis à une patente au sens de la lettre a correspond à celui auquel le bailleur aura renoncé; en dérogation à la lettre d, le montant de l'aide ne peut toutefois excéder 7000 francs;
 - f) clause résolutoire: l'octroi de l'aide par l'Etat, sous forme d'un remboursement au bailleur, rend effectif l'abandon de créances prévu à la lettre c;
 - g) ayants droit économiques: le propriétaire et le locataire peuvent être une seule et même personne juridique et représenter le même ayant droit économique;
 - h) limitation des demandes: pas de limite;
@@ -63,15 +63,16 @@ Arrête:
 - j) obligation de renseigner: la Promotion économique du canton de Fribourg (ci-après: la PromFR) est autorisée à exiger du requérant qu'il lui fournisse, dans des délais raisonnables, les compléments et/ou clarifications nécessaires au traitement de la demande; si le requérant ne fournit pas les renseignements demandés dans le délai imparti, il est présumé retirer sa demande;
 - k) charges sociales: le bénéficiaire atteste qu'il a régulièrement payé les charges sociales lui incombant et celles qu'il doit verser pour le compte de ses employés;
 - l) impôts: le bénéficiaire atteste qu'il est à jour s'agissant de sa situation fiscale, notamment en ce qui concerne le respect des délais de dépôt de ses déclarations fiscales, le paiement de ses impôts et les retenues de l'impôt à la source de ses employés;
-- m) délai de dépôt des demandes: jusqu'au 30 juin 2020.
+- m) délai de dépôt des demandes: jusqu'au 31 juillet 2020;
+- n) rétroactivité: les demandes soumises à l'Etat sont continuellement reconsidérées en fonction des modifications de la présente ordonnance.
 
 <sup>1a</sup> Les conditions d'octroi de l'aide à l'intérêt dû sur les fonds étrangers accordée en vertu de la présente ordonnance sont identiques à celles de l'alinéa 1 du présent article, à l'exception des modifications suivantes:
 
 - a) objet de l'aide: l'aide porte sur la prise en charge de tout ou partie de l'intérêt dû sur les fonds étrangers permettant de financer les locaux consacrés à l'activité économique du bénéficiaire (crédits hypothécaires); sont exclus de l'aide:
   -  les intérêts dus sur des fonds étrangers faisant déjà l'objet d'un soutien au travers des aides particulières dans le domaine du tourisme en application de l'ordonnance sur les mesures économiques destinées à lutter contre les effets du coronavirus dans le domaine du tourisme (MET COVID-19);
-- b) étendue de la prise en charge: l'Etat prend en charge l'intérêt effectif dû pour pour les mois de juin et juillet 2020; le montant total de l'aide ne peut toutefois excéder 2500 francs;
-- c) établissements publics: le montant de l'aide portant sur l'intérêt dû lié au financement de locaux soumis à une patente au sens de l'alinéa 1 let. a, en dérogation à l'alinéa 1a let. b, du présent article ne peut toutefois excéder 3500 francs;
-- d) délai de dépôt des demandes: jusqu'au 30 juin 2020.
+- b) étendue de la prise en charge: l'Etat prend en charge l'intérêt effectif dû pour les mois de juin et juillet 2020; le montant total de l'aide ne peut toutefois excéder 5000 francs;
+- c) établissements publics: le montant de l'aide portant sur l'intérêt dû lié au financement de locaux soumis à une patente au sens de l'alinéa 1 let. a, en dérogation à l'alinéa 1a let. b, du présent article ne peut toutefois excéder 7000 francs;
+- d) délai de dépôt des demandes: jusqu'au 31 juillet 2020.
 
 <sup>2</sup> Lorsque la surface consacrée à l'activité commerciale du bénéficiaire est soumise à un bail d'habitation, le montant pris en charge est forfaitairement fixé à 500 francs. L'aide financière accordée en vertu du présent alinéa est soumise à la condition que l'activité concernée procure au bénéficiaire sa source de revenu principale, en sus des conditions mentionnées à l'alinéa 1.
 
@@ -129,6 +130,13 @@ Arrête:
 | 05.05.2020 | Art. 4 al. 1, d) | introduit | 08.05.2020 | 2020_049 |
 | 05.05.2020 | Art. 4 al. 2a | introduit | 08.05.2020 | 2020_049 |
 | 05.05.2020 | Art. 4 al. 4 | introduit | 08.05.2020 | 2020_049 |
+| 09.06.2020 | Art. 3 al. 1, d) | modifié | 09.06.2020 | 2020_076 |
+| 09.06.2020 | Art. 3 al. 1, e) | modifié | 09.06.2020 | 2020_076 |
+| 09.06.2020 | Art. 3 al. 1, m) | modifié | 09.06.2020 | 2020_076 |
+| 09.06.2020 | Art. 3 al. 1, n) | introduit | 09.06.2020 | 2020_076 |
+| 09.06.2020 | Art. 3 al. 1a, b) | modifié | 09.06.2020 | 2020_076 |
+| 09.06.2020 | Art. 3 al. 1a, c) | modifié | 09.06.2020 | 2020_076 |
+| 09.06.2020 | Art. 3 al. 1a, d) | modifié | 09.06.2020 | 2020_076 |
 
 # Tableau des modifications – Par article
 
@@ -138,10 +146,17 @@ Arrête:
 | Art. 1 al. 1 | modifié | 05.05.2020 | 08.05.2020 | 2020_049 |
 | Art. 2 al. 1 | modifié | 05.05.2020 | 08.05.2020 | 2020_049 |
 | Art. 3 al. 1, a) | modifié | 05.05.2020 | 08.05.2020 | 2020_049 |
+| Art. 3 al. 1, d) | modifié | 09.06.2020 | 09.06.2020 | 2020_076 |
+| Art. 3 al. 1, e) | modifié | 09.06.2020 | 09.06.2020 | 2020_076 |
 | Art. 3 al. 1, g) | modifié | 05.05.2020 | 08.05.2020 | 2020_049 |
 | Art. 3 al. 1, h) | modifié | 05.05.2020 | 08.05.2020 | 2020_049 |
 | Art. 3 al. 1, m) | modifié | 05.05.2020 | 08.05.2020 | 2020_049 |
+| Art. 3 al. 1, m) | modifié | 09.06.2020 | 09.06.2020 | 2020_076 |
+| Art. 3 al. 1, n) | introduit | 09.06.2020 | 09.06.2020 | 2020_076 |
 | Art. 3 al. 1a | introduit | 05.05.2020 | 08.05.2020 | 2020_049 |
+| Art. 3 al. 1a, b) | modifié | 09.06.2020 | 09.06.2020 | 2020_076 |
+| Art. 3 al. 1a, c) | modifié | 09.06.2020 | 09.06.2020 | 2020_076 |
+| Art. 3 al. 1a, d) | modifié | 09.06.2020 | 09.06.2020 | 2020_076 |
 | Art. 3 al. 2a | introduit | 05.05.2020 | 08.05.2020 | 2020_049 |
 | Art. 4 al. 1 | modifié | 05.05.2020 | 08.05.2020 | 2020_049 |
 | Art. 4 al. 1, c) | modifié | 05.05.2020 | 08.05.2020 | 2020_049 |

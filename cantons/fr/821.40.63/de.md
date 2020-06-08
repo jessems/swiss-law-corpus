@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.63"
 title: "Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus durch Beiträge an Miet- und Pachtzinsen von Gewerbeflächen"
 lang: "de"
-version: "2020-05-08"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.63/versions/6517/show_as_json"
+version: "2020-06-09"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.63/versions/6545/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32489"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen
 
 (WMMV-COVID-19)
 
-vom 21.04.2020 (Fassung in Kraft getreten am 08.05.2020)
+vom 21.04.2020 (Fassung in Kraft getreten am 09.06.2020)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -54,8 +54,8 @@ beschliesst:
   -  Miet- oder Pachtzinse, für die bereits Beiträge gestützt auf die Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus im Tourismusbereich (WMT-COVID-19) gewährt werden;
   -  Miet- und Pachtverträge, die mit öffentlichen Körperschaften abgeschlossen wurden.
 - c) Verzicht: Die Vermieterin oder der Vermieter bzw. die Verpächterin oder der Verpächter verzichtet auf die Miet- oder Pachtzinsforderung ohne Nebenkosten für die Monate Juni und Juli bis zum Höchstbetrag gemäss Buchstabe d oder e oder bis zum Pauschalbetrag gemäss Absatz 2, falls es sich um eine Wohnungsmiete handelt.
-- d) Umfang der Finanzhilfe: Der Staat übernimmt den Miet- oder Pachtzins vom Juli 2020 ohne Nebenkosten im Umfang des Forderungsverzichts der Vermieterin oder des Vermieters bzw. der Verpächterin oder des Verpächters, höchstens jedoch 2500 Franken.
-- e) Öffentliche Gaststätte: Der Beitrag an den Miet- oder Pachtzins von Empfängerinnen und Empfängern mit einem Patent nach Buchstabe a entspricht dem Forderungsverzicht der Vermieterin oder des Vermieters bzw. der Verpächterin oder des Verpächters und beläuft sich in Abweichung von Buchstabe d auf höchstens 3500 Franken.
+- d) Umfang der Finanzhilfe: Der Staat übernimmt den Miet- oder Pachtzins vom Juli 2020 ohne Nebenkosten im Umfang des Forderungsverzichts der Vermieterin oder des Vermieters bzw. der Verpächterin oder des Verpächters. Der Beitrag beläuft sich auf höchstens 5000 Franken.
+- e) Öffentliche Gaststätte: Der Beitrag an den Miet- oder Pachtzins von Empfängerinnen und Empfängern mit einem Patent nach Buchstabe a entspricht dem Forderungsverzicht der Vermieterin oder des Vermieters bzw. der Verpächterin oder des Verpächters. Der Beitrag beläuft sich in Abweichung von Buchstabe d auf höchstens 7000 Franken.
 - f) Hinfälligkeitsklausel: Mit der Gewährung der Finanzhilfe des Staats in Form einer Rückerstattung an die Vermieterin oder den Vermieter bzw. die Verpächterin oder den Verpächter tritt der Forderungsverzicht gemäss Buchstabe c in Kraft.
 - g) Wirtschaftlich Berechtigte: Der Eigentümer und der Mieter können die gleiche Rechtsperson sein und den gleichen wirtschaftlich Berechtigten vertreten.
 - h) Begrenzung der Gesuche: keine Begrenzung.
@@ -63,15 +63,16 @@ beschliesst:
 - j) Auskunftspflicht: Die Wirtschaftsförderung Kanton Freiburg (WIF) ist befugt, von der Gesuchstellerin oder vom Gesuchsteller zu verlangen, dass sie oder er innert einer angemessenen Frist zusätzliche Informationen oder Auskünfte erteilt, die für die Bearbeitung des Gesuchs benötigt werden. Werden die verlangten Auskünfte nicht innerhalb der gesetzten Frist erteilt, wird dies als Rückzug des Gesuchs gewertet.
 - k) Sozialversicherungen: Die Empfängerinnen und Empfänger bestätigen, dass sie die von ihnen und ihren Angestellten geschuldeten Sozialversicherungsbeiträge regelmässig gezahlt haben.
 - l) Steuern: Die Empfängerinnen und Empfänger bestätigen, dass sie bei den Steuern nicht im Verzug sind, insbesondere was die Einhaltung der Frist für die Abgabe der Steuererklärung, die Steuerzahlungen und das Inkasso der Quellensteuern ihrer Angestellten betrifft.
-- m) Frist für die Gesuchstellung: 30. Juni 2020.
+- m) Frist für die Gesuchstellung: 31. Juli 2020.
+- n) Rückwirkung: Die dem Staat vorgelegten Gesuche werden gestützt auf die jeweiligen Änderungen dieser Verordnung laufend wiedererwogen.
 
 <sup>1a</sup> Für den Beitrag an den Schuldzins für Fremdkapital gemäss dieser Verordnung gelten die gleichen Bedingungen wie für Absatz 1 dieses Artikels, jedoch mit den folgenden Ausnahmen:
 
 - a) Gegenstand der Finanzhilfe: Der Schuldzins für Fremdkapital (Hypothekarkredite) zur Finanzierung der Geschäftsräumlichkeiten der Empfängerin oder des Empfängers wird ganz oder teilweise übernommen; Von der Finanzhilfe ausgeschlossen sind:
   -  die Schuldzinsen für Fremdkapital, das bereits Gegenstand einer Finanzhilfe in Anwendung der Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus im Tourismusbereich (WMT-COVID-19) ist;
-- b) Umfang der Finanzhilfe: Der Staat übernimmt den effektiven Schuldzins für die Monate Juni und Juli 2020, insgesamt jedoch höchstens 2500 Franken;
-- c) Öffentliche Gaststätte: Der Beitrag an den Schuldzins für Fremdkapital zur Finanzierung der Räumlichkeiten von Empfängerinnen und Empfängern mit einem Patent nach Absatz 1 Bst. a dieses Artikels beläuft sich in Abweichung von Absatz 1a Bst. b auf höchstens 3500 Franken;
-- d) Frist für die Gesuchstellung: 30. Juni 2020.
+- b) Umfang der Finanzhilfe: Der Staat übernimmt den effektiven Schuldzins für die Monate Juni und Juli 2020, insgesamt jedoch höchstens 5000 Franken;
+- c) Öffentliche Gaststätte: Der Beitrag an den Schuldzins für Fremdkapital zur Finanzierung der Räumlichkeiten von Empfängerinnen und Empfängern mit einem Patent nach Absatz 1 Bst. a dieses Artikels beläuft sich in Abweichung von Absatz 1a Bst. b auf höchstens 7000 Franken;
+- d) Frist für die Gesuchstellung: 31. Juli 2020.
 
 <sup>2</sup> Wurde für die Fläche für die Geschäftstätigkeit der Empfängerin oder des Empfängers ein Mietvertrag für Wohnräume abgeschlossen, so beläuft sich der Beitrag des Staats auf einen Pauschalbetrag von 500 Franken. Für die Finanzhilfe, die gestützt auf diesen Absatz gewährt wird, gilt zusätzlich zu den Bedingungen nach Absatz 1 die Voraussetzung, dass mit der betreffenden Geschäftstätigkeit das Haupteinkommen erzielt wird.
 
@@ -129,6 +130,13 @@ beschliesst:
 | 05.05.2020 | Art. 4 Abs. 1, d) | eingefügt | 08.05.2020 | 2020_049 |
 | 05.05.2020 | Art. 4 Abs. 2a | eingefügt | 08.05.2020 | 2020_049 |
 | 05.05.2020 | Art. 4 Abs. 4 | eingefügt | 08.05.2020 | 2020_049 |
+| 09.06.2020 | Art. 3 Abs. 1, d) | geändert | 09.06.2020 | 2020_076 |
+| 09.06.2020 | Art. 3 Abs. 1, e) | geändert | 09.06.2020 | 2020_076 |
+| 09.06.2020 | Art. 3 Abs. 1, m) | geändert | 09.06.2020 | 2020_076 |
+| 09.06.2020 | Art. 3 Abs. 1, n) | eingefügt | 09.06.2020 | 2020_076 |
+| 09.06.2020 | Art. 3 Abs. 1a, b) | geändert | 09.06.2020 | 2020_076 |
+| 09.06.2020 | Art. 3 Abs. 1a, c) | geändert | 09.06.2020 | 2020_076 |
+| 09.06.2020 | Art. 3 Abs. 1a, d) | geändert | 09.06.2020 | 2020_076 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -138,10 +146,17 @@ beschliesst:
 | Art. 1 Abs. 1 | geändert | 05.05.2020 | 08.05.2020 | 2020_049 |
 | Art. 2 Abs. 1 | geändert | 05.05.2020 | 08.05.2020 | 2020_049 |
 | Art. 3 Abs. 1, a) | geändert | 05.05.2020 | 08.05.2020 | 2020_049 |
+| Art. 3 Abs. 1, d) | geändert | 09.06.2020 | 09.06.2020 | 2020_076 |
+| Art. 3 Abs. 1, e) | geändert | 09.06.2020 | 09.06.2020 | 2020_076 |
 | Art. 3 Abs. 1, g) | geändert | 05.05.2020 | 08.05.2020 | 2020_049 |
 | Art. 3 Abs. 1, h) | geändert | 05.05.2020 | 08.05.2020 | 2020_049 |
 | Art. 3 Abs. 1, m) | geändert | 05.05.2020 | 08.05.2020 | 2020_049 |
+| Art. 3 Abs. 1, m) | geändert | 09.06.2020 | 09.06.2020 | 2020_076 |
+| Art. 3 Abs. 1, n) | eingefügt | 09.06.2020 | 09.06.2020 | 2020_076 |
 | Art. 3 Abs. 1a | eingefügt | 05.05.2020 | 08.05.2020 | 2020_049 |
+| Art. 3 Abs. 1a, b) | geändert | 09.06.2020 | 09.06.2020 | 2020_076 |
+| Art. 3 Abs. 1a, c) | geändert | 09.06.2020 | 09.06.2020 | 2020_076 |
+| Art. 3 Abs. 1a, d) | geändert | 09.06.2020 | 09.06.2020 | 2020_076 |
 | Art. 3 Abs. 2a | eingefügt | 05.05.2020 | 08.05.2020 | 2020_049 |
 | Art. 4 Abs. 1 | geändert | 05.05.2020 | 08.05.2020 | 2020_049 |
 | Art. 4 Abs. 1, c) | geändert | 05.05.2020 | 08.05.2020 | 2020_049 |
