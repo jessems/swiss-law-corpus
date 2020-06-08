@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.63"
 title: "Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus durch Beiträge an Miet- und Pachtzinsen von Gewerbeflächen"
 lang: "fr"
-version: "2020-05-08"
-source: "https://www.lexfind.ch/tolv/188246/fr"
+version: "2020-06-09"
+source: "https://www.lexfind.ch/tolv/188761/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32489"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance sur les mesures économiques destinées à lutter
 contre les effets du coronavirus par un soutien aux loyers
 ou fermages de locaux commerciaux (OMEB COVID-19)
-du 21.04.2020 (version entrée en vigueur le 08.05.2020)
+du 21.04.2020 (version entrée en vigueur le 09.06.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu l'article 117 de la Constitution du canton de Fribourg du 16 mai 2004
@@ -108,14 +108,16 @@ k)
 l)
 
 m)
+n)
 
 821.40.63
 
 étendue de la prise en charge: l'Etat prend en charge le loyer ou le fermage du mois de juillet 2020, hors charges, à hauteur de celui auquel le
 bailleur aura renoncé; le montant de l'aide ne peut toutefois excéder
-2500 francs;
+5000 francs;
 établissements publics: le montant de l'aide portant sur le loyer ou le
-fermage de locaux soumis à une patente au sens de la lettre a, en dérogation à la lettre d, correspond à de celui auquel le bailleur aura renoncé; le montant de l'aide ne peut toutefois excéder 3500 francs;
+fermage de locaux soumis à une patente au sens de la lettre a correspond à celui auquel le bailleur aura renoncé; en dérogation à la lettre d,
+le montant de l'aide ne peut toutefois excéder 7000 francs;
 clause résolutoire: l'octroi de l'aide par l'Etat, sous forme d'un remboursement au bailleur, rend effectif l'abandon de créances prévu à la
 lettre c;
 ayants droit économiques: le propriétaire et le locataire peuvent être une
@@ -137,7 +139,8 @@ impôts: le bénéficiaire atteste qu'il est à jour s'agissant de sa situation
 fiscale, notamment en ce qui concerne le respect des délais de dépôt de
 ses déclarations fiscales, le paiement de ses impôts et les retenues de
 l'impôt à la source de ses employés;
-délai de dépôt des demandes: jusqu'au 30 juin 2020.
+délai de dépôt des demandes: jusqu'au 31 juillet 2020;
+rétroactivité: les demandes soumises à l'Etat sont continuellement reconsidérées en fonction des modifications de la présente ordonnance.
 
 3
 
@@ -156,12 +159,12 @@ soutien au travers des aides particulières dans le domaine du tourisme en appli
 destinées à lutter contre les effets du coronavirus dans le domaine
 du tourisme (MET COVID-19);
 b) étendue de la prise en charge: l'Etat prend en charge l'intérêt effectif dû
-pour pour les mois de juin et juillet 2020; le montant total de l'aide ne
-peut toutefois excéder 2500 francs;
+pour les mois de juin et juillet 2020; le montant total de l'aide ne peut
+toutefois excéder 5000 francs;
 c) établissements publics: le montant de l'aide portant sur l'intérêt dû lié au
 financement de locaux soumis à une patente au sens de l'alinéa 1 let. a,
-en dérogation à l'alinéa 1a let. b, du présent article ne peut toutefois excéder 3500 francs;
-d) délai de dépôt des demandes: jusqu'au 30 juin 2020.
+en dérogation à l'alinéa 1a let. b, du présent article ne peut toutefois excéder 7000 francs;
+d) délai de dépôt des demandes: jusqu'au 31 juillet 2020.
 2
 Lorsque la surface consacrée à l'activité commerciale du bénéficiaire est
 soumise à un bail d'habitation, le montant pris en charge est forfaitairement
@@ -260,6 +263,13 @@ Elément touché
 05.05.2020
 05.05.2020
 05.05.2020
+09.06.2020
+09.06.2020
+09.06.2020
+09.06.2020
+09.06.2020
+09.06.2020
+09.06.2020
 
 Acte
 Art. 1 al. 1
@@ -275,6 +285,13 @@ Art. 4 al. 1, c)
 Art. 4 al. 1, d)
 Art. 4 al. 2a
 Art. 4 al. 4
+Art. 3 al. 1, d)
+Art. 3 al. 1, e)
+Art. 3 al. 1, m)
+Art. 3 al. 1, n)
+Art. 3 al. 1a, b)
+Art. 3 al. 1a, c)
+Art. 3 al. 1a, d)
 
 Type de
 modification
@@ -292,6 +309,13 @@ modifié
 introduit
 introduit
 introduit
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
 
 Entrée en
 vigueur
@@ -309,6 +333,13 @@ vigueur
 08.05.2020
 08.05.2020
 08.05.2020
+09.06.2020
+09.06.2020
+09.06.2020
+09.06.2020
+09.06.2020
+09.06.2020
+09.06.2020
 
 Source (ROF depuis 2002)
 
@@ -318,11 +349,17 @@ vigueur
 08.05.2020
 08.05.2020
 08.05.2020
+09.06.2020
+09.06.2020
 08.05.2020
 08.05.2020
 08.05.2020
+09.06.2020
+09.06.2020
 08.05.2020
-08.05.2020
+09.06.2020
+09.06.2020
+09.06.2020
 08.05.2020
 08.05.2020
 08.05.2020
@@ -345,6 +382,13 @@ Source (ROF depuis 2002)
 2020_049
 2020_049
 2020_049
+2020_076
+2020_076
+2020_076
+2020_076
+2020_076
+2020_076
+2020_076
 
 Tableau des modifications – Par article
 Elément touché
@@ -352,16 +396,22 @@ Acte
 Art. 1 al. 1
 Art. 2 al. 1
 Art. 3 al. 1, a)
+Art. 3 al. 1, d)
+Art. 3 al. 1, e)
 Art. 3 al. 1, g)
 Art. 3 al. 1, h)
 Art. 3 al. 1, m)
+Art. 3 al. 1, m)
+Art. 3 al. 1, n)
 Art. 3 al. 1a
+Art. 3 al. 1a, b)
+Art. 3 al. 1a, c)
+Art. 3 al. 1a, d)
 Art. 3 al. 2a
 Art. 4 al. 1
 Art. 4 al. 1, c)
 Art. 4 al. 1, d)
 Art. 4 al. 2a
-Art. 4 al. 4
 
 Type de
 modification
@@ -372,11 +422,17 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
 introduit
 introduit
 modifié
 modifié
+modifié
 introduit
+modifié
+modifié
 introduit
 introduit
 
@@ -385,11 +441,17 @@ Adoption
 05.05.2020
 05.05.2020
 05.05.2020
+09.06.2020
+09.06.2020
 05.05.2020
 05.05.2020
 05.05.2020
+09.06.2020
+09.06.2020
 05.05.2020
-05.05.2020
+09.06.2020
+09.06.2020
+09.06.2020
 05.05.2020
 05.05.2020
 05.05.2020
@@ -402,13 +464,41 @@ Adoption
 2020_049
 2020_049
 2020_049
+2020_076
+2020_076
+2020_049
+2020_049
+2020_049
+2020_076
+2020_076
+2020_049
+2020_076
+2020_076
+2020_076
 2020_049
 2020_049
 2020_049
 2020_049
 2020_049
-2020_049
-2020_049
-2020_049
-2020_049
+
+COVID-19, soutien aux loyers ou fermages de locaux commerciaux - O
+Elément touché
+Art. 4 al. 4
+
+Type de
+modification
+introduit
+
+Adoption
+05.05.2020
+
+7
+
+Entrée en
+vigueur
+08.05.2020
+
+821.40.63
+
+Source (ROF depuis 2002)
 2020_049

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.63"
 title: "Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus durch Beiträge an Miet- und Pachtzinsen von Gewerbeflächen"
 lang: "de"
-version: "2020-05-08"
-source: "https://www.lexfind.ch/tolv/188246/de"
+version: "2020-06-09"
+source: "https://www.lexfind.ch/tolv/188761/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32489"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung über die wirtschaftlichen Massnahmen zur
 Abfederung der Auswirkungen des Coronavirus durch
 Beiträge an Miet- und Pachtzinsen von Gewerbeflächen
 (WMMV-COVID-19)
-vom 21.04.2020 (Fassung in Kraft getreten am 08.05.2020)
+vom 21.04.2020 (Fassung in Kraft getreten am 09.06.2020)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf Artikel 117 der Verfassung des Kantons Freiburg vom 16. Mai
@@ -100,17 +100,19 @@ k)
 l)
 
 m)
+n)
 
 821.40.63
 
 Umfang der Finanzhilfe: Der Staat übernimmt den Miet- oder Pachtzins
 vom Juli 2020 ohne Nebenkosten im Umfang des Forderungsverzichts
 der Vermieterin oder des Vermieters bzw. der Verpächterin oder des
-Verpächters, höchstens jedoch 2500 Franken.
+Verpächters. Der Beitrag beläuft sich auf höchstens 5000 Franken.
 Öffentliche Gaststätte: Der Beitrag an den Miet- oder Pachtzins von
 Empfängerinnen und Empfängern mit einem Patent nach Buchstabe a
 entspricht dem Forderungsverzicht der Vermieterin oder des Vermieters
-bzw. der Verpächterin oder des Verpächters und beläuft sich in Abweichung von Buchstabe d auf höchstens 3500 Franken.
+bzw. der Verpächterin oder des Verpächters. Der Beitrag beläuft sich in
+Abweichung von Buchstabe d auf höchstens 7000 Franken.
 Hinfälligkeitsklausel: Mit der Gewährung der Finanzhilfe des Staats in
 Form einer Rückerstattung an die Vermieterin oder den Vermieter bzw.
 die Verpächterin oder den Verpächter tritt der Forderungsverzicht gemäss Buchstabe c in Kraft.
@@ -131,7 +133,9 @@ Steuern: Die Empfängerinnen und Empfänger bestätigen, dass sie bei
 den Steuern nicht im Verzug sind, insbesondere was die Einhaltung der
 Frist für die Abgabe der Steuererklärung, die Steuerzahlungen und das
 Inkasso der Quellensteuern ihrer Angestellten betrifft.
-Frist für die Gesuchstellung: 30. Juni 2020.
+Frist für die Gesuchstellung: 31. Juli 2020.
+Rückwirkung: Die dem Staat vorgelegten Gesuche werden gestützt auf
+die jeweiligen Änderungen dieser Verordnung laufend wiedererwogen.
 
 3
 
@@ -146,11 +150,11 @@ Von der Finanzhilfe ausgeschlossen sind:
 die Schuldzinsen für Fremdkapital, das bereits Gegenstand einer
 Finanzhilfe in Anwendung der Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus im Tourismusbereich (WMT-COVID-19) ist;
 b) Umfang der Finanzhilfe: Der Staat übernimmt den effektiven Schuldzins für die Monate Juni und Juli 2020, insgesamt jedoch höchstens
-2500 Franken;
+5000 Franken;
 c) Öffentliche Gaststätte: Der Beitrag an den Schuldzins für Fremdkapital
 zur Finanzierung der Räumlichkeiten von Empfängerinnen und Empfängern mit einem Patent nach Absatz 1 Bst. a dieses Artikels beläuft
-sich in Abweichung von Absatz 1a Bst. b auf höchstens 3500 Franken;
-d) Frist für die Gesuchstellung: 30. Juni 2020.
+sich in Abweichung von Absatz 1a Bst. b auf höchstens 7000 Franken;
+d) Frist für die Gesuchstellung: 31. Juli 2020.
 2
 Wurde für die Fläche für die Geschäftstätigkeit der Empfängerin oder des
 Empfängers ein Mietvertrag für Wohnräume abgeschlossen, so beläuft sich
@@ -249,6 +253,13 @@ Beschluss
 05.05.2020
 05.05.2020
 05.05.2020
+09.06.2020
+09.06.2020
+09.06.2020
+09.06.2020
+09.06.2020
+09.06.2020
+09.06.2020
 
 Berührtes Element
 Erlass
@@ -265,6 +276,13 @@ Art. 4 Abs. 1, c)
 Art. 4 Abs. 1, d)
 Art. 4 Abs. 2a
 Art. 4 Abs. 4
+Art. 3 Abs. 1, d)
+Art. 3 Abs. 1, e)
+Art. 3 Abs. 1, m)
+Art. 3 Abs. 1, n)
+Art. 3 Abs. 1a, b)
+Art. 3 Abs. 1a, c)
+Art. 3 Abs. 1a, d)
 
 Änderungstyp
 Grunderlass
@@ -281,6 +299,13 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
 
 Inkrafttreten
 24.04.2020
@@ -297,6 +322,13 @@ Inkrafttreten
 08.05.2020
 08.05.2020
 08.05.2020
+09.06.2020
+09.06.2020
+09.06.2020
+09.06.2020
+09.06.2020
+09.06.2020
+09.06.2020
 
 Quelle (ASF seit 2002)
 2020_041
@@ -313,16 +345,30 @@ Quelle (ASF seit 2002)
 2020_049
 2020_049
 2020_049
+2020_076
+2020_076
+2020_076
+2020_076
+2020_076
+2020_076
+2020_076
 
 Inkrafttreten
 24.04.2020
 08.05.2020
 08.05.2020
 08.05.2020
+09.06.2020
+09.06.2020
 08.05.2020
 08.05.2020
 08.05.2020
+09.06.2020
+09.06.2020
 08.05.2020
+09.06.2020
+09.06.2020
+09.06.2020
 08.05.2020
 08.05.2020
 08.05.2020
@@ -335,10 +381,17 @@ Quelle (ASF seit 2002)
 2020_049
 2020_049
 2020_049
+2020_076
+2020_076
 2020_049
 2020_049
 2020_049
+2020_076
+2020_076
 2020_049
+2020_076
+2020_076
+2020_076
 2020_049
 2020_049
 2020_049
@@ -352,10 +405,17 @@ Erlass
 Art. 1 Abs. 1
 Art. 2 Abs. 1
 Art. 3 Abs. 1, a)
+Art. 3 Abs. 1, d)
+Art. 3 Abs. 1, e)
 Art. 3 Abs. 1, g)
 Art. 3 Abs. 1, h)
 Art. 3 Abs. 1, m)
+Art. 3 Abs. 1, m)
+Art. 3 Abs. 1, n)
 Art. 3 Abs. 1a
+Art. 3 Abs. 1a, b)
+Art. 3 Abs. 1a, c)
+Art. 3 Abs. 1a, d)
 Art. 3 Abs. 2a
 Art. 4 Abs. 1
 Art. 4 Abs. 1, c)
@@ -371,7 +431,14 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
 eingefügt
+eingefügt
+geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -384,10 +451,17 @@ Beschluss
 05.05.2020
 05.05.2020
 05.05.2020
+09.06.2020
+09.06.2020
 05.05.2020
 05.05.2020
 05.05.2020
+09.06.2020
+09.06.2020
 05.05.2020
+09.06.2020
+09.06.2020
+09.06.2020
 05.05.2020
 05.05.2020
 05.05.2020
@@ -396,3 +470,9 @@ Beschluss
 05.05.2020
 
 7
+
+COVID-19, Beiträge an Miet- und Pachtzinsen von Gewerbeflächen - V
+
+8
+
+821.40.63
