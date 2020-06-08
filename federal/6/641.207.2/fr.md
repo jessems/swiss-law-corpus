@@ -4,8 +4,8 @@ sr: "641.207.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/163"
 title: "Ordonnance du 20 mars 2020 sur la renonciation temporaire aux intérêts moratoires en cas de paiement tardif d'impôts, de taxes d'incitation et de droits de douane ainsi que sur la renonciation au remboursement du prêt par la Société suisse de crédit Hôtelier"
 lang: "fr"
-version: "2020-03-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/163/20200321/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-163-20200321-fr-pdf-a.pdf"
+version: "2020-06-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/163/20200609/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-163-20200609-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ sur la renonciation temporaire aux intérêts moratoires
 en cas de paiement tardif d’impôts, de taxes d’incitation et
 de droits de douane ainsi que sur la renonciation au remboursement
 du prêt par la Société suisse de crédit Hôtelier
-du 20 mars 2020 (Etat le 21 mars 2020)
+du 20 mars 2020 (Etat le 9 juin 2020)
 
 Le Conseil fédéral suisse,
 vu l’art. 108 de la loi du 12 juin 2009 sur la TVA1,
@@ -42,13 +42,6 @@ La présente ordonnance règle la renonciation temporaire aux intérêts moratoi
 cas de paiement tardif d’impôts, de taxes d’incitation et de droits de douane ainsi
 que la renonciation au remboursement du prêt supplémentaire par la Société suisse
 de crédit hôtelier (SCH).
-Art. 2
-
-Intérêt moratoire en cas de paiement tardif d’impôts, de taxes
-d’incitation et de droits de douane
-
-Du 20 mars 2020 au 31 décembre 2020, aucun intérêt moratoire n’est dû en cas de
-paiement tardif d’impôts, de taxes d’incitation et de droits de douane.
 
 RO 2020 861
 1
@@ -73,9 +66,17 @@ RS 641.51
 1
 
 641.207.2
-Art. 3
+Art. 2
 
 Impôts
+
+Intérêt moratoire en cas de paiement tardif d’impôts, de taxes
+d’incitation et de droits de douane
+
+Du 20 mars 2020 au 31 décembre 2020, aucun intérêt moratoire n’est dû en cas de
+paiement tardif de la taxe sur la valeur ajoutée, de taxes d’incitation et de droits de
+douane.10
+Art. 3
 
 Intérêt moratoire en cas de paiement tardif de l’impôt fédéral direct
 
@@ -87,7 +88,7 @@ Renonciation au remboursement du prêt par la SCH
 
 1 La Confédération renonce au remboursement du solde de 5 481 181 francs du prêt
 
-accordé à la SCH par l’arrêté fédéral du 21 septembre 2011 concernant le supplément IIa au budget 201110.
+accordé à la SCH par l’arrêté fédéral du 21 septembre 2011 concernant le supplément IIa au budget 201111.
 2 Avec le solde visé à l’al. 1, la Confédération participe aux coûts du financement
 
 rétroactif d’investissements soutenus par la SCH.
@@ -99,7 +100,9 @@ La présente ordonnance entre en vigueur le 21 mars 2020 et a effet jusqu’au
 31 décembre 2020.
 
 10
+11
 
 2
 
+Erratum du 9 juin 2020 (RO 2020 2093).
 FF 2011 6921, prolongé par l’arrêté fédéral du 9 septembre 2015 (FF 2015 6783)

@@ -4,8 +4,8 @@ sr: "641.207.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/163"
 title: "Ordinanza del 20 marzo 2020 concernente la rinuncia temporanea agli interessi di mora in caso di pagamento tardivo di imposte, tasse d'incentivazione e tributi doganali nonché la rinuncia alla restituzione del mutuo da parte della Società svizzera di credito alberghiero"
 lang: "it"
-version: "2020-03-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/163/20200321/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-163-20200321-it-pdf-a.pdf"
+version: "2020-06-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/163/20200609/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-163-20200609-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ concernente la rinuncia temporanea agli interessi di mora
 in caso di pagamento tardivo di imposte, tasse d’incentivazione
 e tributi doganali nonché la rinuncia alla restituzione del mutuo
 da parte della Società svizzera di credito alberghiero
-del 20 marzo 2020 (Stato 21 marzo 2020)
+del 20 marzo 2020 (Stato 9 giugno 2020)
 
 Il Consiglio federale svizzero,
 visto l’articolo 108 della legge del 12 giugno 20091 sull’IVA;
@@ -77,7 +77,8 @@ Interesse di mora in caso di pagamento tardivo di imposte, tasse
 d’incentivazione e tributi doganali
 
 Dal 20 marzo 2020 al 31 dicembre 2020 non è dovuto alcun interesse di mora in
-caso di pagamento tardivo di imposte, tasse d’incentivazione e tributi doganali.
+caso di pagamento tardivo dell’imposta sul valore aggiunto, tasse d’incentivazione e
+tributi doganali.10
 Art. 3
 
 Interesse di mora in caso di pagamento tardivo dell’imposta federale
@@ -93,7 +94,7 @@ Rinuncia alla restituzione del mutuo da parte della SCA
 
 Confederazione rinuncia a chiedere la restituzione dell’importo residuo di
 5 481 181 franchi del mutuo concesso alla SCA con il decreto federale del
-21 settembre 201110 concernente la seconda aggiunta A al Preventivo 2011.
+21 settembre 201111 concernente la seconda aggiunta A al Preventivo 2011.
 
 2 Con l’importo residuo di cui al capoverso 1 la Confederazione partecipa ai costi
 
@@ -106,7 +107,9 @@ La presente ordinanza entra in vigore il 21 marzo 2020 con effetto sino al
 31 dicembre 2020.
 
 10
+11
 
 2
 
-FF 2011 6685, prorogato con il decreto federale del 9 settembre 2015 (FF 2015 6095)
+Correzione dal 9 giu. 2020 (RU 2020 2093).
+FF 2011 6685, prorogato con il DF del 9 set. 2015 (FF 2015 6095).
