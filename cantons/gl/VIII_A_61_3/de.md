@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII A/61/3"
 title: "Verordnung über Massnahmen zur Bekämpfung des Coronavirus (COVID-19) und dessen Auswirkungen im Kanton Glarus"
 lang: "de"
-version: "2020-06-06"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20A/61/3/versions/2164/show_as_json"
+version: "2020-06-10"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20A/61/3/versions/2166/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32379"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über Massnahmen zur Bekämpfung des Coronavirus (COVID-19) und desse
 
 (COVID-19-Verordnung GL)
 
-Vom 31.03.2020 (Stand 06.06.2020)
+Vom 31.03.2020 (Stand 10.06.2020)
 
 Der Regierungsrat,
 
@@ -76,11 +76,18 @@ erlässt:
 
 <sup>1</sup> Der Besuch von Patientinnen und Patienten von Spitälern oder Bewohnerinnen und Bewohnern von Alters- und Pflegeheimen sowie von Einrichtungen für Menschen mit Behinderungen ist möglich, wenn er: \*
 
-- a. \* angemeldet und kontrolliert erfolgt;
-- b. \* in einer definierten Begegnungszone stattfindet; und
+- a. \* angemeldet und kontrolliert erfolgt; und
+- b. \* …
 - c. \* die Präventionsmassnahmen gemäss den Empfehlungen des Bundesamtes für Gesundheit eingehalten werden.
 
-<sup>2</sup> Die Leitungen der Einrichtungen können bei folgenden Personen in Abweichung von Absatz 1 Buchstabe b Begegnungen an einem individuell definierten Ort der Einrichtung bewilligen: \*
+<sup>1a</sup> Die Leitungen der Einrichtungen können weitergehende Besuchseinschränkungen erlassen. Sie können insbesondere: \*
+
+- a. die Besuche auf definierte Begegnungszonen begrenzen;
+- b. die Besuchsdauer beschränken;
+- c. die Anzahl Besucher in einzelnen Räumen oder der Einrichtung insgesamt begrenzen; oder
+- d. das Tragen von Schutzmaterialien vorschreiben.
+
+<sup>2</sup> Die Leitungen der Einrichtungen berücksichtigen insbesondere bei folgenden Personen die persönliche Situation angemessen: \*
 
 - a. Eltern, die ihre Kinder besuchen;
 - b. Partner, die eine gebärende Frau besuchen;
@@ -193,6 +200,10 @@ SBE 2020 06
 | 02.06.2020 | 06.06.2020 | Art. 12 | aufgehoben | SBE 2020 19 |
 | 02.06.2020 | 06.06.2020 | Art. 15 Abs. 1 | geändert | SBE 2020 19 |
 | 02.06.2020 | 06.06.2020 | Art. 15 Abs. 2 | geändert | SBE 2020 19 |
+| 09.06.2020 | 10.06.2020 | Art. 7 Abs. 1, a. | geändert | SBE 2020 21 |
+| 09.06.2020 | 10.06.2020 | Art. 7 Abs. 1, b. | aufgehoben | SBE 2020 21 |
+| 09.06.2020 | 10.06.2020 | Art. 7 Abs. 1a | eingefügt | SBE 2020 21 |
+| 09.06.2020 | 10.06.2020 | Art. 7 Abs. 2 | geändert | SBE 2020 21 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -212,9 +223,13 @@ SBE 2020 06
 | Art. 7 | 05.05.2020 | 11.05.2020 | Sachüberschrift geänd. | SBE 2020 15 |
 | Art. 7 Abs. 1 | 05.05.2020 | 11.05.2020 | geändert | SBE 2020 15 |
 | Art. 7 Abs. 1, a. | 05.05.2020 | 11.05.2020 | eingefügt | SBE 2020 15 |
+| Art. 7 Abs. 1, a. | 09.06.2020 | 10.06.2020 | geändert | SBE 2020 21 |
 | Art. 7 Abs. 1, b. | 05.05.2020 | 11.05.2020 | eingefügt | SBE 2020 15 |
+| Art. 7 Abs. 1, b. | 09.06.2020 | 10.06.2020 | aufgehoben | SBE 2020 21 |
 | Art. 7 Abs. 1, c. | 05.05.2020 | 11.05.2020 | eingefügt | SBE 2020 15 |
+| Art. 7 Abs. 1a | 09.06.2020 | 10.06.2020 | eingefügt | SBE 2020 21 |
 | Art. 7 Abs. 2 | 05.05.2020 | 11.05.2020 | geändert | SBE 2020 15 |
+| Art. 7 Abs. 2 | 09.06.2020 | 10.06.2020 | geändert | SBE 2020 21 |
 | Art. 7 Abs. 2, c. | 05.05.2020 | 11.05.2020 | geändert | SBE 2020 15 |
 | Art. 7 Abs. 2, d. | 05.05.2020 | 11.05.2020 | eingefügt | SBE 2020 15 |
 | Art. 7 Abs. 2a | 19.05.2020 | 20.05.2020 | eingefügt | SBE 2020 17 |
