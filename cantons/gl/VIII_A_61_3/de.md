@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII A/61/3"
 title: "Verordnung über Massnahmen zur Bekämpfung des Coronavirus (COVID-19) und dessen Auswirkungen im Kanton Glarus"
 lang: "de"
-version: "2020-06-06"
-source: "https://www.lexfind.ch/tolv/188536/de"
+version: "2020-06-10"
+source: "https://www.lexfind.ch/tolv/188599/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32379"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung über Massnahmen zur Bekämpfung des
 Coronavirus (COVID-19) und dessen Auswirkungen im
 Kanton Glarus
 (COVID-19-Verordnung GL)
-Vom 31. März 2020 (Stand 6. Juni 2020)
+Vom 31. März 2020 (Stand 10. Juni 2020)
 
 Der Regierungsrat,
 gestützt auf Artikel 99 Absatz 1 Buchstabe d der Verfassung des Kantons
@@ -138,11 +138,21 @@ Art. 7
 Besuchseinschränkungen *
 
 Der Besuch von Patientinnen und Patienten von Spitälern oder Bewohnerinnen und Bewohnern von Alters- und Pflegeheimen sowie von Einrichtungen für Menschen mit Behinderungen ist möglich, wenn er: *
-a. * angemeldet und kontrolliert erfolgt;
-b. * in einer definierten Begegnungszone stattfindet; und
+a. * angemeldet und kontrolliert erfolgt; und
+b. * ……
 c. * die Präventionsmassnahmen gemäss den Empfehlungen des Bundesamtes für Gesundheit eingehalten werden.
+1a
+Die Leitungen der Einrichtungen können weitergehende Besuchseinschränkungen erlassen. Sie können insbesondere: *
+a.
+die Besuche auf definierte Begegnungszonen begrenzen;
+b.
+die Besuchsdauer beschränken;
+c.
+die Anzahl Besucher in einzelnen Räumen oder der Einrichtung insgesamt begrenzen; oder
+d.
+das Tragen von Schutzmaterialien vorschreiben.
 2
-Die Leitungen der Einrichtungen können bei folgenden Personen in Abweichung von Absatz 1 Buchstabe b Begegnungen an einem individuell definierten Ort der Einrichtung bewilligen: *
+Die Leitungen der Einrichtungen berücksichtigen insbesondere bei folgenden Personen die persönliche Situation angemessen: *
 a.
 Eltern, die ihre Kinder besuchen;
 b.
@@ -159,6 +169,9 @@ Standorte weitergehende Einschränkungen oder ein generelles Besuchsverbot erlas
 …… *
 1
 
+3
+
+VIII A/61/3
 Art. 8
 
 Ausflugsverbot
@@ -169,9 +182,6 @@ Die Leitungen der Einrichtungen können in besonderen Fällen Ausnahmen
 von diesem Verbot vorsehen.
 1
 
-3
-
-VIII A/61/3
 Art. 9
 
 Isolationspflicht
@@ -214,21 +224,19 @@ Rechts (Debitoren) beträgt 120 Tage. Vorbehalten bleiben die Zahlungsfristen f�
 Bei Ratenzahlungen oder der Stundung von Forderungen gemäss Artikel 10 Finanzhaushaltgesetz wird bis am 31. Dezember 2020 kein Zins erho ben.
 1
 
+1)
+
+4
+
+GS VI A/1/2
+
+VIII A/61/3
 Art. 11a * Ausfallentschädigungen für Institutionen der familienergänzenden Kinderbetreuung
 Über Gesuche um Ausfallentschädigungen gestützt auf die Verordnung
 des Bundesrates über die Abfederung der wirtschaftlichen Auswirkungen
 der Massnahmen zur Bekämpfung des Coronavirus auf die institutionelle familienergänzende Kinderbetreuung (Covid-19-Verordnung familienergänzende Kinderbetreuung)2) entscheidet das Departement Bildung und Kultur.
 1
 
-1)
-2)
-
-4
-
-GS VI A/1/2
-SR 862.1
-
-VIII A/61/3
 5. Massnahmen in der kantonalen Verwaltung
 Art. 12 *
 
@@ -264,6 +272,10 @@ Die Bestimmungen von Artikel 1, 2, 4, 5, 10, 11 und 11a gelten bis zum
 2
 Im Übrigen gilt die Verordnung bis am 5. Juli 2020. *
 1
+
+2)
+
+SR 862.1
 
 5
 
@@ -610,6 +622,46 @@ geändert
 
 SBE 2020 19
 
+09.06.2020
+
+10.06.2020
+
+Art. 7 Abs. 1, a.
+
+geändert
+
+SBE 2020 21
+
+09.06.2020
+
+10.06.2020
+
+Art. 7 Abs. 1, b.
+
+aufgehoben
+
+SBE 2020 21
+
+09.06.2020
+
+10.06.2020
+
+Art. 7 Abs. 1a
+
+eingefügt
+
+SBE 2020 21
+
+09.06.2020
+
+10.06.2020
+
+Art. 7 Abs. 2
+
+geändert
+
+SBE 2020 21
+
 6
 
 VIII A/61/3
@@ -755,6 +807,16 @@ eingefügt
 
 SBE 2020 15
 
+Art. 7 Abs. 1, a.
+
+09.06.2020
+
+10.06.2020
+
+geändert
+
+SBE 2020 21
+
 Art. 7 Abs. 1, b.
 
 05.05.2020
@@ -764,6 +826,16 @@ Art. 7 Abs. 1, b.
 eingefügt
 
 SBE 2020 15
+
+Art. 7 Abs. 1, b.
+
+09.06.2020
+
+10.06.2020
+
+aufgehoben
+
+SBE 2020 21
 
 Art. 7 Abs. 1, c.
 
@@ -775,6 +847,16 @@ eingefügt
 
 SBE 2020 15
 
+Art. 7 Abs. 1a
+
+09.06.2020
+
+10.06.2020
+
+eingefügt
+
+SBE 2020 21
+
 Art. 7 Abs. 2
 
 05.05.2020
@@ -784,6 +866,16 @@ Art. 7 Abs. 2
 geändert
 
 SBE 2020 15
+
+Art. 7 Abs. 2
+
+09.06.2020
+
+10.06.2020
+
+geändert
+
+SBE 2020 21
 
 Art. 7 Abs. 2, c.
 
@@ -956,3 +1048,7 @@ geändert
 SBE 2020 19
 
 7
+
+VIII A/61/3
+
+8
