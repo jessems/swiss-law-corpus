@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "101.7"
 title: "Verordnung über Sofortmassnahmen zur Bewältigung der Coronavirus-Krise im Lotteriebereich"
 lang: "de"
-version: "2020-04-23"
-source: "https://www.lexfind.ch/tolv/188235/de"
+version: "2020-06-10"
+source: "https://www.lexfind.ch/tolv/188659/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32580"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über Sofortmassnahmen zur Bewältigung der Coronavirus-Krise im
 Lotteriebereich (CKLV)
-vom 22.04.2020 (Stand 23.04.2020)
+vom 22.04.2020 (Stand 10.06.2020)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 91 Absatz 1 der Kantonsverfassung (KV)1),
@@ -50,7 +50,7 @@ Aussicht gestellten Massnahmen abzustimmen.
 
 1)
 
-Sie sind subsidiär zu Leistungen des Bundes.
+…*
 
 BSG 101.1
 BSG 935.52
@@ -63,13 +63,12 @@ BSG 101.5
 2)
 
 101.7
+3
 
 2
 
-3
+…*
 
-Unterstützungsleistungen, die der Kanton infolge zeitlicher Dringlichkeit erbringt, obwohl sie gemäss Absatz 2 subsidiär zu denjenigen des Bundes sind,
-sind grundsätzlich zurückzufordern.
 Art. 3
 Ausfallentschädigungen
 1
@@ -104,21 +103,21 @@ Auf die Ausrichtung von Entschädigungen und Beiträgen besteht kein Rechtsanspr
 Art. 6
 Verfahren
 1
-Gesuche sind bis zum 31. Mai 2020 elektronisch beim Generalsekretariat der
-Sicherheitsdirektion (GS SID) einzureichen. Das GS SID bestätigt den Gesuchseingang.
+Gesuche sind bis zum 31. Dezember 2020 elektronisch beim Generalsekretariat der Sicherheitsdirektion (GS SID) einzureichen. Das GS SID bestätigt den
+Gesuchseingang. *
 2
 
 Wird das Gesuch nach Ablauf dieser Frist eingereicht, ist das Recht auf Prü fung des Gesuchs verwirkt.
-
-3
-
-101.7
-
 Art. 7
 Datenbearbeitung
 1
 Das GS SID kann Personendaten, einschliesslich besonders schützenswerten Personendaten über Massnahmen der sozialen Hilfe, bearbeiten, soweit
 dies für den Vollzug dieser Verordnung zwingend erforderlich ist.
+
+3
+
+101.7
+
 2
 
 Es kann bei folgenden Stellen Informationen einholen und an diese bekanntgeben:
@@ -160,6 +159,15 @@ Bei Ausfallentschädigungen gemäss Artikel 3 Absatz 1 gelten die Fristen gemäs
 a
 b
 
+Art. 11
+Kleinlotterien
+1
+Erteilte Bewilligungen für Kleinlotterien behalten ihre Gültigkeit, auch wenn
+die damit im Zusammenhang stehenden Veranstaltungen wegen der staatlichen Massnahmen zur Bekämpfung des Coronavirus nicht durchgeführt werden können.
+2
+
+Der Losverkauf ist umgehend einzustellen, wenn die Veranstaltung nicht
+durchgeführt werden kann.
 1)
 2)
 
@@ -170,15 +178,6 @@ BSG 437.63
 
 4
 
-Art. 11
-Kleinlotterien
-1
-Erteilte Bewilligungen für Kleinlotterien behalten ihre Gültigkeit, auch wenn
-die damit im Zusammenhang stehenden Veranstaltungen wegen der staatlichen Massnahmen zur Bekämpfung des Coronavirus nicht durchgeführt werden können.
-2
-
-Der Losverkauf ist umgehend einzustellen, wenn die Veranstaltung nicht
-durchgeführt werden kann.
 3
 
 Konnten die Lose wegen der staatlichen Massnahmen zur Bekämpfung des
@@ -190,7 +189,7 @@ Inkrafttreten und Befristung
 Diese Verordnung tritt am 23. April 2020 in Kraft.
 2
 
-Sie gilt bis am 31. Oktober 2020.
+Sie gilt bis am 31. März 2021. *
 
 3
 
@@ -200,6 +199,11 @@ Sie wird dem Grossen Rat zur Genehmigung unterbreitet.
 
 Sie ist in Anwendung der Artikel 7 und 8 des Publikationsgesetzes vom 18.
 Januar 1993 (PuG)1) amtlich zu veröffentlichen (ausserordentliche Veröffentlichung).
+
+T1 Übergangsbestimmung der Änderung vom 10.06.2020 *
+Art. T1-1 *
+1
+Auf hängige Gesuche, die vor Inkrafttreten dieser Änderung eingereicht wurden, ist das neue Recht anwendbar.
 
 Bern, 22. April 2020
 
@@ -218,18 +222,48 @@ Der Staatsschreiber: Auer
 Änderungstabelle - nach Beschluss
 Beschluss
 22.04.2020
+10.06.2020
+10.06.2020
+10.06.2020
+10.06.2020
+10.06.2020
+10.06.2020
 
 Inkrafttreten
 23.04.2020
+10.06.2020
+10.06.2020
+10.06.2020
+10.06.2020
+10.06.2020
+10.06.2020
 
 Element
 Erlass
+Art. 2 Abs. 2
+Art. 2 Abs. 3
+Art. 6 Abs. 1
+Art. 12 Abs. 2
+Titel T1
+Art. T1-1
 
 Änderung
 Erstfassung
+aufgehoben
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 20-033
+20-060
+20-060
+20-060
+20-060
+20-060
+20-060
 
 101.7
 
@@ -238,15 +272,45 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 2 Abs. 2
+Art. 2 Abs. 3
+Art. 6 Abs. 1
+Art. 12 Abs. 2
+Titel T1
+Art. T1-1
 
 Beschluss
 22.04.2020
+10.06.2020
+10.06.2020
+10.06.2020
+10.06.2020
+10.06.2020
+10.06.2020
 
 Inkrafttreten
 23.04.2020
+10.06.2020
+10.06.2020
+10.06.2020
+10.06.2020
+10.06.2020
+10.06.2020
 
 Änderung
 Erstfassung
+aufgehoben
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 20-033
+20-060
+20-060
+20-060
+20-060
+20-060
+20-060
