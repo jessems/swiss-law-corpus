@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "101.7"
 title: "Verordnung über Sofortmassnahmen zur Bewältigung der Coronavirus-Krise im Lotteriebereich"
 lang: "fr"
-version: "2020-04-23"
-source: "https://www.lexfind.ch/tolv/188235/fr"
+version: "2020-06-10"
+source: "https://www.lexfind.ch/tolv/188659/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32580"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur les mesures urgentes destinées à maîtriser la crise du coronavirus
 dans le domaine des loteries (OCCVL)
-du 22.04.2020 (état au 23.04.2020)
+du 22.04.2020 (état au 10.06.2020)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 91, alinéa 1 de la Constitution cantonale (ConstC)1),
@@ -49,7 +49,10 @@ Art. 2
 Rapport aux mesures de la Confédération
 1
 Les prestations de soutien doivent être coordonnées avec les mesures décidées ou annoncées par la Confédération.
+2
 1)
+
+…*
 
 RSB 101.1
 RSB 935.52
@@ -62,15 +65,12 @@ RSB 101.5
 2)
 
 101.7
-
-2
-
-2
-
-Elles ont un caractère subsidiaire par rapport aux prestations de la Confédération.
 3
 
-Les prestations de soutien qui ont un caractère subsidiaire au sens de l'alinéa 2 mais que le canton octroie pour des raisons d'urgence doivent en principe lui être remboursées.
+2
+
+…*
+
 Art. 3
 Indemnités pour pertes financières
 1
@@ -106,16 +106,11 @@ Art. 6
 Procédure
 1
 Les demandes doivent être déposées par voie électronique auprès du Secrétariat général de la Direction de la sécurité (SG DSE) dans un délai échéant le
-31 mai 2020. Le SG DSE en accuse réception.
+31 décembre 2020. Le SG DSE en accuse réception. *
 2
 
 Si une demande est déposée après l'échéance de ce délai, le droit à ce
 qu'elle soit examinée est forclos.
-
-3
-
-101.7
-
 Art. 7
 Traitement des données
 1
@@ -123,6 +118,11 @@ Le SG DSE peut traiter des données personnelles, y compris des données
 personnelles particulièrement dignes de protection, relatives à des mesures
 d'aide sociale, dans la mesure impérativement nécessaire à l'exécution de la
 présente ordonnance.
+
+3
+
+101.7
+
 2
 
 Il peut obtenir des informations auprès des personnes et organismes suivants
@@ -171,6 +171,7 @@ article 17, alinéas 2 et 3 OFSp.
 Si une indemnité pour pertes financières au sens de l'article 3, alinéa 1 a été
 octroyée, les délais visés à l'article 14a, alinéa 3, lettre e OFSp ne s'appliquent
 pas.
+
 1)
 2)
 
@@ -202,7 +203,7 @@ Entrée en vigueur et validité
 La présente ordonnance entre en vigueur le 23 avril 2020.
 2
 
-La validité de la présente ordonnance est limitée au 31 octobre 2020.
+La validité de la présente ordonnance est limitée au 31 mars 2021. *
 
 3
 
@@ -212,6 +213,12 @@ La présente ordonnance est soumise à l'approbation du Grand Conseil.
 
 Elle est publiée en application des articles 7 et 8 de la loi du 18 janvier 1993
 sur les publications officielles (LPO)1) (publication extraordinaire).
+
+T1 Disposition transitoire de la modification du 10.06.2020 *
+Art. T1-1 *
+1
+Les demandes pendantes déposées avant l'entrée en vigueur de la présente
+modification sont soumises au nouveau droit.
 
 Berne, le 22 avril 2020
 
@@ -230,9 +237,21 @@ le chancelier: Auer
 Tableau des modifications par date de décision
 Décision
 22.04.2020
+10.06.2020
+10.06.2020
+10.06.2020
+10.06.2020
+10.06.2020
+10.06.2020
 
 Entrée en vigueur
 23.04.2020
+10.06.2020
+10.06.2020
+10.06.2020
+10.06.2020
+10.06.2020
+10.06.2020
 
 Elément
 
@@ -241,10 +260,28 @@ Modification
 Référence ROB
 
 Texte législatif
+Art. 2 al. 2
+Art. 2 al. 3
+Art. 6 al. 1
+Art. 12 al. 2
+Titre T1
+Art. T1-1
 
 première version
+abrogé
+abrogé
+modifié
+modifié
+introduit
+introduit
 
 20-033
+20-060
+20-060
+20-060
+20-060
+20-060
+20-060
 
 101.7
 
@@ -256,16 +293,46 @@ Elément
 Décision
 
 Texte législatif
+Art. 2 al. 2
+Art. 2 al. 3
+Art. 6 al. 1
+Art. 12 al. 2
+Titre T1
+Art. T1-1
 
 22.04.2020
+10.06.2020
+10.06.2020
+10.06.2020
+10.06.2020
+10.06.2020
+10.06.2020
 
 Entrée en vigueur
 23.04.2020
+10.06.2020
+10.06.2020
+10.06.2020
+10.06.2020
+10.06.2020
+10.06.2020
 
 Modification
 
 Référence ROB
 
 première version
+abrogé
+abrogé
+modifié
+modifié
+introduit
+introduit
 
 20-033
+20-060
+20-060
+20-060
+20-060
+20-060
+20-060
