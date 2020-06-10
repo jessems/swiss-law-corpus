@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "730.150"
 title: "Spezielle Bauvorschriften / Bebauungspläne"
 lang: "de"
-version: "2019-11-14"
-source: "https://www.lexfind.ch/tolv/16934/de"
+version: "2020-06-11"
+source: "https://www.lexfind.ch/tolv/189790/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3877"
 format: "pdf"
 ---
@@ -971,19 +971,19 @@ Vom 7. Februar 2017 ............................................................
 230
 
 GRB betreffend Zonenänderung, Festsetzung eines Bebauungsplans, Änderung des
-Wohnanteils sowie Änderung von Baulinien im Bereich Marignanostrasse, Novarastrasse und Schäublinstrasse (Areal Studio Basel Bruderholz). Vom 13. Februar 2019 .............................................................................................................................. 236
+Wohnanteils sowie Änderung von Baulinien im Bereich Marignanostrasse, Novarastrasse und Schäublinstrasse (Areal Studio Basel Bruderholz). Vom 13. Februar 2019 .............................................................................................................................. 238
 
 231
 
 Beschlüsse des Einwohnerrates Riehen betreffend spezielle Nutzungsvorschriften
 für Pflanz- und Kleingärten. Im Brühl, Auf Hutzlen und In den Wenkenmatten. Vom
-27. November 2014 und 24. September 2015 ................................................................... 237
+27. November 2014 und 24. September 2015 ................................................................... 239
 
 232
 
 GRB betreffend Areal Eisenbahnweg. Festsetzung eines Bebauungsplans, Änderung
 von Baulinien sowie Abweisung von Einsprachen im Bereich Grenzacherstrasse und
-Eisenbahnweg (Areal Eisenbahnweg). Vom 18. September 2019 ................................... 239
+Eisenbahnweg (Areal Eisenbahnweg). Vom 18. September 2019 ................................... 241
 
 XII
 
@@ -4650,7 +4650,7 @@ Spezielle Bauvorschriften / Bebauungspläne
 
 165
 Basel
-Bahnhof St. Johann / Voltastrasse
+Bahnhof St. Johann / Voltastrasse 1)
 GRB vom 15. Januar 2003
 Der Grosse Rat des Kantons Basel-Stadt, auf Antrag seiner Bau- und Raumplanungskommission
 und gestützt auf § 105 des Bau- und Planungsgesetzes (BPG) vom 17. November 1999 1), beschliesst:
@@ -4685,8 +4685,8 @@ b)
 c)
 d)
 e)
-
 1)
+2)
 
 Die maximal zulässige Bruttogeschossfläche für den Bereich B beträgt gesamthaft:
 34‘600 m2;
@@ -4707,6 +4707,7 @@ Gebäudehöhe beträgt 24 m.
 Die maximale Gebäudetiefe beträgt 18 m hinter der Baulinie. Mehr als 15 m hinter der Baulinie liegende Gebäudeteile müssen zu den seitlichen Grundstücksgrenzen einen Abstand einhalten, der mindestens ihrer Tiefe entspricht.
 Im Teilbereich B2 des Bebauungsplans darf die Fläche innerhalb der Punkte i, j, k und l oberirdisch nicht überbaut werden.
 
+Teilaufhebung gemäss Ziff. VII des Bebauungsplans Nr. 226 vom 16. 5. 2018 (in Kraft seit 3. 12. 2018).
 SG 730.100.
 
 102
@@ -4725,7 +4726,7 @@ Der Anteil von Wohn- und Arbeitsflächen wird für den Bereich B gesamthaft fest
 sind mindestens 20’000 m2 BGF Wohnfläche vorgeschrieben. Innerhalb des Bereichs B ist ein
 Transfer von Wohn- und Arbeitsfläche gestattet.
 
-2.3 Bereich C
+2.3 Bereich C 3)
 a)
 
 b)
@@ -4744,6 +4745,7 @@ i)
 k)
 
 l)
+3)
 
 Die maximal zulässige Bruttogeschossfläche für den Bereich C beträgt 28’100 m2; für die
 Teilbereiche beträgt sie:
@@ -4774,6 +4776,8 @@ und dauernden Baurecht zu belasten.
 Der Inanspruchnahme von Allmend durch auskragende Gebäudeteile, über dem Erdgeschoss
 des Bereichs A, entlang dem Bahnhofplatz bis zu einem Mass von maximal 5 m über die Baulinie, wird zugestimmt. Die maximale BGF von 13‘600 m2 darf dabei nicht überschritten werden. Der Regierungsrat wird ermächtigt, die im Bebauungsplan mit «a» bezeichnete Allmendparzellenfläche mit einem selbständigen und dauernden Baurecht zu belasten.
 Es ist im Bereich C kein Wohnanteil vorgeschrieben.
+
+Teilaufhebung gemäss Ziff. VII des Bebauungsplans Nr. 229 vom 9. 1. 2019 (in Kraft seit 11. 6. 2020).
 
 103
 
@@ -4807,9 +4811,9 @@ Flachdächer über erdgeschossigen Bauten müssen mit einer genügend starken Su
 3. Ausnahmen:
 Das zuständige Departement kann ausnahmsweise Abweichungen von diesem Bebauungsplan zulassen, sofern die Gesamtkonzeption nicht beeinträchtigt wird.
 
-Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum und wird nach Eintritt der Rechtskraft wirksam. 2)
+Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum und wird nach Eintritt der Rechtskraft wirksam. 4)
 
-2)
+4)
 
 Wirksam seit 2. 3. 2003.
 
@@ -9856,7 +9860,7 @@ Spezielle Bauvorschriften / Bebauungspläne
 Riehen
 Liegenschaft Kilchgrundstrasse 62 und 70
 Gemeinderatsbeschluss vom 7. Februar 2017
-Der Gemeinderat der Gemeinde Riehen beschliesst, gestützt auf §§ 101 und 106 des Bau- und Planungsgesetzes (BPG) vom 17. November 1999 362):
+Der Gemeinderat der Gemeinde Riehen beschliesst, gestützt auf §§ 101 und 106 des Bau- und Planungsgesetzes (BPG) vom 17. November 1999 361):
 1. Der Bebauungsplan Nr. 118.01.001 vom 1. November 2016 betreffend Liegenschaft Kilchgrundstrasse 62 und 70 wird festgesetzt.
 2. Zum Bebauungsplan werden folgende Bauvorschriften erlassen:
 2.1. Nutzung und Bebauung
@@ -9880,7 +9884,7 @@ b)
 
 c)
 d)
-362)
+361)
 
 Die im Bebauungsplan dargestellten Bäume sind unter Baumschutz gestellt. Mit den Baubegehren ist ein Baumschutzkonzept, welches die entsprechenden Massnahmen während der
 Bauphase aufzeigt, zur Bewilligung einzureichen.
@@ -9907,13 +9911,96 @@ f) Der Gemeinderat wird ermächtigt, Abweichungen von den Bauvorschriften zuzula
 dadurch die Gesamtkonzeption und das Siedlungsbild nicht beeinträchtigt werden.
 
 Dieser Beschluss wird mit Rechtsmittelbelehrung publiziert. Er unterliegt der Genehmigung durch das
-Bau- und Verkehrsdepartement und wird nach Eintritt der Rechtskraft sofort wirksam. 363)
+Bau- und Verkehrsdepartement und wird nach Eintritt der Rechtskraft sofort wirksam. 362)
 
-363)
+362)
 
 In Kraft seit 1. 1. 2019.
 
 235
+
+Spezielle Bauvorschriften / Bebauungspläne
+
+730.150
+
+229
+Basel
+Neubau Naturhistorisches Museum Basel und Staatsarchiv Basel-Stadt (Areal Entenweidstrasse)
+GRB vom 9. Januar 2019
+Der Grosse Rat des Kantons Basel-Stadt, gestützt auf die §§ 101, 105, 106 und 113 des Bau- und
+Planungsgesetzes (BPG) vom 17. November 1999 1) und § 11 Abs. 5 des Umweltschutzgesetzes Basel-Stadt (USG BS) vom 13. März 19912), nach Einsichtnahme in den Ratschlag des Regierungsrates
+Nr. 18.0044.01 vom 27. Februar 2018 sowie in den Bericht der Bau- und Raumplanungskommission
+und Mitbericht der Bildungs- und Kulturkommission Nr. 18.0044.02 vom 28. November 2018, beschliesst:
+I.
+II. Zonenänderung
+Der Zonenänderungsplan Nr. 14‘000 des Planungsamtes vom 30. März 2017 wird verbindlich erklärt.
+III. Festsetzung eines Bebauungsplans
+1. Der Bebauungsplan Nr. 13‘998 des Planungsamtes vom 30. März 2017 wird verbindlich erklärt.
+2. Der Bebauungsplan beinhaltet folgende Vorschriften:
+a)
+b)
+c)
+d)
+e)
+f)
+g)
+h)
+i)
+j)
+
+In den Baubereichen A, B und C ist ein Gebäude mit einer kulturellen Nutzung zulässig. Zudem sind die für den Betrieb notwendigen weiteren Nutzungen sowie Gastronomie zulässig.
+Soweit nicht anders bestimmt, ist die zulässige Bruttogeschossfläche sowie die Anzahl Geschosse frei.
+In den Baubereichen A und B dürfen die im Schema A - A dargestellten Wandhöhen nicht
+überschritten werden.
+Dachgeschosse sind nicht erlaubt.
+Im Baubereich A dürfen Anlagen, die aus technischen Gründen über dem Dach liegen müssen,
+die Wandhöhe um maximal 1.5 m überschreiten. Im Baubereich B darf die Wandhöhe nicht
+durch Anlagen oder Aufbauten überschritten werden.
+In Bereich F ist eine Boulevardbestuhlung für die Gastronomie des Gebäudes zulässig.
+Die Anlieferung des Gebäudes hat über den im Plan dargestellten Punkt am südlichen Ende
+des Gebäudes zu erfolgen.
+Mit Blick auf die bestehenden ökologischen Qualitäten und unter Berücksichtigung des Biotopverbundes sind zum Ersatz und ökologischen Ausgleich geeignete Massnahmen zu ergreifen. Die Massnahmen sind im Baubewilligungsverfahren aufzuzeigen.
+Das Gebäude ist umweltschonend und energieeffizient zu erstellen und zu betreiben. Auf eine
+Zertifizierung kann verzichtet werden.
+Die notwendige Anzahl Veloabstellplätze für Besucherinnen und Besucher darf auch ausserhalb des Areals angeordnet werden.
+
+3. Das zuständige Departement kann Abweichungen vom Bebauungsplan zulassen, sofern dadurch die
+Gesamtkonzeption nicht beeinträchtigt wird.
+
+1)
+2)
+
+SG 730.100
+SG 780.100
+
+236
+
+Spezielle Bauvorschriften / Bebauungspläne
+
+730.150
+
+IV. Zuweisung der Lärmempfindlichkeitsstufe
+Die Zuweisung der Lärmempfindlichkeitsstufe gemäss Plan Nr. 14‘004 des Planungsamtes vom
+30. März 2017 wird genehmigt.
+V. Änderung des Wohnanteilsplans
+Die Änderung des Wohnanteilplans gemäss Plan Nr. 14‘002 des Planungsamtes vom 30. März 2017
+wird genehmigt.
+VI. Änderung von Bau- und Strassenlinien
+Der Bau- und Strassenlinienplan Nr. 14‘005 des Planungsamts vom 30. März 2017 für die Bau- und
+Strassenlinienänderung im Bereich Entenweidstrasse wird genehmigt.
+VII. Einschränkung des Geltungsbereichs des Bebauungsplans Nr. 165
+Der Grossratsbeschluss betreffend Bebauungsplan für das Gebiet Bahnhof St. Johann / Voltastrasse
+vom 15. Januar 2003 wird im Geltungsbereich des vorliegenden neuen Bebauungsplans aufgehoben.
+VIII. Publikation und Referendum
+Dieser Beschluss ist zu publizieren. Er unterliegt dem Referendum und tritt am fünften Tag nach der
+Publikation des unbenutzten Ablaufs der Referendumsfrist oder im Falle einer Volksabstimmung am
+fünften Tag nach Publikation der Annahme durch die Stimmberechtigten in Kraft. 3)
+
+3)
+
+In Kraft seit 11. 6. 2020.
+
+237
 
 Spezielle Bauvorschriften / Bebauungspläne
 
@@ -9963,7 +10050,7 @@ fünften Tag nach Publikation der Annahme durch die Stimmberechtigten in Kraft. 
 SG 730.100.
 In Kraft seit 11. 4. 2019.
 
-236
+238
 
 Spezielle Bauvorschriften / Bebauungspläne
 
@@ -10010,7 +10097,7 @@ SG 730.100.
 Für das Gebiet „Im Autal“ wurde der Plan spezielle Nutzungsvorschriften Nr. 101.04.006 mit Entscheid des Appellationsgerichts Basel-Stadt vom
 5. Juni 2018 (VD.2016.22) aufgehoben.
 
-237
+239
 
 Spezielle Bauvorschriften / Bebauungspläne
 
@@ -10028,7 +10115,7 @@ Rechtskraft den Zeitpunkt der Wirksamkeit. 3)
 
 Wirksam seit 1. 1. 2017.
 
-238
+240
 
 Spezielle Bauvorschriften / Bebauungspläne
 
@@ -10074,7 +10161,7 @@ Gesamtkonzeption nicht beeinträchtigt wird.
 SG 730.100
 SG 780.100
 
-239
+241
 
 Spezielle Bauvorschriften / Bebauungspläne
 
@@ -10091,4 +10178,4 @@ fünften Tag nach Publikation der Annahme durch die Stimmberechtigten in Kraft. 
 
 In Kraft seit 14. 11. 2019.
 
-240
+242
