@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/292"
 title: "Ordinanza del DFI del 21 aprile 2016 sulla promozione della presenza internazionale della cinematografia svizzera e sulle misure compensative MEDIA (OPICin)"
 short: "OPICin"
 lang: "it"
-version: "2018-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/292/20180701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-292-20180701-it-pdf-a.pdf"
+version: "2020-06-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/292/20200615/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-292-20200615-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ sulle misure compensative MEDIA
 443.122
 
 (OPICin)
-del 21 aprile 2016 (Stato 1° luglio 2018)
+del 21 aprile 2016 (Stato 15 giugno 2020)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 8 capoverso 2 e 11 capoverso 1 della legge del 14 dicembre 20011
@@ -150,9 +150,7 @@ misure compensative MEDIA. O del DFI
 
 443.122
 
-4 La competenza di procedere all’esame preliminare delle domande di aiuto finanzi-
-
-ario per la formazione continua di cineasti svizzeri all’estero spetta all’associazione
+4 La competenza di procedere all’esame preliminare delle domande di aiuto finanziario per la formazione continua di cineasti svizzeri all’estero spetta all’associazione
 «Creative Europe – MEDIA Desk Suisse».
 
 Sezione 2:
@@ -264,6 +262,7 @@ Esperienza della società di distribuzione
 
 3 Possono beneficiare di un sostegno i progetti che raggiungono almeno 70 punti.
 4 I progetti che raggiungono almeno 70 punti ricevono 5 punti supplementari se sono
+
 commercializzati in un Paese con cui la Svizzera ha concluso un accordo di coproduzione.
 5 Se i progetti che possono beneficiare di un sostegno eccedono i crediti disponibili
 
@@ -447,9 +446,9 @@ Modalità di versamento
 
 versati se sono disponibili i relativi giustificativi. Entro due mesi dalla partecipazione deve essere presentato un breve rapporto.
 2 Gli altri aiuti finanziari sono versati su presentazione dei documenti giustificativi
-
 necessari, di un conteggio e di un breve rapporto. Tali documenti devono essere
 presentati entro due mesi dalla partecipazione.
+
 9
 10
 11
@@ -520,9 +519,8 @@ d.
 
 opportunità e sfide del passaggio al digitale.
 
-3 L’UFC pubblica l’elenco dei programmi di formazione continua per i quali posso-
+3 L’UFC pubblica l’elenco dei programmi di formazione continua per i quali possono essere concessi aiuti finanziari.
 
-no essere concessi aiuti finanziari.
 Art. 21
 
 Spese computabili
@@ -611,11 +609,9 @@ Modalità di versamento
 
 1 L’aiuto finanziario è versato in due rate.
 2 La prima rata è versata quando è assicurata la partecipazione alla formazione
-
 continua ed è fornita prova del finanziamento residuo. Essa ammonta al massimo al
 60 per cento.13
 3 La seconda rata è versata dopo che sono stati presentati il conteggio e il rapporto
-
 finale. I diplomi, gli attestati di partecipazione e altri certificati delle prestazioni
 fornite devono essere allegati spontaneamente al conteggio.
 
@@ -809,7 +805,6 @@ per i documentari creativi: 50 minuti;
 c.15 progetti audiovisivi non lineari, come i progetti di realtà virtuale, se gli elementi narrativi impiegati sono paragonabili a progetti cinematografici dei
 singoli generi.
 4 Le riprese possono iniziare al più presto otto mesi dopo la presentazione della
-
 domanda.
 5 Non sono concessi aiuti finanziari per i progetti seguenti:
 
@@ -944,7 +939,6 @@ Qualità della strategia di finanziamento e fattibilità del progetto
 10. 16
 
 3 Possono beneficiare di un sostegno i progetti che raggiungono almeno 70 punti. I
-
 progetti che raggiungono almeno 70 punti ricevono 5 punti supplementari se si
 indirizzano a un pubblico sotto i 16 anni e 5 punti supplementari se sono concepiti
 come coproduzione svizzera con l’estero e se al momento della presentazione della
@@ -1070,6 +1064,7 @@ Pacchetti che possono beneficiare di un sostegno
 getti. Tutti i progetti devono essere sviluppati sotto la responsabilità della società che
 presenta la domanda.
 2 I progetti devono poter essere riconosciuti presumibilmente come film svizzeri o
+
 coproduzioni svizzere con l’estero.
 3 La maggioranza dei progetti deve essere ideata e sviluppata con una o più società
 
@@ -1167,9 +1162,9 @@ Calcolo dell’aiuto finanziario
 
 delle spese computabili.
 2 I contributi massimi per film sono retti dall’articolo 34 e sono cumulati; gli aiuti
-
 finanziari per la promozione di pacchetti di progetti ammontano al massimo a
 220 000 franchi.
+
 Art. 43
 
 Modalità di versamento
@@ -1182,6 +1177,7 @@ cento.
 
 al più presto dopo 12 mesi se in base a un rapporto intermedio corredato di conteggio intermedio è dimostrata l’imminenza delle spese corrispondenti.
 3 Se per il pacchetto non è allestito il conteggio entro 24 mesi dal versamento della
+
 prima rata, deve essere presentato spontaneamente un rapporto intermedio corredato
 di conteggio intermedio. Una proroga di sei mesi è possibile in casi motivati.
 4 Se non tutti i progetti del pacchetto possono essere sviluppati come indicato nella
@@ -1415,9 +1411,10 @@ Art. 48
 
 Calcolo dell’aiuto finanziario
 
-1 L’aiuto finanziario non può superare il 50 per cento delle spese computabili.
-2 L’aiuto finanziario è limitato in base al numero di schermi. Si applicano i seguenti
+1 Se le domande vengono presentate nel 2020, l’aiuto finanziario può ammontare al
 
+massimo al 70 per cento delle spese computabili.25
+2 L’aiuto finanziario è limitato in base al numero di schermi. Si applicano i seguenti
 importi massimi:
 Numero di schermi
 
@@ -1438,7 +1435,7 @@ oltre 100
 22 880
 31 460
 64 200
-111 200. 25
+111 200. 26
 
 3 Per ogni cinema è conteggiato un solo schermo.
 4 Il film deve vantare almeno due proiezioni per settimana e schermo. Sono consi-
@@ -1447,20 +1444,25 @@ derate unicamente le proiezioni a tariffa ordinaria nei cinema registrati.
 5 Determinante per il calcolo del contributo è il numero di schermi nella settimana in
 
 cui il film è proiettato sul maggior numero di schermi. In caso di uscita in diverse
-regioni linguistiche della Svizzera nell’arco di 12 mesi, sono prese in considerazione
-separatamente per regione le settimane in cui il film è stato proiettato sul maggior
-numero di schermi e in seguito addizionate.
 25
 
+26
+
+Nuovo testo giusta il n. I dell’O del DFI dell’8 mag. 2020 (Promozione della distribuzione in Svizzera nel contesto del COVID-19), in vigore dal 15 giu. 2020 al 31 dic. 2020
+(RU 2020 2029).
 Nuovo testo giusta il n. I dell’O del DFI dell’8 giu. 2018, in vigore dal 1° lug. 2018
 (RU 2018 2353).
 
 19
 
 443.122
-Art. 49
 
 Cinematografia
+
+regioni linguistiche della Svizzera nell’arco di 12 mesi, sono prese in considerazione
+separatamente per regione le settimane in cui il film è stato proiettato sul maggior
+numero di schermi e in seguito addizionate.
+Art. 49
 
 Modalità di versamento
 
@@ -1479,7 +1481,7 @@ schermi ed è stato presentato il conteggio.
 Sezione 5:
 Aiuti finanziari della promozione legata al successo per la distribuzione
 in Svizzera di film europei
-Art. 5026
+Art. 5027
 
 Requisiti posti alla società richiedente
 
@@ -1510,20 +1512,10 @@ ultimati nei tre anni civili precedenti l’anno in cui sono prese in consideraz
 
 raggiunta oltre la metà dei punti possibili in base alla tabella di cui all’articolo 45
 capoverso 2.
-3 Non sono ammessi alla promozione della distribuzione:
 
-26
+27
 
 20
-
-a.
-
-riprese dal vivo e registrazioni di eventi culturali, quali opere liriche o concerti;
-
-b.
-
-film realizzati su ordinazione o a scopo pubblicitario, film con una finalità
-essenzialmente didattica, film che ledono la dignità umana, sono discrimi-
 
 Nuovo testo giusta il n. I dell’O del DFI dell’8 giu. 2018, in vigore dal 1° lug. 2018
 (RU 2018 2353).
@@ -1533,8 +1525,18 @@ Nuovo testo giusta il n. I dell’O del DFI dell’8 giu. 2018, in vigore dal 1�
 Promozione della presenza internazionale della cinematografia svizzera e
 misure compensative MEDIA. O del DFI
 
-nanti, esaltano o minimizzano la violenza o hanno un carattere pornografico
+3 Non sono ammessi alla promozione della distribuzione:
+
+a.
+
+riprese dal vivo e registrazioni di eventi culturali, quali opere liriche o concerti;
+
+b.
+
+film realizzati su ordinazione o a scopo pubblicitario, film con una finalità
+essenzialmente didattica, film che ledono la dignità umana, sono discriminanti, esaltano o minimizzano la violenza o hanno un carattere pornografico
 (art. 16 LCin);
+
 c.
 
 film realizzati in misura preponderante da una società di produzione svizzera.
@@ -1548,7 +1550,6 @@ Calcolo degli accrediti
 film ammesso nei cinema registrati della Svizzera. Sono determinanti i numeri di
 entrate convalidati dall’Ufficio federale di statistica.
 2 Le entrate registrate nel Liechtenstein sono prese in considerazione nel calcolo
-
 degli accrediti se sono comprovate e se è dimostrato che i diritti cinematografici per
 il Liechtenstein sono detenuti da un distributore svizzero.
 3 Per ogni film possono essere computate al massimo 200 000 entrate.
@@ -1600,7 +1601,7 @@ base, in franchi)
 
 0,80
 
-0,28. 27
+0,28. 28
 
 5 Se l’importo complessivo di tutti gli accrediti di un anno civile eccede i mezzi a
 
@@ -1616,7 +1617,16 @@ Possibilità di reinvestimento degli accrediti
 
 presente ordinanza possono essere reinvestiti:
 
-27
+28
+
+Nuovo testo giusta il n. I dell’O del DFI dell’8 giu. 2018, in vigore dal 1° lug. 2018
+(RU 2018 2353).
+
+21
+
+443.122
+
+Cinematografia
 
 a.
 
@@ -1631,17 +1641,10 @@ c.
 
 nelle spese di promozione di film esteri di Paesi partecipanti a MEDIA.
 
-Nuovo testo giusta il n. I dell’O del DFI dell’8 giu. 2018, in vigore dal 1° lug. 2018
-(RU 2018 2353).
+2 È escluso il reinvestimento nella promozione di film la cui distribuzione è soste-
 
-21
-
-443.122
-
-Cinematografia
-
-2 È escluso il reinvestimento nella promozione di film la cui distribuzione è sostenuta dall’UFC mediante la promozione selettiva della distribuzione secondo la
-presente ordinanza o secondo l’articolo 7 capoverso 2 lettera e OPCin28.
+nuta dall’UFC mediante la promozione selettiva della distribuzione secondo la
+presente ordinanza o secondo l’articolo 7 capoverso 2 lettera e OPCin29.
 3 Sono computabili per il reinvestimento:
 
 a.
@@ -1714,7 +1717,7 @@ la prova del finanziamento residuo. Essa ammonta al massimo al 60 per cento
 dell’importo reinvestito.
 3 La seconda rata è versata dopo che è stato presentato il conteggio.
 
-28
+29
 
 22
 
@@ -1793,7 +1796,7 @@ Cinematografia
 Requisiti particolari in caso di cumulo di strumenti di promozione
 
 Se un progetto o un’organizzazione richiedente sono sostenuti anche mediante aiuti
-finanziari dell’UFC secondo l’OPCin29, oltre al preventivo e al piano finanziario per
+finanziari dell’UFC secondo l’OPCin30, oltre al preventivo e al piano finanziario per
 il progetto oggetto di una domanda secondo la presente ordinanza devono essere
 presentati un preventivo e un piano finanziario globali.
 Art. 59
@@ -1820,8 +1823,9 @@ d.
 al massimo il sette per cento delle spese generali, se le spese corrispondenti
 non sono già iscritte a preventivo separatamente.
 
-2 Per ogni progetto oggetto di una domanda di aiuto finanziario deve essere presentato un preventivo separato.
+2 Per ogni progetto oggetto di una domanda di aiuto finanziario deve essere presen-
 
+tato un preventivo separato.
 Art. 60
 
 Criteri di promozione e loro ponderazione
@@ -1847,7 +1851,7 @@ Qualità del team riguardo a perizia tecnica e pedagogica internazionale
 30
 40
 20
-10. 30
+10.31
 
 3 Possono beneficiare di un sostegno i progetti che raggiungono almeno 50 punti.
 4 Se i progetti che possono beneficiare di un sostegno eccedono i crediti disponibili
@@ -1855,8 +1859,8 @@ Qualità del team riguardo a perizia tecnica e pedagogica internazionale
 alla scadenza del termine di presentazione, sono sostenuti i progetti con il punteggio
 più elevato.
 
-29
 30
+31
 
 24
 
@@ -1950,7 +1954,7 @@ Cinematografia
 Requisiti particolari in caso di cumulo di strumenti di promozione
 
 Se un progetto o un’organizzazione richiedente sono sostenuti anche mediante aiuti
-finanziari dell’UFC secondo l’OPCin31, oltre al preventivo e al piano finanziario per
+finanziari dell’UFC secondo l’OPCin32, oltre al preventivo e al piano finanziario per
 il progetto oggetto di una domanda secondo la presente ordinanza devono essere
 presentati un preventivo e un piano finanziario globali.
 Art. 66
@@ -2011,7 +2015,7 @@ Calcolo dell’aiuto finanziario
 
 L’aiuto finanziario non può superare il 60 per cento delle spese computabili.
 
-31
+32
 
 26
 
@@ -2101,7 +2105,7 @@ Cinematografia
 Requisiti particolari in caso di cumulo di strumenti di promozione
 
 Se un progetto o un’organizzazione richiedente sono sostenuti anche mediante aiuti
-finanziari dell’UFC secondo l’OPCin32, oltre al preventivo e al piano finanziario per
+finanziari dell’UFC secondo l’OPCin33, oltre al preventivo e al piano finanziario per
 il progetto oggetto di una domanda secondo la presente ordinanza devono essere
 presentati un preventivo e un piano finanziario globali.
 Art. 73
@@ -2136,8 +2140,8 @@ f.
 le spese per il sito Internet.
 
 2 Per le iniziative rivolte a un pubblico giovane e nuovo sono inoltre computabili le
-spese per:
 
+spese per:
 a.
 
 la pubblicità;
@@ -2182,9 +2186,8 @@ Criteri di promozione e loro ponderazione
 1 Nella domanda devono essere menzionati i singoli criteri di promozione e fornite
 
 indicazioni in merito.
-2 I criteri sono ponderati in base alla tabella seguente:
 
-32
+33
 
 28
 
@@ -2195,6 +2198,7 @@ misure compensative MEDIA. O del DFI
 
 443.122
 
+2 I criteri sono ponderati in base alla tabella seguente:
 Criteri
 
 Punti
@@ -2207,7 +2211,7 @@ Qualità del team
 30
 30
 30
-10. 33
+10. 34
 
 3 Possono beneficiare di un sostegno i progetti che raggiungono almeno 50 punti.
 4 Se i progetti che possono beneficiare di un sostegno eccedono i crediti disponibili
@@ -2259,7 +2263,7 @@ Importo massimo in franchi
 
 equivalgono a un lungometraggio.
 
-33
+34
 
 Nuovo testo giusta il n. I dell’O del DFI dell’8 giu. 2018, in vigore dal 1° lug. 2018
 (RU 2018 2353).
@@ -2277,11 +2281,10 @@ Modalità di versamento
 
 la prova del finanziamento residuo. Essa ammonta al massimo al 60 per cento.
 2 La seconda rata è versata dopo che sono stati presentati il conteggio e il rapporto
-
 finale.
 
 Capitolo 4: Disposizioni finali
-Art. 7734
+Art. 7735
 
 Disposizione transitoria
 
@@ -2294,7 +2297,7 @@ Entrata in vigore
 1 La presente ordinanza entra in vigore il 1° luglio 2016.
 2 Gli allegati hanno effetto sino al 31 dicembre 2020.
 
-34
+35
 
 30
 
