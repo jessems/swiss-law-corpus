@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/763"
 title: "Ordonnance du 24 octobre 2007 sur les émoluments perçus en application de la loi sur les étrangers et l'intégration (Tarif des émoluments LEI, Oem-LEI)"
 short: "Oem-LEI"
 lang: "fr"
-version: "2020-02-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/763/20200202/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-763-20200202-fr-pdf-a.pdf"
+version: "2020-06-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/763/20200615/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-763-20200615-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de la loi sur les étrangers et l’intégration
 142.209
 
 (Tarif des émoluments LEI, Oem-LEI)
-du 24 octobre 2007 (Etat le 2 février 2020)
+du 24 octobre 2007 (Etat le 15 juin 2020)
 
 Le Conseil fédéral,
 vu l’art. 123, al. 2, de la loi fédérale du 16 décembre 2005 sur les étrangers et
@@ -80,8 +80,8 @@ RS 172.041.1
 Migration
 
 2 Les personnes ayant présenté une demande en faveur d’un étranger en répondent
-
 solidairement avec ce dernier.
+
 Art. 4
 
 Calcul des émoluments
@@ -278,13 +278,10 @@ Migration
 
 ainsi que pour les travailleurs détachés pour une durée supérieure à 90 jours ouvrables sur une année civile par une entreprise établie dans un État partie à l’ALCP
 ou un État membre de l’AELE, les émoluments maximaux suivants sont applicables:
-a.
-
-pour l’ensemble des prestations liées à la procédure d’autorisation visée à
-l’al. 1, let. a, b, c ou e, à l’établissement et à la production des titres de séjour
-visés à l’al.2 , let. b, et pour le relevé et la saisie des données visés à l’al. 3,
+a.9 pour l’ensemble des prestations liées à la procédure d’autorisation visée à
+l’al. 1, let. a, b ou e, à l’établissement et à la production des titres de séjour
+visés à l’al. 2 , let. b, et pour le relevé et la saisie des données visés à l’al. 3,
 let. b, 65 francs au maximum;
-
 b.
 
 lors de la production d’une assurance d’autorisation (al. 1, let. a), aucun
@@ -330,17 +327,22 @@ Détermination des émoluments par les cantons
 
 Les cantons peuvent fixer eux-mêmes les émoluments pour d’autres décisions relevant du droit des étrangers qui ne sont pas prévues à l’art. 8 pour des prestations de
 service de même que pour les décisions en matière de marché du travail qui sont
-définies dans l’ordonnance du 24 octobre 2007 relative à l’admission, au séjour et à
-l’exercice d’une activité lucrative9.
+
 8
 9
 
 4
 
 RS 0.142.112.681
-RS 142.201
+Nouvelle teneur selon le ch. I de l’O du 13 mai 2020, en vigueur depuis le 15 juin 2020
+(RO 2020 1841).
 
 Tarif des émoluments LEI
+
+142.209
+
+définies dans l’ordonnance du 24 octobre 2007 relative à l’admission, au séjour et à
+l’exercice d’une activité lucrative10.
 
 Section 3
 
@@ -349,8 +351,6 @@ Section 3
 Art. 10
 
 Émoluments fédéraux
-
-142.209
 
 1 Les émoluments perçus par le Secrétariat d’État aux migrations (SEM) pour les
 
@@ -367,10 +367,10 @@ b.
 
 pour la levée anticipée d’une interdiction d’entrée
 
-150.10
+150.11
 
 2 Pour le traitement des données dans le SYMIC, l’émolument est compris dans les
-tarifs selon l’art. 8; le SEM11 le prélève directement auprès des cantons.12 Il s’élève
+tarifs selon l’art. 8; le SEM12 le prélève directement auprès des cantons.13 Il s’élève
 à 10 francs au plus par année et par étranger. Le SEM calcule l’émolument sur les
 bases suivantes:
 
@@ -394,27 +394,17 @@ du travail est effectué conformément aux art. 2 et 4.
 2 Les émoluments, prélevés pour les décisions relevant du marché du travail prises
 
 en application de l’ordonnance du 24 octobre 2007 relative à l’admission, au séjour
-et à l’exercice d’une activité lucrative13 et qui s’adressent à l’employeur, sont à la
+et à l’exercice d’une activité lucrative14 et qui s’adressent à l’employeur, sont à la
 charge de ce dernier.
 
-Section 4
-
-Émoluments perçus pour l’établissement des visas
-
-Art. 1214
-
-Émoluments
-
-1 Le montant des émoluments est fixé en francs suisses et correspond aux montants
-
-en euros suivants:
 10
 11
-
 12
+
 13
 14
 
+RS 142.201
 Nouvelle teneur selon le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015
 (RO 2015 3045).
 La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de
@@ -423,8 +413,6 @@ l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 
 Nouvelle teneur selon le ch. I 2 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur
 depuis le 12 déc. 2008 (RO 2008 5421).
 RS 142.201
-Nouvelle teneur selon le ch. I 2 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur
-depuis le 12 déc. 2008 (RO 2008 5421).
 
 5
 
@@ -432,19 +420,30 @@ depuis le 12 déc. 2008 (RO 2008 5421).
 
 Migration
 
+Section 4
+
+Émoluments perçus pour l’établissement des visas
+
+Art. 1215
+
+Émoluments
+
+1 Le montant des émoluments est fixé en francs suisses et correspond aux montants
+
+en euros suivants:
 Euros
 
 a.
 
 pour toute demande de visa au sens des art. 8 à 10 de l’ordonnance
-du 15 août 2018 sur l’entrée et l’octroi de visas15
+du 15 août 2018 sur l’entrée et l’octroi de visas16
 
 b.
 
 pour un visa pour enfant âgé de 6 à 12 ans
 
 80
-40.16
+40.17
 
 2 Le SEM ou le DFAE, dans le cadre de sa compétence en matière de visas, peuvent,
 
@@ -457,13 +456,13 @@ ou d’autres domaines d’intérêt public essentiels pour la Suisse, ou
 
 b.
 
-pour des raisons humanitaires ou en raison d’obligations internationales.17
+pour des raisons humanitaires ou en raison d’obligations internationales.18
 
-3 …18
+3 …19
 4 Sont réservés les émoluments prévus dans les accords internationaux.
 5 Lorsqu’un visa est délivré par une autorité cantonale, la moitié de l’émolument est
-
 versée au SEM.
+
 Art. 13
 
 Visas délivrés gratuitement
@@ -486,7 +485,7 @@ enfants de moins de 6 ans;
 b.
 
 personnes qui se rendent en mission officielle en Suisse, y compris les personnes bénéficiaires de privilèges, d’immunités et de facilités visées à
-l’art. 2, al. 2, de la loi du 22 juin 2007 sur l’État hôte19;
+l’art. 2, al. 2, de la loi du 22 juin 2007 sur l’État hôte20;
 
 c.
 
@@ -498,11 +497,8 @@ d.
 écoliers, étudiants, étudiants postgrades et enseignants-accompagnateurs
 pour un voyage à des fins d’études ou de formation;
 
-e.
-
-chercheurs ressortissants de pays tiers pour lesquels la recommandation
-2005/761/CE20 est applicable;
-
+Nouvelle teneur selon le ch. I 2 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur
+depuis le 12 déc. 2008 (RO 2008 5421).
 RS 142.204
 Nouvelle teneur selon l’annexe ch. 1 de l’O du 14 août 2019, en vigueur depuis le 2 fév.
 2020 (RO 2019 2633).
@@ -510,15 +506,17 @@ Nouvelle teneur selon l’annexe ch. 1 de l’O du 14 août 2019, en vigueur dep
 2020 (RO 2019 2633).
 Abrogé par le ch. II de l’O du 12 mars 2010, avec effet au 5 avr. 2010 (RO 2010 1205).
 RS 192.12
-Recommandation du Parlement européen et du Conseil du 28 sept. 2005 visant à faciliter
-la délivrance par les États membres de visas uniformes de court séjour pour les chercheurs ressortissants de pays tiers se déplaçant aux fins de recherche scientifique dans la
-Communauté (JO L 289 du 3.11.2005, p. 23).
 
 Tarif des émoluments LEI
 
+e.
+
 142.209
 
-ebis.21 représentants d’organisations à but non lucratif âgés de 25 ans au plus participant à des manifestations organisées par des organisations à but non lucratif;
+chercheurs ressortissants de pays tiers pour lesquels la recommandation
+2005/761/CE21 est applicable;
+
+ebis.22 représentants d’organisations à but non lucratif âgés de 25 ans au plus participant à des manifestations organisées par des organisations à but non lucratif;
 f.
 
 boursiers des Écoles polytechniques fédérales, de la Commission fédérale
@@ -555,7 +553,7 @@ m. les membres de la famille d’un ressortissant de l’Union européenne ou de
 l’AELE suivants:
 1. son conjoint et leurs descendants de moins de 21 ans ou à charge,
 2. ses ascendants et ceux de son conjoint qui sont à charge,
-3. dans le cas d’un étudiant, son conjoint et leurs enfants à charge.22
+3. dans le cas d’un étudiant, son conjoint et leurs enfants à charge.23
 2 Après entente avec le DFAE, le SEM peut assujettir à l’émolument les titulaires de
 
 passeports officiels lorsque ces derniers ont été:
@@ -570,12 +568,16 @@ gens, ne correspondent pas à ce type de passeports.
 
 3 La libération des émoluments qui est prévue dans des accords internationaux est
 
-réservée.23
-
+réservée.24
 21
+
 22
 23
+24
 
+Recommandation du Parlement européen et du Conseil du 28 sept. 2005 visant à faciliter
+la délivrance par les États membres de visas uniformes de court séjour pour les chercheurs ressortissants de pays tiers se déplaçant aux fins de recherche scientifique dans la
+Communauté (JO L 289 du 3.11.2005, p. 23).
 Introduite par le ch. II de l’O du 12 mars 2010, en vigueur depuis le 5 avr. 2010
 (RO 2010 1205).
 Nouvelle teneur selon le ch. I 2 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur
@@ -598,14 +600,14 @@ Art. 14
 Abrogation du droit en vigueur
 
 L’ordonnance du 20 mai 1987 sur les émoluments perçus en application de la loi
-fédérale sur le séjour et l’établissement des étrangers24 est abrogée.
+fédérale sur le séjour et l’établissement des étrangers25 est abrogée.
 Art. 15
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2008.
 
-24
+25
 
 8
 
@@ -615,38 +617,38 @@ La présente ordonnance entre en vigueur le 1er janvier 2008.
 Tarif des émoluments LEI
 
 142.209
-Annexe25
+Annexe26
 (art. 1, al. 2)
 
 Accords d’association à Schengen
 Les accords d’association à Schengen comprennent les accords suivants:
 
-25
-
 26
+
 27
 28
 29
 30
 31
+32
 
 a.
 
 Accord du 26 octobre 2004 entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération
 suisse à la mise en œuvre, à l’application et au développement de l’acquis de
-Schengen26;
+Schengen27;
 
 b.
 
 Accord du 26 octobre 2004 sous forme d’échange de lettres entre le Conseil
 de l’Union européenne et la Confédération suisse concernant les Comités qui
-assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs27;
+assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs28;
 
 c.
 
 Arrangement du 22 septembre 2011 entre l’Union européenne et la République d’Islande, la Principauté de Liechtenstein, le Royaume de Norvège et
 la Confédération suisse sur la participation de ces États aux travaux des comités qui assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs dans le domaine de la mise en œuvre, de l’application et du
-développement de l’acquis de Schengen28;
+développement de l’acquis de Schengen29;
 
 d.
 
@@ -654,18 +656,18 @@ Accord du 17 décembre 2004 entre la Confédération suisse, la République
 d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le
 développement de l’acquis de Schengen et sur les critères et les mécanismes
 permettant de déterminer l’État responsable de l’examen d’une demande
-d’asile introduite en Suisse, en Islande ou en Norvège29;
+d’asile introduite en Suisse, en Islande ou en Norvège30;
 
 e.
 
 Accord du 28 avril 2005 entre la Confédération suisse et le Royaume de Danemark sur la mise en œuvre, l’application et le développement des parties
-de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité instituant la Communauté européenne30;
+de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité instituant la Communauté européenne31;
 
 f.
 
 Protocole du 28 février 2008 entre la Confédération suisse, l’Union européenne, la Communauté européenne et la Principauté de Liechtenstein sur
 l’adhésion de la Principauté de Liechtenstein à l’accord entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au
-développement de l’acquis de Schengen31.
+développement de l’acquis de Schengen32.
 
 Introduite par le ch. I 2 de l’O du 22 oct. 2008 (Schengen et Dublin) (RO 2008 5421).
 Nouvelle teneur selon le ch. I de l’O du 18 sept. 2015, en vigueur depuis le 15 oct. 2015
