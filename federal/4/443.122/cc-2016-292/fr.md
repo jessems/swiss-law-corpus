@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/292"
 title: "Ordonnance du DFI du 21 avril 2016 sur les mesures d'encouragement de la présence internationale de la cinématographie suisse et les mesures compensatoires MEDIA (OPICin)"
 short: "OPICin"
 lang: "fr"
-version: "2018-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/292/20180701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-292-20180701-fr-pdf-a.pdf"
+version: "2020-06-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/292/20200615/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-292-20200615-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ les mesures compensatoires MEDIA
 443.122
 
 (OPICin)
-du 21 avril 2016 (Etat le 1er juillet 2018)
+du 21 avril 2016 (Etat le 15 juin 2020)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 8, al. 2, et 11, al. 1, de la loi du 14 décembre 2001 sur le cinéma (LCin)1,
@@ -50,11 +50,10 @@ Pays participant au programme MEDIA
 
 1 Au sens de la présente ordonnance, les pays participant au programme MEDIA
 
-sont les Etats parties au sous-programme MEDIA conformément au règlement (UE)
+sont les États parties au sous-programme MEDIA conformément au règlement (UE)
 no 1295/20133.
-2 L’Office fédéral de la culture (OFC) publie et actualise une liste des pays partici-
+2 L’Office fédéral de la culture (OFC) publie et actualise une liste des pays participant au programme MEDIA.
 
-pant au programme MEDIA.
 Art. 3
 
 Rapport avec l’ordonnance sur l’encouragement du cinéma
@@ -85,8 +84,7 @@ exclu.
 
 dispositions de l’OECin sur les conditions générales d’encouragement, la
 coordination des instruments d’encouragement, les bases de calcul et les dispositions
-générales relatives à la procédure sont applicables pour autant que la présente
-ordonnance n’en dispose pas autrement.
+générales relatives à la procédure sont applicables pour autant que la présente ordonnance n’en dispose pas autrement.
 
 Chapitre 2
 Mesures d’encouragement de la présence internationale
@@ -134,8 +132,7 @@ le cadre des mesures d’encouragement de la présence internationale de la cin�
 a.
 
 informer la branche cinématographique des mesures d’aide à l’exportation et
-des aides à la participation à des festivals de films, à des marchés
-cinématographiques et à des remises de distinctions;
+des aides à la participation à des festivals de films, à des marchés cinématographiques et à des remises de distinctions;
 
 b.
 
@@ -159,9 +156,10 @@ suisse et les mesures compensatoires MEDIA. O du DFI
 
 3 L’étendue des tâches, l’indemnité ainsi que les modalités de la collaboration et du
 
-contrôle exercé par l’Etat sont réglées dans une convention de prestations passée
+contrôle exercé par l’État sont réglées dans une convention de prestations passée
 entre la fondation «Swiss Films» et l’OFC.
 4 L’examen préliminaire des demandes d’aides financières à la formation continue
+
 de cinéastes suisses relève de la compétence de l’association «Creative Europe –
 MEDIA Desk Suisse».
 
@@ -181,8 +179,7 @@ exerce ses activités principales dans la réalisation de films;
 
 b.
 
-détient la majorité des droits de l’œuvre pour laquelle elle dépose une
-demande;
+détient la majorité des droits de l’œuvre pour laquelle elle dépose une demande;
 
 c.
 
@@ -299,8 +296,8 @@ Dépôt de la demande et évaluation
 
 salle.
 2 Les demandes sont évaluées par le comité «Exploitation et diversité» (art. 43,
-
 let. d, OECin5).
+
 Art. 11
 
 Calcul des aides financières
@@ -427,9 +424,9 @@ Calcul de l’aide financière
 
 1 L’aide financière ne peut dépasser 70 % des coûts imputables.
 2 Les aides financières pour la participation à des festivals sont calculées de manière
-
 forfaitaire jusqu’à 3000 francs. Le forfait se calcule sur la base des coûts imputables
 moyens pour la participation au festival ou à la section concernés.
+
 Art. 17
 
 Dépôt de la demande et priorités
@@ -542,11 +539,7 @@ perspectives et défis dans l’évolution numérique.
 3 L’OFC publie une liste des programmes de formation continue pour lesquels des
 
 aides financières peuvent être allouées.
-Art. 21
 
-Coûts imputables
-
-Sont imputables les coûts des rubriques budgétaires suivantes:
 12
 
 Nouvelle teneur selon le ch. I de l’O du DFI du 8 juin 2018, en vigueur depuis le
@@ -555,9 +548,13 @@ Nouvelle teneur selon le ch. I de l’O du DFI du 8 juin 2018, en vigueur depuis
 7
 
 443.122
+Art. 21
 
 Cinématographie
 
+Coûts imputables
+
+Sont imputables les coûts des rubriques budgétaires suivantes:
 a.
 
 frais de cours ou d’écolage;
@@ -635,18 +632,19 @@ Modalités de versement
 
 1 L’aide financière est versée en deux tranches.
 2 La première tranche est versée lorsque la participation à la formation continue est
-
 assurée et que la preuve du financement résiduel a été apportée. La première tranche
 se monte au maximum à 60 %.
-3 La deuxième tranche est versée après présentation du décompte et d’un rapport
-
-final. Les diplômes, les confirmations de participation et tout document attestant du
-travail fourni doivent être joints spontanément.
 
 8
 
 Mesures d’encouragement de la présence internationale de la cinématographie
 suisse et les mesures compensatoires MEDIA. O du DFI
+
+443.122
+
+3 La deuxième tranche est versée après présentation du décompte et d’un rapport
+final. Les diplômes, les confirmations de participation et tout document attestant du
+travail fourni doivent être joints spontanément.
 
 Chapitre 3
 Section 1
@@ -657,8 +655,6 @@ Dispositions générales
 Art. 26
 
 Instruments d’encouragement
-
-443.122
 
 1 Peuvent être allouées dans le cadre du crédit ouvert et au titre des mesures com-
 
@@ -712,10 +708,6 @@ Compétences
 1 L’OFC est compétent pour l’octroi des aides financières au titre des mesures
 
 compensatoires MEDIA.
-2 S’il n’a pas les connaissances nécessaires en la matière, l’OFC peut faire examiner
-
-les requêtes pour les mesures compensatoires MEDIA par des personnes qui travaillent en qualité d’experts pour le programme MEDIA ou qui disposent d’une expérience internationale comparable et qui connaissent les exigences et la pratique
-propres aux domaines spécifiques soutenus par ce programme.
 
 9
 
@@ -723,6 +715,9 @@ propres aux domaines spécifiques soutenus par ce programme.
 
 Cinématographie
 
+2 S’il n’a pas les connaissances nécessaires en la matière, l’OFC peut faire examiner
+les requêtes pour les mesures compensatoires MEDIA par des personnes qui travaillent en qualité d’experts pour le programme MEDIA ou qui disposent d’une expérience internationale comparable et qui connaissent les exigences et la pratique
+propres aux domaines spécifiques soutenus par ce programme.
 3 Les tâches suivantes sont assignées à l’association «Creative Europe – MEDIA
 
 Desk Suisse»:
@@ -746,7 +741,7 @@ découlant du droit des subventions ont été respectées.
 
 4 L’étendue des tâches, l’indemnité ainsi que les modalités de la collaboration et du
 
-contrôle exercé par l’Etat sont réglées dans une convention de prestations passée
+contrôle exercé par l’État sont réglées dans une convention de prestations passée
 entre l’association «Creative Europe – MEDIA Desk Suisse» et l’OFC.
 
 Section 2
@@ -784,7 +779,6 @@ e.
 
 a établi le décompte d’une éventuelle aide à un ensemble de projets en vertu
 des art. 36 à 43.
-
 Nouvelle teneur selon le ch. I de l’O du DFI du 8 juin 2018, en vigueur depuis le
 1er juil. 2018 (RO 2018 2353).
 
@@ -797,10 +791,12 @@ Art. 30
 
 Projets éligibles
 
-1 Peuvent être soutenus des projets qui pourront selon toute vraisemblance être
+1 Peuvent être
 
+soutenus des projets qui pourront selon toute vraisemblance être
 reconnus en tant que films suisses ou en tant que coproductions entre la Suisse et
 l’étranger.
+
 2 Les projets coproduits doivent, à l’initiative et sous la responsabilité de l’entreprise
 
 de production suisse qui dépose la demande, et de pair avec une ou plusieurs entreprises de production issues de pays participant au programme du Conseil de
@@ -823,9 +819,9 @@ durée minimum suivante:
 c.14 des projets audiovisuels non linéaires tels que les projets de réalité virtuelle,
 si les éléments narratifs utilisés sont comparables à ceux des projets de films
 du genre concerné.
-4 Le tournage ne peut commencer que 8 mois au plus tôt après le dépôt de la
+4 Le tournage ne peut commencer que 8 mois au plus tôt après le dépôt de la de-
 
-demande.
+mande.
 5 Aucune aide financière ne peut être allouée pour les projets suivants:
 
 14
@@ -837,13 +833,11 @@ les émissions en direct, jeux télévisés, talk-shows et reality shows;
 b.
 
 les émissions d’information, toute forme de reportage, qu’il concerne les
-voyages, la nature, les paysages ou les animaux, ainsi que les feuilletons
-documentaires;
+voyages, la nature, les paysages ou les animaux, ainsi que les feuilletons documentaires;
 
 c.
 
-les films réalisés sur commande, les films publicitaires, les films ayant
-essentiellement un but didactique et les films qui portent atteinte à la dignité
+les films réalisés sur commande, les films publicitaires, les films ayant essentiellement un but didactique et les films qui portent atteinte à la dignité
 humaine, sont discriminants, glorifient ou minimisent la violence ou ont un
 caractère pornographique (art. 16 LCin);
 
@@ -939,7 +933,6 @@ Critères d’encouragement et pondération
 1 La demande doit faire état des différents critères d’encouragement et comporter
 
 des indications y relatives.
-2 La pondération des critères se fait à l’aide du tableau suivant:
 
 12
 
@@ -948,6 +941,7 @@ suisse et les mesures compensatoires MEDIA. O du DFI
 
 443.122
 
+2 La pondération des critères se fait à l’aide du tableau suivant:
 Critères
 
 Points
@@ -957,8 +951,7 @@ en particulier pertinence et valeur ajoutée européenne
 Qualité de la stratégie de développement
 Qualité de la stratégie de diffusion et de marketing aux niveaux européen
 et international
-Expérience, potentiel, cohérence et qualité de l’équipe créative,
-ainsi qu’organisation de l’équipe de projet
+Expérience, potentiel, cohérence et qualité de l’équipe créative, ainsi qu’organisation de l’équipe de projet
 Qualité de la stratégie de financement et faisabilité du projet
 
 50
@@ -968,6 +961,7 @@ Qualité de la stratégie de financement et faisabilité du projet
 10.15
 
 3 Les projets atteignant au minimum 70 points peuvent recevoir un soutien. Les
+
 projets qui atteignent au minimum 70 points obtiennent 5 points additionnels lorsqu’il s’agit d’un projet destiné à un public de moins de 16 ans et 5 points lorsqu’il
 s’agit d’un projet conçu comme coproduction avec l’étranger et qui dispose d’un
 précontrat avec une société de production indépendante issue d’un pays participant
@@ -984,9 +978,7 @@ Art. 34
 Calcul des aides financières
 
 1 Au total, la part de la Confédération ne peut dépasser 70 % des coûts imputables.
-2 Pour l’encouragement de projets individuels dans le cadre de la mesure compensa-
-
-toire MEDIA «Développement d’œuvres audiovisuelles avec un potentiel européen», les montants maxima sont les suivants:
+2 Pour l’encouragement de projets individuels dans le cadre de la mesure compensatoire MEDIA «Développement d’œuvres audiovisuelles avec un potentiel européen», les montants maxima sont les suivants:
 
 15
 16
@@ -1026,7 +1018,6 @@ Modalités de versement
 que la preuve du financement résiduel a été apportée. Elle se monte au maximum à
 60 %.
 2 La deuxième tranche est versée après présentation du décompte de projet et d’un
-
 bref rapport sur l’état d’avancement et les étapes suivantes du projet.
 3 Si le décompte de projet n’est pas présenté dans les 12 mois suivant le versement
 
@@ -1111,8 +1102,8 @@ Coûts imputables
 
 dépôt de la demande jusqu’au premier jour de tournage pour les rubriques budgétaires visées à l’art. 32.
 2 Les coûts occasionnés avant le dépôt de la demande pour les honoraires des auteurs
-
 et pour l’acquisition des droits d’auteur ne sont pas imputables.
+
 Art. 40
 
 Critères d’encouragement et pondération
@@ -1131,8 +1122,7 @@ de développement et de la stratégie de financement ainsi que dimension
 européenne
 Qualité de la stratégie de diffusion et de marketing aux niveaux européen
 et international
-Expérience, potentiel, cohérence et qualité de l’équipe créative,
-ainsi qu’organisation de l’équipe de projet
+Expérience, potentiel, cohérence et qualité de l’équipe créative, ainsi qu’organisation de l’équipe de projet
 Faisabilité de l’ensemble de projets en rapport avec la capacité
 de l’entreprise de production
 Capacité d’innovation de l’entreprise de production, en particulier capacité
@@ -1194,14 +1184,12 @@ Modalités de versement
 
 projets d’un ensemble est assurée et que la preuve de leur financement a été apportée. La première tranche se monte au maximum à 60 %.
 2 La deuxième tranche se monte au maximum à 30 % de la contribution et peut être
-
 versée au plus tôt après 12 mois sur présentation d’un rapport intermédiaire et d’un
 décompte intermédiaire qui attestent que les coûts vont être engagés de façon imminente.
 3 Dans les cas où un décompte pour un ensemble de projets ne peut pas être fourni
 dans les 24 mois suivant le paiement de la première tranche, un rapport intermédiaire ainsi qu’un décompte intermédiaire doivent être fournis spontanément. Une
 prolongation de 6 mois peut être accordée dans des cas motivés.
 4 L’OFC doit être immédiatement informé si un ou plusieurs projets d’un ensemble
-
 ne peuvent pas être développés comme indiqué dans la demande de paiement.
 5 La dernière tranche est versée suite à la remise du décompte de l’ensemble de
 
@@ -1255,8 +1243,7 @@ qui peuvent justifier avoir été vendus dans six pays participant au programme 
 
 e.
 
-pour lesquels un encouragement à la distribution au sens de la présente
-ordonnance a été refusé une fois au plus.
+pour lesquels un encouragement à la distribution au sens de la présente ordonnance a été refusé une fois au plus.
 
 2 La proportion des collaborateurs au sens de l’al. 1, let. b, est considérée comme
 
@@ -1358,8 +1345,7 @@ f.
 
 à des films pour lesquels des bonifications de l’aide à la distribution liée au
 succès au sens de la présente ordonnance ou des bonifications du programme
-MEDIA ont été réinvesties dans des activités de promotion ou dans l’acquisition de copies, sauf si l’argent a été réinvesti sous forme de garanties
-minimales ou dans des coproductions;
+MEDIA ont été réinvesties dans des activités de promotion ou dans l’acquisition de copies, sauf si l’argent a été réinvesti sous forme de garanties minimales ou dans des coproductions;
 
 g.
 
@@ -1386,8 +1372,7 @@ RS 443.113
 Nouvelle teneur selon le ch. I de l’O du DFI du 8 juin 2018, en vigueur depuis le
 1er juil. 2018 (RO 2018 2353).
 Les Règles 2017–2018 – Programme de soutien à la distribution du 13 mars 2017 peuvent
-être consultées gratuitement à l’adresse suivante: www.coe.int/ > FR > Démocratie >
-Eurimages > Programmes > Distribution > Réglementation en vigueur.
+être consultées gratuitement à l’adresse suivante: www.coe.int/ > FR > Démocratie > Eurimages > Programmes > Distribution > Réglementation en vigueur.
 
 443.122
 
@@ -1451,15 +1436,30 @@ l’Espagne
 2
 3 La distribution des films atteignant 8 points peut recevoir un soutien.
 4 La distribution des films qui obtiennent le plus de points est soutenue. Dans les
-
 deux catégories, le soutien va en première ligne à la distribution du film pour enfants
 ou pour jeunes qui a obtenu le plus de points. La priorité accordée aux films pour
 enfants ou pour jeunes ne s’applique pas aux films d’animation.
+
 Art. 48
 
 Calcul de l’aide financière
 
-1 L’aide financière ne peut se monter qu’à 50 % au maximum des coûts imputables.
+1 Si les demandes sont déposées en 2020, l’aide financière ne peut excéder 70 % des
+
+coûts imputables.24
+
+24
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 8 mai 2020 (Aide à la distribution de
+films en Suisse en lien avec le COVID-19), en vigueur du 15 juin au 31 déc. 2020
+(RO 2020 2029).
+
+19
+
+443.122
+
+Cinématographie
+
 2 L’aide financière se calcule sur la base du nombre d’écrans. Les montants maxima
 
 sont les suivants:
@@ -1471,30 +1471,18 @@ en francs
 1à7
 8 à 14
 15 à 24
-
-5 830
-10 010
-14 300
-19
-
-443.122
-
-Cinématographie
-
-Nombre d’écrans
-
-Contributions maximales
-en francs
-
 25 à 39
 40 à 59
 60 à 99
 dès 100
 
+5 830
+10 010
+14 300
 22 880
 31 460
 64 200
-111 200.24
+111 200.25
 
 3 Un seul écran est compté par cinéma.
 4 Le film doit au minimum justifier de deux séances par semaine et par écran. Ne
@@ -1519,7 +1507,6 @@ preuve du financement résiduel ait été apportée. Elle se monte au maximum à
 dépôt des demandes, l’aide financière annoncée est caduque. Une nouvelle demande
 peut être déposée au prochain délai.
 3 Le versement de la deuxième tranche intervient une fois attesté le nombre de
-
 séances et d’écrans et après présentation du décompte.
 
 Section 5
@@ -1531,9 +1518,7 @@ Conditions à remplir par l’entreprise requérante
 
 Sont habilitées à déposer une demande d’aide liée au succès pour la distribution de
 films européens en Suisse les entreprises de distribution suisses inscrites au registre
-des distributeurs qui apportent la preuve qu’elles détiennent les droits cinématographiques pour la Suisse pendant la durée d’exploitation correspondante.
-
-24
+25
 
 20
 
@@ -1543,9 +1528,10 @@ Nouvelle teneur selon le ch. I de l’O du DFI du 8 juin 2018, en vigueur depuis
 Mesures d’encouragement de la présence internationale de la cinématographie
 suisse et les mesures compensatoires MEDIA. O du DFI
 
-Art. 51
-
 443.122
+
+des distributeurs qui apportent la preuve qu’elles détiennent les droits cinématographiques pour la Suisse pendant la durée d’exploitation correspondante.
+Art. 51
 
 Conditions d’éligibilité pour les films
 
@@ -1566,9 +1552,7 @@ c.
 qui ont été terminés au cours des trois années civiles précédant l’année de
 comptabilisation des entrées de cinéma.
 
-2 La proportion de collaborateurs au sens l’al. 1, let. b, est considérée comme essen-
-
-tielle si plus de la moitié des points possibles selon le tableau figurant à l’art. 45,
+2 La proportion de collaborateurs au sens l’al. 1, let. b, est considérée comme essentielle si plus de la moitié des points possibles selon le tableau figurant à l’art. 45,
 al. 2, est atteinte.
 3 Ne sont pas éligibles:
 
@@ -1579,8 +1563,7 @@ opéras et des concerts;
 
 b.
 
-les films réalisés sur commande, les films publicitaires, les films ayant
-essentiellement un but didactique ni les films qui portent atteinte à la dignité
+les films réalisés sur commande, les films publicitaires, les films ayant essentiellement un but didactique ni les films qui portent atteinte à la dignité
 humaine, sont discriminant, glorifient ou minimisent la violence ou ont un
 caractère pornographiques (art. 16 LCin);
 
@@ -1659,14 +1642,12 @@ en francs)
 
 0.80
 
-0.28.25
+0.28.26
 
-5 Si
-
-le montant total de toutes les bonifications pour l’année civile excède les
+5 Si le montant total de toutes les bonifications pour l’année civile excède les
 moyens disponibles, les bonifications sont réduites proportionnellement.
-
 6 Les montants inférieurs à 9000 francs par entreprise de distribution ne sont pas
+
 bonifiés.
 7 La bonification par distributeur et par année ne peut dépasser 350 000 francs.
 
@@ -1694,11 +1675,11 @@ MEDIA.
 2 Les bonifications ne peuvent être réinvesties dans la promotion de films dont la
 
 distribution est soutenue dans le cadre de l’aide sélective à la distribution de l’OFC
-prévue dans la présente ordonnance ou en vertu de l’art.7, al. 2, let. e, OECin26.
+prévue dans la présente ordonnance ou en vertu de l’art.7, al. 2, let. e, OECin27.
 3 Sont imputables pour le réinvestissement:
 
-25
 26
+27
 
 22
 
@@ -1855,7 +1836,7 @@ Art. 58
 Conditions particulières en cas de cumul des instruments de soutien
 
 Si un projet ou une organisation requérante bénéficie également d’aides financières
-de l’OFC selon l’OECin27, il convient d’annexer un budget global et un plan de
+de l’OFC selon l’OECin28, il convient d’annexer un budget global et un plan de
 financement global au budget et au plan de financement du projet au sens de la
 présente ordonnance.
 Art. 59
@@ -1864,7 +1845,7 @@ Coûts imputables
 
 1 Sont imputables:
 
-27
+28
 
 24
 
@@ -1893,10 +1874,8 @@ d.
 7 % au plus des frais généraux pour autant que les dépenses correspondantes
 ne soient pas budgétées séparément.
 
-2 Un
+2 Un budget séparé doit être présenté pour chaque projet faisant l’objet d’une demande.
 
-budget séparé doit être présenté pour chaque projet faisant l’objet d’une
-demande.
 Art. 60
 
 Critères d’encouragement et pondération
@@ -1921,7 +1900,7 @@ et le secteur audiovisuel, accès aux réseaux et aux marchés internationaux
 pour les participants, effet structurant, durabilité
 20
 Qualité de l’équipe en matière d’expertise technique et pédagogique internationale
-10.28
+10.29
 3 Les projets atteignant au minimum 50 points peuvent recevoir un soutien.
 4 Si
 
@@ -1946,7 +1925,7 @@ Modalités de versement
 assurée et que la preuve du financement résiduel a été apportée. Elle se monte au
 maximum à 60 %.
 
-28
+29
 
 Nouvelle teneur selon le ch. I de l’O du DFI du 8 juin 2018, en vigueur depuis le
 1er juil. 2018 (RO 2018 2353).
@@ -1958,7 +1937,6 @@ Nouvelle teneur selon le ch. I de l’O du DFI du 8 juin 2018, en vigueur depuis
 Cinématographie
 
 2 La deuxième tranche est versée après présentation du décompte et d’un rapport
-
 final.
 
 Section 7
@@ -2010,14 +1988,14 @@ mettent à disposition des moyens promotionnels communs qui facilitent
 l’information sur les œuvres audiovisuelles et la diffusion de ces dernières.
 
 3 Aucune aide financière ne peut être allouée à des plateformes numériques de
-
 diffusion de films.
+
 Art. 65
 
 Conditions particulière en cas de cumul des instruments de soutien
 
 Si un projet ou une organisation requérante bénéficie également d’aides financières
-de l’OFC selon l’OECin29, il convient d’annexer un budget global et un plan de
+de l’OFC selon l’OECin30, il convient d’annexer un budget global et un plan de
 financement global au budget et au plan de financement du projet au sens de la
 présente ordonnance.
 Art. 66
@@ -2027,7 +2005,7 @@ Coûts imputables
 1 Sont imputables les coûts suivants pour autant qu’ils ne soient pas engendrés plus
 
 de 10 mois avant ni plus de 2 mois après l’achèvement du projet:
-29
+30
 
 26
 
@@ -2050,10 +2028,9 @@ coûts d’exploitation.
 
 443.122
 
-2 Un
+2 Un budget séparé doit être présenté pour chaque projet faisant l’objet d’une de-
 
-budget séparé doit être présenté pour chaque projet faisant l’objet d’une
-demande.
+mande.
 Art. 67
 
 Critères d’encouragement et pondération
@@ -2104,7 +2081,6 @@ Modalités de versement
 que la preuve du financement résiduel a été apportée. Elle se monte au maximum à
 60 %.
 2 La deuxième tranche est versée après présentation du décompte de projet et d’un
-
 rapport final.
 
 27
@@ -2178,11 +2154,11 @@ Art. 72
 Conditions particulières en cas de cumul des instruments de soutien
 
 Si un projet ou une organisation requérante bénéficie également d’aides financières
-de l’OFC selon l’OECin30, il convient d’annexer un budget global et un plan de
+de l’OFC selon l’OECin31, il convient d’annexer un budget global et un plan de
 financement global au budget et au plan de financement du projet au sens de la
 présente ordonnance.
 
-30
+31
 
 28
 
@@ -2225,9 +2201,8 @@ f.
 
 coûts du site internet.
 
-2 Pour les initiatives destinées à un jeune et à un nouveau public, les coûts supplé-
+2 Pour les initiatives destinées à un jeune et à un nouveau public, les coûts supplémentaires suivants sont imputables:
 
-mentaires suivants sont imputables:
 a.
 
 publicité;
@@ -2273,13 +2248,6 @@ Critères d’encouragement et pondération
 1 La demande doit faire état des différents critères d’encouragement et comporter
 
 des indications y relatives.
-
-29
-
-443.122
-
-Cinématographie
-
 2 La pondération des critères se fait à l’aide du tableau suivant:
 Critères
 
@@ -2288,12 +2256,24 @@ Points
 Développement de la fréquentation
 Dimension européenne de la programmation
 Nombre de spectateurs, impact sur la diffusion de films européens
-Qualité de l’équipe
 
 30
 30
 30
-10.31
+
+29
+
+443.122
+
+Cinématographie
+
+Critères
+
+Points
+
+Qualité de l’équipe
+
+10.32
 
 3 Les projets atteignant au minimum 50 points peuvent recevoir un soutien.
 4 Si
@@ -2309,7 +2289,6 @@ Calcul de l’aide financière
 
 mesure compensatoire MEDIA «Encouragement des festivals de cinéma»
 prévoit les contributions maximales suivantes:
-
 Festivals montrant des longs métrages
 Nombre de films européens
 
@@ -2365,7 +2344,15 @@ en francs
 2 Pour les festivals qui montrent à la fois des longs métrages et des courts métrages,
 
 quatre courts métrages égalent un long métrage.
-31
+Art. 76
+
+Modalités de versement
+
+1 Le versement de la première tranche se fait lorsque la mise en œuvre est assurée et
+
+que la preuve du financement résiduel a été apportée. Elle se monte au maximum à
+60 %.
+32
 
 30
 
@@ -2375,25 +2362,16 @@ Nouvelle teneur selon le ch. I de l’O du DFI du 8 juin 2018, en vigueur depuis
 Mesures d’encouragement de la présence internationale de la cinématographie
 suisse et les mesures compensatoires MEDIA. O du DFI
 
-Art. 76
-
 443.122
 
-Modalités de versement
-
-1 Le versement de la première tranche se fait lorsque la mise en œuvre est assurée et
-
-que la preuve du financement résiduel a été apportée. Elle se monte au maximum à
-60 %.
 2 La deuxième tranche est versée après présentation du décompte et d’un rapport
-
 final.
 
 Chapitre 4
 
 Dispositions finales
 
-Art. 7732
+Art. 7733
 
 Dispositions transitoires
 
@@ -2406,7 +2384,7 @@ Entrée en vigueur
 1 La présente ordonnance entre en vigueur le 1er juillet 2016.
 2 Les annexes sont valables jusqu’au 31 décembre 2020.
 
-32
+33
 
 Nouvelle teneur selon le ch. I de l’O du DFI du 8 juin 2018, en vigueur depuis le
 1er juil. 2018 (RO 2018 2353).
@@ -2463,15 +2441,7 @@ a. nombre de participations et de distinctions à des festivals internationaux
 par section, origine linguistique, genre et type de production;
 b. nombre de participations et de ventes pour le cinéma, la télévision ainsi
 que d’autres canaux de diffusion dans le cadre de marchés cinématographiques internationaux;
-c. nombre de films suisses et de coproductions suisses avec l’étranger
-reconnues ayant trouvé un vendeur mondial.
-
-32
-
-Mesures d’encouragement de la présence internationale de la cinématographie
-suisse et les mesures compensatoires MEDIA. O du DFI
-
-443.122
+c. nombre de films suisses et de coproductions suisses avec l’étranger reconnues ayant trouvé un vendeur mondial.
 
 1.3
 
@@ -2485,12 +2455,23 @@ Le nombre de cinéastes suisses qui participent à des programmes de formation c
 
 Indicateurs:
 a. nombre de participants par type de programme;
-b. nombre de programmes fréquentés;
-c. montants annuels octroyés pour la formation continue.
+
+32
+
+Mesures d’encouragement de la présence internationale de la cinématographie
+suisse et les mesures compensatoires MEDIA. O du DFI
+
+b.
+c.
+
+443.122
+
+nombre de programmes fréquentés;
+montants annuels octroyés pour la formation continue.
 
 2
 
-Evaluation
+Évaluation
 
 2.1
 
@@ -2622,7 +2603,7 @@ d. nombre de spectateurs pour les programmes de films.
 
 2
 
-Evaluation
+Évaluation
 
 2.1
 
