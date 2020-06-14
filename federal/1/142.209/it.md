@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/763"
 title: "Ordinanza del 24 ottobre 2007 sugli emolumenti della legge federale sugli stranieri e la loro integrazione (Ordinanza sugli emolumenti LStrI, OEmol-LStrI)"
 short: "OEmol-LStrI"
 lang: "it"
-version: "2020-02-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/763/20200202/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-763-20200202-it-pdf-a.pdf"
+version: "2020-06-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/763/20200615/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-763-20200615-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ sugli stranieri e la loro integrazione
 142.209
 
 (Ordinanza sugli emolumenti LStrI, OEmol-LStrI)
-del 24 ottobre 2007 (Stato 2 febbraio 2020)
+del 24 ottobre 2007 (Stato 15 giugno 2020)
 
 Il Consiglio federale svizzero,
 visto l’articolo 123 capoverso 2 legge federale del 16 dicembre 20051 sugli stranieri
@@ -34,10 +34,9 @@ Campo di applicazione
 fornite in applicazione della LStrI e dell’Accordo del 21 giugno 19994 tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri,
 dall’altra, sulla libera circolazione delle persone (ALC) nonché della Convenzione
 del 4 gennaio 19605 istitutiva dell’Associazione europea di libero scambio (Convenzione AELS) e degli Accordi di associazione alla normativa di Schengen.6
-2 Gli
-
-Accordi di associazione alla normativa di Schengen sono menzionati
+2 Gli Accordi di associazione alla normativa di Schengen sono menzionati
 nell’allegato.
+
 Art. 2
 
 Applicabilità dell’ordinanza generale sugli emolumenti
@@ -76,9 +75,8 @@ RS 172.041.1
 
 Migrazione
 
-2 Le persone che hanno presentato una domanda a favore di uno straniero rispon-
+2 Le persone che hanno presentato una domanda a favore di uno straniero rispondono solidalmente con quest’ultimo.
 
-dono solidalmente con quest’ultimo.
 Art. 4
 
 Determinazione degli emolumenti
@@ -221,7 +219,6 @@ m. per il rilascio di un duplicato
 40
 
 2 Gli emolumenti cantonali massimi relativi all’allestimento e alla produzione delle
-
 carte di soggiorno ammontano a:
 Fr.
 
@@ -271,11 +268,8 @@ Migrazione
 
 Stato membro dell’AELS per un soggiorno in Svizzera di oltre 90 giorni lavorativi
 nell’arco di un anno civile, vigono gli emolumenti massimi seguenti:
-a.
-
-l’emolumento per la procedura di cui al capoverso 1 lettera a, b, c o e, nonché per l’allestimento e la produzione della carta di soggiorno secondo il capoverso 2 lettera b e per il rilevamento e la registrazione dei dati secondo il
-capoverso 3 lettera b, ammonta a 65 franchi al massimo;
-
+a.10 l’emolumento per la procedura di cui al capoverso 1 lettera a, b o e, nonché
+per l’allestimento e la produzione della carta di soggiorno secondo il capoverso 2 lettera b e per il rilevamento e la registrazione dei dati secondo il capoverso 3 lettera b ammonta a 65 franchi al massimo;
 b.
 
 la competente autorità cantonale rinuncia a prelevare un emolumento supplementare se le persone interessate presentano un’assicurazione del rilascio
@@ -317,13 +311,15 @@ Determinazione degli emolumenti da parte dei Cantoni
 
 I Cantoni possono fissare loro stessi gli emolumenti per altre decisioni o prestazioni
 di diritto degli stranieri non previsti dall’articolo 8 nonché per le decisioni prese in
-materia di mercato del lavoro in applicazione dell’ordinanza del 24 ottobre 200710
+materia di mercato del lavoro in applicazione dell’ordinanza del 24 ottobre 200711
 sull’ammissione, il soggiorno e l’attività lucrativa.
-
 10
+11
 
 4
 
+Nuovo testo giusta il n. I dell’O del 13 mag. 2020, in vigore dal 15 giu. 2020
+(RU 2020 1841).
 RS 142.201
 
 O sugli emolumenti LStrI
@@ -344,11 +340,11 @@ a. per la sospensione provvisoria di un divieto d’entrata
 b. per l’abrogazione anticipata di un divieto d’entrata
 
 150
-150.11
+150.12
 
 2 L’emolumento per il trattamento dei dati nel SIMIC è compreso nell’ammontare
-dell’emolumento secondo l’articolo 8 ed è prelevato dalla SEM12 direttamente
-presso i Cantoni.13 Esso ammonta al massimo a 10 franchi per straniero. Per il
+dell’emolumento secondo l’articolo 8 ed è prelevato dalla SEM13 direttamente
+presso i Cantoni.14 Esso ammonta al massimo a 10 franchi per straniero. Per il
 calcolo dell’emolumento da parte della SEM sono determinanti:
 
 a.
@@ -371,11 +367,11 @@ Emolumenti per i datori di lavoro
 SEM è retto dagli articoli 2 e 4.
 2 Gli emolumenti prelevati per le decisioni prese in materia di mercato del lavoro in
 
-applicazione dell’ordinanza del 24 ottobre 200714 sull’ammissione, il soggiorno e
+applicazione dell’ordinanza del 24 ottobre 200715 sull’ammissione, il soggiorno e
 l’attività lucrativa, e che sono diretti al datore di lavoro, sono a carico di quest’ultimo.
 
 Sezione 4: Emolumenti per i visti
-Art. 1215
+Art. 1216
 
 Emolumenti
 
@@ -383,12 +379,12 @@ Emolumenti
 
 importi in euro:
 
-11
 12
-
 13
+
 14
 15
+16
 
 Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015
 (RU 2015 3045).
@@ -410,11 +406,11 @@ Migrazione
 EUR
 
 a. per una domanda di visto ai sensi degli articoli 8–10 dell’ordinanza
-del 15 agosto 201816 concernente l’entrata e il rilascio del visto
+del 15 agosto 201817 concernente l’entrata e il rilascio del visto
 b. per un visto per bambini di età tra i sei e i 12 anni
 
 80
-40. 17
+40. 18
 
 2 Nell’ambito della sua competenza in materia di visti la SEM o il DFAE può, in
 
@@ -427,13 +423,13 @@ della Svizzera; o
 
 b.
 
-per motivi umanitari o per ossequiare obblighi internazionali.18
+per motivi umanitari o per ossequiare obblighi internazionali.19
 
-3 …19
+3 …20
 4 Sono fatti salvi gli emolumenti previsti da accordi internazionali.
 5 L’autorità cantonale che rilascia un visto rimette la metà dell’emolumento alla
-
 SEM.
+
 Art. 13
 
 Visti esenti da emolumento
@@ -447,7 +443,7 @@ i minori di sei anni;
 b.
 
 le persone che vengono in Svizzera in missione ufficiale, comprese le persone beneficiarie di privilegi, immunità e facilitazioni di cui all’articolo 2
-capoverso 2 della legge del 22 giugno 200720 sullo Stato ospite;
+capoverso 2 della legge del 22 giugno 200721 sullo Stato ospite;
 
 c.
 
@@ -461,19 +457,19 @@ gli scolari, gli studenti, gli studenti postgrado e gli insegnanti-accompagnator
 e.
 
 i ricercatori cittadini di Paesi terzi, ai quali è applicabile la raccomandazione
-2005/761/CE21;
+2005/761/CE22;
 
-ebis.22 i rappresentanti di organizzazioni di utilità pubblica fino all’età di 25 anni
+ebis.23 i rappresentanti di organizzazioni di utilità pubblica fino all’età di 25 anni
 che partecipano a manifestazioni organizzate da organizzazioni di utilità
 pubblica;
-16
 17
 18
 19
 20
 21
-
 22
+
+23
 
 6
 
@@ -532,7 +528,7 @@ m. i seguenti familiari di un cittadino di uno Stato dell’UE o dell’AELS:
 1. il coniuge e i parenti in linea discendente, se minori di 21 anni o a
 carico,
 2. i parenti e gli affini in linea ascendente, se a carico,
-3. nel caso di studenti, il coniuge e i figli a carico.23
+3. nel caso di studenti, il coniuge e i figli a carico.24
 2 D’intesa con il DFAE, la SEM può assoggettare all’emolumento i titolari di passa-
 
 porti ufficiali rilasciati:
@@ -544,19 +540,19 @@ b.
 
 per scopi che, secondo la prassi costante della Svizzera o il diritto internazionale pubblico, non giustificano questo rilascio.
 
-3 È fatta salva l’esenzione dagli emolumenti prevista in trattati internazionali.24
+3 È fatta salva l’esenzione dagli emolumenti prevista in trattati internazionali.25
 
 Sezione 5: Disposizioni finali
 Art. 14
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 20 maggio 198725 sulle tasse da riscuotere in applicazione della
+L’ordinanza del 20 maggio 198726 sulle tasse da riscuotere in applicazione della
 legge federale concernente la dimora e il domicilio degli stranieri è abrogata.
 
-23
 24
 25
+26
 
 Nuovo testo giusta il n. I 2 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal
 12 dic. 2008 (RU 2008 5421).
@@ -582,34 +578,34 @@ La presente ordinanza entra in vigore il 1° gennaio 2008.
 
 O sugli emolumenti LStrI
 
-Allegato26
+Allegato27
 (art. 1 cpv. 2)
 
 Accordi d’associazione a Schengen
 Gli accordi di associazione a Schengen comprendono gli accordi seguenti:
 
-26
 27
 28
 29
 30
 31
 32
+33
 
 a.
 
-Accordo del 26 ottobre 200427 tra la Confederazione Svizzera, l’Unione
+Accordo del 26 ottobre 200428 tra la Confederazione Svizzera, l’Unione
 europea e la Comunità europea, riguardante l’associazione della Svizzera
 all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen;
 
 b.
 
-Accordo del 26 ottobre 200428 sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri
+Accordo del 26 ottobre 200429 sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri
 esecutivi;
 
 c.
 
-Convenzione del 22 settembre 201129 tra l’Unione europea e la Repubblica
+Convenzione del 22 settembre 201130 tra l’Unione europea e la Repubblica
 d’Islanda, il Principato del Liechtenstein, il Regno di Norvegia e la Confederazione Svizzera sulla partecipazione di tali Stati ai lavori dei comitati che
 assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi per
 quanto riguarda l’attuazione, l’applicazione e lo sviluppo dell’acquis di
@@ -617,18 +613,18 @@ Schengen;
 
 d.
 
-Accordo del 17 dicembre 200430 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
+Accordo del 17 dicembre 200431 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
 sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per
 determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
 
 e.
 
-Accordo del 28 aprile 200531 tra la Confederazione Svizzera e il Regno di
+Accordo del 28 aprile 200532 tra la Confederazione Svizzera e il Regno di
 Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato che istituisce la Comunità europea;
 
 f.
 
-Protocollo del 28 febbraio 200832 tra la Confederazione Svizzera, l’Unione
+Protocollo del 28 febbraio 200833 tra la Confederazione Svizzera, l’Unione
 europea, la Comunità europea e il Principato del Liechtenstein sull’adesione
 del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera,
 l’Unione europea e la Comunità europea, riguardante l’associazione della
