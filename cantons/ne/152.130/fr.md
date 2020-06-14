@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.130"
 title: "Loi sur la procédure et la juridiction administratives"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/184005/fr"
+version: "2020-06-15"
+source: "https://www.lexfind.ch/tolv/189139/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11050"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Loi
 sur la procédure et la juridiction administratives (LPJA)
 
 Etat au
-1er janvier 2020
+15 juin 2020
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat et de la commission législative,
@@ -63,7 +63,7 @@ fédéral, cantonal ou communal, ayant pour objet:
 a) de créer, de modifier ou d'annuler des droits ou des obligations;
 b) de constater l'existence, l'inexistence ou l'étendue de droits ou d'obligations;
 RLN VII 328
-1) Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
+1) Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1er janvier 2011
 2) Abrogé par L du 25 juin 1990 (RLN XV 145) avec effet au 1er janvier 1991
 
 1
@@ -304,7 +304,7 @@ radio et de la télévision, ainsi que leurs auxiliaires.
 
 8)
 
-Introduit par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1er janvier 2011
+Introduit par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
 Teneur selon L du 27 juin 2006 (FO 2006 N° 50) avec effet au 1 er janvier 2007 et L du 27
 janvier 2010 (FO 2010 N° 5) avec effet au 1er janvier 2011
 10) Teneur selon L du 19 juin 2002 (FO 2002 N° 47), L du 27 janvier 2004 (FO 2004 N° 10) avec
@@ -398,7 +398,7 @@ qu'il y a lieu de garder secrètes. Il doit être motivé.
 
 Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
 Teneur selon L du 2 octobre 2000 (FO 2000 N° 77) avec effet au 1 er février 2001, L du 27
-janvier 2010 (FO 2010 N° 5) avec effet au 1er janvier 2011 et L du 20 janvier 2015 (FO 2015
+janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011 et L du 20 janvier 2015 (FO 2015
 N° 5) avec effet au 1er avril 2015
 
 5
@@ -551,9 +551,9 @@ e) le refus de statuer ou le retard important pris par une autorité.
 16)
 
 Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 er janvier 2006, L du 5
-novembre 2008 (FO 2008 N° 52) et L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er
+novembre 2008 (FO 2008 N° 52) et L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er
 janvier 2011
-17) Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
+17) Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1er janvier 2011
 18) Teneur selon L du 2 octobre 1991 (RSN 701.0) avec effet au 1 er avril 1992, L du 28 juin 1995
 (FO 1995 No 51) avec effet au 1er janvier 1996 et L du 5 novembre 2008 (FO 2008 N° 52)
 19) Abrogé par L du 25 mars 1996 (FO 1996 No 26)
@@ -806,9 +806,9 @@ la profession d'avocat ou d'avocate (LAv), du 19 juin 200235).
 
 27)
 
-Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
+Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1er janvier 2011
 Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011, L du 26
-avril 2016 (FO 2016 N° 19) avec effet au 1er janvier 2017 et L du 24 avril 2018 (FO 2018 N°
+avril 2016 (FO 2016 N° 19) avec effet au 1 er janvier 2017 et L du 24 avril 2018 (FO 2018 N°
 20) avec effet au 15 juin 2018
 29) RSN 164.1
 30) Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011, L du 26
@@ -898,8 +898,8 @@ Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 201
 avril 2016 (FO 2016 N° 19) avec effet au 1er janvier 2017
 37) Teneur selon L du 30 septembre 1991 (RLN XVI 72) avec effet au 1er avril 1992 et L du 27
 janvier 2010 (FO 2010 N° 5) avec effet au 1er janvier 2011
-38) Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1er janvier 2011
-39) Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
+38) Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
+39) Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1er janvier 2011
 40) Teneur selon L du 7 novembre 2007 (FO 2007 N° 86) et L du 27 janvier 2010 (FO 2010 N°
 5) avec effet au 1er janvier 2011
 
@@ -956,14 +956,19 @@ Art. 6043) 1L'action est introduite par une requête indiquant les motifs, les
 conclusions et les moyens de preuve éventuels.
 2
 
-Pour le surplus, les dispositions des articles 51 à 56 sont applicables.
+Pour le surplus, les articles 47, 48, 51 à 56 sont applicables, sous réserve de
+l’alinéa 3.
+3
+
+Les frais et dépens sont mis à la charge de la partie qui succombe.
 
 41)
 
 Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
 Teneur selon L du 19 mars 1990 (RLN XV 193) avec effet au 1er janvier 1991 et L du 27
 janvier 2010 (FO 2010 N° 5) avec effet au 1er janvier 2011
-43) Teneur selon L du 19 mars 1990 (RLN XV 193) avec effet au 1er janvier 1991
+43) Teneur selon L du 19 mars 1990 (RLN XV 193) avec effet au 1er janvier 1991 et L du 18
+février 2020 (FO 2020 N° 10) avec effet au 15 juin 2020
 42)
 
 12
@@ -1001,29 +1006,43 @@ présente loi et fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 16 novembre 1979, avec effet au 1er
 juillet 1980. L'article 67 de cette loi a été approuvé par le Conseil fédéral le 6
 juin 1980.
+
 Disposition transitoire à la modification du 2 décembre 200354)
 
 Disposition transitoire à la modification du 30 août 200555)
+
 Disposition transitoire à la modification du 7 novembre 200756)
 
 44)
 
 Introduit par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
 Abrogés par L du 28 mai 2019 (RSN 161.2; FO 2019 N° 24) avec effet au 1er juillet 2019
-46) Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
+46) Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1er janvier 2011
 47) Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
 48) Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
 49) Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1er janvier 2011
 50) Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
 51) Introduit par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
 52) RSN 161.3 (FO 2006 N° 50)
-53) Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
+53) Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1er janvier 2011
 54) Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
 55) Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
-56) Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
+56) Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1er janvier 2011
 45)
 
 13
+
+152.130
+
+Dispositions transitoires à la modification du 18 février 202057)
+L’article 60, alinéas 2 et 3 LPJA, s’applique aux procédures pendantes à son
+entrée en vigueur.
+
+57)
+
+14
+
+FO 2020 N° 10
 
 152.130
 TABLE DES MATIERES
@@ -1117,11 +1136,11 @@ La procédure de recours en général
 A. Objet du recours .................................................................................
 I. Principe ..............................................................................................
 II. Recours contre les décisions incidentes .............................................
-14
 
 26
 26
 27
+15
 
 152.130
 III. Exception ...........................................................................................
@@ -1222,6 +1241,7 @@ Abrogé ........................................................................
 Abrogé ....................................................................................................
 Abrogé ....................................................................................................
 Abrogé ....................................................................................................
+16
 
 60a
 60b
@@ -1229,7 +1249,6 @@ Abrogé ........................................................................
 60d
 60e
 60f
-15
 
 152.130
 Abrogé ....................................................................................................
@@ -1251,4 +1270,4 @@ Abrogation du droit en vigueur .................................................
 Référendum, promulgation et entrée en vigueur .....................................
 69
 
-16
+17
