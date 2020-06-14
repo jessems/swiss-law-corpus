@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "215.421.1"
 title: "Arrêté concernant les émoluments du service de la géomatique et du registre foncier (domaine de la géomatique)"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/59473/fr"
+version: "2020-06-15"
+source: "https://www.lexfind.ch/tolv/189142/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11255"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ concernant les émoluments du service de la géomatique
 et du registre foncier (domaine de la géomatique)1)
 
 Etat au
-er
-1 janvier 2017
+1er juillet 2020
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi cantonale sur la mensuration officielle (LCMO), du 5 septembre
@@ -67,19 +66,12 @@ d'un recours au Département du développement territorial et de
 1)
 
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 6 mai 2009 (FO 2009 N° 18)
-o
-FO 1995 N 98
-2)
-RSN 215.420
-3)
-RSN 215.421
-4)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 6 mai 2009 (FO 2009 N° 18)
-5)
-Teneur selon A du 28 novembre 2001 (FO 2001 N° 91)
-6)
-er
-Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011. La
+FO 1995 No 98
+2) RSN 215.420
+3) RSN 215.421
+4) Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 6 mai 2009 (FO 2009 N° 18)
+5) Teneur selon A du 28 novembre 2001 (FO 2001 N° 91)
+6) Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011. La
 désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 
 1
@@ -96,12 +88,12 @@ En général
 
 Art. 57) 1Les émoluments pour la mise à jour sont perçus selon le tableau
 annexé au présent arrêté.
-2
-
 Ils correspondent à l’indice d’application 100 (base des prix 1992) du tarif
 d’honoraires pour la mise à jour (TH33) et sont indexés chaque année selon
 les recommandations du Département fédéral de la défense, de la protection
 de la population et des sports.
+2
+
 Suppléments pour
 les travaux de
 terrain
@@ -164,11 +156,9 @@ monte à:
 ........................................................... pour difficulté moyenne
 
 attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
+(FO 2013 N° 31), avec effet au 1er août 2013.
 Teneur selon A du 28 novembre 2001 (FO 2001 N° 91)
-er
-Teneur selon A du 21 décembre 2016 (FO 2016 N° 51) avec effet au 1 janvier 2017
+Teneur selon A du 21 décembre 2016 (FO 2016 N° 51) avec effet au 1er janvier 2017
 
 215.421.1
 20%
@@ -254,11 +244,11 @@ m2
 ......................................................................................................
 + 50
 
-2
-
 Dans le cas d’une mutation de bâtiment, le facteur correctif s’applique à tous
 les postes; dans les autres cas, il s’applique uniquement aux postes
 concernant les bâtiments.
+2
+
 Propriété par
 étages
 
@@ -299,16 +289,11 @@ Géomaticien-ne.................................................................
 9)
 
 Teneur selon A du 6 mai 2009 (FO 2009 N° 18) et A du 21 décembre 2016 (FO 2016 N° 51)
-er
-avec effet au 1 janvier 2017
-10)
-Teneur selon A du 6 mai 2009 (FO 2009 N° 18) et A du 21 décembre 2016 (FO 2016 N° 51)
-er
-avec effet au 1 janvier 2017
-11)
-Teneur selon A du 28 novembre 2001 (FO 2001 N° 91), A du 6 mai 2009 (FO 2009 N° 18) et
-er
-A du 21 décembre 2016 (FO 2016 N° 51) avec effet au 1 janvier 2017
+avec effet au 1er janvier 2017
+10) Teneur selon A du 6 mai 2009 (FO 2009 N° 18) et A du 21 décembre 2016 (FO 2016 N° 51)
+avec effet au 1er janvier 2017
+11) Teneur selon A du 28 novembre 2001 (FO 2001 N° 91), A du 6 mai 2009 (FO 2009 N° 18) et
+A du 21 décembre 2016 (FO 2016 N° 51) avec effet au 1 er janvier 2017
 
 3
 
@@ -328,11 +313,11 @@ d'ensemble
 
 et
 
-documents
-
 101.–
 97.–
 73.–
+
+documents
 
 de
 
@@ -340,57 +325,45 @@ la
 
 Art. 1413) 1Les émoluments suivants sont dus pour la fourniture de copies de
 plans du registre foncier et du plan d’ensemble (TVA non comprise):
-A4
 
 Première reproduction papier .................................
 Par copie supplémentaire ......................................
-Par reproduction sur film ........................................
-Pour les copies d’autres secteurs
-d’un même plan ou des secteurs
-limitrophes sur plans voisins:
+Pour les copies d’autres secteurs d’un même plan
+ou des secteurs limitrophes sur plans voisins:
 Par reproduction papier .........................................
-Par reproduction sur film ........................................
 
-A3 Plan entier
+A4
+
+A3
+
+Plan
+entier
 
 25.—
 3.—
-30.—
 
 30.—
 4.—
-35.—
 
 40.—
 10.—
-50.—
 
 12.—
-15.—
 
 15.—
-17.—
 
 20.—
-25.—
 
 2
 
-Un émolument forfaitaire supplémentaire de 25 francs par document traité est
-perçu pour tous travaux spéciaux (ex: scannage de documents, plan spécial).
+Abrogé.
+
 3
 
 Pour les collectivités publiques, une réduction de 50% est accordée sur
 chacun des émoluments.
-Art. 1514) Abrogé.
-b) Protocoles des
-points fixes
-planimétriques
-et altimétriques
-
-Art. 1615) Les protocoles des points fixes planimétriques et altimétriques sont
-facturés 5 francs par unité (TVA non comprise).
-
+Art. 1514)
+Art. 1615)
 c) Documents
 techniques
 
@@ -400,38 +373,14 @@ Fr.
 
 Par photocopie A4 .........................................................................
 Par photocopie A3 .........................................................................
-Par reprographie A4 .......................................................................
-Par reprographie A3 .......................................................................
-Par reprographie plan entier ...........................................................
 d) Données du
 SITN
 
 1.–
 2.–
-3.–
-4.–
-10.–
 
 Art. 17a17) 1Les émoluments suivants sont dus pour la fourniture de plans
 issus des données du SITN (TVA non comprise):
-
-12)
-
-Teneur selon A du 6 mai 2009 (FO 2009 N° 18)
-Teneur selon A du 28 novembre 2001 (FO 2001 N° 91) et A du 6 mai 2009 (FO 2009 N° 18)
-14)
-Teneur selon A du 28 novembre 2001 (FO 2001 N° 91)
-15)
-Teneur selon A du 28 novembre 2001 (FO 2001 N° 91)
-16)
-Teneur selon A du 28 novembre 2001 (FO 2001 N° 91)
-17)
-Introduit selon A du 6 mai 2009 (FO 2009 N° 18)
-13)
-
-4
-
-215.421.1
 
 25.—
 3.—
@@ -464,7 +413,21 @@ A3
 
 Le travail de préparation des plans est facturé selon le temps consacré, défini
 à l'article 13.
+12)
 
+Teneur selon A du 6 mai 2009 (FO 2009 N° 18)
+Teneur selon A du 28 novembre 2001 (FO 2001 N° 91), A du 6 mai 2009 (FO 2009 N° 18) et
+A du 17 juin 2020 (FO 2020 N° 25) avec effet au 1er juillet 2020
+14) Abrogé par A du 28 novembre 2001 (FO 2001 N° 91)
+15) Abrogé par A du 17 juin 2020 (FO 2020 N° 25) avec effet au 1 er juillet 2020
+16) Teneur selon A du 28 novembre 2001 (FO 2001 N° 91) et A du 17 juin 2020 (FO 2020 N° 25)
+avec effet au 1er juillet 2020
+17) Introduit selon A du 6 mai 2009 (FO 2009 N° 18)
+13)
+
+4
+
+215.421.1
 CHAPITRE 5
 Emoluments de diffusion des données
 mensuration officielle et du SITN18)
@@ -478,9 +441,9 @@ de
 
 la
 
-1
-
 Le prix d’un produit numérique comprend:
+
+1
 
 – un émolument de diffusion tenant partiellement compte des frais
 d’investissement, de fonctionnement informatique et d’entretien de l’oeuvre
@@ -494,27 +457,24 @@ traitement de la demande d'autorisation.
 Les émoluments de diffusion des données numériques, première livraison et
 mise à jour, sont indépendants du type de système informatique et du format
 d’échange de données.
-3
-
 Ils correspondent à l’indice d’application 100 (base de prix 1993, indice TH23
 au 1er janvier 1993: 1,60) du tarif d’honoraires pour les mensurations
 parcellaires numériques (TH23) et sont indexés chaque année selon les
 recommandations du Département fédéral de la défense, de la protection de la
 population et des sports.
+3
+
 Emoluments de
 diffusion
 a) première
 livraison
 
 Art. 1920) 1Les émoluments de diffusion de l’ensemble des couches
-vectorisées de la mensuration officielle provenant aussi bien de nouvelle
-mensuration, de renouvellement ou de digitalisation qualifiée sont les suivants
-sous réserve des alinéas 2 et 3:
+vectorielles de la mensuration officielle sont les suivants, sous réserve des
+aliénas 2 et 3:
 
-Utilisateurs occasionnels
-
-Part aux frais
-d’investissement
+Utilisateurs-trices
+occasionnels-les
 
 Emoluments de diffusion par hectare (TVA non comprise)
 Zones agricoles et
@@ -533,30 +493,22 @@ II
 
 III
 
-34,80
+Part aux frais
+d’investissement
 
-6,10
+17,40
 
-1,70
+3,00
+
+0,90
 
 Part aux frais de
 fonctionnement
-18)
-
-Teneur selon A du 6 mai 2009 (FO 2009 N° 18)
-Teneur selon A du 28 novembre 2001 (FO 2001 N° 91) et A du 6 mai 2009 (FO 2009 N° 18)
-20)
-Teneur selon A du 6 mai 2009 (FO 2009 N° 18)
-19)
-
-5
-
-215.421.1
 informatique et
 d’entretien de l’œuvre
 cadastrale
 
-5,00
+2,50
 
 0,50
 
@@ -564,26 +516,37 @@ cadastrale
 
 Total par ha
 
-39,80
+19,90
 
-6,60
+3,50
 
-2,20
+1,40
+
+Utilisateurs-trices
+permanents-es
 
 Emoluments de diffusion par hectare (TVA non comprise)
-Zones construites et
-zones à bâtir
-
 Zones agricoles et
-forestières situées en
-dehors de la région
-de montagne
-
 Zones agricoles et
+Zones construites et forestières situées en
 forestières situées
+zones à bâtir
+dehors de la région
 dans la région de
+de montagne
 montagne
 
+18)
+
+Teneur selon A du 6 mai 2009 (FO 2009 N° 18)
+Teneur selon A du 28 novembre 2001 (FO 2001 N° 91) et A du 6 mai 2009 (FO 2009 N° 18)
+20) Teneur selon A du 6 mai 2009 (FO 2009 N° 18) et A du 17 juin 2020 (FO 2020 N° 25) avec
+effet au 1er juillet 2020
+19)
+
+5
+
+215.421.1
 I
 
 II
@@ -593,20 +556,20 @@ III
 Part aux frais
 d’investissement
 
-63,20
+31,60
 
-22,30
+11,20
 
-6,00
+3,00
 
 Part annuelle aux
 frais de
 fonctionnement
 informatique et
-d’entretien de
-l’oeuvre cadastrale
+d’entretien de l’œuvre
+cadastrale
 
-5,00
+2,50
 
 0,10
 
@@ -614,24 +577,20 @@ l’oeuvre cadastrale
 
 Total par ha
 
-68,20
+34,10
 
-22,40
+11,30
 
-6,10
-
-Utilisateurs permanents
+3,10
 
 2
 
-Pour la numérisation préalable, la participation de la commune aux frais
-d’investissement selon l’article 66 LCMO est de 50% des frais d’acquisition
-après déduction des subventions fédérales.
+Abrogé.
+
+La commune ne participe qu’aux frais de fonctionnement informatique et
+d’entretien de l’œuvre cadastrale.
 3
 
-Pour les nouvelles mensurations et les renouvellements, la commune ne
-s’acquitte pas de l’émolument de diffusion pour la livraison initiale du premier
-utilisateur permanent de la commune car elle a subventionné lesdits travaux.
 b) Mise à jour
 
 Art. 2021) Les émoluments annuels de mise à jour des données pour les
@@ -654,50 +613,52 @@ acquises
 
 selon
 
-les
-
-couches
-
 Code
 
 Couches d’information
 
-PBA
+BATI
 
-Points fixes ....................................................................................20%
+Uniquement les bâtiments pour la couverture du sol
 
-PAR
+les
 
-Propriété foncière et nomenclature ................................................30%
+couches
+Coûts
+20%
 
-CSO
+PFONC Propriété foncière
 
-Couverture du sol, objets divers et éléments linéaires,
-conduites .......................................................................................40%
+30%
 
-BAT
+CS
 
-Uniquement les bâtiments pour la couverture du sol ......................10%
+Couverture du sol
 
-ALT
+30%
 
-Altimétrie ........................................................................................«0%
+OBJ
+
+Objet divers
+
+10%
+
+CO
+
+Conduites de la mensuration officielle
+
+10%
+
+LNP
+
+Limites administratives, nomenclature et points fixes
+
+0%
 
 2
 
-Coûts
+Abrogé.
 
-La couche "Points fixes" est obligatoire et représente une contribution de
-base.
-21)
-22)
-
-6
-
-Teneur selon A du 6 mai 2009 (FO 2009 N° 18)
-Teneur selon A du 6 mai 2009 (FO 2009 N° 18)
-
-215.421.1
 Emolument de
 diffusion du plan
 d'ensemble sous
@@ -713,78 +674,142 @@ données
 numériques du
 SITN
 
-Art. 22a24) 1Les émoluments de diffusion des données numériques du SITN
-sont les suivants:
-a) Données du modèle numérique de terrain (MNT), du modèle numérique de
-surface (MNS) et de produits dérivés:
-Points bruts
+Art. 22a24) 1Le SITN propose un service en ligne de commande des données
+numériques appelé Geoshop accessible via Internet. Les prix des produits sont
+automatiquement calculés et indiqués dans le Geoshop dès lors que le
+périmètre et le type d’utilisation sont définis.
 
-Frs 100.- par km2
-1m
+21)
 
-2m
+Teneur selon A du 6 mai 2009 (FO 2009 N° 18)
+Teneur selon A du 6 mai 2009 (FO 2009 N° 18) et A du 17 juin 2020 (FO 2020 N° 25) avec
+effet au 1er juillet 2020
+23) Teneur selon A du 28 novembre 2001 (FO 2001 N° 91) et A du 6 mai 2009 (FO 2009 N° 18)
+24) Introduit par A du 6 mai 2009 (FO 2009 N° 18) et modifié par A du 17 juin 2020 (FO 2020 N°
+25) avec effet au 1er juillet 2020
+22)
+
+6
+
+215.421.1
+Le Canton de Neuchâtel ayant adhéré à la convention d’échanges de
+données entre autorités mise en place par la Confédération, les données du
+SITN sont gratuites pour les mandats pour la Confédération, les cantons et les
+communes, conformément aux principes de la convention.
 2
 
-Grille altimétrique MNT ou MNS .............. 40.–/km
-Grilles altimétriques MNT et MNS ............ 60.–/km2
-Ombrage MNT ou MNS ........................... 20.–/km2
-Ombrages MNT et MNS .......................... 30.–/km2
-Courbes de niveau................................... 40.–/km2
-Autre équidistance sur demande.
+3
 
-5m
-2
+Les données du SITN sont gratuites pour les travaux de recherche (hors
+mandats) ou des travaux qualifiants (comme les travaux de diplôme, de
+master, ou les thèses de doctorat).
+4
 
-20.–/km
-30.–/km2
-10.–/km2
-15.–/km2
+Selon la complexité de la demande (par ex. données nécessitant des
+traitements complexes ou formats spécifiques, gros volumes de données,
+etc.), des frais de mise à disposition peuvent être facturés selon le temps
+consacré et les supports nécessaires à la diffusion.
+5
+
+Pour les autres utilisations (mandats privés, utilisation commerciale), les
+émoluments de diffusion des produits sont les suivants:
+a) Relevés altimétriques 3d LIDAR:
+Points bruts classifiés, toutes les classes ……….…..
+
+50.–/km2
+
+Points bruts classifiés, une classe …..……………….
+
 20.–/km2
 
+Modèle numérique de terrain (MNT) ou de surface
+(MNS) ……..……………………………….……………
+
 10.–/km2
-15.–/km2
+
+Courbes de niveaux …………..………….……………
+
+10.–/km2
+
+b) Bâtiment 3d ………………..…………………………...
+/ bâtiment…………………….…………….…………….
+
+1.–
+
+c) Maquette 3d (MNT LIDAR, bâtiments 3d, végétation
+LIDAR):
+Jusqu’à 1km2 ….………………….…………………….
+
+250.–
+
+Jusqu’à 10km ....................................................................
+
+500.–
+
+2
+
+Plus que 10km2 ...................................................................
+frais effectifs
+d) Plan topographique 1:5’000 et 1:10'000 ….….………
+
+3.–/km2
+
+e) Photos aériennes et orthophotos ……………..………
+
 5.–/km2
-7.5/km2
-10.–/km2
 
-b) Photos aériennes:
-20 cm
-Photo aérienne orthorectifiée ImageOne .............................
-Photo aérienne non rectifiée ................................................
-Autre résolution sur demande.
+f) Relevés bathymétriques ...................................................... 10.–/km2
+6
 
-20.–/km2
-10.–/km2
+Les prix sont définis pour les données les plus récentes et détaillées
+disponibles. Un facteur de rabais qualitatif peut être appliqué pour des
+données moins récentes, moins détaillées (résolution, précision, sousensemble d’objets). Un facteur de rabais quantitatif peut également être
+appliqué à partir de 10 km2.
+Les frais de mise à disposition sont en sus selon l’article 23.
 
-2
+7
+8
 
 Sauf disposition contraire établie par le service gestionnaire, toutes autres
 données du SITN sont diffusées en facturant uniquement les frais de mise à
 disposition selon l'article 23.
-3
 
-Les prix se comprennent pour une utilisation simple sur un poste de travail,
-d’une durée illimitée et sans mise à jour des données. Pour une licence
-d’entreprise (utilisation sur 2 postes ou plus), le prix des données est multiplié
-par un facteur deux. Pour une licence commerciale, le prix des données est
-multiplié par le facteur cinq.
-4
+7
 
-La diffusion des données dans le cadre de mandats cantonaux est gratuite.
-
+215.421.1
 Frais de mise à
 disposition
 
-Art. 2325) Les frais de mise à disposition sont facturés selon le temps
-consacré et pour les fournitures, selon les frais effectifs. Un montant minimum
-de 50 francs sera perçu.
+Art. 2325) 1Les frais de mise à disposition sont facturés selon le temps
+consacré et pour les fournitures, selon les frais effectifs.
+2
+
+Pour les données 2D de la mensuration officielle, les points bruts issus des
+relevés altimétriques 3d LIDAR et les bâtiments 3d, un montant minimum de
+50 francs est perçu.
+3
+
+Pour une maquette 3D, un montant minimum de 150 francs est perçu.
+
+4
+
+Pour tout autre type de données, un montant minimum de 20 francs est perçu.
+
+Frais Data Extract
+(CRDPPF)
+
+Art. 23a26) 1Tout-e utilisateur-trice du service Data Extract est soumis-e à un
+émolument unique de 20'000 francs.
+2
+
+Tout extrait est ensuite facturé 15 francs.
 
 CHAPITRE 6
 Dispositions finales
 Abrogation
 
 Art. 24 L’arrêté fixant les émoluments des travaux exécutés par le service
-des mensurations cadastrales, du 12 décembre 197526), est abrogé.
+des mensurations cadastrales, du 12 décembre 197527), est abrogé.
 
 Entrée en vigueur
 
@@ -794,23 +819,17 @@ Art. 25
 
 Le présent arrêté entrera en vigueur le 1er janvier 1996.
 
-23)
-
-Teneur selon A du 28 novembre 2001 (FO 2001 N° 91) et A du 6 mai 2009 (FO 2009 N° 18)
-Introduit selon A du 6 mai 2009 (FO 2009 N° 18)
-25)
-Teneur selon A du 6 mai 2009 (FO 2009 N° 18)
-26)
-RLN VI 306
-24)
-
-7
-
-215.421.1
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
+
+25)
+
+Teneur selon A du 6 mai 2009 (FO 2009 N° 18) et A du 17 juin 2020 (FO 2020 N° 25) avec
+effet au 1er juillet 2020
+26) Introduit par A du 17 juin 2020 (FO 2020 N° 25) avec effet au 1 er juillet 2020
+27) RLN VI 306
 
 8
 
@@ -818,7 +837,7 @@ neuchâteloise.
 ANNEXE
 
 Tableau des émoluments perçus pour la mise à jour par le
-service27)
+service28)
 Prix unitaire
 (TVA non comprise)
 Unité
@@ -1046,7 +1065,7 @@ Points fixes planimétriques
 2.15
 2.16
 
-27)
+28)
 
 Teneur selon A du 6 mai 2009 (FO 2009 N° 18)
 
