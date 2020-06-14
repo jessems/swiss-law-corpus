@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "164.1"
 title: "Loi fixant le tarif des frais, des émoluments de chancellerie et des dépens en matière civile, pénale et administrative"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/182365/fr"
+version: "2020-06-15"
+source: "https://www.lexfind.ch/tolv/189140/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11563"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ et des dépens en matière civile, pénale et administrative
 (LTFrais)
 
 État au
-1er janvier 2020
+15 juin 2020
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi concernant les autorités de protection de l'enfant et de l'adulte
@@ -46,9 +46,9 @@ Dispositions générales
 Champ
 d'application
 
-Article premier Les frais, les émoluments de chancellerie et les dépens en
-matière civile, pénale ainsi qu'en matière administrative de recours, sont fixés
-conformément à la présente loi.
+Article premier9) Les frais, les émoluments de chancellerie et les dépens en
+matière civile, pénale ainsi qu'en matière administrative de recours et d’action
+de droit administratif, sont fixés conformément à la présente loi.
 
 Comptabilisation
 et versement
@@ -57,7 +57,6 @@ Art. 2 Toutes les sommes perçues par les autorités en application de la
 présente loi doivent être comptabilisées et versées à la caisse de l'État,
 conformément aux directives élaborées par le département en charge des
 finances.
-
 FO 2019 No 47
 1) RSN 213.32
 2) RSN 213.32
@@ -67,6 +66,7 @@ FO 2019 No 47
 6) RS 312.1
 7) RSN 323.0
 8) RSN 152.130
+9) Teneur selon L du 18 février 2020 (FO 2020 N° 10) avec effet au 15 juin 2020
 
 1
 
@@ -1124,7 +1124,7 @@ Abrogation
 
 Art. 70 Le décret fixant le tarif des frais, des émoluments de chancellerie et
 des dépens en matière civile, pénale et administrative (TFrais), du 6 novembre
-20129), est abrogé.
+201210), est abrogé.
 
 Référendum
 facultatif
@@ -1146,7 +1146,7 @@ Le Conseil d’État pourvoit, s’il y a lieu, à sa promulgation et à son ex�
 
 Loi promulguée par le Conseil d'État le 18 décembre 2019.
 
-9)
+10)
 
 12
 
