@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.251.4"
 title: "Promotionsreglement für die Fachmittelschulen des Kantons Zürich"
 lang: "de"
-version: "2012-08-20"
-source: "https://www.lexfind.ch/tolv/131874/de"
+version: "2020-06-16"
+source: "https://www.lexfind.ch/tolv/213851/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23470"
 format: "pdf"
 ---
@@ -35,20 +35,26 @@ Entscheid über die Promotion nicht massgeblich, werden aber im
 Zeugnis aufgeführt.
 
 C. Beurteilung der Leistungen
-§ 4. Für jedes Semester der Ausbildung wird den Schülerinnen Zeugnis
-und Schülern ein Zeugnis über ihre Leistungen ausgestellt.
-§ 5. Die Leistungen in den einzelnen Fächern werden mit ganzen Noten
-und halben Noten bewertet. 6 ist die höchste, 1 die tiefste Note. Noten
-unter 4 stehen für ungenügende Leistungen.
-
-1. 10. 12 - 78
+§ 4.6 1 Mit Ausnahme der letzten beiden Semester wird den Schü- Zeugnis
+lerinnen und Schülern für jedes Semester der Ausbildung ein Zeugnis
+über ihre Leistungen ausgestellt.
+2 Für die letzten beiden Semester vor den Prüfungen für den Abschluss mit Fachmittelschulausweis wird ein Jahreszeugnis ausgestellt.
+Im Sinne einer Standortbestimmung wird den Schülerinnen und Schülern auf Ende des Kalenderjahrs eine Zwischenbeurteilung ihrer Leistungen in ganzen und halben Noten mitgeteilt.
+1. 4. 22 - 116
 
 1
 
 413.251.4
-Leistungsbeurteilung
 
 Fachmittelschulen des Kantons Zürich – Promotionsreglement
+
+Noten
+
+§ 5. Die Leistungen in den einzelnen Fächern werden mit ganzen
+und halben Noten bewertet. 6 ist die höchste, 1 die tiefste Note. Noten
+unter 4 stehen für ungenügende Leistungen.
+
+Leistungsbeurteilung
 
 § 6. 1 Bei der Beurteilung der Leistungen ist neben den schriftlichen und praktischen Arbeiten auch die mündliche Leistung angemessen zu berücksichtigen.
 2 Die Lehrperson informiert die Klasse rechtzeitig über die Art der
@@ -57,9 +63,9 @@ Leistungsbeurteilung.
 D. Promotionsentscheide
 Entscheid
 
-§ 7. Der Klassenkonvent entscheidet am Ende der Probezeit über
+§ 7.6 Der Klassenkonvent entscheidet am Ende der Probezeit über
 die definitive Aufnahme und jeweils am Ende des Semesters, letztmals
-am Ende des 5. Semesters, über die Promotion.
+am Ende des 4. Semesters, über die Promotion.
 
 Bedingungen
 
@@ -82,7 +88,8 @@ provisorisch promoviert oder nicht promoviert. Sie werden nicht promoviert, wenn
 
 Letzte Promotionstermine
 
-§ 10. Eine provisorische Promotion kann letztmals Ende des zweiten Schuljahres, eine Nichtpromotion am Ende des 5. Semesters ausgesprochen werden.
+§ 10.7 Eine provisorische Promotion kann letztmals Ende des 3. Semesters, eine Nichtpromotion am Ende des 4. Semesters ausgesprochen
+werden.
 
 Repetition
 
@@ -121,9 +128,13 @@ ABl 2011, 1995). In Kraft seit 22. August 2011.
 ABl 2011, 1995). In Kraft seit 22. August 2011.
 5 Fassung gemäss Beschluss des Bildungsrates vom 12. April 2012 (OS 67, 194;
 ABl 2012, 857). In Kraft seit 20. August 2012.
+6 Fassung gemäss Beschluss des Bildungsrates vom 6. Juli 2020 (OS 75, 389; ABl
+2020-08-07). In Kraft seit 16. Juni 2020.
+7 Fassung gemäss Berichtigung vom 21. Februar 2022 (OS 77, 137). In Kraft seit
+16. Juni 2020.
 2
 
-1. 10. 12 - 78
+1. 4. 22 - 116
 
 3
 
@@ -292,7 +303,7 @@ Theater
 413.251.4
 Fachmittelschulen des Kantons Zürich – Promotionsreglement
 
-1. 10. 12 - 78
+1. 4. 22 - 116
 Integriertes Projekt
 Gesundheit
 
