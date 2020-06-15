@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "173.310"
 title: "Regolamento concernente le funzioni e le classificazioni dei dipendenti dello Stato"
 lang: "it"
-version: "2020-04-24"
-source: "https://www.lexfind.ch/tolv/187542/it"
+version: "2020-06-16"
+source: "https://www.lexfind.ch/tolv/188718/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21126"
 format: "pdf"
 ---
@@ -1313,10 +1313,10 @@ Capo gruppo sostegno pedagogico
 Aggiunto/a al capo sezione II
 Ispettore/trice scolastico/a aggiunto/a
 Coordinatore/trice psicopedagogico/a
+Esperto/a della scuola dell’obbligo
 Assistente delle scuole comunali
 Docente di sostegno pedagogico scuole comunali
 Docente per unità scolastiche differenziate con master
-Logopedista SI SE
 
 FD *
 FD
@@ -1393,14 +1393,15 @@ FD
 11
 10
 10
+10
 9
-8
 8
 8
 
 9
 
 173.310
+Logopedista SI SE
 Psicomotricista SI SE
 Psicopedagogista
 Docente di scuola comunale
@@ -1414,8 +1415,7 @@ Capo sezione II
 Direttore/trice SME
 Aggiunto/a al capo sezione II
 Capo gruppo sostegno pedagogico
-Esperto/a di scuola media
-Consulente didattico/a
+Esperto/a della scuola dell’obbligo
 Vicedirettore/trice SME
 Docente SME
 Docente di sostegno pedagogico SME
@@ -1479,6 +1479,7 @@ Vicedirettore/trice di centro professionale con SSS
 
 8
 8
+8
 6
 6
 6
@@ -1493,7 +1494,6 @@ FD
 11
 11
 11
-10
 10
 9
 8
@@ -3246,6 +3246,6 @@ Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi ed en
 1° gennaio 2018.
 Pubblicato nel BU 2017, 253.
 Successive modifiche: BU 2017, 383 e 402; BU 2018, 4, 5, 6, 206, 220, 265, 409 e 471; BU 2019, 66,
-142, 317, 386, 398 e 441; BU 2020, 16 e 145.
+142, 317, 386, 398 e 441; BU 2020, 16, 145 e 203.
 
 22
