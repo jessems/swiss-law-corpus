@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "852.11a"
 title: "Notverordnung über Massnahmen zur Sicherstellung des Angebots im Bereich der familien- und schulergänzenden Kinderbetreuung (FEB und SEB) und zur Abfederung der wirtschaftlichen Folgen der Massnahmen zur Bekämpfung des Coronavirus (COVID-19)"
 lang: "de"
-version: "2020-03-16"
-source: "https://www.lexfind.ch/tolv/188367/de"
+version: "2020-06-18"
+source: "https://www.lexfind.ch/tolv/252921/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32438"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Angebots im Bereich der familien- und schulergänzenden
 Kinderbetreuung (FEB und SEB) und zur Abfederung der
 wirtschaftlichen Folgen der Massnahmen zur Bekämpfung
 des Coronavirus (COVID-19) (Corona-Notverordnung IIIa)
-Vom 7. April 2020 (Stand 16. März 2020)
-
+Vom 7. April 2020 (Stand 18. Juni 2020)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf Art. 5 Abs. 3 und 4 der Verordnung 2 vom 13. März 20201) über
 Massnahmen zur Bekämpfung des Coronavirus (COVID-19) (COVID-19-Verordnung 2) und § 74 Abs. 3 der Verfassung des Kantons Basel-Landschaft
@@ -50,9 +49,9 @@ Die Bildungs-, Kultur- und Sportdirektion ist für den Vollzug dieser Verordnung
 
 GS 2020.032
 
-2
-
 852.11a
+
+2
 
 § 3
 Begriffe
@@ -76,24 +75,27 @@ die Einrichtung der Kinderbetreuung oder an die Erziehungsberechtigten
 ausrichtet.
 
 2 Sicherstellung des Angebots
-§ 4
-Grundsatz
+§ 4*
+
+…
+
+§ 5*
+
+…
+
+§ 6*
+
+…
+
+3 Finanzielle Massnahmen
+§ 7
+Elternbeiträge
 1
-Für den Vorschulbereich und die Primarstufe stellt der Kanton zusammen mit
-den Gemeinden ein ausreichendes Angebot der familien- und schulergänzenden Kinderbetreuung sicher.
+…*
 2
-Das Betreuungsangebot gewährleistet insbesondere die Betreuung der Kinder von Erziehungsberechtigten, die:
-a.
-im Gesundheitswesen oder in Blaulichtorganisationen arbeiten, unabhängig von ihrem Wohnort inner- oder ausserhalb des Kantons Basel-Landschaft;
-b.
-keine andere Betreuungsmöglichkeit haben;
-c.
-die Betreuung nur durch besonders gefährdete Personen gemäss
-Art. 5 Abs. 3 der Verordnung 2 über Massnahmen zur Bekämpfung des
-Coronavirus (COVID-19) (COVID-19-Verordnung 2) 1) organisieren können;
-
-1) SR 818.101.24
-
+Die Betreuungseinrichtungen sind verpflichtet, Elternbeiträge, die für die Zeit
+ab Inkrafttreten dieser Verordnung von den Erziehungsberechtigten für nicht
+genutzte Betreuungstage bzw. -stunden geleistet worden sind, zurückzuerstatten. Sie berücksichtigen allfällige Gemeindebeiträge der Wohnsitzgemeinde.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2020.032
@@ -102,39 +104,6 @@ GS 2020.032
 
 852.11a
 
-d.
-
-aufgrund einer sozialen Indikation oder einer Kindesschutzmassnahme
-auf das Betreuungsangebot angewiesen sind.
-3
-Ist die Schliessung von Einrichtungen der Kinderbetreuung unvermeidbar,
-sorgen der Kanton und die betroffene Gemeinde für ein geeignetes Ersatzangebot.
-4
-Kann aufgrund der Entwicklung der Corona-Pandemie das Angebot an Kinderbetreuung für die Erziehungsberechtigten gemäss Abs. 2 nicht mehr im freien Markt sichergestellt werden, kann der Kanton mit einzelnen Einrichtungen
-der Kinderbetreuung Leistungsvereinbarungen abschliessen.
-§ 5
-Zugang zu den Einrichtungen der Kinderbetreuung
-1
-Der Zugang ist bei Bedarf zu allen geöffneten Angeboten der Kinderbetreuung des Kantons Basel-Landschaft mit entsprechenden Kapazitäten
-gewährleistet, unabhängig von allfällig entgegenstehenden Bestimmungen in
-den jeweiligen FEB-Reglementen der Gemeinden.
-§ 6
-Angebotsorganisation
-1
-Die Betreuung erfolgt in möglichst kleinen, möglichst konstanten Gruppen.
-2
-Es dürfen keine besonders gefährdeten Personen gemäss Art. 5 Abs. 3 der
-Verordnung 2 über Massnahmen zur Bekämpfung des Coronavirus (COVID19) (COVID-19-Verordnung 2)2) in die Betreuung der Kinder eingebunden werden.
-
-3 Finanzielle Massnahmen
-§ 7
-Elternbeiträge
-1
-Elternbeiträge für Erziehungsberechtigte mit Wohnsitz im Kanton Basel-Landschaft für nicht genutzte Betreuungstage bzw. -stunden sind nicht geschuldet.
-2
-Die Betreuungseinrichtungen sind verpflichtet, Elternbeiträge, die für die Zeit
-ab Inkrafttreten dieser Verordnung von den Erziehungsberechtigten für nicht
-genutzte Betreuungstage bzw. -stunden geleistet worden sind, zurückzuerstatten. Sie berücksichtigen allfällige Gemeindebeiträge der Wohnsitzgemeinde.
 § 8
 Ausfallentschädigungen des Kantons
 1
@@ -142,18 +111,7 @@ Der Kanton finanziert die Einrichtungen der Kinderbetreuung für den Schaden
 aufgrund des Ausfalls der Elternbeiträge zu 80 %, sofern dieser Ausfall direkt
 auf staatliche Massnahmen zur Bekämpfung des Coronavirus (COVID-19) zurückzuführen ist und nicht durch andere Massnahmen kompensiert werden
 kann.
-2) SR 818.101.24
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2020.032
-
-4
-
-852.11a
-
 2
-
 An die Ausfallentschädigung angerechnet werden insbesondere:
 a.
 Leistungen Dritter, namentlich sonstige staatliche Unterstützungsmassnahmen sowie Versicherungsleistungen, die geltend gemacht werden
@@ -195,30 +153,30 @@ b.
 bereits erhaltene Gemeindebeiträge;
 c.
 Angaben zu den möglichen Einsparungen und den Leistungen Dritter.
-3
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2020.032
+
+852.11a
+
+4
+
 Einrichtungen der Kinderbetreuung liefern alle die für die Gesuchsbearbeitung nötigen Angaben und Belege, soweit ihnen das zum Zeitpunkt der Gesuchseinreichung möglich und zumutbar ist.
 4
 Das Amt für Kind, Jugend und Behindertenangebote prüft das Gesuch und
 entscheidet über die Vorauszahlung. Diese beträgt maximal:
 a.
 bei Kindertagesstätten CHF 55.– pro Tag;
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2020.032
-
-5
-
-852.11a
-
 b.
-
 bei schulergänzenden Betreuungsangeboten CHF 35.– pro Tag oder
 CHF 5.– pro Stunde;
 c.
 bei Tagesfamilienorganisationen zur Auszahlung an die betroffenen Tagesfamilien CHF 6.– pro Stunde.
 5
 Es besteht kein Rechtsanspruch auf Vorauszahlung.
+3
+
 § 11
 Verfahren zur definitiven Ausfallentschädigung
 1
@@ -226,7 +184,7 @@ Innerhalb von 2 Monaten nach Beendigung der Massnahme reichen die Betreiber von 
 2
 Dieses enthält sämtliche Angaben und Belege gemäss § 8 Abs. 2.
 3
-Das Amt für Kind, Jugend und Behindertenangebote entscheidet über die de finitive Entschädigung, wenn das Gesuch vollständig ist. Es verrechnet dabei
+Das Amt für Kind, Jugend und Behindertenangebote entscheidet über die definitive Entschädigung, wenn das Gesuch vollständig ist. Es verrechnet dabei
 die geleistete Vorauszahlung mit dem Anspruch aus der definitiven Ausfallentschädigung. Es kann Vorauszahlungen zurückfordern, wenn die Festlegung
 der definitiven Ausfallentschädigung einen geringeren Betrag als die Vorauszahlung ergibt.
 § 12
@@ -243,20 +201,15 @@ Bewilligung und den Tagesfamilienorganisationen die Anerkennung entzogen
 werden.
 
 5 Begleitmassnahmen
-§ 13
-Monitoring
-1
-Das Amt für Kind, Jugend und Behindertenangebote erhebt bei den Einrichtungen der Kinderbetreuung regelmässig die Belegungszahlen, freie Kapazitäten sowie das eingesetzte Personal.
-2
-Das Amt für Kind, Jugend und Behindertenangebote informiert Arbeitgeber
-und Familien über die Angebote, die bereit und in der Lage sind, zusätzliche
-Kinder aufzunehmen.
+§ 13 *
+
+…
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2020.032
 
-6
+5
 
 852.11a
 
@@ -271,10 +224,10 @@ GS 2020.032
 
 852.11a
 
-7
+6
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -293,6 +246,56 @@ Erlass
 Erstfassung
 
 GS 2020.032
+
+09.06.2020
+
+18.06.2020
+
+§4
+
+aufgehoben
+
+GS 2020.053
+
+09.06.2020
+
+18.06.2020
+
+§5
+
+aufgehoben
+
+GS 2020.053
+
+09.06.2020
+
+18.06.2020
+
+§6
+
+aufgehoben
+
+GS 2020.053
+
+09.06.2020
+
+18.06.2020
+
+§ 7 Abs. 1
+
+aufgehoben
+
+GS 2020.053
+
+09.06.2020
+
+18.06.2020
+
+§ 13
+
+aufgehoben
+
+GS 2020.053
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -300,12 +303,12 @@ GS 2020.032
 
 852.11a
 
-8
+7
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -322,6 +325,56 @@ Erlass
 Erstfassung
 
 GS 2020.032
+
+§4
+
+09.06.2020
+
+18.06.2020
+
+aufgehoben
+
+GS 2020.053
+
+§5
+
+09.06.2020
+
+18.06.2020
+
+aufgehoben
+
+GS 2020.053
+
+§6
+
+09.06.2020
+
+18.06.2020
+
+aufgehoben
+
+GS 2020.053
+
+§ 7 Abs. 1
+
+09.06.2020
+
+18.06.2020
+
+aufgehoben
+
+GS 2020.053
+
+§ 13
+
+09.06.2020
+
+18.06.2020
+
+aufgehoben
+
+GS 2020.053
 
 * Änderungstabellen am Schluss des Erlasses
 
