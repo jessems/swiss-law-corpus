@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "852.11a"
 title: "Notverordnung über Massnahmen zur Sicherstellung des Angebots im Bereich der familien- und schulergänzenden Kinderbetreuung (FEB und SEB) und zur Abfederung der wirtschaftlichen Folgen der Massnahmen zur Bekämpfung des Coronavirus (COVID-19)"
 lang: "de"
-version: "2020-03-16"
-source: "https://bl.clex.ch/api/de/texts_of_law/852.11a/versions/2658/show_as_json"
+version: "2020-06-18"
+source: "https://bl.clex.ch/api/de/texts_of_law/852.11a/versions/2678/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32438"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Notverordnung über Massnahmen zur Sicherstellung des Angebots im Bereich der fa
 
 (Corona-Notverordnung IIIa)
 
-Vom 07.04.2020 (Stand 16.03.2020)
+Vom 07.04.2020 (Stand 18.06.2020)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -48,36 +48,17 @@ beschliesst:[^3]
 
 # 2 Sicherstellung des Angebots
 
-###### § 4 Grundsatz
+###### § 4 \* …
 
-<sup>1</sup> Für den Vorschulbereich und die Primarstufe stellt der Kanton zusammen mit den Gemeinden ein ausreichendes Angebot der familien- und schulergänzenden Kinderbetreuung sicher.
+###### § 5 \* …
 
-<sup>2</sup> Das Betreuungsangebot gewährleistet insbesondere die Betreuung der Kinder von Erziehungsberechtigten, die:
-
-- a. im Gesundheitswesen oder in Blaulichtorganisationen arbeiten, unabhängig von ihrem Wohnort inner- oder ausserhalb des Kantons Basel-Landschaft;
-- b. keine andere Betreuungsmöglichkeit haben;
-- c. die Betreuung nur durch besonders gefährdete Personen gemäss Art. 5 Abs. 3 der Verordnung 2 über Massnahmen zur Bekämpfung des Coronavirus (COVID-19) (COVID-19-Verordnung 2)[^4] organisieren können;
-- d. aufgrund einer sozialen Indikation oder einer Kindesschutzmassnahme auf das Betreuungsangebot angewiesen sind.
-
-<sup>3</sup> Ist die Schliessung von Einrichtungen der Kinderbetreuung unvermeidbar, sorgen der Kanton und die betroffene Gemeinde für ein geeignetes Ersatzangebot.
-
-<sup>4</sup> Kann aufgrund der Entwicklung der Corona-Pandemie das Angebot an Kinderbetreuung für die Erziehungsberechtigten gemäss Abs. 2 nicht mehr im freien Markt sichergestellt werden, kann der Kanton mit einzelnen Einrichtungen der Kinderbetreuung Leistungsvereinbarungen abschliessen.
-
-###### § 5 Zugang zu den Einrichtungen der Kinderbetreuung
-
-<sup>1</sup> Der Zugang ist bei Bedarf zu allen geöffneten Angeboten der Kinderbetreuung des Kantons Basel-Landschaft mit entsprechenden Kapazitäten gewährleistet, unabhängig von allfällig entgegenstehenden Bestimmungen in den jeweiligen FEB-Reglementen der Gemeinden.
-
-###### § 6 Angebotsorganisation
-
-<sup>1</sup> Die Betreuung erfolgt in möglichst kleinen, möglichst konstanten Gruppen.
-
-<sup>2</sup> Es dürfen keine besonders gefährdeten Personen gemäss Art. 5 Abs. 3 der Verordnung 2 über Massnahmen zur Bekämpfung des Coronavirus (COVID-19) (COVID-19-Verordnung 2)[^5] in die Betreuung der Kinder eingebunden werden.
+###### § 6 \* …
 
 # 3 Finanzielle Massnahmen
 
 ###### § 7 Elternbeiträge
 
-<sup>1</sup> Elternbeiträge für Erziehungsberechtigte mit Wohnsitz im Kanton Basel-Landschaft für nicht genutzte Betreuungstage bzw. -stunden sind nicht geschuldet.
+<sup>1</sup> … \*
 
 <sup>2</sup> Die Betreuungseinrichtungen sind verpflichtet, Elternbeiträge, die für die Zeit ab Inkrafttreten dieser Verordnung von den Erziehungsberechtigten für nicht genutzte Betreuungstage bzw. -stunden geleistet worden sind, zurückzuerstatten. Sie berücksichtigen allfällige Gemeindebeiträge der Wohnsitzgemeinde.
 
@@ -141,11 +122,7 @@ beschliesst:[^3]
 
 # 5 Begleitmassnahmen
 
-###### § 13 Monitoring
-
-<sup>1</sup> Das Amt für Kind, Jugend und Behindertenangebote erhebt bei den Einrichtungen der Kinderbetreuung regelmässig die Belegungszahlen, freie Kapazitäten sowie das eingesetzte Personal.
-
-<sup>2</sup> Das Amt für Kind, Jugend und Behindertenangebote informiert Arbeitgeber und Familien über die Angebote, die bereit und in der Lage sind, zusätzliche Kinder aufzunehmen.
+###### § 13 \* …
 
 ###### § 14 Datenweitergabe
 
@@ -155,22 +132,30 @@ GS 2020.032
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/7289)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/7290)
 
 # Änderungstabelle - Nach Beschlussdatum
 
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 07.04.2020 | 16.03.2020 | Erlass | Erstfassung | GS 2020.032 |
+| 09.06.2020 | 18.06.2020 | § 4 | aufgehoben | GS 2020.053 |
+| 09.06.2020 | 18.06.2020 | § 5 | aufgehoben | GS 2020.053 |
+| 09.06.2020 | 18.06.2020 | § 6 | aufgehoben | GS 2020.053 |
+| 09.06.2020 | 18.06.2020 | § 7 Abs. 1 | aufgehoben | GS 2020.053 |
+| 09.06.2020 | 18.06.2020 | § 13 | aufgehoben | GS 2020.053 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 07.04.2020 | 16.03.2020 | Erstfassung | GS 2020.032 |
+| § 4 | 09.06.2020 | 18.06.2020 | aufgehoben | GS 2020.053 |
+| § 5 | 09.06.2020 | 18.06.2020 | aufgehoben | GS 2020.053 |
+| § 6 | 09.06.2020 | 18.06.2020 | aufgehoben | GS 2020.053 |
+| § 7 Abs. 1 | 09.06.2020 | 18.06.2020 | aufgehoben | GS 2020.053 |
+| § 13 | 09.06.2020 | 18.06.2020 | aufgehoben | GS 2020.053 |
 
 [^1]: SR 818.101.24
 [^2]: SGS 100
 [^3]: Vom Landrat genehmigt am 14. Mai 2020.
-[^4]: SR 818.101.24
-[^5]: SR 818.101.24
