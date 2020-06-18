@@ -4,8 +4,8 @@ sr: "0.740.726"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/53"
 title: "Decisione n. 2/2019 del Comitato dei trasporti terrestri Comunità/Svizzera del 13 dicembre 2019 relativa alle misure transitorie per la salvaguardia della fluidità del traffico ferroviario tra la Svizzera e l'Unione europea"
 lang: "it"
-version: "2019-12-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/53/20191213/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-53-20191213-it-pdf-a.pdf"
+version: "2020-06-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/53/20200619/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-53-20200619-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ la Svizzera e l’Unione europea
 Adottata il 13 dicembre 2019
 Entrata in vigore per la Svizzera il 13 dicembre 2019
 
-(Stato 13 dicembre 2019)
+(Stato 19 giugno 2020)
 
 Testo originale
 Il Comitato,
@@ -204,11 +204,8 @@ una decisione della Svizzera volta a verificare il rispetto delle norme nazional
 
 Ai fini del primo comma, la Svizzera riconosce le autorizzazioni UE del veicolo
 rilasciate dall’ERA in conformità agli articoli 21 e 24 della direttiva (UE) 2016/797.
-La verifica del rispetto delle norme nazionali da parte della Svizzera è effettuata
-entro i termini fissati all’articolo 34 del regolamento (UE) 2018/5459.
-8
 
-9
+8
 
 4
 
@@ -217,14 +214,14 @@ stabilisce le modalità pratiche per il rilascio dei certificati di sicurezza un
 ferroviarie a norma della direttiva (UE) 2016/798 del Parlamento europeo e del Consiglio
 e che abroga il regolamento (CE) n. 653/2007 della Commissione (GU L 129 del
 25.5.2018, pag. 49).
-Regolamento di esecuzione (UE) 2018/545 della Commissione, del 4 aprile 2018,
-che stabilisce modalità pratiche per la procedura di autorizzazione dei veicoli ferroviari
 
 Misure transitorie per la salvaguardia della fluidità del traffico ferroviario
 tra la Svizzera e l’UE. Dec. n. 2/2019
 
 0.740.726
 
+La verifica del rispetto delle norme nazionali da parte della Svizzera è effettuata
+entro i termini fissati all’articolo 34 del regolamento (UE) 2018/5459.
 2. Ai fini del rilascio di un’autorizzazione UE del veicolo per l’utilizzo di un veicolo sulla rete ferroviaria dell’Unione europea, l’ERA tiene conto, come prova, della
 valutazione effettuata dalla Svizzera, ai fini del rilascio di un’autorizzazione del
 veicolo per la rete ferroviaria svizzera, delle prescrizioni della legislazione svizzera
@@ -267,7 +264,10 @@ Gli organismi notificati svizzeri possono svolgere le loro attività alle condiz
 stabilite dalla direttiva (UE) 2016/797 e finché soddisfano le prescrizioni della direttiva (UE) 2016/797.
 La Commissione europea provvede alla pubblicazione dell’elenco degli organismi
 notificati svizzeri.
+9
 
+Regolamento di esecuzione (UE) 2018/545 della Commissione, del 4 aprile 2018,
+che stabilisce modalità pratiche per la procedura di autorizzazione dei veicoli ferroviari
 e la procedura di autorizzazione dei tipi di veicoli ferroviari a norma della direttiva (UE)
 2016/797 del Parlamento europeo e del Consiglio (GU L 90 del 6.4.2018, pag. 66).
 
@@ -298,25 +298,32 @@ entrata in vigore della presente decisione.
 2. L’articolo 2, paragrafo 1, e l’articolo 3, paragrafo 1, della decisione n. 1/2013 del
 Comitato misto continuano ad applicarsi fino al 16 giugno 2020 per quanto riguarda
 gli Stati membri che hanno informato l’ERA e la Commissione europea in conformità all’articolo 57, paragrafo 2, della direttiva (UE) 2016/797 o all’articolo 33, paragrafo 2, della direttiva (UE) 2016/798.
+2a. L’articolo 2, paragrafo 1, e/o l’articolo 3, paragrafo 1, della decisione n. 1/2013
+del Comitato misto continuano ad applicarsi fino al 31 ottobre 2020 per quanto
+riguarda gli Stati membri che hanno informato l’ERA e la Commissione europea in
+conformità all’articolo 57, paragrafo 2a, della direttiva (UE) 2016/797 o all’articolo
+33, paragrafo 2a, della direttiva (UE) 2016/798.11
 3. Le dichiarazioni «CE» di conformità o di idoneità all’impiego, i certificati «CE»
 di verifica e le dichiarazioni «CE» di verifica riconosciuti conformemente alla decisione n. 1/2013 del Comitato misto continuano a essere riconosciuti alle condizioni
 alle quali sono stati rilasciati.
 4. I certificati di sicurezza e le autorizzazioni di messa in servizio dei sottosistemi,
 dei veicoli e per tipo di veicolo riconosciuti conformemente alla decisione n. 1/2013
-del Comitato misto continuano a essere riconosciuti alle condizioni alle quali sono
-stati rilasciati.
-
 10
+11
 
 6
 
 [RU 2014 225]
+Introdotto dall’art. 1 della Dec. del Comitato dei trasporti terrestri Comunità/Svizzera del
+19 giu. 2020, in vigore per la Svizzera dal 19 giu. 2020 (RU 2020 2899).
 
 Misure transitorie per la salvaguardia della fluidità del traffico ferroviario
 tra la Svizzera e l’UE. Dec. n. 2/2019
 
 0.740.726
 
+del Comitato misto continuano a essere riconosciuti alle condizioni alle quali sono
+stati rilasciati.
 Art. 8
 La presente decisione entra in vigore il giorno dell’adozione.
 Gli articoli 2, 3, 4 e 5 si applicano fino al 31 dicembre 2020.
@@ -341,9 +348,9 @@ Peter Füglistaler
 Ordinamento generale e trasporto combinato
 
 Allegato 1
-…11
+...12
 
-11
+12
 
 8
 
