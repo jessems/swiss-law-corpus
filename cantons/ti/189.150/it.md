@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "189.150"
 title: "Decreto esecutivo concernente il funzionamento delle Autorità comunali, consortili e patriziali in tempo di emergenza epidemiologica da COVID-19"
 lang: "it"
-version: "2020-05-08"
-source: "https://www.lexfind.ch/tolv/188215/it"
+version: "2020-06-19"
+source: "https://www.lexfind.ch/tolv/188772/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32353"
 format: "pdf"
 ---
@@ -39,35 +39,35 @@ febbraio 2007;
 in parziale deroga ai disposti della legge organica comunale del 10 marzo 1987 (LOC),
 decreta:
 
-1Le sedute delle sessioni ordinare e straordinarie dei Legislativi comunali sono sospese
+1Se il Legislativo comunale è impossibilitato a deliberare per ragioni legate all’epidemia,
 Art. 11
-fino al 24 maggio 2020 compreso. Nel caso di assoluta urgenza su oggetti di competenza del
-Legislativo, i Municipi dispongono le misure e gli interventi necessari; essi sottopongono a posteriori
-gli oggetti all’organo legislativo per ratifica a conclusione dello stato di necessità.
+nei casi di assoluta urgenza, il Municipio può disporre le misure e gli interventi necessari; esso
+sottopone il più presto possibile gli oggetti al Legislativo per ratifica a posteriori.2
 2Per i lavori delle Commissioni del Legislativo è applicabile analogamente l’articolo 2.
 3Sono riservate puntuali decisioni e direttive delle competenti istanze in base a disposizioni e norme
 superiori al momento applicabili.
 
-Art. 1a2 Il termine di trenta giorni degli articoli 15 e 46 LOC per la tenuta delle sedute costitutive
+Art. 1a3 Il termine di trenta giorni degli articoli 15 e 46 LOC per la tenuta delle sedute costitutive
 dei Legislativi nei Comuni in cui sono avvenute elezioni tacite per il periodo 2020-2024 è prorogato
 fino all’8 giugno 2020.
-Art. 1b3 Il termine del 31 maggio fissato dall’articolo 177 capoverso 2 LOC per stabilire il
+Art. 1b4 Il termine del 31 maggio fissato dall’articolo 177 capoverso 2 LOC per stabilire il
 moltiplicatore d’imposta è posticipato per il moltiplicatore 2020 fino al 30 giugno.
-Art. 1c4 1Il termine di novanta giorni per sottoporre un’iniziativa popolare ai sensi dell’articolo 76
+Art. 1c5 1Il termine di novanta giorni per sottoporre un’iniziativa popolare ai sensi dell’articolo 76
 capoverso 2 LOC è sospeso dal 21 marzo 2020 al 31 maggio 2020.
 2Il termine di quarantacinque giorni di deposito della domanda di referendum ai sensi dell’articolo
 75 capoverso 3 LOC è sospeso dal 21 marzo 2020 al 31 maggio 2020, se la notifica della raccolta
 delle firme è depositata alla cancelleria comunale entro il 27 aprile 2020.
 3Gli articoli 3 e 4 dell’ordinanza concernente la sospensione dei termini per le domande di
 referendum e le iniziative popolari federali del 20 marzo 2020 sono applicabili per analogia.
-Art. 1d5 Se deciso a maggioranza qualificata, nelle sedute costitutive dei Legislativi dei Comuni
+Art. 1d6 Se deciso a maggioranza qualificata, nelle sedute costitutive dei Legislativi dei Comuni
 con elezioni tacite per il periodo 2020-2024 si può pure deliberare su oggetti già preavvisati dalle
 Commissioni della passata legislatura. È riservato l’ossequio delle norme della LOC.
 Art. modificato dal DE 17.4.2020; in vigore dal 17.4.2020 - BU 2020, 141.
-Art. introdotto dal DE 17.4.2020; in vigore dal 17.4.2020 - BU 2020, 141.
+Cpv. modificato dal DE 17.6.2020; in vigore dal 19.6.2020 - BU 2020, 211.
 3 Art. introdotto dal DE 17.4.2020; in vigore dal 17.4.2020 - BU 2020, 141.
 4 Art. introdotto dal DE 17.4.2020; in vigore dal 17.4.2020 - BU 2020, 141.
-5 Art. introdotto dal DE 6.5.2020; in vigore dal 8.5.2020 - BU 2020, 161.
+5 Art. introdotto dal DE 17.4.2020; in vigore dal 17.4.2020 - BU 2020, 141.
+6 Art. introdotto dal DE 6.5.2020; in vigore dal 8.5.2020 - BU 2020, 161.
 1
 2
 
@@ -75,14 +75,14 @@ Art. introdotto dal DE 17.4.2020; in vigore dal 17.4.2020 - BU 2020, 141.
 
 189.150
 
-Art. 1e6 1Per garantire il rispetto delle disposizioni superiori di sicurezza, le sedute dei Legislativi
+Art. 1e7 1Per garantire il rispetto delle disposizioni superiori di sicurezza, le sedute dei Legislativi
 possono essere tenute in un luogo diverso da quello stabilito nel regolamento comunale ai sensi
 degli articoli 22 e 52 LOC.
 2Se per le disposizioni del capoverso 1 deve essere esclusa la presenza del pubblico giusta gli
 articoli 26 e 55 LOC, la pubblicità delle sedute può essere garantita tramite la pubblicazione sul sito
 internet di registrazioni audio o video durante il periodo di ricorso e di referendum, oppure tramite
 streaming audio o video in diretta.
-Art. 27
+Art. 28
 Nell’impossibilità della tenuta di una seduta alla presenza dei suoi membri, il Municipio
 può indire sedute a distanza. Sono da salvaguardare le modalità decisionali e di verbalizzazione
 previste dalla LOC. Va inoltre garantita la riservatezza, la sicurezza e l’integrità dei dati.
@@ -99,26 +99,28 @@ servizi essenziali alla popolazione per motivi legati all’epidemia.
 Art. 5
 Sono riservati i provvedimenti di vigilanza secondo gli articoli 194 e seguenti LOC in caso
 di abusi nell’applicazione del presente decreto.
-Art. 6
+Art. 69
 Le disposizioni del presente decreto sono analogamente applicabili ai Consorzi di
-Comuni secondo la legge sul consorziamento dei Comuni del 22 febbraio 2010 e ai Patriziati in base
-alla legge organica patriziale del 28 aprile 1992, in quanto necessarie all’erogazione di loro servizi
-e decisioni essenziali.
+Comuni secondo la legge sul consorziamento dei Comuni del 22 febbraio 2010 e ai Patriziati
+secondo la legge organica patriziale del 28 aprile 1992.
 Art. 7
-Restano riservate le disposizioni del decreto esecutivo concernente l’operato
-procedurale delle Autorità amministrative cantonali e comunali e delle Autorità giudiziarie in tempo
-di emergenza epidemiologica da COVID-19 del 20 marzo 2020.
-Art.88
+
+…10
+
+Art. 811
 Il presente decreto esecutivo è pubblicato sul sito del Cantone (pubblicazione
-straordinaria ex art. 9 LPU), entra in vigore immediatamente9 e ha effetto fino al 30 giugno 2020.
+straordinaria ex art. 9 LPU), entra in vigore immediatamente12 e ha effetto fino al 31 dicembre 2020.
 Pubblicato straordinariamente nel sito internet del Cantone il 20 marzo 2020 e ordinariamente nel
 BU 2020, 85.
 
 Art. introdotto dal DE 6.5.2020; in vigore dal 8.5.2020 - BU 2020, 161.
 Art. modificato dal DE 6.5.2020; in vigore dal 8.5.2020 - BU 2020, 161.
-8 Art. modificato dal DE 17.4.2020; in vigore dal 17.4.2020 - BU 2020, 141.
-9 Entrata in vigore: 20 marzo 2020 - BU 2020, 85.
-6
+9 Art. modificato dal DE 17.6.2020; in vigore dal 19.6.2020 - BU 2020, 211.
+10 Art. abrogato dal DE 17.6.2020; in vigore dal 19.6.2020 - BU 2020, 211.
+11 Art. modificato dal DE 17.6.2020; in vigore dal 19.6.2020 - BU 2020, 211; precedente modifica: BU
+2020, 141.
+12 Entrata in vigore: 20 marzo 2020 - BU 2020, 85.
 7
+8
 
 2
