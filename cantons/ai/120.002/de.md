@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "120.002"
 title: "Standeskommissionsbeschluss über ausserordentliche Urnenabstimmungen"
 lang: "de"
-version: "2020-06-12"
-source: "https://www.lexfind.ch/tolv/188657/de"
+version: "2020-06-19"
+source: "https://www.lexfind.ch/tolv/188763/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32653"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Appenzell Innerrhoden
 Standeskommissionsbeschluss über
 ausserordentliche Urnenabstimmungen
 (StKB Urnenabstimmungen)
-vom 9. Juni 2020 (Stand 12. Juni 2020)
+vom 9. Juni 2020 (Stand 19. Juni 2020)
 Die Standeskommission des Kantons Appenzell I.Rh.,
 gestützt auf Art. 30 Abs. 5 der Kantonsverfassung vom 24. Wintermonat
 1872 und Art. 2 Abs. 1 der Verordnung über die Urnenabstimmungen vom
@@ -163,6 +163,9 @@ Wird kein gültiger Gegenvorschlag eingereicht, gelten die Bisherigen als
 wiedergewählt.
 2
 
+Ist eine Person gemäss Verfassung, Gesetz, Verordnung oder Bezirksreglement für ein bestimmtes Amt vorgeschlagen, will sie das Amt übernehmen und wird kein Gegenvorschlag eingereicht, gilt sie als im Amt gewählt. *
+2a
+
 3
 
 Für das Einreichen von Gegenvorschlägen gilt:
@@ -241,24 +244,29 @@ Bei Ersatzwahlen enthalten die Wahlzettel für jedes neu zu besetzende
 Amt eine leere Linie, auf welcher der Name einer Person geschrieben werden darf.
 2
 
+Bei Rücktritten von dem Amtszwang unterstehenden Personen wird ohne
+förmliche Amtsentlassung eine Ersatzwahl durchgeführt. Die Stimmabgabe
+an eine andere Person wird als Zustimmung zur Amtsentlassung gewertet.
+Der Wahlzettel wird in diesen Fällen mit einem entsprechenden Hinweis versehen. *
+2a
+
+4
+
+Kanton Appenzell Innerrhoden
+
+120.002
+
 Bei Amtsträgerinnen und -trägern mit Gegenvorschlägen enthält der Wahlzettel den Namen der oder des Bisherigen und die Namen aller für dieses
 Amt gemachten Gegenvorschläge. Im Übrigen gilt:
 3
 
 a)
 b)
-
-4
+c)
 
 Andere als die aufgedruckten Personen sind nicht wählbar.
 Der Name der Person, die nicht gewählt werden will, ist deutlich
 durchzustreichen.
-
-Kanton Appenzell Innerrhoden
-c)
-
-120.002
-
 Sind für das zu besetzende Amt mehr als eine Person nicht gestrichen oder alle Personen gestrichen, wird die Stimme nicht gezählt.
 
 Art. 13
@@ -305,16 +313,18 @@ Als Tag des Amtsantritts gilt der Tag nach dem Urnengang, in dem man
 gewählt wurde.
 1
 
+5
+
+120.002
+
+Kanton Appenzell Innerrhoden
+
 Im Falle einer Bestätigungswahl ohne Gegenvorschlag gilt das Amt mit
 dem Tag der Publikation im Amtsblatt als erneuert.
 2
 
-5
-
-120.002
 Art. 16
 
-Kanton Appenzell Innerrhoden
 Ergänzendes Recht
 
 Soweit dieser Beschluss keine Regelung enthält, gilt für die Vorbereitung
@@ -351,6 +361,26 @@ Erstfassung
 
 2020-14
 
+18.06.2020
+
+19.06.2020
+
+Art. 9 Abs. 2a
+
+eingefügt
+
+2020-15
+
+18.06.2020
+
+19.06.2020
+
+Art. 12 Abs. 2a
+
+eingefügt
+
+2020-15
+
 7
 
 120.002
@@ -377,5 +407,25 @@ Erlass
 Erstfassung
 
 2020-14
+
+Art. 9 Abs. 2a
+
+18.06.2020
+
+19.06.2020
+
+eingefügt
+
+2020-15
+
+Art. 12 Abs. 2a
+
+18.06.2020
+
+19.06.2020
+
+eingefügt
+
+2020-15
 
 8
