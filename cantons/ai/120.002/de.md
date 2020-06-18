@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "120.002"
 title: "Standeskommissionsbeschluss über ausserordentliche Urnenabstimmungen"
 lang: "de"
-version: "2020-06-12"
-source: "https://ai.clex.ch/api/de/texts_of_law/120.002/versions/1825/show_as_json"
+version: "2020-06-19"
+source: "https://ai.clex.ch/api/de/texts_of_law/120.002/versions/1828/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32653"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Standeskommissionsbeschluss über ausserordentliche Urnenabstimmungen
 
 (StKB Urnenabstimmungen)
 
-vom 09.06.2020 (Stand 12.06.2020)
+vom 09.06.2020 (Stand 19.06.2020)
 
 Die Standeskommission des Kantons Appenzell I.Rh.,
 
@@ -87,6 +87,8 @@ beschliesst:
 
 <sup>2</sup> Wird kein gültiger Gegenvorschlag eingereicht, gelten die Bisherigen als wiedergewählt.
 
+<sup>2a</sup> Ist eine Person gemäss Verfassung, Gesetz, Verordnung oder Bezirksreglement für ein bestimmtes Amt vorgeschlagen, will sie das Amt übernehmen und wird kein Gegenvorschlag eingereicht, gilt sie als im Amt gewählt. \*
+
 <sup>3</sup> Für das Einreichen von Gegenvorschlägen gilt:
 
 - a) Für Gegenvorschläge ist das amtliche Formular zu verwenden. Die Ratskanzlei stellt das amtliche Formular auf dem Internet zur Verfügung und stellt es auf Verlangen zu.
@@ -120,6 +122,8 @@ beschliesst:
 <sup>1</sup> Für jede Behörde wird im Regelfall ein Wahlzettel erstellt, wobei die Zettel zusammengehängt werden können. Als Behörde im Sinne dieser Bestimmung gelten auch die Revisorinnen und Revisoren eines Bezirks sowie die Delegationen eines Bezirks zur Besetzung des Grossen Rates, des Bezirksgerichts und des Vermittleramts.
 
 <sup>2</sup> Bei Ersatzwahlen enthalten die Wahlzettel für jedes neu zu besetzende Amt eine leere Linie, auf welcher der Name einer Person geschrieben werden darf.
+
+<sup>2a</sup> Bei Rücktritten von dem Amtszwang unterstehenden Personen wird ohne förmliche Amtsentlassung eine Ersatzwahl durchgeführt. Die Stimmabgabe an eine andere Person wird als Zustimmung zur Amtsentlassung gewertet. Der Wahlzettel wird in diesen Fällen mit einem entsprechenden Hinweis versehen. \*
 
 <sup>3</sup> Bei Amtsträgerinnen und -trägern mit Gegenvorschlägen enthält der Wahlzettel den Namen der oder des Bisherigen und die Namen aller für dieses Amt gemachten Gegenvorschläge. Im Übrigen gilt:
 
@@ -160,9 +164,13 @@ cGS 2020-14
 | Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
 |---|---|---|---|---|
 | 09.06.2020 | 12.06.2020 | Erlass | Erstfassung | 2020-14 |
+| 18.06.2020 | 19.06.2020 | Art. 9 Abs. 2a | eingefügt | 2020-15 |
+| 18.06.2020 | 19.06.2020 | Art. 12 Abs. 2a | eingefügt | 2020-15 |
 
 # Änderungstabelle – Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
 |---|---|---|---|---|
 | Erlass | 09.06.2020 | 12.06.2020 | Erstfassung | 2020-14 |
+| Art. 9 Abs. 2a | 18.06.2020 | 19.06.2020 | eingefügt | 2020-15 |
+| Art. 12 Abs. 2a | 18.06.2020 | 19.06.2020 | eingefügt | 2020-15 |
