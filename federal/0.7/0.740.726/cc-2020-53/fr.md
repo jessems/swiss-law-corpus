@@ -4,8 +4,8 @@ sr: "0.740.726"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/53"
 title: "Décision n<sup>o</sup> 2/2019 du Comité des transports terrestres Communauté/Suisse du 13 décembre 2019 sur les mesures transitoires pour maintenir une circulation ferroviaire fluide entre la Suisse et l'Union européenne"
 lang: "fr"
-version: "2019-12-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/53/20191213/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-53-20191213-fr-pdf-a.pdf"
+version: "2020-06-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/53/20200619/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-53-20200619-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ entre la Suisse et l’Union européenne
 Adoptée le 13 décembre 2019
 Entrée en vigueur pour la Suisse le 13 décembre 2019
 
-(Etat le 13 décembre 2019)
+(Etat le 19 juin 2020)
 
 Texte original
 Le Comité,
@@ -306,27 +306,34 @@ en vigueur de la présente décision.
 2. L’art. 2, par. 1 et l’art. 3, par. 1, de la décision no1/2013 du Comité mixte continuent de s’appliquer jusqu’au 16 juin 2020 en ce qui concerne les États membres qui
 ont notifié l’Agence et la Commission en vertu de l’art. 57, par. 2, de la directive
 (UE) 2016/797 ou de l’art. 33, par. 2, de la directive (UE) 2016/798.
+2bis. L’art. 2, par. 1, et/ou l’art. 3, par. 1, de la décision no 1/2013 du Comité mixte
+continuent de s’appliquer jusqu’au 31 octobre 2020 en ce qui concerne les États
+membres qui ont notifié l’Agence et la Commission en vertu de l’art. 57, par. 2bis,
+de la directive (UE) 2016/797 ou de l’art. 33, par. 2bis, de la directive (UE)
+2016/798.11
 3. Les déclarations «CE» de conformité ou d’aptitude à l’emploi, les certificats
 «CE» de vérification et les déclarations «CE» de vérification reconnus conformément à la décision no 1/2013 du Comité mixte restent reconnus conformément aux
 conditions dans lesquelles ils ont été délivrés.
 4. Les certificats de sécurité et les autorisations de mise en service des sous-systèmes, des véhicules et par type de véhicule reconnus conformément à la décision
 no 1/2013 du Comité mixte restent reconnus conformément aux conditions dans
 lesquelles ils ont été délivrés.
-Art. 8
-La présente décision entre en vigueur le jour de son adoption.
-Les art. 2, 3, 4 et 5 s’appliquent jusqu’au 31 décembre 2020.
-
 10
+11
 
 6
 
 [RO 2014 225]
+Introduit par la D du Comité des transports terrestres Communauté/Suisse du
+19 juin 2020, en vigueur pour la Suisse depuis le 19 juin 2020 (RO 2020 2899).
 
 Mesures transitoires pour maintenir une circulation ferroviaire fluide.
 Décision no 2/2019
 
 0.740.726
 
+Art. 8
+La présente décision entre en vigueur le jour de son adoption.
+Les art. 2, 3, 4 et 5 s’appliquent jusqu’au 31 décembre 2020.
 Fait à Bruxelles, le 13 décembre 2019.
 
 Pour
@@ -348,9 +355,9 @@ Peter Füglistaler
 Réglementation générale et trafic combiné
 
 Annexe 1
-…11
+…12
 
-11
+12
 
 8
 
