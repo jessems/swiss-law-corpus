@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "818.00.180320.1"
 title: "ARRÊTÉ d'application de l'ordonnance fédérale 2 sur les mesures destinées à lutter contre le coronavirus (COVID-19) et sur les mesures de protection de la population et de soutien aux entreprises face à la propagation du coronavirus (COVID-19)"
 lang: "fr"
-version: "2020-06-06"
-source: "https://www.lexfind.ch/tolv/188551/fr"
+version: "2020-06-19"
+source: "https://www.lexfind.ch/tolv/188765/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32331"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 06.06.2020 jusqu'au 18.06.2020 (Actuelle)
-Document généré le : 06.06.2020
+Entrée en vigueur dès le 19.06.2020 (Actuelle)
+Document généré le : 19.06.2020
 
 ARRÊTÉ
 818.00.180320.1
@@ -36,9 +36,10 @@ Conseil fédéral sur les mesures destinées à lutter contre le coronavirus (CO
 l'ordonnance 2 COVID-19), ainsi que les dispositions complémentaires du Conseil d'Etat.
 
 Art. 2
-1 L'état de nécessité est prononcé pour l'ensemble du territoire cantonal et le plan ORCA est mis en
 
-œuvre.
+5
+
+1 ...
 
 Art. 3
 
@@ -47,11 +48,11 @@ Art. 3
 1 ...
 2 ...
 
-1
 5
+1
 
-Modifié par le arrêté du 01.04.2020 entré en vigueur le 02.04.2020
 Modifié par le arrêté du 27.05.2020 entré en vigueur le 06.06.2020
+Modifié par le arrêté du 01.04.2020 entré en vigueur le 02.04.2020
 
 1
 
@@ -207,10 +208,10 @@ Modifié par le arrêté du 03.06.2020 entré en vigueur le 06.06.2020
 3
 
 Art. 12
-1 La protection civile est mise sur pied dans son ensemble. Seuls les membres appartenant au système
 
-de santé du canton peuvent être dispensés. Le chef de l'EMCC peut prévoir d'autres catégories de
-dispenses.
+5
+
+1 ...
 
 Art. 13
 
@@ -236,13 +237,16 @@ Art. 14
 l'évolution de la situation sanitaire et des mesures qu'il prend.
 
 Art. 15
+
+5
+
 1 Les autorités de police cantonales et communales effectuent les contrôles requis pour assurer la
 
-bonne exécution de l'ordonnance 2 COVID-19 et du présent arrêté, sous la coordination de l'EMCC.
+bonne exécution de l'ordonnance 2 COVID-19 et du présent arrêté.
 
 2 Les Municipalités et les Préfets collaborent à la bonne exécution de l'ordonnance 2 COVID-19 et du
 
-présent arrêté sous la coordination de l'EMCC.
+présent arrêté.
 
 Art. 16
 
@@ -259,13 +263,13 @@ Art. 17
 
 entreprises face à la propagation du coronavirus COVID-19 est abrogé.
 
+5
 3
 1
-5
 
+Modifié par le arrêté du 27.05.2020 entré en vigueur le 06.06.2020
 Modifié par le arrêté du 29.04.2020 entré en vigueur le 28.04.2020
 Modifié par le arrêté du 01.04.2020 entré en vigueur le 02.04.2020
-Modifié par le arrêté du 27.05.2020 entré en vigueur le 06.06.2020
 
 4
 
