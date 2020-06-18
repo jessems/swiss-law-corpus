@@ -4,8 +4,8 @@ sr: "0.740.726"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/53"
 title: "Beschluss Nr. 2/2019 vom 13. Dezember 2019 des Gemischten Landverkehrsausschusses Gemeinschaft/Schweiz zu den Übergangsmassnahmen zur Aufrechterhaltung eines reibungslosen Eisenbahnverkehrs zwischen der Schweiz und der Europäischen Union"
 lang: "de"
-version: "2019-12-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/53/20191213/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-53-20191213-de-pdf-a.pdf"
+version: "2020-06-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/53/20200619/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-53-20200619-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Eisenbahnverkehrs zwischen der Schweiz und der Europäischen Union
 Angenommen am 13. Dezember 2019
 In Kraft getreten für die Schweiz am 13. Dezember 2019
 
-(Stand am 13. Dezember 2019)
+(Stand am 19. Juni 2020)
 
 Originaltext
 Der Ausschuss,
@@ -284,12 +284,6 @@ zentrale Anlaufstelle gestellt.
 3. Die Schweiz registriert eine Kopie der Entscheidung, die Einhaltung der nationalen Vorschriften zu überprüfen, bei der zentralen Anlaufstelle.
 4. Die Schweiz hat für die Zwecke dieses Beschlusses Zugang zu der zentralen
 Anlaufstelle.
-Art. 6
-1. Die nationalen schweizerischen Vorschriften können die Anforderungen der
-Europäischen Union ergänzen oder davon abweichen, soweit diese Vorschriften die
-technischen Parameter der Teilsysteme, die betrieblichen Aspekte und das Personal
-betreffen, das die in Anhang 1 des Abkommens aufgeführten Sicherheitsaufgaben
-wahrnimmt.
 
 6
 
@@ -298,6 +292,12 @@ reibungslosen Eisenbahnverkehrs. Beschluss Nr. 2/2019
 
 0.740.726
 
+Art. 6
+1. Die nationalen schweizerischen Vorschriften können die Anforderungen der
+Europäischen Union ergänzen oder davon abweichen, soweit diese Vorschriften die
+technischen Parameter der Teilsysteme, die betrieblichen Aspekte und das Personal
+betreffen, das die in Anhang 1 des Abkommens aufgeführten Sicherheitsaufgaben
+wahrnimmt.
 2. Die Schweiz notifiziert der Agentur die in Absatz 1 genannten nationalen Vorschriften zwecks Veröffentlichung über das IT-System nach Artikel 27 der Verordnung (EU) 2016/796.
 Art. 7
 1. Der Beschluss Nr. 1/201310 des Gemischten Ausschusses wird mit Wirkung ab
@@ -306,6 +306,11 @@ dem Inkrafttreten dieses Beschlusses aufgehoben.
 Kommission nach Artikel 57 Absatz 2 der Richtlinie (EU) 2016/797 oder nach
 Artikel 33 Absatz 2 der Richtlinie (EU) 2016/798 notifiziert haben, weiterhin bis
 zum 16. Juni 2020.
+2a. Artikel 2 Absatz 1 und/oder Artikel 3 Absatz 1 des Beschlusses Nr. 1/2013 des
+Gemischten Ausschusses gelten für diejenigen Mitgliedstaaten, die die Agentur und
+die Kommission nach Artikel 57 Absatz 2a der Richtlinie (EU) 2016/797 oder nach
+Artikel 33 Absatz 2a der Richtlinie (EU) 2016/798 notifiziert haben, weiterhin bis
+zum 31. Oktober 2020.11
 3. Die nach dem Beschluss Nr. 1/2013 des Gemischten Ausschusses anerkannten
 EG-Konformitäts- oder Gebrauchstauglichkeitserklärungen, EG-Prüfbescheinigungen und EG-Prüferklärungen werden weiterhin gemäss den Bedingungen, unter
 denen sie ausgestellt wurden, anerkannt.
@@ -313,6 +318,20 @@ denen sie ausgestellt wurden, anerkannt.
 Sicherheitsbescheinigungen sowie die Genehmigungen der Inbetriebnahme von
 Teilsystemen und von Fahrzeugen und die Genehmigungen von Fahrzeugtypen
 werden weiterhin entsprechend den Bedingungen, unter denen sie ausgestellt wurden, anerkannt.
+
+10
+11
+
+[AS 2014 225]
+Eingefügt durch Art. 1 des Beschlusses des Gemischten Landverkehrsausschusses Gemeinschaft/Schweiz vom 19. Juni 2020, in Kraft für die Schweiz seit 19. Juni 2020
+(AS 2020 2899).
+
+7
+
+0.740.726
+
+Allgemeine Bestimmungen und kombinierter Verkehr
+
 Art. 8
 Dieser Beschluss tritt am 13. Dezember 2019 in Kraft.
 Die Artikel 2, 3, 4 und 5 gelten bis zum 31. Dezember 2020.
@@ -330,22 +349,25 @@ Elisabeth Werner
 Der Chef der schweizerischen Delegation:
 Peter Füglistaler
 
-10
+8
 
-[AS 2014 225]
-
-7
+Übergangsmassnahmen zur Aufrechterhaltung eines
+reibungslosen Eisenbahnverkehrs. Beschluss Nr. 2/2019
 
 0.740.726
 
-Allgemeine Bestimmungen und kombinierter Verkehr
-
 Anhang 1
-…11
+…12
 
-11
-
-8
+12
 
 Der Inhalt des Anhangs wurde in SR 0.740.72 eingefügt und kann auch unter
 AS 2020 287 konsultiert werden.
+
+9
+
+0.740.726
+
+10
+
+Allgemeine Bestimmungen und kombinierter Verkehr
