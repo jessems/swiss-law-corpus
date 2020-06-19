@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "612.14"
 title: "Verordnung zur Äufnung des Lotteriefonds und des Sportfonds in Folge des Coronavirus"
 lang: "de"
-version: "2020-04-10"
-source: "https://bgs.zg.ch/api/de/texts_of_law/612.14/versions/2091/show_as_json"
+version: "2020-06-20"
+source: "https://bgs.zg.ch/api/de/texts_of_law/612.14/versions/2106/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32428"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zur Äufnung des Lotteriefonds und des Sportfonds in Folge des Cor
 
 (COVID-19-Lotterie- und Sportfondsverordnung)
 
-Vom 7. April 2020 (Stand 10. April 2020)
+Vom 7. April 2020 (Stand 20. Juni 2020)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -48,7 +48,9 @@ beschliesst:
 - c) stellt die für die Gesuchseinreichung notwendigen Formulare online zur Verfügung; und
 - d) erstattet dem Regierungsrat regelmässig in geeigneter Form Bericht.
 
-<sup>3</sup> Für den Lotteriefonds ist wie folgt zu kontieren: DB3400.0005 «Massnahmen Coronavirus (COVID-19)».
+<sup>3</sup> Für Lotteriefondsgesuche gemäss COVID-Verordnung Kultur des Bundes (SR 442.15) ist wie folgt zu kontieren: DB3400.0005 «Massnahmen Coronavirus (COVID-19)». \*
+
+<sup>4</sup> Für alle übrigen Lotteriefondsgesuche ist wie folgt zu kontieren: AD3400.0001 «Massnahmen Coronavirus (COVID-19) - ohne Kultur und Sport». \*
 
 ###### § 5 Sportfonds
 
@@ -70,12 +72,16 @@ GS 2020/015
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 07.04.2020 | 10.04.2020 | Erlass | Erstfassung | GS 2020/015 |
+| 09.06.2020 | 20.06.2020 | § 4 Abs. 3 | geändert | GS 2020/028 |
+| 09.06.2020 | 20.06.2020 | § 4 Abs. 4 | eingefügt | GS 2020/028 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 07.04.2020 | 10.04.2020 | Erstfassung | GS 2020/015 |
+| § 4 Abs. 3 | 09.06.2020 | 20.06.2020 | geändert | GS 2020/028 |
+| § 4 Abs. 4 | 09.06.2020 | 20.06.2020 | eingefügt | GS 2020/028 |
 
 [^1]: BGS 611.1
 [^2]: BGS 153.1
