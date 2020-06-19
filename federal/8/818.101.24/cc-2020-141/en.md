@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/141"
 title: "Verordnung 2 vom 13. März 2020 über Massnahmen zur Bekämpfung des Coronavirus (COVID-19) (COVID-19-Verordnung 2)"
 lang: "en"
-version: "2020-06-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/141/20200615/en/pdf-a/fedlex-data-admin-ch-eli-cc-2020-141-20200615-en-pdf-a.pdf"
+version: "2020-06-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/141/20200620/en/pdf-a/fedlex-data-admin-ch-eli-cc-2020-141-20200620-en-pdf-a.pdf"
 format: "pdf"
 ---
 
