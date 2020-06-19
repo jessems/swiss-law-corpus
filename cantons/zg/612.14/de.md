@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "612.14"
 title: "Verordnung zur Äufnung des Lotteriefonds und des Sportfonds in Folge des Coronavirus"
 lang: "de"
-version: "2020-04-10"
-source: "https://www.lexfind.ch/tolv/185813/de"
+version: "2020-06-20"
+source: "https://www.lexfind.ch/tolv/188759/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32428"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Verordnung
 zur Äufnung des Lotteriefonds und des Sportfonds in Folge
 des Coronavirus
 (COVID-19-Lotterie- und Sportfondsverordnung)
-Vom 7. April 2020 (Stand 10. April 2020)
+Vom 7. April 2020 (Stand 20. Juni 2020)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf die §§ 9 Abs. 2 und 29 Abs. 1 des Gesetzes über den Finanzhaushalt des Kantons und der Gemeinden (Finanzhaushaltgesetz, FHG)
@@ -69,7 +69,12 @@ c) stellt die für die Gesuchseinreichung notwendigen Formulare online
 zur Verfügung; und
 d) erstattet dem Regierungsrat regelmässig in geeigneter Form Bericht.
 3
-Für den Lotteriefonds ist wie folgt zu kontieren: DB3400.0005 «Massnahmen Coronavirus (COVID-19)».
+Für Lotteriefondsgesuche gemäss COVID-Verordnung Kultur des Bundes
+(SR 442.15) ist wie folgt zu kontieren: DB3400.0005 «Massnahmen Coronavirus (COVID-19)». *
+4
+Für alle übrigen Lotteriefondsgesuche ist wie folgt zu kontieren:
+AD3400.0001 «Massnahmen Coronavirus (COVID-19) - ohne Kultur und
+Sport». *
 § 5
 Sportfonds
 1
@@ -92,18 +97,28 @@ Für den Sportfonds ist wie folgt zu kontieren: GD3300.0001 «Massnahmen Coronav
 Änderungstabelle - Nach Beschluss
 Beschluss
 07.04.2020
+09.06.2020
+09.06.2020
 
 Inkrafttreten
 10.04.2020
+20.06.2020
+20.06.2020
 
 Element
 Erlass
+§ 4 Abs. 3
+§ 4 Abs. 4
 
 Änderung
 Erstfassung
+geändert
+eingefügt
 
 GS Fundstelle
 GS 2020/015
+GS 2020/028
+GS 2020/028
 
 3
 
@@ -112,17 +127,27 @@ GS 2020/015
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+§ 4 Abs. 3
+§ 4 Abs. 4
 
 4
 
 Beschluss
 07.04.2020
+09.06.2020
+09.06.2020
 
 Inkrafttreten
 10.04.2020
+20.06.2020
+20.06.2020
 
 Änderung
 Erstfassung
+geändert
+eingefügt
 
 GS Fundstelle
 GS 2020/015
+GS 2020/028
+GS 2020/028
