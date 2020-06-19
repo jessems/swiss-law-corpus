@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/141"
 title: "Ordinanza 2 del 13 marzo 2020 sui provvedimenti per combattere il coronavirus (COVID 19) (Ordinanza 2 COVID 19)"
 lang: "it"
-version: "2020-06-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/141/20200615/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-141-20200615-it-pdf-a.pdf"
+version: "2020-06-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/141/20200620/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-141-20200620-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui provvedimenti per combattere il coronavirus
 818.101.24
 
 (Ordinanza 2 COVID-19)
-del 13 marzo 2020 (Stato 15 giugno 2020)
+del 13 marzo 2020 (Stato 20 giugno 2020)
 
 Il Consiglio federale svizzero,
 visto l’articolo 7 della legge del 28 settembre 20121 sulle epidemie (LEp),2
@@ -1110,24 +1110,6 @@ esclusivamente allievi, insegnanti e dipendenti scolastici.
 locali da ballo e i locali notturni devono rimanere chiusi tra le ore 00.00 e le ore
 06.00.
 Art. 6b73
-
-Manifestazioni politiche e della società civile e raccolta di firme
-
-1 Alle manifestazioni politiche e della società civile possono partecipare al massimo
-
-300 persone.
-2 Per le manifestazioni di cui al capoverso 1 e per la raccolta di firme l’organizzatore
-
-deve:
-a.
-
-elaborare e attuare un piano di protezione secondo l’articolo 6d;
-
-b.
-
-designare una persona responsabile di far rispettare il piano di protezione e
-che funga da persona di contatto per le autorità competenti durante la manifestazione o la raccolta di firme.
-
 Art. 6c74
 
 Sport
@@ -1154,33 +1136,33 @@ lo svolgimento di competizioni è vietato.
 
 4 Alle competizioni con spettatori si applica quanto segue:
 
-a.
-
 73
 
 74
 
+a.
+
 gli spettatori devono rispettare le raccomandazioni dell’UFSP concernenti
 l’igiene e il distanziamento sociale e deve essere designata una persona responsabile; le raccomandazioni concernenti il distanziamento sociale non si
 applicano nei casi in cui il loro rispetto non è opportuno, segnatamente per i
-Ex art. 6a. Introdotto dal n. I dell’O del 16 mar. 2020 (RU 2020 783). Nuovo testo giusta
-il n. I dell’O del 27 mag. 2020 (Fase di transizione 3: ulteriori allentamenti), in vigore dal
-6 giu. 2020 (RU 2020 1815).
+genitori con figli o per le persone che vivono nella stessa economia domestica;
+
+b.
+
+in caso di contatto stretto tra gli spettatori si applica l’articolo 6e sulla registrazione dei dati di contatto.
+
+Ex art. 6a. Introdotto dal n. I dell’O del 16 mar. 2020 (RU 2020 783). Abrogato
+dall’art. 14 n. 2 dell’O COVID-19 situazione particolare, del 19 giu. 2020, con effetto dal
+20 giu. 2020 (RU 2020 2213).
 Introdotto dal n. I dell’O del 27 mag. 2020 (Fase di transizione 3: ulteriori allentamenti),
 in vigore dal 6 giu. 2020 (RU 2020 1815).
 
 17
 
 818.101.24
+Art. 6d75
 
 Lotta contro le malattie
-
-genitori con figli o per le persone che vivono nella stessa economia domestica;
-b.
-
-in caso di contatto stretto tra gli spettatori si applica l’articolo 6e sulla registrazione dei dati di contatto.
-
-Art. 6d75
 
 Piano di protezione
 
@@ -1196,9 +1178,7 @@ b.
 
 le persone che lavorano nella struttura o per la manifestazione.
 
-2 L’UFSP definisce in collaborazione con altre autorità federali competenti le pre-
-
-scrizioni per i piani di protezione, segnatamente con la SECO per quanto riguarda
+2 L’UFSP definisce in collaborazione con altre autorità federali competenti le prescrizioni per i piani di protezione, segnatamente con la SECO per quanto riguarda
 gli aspetti inerenti al diritto del lavoro, con l’Ufficio federale della sicurezza alimentare e di veterinaria per quanto riguarda le strutture di ristorazione e con l’Ufficio
 federale dello sport per quanto riguarda le attività sportive.
 3 Le associazioni di categoria, professionali o sportive elaborano per quanto possibi-
@@ -1217,12 +1197,6 @@ Registrazione dei dati di contatto alle manifestazioni e nelle strutture
 1 In caso di contatto stretto, nel piano di protezione deve essere previsto quanto
 
 segue per la registrazione dei dati di contatto:
-
-75
-76
-
-18
-
 a.
 
 previa informazione dei partecipanti o dei visitatori, sono registrati i loro
@@ -1236,7 +1210,19 @@ competenti per l’identificazione e l’informazione delle persone sospette con
 c.
 
 i dati di contatto non possono essere trattati per nessun altro scopo e devono
-essere conservati fino a 14 giorni dopo la partecipazione a una manifestazioIntrodotto dal n. I dell’O del 27 mag. 2020 (Fase di transizione 3: ulteriori allentamenti),
+essere conservati fino a 14 giorni dopo la partecipazione a una manifestazione o la visita di una struttura e in seguito immediatamente cancellati; è fatto
+salvo il consenso esplicito della persona interessata a un ulteriore trattamento dei suoi dati.
+
+2 Per contatto stretto secondo il capoverso 1 s’intende un contatto fra persone in cui
+
+la distanza di due metri non è rispettata per più di 15 minuti senza che siano state
+
+75
+76
+
+18
+
+Introdotto dal n. I dell’O del 27 mag. 2020 (Fase di transizione 3: ulteriori allentamenti),
 in vigore dal 6 giu. 2020 (RU 2020 1815).
 Introdotto dal n. I dell’O del 27 mag. 2020 (Fase di transizione 3: ulteriori allentamenti),
 in vigore dal 6 giu. 2020 (RU 2020 1815).
@@ -1245,11 +1231,6 @@ Ordinanza 2 COVID-19
 
 818.101.24
 
-ne o la visita di una struttura e in seguito immediatamente cancellati; è fatto
-salvo il consenso esplicito della persona interessata a un ulteriore trattamento dei suoi dati.
-2 Per contatto stretto secondo il capoverso 1 s’intende un contatto fra persone in cui
-
-la distanza di due metri non è rispettata per più di 15 minuti senza che siano state
 adottate misure di protezione quali l’uso della mascherina facciale o l’installazione
 di una barriera adeguata.
 3 Nel quadro delle prescrizioni per i piani di protezione di cui all’articolo 6d capo-
@@ -1273,19 +1254,15 @@ b.
 mediante un rappresentante indipendente designato dall’organizzatore.
 
 2 L’organizzatore decide durante il termine di cui all’articolo 12 capoverso 11. La
+
 disposizione deve essere comunicata per scritto o pubblicata in forma elettronica al
 più tardi quattro giorni prima della manifestazione.
-
 Art. 778
 
 Deroghe
 
 L’autorità cantonale competente può autorizzare deroghe alle prescrizioni di cui agli
 articoli 6–6b se:
-
-77
-78
-
 a.
 
 lo impongono interessi pubblici preponderanti; e
@@ -1299,16 +1276,7 @@ segnatamente:
 2. provvedimenti per la protezione di persone particolarmente a rischio,
 3. provvedimenti per evitare le catene di infezione.
 
-Introdotto dal n. I dell’O del 27 mag. 2020 (Fase di transizione 3: ulteriori allentamenti),
-in vigore dal 6 giu. 2020 (RU 2020 1815).
-Nuovo testo giusta il n. I dell’O del 27 mag. 2020 (Fase di transizione 3: ulteriori allentamenti), in vigore dal 6 giu. 2020 (RU 2020 1815).
-
-19
-
-818.101.24
 Art. 7a79
-
-Lotta contro le malattie
 
 Approvvigionamento della popolazione con derrate alimentari
 
@@ -1320,6 +1288,23 @@ giorni alla settimana in tutte le parti del Paese, le derrate alimentari e gli o
 d’uso quotidiano ordinati online.
 2 Un’autorizzazione derogatoria della SECO per il lavoro domenicale e
 un’autorizzazione derogatoria al divieto di circolazione domenicale per i relativi
+77
+78
+79
+80
+
+Introdotto dal n. I dell’O del 27 mag. 2020 (Fase di transizione 3: ulteriori allentamenti),
+in vigore dal 6 giu. 2020 (RU 2020 1815).
+Nuovo testo giusta il n. I dell’O del 27 mag. 2020 (Fase di transizione 3: ulteriori allentamenti), in vigore dal 6 giu. 2020 (RU 2020 1815).
+Introdotto dal n. I dell’O del 20 mar. 2020, in vigore dal 21 mar. 2020 (RU 2020 863).
+RS 783.01
+
+19
+
+818.101.24
+
+Lotta contro le malattie
+
 trasporti di approvvigionamento non sono necessarie, a condizione che il fornitore di
 servizi postali sia registrato presso la Commissione federale delle poste.
 3 In
@@ -1350,32 +1335,7 @@ comprovatamente nella stessa economia domestica.86
 3 La polizia e altri organi di esecuzione autorizzati dai Cantoni provvedono a far
 
 rispettare le prescrizioni nello spazio pubblico.
-
-79
-80
-81
-82
-83
-84
-85
-86
-
-20
-
-Introdotto dal n. I dell’O del 20 mar. 2020, in vigore dal 21 mar. 2020 (RU 2020 863).
-RS 783.01
-RS 741.01
-Introdotto dal n. I dell’O del 20 mar. 2020, in vigore dal 21 mar. 2020 (RU 2020 863).
-RS 783.0
-Introdotto dal n. I dell’O del 20 mar. 2020, in vigore dal 21 mar. 2020 (RU 2020 863).
-Nuovo testo giusta il n. I dell’O del 27 mag. 2020 (Fase di transizione 3: ulteriori allentamenti), in vigore dal 30 mag. 2020 (RU 2020 1815).
-Nuovo testo giusta il n. I dell’O del 27 mag. 2020 (Fase di transizione 3: ulteriori allentamenti), in vigore dal 30 mag. 2020 (RU 2020 1815).
-
-Ordinanza 2 COVID-19
-
 Art. 7d87
-
-818.101.24
 
 Provvedimenti di prevenzione nei cantieri e nell’industria
 
@@ -1384,6 +1344,31 @@ Provvedimenti di prevenzione nei cantieri e nell’industria
 gati a rispettare le raccomandazioni dell’UFSP concernenti l’igiene e il distanziamento sociale. Devono segnatamente limitare il numero delle persone presenti nei
 cantieri o nelle aziende, adeguare l’organizzazione dei cantieri e delle aziende e
 limitare adeguatamente l’utilizzo in particolare dei locali per la pausa e delle mense.88
+81
+82
+83
+84
+85
+86
+87
+88
+
+20
+
+RS 741.01
+Introdotto dal n. I dell’O del 20 mar. 2020, in vigore dal 21 mar. 2020 (RU 2020 863).
+RS 783.0
+Introdotto dal n. I dell’O del 20 mar. 2020, in vigore dal 21 mar. 2020 (RU 2020 863).
+Nuovo testo giusta il n. I dell’O del 27 mag. 2020 (Fase di transizione 3: ulteriori allentamenti), in vigore dal 30 mag. 2020 (RU 2020 1815).
+Nuovo testo giusta il n. I dell’O del 27 mag. 2020 (Fase di transizione 3: ulteriori allentamenti), in vigore dal 30 mag. 2020 (RU 2020 1815).
+Introdotto dal n. I dell’O del 20 mar. 2020, in vigore dal 21 mar. 2020 (RU 2020 863).
+Nuovo testo giusta il n. I dell’O del 1° apr. 2020, in vigore dal 2 apr. 2020
+(RU 2020 1131).
+
+Ordinanza 2 COVID-19
+
+818.101.24
+
 2 In applicazione delle disposizioni sulla protezione della salute di cui all’articolo 6
 della legge del 13 marzo 196489 sul lavoro, l’esecuzione del capoverso 1 compete
 alle autorità di esecuzione della legge sul lavoro e della legge federale del 20 marzo
@@ -1420,31 +1405,8 @@ d.92 l’approvvigionamento della popolazione con beni d’uso quotidiano e serv
 essenziali e l’approvvigionamento delle strutture sanitarie e delle loro aziende fornitrici sono garantiti;
 e.
 
-87
-88
-89
-90
-91
-92
-
 il funzionamento dei settori economici interessati è compromesso poiché
 vengono a mancare i lavoratori frontalieri.
-
-Introdotto dal n. I dell’O del 20 mar. 2020, in vigore dal 21 mar. 2020 (RU 2020 863).
-Nuovo testo giusta il n. I dell’O del 1° apr. 2020, in vigore dal 2 apr. 2020
-(RU 2020 1131).
-RS 822.11
-RS 832.20
-Introdotto dal n. I dell’O del 27 mar. 2020, cpv. 1-3 in vigore dal 21 mar. 2020, cpv. 4 e 5
-in vigore dal 28 mar. 2020 (RU 2020 1101).
-Nuovo testo giusta il n. I dell’O del 1° apr. 2020, in vigore dal 2 apr. 2020
-(RU 2020 1131).
-
-21
-
-818.101.24
-
-Lotta contro le malattie
 
 3 Se i provvedimenti adottati da un Cantone vanno oltre quanto autorizzato dal
 
@@ -1455,8 +1417,27 @@ attività per singoli settori dell’economia o aziende rilevanti ai fini della 
 di beni d’uso quotidiano e servizi essenziali.93
 5 Le aziende che rendono verosimile all’Ispettorato cantonale del lavoro l'attuazione
 dei provvedimenti di prevenzione di cui all’articolo 7d capoverso 1 possono continuare a esercitare la loro attività.
+89
+90
+91
+92
+93
 
+RS 822.11
+RS 832.20
+Introdotto dal n. I dell’O del 27 mar. 2020, cpv. 1-3 in vigore dal 21 mar. 2020, cpv. 4 e 5
+in vigore dal 28 mar. 2020 (RU 2020 1101).
+Nuovo testo giusta il n. I dell’O del 1° apr. 2020, in vigore dal 2 apr. 2020
+(RU 2020 1131).
+Nuovo testo giusta il n. I dell’O del 1° apr. 2020, in vigore dal 2 apr. 2020
+(RU 2020 1131).
+
+21
+
+818.101.24
 Art. 8
+
+Lotta contro le malattie
 
 Controlli degli organi esecutivi e obblighi di collaborazione
 
@@ -1485,38 +1466,14 @@ numero totale e occupazione dei posti letto ospedalieri;
 b.98 numero totale e occupazione dei posti letto ospedalieri destinati al trattamento dei malati di COVID-19, nonché numero dei degenti malati di COVID19;
 c.99 numero totale e occupazione dei posti letto ospedalieri di cure intense nonché numero dei malati di COVID-19 degenti in tale reparto e sottoposti a
 ventilazione meccanica;
-93
-94
-95
-96
-97
-98
-99
-
-22
-
-Nuovo testo giusta il n. I dell’O del 1° apr. 2020, in vigore dal 2 apr. 2020
-(RU 2020 1131).
-Nuovo testo giusta il n. I dell’O del 1° apr. 2020, in vigore dal 2 apr. 2020
-(RU 2020 1131).
-Abrogato dal n. I dell’O del 1° apr. 2020, con effetto dal 2 apr. 2020 (RU 2020 1131).
-Nuovo testo giusta il n. I dell’O del 1° apr. 2020, in vigore dal 2 apr. 2020
-(RU 2020 1131).
-Introdotta dal n. I dell’O del 16 mar. 2020, in vigore dal 17 mar. 2020 (RU 2020 783).
-Nuovo testo giusta il n. I dell’O del 1° apr. 2020, in vigore dal 2 apr. 2020
-(RU 2020 1131).
-Nuovo testo giusta il n. I dell’O del 1° apr. 2020, in vigore dal 2 apr. 2020
-(RU 2020 1131).
-
-Ordinanza 2 COVID-19
-
 d.
-
-818.101.24
 
 numero totale e occupazione degli apparecchi per l’ossigenazione extracorporea a membrana (ECMO);
 
 e.100 ...
+
+94
+
 f.
 
 indicazioni sulla disponibilità di personale medico e infermieristico negli
@@ -1528,7 +1485,31 @@ capacità massima, segnatamente numero totale di tutti i pazienti e numero
 totale di pazienti affetti da COVID-19 che possono essere trattati dai loro
 ospedali, tenendo conto della disponibilità di posti letto e di personale.
 
+Nuovo testo giusta il n. I dell’O del 1° apr. 2020, in vigore dal 2 apr. 2020
+(RU 2020 1131).
+95
+Abrogato dal n. I dell’O del 1° apr. 2020, con effetto dal 2 apr. 2020 (RU 2020 1131).
+96
+Nuovo testo giusta il n. I dell’O del 1° apr. 2020, in vigore dal 2 apr. 2020
+(RU 2020 1131).
+97
+Introdotta dal n. I dell’O del 16 mar. 2020, in vigore dal 17 mar. 2020 (RU 2020 783).
+98
+Nuovo testo giusta il n. I dell’O del 1° apr. 2020, in vigore dal 2 apr. 2020
+(RU 2020 1131).
+99
+Nuovo testo giusta il n. I dell’O del 1° apr. 2020, in vigore dal 2 apr. 2020
+(RU 2020 1131).
+100 Abrogata dal n. I dell’O del 3 apr. 2020 (Approvvigionamento di materiale medico
+importante), con effetto dal 4 apr. 2020 (RU 2020 1155).
+
+22
+
+Ordinanza 2 COVID-19
+
 Art. 10a101
+
+818.101.24
 
 Ospedali e cliniche102
 
@@ -1555,7 +1536,15 @@ stazionario sia garantito l’approvvigionamento di medicamenti per i pazienti
 COVID-19 e per altri esami e trattamenti urgenti dal punto di vista medico.106
 5 ...107
 
-100
+Art. 10abis108 Assunzione delle spese per le analisi diagnostiche
+di biologica molecolare
+1 Se le spese per le analisi diagnostiche di biologica molecolare per il SARS-CoV-2
+
+effettuate su persone sintomatiche che soddisfano i requisiti clinici conformemente
+ai criteri di sospetto, di prelievo di campioni e di dichiarazione dell’UFSP del
+22 aprile 2020109 non sono rimborsate secondo la legge federale del 18 marzo
+1994110 sull’assicurazione malattie e la legge federale del 20 marzo 1981111
+sull’assicurazione contro gli infortuni, le analisi sono considerate come visite mediche ordinate secondo gli articoli 31 capoverso 1 e 36 LEp.
 101
 102
 103
@@ -1566,8 +1555,12 @@ COVID-19 e per altri esami e trattamenti urgenti dal punto di vista medico.106
 
 107
 
-Abrogata dal n. I dell’O del 3 apr. 2020 (Approvvigionamento di materiale medico
-importante), con effetto dal 4 apr. 2020 (RU 2020 1155).
+108
+109
+
+110
+111
+
 Introdotto dal n. I dell’O del 16 mar. 2020, in vigore dal 17 mar. 2020 (RU 2020 783).
 Nuovo testo giusta il n. I dell’O del 22 apr. 2020 (Fase di transizione 1; allentamenti nel
 settore dell’assistenza sanitaria), in vigore dal 27 apr. 2020 (RU 2020 1333).
@@ -1582,6 +1575,13 @@ dell’O del 22 apr. 2020 (Fase di transizione 1; allentamenti nel settore dell�
 Introdotto dal n. I dell’O del 20 mar. 2020 (RU 2020 867). Abrogato dal n. I dell’O del
 20 mag. 2020 (Funzioni e altre manifestazioni religiose, nonché funerali), con effetto dal
 30 mag. 2020 (RU 2020 1751).
+Introdotto dal n. I dell’O del 29 apr. 2020 (Fase di transizione 2: scuole, negozi e settore
+sportivo), in vigore dal 30 apr. 2020 (RU 2020 1401).
+Consultabile su www.ufsp.admin.ch > Malattie > Combattere le malattie infettive >
+Sistemi di dichiarazione per malattie infettive > Malattie infettive a dichiarazione
+obbligatoria > Formulari per la dichiarazione.
+RS 832.10
+RS 832.20
 
 23
 
@@ -1589,15 +1589,6 @@ Introdotto dal n. I dell’O del 20 mar. 2020 (RU 2020 867). Abrogato dal n. I d
 
 Lotta contro le malattie
 
-Art. 10abis108 Assunzione delle spese per le analisi diagnostiche
-di biologica molecolare
-1 Se le spese per le analisi diagnostiche di biologica molecolare per il SARS-CoV-2
-
-effettuate su persone sintomatiche che soddisfano i requisiti clinici conformemente
-ai criteri di sospetto, di prelievo di campioni e di dichiarazione dell’UFSP del
-22 aprile 2020109 non sono rimborsate secondo la legge federale del 18 marzo
-1994110 sull’assicurazione malattie e la legge federale del 20 marzo 1981111
-sull’assicurazione contro gli infortuni, le analisi sono considerate come visite mediche ordinate secondo gli articoli 31 capoverso 1 e 36 LEp.
 2 In questi casi, conformemente all’articolo 71 lettera a LEp, le spese sono assunte
 dal Cantone in cui la persona è domiciliata.
 
@@ -1617,44 +1608,7 @@ a criteri medici. L’elenco non è esaustivo. È fatta salva la valutazione cli
 rischio nel singolo caso.115
 4 L’UFSP aggiorna costantemente l’allegato 6.116
 
-108
-109
-
-110
-111
-112
-113
-114
-115
-
-116
-
-24
-
-Introdotto dal n. I dell’O del 29 apr. 2020 (Fase di transizione 2: scuole, negozi e settore
-sportivo), in vigore dal 30 apr. 2020 (RU 2020 1401).
-Consultabile su www.ufsp.admin.ch > Malattie > Combattere le malattie infettive >
-Sistemi di dichiarazione per malattie infettive > Malattie infettive a dichiarazione
-obbligatoria > Formulari per la dichiarazione.
-RS 832.10
-RS 832.20
-Introdotta dal n. I dell’O del 16 mar. 2020, in vigore dal 17 mar. 2020 (RU 2020 783).
-Nuovo testo giusta il n. I dell’O del 1° apr. 2020, in vigore dal 2 apr. 2020
-(RU 2020 1131).
-Abrogato dal n. I dell’O del 27 mag. 2020 (Fase di transizione 3: ulteriori allentamenti),
-con effetto dal 6 giu. 2020 (RU 2020 1815).
-Introdotto dal il n. I dell’O del 16 apr. 2020 (Fase di transizione 1; lavoratori
-particolarmente a rischio; obblighi del datore di lavoro), in vigore dal 17 apr. 2020
-(RU 2020 1249).
-Introdotto dal il n. I dell’O del 16 apr. 2020 (Fase di transizione 1; lavoratori
-particolarmente a rischio; obblighi del datore di lavoro), in vigore dal 17 apr. 2020
-(RU 2020 1249).
-
-Ordinanza 2 COVID-19
-
 Art. 10c117
-
-818.101.24
 
 Obblighi del datore di lavoro concernenti la protezione della salute
 dei lavoratori particolarmente a rischio
@@ -1673,11 +1627,40 @@ lavoratori particolarmente a rischio, questi ultimi possono essere occupati nell
 attività abituale sul posto se sono adempiute le seguenti condizioni:
 a.
 
+112
+113
+114
+115
+
+116
+
+117
+
+24
+
 la postazione di lavoro è organizzata in modo da evitare qualsiasi contatto
 stretto con altre persone, in particolare mediante la messa a disposizione di
+Introdotta dal n. I dell’O del 16 mar. 2020, in vigore dal 17 mar. 2020 (RU 2020 783).
+Nuovo testo giusta il n. I dell’O del 1° apr. 2020, in vigore dal 2 apr. 2020
+(RU 2020 1131).
+Abrogato dal n. I dell’O del 27 mag. 2020 (Fase di transizione 3: ulteriori allentamenti),
+con effetto dal 6 giu. 2020 (RU 2020 1815).
+Introdotto dal il n. I dell’O del 16 apr. 2020 (Fase di transizione 1; lavoratori
+particolarmente a rischio; obblighi del datore di lavoro), in vigore dal 17 apr. 2020
+(RU 2020 1249).
+Introdotto dal il n. I dell’O del 16 apr. 2020 (Fase di transizione 1; lavoratori
+particolarmente a rischio; obblighi del datore di lavoro), in vigore dal 17 apr. 2020
+(RU 2020 1249).
+Nuovo testo giusta il n. I dell’O del 16 apr. 2020 (Fase di transizione 1; lavoratori
+particolarmente a rischio; obblighi del datore di lavoro), in vigore dal 17 apr. 2020
+(RU 2020 1249).
+
+Ordinanza 2 COVID-19
+
+818.101.24
+
 uno spazio individuale o di uno spazio di lavoro chiaramente delimitato in
 cui possa essere mantenuta la distanza minima di 2 metri; oppure
-
 b.
 
 nei casi in cui non è sempre possibile evitare un contatto stretto, sono adottati provvedimenti di protezione idonei secondo il principio STOP (sostituzione, misure tecniche, misure organizzative, misure di protezione individuale).
@@ -1702,19 +1685,6 @@ lavoro li pone in congedo con continuazione del pagamento dello stipendio.
 
 Art. 10d e 10e118
 
-117
-
-Nuovo testo giusta il n. I dell’O del 16 apr. 2020 (Fase di transizione 1; lavoratori
-particolarmente a rischio; obblighi del datore di lavoro), in vigore dal 17 apr. 2020
-(RU 2020 1249).
-118 Abrogati dal n. I dell’O del 1° apr. 2020, con effetto dal 2 apr. 2020 (RU 2020 1131).
-
-25
-
-818.101.24
-
-Lotta contro le malattie
-
 Capitolo 6:119 Disposizioni penali120
 Art. 10f
 1 È punito con una pena detentiva sino a tre anni o una pena pecuniaria, sempreché
@@ -1734,7 +1704,22 @@ c.
 in qualità di persona responsabile di una struttura accessibile al pubblico non
 rispetta o non attua le prescrizioni di cui all’articolo 6a;
 
+118
+119
+120
+
+Abrogati dal n. I dell’O del 1° apr. 2020, con effetto dal 2 apr. 2020 (RU 2020 1131).
+Introdotta dal n. I dell’O del 16 mar. 2020, in vigore dal 17 mar. 2020 (RU 2020 783).
+Nuovo testo giusta il n. I dell’O del 1° apr. 2020, in vigore dal 2 apr. 2020
+(RU 2020 1131).
+121 RS 311.0
+
+25
+
+818.101.24
 d.
+
+Lotta contro le malattie
 
 in qualità di organizzatore o persona responsabile non rispetta o non attua le
 prescrizioni per le manifestazioni e la raccolta di firme di cui all’articolo 6b;
@@ -1755,9 +1740,15 @@ b.125 esporta dispositivi di protezione o materiale medico importante senza
 l’autorizzazione richiesta dall’articolo 4b capoverso 1;
 c.126 ...
 d.127 ... .128
-119
-120
-121
+3 Le
+
+seguenti violazioni possono essere punite con una multa disciplinare di
+100 franchi secondo la procedura di cui alla legge del 18 marzo 2016129 sulle multe
+disciplinari:
+a.130 violazioni del divieto di assembramento di persone nello spazio pubblico secondo l’articolo 7c capoverso 1;
+b.131 ...
+c.132 ... .133
+
 122
 123
 124
@@ -1767,13 +1758,15 @@ d.127 ... .128
 127
 
 128
+129
+130
+131
+132
+
+133
 
 26
 
-Introdotta dal n. I dell’O del 16 mar. 2020, in vigore dal 17 mar. 2020 (RU 2020 783).
-Nuovo testo giusta il n. I dell’O del 1° apr. 2020, in vigore dal 2 apr. 2020
-(RU 2020 1131).
-RS 311.0
 Nuovo testo giusta il n. I dell’O del 27 mag. 2020 (Fase di transizione 3: ulteriori allentamenti), in vigore dal 6 giu. 2020 (RU 2020 1815).
 Nuovo testo giusta il n. I dell’O del 1° apr. 2020 (Canalizzazione del traffico di confine),
 in vigore dal 2 apr. 2020 (RU 2020 1137).
@@ -1789,19 +1782,20 @@ dell’esportazione di merci) (RU 2020 1245). Abrogata dal n. I dell’O del 12 
 (RU 2020 2099).
 Introdotto dal n. I dell’O del 20 mar. 2020 (RU 2020 863). Nuovo testo giusta il n. I
 dell’O del 25 mar. 2020, in vigore dal 26 mar. 2020 (RU 2020 1065).
+RS 314.1
+Nuovo testo giusta il n. I dell’O del 27 mag. 2020 (Fase di transizione 3: ulteriori allentamenti), in vigore dal 30 mag. 2020 (RU 2020 1815 1835).
+Abrogata dal n. I dell’O del 12 giu. 2020 (Entrata di beneficiari della libera circolazione),
+con effetto dal 15 giu. 2020 (RU 2020 2099).
+Introdotta dal n. I dell’O dell’8 mag. 2020 (Fase transitoria 2: allentamento delle restrizioni nel settore della migrazione)(RU 2020 1505). Abrogata dal n. I dell’O del 12 giu.
+2020 (Entrata di beneficiari della libera circolazione), con effetto dal 15 giu. 2020
+(RU 2020 2099).
+Introdotto dal n. I dell’O del 20 mar. 2020, in vigore dal 21 mar. 2020 (RU 2020 863).
+Nuovo testo giusta il n. I dell’O del 1° apr. 2020 (Canalizzazione del traffico di confine),
+in vigore dal 2 apr. 2020 (RU 2020 1137).
 
 Ordinanza 2 COVID-19
 
 818.101.24
-
-3 Le
-
-seguenti violazioni possono essere punite con una multa disciplinare di
-100 franchi secondo la procedura di cui alla legge del 18 marzo 2016129 sulle multe
-disciplinari:
-a.130 violazioni del divieto di assembramento di persone nello spazio pubblico secondo l’articolo 7c capoverso 1;
-b.131 ...
-c.132 ... .133
 
 4 ...134
 5 ...135
@@ -1821,13 +1815,13 @@ Entrata in vigore e durata di validità
 
 alle ore 15.30.
 2 L’articolo 5 entra in vigore il 16 marzo 2020 alle ore 06.00.
-
-129
-130
-131
-132
-
-133
+3 Fatti salvi i capoversi seguenti, la presente ordinanza si applica per un periodo di
+sei mesi al massimo dalla data di entrata in vigore di cui al capoverso 1.138
+4 ...139
+5 ...140
+6 ...141
+7 ...142
+8 ...143
 
 134
 
@@ -1835,17 +1829,14 @@ alle ore 15.30.
 
 136
 137
+138
+139
+140
+141
+142
 
-RS 314.1
-Nuovo testo giusta il n. I dell’O del 27 mag. 2020 (Fase di transizione 3: ulteriori allentamenti), in vigore dal 30 mag. 2020 (RU 2020 1815 1835).
-Abrogata dal n. I dell’O del 12 giu. 2020 (Entrata di beneficiari della libera circolazione),
-con effetto dal 15 giu. 2020 (RU 2020 2099).
-Introdotta dal n. I dell’O dell’8 mag. 2020 (Fase transitoria 2: allentamento delle restrizioni nel settore della migrazione)(RU 2020 1505). Abrogata dal n. I dell’O del 12 giu.
-2020 (Entrata di beneficiari della libera circolazione), con effetto dal 15 giu. 2020
-(RU 2020 2099).
-Introdotto dal n. I dell’O del 20 mar. 2020, in vigore dal 21 mar. 2020 (RU 2020 863).
-Nuovo testo giusta il n. I dell’O del 1° apr. 2020 (Canalizzazione del traffico di confine),
-in vigore dal 2 apr. 2020 (RU 2020 1137).
+143
+
 Introdotto dal n. I dell’O del 1° apr. 2020 (Canalizzazione del traffico di confine), in
 vigore dal 2 apr. 2020 (RU 2020 1137). Abrogato dal n. I dell’O dell’8 mag. 2020
 (Fase transitoria 2: allentamento delle restrizioni nel settore della migrazione), con effetto
@@ -1857,44 +1848,6 @@ dell’esportazione di merci) (RU 2020 1245). Abrogato dal n. I dell’O del 12 
 Nuovo testo giusta il n. I dell’O del 1° apr. 2020, in vigore dal 2 apr. 2020
 (RU 2020 1131).
 [RU 2020 573]
-
-27
-
-818.101.24
-
-Lotta contro le malattie
-
-3 Fatti salvi i capoversi seguenti, la presente ordinanza si applica per un periodo di
-sei mesi al massimo dalla data di entrata in vigore di cui al capoverso 1.138
-4 ...139
-5 ...140
-6 ...141
-7 ...142
-8 ...143
-9 ...144
-10 Fatti salvi i capoversi seguenti, il capitolo 3 (art. 5–8) e l’articolo 10f capoversi 1,
-
-2 lettera a e 3 lettera a si applicano fino al 5 luglio 2020.145
-11 L’articolo 6f si applica fino al 30 giugno 2020.146
-12 L’articolo 6 capoverso 1 si applica fino al 31 agosto 2020.147
-
-138
-139
-140
-141
-142
-
-143
-
-144
-
-145
-
-146
-147
-
-28
-
 Nuovo testo giusta il n. I dell’O del 1° apr. 2020, in vigore dal 2 apr. 2020
 (RU 2020 1131).
 Abrogato dal n. I dell’O del 27 mag. 2020 (Fase transitoria 3: allentamento delle restrizioni nel settore della migrazione), con effetto dall’8 giu. 2020 (RU 2020 1823).
@@ -1907,15 +1860,33 @@ di lavoro), con effetto dal 27 apr. 2020 (RU 2020 1249).
 Introdotto dal n. I dell’O del 16 apr. 2020 (Fase di transizione 1; lavoratori
 particolarmente a rischio; obblighi del datore di lavoro (RU 2020 1249). Abrogato dal n. I
 dell’O del 29 apr. 2020 (Fase di transizione 2: scuole, negozi e settore sportivo), con effetto dall’11 mag. 2020 (RU 2020 1401).
+
+27
+
+818.101.24
+
+Lotta contro le malattie
+
+9 ...144
+10 Fatti salvi i capoversi seguenti, il capitolo 3 (art. 5–8) e l’articolo 10f capoversi 1,
+
+2 lettera a e 3 lettera a si applicano fino al 5 luglio 2020.145
+11 L’articolo 6f si applica fino al 30 giugno 2020.146
+12 L’articolo 6 capoverso 1 si applica fino al 31 agosto 2020.147
+
+144
+
 Introdotto dal n. I dell’O del 29 apr. 2020 (Fase di transizione 2: scuole, negozi e settore
 sportivo) (RU 2020 1401). Abrogato dal n. I dell’O del 27 mag. 2020 (Fase di transizione 3: ulteriori allentamenti), con effetto dal 6 giu. 2020 (RU 2020 1815).
-Introdotto dal n. I dell’O del 29 apr. 2020 (Fase di transizione 2: scuole, negozi e settore
+145 Introdotto dal n. I dell’O del 29 apr. 2020 (Fase di transizione 2: scuole, negozi e settore
 sportivo) (RU 2020 1401). Nuovo testo giusta il n. I dell’O del 27 mag. 2020 (Fase di
 transizione 3: ulteriori allentamenti), in vigore dal 6 giu. 2020 (RU 2020 1815).
-Introdotto dal n. I dell’O del 27 mag. 2020 (Fase di transizione 3: ulteriori allentamenti),
+146 Introdotto dal n. I dell’O del 27 mag. 2020 (Fase di transizione 3: ulteriori allentamenti),
 in vigore dal 6 giu. 2020 (RU 2020 1815).
-Introdotto dal n. I dell’O del 27 mag. 2020 (Fase di transizione 3: ulteriori allentamenti),
+147 Introdotto dal n. I dell’O del 27 mag. 2020 (Fase di transizione 3: ulteriori allentamenti),
 in vigore dal 6 giu. 2020 (RU 2020 1815).
+
+28
 
 Ordinanza 2 COVID-19
 
