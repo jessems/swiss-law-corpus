@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/141"
 title: "Verordnung 2 vom 13. März 2020 über Massnahmen zur Bekämpfung des Coronavirus (COVID-19) (COVID-19-Verordnung 2)"
 lang: "de"
-version: "2020-06-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/141/20200615/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-141-20200615-de-pdf-a.pdf"
+version: "2020-06-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/141/20200620/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-141-20200620-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Coronavirus (COVID-19)
 818.101.24
 
 (COVID-19-Verordnung 2)
-vom 13. März 2020 (Stand am 15. Juni 2020)
+vom 13. März 2020 (Stand am 20. Juni 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 7 des Epidemiengesetzes vom 28. September 20121 (EpG),2
@@ -1106,27 +1106,6 @@ verköstigt werden.
 
 und Nachtklubs müssen zwischen 00.00 Uhr und 06.00 Uhr geschlossen bleiben.
 Art. 6b76
-
-Politische und zivilgesellschaftliche Kundgebungen sowie
-Unterschriftensammlungen
-
-1 An
-
-politischen und zivilgesellschaftlichen Kundgebungen dürfen höchstens
-300 Personen teilnehmen.
-
-2 Für Kundgebungen nach Absatz 1 und für Unterschriftensammlungen muss der
-Veranstalter:
-
-a.
-
-ein Schutzkonzept nach Artikel 6d erarbeiten und umsetzen;
-
-b.
-
-eine verantwortliche Person bezeichnen, die für die Einhaltung des Schutzkonzepts und als Kontaktperson für die zuständigen Behörden während der
-Kundgebung oder Unterschriftensammlung zuständig ist.
-
 Art. 6c77
 
 Sport
@@ -1142,20 +1121,6 @@ beschränkt.
 Organisatoren von Sportaktivitäten, namentlich Vereine und Betreiber der
 Sportanlagen, müssen ein Schutzkonzept nach Artikel 6d erarbeiten und umsetzen.
 
-76
-
-77
-
-Ursprünglich: Art. 6a. Eingefügt durch Ziff. I der V vom 16. März 2020 (AS 2020 783).
-Fassung gemäss Ziff. I der V vom 27. Mai 2020 (Transitionsschritt 3: Weitere Lockerungen), in Kraft seit 6. Juni 2020 (AS 2020 1815).
-Eingefügt durch Ziff. I der V vom 27. Mai 2020 (Transitionsschritt 3: Weitere Lockerungen), in Kraft seit 6. Juni 2020 (AS 2020 1815).
-
-17
-
-818.101.24
-
-Krankheitsbekämpfung
-
 3 Für Sportaktivitäten, deren Durchführung einen dauernden engen Körperkontakt
 
 bedingt, namentlich Tanzsportarten, Schwingen, Ringen, American Football und
@@ -1170,6 +1135,21 @@ b.
 Die Durchführung von Wettkämpfen ist verboten.
 
 4 Für Wettkämpfe mit Zuschauerinnen und Zuschauern gilt Folgendes:
+
+76
+
+77
+
+Ursprünglich: Art. 6a. Eingefügt durch Ziff. I der V vom 16. März 2020 (AS 2020 783).
+Aufgehoben durch Art. 14 Ziff. 2 der Covid-19-Verordnung besondere Lage vom
+19. Juni 2020, mit Wirkung seit 20. Juni 2020 (AS 2020 2213).
+Eingefügt durch Ziff. I der V vom 27. Mai 2020 (Transitionsschritt 3: Weitere Lockerungen), in Kraft seit 6. Juni 2020 (AS 2020 1815).
+
+17
+
+818.101.24
+
+Krankheitsbekämpfung
 
 a.
 
@@ -1212,23 +1192,24 @@ Vorgaben nach Absatz 2.
 zuständigen kantonalen Behörden schliessen einzelne Einrichtungen oder
 verbieten einzelne Veranstaltungen, falls kein ausreichendes Schutzkonzept vorliegt
 oder dieses nicht umgesetzt wird.
-
-78
-
-18
-
-Eingefügt durch Ziff. I der V vom 27. Mai 2020 (Transitionsschritt 3: Weitere Lockerungen), in Kraft seit 6. Juni 2020 (AS 2020 1815).
-
-COVID-19-Verordnung 2
-
 Art. 6e79
-
-818.101.24
 
 Erhebung von Kontaktdaten bei Veranstaltungen sowie
 in Einrichtungen und Betrieben
 
 1 Bei engen Kontakten ist im Schutzkonzept betreffend die Erhebung von Kontaktdaten Folgendes vorzusehen:
+
+78
+79
+
+18
+
+Eingefügt durch Ziff. I der V vom 27. Mai 2020 (Transitionsschritt 3: Weitere Lockerungen), in Kraft seit 6. Juni 2020 (AS 2020 1815).
+Eingefügt durch Ziff. I der V vom 27. Mai 2020 (Transitionsschritt 3: Weitere Lockerungen), in Kraft seit 6. Juni 2020 (AS 2020 1815).
+
+COVID-19-Verordnung 2
+
+818.101.24
 
 a.
 
@@ -1277,18 +1258,7 @@ durch einen vom Veranstalter bezeichneten unabhängigen Stimmrechtvertreter.
 Anordnung muss spätestens vier Tage vor der Veranstaltung schriftlich mitgeteilt
 oder elektronisch veröffentlicht werden.
 
-79
-80
-
-Eingefügt durch Ziff. I der V vom 27. Mai 2020 (Transitionsschritt 3: Weitere Lockerungen), in Kraft seit 6. Juni 2020 (AS 2020 1815).
-Eingefügt durch Ziff. I der V vom 27. Mai 2020 (Transitionsschritt 3: Weitere Lockerungen), in Kraft seit 6. Juni 2020 (AS 2020 1815).
-
-19
-
-818.101.24
 Art. 781
-
-Krankheitsbekämpfung
 
 Ausnahmen
 
@@ -1296,9 +1266,20 @@ Die zuständige kantonale Behörde kann Ausnahmen von den Vorgaben nach den
 Artikeln 6–6b bewilligen, wenn:
 a.
 
+80
+81
+
 überwiegende öffentliche Interessen dies gebieten; und
 
+Eingefügt durch Ziff. I der V vom 27. Mai 2020 (Transitionsschritt 3: Weitere Lockerungen), in Kraft seit 6. Juni 2020 (AS 2020 1815).
+Fassung gemäss Ziff. I der V vom 27. Mai 2020 (Transitionsschritt 3: Weitere Lockerungen), in Kraft seit 6. Juni 2020 (AS 2020 1815).
+
+19
+
+818.101.24
 b.
+
+Krankheitsbekämpfung
 
 vom Veranstalter oder Betreiber ein Schutzkonzept nach Artikel 6d vorgelegt wird, das zusätzlich spezifische Präventionsmassnahmen umfasst, namentlich:
 1. Massnahmen zum Ausschluss von Personen, die krank sind oder sich
@@ -1329,17 +1310,23 @@ Grundversorgung durch die Post
 
 Das UVEK kann auf begründeten Antrag der Post die lokale, regionale oder überregionale vorübergehende Einschränkung oder die vorübergehende punktuelle Einstellung von Diensten der Grundversorgung in den Bereichen Postdienst und Dienstleistungen des Zahlungsverkehrs gemäss Postgesetz vom 17. Dezember 201086 (PG)
 genehmigen. Der Waren- und Zahlungsverkehr gemäss PG muss wenn immer möglich aufrechterhalten werden.
+Art. 7c87
 
-81
+Verbot von Menschenansammlungen im öffentlichen Raum
+
+1 Menschenansammlungen von mehr als 30 Personen im öffentlichen Raum, na-
+
+mentlich auf öffentlichen Plätzen, auf Spazierwegen und in Parkanlagen, sind verboten; ausgenommen sind Ansammlungen von Schulkindern auf Pausenplätzen.88
 82
 83
 84
 85
 86
+87
+88
 
 20
 
-Fassung gemäss Ziff. I der V vom 27. Mai 2020 (Transitionsschritt 3: Weitere Lockerungen), in Kraft seit 6. Juni 2020 (AS 2020 1815).
 Eingefügt durch Ziff. I der V vom 20. März 2020, in Kraft seit 21. März 2020
 (AS 2020 863).
 SR 783.01
@@ -1347,18 +1334,14 @@ SR 741.01
 Eingefügt durch Ziff. I der V vom 20. März 2020, in Kraft seit 21. März 2020
 (AS 2020 863).
 SR 783.0
+Eingefügt durch Ziff. I der V vom 20. März 2020, in Kraft seit 21. März 2020
+(AS 2020 863).
+Fassung gemäss Ziff. I der V vom 27. Mai 2020 (Transitionsschritt 3: Weitere Lockerungen), in Kraft seit 30. Mai 2020 (AS 2020 1815).
 
 COVID-19-Verordnung 2
 
-Art. 7c87
-
 818.101.24
 
-Verbot von Menschenansammlungen im öffentlichen Raum
-
-1 Menschenansammlungen von mehr als 30 Personen im öffentlichen Raum, na-
-
-mentlich auf öffentlichen Plätzen, auf Spazierwegen und in Parkanlagen, sind verboten; ausgenommen sind Ansammlungen von Schulkindern auf Pausenplätzen.88
 2 Bei Ansammlungen von bis zu 30 Personen sind die Empfehlungen des BAG
 betreffend Hygiene und soziale Distanz zu beachten; die Empfehlungen zur Distanz
 sind nicht anwendbar bei Personen, bei denen die Einhaltung unzweckmässig ist,
@@ -1388,9 +1371,13 @@ Ausnahmen für Kantone in besonderen Gefährdungslagen
 1 Besteht in einem Kanton aufgrund der epidemiologischen Situation eine besondere
 
 Gefahr für die Gesundheit der Bevölkerung, so kann der Bundesrat ihn auf begründetes Gesuch hin ermächtigen, für eine begrenzte Zeit und für bestimmte Regionen
+eine Einschränkung oder Einstellung der Tätigkeit bestimmter Wirtschaftsbranchen
+anzuordnen.
+2 Gesuche
 
-87
-88
+nach Absatz 1 können vom Bundesrat ganz oder teilweise bewilligt
+werden, wenn die folgenden Voraussetzungen erfüllt sind:
+
 89
 90
 91
@@ -1398,9 +1385,16 @@ Gefahr für die Gesundheit der Bevölkerung, so kann der Bundesrat ihn auf begr�
 93
 94
 
-Eingefügt durch Ziff. I der V vom 20. März 2020, in Kraft seit 21. März 2020
-(AS 2020 863).
-Fassung gemäss Ziff. I der V vom 27. Mai 2020 (Transitionsschritt 3: Weitere Lockerungen), in Kraft seit 30. Mai 2020 (AS 2020 1815).
+a.
+
+Der Kanton verfügt auch nach Unterstützung durch andere Kantone nicht
+über ausreichende Kapazitäten in der Gesundheitsversorgung.
+
+b.
+
+Die betroffenen Branchen sind mit hoher Wahrscheinlichkeit nicht in der
+Lage, die Präventionsmassnahmen nach Artikel 7d Absatz 1 umzusetzen.
+
 Fassung gemäss Ziff. I der V vom 27. Mai 2020 (Transitionsschritt 3: Weitere Lockerungen), in Kraft seit 30. Mai 2020 (AS 2020 1815).
 Eingefügt durch Ziff. I der V vom 20. März 2020, in Kraft seit 21. März 2020
 (AS 2020 863).
@@ -1414,26 +1408,9 @@ Abs. 4 und 5 in Kraft seit 28. März 2020 (AS 2020 1101).
 21
 
 818.101.24
+c.
 
 Krankheitsbekämpfung
-
-eine Einschränkung oder Einstellung der Tätigkeit bestimmter Wirtschaftsbranchen
-anzuordnen.
-2 Gesuche
-
-nach Absatz 1 können vom Bundesrat ganz oder teilweise bewilligt
-werden, wenn die folgenden Voraussetzungen erfüllt sind:
-a.
-
-Der Kanton verfügt auch nach Unterstützung durch andere Kantone nicht
-über ausreichende Kapazitäten in der Gesundheitsversorgung.
-
-b.
-
-Die betroffenen Branchen sind mit hoher Wahrscheinlichkeit nicht in der
-Lage, die Präventionsmassnahmen nach Artikel 7d Absatz 1 umzusetzen.
-
-c.
 
 Die Sozialpartner stimmen den in Absatz 1 vorgesehenen Massahmen nach
 Anhörung zu.
@@ -1468,24 +1445,6 @@ Behörden den Zutritt zu den Räumlichkeiten und Örtlichkeiten zu gewähren.97
 3 Die Anordnungen der zuständigen kantonalen Behörden bei deren Kontrollen vor
 
 Ort sind unverzüglich umzusetzen.
-
-95
-96
-97
-
-22
-
-Fassung gemäss Ziff. I der V vom 1. April 2020, in Kraft seit 2. April 2020
-(AS 2020 1131).
-Fassung gemäss Ziff. I der V vom 1. April 2020, in Kraft seit 2. April 2020
-(AS 2020 1131).
-Fassung gemäss Ziff. I der V vom 1. April 2020, in Kraft seit 2. April 2020
-(AS 2020 1131).
-
-COVID-19-Verordnung 2
-
-818.101.24
-
 Art. 998
 
 4. Kapitel: Gesundheitsversorgung99
@@ -1494,7 +1453,32 @@ Art. 10
 Meldepflicht100
 
 Die Kantone sind verpflichtet, dem KSD regelmässig Folgendes zu melden:
+95
+
+Fassung gemäss Ziff. I der V vom 1. April 2020, in Kraft seit 2. April 2020
+(AS 2020 1131).
+96
+Fassung gemäss Ziff. I der V vom 1. April 2020, in Kraft seit 2. April 2020
+(AS 2020 1131).
+97
+Fassung gemäss Ziff. I der V vom 1. April 2020, in Kraft seit 2. April 2020
+(AS 2020 1131).
+98
+Aufgehoben durch Ziff. I der V vom 1. April 2020, mit Wirkung seit 2. April 2020
+(AS 2020 1131).
+99
+Fassung gemäss Ziff. I der V vom 1. April 2020, in Kraft seit 2. April 2020
+(AS 2020 1131).
+100 Eingefügt durch Ziff. I der V vom 16. März 2020, in Kraft seit 17. März 2020
+(AS 2020 783).
+
+22
+
+COVID-19-Verordnung 2
+
 a.
+
+818.101.24
 
 Gesamtzahl und Auslastung der Spitalbetten;
 
@@ -1520,10 +1504,14 @@ Art. 10a104
 Spitäler und Kliniken105
 
 1 ...106
+2 Die Kantone stellen sicher, dass in Spitälern und Kliniken im stationären Bereich
 
-98
-99
-100
+für COVID-19-Patientinnen und -Patienten sowie für weitere medizinisch dringend
+angezeigte Untersuchungen und Behandlungen ausreichende Kapazitäten (namentlich Betten und Fachpersonal) zur Verfügung stehen, insbesondere in den Abteilungen der Intensivpflege und der Allgemeinen Inneren Medizin.107
+3 Sie können zu diesem Zweck die Spitäler und Kliniken verpflichten:
+
+a.
+
 101
 102
 103
@@ -1531,12 +1519,11 @@ Spitäler und Kliniken105
 105
 106
 
-Aufgehoben durch Ziff. I der V vom 1. April 2020, mit Wirkung seit 2. April 2020
-(AS 2020 1131).
-Fassung gemäss Ziff. I der V vom 1. April 2020, in Kraft seit 2. April 2020
-(AS 2020 1131).
-Eingefügt durch Ziff. I der V vom 16. März 2020, in Kraft seit 17. März 2020
-(AS 2020 783).
+107
+
+ihre Kapazitäten im stationären Bereich zur Verfügung zu stellen oder auf
+Abruf bereitzuhalten; und
+
 Fassung gemäss Ziff. I der V vom 1. April 2020, in Kraft seit 2. April 2020
 (AS 2020 1131).
 Fassung gemäss Ziff. I der V vom 1. April 2020, in Kraft seit 2. April 2020
@@ -1549,25 +1536,15 @@ Bereich der Gesundheitsversorgung), in Kraft seit 27. April 2020 (AS 2020 1333).
 Aufgehoben durch Ziff. I der V vom 22. April 2020 (Transitionsschritt 1; Lockerungen
 im Bereich der Gesundheitsversorgung), mit Wirkung seit 27. April 2020
 (AS 2020 1333).
+Fassung gemäss Ziff. I der V vom 22. April 2020 (Transitionsschritt 1; Lockerungen im
+Bereich der Gesundheitsversorgung), in Kraft seit 27. April 2020 (AS 2020 1333).
 
 23
 
 818.101.24
+b.
 
 Krankheitsbekämpfung
-
-2 Die Kantone stellen sicher, dass in Spitälern und Kliniken im stationären Bereich
-
-für COVID-19-Patientinnen und -Patienten sowie für weitere medizinisch dringend
-angezeigte Untersuchungen und Behandlungen ausreichende Kapazitäten (namentlich Betten und Fachpersonal) zur Verfügung stehen, insbesondere in den Abteilungen der Intensivpflege und der Allgemeinen Inneren Medizin.107
-3 Sie können zu diesem Zweck die Spitäler und Kliniken verpflichten:
-
-a.
-
-ihre Kapazitäten im stationären Bereich zur Verfügung zu stellen oder auf
-Abruf bereitzuhalten; und
-
-b.
 
 medizinisch nicht dringend angezeigte Untersuchungen und Behandlungen
 zu beschränken oder einzustellen.108
@@ -1588,7 +1565,13 @@ nach den Artikeln 31 Absatz 1 sowie 36 EpG.
 
 durch den Kanton, in dem die betroffene Person Wohnsitz hat.
 
-107
+5. Kapitel:115 Besonders gefährdete Personen116
+Art. 10b
+
+Grundsatz
+
+1 ...117
+
 108
 
 109
@@ -1600,11 +1583,12 @@ durch den Kanton, in dem die betroffene Person Wohnsitz hat.
 
 113
 114
+115
+116
+117
 
 24
 
-Fassung gemäss Ziff. I der V vom 22. April 2020 (Transitionsschritt 1; Lockerungen im
-Bereich der Gesundheitsversorgung), in Kraft seit 27. April 2020 (AS 2020 1333).
 Eingefügt durch Ziff. I der V vom 20. März 2020 (AS 2020 863). Fassung gemäss Ziff. I
 der V vom 22. April 2020 (Transitionsschritt 1; Lockerungen im Bereich
 der Gesundheitsversorgung), in Kraft seit 27. April 2020 (AS 2020 1333).
@@ -1619,17 +1603,16 @@ Abrufbar unter www.bag.admin.ch > Krankheiten > Infektionskrankheiten bekämpfen
 Meldesysteme für Infektionskrankheiten > Meldepflichtige Infektionskrankheiten > Meldeformulare.
 SR 832.10
 SR 832.20
+Eingefügt durch Ziff. I der V vom 16. März 2020, in Kraft seit 17. März 2020
+(AS 2020 783).
+Fassung gemäss Ziff. I der V vom 1. April 2020, in Kraft seit 2. April 2020
+(AS 2020 1131).
+Aufgehoben durch Ziff. I der V vom 27. Mai 2020 (Transitionsschritt 3: Weitere Lockerungen), mit Wirkung seit 6. Juni 2020 (AS 2020 1815).
 
 COVID-19-Verordnung 2
 
 818.101.24
 
-5. Kapitel:115 Besonders gefährdete Personen116
-Art. 10b
-
-Grundsatz
-
-1 ...117
 2 Als besonders gefährdete Personen gelten Personen ab 65 Jahren und Personen, die
 
 insbesondere folgende Erkrankungen aufweisen: Bluthochdruck, Diabetes, HerzKreislauf-Erkrankungen, chronische Atemwegserkrankungen, Erkrankungen und
@@ -1656,29 +1639,29 @@ ihrer angestammten Tätigkeit vor Ort beschäftigt werden, wenn die folgenden Vo
 
 a.
 
-115
-116
-117
-118
-
-119
-
-120
-
 Der Arbeitsplatz ist so ausgestaltet, dass jeder enge Kontakt mit anderen
 Personen ausgeschlossen ist, namentlich indem ein Einzelraum oder ein klar
-Eingefügt durch Ziff. I der V vom 16. März 2020, in Kraft seit 17. März 2020
-(AS 2020 783).
-Fassung gemäss Ziff. I der V vom 1. April 2020, in Kraft seit 2. April 2020
-(AS 2020 1131).
-Aufgehoben durch Ziff. I der V vom 27. Mai 2020 (Transitionsschritt 3: Weitere Lockerungen), mit Wirkung seit 6. Juni 2020 (AS 2020 1815).
+abgegrenzter Arbeitsbereich unter Berücksichtigung des Mindestabstandes
+von 2 Metern zur Verfügung gestellt wird.
+
+b.
+
+In Fällen, in denen ein enger Kontakt nicht jederzeit vermieden werden
+kann, werden angemessene Schutzmassnahmen nach dem STOP-Prinzip ergriffen (Substitution, technische Massnahmen, organisatorische Massnahmen, persönliche Schutzausrüstung).
+
+4 Ist es nicht möglich, die betroffenen Arbeitnehmerinnen und Arbeitnehmer nach
+
+den Absätzen 1–3 zu beschäftigen, so weist ihnen der Arbeitgeber in Abweichung
+
+118
+
 Eingefügt durch Ziff. I der V vom 16. April 2020 (Transitionsschritt 1; besonders
 gefährdete Arbeitnehmer/innen; Pflichten der Arbeitgeber), in Kraft seit 17. April 2020
 (AS 2020 1249).
-Eingefügt durch Ziff. I der V vom 16. April 2020 (Transitionsschritt 1; besonders
+119 Eingefügt durch Ziff. I der V vom 16. April 2020 (Transitionsschritt 1; besonders
 gefährdete Arbeitnehmer/innen; Pflichten der Arbeitgeber), in Kraft seit 17. April 2020
 (AS 2020 1249).
-Fassung gemäss Ziff. I der V vom 16. April 2020 (Transitionsschritt 1; besonders
+120 Fassung gemäss Ziff. I der V vom 16. April 2020 (Transitionsschritt 1; besonders
 gefährdete Arbeitnehmer/innen; Pflichten der Arbeitgeber), in Kraft seit 17. April 2020
 (AS 2020 1249).
 
@@ -1688,16 +1671,6 @@ gefährdete Arbeitnehmer/innen; Pflichten der Arbeitgeber), in Kraft seit 17. Ap
 
 Krankheitsbekämpfung
 
-abgegrenzter Arbeitsbereich unter Berücksichtigung des Mindestabstandes
-von 2 Metern zur Verfügung gestellt wird.
-b.
-
-In Fällen, in denen ein enger Kontakt nicht jederzeit vermieden werden
-kann, werden angemessene Schutzmassnahmen nach dem STOP-Prinzip ergriffen (Substitution, technische Massnahmen, organisatorische Massnahmen, persönliche Schutzausrüstung).
-
-4 Ist es nicht möglich, die betroffenen Arbeitnehmerinnen und Arbeitnehmer nach
-
-den Absätzen 1–3 zu beschäftigen, so weist ihnen der Arbeitgeber in Abweichung
 vom Arbeitsvertrag bei gleicher Entlöhnung eine gleichwertige Ersatzarbeit vor Ort
 zu, bei der die Vorgaben nach Absatz 3 Buchstaben a und b erfüllt sind.
 5 Bevor der Arbeitgeber die vorgesehenen Massnahmen trifft, hört er die betroffenen
@@ -1725,25 +1698,12 @@ Art. 10f
 1 Sofern keine schwerere strafbare Handlung nach dem Strafgesetzbuch124 vorliegt,
 
 wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft, wer vorsätzlich:
-a.
 
 121
 
+a.
+
 eine nach Artikel 6 verbotene Veranstaltung organisiert oder durchführt;
-
-Aufgehoben durch Ziff. I der V vom 1. April 2020, mit Wirkung seit 2. April 2020
-(AS 2020 1131).
-122 Eingefügt durch Ziff. I der V vom 16. März 2020, in Kraft seit 17. März 2020
-(AS 2020 783).
-123 Fassung gemäss Ziff. I der V vom 1. April 2020, in Kraft seit 2. April 2020
-(AS 2020 1131).
-124 SR 311.0
-
-26
-
-COVID-19-Verordnung 2
-
-818.101.24
 
 b.
 
@@ -1759,6 +1719,20 @@ d.
 
 als Veranstalter oder verantwortliche Person die Vorgaben für die Durchführung von Kundgebungen oder Unterschriftensammlungen nach Artikel 6b
 nicht einhält oder umsetzt;
+
+Aufgehoben durch Ziff. I der V vom 1. April 2020, mit Wirkung seit 2. April 2020
+(AS 2020 1131).
+122 Eingefügt durch Ziff. I der V vom 16. März 2020, in Kraft seit 17. März 2020
+(AS 2020 783).
+123 Fassung gemäss Ziff. I der V vom 1. April 2020, in Kraft seit 2. April 2020
+(AS 2020 1131).
+124 SR 311.0
+
+26
+
+COVID-19-Verordnung 2
+
+818.101.24
 
 e.
 
@@ -1782,6 +1756,8 @@ d.129 ... .130
 a.132 Verstösse gegen das Verbot von Menschenansammlungen im öffentlichen
 Raum nach Artikel 7c Absatz 1;
 b.133 ...
+c.134 ... .135
+4 ...136
 
 125
 126
@@ -1794,6 +1770,11 @@ b.133 ...
 131
 132
 133
+134
+
+135
+
+136
 
 Fassung gemäss Ziff. I der V vom 27. Mai 2020 (Transitionsschritt 3: Weitere Lockerungen), in Kraft seit 6. Juni 2020 (AS 2020 1815).
 Fassung gemäss Ziff. I der V vom 27. Mai 2020 (Transitionsschritt 3: Weitere Lockerungen), in Kraft seit 30. Mai 2020 (AS 2020 1815 1835).
@@ -1809,6 +1790,16 @@ SR 314.1
 Fassung gemäss Ziff. I der V vom 27. Mai 2020 (Transitionsschritt 3: Weitere Lockerungen), in Kraft seit 30. Mai 2020 (AS 2020 1815 1835).
 Aufgehoben durch Ziff. I der V vom 12. Juni 2020 (Einreise freizügigkeitsberechtigter
 Personen), mit Wirkung seit 15. Juni 2020 (AS 2020 2099).
+Eingefügt durch Ziff. I der V vom 8. Mai 2020 (Transitionsschritt 2: Lockerungen im
+Migrationsbereich) (AS 2020 1505). Aufgehoben durch Ziff. I der V vom 12. Juni 2020
+(Einreise freizügigkeitsberechtigter Personen), mit Wirkung seit 15. Juni 2020
+(AS 2020 2099).
+Eingefügt durch Ziff. I der V vom 20. März 2020 (AS 2020 863). Fassung gemäss Ziff. I
+der V vom 1. April 2020 (Kanalisierung des Grenzverkehrs), in Kraft seit 2. April 2020
+(AS 2020 1137).
+Eingefügt durch Ziff. I der V vom 1. April 2020 (Kanalisierung des Grenzverkehrs)
+(AS 2020 1137). Aufgehoben durch Ziff. I der V vom 8. Mai 2020 (Transitionsschritt 2:
+Lockerungen im Migrationsbereich), mit Wirkung seit 11. Mai 2020 (AS 2020 1505).
 
 27
 
@@ -1816,8 +1807,6 @@ Personen), mit Wirkung seit 15. Juni 2020 (AS 2020 2099).
 
 Krankheitsbekämpfung
 
-c.134 ... .135
-4 ...136
 5 ...137
 
 7. Kapitel: Schlussbestimmungen138
@@ -1841,12 +1830,10 @@ für die Dauer von 6 Monaten ab Inkrafttreten nach Absatz 1.140
 4 ...141
 5 ...142
 6 ...143
+7 ...144
 
-134
-
-135
-
-136
+8 ...145
+9 ...146
 
 137
 
@@ -1856,19 +1843,14 @@ für die Dauer von 6 Monaten ab Inkrafttreten nach Absatz 1.140
 141
 142
 143
+144
+
+145
+
+146
 
 28
 
-Eingefügt durch Ziff. I der V vom 8. Mai 2020 (Transitionsschritt 2: Lockerungen im
-Migrationsbereich) (AS 2020 1505). Aufgehoben durch Ziff. I der V vom 12. Juni 2020
-(Einreise freizügigkeitsberechtigter Personen), mit Wirkung seit 15. Juni 2020
-(AS 2020 2099).
-Eingefügt durch Ziff. I der V vom 20. März 2020 (AS 2020 863). Fassung gemäss Ziff. I
-der V vom 1. April 2020 (Kanalisierung des Grenzverkehrs), in Kraft seit 2. April 2020
-(AS 2020 1137).
-Eingefügt durch Ziff. I der V vom 1. April 2020 (Kanalisierung des Grenzverkehrs)
-(AS 2020 1137). Aufgehoben durch Ziff. I der V vom 8. Mai 2020 (Transitionsschritt 2:
-Lockerungen im Migrationsbereich), mit Wirkung seit 11. Mai 2020 (AS 2020 1505).
 Eingefügt durch Ziff. I der V vom 16. April 2020 (Einschränkung der Ein- und Ausfuhr
 von Waren) (AS 2020 1245). Aufgehoben durch Ziff. I der V vom 12. Juni 2020 (Einreise
 freizügigkeitsberechtigter Personen), mit Wirkung seit 15. Juni 2020 (AS 2020 2099).
@@ -1883,30 +1865,6 @@ Aufgehoben durch Ziff. I der V vom 16. März 2020, mit Wirkung seit 17. März 20
 (AS 2020 783).
 Eingefügt durch Ziff. I der V vom 16. März 2020 (AS 2020 783). Aufgehoben durch
 Ziff. I der V vom 8. April 2020, mit Wirkung seit 9. April 2020 (AS 2020 1199).
-
-COVID-19-Verordnung 2
-
-818.101.24
-
-7 ...144
-
-8 ...145
-9 ...146
-10 Das 3. Kapitel (Art. 5–8) sowie Artikel 10f Absätze 1, 2 Buchstabe a und 3 Buchstabe a gelten unter dem Vorbehalt der folgenden Absätze bis zum 5. Juli 2020.147
-11 Artikel 6f gilt bis zum 30. Juni 2020.148
-12 Artikel 6 Absatz 1 gilt bis zum 31. August 2020.149
-
-144
-
-145
-
-146
-
-147
-
-148
-149
-
 Eingefügt durch Ziff. I der V vom 8. April 2020 (AS 2020 1199). Aufgehoben durch
 Ziff. I der V vom 16. April 2020 (Transitionsschritt 1; besonders gefährdete Arbeitnehmer/innen; Pflichten der Arbeitgeber), mit Wirkung seit 27. April 2020 (AS 2020 1249).
 Eingefügt durch Ziff. I der V vom 16. April 2020 (Transitionsschritt 1; besonders
@@ -1917,12 +1875,23 @@ Eingefügt durch Ziff. I der V vom 29. April 2020 (Transitionsschritt 2: Schulen
 Einkaufsläden sowie Sportbereich) (AS 2020 1401). Aufgehoben durch Ziff. I der V vom
 27. Mai 2020 (Transitionsschritt 3: Weitere Lockerungen), mit Wirkung seit 6. Juni 2020
 (AS 2020 1815).
+
+COVID-19-Verordnung 2
+
+818.101.24
+
+10 Das 3. Kapitel (Art. 5–8) sowie Artikel 10f Absätze 1, 2 Buchstabe a und 3 Buchstabe a gelten unter dem Vorbehalt der folgenden Absätze bis zum 5. Juli 2020.147
+11 Artikel 6f gilt bis zum 30. Juni 2020.148
+12 Artikel 6 Absatz 1 gilt bis zum 31. August 2020.149
+
+147
+
 Eingefügt durch Ziff. I der V vom 29. April 2020 (Transitionsschritt 2: Schulen und
 Einkaufsläden sowie Sportbereich) (AS 2020 1401). Fassung gemäss Ziff. I der V vom
 27. Mai 2020 (Transitionsschritt 3: Weitere Lockerungen), in Kraft seit 6. Juni 2020
 (AS 2020 1815).
-Eingefügt durch Ziff. I der V vom 27. Mai 2020 (Transitionsschritt 3: Weitere Lockerungen), in Kraft seit 6. Juni 2020 (AS 2020 1815).
-Eingefügt durch Ziff. I der V vom 27. Mai 2020 (Transitionsschritt 3: Weitere Lockerungen), in Kraft seit 6. Juni 2020 (AS 2020 1815).
+148 Eingefügt durch Ziff. I der V vom 27. Mai 2020 (Transitionsschritt 3: Weitere Lockerungen), in Kraft seit 6. Juni 2020 (AS 2020 1815).
+149 Eingefügt durch Ziff. I der V vom 27. Mai 2020 (Transitionsschritt 3: Weitere Lockerungen), in Kraft seit 6. Juni 2020 (AS 2020 1815).
 
 29
 
