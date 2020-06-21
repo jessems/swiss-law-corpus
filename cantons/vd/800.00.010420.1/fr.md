@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "800.00.010420.1"
 title: "ARRÊTÉ sur l'organisation du système de soins pendant la phase de lutte contre le coronavirus (COVID-19)"
 lang: "fr"
-version: "2020-04-02"
-source: "https://www.lexfind.ch/tolv/185753/fr"
+version: "2020-06-22"
+source: "https://www.lexfind.ch/tolv/189323/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32408"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 02.04.2020 (Actuelle)
-Document généré le : 07.04.2020
+Entrée en vigueur dès le 22.06.2020 (Actuelle)
+Document généré le : 16.07.2020
 
 ARRÊTÉ
 800.00.010420.1
@@ -27,7 +27,6 @@ du Conseil d'Etat
 vu la loi sur la protection de la population
 vu la loi sur la santé publique
 vu le préavis du Département de la santé et de l'action sociale
-
 arrête
 Art. 1
 
@@ -189,11 +188,15 @@ loi sur la santé publique sont réservées.
 
 Art. 12
 
-Entrée en vigueur
+Entrée en vigueur 1
 
-1 Le présent arrêté entre en vigueur le 2 avril 2020 et est en vigueur jusqu'au 19 avril 2020.
-2 Si la validité de l'arrêté COVID-19 est prolongée au-delà du 19 avril 2020, celle du présent arrêté est
+1 Le présent arrêté entre en vigueur le 2 avril 2020.
+2 Il est en vigueur jusqu'à l'entrée en vigueur du décret sur l'organisation du système de soins pendant
 
-automatiquement prolongée dans la même mesure.
+la phase de lutte contre le coronavirus.
+
+1
+
+Modifié par le arrêté du 01.07.2020 entré en vigueur le 22.06.2020
 
 3
