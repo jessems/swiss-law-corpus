@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "701.1"
 title: "Beschluss des Kantonsrates über die Festsetzung des revidierten kantonalen Richtplans"
 lang: "de"
-version: "2019-10-28"
-source: "https://zh.odat.ch/cc/701.1-108.html"
+version: "2020-06-22"
+source: "https://zh.odat.ch/cc/701.1-110.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23051"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -33,6 +33,9 @@ OS 69, 210
 | Beschluss des Kantonsrates über die Teilrevision des kantonalen Richtplans (Kapitel 4, Verkehr, Ausbau A1, Baltenswil–Töss) vom 27. März 2017 | OS 74, 164 |
 | Beschluss des Kantonsrates über die Teilrevision des kantonalen Richtplans (Kapitel 4, Verkehr, Depot Limmattalbahn) vom 27. März 2017 | OS 74, 165 |
 
-| Beschluss des Kantonsrates über die Teilrevision des kantonalen Richtplans (Kapitel 4, Verkehr, Lückenschliessung Oberlandautobahn) vom 29. Mai 2017 Beschluss des Kantonsrates über die Teilrevision des kantonalen Richtplans (Kapitel 4, Verkehr, Zentrumserschliessung Neuhegi-Grüze) vom 7. Juli 2017 | OS 74, 166 OS 74, 167 |
+| Beschluss des Kantonsrates über die Teilrevision des kantonalen Richtplans (Kapitel 4, Verkehr, Lückenschliessung Oberlandautobahn) vom 29. Mai 2017 | OS 74, 166 |
 |---|---|
+| Beschluss des Kantonsrates über die Teilrevision des kantonalen Richtplans (Kapitel 4, Verkehr, Zentrumserschliessung Neuhegi-Grüze) vom 7. Juli 2017 | OS 74, 167 |
 | Beschluss des Kantonsrates über die Teilrevision 2015 des kantonalen Richtplans vom 22. Oktober 2018 Beschluss des Kantonsrates über die Teilrevision 2016 des kantonalen Richtplans, Kapitel 2 «Siedlung», Kapitel 3 «Landschaft» und Kapitel 6 «Öffentliche Bauten und Anlagen» vom 28. Oktober 2019 Beschluss des Kantonsrates über die Teilrevision 2016 des kantonalen Richtplans, Kapitel 4 «Verkehr» und Kapitel 5 «Versorgung, Entsorgung» vom 28. Oktober 2019 | OS 75, 244 OS 75, 245 OS 75, 246 |
+| Beschluss des Kantonsrates über die Teilrevision 2016 des kantonalen Richtplans, Kapitel 4 «Verkehr – Rosengartentram und Rosengartentunnel» vom 25. März 2019 | OS 75, 449 |
+| Beschluss des Kantonsrates über die Teilrevision 2017 des kantonalen Richtplans, Kapitel 4 «Verkehr» vom 22. Juni 2020 | OS 75, 450 |
