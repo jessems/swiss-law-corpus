@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "701.1"
 title: "Beschluss des Kantonsrates über die Festsetzung des revidierten kantonalen Richtplans"
 lang: "de"
-version: "2019-10-28"
-source: "https://www.lexfind.ch/tolv/187411/de"
+version: "2020-06-22"
+source: "https://www.lexfind.ch/tolv/191226/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23051"
 format: "pdf"
 ---
@@ -47,7 +47,7 @@ Beschluss des Kantonsrates über die Teilrevision
 des kantonalen Richtplans (Kapitel 4, Verkehr,
 Depot Limmattalbahn) vom 27. März 2017
 
-1. 4. 20 - 108
+1. 10. 20 - 110
 
 OS 72, 181
 
@@ -83,6 +83,13 @@ Beschluss des Kantonsrates über die Teilrevision 2016
 des kantonalen Richtplans, Kapitel 4 «Verkehr»
 und Kapitel 5 «Versorgung, Entsorgung»
 vom 28. Oktober 2019
+Beschluss des Kantonsrates
+über die Teilrevision 2016 des kantonalen Richtplans,
+Kapitel 4 «Verkehr – Rosengartentram
+und Rosengartentunnel» vom 25. März 2019
+Beschluss des Kantonsrates
+über die Teilrevision 2017 des kantonalen Richtplans,
+Kapitel 4 «Verkehr» vom 22. Juni 2020
 
 2
 
@@ -94,3 +101,7 @@ OS 75, 244
 OS 75, 245
 
 OS 75, 246
+
+OS 75, 449
+
+OS 75, 450
