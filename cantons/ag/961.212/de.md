@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "961.212"
 title: "Sonderverordnung 2 zur Abfederung der wirtschaftlichen Auswirkungen der COVID-19-Pandemie"
 lang: "de"
-version: "2020-05-11"
-source: "https://www.lexfind.ch/tolv/188139/de"
+version: "2020-06-22"
+source: "https://www.lexfind.ch/tolv/188778/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32466"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Sonderverordnung 2 zur Abfederung der wirtschaftlichen
 Auswirkungen der COVID-19-Pandemie (SonderV 20-2)
-Vom 15. April 2020 (Stand 11. Mai 2020)
+Vom 15. April 2020 (Stand 22. Juni 2020)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 91 Abs. 4 der Kantonsverfassung und Art. 9 Abs. 1 der Verordnung
@@ -36,7 +36,8 @@ die Gewährung von höheren Kreditausfallgarantien oder nicht rückzahlbaren
 Geldleistungen des Kantons an aargauische Unternehmen in Härtefällen,
 d) * Ausfallentschädigungen zugunsten von aargauischen Kulturunternehmen und
 Kulturschaffenden,
-e) * Bürgschaften an innovative Startups in Kooperation mit dem Bund.
+e) * Bürgschaften an innovative Startups in Kooperation mit dem Bund,
+f) * Entschädigungen im freiwilligen Schulsport.
 2
 Es besteht kein Rechtsanspruch auf Leistungen gemäss dieser Verordnung. Die
 Ausrichtung von Leistungen erfolgt nur im Rahmen der vorhandenen Mittel und in
@@ -55,9 +56,9 @@ AGS 2020/5-10
 § 2
 Begriffe
 1
-Als gesuchsberechtigte aargauische Unternehmen gelten alle Einzelfirmen, Kollektiv- und Kommanditgesellschaften sowie alle juristischen Personen, die vor dem
-1. März 2020 gegründet wurden, ihr Hauptsteuerdomizil im Kanton Aargau haben
-und nicht mehr als 250 Mitarbeitende beschäftigen.
+Als gesuchsberechtigte aargauische Unternehmen gelten alle Einzelfirmen,
+Kollektiv- und Kommanditgesellschaften sowie alle juristischen Personen, die vor
+dem 1. März 2020 gegründet wurden, ihr Hauptsteuerdomizil im Kanton Aargau haben und nicht mehr als 250 Mitarbeitende beschäftigen.
 2
 Die Anzahl an Mitarbeitenden entspricht der Anzahl an Vollzeitäquivalenten im
 Zeitpunkt des Unterstützungsgesuchs.
@@ -79,13 +80,14 @@ d) * keine öffentliche Notfall-Unterstützung des Bundes erhalten und
 e) * müssen den gemäss Art. 3 der Verordnung zur Gewährung von Krediten und
 Solidarbürgschaften in Folge des Coronavirus (COVID-19-Solidarbürgschaftsverordnung) vom 25. März 2020 1) verfügbaren Kredit zu mindestens
 50 % beantragt oder erhalten haben.
+2
+Die Voraussetzung gemäss Absatz 1 lit. d gilt nicht für Gesuche um Leistungen gemäss § 7. *
 
 2.2 Sofortzahlungen
 § 4
 Sofortzahlungen des Kantons
 1
-Die nichtrückzahlbare Sofortzahlung gemäss § 1 Abs. 1 lit. a beträgt pro Unternehmen 5'000 Franken als Grundbetrag und 500 Franken pro Vollzeitäquivalent,
-maximal 10'000 Franken.
+Die nichtrückzahlbare Sofortzahlung gemäss § 1 Abs. 1 lit. a beträgt pro Unternehmen 5'000 Franken als Grundbetrag und 500 Franken pro Vollzeitäquivalent, maximal 10'000 Franken.
 
 1)
 
@@ -117,9 +119,7 @@ der gemäss der COVID-19-Solidarbürgschaftsverordnung gewährleistete Kredit ma
 Der Widerruf des Auszahlungsentscheids und die Rückforderung des ausbezahlten
 Betrags wegen falscher Angaben des Unternehmens bleiben vorbehalten.
 4
-Gesuche auf Sofortzahlung sind bis spätestens 30. Juni 2020 einzureichen und
-können formell auf dem zur Verfügung stehenden elektronischen Behördenportal
-abgewickelt werden.
+Gesuche auf Sofortzahlung sind bis spätestens 30. Juni 2020 einzureichen und können formell auf dem zur Verfügung stehenden elektronischen Behördenportal abgewickelt werden.
 
 2.3 Gewährung von Kreditausfallgarantien
 § 5
@@ -129,13 +129,12 @@ Der Kanton gewährt gemäss § 1 Abs. 1 lit. b gegenüber der teilnehmenden Gesc
 85 % eines Kredits von mindestens 50'000 Franken bis höchstens 500'000 Franken.
 Der Kredit darf nicht mehr als 10 % des Umsatzerlöses im Jahr 2019 betragen.
 2
-Die Dauer einer Kreditausfallgarantie gemäss dieser Verordnung beträgt fünf Jahre. Vorbehalten bleibt Absatz 3.
+Die Dauer einer Kreditausfallgarantie gemäss dieser Bestimmung beträgt fünf Jahre. Vorbehalten bleibt Absatz 3. *
 3
 Die gemäss dieser Bestimmung mit kantonaler Kreditausfallgarantie gewährten
 Kredite sind entsprechend der Vorschriften von Art. 13 Abs. 3 Buchstaben b und c
 der COVID-19-Solidarbürgschaftsverordnung zu verzinsen und innerhalb von fünf
-Jahren vollständig zu amortisieren. Bedeutet die fristgerechte Amortisation eine
-erhebliche Härte für das kreditnehmende Unternehmen, kann die teilnehmende Bank
+Jahren vollständig zu amortisieren. Bedeutet die fristgerechte Amortisation eine erhebliche Härte für das kreditnehmende Unternehmen, kann die teilnehmende Bank
 die Frist mit Zustimmung des Departements Finanzen und Ressourcen (DFR) einmal
 um zwei Jahre verlängern.
 
@@ -144,7 +143,7 @@ um zwei Jahre verlängern.
 961.212
 4
 
-Die Kreditausfallgarantie des Kantons deckt längstens Kredite, die bis am 30. September 2020 vergeben werden. Als Vergabedatum gilt die Zustellung des Kreditantrags an die Abwicklungsgesellschaft gemäss § 9.
+Die Kreditausfallgarantie des Kantons deckt längstens Kredite, die bis am 30. Sep tember 2020 vergeben werden. Als Vergabedatum gilt die Zustellung des Kreditantrags an die Abwicklungsgesellschaft gemäss § 9.
 § 6
 Voraussetzungen und Bedingungen für Kredite mit Kreditausfallgarantie
 1
@@ -162,11 +161,9 @@ der COVID-19-Solidarbürgschaftsverordnung einhalten.
 § 7
 Leistungen für Härtefälle
 1
-Die subsidiären finanziellen Leistungen in Härtefällen gemäss § 1 Abs. 1 lit. c
-bestehen entweder aus individuellen Kreditausfallgarantien des Kantons zugunsten
-der Geschäftsbanken von aargauischen Unternehmen zwischen 85 % und 100 % von
-zusätzlichen Überbrückungskrediten bis zu maximal 1 Million Franken oder aus
-einer nicht rückzahlbaren Direktzahlung von maximal 20'000 Franken pro Unternehmen.
+Die subsidiären finanziellen Leistungen in Härtefällen gemäss § 1 Abs. 1 lit. c bestehen entweder aus individuellen Kreditausfallgarantien des Kantons zugunsten der
+Geschäftsbanken von aargauischen Unternehmen zwischen 85 % und 100 % von zusätzlichen Überbrückungskrediten bis zu maximal 1 Million Franken oder aus einer
+nicht rückzahlbaren Direktzahlung von maximal 20'000 Franken pro Unternehmen.
 2
 Über die Art der subsidiären finanziellen Leistungen wird unter Berücksichtigung
 der konkreten Situation des gesuchstellenden Unternehmens im Einzelfall entschieden.
@@ -178,14 +175,13 @@ b)
 c)
 im Jahr 2019 einen Umsatzerlös von mindestens 100'000 Franken erzielt haben und
 d)
-ihre Inhaberinnen und Inhaber dürfen keine Nebeneinkünfte (inkl. Renten/AHV) von mehr als 40'000 Franken jährlich erzielen, wenn es sich beim
-Unternehmen um eine Einzelfirma, eine Kollektiv- oder eine Kommanditgesellschaft handelt.
+ihre Inhaberinnen und Inhaber dürfen keine Nebeneinkünfte (inkl.
+Renten/AHV) von mehr als 40'000 Franken jährlich erzielen, wenn es sich
+beim Unternehmen um eine Einzelfirma, eine Kollektiv- oder eine Kommanditgesellschaft handelt.
 4
 Das gesuchstellende Unternehmen darf keine Leistungen gemäss den §§ 4–6 empfangen haben.
 5
-Gesuche um Leistungen für Härtefälle sind bis spätestens 30. September 2020
-einzureichen und können formell auf dem zur Verfügung stehenden elektronischen
-Behördenportal abgewickelt werden.
+Gesuche um Leistungen für Härtefälle sind bis spätestens 30. September 2020 einzureichen und können formell auf dem zur Verfügung stehenden elektronischen Behördenportal abgewickelt werden.
 
 4
 
@@ -194,14 +190,13 @@ Behördenportal abgewickelt werden.
 § 8
 Aufgabenübertragung an die Hightech Zentrum Aargau AG
 1
-Der Vollzug der Sofortzahlungen gemäss § 4 und der Leistungen für Härtefälle
-gemäss § 7 ist der Hightech Zentrum Aargau AG mit Sitz in Brugg übertragen.
+Der Vollzug der Sofortzahlungen gemäss § 4 und der Leistungen für Härtefälle gemäss § 7 ist der Hightech Zentrum Aargau AG mit Sitz in Brugg übertragen.
 2
 Die Hightech Zentrum Aargau AG kann Dritte zur Unterstützung bei Beratung und
 Gesuchsbearbeitung beiziehen.
 3
-Die Hightech Zentrum Aargau AG stellt über die Gesuche betreffend Sofortzahlung gemäss § 4 und betreffend Leistungen für Härtefälle gemäss § 7 Antrag an das
-Departement Volkswirtschaft und Inneres (DVI).
+Die Hightech Zentrum Aargau AG stellt über die Gesuche betreffend Sofortzahlung
+gemäss § 4 und betreffend Leistungen für Härtefälle gemäss § 7 Antrag an das Departement Volkswirtschaft und Inneres (DVI).
 4
 Der Kanton übernimmt die Verwaltungskosten, die der Hightech Zentrum Aargau
 AG durch die Aufgabenerfüllung entstehen. Massgeblich ist der zwischen der Hightech Zentrum Aargau AG und dem Kanton geschlossene Vertrag.
@@ -212,9 +207,8 @@ Zum Vollzug der Kreditausfallgarantien gemäss den §§ 5 und 7 zieht der Kanton
 eine private Treuhandgesellschaft als Stellvertreterin bei (Abwicklungsgesellschaft).
 2
 
-Die Abwicklungsgesellschaft prüft den von der kreditgebenden Geschäftsbank
-vorgelegten Kreditantrag mit der Selbstdeklaration des kreditnehmenden Unternehmens auf Doppelerfassungen. Stellt sie bei der Prüfung eine Mehrfacherfassung fest,
-informiert sie umgehend die betroffenen Banken, die ihrerseits die noch nicht ausgenützten Kredite sistieren beziehungsweise stornieren.
+Die Abwicklungsgesellschaft prüft den von der kreditgebenden Geschäftsbank vorgelegten Kreditantrag mit der Selbstdeklaration des kreditnehmenden Unternehmens
+auf Doppelerfassungen. Stellt sie bei der Prüfung eine Mehrfacherfassung fest, informiert sie umgehend die betroffenen Banken, die ihrerseits die noch nicht aus genützten Kredite sistieren beziehungsweise stornieren.
 3
 Die Abwicklungsgesellschaft unterstützt die Hightech Zentrum Aargau AG bei der
 Beratung und Antragsstellung für Leistungen für Härtefälle gemäss § 7.
@@ -237,21 +231,20 @@ Sie übermitteln der Abwicklungsgesellschaft die Kreditantragsformulare.
 3
 Sie berichten der Abwicklungsgesellschaft periodisch über Amortisations- und
 Zinszahlungsrückstände der gemäss den §§ 5–7 gewährten Kredite.
-
 5
 
 961.212
 4
 
 Die Rechte und Pflichten der kreditgebenden Geschäftsbanken der aargauischen
-Unternehmen und ihr Verhältnis zum Kanton richten sich im Übrigen nach dem
-zwischen dem Kanton Aargau und verschiedenen Banken abgeschlossenen globalen
+Unternehmen und ihr Verhältnis zum Kanton richten sich im Übrigen nach dem zwischen dem Kanton Aargau und verschiedenen Banken abgeschlossenen globalen
 Kreditausfallgarantievertrag.
 § 11
 Aufgaben der Departemente DVI und DFR
 1
-Das DVI entscheidet über die Anträge der Hightech Zentrum Aargau AG betreffend Gesuche betreffend Sofortzahlungen und betreffend Leistungen für Härtefälle.
-Es weist das DFR zur Zahlung zugunsten des unterstützten Unternehmens an.
+Das DVI entscheidet über die Anträge der Hightech Zentrum Aargau AG betreffend
+Gesuche betreffend Sofortzahlungen und betreffend Leistungen für Härtefälle. Es
+weist das DFR zur Zahlung zugunsten des unterstützten Unternehmens an.
 2
 Bei ganz oder teilweise abgewiesenen Gesuchen gemäss Abs. 1 erlässt das DVI
 einen begründeten Entscheid mit Rechtsmittelbelehrung. Rechtsmittelinstanz ist der
@@ -260,7 +253,7 @@ Regierungsrat.
 Das DVI widerruft die Entscheide betreffend Sofortzahlungen und Leistungen für
 Härtefälle, wenn im Rahmen der Selbstdeklaration falsche Angaben gemacht wurden.
 4
-Das DFR nimmt die gemäss den Anweisungen des DVI gemäss Abs. 1 erforderlichen Zahlungen vor.
+Das DFR nimmt die gemäss den Anweisungen des DVI gemäss Abs. 1 erforderli chen Zahlungen vor.
 § 12
 Entbindung von Geheimhaltungsvorschriften und Datenschutz
 1
@@ -270,17 +263,18 @@ Aargau AG, die kreditgebende Bank und die zuständigen Amtsstellen von Bund und
 Kanton sowie die Abwicklungsgesellschaft von den Geheimhaltungsvorschriften,
 insbesondere vom Bankkunden-, Steuer- und Amtsgeheimnis zu entbinden.
 2
-Zur Erfüllung der Aufgaben gemäss dieser Verordnung können die Hightech Zentrum Aargau AG, die kreditgebenden Banken, die zuständigen Amtsstellen von Bund
-und Kanton sowie die Abwicklungsgesellschaft untereinander die notwendigen Daten austauschen. Das gesuchstellende aargauische Unternehmen hat diesem Datenaustausch zuzustimmen.
+Zur Erfüllung der Aufgaben gemäss dieser Verordnung können die Hightech
+Zentrum Aargau AG, die kreditgebenden Banken, die zuständigen Amtsstellen von
+Bund und Kanton sowie die Abwicklungsgesellschaft untereinander die notwendigen Daten austauschen. Das gesuchstellende aargauische Unternehmen hat diesem
+Datenaustausch zuzustimmen.
 
 3. Ausfallentschädigungen an Kulturunternehmen und
 Kulturschaffende
 § 13
 Ausfallentschädigungen gemäss COVID-Verordnung Kultur
 1
-Das Departement Bildung, Kultur und Sport ist zuständig zur Behandlung von
-Gesuchen um Ausrichtung von Ausfallentschädigungen gemäss den Artikeln 8 und
-9 der COVID-Verordnung Kultur.
+Das Departement Bildung, Kultur und Sport ist zuständig zur Behandlung von Gesuchen um Ausrichtung von Ausfallentschädigungen gemäss den Artikeln 8 und 9
+der COVID-Verordnung Kultur.
 
 6
 
@@ -290,12 +284,23 @@ Bund *
 § 13a * Gewährung von Bürgschaften an innovative Startups
 1
 Der Kanton nimmt an dem vom Bund eingerichteten Programm zur Gewährung
-von Bürgschaften an innovative Startups teil. Es gelten die Rahmenbedingungen
-gemäss Anhang 1 dieser Verordnung.
+von Bürgschaften an innovative Startups teil. Es gelten die Rahmenbedingungen gemäss Anhang 1 dieser Verordnung.
 2
 Startups, die eine Bürgschaft gemäss Abs. 1 beantragen wollen, dürfen keine Leistungen gemäss den §§ 4–7 empfangen haben.
 3
 Das DVI ist die für die Umsetzung des Programms zuständige kantonale Stelle.
+
+3ter. Entschädigungen im freiwilligen Schulsport *
+§ 13b * Gewährung von Entschädigungen im freiwilligen Schulsport
+1
+Der Kanton richtet allen Leiterinnen und Leitern von bewilligten Schulsportkursen,
+die während respektive wegen der Coronavirus-Pandemie nicht vollumfänglich
+durchgeführt werden konnten, eine Entschädigung von pauschal Fr. 735.– pro Kurs
+mit 60-minütigen Lektionen beziehungsweise von pauschal Fr. 945.– pro Kurs mit
+90-minütigen Lektionen aus.
+2
+Die Auszahlungen der Entschädigungen erfolgen nach Abschluss des Angebots
+über den J+S-Schulcoach durch den Kanton.
 
 4. Schlussbestimmungen
 § 14
@@ -329,6 +334,12 @@ Beschluss
 06.05.2020
 06.05.2020
 06.05.2020
+17.06.2020
+17.06.2020
+17.06.2020
+17.06.2020
+17.06.2020
+17.06.2020
 
 8
 
@@ -345,6 +356,12 @@ Inkrafttreten
 11.05.2020
 11.05.2020
 11.05.2020
+22.06.2020
+22.06.2020
+22.06.2020
+22.06.2020
+22.06.2020
+22.06.2020
 
 Element
 § 1 Abs. 1, lit. d)
@@ -359,6 +376,12 @@ Element
 Titel 3bis.
 § 13a
 Anhang 01
+§ 1 Abs. 1, lit. e)
+§ 1 Abs. 1, lit. f)
+§ 3 Abs. 2
+§ 5 Abs. 2
+Titel 3ter.
+§ 13b
 
 Änderung
 geändert
@@ -371,6 +394,12 @@ aufgehoben
 aufgehoben
 aufgehoben
 eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
 eingefügt
 eingefügt
 
@@ -387,6 +416,12 @@ AGS 2020/7-01
 AGS 2020/7-01
 AGS 2020/7-01
 AGS 2020/7-01
+AGS 2020/9-14
+AGS 2020/9-14
+AGS 2020/9-14
+AGS 2020/9-14
+AGS 2020/9-14
+AGS 2020/9-14
 
 961.212
 
@@ -394,55 +429,79 @@ AGS 2020/7-01
 Element
 § 1 Abs. 1, lit. d)
 § 1 Abs. 1, lit. e)
+§ 1 Abs. 1, lit. e)
+§ 1 Abs. 1, lit. f)
 § 3 Abs. 1
 § 3 Abs. 1, lit. c)
 § 3 Abs. 1, lit. d)
 § 3 Abs. 1, lit. e)
+§ 3 Abs. 2
 § 4 Abs. 2, lit. b)
+§ 5 Abs. 2
 § 6 Abs. 1, lit. b)
 § 7 Abs. 3, lit. a)
 Titel 3bis.
 § 13a
+Titel 3ter.
+§ 13b
 Anhang 01
 
 Beschluss
 06.05.2020
 06.05.2020
+17.06.2020
+17.06.2020
 06.05.2020
 06.05.2020
 06.05.2020
 06.05.2020
+17.06.2020
+06.05.2020
+17.06.2020
 06.05.2020
 06.05.2020
 06.05.2020
 06.05.2020
-06.05.2020
+17.06.2020
+17.06.2020
 06.05.2020
 
 Inkrafttreten
 11.05.2020
 11.05.2020
+22.06.2020
+22.06.2020
 11.05.2020
 11.05.2020
 11.05.2020
 11.05.2020
+22.06.2020
+11.05.2020
+22.06.2020
 11.05.2020
 11.05.2020
 11.05.2020
 11.05.2020
-11.05.2020
+22.06.2020
+22.06.2020
 11.05.2020
 
 Änderung
 geändert
 eingefügt
 geändert
+eingefügt
+geändert
 geändert
 geändert
 eingefügt
+eingefügt
+aufgehoben
+geändert
 aufgehoben
 aufgehoben
-aufgehoben
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -450,15 +509,21 @@ eingefügt
 AGS Fundstelle
 AGS 2020/7-01
 AGS 2020/7-01
+AGS 2020/9-14
+AGS 2020/9-14
 AGS 2020/7-01
 AGS 2020/7-01
 AGS 2020/7-01
 AGS 2020/7-01
+AGS 2020/9-14
+AGS 2020/7-01
+AGS 2020/9-14
 AGS 2020/7-01
 AGS 2020/7-01
 AGS 2020/7-01
 AGS 2020/7-01
-AGS 2020/7-01
+AGS 2020/9-14
+AGS 2020/9-14
 AGS 2020/7-01
 
 9
