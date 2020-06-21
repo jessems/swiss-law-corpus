@@ -4,8 +4,8 @@ sr: "818.101.26"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/439"
 title: "Ordinanza del 19 giugno 2020 sui provvedimenti per combattere l'epidemia di COVID-19 nella situazione particolare (Ordinanza COVID-19 situazione particolare)"
 lang: "it"
-version: "2020-06-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/439/20200620/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-439-20200620-it-pdf-a.pdf"
+version: "2020-06-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/439/20200622/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-439-20200622-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 sui provvedimenti per combattere l’epidemia di COVID-19
 nella situazione particolare
 (Ordinanza COVID-19 situazione particolare)
-del 19 giugno 2020 (Stato 20 giugno 2020)
+del 19 giugno 2020 (Stato 22 giugno 2020)
 
 Il Consiglio federale svizzero,
 visto l’articolo 6 capoverso 2 lettere a e b della legge del 28 settembre 20121
@@ -46,8 +46,9 @@ Ogni persona rispetta le raccomandazioni dell’Ufficio federale della sanità p
 
 RU 2020 2213
 1
-RS 818.101
 2
+
+RS 818.101
 Consultabili su www.ufsp.admin.ch > Malattie > Malattie infettive: focolai, epidemie e
 pandemie > Insorgenze e epidemie attuali > Nuovo coronavirus > Così ci proteggiamo.
 
