@@ -4,8 +4,8 @@ sr: "818.101.26"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/439"
 title: "Ordonnance du 19 juin 2020 sur les mesures destinées à lutter contre l'épidémie de COVID-19 en situation particulière (Ordonnance COVID-19 situation particulière)"
 lang: "fr"
-version: "2020-06-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/439/20200620/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-439-20200620-fr-pdf-a.pdf"
+version: "2020-06-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/439/20200622/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-439-20200622-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance
 sur les mesures destinées à lutter contre l’épidémie de
 COVID-19 en situation particulière
 (Ordonnance COVID-19 situation particulière)
-du 19 juin 2020 (Etat le 20 juin 2020)
+du 19 juin 2020 (Etat le 22 juin 2020)
 
 Le Conseil fédéral suisse,
 vu l’art. 6, al. 2, let. a et b, de la loi du 28 septembre 2012 sur les épidémies (LEp)1,
