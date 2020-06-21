@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "850.00.170420.1"
 title: "ARRÊTÉ sur l'organisation des régimes sociaux cantonaux, ainsi que l'adaptation des structures d'hébergement et d'accompagnement médico-social, pendant la phase de lutte contre la pandémie de coronavirus (COVID-19)"
 lang: "fr"
-version: "2020-03-25"
-source: "https://www.lexfind.ch/tolv/187544/fr"
+version: "2020-06-22"
+source: "https://www.lexfind.ch/tolv/189325/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32477"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 25.03.2020 (Actuelle)
-Document généré le : 24.04.2020
+Entrée en vigueur dès le 22.06.2020 (Actuelle)
+Document généré le : 16.07.2020
 
 ARRÊTÉ
 850.00.170420.1
@@ -45,7 +45,6 @@ vu l'arrêté du Conseil d'Etat du 18 mars 2020 d'application de l'ordonnance f�
 mesures destinées à lutter contre le coronavirus (COVID 19) et sur les mesures de protection
 de la population et de soutien aux entreprises face à la propagation du coronavirus (COVID 19)
 vu le préavis du Département de la santé et de l'action sociale
-
 arrête
 Art. 1
 
@@ -301,11 +300,13 @@ d'exécution de la Direction générale de la cohésion sociale.
 
 Art. 14
 
-Entrée en vigueur
+Entrée en vigueur 1
 
-1 Le présent arrêté entre en vigueur avec effet au 25 mars 2020 et est en vigueur jusqu'au 19 avril 2020.
-2 Si la validité de l'arrêté COVID-19 du 18 mars 2020 est prolongée au-delà du 19 avril, celle du présent
+1 Le présent arrêté entre en vigueur avec effet au 25 mars 2020.
+2 Il demeure en vigueur jusqu'à l'entrée en vigueur du décret relatif à sa pérennisation.
 
-arrêté est automatiquement prolongée dans la même mesure.
+1
+
+Modifié par le arrêté du 01.07.2020 entré en vigueur le 22.06.2020
 
 5
