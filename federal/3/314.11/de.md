@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/93"
 title: "Ordnungsbussenverordnung vom 16. Januar 2019 (OBV)"
 short: "OBV"
 lang: "de"
-version: "2020-05-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20200505/de/pdf-a/fedlex-data-admin-ch-eli-cc-2019-93-20200505-de-pdf-a.pdf"
+version: "2020-06-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20200622/de/pdf-a/fedlex-data-admin-ch-eli-cc-2019-93-20200622-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordnungsbussenverordnung
 314.11
 
 (OBV)
-vom 16. Januar 2019 (Stand am 5. Mai 2020)
+vom 16. Januar 2019 (Stand am 22. Juni 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 5 Absatz 1 und 15 des Ordnungsbussengesetzes
@@ -2708,9 +2708,9 @@ WG)
 26
 
 Bereinigt gemäss Berichtigung vom 19. Nov. 2019 (AS 2019 3681), Ziff. II der V vom
-27. März 2020 (AS 2020 1101), vom 1. April 2020 (AS 2020 1137) und vom
-16. April 2020 (Einschränkung der Ein- und Ausfuhr von Waren), in Kraft seit
-17. April 2020 (AS 2020 1245). Die Berichtigung vom 5. Mai 2020 betrifft nur den französischen Text (AS 2020 1489).
+16. April 2020 (Einschränkung der Ein- und Ausfuhr von Waren) (AS 2020 1245) und
+Art. 14 Ziff. 1 der Covid-19-Verordnung besondere Lage vom 19. Juni 2020, in Kraft seit
+22. Juni 2020 (AS 2020 2213).
 SR 142.20
 SR 142.31
 SR 241
@@ -3346,16 +3346,8 @@ XV.
 
 COVID-19-Verordnung 2 vom 13. März 202038
 
-15001. Sichaufhalten in einer Menschenansammlung von mehr als 5 Personen im öffentlichen Raum (Art. 7c Abs. 1 und 10f Abs. 2 Bst. a
-COVID-19-Verordnung 2)
-
-100
-
-15002. Nichteinhalten eines Abstandes von mindestens zwei Metern gegenüber anderen Personen bei Versammlungen von bis zu 5 Personen
-(Art. 7c Abs. 2 und 10f Abs. 2 Bst. a COVID-19-Verordnung 2)
-
-100
-
+15001. ...
+15002. ...
 15003. Verstösse gegen Einschränkungen des grenzüberscheitenden Personen- und Warenverkehrs an den Grenzübergängen (Art. 4 Abs. 4 sowie 10f Abs. 2 Bst. c COVID-19-Verordnung 2)
 
 100
