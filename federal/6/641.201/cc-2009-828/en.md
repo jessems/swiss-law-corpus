@@ -4,8 +4,8 @@ sr: "641.201"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/828"
 title: "Mehrwertsteuerverordnung vom 27. November 2009 (MWSTV)"
 lang: "en"
-version: "2019-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/828/20190401/en/pdf-a/fedlex-data-admin-ch-eli-cc-2009-828-20190401-en-pdf-a.pdf"
+version: "2020-06-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/828/20200622/en/pdf-a/fedlex-data-admin-ch-eli-cc-2009-828-20200622-en-pdf-a.pdf"
 format: "pdf"
 ---
 
