@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Ordonnance du 18 mai 2005 sur la réduction des risques liés à l'utilisation de substances, de préparations et d'objets particulièrement dangereux (Ordonnance sur la réduction des risques liés aux produits chimiques, ORRChim)"
 short: "ORRChim"
 lang: "fr"
-version: "2020-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20200601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20200601-fr-pdf-a.pdf"
+version: "2020-06-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20200623/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20200623-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ particulièrement dangereux
 
 (Ordonnance sur la réduction des risques liés aux produits chimiques,
 ORRChim)
-du 18 mai 2005 (Etat le 1er juin 2020)
+du 18 mai 2005 (Etat le 23 juin 2020)
 
 Le Conseil fédéral suisse,
 vu les art. 2, al. 4, 19, 22, al. 2, 24, 38, 39, al. 2, 44, al. 2, 45, al. 2 et 5, et 46, al. 1,
@@ -880,7 +880,8 @@ ch. 3, let. d, n’excède pas 0,001 % masse (10 mg/kg).
 
 Nouvelle teneur selon le ch. II al. 1 de l’O du 1er juil. 2015 (RO 2015 2367). Mise à jour
 selon le ch. I des O du 25 oct. 2017 (RO 2017 5963) et du 17 avr. 2019, en vigueur depuis
-le 1er déc. 2019 (RO 2019 1495).
+le 1er déc. 2019 (RO 2019 1495) et par l’erratum du 23 juin 2020, ne concerne que le
+texte italien (RO 2020 2547).
 
 O sur la réduction des risques liés aux produits chimiques
 

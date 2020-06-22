@@ -4,8 +4,8 @@ sr: "814.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Verordnung vom 18. Mai 2005 zur Reduktion von Risiken beim Umgang mit bestimmten besonders gefährlichen Stoffen, Zubereitungen und Gegenständen (Chemikalien-Risikoreduktions-Verordnung, ChemRRV)"
 lang: "en"
-version: "2020-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20200601/en/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20200601-en-pdf-a.pdf"
+version: "2020-06-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20200623/en/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20200623-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ on the Reduction of Risks relating to
 the Use of Certain Particularly Dangerous
 Substances, Preparations and Articles
 (Chemical Risk Reduction Ordinance, ORRChem)
-of 18 May 2005 (Status as of 1 June 2020)
+of 18 May 2005 (Status as of 23 June 2020)
 
 The Swiss Federal Council,
 on the basis of Articles 2 paragraph 4, 19, 22 paragraph 2, 24, 38, 39 paragraph 2,
@@ -871,7 +871,8 @@ apply to articles and their components, provided that:
 
 Amended by No II para. 1 of the O of 1 July 2015 (AS 2015 2367). Revised by No I of
 the O of 25 Oct. 2017 (AS 2017 5963) and of 17 April 2019, in force since 1 Dec. 2019
-(AS 2019 1495).
+(AS 2019 1495). The correction of 23 June 2020 concerns the Italian text only (RU 2020
+2547).
 
 Chemical Risk Reduction Ordinance
 
