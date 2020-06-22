@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Verordnung vom 18. Mai 2005 zur Reduktion von Risiken beim Umgang mit bestimmten besonders gefährlichen Stoffen, Zubereitungen und Gegenständen (Chemikalien-Risikoreduktions-Verordnung, ChemRRV)"
 short: "ChemRRV"
 lang: "de"
-version: "2020-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20200601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20200601-de-pdf-a.pdf"
+version: "2020-06-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20200623/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20200623-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ Zubereitungen und Gegenständen
 814.81
 
 (Chemikalien-Risikoreduktions-Verordnung, ChemRRV)
-vom 18. Mai 2005 (Stand am 1. Juni 2020)
+vom 18. Mai 2005 (Stand am 23. Juni 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 2 Absatz 4, 19, 22 Absatz 2, 24, 38, 39 Absatz 2,
@@ -830,6 +830,11 @@ polychlorierten Biphenylen nicht mehr als 0,0001 Prozent (1 mg/kg) beträgt.
 1bis Die Verbote nach Ziffer 1 Absatz 1 Buchstabe b gelten nicht für Stoffe und
 
 Zubereitungen, wenn:
+
+35
+
+12
+
 a.
 
 ihr Massengehalt an Alkanen C10–C13, Chlor- nicht mehr als 1 Prozent beträgt;
@@ -839,21 +844,17 @@ b.
 ihr Massengehalt an bromierten Diphenylethern nach Ziffer 3 Buchstabe d
 jeweils nicht mehr als 0,001 Prozent (10 mg/kg) beträgt.
 
-2 Das Verbot nach Ziffer 1 Absatz 2 gilt nicht für Gegenstände und ihre Bestandtei-
-
-le, wenn:
-35
-
-12
-
 Fassung gemäss Ziff. II Abs. 1 der V vom 1. Juli 2015 (AS 2015 2367). Bereinigt gemäss
 Ziff. I der V vom 25. Okt. 2017 (AS 2017 5963) und vom 17. April 2019, in Kraft seit
-1. Dez. 2019 (AS 2019 1495).
+1. Dez. 2019 (AS 2019 1495). Die Berichtigung vom 23. Juni 2020 betrifft nur den italienischen Text (AS 2020 2547).
 
 Chemikalien-Risikoreduktions-Verordnung
 
 814.81
 
+2 Das Verbot nach Ziffer 1 Absatz 2 gilt nicht für Gegenstände und ihre Bestandtei-
+
+le, wenn:
 a.
 
 ihr Massengehalt an Alkanen C10–C13, Chlor- nicht mehr als 0,15 Prozent
@@ -909,31 +910,26 @@ Halogenierte Biphenyle und Naphthaline
 – Polychlorierte Biphenyle (CAS-Nr. 1336-36-3 und andere);
 – Hexabrombiphenyl (CAS-Nr. 36355-01-8);
 – Polychlorierte Naphthaline der Formel C10HnCl8–n mit 0  n  7.
-
-d.
-
-Bromierte Diphenylether
-– Tetrabromdiphenylether der Formel C12H6Br4O;
 13
 
 814.81
 
 Schutz des ökologischen Gleichgewichts
 
-–
-–
-–
-–
+d.
+
+Bromierte Diphenylether
+– Tetrabromdiphenylether der Formel C12H6Br4O;
+– Pentabromdiphenylether der Formel C12H5Br5O;
+– Hexabromdiphenylether der Formel C12H4Br6O;
+– Heptabromdiphenylether der Formel C12H3Br7O;
+– Decabromdiphenylether der Formel C12Br10O.
+
 e.
 
-4
-
-Pentabromdiphenylether der Formel C12H5Br5O;
-Hexabromdiphenylether der Formel C12H4Br6O;
-Heptabromdiphenylether der Formel C12H3Br7O;
-Decabromdiphenylether der Formel C12Br10O.
-
 Dichlordiphenyltrichlorethan (DDT).
+
+4
 
 Übergangsbestimmungen
 
@@ -2559,7 +2555,7 @@ für die berufliche oder gewerbliche Anwendung bestimmt sind:
 8. Pyknometer,
 9. Instrumente zur Bestimmung des Erweichungspunktes;
 
-c.60 …
+c.60 ...
 d.
 
 59
@@ -3448,7 +3444,7 @@ davon DecaBDE nicht nur als unvermeidliche Verunreinigung enthalten.
 
 3.
 
-…78
+...78
 
 4
 
@@ -4613,7 +4609,7 @@ und 1bis.
 
 4
 
-…
+...
 
 5
 
@@ -4673,11 +4669,11 @@ Krebserzeugend
 
 3.
 
-…
+...
 
-…
+...
 
-…
+...
 
 –
 
@@ -6918,7 +6914,7 @@ Bestimmungen von Anhang 1.14.
 
 Schutz des ökologischen Gleichgewichts
 
-4bis 148 …
+4bis 148 ...
 5
 
 Rückgabepflicht
@@ -9610,7 +9606,7 @@ nicht in Verkehr gebracht werden, wenn sie mehr als 20 mg Cadmium pro kg enthalt
 
 Ausnahmen
 
-1…
+1 ...
 2 Das Verbot nach Ziffer 2 Absatz 2 gilt nicht für Gerätebatterien, die zur Verwendung bestimmt sind in:
 
 a.
@@ -10471,7 +10467,7 @@ Fahrzeugwerkstoffs oder -bauteils vor dem 1. August 2006, so gilt für deren Inv
 
 6
 
-…
+...
 
 7
 

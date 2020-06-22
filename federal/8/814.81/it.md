@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Ordinanza del 18 maggio 2005 concernente la riduzione dei rischi nell'utilizzazione di determinate sostanze, preparati e oggetti particolarmente pericolosi (Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici, ORRPChim)"
 short: "ORRPChim"
 lang: "it"
-version: "2020-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20200601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20200601-it-pdf-a.pdf"
+version: "2020-06-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20200623/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20200623-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ determinate sostanze, preparati e oggetti
 particolarmente pericolosi
 (Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici,
 ORRPChim)
-del 18 maggio 2005 (Stato 1° giugno 2020)
+del 18 maggio 2005 (Stato 23 giugno 2020)
 
 Il Consiglio federale svizzero,
 visti gli articoli 2 capoverso 4, 19, 22 capoverso 2, 24, 38, 39 capoverso 2, 44
@@ -858,8 +858,8 @@ il loro contenuto in massa di difenileteri bromati secondo il numero 3 lettera d
 non supera per ciascuno lo 0,001 per cento (10 mg/kg).
 
 Nuovo testo giusta il n. II cpv. 1 dell’O del 1° lug. 2015 (RU 2015 2367). Aggiornato dai
-n. I delle O del 25 ott. 2017 (RU 2017 5963) e del 17 apr. 2019, in vigore dal 1° dic. 2019
-(RU 2019 1495).
+n. I delle O del 25 ott. 2017 (RU 2017 5963), del 17 apr. 2019 (RU 2019 1495) e dalla
+correzione del 23 giu. 2020 (RU 2020 2547).
 
 O sulla riduzione dei rischi inerenti ai prodotti chimici
 
@@ -892,7 +892,7 @@ a.
 
 Alifati alogenati
 – esaclorobutadiene (n CAS 87-68-3);
-– alcani (n. CAS 85535-84-8);
+– alcani C10–C13, cloro- (n. CAS 85535-84-8)
 – acido perfluorottano sulfonato e suoi derivati (PFOS);
 – esaclorocicloesano (HCH, tutti gli isomeri);
 – esabromociclododecani (HBCDD, isomeri dei numeri CAS 25637-99-4,
@@ -7598,7 +7598,7 @@ Inquinante
 Valore indicativo
 
 Idrocarburi aromatici policiclici
-(PAH: Polyciclic Aromatic Hydrocarbons)
+(PAH: Polycyclic Aromatic Hydrocarbons)
 
 4 grammi per tonnellata di
 sostanza secca1
