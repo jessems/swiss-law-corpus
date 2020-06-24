@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordonnance 3 du 19 juin 2020 sur les mesures destinées à lutter contre le coronavirus (COVID-19) (Ordonnance 3 COVID-19)"
 lang: "fr"
-version: "2020-06-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20200622/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20200622-fr-pdf-a.pdf"
+version: "2020-06-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20200625/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20200625-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance 3
 sur les mesures destinées à lutter contre le coronavirus
 (COVID-19)
 (Ordonnance 3 COVID-19)
-du 19 juin 2020 (Etat le 22 juin 2020)
+du 19 juin 2020 (Etat le 25 juin 2020)
 
 Le Conseil fédéral suisse,
 vu l’art. 185, al. 3, de la Constitution1,
@@ -164,8 +164,8 @@ prononcée.
 
 de l’espace Schengen peut également être refusée si aucune des conditions visées à
 l’al. 1 n’est remplie. Le DFJP détermine pour quels pays ou région à risque cette
-mesure est nécessaire après consultation du DFI et du DFAE. Dans ce cas, les al. 5
-et 7 s’appliquent par analogie.
+mesure est nécessaire après consultation du DFI et du DFAE. Dans ce cas, les al. 4
+et 6 s’appliquent par analogie.
 Art. 5
 
 Admission d’étrangers ne bénéficiant pas de la libre circulation
@@ -303,7 +303,7 @@ combattre le coronavirus les biens énumérés dans la liste de l’annexe 4 (bi
 2 L’Office fédéral de la santé publique (OFSP) assume la responsabilité de la liste et
 l’actualise régulièrement après consultation du groupe de travail interdépartemental
 concernant les biens médicaux visé à l’art. 12 et du Laboratoire de Spiez.
-3 Il définit le besoin et l’utilisation des biens à acquérir. Sur la base de ces prescriptions, l’OFSP détermine les quantités nécessaires sont déterminées en accord:
+3 Il définit le besoin et l’utilisation des biens à acquérir. Sur la base de ces prescriptions, l’OFSP détermine les quantités nécessaires en accord:
 
 a.
 
@@ -349,7 +349,7 @@ Pharmacie de l’armée;
 
 g.
 
-Service sanitaire coordonnée (SSC).
+Service sanitaire coordonné (SSC).
 
 2 Le délégué du Conseil fédéral pour le SSC dirige le groupe de travail.
 
@@ -660,46 +660,132 @@ b.
 3 Les hôpitaux et cliniques doivent veiller à ce que l’approvisionnement en médica-
 
 ments pour les patients atteints du COVID-19 ainsi que pour les examens et traitements urgents soit garanti dans les domaines stationnaire et ambulatoire.
-
-Art. 26
+Art. 2615
 
 Prise en charge des analyses diagnostiques de biologie moléculaire
 et sérologiques
 
-1 Si
+1 La Confédération prend en charge les coûts d’analyses diagnostiques de biologie
 
-les coûts d’analyses diagnostiques de biologie moléculaire au Sars-CoV-2
-effectuées sur personnes symptomatiques qui remplissent les critères de suspicion,
-de prélèvement d’échantillons et de déclaration de l’OFSP du 22 avril 202015 ne sont
-pas remboursés en vertu de la loi fédérale du 18 mars 1994 sur l’assurance-maladie16
-ou de la loi fédérale du 20 mars 1981 sur l’assurance-accidents17, les analyses sont
-considérées comme des examens médicaux ordonnés conformément aux art. 31, al.
-1, et 36 LEp18.
-2 Dans ces cas, les coûts sont assumés conformément à l’art. 71, let. a, LEp par le
+moléculaire et sérologiques au SARS-CoV-2 effectuées en ambulatoire chez les
+personnes qui remplissent les critères de suspicion, de prélèvement d’échantillons et
+de déclaration de l’OFSP dans leur version du 24 juin 202016.
+2 Elle prend en charge au maximum 169 francs pour les analyses de biologie molé-
 
-canton de domicile de la personne concernée.
+culaire. Ce montant est réparti comme suit:
 
 14
 15
-
 16
-17
-18
 
 10
 
+a.
+
+au maximum 50 francs pour le prélèvement de l’échantillon y compris
+l’entretien médecin-patient, le frottis, le matériel de protection et la transmission des résultats du test à la personne testée;
+
+b.
+
+au maximum 119 francs pour l’analyse chimique en laboratoire, soit
+95 francs pour l’analyse et 24 francs pour le traitement du mandat, les frais
+généraux et le matériel de prélèvement.
+
 RS 930.111.5
-Consultables sous www.ofsp.admin.ch > Maladies > Lutter contre les maladies infectieuses > Systèmes de déclaration pour maladies infectieuses > Système de déclaration
-pour maladies infectieuses à déclaration obligatoire > Formulaires de déclaration
-RS 832.10
-RS 832.20
-RS 818.101
+Nouvelle teneur selon le ch. I de l’O du 24 juin 2020, en vigueur depuis le 25 juin 2020
+(RO 2020 2549).
+Consultables sous www.ofsp.admin.ch > Maladies > Lutter contre les maladies infectieuses > Systèmes de déclaration pour maladies infectieuses > Maladies infectieuses à
+déclaration obligatoire > Formulaires de déclaration
 
 Ordonnance 3 COVID-19
 
-Chapitre 4
+818.101.24
+
+3 Elle prend en charge au maximum 113 francs pour les analyses sérologiques. Ce
+
+montant est réparti comme suit:
+a.
+
+au maximum 50 francs pour le prélèvement de l’échantillon, y compris
+l’entretien médecin-patient, la prise de sang, le matériel de protection et la
+transmission des résultats du test à la personne testée;
+
+b.
+
+au maximum 63 francs pour l’analyse chimique en laboratoire, soit 39 francs
+pour l’analyse et 24 francs pour le traitement du mandat, les frais généraux
+et le matériel de prélèvement.
+
+4 Elle ne prend en charge les coûts que si les prestations visées aux al. 1 à 3 sont
+fournies par les fournisseurs de prestations suivants:
+
+a.
+
+les fournisseurs de prestations qui remplissent les conditions d’admission
+prévues par la loi fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal)17, ou
+
+b.
+
+les centres de tests exploités par le canton ou sur son mandat.
+
+5 Les caisses-maladie visées à l’art. 2 de la loi du 26 septembre 2014 sur la surveil-
+
+lance de l’assurance-maladie18 et l’assurance militaire sont les débiteurs de la rémunération des prestations envers les fournisseurs de prestations visés à l’al. 4 selon le
+système du tiers payant au sens de l’art. 42, al. 2, LAMal.
+6 Aucune participation aux coûts au sens de l’art. 64 LAMal n’est prélevée pour les
+prestations visées aux al. 1 à 3.
+7 Dans le cadre des prestations visées aux al. 1 à 3, les fournisseurs de prestations
+
+visés à l’al. 4, ne peuvent facturer aucuns coûts supplémentaires aux personnes
+testées. En outre, ils doivent répercuter sur le débiteur de la rémunération les avantages directs ou indirects au sens de l’art. 56, al. 3 à 4, LAMal.
+Art. 26a19
+
+Procédure pour la prise en charge des coûts d’analyses
+
+1 Les fournisseurs de prestations visés à l’art. 26, al. 4, envoient les factures relatives
+
+aux prestations visées à l’art. 26, al. 1 à 3, à l’assureur. La facture ne contient que
+ces prestations. Dans l’idéal, la transmission se fait par voie électronique.
+2 Les fournisseurs de prestations visés à l’art. 26, al. 4, ne peuvent pas facturer les
+
+prestations visées à l’art. 26, al. 1 à 3, selon la position 3186.00 de l’annexe 3 de
+l’ordonnance du 29 septembre 1995 sur les prestations de l’assurance des soins20.
+3 L’assureur compétent est celui visé à l’art. 26, al. 5, auprès duquel la personne
+testée a contracté une assurance-maladie. L’institution commune au sens de l’art. 18
+LAMal21 est responsable pour les personnes qui ne sont pas assurées en Suisse.
+
+17
+18
+19
+20
+21
+
+RS 832.10
+RS 832.12
+Introduit par le ch. I de l’O du 24 juin 2020, en vigueur depuis le 25 juin 2020
+(RO 2020 2549).
+RS 832.112.31
+RS 832.10
+
+11
 
 818.101.24
+
+Lutte contre le maladies
+
+4 Les assureurs contrôlent les factures et vérifient si les prestations au sens de l’art.
+26, al. 2 à 4, sont correctement facturées. Lors du traitement des données, ils se
+conforment aux art. 84 à 84b LAMal.
+5 À partir d’octobre 2020, ils communiquent à l’OFSP le nombre d’analyses qu’ils
+
+ont remboursées aux fournisseurs de prestations visés à l’art. 26, al. 4, ainsi que le
+montant remboursé au début des mois de janvier, d’avril, de juillet et d’octobre. Les
+services externes de révision des assureurs et de l’institution commune procèdent à
+un contrôle annuel et font rapport à l’OFSP.
+6 Tous les trois mois, la Confédération paie aux assureurs les prestations qu’ils ont
+remboursées.
+
+Chapitre 4
 
 Assemblées de sociétés
 
@@ -729,7 +815,7 @@ Art. 28
 
 Abrogation d’un autre acte
 
-L’ordonnance 2 COVID-19 du 13 mars 202019 est abrogée.
+L’ordonnance 2 COVID-19 du 13 mars 202022 est abrogée.
 Art. 29
 
 Entrée en vigueur et durée de validité
@@ -738,32 +824,21 @@ Entrée en vigueur et durée de validité
 2 Elle a effet jusqu’au 13 septembre 2020, sous réserve de l’al. 3.
 3 L’art. 27 a effet jusqu’au 31 août 2020.
 
-19
+22
+
+12
 
 [RO 2020 773 783 841 863 867 1059 1065 1101 1131 1137 1155 1199 1245 1249 1333
 1401 1501 1505 1585 1751 1815 1823 1835 2097 2099 2213]
 
-11
+Ordonnance 3 COVID-19
 
 818.101.24
-
-Lutte contre le maladies
-
 Annexe 1
 (art. 3, al. 2, et 10)
 
 Liste des pays et régions à risque
 Tous les États en dehors de l’espace Schengen (trafic aérien)
-
-12
-
-Ordonnance 3 COVID-19
-
-818.101.24
-Annexe 2
-(art. 8, al. 2)
-
-Mesures sanitaires à la frontière
 
 13
 
@@ -771,16 +846,27 @@ Mesures sanitaires à la frontière
 
 Lutte contre le maladies
 
-Annexe 3
-(art. 9, al. 3)
+Annexe 2
+(art. 8, al. 2)
 
-Limitation du trafic transfrontalier des personnes
+Mesures sanitaires à la frontière
 
 14
 
 Ordonnance 3 COVID-19
 
 818.101.24
+Annexe 3
+(art. 9, al. 3)
+
+Limitation du trafic transfrontalier des personnes
+
+15
+
+818.101.24
+
+Lutte contre le maladies
+
 Annexe 4
 (art. 11, al. 1, 19, al. 1, 21, al. 2, et 24, al. 1 et 3)
 
@@ -816,11 +902,11 @@ mentionnées
 26. Méropénem
 27. Imipénem/Cilastatine
 28. Céfuroxime
-15
+16
+
+Ordonnance 3 COVID-19
 
 818.101.24
-
-Lutte contre le maladies
 
 29. Ceftriaxone
 30. Amikacine
@@ -851,11 +937,12 @@ Lutte contre le maladies
 9. Articles d’hygiène en médecine intensive (p. ex. tapis médicaux absorbants,
 couches, entérocollecteurs rectaux, articles pour l’hygiène buccale et de la gorge)
 
-16
-
-Ordonnance 3 COVID-19
+17
 
 818.101.24
+
+Lutte contre le maladies
+
 Annexe 5
 (art. 21, al. 1 et 3, et 22, al. 1)
 
@@ -865,10 +952,4 @@ Liste des substances actives pour le traitement du COVID-19
 3. Remdésivir
 4. Tocilizumab i.v. en mg
 
-17
-
-818.101.24
-
 18
-
-Lutte contre le maladies
