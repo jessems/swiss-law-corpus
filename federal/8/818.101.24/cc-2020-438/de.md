@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Verordnung 3 vom 19. Juni 2020 über Massnahmen zur Bekämpfung des Coronavirus (Covid-19) (Covid-19-Verordnung 3)"
 lang: "de"
-version: "2020-06-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20200622/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20200622-de-pdf-a.pdf"
+version: "2020-06-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20200625/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20200625-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ des Coronavirus (Covid-19)
 818.101.24
 
 (Covid-19-Verordnung 3)
-vom 19. Juni 2020 (Stand am 22. Juni 2020)
+vom 19. Juni 2020 (Stand am 25. Juni 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 185 Absatz 3 der Bundesverfassung1,
@@ -152,7 +152,7 @@ der Einreisebestimmungen kann zudem ein Einreiseverbot ausgesprochen werden.
 
 an den Flughäfen können ebenfalls verweigert werden, wenn keine der Voraussetzungen gemäss Absatz 1 erfüllt ist. Das EJPD bestimmt nach Rücksprache mit dem
 EDI und dem EDA, bei welchen Risikoländern oder -regionen diese Massnahme
-erforderlich ist. Die Absätze 5 und 7 werden diesfalls sinngemäss angewendet.
+erforderlich ist. Die Absätze 4 und 6 werden diesfalls sinngemäss angewendet.
 Art. 5
 
 Zulassung zur Erwerbstätigkeit von nicht freizügigkeitsberechtigten
@@ -629,12 +629,6 @@ zu beschränken oder einzustellen.
 nären Bereich die Versorgung mit Arzneimitteln für Covid-19-Patientinnen und
 -Patienten sowie für weitere medizinisch dringend angezeigte Untersuchungen und
 Behandlungen gewährleistet ist.
-Art. 26
-
-Übernahme der Kosten für molekularbiologische und serologische
-Analysen
-
-1 Soweit die Kosten von diagnostischen molekularbiologischen Analysen auf SarsCoV-2 bei symptomatischen Personen, welche die klinischen Kriterien gemäss den
 
 14
 
@@ -644,14 +638,105 @@ SR 930.111.5
 
 Covid-19-Verordnung 3
 
+Art. 2615
+
 818.101.24
 
-Verdachts-, Beprobungs- und Meldekriterien des BAG vom 22. April 202015 erfüllen, nicht nach dem Bundesgesetz vom 18. März 199416 über die Krankenversicherung und dem Bundesgesetz vom 20. März 198117 über die Unfallversicherung
-vergütet werden, gelten die Analysen als angeordnete ärztliche Untersuchungen
-nach den Artikeln 31 Absatz 1 sowie 36 EpG18.
-2 In diesen Fällen erfolgt die Kostenübernahme nach Artikel 71 Buchstabe a EpG
+Übernahme der Kosten für molekularbiologische und serologische
+Analysen
 
-durch den Kanton, in dem die betroffene Person Wohnsitz hat.
+1 Der Bund übernimmt die Kosten von ambulant durchgeführten molekularbiologischen und serologischen Analysen auf Sars-CoV-2 bei Personen, die die Verdachts-,
+Beprobungs- und Meldekriterien des BAG vom 24. Juni 202016 erfüllen.
+2 Für molekularbiologische Analysen übernimmt er höchstens 169 Franken. Darin
+sind folgende Kostenanteile enthalten:
+
+a.
+
+für die Probenentnahme, umfassend das Arzt-Patienten-Gespräch, den Abstrich, Schutzmaterial und die Übermittlung des Testergebnisses an die getestete Person: höchstens 50 Franken;
+
+b.
+
+für die laborchemische Analyse: höchstens 119 Franken, und zwar 95 Franken für die Analyse und 24 Franken für die Auftragsabwicklung, die Overheadkosten und das Probenentnahmematerial.
+
+3 Für serologische Analysen übernimmt er höchstens 113 Franken. Darin sind folgende Kostenanteile enthalten:
+
+a.
+
+für die Probenentnahme, umfassend das Arzt-Patienten-Gespräch, die Blutentnahme, Schutzmaterial und die Übermittlung des Testergebnisses an die
+getestete Person: höchstens 50 Franken;
+
+b.
+
+für die laborchemische Analyse: höchstens 63 Franken, und zwar 39 Franken für die Analyse und 24 Franken für die Auftragsabwicklung, die Overheadkosten und das Probenentnahmematerial.
+
+4 Er übernimmt die Kosten nur, wenn die Leistungen nach den Absätzen 1–3 durch
+
+folgende Leistungserbringer erbracht werden:
+a.
+
+Leistungserbringer, welche die Zulassungsvoraussetzungen des Bundesgesetzes vom 18. März 199417 über die Krankenversicherung (KVG) erfüllen;
+oder
+
+b.
+
+Testzentren, die vom Kanton oder in dessen Auftrag betrieben werden.
+
+5 Die
+
+Krankenkassen nach Artikel 2 des Krankenversicherungsaufsichtsgesetzes
+vom 26. September 201418 und die Militärversicherung schulden den Leistungserbringern nach Absatz 4 die Vergütung der Leistungen nach dem System des Tiers
+payant im Sinne von Artikel 42 Absatz 2 KVG.
+6 Für die Leistungen nach den Absätzen 1–3 wird keine Kostenbeteiligung nach
+Artikel 64 KVG erhoben.
+7 Die Leistungserbringer nach Absatz 4 dürfen den getesteten Personen im Rahmen
+der Leistungen nach den Absätzen 1–3 keine weiteren Kosten verrechnen. Sie müs-
+
+15
+16
+
+17
+18
+
+Fassung gemäss Ziff. I der V vom 24. Juni 2020, in Kraft seit 25. Juni 2020
+(AS 2020 2549).
+Abrufbar unter www.bag.admin.ch > Krankheiten > Infektionskrankheiten bekämpfen >
+Meldesysteme für Infektionskrankheiten > Meldepflichtige Infektionskrankheiten > Meldeformulare.
+SR 832.10
+SR 832.12
+
+11
+
+818.101.24
+
+Krankheitsbekämpfung
+
+sen dem Schuldner der Vergütung zudem die direkten oder indirekten Vergünstigungen im Sinne von Artikel 56 Absätze 3–4 KVG weitergeben.
+Art. 26a19
+
+Verfahren zur Übernahme der Analysenkosten
+
+1 Die Leistungserbringer nach Artikel 26 Absatz 4 senden die Rechnung über Leis-
+
+tungen nach Artikel 26 Absätze 1–3 dem Versicherer. Die Rechnung darf nur diese
+Leistungen beinhalten. Die Übermittlung erfolgt vorzugsweise elektronisch.
+2 Die Leistungserbringer nach Artikel 26 Absatz 4 dürfen Leistungen nach Artikel
+26 Absätze 1–3 nicht nach der Position 3186.00 von Anhang 3 der KrankenpflegeLeistungsverordnung vom 29. September 199520 verrechnen.
+3 Zuständig ist der Versicherer nach Artikel 26 Absatz 5, bei dem die getestete
+
+Person gegen Krankheit versichert ist. Bei Personen, die nicht in der Schweiz versichert sind, ist die gemeinsame Einrichtung nach Artikel 18 KVG21 zuständig.
+4 Die Versicherer kontrollieren die Rechnungen und prüfen, ob die Leistungen im
+
+Sinne von Artikel 26 Absätze 2–4 korrekt abgerechnet worden sind. Sie beachten bei
+der Bearbeitung der Daten die Artikel 84–84b KVG.
+5 Sie melden dem BAG die Anzahl Analysen, die sie den Leistungserbringern nach
+
+Artikel 26 Absatz 4 vergütet haben, sowie den vergüteten Betrag jeweils auf Anfang
+Januar, April, Juli und Oktober, erstmals auf Anfang Oktober 2020. Die externen
+Revisionsstellen der Versicherer und der gemeinsamen Einrichtung prüfen jährlich
+und erstatten dem BAG Bericht.
+6 Der Bund zahlt den Versicherern die von ihnen vergüteten Leistungen quartalswei-
+
+se.
 
 4. Kapitel: Versammlungen von Gesellschaften
 Art. 27
@@ -672,13 +757,27 @@ durch einen vom Veranstalter bezeichneten unabhängigen Stimmrechtvertreter.
 
 Anordnung muss spätestens vier Tage vor der Veranstaltung schriftlich mitgeteilt
 oder elektronisch veröffentlicht werden.
+19
+20
+21
+
+12
+
+Eingefügt durch Ziff. I der V vom 24. Juni 2020, in Kraft seit 25. Juni 2020
+(AS 2020 2549).
+SR 832.112.31
+SR 832.10
+
+Covid-19-Verordnung 3
+
+818.101.24
 
 5. Kapitel: Schlussbestimmungen
 Art. 28
 
 Aufhebung eines anderen Erlasses
 
-Die COVID-19-Verordnung 2 vom 13. März 202019 wird aufgehoben.
+Die COVID-19-Verordnung 2 vom 13. März 202022 wird aufgehoben.
 Art. 29
 
 Inkrafttreten und Geltungsdauer
@@ -687,23 +786,12 @@ Inkrafttreten und Geltungsdauer
 2 Sie gilt unter dem Vorbehalt von Absatz 3 bis zum 13. September 2020.
 3 Artikel 27 gilt bis zum 31. August 2020.
 
-15
+22
 
-16
-17
-18
-19
-
-Abrufbar unter www.bag.admin.ch > Krankheiten > Infektionskrankheiten bekämpfen >
-Meldesysteme für Infektionskrankheiten > Meldepflichtige Infektionskrankheiten >
-Meldeformulare.
-SR 832.10
-SR 832.20
-SR 818.101
 [AS 2020 773 783 841 863 867 1059 1065 1101 1131 1137 1155 1199 1245 1249 1333
 1401 1501 1505 1585 1751 1815 1823 1835 2097 2099 2213]
 
-11
+13
 
 818.101.24
 
@@ -715,7 +803,7 @@ Anhang 1
 Liste der Risikoländer und -regionen
 Alle Staaten ausserhalb des Schengen-Raums (Luftverkehr)
 
-12
+14
 
 Covid-19-Verordnung 3
 
@@ -725,7 +813,7 @@ Anhang 2
 
 Grenzsanitarische Massnahmen
 
-13
+15
 
 818.101.24
 
@@ -736,7 +824,7 @@ Anhang 3
 
 Einschränkungen des grenzüberschreitenden Personenverkehrs
 
-14
+16
 
 818.101.24
 
@@ -777,7 +865,7 @@ und Schutzausrüstungen (wichtige medizinische Güter)
 27. Imipenem/Cilastatin
 28. Cefuroxim
 
-15
+17
 
 818.101.24
 
@@ -813,7 +901,7 @@ Krankheitsbekämpfung
 
 Rectalkollektoren, Artikel zur Mund- und Rachenhygiene)
 
-16
+18
 
 818.101.24
 
@@ -828,10 +916,10 @@ Liste der Wirkstoffe für die Behandlung von Covid-19
 3. Remdesivir
 4. Tocilizumab i.v.in mg
 
-17
+19
 
 818.101.24
 
-18
+20
 
 Krankheitsbekämpfung
