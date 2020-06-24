@@ -5,1968 +5,964 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/297"
 title: "Loi fédérale du 28 septembre 2012 sur la lutte contre les maladies transmissibles de l'homme (Loi sur les épidémies, LEp)"
 short: "LEp"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/297/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-297-20170101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2020-06-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/297/20200625/fr/xml/fedlex-data-admin-ch-eli-cc-2015-297-20200625-fr-xml-1.xml"
+format: "akn"
 ---
 
-Loi fédérale
-sur la lutte contre les maladies transmissibles
-de l’homme
-
 818.101
+
+Loi fédérale<br>sur la lutte contre les maladies transmissibles<br>de l’homme
 
 (Loi sur les épidémies, LEp)
-du 28 septembre 2012 (Etat le 1er janvier 2017)
 
-L’Assemblée fédérale de la Confédération suisse,
-vu les art. 40, al. 2, 118, al. 2, let. b, 119, al. 2, et 120, al. 2, de la Constitution1,
-vu le message du Conseil fédéral du 3 décembre 20102,
+du 28 septembre 2012 (Etat le 25 juin 2020)
+
+*L’Assemblée fédérale de la Confédération suisse,*
+
+vu les art. 40, al. 2, 118, al. 2, let. b, 119, al. 2, et 120, al. 2, de la Constitution[^1],<br>vu le message du Conseil fédéral du 3 décembre 2010[^2],
+
 arrête:
 
-Chapitre 1
+# Chapitre 1 Dispositions générales et principes
 
-Dispositions générales et principes
-
-Art. 1
-
-Objet
+###### Art. 1 Objet
 
 La présente loi règle la protection de l’être humain contre les maladies transmissibles et prévoit les mesures nécessaires à cet effet.
-Art. 2
 
-But
+###### Art. 2 But
 
-1 La présente loi a pour but de prévenir et de combattre l’apparition et la propagation
+<sup>1</sup> La présente loi a pour but de prévenir et de combattre l’apparition et la propagation des maladies transmissibles.
 
-des maladies transmissibles.
-2 Les mesures qu’elle prévoit poursuivent les buts suivants:
+<sup>2</sup>
 
-a.
+Les mesures qu’elle prévoit poursuivent les buts suivants:
 
-surveiller les maladies transmissibles et acquérir les connaissances fondamentales sur leur propagation et leur évolution;
+- a. surveiller les maladies transmissibles et acquérir les connaissances fondamentales sur leur propagation et leur évolution;
+- b. détecter, évaluer et prévenir l’apparition et la propagation de maladies transmissibles;
+- c. inciter l’individu, certains groupes de personnes et certaines institutions à contribuer à prévenir et à combattre les maladies transmissibles;
+- d. créer les cadres organisationnel, professionnel et financier requis pour détecter, surveiller, prévenir et combattre les maladies transmissibles;
+- e. garantir l’accès aux installations et aux moyens de protection contre les maladies transmissibles;
+- f. réduire les effets des maladies transmissibles sur la société et les personnes concernées.
 
-b.
-
-détecter, évaluer et prévenir l’apparition et la propagation de maladies
-transmissibles;
-
-c.
-
-inciter l’individu, certains groupes de personnes et certaines institutions à
-contribuer à prévenir et à combattre les maladies transmissibles;
-
-d.
-
-créer les cadres organisationnel, professionnel et financier requis pour détecter, surveiller, prévenir et combattre les maladies transmissibles;
-
-e.
-
-garantir l’accès aux installations et aux moyens de protection contre les
-maladies transmissibles;
-
-f.
-
-réduire les effets des maladies transmissibles sur la société et les personnes
-concernées.
-
-RO 2015 1435
-1
-RS 101
-2
-FF 2011 291
-
-1
-
-818.101
-Art. 3
-
-Lutte contre les maladies
-
-Définitions
+###### Art. 3 Définitions
 
 Au sens de la présente loi, on entend par:
-a.
 
-maladie transmissible: une maladie causée par des agents pathogènes ou
-leurs produits toxiques et pouvant être transmise à l’être humain;
+- a. *maladie transmissible:* une maladie causée par des agents pathogènes ou leurs produits toxiques et pouvant être transmise à l’être humain;
+- b. *observations:* les résultats d’analyses cliniques (p. ex. diagnostics de suspicion, diagnostics confirmés, cas de décès), les résultats d’analyses de laboratoire (p. ex. résultats de tests, mise en évidence directe ou indirecte d’agents pathogènes, typages et tests de résistance), les résultats d’analyses épidémiologiques (p. ex. données relatives à des infections liées aux soins) ou tout événement (p. ex. objets ou substances suspects) liés à des maladies transmissibles;
+- c. *agent pathogène:* un organisme naturel ou génétiquement modifié (p. ex. virus, bactérie, champignon, protozoaire ou autre parasite), une substance (p. ex. prion, toxine) ou du matériel génétique pouvant provoquer ou aggraver une maladie transmissible;
+- d. *utilisation d’agents pathogènes:* toute opération impliquant des agents pathogènes, en particulier leur production, leur multiplication, leur dissémination, leur mise en circulation, leur importation, leur exportation, leur transit, leur détention, leur emploi, leur entreposage, leur transport ou leur élimination.
 
-b.
+###### Art. 4 Objectifs et stratégies
 
-observations: les résultats d’analyses cliniques (p. ex. diagnostics de suspicion, diagnostics confirmés, cas de décès), les résultats d’analyses de laboratoire (p. ex. résultats de tests, mise en évidence directe ou indirecte d’agents
-pathogènes, typages et tests de résistance), les résultats d’analyses épidémiologiques (p. ex. données relatives à des infections liées aux soins) ou tout
-événement (p. ex. objets ou substances suspects) liés à des maladies transmissibles;
+<sup>1</sup> Le Conseil fédéral fixe, avec le concours des cantons, des objectifs et des stratégies visant à détecter, à surveiller, à prévenir et à combattre les maladies transmissibles.
 
-c.
+<sup>2</sup>
 
-agent pathogène: un organisme naturel ou génétiquement modifié (p. ex.
-virus, bactérie, champignon, protozoaire ou autre parasite), une substance
-(p. ex. prion, toxine) ou du matériel génétique pouvant provoquer ou aggraver une maladie transmissible;
+La définition des objectifs et des stratégies tiendra compte en particulier des éléments suivants:
 
-d.
+- a. les conclusions tirées des rapports visés à l’art. 76;
+- b. les recommandations et les directives internationales;
+- c. l’état actuel de la science.
 
-utilisation d’agents pathogènes: toute opération impliquant des agents
-pathogènes, en particulier leur production, leur multiplication, leur dissémination, leur mise en circulation, leur importation, leur exportation, leur
-transit, leur détention, leur emploi, leur entreposage, leur transport ou leur
-élimination.
+<sup>3</sup> La Confédération et les cantons vérifient, au moyen des rapports si les objectifs ont été atteints et prennent, le cas échéant, les mesures nécessaires.
 
-Art. 4
+###### Art. 5 Programmes nationaux
 
-Objectifs et stratégies
+<sup>1</sup>
 
-1 Le Conseil fédéral fixe, avec le concours des cantons, des objectifs et des stratégies
+L’Office fédéral de la santé publique (OFSP) élabore, avec le concours des cantons, des programmes nationaux visant à détecter, à surveiller, à prévenir et à combattre les maladies transmissibles, en particulier dans les domaines suivants:
 
-visant à détecter, à surveiller, à prévenir et à combattre les maladies transmissibles.
-2 La définition des objectifs et des stratégies tiendra compte en particulier des élé-
+- a. les vaccinations;
+- b. les infections liées aux soins et la résistance des agents pathogènes;
+- c. le VIH et autres agents pathogènes de maladies sexuellement transmissibles.
 
-ments suivants:
-a.
+<sup>2</sup> La Confédération et les cantons pourvoient, dans les limites de leurs compétences respectives, à la mise en œuvre des programmes nationaux.
 
-les conclusions tirées des rapports visés à l’art. 76;
+###### Art. 6 Situation particulière
 
-b.
+<sup>1</sup>
 
-les recommandations et les directives internationales;
+Il y a situation particulière dans les cas suivants:
 
-c.
+- a.
+  les organes d’exécution ordinaires ne sont pas en mesure de prévenir et de combattre l’apparition et la propagation d’une maladie transmissible et qu’il existe l’un des risques suivants:
+  - 1. un risque élevé d’infection et de propagation,
+  - 2. un risque spécifique pour la santé publique,
+  - 3. un risque de graves répercussions sur l’économie ou sur d’autres secteurs vitaux;
+- b. l’Organisation mondiale de la santé (OMS) a constaté la présence d’une urgence sanitaire de portée internationale menaçant la santé de la population en Suisse.
 
-l’état actuel de la science.
+<sup>2</sup>
 
-3 La Confédération et les cantons vérifient, au moyen des rapports si les objectifs ont
+Le Conseil fédéral peut, après avoir consulté les cantons:
 
-été atteints et prennent, le cas échéant, les mesures nécessaires.
-Art. 5
+- a. ordonner des mesures visant des individus;
+- b. ordonner des mesures visant la population;
+- c. astreindre les médecins et d’autres professionnels de la santé à participer à la lutte contre les maladies transmissibles;
+- d. déclarer obligatoires des vaccinations pour les groupes de population en danger, les personnes particulièrement exposées et les personnes exerçant certaines activités.
 
-Programmes nationaux
+<sup>3</sup> Le Département fédéral de l’intérieur (DFI) coordonne les mesures de la Confédération.
 
-1 L’Office fédéral de la santé publique (OFSP) élabore, avec le concours des can-
+###### Art. 7 Situation extraordinaire
 
-tons, des programmes nationaux visant à détecter, à surveiller, à prévenir et à combattre les maladies transmissibles, en particulier dans les domaines suivants:
+Si une situation extraordinaire l’exige, le Conseil fédéral peut ordonner les mesures nécessaires pour tout ou partie du pays.
 
-2
+###### Art. 8 Mesures préparatoires
 
-a.
+<sup>1</sup> La Confédération et les cantons prennent les mesures nécessaires pour prévenir et limiter à temps les dangers et les atteintes à la santé publique.
 
-les vaccinations;
+<sup>2</sup>
 
-b.
+L’OFSP peut ordonner aux cantons de prendre certaines mesures en prévision d’un risque spécifique pour la santé publique, notamment:
 
-les infections liées aux soins et la résistance des agents pathogènes;
+- a. des mesures de détection et de surveillance des maladies transmissibles;
+- b. des mesures visant des individus;
+- c. des mesures visant la population;
+- d. des mesures de distribution de produits thérapeutiques.
 
-c.
+# Chapitre 2 Information et échange d’informations
 
-le VIH et autres agents pathogènes de maladies sexuellement transmissibles.
+###### Art. 9 Information
 
-L sur les épidémies
+<sup>1</sup> L’OFSP informe le public, certains groupes de personnes, les autorités et les professionnels des risques de maladies transmissibles et des mesures possibles pour les prévenir et les combattre.
 
-818.101
+<sup>2</sup> Il publie à intervalles réguliers des relevés et des analyses relatifs à la nature, à l’apparition, aux causes et à la propagation des maladies transmissibles.
 
-2 La Confédération et les cantons pourvoient, dans les limites de leurs compétences
+<sup>3</sup> Il publie des recommandations sur les mesures visant à lutter contre les maladies transmissibles et sur l’utilisation d’agents pathogènes et les adapte régulièrement à l’état de la science. Si d’autres offices fédéraux sont impliqués, l’OFSP agit avec leur accord.
 
-respectives, à la mise en œuvre des programmes nationaux.
-Art. 6
+<sup>4</sup> L’OFSP et les autorités cantonales compétentes coordonnent leur activité d’information.
 
-Situation particulière
+###### Art. 10 Echange d’informations
 
-1 Il y a situation particulière dans les cas suivants:
+<sup>1</sup> L’OFSP veille à ce que les cantons obtiennent les informations dont ils ont besoin pour prévenir et combattre les maladies transmissibles.
 
-a.
+<sup>2</sup> Les services fédéraux et les services cantonaux compétents échangent résultats de recherche, connaissances spécifiques et informations sur les programmes d’éducation et les programmes de surveillance.
 
-les organes d’exécution ordinaires ne sont pas en mesure de prévenir et de
-combattre l’apparition et la propagation d’une maladie transmissible et qu’il
-existe l’un des risques suivants:
-1. un risque élevé d’infection et de propagation,
-2. un risque spécifique pour la santé publique,
-3. un risque de graves répercussions sur l’économie ou sur d’autres secteurs vitaux;
+# Chapitre 3 Détection et surveillance
 
-b.
+## Section 1 Déclarations
 
-l’Organisation mondiale de la santé (OMS) a constaté la présence d’une
-urgence sanitaire de portée internationale menaçant la santé de la population
-en Suisse.
+###### Art. 11 Systèmes de détection précoce et de surveillance
 
-2 Le Conseil fédéral peut, après avoir consulté les cantons:
+L’OFSP exploite, en collaboration avec d’autres services fédéraux et avec les services cantonaux compétents, les systèmes de détection précoce et de surveillance des maladies transmissibles. Il veille à la coordination avec les systèmes internationaux.
 
-a.
+###### Art. 12 Obligation de déclarer
 
-ordonner des mesures visant des individus;
+<sup>1</sup>
 
-b.
+Les médecins, les hôpitaux et d’autres institutions sanitaires publiques ou privées sont tenus de déclarer aux organes suivants les observations liées à des maladies transmissibles, y compris les informations permettant d’identifier les personnes malades, infectées ou exposées et de déterminer la voie de transmission:
 
-ordonner des mesures visant la population;
+- a. l’autorité cantonale compétente;
+- b. l’autorité cantonale compétente et l’OFSP, lorsque certains types d’agents pathogènes sont en jeu.
 
-c.
+<sup>2</sup> Les laboratoires sont tenus de déclarer à l’autorité cantonale compétente et à l’OFSP les résultats d’analyses infectiologiques, y compris les indications permettant d’identifier les personnes malades ou infectées.
 
-astreindre les médecins et d’autres professionnels de la santé à participer à la
-lutte contre les maladies transmissibles;
+<sup>3</sup> Le Conseil fédéral peut prévoir l’obligation de déclarer les mesures prises en matière de prévention et de lutte ainsi que leurs effets et d’envoyer les échantillons et les résultats d’analyses aux laboratoires désignés par les autorités compétentes.
 
-d.
+<sup>4</sup> Les autorités cantonales compétentes sont tenues de déclarer à l’OFSP les observations révélant la présence d’un danger pour la santé publique.
 
-déclarer obligatoires des vaccinations pour les groupes de population en
-danger, les personnes particulièrement exposées et les personnes exerçant
-certaines activités.
+<sup>5</sup> Les capitaines de navires et les commandants de bord déclarent aux exploitants de ports ou d’aéroports les observations indiquant un danger pour la santé publique.
 
-3 Le Département fédéral de l’intérieur (DFI) coordonne les mesures de la Confédé-
+<sup>6</sup>
 
-ration.
-Art. 7
+Doivent faire l’objet d’une déclaration les observations relatives aux maladies transmissibles suivantes:
 
-Situation extraordinaire
+- a. les maladies susceptibles de causer une épidémie;
+- b. les maladies susceptibles d’avoir des conséquences graves;
+- c. les maladies apparues nouvellement ou de manière inattendue;
+- d. les maladies sujettes à surveillance dans le cadre d’un accord international.
 
-Si une situation extraordinaire l’exige, le Conseil fédéral peut ordonner les mesures
-nécessaires pour tout ou partie du pays.
-Art. 8
+###### Art. 13 Forme et contenu des déclarations
 
-Mesures préparatoires
+<sup>1</sup> Le Conseil fédéral détermine les observations dont la déclaration est obligatoire, de même que les procédures et les critères de déclaration ainsi que les délais applicables.
 
-1 La Confédération et les cantons prennent les mesures nécessaires pour prévenir et
+<sup>2</sup> Dans certains cas, il peut limiter l’obligation de déclarer en y soumettant uniquement certains médecins, certains hôpitaux ou autres institutions sanitaires publiques ou privées ou certains laboratoires.
 
-limiter à temps les dangers et les atteintes à la santé publique.
-2 L’OFSP peut ordonner aux cantons de prendre certaines mesures en prévision d’un
+###### Art. 14 Observations transmises à des fins de surveillance épidémiologique ou de recherche
 
-risque spécifique pour la santé publique, notamment:
-a.
+<sup>1</sup> A des fins de surveillance épidémiologique ou de recherche, l’OFSP peut convenir avec des médecins, des laboratoires, des hôpitaux ou d’autres institutions sanitaires publiques ou privées qu’ils transmettront au service désigné par l’OFSP des observations non soumises à déclaration obligatoire.
 
-des mesures de détection et de surveillance des maladies transmissibles;
+<sup>2</sup> Les observations sont transmises après avoir été rendues anonymes.
 
-b.
+###### Art. 15 Enquêtes épidémiologiques
 
-des mesures visant des individus;
+<sup>1</sup> Les autorités cantonales compétentes effectuent les enquêtes épidémiologiques nécessaires, en particulier sur le type, la cause, la source d’infection et la propagation d’une maladie identifiée ou supposée. Ils coordonnent leurs activités et informent l’OFSP des résultats.
 
-c.
+<sup>2</sup> L’autorité fédérale compétente fournit aux autorités cantonales un soutien technique dans l’exécution des enquêtes épidémiologiques. Elle peut effectuer elle-même de telles enquêtes, notamment si le canton concerné le lui demande.
 
-des mesures visant la population;
+## Section 2 Laboratoires
 
-d.
+###### Art. 16 Régime de l’autorisation
 
-des mesures de distribution de produits thérapeutiques.
-3
+<sup>1</sup> Les laboratoires procédant à des analyses microbiologiques pour détecter des maladies transmissibles doivent être titulaires d’une autorisation délivrée par l’autorité fédérale compétente.
 
-818.101
+<sup>2</sup>
 
-Lutte contre les maladies
+Le Conseil fédéral exerce les tâches suivantes:
 
-Chapitre 2
+- a. il désigne l’autorité fédérale compétente;
+- b. il arrête les conditions à remplir et la procédure d’autorisation;
+- c. il définit les obligations incombant au titulaire de l’autorisation;
+- d. il fixe les modalités de la surveillance et prévoit en particulier la possibilité d’effectuer des inspections inopinées.
 
-Information et échange d’informations
+<sup>3</sup> Les laboratoires de cabinets médicaux et d’hôpitaux, les pharmacies d’officine et les autres laboratoires qui procèdent à des analyses infectiologiques dans le cadre des soins de base en vertu de la loi fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal)[^3] peuvent le faire sans être titulaires d’une autorisation.
 
-Art. 9
+###### Art. 17 Centres nationaux de référence et laboratoires de confirmation d’analyses
 
-Information
+L’OFSP peut désigner certains laboratoires centres nationaux de référence ou laboratoires de confirmation d’analyses et leur confier des analyses spéciales ou d’autres tâches particulières.
 
-1 L’OFSP informe le public, certains groupes de personnes, les autorités et les pro-
-
-fessionnels des risques de maladies transmissibles et des mesures possibles pour les
-prévenir et les combattre.
-2 Il publie à intervalles réguliers des relevés et des analyses relatifs à la nature, à
-
-l’apparition, aux causes et à la propagation des maladies transmissibles.
-3 Il publie des recommandations sur les mesures visant à lutter contre les maladies
-
-transmissibles et sur l’utilisation d’agents pathogènes et les adapte régulièrement à
-l’état de la science. Si d’autres offices fédéraux sont impliqués, l’OFSP agit avec
-leur accord.
-4 L’OFSP et les autorités cantonales compétentes coordonnent leur activité d’infor-
-
-mation.
-Art. 10
-
-Echange d’informations
-
-1 L’OFSP veille à ce que les cantons obtiennent les informations dont ils ont besoin
-
-pour prévenir et combattre les maladies transmissibles.
-2 Les services fédéraux et les services cantonaux compétents échangent résultats de
-
-recherche, connaissances spécifiques et informations sur les programmes d’éducation et les programmes de surveillance.
-
-Chapitre 3
-Section 1
-
-Détection et surveillance
-Déclarations
-
-Art. 11
-
-Systèmes de détection précoce et de surveillance
-
-L’OFSP exploite, en collaboration avec d’autres services fédéraux et avec les services cantonaux compétents, les systèmes de détection précoce et de surveillance des
-maladies transmissibles. Il veille à la coordination avec les systèmes internationaux.
-Art. 12
-
-Obligation de déclarer
-
-1 Les médecins, les hôpitaux et d’autres institutions sanitaires publiques ou privées
-
-sont tenus de déclarer aux organes suivants les observations liées à des maladies
-transmissibles, y compris les informations permettant d’identifier les personnes
-malades, infectées ou exposées et de déterminer la voie de transmission:
-
-4
-
-a.
-
-l’autorité cantonale compétente;
-
-b.
-
-l’autorité cantonale compétente et l’OFSP, lorsque certains types d’agents
-pathogènes sont en jeu.
-
-L sur les épidémies
-
-818.101
-
-2 Les
-
-laboratoires sont tenus de déclarer à l’autorité cantonale compétente et à
-l’OFSP les résultats d’analyses infectiologiques, y compris les indications permettant d’identifier les personnes malades ou infectées.
-
-3 Le Conseil fédéral peut prévoir l’obligation de déclarer les mesures prises en
-
-matière de prévention et de lutte ainsi que leurs effets et d’envoyer les échantillons
-et les résultats d’analyses aux laboratoires désignés par les autorités compétentes.
-4 Les autorités cantonales compétentes sont tenues de déclarer à l’OFSP les observa-
-
-tions révélant la présence d’un danger pour la santé publique.
-5 Les capitaines de navires et les commandants de bord déclarent aux exploitants de
-
-ports ou d’aéroports les observations indiquant un danger pour la santé publique.
-6 Doivent faire l’objet d’une déclaration les observations relatives aux maladies
-
-transmissibles suivantes:
-a.
-
-les maladies susceptibles de causer une épidémie;
-
-b.
-
-les maladies susceptibles d’avoir des conséquences graves;
-
-c.
-
-les maladies apparues nouvellement ou de manière inattendue;
-
-d.
-
-les maladies sujettes à surveillance dans le cadre d’un accord international.
-
-Art. 13
-
-Forme et contenu des déclarations
-
-1 Le Conseil fédéral détermine les observations dont la déclaration est obligatoire, de
-
-même que les procédures et les critères de déclaration ainsi que les délais applicables.
-2 Dans certains cas, il peut limiter l’obligation de déclarer en y soumettant unique-
-
-ment certains médecins, certains hôpitaux ou autres institutions sanitaires publiques
-ou privées ou certains laboratoires.
-Art. 14
-
-Observations transmises à des fins de surveillance épidémiologique
-ou de recherche
-
-1 A des fins de surveillance épidémiologique ou de recherche, l’OFSP peut convenir
-
-avec des médecins, des laboratoires, des hôpitaux ou d’autres institutions sanitaires
-publiques ou privées qu’ils transmettront au service désigné par l’OFSP des observations non soumises à déclaration obligatoire.
-2 Les observations sont transmises après avoir été rendues anonymes.
-
-Art. 15
-
-Enquêtes épidémiologiques
-
-1 Les
-
-autorités cantonales compétentes effectuent les enquêtes épidémiologiques
-nécessaires, en particulier sur le type, la cause, la source d’infection et la propagation d’une maladie identifiée ou supposée. Ils coordonnent leurs activités et informent l’OFSP des résultats.
-
-2 L’autorité fédérale compétente fournit aux autorités cantonales un soutien tech-
-
-nique dans l’exécution des enquêtes épidémiologiques. Elle peut effectuer ellemême de telles enquêtes, notamment si le canton concerné le lui demande.
-5
-
-818.101
-
-Lutte contre les maladies
-
-Section 2
-
-Laboratoires
-
-Art. 16
-
-Régime de l’autorisation
-
-1 Les
-
-laboratoires procédant à des analyses microbiologiques pour détecter des
-maladies transmissibles doivent être titulaires d’une autorisation délivrée par l’autorité fédérale compétente.
-
-2 Le Conseil fédéral exerce les tâches suivantes:
-
-a.
-
-il désigne l’autorité fédérale compétente;
-
-b.
-
-il arrête les conditions à remplir et la procédure d’autorisation;
-
-c.
-
-il définit les obligations incombant au titulaire de l’autorisation;
-
-d.
-
-il fixe les modalités de la surveillance et prévoit en particulier la possibilité
-d’effectuer des inspections inopinées.
-
-3 Les laboratoires de cabinets médicaux et d’hôpitaux, les pharmacies d’officine et
-les autres laboratoires qui procèdent à des analyses infectiologiques dans le cadre
-des soins de base en vertu de la loi fédérale du 18 mars 1994 sur l’assurance-maladie
-(LAMal)3 peuvent le faire sans être titulaires d’une autorisation.
-
-Art. 17
-
-Centres nationaux de référence et laboratoires de confirmation
-d’analyses
-
-L’OFSP peut désigner certains laboratoires centres nationaux de référence ou laboratoires de confirmation d’analyses et leur confier des analyses spéciales ou d’autres
-tâches particulières.
-Art. 18
-
-Réseau de laboratoires
+###### Art. 18 Réseau de laboratoires
 
 Les cantons exploitent un réseau de laboratoires régionaux et assurent la collaboration avec les autorités fédérales compétentes et les laboratoires de haute sécurité.
 
-Chapitre 4
-Section 1
+# Chapitre 4 Mesures de prévention
 
-Mesures de prévention
-Mesures générales de prévention
+## Section 1 Mesures générales de prévention
 
-Art. 19
-1 La Confédération et les cantons prennent les mesures visant à contrôler et à écarter
+###### Art. 19
 
-ou atténuer les risques de transmission de maladies.
-2 Le Conseil fédéral peut:
+<sup>1</sup> La Confédération et les cantons prennent les mesures visant à contrôler et à écarter ou atténuer les risques de transmission de maladies.
 
-a.
+<sup>2</sup>
 
-3
+Le Conseil fédéral peut:
 
-6
+- a. enjoindre aux hôpitaux, aux cliniques et aux autres institutions sanitaires de décontaminer, de désinfecter et de stériliser leurs dispositifs médicaux;
+- b. enjoindre aux entreprises et aux organisateurs de manifestations dont les activités augmentent le risque de transmission de maladies de mettre à disposition du matériel de prévention et d’information et de respecter certaines règles de conduite;
+- c. enjoindre aux institutions des domaines de l’éducation et de la santé de fournir des informations sur les risques liés aux maladies transmissibles et des conseils sur les moyens de les prévenir et de les combattre;
+- d. enjoindre aux institutions publiques ou privées investies de devoirs particuliers en matière de protection de la santé des personnes dont elles ont la charge de prendre des mesures de prévention appropriées;
+- e. soumettre à enregistrement les installations techniques qui présentent un risque de dissémination de maladies transmissibles.
 
-enjoindre aux hôpitaux, aux cliniques et aux autres institutions sanitaires de
-décontaminer, de désinfecter et de stériliser leurs dispositifs médicaux;
+## Section 2 Vaccinations
 
-RS 832.10
+###### Art. 20 Plan national de vaccination
 
-L sur les épidémies
+<sup>1</sup> L’OFSP élabore et publie des recommandations (plan national de vaccination) en collaboration avec la Commission fédérale pour les vaccinations.
 
-818.101
+<sup>2</sup> Les médecins et d’autres professionnels de la santé contribuent à la mise en œuvre du plan national de vaccination dans le cadre de leur activité.
 
-b.
+<sup>3</sup> Ils informent les personnes concernées des recommandations figurant dans le plan national de vaccination.
 
-enjoindre aux entreprises et aux organisateurs de manifestations dont les
-activités augmentent le risque de transmission de maladies de mettre à disposition du matériel de prévention et d’information et de respecter certaines
-règles de conduite;
+###### Art. 21 Encouragement de la vaccination
 
-c.
+<sup>1</sup>
 
-enjoindre aux institutions des domaines de l’éducation et de la santé de fournir des informations sur les risques liés aux maladies transmissibles et des
-conseils sur les moyens de les prévenir et de les combattre;
+Les cantons encouragent la vaccination par les mesures suivantes:
 
-d.
+- a. informer les personnes concernées des recommandations figurant dans le plan national de vaccination;
+- b. contrôler régulièrement le statut vaccinal des enfants et des adolescents pendant la scolarité obligatoire;
+- c. veiller à ce que les personnes visées par les recommandations reçoivent une vaccination complète.
 
-enjoindre aux institutions publiques ou privées investies de devoirs particuliers en matière de protection de la santé des personnes dont elles ont la
-charge de prendre des mesures de prévention appropriées;
+<sup>2</sup>
 
-e.
+Les cantons peuvent en particulier prendre les mesures suivantes:
 
-soumettre à enregistrement les installations techniques qui présentent un
-risque de dissémination de maladies transmissibles.
+- a. proposer des vaccinations dans le cadre du service médical scolaire;
+- b. effectuer des vaccinations gratuites ou remettre des vaccins à un prix inférieur à celui du marché.
 
-Section 2
+###### Art. 22 Vaccinations obligatoires
 
-Vaccinations
+Les cantons peuvent déclarer obligatoires des vaccinations pour les groupes à risques, pour les personnes particulièrement exposées et pour les personnes exerçant certaines activités, pour autant qu’un danger sérieux soit établi.
 
-Art. 20
+###### Art. 23 Certificat international de vaccination ou de prophylaxie
 
-Plan national de vaccination
+<sup>1</sup> Le Conseil fédéral peut soumettre au régime de la déclaration ou de l’autorisation les vaccinations nécessitant un certificat international attestant une vaccination ou une autre mesure de prophylaxie au sens de l’art. 36 du Règlement sanitaire international (2005) du 23 mai 2005[^4].
 
-1 L’OFSP élabore et publie des recommandations (plan national de vaccination) en
+<sup>2</sup>
 
-collaboration avec la Commission fédérale pour les vaccinations.
-2 Les médecins et d’autres professionnels de la santé contribuent à la mise en œuvre
+Le Conseil fédéral exerce les tâches suivantes:
 
-du plan national de vaccination dans le cadre de leur activité.
-3 Ils informent les personnes concernées des recommandations figurant dans le plan
+- a. il désigne l’autorité compétente;
+- b. il arrête les conditions à remplir et la procédure d’autorisation;
+- c. il arrête les méthodes de vaccination ainsi que les vaccins autorisés.
 
-national de vaccination.
-Art. 21
+###### Art. 24 Surveillance et évaluation
 
-Encouragement de la vaccination
+<sup>1</sup> Les autorités fédérales compétentes contrôlent régulièrement, avec le concours des cantons, l’adéquation et l’efficacité des mesures de vaccination.
 
-1 Les cantons encouragent la vaccination par les mesures suivantes:
+<sup>2</sup> Les autorités cantonales compétentes recensent le nombre des personnes vaccinées et informent régulièrement l’OFSP des taux de vaccination et des mesures prises pour les augmenter.
 
-a.
+<sup>3</sup> L’OFSP établit régulièrement des rapports de surveillance et d’évaluation et les publie sous une forme appropriée.
 
-informer les personnes concernées des recommandations figurant dans le
-plan national de vaccination;
+## Section 3 Sécurité biologique
 
-b.
+###### Art. 25 Devoir de diligence
 
-contrôler régulièrement le statut vaccinal des enfants et des adolescents pendant la scolarité obligatoire;
+Quiconque utilise des agents pathogènes ou leurs produits toxiques est tenu de prendre les mesures nécessaires pour prévenir toute mise en danger de l’être humain.
 
-c.
+###### Art. 26 Utilisation d’agents pathogènes en milieu confiné
 
-veiller à ce que les personnes visées par les recommandations reçoivent une
-vaccination complète.
+<sup>1</sup> Toutes les mesures de confinement nécessaires pour éviter de mettre en danger l’être humain doivent être prises lors de l’utilisation d’agents pathogènes en milieu confiné.
 
-2 Les cantons peuvent en particulier prendre les mesures suivantes:
+<sup>2</sup> Le Conseil fédéral soumet l’utilisation d’agents pathogènes à notification ou à autorisation et règle les conditions et la procédure.
 
-a.
+<sup>3</sup> Le Conseil fédéral peut prévoir une procédure de notification ou d’autorisation simplifiée ou une dérogation au régime de la notification ou de l’autorisation pour certains agents pathogènes et certaines activités impliquant de tels agents si, d’après l’état de la science et l’expérience, tout danger pour la santé est exclu.
 
-proposer des vaccinations dans le cadre du service médical scolaire;
+###### Art. 27 Dissémination et mise sur le marché
 
-b.
+<sup>1</sup> Quiconque entend disséminer des agents pathogènes à des fins de recherche ou les mettre sur le marché doit être titulaire d’une autorisation délivrée par la Confédération.
 
-effectuer des vaccinations gratuites ou remettre des vaccins à un prix inférieur à celui du marché.
+<sup>2</sup> Le Conseil fédéral arrête les conditions à remplir et la procédure d’autorisation ainsi que l’information du public en ce qui concerne les essais de dissémination.
 
-7
+<sup>3</sup> Le Conseil fédéral peut prévoir des dérogations au régime de l’autorisation pour des agents pathogènes déterminés si, d’après l’état de la science ou l’expérience, tout danger pour la santé est exclu.
 
-818.101
-Art. 22
+###### Art. 28 Information des acquéreurs
 
-Lutte contre les maladies
+Quiconque met des agents pathogènes sur le marché doit informer les acquéreurs de leurs propriétés, des dangers qu’ils présentent pour la santé et des mesures de précaution et de protection à prendre.
 
-Vaccinations obligatoires
-
-Les cantons peuvent déclarer obligatoires des vaccinations pour les groupes à
-risques, pour les personnes particulièrement exposées et pour les personnes exerçant
-certaines activités, pour autant qu’un danger sérieux soit établi.
-Art. 23
-
-Certificat international de vaccination ou de prophylaxie
-
-1 Le Conseil fédéral peut soumettre au régime de la déclaration ou de l’autorisation
-
-les vaccinations nécessitant un certificat international attestant une vaccination ou
-une autre mesure de prophylaxie au sens de l’art. 36 du Règlement sanitaire international (2005) du 23 mai 20054.
-2 Le Conseil fédéral exerce les tâches suivantes:
-
-a.
-
-il désigne l’autorité compétente;
-
-b.
-
-il arrête les conditions à remplir et la procédure d’autorisation;
-
-c.
-
-il arrête les méthodes de vaccination ainsi que les vaccins autorisés.
-
-Art. 24
-
-Surveillance et évaluation
-
-1 Les autorités fédérales compétentes contrôlent régulièrement, avec le concours des
-
-cantons, l’adéquation et l’efficacité des mesures de vaccination.
-2 Les autorités cantonales compétentes recensent le nombre des personnes vaccinées
-
-et informent régulièrement l’OFSP des taux de vaccination et des mesures prises
-pour les augmenter.
-3 L’OFSP établit régulièrement des rapports de surveillance et d’évaluation et les
-
-publie sous une forme appropriée.
-
-Section 3
-
-Sécurité biologique
-
-Art. 25
-
-Devoir de diligence
-
-Quiconque utilise des agents pathogènes ou leurs produits toxiques est tenu de
-prendre les mesures nécessaires pour prévenir toute mise en danger de l’être humain.
-Art. 26
-
-Utilisation d’agents pathogènes en milieu confiné
-
-1 Toutes les mesures de confinement nécessaires pour éviter de mettre en danger
-
-l’être humain doivent être prises lors de l’utilisation d’agents pathogènes en milieu
-confiné.
-2 Le Conseil fédéral soumet l’utilisation d’agents pathogènes à notification ou à
-
-autorisation et règle les conditions et la procédure.
-
-4
-
-8
-
-RS 0.818.103
-
-L sur les épidémies
-
-818.101
-
-3 Le Conseil fédéral peut prévoir une procédure de notification ou d’autorisation
-
-simplifiée ou une dérogation au régime de la notification ou de l’autorisation pour
-certains agents pathogènes et certaines activités impliquant de tels agents si, d’après
-l’état de la science et l’expérience, tout danger pour la santé est exclu.
-Art. 27
-
-Dissémination et mise sur le marché
-
-1 Quiconque entend disséminer des agents pathogènes à des fins de recherche ou les
-
-mettre sur le marché doit être titulaire d’une autorisation délivrée par la Confédération.
-2 Le Conseil fédéral arrête les conditions à remplir et la procédure d’autorisation
-
-ainsi que l’information du public en ce qui concerne les essais de dissémination.
-3 Le Conseil fédéral peut prévoir des dérogations au régime de l’autorisation pour
-
-des agents pathogènes déterminés si, d’après l’état de la science ou l’expérience,
-tout danger pour la santé est exclu.
-Art. 28
-
-Information des acquéreurs
-
-Quiconque met des agents pathogènes sur le marché doit informer les acquéreurs de
-leurs propriétés, des dangers qu’ils présentent pour la santé et des mesures de précaution et de protection à prendre.
-Art. 29
-
-Autres dispositions du Conseil fédéral
+###### Art. 29 Autres dispositions du Conseil fédéral
 
 Le Conseil fédéral peut édicter les dispositions suivantes:
-a.
 
-fixer les modalités du transport des agents pathogènes et soumettre à autorisation leur importation, leur exportation et leur transit;
+- a. fixer les modalités du transport des agents pathogènes et soumettre à autorisation leur importation, leur exportation et leur transit;
+- b. restreindre ou interdire l’utilisation de certains agents pathogènes;
+- c.[^5] fixer les conditions auxquelles doivent répondre l’équipement du milieu confiné ainsi que la formation et la formation continue des personnes qui utilisent des agents pathogènes;
+- d. prescrire que les contenants renfermant des agents pathogènes doivent porter une marque distinctive.
 
-b.
+# Chapitre 5 Mesures de lutte
 
-restreindre ou interdire l’utilisation de certains agents pathogènes;
+## Section 1 Mesures visant des individus
 
-c.5 fixer les conditions auxquelles doivent répondre l’équipement du milieu confiné ainsi que la formation et la formation continue des personnes qui utilisent des agents pathogènes;
-d.
+###### Art. 30 Principe
 
-prescrire que les contenants renfermant des agents pathogènes doivent porter
-une marque distinctive.
+<sup>1</sup>
 
-Chapitre 5
-Section 1
+Les mesures visées aux art. 33 à 38 ne peuvent être ordonnées qu’aux conditions suivantes:
 
-Mesures de lutte
-Mesures visant des individus
+- a. des mesures moins contraignantes ne sont pas de nature à prévenir la propagation d’une maladie transmissible ou n’y suffisent pas;
+- b. la mesure concernée permet de prévenir un risque sérieux pour la santé d’autrui.
 
-Art. 30
+<sup>2</sup> La mesure ordonnée doit être nécessaire et raisonnable.
 
-Principe
+###### Art. 31 Mesures ordonnées
 
-1 Les mesures visées aux art. 33 à 38 ne peuvent être ordonnées qu’aux conditions
+<sup>1</sup> Les autorités cantonales compétentes ordonnent les mesures visées aux art. 33 à 38.
 
-suivantes:
-5
+<sup>2</sup> Les autorités fédérales compétentes soutiennent les cantons dans l’identification et l’information d’individus, notamment de voyageurs internationaux.
 
-Nouvelle teneur selon le ch. 34 de l’annexe à la LF du 20 juin 2014 sur la formation
-continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689; FF 2013 3265).
+<sup>3</sup> Lorsqu’une mesure est ordonnée, la personne concernée est informée des raisons de cette décision et de la durée probable de la mesure.
 
-9
+<sup>4</sup> Les mesures ordonnées ne doivent pas durer plus longtemps qu’il n’est nécessaire pour empêcher la propagation d’une maladie transmissible et prévenir un risque sérieux pour la santé d’autrui. Les mesures sont réexaminées régulièrement.
 
-818.101
+###### Art. 32 Exécution par voie de contrainte
 
-Lutte contre les maladies
+Les autorités cantonales compétentes qui ont ordonné une surveillance médicale, une quarantaine, un isolement ou un examen médical peuvent pourvoir à leur exécution par voie de contrainte.
 
-a.
+###### Art. 33 Identification et information
 
-des mesures moins contraignantes ne sont pas de nature à prévenir la propagation d’une maladie transmissible ou n’y suffisent pas;
+Les personnes malades, présumées malades, infectées, présumées infectées ou qui excrètent des agents pathogènes peuvent être identifiées et des informations leur être communiquées.
 
-b.
+###### Art. 34 Surveillance médicale
 
-la mesure concernée permet de prévenir un risque sérieux pour la santé
-d’autrui.
+<sup>1</sup> Les personnes malades, présumées malades, infectées, présumées infectées ou qui excrètent des agents pathogènes peuvent être placées sous surveillance médicale.
 
-2 La mesure ordonnée doit être nécessaire et raisonnable.
+<sup>2</sup> Les personnes concernées sont tenues de renseigner le médecin compétent sur leur état de santé et sur leurs contacts avec des tiers.
 
-Art. 31
+###### Art. 35 Quarantaine et isolement
 
-Mesures ordonnées
+<sup>1</sup>
 
-1 Les autorités cantonales compétentes ordonnent les mesures visées aux art. 33
+Si la surveillance médicale se révèle insuffisante, les mesures suivantes peuvent être prises:
 
-à 38.
-2 Les autorités fédérales compétentes soutiennent les cantons dans l’identification et
+- a. mise en quarantaine des personnes présumées malades ou présumées infectées;
+- b. mise en isolement des personnes malades, infectées ou qui excrètent des agents pathogènes.
 
-l’information d’individus, notamment de voyageurs internationaux.
-3 Lorsqu’une mesure est ordonnée, la personne concernée est informée des raisons
+<sup>2</sup> Au besoin, les personnes concernées peuvent être placées dans un hôpital ou une autre institution appropriée.
 
-de cette décision et de la durée probable de la mesure.
-4 Les mesures ordonnées ne doivent pas durer plus longtemps qu’il n’est nécessaire
+<sup>3</sup> L’hôpital ou l’institution doivent veiller à ce que le personnel et toutes autres personnes susceptibles de courir un risque soient protégés contre les contagions.
 
-pour empêcher la propagation d’une maladie transmissible et prévenir un risque
-sérieux pour la santé d’autrui. Les mesures sont réexaminées régulièrement.
-Art. 32
+###### Art. 36 Examen médical
 
-Exécution par voie de contrainte
+Les personnes malades, présumées malades, infectées, présumées infectées ou qui excrètent des agents pathogènes peuvent être tenues de se soumettre à un examen médical et à des prélèvements.
 
-Les autorités cantonales compétentes qui ont ordonné une surveillance médicale, une
-quarantaine, un isolement ou un examen médical peuvent pourvoir à leur exécution
-par voie de contrainte.
-Art. 33
+###### Art. 37 Traitement médical
 
-Identification et information
+Les personnes malades, présumées malades, infectées, présumées infectées ou qui excrètent des agents pathogènes peuvent être tenues de suivre un traitement médical.
 
-Les personnes malades, présumées malades, infectées, présumées infectées ou qui
-excrètent des agents pathogènes peuvent être identifiées et des informations leur être
-communiquées.
-Art. 34
+###### Art. 38 Interdiction totale ou partielle d’exercer sa profession<br>ou certaines activités
 
-Surveillance médicale
+<sup>1</sup> Une personne malade, présumée malade, infectée, présumée infectée ou qui excrète des agents pathogènes peut être frappée d’une interdiction totale ou partielle d’exercer sa profession ou certaines activités. Celles-ci peuvent être tenues de déclarer dans les plus brefs délais à l’autorité cantonale compétente tout changement concernant leur canton de résidence, leurs activités ou l’exercice de leur profession.
 
-1 Les personnes malades, présumées malades, infectées, présumées infectées ou qui
+<sup>2</sup> Si une personne est frappée d’une interdiction totale ou partielle d’exercer certaines activités ou sa profession et qu’elle est tenue en outre de déclarer les changements concernant son canton de domicile, ses activités ou l’exercice de sa profession, l’autorité cantonale compétente informe les autorités compétentes du canton concerné.
 
-excrètent des agents pathogènes peuvent être placées sous surveillance médicale.
-2 Les personnes concernées sont tenues de renseigner le médecin compétent sur leur
+###### Art. 39 Tâches des médecins
 
-état de santé et sur leurs contacts avec des tiers.
-Art. 35
+Les médecins qui traitent ou surveillent des personnes malades, présumées malades, infectées, présumées infectées ou qui excrètent des agents pathogènes prennent toutes mesures en leur pouvoir afin d’empêcher la propagation d’une maladie transmissible. S’il est nécessaire que des mesures soient prises par les autorités, ils en informent l’autorité cantonale compétente.
 
-Quarantaine et isolement
+## Section 2 Mesures visant la population ou certains groupes de personnes
 
-1 Si la surveillance médicale se révèle insuffisante, les mesures suivantes peuvent
+###### Art. 40
 
-être prises:
+<sup>1</sup> Les autorités cantonales compétentes ordonnent les mesures nécessaires pour empêcher la propagation de maladies transmissibles au sein de la population ou dans certains groupes de personnes. Elles coordonnent leur action.
 
-10
+<sup>2</sup>
 
-a.
+Elles peuvent en particulier prendre les mesures suivantes:
 
-mise en quarantaine des personnes présumées malades ou présumées infectées;
+- a. prononcer l’interdiction totale ou partielle de manifestations;
+- b. fermer des écoles, d’autres institutions publiques ou des entreprises privées, ou réglementer leur fonctionnement;
+- c. interdire ou limiter l’entrée et la sortie de certains bâtiments ou zones, ou certaines activités se déroulant dans des endroits définis.
 
-b.
+<sup>3</sup> Les mesures ordonnées ne doivent pas durer plus longtemps qu’il n’est nécessaire pour prévenir la propagation d’une maladie transmissible. Les mesures sont réexaminées régulièrement.
 
-mise en isolement des personnes malades, infectées ou qui excrètent des
-agents pathogènes.
+## Section 3 Mesures visant le transport international de personnes
 
-L sur les épidémies
+###### Art. 41 Entrée et sortie
 
-818.101
+<sup>1</sup> Le Conseil fédéral édicte des dispositions concernant le transport international des personnes afin d’empêcher la propagation transfrontière de maladies transmissibles.
 
-2 Au besoin, les personnes concernées peuvent être placées dans un hôpital ou une
+<sup>2</sup>
 
-autre institution appropriée.
-3 L’hôpital ou l’institution doivent veiller à ce que le personnel et toutes autres
+Si cela est nécessaire pour empêcher la propagation d’une maladie transmissible, l’OFSP peut imposer les obligations suivantes aux personnes qui entrent en Suisse ou qui en sortent:
 
-personnes susceptibles de courir un risque soient protégés contre les contagions.
-Art. 36
+- a. faire connaître leur identité, leurs coordonnées et leur itinéraire;
+- b. présenter un certificat attestant une vaccination ou une autre mesure de prophylaxie;
+- c. fournir des renseignements sur leur état de santé;
+- d. présenter un certificat médical;
+- e. se soumettre à un examen médical.
 
-Examen médical
+<sup>3</sup> L’OFSP peut imposer aux personnes qui entrent en Suisse une mesure au sens des art. 34, 35, 37 et 38; les art. 30 à 32 sont applicables par analogie. Si nécessaire, le Conseil fédéral peut provisoirement étendre ces mesures à toutes les personnes en provenance d’une zone à risque.
 
-Les personnes malades, présumées malades, infectées, présumées infectées ou qui
-excrètent des agents pathogènes peuvent être tenues de se soumettre à un examen
-médical et à des prélèvements.
-Art. 37
+<sup>4</sup> L’OFSP peut provisoirement refuser la sortie du pays à des personnes malades, présumées malades, infectées, présumées infectées ou qui excrètent des agents pathogènes, si cela est nécessaire pour empêcher la propagation d’une maladie transmissible.
 
-Traitement médical
+###### Art. 42 Dispositions à prendre par les entreprises
 
-Les personnes malades, présumées malades, infectées, présumées infectées ou qui
-excrètent des agents pathogènes peuvent être tenues de suivre un traitement médical.
-Art. 38
+<sup>1</sup> Les exploitants de ports ou d’aéroports prennent les dispositions nécessaires à la mise en œuvre des mesures visées à l’art. 41. Ils disposent de leurs propres plans d’urgence.
 
-Interdiction totale ou partielle d’exercer sa profession
-ou certaines activités
+<sup>2</sup> Le Conseil fédéral désigne les exploitants de ports ou d’aéroports devant mettre à disposition les capacités requises à l’annexe 1B du Règlement sanitaire international (2005) du 23 mai 2005[^6].
 
-1 Une
+###### Art. 43 Obligation de collaborer
 
-personne malade, présumée malade, infectée, présumée infectée ou qui
-excrète des agents pathogènes peut être frappée d’une interdiction totale ou partielle
-d’exercer sa profession ou certaines activités. Celles-ci peuvent être tenues de déclarer dans les plus brefs délais à l’autorité cantonale compétente tout changement
-concernant leur canton de résidence, leurs activités ou l’exercice de leur profession.
+<sup>1</sup>
 
-2 Si une personne est frappée d’une interdiction totale ou partielle d’exercer cer-
+Les entreprises assurant le transport transfrontalier de personnes par train, par car, par bateau ou par avion, les exploitants de ports, d’aéroports, de gares ferroviaires ou routières ainsi que les voyagistes sont tenus de collaborer à l’exécution des mesures visées à l’art. 41. Ils peuvent être tenus, dans la mesure de leurs moyens infrastructurels techniques de prendre les mesures suivantes:
 
-taines activités ou sa profession et qu’elle est tenue en outre de déclarer les changements concernant son canton de domicile, ses activités ou l’exercice de sa profession, l’autorité cantonale compétente informe les autorités compétentes du canton
-concerné.
-Art. 39
+- a. informer les voyageurs des risques de maladies transmissibles et des moyens permettant de les prévenir et de les combattre;
+- b. collecter les informations nécessaires à l’identification d’une personne ou à la détection précoce de personnes malades, présumées malades, infectées, présumées infectées ou qui excrètent des agents pathogènes;
+- c. fournir les listes de passagers ou de marchandises aux autorités compétentes;
+- d. faciliter l’examen médical de voyageurs;
+- e. faciliter le transport des personnes malades, présumées malades, infectées, présumées infectées ou qui excrètent des agents pathogènes vers un hôpital ou une autre institution appropriée.
 
-Tâches des médecins
+<sup>2</sup> Ils mettent à disposition les infrastructures et le personnel nécessaires pour mettre en œuvre les mesures visées à l’al. 1.
 
-Les médecins qui traitent ou surveillent des personnes malades, présumées malades,
-infectées, présumées infectées ou qui excrètent des agents pathogènes prennent
-toutes mesures en leur pouvoir afin d’empêcher la propagation d’une maladie transmissible. S’il est nécessaire que des mesures soient prises par les autorités, ils en
-informent l’autorité cantonale compétente.
+## Section 4 Mesures particulières
 
-Section 2
-Mesures visant la population ou certains groupes de personnes
-Art. 40
-1 Les
+###### Art. 44 Approvisionnement en produits thérapeutiques
 
-autorités cantonales compétentes ordonnent les mesures nécessaires pour
-empêcher la propagation de maladies transmissibles au sein de la population ou dans
-certains groupes de personnes. Elles coordonnent leur action.
-11
+<sup>1</sup> Le Conseil fédéral assure l’approvisionnement de la population en produits thérapeutiques les plus importants en matière de lutte contre les maladies transmissibles, dans la mesure où cet approvisionnement ne peut être garanti au moyen des mesures prévues par la loi du 8 octobre 1982 sur l’approvisionnement du pays[^7].
 
-818.101
+<sup>2</sup>
 
-Lutte contre les maladies
+Il peut édicter des dispositions sur les mesures suivantes:
 
-2 Elles peuvent en particulier prendre les mesures suivantes:
+- a. l’attribution de ces produits;
+- b. la distribution de ces produits;
+- c. la simplification de l’importation et la limitation ou l’interdiction de l’exportation de ces produits, si ces mesures sont nécessaires pour écarter un risque sanitaire;
+- d. la constitution de réserves de produits thérapeutiques dans les hôpitaux et les autres institutions sanitaires.
+- [tab] <sup>3</sup> Il peut prévoir des mesures visant à approvisionner les Suisses de l’étranger en produits thérapeutiques.
 
-a.
+###### Art. 45 Transport de marchandises
 
-prononcer l’interdiction totale ou partielle de manifestations;
+<sup>1</sup>
 
-b.
+Le Conseil fédéral peut édicter des dispositions sur le transport, l’importation, l’exportation et le transit de marchandises susceptibles de véhiculer des agents pathogènes. Il peut en particulier édicter les dispositions suivantes:
 
-fermer des écoles, d’autres institutions publiques ou des entreprises privées,
-ou réglementer leur fonctionnement;
+- a. fixer les exigences auxquelles doivent répondre les mesures de protection requises pour le transport de marchandises;
+- b. prescrire des analyses de marchandises destinées à détecter certains agents pathogènes;
+- c. limiter ou interdire le transport, l’importation, l’exportation ou le transit de marchandises.
 
-c.
+<sup>2</sup> Le Conseil fédéral peut déléguer l’exécution de certaines mesures aux cantons.
 
-interdire ou limiter l’entrée et la sortie de certains bâtiments ou zones, ou
-certaines activités se déroulant dans des endroits définis.
+###### Art. 46 Transport de cadavres
 
-3 Les mesures ordonnées ne doivent pas durer plus longtemps qu’il n’est nécessaire
+<sup>1</sup> Le Conseil fédéral édicte les dispositions applicables au transport et à l’inhumation de cadavres.
 
-pour prévenir la propagation d’une maladie transmissible. Les mesures sont réexaminées régulièrement.
+<sup>2</sup> Il réglemente le transport de cadavres, que ceux-ci transitent par la Suisse ou soient envoyés en Suisse depuis l’étranger ou à l’étranger depuis la Suisse.
 
-Section 3
+###### Art. 47 Lutte contre les organismes
 
-Mesures visant le transport international de personnes
+<sup>1</sup> En cas d’apparition d’organismes pouvant transmettre des agents pathogènes à l’être humain, les services fédéraux et les services cantonaux compétents prennent et coordonnent les mesures nécessaires pour lutter contre ces organismes ou prévenir leur apparition.
 
-Art. 41
+<sup>2</sup> Les entreprises assurant le transport de personnes par train, par car, par bateau ou par avion, les exploitants de ports, d’aéroports, de gares ferroviaires ou routières ainsi que les voyagistes, sont tenus de collaborer à l’exécution de ces mesures.
 
-Entrée et sortie
+###### Art. 48 Désinfections et désinfestations
 
-1 Le Conseil fédéral édicte des dispositions concernant le transport international des
+<sup>1</sup> Afin de prévenir la propagation de maladies transmissibles, les autorités cantonales compétentes assurent les désinfections et les désinfestations, en particulier des moyens de transport et des marchandises.
 
-personnes afin d’empêcher la propagation transfrontière de maladies transmissibles.
-2 Si cela est nécessaire pour empêcher la propagation d’une maladie transmissible,
+<sup>2</sup> Les entreprises assurant le transport de personnes par train, par car, par bateau ou par avion, les exploitants de ports, d’aéroports, de gares ferroviaires ou routières ainsi que les voyagistes sont tenus de collaborer aux désinfections et désinfestations.
 
-l’OFSP peut imposer les obligations suivantes aux personnes qui entrent en Suisse
-ou qui en sortent:
-a.
+###### Art. 49 Attestations nécessaires aux transports par bateau
 
-faire connaître leur identité, leurs coordonnées et leur itinéraire;
+Les autorités cantonales compétentes délivrent les attestations sanitaires nécessaires aux transports transfrontières par bateau.
 
-b.
+# Chapitre 6 Mesures d’encouragement
 
-présenter un certificat attestant une vaccination ou une autre mesure de prophylaxie;
+###### Art. 50 Aides financières à des organisations publiques ou privées
 
-c.
+L’OFSP peut allouer, dans la limite des crédits autorisés, des aides financières à des organisations publiques ou privées mettant en œuvre des mesures d’intérêt public national visant à détecter, à surveiller, à prévenir ou à combattre les maladies transmissibles.
 
-fournir des renseignements sur leur état de santé;
+###### Art. 51 Encouragement de la production de produits thérapeutiques
 
-d.
+<sup>1</sup> La Confédération peut allouer des aides financières pour encourager la production en Suisse de produits thérapeutiques au sens de l’art. 44 lorsqu’il n’est pas possible de garantir autrement l’approvisionnement de la population en cas de situation particulière ou extraordinaire.
 
-présenter un certificat médical;
+<sup>2</sup> Elle peut accorder les aides financières, dans la limite des crédits autorisés, sous forme de contributions de base, de contributions aux investissements et de contributions liées à des projets.
 
-e.
+<sup>3</sup>
 
-se soumettre à un examen médical.
+Elle peut allouer des contributions aux producteurs qui remplissent les conditions suivantes:
 
-3 L’OFSP peut imposer aux personnes qui entrent en Suisse une mesure au sens des
+- a. ils prouvent qu’ils disposent du savoir et des aptitudes requis pour le développement ou la production des produits thérapeutiques;
+- b. ils s’engagent à les produire en Suisse;
+- c. ils garantissent la livraison prioritaire de ces produits aux autorités en cas de situation particulière ou extraordinaire.
 
-art. 34, 35, 37 et 38; les art. 30 à 32 sont applicables par analogie. Si nécessaire, le
-Conseil fédéral peut provisoirement étendre ces mesures à toutes les personnes en
-provenance d’une zone à risque.
-4 L’OFSP peut provisoirement refuser la sortie du pays à des personnes malades,
+###### Art. 52 Indemnités versées aux laboratoires
 
-présumées malades, infectées, présumées infectées ou qui excrètent des agents
-pathogènes, si cela est nécessaire pour empêcher la propagation d’une maladie
-transmissible.
-Art. 42
+L’OFSP alloue des indemnités aux laboratoires désignés centres nationaux de référence ou laboratoires de confirmation d’analyses pour couvrir les dépenses résultant des tâches particulières qui leur sont confiées.
 
-Dispositions à prendre par les entreprises
+# Chapitre 7 Organisation et procédure
 
-1 Les exploitants de ports ou d’aéroports prennent les dispositions nécessaires à la
+## Section 1 Organes cantonaux et fédéraux
 
-mise en œuvre des mesures visées à l’art. 41. Ils disposent de leurs propres plans
-d’urgence.
+###### Art. 53 Médecins cantonaux
 
-12
+<sup>1</sup> Chaque canton désigne un médecin cantonal. Plusieurs cantons peuvent désigner ensemble un médecin cantonal unique.
 
-L sur les épidémies
+<sup>2</sup> Le médecin cantonal coordonne ses activités avec celles des autres autorités et institutions qui participent à la lutte contre les maladies transmissibles. S’il constate l’apparition d’une maladie liée à une denrée alimentaire, il en informe le chimiste cantonal.
 
-818.101
+<sup>3</sup> Le Conseil fédéral fixe les qualifications auxquelles doivent répondre les médecins cantonaux.
 
-2 Le Conseil fédéral désigne les exploitants de ports ou d’aéroports devant mettre à
-disposition les capacités requises à l’annexe 1B du Règlement sanitaire international
-(2005) du 23 mai 20056.
+###### Art. 54 Organe de coordination
 
-Art. 43
+<sup>1</sup> La Confédération et les cantons créent un organe visant à encourager la coordination. Pour certaines questions, en particulier la détection, la surveillance, la prévention ou la lutte contre les zoonoses, ils peuvent constituer des sous-organes.
 
-Obligation de collaborer
+- [tab] <sup>2</sup> L’organe de coordination et ses sous-organes sont composés de représentants de la Confédération et des cantons. Au besoin, d’autres experts peuvent également y être nommés.
 
-1 Les entreprises assurant le transport transfrontalier de personnes par train, par car,
+<sup>3</sup>
 
-par bateau ou par avion, les exploitants de ports, d’aéroports, de gares ferroviaires
-ou routières ainsi que les voyagistes sont tenus de collaborer à l’exécution des
-mesures visées à l’art. 41. Ils peuvent être tenus, dans la mesure de leurs moyens
-infrastructurels techniques de prendre les mesures suivantes:
-a.
+Ils sont notamment chargés des tâches suivantes:
 
-informer les voyageurs des risques de maladies transmissibles et des moyens
-permettant de les prévenir et de les combattre;
+- a. coordonner les mesures de préparation à des situations comportant un risque particulier pour la santé publique;
+- b. coordonner les mesures visant à détecter, à prévenir ou à combattre les maladies;
+- c. encourager une exécution uniforme de la loi;
+- d. coordonner les activités d’information et de communication;
+- e. assister l’organe d’intervention de la Confédération en cas de situation particulière ou extraordinaire.
 
-b.
+<sup>4</sup> Le Conseil fédéral arrête les modalités de nomination et de direction de l’organe de coordination et de ses sous-organes.
 
-collecter les informations nécessaires à l’identification d’une personne ou à
-la détection précoce de personnes malades, présumées malades, infectées,
-présumées infectées ou qui excrètent des agents pathogènes;
+###### Art. 55 Organe d’intervention
 
-c.
+<sup>1</sup> Le Conseil fédéral dispose d’un organe d’intervention pour les événements présentant un risque particulier pour la santé publique, notamment pour faire face à une situation particulière ou extraordinaire.
 
-fournir les listes de passagers ou de marchandises aux autorités compétentes;
+<sup>2</sup>
 
-d.
+L’organe d’intervention est chargé des tâches suivantes:
 
-faciliter l’examen médical de voyageurs;
+- a. conseiller le Conseil fédéral;
+- b. assister la Confédération et les cantons dans la coordination des mesures.
 
-e.
+###### Art. 56 Commission fédérale pour les vaccinations
 
-faciliter le transport des personnes malades, présumées malades, infectées,
-présumées infectées ou qui excrètent des agents pathogènes vers un hôpital
-ou une autre institution appropriée.
+<sup>1</sup> La Commission fédérale pour les vaccinations conseille le Conseil fédéral lors de l’élaboration de dispositions; elle conseille également les autorités chargées de l’exécution de la présente loi.
 
-2 Ils mettent à disposition les infrastructures et le personnel nécessaires pour mettre
+<sup>2</sup>
 
-en œuvre les mesures visées à l’al. 1.
+La commission est notamment chargée des tâches suivantes:
 
-Section 4
+- a. élaborer des recommandations de vaccination à l’intention de l’OFSP;
+- b. établir des critères médicaux permettant d’évaluer le degré de réaction à un vaccin;
+- c. conseiller le DFI sur les questions liées au versement d’une indemnité (art. 64) ou d’une réparation morale (art. 65).
 
-Mesures particulières
+<sup>3</sup> Elle se compose de spécialistes extérieurs à l’administration et possédant des connaissances scientifiques ou pratiques sur les questions relevant de la vaccination.
 
-Art. 44
+<sup>4</sup> Elle collabore avec d’autres instances fédérales ou cantonales qui traitent de questions relevant de la vaccination.
 
-Approvisionnement en produits thérapeutiques
+###### Art. 57 Commission fédérale d’experts pour la sécurité biologique
 
-1 Le Conseil fédéral assure l’approvisionnement de la population en produits théra-
+La Commission fédérale d’experts pour la sécurité biologique conseille le Conseil fédéral lors de l’élaboration de dispositions; elle conseille également les autorités chargées de l’exécution de la présente loi.
 
-peutiques les plus importants en matière de lutte contre les maladies transmissibles,
-dans la mesure où cet approvisionnement ne peut être garanti au moyen des mesures
-prévues par la loi du 8 octobre 1982 sur l’approvisionnement du pays7.
-2 Il peut édicter des dispositions sur les mesures suivantes:
+## Section 2 Traitement des données
 
-6
-7
+###### Art. 58 Traitement de données personnelles
 
-a.
+<sup>1</sup> L’OFSP, les autorités cantonales compétentes et les institutions publiques ou privées qui accomplissent des tâches en vertu de la présente loi peuvent traiter ou faire traiter des données personnelles, y compris des données concernant la santé, pour autant qu’elles soient nécessaires à l’identification des personnes malades, présumées malades, infectées, présumées infectées ou qui excrètent des agents pathogènes dans le cadre de mesures de protection de la santé publique, afin notamment de détecter, surveiller ou combattre des maladies transmissibles.
 
-l’attribution de ces produits;
+<sup>2</sup> Ils veillent au respect des dispositions relatives à la protection des données.
 
-b.
+<sup>3</sup> Les données collectées peuvent être conservées pendant dix ans au plus, sauf si la nature de la maladie justifie une conservation plus longue. Les données sont ensuite détruites ou rendues anonymes.
 
-la distribution de ces produits;
+###### Art. 59 Communication de données personnelles
 
-c.
+<sup>1</sup> Les services fédéraux ou cantonaux chargés de l’exécution de la présente loi peuvent échanger des données personnelles, y compris des données concernant la santé, s’ils en ont besoin pour accomplir les tâches qui leur incombent en vertu de la présente loi.
 
-la simplification de l’importation et la limitation ou l’interdiction de l’exportation de ces produits, si ces mesures sont nécessaires pour écarter un risque
-sanitaire;
+<sup>2</sup>
 
-RS 0.818.103
-RS 531
+Ils peuvent notamment échanger les données suivantes:
 
-13
+- a. nom, prénom, adresse, date de naissance et activité professionnelle;
+- b. itinéraires empruntés, lieux de séjour, contacts avec d’autres personnes, des animaux ou des objets;
+- c. résultats d’analyses médicales;
+- d. résultats d’enquêtes épidémiologiques;
+- e. appartenance à un groupe à risques;
+- f. mesures de prévention et de lutte contre une maladie transmissible.
 
-818.101
-d.
+<sup>3</sup>
 
-Lutte contre les maladies
+Si cela est nécessaire pour empêcher la propagation d’une maladie transmissible, l’OFSP et les autorités cantonales chargées de l’exécution de la présente loi sont habilités à communiquer des données personnelles, y compris des données concernant la santé, aux personnes et autorités suivantes:
 
-la constitution de réserves de produits thérapeutiques dans les hôpitaux et les
-autres institutions sanitaires.
+- a. médecins chargés du traitement de maladies transmissibles;
+- b. autorités cantonales qui accomplissent des tâches visant à détecter, surveiller, prévenir ou combattre les maladies transmissibles;
+- c. autres autorités fédérales, si celles-ci en ont besoin pour appliquer les actes dont l’exécution leur incombe.
 
-3 Il peut prévoir des mesures visant à approvisionner les Suisses de l’étranger en
+###### Art. 60 Système d’information
 
-produits thérapeutiques.
-Art. 45
+<sup>1</sup> L’OFSP gère un système d’information recensant les données sur les personnes malades, présumées malades, infectées, présumées infectées ou qui excrètent des agents pathogènes.
 
-Transport de marchandises
+<sup>2</sup>
 
-1 Le Conseil fédéral peut édicter des dispositions sur le transport, l’importation,
+Le système d’information contient les données suivantes:
 
-l’exportation et le transit de marchandises susceptibles de véhiculer des agents
-pathogènes. Il peut en particulier édicter les dispositions suivantes:
-a.
+- a. indications permettant d’identifier sans équivoque les personnes concernées et d’entrer en contact avec elles;
+- b. itinéraires empruntés, lieux de séjour, contacts avec d’autres personnes, des animaux ou des objets;
+- c. résultats d’analyses médicales;
+- d. mesures de prévention et de lutte contre une maladie transmissible.
 
-fixer les exigences auxquelles doivent répondre les mesures de protection
-requises pour le transport de marchandises;
+<sup>3</sup>
 
-b.
+Le système d’information sert les tâches suivantes:
 
-prescrire des analyses de marchandises destinées à détecter certains agents
-pathogènes;
+- a. identifier et informer les personnes malades, présumées malades, infectées, présumées infectées ou qui excrètent des agents pathogènes;
+- b. mettre en place les mesures prévues aux art. 33 à 38.
 
-c.
+<sup>4</sup> Il permet par ailleur un traitement uniforme des données par les autorités compétentes, l’établissement de statistiques et le contrôle de l’exécution.
 
-limiter ou interdire le transport, l’importation, l’exportation ou le transit de
-marchandises.
+<sup>5</sup> L’OFSP est responsable de la sécurité du système d’information et dela légalité du traitement des données personnelles. Les cantons prennent, dans leur domaine de compétences, les mesures organisationnelles et techniques propres à assurer la sécurité des données.
 
-2 Le Conseil fédéral peut déléguer l’exécution de certaines mesures aux cantons.
+<sup>6</sup> L’OFSP vérifie l’exactitude des données qui lui sont transmises. Il corrige celles qui sont inexactes, détruit celles qui ne sont pas indispensables et en informe le fournisseur de données.
 
-Art. 46
+<sup>7</sup> Le système d’information peut être consulté en ligne par l’OFSP, par les services cantonaux chargés de l’exécution de la présente loi et par le Service sanitaire coordonné, dans l’accomplissement de leurs tâches.
 
-Transport de cadavres
+<sup>8</sup> Le Conseil fédéral fixe les conditions requises pour la conservation et l’effacement des données, et il définit les droits d’accès.
 
-1 Le Conseil fédéral édicte les dispositions applicables au transport et à l’inhumation
+<sup>9</sup> Le droit d’obtenir des renseignements sur les données figurant dans le système d’information et le droit de faire rectifier les données sont régis par les art. 5 et 8 de la loi fédérale du 19 juin 1992 sur la protection des données[^8]. Les demandes visant à obtenir un droit d’accès à des données personnelles et celles visant à faire rectifier des données inexactes doivent être adressées à l’OFSP.
 
-de cadavres.
-2 Il réglemente le transport de cadavres, que ceux-ci transitent par la Suisse ou soient
+###### Art. 60a[^9] Système de traçage de proximité pour le coronavirus
 
-envoyés en Suisse depuis l’étranger ou à l’étranger depuis la Suisse.
-Art. 47
+<sup>1</sup> En plus du système d’information visé à l’art. 60, l’OFSP exploite un système de traçage de proximité pour le coronavirus SARS-CoV-2 (système TP). Le système TP enregistre les rapprochements entre les téléphones portables de personnes qui participent au système et les informe si elles ont été potentiellement exposées au coronavirus.
 
-Lutte contre les organismes
+<sup>2</sup> Le système TP et les données qu’il traite servent à informer les personnes visées à l’al. 1 et à établir des statistiques concernant le système. Le système TP et les données ne peuvent pas être utilisés à d’autres fins; ils ne peuvent pas en particulier servir aux autorités cantonales à ordonner ou à mettre en œuvre des mesures au sens des art. 33 à 38, ni à la police, aux autorités pénales ou aux services de renseignement.
 
-1 En cas d’apparition d’organismes pouvant transmettre des agents pathogènes à
+<sup>3</sup> La participation au système TP est volontaire pour tous. Les autorités, les entreprises et les particuliers ne peuvent pas favoriser ou désavantager une personne en raison de sa participation ou de sa non-participation au système TP; les conventions contraires sont sans effet.
 
-l’être humain, les services fédéraux et les services cantonaux compétents prennent et
-coordonnent les mesures nécessaires pour lutter contre ces organismes ou prévenir
-leur apparition.
-2 Les entreprises assurant le transport de personnes par train, par car, par bateau ou
+<sup>4</sup> Toute personne qui a été informée par le système TP de son exposition potentielle au coronavirus peut, sur présentation du message du système TP, se soumettre gratuitement à un test d’identification du coronavirus et à un test sérologique de mise en évidence des anticorps au coronavirus.
 
-par avion, les exploitants de ports, d’aéroports, de gares ferroviaires ou routières
-ainsi que les voyagistes, sont tenus de collaborer à l’exécution de ces mesures.
-Art. 48
+<sup>5</sup>
 
-Désinfections et désinfestations
+Le système TP est conçu selon les principes suivants:
 
-1 Afin de prévenir la propagation de maladies transmissibles, les autorités cantonales
+- a. lors du traitement des données, toutes les mesures techniques et organisationnelles appropriées doivent être prises pour éviter que les participants ne puissent être identifiés;
+- b. dans la mesure du possible, les données sont traitées sur des composants décentralisés que les participants installent sur leur téléphone portable; en particulier, les données enregistrées sur le téléphone portable d’un participant concernant d’autres participants sont traitées et enregistrées exclusivement sur ce téléphone;
+- c. seules les données nécessaires au calcul de la distance et du temps de rapprochement et à l’émission des messages d’information sont collectées ou traitées; aucune donnée de géolocalisation n’est collectée ni traitée de quelque façon que ce soit;
+- d. les données sont supprimées dès qu’elles ne sont plus nécessaires aux messages d’information;
+- e. le code source et les spécifications techniques de tous les composants du système TP sont publics; les programmes lisibles par une machine doivent avoir été élaborés, de manière avérée, au moyen de ce code source.
 
-compétentes assurent les désinfections et les désinfestations, en particulier des
-moyens de transport et des marchandises.
-2 Les entreprises assurant le transport de personnes par train, par car, par bateau ou
+<sup>6</sup> La législation fédérale relative à la protection des données s’applique.
 
-par avion, les exploitants de ports, d’aéroports, de gares ferroviaires ou routières
-ainsi que les voyagistes sont tenus de collaborer aux désinfections et désinfestations.
+<sup>7</sup> Le Conseil fédéral règle les modalités de l’organisation et de l’exploitation du système TP ainsi que du traitement des données.
 
-14
+<sup>8</sup> Le Conseil fédéral prévoit l’arrêt du système TP, en particulier la désactivation ou la désinstallation de tous les composants installés sur les téléphones portables, dès que le système TP n’est plus requis ou qu’il ne se révèle pas suffisamment efficace pour lutter contre l’épidémie causée par le coronavirus.
 
-L sur les épidémies
+###### Art. 61 Données statistiques
 
-Art. 49
+L’Office fédéral de la statistique met chaque année à la disposition de l’OFSP, à des fins statistiques, les données provenant de la statistique des causes de décès et de la statistique médicale des hôpitaux.
 
-818.101
+###### Art. 62 Communication de données personnelles à des autorités étrangères
 
-Attestations nécessaires aux transports par bateau
+<sup>1</sup> Si cette mesure leur est nécessaire pour exécuter la présente loi, l’OFSP et les autorités cantonales compétentes peuvent communiquer des données personnelles, y compris des données concernant la santé, à des autorités étrangères ou à des organisations supranationales ou internationales qui accomplissent des tâches similaires, pour autant que l’Etat concerné, et notamment sa législation, ou ces organisations assurent aux personnes concernées un niveau adéquat de protection de la personnalité.
 
-Les autorités cantonales compétentes délivrent les attestations sanitaires nécessaires
-aux transports transfrontières par bateau.
+<sup>2</sup>
 
-Chapitre 6
+Ils peuvent communiquer en particulier les données suivantes:
 
-Mesures d’encouragement
+- a. nom, prénom, adresse, date de naissance et activité professionnelle;
+- b. itinéraires empruntés, lieux de séjour, contacts avec d’autres personnes, des animaux ou des objets;
+- c. résultats d’analyses médicales;
+- d. résultats d’enquêtes épidémiologiques;
+- e. appartenance à un groupe à risques;
+- f. mesures de prévention et de lutte contre une maladie transmissible.
 
-Art. 50
+<sup>3</sup>
 
-Aides financières à des organisations publiques ou privées
+En l’absence de législation assurant un niveau de protection adéquat, il n’est possible de communiquer des données personnelles à l’étranger que si l’une au moins des conditions suivantes est remplie:
 
-L’OFSP peut allouer, dans la limite des crédits autorisés, des aides financières à des
-organisations publiques ou privées mettant en œuvre des mesures d’intérêt public
-national visant à détecter, à surveiller, à prévenir ou à combattre les maladies transmissibles.
-Art. 51
+- a. des garanties suffisantes, notamment contractuelles, permettent d’assurer un niveau de protection adéquat à l’étranger;
+- b. la personne concernée a donné en l’espèce son consentement;
+- c. la communication est indispensable en l’espèce à la protection de la santé publique;
+- d. la communication est nécessaire en l’espèce pour protéger la vie ou l’intégrité corporelle de la personne concernée.
 
-Encouragement de la production de produits thérapeutiques
+###### Art. 62a[^10] Liaison du système TP avec des systèmes étrangers
 
-1 La Confédération peut allouer des aides financières pour encourager la production
+Le système TP visé à l’art. 60*a* peut être relié à des système étrangers correspondants, pour autant qu’un niveau adéquat de protection de la personnalité soit assuré dans l’État concerné par:
 
-en Suisse de produits thérapeutiques au sens de l’art. 44 lorsqu’il n’est pas possible
-de garantir autrement l’approvisionnement de la population en cas de situation
-particulière ou extraordinaire.
-2 Elle peut accorder les aides financières, dans la limite des crédits autorisés, sous
-forme de contributions de base, de contributions aux investissements et de contributions liées à des projets.
-3 Elle peut allouer des contributions aux producteurs qui remplissent les conditions
+- a. la législation, ou
+- b. des garanties suffisantes, notamment contractuelles.
 
-suivantes:
-a.
+# Chapitre 8 Indemnisation
 
-ils prouvent qu’ils disposent du savoir et des aptitudes requis pour le développement ou la production des produits thérapeutiques;
+## Section 1 Indemnisation en cas de dommages consécutifs à des mesures ordonnées par les autorités
 
-b.
+###### Art. 63
 
-ils s’engagent à les produire en Suisse;
+L’autorité ordonnant une mesure visée aux art. 33 à 38 ou 41, al. 3, peut indemniser, en tenant compte de la situation économique des bénéficiaires, les personnes qui subissent un dommage dû à cette mesure pour autant que celui-ci ne soit pas couvert autrement.
 
-c.
+## Section 2 Indemnisation et réparation morale en cas de dommages consécutifs<br>à des vaccinations
 
-ils garantissent la livraison prioritaire de ces produits aux autorités en cas de
-situation particulière ou extraordinaire.
+###### Art. 64 Indemnisation
 
-Art. 52
+<sup>1</sup> Toute personne ayant subi un préjudice à la suite d’une vaccination ordonnée ou recommandée par les autorités peut faire valoir un droit à indemnisation.
 
-Indemnités versées aux laboratoires
+<sup>2</sup> L’indemnisation n’est accordée que si le dommage, en dépit d’efforts raisonnables, ne peut pas être couvert autrement.
 
-L’OFSP alloue des indemnités aux laboratoires désignés centres nationaux de référence ou laboratoires de confirmation d’analyses pour couvrir les dépenses résultant
-des tâches particulières qui leur sont confiées.
+###### Art. 65 Réparation morale
 
-Chapitre 7
-Section 1
+<sup>1</sup> Toute personne ayant subi un préjudice à la suite d’une vaccination ordonnée ou recommandée par les autorités peut faire valoir un droit à réparation morale lorsque la gravité de l’atteinte le justifie; les art. 47 et 49 du code des obligations[^11] sont applicables par analogie.
 
-Organisation et procédure
-Organes cantonaux et fédéraux
+<sup>2</sup> Le montant de la réparation morale est fixé en fonction de la gravité de l’atteinte.
 
-Art. 53
+<sup>3</sup> Il ne peut excéder 70 000 francs.
 
-Médecins cantonaux
+<sup>4</sup> Une réparation morale n’est accordée que si l’ayant droit n’a pas reçu de prestations de tiers, ou si celles-ci étaient insuffisantes. Les prestations que l’ayant droit a reçues de tiers à titre de réparation morale sont déduites du montant de la réparation morale accordée.
 
-1 Chaque canton désigne un médecin cantonal. Plusieurs cantons peuvent désigner
+###### Art. 66 Demande, délais et intérêts
 
-ensemble un médecin cantonal unique.
-15
+<sup>1</sup> Quiconque entend faire valoir son droit à une indemnisation ou à une réparation morale doit introduire une demande auprès du DFI.
 
-818.101
+<sup>2</sup> Toute personne ayant subi un préjudice à la suite d’une vaccination doit introduire sa demande d’indemnisation ou de réparation morale jusqu’à l’âge de 21 ans ou dans un délai de cinq ans à compter de la date de la vaccination.
 
-Lutte contre les maladies
+<sup>3</sup> Aucun intérêt n’est dû pour l’indemnisation et la réparation morale.
 
-2 Le médecin cantonal coordonne ses activités avec celles des autres autorités et
+###### Art. 67 Réduction ou refus de l’indemnisation ou de la réparation morale
 
-institutions qui participent à la lutte contre les maladies transmissibles. S’il constate
-l’apparition d’une maladie liée à une denrée alimentaire, il en informe le chimiste
-cantonal.
-3 Le Conseil fédéral fixe les qualifications auxquelles doivent répondre les médecins
+Le DFI peut réduire ou refuser une indemnisation ou une réparation morale si la personne qui a subi le préjudice a contribué de manière importante à causer l’atteinte.
 
-cantonaux.
-Art. 54
+###### Art. 68 Répartition des coûts
 
-Organe de coordination
+<sup>1</sup> Dans le cas d’une vaccination recommandée, la Confédération et le canton où a eu lieu la vaccination assument chacun la moitié des coûts de l’indemnisation ou de la réparation morale.
 
-1 La Confédération et les cantons créent un organe visant à encourager la coordina-
+<sup>2</sup>
 
-tion. Pour certaines questions, en particulier la détection, la surveillance, la prévention ou la lutte contre les zoonoses, ils peuvent constituer des sous-organes.
-2 L’organe de coordination et ses sous-organes sont composés de représentants de la
+Dans le cas d’une vaccination obligatoire, la totalité des coûts liés à l’indemnisation ou à la réparation morale sont supportés:
 
-Confédération et des cantons. Au besoin, d’autres experts peuvent également y être
-nommés.
-3 Ils sont notamment chargés des tâches suivantes:
+- a. soit par la Confédération, si elle a déclaré la vaccination obligatoire;
+- b. soit par le canton qui a déclaré la vaccination obligatoire.
 
-a.
+###### Art. 69 Compétence et procédure
 
-coordonner les mesures de préparation à des situations comportant un risque
-particulier pour la santé publique;
+<sup>1</sup> Le DFI décide, après avoir entendu la Commission fédérale pour les vaccinations et le canton concerné, si une indemnisation ou une réparation morale sera versée.
 
-b.
+<sup>2</sup> Quiconque sollicite une indemnisation ou une réparation morale doit établir de manière vraisemblable qu’il n’a pas reçu de prestations de tiers ou que celles-ci étaient insuffisantes.
 
-coordonner les mesures visant à détecter, à prévenir ou à combattre les
-maladies;
+<sup>3</sup> La procédure de recours est régie par les dispositions générales de la procédure fédérale.
 
-c.
+## Section 3 Réparation du dommage subi par le producteur
 
-encourager une exécution uniforme de la loi;
+###### Art. 70
 
-d.
+<sup>1</sup> Si la Confédération recommande ou ordonne l’utilisation d’un produit thérapeutique au sens de l’art. 44 en cas de situation particulière ou extraordinaire, elle peut s’engager à réparer le dommage subi par le producteur.
 
-coordonner les activités d’information et de communication;
+<sup>2</sup> Le montant et les modalités de l’indemnisation sont fixés dans une convention conclue entre la Confédération et le producteur.
 
-e.
+# Chapitre 9 Financement
 
-assister l’organe d’intervention de la Confédération en cas de situation particulière ou extraordinaire.
-
-4 Le Conseil fédéral arrête les modalités de nomination et de direction de l’organe de
-coordination et de ses sous-organes.
-
-Art. 55
-
-Organe d’intervention
-
-1 Le Conseil fédéral dispose d’un organe d’intervention pour les événements présen-
-
-tant un risque particulier pour la santé publique, notamment pour faire face à une
-situation particulière ou extraordinaire.
-2 L’organe d’intervention est chargé des tâches suivantes:
-
-a.
-
-conseiller le Conseil fédéral;
-
-b.
-
-assister la Confédération et les cantons dans la coordination des mesures.
-
-Art. 56
-
-Commission fédérale pour les vaccinations
-
-1 La Commission fédérale pour les vaccinations conseille le Conseil fédéral lors de
-
-l’élaboration de dispositions; elle conseille également les autorités chargées de
-l’exécution de la présente loi.
-
-16
-
-L sur les épidémies
-
-818.101
-
-2 La commission est notamment chargée des tâches suivantes:
-
-a.
-
-élaborer des recommandations de vaccination à l’intention de l’OFSP;
-
-b.
-
-établir des critères médicaux permettant d’évaluer le degré de réaction à un
-vaccin;
-
-c.
-
-conseiller le DFI sur les questions liées au versement d’une indemnité
-(art. 64) ou d’une réparation morale (art. 65).
-
-3 Elle
-
-se compose de spécialistes extérieurs à l’administration et possédant des
-connaissances scientifiques ou pratiques sur les questions relevant de la vaccination.
-
-4 Elle collabore avec d’autres instances fédérales ou cantonales qui traitent de ques-
-
-tions relevant de la vaccination.
-Art. 57
-
-Commission fédérale d’experts pour la sécurité biologique
-
-La Commission fédérale d’experts pour la sécurité biologique conseille le Conseil
-fédéral lors de l’élaboration de dispositions; elle conseille également les autorités
-chargées de l’exécution de la présente loi.
-
-Section 2
-
-Traitement des données
-
-Art. 58
-
-Traitement de données personnelles
-
-1 L’OFSP,
-
-les autorités cantonales compétentes et les institutions publiques ou
-privées qui accomplissent des tâches en vertu de la présente loi peuvent traiter ou
-faire traiter des données personnelles, y compris des données concernant la santé,
-pour autant qu’elles soient nécessaires à l’identification des personnes malades,
-présumées malades, infectées, présumées infectées ou qui excrètent des agents
-pathogènes dans le cadre de mesures de protection de la santé publique, afin notamment de détecter, surveiller ou combattre des maladies transmissibles.
-
-2 Ils veillent au respect des dispositions relatives à la protection des données.
-3 Les données collectées peuvent être conservées pendant dix ans au plus, sauf si la
-
-nature de la maladie justifie une conservation plus longue. Les données sont ensuite
-détruites ou rendues anonymes.
-Art. 59
-
-Communication de données personnelles
-
-1 Les services fédéraux ou cantonaux chargés de l’exécution de la présente loi peu-
-
-vent échanger des données personnelles, y compris des données concernant la santé,
-s’ils en ont besoin pour accomplir les tâches qui leur incombent en vertu de la présente loi.
-2 Ils peuvent notamment échanger les données suivantes:
-
-a.
-
-nom, prénom, adresse, date de naissance et activité professionnelle;
-
-b.
-
-itinéraires empruntés, lieux de séjour, contacts avec d’autres personnes, des
-animaux ou des objets;
-17
-
-818.101
-
-Lutte contre les maladies
-
-c.
-
-résultats d’analyses médicales;
-
-d.
-
-résultats d’enquêtes épidémiologiques;
-
-e.
-
-appartenance à un groupe à risques;
-
-f.
-
-mesures de prévention et de lutte contre une maladie transmissible.
-
-3 Si cela est nécessaire pour empêcher la propagation d’une maladie transmissible,
-
-l’OFSP et les autorités cantonales chargées de l’exécution de la présente loi sont
-habilités à communiquer des données personnelles, y compris des données concernant la santé, aux personnes et autorités suivantes:
-a.
-
-médecins chargés du traitement de maladies transmissibles;
-
-b.
-
-autorités cantonales qui accomplissent des tâches visant à détecter, surveiller, prévenir ou combattre les maladies transmissibles;
-
-c.
-
-autres autorités fédérales, si celles-ci en ont besoin pour appliquer les actes
-dont l’exécution leur incombe.
-
-Art. 60
-
-Système d’information
-
-1 L’OFSP gère un système d’information recensant les données sur les personnes
-
-malades, présumées malades, infectées, présumées infectées ou qui excrètent des
-agents pathogènes.
-2 Le système d’information contient les données suivantes:
-
-a.
-
-indications permettant d’identifier sans équivoque les personnes concernées
-et d’entrer en contact avec elles;
-
-b.
-
-itinéraires empruntés, lieux de séjour, contacts avec d’autres personnes, des
-animaux ou des objets;
-
-c.
-
-résultats d’analyses médicales;
-
-d.
-
-mesures de prévention et de lutte contre une maladie transmissible.
-
-3 Le système d’information sert les tâches suivantes:
-
-a.
-
-identifier et informer les personnes malades, présumées malades, infectées,
-présumées infectées ou qui excrètent des agents pathogènes;
-
-b.
-
-mettre en place les mesures prévues aux art. 33 à 38.
-
-4 Il permet par ailleur un traitement uniforme des données par les autorités compé-
-
-tentes, l’établissement de statistiques et le contrôle de l’exécution.
-5 L’OFSP est responsable de la sécurité du système d’information et dela légalité du
-
-traitement des données personnelles. Les cantons prennent, dans leur domaine de
-compétences, les mesures organisationnelles et techniques propres à assurer la
-sécurité des données.
-6 L’OFSP vérifie l’exactitude des données qui lui sont transmises. Il corrige celles
-
-qui sont inexactes, détruit celles qui ne sont pas indispensables et en informe le
-fournisseur de données.
-
-18
-
-L sur les épidémies
-
-818.101
-
-7 Le système d’information peut être consulté en ligne par l’OFSP, par les services
-
-cantonaux chargés de l’exécution de la présente loi et par le Service sanitaire coordonné, dans l’accomplissement de leurs tâches.
-8 Le Conseil fédéral fixe les conditions requises pour la conservation et l’effacement
-
-des données, et il définit les droits d’accès.
-9 Le droit d’obtenir des renseignements sur les données figurant dans le système
-
-d’information et le droit de faire rectifier les données sont régis par les art. 5 et 8 de
-la loi fédérale du 19 juin 1992 sur la protection des données8. Les demandes visant à
-obtenir un droit d’accès à des données personnelles et celles visant à faire rectifier
-des données inexactes doivent être adressées à l’OFSP.
-Art. 61
-
-Données statistiques
-
-L’Office fédéral de la statistique met chaque année à la disposition de l’OFSP, à des
-fins statistiques, les données provenant de la statistique des causes de décès et de la
-statistique médicale des hôpitaux.
-Art. 62
-
-Communication de données personnelles à des autorités étrangères
-
-1 Si cette mesure leur est nécessaire pour exécuter la présente loi, l’OFSP et les
-
-autorités cantonales compétentes peuvent communiquer des données personnelles, y
-compris des données concernant la santé, à des autorités étrangères ou à des organisations supranationales ou internationales qui accomplissent des tâches similaires,
-pour autant que l’Etat concerné, et notamment sa législation, ou ces organisations
-assurent aux personnes concernées un niveau adéquat de protection de la personnalité.
-2 Ils peuvent communiquer en particulier les données suivantes:
-
-a.
-
-nom, prénom, adresse, date de naissance et activité professionnelle;
-
-b.
-
-itinéraires empruntés, lieux de séjour, contacts avec d’autres personnes, des
-animaux ou des objets;
-
-c.
-
-résultats d’analyses médicales;
-
-d.
-
-résultats d’enquêtes épidémiologiques;
-
-e.
-
-appartenance à un groupe à risques;
-
-f.
-
-mesures de prévention et de lutte contre une maladie transmissible.
-
-3 En l’absence de législation assurant un niveau de protection adéquat, il n’est possible de communiquer des données personnelles à l’étranger que si l’une au moins
-des conditions suivantes est remplie:
-
-8
-
-a.
-
-des garanties suffisantes, notamment contractuelles, permettent d’assurer un
-niveau de protection adéquat à l’étranger;
-
-b.
-
-la personne concernée a donné en l’espèce son consentement;
-
-RS 235.1
-
-19
-
-818.101
-
-Lutte contre les maladies
-
-c.
-
-la communication est indispensable en l’espèce à la protection de la santé
-publique;
-
-d.
-
-la communication est nécessaire en l’espèce pour protéger la vie ou l’intégrité corporelle de la personne concernée.
-
-Chapitre 8 Indemnisation
-Section 1
-Indemnisation en cas de dommages consécutifs à des mesures
-ordonnées par les autorités
-Art. 63
-L’autorité ordonnant une mesure visée aux art. 33 à 38 ou 41, al. 3, peut indemniser,
-en tenant compte de la situation économique des bénéficiaires, les personnes qui
-subissent un dommage dû à cette mesure pour autant que celui-ci ne soit pas couvert
-autrement.
-
-Section 2
-Indemnisation et réparation morale en cas de dommages consécutifs
-à des vaccinations
-Art. 64
-
-Indemnisation
-
-1 Toute personne ayant subi un préjudice à la suite d’une vaccination ordonnée ou
-
-recommandée par les autorités peut faire valoir un droit à indemnisation.
-2 L’indemnisation n’est accordée que si le dommage, en dépit d’efforts raisonnables,
-
-ne peut pas être couvert autrement.
-Art. 65
-
-Réparation morale
-
-1 Toute personne ayant subi un préjudice à la suite d’une vaccination ordonnée ou
-
-recommandée par les autorités peut faire valoir un droit à réparation morale lorsque
-la gravité de l’atteinte le justifie; les art. 47 et 49 du code des obligations9 sont
-applicables par analogie.
-2 Le montant de la réparation morale est fixé en fonction de la gravité de l’atteinte.
-3 Il ne peut excéder 70 000 francs.
-4 Une réparation morale n’est accordée que si l’ayant droit n’a pas reçu de presta-
-
-tions de tiers, ou si celles-ci étaient insuffisantes. Les prestations que l’ayant droit a
-reçues de tiers à titre de réparation morale sont déduites du montant de la réparation
-morale accordée.
-
-9
-
-20
-
-RS 220
-
-L sur les épidémies
-
-Art. 66
-
-818.101
-
-Demande, délais et intérêts
-
-1 Quiconque entend faire valoir son droit à une indemnisation ou à une réparation
-
-morale doit introduire une demande auprès du DFI.
-2 Toute personne ayant subi un préjudice à la suite d’une vaccination doit introduire
-
-sa demande d’indemnisation ou de réparation morale jusqu’à l’âge de 21 ans ou dans
-un délai de cinq ans à compter de la date de la vaccination.
-3 Aucun intérêt n’est dû pour l’indemnisation et la réparation morale.
-
-Art. 67
-
-Réduction ou refus de l’indemnisation ou de la réparation morale
-
-Le DFI peut réduire ou refuser une indemnisation ou une réparation morale si la
-personne qui a subi le préjudice a contribué de manière importante à causer
-l’atteinte.
-Art. 68
-
-Répartition des coûts
-
-1 Dans le cas d’une vaccination recommandée, la Confédération et le canton où a eu
-
-lieu la vaccination assument chacun la moitié des coûts de l’indemnisation ou de la
-réparation morale.
-2 Dans le cas d’une vaccination obligatoire, la totalité des coûts liés à l’indemnisa-
-
-tion ou à la réparation morale sont supportés:
-a.
-
-soit par la Confédération, si elle a déclaré la vaccination obligatoire;
-
-b.
-
-soit par le canton qui a déclaré la vaccination obligatoire.
-
-Art. 69
-
-Compétence et procédure
-
-1 Le DFI décide, après avoir entendu la Commission fédérale pour les vaccinations
-
-et le canton concerné, si une indemnisation ou une réparation morale sera versée.
-2 Quiconque sollicite une indemnisation ou une réparation morale doit établir de
-
-manière vraisemblable qu’il n’a pas reçu de prestations de tiers ou que celles-ci
-étaient insuffisantes.
-3 La procédure de recours est régie par les dispositions générales de la procédure
-
-fédérale.
-
-Section 3
-
-Réparation du dommage subi par le producteur
-
-Art. 70
-1 Si la Confédération recommande ou ordonne l’utilisation d’un produit thérapeu-
-
-tique au sens de l’art. 44 en cas de situation particulière ou extraordinaire, elle peut
-s’engager à réparer le dommage subi par le producteur.
-2 Le montant et les modalités de l’indemnisation sont fixés dans une convention
-
-conclue entre la Confédération et le producteur.
-21
-
-818.101
-
-Lutte contre les maladies
-
-Chapitre 9
-
-Financement
-
-Art. 71
-
-Coûts à la charge des cantons
+###### Art. 71 Coûts à la charge des cantons
 
 Les cantons assument les coûts:
-a.
 
-des mesures visant des individus ou la population, pour autant que ces coûts
-ne soient pas couverts autrement;
+- a. des mesures visant des individus ou la population, pour autant que ces coûts ne soient pas couverts autrement;
+- b. des enquêtes épidémiologiques au sens de l’art. 15, al. 1.
 
-b.
-
-des enquêtes épidémiologiques au sens de l’art. 15, al. 1.
-
-Art. 72
-
-Coûts de désinfection ou de désinfestation
+###### Art. 72 Coûts de désinfection ou de désinfestation
 
 Le propriétaire du moyen de transport, de l’installation ou des marchandises concernés assume les coûts de désinfection ou de désinfestation.
-Art. 73
 
-Coût de l’approvisionnement en produits thérapeutiques
+###### Art. 73 Coût de l’approvisionnement en produits thérapeutiques
 
-1 La
+<sup>1</sup> La Confédération assume le coût de l’approvisionnement de la population en produits thérapeutiques prévu à l’art. 44.
 
-Confédération assume le coût de l’approvisionnement de la population en
-produits thérapeutiques prévu à l’art. 44.
+<sup>2</sup>
 
-2 La prise en charge des coûts liés à la remise des produits thérapeutiques est régie
+La prise en charge des coûts liés à la remise des produits thérapeutiques est régie par:
 
-par:
-a.
+- a. la loi fédérale du 18 mars 1994 sur l’assurance-maladie[^12];
+- b. la loi fédérale du 20 mars 1981 sur l’assurance-accidents[^13];
+- c. la loi fédérale du 19 juin 1992 sur l’assurance militaire[^14].
 
-la loi fédérale du 18 mars 1994 sur l’assurance-maladie10;
+<sup>3</sup> Lorsque les coûts ne sont pas ou pas entièrement pris en charge conformément à l’al. 2, ils sont assumés par la Confédération.
 
-b.
+###### Art. 74 Coût des mesures appliquées au transport international de personnes
 
-la loi fédérale du 20 mars 1981 sur l’assurance-accidents11;
+<sup>1</sup> La Confédération assume le coût de l’examen, de la surveillance, de la quarantaine, de l’isolement et du traitement des voyageurs internationaux lorsque ces mesures ont été ordonnées par ses organes, ainsi que les coûts découlant de l’obligation de collaborer prévue à l’art. 43, al. 1, let. b, d et e.
 
-c.
+<sup>2</sup> Les entreprises assurant le transport transfrontalier de personnes par train, par car, par bateau ou par avion, les exploitants de ports, d’aéroports, de gares ferroviaires ou routières ainsi que les voyagistes assument les coûts liés à l’application de l’art. 42 et à l’obligation de collaborer prévue à l’art. 43, al. 1, let. a et c. La Confédération peut participer aux frais ou dépenses extraordinaires s’ils entraînent une charge excessive pour les entreprises concernées.
 
-la loi fédérale du 19 juin 1992 sur l’assurance militaire12.
+# Chapitre 10 Exécution
 
-3 Lorsque les coûts ne sont pas ou pas entièrement pris en charge conformément à
+## Section 1 Cantons
 
-l’al. 2, ils sont assumés par la Confédération.
-Art. 74
+###### Art. 75 Principe
 
-Coût des mesures appliquées au transport international de personnes
+Les cantons exécutent la présente loi dans la mesure où son exécution n’incombe pas à la Confédération.
 
-1 La Confédération assume le coût de l’examen, de la surveillance, de la quarantaine,
+###### Art. 76 Rapports
 
-de l’isolement et du traitement des voyageurs internationaux lorsque ces mesures ont
-été ordonnées par ses organes, ainsi que les coûts découlant de l’obligation de collaborer prévue à l’art. 43, al. 1, let. b, d et e.
-2 Les entreprises assurant le transport transfrontalier de personnes par train, par car,
+<sup>1</sup> Les cantons font rapport au DFI sur l’exécution de la loi.
 
-par bateau ou par avion, les exploitants de ports, d’aéroports, de gares ferroviaires
-ou routières ainsi que les voyagistes assument les coûts liés à l’application de
-l’art. 42 et à l’obligation de collaborer prévue à l’art. 43, al. 1, let. a et c. La Confédération peut participer aux frais ou dépenses extraordinaires s’ils entraînent une
-charge excessive pour les entreprises concernées.
+<sup>2</sup> Le Conseil fédéral règle la fréquence, la forme et le contenu des rapports.
 
-10
-11
-12
+## Section 2 Confédération
 
-22
+###### Art. 77 Surveillance et coordination
 
-RS 832.10
-RS 832.20
-RS 833.1
+<sup>1</sup> La Confédération surveille l’exécution de la présente loi par les cantons.
 
-L sur les épidémies
+<sup>2</sup> Elle coordonne les mesures d’exécution des cantons si une exécution uniforme présente un intérêt.
 
-818.101
+<sup>3</sup>
 
-Chapitre 10 Exécution
-Section 1
-Cantons
-Art. 75
+A cet effet, elle peut adopter les dispositions suivantes:
 
-Principe
+- a. imposer aux cantons de prendre des mesures qui permettent une exécution uniforme de la loi;
+- b. en cas de risques pour la santé publique, enjoindre aux cantons de mettre en œuvre certaines mesures d’exécution;
+- c. exiger des cantons qu’ils l’informent des mesures d’exécution;
+- d. donner aux cantons des directives pour l’établissement de leurs plans de préparation ou d’urgence.
 
-Les cantons exécutent la présente loi dans la mesure où son exécution n’incombe pas
-à la Confédération.
-Art. 76
+###### Art. 78 Dispositions d’exécution
 
-Rapports
+<sup>1</sup> Le Conseil fédéral édicte les dispositions d’exécution.
 
-1 Les cantons font rapport au DFI sur l’exécution de la loi.
-2 Le Conseil fédéral règle la fréquence, la forme et le contenu des rapports.
+<sup>2</sup> Il peut déléguer à l’office compétent le soin d’édicter certaines dispositions d’exécution, en tenant compte de leur portée.
 
-Section 2
+###### Art. 79 Délégation de tâches d’exécution
 
-Confédération
+<sup>1</sup> Le Conseil fédéral peut déléguer des tâches relevant de l’exécution de la présente loi à des organisations ou personnes de droit public ou de droit privé.
 
-Art. 77
+<sup>2</sup> Il surveille les institutions et les personnes chargées de tâches d’exécution.
 
-Surveillance et coordination
+<sup>3</sup> Les organisations et personnes de droit public ou de droit privé qui accomplissent des tâches d’exécution en vertu de l’al. 1 peuvent faire valoir un droit à indemnisation. Le Conseil fédéral arrête le montant et les modalités de l’indemnité.
 
-1 La Confédération surveille l’exécution de la présente loi par les cantons.
-2 Elle coordonne les mesures d’exécution des cantons si une exécution uniforme
+###### Art. 80 Coopération internationale
 
-présente un intérêt.
-3 A cet effet, elle peut adopter les dispositions suivantes:
+<sup>1</sup>
 
-a.
+Le Conseil fédéral peut conclure des accords internationaux concernant:
 
-imposer aux cantons de prendre des mesures qui permettent une exécution
-uniforme de la loi;
+- a. l’échange de données relevant de la surveillance épidémiologique;
+- b. l’échange d’informations sur l’apparition et la propagation de maladies transmissibles;
+- c. l’information immédiate en cas de risque de propagation transfrontalière d’une maladie transmissible;
+- d. l’harmonisation des mesures visant à détecter, à surveiller, à prévenir ou à combattre les maladies transmissibles;
+- e. le transport transfrontalier de cadavres;
+- f.[^15] la liaison du système TP visé à l’art. 60*a* avec des systèmes étrangers correspondants.
 
-b.
+<sup>2</sup> Les services fédéraux compétents coopèrent avec les autorités et les institutions étrangères ainsi qu’avec les organisations internationales.
 
-en cas de risques pour la santé publique, enjoindre aux cantons de mettre en
-œuvre certaines mesures d’exécution;
+<sup>3</sup> L’OFSP assume les tâches du «point focal national» conformément au Règlement sanitaire international (2005) du 23 mai 2005[^16]. Il signale en particulier à l’OMS les événements susceptibles de présenter une urgence de santé publique de portée internationale.
 
-c.
-
-exiger des cantons qu’ils l’informent des mesures d’exécution;
-
-d.
-
-donner aux cantons des directives pour l’établissement de leurs plans de préparation ou d’urgence.
-
-Art. 78
-
-Dispositions d’exécution
-
-1 Le Conseil fédéral édicte les dispositions d’exécution.
-2 Il
-
-peut déléguer à l’office compétent le soin d’édicter certaines dispositions
-d’exécution, en tenant compte de leur portée.
-Art. 79
-
-Délégation de tâches d’exécution
-
-1 Le Conseil fédéral peut déléguer des tâches relevant de l’exécution de la présente
-
-loi à des organisations ou personnes de droit public ou de droit privé.
-2 Il surveille les institutions et les personnes chargées de tâches d’exécution.
-3 Les organisations et personnes de droit public ou de droit privé qui accomplissent
-
-des tâches d’exécution en vertu de l’al. 1 peuvent faire valoir un droit à indemnisation. Le Conseil fédéral arrête le montant et les modalités de l’indemnité.
-23
-
-818.101
-Art. 80
-
-Lutte contre les maladies
-
-Coopération internationale
-
-1 Le Conseil fédéral peut conclure des accords internationaux concernant:
-
-a.
-
-l’échange de données relevant de la surveillance épidémiologique;
-
-b.
-
-l’échange d’informations sur l’apparition et la propagation de maladies
-transmissibles;
-
-c.
-
-l’information immédiate en cas de risque de propagation transfrontalière
-d’une maladie transmissible;
-
-d.
-
-l’harmonisation des mesures visant à détecter, à surveiller, à prévenir ou à
-combattre les maladies transmissibles;
-
-e.
-
-le transport transfrontalier de cadavres.
-
-2 Les services fédéraux compétents coopèrent avec les autorités et les institutions
-
-étrangères ainsi qu’avec les organisations internationales.
-3 L’OFSP assume les tâches du «point focal national» conformément au Règlement
-
-sanitaire international (2005) du 23 mai 200513. Il signale en particulier à l’OMS les
-événements susceptibles de présenter une urgence de santé publique de portée internationale.
-Art. 81
-
-Evaluation
+###### Art. 81 Evaluation
 
 Le Conseil fédéral examine périodiquement l’efficacité, l’adéquation et l’économicité des mesures prises en vertu de la présente loi.
 
-Chapitre 11 Dispositions pénales
-Art. 82
+# Chapitre 11 Dispositions pénales
 
-Délits
+###### Art. 82 Délits
 
-1 A moins qu’il n’ait commis une infraction plus grave selon le code pénal14, est
+<sup>1</sup> A moins qu’il n’ait commis une infraction plus grave selon le code pénal[^17], est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque, intentionnellement,
 
-puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire
-quiconque, intentionnellement,
+- a. omet de prendre les mesures de confinement nécessaires lors de l’utilisation d’agents pathogènes dangereux en milieu confiné (art. 26);
+- b. dissémine à des fins de recherche ou met sur le marché sans autorisation des agents pathogènes (art. 27);
+- c. met sur le marché des agents pathogènes sans dûment informer l’acquéreur de leurs propriétés, des dangers qu’ils présentent pour la santé et des mesures de précaution et de protection à prendre (art. 28);
+- d. enfreint l’interdiction totale ou partielle d’exercer sa profession ou certaines activités (art. 38).
 
-13
-14
+<sup>2</sup> Quiconque agit par négligence est puni d’une peine pécuniaire pour les délits visés à l’al. 1.
 
-24
+###### Art. 83 Contraventions
 
-a.
+<sup>1</sup>
 
-omet de prendre les mesures de confinement nécessaires lors de l’utilisation
-d’agents pathogènes dangereux en milieu confiné (art. 26);
+Est puni d’une amende quiconque, intentionnellement:
 
-b.
+- a. enfreint l’obligation de déclarer (art. 12);
+- b. effectue sans autorisation une analyse microbiologique pour détecter des maladies transmissibles (art. 16);
+- c. enfreint les dispositions visant à prévenir la transmission de maladies (art. 19);
+- d. établit, sans autorisation, un certificat international de vaccination ou de prophylaxie (art. 23);
+- e. enfreint le devoir de diligence relatif à l’utilisation d’agents pathogènes ou de leurs produits toxiques (art. 25);
+- f. enfreint les autres dispositions sur l’utilisation d’agents pathogènes (art. 29);
+- g. se soustrait à une surveillance médicale qui lui a été imposée (art. 34);
+- h. se soustrait à des mesures de quarantaine ou d’isolement qui lui ont été imposées (art. 35);
+- i. se soustrait à des examens médicaux qui lui ont été imposés (art. 36);
+- j. contrevient à des mesures visant la population (art. 40);
+- k. enfreint les dispositions sur l’entrée et la sortie du pays (art. 41);
+- l. enfreint l’obligation de collaborer (art. 43, 47, al. 2, et 48, al. 2);
+- m. enfreint les dispositions sur le transport ainsi que sur l’importation, l’exportation ou le transit de marchandises (art. 45);
+- n.[^18] refuse une prestation destinée à l’usage public à une personne en raison de sa non-participation au système TP (art. 60*a*, al. 3).
 
-dissémine à des fins de recherche ou met sur le marché sans autorisation des
-agents pathogènes (art. 27);
+<sup>2</sup> Quiconque agit par négligence est puni d’une amende de 5000 francs au plus pour les contraventions visées à l’al. 1.
 
-c.
+###### Art. 84 Compétences et droit pénal administratif
 
-met sur le marché des agents pathogènes sans dûment informer l’acquéreur
-de leurs propriétés, des dangers qu’ils présentent pour la santé et des mesures de précaution et de protection à prendre (art. 28);
+<sup>1</sup> La poursuite et le jugement des infractions incombent aux cantons.
 
-d.
+<sup>2</sup> Les art. 6, 7 (infractions commises dans une entreprise) et 15 (faux dans les titres, obtention frauduleuse d’une constatation fausse) de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^19] s’appliquent également aux autorités cantonales.
 
-enfreint l’interdiction totale ou partielle d’exercer sa profession ou certaines
-activités (art. 38).
+# Chapitre 12 Dispositions finales
 
-RS 0.818.103
-RS 311.0
-
-L sur les épidémies
-
-818.101
-
-2 Quiconque agit par négligence est puni d’une peine pécuniaire pour les délits visés
-
-à l’al. 1.
-Art. 83
-
-Contraventions
-
-1 Est puni d’une amende quiconque, intentionnellement:
-
-a.
-
-enfreint l’obligation de déclarer (art. 12);
-
-b.
-
-effectue sans autorisation une analyse microbiologique pour détecter des
-maladies transmissibles (art. 16);
-
-c.
-
-enfreint les dispositions visant à prévenir la transmission de maladies
-(art. 19);
-
-d.
-
-établit, sans autorisation, un certificat international de vaccination ou de
-prophylaxie (art. 23);
-
-e.
-
-enfreint le devoir de diligence relatif à l’utilisation d’agents pathogènes ou
-de leurs produits toxiques (art. 25);
-
-f.
-
-enfreint les autres dispositions sur l’utilisation d’agents pathogènes (art. 29);
-
-g.
-
-se soustrait à une surveillance médicale qui lui a été imposée (art. 34);
-
-h.
-
-se soustrait à des mesures de quarantaine ou d’isolement qui lui ont été
-imposées (art. 35);
-
-i.
-
-se soustrait à des examens médicaux qui lui ont été imposés (art. 36);
-
-j.
-
-contrevient à des mesures visant la population (art. 40);
-
-k.
-
-enfreint les dispositions sur l’entrée et la sortie du pays (art. 41);
-
-l.
-
-enfreint l’obligation de collaborer (art. 43, 47, al. 2, et 48, al. 2);
-
-m. enfreint les dispositions sur le transport ainsi que sur l’importation, l’exportation ou le transit de marchandises (art. 45).
-2 Quiconque agit par négligence est puni d’une amende de 5000 francs au plus pour
-
-les contraventions visées à l’al. 1.
-Art. 84
-
-Compétences et droit pénal administratif
-
-1 La poursuite et le jugement des infractions incombent aux cantons.
-2 Les art. 6, 7 (infractions commises dans une entreprise) et 15 (faux dans les titres,
-
-obtention frauduleuse d’une constatation fausse) de la loi fédérale du 22 mars 1974
-sur le droit pénal administratif15 s’appliquent également aux autorités cantonales.
-
-15
-
-RS 313.0
-
-25
-
-818.101
-
-Lutte contre les maladies
-
-Chapitre 12 Dispositions finales
-Art. 85
-
-Abrogation du droit en vigueur
+###### Art. 85 Abrogation du droit en vigueur
 
 Sont abrogées:
-1.
 
-la loi fédérale du 18 décembre 1970 sur la lutte contre les maladies transmissibles de l’homme16;
+- 1. la loi fédérale du 18 décembre 1970 sur la lutte contre les maladies transmissibles de l’homme[^20];
+- 2. la loi fédérale du 13 juin 1928 sur la lutte contre la tuberculose[^21].
 
-2.
+###### Art. 86 Modification du droit en vigueur
 
-la loi fédérale du 13 juin 1928 sur la lutte contre la tuberculose17.
+…[^22]
 
-Art. 86
+###### Art. 87 Dispositions transitoires
 
-Modification du droit en vigueur
+<sup>1</sup> Les autorisations au sens des art. 5, al. 1<sup>bis</sup>, 29*a*, al. 1, et 29*c*, al. 2, de la loi du 18 décembre 1970 sur les épidémies[^23] restent valables jusqu’à leur date d’expiration mais pendant cinq ans au plus à compter de l’entrée en vigueur de la présente loi.
 
-…18
-Art. 87
+<sup>2</sup> Les reconnaissances au sens de l’art. 5, al. 1, de la loi du 18 décembre 1970 sur les épidémies restent valables jusqu’à leur date d’expiration mais pendant cinq ans au plus à compter de l’entrée en vigueur de la présente loi.
 
-Dispositions transitoires
+<sup>3</sup> Les laboratoires qui ne sont pas soumis à autorisation en vertu de l’ancien droit, ne disposent pas d’une reconnaissance valable et doivent selon le nouveau droit être titulaires d’une autorisation sont tenus de présenter une demande à cet effet dans le délai d’un an à compter de l’entrée en vigueur de la présente loi. Les laboratoires concernés peuvent continuer à effectuer des analyses jusqu’à la décision de l’autorité fédérale compétente.
 
-1 Les autorisations au sens des art. 5, al. 1bis, 29a, al. 1, et 29c, al. 2, de la loi du
+###### Art. 88 Référendum et entrée en vigueur
 
-18 décembre 1970 sur les épidémies19 restent valables jusqu’à leur date d’expiration
-mais pendant cinq ans au plus à compter de l’entrée en vigueur de la présente loi.
-2 Les reconnaissances au sens de l’art. 5, al. 1, de la loi du 18 décembre 1970 sur les
+<sup>1</sup> La présente loi est sujette au référendum.
 
-épidémies restent valables jusqu’à leur date d’expiration mais pendant cinq ans au
-plus à compter de l’entrée en vigueur de la présente loi.
-3 Les laboratoires qui ne sont pas soumis à autorisation en vertu de l’ancien droit, ne
+<sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-disposent pas d’une reconnaissance valable et doivent selon le nouveau droit être
-titulaires d’une autorisation sont tenus de présenter une demande à cet effet dans le
-délai d’un an à compter de l’entrée en vigueur de la présente loi. Les laboratoires
-concernés peuvent continuer à effectuer des analyses jusqu’à la décision de l’autorité
-fédérale compétente.
-Art. 88
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2016[^24]
 
-Référendum et entrée en vigueur
-
-1 La présente loi est sujette au référendum.
-2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
-
-Date de l’entrée en vigueur: 1er janvier 201620
-
-16
-
-17
-18
-19
-20
-
-26
-
-[RO 1974 1071, 1985 1992 ch. I 2, 1991 362 ch. II 405, 1997 1155 annexe ch. 5,
-2000 1891 ch. III 2, 2001 2790 annexe ch. 6, 2003 4803 annexe ch. 7, 2004 4763
-annexe ch. II 3, 2005 2293, 2006 2197 annexe ch. 95 4137, 2008 3437 ch. II 34,
-2012 7281].
-[RS 4 377; RO 1964 961 ch. IV let. a, 1974 1071 art. 37, 1985 1992 ch. I 3, 1991 362
-ch. II 406, 2006 2197 annexe ch. 96.]
-Les mod. peuvent être consultées au RO 2015 1435.
-RO 1997 1155, 2001 2790
-ACF du 29 avr. 2015
+[^1]: RS 101
+[^2]: FF 2011 291
+[^3]: RS 832.10
+[^4]: RS 0.818.103
+[^5]: Nouvelle teneur selon le ch. 34 de l’annexe à la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689;FF 2013 3265).
+[^6]: RS 0.818.103
+[^7]: RS 531
+[^8]: RS 235.1
+[^9]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur du 25 juin 2020 au 30 juin 2022 (RO 2020 2191 2727; FF 2020 4361).
+[^10]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur du 25 juin 2020 au 30 juin 2022 (RO 2020 2191 2727; FF 2020 4361).
+[^11]: RS 220
+[^12]: RS 832.10
+[^13]: RS 832.20
+[^14]: RS 833.1
+[^15]: Introduite par le ch. I de la LF du 19 juin 2020, en vigueur du 25 juin 2020 au 30 juin 2022 (RO 2020 2191 2727; FF 2020 4361).
+[^16]: RS 0.818.103
+[^17]: RS 311.0
+[^18]: Introduite par le ch. I de la LF du 19 juin 2020, en vigueur du 25 juin 2020 au 30 juin 2022 (RO 2020 2191 2727; FF 2020 4361).
+[^19]: RS 313.0
+[^20]: [RO 1974 1071, 1985 1992 ch. I 2, 1991 362 ch. II 405, 1997 1155 annexe ch. 5, 2000 1891 ch. III 2, 2001 2790 annexe ch. 6, 2003 4803 annexe ch. 7, 2004 4763 annexe ch. II 3, 2005 2293, 2006 2197 annexe ch. 95 4137, 2008 3437 ch. II 34, 2012 7281].
+[^21]: [RS 4 377; RO 1964 961 ch. IV let. a, 1974 1071 art. 37, 1985 1992 ch. I 3, 1991 362 ch. II 406, 2006 2197 annexe ch. 96.]
+[^22]: Les mod. peuvent être consultées au RO 2015 1435.
+[^23]: RO 1997 1155, 2001 2790
+[^24]: ACF du 29 avr. 2015
