@@ -5,1898 +5,969 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/297"
 title: "Bundesgesetz vom 28. September 2012 über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz, EpG)"
 short: "EpG"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/297/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-297-20170101-de-pdf-a.pdf"
-format: "pdf"
+version: "2020-06-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/297/20200625/de/xml/fedlex-data-admin-ch-eli-cc-2015-297-20200625-de-xml-1.xml"
+format: "akn"
 ---
 
-Bundesgesetz
-über die Bekämpfung übertragbarer Krankheiten
-des Menschen
-
 818.101
+
+Bundesgesetz<br>über die Bekämpfung übertragbarer Krankheiten <br>des Menschen
 
 (Epidemiengesetz, EpG)
-vom 28. September 2012 (Stand am 1. Januar 2017)
 
-Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf die Artikel 40 Absatz 2, 118 Absatz 2 Buchstabe b, 119 Absatz 2 und
-120 Absatz 2 der Bundesverfassung1,
-nach Einsicht in die Botschaft des Bundesrates vom 3. Dezember 20102,
+vom 28. September 2012 (Stand am 25. Juni 2020)
+
+*Die Bundesversammlung der Schweizerischen Eidgenossenschaft,*
+
+gestützt auf die Artikel 40 Absatz 2, 118 Absatz 2 Buchstabe b, 119 Absatz 2 und 120 Absatz 2 der Bundesverfassung[^1], <br>nach Einsicht in die Botschaft des Bundesrates vom 3. Dezember 2010[^2],
+
 beschliesst:
 
-1. Kapitel: Allgemeine Bestimmungen und Grundsätze
-Art. 1
+# 1. Kapitel: Allgemeine Bestimmungen und Grundsätze
 
-Gegenstand
+###### Art. 1 Gegenstand
 
-Dieses Gesetz regelt den Schutz des Menschen vor übertragbaren Krankheiten und
-sieht die dazu nötigen Massnahmen vor.
-Art. 2
+Dieses Gesetz regelt den Schutz des Menschen vor übertragbaren Krankheiten und sieht die dazu nötigen Massnahmen vor.
 
-Zweck
+###### Art. 2 Zweck
 
-1 Dieses Gesetz bezweckt, den Ausbruch und die Verbreitung übertragbarer Krank-
+<sup>1</sup> Dieses Gesetz bezweckt, den Ausbruch und die Verbreitung übertragbarer Krankheiten zu verhüten und zu bekämpfen.
 
-heiten zu verhüten und zu bekämpfen.
-2 Mit den Massnahmen nach diesem Gesetz sollen:
+<sup>2</sup>
 
-a.
+Mit den Massnahmen nach diesem Gesetz sollen:
 
-übertragbare Krankheiten überwacht und Grundlagenwissen über ihre Verbreitung und Entwicklung bereitgestellt werden;
+- a. übertragbare Krankheiten überwacht und Grundlagenwissen über ihre Verbreitung und Entwicklung bereitgestellt werden;
+- b. Gefahren des Ausbruchs und der Verbreitung übertragbarer Krankheiten frühzeitig erkannt, beurteilt und vermieden werden;
+- c. die einzelne Person, bestimmte Personengruppen und Institutionen veranlasst werden, zur Verhütung und Bekämpfung übertragbarer Krankheiten beizutragen;
+- d. die organisatorischen, fachlichen und finanziellen Voraussetzungen für die Erkennung, Überwachung, Verhütung und Bekämpfung übertragbarer Krankheiten geschaffen werden;
+- e. der Zugang zu Einrichtungen und Mitteln für den Schutz vor Übertragungen gesichert werden;
+- f. die Auswirkungen von übertragbaren Krankheiten auf die Gesellschaft und die betroffenen Personen reduziert werden.
 
-b.
-
-Gefahren des Ausbruchs und der Verbreitung übertragbarer Krankheiten
-frühzeitig erkannt, beurteilt und vermieden werden;
-
-c.
-
-die einzelne Person, bestimmte Personengruppen und Institutionen veranlasst werden, zur Verhütung und Bekämpfung übertragbarer Krankheiten
-beizutragen;
-
-d.
-
-die organisatorischen, fachlichen und finanziellen Voraussetzungen für die
-Erkennung, Überwachung, Verhütung und Bekämpfung übertragbarer
-Krankheiten geschaffen werden;
-
-AS 2015 1435
-1
-SR 101
-2
-BBl 2011 311
-
-1
-
-818.101
-
-Krankheitsbekämpfung
-
-e.
-
-der Zugang zu Einrichtungen und Mitteln für den Schutz vor Übertragungen
-gesichert werden;
-
-f.
-
-die Auswirkungen von übertragbaren Krankheiten auf die Gesellschaft und
-die betroffenen Personen reduziert werden.
-
-Art. 3
-
-Begriffe
+###### Art. 3 Begriffe
 
 In diesem Gesetz gelten als:
-a.
 
-übertragbare Krankheit: Krankheit, die durch Krankheitserreger oder deren
-toxische Produkte auf den Menschen übertragbar ist;
+- a. *übertragbare Krankheit:* Krankheit, die durch Krankheitserreger oder deren toxische Produkte auf den Menschen übertragbar ist;
+- b. *Beobachtungen**:* klinische Befunde (z.B. Verdachtsdiagnosen, bestätigte Diagnosen, Todesfälle), laboranalytische Befunde (z.B. Testresultate, direkte und indirekte Krankheitserregernachweise, Typisierungen, Resistenzprüfungen), epidemiologische Befunde (z.B. Kennzahlen zu therapieassoziierten Infektionen) sowie Ereignisse (z.B. verdächtige Substanzen, Gegenstände), die mit übertragbaren Krankheiten in Zusammenhang stehen;
+- c. *Krankheitserreger:* natürliche und gentechnisch veränderte Organismen (z.B. Viren, Bakterien, Pilze, Protozoen und andere Parasiten), Stoffe (z.B. Prionen, Toxine) sowie genetisches Material, die eine übertragbare Krankheit verursachen oder verschlimmern können;
+- d. *Umgang mit Krankheitserregern:* jede Tätigkeit mit Krankheitserregern, insbesondere die Herstellung, Vermehrung, Freisetzung, Inverkehrbringung, Einfuhr, Ausfuhr, Durchfuhr, Aufbewahrung, Verwendung, Lagerung, Entsorgung oder den Transport.
 
-b.
+###### Art. 4 Ziele und Strategien
 
-Beobachtungen: klinische Befunde (z.B. Verdachtsdiagnosen, bestätigte Diagnosen, Todesfälle), laboranalytische Befunde (z.B. Testresultate, direkte
-und indirekte Krankheitserregernachweise, Typisierungen, Resistenzprüfungen), epidemiologische Befunde (z.B. Kennzahlen zu therapieassoziierten
-Infektionen) sowie Ereignisse (z.B. verdächtige Substanzen, Gegenstände),
-die mit übertragbaren Krankheiten in Zusammenhang stehen;
+<sup>1</sup> Der Bundesrat legt unter Einbezug der Kantone die Ziele und Strategien der Erkennung, Überwachung, Verhütung und Bekämpfung übertragbarer Krankheiten fest.
 
-c.
+<sup>2</sup>
 
-Krankheitserreger: natürliche und gentechnisch veränderte Organismen
-(z.B. Viren, Bakterien, Pilze, Protozoen und andere Parasiten), Stoffe (z.B.
-Prionen, Toxine) sowie genetisches Material, die eine übertragbare Krankheit verursachen oder verschlimmern können;
+Bei der Festlegung der Ziele und Strategien sind insbesondere zu berücksichtigen:
 
-d.
+- a. die Erkenntnisse der Berichterstattung nach Artikel 76;
+- b. internationale Empfehlungen und Richtlinien;
+- c. der aktuelle Stand der Wissenschaft.
 
-Umgang mit Krankheitserregern: jede Tätigkeit mit Krankheitserregern,
-insbesondere die Herstellung, Vermehrung, Freisetzung, Inverkehrbringung,
-Einfuhr, Ausfuhr, Durchfuhr, Aufbewahrung, Verwendung, Lagerung, Entsorgung oder den Transport.
+<sup>3</sup> Bund und Kantone überprüfen aufgrund der Berichterstattung, ob die Ziele erreicht sind, und ergreifen bei Bedarf entsprechende Massnahmen.
 
-Art. 4
+###### Art. 5 Nationale Programme
 
-Ziele und Strategien
+<sup>1</sup>
 
-1 Der Bundesrat legt unter Einbezug der Kantone die Ziele und Strategien der Er-
+Das Bundesamt für Gesundheit (BAG) erarbeitet unter Einbezug der Kantone themenspezifische nationale Programme zur Erkennung, Überwachung, Verhütung und Bekämpfung von übertragbaren Krankheiten, insbesondere in den Bereichen:
 
-kennung, Überwachung, Verhütung und Bekämpfung übertragbarer Krankheiten
-fest.
-2 Bei der Festlegung der Ziele und Strategien sind insbesondere zu berücksichtigen:
+- a. Impfungen;
+- b. therapieassoziierte Infektionen und Resistenzen bei Krankheitserregern;
+- c. HIV und andere sexuell übertragbare Krankheitserreger.
 
-a.
+<sup>2</sup> Bund und Kantone sorgen im Rahmen ihrer Zuständigkeiten für die Umsetzung der nationalen Programme.
 
-die Erkenntnisse der Berichterstattung nach Artikel 76;
+###### Art. 6 Besondere Lage
 
-b.
+<sup>1</sup>
 
-internationale Empfehlungen und Richtlinien;
+Eine besondere Lage liegt vor, wenn:
 
-c.
+- a.
+  die ordentlichen Vollzugsorgane nicht in der Lage sind, den Ausbruch und die Verbreitung übertragbarer Krankheiten zu verhüten und zu bekämpfen, und eine der folgenden Gefahren besteht:
+  - 1. eine erhöhte Ansteckungs- und Ausbreitungsgefahr,
+  - 2. eine besondere Gefährdung der öffentlichen Gesundheit,
+  - 3. schwerwiegende Auswirkungen auf die Wirtschaft oder auf andere Lebensbereiche;
+- b. die Weltgesundheitsorganisation (WHO) festgestellt hat, dass eine gesundheitliche Notlage von internationaler Tragweite besteht und durch diese in der Schweiz eine Gefährdung der öffentlichen Gesundheit droht.
 
-der aktuelle Stand der Wissenschaft.
+<sup>2</sup>
 
-3 Bund und Kantone überprüfen aufgrund der Berichterstattung, ob die Ziele erreicht
+Der Bundesrat kann nach Anhörung der Kantone folgende Massnahmen anordnen:
 
-sind, und ergreifen bei Bedarf entsprechende Massnahmen.
-Art. 5
-1 Das
+- a. Massnahmen gegenüber einzelnen Personen;
+- b. Massnahmen gegenüber der Bevölkerung;
+- c. Ärztinnen, Ärzte und weitere Gesundheitsfachpersonen verpflichten, bei der Bekämpfung übertragbarer Krankheiten mitzuwirken;
+- d. Impfungen bei gefährdeten Bevölkerungsgruppen, bei besonders exponierten Personen und bei Personen, die bestimmte Tätigkeiten ausüben, für obligatorisch erklären.
 
-Nationale Programme
+<sup>3</sup> Das Eidgenössische Departement des Innern (EDI) koordiniert die Massnahmen des Bundes.
 
-Bundesamt für Gesundheit (BAG) erarbeitet unter Einbezug der Kantone
-themenspezifische nationale Programme zur Erkennung, Überwachung, Verhütung
-und Bekämpfung von übertragbaren Krankheiten, insbesondere in den Bereichen:
+###### Art. 7 Ausserordentliche Lage
 
-2
+Wenn es eine ausserordentliche Lage erfordert, kann der Bundesrat für das ganze Land oder für einzelne Landesteile die notwendigen Massnahmen anordnen.
 
-818.101
+###### Art. 8 Vorbereitungsmassnahmen
 
-Epidemiengesetz
+<sup>1</sup> Bund und Kantone treffen Vorbereitungsmassnahmen, um Gefährdungen und Beeinträchtigungen der öffentlichen Gesundheit zu verhüten und frühzeitig zu begrenzen.
 
-a.
+<sup>2</sup>
 
-Impfungen;
+Das BAG kann die Kantone anweisen, im Hinblick auf eine besondere Gefährdung der öffentlichen Gesundheit bestimmte Massnahmen zu treffen, insbesondere:
 
-b.
+- a. zur Erkennung und Überwachung von übertragbaren Krankheiten;
+- b. Massnahmen gegenüber einzelnen Personen;
+- c. Massnahmen gegenüber der Bevölkerung;
+- d. zur Verteilung von Heilmitteln.
 
-therapieassoziierte Infektionen und Resistenzen bei Krankheitserregern;
+# 2. Kapitel: Information und Informationsaustausch
 
-c.
+###### Art. 9 Information
 
-HIV und andere sexuell übertragbare Krankheitserreger.
+<sup>1</sup> Das BAG informiert die Öffentlichkeit, bestimmte Personengruppen sowie Behörden und Fachpersonen über die Gefahren übertragbarer Krankheiten und über die Möglichkeiten zu deren Verhütung und Bekämpfung.
 
-2 Bund und Kantone sorgen im Rahmen ihrer Zuständigkeiten für die Umsetzung der
+<sup>2</sup> Es veröffentlicht regelmässig Zusammenstellungen und Analysen über die Art, das Auftreten, die Ursachen und die Verbreitung übertragbarer Krankheiten.
 
-nationalen Programme.
-Art. 6
+<sup>3</sup> Es veröffentlicht Empfehlungen zu Massnahmen gegen übertragbare Krankheiten und zum Umgang mit Krankheitserregern und passt sie regelmässig dem aktuellen Stand der Wissenschaft an. Sind andere Bundesämter betroffen, so handelt das BAG im Einvernehmen mit diesen.
 
-Besondere Lage
+<sup>4</sup> Das BAG und die zuständigen kantonalen Behörden koordinieren ihre Informationstätigkeit.
 
-1 Eine besondere Lage liegt vor, wenn:
+###### Art. 10 Informationsaustausch
 
-a.
+<sup>1</sup> Das BAG sorgt dafür, dass die Kantone die für die Verhütung und Bekämpfung übertragbarer Krankheiten massgeblichen Informationen erhalten.
 
-die ordentlichen Vollzugsorgane nicht in der Lage sind, den Ausbruch und
-die Verbreitung übertragbarer Krankheiten zu verhüten und zu bekämpfen,
-und eine der folgenden Gefahren besteht:
-1. eine erhöhte Ansteckungs- und Ausbreitungsgefahr,
-2. eine besondere Gefährdung der öffentlichen Gesundheit,
-3. schwerwiegende Auswirkungen auf die Wirtschaft oder auf andere Lebensbereiche;
+<sup>2</sup> Die zuständigen Stellen des Bundes und der Kantone tauschen Forschungsergebnisse, Fachwissen und Informationen über Ausbildungs- und Überwachungsprogramme untereinander aus.
 
-b.
+# 3. Kapitel: Erkennung und Überwachung
 
-die Weltgesundheitsorganisation (WHO) festgestellt hat, dass eine gesundheitliche Notlage von internationaler Tragweite besteht und durch diese in
-der Schweiz eine Gefährdung der öffentlichen Gesundheit droht.
+## 1. Abschnitt: Meldungen
 
-2 Der Bundesrat kann nach Anhörung der Kantone folgende Massnahmen anordnen:
-
-a.
-
-Massnahmen gegenüber einzelnen Personen;
-
-b.
-
-Massnahmen gegenüber der Bevölkerung;
-
-c.
-
-Ärztinnen, Ärzte und weitere Gesundheitsfachpersonen verpflichten, bei der
-Bekämpfung übertragbarer Krankheiten mitzuwirken;
-
-d.
-
-Impfungen bei gefährdeten Bevölkerungsgruppen, bei besonders exponierten
-Personen und bei Personen, die bestimmte Tätigkeiten ausüben, für obligatorisch erklären.
-
-3 Das Eidgenössische Departement des Innern (EDI) koordiniert die Massnahmen
-
-des Bundes.
-Art. 7
-
-Ausserordentliche Lage
-
-Wenn es eine ausserordentliche Lage erfordert, kann der Bundesrat für das ganze
-Land oder für einzelne Landesteile die notwendigen Massnahmen anordnen.
-Art. 8
-
-Vorbereitungsmassnahmen
-
-1 Bund
-
-und Kantone treffen Vorbereitungsmassnahmen, um Gefährdungen und
-Beeinträchtigungen der öffentlichen Gesundheit zu verhüten und frühzeitig zu
-begrenzen.
-
-2 Das BAG kann die Kantone anweisen, im Hinblick auf eine besondere Gefährdung
-
-der öffentlichen Gesundheit bestimmte Massnahmen zu treffen, insbesondere:
-
-3
-
-818.101
-
-Krankheitsbekämpfung
-
-a.
-
-zur Erkennung und Überwachung von übertragbaren Krankheiten;
-
-b.
-
-Massnahmen gegenüber einzelnen Personen;
-
-c.
-
-Massnahmen gegenüber der Bevölkerung;
-
-d.
-
-zur Verteilung von Heilmitteln.
-
-2. Kapitel: Information und Informationsaustausch
-Art. 9
-
-Information
-
-1 Das BAG informiert die Öffentlichkeit, bestimmte Personengruppen sowie Behör-
-
-den und Fachpersonen über die Gefahren übertragbarer Krankheiten und über die
-Möglichkeiten zu deren Verhütung und Bekämpfung.
-2 Es veröffentlicht regelmässig Zusammenstellungen und Analysen über die Art, das
-
-Auftreten, die Ursachen und die Verbreitung übertragbarer Krankheiten.
-3 Es veröffentlicht Empfehlungen zu Massnahmen gegen übertragbare Krankheiten
-
-und zum Umgang mit Krankheitserregern und passt sie regelmässig dem aktuellen
-Stand der Wissenschaft an. Sind andere Bundesämter betroffen, so handelt das BAG
-im Einvernehmen mit diesen.
-4 Das BAG und die zuständigen kantonalen Behörden koordinieren ihre Informati-
-
-onstätigkeit.
-Art. 10
-
-Informationsaustausch
-
-1 Das BAG sorgt dafür, dass die Kantone die für die Verhütung und Bekämpfung
-
-übertragbarer Krankheiten massgeblichen Informationen erhalten.
-2 Die zuständigen Stellen des Bundes und der Kantone tauschen Forschungsergeb-
-
-nisse, Fachwissen und Informationen über Ausbildungs- und Überwachungsprogramme untereinander aus.
-
-3. Kapitel: Erkennung und Überwachung
-1. Abschnitt: Meldungen
-Art. 11
-
-Früherkennungs- und Überwachungssysteme
+###### Art. 11 Früherkennungs- und Überwachungssysteme
 
 Das BAG betreibt in Zusammenarbeit mit weiteren Bundesstellen und den zuständigen kantonalen Stellen Systeme zur Früherkennung und Überwachung von übertragbaren Krankheiten. Es sorgt für die Koordination mit internationalen Systemen.
-Art. 12
 
-Meldepflicht
+###### Art. 12 Meldepflicht
 
-1 Ärztinnen und Ärzte, Spitäler und andere öffentliche oder private Institutionen des
+<sup>1</sup>
 
-Gesundheitswesens melden Beobachtungen zu übertragbaren Krankheiten mit den
+Ärztinnen und Ärzte, Spitäler und andere öffentliche oder private Institutionen des Gesundheitswesens melden Beobachtungen zu übertragbaren Krankheiten mit den Angaben, die zur Identifizierung der erkrankten, infizierten oder exponierten Personen sowie zur Feststellung des Übertragungswegs notwendig sind:
 
-4
+- a. der zuständigen kantonalen Behörde;
+- b. bei bestimmten Erregern zusätzlich direkt dem BAG.
 
-818.101
+<sup>2</sup> Laboratorien melden laboranalytische Befunde zu übertragbaren Krankheiten mit den Angaben, die zur Identifizierung der erkrankten oder infizierten Personen notwendig sind, der zuständigen kantonalen Behörde und dem BAG.
 
-Epidemiengesetz
+<sup>3</sup> Der Bundesrat kann die Pflicht vorsehen, Verhütungs- und Bekämpfungsmassnahmen sowie deren Wirkung zu melden und Proben und Untersuchungsergebnisse an die von den zuständigen Behörden bestimmten Laboratorien zu senden.
 
-Angaben, die zur Identifizierung der erkrankten, infizierten oder exponierten Personen sowie zur Feststellung des Übertragungswegs notwendig sind:
-a.
+- [tab] <sup>4</sup> Die zuständigen kantonalen Behörden melden dem BAG Beobachtungen, die auf eine Gefahr für die öffentliche Gesundheit hinweisen.
 
-der zuständigen kantonalen Behörde;
+<sup>5</sup> Wer ein Schiff oder ein Luftfahrzeug führt, meldet dem Betreiber von Hafenanlagen beziehungsweise dem Flughafenhalter Beobachtungen, die auf eine Gefahr für die öffentliche Gesundheit hinweisen.
 
-b.
+<sup>6</sup>
 
-bei bestimmten Erregern zusätzlich direkt dem BAG.
+Zu melden sind Beobachtungen zu übertragbaren Krankheiten:
 
-2 Laboratorien melden laboranalytische Befunde zu übertragbaren Krankheiten mit
+- a. die Epidemien verursachen können;
+- b. die schwerwiegende Auswirkungen zur Folge haben können;
+- c. die neuartig oder unerwartet sind; oder
+- d. deren Überwachung international vereinbart ist.
 
-den Angaben, die zur Identifizierung der erkrankten oder infizierten Personen notwendig sind, der zuständigen kantonalen Behörde und dem BAG.
-3 Der Bundesrat kann die Pflicht vorsehen, Verhütungs- und Bekämpfungsmass-
+###### Art. 13 Regelung der Meldungen
 
-nahmen sowie deren Wirkung zu melden und Proben und Untersuchungsergebnisse
-an die von den zuständigen Behörden bestimmten Laboratorien zu senden.
-4 Die zuständigen kantonalen Behörden melden dem BAG Beobachtungen, die auf
+<sup>1</sup> Der Bundesrat legt die meldepflichtigen Beobachtungen zu übertragbaren Krankheiten, die Meldewege, Meldekriterien und Meldefristen fest.
 
-eine Gefahr für die öffentliche Gesundheit hinweisen.
-5 Wer ein Schiff oder ein Luftfahrzeug führt, meldet dem Betreiber von Hafenanla-
+<sup>2</sup> Er kann die Meldepflicht für bestimmte Meldeinhalte auf ausgewählte Ärztinnen und Ärzte, Spitäler und andere öffentliche oder private Institutionen des Gesundheitswesens sowie Laboratorien beschränken.
 
-gen beziehungsweise dem Flughafenhalter Beobachtungen, die auf eine Gefahr für
-die öffentliche Gesundheit hinweisen.
-6 Zu melden sind Beobachtungen zu übertragbaren Krankheiten:
+###### Art. 14 Meldungen zur epidemiologischen Überwachung <br>und zu Forschungszwecken
 
-a.
+<sup>1</sup> Das BAG kann zur epidemiologischen Überwachung und zu Forschungszwecken mit Ärztinnen und Ärzten, Laboratorien, Spitälern und anderen öffentlichen oder privaten Institutionen des Gesundheitswesens vereinbaren, dass sie Beobachtungen, die nicht der Meldepflicht unterstehen, der vom BAG bezeichneten Stelle melden.
 
-die Epidemien verursachen können;
+<sup>2</sup> Die Meldung muss in anonymisierter Form erfolgen.
 
-b.
+###### Art. 15 Epidemiologische Abklärungen
 
-die schwerwiegende Auswirkungen zur Folge haben können;
+<sup>1</sup> Die zuständigen kantonalen Behörden sorgen für die notwendigen epidemiologischen Abklärungen, insbesondere zur Art, Ursache, Ansteckungsquelle und Ausbreitung einer festgestellten oder vermuteten Krankheit. Sie koordinieren ihre Tätigkeiten und informieren das BAG über die Ergebnisse.
 
-c.
+<sup>2</sup> Die zuständige Bundesbehörde gewährt den kantonalen Behörden bei den epidemiologischen Abklärungen fachliche Unterstützung. Sie kann selber solche Abklärungen durchführen, insbesondere wenn der betroffene Kanton darum ersucht.
 
-die neuartig oder unerwartet sind; oder
+## 2. Abschnitt: Laboratorien
 
-d.
+###### Art. 16 Bewilligungspflicht
 
-deren Überwachung international vereinbart ist.
+<sup>1</sup> Laboratorien, die mikrobiologische Untersuchungen zur Erkennung übertragbarer Krankheiten durchführen, benötigen eine Bewilligung der zuständigen Bundesbehörde.
 
-Art. 13
+<sup>2</sup>
 
-Regelung der Meldungen
+Der Bundesrat nimmt folgende Aufgaben wahr:
 
-1 Der Bundesrat legt die meldepflichtigen Beobachtungen zu übertragbaren Krank-
+- a. Er bezeichnet die zuständige Bundesbehörde.
+- b. Er regelt die Voraussetzungen und das Verfahren für die Erteilung der Bewilligung.
+- c. Er umschreibt die Pflichten der Inhaberin oder des Inhabers der Bewilligung.
+- d. Er regelt die Aufsicht und sieht insbesondere die Möglichkeit unangemeldeter Inspektionen vor.
 
-heiten, die Meldewege, Meldekriterien und Meldefristen fest.
-2 Er kann die Meldepflicht für bestimmte Meldeinhalte auf ausgewählte Ärztinnen
+<sup>3</sup> Praxislaboratorien von Ärztinnen und Ärzten, Spitallaboratorien, die Offizin eines Apothekers oder einer Apothekerin und weitere Laboratorien, die Analysen im Rahmen der Grundversorgung nach dem Bundesgesetz vom 18. März 1994[^3] über die Krankenversicherung (KVG) durchführen, sind von der Bewilligungspflicht ausgenommen.
 
-und Ärzte, Spitäler und andere öffentliche oder private Institutionen des Gesundheitswesens sowie Laboratorien beschränken.
-Art. 14
+###### Art. 17 Nationale Referenzzentren und Bestätigungslaboratorien
 
-Meldungen zur epidemiologischen Überwachung
-und zu Forschungszwecken
+Das BAG kann einzelne Laboratorien als nationale Referenzzentren oder als Bestätigungslaboratorien bezeichnen und diese mit besonderen Untersuchungen und weiteren Sonderaufgaben betrauen.
 
-1 Das BAG kann zur epidemiologischen Überwachung und zu Forschungszwecken
-
-mit Ärztinnen und Ärzten, Laboratorien, Spitälern und anderen öffentlichen oder
-privaten Institutionen des Gesundheitswesens vereinbaren, dass sie Beobachtungen,
-die nicht der Meldepflicht unterstehen, der vom BAG bezeichneten Stelle melden.
-2 Die Meldung muss in anonymisierter Form erfolgen.
-
-Art. 15
-
-Epidemiologische Abklärungen
-
-1 Die zuständigen kantonalen Behörden sorgen für die notwendigen epidemiologi-
-
-schen Abklärungen, insbesondere zur Art, Ursache, Ansteckungsquelle und Ausbrei-
-
-5
-
-818.101
-
-Krankheitsbekämpfung
-
-tung einer festgestellten oder vermuteten Krankheit. Sie koordinieren ihre Tätigkeiten und informieren das BAG über die Ergebnisse.
-2 Die zuständige Bundesbehörde gewährt den kantonalen Behörden bei den epide-
-
-miologischen Abklärungen fachliche Unterstützung. Sie kann selber solche Abklärungen durchführen, insbesondere wenn der betroffene Kanton darum ersucht.
-
-2. Abschnitt: Laboratorien
-Art. 16
-
-Bewilligungspflicht
-
-1 Laboratorien, die mikrobiologische Untersuchungen zur Erkennung übertragbarer
-
-Krankheiten durchführen, benötigen eine Bewilligung der zuständigen Bundesbehörde.
-2 Der Bundesrat nimmt folgende Aufgaben wahr:
-
-a.
-
-Er bezeichnet die zuständige Bundesbehörde.
-
-b.
-
-Er regelt die Voraussetzungen und das Verfahren für die Erteilung der Bewilligung.
-
-c.
-
-Er umschreibt die Pflichten der Inhaberin oder des Inhabers der Bewilligung.
-
-d.
-
-Er regelt die Aufsicht und sieht insbesondere die Möglichkeit unangemeldeter Inspektionen vor.
-
-3 Praxislaboratorien von Ärztinnen und Ärzten, Spitallaboratorien, die Offizin eines
-
-Apothekers oder einer Apothekerin und weitere Laboratorien, die Analysen im
-Rahmen der Grundversorgung nach dem Bundesgesetz vom 18. März 19943 über die
-Krankenversicherung (KVG) durchführen, sind von der Bewilligungspflicht ausgenommen.
-Art. 17
-
-Nationale Referenzzentren und Bestätigungslaboratorien
-
-Das BAG kann einzelne Laboratorien als nationale Referenzzentren oder als Bestätigungslaboratorien bezeichnen und diese mit besonderen Untersuchungen und
-weiteren Sonderaufgaben betrauen.
-Art. 18
-
-Labornetzwerk
+###### Art. 18 Labornetzwerk
 
 Die Kantone betreiben ein Netzwerk von Regionallaboratorien und stellen die Zusammenarbeit mit den zuständigen Bundesbehörden und den Hochsicherheitslaboratorien sicher.
 
-3
+# 4. Kapitel: Verhütung
 
-6
+## 1. Abschnitt: Allgemeine Verhütungsmassnahmen
 
-SR 832.10
+###### Art. 19
 
-818.101
+<sup>1</sup> Bund und Kantone treffen Massnahmen zur Kontrolle, Verminderung und Beseitigung von Risiken der Übertragung von Krankheiten.
 
-Epidemiengesetz
-
-4. Kapitel: Verhütung
-1. Abschnitt: Allgemeine Verhütungsmassnahmen
-Art. 19
-1 Bund und Kantone treffen Massnahmen zur Kontrolle, Verminderung und Beseiti-
-
-gung von Risiken der Übertragung von Krankheiten.
-2 Der Bundesrat kann folgende Vorschriften erlassen:
-
-a.
-
-Er kann Spitäler, Kliniken und andere Institutionen des Gesundheitswesens
-verpflichten, ihre Medizinprodukte zu dekontaminieren, zu desinfizieren und
-zu sterilisieren.
-
-b.
-
-Er kann Betriebe und Veranstalter, die mit ihren Aktivitäten das Risiko der
-Krankheitsübertragung erhöhen, dazu verpflichten, Präventions- und Informationsmaterial bereitzustellen und bestimmte Verhaltensregeln einzuhalten.
-
-c.
-
-Er kann Institutionen des Bildungs- und Gesundheitswesens verpflichten,
-Informationen über die Gefahren übertragbarer Krankheiten und Beratungen
-zu deren Verhütung und Bekämpfung anzubieten.
-
-d.
-
-Er kann öffentliche und private Institutionen, die eine besondere Pflicht zum
-Schutz der Gesundheit von Menschen haben, die in ihrer Obhut sind, zur
-Durchführung geeigneter Verhütungsmassnahmen verpflichten.
-
-e.
-
-Er kann technische Installationen, die übertragbare Krankheiten verbreiten
-können, einer Registrierungspflicht unterstellen.
-
-2. Abschnitt: Impfungen
-Art. 20
-
-Nationaler Impfplan
-
-1 Das BAG erarbeitet und veröffentlicht in Zusammenarbeit mit der Eidgenössischen
-
-Kommission für Impffragen Impfempfehlungen in Form eines nationalen Impfplans.
-2 Ärztinnen, Ärzte und weitere Gesundheitsfachpersonen tragen im Rahmen ihrer
-
-Tätigkeit zur Umsetzung des nationalen Impfplans bei.
-3 Sie informieren die von den Impfempfehlungen betroffenen Personen über den
-
-nationalen Impfplan.
-Art. 21
-
-Förderung von Impfungen
-
-1 Die Kantone fördern Impfungen, indem sie:
-
-a.
-
-die von den Impfempfehlungen betroffenen Personen über den nationalen
-Impfplan informieren;
-
-b.
-
-den Impfstatus von Kindern und Jugendlichen während der obligatorischen
-Schulzeit regelmässig überprüfen;
-7
-
-818.101
-c.
-
-Krankheitsbekämpfung
-
-dafür sorgen, dass die von den Impfempfehlungen betroffenen Personen
-vollständig geimpft sind.
-
-2 Sie können insbesondere:
-
-a.
-
-Impfungen im Rahmen des Schulgesundheitsdienstes anbieten;
-
-b.
-
-Impfungen unentgeltlich durchführen oder Impfstoffe unter dem Marktpreis
-abgeben.
-
-Art. 22
-
-Obligatorische Impfungen
-
-Die Kantone können Impfungen von gefährdeten Bevölkerungsgruppen, von besonders exponierten Personen und von Personen, die bestimmte Tätigkeiten ausüben,
-für obligatorisch erklären, sofern eine erhebliche Gefahr besteht.
-Art. 23
-
-Internationale Impf- oder Prophylaxebescheinigung
-
-1 Der Bundesrat kann für Impfungen, für die eine internationale Impf- oder Prophy-
-
-laxebescheinigung nach Artikel 36 der Internationalen Gesundheitsvorschriften
-(2005) vom 23. Mai 20054 notwendig ist, eine Melde- oder Bewilligungspflicht
-vorsehen.
-2 Der Bundesrat nimmt die folgenden Aufgaben wahr:
-
-a.
-
-Er bezeichnet die zuständige Behörde.
-
-b.
-
-Er regelt die Voraussetzungen und das Verfahren für die Erteilung der Bewilligung.
-
-c.
-
-Er bezeichnet die bei der Impfung anzuwendenden Verfahren und die zulässigen Impfstoffe.
-
-Art. 24
-
-Überwachung und Evaluation
-
-1 Die zuständigen Bundesbehörden überprüfen unter Einbezug der Kantone regel-
-
-mässig die Zweckmässigkeit und Wirksamkeit der Impfmassnahmen.
-2 Die zuständigen kantonalen Behörden erheben den Anteil der geimpften Personen
-
-und informieren das BAG regelmässig über die Impfungsrate und über die Massnahmen, die zu deren Erhöhung getroffen wurden.
-3 Das BAG verfasst regelmässig Berichte zur Überwachung und Evaluation und
-
-veröffentlicht diese in geeigneter Form.
-
-4
-
-8
-
-SR 0.818.103
-
-818.101
-
-Epidemiengesetz
-
-3. Abschnitt: Biologische Sicherheit
-Art. 25
-
-Sorgfaltspflicht
-
-Wer mit Krankheitserregern oder mit deren toxischen Produkten umgeht, muss alle
-erforderlichen Massnahmen treffen, damit keine Menschen zu Schaden kommen
-können.
-Art. 26
-
-Umgang mit Krankheitserregern in geschlossenen Systemen
-
-1 Bei Tätigkeiten mit Krankheitserregern in geschlossenen Systemen sind sämtliche
-
-Einschliessungsmassnahmen zu treffen, die notwendig sind, um eine Gefährdung
-des Menschen zu verhindern.
-2 Der Bundesrat führt eine Melde- oder Bewilligungspflicht ein; er regelt die Vo-
-
-raussetzungen und das Verfahren.
-3 Er
-
-kann bei bestimmten Krankheitserregern und Tätigkeiten die Melde- oder
-Bewilligungspflicht vereinfachen oder Ausnahmen vorsehen, wenn nach dem Stand
-der Wissenschaft und der Erfahrung eine Gefährdung der Gesundheit ausgeschlossen ist.
-Art. 27
-
-Freisetzen und Inverkehrbringen
-
-1 Wer Krankheitserreger im Versuch freisetzen oder in Verkehr bringen will, braucht
-
-dafür eine Bewilligung des Bundes.
-2 Der Bundesrat regelt die Voraussetzungen und das Verfahren für die Erteilung der
-
-Bewilligung sowie die Information der Öffentlichkeit über Freisetzungsversuche.
-3 Er kann für bestimmte Krankheitserreger Ausnahmen von der Bewilligungspflicht
-
-vorsehen, wenn nach dem Stand der Wissenschaft und der Erfahrung eine Gefährdung der Gesundheit ausgeschlossen ist.
-Art. 28
-
-Informationspflicht gegenüber Abnehmern
-
-Wer Krankheitserreger in Verkehr bringt, muss Abnehmer über die gesundheitsrelevanten Eigenschaften und Gefahren sowie über die erforderlichen Vorsichts- und
-Schutzmassnahmen informieren.
-Art. 29
-
-Weitere Vorschriften des Bundesrates
+<sup>2</sup>
 
 Der Bundesrat kann folgende Vorschriften erlassen:
-a.
 
-Er kann den Transport von Krankheitserregern regeln und für ihre Ein-, Ausund Durchfuhr eine Bewilligungspflicht vorschreiben.
+- a. Er kann Spitäler, Kliniken und andere Institutionen des Gesundheitswesens verpflichten, ihre Medizinprodukte zu dekontaminieren, zu desinfizieren und zu sterilisieren.
+- b. Er kann Betriebe und Veranstalter, die mit ihren Aktivitäten das Risiko der Krankheitsübertragung erhöhen, dazu verpflichten, Präventions- und Informationsmaterial bereitzustellen und bestimmte Verhaltensregeln einzuhalten.
+- c. Er kann Institutionen des Bildungs- und Gesundheitswesens verpflichten, Informationen über die Gefahren übertragbarer Krankheiten und Beratungen zu deren Verhütung und Bekämpfung anzubieten.
+- d. Er kann öffentliche und private Institutionen, die eine besondere Pflicht zum Schutz der Gesundheit von Menschen haben, die in ihrer Obhut sind, zur Durchführung geeigneter Verhütungsmassnahmen verpflichten.
+- e. Er kann technische Installationen, die übertragbare Krankheiten verbreiten können, einer Registrierungspflicht unterstellen.
 
-b.
+## 2. Abschnitt: Impfungen
 
-Er kann den Umgang mit bestimmten Krankheitserregern einschränken oder
-verbieten.
+###### Art. 20 Nationaler Impfplan
 
-9
+<sup>1</sup> Das BAG erarbeitet und veröffentlicht in Zusammenarbeit mit der Eidgenössischen Kommission für Impffragen Impfempfehlungen in Form eines nationalen Impfplans.
 
-818.101
+<sup>2</sup> Ärztinnen, Ärzte und weitere Gesundheitsfachpersonen tragen im Rahmen ihrer Tätigkeit zur Umsetzung des nationalen Impfplans bei.
 
-Krankheitsbekämpfung
+<sup>3</sup> Sie informieren die von den Impfempfehlungen betroffenen Personen über den nationalen Impfplan.
 
-c.5 Er kann die Anforderungen an die Ausrüstung des geschlossenen Systems
-und an die Aus- oder Weiterbildung der Personen festlegen, die mit Krankheitserregern umgehen.
-d.
+###### Art. 21 Förderung von Impfungen
 
-Er kann die Kennzeichnung von Behältern, die Krankheitserreger enthalten,
-vorschreiben.
+<sup>1</sup>
 
-5. Kapitel: Bekämpfung
-1. Abschnitt: Massnahmen gegenüber einzelnen Personen
-Art. 30
+Die Kantone fördern Impfungen, indem sie:
 
-Grundsatz
+- a. die von den Impfempfehlungen betroffenen Personen über den nationalen Impfplan informieren;
+- b. den Impfstatus von Kindern und Jugendlichen während der obligatorischen Schulzeit regelmässig überprüfen;
+- c. dafür sorgen, dass die von den Impfempfehlungen betroffenen Personen vollständig geimpft sind.
 
-1 Eine Massnahme nach den Artikeln 33–38 darf nur angeordnet werden, wenn:
+<sup>2</sup>
 
-a.
+Sie können insbesondere:
 
-weniger einschneidende Massnahmen, um die Verbreitung einer übertragbaren Krankheit zu verhindern, nicht ausreichen oder nicht geeignet sind; und
+- a. Impfungen im Rahmen des Schulgesundheitsdienstes anbieten;
+- b. Impfungen unentgeltlich durchführen oder Impfstoffe unter dem Marktpreis abgeben.
 
-b.
+###### Art. 22 Obligatorische Impfungen
 
-die Massnahme dazu dient, eine ernsthafte Gefahr für die Gesundheit Dritter
-abzuwenden.
+Die Kantone können Impfungen von gefährdeten Bevölkerungsgruppen, von besonders exponierten Personen und von Personen, die bestimmte Tätigkeiten ausüben, für obligatorisch erklären, sofern eine erhebliche Gefahr besteht.
 
-2 Die Massnahme muss erforderlich und zumutbar sein.
+###### Art. 23 Internationale Impf- oder Prophylaxebescheinigung
 
-Art. 31
+<sup>1</sup> Der Bundesrat kann für Impfungen, für die eine internationale Impf- oder Prophylaxebescheinigung nach Artikel 36 der Internationalen Gesundheitsvorschriften (2005) vom 23. Mai 2005[^4] notwendig ist, eine Melde- oder Bewilligungspflicht vorsehen.
 
-Anordnung der Massnahmen
+<sup>2</sup>
 
-1 Die zuständigen kantonalen Behörden ordnen die Massnahmen nach den Artikeln
+Der Bundesrat nimmt die folgenden Aufgaben wahr:
 
-33–38 an.
-2 Die zuständigen Bundesbehörden unterstützen die Kantone bei der Identifizierung
+- a. Er bezeichnet die zuständige Behörde.
+- b. Er regelt die Voraussetzungen und das Verfahren für die Erteilung der Bewilligung.
+- c. Er bezeichnet die bei der Impfung anzuwendenden Verfahren und die zulässigen Impfstoffe.
 
-und Benachrichtigung von Personen, insbesondere von Reisenden im internationalen
-Verkehr.
-3 Bei der Anordnung von Massnahmen ist die betroffene Person darüber aufzuklä-
+###### Art. 24 Überwachung und Evaluation
 
-ren, warum die Massnahmen angeordnet werden und wie lange diese voraussichtlich
-dauern.
-4 Die Massnahmen dürfen nur so lange dauern, wie es notwendig ist, um die Ver-
+<sup>1</sup> Die zuständigen Bundesbehörden überprüfen unter Einbezug der Kantone regelmässig die Zweckmässigkeit und Wirksamkeit der Impfmassnahmen.
 
-breitung einer übertragbaren Krankheit zu verhindern und um eine ernsthafte Gefahr
-für die Gesundheit Dritter abzuwenden. Sie sind regelmässig zu überprüfen.
-Art. 32
+<sup>2</sup> Die zuständigen kantonalen Behörden erheben den Anteil der geimpften Personen und informieren das BAG regelmässig über die Impfungsrate und über die Massnahmen, die zu deren Erhöhung getroffen wurden.
 
-Durchsetzung der Massnahmen
+<sup>3</sup> Das BAG verfasst regelmässig Berichte zur Überwachung und Evaluation und veröffentlicht diese in geeigneter Form.
+
+## 3. Abschnitt: Biologische Sicherheit
+
+###### Art. 25 Sorgfaltspflicht
+
+Wer mit Krankheitserregern oder mit deren toxischen Produkten umgeht, muss alle erforderlichen Massnahmen treffen, damit keine Menschen zu Schaden kommen können.
+
+###### Art. 26 Umgang mit Krankheitserregern in geschlossenen Systemen
+
+<sup>1</sup> Bei Tätigkeiten mit Krankheitserregern in geschlossenen Systemen sind sämtliche Einschliessungsmassnahmen zu treffen, die notwendig sind, um eine Gefährdung des Menschen zu verhindern.
+
+<sup>2</sup> Der Bundesrat führt eine Melde- oder Bewilligungspflicht ein; er regelt die Voraussetzungen und das Verfahren.
+
+<sup>3</sup> Er kann bei bestimmten Krankheitserregern und Tätigkeiten die Melde- oder Bewilligungspflicht vereinfachen oder Ausnahmen vorsehen, wenn nach dem Stand der Wissenschaft und der Erfahrung eine Gefährdung der Gesundheit ausgeschlossen ist.
+
+###### Art. 27 Freisetzen und Inverkehrbringen
+
+<sup>1</sup> Wer Krankheitserreger im Versuch freisetzen oder in Verkehr bringen will, braucht dafür eine Bewilligung des Bundes.
+
+<sup>2</sup> Der Bundesrat regelt die Voraussetzungen und das Verfahren für die Erteilung der Bewilligung sowie die Information der Öffentlichkeit über Freisetzungsversuche.
+
+<sup>3</sup> Er kann für bestimmte Krankheitserreger Ausnahmen von der Bewilligungspflicht vorsehen, wenn nach dem Stand der Wissenschaft und der Erfahrung eine Gefährdung der Gesundheit ausgeschlossen ist.
+
+###### Art. 28 Informationspflicht gegenüber Abnehmern
+
+Wer Krankheitserreger in Verkehr bringt, muss Abnehmer über die gesundheitsrelevanten Eigenschaften und Gefahren sowie über die erforderlichen Vorsichts- und Schutzmassnahmen informieren.
+
+###### Art. 29 Weitere Vorschriften des Bundesrates
+
+Der Bundesrat kann folgende Vorschriften erlassen:
+
+- a. Er kann den Transport von Krankheitserregern regeln und für ihre Ein-, Aus- und Durchfuhr eine Bewilligungspflicht vorschreiben.
+- b. Er kann den Umgang mit bestimmten Krankheitserregern einschränken oder verbieten.
+- c.[^5] Er kann die Anforderungen an die Ausrüstung des geschlossenen Systems und an die Aus- oder Weiterbildung der Personen festlegen, die mit Krankheitserregern umgehen.
+- d. Er kann die Kennzeichnung von Behältern, die Krankheitserreger enthalten, vorschreiben.
+
+# 5. Kapitel: Bekämpfung
+
+## 1. Abschnitt: Massnahmen gegenüber einzelnen Personen
+
+###### Art. 30 Grundsatz
+
+<sup>1</sup>
+
+Eine Massnahme nach den Artikeln 33–38 darf nur angeordnet werden, wenn:
+
+- a. weniger einschneidende Massnahmen, um die Verbreitung einer übertragbaren Krankheit zu verhindern, nicht ausreichen oder nicht geeignet sind; und
+- b. die Massnahme dazu dient, eine ernsthafte Gefahr für die Gesundheit Dritter abzuwenden.
+
+<sup>2</sup> Die Massnahme muss erforderlich und zumutbar sein.
+
+###### Art. 31 Anordnung der Massnahmen
+
+<sup>1</sup> Die zuständigen kantonalen Behörden ordnen die Massnahmen nach den Artikeln 33–38 an.
+
+<sup>2</sup> Die zuständigen Bundesbehörden unterstützen die Kantone bei der Identifizierung und Benachrichtigung von Personen, insbesondere von Reisenden im internationalen Verkehr.
+
+<sup>3</sup> Bei der Anordnung von Massnahmen ist die betroffene Person darüber aufzuklären, warum die Massnahmen angeordnet werden und wie lange diese voraussichtlich dauern.
+
+<sup>4</sup> Die Massnahmen dürfen nur so lange dauern, wie es notwendig ist, um die Verbreitung einer übertragbaren Krankheit zu verhindern und um eine ernsthafte Gefahr für die Gesundheit Dritter abzuwenden. Sie sind regelmässig zu überprüfen.
+
+###### Art. 32 Durchsetzung der Massnahmen
 
 Die zuständigen kantonalen Behörden können die von ihnen angeordnete medizinische Überwachung, Quarantäne, Absonderung oder ärztliche Untersuchung zwangsweise durchsetzen.
 
-5
+###### Art. 33 Identifizierung und Benachrichtigung
 
-10
+Eine Person, die krank, krankheitsverdächtig, angesteckt oder ansteckungsverdächtig ist oder Krankheitserreger ausscheidet, kann identifiziert und benachrichtigt werden.
 
-Fassung gemäss Anhang Ziff. 34 des BG vom 20. Juni 2014 über die Weiterbildung, in
-Kraft seit 1. Jan. 2017 (AS 2016 689; BBl 2013 3729).
+###### Art. 34 Medizinische Überwachung
 
-818.101
+<sup>1</sup> Eine Person, die krank, krankheitsverdächtig, angesteckt oder ansteckungsverdächtig ist oder Krankheitserreger ausscheidet, kann einer medizinischen Überwachung unterstellt werden.
 
-Epidemiengesetz
+<sup>2</sup> Die betroffene Person ist verpflichtet, der zuständigen Ärztin oder dem zuständigen Arzt Auskunft über ihren Gesundheitszustand und über ihre Kontakte zu anderen Personen zu geben.
 
-Art. 33
+###### Art. 35 Quarantäne und Absonderung
 
-Identifizierung und Benachrichtigung
+<sup>1</sup>
 
-Eine Person, die krank, krankheitsverdächtig, angesteckt oder ansteckungsverdächtig ist oder Krankheitserreger ausscheidet, kann identifiziert und benachrichtigt
-werden.
-Art. 34
+Genügt die medizinische Überwachung nicht, so kann:
 
-Medizinische Überwachung
+- a. eine Person, die krankheitsverdächtig oder ansteckungsverdächtig ist, unter Quarantäne gestellt werden;
+- b. eine Person, die krank oder angesteckt ist oder Krankheitserreger ausscheidet, abgesondert werden.
 
-1 Eine Person, die krank, krankheitsverdächtig, angesteckt oder ansteckungsverdäch-
+<sup>2</sup> Die betroffene Person kann wenn nötig in ein Spital oder in eine andere geeignete Institution eingewiesen werden.
 
-tig ist oder Krankheitserreger ausscheidet, kann einer medizinischen Überwachung
-unterstellt werden.
-2 Die betroffene Person ist verpflichtet, der zuständigen Ärztin oder dem zuständi-
+<sup>3</sup> Das Spital oder die Institution muss dafür sorgen, dass das Personal und weitere gefährdete Personen vor Übertragungen geschützt werden.
 
-gen Arzt Auskunft über ihren Gesundheitszustand und über ihre Kontakte zu anderen Personen zu geben.
-Art. 35
+###### Art. 36 Ärztliche Untersuchung
 
-Quarantäne und Absonderung
+Eine Person, die krank, krankheitsverdächtig, angesteckt oder ansteckungsverdächtig ist oder Krankheitserreger ausscheidet, kann verpflichtet werden, sich ärztlich untersuchen zu lassen und sich Proben entnehmen zu lassen.
 
-1 Genügt die medizinische Überwachung nicht, so kann:
+###### Art. 37 Ärztliche Behandlung
 
-a.
+Eine Person, die krank, krankheitsverdächtig, angesteckt oder ansteckungsverdächtig ist oder Krankheitserreger ausscheidet, kann verpflichtet werden, sich ärztlich behandeln zu lassen.
 
-eine Person, die krankheitsverdächtig oder ansteckungsverdächtig ist, unter
-Quarantäne gestellt werden;
+###### Art. 38 Einschränkung bestimmter Tätigkeiten und der Berufsausübung
 
-b.
+<sup>1</sup> Einer Person, die krank, krankheitsverdächtig, angesteckt oder ansteckungsverdächtig ist oder Krankheitserreger ausscheidet, kann die Ausübung bestimmter Tätigkeiten oder ihres Berufs ganz oder teilweise untersagt werden. Sie kann verpflichtet werden, einen Wechsel des Wohnkantons, ihrer Tätigkeit oder Berufsausübung der zuständigen kantonalen Behörde unverzüglich zu melden.
 
-eine Person, die krank oder angesteckt ist oder Krankheitserreger ausscheidet, abgesondert werden.
+<sup>2</sup> Ist einer Person die Ausübung bestimmter Tätigkeiten oder ihres Berufs ganz oder teilweise untersagt und wurde sie verpflichtet, einen Wechsel des Wohnkantons, ihrer Tätigkeit oder ihrer Berufsausübung zu melden, so informiert die zuständige kantonale Behörde die zuständige Behörde des betreffenden Kantons über das Verbot oder die Einschränkung.
 
-2 Die betroffene Person kann wenn nötig in ein Spital oder in eine andere geeignete
+###### Art. 39 Aufgaben der Ärztinnen und Ärzte
 
-Institution eingewiesen werden.
-3 Das Spital oder die Institution muss dafür sorgen, dass das Personal und weitere
+Ärztinnen und Ärzte, die eine Person behandeln oder überwachen, die krank, krankheitsverdächtig, angesteckt oder ansteckungsverdächtig ist oder Krankheitserreger ausscheidet, treffen die in ihren Möglichkeiten liegenden Massnahmen, um die Verbreitung einer übertragbaren Krankheit zu verhindern. Sind behördliche Massnahmen notwendig, so ist dies der zuständigen kantonalen Behörde zu melden.
 
-gefährdete Personen vor Übertragungen geschützt werden.
-Art. 36
+## 2. Abschnitt: Massnahmen gegenüber der Bevölkerung und bestimmten <br>Personengruppen
 
-Ärztliche Untersuchung
+###### Art. 40
 
-Eine Person, die krank, krankheitsverdächtig, angesteckt oder ansteckungsverdächtig ist oder Krankheitserreger ausscheidet, kann verpflichtet werden, sich ärztlich
-untersuchen zu lassen und sich Proben entnehmen zu lassen.
-Art. 37
+<sup>1</sup> Die zuständigen kantonalen Behörden ordnen Massnahmen an, um die Verbreitung übertragbarer Krankheiten in der Bevölkerung oder in bestimmten Personengruppen zu verhindern. Sie koordinieren ihre Massnahmen untereinander.
 
-Ärztliche Behandlung
+<sup>2</sup>
 
-Eine Person, die krank, krankheitsverdächtig, angesteckt oder ansteckungsverdächtig ist oder Krankheitserreger ausscheidet, kann verpflichtet werden, sich ärztlich
-behandeln zu lassen.
-Art. 38
+Sie können insbesondere folgende Massnahmen treffen:
 
-Einschränkung bestimmter Tätigkeiten und der Berufsausübung
+- a. Veranstaltungen verbieten oder einschränken;
+- b. Schulen, andere öffentliche Institutionen und private Unternehmen schliessen oder Vorschriften zum Betrieb verfügen;
+- c. das Betreten und Verlassen bestimmter Gebäude und Gebiete sowie bestimmte Aktivitäten an definierten Orten verbieten oder einschränken.
 
-1 Einer Person, die krank, krankheitsverdächtig, angesteckt oder ansteckungsver-
+<sup>3</sup> Die Massnahmen dürfen nur so lange dauern, wie es notwendig ist, um die Verbreitung einer übertragbaren Krankheit zu verhindern. Sie sind regelmässig zu überprüfen.
 
-dächtig ist oder Krankheitserreger ausscheidet, kann die Ausübung bestimmter
-Tätigkeiten oder ihres Berufs ganz oder teilweise untersagt werden. Sie kann verpflichtet werden, einen Wechsel des Wohnkantons, ihrer Tätigkeit oder Berufsausübung der zuständigen kantonalen Behörde unverzüglich zu melden.
+## 3. Abschnitt: Massnahmen im internationalen Personenverkehr
 
-11
+###### Art. 41 Ein- und Ausreise
 
-818.101
+<sup>1</sup> Der Bundesrat erlässt Vorschriften über den internationalen Personenverkehr, die verhindern, dass übertragbare Krankheiten sich grenzüberschreitend ausbreiten.
 
-Krankheitsbekämpfung
+<sup>2</sup>
 
-2 Ist einer Person die Ausübung bestimmter Tätigkeiten oder ihres Berufs ganz oder
+Wenn es zur Verhinderung der Verbreitung einer übertragbaren Krankheit notwendig ist, kann das BAG Personen, die in die Schweiz einreisen oder aus der Schweiz ausreisen, verpflichten:
 
-teilweise untersagt und wurde sie verpflichtet, einen Wechsel des Wohnkantons,
-ihrer Tätigkeit oder ihrer Berufsausübung zu melden, so informiert die zuständige
-kantonale Behörde die zuständige Behörde des betreffenden Kantons über das
-Verbot oder die Einschränkung.
-Art. 39
+- a. ihre Identität, Reiseroute und Kontaktdaten bekannt zu geben;
+- b. eine Impf- oder Prophylaxebescheinigung vorzulegen;
+- c. Auskunft über ihren Gesundheitszustand zu geben;
+- d. einen Nachweis einer ärztlichen Untersuchung vorzulegen;
+- e. sich ärztlich untersuchen zu lassen.
 
-Aufgaben der Ärztinnen und Ärzte
+<sup>3</sup> Das BAG kann Personen, die in die Schweiz einreisen, einer Massnahme nach den Artikeln 34, 35, 37 und 38 unterstellen; die Artikel 30–32 sind sinngemäss anwendbar. Wenn es erforderlich ist, kann der Bundesrat diese Massnahmen vorübergehend auf alle aus gefährdeten Gebieten einreisenden Personen ausdehnen.
 
-Ärztinnen und Ärzte, die eine Person behandeln oder überwachen, die krank, krankheitsverdächtig, angesteckt oder ansteckungsverdächtig ist oder Krankheitserreger
-ausscheidet, treffen die in ihren Möglichkeiten liegenden Massnahmen, um die
-Verbreitung einer übertragbaren Krankheit zu verhindern. Sind behördliche Massnahmen notwendig, so ist dies der zuständigen kantonalen Behörde zu melden.
+<sup>4</sup> Einer Person, die krank, krankheitsverdächtig, angesteckt oder ansteckungsverdächtig ist oder Krankheitserreger ausscheidet, kann das BAG die Ausreise vorübergehend verweigern, wenn die Verhinderung der Verbreitung einer übertragbaren Krankheit dies erfordert.
 
-2. Abschnitt:
-Massnahmen gegenüber der Bevölkerung und bestimmten
-Personengruppen
-Art. 40
-1 Die zuständigen kantonalen Behörden ordnen Massnahmen an, um die Verbreitung
+###### Art. 42 Betriebliche Vorbereitung
 
-übertragbarer Krankheiten in der Bevölkerung oder in bestimmten Personengruppen
-zu verhindern. Sie koordinieren ihre Massnahmen untereinander.
-2 Sie können insbesondere folgende Massnahmen treffen:
+<sup>1</sup> Die Betreiber von Hafenanlagen und die Flughafenhalter treffen die notwendigen betrieblichen Vorbereitungen zur Umsetzung der Massnahmen nach Artikel 41. Sie verfügen über eigene Notfallpläne.
 
-a.
+<sup>2</sup> Der Bundesrat bezeichnet die Betreiber von Hafenanlagen und die Flughafenhalter, welche die notwendigen Kapazitäten nach Anlage 1 B der Internationalen Gesundheitsvorschriften (2005) vom 23. Mai 2005[^6] bereitstellen müssen.
 
-Veranstaltungen verbieten oder einschränken;
+###### Art. 43 Mitwirkungspflicht
 
-b.
+<sup>1</sup>
 
-Schulen, andere öffentliche Institutionen und private Unternehmen schliessen oder Vorschriften zum Betrieb verfügen;
+Unternehmen, die im Eisenbahn-, Bus-, Schiffs- oder Flugverkehr grenzüberschreitend Personen befördern, Flughafenhalter, Betreiber von Hafenanlagen, Bahnhöfen und Busstationen und Reiseveranstalter sind verpflichtet, bei der Durchführung der Massnahmen nach Artikel 41 mitzuwirken. Sie können im Rahmen ihrer betrieblichen und technischen Möglichkeiten verpflichtet werden:
 
-c.
+- a. Reisende über die Gefahren übertragbarer Krankheiten und die Möglichkeiten zu deren Verhütung und Bekämpfung zu informieren;
+- b. die zur Identifizierung einer Person oder zur Früherkennung von kranken, krankheitsverdächtigen, angesteckten, ansteckungsverdächtigen und Krankheitserreger ausscheidenden Personen notwendigen Angaben zu erheben;
+- c. Passagier- oder Warenlisten den zuständigen Behörden zur Verfügung zu stellen;
+- d. ärztliche Untersuchungen von Reisenden zu ermöglichen;
+- e. den Transport einer Person, die krank, krankheitsverdächtig, angesteckt, ansteckungsverdächtig ist oder Krankheitserreger ausscheidet, in ein Spital oder in eine andere geeignete Institution zu ermöglichen.
 
-das Betreten und Verlassen bestimmter Gebäude und Gebiete sowie bestimmte Aktivitäten an definierten Orten verbieten oder einschränken.
+<sup>2</sup> Sie müssen die notwendigen betrieblichen und personellen Kapazitäten zur Durchführung der Massnahmen nach Absatz 1 bereitstellen.
 
-3 Die Massnahmen dürfen nur so lange dauern, wie es notwendig ist, um die Ver-
+## 4. Abschnitt: Besondere Massnahmen
 
-breitung einer übertragbaren Krankheit zu verhindern. Sie sind regelmässig zu
-überprüfen.
+###### Art. 44 Versorgung mit Heilmitteln
 
-3. Abschnitt: Massnahmen im internationalen Personenverkehr
-Art. 41
+<sup>1</sup> Der Bundesrat stellt die Versorgung der Bevölkerung mit den wichtigsten zur Bekämpfung übertragbarer Krankheiten geeigneten Heilmitteln sicher, soweit er sie nicht durch Massnahmen nach dem Landesversorgungsgesetz vom 8. Oktober 1982[^7] gewährleisten kann.
 
-Ein- und Ausreise
+<sup>2</sup>
 
-1 Der Bundesrat erlässt Vorschriften über den internationalen Personenverkehr, die
+Er kann Vorschriften erlassen über:
 
-verhindern, dass übertragbare Krankheiten sich grenzüberschreitend ausbreiten.
-2 Wenn es zur Verhinderung der Verbreitung einer übertragbaren Krankheit notwen-
+- a. die Zuteilung der Heilmittel;
+- b. die Verteilung der Heilmittel;
+- c. die Erleichterung der Einfuhr und die Beschränkung oder das Verbot der Ausfuhr der Heilmittel, sofern dies zur Abwehr einer Gefährdung der Gesundheit notwendig ist;
+- d. die Vorratshaltung von Heilmitteln in Spitälern und weiteren Institutionen des Gesundheitswesens.
 
-dig ist, kann das BAG Personen, die in die Schweiz einreisen oder aus der Schweiz
-ausreisen, verpflichten:
-a.
-12
+<sup>3</sup> Er kann Massnahmen zur Versorgung der Auslandschweizerinnen und Auslandschweizer mit Heilmitteln vorsehen.
 
-ihre Identität, Reiseroute und Kontaktdaten bekannt zu geben;
+###### Art. 45 Warenverkehr
 
-818.101
+<sup>1</sup>
 
-Epidemiengesetz
+Der Bundesrat kann Vorschriften über den Transport und über die Ein-, Aus- und Durchfuhr von Waren erlassen, die Träger von Krankheitserregern sein können. Er kann insbesondere:
 
-b.
+- a. die Anforderungen an die Schutzmassnahmen beim Transport von Waren festlegen;
+- b. Untersuchungen von Waren auf bestimmte Krankheitserreger vorschreiben;
+- c. Einschränkungen und Verbote für den Transport sowie für die Ein-, Aus- und Durchfuhr von Waren erlassen.
 
-eine Impf- oder Prophylaxebescheinigung vorzulegen;
+<sup>2</sup> Er kann die Kantone beauftragen, einzelne Massnahmen durchzuführen.
 
-c.
+###### Art. 46 Leichentransporte
 
-Auskunft über ihren Gesundheitszustand zu geben;
+<sup>1</sup> Der Bundesrat erlässt die nötigen Vorschriften über den Transport und die Beisetzung von Leichen.
 
-d.
+<sup>2</sup> Er regelt den Leichentransport durch die Schweiz, vom Ausland in die Schweiz und von der Schweiz ins Ausland.
 
-einen Nachweis einer ärztlichen Untersuchung vorzulegen;
+###### Art. 47 Bekämpfung von Organismen
 
-e.
+<sup>1</sup> Treten Organismen auf, die Krankheitserreger auf den Menschen übertragen können, so ergreifen die zuständigen Bundesstellen und die kantonalen Stellen in gegenseitiger Koordination die erforderlichen Massnahmen zur Bekämpfung dieser Organismen oder zur Verhütung ihres Auftretens.
 
-sich ärztlich untersuchen zu lassen.
+<sup>2</sup> Unternehmen, die im Eisenbahn-, Bus-, Schiffs- oder Flugverkehr Personen befördern, Flughafenhalter, Betreiber von Hafenanlagen, Bahnhöfen und Busstationen und Reiseveranstalter sind bei der Durchführung dieser Massnahmen zur Mitwirkung verpflichtet.
 
-3 Das BAG kann Personen, die in die Schweiz einreisen, einer Massnahme nach den
+###### Art. 48 Desinfektion und Entwesung
 
-Artikeln 34, 35, 37 und 38 unterstellen; die Artikel 30–32 sind sinngemäss anwendbar. Wenn es erforderlich ist, kann der Bundesrat diese Massnahmen vorübergehend
-auf alle aus gefährdeten Gebieten einreisenden Personen ausdehnen.
-4 Einer Person, die krank, krankheitsverdächtig, angesteckt oder ansteckungsver-
+<sup>1</sup> Die zuständigen kantonalen Behörden sorgen für die Desinfektion und Entwesung, insbesondere von Transportmitteln und Waren, um die Verbreitung von übertragbaren Krankheiten zu verhindern.
 
-dächtig ist oder Krankheitserreger ausscheidet, kann das BAG die Ausreise vorübergehend verweigern, wenn die Verhinderung der Verbreitung einer übertragbaren
-Krankheit dies erfordert.
-Art. 42
+<sup>2</sup> Unternehmen, die im Eisenbahn-, Bus-, Schiffs- oder Flugverkehr Personen befördern, Flughafenhalter, Betreiber von Hafenanlagen, Bahnhöfen und Busstationen und Reiseveranstalter sind bei Desinfektionen und Entwesungen zur Mitwirkung verpflichtet.
 
-Betriebliche Vorbereitung
+###### Art. 49 Bescheinigungen im Schiffsverkehr
 
-1 Die Betreiber von Hafenanlagen und die Flughafenhalter treffen die notwendigen
+Die zuständigen kantonalen Behörden stellen die für den grenzüberschreitenden Schiffsverkehr erforderlichen Gesundheitsbescheinigungen aus.
 
-betrieblichen Vorbereitungen zur Umsetzung der Massnahmen nach Artikel 41. Sie
-verfügen über eigene Notfallpläne.
-2 Der Bundesrat bezeichnet die Betreiber von Hafenanlagen und die Flughafenhalter,
-welche die notwendigen Kapazitäten nach Anlage 1 B der Internationalen Gesundheitsvorschriften (2005) vom 23. Mai 20056 bereitstellen müssen.
+# 6. Kapitel: Förderungsmassnahmen
 
-Art. 43
+###### Art. 50 Finanzhilfen an öffentliche und private Organisationen
 
-Mitwirkungspflicht
+Das BAG kann im Rahmen der bewilligten Kredite Finanzhilfen gewähren an öffentliche und private Organisationen für Massnahmen im nationalen öffentlichen Interesse zur Erkennung, Überwachung, Verhütung und Bekämpfung übertragbarer Krankheiten.
 
-1 Unternehmen, die im Eisenbahn-, Bus-, Schiffs- oder Flugverkehr grenzüberschrei-
+###### Art. 51 Förderung der Herstellung von Heilmitteln
 
-tend Personen befördern, Flughafenhalter, Betreiber von Hafenanlagen, Bahnhöfen
-und Busstationen und Reiseveranstalter sind verpflichtet, bei der Durchführung der
-Massnahmen nach Artikel 41 mitzuwirken. Sie können im Rahmen ihrer betrieblichen und technischen Möglichkeiten verpflichtet werden:
+<sup>1</sup> Der Bund kann die Herstellung von Heilmitteln nach Artikel 44 in der Schweiz mit Finanzhilfen fördern, wenn die Versorgung der Bevölkerung in besonderen oder ausserordentlichen Lagen nicht anderweitig gewährleistet werden kann.
 
-6
+<sup>2</sup> Er kann die Finanzhilfen im Rahmen der bewilligten Kredite in Form von Grundbeiträgen, Investitionsbeiträgen und projektgebundenen Beiträgen leisten.
 
-a.
+<sup>3</sup>
 
-Reisende über die Gefahren übertragbarer Krankheiten und die Möglichkeiten zu deren Verhütung und Bekämpfung zu informieren;
+Er kann die Beiträge ausrichten, wenn die Herstellerin:
 
-b.
+- a. nachweislich über das Wissen und die Fähigkeit zur Entwicklung oder Produktion solcher Heilmittel verfügt;
+- b. sich zur Herstellung solcher Heilmittel in der Schweiz verpflichtet; und
+- c. die vorrangige Belieferung der Behörden mit solchen Heilmitteln in besonderen oder ausserordentlichen Lagen zusichert.
 
-die zur Identifizierung einer Person oder zur Früherkennung von kranken,
-krankheitsverdächtigen, angesteckten, ansteckungsverdächtigen und Krankheitserreger ausscheidenden Personen notwendigen Angaben zu erheben;
+###### Art. 52 Abgeltungen an Laboratorien
 
-c.
+Das BAG gewährt Abgeltungen an die als nationale Referenzzentren oder als Bestätigungslaboratorien bezeichneten Laboratorien für die Ausgaben, die ihnen im Rahmen ihrer Sonderaufgaben erwachsen.
 
-Passagier- oder Warenlisten den zuständigen Behörden zur Verfügung zu
-stellen;
+# 7. Kapitel: Organisation und Verfahren
 
-d.
+## 1. Abschnitt: Organe der Kantone und des Bundes
 
-ärztliche Untersuchungen von Reisenden zu ermöglichen;
+###### Art. 53 Kantonsärztin oder Kantonsarzt
 
-e.
+<sup>1</sup> Jeder Kanton bezeichnet eine Kantonsärztin oder einen Kantonsarzt. Die Kantone können gemeinsam eine Kantonsärztin oder einen Kantonsarzt bezeichnen.
 
-den Transport einer Person, die krank, krankheitsverdächtig, angesteckt, ansteckungsverdächtig ist oder Krankheitserreger ausscheidet, in ein Spital oder in eine andere geeignete Institution zu ermöglichen.
+<sup>2</sup> Die Kantonsärztin oder der Kantonsarzt koordiniert ihre oder seine Tätigkeiten mit anderen an der Bekämpfung übertragbarer Krankheiten beteiligten Behörden und Institutionen. Steht das Auftreten einer übertragbaren Krankheit mit einem Lebensmittel im Zusammenhang, so unterrichtet sie oder er die Kantonschemikerin oder den Kantonschemiker.
 
-SR 0.818.103
+<sup>3</sup> Der Bundesrat legt die fachlichen Voraussetzungen der Kantonsärztinnen und Kantonsärzte fest.
 
-13
+###### Art. 54 Koordinationsorgan
 
-818.101
+<sup>1</sup> Bund und Kantone schaffen ein Organ zur Förderung der Zusammenarbeit (Koordinationsorgan). Für bestimmte Themen, insbesondere für die Erkennung und Überwachung, Verhütung und Bekämpfung von Zoonosen, können Unterorgane gebildet werden.
 
-Krankheitsbekämpfung
+<sup>2</sup> Das Koordinationsorgan und seine Unterorgane setzen sich zusammen aus Vertreterinnen und Vertretern des Bundes und der Kantone. Bei Bedarf können sie mit weiteren sachkundigen Personen ergänzt werden*.*
 
-2 Sie müssen die notwendigen betrieblichen und personellen Kapazitäten zur Durch-
+<sup>3</sup>
 
-führung der Massnahmen nach Absatz 1 bereitstellen.
+Sie haben insbesondere folgende Aufgaben:
 
-4. Abschnitt: Besondere Massnahmen
-Art. 44
+- a. die Koordination der Massnahmen zur Vorbereitung auf Situationen, von denen eine besondere Gefährdung der öffentlichen Gesundheit ausgeht;
+- b. die Koordination der Erkennungs-, Verhütungs- und Bekämpfungsmassnahmen;
+- c. die Förderung eines einheitlichen Vollzugs;
+- d. die Koordination der Information und Kommunikation;
+- e. die Unterstützung des Einsatzorgans des Bundes bei der Bewältigung von besonderen oder ausserordentlichen Lagen.
 
-Versorgung mit Heilmitteln
+<sup>4</sup> Der Bundesrat regelt die Einsetzung und Führung des Koordinationsorgans und seiner Unterorgane.
 
-1 Der Bundesrat stellt die Versorgung der Bevölkerung mit den wichtigsten zur
+###### Art. 55 Einsatzorgan
 
-Bekämpfung übertragbarer Krankheiten geeigneten Heilmitteln sicher, soweit er sie
-nicht durch Massnahmen nach dem Landesversorgungsgesetz vom 8. Oktober 19827
-gewährleisten kann.
-2 Er kann Vorschriften erlassen über:
+<sup>1</sup> Der Bundesrat verfügt über ein Einsatzorgan für Ereignisse, die eine besondere Gefährdung der öffentlichen Gesundheit hervorrufen können, insbesondere zur Bewältigung einer besonderen oder ausserordentlichen Lage.
 
-a.
+<sup>2</sup>
 
-die Zuteilung der Heilmittel;
+Das Einsatzorgan hat folgende Aufgaben:
 
-b.
+- a. Es berät den Bundesrat.
+- b. Es unterstützt den Bund und die Kantone bei der Koordination der Massnahmen.
 
-die Verteilung der Heilmittel;
+###### Art. 56 Eidgenössische Kommission für Impffragen
 
-c.
+<sup>1</sup> Die Eidgenössische Kommission für Impffragen berät den Bundesrat beim Erlass von Vorschriften und die Behörden beim Vollzug dieses Gesetzes.
 
-die Erleichterung der Einfuhr und die Beschränkung oder das Verbot der
-Ausfuhr der Heilmittel, sofern dies zur Abwehr einer Gefährdung der Gesundheit notwendig ist;
+<sup>2</sup>
 
-d.
+Die Kommission hat insbesondere folgende Aufgaben:
 
-die Vorratshaltung von Heilmitteln in Spitälern und weiteren Institutionen
-des Gesundheitswesens.
+- a. Sie erarbeitet Impfempfehlungen zuhanden des BAG.
+- b. Sie entwickelt medizinische Kriterien zur Beurteilung des Schweregrads einer Impfreaktion.
+- c. Sie berät das EDI in Fragen im Zusammenhang mit einer Entschädigung (Art. 64) oder Genugtuung (Art. 65).
 
-3 Er kann Massnahmen zur Versorgung der Auslandschweizerinnen und Ausland-
+<sup>3</sup> Sie setzt sich zusammen aus verwaltungsexternen Fachleuten, die über wissenschaftliche oder praktische Kenntnisse in Impffragen verfügen.
 
-schweizer mit Heilmitteln vorsehen.
-Art. 45
+<sup>4</sup> Sie arbeitet mit anderen eidgenössischen und kantonalen Instanzen zusammen, die sich mit Impffragen befassen.
 
-Warenverkehr
+###### Art. 57 Eidgenössische Fachkommission für biologische Sicherheit
 
-1 Der Bundesrat kann Vorschriften über den Transport und über die Ein-, Aus- und
+Die Eidgenössische Fachkommission für biologische Sicherheit berät den Bundesrat beim Erlass von Vorschriften und die Behörden beim Vollzug dieses Gesetzes.
 
-Durchfuhr von Waren erlassen, die Träger von Krankheitserregern sein können. Er
-kann insbesondere:
-a.
+## 2. Abschnitt: Datenbearbeitung
 
-die Anforderungen an die Schutzmassnahmen beim Transport von Waren
-festlegen;
+###### Art. 58 Bearbeitung von Personendaten
 
-b.
+<sup>1</sup> Das BAG, die zuständigen kantonalen Behörden und die mit Aufgaben nach diesem Gesetz betrauten öffentlichen und privaten Institutionen können Personendaten, einschliesslich Daten über die Gesundheit, bearbeiten oder bearbeiten lassen, soweit dies zur Identifizierung von kranken, krankheitsverdächtigen, angesteckten, ansteckungsverdächtigen und Krankheitserreger ausscheidenden Personen im Hinblick auf Massnahmen zum Schutz der öffentlichen Gesundheit, insbesondere zur Erkennung, Überwachung und Bekämpfung übertragbarer Krankheiten, erforderlich ist.
 
-Untersuchungen von Waren auf bestimmte Krankheitserreger vorschreiben;
+<sup>2</sup> Sie sind für die Einhaltung der Datenschutzvorschriften verantwortlich.
 
-c.
+<sup>3</sup> Die Daten dürfen höchstens zehn Jahre aufbewahrt werden, es sei denn, die Besonderheiten der Krankheit erfordere eine längere Aufbewahrung. Sie werden anschliessend vernichtet oder anonymisiert.
 
-Einschränkungen und Verbote für den Transport sowie für die Ein-, Ausund Durchfuhr von Waren erlassen.
+###### Art. 59 Bekanntgabe von Personendaten
 
-2 Er kann die Kantone beauftragen, einzelne Massnahmen durchzuführen.
+<sup>1</sup> Die für den Vollzug dieses Gesetzes zuständigen Stellen des Bundes und der Kantone können sich gegenseitig Personendaten, einschliesslich Daten über die Gesundheit, bekannt geben, die sie zur Erfüllung der ihnen durch dieses Gesetz zugewiesenen Aufgaben benötigen.
 
-Art. 46
+<sup>2</sup>
 
-Leichentransporte
+Insbesondere können folgende Daten bekannt gegeben werden:
 
-1 Der Bundesrat erlässt die nötigen Vorschriften über den Transport und die Beiset-
+- a. Name, Vorname, Adresse, Geburtsdatum und berufliche Tätigkeit;
+- b. Angaben über Reisewege, Aufenthaltsorte und Kontakte mit Personen, Tieren und Gegenständen;
+- c. Ergebnisse von medizinischen Untersuchungen;
+- d. Ergebnisse von epidemiologischen Abklärungen;
+- e. Angaben über die Zugehörigkeit zu einer bestimmten Risikogruppe;
+- f. Angaben zu Massnahmen zur Verhütung und Bekämpfung einer übertragbaren Krankheit.
 
-zung von Leichen.
-2 Er regelt den Leichentransport durch die Schweiz, vom Ausland in die Schweiz
+<sup>3</sup>
 
-und von der Schweiz ins Ausland.
-7
+Das BAG und die für den Vollzug dieses Gesetzes zuständigen kantonalen Behörden können Personendaten, einschliesslich Daten über die Gesundheit, die erforderlich sind, um die Verbreitung einer übertragbaren Krankheit zu verhindern, den folgenden Personen und Behörden bekannt geben:
 
-14
+- a. den mit der Behandlung übertragbarer Krankheiten beauftragten Ärztinnen und Ärzten;
+- b. den kantonalen Behörden, die Aufgaben im Bereich der Erkennung, Überwachung, Verhütung und Bekämpfung von übertragbaren Krankheiten wahrnehmen;
+- c. anderen Bundesbehörden, sofern dies für den Vollzug der von diesen Behörden anzuwendenden Erlasse notwendig ist.
 
-SR 531
+###### Art. 60 Informationssystem
 
-818.101
+<sup>1</sup> Das BAG betreibt ein Informationssystem, in das Daten über Personen aufgenommen werden, die krank, krankheitsverdächtig, angesteckt oder ansteckungsverdächtig sind oder Krankheitserreger ausscheiden.
 
-Epidemiengesetz
+<sup>2</sup>
 
-Art. 47
+Das Informationssystem enthält folgende Daten:
 
-Bekämpfung von Organismen
+- a. Daten zur Identität, die eine eindeutige Identifizierung und die Kontaktaufnahme ermöglichen;
+- b. Angaben über Reisewege, Aufenthaltsorte und Kontakte mit Personen, Tieren und Gegenständen;
+- c Ergebnisse von medizinischen Untersuchungen;
+- d. Angaben zu Massnahmen zur Verhütung und Bekämpfung einer übertragbaren Krankheit.
 
-1 Treten Organismen auf, die Krankheitserreger auf den Menschen übertragen kön-
+<sup>3</sup>
 
-nen, so ergreifen die zuständigen Bundesstellen und die kantonalen Stellen in gegenseitiger Koordination die erforderlichen Massnahmen zur Bekämpfung dieser Organismen oder zur Verhütung ihres Auftretens.
-2 Unternehmen, die im Eisenbahn-, Bus-, Schiffs- oder Flugverkehr Personen beför-
+Das Informationssystem dient:
 
-dern, Flughafenhalter, Betreiber von Hafenanlagen, Bahnhöfen und Busstationen
-und Reiseveranstalter sind bei der Durchführung dieser Massnahmen zur Mitwirkung verpflichtet.
-Art. 48
+- a. der Identifizierung und Benachrichtigung von Personen, die krank, krankheitsverdächtig, angesteckt oder ansteckungsverdächtig sind oder Krankheitserreger ausscheiden;
+- b. der Organisation von Massnahmen gegenüber einzelnen Personen im Sinne der Artikel 33–38.
 
-Desinfektion und Entwesung
+<sup>4</sup> Es dient ferner der einheitlichen Bearbeitung der Daten durch die zuständigen Behörden, der Erstellung von Statistiken und der Vollzugskontrolle.
 
-1 Die zuständigen kantonalen Behörden sorgen für die Desinfektion und Entwesung,
+<sup>5</sup> Das BAG ist für die Sicherheit des Informationssystems und die Rechtmässigkeit der Bearbeitung der Personendaten verantwortlich. Die Kantone treffen in ihrem Bereich die angemessenen organisatorischen und technischen Massnahmen zur Sicherung der Personendaten.
 
-insbesondere von Transportmitteln und Waren, um die Verbreitung von übertragbaren Krankheiten zu verhindern.
-2 Unternehmen, die im Eisenbahn-, Bus-, Schiffs- oder Flugverkehr Personen beför-
+<sup>6</sup> Das BAG prüft, ob die Daten, die ihm übermittelt werden, richtig sind. Es korrigiert unrichtige und vernichtet nicht notwendige Daten und benachrichtigt den jeweiligen Datenlieferanten.
 
-dern, Flughafenhalter, Betreiber von Hafenanlagen, Bahnhöfen und Busstationen
-und Reiseveranstalter sind bei Desinfektionen und Entwesungen zur Mitwirkung
-verpflichtet.
-Art. 49
+<sup>7</sup> Das Informationssystem steht dem BAG, den für den Vollzug dieses Gesetzes zuständigen kantonalen Stellen und dem Koordinierten Sanitätsdienst für Aufgaben in ihrem Zuständigkeitsbereich über ein Abrufverfahren zur Verfügung.
 
-Bescheinigungen im Schiffsverkehr
+<sup>8</sup> Der Bundesrat legt die Voraussetzungen für die Aufbewahrung und Löschung der Daten fest und regelt die Zugriffsrechte.
 
-Die zuständigen kantonalen Behörden stellen die für den grenzüberschreitenden
-Schiffsverkehr erforderlichen Gesundheitsbescheinigungen aus.
+<sup>9</sup> Das Recht, Auskünfte über die Daten im Informationssystem zu erhalten, und das Recht, die Daten berichtigen zu lassen, richten sich nach den Artikeln 5 und 8 des Bundesgesetzes vom 19. Juni 1992[^8] über den Datenschutz. Begehren um Auskunft über Personendaten und um Berichtigung sind an das BAG zur richten.
 
-6. Kapitel: Förderungsmassnahmen
-Art. 50
+###### Art. 60a[^9] Proximity-Tracing-System für das Coronavirus
 
-Finanzhilfen an öffentliche und private Organisationen
+<sup>1</sup> Das BAG betreibt neben dem Informationssystem nach Artikel 60 ein Proximity-Tracing-System für das Coronavirus Sars-CoV-2 (PT-System). Das PT-System zeichnet Annäherungen zwischen Mobiltelefonen von Personen, die am System teilnehmen, auf und benachrichtigt diese, wenn sie potenziell dem Coronavirus ausgesetzt waren.
 
-Das BAG kann im Rahmen der bewilligten Kredite Finanzhilfen gewähren an öffentliche und private Organisationen für Massnahmen im nationalen öffentlichen
-Interesse zur Erkennung, Überwachung, Verhütung und Bekämpfung übertragbarer
-Krankheiten.
-Art. 51
+<sup>2</sup> Das PT-System und die mit ihm bearbeiteten Daten dienen dazu, die Personen nach Absatz 1 zu benachrichtigen und Statistiken zum PT-System zu erstellen. Das PT-System und die Daten dürfen nicht zu anderen Zwecken verwendet werden, insbesondere nicht zur Anordnung und Durchsetzung von Massnahmen nach den Artikeln 33–38 durch kantonale Behörden oder zur polizeilichen, strafrechtlichen oder nachrichtendienstlichen Verwertung.
 
-Förderung der Herstellung von Heilmitteln
+<sup>3</sup> Die Teilnahme am PT-System ist für alle Personen freiwillig. Behörden, Unternehmen und Einzelpersonen dürfen keine Person aufgrund ihrer Teilnahme oder Nichtteilnahme am PT-System bevorzugen oder benachteiligen; abweichende Vereinbarungen sind unwirksam.
 
-1 Der Bund kann die Herstellung von Heilmitteln nach Artikel 44 in der Schweiz mit
+<sup>4</sup> Eine Person, die durch das PT-System darüber benachrichtigt wurde, dass sie potenziell dem Coronavirus ausgesetzt war, kann gegen Nachweis der Benachrichtigung kostenlos Tests auf Infektion mit dem Coronavirus und auf Antikörper gegen das Coronavirus durchführen lassen.
 
-Finanzhilfen fördern, wenn die Versorgung der Bevölkerung in besonderen oder
-ausserordentlichen Lagen nicht anderweitig gewährleistet werden kann.
-2 Er kann die Finanzhilfen im Rahmen der bewilligten Kredite in Form von Grund-
+<sup>5</sup>
 
-beiträgen, Investitionsbeiträgen und projektgebundenen Beiträgen leisten.
-3 Er kann die Beiträge ausrichten, wenn die Herstellerin:
+Das PT-System ist nach folgenden Grundsätzen ausgestaltet:
 
-a.
+- a. Bei der Datenbearbeitung sind alle angemessenen technischen und organisatorischen Massnahmen zu treffen, um zu verhindern, dass die teilnehmenden Personen bestimmbar sind.
+- b. Die Daten werden so weit wie möglich auf dezentralen Komponenten, die von den teilnehmenden Personen auf ihren Mobiltelefonen installiert werden, bearbeitet. Insbesondere dürfen Daten, die auf dem Mobiltelefon einer teilnehmenden Person über andere Personen erfasst werden, ausschliesslich auf diesem Mobiltelefon bearbeitet und gespeichert werden.
+- c. Es werden nur Daten beschafft oder in anderer Art und Weise bearbeitet, die zur Bestimmung der Distanz und der Zeit der Annäherungen und zur Ausgabe der Benachrichtigungen erforderlich sind, nicht aber Standortdaten.
+- d. Die Daten werden vernichtet, sobald sie für die Benachrichtigung nicht mehr erforderlich sind.
+- e. Der Quellcode und die technischen Spezifikationen aller Komponenten des PT-Systems sind öffentlich. Die maschinenlesbaren Programme müssen nachweislich aus diesem Quellcode erstellt worden sein.
 
-nachweislich über das Wissen und die Fähigkeit zur Entwicklung oder Produktion solcher Heilmittel verfügt;
+<sup>6</sup> Die Bundesgesetzgebung über den Datenschutz ist anwendbar.
 
-15
+<sup>7</sup> Der Bundesrat regelt die Einzelheiten der Organisation und des Betriebs des <br>PT-Systems sowie der Bearbeitung der Daten.
 
-818.101
+<sup>8</sup> Der Bundesrat sieht die Einstellung des PT-Systems, namentlich die Deaktivierung oder Deinstallation aller auf den Mobiltelefonen installierten Komponenten vor, sobald das PT-System zur Bewältigung der durch das Coronavirus verursachten Epidemie nicht mehr erforderlich ist oder sich als ungenügend wirksam erweist.
 
-Krankheitsbekämpfung
+###### Art. 61 Statistische Angaben
 
-b.
+Das Bundesamt für Statistik stellt dem BAG jährlich für statistische Zwecke die Daten aus der Todesursachenstatistik und der Medizinischen Statistik der Krankenhäuser zur Verfügung.
 
-sich zur Herstellung solcher Heilmittel in der Schweiz verpflichtet; und
+###### Art. 62 Bekanntgabe von Personendaten an ausländische Behörden
 
-c.
+<sup>1</sup> Das BAG und die zuständigen kantonalen Behörden dürfen zum Vollzug dieses Gesetzes den mit entsprechenden Aufgaben betrauten ausländischen Behörden sowie supranationalen und internationalen Organisationen Personendaten, einschliesslich Daten über die Gesundheit, bekannt geben, wenn der betreffende Staat und insbesondere seine Gesetzgebung oder die supranationale oder internationale Organisation einen angemessenen Schutz der Persönlichkeit der betroffenen Person gewährleistet.
 
-die vorrangige Belieferung der Behörden mit solchen Heilmitteln in besonderen oder ausserordentlichen Lagen zusichert.
+<sup>2</sup>
 
-Art. 52
+Insbesondere dürfen folgende Daten bekannt gegeben werden:
 
-Abgeltungen an Laboratorien
+- a. Name, Vorname, Adresse, Geburtsdatum und berufliche Tätigkeit;
+- b. Angaben über Reisewege, Aufenthaltsorte und Kontakte mit Personen, Tieren und Gegenständen;
+- c. Ergebnisse von medizinischen Untersuchungen;
+- d. Ergebnisse von epidemiologischen Abklärungen;
+- e. Angaben über die Zugehörigkeit zu einer bestimmten Risikogruppe;
+- f. Angaben zu Massnahmen zur Verhütung und Bekämpfung einer übertragbaren Krankheit.
 
-Das BAG gewährt Abgeltungen an die als nationale Referenzzentren oder als Bestätigungslaboratorien bezeichneten Laboratorien für die Ausgaben, die ihnen im
-Rahmen ihrer Sonderaufgaben erwachsen.
+<sup>3</sup>
 
-7. Kapitel: Organisation und Verfahren
-1. Abschnitt: Organe der Kantone und des Bundes
-Art. 53
+Fehlt eine Gesetzgebung, die einen angemessenen Schutz gewährleistet, so können die Daten nur bekannt gegeben werden, wenn:
 
-Kantonsärztin oder Kantonsarzt
+- a. hinreichende Garantien, insbesondere durch Vertrag, einen angemessenen Schutz im Ausland gewährleisten;
+- b. die betroffene Person im Einzelfall eingewilligt hat;
+- c. die Bekanntgabe im Einzelfall für die Wahrung der öffentlichen Gesundheit unerlässlich ist; oder
+- d. die Bekanntgabe im Einzelfall erforderlich ist, um das Leben oder die körperliche Integrität der betroffenen Person zu schützen.
 
-1 Jeder Kanton bezeichnet eine Kantonsärztin oder einen Kantonsarzt. Die Kantone
+###### Art. 62a[^10] Verbindung des PT-Systems mit ausländischen Systemen
 
-können gemeinsam eine Kantonsärztin oder einen Kantonsarzt bezeichnen.
-2 Die Kantonsärztin oder der Kantonsarzt koordiniert ihre oder seine Tätigkeiten mit
+Das PT-System nach Artikel 60*a* kann mit entsprechenden ausländischen Systemen verbunden werden, wenn ein angemessener Schutz der Persönlichkeit im betreffenden Staat gewährleistet wird, durch:
 
-anderen an der Bekämpfung übertragbarer Krankheiten beteiligten Behörden und
-Institutionen. Steht das Auftreten einer übertragbaren Krankheit mit einem Lebensmittel im Zusammenhang, so unterrichtet sie oder er die Kantonschemikerin oder
-den Kantonschemiker.
-3 Der
+- a. die Gesetzgebung; oder
+- b. hinreichende Garantien, insbesondere durch Vertrag.
 
-Bundesrat legt die fachlichen Voraussetzungen der Kantonsärztinnen und
-Kantonsärzte fest.
-Art. 54
+# 8. Kapitel: Entschädigung
 
-Koordinationsorgan
+## 1. Abschnitt: Entschädigung bei Schäden aufgrund behördlicher Massnahmen
 
-1 Bund und Kantone schaffen ein Organ zur Förderung der Zusammenarbeit (Koor-
+###### Art. 63
 
-dinationsorgan). Für bestimmte Themen, insbesondere für die Erkennung und
-Überwachung, Verhütung und Bekämpfung von Zoonosen, können Unterorgane
-gebildet werden.
-2 Das Koordinationsorgan und seine Unterorgane setzen sich zusammen aus Vertre-
+Die anordnende Behörde kann Personen, die aufgrund behördlicher Massnahmen nach den Artikeln 33–38 sowie 41 Absatz 3 Schäden erleiden, unter Berücksichtigung der wirtschaftlichen Verhältnisse dieser Personen entschädigen, soweit die Schäden nicht anderweitig gedeckt werden.
 
-terinnen und Vertretern des Bundes und der Kantone. Bei Bedarf können sie mit
-weiteren sachkundigen Personen ergänzt werden.
-3 Sie haben insbesondere folgende Aufgaben:
+## 2. Abschnitt: Entschädigung und Genugtuung bei Schäden aus Impffolgen
 
-16
+###### Art. 64 Entschädigung
 
-a.
+<sup>1</sup> Wer durch eine behördlich angeordnete oder behördlich empfohlene Impfung geschädigt wird, hat Anspruch auf eine Entschädigung.
 
-die Koordination der Massnahmen zur Vorbereitung auf Situationen, von
-denen eine besondere Gefährdung der öffentlichen Gesundheit ausgeht;
+<sup>2</sup> Eine Entschädigung wird nur gewährt, soweit der Schaden mit zumutbaren Bemühungen nicht anderweitig gedeckt werden kann.
 
-b.
+###### Art. 65 Genugtuung
 
-die Koordination der Erkennungs-, Verhütungs- und Bekämpfungsmassnahmen;
+<sup>1</sup> Wer durch eine behördlich angeordnete oder behördlich empfohlene Impfung geschädigt wird, hat Anspruch auf Genugtuung, wenn die Schwere der Beeinträchtigung dies rechtfertigt; die Artikel 47 und 49 des Obligationenrechts[^11] sind sinngemäss anwendbar.
 
-c.
+<sup>2</sup> Die Genugtuung wird nach der Schwere der Beeinträchtigung bemessen.
 
-die Förderung eines einheitlichen Vollzugs;
+<sup>3</sup> Sie beträgt höchstens 70 000 Franken.
 
-d.
+<sup>4</sup> Eine Genugtuung wird nur gewährt, soweit Dritte keine oder keine genügende Leistung erbringen. Die Genugtuung wird um die Genugtuungsleistungen Dritter reduziert.
 
-die Koordination der Information und Kommunikation;
+###### Art. 66 Gesuch, Fristen und Zinsen
 
-818.101
+<sup>1</sup> Wer Anspruch auf eine Entschädigung oder Genugtuung geltend machen will, muss beim EDI ein Gesuch stellen.
 
-Epidemiengesetz
+<sup>2</sup> Wer durch eine Impfung geschädigt wurde, muss das Gesuch um Entschädigung oder Genugtuung bis zum vollendeten 21. Lebensjahr oder innert fünf Jahren nach der Impfung einreichen.
 
-e.
+<sup>3</sup> Für die Entschädigung und die Genugtuung werden keine Zinsen geschuldet.
 
-die Unterstützung des Einsatzorgans des Bundes bei der Bewältigung von
-besonderen oder ausserordentlichen Lagen.
+###### Art. 67 Herabsetzung oder Ausschluss der Entschädigung <br>und der Genugtuung
 
-4 Der Bundesrat regelt die Einsetzung und Führung des Koordinationsorgans und
+Das EDI kann die Entschädigung und die Genugtuung herabsetzen oder gänzlich davon absehen, wenn die oder der Geschädigte den Schaden wesentlich mitverschuldet hat.
 
-seiner Unterorgane.
-Art. 55
+###### Art. 68 Kostenaufteilung
 
-Einsatzorgan
+<sup>1</sup> Bei empfohlenen Impfungen tragen der Bund und der Kanton, in dem die Impfung erfolgt ist, die Kosten der Entschädigung oder Genugtuung je zur Hälfte.
 
-1 Der Bundesrat verfügt über ein Einsatzorgan für Ereignisse, die eine besondere
+<sup>2</sup>
 
-Gefährdung der öffentlichen Gesundheit hervorrufen können, insbesondere zur
-Bewältigung einer besonderen oder ausserordentlichen Lage.
-2 Das Einsatzorgan hat folgende Aufgaben:
+Bei obligatorischen Impfungen trägt die vollen Kosten der Entschädigung oder Genugtuung:
 
-a.
+- a. der Bund, wenn er die Impfung für obligatorisch erklärt hat;
+- b. der Kanton, der die Impfung für obligatorisch erklärt hat.
 
-Es berät den Bundesrat.
+###### Art. 69 Zuständigkeit und Verfahren
 
-b.
+<sup>1</sup> Das EDI entscheidet nach Anhörung der Eidgenössischen Kommission für Impffragen und des betroffenen Kantons, ob eine Entschädigung oder eine Genugtuung ausgerichtet wird.
 
-Es unterstützt den Bund und die Kantone bei der Koordination der Massnahmen.
+<sup>2</sup> Wer eine Entschädigung oder eine Genugtuung beansprucht, muss glaubhaft machen, dass Dritte keine oder keine genügenden Leistungen erbringen.
 
-Art. 56
+<sup>3</sup> Das Beschwerdeverfahren richtet sich nach den allgemeinen Bestimmungen über die Bundesrechtspflege.
 
-Eidgenössische Kommission für Impffragen
+## 3. Abschnitt: Deckung des Schadens einer Herstellerin
 
-1 Die Eidgenössische Kommission für Impffragen berät den Bundesrat beim Erlass
+###### Art. 70
 
-von Vorschriften und die Behörden beim Vollzug dieses Gesetzes.
-2 Die Kommission hat insbesondere folgende Aufgaben:
+<sup>1</sup> Der Bund kann sich gegenüber der Herstellerin eines Heilmittels nach Artikel 44 verpflichten, den Schaden zu decken, für den sie als Folge einer vom Bund in einer besonderen oder ausserordentlichen Lage empfohlenen oder angeordneten Verwendung einstehen muss.
 
-a.
+<sup>2</sup> Der Umfang und die Modalitäten der Schadensdeckung werden in einer Vereinbarung zwischen dem Bund und der Herstellerin festgelegt.
 
-Sie erarbeitet Impfempfehlungen zuhanden des BAG.
+# 9. Kapitel: Finanzierung
 
-b.
-
-Sie entwickelt medizinische Kriterien zur Beurteilung des Schweregrads einer Impfreaktion.
-
-c.
-
-Sie berät das EDI in Fragen im Zusammenhang mit einer Entschädigung
-(Art. 64) oder Genugtuung (Art. 65).
-
-3 Sie setzt sich zusammen aus verwaltungsexternen Fachleuten, die über wissen-
-
-schaftliche oder praktische Kenntnisse in Impffragen verfügen.
-4 Sie arbeitet mit anderen eidgenössischen und kantonalen Instanzen zusammen, die
-
-sich mit Impffragen befassen.
-Art. 57
-Eidgenössische Fachkommission für biologische Sicherheit
-Die Eidgenössische Fachkommission für biologische Sicherheit berät den Bundesrat
-beim Erlass von Vorschriften und die Behörden beim Vollzug dieses Gesetzes.
-
-2. Abschnitt: Datenbearbeitung
-Art. 58
-
-Bearbeitung von Personendaten
-
-1 Das BAG, die zuständigen kantonalen Behörden und die mit Aufgaben nach die-
-
-sem Gesetz betrauten öffentlichen und privaten Institutionen können Personendaten,
-einschliesslich Daten über die Gesundheit, bearbeiten oder bearbeiten lassen, soweit
-dies zur Identifizierung von kranken, krankheitsverdächtigen, angesteckten, anste17
-
-818.101
-
-Krankheitsbekämpfung
-
-ckungsverdächtigen und Krankheitserreger ausscheidenden Personen im Hinblick
-auf Massnahmen zum Schutz der öffentlichen Gesundheit, insbesondere zur Erkennung, Überwachung und Bekämpfung übertragbarer Krankheiten, erforderlich ist.
-2 Sie sind für die Einhaltung der Datenschutzvorschriften verantwortlich.
-3 Die Daten dürfen höchstens zehn Jahre aufbewahrt werden, es sei denn, die Be-
-
-sonderheiten der Krankheit erfordere eine längere Aufbewahrung. Sie werden anschliessend vernichtet oder anonymisiert.
-Art. 59
-
-Bekanntgabe von Personendaten
-
-1 Die für den Vollzug dieses Gesetzes zuständigen Stellen des Bundes und der
-
-Kantone können sich gegenseitig Personendaten, einschliesslich Daten über die
-Gesundheit, bekannt geben, die sie zur Erfüllung der ihnen durch dieses Gesetz
-zugewiesenen Aufgaben benötigen.
-2 Insbesondere können folgende Daten bekannt gegeben werden:
-
-a.
-
-Name, Vorname, Adresse, Geburtsdatum und berufliche Tätigkeit;
-
-b.
-
-Angaben über Reisewege, Aufenthaltsorte und Kontakte mit Personen, Tieren und Gegenständen;
-
-c.
-
-Ergebnisse von medizinischen Untersuchungen;
-
-d.
-
-Ergebnisse von epidemiologischen Abklärungen;
-
-e.
-
-Angaben über die Zugehörigkeit zu einer bestimmten Risikogruppe;
-
-f.
-
-Angaben zu Massnahmen zur Verhütung und Bekämpfung einer übertragbaren Krankheit.
-
-3 Das BAG und die für den Vollzug dieses Gesetzes zuständigen kantonalen Behör-
-
-den können Personendaten, einschliesslich Daten über die Gesundheit, die erforderlich sind, um die Verbreitung einer übertragbaren Krankheit zu verhindern, den
-folgenden Personen und Behörden bekannt geben:
-a.
-
-den mit der Behandlung übertragbarer Krankheiten beauftragten Ärztinnen
-und Ärzten;
-
-b.
-
-den kantonalen Behörden, die Aufgaben im Bereich der Erkennung, Überwachung, Verhütung und Bekämpfung von übertragbaren Krankheiten
-wahrnehmen;
-
-c.
-
-anderen Bundesbehörden, sofern dies für den Vollzug der von diesen Behörden anzuwendenden Erlasse notwendig ist.
-
-Art. 60
-
-Informationssystem
-
-1 Das BAG betreibt ein Informationssystem, in das Daten über Personen aufgenom-
-
-men werden, die krank, krankheitsverdächtig, angesteckt oder ansteckungsverdächtig sind oder Krankheitserreger ausscheiden.
-2 Das Informationssystem enthält folgende Daten:
-
-18
-
-818.101
-
-Epidemiengesetz
-
-a.
-
-Daten zur Identität, die eine eindeutige Identifizierung und die Kontaktaufnahme ermöglichen;
-
-b.
-
-Angaben über Reisewege, Aufenthaltsorte und Kontakte mit Personen, Tieren und Gegenständen;
-
-c
-
-Ergebnisse von medizinischen Untersuchungen;
-
-d.
-
-Angaben zu Massnahmen zur Verhütung und Bekämpfung einer übertragbaren Krankheit.
-
-3 Das Informationssystem dient:
-
-a.
-
-der Identifizierung und Benachrichtigung von Personen, die krank, krankheitsverdächtig, angesteckt oder ansteckungsverdächtig sind oder Krankheitserreger ausscheiden;
-
-b.
-
-der Organisation von Massnahmen gegenüber einzelnen Personen im Sinne
-der Artikel 33–38.
-
-4 Es dient ferner der einheitlichen Bearbeitung der Daten durch die zuständigen
-
-Behörden, der Erstellung von Statistiken und der Vollzugskontrolle.
-5 Das BAG ist für die Sicherheit des Informationssystems und die Rechtmässigkeit
-
-der Bearbeitung der Personendaten verantwortlich. Die Kantone treffen in ihrem
-Bereich die angemessenen organisatorischen und technischen Massnahmen zur
-Sicherung der Personendaten.
-6 Das BAG prüft, ob die Daten, die ihm übermittelt werden, richtig sind. Es korri-
-
-giert unrichtige und vernichtet nicht notwendige Daten und benachrichtigt den
-jeweiligen Datenlieferanten.
-7 Das Informationssystem steht dem BAG, den für den Vollzug dieses Gesetzes
-
-zuständigen kantonalen Stellen und dem Koordinierten Sanitätsdienst für Aufgaben
-in ihrem Zuständigkeitsbereich über ein Abrufverfahren zur Verfügung.
-8 Der Bundesrat legt die Voraussetzungen für die Aufbewahrung und Löschung der
-
-Daten fest und regelt die Zugriffsrechte.
-9 Das Recht, Auskünfte über die Daten im Informationssystem zu erhalten, und das
-
-Recht, die Daten berichtigen zu lassen, richten sich nach den Artikeln 5 und 8 des
-Bundesgesetzes vom 19. Juni 19928 über den Datenschutz. Begehren um Auskunft
-über Personendaten und um Berichtigung sind an das BAG zur richten.
-Art. 61
-
-Statistische Angaben
-
-Das Bundesamt für Statistik stellt dem BAG jährlich für statistische Zwecke die
-Daten aus der Todesursachenstatistik und der Medizinischen Statistik der Krankenhäuser zur Verfügung.
-
-8
-
-SR 235.1
-
-19
-
-818.101
-Art. 62
-
-Krankheitsbekämpfung
-
-Bekanntgabe von Personendaten an ausländische Behörden
-
-1 Das BAG und die zuständigen kantonalen Behörden dürfen zum Vollzug dieses
-
-Gesetzes den mit entsprechenden Aufgaben betrauten ausländischen Behörden
-sowie supranationalen und internationalen Organisationen Personendaten, einschliesslich Daten über die Gesundheit, bekannt geben, wenn der betreffende Staat
-und insbesondere seine Gesetzgebung oder die supranationale oder internationale
-Organisation einen angemessenen Schutz der Persönlichkeit der betroffenen Person
-gewährleistet.
-2 Insbesondere dürfen folgende Daten bekannt gegeben werden:
-
-a.
-
-Name, Vorname, Adresse, Geburtsdatum und berufliche Tätigkeit;
-
-b.
-
-Angaben über Reisewege, Aufenthaltsorte und Kontakte mit Personen, Tieren und Gegenständen;
-
-c.
-
-Ergebnisse von medizinischen Untersuchungen;
-
-d.
-
-Ergebnisse von epidemiologischen Abklärungen;
-
-e.
-
-Angaben über die Zugehörigkeit zu einer bestimmten Risikogruppe;
-
-f.
-
-Angaben zu Massnahmen zur Verhütung und Bekämpfung einer übertragbaren Krankheit.
-
-3 Fehlt eine Gesetzgebung, die einen angemessenen Schutz gewährleistet, so können
-
-die Daten nur bekannt gegeben werden, wenn:
-a.
-
-hinreichende Garantien, insbesondere durch Vertrag, einen angemessenen
-Schutz im Ausland gewährleisten;
-
-b.
-
-die betroffene Person im Einzelfall eingewilligt hat;
-
-c.
-
-die Bekanntgabe im Einzelfall für die Wahrung der öffentlichen Gesundheit
-unerlässlich ist; oder
-
-d.
-
-die Bekanntgabe im Einzelfall erforderlich ist, um das Leben oder die körperliche Integrität der betroffenen Person zu schützen.
-
-8. Kapitel: Entschädigung
-1. Abschnitt:
-Entschädigung bei Schäden aufgrund behördlicher Massnahmen
-Art. 63
-Die anordnende Behörde kann Personen, die aufgrund behördlicher Massnahmen
-nach den Artikeln 33–38 sowie 41 Absatz 3 Schäden erleiden, unter Berücksichtigung der wirtschaftlichen Verhältnisse dieser Personen entschädigen, soweit die
-Schäden nicht anderweitig gedeckt werden.
-
-20
-
-818.101
-
-Epidemiengesetz
-
-2. Abschnitt:
-Entschädigung und Genugtuung bei Schäden aus Impffolgen
-Art. 64
-
-Entschädigung
-
-1 Wer
-
-durch eine behördlich angeordnete oder behördlich empfohlene Impfung
-geschädigt wird, hat Anspruch auf eine Entschädigung.
-
-2 Eine Entschädigung wird nur gewährt, soweit der Schaden mit zumutbaren Bemü-
-
-hungen nicht anderweitig gedeckt werden kann.
-Art. 65
-
-Genugtuung
-
-1 Wer
-
-durch eine behördlich angeordnete oder behördlich empfohlene Impfung
-geschädigt wird, hat Anspruch auf Genugtuung, wenn die Schwere der Beeinträchtigung dies rechtfertigt; die Artikel 47 und 49 des Obligationenrechts9 sind sinngemäss anwendbar.
-2 Die Genugtuung wird nach der Schwere der Beeinträchtigung bemessen.
-3 Sie beträgt höchstens 70 000 Franken.
-4 Eine Genugtuung wird nur gewährt, soweit Dritte keine oder keine genügende
-
-Leistung erbringen. Die Genugtuung wird um die Genugtuungsleistungen Dritter
-reduziert.
-Art. 66
-
-Gesuch, Fristen und Zinsen
-
-1 Wer Anspruch auf eine Entschädigung oder Genugtuung geltend machen will,
-
-muss beim EDI ein Gesuch stellen.
-2 Wer durch eine Impfung geschädigt wurde, muss das Gesuch um Entschädigung
-
-oder Genugtuung bis zum vollendeten 21. Lebensjahr oder innert fünf Jahren nach
-der Impfung einreichen.
-3 Für die Entschädigung und die Genugtuung werden keine Zinsen geschuldet.
-
-Art. 67
-
-Herabsetzung oder Ausschluss der Entschädigung
-und der Genugtuung
-
-Das EDI kann die Entschädigung und die Genugtuung herabsetzen oder gänzlich
-davon absehen, wenn die oder der Geschädigte den Schaden wesentlich mitverschuldet hat.
-Art. 68
-
-Kostenaufteilung
-
-1 Bei empfohlenen Impfungen tragen der Bund und der Kanton, in dem die Impfung
-
-erfolgt ist, die Kosten der Entschädigung oder Genugtuung je zur Hälfte.
-2 Bei obligatorischen Impfungen trägt die vollen Kosten der Entschädigung oder
-
-Genugtuung:
-9
-
-SR 220
-
-21
-
-818.101
-
-Krankheitsbekämpfung
-
-a.
-
-der Bund, wenn er die Impfung für obligatorisch erklärt hat;
-
-b.
-
-der Kanton, der die Impfung für obligatorisch erklärt hat.
-
-Art. 69
-
-Zuständigkeit und Verfahren
-
-1 Das EDI entscheidet nach Anhörung der Eidgenössischen Kommission für Impf-
-
-fragen und des betroffenen Kantons, ob eine Entschädigung oder eine Genugtuung
-ausgerichtet wird.
-2 Wer
-
-eine Entschädigung oder eine Genugtuung beansprucht, muss glaubhaft
-machen, dass Dritte keine oder keine genügenden Leistungen erbringen.
-
-3 Das Beschwerdeverfahren richtet sich nach den allgemeinen Bestimmungen über
-
-die Bundesrechtspflege.
-
-3. Abschnitt: Deckung des Schadens einer Herstellerin
-Art. 70
-1 Der Bund kann sich gegenüber der Herstellerin eines Heilmittels nach Artikel 44
-
-verpflichten, den Schaden zu decken, für den sie als Folge einer vom Bund in einer
-besonderen oder ausserordentlichen Lage empfohlenen oder angeordneten Verwendung einstehen muss.
-2 Der Umfang und die Modalitäten der Schadensdeckung werden in einer Vereinba-
-
-rung zwischen dem Bund und der Herstellerin festgelegt.
-
-9. Kapitel: Finanzierung
-Art. 71
-
-Kosten zulasten der Kantone
+###### Art. 71 Kosten zulasten der Kantone
 
 Die Kantone tragen die Kosten für:
-a.
 
-Massnahmen gegenüber der Bevölkerung oder einzelnen Personen, soweit
-die Kosten nicht anderweitig gedeckt sind;
+- a. Massnahmen gegenüber der Bevölkerung oder einzelnen Personen, soweit die Kosten nicht anderweitig gedeckt sind;
+- b. die epidemiologischen Abklärungen nach Artikel 15 Absatz 1.
 
-b.
+###### Art. 72 Kosten einer Desinfektion oder Entwesung
 
-die epidemiologischen Abklärungen nach Artikel 15 Absatz 1.
+Die Inhaberin oder der Inhaber eines Transportmittels, einer Anlage oder einer Ware trägt die Kosten der Desinfektion oder Entwesung.
 
-Art. 72
+###### Art. 73 Kosten für die Versorgung mit Heilmitteln
 
-Kosten einer Desinfektion oder Entwesung
+<sup>1</sup> Der Bund trägt die Kosten für die Versorgung der Bevölkerung mit Heilmitteln nach Artikel 44.
 
-Die Inhaberin oder der Inhaber eines Transportmittels, einer Anlage oder einer Ware
-trägt die Kosten der Desinfektion oder Entwesung.
-Art. 73
+<sup>2</sup>
 
-Kosten für die Versorgung mit Heilmitteln
+Werden Heilmittel abgegeben, so richtet sich die Übernahme der Kosten nach den Voraussetzungen:
 
-1 Der Bund trägt die Kosten für die Versorgung der Bevölkerung mit Heilmitteln
+- a. des Bundesgesetzes vom 18. März 1994[^12] über die Krankenversicherung;
+- b. des Bundesgesetzes vom 20. März 1981[^13] über die Unfallversicherung;
+- c. des Bundesgesetzes vom 19. Juni 1992[^14] über die Militärversicherung.
 
-nach Artikel 44.
+<sup>3</sup> Werden die Kosten nicht oder nicht vollständig nach Absatz 2 übernommen, so trägt sie der Bund.
 
-22
+###### Art. 74 Kosten von Massnahmen im internationalen Personenverkehr
 
-818.101
+<sup>1</sup> Der Bund trägt die Kosten für die von seinen Organen angeordnete Untersuchung, Überwachung, Quarantäne, Absonderung und Behandlung von Reisenden im internationalen Verkehr, sowie die Kosten der Mitwirkungspflicht nach Artikel 43 Absatz 1 Buchstaben b, d und e.
 
-Epidemiengesetz
+<sup>2</sup> Unternehmen, die im Eisenbahn-, Bus-, Schiffs- oder Flugverkehr grenzüberschreitend Personen befördern, Flughafenhalter, Betreiber von Hafenanlagen, Bahnhöfen und Busstationen und Reiseveranstalter tragen die Kosten, die aus der Vorbereitung nach Artikel 42 und der Mitwirkungspflicht nach Artikel 43 Absatz 1 Buchstaben a und c entstehen. Der Bund kann sich an ausserordentlichen Auslagen und Aufwendungen beteiligen, falls sie für die betroffenen Unternehmen zu einer unzumutbaren wirtschaftlichen Belastung führen.
 
-2 Werden Heilmittel abgegeben, so richtet sich die Übernahme der Kosten nach den
+# 10. Kapitel: Vollzug
 
-Voraussetzungen:
-a.
+## 1. Abschnitt: Kantone
 
-des Bundesgesetzes vom 18. März 199410 über die Krankenversicherung;
-
-b.
-
-des Bundesgesetzes vom 20. März 198111 über die Unfallversicherung;
-
-c.
-
-des Bundesgesetzes vom 19. Juni 199212 über die Militärversicherung.
-
-3 Werden die Kosten nicht oder nicht vollständig nach Absatz 2 übernommen, so
-
-trägt sie der Bund.
-Art. 74
-
-Kosten von Massnahmen im internationalen Personenverkehr
-
-1 Der Bund trägt die Kosten für die von seinen Organen angeordnete Untersuchung,
-
-Überwachung, Quarantäne, Absonderung und Behandlung von Reisenden im internationalen Verkehr, sowie die Kosten der Mitwirkungspflicht nach Artikel 43 Absatz 1 Buchstaben b, d und e.
-2 Unternehmen, die im Eisenbahn-, Bus-, Schiffs- oder Flugverkehr grenzüberschrei-
-
-tend Personen befördern, Flughafenhalter, Betreiber von Hafenanlagen, Bahnhöfen
-und Busstationen und Reiseveranstalter tragen die Kosten, die aus der Vorbereitung
-nach Artikel 42 und der Mitwirkungspflicht nach Artikel 43 Absatz 1 Buchstaben a
-und c entstehen. Der Bund kann sich an ausserordentlichen Auslagen und Aufwendungen beteiligen, falls sie für die betroffenen Unternehmen zu einer unzumutbaren
-wirtschaftlichen Belastung führen.
-
-10. Kapitel: Vollzug
-1. Abschnitt: Kantone
-Art. 75
-
-Grundsatz
+###### Art. 75 Grundsatz
 
 Die Kantone vollziehen dieses Gesetz, soweit nicht der Bund zuständig ist.
-Art. 76
 
-Berichterstattung
+###### Art. 76 Berichterstattung
 
-1 Die Kantone berichten dem EDI über den Vollzug des Gesetzes.
-2 Der Bundesrat regelt Häufigkeit, Art und Inhalt der Berichterstattung.
+<sup>1</sup> Die Kantone berichten dem EDI über den Vollzug des Gesetzes.
 
-2. Abschnitt: Bund
-Art. 77
+<sup>2</sup> Der Bundesrat regelt Häufigkeit, Art und Inhalt der Berichterstattung.
 
-Aufsicht und Koordination
+## 2. Abschnitt: Bund
 
-1 Der Bund beaufsichtigt den Vollzug dieses Gesetzes durch die Kantone.
+###### Art. 77 Aufsicht und Koordination
 
-10
-11
-12
+<sup>1</sup> Der Bund beaufsichtigt den Vollzug dieses Gesetzes durch die Kantone.
 
-SR 832.10
-SR 832.20
-SR 833.1
+<sup>2</sup> Er koordiniert die Vollzugsmassnahmen der Kantone, soweit ein Interesse an einem einheitlichen Vollzug besteht.
 
-23
+<sup>3</sup>
 
-818.101
+Er kann zu diesem Zweck:
 
-Krankheitsbekämpfung
+- a. den Kantonen Massnahmen für einen einheitlichen Vollzug vorschreiben;
+- b. bei Gefährdungen der öffentlichen Gesundheit die Kantone anweisen, bestimmte Vollzugsmassnahmen umzusetzen;
+- c. die Kantone verpflichten, den Bund über Vollzugsmassnahmen zu informieren;
+- d. den Kantonen Vorgaben für ihre Vorbereitungs- und Notfallpläne machen.
 
-2 Er
+###### Art. 78 Ausführungsbestimmungen
 
-koordiniert die Vollzugsmassnahmen der Kantone, soweit ein Interesse an
-einem einheitlichen Vollzug besteht.
+<sup>1</sup> Der Bundesrat erlässt die Ausführungsbestimmungen.
 
-3 Er kann zu diesem Zweck:
+<sup>2</sup> Er kann den Erlass von Ausführungsbestimmungen unter Berücksichtigung von deren Tragweite dem zuständigen Bundesamt übertragen.
 
-a.
+###### Art. 79 Übertragung von Vollzugsaufgaben
 
-den Kantonen Massnahmen für einen einheitlichen Vollzug vorschreiben;
+<sup>1</sup> Der Bundesrat kann Vollzugsaufgaben auf Organisationen und Personen des öffentlichen oder privaten Rechts übertragen.
 
-b.
+<sup>2</sup> Er beaufsichtigt die mit Vollzugsaufgaben betrauten Organisationen und Personen.
 
-bei Gefährdungen der öffentlichen Gesundheit die Kantone anweisen, bestimmte Vollzugsmassnahmen umzusetzen;
+<sup>3</sup> Organisationen und Personen des öffentlichen oder privaten Rechts, die Vollzugsaufgaben nach Absatz 1 wahrnehmen, haben Anspruch auf Entschädigung. Der Bundesrat regelt den Umfang und die Modalitäten der Entschädigung.
 
-c.
+###### Art. 80 Internationale Zusammenarbeit
 
-die Kantone verpflichten, den Bund über Vollzugsmassnahmen zu informieren;
+<sup>1</sup>
 
-d.
+Der Bundesrat kann völkerrechtliche Vereinbarungen abschliessen über:
 
-den Kantonen Vorgaben für ihre Vorbereitungs- und Notfallpläne machen.
+- a. den Austausch von Daten, die der epidemiologischen Überwachung dienen;
+- b. die gegenseitige Information über den Ausbruch und die Verbreitung übertragbarer Krankheiten;
+- c. die sofortige Benachrichtigung, wenn die Gefahr droht, dass übertragbare Krankheiten die Landesgrenze überschreiten;
+- d. die Harmonisierung der Massnahmen zur Erkennung, Überwachung, Verhütung und Bekämpfung übertragbarer Krankheiten;
+- e. den Leichentransport über die Landesgrenze hinweg;
+- f.[^15] die Verbindung des PT-Systems nach Artikel 60*a* mit entsprechenden ausländischen Systemen.
 
-Art. 78
+<sup>2</sup> Die zuständigen Bundesstellen arbeiten mit ausländischen Behörden und Institutionen sowie mit internationalen Organisationen zusammen.
 
-Ausführungsbestimmungen
+<sup>3</sup> Das BAG übernimmt die Aufgaben der nationalen Anlaufstelle nach den Internationalen Gesundheitsvorschriften (2005) vom 23. Mai 2005[^16]. Insbesondere meldet es der WHO Ereignisse, die zu einer gesundheitlichen Notlage von internationaler Tragweite führen können.
 
-1 Der Bundesrat erlässt die Ausführungsbestimmungen.
-2 Er kann den Erlass von Ausführungsbestimmungen unter Berücksichtigung von
-
-deren Tragweite dem zuständigen Bundesamt übertragen.
-Art. 79
-
-Übertragung von Vollzugsaufgaben
-
-1 Der
-
-Bundesrat kann Vollzugsaufgaben auf Organisationen und Personen des
-öffentlichen oder privaten Rechts übertragen.
-
-2 Er beaufsichtigt die mit Vollzugsaufgaben betrauten Organisationen und Personen.
-3 Organisationen und Personen des öffentlichen oder privaten Rechts, die Vollzugs-
-
-aufgaben nach Absatz 1 wahrnehmen, haben Anspruch auf Entschädigung. Der
-Bundesrat regelt den Umfang und die Modalitäten der Entschädigung.
-Art. 80
-
-Internationale Zusammenarbeit
-
-1 Der Bundesrat kann völkerrechtliche Vereinbarungen abschliessen über:
-
-a.
-
-den Austausch von Daten, die der epidemiologischen Überwachung dienen;
-
-b.
-
-die gegenseitige Information über den Ausbruch und die Verbreitung übertragbarer Krankheiten;
-
-c.
-
-die sofortige Benachrichtigung, wenn die Gefahr droht, dass übertragbare
-Krankheiten die Landesgrenze überschreiten;
-
-d.
-
-die Harmonisierung der Massnahmen zur Erkennung, Überwachung, Verhütung und Bekämpfung übertragbarer Krankheiten;
-
-e.
-
-den Leichentransport über die Landesgrenze hinweg.
-
-2 Die zuständigen Bundesstellen arbeiten mit ausländischen Behörden und Instituti-
-
-onen sowie mit internationalen Organisationen zusammen.
-3 Das BAG übernimmt die Aufgaben der nationalen Anlaufstelle nach den Interna-
-
-tionalen Gesundheitsvorschriften (2005) vom 23. Mai 200513. Insbesondere meldet
-13
-
-24
-
-SR 0.818.103
-
-818.101
-
-Epidemiengesetz
-
-es der WHO Ereignisse, die zu einer gesundheitlichen Notlage von internationaler
-Tragweite führen können.
-Art. 81
-
-Evaluation
+###### Art. 81 Evaluation
 
 Der Bundesrat überprüft periodisch die Wirksamkeit, Zweckmässigkeit und Wirtschaftlichkeit der Massnahmen nach diesem Gesetz.
 
-11. Kapitel: Strafbestimmungen
-Art. 82
+# 11. Kapitel: Strafbestimmungen
 
-Vergehen
+###### Art. 82 Vergehen
 
-1 Sofern keine schwerere strafbare Handlung nach dem Strafgesetzbuch14 vorliegt,
+<sup>1</sup>
 
-wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft, wer vorsätzlich:
-a.
+Sofern keine schwerere strafbare Handlung nach dem Strafgesetzbuch[^17] vorliegt, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft, wer vorsätzlich:
 
-bei Tätigkeiten mit gefährlichen Krankheitserregern in geschlossenen Systemen die erforderlichen Einschliessungsmassnahmen unterlässt (Art. 26);
+- a. bei Tätigkeiten mit gefährlichen Krankheitserregern in geschlossenen Systemen die erforderlichen Einschliessungsmassnahmen unterlässt (Art. 26);
+- b. Krankheitserreger im Versuch ohne Bewilligung freisetzt oder in Verkehr bringt (Art. 27);
+- c. Krankheitserreger in Verkehr bringt, ohne den Abnehmer vorschriftsgemäss über die gesundheitsrelevanten Eigenschaften und Gefahren sowie über die erforderlichen Vorsichts- und Schutzmassnahmen zu informieren (Art. 28);
+- d. der Einschränkung bestimmter Tätigkeiten oder der Berufsausübung zuwiderhandelt (Art. 38).
 
-b.
+<sup>2</sup> Wer fahrlässig handelt, wird für Vergehen nach Absatz 1 mit Geldstrafe bestraft.
 
-Krankheitserreger im Versuch ohne Bewilligung freisetzt oder in Verkehr
-bringt (Art. 27);
+###### Art. 83 Übertretungen
 
-c.
+<sup>1</sup>
 
-Krankheitserreger in Verkehr bringt, ohne den Abnehmer vorschriftsgemäss
-über die gesundheitsrelevanten Eigenschaften und Gefahren sowie über die
-erforderlichen Vorsichts- und Schutzmassnahmen zu informieren (Art. 28);
+Mit Busse wird bestraft, wer vorsätzlich:
 
-d.
+- a. die Meldepflicht verletzt (Art. 12);
+- b. ohne Bewilligung eine mikrobiologische Untersuchung zur Erkennung übertragbarer Krankheiten durchführt (Art. 16);
+- c. die Vorschriften über die Verhütung der Übertragung von Krankheiten verletzt (Art. 19);
+- d. ohne Bewilligung eine internationale Impf- oder Prophylaxebescheinigung ausstellt (Art. 23);
+- e. die Sorgfaltspflicht im Umgang mit Krankheitserregern oder ihren toxischen Produkten verletzt (Art. 25);
+- f. die weiteren Vorschriften über den Umgang mit Krankheitserregern verletzt (Art. 29);
+- g. sich einer angeordneten medizinischen Überwachung entzieht (Art. 34);
+- h. sich einer angeordneten Quarantäne oder Absonderung entzieht (Art. 35);
+- i. sich einer angeordneten ärztlichen Untersuchung entzieht (Art. 36);
+- j. sich Massnahmen gegenüber der Bevölkerung widersetzt (Art. 40);
+- k. die Vorschriften über die Ein- oder Ausreise verletzt (Art. 41);
+- l. Mitwirkungspflichten verletzt (Art. 43, 47 Abs. 2 und 48 Abs. 2);
+- m. die Vorschriften über den Transport sowie die Ein-, Aus- und Durchfuhr von Waren verletzt (Art. 45);
+- n.[^18] eine von ihr oder ihm angebotene Leistung, die für die Allgemeinheit bestimmt ist, einer Person verweigert, weil diese am PT-System nicht teilnimmt (Art. 60*a*Abs. 3).
 
-der Einschränkung bestimmter Tätigkeiten oder der Berufsausübung zuwiderhandelt (Art. 38).
+<sup>2</sup> Wer fahrlässig handelt, wird für Übertretungen nach Absatz 1 mit Busse bis zu 5000 Franken bestraft.
 
-2 Wer fahrlässig handelt, wird für Vergehen nach Absatz 1 mit Geldstrafe bestraft.
+###### Art. 84 Zuständigkeit und Verwaltungsstrafrecht
 
-Art. 83
+<sup>1</sup> Die Verfolgung und Beurteilung strafbarer Handlungen sind Sache der Kantone.
 
-Übertretungen
+<sup>2</sup> Die Artikel 6, 7 (Widerhandlung in Geschäftsbetrieben) und 15 (Urkundenfälschung, Erschleichen einer falschen Beurkundung) des Bundesgesetzes vom 22. März 1974[^19] über das Verwaltungsstrafrecht gelten auch für die kantonalen Behörden.
 
-1 Mit Busse wird bestraft, wer vorsätzlich:
+# 12. Kapitel: Schlussbestimmungen
 
-14
-
-a.
-
-die Meldepflicht verletzt (Art. 12);
-
-b.
-
-ohne Bewilligung eine mikrobiologische Untersuchung zur Erkennung übertragbarer Krankheiten durchführt (Art. 16);
-
-c.
-
-die Vorschriften über die Verhütung der Übertragung von Krankheiten verletzt (Art. 19);
-
-d.
-
-ohne Bewilligung eine internationale Impf- oder Prophylaxebescheinigung
-ausstellt (Art. 23);
-
-e.
-
-die Sorgfaltspflicht im Umgang mit Krankheitserregern oder ihren toxischen
-Produkten verletzt (Art. 25);
-
-f.
-
-die weiteren Vorschriften über den Umgang mit Krankheitserregern verletzt
-(Art. 29);
-
-g.
-
-sich einer angeordneten medizinischen Überwachung entzieht (Art. 34);
-
-SR 311.0
-
-25
-
-818.101
-
-Krankheitsbekämpfung
-
-h.
-
-sich einer angeordneten Quarantäne oder Absonderung entzieht (Art. 35);
-
-i.
-
-sich einer angeordneten ärztlichen Untersuchung entzieht (Art. 36);
-
-j.
-
-sich Massnahmen gegenüber der Bevölkerung widersetzt (Art. 40);
-
-k.
-
-die Vorschriften über die Ein- oder Ausreise verletzt (Art. 41);
-
-l.
-
-Mitwirkungspflichten verletzt (Art. 43, 47 Abs. 2 und 48 Abs. 2);
-
-m. die Vorschriften über den Transport sowie die Ein-, Aus- und Durchfuhr von
-Waren verletzt (Art. 45).
-2 Wer fahrlässig handelt, wird für Übertretungen nach Absatz 1 mit Busse bis zu
-
-5000 Franken bestraft.
-Art. 84
-
-Zuständigkeit und Verwaltungsstrafrecht
-
-1 Die Verfolgung und Beurteilung strafbarer Handlungen sind Sache der Kantone.
-2 Die Artikel 6, 7 (Widerhandlung in Geschäftsbetrieben) und 15 (Urkundenfäl-
-
-schung, Erschleichen einer falschen Beurkundung) des Bundesgesetzes vom
-22. März 197415 über das Verwaltungsstrafrecht gelten auch für die kantonalen
-Behörden.
-
-12. Kapitel: Schlussbestimmungen
-Art. 85
-
-Aufhebung bisherigen Rechts
+###### Art. 85 Aufhebung bisherigen Rechts
 
 Folgende Bundesgesetze werden aufgehoben:
-1.
 
-Bundesgesetz vom 18. Dezember 197016 über die Bekämpfung übertragbarer Krankheiten des Menschen;
+- 1. Bundesgesetz vom 18. Dezember 1970[^20] über die Bekämpfung übertragbarer Krankheiten des Menschen;
+- 2. Bundesgesetz vom 13. Juni 1928[^21] betreffend Massnahmen gegen die Tuberkulose.
 
-2.
-
-Bundesgesetz vom 13. Juni 192817 betreffend Massnahmen gegen die Tuberkulose.
-
-Art. 86
-
-Änderung bisherigen Rechts
+###### Art. 86 Änderung bisherigen Rechts
 
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
-…18
 
-15
-16
+...[^22]
 
-17
-18
+###### Art. 87 Übergangsbestimmungen
 
-26
+<sup>1</sup> Bewilligungen nach den Artikeln 5 Absatz 1<sup>bis</sup>, 29*a* Absatz 1 und 29*c* Absatz 2 des Epidemiengesetzes vom 18. Dezember 1970[^23] bleiben bis zum Ablauf der Bewilligungsdauer, höchstens aber bis fünf Jahre nach Inkrafttreten dieses Gesetzes gültig.
 
-SR 313.0
-[AS 1974 1071, 1985 1992 Ziff. I 2, 1991 362 Ziff. II 405, 1997 1155 Anhang Ziff. 5,
-2000 1891 Ziff. III 2, 2001 2790 Anhang Ziff. 6, 2003 4803 Anhang Ziff. 7, 2004 4763
-Anhang Ziff. II 3, 2005 2293, 2006 2197 Anhang Ziff. 95 4137, 2008 3437 Ziff. II 34,
-2012 7281]
-[BS 4 363; AS 1964 965 Ziff. IV Bst. a, 1974 1071 Art. 37, 1985 1992 Ziff. I 3,
-1991 362 Ziff. II 406, 2006 2197 Anhang Ziff. 96]
-Die Änderungen können unter AS 2015 1435 konsultiert werden.
+<sup>2</sup> Anerkennungen nach Artikel 5 Absatz 1 des Epidemiengesetzes vom 18. Dezember 1970 bleiben bis zum Ablauf der Gültigkeitsdauer, höchstens aber bis fünf Jahre nach Inkrafttreten dieses Gesetzes gültig.
 
-818.101
+<sup>3</sup> Laboratorien, die bis zum Inkrafttreten dieses Gesetzes weder bewilligungspflichtig waren noch über eine gültige Anerkennung verfügten, die aber nach Inkrafttreten dieses Gesetzes eine Bewilligung benötigen, haben das Bewilligungsgesuch innerhalb eines Jahres nach Inkrafttreten dieses Gesetzes einzureichen. Bis zum Bewilligungsentscheid der zuständigen Bundesbehörde dürfen sie weiter Untersuchungen durchführen.
 
-Epidemiengesetz
+###### Art. 88 Referendum und Inkrafttreten
 
-Art. 87
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-Übergangsbestimmungen
+<sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-1 Bewilligungen nach den Artikeln 5 Absatz 1bis, 29a Absatz 1 und 29c Absatz 2 des
+Inkrafttreten: 1. Januar 2016[^24]
 
-Epidemiengesetzes vom 18. Dezember 197019 bleiben bis zum Ablauf der Bewilligungsdauer, höchstens aber bis fünf Jahre nach Inkrafttreten dieses Gesetzes gültig.
-2 Anerkennungen nach Artikel 5 Absatz 1 des Epidemiengesetzes vom 18. Dezem-
-
-ber 1970 bleiben bis zum Ablauf der Gültigkeitsdauer, höchstens aber bis fünf Jahre
-nach Inkrafttreten dieses Gesetzes gültig.
-3 Laboratorien, die bis zum Inkrafttreten dieses Gesetzes weder bewilligungspflich-
-
-tig waren noch über eine gültige Anerkennung verfügten, die aber nach Inkrafttreten
-dieses Gesetzes eine Bewilligung benötigen, haben das Bewilligungsgesuch innerhalb eines Jahres nach Inkrafttreten dieses Gesetzes einzureichen. Bis zum Bewilligungsentscheid der zuständigen Bundesbehörde dürfen sie weiter Untersuchungen
-durchführen.
-Art. 88
-
-Referendum und Inkrafttreten
-
-1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Der Bundesrat bestimmt das Inkrafttreten.
-
-Inkrafttreten: 1. Januar 201620
-
-19
-20
-
-AS 1997 1155, 2001 2790
-BRB vom 29. April 2015
-
-27
-
-818.101
-
-28
-
-Krankheitsbekämpfung
+[^1]: SR 101
+[^2]: BBl 2011 311
+[^3]: SR 832.10
+[^4]: SR 0.818.103
+[^5]: Fassung gemäss Anhang Ziff. 34 des BG vom 20. Juni 2014 über die Weiterbildung, in Kraft seit 1. Jan. 2017 (AS 2016 689; BBl 2013 3729).
+[^6]: SR 0.818.103
+[^7]: SR 531
+[^8]: SR 235.1
+[^9]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft vom 25. Juni 2020 bis zum 30. Juni 2022 (AS 2020 2191 2727; BBl 2020 4461).
+[^10]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft vom 25. Juni 2020 bis zum 30. Juni 2022 (AS 2020 2191 2727; BBl 2020 4461).
+[^11]: SR 220
+[^12]: SR 832.10
+[^13]: SR 832.20
+[^14]: SR 833.1
+[^15]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft vom 25. Juni 2020 bis zum 30. Juni 2022 (AS 2020 2191 2727; BBl 2020 4461).
+[^16]: SR 0.818.103
+[^17]: SR 311.0
+[^18]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft vom 25. Juni 2020 bis zum 30. Juni 2022 (AS 2020 2191 2727; BBl 2020 4461).
+[^19]: SR 313.0
+[^20]: [AS 1974 1071, 1985 1992 Ziff. I 2, 1991 362 Ziff. II 405, 1997 1155 Anhang Ziff. 5, 2000 1891 Ziff. III 2, 2001 2790 Anhang Ziff. 6, 2003 4803 Anhang Ziff. 7, 2004 4763 Anhang Ziff. II 3, 2005 2293, 2006 2197 Anhang Ziff. 95 4137, 2008 3437 Ziff. II 34, 2012 7281]
+[^21]: [BS 4 363; AS 1964 965 Ziff. IV Bst. a, 1974 1071 Art. 37, 1985 1992 Ziff. I 3, 1991 362 Ziff. II 406, 2006 2197 Anhang Ziff. 96]
+[^22]: Die Änderungen können unter AS 2015 1435 konsultiert werden.
+[^23]: AS 1997 1155, 2001 2790
+[^24]: BRB vom 29. April 2015
