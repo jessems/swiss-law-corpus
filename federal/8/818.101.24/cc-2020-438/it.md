@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordinanza 3 del 19 giugno 2020 sui provvedimenti per combattere il coronavirus (COVID-19) (Ordinanza 3 COVID-19)"
 lang: "it"
-version: "2020-06-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20200622/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20200622-it-pdf-a.pdf"
+version: "2020-06-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20200625/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20200625-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui provvedimenti per combattere il coronavirus
 818.101.24
 
 (Ordinanza 3 COVID-19)
-del 19 giugno 2020 (Stato 22 giugno 2020)
+del 19 giugno 2020 (Stato 25 giugno 2020)
 
 Il Consiglio federale svizzero,
 visto l’articolo 185 capoverso 3 della Costituzione federale1,
@@ -54,6 +54,10 @@ a.
 provvedimenti che limitino l’entrata in Svizzera di persone provenienti da
 Paesi o regioni a rischio, nonché l’importazione e l’esportazione di merci;
 
+b.
+
+provvedimenti per garantire l’approvvigionamento di materiale medico importante.
+
 RU 2020 2195
 1
 RS 101
@@ -61,11 +65,8 @@ RS 101
 1
 
 818.101.24
-b.
 
 Lotta contro le malattie
-
-provvedimenti per garantire l’approvvigionamento di materiale medico importante.
 
 2 Per Paesi o regioni a rischio si intendono segnatamente Paesi o regioni le cui
 
@@ -128,6 +129,8 @@ scambio (Convenzione AELS) devono inoltre adempire le condizioni d’entrata di
 cui all’articolo 5 della legge federale del 16 dicembre 20054 sugli stranieri e la loro
 integrazione (LStrI).
 
+3 Le autorità competenti effettuano controlli in funzione dei rischi.
+
 2
 3
 4
@@ -142,7 +145,6 @@ Ordinanza 3 COVID-19
 
 818.101.24
 
-3 Le autorità competenti effettuano controlli in funzione dei rischi.
 4 Le persone interessate devono comprovare di soddisfare una delle condizioni
 summenzionate. La Segreteria di Stato della migrazione (SEM) emana le istruzioni
 necessarie.
@@ -157,7 +159,7 @@ divieto d’entrata.
 7 Può inoltre essere rifiutata l’entrata di stranieri attraverso le frontiere esterne dello
 
 spazio Schengen negli aeroporti se non è soddisfatta nessuna delle condizioni di cui
-al capoverso 1. Il DFGP, sentiti il DFI e il DFAE, determina per quali Paesi o regioni a rischio il provvedimento è necessario. In questo caso i capoversi 5 e 7 si applicano per analogia.
+al capoverso 1. Il DFGP, sentiti il DFI e il DFAE, determina per quali Paesi o regioni a rischio il provvedimento è necessario. In questo caso i capoversi 4 e 6 si applicano per analogia.
 Art. 5
 
 Ammissione all’esercizio di un’attività lucrativa per stranieri
@@ -194,13 +196,16 @@ Art. 6
 Ricongiungimento familiare
 
 Non è subordinata a considerazioni di protezione della salute pubblica l’ammissione:
-
+a.
 5
 6
 7
+8
 
+ai fini del ricongiungimento familiare secondo gli articoli 42–45 e 85 capoverso 7 LStrI8;
 RS 0.142.112.681
 RS 0.632.31
+RS 142.20
 RS 142.20
 
 3
@@ -208,10 +213,6 @@ RS 142.20
 818.101.24
 
 Lotta contro le malattie
-
-a.
-
-ai fini del ricongiungimento familiare secondo gli articoli 42–45 e 85 capoverso 7 LStrI8;
 
 b.
 
@@ -266,13 +267,11 @@ salve le domande di persone che sono ammesse secondo gli articoli 5 capoverso 1
 lettere b–d oppure 6 o che adempiono le condizioni di cui all’articolo 4 capoverso 1
 lettera f o g.
 
-8
 9
 10
 
 4
 
-RS 142.20
 RS 142.20
 RS 818.101
 
@@ -650,19 +649,123 @@ limitare o sospendere gli esami e i trattamenti medici non urgenti.
 
 stazionario sia garantito l’approvvigionamento di medicamenti per i pazienti affetti
 da COVID-19 e per altri esami e trattamenti urgenti dal punto di vista medico.
-Art. 26
+Art. 2615
 
 Assunzione delle spese per le analisi di biologia molecolare e
 sierologiche
 
-1 Se le spese per le analisi di biologia molecolare e sierologiche per il Sars-CoV-2 su
+1 La Confederazione assume le spese per le analisi di biologia molecolare e sierolo-
 
-persone sintomatiche, che soddisfano i criteri clinici secondo i criteri di sospetto, di
-prelievo di campioni e di dichiarazione dell’UFSP del 22 giugno 202015, non sono
-rimborsate secondo la legge federale del 18 marzo 199416 sull’assicurazione malattie e la legge federale del 20 marzo 198117 sull’assicurazione contro gli infortuni, le
-analisi valgono come visite mediche ordinate secondo l’articolo 31 capoverso 1 e 36
-LEp18.
-2 In questi casi i costi sono assunti dal Cantone in cui la persona interessata è domiciliata, secondo l’articolo 71 lettera a LEp.
+giche per il SARS-CoV-2 effettuate in regime ambulatoriale su persone che soddisfano i criteri di sospetto, di prelievo di campioni e di dichiarazione dell’UFSP del
+24 giugno 202016.
+2 Per le analisi di biologia molecolare assume al massimo 169 franchi. Questo importo è ripartito come segue:
+
+a.
+
+per il prelievo del campione compresi il colloquio medico-paziente, lo striscio nasofaringeo, il materiale di protezione e l’invio del risultato del test alla persona testata, al massimo 50 franchi;
+
+b.
+
+per l’analisi chimica di laboratorio al massimo 119 franchi ossia 95 franchi
+per l’analisi e 24 franchi per il disbrigo dell’incarico, i costi generali e il materiale necessario per il prelievo del campione.
+
+3 Per le analisi sierologiche assume al massimo 113 franchi. Questo importo è ripar-
+
+tito come segue:
+a.
+
+15
+16
+
+10
+
+per il prelievo del campione compresi il colloquio medico-paziente, il prelievo di sangue, il materiale di protezione e l’invio del risultato del test alla
+persona testata, al massimo 50 franchi;
+
+Nuovo testo giusta il n. I dell’O del 24 giu. 2020, in vigore dal 25 giu. 2020
+(RU 2020 2549).
+Consultabile su www.ufsp.admin.ch > Malattie > Combattere le malattie infettive >
+Sistemi di dichiarazione per malattie infettive > Malattie infettive a dichiarazione obbligatoria > Formulari per la dichiarazione.
+
+Ordinanza 3 COVID-19
+
+b.
+
+818.101.24
+
+per l’analisi chimica di laboratorio al massimo 63 franchi ossia 39 franchi
+per l’analisi e 24 franchi per il disbrigo dell’incarico, i costi generali e il materiale necessario per il prelievo del campione.
+
+4 Assume le spese soltanto se le prestazioni di cui ai capoversi 1–3 sono fornite dai
+
+seguenti fornitori di prestazioni:
+a.
+
+fornitori di prestazioni che soddisfano le condizioni d’autorizzazione secondo la legge federale del 18 marzo 199417 sull’assicurazione malattie
+(LAMal); o
+
+b.
+
+centri di test gestiti dal Cantone o su suo incarico.
+
+5 Le casse malati secondo l’articolo 2 della legge del 26 settembre 201418 sulla
+
+vigilanza sull’assicurazione malattie (LVAMal) e l’assicurazione militare sono
+debitrici nei confronti dei fornitori di prestazioni secondo il capoverso 4 della rimunerazione della prestazione secondo il sistema del terzo pagante ai sensi
+dell’articolo 42 capoverso 2 LAMal.
+6 Per le prestazioni di cui i capoversi 1–3 non è dovuta nessuna partecipazione ai
+
+costi secondo l’articolo 64 LAMal.
+7 I fornitori di prestazioni secondo il capoverso 4 non possono fatturare ulteriori
+
+spese alle persone sottoposte al test nel quadro delle prestazioni di cui i capoversi 1–
+3. Devono inoltre far usufruire il debitore della rimunerazione degli sconti diretti o
+indiretti ai sensi dell’articolo 56 capoversi 3–4 LAMal.
+Art. 26a19
+
+Procedura per la assunzione delle spese per le analisi
+
+1 I fornitori di prestazioni secondo l’articolo 26 capoverso 4 inviano all’assicuratore
+
+la fattura per le prestazioni di cui all’articolo 26 capoversi 1–3. La fattura può comprendere soltanto queste prestazioni. L’invio avviene di preferenza per via elettronica.
+2 I fornitori di prestazioni secondo l’articolo 26 capoverso 4 non possono fatturare le
+
+prestazioni di cui all’articolo 26 capoversi 1–3 applicando la posizione 3186.00
+dell’allegato 3 dell’ordinanza del 29 settembre 199520 sulle prestazioni.
+3 È responsabile l’assicuratore di cui all’articolo 26 capoverso 5 presso il quale la
+
+persona che si è sottoposta al test è assicurata. Per le persone che non sono assicurate in Svizzera è responsabile l’istituzione comune di cui all’articolo 18 LAMal21.
+4 Gli assicuratori controllano le fatture e verificano se le prestazioni di cui all’arti-
+
+colo 26 capoversi 2–4 sono state conteggiate correttamente. Nell’elaborazione dei
+dati osservano gli articoli 84–84b LAMal.
+5 Comunicano all’UFSP il numero di analisi che hanno rimunerato ai fornitori di
+prestazioni secondo l’articolo 26 capoverso 4 e l’importo rimunerato all’inizio di
+
+17
+18
+19
+20
+21
+
+RS 832.10
+RS 832.12
+Introdotto dal n. I dell’O del 24 giu. 2020, in vigore dal 25 giu. 2020 (RU 2020 2549).
+RS 832.112.31
+RS 832.10
+
+11
+
+818.101.24
+
+Lotta contro le malattie
+
+gennaio, aprile, luglio e ottobre, la prima volta all’inizio di ottobre del 2020. Gli
+uffici di revisione degli assicuratori e dell’istituzione comune effettuano controlli
+ogni anno e fanno rapporto all’UFSP.
+6 La Confederazione rimborsa agli assicuratori le prestazioni da loro rimunerate a
+
+cadenza trimestrale.
 
 Capitolo 4: Assemblee di società
 Art. 27
@@ -672,27 +775,9 @@ numero previsto di partecipanti e senza osservare il termine di convocazione, ch
 partecipanti esercitino i loro diritti soltanto:
 a.
 
-15
-
-16
-17
-18
-
-10
-
 per scritto o in forma elettronica; o
 
-Consultabile su www.ufsp.admin.ch > Malattie > Combattere le malattie infettive >
-Sistemi di dichiarazione per malattie infettive > Malattie infettive a dichiarazione obbligatoria > Formulari per la dichiarazione.
-RS 832.10
-RS 832.20
-RS 818.101
-
-Ordinanza 3 COVID-19
-
 b.
-
-818.101.24
 
 mediante un rappresentante indipendente designato dall’organizzatore.
 
@@ -706,7 +791,7 @@ Art. 28
 
 Abrogazione di un altro atto normativo
 
-L’ordinanza 2 COVID-19 del 13 marzo 202019 è abrogata.
+L’ordinanza 2 COVID-19 del 13 marzo 202022 è abrogata.
 Art. 29
 
 Entrata in vigore e durata di validità
@@ -715,32 +800,21 @@ Entrata in vigore e durata di validità
 2 Fatto salvo il capoverso 3, si applica fino al 13 settembre 2020.
 3 L’articolo 27 si applica fino al 31 agosto 2020.
 
-19
+22
+
+12
 
 [RU 2020 773 783 841 863 867 1059 1065 1101 1131 1137 1155 1199 1245 1249 1333
 1401 1501 1505 1585 1751 1815 1823 1835 2097 2099 2213]
 
-11
+Ordinanza 3 COVID-19
 
 818.101.24
-
-Lotta contro le malattie
-
 Allegato 1
 (art. 3 cpv. 2, art. 10)
 
 Elenco dei Paesi e delle regioni a rischio
 Tutti gli Stati al di fuori dello spazio Schengen (traffico aereo)
-
-12
-
-Ordinanza 3 COVID-19
-
-818.101.24
-Allegato 2
-(art. 8 cpv. 2)
-
-Provvedimenti sanitari di confine
 
 13
 
@@ -748,16 +822,26 @@ Provvedimenti sanitari di confine
 
 Lotta contro le malattie
 
+Allegato 2
+(art. 8 cpv. 2)
+
+Provvedimenti sanitari di confine
+
+14
+
+Ordinanza 3 COVID-19
+
+818.101.24
 Allegato 3
 (art. 9 cpv. 3)
 
 Restrizioni del traffico transfrontaliero delle persone
 
-14
+15
 
 818.101.24
 
-Ordinanza 3 COVID-19
+Lotta contro le malattie
 
 Allegato 4
 (art. 11 cpv. 1, 19 cpv. 1, 21 cpv. 2, 24 cpv. 1 e 3)
@@ -794,11 +878,11 @@ elencati
 26. Meropenem
 27. Imipenem/Cilastatina
 28. Cefuroxima
-15
+16
+
+Ordinanza 3 COVID-19
 
 818.101.24
-
-Lotta contro le malattie
 
 29. Ceftriaxone
 30. Amikacina
@@ -829,11 +913,12 @@ Lotta contro le malattie
 9. Articoli d’igiene per la medicina intensiva (p. es. traverse assorbenti, pannolini
 per incontinenza, collettori rettali, articoli per l’igiene del cavo orofaringeo)
 
-16
-
-Ordinanza 3 COVID-19
+17
 
 818.101.24
+
+Lotta contro le malattie
+
 Allegato 5
 (art. 21 cpv. 1 e 3, 22 cpv. 1)
 
@@ -843,10 +928,4 @@ Elenco dei principi attivi per il trattamento della COVID-19
 3. Remdesivir
 4. Tocilizumab somm. intravenosa in mg
 
-17
-
-818.101.24
-
 18
-
-Lotta contro le malattie
