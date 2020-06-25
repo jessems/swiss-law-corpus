@@ -4,15 +4,15 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/394"
 title: "Ordinanza dell' 8 giugno 2012 che istituisce provvedimenti nei confronti della Siria"
 lang: "it"
-version: "2020-02-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20200227/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20200227-it-pdf-a.pdf"
+version: "2020-06-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20200626/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20200626-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.172.7
 Ordinanza
 che istituisce provvedimenti nei confronti della Siria
-dell’8 giugno 2012 (Stato 27 febbraio 2020)
+dell’8 giugno 2012 (Stato 26 giugno 2020)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -1955,10 +1955,10 @@ interessate dalle sanzioni finanziarie
 
 L’all. non è pubblicato nella RU (RU 2013 255 583 1369 3675, 2014 1891 2477 2941
 4699, 2015 807 987 1681 2081 2227, 2016 267 1779 3433 3811 4147 4493, 2017 2169
-3399 3743 3885 5139, 2018 995 1207 2325 2747, 2019 2201 2561 3087 e 2020 571). È
-possibile ordinare il contenuto dell’allegato presso il settore Sanzioni della SECO,
+3399 3743 3885 5139, 2018 995 1207 2325 2747, 2019 2201 2561 3087, 2020 571 e
+2573). È possibile ordinare il contenuto dell’all. presso il settore Sanzioni della SECO,
 Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet:
-www.seco.admin.ch > Economia esterna e cooperazione economica > Relazioni
+www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni
 economiche > Controlli all’esportazione e sanzioni > Sanzioni/Embarghi > Sanzioni della
 Svizzera.
 
