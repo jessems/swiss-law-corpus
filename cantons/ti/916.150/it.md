@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "916.150"
 title: "Regolamento sulla viticoltura"
 lang: "it"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/107950/it"
+version: "2020-06-26"
+source: "https://www.lexfind.ch/tolv/188822/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20391"
 format: "pdf"
 ---
@@ -18,13 +18,10 @@ IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 –
 –
-–
 
-vista la legge sull’agricoltura del 3 dicembre 2002,
-richiamata l’Ordinanza concernente la viticoltura e l’importazione di vino (Ordinanza sul vino) del
-14 novembre 2007,
-ritenuto che le denominazioni concernenti le persone utilizzate nel presente regolamento si
-intendono al maschile e al femminile;
+vista la legge sull’agricoltura del 3 dicembre 2002;
+richiamata l’ordinanza concernente la viticoltura e l’importazione di vino del 14 novembre 2007
+(ordinanza sul vino),1
 decreta:
 TITOLO I
 Competenza e definizioni
@@ -70,6 +67,9 @@ Nuovo impianto
 Art. 4
 Per nuovo impianto, oltre a quanto previsto dall’Ordinanza sul vino, si intende:
 a) l’ampliamento di superfici vitate esistenti;
+1
+
+Ingresso modificato dal R 24.6.2020; in vigore dal 26.6.2020 - BU 2020, 213.
 1
 
 916.150
@@ -315,9 +315,9 @@ di vino di cui all’art. 36 dell’Ordinanza sul vino, dal momento in cui viene
 questi vini DOC e fintanto che ve ne sono in giacenza.
 3Per vinificazione di cui ai cpv. 1 e 2 si intendono i processi che vanno dalla pigiatura alle
 fermentazioni, siano esse la sola fermentazione alcolica che la fermentazione alcolica completata con
-quella malolattica.1
+quella malolattica.2
 Vitigni
-Art. 232 Sono vini DOC solo quelli prodotti con uve dei seguenti vitigni:
+Art. 233 Sono vini DOC solo quelli prodotti con uve dei seguenti vitigni:
 a) per le uve rosse: la Bondola, il Cabernet Franc, il Cabernet Sauvignon, il Carminoir, il Diolinoir, il
 Divico, la Galotta, il Gamaret, il Garanoir, il Marselan, il Merlot, il Petit Verdot, il Pinot Nero e la
 Syrah;
@@ -325,8 +325,8 @@ b) per le uve bianche: lo Chardonnay, lo Chasselas, il Doral, lo Johanniter, il 
 Thurgau, il Pinot Bianco, il Pinot Grigio, il Sauvignon Bianco, il Sauvignon Grigio, il Semillon e il
 Viognier.
 Metodi di coltivazione
-1
 2
+3
 
 Cpv. introdotto dal R 11.7.2017; in vigore dal 14.7.2017 - BU 2017, 213.
 Art. modificato dal R 11.7.2017; in vigore dal 14.7.2017 - BU 2017, 213.
@@ -365,11 +365,12 @@ sulle bevande alcoliche del 29 novembre 2013 e dal Codice delle buone pratiche e
 2L’aumento del tenore alcolico è ammesso fino a un arricchimento massimo di 2,5% vol., purché non
 venga superato il tenore alcolico totale di 15% vol.
 3Il taglio mediante vini di uguale colore e della medesima categoria è ammesso nei limiti previsti
-dall’Ordinanza del DFI sulle bevande alcoliche. L’aumento di volume, entro il limite massimo dell’8%,
-ottenuto con arricchimento mediante l’aggiunta di mosto d’uva concentrato (rettificato o non rettificato)
-è computato nel limite di taglio.
+dall’ordinanza del DFI sulle bevande alcoliche del 29 novembre 2013. Il taglio con vini provenienti
+da fuori cantone non è ammesso. L’aumento di volume, entro il limite massimo dell’8%, ottenuto
+con arricchimento mediante l’aggiunta di mosto d’uva concentrato (rettificato o non rettificato) è
+computato nel limite di taglio.4
 4L’uso dei trucioli, delle doghe (staves) e dei bastoncini (sticks) di rovere destinati
-all’aromatizzazione dei vini non è ammessa.3
+all’aromatizzazione dei vini non è ammessa.5
 5I vini DOC, oltre ai vitigni citati all’art. 23, possono contenere fino ad un 10% di qualsiasi vitigno a
 condizione che:
 a) il vitigno figuri nella «Lista internazionale delle varietà di vite» pubblicata dall’Organizzazione
@@ -383,9 +384,9 @@ e) il loro uso a tale scopo sia stato notificato nelle dichiarazioni della vende
 f) non figurino nell’allegato n. 1 al presente regolamento.
 6I vitigni complementari di cui al cpv. 5 non possono essere indicati sulle etichette.
 7I vini spumanti possono essere vini DOC anche qualora la fase di spumantizzazione sia eseguita al
-di fuori delle zone di produzione di cui all’art. 22, purché essa avvenga all’interno dei confini nazionali.4
+di fuori delle zone di produzione di cui all’art. 22, purché essa avvenga all’interno dei confini nazionali.6
 8L’edulcorazione dei vini DOC è autorizzata fino ad un massimo di 8 g/l. di zucchero, unicamente
-con mosto d’uva concentrato e mosto d’uva concentrato e rettificato.5
+con mosto d’uva concentrato e mosto d’uva concentrato e rettificato.7
 Analisi e esame organolettico
 1L’esame organolettico dei vini è effettuato dall’IVVT.
 Art. 28
@@ -394,25 +395,26 @@ l’esame organolettico.
 3L’IVVT procede per sondaggio all’esame organolettico e ordina, se del caso, le analisi dei vini DOC.
 Di regola i vini di ogni azienda o ragione sociale sono sottoposti a degustazione a intervalli da due a
 tre anni.
-4Sulla base dell’esame organolettico e delle analisi l’IVVT revoca il diritto all’uso della DOC per i vini
-non conformi ai criteri richiesti. Per i vini prodotti in Mesolcina, trasmette la proposta di revoca alle
-competenti autorità del Cantone dei Grigioni affinché queste emanino la relativa decisione.
 
+Cpv. modificato dal R 24.6.2020; in vigore dal 26.6.2020 - BU 2020, 213.
 Cpv. modificato dal R 13.11.2019; in vigore dal 1.1.2020 - BU 2019, 382.
-Cpv. introdotto dal R 11.7.2017; in vigore dal 14.7.2017 - BU 2017, 213.
-5 Cpv. introdotto dal R 13.11.2019; in vigore dal 1.1.2020 - BU 2019, 382.
-3
+6 Cpv. introdotto dal R 11.7.2017; in vigore dal 14.7.2017 - BU 2017, 213.
+7 Cpv. introdotto dal R 13.11.2019; in vigore dal 1.1.2020 - BU 2019, 382.
 4
+5
 
 6
 
 916.150
+4Sulla base dell’esame organolettico e delle analisi l’IVVT revoca il diritto all’uso della DOC per i vini
+
+non conformi ai criteri richiesti. Per i vini prodotti in Mesolcina, trasmette la proposta di revoca alle
+competenti autorità del Cantone dei Grigioni affinché queste emanino la relativa decisione.
 5I lotti di vino che non superano le prove di degustazione saranno segnalati al Dipartimento e al
 Laboratorio cantonale, rispettivamente alle competenti autorità del Cantone dei Grigioni per i vini
 prodotti in Mesolcina.
 6La mancata messa a disposizione dei campioni di vino DOC entro i termini imposti, può comportare
 la revoca immediata del diritto all’uso della DOC per i vini in causa.
-
 Indicazione geografica di località
 1Le denominazioni di cui all’art. 20 possono essere completate con indicazioni geografiche
 Art. 29
@@ -450,8 +452,7 @@ iscritte le indicazioni di cui all’art. 29 cpv. 1 lett. b) e c).
 4Chi ha interessi legittimi da difendere può opporsi contro tale istituzione, inoltrando le proprie
 osservazioni motivate all’IVVT, entro il termine di 30 giorni dalla pubblicazione.
 5L’IVVT comunica alla Sezione ogni modifica del registro non appena cresciuta in giudicato.
-Iscrizione nel Registro delle indicazioni
-geografiche di località
+Iscrizione nel Registro delle indicazioni geografiche di località
 1I perimetri di cui all’art. 29 cpv. 1 lett. b) e c) possono essere iscritti nel Registro solo se
 Art. 31
 la superficie vitata totale relativa alle indicazioni è superiore a 0,5 ha.
@@ -466,12 +467,14 @@ termine geografico possono includere anche particelle non contigue, purché sian
 geografica menzionata.
 6Quanto previsto al cpv. 5 non è ammesso per il termine «Castello», il cui perimetro deve essere
 chiuso.
-7I perimetri delle indicazioni di località indicati all’art. 29 cpv. 1 lett. b) senza riferimento a un termine
-geografico devono avere caratteristiche uniformi e costituire un’unità omogenea.
-8Al richiedente l’IVVT fattura una tassa fissa di fr. 250.– più i relativi costi di pubblicazione.
+
 7
 
 916.150
+7I perimetri delle indicazioni di località indicati all’art. 29 cpv. 1 lett. b) senza riferimento a un termine
+
+geografico devono avere caratteristiche uniformi e costituire un’unità omogenea.
+8Al richiedente l’IVVT fattura una tassa fissa di fr. 250.– più i relativi costi di pubblicazione.
 
 Specificazione «Castello»
 Art. 32
@@ -530,11 +533,11 @@ vini e alla Sezione dell’agricoltura, per i provvedimenti di loro competenza.
 ai locali di vinificazione e stoccaggio, nonché fornire tutta la documentazione riguardante questi vini
 agli organi di controllo dell’IVVT.
 Capitolo terzo
-Vini ad Indicazione Geografica Tipica - IGT
-Denominazione tradizionale «Nostrano»
 8
 
 916.150
+Vini ad Indicazione Geografica Tipica - IGT
+Denominazione tradizionale «Nostrano»
 Art. 38
 Per la produzione di vino con indicazione geografica tipica e denominazione tradizionale
 propria «Nostrano», possono essere usate tutte le varietà a condizione che siano state registrate nel
@@ -589,16 +592,15 @@ Viticoltori, vinificatori e commercianti di uva e di prodotti vitivinicoli sono 
 autorità e agli organi competenti all’applicazione del regolamento tutte le informazioni necessarie, a
 presentare i documenti giustificativi e a permettere l’accesso agli edifici e alle superfici e l’esame dei
 libri contabili e della corrispondenza come pure il prelievo di campioni.
+9
+
+916.150
 Direttive e istruzioni
 1Le autorità e gli organi competenti all’applicazione del presente regolamento emanano
 Art. 46
 regolamenti, direttive o istruzioni e conducono rilevamenti relativi ai compiti di loro competenza.
-9
-
-916.150
 2I regolamenti, le direttive e le istruzioni emanate da enti e associazioni dei produttori o di categoria
 entrano in vigore con l’approvazione del Dipartimento.
-
 Capitolo secondo
 Tasse
 In generale
@@ -647,8 +649,7 @@ sull’agricoltura del 23 dicembre 2003.
 Entrata in vigore
 Art. 51
 Questo regolamento, unitamente al suo allegato, è pubblicato nel Bollettino ufficiale delle
-leggi e degli atti esecutivi ed entra in vigore immediatamente.6
-
+leggi e degli atti esecutivi ed entra in vigore immediatamente.8
 Pubblicato nel BU 2015, 410.
 Allegato 1
 I seguenti vitigni non possono essere usati per il taglio di cui all’art. 27 cpv. 5:
@@ -659,15 +660,14 @@ BIANCHE EUROPEE NON DEFINITE IIA
 BIANCHE EUROPEE NON DEFINITE IIB
 2B
 BIANCHE IBRIDI / PD (AMERICANE)
-2B
-LILLA
-6
+8
 
 10
 
 Entrata in vigore: 10 luglio 2015 - BU 2015, 410.
 
 916.150
+2B
 2B
 2B
 2R
@@ -689,6 +689,7 @@ Entrata in vigore: 10 luglio 2015 - BU 2015, 410.
 3B
 3R
 
+LILLA
 MOSCATO BRISTALER
 NOAH
 ALPHONSE LAVALLE
