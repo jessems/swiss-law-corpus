@@ -3,14 +3,13 @@ jurisdiction: "TI"
 number: "813.620"
 title: "Regolamento concernente l’esercizio della professione di psicologo attivo in ambito sanitario e di psicoterapeuta"
 lang: "it"
-version: "2018-09-01"
-source: "https://www.lexfind.ch/tolv/105811/it"
+version: "2020-06-26"
+source: "https://www.lexfind.ch/tolv/188821/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20175"
 format: "pdf"
 ---
 
 813.620
-
 Regolamento
 concernente l’esercizio della professione di psicologo attivo in ambito
 sanitario e di psicoterapeuta
@@ -33,12 +32,12 @@ Campo d’applicazione
 Art. 1
 riabilitative non mediche nel settore delle psicopatologie.
 2L’attività in questione è soggetta ad autorizzazione e riservata allo psicologo in ambito sanitario e
-allo psicoterapeuta, sia che essa venga svolta sotto la propria responsabilità professionale, sia
-che le prestazioni vengano offerte quale terapista dipendente e sotto la supervisione di un altro
+allo psicoterapeuta, sia che essa venga svolta sotto la propria responsabilità professionale, sia che
+le prestazioni vengano offerte quale terapista dipendente e sotto la supervisione di un altro
 operatore sanitario.
-3Restano riservate le attività dei terapisti complementari autorizzati nella misura in cui non
-utilizzano metodi scientificamente riconosciuti riservati allo psicologo e allo psicoterapeuta e non
-invadono il settore di competenza degli stessi.
+3Restano riservate le attività dei terapisti complementari autorizzati nella misura in cui non utilizzano
+metodi scientificamente riconosciuti riservati allo psicologo e allo psicoterapeuta e non invadono il
+settore di competenza degli stessi.
 Capitolo secondo
 Psicologo attivo in ambito sanitario
 Campo d’attività
@@ -54,11 +53,11 @@ Art. 3
 Per ottenere l’autorizzazione quale psicologo attivo in ambito sanitario, l’istante deve
 soddisfare i seguenti requisiti:
 a) disporre di un diploma ai sensi degli articoli 2 e 3 LPPsi;
-b) disporre di un titolo di perfezionamento federale oppure aver svolto nella funzione di
-psicologo assistente almeno un anno di pratica clinica ai sensi dell’art. 4 dopo il
-conseguimento del diploma e sotto la supervisione di uno psicologo autorizzato in
-un’istituzione che opera in ambito sanitario ed è riconosciuta dal Dipartimento della sanità e
-della socialità (in seguito Dipartimento);
+b) disporre di un titolo di perfezionamento federale oppure aver svolto nella funzione di psicologo
+assistente almeno un anno di pratica clinica ai sensi dell’art. 4 dopo il conseguimento del
+diploma e sotto la supervisione di uno psicologo autorizzato in un’istituzione che opera in
+ambito sanitario ed è riconosciuta dal Dipartimento della sanità e della socialità (in seguito
+Dipartimento);
 c) godere di buona reputazione;
 d) possedere i requisiti psichici e fisici necessari all’esercizio della professione.
 b) pratica clinica
@@ -69,12 +68,14 @@ a) Durata e grado d’impiego:
 settimanali);
 – il praticante deve essere impiegato con un grado d’attività di almeno il 50%;
 – deve trattarsi di almeno un periodo continuativo di 6 mesi nella medesima struttura
+– per assenze dovute a vacanze, malattia, servizio militare o congedi vengono bonificati al
+massimo 2/12 del tempo di pratica certificato;
 1
 
 813.620
-– per assenze dovute a vacanze, malattia, servizio militare o congedi vengono bonificati al
-massimo 2/12 del tempo di pratica certificato;
-b) Attività clinica (come da descrizione negli obiettivi):
+b)
+
+Attività clinica (come da descrizione negli obiettivi):
 – deve trattarsi di attività clinica indiretta (osservazione) e diretta in presenza del supervisore
 o di altro psicologo autorizzato presso la struttura;
 – l’attività deve comprendere almeno 500 ore di attività clinica autonoma con supervisione;
@@ -107,8 +108,7 @@ d) psicologo in formazione
 Art. 6
 Per l’ottenimento dell’autorizzazione quale psicologo in formazione in ambito sanitario è
 sufficiente l’adempimento dei requisiti di cui alle lettere a), c) e d) dell’articolo 3.
-Documentazione da presentare per
-l’ottenimento dell’autorizzazione
+Documentazione da presentare per l’ottenimento dell’autorizzazione
 a) psicologo in ambito sanitario
 Art. 7
 La domanda di autorizzazione per l’esercizio dell’attività di psicologo in ambito sanitario
@@ -132,6 +132,8 @@ Decisione
 Art. 9
 consultiva prevista all’art. 17.
 2L’autorizzazione deve essere affissa nello studio affinché gli utenti possano prenderne visione.
+Capitolo terzo
+Psicoterapeuta
 1
 
 2
@@ -140,24 +142,19 @@ Art. modificato dal R 21.10.2015; in vigore dal 23.10.2015 - BU 2015, 484.
 
 813.620
 
-Capitolo terzo
-Psicoterapeuta
 Campo d’attività
 Art. 10
 L’attività dello psicoterapeuta consiste nell’applicazione di un trattamento
 scientificamente riconosciuto a persone che necessitano di aiuto, relativamente ai loro problemi, ai
 loro conflitti e disturbi psichici, nell’ambito di una relazione metodicamente elaborata, alfine di
 risolvere o di diminuire questi problemi, conflitti e disturbi psichici.
-Requisiti per l’ottenimento
-dell’autorizzazione - principio
+Requisiti per l’ottenimento dell’autorizzazione - principio
 1L’autorizzazione quale psicoterapeuta attivo nel settore privato sotto la propria
 Art. 11
 responsabilità è retta dagli articoli 22 e seguenti LPPsi.
 2L’autorizzazione quale psicoterapeuta attivo nel settore pubblico sotto la propria responsabilità e
-quale psicoterapeuta dipendente è retta, per analogia e riservato l’art. 13, dagli articoli 22 - 26
-LPPsi.
-Documentazione da presentare per
-l’ottenimento dell’autorizzazione
+quale psicoterapeuta dipendente è retta, per analogia e riservato l’art. 13, dagli articoli 22 - 26 LPPsi.
+Documentazione da presentare per l’ottenimento dell’autorizzazione
 a) principio
 Art. 12
 La domanda di autorizzazione per l’esercizio dell’attività di psicoterapeuta deve essere
@@ -187,8 +184,8 @@ Università per Stranieri di Siena, CILS, livello tre
 Accademia Italiana di Lingua, DALI C1
 3I candidati di lingua madre o che possono attestare una frequenza scolastica nelle scuole
 dell’obbligo o in una scuola media superiore di più anni e di almeno 600 ore per l’italiano, oppure
-un’attività di tipo sanitario di almeno due anni in un Cantone o Stato di lingua italiana, sono
-esonerati dal presentare la documentazione di cui al cpv. 2.
+un’attività di tipo sanitario di almeno due anni in un Cantone o Stato di lingua italiana, sono esonerati
+dal presentare la documentazione di cui al cpv. 2.
 c) psicoterapeuta in formazione
 1Per ottenere l’autorizzazione quale psicoterapeuta in formazione, l’istante deve
 Art. 14
@@ -203,17 +200,17 @@ c) essere alle dipendenze di uno psicoterapeuta o di un medico psichiatra autori
 esperienza professionale di almeno cinque anni oppure di un’istituzione sociosanitaria sotto la
 diretta responsabilità di uno psicoterapeuta o un medico psichiatra autorizzati con esperienza
 professionale di almeno cinque anni;
+d) godere di buona reputazione;
+e) possedere i requisiti psichici e fisici necessari all’esercizio della professione.
+2Il datore di lavoro dello psicoterapeuta in formazione si assume la responsabilità professionale e
+contrattuale dei trattamenti nei confronti del paziente.
+Capitolo quarto
 2
 
 Lett. modificata dal R 21.10.2015; in vigore dal 23.10.2015 - BU 2015, 484.
 3
 
 813.620
-d) godere di buona reputazione;
-e) possedere i requisiti psichici e fisici necessari all’esercizio della professione.
-2Il datore di lavoro dello psicoterapeuta in formazione si assume la responsabilità professionale e
-contrattuale dei trattamenti nei confronti del paziente.
-Capitolo quarto
 Disposizioni comuni
 Obblighi professionali
 a) principio
@@ -232,47 +229,38 @@ alfine di:
 a) escludere componenti eziologiche di natura organica o ad evoluzione psico-organica;
 b) favorire interventi specifici nel caso di sintomatologie di tipo psicosomatico;
 c) intervenire con trattamenti di tipo farmacologico.
-2Le disposizioni del cpv. 1 di questo articolo non sono applicabili se il paziente è inviato
-direttamente allo psicoterapeuta da un medico con libero esercizio nel Cantone.
-3In caso di sospetto di complicazioni, lo psicoterapeuta e lo psicologo sono tenuti, in ogni
-momento, ad invitare il paziente a sottoporsi a una visita presso un medico con libero esercizio nel
-Cantone.
+2Le disposizioni del cpv. 1 di questo articolo non sono applicabili se il paziente è inviato direttamente
+allo psicoterapeuta da un medico con libero esercizio nel Cantone.
+3In caso di sospetto di complicazioni, lo psicoterapeuta e lo psicologo sono tenuti, in ogni momento,
+ad invitare il paziente a sottoporsi a una visita presso un medico con libero esercizio nel Cantone.
 Vigilanza
-1La vigilanza sullo psicoterapeuta attivo nel settore privato sotto la propria
+1La vigilanza sullo psicoterapeuta attivo nel settore privato sotto la propria responsabilità
 Art. 17
-responsabilità è retta dagli articoli 22 e seguenti LPPsi; competenti sono le autorità di vigilanza
-previste dalla Legge sanitaria.
+è retta dagli articoli 22 e seguenti LPPsi; competenti sono le autorità di vigilanza previste dalla Legge
+sanitaria.
 2Negli altri casi la vigilanza è retta dagli articoli 26 e 59 Legge sanitaria.
 Commissione consultiva
 1Il Dipartimento istituisce una Commissione consultiva di 10 membri, incaricata di:
 Art. 18
 a) dare il proprio avviso su tutte le domande di autorizzazione di esercizio della professione di
 psicologo attivo in ambito sanitario se il posto di pratica non è riconosciuto e sulle domande di
-autorizzazione di psicologo in formazione se il posto di pratica non è riconosciuto, in
-particolare valutando sia dal punto di vista qualitativo sia da quello quantitativo la formazione
-degli operatori. Per l’autorizzazione di esercizio della professione di psicologo attivo in ambito
+autorizzazione di psicologo in formazione se il posto di pratica non è riconosciuto, in particolare
+valutando sia dal punto di vista qualitativo sia da quello quantitativo la formazione degli
+operatori. Per l’autorizzazione di esercizio della professione di psicologo attivo in ambito
 sanitario, se il posto di pratica è riconosciuto, l’autorizzazione all’attività dipendente e il nulla
 osta per i prestatori di servizi per un massimo 90 giorni/anno civile è sufficiente il preavviso di
-due membri della Commissione, a meno che questi chiedano che l’istanza venga sottoposta
-al plenum, mentre le altre autorizzazioni vengono rilasciate direttamente dall’Ufficio di sanità;3
+due membri della Commissione, a meno che questi chiedano che l’istanza venga sottoposta al
+plenum, mentre le altre autorizzazioni vengono rilasciate direttamente dall’Ufficio di sanità;3
 b) pronunciarsi circa il riconoscimento dei posti di pratica e relativi diplomi, attestati e certificati,
 presentati da psicologi in conformità all’art. 5 di questo regolamento;
 c) proporre delimitazioni e modifiche del campo di attività degli psicologi attivi in ambito sanitario
 e psicoterapeuti come pure pronunciarsi sui metodi di trattamento psicoterapeutico;
 d) dare pareri su tutte le questioni attinenti all’esercizio della professione di psicologo attivo in
 ambito sanitario e psicoterapeuta;
-e) verificare annualmente i dati relativi alle assunzioni di psicologi e psicoterapeuti in
-formazione, con particolare riferimento alle proporzioni di assegnazione degli stage in base ai
-percorsi formativi di provenienza.4
+e) verificare annualmente i dati relativi alle assunzioni di psicologi e psicoterapeuti in formazione,
+con particolare riferimento alle proporzioni di assegnazione degli stage in base ai percorsi
+formativi di provenienza.4
 2Fanno parte della Commissione:
-Lett. modificata dal R 11.7.2018; in vigore dal 1.9.2018 - BU 2018, 294; precedente modifica: BU 2015,
-484.
-4 Lett. introdotta dal R 21.10.2015; in vigore dal 23.10.2015 - BU 2015, 484.
-3
-
-4
-
-813.620
 –
 il Capo Ufficio di sanità
 –
@@ -286,46 +274,53 @@ uno psicologo
 –
 un medico specialista FMH in psichiatria e psicoterapia
 La Commissione è presieduta dal Capo Ufficio di sanità.
+Lett. modificata dal R 11.7.2018; in vigore dal 1.9.2018 - BU 2018, 294; precedente modifica: BU 2015,
+484.
+4 Lett. introdotta dal R 21.10.2015; in vigore dal 23.10.2015 - BU 2015, 484.
+3
+
+4
+
+813.620
 3La Commissione può far capo a periti ed esperti esterni.
 4Il mandato della Commissione è di quattro anni e termina con il mese di dicembre dell’anno delle
+
 elezioni del Consiglio di Stato.
 Capitolo quinto
 Disposizioni transitorie e finali
 Disposizioni transitorie
 1Agli psicoterapeuti si applicano le disposizioni transitorie di cui all’art 49 LPPsi.
 Art. 19
+2Lo psicologo in formazione il cui periodo di pratica clinica è parzialmente coinciso con l’emergenza
+COVID-19 (marzo - maggio 2020) gode delle seguenti deroghe ai requisiti previsti dall’art. 4 cpv. 1
+lett. b:
+–
+l’attività clinica deve comprendere almeno 400 ore di attività clinica autonoma con supervisione;
+il responsabile della pratica deve tuttavia attestare che il praticante è ciononostante idoneo a
+svolgere un’attività autonoma quale psicologo attivo in ambito sanitario;
+–
+devono essere allestiti almeno 4 rapporti completi relativi ai casi seguiti e una riflessione sul
+tema «esperienza personale e clinica nel periodo COVID-19», controfirmata dal responsabile
 5
-2…
+della pratica.
 3Le autorizzazioni all’esercizio della professione di psicologo così come quelle di psicoterapeuta
-attivo nel settore pubblico o non sotto la propria responsabilità rilasciate prima dell’entrata in
-vigore del presente regolamento mantengono la loro validità.
+attivo nel settore pubblico o non sotto la propria responsabilità rilasciate prima dell’entrata in vigore
+del presente regolamento mantengono la loro validità.
 4Sino al riconoscimento dei posti di pratica di cui all’art. 5, la valutazione del periodo di pratica
 prevista per gli psicologi avviene su dossier secondo i requisiti posti dall’art. 4.
 Norma abrogativa
 Art. 20
-Il regolamento concernente l’esercizio
-psicoterapeuta del 4 settembre 1979 è abrogato.
-
-della
-
-professione
-
-di
-
-psicologo
-
-e
-
-di
-
+Il regolamento concernente l’esercizio della professione di psicologo e di psicoterapeuta
+del 4 settembre 1979 è abrogato.
 Entrata in vigore
 Art. 21
-Il presente regolamento è pubblicato sul Bollettino ufficiale delle leggi e degli atti
-esecutivi ed entra in vigore il 1° aprile 2013.
-
+Il presente regolamento è pubblicato sul Bollettino ufficiale delle leggi e degli atti esecutivi
+ed entra in vigore il 1° aprile 2013.
 Pubblicato nel BU 2013, 140.
+
+Cpv. reintrodotto dal R 24.6.2020; in vigore dal 26.6.2020 - BU 2020, 215; precedente modifica: BU
+2018, 294.
 
 5
 
-Cpv. abrogato dal R 11.7.2018; in vigore dal 1.9.2018 - BU 2018, 294.
 5
