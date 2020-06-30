@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "141.1.1"
 title: "Gesetz über die Förderung der Gemeindezusammenschlüsse"
 lang: "de"
-version: "2016-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/141.1.1/versions/5087/show_as_json"
+version: "2020-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/141.1.1/versions/7099/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5303"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Förderung der Gemeindezusammenschlüsse
 
 (GZG)
 
-vom 09.12.2010 (Fassung in Kraft getreten am 01.07.2016)
+vom 09.12.2010 (Fassung in Kraft getreten am 01.07.2020)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -109,7 +109,7 @@ beschliesst:
 
 <sup>1</sup> Der Grundbetrag beläuft sich auf 200 Franken pro Gemeinde, multipliziert mit ihrer zivilrechtlichen Bevölkerungszahl.
 
-<sup>2</sup> Massgeblich ist die zivilrechtliche Bevölkerungszahl im Zeitpunkt des Inkrafttretens dieses Gesetzes. Sie bleibt bis zum Ablauf dieses Gesetzes (Art. 18) unverändert.
+<sup>2</sup> Massgeblich ist die zivilrechtliche Bevölkerungszahl im Zeitpunkt des Inkrafttretens der Änderung vom 25. Juni 2020 dieses Gesetzes.
 
 ###### Art. 12 Finanzhilfe – Multiplikator
 
@@ -127,7 +127,7 @@ beschliesst:
 
 <sup>2</sup> Der Staatsrat gibt den provisorischen Betrag der Finanzhilfe bekannt.
 
-<sup>3</sup> Ist die Fusionsvereinbarung von den Gemeinden genehmigt worden, so wird sie dem Staatsrat weitergeleitet. Über die Genehmigung der Vereinbarung entscheidet der Grosse Rat auf Antrag des Staatrats.
+<sup>3</sup> Ist die Fusionsvereinbarung von den Gemeinden genehmigt worden, so wird sie dem Staatsrat weitergeleitet. Über die Genehmigung der Vereinbarung entscheidet der Grosse Rat auf Antrag des Staatsrats.
 
 <sup>4</sup> Die Finanzhilfe wird in dem Jahr, das auf das Inkrafttreten des Zusammenschlusses folgt, im Rahmen der durch dieses Gesetz zur Verfügung gestellten Mittel ausgerichtet. Die Ausrichtung geschieht nach der Reihenfolge der Entscheide der Stimmberechtigten über die Genehmigung der Fusionsvereinbarung.
 
@@ -145,7 +145,7 @@ beschliesst:
 
 ###### Art. 17 Vollzug
 
-<sup>1</sup> Gemeinden, die einen Zusammenschluss anstreben und in den Genuss einer Finanzhilfe kommen möchten, müssen dem Staatsrat ihr Gesuch gemäss Artikel 14 Abs. 1 spätestens am 30. Juni 2020 einreichen. Die Urnengänge müssen in den Fristen nach Artikel 134d Abs. 4 und 5 GG stattfinden. Der Zusammenschluss muss spätestens am 1. Januar 2022 in Kraft treten.
+<sup>1</sup> Gemeinden, die einen Zusammenschluss anstreben und in den Genuss einer Finanzhilfe kommen möchten, müssen dem Staatsrat ihr Gesuch gemäss Artikel 14 Abs. 1 vorlegen. Die Urnengänge müssen in den Fristen nach Artikel 134d Abs. 4 und 5 GG stattfinden.
 
 <sup>2</sup> Es können Gesuche für Zusammenschlüsse eingereicht werden, die ab dem 1. Januar 2011 stattfinden.
 
@@ -230,7 +230,7 @@ beschliesst:
 
 ###### Art. 18 Inkrafttreten
 
-<sup>1</sup> Der Staatsrat legt das Datum des Inkrafttretens dieses Gesetzes fest.[^3] Dieses läuft am 31. Dezember 2023 ab. Der Ablauf betrifft die Änderung des Gesetzes vom 25. September 1980 über die Gemeinden nicht.
+<sup>1</sup> Der Staatsrat legt das Datum des Inkrafttretens dieses Gesetzes fest.[^3]
 
 <sup>2</sup> Dieses Gesetz untersteht dem obligatorischen Finanzreferendum.
 
@@ -258,6 +258,9 @@ beschliesst:
 | 13.05.2016 | Art. 17j | eingefügt | 01.07.2016 | 2016_076 |
 | 13.05.2016 | Abschnitt 3 | eingefügt | 01.07.2016 | 2016_076 |
 | 13.05.2016 | Art. 18 | geändert | 01.07.2016 | 2016_076 |
+| 25.06.2020 | Art. 11 Abs. 2 | geändert | 01.07.2020 | 2020_086 |
+| 25.06.2020 | Art. 17 Abs. 1 | geändert | 01.07.2020 | 2020_086 |
+| 25.06.2020 | Art. 18 Abs. 1 | geändert | 01.07.2020 | 2020_086 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -267,7 +270,9 @@ beschliesst:
 | Abschnitt 1 | eingefügt | 13.05.2016 | 01.07.2016 | 2016_076 |
 | Art. 1 | geändert | 13.05.2016 | 01.07.2016 | 2016_076 |
 | Art. 2 | geändert | 13.05.2016 | 01.07.2016 | 2016_076 |
+| Art. 11 Abs. 2 | geändert | 25.06.2020 | 01.07.2020 | 2020_086 |
 | Art. 17 | geändert | 13.05.2016 | 01.07.2016 | 2016_076 |
+| Art. 17 Abs. 1 | geändert | 25.06.2020 | 01.07.2020 | 2020_086 |
 | Abschnitt 2 | eingefügt | 13.05.2016 | 01.07.2016 | 2016_076 |
 | Art. 17a | eingefügt | 13.05.2016 | 01.07.2016 | 2016_076 |
 | Art. 17b | eingefügt | 13.05.2016 | 01.07.2016 | 2016_076 |
@@ -281,6 +286,7 @@ beschliesst:
 | Art. 17j | eingefügt | 13.05.2016 | 01.07.2016 | 2016_076 |
 | Abschnitt 3 | eingefügt | 13.05.2016 | 01.07.2016 | 2016_076 |
 | Art. 18 | geändert | 13.05.2016 | 01.07.2016 | 2016_076 |
+| Art. 18 Abs. 1 | geändert | 25.06.2020 | 01.07.2020 | 2020_086 |
 
 [^1]: Heute: Amt für Gemeinden.
 [^2]: Heute: Direktion der Institutionen und der Land- und Forstwirtschaft.
