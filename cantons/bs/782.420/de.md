@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "782.420"
 title: "Verordnung betreffend Strassenmusik und Strassenkunst"
 lang: "de"
-version: "2017-02-26"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/782.420/versions/4086/show_as_json"
+version: "2020-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/782.420/versions/4960/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3546"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verordnung betreffend Strassenmusik und Strassenkunst
 
-Vom 10. Januar 2012 (Stand 26. Februar 2017)
+Vom 10. Januar 2012 (Stand 1. Juli 2020)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
-gestützt auf §§ 19, 23 und 30 des Übertretungsstrafgesetzes vom 15. Juni 1978[^1] sowie auf § 17 der Verordnung über den Strassenverkehr (Strassenverkehrsverordnung, StVO) vom 17. Mai 2011[^2],
+gestützt auf §§ 5 und 11 des Übertretungsstrafgesetzes (ÜStG) vom 13. Februar 2019[^1] sowie auf § 17 der Verordnung über den Strassenverkehr (Strassenverkehrsverordnung, StVO) vom 17. Mai 2011[^2], \*
 
 beschliesst:
 
@@ -61,13 +61,15 @@ KB 14.01.2012
 |---|---|---|---|---|
 | 10.01.2012 | 01.03.2012 | Erlass | Erstfassung | KB 14.01.2012 |
 | 14.02.2017 | 26.02.2017 | § 1 Abs. 1<sup>bis</sup> | eingefügt | KB 25.02.2017 |
+| 05.05.2020 | 01.07.2020 | Ingress | geändert | KB 09.05.2020 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 10.01.2012 | 01.03.2012 | Erstfassung | KB 14.01.2012 |
+| Ingress | 05.05.2020 | 01.07.2020 | geändert | KB 09.05.2020 |
 | § 1 Abs. 1<sup>bis</sup> | 14.02.2017 | 26.02.2017 | eingefügt | KB 25.02.2017 |
 
-[^1]: SG 253.100.
-[^2]: SG 952.200.
+[^1]: SG 253.100
+[^2]: SG 952.200
