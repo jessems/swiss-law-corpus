@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "874.100"
 title: "Legge sul sostegno alle attività delle famiglie e di protezione dei minorenni"
 lang: "it"
-version: "2020-04-01"
-source: "https://www.lexfind.ch/tolv/185573/it"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/188976/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21821"
 format: "pdf"
 ---
@@ -113,8 +113,7 @@ TITOLO III
 Prestazioni
 Capitolo I
 Attività di sostegno alle famiglie
-A. Attività di accoglienza
-complementari alle famiglie e alla scuola
+A. Attività di accoglienza complementari alle famiglie e alla scuola
 I. Definizione
 1Sono attività di accoglienza complementari alle famiglie e alla scuola:
 Art. 7
@@ -128,7 +127,9 @@ inferiore ai 15 anni.
 2Queste attività sono di regola finalizzate a sostenere i genitori nel conciliare famiglia e lavoro o
 formazione; in casi particolari possono essere finalizzate al perseguimento di altri scopi di carattere
 sociale.4
-
+3Restano riservate le attività promosse dai servizi educativi e organizzativi previsti dalla legislazione
+scolastica e le colonie di vacanza ai sensi della Legge sul promovimento e il coordinamento delle
+colonie di vacanza.
 Lett. abrogata dal DL 4.11.2013; in vigore dal 1.2.2014 - BU 2014, 13.
 Lett. modificata dalla L 12.12.2017; in vigore dal 1.1.2019 - BU 2018, 217.
 4 Cpv. modificato dalla L 12.12.2017; in vigore dal 1.1.2019 - BU 2018, 217.
@@ -138,9 +139,6 @@ Lett. modificata dalla L 12.12.2017; in vigore dal 1.1.2019 - BU 2018, 217.
 2
 
 874.100
-3Restano riservate le attività promosse dai servizi educativi e organizzativi previsti dalla legislazione
-scolastica e le colonie di vacanza ai sensi della Legge sul promovimento e il coordinamento delle
-colonie di vacanza.
 
 II. Obbligo di autorizzazione e informazione
 (art. 12 e 13 OAMin)
@@ -153,8 +151,7 @@ Consiglio di Stato ai sensi dell’art. 13 OAMin.
 regolarmente nella propria economia domestica, durante la giornata e dietro compenso, minorenni
 di meno di 12 anni, deve informare il Consiglio di Stato ai sensi dell’art. 12 OAMin.
 3Il Regolamento stabilisce i requisiti e la procedura per l’ottenimento dell’autorizzazione.
-B. Attività di incontro,
-socializzazione e partecipazione
+B. Attività di incontro, socializzazione e partecipazione
 Art. 9
 Sono attività di incontro, di socializzazione e di partecipazione, l’insieme di attività
 particolari extrascolastiche e extrasportive, organizzate a livello locale da gruppi o associazioni di
@@ -198,19 +195,22 @@ ai sensi dell’art. 9 consiste in un contributo fisso stabilito annualmente a p
 2. Ammontare
 Art. 145 1Il contributo fisso per le attività di accoglienza complementari alla famiglia e alla scuola
 ai sensi dell’art. 7 ammonta al massimo ai 2/3 dei costi complessivi riconosciuti relativi alle spese di
+formazione, di aggiornamento e di supervisione, del materiale didattico e ai salari del personale
+educativo e delle famiglie diurne.6
 5
+6
 
 Art. modificato dalla L 20.9.2016; in vigore dal 1.1.2017 - BU 2016, 446.
+Cpv. modificato dalla L 12.12.2017; in vigore dal 1.1.2019 - BU 2018, 217.
 3
 
 874.100
-formazione, di aggiornamento e di supervisione, del materiale didattico e ai salari del personale
-educativo e delle famiglie diurne.6
 2Il contributo fisso per le attività di cui all’art. 9 ammonta al massimo al 75% dei costi di esercizio
 riconosciuti.
 3Per sostenere i genitori nel conciliare famiglia e lavoro o formazione il Cantone può concedere
 contributi volti a contenere l’onere finanziario (retta) a loro carico.
 4I criteri per la commisurazione e il versamento del contributo sono stabiliti dal regolamento.
+
 Capitolo II
 Provvedimenti di protezione
 A. Principi generali
@@ -262,18 +262,14 @@ I. Definizione
 1Sono affidamenti di minorenni presso terzi i collocamenti:
 Art. 20
 a) presso famiglie affidatarie;
-6
+b) presso centri educativi gestiti da enti pubblici o privati senza scopo di lucro che accolgono più
+di 4 minorenni.
 
 4
 
-Cpv. modificato dalla L 12.12.2017; in vigore dal 1.1.2019 - BU 2018, 217.
-
 874.100
-b)
-
-presso centri educativi gestiti da enti pubblici o privati senza scopo di lucro che accolgono più
-di 4 minorenni.
 2Non sono centri educativi gli istituti cantonali, comunali o privati di utilità pubblica che sottostanno
+
 a vigilanza particolare in base alla legislazione scolastica, sanitaria o del settore invalidi, e i campi
 e le colonie di vacanza.7
 II. Sussidiarietà
@@ -314,13 +310,29 @@ b) il sussidiamento di iniziative di terzi riconosciute in base all’art. 26.
 2Al fine di garantire un’adeguata risposta ai differenti bisogni e un’equa distribuzione dei servizi
 pubblici o privati sul territorio, il Consiglio di Stato rileva i bisogni esistenti e fissa l’ordine di priorità
 degli interventi da sostenere.
+Ibis. Preferenza indigena
+Art. 25a8 Nell’assunzione del personale, gli enti privati che erogano prestazioni ai sensi degli art.
+18, 19 e 20 cpv. 1 lett. b) e riconosciuti ai sensi dell’art. 26, a parità di requisiti e qualifiche e
+salvaguardando gli obiettivi aziendali, danno la precedenza alle persone residenti, purché idonee a
+occupare il posto di lavoro offerto. Essi tengono in debita considerazione candidature di chi si trova
+in disoccupazione o al beneficio dell’assistenza.
 Iter. Rispetto del contratto collettivo di lavoro
-Art. 25b8 La sottoscrizione di un contratto di prestazione, nella misura in cui i rapporti di impiego
+Art. 25b9 La sottoscrizione di un contratto di prestazione, nella misura in cui i rapporti di impiego
 non sono disciplinati da normative di diritto pubblico, è subordinata alla verifica del rispetto delle
 condizioni di lavoro usuali del settore da comprovare tramite l’attestazione di adesione a un contratto
 collettivo di lavoro (CCL) o, nel caso in cui l’istituto non ne avesse sottoscritto uno, la certificazione
 emanata dalla commissione paritetica del settore che, come da mandato conferito dal Consiglio di
 Stato, attesti la conformità dei contratti individuali.
+
+Cpv. modificato dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 709.
+Art. introdotto dalla L 24.6.2019; in vigore dal 1.7.2020 - BU 2020, 199.
+9 Art. introdotto dalla L 9.12.2019; in vigore dal 1.4.2020 - BU 2020, 106.
+7
+8
+
+5
+
+874.100
 II. Riconoscimento
 Art. 26
 Il Cantone può riconoscere enti pubblici o privati senza scopo di lucro che erogano
@@ -328,21 +340,9 @@ prestazioni ai sensi degli art. 18, 19 e 20 cpv. 1 lett. b) e che soddisfano in 
 condizioni:
 a) sono in possesso, laddove necessaria, dell’autorizzazione ai sensi dell’OAMin;
 b) rispondono ad un bisogno ai sensi dell’art. 25 cpv. 2;
-7
-8
-
-Cpv. modificato dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 709.
-Art. introdotto dalla L 9.12.2019; in vigore dal 1.4.2020 - BU 2020, 106.
-5
-
-874.100
-c)
-d)
-
-garantiscono prestazioni di qualità e di economicità;
-si impegnano, limitatamente ai provvedimenti degli art. 19 e 20 cpv. 1 lett. b), ad accogliere
+c) garantiscono prestazioni di qualità e di economicità;
+d) si impegnano, limitatamente ai provvedimenti degli art. 19 e 20 cpv. 1 lett. b), ad accogliere
 famiglie e/o minorenni per i quali si rende necessario un provvedimento di protezione.
-
 III. Sussidi per la costruzione
 1Il Cantone può concedere, a enti pubblici o privati riconosciuti ai sensi degli art. 19 e 20
 Art. 27
@@ -352,11 +352,9 @@ massimo del 50% delle spese riconosciute.
 a) al profilo dell’ente;
 b) alla sua situazione finanziaria;
 c) all’importanza che la sua attività riveste per l’applicazione della presente legge.
-IV. Sussidi per l’esercizio e l’acquisto
-di arredamento, di attrezzature e simili
-1. Prestazioni di servizio educativo,
-accoglienza di famiglie
-Art. 289 1Il finanziamento degli enti pubblici o privati riconosciuti dal Cantone destinati a svolgere
+IV. Sussidi per l’esercizio e l’acquisto di arredamento, di attrezzature e simili
+1. Prestazioni di servizio educativo, accoglienza di famiglie
+Art. 2810 1Il finanziamento degli enti pubblici o privati riconosciuti dal Cantone destinati a svolgere
 una prestazione prevista dagli art. 18 e 19 è assicurato da tutte le entrate d’esercizio, dai contributi
 delle famiglie e dal contributo globale dello Stato.
 2Il contributo globale dello Stato è calcolato annualmente dal Consiglio di Stato sulla base dei
@@ -394,21 +392,18 @@ gettito d’imposta cantonale.
 del contributo in base al cpv. 2, se partecipa ai costi di esercizio delle attività di sostegno alle famiglie
 o partecipa al contenimento dell’onere finanziario (retta) a carico dei genitori per l’affidamento del
 figlio a servizi o strutture riconosciute ai sensi dell’art. 7 e se garantisce un accesso a questi servizi
-equo, differenziato e alla portata di tutti, e fino al massimo del 25% per le attività ai sensi dell’art.
-9.10
-4Lo sconto complessivo non può superare il 50% del contributo dovuto in base al cpv. 2.
-9
 10
 
 6
 
 Entrata in vigore tuttora sospesa a norma dell’art. 48 cpv. 1.
-Cpv. modificato dalla L 12.12.2017; in vigore dal 1.1.2019 - BU 2018, 218.
 
 874.100
+equo, differenziato e alla portata di tutti, e fino al massimo del 25% per le attività ai sensi dell’art.
+9.11
+4Lo sconto complessivo non può superare il 50% del contributo dovuto in base al cpv. 2.
 5Il rimanente viene assunto dal Cantone.
 6Le ulteriori modalità sono stabilite dal Regolamento.
-
 c) Determinazione del contributo globale
 Art. 31
 Nel calcolare il contributo globale il Consiglio di Stato tiene in particolare conto delle
@@ -419,9 +414,7 @@ b) prestazioni assicurative particolari previste dalla legge federale del 19 giu
 l'assicurazione per l’invalidità (LAI);
 c) eventuali sussidi federali e cantonali;
 d) ogni altro ricavo stabilito dal Regolamento.
-
-V. Affidamenti di minorenni in
-centri educativi non riconosciuti
+V. Affidamenti di minorenni in centri educativi non riconosciuti
 1Ove si verifichi l’impossibilità di far capo a centri educativi riconosciuti, lo Stato può
 Art. 32
 assumere, in via eccezionale, le spese del singolo collocamento in altri centri educativi situati nel
@@ -464,24 +457,25 @@ Art. 36
 Sono progetti di aiuto alle famiglie quelli organizzati da enti pubblici o privati riconosciuti
 e finalizzati all’assistenza delle famiglie in difficoltà nello svolgimento della loro funzione e nella cura
 dei figli.
-E. Sussidiamento
-I. In generale
+11
+
+Cpv. modificato dalla L 12.12.2017; in vigore dal 1.1.2019 - BU 2018, 217.
 7
 
 874.100
+E. Sussidiamento
+I. In generale
 Art. 37
 Il Cantone promuove e sostiene i provvedimenti di cui al capitolo III con:
 a) iniziative proprie;
 b) il sussidiamento di iniziative di terzi.
-II. Prevenzione, sensibilizzazione,
-formazione e ricerca
+II. Prevenzione, sensibilizzazione, formazione e ricerca
 1Il Cantone può sussidiare i progetti di cui agli art. 34 e 35 della legge presentati e gestiti
 Art. 38
 da enti pubblici o privati senza scopo di lucro tramite un contributo fisso stabilito annualmente dal
 Consiglio di Stato.
 2Il contributo fisso non può superare il 75% delle spese riconosciute.
 3Il regolamento stabilisce i requisiti e la procedura per l’ottenimento del sussidio.
-
 III. Aiuto alle famiglie
 1. Riconoscimento
 Art. 39
@@ -491,9 +485,8 @@ a) non perseguono scopo di lucro;
 b) dispongono di un piano di finanziamento;
 c) soddisfano criteri di qualità;
 d) svolgono un’attività che si rivolge all’intero territorio cantonale.
-2. Sussidi per l’esercizio e per l’acquisto
-di arredamento e attrezzature
-Art. 4011 1Il finanziamento delle spese di esercizio e di quelle relative all’acquisto di arredamento
+2. Sussidi per l’esercizio e per l’acquisto di arredamento e attrezzature
+Art. 4012 1Il finanziamento delle spese di esercizio e di quelle relative all’acquisto di arredamento
 e di attrezzature è assicurato da tutte le entrate d’esercizio e dal contributo dello Stato.
 2Se l’ente riconosciuto fornisce prestazioni quantificabili il sussidio corrisponde a un contributo
 globale calcolato annualmente dal Consiglio di Stato sulla base dei compiti attribuiti all’ente
@@ -522,10 +515,12 @@ TITOLO V
 Rimedi di diritto
 A. Ricorsi
 I. Consiglio di Stato
-1Contro le decisioni del Dipartimento è dato ricorso al Consiglio di Stato.12
+1Contro le decisioni del Dipartimento è dato ricorso al Consiglio di Stato.13
 Art. 44
-11
+2Salvo diversa disposizione contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale
+cantonale amministrativo.
 12
+13
 
 8
 
@@ -533,11 +528,8 @@ Entrata in vigore tuttora sospesa a norma dell’art. 48 cpv. 1.
 Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 475 e 481.
 
 874.100
-2Salvo diversa disposizione contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale
-
-cantonale amministrativo.
-3La procedura è quella prevista dalla legge sulla procedura amministrativa del 24 settembre 2013.13
-4…14
+3La procedura è quella prevista dalla legge sulla procedura amministrativa del 24 settembre 2013.14
+4…15
 
 II. Tribunale di appello
 1Contro le decisioni del Consiglio di Stato in materia di autorizzazione ad accogliere
@@ -545,7 +537,7 @@ Art. 45
 minorenni in affidamento famigliare e all’apertura e alla gestione di istituti ai sensi dell’OAMin così
 come contro le decisioni di revoca di queste autorizzazioni è dato ricorso alla Camera civile del
 Tribunale di appello.
-2La procedura è quella prevista dalla legge sulla procedura amministrativa del 24 settembre 2013.15
+2La procedura è quella prevista dalla legge sulla procedura amministrativa del 24 settembre 2013.16
 TITOLO VI
 Norme transitorie e finali
 A. Disposizioni abrogative
@@ -592,17 +584,17 @@ cantonale sulla scuola del 1° febbraio 1990;
 d) i redditi del patrimonio;
 e) una quota parte delle elargizioni e donazioni di enti pubblici o di enti privati nell’importo che
 verrà stabilito annualmente dal Dipartimento tenuto conto delle necessità dell’istituto di
+costituire una riserva finanziaria per nuove costruzioni o lavori di ammodernamento o
+ampliamento dei fabbricati e acquisto di attrezzature ed arredamenti.
 Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 475 e 481.
 Cpv. abrogato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 31.
-15 Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 475 e 481.
-13
+16 Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 475 e 481.
 14
+15
 
 9
 
 874.100
-costituire una riserva finanziaria per nuove costruzioni o lavori di ammodernamento o
-ampliamento dei fabbricati e acquisto di attrezzature ed arredamenti.
 (4) Qualora gli enti pubblici o privati riconosciuti dallo Stato svolgessero solo parzialmente le
 prestazioni di cui agli art. 18, 19 e 20 cpv. 1 lett. b) della presente legge, l’intervento finanziario
 del Cantone sarà accordato parzialmente.
@@ -617,10 +609,10 @@ C. Entrata in vigore
 1Trascorsi i termini per l’esercizio del diritto di referendum la presente legge viene
 Art. 49
 pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi del Cantone Ticino.
-2Il Consiglio di Stato ne fissa la data di entrata in vigore.16
-Pubblicat a nel BU 2004, 355.
+2Il Consiglio di Stato ne fissa la data di entrata in vigore.17
+Pubblicata nel BU 2004, 355.
 
-16 Gli art. 3 cpv. 3 lett. g); 7 cpv. 1 lett. a) e cpv. 2 e 3; 11 cpv. 1 e 2; 13; 14 cpv. 1 e 3; 41-44 sono entrati
+17 Gli art. 3 cpv. 3 lett. g); 7 cpv. 1 lett. a) e cpv. 2 e 3; 11 cpv. 1 e 2; 13; 14 cpv. 1 e 3; 41-44 sono entrati
 anticipatamente in vigore il 1° dicembre 2004 - BU 2004, 364, limitatamente al sussidio per le spese di
 esercizio dei nidi dell’infanzia ai sensi dell’art. 7 cpv. 1 lett. a) erogato a partire dal 2005.
 
