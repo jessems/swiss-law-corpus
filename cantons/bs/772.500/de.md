@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "772.500"
 title: "Ausführungsbestimmungen der IWB Industrielle Werke Basel betreffend die Abgabe von Gas"
 lang: "de"
-version: "2020-02-01"
-source: "https://www.lexfind.ch/tolv/186232/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/223003/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4554"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Ausführungsbestimmungen der IWB Industrielle Werke Basel betreffend
 die Abgabe von Gas
 1)
 
-Vom 28. November 2011 (Stand 1. Februar 2020)
+Vom 28. November 2011 (Stand 1. Juli 2020)
 Der Verwaltungsrat der IWB Industrielle Werke Basel,
 gestützt auf § 10 Abs. 2 lit. h und § 23 Abs. 1 lit. a des Gesetzes über die Industriellen Werke Basel
 (IWB-Gesetz) vom 11. Februar 2009 2),
@@ -157,10 +157,14 @@ III. 3. Änderung des Versorgungsnetzes
 1
 
 IWB kann ihre Anlagen unter der Voraussetzung erweitern oder ändern, dass: 19)
-a) 20) keine überwiegenden öffentlichen Interessen entgegenstehen;
-b) 21) genügend Gas vorhanden ist; und
-c) 22) es sich wirtschaftlich rechtfertigen lässt oder wenn eine Interessentin oder ein Interessent für
-die Kosten aufkommt, die voraussichtlich durch Gebühren nicht gedeckt werden können.
+a) 20)
+keine überwiegenden öffentlichen Interessen entgegenstehen;
+b) 21)
+genügend Gas vorhanden ist; und
+22)
+c)
+es sich wirtschaftlich rechtfertigen lässt oder wenn eine Interessentin oder ein Interessent
+für die Kosten aufkommt, die voraussichtlich durch Gebühren nicht gedeckt werden können.
 
 2
 
@@ -172,12 +176,6 @@ Bei Neuanschlüssen oder Arbeiten an Anschlussleitungen, die Änderungen des Ver
 Strassen und Trottoirs mit neuen Belägen bedingen, sind die Termine von IWB so weit hinauszuschieben, bis allfällige Sperrfristen von Kantonen bzw. Gemeinden abgelaufen sind. 24)
 1
 
-III. 5. Kosten
-§ 14
-Die Kosten für die Erstellung, Erweiterung, Erneuerung oder Änderung des Versorgungsnetzes gehen
-zu Lasten von IWB. 25)
-1
-
 16)
 17)
 18)
@@ -187,7 +185,6 @@ zu Lasten von IWB. 25)
 22)
 23)
 24)
-25)
 
 Fassung vom 13. Dezember 2019, in Kraft seit 1. Februar 2020 (KB 01.02.2020)
 Fassung vom 13. Dezember 2019, in Kraft seit 1. Februar 2020 (KB 01.02.2020)
@@ -198,7 +195,6 @@ Eingefügt am 13. Dezember 2019, in Kraft seit 1. Februar 2020 (KB 01.02.2020)
 Eingefügt am 13. Dezember 2019, in Kraft seit 1. Februar 2020 (KB 01.02.2020)
 Aufgehoben am 13. Dezember 2019, in Kraft seit 1. Februar 2020 (KB 01.02.2020)
 Fassung vom 13. Dezember 2019, in Kraft seit 1. Februar 2020 (KB 01.02.2020)
-Fassung vom 13. Dezember 2019, in Kraft seit 1. Februar 2020 (KB 01.02.2020)
 
 3
 
@@ -206,11 +202,16 @@ Abgabe von Gas: Ausführungsbestimmungen
 
 772.500
 
+III. 5. Kosten
+§ 14
+Die Kosten für die Erstellung, Erweiterung, Erneuerung oder Änderung des Versorgungsnetzes gehen
+zu Lasten von IWB. 25)
+2
 Erfolgt der Ausbau des Versorgungsnetzes im Interesse einer einzelnen Benützerin oder eines einzel nen Benützers, so hat sie oder er für die Kosten aufzukommen, ohne dass diese Anlageteile in ihr bzw.
 sein Eigentum übergehen. 26)
 3
 Die Kosten werden nach Abschluss der Arbeiten nach Aufwand in Rechnung gestellt. IWB kann vorgängig Akontozahlungen verlangen. 27)
-2
+1
 
 III. 6. Instandhaltung 28)
 § 15
@@ -241,11 +242,7 @@ Benutzungs-, Durchgangs-, Durchfahrts- und Durchleitungsrechte werden durch Dien
 Schweizerischen Zivilgesetzbuches [ZGB]). 34)
 1
 
-IV. 3. Arbeiten an Druckregelanlagen
-§ 18
-IWB ist zuständig für Projektierung, Bau, Betrieb, Instandhaltung und Demontage der Druckregelanlagen. Arbeiten an diesen dürfen nur von IWB oder deren Beauftragten vorgenommen werden. 35)
-1
-
+25)
 26)
 27)
 28)
@@ -255,12 +252,11 @@ IWB ist zuständig für Projektierung, Bau, Betrieb, Instandhaltung und Demontag
 32)
 33)
 34)
-35)
 
 Fassung vom 13. Dezember 2019, in Kraft seit 1. Februar 2020 (KB 01.02.2020)
 Fassung vom 13. Dezember 2019, in Kraft seit 1. Februar 2020 (KB 01.02.2020)
-Titel vor § 15 in der Fassung des VR-Beschlusses vom 30. 3. 2012 (wirksam seit 1. 4. 2012, publiziert am 5. 5. 2012).
 Fassung vom 13. Dezember 2019, in Kraft seit 1. Februar 2020 (KB 01.02.2020)
+Titel vor § 15 in der Fassung des VR-Beschlusses vom 30. 3. 2012 (wirksam seit 1. 4. 2012, publiziert am 5. 5. 2012).
 Fassung vom 13. Dezember 2019, in Kraft seit 1. Februar 2020 (KB 01.02.2020)
 Fassung vom 13. Dezember 2019, in Kraft seit 1. Februar 2020 (KB 01.02.2020)
 Fassung vom 13. Dezember 2019, in Kraft seit 1. Februar 2020 (KB 01.02.2020)
@@ -273,6 +269,11 @@ Fassung vom 13. Dezember 2019, in Kraft seit 1. Februar 2020 (KB 01.02.2020)
 Abgabe von Gas: Ausführungsbestimmungen
 
 772.500
+
+IV. 3. Arbeiten an Druckregelanlagen
+§ 18
+IWB ist zuständig für Projektierung, Bau, Betrieb, Instandhaltung und Demontage der Druckregelanlagen. Arbeiten an diesen dürfen nur von IWB oder deren Beauftragten vorgenommen werden. 35)
+1
 
 IV. 4. Kosten
 § 19
@@ -307,11 +308,9 @@ von der Versorgungsleitung bis und mit Hauseinführung bezeichnet. Der Ort des G
 der Gebäudeinnenseite wird als Übergabepunkt bezeichnet.
 In der Regel wird unmittelbar nach dem Übergabepunkt die Hauptabsperrarmatur montiert. Die
 Hauptabsperrarmatur steht im Eigentum von IWB. Eine Hauptabsperrarmatur kann von IWB auf deren Kosten jederzeit nachträglich eingebaut werden. 42)
-2
-IWB ist berechtigt, aufgrund netztopologischer oder technischer Gründe den Standort eines Übergabepunktes neu festzulegen. Kommt es zu einer solchen Änderung, informiert IWB die betroffene
-Grund- bzw. Hauseigentümerschaft. Diese hat ihre Hausinstallationen (§§ 33 ff.) an die neuen Verhältnisse anzupassen und die damit verbundenen Kosten zu tragen. 43)
 1
 
+35)
 36)
 37)
 38)
@@ -319,8 +318,8 @@ Grund- bzw. Hauseigentümerschaft. Diese hat ihre Hausinstallationen (§§ 33 ff
 40)
 41)
 42)
-43)
 
+Fassung vom 13. Dezember 2019, in Kraft seit 1. Februar 2020 (KB 01.02.2020)
 Fassung vom 13. Dezember 2019, in Kraft seit 1. Februar 2020 (KB 01.02.2020)
 Fassung vom 13. Dezember 2019, in Kraft seit 1. Februar 2020 (KB 01.02.2020)
 Fassung vom 13. Dezember 2019, in Kraft seit 1. Februar 2020 (KB 01.02.2020)
@@ -328,13 +327,16 @@ Fassung vom 13. Dezember 2019, in Kraft seit 1. Februar 2020 (KB 01.02.2020)
 Titel vor § 20 in der Fassung des VR-Beschlusses vom 30. 3. 2012 (wirksam seit 1. 4. 2012, publiziert am 5. 5. 2012).
 Fassung vom 13. Dezember 2019, in Kraft seit 1. Februar 2020 (KB 01.02.2020)
 Fassung vom 13. Dezember 2019, in Kraft seit 1. Februar 2020 (KB 01.02.2020)
-Eingefügt am 13. Dezember 2019, in Kraft seit 1. Februar 2020 (KB 01.02.2020)
 
 5
 
 Abgabe von Gas: Ausführungsbestimmungen
 
 772.500
+
+IWB ist berechtigt, aufgrund netztopologischer oder technischer Gründe den Standort eines Übergabepunktes neu festzulegen. Kommt es zu einer solchen Änderung, informiert IWB die betroffene
+Grund- bzw. Hauseigentümerschaft. Diese hat ihre Hausinstallationen (§§ 33 ff.) an die neuen Verhältnisse anzupassen und die damit verbundenen Kosten zu tragen. 43)
+2
 
 V. 2. Arbeiten an Anschlussleitungen
 § 23
@@ -370,17 +372,7 @@ die ungedeckten Kosten aus der Neuerstellung und die Abtrennung von der Versorgu
 Grund- bzw. Hauseigentümerschaft der betroffenen Liegenschaft in Rechnung gestellt werden. 53)
 1
 
-V. 4. Abbruch von Gebäuden
-§ 25
-Der Abbruch eines Gebäudes ist IWB von der Grund- bzw. Hauseigentümerschaft spätestens 60 Tage
-im Voraus schriftlich zu melden, damit eigene und gegebenenfalls benachbarte Anschlussleitungen
-umgelegt oder vom Netz abgetrennt werden können. In komplexen Fällen können die notwendigen
-Arbeiten von IWB länger als 60 Tage dauern. 54)
-2
-Mit den Abbrucharbeiten darf nicht vor Abschluss der Arbeiten und der schriftlichen Freigabe von
-IWB begonnen werden. 55)
-1
-
+43)
 44)
 45)
 46)
@@ -391,9 +383,8 @@ IWB begonnen werden. 55)
 51)
 52)
 53)
-54)
-55)
 
+Eingefügt am 13. Dezember 2019, in Kraft seit 1. Februar 2020 (KB 01.02.2020)
 Fassung vom 13. Dezember 2019, in Kraft seit 1. Februar 2020 (KB 01.02.2020)
 Fassung vom 13. Dezember 2019, in Kraft seit 1. Februar 2020 (KB 01.02.2020)
 Fassung vom 13. Dezember 2019, in Kraft seit 1. Februar 2020 (KB 01.02.2020)
@@ -404,14 +395,23 @@ Fassung vom 13. Dezember 2019, in Kraft seit 1. Februar 2020 (KB 01.02.2020)
 Fassung vom 13. Dezember 2019, in Kraft seit 1. Februar 2020 (KB 01.02.2020)
 Fassung vom 13. Dezember 2019, in Kraft seit 1. Februar 2020 (KB 01.02.2020)
 Eingefügt am 13. Dezember 2019, in Kraft seit 1. Februar 2020 (KB 01.02.2020)
-Fassung vom 13. Dezember 2019, in Kraft seit 1. Februar 2020 (KB 01.02.2020)
-Fassung vom 13. Dezember 2019, in Kraft seit 1. Februar 2020 (KB 01.02.2020)
 
 6
 
 Abgabe von Gas: Ausführungsbestimmungen
 
 772.500
+
+V. 4. Abbruch von Gebäuden
+§ 25
+Der Abbruch eines Gebäudes ist IWB von der Grund- bzw. Hauseigentümerschaft spätestens 60 Tage
+im Voraus schriftlich zu melden, damit eigene und gegebenenfalls benachbarte Anschlussleitungen
+umgelegt oder vom Netz abgetrennt werden können. In komplexen Fällen können die notwendigen
+Arbeiten von IWB länger als 60 Tage dauern. 54)
+2
+Mit den Abbrucharbeiten darf nicht vor Abschluss der Arbeiten und der schriftlichen Freigabe von
+IWB begonnen werden. 55)
+1
 
 V. 5. Beanspruchung von Grund und Boden, Zutrittsrecht
 § 26
@@ -455,7 +455,35 @@ c) Fälligkeit und Rechnungsstellung
 Die Kosten werden mit Abschluss der Arbeiten fällig und werden der Grund- bzw. Hauseigentümerschaft von IWB in Rechnung gestellt. IWB kann vorgängig Akontozahlungen verlangen. 63)
 1
 
+54)
+55)
+56)
+57)
+58)
+59)
+60)
+61)
+62)
+63)
+
+Fassung vom 13. Dezember 2019, in Kraft seit 1. Februar 2020 (KB 01.02.2020)
+Fassung vom 13. Dezember 2019, in Kraft seit 1. Februar 2020 (KB 01.02.2020)
+§ 26 Abs. 1 in der Fassung des VR-Beschlusses vom 30. 3. 2012 (wirksam seit 1. 4. 2012, publiziert am 5. 5. 2012).
+Fassung vom 13. Dezember 2019, in Kraft seit 1. Februar 2020 (KB 01.02.2020)
+§ 26 Abs. 3 in der Fassung des VR-Beschlusses vom 30. 3. 2012 (wirksam seit 1. 4. 2012, publiziert am 5. 5. 2012).
+Fassung vom 13. Dezember 2019, in Kraft seit 1. Februar 2020 (KB 01.02.2020)
+Fassung vom 13. Dezember 2019, in Kraft seit 1. Februar 2020 (KB 01.02.2020)
+Fassung vom 13. Dezember 2019, in Kraft seit 1. Februar 2020 (KB 01.02.2020)
+Fassung vom 13. Dezember 2019, in Kraft seit 1. Februar 2020 (KB 01.02.2020)
+Fassung vom 13. Dezember 2019, in Kraft seit 1. Februar 2020 (KB 01.02.2020)
+
+7
+
+Abgabe von Gas: Ausführungsbestimmungen
+
 § 30
+
+772.500
 
 d) Leitungsanpassungen und Verlegungen 64)
 
@@ -466,39 +494,7 @@ Die Kosten für Leitungsanpassungen oder die Verlegung von Anschlussleitungen ha
 … 67)
 1
 
-56)
-57)
-58)
-59)
-60)
-61)
-62)
-63)
-64)
-65)
-66)
-67)
-
-§ 26 Abs. 1 in der Fassung des VR-Beschlusses vom 30. 3. 2012 (wirksam seit 1. 4. 2012, publiziert am 5. 5. 2012).
-Fassung vom 13. Dezember 2019, in Kraft seit 1. Februar 2020 (KB 01.02.2020)
-§ 26 Abs. 3 in der Fassung des VR-Beschlusses vom 30. 3. 2012 (wirksam seit 1. 4. 2012, publiziert am 5. 5. 2012).
-Fassung vom 13. Dezember 2019, in Kraft seit 1. Februar 2020 (KB 01.02.2020)
-Fassung vom 13. Dezember 2019, in Kraft seit 1. Februar 2020 (KB 01.02.2020)
-Fassung vom 13. Dezember 2019, in Kraft seit 1. Februar 2020 (KB 01.02.2020)
-Fassung vom 13. Dezember 2019, in Kraft seit 1. Februar 2020 (KB 01.02.2020)
-Fassung vom 13. Dezember 2019, in Kraft seit 1. Februar 2020 (KB 01.02.2020)
-Fassung vom 13. Dezember 2019, in Kraft seit 1. Februar 2020 (KB 01.02.2020)
-Fassung vom 13. Dezember 2019, in Kraft seit 1. Februar 2020 (KB 01.02.2020)
-Aufgehoben am 13. Dezember 2019, in Kraft seit 1. Februar 2020 (KB 01.02.2020)
-Aufgehoben am 13. Dezember 2019, in Kraft seit 1. Februar 2020 (KB 01.02.2020)
-
-7
-
-Abgabe von Gas: Ausführungsbestimmungen
-
 § 31
-
-772.500
 
 e) Besondere Verhältnisse
 
@@ -532,14 +528,12 @@ VI. 3. Erteilung einer Installationsbewilligung 76)
 § 35
 Erstellung und Änderung von Hausinstallationen dürfen nur durch Personen oder Firmen ausgeführt
 werden, die eine Installationsbewilligung von IWB besitzen. 77)
-2
-Eingriffe in plombierte Anlageteile sowie die Betätigung der Hauptabsperrarmatur bleiben - ausser in
-Notfällen - IWB vorbehalten. 78)
-3
-Die Installationsbewilligung wird gemäss § 5 Abs. 3 IWB-Gesetz sowie gemäss den einschlägigen
-Normen des Schweizerischen Vereins des Gas- und Wasserfaches (SVGW) von IWB erteilt. 79)
 1
 
+64)
+65)
+66)
+67)
 68)
 69)
 70)
@@ -550,11 +544,11 @@ Normen des Schweizerischen Vereins des Gas- und Wasserfaches (SVGW) von IWB erte
 75)
 76)
 77)
-78)
-79)
 
 Fassung vom 13. Dezember 2019, in Kraft seit 1. Februar 2020 (KB 01.02.2020)
 Fassung vom 13. Dezember 2019, in Kraft seit 1. Februar 2020 (KB 01.02.2020)
+Aufgehoben am 13. Dezember 2019, in Kraft seit 1. Februar 2020 (KB 01.02.2020)
+Aufgehoben am 13. Dezember 2019, in Kraft seit 1. Februar 2020 (KB 01.02.2020)
 Fassung vom 13. Dezember 2019, in Kraft seit 1. Februar 2020 (KB 01.02.2020)
 Fassung vom 13. Dezember 2019, in Kraft seit 1. Februar 2020 (KB 01.02.2020)
 Fassung vom 13. Dezember 2019, in Kraft seit 1. Februar 2020 (KB 01.02.2020)
@@ -564,7 +558,7 @@ Fassung vom 13. Dezember 2019, in Kraft seit 1. Februar 2020 (KB 01.02.2020)
 Fassung vom 13. Dezember 2019, in Kraft seit 1. Februar 2020 (KB 01.02.2020)
 Fassung vom 13. Dezember 2019, in Kraft seit 1. Februar 2020 (KB 01.02.2020)
 Fassung vom 13. Dezember 2019, in Kraft seit 1. Februar 2020 (KB 01.02.2020)
-Eingefügt am 13. Dezember 2019, in Kraft seit 1. Februar 2020 (KB 01.02.2020)
+Fassung vom 13. Dezember 2019, in Kraft seit 1. Februar 2020 (KB 01.02.2020)
 
 8
 
@@ -572,19 +566,28 @@ Abgabe von Gas: Ausführungsbestimmungen
 
 772.500
 
+Eingriffe in plombierte Anlageteile sowie die Betätigung der Hauptabsperrarmatur bleiben - ausser in
+Notfällen - IWB vorbehalten. 78)
+3
+Die Installationsbewilligung wird gemäss § 5 Abs. 3 IWB-Gesetz sowie gemäss den einschlägigen
+Normen des Schweizerischen Vereins des Gas- und Wasserfaches (SVGW) von IWB erteilt. 79)
+4
 In Bezug auf spezielle Hausinstallationen oder spezielle Gasverbrauchseinrichtungen kann IWB an
 Unternehmen innerhalb und ausserhalb ihres Gasversorgungsgebietes auf bestimmte oder unbestimmte Zeit Spezialbewilligungen erteilen, die nur zur Ausführung der darin bezeichneten Arbeiten berechtigen. 80)
-4
+2
 
 VI. 4. Erlöschen der Installationsbewilligung 81)
 § 36
 1
 
 Eine von IWB erteilte Installationsbewilligung erlischt: 82)
-a) 83) wenn das Unternehmen seine Geschäftstätigkeit einstellt;
-b) 84) wenn eine der Voraussetzungen, die für die Erteilung massgebend waren, dahingefallen ist,
-insbesondere wenn die Person, welche über die erforderlichen Fachkenntnisse verfügt hat,
-aus dem Unternehmen ausscheidet.
+a) 83)
+wenn das Unternehmen seine Geschäftstätigkeit einstellt;
+84)
+b)
+wenn eine der Voraussetzungen, die für die Erteilung massgebend waren, dahingefallen
+ist, insbesondere wenn die Person, welche über die erforderlichen Fachkenntnisse verfügt
+hat, aus dem Unternehmen ausscheidet.
 
 2
 
@@ -609,6 +612,8 @@ eine entsprechende Installationsbewilligung verfügen, diese Arbeiten ausführen
 Bedarf die Ausführung einer Installation zusätzlicher Bewilligungen, so ist die Einholung dieser Bewilligungen vor Ausführung Sache der Grund- bzw. Hauseigentümerschaft. 92)
 1
 
+78)
+79)
 80)
 81)
 82)
@@ -623,6 +628,8 @@ Bedarf die Ausführung einer Installation zusätzlicher Bewilligungen, so ist di
 91)
 92)
 
+Fassung vom 13. Dezember 2019, in Kraft seit 1. Februar 2020 (KB 01.02.2020)
+Eingefügt am 13. Dezember 2019, in Kraft seit 1. Februar 2020 (KB 01.02.2020)
 Eingefügt am 13. Dezember 2019, in Kraft seit 1. Februar 2020 (KB 01.02.2020)
 Fassung vom 13. Dezember 2019, in Kraft seit 1. Februar 2020 (KB 01.02.2020)
 Fassung vom 13. Dezember 2019, in Kraft seit 1. Februar 2020 (KB 01.02.2020)
@@ -960,10 +967,19 @@ Treten in einer Hausinstallation oder bei Gasverbrauchseinrichtungen Gasverluste
 IX. Gasapparate 146)
 IX. 1. Umschreibung
 § 53 147)
+
+…
+
 IX. 2. Apparatezulassung
 § 54 148)
+
+…
+
 IX. 3. Arbeiten an den Apparaten
 § 55 149)
+
+…
+
 IX. 4. Unterhalt
 § 56 150)
 
@@ -977,6 +993,8 @@ IX. 4. Unterhalt
 148)
 149)
 150)
+
+…
 
 Fassung vom 13. Dezember 2019, in Kraft seit 1. Februar 2020 (KB 01.02.2020)
 Fassung vom 13. Dezember 2019, in Kraft seit 1. Februar 2020 (KB 01.02.2020)
@@ -1066,10 +1084,12 @@ X. 4. Einschränkung der Gaslieferung
 IWB kann die Gaslieferung insbesondere in folgenden Fällen einschränken oder vorübergehend einstellen: 159)
 a)
 Ausführung von Unterhalts- und Erweiterungsarbeiten;
-b) Betriebsstörungen;
+b)
+Betriebsstörungen;
 c)
 Mangel an Energie;
-d) höhere Gewalt;
+d)
+höhere Gewalt;
 e)
 andere aussergewöhnliche Ereignisse.
 1
@@ -1080,15 +1100,19 @@ X. 5. Verweigerung der Gaslieferung
 
 IWB kann die Lieferung von Gas in folgenden Fällen verweigern: 160)
 a)
-wenn die Benützerin oder der Benützer trotz Ermahnung Einrichtungen verwendet, die den
-geltenden Vorschriften nicht entsprechen;
-b) wenn die Benützerin oder der Benützer rechts- oder tarifwidrig Gas bezieht;
-c) 161) wenn IWB oder deren Beauftragte trotz Ermahnung das Zutrittsrecht (§7), insbesondere zu
-den Messeinrichtungen und Hausinstallationen, verweigert oder verunmöglicht wird;
+wenn die Benützerin oder der Benützer trotz Ermahnung Einrichtungen verwendet, die
+den geltenden Vorschriften nicht entsprechen;
+b)
+wenn die Benützerin oder der Benützer rechts- oder tarifwidrig Gas bezieht;
+161)
+c)
+wenn IWB oder deren Beauftragte trotz Ermahnung das Zutrittsrecht (§7), insbesondere
+zu den Messeinrichtungen und Hausinstallationen, verweigert oder verunmöglicht wird;
 162)
-d) wenn nach der zweiten Mahnung eine rechtskräftig festgesetzte Gebühr nicht bezahlt wird,
-sofern die Einstellung der Lieferung für Dritte, die in keinem Benützungsverhältnis zu IWB
-stehen, keine unzumutbare Härte bedeutet.
+d)
+wenn nach der zweiten Mahnung eine rechtskräftig festgesetzte Gebühr nicht bezahlt
+wird, sofern die Einstellung der Lieferung für Dritte, die in keinem Benützungsverhältnis
+zu IWB stehen, keine unzumutbare Härte bedeutet.
 
 Die Einstellung der Gaslieferung befreit die Benützerin oder den Benützer nicht von der Erfüllung aller Verbindlichkeiten gegenüber IWB. 163)
 2
@@ -1168,9 +1192,11 @@ Nach Ablauf der Zahlungsfrist kann ein Verzugszins von 5% erhoben werden. 174)
 3
 Für nicht rechtzeitig bezahlte Rechnungen können Mahngebühren und Umtriebsgebühren für Inkassomassnahmen erhoben werden.
 Diese betragen:
-a) 175) Erste Mahnung
+a) 175)
+Erste Mahnung
 gebührenfrei
-b) 176) Mahngebühren ab zweiter Mahnung
+b) 176)
+Mahngebühren ab zweiter Mahnung
 je Fr. 40
 177)
 c)
@@ -1227,12 +1253,23 @@ Die §§ 66 und 67 sind auch in Bezug auf die Anschlussgebühren anwendbar.
 XII. Installationsbewilligungen 180)
 XII. 1. Erteilung einer Installationsbewilligung
 § 69 181)
+
+…
+
 XII. 2. Erlöschen der Installationsbewilligung
 § 70 182)
+
+…
+
 XII. 3. Entzug der Installationsbewilligung
 § 71 183)
+
+…
+
 XII. 4. Spezialbewilligung
 § 72 184)
+
+…
 
 XIII. Besondere Vereinbarungen und ergänzende Vorschriften
 XIII. 1. Besondere Bedingungen und Vereinbarungen
@@ -1274,7 +1311,6 @@ Abgabe von Gas: Ausführungsbestimmungen
 772.500
 
 XIV. Schlussbestimmungen
-
 Diese Ausführungsbestimmungen sind zu publizieren; sie werden am 1. Januar 2012 wirksam. 187) Die
 Gebührentarife im Anhang sind gemäss § 28 Abs. 5 IWB-Gesetz vom Regierungsrat zu genehmigen.
 
@@ -1284,133 +1320,152 @@ Publiziert am 4. 2. 2012.
 
 19
 
+Anhang 772.500
+
 Abgabe von Gas: Ausführungsbestimmungen
 
-Anhang
-
-772.500
-
-Anhang (§§ 27 ff. und § 35)1)
-
-1. Anschlussgebühren (§§ 27 ff.)
+Anhang Kosten 1)
+Anschlussgebühren (§§ 27 ff.)
 (pauschale Kostenbestandteile für Anschlussleitungen)
-1.1. Fälle ohne Tiefbauarbeiten
+1. Fälle ohne Bauarbeiten
 Rohrleitungslänge
 
-Nominaler Rohrinnendurchmesser bis DN
-50
-Fr.
+Nominaler Rohrinnendurchmesser bis DN 50
+
+Länge
+
+Betrag
 
 1m
+
+Fr.
+
+2m
+
+Fr. 1‘020
+
+3m
+
+Fr. 1‘140
+
+4m
+
+Fr. 1‘260
+
+5m
+
+Fr. 1‘380
+
+6m
+
+Fr. 1‘500
+
+7m
+
+Fr. 1‘620
+
+8m
+
+Fr. 1‘740
+
+9m
+
+Fr. 1‘860
+
+10 m
+
+Fr. 1‘980
+
+jeder weitere Meter
+
+Fr.
 
 900
 
-2m
-
-1‘020
-
-3m
-
-1‘140
-
-4m
-
-1‘260
-
-5m
-
-1‘380
-
-6m
-
-1‘500
-
-7m
-
-1‘620
-
-8m
-
-1‘740
-
-9m
-
-1‘860
-
-10 m
-
-1‘980
-
-jeder weitere Meter
-
 120
 
-Die Anschlussleitungslängen werden jeweils auf einen Meter aufgerundet.
-Für grössere Rohrdurchmesser als DN 50 werden die pauschalen Kostenbeiträge jeweils aufgrund der verbindlichen Projektunterlagen kalkuliert.
+Die Rohrleitungslängen werden jeweils auf einen Meter aufgerundet.
+Für Rohrinnendurchmesser grösser DN 50 werden die pauschalen Kostenbeiträge jeweils aufgrund der
+verbindlichen Projektunterlagen kalkuliert.
+IWB ist berechtigt, voraussichtlich unwirtschaftliche Anschlüsse abzulehnen, sofern die Interessentin
+oder der Interessent nicht bereit ist, die Kosten selbst zu übernehmen.
+Hierbei gilt insbesondere, dass die Kosten der Anschlussleitungen, die dem ausschliesslichen Zweck
+der Durchleitung von Kochgas oder Gas für Durchlauferhitzer dienen, auf Vollkostenbasis berechnet
+werden.
 
 1)
 
-Anhang in der Fassung des VRB vom 22. 6. 2016 (wirksam seit 1. 1. 2017).
+Anhang in der Fassung des VRB vom 21. 2. 2020 (in Kraft seit 1. 7. 2020).
 
 1
 
-772.500 Anhang
+Anhang 772.500
 
-Energie- und Wasserversorgung
+Abgabe von Gas: Ausführungsbestimmungen
 
-1.2. Fälle mit Bauarbeiten im normalen Baugrund mit Erd- oder Asphaltoberfläche
+2. Fälle mit Bauarbeiten im normalen Baugrund mit Erd- oder Asphaltoberfläche
 Rohrleitungslänge
 
-Nominaler Rohrinnendurchmesser bis DN
-50
-Fr.
+Nominaler Rohrinnendurchmesser bis DN 50
+
+Länge
+
+Betrag
 
 1m
 
-2‘400
+Fr. 2‘400
 
 2m
 
-2‘700
+Fr. 2‘700
 
 3m
 
-3‘000
+Fr. 3‘000
 
 4m
 
-3‘300
+Fr. 3‘300
 
 5m
 
-3‘600
+Fr. 3‘600
 
 6m
 
-3‘900
+Fr. 3‘900
 
 7m
 
-4‘200
+Fr. 4‘200
 
 8m
 
-4‘500
+Fr. 4‘500
 
 9m
 
-4‘800
+Fr. 4‘800
 
 10 m
 
-5‘100
+Fr. 5‘100
 
 jeder weitere Meter
 
+Fr.
+
 300
 
-Die Anschlussleitungslängen werden jeweils auf einen Meter aufgerundet.
-Für grössere Rohrdurchmesser als DN 50 werden die pauschalen Kostenbeiträge jeweils aufgrund der verbindlichen Projektunterlagen kalkuliert.
+Die Rohrleitungslängen werden jeweils auf einen Meter aufgerundet.
+Für Rohrinnendurchmesser grösser DN 50 werden die pauschalen Kostenbeiträge jeweils aufgrund der
+verbindlichen Projektunterlagen kalkuliert.
 Für Anschlussleitungen mit spezieller Verlegungsart oder Leitungsführung gilt § 31.
+IWB ist berechtigt, voraussichtlich unwirtschaftliche Anschlüsse abzulehnen, sofern die Interessentin
+oder der Interessent nicht bereit ist, die Kosten selbst zu übernehmen.
+Hierbei gilt insbesondere, dass die Kosten der Anschlussleitungen, die dem ausschliesslichen Zweck
+der Durchleitung von Kochgas oder Gas für Durchlauferhitzer dienen, auf Vollkostenbasis berechnet
+werden.
 
 2
