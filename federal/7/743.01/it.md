@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/853"
 title: "Legge federale del 23 giugno 2006 sugli impianti a fune adibiti al trasporto di persone (Legge sugli impianti a fune, LIFT)"
 short: "LIFT"
 lang: "it"
-version: "2018-08-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/853/20180814/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-853-20180814-it-pdf-a.pdf"
+version: "2020-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/853/20200701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-853-20200701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli impianti a fune adibiti al trasporto di persone
 743.01
 
 (Legge sugli impianti a fune, LIFT)
-del 23 giugno 2006 (Stato 14 agosto 2018)
+del 23 giugno 2006 (Stato 1° luglio 2020)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 87 della Costituzione federale1;
@@ -99,13 +99,29 @@ un’autorizzazione di esercizio.
 
 ne per il trasporto di persone secondo la legge sul trasporto viaggiatori, in particolare
 una sciovia o una piccola funivia, necessita di un’autorizzazione cantonale.
+2bis Su proposta dell’autorità cantonale competente, gli impianti a fune e gli impianti
+accessori che necessitano di un’autorizzazione cantonale possono essere autorizzati
+dall’UFT se sono realizzati insieme a un impianto a fune di cui al capoverso 1 e:
+
+a.
+
+la valutazione globale della compatibilità ambientale o territoriale ne risulta
+notevolmente facilitata; o
+
+b.
+
+la delega della competenza comporta chiari vantaggi per il richiedente.5
+
+2ter L’autorizzazione secondo il capoverso 2bis lascia impregiudicata la competenza
+cantonale concernente la vigilanza in fase d’esercizio, nonché il rinnovo e il ritiro
+dell’autorizzazione di esercizio.6
 3 La costruzione e l’esercizio degli impianti a fune sono autorizzati soltanto nella
 
 misura in cui essi siano sicuri per l’essere umano, compatibili con le esigenze ambientali e conformi alla pianificazione del territorio.
 4 Chi intende costruire e gestire un impianto a fune è responsabile dell’adeguata for-
 
 mazione del personale addetto alla sicurezza. Il Consiglio federale disciplina i particolari.
-5 …5
+5 ...7
 
 Art. 4
 
@@ -114,10 +130,36 @@ Requisiti essenziali e norme tecniche
 1 Il Consiglio federale determina in un’ordinanza i requisiti essenziali; a tal fine
 
 tiene conto del diritto internazionale.
-2 In tal ambito, l’UFT, d’intesa con la Segreteria di Stato dell’economia6 e dopo aver
 
+3
+4
+
+5
+6
+7
+
+2
+
+[RU 1993 3128, 1997 2452 all. ch. 6, 1998 2859, 2000 2877 ch. I 2. RU 2009 5631
+art. 64]. Vedi ora: la LF del 20 mar. 2009 sul trasporto di viaggiatori (RS 745.1).
+Nuova espr. giusta il n. II 18 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2,
+in vigore dal 1° gen. 2010 (RU 2009 5597 5629; FF 2005 2183, 2007 2457). Di detta
+mod. é tenuto conto in tutto il presente testo.
+Introdotto dal n. I 7 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura
+ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
+Introdotto dal n. I 7 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura
+ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
+Abrogato dal n. I 8 della LF del 17 mar. 2017 sul programma di stabilizzazione 2017–
+2019, con effetto dal 1° gen. 2018 (RU 2017 5205; FF 2016 4135).
+
+Legge sugli impianti a fune
+
+743.01
+
+2 In tal ambito, l’UFT, d’intesa con la Segreteria di Stato dell’economia8 e dopo aver
 consultato i Cantoni e le cerchie interessate, designa le norme tecniche atte a concretizzare i requisiti essenziali. Per quanto possibile, definisce norme armonizzate sul
 piano internazionale.
+
 Art. 5
 
 Adempimento dei requisiti essenziali
@@ -130,36 +172,14 @@ requisiti essenziali sono adempiuti.
 
 pianto a fune è allestito o fabbricato conformemente alle norme tecniche, si presume
 che i requisiti essenziali siano adempiuti.
-3
-4
-
-5
-6
-
-2
-
-[RU 1993 3128, 1997 2452 all. ch. 6, 1998 2859, 2000 2877 ch. I 2. RU 2009 5631
-art. 64]. Vedi ora: la LF del 20 mar. 2009 sul trasporto di viaggiatori (RS 745.1).
-Nuova espr. giusta il n. II 18 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2,
-in vigore dal 1° gen. 2010 (RU 2009 5597 5629; FF 2005 2183, 2007 2457). Di detta
-mod. é tenuto conto in tutto il presente testo.
-Abrogato dal n. I 8 della LF del 17 mar. 2017 sul programma di stabilizzazione 2017–
-2019, con effetto dal 1° gen. 2018 (RU 2017 5205; FF 2016 4135).
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
-cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937).
-
-L sugli impianti a fune
-
-743.01
-
 3 Chi mette in servizio un impianto a fune o immette in commercio sottosistemi o
 
 componenti di sicurezza di un impianto a fune non conformi alle norme tecniche
 deve poter dimostrare che i requisiti essenziali sono adempiuti in altro modo.
 4 Qualora non siano stati stabiliti requisiti essenziali, si deve poter dimostrare che
-
 l’impianto a fune, il sottosistema o la componente di sicurezza è stato fabbricato
 secondo le regole tecniche riconosciute.
+
 Art. 6
 
 Valutazione degli aspetti rilevanti ai fini della sicurezza
@@ -168,9 +188,7 @@ Valutazione degli aspetti rilevanti ai fini della sicurezza
 
 in materia di sicurezza in funzione dei rischi e sulla base di perizie sulla sicurezza o
 di rilevamenti per campione.
-2 L’autorità stabilisce per quali aspetti il richiedente deve fornire perizie sulla sicu-
-
-rezza.
+2 L’autorità stabilisce per quali aspetti il richiedente deve fornire perizie sulla sicurezza.
 3 Le perizie sulla sicurezza devono essere elaborate da servizi indipendenti.
 
 Art. 7
@@ -191,8 +209,18 @@ Raccolta, trattamento e pubblicazione dei dati
 1 L’UFT è autorizzato a raccogliere e a trattare i dati relativi a imprese di trasporto a
 
 fune necessari all’adempimento dei suoi compiti di vigilanza e ai fini delle statistiche ufficiali.
-2 L’UFT può raccogliere e trattare i dati di persone necessari al rilascio di documenti
+8
 
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937).
+
+3
+
+743.01
+
+Impianti a fune
+
+2 L’UFT può raccogliere e trattare i dati di persone necessari al rilascio di documenti
 di legittimazione.
 3 Dopo aver esaminato la proporzionalità del provvedimento, l’UFT può pubblicare
 
@@ -205,12 +233,6 @@ la revoca di un’autorizzazione.
 5 Il Consiglio federale disciplina i dettagli della raccolta, del trattamento e della pub-
 
 blicazione dei dati.
-
-3
-
-743.01
-
-Impianti a fune
 
 Sezione 2:
 Costruzione di impianti a fune soggetti a concessione federale
@@ -226,7 +248,7 @@ modo sproporzionato l’impresa di trasporto a fune nell’adempimento dei suoi 
 2 Contemporaneamente
 
 all’approvazione dei piani è rilasciata la corrispondente
-concessione per il trasporto di persone secondo la legge del 18 giugno 19937 sul
+concessione per il trasporto di persone secondo la legge del 18 giugno 19939 sul
 trasporto viaggiatori.
 
 3 L’approvazione dei piani è rilasciata quando:
@@ -246,12 +268,25 @@ le condizioni di rilascio della concessione per il trasporto di persone sono
 adempiute.
 
 4 I bisogni dei disabili devono essere presi in considerazione ai sensi della legge del
-
-13 dicembre 20028 sui disabili.
+13 dicembre 200210 sui disabili.
 5 Le procedure d’approvazione dei piani devono essere svolte speditamente da tutte
 
 le autorità coinvolte. Il Consiglio federale stabilisce termini a tal fine.
+
+9
+10
+
+4
+
+[RU 1993 3128, 1997 2452 all. n. 6, 1998 2859, 2000 2877 n. I 2. RU 2009 5631 art. 64].
+Vedi ora la LF del 20 mar. 2009 sul trasporto di viaggiatori (RS 745.1).
+RS 151.3
+
+Legge sugli impianti a fune
+
 Art. 10
+
+743.01
 
 Impianti accessori
 
@@ -268,20 +303,7 @@ documenti richiesti.
 2 L’UFT verifica se il dossier è completo e, se del caso, ne chiede il completamento.
 3 Il Consiglio federale determina i documenti che il richiedente deve presentare.
 
-7
-8
-
-4
-
-[RU 1993 3128, 1997 2452 all. n. 6, 1998 2859, 2000 2877 n. I 2. RU 2009 5631 art. 64].
-Vedi ora la LF del 20 mar. 2009 sul trasporto di viaggiatori (RS 745.1).
-RS 151.3
-
-L sugli impianti a fune
-
 Art. 12
-
-743.01
 
 Consultazione, pubblicazione e deposito dei piani
 
@@ -299,10 +321,9 @@ Opposizione
 1 Chiunque
 
 ha qualità di parte secondo le disposizioni della legge federale del
-20 dicembre 19689 sulla procedura amministrativa o della legge federale del
-20 giugno 193010 sull’espropriazione può, durante il termine di deposito dei piani,
+20 dicembre 196811 sulla procedura amministrativa o della legge federale del
+20 giugno 193012 sull’espropriazione può, durante il termine di deposito dei piani,
 fare opposizione presso l’UFT.
-
 2 I Comuni tutelano i propri interessi mediante opposizione.
 3 Chi non fa opposizione è escluso dal seguito della procedura.
 
@@ -312,13 +333,27 @@ Accentramento delle procedure decisionali nell’Amministrazione
 federale
 
 Il seguito della procedura in seno all’Amministrazione federale si svolge conformemente all’accentramento delle procedure decisionali di cui agli articoli 62a segg.
-della legge federale del 21 marzo 199711 sull’organizzazione del Governo e
+della legge federale del 21 marzo 199713 sull’organizzazione del Governo e
 dell’Amministrazione.
 Art. 15
 
 Procedura semplificata
 
 1 La procedura semplificata si applica:
+
+11
+12
+13
+
+RS 172.021
+RS 711
+RS 172.010
+
+5
+
+743.01
+
+Impianti a fune
 
 a.
 
@@ -335,35 +370,22 @@ dettaglio eventualmente prevista in sede di approvazione dei piani.
 3 L’UFT può ordinare il picchettamento.
 4 La domanda non è né pubblicata né depositata pubblicamente.
 5 L’UFT sottopone il progetto agli interessati, sempreché questi ultimi non abbiano
+
 dato previamente il loro consenso scritto, concedendo loro un termine di opposizione di 30 giorni.
-
-9
-10
-11
-
-RS 172.021
-RS 711
-RS 172.010
-
-5
-
-743.01
-
-Impianti a fune
-
 6 L’UFT può chiedere un parere a Cantoni e Comuni. Assegna un termine adeguato
+
 a tal fine.
 7 Per il resto, si applicano le disposizioni sulla procedura ordinaria; in caso di dub-
 
 bio, si applica quest’ultima.
-Art. 15a12
+Art. 15a14
 
 Modifica di impianti a fune non soggetta ad approvazione
 o autorizzazione
 
 1 Gli impianti a fune possono essere modificati senza obbligo di approvazione e di
-
 autorizzazione, se:
+
 a.
 
 non sono lesi interessi degni di protezione concernenti la pianificazione del
@@ -376,15 +398,43 @@ del diritto federale.
 
 2 In caso di dubbio, si applica la procedura semplificata.
 3 Il Consiglio federale determina quali modifiche possono essere apportate senza
-
 approvazione e autorizzazione.
-Art. 16
+
+Art. 1615
 
 Diritto applicabile
 
-La procedura di approvazione dei piani è retta, in subordine, dalla legge federale del
-20 dicembre 195713 sulle ferrovie (Lferr) e dalla legge federale del 20 giugno 193014
-sull’espropriazione.
+1 La procedura di approvazione dei piani è retta, in subordine, dalla legge federale
+
+del 20 dicembre 195716 sulle ferrovie (Lferr) e dalla legge federale del 20 giugno
+193017 sulla espropriazione.
+
+14
+15
+16
+17
+
+6
+
+Introdotto dal n. I 8 della LF del 17 mar. 2017 sul programma di stabilizzazione 2017–
+2019, in vigore dal dal 1° gen. 2018 (RU 2017 5205; FF 2016 4135).
+Nuovo testo giusta il n. I 7 della LF del 28 set. 2018 sull’organizzazione
+dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
+RS 742.101
+RS 711
+
+Legge sugli impianti a fune
+
+743.01
+
+2 Gli
+
+investimenti nell’infrastruttura di impianti a fune beneficiari di indennità
+federali e cantonali secondo gli articoli 28–31c della legge del 20 marzo 200918 sul
+trasporto di viaggiatori sono finanziati attraverso prelievi dal fondo di cui all’articolo 1 della legge del 21 giugno 201319 sul Fondo per l’infrastruttura ferroviaria. Il
+finanziamento avviene mediante contributi a fondo perso.
+
+3 Il Consiglio federale stabilisce in quale misura i costi d’investimento sono considerati costi dell’infrastruttura.
 
 Sezione 3: Esercizio
 Art. 17
@@ -409,22 +459,8 @@ profilo dei rischi ai sensi dell’articolo 6. Determina gli aspetti per i quali
 
 a.
 
-12
-13
-14
-
-6
-
 è fornita la prova circa la sicurezza ed esistono le necessarie perizie sulla
 sicurezza;
-Introdotto dal n. I 8 della LF del 17 mar. 2017 sul programma di stabilizzazione 2017–
-2019, in vigore dal dal 1° gen. 2018 (RU 2017 5205; FF 2016 4135).
-RS 742.101
-RS 711
-
-L sugli impianti a fune
-
-743.01
 
 b.
 
@@ -447,27 +483,54 @@ salvataggio, e vi è personale formato a tal fine.
 4 Le autorizzazioni di esercizio degli impianti a fune che beneficiano di una conces-
 
 sione sono di regola rilasciate per una durata indeterminata. L’autorizzazione di
-esercizio decade tuttavia con la scadenza della concessione.15
+esercizio decade tuttavia con la scadenza della concessione.20
+
+18
+19
+20
+
+RS 745.1
+RS 742.140
+Nuovo testo giusta il n. I 8 della LF del 17 mar. 2017 sul programma di stabilizzazione
+2017–2019, in vigore dal dal 1° gen. 2018 (RU 2017 5205; FF 2016 4135).
+
+7
+
+743.01
+
+Impianti a fune
+
+Art. 17a21
+
+Ritiro
+
+1 L’UFT ritira l’autorizzazione d’esercizio del tutto o in parte, in ogni momento e
+
+senza diritto di indennizzo, qualora:
+a.
+
+le condizioni vigenti al momento del suo rilascio non siano più soddisfatte; o
+
+b.
+
+le condizioni vigenti al momento del suo ritiro non siano soddisfatte e la
+sicurezza lo esiga.
+
+2 Può ritirare l’autorizzazione d’esercizio del tutto o in parte, in ogni momento e
+
+senza diritto di indennizzo, qualora l’impresa di trasporto a fune violi ripetutamente
+o gravemente la legge o l’autorizzazione.
 Art. 18
 
 Obbligo di diligenza
 
 Il titolare dell’autorizzazione d’esercizio è responsabile della sicurezza dell’esercizio. Deve segnatamente provvedere a una manutenzione dell’impianto a fune tale da
 garantirne la sicurezza in ogni momento.
-Art. 18a16
+Art. 18a22
 
 Diritto applicabile
 
-La Lferr17 si applica per analogia a:
-a.
-
-l’inchiesta indipendente in caso di incidenti (art. 15 Lferr);
-
-b.
-
-il finanziamento dell’infrastruttura (art. 49–57 Lferr);
-
-c.18 ...
+L’articolo 15 Lferr23 si applica per analogia all’inchiesta indipendente sugli incidenti.
 Art. 19
 
 Smantellamento dell’impianto a fune
@@ -476,36 +539,39 @@ Se l’esercizio di un impianto a fune cessa definitivamente, l’impianto dev�
 smantellato a spese del proprietario. L’autorità competente decide in qual misura
 dev’essere ripristinato lo stato anteriore.
 
-15
-16
-
-17
-18
-
-Nuovo testo giusta il n. I 8 della LF del 17 mar. 2017 sul programma di stabilizzazione
-2017–2019, in vigore dal dal 1° gen. 2018 (RU 2017 5205; FF 2016 4135).
-Introdotto dal n. II 18 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2
-(RU 2009 5597; FF 2005 2183, 2007 2457). Nuovo testo giusta il n. I 6 della LF del
-16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013
-(RU 2012 5619, 2013 1603; FF 2011 823).
-RS 742.101
-Abrogata dal n. 4 dell’all. alla LF del 26 set. 2014, con effetto dal 1° gen. 2016
-(RU 2015 3205; FF 2013 6175).
-
-7
-
-743.01
-
-Impianti a fune
-
 Sezione 4: Responsabilità e obbligo di assicurazione
-Art. 2019
+Art. 2024
 
 Responsabilità
 
 La responsabilità del gestore di un impianto a fune è retta dagli articoli 40b–40f
-Lferr20.
+Lferr25.
+
+21
+22
+
+23
+24
+25
+
+8
+
+Introdotto dal n. I 7 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura
+ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
+Introdotto dal n. II 18 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2
+(RU 2009 5597; FF 2005 2183, 2007 2457). Nuovo testo giusta il n. I 7 della LF del 28
+set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020
+(RU 2020 1889; FF 2016 7711).
+RS 742.101
+Nuovo testo giusta il n. I 4 della LF del 19 dic. 2008 (modifiche del diritto dei trasporti),
+in vigore dal 1° gen. 2010 (RU 2009 5973; FF 2007 3997).
+RS 742.101
+
+Legge sugli impianti a fune
+
 Art. 21
+
+743.01
 
 Obbligo di assicurazione
 
@@ -546,12 +612,6 @@ Art. 22
 Autorità di vigilanza
 
 L’autorità di vigilanza è:
-
-19
-20
-
-8
-
 a.
 
 l’UFT per gli impianti a fune soggetti a concessione federale;
@@ -560,15 +620,7 @@ b.
 
 l’autorità cantonale competente per gli altri impianti a fune.
 
-Nuovo testo giusta il n. I 4 della LF del 19 dic. 2008 (modifiche del diritto dei trasporti),
-in vigore dal 1° gen. 2010 (RU 2009 5973; FF 2007 3997).
-RS 742.101
-
-L sugli impianti a fune
-
 Art. 23
-
-743.01
 
 Mansioni e competenze dell’autorità di vigilanza
 
@@ -582,6 +634,13 @@ a prove per campionatura.
 
 pianto a fune potrebbe compromettere la sicurezza di persone o beni. Può limitare o
 vietare l’esercizio dell’impianto.
+
+9
+
+743.01
+
+Impianti a fune
+
 Art. 24
 
 Obbligo di notifica e di collaborazione
@@ -595,7 +654,7 @@ presentare tutta la documentazione. Deve concedere all’autorità di vigilanza 
 accesso a tutte le parti dell’impianto a fune e coadiuvarla a titolo gratuito nelle
 attività di esame e di controllo.
 
-Sezione 5a:21
+Sezione 5a:26
 Attività rilevanti per la sicurezza nel settore degli impianti a fune
 Art. 24a
 
@@ -612,13 +671,9 @@ Accertamento dell’inidoneità a prestare servizio
 1 Le persone che svolgono un’attività rilevante per la sicurezza nel settore degli
 
 impianti a fune possono essere sottoposte a un’analisi alcolemica dell’alito.
-2 Se palesa indizi di inidoneità a prestare servizio che non vanno o non vanno uni-
-
-camente ricondotti all’influsso dell’alcol, la persona interessata può essere sottoposta ad altri esami preliminari, segnatamente all’esame dell’urina, della saliva, del
+2 Se palesa indizi di inidoneità a prestare servizio che non vanno o non vanno unicamente ricondotti all’influsso dell’alcol, la persona interessata può essere sottoposta ad altri esami preliminari, segnatamente all’esame dell’urina, della saliva, del
 sudore, dei capelli e delle unghie.
 3 È ordinata una prova del sangue se:
-
-21
 
 a.
 
@@ -627,15 +682,6 @@ vi sono indizi di inidoneità a prestare servizio; o
 b.
 
 la persona interessata si oppone o si sottrae all’esecuzione dell’analisi alcolemica dell’alito o vanifica lo scopo di questa misura.
-
-Introdotta dal n. 4 dell’all. alla LF del 26 set. 2014, in vigore dal 1° gen. 2016
-(RU 2015 3205; FF 2013 6175).
-
-9
-
-743.01
-
-Impianti a fune
 
 4 Per motivi gravi la prova del sangue può essere effettuata anche contro la volontà
 della persona sospettata di non essere idonea a prestare servizio. Sono fatti salvi altri
@@ -648,7 +694,19 @@ Divieto di svolgere attività rilevanti per la sicurezza
 Se una persona che svolge un’attività rilevante per la sicurezza nel settore degli
 impianti a fune si trova in uno stato che esclude l’esercizio sicuro di tale attività,
 gliene deve essere vietato l’esercizio fintanto che è necessario.
+
+26
+
+10
+
+Introdotta dall’all. n. 4 della LF del 26 set. 2014, in vigore dal 1° gen. 2016
+(RU 2015 3205; FF 2013 6175).
+
+Legge sugli impianti a fune
+
 Art. 24d
+
+743.01
 
 Competenze
 
@@ -670,7 +728,15 @@ d.
 alla polizia dei trasporti, se ne è incaricata dagli organi competenti secondo
 le lettere a–c.
 
-Art. 24e
+Art. 24e27
+
+Informazione sulla vigilanza
+
+1 L’UFT informa il pubblico sulla sua attività di vigilanza.
+2 La legge del 17 dicembre 200428 sulla trasparenza non si applica ai rapporti concernenti audit, controlli d’esercizio e ispezioni dell’UFT e ad altri documenti ufficiali nella misura in cui contengano dati personali riguardanti la sicurezza tecnica o
+dell’esercizio.
+
+Art. 24f29
 
 Disposizioni di esecuzione
 
@@ -706,21 +772,29 @@ lettera a.
 2 Il Consiglio federale definisce le attività rilevanti per la sicurezza nel settore degli
 
 impianti a fune.
+27
+28
+29
 
-10
+Introdotto dal n. I 7 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura
+ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
+RS 152.3
+Originario art 24e.
 
-L sugli impianti a fune
+11
 
 743.01
 
+Impianti a fune
+
 Sezione 6: Disposizioni penali
-Art. 2522
+Art. 2530
 
 Delitti
 
 1 È punito con una pena detentiva fino a tre anni o con una pena pecuniaria chiun-
 
-que, intenzionalmente:23
+que, intenzionalmente:31
 a.
 
 costruisce o fa costruire un impianto a fune senza la necessaria approvazione
@@ -736,7 +810,7 @@ gestisce o fa gestire un impianto a fune senza l’autorizzazione d’esercizio
 2 Se l’autore ha agito per negligenza, la pena è una pena pecuniaria fino a 180 ali-
 
 quote giornaliere.
-Art. 25a24
+Art. 25a32
 
 Contravvenzioni
 
@@ -744,11 +818,10 @@ Contravvenzioni
 
 genza, contravviene all’obbligo di diligenza (art. 18), all’obbligo di notifica (art. 24
 cpv. 1) o all’obbligo di collaborazione (art. 24 cpv. 2).
-2 Il
-
-Consiglio federale può dichiarare punibili le violazioni delle disposizioni
+2 Il Consiglio federale può dichiarare punibili le violazioni delle disposizioni
 d’esecuzione.
-Art. 25b25
+
+Art. 25b33
 
 Svolgimento di un’attività rilevante per la sicurezza in uno stato non
 idoneo a prestare servizio
@@ -758,35 +831,35 @@ idoneo a prestare servizio
 degli impianti a fune è punito con la multa. È punito con una pena detentiva fino a
 tre anni o con una pena pecuniaria se si riscontra un’alcolemia qualificata.
 2 Chiunque a causa dell’influsso di stupefacenti o di medicamenti o per altri motivi
-
 non è idoneo a prestare servizio ai sensi dell’articolo 24a e in questo stato svolge
 un’attività rilevante per la sicurezza nel settore degli impianti a fune è punito con
 una pena detentiva fino a tre anni o con una pena pecuniaria.
 3 Il superiore che intenzionalmente induce a un reato ai sensi del capoverso 1 o 2 o
+
 non lo impedisce secondo le sue possibilità sottostà alla stessa comminatoria di
 pena.
 
-22
-23
-24
-25
+30
+31
+32
+33
 
-Nuovo testo giusta il n. 4 dell’all. alla LF del 26 set. 2014, in vigore dal 1° gen. 2016
+12
+
+Nuovo testo giusta l’all. n. 4 della LF del 26 set. 2014, in vigore dal 1° gen. 2016
 (RU 2015 3205; FF 2013 6175).
 La correzione del 21 giu. 2017 della C. Red. dell’AF, pubblicata il 4 lug. 2017, concerne
 solamente il testo francese (RU 2017 3671).
-Introdotto dal n. 4 dell’all. alla LF del 26 set. 2014, in vigore dal 1° gen. 2016
+Introdotto dall’all. n. 4 della LF del 26 set. 2014, in vigore dal 1° gen. 2016
 (RU 2015 3205; FF 2013 6175).
-Introdotto dal n. 4 dell’all. alla LF del 26 set. 2014, in vigore dal 1° gen. 2016
+Introdotto dall’all. n. 4 della LF del 26 set. 2014, in vigore dal 1° gen. 2016
 (RU 2015 3205; FF 2013 6175).
 
-11
+Legge sugli impianti a fune
+
+Art. 25c34
 
 743.01
-
-Impianti a fune
-
-Art. 25c26
 
 Elusione di misure per accertare l’inidoneità a prestare servizio
 
@@ -798,25 +871,25 @@ potessero esserlo, oppure si oppone o si sottrae a un’ulteriore visita medica 
 vanifica lo scopo di queste misure, è punito con una pena detentiva fino a tre anni o
 con una pena pecuniaria.
 2 Il superiore che intenzionalmente induce a un reato ai sensi del capoverso 1 o non
-
 lo impedisce secondo le sue possibilità sottostà alla stessa comminatoria di pena.
-Art. 25d27
+
+Art. 25d35
 
 Perseguimento d’ufficio
 
-I reati previsti dal Codice penale28 sono perseguiti d’ufficio se sono commessi
+I reati previsti dal Codice penale36 sono perseguiti d’ufficio se sono commessi
 contro le seguenti persone durante il loro servizio:
 a.
 
 gli impiegati delle imprese di trasporto a fune titolari di un’autorizzazione
 secondo l’articolo 3 capoverso 1 o 2 della presente legge o di una concessione o autorizzazione secondo gli articoli 6–8 della legge del 20 marzo
-200929 sul trasporto di viaggiatori;
+200937 sul trasporto di viaggiatori;
 
 b.
 
 le persone incaricate di un compito in luogo degli impiegati di cui alla lettera a.
 
-Art. 25e30
+Art. 25e38
 
 Perseguimento penale
 
@@ -830,13 +903,11 @@ Disposizioni del Consiglio federale
 Il Consiglio federale, dopo aver consultato i Cantoni e le cerchie interessate, emana
 le disposizioni d’esecuzione. Emana inoltre prescrizioni concernenti:
 
-26
-27
-28
-29
-30
-
-12
+34
+35
+36
+37
+38
 
 a.
 
@@ -847,20 +918,21 @@ b.
 
 la procedura atta a verificare la conformità degli impianti a fune, delle componenti di sicurezza e dei sottosistemi con i requisiti essenziali;
 
-Introdotto dal n. 4 dell’all. alla LF del 26 set. 2014, in vigore dal 1° gen. 2016
+Introdotto dall’all. n. 4 della LF del 26 set. 2014, in vigore dal 1° gen. 2016
 (RU 2015 3205; FF 2013 6175).
-Introdotto dal n. 4 dell’all. alla LF del 26 set. 2014, in vigore dal 1° gen. 2016
+Introdotto dall’all. n. 4 della LF del 26 set. 2014, in vigore dal 1° gen. 2016
 (RU 2015 3205; FF 2013 6175).
 RS 311.0
 RS 745.1
-Introdotto dal n. 4 dell’all. alla LF del 26 set. 2014, in vigore dal 1° gen. 2016
+Introdotto dall’all. n. 4 della LF del 26 set. 2014, in vigore dal 1° gen. 2016
 (RU 2015 3205; FF 2013 6175).
 
-L sugli impianti a fune
-
-c.
+13
 
 743.01
+c.
+
+Impianti a fune
 
 la procedura di riconoscimento dei servizi indipendenti incaricati di effettuare le valutazioni di conformità.
 
@@ -884,9 +956,9 @@ Disposizioni transitorie
 1 Le domande pendenti al momento dell’entrata in vigore della presente legge sono
 
 trattate secondo il diritto anteriore dall’autorità competente in virtù del medesimo.
-2 …31
+2 ...39
 
-Art. 29a32
+Art. 29a40
 
 Disposizione transitoria della modifica del 17 marzo 2017
 
@@ -900,12 +972,14 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 200733
+Data dell’entrata in vigore: 1° gennaio 200741
 
-31
-32
+39
+40
 
-33
+41
+
+14
 
 Abrogato dal n. I 8 della LF del 17 mar. 2017 sul programma di stabilizzazione 2017–
 2019, con effetto dal 1° gen. 2018 (RU 2017 5205; FF 2016 4135).
@@ -914,20 +988,23 @@ Introdotto dal n. I 8 della LF del 17 mar. 2017 sul programma di stabilizzazione
 pubbligato il 14 ago. 2018 (RU 2018 3017).
 DCF del 21 dic. 2006.
 
-13
+Legge sugli impianti a fune
 
 743.01
-
-Impianti a fune
-
 Allegato
 (art. 28)
 
 Modifica del diritto vigente
-…34
+...42
 
-34
-
-14
+42
 
 Le mod. possono essere consultate alla RU 2006 5753.
+
+15
+
+743.01
+
+16
+
+Impianti a fune
