@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "292.100"
 title: "Notariatsgesetz des Kantons Basel-Stadt"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/292.100/versions/4661/show_as_json"
+version: "2020-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/292.100/versions/6636/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2803"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Notariatsgesetz des Kantons Basel-Stadt
 
-Vom 18. Januar 2006 (Stand 1. Juli 2016)
+Vom 18. Januar 2006 (Stand 1. Juli 2020)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -149,7 +149,7 @@ beschliesst:
 
 ###### § 15 2. Anzeigen durch Behörden und Dritte
 
-<sup>1</sup> Mitarbeiterinnen und Mitarbeiter des Kantons sind verpflichtet, und jede Person sonst ist berechtigt, bei Kenntnis von Ordnungswidrigkeiten in der Geschäftsführung einer Notarin oder eines Notars der Justizkommission Anzeige zu erstatten.
+<sup>1</sup> Mitarbeiterinnen und Mitarbeiter des Kantons sind verpflichtet, und jede Person sonst ist berechtigt, bei Kenntnis von Ordnungswidrigkeiten in der Geschäftsführung einer Notarin oder eines Notars der Justizkommission[^3] Anzeige zu erstatten.
 
 # III. Berufspflichten der Notarinnen und Notare
 
@@ -360,7 +360,7 @@ beschliesst:
 
 ## IV.C. 2. Beurkundung von Vorgängen
 
-###### § 39 a. Beurkundungsbedürftige Versammlungen
+###### § 39 Beurkundungsbedürftige Versammlungen
 
 <sup>1</sup> Die Personalien und die verfahrensrechtliche Zuständigkeit der versammlungsleitenden Person sind zu überprüfen und in der Urkunde anzugeben.
 
@@ -372,13 +372,13 @@ beschliesst:
 
 <sup>5</sup> Andernfalls hält die Notarin oder der Notar den Ablauf in geeigneter Weise fest und erstellt gleichzeitig oder zu einem späteren Zeitpunkt das Protokoll in öffentlicher Urkunde. Verlangt das materielle Recht die Mitunterzeichnung durch bestimmte Personen, so holt die Notarin oder der Notar deren Unterschriften ein, bevor er oder sie selber unterschreibt.
 
-###### § 40 b. Andere Veranstaltungen
+###### § 40 Andere Veranstaltungen
 
 <sup>1</sup> Andere Veranstaltungen sollen nur dann öffentlich beurkundet werden, wenn die Notarin oder der Notar den rechtmässigen Ablauf überblicken, gegebenenfalls die nötigen Belehrungen erteilen und Prüfungshandlungen vornehmen kann.
 
 <sup>2</sup> Im Übrigen gelten die Bestimmungen von § 39.
 
-###### § 41 c. Wechselprotest
+###### § 41 Wechselprotest
 
 <sup>1</sup> Die Person, welcher der Wechsel vorgelegt wurde, ist in der Protesturkunde mit ihrem Namen und ihrer Beziehung zur Wechselschuldnerin oder zum Wechselschuldner zu nennen.
 
@@ -428,9 +428,9 @@ beschliesst:
 
 # V. Gestalt der öffentlichen Urkunden
 
-###### § 47 1. Notwendiger Inhalt
+###### § 47 Notwendiger Inhalt
 
-<sup>1</sup> Die Urkunde muss enthalten :
+<sup>1</sup> Die Urkunde muss enthalten:
 
 - 1. Die Bezeichnung «öffentliche Urkunde» oder eine gleichbedeutende Bezeichnung, sowie den Namen und Amtssitz der Notarin oder des Notars;
 - 2. Ort und Datum des Beurkundungsvorgangs oder des beurkundeten Vorgangs, bei der Beurkundung bestehender Tatsachen Ort und Datum der Beisetzung der Notarunterschrift;
@@ -439,9 +439,9 @@ beschliesst:
 - 5. die kurze Darstellung des Beurkundungsvorgangs;
 - 6. bei Willens- und Wissenserklärungen: die beurkundungsbedürftigen Erklärungen der Parteien; bei Versammlungen und anderen Vorgängen: die für das Verfahren rechtlich erheblichen Erklärungen der Versammlungsleiterin oder des Versammlungsleiters und die weiteren erheblichen Umstände;
 - 7. bei Willens- und Wissenserklärungen: die Unterschriften der erklärenden Personen; bei beurkundungsbedürftigen Versammlungen: die erforderlichen Unterschriften nach Massgabe des materiellen Rechts, das die Beurkundung des Geschäftes verlangt;
-- 8. die Unterschrift und das Siegel der Notarin oder des Notars
+- 8. die Unterschrift und das Siegel der Notarin oder des Notars.
 
-###### § 48 2. Textgestaltung
+###### § 48 Textgestaltung
 
 <sup>1</sup> Die Urkunde soll in einfacher Sprache klar und verständlich abgefasst sein. Unnötige Fachausdrücke und ungewöhnliche Abkürzungen sind zu vermeiden.
 
@@ -449,7 +449,7 @@ beschliesst:
 
 <sup>3</sup> Das Beurkundungsdatum sowie Zahlen, die Umfang und Zeit der vereinbarten Leistungen festlegen (wie Kaufpreise, Grundpfand- und Bürgschaftsbeträge, Fälligkeitsdaten etc.), sind in Worten zu wiederholen.
 
-###### § 49 3. Äussere Gestalt
+###### § 49 Äussere Gestalt
 
 <sup>1</sup> Die Urkunde umfasst den durch die Notarunterschrift und das Siegel abgeschlossenen Hauptteil, allfällige Zeugen- und Dolmetscherprotokolle sowie Beilagen.
 
@@ -459,7 +459,7 @@ beschliesst:
 
 <sup>4</sup> Mehrere Blätter der Urkunde sind durch Schnur und Siegel zusammenzufassen. Umfasst die Urkunde ein einziges Blatt, so kann statt des Siegels der Stempel verwendet werden.
 
-###### § 50 4. Beilagen
+###### § 50 Beilagen
 
 <sup>1</sup> Beilagen zur Urkunde sind anschliessend an den Hauptteil und allfällige Protokolle beizufügen. Sie sind zu nummerieren. Auf die Beilagen ist im Hauptteil unter Angabe ihrer Nummer zu verweisen.
 
@@ -467,7 +467,7 @@ beschliesst:
 
 <sup>3</sup> Werden Dokumente beigefügt, die ein späteres Datum tragen, so ist die Beifügung als eine nachträgliche zu vermerken und der Vermerk unter dem Datum seiner Beisetzung zu unterzeichnen und erneut zu siegeln.
 
-###### § 51 5. Korrekturen
+###### § 51 Korrekturen
 
 <sup>1</sup> Wird der Urkundenentwurf während des Beurkundungsvorgangs geändert, so kann dies auf dem Wege eines Neuausdrucks erfolgen. Die geänderten Seiten sind während des Beurkundungsvorgangs den Erschienenen vorzulegen und zu kontrollieren. Das Austauschen von Seiten nach Abschluss des Beurkundungsvorgangs ist unzulässig.
 
@@ -477,7 +477,7 @@ beschliesst:
 
 <sup>4</sup> Bei Sachbeurkundungen liegt die Korrekturkompetenz bei der Notarin oder beim Notar, allenfalls zusätzlich bei jenen weiteren Personen, deren Unterschrift den zu korrigierenden Text abdeckt. Die Korrekturen können jederzeit eingefügt werden.
 
-###### § 52 6. Ein einziges Original
+###### § 52 Ein einziges Original
 
 <sup>1</sup> In der Regel wird eine einzige unterzeichnete Urkunde erstellt.
 
@@ -485,7 +485,7 @@ beschliesst:
 
 <sup>3</sup> Ersucht die Klientschaft darum, dass das Original dauerhaft bei der Notarin oder beim Notar verbleibt, so kann das Original statt einer Kopie in die Urkundensammlung eingefügt werden. Die Notarin oder der Notar erstellt in diesem Falle eine oder mehrere Ausfertigungen, die das Original im Rechtsverkehr vertreten.
 
-###### § 53 7. Unterschriftsbeglaubigung
+###### § 53 Unterschriftsbeglaubigung
 
 <sup>1</sup> Im Beglaubigungsvermerk sind die Personalien der unterzeichnenden Person und die Art, wie sich die Notarin oder der Notar die Überzeugung von deren Identität und von der Echtheit der Unterschrift gebildet hat, anzugeben.
 
@@ -495,7 +495,7 @@ beschliesst:
 
 <sup>4</sup> Deckt die beglaubigte Unterschrift einen mehrseitigen Text ab, so sind sämtliche Blätter mit Schnur und Siegel zu verbinden, es sei denn, das spätere Austauschen von Blättern könne aufgrund der Umstände ausgeschlossen werden.
 
-###### § 54 8. Vermerkbeurkundung von Erbgängen auf Wertpapieren
+###### § 54 Vermerkbeurkundung von Erbgängen auf Wertpapieren
 
 <sup>1</sup> Die Beurkundung der Übertragung von Namen- und Ordrepapieren infolge Erbgangs und Erbteilung erfolgt in Vermerkform auf dem betreffenden Titel in einer kurzen Notiz, deren Form sich derjenigen des Indossaments annähern soll.
 
@@ -539,15 +539,15 @@ beschliesst:
 
 # IX. Vermögensrechtliche Verantwortlichkeit und Disziplinarwesen
 
-###### § 58 1. Vermögensrechtliche Verantwortlichkeit
+###### § 58 Vermögensrechtliche Verantwortlichkeit
 
 <sup>1</sup> Die Notarinnen und Notare haften für Schäden aus fehlerhafter Berufsausübung nach Massgabe ihres Verschuldens. Der Staat haftet nicht.
 
 <sup>2</sup> Zuständig für die Beurteilung sind die für privatrechtliche Streitigkeiten zuständigen Gerichte.
 
-###### § 59 2. Disziplinarwesen
+###### § 59 Disziplinarwesen
 
-<sup>1</sup> Verletzt eine Notarin oder ein Notar die amtlichen Pflichten oder verstösst sie oder er gegen die Würde, die Ehre und das Vertrauen, welche für die Ausübung des Notariats unerlässlich sind, so schreitet die Justizkommission auf Anzeige oder von Amtes wegen disziplinarisch ein.
+<sup>1</sup> Verletzt eine Notarin oder ein Notar die amtlichen Pflichten oder verstösst sie oder er gegen die Würde, die Ehre und das Vertrauen, welche für die Ausübung des Notariats unerlässlich sind, so schreitet die Justizkommission[^4] auf Anzeige oder von Amtes wegen disziplinarisch ein.
 
 <sup>2</sup> Die Disziplinarmittel sind:
 
@@ -556,11 +556,20 @@ beschliesst:
 - 3. Suspendierung der Beurkundungsbefugnis bis auf die Dauer von zwei Jahren;
 - 4. Entzug der Beurkundungsbefugnis.
 
-<sup>3</sup> Ein Verweis wird von der Justizkommission verfügt. \*
+<sup>3</sup> Ein Verweis wird von der Justizkommission[^5] verfügt. \*
 
-<sup>4</sup> Geldbusse, Suspendierung und Entzug der Beurkundungsbefugnis werden auf Antrag der Justizkommission durch den Regierungsrat verfügt. \*
+<sup>4</sup> Geldbusse, Suspendierung und Entzug der Beurkundungsbefugnis werden auf Antrag der Justizkommission[^6] durch den Regierungsrat verfügt. \*
 
-<sup>5</sup> Disziplinarentscheide der Justizkommission und des Regierungsrates unterliegen dem Rekurs an das Verwaltungsgericht. \*
+<sup>5</sup> Disziplinarentscheide der Justizkommission[^7] und des Regierungsrates unterliegen dem Rekurs an das Verwaltungsgericht. \*
+
+# IX<sup>bis</sup>. Strafbestimmungen \*
+
+###### § 59a \* Strafbestimmungen
+
+<sup>1</sup> Mit Busse bis Fr. 40'000 wird bestraft, wer:
+
+- a) ohne Berechtigung die Tätigkeit einer Notarin oder eines Notars ausübt;
+- b) ohne Berechtigung die Bezeichnung Notarin oder Notar, Notariatsbüro oder gleichwertige Bezeichnungen verwendet.
 
 # X. Übergangsbestimmung zu § 8
 
@@ -574,12 +583,12 @@ beschliesst:
 
 <sup>1</sup>
 
-- a) Das Gesetz vom 27. April 1911[^3] betreffend die Einführung des Schweizerischen Zivilgesetzbuches wird wie folgt geändert:[^4]
+- a) Das Gesetz vom 27. April 1911[^8] betreffend die Einführung des Schweizerischen Zivilgesetzbuches wird wie folgt geändert:[^9]
 - b) Das Notariatsgesetz vom 27. April 1911 wird aufgehoben.
 
 ###### § 62 2. Publikation, Genehmigung, Wirksamkeit
 
-<sup>1</sup> Dieses Gesetz ist zu publizieren. Es unterliegt dem Referendum. Es bedarf der Genehmigung des Bundes. Nach Eintritt der Rechtskraft bestimmt der Regierungsrat den Zeitpunkt der Wirksamkeit.[^5]
+<sup>1</sup> Dieses Gesetz ist zu publizieren. Es unterliegt dem Referendum. Es bedarf der Genehmigung des Bundes. Nach Eintritt der Rechtskraft bestimmt der Regierungsrat den Zeitpunkt der Wirksamkeit.[^10]
 
 KB 21.01.2006
 
@@ -614,6 +623,8 @@ KB 21.01.2006
 | 03.06.2015 | 01.07.2016 | § 14 Abs. 5 | eingefügt | KB 06.06.2015 |
 | 03.06.2015 | 01.07.2016 | § 57 Abs. 3 | geändert | KB 06.06.2015 |
 | 03.06.2015 | 01.07.2016 | § 57 Abs. 4 | geändert | KB 06.06.2015 |
+| 13.02.2019 | 01.07.2020 | Titel IX<sup>bis</sup>. | eingefügt | KB 16.02.2019 |
+| 13.02.2019 | 01.07.2020 | § 59a | eingefügt | KB 16.02.2019 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -646,9 +657,16 @@ KB 21.01.2006
 | § 59 Abs. 3 | 14.10.2009 | 29.11.2009 | eingefügt | - |
 | § 59 Abs. 4 | 14.10.2009 | 29.11.2009 | geändert | - |
 | § 59 Abs. 5 | 14.10.2009 | 29.11.2009 | eingefügt | - |
+| Titel IX<sup>bis</sup>. | 13.02.2019 | 01.07.2020 | eingefügt | KB 16.02.2019 |
+| § 59a | 13.02.2019 | 01.07.2020 | eingefügt | KB 16.02.2019 |
 
 [^1]: SR 210.
 [^2]: Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder -ziffern.
-[^3]: SG 211.100.
-[^4]: Die Änderungen werden hier nicht abgedruckt.
-[^5]: Wirksam seit 1. 1. 2008.
+[^3]: Heute: Notariatsaufsichtskommission
+[^4]: Heute: Notariatsaufsichtskommission
+[^5]: Heute: Notariatsaufsichtskommission
+[^6]: Heute: Notariatsaufsichtskommission
+[^7]: Heute: Notariatsaufsichtskommission
+[^8]: SG 211.100.
+[^9]: Die Änderungen werden hier nicht abgedruckt.
+[^10]: Wirksam seit 1. 1. 2008.
