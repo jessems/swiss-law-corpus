@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.12"
 title: "Gesetz betreffend die Bezüge der Magistraten der vollziehenden Behörde"
 lang: "fr"
-version: "2015-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/172.12/versions/1605/show_as_json"
+version: "2020-07-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/172.12/versions/3008/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19119"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Loi<br>concernant les traitements des magistrats de l'ordre exécutif
 
-du 13.05.1981 (état 01.01.2015)
+du 13.05.1981 (état 01.07.2020)
 
 Le Grand Conseil du canton du Valais
 
@@ -29,7 +29,7 @@ ordonne:
 
 ###### Art. 2 \*
 
-<sup>1</sup> Le chancelier d'Etat reçoit un traitement annuel de 193'373 francs.
+<sup>1</sup> Le Conseil d'Etat fixe le traitement du chancelier d'Etat en majorant de 3 à 12 pour cent le maximum de la classe la plus élevée de l'échelle des traitements de l'Administration cantonale. \*
 
 ###### Art. 3
 
@@ -86,6 +86,7 @@ RCV RO/AGS 1981 f 21 | d 20
 | 12.06.2014 | 01.01.2015 | Art. 6 al. 6 | modifié | BO/Abl. 27/2014, 51/2015 |
 | 12.06.2014 | 01.01.2015 | Titre T1 | introduit | BO/Abl. 27/2014, 51/2015 |
 | 12.06.2014 | 01.01.2015 | Art. T1-1 | introduit | BO/Abl. 27/2014, 51/2015 |
+| 12.02.2021 | 01.07.2020 | Art. 2 al. 1 | modifié | RO/AGS 2021-082, 2021-083 |
 
 # Tableau des modifications par disposition
 
@@ -94,6 +95,7 @@ RCV RO/AGS 1981 f 21 | d 20
 | Acte législatif | 13.05.1981 | 13.05.1981 | première version | RO/AGS 1981 f 21 \| d 20 |
 | Art. 1 | 12.06.2014 | 01.01.2015 | révisé totalement | BO/Abl. 27/2014, 51/2015 |
 | Art. 2 | 12.06.2014 | 01.01.2015 | révisé totalement | BO/Abl. 27/2014, 51/2015 |
+| Art. 2 al. 1 | 12.02.2021 | 01.07.2020 | modifié | RO/AGS 2021-082, 2021-083 |
 | Art. 4 | 20.06.1995 | 01.01.1996 | révisé totalement | RO/AGS 1995 f 34 \| d 36 |
 | Art. 4 | 11.09.2008 | 01.01.2009 | révisé totalement | BO/Abl. 39/2008 |
 | Art. 6 | 20.06.1990 | 01.09.1990 | révisé totalement | RO/AGS 1990 f 57 \| d 58 |
