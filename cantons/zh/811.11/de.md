@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "811.11"
 title: "Verordnung über die universitären Medizinalberufe"
 lang: "de"
-version: "2015-09-01"
-source: "https://www.lexfind.ch/tolv/129344/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/189008/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23027"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ erteilt, jedoch längstens bis zum Erreichen des 70. Altersjahres der der Bewill
 Gesuchstellerin oder des Gesuchstellers. Danach wird sie jeweils für
 die Dauer von längstens drei Jahren erteilt.
 
-1. 10. 15 - 90
+1. 7. 20 - 109
 
 1
 
@@ -131,7 +131,7 @@ ihrer unselbstständig tätigen Medizinalpersonen.
 2 Bei kurzfristiger Abwesenheit im Sinne von § 8 gewährleistet sie
 die Erreichbarkeit während ihre unselbstständig tätigen Medizinalpersonen Tätigkeiten im Sinne von § 3 GesG2 vornehmen.
 
-1. 10. 15 - 90
+1. 7. 20 - 109
 
 3
 
@@ -216,7 +216,7 @@ c. die Gewährleistung der Qualität der Leistungserbringung,
 d. die Meldung von Mitgliederwechseln in der gesamtverantwortlichen
 Leitung,
 
-1. 10. 15 - 90
+1. 7. 20 - 109
 
 5
 
@@ -292,14 +292,14 @@ des Gesundheimen und Polikliniken gilt § 19 sinngemäss.
 heitswesens
 
 4. Abschnitt: Apothekerinnen und Apotheker
-§ 24.6 1 Bewilligungen der zuständigen Stelle berechtigen Heil- Tätigkeitsbereich
+§ 24.7 1 Bewilligungen der zuständigen Stelle berechtigen Heil- Tätigkeitsbereich
 mittel in Verkehr zu bringen.
 2 Apothekerinnen und Apotheker dürfen in öffentlichen Apotheken Aufgaben zur Förderung und Erhaltung der Gesundheit sowie zur
 Verhütung von Krankheiten übernehmen, sofern sie aufgrund ihrer
 Fachkenntnisse befähigt sind, diese nach dem aktuellen Stand der
 Wissenschaften auszuführen.
 
-1. 10. 15 - 90
+1. 7. 20 - 109
 
 7
 
@@ -309,13 +309,19 @@ Verordnung über die universitären Medizinalberufe (MedBV)
 
 3 Sie sind im Rahmen ihrer Berufsausübung zur Anwendung von
 verschreibungspflichtigen und nicht verschreibungspflichtigen Arzneimitteln berechtigt. Mit Bewilligung der Gesundheitsdirektion sind sie
-befugt, ohne ärztliche Verschreibung an gesunden Personen ab 16 Jahren folgende Impfungen vorzunehmen:
+befugt, ohne ärztliche Verschreibung an Personen ab 16 Jahren folgende
+Impfungen vorzunehmen:
 a. Impfung gegen Grippe,
 b. Impfung gegen Frühsommer-Meningoenzephalitis (FSME),
-c. Folgeimpfungen Hepatitis A, Hepatitis B und Hepatitis A und B,
-wenn die erste Impfung durch eine Ärztin oder einen Arzt erfolgt
-ist.
-4 Die Bewilligung nach Abs. 3 Satz 2 wird Apothekerinnen und
+c. Impfung gegen Hepatitis A und B,
+d. Impfung gegen Diphtherie, Tetanus, Pertussis und Poliomyelitis.
+4 Impfungen durch Apothekerinnen und Apotheker sind unzulässig
+bei Vorliegen einer
+a. Kontraindikation,
+b. Schwangerschaft,
+c. Immunschwäche,
+d. Autoimmunkrankheit.
+5 Die Bewilligung nach Abs. 3 Satz 2 wird Apothekerinnen und
 Apothekern erteilt, die über eine genügende fachliche Aus- oder Weiterbildung verfügen.
 
 Tätigkeit
@@ -344,17 +350,15 @@ Bewilligung wird befristet und in der Regel nur dann erteilt, wenn sich
 keine geeignete Person gemäss Abs. 1 um die Stelle bewirbt oder wenn
 ein Personalaustausch zu Ausbildungszwecken erfolgt.
 
-4. Teil: Schlussbestimmungen
-Vollzug
-
-§ 28. Vorbehältlich abweichender Zuständigkeitsregelungen sind
-folgende Stellen für den Vollzug der Gesundheitsgesetzgebung zuständig:
 8
 
 Verordnung über die universitären Medizinalberufe (MedBV)
 
 811.11
 
+4. Teil: Schlussbestimmungen
+§ 28. Vorbehältlich abweichender Zuständigkeitsregelungen sind Vollzug
+folgende Stellen für den Vollzug der Gesundheitsgesetzgebung zuständig:
 a. der Kantonsärztliche Dienst gegenüber Ärztinnen und Ärzten sowie
 gegenüber Chiropraktorinnen und Chiropraktoren,
 b. der Kantonszahnärztliche Dienst gegenüber Zahnärztinnen und
@@ -383,17 +387,17 @@ Voraussetzungen nach § 7 erfüllen.
 2 Wer fahrlässig handelt, wird mit Busse bis Fr. 5000 bestraft.
 3 Versuch, Anstiftung und Gehilfenschaft sind strafbar.
 4 In besonders leichten Fällen kann auf Bestrafung verzichtet werden.
-§ 31. 1 Für Personen, die bei Inkrafttreten dieser Verordnung be- Übergangsreits unselbstständig tätig sind und deren Tätigkeit neu bewilligungs- bestimmungen
-pflichtig wird, ist innert eines Jahres nach Inkrafttreten dieser Verordnung eine Bewilligung bei der zuständigen Stelle einzuholen.
 
-1. 10. 15 - 90
+1. 7. 20 - 109
 
 9
 
 811.11
+Übergangsbestimmungen
 
 Verordnung über die universitären Medizinalberufe (MedBV)
 
+§ 31. 1 Für Personen, die bei Inkrafttreten dieser Verordnung bereits unselbstständig tätig sind und deren Tätigkeit neu bewilligungspflichtig wird, ist innert eines Jahres nach Inkrafttreten dieser Verordnung eine Bewilligung bei der zuständigen Stelle einzuholen.
 2 Bis zur vollständigen Ablösung der altrechtlichen Studiengänge
 dürfen weiterhin auch Studierende in universitären Medizinalberufen
 mit eidgenössischem oder eidgenössisch anerkanntem Abschluss nach
@@ -403,7 +407,6 @@ eines Apothekerassistentendiploms nach alter Studienordnung ist oder
 wer vor Inkrafttreten dieser Verordnung zur Assistenz nach bisherigem Recht bewilligt worden ist, wird auf entsprechendes Gesuch weiterhin zur Assistenz bewilligt.
 4 Bekanntmachungen sind innert eines Jahres seit Inkrafttreten
 dieser Verordnung anzupassen.
-
 § 32. Diese Verordnung tritt am 1. Juli 2008 in Kraft.
 
 Inkrafttreten
@@ -417,6 +420,8 @@ LS 810.1.
 5 SR 832.102.
 6 Fassung gemäss RRB vom 27. Mai 2015 (OS 70, 305; ABl 2015-06-05). In
 Kraft seit 1. September 2015 (ABl 2015-09-18).
+7 Fassung gemäss RRB vom 29. April 2020 (OS 75, 310; ABl 2020-05-08). In Kraft
+seit 1. Juli 2020.
 2
 
 10
