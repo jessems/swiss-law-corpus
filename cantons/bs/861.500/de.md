@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "861.500"
 title: "Gesetz über die Wohnraumförderung"
 lang: "de"
-version: "2014-07-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/861.500/versions/2982/show_as_json"
+version: "2020-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/861.500/versions/4928/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3956"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Wohnraumförderung
 
 (Wohnraumfördergesetz, WRFG)
 
-Vom 5. Juni 2013 (Stand 1. Juli 2014)
+Vom 5. Juni 2013 (Stand 1. Juli 2020)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -204,10 +204,10 @@ beschliesst:
 
 ###### § 20 Strafbestimmung
 
-<sup>1</sup> Mit Busse bis zu CHF 10'000 wird bestraft, wer vorsätzlich
+<sup>1</sup> Wer den Vorschriften dieses Gesetzes und seiner Ausführungsbestimmungen zuwiderhandelt, wird mit Busse bestraft, namentlich wer: \*
 
-- a) durch unwahre oder unvollständige Angaben oder in anderer Weise zu Unrecht eine Bewilligung bzw. staatliche Leistungen nach diesem Gesetz erwirkt oder
-- b) Bedingungen oder Auflagen missachtet, die mit einer Bewilligung bzw. staatlichen Leistung verbunden sind.
+- a) \* vorsätzlich durch unwahre oder unvollständige Angaben oder in anderer Weise zu Unrecht eine Bewilligung bzw. staatliche Leistungen nach diesem Gesetz erwirkt;
+- b) \* vorsätzlich Bedingungen oder Auflagen missachtet, die mit einer Bewilligung bzw. staatlichen Leistung verbunden sind.
 
 ###### § 21 Besondere Bestimmungen zum Abbruch und zur Zweckentfremdung von Wohnraum
 
@@ -248,12 +248,18 @@ KB 08.06.2013
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 05.06.2013 | 01.07.2014 | Erlass | Erstfassung | KB 08.06.2013 |
+| 13.02.2019 | 01.07.2020 | § 20 Abs. 1 | geändert | KB 16.02.2019 |
+| 13.02.2019 | 01.07.2020 | § 20 Abs. 1, lit. a) | geändert | KB 16.02.2019 |
+| 13.02.2019 | 01.07.2020 | § 20 Abs. 1, lit. b) | geändert | KB 16.02.2019 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 05.06.2013 | 01.07.2014 | Erstfassung | KB 08.06.2013 |
+| § 20 Abs. 1 | 13.02.2019 | 01.07.2020 | geändert | KB 16.02.2019 |
+| § 20 Abs. 1, lit. a) | 13.02.2019 | 01.07.2020 | geändert | KB 16.02.2019 |
+| § 20 Abs. 1, lit. b) | 13.02.2019 | 01.07.2020 | geändert | KB 16.02.2019 |
 
 [^1]: Diese Änderungen werden hier nicht abgedruckt.
 [^2]: SG 640.100.
