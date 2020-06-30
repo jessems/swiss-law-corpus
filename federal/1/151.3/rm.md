@@ -2,749 +2,332 @@
 jurisdiction: "CH"
 sr: "151.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/667"
-title: "Bundesgesetz vom 13. Dezember 2002 über die Beseitigung von Benachteiligungen von Menschen mit Behinderungen (Behindertengleichstellungsgesetz, BehiG)"
+title: "Lescha federala dals 13 da december 2002 davart l'eliminaziun dals dischavantatgs envers persunas cun impediments (Lescha davart l'egualitad da persunas cun impediments, LImp)"
+short: "LImp"
 lang: "rm"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/667/20200101/rm/pdf-a/fedlex-data-admin-ch-eli-cc-2003-667-20200101-rm-pdf-a.pdf"
-format: "pdf"
+version: "2020-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/667/20200701/rm/xml/fedlex-data-admin-ch-eli-cc-2003-667-20200701-rm-xml-4.xml"
+format: "akn"
 ---
 
 151.3
-Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Confederaziun, numnadamain en la correspundenza cun persunas da lingua rumantscha.
-La translaziun d’in decret federal serva a l’infurmaziun, n’ha dentant nagina validitad legala.
 
-Lescha federala
-davart l’eliminaziun dals dischavantatgs
-envers persunas cun impediments
+Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Confederaziun, numnadamain en la correspundenza cun persunas da lingua rumantscha. La translaziun d’in decret federal serva a l’infurmaziun, n’ha dentant nagina validitad legala.
+
+Lescha federala<br>davart l’eliminaziun dals dischavantatgs<br>envers persunas cun impediments
+
 (Lescha davart l’egualitad da persunas cun impediments, LImp)
-dals 13 da december 2002 (versiun dal 1. da schaner 2020)
+
+dals 13 da december 2002 (versiun dal 1. da fanadur 2020)
 
 L’Assamblea federala da la Confederaziun svizra,
-sa basond sin ils artitgels 8 alinea 4, 87, 92 alinea 1 e 112 alinea 6
-da la Constituziun federala1,
-suenter avair gì invista da la missiva dal Cussegl federal dals 11 da december 20002,
+
+sa basond sin ils artitgels 8 alinea 4, 87, 92 alinea 1 e 112 alinea 6 <br>da la Constituziun federala[^1],<br>suenter avair gì invista da la missiva dal Cussegl federal dals 11 da december 2000[^2],
+
 concluda:
 
-1. secziun
+# 1. secziun Disposiziuns generalas
 
-Disposiziuns generalas
+###### Art. 1 Intent
 
-Art. 1
+<sup>1</sup> L’intent da la lescha è quel d’impedir, da reducir u d’eliminar dischavantatgs, als quals umans cun impediments èn exposts.
 
-Intent
+<sup>2</sup> Ella fixescha cundiziuns generalas che faciliteschan a persunas cun impediments da sa participar a la vita sociala ed en spezial da tgirar en moda independenta contacts socials, da frequentar ina scolaziun u ina furmaziun supplementara sco er da surpigliar in’activitad da gudogn.[^3]
 
-1 L’intent da la lescha è quel d’impedir, da reducir u d’eliminar dischavantatgs, als
+###### Art. 2 Noziuns
 
-quals umans cun impediments èn exposts.
-2 Ella fixescha cundiziuns generalas che faciliteschan a persunas cun impediments
+<sup>1</sup> Sco *persuna cun impediments* vala tenor questa lescha ina persuna, a la quala ina menda corporala, spiertala u psichica probablamain permanenta difficultescha u impedescha da far sias chaussas da mintgadi, da tgirar ses contacts socials, da sa mover, da frequentar ina scolaziun u ina furmaziun supplementara u da surpigliar in’activitad da gudogn.[^4]
 
-da sa participar a la vita sociala ed en spezial da tgirar en moda independenta
-contacts socials, da frequentar ina scolaziun u ina furmaziun supplementara sco er da
-surpigliar in’activitad da gudogn.3
+<sup>2</sup> In *dischavantatg* è avant maun, sch’ina persuna cun impediments vegn tractada giuridicamain u effectivamain autramain ch’ina persuna senza impediments ed ha uschia – senza ina giustificaziun objectiva – in mender status che quella, ubain sch’i manca in tractament different che fiss necessari per restabilir l’egualitad effectiva tranter persunas cun impediments e persunas senza impediments.
 
-AS 2003 4487
-1
-SR 101
-2
-BBl 2001 1715
-3
-Versiun tenor la cifra 3 da l’agiunta da la LF dals 20 da zer. 2014 davart la furmaziun
-supplementara, en vigur dapi il 1. da schan. 2017 (AS 2016 689; BBl 2013 3729).
+<sup>3</sup> In *dischavantatg areguard l’access ad in edifizi, ad in stabiliment, ad in’abitaziun ubain ad ina installaziun u ad in vehichel dal traffic public* è avant maun, sche l’access per persunas cun impediments è difficil u n’è betg pussaivel per motivs architectonics.
 
-1
+<sup>4</sup> In *dischavantatg areguard il diever da servetschs* è avant maun, sch’igl è difficil u sch’i n’è betg pussaivel per persunas cun impediments da far diever da quels.
 
-151.3
-Art. 2
+<sup>5</sup>
 
-Dretgs fundamentals
+In *dischavantatg areguard la frequentaziun d’ina scolaziun u d’ina furmaziun supplementara* è avant maun en spezial, sche:
 
-Noziuns
+- a. l’utilisaziun da meds auxiliars specifics per persunas cun impediments u la consultaziun d’ina assistenza persunala necessaria vegnan difficultadas;
+- b. la durada e la concepziun da la purschida da furmaziun sco er ils examens n’èn betg adattads als basegns specifics da las persunas cun impediments.
 
-1 Sco persuna cun impediments vala tenor questa lescha ina persuna, a la quala ina
-
-menda corporala, spiertala u psichica probablamain permanenta difficultescha u
-impedescha da far sias chaussas da mintgadi, da tgirar ses contacts socials, da sa
-mover, da frequentar ina scolaziun u ina furmaziun supplementara u da surpigliar
-in’activitad da gudogn.4
-
-2 In dischavantatg è avant maun, sch’ina persuna cun impediments vegn tractada
-
-giuridicamain u effectivamain autramain ch’ina persuna senza impediments ed ha
-uschia – senza ina giustificaziun objectiva – in mender status che quella, ubain sch’i
-manca in tractament different che fiss necessari per restabilir l’egualitad effectiva
-tranter persunas cun impediments e persunas senza impediments.
-
-3 In dischavantatg areguard l’access ad in edifizi, ad in stabiliment, ad in’abitaziun
-
-ubain ad ina installaziun u ad in vehichel dal traffic public è avant maun, sche
-l’access per persunas cun impediments è difficil u n’è betg pussaivel per motivs
-architectonics.
-
-4 In dischavantatg areguard il diever da servetschs è avant maun, sch’igl è difficil u
-
-sch’i n’è betg pussaivel per persunas cun impediments da far diever da quels.
-5 In dischavantatg areguard la frequentaziun d’ina scolaziun u d’ina furmaziun
-
-supplementara è avant maun en spezial, sche:
-a.
-
-l’utilisaziun da meds auxiliars specifics per persunas cun impediments u la
-consultaziun d’ina assistenza persunala necessaria vegnan difficultadas;
-
-b.
-
-la durada e la concepziun da la purschida da furmaziun sco er ils examens
-n’èn betg adattads als basegns specifics da las persunas cun impediments.
-
-Art. 3
-
-Champ d’applicaziun
+###### Art. 3 Champ d’applicaziun
 
 Questa lescha vala per:
 
-4
-5
-6
+- a. edifizis e stabiliments accessibels al public, per ils quals vegn concedida – suenter l’entrada en vigur da questa lescha – ina permissiun per la construcziun u per la renovaziun dals secturs accessibels al public;
+- b.
+  installaziuns dal traffic public ch’èn accessiblas al public (edifizis, stabiliments, sistems da communicaziun, cumpra da bigliets) e vehichels ch’èn suttamess ad ina da las suandantas leschas:
+  - 1. Lescha federala dals 20 da december 1957[^5] davart las viafiers,
+  - 2.[^6] ...
+  - 3.[^7] Lescha federala dals 20 da mars 2009[^8] davart il transport da persunas,
+  - 4.[^9] Lescha federala dals 29 da mars 1950[^10] davart las interpresas da trolleybus,
+  - 5.[^11] Lescha federala dals 3 d’october 1975[^12] davart la navigaziun interna,
+  - 6. Lescha federala dals 21 da december 1948[^13] davart l’aviatica, u
+  - 7.[^14] Lescha da telefericas dals 23 da zercladur 2006[^15], cun excepziun dals runals sco er da las telefericas cun main che nov plazzas per unitad da transport;
+- c. edifizis d’abitar cun dapli che otg unitads d’abitar, per ils quals vegn concedida – suenter l’entrada en vigur da questa lescha – ina permissiun da construcziun u da renovaziun;
+- d. edifizis cun dapli che 50 plazzas da lavur, per ils quals vegn concedida – suenter l’entrada en vigur da questa lescha – ina permissiun da construcziun u da renovaziun;
+- e.[^16] prestaziuns ch’èn da princip accessiblas per mintgin e che vegnan furnidas da persunas privatas, d’interpresas cun ina concessiun d’infrastructura tenor l’artitgel 5 da la Lescha da viafier dals 20 da december 1957 u cun ina concessiun per transportar persunas tenor l’artitgel 6 da la Lescha federala dals 20 da mars 2009 davart il transport da persunas, d’ulteriuras interpresas concessiunadas e da las instituziuns publicas;
+- f. scolaziuns e furmaziuns supplementaras;
+- g. relaziuns da lavur tenor la Lescha dals 24 da mars 2000[^17] davart il persunal da la Confederaziun.
 
-2
+###### Art. 4 Relaziun cun il dretg chantunal
 
-a.
+Questa lescha n’impedescha betg ils chantuns da decretar ulteriuras disposiziuns a favur da las persunas cun impediments.
 
-edifizis e stabiliments accessibels al public, per ils quals vegn concedida –
-suenter l’entrada en vigur da questa lescha – ina permissiun per la construcziun u per la renovaziun dals secturs accessibels al public;
+###### Art. 5 Mesiras da la Confederaziun e dals chantuns
 
-b.
+<sup>1</sup> La Confederaziun ed ils chantuns prendan mesiras per impedir, per reducir u per eliminar dischavantatgs; en quest connex tegnan els quint dals basegns spezials da dunnas cun impediments.
 
-installaziuns dal traffic public ch’èn accessiblas al public (edifizis, stabiliments, sistems da communicaziun, cumpra da bigliets) e vehichels ch’èn
-suttamess ad ina da las suandantas leschas:
-1. Lescha federala dals 20 da december 19575 davart las viafiers,
-2. Lescha federala dals 20 da mars 19986 davart las Viafiers federalas
-svizras,
+<sup>2</sup> Las mesiras adattadas per cumpensar dischavantatgs da las persunas cun impediments na represchentan betg in tractament inegual tenor l’artitgel 8 alinea 1 da la Constituziun federala.
 
-Versiun tenor la cifra 3 da l’agiunta da la LF dals 20 da zer. 2014 davart la furmaziun
-supplementara, en vigur dapi il 1. da schan. 2017 (AS 2016 689; BBl 2013 3729).
-SR 742.101
-SR 742.31
+###### Art. 6 Servetschs da persunas privatas
 
-Lescha davart l’egualitad da persunas cun impediments
+Persunas privatas che porschan servetschs publics na dastgan betg discriminar persunas cun impediments pervia da lur impediment.
 
-3.
-4.
-5.
-6.
+# 2. secziun Pretensiuns da dretg e proceduras
 
-151.3
+###### Art. 7 Pretensiuns da dretg en connex cun edifizis, installaziuns u vehichels
 
-Lescha federala dals 18 da zercladur 19937 davart il transport da persunas, cun excepziun dals runals sco er da las sutgeras e da las telefericas
-cun main che nov plazzas per unitad da transport,
-Lescha federala dals 29 da mars 19508 davart las interpresas da trolleybus,
-Lescha federala dals 3 d’october 19759 davart la navigaziun interna, u
-Lescha federala dals 21 da december 194810 davart l’aviatica;
+<sup>1</sup>
 
-c.
+La persuna che vegn dischavantagiada en il senn da l’artitgel 2 alinea 3, po, sch’i vegn construì da nov u renovà in edifizi u in stabiliment en il senn da l’artitgel 3 literas a, c e d:
 
-edifizis d’abitar cun dapli che otg unitads d’abitar, per ils quals vegn
-concedida – suenter l’entrada en vigur da questa lescha – ina permissiun da
-construcziun u da renovaziun;
+- a. pretender – durant la procedura per la permissiun da construcziun – da l’autoritad cumpetenta da tralaschar il dischavantatg;
+- b. far valair – suenter la procedura per la permissiun da construcziun – excepziunalmain en la procedura civila in dretg d’eliminar il dischavantatg, sche la mancanza da mesiras ordinadas tras lescha n’era betg visibla en la procedura per la permissiun da construcziun.
 
-d.
+<sup>2</sup> La persuna che vegn dischavantagiada en il senn da l’artitgel 2 alinea 3, po – en cas d’ina installaziun u d’in vehichel dal traffic public en il senn da l’artitgel 3 litera b – pretender tar l’autoritad cumpetenta che l’interpresa concessiunada elimineschia u tralaschia il dischavantatg.[^18]
 
-edifizis cun dapli che 50 plazzas da lavur, per ils quals vegn concedida –
-suenter l’entrada en vigur da questa lescha – ina permissiun da construcziun
-u da renovaziun;
+###### Art. 8 Pretensiuns da dretg en connex cun servetschs
 
-e.11 prestaziuns ch’èn da princip accessiblas per mintgin e che vegnan furnidas
-da persunas privatas, d’interpresas che dovran ina concessiun d’infrastructura tenor l’artitgel 5 da la Lescha da viafier dals 20 da december
-195712 u ina concessiun per transportar persunas tenor l’artitgel 6 da la
-Lescha dals 20 da mars 200913 davart il transport da persunas, d’ulteriuras
-interpresas concessiunadas e da las instituziuns publicas;
-f.
+<sup>1</sup> La persuna che vegn dischavantagiada tras ina interpresa concessiunada u tras la communitad en il senn da l’artitgel 2 alinea 4, po pretender tar la dretgira u tar l’autoritad administrativa ch’il purschider dal servetsch elimineschia u tralaschia il dischavantatg.[^19]
 
-scolaziuns e furmaziuns supplementaras;
+<sup>2</sup> La persuna che vegn dischavantagiada tras la communitad en il senn da l’artitgel 2 alinea 5, po pretender tar la dretgira u tar l’autoritad administrativa che la communitad elimineschia u tralaschia il dischavantatg.
 
-g.
+<sup>3</sup> La persuna che vegn discriminada en il senn da l’artitgel 6, po dumandar ina indemnisaziun tar ina dretgira.
 
-relaziuns da lavur tenor la Lescha dals 24 da mars 200014 davart il persunal
-da la Confederaziun.
+###### Art. 9 Dretg d’organisaziuns da persunas cun impediments da far recurs e da purtar plant
 
-Art. 4
+<sup>1</sup> Las organisaziuns da persunas cun impediments d’impurtanza naziunala ch’existan dapi almain 10 onns, pon far valair pretensiuns da dretg pervia da dischavantatgs che han effects per in grond dumber da persunas cun impediments.
 
-Relaziun cun il dretg chantunal
+<sup>2</sup> Il Cussegl federal designescha las organisaziuns che han il dretg da far recurs.
 
-Questa lescha n’impedescha betg ils chantuns da decretar ulteriuras disposiziuns a
-favur da las persunas cun impediments.
-Art. 5
+<sup>3</sup>
 
-Mesiras da la Confederaziun e dals chantuns
+Questas organisaziuns han il dretg da far recurs:
 
-1 La Confederaziun ed ils chantuns prendan mesiras per impedir, per reducir u per
+- a. en cas da proceduras civilas per constatar ina discriminaziun en il senn da l’artitgel 6;
+- b. en cas da proceduras per conceder ina permissiun da construir u da renovar edifizis e stabiliments, cun l’intent da far valair pretensiuns en il senn da l’artitgel 7;
+- c.
+  en cas da proceduras da las autoritads federalas d’approvar plans sco er d’admetter u d’examinar vehichels tenor:
+  - 1. l’artitgel 13 alinea 1 da la Lescha federala dals 19 da december 1958[^20] davart il traffic sin via,
+  - 2. ils artitgels 18 e 18*w* da la Lescha federala dals 20 da december 1957[^21] davart las viafiers,
+  - 3. ils artitgels 11 e 13 da la Lescha federala dals 29 da mars 1950[^22] davart las interpresas da trolleybus,
+  - 4.[^23] ils artitgels 8, 14 e 15*b* alinea 2 da la Lescha federala dals 3 d’october 1975[^24] davart la navigaziun interna,
+  - 5. l’artitgel 37 da la Lescha federala dals 21 da december 1948[^25] davart l’aviatica,
+  - 6.[^26] l’artitgel 9 da la Lescha da telefericas dals 23 da zercladur 2006[^27];
+- d.
+  cunter disposiziuns da las autoritads federalas davart la surdada da concessiuns tenor:
+  - 1. ils artitgels 28 e 30 da la Lescha federala dals 21 da december 1948 davart l’aviatica,
+  - 2. l’artitgel 14 da la Lescha da telecommunicaziun dals 30 d’avrigl 1997[^28],
+  - 3. l’artitgel 10 da la Lescha federala dals 21 da zercladur 1991[^29] davart radio e televisiun.
 
-eliminar dischavantatgs; en quest connex tegnan els quint dals basegns spezials da
-dunnas cun impediments.
-2 Las mesiras adattadas per cumpensar dischavantatgs da las persunas cun impedi-
+<sup>4</sup> L’autoritad communitgescha disposiziuns tenor l’alinea 3 literas c e d, che pon effectuar in recurs d’organisaziuns da persunas cun impediments, a las organisaziuns cun ina communicaziun en scrit u cun ina publicaziun en il Fegl uffizial federal u en l’organ da publicaziun chantunal. In’organisaziun che na fa betg recurs po sa participar a l’ulteriura procedura sco partida mo pli, sche la disposiziun vegn midada uschia che persunas cun impediments vegnan dischavantagiadas.
 
-ments na represchentan betg in tractament inegual tenor l’artitgel 8 alinea 1 da la
-Constituziun federala.
+<sup>5</sup> Sch’ina procedura da protesta vegn realisada avant che la disposiziun vegn decretada, sto la dumonda vegnir communitgada tenor l’alinea 4. In’organisaziun ha il dretg da far recurs mo, sch’ella è sa participada a la procedura da protesta.
 
-7
-8
-9
-10
-11
-12
-13
-14
+###### Art. 10 Gratuitadad da la procedura
 
-[AS 1993 3128, 1997 2452, 1998 2859, 2000 2877. AS 2009 5631 art. 64]. Guardar oz:
-LF dals 20 da mars 2009 (SR 745.1).
-SR 744.21
-SR 747.201
-SR 748.0
-Versiun tenor la cifra 1 da l’agiunta da la LF dals 26 da sett. 2014, en vigur dapi il
-1. da fan. 2016 (AS 2016 2131; BBl 2013 4975).
-SR 742.101
-SR 745.1
-SR 172.220.1
+<sup>1</sup> Las proceduras tenor ils artitgels 7 ed 8 èn gratuitas.
 
-3
+<sup>2</sup> Ad ina partida che sa cumporta nunponderadamain u da levsenn pon vegnir adossads custs da procedura.
 
-151.3
+<sup>3</sup> En la procedura davant il Tribunal federal sa drizzan ils custs da dretgira tenor la Lescha federala dals 17 da zercladur 2005[^30] davart il Tribunal federal.[^31]
 
-Dretgs fundamentals
+# 3. secziun Commensurabladad
 
-Art. 6
+###### Art. 11 Princips generals
 
-Servetschs da persunas privatas
+<sup>1</sup>
 
-Persunas privatas che porschan servetschs publics na dastgan betg discriminar
-persunas cun impediments pervia da lur impediment.
+La dretgira u l’autoritad administrativa n’ordinescha betg l’eliminaziun dal dischavantatg, sch’il niz spetgà per la persuna cun impediments stat en ina disproporziun, en spezial:
 
-2. secziun
+- a. cun ils custs economics;
+- b. cun ils interess da la protecziun da l’ambient sco er da la protecziun da la natira e da la patria;
+- c. cun ils interess da la segirezza dal traffic e dal manaschi.
 
-Pretensiuns da dretg e proceduras
+<sup>2</sup> Per fixar l’indemnisaziun tenor l’artitgel 8 alinea 3 tegna la dretgira quint da las circumstanzas, da la grevezza da la discriminaziun e da la valur dal servetsch. L’indemnisaziun importa maximalmain 5000 francs.
 
-Art. 7
+###### Art. 12 Cas spezials
 
-Pretensiuns da dretg en connex cun edifizis, installaziuns u vehichels
+<sup>1</sup> En cas d’ina consideraziun dals interess tenor l’artitgel 11 alinea 1 n’ordinescha la dretgira u l’autoritad administrativa betg d’eliminar il dischavantatg tar l’access ad edifizis, a stabiliments ed ad abitaziuns tenor l’artitgel 3 literas a, c e d, sch’ils custs per l’adattaziun surpassan 5 pertschient da la valur d’assicuranza da l’edifizi respectivamain da la valur da nov dal stabiliment u 20 pertschient dals custs da renovaziun.
 
-1 La persuna che vegn dischavantagiada en il senn da l’artitgel 2 alinea 3, po, sch’i
+<sup>2</sup> Per far la consideraziun dals interess tenor l’artitgel 11 alinea 1 tegna la dretgira u l’autoritad administrativa quint dals termins transitorics per adattaziuns en il traffic public (art. 22); en quest connex ston er vegnir resguardads il concept da realisaziun da la Confederaziun per pajar agids finanzials (art. 23 al. 3) e la planisaziun dal manaschi e da las investiziuns da las interpresas dal traffic public, che sa basa sin quel.
 
-vegn construì da nov u renovà in edifizi u in stabiliment en il senn da l’artitgel 3
-literas a, c e d:
-a.
+<sup>3</sup> La dretgira u l’autoritad administrativa oblighescha l’interpresa concessiunada u la communitad da porscher ina soluziun substitutiva adequata, sch’ella desista tenor l’artitgel 11 alinea 1 d’ordinar l’eliminaziun d’in dischavantatg.[^32]
 
-pretender – durant la procedura per la permissiun da construcziun – da
-l’autoritad cumpetenta da tralaschar il dischavantatg;
+# 4. secziun Disposiziuns spezialas per la Confederaziun
 
-b.
+###### Art. 13 Mesiras en il sectur dal persunal
 
-far valair – suenter la procedura per la permissiun da construcziun – excepziunalmain en la procedura civila in dretg d’eliminar il dischavantatg, sche
-la mancanza da mesiras ordinadas tras lescha n’era betg visibla en la procedura per la permissiun da construcziun.
+<sup>1</sup> Sco patruna fa la Confederaziun tut il pussaivel per porscher a las persunas cun impediments las medemas schanzas sco a quellas senza impediments. En tut las relaziuns da lavur e sin tut ils plauns, dentant en spezial per occupar plazzas, prenda la Confederaziun las mesiras ch’èn necessarias per exequir la lescha.
 
-2 La persuna che vegn dischavantagiada en il senn da l’artitgel 2 alinea 3, po – en
+<sup>2</sup> L’alinea 1 vala per patruns tenor l’artitgel 3 da la Lescha dals 24 da mars 2000[^33] davart il persunal da la Confederaziun.
 
-cas d’ina installaziun u d’in vehichel dal traffic public en il senn da l’artitgel 3 litera b
-– pretender tar l’autoritad cumpetenta che l’interpresa concessiunada elimineschia u
-tralaschia il dischavantatg.15
-Art. 8
+###### Art. 14 Mesiras a favur da persunas cun impediments da la lingua, da l’udida u da la vesida
 
-Pretensiuns da dretg en connex cun servetschs
+<sup>1</sup> En il contact cun la populaziun prendan las autoritads resguard dals basegns spezials da las persunas cun impediments da la lingua, da l’udida u da la vesida.
 
-1 La persuna che vegn dischavantagiada tras ina interpresa concessiunada u tras la
+<sup>2</sup> Uschenavant che las autoritads porschan lur prestaziuns da servetsch en l’internet, ston las persunas cun impediments da la vesida pudair acceder senza difficultads a questas prestaziuns. Il Cussegl federal decretescha las prescripziuns tecnicas necessarias. Normas tecnicas d’organisaziuns privatas po el declerar sco obligatoricas.
 
-communitad en il senn da l’artitgel 2 alinea 4, po pretender tar la dretgira u tar
-l’autoritad administrativa ch’il purschider dal servetsch elimineschia u tralaschia il
-dischavantatg.16
-2 La persuna che vegn dischavantagiada tras la communitad en il senn da l’artitgel 2
-alinea 5, po pretender tar la dretgira u tar l’autoritad administrativa che la communitad elimineschia u tralaschia il dischavantatg.
-3 La persuna che vegn discriminada en il senn da l’artitgel 6, po dumandar ina
+<sup>3</sup>
 
-indemnisaziun tar ina dretgira.
+Per cumplettar las prestaziuns da l’assicuranza d’invaliditad po la Confederaziun:
 
-15
+- a. sustegnair las mesiras dals chantuns per promover la furmaziun scolastica e professiunala da persunas cun impediments da la lingua u da l’udida en la lingua da segns ed en la lingua orala sco er per promover las enconuschientschas linguisticas da persunas cun impediments da la vesida;
+- b. sustegnair organisaziuns ed instituziuns d’impurtanza naziunala senza finamira da rendita, che s’engaschan per ils interess da lingua e da chapientscha da las persunas cun impediments da la lingua, da l’udida u da la vesida.
 
-16
+<sup>4</sup> La Confederaziun po promover mesiras che rendan accessiblas emissiuns da televisiun a persunas cun impediments da l’udida e da la vesida.
 
-4
+###### Art. 15 Prescripziuns davart normas tecnicas
 
-Versiun tenor la cifra I 1 da la LF dals 16 da mars 2012 davart la segunda fasa da la
-Refurma da la viafier 2, en vigur dapi il 1. da fan. 2013 (AS 2012 5619, 2013 1603;
-BBl 2011 911).
-Versiun tenor la cifra I 1 da la LF dals 16 da mars 2012 davart la segunda fasa da la
-Refurma da la viafier 2, en vigur dapi il 1. da fan. 2013 (AS 2012 5619, 2013 1603;
-BBl 2011 911).
+<sup>1</sup>
 
-Lescha davart l’egualitad da persunas cun impediments
+Per garantir in sistem da traffic public tenor ils basegns da las persunas cun impediments decretescha il Cussegl federal a las interpresas concessiunadas prescripziuns areguard la concepziun:[^34]
 
-Art. 9
+- a. da las staziuns e da las fermadas sco er da las plazzas aviaticas;
+- b. dals sistems da communicaziun e da la vendita da bigliets;
+- c. dals vehichels.
 
-151.3
+<sup>2</sup> Il Cussegl federal decretescha per edifizis e stabiliments che vegnan construids u cofinanziads da la Confederaziun, prescripziuns davart mesiras a favur da persunas cun impediments.
 
-Dretg d’organisaziuns da persunas cun impediments da far recurs e
-da purtar plant
+<sup>3</sup> Las prescripziuns tenor ils alineas 1 e 2 vegnan adattadas periodicamain al stadi da la tecnica. Il Cussegl federal po declerar liantas normas tecnicas u autras reglas d’organisaziuns privatas.
 
-1 Las organisaziuns da persunas cun impediments d’impurtanza naziunala ch’existan
+<sup>4</sup> Avant che decretar las prescripziuns tenor ils alineas 1 e 2 taidla il Cussegl federal ils circuls interessads.
 
-dapi almain 10 onns, pon far valair pretensiuns da dretg pervia da dischavantatgs che
-han effects per in grond dumber da persunas cun impediments.
-2 Il Cussegl federal designescha las organisaziuns che han il dretg da far recurs.
-3 Questas organisaziuns han il dretg da far recurs:
+<sup>5</sup> Per edifizis, stabiliments, sistems da communicaziun e da vendita da bigliets sco er vehichels novs ed existents pon vegnir decretadas differentas prescripziuns.
 
-17
-18
-19
-20
-21
-22
-23
+###### Art. 16 Programs per l’integraziun da persunas cun impediments
 
-24
-25
+<sup>1</sup> La Confederaziun po realisar programs che servan ad integrar meglier persunas cun impediments en la societad.
 
-a.
+<sup>2</sup>
 
-en cas da proceduras civilas per constatar ina discriminaziun en il senn da
-l’artitgel 6;
+Ils programs pon pertutgar en spezial ils suandants secturs:
 
-b.
+- a. furmaziun;
+- b. activitad professiunala;
+- c. abitar;
+- d. transport da persunas;
+- e. cultura;
+- f. sport.
 
-en cas da proceduras per conceder ina permissiun da construir u da renovar
-edifizis e stabiliments, cun l’intent da far valair pretensiuns en il senn da
-l’artitgel 7;
+<sup>3</sup> La Confederaziun po sa participar a tals programs d’organisaziuns activas sin plaun naziunal u sin plaun d’ina regiun linguistica, en spezial cun agids finanzials.
 
-c.
+###### Art. 17 Emprovas da pilot per l’integraziun professiunala
 
-en cas da proceduras da las autoritads federalas d’approvar plans sco er
-d’admetter u d’examinar vehichels tenor:
-1. l’artitgel 13 alinea 1 da la Lescha federala dals 19 da december 195817
-davart il traffic sin via,
-2. ils artitgels 18 e 18w da la Lescha federala dals 20 da december 195718
-davart las viafiers,
-3. ils artitgels 11 e 13 da la Lescha federala dals 29 da mars 195019 davart
-las interpresas da trolleybus,
-4.20 ils artitgels 8, 14 e 15b alinea 2 da la Lescha federala dals 3 d’october
-197521 davart la navigaziun interna,
-5. l’artitgel 37 da la Lescha federala dals 21 da december 194822 davart
-l’aviatica,
-6.23 l’artitgel 9 da la Lescha da telefericas dals 23 da zercladur 200624;
+Il Cussegl federal po realisar u sustegnair emprovas da pilot da durada limitada per far experientschas cun sistems d’impuls per l’occupaziun da persunas cun impediments. Per quest intent po el prevair contribuziuns d’investiziun per stgaffir u per installar plazzas da lavur tenor ils basegns da las persunas cun impediments.
 
-d.
+###### Art. 18 Infurmaziun, cussegliaziun ed examinaziun da l’efficacitad
 
-cunter disposiziuns da las autoritads federalas davart la surdada da
-concessiuns tenor:
-1. ils artitgels 28 e 30 da la Lescha federala dals 21 da december 1948
-davart l’aviatica,
-2. l’artitgel 14 da la Lescha da telecommunicaziun dals 30 d’avrigl 199725,
+<sup>1</sup> La Confederaziun po realisar campagnas d’infurmaziun per augmentar la chapientscha da la populaziun per ils problems da l’egualitad e per l’integraziun da persunas cun impediments sco er per mussar las differentas pussaivladads d’agir als circuls pertutgads.
 
-SR 741.01
-SR 742.101
-SR 744.21
-Versiun tenor la cifra II 1 da la LF dals 17 da mars 2017, en vigur dapi il
-1. da schan. 2020 (AS 2019 1749; BBl 2016 6435).
-SR 747.201
-SR 748.0
-Versiun tenor la cifra I 1 da la LF dals 16 da mars 2012 davart la segunda fasa da la
-Refurma da la viafier 2, en vigur dapi il 1. da fan. 2013 (AS 2012 5619, 2013 1603;
-BBl 2011 911).
-SR 743.01
-SR 784.10
+<sup>2</sup> Ella po cussegliar persunas privatas ed autoritads e las far recumandaziuns.
 
-5
+<sup>3</sup> Ella examinescha regularmain ils effects da sias mesiras per l’integraziun. Ella po er examinar ils effects da las mesiras che autras communitads u persunas privatas prendan.
 
-151.3
+###### Art. 19 Uffizi per l’egualitad da persunas cun impediments
 
-Dretgs fundamentals
+Il Cussegl federal installescha in Uffizi per l’egualitad da persunas cun impediments. Quel promova en spezial:
 
-3.
+- a. l’infurmaziun davart las basas legalas e davart las directivas per evitar, per reducir u per eliminar dischavantatgs envers persunas cun impediments;
+- b. ils programs e las campagnas tenor ils artitgels 16 e 18;
+- c. l’analisa e las examinaziuns en il sectur da l’egualitad e da l’integraziun da persunas cun impediments;
+- d. la coordinaziun da las activitads da las instituziuns publicas e privatas ch’èn activas sin quest champ.
 
-l’artitgel 10 da la Lescha federala dals 21 da zercladur 199126 davart
-radio e televisiun.
+# 5. secziun Disposiziuns spezialas per ils chantuns
 
-4 L’autoritad communitgescha disposiziuns tenor l’alinea 3 literas c e d, che pon
+###### Art. 20
 
-effectuar in recurs d’organisaziuns da persunas cun impediments, a las organisaziuns
-cun ina communicaziun en scrit u cun ina publicaziun en il Fegl uffizial federal u en
-l’organ da publicaziun chantunal. In’organisaziun che na fa betg recurs po sa
-participar a l’ulteriura procedura sco partida mo pli, sche la disposiziun vegn midada
-uschia che persunas cun impediments vegnan dischavantagiadas.
-5 Sch’ina
+<sup>1</sup> Ils chantuns procuran che uffants e giuvenils impedids survegnian ina scolaziun da basa adattada a lur basegns spezials.
 
-procedura da protesta vegn realisada avant che la disposiziun vegn
-decretada, sto la dumonda vegnir communitgada tenor l’alinea 4. In’organisaziun ha
-il dretg da far recurs mo, sch’ella è sa participada a la procedura da protesta.
-Art. 10
+<sup>2</sup> Ils chantuns promovan l’integraziun d’uffants e da giuvenils impedids en la scola regulara cun furmas da scolaziun correspundentas, uschenavant che quai è pussaivel e serva al bainstar da l’uffant u dal giuvenil impedì.
 
-Gratuitadad da la procedura
+<sup>3</sup> Els procuran en spezial che uffants e giuvenils cun difficultads da percepziun u d’articulaziun e las persunas che han ina relaziun spezialmain stretga cun els possian emprender ina tecnica da communicaziun ch’è adattada a questas difficultads.
 
-1 Las proceduras tenor ils artitgels 7 ed 8 èn gratuitas.
-2 Ad
+# 6. secziun Disposiziuns finalas
 
-ina partida che sa cumporta nunponderadamain u da levsenn pon vegnir
-adossads custs da procedura.
-
-3 En la procedura davant il Tribunal federal sa drizzan ils custs da dretgira tenor la
-
-Lescha federala dals 17 da zercladur 200527 davart il Tribunal federal.28
-
-3. secziun
-
-Commensurabladad
-
-Art. 11
-
-Princips generals
-
-1 La
-
-dretgira u l’autoritad administrativa n’ordinescha betg l’eliminaziun dal
-dischavantatg, sch’il niz spetgà per la persuna cun impediments stat en ina
-disproporziun, en spezial:
-a.
-
-cun ils custs economics;
-
-b.
-
-cun ils interess da la protecziun da l’ambient sco er da la protecziun da la
-natira e da la patria;
-
-c.
-
-cun ils interess da la segirezza dal traffic e dal manaschi.
-
-2 Per fixar l’indemnisaziun tenor l’artitgel 8 alinea 3 tegna la dretgira quint da las
-
-circumstanzas, da la grevezza da la discriminaziun e da la valur dal servetsch.
-L’indemnisaziun importa maximalmain 5000 francs.
-
-26
-
-27
-28
-
-6
-
-[AS 1992 601, 1993 3354, 1997 2187 agiunta cifra 4, 2000 1891 cifra VIII 2, 2001 2790
-agiunta cifra 2, 2002 1904 art. 36 cifra 2, 2004 297 cifra I 3 1633 cifra I 9 4929 art. 21
-cifra 3, 2006 1039 art. 2. AS 2007 737 agiunta cifra I]. Guardar oz: LF dals
-24 da mars 2006 (SR 784.40).
-SR 173.110
-Versiun tenor la cifra 5 da l’agiunta da la LF dals 17 da zer. 2005 davart il Tribunal administrativ federal, en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-
-Lescha davart l’egualitad da persunas cun impediments
-
-Art. 12
-
-151.3
-
-Cas spezials
-
-1 En cas d’ina consideraziun dals interess tenor l’artitgel 11 alinea 1 n’ordinescha la
-
-dretgira u l’autoritad administrativa betg d’eliminar il dischavantatg tar l’access ad
-edifizis, a stabiliments ed ad abitaziuns tenor l’artitgel 3 literas a, c e d, sch’ils custs
-per l’adattaziun surpassan 5 pertschient da la valur d’assicuranza da l’edifizi respectivamain da la valur da nov dal stabiliment u 20 pertschient dals custs da renovaziun.
-
-2 Per far la consideraziun dals interess tenor l’artitgel 11 alinea 1 tegna la dretgira u
-
-l’autoritad administrativa quint dals termins transitorics per adattaziuns en il traffic
-public (art. 22); en quest connex ston er vegnir resguardads il concept da realisaziun
-da la Confederaziun per pajar agids finanzials (art. 23 al. 3) e la planisaziun dal
-manaschi e da las investiziuns da las interpresas dal traffic public, che sa basa sin
-quel.
-
-3 La dretgira u l’autoritad administrativa oblighescha l’interpresa concessiunada u la
-
-communitad da porscher ina soluziun substitutiva adequata, sch’ella desista tenor
-l’artitgel 11 alinea 1 d’ordinar l’eliminaziun d’in dischavantatg.29
-
-4. secziun
-
-Disposiziuns spezialas per la Confederaziun
-
-Art. 13
-
-Mesiras en il sectur dal persunal
-
-1 Sco patruna fa la Confederaziun tut il pussaivel per porscher a las persunas cun
-
-impediments las medemas schanzas sco a quellas senza impediments. En tut las
-relaziuns da lavur e sin tut ils plauns, dentant en spezial per occupar plazzas, prenda
-la Confederaziun las mesiras ch’èn necessarias per exequir la lescha.
-2 L’alinea 1 vala per patruns tenor l’artitgel 3 da la Lescha dals 24 da mars 200030
-
-davart il persunal da la Confederaziun.
-Art. 14
-
-Mesiras a favur da persunas cun impediments da la lingua, da l’udida
-u da la vesida
-
-1 En
-
-il contact cun la populaziun prendan las autoritads resguard dals basegns
-spezials da las persunas cun impediments da la lingua, da l’udida u da la vesida.
-
-2 Uschenavant che las autoritads porschan lur prestaziuns da servetsch en l’internet,
-
-ston las persunas cun impediments da la vesida pudair acceder senza difficultads a
-questas prestaziuns. Il Cussegl federal decretescha las prescripziuns tecnicas necessarias. Normas tecnicas d’organisaziuns privatas po el declerar sco obligatoricas.
-
-29
-
-30
-
-Versiun tenor la cifra I 1 da la LF dals 16 da mars 2012 davart la segunda fasa da la
-Refurma da la viafier 2, en vigur dapi il 1. da fan. 2013 (AS 2012 5619, 2013 1603;
-BBl 2011 911).
-SR 172.220.1
-
-7
-
-151.3
-
-Dretgs fundamentals
-
-3 Per cumplettar las prestaziuns da l’assicuranza d’invaliditad po la Confederaziun:
-
-a.
-
-sustegnair las mesiras dals chantuns per promover la furmaziun scolastica e
-professiunala da persunas cun impediments da la lingua u da l’udida en la
-lingua da segns ed en la lingua orala sco er per promover las enconuschientschas linguisticas da persunas cun impediments da la vesida;
-
-b.
-
-sustegnair organisaziuns ed instituziuns d’impurtanza naziunala senza finamira da rendita, che s’engaschan per ils interess da lingua e da chapientscha
-da las persunas cun impediments da la lingua, da l’udida u da la vesida.
-
-4 La Confederaziun po promover mesiras che rendan accessiblas emissiuns da tele-
-
-visiun a persunas cun impediments da l’udida e da la vesida.
-Art. 15
-
-Prescripziuns davart normas tecnicas
-
-1 Per garantir in sistem da traffic public tenor ils basegns da las persunas cun impe-
-
-diments decretescha il Cussegl federal a las interpresas concessiunadas prescripziuns
-areguard la concepziun:31
-a.
-
-da las staziuns e da las fermadas sco er da las plazzas aviaticas;
-
-b.
-
-dals sistems da communicaziun e da la vendita da bigliets;
-
-c.
-
-dals vehichels.
-
-2 Il Cussegl federal decretescha per edifizis e stabiliments che vegnan construids u
-
-cofinanziads da la Confederaziun, prescripziuns davart mesiras a favur da persunas
-cun impediments.
-3 Las prescripziuns tenor ils alineas 1 e 2 vegnan adattadas periodicamain al stadi da
-
-la tecnica. Il Cussegl federal po declerar liantas normas tecnicas u autras reglas
-d’organisaziuns privatas.
-4 Avant che decretar las prescripziuns tenor ils alineas 1 e 2 taidla il Cussegl federal
-
-ils circuls interessads.
-
-5 Per edifizis, stabiliments, sistems da communicaziun e da vendita da bigliets sco er
-
-vehichels novs ed existents pon vegnir decretadas differentas prescripziuns.
-Art. 16
-
-Programs per l’integraziun da persunas cun impediments
-
-1 La Confederaziun po realisar programs che servan ad integrar meglier persunas
-
-cun impediments en la societad.
-
-2 Ils programs pon pertutgar en spezial ils suandants secturs:
-
-31
-
-8
-
-a.
-
-furmaziun;
-
-b.
-
-activitad professiunala;
-
-c.
-
-abitar;
-
-Versiun tenor la cifra I 1 da la LF dals 16 da mars 2012 davart la segunda fasa da la
-Refurma da la viafier 2, en vigur dapi il 1. da fan. 2013 (AS 2012 5619, 2013 1603;
-BBl 2011 911).
-
-Lescha davart l’egualitad da persunas cun impediments
-
-d.
-
-transport da persunas;
-
-e.
-
-cultura;
-
-f.
-
-sport.
-
-151.3
-
-3 La Confederaziun po sa participar a tals programs d’organisaziuns activas sin
-
-plaun naziunal u sin plaun d’ina regiun linguistica, en spezial cun agids finanzials.
-Art. 17
-
-Emprovas da pilot per l’integraziun professiunala
-
-Il Cussegl federal po realisar u sustegnair emprovas da pilot da durada limitada per
-far experientschas cun sistems d’impuls per l’occupaziun da persunas cun impediments. Per quest intent po el prevair contribuziuns d’investiziun per stgaffir u per
-installar plazzas da lavur tenor ils basegns da las persunas cun impediments.
-Art. 18
-
-Infurmaziun, cussegliaziun ed examinaziun da l’efficacitad
-
-1 La Confederaziun po realisar campagnas d’infurmaziun per augmentar la chapien-
-
-tscha da la populaziun per ils problems da l’egualitad e per l’integraziun da persunas
-cun impediments sco er per mussar las differentas pussaivladads d’agir als circuls
-pertutgads.
-
-2 Ella po cussegliar persunas privatas ed autoritads e las far recumandaziuns.
-3 Ella examinescha regularmain ils effects da sias mesiras per l’integraziun. Ella po
-er examinar ils effects da las mesiras che autras communitads u persunas privatas
-prendan.
-
-Art. 19
-
-Uffizi per l’egualitad da persunas cun impediments
-
-Il Cussegl federal installescha in Uffizi per l’egualitad da persunas cun impediments.
-Quel promova en spezial:
-a.
-
-l’infurmaziun davart las basas legalas e davart las directivas per evitar, per
-reducir u per eliminar dischavantatgs envers persunas cun impediments;
-
-b.
-
-ils programs e las campagnas tenor ils artitgels 16 e 18;
-
-c.
-
-l’analisa e las examinaziuns en il sectur da l’egualitad e da l’integraziun da
-persunas cun impediments;
-
-d.
-
-la coordinaziun da las activitads da las instituziuns publicas e privatas ch’èn
-activas sin quest champ.
-
-5. secziun
-
-Disposiziuns spezialas per ils chantuns
-
-Art. 20
-1 Ils chantuns procuran che uffants e giuvenils impedids survegnian ina scolaziun da
-
-basa adattada a lur basegns spezials.
-
-9
-
-151.3
-
-Dretgs fundamentals
-
-2 Ils chantuns promovan l’integraziun d’uffants e da giuvenils impedids en la scola
-
-regulara cun furmas da scolaziun correspundentas, uschenavant che quai è pussaivel
-e serva al bainstar da l’uffant u dal giuvenil impedì.
-3 Els procuran en spezial che uffants e giuvenils cun difficultads da percepziun u
-
-d’articulaziun e las persunas che han ina relaziun spezialmain stretga cun els possian
-emprender ina tecnica da communicaziun ch’è adattada a questas difficultads.
-
-6. secziun
-
-Disposiziuns finalas
-
-Art. 21
-
-Midada dal dretg vertent
+###### Art. 21 Midada dal dretg vertent
 
 La midada dal dretg vertent vegn reglada en l’agiunta.
-Art. 22
 
-Termins d’adattaziun per il traffic public
+###### Art. 22 Termins d’adattaziun per il traffic public
 
-1 Ils edifizis e stabiliments existents sco er ils vehichels dal traffic public ston esser
+<sup>1</sup> Ils edifizis e stabiliments existents sco er ils vehichels dal traffic public ston esser adattads tenor ils basegns da las persunas cun impediments il pli tard 20 onns suenter l’entrada en vigur da questa lescha.
 
-adattads tenor ils basegns da las persunas cun impediments il pli tard 20 onns
-suenter l’entrada en vigur da questa lescha.
-2 Ils sistems da communicaziun e la vendita da bigliets ston vegnir purschids tenor
+<sup>2</sup> Ils sistems da communicaziun e la vendita da bigliets ston vegnir purschids tenor ils basegns da las persunas cun impediments il pli tard 10 onns suenter l’entrada en vigur da questa lescha.
 
-ils basegns da las persunas cun impediments il pli tard 10 onns suenter l’entrada en
-vigur da questa lescha.
-3 Durant il temp d’adattaziun tenor ils alineas 1 e 2 han las interpresas dal traffic
+<sup>3</sup> Durant il temp d’adattaziun tenor ils alineas 1 e 2 han las interpresas dal traffic public il dretg ch’i vegnia resguardada lur planisaziun dal manaschi e da las investiziuns, che sa basa sin il concept da realisaziun da la Confederaziun per pajar agids finanzials (art. 23 al. 3).
 
-public il dretg ch’i vegnia resguardada lur planisaziun dal manaschi e da las investiziuns, che sa basa sin il concept da realisaziun da la Confederaziun per pajar agids
-finanzials (art. 23 al. 3).
-Art. 23
+###### Art. 23 Agids finanzials
 
-Agids finanzials
+<sup>1</sup> En il rom da lur cumpetenzas per finanziar il traffic public pajan la Confederaziun ed ils chantuns agids finanzials per las mesiras tenor l’artitgel 22.
 
-1 En il rom da lur cumpetenzas per finanziar il traffic public pajan la Confederaziun
+<sup>2</sup> La Confederaziun fixescha ina limita d’expensas per ina perioda da 20 onns.
 
-ed ils chantuns agids finanzials per las mesiras tenor l’artitgel 22.
-2 La Confederaziun fixescha ina limita d’expensas per ina perioda da 20 onns.
-3 Il Cussegl federal fixescha en spezial las prioritads, las cundiziuns e las tariffas
+<sup>3</sup> Il Cussegl federal fixescha en spezial las prioritads, las cundiziuns e las tariffas applitgablas per ils agids finanzials.
 
-applitgablas per ils agids finanzials.
-Art. 24
+###### Art. 24 Referendum ed entrada en vigur
 
-Referendum ed entrada en vigur
+<sup>1</sup> Questa lescha è suttamessa al referendum facultativ.
 
-1 Questa lescha è suttamessa al referendum facultativ.
-2 Il Cussegl federal fixescha l’entrada en vigur.
+<sup>2</sup> Il Cussegl federal fixescha l’entrada en vigur.
 
-Data da l’entrada en vigur:32 1. da schan. 2004
-Agiunta cifras 2 e 3: 1. da schan. 2005
+Data da l’entrada en vigur:[^35] 1. da schan. 2004<br>Agiunta cifras 2 e 3: 1. da schan. 2005
 
-32
-
-10
-
-COCF dals 25 da zer. 2003.
-
-Lescha davart l’egualitad da persunas cun impediments
-
-151.3
 Agiunta
+
 (art. 21)
 
-Midada dal dretg vertent
+# Midada dal dretg vertent
+
 Ils decrets qua sutvart vegnan midads sco suonda:
-...33
 
-33
+...[^36]
 
-Las midadas pon vegnir consultadas en la AS 2003 4487.
-
-11
-
-151.3
-
-12
-
-Dretgs fundamentals
+[^1]: SR 101
+[^2]: BBl 2001 1715
+[^3]: Versiun tenor la cifra 3 da l’agiunta da la LF dals 20 da zer. 2014 davart la furmaziun supplementara, en vigur dapi il 1. da schan. 2017 (AS 2016 689; BBl 2013 3729).
+[^4]: Versiun tenor la cifra 3 da l’agiunta da la LF dals 20 da zer. 2014 davart la furmaziun supplementara, en vigur dapi il 1. da schan. 2017 (AS 2016 689; BBl 2013 3729).
+[^5]: SR 742.101
+[^6]: Abolì tras la cifra I 1 da la LF dals 28 da sett. 2018 davart l’organisaziun da l’infrastructura da viafier, cun effect dapi il 1. da fan. 2020 (AS 2020 1889; BBl 2016 8661).
+[^7]: Versiun tenor la cifra I 1 da la LF dals 28 da sett. 2018 davart l’organisaziun da l’infrastructura da viafier, en vigur dapi il 1. da fan. 2020 (AS 2020 1889; BBl 2016 8661).
+[^8]: SR 745.1
+[^9]: Versiun tenor la cifra I 1 da la LF dals 28 da sett. 2018 davart l’organisaziun da l’infrastructura da viafier, en vigur dapi il 1. da fan. 2020 (AS 2020 1889; BBl 2016 8661).
+[^10]: SR 744.21
+[^11]: Versiun tenor la cifra I 1 da la LF dals 28 da sett. 2018 davart l’organisaziun da l’infrastructura da viafier, en vigur dapi il 1. da fan. 2020 (AS 2020 1889; BBl 2016 8661).
+[^12]: SR 747.201
+[^13]: SR 748.0
+[^14]: Integrà tras la cifra I 1 da la LF dals 28 da sett. 2018 davart l’organisaziun da l’infrastructura da viafier, en vigur dapi il 1. da fan. 2020 (AS 2020 1889; BBl 2016 8661).
+[^15]: SR 743.01
+[^16]: Versiun tenor la cifra I 1 da la LF dals 28 da sett. 2018 davart l’organisaziun da l’infrastructura da viafier, en vigur dapi il 1. da fan. 2020 (AS 2020 1889; BBl 2016 8661).
+[^17]: SR 172.220.1
+[^18]: Versiun tenor la cifra I 1 da la LF dals 16 da mars 2012 davart la segunda fasa da la Refurma da la viafier 2, en vigur dapi il 1. da fan. 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
+[^19]: Versiun tenor la cifra I 1 da la LF dals 16 da mars 2012 davart la segunda fasa da la Refurma da la viafier 2, en vigur dapi il 1. da fan. 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
+[^20]: SR 741.01
+[^21]: SR 742.101
+[^22]: SR 744.21
+[^23]: Versiun tenor la cifra II 1 da la LF dals 17 da mars 2017, en vigur dapi il 1. da schan. 2020 (AS 2019 1749; BBl 2016 6435).
+[^24]: SR 747.201
+[^25]: SR 748.0
+[^26]: Versiun tenor la cifra I 1 da la LF dals 16 da mars 2012 davart la segunda fasa da la Refurma da la viafier 2, en vigur dapi il 1. da fan. 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
+[^27]: SR 743.01
+[^28]: SR 784.10
+[^29]: [AS 1992 601, 1993 3354, 1997 2187 agiunta cifra 4, 2000 1891 cifra VIII 2, 2001 2790 agiunta cifra 2, 2002 1904 art. 36 cifra 2, 2004 297 cifra I 3 1633 cifra I 9 4929 art. 21 cifra 3, 2006 1039 art. 2. AS 2007 737 agiunta cifra I]. Guardar oz: LF dals 24 da mars 2006 (SR 784.40).
+[^30]: SR 173.110
+[^31]: Versiun tenor la cifra 5 da l’agiunta da la LF dals 17 da zer. 2005 davart il Tribunal administrativ federal, en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^32]: Versiun tenor la cifra I 1 da la LF dals 16 da mars 2012 davart la segunda fasa da la Refurma da la viafier 2, en vigur dapi il 1. da fan. 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
+[^33]: SR 172.220.1
+[^34]: Versiun tenor la cifra I 1 da la LF dals 16 da mars 2012 davart la segunda fasa da la Refurma da la viafier 2, en vigur dapi il 1. da fan. 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
+[^35]: COCF dals 25 da zer. 2003.
+[^36]: Las midadas pon vegnir consultadas en la AS 2003 4487.
