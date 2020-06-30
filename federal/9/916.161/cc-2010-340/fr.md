@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/340"
 title: "Ordonnance du 12 mai 2010 sur la mise en circulation des produits phytosanitaires (Ordonnance sur les produits phytosanitaires, OPPh)"
 short: "OPPh"
 lang: "fr"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/340/20200101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-340-20200101-fr-pdf-a.pdf"
+version: "2020-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/340/20200701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-340-20200701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur la mise en circulation des produits phytosanitaires
 (Ordonnance sur les produits phytosanitaires, OPPh)
-du 12 mai 2010 (Etat le 1er janvier 2020)
+du 12 mai 2010 (Etat le 1er juillet 2020)
 
 Le Conseil fédéral suisse,
 vu la loi du 15 décembre 2000 sur les produits chimiques (LChim)1,
@@ -162,7 +162,6 @@ O sur les produits phytosanitaires
 mélangées par l’utilisateur avec un produit phytosanitaire et qui renforcent
 son efficacité ou d’autres propriétés pesticides (adjuvants).
 4 Les art. 63 et 65 s’appliquent aux produits phytosanitaires en transit ou destinés
-
 exclusivement à l’exportation.6
 5 L’ordonnance PIC du 10 novembre 20047 s’applique en outre, dans la mesure où il
 
@@ -438,15 +437,11 @@ produit phytosanitaire
 Prescriptions de l’Office fédéral de l’agriculture quand il y a
 nécessité d’agir rapidement
 
-1 Dans des situations qui demandent d’agir rapidement, l’Office fédéral de l’agricul-
-
-ture (OFAG) peut, en accord avec les services concernés, interdire l’importation, la
+1 Dans des situations qui demandent d’agir rapidement, l’Office fédéral de l’agriculture (OFAG) peut, en accord avec les services concernés, interdire l’importation, la
 mise en circulation et l’utilisation de produits phytosanitaires qui mettent en danger
 la santé des êtres humains et des animaux ou qui présentent un risque pour
 l’environnement.
-2 Il peut fixer pour ces produits phytosanitaires des valeurs maximales qui ne doi-
-
-vent pas être dépassées. Les valeurs maximales se fondent sur des valeurs standard
+2 Il peut fixer pour ces produits phytosanitaires des valeurs maximales qui ne doivent pas être dépassées. Les valeurs maximales se fondent sur des valeurs standard
 internationales , sur les valeurs maximales en vigueur dans le pays exportateur ou
 sont scientifiquement fondées
 3 Il peut fixer quels produits phytosanitaires doivent être importés ou mis en circula-
@@ -475,9 +470,7 @@ prévisible, eu égard à l’état actuel des connaissances scientifiques et te
 compte tenu des critères d’approbation énoncés aux ch. 2 et 3 de cette annexe, les
 produits phytosanitaires contenant cette substance active satisfont aux conditions
 prévues aux al. 3 à 5.
-2 L’évaluation de la substance active vise en premier lieu à déterminer s’il est satis-
-
-fait aux critères d’approbation énoncés aux ch. 3.6.2 à 3.6.4 et 3.7 de l’annexe II du
+2 L’évaluation de la substance active vise en premier lieu à déterminer s’il est satisfait aux critères d’approbation énoncés aux ch. 3.6.2 à 3.6.4 et 3.7 de l’annexe II du
 17
 18
 
@@ -495,8 +488,8 @@ Production agricole
 règlement (CE) No 1107/200919. Si tel est le cas, l’évaluation se poursuit pour déterminer s’il est satisfait aux autres critères d’approbation énoncés aux ch. 2 et 3 de
 l’annexe 2.
 3 Les résidus des produits phytosanitaires, résultant d’une application conforme aux
-
 bonnes pratiques phytosanitaires et dans des conditions réalistes d’utilisation, satisfont aux conditions suivantes:
+
 a.
 
 ils n’ont pas d’effet nocif sur la santé des êtres humains, y compris les
@@ -633,8 +626,8 @@ Production agricole
 d’autorisation de mise en circulation d’un produit phytosanitaire et qu’elle remplit
 les critères visés à l’art. 4.25
 2 Concernant les substances actives, l’OFAG peut fixer les conditions et restrictions
-
 suivantes:26
+
 a.
 
 le degré de pureté minimal de la substance active;
@@ -684,7 +677,6 @@ toute autre condition particulière résultant de l’évaluation des informatio
 fournies dans le contexte du présent règlement.
 
 3 Si une substance active satisfait à un ou plusieurs critères supplémentaires définis à
-
 l’annexe 2, ch. 4, le DEFR l’inscrit dans l’annexe 1, partie E, comme substance dont
 on envisage la substitution.27
 4 Les substances actives désignées comme substances actives à faible risque selon
@@ -743,9 +735,9 @@ qu’il sépare physiquement, soient traitées de façon confidentielle.
 plète des essais et études soumis en application de l’art. 7, al. 2, et une liste des
 demandes visant à obtenir la protection des rapports prévue à l’art. 46.
 4 Le service d’homologation peut exiger que le demandeur fournisse sous une forme
-
 informatique définie la liste des rapports d’essais et d’études déposés lors de la
 demande ainsi que la liste des rapports d’essais et d’études pour lesquels la protection des rapports prévue à l’art. 46 est demandée.
+
 Art. 7
 
 Dossiers
@@ -860,9 +852,9 @@ O sur les produits phytosanitaires
 scientifiques et techniques, qu’il y a des raisons de penser que la substance ne satisfait plus aux critères d’approbation prévus à l’art. 4 ou que des informations supplémentaires requises en application de l’art. 5, al. 2, let. f, n’ont pas été communiquées, il en informe le producteur de la substance active et accorde à ce dernier un
 délai pour lui permettre de présenter ses observations.
 3 Si le service d’homologation arrive à la conclusion qu’il n’est plus satisfait aux
-
 critères d’approbation prévus à l’art. 4 ou que des informations supplémentaires
 requises en application de l’art. 5, al. 2, let. f, n’ont pas été communiquées, il propose au DEFR de retirer l’approbation de la substance active ou à l’OFAG de modifier les conditions et restrictions visées à l’art. 5, al. 2.
+
 Art. 9
 
 Réévaluation des substances actives
@@ -880,9 +872,7 @@ de l’UE.
 une substance active inscrite à l’annexe 10 doit déposer une demande de réévaluation auprès de l’OFAG, dans un délai de trois mois à compter de la date de
 l’inscription de la substance active à l’annexe 10. Lorsque la substance fait l’objet
 d’une réévaluation dans l’UE, le délai est de six mois.
-4 Cette demande doit contenir tous les documents qui doivent être joints à la de-
-
-mande d’autorisation de mise en circulation d’un produit phytosanitaire contenant
+4 Cette demande doit contenir tous les documents qui doivent être joints à la demande d’autorisation de mise en circulation d’un produit phytosanitaire contenant
 une nouvelle substance active. Les considérations et les décisions de l’UE, pour
 autant qu’elles soient disponibles, doivent être jointes à la demande.
 5 Si la situation le justifie, l’OFAG peut impartir un délai supplémentaire de six mois
@@ -1269,6 +1259,7 @@ essais et des analyses officiels ou officiellement reconnus, dans des conditions
 agricoles, phytosanitaires et environnementales correspondant à l’emploi du produit
 phytosanitaire en question et représentatives des conditions d’utilisation.
 4 L’OFAG peut, en ce qui concerne l’al. 1, let. f, définir des méthodes harmonisées;
+
 il tient compte pour se faire des méthodes arrêtées par l’UE.
 5 Les principes uniformes d’évaluation et d’autorisation des produits phytosanitaires
 
@@ -1345,12 +1336,10 @@ sion.
 
 coles (p. ex. les chemins de fer, les zones publiques, les lieux de stockage) sur lesquelles le produit phytosanitaire peut être utilisé et les fins d’une telle utilisation.
 3 L’autorisation énonce les exigences relatives à la mise en circulation et l’utilisation
-
 du produit phytosanitaire. Ces exigences comprennent au minimum les conditions
 d’emploi nécessaires pour satisfaire aux conditions et prescriptions visées à l’art. 5,
 al. 2.
 4 L’autorisation inclut une classification du produit phytosanitaire selon l’annexe 1,
-
 parties 2 à 5, du règlement (CE) no 1272/200845, qui correspond au système général
 harmonisé de classification et d’étiquetage des produits chimiques (SGH).46
 5 La décision, pour autant que la demande soit acceptée, comprend notamment les
@@ -1438,7 +1427,9 @@ Certificats
 
 firmer l’autorisation de mise en circulation d’un produit phytosanitaire en Suisse en
 établissant un certificat.
-2 À la demande du détenteur de l’autorisation, le service d’homologation peut confirmer par un certificat d’exportation qu’un produit phytosanitaire destiné à être
+2 À la demande du détenteur de l’autorisation, le service d’homologation peut con-
+
+firmer par un certificat d’exportation qu’un produit phytosanitaire destiné à être
 exporté est fabriqué en Suisse. En pareil cas, il consulte au préalable le Secrétariat
 d’État à l’économie (SECO) dans la mesure où le domaine de compétence de ce
 dernier est touché.
@@ -1622,8 +1613,8 @@ Introduit par le ch. I de l’O du 23 mai 2012, en vigueur depuis le 1er déc. 2
 Production agricole
 
 2 Cependant, les demandeurs auxquels l’al. 1 s’applique sont tenus de fournir les
-
 informations suivantes:
+
 a.
 
 toutes les données nécessaires à l’identification du produit phytosanitaire, y
@@ -1659,10 +1650,11 @@ services d’évaluation.
 
 génétiquement modifiés ou contenant de tels organismes, le service d’homologation
 engage la procédure d’autorisation en tenant compte de l’ODE52.
-5 Si elle porte sur un produit phytosanitaire qui consiste en des organismes pathogènes non génétiquement modifiés, ou qui contient de tels organismes, la publication, la consultation des documents non confidentiels et la procédure sont régies
+5 Si elle porte sur un produit phytosanitaire qui consiste en des organismes patho-
+
+gènes non génétiquement modifiés, ou qui contient de tels organismes, la publication, la consultation des documents non confidentiels et la procédure sont régies
 par les art. 42 et 43 ODE dans la mesure où les organismes ne figurent pas dans
 l’annexe 1.
-
 Art. 24
 
 Évaluation du dossier
@@ -1670,9 +1662,7 @@ Art. 24
 1 Les services d’évaluation examinent si les conditions fixées à l’art. 17 sont rem-
 
 plies et évaluent les documents à la lumière des critères fixés à l’annexe 9.
-2 Lors de l’évaluation d’une substance active, d’un synergiste ou d’un phytoprotec-
-
-teur déjà approuvé dans l’UE, le service d’homologation et les services d’évaluation
+2 Lors de l’évaluation d’une substance active, d’un synergiste ou d’un phytoprotecteur déjà approuvé dans l’UE, le service d’homologation et les services d’évaluation
 tiennent compte du résultat de l’évaluation de l’EFSA, des considérations et des
 décisions de l’UE concernant l’approbation de ces substances et des considérations
 et des décisions des États membres concernant l’autorisation des produits phytosanitaires contenant ces substances, pour autant que ces documents soient présentés au
@@ -1688,7 +1678,6 @@ O sur les produits phytosanitaires
 916.161
 
 3 Lors de l’examen de la demande, le service d’homologation peut procéder ou faire
-
 procéder à des essais et à d’autres investigations.
 4 Les services d’évaluation communiquent au service d’homologation le résultat de
 
@@ -1801,17 +1790,16 @@ b.
 les données nécessaires à l’identification de la substance active, du phytoprotecteur ou du synergiste.
 
 3 Après consultation des services d’évaluation, le service d’homologation requiert
-
 des détenteurs des autorisations les données nécessaires à l’évaluation des conditions
 ou restrictions visées à l’al. 1, y compris les informations pertinentes relatives à la
 substance active, au phytoprotecteur ou au synergiste, et fixe un délai pour leur
 livraison.
 4 Il modifie une autorisation ou l’assortit de nouvelles charges si l’évaluation des
-
 données visées à l’al. 3 montre que cela est nécessaire pour satisfaire aux exigences
 fixées à l’art. 17. Il peut modifier une autorisation ou l’assortir de nouvelles charges
 directement sur la base des résultats disponibles de la procédure d’approbation ou de
 renouvellement de l’approbation de l’UE.
+
 56
 57
 
@@ -1955,12 +1943,12 @@ Art. 34
 substances dont on envisage la substitution
 
 1 Les services d’évaluation réalisent une évaluation comparative lors du réexamen,
-
 conformément à l’art. 8, d’une substance active approuvée en tant que substance
 dont on envisage la substitution ou lors du réexamen, conformément à l’art. 29a,
 d’un produit phytosanitaire contenant une telle substance. Le service d’homologation retire ou limite l’autorisation d’un produit phytosanitaire dans une culture
 donnée lorsqu’il ressort de l’évaluation comparative mettant en balance les risques et
 les avantages, comme décrite à l’annexe 4:61
+
 58
 59
 60
@@ -2021,9 +2009,7 @@ b.
 utilisations présentant un nombre insuffisant de substances actives pour
 permettre une stratégie anti-résistance efficace.63
 
-4 Lorsque le service d’homologation décide de retirer ou de modifier une autorisa-
-
-tion selon l’al. 3, le retrait ou la modification en question prend effet trois ans après
+4 Lorsque le service d’homologation décide de retirer ou de modifier une autorisation selon l’al. 3, le retrait ou la modification en question prend effet trois ans après
 la décision ou à la fin de la période d’approbation de la substance dont on envisage
 la substitution, lorsque cette période s’achève plus tôt.
 5 Sauf indication contraire, l’ensemble des dispositions relatives aux autorisations
@@ -2265,7 +2251,6 @@ d’un usage limité et contrôlé, en dérogation aux sections 2 à 4, lorsqu�
 mesure semble nécessaire en raison d’un danger phytosanitaire qui ne peut être
 maîtrisé par d’autres moyens.
 2 Il peut homologuer un produit phytosanitaire lorsqu’il considère que les conditions
-
 fixées à l’art. 17, al. 1, let. e et i, sont remplies, ainsi que les conditions fixées à l’art.
 17, al. 7, let. b, s’il s’agit d’organismes; au moment de l’évaluation, il tient compte
 des faits et des données généralement connus.
@@ -2308,9 +2293,8 @@ Mise en circulation
 
 inscrites à l’annexe 1, partie D, et qui satisfont aux conditions et restrictions qui y
 sont fixées peuvent être mis en circulation sans autorisation.
-2 La mise en circulation de produits phytosanitaires qui ne contiennent pas exclusi-
+2 La mise en circulation de produits phytosanitaires qui ne contiennent pas exclusivement des substances de base est régie par les sections 2 à 6.
 
-vement des substances de base est régie par les sections 2 à 6.
 Art. 40b
 
 Obligation de communiquer
@@ -2371,7 +2355,6 @@ l’OSEC70.
 les effets potentiels sur la santé humaine ou animale ou les incidences éventuelles
 sur l’environnement.
 3 L’al. 2 n’est pas applicable si le service d’homologation a reconnu à la personne
-
 concernée le droit d’entreprendre certaines expériences et certains essais et a déterminé les conditions dans lesquelles ces expériences et essais doivent être effectués.
 4 Lors d’essais avec des organismes génétiquement modifiés ou des organismes
 
@@ -2441,10 +2424,8 @@ troyée peut être mis en circulation sous le nom du détenteur de la permission
 vente et sous un nom commercial autre que celui du produit autorisé. La permission
 de vente n’est valable que pour les applications mentionnées dans l’autorisation.
 2 La permission de vente est octroyée si le détenteur de l’autorisation a donné son
-
 accord. Elle est munie d’un numéro fédéral d’homologation.
 3 Elle devient sans objet dès lors que l’autorisation s’éteint ou que le détenteur de
-
 l’autorisation retire son accord. Le détenteur de l’autorisation informe le service
 d’homologation lorsqu’il retire son accord.
 4 Les demandes de permission de vente sont adressées au service d’homologation.
@@ -2477,9 +2458,9 @@ notifier comprend la communication d’informations pertinentes sur les décisio
 évaluations d’organisations internationales ou d’organismes publics qui autorisent
 des produits phytosanitaires ou des substances actives dans les pays tiers.
 2 La notification comporte une évaluation établissant si et, dans l’affirmative, en
-
 quoi les nouvelles informations signifient que le produit phytosanitaire ou la substance active, ses métabolites, un phytoprotecteur, un synergiste ou un coformulant
 ne satisfait plus aux critères énoncés à l’art. 4 ou aux conditions énoncées à l’art. 17.
+
 35
 
 916.161
@@ -2491,6 +2472,7 @@ Production agricole
 modification concernant l’origine ou la composition d’une substance active, d’un
 phytoprotecteur, d’un synergiste ou d’un produit phytosanitaire.
 4 Le titulaire d’une autorisation pour un produit phytosanitaire communique chaque
+
 année au service d’homologation toute information dont il dispose sur un manque
 d’efficacité eu égard aux résultats escomptés, l’apparition d’une résistance et tout
 effet inattendu sur les végétaux, les produits végétaux ou l’environnement.
@@ -2543,7 +2525,6 @@ les exigences relatives à l’utilisation selon l’art. 18, al. 3 et 6.
 
 au moins tous les trois mois. Elles ne peuvent contenir d’informations confidentielles.
 3 Le service d’homologation peut publier, pour ces produits phytosanitaires, une
-
 fiche récapitulative mentionnant les applications possibles ainsi que leurs propriétés
 particulières. Cette fiche ne doit pas contenir de données confidentielles.
 4 En collaboration avec les stations fédérales de recherches agronomiques, le service
@@ -2583,10 +2564,10 @@ Protection des rapports
 
 conditions prévues au présent article.
 2 La protection s’applique aux rapports d’essais et d’études portant sur la substance
-
 active, le phytoprotecteur ou le synergiste, les adjuvants et le produit phytosanitaire,
 visés à l’art. 7, al. 2, lorsqu’ils sont soumis par une personne sollicitant une autorisation (le premier demandeur), à condition qu’il soit établi que ces rapports d’essais
 et d’études étaient:
+
 a.
 
 nécessaires à l’autorisation ou à la modification d’une autorisation existante,
@@ -2654,13 +2635,12 @@ Protection des rapports en cas de renouvellement ou de réexamen
 
 saires au renouvellement ou au réexamen d’une autorisation, sauf dans les cas prévus à l’art 46, al. 6, ou à l’art. 50.
 2 Lorsque le détenteur d’une autorisation n’est pas en mesure de fournir les rapports
-
 d’essais et d’études nécessaires au renouvellement ou au réexamen d’une autorisation et que ces données ont été fournies par un tiers, l’autorisation ne peut pas être
 étendue à de nouvelles utilisations pendant une durée de 30 mois.
 3 Le service d’homologation peut utiliser les rapports visés à l’al. 1 pour adapter les
-
 conditions d’utilisation d’un produit pour lequel les rapports d’essais et d’études
 n’ont pas été fournis.76
+
 Art. 48
 
 Liste des rapports d’essais et d’études
@@ -2694,7 +2674,6 @@ O sur les produits phytosanitaires
 916.161
 
 3 Les listes prévues aux al. 1 et 2 indiquent si ces rapports d’essais et d’études
-
 ont été reconnus conformes aux principes de bonnes pratiques de laboratoire ou de
 bonnes pratiques expérimentales.
 4 Le service d’homologation peut exiger que les demandeurs fournissent sous une
@@ -2711,22 +2690,21 @@ d’autorisation, le demandeur demande, par écrit, au service d’homologation 
 résultats d’essais relatifs à la substance active ou à la préparation concernée sont
 déjà disponibles.
 2 Lorsqu’il dépose sa demande préalable, le demandeur doit prouver qu’il entend
-
 demander lui-même une autorisation.
+
 Art. 50
 
 Utilisation de données provenant d’essais antérieurs sur
 des vertébrés
 
 1 Si le service d’homologation dispose déjà, grâce à des essais antérieurs effectués
-
 sur des vertébrés, de connaissances suffisantes sur une substance active ou sur une
 préparation, il indique au demandeur dans quelle mesure il peut s’abstenir de procéder à de nouveaux essais en vue de l’octroi d’une autorisation.
 2 Lorsque lesdites connaissances proviennent de données résultant d’essais effectués
-
 sur des vertébrés par l’auteur de la première demande ou, éventuellement, par les
 auteurs de demandes ultérieures et que la durée de protection de ces données n’est
 pas encore échue (art. 46), le service d’homologation procède comme suit:
+
 a.
 
 il communique aux auteurs des demandes antérieures dont il compte utiliser
@@ -2740,16 +2718,12 @@ il communique à l’auteur de la nouvelle demande l’adresse des auteurs des
 demandes antérieures.
 
 3 Les auteurs des demandes antérieures peuvent s’opposer, dans un délai de 30 jours,
-
 à l’utilisation immédiate de leurs données et demander un ajournement.
-4 S’il
-
-n’est pas présenté de demande d’ajournement, le service d’homologation
+4 S’il n’est pas présenté de demande d’ajournement, le service d’homologation
 ordonne l’utilisation des données par voie de décision.
-
 5 Si une demande d’ajournement est présentée, le service d’homologation arrête par
-
 voie de décision:
+
 a.
 
 les données des auteurs des demandes antérieures qu’il y a lieu d’utiliser;
@@ -2774,7 +2748,6 @@ Droit des auteurs de demandes antérieures à une indemnisation pour
 les données provenant d’essais sur des vertébrés
 
 1 Les auteurs de demandes antérieures peuvent requérir de l’auteur de la nouvelle
-
 demande, une indemnité équitable pour l’utilisation des données protégées qu’ils ont
 obtenues à la suite d’essais sur des vertébrés.
 2 Si les demandeurs ne parviennent pas à s’entendre sur le montant de l’indemnité
@@ -2950,9 +2923,7 @@ Emballage et présentation
 1 Les produits phytosanitaires et les adjuvants susceptibles d’être pris à tort pour des
 
 denrées alimentaires, des boissons ou des aliments pour animaux doivent être emballés de façon à réduire autant que possible la probabilité de telles méprises.
-2 Les produits phytosanitaires et les adjuvants accessibles au grand public et suscep-
-
-tibles d’être pris à tort pour des denrées alimentaires, des boissons ou des aliments
+2 Les produits phytosanitaires et les adjuvants accessibles au grand public et susceptibles d’être pris à tort pour des denrées alimentaires, des boissons ou des aliments
 pour animaux doivent contenir des composants propres à dissuader ou empêcher
 leur consommation.
 3 Les produits phytosanitaires doivent être emballés selon les prescriptions de l’art. 8
@@ -3002,9 +2973,7 @@ Art. 55
 produit phytosanitaire ou de passer sous silence des faits qui pourraient tromper les
 acheteurs quant à la nature et à la composition ou aux possibilités d’utilisation d’un
 produit phytosanitaire.
-2 Les
-
-produits phytosanitaires doivent être étiquetés selon les prescriptions de
+2 Les produits phytosanitaires doivent être étiquetés selon les prescriptions de
 l’art. 10, al. 1, 2, 4, 5 et 6, OChim86, qui s’appliquent par analogie, et des annexes 7
 et 8 de la présente ordonnance; le détenteur de l’autorisation au sens de la présente
 ordonnance est assimilable au fabricant au sens de l’OChim. Si l’OChim et les
@@ -3014,14 +2983,14 @@ priment.87
 
 bile les indications visées à l’annexe 11.88
 3bis Les prescriptions relatives à l’étiquetage définies dans l’ordonnance du 25 août
+
 1999 sur la protection des travailleurs contre les risques liés aux microorganismes89
 doivent être respectées.90
-4 Les
-
-produits phytosanitaires qui sont homologués selon l’art. 36 doivent être
+4 Les produits phytosanitaires qui sont homologués selon l’art. 36 doivent être
 étiquetés conformément aux dispositions étrangères pertinentes. L’étiquette apposée
 à l’étranger doit rester visible sur l’emballage. Les indications suivantes doivent
 également figurer sur l’emballage:91
+
 a.
 
 les utilisations du produit phytosanitaire qui sont indiquées dans la décision
@@ -3081,9 +3050,7 @@ dans l’État membre d’origine selon le règlement précité.
 5 Concernant l’étiquetage visé à l’al. 4, let. a, il est possible d’utiliser les notices
 
 d’emploi délivrées par le service d’homologation.96
-6 Les produits phytosanitaires importés peuvent déroger aux prescriptions concer-
-
-nant l’étiquetage avant leur première remise à des tiers en Suisse.
+6 Les produits phytosanitaires importés peuvent déroger aux prescriptions concernant l’étiquetage avant leur première remise à des tiers en Suisse.
 7 Le DEFR peut adapter les annexes 7, 8 et 11 en tenant compte des prescriptions
 
 internationales, notamment celles de l’UE.97
@@ -3181,24 +3148,21 @@ Langue utilisée pour l’étiquetage
 1 L’étiquetage doit être formulé dans deux langues officielles au moins, une de ces
 
 deux langues devant être celle en usage dans la région de vente.
-2 L’étiquetage
-
-des produits phytosanitaires qui ont été homologués en vertu de
+2 L’étiquetage des produits phytosanitaires qui ont été homologués en vertu de
 l’art. 36 doit être libellé dans au moins une langue officielle en usage dans le rayon
 de vente.
+
 Art. 58
 
 Déclaration des produits phytosanitaires constituant ou contenant des
 organismes génétiquement modifiés
 
 1 Les produits phytosanitaires qui sont des organismes génétiquement modifiés ou
-
 qui contiennent de tels organismes doivent porter sur l’étiquette la mention «produit
 à partir de X génétiquement modifié».
-2 En accord avec les services d’évaluation participant à la procédure d’homolo-
-
-gation, le service d’homologation peut accorder exceptionnellement une dérogation
+2 En accord avec les services d’évaluation participant à la procédure d’homologation, le service d’homologation peut accorder exceptionnellement une dérogation
 à l’obligation de déclarer lorsque le produit phytosanitaire contient, indépendamment de la volonté du fabricant ou de l’importateur, des traces d’organismes génétiquement modifiés autorisés, à raison de moins de 0,1 % masse.
+
 Art. 59
 
 Fiche de données de sécurité
@@ -3233,8 +3197,9 @@ Art. 60
 
 Publicité
 
-1 Les produits phytosanitaires non homologués ne font pas l’objet de publicité.
+1 Les
 
+produits phytosanitaires non homologués ne font pas l’objet de publicité.
 Toute publicité pour un produit phytosanitaire doit être accompagnée des phrases
 «Utilisez les produits phytosanitaires avec précaution. Avant toute utilisation, lisez
 l’étiquette et les informations concernant le produit». Ces phrases sont aisément
@@ -3242,7 +3207,6 @@ lisibles et doivent se distinguer clairement de l’ensemble de la publicité. L
 «produits phytosanitaires» peuvent être remplacés par une description plus précise
 du type de produit, tel que fongicide, insecticide ou herbicide.
 2 La publicité ne peut pas comporter d’informations potentiellement trompeuses,
-
 sous forme de textes ou d’illustrations, sur les risques éventuels pour la santé humaine ou animale ou l’environnement, telles que les termes «à faible risque», «non
 toxique» ou «sans danger».
 3 Toutes les allégations publicitaires doivent se justifier sur le plan technique.
@@ -3251,7 +3215,6 @@ toxique» ou «sans danger».
 lement dangereuses telles que le mélange ou l’application sans vêtements de protection suffisants, l’utilisation à proximité des denrées alimentaires, ou l’utilisation par
 des enfants ou à proximité de ceux-ci.
 5 Le matériel publicitaire ou promotionnel attire l’attention sur les phrases et les
-
 symboles de mise en garde appropriés figurant sur l’étiquetage.
 
 Chapitre 7
@@ -3266,7 +3229,6 @@ Devoir de diligence
 qu’ils ne présentent pas d’effets secondaires inacceptables pour l’être humain, pour
 les animaux et pour l’environnement.
 2 Les produits phytosanitaires doivent faire l’objet d’une utilisation appropriée. Ils
-
 ne peuvent être utilisés que pour les usages pour lesquels ils ont été homologués.
 Cette utilisation inclut l’application des principes de bonnes pratiques phytosanitaires et le respect des exigences fixées à l’art. 18 et mentionnées sur l’étiquette.
 Quiconque utilise un produit phytosanitaire contenant exclusivement des substances
@@ -3286,8 +3248,8 @@ O sur les produits phytosanitaires
 de base approuvées doit, au surplus, respecter les conditions et restrictions visées à
 l’annexe 1, partie D.106
 3 Pour l’application, seuls peuvent être utilisés des équipements qui permettent un
-
 usage ciblé et conforme à la bonne pratique des produits phytosanitaires.
+
 Art. 62
 
 Tenue des registres
@@ -3301,13 +3263,12 @@ culture où le produit phytosanitaire a été utilisé, pendant trois ans au moi
 demande, ils communiquent les informations contenues dans ces registres à
 l’autorité compétente.
 2 Les titulaires d’autorisations et les personnes qui importent les produits figurant
-
 dans la liste visée à l’art. 36 en vue de leur revente communiquent annuellement au
 service d’homologation toutes les données nécessaires concernant le volume des
 ventes de produits phytosanitaires.
 3 Les données visées à l’al. 2 doivent être comparables à celles requises dans le
-
 cadre de systèmes internationaux d’informations notamment à ceux de l’UE (Eurostat).
+
 Art. 63107
 
 Conservation
@@ -3322,7 +3283,6 @@ Remise
 
 duits phytosanitaires.
 2 En outre, l’art. 59 OChim s’applique par analogie aux entreprises qui mettent en
-
 circulation des produits phytosanitaires.
 3 Les produits phytosanitaires dont l’étiquetage mentionne un des éléments listés à
 
@@ -3383,16 +3343,13 @@ mobilité et de leur mauvaise dégradabilité.114
 2 Le service d’homologation fixe une charge y relative lorsque l’examen du dossier
 
 montre qu’il faut s’attendre, dans les eaux souterraines, que la concentration maximale fixée pour l’eau potable à l’annexe, ch. 4, de l’OSEC115 puisse être atteinte.
-3 L’OFAG publie et tient à jour une liste des produits phytosanitaires qu’il est inter-
-
-dit d’utiliser dans les zones S2 et Sh de protection des eaux souterraines.116
-4 L’utilisation de produits phytosanitaires dont l’étiquetage mentionne un des élé-
-
-ments listés à l’annexe 5, ch. 1.1 ou ch. 1.2, let. a ou b, ou ch. 2.1 ou ch. 2.2, let. a ou
+3 L’OFAG publie et tient à jour une liste des produits phytosanitaires qu’il est interdit d’utiliser dans les zones S2 et Sh de protection des eaux souterraines.116
+4 L’utilisation de produits phytosanitaires dont l’étiquetage mentionne un des éléments listés à l’annexe 5, ch. 1.1 ou ch. 1.2, let. a ou b, ou ch. 2.1 ou ch. 2.2, let. a ou
 b, OChim117 est interdite dans les zones urbanisées sur des surfaces telles que parcs,
 jardins, terrains de sports et de loisirs, cours de récréation et terrains de jeux ainsi
 qu’à proximité immédiate d’infrastructures de santé. L’utilisation de produits phytosanitaires sur des surfaces de production agricoles à l’intérieur de zones urbanisées
 n’est pas soumise à cette interdiction.118
+
 112
 113
 114
@@ -3425,11 +3382,12 @@ cantonales compétentes s’il n’existe pas d’autre moyens de lutte. Dans ce
 mesures adéquates sont prises afin d’assurer la protection des utilisateurs des zones
 concernées.
 6 L’annexe 2.5, de l’ordonnance du 18 mai 2005 sur la réduction des risques liés aux
+
 produits chimiques (ORRChim)119 est applicable aux autres interdictions et restrictions relatives à l’utilisation de produits phytosanitaires.
 7 L’annexe 2.5 ORRChim s’applique par analogie aux produits phytosanitaires qui
-
 ne consistent pas en des organismes non génétiquement modifiés ni ne contiennent
 des organismes génétiquement modifiés.
+
 Art. 69
 
 Utilisation de produits phytosanitaires en cas de retrait de
@@ -3468,8 +3426,8 @@ Service d’homologation et comité de pilotage
 
 1 L’OFAG est le service d’homologation des produits phytosanitaires.
 2 Un comité de pilotage est institué pour le service d’homologation. Il comprend les
-
 directeurs des offices fédéraux suivants:
+
 a.
 
 119
@@ -3561,11 +3519,10 @@ aux prescriptions, n’a pas d’effets secondaires inacceptables, en ce qui con
 c.121 il détermine l’étiquetage et la classification du produit phytosanitaire en
 fonction des exigences de la protection de la santé.
 4 L’OFEV détermine l’étiquetage et la classification du produit phytosanitaire en
-
 fonction de la menace qu’il présente pour l’environnement.
 5 Avant d’inscrire dans l’annexe 1 une substance active contenue dans un produit
-
 phytosanitaire soumis à autorisation ou lorsqu’une substance active est réévaluée, le
+
 121
 
 50
@@ -3664,10 +3621,10 @@ Bonne pratique expérimentale
 procédure pour attester la conformité des essais aux prescriptions sur la bonne
 pratique expérimentale.
 2 L’OFAG, ou le service désigné par ce dernier, atteste sur demande la conformité
-
 des essais. Les émoluments à la charge du demandeur sont fixés dans l’ordonnance
 du 10 mars 2006 sur les émoluments du Secrétariat d’État à l’économie dans le
 domaine de l’accréditation125.
+
 Art. 76
 
 Experts
@@ -3690,7 +3647,6 @@ domicile, leur siège social ou une succursale en Suisse, ou qui sont ressortiss
 d’un État avec lequel la Suisse a conclu un accord prévoyant que les deux pays
 renoncent à ces exigences.
 3 Il est de durée illimitée, personnel et incessible. Dans des cas graves, notamment
-
 en cas d’utilisation abusive, il peut être retiré.
 4 La personne assujettie à l’obligation de déclarer doit indiquer le numéro du PGI de
 
@@ -3729,7 +3685,6 @@ Cantons
 
 Art. 80
 1 Les cantons sont chargés de surveiller le marché des produits phytosanitaires et de
-
 veiller à ce que ces derniers soient utilisés conformément aux prescriptions.
 L’OFAG n’exécute ces tâches qu’à titre subsidiaire.
 2 Les cantons contrôlent notamment le respect:
@@ -3753,7 +3708,6 @@ Saisie et confiscation
 
 Art. 81
 1 S’il y a des motifs raisonnables de penser qu’un produit phytosanitaire mis en
-
 circulation ou destiné à l’être n’est pas conforme aux dispositions de la LAgr, de la
 LChim, de la LPE, de la LGG, de la présente ordonnance ni aux dispositions
 
@@ -3782,10 +3736,8 @@ sur demande.
 
 priétaire de l’objet une copie de cette liste.
 4 L’autorité qui ordonne une mesure relevant de l’al. 1 doit prendre les dispositions
-
 nécessaires pour assurer l’entretien des objets. Elle peut donner à cet effet des instructions aux personnes ayant des droits sur ces objets.
 5 L’autorité peut confisquer les objets saisis et les produits phytosanitaires concernés
-
 ou autoriser leur exportation.
 
 Section 4
@@ -3866,8 +3818,8 @@ Dispositions transitoires relatives à l’entrée en vigueur du
 1er juillet 2011134
 
 1 Les conditions d’inscription des substances actives dans l’annexe 1 selon l’ancien
-
 droit sont applicables après l’entrée en vigueur de la présente ordonnance:
+
 a.
 
 aux demandes d’approbation concernant des substances actives pour lesquelles une décision a été adoptée conformément à l’art. 6, par. 3, de la directive 91/414 CEE135 avant le 14 juin 2011;
@@ -3883,7 +3835,6 @@ aux demandes d’approbation, de réexamen ou de réévaluation des substances j
 n° 33/2008137 avant le 14 juin 2011.
 
 2 Les autorisations délivrées avant l’entrée en vigueur de la présente ordonnance
-
 restent valables. Elles prennent fin au plus tard le 31 juillet 2015, à moins qu’une
 
 132
@@ -3922,7 +3873,6 @@ Production agricole
 autre date n’ait été fixée conformément aux dispositions en vigueur avant l’entrée en
 vigueur de la présente ordonnance.
 3 Les produits phytosanitaires qui ont été étiquetés et emballés selon le droit en
-
 vigueur avant le 1er août 2005 peuvent être utilisés jusqu’au 31 juillet 2011.
 4 Le DEFR peut prolonger les délais visés à l’al. 1 lorsqu’une prolongation de ces
 
@@ -3931,9 +3881,7 @@ délais a été décidée dans l’UE.
 
 de la présente ordonnance doivent être annoncés auprès du service d’homologation
 dans les douze mois qui suivent l’entrée en vigueur de la présente ordonnance.
-6 En dérogation à l’art. 17, al. 1, let a, un produit phytosanitaire contenant un syner-
-
-giste ou un phytoprotecteur déjà en circulation avant l’entrée en vigueur de la présente ordonnance peut être autorisé en attendant le résultat de la procédure de réexamen visée à l’art. 12.
+6 En dérogation à l’art. 17, al. 1, let a, un produit phytosanitaire contenant un synergiste ou un phytoprotecteur déjà en circulation avant l’entrée en vigueur de la présente ordonnance peut être autorisé en attendant le résultat de la procédure de réexamen visée à l’art. 12.
 7 Les dispositions de l’art. 48, al. 1 et 2 ne s’appliquent pas aux substances et aux
 
 produits phytosanitaires pour lesquels une demande a été déposée avant l’entrée en
@@ -3990,7 +3938,6 @@ Dispositions transitoires relatives à la modification du
 28 octobre 2015
 
 1 Le dossier de demande pour l’inscription d’une substance active dans l’annexe 1
-
 peut être déposé conformément aux exigences de l’ancien droit d’ici au 31 décembre
 2016.
 2 Le dossier de demande pour l’autorisation de mise en circulation d’un produit
@@ -4059,8 +4006,7 @@ Abamectine
 avermectin B1
 Acequinocyl
 3-dodecyl-1,4-dihydro-1,4-dioxo-2-naphthyl acÉtate
-Acétamipride
-(E)-N1-[(6-chloro-3-pyridyl)methyl]-N2-cyano-N1methylacetamidine
+
 144
 
 58
@@ -4078,7 +4024,6 @@ nº CAS
 148-24-3
 71751-41-2
 57960-19-7
-135410-20-7
 
 nº CIPAC
 
@@ -4095,7 +4040,6 @@ Type d’action exercée/ Conditions spécifiques
 677
 495
 760
-649
 
 phytorégulateur
 phytorégulateur
@@ -4108,12 +4052,12 @@ phytorégulateur
 fongicide
 insecticide; acaricide
 acaricide
-insecticide
 
 Mise à jour selon le ch. I al. 1 de l’O du DEFR du 17 juin 2011 (RO 2011 2927), le ch. II de l’O du 23 mai 2012 (RO 2012 3451), le ch. I des O du DEFR du
 11 déc. 2012 (RO 2013 249), du 12 nov. 2014 (RO 2014 4215), le ch. II de l’O du 28 oct. 2015 (RO 2015 4551), le ch. II de l’O du DEFR du 28 oct. 2015
 (RO 2015 4555), le ch. I al. 1 de l’O du DEFR du 16 sept. 2016 (RO 2016 3345), le ch. I des O du DEFR du 9 juin 2017 (RO 2017 3501), du 28 mai 2018
-(RO 2018 2377), du 31 oct. 2018 (RO 2018 4421), du 25 juin 2019 (RO 2019 2091) et du 12 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4263).
+(RO 2018 2377), du 31 oct. 2018 (RO 2018 4421), du 25 juin 2019 (RO 2019 2091), du 12 nov. 2019 (RO 2019 4263) et du 2 juin 2020, en vigueur depuis le
+1er juil. 2020 (RO 2020 2165).
 
 916.161
 
@@ -4125,22 +4069,20 @@ Dénomination UICPA
 
 nº CAS
 
-Acibenzolar-S-methyl
+Acétamipride
 
+(E)-N1-[(6-chloro-3-pyridyl)methyl]-N2-cyano-N1methylacetamidine
 S-methyl benzo[1,2,3]thiadiazol-7-carbothioate
+
+135410-20-7
+
+649
+
+insecticide
 
 135158-54-2
 
 597
-
-Acide acétique
-Acide benzoïque
-Acide gibbérellique
-
-acetic acid
-benzoate
-(3S,3aS,4S,4aS,7S,9aR,9bR,12S)-7,12-dihydroxy-3methyl-6-methylene-2-oxoperhydro-4a,7-methano9b,3-propeno[1,2-b]furan-4-carboxylic acid
-sulfuric acid
 
 64-19-7
 65-85-0
@@ -4164,9 +4106,18 @@ fongicide, bactéricide
 insecticide, accaricide,
 herbicide, phytorégulateur
 
+Acibenzolar-S-methyl
+Acide acétique
+Acide benzoïque
+Acide gibbérellique
 Acide sulfurique sur terre
 argileuse
 Acides gras de C7 à C20
+
+acetic acid
+benzoate
+(3S,3aS,4S,4aS,7S,9aR,9bR,12S)-7,12-dihydroxy-3methyl-6-methylene-2-oxoperhydro-4a,7-methano9b,3-propeno[1,2-b]furan-4-carboxylic acid
+sulfuric acid
 
 (Acide pélargonique)
 acide nonanoïque
@@ -4182,9 +4133,6 @@ acide cis-octadéc-9-énoïque
 potassium de ces acides)
 Acides octanoïques (sous forme octanoic acid
 de sels de Na et de Fe)
-Aclonifène
-2-chloro-6-nitro-3-phenoxyaniline
-
 59
 
 10043-01-3
@@ -4211,12 +4159,7 @@ Type d’action exercée/ Conditions spécifiques
 
 –
 
-74070-46-5
-
-498
-
 produit cicatrisant
-herbicide
 
 916.161
 
@@ -4228,8 +4171,10 @@ Dénomination UICPA
 
 nº CAS
 
+Aclonifène
 alpha-Cypermethrin
 
+2-chloro-6-nitro-3-phenoxyaniline
 A racemate comprising (S)--cyano-3-phenoxybenzyl
 (1R,3R)-3-(2,2-dichlorovinyl)-2,2dimethylcyclopropanecarboxylate and (R)--cyano-3phenoxybenzyl (1S,3S)-3-(2,2-dichlorovinyl)-2,2dimethylcyclopropanecarboxylate
 2,6,6-Trimethylbicyclo[3.1.1]hept-2-en
@@ -4241,12 +4186,14 @@ methyl 4-aminophenylsulfonylcarbamate
 dimethyl (2aR,3S,4S,4aR,5S,7aS,8S,10R,10aS,10bR)10-(acetyloxy)octahydro-3,5-dihydroxy-4-methyl-8[[(2E)-2-methyl-1-oxo-2-butenyl]oxy]-4[(1aR,2S,3aS,6aS,7S,7aS)-3a,6a,7,7a-tetrahydro6ahydroxy-7a-methyl-2,7-methanofuro[2,3b]oxireno[e]oxepin-1a(2H)-yl]-1H,7H-naphtho[1,8bc:4,4a-c′]difuran-5,10a(8H)-dicarboxylate
 methyl (E)-2-{2[6-(2-cyanophenoxy)pyrimidin-4yloxy]phenyl}-3-methoxyacrylate
 (RS)-N-benzyl-2-(α,α,α,4-tetrafluoro-mtolyloxy)butyramide
-methyl N-phenylacetyl-N-2,6-xylyl-DL-alaninate
 
+74070-46-5
 67375-30-8
 
+498
 454
 
+herbicide
 insecticide
 
 2437-95-8
@@ -4291,12 +4238,6 @@ fongicide
 
 herbicide
 
-71626-11-4
-
-416
-
-fongicide
-
 alpha-Pinen
 Ametoctradin
 Amidosulfuron
@@ -4307,7 +4248,7 @@ Azadirachtin A
 
 Azoxystrobin
 Beflubutamid
-Benalaxyl
+
 60
 
 nº CIPAC
@@ -4322,9 +4263,12 @@ Nom commun, numéro d’identification
 
 Dénomination UICPA
 
+Benalaxyl
 Bénalaxyl-M
 Benoxacor
 
+methyl N-phenylacetyl-N-2,6-xylyl-DL-alaninate
+71626-11-4
 methyl N-(phenylacetyl)-N-(2,6-xylyl)-D-alaninate
 98243-83-5
 (±)-4-dichloroacetyl-3,4-dihydro-3-methyl-2H-1,498730-04-2
@@ -4345,14 +4289,14 @@ isopropyl 3-(4-methoxybiphenyl-3-yl)carbazate
 149877-41-8
 methyl 5-(2,4-dichlorophenoxy)-2-nitrobenzoate
 42576-02-3
-2-methylbiphenyl-3-ylmethyl (Z)-(1RS;3RS)-382657-04-3
-(2-chloro-3,3,3-trifluoroprop-1-enyl)-2,2dimethylcyclopropanecarboxylate
 N-(3',4'-dichloro-5-fluoro[1,1'-biphenyl]-2-yl)-3581809-46-3
 (difluoromethyl)-1-methyl-1H-pyrazole-4-carboxamide
 2-Chloro-N-(4’-chlorobiphenyl-2-yl)nicotinamide
 188425-85-6
 3-[3-(4-bromobiphenyl-4-yl)-3-hydroxy-1-phenylpropyl]- 28772-56-7
 4-hydroxycoumarin
+3,5-dibromo-4-hydroxybenzonitrile
+1689-84-5
 
 Bentazone
 Benthiavalicarb
@@ -4361,11 +4305,10 @@ beta-Cyfluthrin
 Bicarbonate de potassium
 Bifénazate
 Bifenox
-Bifenthrine
 Bixafen
 Boscalid
 Bromadiolone
-
+Bromoxynil
 61
 
 nº CAS
@@ -4374,9 +4317,11 @@ nº CIPAC
 
 Type d’action exercée/ Conditions spécifiques
 
+416
 766
 –
 
+fongicide
 fongicide
 herbicide «safener»
 
@@ -4397,15 +4342,11 @@ désinfectant des semences
 –
 736
 413
-415
+819
 
 fongicide
 acaricide
 herbicide
-insecticide, acaricide
-
-819
-
 fongicide
 
 673
@@ -4414,19 +4355,27 @@ fongicide
 fongicide
 rodenticide
 
+87
+
+herbicide
+
 916.161
 
 Production agricole
 
 Nom commun, numéro d’identification
 
+Bromuconazole
+Bupirimate
+Buprofezin
+Captan
+Carbonate de calcium (craie)
+Carfentrazone-ethyl
+
 Dénomination UICPA
 
 nº CAS
 
-Bromoxynil
-
-3,5-dibromo-4-hydroxybenzonitrile
 Variante: bromoxynil butyrate
 Variante: bromoxynil octanoate
 Variante: bromoxynil-potassium
@@ -4434,16 +4383,13 @@ Variante: bromoxynil-potassium
 5-butyl-2-ethylamino-6-methylpyrimidin-4-yl dimethylsulfamate
 (Z)-2-tert-butylimino-3-isopropyl-5-phenyl-1,3,5thiadiazinan-4-one
 N-(trichloromethylthio)cyclohex-4-ene-1,2dicarboximide
-(R)-1-(ethylcarbamoyl)ethyl carbanilate
 calcium carbonate
 
-1689-84-5
 3861-41-4
 1689-99-2
 2961-68-4
 116255-48-2
 
-87
 87.403
 87.407
 87.019
@@ -4469,44 +4415,21 @@ insecticide
 
 fongicide
 
-16118-49-3
 471-34-1
 
-95
 –
 
-5,6-dihydro-2-methyl-1,4-oxathi-ine-3-carboxanilide
 ethyl 2-chloro-3-(2-chloro-4-fluoro-5-[4(difluoromethyl)-4,5,dihydro-3-methyl-5-oxo-1H
 1,2,4,triazol-1-yl]phenyl)propanoate
-2-Ethyl-1,6-dioxaspiro[4,4]nonan
-3-Bromo-N-[4-chloro-2-methyl-6(methylcarbamoyl)phenyl]-1-(3-chloropyridin-2-yl)-1
-H-pyrazole-5-carboxyamide
 
-5234-68-4
 128639-02-1
 
-273
-587.202
-
-herbicide
 insecticide, répulsive
 du gibier
-fongicide
 herbicide
 
-500008-45-7
+Cerevisane
 
-–
-794
-
-Bromuconazole
-Bupirimate
-Buprofezin
-Captan
-Carbetamide
-Carbonate de calcium (craie)
-Carboxin
-Carfentrazone-ethyl
 Chalcogran
 Chlorantraniliprole
 Chlorméquat
@@ -4516,10 +4439,22 @@ nº CIPAC
 
 Type d’action exercée/ Conditions spécifiques
 
+587.202
+980
+
+2-Ethyl-1,6-dioxaspiro[4,4]nonan
+3-Bromo-N-[4-chloro-2-methyl-6(methylcarbamoyl)phenyl]-1-(3-chloropyridin-2-yl)-1
+H-pyrazole-5-carboxyamide
+
+500008-45-7
+
+–
+794
 
 
-herbicide
-
+stimulateur des défenses naturelles,
+substance à faible
+risque
 phéromone
 insecticide
 phytorégulateur
@@ -4532,35 +4467,21 @@ Nom commun, numéro d’identification
 
 Dénomination UICPA
 
-nº CAS
-
 (Chlorméquat)
 (Chlorure de chlorméquat)
 Chlorothalonil (TCPN)
 Chlorotoluron
-Chlorpropham (CIPC)
-
-2-chloroéthyltriméthyl-ammonium
-chlorure de 2-chloroéthyltriméthyl-ammonium
-tetrachloroisophthalonitrile
-3-(3-chloro-p-tolyl)-1,1-dimethylurea
-Isopropyl 3-chlorocarbanilate
-
-7003-89-6
-999-81-5
-1897-45-6
-15545-48-9
-101-21-3
-
-143
-143.302
-288
-217
-43
-
 Chlorpyrifos
 Chlorpyrifos-methyl
 
+2-chloroéthyltriméthyl-ammonium
+7003-89-6
+chlorure de 2-chloroéthyltriméthyl-ammonium
+999-81-5
+tetrachloroisophthalonitrile
+1897-45-6
+3-(3-chloro-p-tolyl)-1,1-dimethylurea
+15545-48-9
 O,O-diethyl O-3,5,6-trichloro-2-pyridyl phosphorothioate 2921-88-2
 O,O-dimethyl O-3,5,6-trichloro-2-pyridyl phospho5598-13-0
 rothioate
@@ -4576,15 +4497,41 @@ yloxy)phenoxy]propionate
 1702-17-6
 1-methylhexyl (5-chloroquinolin-8-yloxy)acÉtate
 99607-70-2
-(E)-1-(2-chloro-1,3-thiazol-5-ylmethyl)-3-methyl-2210880-92-5
-nitroguanidine
+Copolymère linéaire d’acides α-1,4-Dgalactopyranosyluroniques et d’acides galactopyranosyluroniques méthylestérifiés (9 à 20 résidus) avec copolymère linéaire de 2-amino-2-déoxy-D-glucopyranose à
+liaison β-1,4 et de 2-acétamido-2-déoxy-D- glucopyranose (5 à 10 résidus)
+copper
+12002-03-8
+Variante (sous forme de carbonate, alcalin):
+12069-69-1
+[μ-[carbonato(2−)-κO:κO′]]dihydroxydicopper
 
+Clethodim
+Clodinafop-propargyl
+Clofentezine
+Clomazone
+Clopyralid
+Cloquintocet-mexyl
+COS-OGA
+
+Cuivre
+
+63
+
+nº CAS
+
+nº CIPAC
+
+Type d’action exercée/ Conditions spécifiques
+
+143
+143.302
+288
+217
 221
 486
 
 fongicide
 herbicide
-herbicide, phytorégulateur
 insecticide
 insecticide, acaricide
 
@@ -4596,31 +4543,24 @@ herbicide
 
 herbicide
 
-Clethodim
-Clodinafop-propargyl
-Clofentezine
-Clomazone
-Clopyralid
-Cloquintocet-mexyl
-Clothianidin
-
-63
-
-nº CIPAC
-
-Type d’action exercée/ Conditions spécifiques
-
 418
 509
 455
 –
-738
+979
 
 acaricide
 herbicide
 herbicide
 herbicide «safener»
-insecticide
+fongicide, substance à
+faible risque
+
+44
+–
+
+fongicide
+fongicide
 
 916.161
 
@@ -4628,22 +4568,23 @@ Production agricole
 
 Nom commun, numéro d’identification
 
+Cyazofamid
+Cycloxydim
+Cyflufenamid
+Cymoxanil
+Cyperméthrine
+
+64
+
 Dénomination UICPA
 
-COS-OGA
+nº CAS
 
-Copolymère linéaire d’acides α-1,4-Dgalactopyranosyluroniques et d’acides galactopyranosyluroniques méthylestérifiés (9 à 20 résidus) avec copolymère linéaire de 2-amino-2-déoxy-D-glucopyranose à
-liaison β-1,4 et de 2-acétamido-2-déoxy-D- glucopyranose (5 à 10 résidus)
-copper
-12002-03-8
-Variante (sous forme de carbonate, alcalin):
-12069-69-1
-[μ-[carbonato(2−)-κO:κO′]]dihydroxydicopper
 Variante (sous forme d’hydroxide): copper(II) hy20427-59-2
 droxide
 Variante (sous forme d’hydroxide chlorocalcique)
-8011-63-0
-Variante (sous forme de poudres par bouillie bordelaise): A mixture of calcium hydroxide and
+Variante (sous forme de poudres par bouillie borde8011-63-0
+laise): A mixture of calcium hydroxide and
 copper(II) sulfate
 Variante (sous forme de naphthenate): copper naphthe- 1338-02-9
 nate
@@ -4655,27 +4596,20 @@ Variante (sous forme de sulphate): copper(II) tetraoxo- 7758-98-7
 sulfate
 Variante (hexahydroxysulphate de tétracuivre): cupric 1333-22-8
 sulfate-tricupric hydroxide
-
-Cuivre
-
-64
-
-nº CAS
+4-chloro-2-cyano-N,N-dimethyl-5-p-tolylimidazole-1120116-88-3
+sulfonamide
+(±)-2-[1-(ethoxyimino)butyl]-3-hydroxy-5-thian-3101205-02-1
+ylcyclohex-2-enone
+(Z)-N-[α-(cyclopropylmethoxyimino)-2,3-difluoro-6180409-60-3
+(trifluoromethyl)benzyl]-2-phenylacetamide
+1-(2-cyano-2-methoxyiminoacetyl)-3-ethylurea
+57966-95-7
+(RS)--cyano-3-phenoxybenzyl (1RS,3RS;1RS,3SR)-3- 52315-07-8
+(2,2-dichlorovinyl)-2,2-dimethylcyclopropanecarboxylate
 
 nº CIPAC
 
 Type d’action exercée/ Conditions spécifiques
-
-979
-
-fongicide, substance à
-faible risque
-
-44
-–
-
-fongicide
-fongicide
 
 44.305
 
@@ -4704,16 +4638,6 @@ fongicide, bactéricide
 
 fongicide
 
-916.161
-
-O sur les produits phytosanitaires
-
-Nom commun, numéro d’identification
-
-Dénomination UICPA
-
-Cyazofamid
-
 653
 
 fongicide
@@ -4732,113 +4656,52 @@ fongicide
 fongicide
 insecticide
 
-–
-
-insecticide
-
-600
-
-fongicide
-
-Cyprodinil
-Cyromazine
-
-4-chloro-2-cyano-N,N-dimethyl-5-p-tolylimidazole-1120116-88-3
-sulfonamide
-(±)-2-[1-(ethoxyimino)butyl]-3-hydroxy-5-thian-3101205-02-1
-ylcyclohex-2-enone
-(Z)-N-[α-(cyclopropylmethoxyimino)-2,3-difluoro-6180409-60-3
-(trifluoromethyl)benzyl]-2-phenylacetamide
-1-(2-cyano-2-methoxyiminoacetyl)-3-ethylurea
-57966-95-7
-(RS)--cyano-3-phenoxybenzyl (1RS,3RS;1RS,3SR)-3- 52315-07-8
-(2,2-dichlorovinyl)-2,2-dimethylcyclopropanecarboxylate
-52315-07-8
-(RS)--yano-3-phenoxybenzyl (1RS)cis,trans(>80 %:<20 %)-3-(2,2-dichlorovinyl)-2,2dimethylcyclopropanecarboxylate
-(2RS,3RS;2RS,3SR)-2-(4-chlorophenyl)-3-cyclopropyl- 94361-06-5
-1-(1H-1,2,4-triazol-1-yl)butan-2-ol
-4-cyclopropyl-6-methyl-N-phenylpyrimidin-2-amine
-121552-61-2
-N-cyclopropyl-1,3,5-triazine-2,4,6-triamine
-66215-27-8
-
-511
-420
-
-Daminozide
-Dazomet (DMTT)
-
-N-dimethylaminosuccinamic acid
-3,5-dimethyl-1,3,5-thiadiazinane-2-thione
-
-1596-84-5
-533-74-4
-
-330
-146
-
-d-Carvon
-Deltaméthrine
-
-d-2-Methyl-5-isopropenyl-2-cyclohexene-1-on
-(S)--cyano-3-phenoxybenzyl (1R,3R)-3-(2,2dibromovinyl)-2,2-dimethylcyclopropanecarboxylate
-ethyl 3-phenylcarbamoyloxyphenylcarbamate
-
-2244-16-8
-52918-63-5
-
-602
-333
-
-fongicide
-insecticide, phytorégulateur
-phytorégulateur
-nématicide, fongicide,
-herbicide, insecticide
-phytorégulateur
-insecticide
-
-13684-56-5
-
-477
-
-herbicide
-
-Cycloxydim
-Cyflufenamid
-Cymoxanil
-Cyperméthrine
-Cyperméthrine high-cis
-Cyproconazole
-
-Desmedipham
-65
-
-nº CAS
-
-nº CIPAC
-
-Type d’action exercée/ Conditions spécifiques
-
 916.161
 
-Production agricole
+O sur les produits phytosanitaires
 
 Nom commun, numéro d’identification
 
 Dénomination UICPA
 
-Dicamba
-Dichlorprop-P
-Diethofencarb
-Difenoconazole
+nº CAS
 
+Cyperméthrine high-cis
+
+(RS)--yano-3-phenoxybenzyl (1RS)cis,trans(>80 %:<20 %)-3-(2,2-dichlorovinyl)-2,2dimethylcyclopropanecarboxylate
+(2RS,3RS;2RS,3SR)-2-(4-chlorophenyl)-3-cyclopropyl1-(1H-1,2,4-triazol-1-yl)butan-2-ol
+4-cyclopropyl-6-methyl-N-phenylpyrimidin-2-amine
+N-dimethylaminosuccinamic acid
+3,5-dimethyl-1,3,5-thiadiazinane-2-thione
+
+52315-07-8
+
+–
+
+insecticide
+
+94361-06-5
+
+600
+
+fongicide
+
+121552-61-2
+1596-84-5
+533-74-4
+
+511
+330
+146
+
+d-2-Methyl-5-isopropenyl-2-cyclohexene-1-on
+2244-16-8
+(S)--cyano-3-phenoxybenzyl (1R,3R)-3-(2,252918-63-5
+dibromovinyl)-2,2-dimethylcyclopropanecarboxylate
 3,6-dichloro-o-anisic acid
 1918-00-9
 (R)-2-(2,4-dichlorophenoxy)propionic acid
 15165-67-0
-isopropyl 3,4-diethoxycarbanilate
-87130-20-9
 cis,trans-3-chloro-4-[4-methyl-2-(1H-1,2,4-triazol-1119446-68-3
 ylmethyl)-1,3-dioxolan-2-yl]phenyl 4-chlorophenyl ether
 1-(4-chlorophenyl)-3-(2,6-difluorobenzoyl)urea
@@ -4848,22 +4711,25 @@ ylmethyl)-1,3-dioxolan-2-yl]phenyl 4-chlorophenyl ether
 50563-36-5
 S-2-chloro-N-(2,4-dimethyl-3-thienyl)-N- (2-methoxy-1- 163515-14-8
 methylethyl)-acetamide
-O,O-dimethyl S-methylcarbamoylmethyl phosphor60-51-5
-odithioate
 (E,Z 4-[3-(4-chlorophenyl)-3-(3,4110488-70-5
 dimethoxyphenyl)acryloyl]morpholine
-1,1-ethylene-2.2´bipyridyldiylium
-2764-72-9
-7784-24-9
+
+602
+333
+
+fongicide
+phytorégulateur
+nématicide, fongicide,
+herbicide, insecticide
+phytorégulateur
+insecticide
 
 85
 476
-513
 687
 
 herbicide
 herbicide
-fongicide
 fongicide
 
 339
@@ -4876,20 +4742,66 @@ herbicide
 herbicide
 herbicide
 
-59
-
-insecticide, acaricide
-
 483
 
 fongicide
 
-55
-–
+Cyproconazole
+Cyprodinil
+Daminozide
+Dazomet (DMTT)
+d-Carvon
+Deltaméthrine
+Dicamba
+Dichlorprop-P
+Difenoconazole
+Diflubenzuron
+Diflufenican
+Dimethachlore
+Diméthenamide-P
+Dimethomorph
 
-herbicide
-bactéricide
+65
 
+nº CIPAC
+
+Type d’action exercée/ Conditions spécifiques
+
+916.161
+
+Production agricole
+
+Nom commun, numéro d’identification
+
+Disulfate d’aluminium et de
+potassium
+Dithianon
+Diuron
+Dodemorph
+Dodine
+E2Z13-18 Ac
+E3Z13-18 Ac
+E7Z9-12 Ac
+E8-12 Ac
+E8E10-12 OH (Codlemone)
+Emamectin benzoate
+Époxiconazole
+Ester méthylique de l’acide
+décadiènecarbixylique
+Éthephon
+Éthofumesate
+Éthylène
+Étofenprox
+
+66
+
+Dénomination UICPA
+
+nº CAS
+
+nº CIPAC
+
+7784-24-9
 5,10-dihydro-5,10-dioxonaphtho[2,3-b]-1,4-dithi-in-2,3- 3347-22-6
 dicarbonitrile
 3-(3,4-dichlorophenyl)-1,1-dimethylurea
@@ -4902,6 +4814,34 @@ E,Z-2,13 Octadecadien-1-yl acÉtate
 086252-74-6
 E,Z-3,13 Octadecadien-1-yl acÉtate
 053120-26-6
+(7E, 9Z)-dodeca-7,9-dien-1-yl acÉtate
+55774-32-8
+(E)-dodec-8-en-1-yl acÉtate
+38363-29-0
+(E,E)-dodeca-8,10-dien-1-ol
+33956-49-9
+4"-deoxy-4"-(methylamino)-(4"R)-avermectin B1 ben- 155569-91-8
+zoate
+(2RS,3SR)-1-[3-(2-chlorophenyl)-2,3-epoxy-2133855-98-8
+(4-fluorophenyl)propyl]-1H-1,2,4-triazole
+methyl ester of decadiene-carboxylic acid
+2-Chloroethylphosphonic acid
+(±)-2-ethoxy-2,3-dihydro-3,3-dimethylbenzofuran-5-yl
+methanesufonate
+éthylène
+2-(4-ethoxyphenyl)-2-methylpropyl 3-phenoxybenzyl
+ether
+
+16672-87-0
+26225-79-6
+74-85-1
+80844-07-1
+
+Type d’action exercée/ Conditions spécifiques
+
+–
+
+bactéricide
 
 153
 
@@ -4912,74 +4852,20 @@ fongicide
 101
 –
 –
+–
+–
+–
+791
 
 herbicide
 fongicide
 fongicide
 phéromone
 phéromone
-
-Diflubenzuron
-Diflufenican
-Dimethachlore
-Diméthenamide-P
-Dimethoate
-Dimethomorph
-Diquat
-Disulfate d’aluminium et de
-potassium
-Dithianon
-Diuron
-Dodemorph
-Dodine
-E2Z13-18 Ac
-E3Z13-18 Ac
-66
-
-nº CAS
-
-nº CIPAC
-
-Type d’action exercée/ Conditions spécifiques
-
-916.161
-
-O sur les produits phytosanitaires
-
-Nom commun, numéro d’identification
-
-Dénomination UICPA
-
-nº CAS
-
-E7Z9-12 Ac
-E8-12 Ac
-E8E10-12 OH (Codlemone)
-Emamectin benzoate
-
-(7E, 9Z)-dodeca-7,9-dien-1-yl acÉtate
-(E)-dodec-8-en-1-yl acÉtate
-(E,E)-dodeca-8,10-dien-1-ol
-4"-deoxy-4"-(methylamino)-(4"R)-avermectin B1 benzoate
-(2RS,3SR)-1-[3-(2-chlorophenyl)-2,3-epoxy-2(4-fluorophenyl)propyl]-1H-1,2,4-triazole
-methyl ester of decadiene-carboxylic acid
-
-55774-32-8
-38363-29-0
-33956-49-9
-155569-91-8
-
-–
-–
-–
-791
-
 phéromone
 phéromone
 phéromone
 insecticide
-
-133855-98-8
 
 609
 
@@ -4988,42 +4874,6 @@ fongicide
 –
 
 phéromone
-
-Époxiconazole
-Ester méthylique de l’acide
-décadiènecarbixylique
-Éthephon
-Éthofumesate
-Éthylène
-Étofenprox
-Étoxazole
-Extrait de prèle
-Extrait de quassia
-Famoxadone
-Farine de cornes
-Farine de corps d’animaux
-Farine de moutarde jaune
-67
-
-2-Chloroethylphosphonic acid
-16672-87-0
-(±)-2-ethoxy-2,3-dihydro-3,3-dimethylbenzofuran-5-yl 26225-79-6
-methanesufonate
-éthylène
-74-85-1
-2-(4-ethoxyphenyl)-2-methylpropyl 3-phenoxybenzyl
-80844-07-1
-ether
-(RS)-5-tert-butyl-2-[2-(2,6-difluorophenyl)-4,5-dihydro- 153233-91-1
-1,3-oxazol-4-yl]phenetole
-
-3-anilino-5-methyl-5-(4-phenoxyphenyl)-1,3-oxazolidine-131807-57-3
-2,4-dione
-–
-
-nº CIPAC
-
-Type d’action exercée/ Conditions spécifiques
 
 373
 233
@@ -5036,38 +4886,44 @@ herbicide
 phytorégulateur
 insecticide
 
-623
-
-acaricide
-
-–
-–
-594
-
-fongicide, bactéricide
-insecticide
-fongicide
-
-–
-–
-–
-
-répulsive du gibier
-répulsive du gibier
-fongicide
-
 839
 
 916.161
 
-Production agricole
+O sur les produits phytosanitaires
 
 Nom commun, numéro d’identification
 
 Dénomination UICPA
 
+Étoxazole
+
+(RS)-5-tert-butyl-2-[2-(2,6-difluorophenyl)-4,5-dihydro- 153233-91-1
+1,3-oxazol-4-yl]phenetole
+
+Extrait de prèle
+Extrait de quassia
+Famoxadone
+Farine de cornes
+Farine de corps d’animaux
+Farine de moutarde jaune
 Fenazaquin
 Fenbuconazole
+Fenhexamide
+Fenoxaprop-P-éthyle
+Fenoxycarb
+Fenpropidin
+Fenpyrazamine
+Fenpyroximate
+Flazasulfuron
+
+67
+
+nº CAS
+
+3-anilino-5-methyl-5-(4-phenoxyphenyl)-1,3-oxazolidine-131807-57-3
+2,4-dione
+–
 
 4-tert-butylphenethyl quinazolin-4-yl ether
 120928-09-8
@@ -5086,41 +4942,32 @@ tert-butyl (E)--(1,3-dimethyl-5-phenoxypyrazol111812-58-9
 4-ylmethyleneamino-oxy)-p-toluate
 1-(4,6-dimethoxypyrimidin-2-yl)-3-(3-trifluoromethyl-2- 104040-78-0
 pyridylsulfonyl)urea
-N-cyanomethyl-4-(trifluoromethyl)nicotinamide
-158062-67-0
-2,6,8-trifluoro-5-methoxy[1,2,4]triazolo[1,5145701-23-1
-c]pyrimidine-2-sulfonanilide
-butyl-(R)-2-[4-(5-trifluormethyl-279241-46-6
-pyridyloxy)phenoxy]propionat
-3-chloro-N-(3-chloro-5-trifluoromethyl-2-pyridyl)-,,- 79622-59-6
-trifluoro-2,6-dinitro-p-toluidine
-4-(2,2-difluoro-1,3-benzodioxol-4-yl)pyrrole-3131341-86-1
-carbonitrile
-
-Fenhexamide
-Fenoxaprop-P-éthyle
-Fenoxycarb
-Fenpropidin
-Fenpyrazamine
-Fenpyroximate
-Flazasulfuron
-Flonicamide
-Florasulam
-Fluazifop-P-butyl
-Fluazinam
-Fludioxonil
-
-68
-
-nº CAS
 
 nº CIPAC
 
 Type d’action exercée/ Conditions spécifiques
 
+623
+
+acaricide
+
+–
+–
+594
+
+fongicide, bactéricide
+insecticide
+fongicide
+
+–
+–
+–
 693
 694
 
+répulsive du gibier
+répulsive du gibier
+fongicide
 Acarizide
 fongicide
 
@@ -5148,6 +4995,63 @@ acaricide
 
 herbicide
 
+916.161
+
+Production agricole
+
+Nom commun, numéro d’identification
+
+Dénomination UICPA
+
+Flonicamide
+Florasulam
+
+N-cyanomethyl-4-(trifluoromethyl)nicotinamide
+158062-67-0
+2,6,8-trifluoro-5-methoxy[1,2,4]triazolo[1,5145701-23-1
+c]pyrimidine-2-sulfonanilide
+butyl-(R)-2-[4-(5-trifluormethyl-279241-46-6
+pyridyloxy)phenoxy]propionat
+3-chloro-N-(3-chloro-5-trifluoromethyl-2-pyridyl)-,,- 79622-59-6
+trifluoro-2,6-dinitro-p-toluidine
+4-(2,2-difluoro-1,3-benzodioxol-4-yl)pyrrole-3131341-86-1
+carbonitrile
+N-(4-fluoro-phenyl)-N-isopropyl-2-(5-trifluoro-methyl- 142459-58-3
+[1,3,4]thiadiazol-2-yloxy)-acetamide
+7-fluoro-6-[(3,4,5,6-tetrahydro)phtalimido]-4-(2103361-09-7
+propynyl)-1,4-benzoxazion-3(2H)-one
+239110-15-7
+2,6-dichloro-N-[3-chloro-5-(trifluorométhyl)- 2pyridylméthyl]benzamide
+N-{2-[3-chloro-5-(trifluoromethyl)-2-pyridyl]ethyl}658066-35-4
+á,á,á-trifluoro-o-toluamide
+α,α,α,-trifluoro-3’-isopropoxy-o-toluanilide
+66332-96-5
+(E)-{2-[6-(2-chlorophenoxy)-5-fluoropyrimidin-4361377-29-9
+yloxy]phenyl}(5,6-dihydro-1,4,2-dioxazin-3yl)methanone O-methyloxime
+(3RS,4RS;3RS,4SR)-3-cloro-4-chloromethyl-161213-25-0
+(-trifluoro-m-tolyl)-2-pyrrolidone
+4-amino-3,5-dichloro-6-fluoro-2-pyridyloxyacetic acid 69377-81-7
+
+Fluazifop-P-butyl
+Fluazinam
+Fludioxonil
+Flufénacet
+Flumioxazin
+Fluopicolide
+Fluopyram
+Flutolanil
+Fluoxastrobine
+Flurochloridone
+Fluroxypyr
+
+68
+
+nº CAS
+
+nº CIPAC
+
+Type d’action exercée/ Conditions spécifiques
+
 763
 
 
@@ -5165,64 +5069,6 @@ fongicide
 522
 
 fongicide
-
-916.161
-
-O sur les produits phytosanitaires
-
-Nom commun, numéro d’identification
-
-Dénomination UICPA
-
-Flufénacet
-
-N-(4-fluoro-phenyl)-N-isopropyl-2-(5-trifluoro-methyl- 142459-58-3
-[1,3,4]thiadiazol-2-yloxy)-acetamide
-103361-09-7
-7-fluoro-6-[(3,4,5,6-tetrahydro)phtalimido]-4-(2propynyl)-1,4-benzoxazion-3(2H)-one
-2,6-dichloro-N-[3-chloro-5-(trifluorométhyl)- 2239110-15-7
-pyridylméthyl]benzamide
-N-{2-[3-chloro-5-(trifluoromethyl)-2-pyridyl]ethyl}658066-35-4
-á,á,á-trifluoro-o-toluamide
-α,α,α,-trifluoro-3’-isopropoxy-o-toluanilide
-66332-96-5
-(E)-{2-[6-(2-chlorophenoxy)-5-fluoropyrimidin-4361377-29-9
-yloxy]phenyl}(5,6-dihydro-1,4,2-dioxazin-3yl)methanone O-methyloxime
-3-(2,4-dichlorophenyl)-6-fluoro-2-(1H-1,2,4-triazol-1- 136426-54-5
-yl)quinazolin-4(3H)-one
-(3RS,4RS;3RS,4SR)-3-cloro-4-chloromethyl-161213-25-0
-(-trifluoro-m-tolyl)-2-pyrrolidone
-4-amino-3,5-dichloro-6-fluoro-2-pyridyloxyacetic acid 69377-81-7
-Variante: fluroxypyr-meptyl
-81406-37-3
-3-(Difluormethyl)-1-methyl-N- (3′,4′,5′-trifluorbiphenyl- 907204-31-3
-2-yl) pyrazol-4-carboxamid
-N-(trichloromethylthio)phthalimide
-133-07-3
-1-(4, 6-dimethoxypyrimidin-2yl)-3-(2173159-57-4
-dimethylcarbamoyl-5-formamidophenylsulfonyl)urea
-Ethyl hydrogen phosphonate
-15845-66-6
-
-Flumioxazin
-Fluopicolide
-Fluopyram
-Flutolanil
-Fluoxastrobine
-Fluquinconazole
-Flurochloridone
-Fluroxypyr
-Fluxapyroxad
-Folpet
-Foramsulfurone
-Fosetyl
-69
-
-nº CAS
-
-nº CIPAC
-
-Type d’action exercée/ Conditions spécifiques
 
 588
 
@@ -5246,36 +5092,24 @@ fongicide
 fongicide
 fongicide
 
-474
-
-fongicide
-
 430
 
 herbicide
 
 431
-431.214
-828
 
 herbicide
-fongicide
-
-75
-659
-
-fongicide
-herbicide
-
-384
-
-fongicide
 
 916.161
 
-Production agricole
+O sur les produits phytosanitaires
 
 Nom commun, numéro d’identification
+
+Fluxapyroxad
+Folpet
+Foramsulfurone
+Fosetyl
 
 Gibberelline
 
@@ -5285,28 +5119,29 @@ Graisse de laine
 Gras de brebis
 Halauxifen-methyl
 Haloxyfop-(R)-méthylester
-Hexythiazox
-Huile aromatique
-Huile de colza
-Huile d’eucalyptus
-Huile de menthe
 
-70
+69
 
 Dénomination UICPA
 
 nº CAS
 
-nº CIPAC
-
-Type d’action exercée/ Conditions spécifiques
-
+Variante: fluroxypyr-meptyl
+81406-37-3
+3-(Difluormethyl)-1-methyl-N- (3′,4′,5′-trifluorbiphenyl- 907204-31-3
+2-yl) pyrazol-4-carboxamid
+N-(trichloromethylthio)phthalimide
+133-07-3
+1-(4, 6-dimethoxypyrimidin-2yl)-3-(2173159-57-4
+dimethylcarbamoyl-5-formamidophenylsulfonyl)urea
+Ethyl hydrogen phosphonate
+15845-66-6
 Variante: Aluminiumfosetyl (Fosetyl-Al) Aluminium- 39148-24-8
 tris-(O-ethylphosphonat)
 GA4: (3S,3aR,4S,4aR,7R,9aR,9bR,12S)-12-hydroxy-3- GA4: 468-44-0
 methyl-6-methylene-2-oxoperhydro-4a,7-methano-3,9b- GA7: 510-75-8
-propanoazuleno[1,2-b]furan-4-carboxylic acid
 GA4A7 mixture:
+propanoazuleno[1,2-b]furan-4-carboxylic acid
 GA7: (3S,3aR,4S,4aR,7R,9aR,9bR,12S)-12-hydroxy-3- 8030-53-3
 methyl-6-methylene-2-oxoperhydro-4a,7-methano-9b,3propenoazuleno[1,2-b]furan-4-carboxylic acid
 N-(phosphonomethyl)glycine
@@ -5314,11 +5149,36 @@ N-(phosphonomethyl)glycine
 N-(Phosphonomethyl)-glycin-trimethylsulfoniumsalz
 81591-81-3
 
-384.013
-
 4-amino-3-chloro-6-(4- chloro-2-fluoro-3méthoxyphényl)pyridine-2-carboxylate de méthyle
 (R)-Methyl-2-[4-(3-chloro-5-(trifluoro-methyl)-2pyridyloxy)-phenoxyl]-propionate
-(4RS5RS)-5-(4-chlorophenyl)-N-cyclohexyl-4-methyl2-oxothiazolidine-3-carboxamide
+
+nº CIPAC
+
+Type d’action exercée/ Conditions spécifiques
+
+431.214
+828
+
+fongicide
+
+75
+659
+
+fongicide
+herbicide
+
+384
+384.013
+
+fongicide
+
+904
+
+284
+284.114
+–
+
+phytorégulateur
 
 943831-98-9
 
@@ -5336,46 +5196,39 @@ herbicide
 
 herbicide
 
-78587-05-0
-
-439
-
-acaricide
-
-68187-84-8
-–
-8008-79-5
-
-–
-–
-–
-908
-
-répulsive du gibier
-insecticide
-insecticide
-phytorégulateur
-
-rapeseed oil
-–
-spearmint oil
-
-904
-
-284
-284.114
-–
-
-phytorégulateur
-
 916.161
 
-O sur les produits phytosanitaires
+Production agricole
 
 Nom commun, numéro d’identification
 
 Dénomination UICPA
 
+nº CAS
+
+Hexythiazox
+
+(4RS5RS)-5-(4-chlorophenyl)-N-cyclohexyl-4-methyl2-oxothiazolidine-3-carboxamide
+
+78587-05-0
+
+rapeseed oil
+–
+spearmint oil
+
+68187-84-8
+–
+8008-79-5
+8012-95-1,
+64742-46-7,
+72623-86-0,
+8042-47-5,
+97862-82-3
+
+Huile aromatique
+Huile de colza
+Huile d’eucalyptus
+Huile de menthe
 Huile de paraffine
 
 Huile de sésame raffinée
@@ -5385,31 +5238,40 @@ Hydrazide maléique
 Hydroxyde calcium (chaux
 hydratée, chaux éteinte)
 Hymexazol
+
+fatty acid glycerol ester
+
 Imazalil
 Imazamox
 Imidacloprid
-Indoxacarb
-Iodosulfuron
-Iprovalicarb
 
-71
-
-nº CAS
-
-8012-95-1,
-64742-46-7,
-72623-86-0,
-8042-47-5,
-97862-82-3
-fatty acid glycerol ester
+70
 
 nº CIPAC
 
 Type d’action exercée/ Conditions spécifiques
 
+439
+
+acaricide
+
+–
+–
+–
+908
 –
 
+répulsive du gibier
 insecticide
+insecticide
+phytorégulateur
+insecticide
+
+insecticide (synergiste)
+répulsive du gibier
+insecticide, fongicide
+phytorégulateur
+produit cicatrisant
 
 (R)-4-isopropényl-1-méthylcyclohexène
 6-hydroxy-2H-pyridazine-3-one
@@ -5425,12 +5287,6 @@ Ca(OH)2
 310
 –
 
-insecticide (synergiste)
-répulsive du gibier
-insecticide, fongicide
-phytorégulateur
-produit cicatrisant
-
 5-methylisoxazol-3-ol
 
 10004-44-1
@@ -5443,12 +5299,6 @@ produit cicatrisant
 5-methoxymethylnicotinic acid
 1-(6-chloro-3-pyridinylmethyl)-N-nitroimidazolidin-2- 138261-41-3
 ylideneamine
-(S)-methyl 7-chloro-2,5-dihydro-2[[(methoxy-carbonyl) 173584-44-6
-[4-(trifluoro-methoxy)phenyl]amino]carbonyl]indeno[1,2-e][1,3,4]oxadiazine-4a (3H)-carboxylate
-methyl 4-iodo-2-[3-(4-methoxy-6-methyl-1,2,5-triazin- 144550-36-7
-2-yl)ureidosulfonyl]benzoate, sodium salt
-{2-Methyl-1-[1-(4-methylphenyl)-ethylcarbonyl]140923-17-7
-propyl}-carbamic acid isopropyl ester
 
 335
 619
@@ -5461,21 +5311,9 @@ herbicide
 
 insecticide
 
-612
-
-insecticide
-
-634
-
-herbicide
-
-620
-
-fongicide
-
 916.161
 
-Production agricole
+O sur les produits phytosanitaires
 
 Nom commun, numéro d’identification
 
@@ -5483,17 +5321,25 @@ Dénomination UICPA
 
 nº CAS
 
-Ipsdienol
-Isoxadifen-éthyle
-Isoxaflutole
+Indoxacarb
 
-(S)-2-methyl-6-methyleneocta-2,7-dien-4-ol
-Ethyl 5,5-diphenyl-2-isoxazoline-3-carboxylate
-5-cyclopropyl-1,2-oxazol-4-yl ,,-trifluoro-2-mesylp-tolyl ketone
-Kaolin (dénomination CA)
-methyl (E)-2-methoxyimino-[2-(o-tolyloxymethyl)phenyl]acÉtate
-(S)--cyano-3-phenoxybenzyl (Z)-(1R,3R)-3-(2-chloro3,3,3-trifluoroprop-1-enyl)-2,2dimethylcyclopropanecarboxylate and (R)--cyano-3phenoxybenzyl (Z)-(1S,3S)-3-(2-chloro-3,3,3trifluoroprop-1-enyl)-2,2dimethylcyclopropanecarboxylate
-(1-3)-13-D-glucan
+173584-44-6
+
+612
+
+insecticide
+
+144550-36-7
+
+634
+
+herbicide
+
+140923-17-7
+
+620
+
+fongicide
 
 35628-00-3
 163520-33-0
@@ -5521,53 +5367,46 @@ fongicide
 
 insecticide
 
+Laminarine
+
+(S)-methyl 7-chloro-2,5-dihydro-2[[(methoxy-carbonyl)
+[4-(trifluoro-methoxy)phenyl]amino]carbonyl]indeno[1,2-e][1,3,4]oxadiazine-4a (3H)-carboxylate
+methyl 4-iodo-2-[3-(4-methoxy-6-methyl-1,2,5-triazin2-yl)ureidosulfonyl]benzoate, sodium salt
+{2-Methyl-1-[1-(4-methylphenyl)-ethylcarbonyl]propyl}-carbamic acid isopropyl ester
+(S)-2-methyl-6-methyleneocta-2,7-dien-4-ol
+Ethyl 5,5-diphenyl-2-isoxazoline-3-carboxylate
+5-cyclopropyl-1,2-oxazol-4-yl ,,-trifluoro-2-mesylp-tolyl ketone
+Kaolin (dénomination CA)
+methyl (E)-2-methoxyimino-[2-(o-tolyloxymethyl)phenyl]acÉtate
+(S)--cyano-3-phenoxybenzyl (Z)-(1R,3R)-3-(2-chloro3,3,3-trifluoroprop-1-enyl)-2,2dimethylcyclopropanecarboxylate and (R)--cyano-3phenoxybenzyl (Z)-(1S,3S)-3-(2-chloro-3,3,3trifluoroprop-1-enyl)-2,2dimethylcyclopropanecarboxylate
+(1-3)-13-D-glucan
+
 9008-22-4
 
 671
 
+Lécithine
+
+L--Phosphatidyl choline
+
 8002-43-5
-2164-08-1
 
 –
-163
 
 stimulateur des défenses naturelles, substance à faible risque
 fongicide
-herbicide
 
-5989-27-5
-103055-07-8
-
-–
-704
-
-phéromone
-insecticide, acaricide
-
-9050-36-6
-
-801
-
-insecticide, acaricide
-
+Iodosulfuron
+Iprovalicarb
+Ipsdienol
+Isoxadifen-éthyle
+Isoxaflutole
 Japan Myths Oil
 Kaolin
 Kresoxim-méthyle
 Lambda-Cyhalothrin
 
-Laminarine
-Lécithine
-Lenacile
-Limonen
-Lufenuron
-Maltodextrine
-
-72
-
-L--Phosphatidyl choline
-3-cyclohexyl-1,5,6,7-tetrahydrocyclopentapyrimidine2,4(3H)-dione
-4-isopropenyl-1-metyhlcyclohexene
-(RS)-1-[2,5-dichloro-4-(1,1,2,3,3,3-hexafluoropropoxy)phenyl]-3-(2,6-difluorobenzoyl)urea
+71
 
 nº CIPAC
 
@@ -5579,16 +5418,59 @@ herbicide
 
 916.161
 
-O sur les produits phytosanitaires
+Production agricole
 
 Nom commun, numéro d’identification
 
 Dénomination UICPA
 
+nº CAS
+
+Lenacile
+
+3-cyclohexyl-1,5,6,7-tetrahydrocyclopentapyrimidine2,4(3H)-dione
+4-isopropenyl-1-metyhlcyclohexene
+
+2164-08-1
+
+163
+
+herbicide
+
+5989-27-5
+9050-36-6
+8018-01-7
+
+–
+801
+34
+
+phéromone
+insecticide, acaricide
+fongicide
+
+783
+
+fongicide
+
+Limonen
+Maltodextrine
 Mancozeb
+Mandipropamid
+MCPA
+MCPB
+Mecoprop-P
+Mefenpyr-diethyl
+Mepanipyrim
+Mepiquat
+Meptyldinocap
+Mesosulfuron-methyl
+Mesotrione
+Metalaxyl-M
+Metaldéhyde
+72
 
 manganese ethylenebis(dithiocarbamate) (polymeric)
-8018-01-7
 complex with zinc salt
 (RS)-2-(4-chlorophenyl)-N-[3-methoxy-4-(prop-2374726-62-2
 ynyloxy)phenethyl]-2-(prop-2-ynyloxy)acetamide
@@ -5616,41 +5498,10 @@ methyl N-(methocyacetyl)-N-2,6-xylyl-D-alaninate
 70630-17-0
 r-2,c-4,c-6,c-8-tetramethyl-1,3,5,7-tetroxocane
 108-62-3
-4-amino-4,5-dihydro-3-methyl-6-phenyl-1,2,4-triazin41394-05-2
-5-one
-2-chloro-N-(pyrazol-1-ylmethyl)acet-2,6-xylidide
-67129-08-2
-
-Mandipropamid
-MCPA
-MCPB
-Mecoprop-P
-Mefenpyr-diethyl
-Mepanipyrim
-Mepiquat
-Meptyldinocap
-Mesosulfuron-methyl
-Mesotrione
-Metalaxyl-M
-Metaldéhyde
-Metamitron
-Metazachlor
-
-73
-
-nº CAS
 
 nº CIPAC
 
 Type d’action exercée/ Conditions spécifiques
-
-34
-
-fongicide
-
-783
-
-fongicide
 
 2
 50
@@ -5678,49 +5529,27 @@ herbicide
 625
 580
 62
-381
 
 herbicide
 fongicide
 molluscicide
-herbicide
-
-411
-
-herbicide
 
 916.161
 
-Production agricole
+O sur les produits phytosanitaires
 
 Nom commun, numéro d’identification
 
 Dénomination UICPA
 
-Metconazole
+Metamitron
 
+4-amino-4,5-dihydro-3-methyl-6-phenyl-1,2,4-triazin41394-05-2
+5-one
+2-chloro-N-(pyrazol-1-ylmethyl)acet-2,6-xylidide
+67129-08-2
 (1RS,5RS;1RS,5SR)-5-(4-chlorobenzyl)-2,2-dimethyl-1- 125116-23-6
 (1H-1,2,4-triazol-1ylmethyl)cyclopentanol
-4-methylthio-3,5-xylyl methylcarbamate
-2032-65-7
-
-Methiocarbe (Mercaptodimethur)
-Methomyl
-Methoxyfenozide
-Methylbutenol
-Metiram
-Metobromuron
-Metosulame
-Metrafenone
-Metribuzin
-Metsulfuron-methyl
-
-74
-
-nº CAS
-
-S-methyl N-(methylcarbamoyloxy)thioacetimidate
-16752-77-5
 N-tert-butyl-N′-(3-methoxy-o-toluoyl)-3,5-xylohydrazide 161050-58-4
 2-methyl-3-buten-2-ol
 115-18-4
@@ -5728,43 +5557,53 @@ zinc ammoniate ethylenebis(dithiocarbamate) - po9006-42-2
 ly(ethylenethiuram disulfide)
 3-(4-bromophényl)- 1-méthoxy-1-méthylurée
 3060-89-7
-N-(2,6-dichloro-3-methylphenyl)-5,7-dimethoxy139528-85-1
-[1,2,4]triazolo[1,5-a]pyrimidine-2-sulphonamide
 3′-bromo-2,3,4,6′-tetramethoxy-2′,6220899-03-6
 dimethylbenzophenone
-4-amino-6-tert-butyl-4,5-dihydro-3-methylthio-1,2,421087-64-9
-triazin-5-one
+21087-64-9
+4-amino-6-tert-butyl-4,5-dihydro-3-methylthio-1,2,4triazin-5-one
 methyl-2-[[[[(4-methoxy-6-methyl-1,3,5-triazin-zyl)74223-64-6
 amino]carbonyl]amino]sulfonil]benzoate
+
+Metazachlor
+Metconazole
+Methoxyfenozide
+Methylbutenol
+Metiram
+Metobromuron
+Metrafenone
+Metribuzin
+Metsulfuron-methyl
+
+73
+
+nº CAS
 
 nº CIPAC
 
 Type d’action exercée/ Conditions spécifiques
 
+381
+
+herbicide
+
+411
 706
 
+herbicide
 fongicide
 
-165
-264
 656
 –
 478
 
-molluscicide, insecticide, acaricide
-insecticide, acaricide
 insecticide
 phéromone
 fongicide
 
 168
-707
-
-herbicide
-herbicide
-
 752
 
+herbicide
 fongicide
 
 283
@@ -5777,7 +5616,7 @@ herbicide
 
 916.161
 
-O sur les produits phytosanitaires
+Production agricole
 
 Nom commun, numéro d’identification
 
@@ -5787,8 +5626,8 @@ nº CAS
 
 51596-10-2
 mixture of 70 % (10E,14E,16E)(1R,4S,5′S,6R,6′R,8R,13R,20R,21R,24S)-6′-ethyl-21,24- (milbemycin A3)
-dihydroxy-5′,11,13,22-tetramethyl-(3,7,19+ 51596-11-3
-trioxatetracyclo[15.6.1.14,8.020,24]pentacosa(milbemycin A4)
++ 51596-11-3
+dihydroxy-5′,11,13,22-tetramethyl-(3,7,19trioxatetracyclo[15.6.1.14,8.020,24]pentacosa(milbemycin A4)
 10,14,16,22-tetraene)-6-spiro-2′-(tetrahydropyran)-2-one
 and 30 % (10E,14E,16E)(1R,4S,5′S,6R,6′R,8R,13R,20R,21R,24S)-21,24dihydroxy-5′,6′,11,13,22-pentamethyl-(3,7,19trioxatetracyclo[15.6.1.14,8.020,24]pentacosa10,14,16,22-tetraene)-6-spiro-2′-(tetrahydropyran)-2-one
 Myclobutanil
@@ -5824,7 +5663,7 @@ Paclobutrazol
 triazol-1-yl) pentan-3-ol
 Milbémectine
 
-75
+74
 
 nº CIPAC
 
@@ -5866,7 +5705,7 @@ phytorégulateur
 
 916.161
 
-Production agricole
+O sur les produits phytosanitaires
 
 Nom commun, numéro d’identification
 
@@ -5965,7 +5804,7 @@ herbicide
 Penthiopyrade
 Pethoxamide
 
-76
+75
 
 20859-73-8
 1305-99-3
@@ -5986,7 +5825,7 @@ Type d’action exercée/ Conditions spécifiques
 
 916.161
 
-O sur les produits phytosanitaires
+Production agricole
 
 Nom commun, numéro d’identification
 
@@ -5994,8 +5833,8 @@ Dénomination UICPA
 
 Pinoxaden
 
-243973-20-8
-8-(2,6-diethyl-p-tolyl)-1,2,4,5-tetrahydro-7-oxo-7Hpyrazolo[1,2-d][1,4,5]oxadiazepin-9-yl 2,2dimethylpropionate
+8-(2,6-diethyl-p-tolyl)-1,2,4,5-tetrahydro-7-oxo-7H243973-20-8
+pyrazolo[1,2-d][1,4,5]oxadiazepin-9-yl 2,2dimethylpropionate
 2-(2-butoxyethoxy)ethyl 6-propypiperonyl ether
 51-03-6
 2-dimethylamino-5,6-dimethylpyrimidin-4-yl dimethyl- 23103-98-2
@@ -6014,14 +5853,14 @@ Variante: propamocarb hydrochloride
 25606-41-1
 2-isopropylideneamino-oxyethyl (R)-2-[4-(6111479-05-1
 chloroquinoxalin-2-yloxy)phenoxy]propionate
-(±)-1-[2-(2,4-dichlorophenyl)-4-propyl-1,3-dioxolan-2- 60207-90-1
-ylmethyl]-1H-1,2,4-triazole
 methyl 2-(4,5-dihydro-4-methyl-5-oxo-3-propoxy-1H- 181274-15-7
 1,2,4-triazol-1-yl)carboxamidosulfonylbenzoate, sodium salt
 3,5-dichloro-N-(1,1-dimethylpropynyl)benzamide
 23950-58-5
 6-iodo-2-propoxy-3-propylquinazolin-4(3H)-one
 189278-12-4
+S-benzyl dipropylthiocarbamate
+52888-80-9
 
 Piperonyl butoxid
 Pirimicarb
@@ -6031,11 +5870,12 @@ Prochloraz
 Prohexadione-calcium
 Propamocarb
 Propaquizafop
-Propiconazole
 Propoxycarbazone-sodium
 Propyzamide
 Proquinazid
-77
+Prosulfocarb
+
+76
 
 nº CAS
 
@@ -6074,23 +5914,21 @@ phytorégulateur
 fongicide
 herbicide
 
-408
-
-fongicide
-
 655.011
 
 herbicide
 
 315
 764
+539
 
 herbicide
 fongicide
+herbicide
 
 916.161
 
-Production agricole
+O sur les produits phytosanitaires
 
 Nom commun, numéro d’identification
 
@@ -6098,18 +5936,49 @@ Dénomination UICPA
 
 nº CAS
 
-Prosulfocarb
 Prosulfuron
 
-S-benzyl dipropylthiocarbamate
 1-(4-methoxy-6-methyl-1,3,5-triazin-2-yl)-3-[2-(3,3,3trifluoropropyl)-phenylsulfonyl]-urea
 
-52888-80-9
 94125-34-5
+
+579
+
+herbicide
+
+(RS)-2-[2-(1-chlorocyclopropyl)-3-(2-chlorophenyl)-2hydroxypropyl]-2,4-dihydro-1,2,4-triazole-3-thione
+methyl N-(2-{[1-(4-chlorophenyl)-1H-pyrazol-3yl]oxymethyl}phenyl) N-methoxy carbamate
+ethyl 2-chloro-5-(4-chloro-5-difluoromethoxy-1methylpyrazol-3-yl)-4-fluorophenoxyacÉtate
+(Z)-(S)-2-methyl-4-oxo-3-(penta-2,4-dienyl)cyclopent2-enyl (1R,3R)-2,2-dimethyl-3-(2-methylprop-1enyl)cyclopropanecarboxylate
+6-chloro-3-phenylpyridazin-4-yl S-octyl thiocarbonate
+N-(4,6-dimethylpyrimidin-2-yl)aniline
+N-(5,7-dimethoxy[1,2,4]triazolo[1,5-a]pyrimidin-2-yl)2-methoxy-4-(trifluoromethyl)pyridine-3-sulfonamide
+Acide 7-chloro-3-méthylquinoléine-8-carboxylique
+ethyl (R)-2-[4-(6-chlorquinoxalin-2-yloxy) phenoxy]
+propionate
+
+178928-70-6
+
+–
+745
+
+répulsive du gibier
+fongicide
+
+175013-18-0
+
+657
+
+fongicide
+
+129630-17-7
+
+605.202
+
+herbicide
 
 Protéines
 Prothioconazole
-Pymetrozine
 Pyraclostrobin
 Pyraflufen-ethyl
 Pyrethrine
@@ -6118,62 +5987,29 @@ Pyrimethanil
 Pyroxsulam
 Quinmerac
 Quizalofop-P-éthyl
+
 Répulsif du gibier (matière de
 base)
-78
+Répulsifs olfactifs d’origine
+Huile de poisson
+animale ou végétale / Huile de
+poisson
 
-(RS)-2-[2-(1-chlorocyclopropyl)-3-(2-chlorophenyl)-2- 178928-70-6
-hydroxypropyl]-2,4-dihydro-1,2,4-triazole-3-thione
-(E)-4,5-dihydro-6-methyl-4-(3-pyridylmethyleneamino)- 123312-89-0
-1,2,4-triazin-3(2H)-one
-methyl N-(2-{[1-(4-chlorophenyl)-1H-pyrazol-3175013-18-0
-yl]oxymethyl}phenyl) N-methoxy carbamate
-ethyl 2-chloro-5-(4-chloro-5-difluoromethoxy-1129630-17-7
-methylpyrazol-3-yl)-4-fluorophenoxyacÉtate
-(Z)-(S)-2-methyl-4-oxo-3-(penta-2,4-dienyl)cyclopent- 121-21-1
-2-enyl (1R,3R)-2,2-dimethyl-3-(2-methylprop-1enyl)cyclopropanecarboxylate
-6-chloro-3-phenylpyridazin-4-yl S-octyl thiocarbonate 55512-33-9
-N-(4,6-dimethylpyrimidin-2-yl)aniline
-53112-28-0
-N-(5,7-dimethoxy[1,2,4]triazolo[1,5-a]pyrimidin-2-yl)- 422556-08-9
-2-methoxy-4-(trifluoromethyl)pyridine-3-sulfonamide
-Acide 7-chloro-3-méthylquinoléine-8-carboxylique
-90717-03-6
-ethyl (R)-2-[4-(6-chlorquinoxalin-2-yloxy) phenoxy]
-100646-51-3
-propionate
+77
 
 nº CIPAC
 
 Type d’action exercée/ Conditions spécifiques
 
-539
-579
-
-herbicide
-herbicide
-
-–
-745
-
-répulsive du gibier
-fongicide
-
-593
-
-insecticide
-
-657
-
-fongicide
-
-605.202
-
-herbicide
+121-21-1
 
 32
 
 insecticide, acaricide
+
+55512-33-9
+53112-28-0
+422556-08-9
 
 447
 714
@@ -6183,6 +6019,9 @@ herbicide
 fongicide
 herbicide
 
+90717-03-6
+100646-51-3
+
 563
 641.202
 
@@ -6190,12 +6029,14 @@ herbicide
 herbicide
 
 –
+100085-40-3
 
 répulsive du gibier
+répulsif du gibier
 
 916.161
 
-O sur les produits phytosanitaires
+Production agricole
 
 Nom commun, numéro d’identification
 
@@ -6217,12 +6058,13 @@ Soufre
 Spinetoram
 
 Spinosad
-Spirodiclofen
 Spirotetramat
 Spiroxamine
 Styrol-ButylacrylatCopolymerisat
 Sulcotrione
-79
+Sulfate de fer II
+
+78
 
 [S-(1,2,5)]-4,6,6-trimethylbicyclo[3.1.1]-hept-3-en- 18881-04-4
 2-ol
@@ -6234,8 +6076,6 @@ sulfur
 3-O-ethyl-2,4-di-O-methyl-á-L-mannopyranosyloxy)15-[(2R,5S,6R)-5-(dimethylamino)tetrahydro-6methylpyran-2-yloxy]-19-ethyl-14-methyl-20oxatetracyclo[10.10.0.02,10.05,9]docos-11-ene-13,21dion
 mixture of spinosyn A and spinosyn D
 168316-95-8
-3-(2,4-dichlorophenyl)-2-oxo-1-oxaspiro[4.5]dec-3-en-4- 148477-71-8
-yl 2,2 dimethylbutyrate
 cis-4-(ethoxycarbonyloxy)-8-methoxy-3-(2,5-xylyl)-1- 203313-25-1
 azaspiro[4.5]dec-3-en-2-one
 8-tert-butyl-1,4-dioxaspiro[4.5]decan-2118134-30-8
@@ -6265,13 +6105,9 @@ fongicide, acaricide
 Insecticide
 
 636
-737
-
-insecticide
-acaricide
-
 795
 
+insecticide
 insecticide
 
 572
@@ -6280,27 +6116,28 @@ fongicide
 
 –
 2-(2-chloro-4-mesylbenzoyl)-1,3-cyclohexane-1,3-dione 99105-77-8
+FeO4S X H2O
+13463-43-9
 
 herbicide
 
 723
+–
 
 répulsive du gibier
+herbicide
 herbicide
 
 916.161
 
-Production agricole
+O sur les produits phytosanitaires
 
 Nom commun, numéro d’identification
 
 Dénomination UICPA
 
-Sulfate de fer II
 Sulfosulfuron
 
-FeO4S X H2O
-13463-43-9
 1-(4,6-dimethoxypyrimidin-2-yl)-3-(2141776-32-1
 ethylsulfonylimidazo[1,2-a]pyridin-3-yl-sulfonylurea
 [méthyl(oxo){1-[6-(trifluorométhyl)-3-pyridyl] éthyl}
@@ -6316,8 +6153,6 @@ N-tert-butyl-N-(4-ethylbenzoyl)-3,5112410-23-8
 dimethylbenzohydrazide
 N-(4-tert-butylbenzyl)-4-chloro-3-ethyl-1119168-77-3
 methylpyrazole-5-carboxamide
-1-(3,5-dichloro-2,4-difluorophenyl)-3-(2,683121-18-0
-difluorobenzoyl)urea
 2,3,5,6-tetrafluoro-4-methylbenzyl (Z)-(1RS,3RS)-379538-32-2
 (2-chloro-3,3,3-trifluoroprop-1-enyl)-2,2dimethylcyclopropanecarboxylate
 2-{2-chloro-4-mesyl-3-[(2,2,2335104-84-2
@@ -6326,6 +6161,8 @@ N2-tert-butyl-6-chloro-N4-ethyl-1,3,5-triazine-2,45915-41-3
 diamine
 2-(thiazol-4-yl)benzimidazole
 148-79-8
+N-{3-[(6chloro-3-pyridinyl)methyl]-1,3-thiazolan-2111988-49-9
+yliden}cyanamide
 
 Sulfoxaflor
 Sulfuryl fluoride
@@ -6333,13 +6170,13 @@ Taufluvalinate
 Tebuconazole
 Tebufenozide
 Tebufenpyrad
-Teflubenzuron
 Téfluthrine
 Tembotrione
 Terbuthylazine
 Thiabendazole
+Thiacloprid
 
-80
+79
 
 nº CAS
 
@@ -6347,10 +6184,8 @@ nº CIPAC
 
 Type d’action exercée/ Conditions spécifiques
 
-–
 601
 
-herbicide
 herbicide
 
 820
@@ -6375,10 +6210,6 @@ insecticide
 
 acaricide
 
-450
-
-insecticide
-
 451
 
 insecticide
@@ -6392,113 +6223,10 @@ Herbizid
 herbicide
 
 323
-
-fongicide
-
-916.161
-
-O sur les produits phytosanitaires
-
-Nom commun, numéro d’identification
-
-Dénomination UICPA
-
-Thiacloprid
-
-N-{3-[(6chloro-3-pyridinyl)methyl]-1,3-thiazolan-2111988-49-9
-yliden}cyanamide
-(EZ)-3-(2-chloro-1,3-thiazol-5-ylmethyl)-5-methyl-1,3,5- 153719-23-4
-oxadiazinan-4-ylidene(nitro)amine
-methyl 4-[(4,5-dihydro-3-methoxy-4-methyl-5-oxo-1
-317815-83-1
-H-1,2,4-triazol-1 -yl)carbonylsulfamoyl]-5methylthiophene-3-carboxylate
-3-(4-methoxy-6-methyl-1,3,5-triazin-279277-27-3
-ylcarbamoylsulamoyl)thiophen-2-carboxylic acid
-dimethyl 4,4-(o-phenylene)bis(3-thioallophanate)
-23564-05-8
-
-Thiamethoxam
-Thiencarbazone
-Thifensulfuron-méthyl
-Thiophanate-méthyl
-Tolclofos-methyl
-Triadimenol
-Triazoxide
-Tribenuron
-Tribenuron-méthyl
-Triclopyr
-Trifloxystrobin
-Triflumizole
-
-81
-
-nº CAS
-
-O-2,6-dichloro-p-tolyl O,O-dimethyl phosphorothioate 57018-04-9
-(1RS,2RS;1RS,2SR)-1-(4-chlorophenoxy)-3,3-dimethyl- 55219-65-3
-1-(1H-1,2,4-triazol-1-yl)butan-2-ol
-7-chloro-3-imidazol-1-yl-1,2,4-benzotriazine 1-oxide
-72459-58-6
-2-[4-methoxy-6-methyl-1,3,5-triazin-2106040-48-6
-yl(methyl)carbamoylsulfamoyl]benzoic acid
-methyl ester of 2-[4-methoxy-6-methyl-1,3,5-triazin101200-48-0
-2-yl(methyl)carbamoylsulfamoyl]benzoic acid
-3,5,6-trichloro-2-pyridyloxyacetic acid
-55335-06-3
-(E,E)-methoxyimino-{2-[1-(3-trifluoromethyl-phenyl)- 141517-21-7
-ethylideneaminooxymethyl]-phenyl}-acetic acid methyl
-ester
-(E)-4-chloro-,,-trifluoro-N-(1-imidazol-1-yl-268694-11-1
-propoxyethylidene)-o-toluidine
-
-nº CIPAC
-
-Type d’action exercée/ Conditions spécifiques
-
 631
 
+fongicide
 insecticide
-
-637
-
-insecticide
-
-797
-
-herbicide
-
-452.201
-
-herbicide
-
-262
-479
-398
-
-fongicide, produit
-cicatrisant
-fongicide
-fongicide
-
-729
-546
-
-fongicide
-herbicide
-
-546.201
-
-herbicide
-
-376
-617
-
-herbicide
-fongicide
-
-730
-
-fongicide
 
 916.161
 
@@ -6510,13 +6238,51 @@ Dénomination UICPA
 
 nº CAS
 
-Triflusulfuron-méthyl
+Thiencarbazone
 
-Methyl 2-[4-dimethylamino-6-(2,2,2-trifluoroethoxy)1,3,5-triazin-2-ylcarbamoylsulfamoyl]-m-toluic acid
-ethyl 4-cyclopropyl(hydroxy)methylene-3,5dioxocyclohexanecarboxylate
-(±)-(E)-5+(4-chlorobenzylidene)-2,2-dimethyl-1-(1H1,2,4-triazol-1-methyl)cyclopentanol
-1-(4-methoxy-6-trifluoromethyl-1,3,5-triazin-2-yl)-3(2-trifluoromethylbenzenesulfonyl)urea
-Methyl-N-(isopropoxycarbonyl)-L-valyl- (3RS)-3-(4chlorphenyl)-β-alaninat
+methyl 4-[(4,5-dihydro-3-methoxy-4-methyl-5-oxo-1
+H-1,2,4-triazol-1 -yl)carbonylsulfamoyl]-5methylthiophene-3-carboxylate
+3-(4-methoxy-6-methyl-1,3,5-triazin-2ylcarbamoylsulamoyl)thiophen-2-carboxylic acid
+dimethyl 4,4-(o-phenylene)bis(3-thioallophanate)
+
+317815-83-1
+
+797
+
+herbicide
+
+79277-27-3
+
+452.201
+
+herbicide
+
+23564-05-8
+
+262
+
+57018-04-9
+72459-58-6
+106040-48-6
+
+479
+729
+546
+
+101200-48-0
+
+546.201
+
+herbicide
+
+55335-06-3
+141517-21-7
+
+376
+617
+
+herbicide
+fongicide
 
 126535-15-7
 
@@ -6542,16 +6308,59 @@ fongicide
 
 herbicide
 
-283159-90-0
-
-857
-
-fongicide
-
+Thifensulfuron-méthyl
+Thiophanate-méthyl
+Tolclofos-methyl
+Triazoxide
+Tribenuron
+Tribenuron-méthyl
+Triclopyr
+Trifloxystrobin
+Triflusulfuron-méthyl
 Trinexapac-éhyl
 Triticonazole
 Tritosulfuron
+
+80
+
+O-2,6-dichloro-p-tolyl O,O-dimethyl phosphorothioate
+7-chloro-3-imidazol-1-yl-1,2,4-benzotriazine 1-oxide
+2-[4-methoxy-6-methyl-1,3,5-triazin-2yl(methyl)carbamoylsulfamoyl]benzoic acid
+methyl ester of 2-[4-methoxy-6-methyl-1,3,5-triazin2-yl(methyl)carbamoylsulfamoyl]benzoic acid
+3,5,6-trichloro-2-pyridyloxyacetic acid
+(E,E)-methoxyimino-{2-[1-(3-trifluoromethyl-phenyl)ethylideneaminooxymethyl]-phenyl}-acetic acid methyl
+ester
+Methyl 2-[4-dimethylamino-6-(2,2,2-trifluoroethoxy)1,3,5-triazin-2-ylcarbamoylsulfamoyl]-m-toluic acid
+ethyl 4-cyclopropyl(hydroxy)methylene-3,5dioxocyclohexanecarboxylate
+(±)-(E)-5+(4-chlorobenzylidene)-2,2-dimethyl-1-(1H1,2,4-triazol-1-methyl)cyclopentanol
+1-(4-methoxy-6-trifluoromethyl-1,3,5-triazin-2-yl)-3(2-trifluoromethylbenzenesulfonyl)urea
+
+nº CIPAC
+
+Type d’action exercée/ Conditions spécifiques
+
+fongicide, produit
+cicatrisant
+fongicide
+fongicide
+herbicide
+
+916.161
+
+O sur les produits phytosanitaires
+
+Nom commun, numéro d’identification
+
+Dénomination UICPA
+
+nº CAS
+
 Valifénalate
+
+Methyl-N-(isopropoxycarbonyl)-L-valyl- (3RS)-3-(4chlorphenyl)-β-alaninat
+
+283159-90-0
+
 Vinylcopolymères
 Vinylesterpolymères
 Winter Green Oil
@@ -6563,8 +6372,9 @@ Z11-14 Ac
 Z11-14OH
 zeta-Cypermethrin
 Ziram
+Zoxamid
 
-82
+81
 
 (Z,Z)-3,13-octadecadienyl acÉtate
 53120-27-7
@@ -6582,11 +6392,14 @@ Ziram
 (S);(1RS,3RS)/(S);(1RS,3SR) 45-55 to 55-45 resp.
 zinc bis(dimethyldithiocarbamate)
 137-30-4
+3,5-Dichloro-N-(3-chloro-1-ethyl-1-methyl-2-oxopropyl)-156052-68-5
+p-toluamide
 
 nº CIPAC
 
 Type d’action exercée/ Conditions spécifiques
 
+857
 –
 –
 –
@@ -6595,6 +6408,9 @@ Type d’action exercée/ Conditions spécifiques
 –
 –
 –
+
+fongicide
+
 733
 
 répulsive du gibier
@@ -6609,31 +6425,16 @@ phéromone
 insecticide
 
 31
+640
 
+fongicide
 fongicide
 
 916.161
 
-O sur les produits phytosanitaires
-
-Nom commun, numéro d’identification
-
-Dénomination UICPA
-
-Zoxamid
-
-3,5-Dichloro-N-(3-chloro-1-ethyl-1-methyl-2-oxopropyl)-156052-68-5
-p-toluamide
+Production agricole
 
 Partie B:
-
-nº CAS
-
-Type d’action exercée/ Conditions spécifiques
-
-640
-
-fongicide
 
 Micro-organismes
 
@@ -6644,8 +6445,8 @@ Description
 Ampelomyces quisqualis
 Champignon antagoniste
 – souche M10
-Champignon antagoniste
 Aureobasidium pullulans
+Champignon antagoniste
 – souches DSM 14940, DSM 14941
 Bacillus amyloliquefaciens
 Bactérie antagoniste
@@ -6665,9 +6466,16 @@ Bacillus thuringiensis var. israeliensis
 Bacillus thuringiensis var. kurstaki
 Bactérie enthomopathogène
 – souches ABTS-351, SA-11, HD-1, Btk-HD-1, ATCCSD-1275, EG2424, EG 2348
-83
-
-nº CIPAC
+Bactérie enthomopathogène
+Bacillus thuringiensis var. tenebrionis
+– souches EG 2424, NB125, NB176
+Beauveria bassiana
+Champignon entomopathogène
+– souche ATCC 74040
+Beauveria brongniartii
+Champignon entomopathogène
+– souches BIPESCO2, FAL 546
+82
 
 Organisme
 
@@ -6705,9 +6513,21 @@ Bactérie
 
 insecticide
 
+Bactérie
+
+insecticide
+
+Champignon
+
+insecticide
+
+Champignon
+
+insecticide
+
 916.161
 
-Production agricole
+O sur les produits phytosanitaires
 
 Nom commun, numéro d’identification
 
@@ -6717,12 +6537,6 @@ Organisme
 
 Type d’action exercée/ Conditions spécifiques
 
-Bacillus thuringiensis var. tenebrionis
-– souches EG 2424, NB125, NB176
-Beauveria bassiana
-– souche ATCC 74040
-Beauveria brongniartii
-– souches BIPESCO2, FAL 546
 Coniothyrium minitans
 – souches CON/M/91-08, K1
 Gliocladium catenulatum
@@ -6734,24 +6548,6 @@ Paecilomyces lilacinus
 – souche 251
 Pepino mosaic virus
 – souche CH2, isolat 1906
-
-Bactérie enthomopathogène
-
-Bactérie
-
-insecticide
-
-Champignon entomopathogène
-
-Champignon
-
-insecticide
-
-Champignon entomopathogène
-
-Champignon
-
-insecticide
 
 Champignon antagoniste
 
@@ -6790,6 +6586,12 @@ Photorhabdus luminescens
 – souche ATCC 29999
 Pseudomonas chlororaphis
 – souche MA342
+Pseudomonas sp.
+– souche DSMZ 13134
+Streptomyces griseoviridis
+– souche K61
+Trichoderma asperellum
+– souche ICC 012
 
 Champignon antagoniste
 
@@ -6811,46 +6613,11 @@ Bactéries antagonistes
 
 Bactéries
 
-désinfectant des semences
-
-84
-
-916.161
-
-O sur les produits phytosanitaires
-
-Nom commun, numéro d’identification
-
-Description
-
-Organisme
-
-Type d’action exercée/ Conditions spécifiques
-
-Pseudomonas sp.
-– souche DSMZ 13134
-Streptomyces griseoviridis
-– souche K61
-Trichoderma asperellum
-– souche ICC 012
-Trichoderma gamsii
-– souche ICC 080
-Verticillium lecanii
-– souches IMI 328553, IMI 528555
-Virus de la granulose de la tordeuse de la pelure
-– isolat GV-0001
-Virus de la granulose du carpocapse des pommes
-– isolats CpGV NPP-R2, CpGV NPP-R5, CpGV GV0003, CpGV-I12, CpGV GV-0013, CpGV GV-0006,
-CpGV GV-0014
-Virus de la polyhédrose nucléaire Helicoverpa armigera
-– souche HaNPV-BJ
-Xenorhabdus bovienii
-– souche ATCC35271
-
 Bactéries antagonistes
 
 Bactéries
 
+désinfectant des semences
 fongicide
 
 Bactéries antagonistes
@@ -6864,6 +6631,34 @@ Champignon antagoniste
 Champignon
 
 fongicide
+
+83
+
+916.161
+
+Production agricole
+
+Nom commun, numéro d’identification
+
+Description
+
+Organisme
+
+Type d’action exercée/ Conditions spécifiques
+
+Trichoderma gamsii
+– souche ICC 080
+Verticillium lecanii
+– souches IMI 328553, IMI 528555
+Virus de la granulose de la tordeuse de la pelure
+– isolat GV-0001
+Virus de la granulose du carpocapse des pommes
+– isolats CpGV NPP-R2, CpGV NPP-R5, CpGV GV0003, CpGV-I12, CpGV GV-0013, CpGV GV-0006,
+CpGV GV-0014
+Virus de la polyhédrose nucléaire Helicoverpa armigera
+– souche HaNPV-BJ
+Xenorhabdus bovienii
+– souche ATCC35271
 
 Champignon antagoniste
 
@@ -6901,16 +6696,6 @@ Bactéries
 
 insecticide
 
-Partie C:
-
-85
-
-Macro-organismes
-
-916.161
-
-Production agricole
-
 Nom commun, numéro d’identification
 
 Description
@@ -6923,6 +6708,40 @@ Adalia bipunctata
 Amblyseius barkeri (mackenziei)
 Amblyseius californicus
 Amblyseius degenerans
+
+Coléoptères prédateurs
+Acariens prédateurs
+Acariens prédateurs
+Acariens prédateurs
+
+Insectes
+Acariens
+Acariens
+Acariens
+
+insecticide
+insecticide
+insecticide
+insecticide
+
+Partie C:
+
+84
+
+Macro-organismes
+
+916.161
+
+O sur les produits phytosanitaires
+
+Nom commun, numéro d’identification
+
+Description
+
+Organisme
+
+Type d’action exercée/ Conditions spécifiques
+
 Anisopteromalus calandrae
 Anthocoris nemoralis
 Aphelinus abdominalis
@@ -6942,11 +6761,11 @@ Eretmocerus mundus
 Feltiella acarisuga
 Habrobracon hebetor
 Heterorhabditis bacteriophora
+Heterorhabditis megidis
+Heterorhabditis sp.
+Hypoaspis aculeifer
+Lariophagus distinguendus
 
-Coléoptères prédateurs
-Acariens prédateurs
-Acariens prédateurs
-Acariens prédateurs
 Hyménoptères parasites
 Punaises prédatrices
 Hyménoptères parasites
@@ -6966,11 +6785,11 @@ Hyménoptères parasites
 Cécidomyies prédatrices
 Hymenoptères parasites
 Nématodes entomoparasitiques
+Nématodes entomoparasitiques
+Nématodes entomoparasitiques
+Acariens prédateurs
+Hymenoptères parasites
 
-Insectes
-Acariens
-Acariens
-Acariens
 Insectes
 Insectes
 Insectes
@@ -6990,6 +6809,10 @@ Insectes
 Insectes
 Insectes
 Nématodes
+Nématodes
+Nématodes
+Acariens
+Insectes
 
 insecticide
 insecticide
@@ -7015,11 +6838,11 @@ insecticide
 insecticide
 insecticide
 
-86
+85
 
 916.161
 
-O sur les produits phytosanitaires
+Production agricole
 
 Nom commun, numéro d’identification
 
@@ -7029,10 +6852,6 @@ Organisme
 
 Type d’action exercée/ Conditions spécifiques
 
-Heterorhabditis megidis
-Heterorhabditis sp.
-Hypoaspis aculeifer
-Lariophagus distinguendus
 Leptomastidea abnormis
 Leptomastix dactylopii
 Macrolophus pigmaeus
@@ -7052,11 +6871,10 @@ Steinernema carpocapsae all strain
 Steinernema feltiae
 Stratiolaelaps scimitus
 Trichogramma brassicae Bezdenko
+Trichogramma cacoeciae
+Trichogramma evanescens
+Typhlodromips swirskii
 
-Nématodes entomoparasitiques
-Nématodes entomoparasitiques
-Acariens prédateurs
-Hymenoptères parasites
 Hyménoptères parasites
 Hyménoptères parasites
 Punaises prédatrices
@@ -7064,10 +6882,6 @@ Hyménoptères parasites
 Hyménoptères parasites
 Acariens prédateurs
 
-Nématodes
-Nématodes
-Acariens
-Insectes
 Insectes
 Insectes
 Insectes
@@ -7075,10 +6889,6 @@ Insectes
 Insectes
 Acariens
 
-insecticide
-insecticide
-insecticide
-insecticide
 insecticide
 insecticide
 insecticide
@@ -7098,6 +6908,9 @@ Nématodes entomoparasitiques
 Nématodes entomoparasitiques
 Acariens prédateurs
 Hyménoptères parasites
+Hyménoptères parasites
+Hyménoptères parasites
+Acariens prédateurs
 
 Insectes
 Insectes
@@ -7111,6 +6924,9 @@ Nématodes
 Nématodes
 Acariens
 Insectes
+Insectes
+Insectes
+Acariens
 
 insecticide
 insecticide
@@ -7124,38 +6940,11 @@ insecticide
 insecticide
 insecticide
 insecticide
-
-87
-
-916.161
-
-Production agricole
-
-Nom commun, numéro d’identification
-
-Description
-
-Organisme
-
-Type d’action exercée/ Conditions spécifiques
-
-Trichogramma cacoeciae
-Trichogramma evanescens
-Typhlodromips swirskii
-
-Hyménoptères parasites
-Hyménoptères parasites
-Acariens prédateurs
-
-Insectes
-Insectes
-Acariens
-
 insecticide
 insecticide
 insecticide
 
-88
+86
 
 916.161
 
@@ -7230,7 +7019,7 @@ Règlement (UE) n° 231/2012 de la Commission du 9 mars 2012 établissant les sp
 146 Règlement d’exécution (UE) n° 1060/2013 de la Commission du 29 octobre 2013 concernant l’autorisation de la bentonite en tant qu’additif dans l’alimentation
 de toutes les espèces animales, version du JO L 289 du 31.10.2013, p. 33.
 
-89
+87
 
 916.161
 
@@ -7265,7 +7054,7 @@ Sur les ombellifères contre la mouche de la carotte
 Hydroxyde de calcium
 No CAS: 1305-62-0
 
-90
+88
 
 Denrée alimentaire au sens de la législation
 sur les denrées alimentaires
@@ -7312,7 +7101,7 @@ DFI du 16 décembre 2016 sur les boissons148.
 147
 148
 
-91
+89
 
 RS 817.024.1
 RS 817.022.12
@@ -7360,7 +7149,7 @@ des plantes destinées à la consommation humaine. Une
 utilisation sur des raisins de cuve est autorisée à condition que l’étiquette du vin produit porte les informations visées à l’art. 75, al. 1, let. e, de l’ordonnance du
 DFI du 16 décembre 2016 sur les boissons.
 
-92
+90
 
 916.161
 
@@ -7390,7 +7179,7 @@ Salix spp. cortex
 
 149
 
-93
+91
 
 Denrée alimentaire au sens de la législation
 sur les denrées alimentaires
@@ -7455,7 +7244,7 @@ Vin
 Vinaigre
 No CAS: 90132-02-8
 
-94
+92
 
 Utilisation seulement comme attractif pour le piégeage
 de masse
@@ -7476,11 +7265,9 @@ Nom commun, numéro d’identification
 
 no CAS
 
-1-methylcyclopropene (1-MCP)
 Aclonifène
 alpha-Cypermethrin
 Benzovindiflupyr
-Bifenthrine
 Bromadiolone
 Bromuconazole
 Chlortoluron
@@ -7488,8 +7275,6 @@ Cyproconazole
 Cyprodinil
 Difenoconazole
 Diflufenican
-Dimethoate
-Diquat
 Époxiconazole
 Étofenprox
 Étoxazole
@@ -7498,7 +7283,6 @@ Fludioxonil
 Flufenacet
 Flumioxazin
 Fluopicolide
-Fluquinconazole
 Haloxyfop-(R)-méthylester
 Imazamox
 Cuivre
@@ -7512,12 +7296,14 @@ Variante (sous forme de naphthenate): copper naphthenate
 Variante (sous forme d’octanate): copper octanoate
 Variante (sous forme d’oxychlorure): dicopper chloride trihydroxide
 Variante (sous forme de sulphate): copper(II) tetraoxosulfate
+Variante (hexahydroxysulphate de tétracuivre): cupric sulfate-tricupric hydroxide
+Lambda-Cyhalothrin
+Lenacile
+Metconazole
 
-3100-04-7
 74070-46-5
 67375-30-8
 1072957-71-1
-82657-04-3
 28772-56-7
 116255-48-2
 15545-48-9
@@ -7525,8 +7311,6 @@ Variante (sous forme de sulphate): copper(II) tetraoxosulfate
 121552-61-2
 119446-68-3
 83164-33-4
-60-51-5
-2764-72-9
 133855-98-8
 80844-07-1
 153233-91-1
@@ -7535,7 +7319,6 @@ Variante (sous forme de sulphate): copper(II) tetraoxosulfate
 142459-58-3
 103361-09-7
 239110-15-7
-136426-54-5
 72619-32-0
 114311-32-9
 12002-03-8
@@ -7546,7 +7329,11 @@ Variante (sous forme de sulphate): copper(II) tetraoxosulfate
 20543-04-8
 1332-40-7
 7758-98-7
-95
+1333-22-8
+91465-08-6
+2164-08-1
+125116-23-6
+93
 
 916.161
 
@@ -7556,12 +7343,6 @@ Nom commun, numéro d’identification
 
 no CAS
 
-Variante (hexahydroxysulphate de tétracuivre): cupric sulfate-tricupric hydroxide
-Lambda-Cyhalothrin
-Lenacile
-Lufenuron
-Metconazole
-Methomyl
 Methoxyfenozide
 Metribuzin
 Metsulfuron-methyl
@@ -7572,8 +7353,6 @@ Paclobutrazol
 Pendimethaline
 Pirimicarb
 Prochloraz
-Propiconazole
-Propoxycarbazone-sodium
 Prosulfuron
 Sulcotrione
 Tebuconazole
@@ -7582,15 +7361,6 @@ Thiacloprid
 Triazoxide
 Ziram
 
-1333-22-8
-
-96
-
-91465-08-6
-2164-08-1
-103055-07-8
-125116-23-6
-16752-77-5
 161050-58-4
 21087-64-9
 74223-64-6
@@ -7601,8 +7371,6 @@ Ziram
 40487-42-1
 23103-98-2
 67747-09-5
-60207-90-1
-181274-15-7
 94125-34-5
 99105-77-8
 107534-96-3
@@ -7610,6 +7378,8 @@ Ziram
 111988-49-9
 72459-58-6
 137-30-4
+
+94
 
 O sur les produits phytosanitaires
 
@@ -7661,7 +7431,7 @@ restrictions.
 Mise à jour selon le ch. II de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019
 (RO 2018 4199).
 
-97
+95
 
 916.161
 
@@ -7726,7 +7496,7 @@ concernant la mise sur le marché des produits phytopharmaceutiques et abrogeant
 154 Directive 2000/60/CE du Parlement européen et du Conseil du 23 octobre 2000 établissant un cadre pour une politique communautaire dans le domaine de l’eau, JO L 327 du
 22.12.2000, p. 1.
 
-98
+96
 
 O sur les produits phytosanitaires
 
@@ -7760,7 +7530,7 @@ Les baculovirus sont considérés comme étant à faible risque, à moins qu’i
 n’aient fait preuve, au niveau de la souche, d’effets néfastes sur les insectes
 non cibles.
 
-99
+97
 
 916.161
 
@@ -7785,7 +7555,7 @@ Nouvelle teneur selon le ch. I al. 2 de l’O du DEFR du 16 sept. 2016, en vigue
 1er nov. 2016 (RO 2016 3345).
 156 Cf. note de bas de page relative à l’art. 3, al. 2
 
-100
+98
 
 O sur les produits phytosanitaires
 
@@ -7802,7 +7572,7 @@ du règlement (CE) No 1107/2009157.
 
 Voir note relative à l’art. 3, al. 2
 
-101
+99
 
 916.161
 
@@ -7860,7 +7630,7 @@ qui en sont proposées ne sont pas fournies, ou
 
 158
 
-102
+100
 
 Mise à jour selon le ch. II al. 1 de l’O du 23 mai 2012 (RO 2012 3451), le ch. II de l’O du
 20 mai 2015 (RO 2015 1781), le ch. II de l’O du DEFR du 28 oct. 2015 (RO 2015 4555)
@@ -7934,7 +7704,7 @@ le marché des produits phytopharmaceutiques, version du JO L 93 du 3.4.2013, p.
 163 RS 813.11
 164 RS 455
 
-103
+101
 
 916.161
 
@@ -7988,7 +7758,7 @@ Service d’homologation
 166
 167
 
-104
+102
 
 RS 813.112.1
 RS 817.021.23
@@ -8054,7 +7824,7 @@ qui en sont proposées ne sont pas fournies, ou
 Mise à jour selon le ch. II al. 1 de l’O du 23 mai 2012 (RO 2012 3451), le ch. II de l’O du
 20 mai 2015 (RO 2015 1781) et le ch. II de l’O du DEFR du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4555).
 
-105
+103
 
 916.161
 2.
@@ -8077,7 +7847,6 @@ dans l’OBPL171, lorsqu’ils ont pour but de recueillir des données sur les p
 intéressant la santé humaine et animale ou l’environnement et/ou sur la sécurité dans
 ces domaines.
 3 L’information demandée doit comprendre la classification et l’étiquetage proposés
-
 du produit phytosanitaire conformément aux directives pertinentes.
 4 Dans des cas individuels, il peut être nécessaire de demander pour des produits
 
@@ -8118,7 +7887,7 @@ Règlement (UE) no 284/2013 de la Commission du 1er mars 2013 établissant les e
 3.4.2013, p. 85.
 174 RS 813.11
 
-106
+104
 
 916.161
 
@@ -8183,7 +7952,7 @@ RS 455
 RS 813.112.1
 Cf. note relative au ch. 2, al. 1.
 
-107
+105
 
 916.161
 
@@ -8201,15 +7970,12 @@ décrire certains risques particuliers susceptibles d’apparaître lors de l’
 produits phytosanitaires, les risques particuliers pour la santé humaine, la santé
 animale ou pour l’environnement sont signalés au moyen des phrases spécifiques
 mentionnées dans la présente annexe.
-2 Les dispositions de la présente annexe s’appliquent également aux produits phyto-
-
-pharmaceutiques contenant des micro-organismes, y compris des virus, en tant que
+2 Les dispositions de la présente annexe s’appliquent également aux produits phytopharmaceutiques contenant des micro-organismes, y compris des virus, en tant que
 substances actives. L’étiquetage de ces produits doit également être conforme aux
 dispositions concernant les essais relatifs à la sensibilisation cutanée et respiratoire
 figurant dans la partie B de l’annexe du règlement (UE) no 283/2013180 et dans la
 partie B de l’annexe du règlement (UE) no 284/2013181.
 3 Les produits phytosanitaires n’étant homologués que pour un usage déterminé,
-
 c’est au service d’homologation qu’il appartient de décider si l’apposition d’une
 phrase R (risques particuliers) particulière ou d’une phrase S (précautions à prendre)
 particulière est justifiée ou non. Ce faisant, sont pris en considération l’usage du
@@ -8246,7 +8012,7 @@ systémique chez l’homme après contact
 181
 182
 
-108
+106
 
 Mise à jour selon le ch. II al. 1 de l’O du 23 mai 2012 (RO 2012 3451), l’annexe ch. 4 de
 l’O du 7 nov. 2012 (RO 2012 6103), le ch. II de l’O du 20 mai 2015
@@ -8304,7 +8070,7 @@ de l’annexe 2, ch. 1, OChim.
 RO 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103, 2013 201
 3041, 2014 2073 3857
 
-109
+107
 
 916.161
 
@@ -8371,7 +8137,7 @@ Mise à jour selon le ch. II de l’O du 20 mai 2015, en vigueur depuis le 1er j
 (RO 2015 1781).
 185 RS 813.11
 
-110
+108
 
 916.161
 
@@ -8444,7 +8210,7 @@ risques pour l’utilisateur.
 RO 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103, 2013 201
 3041, 2014 2073 3857
 
-111
+109
 
 916.161
 
@@ -8530,7 +8296,7 @@ des usages désignés, que des mesures visant
 à réduire les risques sont nécessaires pour
 éviter des effets inacceptables.
 
-112
+110
 
 916.161
 
@@ -8622,7 +8388,7 @@ pollinisateurs. En fonction du type
 d’utilisation du produit phytosanitaire et
 d’autres dispositions réglementaires nationales pertinentes, le service d’homologation
 peut choisir la formulation appropriée pour
-113
+111
 
 916.161
 
@@ -8706,7 +8472,7 @@ l’anticoagulant, ainsi que
 son antidote doivent être
 mentionnés.
 
-114
+112
 
 916.161
 
@@ -8728,7 +8494,7 @@ pas les jeter dans les poubelles ni les décharges.
 Afin de prévenir l’empoisonnement secondaire des animaux, la phrase doit être utilisée pour tous les rodenticides contenant des
 anticoagulants comme substances actives.
 
-115
+113
 
 916.161
 
@@ -8795,7 +8561,7 @@ uniforme des exigences énoncées à l’art. 17 de la présente ordonnance par 
 services d’évaluation et par le service d’homologation et avec toute la rigueur voulue en matière de protection de la santé humaine et animale et de l’environnement.
 187
 
-116
+114
 
 Mise à jour selon le ch. I de l’O du DEFR du 9 juin 2017, en vigueur depuis le
 1er juil. 2017 (RO 2017 3501).
@@ -8834,14 +8600,11 @@ e.
 prennent en considération les autres éléments d’information d’ordre technique ou scientifique dont ils peuvent raisonnablement disposer et qui sont
 relatifs au rendement du produit phytosanitaire ou aux effets nuisibles potentiels du produit phytosanitaire, de ses composantes ou de ses résidus.
 
-3 Lorsque
-
-les données et les informations communiquées sont suffisantes pour
+3 Lorsque les données et les informations communiquées sont suffisantes pour
 permettre de mener à bien l’évaluation d’une des utilisations proposées, la demande
 est évaluée et une décision est prise pour ladite utilisation. Compte tenu des justifications avancées et des éclaircissements fournis ultérieurement, le service d’homologation rejette les demandes dont les lacunes des données d’accompagnement
 interdisent toute évaluation complète et toute décision fiable pour au moins une des
 utilisations proposées.
-
 4 Pendant le processus d’évaluation et de décision, le service d’homologation et les
 
 services d’évaluation concernés collaborent avec les demandeurs afin de résoudre
@@ -8870,25 +8633,21 @@ b.
 ils identifient et évaluent les dangers qu’il présente et apprécient les risques
 qu’il peut présenter pour l’homme, l’animal ou l’environnement.
 
-117
+115
 
 916.161
 
 Production agricole
 
 2 Les services d’évaluation veillent à ce que les évaluations des demandes portent
-
 effectivement sur les conditions concrètes d’utilisation proposées, et notamment sur
 le but de l’utilisation, le dosage du produit, le mode, la fréquence et le moment de
 son application, ainsi que la nature et la composition de la préparation. Ils tiennent
 également compte de toutes les conditions normales d’utilisation et des conséquences de celle-ci. Enfin, les services d’évaluation se fondent sur les principes du
 contrôle intégré chaque fois que celui-ci est possible.
 3 Lors de l’évaluation des demandes, les services d’évaluation tiennent compte des
-
 caractéristiques agronomiques, phytosanitaires, environnementales, y compris climatiques des zones d’utilisation.
-4 Dans l’interprétation des résultats de l’évaluation, les services d’évaluation tien-
-
-nent compte, le cas échéant, des éléments d’incertitude présentés par les informations obtenues pendant l’évaluation, de manière à réduire à un minimum le risque
+4 Dans l’interprétation des résultats de l’évaluation, les services d’évaluation tiennent compte, le cas échéant, des éléments d’incertitude présentés par les informations obtenues pendant l’évaluation, de manière à réduire à un minimum le risque
 d’omission, ou de sous-estimation de l’importance, d’effets nocifs ou néfastes. Dans
 le cadre du processus de décision, ils recherchent les données ou les points de décisions critiques, dont l’élément d’incertitude pourrait entraîner un classement erroné
 du risque présenté. La première évaluation effectuée se fonde sur les meilleures
@@ -8929,7 +8688,7 @@ Protection contre un organisme
 Lorsque l’utilisation proposée concerne la lutte ou la protection contre un organisme, les services d’évaluation étudient la possibilité que ledit organisme soit
 nuisible dans les conditions agronomiques, phytosanitaires, environnementales, y
 compris climatiques, de la zone de l’utilisation proposée.
-118
+116
 
 O sur les produits phytosanitaires
 
@@ -9016,7 +8775,7 @@ Utilisation en mélange
 
 Lorsque l’étiquette du produit exige ou recommande de l’utiliser en mélange avec
 d’autres produits phytosanitaires et/ou des adjuvants, les services d’évaluation
-119
+117
 
 916.161
 
@@ -9094,7 +8853,7 @@ phytosanitaire selon les conditions d’utilisation proposées, les services d�
 évaluent l’ampleur des effets négatifs sur les cultures suivantes. Cette évaluation
 s’effectue conformément au ch. 2.2.1.
 
-120
+118
 
 O sur les produits phytosanitaires
 
@@ -9138,7 +8897,6 @@ Du produit phytosanitaire
 Conditions d’utilisation
 
 1 Les services d’évaluation évaluent l’exposition de l’opérateur à la substance active
-
 et/ou aux éléments toxicologiquement pertinents du produit phytosanitaire susceptible de se produire dans les conditions d’utilisation proposées, et notamment le
 dosage, le mode d’application et les conditions climatiques, en s’appuyant, de préférence, sur des données réalistes relatives à ladite exposition et, si celles-ci ne sont
 pas disponibles, en se servant d’un modèle de calcul approprié et validé.
@@ -9159,7 +8917,7 @@ b.
 les autres renseignements pertinents sur les substances actives, tels que les
 propriétés physiques et chimiques;
 
-121
+119
 
 916.161
 
@@ -9186,9 +8944,7 @@ mélange du produit,
 9. le volume minimal d’application par pulvérisation indiqué sur l’étiquette,
 10. le nombre et le calendrier des applications.
 
-3 Cette évaluation s’effectue pour chaque type de méthode et d’équipement d’appli-
-
-cation proposé pour l’utilisation du produit phytosanitaire, ainsi que pour les différentes sortes et dimensions de récipients utilisés, compte tenu des opérations de
+3 Cette évaluation s’effectue pour chaque type de méthode et d’équipement d’application proposé pour l’utilisation du produit phytosanitaire, ainsi que pour les différentes sortes et dimensions de récipients utilisés, compte tenu des opérations de
 mélange, de chargement et d’application du produit ainsi que du nettoyage et de
 l’entretien de routine de l’équipement d’application.
 
@@ -9239,7 +8995,7 @@ b.
 
 le confort, compte tenu des contraintes physiques et des conditions climatiques.
 
-122
+120
 
 O sur les produits phytosanitaires
 
@@ -9314,7 +9070,7 @@ a.
 les données relatives à la bonne pratique agricole proposée, y compris les
 données concernant l’application prévues à l’annexe 6, ch. 2, et les intervalles à prévoir avant la récolte pour les utilisations proposées ou, dans le
 cas d’utilisations après la récolte, les périodes de rétention ou d’entreposage;
-123
+121
 
 916.161
 
@@ -9384,7 +9140,7 @@ produits végétaux traités destinés à leur alimentation.
 
 188
 
-124
+122
 
 Voir note relative à l’art. 86, al. 1, let. a
 
@@ -9458,7 +9214,7 @@ comme étant des espèces chimiques provenant de pesticides utilisés selon la b
 sensiblement la nature chimique desdits résidus. Ces résidus non extractibles sont réputés
 exclure tous fragments par transformation métabolique en produits naturels.
 
-125
+123
 
 916.161
 
@@ -9524,7 +9280,7 @@ Sort et diffusion dans les eaux superficielles
 
 1 Les services d’évaluation apprécient la possibilité que le produit phytosanitaire
 
-entre en contact avec les eaux superficielles dans les conditions d’utilisation proposées; si cette possibilité est réelle, ils évaluent, à l’aide d’un modèle de calcul appro126
+entre en contact avec les eaux superficielles dans les conditions d’utilisation proposées; si cette possibilité est réelle, ils évaluent, à l’aide d’un modèle de calcul appro124
 
 O sur les produits phytosanitaires
 
@@ -9535,7 +9291,6 @@ terme de la substance active, des métabolites et des produits de dégradation e
 réaction qui devrait se produire dans les eaux superficielles de la zone d’utilisation
 envisagée après l’application du produit phytosanitaire selon les conditions proposées.
 2 Les services d’évaluation appuient particulièrement leur évaluation sur les résultats
-
 des études de mobilité et de persistance dans le sol ainsi que les informations sur le
 ruissellement et l’entraînement, telles que prévues aux annexes 5 et 6, ch. 2.
 3 Cette évaluation prend également en compte les éléments d’information suivants:
@@ -9591,7 +9346,7 @@ Volatilisation
 
 dissipe dans l’air dans les conditions d’utilisation proposées; si cette possibilité est
 réelle, ils effectuent la meilleure évaluation possible, au besoin à l’aide d’un modèle
-127
+125
 
 916.161
 
@@ -9654,7 +9409,7 @@ long terme, et notamment pour la reproduction, auquel ces organismes pourraient
 
 a.
 
-128
+126
 
 les renseignements spécifiques relatifs aux études toxicologiques consacrées
 aux mammifères et aux effets sur les oiseaux et autres vertébrés terrestres
@@ -9724,7 +9479,7 @@ les autres éléments d’information pertinents sur la substance active tels qu
 6. la biodégradation dans les systèmes aquatiques, en particulier la biodégradabilité du produit,
 7. la vitesse de photodégradation et l’identité des produits de dégradation,
 8. le taux d’hydrolyse en fonction du pH et l’identité des produits de dégradation;
-129
+127
 
 916.161
 
@@ -9803,7 +9558,7 @@ tous les éléments d’information sur le produit phytosanitaire qui sont prév
 à l’annexe 6, ch. 2, et notamment ceux relatifs à la toxicité pour les abeilles
 communes;
 
-130
+128
 
 O sur les produits phytosanitaires
 
@@ -9871,7 +9626,7 @@ le cas échéant, les autres utilisations autorisées, dans la zone d’utilisat
 proposée, de produits phytosanitaires contenant la même substance active ou
 produisant les mêmes résidus.
 
-131
+129
 
 916.161
 
@@ -9949,7 +9704,7 @@ Risques pour l’activité microbienne dans le sol
 entre le produit phytosanitaire et le sol dans les conditions d’utilisation proposées,
 les services d’évaluation évaluent l’impact de ladite utilisation sur l’activité micro-
 
-132
+130
 
 O sur les produits phytosanitaires
 
@@ -10024,7 +9779,7 @@ Analyse des résidus
 
 bolites et produits de dégradation ou de réaction résultant des utilisations autorisées
 du produit phytosanitaire qui ont une incidence sur le plan toxicologique, écotoxicologique ou environnemental.
-133
+131
 
 916.161
 
@@ -10094,7 +9849,7 @@ les données relatives aux propriétés physiques et chimiques du produit phytos
 
 190
 
-134
+132
 
 Manual on Development and Use of FAO Specifications for Plant Protection Products.
 Fifth Edition, prepared by the Group on Specifications of the FAO panel of Experts on
@@ -10130,7 +9885,6 @@ agronomiques, phytosanitaires, environnementales imposées dans les zones d’ut
 les amener à établir des conditions et restrictions d’emploi, voire à exclure certaines
 zones du territoire national de l’autorisation d’emploi.
 3 Les services d’évaluation veillent à ce que les doses et le nombre d’applications
-
 autorisés représentent les valeurs minimales nécessaires pour obtenir l’effet désiré,
 même lorsque des valeurs supérieures n’entraîneraient pas de risques inacceptables
 pour la santé humaine ou animale ou pour l’environnement. Les valeurs autorisées
@@ -10154,7 +9908,7 @@ lorsqu’une ou plusieurs exigences spécifiques du processus décisionnel visé
 phytosanitaire dans les conditions proposées l’emportent sur ses effets négatifs possibles. Les limitations éventuelles dans l’utilisation du produit, liées
 au non-respect de certaines des exigences précitées, doivent être mentionnées sur l’étiquette, et le non-respect des exigences énoncées au ch. 2.7 ne
 peut compromettre la bonne utilisation du produit. Ces avantages peuvent:
-135
+133
 
 916.161
 1.
@@ -10217,7 +9971,7 @@ base de l’expérience et de l’acquis scientifique dans les conditions agrono
 phytosanitaires, environnementales, y compris climatiques, normales des zones
 d’utilisation proposées ou que les autres effets recherchés ne sont pas jugés bénéfiques dans lesdites conditions, aucune autorisation ne doit être accordée pour les
 utilisations en cause.
-136
+134
 
 O sur les produits phytosanitaires
 
@@ -10281,7 +10035,7 @@ Effets phytotoxiques
 Au moment de la récolte, le rendement ne doit pas subir de réduction due aux effets
 phytotoxiques qui le ramène en-deçà du niveau qui pourrait être atteint sans utilisation du produit phytosanitaire, sauf si la réduction est compensée par d’autres avantages tels qu’une amélioration qualitative des végétaux ou produits végétaux traités.
 
-137
+135
 
 916.161
 
@@ -10356,7 +10110,7 @@ signes de souffrance manifeste.
 
 souffrances inutiles soient infligées aux animaux cibles.
 
-138
+136
 
 O sur les produits phytosanitaires
 
@@ -10371,9 +10125,7 @@ Impact du produit phytosanitaire
 
 la manipulation et l’application du produit phytosanitaire dans les conditions d’utilisation proposées (et notamment le dosage et le mode d’application) dépasse le
 NAEO.
-2 En outre, la délivrance de l’autorisation est subordonnée au respect de la concen-
-
-tration maximale établie pour la substance active et/ou les composants toxiques du
+2 En outre, la délivrance de l’autorisation est subordonnée au respect de la concentration maximale établie pour la substance active et/ou les composants toxiques du
 produit en application de l’ordonnance du DFI du 16 décembre 2016 sur les limites
 maximales applicables aux résidus de pesticides présents dans ou sur les produits
 d’origine végétale ou animale191.
@@ -10408,7 +10160,7 @@ Les périodes d’attente et de réintroduction de sécurité et autres précaut
 
 RS 817.021.23
 
-139
+137
 
 916.161
 
@@ -10441,7 +10193,6 @@ actives.
 
 9CI-2.4.2.3 DJA
 1 Dans les cas visés aux ch. 2.4.2.2, al. 1 et 2, toute demande d’autorisation doit être
-
 accompagnée d’une évaluation du risque qui s’appuie sur l’hypothèse d’exposition
 la plus défavorable des consommateurs, mais fondée sur la bonne pratique agricole.
 2 Compte tenu de toutes les utilisations officielles, l’utilisation proposée ne doit pas
@@ -10457,7 +10208,7 @@ Lorsque les végétaux ou produits végétaux traités sont destinés à l’ali
 animaux, les résidus présents ne doivent pas avoir d’impact néfaste sur la santé des
 animaux.
 
-140
+138
 
 O sur les produits phytosanitaires
 
@@ -10484,7 +10235,6 @@ lors d’essais en laboratoire, forment des résidus non extractibles dans des
 proportions supérieures à 70 % de la dose initiale après cent jours et présentent un taux de minéralisation inférieur à 5 % en cent jours.
 
 2 Une autorisation peut toutefois être accordée s’il est établi scientifiquement que,
-
 dans les conditions pertinentes de terrain, l’accumulation dans le sol est insuffisante
 pour provoquer une teneur en résidus inacceptable dans les cultures ultérieures et
 qu’il ne se produit pas d’effets phytotoxiques inacceptables sur les cultures ultérieures ni d’impact inacceptable sur des espèces non visées, conformément aux
@@ -10498,10 +10248,10 @@ pas aux exigences de l’annexe 2, ch. 22, OEaux192.
 
 9CI-2.5.1.3 Sort et comportement dans les eaux superficielles
 1 Il n’est pas accordé d’autorisation si, après utilisation du produit phytosanitaire
-
 dans les conditions proposées, la concentration prévisible de la substance active, des
 métabolites pertinents ou des produits pertinents de dégradation ou de réaction dans
 les eaux superficielles:
+
 a.
 
 ne satisfait pas aux exigences visées à l’annexe 2, ch. 22, OEaux lorsque les
@@ -10523,7 +10273,7 @@ probabilité de contamination accidentelle des eaux superficielles.
 
 RS 814.201
 
-141
+139
 
 916.161
 
@@ -10554,8 +10304,8 @@ l’absence d’effets directs ou indirects inacceptables après utilisation du 
 
 9CI-2.5.2.2 Risques pour les organismes aquatiques
 1 Il n’est pas accordé d’autorisation en cas d’exposition potentielle des organismes
-
 aquatiques si:
+
 a.
 
 le ratio toxicité/exposition pour les poissons et la daphnie est inférieur à 100
@@ -10581,7 +10331,7 @@ orale sont supérieurs à 50, à moins qu’une évaluation appropriée du risqu
 n’établisse concrètement que l’utilisation du produit phytosanitaire dans les conditions proposées n’a pas d’impact inacceptable sur les larves, le comportement des
 abeilles et la survie et le développement de la colonie.
 
-142
+140
 
 O sur les produits phytosanitaires
 
@@ -10635,7 +10385,7 @@ significatifs du point de vue toxicologique, écotoxicologique ou environnementa
 
 écart type relatif inférieur ou égal à 20 %.
 
-143
+141
 
 916.161
 
@@ -10721,7 +10471,7 @@ Lorsqu’aucune norme FAO appropriée n’est disponible
 Lorsqu’il n’existe pas de norme FAO appropriée, les propriétés physiques et chimiques du produit phytosanitaire doivent satisfaire aux exigences suivantes:
 a.
 
-144
+142
 
 Propriétés chimiques:
 La différence entre le contenu déclaré et le contenu réel de la substance active du produit phytosanitaire ne doit pas dépasser les tolérances suivantes,
@@ -10797,7 +10547,7 @@ Principes spécifiques
 
 Processus décisionnel
 
-145
+143
 
 916.161
 
@@ -10827,8 +10577,8 @@ que les évaluations et les décisions relatives à l’autorisation des produit
 traduisent par l’application des exigences énoncées à l’art. 17 de la présente ordonnance avec un haut niveau de protection de la santé humaine ou animale et de
 l’environnement.
 2 Lors de l’évaluation des demandes en vue de l’octroi des autorisations, les services
-
 d’évaluation et d’homologation:
+
 a.
 
 s’assurent que les dossiers fournis sur les produits phytosanitaires microbiens sont conformes aux exigences de l’annexe 6, ch. 3, au plus tard au
@@ -10856,7 +10606,7 @@ prennent en considération d’autres éléments d’information d’ordre techn
 ou scientifique pertinents dont ils peuvent raisonnablement disposer et qui
 sont relatifs au rendement du produit phytosanitaire ou aux effets nocifs potentiels du produit phytosanitaire, de ses composants ou de ses métabolites/toxines.
 
-146
+144
 
 O sur les produits phytosanitaires
 
@@ -10886,7 +10636,6 @@ qui satisfait à toutes les exigences de l’annexe 6, ch. 3.
 sus d’évaluation et de décision doivent être fondés sur des principes scientifiques, de
 préférence reconnus sur le plan international, ainsi que sur l’avis d’experts.
 7 Un produit phytosanitaire microbien peut contenir des micro-organismes viables et
-
 non viables (y compris des virus) et des substances de formulation. Il peut également
 contenir les métabolites/toxines pertinents produits au cours de la croissance, des
 résidus du milieu de croissance et des contaminants microbiens. Le micro-organisme, les métabolites/toxines pertinents et le produit phytosanitaire ainsi que le
@@ -10896,7 +10645,6 @@ faire l’objet d’une évaluation.
 
 été communiqués au comité permanent de la chaîne alimentaire et de la santé animale.
 9 En ce qui concerne les micro-organismes génétiquement modifiés, il y a lieu de
-
 tenir compte de l’ODE193 L’évaluation menée à bien dans le cadre de cette ordonnance doit être fournie et prise en considération.
 10 Définitions et explication de termes de microbiologie:
 
@@ -10914,7 +10662,7 @@ une période de latence (jours ou semaines) et qui réagit d’une manière dé-
 
 RS 814.911
 
-147
+145
 
 916.161
 
@@ -10984,7 +10732,7 @@ l.
 invasion: l’entrée d’un micro-organisme dans le corps de l’hôte (par
 exemple, pénétration effective du tégument, des cellules épithéliales de
 
-148
+146
 
 O sur les produits phytosanitaires
 
@@ -11057,7 +10805,7 @@ l’environnement de l’utilisation d’un produit phytosanitaire microbien. L�
 est également réalisée pour identifier la nécessité de prendre des mesures pour gérer
 les risques ainsi que pour déterminer et recommander des mesures appropriées.
 
-149
+147
 
 916.161
 
@@ -11119,7 +10867,6 @@ ils évaluent la performance en termes d’efficacité et de phytotoxicité/path
 demande d’autorisation.
 
 2 La qualité/méthodologie des essais, lorsqu’il n’existe pas de méthodes d’essais
-
 normalisées, doit être évaluée et les caractéristiques ci-après doivent, lorsqu’elles
 sont disponibles, être analysées: pertinence, représentativité, sensibilité, spécificité,
 reproductibilité, validations interlaboratoires, prévisibilité.
@@ -11129,7 +10876,7 @@ compte, le cas échéant, des éléments d’incertitude potentiels contenus dan
 informations obtenues pendant l’évaluation, de manière à réduire au minimum le
 risque de non-détection d’effets nocifs ou de sous-estimation de leur importance.
 Dans le cadre du processus de décision, les États membres recherchent les données
-150
+148
 
 O sur les produits phytosanitaires
 
@@ -11137,14 +10884,11 @@ O sur les produits phytosanitaires
 
 ou les éléments de décision déterminants, pour lesquels l’élément d’incertitude
 pourrait entraîner un classement erroné du risque.
-4 La première évaluation effectuée se fonde sur les meilleures données ou estima-
-
-tions disponibles reflétant les conditions réalistes d’utilisation du produit phytosanitaire. Elle doit être suivie d’une nouvelle évaluation, tenant compte des éléments
+4 La première évaluation effectuée se fonde sur les meilleures données ou estimations disponibles reflétant les conditions réalistes d’utilisation du produit phytosanitaire. Elle doit être suivie d’une nouvelle évaluation, tenant compte des éléments
 d’incertitude potentiels des données critiques et d’une série de conditions
 d’utilisation probables et fournissant une approche réaliste du cas le plus défavorable, afin de déterminer si la première évaluation aurait pu être significativement
 différente.
 5 Les services d’évaluation évaluent chaque produit phytosanitaire microbien pour
-
 lequel une autorisation est demandée – l’information évaluée pour le microorganisme peut être prise en considération. Les services d’évaluation doivent tenir
 compte du fait que tout coformulant pourrait avoir une incidence sur les caractéristiques du produit phytosanitaire par comparaison avec le micro-organisme.
 6 Lors de l’évaluation des demandes et de l’octroi des autorisations, les services
@@ -11193,7 +10937,7 @@ contiennent des orientations indiquant quand et comment certaines informations
 doivent être présentées ainsi que les procédures à suivre pour la préparation et
 l’évaluation d’un dossier. Ces orientations doivent être respectées.
 
-151
+149
 
 916.161
 
@@ -11214,7 +10958,6 @@ Identité du micro-organisme contenu dans le produit
 phytosanitaire
 
 1 L’identité du micro-organisme doit être clairement établie. Il convient de faire en
-
 sorte que les données appropriées soient fournies, afin de permettre la vérification de
 l’identité du micro-organisme au niveau de la souche contenue dans le produit
 phytosanitaire.
@@ -11254,7 +10997,7 @@ période de croissance puis tendre vers celle du niveau de base naturel.
 nement. Les services d’évaluation doivent tenir compte notamment des principes
 suivants:
 
-152
+150
 
 O sur les produits phytosanitaires
 
@@ -11281,9 +11024,7 @@ d.
 
 les propriétés des virus, en particulier, peuvent changer rapidement, y compris leur virulence.
 
-2 Dès lors il convient d’évaluer, le cas échéant, les informations relatives à la stabi-
-
-lité génétique du micro-organisme dans les conditions environnementales d’utilisation prévues ainsi que les informations concernant la capacité du micro-organisme
+2 Dès lors il convient d’évaluer, le cas échéant, les informations relatives à la stabilité génétique du micro-organisme dans les conditions environnementales d’utilisation prévues ainsi que les informations concernant la capacité du micro-organisme
 à transférer du matériel génétique à d’autres organismes et les informations relatives
 à la stabilité des caractères codés.
 
@@ -11334,7 +11075,7 @@ tenu des caractéristiques et propriétés décrites aux lettres a et b:
 a.
 
 La capacité d’un micro-organisme à se révéler pathogène pour des organismes non-cibles (homme, animaux et autres organismes non-cibles) doit
-153
+151
 
 916.161
 
@@ -11387,7 +11128,7 @@ b.
 lorsqu’il n’existe pas de norme de la FAO adéquate, toutes les propriétés
 physiques et chimiques pertinentes pour la formulation, qui sont visées dans
 
-154
+152
 
 O sur les produits phytosanitaires
 
@@ -11444,7 +11185,7 @@ Les services d’évaluation évaluent, compte tenu des conditions agronomiques,
 phytosanitaires et environnementales (y compris climatiques), l’éventualité d’un
 dommage, d’une perte ou d’un inconvénient majeurs dans la zone de l’utilisation
 proposée si le produit phytosanitaire n’y était pas utilisé.
-155
+153
 
 916.161
 
@@ -11526,7 +11267,7 @@ application présente des avantages cohérents et bien précis dans les conditio
 agronomiques, phytosanitaires et environnementales (y compris climatiques) de la
 zone de l’utilisation proposée.
 
-156
+154
 
 O sur les produits phytosanitaires
 
@@ -11579,13 +11320,13 @@ conformément à l’étiquette du produit phytosanitaire, il convient de
 l’utiliser en mélange avec d’autres produits phytosanitaires et/ou des adjuvants, les
 services d’évaluation soumettent les informations fournies concernant ce mélange
 aux évaluations visées aux points 2.4.3 à 2.4.5.
-2 Lorsque, conformément à l’étiquette du produit phytosanitaire, il est recommandé
 
+2 Lorsque, conformément à l’étiquette du produit phytosanitaire, il est recommandé
 de l’utiliser en mélange avec d’autres produits phytosanitaires et/ou adjuvants, les
 services d’évaluation apprécient l’opportunité du mélange et de ses conditions
 d’utilisation.
 
-157
+155
 
 916.161
 
@@ -11653,7 +11394,7 @@ d.
 
 l’exactitude des méthodes proposées aux concentrations adéquates;
 
-158
+156
 
 O sur les produits phytosanitaires
 
@@ -11739,7 +11480,7 @@ l’importance des interférences;
 d.
 
 la capacité à quantifier des méthodes proposées.
-159
+157
 
 916.161
 
@@ -11802,7 +11543,7 @@ Les services d’évaluation évaluent l’exposition des opérateurs au micro-o
 et/ou aux composés toxicologiques pertinents du produit phytosanitaire (par ex. leurs
 métabolites/toxines, le milieu de croissance résiduel, les contaminants et coformulants), qui est susceptible d’intervenir dans les conditions d’utilisation prévues
 (incluant en particulier la dose, le mode d’application et les conditions climatiques).
-160
+158
 
 O sur les produits phytosanitaires
 
@@ -11842,7 +11583,7 @@ que:
 et le mélange du produit phytosanitaire,
 – les mesures de réduction de l’exposition recommandées,
 – les vêtements de protection recommandés,
-161
+159
 
 916.161
 
@@ -11907,7 +11648,7 @@ d.
 
 le type de fermeture;
 
-162
+160
 
 O sur les produits phytosanitaires
 
@@ -11967,7 +11708,7 @@ cours de l’utilisation pratique.
 La toxicité de certains métabolites/toxines ne peut être appréciée que s’il est
 démontré que les animaux testés sont effectivement exposés à ces métabolites/toxines;
 
-163
+161
 
 916.161
 
@@ -12029,7 +11770,7 @@ c.
 la stabilité des résidus non viables pertinents (y compris les effets de facteurs
 comme la température, les rayons ultraviolets, le pH et la présence de certaines substances),
 
-164
+162
 
 O sur les produits phytosanitaires
 
@@ -12063,10 +11804,10 @@ plantes provenant de micro-organismes apparaissant naturellement.
 
 produits de dégradation en tenant compte, en particulier, des informations spécifiques fournies conformément aux ch. 3 des annexes 5 et 6.
 3 Lorsque des résidus non viables ou leurs produits de dégradation sont considérés
-
 comme pertinents d’un point de vue toxicologique pour l’homme et/ou les animaux,
 et lorsque l’exposition n’est pas jugée négligeable, les niveaux réels dans ou sur les
 parties comestibles des cultures traitées doivent être déterminés en prenant en considération:
+
 a.
 
 les méthodes d’analyse des résidus non viables,
@@ -12105,7 +11846,7 @@ d.
 
 la présence naturelle du micro-organisme (et/ou d’un micro-organisme apparenté),
 
-165
+163
 
 916.161
 
@@ -12150,10 +11891,9 @@ les propriétés biologiques du micro-organisme (par ex. la spécificité de
 l’hôte).
 
 Il convient de traiter les différents stades de développement/cycles de vie du microorganisme.
-3 Si des résidus viables sont considérés comme pertinents d’un point de vue toxico-
-
-logique pour l’homme et/ou les animaux, et si l’exposition n’est pas jugée négligeable, les niveaux réels dans/sur les parties comestibles des cultures traitées doivent
+3 Si des résidus viables sont considérés comme pertinents d’un point de vue toxicologique pour l’homme et/ou les animaux, et si l’exposition n’est pas jugée négligeable, les niveaux réels dans/sur les parties comestibles des cultures traitées doivent
 être déterminés en prenant en considération:
+
 a.
 
 les méthodes d’analyse des résidus viables,
@@ -12177,7 +11917,7 @@ crobiennes concernées doivent être prises en considération.
 
 organisme et de ses métabolites/toxines résiduels, ainsi que sur les utilisations prévues du micro-organisme, constituent la base de l’évaluation du devenir et du comportement dans l’environnement. Il importe de tenir compte du mode d’action du
 micro-organisme.
-166
+164
 
 O sur les produits phytosanitaires
 
@@ -12202,7 +11942,9 @@ Risque pour les eaux
 
 souterraines, des eaux superficielles et des eaux potables dans les conditions prévues
 d’utilisation du produit phytosanitaire.
-2 Dans l’évaluation globale, les services d’évaluation accordent une attention particulière aux effets nocifs potentiels sur les êtres humains dus à une contamination des
+2 Dans l’évaluation globale, les services d’évaluation accordent une attention parti-
+
+culière aux effets nocifs potentiels sur les êtres humains dus à une contamination des
 eaux souterraines lorsque la substance active est appliquée dans des régions connaissant des conditions de vulnérabilité, telles que des zones de production d’eau alimentaire.
 
 9BII-2.7.2
@@ -12251,7 +11993,7 @@ le cas échéant, les autres usages autorisés, dans la zone d’utilisation pro
 
 Voir note relative à l’art. 86, al. 1, let a
 
-167
+165
 
 916.161
 
@@ -12308,15 +12050,12 @@ le cas échéant, les autres usages autorisés, dans la zone d’utilisation pro
 Effets sur les organismes non-cibles et exposition de
 ceux-ci
 
-1 Les informations sur l’écologie du micro-organisme et ses effets sur l’environ-
-
-nement doivent être évaluées ainsi que, si possible, les niveaux d’exposition et les
+1 Les informations sur l’écologie du micro-organisme et ses effets sur l’environnement doivent être évaluées ainsi que, si possible, les niveaux d’exposition et les
 effets de ses métabolites/toxines pertinents. Une évaluation globale, permettant
 d’apprécier les risques pour l’environnement que le produit phytosanitaire peut
 causer, est nécessaire; elle prend en compte les niveaux normaux d’exposition aux
 micro-organismes, à la fois dans l’environnement et dans le corps des organismes.
 2 Les services d’évaluation évaluent la possibilité d’une exposition d’organismes
-
 non-cibles dans les conditions d’utilisation prévues et, si cette possibilité est réelle,
 ils évaluent le risque pour les organismes non-cibles concernés.
 3 Le cas échéant, une évaluation de l’infectiosité et de la pathogénicité est néces-
@@ -12326,7 +12065,7 @@ pas exposés.
 4 Pour évaluer la possibilité d’exposition, il convient également de tenir compte des
 
 informations suivantes:
-168
+166
 
 O sur les produits phytosanitaires
 
@@ -12388,9 +12127,9 @@ aviaire.
 9BII-2.8.1.2 Effets toxiques en raison de l’action de toxines ou de
 coformulants
 1 Un produit phytosanitaire peut donner lieu à des effets toxiques en raison de
-
 l’action de toxines ou de coformulants. Pour l’évaluation de tels effets, il convient de
 prendre en considération les informations suivantes:
+
 a.
 
 les études sur la toxicité pour les mammifères;
@@ -12411,7 +12150,7 @@ l’évaluation doit inclure un calcul des ratios toxicité/exposition exprimés
 du quotient de la valeur DL50 et de l’exposition prévue exprimée en milligrammes
 par kilogramme de poids corporel.
 
-169
+167
 
 916.161
 
@@ -12443,9 +12182,9 @@ les études sur la toxicité, la pathogénicité et l’infectiosité.
 9BII-2.8.2.2 Effets toxiques en raison de l’action de toxines ou de
 coformulants
 1 Un produit phytosanitaire peut donner lieu à des effets toxiques en raison de
-
 l’action de toxines ou de coformulants. Pour l’évaluation de tels effets, il convient de
 prendre en considération les informations suivantes:
+
 a.
 
 les études sur la toxicité pour les organismes aquatiques;
@@ -12485,7 +12224,7 @@ c.
 
 les études sur la toxicité, la pathogénicité et l’infectiosité.
 
-170
+168
 
 O sur les produits phytosanitaires
 
@@ -12494,9 +12233,9 @@ O sur les produits phytosanitaires
 9BII-2.8.3.2 Effets toxiques en raison de l’action de toxines ou de
 coformulants
 1 Un produit phytosanitaire peut donner lieu à des effets toxiques en raison de
-
 l’action de toxines ou de coformulants. Pour l’évaluation de tels effets, il convient de
 prendre en considération les informations suivantes:
+
 a.
 
 les études sur la toxicité pour les abeilles;
@@ -12540,9 +12279,9 @@ communes et autres arthropodes.
 9BII-2.8.4.2 Effets toxiques en raison de l’action de toxines ou de
 coformulants
 1 Un produit phytosanitaire peut donner lieu à des effets toxiques en raison de
-
 l’action de toxines ou de coformulants. Pour l’évaluation de tels effets, il convient de
 prendre en considération les informations suivantes:
+
 a.
 
 les études sur la toxicité pour les arthropodes;
@@ -12562,7 +12301,7 @@ une mortalité ou des signes d’intoxication sont observés dans les essais,
 l’évaluation doit inclure un calcul des ratios toxicité/exposition exprimés sur la base
 du quotient de la valeur TE50 (taux effectif) et de l’exposition prévue.
 
-171
+169
 
 916.161
 
@@ -12596,9 +12335,9 @@ terre.
 9BII-2.8.5.2 Effets toxiques en raison de l’action de toxines ou de
 coformulants
 1 Un produit phytosanitaire peut donner lieu à des effets toxiques en raison de
-
 l’action de toxines ou coformulants. Pour l’évaluation de tels effets, il convient de
 prendre en considération les informations suivantes:
+
 a.
 
 les études sur la toxicité pour les vers de terre;
@@ -12640,7 +12379,7 @@ les autres propriétés biologiques.
 qu’il peut être prouvé qu’une véritable évaluation des risques peut être réalisée sur la
 base des informations disponibles.
 
-172
+170
 
 O sur les produits phytosanitaires
 
@@ -12685,7 +12424,6 @@ Processus décisionnel
 Principes généraux
 
 1 Le cas échéant, le service d’homologation assortit les autorisations qu’ils accordent
-
 de conditions ou de restrictions. La nature et la sévérité de ces conditions ou de ces
 restrictions doivent être déterminées par la nature et l’ampleur des avantages et des
 risques auxquels on peut s’attendre et y être adaptées.
@@ -12695,13 +12433,13 @@ autorisations tiennent compte des conditions agronomiques, phytosanitaires et en
 considérations peuvent l’ amener à établir des conditions et restrictions d’utilisation,
 voire à exclure de l’autorisation certaines zones.
 3 Le service d’homologation veille à ce que les quantités autorisées en termes de
-
 doses et de nombre d’applications autorisés représentent les valeurs minimales
 nécessaires pour obtenir l’effet désiré, même lorsque des valeurs supérieures
 n’entraîneraient pas de risques inacceptables pour la santé humaine ou animale ou
 pour l’environnement. Les quantités autorisées doivent être modulées en fonction
 des conditions agronomiques, phytosanitaires, environnementales, y compris climatiques, des diverses zones pour lesquelles une autorisation est accordée et y être
-173
+
+171
 
 916.161
 
@@ -12710,7 +12448,6 @@ Production agricole
 adaptées. Toutefois, les doses à utiliser et le nombre d’applications ne doivent pas
 produire d’effets indésirables, tels que le développement d’une résistance.
 4 Le service d’homologation veille à ce que les décisions respectent les principes de
-
 la lutte intégrée contre les organismes nuisibles lorsque le produit phytosanitaire est
 destiné à être utilisé en situation faisant appel à de tels principes.
 5 L’évaluation s’appuyant sur des données relatives à un nombre limité d’espèces
@@ -12770,7 +12507,7 @@ matière qui sont disponibles au moment de la demande.
 9 Si un micro-organisme a été génétiquement modifié, l’autorisation n’est accordée
 
 que s’il satisfait aux exigences de l’ODE.
-174
+172
 
 O sur les produits phytosanitaires
 
@@ -12823,7 +12560,7 @@ food hygiene, CAC/RCP 1 - 1969, Rev. 4-2003, including «Annex on Hazard Analysi
 Critical Control Point (HACCP) System and Guidelines for its Application»
 196 Monographie technique internationale CropLife no 2, 5e édition, 2002
 
-175
+173
 
 916.161
 
@@ -12871,7 +12608,7 @@ phytosanitaire et la réduction des pertes durant le stockage doivent être semb
 quantitativement et/ou qualitativement, à celles résultant de l’utilisation de produits
 de référence appropriés. S’il n’existe pas de produit de référence approprié, il y a
 lieu d’établir que l’emploi du produit phytosanitaire dans les conditions agronomiques, phytosanitaires et environnementales, y compris climatiques, de la zone
-176
+174
 
 O sur les produits phytosanitaires
 
@@ -12918,7 +12655,7 @@ phytotoxiques qui le ramène en deçà du niveau qui pourrait être atteint sans
 avantages tels qu’une amélioration qualitative des végétaux ou produits végétaux
 traités.
 
-177
+175
 
 916.161
 
@@ -12971,7 +12708,7 @@ Méthode d’analyse pour microorganisme
 
 L’autorisation n’est pas accordée à défaut d’une méthode appropriée d’une qualité
 suffisante pour identifier et quantifier le micro-organisme et les composants non
-viables (par ex. les toxines, les impuretés et les coformulants) dans le produit phyto178
+viables (par ex. les toxines, les impuretés et les coformulants) dans le produit phyto176
 
 O sur les produits phytosanitaires
 
@@ -13007,13 +12744,10 @@ L’autorisation n’est pas accordée s’il apparaît, sur la base des informa
 dans le dossier, que le micro-organisme est pathogène pour l’homme ou des animaux non-cibles dans les conditions d’utilisation prévues.
 
 9CII-2.6.1.2 Impact sur l’homme et l’animal
-1 L’autorisation n’est pas accordée si le micro-organisme et/ou le produit phyto-
-
-sanitaire contenant le micro-organisme pourrait, dans les conditions d’utilisation
+1 L’autorisation n’est pas accordée si le micro-organisme et/ou le produit phytosanitaire contenant le micro-organisme pourrait, dans les conditions d’utilisation
 recommandées, y compris une approche réaliste du cas le plus défavorable, coloniser
 ou causer des effets nocifs chez l’homme ou sur les animaux.
 2 Lors de la prise de décision concernant l’autorisation du produit phytosanitaire
-
 microbien, le service d’homologation tient compte des effets éventuels sur toutes les
 populations humaines, à savoir les utilisateurs professionnels, non professionnels et
 autres exposés directement ou indirectement par l’environnement et au travail, et sur
@@ -13025,7 +12759,7 @@ les animaux.
 convient de considérer tous les micro-organismes comme des sensibilisants
 potentiels, sauf s’il est établi par le biais d’informations pertinentes qu’il n’y a aucun
 risque de sensibilisation, en tenant compte également des personnes immunodéprimées ou des autres personnes sensibles. Il convient donc que les autorisations octroyées spécifient qu’il convient de porter des vêtements de protection et des gants
-appropriés et de ne pas inhaler le produit phytosanitaire contenant le micro179
+appropriés et de ne pas inhaler le produit phytosanitaire contenant le micro177
 
 916.161
 
@@ -13074,7 +12808,7 @@ Les conditions de l’autorisation doivent être en conformité avec la directiv
 
 197
 
-180
+178
 
 Directive 98/24/CE du Conseil du 7 avril 1998 concernant la protection de la santé et de
 la sécurité des travailleurs contre les risques liés à des agents chimiques sur le lieu de tra-
@@ -13130,7 +12864,7 @@ la protection des travailleurs contre les risques liés à l’exposition à des
 de sécurité et de santé pour l’utilisation par les travailleurs au travail d’équipements de
 protection individuelle, JO L 393 du 30.12.1989, p. 18; modifiée en dernier lieu par la directive 2007/30/CE, JO L 165 du 27.6.2007, p. 21.
 
-181
+179
 
 916.161
 
@@ -13200,7 +12934,7 @@ tenant compte des applications répétées dans le temps, sauf si une évaluatio
 des risques indique que les risques découlant des concentrations du plateau
 d’accumulation sont acceptables.
 
-182
+180
 
 O sur les produits phytosanitaires
 
@@ -13270,7 +13004,7 @@ b.
 en cas d’effets toxiques dus aux composants du produit phytosanitaire, tels
 que les métabolites/toxines pertinents, les quotients de danger d’exposition
 des abeilles par contact ou par voie orale sont supérieurs à 50, à moins
-183
+181
 
 916.161
 
@@ -13324,7 +13058,7 @@ effectués en laboratoire révèlent une modification de ces processus de plus d
 après cent jours, à moins qu’une évaluation appropriée des risques n’établisse concrètement que, dans les conditions de terrain, l’utilisation du produit phytosanitaire
 dans les conditions prévues n’aura pas d’impact inacceptable sur l’activité microbienne, compte tenu de la faculté de multiplication des micro-organismes.
 
-184
+182
 
 916.161
 
@@ -13342,212 +13076,24 @@ Nom commun, numéro d’identification
 
 Dénomination UICPA
 
-no CAS
-
-Inscription dans la
-présente annexe
-
-Type d’action exercée/
-Conditions spécifiques
-
-Bifenthrine
-
-2-methylbiphenyl-3-ylmethyl (Z)-(1RS;3RS)-3(2-chloro-3,3,3-trifluoroprop-1-enyl)-2,2
-dimethylcyclopropanecarboxylate
-(R)-1-(ethylcarbamoyl)ethyl carbanilate
-5,6-dihydro-2-methyl-1,4-oxathi-ine-3-carboxanilide
-tetrachloroisophthalonitrile
-Isopropyl 3-chlorocarbanilate
-
-82657-04-3
-
-1.1.2020
-
-insecticide, acaricide
-
-16118-49-3
-5234-68-4
-1897-45-6
-101-21-3
-
-1.1.2020
-1.1.2020
-1.8.2019
-1.1.2020
-
-(E)-1-(2-chloro-1,3-thiazol-5-ylmethyl)-3-methyl2-nitroguanidine
-N-cyclopropyl-1,3,5-triazine-2,4,6-triamine
-
-210880-92-5
-
-1.1.2020
-
-herbicide
-fongicide
-fongicide
-herbicide, phytorégulateur
-insecticide
-
-66215-27-8
-
-1.1.2020
-
-ethyl 3-phenylcarbamoyloxyphenylcarbamate
-isopropyl 3,4-diethoxycarbanilate
-O,O-dimethyl S-methylcarbamoylmethyl
-phosphorodithioate
-
-13684-56-5
-87130-20-9
-60-51-5
-
-1.1.2020
-1.1.2020
-1.1.2020
-
-Carbetamide
-Carboxin
 Chlorothalonil (TCPN)
-Chlorpropham (CIPC)
-Clothianidin
-Cyromazine
-Desmedipham
-Diethofencarb
-Dimethoate
+Chlorpyrifos
+Chlorpyrifos-methyl
+Diuron
+Époxiconazole
 
-201
+tetrachloroisophthalonitrile
+1897-45-6
+O,O-diethyl O-3,5,6-trichloro-2-pyridyl phosphorothioate 2921-88-2
+O,O-dimethyl O-3,5,6-trichloro-2-pyridyl phosphorothioate 5598-13-0
+3-(3,4-dichlorophenyl)-1,1-dimethylurea
+330-54-1
+(2RS,3SR)-1-[3-(2-chlorophenyl)-2,3-epoxy-2-(4133855-98-8
+fluorophenyl)propyl]-1H-1,2,4-triazole
+N-{3-[(6chloro-3-pyridinyl)methyl]-1,3-thiazolan-2111988-49-9
+yliden}cyanamide
 
-185
-
-insecticide, phytorégulateur
-herbicide
-fongicide
-insecticide, acaricide
-
-Mise à jour selon le ch. I des O du DEFR du 25 juin 2019 (RO 2019 2091) et du 12 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4263).
-
-916.161
-
-Production agricole
-
-Nom commun, numéro d’identification
-
-Dénomination UICPA
-
-no CAS
-
-Inscription dans la
-présente annexe
-
-Type d’action exercée/
-Conditions spécifiques
-
-Diquat
-Fluquinconazole
-
-1,1´-ethylene-2.2´bipyridyldiylium
-3-(2,4-dichlorophenyl)-6-fluoro-2-(1H-1,2,4-triazol-1yl)quinazolin-4(3H)-one
-(RS)-1-[2,5-dichloro-4-(1,1,2,3,3,3-hexafluoropropoxy)
-phenyl]-3-(2,6-difluorobenzoyl)urea
-4-methylthio-3,5-xylyl methylcarbamate
-
-2764-72-9
-136426-54-5
-
-1.8.2019
-1.1.2020
-
-herbicide
-fongicide
-
-103055-07-8
-
-1.1.2020
-
-insecticide, acaricide
-
-2032-65-7
-
-1.1.202
-
-S-methyl N-(methylcarbamoyloxy)thioacetimidate
-N-(2,6-dichloro-3-methylphenyl)-5,7-dimethoxy[1,2,4]triazolo[1,5-a]pyrimidine-2-sulphonamide
-(±)-1-[2-(2,4-dichlorophenyl)-4-propyl-1,3-dioxolan-2ylmethyl]-1H-1,2,4-triazole
-(E)-4,5-dihydro-6-methyl-4-(3-pyridylmethyleneamino)1,2,4-triazin-3(2H)-one
-3-(2,4-dichlorophenyl)-2-oxo-1-oxaspiro[4.5]dec-3en-4-yl 2,2 dimethylbutyrate
-1-(3,5-dichloro-2,4-difluorophenyl)-3-(2,6difluorobenzoyl)urea
-(EZ)-3-(2-chloro-1,3-thiazol-5-ylmethyl)-5-methyl-1,3,5oxadiazinan-4-ylidene(nitro)amine
-(1RS,2RS;1RS,2SR)-1-(4-chlorophenoxy)-3,3-dimethyl1-(1H-1,2,4-triazol-1-yl)butan-2-ol
-(E)-4-chloro-α,α,α-trifluoro-N-(1-imidazol-1-yl-2propoxyethylidene)-o-toluidine
-
-16752-77-5
-139528-85-1
-
-1.1.2020
-1.1.2020
-
-molluscicide, insecticide, acaricide
-insecticide, acaricide
-herbicide
-
-60207-90-1
-
-1.8.2019
-
-fongicide
-
-123312-89-0
-
-1.8.2019
-
-insecticide
-
-148477-71-8
-
-1.1.2020
-
-acaricide
-
-83121-18-0
-
-1.1.2020
-
-insecticide
-
-153719-23-4
-
-1.1.2020
-
-insecticide
-
-55219-65-3
-
-1.1.2020
-
-fongicide
-
-68694-11-1
-
-1.1.2020
-
-fongicide
-
-Lufenuron
-Methiocarbe
-(Mercaptodimethur)
-Methomyl
-Metosulame
-Propiconazole
-Pymetrozine
-Spirodiclofen
-Teflubenzuron
-Thiamethoxam
-Triadimenol
-Triflumizole
-
-186
-
-O sur les produits phytosanitaires
+Thiacloprid
 
 Partie B:
 
@@ -13557,9 +13103,36 @@ Partie C:
 
 macro-organismes
 
-187
+201
 
-916.161
+183
+
+no CAS
+
+Inscription dans la
+présente annexe
+
+Type d’action exercée/
+Conditions spécifiques
+
+1.8.2019
+1.7.2020
+1.7.2020
+1.7.2020
+1.7.2020
+
+fongicide
+insecticide
+insecticide, acaricide
+herbicide
+fongicide
+
+1.7.2020
+
+insecticide
+
+Mise à jour selon le ch. I des O du DEFR du 25 juin 2019 (RO 2019 2091), du 12 nov. 2019 (RO 2019 4263) et du 2 juin 2020, en vigueur depuis le
+1er juil. 2020 (RO 2020 2165).
 
 916.161
 
@@ -13621,7 +13194,7 @@ Introduite par le ch. II al. 2 de l’O du 23 mai 2012, en vigueur depuis le 1er
 (RO 2012 3451).
 203 Les règles de nomenclature IUPAC peuvent être consultées auprès de l’Union internationale de chimie pure et appliquée sous www.iupac.org
 
-188
+184
 
 O sur les produits phytosanitaires
 
@@ -13668,7 +13241,7 @@ de deux ans dans des conditions de conservation conformes aux prescriptions;
 19. l’interdiction de réutiliser l’emballage du produit;
 20. les pictogrammes de danger, avertissements, indications de danger et consignes de sécurité résultant de la classification selon l’art. 18, al. 4;
 
-189
+185
 
 916.161
 
@@ -13676,4 +13249,4 @@ Production agricole
 
 21. lorsque l’utilisation du produit est limitée à certaines catégories d’utilisateurs, les catégories autorisées à l’utiliser.
 
-190
+186
