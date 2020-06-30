@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.121"
 title: "Verordnung über die Organisation und die Aufgaben der Gesundheits-, Sozial- und Integrationsdirektion"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/127591/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/201954/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22769"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Organisation und die Aufgaben der Gesundheits-, Sozial- und
 Integrationsdirektion * (Organisationsverordnung GSI, OrV GSI)
-vom 29.11.2000 (Stand 01.01.2020)
+vom 29.11.2000 (Stand 01.07.2020)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 21 Absatz 1b, 25 Absatz 2a, 25a Absatz 2 und 50 Absatz 1
@@ -97,19 +97,15 @@ Art. 4
 Kommissionen
 1
 Der Gesundheits-, Sozial- und Integrationsdirektion sind folgende, durch besondere Gesetzgebung eingesetzte ständige Kommissionen zugeordnet: *
-a*
-b*
-c*
+a–c *
+…
 d
-e*
-
-1)
-
-…
-…
-…
 Fachkommission natürliche Heilmethoden,
-Heimkommissionen der kantonalen pädagogischen und sozialpädagogischen Institutionen der Gesundheits-, Sozial- und Integrationsdirektion,
+e * Heimkommissionen der kantonalen pädagogischen und sozialpädagogischen Institutionen der Gesundheits-, Sozial- und Integrationsdirektion,
+f* …
+g
+Kantonale Kommission für den schulärztlichen Dienst,
+1)
 
 BSG 811.05
 
@@ -117,9 +113,6 @@ BSG 811.05
 
 152.221.121
 
-f* …
-g
-Kantonale Kommission für den schulärztlichen Dienst,
 h * Kantonale Kommission für Gesundheitsförderungs- und Suchtfragen,
 i
 Kommission Psychiatrie,
@@ -129,8 +122,8 @@ m Sanitätskollegium,
 n
 Spitalversorgungskommission,
 o * Kantonale Kommission für die Integration der ausländischen Bevölkerung,
-p* …
-q* …
+p–q *
+…
 r * Beirat für medizinische Innovationen.
 2
 Der Regierungsrat und die Gesundheits-, Sozial- und Integrationsdirektion
@@ -273,20 +266,16 @@ Art. 9 *
 4. Weitere Aufgaben
 1
 Das Generalsekretariat
-a*
-b*
+a–c *
 
-…
 …
 
 152.221.121
-c*
 d*
 e
 
 6
 
-…
 ist zuständig für die Vorbereitung und Umsetzung der Eigentümerstrategie
 gemäss Artikel 94 und 95 der Spitalversorgungsverordnung vom 30. November 2005 (SpVV)1)
 behandelt alle Geschäfte, für die kein Amt der Direktion zuständig ist, oder
@@ -447,7 +436,10 @@ m * Bewilligungen und die Aufsicht über die Leistungserbringer der institutione
 n * den Vollzug der Bundesgesetzgebung über die Krankenversicherung,
 o * die Vorbereitung und den Vollzug interkantonaler Abkommen über die Abgeltung gegenseitiger Leistungen,
 p* …
-q * die Beratung und Information von Organen und Personal der Sozialdienste sowie der Sozialhilfeinstitutionen in Fachfragen und Fragen der Fortund Weiterbildung.1)
+q * die Beratung und Information von Organen und Personal der Sozialdienste sowie der Sozialhilfeinstitutionen in Fachfragen und Fragen der Fortund Weiterbildung,1)
+r * den Vollzug der kantonalen Gesetzgebung über die Sozialhilfe im Asylund Flüchtlingsbereich,
+s * Bewilligungen und Aufsicht über den Betrieb von Wohnheimen für unbegleitete minderjährige Asylsuchende, vorläufig Aufgenommene und
+Flüchtlinge.
 Art. 13
 Spitalamt (SPA)
 1
@@ -476,13 +468,13 @@ i * Bewilligungen,
 k * die Vorbereitung und den Vollzug interkantonaler Abkommen über die Abgeltung gegenseitiger Leistungen,
 l * die Beratung von Leistungserbringern in Fachfragen,
 m * die Sicherung eines wirksamen und wirtschaftlichen Finanzierungssystems in den nicht durch Bundesgesetzgebung geregelten Bereichen,
-n * die Erarbeitung der zur Steuerung und Planung notwendigen Datengrundlagen und die Führung eines Controllings,
-o * die Vorbereitung der Spitallistenverfügungen und die Kontrolle der Einhaltung der entsprechenden Vorgaben,
 1)
 
 Entspricht dem bisherigen Buchstaben p
 
 152.221.121
+n*
+o*
 p*
 q*
 
@@ -490,6 +482,8 @@ r*
 
 10
 
+die Erarbeitung der zur Steuerung und Planung notwendigen Datengrundlagen und die Führung eines Controllings,
+die Vorbereitung der Spitallistenverfügungen und die Kontrolle der Einhaltung der entsprechenden Vorgaben,
 die Umsetzung der Aus- und Weiterbildungsverpflichtung für Institutionen
 im Gesundheitsbereich,
 die Gewährung von Bau- und Betriebsbeiträgen an Leistungserbringer der
@@ -513,8 +507,8 @@ a
 die pharmazeutischen Belange der Gesundheitsvorsorge und Gesundheitsförderung,
 b * den Vollzug der Gesetzgebung über den Verkehr mit Heilmitteln und über
 die Betäubungsmittel, soweit nicht andere Institutionen oder Behörden dafür zuständig sind,
-c* …
-d* …
+c–d *
+…
 e
 die Aufsicht über die pharmazeutischen Berufe und Hilfsberufe,
 f * die Aufsicht über die Apotheken, Drogerien und andere Betriebe für die
@@ -527,15 +521,16 @@ Der Regierungsrat kann für die Durchführung der Aufsicht nebenamtliche Inspekt
 4
 
 Die Kantonsapothekerin oder der Kantonsapotheker muss im Besitze des eidgenössischen Apothekerdiploms sein.
+
+11
+
+152.221.121
+
 Art. 15
 Kantonsarztamt (KAZA)
 1
 Das Kantonsarztamt bearbeitet alle Geschäfte, die ihm die Gesetzgebung zuweist oder deren Natur seine Mitwirkung als Fachinstanz erfordert.
-
-11
 2
-
-152.221.121
 
 Es ist insbesondere zuständig für
 
@@ -569,43 +564,34 @@ n * den Vollzug von Artikel 119 des Schweizerischen Strafgesetzbuches vom
 21. Dezember 1937 (StGB4)),)
 o * die Entbindung von der Schweigepflicht gemäss Artikel 8 Absatz 2 und Artikel 27 Absatz 2 des Gesundheitsgesetzes vom 2. Dezember 1984
 (GesG5)),
-p * die Entgegennahme von Meldungen gemäss Artikel 10 Absatz 2 des Bundesgesetzes vom 17. Dezember 2004 über Voraussetzungen und Verfahren bei Sterilisationen (Sterilisationsgesetz, SterG 6)).
 1)
 2)
 3)
 4)
 5)
-6)
 
 SR 832.10
 SR 814.90
 SR 832.102
 SR 311.0
 BSG 811.01
-SR 211.111.1
 
 152.221.121
-3
 
 12
 
-…*
+p*
 
+die Entgegennahme von Meldungen gemäss Artikel 10 Absatz 2 des Bundesgesetzes vom 17. Dezember 2004 über Voraussetzungen und Verfahren bei Sterilisationen (Sterilisationsgesetz, SterG6)).
+3
+…*
 4
 
 Die Kantonsärztin oder der Kantonsarzt muss im Besitz des eidgenössischen
 oder eines eidgenössisch anerkannten Arztdiploms sein. *
-Art. 16 *
-
-…
-
-Art. 17 *
+Art. 16–18 *
 
 …*
-
-Art. 18 *
-
-…
 
 Art. 19
 
@@ -644,6 +630,10 @@ drei Gesamtleiterinnen und Gesamtleiter der kantonalen pädagogischen
 und sozialpädagogischen Institutionen.
 2
 Die Geschäftsordnung bezeichnet die übrigen Kaderstellen.
+
+6)
+
+SR 211.111.1
 
 13
 
@@ -1630,6 +1620,9 @@ Beschluss
 23.10.2019
 23.10.2019
 23.10.2019
+20.05.2020
+20.05.2020
+20.05.2020
 
 18
 Inkrafttreten
@@ -1656,6 +1649,9 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2020
+01.07.2020
+01.07.2020
+01.07.2020
 
 Element
 Art. 12
@@ -1681,6 +1677,9 @@ Art. 20 Abs. 1
 Art. 20 Abs. 1, b
 Art. 20 Abs. 1, c
 Anhang 1
+Art. 12 Abs. 2, q
+Art. 12 Abs. 2, r
+Art. 12 Abs. 2, s
 
 Änderung
 Titel geändert
@@ -1706,6 +1705,9 @@ geändert
 geändert
 geändert
 Inhalt geändert
+geändert
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 19-058
@@ -1731,6 +1733,9 @@ BAG-Fundstelle
 19-058
 19-058
 19-058
+20-052
+20-052
+20-052
 
 19
 
@@ -2216,6 +2221,9 @@ Art. 12 Abs. 2, n
 Art. 12 Abs. 2, o
 Art. 12 Abs. 2, p
 Art. 12 Abs. 2, q
+Art. 12 Abs. 2, q
+Art. 12 Abs. 2, r
+Art. 12 Abs. 2, s
 Art. 13 Abs. 1
 Art. 13 Abs. 1
 Art. 13 Abs. 2
@@ -2238,9 +2246,6 @@ Art. 13 Abs. 2, q
 Art. 13 Abs. 2, q
 Art. 13 Abs. 2, r
 Art. 13 Abs. 2, r
-Art. 14 Abs. 2, b
-Art. 14 Abs. 2, c
-Art. 14 Abs. 2, d
 
 152.221.121
 Beschluss
@@ -2264,6 +2269,9 @@ Beschluss
 01.06.2011
 01.06.2011
 23.10.2019
+20.05.2020
+20.05.2020
+20.05.2020
 24.10.2018
 23.10.2019
 01.06.2011
@@ -2286,9 +2294,6 @@ Beschluss
 23.10.2019
 24.10.2018
 23.10.2019
-03.08.2005
-03.08.2005
-03.08.2005
 
 Inkrafttreten
 01.07.2011
@@ -2311,6 +2316,9 @@ Inkrafttreten
 01.07.2011
 01.07.2011
 01.01.2020
+01.07.2020
+01.07.2020
+01.07.2020
 01.01.2019
 01.01.2020
 01.07.2011
@@ -2333,9 +2341,6 @@ Inkrafttreten
 01.01.2020
 01.01.2019
 01.01.2020
-01.07.2005
-01.07.2005
-01.07.2005
 
 Änderung
 geändert
@@ -2359,6 +2364,9 @@ geändert
 aufgehoben
 geändert
 geändert
+eingefügt
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -2380,9 +2388,6 @@ eingefügt
 geändert
 eingefügt
 geändert
-geändert
-aufgehoben
-aufgehoben
 
 BAG-Fundstelle
 11-56
@@ -2405,6 +2410,9 @@ BAG-Fundstelle
 11-56
 11-56
 19-058
+20-052
+20-052
+20-052
 18-073
 19-058
 11-56
@@ -2427,12 +2435,12 @@ BAG-Fundstelle
 19-058
 18-073
 19-058
-05-71
-05-71
-05-71
 
 152.221.121
 Element
+Art. 14 Abs. 2, b
+Art. 14 Abs. 2, c
+Art. 14 Abs. 2, d
 Art. 14 Abs. 2, f
 Art. 14 Abs. 2, g
 Art. 14 Abs. 2, g
@@ -2475,12 +2483,12 @@ Art. 16 Abs. 3, i
 Art. 16 Abs. 5
 Art. 17
 Art. 17
-Art. 17
-Art. 17 Abs. 1
-Art. 17 Abs. 2
 
 22
 Beschluss
+03.08.2005
+03.08.2005
+03.08.2005
 21.09.2011
 24.10.2018
 23.10.2019
@@ -2523,11 +2531,11 @@ Beschluss
 26.04.2017
 03.07.2002
 19.12.2007
-26.10.2016
-19.12.2007
-19.12.2007
 
 Inkrafttreten
+01.07.2005
+01.07.2005
+01.07.2005
 01.01.2012
 01.01.2019
 01.01.2020
@@ -2570,11 +2578,11 @@ Inkrafttreten
 01.05.2017
 01.08.2002
 01.01.2008
-01.01.2017
-01.01.2008
-01.01.2008
 
 Änderung
+geändert
+aufgehoben
+aufgehoben
 geändert
 geändert
 geändert
@@ -2617,11 +2625,11 @@ aufgehoben
 eingefügt
 geändert
 Titel geändert
-aufgehoben
-geändert
-geändert
 
 BAG-Fundstelle
+05-71
+05-71
+05-71
 11-111
 18-073
 19-058
@@ -2664,12 +2672,12 @@ BAG-Fundstelle
 17-019
 02-49
 08-6
-16-070
-08-6
-08-6
 
 23
 Element
+Art. 17
+Art. 17 Abs. 1
+Art. 17 Abs. 2
 Art. 17 Abs. 3
 Art. 17 Abs. 4
 Art. 18
@@ -2696,6 +2704,9 @@ Anhang 1
 
 152.221.121
 Beschluss
+26.10.2016
+19.12.2007
+19.12.2007
 19.12.2007
 18.12.2013
 26.10.2005
@@ -2721,6 +2732,9 @@ Beschluss
 23.10.2019
 
 Inkrafttreten
+01.01.2017
+01.01.2008
+01.01.2008
 01.01.2008
 01.01.2014
 01.01.2006
@@ -2746,6 +2760,9 @@ Inkrafttreten
 01.01.2020
 
 Änderung
+aufgehoben
+geändert
+geändert
 geändert
 geändert
 aufgehoben
@@ -2771,6 +2788,9 @@ Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
+16-070
+08-6
+08-6
 08-6
 14-16
 05-123

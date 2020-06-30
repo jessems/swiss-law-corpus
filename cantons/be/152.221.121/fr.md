@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.121"
 title: "Verordnung über die Organisation und die Aufgaben der Gesundheits-, Sozial- und Integrationsdirektion"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/127591/fr"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/201954/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22769"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur l'organisation et les tâches de la Direction de la santé, des affaires
 sociales et de l’intégration * (Ordonnance d'organisation DSSI, OO DSSI)
-du 29.11.2000 (état au 01.01.2020)
+du 29.11.2000 (état au 01.07.2020)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 21, alinéa 1b, 25, alinéa 2a, 25a, alinéa 2 et 50, alinéa 1, lettre b
@@ -103,14 +103,12 @@ Commissions
 1
 Les commissions permanentes suivantes instituées par la législation spéciale
 sont rattachées à la Direction de la santé, des affaires sociales et de l’intégra tion: *
-a*
-b*
-c*
-1)
+a–c *
+…
+d
+Commission spécialisée pour les médecines douces,
 
-…
-…
-…
+1)
 
 RSB 811.05
 
@@ -118,10 +116,8 @@ RSB 811.05
 
 152.221.121
 
-d
 e*
 
-Commission spécialisée pour les médecines douces,
 Comités des institutions pédagogiques et socio-pédagogiques de la Direction de la santé, des affaires sociales et de l'intégration,
 f* …
 g
@@ -135,8 +131,8 @@ m Collège de santé,
 n
 Commission des soins hospitaliers,
 o * Commission cantonale pour l’intégration de la population étrangère,
-p* …
-q* …
+p–q *
+…
 r * Comité consultatif sur les innovations médicales.
 2
 Le Conseil-exécutif et la Direction de la santé, des affaires sociales et de l’intégration peuvent constituer d'autres commissions consultatives non permanentes. Les commissions permanentes sont instituées par voie d'ordonnance. *
@@ -281,21 +277,14 @@ Art. 9 *
 4. Autres tâches
 1
 Le Secrétariat général
-a*
-b*
-c*
-d*
-e
-
+a–c *
 …
-…
-…
-est compétent pour la préparation et la mise en œuvre de la stratégie de
+d * est compétent pour la préparation et la mise en œuvre de la stratégie de
 propriétaire selon les articles 94 et 95 de l'ordonnance du 30 novembre
 2005 sur les soins hospitaliers (OSH)1);
+e
 traite toutes les affaires qui ne relèvent de la compétence d'aucun office
 de la Direction ou les attribue à un office déterminé. 2)
-
 Art. 10
 Office juridique (OJ DSSI) *
 1
@@ -463,7 +452,7 @@ l*
 
 le contrôle des dépenses sociales des communes en vue de leur admission à la compensation des charges, l’exécution de la compensation des
 charges, les paiements compensatoires découlant de la loi du 1 er février
-2012 sur la protection de l’enfant et de l’adulte (LPEA) 4) et la fixation des
+2012 sur la protection de l’enfant et de l’adulte (LPEA) 2) et la fixation des
 contributions des biens de bourgeoisie,
 m * l’octroi d’autorisations et la surveillance des fournisseurs de prestations
 de l’aide sociale institutionnelle,
@@ -472,7 +461,11 @@ o * la préparation et l'exécution des accords intercantonaux sur la rétributi
 des prestations réciproques,
 p* …
 q * les conseils et l'information, dans son champ d'activité, aux organes et au
-personnel des services sociaux et des institutions spécialisées, notamment en matière de formation continue et de perfectionnement. 5)
+personnel des services sociaux et des institutions spécialisées, notamment en matière de formation continue et de perfectionnement, 3)
+r * l’exécution de la législation cantonale sur l’aide sociale dans le domaine
+de l’asile et des réfugiés,
+s * l’autorisation et la surveillance de l’exploitation de foyers pour mineurs
+non accompagnés requérants d’asile, admis à titre provisoire ou réfugiés.
 Art. 13
 Office des hôpitaux (ODH)
 1
@@ -493,10 +486,8 @@ f*
 g
 h*
 i*
-k*
-l*
-4)
-5)
+2)
+3)
 
 la conception et la mise en œuvre de la planification des soins, incluant
 les prestations de formation, de perfectionnement et de sauvetage,
@@ -509,9 +500,6 @@ l'élaboration des décisions tarifaires dans le domaine de la santé,
 la surveillance des fournisseurs de prestations,
 l'exécution de la législation fédérale sur l'assurance-maladie,
 les autorisations,
-la préparation et l'exécution des accords intercantonaux sur la rétribution
-des prestations réciproques,
-les conseils et l'information aux fournisseurs de prestations,
 
 RSB 213.316
 Ancienne lettre p
@@ -520,6 +508,11 @@ Ancienne lettre p
 
 10
 
+k*
+
+la préparation et l'exécution des accords intercantonaux sur la rétribution
+des prestations réciproques,
+l * les conseils et l'information aux fournisseurs de prestations,
 m * la mise en place d'un système de financement efficace et économique
 dans les domaines non réglés par la législation fédérale,
 n * l'élaboration des bases de données nécessaires au pilotage et à la planification ainsi que la gestion d'un système de controlling,
@@ -545,8 +538,8 @@ b*
 l'aspect pharmaceutique de la prévention et de la promotion de la santé,
 l’exécution des législations sur l’usage des produits thérapeutiques et sur
 les stupéfiants, pour autant qu’elle ne ressortisse pas à d’autres institutions ou autorités,
-c* …
-d* …
+c–d *
+…
 e
 la surveillance des professions pharmaceutiques et des professions pharmaceutiques auxiliaires,
 f * la surveillance des pharmacies, drogueries et autres établissements de
@@ -554,13 +547,14 @@ fabrication et de vente de produits thérapeutiques, pour autant qu’elle ne
 ressortisse pas à d’autres institutions ou autorités;
 g * l'exécution, dans son champ d'activité, de la législation fédérale sur l'assurance-maladie,
 h * les autorisations relevant de son champ d'activité.
-3
-Pour les tâches de surveillance, le Conseil-exécutif peut nommer des inspecteurs ou des inspectrices exerçant à titre accessoire.
 
 11
 
 152.221.121
 
+3
+
+Pour les tâches de surveillance, le Conseil-exécutif peut nommer des inspecteurs ou des inspectrices exerçant à titre accessoire.
 4
 
 Le pharmacien cantonal ou la pharmacienne cantonale doit être titulaire du diplôme fédéral de pharmacie.
@@ -598,45 +592,36 @@ de l'ordonnance du 27 juin 1995 sur l'assurance-maladie (OAMal)3),
 m * les autorisations relevant de son champ d'activité,
 n * l’exécution de l’article 119 du Code pénal suisse du 21 décembre 1937
 (CP)4),
-o * la libération du secret professionnel au sens de l'article 8, alinéa 2 et du
-devoir de discrétion au sens de l'article 27, alinéa 2 de la loi du 2 décembre 1984 sur la santé publique (LSP)5),
+
 1)
 2)
 3)
 4)
-5)
 
 RS 832.10
 RS 814.90
 RS 832.102
 RS 311.0
-RSB 811.01
 
 152.221.121
 
 12
 
-p*
+o*
 
-la réception des annonces effectuées en vertu de l’article 10, alinéa 2 de
-la loi fédérale du 17 décembre 2004 sur les conditions et la procédure régissant la stérilisation de personnes (loi sur la stérilisation) 4).
+la libération du secret professionnel au sens de l'article 8, alinéa 2 et du
+devoir de discrétion au sens de l'article 27, alinéa 2 de la loi du 2 décembre 1984 sur la santé publique (LSP)5),
+p * la réception des annonces effectuées en vertu de l’article 10, alinéa 2 de
+la loi fédérale du 17 décembre 2004 sur les conditions et la procédure régissant la stérilisation de personnes (loi sur la stérilisation) 3).
 3
 …*
 4
 
 La personne exerçant la fonction de médecin cantonal doit être titulaire du diplôme fédéral de médecine ou d’un diplôme de médecine reconnu par la
 Confédération. *
-Art. 16 *
-
-…
-
-Art. 17 *
+Art. 16–18 *
 
 …*
-
-Art. 18 *
-
-…
 
 Art. 19
 Institutions pédagogiques et socio-pédagogiques *
@@ -672,8 +657,10 @@ un directeur ou une directrice pour chacune des institutions pédagogiques
 et socio-pédagogiques.
 2
 Le règlement désigne les autres postes de cadres.
-4)
+5)
+3)
 
+RSB 811.01
 RS 211.111.1
 
 13
@@ -1659,6 +1646,9 @@ Décision
 23.10.2019
 23.10.2019
 23.10.2019
+20.05.2020
+20.05.2020
+20.05.2020
 
 18
 Entrée en vigueur
@@ -1690,6 +1680,9 @@ Entrée en vigueur
 01.01.2020
 01.01.2020
 01.01.2020
+01.07.2020
+01.07.2020
+01.07.2020
 
 Elément
 
@@ -1725,6 +1718,9 @@ Art. 20 al. 1
 Art. 20 al. 1, b
 Art. 20 al. 1, c
 Annexe 1
+Art. 12 al. 2, q
+Art. 12 al. 2, r
+Art. 12 al. 2, s
 
 titre modifié
 modifié
@@ -1754,6 +1750,9 @@ modifié
 modifié
 modifié
 Contenu modifié
+modifié
+introduit
+introduit
 
 19-058
 19-058
@@ -1783,6 +1782,9 @@ Contenu modifié
 19-058
 19-058
 19-058
+20-052
+20-052
+20-052
 
 19
 
@@ -2276,6 +2278,9 @@ Art. 12 al. 2, n
 Art. 12 al. 2, o
 Art. 12 al. 2, p
 Art. 12 al. 2, q
+Art. 12 al. 2, q
+Art. 12 al. 2, r
+Art. 12 al. 2, s
 Art. 13 al. 1
 Art. 13 al. 1
 Art. 13 al. 2
@@ -2294,9 +2299,6 @@ Art. 13 al. 2, m
 Art. 13 al. 2, n
 Art. 13 al. 2, o
 Art. 13 al. 2, p
-Art. 13 al. 2, q
-Art. 13 al. 2, q
-Art. 13 al. 2, r
 
 23.10.2019
 01.06.2011
@@ -2321,6 +2323,9 @@ Art. 13 al. 2, r
 01.06.2011
 01.06.2011
 23.10.2019
+20.05.2020
+20.05.2020
+20.05.2020
 24.10.2018
 23.10.2019
 01.06.2011
@@ -2338,9 +2343,6 @@ Art. 13 al. 2, r
 24.10.2018
 24.10.2018
 24.10.2018
-24.10.2018
-24.10.2018
-23.10.2019
 24.10.2018
 
 Entrée en vigueur
@@ -2367,6 +2369,9 @@ Entrée en vigueur
 01.07.2011
 01.07.2011
 01.01.2020
+01.07.2020
+01.07.2020
+01.07.2020
 01.01.2019
 01.01.2020
 01.07.2011
@@ -2384,9 +2389,6 @@ Entrée en vigueur
 01.01.2019
 01.01.2019
 01.01.2019
-01.01.2019
-01.01.2019
-01.01.2020
 01.01.2019
 
 Modification
@@ -2417,6 +2419,9 @@ modifié
 abrogé
 modifié
 modifié
+introduit
+introduit
+modifié
 modifié
 modifié
 modifié
@@ -2433,9 +2438,6 @@ modifié
 introduit
 introduit
 introduit
-introduit
-introduit
-modifié
 introduit
 
 19-058
@@ -2461,6 +2463,9 @@ introduit
 11-56
 11-56
 19-058
+20-052
+20-052
+20-052
 18-073
 19-058
 11-56
@@ -2478,9 +2483,6 @@ introduit
 18-073
 18-073
 18-073
-18-073
-18-073
-19-058
 18-073
 
 152.221.121
@@ -2491,6 +2493,9 @@ Elément
 
 Décision
 
+Art. 13 al. 2, q
+Art. 13 al. 2, q
+Art. 13 al. 2, r
 Art. 13 al. 2, r
 Art. 14 al. 2, b
 Art. 14 al. 2, c
@@ -2532,10 +2537,10 @@ Art. 16 al. 3, g
 Art. 16 al. 3, g
 Art. 16 al. 3, g
 Art. 16 al. 3, h
-Art. 16 al. 3, h
-Art. 16 al. 3, i
-Art. 16 al. 5
 
+24.10.2018
+23.10.2019
+24.10.2018
 23.10.2019
 03.08.2005
 03.08.2005
@@ -2577,11 +2582,11 @@ Art. 16 al. 5
 26.04.2017
 14.11.2018
 23.10.2002
-26.04.2017
-22.11.2006
-26.04.2017
 
 Entrée en vigueur
+01.01.2019
+01.01.2020
+01.01.2019
 01.01.2020
 01.07.2005
 01.07.2005
@@ -2623,14 +2628,14 @@ Entrée en vigueur
 01.05.2017
 01.01.2019
 01.01.2003
-01.05.2017
-01.02.2007
-01.05.2017
 
 Modification
 
 Référence ROB
 
+introduit
+modifié
+introduit
 modifié
 modifié
 abrogé
@@ -2672,10 +2677,10 @@ modifié
 modifié
 modifié
 modifié
-modifié
-abrogé
-introduit
 
+18-073
+19-058
+18-073
 19-058
 05-71
 05-71
@@ -2717,9 +2722,6 @@ introduit
 17-019
 18-086
 02-75
-17-019
-07-11
-17-019
 
 23
 
@@ -2729,6 +2731,9 @@ Elément
 
 Décision
 
+Art. 16 al. 3, h
+Art. 16 al. 3, i
+Art. 16 al. 5
 Art. 17
 Art. 17
 Art. 17
@@ -2758,6 +2763,9 @@ Annexe 1
 Annexe 1
 Annexe 1
 
+26.04.2017
+22.11.2006
+26.04.2017
 03.07.2002
 19.12.2007
 26.10.2016
@@ -2788,6 +2796,9 @@ Annexe 1
 23.10.2019
 
 Entrée en vigueur
+01.05.2017
+01.02.2007
+01.05.2017
 01.08.2002
 01.01.2008
 01.01.2017
@@ -2822,6 +2833,9 @@ Modification
 Référence ROB
 
 modifié
+abrogé
+introduit
+modifié
 titre modifié
 abrogé
 modifié
@@ -2850,6 +2864,9 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 
+17-019
+07-11
+17-019
 02-49
 08-6
 16-070
