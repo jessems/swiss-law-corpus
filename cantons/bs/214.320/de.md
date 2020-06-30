@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "214.320"
 title: "Verordnung über die amtliche Vermessung"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/187215/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/188872/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3736"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Amtliche Vermessung: Verordnung
 
 Verordnung über die amtliche Vermessung
 (VOAV)
-Vom 7. August 2012 (Stand 1. Januar 2019)
+Vom 7. August 2012 (Stand 1. Juli 2020)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf das Bundesgesetz über Geoinformation (GeoIG) vom 5. Oktober 2007 1), die Verordnung über Geoinformation (GeoIV) vom 21. Mai 2008 2), die Verordnung über die geografischen Namen (GeoNV) vom 21. Mai 2008 3), die Verordnung über die amtliche Vermessung (VAV) vom 18.
 November 1992 4), die Technische Verordnung des VBS über die amtliche Vermessung (TVAV) vom
@@ -519,7 +519,7 @@ Bestand der Vermessung und Strafbestimmungen
 
 Die Grundeigentümerinnen und Grundeigentümer haben die Grenzzeichen und Vermessungsfixpunkte vor Schaden zu bewahren und dem Grundbuch- und Vermessungsamt von allfälligen Beschädigungen Mitteilung zu machen.
 2
-Grenzverrückung sowie Beseitigung von Vermessungszeichen und staatlichen Grenzzeichen sind gemäss § 60 des kantonalen Übertretungsstrafgesetzes strafbar. Wer Grenzzeichen oder Vermessungsfixpunkte verschiebt oder beseitigt, kann verzeigt werden.
+Grenzverrückung sowie Beseitigung von Vermessungszeichen und staatlichen Grenzzeichen sind gemäss Art. 256 und Art. 257 des Strafgesetzbuches vom 21. Dezember 1937 strafbar. 27)
 1
 
 § 32
@@ -557,6 +557,10 @@ Das Grundbuch- und Vermessungsamt ist für den Unterhalt der Daten, Akten und Ve
 amtlichen Vermessung verantwortlich und führt Datenverwaltungs- und Datensicherungsdokumente
 über die Daten der amtlichen Vermessung.
 1
+
+27)
+
+Fassung vom 5. Mai 2020, in Kraft seit 1. Juli 2020 (KB 09.05.2020)
 
 7
 
