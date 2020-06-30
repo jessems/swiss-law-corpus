@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "365.500"
 title: "Verordnung über den Tierschutz"
 lang: "de"
-version: "2012-02-12"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/365.500/versions/2713/show_as_json"
+version: "2020-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/365.500/versions/4947/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2943"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung über den Tierschutz[^1]
 
 (Tierschutzverordnung)
 
-Vom 7. Februar 2012 (Stand 12. Februar 2012)
+Vom 7. Februar 2012 (Stand 1. Juli 2020)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
-gestützt auf Art. 42 des Tierschutzgesetzes (TSchG) vom 16. Dezember 2005[^2] und § 87 des Übertretungsstrafgesetzes vom 15. Juni 1978[^3],
+gestützt auf Art. 42 des Tierschutzgesetzes (TSchG) vom 16. Dezember 2005[^2] und § 19 des Übertretungsstrafgesetzes (ÜStG) vom 13. Februar 2019[^3], \*
 
 beschliesst:
 
@@ -116,15 +116,17 @@ KB 11.02.2012
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 07.02.2012 | 12.02.2012 | Erlass | Erstfassung | KB 11.02.2012 |
+| 05.05.2020 | 01.07.2020 | Ingress | geändert | KB 09.05.2020 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 07.02.2012 | 12.02.2012 | Erstfassung | KB 11.02.2012 |
+| Ingress | 05.05.2020 | 01.07.2020 | geändert | KB 09.05.2020 |
 
 [^1]: Vom Eidg. Volkswirtschaftsdepartement formell zur Kenntnis genommen am 16. 11. 2012.
-[^2]: SR 455.
-[^3]: SG 253.100.
+[^2]: SR 455
+[^3]: SG 253.100
 [^4]: § 5 Abs. 4: Reglement für die gemeinsame Kommission für Tierversuche der Kantone Basel-Stadt, Basel-Landschaft und Aargau (Reglement Tierversuchskommission) vom 19. 10. 2012 ( KtBl: 2012 II 1931).
 [^5]: Wirksam seit 12. 2. 2012.
