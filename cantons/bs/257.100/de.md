@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "257.100"
 title: "Gesetz über die Einführung der Schweizerischen Strafprozessordnung"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/257.100/versions/3827/show_as_json"
+version: "2020-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/257.100/versions/5821/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3351"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Einführung der Schweizerischen Strafprozessordnung
 
 (EG StPO)
 
-Vom 13. Oktober 2010 (Stand 1. Juli 2016)
+Vom 13. Oktober 2010 (Stand 1. Juli 2020)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -140,7 +140,7 @@ beschliesst:
 
 <sup>2</sup> Zur Mitteilung an Behörden sind sie insbesondere bei Strafverfahren gegen folgende Personen berechtigt:
 
-- a) gegen Mitglieder einer Behörde, Angestellte von Gemeinden, Kanton oder Bund, gegen Ärztinnen und Ärzte und Medizinalpersonal, Lehr-, Erziehungs- und Betreuungspersonal sowie Rechtanwältinnen und Rechtsanwälte und Notarinnen und Notare, sofern die ihnen zur Last gelegte Straftat mit der Ausübung ihrer Tätigkeit in Zusammenhang steht oder die weitere ordnungsgemässe Ausübung der Tätigkeit in Frage steht, an die zuständige vorgesetzte Behörde oder Aufsichtsbehörde;
+- a) gegen Mitglieder einer Behörde, Angestellte von Gemeinden, Kanton oder Bund, gegen Ärztinnen und Ärzte und Medizinalpersonal, Lehr-, Erziehungs- und Betreuungspersonal sowie Rechtsanwältinnen und Rechtsanwälte und Notarinnen und Notare, sofern die ihnen zur Last gelegte Straftat mit der Ausübung ihrer Tätigkeit in Zusammenhang steht oder die weitere ordnungsgemässe Ausübung der Tätigkeit in Frage steht, an die zuständige vorgesetzte Behörde oder Aufsichtsbehörde;
 - b) gegen Ausländerinnen und Ausländer an die zuständige Migrationsbehörde;
 - c) gegen Personen bei Vorliegen eines begründeten Verdachts, dass sie gegenüber Steuerbehörden oder Sozialhilfestellen zu ihren Einkommens- und Vermögensverhältnissen unrichtige oder unvollständige Angaben gemacht haben, an die zuständige Behörde.
 
@@ -201,21 +201,19 @@ beschliesst:
 
 <sup>1</sup> Der Regierungsrat regelt in einer Verordnung, in welchem Umfang Staatsanwältinnen und Staatsanwälte einzelne Untersuchungshandlungen ihren Mitarbeitenden übertragen können.
 
-###### § 37 Direkte Bussenerhebung durch Polizeiorgane
-
-<sup>1</sup> Der Regierungsrat kann auf dem Verordnungswege die Kantonspolizei und andere in einem Gesetz ausdrücklich bezeichnete Organe mit polizeilichen Kompetenzen ermächtigen, Bussen bis zu CHF 300 für bestimmte geringfügige im baselstädtischen Übertretungsstrafgesetz vom 15. Juni 1978 aufgeführte Übertretungen direkt zu verhängen und einzukassieren, wenn der Sachverhalt klar ist und die fehlbare Person dieser Erledigung zustimmt. Über die Regelung der Einzelheiten, insbesondere über die Liste der Tatbestände und die Bussenhöhe hört der Regierungsrat vor Erlass einer Verordnung das Strafgericht an.
+###### § 37 \* …
 
 ###### § 38 (Art. 363 Abs. 1 und 3 StPO)
 
-<sup>1</sup> Das Gesetz über den Vollzug der Strafurteile (Strafvollzugsgesetz) bezeichnet die Zuständigkeiten der Vollzugsbehörde für nachträgliche Entscheide gemäss Art. 363 Abs. 3 StPO. \*
+<sup>1</sup> Die Verordnung über den Justizvollzug (Justizvollzugsverordnung, JVV) vom 11. Februar 2014 bezeichnet die Zuständigkeiten der Vollzugsbehörde für nachträgliche Entscheide gemäss Art. 363 Abs. 3 StPO. \*
 
 <sup>2</sup> Die für den Vollzug von Strafen und Massnahmen zuständige Vollzugsbehörde ist im Verfahren gemäss Art. 363 Abs. 1 StPO Partei mit vollen Parteirechten. Sie stellt insbesondere beim Gericht die Anträge und vertritt diese vor Gericht. \*
 
 <sup>3</sup> Die Staatsanwaltschaft wird bei Verfahren gemäss Art. 363 Abs. 1 StPO beigeladen. Erklärt sie, dass sie am Verfahren teilnehmen will, so hat sie neben der Vollzugsbehörde die Rechte und Pflichten einer Partei. Verzichtet die Staatsanwaltschaft auf die Teilnahme, so stehen die Parteirechte ausschliesslich der Vollzugsbehörde zu. \*
 
-###### § 39 Strafvollzugsgesetz (Art. 439 Abs. 1 StPO)
+###### § 39 Justizvollzugsverordnung (Art. 439 Abs. 1 StPO) \*
 
-<sup>1</sup> Die für den Vollzug von Strafen und Massnahmen zuständige Behörde wird durch das Gesetz über den Vollzug der Strafurteile (Strafvollzugsgesetz) vom 13. Dezember 2007 und durch die darauf gestützte Verordnung bestimmt.
+<sup>1</sup> Die für den Vollzug von Strafen und Massnahmen zuständige Behörde wird durch die JVV bestimmt. \*
 
 ###### § 40 Grundsatz
 
@@ -225,16 +223,7 @@ beschliesst:
 
 <sup>3</sup> Beim Vollzug rechtskräftig gewordener Strafbefehle hat die Staatsanwaltschaft die nach den Bestimmungen dieses Abschnitts der Gerichtspräsidentin oder dem Gerichtspräsidenten zustehenden Befugnisse.
 
-###### § 41 Aufschub und Unterbrechung von Strafen und Massnahmen
-
-<sup>1</sup> Der Vollzug gemeinnütziger Arbeit , einer Freiheitsstrafe oder einer freiheitsentziehenden Massnahme ist aufzuschieben oder zu unterbrechen, wenn wegen Geisteskrankheit, wegen einer andern schweren Erkrankung oder wegen Schwangerschaft der verurteilten Person die Sanktion nicht ihrem Zweck entsprechend und ohne Gefährdung vollzogen werden kann.
-
-<sup>2</sup> In andern Fällen ist eine Verschiebung oder Unterbrechung aus wichtigen Gründen zulässig, insbesondere:
-
-- a) wenn die Familien- oder Arbeitsverhältnisse dies als notwendig erscheinen lassen und der weitere Vollzug dadurch nicht gefährdet wird;
-- b) wenn der Stand eines hängigen Wiederaufnahmeverfahrens oder eines Begnadigungsverfahrens den vorläufigen Verzicht auf den weiteren Vollzug nahelegt.
-
-<sup>3</sup> Die Vorschriften über Ersatzmassnahmen (Art. 237ff. StPO) sind in den Fällen von Abs. 2 sinngemäss anwendbar.
+###### § 41 \* …
 
 ###### § 42 Sicherungsmassnahmen
 
@@ -303,6 +292,11 @@ KB 16.10.2010
 | 03.06.2015 | 01.07.2016 | § 38 Abs. 2 | eingefügt | KB 06.06.2015 |
 | 03.06.2015 | 01.07.2016 | § 38 Abs. 3 | eingefügt | KB 06.06.2015 |
 | 03.06.2015 | 01.07.2016 | § 47 | aufgehoben | KB 06.06.2015 |
+| 13.02.2019 | 01.07.2020 | § 37 | aufgehoben | KB 16.02.2019 |
+| 13.11.2019 | 01.07.2020 | § 38 Abs. 1 | geändert | KB 16.11.2019 |
+| 13.11.2019 | 01.07.2020 | § 39 | Titel geändert | KB 16.11.2019 |
+| 13.11.2019 | 01.07.2020 | § 39 Abs. 1 | geändert | KB 16.11.2019 |
+| 13.11.2019 | 01.07.2020 | § 41 | aufgehoben | KB 16.11.2019 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -327,9 +321,14 @@ KB 16.10.2010
 | § 24 | 03.06.2015 | 01.07.2016 | aufgehoben | KB 06.06.2015 |
 | § 25 Abs. 2<sup>bis</sup> | 03.06.2015 | 01.07.2016 | eingefügt | KB 06.06.2015 |
 | § 27 | 03.06.2015 | 01.07.2016 | aufgehoben | KB 06.06.2015 |
+| § 37 | 13.02.2019 | 01.07.2020 | aufgehoben | KB 16.02.2019 |
 | § 38 Abs. 1 | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
+| § 38 Abs. 1 | 13.11.2019 | 01.07.2020 | geändert | KB 16.11.2019 |
 | § 38 Abs. 2 | 03.06.2015 | 01.07.2016 | eingefügt | KB 06.06.2015 |
 | § 38 Abs. 3 | 03.06.2015 | 01.07.2016 | eingefügt | KB 06.06.2015 |
+| § 39 | 13.11.2019 | 01.07.2020 | Titel geändert | KB 16.11.2019 |
+| § 39 Abs. 1 | 13.11.2019 | 01.07.2020 | geändert | KB 16.11.2019 |
+| § 41 | 13.11.2019 | 01.07.2020 | aufgehoben | KB 16.11.2019 |
 | § 47 | 03.06.2015 | 01.07.2016 | aufgehoben | KB 06.06.2015 |
 
 [^1]: SR 311.0.
