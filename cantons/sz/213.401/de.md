@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "213.401"
 title: "Verordnung über die Ersterfassung und Führung des Grundbuchs mittels Informatik"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/85039/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/206642/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17236"
 format: "pdf-layout"
 ---
@@ -31,7 +31,7 @@ beschliesst:
 
 ###### § 2 Datenersterfassung
 
-<sup>1</sup> Reihenfolge, Beginn und angestrebte Dauer der Datenersterfassung in den Grundbuchkreisen werden im Rahmen der Projektorganisation ‚Einführung des Informatik-Grundbuchs im Kanton Schwyz‘ einvernehmlich zwischen den verantwortlichen Grundbuchverwaltern, Bezirken und der Projektleitung festgelegt.
+<sup>1</sup> Reihenfolge, Beginn und angestrebte Dauer der Datenersterfassung in den Grundbuchkreisen werden im Rahmen der Projektorganisation Einführung des Informatik-Grundbuchs im Kanton Schwyz einvernehmlich zwischen den verantwortlichen Grundbuchverwaltern, Bezirken und der Projektleitung festgelegt.
 
 <sup>2</sup> Die Ablösung des Papiergrundbuchs erfolgt laufend mit der Validierung eines ersterfassten Grundstücks oder gemeindeweise auf ein bestimmtes Datum hin jeweils durch den zuständigen Grundbuchverwalter.
 
@@ -73,7 +73,7 @@ Neben den in Art. 13 Abs. 1 sowie 90 Abs. 1 Bst. a GBV vorgesehenen Personendate
 
 <sup>1</sup> Das Datenmodell der amtlichen Vermessung des Kantons Schwyz gemäss Technischer Verordnung über die amtliche Vermessung[^8] kann in der Ebene Bodenbedeckung durch eine detailliertere Gebäudeattributierung ergänzt werden.
 
-<sup>2</sup> Über die Ausgestaltung derselben entscheidet der Regierungsrat nach Anhörung der Bezirke, des Amtes für Vermessung und Geoinformation sowie der Abteilung Grundstückschätzung der Steuerverwaltung.
+<sup>2</sup> Über die Ausgestaltung derselben entscheidet der Regierungsrat nach Anhörung der Bezirke, des Amtes für Geoinformation sowie der Abteilung Grundstückschätzung der Steuerverwaltung.
 
 <sup>3</sup> Allfällige Kosten der Ersterfassung dieser Daten gehen zu Lasten der Bezirke, die Nachführung zu Lasten des jeweiligen Auftraggebers.
 
@@ -85,7 +85,7 @@ Im Rahmen der Möglichkeiten, welche das informatisierte Grundbuch im Kanton Sch
 
 <sup>1</sup> Der Regierungsrat ist zuständig für den Abschluss von besonderen Vereinbarungen über den erweiterten Zugang mit den in Art. 28 Abs. 1 GBV aufgeführten Personen. Er kann seine Kompetenzen delegieren.
 
-<sup>2</sup> Die Vereinbarungen regeln die Einzelheiten nach Art. 29 GBV, die Kostenfolgen gemäss Gebührentarif für Notare und Grundbuchverwalter sowie freiberufliche Urkundspersonen[^11] und allfällige weitere Modalitäten (z.B. Nutzerprofile).
+<sup>2</sup> Die Vereinbarungen regeln die Einzelheiten nach Art. 29 GBV, die Kostenfolgen gemäss Gebührentarif für Notare und Grundbuchverwalter sowie freiberufliche Urkundspersonen11 und allfällige weitere Modalitäten (z.B. Nutzerprofile).
 
 ###### § 11[^12] Missbräuche beim Datenbezug
 
@@ -146,13 +146,13 @@ Im Rahmen der Möglichkeiten, welche das informatisierte Grundbuch im Kanton Sch
 
 <sup>2</sup> Sie tritt rückwirkend auf den 14. Dezember 2005 in Kraft.[^16]
 
-[^1]: GS 21-62 mit Änderungen vom 17. Juni 2008 (GS 22-22e), vom 13. Dezember 2011 (Umsetzung Teilrevison ZGB, GS23-23a) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+[^1]: GS 21-62 mit Änderungen vom 17. Juni 2008 (GS 22-22e), vom 13. Dezember 2011 (Umsetzung Teilrevision ZGB, GS 23-23a), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 3. Juni 2020 (RRB Anpassung diverser Erlasse aufgrund der Reorganisation des Umweltdepartements, GS 26-7b).
 [^2]: Fassung vom 13. Dezember 2011.
 [^3]: SR 211.432.1.
 [^4]: SRSZ 210.100.
 [^5]: Aufgehoben am 13. Dezember 2011.
 [^6]: Fassung vom 13. Dezember 2011.
-[^7]: Abs. 2 in der Fassung vom 13. Dezember 2011.
+[^7]: Abs. 2 in der Fassung vom 3. Juni 2020.
 [^8]: SR 211.432.21.
 [^9]: Fassung vom 13. Dezember 2011.
 [^10]: Überschrift und Abs. 1 und 2 in der Fassung vom und bisherige Abs. 3 und 4 aufgehoben am 13. Dezember 2011.
@@ -161,4 +161,4 @@ Im Rahmen der Möglichkeiten, welche das informatisierte Grundbuch im Kanton Sch
 [^13]: Abs. 3 in der Fassung vom 17. Juni 2008.
 [^14]: Abs. 2 in der Fassung vom 17. Dezember 2013.
 [^15]: SRSZ 213.410.
-[^16]: Abl 2006 517; Änderungen vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1339), vom 13. Dezember 2011 am 1. Januar 2012 (Abl 2011 2676) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+[^16]: Abl 2006 517; Änderungen vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1339), vom 13. Dezember 2011 am 1. Januar 2012 (Abl 2011 2676), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 3. Juni 2020 am 1. Juli 2020 (Abl 2020 1478) in Kraft getreten.
