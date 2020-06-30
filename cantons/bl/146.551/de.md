@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "146.551"
 title: "Verordnung über die Gebühren der Hauptabteilung Berufsbildung und Berufsberatung der Dienststelle Berufsbildung, Mittelschulen und Hochschulen (BMH)"
 lang: "de"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/188779/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/252474/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3090"
 format: "pdf"
 ---
@@ -17,10 +17,9 @@ Verordnung
 über die Gebühren der Hauptabteilung Berufsbildung und
 Berufsberatung der Dienststelle Berufsbildung,
 Mittelschulen und Hochschulen (BMH) *
-Vom 9. März 2010 (Stand 1. Juli 2018)
-
+Vom 9. März 2010 (Stand 1. Juli 2020)
 Der Regierungsrat des Kantons Basel-Landschaft,
-gestützt auf § 7 Abs. 1 Bst. g der Dienstordnung vom 10. April 2018 1) der
+gestützt auf § 7 Abs. 1 Bst. g der Dienstordnung vom 10. April 20181) der
 Dienststelle Berufsbildung, Mittelschulen und Hochschulen (BMH) in Verbindung mit Art. 45 Abs. 4 des Bundesgesetzes vom 13. Dezember 20022) über
 die Berufsbildung, *
 beschliesst:
@@ -52,7 +51,7 @@ b.
 Gebühr für Umtriebe bei unentschuldigtem Fernbleiben vom
 Qualifikationsverfahren (Material wird separat verrechnet)
 CHF 250.–;
-
+c. * …
 1) SGS 146.55
 2) SR 412.10
 
@@ -63,12 +62,6 @@ GS 37.0035
 2
 
 146.551
-
-c.
-
-Gebühr für die Begleitung von Dossiers bei Eintritt in andere
-Qualifikationsverfahren gemäss Art. 31 der Bundesverordnung vom 19. November 20031) über die Berufsbildung
-CHF 300.–.
 
 § 4
 Dienstleistungsgebühren
@@ -105,15 +98,14 @@ Die Hauptabteilung kann bei Vorliegen eines Härtefalls Gebühren auf begründet
 § 7
 Aufhebung bisherigen Rechts
 1
-Die Verordnung vom 3. Dezember 20022) über die Gebühren des Amtes für
+Die Verordnung vom 3. Dezember 20023) über die Gebühren des Amtes für
 Berufsbildung wird aufgehoben.
 § 8
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. April 2010 in Kraft.
 
-1) SR 412.101
-2) GS 34.707
+3) GS 34.707
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -123,8 +115,8 @@ GS 37.0035
 
 3
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -224,6 +216,16 @@ geändert
 
 GS 2018.026
 
+16.06.2020
+
+01.07.2020
+
+§ 3 Abs. 1, Bst. c.
+
+aufgehoben
+
+GS 2020.059
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0035
@@ -232,10 +234,10 @@ GS 37.0035
 
 4
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -302,6 +304,16 @@ GS 2018.026
 geändert
 
 GS 2018.026
+
+§ 3 Abs. 1, Bst. c.
+
+16.06.2020
+
+01.07.2020
+
+aufgehoben
+
+GS 2020.059
 
 § 4 Abs. 1
 
