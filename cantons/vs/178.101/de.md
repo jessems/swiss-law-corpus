@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "178.101"
 title: "Reglement betreffend das Notariatsgesetz"
 lang: "de"
-version: "2019-12-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/178.101/versions/2569/show_as_json"
+version: "2020-07-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/178.101/versions/2682/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18940"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement<br>betreffend das Notariatsgesetz
 
 (RNG)
 
-vom 07.09.2005 (Stand 01.12.2019)
+vom 07.09.2005 (Stand 01.07.2020)
 
 Der Staatsrat des Kantons Wallis
 
@@ -396,7 +396,7 @@ Der Notar sagt dem Erklärenden: "Schwören Sie (Versprechen Sie), dass die von 
 
 <sup>3</sup> Wenn eine im Archiv hinterlegte Urschrift bei Gericht hinterlegt werden muss, oder wenn ein Testator sein Testament zurückverlangt, ist gemäss Artikel 105 des Notariatsgesetzes vorzugehen.
 
-<sup>4</sup> Im Übrigen ist das Reglement betreffend die Archive der Staatsverwaltung vom 17. November 1982 vorbehalten.
+<sup>4</sup> … \*
 
 # 9 Verfügungen von Todes wegen
 
@@ -491,6 +491,7 @@ CSW BO/Abl. 46/2005
 | 16.10.2019 | 01.12.2019 | Art. 14 Abs. 4 | eingefügt | RO/AGS 2019-088 |
 | 16.10.2019 | 01.12.2019 | Titel T1 | eingefügt | RO/AGS 2019-088 |
 | 16.10.2019 | 01.12.2019 | Art. T1-1 | eingefügt | RO/AGS 2019-088 |
+| 06.07.2020 | 01.07.2020 | Art. 43 Abs. 4 | aufgehoben | RO/AGS 2020-052 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -511,5 +512,6 @@ CSW BO/Abl. 46/2005
 | Art. 20 Abs. 1 | 04.12.2013 | 01.03.2014 | geändert | BO/Abl. 9/2014 |
 | Art. 20 Abs. 2 | 10.12.2007 | 01.01.2008 | aufgehoben | BO/Abl. 50/2007 |
 | Art. 21 Abs. 1 | 18.06.2014 | 01.01.2015 | geändert | BO/Abl. 26/2014 |
+| Art. 43 Abs. 4 | 06.07.2020 | 01.07.2020 | aufgehoben | RO/AGS 2020-052 |
 | Titel T1 | 16.10.2019 | 01.12.2019 | eingefügt | RO/AGS 2019-088 |
 | Art. T1-1 | 16.10.2019 | 01.12.2019 | eingefügt | RO/AGS 2019-088 |
