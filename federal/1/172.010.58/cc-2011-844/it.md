@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/844"
 title: "Ordinanza del 9 dicembre 2011 concernente l'informatica e la telecomunicazione nell'Amministrazione federale (Ordinanza sull'informatica nell'Amministrazione federale, OIAF)"
 short: "OIAF"
 lang: "it"
-version: "2018-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/844/20180401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-844-20180401-it-pdf-a.pdf"
+version: "2020-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/844/20200701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-844-20200701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ nell’Amministrazione federale
 172.010.58
 
 (Ordinanza sull’informatica nell’Amministrazione federale, OIAF)
-del 9 dicembre 2011 (Stato 1° aprile 2018)
+del 9 dicembre 2011 (Stato 1° luglio 2020)
 
 Il Consiglio federale svizzero,
 visti gli articoli 43 e 47 della legge del 21 marzo 19971 sull’organizzazione
@@ -41,9 +41,9 @@ Campo d’applicazione
 federale centrale di cui all’articolo 7 dell’ordinanza del 25 novembre 19982
 sull’organizzazione del Governo e dell’Amministrazione (OLOGA).
 2 Fatte salve disposizioni di diverso tenore previste dal diritto federale in materia di
+
 organizzazione, le autorità e i servizi seguenti possono impegnarsi mediante un
 accordo a rispettare la presente ordinanza e le prescrizioni e direttive che ne derivano:
-
 a.
 
 unità decentralizzate dell’Amministrazione federale di cui all’articolo 7a
@@ -71,9 +71,15 @@ RS 172.010.1
 1
 
 172.010.58
-Art. 3
 
 Consiglio federale e Amministrazione federale
+
+3 Le autorità e i servizi, che in virtù del capoverso 2 si impegnano a rispettare la
+
+presente ordinanza e le direttive che ne derivano, si impegnano a rispettare anche
+l’ordinanza del 27 maggio 20203 sulla protezione contro i ciber-rischi (OCiber)
+nell’Amministrazione federale e le direttive che ne derivano.4
+Art. 3
 
 Definizioni
 
@@ -114,9 +120,9 @@ c.
 
 le norme TIC;
 
-d.
+d.5
 
-le direttive in materia di sicurezza TIC;
+...
 
 e.
 
@@ -126,15 +132,29 @@ il controlling TIC.
 6 L’architettura TIC definisce le componenti delle TIC e e la loro partecipazione
 all’ottimizzazione dei processi lavorativi.
 7 Le norme TIC derivano dall’architettura TIC; esse permettono di stabilire in quali
-
 situazioni – per motivi di economicità, interoperatività, flessibilità e sicurezza –
 funzioni, interfacce e prodotti informatici devono essere sviluppati o impiegati allo
 stesso modo.
-8 La sicurezza TIC comprende misure di protezione dell’integrità e dell’accessibilità
+8 ... 6
+3
+4
+5
+6
 
-dei sistemi TIC, nonché misure di protezione del carattere confidenziale,
-dell’integrità, dell’accessibilità e della tracciabilità dei dati memorizzati, elaborati e
-trasferiti in questi sistemi.
+2
+
+RS 120.73
+Introdotto dall’all. n. 1 dell’O del 27 mag. 2020 sui ciber-rischi, in vigore dal 1° lug. 2020
+(RU 2020 2107).
+Abrogata dall’all. n. 1 dell’O del 27 mag. 2020 sui ciber-rischi, con effetto dal
+1° lug. 2020 (RU 2020 2107).
+Abrogato dall’all. n. 1 dell’O del 27 mag. 2020 sui ciber-rischi, con effetto dal
+1° lug. 2020 (RU 2020 2107).
+
+O sull’informatica nell’Amministrazione federale
+
+172.010.58
+
 9 Il
 
 controlling TIC comprende l’acquisizione, la preparazione, l’esame e
@@ -145,12 +165,6 @@ spesso all’interno dell’Amministrazione federale e che risponde a esigenze u
 simili dei beneficiari di prestazioni.
 11 La sicurezza delle informazioni comprende misure di protezione di infrastrutture
 critiche, come quelle per l’approvvigionamento energetico, la logistica e la salute.
-
-2
-
-O sull’informatica nell’Amministrazione federale
-
-172.010.58
 
 Capitolo 2: Principi di gestione e di direzione delle TIC
 Art. 4
@@ -165,6 +179,7 @@ Gestione dell’impiego delle TIC
 
 1 Il Consiglio federale definisce la strategia TIC della Confederazione.
 2 Il Dipartimento federale delle finanze (DFF) provvede all’attuazione della strategia
+
 TIC della Confederazione.
 3 I dipartimenti e la Cancelleria federale disciplinano la gestione e la direzione delle
 
@@ -204,7 +219,12 @@ gie e delle direttive TIC da un punto di vista organizzativo e metodologico.
 lità di adempimento delle condizioni di cui all’articolo 6 come pure degli obiettivi e
 delle direttive di cui all’articolo 7 siano documentate in modo corrispondente al loro
 stato attuale.
+3
+
+172.010.58
 Art. 9
+
+Consiglio federale e Amministrazione federale
 
 Acquisizione di prestazioni
 
@@ -217,13 +237,6 @@ l’impiego delle TIC nei loro settori.
 
 prestazioni interno interessato e sulla base di analisi di mercato e benchmarking
 esterni, il dipartimento o la Cancelleria federale decide:
-
-3
-
-172.010.58
-
-Consiglio federale e Amministrazione federale
-
 a.
 
 se una prestazione TIC è acquisita da fornitori interni o esterni;
@@ -235,59 +248,15 @@ da quali fornitori di prestazioni interni è acquisita la prestazione TIC.
 3 Il Consiglio federale decide in merito al modello di mercato per i servizi standard.
 4 È fatta salva la legislazione sugli acquisti pubblici.
 
-Capitolo 3:
-Sicurezza TIC e Stato maggiore speciale per la sicurezza delle
-informazioni
-Art. 10
+Capitolo 3: ...
+Art. 10 e 117
+Art. 128
 
-Protezione dei mezzi TIC e dei dati
-
-1 Le unità amministrative sono responsabili della protezione dei loro sistemi e appli-
-
-cazioni TIC e dei loro dati (oggetti da proteggere).
-2 Esse esaminano regolarmente gli oggetti da proteggere e adottano le necessarie
-
-misure di sicurezza.
-Art. 11
-
-Rapporti e comunicazioni
-
-1 Le unità amministrative, le organizzazioni e le persone che rientrano nel campo
-
-d’applicazione della presente ordinanza e sono a conoscenza di eventi che riguardano la sicurezza degli oggetti da proteggere, ne danno comunicazione:
-a.
-
-all’Organo direzione informatica della Confederazione (ODIC);
-
-b.
-
-all’Incaricato della sicurezza informatica del proprio dipartimento o della
-Cancelleria federale.
-
-2 Alla fine dell’anno i dipartimenti e la Cancelleria federale riferiscono all’ODIC
-
-sullo stato d’attuazione delle misure di sicurezza.
-3 In base a questi rapporti, ogni anno l’ODIC informa il Consiglio federale sullo
-
-stato della sicurezza TIC.
-Art. 123
-
-3
-
-4
-
-Abrogato dal n. II 1 dell’all. 3 all’O del 2 mar. 2018 sullo Stato maggiore federale Protezione della popolazione, con effetto dal 1° apr. 2018 (RU 2018 1093).
-
-O sull’informatica nell’Amministrazione federale
-
-172.010.58
-
-Capitolo 4:4
+Capitolo 4:9
 Partecipazione della Confederazione all’armonizzazione delle
 applicazioni tecniche per la giustizia e la polizia
 Art. 13
 1 I servizi federali che gestiscono applicazioni tecniche per la giustizia e la polizia
-
 cooperano con i Cantoni allo scopo di armonizzare tali applicazioni,
 2 Le modalità della cooperazione, in particolare la creazione di organi comuni della
 
@@ -302,6 +271,22 @@ presente ordinanza.
 inerenti alle applicazioni tecniche per la giustizia e la polizia e garantiscono che tali
 applicazioni siano conformi alle decisioni degli organi comuni.
 
+7
+8
+9
+
+4
+
+Abrogati dall’all. n. 1 dell’O del 27 mag. 2020 sui ciber-rischi, con effetto dal
+1° lug. 2020 (RU 2020 2107).
+Abrogato dal n. II 1 dell’all. 3 all’O del 2 mar. 2018 sullo Stato maggiore federale Protezione della popolazione, con effetto dal 1° apr. 2018 (RU 2018 1093).
+Nuovo testo giusta il n. I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016
+(RU 2016 1783).
+
+O sull’informatica nell’Amministrazione federale
+
+172.010.58
+
 Capitolo 5: Organizzazione e competenze
 Sezione 1: Organi
 Art. 14
@@ -309,9 +294,6 @@ Art. 14
 Consiglio federale
 
 Il Consiglio federale:
-
-4
-
 a.
 
 stabilisce la strategia TIC della Confederazione;
@@ -329,9 +311,9 @@ d.
 
 definisce in quali settori è necessario introdurre o adeguare direttive TIC;
 
-e.
+e.10
 
-emana istruzioni in materia di sicurezza TIC;
+...
 
 f.
 
@@ -341,21 +323,13 @@ mezzi preventivati a livello centrale per progetti TIC;
 g.
 
 decide in caso di divergenze tra i dipartimenti, la Cancelleria federale e
-l’ODIC;
+l’Organo direzione informatica della Confederazione (ODIC);
 
 h.
 
 autorizza deroghe alle proprie direttive.
 
-Nuovo testo giusta il n. I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016
-(RU 2016 1783).
-
-5
-
-172.010.58
 Art. 15
-
-Consiglio federale e Amministrazione federale
 
 Conferenza dei segretari generali
 
@@ -373,13 +347,36 @@ Dipartimento federale delle finanze
 1 Il DFF elabora la strategia TIC della Confederazione.
 2 Emana regolamenti amministrativi nell’ambito dei suoi compiti.
 
+Art. 16a11
+
+Centro nazionale per la cibersicurezza
+
+Il Centro nazionale per la cibersicurezza (NCSC12) di cui all’articolo 12
+dell’OCiber13 è consultato in merito all’elaborazione di direttive informatiche
+dell’Amministrazione federale riguardanti la cibersicurezza e nel quadro di progetti
+informatici rilevanti dal profilo della sicurezza.
+10
+11
+12
+13
+
+Abrogata dall’all. n. 1 dell’O del 27 mag. 2020 sui ciber-rischi, con effetto dal
+1° lug. 2020 (RU 2020 2107).
+Introdotto dall’all. n. 1 dell’O del 27 mag. 2020 sui ciber-rischi, in vigore dal
+1° lug. 2020 (RU 2020 2107).
+National Cyber Security Centre
+RS 120.73
+
+5
+
+172.010.58
 Art. 17
+
+Consiglio federale e Amministrazione federale
 
 Organo direzione informatica della Confederazione
 
 1 L’ODIC ha segnatamente i seguenti compiti:
-
-6
 
 a.
 
@@ -408,36 +405,23 @@ strategia TIC stabilita dal Consiglio federale. Rileva a tal fine le esigenze de
 dipartimenti e della Cancelleria federale. È responsabile della gestione finanziaria delle TIC a livello di Confederazione, come pure degli strumenti di
 sostegno alla gestione e alla direzione delle TIC, in particolare per quanto riguarda il controlling e la gestione del portafoglio TIC;
 
-e.
+e.14 decidere sulle deroghe alle direttive che ha emanato. Se queste deroghe sono
+rilevanti dal profilo della sicurezza, l’ODIC consulta previamente il delegato
+alla cibersicurezza;
+f. e g.15
 
-decidere sulle deroghe alle direttive che ha emanato;
+...
 
-f.
+h.16 nominare un incaricato della sicurezza informatica per i servizi standard;
+i.17 ...
 
-decidere in merito alle richieste dei dipartimenti, della Cancelleria federale e
-delle unità amministrative concernenti disposizioni speciali in relazione
-all’attribuzione di diritti e mandati rilevanti dal profilo della sicurezza, in
-particolare riguardo a firewall, diritti d’accesso e privilegi. L’ODIC decide
-misure di sicurezza TIC specifiche qualora l’Amministrazione federale fosse
-esposta a rischi;
+14
+15
+16
+17
+18
 
-g.
-
-accertare, quale organo peritale incaricato da un dipartimento o dalla Cancelleria federale, i fatti legati a incidenti presunti o avvenuti in relazione alla sicurezza;
-
-O sull’informatica nell’Amministrazione federale
-
-172.010.58
-
-h.
-
-nominare l’Incaricato della sicurezza informatica della Confederazione;
-
-i.
-
-gestire la «Centrale d’annuncio e d’analisi per la sicurezza dell’informazione
-MELANI» in collaborazione con il Servizio delle attività informative della
-Confederazione;
+6
 
 j.
 
@@ -450,7 +434,23 @@ gestire la Segreteria «e-government Svizzera»;
 l.
 
 gestire il Servizio specializzato «Tecnologie dell’informazione nell’ambito
-degli acquisti pubblici» (art. 21 dell’O del 22 nov. 20065 concernente l’organizzazione degli acquisti pubblici della Confederazione).
+degli acquisti pubblici» (art. 21 dell’O del 22 nov. 200618 concernente
+l’organizzazione degli acquisti pubblici della Confederazione).
+
+Nuovo testo giusta l’all. n. 1 dell’O del 27 mag. 2020 sui ciber-rischi, in vigore dal
+1° lug. 2020 (RU 2020 2107).
+Abrogate dall’all. n. 1 dell’O del 27 mag. 2020 sui ciber-rischi, con effetto dal
+1° lug. 2020 (RU 2020 2107).
+Nuovo testo giusta l’all. n. 1 dell’O del 27 mag. 2020 sui ciber-rischi, in vigore dal
+1° lug. 2020 (RU 2020 2107).
+Abrogata dall’all. n. 1 dell’O del 27 mag. 2020 sui ciber-rischi, con effetto dal
+1° lug. 2020 (RU 2020 2107).
+[RU 2006 5613, 2009 6149 n. III 2, 2010 3175 all. 3 n. 3, 2011 6093 all. n. 2. RU 2012
+5935 art. 39 cpv. 1]. Vedi ora l’O del 24 ott. 2012 concernente l’organizzazione degli acquisti pubblici dell’Amministrazione federale (RS 172.056.15).
+
+O sull’informatica nell’Amministrazione federale
+
+172.010.58
 
 2 L’ODIC collabora con i Cantoni, con le competenti organizzazioni, con l’econo-
 
@@ -476,44 +476,17 @@ Consiglio informatico della Confederazione
 
 1 Il consiglio informatico della Confederazione (CIC) si compone del delegato per la
 
-direzione TIC (art. 20a dell’O del 17 feb. 20106 sull’organizzazione del Dipartimento federale delle finanze) e di un rappresentante nominato appositamente per ciascun
-dipartimento e per la Cancelleria federale. È presieduto dal delegato.
+direzione TIC (art. 20a cpv. 2 dell’ordinanza del 17 febbraio 201019 sull’organizzazione del Dipartimento federale delle finanze) e di un rappresentante nominato
+appositamente per ciascun dipartimento, per la Cancelleria federale e per il NCSC.
+Esso è presieduto dal delegato.20
 2 Possono partecipare con voto consultivo un rappresentante dell’Amministrazione
-
 federale delle finanze (AFF), dell’Incaricato federale della protezione dei dati e della
 trasparenza (IFPDT), del fornitore di prestazioni interno e dei servizi del Parlamento. In casi specifici possono essere coinvolte altre persone con funzione consultiva.
 3 Il CIC è l’organo consultivo dell’ODIC per gli affari TIC per i quali è richiesta la
-
 concertazione con i dipartimenti e la Cancelleria federale, in particolare per
 l’emanazione di direttive e l’approvazione di deroghe alla loro applicazione.
 
-5
-
-6
-
-[RU 2006 5613, 2009 6149 n. III 2, 2010 3175 all. 3 n. 3, 2011 6093 all. n. 2. RU 2012
-5935 art. 39 cpv. 1]. Vedi ora l’O del 24 ott. 2012 concernente l’organizzazione degli acquisti pubblici dell’Amministrazione federale (RS 172.056.15).
-RS 172.215.1
-
-7
-
-172.010.58
-Art. 19
-
-Consiglio federale e Amministrazione federale
-
-Comitato per la sicurezza informatica
-
-1 Il comitato per la sicurezza informatica (C-SI) si compone degli incaricati della
-
-sicurezza informatica dei dipartimenti e della Cancelleria federale.
-2 Possono partecipare con voto consultivo un rappresentante del Controllo federale
-
-delle finanze (CDF), dell’IFPDT e dei Servizi del Parlamento. In casi specifici
-possono essere coinvolte altre persone con funzione consultiva.
-3 Il C-SI è diretto dall’Incaricato della sicurezza informatica della Confederazione.
-4 È l’organo consultivo dell’ODIC per tutte le questioni inerenti alla sicurezza TIC.
-
+Art. 1921
 Art. 20
 
 Comitato di gestione dei processi di supporto della Confederazione
@@ -521,6 +494,11 @@ Comitato di gestione dei processi di supporto della Confederazione
 1 Il comitato di gestione dei processi di supporto della Confederazione (CGPSC) si
 
 compone di un rappresentante dell’ODIC e di un rappresentante:
+
+19
+20
+21
+
 a.
 
 dell’AFF;
@@ -537,14 +515,27 @@ d.
 
 di armasuisse (Logistica e Immobili DDPS).
 
+RS 172.215.1
+Nuovo testo giusta l’all. n. 1 dell’O del 27 mag. 2020 sui ciber-rischi, in vigore dal
+1° lug. 2020 (RU 2020 2107).
+Abrogato dall’all. n. 1 dell’O del 27 mag. 2020 sui ciber-rischi, con effetto dal
+1° lug. 2020 (RU 2020 2107).
+
+7
+
+172.010.58
+
+Consiglio federale e Amministrazione federale
+
 2 È presieduto dal rappresentante dell’ODIC.
 3 Possono partecipare con voto consultivo un rappresentante dell’Ufficio federale
+
 dell’informatica e della telecomunicazione e un rappresentante della Base d’aiuto
 alla condotta.
 4 Il CGPSC coordina le decisioni tra l’AFF, l’UFPER, l’UFCL, la Logistica e gli
 
 Immobili del DDPS e l’ODIC in materia di assistenza TIC ai processi di supporto
-impiegati in tutta l’Amministrazione federale per le finanze, il personale, le costruzioni, la logistica, il controllo gestionale degli acquisti e la gestione immobiliare.7
+impiegati in tutta l’Amministrazione federale per le finanze, il personale, le costruzioni, la logistica, il controllo gestionale degli acquisti e la gestione immobiliare.22
 
 Sezione 2: Beneficiari di prestazioni
 Art. 21
@@ -553,9 +544,9 @@ Principi
 
 1 I beneficiari di prestazioni sono le unità e i servizi di cui all’articolo 2.
 2 I beneficiari delle prestazioni sono responsabili del rispetto delle direttive TIC,
-
 nonché delle decisioni del Consiglio federale, del DFF, dell’ODIC e dei dipartimenti
 o della Cancelleria federale nel loro settore di competenza.
+
 Art. 22
 
 Compiti dei beneficiari di prestazioni
@@ -563,17 +554,6 @@ Compiti dei beneficiari di prestazioni
 1 I beneficiari di prestazioni impiegano le TIC in maniera economica e allestiscono
 
 un preventivo corrispondente.
-7
-
-8
-
-Nuovo testo giusta il n. III 2 dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016
-(RU 2015 4873).
-
-O sull’informatica nell’Amministrazione federale
-
-172.010.58
-
 2 Essi concludono con i fornitori di prestazioni accordi di progetti e prestazioni e
 
 approntano un portafoglio dei loro studi, progetti e applicazioni (portafoglio TIC).
@@ -589,10 +569,9 @@ Principi
 1 Ogni dipartimento dispone al massimo di un proprio fornitore di prestazioni inter-
 
 no.
-2 I fornitori delle prestazioni sono responsabili del rispetto delle direttive TIC, non-
-
-ché delle decisioni del Consiglio federale, del DFF, dell’ODIC e dei dipartimenti o
+2 I fornitori delle prestazioni sono responsabili del rispetto delle direttive TIC, nonché delle decisioni del Consiglio federale, del DFF, dell’ODIC e dei dipartimenti o
 della Cancelleria federale nel loro settore di competenza.
+
 Art. 24
 
 Compiti dei fornitori di prestazioni interni
@@ -600,6 +579,17 @@ Compiti dei fornitori di prestazioni interni
 1 I fornitori di prestazioni interni forniscono ai beneficiari di prestazioni le presta-
 
 zioni TIC conformemente ai relativi accordi di progetti e prestazioni.
+22
+
+8
+
+Nuovo testo giusta il n. III 2 dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4873).
+
+O sull’informatica nell’Amministrazione federale
+
+172.010.58
+
 2 Essi
 
 tengono una contabilità analitica dettagliata e presentano periodicamente
@@ -620,36 +610,21 @@ Procedura
 1 La procedura d’acquisizione di prestazioni TIC da fornitori esterni è retta dai
 
 seguenti atti:
-
-8
-9
-10
-
 a.
 
-legge federale del 16 dicembre 19948 sugli acquisti pubblici;
+legge federale del 16 dicembre 199423 sugli acquisti pubblici;
 
 b.
 
-ordinanza dell’11 dicembre 19959 sugli acquisti pubblici;
+ordinanza dell’11 dicembre 199524 sugli acquisti pubblici;
 
 c.
 
-ordinanza del 22 novembre 200610 concernente l’organizzazione degli acquisti pubblici della Confederazione;
+ordinanza del 22 novembre 200625 concernente l’organizzazione degli acquisti pubblici della Confederazione;
 
-RS 172.056.1
-RS 172.056.11
-[RU 2006 5613, 2009 6149 n. III 2, 2010 3175 all. 3 n. 3, 2011 6093 all. n. 2. RU 2012
-5935 art. 39 cpv. 1]. Vedi ora l’O del 24 ott. 2012 concernente l’organizzazione degli acquisti pubblici dell’Amministrazione federale (RS 172.056.15).
-
-9
-
-172.010.58
 d.
 
-Consiglio federale e Amministrazione federale
-
-ordinanza del 5 dicembre 200811 sulla gestione immobiliare e la logistica
+ordinanza del 5 dicembre 200826 sulla gestione immobiliare e la logistica
 della Confederazione;
 
 2 In caso di acquisizione di prestazioni presso un fornitore esterno, le direttive TIC
@@ -664,13 +639,21 @@ Contratti modello
 
 Per l’acquisizione di prestazioni TIC da fornitori esterni, il committente si basa sui
 contratti modello esistenti.
-Art. 26a12
+Art. 26a27
 
 Rendere accessibili i dati ai fornitori esterni di prestazioni TIC
 
 1 I dati che non sono accessibili a chiunque possono essere resi accessibili ai forni-
 
 tori esterni di prestazioni TIC alle seguenti condizioni:
+
+23
+24
+25
+
+26
+27
+
 a.
 
 l’accesso è necessario per la fornitura della prestazione TIC;
@@ -679,7 +662,19 @@ b.
 
 l’autorità responsabile dei dati vi ha acconsentito per scritto;
 
+RS 172.056.1
+RS 172.056.11
+[RU 2006 5613, 2009 6149 n. III 2, 2010 3175 all. 3 n. 3, 2011 6093 all. n. 2. RU 2012
+5935 art. 39 cpv. 1]. Vedi ora l’O del 24 ott. 2012 concernente l’organizzazione degli acquisti pubblici dell’Amministrazione federale (RS 172.056.15).
+RS 172.010.21
+Introdotto dal n. I dell’O del 30 set. 2016, in vigore dal 1° nov. 2016 (RU 2016 3445).
+
+9
+
+172.010.58
 c.
+
+Consiglio federale e Amministrazione federale
 
 sono stati presi adeguati provvedimenti contrattuali, organizzativi e tecnici
 per impedire l’ulteriore diffusione dei dati.
@@ -696,33 +691,17 @@ Gestione finanziaria delle TIC
 1 La preventivazione e la contabilizzazione dei mezzi TIC vengono di norma effet-
 
 tuate a livello decentralizzato secondo le disposizioni della legge federale del
-7 ottobre 200513 sulle finanze della Confederazione.
+7 ottobre 200528 sulle finanze della Confederazione.
 2 L’ODIC gestisce i mezzi preventivati a livello centrale per la fornitura dei servizi
-
 standard. L’esercizio dei servizi standard è di principio preventivato a livello decentralizzato dai beneficiari di prestazioni e fatturato a questi ultimi in funzione delle
 prestazioni acquisite. I beneficiari di prestazioni tengono conto degli aspetti quantitativi e qualitativi dei servizi standard nell’ambito degli accordi sui livelli di servizio
 SLA (accordi di prestazioni).
 3 L’ODIC gestisce i mezzi preventivati a livello centrale per progetti informatici che
-
 secondo pianificazione non possono essere finanziati dalle unità amministrative.
 4 L’ODIC gestisce i mezzi preventivati a livello centrale per i progetti non pianifica-
 
 bili.
-11
-12
-13
-
-10
-
-RS 172.010.21
-Introdotto dal n. I dell’O del 30 set. 2016, in vigore dal 1° nov. 2016 (RU 2016 3445).
-RS 611.0
-
-O sull’informatica nell’Amministrazione federale
-
 Art. 28
-
-172.010.58
 
 Revisione informatica
 
@@ -731,7 +710,6 @@ Revisione informatica
 Confederazione.
 2 Essa è svolta dal Controllo federale delle finanze (CFF).
 3 I dipartimenti e la Cancelleria federale possono proporre al CFF singoli oggetti ai
-
 fini della revisione informatica.
 
 Capitolo 7: Disposizioni finali
@@ -739,20 +717,28 @@ Art. 29
 
 Abrogazione e modifica del diritto vigente
 
-1 L’ordinanza del 26 settembre 200314 sull’informatica nell’Amministrazione fede-
+1 L’ordinanza del 26 settembre 200329 sull’informatica nell’Amministrazione fede-
 
 rale è abrogata.
 2 La modifica del diritto vigente è disciplinata nell’allegato.
 
+28
+29
+
+10
+
+RS 611.0
+[RU 2003 3687, 2007 3401 art. 22 cpv. 2, 2010 635 all. n. 2, 2011 4491]
+
+O sull’informatica nell’Amministrazione federale
+
 Art. 30
+
+172.010.58
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2012.
-
-14
-
-[RU 2003 3687, 2007 3401 art. 22 cpv. 2, 2010 635 all. n. 2, 2011 4491]
 
 11
 
@@ -764,9 +750,9 @@ Allegato
 (art. 29 cpv. 2)
 
 Modifica del diritto vigente
-…15
+…30
 
-15
+30
 
 12
 
