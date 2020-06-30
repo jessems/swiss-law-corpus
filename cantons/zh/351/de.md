@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "351"
 title: "Gewaltschutzgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://zh.odat.ch/cc/351-079.html"
+version: "2020-07-01"
+source: "https://zh.odat.ch/cc/351-109.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23422"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -22,28 +22,33 @@ beschliesst:
 
 # A. Allgemeines
 
-###### § 1 Zweck
+###### § 1[^3] Zweck
 
-<sup>1</sup> Das Gesetz bezweckt den Schutz, die Sicherheit und die Unterstützung von Personen, die durch häusliche Gewalt betroffen sind.
+<sup>1</sup> Das Gesetz bezweckt den Schutz, die Sicherheit und die Unterstützung von Personen, die betroffen sind von
 
-<sup>2</sup> Der Kanton fördert vorbeugende Massnahmen zur Verminderung der häuslichen Gewalt und die Zusammenarbeit der damit befassten Stellen.
+- a. häuslicher Gewalt,
+- b. Stalking.
 
-###### § 2 Begriffe
+<sup>2</sup> Der Kanton fördert vorbeugende Massnahmen zur Verminderung von häuslicher Gewalt und Stalking sowie die Zusammenarbeit der damit befassten Stellen.
+
+###### § 2[^3] Begriffe
 
 <sup>1</sup> Häusliche Gewalt liegt vor, wenn eine Person in einer bestehenden oder einer aufgelösten familiären oder partnerschaftlichen Beziehung in ihrer körperlichen, sexuellen oder psychischen Integrität verletzt oder gefährdet wird
 
 - a. durch Ausübung oder Androhung von Gewalt oder
 - b. durch mehrmaliges Belästigen, Auflauern oder Nachstellen.
 
-<sup>2</sup> Als gefährdende Person gilt, wer häusliche Gewalt ausübt oder androht.
+<sup>2</sup> Stalking liegt vor, wenn jemand durch mehrmaliges Belästigen, Auflauern, Nachstellen oder Drohen in seiner Handlungsfreiheit beeinträchtigt oder gefährdet wird.
 
-<sup>3</sup> Als gefährdete Person gilt, wer von häuslicher Gewalt betroffen ist.
+<sup>3</sup> Als gefährdende Person gilt, wer häusliche Gewalt oder Stalking ausübt oder androht.
+
+<sup>4</sup> Als gefährdete Person gilt, wer von häuslicher Gewalt oder Stalking betroffen ist.
 
 # B. Anordnung von Schutzmassnahmen
 
 ###### § 3 Polizeiliche Anordnung; Geltung
 
-<sup>1</sup> Liegt ein Fall von häuslicher Gewalt vor, stellt die Polizei den Sachverhalt fest und ordnet umgehend die zum Schutz der gefährdeten Personen notwendigen Massnahmen an.
+<sup>1</sup> Liegt ein Fall von häuslicher Gewalt oder Stalking vor, stellt die Polizei den Sachverhalt fest und ordnet umgehend die zum Schutz der gefährdeten Personen notwendigen Massnahmen an.[^3]
 
 <sup>2</sup> Die Polizei kann
 
@@ -51,7 +56,7 @@ beschliesst:
 - b. ihr untersagen, von der Polizei bezeichnete, eng umgrenzte Gebiete zu betreten, und
 - c. ihr verbieten, mit den gefährdeten und diesen nahe stehenden Personen in irgendeiner Form Kontakt aufzunehmen.
 
-<sup>3</sup> Die Schutzmassnahmen gelten während 14 Tagen ab Mitteilung an die gefährdende Person. Sie ergehen unter der Strafandrohung gemäss Art. 292 StGB[^3].
+<sup>3</sup> Die Schutzmassnahmen gelten während 14 Tagen ab Mitteilung an die gefährdende Person. Sie ergehen unter der Strafandrohung gemäss Art. 292 StGB[^4].
 
 ###### § 4 Mitteilung
 
@@ -85,7 +90,7 @@ Innert fünf Tagen nach Geltungsbeginn der Schutzmassnahme kann die gefährdende
 
 <sup>1</sup> Die Gesuche um gerichtliche Beurteilung einer polizeilichen Schutzmassnahme und um Verlängerung, Änderung oder Aufhebung einer haftrichterlichen Schutzmassnahme müssen unter Beilage der Verfügung schriftlich begründet werden.
 
-<sup>2</sup> Zuständiges Gericht ist die Haftrichterin oder der Haftrichter am Ort der Begehung der häuslichen Gewalt.
+<sup>2</sup> Zuständiges Gericht ist die Haftrichterin oder der Haftrichter am Ort der Begehung der häuslichen Gewalt oder des Stalkings.[^3]
 
 ###### § 9 Verfahrensgrundsätze
 
@@ -101,7 +106,7 @@ Innert fünf Tagen nach Geltungsbeginn der Schutzmassnahme kann die gefährdende
 
 <sup>1</sup> Das zuständige Gericht weist das Gesuch um Aufhebung der Schutzmassnahmen ab oder heisst das Gesuch um Verlängerung der Massnahmen gut, wenn der Fortbestand der Gefährdung glaubhaft ist. Es kann eine andere Schutzmassnahme gemäss § 3 Abs. 2 anordnen.
 
-<sup>2</sup> Bei Gesuchen um Verlängerung, Änderung oder Aufhebung von Schutzmassnahmen entscheidet das Gericht vorläufig, wenn die Gesuchsgegnerin oder der Gesuchsgegner nicht angehört worden ist.[^4]
+<sup>2</sup> Bei Gesuchen um Verlängerung, Änderung oder Aufhebung von Schutzmassnahmen entscheidet das Gericht vorläufig, wenn die Gesuchsgegnerin oder der Gesuchsgegner nicht angehört worden ist.[^5]
 
 <sup>3</sup> Es teilt den Entscheid den Parteien sowie der Polizei mit einer kurzen Begründung schriftlich mit, auch wenn der Entscheid mündlich eröffnet wurde.
 
@@ -111,7 +116,7 @@ Innert fünf Tagen nach Geltungsbeginn der Schutzmassnahme kann die gefährdende
 
 <sup>2</sup> Die Einsprache ist schriftlich begründet zu erheben. Ihr kommt keine aufschiebende Wirkung zu.
 
-###### § 11a[^5] Beschwerde ans Verwaltungsgericht
+###### § 11a[^6] Beschwerde ans Verwaltungsgericht
 
 <sup>1</sup> Gegen Entscheide des zuständigen Gerichts kann innert fünf Tagen beim Verwaltungsgericht Beschwerde erhoben werden.
 
@@ -119,7 +124,7 @@ Innert fünf Tagen nach Geltungsbeginn der Schutzmassnahme kann die gefährdende
 
 ###### § 12 Kosten
 
-<sup>1</sup> Wird das Gesuch um Aufhebung einer Schutzmassnahme gemäss § 5 gutgeheissen, so werden die Verfahrenskosten auf die Staatskasse genommen. In den übrigen Fällen werden die Kosten in der Regel der unterliegenden Partei auferlegt.
+<sup>1</sup> Wird das Gesuch um Aufhebung einer Schutzmassnahme gemäss § 5 gutgeheissen, so werden die Verfahrenskosten auf die Staatskasse genommen. In den übrigen Fällen können die Kosten der unterliegenden Partei auferlegt werden, wenn gegen sie Massnahmen nach § 3 Abs. 2 erlassen oder verlängert werden.[^3]
 
 <sup>2</sup> Jede Partei hat die Gegenpartei nach Massgabe ihres Unterliegens für Kosten und Umtriebe zu entschädigen.
 
@@ -132,21 +137,21 @@ Innert fünf Tagen nach Geltungsbeginn der Schutzmassnahme kann die gefährdende
 - a. die Gefährdung gemäss § 2 Abs. 1 schwer wiegend und unmittelbar ist und nicht auf andere Weise abgewendet werden kann oder
 - b. dies zur Sicherung des Vollzugs einer Schutzmassnahme notwendig ist.
 
-<sup>2</sup> Die Polizei darf eine Person nicht länger als notwendig, längstens aber 24 Stunden in Gewahrsam behalten. Die Rechtmässigkeit des Gewahrsams wird auf Gesuch der betroffenen Person durch das zuständige Gericht überprüft. Dem Begehren kommt keine aufschiebende Wirkung zu.[^6]
+<sup>2</sup> Die Polizei darf eine Person nicht länger als notwendig, längstens aber 24 Stunden in Gewahrsam behalten. Die Rechtmässigkeit des Gewahrsams wird auf Gesuch der betroffenen Person durch das zuständige Gericht überprüft. Dem Begehren kommt keine aufschiebende Wirkung zu.[^7]
 
 ###### § 14 Verlängerung
 
 <sup>1</sup> Ist ein Gewahrsam von mehr als 24 Stunden notwendig, so stellt die Polizei innert 24 Stunden ab Beginn des Gewahrsams dem zuständigen Gericht gemäss § 8 Abs. 2 einen begründeten Antrag auf Verlängerung.
 
-<sup>2</sup> Das Gericht hört die gefährdende Person an und entscheidet innert zweier Arbeitstage ab Antragseingang. Die Verlängerung erfolgt für längstens vier Tage. Art. 224 ff. StPO[^7] sind sinngemäss anzuwenden.[^6]
+<sup>2</sup> Das Gericht hört die gefährdende Person an und entscheidet innert zweier Arbeitstage ab Antragseingang. Die Verlängerung erfolgt für längstens vier Tage. Art. 224 ff. StPO[^8] sind sinngemäss anzuwenden.[^7]
 
-<sup>3</sup> Der Entscheid ist mit Beschwerde beim Verwaltungsgericht anfechtbar. § 11 a gilt sinngemäss.[^4]
+<sup>3</sup> Der Entscheid ist mit Beschwerde beim Verwaltungsgericht anfechtbar. § 11 a gilt sinngemäss.[^5]
 
 # E. Flankierende Massnahmen
 
-###### § 15[^8] Informations- und Mitteilungspflichten
+###### § 15 Informations- und Mitteilungspflichten
 
-<sup>1</sup> Leben Minderjährige im Haushalt der gefährdeten oder gefährdenden Person, so teilt die Polizei die angeordneten Schutzmassnahmen der zuständigen Kindes- und Erwachsenenschutzbehörde (KESB) mit.
+<sup>1</sup> Leben Minderjährige im Haushalt der gefährdeten oder gefährdenden Person, so teilt die Polizei bei häuslicher Gewalt die angeordneten Schutzmassnahmen der zuständigen Kindes- und Erwachsenenschutzbehörde (KESB) mit. Bei Stalking erfolgt nur eine Mitteilung, wenn das Kindeswohl gefährdet erscheint.[^3]
 
 <sup>2</sup> Die Polizei informiert die gefährdete und die gefährdende Person über das weitere Verfahren und die spezialisierten Beratungsstellen. Sie übermittelt die Verfügung, mit der die Schutzmassnahmen angeordnet worden sind, sowie allenfalls weitere notwendige Unterlagen je einer Beratungsstelle für gefährdete und gefährdende Personen.
 
@@ -156,19 +161,19 @@ Innert fünf Tagen nach Geltungsbeginn der Schutzmassnahme kann die gefährdende
 
 <sup>1</sup> Der Kanton bezeichnet spezialisierte Beratungsstellen für gefährdende und gefährdete Personen und unterstützt die Tätigkeit dieser Organisationen.
 
-<sup>2</sup> Nach einer Mitteilung gemäss § 15 Abs. 2 nimmt die Beratungsstelle mit den gefährdeten und den gefährdenden Personen umgehend Kontakt auf. Wünscht eine Person keine Beratung, werden die von der Polizei übermittelten Unterlagen von den Beratungsstellen vernichtet.
+<sup>2</sup> Nach Erhalt einer Verfügung gemäss § 15 Abs. 2 nehmen die Beratungsstellen mit den gefährdeten und den gefährdenden Personen umgehend Kontakt auf. Wünscht eine Person keine Beratung, werden die von der Polizei übermittelten Unterlagen von den Beratungsstellen vernichtet.[^3]
 
 ###### § 17 Interventionsstelle
 
-<sup>1</sup> Die kantonale Interventionsstelle gegen häusliche Gewalt gewährleistet, steuert, koordiniert und überprüft die Zusammenarbeit der mit häuslicher Gewalt befassten Behörden und Beratungsstellen.
+<sup>1</sup> Die kantonale Interventionsstelle gegen häusliche Gewalt gewährleistet, steuert, koordiniert und überprüft die Zusammenarbeit der mit häuslicher Gewalt und Stalking befassten Behörden und Beratungsstellen.[^3]
 
 <sup>2</sup> Die zuständige Direktion des Regierungsrates setzt eine fachübergreifende Arbeitsgruppe ein, welche die Arbeit der Interventionsstelle unterstützt und begleitet.
 
-###### § 18 Aus- und Weiterbildung
+###### § 18[^3] Aus- und Weiterbildung
 
-<sup>1</sup> Der Kanton sorgt für die fachliche Aus- und Weiterbildung der mit häuslicher Gewalt befassten Behörden und Beratungsstellen.
+<sup>1</sup> Der Kanton sorgt für die fachliche Aus- und Weiterbildung der mit häuslicher Gewalt und Stalking befassten Behörden und Beratungsstellen.
 
-<sup>2</sup> Er fördert die regelmässige Information der Bevölkerung zu Fragen der häuslichen Gewalt.
+<sup>2</sup> Er fördert die regelmässige Information der Bevölkerung zu Fragen von häuslicher Gewalt und Stalking.
 
 <sup>3</sup> Er unterstützt die Tätigkeit entsprechender Organisationen, insbesondere für vorbeugende Massnahmen zur Verminderung der Gewalt.
 
@@ -182,10 +187,11 @@ Gerichtsverfassungsgesetz vom 13. Juni 1976 wird wie folgt geändert: . . .[^9]
 
 [^1]: OS 61, 445. Inkrafttreten: 1. April 2007.
 [^2]: ABl 2005, 762.
-[^3]: SR 311.0.
-[^4]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
-[^5]: Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
-[^6]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 583; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
-[^7]: SR 312.0.
-[^8]: Fassung gemäss Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 1. Januar 2013.
+[^3]: Fassung gemäss G vom 13. Januar 2020 (OS 75, 301; ABl 2019-03-22). In Kraft seit 1. Juli 2020.
+[^4]: SR 311.0.
+[^5]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^6]: Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^7]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 583; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
+[^8]: SR 312.0.
 [^9]: Text siehe OS 61, 445.
+[^10]: Fassung gemäss Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 1. Januar 2013.
