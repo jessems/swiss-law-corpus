@@ -3,20 +3,19 @@ jurisdiction: "FR"
 number: "210.1"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "fr"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/26085/fr"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/190070/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5717"
 format: "pdf"
 ---
 
 210.1
 Loi d'application du code civil suisse (LACC)
-du 10.02.2012 (version entrée en vigueur le 01.07.2015)
+du 10.02.2012 (version entrée en vigueur le 01.07.2020)
 
 Le Grand Conseil du canton de Fribourg
 Vu le code civil suisse du 10 décembre 1907 (CCS);
-Vu la loi fédérale du 30 mars 1911 complétant le code civil suisse (Livre
-cinquième: Droit des obligations) (CO);
+Vu la loi fédérale du 30 mars 1911 complétant le code civil suisse (Livre cinquième: Droit des obligations) (CO);
 Vu le code de procédure civile du 19 décembre 2008 (CPC);
 Vu la loi du 31 mai 2010 sur la justice (LJ);
 Vu le message du Conseil d'Etat du 23 août 2011;
@@ -31,7 +30,8 @@ Art. 1
 Objet de la présente loi
 1
 Cette loi règle l'application du droit privé fédéral, principalement du code
-civil et du code des obligations, ainsi que le droit privé cantonal, sous réserve de la législation spéciale.
+civil et du code des obligations, ainsi que le droit privé cantonal, sous réserve
+de la législation spéciale.
 Art. 2
 Législation spéciale
 1
@@ -43,7 +43,8 @@ au mariage et au partenariat enregistré ainsi qu'à l'adoption;
 d) le recouvrement et l'avance des pensions alimentaires;
 e) la protection de l'enfant et de l'adulte;
 f)
-la surveillance des institutions de prévoyance et des institutions servant à la prévoyance professionnelle;
+la surveillance des institutions de prévoyance et des institutions servant
+à la prévoyance professionnelle;
 g) l'acquisition d'immeubles par des personnes à l'étranger;
 1
 
@@ -72,28 +73,27 @@ le bail à loyer et le bail à ferme.
 Art. 3
 Autorités judiciaires compétentes
 1
-La compétence des autorités judiciaires se détermine conformément à la
-loi sur la justice, sauf disposition contraire.
+La compétence des autorités judiciaires se détermine conformément à la loi
+sur la justice, sauf disposition contraire.
 Art. 4
 Titres authentiques (CCS 9, Titre final 55; CPC 179)
 1
-Les titres authentiques sont établis par les notaires selon la procédure pré vue par la législation sur le notariat.
+Les titres authentiques sont établis par les notaires selon la procédure prévue
+par la législation sur le notariat.
 2
-Les compétences attribuées par la législation spéciale, notamment aux
-géomètres et aux conservateurs et conservatrices du registre foncier, demeurent réservées.
+Les compétences attribuées par la législation spéciale, notamment aux géomètres et aux conservateurs et conservatrices du registre foncier, demeurent
+réservées.
 Art. 5
 Modes de publication
 1
 Les publications prescrites par le droit privé se font d'ordinaire dans la
 Feuille officielle du canton de Fribourg (FO).
 2
-Si les circonstances le justifient, l'autorité peut aussi faire procéder à des
-publications dans l'organe officiel de publication d'un autre canton et/ou
-dans la Feuille officielle suisse du commerce (FOSC). Exceptionnellement,
-elle peut en outre recourir à d'autres modes de publication propres à at teindre les personnes concernées.
+Si les circonstances le justifient, l'autorité peut aussi faire procéder à des publications dans l'organe officiel de publication d'un autre canton et/ou dans la
+Feuille officielle suisse du commerce (FOSC). Exceptionnellement, elle peut
+en outre recourir à d'autres modes de publication propres à atteindre les personnes concernées.
 3
-Dans les affaires soumises au code de procédure civile, les règles sur la
-notification par voie édictale (art. 141 CPC) demeurent réservées.
+Dans les affaires soumises au code de procédure civile, les règles sur la notification par voie édictale (art. 141 CPC) demeurent réservées.
 
 2
 
@@ -107,50 +107,67 @@ Droit des personnes
 
 Art. 6
 
-Mesures contre la violence, les menaces ou le harcèlement
-(CCS 28b al. 4)
+Mesures contre la violence, les menaces ou le harcèlement (CCS
+28b al. 4)
 1
-La Police cantonale est compétente, par un officier ou une officière de po lice judiciaire, pour prendre à l'égard de l'auteur-e de violence, de menaces
-ou de harcèlement les décisions suivantes:
+La Police cantonale est compétente, par un officier ou une officière de police judiciaire, pour prendre à l'égard de l'auteur-e de violence, de menaces ou
+de harcèlement les décisions suivantes:
 a) l'expulsion immédiate du logement commun en cas de crise, pour une
-durée maximale de dix jours, avec l'interdiction d'y retourner et le re trait des clés y donnant accès;
+durée maximale de vingt jours, avec l'interdiction d'y retourner et le retrait des clés y donnant accès;
 b) les arrêts de police pour une durée maximale de vingt-quatre heures,
 dans le but d'assurer l'exécution de la décision d'expulsion immédiate
-ou de protéger une victime d'un danger sérieux et imminent pour son
-intégrité physique ou psychique. Pour le surplus, les modalités des arrêts de police sont réglées par les articles 217 et suivants du code de
-procédure pénale suisse du 5 octobre 2007 relatifs à l'arrestation provisoire, applicables par analogie.
+ou de protéger une victime d'un danger sérieux et imminent pour son intégrité physique ou psychique. Pour le surplus, les modalités des arrêts
+de police sont réglées par les articles 217 et suivants du code de procédure pénale suisse du 5 octobre 2007 relatifs à l'arrestation provisoire,
+applicables par analogie.
 2
-La décision est notifiée par l'officier ou l'officière de police judiciaire à
-l'auteur-e de l'atteinte. Cette personne-ci est informée de son droit de
-contester la décision et de la possibilité de s'adresser à un organisme de
-consultation.
+La décision est notifiée par l'officier ou l'officière de police judiciaire à l'auteur-e de l'atteinte. Cette personne-ci est informée de son droit de contester la
+décision et de la possibilité de s'adresser à un organisme de consultation.
 3
-Une copie de la décision est communiquée à la personne menacée. Celleci est informée de son droit de s'adresser à un centre de consultation LAVI
-et de requérir des mesures protectrices prévues par le droit fédéral.
+Une copie de la décision est communiquée à la personne menacée. Celle-ci
+est informée de son droit de s'adresser à un centre de consultation LAVI et de
+requérir des mesures protectrices prévues par le droit fédéral.
 4
 Les décisions prises par la Police cantonale peuvent, dans les trois jours,
-faire l'objet d'une contestation auprès du président ou de la présidente du tri bunal. Les règles de la procédure sommaire sont applicables; toutefois, la
+faire l'objet d'une contestation auprès du président ou de la présidente du tribunal. Les règles de la procédure sommaire sont applicables; toutefois, la
 contestation n'a pas d'effet suspensif.
 5
-Le Conseil d'Etat fixe les conditions de la reconnaissance des organisa tions qui prennent en charge les auteur-e-s et les victimes d'actes de violence, de menaces ou de harcèlement. L'Etat peut participer, par le verse ment de contributions non remboursables, au financement de ces organisations ainsi qu'aux thérapies qu'elles dispensent.
-Art. 7
-Personnes morales de droit cantonal (CCS 59)
-1
-Les personnes morales instituées par le droit cantonal (notamment l'Etat et
-ses établissements personnalisés, les communes et les associations de com munes ainsi que les corporations ecclésiastiques) sont soumises aux lois civiles dans tous les actes de la vie civile. Toutefois, les limites et formes
-prescrites par les lois, ordonnances, règlements, statuts et actes de fondation
-qui leur sont relatifs demeurent réservées.
+Le Conseil d'Etat fixe les conditions de la reconnaissance des organisations
+qui prennent en charge les victimes et les auteur-e-s d'actes de violence, de
+menaces ou de harcèlement. L'Etat participe, par le versement de contributions non remboursables, au financement de ces organisations ainsi qu'aux
+prestations qu'elles dispensent.
+6
+En cas d'expulsion du logement commun prononcée conformément à l'article 6 al. 1 let. a, l'auteur-e de violence est astreint-e à des entretiens de sensibilisation auprès d'un organisme reconnu de prise en charge des auteur-e-s
+de violence domestique. Les modalités de ce suivi sont réglées par le Conseil
+d'Etat, par voie d'ordonnance.
+
 3
 
 210.1
 
 Code civil - Loi d'application
-2
 
+Art. 6b
+Communication des mesures (CCS 28b al. 3bis)
+1
+Les mesures prises en application des dispositions civiles de protection des
+victimes de violence, menaces et harcèlement doivent être communiquées à
+la Police cantonale, service cantonal chargé des problèmes de violence domestique au sens de l'article 8a al. 1 LACP.
+2
+Conformément à l'article 28b al. 3 bis CCS, ces mesures sont communiquées
+à l'autorité de protection de l'enfant et de l'adulte si cela semble nécessaire à
+l'accomplissement de ses tâches, à la protection du demandeur ou si cela sert
+à l'exécution de la décision.
+Art. 7
+Personnes morales de droit cantonal (CCS 59)
+1
+Les personnes morales instituées par le droit cantonal (notamment l'Etat et
+ses établissements personnalisés, les communes et les associations de communes ainsi que les corporations ecclésiastiques) sont soumises aux lois civiles dans tous les actes de la vie civile. Toutefois, les limites et formes prescrites par les lois, ordonnances, règlements, statuts et actes de fondation qui
+leur sont relatifs demeurent réservées.
+2
 Il ne peut plus être créé de sociétés d'allmends et autres semblables en tant
 que personnes morales de droit public cantonal à partir du 1 er janvier 2013,
 sauf par la fusion de sociétés existantes. L'ancien droit reste applicable aux
-personnes morales de droit public existantes, et les règles du code des obli gations sur la société coopérative s'appliquent à titre supplétif.
+personnes morales de droit public existantes, et les règles du code des obligations sur la société coopérative s'appliquent à titre supplétif.
 Art. 8
 Association illicite (CCS 78)
 1
@@ -161,23 +178,32 @@ Surveillance des fondations (CCS 59, 80ss)
 1
 Les fondations de droit privé dont la surveillance relève du canton ou des
 communes sont soumises au contrôle de l'autorité cantonale désignée par le
-Conseil d'Etat, à l'exception des fondations de famille et des fondations ec clésiastiques. Le Conseil d'Etat fixe les modalités de la surveillance.
+Conseil d'Etat, à l'exception des fondations de famille et des fondations ecclésiastiques. Le Conseil d'Etat fixe les modalités de la surveillance.
 2
-Les recours contre les décisions de l'autorité de surveillance sont portés
-devant le Tribunal cantonal. Pour le surplus, le code de procédure et de juridiction administrative est applicable.
+Les recours contre les décisions de l'autorité de surveillance sont portés devant le Tribunal cantonal. Pour le surplus, le code de procédure et de juridiction administrative est applicable.
 3
-La mesure dans laquelle la surveillance de l'autorité cantonale peut s'exercer sur les fondations de droit public est fixée par voie d'ordonnance.
+La mesure dans laquelle la surveillance de l'autorité cantonale peut s'exercer
+sur les fondations de droit public est fixée par voie d'ordonnance.
+
 4
-La surveillance des institutions de prévoyance et des institutions servant à
-la prévoyance professionnelle est régie par la législation spéciale. Le
-Conseil d'Etat est compétent pour adhérer à une région de surveillance com mune au sens de la législation fédérale.
+
+210.1
+
+Code civil - Loi d'application
+
+La surveillance des institutions de prévoyance et des institutions servant à la
+prévoyance professionnelle est régie par la législation spéciale. Le Conseil
+d'Etat est compétent pour adhérer à une région de surveillance commune au
+sens de la législation fédérale.
 5
-L'autorité de surveillance peut infliger une amende de 4000 francs au plus
-à la fondation qui, après avoir reçu une sommation, ne se conforme pas,
-dans le délai fixé, à une décision. Lorsque les circonstances le justifient,
-cette amende peut aussi être infligée aux organes de la fondation à titre per sonnel.
+L'autorité de surveillance peut infliger une amende de 4000 francs au plus à
+la fondation qui, après avoir reçu une sommation, ne se conforme pas, dans le
+délai fixé, à une décision. Lorsque les circonstances le justifient, cette
+amende peut aussi être infligée aux organes de la fondation à titre personnel.
 6
 Le Conseil d'Etat fixe par voie d'ordonnance les émoluments de surveillance.
+4
+
 3
 
 Droit de la famille
@@ -186,15 +212,8 @@ Art. 9a
 Prévoyance professionnelle (CCS 122, 123; CPC 281 al. 3)
 1
 Le Tribunal cantonal est compétent pour trancher les litiges en matière de
-partage des prestations de sortie conformément à l'article 281 al. 3 du code
-de procédure civile.
-
-4
-
-210.1
-
-Code civil - Loi d'application
-
+partage des prestations de sortie conformément à l'article 281 al. 3 du code de
+procédure civile.
 Art. 10
 Offices de consultation (CCS 171)
 1
@@ -209,14 +228,22 @@ Art. 12
 Surveillance des enfants placés chez des parents nourriciers
 (CCS 316)
 1
-La Direction chargée de la protection de la jeunesse et des structures d'ac cueil de la petite enfance 1) est compétente pour délivrer l'autorisation d'accueil et pour surveiller le placement d'enfants chez des parents nourriciers.
+La Direction chargée de la protection de la jeunesse et des structures d'accueil de la petite enfance 1) est compétente pour délivrer l'autorisation d'accueil et pour surveiller le placement d'enfants chez des parents nourriciers.
 2
-Certaines tâches de surveillance peuvent être déléguées à des services et
-institutions publics ou privés qui ont des connaissances appropriées dans le
-domaine de l'éducation ou de la garde d'enfants et qui sont organisés à cet
-effet.
+Certaines tâches de surveillance peuvent être déléguées à des services et institutions publics ou privés qui ont des connaissances appropriées dans le domaine de l'éducation ou de la garde d'enfants et qui sont organisés à cet effet.
 3
 La répartition des compétences, les modalités de la surveillance, les exceptions et la procédure sont déterminées par le Conseil d'Etat par voie d'ordonnance.
+
+1)
+
+Actuellement: Direction de la santé et des affaires sociales.
+
+5
+
+210.1
+
+Code civil - Loi d'application
+
 Art. 13
 Indivision (CCS 348)
 1
@@ -232,55 +259,50 @@ Juges de paix (CCS 457ss; CPC 249 let. c)
 Le ou la juge de paix exerce la juridiction gracieuse dans le domaine des
 successions, sous réserve de la compétence des notaires.
 2
-En dérogation à l'article 51 al. 1 de la loi du 31 mai 2010 sur la justice, le
-ou la juge de paix a compétence dans les cas suivants soumis à la procédure
+En dérogation à l'article 51 al. 1 de la loi du 31 mai 2010 sur la justice, le ou
+la juge de paix a compétence dans les cas suivants soumis à la procédure
 sommaire:
 a) la consignation d'un testament oral (art. 507 CCS);
-b) le dépôt de sûretés en cas de succession d'une personne déclarée ab sente (art. 546 CCS);
+b) le dépôt de sûretés en cas de succession d'une personne déclarée absente (art. 546 CCS);
+c) le sursis au partage et les mesures conservatoires visant à protéger les
+droits des cohéritiers ou cohéritières d'une personne insolvable (art. 604
+al. 2 et 3 CCS).
+3
+La réalisation de certaines opérations peut être déléguée au personnel du
+greffe ou à des assesseur-e-s. En outre, lorsque cela paraît nécessaire, notamment en raison de la complexité de la succession, le ou la juge de paix s'as sure le concours de mandataires professionnels, aux frais de la succession.
+Ceux-ci engagent leur propre responsabilité.
+Art. 15
+Notaires (CCS 499ss, 534, 559)
+1
+Les notaires exercent les activités qui incombent à leur office en application
+de la législation sur le notariat, notamment pour ce qui est de dresser les dispositions pour cause de mort en la forme authentique et de recevoir en dépôt
+les testaments olographes.
+Art. 16
+Disposition pour cause de mort (CCS 556 ) – Communication
+1
+Le ou la notaire qui a la garde d'une disposition pour cause de mort en avise,
+dès la connaissance du décès, le ou la juge de paix du lieu d'ouverture de la
+succession.
+2
+Quiconque a accepté la garde d'un tel acte ou en a trouvé un parmi les effets
+du testateur ou de la testatrice doit le remettre dès la connaissance du décès
+au ou à la juge de paix, qui dresse un procès-verbal de la présentation et de
+l'état du document et le commet à la garde d'un ou d'une notaire.
 
-1)
-
-Actuellement: Direction de la santé et des affaires sociales.
-
-5
+6
 
 210.1
 
 Code civil - Loi d'application
 
-c)
-
-le sursis au partage et les mesures conservatoires visant à protéger les
-droits des cohéritiers ou cohéritières d'une personne insolvable (art.
-604 al. 2 et 3 CCS).
-3
-La réalisation de certaines opérations peut être déléguée au personnel du
-greffe ou à des assesseur-e-s. En outre, lorsque cela paraît nécessaire, notamment en raison de la complexité de la succession, le ou la juge de paix
-s'assure le concours de mandataires professionnels, aux frais de la succes sion. Ceux-ci engagent leur propre responsabilité.
-Art. 15
-Notaires (CCS 499ss, 534, 559)
-1
-Les notaires exercent les activités qui incombent à leur office en application de la législation sur le notariat, notamment pour ce qui est de dresser
-les dispositions pour cause de mort en la forme authentique et de recevoir
-en dépôt les testaments olographes.
-Art. 16
-Disposition pour cause de mort (CCS 556 ) – Communication
-1
-Le ou la notaire qui a la garde d'une disposition pour cause de mort en
-avise, dès la connaissance du décès, le ou la juge de paix du lieu d'ouverture
-de la succession.
-2
-Quiconque a accepté la garde d'un tel acte ou en a trouvé un parmi les ef fets du testateur ou de la testatrice doit le remettre dès la connaissance du
-décès au ou à la juge de paix, qui dresse un procès-verbal de la présentation
-et de l'état du document et le commet à la garde d'un ou d'une notaire.
 Art. 17
 
 Disposition pour cause de mort (CCS 556) – Convocation (CCS
 557)
 1
-En vue de l'ouverture d'une disposition pour cause de mort, le ou la juge
-de paix fait convoquer par le ou la notaire, dix jours à l'avance, les héritiers
-et héritières légaux et institués qui lui sont connus ou leurs représentants.
+En vue de l'ouverture d'une disposition pour cause de mort, le ou la juge de
+paix fait convoquer par le ou la notaire, dix jours à l'avance, les héritiers et
+héritières légaux et institués qui lui sont connus ou leurs représentants.
 Art. 18
 
 Disposition pour cause de mort (CCS 556) – Ouverture (CCS
@@ -291,47 +313,50 @@ pour cause de mort, l'ouvre et charge le ou la notaire d'en faire la lecture.
 2
 Le ou la notaire dresse le procès-verbal de l'ouverture; les nom, prénom et
 domicile des personnes convoquées et des personnes présentes y sont mentionnés.
-
-6
-
-210.1
-
-Code civil - Loi d'application
-
 Art. 19
 Disposition pour cause de mort (CCS 556) – Avis
 1
 Si le ou la notaire apprend que des héritiers ou héritières légaux n'ont pas
 été convoqués à la séance d'ouverture, il les informe de ce qu'elle a eu lieu.
-Cet avis leur est donné par lettre, si le ou la notaire connaît leur domicile;
-sinon, il est inséré dans la Feuille officielle.
+Cet avis leur est donné par lettre, si le ou la notaire connaît leur domicile; si non, il est inséré dans la Feuille officielle.
 Art. 20
 
-Disposition pour cause de mort (CCS 556) – Communication
-aux ayants droit (CCS 558)
+Disposition pour cause de mort (CCS 556) – Communication aux
+ayants droit (CCS 558)
 1
-D'office et aux frais de la succession, le ou la notaire délivre aux héritiers
-et héritières une expédition de la disposition pour cause de mort et du pro cès-verbal d'ouverture et aux légataires et autres bénéficiaires l'extrait des
-clauses qui les concernent. Si leur domicile est inconnu, il procède aux publications nécessaires dans la Feuille officielle.
+D'office et aux frais de la succession, le ou la notaire délivre aux héritiers et
+héritières une expédition de la disposition pour cause de mort et du procèsverbal d'ouverture et aux légataires et autres bénéficiaires l'extrait des clauses
+qui les concernent. Si leur domicile est inconnu, il procède aux publications
+nécessaires dans la Feuille officielle.
 Art. 21
 Acceptation de la succession (CCS 466, 555, 560)
 1
-A défaut d'héritiers ou héritières, la succession est dévolue à la commune
-du dernier domicile de la personne défunte.
+A défaut d'héritiers ou héritières, la succession est dévolue à la commune du
+dernier domicile de la personne défunte.
 2
-L'acceptation expresse d'une succession est déclarée au ou à la juge de
-paix. Les personnes morales de droit cantonal ne peuvent accepter des successions qu'après avoir demandé le bénéfice d'inventaire.
+L'acceptation expresse d'une succession est déclarée au ou à la juge de paix.
+Les personnes morales de droit cantonal ne peuvent accepter des successions
+qu'après avoir demandé le bénéfice d'inventaire.
 Art. 22
 Héritiers ou héritières sans personnalité civile (CCS 539)
 1
-Le ou la juge de paix veille à ce que les libéralités faites à un groupe de
-personnes qui n'a pas la personnalité civile soient portées à la connaissance
-de la Direction chargée de la surveillance des fondations 2).
+Le ou la juge de paix veille à ce que les libéralités faites à un groupe de per sonnes qui n'a pas la personnalité civile soient portées à la connaissance de la
+Direction chargée de la surveillance des fondations 2).
+2)
+
+Actuellement: Direction de la sécurité et de la justice.
+
+7
+
+210.1
+
+Code civil - Loi d'application
+
 Art. 23
 Mesures en cas d'absence (CCS 546 à 550)
 1
-Le ou la juge de paix prend les mesures nécessaires pour assurer l'inventaire, l'évaluation et la gestion des biens et pour veiller aux intérêts de la
-personne absente. Le cas échéant, il ou elle requiert qu'une déclaration d'ab sence soit prononcée d'office.
+Le ou la juge de paix prend les mesures nécessaires pour assurer l'inventaire, l'évaluation et la gestion des biens et pour veiller aux intérêts de la personne absente. Le cas échéant, il ou elle requiert qu'une déclaration d'absence
+soit prononcée d'office.
 Art. 24
 Inventaire conservatoire et scellés (CCS 490, 551ss, 568)
 1
@@ -342,58 +367,36 @@ Les ayants droit sont avisés de la clôture de l'inventaire. Si leur domicile
 n'est pas connu, l'avis est inséré dans la Feuille officielle.
 3
 Il est procédé à l'apposition de scellés si d'autres mesures de sûreté ne paraissent pas suffisantes et nonobstant toute opposition.
-2)
-
-Actuellement: Direction de la sécurité et de la justice.
-
-7
-
-210.1
-
-Code civil - Loi d'application
 4
-
 Les règles valables en matière fiscale sont applicables par analogie.
-
 Art. 25
 Revendications (CCS 490, 551ss, 568)
 1
 La personne qui dirige les opérations d'inventaire apprécie provisoirement
 les revendications et porte au procès-verbal sa décision à cet égard.
 2
-Suivant les circonstances, elle remet aux personnes intéressées les objets
-revendiqués, au besoin moyennant sûretés.
+Suivant les circonstances, elle remet aux personnes intéressées les objets revendiqués, au besoin moyennant sûretés.
 Art. 26
 Bénéfice d'inventaire (CCS 581) – Objets
 1
 Tous les biens ayant une valeur commerciale, y compris les objets à revendiquer en mains tierces, sont portés à l'inventaire. Les créances et les dettes
 sont déterminées en leur état au jour du décès.
 2
-La personne qui a déclaré une créance ou une dette peut demander, aux
-frais de la succession, une attestation de son intervention.
+La personne qui a déclaré une créance ou une dette peut demander, aux frais
+de la succession, une attestation de son intervention.
 Art. 27
 Bénéfice d'inventaire (CCS 581) – Classement
 1
-Chaque objet, muni d'un numéro d'ordre, est spécialement désigné à l'in ventaire; s'il est assuré de manière individuelle ou s'il y a lieu à estimation,
-sa valeur est indiquée.
+Chaque objet, muni d'un numéro d'ordre, est spécialement désigné à l'inventaire; s'il est assuré de manière individuelle ou s'il y a lieu à estimation, sa valeur est indiquée.
 2
 Les biens qui présentent une certaine valeur sont, en principe, estimés par
 expertise.
 3
-Les collections et assortiments qui ne peuvent être avantageusement ven dus par parties sont portés en un seul article et sous un seul numéro.
+Les collections et assortiments qui ne peuvent être avantageusement vendus
+par parties sont portés en un seul article et sous un seul numéro.
 4
-Les objets analogues ou de même nature (notamment le mobilier de ménage et d'exploitation) sont, autant que possible, classés ensemble.
-Art. 28
-Administration des biens (CCS 581, 585)
-1
-Le ou la juge de paix fait vendre au mieux des intérêts des ayants droit les
-biens dont la conservation serait dispendieuse ou dommageable.
-2
-Si les circonstances l'exigent, notamment s'il y a lieu de continuer l'exploi tation commerciale, industrielle ou agricole de la personne défunte, le ou la
-juge de paix nomme un administrateur ou une administratrice qui gère tout
-ou partie de la succession, à charge de rendre compte à qui il appartiendra.
-L'administrateur ou l'administratrice engage sa propre responsabilité et a les
-mêmes responsabilités que les curateurs ou curatrices.
+Les objets analogues ou de même nature (notamment le mobilier de ménage
+et d'exploitation) sont, autant que possible, classés ensemble.
 
 8
 
@@ -401,6 +404,16 @@ mêmes responsabilités que les curateurs ou curatrices.
 
 Code civil - Loi d'application
 
+Art. 28
+Administration des biens (CCS 581, 585)
+1
+Le ou la juge de paix fait vendre au mieux des intérêts des ayants droit les
+biens dont la conservation serait dispendieuse ou dommageable.
+2
+Si les circonstances l'exigent, notamment s'il y a lieu de continuer l'exploitation commerciale, industrielle ou agricole de la personne défunte, le ou la
+juge de paix nomme un administrateur ou une administratrice qui gère tout ou
+partie de la succession, à charge de rendre compte à qui il appartiendra. L'administrateur ou l'administratrice engage sa propre responsabilité et a les
+mêmes responsabilités que les curateurs ou curatrices.
 5
 
 Droits réels
@@ -412,15 +425,16 @@ Propriété
 Art. 29
 Parties intégrantes et accessoires (CCS 642, 644)
 1
-D'après l'usage local, sont considérés comme parties intégrantes d'un immeuble les éléments qui ne peuvent en être séparés sans le détruire, le dété riorer ou l'altérer, telles les portes, les fenêtres et les autres installations
-semblables qui sont exclusivement destinées à l'usage de cet immeuble.
+D'après l'usage local, sont considérés comme parties intégrantes d'un immeuble les éléments qui ne peuvent en être séparés sans le détruire, le détériorer ou l'altérer, telles les portes, les fenêtres et les autres installations semblables qui sont exclusivement destinées à l'usage de cet immeuble.
 2
 Sont considérés comme accessoires, d'après l'usage local, les objets mobiliers qui sont affectés d'une manière durable à l'exploitation, à la jouissance
-ou à la garde d'une chose principale, tels les ustensiles, machines et mobi lier nécessaires à l'exploitation d'un établissement industriel ou commercial,
-ainsi que les autres objets destinés au service de la chose principale.
+ou à la garde d'une chose principale, tels les ustensiles, machines et mobilier
+nécessaires à l'exploitation d'un établissement industriel ou commercial, ainsi
+que les autres objets destinés au service de la chose principale.
 3
 Au surplus, l'usage local est précisé dans les directives de l'Etablissement
-cantonal d'assurance des bâtiments relatives à la délimitation entre l'assurance des bâtiments et l'assurance du mobilier dans le canton de Fribourg.
+cantonal d'assurance des bâtiments relatives à la délimitation entre l'assurance
+des bâtiments et l'assurance du mobilier dans le canton de Fribourg.
 Art. 30
 Formation de nouvelles terres (CCS 659)
 1
@@ -429,18 +443,8 @@ fonds nouvellement occupés prennent, à titre de compensation, le lit abandonn�
 Art. 31
 Terrains en mouvement – Définition (CCS 660a)
 1
-Le ou la propriétaire qui rend vraisemblable que son terrain est en mouvement permanent peut demander à la Direction dont relève la mensuration
-officielle 3) que soit défini le périmètre des fonds concernés par ce mouvement.
-2
-La Direction ne prend la décision de procéder à cette définition que si
-cette procédure est justifiée, en particulier vu la nature des immeubles
-concernés.
-3
-Les frais liés à cette décision sont répartis de la manière suivante:
-a) un tiers à la charge de l'Etat;
-b) un tiers à la charge de la commune;
-c) un tiers à la charge des propriétaires concernés des fonds privés inclus
-dans le périmètre ainsi qu'à la charge des titulaires des servitudes inscrites au registre foncier comme droits distincts et permanents.
+Le ou la propriétaire qui rend vraisemblable que son terrain est en mouvement permanent peut demander à la Direction dont relève la mensuration officielle 3) que soit défini le périmètre des fonds concernés par ce mouvement.
+
 3)
 
 Actuellement: Direction des finances.
@@ -450,20 +454,30 @@ Actuellement: Direction des finances.
 210.1
 
 Code civil - Loi d'application
-4
 
-Les cas où cette définition a lieu d'office, conformément à la législation
-sur la mensuration officielle, sont réservés.
+La Direction ne prend la décision de procéder à cette définition que si cette
+procédure est justifiée, en particulier vu la nature des immeubles concernés.
+3
+Les frais liés à cette décision sont répartis de la manière suivante:
+a) un tiers à la charge de l'Etat;
+b) un tiers à la charge de la commune;
+c) un tiers à la charge des propriétaires concernés des fonds privés inclus
+dans le périmètre ainsi qu'à la charge des titulaires des servitudes inscrites au registre foncier comme droits distincts et permanents.
+4
+Les cas où cette définition a lieu d'office, conformément à la législation sur
+la mensuration officielle, sont réservés.
+2
+
 Art. 32
 Terrains en mouvement – Périmètre (CCS 660a)
 1
-La Direction dont relève la mensuration officielle fait procéder à la consta tation du périmètre des territoires en mouvement permanent, par l'intermé diaire des organes de la mensuration officielle.
+La Direction dont relève la mensuration officielle fait procéder à la constatation du périmètre des territoires en mouvement permanent, par l'intermédiaire des organes de la mensuration officielle.
 2
 Elle met ce périmètre à l'enquête publique. Cette enquête est annoncée par
-publication faite dans la Feuille officielle et par avis personnel adressé à
-tous les propriétaires des fonds inclus dans ce périmètre ou limitrophes de
-celui-ci. Elle a lieu au Registre foncier et dure trente jours; toute personne
-concernée peut, durant ce délai, former une réclamation auprès de la Direction. La décision de celle-ci est sujette à un recours au Tribunal cantonal.
+publication faite dans la Feuille officielle et par avis personnel adressé à tous
+les propriétaires des fonds inclus dans ce périmètre ou limitrophes de celui-ci.
+Elle a lieu au Registre foncier et dure trente jours; toute personne concernée
+peut, durant ce délai, former une réclamation auprès de la Direction. La décision de celle-ci est sujette à un recours au Tribunal cantonal.
 3
 Le Conseil d'Etat désigne les territoires en mouvement permanent en approuvant le plan du périmètre; cette décision est publiée dans la Feuille officielle et mentionnée au registre foncier sur les feuillets des immeubles
 concernés. Le conservateur ou la conservatrice en informe les propriétaires.
@@ -476,58 +490,63 @@ Terrains en mouvement – Nouvelles limites (CCS 660a, 703)
 1
 Lorsque le périmètre a été défini et qu'il n'est pas possible d'obtenir le
 concours de tous les propriétaires à la détermination des nouvelles limites,
-celle-ci a lieu selon la procédure prévue par la législation sur les remanie ments parcellaires agricoles ou urbains, appliquée par analogie.
+celle-ci a lieu selon la procédure prévue par la législation sur les remaniements parcellaires agricoles ou urbains, appliquée par analogie.
 Art. 34
 Immeubles sans maître (CCS 658, 664)
 1
 Les immeubles immatriculés comme biens sans maître et ceux qui ont fait
 l'objet d'une déréliction deviennent la propriété de l'Etat.
-Art. 35
-Fouilles (CCS 686)
-1
-Il est interdit de réaliser une fouille ou une autre excavation, de retirer la
-terre qui soutient un fonds voisin, d'entreposer des choses ou d'exercer une
-autre activité analogue si cela risque de nuire à un mur ou une autre
-construction sis sur le fonds voisin, à moins de construire un ouvrage de
-protection ou de respecter une distance suffisante pour prévenir tout dommage.
-
 10
 
 210.1
 
 Code civil - Loi d'application
 
+Art. 35
+Fouilles (CCS 686)
+1
+Il est interdit de réaliser une fouille ou une autre excavation, de retirer la
+terre qui soutient un fonds voisin, d'entreposer des choses ou d'exercer une
+autre activité analogue si cela risque de nuire à un mur ou une autre construction sis sur le fonds voisin, à moins de construire un ouvrage de protection ou
+de respecter une distance suffisante pour prévenir tout dommage.
 Art. 36
 Mur mitoyen (CCS 686) – Dans l'alignement des bornes
 1
-Sous réserve des règles de droit public concernant les constructions, un
-mur peut être élevé dans l'alignement des bornes du fonds. Ce mur deviendra mitoyen en tout ou en partie, à la demande du voisin ou de la voisine,
-contre remboursement de la moitié de la valeur de la partie mitoyenne du
-mur et la moitié de la valeur du sol sur lequel cette partie est construite.
+Sous réserve des règles de droit public concernant les constructions, un mur
+peut être élevé dans l'alignement des bornes du fonds. Ce mur deviendra mitoyen en tout ou en partie, à la demande du voisin ou de la voisine, contre
+remboursement de la moitié de la valeur de la partie mitoyenne du mur et la
+moitié de la valeur du sol sur lequel cette partie est construite.
 Art. 37
 Mur mitoyen (CCS 686) – Présomption
 1
-Tout mur servant de séparation entre bâtiments est présumé mitoyen jus qu'à la hauteur du bâtiment le plus bas, sauf preuve ou marque du contraire.
+Tout mur servant de séparation entre bâtiments est présumé mitoyen jusqu'à
+la hauteur du bâtiment le plus bas, sauf preuve ou marque du contraire.
 2
-Il y a marque de non-mitoyenneté lorsqu'il existe, pour l'usage d'un seul
-des deux fonds, des ouvertures telles que portes et fenêtres, égout ou, d'un
-côté seulement, soit un chaperon, soit des filets et corbeaux, ou encore un
-retranchement destiné à soutenir les poutres.
+Il y a marque de non-mitoyenneté lorsqu'il existe, pour l'usage d'un seul des
+deux fonds, des ouvertures telles que portes et fenêtres, égout ou, d'un côté
+seulement, soit un chaperon, soit des filets et corbeaux, ou encore un retranchement destiné à soutenir les poutres.
 Art. 38
 Mur mitoyen (CCS 686) – Entretien
 1
 L'entretien et la reconstruction du mur mitoyen sont à la charge des copropriétaires, proportionnellement à leur droit.
 2
-Le ou la copropriétaire dont le bâtiment n'est pas soutenu par le mur mi toyen peut se dispenser de contribuer à ces frais en abandonnant son droit
-de mitoyenneté.
+Le ou la copropriétaire dont le bâtiment n'est pas soutenu par le mur mitoyen peut se dispenser de contribuer à ces frais en abandonnant son droit de
+mitoyenneté.
 Art. 39
 Mur mitoyen (CCS 686) – Appuis
 1
-Chaque copropriétaire peut faire bâtir contre un mur mitoyen et y placer
-des poutres ou solives jusqu'à la moitié de l'épaisseur, mais il ou elle ne peut
-y appliquer ou appuyer aucun ouvrage dont l'effet serait d'affaiblir ou de dégrader le mur.
+Chaque copropriétaire peut faire bâtir contre un mur mitoyen et y placer des
+poutres ou solives jusqu'à la moitié de l'épaisseur, mais il ou elle ne peut y
+appliquer ou appuyer aucun ouvrage dont l'effet serait d'affaiblir ou de dégrader le mur.
 2
 Aucun des copropriétaires ne peut pratiquer de cavité dans le mur mitoyen.
+
+11
+
+210.1
+
+Code civil - Loi d'application
+
 Art. 40
 Mur mitoyen (CCS 686) – Remplacement
 1
@@ -541,15 +560,8 @@ travaux de reconstruction.
 Toutefois, le voisin ou la voisine devra contribuer, pour une part équitable,
 aux frais de restauration du mur séparatif, si ce dernier était en mauvais état
 ou ne correspondait plus aux exigences légales.
-11
-
-210.1
-
-Code civil - Loi d'application
 3
-
-Lorsqu'on reconstruit un mur mitoyen ou une maison tout entière, les servitudes se continuent, sans aggravation, à l'égard du nouveau mur ou de la
-nouvelle maison.
+Lorsqu'on reconstruit un mur mitoyen ou une maison tout entière, les servitudes se continuent, sans aggravation, à l'égard du nouveau mur ou de la nouvelle maison.
 Art. 41
 Mur mitoyen (CCS 686) – Surélévation
 1
@@ -557,12 +569,13 @@ Chaque copropriétaire peut surélever le mur mitoyen, mais il ou elle doit
 supporter seul-e la dépense de l'exhaussement et les frais d'entretien de la
 partie non commune.
 2
-Si le mur mitoyen n'est pas en état de supporter la surélévation, la personne qui veut l'exhausser le reconstruit en entier à ses frais, et l'excédent
-de l'épaisseur se prend de son côté; elle doit, le cas échéant, indemniser le
-voisin ou la voisine du dommage qui lui est causé.
+Si le mur mitoyen n'est pas en état de supporter la surélévation, la personne
+qui veut l'exhausser le reconstruit en entier à ses frais, et l'excédent de l'épaisseur se prend de son côté; elle doit, le cas échéant, indemniser le voisin ou la
+voisine du dommage qui lui est causé.
 3
-Le voisin ou la voisine qui n'a pas contribué à l'exhaussement peut acqué rir la mitoyenneté de la partie surélevée en payant la moitié du coût et, le
-cas échéant, la valeur de la moitié du sol fourni pour l'excédent d'épaisseur.
+Le voisin ou la voisine qui n'a pas contribué à l'exhaussement peut acquérir
+la mitoyenneté de la partie surélevée en payant la moitié du coût et, le cas
+échéant, la valeur de la moitié du sol fourni pour l'excédent d'épaisseur.
 Art. 42
 Mur mitoyen (CCS 686) – Approfondissement des fondations
 1
@@ -572,23 +585,13 @@ profondes, mais il ou elle doit payer seul-e le coût de ces travaux.
 Le voisin ou la voisine qui n'a pas contribué à cet ouvrage peut en acquérir
 la mitoyenneté en payant la moitié de la dépense.
 Art. 43
-
 Mur mitoyen (CCS 686) – Parties contiguës d'un même bâtiment
 1
 Lorsque différentes parties contiguës d'un même bâtiment appartiennent à
 divers propriétaires, aucun d'eux ne peut y apporter des modifications de nature à nuire aux autres.
 2
 Les parties mitoyennes et tout ce qui intéresse également l'ensemble des
-propriétaires doivent être entretenus en bon état, à frais communs et propor tionnellement au droit de chacun.
-Art. 44
-
-Restrictions dans les plantations (CCS 687, 688) – Champ d'application
-1
-Les restrictions dans les plantations s'appliquent aux plantations volontaires ainsi qu'à celles qui ont crû spontanément.
-2
-Elles ne s'appliquent pas aux plantations situées au bord des forêts, des ravins et sur la limite de deux pâturages alpestres. Les dispositions sur les clô tures sont en outre réservées.
-3
-Les dispositions du droit public sont réservées.
+propriétaires doivent être entretenus en bon état, à frais communs et proportionnellement au droit de chacun.
 
 12
 
@@ -596,60 +599,65 @@ Les dispositions du droit public sont réservées.
 
 Code civil - Loi d'application
 
+Art. 44
+
+Restrictions dans les plantations (CCS 687, 688) – Champ d'application
+1
+Les restrictions dans les plantations s'appliquent aux plantations volontaires
+ainsi qu'à celles qui ont crû spontanément.
+2
+Elles ne s'appliquent pas aux plantations situées au bord des forêts, des ravins et sur la limite de deux pâturages alpestres. Les dispositions sur les clôtures sont en outre réservées.
+3
+Les dispositions du droit public sont réservées.
 Art. 45
 
 Restrictions dans les plantations (CCS 687, 688) – Distance et
 hauteur
 1
 La hauteur des plantations, tels les arbres, arbustes et buissons, situées à
-moins de 10 mètres de la ligne séparative doit être inférieure au double de
-la distance séparant la ligne séparative du lieu d'implantation des végétaux.
+moins de 10 mètres de la ligne séparative doit être inférieure au double de la
+distance séparant la ligne séparative du lieu d'implantation des végétaux.
 2
-Lorsque le fonds voisin est une vigne, les plantations doivent être d'une
-hauteur inférieure à la distance séparant ledit fonds du lieu de leur implanta tion.
+Lorsque le fonds voisin est une vigne, les plantations doivent être d'une hauteur inférieure à la distance séparant ledit fonds du lieu de leur implantation.
 3
-La distance se calcule du centre du pied de la plante perpendiculairement
-au point de la ligne séparative le plus rapproché. Lorsque la plantation est
-située sur un terrain en pente, le niveau déterminant pour le calcul de la
-hauteur autorisée est celui du terrain en limite.
+La distance se calcule du centre du pied de la plante perpendiculairement au
+point de la ligne séparative le plus rapproché. Lorsque la plantation est située
+sur un terrain en pente, le niveau déterminant pour le calcul de la hauteur autorisée est celui du terrain en limite.
 Art. 46
 
-Restrictions dans les plantations (CCS 687, 688) – Coupe et
-suppression des plantations
+Restrictions dans les plantations (CCS 687, 688) – Coupe et suppression des plantations
 1
-Le ou la propriétaire du fonds voisin peut exiger la coupe ou, lorsque les
-circonstances le justifient, la suppression des plantations qui ne respectent
-pas les règles fixées à l'article 45, à moins que celles-ci n'aient été plantées
-depuis plus de vingt ans.
+Le ou la propriétaire du fonds voisin peut exiger la coupe ou, lorsque les circonstances le justifient, la suppression des plantations qui ne respectent pas
+les règles fixées à l'article 45, à moins que celles-ci n'aient été plantées depuis
+plus de vingt ans.
 Art. 47
 Restrictions dans les plantations (CCS 687, 688) – Branches
 1
 Le ou la propriétaire d'un fonds peut exiger que les branches d'arbres fruitiers qui avancent sur son fonds et lui portent préjudice soient coupées à une
-hauteur de 4,50 m du sol. Il ou elle peut couper les branches et exiger le
-paiement du travail si, après réclamation, le ou la propriétaire des arbres ne
-les a pas coupées dans un délai convenable.
+hauteur de 4,50 m du sol. Il ou elle peut couper les branches et exiger le paiement du travail si, après réclamation, le ou la propriétaire des arbres ne les a
+pas coupées dans un délai convenable.
 2
-Les arbres ou branches coupés, arrachés ou brisés par le vent et projetés
-sur le fonds voisin doivent, sur demande, être enlevés incessamment par le
-ou la propriétaire des arbres, à défaut de quoi le ou la propriétaire du fonds
-voisin peut évacuer les branches et exiger le paiement du travail.
-Art. 48
-
-Restrictions dans les plantations (CCS 687, 688) – Arbres mitoyens
-1
-Les arbres sur la ligne séparative appartiennent aux deux propriétaires,
-dans la proportion selon laquelle le tronc empiète sur l'un et l'autre des
-fonds.
-2
-Chaque copropriétaire peut requérir que ces arbres soient abattus. Les dis positions de la législation en matière de protection de la nature et du paysage sont réservées.
+Les arbres ou branches coupés, arrachés ou brisés par le vent et projetés sur
+le fonds voisin doivent, sur demande, être enlevés incessamment par le ou la
+propriétaire des arbres, à défaut de quoi le ou la propriétaire du fonds voisin
+peut évacuer les branches et exiger le paiement du travail.
 
 13
 
 210.1
 
 Code civil - Loi d'application
-3
 
+Art. 48
+
+Restrictions dans les plantations (CCS 687, 688) – Arbres mitoyens
+1
+Les arbres sur la ligne séparative appartiennent aux deux propriétaires, dans
+la proportion selon laquelle le tronc empiète sur l'un et l'autre des fonds.
+2
+Chaque copropriétaire peut requérir que ces arbres soient abattus. Les dispositions de la législation en matière de protection de la nature et du paysage
+sont réservées.
+3
 L'arbre abattu est partagé entre les copropriétaires, dans la proportion de
 leur droit.
 Art. 49
@@ -657,20 +665,21 @@ Art. 49
 Restrictions dans les plantations (CCS 687, 688) – Dégagement
 des bornes
 1
-Tous les bois situés à moins de 50 centimètres de la ligne séparative de
-deux fonds forestiers doivent être abattus, afin que la vue d'une borne à
-l'autre soit libre.
+Tous les bois situés à moins de 50 centimètres de la ligne séparative de deux
+fonds forestiers doivent être abattus, afin que la vue d'une borne à l'autre soit
+libre.
 2
-Si cette obligation n'est pas respectée, après la fixation d'un délai conve nable, le ou la propriétaire du fonds voisin peut couper les bois et exiger le
+Si cette obligation n'est pas respectée, après la fixation d'un délai convenable, le ou la propriétaire du fonds voisin peut couper les bois et exiger le
 paiement du travail. Le bois abattu revient au ou à la propriétaire des arbres.
 Art. 50
 Conduites (CCS 691)
 1
-A moins d'urgence, les travaux que nécessitent les conduites ne doivent
-être exécutés qu'en morte saison sur les fonds traversés.
+A moins d'urgence, les travaux que nécessitent les conduites ne doivent être
+exécutés qu'en morte saison sur les fonds traversés.
 2
-Si l'ouvrage est en mauvais état, les propriétaires des fonds servants
-peuvent exiger que l'entretien de la conduite soit effectué pour garantir l'uti lisation et la sécurité de leur bien-fonds.
+Si l'ouvrage est en mauvais état, les propriétaires des fonds servants peuvent
+exiger que l'entretien de la conduite soit effectué pour garantir l'utilisation et
+la sécurité de leur bien-fonds.
 Art. 51
 Droits de passage (CCS 695) – Pour l'exploitation du sol
 1
@@ -679,30 +688,32 @@ du sol, des forêts et même des arbres isolés que l'on ne peut enlever que par
 les fonds voisins.
 2
 Le ou la propriétaire peut, moyennant avis préalable, utiliser les terres voisines pour le transport des fourrages et l'enlèvement des bois d'une forêt ou
-d'arbres isolés, à la condition de ne le faire que durant la morte saison, par
-le trajet le plus court et moyennant, s'il y a lieu, dédommagement équitable
-au ou à la propriétaire des fonds utilisés.
+d'arbres isolés, à la condition de ne le faire que durant la morte saison, par le
+trajet le plus court et moyennant, s'il y a lieu, dédommagement équitable au
+ou à la propriétaire des fonds utilisés.
 3
 Le glissage et le dévalage des bois, à travers le fonds d'autrui, ne peuvent
 avoir lieu que moyennant réparation du dommage et lorsque l'utilisation
 d'autres moyens de transport serait disproportionnée.
-Art. 52
-Droits de passage (CCS 695) – A char (CCS 695, 740)
-1
-Le droit de passage à char implique le droit de passer à pied et avec des
-chevaux ou du bétail ainsi qu'avec les véhicules à moteur servant aux tra vaux d'exploitation.
-2
-Si le chemin est marqué, mais non borné ni autrement limité, il doit être
-large de 4 mètres dans les contours et de 3 mètres partout ailleurs. Toutefois, les largeurs valables lors de la constitution de la servitude restent applicables, sauf convention, décision judiciaire ou usage contraires.
+
 14
 
 210.1
 
 Code civil - Loi d'application
+
+Art. 52
+Droits de passage (CCS 695) – A char (CCS 695, 740)
+1
+Le droit de passage à char implique le droit de passer à pied et avec des chevaux ou du bétail ainsi qu'avec les véhicules à moteur servant aux travaux
+d'exploitation.
+2
+Si le chemin est marqué, mais non borné ni autrement limité, il doit être
+large de 4 mètres dans les contours et de 3 mètres partout ailleurs. Toutefois,
+les largeurs valables lors de la constitution de la servitude restent applicables,
+sauf convention, décision judiciaire ou usage contraires.
 3
-
 L'octroi d'un passage nécessaire demeure réservé.
-
 Art. 53
 
 Droits de passage (CCS 695) – Construction et entretien d'une
@@ -714,13 +725,10 @@ dommage causé.
 Art. 54
 Chemins ruraux (CCS 695, 740)
 1
-Les chemins ruraux sont ceux qui ne servent qu'à l'exploitation de fonds
-déterminés.
+Les chemins ruraux sont ceux qui ne servent qu'à l'exploitation de fonds déterminés.
 2
 L'usage en appartient aux propriétaires de ces fonds ou à leurs ayants droit.
-Toutefois, le ou la propriétaire d'un fonds qui ne peut être commodément
-exploité que par un chemin rural dont il ou elle n'a pas l'usage est admis-e à
-utiliser ce chemin, moyennant le paiement d'une indemnité aux ayants droit.
+Toutefois, le ou la propriétaire d'un fonds qui ne peut être commodément exploité que par un chemin rural dont il ou elle n'a pas l'usage est admis-e à utiliser ce chemin, moyennant le paiement d'une indemnité aux ayants droit.
 Art. 55
 Chemins et sentiers publics (CCS 695, 740)
 1
@@ -737,26 +745,25 @@ Il doit être large de 90 centimètres.
 Art. 57
 Clôtures (CCS 697) – Principe
 1
-Le ou la propriétaire d'un fonds est libre de le clore, sous réserve du pas sage nécessaire, des droits acquis et des restrictions prescrites par la loi.
-2
-Le ou la propriétaire d'un pâturage est tenu-e de le clore de telle manière
-que le bétail ne puisse pénétrer sur un fonds voisin. Est considéré comme
-pâturage tout fonds servant principalement à faire brouter le bétail laissé en
-liberté.
-Art. 58
-Clôtures (CCS 697) – Haies vives
-1
-A moins d'entente entre les propriétaires voisins, la haie vive n'est plantée
-qu'à 60 centimètres de la ligne séparative des fonds. Si elle doit servir de
-clôture entre deux pâturages, elle peut être plantée dans l'alignement des
-bornes.
+Le ou la propriétaire d'un fonds est libre de le clore, sous réserve du passage
+nécessaire, des droits acquis et des restrictions prescrites par la loi.
+
 15
 
 210.1
 
 Code civil - Loi d'application
+
+Le ou la propriétaire d'un pâturage est tenu-e de le clore de telle manière
+que le bétail ne puisse pénétrer sur un fonds voisin. Est considéré comme pâturage tout fonds servant principalement à faire brouter le bétail laissé en liberté.
 2
 
+Art. 58
+Clôtures (CCS 697) – Haies vives
+1
+A moins d'entente entre les propriétaires voisins, la haie vive n'est plantée
+qu'à 60 centimètres de la ligne séparative des fonds. Si elle doit servir de clôture entre deux pâturages, elle peut être plantée dans l'alignement des bornes.
+2
 La haie vive ne peut excéder 120 centimètres de hauteur après la tonte, qui
 doit s'effectuer au moins tous les deux ans ou, si la haie sépare deux pâturages, tous les quatre ans.
 3
@@ -769,18 +776,17 @@ Art. 59
 Clôtures (CCS 697) – En limites
 1
 Toute clôture, hormis la haie vive, peut être établie dans l'alignement des
-bornes, à condition de ne pas excéder 120 centimètres de hauteur. Si elle
-doit dépasser ce maximum, elle sera reculée de la distance correspondant au
-résultat de la différence entre la hauteur maximale autorisée (120 cm) et la
-hauteur effective de la clôture. Ces restrictions ne concernent pas la clôture
-des cours, jardins et pâturages, qui peut être surélevée suivant les besoins.
+bornes, à condition de ne pas excéder 120 centimètres de hauteur. Si elle doit
+dépasser ce maximum, elle sera reculée de la distance correspondant au résultat de la différence entre la hauteur maximale autorisée (120 cm) et la hauteur
+effective de la clôture. Ces restrictions ne concernent pas la clôture des cours,
+jardins et pâturages, qui peut être surélevée suivant les besoins.
 2
-Le voisin ou la voisine acquiert la mitoyenneté de tout ou partie de la clô ture en payant la moitié de la valeur de la partie mitoyenne et du sol qu'elle
+Le voisin ou la voisine acquiert la mitoyenneté de tout ou partie de la clôture en payant la moitié de la valeur de la partie mitoyenne et du sol qu'elle
 occupe.
 3
 Le ou la propriétaire d'un fonds attenant à un pâturage, qui convertit son
-fonds en pâturage, doit acheter la mitoyenneté de la clôture autre qu'une
-haie vive, au prix d'une équitable estimation.
+fonds en pâturage, doit acheter la mitoyenneté de la clôture autre qu'une haie
+vive, au prix d'une équitable estimation.
 Art. 60
 Clôtures (CCS 697) – Fossé
 1
@@ -793,75 +799,78 @@ Art. 61
 Clôtures (CCS 697) – Entretien
 1
 Toute clôture mitoyenne doit être entretenue à frais communs.
-2
-Le ou la propriétaire du fossé mitoyen ne peut pas se soustraire à cette
-obligation en renonçant à la mitoyenneté quand le fossé sert à l'assainissement de son fonds.
-Art. 62
-Clôtures (CCS 697) – Suppression
-1
-Le ou la propriétaire d'une haie mitoyenne dont le fonds a cessé d'être un
-pâturage depuis plus d'une année et le ou la propriétaire d'une haie mi toyenne qui n'est pas tenu-e de clore son fonds peuvent renoncer à la mitoyenneté de la haie, sans cependant pouvoir exiger qu'elle soit supprimée.
 16
 
 210.1
 
 Code civil - Loi d'application
+
+Le ou la propriétaire du fossé mitoyen ne peut pas se soustraire à cette obligation en renonçant à la mitoyenneté quand le fossé sert à l'assainissement de
+son fonds.
 2
 
+Art. 62
+Clôtures (CCS 697) – Suppression
+1
+Le ou la propriétaire d'une haie mitoyenne dont le fonds a cessé d'être un
+pâturage depuis plus d'une année et le ou la propriétaire d'une haie mitoyenne
+qui n'est pas tenu-e de clore son fonds peuvent renoncer à la mitoyenneté de
+la haie, sans cependant pouvoir exiger qu'elle soit supprimée.
+2
 Si la haie mitoyenne est une haie vive, ils peuvent couper les branches qui
 avancent sur leur fonds, sans que le ou la propriétaire du fonds voisin puisse
 être astreint-e à enlever la haie ou à la remplacer par une autre clôture.
 3
-Si la haie entre deux fonds de même nature est supprimée du consentement des deux propriétaires, ils en font le partage, à moins de droits acquis.
+Si la haie entre deux fonds de même nature est supprimée du consentement
+des deux propriétaires, ils en font le partage, à moins de droits acquis.
 Art. 63
 Clôtures (CCS 697) – Abandon
 1
-Si l'un des fonds seulement est un pâturage ou si les fonds séparés ne sont
-ni l'un ni l'autre des pâturages, le ou la propriétaire du fonds grevé de la
-charge de clore peut s'en affranchir en abandonnant la clôture mise en bon
-état selon l'usage local et en payant au voisin ou à la voisine une indemnité
-équivalant à douze ans d'entretien.
+Si l'un des fonds seulement est un pâturage ou si les fonds séparés ne sont ni
+l'un ni l'autre des pâturages, le ou la propriétaire du fonds grevé de la charge
+de clore peut s'en affranchir en abandonnant la clôture mise en bon état selon
+l'usage local et en payant au voisin ou à la voisine une indemnité équivalant à
+douze ans d'entretien.
 2
 En cas de difficulté, le montant de cette indemnité est fixé par expertise.
 3
-Cette prescription n'est pas valable si l'obligation de clore résulte soit
-d'une convention, soit d'une disposition expresse de la loi.
+Cette prescription n'est pas valable si l'obligation de clore résulte soit d'une
+convention, soit d'une disposition expresse de la loi.
 Art. 64
 Clôtures (CCS 697) – Présomption de propriété
 1
-Le mur de clôture entre deux fonds de niveau, mais de différente nature,
-est présumé appartenir exclusivement au ou à la propriétaire du fonds le
-plus précieux dans l'ordre qui suit: le jardin, la vigne, le verger, le pré, le
-champ, le bois.
+Le mur de clôture entre deux fonds de niveau, mais de différente nature, est
+présumé appartenir exclusivement au ou à la propriétaire du fonds le plus
+précieux dans l'ordre qui suit: le jardin, la vigne, le verger, le pré, le champ,
+le bois.
 2
-Le mur de clôture, si les fonds ne sont pas de niveau et s'il soutient le ter rain du fonds le plus élevé, est présumé appartenir exclusivement au ou à la
-propriétaire de ce fonds.
+Le mur de clôture, si les fonds ne sont pas de niveau et s'il soutient le terrain
+du fonds le plus élevé, est présumé appartenir exclusivement au ou à la propriétaire de ce fonds.
 3
 Le fossé de clôture est présumé appartenir exclusivement à la personne du
 côté de laquelle a été fait le rejet de la terre.
 4
-La haie entre deux fonds de différente nature, à l'exception du pâturage,
-est présumée appartenir au ou à la propriétaire du fonds le plus précieux.
+La haie entre deux fonds de différente nature, à l'exception du pâturage, est
+présumée appartenir au ou à la propriétaire du fonds le plus précieux.
 5
-La haie entre un pâturage et un fonds d'une autre nature est présumée ap partenir au ou à la propriétaire du pâturage.
-Art. 65
-Mise à ban (CCS 699; CPC 248 let. c, 258ss)
-1
-Le ou la juge de paix statue sur les demandes de mise à ban et reçoit les
-éventuelles oppositions. Si l'avis de mise à ban est complété par des signaux
-ou des marques régis par la législation sur la circulation routière, le ou la
-propriétaire les installe conformément aux directives de l'autorité compétente.
-2
-Le président ou la présidente du tribunal d'arrondissement statue sur l'ac tion en validation de la mise à ban consécutive à une opposition.
+La haie entre un pâturage et un fonds d'une autre nature est présumée appartenir au ou à la propriétaire du pâturage.
 17
 
 210.1
 
 Code civil - Loi d'application
+
+Art. 65
+Mise à ban (CCS 699; CPC 248 let. c, 258ss)
+1
+Le ou la juge de paix statue sur les demandes de mise à ban et reçoit les
+éventuelles oppositions. Si l'avis de mise à ban est complété par des signaux
+ou des marques régis par la législation sur la circulation routière, le ou la propriétaire les installe conformément aux directives de l'autorité compétente.
+2
+Le président ou la présidente du tribunal d'arrondissement statue sur l'action
+en validation de la mise à ban consécutive à une opposition.
 3
-
 L'amende est prononcée par le préfet conformément à la loi sur la justice.
-
 Art. 66
 Eaux de ruissellement (CCS 664, 689 al. 3, 704)
 1
@@ -871,11 +880,8 @@ Art. 67
 Canal collecteur (CCS 691, 692 al. 1, 702) – Principe
 1
 Le ou la propriétaire du fonds supérieur, qui veut construire dans le fonds
-inférieur un canal collecteur, peut devoir lui donner une longueur et une
-section telles que le ou la propriétaire du fonds inférieur puisse s'en servir
-pour le dessèchement de son terrain sans nuire au dessèchement du fonds
-supérieur. Le ou la propriétaire du fonds inférieur doit supporter les frais
-qu'entraîne l'augmentation de la section ou du parcours du canal.
+inférieur un canal collecteur, peut devoir lui donner une longueur et une section telles que le ou la propriétaire du fonds inférieur puisse s'en servir pour
+le dessèchement de son terrain sans nuire au dessèchement du fonds supérieur. Le ou la propriétaire du fonds inférieur doit supporter les frais qu'entraîne l'augmentation de la section ou du parcours du canal.
 2
 Le ou la propriétaire du fonds supérieur qui veut utiliser un collecteur du
 fonds inférieur doit indemniser de ses frais le ou la propriétaire du fonds inférieur et, en cas de besoin, augmenter à ses frais la section du collecteur.
@@ -890,27 +896,28 @@ Canal collecteur (CCS 691, 692 al. 1, 702) – Entretien et transformation
 Les frais d'entretien du collecteur commun sont répartis dans la même proportion que les frais d'établissement.
 2
 Si le collecteur commun devient insuffisant par suite de nouveaux travaux
-effectués par l'un ou l'autre des propriétaires, il est transformé aux frais de
-la personne qui a fait exécuter les travaux.
-Art. 69
-Choses trouvées (CCS 720 à 722)
-1
-L'Etat, en collaboration avec les communes, met en place un système
-simple et efficace pour assurer la collecte des avis relatifs aux choses trouvées, pour gérer l'éventuel dépôt de ces choses et pour permettre aux ayants
-droit de les récupérer.
-2
-Le Conseil d'Etat adopte les dispositions réglementaires nécessaires.
-Celles-ci désignent notamment l'autorité cantonale compétente pour autoriser la vente d'une chose trouvée et les organes chargés de procéder à la
-vente des choses non réclamées. Elles peuvent autoriser la remise gratuite à
-des tiers ou la destruction de choses non réclamées, lorsqu'elles n'ont pas ou
-peu de valeur marchande.
+effectués par l'un ou l'autre des propriétaires, il est transformé aux frais de la
+personne qui a fait exécuter les travaux.
+
 18
 
 210.1
 
 Code civil - Loi d'application
-3
 
+Art. 69
+Choses trouvées (CCS 720 à 722)
+1
+L'Etat, en collaboration avec les communes, met en place un système simple
+et efficace pour assurer la collecte des avis relatifs aux choses trouvées, pour
+gérer l'éventuel dépôt de ces choses et pour permettre aux ayants droit de les
+récupérer.
+2
+Le Conseil d'Etat adopte les dispositions réglementaires nécessaires. Cellesci désignent notamment l'autorité cantonale compétente pour autoriser la
+vente d'une chose trouvée et les organes chargés de procéder à la vente des
+choses non réclamées. Elles peuvent autoriser la remise gratuite à des tiers ou
+la destruction de choses non réclamées, lorsqu'elles n'ont pas ou peu de valeur marchande.
+3
 L'autorité compétente pour recevoir les annonces d'animaux trouvés est le
 service chargé des affaires vétérinaires 4).
 5.2
@@ -921,33 +928,23 @@ Art. 70
 Aides à l'agriculture (CCS 799 al. 2)
 1
 L'acte constitutif des droits de gages immobiliers destinés à garantir les
-prêts accordés au titre d'aides structurelles à l'agriculture (crédits d'investis sements fédéraux et prêts du Fonds rural) et d'aides aux exploitations paysannes est passé en la forme authentique simplifiée par le conservateur ou la
-conservatrice du Registre foncier. Il en va de même pour l'extension de ces
-droits.
+prêts accordés au titre d'aides structurelles à l'agriculture (crédits d'investissements fédéraux et prêts du Fonds rural) et d'aides aux exploitations paysannes
+est passé en la forme authentique simplifiée par le conservateur ou la conservatrice du Registre foncier. Il en va de même pour l'extension de ces droits.
 2
 Les opérations relatives à la constitution de ces droits de gages, sous forme
 d'hypothèques, sont exemptées des droits sur les gages immobiliers.
 Art. 71
 Purge hypothécaire (CCS 828, 829)
 1
-L'offre de purge est faite par l'intermédiaire du conservateur ou de la
-conservatrice du Registre foncier. Dès qu'elle est parvenue au conservateur
-ou à la conservatrice, elle ne peut plus être retirée qu'avec le consentement
-unanime des créanciers et créancières.
+L'offre de purge est faite par l'intermédiaire du conservateur ou de la conservatrice du Registre foncier. Dès qu'elle est parvenue au conservateur ou à la
+conservatrice, elle ne peut plus être retirée qu'avec le consentement unanime
+des créanciers et créancières.
 2
 Le conservateur ou la conservatrice dresse un état des répartitions de la
 somme offerte. Il ou elle le transmet avec un extrait de l'acte d'aliénation de
-l'immeuble aux créanciers et créancières, les somme de déclarer dans le
-mois s'ils exigent la vente aux enchères publiques et fixe le montant des
-frais qu'ils doivent éventuellement avancer.
-3
-Si la vente a été requise et l'avance de frais effectuée, le conservateur ou la
-conservatrice avise le ou la juge de paix, qui pourvoit aux publications né cessaires, fait procéder aux enchères et transmet au conservateur ou à la
-conservatrice le procès-verbal avec les sommes encaissées, défalcation faite
-des frais, s'il y a lieu.
-4
-Aussitôt que les fonds ont été remis aux créanciers et créancières, le
-conservateur ou la conservatrice radie les hypothèques.
+l'immeuble aux créanciers et créancières, les somme de déclarer dans le mois
+s'ils exigent la vente aux enchères publiques et fixe le montant des frais qu'ils
+doivent éventuellement avancer.
 
 4)
 
@@ -959,28 +956,33 @@ Actuellement: Service de la sécurité alimentaire et des affaires vétérinaire
 
 Code civil - Loi d'application
 
+Si la vente a été requise et l'avance de frais effectuée, le conservateur ou la
+conservatrice avise le ou la juge de paix, qui pourvoit aux publications nécessaires, fait procéder aux enchères et transmet au conservateur ou à la conservatrice le procès-verbal avec les sommes encaissées, défalcation faite des
+frais, s'il y a lieu.
+4
+Aussitôt que les fonds ont été remis aux créanciers et créancières, le conservateur ou la conservatrice radie les hypothèques.
+3
+
 Art. 72
 Répartition de la garantie hypothécaire (CCS 832 à 834)
 1
-En cas de parcellement de l'immeuble grevé, les droits de gages sont reportés sur les feuillets de toutes les nouvelles parcelles. Toutefois, si cellesci appartiennent à plusieurs propriétaires qui ne sont pas tenus solidairement
-et à défaut d'entente entre les personnes intéressées, le conservateur ou la
-conservatrice du Registre foncier procède à la répartition de la garantie
-entre les diverses parcelles. Il ou elle en informe toutes les personnes intéressées, qui ont dix jours pour présenter leurs observations. Ce délai expiré,
-le conservateur ou la conservatrice arrête la répartition et la communique
-aux créanciers et créancières par lettre recommandée.
+En cas de parcellement de l'immeuble grevé, les droits de gages sont reportés sur les feuillets de toutes les nouvelles parcelles. Toutefois, si celles-ci appartiennent à plusieurs propriétaires qui ne sont pas tenus solidairement et à
+défaut d'entente entre les personnes intéressées, le conservateur ou la conservatrice du Registre foncier procède à la répartition de la garantie entre les di verses parcelles. Il ou elle en informe toutes les personnes intéressées, qui ont
+dix jours pour présenter leurs observations. Ce délai expiré, le conservateur
+ou la conservatrice arrête la répartition et la communique aux créanciers et
+créancières par lettre recommandée.
 2
-Le créancier ou la créancière qui n'accepte pas cette répartition doit, dans
-le mois qui suit la communication, exiger le remboursement de la dette, par
-l'entremise du conservateur ou de la conservatrice. Après l'expiration du délai, si le créancier ou la créancière a gardé le silence, la répartition est ins crite au registre foncier.
+Le créancier ou la créancière qui n'accepte pas cette répartition doit, dans le
+mois qui suit la communication, exiger le remboursement de la dette, par l'entremise du conservateur ou de la conservatrice. Après l'expiration du délai, si
+le créancier ou la créancière a gardé le silence, la répartition est inscrite au registre foncier.
 Art. 73
 Hypothèques légales (CCS 836)
 1
 La garantie par hypothèque légale des créances de droit public est fondée
 sur les lois spéciales.
 2
-Les hypothèques légales existent sans inscription. Le créancier ou la
-créancière peut toutefois décider de l'inscription; la réquisition est faite par
-le créancier ou la créancière ou par le service chargé de l'encaissement.
+Les hypothèques légales existent sans inscription. Le créancier ou la créancière peut toutefois décider de l'inscription; la réquisition est faite par le
+créancier ou la créancière ou par le service chargé de l'encaissement.
 3
 Les hypothèques légales priment les droits de gages conventionnels et
 concourent à parité de rang entre elles.
@@ -989,15 +991,8 @@ Les dispositions légales contraires sont réservées.
 Art. 74
 Gages sur le bétail (CCS 885)
 1
-La Direction chargée des affaires agricoles 5) est l'autorité cantonale de
-surveillance en matière de crédits garantis par des gages sur le bétail. Elle
-est compétente pour octroyer l'autorisation d'accorder de tels crédits.
-2
-Elle désigne les personnes chargées d'exercer en ce domaine les tâches attribuées par le droit fédéral à l'inspecteur ou l'inspectrice du bétail.
-3
-Le registre des inscriptions est tenu par le ou la préposé-e de l'office des
-poursuites.
-
+La Direction chargée des affaires agricoles 5) est l'autorité cantonale de surveillance en matière de crédits garantis par des gages sur le bétail. Elle est
+compétente pour octroyer l'autorisation d'accorder de tels crédits.
 5)
 
 Actuellement: Direction des institutions, de l'agriculture et des forêts.
@@ -1008,16 +1003,26 @@ Actuellement: Direction des institutions, de l'agriculture et des forêts.
 
 Code civil - Loi d'application
 
+Elle désigne les personnes chargées d'exercer en ce domaine les tâches attribuées par le droit fédéral à l'inspecteur ou l'inspectrice du bétail.
+3
+Le registre des inscriptions est tenu par le ou la préposé-e de l'office des
+poursuites.
+2
+
 Art. 75
 Prêts sur gages (CCS 907)
 1
 L'autorisation d'exercer le métier de prêteur sur gages n'est accordée qu'à
 des établissements publics du canton, à des communes ou à des entreprises
-d'utilité générale qui offrent des garanties suffisantes et dans le cas seulement où la création d'un établissement de prêts sur gages répondrait à un be soin constaté.
+d'utilité générale qui offrent des garanties suffisantes et dans le cas seulement
+où la création d'un établissement de prêts sur gages répondrait à un besoin
+constaté.
 2
 Les établissements autorisés sont astreints à payer une taxe, à tenir une
 comptabilité régulière et à présenter un rapport annuel. Les autres règles
-concernant l'organisation, la comptabilité et le contrôle de ces établisse ments, la forme des reçus et le tarif des émoluments sont fixées par une or donnance du Conseil d'Etat.
+concernant l'organisation, la comptabilité et le contrôle de ces établissements,
+la forme des reçus et le tarif des émoluments sont fixées par une ordonnance
+du Conseil d'Etat.
 3
 La Direction chargée de la police du commerce 6) exerce la surveillance en
 ce domaine.
@@ -1028,22 +1033,20 @@ Droit des obligations
 Art. 76
 Vente d'alcool à crédit (CO 186)
 1
-Une action en justice est exclue pour le recouvrement des créances résul tant de la vente à crédit de boissons alcoolisées. Cette disposition n'est tou tefois pas applicable aux créances de l'exploitant ou de l'exploitante d'un
-établissement dans lequel loge le débiteur ou la débitrice.
+Une action en justice est exclue pour le recouvrement des créances résultant
+de la vente à crédit de boissons alcoolisées. Cette disposition n'est toutefois
+pas applicable aux créances de l'exploitant ou de l'exploitante d'un établissement dans lequel loge le débiteur ou la débitrice.
 Art. 77
 Commerce du bétail (CO 202)
 1
-Le président ou la présidente du tribunal d'arrondissement dirige la procé dure préliminaire en cas de garantie dans le commerce du bétail.
+Le président ou la présidente du tribunal d'arrondissement dirige la procédure préliminaire en cas de garantie dans le commerce du bétail.
 Art. 78
 
 Enchères publiques volontaires (CO 229ss) – Autorité compétente
 1
-Les enchères publiques volontaires se déroulent sous l'autorité ou d'un
-huissier ou d'une huissière de justice ou d'un ou d'une notaire ou d'une per sonne autorisée par la Direction chargée de la police du commerce, rémuné ré-e au tarif officiel.
-2
-Cette personne veille à la régularité des opérations, établit ou contrôle les
-conditions de vente et le procès-verbal. Elle assure ou délègue la direction
-des enchères, à moins que le vendeur ou la vendeuse n'assume personnelle ment cette fonction ou ne mandate une tierce personne pour le faire.
+Les enchères publiques volontaires se déroulent sous l'autorité ou d'un huissier ou d'une huissière de justice ou d'un ou d'une notaire ou d'une personne
+autorisée par la Direction chargée de la police du commerce, rémunéré-e au
+tarif officiel.
 
 6)
 
@@ -1055,46 +1058,52 @@ Actuellement: Direction de la sécurité et de la justice.
 
 Code civil - Loi d'application
 
+Cette personne veille à la régularité des opérations, établit ou contrôle les
+conditions de vente et le procès-verbal. Elle assure ou délègue la direction
+des enchères, à moins que le vendeur ou la vendeuse n'assume personnellement cette fonction ou ne mandate une tierce personne pour le faire.
+2
+
 Art. 79
 Enchères publiques volontaires (CO 229ss) – Publication
 1
 La vente est annoncée au moins une semaine à l'avance dans la Feuille officielle.
 2
-La publication contient notamment la description générale des objets mis
-en vente, le lieu, le jour et l'heure de la vente ainsi que l'endroit où les
-conditions de vente peuvent être consultées dès le jour de la publication.
+La publication contient notamment la description générale des objets mis en
+vente, le lieu, le jour et l'heure de la vente ainsi que l'endroit où les conditions
+de vente peuvent être consultées dès le jour de la publication.
 3
-Si la procédure est exclusivement écrite, mention est faite du délai de réception des offres, du mode de communication de l'adjudication ainsi que
-de la solution en cas d'enchères égales.
+Si la procédure est exclusivement écrite, mention est faite du délai de réception des offres, du mode de communication de l'adjudication ainsi que de la
+solution en cas d'enchères égales.
 Art. 80
 
 Enchères publiques volontaires (CO 229ss) – Conditions particulières
 1
-Lorsque l'adjudication doit être soumise à une ratification, les conditions
-de mise mentionnent cette réserve en indiquant le délai dans lequel l'adjudi cation interviendra. L'adjudicataire demeure lié-e jusqu'à communication
-par lettre recommandée de la décision prise ou jusqu'à expiration du délai.
+Lorsque l'adjudication doit être soumise à une ratification, les conditions de
+mise mentionnent cette réserve en indiquant le délai dans lequel l'adjudication interviendra. L'adjudicataire demeure lié-e jusqu'à communication par
+lettre recommandée de la décision prise ou jusqu'à expiration du délai.
 2
-Lorsque, en matière mobilière, le vendeur ou la vendeuse se réserve l'option entre les enchérisseurs et enchérisseuses, les conditions de mise indiquent le délai dans lequel elle doit intervenir. Les enchérisseurs et enché risseuses sont alors liés par leurs offres jusqu'à ce que l'option leur ait été
-communiquée par lettre recommandée ou jusqu'à expiration du délai.
+Lorsque, en matière mobilière, le vendeur ou la vendeuse se réserve l'option
+entre les enchérisseurs et enchérisseuses, les conditions de mise indiquent le
+délai dans lequel elle doit intervenir. Les enchérisseurs et enchérisseuses sont
+alors liés par leurs offres jusqu'à ce que l'option leur ait été communiquée par
+lettre recommandée ou jusqu'à expiration du délai.
 Art. 81
 
 Enchères publiques volontaires (CO 229ss) – Exposition des
 biens mobiliers
 1
-Au moins une heure avant le début annoncé de la vente, les biens mobi liers sont exposés individuellement ou par lots, le cas échéant, avec la men tion de leur estimation ou de l'enchère minimale exigée.
+Au moins une heure avant le début annoncé de la vente, les biens mobiliers
+sont exposés individuellement ou par lots, le cas échéant, avec la mention de
+leur estimation ou de l'enchère minimale exigée.
 Art. 82
 
 Enchères publiques volontaires (CO 229ss) – Enchères et adjudication
 1
-Avant l'ouverture des enchères, il est fait lecture des conditions de mise
-qui doivent demeurer à la disposition de chacun et chacune.
+Avant l'ouverture des enchères, il est fait lecture des conditions de mise qui
+doivent demeurer à la disposition de chacun et chacune.
 2
 L'adjudication ne peut avoir lieu qu'après la troisième proclamation de la
 dernière offre.
-3
-Les biens qui n'ont pas trouvé preneur peuvent être mis de nouveau aux
-enchères en lots ou en bloc ou être immédiatement vendus de gré à gré avec
-l'accord de leur propriétaire.
 
 22
 
@@ -1102,15 +1111,19 @@ l'accord de leur propriétaire.
 
 Code civil - Loi d'application
 
+Les biens qui n'ont pas trouvé preneur peuvent être mis de nouveau aux enchères en lots ou en bloc ou être immédiatement vendus de gré à gré avec
+l'accord de leur propriétaire.
+3
+
 Art. 83
 Enchères publiques volontaires (CO 229ss) – Immeubles
 1
-Lorsqu'il s'agit d'une vente immobilière, les règles complémentaires ou dé rogatoires suivantes s'appliquent:
+Lorsqu'il s'agit d'une vente immobilière, les règles complémentaires ou dérogatoires suivantes s'appliquent:
 a) la vente se fait sous l'autorité d'un ou d'une notaire;
 b) la publication contient un extrait du registre foncier, et la vente commence par la lecture de cet extrait;
 c) le procès-verbal contient toutes les indications nécessaires pour l'inscription au registre foncier; il est signé par les parties (propriétaire et
-adjudicataire), ou par la personne qui les représente, ainsi que par le
-ou la notaire.
+adjudicataire), ou par la personne qui les représente, ainsi que par le ou
+la notaire.
 Art. 84
 Enchères publiques forcées
 1
@@ -1118,9 +1131,8 @@ Sous réserve des cas de poursuites et faillite ou de disposition spéciale, les
 ventes aux enchères publiques ordonnées par l'autorité sont soumises aux
 prescriptions sur les enchères publiques volontaires.
 2
-Dans les cas où la loi n'exige pas expressément une estimation préalable
-des objets, la personne chargée de la vente peut l'ordonner si elle la juge
-utile.
+Dans les cas où la loi n'exige pas expressément une estimation préalable des
+objets, la personne chargée de la vente peut l'ordonner si elle la juge utile.
 3
 La personne chargée de la vente soumet les conditions de vente et le projet
 de publication à l'autorité qui a ordonné la vente. Elle informe sans retard
@@ -1130,20 +1142,9 @@ Art. 85
 Mandat visant à la conclusion d'un mariage ou à l'établissement
 d'un partenariat (CO 406c)
 1
-L'activité à titre professionnel de mandataire chargé-e de la conclusion
-d'un mariage ou de l'établissement d'un partenariat est soumise à l'autorisation et à la surveillance du service chargé de la police du commerce 7)
-lorsque cette activité concerne des personnes venant de l'étranger.
-7
-
-Dispositions finales
-
-Art. 86
-
-Droit transitoire – Ancien régime matrimonial (CCS Titre final
-9e, 10a, 10e)
-1
-Le ou la préposé-e au registre du commerce garantit la consultation de
-l'ancien registre des régimes matrimoniaux et de la liste officielle des décla rations de maintien du régime de l'union des biens.
+L'activité à titre professionnel de mandataire chargé-e de la conclusion d'un
+mariage ou de l'établissement d'un partenariat est soumise à l'autorisation et à
+la surveillance du service chargé de la police du commerce 7) lorsque cette activité concerne des personnes venant de l'étranger.
 
 7)
 
@@ -1155,20 +1156,33 @@ Actuellement: Service de la police du commerce.
 
 Code civil - Loi d'application
 
+7
+
+Dispositions finales
+
+Art. 86
+
+Droit transitoire – Ancien régime matrimonial (CCS Titre final
+9e, 10a, 10e)
+1
+Le ou la préposé-e au registre du commerce garantit la consultation de l'ancien registre des régimes matrimoniaux et de la liste officielle des déclarations de maintien du régime de l'union des biens.
 Art. 87
 Droit transitoire – Juridiction gracieuse en matière successorale
 1
-Le président ou la présidente du tribunal d'arrondissement reste compétent-e pour traiter des causes qui lui ont été soumises avant l'entrée en vigueur de la présente loi.
+Le président ou la présidente du tribunal d'arrondissement reste compétent-e
+pour traiter des causes qui lui ont été soumises avant l'entrée en vigueur de la
+présente loi.
 Art. 88
 Droit transitoire – Plantations existantes
 1
-Les plantations effectuées en conformité avec les règles de l'article 232 de
-la loi du 22 novembre 1911 d'application du code civil suisse pour le canton
-de Fribourg demeurent régies par l'ancien droit.
+Les plantations effectuées en conformité avec les règles de l'article 232 de la
+loi du 22 novembre 1911 d'application du code civil suisse pour le canton de
+Fribourg demeurent régies par l'ancien droit.
 2
-Les plantations effectuées en violation des règles de l'article 232 précité
-sont régies par la présente loi. La suppression ou la coupe des arbres ou
-plantes ne peut toutefois être exigée lorsque les plantations ont été effec tuées au moins dix ans avant l'entrée en vigueur de la présente loi.
+Les plantations effectuées en violation des règles de l'article 232 précité sont
+régies par la présente loi. La suppression ou la coupe des arbres ou plantes ne
+peut toutefois être exigée lorsque les plantations ont été effectuées au moins
+dix ans avant l'entrée en vigueur de la présente loi.
 Art. 89
 Abrogation
 1
@@ -1186,21 +1200,20 @@ La loi du 15 novembre 1996 sur le droit de cité fribourgeois (LDCF) (RSF
 Art. 91
 Modifications – Justice
 1
-La loi du 31 mai 2010 sur la justice (LJ) (RSF 130.1) est modifiée comme
-il suit:
-...
-Art. 92
-Modifications – Etat civil
-1
-La loi du 14 septembre 2004 sur l'état civil (LEC) (RSF 211.2.1) est modi fiée comme il suit:
-...
-
+La loi du 31 mai 2010 sur la justice (LJ) (RSF 130.1) est modifiée comme il
+suit:
 24
 
 210.1
 
 Code civil - Loi d'application
 
+...
+Art. 92
+Modifications – Etat civil
+1
+La loi du 14 septembre 2004 sur l'état civil (LEC) (RSF 211.2.1) est modifiée comme il suit:
+...
 Art. 93
 Modifications – Registre foncier
 1
@@ -1222,8 +1235,8 @@ comme il suit:
 Art. 96
 Modifications – Protection des biens culturels
 1
-La loi du 7 novembre 1991 sur la protection des biens culturels (RSF
-482.1) est modifiée comme il suit:
+La loi du 7 novembre 1991 sur la protection des biens culturels (RSF 482.1)
+est modifiée comme il suit:
 ...
 Art. 97
 Modifications – Impôts cantonaux
@@ -1234,14 +1247,8 @@ est modifiée comme il suit:
 Art. 98
 Modifications – Impôts communaux
 1
-La loi du 10 mai 1963 sur les impôts communaux (RSF 632.1) est modifiée comme il suit:
-...
-Art. 99
-
-Modifications – Droits de mutation et droits sur les gages immobiliers
-1
-La loi du 1er mai 1996 sur les droits de mutation et les droits sur les gages
-immobiliers (RSF 635.1.1) est modifiée comme il suit:
+La loi du 10 mai 1963 sur les impôts communaux (RSF 632.1) est modifiée
+comme il suit:
 ...
 
 25
@@ -1250,9 +1257,17 @@ immobiliers (RSF 635.1.1) est modifiée comme il suit:
 
 Code civil - Loi d'application
 
+Art. 99
+
+Modifications – Droits de mutation et droits sur les gages immobiliers
+1
+La loi du 1er mai 1996 sur les droits de mutation et les droits sur les gages
+immobiliers (RSF 635.1.1) est modifiée comme il suit:
+...
 Art. 100 Modifications – Impôt sur les successions et les donations
 1
-La loi du 14 septembre 2007 sur l'impôt sur les successions et les donations (LISD) (RSF 635.2.1) est modifiée comme il suit:
+La loi du 14 septembre 2007 sur l'impôt sur les successions et les donations
+(LISD) (RSF 635.2.1) est modifiée comme il suit:
 ...
 Art. 101
 
@@ -1264,7 +1279,7 @@ de l'aire agricole (RSF 635.6.1) est modifiée comme il suit:
 ...
 Art. 102 Modifications – Aménagement du territoire et constructions
 1
-La loi du 2 décembre 2008 sur l'aménagement du territoire et les construc tions (LA TeC) (RSF 710.1) est modifiée comme il suit:
+La loi du 2 décembre 2008 sur l'aménagement du territoire et les constructions (LA TeC) (RSF 710.1) est modifiée comme il suit:
 ...
 Art. 103
 
@@ -1284,24 +1299,23 @@ autres dommages (RSF 732.1.1) est modifiée comme il suit:
 ...
 Art. 105 Modifications – Routes
 1
-La loi du 15 décembre 1967 sur les routes (RSF 741.1) est modifiée
-comme il suit:
+La loi du 15 décembre 1967 sur les routes (RSF 741.1) est modifiée comme
+il suit:
 ...
-Art. 106 Modifications – Sites pollués
-1
-La loi du 7 septembre 2011 sur les sites pollués (LSites) (RSF 810.3) est
-modifiée comme il suit:
-...
-
 26
 
 210.1
 
 Code civil - Loi d'application
 
+Art. 106 Modifications – Sites pollués
+1
+La loi du 7 septembre 2011 sur les sites pollués (LSites) (RSF 810.3) est
+modifiée comme il suit:
+...
 Art. 107 Modifications – Eaux
 1
-La loi du 18 décembre 2009 sur les eaux (LCEaux) (RSF 812.1) est modi fiée comme il suit:
+La loi du 18 décembre 2009 sur les eaux (LCEaux) (RSF 812.1) est modifiée comme il suit:
 ...
 Art. 108 Modifications – Eau potable
 1
@@ -1341,7 +1355,6 @@ Date d'entrée en vigueur: 1er janvier 2013 (ACE 03.04.2012).
 210.1
 
 Code civil - Loi d'application
-
 Tableau des modifications – Par date d'adoption
 Adoption
 
@@ -1352,12 +1365,20 @@ Elément touché
 19.12.2014
 19.12.2014
 19.12.2014
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
 
 Acte
 Art. 9
 Art. 9a
 Art. 14
 Art. 28
+Art. 6 al. 1, a)
+Art. 6 al. 5
+Art. 6 al. 6
+Art. 6b
 
 Type de
 modification
@@ -1366,6 +1387,10 @@ modifié
 introduit
 modifié
 modifié
+modifié
+modifié
+introduit
+introduit
 
 Entrée en
 vigueur
@@ -1374,12 +1399,20 @@ vigueur
 01.07.2015
 01.07.2015
 01.07.2015
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 01.01.2013
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
 01.07.2015
 01.07.2015
 01.07.2015
@@ -1392,10 +1425,18 @@ Source (ROF depuis 2002)
 2014_103
 2014_103
 2014_103
+2020_085
+2020_085
+2020_085
+2020_085
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 6 al. 1, a)
+Art. 6 al. 5
+Art. 6 al. 6
+Art. 6b
 Art. 9
 Art. 9a
 Art. 14
@@ -1405,12 +1446,20 @@ Type de
 modification
 acte de base
 modifié
+modifié
+introduit
+introduit
+modifié
 introduit
 modifié
 modifié
 
 Adoption
 10.02.2012
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
 19.12.2014
 19.12.2014
 19.12.2014
@@ -1419,6 +1468,10 @@ Adoption
 28
 
 2012_016
+2020_085
+2020_085
+2020_085
+2020_085
 2014_103
 2014_103
 2014_103
