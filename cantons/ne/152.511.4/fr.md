@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.511.4"
 title: "Règlement relatif aux obligations attachées à certaines fonctions de l'administration cantonale"
 lang: "fr"
-version: "2018-06-01"
-source: "https://www.lexfind.ch/tolv/54147/fr"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/189141/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10177"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ relatif aux obligations attachées à certaines fonctions de
 l'administration cantonale
 
 Etat au
-1er juin 2018
+1er juillet 2020
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le statut de la fonction publique (LSt), du 28 juin 19951);
@@ -86,6 +86,7 @@ FO 1996 No 97
 1
 
 152.511.4
+
 Obligation de
 domicile dans le
 canton
@@ -168,7 +169,7 @@ Le port de l'uniforme est en principe obligatoire en service.
 2
 
 Teneur selon A du 28 mai 2018 (FO 2018 N° 22) avec effet au 1 er juin 2018
-Teneur selon A du 28 mai 2018 (FO 2018 N° 22) avec effet au 1 er juin 2018
+Teneur selon A du 28 mai 2018 (FO 2018 N° 22) avec effet au 1er juin 2018
 Teneur selon A du 28 mai 2018 (FO 2018 N° 22) avec effet au 1 er juin 2018
 Abrogés par A du 28 mai 2018 (FO 2018 N° 22) avec effet au 1er juin 2018
 
@@ -202,6 +203,7 @@ attributions et l'organisation des départements et de la chancellerie d'Etat, d
 3
 
 152.511.4
+
 Tableau annexe au règlement relatif aux obligations
 attachées à certaines fonctions de l'administration cantonale10)
 Exigence
@@ -226,15 +228,15 @@ Certificat
 médical
 
 Fonction
-physiquement
-éprouvante
+physiquemen
+t éprouvante
 
 Uniforme
 
 Gestion
 libre du
 temps de
-travail11)
+travail11
 
 AUTORITÉS CANTONALES
 Chancellerie
@@ -251,9 +253,8 @@ Chef-fe de l'office
 d'organisation
 
 Service financier
-Chef-fe du
-recouvrement de
-l’État
+Chef-fe de l’office du
+recouvrement
 
 Service des
 contributions
@@ -261,13 +262,11 @@ Chef-fe de service
 
 Service de la
 santé publique
-Médecin cantonal-e,
-chef-fe de l'OSPP
+Médecin cantonal-e
 Médecin cantonal-e
 adjoint-e
 Pharmacien-ne
-cantonal-e, chef-fe de
-l'OPAM
+cantonal-e
 
 Service des
 bâtiments
@@ -276,19 +275,53 @@ Concierge
 responsable
 Concierge itinérant-e
 Concierge
+Aide-concierge
 
 10)
 
-Teneur selon A du 18 septembre 2013 (FO 2013 N° 39) avec effet immédiat, A du 27
-novembre 2013 (FO 2013 N° 48) avec effet immédiat et A du 28 mai 2018 (FO 2018 N° 22)
-avec effet au 1er juin 2018
-11) Pour mémoire, les chef-fe-s de service et les secrétaires généraux-ales gèrent librement leur
-temps (art. 10 RDF)
+11
 
 4
 
+Teneur selon A du 27 novembre 2013 (FO 2013 N° 48) avec effet immédiat, A du 28 mai
+2018 (FO 2018 N° 22) avec effet au 1er juin 2018 et A du 22 juin 2020 (FO 2020 N° 26) avec
+effet au 1er juillet 2020
+
+Pour mémoire, les chef-fe-s de service et les secrétaires généraux-ales gèrent librement leur temps (art.
+10 RDF)
+
 152.511.4
-Aide-concierge
+Exigence
+de la
+nationalité
+suisse
+
+Prestation
+de
+serment
+
+Domicile
+dans le
+canton
+
+Domicile à
+proximité du
+lieu de
+travail
+
+Certificat
+médical
+
+Fonction
+physiquemen
+t éprouvante
+
+Uniforme
+
+Gestion
+libre du
+temps de
+travail11
 
 Service des
 communes
@@ -298,84 +331,68 @@ Service
 informatique de
 l'Entité
 neuchâteloise
-Ingénieur-e en chef
+Chef-fe du Centre de
+télécommunication
+Ingénieur-e en
+sécurité des
+systèmes
 Ingénieur-e sécurité
-Ingénieur-e télécom
-Chef-fe du back office
-système et production
-Chef-fe du centre de
+et télécom
+Chef-fe du Centre
+d’exploitation des
 solutions
-Chef-fe du back office
-télécom et sécurité
-Chef-fe de la
-production
+informatiques
+Chef-fe du Centre de
+solutions
+Chef-fe IT
 Technicien-ne
 d'exploitation
-Exigenc
-e de la
-nationalit
-é suisse
-
-Prestation de
-serment
-
-Domicile
-dans le
-canton
-
-Domicile à
-proximité
-du lieu de
-travail
-
-Certificat
-médical
-
-Fonction
-physiquement
-éprouvante
-
-Uniforme
-
-Gestion
-libre du
-temps de
-travail
 
 DÉPARTEMENT DE LA JUSTICE, DE LA SÉCURITÉ ET DE LA
 CULTURE
 Service
 pénitentiaire
 Chef-fe de service
-Adjoint-e opérationnelle au chef ou à la
-cheffe de service
+Chef-fe de service
+adjoint-e,
+responsable
+opérationnel-le
 Directeur-trice
 d'établissement
-Directeur-trice adjointe d'établissement
+Directeur-trice
+adjoint-e
+d'établissement
 Surveillant-e-chef-fe
 Surveillant-e-chef-fe
 adjoint-e
-Agent-e de détention,
+Agent-e de
+détention,
 surveillant-e
-Agent-e de détention,
-maître d'atelier
+Agent-e de
+détention, maître
+d'atelier
+
+5
+
+152.511.4
+
+Exigence
+de la
+nationalité
+suisse
+
 Ensemble du
 personnel du service
 
 Police
 neuchâteloise
-Commandant-e
-Adjoint-e au
-commandant ou à la
-commandante
-Chef-fe de la police
+Commandant-e de la
+Police Neuchâteloise
+Adjoint-e au/à la
+commandant-e
+Chef-fe de la Police
 judiciaire
-Chef-fe de l'État-major
-opérationnel
-
-5
-
-152.511.4
+Chef-fe de l’ÉtatMajor opérationnel
 Ensemble du
 personnel du service
 
@@ -383,38 +400,105 @@ Service de la
 sécurité civile et
 militaire
 Chef-fe de service
-Adjoint-e au chef ou à
-la cheffe de service
-Responsable de la
-section gestion des
-contrôles et taxe
-d'exemption
-Chauffeur-e du Conseil
-d'État
+Gestionnaire de la
+taxe d’exemption de
+l’obligation de servir
+(TEO)
+Chauffeur-euse du
+Conseil d’État,
+employé-e
+d’administration
 
 Service de la
 culture
 Chef-fe de service
-Chef-fe de l'office du
-patrimoine et de
-l'archéologie
+Chef-fe de l’OPAN et
+conservateur-trice
+cantonal-e
 Directeur-trice du
-Laténium
-Archéologue cantonale
+Laténium, parc et
+musée d’archéologie
+Archéologue
+cantonal-e, chef-fe
+d’office adjoint-e
 
 Service des
 poursuites et des
 faillites
-Préposé-e de l’office
-des faillites
-Préposé-e de l’office
-des poursuites
+Chef-fe de l’office
+des faillites, préposée
+Chef-fe de l’office
+des poursuites,
+préposé-e
+
+6
+
+Prestation
+de
+serment
+
+Domicile
+dans le
+canton
+
+Domicile à
+proximité du
+lieu de
+travail
+
+Certificat
+médical
+
+Fonction
+physiquemen
+t éprouvante
+
+Uniforme
+
+Gestion
+libre du
+temps de
+travail11
+
+152.511.4
+Exigence
+de la
+nationalité
+suisse
+
+Prestation
+de
+serment
+
+Domicile
+dans le
+canton
+
+Domicile à
+proximité du
+lieu de
+travail
+
+Certificat
+médical
+
+Fonction
+physiquemen
+t éprouvante
+
+Uniforme
+
+Gestion
+libre du
+temps de
+travail11
 
 DÉPARTEMENT DE L'ÉDUCATION ET DE LA FAMILLE
-Secrétariat général
-Chef-fe de l’office de la
-politique familiale et de
-l’égalité
+Secrétariat
+général
+Chef-fe de l’office de
+la politique familiale
+et de l’égalité
 
 Service de
 l'enseignement
@@ -423,13 +507,13 @@ Chef-fe de service
 
 Service des
 formations
-postobligatoires et
-de l'orientation
+postobligatoires
+et de l'orientation
 Chef-fe de service
 Chef-fe de l'office
 cantonal de
-l'orientation scolaire et
-professionnelle
+l'orientation scolaire
+et professionnelle
 
 DÉPARTEMENT DU DÉVELOPPEMENT TERRITORIAL ET DE
 L'ENVIRONNEMENT
@@ -437,27 +521,38 @@ Service des
 transports
 Chef-fe de service
 
-6
-
-152.511.4
 Service de
-l'aménagement du
-territoire
+l'aménagement
+du territoire
 Chef-fe de service
 
-Service des ponts
-et chaussées
+Service des
+ponts et
+chaussées
 Chef-fe de service
-Chef-fe de l'office des
-ressources générales
-Chef-fe de l'office des
-routes cantonales
-Chef-fe de l'office
-d'entretien
-Voyer-chef-fe
+Chef-fe de l’office
+des ressources
+générales, chef-fe de
+service adjoint-e
+Chef-fe de l’office
+des routes
+cantonales ORCA
+Chef-fe de l’office de
+l’entretien OENT
+Voyer-chef-fe RC
 Chef-fe d'équipe
 principal-e
 Chef-fe d'équipe
+
+7
+
+152.511.4
+
+Exigence
+de la
+nationalité
+suisse
+
 Cantonnier-èrechauffeur-e
 Cantonnier-ère
 Mécanicien-ne
@@ -471,18 +566,22 @@ Service de la
 géomatique et du
 registre foncier
 Chef-fe de service
-Adjoint-e au chef ou à
-la cheffe de service
+Responsable SITN,
+chef-fe de service
+adjoint-e
+Conservateur-trice
+du RF
 
 Service de la
-faune, des forêts et
-de la nature
+faune, des forêts
+et de la nature
 Chef-fe de service
-Gestionnaire cantonale des forêts
+Gestionnaire
+cantonal-e des forêts
 Conservateur-trice
-cantonal-e de la nature
-et adjoint-e au chef ou
-à la cheffe de service
+cantonal-e de la
+nature, chef-fe de
+service adjoint-e
 Ingénieur-e forestierère d'arrondissement
 Forestier-ère de
 cantonnement
@@ -494,23 +593,85 @@ sensibilisation et de
 surveillance de la
 nature
 Inspecteur-trice
-cantonal-e de la faune
-
-7
-
-152.511.4
+cantonal-e de la
+faune
 Garde-faune
 
 Service de
 l'agriculture
 Chef-fe de service
-Chef-fe de l'office des
-améliorations
+
+8
+
+Prestation
+de
+serment
+
+Domicile
+dans le
+canton
+
+Domicile à
+proximité du
+lieu de
+travail
+
+Certificat
+médical
+
+Fonction
+physiquemen
+t éprouvante
+
+Uniforme
+
+Gestion
+libre du
+temps de
+travail11
+
+152.511.4
+Exigence
+de la
+nationalité
+suisse
+
+Prestation
+de
+serment
+
+Domicile
+dans le
+canton
+
+Domicile à
+proximité du
+lieu de
+travail
+
+Certificat
+médical
+
+Fonction
+physiquemen
+t éprouvante
+
+Uniforme
+
+Gestion
+libre du
+temps de
+travail11
+
+Chef-fe de l'office
+des améliorations
 structurelles
-Chef-fe de l’office des
-paiements directs
-Chef-fe de l’office de la
-viticulture et agroécologie, directeurtrice de la station
+Chef-fe de l’office
+des paiements
+directs, chef-fe de
+service adjoint-e
+Chef-fe de l’office de
+la viticulture et agroécologie, directeurtrice de la station
 viticole
 Administrateur-trice
 d'Evologia
@@ -519,37 +680,49 @@ Service de la
 consommation et
 des affaires
 vétérinaires
-Chimiste cantonal-e
+Chimiste cantonal-e,
+chef-fe de service
+adjoint-e
 Équarrisseur-euse
 
-DÉPARTEMENT DE L'ÉCONOMIE ET DES AFFAIRES SOCIALES
-Secrétariat général
+DÉPARTEMENT DE L'ÉCONOMIE ET DE L’ACTION SOCIALE
+Secrétariat
+général
 Secrétaire général-e
 adjoint-e
-Chargé-e de missions
+Chargé-e de
+missions
 
-Service de l'emploi
+Service de
+l'emploi
 Chef-fe de service
-Adjoint-e au chef ou à
-la cheffe du service
+Chef-fe de service
+adjoint-e
 Chef-fe de l'office du
 marché du travail
-Chef-fe de l'office des
-relations et des
+Chef-fe de l'office
+des relations et des
 conditions de travail
-Contrôleur-euse
+Inspecteur-trice
 
 Service de
 l'économie
 Chef-fe de service
-Adjoint-e-s au chef ou
-à la cheffe de service
-Chef-fe de la
-promotion économique
-Chef-fe de projet I
-Chargé-e de missions
+Chef-fe de service
+adjoint-e
+Chef-fe de projets III
 
 Service des
+
+9
+
+152.511.4
+
+Exigence
+de la
+nationalité
+suisse
+
 migrations
 Chef-fe de service
 
@@ -558,12 +731,37 @@ cohésion
 multiculturelle
 Chef-fe de service
 
-8
-
-152.511.4
 Caisse cantonale
 neuchâteloise
 d’assurancechômage
-Directeur-trice
+Directeur-trice de la
+CCNAC
 
-9
+10
+
+Prestation
+de
+serment
+
+Domicile
+dans le
+canton
+
+Domicile à
+proximité du
+lieu de
+travail
+
+Certificat
+médical
+
+Fonction
+physiquemen
+t éprouvante
+
+Uniforme
+
+Gestion
+libre du
+temps de
+travail11
