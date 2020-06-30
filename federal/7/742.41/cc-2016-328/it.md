@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/328"
 title: "Legge federale del 25 settembre 2015 sul trasporto di merci da parte di imprese ferroviarie e di navigazione (Legge sul trasporto di merci, LTM)"
 short: "LTM"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/328/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-328-20170101-it-pdf-a.pdf"
+version: "2020-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/328/20200701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-328-20200701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e di navigazione
 742.41
 
 (Legge sul trasporto di merci, LTM)
-del 25 settembre 2015 (Stato 1° luglio 2016)
+del 25 settembre 2015 (Stato 1° luglio 2020)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 81a, 87 e 122 capoverso 1 della Costituzione federale1;
@@ -128,12 +128,51 @@ portuale, con il Piano settoriale dei trasporti, con gli altri piani settoriali 
 
 tempestivamente i Cantoni e i soggetti interessati nell’elaborazione
 della concezione.
+Art. 3a5
+
+Direttive comuni
+
+1 Gli operatori del settore del trasporto di merci per ferrovia possono elaborare di
+
+comune intesa direttive concernenti il raggiungimento degli obiettivi della presente
+legge. Le direttive possono vertere in particolare su:
+a.
+
+innovazioni tecniche;
+
+b.
+
+miglioramenti dell’efficienza nei processi di produzione;
+
+c.
+
+una migliore integrazione del settore del trasporto di merci per ferrovia nel
+settore logistico.
+
+2 L’Ufficio federale dei trasporti sostiene in modo adeguato l’elaborazione delle
+direttive.
+
+3
+4
+5
+
+2
+
+RS 700
+RS 742.101
+Introdotto dal n. I 6 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura
+ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
+
+Legge sul trasporto di merci
+
 Art. 4
+
+742.41
 
 Espropriazione
 
 Per la costruzione di impianti di trasbordo TC e di binari di raccordo può essere
-esercitato il diritto d’espropriazione secondo la legge federale del 20 giugno 19305
+esercitato il diritto d’espropriazione secondo la legge federale del 20 giugno 19306
 sull’espropriazione.
 Art. 5
 
@@ -141,12 +180,6 @@ Trasporto di merci pericolose
 
 1 Il Consiglio federale emana prescrizioni sul trasporto di merci pericolose.
 2 Emana in particolare prescrizioni riguardanti:
-
-3
-4
-5
-
-2
 
 a.
 
@@ -156,21 +189,13 @@ b.
 
 la procedura di riconoscimento dei servizi indipendenti incaricati di effettuare le valutazioni di conformità.
 
-RS 700
-RS 742.101
-RS 711
-
-L sul trasporto di merci
-
 Art. 6
-
-742.41
 
 Trasporti nell’ambito della cooperazione nazionale per la sicurezza
 
 1 Nell’ambito della cooperazione nazionale per la sicurezza di cui all’articolo 119
 
-della legge militare del 3 febbraio 19956, le imprese sono obbligate a effettuare
+della legge militare del 3 febbraio 19957, le imprese sono obbligate a effettuare
 prioritariamente trasporti a favore della Confederazione e dei Cantoni.
 2 Il Consiglio federale disciplina i dettagli. Può prevedere la possibilità di esonerare
 
@@ -179,7 +204,7 @@ Art. 7
 
 Responsabilità extracontrattuale
 
-La responsabilità extracontrattuale delle imprese è retta dagli articoli 40b–40f Lferr7.
+La responsabilità extracontrattuale delle imprese è retta dagli articoli 40b–40f Lferr8.
 
 Sezione 2: Promovimento finanziario
 Art. 8
@@ -194,12 +219,23 @@ l’ampliamento e l’ammodernamento di impianti di trasbordo TC e binari di rac
 costi computabili. Per progetti d’importanza nazionale sotto il profilo della politica
 dei trasporti può essere aumentato fino all’80 per cento.
 3 Nel concedere e nel calcolare i contributi occorre considerare adeguatamente gli
-
 obiettivi della politica dei trasporti, dell’energia e della protezione ambientale, i
 criteri economici, i vantaggi per terzi e in particolare la concezione di cui all’articolo 3.
-4 Per la costruzione e l’ampliamento di impianti di trasbordo TC all’estero la Confe-
+6
+7
+8
 
-derazione può accordare, oltre a contributi d’investimento a fondo perso, anche
+RS 711
+RS 510.10
+RS 742.101
+
+3
+
+742.41
+
+Ferrovie
+
+4 Per la costruzione e l’ampliamento di impianti di trasbordo TC all’estero la Confederazione può accordare, oltre a contributi d’investimento a fondo perso, anche
 mutui rimborsabili.
 5 La concessione dei contributi è vincolata a oneri che garantiscano in particolare
 
@@ -217,18 +253,6 @@ Contributi d’esercizio
 1 Se un Cantone ordina un’offerta del trasporto di merci per ferrovia, la Confedera-
 
 zione può partecipare all’ordinazione. L’aiuto finanziario della Confederazione non
-6
-7
-
-RS 510.10
-RS 742.101
-
-3
-
-742.41
-
-Ferrovie
-
 può superare l’importo del contributo cantonale. Tale limitazione non si applica ai
 contributi d’esercizio destinati al trasporto di merci sulla rete a scartamento ridotto.
 2 La Confederazione può promuovere le nuove offerte del trasporto di merci per
@@ -245,9 +269,9 @@ settore del trasporto di merci per ferrovia.
 Sezione 3: Costruzione ed esercizio di impianti di trasbordo TC
 Art. 11
 1 La costruzione e la modifica di impianti di trasbordo TC di importanza nazionale
-sotto il profilo della politica dei trasporti sono rette dalla Lferr8.
-2 La Confederazione designa nella concezione di cui all’articolo 3 gli impianti di
 
+sotto il profilo della politica dei trasporti sono rette dalla Lferr9.
+2 La Confederazione designa nella concezione di cui all’articolo 3 gli impianti di
 trasbordo TC di importanza nazionale sotto il profilo della politica dei trasporti.
 
 Sezione 4: Costruzione ed esercizio di binari di raccordo
@@ -258,7 +282,17 @@ Allacciamento
 Mediante misure di pianificazione del territorio, i Cantoni e i Comuni provvedono,
 per quanto possibile ed economicamente sostenibile, affinché le zone industriali e
 commerciali siano allacciate ai binari di raccordo.
+9
+
+4
+
+RS 742.101
+
+Legge sul trasporto di merci
+
 Art. 13
+
+742.41
 
 Licenza di costruzione e autorizzazione d’esercizio
 
@@ -272,24 +306,12 @@ affinché verifichi il rispetto delle disposizioni del diritto ferroviario.
 3 L’UFT chiede al gestore dell’infrastruttura un parere sotto il profilo del diritto fer-
 
 roviario. Sulla base di quest’ultimo esprime il proprio parere; in esso precisa anche
-se occorra un’autorizzazione d’esercizio secondo l’articolo 18w Lferr9.
+se occorra un’autorizzazione d’esercizio secondo l’articolo 18w Lferr10.
 4 Il parere dell’UFT è vincolante per l’autorità direttiva.
 5 L’autorità direttiva trasmette la licenza di costruzione all’UFT. Questi è legittimato
 
 ad avvalersi dei rimedi giuridici previsti dal diritto federale e cantonale.
-8
-9
-
-4
-
-RS 742.101
-RS 742.101
-
-L sul trasporto di merci
-
 Art. 14
-
-742.41
 
 Disposizioni del diritto ferroviario e prescrizioni d’esercizio
 
@@ -298,9 +320,9 @@ Disposizioni del diritto ferroviario e prescrizioni d’esercizio
 applicano anche alla pianificazione, alla costruzione, all’esercizio, alla manutenzione e al rinnovo dei binari di raccordo.
 2 I raccordati emanano le necessarie prescrizioni d’esercizio.
 3 Il Consiglio federale stabilisce le disposizioni in materia di sicurezza previste dalla
-
 legislazione ferroviaria che sono applicabili alla costruzione, all’esercizio, alla
 manutenzione e al rinnovo dei binari di raccordo.
+
 Art. 15
 
 Obbligo di concedere il raccordo
@@ -324,6 +346,8 @@ ne è comprovato il bisogno.
 condizioni sproporzionate.
 3 Il gestore dell’infrastruttura può adattare o smantellare i dispositivi di raccordo se:
 
+10
+
 a.
 
 modifiche della costruzione e dell’esercizio dell’infrastruttura lo richiedono;
@@ -336,7 +360,14 @@ c.
 
 il binario di raccordo non è più utilizzato da cinque anni e non verrà verosimilmente utilizzato in un prossimo futuro.
 
+RS 742.101
+
+5
+
+742.41
 Art. 16
+
+Ferrovie
 
 Rapporti di proprietà
 
@@ -359,13 +390,7 @@ dal binario di raccordo, il punto di raccordo e l’ubicazione delle installazio
 3 I raccordati regolano per scritto i loro rapporti con terzi interessati per quanto
 
 concerne il binario di raccordo.
-
-5
-
-742.41
 Art. 18
-
-Ferrovie
 
 Costi
 
@@ -390,16 +415,19 @@ Obblighi reciproci fra raccordati
 
 appropriato, ogni raccordato deve accettare, dietro pieno indennizzo, il raccordo al
 proprio binario e la sua utilizzazione da parte di terzi.
-2 Se le circostanze lo giustificano e lo si può ragionevolmente esigere, i binari di rac-
-
-cordo devono essere costruiti in modo che ulteriori raccordi rimangano possibili.
+2 Se le circostanze lo giustificano e lo si può ragionevolmente esigere, i binari di raccordo devono essere costruiti in modo che ulteriori raccordi rimangano possibili.
 3 Il raccordato deve adattare, dietro indennizzo, il proprio binario di raccordo per
 
 consentire il transito di terzi. I vantaggi che il raccordato trae dall’adattamento sono
 conteggiati. Il raccordato può esigere un anticipo sui costi.
 4 I raccordati sono tenuti a stipulare un’assicurazione di responsabilità civile che
-
 garantisca una copertura sufficiente. Il Consiglio federale disciplina i dettagli.
+
+6
+
+Legge sul trasporto di merci
+
+742.41
 
 Sezione 5: Contratto d’utilizzazione di veicoli e contratto di trasporto
 Art. 20
@@ -416,20 +444,10 @@ l’esecuzione di trasporti secondo la presente legge.
 applica l’appendice D (Regole uniformi concernenti i contratti d’utilizzazione di
 veicoli nel traffico internazionale ferroviario – CUV) della Convenzione relativa ai
 trasporti internazionali ferroviari nel tenore del Protocollo di modifica del 3 giugno
-199910 (COTIF).
+199911 (COTIF).
 3 Il Consiglio federale può prevedere deroghe per il traffico interno.
 
-10
-
-6
-
-RS 0.742.403.12
-
-L sul trasporto di merci
-
 Art. 21
-
-742.41
 
 Contratto di trasporto
 
@@ -439,7 +457,7 @@ oneroso al luogo di destinazione e a consegnarla ivi al destinatario.
 2 Il contratto di trasporto non richiede per la sua validità forma speciale.
 3 Per il resto, al contratto di trasporto nel traffico nazionale e internazionale si appli-
 
-ca l’appendice B (Regole uniformi concernenti il contratto di trasporto internazionale per ferrovia delle merci – CIM) della COTIF11.
+ca l’appendice B (Regole uniformi concernenti il contratto di trasporto internazionale per ferrovia delle merci – CIM) della COTIF12.
 4 Il Consiglio federale può prevedere deroghe per il traffico interno.
 
 Sezione 6: Vigilanza, tutela giurisdizionale e disposizioni penali
@@ -461,6 +479,19 @@ secondo il diritto cantonale.
 
 personale e il materiale necessari all’esercizio della vigilanza nel rispettivo settore di
 competenza e forniscono loro tutte le informazioni necessarie.
+
+11
+12
+
+RS 0.742.403.12
+RS 0.742.403.12
+
+7
+
+742.41
+
+Ferrovie
+
 Art. 23
 
 Tutela giurisdizionale
@@ -473,7 +504,7 @@ l’obbligo di concedere il raccordo (art. 15) e le condizioni imposte al raccor
 
 b.
 
-l’applicazione della Lferr12, in particolare per quanto concerne la costruzione e l’esercizio dei binari di raccordo, nonché il loro incrocio con strade e
+l’applicazione della Lferr13, in particolare per quanto concerne la costruzione e l’esercizio dei binari di raccordo, nonché il loro incrocio con strade e
 altri impianti e i veicoli;
 
 c.
@@ -481,24 +512,10 @@ c.
 i requisiti di sicurezza per la costruzione, l’esercizio, la manutenzione e il
 rinnovo dei binari di raccordo.
 
-2 La
-
-procedura dinanzi all’UFT è retta dalle disposizioni generali sull’amministrazione della giustizia federale.
-
+2 La procedura dinanzi all’UFT è retta dalle disposizioni generali sull’amministrazione della giustizia federale.
 3 Le controversie patrimoniali sottostanno alla giurisdizione civile, sempre che non
+
 riguardino il promovimento finanziario di cui agli articoli 8–10.
-11
-12
-
-RS 0.742.403.12
-RS 742.101
-
-7
-
-742.41
-
-Ferrovie
-
 4 Le controversie di cui all’articolo 40abis capoverso 1 Lferr sono giudicate dalla
 
 Commissione d’arbitrato in materia ferroviaria.
@@ -534,7 +551,17 @@ Art. 26
 Abrogazione e modifica di altri atti normativi
 
 L’abrogazione e la modifica di altri atti normativi sono disciplinate nell’allegato.
+13
+
+8
+
+RS 742.101
+
+Legge sul trasporto di merci
+
 Art. 27
+
+742.41
 
 Disposizioni transitorie
 
@@ -551,14 +578,7 @@ indennizzo.
 comunicarlo per scritto al gestore dell’infrastruttura entro un anno dall’entrata in
 vigore della presente legge. In tal caso restano responsabili del finanziamento della
 manutenzione, del rinnovo e dell’ampliamento dei dispositivi di raccordo.
-
-8
-
-L sul trasporto di merci
-
 Art. 28
-
-742.41
 
 Referendum, entrata in vigore e durata di validità
 
@@ -566,9 +586,9 @@ Referendum, entrata in vigore e durata di validità
 2 Il Consiglio federale ne determina l’entrata in vigore.
 3 L’articolo 9 ha effetto sino al 31 dicembre 2027.
 
-Data dell’entrata in vigore: 1° luglio 201613
+Data dell’entrata in vigore: 1° luglio 201614
 
-13
+14
 
 DCF del 25 mag. 2016.
 
@@ -586,19 +606,19 @@ I
 Sono abrogate:
 1.
 
-la legge del 19 dicembre 200814 sul trasporto di merci;
+la legge del 19 dicembre 200815 sul trasporto di merci;
 
 2.
 
-la legge federale del 5 ottobre 199015 sui binari di raccordo ferroviario.
+la legge federale del 5 ottobre 199016 sui binari di raccordo ferroviario.
 
 II
 Gli atti normativi qui appresso sono modificati come segue:
-...16
+...17
 
-14
 15
 16
+17
 
 10
 
