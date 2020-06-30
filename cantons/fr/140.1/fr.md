@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "140.1"
 title: "Gesetz über die Gemeinden"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/188664/fr"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/190067/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5456"
 format: "pdf"
 ---
 
 140.1
 Loi sur les communes (LCo)
-du 25.09.1980 (version entrée en vigueur le 01.01.2019)
+du 25.09.1980 (version entrée en vigueur le 01.07.2020)
 
 Le Grand Conseil du canton de Fribourg 1)
 Vu la Constitution du canton de Fribourg du 16 mai 2004;
@@ -2422,8 +2422,8 @@ Pour la législature au début ou au cours de laquelle la fusion prend effet, le
 sièges du conseil communal de la nouvelle commune sont répartis entre les
 communes qui fusionnent, proportionnellement au chiffre de leur population,
 chaque commune ayant droit au moins à un siège. En cas d'élections, les
-communes forment chacune un cercle électoral. Les articles 136a al. 2 et 3,
-136b et 136c demeurent réservés.
+communes forment chacune un cercle électoral. Les articles 136a al. 2, 2 ter et
+3, 136b et 136c demeurent réservés.
 2
 …
 3
@@ -2489,6 +2489,12 @@ siège au conseil communal; ces communes forment alors ensemble un cercle
 La possibilité de regroupement des cercles prévue à l'alinéa 2 du présent
 article existe également, le cas échéant, pour la représentation des communes
 au sein du conseil général (dérogation à l'article 136 al. 2).
+2ter
+En dérogation à l'article 135 al. 1, la convention de fusion peut prévoir une
+élection du conseil communal sur un cercle unique, tout en garantissant à
+chaque commune ou groupement de communes au sens de l'alinéa 2 au moins
+un siège. La convention de fusion précise les modalités d'organisation du
+scrutin.
 3
 En dérogation à l'article 135 al. 1, la convention de fusion peut prévoir
 qu'une personne élue ou figurant sur une liste des viennent-ensuite qui transfère son domicile d'un cercle électoral à un autre à l'intérieur de la nouvelle
@@ -2517,11 +2523,6 @@ Lorsqu'une fusion entrant en vigueur le 1 er janvier de l'année suivant le reno
 le 30 novembre de l'année qui précède ce renouvellement, la législature se
 prolonge pour ces communes, et leurs élus restent en fonction jusqu'à l'entrée
 en vigueur de la fusion.
-2
-Pour ces communes, les élections générales sont remplacées par l'élection
-de leurs représentants au sein des autorités de la nouvelle commune, qui a
-lieu préalablement à l'entrée en vigueur de la fusion. Le Conseil d'Etat
-convoque les corps électoraux des communes concernées.
 
 13)
 
@@ -2533,10 +2534,15 @@ voir aussi RSF 821.40.52.
 
 Communes – L
 
+Pour ces communes, les élections générales sont remplacées par l'élection
+de leurs représentants au sein des autorités de la nouvelle commune, qui a
+lieu préalablement à l'entrée en vigueur de la fusion. Le Conseil d'Etat
+convoque les corps électoraux des communes concernées.
+3
 Les autorités communales élues en vertu de l'alinéa 2 du présent article
 entrent en fonction à la date de l'entrée en vigueur de la fusion et demeurent
 en fonction jusqu'à la fin de la législature concernée.
-3
+2
 
 Art. 137 Régime de transition – Prolongation
 1
@@ -2564,7 +2570,18 @@ Art. 141 Effets de la fusion – Règlements communaux
 La nouvelle commune procède à l'unification des règlements des communes
 fusionnées dans un délai de deux ans après l'entrée en force de la fusion.
 2
-Les anciens règlements restent en vigueur jusqu'à leur unification.
+Sous réserve de l'alinéa 4, les anciens règlements restent en vigueur jusqu'à
+leur unification.
+4
+En dérogation à l'alinéa 2, la convention de fusion peut prévoir des dispositions spécifiques. L'application de la législation spéciale concrétisée dans les
+règlements communaux d'urbanisme demeure toutefois réservée.
+
+51
+
+140.1
+
+Communes – L
+
 Art. 142 Effets de la fusion – Rattachement au district administratif
 1
 La convention de fusion indique, sous réserve de son approbation par le
@@ -2573,19 +2590,12 @@ Art. 142a Effets de la fusion – Obligations conventionnelles
 a) Principe et durée de validité
 1
 La convention de fusion peut prévoir des dispositions imposant des obligations à la nouvelle commune.
-51
-
-140.1
-
-Communes – L
-
+2
 La durée de validité de ces obligations est fixée dans la convention en prenant en compte les besoins et développements futurs. Elle ne peut excéder
 vingt ans.
 3
 L'alinéa 2 ne s'applique pas aux obligations relatives aux impôts ou aux
 autres contributions publiques.
-2
-
 Art. 142b Effets de la fusion – Obligations conventionnelles
 b) Abrogation
 1
@@ -2606,11 +2616,9 @@ conventionnelle n'est pas soumise au referendum facultatif.
 L'abrogation d'une obligation n'est pas soumise à approbation. La commune
 transmet la nouvelle teneur de la convention au Service ainsi qu'au préfet.
 8
-
-Haute surveillance des communes et des associations de communes
-
 8.1
 
+Haute surveillance des communes et des associations de communes
 Dispositions générales
 
 Art. 143 En général
@@ -2619,6 +2627,13 @@ Les communes et les associations de communes sont placées sous la haute
 surveillance de l'Etat, qui l'exerce par le Conseil d'Etat, par la Direction en
 charge des communes, par les préfets, par le Service des communes et par les
 autorités désignées par la législation spéciale.
+
+52
+
+140.1
+
+Communes – L
+
 Art. 144 Autorités – Conseil d'Etat
 1
 Le Conseil d'Etat est l'autorité supérieure de surveillance.
@@ -2628,15 +2643,7 @@ Il exerce les attributions qui lui sont conférées par la loi.
 Il pourvoit à la coordination des activités de l'administration cantonale
 concernant les communes.
 4
-
 …
-
-52
-
-140.1
-
-Communes – L
-
 Art. 145 Autorités – Direction et Service
 1
 La Direction en charge des communes 14) exerce toutes les tâches que la loi
@@ -2667,14 +2674,6 @@ Il a le droit d'assister aux séances des organes d'une commune ou d'une associa
 Il est informé de toute décision prise par l'autorité cantonale à l'égard d'une
 commune ou d'une association de communes de son district. Il donne, s'il en
 est requis, son préavis à l'autorité cantonale.
-Art. 147 Pouvoir d'examen et d'approbation – Devoir de renseigner
-1
-Les communes et les associations de communes sont tenues de fournir à
-l'autorité de surveillance les renseignements et les documents nécessaires à
-l'exercice de sa mission.
-2
-Les contrats de droit administratif portant délégation de tâches dévolues par
-la loi doivent être transmis au préfet.
 
 14)
 
@@ -2686,6 +2685,14 @@ Actuellement: Direction des institutions, de l'agriculture et des forêts.
 
 Communes – L
 
+Art. 147 Pouvoir d'examen et d'approbation – Devoir de renseigner
+1
+Les communes et les associations de communes sont tenues de fournir à
+l'autorité de surveillance les renseignements et les documents nécessaires à
+l'exercice de sa mission.
+2
+Les contrats de droit administratif portant délégation de tâches dévolues par
+la loi doivent être transmis au préfet.
 Art. 148 Pouvoir d'examen et d'approbation – Objets
 1
 Doivent être approuvés par le Service des communes:
@@ -2721,21 +2728,21 @@ générale
 1
 Lorsqu'il constate des irrégularités dans la commune ou dans l'association
 de communes, l'organe compétent en recherche les causes et ordonne les mesures nécessaires.
-2
-L'organe compétent est:
-a) le syndic, si les irrégularités touchent l'administration de la commune
-ou le fonctionnement du conseil communal ou d'une commission;
-b) le président du conseil général, si les irrégularités touchent le fonctionnement du conseil général ou d'une commission émanant de celui-ci;
-c) le président du comité de direction, si les irrégularités touchent une association de communes.
 54
 
 140.1
 
 Communes – L
 
+L'organe compétent est:
+a) le syndic, si les irrégularités touchent l'administration de la commune
+ou le fonctionnement du conseil communal ou d'une commission;
+b) le président du conseil général, si les irrégularités touchent le fonctionnement du conseil général ou d'une commission émanant de celui-ci;
+c) le président du comité de direction, si les irrégularités touchent une association de communes.
+3
 Si le syndic, le président du conseil général ou le président du comité de direction est directement concerné par les irrégularités, il appartient respectivement au conseil communal, au conseil général ou au comité de direction
 d'exercer les compétences qui lui sont dévolues.
-3
+2
 
 Art. 150a Devoirs de la commune et de l'association de communes – Mesures
 1
@@ -2755,6 +2762,13 @@ La commune ou l'association de communes informe le préfet:
 a) de l'ouverture de l'enquête;
 b) de sa clôture;
 c) des mesures prises.
+
+55
+
+140.1
+
+Communes – L
+
 Art. 151 Intervention du préfet – En général
 1
 Lorsqu'une commune viole des prescriptions légales ou compromet des intérêts prépondérants d'autres communes ou du canton, ou encore lorsque sa
@@ -2765,13 +2779,6 @@ la situation, à remédier à cette situation.
 Si la commune ne donne pas suite à l'invitation, le préfet peut, après avoir
 entendu le conseil communal, agir en lieu et place de la commune et, dans
 des cas graves, annuler des décisions communales.
-
-55
-
-140.1
-
-Communes – L
-
 Art. 151a Intervention du préfet – Ouverture d'enquête
 1
 Le préfet peut, sur dénonciation ou d'office, ouvrir une enquête à l'égard du
@@ -2796,6 +2803,13 @@ propres à rétablir le bon fonctionnement du conseil communal ou de
 l'administration communale;
 d) transmission du dossier au Conseil d'Etat si l'une des mesures envisagées entre dans la sphère de compétences de cette autorité;
 e) fixation du montant des frais d'intervention de l'autorité de surveillance.
+
+56
+
+140.1
+
+Communes – L
+
 Art. 151d Intervention du préfet – Mesures du Service et de la Direction
 1
 Le Service des communes peut prendre, dans sa sphère de compétences, les
@@ -2804,13 +2818,6 @@ peut proposer à la Direction en charge des communes d'autres mesures prévues a
 2
 La Direction en charge des communes peut prendre les mêmes mesures que
 celles qui sont dévolues au préfet par les articles 151 al. 2 à 151c.
-
-56
-
-140.1
-
-Communes – L
-
 Art. 151e Intervention du préfet – Mesures du Conseil d'Etat
 1
 Outre les mesures qui ressortissent à la compétence du préfet, le Conseil
@@ -2841,18 +2848,19 @@ Art. 153 Décisions communales – Recours de l'administré
 Toute décision prise par le conseil communal envers un administré ou un
 membre du personnel communal peut, dans les trente jours, faire l'objet d'un
 recours au préfet.
-2
-Lorsqu'une telle décision émane d'un organe subordonné au conseil communal ou d'un délégataire de tâches publiques communales, l'intéressé peut
-adresser, dans les trente jours, une réclamation au conseil communal.
-3
-Lorsqu'un règlement communal le prévoit, une décision du conseil communal est sujette, dans les trente jours, à réclamation préalable auprès du conseil
-lui-même.
 
 57
 
 140.1
 
 Communes – L
+
+Lorsqu'une telle décision émane d'un organe subordonné au conseil communal ou d'un délégataire de tâches publiques communales, l'intéressé peut
+adresser, dans les trente jours, une réclamation au conseil communal.
+3
+Lorsqu'un règlement communal le prévoit, une décision du conseil communal est sujette, dans les trente jours, à réclamation préalable auprès du conseil
+lui-même.
+2
 
 Art. 153a Décisions communales – Recours d'un conseiller communal
 1
@@ -2888,13 +2896,6 @@ de communes sont tranchés par le préfet.
 Lorsque les parties ne sont pas du même district, ils relèvent de son suppléant, désigné par le Conseil d'Etat parmi les préfets des autres districts.
 3
 Les décisions ainsi rendues sont sujettes à recours au Tribunal cantonal.
-Art. 158 Décisions des autorités de surveillance
-1
-Les décisions prises, dans l'exercice de leur pouvoir de surveillance, par le
-Conseil d'Etat, la Direction en charge des communes, les préfets, le Service
-des communes et les autorités désignées par la législation spéciale peuvent
-être attaquées par la commune, ou par le membre du conseil communal ou du
-comité de direction révoqué, conformément au code de procédure et de juridiction administrative.
 15)
 
 Dérogation à l'art. 154 al. 1: voir RSF 821.40.52.
@@ -2905,6 +2906,13 @@ Dérogation à l'art. 154 al. 1: voir RSF 821.40.52.
 
 Communes – L
 
+Art. 158 Décisions des autorités de surveillance
+1
+Les décisions prises, dans l'exercice de leur pouvoir de surveillance, par le
+Conseil d'Etat, la Direction en charge des communes, les préfets, le Service
+des communes et les autorités désignées par la législation spéciale peuvent
+être attaquées par la commune, ou par le membre du conseil communal ou du
+comité de direction révoqué, conformément au code de procédure et de juridiction administrative.
 Art. 159 Législation spéciale
 1
 Les voies de droit prévues par d'autres lois sont réservées.
@@ -2954,16 +2962,6 @@ Art. 168
 
 ... (droit transitoire devenu sans objet)
 
-11
-
-Dispositions finales
-
-Art. 169 Modification de la loi sur l'exercice des droits politiques
-1
-La loi du 18 février 1976 sur l'exercice des droits politiques est modifiée
-comme il suit:
-...
-
 16)
 
 Recte: de la loi du 16.3.2006, entrée en vigueur le 1.10.2006.
@@ -2974,6 +2972,15 @@ Recte: de la loi du 16.3.2006, entrée en vigueur le 1.10.2006.
 
 Communes – L
 
+11
+
+Dispositions finales
+
+Art. 169 Modification de la loi sur l'exercice des droits politiques
+1
+La loi du 18 février 1976 sur l'exercice des droits politiques est modifiée
+comme il suit:
+...
 Art. 170 Modification de la loi sur les impôts communaux et paroissiaux
 1
 La loi du 10 mai 1963 sur les impôts communaux et paroissiaux est modifiée comme il suit:
@@ -3005,18 +3012,18 @@ Art. 176 Modification de la loi sur les établissements hospitaliers
 1
 La loi du 11 mai 1955 sur les établissements hospitaliers est modifiée
 comme il suit:
-...
-Art. 177 Modification de la loi en matière de circulation routière
-1
-La loi d'application du 25 février 1960 de la loi fédérale du 19 décembre
-1958 sur la circulation routière est modifiée comme il suit:
-...
 60
 
 140.1
 
 Communes – L
 
+...
+Art. 177 Modification de la loi en matière de circulation routière
+1
+La loi d'application du 25 février 1960 de la loi fédérale du 19 décembre
+1958 sur la circulation routière est modifiée comme il suit:
+...
 Art. 178 Modification de la loi sur les constructions
 1
 La loi du 15 mai 1962 sur les constructions est modifiée comme il suit:
@@ -3049,18 +3056,19 @@ Sont en outre abrogés:
 a) les lois du 7 mai 1864 et du 26 mai 1879 sur les communes et paroisses;
 b) la loi du 1er décembre 1874 créant un poste de vérificateur des comptes
 attaché à la Direction de l'intérieur;
-c) la loi du 25 novembre 1879 créant un poste d'adjoint au secrétaire-réviseur chargé de la vérification des comptes des administrations communales et paroissiales;
-d) la loi du 3 décembre 1947 modifiant celle du 19 mai 1894 sur les communes et paroisses (art. 133);
-e) la loi du 23 mai 1957 modifiant l'article 133 de la loi sur les communes
-et paroisses;
 61
 
 140.1
 
 Communes – L
 
-f)
+c)
 
+la loi du 25 novembre 1879 créant un poste d'adjoint au secrétaire-réviseur chargé de la vérification des comptes des administrations communales et paroissiales;
+d) la loi du 3 décembre 1947 modifiant celle du 19 mai 1894 sur les communes et paroisses (art. 133);
+e) la loi du 23 mai 1957 modifiant l'article 133 de la loi sur les communes
+et paroisses;
+f)
 la loi du 14 février 1961 modifiant l'article 117 de la loi du 19 mai 1894
 sur les communes et paroisses;
 g) la loi du 21 février 1962 modifiant l'article 129 de la loi du 19 mai 1894
@@ -3090,15 +3098,21 @@ Le Conseil d'Etat est chargé de l'exécution de la présente loi.
 2
 Il fixe la date de son entrée en vigueur. 17)
 
-Approbation
-La loi du 25 septembre 1980 sur les communes a été approuvée par arrêté du
-Conseil fédéral du 07.05.1981.
-
 17)
 
 Date d'entrée en vigueur: 1er janvier 1982 (ACE 23.06.1981).
 
 62
+
+140.1
+
+Communes – L
+
+Approbation
+La loi du 25 septembre 1980 sur les communes a été approuvée par arrêté du
+Conseil fédéral du 07.05.1981.
+
+63
 
 140.1
 
@@ -3260,7 +3274,7 @@ introduit
 modifié
 modifié
 
-63
+64
 
 Entrée en
 vigueur
@@ -3530,7 +3544,7 @@ modifié
 modifié
 modifié
 
-64
+65
 
 Entrée en
 vigueur
@@ -3804,7 +3818,7 @@ modifié
 modifié
 modifié
 
-65
+66
 
 Entrée en
 vigueur
@@ -4078,7 +4092,7 @@ modifié
 modifié
 modifié
 
-66
+67
 
 Entrée en
 vigueur
@@ -4352,7 +4366,7 @@ introduit
 modifié
 introduit
 
-67
+68
 
 Entrée en
 vigueur
@@ -4626,7 +4640,7 @@ modifié
 modifié
 modifié
 
-68
+69
 
 Entrée en
 vigueur
@@ -4900,7 +4914,7 @@ introduit
 modifié
 modifié
 
-69
+70
 
 Entrée en
 vigueur
@@ -5056,6 +5070,10 @@ Elément touché
 12.09.2018
 12.09.2018
 12.09.2018
+25.06.2020
+25.06.2020
+25.06.2020
+25.06.2020
 
 Art. 19
 Art. 26
@@ -5097,6 +5115,10 @@ Art. 10 al. 1, s)
 Art. 28 al. 2
 Art. 55 al. 2
 Art. 87 al. 3
+Art. 135 al. 1
+Art. 136a al. 2ter
+Art. 141 al. 2
+Art. 141 al. 4
 
 Type de
 modification
@@ -5140,6 +5162,12 @@ introduit
 modifié
 modifié
 modifié
+modifié
+introduit
+modifié
+introduit
+
+71
 
 Entrée en
 vigueur
@@ -5183,17 +5211,12 @@ vigueur
 01.01.2019
 01.01.2019
 01.01.2019
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
 
 Source (ROF depuis 2002)
-
-Entrée en
-vigueur
-01.01.1982
-01.10.2006
-01.01.1989
-
-Source (ROF depuis 2002)
-
 2014_077
 2014_077
 2014_077
@@ -5234,34 +5257,19 @@ Source (ROF depuis 2002)
 2018_074
 2018_074
 2018_074
+2020_086
+2020_086
+2020_086
+2020_086
 
+140.1
+
+Communes – L
 Tableau des modifications – Par article
 Elément touché
 Acte
 Préambule
 Art. 3
-
-Type de
-modification
-acte de base
-modifié
-modifié
-
-Adoption
-25.09.1980
-16.03.2006
-02.02.1988
-
-70
-
-BL/AGS 1980 f 163 / d 165
-2006_021
-BL/AGS 1988 f 38 / d 39
-
-140.1
-
-Communes – L
-Elément touché
 Art. 3
 Art. 3
 Art. 5
@@ -5308,34 +5316,10 @@ Art. 20
 Art. 20
 Art. 22
 Art. 22
-Art. 23
-Art. 25
-Art. 26
-Art. 26
-Art. 26
 
 Type de
 modification
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-modifié
-modifié
-introduit
-introduit
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
+acte de base
 modifié
 modifié
 modifié
@@ -5343,6 +5327,21 @@ modifié
 modifié
 modifié
 introduit
+introduit
+modifié
+modifié
+introduit
+introduit
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -5355,6 +5354,8 @@ modifié
 modifié
 modifié
 modifié
+modifié
+introduit
 modifié
 modifié
 modifié
@@ -5369,6 +5370,9 @@ modifié
 modifié
 
 Adoption
+25.09.1980
+16.03.2006
+02.02.1988
 07.11.2003
 17.03.2015
 04.05.1995
@@ -5415,16 +5419,14 @@ Adoption
 10.02.2004
 22.09.1989
 09.09.2009
-22.09.1989
-22.09.1989
-22.09.1989
-27.09.1999
-06.04.2001
 
-71
+72
 
 Entrée en
 vigueur
+01.01.1982
+01.10.2006
+01.01.1989
 01.02.2004
 01.01.2016
 01.11.1995
@@ -5471,13 +5473,11 @@ vigueur
 01.07.2004
 01.02.1990
 01.01.2011
-01.02.1990
-01.02.1990
-01.02.1990
-01.01.2000
-01.08.2001
 
 Source (ROF depuis 2002)
+BL/AGS 1980 f 163 / d 165
+2006_021
+BL/AGS 1988 f 38 / d 39
 2003_161
 2015_029
 BL/AGS 1995 f 173 / d 177
@@ -5524,16 +5524,16 @@ BL/AGS 1989 f 327 / d 330
 2004_019
 BL/AGS 1989 f 327 / d 330
 2009_096
-BL/AGS 1989 f 327 / d 330
-BL/AGS 1989 f 327 / d 330
-BL/AGS 1989 f 327 / d 330
-BL/AGS 1999 f 326 / d 331
-BL/AGS 2001 f 138 / d 141
 
 140.1
 
 Communes – L
 Elément touché
+Art. 23
+Art. 25
+Art. 26
+Art. 26
+Art. 26
 Art. 26
 Art. 26
 Art. 27
@@ -5580,11 +5580,6 @@ Art. 50
 Art. 51
 Art. 51bis
 Art. 51bis
-Art. 51bis
-Art. 51ter
-Art. 51ter
-Art. 51ter
-Art. 51ter
 
 Type de
 modification
@@ -5600,6 +5595,11 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 introduit
 modifié
 abrogé
@@ -5633,14 +5633,14 @@ abrogé
 abrogé
 abrogé
 introduit
-modifié
-modifié
-introduit
-modifié
-modifié
 modifié
 
 Adoption
+22.09.1989
+22.09.1989
+22.09.1989
+27.09.1999
+06.04.2001
 16.03.2006
 07.10.2014
 27.09.1999
@@ -5687,16 +5687,16 @@ Adoption
 22.09.1989
 22.09.1989
 11.02.2009
-19.11.2015
-22.09.1989
-27.09.1999
-06.04.2001
-16.03.2006
 
-72
+73
 
 Entrée en
 vigueur
+01.02.1990
+01.02.1990
+01.02.1990
+01.01.2000
+01.08.2001
 01.10.2006
 01.07.2015
 01.01.2000
@@ -5743,13 +5743,13 @@ vigueur
 01.02.1990
 01.02.1990
 01.07.2009
-01.07.2016
-01.02.1990
-01.01.2000
-01.08.2001
-01.10.2006
 
 Source (ROF depuis 2002)
+BL/AGS 1989 f 327 / d 330
+BL/AGS 1989 f 327 / d 330
+BL/AGS 1989 f 327 / d 330
+BL/AGS 1999 f 326 / d 331
+BL/AGS 2001 f 138 / d 141
 2006_021
 2014_077
 BL/AGS 1999 f 326 / d 331
@@ -5796,16 +5796,16 @@ BL/AGS 1989 f 327 / d 330
 BL/AGS 1989 f 327 / d 330
 BL/AGS 1989 f 327 / d 330
 2009_018
-2015_117
-BL/AGS 1989 f 327 / d 330
-BL/AGS 1999 f 326 / d 331
-BL/AGS 2001 f 138 / d 141
-2006_021
 
 140.1
 
 Communes – L
 Elément touché
+Art. 51bis
+Art. 51ter
+Art. 51ter
+Art. 51ter
+Art. 51ter
 Art. 51ter
 Art. 52
 Art. 52
@@ -5852,15 +5852,15 @@ Art. 62
 Art. 64
 Art. 65
 Art. 65
-Art. 67
-Art. 67
-Art. 68
-Art. 69
-Art. 70
 
 Type de
 modification
 modifié
+introduit
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -5904,15 +5904,15 @@ modifié
 introduit
 modifié
 modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
 modifié
 modifié
 
 Adoption
+19.11.2015
+22.09.1989
+27.09.1999
+06.04.2001
+16.03.2006
 07.10.2014
 28.09.1984
 22.09.1989
@@ -5959,16 +5959,16 @@ Adoption
 22.09.1989
 25.09.1991
 26.06.2006
-16.03.2006
-11.02.2009
-22.09.1989
-11.12.2002
-11.12.2002
 
-73
+74
 
 Entrée en
 vigueur
+01.07.2016
+01.02.1990
+01.01.2000
+01.08.2001
+01.10.2006
 01.07.2015
 01.02.1985
 01.02.1990
@@ -6015,13 +6015,13 @@ vigueur
 01.02.1990
 01.01.1992
 01.01.2007
-01.10.2006
-01.07.2009
-01.02.1990
-01.01.2003
-01.01.2003
 
 Source (ROF depuis 2002)
+2015_117
+BL/AGS 1989 f 327 / d 330
+BL/AGS 1999 f 326 / d 331
+BL/AGS 2001 f 138 / d 141
+2006_021
 2014_077
 BL/AGS 1984 f 257 / d 263
 BL/AGS 1989 f 327 / d 330
@@ -6068,16 +6068,16 @@ BL/AGS 1999 f 326 / d 331
 BL/AGS 1989 f 327 / d 330
 BL/AGS 1991 f 448 / d 455
 2006_058
-2006_021
-2009_018
-BL/AGS 1989 f 327 / d 330
-2002_149
-2002_149
 
 140.1
 
 Communes – L
 Elément touché
+Art. 67
+Art. 67
+Art. 68
+Art. 69
+Art. 70
 Art. 70
 Art. 71
 Art. 72
@@ -6124,16 +6124,16 @@ Art. 89
 Art. 90
 Art. 91
 Art. 91
-Art. 92
-Art. 93
-Art. 94
-Art. 94
-Art. 94
 
 Type de
 modification
 modifié
 modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
 modifié
 abrogé
 modifié
@@ -6169,11 +6169,6 @@ introduit
 introduit
 modifié
 introduit
-modifié
-modifié
-modifié
-modifié
-modifié
 modifié
 modifié
 modifié
@@ -6185,6 +6180,11 @@ modifié
 modifié
 
 Adoption
+16.03.2006
+11.02.2009
+22.09.1989
+11.12.2002
+11.12.2002
 10.09.2015
 11.12.2002
 11.12.2002
@@ -6231,16 +6231,16 @@ Adoption
 22.09.1989
 22.09.1989
 04.05.1995
-22.09.1989
-22.09.1989
-22.09.1989
-14.11.2002
-16.03.2006
 
-74
+75
 
 Entrée en
 vigueur
+01.10.2006
+01.07.2009
+01.02.1990
+01.01.2003
+01.01.2003
 01.07.2016
 01.01.2003
 01.01.2003
@@ -6287,13 +6287,13 @@ vigueur
 01.02.1990
 01.02.1990
 01.11.1995
-01.02.1990
-01.02.1990
-01.02.1990
-01.01.2003
-01.10.2006
 
 Source (ROF depuis 2002)
+2006_021
+2009_018
+BL/AGS 1989 f 327 / d 330
+2002_149
+2002_149
 2015_090
 2002_149
 2002_149
@@ -6340,16 +6340,16 @@ BL/AGS 1989 f 327 / d 330
 BL/AGS 1989 f 327 / d 330
 BL/AGS 1989 f 327 / d 330
 BL/AGS 1995 f 173 / d 177
-BL/AGS 1989 f 327 / d 330
-BL/AGS 1989 f 327 / d 330
-BL/AGS 1989 f 327 / d 330
-2002_120
-2006_021
 
 140.1
 
 Communes – L
 Elément touché
+Art. 92
+Art. 93
+Art. 94
+Art. 94
+Art. 94
 Art. 95
 Art. 95
 Art. 95
@@ -6396,17 +6396,17 @@ Art. 109
 Art. 109
 Art. 109bis
 Art. 110
-Art. 111
-Art. 111
-Art. 112
-Art. 113
-Art. 113
 
 Type de
 modification
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 introduit
 modifié
 modifié
@@ -6449,14 +6449,14 @@ modifié
 modifié
 modifié
 introduit
-modifié
-modifié
-modifié
-modifié
-modifié
 modifié
 
 Adoption
+22.09.1989
+22.09.1989
+22.09.1989
+14.11.2002
+16.03.2006
 22.09.1989
 14.11.2002
 16.03.2006
@@ -6503,16 +6503,16 @@ Adoption
 16.03.2006
 04.05.1995
 04.05.1995
-04.05.1995
-16.03.2006
-04.05.1995
-22.09.1989
-04.05.1995
 
-75
+76
 
 Entrée en
 vigueur
+01.02.1990
+01.02.1990
+01.02.1990
+01.01.2003
+01.10.2006
 01.02.1990
 01.01.2003
 01.10.2006
@@ -6559,13 +6559,13 @@ vigueur
 01.10.2006
 01.11.1995
 01.11.1995
-01.11.1995
-01.10.2006
-01.11.1995
-01.02.1990
-01.11.1995
 
 Source (ROF depuis 2002)
+BL/AGS 1989 f 327 / d 330
+BL/AGS 1989 f 327 / d 330
+BL/AGS 1989 f 327 / d 330
+2002_120
+2006_021
 BL/AGS 1989 f 327 / d 330
 2002_120
 2006_021
@@ -6612,16 +6612,16 @@ BL/AGS 1995 f 173 / d 177
 2006_021
 BL/AGS 1995 f 173 / d 177
 BL/AGS 1995 f 173 / d 177
-BL/AGS 1995 f 173 / d 177
-2006_021
-BL/AGS 1995 f 173 / d 177
-BL/AGS 1989 f 327 / d 330
-BL/AGS 1995 f 173 / d 177
 
 140.1
 
 Communes – L
 Elément touché
+Art. 111
+Art. 111
+Art. 112
+Art. 113
+Art. 113
 Art. 113
 Art. 114
 Art. 114
@@ -6668,11 +6668,6 @@ Art. 126
 Art. 126
 Art. 126
 Art. 127
-Art. 128
-Art. 130
-Art. 130
-Art. 131
-Art. 131
 
 Type de
 modification
@@ -6701,17 +6696,6 @@ modifié
 modifié
 modifié
 modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-introduit
-modifié
-introduit
-introduit
 modifié
 modifié
 modifié
@@ -6722,13 +6706,29 @@ modifié
 modifié
 modifié
 modifié
+introduit
+introduit
+introduit
+modifié
+introduit
+introduit
 modifié
 modifié
-abrogé
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
 modifié
 modifié
 
 Adoption
+04.05.1995
+16.03.2006
+04.05.1995
+22.09.1989
+04.05.1995
 14.11.2002
 04.05.1995
 16.03.2006
@@ -6775,16 +6775,16 @@ Adoption
 04.05.1995
 11.02.1998
 04.05.1995
-14.11.2002
-04.05.1995
-16.03.2006
-22.09.1989
-14.11.2002
 
-76
+77
 
 Entrée en
 vigueur
+01.11.1995
+01.10.2006
+01.11.1995
+01.02.1990
+01.11.1995
 01.01.2003
 01.11.1995
 01.10.2006
@@ -6831,13 +6831,13 @@ vigueur
 01.11.1995
 01.07.1998
 01.11.1995
-01.01.2003
-01.11.1995
-01.10.2006
-01.02.1990
-01.01.2003
 
 Source (ROF depuis 2002)
+BL/AGS 1995 f 173 / d 177
+2006_021
+BL/AGS 1995 f 173 / d 177
+BL/AGS 1989 f 327 / d 330
+BL/AGS 1995 f 173 / d 177
 2002_120
 BL/AGS 1995 f 173 / d 177
 2006_021
@@ -6884,16 +6884,16 @@ BL/AGS 1989 f 327 / d 330
 BL/AGS 1995 f 173 / d 177
 BL/AGS 1998 f 76 / d 78
 BL/AGS 1995 f 173 / d 177
-2002_120
-BL/AGS 1995 f 173 / d 177
-2006_021
-BL/AGS 1989 f 327 / d 330
-2002_120
 
 140.1
 
 Communes – L
 Elément touché
+Art. 128
+Art. 130
+Art. 130
+Art. 131
+Art. 131
 Art. 131
 Art. 132
 Art. 133a
@@ -6907,11 +6907,13 @@ Art. 134d
 Art. 135
 Art. 135
 Art. 135
+Art. 135 al. 1
 Art. 135a
 Art. 136
 Art. 136
 Art. 136a
 Art. 136a
+Art. 136a al. 2ter
 Art. 136b
 Art. 136b
 Art. 136c
@@ -6921,6 +6923,8 @@ Art. 138
 Art. 138
 Art. 139
 Art. 141
+Art. 141 al. 2
+Art. 141 al. 4
 Art. 142
 Art. 142a
 Art. 142b
@@ -6936,38 +6940,21 @@ Art. 146
 Art. 146
 Art. 146
 Art. 147
-Art. 148
-Art. 148
-Art. 149
-Art. 149
-Art. 149
-Section 8.2
-Art. 150
-Art. 150a
-Art. 150b
 
 Type de
 modification
 modifié
 modifié
-introduit
-modifié
-introduit
-introduit
-introduit
-introduit
-modifié
+abrogé
 modifié
 modifié
 modifié
 modifié
 introduit
 modifié
-modifié
 introduit
-modifié
 introduit
-modifié
+introduit
 introduit
 modifié
 modifié
@@ -6975,6 +6962,10 @@ modifié
 modifié
 modifié
 modifié
+introduit
+modifié
+modifié
+introduit
 modifié
 introduit
 introduit
@@ -6987,20 +6978,29 @@ modifié
 modifié
 modifié
 modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 introduit
 modifié
 introduit
 introduit
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 Adoption
+14.11.2002
+04.05.1995
+16.03.2006
+22.09.1989
+14.11.2002
 10.02.2004
 04.05.1995
 16.03.2006
@@ -7014,11 +7014,13 @@ Adoption
 27.09.1999
 11.02.2009
 20.11.2014
+25.06.2020
 11.02.2009
 27.09.1999
 11.02.2009
 11.02.2009
 07.10.2014
+25.06.2020
 11.02.2009
 20.11.2014
 20.11.2014
@@ -7028,6 +7030,8 @@ Adoption
 17.03.2015
 15.12.2015
 22.09.1989
+25.06.2020
+25.06.2020
 17.03.2015
 09.12.2010
 09.12.2010
@@ -7043,20 +7047,16 @@ Adoption
 16.03.2006
 11.02.2009
 16.03.2006
-04.05.1995
-16.03.2006
-22.09.1989
-14.11.2002
-16.03.2006
-16.03.2006
-16.03.2006
-16.03.2006
-16.03.2006
 
-77
+78
 
 Entrée en
 vigueur
+01.01.2003
+01.11.1995
+01.10.2006
+01.02.1990
+01.01.2003
 01.07.2004
 01.11.1995
 01.10.2006
@@ -7070,11 +7070,13 @@ vigueur
 01.01.2000
 01.07.2009
 01.01.2015
+01.07.2020
 01.07.2009
 01.01.2000
 01.07.2009
 01.07.2009
 01.07.2015
+01.07.2020
 01.07.2009
 01.01.2015
 01.01.2015
@@ -7084,6 +7086,8 @@ vigueur
 01.01.2016
 01.01.2017
 01.02.1990
+01.07.2020
+01.07.2020
 01.01.2016
 01.01.2012
 01.01.2012
@@ -7099,17 +7103,13 @@ vigueur
 01.10.2006
 01.07.2009
 01.10.2006
-01.11.1995
-01.10.2006
-01.02.1990
-01.01.2003
-01.10.2006
-01.10.2006
-01.10.2006
-01.10.2006
-01.10.2006
 
 Source (ROF depuis 2002)
+2002_120
+BL/AGS 1995 f 173 / d 177
+2006_021
+BL/AGS 1989 f 327 / d 330
+2002_120
 2004_019
 BL/AGS 1995 f 173 / d 177
 2006_021
@@ -7123,11 +7123,13 @@ BL/AGS 1995 f 173 / d 177
 BL/AGS 1999 f 326 / d 331
 2009_018
 2014_087
+2020_086
 2009_018
 BL/AGS 1999 f 326 / d 331
 2009_018
 2009_018
 2014_077
+2020_086
 2009_018
 2014_087
 2014_087
@@ -7137,6 +7139,8 @@ BL/AGS 1999 f 326 / d 331
 2015_029
 2015_145
 BL/AGS 1989 f 327 / d 330
+2020_086
+2020_086
 2015_029
 2010_150
 2010_150
@@ -7152,20 +7156,20 @@ BL/AGS 1991 f 448 / d 455
 2006_021
 2009_018
 2006_021
-BL/AGS 1995 f 173 / d 177
-2006_021
-BL/AGS 1989 f 327 / d 330
-2002_120
-2006_021
-2006_021
-2006_021
-2006_021
-2006_021
 
 140.1
 
 Communes – L
 Elément touché
+Art. 148
+Art. 148
+Art. 149
+Art. 149
+Art. 149
+Section 8.2
+Art. 150
+Art. 150a
+Art. 150b
 Art. 151
 Art. 151
 Art. 151a
@@ -7206,6 +7210,15 @@ Type de
 modification
 modifié
 modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+introduit
+modifié
+modifié
 introduit
 introduit
 introduit
@@ -7241,6 +7254,15 @@ abrogé
 modifié
 
 Adoption
+04.05.1995
+16.03.2006
+22.09.1989
+14.11.2002
+16.03.2006
+16.03.2006
+16.03.2006
+16.03.2006
+16.03.2006
 25.09.1991
 16.03.2006
 16.03.2006
@@ -7277,10 +7299,19 @@ Adoption
 26.09.1990
 25.11.1994
 
-78
+79
 
 Entrée en
 vigueur
+01.11.1995
+01.10.2006
+01.02.1990
+01.01.2003
+01.10.2006
+01.10.2006
+01.10.2006
+01.10.2006
+01.10.2006
 01.01.1992
 01.10.2006
 01.10.2006
@@ -7318,6 +7349,15 @@ vigueur
 01.07.1995
 
 Source (ROF depuis 2002)
+BL/AGS 1995 f 173 / d 177
+2006_021
+BL/AGS 1989 f 327 / d 330
+2002_120
+2006_021
+2006_021
+2006_021
+2006_021
+2006_021
 BL/AGS 1991 f 448 / d 455
 2006_021
 2006_021

@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "140.1"
 title: "Gesetz über die Gemeinden"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/188664/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/190067/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5456"
 format: "pdf"
 ---
 
 140.1
 Gesetz über die Gemeinden (GG)
-vom 25.09.1980 (Fassung in Kraft getreten am 01.01.2019)
+vom 25.09.1980 (Fassung in Kraft getreten am 01.07.2020)
 
 Der Grosse Rat des Kantons Freiburg 1)
 gestützt auf die Verfassung des Kantons Freiburg vom 16. Mai 2004;
@@ -2416,7 +2416,7 @@ a) Grundsatz
 Für die Legislaturperiode, zu Beginn oder im Verlauf derer der Zusammenschluss wirksam wird, werden die Sitze des Gemeinderates nach dem Verhältnis der Einwohnerzahl unter die sich zusammenschliessenden Gemeinden
 verteilt, wobei jede Gemeinde auf mindestens einen Sitz Anrecht hat. Falls
 Wahlen stattfinden, bildet jede Gemeinde einen Wahlkreis. Die Artikel 136a
-Abs. 2 und 3, 136b und 136c bleiben vorbehalten.
+Abs. 2, 2ter und 3, 136b und 136c bleiben vorbehalten.
 2
 …
 3
@@ -2473,12 +2473,24 @@ Gemeinden, die einen solchen Wahlkreis bilden.
 Die Möglichkeit der Zusammenlegung der Kreise nach Absatz 2 dieses
 Artikels besteht gegebenenfalls auch für die Vertretung der Gemeinden im
 Generalrat (in Abweichung von Artikel 136 Abs. 2).
+2ter
+In Abweichung von Artikel 135 Abs. 1 kann die Fusionsvereinbarung für
+die Wahl des Gemeinderates einen einzigen Wahlkreis vorsehen und gleichzeitig jeder Gemeinde, einzeln oder in Zusammenlegung mit anderen
+Gemeinden im Sinne von Absatz 2, mindestens einen Sitz garantieren. Die
+Fusionsvereinbarung legt die Modalitäten für die Organisation der Wahl fest.
 3
 In Abweichung von Artikel 135 Abs. 1 kann die Fusionsvereinbarung vorsehen, dass eine gewählte Person oder eine Ersatzperson, die ihren Wohnsitz
 von einem Wahlkreis in einen anderen innerhalb der neuen Gemeinde verlegt, ihren Sitz behalten bzw. für gewählt erklärt werden kann.
 4
 In Abweichung von Artikel 135 Abs. 3 kann die Fusionsvereinbarung vorsehen, dass vor dem Inkrafttreten der Fusion in jedem Wahlkreis Wahlen
 durchgeführt werden müssen.
+
+52
+
+140.1
+
+Gemeinden – G
+
 Art. 136b Übergangsordnung – Vorgezogene Gesamterneuerungswahlen
 1
 Tritt ein Zusammenschluss am 1. Januar eines Jahres in Kraft, in dem eine
@@ -2487,18 +2499,10 @@ so werden in diesen Gemeinden die Gesamterneuerungswahlen durch vorgezogene Wahl
 durchgeführt werden.
 2
 Der Staatsrat beruft die Stimmberechtigten der betreffenden Gemeinden ein.
-
-52
-
-140.1
-
-Gemeinden – G
-
+3
 Die in vorgezogenen Wahlen gewählten Gemeindebehörden treten ihr Amt
 beim Inkrafttreten des Zusammenschlusses an und bleiben bis zum Ende der
 betreffenden Legislaturperiode im Amt.
-3
-
 Art. 136c Übergangsordnung – Verschiebung der Gesamterneuerungswahlen 13)
 1
 Wird ein Zusammenschluss, der am 1. Januar eines auf eine Gesamterneuerung der Gemeindebehörden folgenden Jahres in Kraft tritt, spätestens am
@@ -2524,12 +2528,6 @@ Art. 139 Wirkungen des Zusammenschlusses – Gemeindebürgerrecht
 1
 Personen mit Bürgerrecht der sich zusammenschliessenden Gemeinden erhalten das Bürgerrecht der neuen Gemeinde am Tag des Inkrafttretens des
 Zusammenschlusses.
-2
-Sie können innerhalb von zwei Jahren nach Inkrafttreten des Zusammenschlusses beantragen, dass das im Personenstandsregister eingetragene
-Gemeindebürgerrecht dasjenige der neuen Gemeinde ist und dahinter in
-Klammern der Name der früheren Heimatgemeinde steht.
-3
-Das Gesuch ist gebührenpflichtig. Es ist bei dem für den Zivilstand zuständigen Amt einzureichen.
 13)
 
 Siehe auch SGF 821.40.52.
@@ -2540,6 +2538,13 @@ Siehe auch SGF 821.40.52.
 
 Gemeinden – G
 
+Sie können innerhalb von zwei Jahren nach Inkrafttreten des Zusammenschlusses beantragen, dass das im Personenstandsregister eingetragene
+Gemeindebürgerrecht dasjenige der neuen Gemeinde ist und dahinter in
+Klammern der Name der früheren Heimatgemeinde steht.
+3
+Das Gesuch ist gebührenpflichtig. Es ist bei dem für den Zivilstand zuständigen Amt einzureichen.
+2
+
 Art. 140 Wirkungen des Zusammenschlusses – Vermögen
 1
 Die Aktiven und Passiven der sich zusammenschliessenden Gemeinden gehen auf die neue Gemeinde über.
@@ -2547,7 +2552,11 @@ Art. 141 Wirkungen des Zusammenschlusses – Gemeindereglemente
 1
 Die neue Gemeinde vereinheitlicht die Reglemente der zusammengeschlossenen Gemeinden innert zwei Jahren ab Rechtskraft des Zusammenschlusses.
 2
-Die früheren Reglemente bleiben bis zu ihrer Vereinheitlichung in Kraft.
+Die früheren Reglemente bleiben bis zu ihrer Vereinheitlichung in Kraft;
+Absatz 4 bleibt vorbehalten.
+4
+In Abweichung von Absatz 2 kann die Fusionsvereinbarung spezifische Bestimmungen vorsehen. Die Anwendung der Spezialgesetzgebung gemäss den
+Gemeindebaureglementen bleibt jedoch vorbehalten.
 Art. 142
 
 Wirkungen des Zusammenschlusses – Zuordnung zum Verwaltungsbezirk
@@ -2565,6 +2574,13 @@ Berücksichtigung der zukünftigen Bedürfnisse und Entwicklungen festgelegt.
 Sie darf zwanzig Jahre nicht überschreiten.
 3
 Absatz 2 gilt nicht für Steuern oder andere öffentliche Abgaben.
+
+54
+
+140.1
+
+Gemeinden – G
+
 Art. 142b Wirkungen des Zusammenschlusses – Vereinbarte Verpflichtungen
 b) Aufhebung
 1
@@ -2578,32 +2594,26 @@ Der Entscheid, eine Verpflichtung im Zusammenhang mit Steuern oder
 anderen öffentlichen Abgaben aufzuheben, wird mit der Mehrheit der gültigen Stimmen gefasst.
 4
 Der Entscheid des Generalrats über die Aufhebung einer vereinbarten Verpflichtung untersteht nicht dem fakultativen Referendum.
-
-54
-
-140.1
-
-Gemeinden – G
-
+5
 Die Aufhebung einer Verpflichtung bedarf keiner Genehmigung. Die
 Gemeinde übermittelt den neuen Wortlaut der Vereinbarung dem Amt und
 der Oberamtsperson.
-5
-
 8
-
-Oberaufsicht über die Gemeinden und Gemeindeverbände
-
 8.1
 
+Oberaufsicht über die Gemeinden und Gemeindeverbände
 Allgemeine Bestimmungen
 
-Art. 143 Allgemeines
-1
+Art. 143
+
+Allgemeines
+
 Die Gemeinden und die Gemeindeverbände stehen unter der Oberaufsicht
 des Staates, die durch den Staatsrat, durch die für die Gemeinden zuständige
 Direktion, durch die Oberamtmänner, durch das Amt für Gemeinden und
 durch die in der Spezialgesetzgebung bezeichneten Behörden ausgeübt wird.
+1
+
 Art. 144 Behörden – Staatsrat
 1
 Der Staatsrat ist die oberste Aufsichtsbehörde.
@@ -2614,29 +2624,6 @@ Er sorgt für die Koordination der Tätigkeiten der kantonalen Verwaltung in
 Gemeindeangelegenheiten.
 4
 …
-Art. 145
-
-Behörden – Direktion und Amt
-
-Die für die Gemeinden zuständige Direktion 14) erfüllt alle Aufgaben, die
-das Gesetz nicht ausdrücklich einer anderen Behörde zuweist.
-2
-Das Amt für Gemeinden erfüllt die ihm von der Gesetzgebung oder der Direktion übertragenen Aufgaben. Es beaufsichtigt insbesondere die Finanzverwaltung der Gemeinden und der Gemeindeverbände, indem es prüft, ob die
-Formerfordernisse ihrer Voranschläge und ihrer Jahresrechnungen erfüllt
-sind und ob ihr Finanzhaushalt im Gleichgewicht ist.
-1
-
-Art. 146 Behörden – Oberamtmann
-1
-Der Oberamtmann ist für die allgemeine Aufsicht über die Gemeinden und
-Gemeindeverbände zuständig.
-2
-Der Oberamtmann wacht darüber, dass die Gemeinden und die Gemeindeverbände seines Bezirks gut verwaltet werden. Er berät und unterstützt sie. Er
-sorgt für ein speditives Vorgehen.
-
-14)
-
-Heute: Direktion der Institutionen, der Land- und Forstwirtschaft.
 
 55
 
@@ -2644,6 +2631,22 @@ Heute: Direktion der Institutionen, der Land- und Forstwirtschaft.
 
 Gemeinden – G
 
+Art. 145 Behörden – Direktion und Amt
+1
+Die für die Gemeinden zuständige Direktion 14) erfüllt alle Aufgaben, die
+das Gesetz nicht ausdrücklich einer anderen Behörde zuweist.
+2
+Das Amt für Gemeinden erfüllt die ihm von der Gesetzgebung oder der Direktion übertragenen Aufgaben. Es beaufsichtigt insbesondere die Finanzverwaltung der Gemeinden und der Gemeindeverbände, indem es prüft, ob die
+Formerfordernisse ihrer Voranschläge und ihrer Jahresrechnungen erfüllt
+sind und ob ihr Finanzhaushalt im Gleichgewicht ist.
+Art. 146 Behörden – Oberamtmann
+1
+Der Oberamtmann ist für die allgemeine Aufsicht über die Gemeinden und
+Gemeindeverbände zuständig.
+2
+Der Oberamtmann wacht darüber, dass die Gemeinden und die Gemeindeverbände seines Bezirks gut verwaltet werden. Er berät und unterstützt sie. Er
+sorgt für ein speditives Vorgehen.
+3
 Er inspiziert mindestens einmal während der Legislaturperiode die Verwaltung jeder Gemeinde und unterrichtet die für die Gemeinden zuständige Direktion über seine Feststellungen.
 4
 Er kontrolliert den ordnungsgemässen Betrieb der Gemeindeverbände. Hat
@@ -2655,8 +2658,6 @@ Gemeindeverbands mit beratender Stimme beizuwohnen.
 Er wird von jeder Verfügung, die die kantonale Behörde gegenüber einer
 Gemeinde oder einem Gemeindeverband seines Bezirkes getroffen hat, in
 Kenntnis gesetzt. Er gibt, wenn er darum ersucht wird, der kantonalen Behörde seine Stellungnahme ab.
-3
-
 Art. 147 Überprüfungs- und Genehmigungsbefugnis – Auskunftspflicht
 1
 Die Gemeinden und Gemeindeverbände sind verpflichtet, der Aufsichtsbehörde die zur Erfüllung ihrer Aufgabe erforderlichen Auskünfte und Akten zu
@@ -2664,6 +2665,17 @@ liefern.
 2
 Die verwaltungsrechtlichen Verträge über die Übertragung obligatorischer
 Gemeindeaufgaben werden dem Oberamtmann übermittelt.
+
+14)
+
+Heute: Direktion der Institutionen, der Land- und Forstwirtschaft.
+
+56
+
+140.1
+
+Gemeinden – G
+
 Art. 148 Überprüfungs- und Genehmigungsbefugnis – Gegenstand
 1
 Folgende Geschäfte müssen vom Amt für Gemeinden genehmigt werden:
@@ -2680,19 +2692,12 @@ Art. 149 Überprüfungs- und Genehmigungsbefugnis – Umfang
 1
 In der Ausübung ihrer Aufsicht überprüft die Behörde die Tätigkeit der
 Gemeinde oder des Gemeindeverbands nur auf ihre Gesetzmässigkeit hin.
-56
-
-140.1
-
-Gemeinden – G
-
+2
 Die Prüfungsbefugnis der Aufsichtsbehörde erstreckt sich jedoch auch auf
 die Angemessenheit, wenn:
 a) das Allgemeininteresse des Kantons oder schutzwürdige Interessen
 anderer Gemeinden oder Gemeindeverbände unmittelbar berührt werden;
 b) die ordnungsgemässe Verwaltung der Gemeinde oder des Gemeindeverbandes schwer gefährdet ist.
-2
-
 8.2
 
 Massnahmen bei Unregelmässigkeiten
@@ -2706,7 +2711,16 @@ Stellt das zuständige Organ in der Gemeinde oder im Gemeindeverband Unregelmäs
 Zuständiges Organ ist:
 a) der Ammann, wenn die Unregelmässigkeiten die Verwaltung der
 Gemeinde oder die Arbeitsweise des Gemeinderats oder einer Kommission betreffen;
-b) der Präsident des Generalrats, wenn die Unregelmässigkeiten die
+
+57
+
+140.1
+
+Gemeinden – G
+
+b)
+
+der Präsident des Generalrats, wenn die Unregelmässigkeiten die
 Arbeitsweise des Generalrats oder einer seiner Kommissionen betreffen;
 c) der Präsident des Vorstands, wenn die Unregelmässigkeiten einen
 Gemeindeverband betreffen.
@@ -2722,18 +2736,10 @@ b) einem Gemeinderatsmitglied nach vorheriger Anhörung für die Dauer
 der Administrativuntersuchung ein Geschäft oder sein Ressort ganz
 oder teilweise entziehen und ein anderes Mitglied des Gemeinderats damit betrauen;
 c) das Eingreifen der Aufsichtsbehörde verlangen.
-
-57
-
-140.1
-
-Gemeinden – G
-
+2
 Der Präsident des Generalrats und der Präsident des Vorstands können in ihrem Zuständigkeitsbereich:
 a) eine Administrativuntersuchung anordnen;
 b) das Eingreifen der Aufsichtsbehörde verlangen.
-2
-
 Art. 150b Pflichten der Gemeinde und des Gemeindeverbands – Information
 1
 Die Gemeinde oder der Gemeindeverband informiert den Oberamtmann
@@ -2746,9 +2752,16 @@ Art. 151 Eingreifen des Oberamtmanns – Im Allgemeinen
 Missachtet eine Gemeinde gesetzliche Vorschriften, beeinträchtigt sie überwiegende Interessen anderer Gemeinden oder des Kantons oder ist ihre ordnungsgemässe Verwaltung schwer gefährdet, so fordert der Oberamtmann
 die Gemeinde so bald wie möglich, spätestens jedoch innert dreissig Tagen
 nach Bekanntwerden des Zustands auf, diesem Zustand abzuhelfen.
-2
+58
+
+140.1
+
+Gemeinden – G
+
 Kommt die Gemeinde der Aufforderung nicht nach, so kann der Oberamtmann nach Anhören des Gemeinderates an Stelle der Gemeinde handeln und
 in schwerwiegenden Fällen Gemeindebeschlüsse aufheben.
+2
+
 Art. 151a Eingreifen des Oberamtmanns – Eröffnung der Untersuchung
 1
 Der Oberamtmann kann auf Anzeige hin oder von Amtes wegen eine Untersuchung gegen den Gemeinderat oder eines seiner Mitglieder eröffnen:
@@ -2762,12 +2775,7 @@ Art. 151c Eingreifen des Oberamtmanns – Massnahmen des Oberamtmanns
 1
 In dringenden Fällen trifft der Oberamtmann vorsorgliche Massnahmen, die
 die Führung der Gemeindegeschäfte oder die Verwaltung des Gemeindeverbandes gewährleisten.
-58
-
-140.1
-
-Gemeinden – G
-
+2
 Nach Abschluss der Untersuchung kann der Oberamtmann ausserdem:
 a) eine Verwarnung aussprechen;
 b) die Akten an die Staatsanwaltschaft weiterleiten;
@@ -2776,8 +2784,6 @@ guten Funktionierens der Gemeindeverwaltung treffen;
 d) die Akten an den Staatsrat weiterleiten, wenn eine der vorgesehenen
 Massnahmen in den Zuständigkeitsbereich dieser Behörde fällt;
 e) die Kosten für das Eingreifen der Aufsichtsbehörde festlegen.
-2
-
 Art. 151d Eingreifen des Oberamtmanns – Massnahmen des Amts und der
 Direktion
 1
@@ -2787,28 +2793,24 @@ in den Artikeln 151 Abs. 2–151c vorgesehene Massnahmen vorschlagen.
 2
 Die für die Gemeinden zuständige Direktion kann die gleichen Massnahmen
 treffen, wie sie der Oberamtmann gemäss den Artikeln 151 Abs. 2–151c ergreifen kann.
-Art. 151e Eingreifen des Oberamtmanns – Massnahmen des Staatsrats
-1
-Zusätzlich zu den Massnahmen, die in den Zuständigkeitsbereich des Oberamtmanns fallen, kann der Staatsrat nach Abschluss der Untersuchung gegenüber einer Gemeinde oder einem Gemeindeverband die folgenden Massnahmen treffen:
-a) Er kann ein Mitglied des Gemeinderates oder des Vorstands des Amtes
-entheben, wenn wiederholte Pflichtverletzung oder schwere oder wiederholte Mängel in der Führung der ihm übertragenen Geschäfte festgestellt werden.
-
 59
 
 140.1
 
 Gemeinden – G
 
-b)
-
-Er überträgt die Führung der Gemeindegeschäfte oder die Verwaltung
+Art. 151e Eingreifen des Oberamtmanns – Massnahmen des Staatsrats
+1
+Zusätzlich zu den Massnahmen, die in den Zuständigkeitsbereich des Oberamtmanns fallen, kann der Staatsrat nach Abschluss der Untersuchung gegenüber einer Gemeinde oder einem Gemeindeverband die folgenden Massnahmen treffen:
+a) Er kann ein Mitglied des Gemeinderates oder des Vorstands des Amtes
+entheben, wenn wiederholte Pflichtverletzung oder schwere oder wiederholte Mängel in der Führung der ihm übertragenen Geschäfte festgestellt werden.
+b) Er überträgt die Führung der Gemeindegeschäfte oder die Verwaltung
 des Gemeindeverbands einer aus mindestens drei Mitgliedern zusammengesetzten Verwaltungskommission, wenn das betreffende Gemeinwesen sich weigert oder unfähig ist, den Anordnungen des Oberamtmanns Folge zu leisten oder nicht mehr in der Lage ist, seine Aufgaben
 zu erfüllen. Er ernennt die Mitglieder der Kommission und bezeichnet
 ihren Präsidenten. Die Kommission besitzt die Befugnisse des Gemeinderates sowie der Gemeindeversammlung oder des Generalrates. Ihre
 Verfügungen können nach Artikel 153, der sinngemäss anwendbar ist,
 angefochten werden. Ist der Grund für ihre Einführung weggefallen, so
 wird die Zwangsverwaltung aufgehoben. Anschliessend werden Neuwahlen durchgeführt.
-
 Art. 151f Eingreifen des Oberamtmanns – Kosten
 1
 Die Kosten für das Einschreiten der Aufsichtsbehörde werden der Gemeinde auferlegt.
@@ -2830,16 +2832,15 @@ Organ oder von einem Rechtsträger einer Delegation öffentlicher Gemeindeaufgab
 3
 Sieht ein Gemeindereglement es vor, so ist gegen eine Verfügung des
 Gemeinderates innert dreissig Tagen vorgängig beim Gemeinderat selbst Einsprache zu erheben.
-Art. 153a Gemeindeverfügungen – Beschwerde eines Gemeinderatsmitglieds
-1
-Gegen den Entscheid des Ammanns, einem Gemeinderatsmitglied ein Geschäft oder sein Ressort ganz oder teilweise zu entziehen, kann der Betroffene beim Oberamtmann innert 30 Tagen Beschwerde einreichen.
-
 60
 
 140.1
 
 Gemeinden – G
 
+Art. 153a Gemeindeverfügungen – Beschwerde eines Gemeinderatsmitglieds
+1
+Gegen den Entscheid des Ammanns, einem Gemeinderatsmitglied ein Geschäft oder sein Ressort ganz oder teilweise zu entziehen, kann der Betroffene beim Oberamtmann innert 30 Tagen Beschwerde einreichen.
 Art. 154 Gemeindeverfügungen – Bürgerbeschwerde
 1
 Jeder Beschluss der Gemeindeversammlung, des Generalrates oder deren
@@ -2868,12 +2869,6 @@ oder einem Gemeindeverband werden vom Oberamtmann entschieden.
 Gehören die Parteien nicht demselben Bezirk an, so entscheidet ein Stellvertreter, den der Staatsrat unter den Oberamtmännern der übrigen Bezirke bezeichnet.
 3
 Gegen solche Entscheide ist die Beschwerde an das Kantonsgericht zulässig.
-Art. 158 Entscheide der Aufsichtsbehörden
-1
-Entscheide, die vom Staatsrat, von der für die Gemeinden zuständigen Direktion, von den Oberamtmännern, vom Amt für Gemeinden oder von den in
-der Spezialgesetzgebung bezeichneten Behörden in Ausübung ihrer Aufsicht
-getroffen werden, können von der Gemeinde, respektive dem seines Amtes
-enthobenen Mitglied des Gemeinderates oder des Vorstands gemäss dem Gesetz über die Verwaltungsrechtspflege angefochten werden.
 
 15)
 
@@ -2885,6 +2880,12 @@ Abweichung von Art. 154 Abs. 1: siehe SGF 821.40.52.
 
 Gemeinden – G
 
+Art. 158 Entscheide der Aufsichtsbehörden
+1
+Entscheide, die vom Staatsrat, von der für die Gemeinden zuständigen Direktion, von den Oberamtmännern, vom Amt für Gemeinden oder von den in
+der Spezialgesetzgebung bezeichneten Behörden in Ausübung ihrer Aufsicht
+getroffen werden, können von der Gemeinde, respektive dem seines Amtes
+enthobenen Mitglied des Gemeinderates oder des Vorstands gemäss dem Gesetz über die Verwaltungsrechtspflege angefochten werden.
 Art. 159 Spezialgesetzgebung
 1
 Die in anderen Gesetzen vorgesehenen Rechtsmittel bleiben vorbehalten.
@@ -2932,16 +2933,6 @@ Art. 168
 
 ... (gegenstandslos gewordenes Übergangsrecht)
 
-11 Schlussbestimmungen
-Art. 169
-
-Änderung des Gesetzes über die Ausübung der bürgerlichen
-Rechte
-1
-Das Gesetz vom 18. Februar 1976 über die Ausübung der bürgerlichen
-Rechte wird wie folgt geändert:
-...
-
 16)
 
 Recte: des Gesetzes vom 16.3.2006, das am 1.10.2006 in Kraft getreten ist.
@@ -2952,6 +2943,15 @@ Recte: des Gesetzes vom 16.3.2006, das am 1.10.2006 in Kraft getreten ist.
 
 Gemeinden – G
 
+11 Schlussbestimmungen
+Art. 169
+
+Änderung des Gesetzes über die Ausübung der bürgerlichen
+Rechte
+1
+Das Gesetz vom 18. Februar 1976 über die Ausübung der bürgerlichen
+Rechte wird wie folgt geändert:
+...
 Art. 170 Änderung des Gesetzes über die Gemeinde- und Pfarreisteuern
 1
 Das Gesetz vom 10. Mai 1963 über die Gemeinde- und Pfarreisteuern wird
@@ -2980,6 +2980,13 @@ Art. 175 Änderung des Forstgesetzbuches
 Das Forstgesetzbuch des Kantons Freiburg vom 5. Mai 1954 wird wie folgt
 geändert:
 ...
+
+63
+
+140.1
+
+Gemeinden – G
+
 Art. 176 Änderung des Gesetzes über die Krankenanstalten
 1
 Das Gesetz vom 11. Mai 1955 über die Krankenanstalten wird wie folgt geändert:
@@ -2990,12 +2997,6 @@ Art. 177
 1
 Das Ausführungsgesetz vom 25. Februar 1960 zum Bundesgesetz über den
 Strassenverkehr vom 19. Dezember 1958 wird wie folgt geändert:
-63
-
-140.1
-
-Gemeinden – G
-
 Art. 178 Änderung des Baugesetzes
 1
 Das Baugesetz vom 15. Mai 1962 wird wie folgt geändert:
@@ -3023,7 +3024,13 @@ geändert:
 Art. 183 Aufhebung
 1
 Das Gesetz vom 19. Mai 1894 über die Gemeinden und Pfarreien wird aufgehoben.
-2
+
+64
+
+140.1
+
+Gemeinden – G
+
 Ferner werden aufgehoben:
 a) die Gesetze vom 7. Mai 1864 und vom 26. Mai 1879 über die Gemeinden und Pfarreien;
 b) das Gesetz vom 1. Dezember 1874 betreffend Errichtung einer Stelle
@@ -3032,16 +3039,7 @@ c) das Gesetz vom 25. November 1879 betreffend Errichtung eines Aushilfepostens 
 Pfarreirechnungen betrauten Sekretär-Revisors;
 d) das Gesetz vom 3. Dezember 1947 zur Abänderung des Gesetzes vom
 19. Mai 1894 über die Gemeinden und Pfarreien (Art. 133);
-
-64
-
-140.1
-
-Gemeinden – G
-
-e)
-
-das Gesetz vom 23. Mai 1957 betreffend Abänderung des Artikels 133
+e) das Gesetz vom 23. Mai 1957 betreffend Abänderung des Artikels 133
 des Gesetzes über die Gemeinden und Pfarreien;
 f)
 das Gesetz vom 14. Februar 1961 betreffend Änderung von Artikel 117
@@ -3072,6 +3070,14 @@ vom 19. Mai 1894 über die Gemeinden und Pfarreien.
 Wird in einem Erlass auf Bestimmungen verwiesen, die in Absatz 1 und 2
 aufgehoben werden, so finden die Bestimmungen des vorliegenden Gesetzes
 Anwendung.
+2
+
+65
+
+140.1
+
+Gemeinden – G
+
 Art. 184 Ausführung
 1
 Der Staatsrat ist mit dem Vollzug dieses Gesetzes beauftragt.
@@ -3081,11 +3087,12 @@ Er setzt das Datum seines Inkrafttretens fest. 17)
 Genehmigung
 Dieses Gesetz ist durch Bundesratsbeschluss vom 07.05.1981 genehmigt
 worden.
+
 17)
 
 Datum des Inkrafttretens: 1. Januar 1982 (StRB 23.06.1981).
 
-65
+66
 
 140.1
 
@@ -3247,7 +3254,7 @@ geändert
 geändert
 geändert
 
-66
+67
 
 Inkrafttreten
 01.01.1982
@@ -3518,7 +3525,7 @@ geändert
 geändert
 geändert
 
-67
+68
 
 Inkrafttreten
 01.02.1990
@@ -3793,7 +3800,7 @@ geändert
 geändert
 geändert
 
-68
+69
 
 Inkrafttreten
 01.01.1992
@@ -4068,7 +4075,7 @@ geändert
 geändert
 geändert
 
-69
+70
 
 Inkrafttreten
 01.01.2000
@@ -4343,7 +4350,7 @@ eingefügt
 geändert
 eingefügt
 
-70
+71
 
 Inkrafttreten
 01.07.2004
@@ -4618,7 +4625,7 @@ geändert
 geändert
 eingefügt
 
-71
+72
 
 Inkrafttreten
 01.10.2006
@@ -4893,7 +4900,7 @@ geändert
 geändert
 geändert
 
-72
+73
 
 Inkrafttreten
 01.07.2009
@@ -5040,6 +5047,10 @@ Beschluss
 12.09.2018
 12.09.2018
 12.09.2018
+25.06.2020
+25.06.2020
+25.06.2020
+25.06.2020
 
 Berührtes Element
 Art. 123a
@@ -5075,6 +5086,10 @@ Art. 10 Abs. 1, s)
 Art. 28 Abs. 2
 Art. 55 Abs. 2
 Art. 87 Abs. 3
+Art. 135 Abs. 1
+Art. 136a Abs. 2ter
+Art. 141 Abs. 2
+Art. 141 Abs. 4
 
 Änderungstyp
 geändert
@@ -5110,6 +5125,10 @@ eingefügt
 geändert
 geändert
 geändert
+geändert
+eingefügt
+geändert
+eingefügt
 
 Inkrafttreten
 01.07.2015
@@ -5145,6 +5164,10 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2019
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
 
 Quelle (ASF seit 2002)
 2014_077
@@ -5180,6 +5203,10 @@ Quelle (ASF seit 2002)
 2018_074
 2018_074
 2018_074
+2020_086
+2020_086
+2020_086
+2020_086
 
 Inkrafttreten
 01.01.1982
@@ -5190,10 +5217,6 @@ Inkrafttreten
 01.11.1995
 01.07.2012
 01.07.2012
-01.07.2012
-01.02.2004
-01.01.2016
-01.01.2016
 
 Quelle (ASF seit 2002)
 BL/AGS 1980 f 163 / d 165
@@ -5204,10 +5227,6 @@ BL/AGS 1988 f 38 / d 39
 BL/AGS 1995 f 173 / d 177
 2011_102
 2011_102
-2011_102
-2003_161
-2015_029
-2015_029
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -5219,10 +5238,6 @@ Art. 3
 Art. 5
 Art. 5
 Art. 5a
-Art. 5b
-Art. 7
-Art. 7
-Art. 7a
 
 Änderungstyp
 Grunderlass
@@ -5230,10 +5245,6 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-eingefügt
-eingefügt
 geändert
 geändert
 eingefügt
@@ -5247,17 +5258,17 @@ Beschluss
 04.05.1995
 06.10.2011
 06.10.2011
-06.10.2011
-07.11.2003
-17.03.2015
-17.03.2015
 
-73
+74
 
 140.1
 
 Gemeinden – G
 Berührtes Element
+Art. 5b
+Art. 7
+Art. 7
+Art. 7a
 Art. 7b
 Art. 7b
 Art. 9bis
@@ -5306,14 +5317,14 @@ Art. 27
 Art. 27
 Art. 27
 Art. 28
-Art. 28
-Art. 28
-Art. 28
-Art. 28 Abs. 2
 
 Änderungstyp
 eingefügt
 geändert
+geändert
+eingefügt
+eingefügt
+geändert
 eingefügt
 geändert
 geändert
@@ -5337,10 +5348,6 @@ geändert
 geändert
 geändert
 eingefügt
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -5366,6 +5373,10 @@ geändert
 geändert
 
 Beschluss
+06.10.2011
+07.11.2003
+17.03.2015
+17.03.2015
 22.09.1989
 17.03.2015
 22.09.1989
@@ -5414,14 +5425,14 @@ Beschluss
 14.11.2002
 16.03.2006
 22.09.1989
-06.04.2001
-10.02.2004
-12.11.2010
-12.09.2018
 
-74
+75
 
 Inkrafttreten
+01.07.2012
+01.02.2004
+01.01.2016
+01.01.2016
 01.02.1990
 01.01.2016
 01.02.1990
@@ -5470,12 +5481,12 @@ Inkrafttreten
 01.01.2003
 01.10.2006
 01.02.1990
-01.08.2001
-01.07.2004
-01.01.2011
-01.01.2019
 
 Quelle (ASF seit 2002)
+2011_102
+2003_161
+2015_029
+2015_029
 BL/AGS 1989 f 327 / d 330
 2015_029
 BL/AGS 1989 f 327 / d 330
@@ -5524,15 +5535,15 @@ BL/AGS 1999 f 326 / d 331
 2002_120
 2006_021
 BL/AGS 1989 f 327 / d 330
-BL/AGS 2001 f 138 / d 141
-2004_019
-2010_118
-2018_074
 
 140.1
 
 Gemeinden – G
 Berührtes Element
+Art. 28
+Art. 28
+Art. 28
+Art. 28 Abs. 2
 Art. 29
 Art. 29
 Art. 29a
@@ -5581,14 +5592,14 @@ Art. 52
 Art. 52
 Art. 52
 Art. 52
-Art. 53
-Art. 53
-Art. 53
-Art. 53
 
 Änderungstyp
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 geändert
 aufgehoben
@@ -5625,10 +5636,6 @@ eingefügt
 geändert
 geändert
 eingefügt
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -5641,6 +5648,10 @@ geändert
 geändert
 
 Beschluss
+06.04.2001
+10.02.2004
+12.11.2010
+12.09.2018
 06.04.2001
 11.02.2009
 16.03.2006
@@ -5689,14 +5700,14 @@ Beschluss
 06.04.2001
 16.03.2006
 03.11.2016
-22.09.1989
-06.04.2001
-11.02.2009
-07.10.2014
 
-75
+76
 
 Inkrafttreten
+01.08.2001
+01.07.2004
+01.01.2011
+01.01.2019
 01.08.2001
 01.07.2009
 01.10.2006
@@ -5745,12 +5756,12 @@ Inkrafttreten
 01.08.2001
 01.10.2006
 01.01.2017
-01.02.1990
-01.08.2001
-01.07.2009
-01.07.2015
 
 Quelle (ASF seit 2002)
+BL/AGS 2001 f 138 / d 141
+2004_019
+2010_118
+2018_074
 BL/AGS 2001 f 138 / d 141
 2009_018
 2006_021
@@ -5799,15 +5810,15 @@ BL/AGS 1999 f 326 / d 331
 BL/AGS 2001 f 138 / d 141
 2006_021
 2016_143
-BL/AGS 1989 f 327 / d 330
-BL/AGS 2001 f 138 / d 141
-2009_018
-2014_077
 
 140.1
 
 Gemeinden – G
 Berührtes Element
+Art. 53
+Art. 53
+Art. 53
+Art. 53
 Art. 54
 Art. 54
 Art. 54
@@ -5856,10 +5867,6 @@ Art. 73
 Art. 73
 Art. 74
 Art. 75
-Art. 75bis
-Art. 76
-Art. 76
-Art. 76
 
 Änderungstyp
 geändert
@@ -5876,6 +5883,10 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -5910,12 +5921,12 @@ geändert
 geändert
 aufgehoben
 aufgehoben
-eingefügt
-geändert
-geändert
-geändert
 
 Beschluss
+22.09.1989
+06.04.2001
+11.02.2009
+07.10.2014
 27.09.1999
 14.11.2002
 11.02.2009
@@ -5964,14 +5975,14 @@ Beschluss
 26.06.2006
 22.09.1989
 11.12.2002
-25.11.1994
-22.09.1989
-25.09.1991
-11.12.2002
 
-76
+77
 
 Inkrafttreten
+01.02.1990
+01.08.2001
+01.07.2009
+01.07.2015
 01.01.2000
 01.01.2003
 01.07.2009
@@ -6020,12 +6031,12 @@ Inkrafttreten
 01.01.2007
 01.02.1990
 01.01.2003
-01.07.1995
-01.02.1990
-01.01.1992
-01.01.2003
 
 Quelle (ASF seit 2002)
+BL/AGS 1989 f 327 / d 330
+BL/AGS 2001 f 138 / d 141
+2009_018
+2014_077
 BL/AGS 1999 f 326 / d 331
 2002_120
 2009_018
@@ -6074,15 +6085,15 @@ BL/AGS 1989 f 327 / d 330
 2006_058
 BL/AGS 1989 f 327 / d 330
 2002_149
-BL/AGS 1994 f 599 / d 604
-BL/AGS 1989 f 327 / d 330
-BL/AGS 1991 f 448 / d 455
-2002_149
 
 140.1
 
 Gemeinden – G
 Berührtes Element
+Art. 75bis
+Art. 76
+Art. 76
+Art. 76
 Art. 77
 Art. 78
 Art. 78
@@ -6131,12 +6142,12 @@ Art. 96
 Art. 96
 Art. 97
 Art. 97
-Art. 97bis
-Art. 98
-Art. 98
-Art. 98a
 
 Änderungstyp
+eingefügt
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -6185,12 +6196,12 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-geändert
-geändert
-eingefügt
 
 Beschluss
+25.11.1994
+22.09.1989
+25.09.1991
+11.12.2002
 11.12.2002
 22.09.1989
 10.09.2015
@@ -6239,14 +6250,14 @@ Beschluss
 11.02.2009
 22.09.1989
 16.03.2006
-22.09.1989
-22.09.1989
-16.03.2006
-16.03.2006
 
-77
+78
 
 Inkrafttreten
+01.07.1995
+01.02.1990
+01.01.1992
+01.01.2003
 01.01.2003
 01.02.1990
 01.01.2016
@@ -6295,12 +6306,12 @@ Inkrafttreten
 01.07.2009
 01.02.1990
 01.10.2006
-01.02.1990
-01.02.1990
-01.10.2006
-01.10.2006
 
 Quelle (ASF seit 2002)
+BL/AGS 1994 f 599 / d 604
+BL/AGS 1989 f 327 / d 330
+BL/AGS 1991 f 448 / d 455
+2002_149
 2002_149
 BL/AGS 1989 f 327 / d 330
 2015_088
@@ -6349,15 +6360,15 @@ BL/AGS 1989 f 327 / d 330
 2009_018
 BL/AGS 1989 f 327 / d 330
 2006_021
-BL/AGS 1989 f 327 / d 330
-BL/AGS 1989 f 327 / d 330
-2006_021
-2006_021
 
 140.1
 
 Gemeinden – G
 Berührtes Element
+Art. 97bis
+Art. 98
+Art. 98
+Art. 98a
 Art. 98b
 Art. 98c
 Art. 98d
@@ -6406,13 +6417,13 @@ Art. 115
 Art. 115
 Art. 116
 Art. 116
-Art. 116
-Art. 117
-Art. 117
-Art. 117
 
 Änderungstyp
 eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -6444,10 +6455,6 @@ geändert
 geändert
 geändert
 eingefügt
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -6466,6 +6473,10 @@ geändert
 geändert
 
 Beschluss
+22.09.1989
+22.09.1989
+16.03.2006
+16.03.2006
 16.03.2006
 16.03.2006
 16.03.2006
@@ -6514,14 +6525,14 @@ Beschluss
 14.11.2013
 04.05.1995
 16.03.2006
-11.02.2009
-22.09.1989
-04.05.1995
-10.02.2004
 
-78
+79
 
 Inkrafttreten
+01.02.1990
+01.02.1990
+01.10.2006
+01.10.2006
 01.10.2006
 01.10.2006
 01.10.2006
@@ -6570,12 +6581,12 @@ Inkrafttreten
 01.01.2014
 01.11.1995
 01.10.2006
-01.07.2009
-01.02.1990
-01.11.1995
-01.07.2004
 
 Quelle (ASF seit 2002)
+BL/AGS 1989 f 327 / d 330
+BL/AGS 1989 f 327 / d 330
+2006_021
+2006_021
 2006_021
 2006_021
 2006_021
@@ -6624,15 +6635,15 @@ BL/AGS 1995 f 173 / d 177
 2013_110
 BL/AGS 1995 f 173 / d 177
 2006_021
-2009_018
-BL/AGS 1989 f 327 / d 330
-BL/AGS 1995 f 173 / d 177
-2004_019
 
 140.1
 
 Gemeinden – G
 Berührtes Element
+Art. 116
+Art. 117
+Art. 117
+Art. 117
 Art. 117
 Art. 117
 Art. 117
@@ -6681,12 +6692,12 @@ Art. 134d
 Art. 134d
 Art. 134d
 Art. 135
-Art. 135
-Art. 135
-Art. 135a
-Art. 136
 
 Änderungstyp
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -6735,12 +6746,12 @@ eingefügt
 geändert
 geändert
 geändert
-geändert
-geändert
-eingefügt
-geändert
 
 Beschluss
+11.02.2009
+22.09.1989
+04.05.1995
+10.02.2004
 09.09.2009
 07.10.2014
 19.11.2015
@@ -6789,14 +6800,14 @@ Beschluss
 09.10.2008
 09.12.2010
 27.09.1999
-11.02.2009
-20.11.2014
-11.02.2009
-27.09.1999
 
-79
+80
 
 Inkrafttreten
+01.07.2009
+01.02.1990
+01.11.1995
+01.07.2004
 01.01.2011
 01.07.2015
 01.07.2016
@@ -6845,12 +6856,12 @@ Inkrafttreten
 01.01.2009
 01.01.2012
 01.01.2000
-01.07.2009
-01.01.2015
-01.07.2009
-01.01.2000
 
 Quelle (ASF seit 2002)
+2009_018
+BL/AGS 1989 f 327 / d 330
+BL/AGS 1995 f 173 / d 177
+2004_019
 2009_096
 2014_077
 2015_117
@@ -6899,18 +6910,20 @@ BL/AGS 1995 f 173 / d 177
 2008_118
 2010_150
 BL/AGS 1999 f 326 / d 331
-2009_018
-2014_087
-2009_018
-BL/AGS 1999 f 326 / d 331
 
 140.1
 
 Gemeinden – G
 Berührtes Element
+Art. 135
+Art. 135
+Art. 135 Abs. 1
+Art. 135a
+Art. 136
 Art. 136
 Art. 136a
 Art. 136a
+Art. 136a Abs. 2ter
 Art. 136b
 Art. 136b
 Art. 136c
@@ -6920,6 +6933,8 @@ Art. 138
 Art. 138
 Art. 139
 Art. 141
+Art. 141 Abs. 2
+Art. 141 Abs. 4
 Art. 142
 Art. 142a
 Art. 142b
@@ -6952,28 +6967,15 @@ Art. 151c
 Art. 151c
 Art. 151d
 Art. 151e
-Art. 151f
-Art. 152
-Art. 152
-Art. 152
-Art. 153
-Art. 153
-Art. 153
-Art. 153a
 
 Änderungstyp
 geändert
+geändert
+geändert
 eingefügt
 geändert
-eingefügt
 geändert
 eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 eingefügt
 eingefügt
@@ -6986,6 +6988,19 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -7005,20 +7020,18 @@ eingefügt
 eingefügt
 geändert
 eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
 eingefügt
 
 Beschluss
 11.02.2009
+20.11.2014
+25.06.2020
+11.02.2009
+27.09.1999
+11.02.2009
 11.02.2009
 07.10.2014
+25.06.2020
 11.02.2009
 20.11.2014
 20.11.2014
@@ -7028,6 +7041,8 @@ Beschluss
 17.03.2015
 15.12.2015
 22.09.1989
+25.06.2020
+25.06.2020
 17.03.2015
 09.12.2010
 09.12.2010
@@ -7060,21 +7075,19 @@ Beschluss
 31.05.2010
 16.03.2006
 16.03.2006
-16.03.2006
-25.09.1991
-17.09.1998
-16.03.2006
-25.09.1991
-04.05.1995
-06.10.2011
-16.03.2006
 
-80
+81
 
 Inkrafttreten
 01.07.2009
+01.01.2015
+01.07.2020
+01.07.2009
+01.01.2000
+01.07.2009
 01.07.2009
 01.07.2015
+01.07.2020
 01.07.2009
 01.01.2015
 01.01.2015
@@ -7084,6 +7097,8 @@ Inkrafttreten
 01.01.2016
 01.01.2017
 01.02.1990
+01.07.2020
+01.07.2020
 01.01.2016
 01.01.2012
 01.01.2012
@@ -7116,19 +7131,17 @@ Inkrafttreten
 01.01.2011
 01.10.2006
 01.10.2006
-01.10.2006
-01.01.1992
-01.01.1999
-01.10.2006
-01.01.1992
-01.11.1995
-01.07.2012
-01.10.2006
 
 Quelle (ASF seit 2002)
 2009_018
+2014_087
+2020_086
+2009_018
+BL/AGS 1999 f 326 / d 331
+2009_018
 2009_018
 2014_077
+2020_086
 2009_018
 2014_087
 2014_087
@@ -7138,6 +7151,8 @@ Quelle (ASF seit 2002)
 2015_029
 2015_145
 BL/AGS 1989 f 327 / d 330
+2020_086
+2020_086
 2015_029
 2010_150
 2010_150
@@ -7170,19 +7185,19 @@ BL/AGS 1991 f 448 / d 455
 2010_066
 2006_021
 2006_021
-2006_021
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1998 f 462 / d 469
-2006_021
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1995 f 173 / d 177
-2011_102
-2006_021
 
 140.1
 
 Gemeinden – G
 Berührtes Element
+Art. 151f
+Art. 152
+Art. 152
+Art. 152
+Art. 153
+Art. 153
+Art. 153
+Art. 153a
 Art. 154
 Art. 154
 Art. 155
@@ -7204,6 +7219,14 @@ Art. 168
 Art. 168
 
 Änderungstyp
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -7225,6 +7248,14 @@ aufgehoben
 geändert
 
 Beschluss
+16.03.2006
+25.09.1991
+17.09.1998
+16.03.2006
+25.09.1991
+04.05.1995
+06.10.2011
+16.03.2006
 22.09.1989
 07.10.2014
 25.09.1991
@@ -7245,9 +7276,17 @@ Beschluss
 26.09.1990
 25.11.1994
 
-81
+82
 
 Inkrafttreten
+01.10.2006
+01.01.1992
+01.01.1999
+01.10.2006
+01.01.1992
+01.11.1995
+01.07.2012
+01.10.2006
 01.02.1990
 01.07.2015
 01.01.1992
@@ -7269,6 +7308,14 @@ Inkrafttreten
 01.07.1995
 
 Quelle (ASF seit 2002)
+2006_021
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1998 f 462 / d 469
+2006_021
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1995 f 173 / d 177
+2011_102
+2006_021
 BL/AGS 1989 f 327 / d 330
 2014_077
 BL/AGS 1991 f 448 / d 455
