@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "740.100"
 title: "Gesetz über die Geoinformation im Kanton Aargau"
 lang: "de"
-version: "2018-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/740.100/versions/2517/show_as_json"
+version: "2020-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/740.100/versions/2852/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1557"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Geoinformation im Kanton Aargau
 
 (Kantonales Geoinformationsgesetz, KGeoIG)
 
-Vom 24.05.2011 (Stand 01.01.2018)
+Vom 24.05.2011 (Stand 01.07.2020)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -218,6 +218,8 @@ beschliesst:
 - h) das Verfahren der Ausschreibung und die einzelnen Kriterien für den Zuschlag,
 - i) den zwingenden Inhalt des öffentlich-rechtlichen Vertrags.
 
+<sup>6</sup> Die Ingenieur-Geometerinnen und Ingenieur-Geometer, denen ein Nachführungskreis zugeteilt ist, haben das Recht zur Einsicht in die Daten des Grundbuchs samt den Belegen, soweit sie die Daten zur Erfüllung ihrer gesetzlichen Aufgaben benötigen. \*
+
 ###### § 21 Kosten
 
 <sup>1</sup> Der Kanton trägt die Kosten der amtlichen Vermessung, wenn diese nicht durch Beiträge des Bundes gedeckt sind und das kantonale Recht keine Beteiligung Dritter vorsieht.
@@ -338,6 +340,7 @@ Schmid
 | 24.05.2011 | 01.01.2012 | Erlass | Erstfassung | 2011/6-08 |
 | 05.06.2012 | 01.08.2013 | § 18 Abs. 1 | geändert | 2013/1-09 |
 | 05.06.2012 | 01.08.2013 | § 24 Abs. 1 | geändert | 2013/1-09 |
+| 20.09.2016 | 01.07.2020 | § 20 Abs. 6 | eingefügt | 2020/9-01 |
 | 13.09.2017 | 01.01.2018 | § 16 | Titel geändert | 2017/9-13 |
 | 13.09.2017 | 01.01.2018 | § 17 | Titel geändert | 2017/9-13 |
 | 13.09.2017 | 01.01.2018 | § 18 | Titel geändert | 2017/9-13 |
@@ -351,6 +354,7 @@ Schmid
 | § 17 | 13.09.2017 | 01.01.2018 | Titel geändert | 2017/9-13 |
 | § 18 | 13.09.2017 | 01.01.2018 | Titel geändert | 2017/9-13 |
 | § 18 Abs. 1 | 05.06.2012 | 01.08.2013 | geändert | 2013/1-09 |
+| § 20 Abs. 6 | 20.09.2016 | 01.07.2020 | eingefügt | 2020/9-01 |
 | § 24 Abs. 1 | 05.06.2012 | 01.08.2013 | geändert | 2013/1-09 |
 
 [^1]: SR 510.62
