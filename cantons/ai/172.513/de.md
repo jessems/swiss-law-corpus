@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "172.513"
 title: "Gebührentarif"
 lang: "de"
-version: "2020-01-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/172.513/versions/1716/show_as_json"
+version: "2020-07-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/172.513/versions/1832/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1686"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gebührentarif
 
 (GebT)
 
-vom 17.09.2019 (Stand 01.01.2020)
+vom 17.09.2019 (Stand 01.07.2020)
 
 Die Standeskommission des Kantons Appenzell I.Rh.,
 
@@ -549,12 +549,12 @@ beschliesst:
 
 ###### Art. 35 Eichwesen (Verordnung über das Eichwesen)
 
-<sup>1</sup> Die Reiseauslagen des Eichamts werden pauschal entschädigt (Art. 6 EichgebV) bei Eichungen und Kontrollen:
+<sup>1</sup> Die amtlichen Reiseauslagen werden pauschal entschädigt (Art. 6 EichgebV) bei Eichungen und Kontrollen: \*
 
 - 1. von Tanksäulen und Abgasmessgeräten: pro Betrieb mit
 - 2. von anderen Messmitteln: pro Betrieb mit
 
-<sup>2</sup> Die Auslagen des Eichamts für die Reise und für den Transport von Gewichten zur Eichung und Kontrollen von Waagen mit einer Wiegefähigkeit bis 2000 kg werden pauschal entschädigt. Sind in einem Betrieb mehrere Waagen zu eichen, wird die Pauschale für die Waage mit der höchsten Wiegefähigkeit erhoben und für jede weitere Waage ein Zuschlag von 10% der für sie gültigen Pauschale. Die Pauschale beträgt bei Wiegefähigkeit:
+<sup>2</sup> Die amtlichen Auslagen im Eichwesen für die Reise und für den Transport von Gewichten zur Eichung und die Kontrollen von Waagen mit einer Wiegefähigkeit bis 2000 kg werden pauschal entschädigt. Sind in einem Betrieb mehrere Waagen zu eichen, wird die Pauschale für die Waage mit der höchsten Wiegefähigkeit erhoben und für jede weitere Waage ein Zuschlag von 10% der für sie gültigen Pauschale. Die Pauschale beträgt bei Wiegefähigkeit: \*
 
 - 1. bis 20 kg
 - 2. 20 kg bis 50 kg
@@ -565,7 +565,7 @@ beschliesst:
 - 7. 1000 kg bis 1500 kg
 - 8. 1500 kg bis 2000 kg
 
-<sup>3</sup> Die übrigen Auslagen des Eichamts werden nach Aufwand erhoben.
+<sup>3</sup> Die übrigen amtlichen Auslagen im Eichwesen werden nach Aufwand erhoben. \*
 
 ###### Art. 36 Inkrafttreten
 
@@ -578,9 +578,15 @@ cGS 2019-23
 | Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
 |---|---|---|---|---|
 | 17.09.2019 | 01.01.2020 | Erlass | Erstfassung | 2019-23 |
+| 23.06.2020 | 01.07.2020 | Art. 35 Abs. 1 | geändert | 2020-18 |
+| 23.06.2020 | 01.07.2020 | Art. 35 Abs. 2 | geändert | 2020-18 |
+| 23.06.2020 | 01.07.2020 | Art. 35 Abs. 3 | geändert | 2020-18 |
 
 # Änderungstabelle – Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
 |---|---|---|---|---|
 | Erlass | 17.09.2019 | 01.01.2020 | Erstfassung | 2019-23 |
+| Art. 35 Abs. 1 | 23.06.2020 | 01.07.2020 | geändert | 2020-18 |
+| Art. 35 Abs. 2 | 23.06.2020 | 01.07.2020 | geändert | 2020-18 |
+| Art. 35 Abs. 3 | 23.06.2020 | 01.07.2020 | geändert | 2020-18 |
