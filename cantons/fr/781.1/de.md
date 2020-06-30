@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "781.1"
 title: "Gesetz zur Ausführung der Bundesgesetzgebung über den Strassenverkehr"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/23964/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/188928/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5400"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 781.1
 Gesetz zur Ausführung der Bundesgesetzgebung über den
 Strassenverkehr (AGSVG)
-vom 12.11.1981 (Fassung in Kraft getreten am 01.01.2014)
+vom 12.11.1981 (Fassung in Kraft getreten am 01.07.2020)
 
 Der Grosse Rat des Kantons Freiburg
 gestützt auf das Strassenverkehrsgesetz vom 19. Dezember 1958 (SVG) und
@@ -242,9 +242,8 @@ Zuwiderhandlungen werden unter Vorbehalt der nachfolgenden Bestimmungen nach dem
 Art. 18
 Kompetenz des Oberamtmannes
 1
-Die in den Artikeln 90 Abs. 1, 91 Abs. 3, 92 Abs. 1, 93 Abs. 2, 96 Abs. 1,
-98 und 99 SVG vorgesehenen Zuwiderhandlungen sowie die Zuwiderhandlungen gegen die Verordnungen des Bundesrates werden vom Oberamtmann
-geahndet.
+Die in den Artikeln 90 Abs. 1, 91 Abs. 1 Bst. c, 92 Abs. 1, 93 Abs. 2, 96
+Abs. 1, 98 und 99 SVG vorgesehenen Zuwiderhandlungen sowie die Zuwiderhandlungen gegen die Verordnungen des Bundesrates werden vom Oberamtmann geahndet.
 2
 Bestehen Zweifel über die Schwere der Verletzung einer Verkehrsregel
 (Art. 90 SVG), übermittelt der Oberamtmann die Akten der Staatsanwaltschaft, die die Zuständigkeit festlegt.
@@ -618,6 +617,7 @@ Beschluss
 31.05.2010
 31.05.2010
 11.09.2013
+16.10.2019
 
 Berührtes Element
 Art. 19
@@ -625,8 +625,10 @@ Art. 21
 Art. 22
 Art. 23
 Art. 18
+Art. 18 Abs. 1
 
 Änderungstyp
+geändert
 geändert
 geändert
 geändert
@@ -639,6 +641,7 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2014
+01.07.2020
 
 Quelle (ASF seit 2002)
 2010_066
@@ -646,6 +649,7 @@ Quelle (ASF seit 2002)
 2010_066
 2010_066
 2013_070
+2019_082
 
 Inkrafttreten
 01.09.1982
@@ -687,7 +691,6 @@ Inkrafttreten
 01.12.1998
 01.01.2011
 01.12.1998
-01.01.2005
 
 Quelle (ASF seit 2002)
 BL/AGS 1981 f 279 / d 279
@@ -729,7 +732,6 @@ BL/AGS 1991 f 448 / d 455
 BL/AGS 1997 f 376 / d 383
 2010_066
 BL/AGS 1997 f 376 / d 383
-2002_120
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -772,7 +774,6 @@ Art. 16
 Art. 17
 Art. 17
 Art. 18
-Art. 18
 
 Änderungstyp
 Grunderlass
@@ -811,7 +812,6 @@ aufgehoben
 geändert
 aufgehoben
 aufgehoben
-geändert
 geändert
 geändert
 geändert
@@ -856,7 +856,6 @@ Beschluss
 18.09.1997
 31.05.2010
 18.09.1997
-14.11.2002
 
 9
 
@@ -866,6 +865,8 @@ Strassenverkehr – G
 Berührtes Element
 Art. 18
 Art. 18
+Art. 18
+Art. 18 Abs. 1
 Art. 19
 Art. 21
 Art. 21
@@ -896,10 +897,14 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 
 Beschluss
+14.11.2002
 31.05.2010
 11.09.2013
+16.10.2019
 31.05.2010
 18.09.1997
 17.02.1998
@@ -917,8 +922,10 @@ Beschluss
 10
 
 Inkrafttreten
+01.01.2005
 01.01.2011
 01.01.2014
+01.07.2020
 01.01.2011
 01.12.1998
 01.01.1999
@@ -934,8 +941,10 @@ Inkrafttreten
 01.01.1997
 
 Quelle (ASF seit 2002)
+2002_120
 2010_066
 2013_070
+2019_082
 2010_066
 BL/AGS 1997 f 376 / d 383
 BL/AGS 1998 f 103 / d 105

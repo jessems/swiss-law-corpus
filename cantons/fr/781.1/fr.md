@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "781.1"
 title: "Gesetz zur Ausführung der Bundesgesetzgebung über den Strassenverkehr"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/23964/fr"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/188928/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5400"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 781.1
 Loi d'application de la législation fédérale sur la circulation
 routière (LALCR)
-du 12.11.1981 (version entrée en vigueur le 01.01.2014)
+du 12.11.1981 (version entrée en vigueur le 01.07.2020)
 
 Le Grand Conseil du canton de Fribourg
 Vu la loi fédérale du 19 décembre 1958 sur la circulation routière (LCR) et
@@ -255,9 +255,9 @@ sur la justice, sous réserve des dispositions qui suivent.
 Art. 18
 Compétence du préfet
 1
-Les infractions prévues aux articles 90 al. 1, 91 al. 3, 92 al. 1, 93 al. 2, 96 al.
-1, 98 et 99 LCR ainsi que les infractions aux ordonnances du Conseil fédéral
-sont dévolues à la connaissance du préfet.
+Les infractions prévues aux articles 90 al. 1, 91 al. 1 let. c, 92 al. 1, 93 al. 2,
+96 al. 1, 98 et 99 LCR ainsi que les infractions aux ordonnances du Conseil
+fédéral sont dévolues à la connaissance du préfet.
 2
 En cas de doute sur la gravité d'une violation des règles de la circulation
 (art. 90 LCR), le préfet transmet le dossier au Ministère public, qui statue sur
@@ -638,6 +638,7 @@ Elément touché
 31.05.2010
 31.05.2010
 11.09.2013
+16.10.2019
 
 Art. 18
 Art. 19
@@ -645,9 +646,11 @@ Art. 21
 Art. 22
 Art. 23
 Art. 18
+Art. 18 al. 1
 
 Type de
 modification
+modifié
 modifié
 modifié
 modifié
@@ -663,6 +666,7 @@ vigueur
 01.01.2011
 01.01.2011
 01.01.2014
+01.07.2020
 
 Source (ROF depuis 2002)
 
@@ -704,7 +708,6 @@ vigueur
 01.01.1992
 01.01.1992
 01.01.1992
-01.12.1998
 
 Source (ROF depuis 2002)
 
@@ -714,6 +717,7 @@ Source (ROF depuis 2002)
 2010_066
 2010_066
 2013_070
+2019_082
 
 Tableau des modifications – Par article
 Elément touché
@@ -753,7 +757,6 @@ Art. 13
 Art. 14
 Art. 15
 Art. 16
-Art. 17
 
 Type de
 modification
@@ -793,7 +796,6 @@ abrogé
 modifié
 abrogé
 abrogé
-modifié
 
 Adoption
 12.11.1981
@@ -832,7 +834,6 @@ Adoption
 25.09.1991
 25.09.1991
 25.09.1991
-18.09.1997
 
 9
 
@@ -872,17 +873,18 @@ BL/AGS 1998 f 103 / d 105
 BL/AGS 1991 f 448 / d 455
 BL/AGS 1991 f 448 / d 455
 BL/AGS 1991 f 448 / d 455
-BL/AGS 1997 f 376 / d 383
 
 781.1
 
 Circulation routière – L
 Elément touché
 Art. 17
+Art. 17
 Art. 18
 Art. 18
 Art. 18
 Art. 18
+Art. 18 al. 1
 Art. 19
 Art. 21
 Art. 21
@@ -917,13 +919,17 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
 
 Adoption
+18.09.1997
 31.05.2010
 18.09.1997
 14.11.2002
 31.05.2010
 11.09.2013
+16.10.2019
 31.05.2010
 18.09.1997
 17.02.1998
@@ -942,11 +948,13 @@ Adoption
 
 Entrée en
 vigueur
+01.12.1998
 01.01.2011
 01.12.1998
 01.01.2005
 01.01.2011
 01.01.2014
+01.07.2020
 01.01.2011
 01.12.1998
 01.01.1999
@@ -962,11 +970,13 @@ vigueur
 01.01.1997
 
 Source (ROF depuis 2002)
+BL/AGS 1997 f 376 / d 383
 2010_066
 BL/AGS 1997 f 376 / d 383
 2002_120
 2010_066
 2013_070
+2019_082
 2010_066
 BL/AGS 1997 f 376 / d 383
 BL/AGS 1998 f 103 / d 105
