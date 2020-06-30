@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1971/37_37_37"
 title: "Verordnung vom 15. Januar 1971 über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELV)"
 short: "ELV"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/37_37_37/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1971-37_37_37-20190101-de-pdf-a.pdf"
+version: "2020-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/37_37_37/20200701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1971-37_37_37-20200701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Hinterlassenen- und Invalidenversicherung
 831.301
 
 (ELV)1
-vom 15. Januar 1971 (Stand am 1. Januar 2019)
+vom 15. Januar 1971 (Stand am 1. Juli 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 81 des Bundesgesetzes vom 6. Oktober 20002 über den
@@ -73,7 +73,6 @@ Alters-, Hinterlassenen- und Invalidenversicherung
 (AHVG) eine Zusatzrente ausbezahlt, so hat bei Trennung der Ehe jeder Ehegatte
 einen eigenen Anspruch auf Ergänzungsleistungen.9
 2 Ehegatten, die weder rentenberechtigt sind noch einen Anspruch auf Auszahlung
-
 der Zusatzrente der Alters- und Hinterlassenenversicherung begründen, haben bei
 Trennung der Ehe keinen Anspruch auf Ergänzungsleistungen.10
 3 …11
@@ -108,9 +107,12 @@ Art. 1b14
 
 Anrechenbare Einnahmen
 
-1 Die anrechenbaren Einnahmen (einschliesslich des Vermögensverzehrs nach Art. 11
+1 Die
 
-Abs. 1 Bst. c ELG) der beiden Ehegatten werden zusammengerechnet. Der Totalbetrag wird anschliessend hälftig auf die Ehegatten aufgeteilt.15
+anrechenbaren Einnahmen (einschliesslich des Vermögensverzehrs nach
+Art. 11 Abs. 1 Bst. c ELG) der beiden Ehegatten werden zusammengerechnet. Der
+Totalbetrag wird anschliessend hälftig auf die Ehegatten aufgeteilt.15
+
 2 Für die Freibeträge gelten die Werte für Ehepaare.
 
 9
@@ -240,9 +242,8 @@ Art. 7
 Kinder, die einen Anspruch auf eine Kinderrente der AHV
 oder IV begründen24
 
-1 Die jährliche Ergänzungsleistung für Kinder, die einen Anspruch auf eine Kinder-
+1 Die jährliche Ergänzungsleistung für Kinder, die einen Anspruch auf eine Kinderrente der Alters- und Hinterlassenenversicherung (AHV) oder der Invalidenversicherung (IV) begründen, wird wie folgt berechnet:25
 
-rente der Alters- und Hinterlassenenversicherung (AHV) oder der Invalidenversicherung (IV) begründen, wird wie folgt berechnet:25
 a.
 
 Leben die Kinder mit den Eltern zusammen, erfolgt eine gemeinsame Berechnung der Ergänzungsleistung.
@@ -297,10 +298,10 @@ Anspruch auf eine Kinderrente der AHV oder der IV begründen, fallen mit ihren
 vom Gesetz anerkannten Ausgaben und anrechenbaren Einnahmen und ihrem Vermögen bei der Berechnung der jährlichen Ergänzungsleistung ausser Betracht.
 
 2 Kinder, die einen Anspruch auf eine Waisenrente haben oder einen Anspruch auf
-
 eine Kinderrente der AHV oder der IV begründen und deren anrechenbare Einnahmen die anerkannten Ausgaben erreichen oder übersteigen, fallen nach Artikel 9
 Absatz 4 ELG bei der Berechnung der jährlichen Ergänzungsleistung ausser Betracht.30 Um festzustellen, welche Kinder bei der Berechnung der jährlichen Ergänzungsleistung ausser Betracht fallen, sind die anrechenbaren Einnahmen und anerkannten Ausgaben der Kinder, auf die dies zutreffen könnte, einander
 gegenüberzustellen.
+
 Art. 931
 
 In einem andern Kanton wohnhafte Familienglieder
@@ -376,7 +377,6 @@ chen können, wird keine Ergänzungsleistung ausgerichtet, es sei denn, es werde
 Nachweis erbracht, dass der Pfrundgeber die geschuldete Leistung nicht zu erbringen vermag oder der geleistete Lebensunterhalt nach den ortsüblichen Verhältnissen
 als besonders bescheiden zu betrachten ist. Vorbehalten bleibt Absatz 2.
 2 Stehen die Leistungen des Pfrundgebers in einem offensichtlichen Missverhältnis
-
 zu der Leistung des Pfründers, so sind diesem die dem Wert des abgetretenen Vermögens entsprechenden Gegenleistungen anzurechnen.
 3 Die in den Absätzen 1 und 2 enthaltenen Vorschriften sind auch für verpfrün-
 
@@ -501,9 +501,9 @@ kel 3 Absatz 1 Buchstabe a IFEG erzielt, wird bei der Ermittlung der Ergänzungs
 Beiträge an die Alters- und Hinterlassenenversicherung zum massgebenden Lohn
 gehört oder zu zählen wäre, falls die invalide Person der Beitragspflicht unterläge.
 2 Arbeitet eine versicherte Person im Haushalt oder Betrieb eines Blutsverwandten,
-
 so sind die ihr von diesem ausgerichteten Geld- und Naturalleistungen in dem Masse
 als Erwerbseinkommen anzurechnen, als sie eine Arbeitskraft ersetzt.
+
 Art. 15a49
 
 Rentenvorbezug
@@ -575,7 +575,6 @@ Unterhaltskosten von Gebäuden56
 
 die Gebäudeunterhaltskosten gilt der für die direkte kantonale Steuer im
 Wohnsitzkanton anwendbare Pauschalabzug.
-
 2 Sieht die kantonale Steuergesetzgebung keinen Pauschalabzug vor, gilt der für die
 
 direkte Bundessteuer anwendbare.
@@ -703,7 +702,6 @@ Vermögensverzicht
 
 (Art. 11 Abs. 1 Bst. g ELG), wird jährlich um 10 000 Franken vermindert.68
 2 Der Wert des Vermögens im Zeitpunkt des Verzichtes ist unverändert auf den
-
 1. Januar des Jahres, das auf den Verzicht folgt, zu übertragen und dann jeweils nach
 einem Jahr zu vermindern.
 3 Für die Berechnung der jährlichen Ergänzungsleistung ist der verminderte Betrag
@@ -771,7 +769,6 @@ Absatz 3 Buchstabe a Ziffer 1 ELG bei mittelschwerer Hilflosigkeit auf 60 000
 Franken, soweit die Kosten für Pflege und Betreuung nicht gedeckt sind durch die
 Hilflosenentschädigung und den Assistenzbeitrag der AHV oder der IV.76
 2 Für zu Hause lebende Ehepaare mit Anspruch auf eine Hilflosenentschädigung der
-
 IV oder der Unfallversicherung erhöht sich der Betrag nach Artikel 14 Absatz 3
 Buchstabe a Ziffer 2 ELG, soweit die Kosten für Pflege und Betreuung nicht gedeckt
 sind durch die Hilflosenentschädigung und den Assistenzbeitrag der AHV oder der
@@ -861,7 +858,6 @@ Auszahlung bei Ehegatten mit je einem eigenen Rentenanspruch
 jährliche Ergänzungsleistung wird den beiden Ehegatten monatlich je zur
 Hälfte und getrennt ausbezahlt, wenn jeder Ehegatte einen Anspruch auf eine Rente
 der AHV oder IV hat. Bei einmaligen Vergütungen können die EL-Stellen den ganzen Betrag dem betroffenen Ehegatten ausrichten.83
-
 2 Die Ehegatten können jederzeit gemeinsam verlangen, dass die gesamte Ergän-
 
 zungsleistung nur einem von ihnen ausbezahlt wird; jeder Ehegatte kann jederzeit
@@ -889,7 +885,6 @@ Ergänzungsleistungen Vorschussleistungen für den Lebensunterhalt während eine
 Zeitspanne gewährt, für die rückwirkend Ergänzungsleistungen ausgerichtet werden,
 so kann ihr bei der Nachzahlung dieser Vorschuss direkt vergütet werden.86
 5 Hat ein Kanton in der Krankenversicherung Prämienverbilligungen während einer
-
 Zeitspanne gewährt, für die rückwirkend Ergänzungsleistungen ausgerichtet werden,
 so kann der Kanton diese bei der Nachzahlung mit den bereits ausbezahlten Prämienverbilligungen verrechnen.87
 81
@@ -939,13 +934,12 @@ keine Änderung der wirtschaftlichen Verhältnisse der versicherten Person einge
 
 Pensionen und anderen wiederkehrenden Leistungen (Art. 11 Abs. 1 Bst. d ELG)
 anzurechnen.90
-4 Kann die Person, die eine jährliche Ergänzungsleistung beansprucht, mit der An-
-
-meldung glaubhaft machen, dass sie während des Zeitraumes, für welchen sie die
+4 Kann die Person, die eine jährliche Ergänzungsleistung beansprucht, mit der Anmeldung glaubhaft machen, dass sie während des Zeitraumes, für welchen sie die
 jährliche Ergänzungsleistung begehrt, wesentlich kleinere anrechenbare Einnahmen
 erzielen werde als während der Berechnungsperiode nach Absatz 1 oder 2, so ist auf
 die mutmasslichen, auf ein Jahr umgerechneten anrechenbaren Einnahmen und auf
 das Vermögen im Zeitpunkt des Anspruchsbeginns abzustellen.
+
 Art. 24
 
 Meldepflicht
@@ -1054,10 +1048,10 @@ Heimdefinition
 
 oder über eine kantonale Betriebsbewilligung verfügt.
 2 Hat die IV-Stelle eine versicherte Person im Zusammenhang mit der Gewährung
-
 einer Hilflosenentschädigung als Heimbewohnerin im Sinne von Artikel 42ter Absatz 2 des Bundesgesetzes vom 19. Juni 1959104 über die Invalidenversicherung
 (IVG) eingestuft, so gilt sie auch für den Anspruch auf Ergänzungsleistungen als
 Heimbewohnerin.105
+
 Art. 26106
 
 Mindesthöhe der jährlichen Ergänzungsleistung
@@ -1128,7 +1122,9 @@ Kosten der Bekanntgabe und Publikation von Daten
 
 Artikel 209ter AHVV115 ist sinngemäss anwendbar.
 Art. 27c116
+
 Übergangsleistung
+
 Die Übergangsleistung nach Artikel 32 IVG117 ist einer Rente der IV gleichgestellt.
 
 108
@@ -1178,9 +1174,7 @@ Buchführung
 mit der Festsetzung und Auszahlung der Ergänzungsleistungen betrauten
 Stellen sind verpflichtet, eine Buchhaltung zu führen, die jederzeit über den Zahlungsverkehr sowie die Forderungs- und Schuldverhältnisse auf dem Gebiet der
 Ergänzungsleistungen Aufschluss gibt.
-
 2 Die Ergänzungsleistungen für Personen, welche gestützt auf Artikel 4 Absatz 1
-
 Buchstaben a oder b ELG Anspruch haben (EL zur AHV), sind getrennt von den
 Ergänzungsleistungen für Personen, welche gestützt auf Artikel 4 Absatz 1 Buchstaben c oder d ELG Anspruch haben (EL zur IV), zu verbuchen.
 3 Ebenfalls getrennt zu verbuchen sind die jährlichen Ergänzungsleistungen (Art. 3
@@ -1368,13 +1362,10 @@ Frist zu verlangen.
 
 III. Rechtspflege
 Art. 38134
-1 Das Bundesamt und die beteiligten kantonalen Durchführungsstellen sind berech-
-
-tigt, gegen Entscheide der kantonalen Versicherungsgerichte beim Bundesgericht
+1 Das Bundesamt und die beteiligten kantonalen Durchführungsstellen sind berechtigt, gegen Entscheide der kantonalen Versicherungsgerichte beim Bundesgericht
 Beschwerde zu erheben. Das Bundesamt ist auch zur Beschwerde gegen Entscheide
 des Bundesverwaltungsgerichts berechtigt.
 2 Die Entscheide sind den beschwerdeberechtigten Behörden mit eingeschriebenem
-
 Brief zuzustellen.
 
 C. Die Beiträge des Bundes
@@ -1467,11 +1458,9 @@ Buchstaben c oder d ELG Anspruch haben (EL zur IV).142
 Bundesamt bestimmt im Rahmen seiner Weisungsbefugnis die Einzelheiten und
 kann verbindliche Formulare vorschreiben.143
 3 Kantone, welche die Festsetzung und Auszahlung von Ergänzungsleistungen den
-
 Gemeinden überlassen, haben die Abrechnungen der Gemeinden zu überprüfen und
 zuhanden des Bundesamtes nach dessen Richtlinien zusammenzufassen.
 4 Die Abrechnung erstreckt sich jeweils auf ein Kalenderjahr und ist dem Bundesamt
-
 bis 31. Dezember des betreffenden Jahres einzureichen.144
 
 139
@@ -1612,7 +1601,6 @@ ELG154 fest und zahlt sie der Stiftung Pro Senectute, der Vereinigung Pro Infirm
 und der Stiftung Pro Juventute je zur Hälfte anfangs Januar und spätestens im Monat
 Juli aus.
 2 Die gemeinnützigen Institutionen haben die Beiträge gesondert zu verwalten. Sie
-
 erstellen über die Verwendung der Bundesbeiträge jährlich einen Voranschlag. Über
 die Beiträge und die daraus gewährten Leistungen ist gesondert Buch zu führen.
 Allfällige Zinsen sind zu den gleichen Zwecken zu verwenden wie die Beiträge.155
@@ -1657,10 +1645,8 @@ Verteilung
 den fünf Sechstel den kantonalen Organen zugewiesen. Den Rest verwendet das
 Direktionskomitee im Einvernehmen mit dem Bundesamt.158
 2 Vom Beitrag an die Vereinigung Pro Infirmis gehen drei Viertel an die von dieser
-
 Institution bezeichneten Organe in den Kantonen, während ein Viertel dem Zentralsekretariat zur Verfügung steht.
 3 Vom Beitrag an die Stiftung Pro Juventute ist ein Viertel für die Verteilung in den
-
 Kantonen bestimmt, während drei Viertel dem Zentralsekretariat zur Verfügung stehen.159
 4 Die den Zentralorganen der gemeinnützigen Institutionen zur Verfügung stehenden
 
@@ -1728,8 +1714,8 @@ Organ der gemeinnützigen Institution die für die Prüfung der Verhältnisse n�
 Auskünfte zu erteilen. Die gemeinnützigen Institutionen prüfen die Richtigkeit der
 Angaben und teilen dem Gesuchsteller den Entscheid schriftlich mit.163
 2 Die Geldleistungen sind durch die Post, eine Bank oder persönlich gegen Quittung
-
 auszurichten.164
+
 Art. 48
 
 Grundsätze165
@@ -1806,12 +1792,11 @@ Kontrollen durch Revisions- und Kontrollstellen
 prüfen, haben die Bundesbeiträge in die Prüfung einzubeziehen. Über diese Prüfung
 ist gesondert Bericht zu erstatten.
 2 Die gemeinnützigen Institutionen haben dafür zu sorgen, dass bei ihren Organen in
-
 den Kantonen die Verwendung der Mittel periodisch geprüft wird. Die Kontrollberichte gehen an die zentralen Organe der gemeinnützigen Institutionen und an das
 Bundesamt.169
 3 Das Bundesamt kann den Revisionsstellen bestimmte Revisionsaufträge erteilen
-oder von ihnen ergänzende Angaben einholen.
 
+oder von ihnen ergänzende Angaben einholen.
 Art. 50
 
 Kontrolle durch das Bundesamt
@@ -1820,13 +1805,11 @@ Kontrolle durch das Bundesamt
 
 Institutionen die gesetzmässige Verwendung der Bundesbeiträge; es kann bei den
 kantonalen Organen ergänzende Kontrollen durchführen.
-2 Das Ergebnis der Kontrolle wird in einem Bericht festgehalten, der den gemeinnüt-
-
-zigen Institutionen zur Stellungnahme unterbreitet wird.
+2 Das Ergebnis der Kontrolle wird in einem Bericht festgehalten, der den gemeinnützigen Institutionen zur Stellungnahme unterbreitet wird.
 3 Zeigt es sich, dass die massgebenden Vorschriften nicht oder unrichtig angewendet
-
 worden sind, so hat das Bundesamt die Behebung der Mängel innert angemessener
 Frist zu verlangen.
+
 Art. 51
 
 Jahresbericht und Jahresrechnung
@@ -1909,17 +1892,16 @@ Art. 54a175
 Koordination mit der Prämienverbilligung
 in der Krankenversicherung
 
-1 Die Kantone dürfen in der Abrechnung über die Ergänzungsleistungen die jähr-
-
-lichen Pauschalbeträge für die obligatorische Krankenpflegeversicherung nach
+1 Die Kantone dürfen in der Abrechnung über die Ergänzungsleistungen die jährlichen Pauschalbeträge für die obligatorische Krankenpflegeversicherung nach
 Artikel 10 Absatz 3 Buchstabe d ELG nicht einsetzen.176
 2 …177
 3 Das Eidgenössische Departement des Innern legt die jährlichen Pauschalbeträge
 
 für die obligatorische Krankenpflegeversicherung nach Artikel 10 Absatz 3 Buchstabe d ELG spätestens Ende Oktober für das nächste Jahr fest.178
-4 Bei Wohnsitzwechsel der EL-beziehenden Person ist die Ergänzungsleistung einschliesslich des Pauschalbetrages für die obligatorische Krankenpflegeversicherung
-durch folgende Kantone auszurichten:
+4 Bei Wohnsitzwechsel der EL-beziehenden Person ist die Ergänzungsleistung ein-
 
+schliesslich des Pauschalbetrages für die obligatorische Krankenpflegeversicherung
+durch folgende Kantone auszurichten:
 a.
 
 durch den früheren Wohnsitzkanton bis zum Erlöschen des Anspruchs auf
@@ -1935,7 +1917,10 @@ der Verordnung vom 27. Juni 1995179 über die Krankenversicherung (KVV) die
 Daten, die diese für das Meldeverfahren mit den Versicherern benötigt. Daten, die
 für das Meldeverfahren nicht benötigt werden, wie Einzelheiten der Berechnung der
 jährlichen Ergänzungsleistung, dürfen nicht gemeldet werden.180
-6 Die Artikel 106b–106e KVV sind sinngemäss anwendbar.181
+5bis Die Versicherer melden der Stelle nach Artikel 106b Absatz 1 KVV auf Anfrage
+innert 7 Kalendertagen die tatsächlichen Prämien für die obligatorische Krankenpflegeversicherung des laufenden oder des folgenden Jahres für die Personen, deren
+Prämien verbilligt werden.181
+6 Die Artikel 106b–106e KVV sind sinngemäss anwendbar.182
 
 175
 176
@@ -1947,6 +1932,7 @@ jährlichen Ergänzungsleistung, dürfen nicht gemeldet werden.180
 179
 180
 181
+182
 
 Eingefügt durch Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998
 (AS 1997 2961).
@@ -1959,6 +1945,8 @@ Fassung gemäss Ziff. I 18 der V vom 7. Nov. 2007 über die Neugestaltung des Fi
 SR 832.102
 Eingefügt durch Ziff. II 1 der V vom 22. Juni 2011 (AS 2011 3527). Fassung gemäss
 Ziff. I der V vom 21. Sept. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6341).
+Eingefügt durch Ziff. I der V vom 29. Jan. 2020, in Kraft seit 1. Juli 2020
+(AS 2020 599). Siehe auch die SchlB am Schluss dieses Textes.
 Eingefügt durch Ziff. I der V vom 21. Sept. 2012, in Kraft seit 1. Jan. 2013
 (AS 2012 6341).
 
@@ -1973,28 +1961,25 @@ Art. 55
 
 Bundesamt für Sozialversicherungen
 
-Die Aufsicht gemäss Artikel 28 ELG wird durch das Bundesamt ausgeübt.182 Es
+Die Aufsicht gemäss Artikel 28 ELG wird durch das Bundesamt ausgeübt.183 Es
 sorgt für eine einheitliche Anwendung der gesetzlichen Vorschriften und kann zu
 diesem Zwecke den Durchführungsstellen vorbehältlich der Rechtsprechung Weisungen über den Vollzug der Bestimmungen im Allgemeinen und im Einzelfalle
 erteilen.
-Art. 56183
+Art. 56184
 Art. 57
 
 Genehmigung von Vorschriften
 
 1 Die kantonalen Vollzugsbestimmungen nach Artikel 29 Absatz 1 ELG sind der
 
-Bundeskanzlei zur Genehmigung einzureichen.184
+Bundeskanzlei zur Genehmigung einzureichen.185
 2 Die gemeinnützigen Institutionen reichen ihre Grundsätze dem Bundesamt zur
-
-Genehmigung ein.185
-3 Weitere
-
-Vorschriften über Ergänzungsleistungen, namentlich Weisungen und
+Genehmigung ein.186
+3 Weitere Vorschriften über Ergänzungsleistungen, namentlich Weisungen und
 Richtlinien sowie Vereinbarungen im Sinne von Artikel 53 Absatz 3 sind dem Bundesamt zur Kenntnis zu bringen.
 
 Vierter Abschnitt: Übergangs- und Schlussbestimmungen
-Art. 58186
+Art. 58187
 
 Übergangsbestimmungen
 
@@ -2006,14 +1991,14 @@ auszahlung für den Monat Dezember 2008 festgelegt.
 2008 sind die laufenden Fälle der Hauptauszahlung für den Monat Dezember 2008
 massgebend.
 
-182
-
 183
-184
 
+184
 185
 
 186
+
+187
 
 30
 
@@ -2038,26 +2023,26 @@ Inkrafttreten und Vollzug
 
 1 Diese Verordnung tritt rückwirkend auf den 1. Januar 1971 in Kraft. Auf den glei-
 
-chen Zeitpunkt wird die Verordnung vom 6. Dezember 1965187 zum Bundesgesetz
+chen Zeitpunkt wird die Verordnung vom 6. Dezember 1965188 zum Bundesgesetz
 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung
 aufgehoben.
 2 Das Departement ist mit dem Vollzug beauftragt.
 
-Schlussbestimmungen der Änderung vom 12. Juni 1989188
+Schlussbestimmungen der Änderung vom 12. Juni 1989189
 a. Anwendung des neuen Artikels 17a (Vermögensverzicht)
 1 Vermögenswerte, auf die vor Inkrafttreten von Artikel 17a verzichtet worden ist,
 
 unterliegen erst ab 1. Januar 1990 der jährlichen Verminderung.
-2 …189
+2 …190
 
-b. …190
+b. …191
 
-Schlussbestimmung der Änderung vom 29. November 1995191
+Schlussbestimmung der Änderung vom 29. November 1995192
 Bei laufenden Ehepaar-Altersrenten gemäss Übergangsbestimmungen der zehnten
-AHV-Revision192 hat bei Trennung der Ehe jeder Ehegatte einen eigenen Anspruch
+AHV-Revision193 hat bei Trennung der Ehe jeder Ehegatte einen eigenen Anspruch
 auf Ergänzungsleistungen.
 
-Schlussbestimmungen der Änderung vom 26. November 1997193
+Schlussbestimmungen der Änderung vom 26. November 1997194
 a. Änderung von Artikel 1a ELV
 1 Bei Ehepaaren, die im Monat vor dem Inkrafttreten der 3. EL-Revision Anspruch
 
@@ -2065,20 +2050,20 @@ auf eine monatlich wiederkehrende Ergänzungsleistung haben, welche nach der bis
 2 Bei Ehepaaren nach Absatz 1 findet für den Ehegatten, der im Heim oder Spital
 
 lebt, die Begrenzung nach Artikel 3a Absatz 3 ELG keine Anwendung. Stattdessen
-187
 188
 189
 190
 191
 192
 193
+194
 
 [AS 1965 1045, 1969 77 Ziff. II Bst. B Ziff. 6 125 Ziff. V Bst. a]
 AS 1989 1238
-Aufgehoben durch Ziff. IV 46 der V vom 22. Aug. 2007 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-Aufgehoben durch Ziff. IV 46 der V vom 22. Aug. 2007 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+Aufgehoben durch Ziff. IV 46 der V vom 22. Aug. 2007 zur formellen Bereinigung
+des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+Aufgehoben durch Ziff. IV 46 der V vom 22. Aug. 2007 zur formellen Bereinigung
+des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 AS 1996 695
 AS 1996 2466
 AS 1997 2961
@@ -2091,9 +2076,9 @@ Alters-, Hinterlassenen- und Invalidenversicherung
 
 wird die jährliche Ergänzungsleistung dieses Ehegatten nach Artikel 3a Absatz 2
 ELG begrenzt.
-b. …194
+b. …195
 
-Schlussbestimmung der Änderung vom 28. September 2007195
+Schlussbestimmung der Änderung vom 28. September 2007196
 1 Die jährliche Ergänzungsleistung eines Kindes, das einen Anspruch auf eine Kin-
 
 derrente der IV begründet und am 31. Dezember 2007 mit einem Elternteil zusammenlebt, der getrennt oder geschieden ist und der seinen Anspruch auf Ergänzungsleistung (Art. 4 Abs. 2 ELG) am 1. Januar 2008 wegen der Aufhebung der laufenden
@@ -2116,10 +2101,14 @@ ständig, der bis am 31. Dezember 2007 die Ergänzungsleistung an den Elternteil
 ausrichtete, der aufgrund der 5. IV-Revision seinen Leistungsanspruch verloren hat.
 Bei einem Wechsel des Wohnkantons gelten die allgemeinen Zuständigkeitsregeln.
 
-194
+Schlussbestimmung der Änderung vom 29. Januar 2020197
+Die Versicherer sind erst ab dem 1. November 2020 zur Datenmeldung nach Artikel 54a Absatz 5bis verpflichtet.
+
+195
 
 Aufgehoben durch Ziff. IV 46 der V vom 22. Aug. 2007 zur formellen Bereinigung des
 Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-195 AS 2007 6037
+196 AS 2007 6037
+197 AS 2020 599
 
 32
