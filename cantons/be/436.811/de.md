@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.811"
 title: "Verordnung über die Berner Fachhochschule"
 lang: "de"
-version: "2018-02-01"
-source: "https://www.lexfind.ch/tolv/113817/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/202055/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20975"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Berner Fachhochschule (Fachhochschulverordnung, FaV)
-vom 05.05.2004 (Stand 01.02.2018)
+vom 05.05.2004 (Stand 01.07.2020)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 57 Absatz 2 und 3 des Gesetzes vom 19. Juni 2003 über
@@ -258,7 +258,7 @@ vom 16. September 2004 (PG)1) nicht. *
 2
 
 Befristet angestellte wissenschaftliche Mitarbeiterinnen und Mitarbeiter, die
-länger als fünf Jahre ohne Unterbruch an der Berner Fachhochschule ange stellt sind, haben bei einer unverschuldeten Auflösung des Arbeitsverhältnisses
+länger als fünf Jahre ohne Unterbruch an der Berner Fachhochschule angestellt sind, haben bei einer unverschuldeten Auflösung des Arbeitsverhältnisses
 Anspruch auf besondere Renten gemäss Artikel 33 PG. Die Artikel 33 bis 35
 PG sind sinngemäss anwendbar. *
 3
@@ -462,8 +462,7 @@ Funktionszulage zwischen 2000 und 20'000 Franken. *
 3
 
 Umfang der Entlastung und Höhe der Funktionszulage regelt der Schulrat in
-einem Reglement, welches der Erziehungsdirektion und der Finanzdirektion
-zur Kenntnis zu bringen ist.
+einem Reglement, welches der Bildungs- und Kulturdirektion und der Finanzdirektion zur Kenntnis zu bringen ist. *
 Art. 25
 
 Forschungs- und Bildungsurlaube
@@ -812,11 +811,7 @@ Pensionskasse befreien.
 In diesen Fällen richtet sich die berufliche Vorsorge nach dem durch das Bundesgesetz vom 25. Juni 1982 über die berufliche Alters-, Hinterlassenen- und
 Invalidenvorsorge (BVG1)) geforderten Minimum. Sie erfolgt in einer durch das
 BVG anerkannten Vorsorgeeinrichtung.
-Art. 45a *
-
-…
-
-Art. 46 *
+Art. 45a–46 *
 
 …
 
@@ -827,18 +822,17 @@ Art. 47
 Wer an der Berner Fachhochschule studieren und Prüfungen ablegen will,
 muss die Zulassungsvoraussetzungen erfüllen und immatrikuliert sein.
 
+3.3.2 Zulassung zum Bachelor- und Masterstudium *
+Art. 48 *
 1)
 
 SR 831.40
 
+…
+
 436.811
 
 16
-
-3.3.2 Zulassung zum Bachelor- und Masterstudium *
-Art. 48 *
-
-…
 
 Art. 49 *
 Zulassung zur Bachelorstufe *
@@ -848,27 +842,14 @@ Die Zulassung zum Studium auf der Bachelorstufe richtet sich nach Bundesrecht. A
 
 Der Schulrat erlässt für die Zulassung zum Studium auf der Bachelorstufe ein
 Reglement, das für jede Studienrichtung die verwandten Berufe und die Ausbildungsgänge festlegt, die gleichwertig sind mit den im Bundesrecht bezeichneten Vorbildungsausweisen.
-Art. 50
-
-…
-
-Art. 51 *
-
-…
-
-Art. 52 *
-
+Art. 50–52 *
+Art. 53
+1–2
 …*
 
-Art. 53
-1
 …*
 
 Aufnahmeprüfung *
-
-2
-
-…*
 
 3
 
@@ -877,7 +858,7 @@ oder französischer Sprache durchgeführt. *
 4
 
 Der Schulrat regelt das Verfahren der Aufnahmeprüfung in einem Reglement,
-das von der Erziehungsdirektion zu genehmigen ist.
+das von der Bildungs- und Kulturdirektion zu genehmigen ist. *
 Art. 54 *
 
 …
@@ -885,23 +866,23 @@ Art. 54 *
 Art. 55 *
 Eignungsabklärung *
 1
-Der Schulrat regelt Inhalt und Verfahren der gemäss Bundesrecht für die Zulassung zum Studium auf der Bachelorstufe notwendigen Eignungsabklärungen in einem Reglement, das von der Erziehungsdirektion zu genehmigen ist.
+Der Schulrat regelt Inhalt und Verfahren der gemäss Bundesrecht für die Zulassung zum Studium auf der Bachelorstufe notwendigen Eignungsabklärungen in einem Reglement, das von der Bildungs- und Kulturdirektion zu genehmigen ist. *
 Art. 56 *
 Anerkennung von Studienleistungen *
 1
 Die Anerkennung von Studienleistungen, die an anderen Bildungsinstitutionen
 erbracht worden sind, wird in den Studien- und Prüfungsreglementen geregelt.
-
-17
-
-436.811
-
 Art. 56a * Zulassung zur Masterstufe *
 1
 Die Zulassung zum Studium auf der Masterstufe richtet sich nach Bundesrecht.
 2
 
-Der Schulrat kann weitere zusätzliche Zulassungsvoraussetzungen in Reglementen regeln, die von der Erziehungsdirektion zu genehmigen sind. *
+Der Schulrat kann weitere zusätzliche Zulassungsvoraussetzungen in Reglementen regeln, die von der Bildungs- und Kulturdirektion zu genehmigen sind. *
+
+17
+
+436.811
+
 Art. 57
 Immatrikulation
 1
@@ -924,11 +905,11 @@ b * die Ressourcen des Kantons und der Berner Fachhochschule eine Verbesserung d
 c
 ein ordnungsgemässes Studium nicht mehr sichergestellt werden kann.
 3
-Der Regierungsrat legt auf Antrag der Erziehungsdirektion die Anzahl Studienplätze für das betreffende Departement, den betreffenden Fachbereich oder
-den betreffenden Studiengang für das erste Studienjahr fest. *
+Der Regierungsrat legt auf Antrag der Bildungs- und Kulturdirektion die Anzahl Studienplätze für das betreffende Departement, den betreffenden Fachbereich oder den betreffenden Studiengang für das erste Studienjahr fest. *
 4
 
-Die Erziehungsdirektion hört die Rektorin oder den Rektor und das Departement vorgängig an.
+Die Bildungs- und Kulturdirektion hört die Rektorin oder den Rektor und das
+Departement vorgängig an. *
 5
 
 Die Zulassungsbeschränkung ist für jedes Studienjahr neu anzuordnen.
@@ -938,11 +919,6 @@ Art. 59
 1
 In Departementen, Fachbereichen und Studiengängen, die von Zulassungsbeschränkungen bedroht sind, sind alle Möglichkeiten auszuschöpfen, die finanziell tragbar und für die Gewährleistung der Ausbildungsqualität verantwortbar sind, um den Bewerberinnen und Bewerbern den Zugang zum Studium zu
 ermöglichen. *
-
-436.811
-
-18
-
 Art. 60
 3. Immatrikulation bei Zulassungsbeschränkungen
 1
@@ -952,9 +928,15 @@ Studienanwärterinnen und Studienanwärter über die Vergebung der Studienplätz
 
 Die Eignungsabklärung erfolgt durch fachbezogene Eignungsprüfungen vor
 dem oder während des Studiums.
+
+436.811
+
+18
+
 3
 
-Die Eignungsabklärung und das Verfahren werden fachlich durch die Departemente vorgegeben und durch die Fachhochschulleitung koordiniert. Auf deren Antrag erlässt der Schulrat ein Reglement, welches von der Erziehungsdirektion genehmigt wird.
+Die Eignungsabklärung und das Verfahren werden fachlich durch die Departemente vorgegeben und durch die Fachhochschulleitung koordiniert. Auf deren Antrag erlässt der Schulrat ein Reglement, welches von der Bildungs- und
+Kulturdirektion genehmigt wird. *
 
 3.3.3 … *
 Art. 61
@@ -966,17 +948,14 @@ Nach dem endgültigen Ausschluss gemäss Artikel 25 FaG von einer Fachhochschule
 Art. 62
 1
 Der Schulrat erlässt ein Rahmenreglement für Kompetenznachweise sowie
-die Studienreglemente der Berner Fachhochschule, die von der Erziehungsdirektion zu genehmigen sind. *
+die Studienreglemente der Berner Fachhochschule, die von der Bildungs- und
+Kulturdirektion zu genehmigen sind. *
 
 4 Organisation
 4.1 Allgemeine Bestimmungen
 Art. 63
 1
 Sitz der Berner Fachhochschule ist Bern.
-
-19
-
-436.811
 
 4.2 Die Berner Fachhochschule als Gesamtheit
 4.2.1 Schulrat
@@ -993,17 +972,24 @@ Entschädigung
 1
 Folgende Entschädigungen werden jährlich ausgerichtet:
 a
-b
-c
-d
 
 25'000 Franken für die Präsidentin oder den Präsidenten,
+
+19
+
+436.811
+
+b
+c
+
 20'000 Franken für die Vizepräsidentin oder den Vizepräsidenten,
 15'000 Franken für die übrigen stimmberechtigten Mitglieder des Schulrats mit einer erhöhten zeitlichen Belastung, die nicht Mitarbeiterinnen und
 Mitarbeiter der Berner Fachhochschule sind,
 5000 Franken für die übrigen stimmberechtigten Mitglieder des Schulrats,
 die nicht Mitarbeiterinnen und Mitarbeiter der Berner Fachhochschule
 sind.
+
+d
 
 4.3 Studienjahr
 Art. 66
@@ -1020,10 +1006,6 @@ Die weitere Gliederung des Studienjahrs ist innerhalb der Berner Fachhochschule 
 grundsätzlich einheitlich. Den speziellen Bedürfnissen der einzelnen Departemente kann Rechnung getragen werden. Die Rektorin oder der Rektor legt die
 weitere Gliederung des Studienjahrs fest. *
 
-436.811
-
-20
-
 5 Planung, Steuerung und Finanzierung *
 5.1 Hochschulplanung *
 Art. 67 *
@@ -1037,8 +1019,11 @@ die Grundlage für die Mitwirkung des Kantons bei der Hochschulplanung des
 Bundes.
 3
 
-Die Erziehungsdirektion stellt die Mitwirkung der betroffenen Direktionen, die
-Berner Fachhochschule diejenige der betroffenen Organisationseinheiten sicher.
+Die Bildungs- und Kulturdirektion stellt die Mitwirkung der betroffenen Direktionen, die Berner Fachhochschule diejenige der betroffenen Organisationseinheiten sicher. *
+
+436.811
+
+20
 
 5.1a Leistungsauftrag *
 Art. 68 *
@@ -1046,8 +1031,7 @@ Art. 68 *
 Der Leistungsauftrag des Regierungsrates wird in der Regel für einen Zeitraum von vier Jahren beschlossen.
 2
 
-Die Erziehungsdirektion erarbeitet den Leistungsauftrag in Zusammenarbeit
-mit der Berner Fachhochschule.
+Die Bildungs- und Kulturdirektion erarbeitet den Leistungsauftrag in Zusammenarbeit mit der Berner Fachhochschule. *
 3
 
 Die finanziellen Eckwerte der Leistungserbringung werden gemäss Artikel 69e
@@ -1067,14 +1051,10 @@ Art. 69 *
 Abgabe *
 1
 Die Berner Fachhochschule legt dem Amt für Hochschulen jährlich ihren Geschäftsbericht mit den Tätigkeitsschwerpunkten und der Jahresrechnung vor.
-
-21
-
-436.811
-
 2
 
-Die Erziehungsdirektion bestimmt den Zeitpunkt der Abgabe unter Berücksichtigung der gesamtstaatlichen Prozesse.
+Die Bildungs- und Kulturdirektion bestimmt den Zeitpunkt der Abgabe unter
+Berücksichtigung der gesamtstaatlichen Prozesse. *
 3
 
 Der Geschäftsbericht wird dem Grossen Rat zur Kenntnis gebracht, zusammen mit dem Bericht der Finanzkontrolle zur Jahresrechnung und dem Genehmigungsbeschluss des Regierungsrates.
@@ -1086,6 +1066,11 @@ Ereignisse im Berichtsjahr.
 Art. 69b * Jahresrechnung
 1
 Die Jahresrechnung der Berner Fachhochschule besteht aus Bilanz, Erfolgsrechnung, Geldflussrechnung und einem Anhang.
+
+21
+
+436.811
+
 2
 
 Der Anhang enthält ergänzende und erläuternde Informationen nach den Vorgaben des Rechnungslegungsstandards der Finanzbuchhaltung gemäss Artikel
@@ -1093,17 +1078,17 @@ Der Anhang enthält ergänzende und erläuternde Informationen nach den Vorgaben
 3
 
 Die Jahresrechnung ist durch die Finanzkontrolle des Kantons bis zu dem von
-der Erziehungsdirektion nach Massgabe der gesamtstaatlichen Prozesse vorgegebenen Termin zu prüfen.
+der Bildungs- und Kulturdirektion nach Massgabe der gesamtstaatlichen Prozesse vorgegebenen Termin zu prüfen. *
 4
 
-Die Erziehungsdirektion legt die Jahresrechnung dem Regierungsrat mit dem
-Bericht der Finanzkontrolle zur Genehmigung vor.
+Die Bildungs- und Kulturdirektion legt die Jahresrechnung dem Regierungsrat
+mit dem Bericht der Finanzkontrolle zur Genehmigung vor. *
 
 5.1b.2 Leistungsbericht und Zwischenberichte *
 Art. 69c *
 1
-Die Berner Fachhochschule legt der Erziehungsdirektion jährlich einen Zwischenbericht über den jeweiligen Stand der Erfüllung des Leistungsauftrags
-vor.
+Die Berner Fachhochschule legt der Bildungs- und Kulturdirektion jährlich
+einen Zwischenbericht über den jeweiligen Stand der Erfüllung des Leistungsauftrags vor. *
 2
 
 Im Jahr des Leistungsberichts ist in der Regel kein Zwischenbericht zu erstellen.
@@ -1111,12 +1096,8 @@ Im Jahr des Leistungsberichts ist in der Regel kein Zwischenbericht zu erstellen
 5.1c Controllingverfahren *
 Art. 69d *
 1
-Zwischen der Erziehungsdirektion und der Berner Fachhochschule findet jährlich mindestens ein Controlling-Gespräch statt.
-
-436.811
-
-22
-
+Zwischen der Bildungs- und Kulturdirektion und der Berner Fachhochschule
+findet jährlich mindestens ein Controlling-Gespräch statt. *
 2
 
 Das Controlling-Gespräch dient der Beurteilung des Standes der Zielerreichung des Leistungsauftrags.
@@ -1125,14 +1106,20 @@ Das Controlling-Gespräch dient der Beurteilung des Standes der Zielerreichung d
 Grundlage des Gesprächs bildet die Berichterstattung der Berner Fachhochschule.
 4
 
-Die Erziehungsdirektion erstattet dem Regierungsrat im Rahmen der Genehmigung der Jahresrechnung und Kenntnisnahme des Geschäftsberichts jährlich Bericht über ihre Beurteilung des Standes der Zielerreichung.
+Die Bildungs- und Kulturdirektion erstattet dem Regierungsrat im Rahmen der
+Genehmigung der Jahresrechnung und Kenntnisnahme des Geschäftsberichts
+jährlich Bericht über ihre Beurteilung des Standes der Zielerreichung. *
 5
 
 Der Regierungsrat führt mit der Berner Fachhochschule in der Regel jährlich
 ein Gespräch über bildungspolitische Herausforderungen und Schwerpunkte.
 6
 
-Die Erziehungsdirektion stellt die Mitwirkung der betroffenen Direktionen sicher.
+Die Bildungs- und Kulturdirektion stellt die Mitwirkung der betroffenen Direktionen sicher. *
+
+436.811
+
+22
 
 5.1d Finanzierung *
 Art. 69e * Jährlicher Kantonsbeitrag
@@ -1169,10 +1156,6 @@ Sämtliche Mittel sind Vermögen der Berner Fachhochschule.
 
 Die Berner Fachhochschule regelt die Bewirtschaftung ihrer Mittel.
 
-23
-
-436.811
-
 Art. 69g * Grundsätze der Rechnungslegung
 1
 Die Berner Fachhochschule führt eine eigene Rechnung. Diese beinhaltet
@@ -1187,12 +1170,21 @@ Die Betriebsbuchhaltung entspricht dem Kostenrechnungsmodell für Fachhochschule
 SBFI.
 4
 
+1)
+
 Stichtag des Abschlusses ist der 31. Dezember.
+
+Swiss Generally Accepted Accounting Principles Fachempfehlungen zur Rechnungslegung
+SWISS GAAP FER zu beziehen bei: http://www.verlagskv.ch (Webshop)
+
+23
+
+436.811
 
 5
 
 Die Berner Fachhochschule erarbeitet ein Handbuch zur Rechnungslegung,
-das von der Finanzkontrolle zu prüfen und von der Erziehungsdirektion zu genehmigen ist.
+das von der Finanzkontrolle zu prüfen und von der Bildungs- und Kulturdirektion zu genehmigen ist. *
 Art. 69h * Liquiditätsmanagement
 1
 Der Kanton stellt die Liquidität der Berner Fachhochschule sicher.
@@ -1221,16 +1213,6 @@ Das Personalamt des Kantons stellt die Gehaltsauszahlung und den Anschluss an di
 2
 
 Die Gehaltsadministration der Berner Fachhochschule erfolgt mittels Personal- und Informationssystem des Kantons durch die Berner Fachhochschule.
-
-1)
-
-Swiss Generally Accepted Accounting Principles Fachempfehlungen zur Rechnungslegung
-SWISS GAAP FER zu beziehen bei: http://www.verlagskv.ch (Webshop)
-
-436.811
-
-24
-
 3
 
 Der Kanton und die Berner Fachhochschule schliessen einen Vertrag über die
@@ -1240,7 +1222,7 @@ zu erbringenden Leistungen sowie über ihre Rechte und Pflichten ab.
 Art. 69l *
 1
 Die Berner Fachhochschule koordiniert ihren Raumbedarf und erstellt hierzu
-eine periodische, mit der Hochschulplanung und dem Leistungsauftrag abgestimmte Entwicklungsplanung zuhanden der Erziehungsdirektion.
+eine periodische, mit der Hochschulplanung und dem Leistungsauftrag abgestimmte Entwicklungsplanung zuhanden der Bildungs- und Kulturdirektion. *
 2
 
 Sie legt im Rahmen des Controllingverfahrens Rechenschaft über den Flächenkonsum für die vergangene Periode ab.
@@ -1248,6 +1230,11 @@ Sie legt im Rahmen des Controllingverfahrens Rechenschaft über den Flächenkons
 
 Das Amt für Hochschulen prüft die Entwicklungsplanung und beantragt dem
 Amt für Grundstücke und Gebäude die Bereitstellung der notwendigen räumlichen Infrastruktur.
+
+436.811
+
+24
+
 4
 
 Die Berner Fachhochschule teilt dem Amt für Hochschulen sowie dem Amt für
@@ -1257,7 +1244,8 @@ Schenkungen zu Eigentum übertragen worden sind.
 
 Begründet die Berner Fachhochschule für die Erfüllung von Aufträgen Dritter
 und zu Lasten der entsprechenden Mittel ein befristetes Mietverhältnis, so ist
-der entsprechende Mietvertrag der Erziehungsdirektion sowie der Bau-, Verkehrs- und Energiedirektion zur Kenntnis zu bringen.
+der entsprechende Mietvertrag der Bildungs- und Kulturdirektion sowie der
+Bau- und Verkehrsdirektion zur Kenntnis zu bringen. *
 
 5.2 Gebühren
 Art. 70
@@ -1276,17 +1264,13 @@ Aufnahmeprüfung
 1
 Die Einschreibegebühr für Aufnahmeprüfungen beträgt 50 Franken.
 2
-3
 
 Die Prüfungsgebühr beträgt 150 Franken.
 
+3
+
 Wird die Aufnahmeprüfung erfolgreich abgelegt, wird die Einschreibegebühr
 an die Prüfungsgebühr angerechnet.
-
-25
-
-436.811
-
 Art. 71a * Gebühr für Eignungsabklärung
 1
 Die Gebühr für die Eignungsabklärung vor Aufnahme des Studiums beträgt
@@ -1308,6 +1292,11 @@ Ausländische Studierende bezahlen neben der Studiengebühr gemäss Absatz 1 ein
 sie zum Zeitpunkt des Erlangens des Zulassungsausweises zum Studium auf
 der Bachelorstufe ihren zivilrechtlichen Wohnsitz weder in der Schweiz noch im
 Fürstentum Liechtenstein hatten. *
+
+25
+
+436.811
+
 2
 
 Für Studierende aus Kantonen, mit denen keine interkantonale Vereinbarung
@@ -1331,18 +1320,6 @@ Die Beurlaubungsgebühr beträgt 100 Franken pro Semester.
 Beurlaubte Studierende, die der Vereinigung der Studierenden der Berner
 Fachhochschule angehören, bezahlen zudem die Gebühr gemäss Artikel 28
 Absatz 3 FaG.
-
-1)
-
-2)
-
-GRB vom 23.11.2004 über den Beitritt des Kt. Bern zur interkantonalen Fachhochschulvereinbarung vom 12. 6. 2003, BSG 439.21
-bisheriger Artikel 72a, geändert am 6.05.2015
-
-436.811
-
-26
-
 Art. 73 *
 Gebührenbefreiung
 1
@@ -1361,6 +1338,17 @@ Die Prüfungsgebühren für einen Studiengang, der ohne Prüfungswiederholungen 
 Bei Nichtablegen der Prüfungen werden die Prüfungsgebühren in der Regel
 nicht zurückerstattet. Über Ausnahmen aus wichtigen Gründen entscheidet die
 Departementsleiterin oder der Departementsleiter. *
+1)
+
+2)
+
+GRB vom 23.11.2004 über den Beitritt des Kt. Bern zur interkantonalen Fachhochschulvereinbarung vom 12. 6. 2003, BSG 439.21
+bisheriger Artikel 72a, geändert am 6.05.2015
+
+436.811
+
+26
+
 Art. 75 *
 Verwaltungsgebühr
 1
@@ -1385,11 +1373,6 @@ Art. 77
 Fachhörerinnen und Fachhörer
 1
 Fachhörerinnen und Fachhörer sind interessierte Personen, die einzelne Veranstaltungen besuchen. Sie entrichten 150 Franken pro Semesterwochenstunde, jedoch höchstens 1200 Franken pro Semester. *
-
-27
-
-436.811
-
 Art. 78
 Gebühren für öffentlich-rechtliche Dienstleistungen *
 1
@@ -1408,11 +1391,14 @@ der im Statut bezeichneten sozialen und kulturellen sowie Sporteinrichtungen. *
 Die Studentinnen und Studenten entrichten pro Semester eine Abgabe von 24
 Franken für die im Statut bezeichneten sozialen, kulturellen sowie Sporteinrichtungen.
 
+27
+
+436.811
+
 5.3a Legate und unselbstständige Stiftungen *
 Art. 79a *
 1
-Der Schulrat erlässt für jedes Legat und jede unselbstständige Stiftung gemäss Artikel 55 FaG1) ein Reglement, welches der Erziehungsdirektion jeweils
-zur Kenntnis zu bringen ist.
+Der Schulrat erlässt für jedes Legat und jede unselbstständige Stiftung gemäss Artikel 55 FaG1) ein Reglement, welches der Bildungs- und Kulturdirektion jeweils zur Kenntnis zu bringen ist. *
 
 6 Verfahren, Rechtspflege und Disziplinarbestimmungen *
 Art. 80
@@ -1434,14 +1420,6 @@ einer Studentin oder einem Studenten.
 3
 Der Schulrat wählt die Mitglieder und die Präsidentin oder den Präsidenten
 der Rekurskommission auf drei Jahre. Wiederwahl ist möglich.
-1)
-
-BSG 435.411
-
-436.811
-
-28
-
 4
 
 Die Rekurskommission kann bei Bedarf Fachreferentinnen oder Fachreferenten ohne Stimmrecht beiziehen. Die Fachhochschulleitung schlägt eine Auswahl von Fachreferentinnen und Fachreferenten unter angemessener Berücksichtigung der verschiedenen Departemente vor.
@@ -1463,13 +1441,19 @@ Die Präsidentin oder der Präsident stimmt mit. Sie oder er hat bei Stimmenglei
 4
 
 Sie oder er bezeichnet die beizuziehenden Fachreferentinnen und Fachreferenten.
+1)
+
+BSG 435.411
+
+436.811
+
+28
+
 Art. 82
 Reglement
 1
 Der Schulrat erlässt ein Reglement über die Rekurskommission, das durch
-die Erziehungsdirektion zu genehmigen ist. Dieses regelt insbesondere die
-Arbeitsweise der Rekurskommission und die Entschädigung der Präsidentin
-oder des Präsidenten sowie der weiteren Mitglieder.
+die Bildungs- und Kulturdirektion zu genehmigen ist. Dieses regelt insbesondere die Arbeitsweise der Rekurskommission und die Entschädigung der Präsidentin oder des Präsidenten sowie der weiteren Mitglieder. *
 Art. 82a * Disziplinarrecht
 1
 Ein Verstoss gegen die Disziplinarordnung liegt vor, wenn Studierende gegen
@@ -1491,11 +1475,6 @@ in anderer Weise gegen die Regeln guter wissenschaftlicher Praxis verstossen.
 Bei einem leichten Verstoss gegen die Disziplinarordnung oder gegen den
 Grundsatz der Lauterkeit der Wissenschaft kann die Leiterin oder der Leiter
 des zuständigen Departements der fehlbaren Person einen Verweis erteilen.
-
-29
-
-436.811
-
 4
 
 Bei einem schweren oder wiederholten Verstoss gegen die Disziplinarordnung oder gegen den Grundsatz der Lauterkeit der Wissenschaft kann die
@@ -1515,6 +1494,10 @@ administrative oder organisatorische Massnahmen treffen. *
 
 Weitere rechtliche Massnahmen, namentlich die Einleitung einer Strafverfolgung oder der Entzug von Titeln, bleiben vorbehalten.
 
+29
+
+436.811
+
 7 Übergangs- und Schlussbestimmungen
 Art. 83
 1
@@ -1533,24 +1516,10 @@ Art. 84
 Folgende Erlasse werden geändert:
 1.
 2.
-
-1)
-
-2)
+3.
 
 Verordnung vom 12. Mai 1993 über das öffentliche Dienstrecht (Personalverordnung, PV)1):
 Verordnung vom 26. Juni 1996 über das Gehalt (GehV) 2):
-
-Aufgehoben durch Personalgesetz vom 16.9.2004; BSG 153.01, jetzt Personalverordnung vom
-18. 5. 2005; BSG 153.011.1
-Aufgehoben durch Personalgesetz vom 16. 9. 2004; BSG 153.01, jetzt Personalverordnung
-vom 18.5.2005; BSG 153.011.1
-
-436.811
-3.
-
-30
-
 Verordnung vom 21. Dezember 1994 über die Anstellung der Lehrkräfte
 (LAV3)):
 
@@ -1572,6 +1541,22 @@ Entschädigung des Präsidenten des Schulrates;
 2003 in Sachen Einstufung der Nebenfachdozentinnen und Nebenfachdozenten an der Hochschule für Musik und Theater.
 2
 Alle Bestimmungen in weiteren Beschlüssen, die zu dieser Verordnung in Widerspruch stehen, sind aufgehoben.
+1)
+
+2)
+
+3)
+
+Aufgehoben durch Personalgesetz vom 16.9.2004; BSG 153.01, jetzt Personalverordnung vom
+18. 5. 2005; BSG 153.011.1
+Aufgehoben durch Personalgesetz vom 16. 9. 2004; BSG 153.01, jetzt Personalverordnung
+vom 18.5.2005; BSG 153.011.1
+Aufgehoben durch V vom 28.3.2007 über die Anstellung der Lehrkräfte, BSG 430.251.0
+
+436.811
+
+30
+
 Art. 87
 Inkrafttreten
 1
@@ -1594,15 +1579,6 @@ wurden, entscheidet die Erziehungsdirektion.
 2
 
 Zeitguthaben, die vor dem 1. Juni 2008 entstanden sind, können gemäss Artikel 22b finanziell abgegolten werden.
-
-3)
-
-Aufgehoben durch V vom 28.3.2007 über die Anstellung der Lehrkräfte, BSG 430.251.0
-
-31
-
-436.811
-
 3
 
 Der Schulrat nimmt die Befugnis gemäss Artikel 49 Absatz 2 erstmals im Hinblick auf den Beginn des Studienjahres 2008/2009 wahr. Bis und mit dem Studienjahr 2007/2008 gelten die bisherigen Bestimmungen.
@@ -1619,6 +1595,10 @@ Befristete Lehraufträge, die vor dem 1. Januar 2014 erteilt worden sind, laufen
 2
 
 Die Änderung von Artikel 70 Absatz 1 und 3 FaV findet erstmals für Anmeldungen für das Herbstsemester 2014/15 Anwendung.
+
+31
+
+436.811
 
 T4 Übergangsbestimmungen der Änderung vom 6.05.2015 *
 Art. T4-1 *
@@ -1641,10 +1621,6 @@ Die zusätzliche Studiengebühr für ausländische Studierende gemäss Artikel
 72 Absatz 1a wird erstmals für das Herbstsemester des Studienjahrs
 2018/2019 erhoben.
 
-436.811
-
-32
-
 A1 … *
 A2 … *
 Bern, 5. Mai 2004
@@ -1653,9 +1629,9 @@ Im Namen des Regierungsrates
 Der Präsident: Gasche
 Der Staatsschreiber: Nuspliger
 
-33
-
 436.811
+
+32
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -1832,7 +1808,7 @@ geändert
 eingefügt
 geändert
 geändert
-Titel geändert
+geändert
 
 BAG-Fundstelle
 04-30
@@ -1878,7 +1854,7 @@ BAG-Fundstelle
 08-36
 08-36
 
-436.811
+33
 Beschluss
 12.03.2008
 12.03.2008
@@ -1926,7 +1902,7 @@ Beschluss
 25.05.2011
 25.05.2011
 
-34
+436.811
 Inkrafttreten
 01.06.2008
 01.06.2008
@@ -2022,28 +1998,28 @@ Art. 1 Abs. 2, f
 Art. 1a
 
 Änderung
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-aufgehoben
 Titel geändert
 geändert
 aufgehoben
-aufgehoben
-aufgehoben
-Titel geändert
-aufgehoben
-aufgehoben
+geändert
 geändert
 aufgehoben
 geändert
 Titel geändert
+aufgehoben
+aufgehoben
+aufgehoben
+Titel geändert
+aufgehoben
+aufgehoben
 geändert
+aufgehoben
 Titel geändert
 geändert
 Titel geändert
+geändert
+Titel geändert
+geändert
 eingefügt
 geändert
 eingefügt
@@ -2115,7 +2091,7 @@ BAG-Fundstelle
 11-49
 11-49
 
-35
+436.811
 Beschluss
 25.05.2011
 25.05.2011
@@ -2163,7 +2139,7 @@ Beschluss
 30.10.2013
 30.10.2013
 
-436.811
+34
 Inkrafttreten
 01.08.2011
 01.08.2011
@@ -2260,8 +2236,8 @@ Art. 37 Abs. 1
 
 Änderung
 eingefügt
-Titel geändert
 geändert
+Titel geändert
 eingefügt
 aufgehoben
 geändert
@@ -2352,7 +2328,7 @@ BAG-Fundstelle
 13-94
 13-94
 
-436.811
+35
 Beschluss
 30.10.2013
 30.10.2013
@@ -2400,7 +2376,7 @@ Beschluss
 30.10.2013
 30.10.2013
 
-36
+436.811
 Inkrafttreten
 01.01.2014
 01.01.2014
@@ -2500,8 +2476,8 @@ geändert
 geändert
 geändert
 eingefügt
-Titel geändert
 geändert
+Titel geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -2589,7 +2565,7 @@ BAG-Fundstelle
 13-94
 13-94
 
-37
+436.811
 Beschluss
 30.10.2013
 06.05.2015
@@ -2627,8 +2603,17 @@ Beschluss
 20.12.2017
 20.12.2017
 20.12.2017
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
 
-436.811
+36
 Inkrafttreten
 01.01.2014
 01.08.2015
@@ -2666,6 +2651,15 @@ Inkrafttreten
 01.02.2018
 01.02.2018
 01.02.2018
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
 
 Element
 Art. T3-1
@@ -2704,6 +2698,15 @@ Art. T5-1
 Art. 72 Abs. 1a
 Titel T6
 Art. T6-1
+Art. 24 Abs. 3
+Art. 53 Abs. 4
+Art. 55 Abs. 1
+Art. 56a Abs. 2
+Art. 58 Abs. 3
+Art. 58 Abs. 4
+Art. 60 Abs. 3
+Art. 62 Abs. 1
+Art. 67 Abs. 3
 
 Änderung
 eingefügt
@@ -2742,6 +2745,15 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 13-94
@@ -2780,6 +2792,92 @@ BAG-Fundstelle
 18-004
 18-004
 18-004
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+
+37
+Beschluss
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+
+436.811
+Inkrafttreten
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+
+Element
+Art. 68 Abs. 2
+Art. 69 Abs. 2
+Art. 69b Abs. 3
+Art. 69b Abs. 4
+Art. 69c Abs. 1
+Art. 69d Abs. 1
+Art. 69d Abs. 4
+Art. 69d Abs. 6
+Art. 69g Abs. 5
+Art. 69l Abs. 1
+Art. 69l Abs. 5
+Art. 79a Abs. 1
+Art. 82 Abs. 1
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
 
 436.811
 
@@ -2950,8 +3048,8 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
-Titel geändert
 geändert
+Titel geändert
 geändert
 geändert
 eingefügt
@@ -3025,6 +3123,7 @@ Art. 22b Abs. 1, c
 Art. 23
 Art. 24 Abs. 1
 Art. 24 Abs. 2
+Art. 24 Abs. 3
 Art. 29 Abs. 1
 Art. 30 Abs. 1
 Art. 30 Abs. 2, b
@@ -3052,7 +3151,6 @@ Art. 43
 Art. 43
 Art. 43
 Art. 44
-Art. 45a
 
 436.811
 Beschluss
@@ -3073,6 +3171,7 @@ Beschluss
 25.05.2011
 12.03.2008
 12.03.2008
+22.04.2020
 25.05.2011
 15.10.2008
 17.12.2008
@@ -3100,7 +3199,6 @@ Beschluss
 30.10.2013
 30.10.2013
 30.10.2013
-17.12.2008
 
 Inkrafttreten
 01.01.2014
@@ -3120,6 +3218,7 @@ Inkrafttreten
 01.08.2011
 01.06.2008
 01.06.2008
+01.07.2020
 01.08.2011
 01.01.2009
 01.01.2009
@@ -3147,7 +3246,6 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2014
-01.01.2009
 
 Änderung
 geändert
@@ -3173,6 +3271,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 eingefügt
 geändert
@@ -3194,7 +3293,6 @@ geändert
 Titel geändert
 geändert
 aufgehoben
-eingefügt
 
 BAG-Fundstelle
 13-94
@@ -3214,6 +3312,7 @@ BAG-Fundstelle
 11-49
 08-36
 08-36
+20-038
 11-49
 08-114
 09-12
@@ -3241,10 +3340,10 @@ BAG-Fundstelle
 13-94
 13-94
 13-94
-09-12
 
 436.811
 Element
+Art. 45a
 Art. 45a
 Art. 46
 Titel 3.3.2
@@ -3264,35 +3363,35 @@ Art. 53 Abs. 1
 Art. 53 Abs. 1
 Art. 53 Abs. 2
 Art. 53 Abs. 3
+Art. 53 Abs. 4
 Art. 54
 Art. 54 Abs. 1
 Art. 55
 Art. 55
 Art. 55
+Art. 55 Abs. 1
 Art. 56
 Art. 56
 Art. 56a
 Art. 56a
 Art. 56a
 Art. 56a Abs. 2
+Art. 56a Abs. 2
 Art. 58 Abs. 1
 Art. 58 Abs. 2, b
 Art. 58 Abs. 3
 Art. 58 Abs. 3
+Art. 58 Abs. 3
+Art. 58 Abs. 4
 Art. 59 Abs. 1
 Art. 60 Abs. 1
+Art. 60 Abs. 3
 Titel 3.3.3
 Art. 61
-Art. 61 Abs. 1
-Art. 61 Abs. 1
-Art. 61 Abs. 1
-Titel 3.3.4
-Art. 62 Abs. 1
-Art. 65
-Art. 65
 
 40
 Beschluss
+17.12.2008
 30.10.2013
 30.10.2013
 28.06.2006
@@ -3312,34 +3411,34 @@ Beschluss
 12.03.2008
 12.03.2008
 12.03.2008
+22.04.2020
 12.03.2008
 28.06.2006
 28.06.2006
 12.03.2008
 12.03.2008
+22.04.2020
 12.03.2008
 12.03.2008
 28.06.2006
 12.03.2008
 12.03.2008
 30.10.2013
+22.04.2020
 25.05.2011
 25.05.2011
 25.05.2011
 30.10.2013
+22.04.2020
+22.04.2020
 25.05.2011
 25.05.2011
+22.04.2020
 28.06.2006
 25.05.2011
-25.05.2011
-30.10.2013
-06.05.2015
-28.06.2006
-28.06.2006
-13.04.2005
-28.06.2006
 
 Inkrafttreten
+01.01.2009
 01.01.2014
 01.01.2014
 01.09.2006
@@ -3359,34 +3458,34 @@ Inkrafttreten
 01.06.2008
 01.06.2008
 01.06.2008
+01.07.2020
 01.06.2008
 01.09.2006
 01.09.2006
 01.06.2008
 01.06.2008
+01.07.2020
 01.06.2008
 01.06.2008
 01.09.2006
 01.06.2008
 01.06.2008
 01.01.2014
+01.07.2020
 01.08.2011
 01.08.2011
 01.08.2011
 01.01.2014
+01.07.2020
+01.07.2020
 01.08.2011
 01.08.2011
+01.07.2020
 01.09.2006
 01.08.2011
-01.08.2011
-01.01.2014
-01.08.2015
-01.09.2006
-01.09.2006
-01.09.2005
-01.09.2006
 
 Änderung
+eingefügt
 aufgehoben
 aufgehoben
 geändert
@@ -3406,6 +3505,7 @@ geändert
 aufgehoben
 aufgehoben
 geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -3413,6 +3513,7 @@ geändert
 Titel geändert
 geändert
 Titel geändert
+geändert
 eingefügt
 geändert
 Titel geändert
@@ -3423,17 +3524,15 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
 aufgehoben
 Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 
 BAG-Fundstelle
+09-12
 13-94
 13-94
 06-78
@@ -3453,35 +3552,42 @@ BAG-Fundstelle
 08-36
 08-36
 08-36
+20-038
 08-36
 06-78
 06-78
 08-36
 08-36
+20-038
 08-36
 08-36
 06-78
 08-36
 08-36
 13-94
+20-038
 11-49
 11-49
 11-49
 13-94
+20-038
+20-038
 11-49
 11-49
+20-038
 06-78
 11-49
-11-49
-13-94
-15-41
-06-78
-06-78
-05-34
-06-78
 
 41
 Element
+Art. 61 Abs. 1
+Art. 61 Abs. 1
+Art. 61 Abs. 1
+Titel 3.3.4
+Art. 62 Abs. 1
+Art. 62 Abs. 1
+Art. 65
+Art. 65
 Art. 65
 Art. 65
 Art. 66 Abs. 1
@@ -3492,29 +3598,233 @@ Art. 66 Abs. 3
 Titel 5
 Titel 5.1
 Art. 67
+Art. 67 Abs. 3
 Titel 5.1a
 Art. 68
 Art. 68
+Art. 68 Abs. 2
 Titel 5.1b
 Titel 5.1b.1
 Art. 69
 Art. 69
 Art. 69
+Art. 69 Abs. 2
 Art. 69a
 Art. 69b
+Art. 69b Abs. 3
+Art. 69b Abs. 4
 Titel 5.1b.2
 Art. 69c
+Art. 69c Abs. 1
 Titel 5.1c
 Art. 69d
+Art. 69d Abs. 1
+Art. 69d Abs. 4
+Art. 69d Abs. 6
 Titel 5.1d
 Art. 69e
 Art. 69f
 Art. 69g
+
+436.811
+Beschluss
+25.05.2011
+30.10.2013
+06.05.2015
+28.06.2006
+28.06.2006
+22.04.2020
+13.04.2005
+28.06.2006
+30.10.2013
+06.05.2015
+28.06.2006
+06.05.2015
+28.06.2006
+06.05.2015
+28.06.2006
+30.10.2013
+30.10.2013
+30.10.2013
+22.04.2020
+30.10.2013
+28.06.2006
+30.10.2013
+22.04.2020
+30.10.2013
+30.10.2013
+28.06.2006
+30.10.2013
+30.10.2013
+22.04.2020
+30.10.2013
+30.10.2013
+22.04.2020
+22.04.2020
+30.10.2013
+30.10.2013
+22.04.2020
+30.10.2013
+30.10.2013
+22.04.2020
+22.04.2020
+22.04.2020
+30.10.2013
+30.10.2013
+30.10.2013
+30.10.2013
+
+Inkrafttreten
+01.08.2011
+01.01.2014
+01.08.2015
+01.09.2006
+01.09.2006
+01.07.2020
+01.09.2005
+01.09.2006
+01.01.2014
+01.01.2016
+01.08.2007
+01.08.2015
+01.08.2007
+01.08.2015
+01.09.2006
+01.01.2014
+01.01.2014
+01.01.2014
+01.07.2020
+01.01.2014
+01.09.2006
+01.01.2014
+01.07.2020
+01.01.2014
+01.01.2014
+01.09.2006
+01.01.2014
+01.01.2014
+01.07.2020
+01.01.2014
+01.01.2014
+01.07.2020
+01.07.2020
+01.01.2014
+01.01.2014
+01.07.2020
+01.01.2014
+01.01.2014
+01.07.2020
+01.07.2020
+01.07.2020
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+BAG-Fundstelle
+11-49
+13-94
+15-41
+06-78
+06-78
+20-038
+05-34
+06-78
+13-94
+15-41
+06-78
+15-41
+06-78
+15-41
+06-78
+13-94
+13-94
+13-94
+20-038
+13-94
+06-78
+13-94
+20-038
+13-94
+13-94
+06-78
+13-94
+13-94
+20-038
+13-94
+13-94
+20-038
+20-038
+13-94
+13-94
+20-038
+13-94
+13-94
+20-038
+20-038
+20-038
+13-94
+13-94
+13-94
+13-94
+
+436.811
+Element
+Art. 69g Abs. 5
 Art. 69h
 Art. 69i
 Art. 69k
 Titel 5.1e
 Art. 69l
+Art. 69l Abs. 1
+Art. 69l Abs. 5
 Art. 70 Abs. 1
 Art. 70 Abs. 3
 Art. 71a
@@ -3527,198 +3837,6 @@ Art. 72 Abs. 3
 Art. 72a
 Art. 72a
 Art. 72b
-
-436.811
-Beschluss
-30.10.2013
-06.05.2015
-28.06.2006
-06.05.2015
-28.06.2006
-06.05.2015
-28.06.2006
-30.10.2013
-30.10.2013
-30.10.2013
-30.10.2013
-28.06.2006
-30.10.2013
-30.10.2013
-30.10.2013
-28.06.2006
-30.10.2013
-30.10.2013
-30.10.2013
-30.10.2013
-30.10.2013
-30.10.2013
-30.10.2013
-30.10.2013
-30.10.2013
-30.10.2013
-30.10.2013
-30.10.2013
-30.10.2013
-30.10.2013
-30.10.2013
-30.10.2013
-30.10.2013
-30.10.2013
-30.10.2013
-28.06.2006
-30.10.2013
-28.06.2006
-28.06.2006
-09.11.2011
-20.12.2017
-28.06.2006
-06.05.2015
-06.05.2015
-12.03.2008
-
-Inkrafttreten
-01.01.2014
-01.01.2016
-01.08.2007
-01.08.2015
-01.08.2007
-01.08.2015
-01.09.2006
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.09.2006
-01.01.2014
-01.01.2014
-01.01.2014
-01.09.2006
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.09.2006
-01.01.2014
-01.09.2006
-01.09.2006
-01.01.2012
-01.02.2018
-01.09.2006
-01.08.2015
-01.08.2015
-01.06.2008
-
-Änderung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-Titel geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-Titel geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-Titel geändert
-eingefügt
-
-BAG-Fundstelle
-13-94
-15-41
-06-78
-15-41
-06-78
-15-41
-06-78
-13-94
-13-94
-13-94
-13-94
-06-78
-13-94
-13-94
-13-94
-06-78
-13-94
-13-94
-13-94
-13-94
-13-94
-13-94
-13-94
-13-94
-13-94
-13-94
-13-94
-13-94
-13-94
-13-94
-13-94
-13-94
-13-94
-13-94
-13-94
-06-78
-13-94
-06-78
-06-78
-11-134
-18-004
-06-78
-15-41
-15-41
-08-36
-
-436.811
-Element
 Art. 72b
 Art. 73
 Art. 74
@@ -3734,14 +3852,208 @@ Art. 79
 Art. 79 Abs. 1
 Titel 5.3a
 Art. 79a
+Art. 79a Abs. 1
 Titel 6
 Art. 80 Abs. 2, a
 Art. 80 Abs. 2, b
+Art. 82 Abs. 1
 Art. 82a
 Art. 82a Abs. 2
 Art. 82a Abs. 5
 Titel T1
 Art. T1-1
+
+42
+Beschluss
+22.04.2020
+30.10.2013
+30.10.2013
+30.10.2013
+30.10.2013
+30.10.2013
+22.04.2020
+22.04.2020
+30.10.2013
+30.10.2013
+28.06.2006
+30.10.2013
+28.06.2006
+28.06.2006
+09.11.2011
+20.12.2017
+28.06.2006
+06.05.2015
+06.05.2015
+12.03.2008
+06.05.2015
+28.06.2006
+30.10.2013
+28.06.2006
+13.04.2005
+12.03.2008
+30.10.2013
+06.05.2015
+25.05.2011
+25.05.2011
+25.05.2011
+13.04.2005
+25.05.2011
+12.03.2008
+12.03.2008
+22.04.2020
+25.05.2011
+25.05.2011
+25.05.2011
+22.04.2020
+25.05.2011
+30.10.2013
+30.10.2013
+12.03.2008
+12.03.2008
+
+Inkrafttreten
+01.07.2020
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.07.2020
+01.07.2020
+01.01.2014
+01.01.2014
+01.09.2006
+01.01.2014
+01.09.2006
+01.09.2006
+01.01.2012
+01.02.2018
+01.09.2006
+01.08.2015
+01.08.2015
+01.06.2008
+01.08.2015
+01.09.2006
+01.01.2014
+01.09.2006
+01.09.2005
+01.06.2008
+01.01.2014
+01.08.2015
+01.08.2011
+01.08.2011
+01.08.2011
+01.09.2005
+01.08.2011
+01.06.2008
+01.06.2008
+01.07.2020
+01.08.2011
+01.08.2011
+01.08.2011
+01.07.2020
+01.08.2011
+01.01.2014
+01.01.2014
+01.06.2008
+01.06.2008
+
+Änderung
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+eingefügt
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+BAG-Fundstelle
+20-038
+13-94
+13-94
+13-94
+13-94
+13-94
+20-038
+20-038
+13-94
+13-94
+06-78
+13-94
+06-78
+06-78
+11-134
+18-004
+06-78
+15-41
+15-41
+08-36
+15-41
+06-78
+13-94
+06-78
+05-34
+08-36
+13-94
+15-41
+11-49
+11-49
+11-49
+05-34
+11-49
+08-36
+08-36
+20-038
+11-49
+11-49
+11-49
+20-038
+11-49
+13-94
+13-94
+08-36
+08-36
+
+43
+Element
 Titel T2
 Art. T2-1
 Titel T3
@@ -3756,31 +4068,8 @@ Titel A1
 Titel A1
 Titel A2
 
-42
+436.811
 Beschluss
-06.05.2015
-28.06.2006
-30.10.2013
-28.06.2006
-13.04.2005
-12.03.2008
-30.10.2013
-06.05.2015
-25.05.2011
-25.05.2011
-25.05.2011
-13.04.2005
-25.05.2011
-12.03.2008
-12.03.2008
-25.05.2011
-25.05.2011
-25.05.2011
-25.05.2011
-30.10.2013
-30.10.2013
-12.03.2008
-12.03.2008
 09.11.2011
 09.11.2011
 30.10.2013
@@ -3796,29 +4085,6 @@ Beschluss
 12.03.2008
 
 Inkrafttreten
-01.08.2015
-01.09.2006
-01.01.2014
-01.09.2006
-01.09.2005
-01.06.2008
-01.01.2014
-01.08.2015
-01.08.2011
-01.08.2011
-01.08.2011
-01.09.2005
-01.08.2011
-01.06.2008
-01.06.2008
-01.08.2011
-01.08.2011
-01.08.2011
-01.08.2011
-01.01.2014
-01.01.2014
-01.06.2008
-01.06.2008
 01.01.2012
 01.01.2012
 01.01.2014
@@ -3835,29 +4101,6 @@ Inkrafttreten
 
 Änderung
 eingefügt
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -3872,29 +4115,6 @@ aufgehoben
 aufgehoben
 
 BAG-Fundstelle
-15-41
-06-78
-13-94
-06-78
-05-34
-08-36
-13-94
-15-41
-11-49
-11-49
-11-49
-05-34
-11-49
-08-36
-08-36
-11-49
-11-49
-11-49
-11-49
-13-94
-13-94
-08-36
-08-36
 11-134
 11-134
 13-94
