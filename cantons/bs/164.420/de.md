@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "164.420"
 title: "Verordnung über die Ausrichtung von Spesen und Entschädigungen an die Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt"
 lang: "de"
-version: "2017-03-19"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/164.420/versions/4774/show_as_json"
+version: "2020-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/164.420/versions/4897/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3462"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Ausrichtung von Spesen und Entschädigungen an die Mitarbei
 
 (Spesenverordnung)
 
-Vom 27. Juni 1995 (Stand 19. März 2017)
+Vom 27. Juni 1995 (Stand 1. Juli 2020)
 
 Der Regierungsrat des Kantons Basel-Stadt
 
@@ -41,13 +41,21 @@ beschliesst:
 - b) Verpflegungsspesen,
 - c) übrige Spesen und Kostenbeiträge.
 
+###### § 3a \* Reisespesen
+
+<sup>1</sup> Reisespesen werden für Auslagen von Mitarbeiterinnen und Mitarbeitern auf Dienstreisen zur Erledigung von Dienstgeschäften ausserhalb des Dienstortes vergütet.
+
 ## A. Reise- und Transportspesen
 
-###### § 4 Autoentschädigung
+###### § 4 Verkehrsmittel \*
 
-<sup>1</sup> Für Dienstfahrten sind grundsätzlich die Öffentlichen Verkehrsmittel zu benützen. Dort, wo dies nicht möglich ist und zudem keine Dienstfahrzeuge zur Verfügung stehen (beispielsweise bei Materialtransporten, unverhältnismässiger zeitlicher Mehraufwand, ausserhalb der Betriebszeiten der Öffentlichen Verkehrsmittel), können bewilligte Dienstfahrten mit Privatfahrzeugen durchgeführt werden.
+<sup>1</sup> Grundsätzlich sind für Dienstreisen die Öffentlichen Verkehrsmittel zu benützen. \*
 
-###### § 5 \*
+<sup>2</sup> Ist die Benützung öffentlicher Verkehrsmittel nicht möglich und stehen zudem keine Dienstfahrzeuge zur Verfügung, können Dienstfahrten mit Privatautos bewilligt werden. \*
+
+<sup>3</sup> Die Nutzung des Flugzeugs ist für Dienstreisen nur dann erlaubt, wenn das Reiseziel ausserhalb eines Radius von 1‘000 Kilometern ab Basel-Stadt liegt. Ausnahmen davon sind restriktiv zu bewilligen. \*
+
+###### § 5 \* Autoentschädigung \*
 
 <sup>1</sup> Es werden folgende Entschädigungen ausgerichtet:
 
@@ -82,26 +90,32 @@ Fahrzeuge Kat. B: Solar- und Elektrofahrzeuge.
 
 <sup>2</sup> Zusätzliche Kilometer-Entschädigungen (bzw. Tram-Entschädigungen) werden keine ausgerichtet. Dies gilt auch für sporadisch ausgeführte Dienstfahrten.
 
-###### § 10 Reisespesen
+###### § 10 \* …
 
-<sup>1</sup> Reisespesen werden für Auslagen von Mitarbeiterinnen und Mitarbeitern auf angeordneten Dienstreisen zur Erledigung von Dienstgeschäften ausserhalb des Dienstortes vergütet.
+###### § 11 \* Bahnspesen \*
 
-###### § 11 \*
-
-<sup>1</sup> Grundsätzlich sind die Öffentlichen Verkehrsmittel zu benützen. Dienstreisen werden unter Berücksichtigung der Regelung für die Entschädigung eines Jahres-Halbtax-Abonnements vergütet. Demnach sind Mitarbeiterinnen und Mitarbeiter berechtigt, für Dienstreisen ein Jahres-Halbtax-Abonnement anzuschaffen; Dienstreisen werden bis zur Summe des doppelten Betrages des Jahres-Halbtax-Abonnements (dieses mit eingeschlossen) voll vergütet, hernach nur noch zum 1/2 Tarif, und zwar auf folgender Basis:
+<sup>1</sup> Für Dienstreisen mit der Bahn werden die Kosten auf folgender Basis vergütet: \*
 
 | a) | Mitarbeiterinnen und Mitarbeiter der LK 16-28: | 1. Klasse |
 |---|---|---|
 | b) | Mitarbeiterinnen und Mitarbeiter der LK 01-15: | 2. Klasse |
 | c) | Mitarbeiterinnen und Mitarbeiter der LK 01-15 in Begleitung eines bzw. einer Vorgesetzen der Lohnklasse 16-28: | 1. Klasse |
 
+<sup>1<sup>bis</sup></sup> Dienstreisen mit der Bahn innerhalb der Schweiz werden bis zur Summe des doppelten Betrages des Jahres-Halbtax-Abonnements (dieses mit eingeschlossen) voll vergütet, hernach nur noch zum halben Tarif. \*
+
 <sup>2</sup> Für Mitarbeiterinnen und Mitarbeiter, die privat über ein Generalabonnement (GA) verfügen, gilt dieselbe Entschädigungsregel wie in Abs. 1, jedoch bis höchstens zur Summe für die Kosten eines Jahres-GA (1. bzw. 2. Klasse gemäss LK).
 
 <sup>3</sup> Für Mitarbeiterinnen und Mitarbeiter, die häufig Dienstreisen absolvieren, kann die Anschaffung eines Generalabonnements durch die Anstellungsbehörde bewilligt werden, wenn dieses im Vergleich zur Regelung gemäss Abs. 1 für die Dienststelle oder den Betrieb wirtschaftlicher ist.
 
-<sup>4</sup> Bei bewilligten Flugreisen werden die Kosten für die Economy Class vergütet.
+<sup>4</sup> … \*
 
-<sup>5</sup> Ab einer Flugzeit von fünf Stunden werden den Dienstellenleitenden und deren Stellvertretungen sowie den Generalsekretärinnen bzw. -sekretären die Kosten für die Business Class vergütet.
+<sup>5</sup> … \*
+
+###### § 11a \* Flugspesen
+
+<sup>1</sup> Bei bewilligten Flugreisen werden die Kosten für die Economy Class vergütet.
+
+<sup>2</sup> Ab einer Flugzeit von fünf Stunden werden den Dienstellenleitenden und deren Stellvertretungen sowie den Generalsekretärinnen bzw. -sekretären die Kosten für die Business Class vergütet.
 
 ###### § 12 \*
 
@@ -190,6 +204,19 @@ KB 01.07.1995
 | 06.03.2012 | 01.01.2012 | § 15 | aufgehoben | - |
 | 06.03.2012 | 01.01.2012 | § 17 | totalrevidiert | - |
 | 14.03.2017 | 19.03.2017 | § 1 Abs. 2 | eingefügt | KB 18.03.2017 |
+| 02.06.2020 | 01.07.2020 | § 3a | eingefügt | KB 06.06.2020 |
+| 02.06.2020 | 01.07.2020 | § 4 | Titel geändert | KB 06.06.2020 |
+| 02.06.2020 | 01.07.2020 | § 4 Abs. 1 | geändert | KB 06.06.2020 |
+| 02.06.2020 | 01.07.2020 | § 4 Abs. 2 | eingefügt | KB 06.06.2020 |
+| 02.06.2020 | 01.07.2020 | § 4 Abs. 3 | eingefügt | KB 06.06.2020 |
+| 02.06.2020 | 01.07.2020 | § 5 | Titel geändert | KB 06.06.2020 |
+| 02.06.2020 | 01.07.2020 | § 10 | aufgehoben | KB 06.06.2020 |
+| 02.06.2020 | 01.07.2020 | § 11 | Titel geändert | KB 06.06.2020 |
+| 02.06.2020 | 01.07.2020 | § 11 Abs. 1 | geändert | KB 06.06.2020 |
+| 02.06.2020 | 01.07.2020 | § 11 Abs. 1<sup>bis</sup> | eingefügt | KB 06.06.2020 |
+| 02.06.2020 | 01.07.2020 | § 11 Abs. 4 | aufgehoben | KB 06.06.2020 |
+| 02.06.2020 | 01.07.2020 | § 11 Abs. 5 | aufgehoben | KB 06.06.2020 |
+| 02.06.2020 | 01.07.2020 | § 11a | eingefügt | KB 06.06.2020 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -197,11 +224,24 @@ KB 01.07.1995
 |---|---|---|---|---|
 | Erlass | 27.06.1995 | 01.07.1995 | Erstfassung | KB 01.07.1995 |
 | § 1 Abs. 2 | 14.03.2017 | 19.03.2017 | eingefügt | KB 18.03.2017 |
+| § 3a | 02.06.2020 | 01.07.2020 | eingefügt | KB 06.06.2020 |
+| § 4 | 02.06.2020 | 01.07.2020 | Titel geändert | KB 06.06.2020 |
+| § 4 Abs. 1 | 02.06.2020 | 01.07.2020 | geändert | KB 06.06.2020 |
+| § 4 Abs. 2 | 02.06.2020 | 01.07.2020 | eingefügt | KB 06.06.2020 |
+| § 4 Abs. 3 | 02.06.2020 | 01.07.2020 | eingefügt | KB 06.06.2020 |
 | § 5 | 06.03.2012 | 01.01.2012 | totalrevidiert | - |
+| § 5 | 02.06.2020 | 01.07.2020 | Titel geändert | KB 06.06.2020 |
 | § 6 | 06.03.2012 | 01.01.2012 | totalrevidiert | - |
 | § 7 | 06.03.2012 | 01.01.2012 | totalrevidiert | - |
 | § 9 Abs. 1 | 06.03.2012 | 01.01.2012 | geändert | - |
+| § 10 | 02.06.2020 | 01.07.2020 | aufgehoben | KB 06.06.2020 |
 | § 11 | 06.03.2012 | 01.01.2012 | totalrevidiert | - |
+| § 11 | 02.06.2020 | 01.07.2020 | Titel geändert | KB 06.06.2020 |
+| § 11 Abs. 1 | 02.06.2020 | 01.07.2020 | geändert | KB 06.06.2020 |
+| § 11 Abs. 1<sup>bis</sup> | 02.06.2020 | 01.07.2020 | eingefügt | KB 06.06.2020 |
+| § 11 Abs. 4 | 02.06.2020 | 01.07.2020 | aufgehoben | KB 06.06.2020 |
+| § 11 Abs. 5 | 02.06.2020 | 01.07.2020 | aufgehoben | KB 06.06.2020 |
+| § 11a | 02.06.2020 | 01.07.2020 | eingefügt | KB 06.06.2020 |
 | § 12 | 06.03.2012 | 01.01.2012 | totalrevidiert | - |
 | § 13 Abs. 2 | 06.03.2012 | 01.01.2012 | geändert | - |
 | § 14 | 06.07.2004 | 01.01.2005 | aufgehoben | - |
