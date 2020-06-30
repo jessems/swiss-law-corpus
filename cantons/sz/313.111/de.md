@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "313.111"
 title: "Vollzugsverordnung zum Kantonalen Waldgesetz"
 lang: "de"
-version: "2018-05-01"
-source: "https://www.lexfind.ch/tolv/185747/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/206815/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17184"
 format: "pdf-layout"
 ---
@@ -23,25 +23,23 @@ beschliesst:
 
 ###### § 1[^3] Amt für Wald und Naturgefahren
 
-Das Amt für Wald und Naturgefahren vollzieht die Waldgesetzgebung, soweit das Kantonale Waldgesetz (KWaG)[^4] und diese Verordnung nichts anderes vorsehen.
+Das Amt für Wald und Natur (AWN) vollzieht die Waldgesetzgebung, soweit das Kantonale Waldgesetz (KWaG)[^4] und diese Verordnung nichts anderes vorsehen.
 
 ###### § 2[^5] Forstkreise und Forstreviere
 
 Der Kanton ist eingeteilt in:
 
-Forstkreis 1 (Muotathal, Fronalpstock, Schwyz, Rossberg, Rigi) mit den Forstrevieren 1, 2, 5 und 6;
+Forstkreis 1 (Muotathal, Fronalpstock, Schwyz, Rossberg, Rigi) mit den Forstrevieren 1, 5 und 6;
 
-Forstkreis 2 (Rothenthurm, Alpthal, Einsiedeln, Iberg, Höfe) mit den Forstrevieren 3, 4, 7 und 8;
+Forstkreis 2 (Rothenthurm, Alpthal, Einsiedeln, Iberg) mit den Forstrevieren 3, 4 und 7;
 
-Forstkreis 3 (March, Wägital) mit den Forstrevieren 9 und 10.
+Forstkreis 3 (March, Höfe, Wägital) mit den Forstrevieren 8, 9 und 10.
 
-###### § 3 Staatswald
-
-Der Staatswald ist in einer unternehmerischen Einheit zusammengefasst und wird nach einem Leistungsauftrag bewirtschaftet.
+###### § 3[^6]
 
 # II. Zuständigkeit
 
-###### § 4[^6] Umweltdepartement
+###### § 4[^7] Umweltdepartement
 
 <sup>1</sup> Das Umweltdepartement ist das zuständige Departement im Sinne von § 20 KWaG.
 
@@ -50,13 +48,13 @@ Der Staatswald ist in einer unternehmerischen Einheit zusammengefasst und wird n
 - a) die Behandlung von Einsprachen gegen Betriebspläne (§ 10 Abs. 4 KWaG) und deren Erlass (§ 20 Abs. 2 Ziff. 1 KWaG);
 - b) die Bewilligung der Veräusserung und Teilung von Wald (§ 13 KWaG).
 
-###### § 5[^7] Amt für Wald und Naturgefahren
+###### § 5[^8] Amt für Wald und Natur
 
-<sup>1</sup> Das Amt für Wald und Naturgefahren ist das zuständige Amt im Sinne der §§ 4, 9 Abs. 3, 11, 14, 21 und 24 KWaG.
+<sup>1</sup> Das Amt für Wald und Natur ist das zuständige Amt im Sinne der §§ 4, 9 Abs. 3, 11, 14, 21 und 24 KWaG.
 
 <sup>2</sup> Es ist namentlich zuständig für:
 
-- a) Waldfeststellungen (Art. 10 Abs. 2 und Art. 13 WaG[^8] in Verbindung mit Art. 12 der Verordnung über den Wald (WaV),[^9] § 4 KWaG und § 35 der Vollzugsverordnung zum Planungs- und Baugesetz);[^10]
+- a) Waldfeststellungen (Art. 10 Abs. 2 und Art. 13 WaG[^9] in Verbindung mit Art. 12 der Verordnung über den Wald (WaV),[^10] § 4 KWaG und § 35 der Vollzugsverordnung zum Planungs- und Baugesetz);[^11]
 - b) Stellungnahmen zu Rodungen für Bauvorhaben (Art. 6 WaG i. V. m. Art. 6 WaV, § 4 KWaG und § 41 VVzPBG) sowie für die Bewilligung von Rodungen ausserhalb des Baubewilligungsverfahrens;
 - c) die Auswahl der Waldbestände für forstliches Vermehrungsgut, die Meldung der Erntebestände und die Ausstellung von Herkunftszeugnissen (Art. 21 Abs. 2 und 3 WaV);
 - d) die Grundlagenbeschaffung gemäss § 15 KWaG;
@@ -67,7 +65,7 @@ Der Staatswald ist in einer unternehmerischen Einheit zusammengefasst und wird n
 - i) die Ausarbeitung von Gefahrenkatastern und Gefahrenkarten zum Schutz vor Naturereignissen (Art. 19 WaG);
 - j) die Aufsicht über die Pflege und Nutzung der Wälder;
 - k) die Bewilligung von Kahlschlägen (Art. 22 Abs. 2 WaG);
-- l) die Anordnung von Massnahmen gegen Waldschäden (Art. 27 WaG , Art. 28 und 29 WaV);
+- l) die Anordnung von Massnahmen gegen Waldschäden (Art. 27 WaG, Art. 28 und 29 WaV);
 - m) die Beobachtung der Wildschadensituation und die Erstellung von Verhütungskonzepten (§ 14 KWaG) in Zusammenarbeit mit der Jagdverwaltung.
 
 <sup>3</sup> Der Kantonsförster erlässt Weisungen über die Aufgaben der Forstkreise, Forstreviere und des Staatswaldes.
@@ -90,9 +88,10 @@ Bewilligungspflichtige Veranstaltungen im Sinne von Art. 14 Abs. 2 Bst. b WaG si
 - a) Veranstaltungen mit mehr als 300 Teilnehmenden;
 - b) Veranstaltungen zwischen 24.00 bis 06.00 Uhr mit mehr als 100 Beteiligten;
 - c) Veranstaltungen unter Verwendung von technischen Hilfsmitteln, wie Licht- oder Verstärkeranlagen;
-- d) Veranstaltungen in Naturschutzzonen oder Waldreservaten sowie in deren unmittelbarer Nähe.
 
-###### § 8[^11] Motorfahrzeugverkehr
+### d) Veranstaltungen in Naturschutzzonen oder Waldreservaten sowie in deren unmittelbarer Nähe.
+
+###### § 8[^12] Motorfahrzeugverkehr
 
 <sup>1</sup> Wald und Waldstrassen dürfen nur zu forstlichen und andern, gemäss Bundesrecht erlaubten Zwecken (Art. 15 Abs. 1 WaG, Art. 13 WaV) mit Motorfahrzeugen befahren werden.
 
@@ -113,11 +112,11 @@ Bewilligungspflichtige Veranstaltungen im Sinne von Art. 14 Abs. 2 Bst. b WaG si
 - a) kann Ausnahmen vom Fahrverbot auf Waldstrassen und in Jagdbanngebieten aus anderen wichtigen Gründen bewilligen;
 - b) erlässt Weisungen zum Fahrverbot auf Waldstrassen und in Jagdbanngebieten.
 
-###### § 9[^12] Nachteilige Nutzungen
+###### § 9[^13] Nachteilige Nutzungen
 
 <sup>1</sup> Unzulässige Nutzungen im Sinne von Art. 16 Abs. 1 WaG sind namentlich die Waldweide, das Niederhalten von Bäumen, das Reiten und Fahren abseits von Waldstrassen und -wegen, nichtforstliche Kleinbauten und -anlagen sowie Ablagerungen.
 
-<sup>2</sup> Das Amt für Wald und Naturgefahren kann solche Nutzungen aus wichtigen Gründen bewilligen (Art. 16 Abs. 2 WaG).
+<sup>2</sup> Das Amt für Wald und Natur kann solche Nutzungen aus wichtigen Gründen bewilligen (Art. 16 Abs. 2 WaG).
 
 ###### § 10 Naturnahe Bewirtschaftung
 
@@ -147,17 +146,27 @@ Die regionalen Waldpläne im Sinne von § 9 KWaG enthalten Angaben über:
 
 # V. Beiträge und Investitionskredite von Bund und Kanton
 
-###### § 13[^13] Zuständigkeit
+###### § 13[^14] Zuständigkeit
 
-Der Regierungsrat ist zuständig für die Zusicherung von Beiträgen und Investitionskrediten nach §§ 16 und 17 KWaG, soweit diese Kompetenz im Rahmen der wirkungsorientierten Verwaltungsführung nicht an das Volkswirtschaftsdepartement oder das Amt für Wald und Naturgefahren übertragen ist.
+Der Regierungsrat ist zuständig für die Zusicherung von Beiträgen und Investitionskrediten nach §§ 16 und 17 KWaG, soweit er diese Kompetenz nicht an das Umweltdepartement oder das Amt für Wald und Natur übertragen hat.
 
-###### § 14 Beitragsvoraussetzungen
+###### § 13a[^15] Leistungsvereinbarungen
+
+<sup>1</sup> Unter geeigneten Dritten sind insbesondere Forstbetriebe mit forstfachlicher Führung sowie Personen oder Organisationen zu verstehen, welche über eine hinreichende fachliche Eignung und Qualifikation verfügen.
+
+<sup>2</sup> Leistungsvereinbarungen in der Waldbewirtschaftung werden nach Kubikmeterpauschalierung oder Flächenpauschalen abgerechnet.
+
+<sup>3</sup> Die Abrechnung nach Flächenpauschalen setzt voraus, dass:
+
+- a) der Leistungserbringer in der betreffenden Waldfunktion eine Fläche von mindestens zehn Hektaren pro Jahr bewirtschaftet und
+- b) für die behandelten Waldflächen Betriebspläne bestehen (§ 10 Abs. 3 KWaG).
+
+###### § 14[^16] Beitragsvoraussetzungen
 
 <sup>1</sup> Leistungen des Kantons setzen voraus, dass:
 
 - a) die unterstützten Massnahmen mit der forstlichen Planung sowie den Konzepten der Raumplanung und des Naturschutzes übereinstimmen;
-- b) die Empfänger angemessene Eigenleistungen erbringen und sich an zumutbaren Selbsthilfemassnahmen der Wald- und Holzwirtschaft beteiligen;
-- c) die Empfänger für eine Waldfläche von über 50 Hektaren einen Betriebsplan erstellen (§ 10 Abs. 3 KWaG).
+- b) die Empfänger für eine Waldfläche von über 50 Hektaren einen Betriebsplan erstellen (§ 10 Abs. 3 KWaG).
 
 <sup>2</sup> Die Leistungen können zudem von der Zweckmässigkeit und Wirtschaftlichkeit der Betriebsstrukturen abhängig gemacht werden.
 
@@ -187,13 +196,11 @@ Der Regierungsrat ist zuständig für die Zusicherung von Beiträgen und Investi
 
 <sup>2</sup> Die Bedingungen für die Auszahlung werden im Beitragsbeschluss festgelegt.
 
-# VI. Beiträge der Waldeigentümer
+# VI. Förderungsmassnahmen[^17]
 
-###### § 18 Beiträge an die Kosten der Revierförster
+###### § 18[^18] Zusammenschlüsse von Waldeigentümern
 
-<sup>1</sup> Ein Viertel der Aufwendungen für die Revierförster wird unter Berücksichtigung von Betriebsplanpflicht, Nutzungsmenge sowie Art und Umfang der betrieblichen Beförsterung von den Waldeigentümern getragen (§ 23 Abs. 1 KWaG).
-
-<sup>2</sup> Der Regierungsrat legt die Beiträge der Eigentümer jährlich fest.
+Der Kanton fördert Zusammenschlüsse von Waldeigentümern durch Analysen, Beratungen und Finanzhilfen, wenn die Gemeinschaft der beteiligten Waldeigentümer eine Fläche von mindestens 500 Hektaren Wald betreut.
 
 # VII. Schlussbestimmungen
 
@@ -201,29 +208,33 @@ Der Regierungsrat ist zuständig für die Zusicherung von Beiträgen und Investi
 
 Die folgenden Erlasse werden aufgehoben:
 
-- a) die Vollzugsverordnung zur Verordnung zum Bundesgesetz über Investitionskredite für die Forstwirtschaft im Berggebiet zu den Artikeln 35 bis 40 des Bundesgesetzes über den Wald vom 27. September 1994.[^14]
-
-### b) der Regierungsratsbeschluss über die Forstreservefonds der öffentlichen Waldbesitzer vom 18. Juni 1947.[^15]
+- a) die Vollzugsverordnung zur Verordnung zum Bundesgesetz über Investitionskredite für die Forstwirtschaft im Berggebiet zu den Artikeln 35 bis 40 des Bundesgesetzes über den Wald vom 27. September 1994.[^19]
+- b) der Regierungsratsbeschluss über die Forstreservefonds der öffentlichen Waldbesitzer vom 18. Juni 1947.[^20]
 
 ###### § 20 Publikation und Inkrafttreten
 
 <sup>1</sup> Diese Verordnung wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Sie tritt auf den 1. Januar 2002 in Kraft.[^16]
+<sup>2</sup> Sie tritt auf den 1. Januar 2002 in Kraft.[^21]
 
-[^1]: GS 20-181 mit Änderungen vom 14. Dezember 2004 (GS 20-605), vom 17. Juni 2008 (GS 22-20 und 22-22n), 18. Juni 2008 (VVzPBG, GS 22-19c), vom 23. April 2013 (GS 23-72), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 13. März 2018 (JWV, GS 25-21c).
+[^1]: GS 20-181 mit Änderungen vom 14. Dezember 2004 (GS 20-605), vom 17. Juni 2008 (GS 22-20 und 22-22n), 18. Juni 2008 (VVzPBG, GS 22-19c), vom 23. April 2013 (GS 23-72), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 13. März 2018 (JWV, GS 25-21c), vom 3. Juni 2020 (RRB Anpassung diverser Erlasse aufgrund der Reorganisation des Umweltdepartements, GS 26 7h) und vom 3. Juni 2020 (GS 26-8).
 [^2]: SRSZ 313.110.
-[^3]: Fassung vom 17. Dezember 2013.
+[^3]: Fassung vom 3. Juni 2020.
 [^4]: SRSZ 313.110.
-[^5]: Fassung vom 14. Dezember 2004.
-[^6]: Überschrift und Abs. 1 in der Fassung vom 23. April 2013.
-[^7]: Überschrift und Abs. 1 in der Fassung vom 17. Juni 2008 und Abs. 2 Bst. b und h in der Fassung vom 18. Juni 2008.
-[^8]: SR 921.
-[^9]: SR 921.01.
-[^10]: SRSZ 400.100.
-[^11]: Abs. 1, 2 Bst. a-e in der Fassung vom 17. Juni 2008; Abs. 2 Bst. f-i neu eingefügt am, Abs. 3 in der Fassung vom und Abs. 4 aufgehoben am 23. April 2013; Abs. 2 Bst. e in der Fassung vom 13. März 2018.
-[^12]: Abs. 2 in der Fassung vom 17. Juni 2008.
-[^13]: Fassung vom 17. Juni 2008.
-[^14]: GS 18-433.
-[^15]: GS 12-647.
-[^16]: Abl 2002 7; Änderungen vom 14. Dezember 2004 am 1. Januar 2005 (Abl 2004 2158), vom 17. und 18. Juni 2008 am 1. Juli 2008 (Abl 2008 1323, 1324 und 1339), vom 23. April 2013 am 1. Mai 2013 (Abl 2013 1027), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 13. März 2018 am 1. Mai 2018 (Abl 2018 705) in Kraft getreten.
+[^5]: Fassung vom 3. Juni 2020.
+[^6]: Aufgehoben am 3. Juni 2020.
+[^7]: Überschrift und Abs. 1 in der Fassung vom 23. April 2013.
+[^8]: Abs. 2 Bst. b und h in der Fassung vom 18. Juni 2008; Überschrift und Abs. 1 in der Fassung vom 3. Juni 2020.
+[^9]: SR 921.
+[^10]: SR 921.01.
+[^11]: SRSZ 400.100.
+[^12]: Abs. 1, 2 Bst. a-e in der Fassung vom 17. Juni 2008; Abs. 2 Bst. f-i neu eingefügt am, Abs. 3 in der Fassung vom und Abs. 4 aufgehoben am 23. April 2013; Abs. 2 Bst. e in der Fassung vom 13. März 2018.
+[^13]: Abs. 2 in der Fassung vom 3. Juni 2020.
+[^14]: Fassung vom 3. Juni 2020.
+[^15]: Neu eingefügt am 3. Juni 2020.
+[^16]: Abs. 1 Bst. b aufgehoben am 3. Juni 2020, bisheriger Bst. c wird zu Bst. b.
+[^17]: Haupttitel in der Fassung vom 3. Juni 2020.
+[^18]: Überschrift und Abs. 1 in der Fassung vom, Abs. 2 aufgehoben am 3. Juni 2020.
+[^19]: GS 18-433.
+[^20]: GS 12-647.
+[^21]: Abl 2002 7; Änderungen vom 14. Dezember 2004 am 1. Januar 2005 (Abl 2004 2158), vom 17. und 18. Juni 2008 am 1. Juli 2008 (Abl 2008 1323, 1324 und 1339), vom 23. April 2013 am 1. Mai 2013 (Abl 2013 1027), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 13. März 2018 am 1. Mai 2018 (Abl 2018 705), vom 3. Juni 2020 (GS 26 7h) am 1. Juli 2020 (Abl 2020 1478) und vom 3. Juni 2020 (GS 26-8) am 1. Juli 2020 (Abl 2020 1475) in Kraft getreten.
