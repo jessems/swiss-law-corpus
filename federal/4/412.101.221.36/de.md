@@ -4,736 +4,385 @@ sr: "412.101.221.36"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/758"
 title: "Verordnung des SBFI vom 20. September 2010 über die berufliche Grundbildung Drogistin/Drogist mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/758/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-758-20180101-de-pdf-a.pdf"
-format: "pdf"
+version: "2020-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/758/20200701/de/xml/fedlex-data-admin-ch-eli-cc-2010-758-20200701-de-xml-2.xml"
+format: "akn"
 ---
 
 412.101.221.36
-Verordnung des SBFI
-über die berufliche Grundbildung
-Drogistin/Drogist
-mit eidgenössischem Fähigkeitszeugnis (EFZ)
-vom 20. September 2010 (Stand am 1. Januar 2018)
 
-70604
+Verordnung des SBFI <br>über die berufliche Grundbildung <br>Drogistin/Drogist <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-Drogistin EFZ/Drogist EFZ
-Droguiste CFC
-Droghiera AFC/Droghiere AFC
+vom 20. September 2010 (Stand am 1. Juli 2020)
+
+| 70604 | Drogistin EFZ/Drogist EFZ Droguiste CFC Droghiera AFC/Droghiere AFC |
+|---|---|
 
 Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 20021,
-auf Artikel 12 der Berufsbildungsverordnung vom 19. November 20032 (BBV)
-und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung
-vom 28. September 20073 (ArGV 5),
-verordnet:4
 
-1. Abschnitt: Gegenstand und Dauer
-Art. 1
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1], <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^3] (ArGV 5),
 
-Berufsbild
+verordnet:*[^4]*
+
+# 1. Abschnitt: Gegenstand und Dauer
+
+###### Art. 1 Berufsbild
 
 Drogistinnen auf Stufe EFZ/Drogisten auf Stufe EFZ beherrschen namentlich folgende Tätigkeiten und zeichnen sich durch folgende Haltungen aus:
-a.
 
-Sie sind Fachpersonen für die Selbstmedikation sowie für die Gesundheits-,
-die Schönheits- und die Sachpflege. Sie beraten in diesen Bereichen die
-Kundinnen und Kunden bedürfnisorientiert in der lokalen sowie einer zweiten Landessprache.
+- a. Sie sind Fachpersonen für die Selbstmedikation sowie für die Gesundheits-, die Schönheits- und die Sachpflege. Sie beraten in diesen Bereichen die Kundinnen und Kunden bedürfnisorientiert in der lokalen sowie einer zweiten Landessprache.
+- b. Mit ihrem umfassenden Wissen über die ganzheitliche Gesundheitspflege und dem Wissen über mögliche Krankheitsentstehungen sind sie imstande, Wirkstoffe der Selbstmedikation sowie Produkte und Dienstleistungen der Schönheits- und der Sachpflege zu verkaufen.
+- c. Sie sind in der Lage, Arzneimittel nach eigener Formel (Hausspezialitäten) unter Einhaltung der gesetzlichen Vorschriften herzustellen.
+- d. Sie setzen die Geschäftsstrategie unter Berücksichtigung der betriebswirtschaftlichen Grundlagen um, optimieren den Warenfluss und erledigen administrative sowie verkaufsfördernde Tätigkeiten.
+- e. Die Teamfähigkeit und Teamorientierung, der Kontakt im Umfeld des Gesundheitswesens, das ökologische und umweltschonende Verhalten sowie ein zielgerichteter und offener Kontakt zu den Kundinnen und Kunden gehören zu ihrem beruflichen Alltag.
 
-b.
+###### Art. 2 Dauer und Beginn
 
-Mit ihrem umfassenden Wissen über die ganzheitliche Gesundheitspflege
-und dem Wissen über mögliche Krankheitsentstehungen sind sie imstande,
-Wirkstoffe der Selbstmedikation sowie Produkte und Dienstleistungen der
-Schönheits- und der Sachpflege zu verkaufen.
+<sup>1</sup> Die berufliche Grundbildung dauert 4 Jahre.
 
-c.
+<sup>2</sup> Der Beginn der beruflichen Grundbildung richtet sich nach dem Schuljahr der zuständigen Berufsfachschule.
 
-Sie sind in der Lage, Arzneimittel nach eigener Formel (Hausspezialitäten)
-unter Einhaltung der gesetzlichen Vorschriften herzustellen.
+# 2. Abschnitt: Ziele und Anforderungen
 
-AS 2010 5377
-1
-SR 412.10
-2
-SR 412.101
-3
-SR 822.115
-4
-Fassung gemäss Ziff. I 98 der V des SBFI vom 24. Nov. 2017 über die Änderung von
-Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit
-1. Jan. 2018 (AS 2017 7331).
+###### Art. 3 Handlungskompetenzen
 
-1
+<sup>1</sup> Die Ziele und Anforderungen der beruflichen Grundbildung werden in Form von Handlungskompetenzen nach den Artikeln 4–6 beschrieben.
 
-412.101.221.36
+<sup>2</sup> Sie gelten für alle Lernorte.
 
-Berufsbildung
-
-d.
-
-Sie setzen die Geschäftsstrategie unter Berücksichtigung der betriebswirtschaftlichen Grundlagen um, optimieren den Warenfluss und erledigen administrative sowie verkaufsfördernde Tätigkeiten.
-
-e.
-
-Die Teamfähigkeit und Teamorientierung, der Kontakt im Umfeld des Gesundheitswesens, das ökologische und umweltschonende Verhalten sowie
-ein zielgerichteter und offener Kontakt zu den Kundinnen und Kunden gehören zu ihrem beruflichen Alltag.
-
-Art. 2
-
-Dauer und Beginn
-
-1 Die berufliche Grundbildung dauert 4 Jahre.
-2 Der Beginn der beruflichen Grundbildung richtet sich nach dem Schuljahr der
-
-zuständigen Berufsfachschule.
-
-2. Abschnitt: Ziele und Anforderungen
-Art. 3
-
-Handlungskompetenzen
-
-1 Die Ziele und Anforderungen der beruflichen Grundbildung werden in Form von
-
-Handlungskompetenzen nach den Artikeln 4–6 beschrieben.
-2 Sie gelten für alle Lernorte.
-
-Art. 4
-
-Fachkompetenz
+###### Art. 4 Fachkompetenz
 
 Die Fachkompetenz umfasst Kenntnisse und Fähigkeiten in folgenden Bereichen:
-a.
 
-Beratung;
+- a. Beratung;
+- b. Verkauf;
+- c. Produkteherstellung;
+- d. Warenbewirtschaftung;
+- e. Verkaufsförderung und Werbung;
+- f. Betriebsorganisation;
+- g. berufliche Identität und Umfeld.
 
-b.
-
-Verkauf;
-
-c.
-
-Produkteherstellung;
-
-d.
-
-Warenbewirtschaftung;
-
-e.
-
-Verkaufsförderung und Werbung;
-
-f.
-
-Betriebsorganisation;
-
-g.
-
-berufliche Identität und Umfeld.
-
-Art. 5
-
-Methodenkompetenz
+###### Art. 5 Methodenkompetenz
 
 Die Methodenkompetenz umfasst Kenntnisse und Fähigkeiten in folgenden Bereichen:
-a.
 
-2
+- a. Arbeitsplanung und -techniken;
+- b. Beratungs- und Verkaufsmethoden;
+- c. Fallanalysen;
+- d. Gesprächsführung;
+- e. Informations- und Kommunikationsstrategien;
+- f. Lern- und Transfertechniken;
+- g. ökologisches Verhalten;
+- h. prozessorientiertes, vernetztes Denken und Handeln;
+- i. systemisches Denken;
+- j. Präsentationstechniken.
 
-Arbeitsplanung und -techniken;
+###### Art. 6 Sozial- und Selbstkompetenz
 
-b.
+Die Sozial- und Selbstkompetenz umfasst Kenntnisse und Fähigkeiten in folgenden Bereichen:
 
-Beratungs- und Verkaufsmethoden;
+- a. eigenverantwortliches Handeln;
+- b. Selbstentwicklung;
+- c. Kommunikationsfähigkeit;
+- d. Konfliktfähigkeit;
+- e. Einfühlungsvermögen;
+- f. Teamarbeit;
+- g. Umgangsformen;
+- h. Belastbarkeit.
 
-c.
+# 3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz und Umweltschutz
 
-Fallanalysen;
+###### Art. 7[^5]
 
-d.
+<sup>1</sup> Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bildung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz, insbesondere zur Gefahrenkommunikation (Gefahrensymbole, Piktogramme, Gebotszeichen) in diesen drei Bereichen, ab und erklären sie ihnen.
 
-Gesprächsführung;
+<sup>2</sup> Diese Vorschriften und Empfehlungen werden an allen Lernorten vermittelt und in den Qualifikationsverfahren berücksichtigt.
 
-Berufliche Grundbildung Drogistin/Drogist mit EFZ. V des SBFI
+<sup>3</sup> Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung, insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und wirtschaftlichen Interessen, vermittelt.
 
-e.
+<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4 Absatz 4 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
 
-Informations- und Kommunikationsstrategien;
+<sup>5</sup> Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entsprechend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden; diese besonderen Vorkehrungen werden im Anhang zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
 
-f.
+# 4. Abschnitt: Anteile der Lernorte und Unterrichtssprache
 
-Lern- und Transfertechniken;
+###### Art. 8 Anteile der Lernorte
 
-g.
+<sup>1</sup> Die Bildung in beruflicher Praxis erfolgt über die ganze Dauer der beruflichen Grundbildung im Durchschnitt an 3 ½ Tagen pro Woche.
 
-ökologisches Verhalten;
+<sup>2</sup> Die schulische Bildung im obligatorischen Unterricht erfolgt in 2000 Lektionen. Davon entfallen auf den Sportunterricht 240 Lektionen.
 
-h.
+<sup>3</sup> Die überbetrieblichen Kurse umfassen insgesamt mindestens 12 und höchstens 16 Tage zu 8 Stunden. Im letzten Semester der beruflichen Grundbildung finden keine überbetrieblichen Kurse mehr statt.
 
-prozessorientiertes, vernetztes Denken und Handeln;
+###### Art. 9 Unterrichtssprache
 
-i.
+<sup>1</sup> Unterrichtssprache ist in der Regel die Landessprache des Schulortes.
 
-systemisches Denken;
+<sup>2</sup> Zweisprachiger Unterricht in der Landessprache des Schulortes und in einer weiteren Landessprache oder in Englisch ist empfohlen.
 
-j.
+<sup>3</sup> Die Kantone können andere Unterrichtssprachen zulassen.
 
-Präsentationstechniken.
+# 5. Abschnitt: Bildungsplan und Allgemeinbildung
 
-Art. 6
+###### Art. 10[^6] Bildungsplan
 
-412.101.221.36
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^7] der zuständigen Organisation der Arbeitswelt vor.
 
-Sozial- und Selbstkompetenz
+<sup>2</sup>
 
-Die Sozial- und Selbstkompetenz umfasst Kenntnisse und Fähigkeiten in folgenden
-Bereichen:
-a.
+Der Bildungsplan hat folgenden Inhalt:
 
-eigenverantwortliches Handeln;
+- a. Er führt die Inhalte der Grundbildung sowie die Bestimmungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz aus und bestimmt, an welchen Lernorten welche Handlungskompetenzen vermittelt und gelernt werden.
+- b. Er führt dabei auch die für die Abgabe von Stoffen und Zubereitungen erforderliche Sachkenntnis nach Artikel 66 Absatz 1 der Chemikalienverordnung vom 5. Juni 2015[^8] und nach Anhang 1 der Verordnung des EDI vom 28. Juni 2005[^9] über die erforderliche Sachkenntnis zur Abgabe bestimmter gefährlicher Stoffe und Zubereitungen genauer aus.
+- c. Er beinhaltet die Lektionentafel der Berufsfachschule.
+- d. Er bezeichnet die Trägerschaft der überbetrieblichen Kurse und legt deren Organisation und Aufteilung über die Dauer der beruflichen Grundbildung fest.
+- e. Er bezieht die Handlungskompetenzen konsistent auf das Qualifikationsverfahren und beschreibt dessen System.
 
-b.
+<sup>3</sup> Dem Bildungsplan angefügt ist das Verzeichnis der Instrumente zur Sicherstellung und Umsetzung der beruflichen Grundbildung sowie zur Förderung der Qualität mit Angabe der Bezugsquelle.
 
-Selbstentwicklung;
+###### Art. 11 Allgemeinbildung
 
-c.
+Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^10] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
-Kommunikationsfähigkeit;
+# 6. Abschnitt: Anforderungen an die Berufsbildnerinnen und Berufsbildner und Höchstzahl der Lernenden im Betrieb[^11]
 
-d.
+###### Art. 12 Fachliche Anforderungen an Berufsbildnerinnen und Berufsbildner[^12]
 
-Konfliktfähigkeit;
+Die fachlichen Anforderungen an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über eine der folgenden Qualifikationen verfügt:[^13]
 
-e.
+- a. Drogistin EFZ/Drogist EFZ mit mindestens 2 Jahren beruflicher Praxis im Lehrgebiet;
+- b. gelernte Drogistin/gelernter Drogist mit mindestens 2 Jahren beruflicher Praxis im Lehrgebiet;
+- c.[^14] eidgenössisches Fähigkeitszeugnis eines verwandten Berufs mit den notwendigen Berufskenntnissen im Bereich der Drogistin und des Drogisten EFZ und mit mindestens 5 Jahren beruflicher Praxis im Lehrgebiet;
+- d. einschlägiger Abschluss der höheren Berufsbildung.
 
-Einfühlungsvermögen;
+###### Art. 13[^15] Höchstzahl der Lernenden
 
-f.
+<sup>1</sup> Betriebe, die eine Berufsbildnerin oder einen Berufsbildner zu 100 Prozent oder zwei Berufsbildnerinnen oder Berufsbildner zu je mindestens 60 Prozent beschäftigen, dürfen eine lernende Person ausbilden.
 
-Teamarbeit;
+<sup>2</sup> Mit jeder zusätzlichen Beschäftigung einer Fachkraft zu 100 Prozent oder von zwei Fachkräften zu je mindestens 60 Prozent darf eine weitere lernende Person im Betrieb ausgebildet werden.
 
-g.
+<sup>3</sup> Als Fachkraft gilt, wer im Fachbereich der lernenden Person über ein eidgenössisches Fähigkeitszeugnis oder über eine gleichwertige Qualifikation verfügt.
 
-Umgangsformen;
+<sup>4</sup> In Betrieben, die nur eine lernende Person ausbilden dürfen, kann eine zweite lernende Person ihre Bildung beginnen, wenn die erste in das letzte Jahr der beruflichen Grundbildung eintritt.
 
-h.
+<sup>5</sup> In besonderen Fällen kann die kantonale Behörde einem Betrieb, der seit mehreren Jahren Lernende mit überdurchschnittlichem Erfolg ausgebildet hat, die Überschreitung der Höchstzahl der Lernenden bewilligen.
 
-Belastbarkeit.
+# 7. Abschnitt: Lerndokumentation, Bildungsbericht und Leistungsdokumentationen[^16]
 
-3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz und Umweltschutz
-Art. 75
-1 Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bil-
+###### Art. 14 Lerndokumentation[^17]
 
-dung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz
-und zum Umweltschutz, insbesondere zur Gefahrenkommunikation (Gefahrensymbole, Piktogramme, Gebotszeichen) in diesen drei Bereichen, ab und erklären sie
-ihnen.
-2 Diese Vorschriften und Empfehlungen werden an allen Lernorten vermittelt und in
+<sup>1</sup> Die lernende Person führt eine Lerndokumentation, in der sie laufend alle wesentlichen Arbeiten, die erworbenen Fähigkeiten und ihre Erfahrungen im Betrieb festhält.
 
-den Qualifikationsverfahren berücksichtigt.
-3 Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung,
+<sup>2</sup> Die Berufsbildnerin oder der Berufsbildner kontrolliert und unterzeichnet die Lerndokumentation einmal pro Semester. Sie oder er bespricht sie mindestens einmal pro Semester mit der lernenden Person.
 
-insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und
-wirtschaftlichen Interessen, vermittelt.
-4 In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach
+<sup>3</sup> Sie oder er hält am Ende jedes Semesters den Bildungsstand der lernenden Person in einem Bildungsbericht fest.
 
-Artikel 4 Absatz 4 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungs5
+###### Art. 14a[^18] Bildungsbericht
 
-Fassung gemäss Ziff. II 98 der V des SBFI vom 24. Nov. 2017 über die Änderung von
-Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit
-1. Jan. 2018 (AS 2017 7331).
+<sup>1</sup> Die Berufsbildnerin oder der Berufsbildner hält am Ende jedes Semesters den Bildungsstand der lernenden Person in einem Bildungsbericht fest. Sie oder er stützt sich dabei auf die Leistungen in der beruflichen Praxis und auf Rückmeldungen über die Leistungen in der Berufsfachschule und in den überbetrieblichen Kursen. Sie oder er bespricht den Bildungsbericht mit der lernenden Person.
 
-3
+<sup>2</sup> Die Berufsbildnerin oder der Berufsbildner und die lernende Person vereinbaren wenn nötig Massnahmen zum Erreichen der Bildungsziele und setzen dafür Fristen. Sie halten die getroffenen Entscheide und vereinbarten Massnahmen schriftlich fest.
 
-412.101.221.36
+<sup>3</sup> Die Berufsbildnerin oder der Berufsbildner überprüft die Wirkung der vereinbarten Massnahmen nach der gesetzten Frist und hält den Befund im nächsten Bildungsbericht fest.
 
-Berufsbildung
+<sup>4</sup> Werden trotz der vereinbarten Massnahmen die Ziele nicht erreicht oder ist der Ausbildungserfolg gefährdet, so teilt die Berufsbildnerin oder der Berufsbildner dies den Vertragsparteien und der kantonalen Behörde schriftlich mit.
 
-stand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen
-werden.
-5 Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entspre-
+###### Art. 15 Leistungsdokumentation in der schulischen Bildung und in der schulisch organisierten Grundbildung[^19]
 
-chend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden;
-diese besonderen Vorkehrungen werden im Anhang zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
+Die Anbieter der schulischen Bildung und die Anbieter schulisch organisierter Grundbildungen dokumentieren die Leistungen der Lernenden in den unterrichteten Bereichen und stellen ihnen am Ende jedes Semesters ein Zeugnis aus.
 
-4. Abschnitt: Anteile der Lernorte und Unterrichtssprache
-Art. 8
+###### Art. 16 Leistungsdokumentation in den überbetrieblichen Kursen[^20]
 
-Anteile der Lernorte
+<sup>1</sup> Die Anbieter der überbetrieblichen Kurse dokumentieren die Leistungen der Lernenden in der Form von Kompetenznachweisen nach den Ausführungen des Bildungsplans.
 
-1 Die Bildung in beruflicher Praxis erfolgt über die ganze Dauer der beruflichen
+<sup>2</sup> Diese Kompetenznachweise werden in Noten ausgedrückt und fliessen ein in die Berechnung der Erfahrungsnote nach Artikel 20 Absatz 3.
 
-Grundbildung im Durchschnitt an 3 ½ Tagen pro Woche.
-2 Die schulische Bildung im obligatorischen Unterricht erfolgt in 2000 Lektionen.
+# 8. Abschnitt: Qualifikationsverfahren
 
-Davon entfallen auf den Sportunterricht 240 Lektionen.
-3 Die
+###### Art. 17[^21] Zulassung
 
-überbetrieblichen Kurse umfassen insgesamt mindestens 12 und höchstens
-16 Tage zu 8 Stunden. Im letzten Semester der beruflichen Grundbildung finden
-keine überbetrieblichen Kurse mehr statt.
-Art. 9
+Zu den Qualifikationsverfahren wird zugelassen, wer:
 
-Unterrichtssprache
+- a.
+  die berufliche Grundbildung erworben hat:
+  - 1. nach den Bestimmungen dieser Verordnung,
+  - 2. in einer vom Kanton dafür zugelassenen Bildungsinstitution, oder
+  - 3.
+    ausserhalb eines geregelten Bildungsganges und:
+    - – die nach Artikel 32 BBV erforderliche Erfahrung erworben hat
+    - – von dieser beruflichen Erfahrung mindestens 4 Jahre im Bereich der Drogistin und des Drogisten EFZ erworben hat und
+    - – glaubhaft macht, den Anforderungen der jeweiligen Qualifikationsverfahren gewachsen zu sein; und
+- b. das Zertifikat zum Nachweis des erforderlichen Grundwissens gemäss der Verordnung des EDI vom 28. Juni 2005[^22] über die erforderliche Sachkenntnis zur Abgabe bestimmter gefährlicher Stoffe und Zubereitungen erworben hat.
 
-1 Unterrichtssprache ist in der Regel die Landessprache des Schulortes.
-2 Zweisprachiger Unterricht in der Landessprache des Schulortes und in einer weite-
+###### Art. 18 Gegenstand der Qualifikationsverfahren
 
-ren Landessprache oder in Englisch ist empfohlen.
-3 Die Kantone können andere Unterrichtssprachen zulassen.
+In den Qualifikationsverfahren ist nachzuweisen, dass die Handlungskompetenzen nach den Artikeln 4–6 erworben worden sind.
 
-5. Abschnitt: Bildungsplan und Allgemeinbildung
-Art. 10
+###### Art. 19 Umfang und Durchführung des Qualifikationsverfahrens <br>mit Abschlussprüfung
 
-Bildungsplan
+<sup>1</sup>
 
-1 Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan vor, der von der
+Im Qualifikationsverfahren mit Abschlussprüfung werden die nachstehenden Qualifikationsbereiche wie folgt geprüft:
 
-verantwortlichen Organisation der Arbeitswelt erarbeitet und vom SBFI genehmigt
-ist.
-2 Der Bildungsplan führt die Handlungskompetenzen nach den Artikeln 4–6 wie
+- a. Praktische Arbeit, als vorgegebene praktische Arbeit (VPA) im Umfang von 1–2 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden.
+- b. Berufskenntnisse, im Umfang von 4 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person wird schriftlich oder sowohl schriftlich wie mündlich befragt. Wird eine mündliche Prüfung durchgeführt, so dauert diese höchstens 1 Stunde.
+- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^23] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
-folgt näher aus:
+<sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
-4
+###### Art. 20 Bestehen, Notenberechnung, Notengewichtung
 
-a.
+<sup>1</sup>
 
-Er begründet sie in ihrer Wichtigkeit für die berufliche Grundbildung.
+Das Qualifikationsverfahren mit Abschlussprüfung ist bestanden, wenn:
 
-b.
+- a. der Qualifikationsbereich «praktische Arbeit» mit der Note 4 oder höher bewertet wird;
+- b. das Mittel aus der Summe der Note des Qualifikationsbereichs «Berufskenntnisse» und der Note für den berufskundlichen Unterricht die Note 4 oder höher ergibt; und
+- c. die Gesamtnote 4 oder höher erreicht wird.
 
-Er bestimmt, welches Verhalten in bestimmten Handlungssituationen am
-Arbeitsplatz erwartet wird.
+<sup>2</sup>
 
-c.
+Die Gesamtnote ist das auf eine Dezimalstelle gerundete Mittel aus der Summe der gewichteten Noten der einzelnen Qualifikationsbereiche der Abschlussprüfung sowie der gewichteten Erfahrungsnote. Dabei gelten die folgenden Gewichtungen:
 
-Er differenziert sie in konkrete Leistungsziele aus.
+- a. praktische Arbeit: 30 %;
+- b. Berufskenntnisse: 20 %;
+- c. Allgemeinbildung: 20 %;
+- d. Erfahrungsnote: 30 %.
 
-d.
+<sup>3</sup>
 
-Er bezieht sie konsistent auf die Qualifikationsverfahren und beschreibt deren System.
+Die Erfahrungsnote ist das auf eine Dezimalstelle gerundete Mittel aus der Summe der folgenden Noten mit nachstehender Gewichtung:
 
-Berufliche Grundbildung Drogistin/Drogist mit EFZ. V des SBFI
+- a. Note für den berufskundlichen Unterricht: doppelt;
+- b. Note für die überbetrieblichen Kurse: einfach.
 
-412.101.221.36
+<sup>4</sup> Die Note für den berufskundlichen Unterricht ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe aller Semesterzeugnisnoten des berufskundlichen Unterrichts.
 
-3 Der Bildungsplan legt überdies fest:
+<sup>5</sup> Die Note für die überbetrieblichen Kurse ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe der drei benoteten Kompetenznachweise.[^24]
 
-a.
+###### Art. 21 Wiederholungen
 
-die curriculare Gliederung der beruflichen Grundbildung;
+<sup>1</sup> Die Wiederholung des Qualifikationsverfahrens richtet sich nach Artikel 33 BBV. Muss ein Qualifikationsbereich wiederholt werden, so ist er in seiner Gesamtheit zu wiederholen.
 
-b.
+<sup>2</sup> Wird die Abschlussprüfung ohne erneuten Besuch der Berufsfachschule wiederholt, so wird die bisherige Note beibehalten. Wird der berufskundliche Unterricht während mindestens 2 Semestern wiederholt, so zählen für die Berechnung der Erfahrungsnote nur die neuen Noten.
 
-die Aufteilung der überbetrieblichen Kurse über die Dauer der Grundbildung
-und ihre Organisation;
+<sup>3</sup> Wird die Abschlussprüfung ohne erneuten Besuch von überbetrieblichen Kursen wiederholt, so wird die bisherige Note beibehalten. Werden die letzten zwei bewerteten überbetrieblichen Kurse wiederholt, so zählen für die Berechnung der Erfahrungsnote nur die neuen Noten.
 
-c.
+###### Art. 22 Spezialfall
 
-die Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz.
+<sup>1</sup> Hat eine lernende Person die Vorbildung ausserhalb der geregelten beruflichen Grundbildung erworben und die Abschlussprüfung nach dieser Verordnung absolviert, so entfällt die Erfahrungsnote.
 
-4 Der Bildungsplan führt das für die Abgabe besonders gefährlicher Stoffe und
+<sup>2</sup>
 
-Zubereitungen erforderliche Grundwissen nach Anhang 1 der Verordnung des EDI
-vom 28. Juni 20056 über die erforderliche Sachkenntnis zur Abgabe besonders
-gefährlicher Stoffe und Zubereitungen aus.
-5 Dem Bildungsplan angefügt ist die Liste der Unterlagen zur Umsetzung der beruf-
+Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewichtet:
 
-lichen Grundbildung mit Titel, Datum und Bezugsquelle.
-Art. 11
+- a. praktische Arbeit: 50 %;
+- b. Berufskenntnisse: 30 %;
+- c. Allgemeinbildung: 20 %.
 
-Allgemeinbildung
+# 9. Abschnitt: Ausweise und Titel
 
-Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April
-20067 über die Mindestvorschriften für die Allgemeinbildung in der beruflichen
-Grundbildung.
+###### Art. 23
 
-6. Abschnitt:
-Anforderungen an die Anbieter der betrieblich organisierten
-Grundbildung
-Art. 12
+<sup>1</sup> Wer ein Qualifikationsverfahren erfolgreich durchlaufen hat, erhält das eidgenössische Fähigkeitszeugnis EFZ.
 
-Fachliche Mindestanforderungen an Berufsbildnerinnen
-und Berufsbildner
+<sup>2</sup> Das Fähigkeitszeugnis berechtigt, den gesetzlich geschützten Titel «Drogistin EFZ»/«Drogist EFZ» zu führen.
 
-Die fachlichen Mindestanforderungen im Sinne von Artikel 44 Absatz 1 Buchstaben a und b BBV an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über
-eine der folgenden Qualifikationen verfügt:
+<sup>3</sup>
 
-6
-7
+Ist das Fähigkeitszeugnis mittels Qualifikationsverfahren mit Abschlussprüfung erworben worden, so werden im Notenausweis aufgeführt:
 
-a.
+- a. die Gesamtnote;
+- b. die Noten jedes Qualifikationsbereichs der Abschlussprüfung sowie, unter dem Vorbehalt von Artikel 22 Absatz 1, die Erfahrungsnote.
 
-Drogistin EFZ/Drogist EFZ mit mindestens 2 Jahren beruflicher Praxis im
-Lehrgebiet;
+# 10. Abschnitt:[^25] Qualitätsentwicklung und Organisation
 
-b.
+###### Art. 24
 
-gelernte Drogistin/gelernter Drogist mit mindestens 2 Jahren beruflicher
-Praxis im Lehrgebiet;
+<sup>1</sup>
 
-c.
+Die Schweizerische Kommission für Berufsentwicklung und Qualität fürDrogistinnen und Drogisten EFZ setzt sich zusammen aus:
 
-eidgenössisches Fähigkeitszeugnis eines verwandten Berufs mit den notwendigen Berufskenntnissen im Bereich der Drogistin EFZ/des Drogisten
-EFZ und mit mindestens 3 Jahren beruflicher Praxis im Lehrgebiet;
+- a. drei bis fünf Vertreterinnen oder Vertretern des Schweizerischen Drogistenverbandes;
+- b. drei Vertreterinnen oder Vertretern der Fachlehrerschaft;
+- c. je mindestens einer Vertreterin oder einem Vertreter des Bundes und der Kantone.
 
-d.
+<sup>2</sup>
 
-einschlägiger Abschluss der höheren Berufsbildung.
+Für die Zusammensetzung gilt überdies:
 
-SR 813.131.21
-SR 412.101.241
+- a. Eine paritätische Vertretung beider Geschlechter ist anzustreben.
+- b. Die Sprachregionen müssen gebührend vertreten sein.
 
-5
+<sup>3</sup> Die Kommission konstituiert sich selbst.
 
-412.101.221.36
-Art. 13
+<sup>4</sup>
 
-Berufsbildung
+Sie hat insbesondere folgende Aufgaben:
 
-Höchstzahl der Lernenden
+- a. Sie überprüft diese Verordnung und den Bildungsplan mindestens alle fünf Jahre auf wirtschaftliche, technologische, ökologische und didaktische Entwicklungen; dabei berücksichtigt sie allfällige neue organisatorische Aspekte der beruflichen Grundbildung.
+- b. Beobachtet sie Entwicklungen, die eine Änderung dieser Verordnung erfordern, so ersucht sie die zuständige Organisation der Arbeitswelt, dem SBFI die entsprechende Änderung zu beantragen.
+- c. Beobachtet sie Entwicklungen, die eine Anpassung des Bildungsplans erfordern, so stellt sie der zuständigen Organisation der Arbeitswelt Antrag auf Anpassung des Bildungsplans.
+- d. Sie nimmt Stellung zu den Instrumenten zur Sicherstellung und Umsetzung der beruflichen Grundbildung sowie zur Förderung der Qualität, insbesondere zu den Ausführungsbestimmungen zum Qualifikationsverfahren mit Abschlussprüfung.
 
-1 In einem Betrieb darf eine lernende Person ausgebildet werden, wenn:
+# 11. Abschnitt: Schlussbestimmungen
 
-a.
+###### Art. 25 Aufhebung bisherigen Rechts
 
-eine entsprechend qualifizierte Berufsbildnerin oder ein entsprechend qualifizierter Berufsbildner zu 100 Prozent beschäftigt wird; oder
+<sup>1</sup>
 
-b.
+Es werden aufgehoben:
 
-zwei entsprechend qualifizierte Berufsbildnerinnen oder entsprechend qualifizierte Berufsbildner zu je mindestens 60 Prozent beschäftigt werden.
+- a. das Reglement vom 20. März 1996[^26] über die Ausbildung und die Lehrabschlussprüfung des Drogisten/der Drogistin;
+- b. der Lehrplan vom 20. März 1996[^27] für den beruflichen Unterricht des Drogisten/der Drogistin.
 
-2 Tritt eine lernende Person in das letzte Jahr der beruflichen Grundbildung ein, so
+<sup>2</sup> Die Genehmigung des Reglements vom 29. September 1998 über die Einführungskurse für den Drogisten/die Drogistin wird widerrufen.
 
-kann eine weitere lernende Person ihre Bildung beginnen.
-3 Mit jeder zusätzlichen Beschäftigung einer Fachkraft zu 100 Prozent oder von
+###### Art. 26 Übergangsbestimmungen
 
-2 Fachkräften zu je mindestens 60 Prozent darf eine weitere lernende Person im
-Betrieb ausgebildet werden.
-4 Als Fachkraft gilt, wer über ein eidgenössisches Fähigkeitszeugnis im Fachbereich
+<sup>1</sup> Lernende, die ihre Bildung als Drogistin/Drogist vor dem 1. Januar 2011 begonnen haben, schliessen sie nach bisherigem Recht ab.
 
-der lernenden Person oder über eine gleichwertige Qualifikation verfügt.
-5 In besonderen Fällen kann die kantonale Behörde einem Betrieb, der seit mehreren
+<sup>2</sup> Wer die Lehrabschlussprüfung für Drogistin/Drogist bis zum 31. Dezember 2016 wiederholt, kann verlangen, nach bisherigem Recht beurteilt zu werden.
 
-Jahren Lernende mit überdurchschnittlichem Erfolg ausgebildet hat, die Überschreitung der Höchstzahl der Lernenden bewilligen.
+###### Art. 26a[^28] Übergangsbestimmungen zur Änderung vom 20. Mai 2020
 
-7. Abschnitt: Lern- und Leistungsdokumentation
-Art. 14
+<sup>1</sup> Berufsbildnerinnen und Berufsbildner nach Artikel 12 Buchstabe c, die im Zeitpunkt des Inkrafttretens der Änderung vom 20. Mai 2020 bereits im Besitz einer gültigen Ausbildungsbewilligung sind, dürfen weiterhin als Berufsbildnerin oder Berufsbildner tätig sein.
 
-Im Betrieb
+<sup>2</sup> Artikel 17 Buchstabe b kommt ab dem 1. Januar 2024 zur Anwendung.
 
-1 Die lernende Person führt eine Lerndokumentation, in der sie laufend alle wesent-
+<sup>3</sup> Für Lernende, die ihre Bildung als Drogistin oder Drogist EFZ vor dem 1. Januar 2020 begonnen haben, gelten die Voraussetzungen für die Zulassung zu den Qualifikationsverfahren (Art. 17) nach bisherigem Recht, längstens jedoch bis zum 31. Dezember 2025.
 
-lichen Arbeiten, die erworbenen Fähigkeiten und ihre Erfahrungen im Betrieb festhält.
-2 Die
+###### Art. 27 Inkrafttreten
 
-Berufsbildnerin oder der Berufsbildner kontrolliert und unterzeichnet die
-Lerndokumentation einmal pro Semester. Sie oder er bespricht sie mindestens einmal pro Semester mit der lernenden Person.
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2011 in Kraft.
 
-3 Sie oder er hält am Ende jedes Semesters den Bildungsstand der lernenden Person
+<sup>2</sup> Die Bestimmungen über Qualifikationsverfahren, Ausweise und Titel (Artikel 17–23) treten am 1. Januar 2015 in Kraft.
 
-in einem Bildungsbericht fest.
-Art. 15
-
-In der schulischen Bildung und in der schulisch organisierten
-Grundbildung
-
-Die Anbieter der schulischen Bildung und die Anbieter schulisch organisierter
-Grundbildungen dokumentieren die Leistungen der Lernenden in den unterrichteten
-Bereichen und stellen ihnen am Ende jedes Semesters ein Zeugnis aus.
-Art. 16
-
-Im überbetrieblichen Kurs
-
-1 Die Anbieter der überbetrieblichen Kurse dokumentieren die Leistungen der Ler-
-
-nenden in der Form von Kompetenznachweisen nach den Ausführungen des Bildungsplans.
-
-6
-
-Berufliche Grundbildung Drogistin/Drogist mit EFZ. V des SBFI
-
-412.101.221.36
-
-2 Diese Kompetenznachweise werden in Noten ausgedrückt und fliessen ein in die
-
-Berechnung der Erfahrungsnote nach Artikel 20 Absatz 3.
-
-8. Abschnitt: Qualifikationsverfahren
-Art. 17
-
-Zulassung
-
-Zu den Qualifikationsverfahren wird zugelassen, wer die berufliche Grundbildung
-erworben hat:
-a.
-
-nach den Bestimmungen dieser Verordnung;
-
-b.
-
-in einer vom Kanton dafür zugelassenen Bildungsinstitution; oder
-
-c.
-
-ausserhalb eines geregelten Bildungsganges und:
-1. die nach Artikel 32 BBV erforderliche Erfahrung erworben hat,
-2. von dieser beruflichen Erfahrung mindestens 4 Jahre im Bereich der
-Drogistin EFZ/des Drogisten EFZ erworben hat,
-3. glaubhaft macht, den Anforderungen der Abschlussprüfung (Artikel 19)
-gewachsen zu sein.
-
-Art. 18
-
-Gegenstand der Qualifikationsverfahren
-
-In den Qualifikationsverfahren ist nachzuweisen, dass die Handlungskompetenzen
-nach den Artikeln 4–6 erworben worden sind.
-Art. 19
-
-Umfang und Durchführung des Qualifikationsverfahrens
-mit Abschlussprüfung
-
-1 Im
-
-Qualifikationsverfahren mit Abschlussprüfung werden die nachstehenden
-Qualifikationsbereiche wie folgt geprüft:
-
-8
-
-a.
-
-Praktische Arbeit, als vorgegebene praktische Arbeit (VPA) im Umfang von
-1–2 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen
-Grundbildung geprüft. Die lernende Person muss zeigen, dass sie fähig ist,
-die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden.
-
-b.
-
-Berufskenntnisse, im Umfang von 4 Stunden. Dieser Qualifikationsbereich
-wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person
-wird schriftlich oder sowohl schriftlich wie mündlich befragt. Wird eine
-mündliche Prüfung durchgeführt, so dauert diese höchstens 1 Stunde.
-
-c.
-
-Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 20068 über die Mindestvorschriften für die
-Allgemeinbildung in der beruflichen Grundbildung.
-
-SR 412.101.241
-
-7
-
-412.101.221.36
-
-Berufsbildung
-
-2 In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen
-
-oder -experten die Leistungen.
-Art. 20
-
-Bestehen, Notenberechnung, Notengewichtung
-
-1 Das Qualifikationsverfahren mit Abschlussprüfung ist bestanden, wenn:
-
-a.
-
-der Qualifikationsbereich «praktische Arbeit» mit der Note 4 oder höher
-bewertet wird;
-
-b.
-
-das Mittel aus der Summe der Note des Qualifikationsbereichs «Berufskenntnisse» und der Note für den berufskundlichen Unterricht die Note 4
-oder höher ergibt; und
-
-c.
-
-die Gesamtnote 4 oder höher erreicht wird.
-
-2 Die Gesamtnote ist das auf eine Dezimalstelle gerundete Mittel aus der Summe der
-
-gewichteten Noten der einzelnen Qualifikationsbereiche der Abschlussprüfung
-sowie der gewichteten Erfahrungsnote. Dabei gelten die folgenden Gewichtungen:
-a.
-
-praktische Arbeit: 30 %;
-
-b.
-
-Berufskenntnisse: 20 %;
-
-c.
-
-Allgemeinbildung: 20 %;
-
-d.
-
-Erfahrungsnote: 30 %.
-
-3 Die Erfahrungsnote ist das auf eine Dezimalstelle gerundete Mittel aus der Summe
-
-der folgenden Noten mit nachstehender Gewichtung:
-a.
-
-Note für den berufskundlichen Unterricht: doppelt;
-
-b.
-
-Note für die überbetrieblichen Kurse: einfach.
-
-4 Die Note für den berufskundlichen Unterricht ist das auf eine ganze oder halbe
-
-Note gerundete Mittel aus der Summe aller Semesterzeugnisnoten des berufskundlichen Unterrichts.
-5 Die Note für die überbetrieblichen Kurse ist das auf eine ganze oder halbe Note
-
-gerundete Mittel aus der Summe der benoteten Kompetenznachweise.
-Art. 21
-
-Wiederholungen
-
-1 Die Wiederholung des Qualifikationsverfahrens richtet sich nach Artikel 33 BBV.
-
-Muss ein Qualifikationsbereich wiederholt werden, so ist er in seiner Gesamtheit zu
-wiederholen.
-2 Wird die Abschlussprüfung ohne erneuten Besuch der Berufsfachschule wieder-
-
-holt, so wird die bisherige Note beibehalten. Wird der berufskundliche Unterricht
-während mindestens 2 Semestern wiederholt, so zählen für die Berechnung der
-Erfahrungsnote nur die neuen Noten.
-3 Wird die Abschlussprüfung ohne erneuten Besuch von überbetrieblichen Kursen
-
-wiederholt, so wird die bisherige Note beibehalten. Werden die letzten zwei bewerteten überbetrieblichen Kurse wiederholt, so zählen für die Berechnung der Erfahrungsnote nur die neuen Noten.
-8
-
-Berufliche Grundbildung Drogistin/Drogist mit EFZ. V des SBFI
-
-Art. 22
-
-412.101.221.36
-
-Spezialfall
-
-1 Hat eine lernende Person die Vorbildung ausserhalb der geregelten beruflichen
-
-Grundbildung erworben und die Abschlussprüfung nach dieser Verordnung absolviert, so entfällt die Erfahrungsnote.
-2 Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewich-
-
-tet:
-a.
-
-praktische Arbeit: 50 %;
-
-b.
-
-Berufskenntnisse: 30 %;
-
-c.
-
-Allgemeinbildung: 20 %.
-
-9. Abschnitt: Ausweise und Titel
-Art. 23
-1 Wer ein Qualifikationsverfahren erfolgreich durchlaufen hat, erhält das eidgenössische Fähigkeitszeugnis EFZ.
-2 Das
-
-Fähigkeitszeugnis berechtigt, den gesetzlich geschützten Titel «Drogistin
-EFZ»/«Drogist EFZ» zu führen.
-
-3 Ist das Fähigkeitszeugnis mittels Qualifikationsverfahren mit Abschlussprüfung
-
-erworben worden, so werden im Notenausweis aufgeführt:
-a.
-
-die Gesamtnote;
-
-b.
-
-die Noten jedes Qualifikationsbereichs der Abschlussprüfung sowie, unter
-dem Vorbehalt von Artikel 22 Absatz 1, die Erfahrungsnote.
-
-10. Abschnitt:
-Schweizerische Kommission für Berufsentwicklung und Qualität
-Art. 24
-1 Die Schweizerische Kommission für Berufsentwicklung und Qualität setzt sich
-
-zusammen aus:
-a.
-
-3–5 Vertreterinnen oder Vertretern des Schweizerischen Drogistenverbandes;
-
-b.
-
-3 Vertreterinnen oder Vertretern der Fachlehrerschaft;
-
-c.
-
-je mindestens 1 Vertreterin oder 1 Vertreter des Bundes und der Kantone.
-
-2 Die Sprachregionen müssen gebührend vertreten sein.
-3 Die Kommission konstituiert sich selbst.
-
-9
-
-412.101.221.36
-
-Berufsbildung
-
-4 Die Kommission hat folgende Aufgaben:
-
-a.
-
-Sie passt den Bildungsplan nach Artikel 10 den wirtschaftlichen, technologischen, ökologischen und didaktischen Entwicklungen laufend, mindestens
-aber alle 5 Jahre an. Dabei trägt sie allfälligen neuen organisatorischen Aspekten der beruflichen Grundbildung Rechnung. Die Anpassungen bedürfen
-der Zustimmung der Vertreterinnen und Vertreter des Bundes und der Kantone sowie der Genehmigung durch das SBFI.
-
-b.
-
-Sie beantragt dem SBFI Änderungen dieser Verordnung, sofern die beobachteten Entwicklungen die Regelungen dieser Verordnung, namentlich die
-Handlungskompetenzen nach den Artikeln 4–6, betreffen.
-
-11. Abschnitt: Schlussbestimmungen
-Art. 25
-
-Aufhebung bisherigen Rechts
-
-1 Es werden aufgehoben:
-
-a.
-
-das Reglement vom 20. März 19969 über die Ausbildung und die Lehrabschlussprüfung des Drogisten/der Drogistin;
-
-b.
-
-der Lehrplan vom 20. März 199610 für den beruflichen Unterricht des Drogisten/der Drogistin.
-
-2 Die Genehmigung des Reglements vom 29. September 1998 über die Einführungs-
-
-kurse für den Drogisten/die Drogistin wird widerrufen.
-Art. 26
-
-Übergangsbestimmungen
-
-1 Lernende, die ihre Bildung als Drogistin/Drogist vor dem 1. Januar 2011 begonnen
-
-haben, schliessen sie nach bisherigem Recht ab.
-2 Wer die Lehrabschlussprüfung für Drogistin/Drogist bis zum 31. Dezember 2016
-
-wiederholt, kann verlangen, nach bisherigem Recht beurteilt zu werden.
-Art. 27
-
-Inkrafttreten
-
-1 Diese Verordnung tritt am 1. Januar 2011 in Kraft.
-2 Die Bestimmungen über Qualifikationsverfahren, Ausweise und Titel (Artikel 17–
-
-23) treten am 1. Januar 2015 in Kraft.
-
-9
-10
-
-10
-
-BBl 1996 1418
-BBl 1996 1418
+[^1]: SR 412.10
+[^2]: SR 412.101
+[^3]: SR 822.115
+[^4]: Fassung gemäss Ziff. I 98 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^5]: Fassung gemäss Ziff. II 98 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^6]: Fassung gemäss Ziff. I der V des SBFI vom 20. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2129).
+[^7]: Der Bildungsplan vom 20. Mai 2020 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter www.bvz.admin.ch > Berufe A–Z.
+[^8]: SR 813.11
+[^9]: SR 813.131.21
+[^10]: SR 412.101.241
+[^11]: Fassung gemäss Ziff. I der V des SBFI vom 20. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2129).
+[^12]: Fassung gemäss Ziff. I der V des SBFI vom 20. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2129).
+[^13]: Fassung gemäss Ziff. I der V des SBFI vom 20. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2129).
+[^14]: Fassung gemäss Ziff. I der V des SBFI vom 20. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2129).
+[^15]: Fassung gemäss Ziff. I der V des SBFI vom 20. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2129).
+[^16]: Fassung gemäss Ziff. I der V des SBFI vom 20. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2129).
+[^17]: Fassung gemäss Ziff. I der V des SBFI vom 20. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2129).
+[^18]: Eingefügt durch Ziff. I der V des SBFI vom 20. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2129).
+[^19]: Fassung gemäss Ziff. I der V des SBFI vom 20. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2129).
+[^20]: Fassung gemäss Ziff. I der V des SBFI vom 20. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2129).
+[^21]: Fassung gemäss Ziff. I der V des SBFI vom 20. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2129).
+[^22]: SR 813.131.21
+[^23]: SR 412.101.241
+[^24]: Fassung gemäss Ziff. I der V des SBFI vom 20. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2129).
+[^25]: Fassung gemäss Ziff. I der V des SBFI vom 20. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2129).
+[^26]: BBl 1996 1418
+[^27]: BBl 1996 1418
+[^28]: Eingefügt durch Ziff. I der V des SBFI vom 20. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2129).
