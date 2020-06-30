@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "730.511"
 title: "Ausführungsbestimmungen über die Benützung der kantonalen Gebäude und Anlagen"
 lang: "de"
-version: "2012-02-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/730.511/versions/608/show_as_json"
+version: "2020-07-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/730.511/versions/1442/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13869"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über die Benützung der kantonalen Gebäude und Anlagen
 
-vom 20.12.2011 (Stand 01.02.2012)
+vom 20.12.2011 (Stand 01.07.2020)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -25,7 +25,7 @@ beschliesst:
 
 ###### Art. 1 Zweck und Geltungsbereich
 
-<sup>1</sup> Diese Ausführungsbestimmungen regeln die Benützung der kantonalen Gebäude und Anlagen.
+<sup>1</sup> Diese Ausführungsbestimmungen regeln die Benützung der kantonalen Gebäude und Anlagen. Die Benützung der Parkplätze des Kantons wird in gesonderten Ausführungsbestimmungen[^4] geregelt. \*
 
 <sup>2</sup> Als kantonale Gebäude und Anlagen (Sportanlagen und dgl.) im Sinne dieser Ausführungsbestimmungen gelten Bauten samt deren Umschwung und Anlagen im Eigentum des Kantons und solche, über deren Benützung der Kanton bestimmen kann.
 
@@ -79,7 +79,7 @@ beschliesst:
 
 ###### Art. 7 Änderung bisherigen Rechts
 
-<sup>1</sup> ...[^4]
+<sup>1</sup> ...[^5]
 
 ###### Art. 8 Übergangsbestimmung
 
@@ -89,6 +89,16 @@ beschliesst:
 
 <sup>1</sup> Diese Ausführungsbestimmungen treten am 1. Februar 2012 in Kraft.
 
+**Informationen zum Erlass**
+
+Ursprüngliche Fundstelle: OGS 2012, 2
+
+Ursprüngliches Inkrafttreten: 1. Februar 2012
+
+Geändert durch
+
+- AB über die Benützung von Parkplätzen des Kantons vom 22. Oktober 2012 (OGS 2019, 49), in Kraft seit 1. Juli 2020 (OGS 2020, 23)
+
 OGS 2012, 2
 
 # Änderungstabelle - Nach Beschluss
@@ -96,14 +106,17 @@ OGS 2012, 2
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 20.12.2011 | 01.02.2012 | Erlass | Erstfassung | OGS 2012, 2 |
+| 22.10.2019 | 01.07.2020 | Art. 1 Abs. 1 | geändert | OGS 2019, 49 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 20.12.2011 | 01.02.2012 | Erstfassung | OGS 2012, 2 |
+| Art. 1 Abs. 1 | 22.10.2019 | 01.07.2020 | geändert | OGS 2019, 49 |
 
 [^1]: GDB 101.0
 [^2]: GDB 133.11
 [^3]: GDB 643.1
-[^4]: Die Änderung bisherigen Rechts ist im entsprechenden Erlass nachgeführt und kann unter OGS 2012, 2 konsultiert werden
+[^4]: GDB 720.115
+[^5]: Die Änderung bisherigen Rechts ist im entsprechenden Erlass nachgeführt und kann unter OGS 2012, 2 konsultiert werden
