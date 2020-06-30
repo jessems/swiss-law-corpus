@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.0.1"
 title: "Gesundheitsgesetz"
 lang: "fr"
-version: "2020-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.0.1/versions/6305/show_as_json"
+version: "2020-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.0.1/versions/7213/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4991"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur la santé
 
 (LSan)
 
-du 16.11.1999 (version entrée en vigueur le 01.01.2020)
+du 16.11.1999 (version entrée en vigueur le 01.07.2020)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -749,13 +749,14 @@ Décrète:
 
 <sup>2</sup> …
 
-###### Art. 90a Secret professionnel – Obligations et droits d'aviser
+###### Art. 90a Secret professionnel – Obligation et droit d'aviser
 
 <sup>1</sup> Les professionnels de la santé sont tenus d'aviser immédiatement les autorités compétentes en matière de poursuite pénale de tout décès extraordinaire constaté dans l'exercice de leur profession.
 
 <sup>2</sup> Ils sont habilités, en dépit du secret professionnel:
 
 - a) à informer les autorités de poursuite pénale de tout fait permettant de conclure à un crime ou à un délit contre la vie ou l'intégrité corporelle, l'intégrité sexuelle ou la santé publique;
+- a1) à informer la police de toute menace concrète susceptible de porter gravement atteinte à l'intégrité physique, psychique ou sexuelle de tiers au sens de l'article 30f de la loi du 15 novembre 1990 sur la Police cantonale;
 - b) à informer la police de la présence d'une personne disparue ou en fuite dans leurs locaux ou à fournir des indications permettant de la retrouver.
 
 <sup>3</sup> Sont en outre réservées d'autres dispositions du droit fédéral et cantonal concernant l'obligation ou le droit d'informer une autorité ou de témoigner en justice.
@@ -1454,6 +1455,8 @@ BL/AGS 1999 f 430 / d 439
 | 30.03.2018 | Art. 94 | modifié | 01.01.2018 | 2017_098a |
 | 30.03.2018 | Art. 98 | modifié | 01.01.2018 | 2017_098a |
 | 30.03.2018 | Art. 105 | modifié | 01.01.2018 | 2017_098a |
+| 16.10.2019 | Art. 90a | titre modifié | 01.07.2020 | 2019_082 |
+| 16.10.2019 | Art. 90a al. 2, a1) | introduit | 01.07.2020 | 2019_082 |
 
 # Tableau des modifications – Par article
 
@@ -1564,6 +1567,8 @@ BL/AGS 1999 f 430 / d 439
 | Art. 90 | modifié | 08.05.2009 | 01.04.2010 | 2009_051 |
 | Art. 90a | introduit | 08.05.2009 | 01.04.2010 | 2009_051 |
 | Art. 90a | modifié | 16.11.2017 | 01.01.2018 | 2017_098 |
+| Art. 90a | titre modifié | 16.10.2019 | 01.07.2020 | 2019_082 |
+| Art. 90a al. 2, a1) | introduit | 16.10.2019 | 01.07.2020 | 2019_082 |
 | Art. 91 | modifié | 08.05.2009 | 01.04.2010 | 2009_051 |
 | Art. 92 | modifié | 08.05.2009 | 01.04.2010 | 2009_051 |
 | Art. 94 | modifié | 08.05.2009 | 01.04.2010 | 2009_051 |
@@ -1636,5 +1641,5 @@ BL/AGS 1999 f 430 / d 439
 | Art. 131 | abrogé | 16.11.2017 | 01.01.2018 | 2017_098 |
 
 [^1]: Actuellement: Direction de la santé et des affaires sociales.
-[^2]: Actuellement: Direction de la sécurité et de la justice.
+[^2]: Actuellement: Direction de la sécurité, de la justice et du sport.
 [^3]: Date d'entrée en vigueur: 1<sup>er</sup> janvier 2001 (ACE 20.03.2000).
