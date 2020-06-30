@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "821.0.1"
 title: "Gesundheitsgesetz"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/21903/fr"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/220422/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4991"
 format: "pdf"
 ---
 
 821.0.1
 Loi sur la santé (LSan)
-du 16.11.1999 (version entrée en vigueur le 01.01.2020)
+du 16.11.1999 (version entrée en vigueur le 01.07.2020)
 
 Le Grand Conseil du canton de Fribourg
 Vu le message du Conseil d'Etat du 23 mars 1999;
@@ -1290,7 +1290,7 @@ lui-même ou la patiente elle-même ou, pour justes motifs, par décision de la
 Direction sur le préavis du ou de la médecin cantonal-e.
 2
 …
-Art. 90a Secret professionnel – Obligations et droits d'aviser
+Art. 90a Secret professionnel – Obligation et droit d'aviser
 1
 Les professionnels de la santé sont tenus d'aviser immédiatement les autorités compétentes en matière de poursuite pénale de tout décès extraordinaire
 constaté dans l'exercice de leur profession.
@@ -1299,8 +1299,8 @@ Ils sont habilités, en dépit du secret professionnel:
 a) à informer les autorités de poursuite pénale de tout fait permettant de
 conclure à un crime ou à un délit contre la vie ou l'intégrité corporelle,
 l'intégrité sexuelle ou la santé publique;
-b) à informer la police de la présence d'une personne disparue ou en fuite
-dans leurs locaux ou à fournir des indications permettant de la retrouver.
+a1) à informer la police de toute menace concrète susceptible de porter gravement atteinte à l'intégrité physique, psychique ou sexuelle de tiers au
+sens de l'article 30f de la loi du 15 novembre 1990 sur la Police cantonale;
 
 27
 
@@ -1308,11 +1308,14 @@ dans leurs locaux ou à fournir des indications permettant de la retrouver.
 
 Santé – L
 
+b)
+
+à informer la police de la présence d'une personne disparue ou en fuite
+dans leurs locaux ou à fournir des indications permettant de la retrouver.
+3
 Sont en outre réservées d'autres dispositions du droit fédéral et cantonal
 concernant l'obligation ou le droit d'informer une autorité ou de témoigner en
 justice.
-3
-
 Art. 91
 Publicité et utilisation de dénomination professionnelle
 1
@@ -1342,11 +1345,6 @@ Par cabinet de groupe, on entend la pratique indépendante, mais en commun, d'un
 2
 Tous les professionnels de la santé qui pratiquent dans un cabinet de groupe
 doivent être au bénéfice d'une autorisation de pratique.
-Art. 94
-Remplacements
-1
-La Direction peut autoriser les professionnels de la santé à se faire remplacer temporairement, notamment pour cause de formation continue, vacances,
-service militaire, congé de maternité ou pour raison de santé. La personne assurant le remplacement doit avoir l'autorisation de pratiquer la même profession.
 
 28
 
@@ -1354,12 +1352,16 @@ service militaire, congé de maternité ou pour raison de santé. La personne as
 
 Santé – L
 
+Art. 94
+Remplacements
+1
+La Direction peut autoriser les professionnels de la santé à se faire remplacer temporairement, notamment pour cause de formation continue, vacances,
+service militaire, congé de maternité ou pour raison de santé. La personne assurant le remplacement doit avoir l'autorisation de pratiquer la même profession.
+2
 Lorsqu'un intérêt prépondérant de santé publique l'exige, la Direction peut
 exceptionnellement autoriser un remplacement par une personne qui n'est pas
 au bénéfice de l'autorisation de pratiquer, à la condition qu'elle dispose des
 compétences professionnelles adéquates.
-2
-
 Art. 95
 Service de garde
 1
@@ -1390,18 +1392,17 @@ Art. 96
 
 …
 
-Art. 97
-Contrôle de qualité
-1
-La Direction peut procéder à des contrôles de qualité des professionnels de
-la santé. Elle entend préalablement les associations professionnelles concernées. Elle peut leur déléguer l'exécution de ces contrôles de qualité.
-
 29
 
 821.0.1
 
 Santé – L
 
+Art. 97
+Contrôle de qualité
+1
+La Direction peut procéder à des contrôles de qualité des professionnels de
+la santé. Elle entend préalablement les associations professionnelles concernées. Elle peut leur déléguer l'exécution de ces contrôles de qualité.
 Art. 98
 Ecoles et programmes de formation
 1
@@ -1429,39 +1430,31 @@ soins de manière régulière.
 En fonction de leur mission, les principales catégories d'institutions de santé
 sont les suivantes:
 a) les hôpitaux;
-b)
-c)
-d)
-e)
+b) les établissements pour personnes âgées;
+c) les services de soins à domicile;
+d) les laboratoires d'analyses médicales et les instituts médico-techniques;
+e) les services d'ambulance;
 f)
-g)
-h)
-i)
-j)
-k)
-l)
-
-les établissements pour personnes âgées;
-les services de soins à domicile;
-les laboratoires d'analyses médicales et les instituts médico-techniques;
-les services d'ambulance;
 les centres de recherche avec des personnes;
-les institutions de promotion de la santé et de prévention;
-les institutions de lutte contre les addictions;
+g) les institutions de promotion de la santé et de prévention;
+h) les institutions de lutte contre les addictions;
+i)
 les institutions spécialisées pour personnes handicapées et inadaptées;
-les services sociaux spécialisés offrant des prestations à caractère résidentiel;
-les établissements de cure balnéaire;
-les maisons de naissance;
+j)
 
-m) les établissements de soins ambulatoires.
-3
-…
+les services sociaux spécialisés offrant des prestations à caractère résidentiel;
 30
 
 821.0.1
 
 Santé – L
 
+k) les établissements de cure balnéaire;
+l)
+les maisons de naissance;
+m) les établissements de soins ambulatoires.
+3
+…
 Art. 100 Autorisation d'exploitation – En général
 1
 Afin de protéger la santé des patients et patientes et de la population et de
@@ -1488,6 +1481,13 @@ charge.
 Le Conseil d'Etat définit les conditions concernant l'obligation de s'annoncer
 incombant aux institutions de santé établies dans un autre canton ou à l'étran ger qui ont le droit d'offrir, sans autorisation, leurs prestations dans le canton
 de Fribourg pendant une période limitée (prestataires de services).
+
+31
+
+821.0.1
+
+Santé – L
+
 Art. 100a Autorisation d'exploitation – Cas particuliers
 1
 Si un intérêt prépondérant de santé publique l'exige, la Direction peut soumettre à autorisation l'exploitation d'autres établissements similaires aux catégories visées à l'article 99 ou intermédiaires. Les dispositions de la présente
@@ -1497,12 +1497,6 @@ conditions d'octroi de l'autorisation pouvant toutefois être adaptées en fonct
 La Direction peut désigner des institutions de santé qui ne sont pas tenues
 de requérir une autorisation d'exploitation, à condition qu'elles fassent déjà
 l'objet d'un contrôle adéquat et que la qualité des soins y soit garantie. L'exploitation de telles institutions reste soumise aux autres dispositions de la présente loi.
-31
-
-821.0.1
-
-Santé – L
-
 Art. 101 Durée
 1
 L'autorisation d'exploiter une institution de santé est accordée pour une durée déterminée. Son renouvellement fait l'objet d'une procédure simplifiée.
@@ -1527,7 +1521,12 @@ Art. 105 Devoirs – En général
 Les institutions de santé doivent fournir, de manière continue et personnalisée, les soins qui entrent dans leur mission à toute personne qu'elles prennent
 en charge. Elles ne peuvent, de leur propre initiative, arrêter la prise en
 charge d'une personne que si la continuité des soins est garantie.
-2
+32
+
+821.0.1
+
+Santé – L
+
 Elles doivent, dans l'intérêt des patients et patientes et de la santé de la population, collaborer avec les autres institutions et les professionnels de la santé et fonctionner de manière coordonnée.
 3
 Elles doivent, compte tenu de leur mission et de leurs dimensions, participer
@@ -1538,12 +1537,7 @@ Elles doivent, compte tenu de leur mission et de leurs dimensions, participer
 Elles communiquent régulièrement à la Direction les statistiques établies
 conformément à ses directives, ou à celles d'un organe fédéral ou intercantonal. La Direction peut traiter ces données dans le cadre des tâches qui lui sont
 attribuées. Elle peut notamment les publier de manière agrégée ou nominative.
-
-32
-
-821.0.1
-
-Santé – L
+2
 
 Art. 106 Devoirs – En particulier
 1
@@ -1573,6 +1567,13 @@ La responsabilité des médecins d'hôpitaux publics qui ont le droit de soigner
 des patients et patientes privés est régie, pour le préjudice qu'ils causent à
 ceux-ci, par le droit fédéral. Leur responsabilité à cet égard doit être couverte
 par une assurance.
+
+33
+
+821.0.1
+
+Santé – L
+
 7
 
 Produits thérapeutiques
@@ -1586,13 +1587,7 @@ La création, la transformation et l'exploitation d'une pharmacie publique,
 d'une pharmacie d'hôpital ou d'institution, d'une pharmacie privée d'un ou
 d'une médecin ainsi que d'une droguerie sont soumises à autorisation d'exploitation délivrée par la Direction. Cette autorisation a valeur d'autorisation
 du commerce de détail au sens de la législation fédérale.
-
-33
-
-821.0.1
-
-Santé – L
-
+2
 L'autorisation d'exploitation est délivrée si la pharmacie ou la droguerie:
 a) est dirigée par une ou des personnes responsables qui possèdent les
 titres de formation et autorisations de pratique nécessaires,
@@ -1607,15 +1602,19 @@ l'exploitation durant les absences.
 En outre, les dispositions de la présente loi concernant les institutions de
 santé s'appliquent aux pharmacies et drogueries, à l'exception des articles 99
 à 100a et 105.
-2
-
 Art. 111 Autorisation de fabrication et de mise sur le marché
 1
 La fabrication de médicaments d'après une formule magistrale ou une formule officinale ainsi que leur mise sur le marché ne sont pas soumises à autorisation spécifique. Ces activités font partie de l'autorisation d'exploiter une
 pharmacie publique, une pharmacie d'hôpital ou d'institution, ou une droguerie; elles peuvent toutefois être restreintes en fonction de leur complexité.
 2
 …
-3
+
+34
+
+821.0.1
+
+Santé – L
+
 La fabrication de médicaments d'après une formule propre à l'établissement
 («spécialités de comptoir») ou d'après une formule publiée dans la littérature
 spécialisée ainsi que la mise sur le marché de tels médicaments sont soumises
@@ -1624,12 +1623,7 @@ spécialisée ainsi que la mise sur le marché de tels médicaments sont soumise
 La fabrication de médicaments pour lesquels il est prouvé qu'aucun médicament de substitution et équivalent n'est autorisé ou disponible ainsi que leur
 dispensation ne sont pas soumises à autorisation spécifique. Ces éléments
 font partie de l'autorisation d'exploiter une pharmacie d'hôpital.
-
-34
-
-821.0.1
-
-Santé – L
+3
 
 Art. 112 Remise des médicaments
 1
@@ -1659,12 +1653,6 @@ non soumis à ordonnance, dans les limites du droit fédéral.
 5
 La Direction peut déléguer au ou à la vétérinaire cantonal-e la compétence
 d'octroyer les autorisations dans le domaine de la remise de médicaments vétérinaires.
-Art. 113 Prescription et administration de médicaments
-1
-Seuls les médecins, les médecins dentistes, les chiropraticiens ou chiropraticiennes et les médecins vétérinaires autorisés à pratiquer ont le droit de prescrire et d'administrer des médicaments soumis à ordonnance, dans les limites
-de leurs compétences. Les alinéas 2 et 4 demeurent réservés.
-2
-Les ordonnances médicales sont exécutées par les pharmaciens ou pharmaciennes dans une pharmacie publique.
 
 35
 
@@ -1672,6 +1660,13 @@ Les ordonnances médicales sont exécutées par les pharmaciens ou pharmaciennes
 
 Santé – L
 
+Art. 113 Prescription et administration de médicaments
+1
+Seuls les médecins, les médecins dentistes, les chiropraticiens ou chiropraticiennes et les médecins vétérinaires autorisés à pratiquer ont le droit de prescrire et d'administrer des médicaments soumis à ordonnance, dans les limites
+de leurs compétences. Les alinéas 2 et 4 demeurent réservés.
+2
+Les ordonnances médicales sont exécutées par les pharmaciens ou pharmaciennes dans une pharmacie publique.
+3
 Le Conseil d'Etat fixe les exigences pour l'établissement des ordonnances
 médicales, leur exécution ainsi que leur validation par les pharmaciens ou
 pharmaciennes.
@@ -1684,8 +1679,6 @@ dans les limites de leurs compétences, n'est pas soumise à autorisation spéci
 La Direction est en outre compétente pour régler l'utilisation professionnelle
 de médicaments non soumis à ordonnance par des personnes qui ne sont pas
 autorisées à remettre ou administrer des médicaments.
-3
-
 Art. 114 Vente par correspondance
 1
 La vente par correspondance de médicaments est soumise à autorisation de
@@ -1702,21 +1695,23 @@ Art. 116a Lutte contre l'abus de médicaments
 Les professionnels de la santé doivent, dans leur pratique professionnelle,
 être vigilants à l'égard de toute consommation abusive ou inadéquate de médicaments, en particulier de stupéfiants et substances psychotropes utilisés
 comme tels.
-2
-Le Conseil d'Etat fixe les mesures de lutte contre l'abus de médicaments. Il
-peut notamment prévoir, pour des cas d'abus, des obligations d'annonce et de
-renseignements aux autorités de surveillance ainsi que des limitations de
-prescription et de remise.
-Art. 117 Surveillance du marché et inspections
-1
-Dans le cadre des attributions cantonales, la Direction assure la surveillance
-du marché des produits thérapeutiques et les inspections de lieux de fabrication, de remise ou d'administration des produits thérapeutiques.
+
 36
 
 821.0.1
 
 Santé – L
 
+Le Conseil d'Etat fixe les mesures de lutte contre l'abus de médicaments. Il
+peut notamment prévoir, pour des cas d'abus, des obligations d'annonce et de
+renseignements aux autorités de surveillance ainsi que des limitations de
+prescription et de remise.
+2
+
+Art. 117 Surveillance du marché et inspections
+1
+Dans le cadre des attributions cantonales, la Direction assure la surveillance
+du marché des produits thérapeutiques et les inspections de lieux de fabrication, de remise ou d'administration des produits thérapeutiques.
 8
 
 Police sanitaire
@@ -1748,10 +1743,6 @@ Art. 119 Lutte contre les maladies transmissibles – Déclaration obligatoire
 Les professionnels de la santé soumis à l'obligation de déclarer les maladies
 transmissibles et les zoonoses doivent, dans les délais, annoncer respectivement au ou à la médecin cantonal-e et au ou à la vétérinaire cantonal-e les cas
 de maladies prévues dans la législation fédérale.
-Art. 120 Stupéfiants
-1
-Le Conseil d'Etat fixe les modalités d'application de la législation fédérale
-sur les stupéfiants.
 
 37
 
@@ -1759,6 +1750,10 @@ sur les stupéfiants.
 
 Santé – L
 
+Art. 120 Stupéfiants
+1
+Le Conseil d'Etat fixe les modalités d'application de la législation fédérale
+sur les stupéfiants.
 Art. 121 Activités de bien-être ou d'esthétique, conseils de santé
 1
 Le Conseil d'Etat peut soumettre à conditions et contrôler les activités qui
@@ -1798,7 +1793,6 @@ En tant que services de la santé au sens de la législation sur la protection d
 la population, les institutions de la santé dans les secteurs privé et public ainsi
 que les professionnels de la santé participent à la prévention, à la préparation
 et à l'engagement en cas de situation extraordinaire sur le plan sanitaire.
-
 38
 
 821.0.1
@@ -1896,7 +1890,7 @@ dans la Feuille officielle et dans d'autres journaux, les coûts de la publicati
 
 2)
 
-Actuellement: Direction de la sécurité et de la justice.
+Actuellement: Direction de la sécurité, de la justice et du sport.
 
 40
 
@@ -2999,6 +2993,8 @@ Elément touché
 30.03.2018
 30.03.2018
 30.03.2018
+16.10.2019
+16.10.2019
 
 Art. 87
 Art. 90a
@@ -3024,6 +3020,8 @@ Art. 87
 Art. 94
 Art. 98
 Art. 105
+Art. 90a
+Art. 90a al. 2, a1)
 
 Type de
 modification
@@ -3051,6 +3049,8 @@ modifié
 modifié
 modifié
 modifié
+titre modifié
+introduit
 
 Entrée en
 vigueur
@@ -3078,6 +3078,8 @@ vigueur
 01.01.2018
 01.01.2018
 01.01.2018
+01.07.2020
+01.07.2020
 
 Source (ROF depuis 2002)
 
@@ -3100,8 +3102,6 @@ vigueur
 01.01.2018
 01.04.2010
 01.01.2003
-01.01.2012
-01.04.2010
 
 Source (ROF depuis 2002)
 
@@ -3129,6 +3129,8 @@ Source (ROF depuis 2002)
 2017_098a
 2017_098a
 2017_098a
+2019_082
+2019_082
 
 Tableau des modifications – Par article
 Elément touché
@@ -3149,8 +3151,6 @@ Art. 10a
 Art. 11
 Art. 12
 Art. 15
-Art. 15
-Art. 16
 
 Type de
 modification
@@ -3168,8 +3168,6 @@ modifié
 modifié
 modifié
 introduit
-modifié
-modifié
 modifié
 modifié
 modifié
@@ -3192,8 +3190,6 @@ Adoption
 16.11.2017
 08.05.2009
 14.11.2002
-08.05.2009
-08.05.2009
 
 50
 
@@ -3214,13 +3210,13 @@ BL/AGS 1999 f 430 / d 439
 2017_098
 2009_051
 2002_120
-2009_051
-2009_051
 
 821.0.1
 
 Santé – L
 Elément touché
+Art. 15
+Art. 16
 Art. 17
 Art. 17a
 Art. 20
@@ -3270,23 +3266,13 @@ Art. 67
 Art. 68
 Art. 68
 Art. 68
-Art. 69
-Art. 69
 
 Type de
 modification
 modifié
-introduit
 modifié
 modifié
 introduit
-modifié
-modifié
-modifié
-introduit
-modifié
-introduit
-modifié
 modifié
 modifié
 introduit
@@ -3295,6 +3281,16 @@ modifié
 modifié
 introduit
 modifié
+introduit
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+introduit
+modifié
 modifié
 modifié
 abrogé
@@ -3322,12 +3318,12 @@ modifié
 modifié
 modifié
 modifié
-modifié
-abrogé
 modifié
 abrogé
 
 Adoption
+08.05.2009
+08.05.2009
 08.05.2009
 13.12.2007
 05.10.2006
@@ -3377,13 +3373,13 @@ Adoption
 08.05.2009
 15.06.2012
 16.11.2017
-08.05.2009
-16.11.2017
 
 51
 
 Entrée en
 vigueur
+01.01.2012
+01.04.2010
 01.04.2010
 01.01.2008
 01.01.2008
@@ -3433,10 +3429,10 @@ vigueur
 01.04.2010
 01.01.2013
 01.01.2018
-01.04.2010
-01.01.2018
 
 Source (ROF depuis 2002)
+2009_051
+2009_051
 2009_051
 2007_135
 2006_116
@@ -3486,13 +3482,13 @@ Source (ROF depuis 2002)
 2009_051
 2012_052
 2017_098
-2009_051
-2017_098
 
 821.0.1
 
 Santé – L
 Elément touché
+Art. 69
+Art. 69
 Art. 70
 Art. 70
 Section 4.4.3
@@ -3528,6 +3524,8 @@ Art. 87
 Art. 90
 Art. 90a
 Art. 90a
+Art. 90a
+Art. 90a al. 2, a1)
 Art. 91
 Art. 92
 Art. 94
@@ -3540,15 +3538,13 @@ Art. 99
 Art. 99
 Art. 100
 Art. 100
-Art. 100a
-Art. 100a
-Art. 105
-Art. 105
 
 Type de
 modification
 modifié
 abrogé
+modifié
+abrogé
 abrogé
 modifié
 modifié
@@ -3582,6 +3578,8 @@ modifié
 modifié
 introduit
 modifié
+titre modifié
+introduit
 modifié
 modifié
 modifié
@@ -3591,15 +3589,13 @@ modifié
 abrogé
 modifié
 modifié
-modifié
-modifié
-modifié
-introduit
 modifié
 modifié
 modifié
 
 Adoption
+08.05.2009
+16.11.2017
 08.05.2009
 16.11.2017
 08.05.2009
@@ -3635,6 +3631,8 @@ Adoption
 08.05.2009
 08.05.2009
 16.11.2017
+16.10.2019
+16.10.2019
 08.05.2009
 08.05.2009
 08.05.2009
@@ -3647,15 +3645,13 @@ Adoption
 16.11.2017
 08.05.2009
 16.11.2017
-08.05.2009
-16.11.2017
-27.06.2006
-13.12.2007
 
 52
 
 Entrée en
 vigueur
+01.04.2010
+01.01.2018
 01.04.2010
 01.01.2018
 01.04.2010
@@ -3691,6 +3687,8 @@ vigueur
 01.04.2010
 01.04.2010
 01.01.2018
+01.07.2020
+01.07.2020
 01.04.2010
 01.04.2010
 01.04.2010
@@ -3703,12 +3701,10 @@ vigueur
 01.01.2018
 01.04.2010
 01.01.2018
-01.04.2010
-01.01.2018
-01.01.2007
-01.01.2008
 
 Source (ROF depuis 2002)
+2009_051
+2017_098
 2009_051
 2017_098
 2009_051
@@ -3744,6 +3740,8 @@ Source (ROF depuis 2002)
 2009_051
 2009_051
 2017_098
+2019_082
+2019_082
 2009_051
 2009_051
 2009_051
@@ -3756,15 +3754,15 @@ Source (ROF depuis 2002)
 2017_098
 2009_051
 2017_098
-2009_051
-2017_098
-2006_060
-2007_135
 
 821.0.1
 
 Santé – L
 Elément touché
+Art. 100a
+Art. 100a
+Art. 105
+Art. 105
 Art. 105
 Art. 105
 Art. 106
@@ -3812,13 +3810,13 @@ Art. 128
 Art. 128
 Art. 128
 Art. 128
-Section 9a
-Art. 129
-Art. 129
-Art. 129a
 
 Type de
 modification
+introduit
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -3866,12 +3864,12 @@ modifié
 modifié
 modifié
 modifié
-introduit
-modifié
-modifié
-introduit
 
 Adoption
+08.05.2009
+16.11.2017
+27.06.2006
+13.12.2007
 16.11.2017
 30.03.2018
 16.11.2017
@@ -3919,15 +3917,15 @@ Adoption
 08.05.2009
 31.05.2010
 16.11.2017
-08.05.2009
-08.05.2009
-16.11.2017
-08.05.2009
 
 53
 
 Entrée en
 vigueur
+01.04.2010
+01.01.2018
+01.01.2007
+01.01.2008
 01.01.2018
 01.01.2018
 01.01.2018
@@ -3975,12 +3973,12 @@ vigueur
 01.04.2010
 01.01.2011
 01.01.2018
-01.04.2010
-01.04.2010
-01.01.2018
-01.04.2010
 
 Source (ROF depuis 2002)
+2009_051
+2017_098
+2006_060
+2007_135
 2017_098
 2017_098a
 2017_098
@@ -4028,26 +4026,34 @@ Source (ROF depuis 2002)
 2009_051
 2010_066
 2017_098
-2009_051
-2009_051
-2017_098
-2009_051
 
 821.0.1
 
 Santé – L
 Elément touché
+Section 9a
+Art. 129
+Art. 129
+Art. 129a
 Art. 129a
 Art. 130
 Art. 131
 
 Type de
 modification
+introduit
+modifié
+modifié
+introduit
 modifié
 abrogé
 abrogé
 
 Adoption
+08.05.2009
+08.05.2009
+16.11.2017
+08.05.2009
 16.11.2017
 16.11.2017
 16.11.2017
@@ -4056,11 +4062,19 @@ Adoption
 
 Entrée en
 vigueur
+01.04.2010
+01.04.2010
+01.01.2018
+01.04.2010
 01.01.2018
 01.01.2018
 01.01.2018
 
 Source (ROF depuis 2002)
+2009_051
+2009_051
+2017_098
+2009_051
 2017_098
 2017_098
 2017_098

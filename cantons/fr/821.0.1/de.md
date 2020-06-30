@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "821.0.1"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/21903/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/220422/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4991"
 format: "pdf"
 ---
 
 821.0.1
 Gesundheitsgesetz (GesG)
-vom 16.11.1999 (Fassung in Kraft getreten am 01.01.2020)
+vom 16.11.1999 (Fassung in Kraft getreten am 01.07.2020)
 
 Der Grosse Rat des Kantons Freiburg
 nach Einsicht in die Botschaft des Staatsrats vom 23. März 1999;
@@ -580,7 +580,6 @@ Gesundheit und Sicherheit am Arbeitsplatz
 Der Staat fördert die Massnahmen, die der Gesundheit und Sicherheit am
 Arbeitsplatz in allen Berufssparten dienen. Er vollzieht die entsprechenden
 bundesrechtlichen Bestimmungen.
-
 13
 
 821.0.1
@@ -761,7 +760,6 @@ für alle Gesundheitsfachpersonen im Sinne dieses Gesetzes.
 Art. 50
 
 …
-
 17
 
 821.0.1
@@ -930,8 +928,8 @@ Für die Forschung am Menschen gilt das Bundesrecht.
 Art. 67
 Forschung am Menschen – Ethikkommission für die Forschung
 1
-Der Staatsrat bezeichnet die für den Kanton zuständige/n Ethikkommission/
-en für die Forschung.
+Der Staatsrat bezeichnet die für den Kanton zuständige/n
+Ethikkommission/en für die Forschung.
 2
 Er kann in Absprache mit einem oder mehreren Kantonen auch eine
 gemeinsame Ethikkommission bezeichnen oder die Zuständigkeit der Ethikkommission anderer Kantone übertragen. Zu diesem Zweck kann er mit den
@@ -1269,24 +1267,28 @@ Direktion nach Stellungnahme der Kantonsärztin oder des Kantonsarztes von
 ihrer Schweigepflicht entbunden werden.
 2
 …
-Art. 90a Berufsgeheimnis – Meldepflicht und -berechtigung
+Art. 90a Berufsgeheimnis – Meldepflicht und -recht
 1
 Stellen Gesundheitsfachpersonen in Ausübung ihres Berufes einen aussergewöhnlichen Todesfall fest, so müssen sie dies den Strafverfolgungsbehörden unverzüglich melden.
 2
 Sie sind ungeachtet des Berufsgeheimnisses befugt:
 a) die Strafverfolgungsbehörden über alles zu informieren, was auf ein
 Verbrechen oder Vergehen gegen Leib und Leben, die sexuelle Integrität oder die öffentliche Gesundheit schliessen lässt;
+a1) die Polizei über jede konkrete Bedrohung im Sinne von Artikel 30f des
+Gesetzes vom 15. November 1990 über die Kantonspolizei, welche die
+physische, psychische oder sexuelle Integrität Dritter schwer beeinträchtigen könnte, zu informieren;
 b) die Polizei über die Anwesenheit einer vermissten oder flüchtigen Person in ihren Räumlichkeiten zu informieren oder Angaben zu machen,
 mit denen die Person gefunden werden kann.
-3
-Vorbehalten sind ausserdem weitere bundes- und kantonsrechtliche Bestimmungen über die Pflicht oder das Recht, eine Behörde zu informieren oder
-als Zeuge vor Gericht auszusagen.
 
 28
 
 821.0.1
 
 Gesundheitsgesetz
+
+Vorbehalten sind ausserdem weitere bundes- und kantonsrechtliche Bestimmungen über die Pflicht oder das Recht, eine Behörde zu informieren oder
+als Zeuge vor Gericht auszusagen.
+3
 
 Art. 91
 Werbung und Verwendung der Berufsbezeichnung
@@ -1323,16 +1325,17 @@ Stellvertretungen
 1
 Die Direktion kann Gesundheitsfachpersonen die Bewilligung erteilen, sich
 vorübergehend namentlich aus Fortbildungsgründen, wegen Ferien, Militärdienst, Mutterschafts- und Krankheitsurlaub vertreten zu lassen. Die Stellvertreterin oder der Stellvertreter muss die Bewilligung zur Ausübung des gleichen Berufes haben.
-2
-Wenn es im überwiegenden Interesse der öffentlichen Gesundheit nötig ist,
-kann die Direktion ausnahmsweise die Vertretung durch eine Person ohne
-Berufsausübungsbewilligung bewilligen, sofern diese über angemessene
-berufliche Kompetenzen verfügt.
 29
 
 821.0.1
 
 Gesundheitsgesetz
+
+Wenn es im überwiegenden Interesse der öffentlichen Gesundheit nötig ist,
+kann die Direktion ausnahmsweise die Vertretung durch eine Person ohne
+Berufsausübungsbewilligung bewilligen, sofern diese über angemessene
+berufliche Kompetenzen verfügt.
+2
 
 Art. 95
 Notfalldienst
@@ -1368,23 +1371,23 @@ Qualitätskontrolle
 1
 Die Direktion kann die Gesundheitsfachpersonen Qualitätskontrollen unterziehen. Sie hört vorgängig die betroffenen Berufsverbände an. Sie kann diese
 mit der Durchführung der Qualitätskontrollen beauftragen.
-Art. 98
-Schulen und Ausbildungsprogramme
-1
-Der Staat kann im Gesundheitssektor Schulen führen oder subventionieren,
-die den vorrangigen Zielen der kantonalen Gesundheitsplanung dienen. Desgleichen kann er Ausbildungs- oder Fortbildungsprogramme auf diesem Gebiet organisieren oder subventionieren.
+
 30
 
 821.0.1
 
 Gesundheitsgesetz
 
+Art. 98
+Schulen und Ausbildungsprogramme
+1
+Der Staat kann im Gesundheitssektor Schulen führen oder subventionieren,
+die den vorrangigen Zielen der kantonalen Gesundheitsplanung dienen. Desgleichen kann er Ausbildungs- oder Fortbildungsprogramme auf diesem Gebiet organisieren oder subventionieren.
+2
 Der Staatsrat wacht darüber, dass die Zahl der Ausbildungs- und Praktikumsplätze für die Berufe des Gesundheitswesens dem Bedarf des Kantons
 entspricht, wie er aus der kantonalen Gesundheitsplanung hervorgeht.
 3
 Der Staatsrat legt die Kriterien und Modalitäten fest, nach denen die Schulen und Ausbildungs- und Fortbildungsprogramme subventioniert werden.
-2
-
 6
 
 Institutionen des Gesundheitswesens
@@ -1402,10 +1405,10 @@ pflegebedürftiger Personen zu befassen.
 Je nach ihrem Auftrag können die Institutionen des Gesundheitswesens (die
 Institutionen) in folgende Hauptkategorien unterteilt werden:
 a) Spitäler;
-b) Einrichtungen für betagte Personen;
-c) Dienste für spitalexterne Krankenpflege;
-d) medizinische Laboratorien und medizinisch-technische Institute;
-e) Ambulanzdienste;
+b)
+c)
+d)
+e)
 f)
 g)
 h)
@@ -1415,8 +1418,11 @@ k)
 l)
 m)
 3
-…
 
+Einrichtungen für betagte Personen;
+Dienste für spitalexterne Krankenpflege;
+medizinische Laboratorien und medizinisch-technische Institute;
+Ambulanzdienste;
 Forschungszentren, die sich mit Versuchen am Menschen befassen;
 Institutionen für die Gesundheitsförderung und Prävention;
 Einrichtungen für die Suchtbekämpfung;
@@ -1426,16 +1432,19 @@ Heilbäder;
 Geburtshäuser;
 Einrichtungen der ambulanten Pflege.
 
-Art. 100 Betriebsbewilligung – Allgemeines
-1
-Zum Schutz der Gesundheit der Patientinnen und Patienten und der Bevölkerung und damit eine geeignete, qualitativ hoch stehende Pflege sichergestellt werden kann, bedürfen die Errichtung, die Erweiterung, der Umbau und
-der Betrieb jeder Institution einer Bewilligung.
+…
+
 31
 
 821.0.1
 
 Gesundheitsgesetz
 
+Art. 100 Betriebsbewilligung – Allgemeines
+1
+Zum Schutz der Gesundheit der Patientinnen und Patienten und der Bevölkerung und damit eine geeignete, qualitativ hoch stehende Pflege sichergestellt werden kann, bedürfen die Errichtung, die Erweiterung, der Umbau und
+der Betrieb jeder Institution einer Bewilligung.
+2
 Die Betriebsbewilligung wird von der Direktion erteilt, wenn die Institution
 entsprechend ihrem Auftrag:
 a) von einer oder mehreren verantwortlichen Personen geleitet wird, welche über die erforderliche Ausbildung oder die erforderlichen Titel verfügen und vertrauenswürdig sind;
@@ -1454,31 +1463,30 @@ Der Staatsrat legt die Bedingungen für die Meldepflicht von Institutionen
 des Gesundheitswesens fest, die in einem anderen Kanton oder im Ausland
 niedergelassen sind und das Recht haben, ohne Bewilligung während einer
 begrenzten Zeit ihre Leistungen im Kanton Freiburg zu erbringen (Dienstleistungserbringer).
-2
-
 Art. 100a Betriebsbewilligung – Besondere Fälle
 1
 Wenn es im überwiegenden Interesse der öffentlichen Gesundheit nötig ist,
 kann die Direktion den Betrieb anderer Einrichtungen, die den Kategorien
 nach Artikel 99 gleichkommen oder dazwischen angesiedelt sind, der Bewilligungspflicht unterstellen. Für diese Einrichtungen gelten die Bestimmungen
 dieses Gesetzes für Institutionen des Gesundheitswesens, wobei die Bewilligungsvoraussetzungen dem jeweiligen Auftrag angepasst werden können.
-2
-Die Direktion kann Institutionen des Gesundheitswesens bezeichnen, die
-keine Betriebsbewilligung zu beantragen brauchen, sofern sie schon angemessen kontrolliert werden und die Qualität der Pflege gewährleistet ist. Für
-den Betrieb dieser Institutionen gelten die übrigen Bestimmungen des Gesetzes.
-Art. 101 Geltungsdauer
-1
-Die Bewilligung zum Betrieb einer Institution gilt befristet. Ihre Erneuerung
-erfolgt in einem vereinfachten Verfahren.
+
 32
 
 821.0.1
 
 Gesundheitsgesetz
 
-Der Staatsrat setzt die Geltungsdauer der Bewilligung für jede Institutionskategorie fest.
+Die Direktion kann Institutionen des Gesundheitswesens bezeichnen, die
+keine Betriebsbewilligung zu beantragen brauchen, sofern sie schon angemessen kontrolliert werden und die Qualität der Pflege gewährleistet ist. Für
+den Betrieb dieser Institutionen gelten die übrigen Bestimmungen des Gesetzes.
 2
 
+Art. 101 Geltungsdauer
+1
+Die Bewilligung zum Betrieb einer Institution gilt befristet. Ihre Erneuerung
+erfolgt in einem vereinfachten Verfahren.
+2
+Der Staatsrat setzt die Geltungsdauer der Bewilligung für jede Institutionskategorie fest.
 Art. 102 Informationspflicht
 1
 Über Erweiterungs- und Umbauvorhaben muss die Institution die Direktion
@@ -1506,21 +1514,21 @@ Gesundheit der Bevölkerung mit den anderen Institutionen und den Gesundheitsfac
 Sie müssen in Berücksichtigung ihres Auftrags und ihrer Grösse zur Ausbildung und Fortbildung der Gesundheitsfachpersonen beitragen.
 4
 …
-5
-Sie teilen der Direktion regelmässig die nach deren Weisungen oder nach
-den Weisungen eines eidgenössischen oder interkantonalen Organs erstellten
-Statistiken mit. Die Direktion kann diese Daten im Rahmen der ihr übertragenen Aufgaben bearbeiten. Sie kann sie namentlich in aggregierter oder nominativer Form veröffentlichen.
-Art. 106 Pflichten – Im Besonderen
-1
-Die Bestimmungen der Artikel 83, 85, 86 Abs. 1, 86a, 87 Abs. 2, 91 und 92
-Abs. 3 gelten sinngemäss für die Institutionen des Gesundheitswesens.
-
 33
 
 821.0.1
 
 Gesundheitsgesetz
 
+Sie teilen der Direktion regelmässig die nach deren Weisungen oder nach
+den Weisungen eines eidgenössischen oder interkantonalen Organs erstellten
+Statistiken mit. Die Direktion kann diese Daten im Rahmen der ihr übertragenen Aufgaben bearbeiten. Sie kann sie namentlich in aggregierter oder nominativer Form veröffentlichen.
+5
+
+Art. 106 Pflichten – Im Besonderen
+1
+Die Bestimmungen der Artikel 83, 85, 86 Abs. 1, 86a, 87 Abs. 2, 91 und 92
+Abs. 3 gelten sinngemäss für die Institutionen des Gesundheitswesens.
 6.2
 
 Öffentliche Institutionen des Gesundheitswesens
@@ -1548,15 +1556,13 @@ durch eine Versicherung gedeckt werden.
 
 Heilmittel
 
-Art. 109 Geltungsbereich
-1
+Art. 109
+
+Geltungsbereich
+
 Dieser Abschnitt regelt die Anwendung der Bundesgesetzgebung über die
 Heilmittel (Arzneimittel und Medizinprodukte).
-Art. 110 Bewilligung zum Betrieb einer Apotheke oder Drogerie
 1
-Die Einrichtung, der Umbau und die Führung einer öffentlichen Apotheke,
-einer Spital- oder Institutionsapotheke, einer ärztlichen Privatapotheke sowie
-einer Drogerie bedürfen einer Betriebsbewilligung der Direktion. Diese Bewilligung gilt als Detailhandelsbewilligung im Sinne der Bundesgesetzgebung.
 
 34
 
@@ -1564,6 +1570,12 @@ einer Drogerie bedürfen einer Betriebsbewilligung der Direktion. Diese Bewillig
 
 Gesundheitsgesetz
 
+Art. 110 Bewilligung zum Betrieb einer Apotheke oder Drogerie
+1
+Die Einrichtung, der Umbau und die Führung einer öffentlichen Apotheke,
+einer Spital- oder Institutionsapotheke, einer ärztlichen Privatapotheke sowie
+einer Drogerie bedürfen einer Betriebsbewilligung der Direktion. Diese Bewilligung gilt als Detailhandelsbewilligung im Sinne der Bundesgesetzgebung.
+2
 Die Betriebsbewilligung wird erteilt, wenn die Apotheke oder Drogerie:
 a) von einer oder mehreren verantwortlichen Personen geleitet wird, die
 die erforderlichen Ausbildungsnachweise und Berufsausübungsbewilligungen haben,
@@ -1579,8 +1591,6 @@ während ihrer Abwesenheit wahrnehmen.
 4
 Für Apotheken und Drogerien gelten überdies die Bestimmungen dieses Gesetzes über die Institutionen des Gesundheitswesens; ausgenommen sind die
 Artikel 99–100a und 105.
-2
-
 Art. 111 Bewilligung zur Herstellung und zum Inverkehrbringen
 1
 Die Herstellung von Arzneimitteln nach Formula magistralis oder Formula
@@ -1594,15 +1604,16 @@ enthalten, können aber je nach Komplexität beschränkt werden.
 Die Herstellung von Arzneimitteln nach eigener Formel der Apotheke oder
 Drogerie («Hausspezialitäten») oder einer in der Fachliteratur veröffentlichten Formel sowie das Inverkehrbringen solcher Arzneimittel bedürfen einer
 Bewilligung der Direktion. Für die Bewilligung gilt ein vereinfachtes Verfahren.
-4
-Die Herstellung von Arzneimitteln, für die nachweislich kein gleichwertiges
-Ersatz-Arzneimittel zugelassen oder verfügbar ist, sowie ihre Abgabe bedürfen keiner besonderen Bewilligung. Diese Tätigkeiten sind in der Bewilligung zum Betrieb einer Spitalapotheke enthalten.
 
 35
 
 821.0.1
 
 Gesundheitsgesetz
+
+Die Herstellung von Arzneimitteln, für die nachweislich kein gleichwertiges
+Ersatz-Arzneimittel zugelassen oder verfügbar ist, sowie ihre Abgabe bedürfen keiner besonderen Bewilligung. Diese Tätigkeiten sind in der Bewilligung zum Betrieb einer Spitalapotheke enthalten.
+4
 
 Art. 112 Abgabe von Arzneimitteln
 1
@@ -1633,11 +1644,6 @@ d) weiteren entsprechend ausgebildeten Personen in den Grenzen des Bundesrechts 
 Im Bereich der Tierarzneimittelabgabe kann die Direktion die Zuständigkeit
 für die Erteilung der Bewilligungen an die Kantonstierärztin oder den
 Kantonstierarzt übertragen.
-Art. 113 Verschreibung und Anwendung von Arzneimitteln
-1
-Nur Ärztinnen und Ärzte, Zahnärztinnen und Zahnärzte, Chiropraktorinnen
-und Chiropraktoren sowie Tierärztinnen und Tierärzte mit Berufsausübungsbewilligung dürfen im Rahmen ihrer Kompetenzen verschreibungspflichtige
-Arzneimittel verschreiben und anwenden. Die Absätze 2 und 4 bleiben vorbehalten.
 
 36
 
@@ -1645,6 +1651,12 @@ Arzneimittel verschreiben und anwenden. Die Absätze 2 und 4 bleiben vorbehalten
 
 Gesundheitsgesetz
 
+Art. 113 Verschreibung und Anwendung von Arzneimitteln
+1
+Nur Ärztinnen und Ärzte, Zahnärztinnen und Zahnärzte, Chiropraktorinnen
+und Chiropraktoren sowie Tierärztinnen und Tierärzte mit Berufsausübungsbewilligung dürfen im Rahmen ihrer Kompetenzen verschreibungspflichtige
+Arzneimittel verschreiben und anwenden. Die Absätze 2 und 4 bleiben vorbehalten.
+2
 Die Rezepte werden von den Apothekerinnen und Apothekern in einer öffentlichen Apotheke ausgeführt.
 3
 Der Staatsrat setzt die Anforderungen fest, die an die Ausstellung, die Ausführung und die Validierung von Rezepten durch die Apothekerinnen und
@@ -1661,8 +1673,6 @@ angewendet werden dürfen.
 Die Direktion ist ausserdem zuständig für die Regelung der beruflichen
 Verwendung von nicht verschreibungspflichtigen Arzneimitteln durch Personen, die nicht zur Abgabe oder Anwendung von Arzneimitteln berechtigt
 sind.
-2
-
 Art. 114 Versandhandel
 1
 Der Versandhandel mit Arzneimitteln bedarf der Bewilligung der Direktion.
@@ -1673,13 +1683,6 @@ werden müssen.
 Art. 116 Lagerung von Blut und Blutprodukten
 1
 Die Lagerung von Blut und Blutprodukten bedarf der Bewilligung der Direktion.
-Art. 116a Bekämpfung des Arzneimittelmissbrauchs
-1
-Gesundheitsfachpersonen müssen bei der Ausübung ihres Berufs dem missbräuchlichen oder unangemessenen Konsum von Arzneimitteln, insbesondere
-von Betäubungsmitteln und psychoaktiven Substanzen, die als Arzneimittel
-verwendet werden, besondere Aufmerksamkeit schenken.
-2
-Der Staatsrat legt die Massnahmen zur Bekämpfung des Arzneimittelmissbrauchs fest. Er kann für Missbrauchsfälle namentlich die Pflicht zur Meldung und Auskunft gegenüber den Aufsichtsbehörden sowie Verschreibungsund Abgabebeschränkungen vorsehen.
 
 37
 
@@ -1687,6 +1690,13 @@ Der Staatsrat legt die Massnahmen zur Bekämpfung des Arzneimittelmissbrauchs fe
 
 Gesundheitsgesetz
 
+Art. 116a Bekämpfung des Arzneimittelmissbrauchs
+1
+Gesundheitsfachpersonen müssen bei der Ausübung ihres Berufs dem missbräuchlichen oder unangemessenen Konsum von Arzneimitteln, insbesondere
+von Betäubungsmitteln und psychoaktiven Substanzen, die als Arzneimittel
+verwendet werden, besondere Aufmerksamkeit schenken.
+2
+Der Staatsrat legt die Massnahmen zur Bekämpfung des Arzneimittelmissbrauchs fest. Er kann für Missbrauchsfälle namentlich die Pflicht zur Meldung und Auskunft gegenüber den Aufsichtsbehörden sowie Verschreibungsund Abgabebeschränkungen vorsehen.
 Art. 117 Marktüberwachung und Inspektionen
 1
 Im Rahmen der kantonalen Zuständigkeit stellt die Direktion die Überwachung des Heilmittelmarkts und die Inspektionen der Stätten für die Heilmittelherstellung, -abgabe oder -anwendung sicher.
@@ -1714,15 +1724,6 @@ alle weiteren durch die Umstände gerechtfertigten Massnahmen.
 c) Sie sorgen für die Anwendung der Bestimmungen über die Meldung
 von übertragbaren Krankheiten des Menschen beziehungsweise von
 Tierseuchen.
-2
-Der Staatsrat bestimmt die Einzelheiten des Vollzugs der Bundesgesetzgebung über die Bekämpfung von übertragbaren Krankheiten des Menschen
-und von Tierseuchen; namentlich setzt er die Kompetenzen der Kantonsärztin
-oder des Kantonsarztes, der Kantonstierärztin oder des Kantonstierarztes, der
-Direktion, der Gesundheitsfachpersonen und der Institutionen des Gesundheitswesens fest.
-Art. 119 Bekämpfung übertragbarer Krankheiten – Meldepflicht
-1
-Die Gesundheitsfachpersonen, die zur Meldung von übertragbaren Krankheiten des Menschen und von Tierseuchen verpflichtet sind, müssen der Kantonsärztin oder dem Kantonsarzt beziehungsweise der Kantonstierärztin oder
-dem Kantonstierarzt fristgemäss die in der Bundesgesetzgebung vorgesehenen Erkrankungsfälle melden.
 
 38
 
@@ -1730,6 +1731,16 @@ dem Kantonstierarzt fristgemäss die in der Bundesgesetzgebung vorgesehenen Erkr
 
 Gesundheitsgesetz
 
+Der Staatsrat bestimmt die Einzelheiten des Vollzugs der Bundesgesetzgebung über die Bekämpfung von übertragbaren Krankheiten des Menschen
+und von Tierseuchen; namentlich setzt er die Kompetenzen der Kantonsärztin
+oder des Kantonsarztes, der Kantonstierärztin oder des Kantonstierarztes, der
+Direktion, der Gesundheitsfachpersonen und der Institutionen des Gesundheitswesens fest.
+2
+
+Art. 119 Bekämpfung übertragbarer Krankheiten – Meldepflicht
+1
+Die Gesundheitsfachpersonen, die zur Meldung von übertragbaren Krankheiten des Menschen und von Tierseuchen verpflichtet sind, müssen der Kantonsärztin oder dem Kantonsarzt beziehungsweise der Kantonstierärztin oder
+dem Kantonstierarzt fristgemäss die in der Bundesgesetzgebung vorgesehenen Erkrankungsfälle melden.
 Art. 120 Betäubungsmittel
 1
 Der Staatsrat setzt die Modalitäten des Vollzugs der Bundesgesetzgebung
@@ -1753,6 +1764,13 @@ der Gebäude.
 2
 Der Staatsrat erlässt die nötigen Vorschriften, damit die Hygiene in
 Schwimm- und Strandbädern sichergestellt wird.
+
+39
+
+821.0.1
+
+Gesundheitsgesetz
+
 Art. 123 Friedhöfe
 1
 Für die öffentlichen Friedhöfe sind die Gemeinden zuständig. Sie sorgen dafür, dass genügend Friedhofplätze für ihre Einwohnerschaft zur Verfügung
@@ -1765,13 +1783,6 @@ der Bewilligung durch die Direktion.
 Der Staatsrat setzt die Orte für die Leichenbestattung sowie die Auflagen
 für die Errichtung, die Vergrösserung oder die Umgestaltung von Friedhöfen
 fest.
-
-39
-
-821.0.1
-
-Gesundheitsgesetz
-
 8a
 
 Massnahmen bei ausserordentlichen Lagen im Gesundheitsbereich
@@ -1793,6 +1804,13 @@ Einsatz bei ausserordentlichen Lagen im Gesundheitsbereich mitzuwirken. Es
 kann namentlich über die Zuteilung von Patientinnen und Patienten an die Institutionen des Gesundheitswesens entscheiden.
 2
 Das SFO kann jede Gesundheitsfachperson verpflichten, an ihrem Arbeitsort oder an einem anderen ihr zugewiesenen Ort am Einsatz mitzuwirken.
+
+40
+
+821.0.1
+
+Gesundheitsgesetz
+
 Art. 123d Zwangsmassnahmen
 1
 Das SFO beantragt dem Staatsrat die geeigneten Zwangsmassnahmen, die
@@ -1807,17 +1825,8 @@ Art. 124 Administrative Massnahmen
 Die Direktion kann alle zur Beseitigung eines rechtswidrigen Zustands geeigneten Massnahmen ergreifen. Insbesondere kann sie:
 a) gesundheitsschädliche Tätigkeiten Bedingungen unterwerfen, ihre vorläufige Einstellung anordnen oder sie verbieten;
 b) den Personen-, Tier- und Güterverkehr einschränken oder verbieten;
-40
-
-821.0.1
-
-Gesundheitsgesetz
-
-c)
-d)
-
-die Schliessung von Räumlichkeiten anordnen;
-die Beschlagnahmung, Einziehung oder Vernichtung von Gütern anordnen, die zur Begehung rechtswidriger Handlungen dienen oder gedient
+c) die Schliessung von Räumlichkeiten anordnen;
+d) die Beschlagnahmung, Einziehung oder Vernichtung von Gütern anordnen, die zur Begehung rechtswidriger Handlungen dienen oder gedient
 haben oder das Ergebnis solcher Handlungen sind;
 e) die Bewilligung zur Ausübung eines Berufs des Gesundheitswesens
 oder die Betriebsbewilligung für eine Institution des Gesundheitswesens einschränken, mit Auflagen versehen oder entziehen, wenn eine
@@ -1835,9 +1844,23 @@ von der für die Gewerbepolizei zuständigen Direktion 2) getroffen.
 Art. 125 Disziplinarmassnahmen – Allgemeine Bestimmung
 1
 Bei Verletzung der Bestimmungen dieses Gesetzes oder seiner Ausführungsbestimmungen kann die zuständige Behörde die folgenden Disziplinarmassnahmen verhängen:
-a) eine Verwarnung;
-b) einen Verweis;
-c) eine Busse bis zu 100'000 Franken; gegenüber Gesundheitsfachpersonen jedoch nur bis zu 20'000 Franken;
+a)
+2)
+
+eine Verwarnung;
+Heute: Sicherheits-, Justiz- und Sportdirektion.
+
+41
+
+821.0.1
+
+Gesundheitsgesetz
+
+b)
+c)
+
+einen Verweis;
+eine Busse bis zu 100'000 Franken; gegenüber Gesundheitsfachpersonen jedoch nur bis zu 20'000 Franken;
 d) das Verbot, während bis zu 6 Jahren einen Beruf des Gesundheitswesens auszuüben oder eine Institution des Gesundheitswesens zu betreiben (befristetes Verbot);
 e) das dauernde Verbot, einen Beruf des Gesundheitswesens auszuüben
 oder eine Institution des Gesundheitswesens zu betreiben; das Verbot
@@ -1847,16 +1870,7 @@ Bei Verletzung der Berufspflichten nach Artikel 87 dieses Gesetzes können
 nur die Disziplinarmassnahmen nach Absatz 1 Bst. a–c verhängt werden. Sie
 können aber mit der Auflage verbunden werden, dass die betroffene Person
 eine Zusatzausbildung absolviert.
-2)
-
-Heute: Sicherheits- und Justizdirektion.
-
-41
-
-821.0.1
-
-Gesundheitsgesetz
-
+3
 Zusätzlich zu einem Verbot nach Absatz 1 Bst. d oder e kann eine Busse
 verhängt werden.
 4
@@ -1868,8 +1882,6 @@ sind, verhängt werden.
 6
 Die zuständige Behörde kann die Disziplinarmassnahmen im Amtsblatt und
 in anderen Zeitungen veröffentlichen; die Kosten der Veröffentlichung werden der disziplinarisch verfolgten Person oder Institution auferlegt.
-3
-
 Art. 126
 
 Disziplinarmassnahmen – Definitives Verbot der Berufsausübung
@@ -1881,6 +1893,13 @@ gegen die Bestimmungen dieses Gesetzes oder seine Ausführungsbestimmungen;
 b) bei schwerwiegender oder trotz Verwarnung wiederholter finanzieller
 Ausbeutung von Patientinnen und Patienten oder der für sie zuständigen
 Kostenträger.
+
+42
+
+821.0.1
+
+Gesundheitsgesetz
+
 Art. 127
 
 Disziplinarmassnahmen – Definitives Verbot des Betriebs einer
@@ -1893,16 +1912,8 @@ c) schwerwiegende oder wiederholte Mängel in der Pflegequalität festgestellt w
 d) Patientinnen und Patienten oder ein für sie zuständiger Kostenträger in
 schwerwiegender Weise oder trotz Verwarnung wiederholt finanziell
 ausgebeutet werden.
-
-42
-
-821.0.1
-
-Gesundheitsgesetz
-
-Müssen wegen dem Betriebsverbot Patientinnen und Patienten in andere Institutionen verlegt werden, so kann die Direktion die Organisation der Verlegung sicherstellen. Die Kosten gehen zu Lasten der verantwortlichen Personen.
 2
-
+Müssen wegen dem Betriebsverbot Patientinnen und Patienten in andere Institutionen verlegt werden, so kann die Direktion die Organisation der Verlegung sicherstellen. Die Kosten gehen zu Lasten der verantwortlichen Personen.
 Art. 127a Verfahren – Zuständige Behörde
 1
 Die Direktion ist die zuständige Behörde für die Aufsicht über die Gesundheitsfachpersonen, die Institutionen des Gesundheitswesens sowie die Personen nach den Artikeln 76, 77 und 78.
@@ -1921,7 +1932,13 @@ Art. 127b Verfahren – Verjährung
 Die disziplinarische Verfolgung verjährt zwei Jahre ab dem Zeitpunkt, an
 dem die Direktion oder die Aufsichtskommission vom beanstandeten Vorfall
 Kenntnis erhalten haben.
-2
+
+43
+
+821.0.1
+
+Gesundheitsgesetz
+
 Die Frist wird durch jede Untersuchungs- oder Verfahrenshandlung im Zusammenhang mit dem beanstandeten Vorfall unterbrochen, die von der Direktion, der Aufsichtskommission, einer Strafverfolgungsbehörde oder einem
 Gericht vorgenommen wird.
 3
@@ -1934,21 +1951,15 @@ gilt die vom Strafrecht vorgesehene längere Verjährungsfrist.
 Wird gegen eine Person oder eine Institution ein Disziplinarverfahren
 durchgeführt, so können die Direktion und die Aufsichtskommission zur Beurteilung der von dieser Person oder Institution ausgehenden Gefährdung der
 öffentlichen Gesundheit auch Sachverhalte berücksichtigen, die verjährt sind.
+2
+
 Art. 127c Verfahren – Parteifähigkeit
 1
 Patientinnen und Patienten, die eines ihrer Rechte nach diesem Gesetz einklagen, und die beklagte Fachperson oder Institution sind parteifähig.
-
-43
-
-821.0.1
-
-Gesundheitsgesetz
-
+2
 In Verfahren, in denen es nicht um Verletzung eines anerkannten Patientenrechts geht, ist nur die betroffene Fachperson und/oder Institution parteifähig.
 Die Anzeigerin oder der Anzeiger wird jedoch informiert, ob ihrer Anzeige
 Folge geleistet worden ist.
-2
-
 Art. 127d Verfahren – Mediation
 1
 Die Aufsichtskommission kann den Parteien vorschlagen, ihren Konflikt der
@@ -1965,6 +1976,13 @@ von der Präsidentin oder vom Präsidenten bestimmt wird.
 Nach Abschluss der Untersuchung wird der Fall der Aufsichtskommission
 unterbreitet. Für die Beratung müssen mindestens fünf Mitglieder anwesend
 sein. Die Aufsichtskommission entscheidet aufgrund der Akten; sie kann ergänzende Untersuchungshandlungen verlangen.
+
+44
+
+821.0.1
+
+Gesundheitsgesetz
+
 Art. 127f Verfahren – Stellungnahme
 1
 Die Aufsichtskommission verabschiedet mit der Stimmenmehrheit der anwesenden Mitglieder eine Stellungnahme zuhanden der Direktion. Bei Stimmengleichheit entscheidet die Präsidentin oder der Präsident.
@@ -1979,16 +1997,8 @@ Art. 127i Verfahren – Geltendes Recht und Rechtsmittel
 1
 Unter Vorbehalt der besonderen Bestimmungen dieses Gesetzes und seiner
 Ausführungsbestimmungen gilt das Gesetz über die Verwaltungsrechtspflege.
-
-44
-
-821.0.1
-
-Gesundheitsgesetz
-
-Die Entscheide, die von der Direktion oder der Aufsichtskommission gemäss diesem Gesetz oder seinen Ausführungsbestimmungen getroffen wurden, können mit Beschwerde beim Kantonsgericht angefochten werden.
 2
-
+Die Entscheide, die von der Direktion oder der Aufsichtskommission gemäss diesem Gesetz oder seinen Ausführungsbestimmungen getroffen wurden, können mit Beschwerde beim Kantonsgericht angefochten werden.
 Art. 128 Strafrechtliche Sanktionen
 1
 Mit einer Busse bis zu 100'000 Franken wird bestraft:
@@ -2004,7 +2014,16 @@ f)
 wer vorsätzlich gegen seine Berufspflichten nach den Artikeln 83, 84,
 85, 86, 86a, 87, 89, 92 und 95 verstösst;
 g) wer vorsätzlich gegen die Einschränkungen der Werbung nach den Artikeln 35 und 91 verstösst;
-h) wer unberechtigterweise und vorsätzlich ein Patientendossier verändert,
+
+45
+
+821.0.1
+
+Gesundheitsgesetz
+
+h)
+
+wer unberechtigterweise und vorsätzlich ein Patientendossier verändert,
 es ganz oder teilweise vernichtet oder wer unberechtigterweise und vorsätzlich gegen das Recht einer Person auf Einsichtnahme in ihr Patientendossier verstösst;
 i)
 wer unberechtigterweise das Berufsgeheimnis nach diesem Gesetz verletzt;
@@ -2019,17 +2038,10 @@ Mit einer Busse bis zu 1000 Franken wird bestraft:
 a) wer gegen das Rauchverbot nach Artikel 35a verstösst;
 b) wer Raucherräume bereitstellt, die die Voraussetzungen nach Artikel
 35a Abs. 3 nicht erfüllen.
-45
-
-821.0.1
-
-Gesundheitsgesetz
 2
-3
-
 Der Versuch ist strafbar.
+3
 Zuwiderhandlungen werden nach dem Justizgesetz verfolgt und beurteilt.
-
 9a
 
 Datenbearbeitung und Gebühren
@@ -2050,6 +2062,12 @@ sind.
 Die Direktion kann den Behörden und Organen nach Absatz 2 die Daten des
 Registers der Gesundheitsfachpersonen über ein Abrufverfahren, namentlich
 einen On-line-Zugriff, zugänglich machen.
+46
+
+821.0.1
+
+Gesundheitsgesetz
+
 Art. 129a Gebühren
 1
 Die Direktion und die weiteren mit dem Vollzug dieses Gesetzes betrauten
@@ -2074,20 +2092,10 @@ Art. 132
 
 … (gegenstandslos gewordenes Übergangsrecht)
 
-Art. 133
-
-Änderung bisherigen Rechts – Datenschutz
-
+Art. 133 Änderung bisherigen Rechts – Datenschutz
+1
 Das Gesetz vom 25. November 1994 über den Datenschutz (SGF 17.1) wird
 wie folgt geändert:
-1
-
-46
-
-821.0.1
-
-Gesundheitsgesetz
-
 ...
 Art. 134
 
@@ -2107,6 +2115,13 @@ Familienhilfe
 Das Gesetz vom 27. September 1990 über die spitalexterne Krankenpflege
 und die Familienhilfe (SGF 823.1) wird wie folgt geändert:
 ...
+
+47
+
+821.0.1
+
+Gesundheitsgesetz
+
 Art. 137
 
 Änderung bisherigen Rechts – Sonderheime für Behinderte oder
@@ -2128,11 +2143,12 @@ Art. 140 Vollzug und Inkrafttreten
 1
 Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt. Er bestimmt
 den Zeitpunkt des Inkrafttretens. 3)
+
 3)
 
 Datum des Inkrafttretens: 1. Januar 2001 (StRB 20.03.2000).
 
-47
+48
 
 821.0.1
 
@@ -2294,7 +2310,7 @@ aufgehoben
 aufgehoben
 aufgehoben
 
-48
+49
 
 Inkrafttreten
 01.01.2001
@@ -2565,7 +2581,7 @@ geändert
 eingefügt
 eingefügt
 
-49
+50
 
 Inkrafttreten
 01.04.2010
@@ -2840,7 +2856,7 @@ geändert
 geändert
 geändert
 
-50
+51
 
 Inkrafttreten
 01.04.2010
@@ -2975,6 +2991,8 @@ Beschluss
 30.03.2018
 30.03.2018
 30.03.2018
+16.10.2019
+16.10.2019
 
 Berührtes Element
 Art. 99
@@ -2998,6 +3016,8 @@ Art. 87
 Art. 94
 Art. 98
 Art. 105
+Art. 90a
+Art. 90a Abs. 2, a1)
 
 Änderungstyp
 geändert
@@ -3021,6 +3041,8 @@ geändert
 geändert
 geändert
 geändert
+Titel geändert
+eingefügt
 
 Inkrafttreten
 01.01.2018
@@ -3044,6 +3066,8 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.01.2018
+01.07.2020
+01.07.2020
 
 Quelle (ASF seit 2002)
 2017_098
@@ -3067,6 +3091,8 @@ Quelle (ASF seit 2002)
 2017_098a
 2017_098a
 2017_098a
+2019_082
+2019_082
 
 Inkrafttreten
 01.01.2001
@@ -3091,8 +3117,6 @@ Inkrafttreten
 01.04.2010
 01.01.2008
 01.01.2008
-01.04.2010
-01.04.2010
 
 Quelle (ASF seit 2002)
 BL/AGS 1999 f 430 / d 439
@@ -3117,8 +3141,6 @@ BL/AGS 1999 f 430 / d 439
 2009_051
 2007_135
 2006_116
-2009_051
-2009_051
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -3144,8 +3166,6 @@ Art. 16
 Art. 17
 Art. 17a
 Art. 20
-Art. 20
-Art. 20a
 
 Änderungstyp
 Grunderlass
@@ -3170,8 +3190,6 @@ geändert
 geändert
 eingefügt
 geändert
-geändert
-eingefügt
 
 Beschluss
 16.11.1999
@@ -3196,15 +3214,15 @@ Beschluss
 08.05.2009
 13.12.2007
 05.10.2006
-08.05.2009
-08.05.2009
 
-51
+52
 
 821.0.1
 
 Gesundheitsgesetz
 Berührtes Element
+Art. 20
+Art. 20a
 Art. 23
 Art. 30
 Art. 32
@@ -3255,32 +3273,20 @@ Art. 70
 Art. 70
 Abschnitt 4.4.3
 Art. 71
-Art. 71
-Art. 71a
 
 Änderungstyp
 geändert
-geändert
-geändert
-eingefügt
-geändert
 eingefügt
 geändert
 geändert
 geändert
 eingefügt
 geändert
-geändert
-geändert
 eingefügt
 geändert
 geändert
 geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -3289,30 +3295,42 @@ geändert
 geändert
 geändert
 aufgehoben
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
 aufgehoben
 geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
 geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+geändert
 
 Beschluss
+08.05.2009
+08.05.2009
 08.05.2009
 27.09.2011
 16.11.2017
@@ -3363,12 +3381,12 @@ Beschluss
 16.11.2017
 08.05.2009
 14.11.2002
-08.05.2009
-08.05.2009
 
-52
+53
 
 Inkrafttreten
+01.04.2010
+01.04.2010
 01.04.2010
 01.10.2011
 01.01.2018
@@ -3419,10 +3437,10 @@ Inkrafttreten
 01.01.2018
 01.04.2010
 01.01.2003
-01.04.2010
-01.04.2010
 
 Quelle (ASF seit 2002)
+2009_051
+2009_051
 2009_051
 2011_090
 2017_098
@@ -3473,13 +3491,13 @@ Quelle (ASF seit 2002)
 2017_098
 2009_051
 2002_120
-2009_051
-2009_051
 
 821.0.1
 
 Gesundheitsgesetz
 Berührtes Element
+Art. 71
+Art. 71a
 Art. 71b
 Art. 72
 Art. 75
@@ -3509,6 +3527,8 @@ Art. 87
 Art. 90
 Art. 90a
 Art. 90a
+Art. 90a
+Art. 90a Abs. 2, a1)
 Art. 91
 Art. 92
 Art. 94
@@ -3528,12 +3548,10 @@ Art. 105
 Art. 105
 Art. 105
 Art. 106
-Art. 107
-Art. 107
-Abschnitt 7
-Art. 109
 
 Änderungstyp
+geändert
+eingefügt
 eingefügt
 geändert
 geändert
@@ -3563,6 +3581,8 @@ geändert
 geändert
 eingefügt
 geändert
+Titel geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -3576,10 +3596,6 @@ geändert
 geändert
 geändert
 eingefügt
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -3591,32 +3607,36 @@ Beschluss
 08.05.2009
 08.05.2009
 08.05.2009
-16.11.2017
-08.05.2009
-08.05.2009
-08.05.2009
-16.11.2017
 08.05.2009
 08.05.2009
 16.11.2017
-16.11.2017
+08.05.2009
+08.05.2009
 08.05.2009
 16.11.2017
 08.05.2009
+08.05.2009
+16.11.2017
 16.11.2017
 08.05.2009
 16.11.2017
 08.05.2009
 16.11.2017
-30.03.2018
 08.05.2009
 16.11.2017
 08.05.2009
 16.11.2017
 30.03.2018
 08.05.2009
+16.11.2017
 08.05.2009
 16.11.2017
+30.03.2018
+08.05.2009
+08.05.2009
+16.11.2017
+16.10.2019
+16.10.2019
 08.05.2009
 08.05.2009
 08.05.2009
@@ -3636,17 +3656,15 @@ Beschluss
 16.11.2017
 30.03.2018
 16.11.2017
-08.05.2009
-16.11.2017
-08.05.2009
-08.05.2009
 
-53
+54
 
 Inkrafttreten
 01.04.2010
 01.04.2010
 01.04.2010
+01.04.2010
+01.04.2010
 01.01.2018
 01.04.2010
 01.04.2010
@@ -3673,6 +3691,8 @@ Inkrafttreten
 01.04.2010
 01.04.2010
 01.01.2018
+01.07.2020
+01.07.2020
 01.04.2010
 01.04.2010
 01.04.2010
@@ -3692,41 +3712,41 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.01.2018
-01.04.2010
-01.01.2018
-01.04.2010
-01.04.2010
 
 Quelle (ASF seit 2002)
 2009_051
 2009_051
 2009_051
-2017_098
-2009_051
-2009_051
-2009_051
-2017_098
 2009_051
 2009_051
 2017_098
-2017_098
+2009_051
+2009_051
 2009_051
 2017_098
 2009_051
+2009_051
+2017_098
 2017_098
 2009_051
 2017_098
 2009_051
 2017_098
-2017_098a
 2009_051
 2017_098
 2009_051
 2017_098
 2017_098a
 2009_051
+2017_098
 2009_051
 2017_098
+2017_098a
+2009_051
+2009_051
+2017_098
+2019_082
+2019_082
 2009_051
 2009_051
 2009_051
@@ -3746,15 +3766,15 @@ Quelle (ASF seit 2002)
 2017_098
 2017_098a
 2017_098
-2009_051
-2017_098
-2009_051
-2009_051
 
 821.0.1
 
 Gesundheitsgesetz
 Berührtes Element
+Art. 107
+Art. 107
+Abschnitt 7
+Art. 109
 Art. 110
 Art. 111
 Art. 111
@@ -3812,6 +3832,10 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -3853,6 +3877,10 @@ aufgehoben
 aufgehoben
 
 Beschluss
+08.05.2009
+16.11.2017
+08.05.2009
+08.05.2009
 08.05.2009
 08.05.2009
 16.11.2017
@@ -3901,9 +3929,13 @@ Beschluss
 16.11.2017
 16.11.2017
 
-54
+55
 
 Inkrafttreten
+01.04.2010
+01.01.2018
+01.04.2010
+01.04.2010
 01.04.2010
 01.04.2010
 01.01.2018
@@ -3953,6 +3985,10 @@ Inkrafttreten
 01.01.2018
 
 Quelle (ASF seit 2002)
+2009_051
+2017_098
+2009_051
+2009_051
 2009_051
 2009_051
 2017_098
