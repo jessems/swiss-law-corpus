@@ -5,199 +5,105 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/828"
 title: "Verordnung des EDI vom 13. November 2012 über den Datenaustausch für die Prämienverbilligung (VDPV-EDI)"
 short: "VDPV-EDI"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/828/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-828-20180101-de-pdf-a.pdf"
-format: "pdf"
+version: "2020-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/828/20200701/de/xml/fedlex-data-admin-ch-eli-cc-2012-828-20200701-de-xml-5.xml"
+format: "akn"
 ---
 
 832.102.2
-Verordnung des EDI
-über den Datenaustausch für die Prämienverbilligung
+
+Verordnung des EDI<br>über den Datenaustausch für die Prämienverbilligung
+
 (VDPV-EDI)
-vom 13. November 2012 (Stand am 1. Januar 2018)
+
+vom 13. November 2012 (Stand am 1. Juli 2020)
 
 Das Eidgenössische Departement des Innern (EDI),
-gestützt auf die Artikel 106c Absatz 2 und 106d Absatz 2 der Verordnung
-vom 27. Juni 19951 über die Krankenversicherung (KVV),
-Artikel 14 Absatz 2 der Verordnung vom 3. Juli 20012 über die Prämienverbilligung
-in der Krankenversicherung für Rentner und Rentnerinnen, die in einem
-Mitgliedstaat der Europäischen Gemeinschaft, in Island oder Norwegen wohnen
-(VPVKEG)
-und Artikel 54a Absatz 6 der Verordnung vom 15. Januar 19713 über
-die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung,
+
+gestützt auf die Artikel 106*c* Absatz 2 und 106*d* Absatz 2 der Verordnung vom 27. Juni 1995[^1] über die Krankenversicherung (KVV),<br>auf Artikel 14 Absatz 2 der Verordnung vom 3. Juli 2001<sup>[^2]</sup> über die Prämienverbilligung in der Krankenversicherung für Rentner und Rentnerinnen, die in einem Mitgliedstaat der Europäischen Union, in Island oder Norwegen wohnen (VPVKEU) <br>und auf Artikel 54*a* Absätze 5<sup>bis</sup> und 6 der Verordnung vom 15. Januar 1971[^3] über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELV),[^4]
+
 verordnet:
 
-Art. 1
+###### Art. 1 Gegenstand
 
-Gegenstand
+Diese Verordnung regelt die technischen und organisatorischen Vorgaben und das Datenformat, nach denen Daten nach den Artikeln 65 Absatz 2 und 66*a* des Bundesgesetzes vom 18. März 1994[^5] über die Krankenversicherung (KVG) und Artikel 21*a* des Bundesgesetzes vom 6. Oktober 2006[^6] über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG) elektronisch ausgetauscht werden.
 
-Diese Verordnung regelt die technischen und organisatorischen Vorgaben und das
-Datenformat, nach denen Daten nach den Artikeln 65 Absatz 2 und 66a des Bundesgesetzes vom 18. März 19944 über die Krankenversicherung (KVG) und Artikel 21a
-des Bundesgesetzes vom 6. Oktober 20065 über Ergänzungsleistungen zur Alters-,
-Hinterlassenen- und Invalidenversicherung (ELG) elektronisch ausgetauscht werden.
-Art. 2
+###### Art. 2 Kantonale Stelle nach Artikel 106b Absatz 1 KVV
 
-Kantonale Stelle nach Artikel 106b Absatz 1 KVV
+<sup>1</sup> Die kantonale Stelle nach Artikel 106*b* Absatz 1 KVV meldet Daten zur Prämienverbilligung nach dem KVG[^7] und zum Pauschalbetrag für die obligatorische Krankenpflegeversicherung nach Artikel 10 Absatz 3 Buchstabe d ELG[^8].
 
-1 Die kantonale Stelle nach Artikel 106b Absatz 1 KVV meldet Daten zur Prämien-
+<sup>2</sup> Die gemeinsame Einrichtung nach Artikel 18 KVG meldet die für den Vollzug der VPVKEU notwendigen Daten. Sie ist einer kantonalen Stelle nach Artikel 106*b* Absatz 1 KVV gleichgestellt.[^9]
 
-verbilligung nach dem KVG6 und zum Pauschalbetrag für die obligatorische Krankenpflegeversicherung nach Artikel 10 Absatz 3 Buchstabe d ELG7.
-2 Die gemeinsame Einrichtung nach Artikel 18 KVG meldet die für den Vollzug der
+###### Art. 3 Verbund
 
-VPVKEG notwendigen Daten. Sie ist einer kantonalen Stelle nach Artikel 106b
-Absatz 1 KVV gleichgestellt.
+Die kantonalen Stellen nach Artikel 106*b* Absatz 1 KVV und die Versicherer müssen eine geschlossene Benutzergruppe (Verbund) bilden.
 
-AS 2012 6853
-1
-SR 832.102
-2
-SR 832.112.5
-3
-SR 831.301
-4
-SR 832.10
-5
-SR 831.30
-6
-SR 832.10
-7
-SR 831.30
+###### Art. 4 Datenaustauschplattform
 
-1
+<sup>1</sup> Die kantonalen Stellen nach Artikel 106*b* Absatz 1 KVV und Versicherer (Verbundteilnehmerinnen) verwenden für den Datenaustausch die Datenaustauschplattform Sedex des Bundesamts für Statistik.
 
-832.102.2
-Art. 3
+<sup>2</sup> Sie sind für die Meldungen verantwortlich, stellen deren Verschlüsselung und Nachvollziehbarkeit von der Senderin bis zur Empfängerin sicher und tragen die Umsetzungskosten, auch wenn sie Dritte beauftragen, die Übermittlung der Meldungen zwischen ihnen und Sedex sicherzustellen.
 
-Kranken- und Unfallversicherung
+###### Art. 5 Meldeprozesse
 
-Verbund
+<sup>1</sup>
 
-Die kantonalen Stellen nach Artikel 106b Absatz 1 KVV und die Versicherer müssen eine geschlossene Benutzergruppe (Verbund) bilden.
-Art. 4
+Der Datenaustausch erfolgt über folgende Meldeprozesse:
 
-Datenaustauschplattform
+- a. Meldung einer Prämienverbilligung durch die kantonale Stelle nach Artikel 106*b* Absatz 1 KVV;
+- b. Meldung der Verkürzung oder Aufhebung einer Prämienverbilligung durch die kantonale Stelle nach Artikel 106*b* Absatz 1 KVV;
+- c. Meldung von wesentlichen Änderungen des Versicherungsverhältnisses durch den Versicherer;
+- d. Meldung der Jahresrechnung durch den Versicherer;
+- e.[^10] Meldung der tatsächlichen Prämie nach Artikel 16*d* ELV[^11] durch den Versicherer.
 
-1 Die kantonalen Stellen nach Artikel 106b Absatz 1 KVV und Versicherer (Ver-
+<sup>2</sup> Als wesentliche Änderungen des Versicherungsverhältnisses gelten Änderungen der Versicherungsdaten, die für die Gewährung der Prämienverbilligung entscheidend sind.
 
-bundteilnehmerinnen) verwenden für den Datenaustausch die Datenaustauschplattform Sedex des Bundesamts für Statistik.
-2 Sie sind für die Meldungen verantwortlich, stellen deren Verschlüsselung und
+<sup>3</sup> Die Kantone können weitere Meldeprozesse vorsehen.
 
-Nachvollziehbarkeit von der Senderin bis zur Empfängerin sicher und tragen die
-Umsetzungskosten, auch wenn sie Dritte beauftragen, die Übermittlung der Meldungen zwischen ihnen und Sedex sicherzustellen.
-Art. 5
+###### Art. 6[^12] Standard für den Datenaustausch
 
-Meldeprozesse
+<sup>1</sup> Die Verbundsteilnehmerinnen müssen für die Meldeprozesse nach Artikel 5 Absatz 1 die Struktur und Semantik der zu meldenden Daten (Meldeformat), die Aktionen, Reaktionen und Optionen der am Verbund Beteiligten (Verhalten) sowie die Grundlagen zur technischen Einbindung in den Verbund (Meldungsübermittlung) gemäss dem «Konzept Datenaustausch Prämienverbilligung», Version 4.1 vom 25. März 2020[^13], (PV-Standard) einhalten.
 
-1 Der Datenaustausch erfolgt über folgende Meldeprozesse:
+<sup>2</sup> Der Begriff der Tarifprämie nach Ziffer 3.2.5 des PV-Standards entspricht dem Begriff der tatsächlichen Prämie nach Artikel 16*d* ELV[^14].
 
-a.
+###### Art. 7 Zu meldende Daten
 
-Meldung einer Prämienverbilligung durch die kantonale Stelle nach Artikel 106b Absatz 1 KVV;
+<sup>1</sup> Die Verbundsteilnehmerinnen melden die nach dem PV-Standard für die Meldeprozesse nach Artikel 5 Absatz 1 notwendigen Daten.
 
-b.
+<sup>2</sup> Sie dürfen Zusatzdaten im Sinne von Ziffer 3.2.17 des PV-Standards melden, wenn das kantonale Recht dies vorsieht.[^15]
 
-Meldung der Verkürzung oder Aufhebung einer Prämienverbilligung durch
-die kantonale Stelle nach Artikel 106b Absatz 1 KVV;
+<sup>3</sup> Die kantonalen Stellen nach Artikel 106*b* Absatz 1 KVV dürfen Änderungen beim Betrag der jährlichen Ergänzungsleistung nach dem ELG[^16], die den Pauschalbetrag für die obligatorische Krankenpflegeversicherung nicht beeinflussen, nicht melden.
 
-c.
+###### Art. 8 Test der Meldeprozesse
 
-Meldung von wesentlichen Änderungen des Versicherungsverhältnisses
-durch den Versicherer;
+<sup>1</sup> Die Verbundsteilnehmerinnen sind verpflichtet, vor dem Start des Datenaustauschs die Meldeprozesse nach Artikel 5 Absatz 1 mit den Daten nach Artikel 7 Absatz 1 zu testen.
 
-d.
+<sup>2</sup> Das Testverfahren ist im «Test- und Einführungskonzept Datenaustausch Prämienverbilligung», Version 2.1 vom 21. August 2013[^17], festgelegt.[^18]
 
-Meldung der Jahresrechnung durch den Versicherer.
+###### Art. 9[^19] Übergangsbestimmung zur Änderung vom 4. Juni 2020
 
-2 Als wesentliche Änderungen des Versicherungsverhältnisses gelten Änderungen
+Bis zum 31. Oktober 2020 dürfen die Verbundsteilnehmerinnen das «Konzept Datenaustausch Prämienverbilligung» in der Version 2.4 vom 9. Mai 2017 verwenden.
 
-der Versicherungsdaten, die für die Gewährung der Prämienverbilligung entscheidend sind.
-3 Die Kantone können weitere Meldeprozesse vorsehen.
-
-Art. 6
-
-Standard für den Datenaustausch
-
-1 Die Verbundsteilnehmerinnen müssen für die Meldeprozesse nach Artikel 5 Ab-
-
-satz 1 die Struktur und Semantik der zu meldenden Daten (Meldeformat), die Aktionen, Reaktionen und Optionen der am Verbund Beteiligten (Verhalten) sowie die
-Grundlagen zur technischen Einbindung in den Verbund (Meldungsübermittlung)
-gemäss dem «Konzept Datenaustausch Prämienverbilligung», Version 2.4 vom
-9. Mai 20178, (PV-Standard) einhalten.9
-2 Ziffer 3.2.4 des PV-Standards ist nicht anwendbar, es sei denn das kantonale Recht
-
-sieht eine zeitliche Beschränkung im Sinne dieser Ziffer vor.
-8
-
-9
-
-2
-
-Das Dokument ist einsehbar unter www.bag.admin.ch > Versicherungen >
-Krankenversicherung > Versicherer und Aufsicht > Datenaustausch Prämienverbilligung
-Versicherer - Kantone
-Fassung gemäss Ziff. I der V des EDI vom 20. Sept. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 5527).
-
-Datenaustausch für die Prämienverbilligung. V des EDI
-
-Art. 7
-
-832.102.2
-
-Zu meldende Daten
-
-1 Die Verbundsteilnehmerinnen melden die nach dem PV-Standard für die Mel-
-
-deprozesse nach Artikel 5 Absatz 1 notwendigen Daten.
-2 Sie dürfen Zusatzdaten im Sinne von Ziffer 3.2.17 des PV-Standards melden, wenn
-
-das kantonale Recht dies vorsieht.10
-3 Die kantonalen Stellen nach Artikel 106b Absatz 1 KVV dürfen Änderungen beim
-
-Betrag der jährlichen Ergänzungsleistung nach dem ELG11, die den Pauschalbetrag
-für die obligatorische Krankenpflegeversicherung nicht beeinflussen, nicht melden.
-Art. 8
-
-Test der Meldeprozesse
-
-1 Die Verbundsteilnehmerinnen sind verpflichtet, vor dem Start des Datenaustauschs
-
-die Meldeprozesse nach Artikel 5 Absatz 1 mit den Daten nach Artikel 7 Absatz 1
-zu testen.
-2 Das Testverfahren ist im «Test- und Einführungskonzept Datenaustausch Prämien-
-
-verbilligung», Version 2.1 vom 21. August 201312, festgelegt.13
-Art. 9
-
-Übergangsbestimmung
-
-Die kantonalen Stellen nach Artikel 106b Absatz 1 KVV und die Versicherer dürfen
-ihre Daten bis zum 31. Dezember 2013 nach ihren bisherigen Verfahren melden.
-Art. 10
-
-Inkrafttreten
+###### Art. 10 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2013 in Kraft.
 
-10
-11
-12
-
-13
-
-Fassung gemäss Ziff. I der V des EDI vom 20. Sept. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 5527).
-SR 831.30
-Das Dokument ist einsehbar unter www.bag.admin.ch > Versicherungen >
-Krankenversicherung > Versicherer und Aufsicht > Datenaustausch Prämienverbilligung
-Versicherer - Kantone
-Fassung gemäss Ziff. I der V des EDI vom 27. Nov. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 4525).
-
-3
-
-832.102.2
-
-4
-
-Kranken- und Unfallversicherung
+[^1]: SR 832.102
+[^2]: SR 832.112.5
+[^3]: SR 831.301
+[^4]: Fassung gemäss Ziff. I der V des EDI vom 4. Juni 2020, in Kraft seit 1. Juli 2020 (AS 2020 2537).
+[^5]: SR 832.10
+[^6]: SR 831.30
+[^7]: SR 832.10
+[^8]: SR 831.30
+[^9]: Fassung gemäss Ziff. I der V des EDI vom 4. Juni 2020, in Kraft seit 1. Juli 2020 (AS 2020 2537).
+[^10]: Eingefügt durch Ziff. I der V des EDI vom 4. Juni 2020, in Kraft seit 1. Juli 2020 (AS 2020 2537).
+[^11]: AS 2020 599
+[^12]: Fassung gemäss Ziff. I der V des EDI vom 4. Juni 2020, in Kraft seit 1. Juli 2020 (AS 2020 2537).
+[^13]: Das Dokument ist einsehbar unter: www.bag.admin.ch > Versicherungen > Krankenversicherung > Versicherer und Aufsicht > Datenaustausch für die Prämienverbilligung zwischen Versicherern und Kantonen.
+[^14]: AS 2020 599
+[^15]: Fassung gemäss Ziff. I der V des EDI vom 20. Sept. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5527).
+[^16]: SR 831.30
+[^17]: Das Dokument ist einsehbar unter: www.bag.admin.ch > Versicherungen > Krankenversicherung > Versicherer und Aufsicht > Datenaustausch für die Prämienverbilligung zwischen Versicherern und Kantonen.
+[^18]: Fassung gemäss Ziff. I der V des EDI vom 27. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4525).
+[^19]: Fassung gemäss Ziff. I der V des EDI vom 4. Juni 2020, in Kraft seit 1. Juli 2020 (AS 2020 2537).
