@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "661.131"
 title: "Verordnung über die Gebühren im Personenstandswesen"
 lang: "de"
-version: "2012-06-30"
-source: "https://www.lexfind.ch/tolv/576/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/188833/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/126"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Gebühren im Personenstandswesen
-Vom 6. Dezember 1995 (Stand 30. Juni 2012)
+Vom 6. Dezember 1995 (Stand 1. Juli 2020)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 2 Abs. 1 und 2 des Dekretes über die durch den Staat zu beziehenden
@@ -21,13 +21,13 @@ Gebühren vom 23. November 1977 1),
 beschliesst:
 § 1
 Behandlung von Gesuchen
-Die Gebühr für die Behandlung folgender Gesuche beträgt nach Bedeutung und
+1 Die Gebühr für die Behandlung folgender Gesuche beträgt nach Bedeutung und
 Aufwand:
 a) * Adoptionen
 Fr. 200.– bis Fr. 2'000.–
 b)
-Absehen von der Zustimmung eines Elternteils zur
-Adoption
+Absehen von der Zustimmung eines Elternteils
+zur Adoption
 Fr. 200.– bis Fr. 1'000.–
 c) * Namensänderungen
 Fr. 100.– bis Fr. 1'000.–
@@ -42,13 +42,20 @@ Kindes
 Fr. 200.– bis Fr. 4'000.–
 j) * Massnahmen der Pflegekinderaufsicht
 Fr. 200.– bis Fr. 4'000.–
-k) * Widerruf von Eignungsbescheinigungen oder Bewilligungen zur Aufnahme eines bestimmten Kindes
+k) * Widerruf von Eignungsbescheinigungen oder
+Bewilligungen zur Aufnahme eines bestimmten
+Kindes
 Fr. 200.– bis Fr. 4'000.–
-1
-
+l) * Bewilligungen und Entscheide im Anwendungsbereich
+des Art. 2 HAÜ 2) und des Art. 7 BG-HAÜ 1)
+Fr. 200.– bis Fr. 4'000.–
 1)
+2)
 
 SAR 661.110
+Übereinkommen über den Schutz von Kindern und die Zusammenarbeit auf dem Gebiet der
+internationalen Adoption (Haager Adoptionsübereinkommen, HAÜ) vom 29. Mai 1993
+(SR 0.211.221.311)
 
 * Änderungstabellen am Schluss des Erlasses
 AGS 1996 S. 33
@@ -56,20 +63,16 @@ AGS 1996 S. 33
 1
 
 661.131
-l) *
-
-Bewilligungen und Entscheide im Anwendungsbereich
-Fr. 200.– bis Fr. 4'000.–
-des Art. 2 HAÜ 1) und des Art. 7 BG-HAÜ 2)
 m) * Adoptionsbescheinigungen (Art. 12 BG-HAÜ)
 Fr. 50.– bis Fr. 200.–
 n) * Änderung, Ergänzung oder Erneuerung von Eignungsbescheinigungen oder Bewilligungen zur Aufnahme
 eines bestimmten Kindes
 Fr. 100.– bis Fr. 2'000.–
-o) * Suche nach leiblichen Angehörigen
-Fr. 200.– bis Fr. 2'000.–
+o) * …
 p) * Nachadoptionsberichte
 Fr. 200.– bis Fr. 2'000.–
+2 Die Suche nach leiblichen Angehörigen gemäss den Art. 268b und 268c ZGB 2)
+erfolgt unter Vorbehalt von § 9 unentgeltlich. *
 § 2*
 
 …
@@ -92,54 +95,39 @@ Fr. 200.– bis Fr. 2'000.–
 
 § 7
 Gebührenzuschlag
-1
-Für Amtshandlungen, die auf Ersuchen hin dringlich verrichtet werden oder ausserordentlich aufwendig sind, können Zuschläge bis zu 50 % der ordentlichen Gebühr erhoben werden. *
+1 Für Amtshandlungen, die auf Ersuchen hin dringlich verrichtet werden oder ausserordentlich aufwendig sind, können Zuschläge bis zu 50 % der ordentlichen Gebühr erhoben werden. *
 § 8*
 Gebührenermässigung oder -erlass
-Wird ein Gesuch zurückgezogen oder gegenstandslos, so kann das Departement
+1 Wird ein Gesuch zurückgezogen oder gegenstandslos, so kann das Departement
 Volkswirtschaft und Inneres die Gebühr, wenn die Umstände es rechtfertigen, ermässigen oder erlassen.
-
-1
-
 § 9*
 Auslagen
-Auslagen für Abklärungen, Gutachten, Übersetzungen, Porti usw. werden separat
+1 Auslagen für Abklärungen, Gutachten, Übersetzungen, Porti usw. werden separat
 nach effektivem Aufwand in Rechnung gestellt.
-
-1
-
+§ 10
+Solidarhaftung
+1 Sind für eine Amtshandlung mehrere Personen kostenpflichtig, so haften sie solidarisch.
 1)
 
 2)
 
 2
 
-Übereinkommen über den Schutz von Kindern und die Zusammenarbeit auf dem Gebiet der
-internationalen Adoption (Haager Adoptionsübereinkommen, HAÜ) vom 29. Mai 1993
-(SR 0.211.221.311)
 Bundesgesetz zum Haager Adoptionsübereinkommen und über Massnahmen zum Schutz
 des Kindes bei internationalen Adoptionen (BG-HAÜ) vom 22. Juni 2001 (SR 211.221.31)
+Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907 (SR 210)
 
 661.131
-§ 10
-Solidarhaftung
-1
-Sind für eine Amtshandlung mehrere Personen kostenpflichtig, so haften sie solidarisch.
 § 11
 Vorschuss
-Für die erwarteten Gebühren und Auslagen kann ein Vorschuss verlangt werden.
-
-1
-
+1 Für die erwarteten Gebühren und Auslagen kann ein Vorschuss verlangt werden.
 § 12
 Inkrafttreten, Aufhebung bisherigen Rechts
-Diese Verordnung ist nach der Genehmigung durch das Eidgenössische Justiz- und
+1 Diese Verordnung ist nach der Genehmigung durch das Eidgenössische Justiz- und
 Polizeidepartement in der Gesetzessammlung zu publizieren. Sie tritt am 1. April
 1996 in Kraft.
-2
-Die Verordnung über die Gebühren im Personenstandswesen vom 17. Oktober
+2 Die Verordnung über die Gebühren im Personenstandswesen vom 17. Oktober
 1983 1) ist aufgehoben.
-1
 
 Aarau, den 6. Dezember 1995
 
@@ -189,6 +177,8 @@ Beschluss
 09.05.2012
 09.05.2012
 09.05.2012
+20.05.2020
+20.05.2020
 
 4
 
@@ -220,6 +210,8 @@ Inkrafttreten
 30.06.2012
 30.06.2012
 30.06.2012
+01.07.2020
+01.07.2020
 
 Element
 § 1 Abs. 1, lit. e)
@@ -249,6 +241,8 @@ Element
 § 1 Abs. 1, lit. n)
 § 1 Abs. 1, lit. p)
 § 7 Abs. 1
+§ 1 Abs. 1, lit. o)
+§ 1 Abs. 2
 
 Änderung
 aufgehoben
@@ -278,6 +272,8 @@ geändert
 geändert
 eingefügt
 geändert
+aufgehoben
+eingefügt
 
 AGS Fundstelle
 AGS 1999 S. 240
@@ -307,6 +303,8 @@ AGS 2012/3-17
 AGS 2012/3-17
 AGS 2012/3-17
 AGS 2012/3-17
+AGS 2020/9-10
+AGS 2020/9-10
 
 661.131
 
@@ -330,7 +328,9 @@ Element
 § 1 Abs. 1, lit. n)
 § 1 Abs. 1, lit. n)
 § 1 Abs. 1, lit. o)
+§ 1 Abs. 1, lit. o)
 § 1 Abs. 1, lit. p)
+§ 1 Abs. 2
 §2
 §3
 §4
@@ -359,7 +359,9 @@ Beschluss
 03.09.2003
 09.05.2012
 03.09.2003
+20.05.2020
 09.05.2012
+20.05.2020
 15.09.1999
 15.09.1999
 15.09.1999
@@ -388,7 +390,9 @@ Inkrafttreten
 01.11.2003
 30.06.2012
 01.11.2003
+01.07.2020
 30.06.2012
+01.07.2020
 01.01.2000
 01.01.2000
 01.01.2000
@@ -416,6 +420,8 @@ eingefügt
 eingefügt
 eingefügt
 geändert
+eingefügt
+aufgehoben
 eingefügt
 eingefügt
 aufgehoben
@@ -446,7 +452,9 @@ AGS 2003 S. 240
 AGS 2003 S. 240
 AGS 2012/3-17
 AGS 2003 S. 240
+AGS 2020/9-10
 AGS 2012/3-17
+AGS 2020/9-10
 AGS 1999 S. 240
 AGS 1999 S. 240
 AGS 1999 S. 240
