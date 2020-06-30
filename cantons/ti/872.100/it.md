@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "872.100"
 title: "Legge sull’assistenza e cura a domicilio"
 lang: "it"
-version: "2020-04-01"
-source: "https://www.lexfind.ch/tolv/185575/it"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/188974/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22065"
 format: "pdf"
 ---
@@ -56,8 +56,7 @@ b) gli aiuti di economia domestica;
 c) la consulenza igienica, sanitaria e sociale;
 d) l’informazione e l’attivazione delle risorse disponibili sul territorio;
 e) l’educazione e la prevenzione sanitaria.
-2. Prestazioni di supporto all’assistenza e
-cura a domicilio
+2. Prestazioni di supporto all’assistenza e cura a domicilio
 Art. 4
 Sono considerate prestazioni di supporto all’assistenza e cura a domicilio quelle che, pur
 non essendo eseguite direttamente presso l’abitazione dell’utente, ne favoriscono la permanenza a
@@ -71,10 +70,10 @@ di barriere architettoniche.
 1Sono considerati servizi di assistenza e cura a domicilio (SACD) le organizzazioni e gli
 Art. 6
 operatori che offrono prestazioni di assistenza e cura a domicilio.
+2Sono considerati servizi d’appoggio gli enti che offrono prevalentemente prestazioni di supporto.
 1
 
 872.100
-2Sono considerati servizi d’appoggio gli enti che offrono prevalentemente prestazioni di supporto.
 3È considerato volontario ai sensi della presente legge la persona che di propria volontà partecipa,
 
 direttamente o per il tramite di un’associazione, all’offerta delle prestazioni previste dagli art. 3 e 4
@@ -356,12 +355,16 @@ b) il servizio offre prestazioni conformi alla legge e a quanto stabilito dalla 
 collabora alla realizzazione degli scopi della presente legge.
 2Il servizio finanziato mette a disposizione dell’autorità competente i dati per l’elaborazione della
 pianificazione e per le verifiche necessarie.
+3Nell’assunzione del personale, i servizi riconosciuti ai sensi dell’art. 11, a parità di requisiti e
+qualifiche e salvaguardando gli obiettivi aziendali, danno la precedenza alle persone residenti,
+purché idonee a occupare il posto di lavoro offerto. Essi tengono in debita considerazione
+candidature di chi si trova in disoccupazione o al beneficio dell’assistenza.5
 4La sottoscrizione di un contratto di prestazione, nella misura in cui i rapporti di impiego non sono
 disciplinati da normative di diritto pubblico, è subordinata alla verifica del rispetto delle condizioni di
 lavoro usuali del settore da comprovare tramite l’attestazione di adesione a un contratto collettivo di
 lavoro (CCL) o, nel caso in cui l’istituto non ne avesse sottoscritto uno, la certificazione emanata
 dalla commissione paritetica del settore che, come da mandato conferito dal Consiglio di Stato,
-attesti la conformità dei contratti individuali.5
+attesti la conformità dei contratti individuali.6
 D. Contributi degli utenti per i SACD
 1I SACD non prelevano alcun contributo dall’utente per le prestazioni ai sensi dell’art. 3
 Art. 30
@@ -400,19 +403,21 @@ A. Servizi finanziati
 Art. 34
 Possono beneficiare di contributi per spese di investimenti unicamente i SACD
 d’interesse pubblico e i servizi d’appoggio riconosciuti.
+
+5
+6
+
+6
+
+Cpv. introdotto dalla L 24.6.2019; in vigore dal 1.7.2020 - BU 2020, 198.
+Cpv. introdotto dalla L 9.12.2019; in vigore dal 1.4.2020 - BU 2020, 104.
+
+872.100
 B. Ammontare dei finanziamenti
 Art. 35
 Per la costruzione, la ricostruzione, l’ampliamento, la ristrutturazione e l’acquisto di locali
 necessari per l’offerta delle prestazioni di cui agli art. 3 e 4 il Cantone concede un contributo fino ad
 un massimo del 70% delle spese riconosciute e documentabili.
-
-5
-
-6
-
-Cpv. introdotto dalla L 9.12.2019; in vigore dal 1.4.2020 - BU 2020, 104.
-
-872.100
 Capitolo terzo
 Spese d’esercizio e di acquisto di attrezzature
 Sezione I
@@ -466,15 +471,15 @@ loro accordo.
 Sezione III
 Servizi d’appoggio
 A. Principio
+7
+
+872.100
 1Il finanziamento dei servizi d’appoggio necessari al conseguimento degli scopi della
 Art. 41
 legge e coerenti con gli indirizzi della pianificazione cantonale è assicurato da tutte le entrate
 d’esercizio e dal contributo fisso composto dalla partecipazione del Cantone da una parte e da
 quella dei Comuni dall’altra.
 2Il contributo fisso è stabilito annualmente a preventivo mediante decisione del Consiglio di Stato.
-7
-
-872.100
 
 B. Determinazione e ripartizione
 1Alla determinazione del contributo fisso e alla ripartizione dello stesso tra Cantone e
@@ -500,7 +505,7 @@ dal Consiglio di Stato. Il contributo fisso non può superare il 75% delle spese
 4Il Consiglio di Stato stabilisce i requisiti necessari per l’ottenimento del finanziamento e la
 procedura da seguire.
 Familiari curanti
-Art. 43a6 1Il Cantone può finanziare progetti e attività promossi da enti che non perseguono scopo
+Art. 43a7 1Il Cantone può finanziare progetti e attività promossi da enti che non perseguono scopo
 di lucro destinati a sostenere l’attività dei familiari curanti dell’utente e a valorizzare il loro ruolo.
 2Il finanziamento viene erogato nella forma del contributo fisso e stabilito annualmente a preventivo
 dal Consiglio di Stato. Il contributo fisso non può superare il 75% delle spese preventivate.
@@ -520,22 +525,22 @@ ammonta al massimo al 75% delle spese riconosciute e documentabili.
 4Il Consiglio di Stato stabilisce l’inizio, la sospensione, la fine, le modalità di commisurazione nonché
 la restituzione dell’aiuto diretto; definisce inoltre i criteri per la valutazione del grado di dipendenza.
 5I Comuni si assumono complessivamente i quattro quinti degli aiuti diretti, ripartiti nella misura
-corrispondente alla popolazione residente permanente comunale.7
-6Il quinto rimanente viene assunto dal Cantone.8
+corrispondente alla popolazione residente permanente comunale.8
+6Il quinto rimanente viene assunto dal Cantone.9
 TITOLO IV
 Rimedi di diritto
-A. In ambito di riconoscimento
-
 Art. introdotto dalla L 12.12.2017; in vigore dal 1.1.2019 - BU 2018, 219.
 Cpv. introdotto dalla L 20.12.2012; in vigore dal 15.2.2013 - BU 2013, 96.
-8 Cpv. introdotto dalla L 20.12.2012; in vigore dal 15.2.2013 - BU 2013, 96.
-6
+9 Cpv. introdotto dalla L 20.12.2012; in vigore dal 15.2.2013 - BU 2013, 96.
 7
+8
 
 8
 
 872.100
-Art. 459 Contro le decisioni concernenti il riconoscimento dei servizi ambulatoriali e dei servizi
+
+A. In ambito di riconoscimento
+Art. 4510 Contro le decisioni concernenti il riconoscimento dei servizi ambulatoriali e dei servizi
 d’appoggio è data facoltà di ricorso al Tribunale cantonale amministrativo secondo quanto previsto
 dalla legge sulla procedura amministrativa del 24 settembre 2013.
 B. In ambito di finanziamento
@@ -545,9 +550,9 @@ ha emesso la decisione nel termine di 30 giorni; il reclamo deve essere presenta
 motivato. La procedura di reclamo è gratuita.
 2Contro le decisioni su reclamo è dato ricorso al Consiglio di Stato, le cui decisioni sono impugnabili
 davanti al Tribunale cantonale amministrativo; è applicabile la legge sulla procedura amministrativa
-del 24 settembre 2013.10
+del 24 settembre 2013.11
 C. In ambito di prestazioni
-Art. 4711 1Contro le decisioni concernenti l’erogazione delle prestazioni di assistenza e cura a
+Art. 4712 1Contro le decisioni concernenti l’erogazione delle prestazioni di assistenza e cura a
 domicilio finanziate ai sensi della presente legge è dato ricorso al Dipartimento.
 2Contro le decisioni del Dipartimento è dato ricorso al Consiglio di Stato, le cui decisioni sono
 impugnabili davanti al Tribunale cantonale amministrativo; è applicabile la legge sulla procedura
@@ -566,15 +571,14 @@ C. Entrata in vigore
 1Decorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata
 Art. 50
 nel Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato ne stabilisce l’entrata in vigore.12
+2Il Consiglio di Stato ne stabilisce l’entrata in vigore.13
 Pubblicata nel BU 2011, 60.
 
 Art. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 476 e 481.
 Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 476.
-11 Art. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 476 e 481.
-12 Entrata in vigore: 1° gennaio 2011 - BU 2011, 55.
-9
-
+12 Art. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 476 e 481.
+13 Entrata in vigore: 1° gennaio 2011 - BU 2011, 55.
 10
+11
 
 9
