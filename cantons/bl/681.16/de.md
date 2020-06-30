@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "681.16"
 title: "Verordnung über die Organisation und Durchführung der Qualifikationsverfahren der beruflichen Grundbildung"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/188151/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/188866/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1879"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Verordnung
 über die Organisation und Durchführung der
 Qualifikationsverfahren der beruflichen Grundbildung
 (Prüfungsverordnung)
-Vom 17. März 2009 (Stand 1. Januar 2016)
+Vom 17. März 2009 (Stand 1. Juli 2020)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
@@ -223,8 +223,7 @@ unterbreiten. *
 Nur die gemäss Abs. 2ter genehmigten Kostensteigerungen unterliegen
 dem Weiterverrechnungsverzicht gemäss Abs. 2bis. *
 3
-Kandidatinnen und Kandidaten, die nach Art. 31 und Art. 32 BBV das Qualifikationsverfahren ablegen, haben die Kosten gemäss Art. 39 Abs. 2 BBV selber
-zu tragen.
+…*
 § 13
 Zutritt zu den Qualifikationsverfahren
 1
@@ -250,7 +249,13 @@ aufzukommen.
 Repetentinnen und Repetenten sowie Kandidatinnen und Kandidaten nach
 Art. 31 und Art. 32 BBV, die sich nach Erhalt des Prüfungsprogramms wieder
 abmelden, haben für die verursachten Kosten aufzukommen.
+§ 15
 
+Abbruch des Qualifikationsverfahrens oder Unregelmässigkeiten während des Qualifikationsverfahrens
+1
+Tritt eine Kandidatin oder ein Kandidat ohne entschuldbare Gründe während
+des Qualifikationsverfahrens zurück, gilt das ganze Qualifikationsverfahren als
+absolviert und nicht bestanden.
 1) SR 412.10
 
 * Änderungstabellen am Schluss des Erlasses
@@ -261,14 +266,8 @@ GS 36.1015
 
 681.16
 
-§ 15
-
-Abbruch des Qualifikationsverfahrens oder Unregelmässigkeiten während des Qualifikationsverfahrens
-1
-Tritt eine Kandidatin oder ein Kandidat ohne entschuldbare Gründe während
-des Qualifikationsverfahrens zurück, gilt das ganze Qualifikationsverfahren als
-absolviert und nicht bestanden.
 2
+
 Bei Unregelmässigkeiten während des Qualifikationsverfahrens oder bei Verwendung von unerlaubten Hilfsmitteln entscheidet die Prüfungsleitung über
 den Abbruch des Verfahrens.
 3
@@ -439,6 +438,16 @@ eingefügt
 
 GS 2015.042
 
+16.06.2020
+
+01.07.2020
+
+§ 12 Abs. 3
+
+aufgehoben
+
+GS 2020.059
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.1015
@@ -537,6 +546,16 @@ GS 2015.042
 eingefügt
 
 GS 2015.042
+
+§ 12 Abs. 3
+
+16.06.2020
+
+01.07.2020
+
+aufgehoben
+
+GS 2020.059
 
 * Änderungstabellen am Schluss des Erlasses
 
