@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "331.42"
 title: "Regierungsbeschluss über die Spitalliste Psychiatrie"
 lang: "de"
-version: "2015-04-01"
-source: "https://www.lexfind.ch/tolv/185196/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/188963/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14433"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Regierungsbeschluss
 über die Spitalliste Psychiatrie
-vom 18. November 2014 (Stand 1. April 2015)
+vom 18. November 2014 (Stand 1. Juli 2020)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -69,33 +69,55 @@ nGS 2015-047
 Bestimmung
 Erlass
 Anhang –
+Anhang –
 
-Änderungstyp nGS-Fundstelle
+Änderungstyp
 Grunderlass
-2015-047
-Inhalt geändert 2015-061
+Inhalt geändert
+Inhalt geändert
 
-Erlassdatum Vollzugsbeginn
+nGS-Fundstelle
+2015-047
+2015-061
+2020-046
+
+Erlassdatum
 18.11.2014
-01.01.2015
 28.04.2015
+19.05.2020
+
+Vollzugsbeginn
+01.01.2015
 01.04.2015
+01.07.2020
+
+Änderungstyp
+Grunderlass
+Inhalt geändert
+Inhalt geändert
+
+nGS-Fundstelle
+2015-047
+2015-061
+2020-046
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn Bestimmung
+Erlassdatum
 18.11.2014
-01.01.2015
-Erlass
 28.04.2015
-01.04.2015
-Anhang –
+19.05.2020
 
 2
 
-Änderungstyp nGS-Fundstelle
-Grunderlass
-2015-047
-Inhalt geändert 2015-061
+Vollzugsbeginn
+01.01.2015
+01.04.2015
+01.07.2020
+
+Bestimmung
+Erlass
+Anhang –
+Anhang –
 
 331.42
 Anhang
@@ -109,18 +131,19 @@ F10
 Psychische Störungen
 durch Alkohol
 
-Psychiatrische Dienste
-Graubünden,
-Klinik Beverin
+Oberwaid AG 2
 
 Spital Thurgau AG,
 Psychiatrische Dienste
 Thurgau (PDT, STGAG)
+Psychiatrische Dienste
+Graubünden,
+Klinik Beverin
 
 Clienia Littenheid AG
 
 Spitalverbund Appenzell
-Ausserrhoden 1
+Ausserrhoden1
 
 Spitalregion
 Fürstenland Toggenburg
@@ -157,11 +180,28 @@ F5,
 F7– F9
 
 Übrige Störungen
+
+b)
+b)
+
+c)
+
 Forensik
 
 Zugeteilter Leistungsauftrag
 
 a) Alkoholkurzzeittherapie am Spital Wattwil
+b) beschränkt auf die Behandlung psychosomatischer Krankheitsbilder
+c)	beschränkt auf die Behandlung von Hauptdiagnosen F5 und psychosoma­tischer
+Krankheitsbilder
+
+1
+2
+
+Geändert durch Nachtrag vom 28. April 2015, nGS 2015-061.
+Eingefügt durch II. Nachtrag vom 19. Mai 2020, nGS 2020-046.
+
+331.42
 Spitalstandorte der Leistungserbringer:
 Psychiatrieverbund Nord
 Psychiatrieverbund Süd
@@ -170,10 +210,11 @@ Spitalverbund Appenzell Ausserrhoden
 Clienia Littenheid AG
 Spital Thurgau AG, Psychiatrische Dienste Thurgau
 Psychiatrische Dienste Graubünden, Klinik Beverin
+Klinik Oberwaid AG1
 
 1
 
-Geändert durch Nachtrag vom 28. April 2015, nGS 2015-061.
+Eingefügt durch II. Nachtrag vom 19. Mai 2020, nGS 2020-046.
 
 Wil und St.Gallen
 Pfäfers
@@ -182,8 +223,9 @@ Herisau
 Littenheid
 Münsterlingen
 Cazis
+St.Gallen
 
-331.42
+331.42
 
 Alle Diagnosen (F0–F9)
 
