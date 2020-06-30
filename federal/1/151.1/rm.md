@@ -2,434 +2,272 @@
 jurisdiction: "CH"
 sr: "151.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/1498_1498_1498"
-title: "Bundesgesetz vom 24. März 1995 über die Gleichstellung von Frau und Mann (Gleichstellungsgesetz, GlG)"
+title: "Lescha federala dals 24 da mars 1995 davart l'egualitad da dunna ed um (Lescha d'egualitad, LEg)"
+short: "LEg"
 lang: "rm"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1498_1498_1498/20170101/rm/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1498_1498_1498-20170101-rm-pdf-a.pdf"
-format: "pdf"
+version: "2020-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1498_1498_1498/20200701/rm/xml/fedlex-data-admin-ch-eli-cc-1996-1498_1498_1498-20200701-rm-xml-6.xml"
+format: "akn"
 ---
 
 151.1
-Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Confederaziun, numnadamain en la correspundenza cun persunas da lingua rumantscha.
-La translaziun d’in decret federal serva a l’infurmaziun, n’ha dentant nagina validitad legala.
 
-Lescha federala
-davart l’egualitad da dunna ed um
+Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Confederaziun, numnadamain en la correspundenza cun persunas da lingua rumantscha. La translaziun d’in decret federal serva a l’infurmaziun, n’ha dentant nagina validitad legala.
+
+Lescha federala<br>davart l’egualitad da dunna ed um
+
 (Lescha d’egualitad, LEg)
-dals 24 da mars 1995 (versiun dal 1. da schaner 2017)
+
+dals 24 da mars 1995 (versiun dal 1. da fanadur 2020)
 
 L’Assamblea federala da la Confederaziun svizra,
-sa basond sin ils artitgels 4 alinea 2, 34ter alinea 1 litera a, 64 ed 85 cifra 3 da la
-Constituziun federala1,
-suenter avair gì invista da la missiva dal Cussegl federal dals 24 da favrer 19932,
+
+sa basond sin ils artitgels 8 alinea 3, 110 alinea 1 litera a, 122 e 173 alinea 2 da la Constituziun federala[^1],[^2]<br>suenter avair gì invista da la missiva dal Cussegl federal dals 24 da favrer 1993[^3],
+
 concluda:
 
-1. secziun
+# 1. secziun Intent
 
-Intent
+###### Art. 1
 
-Art. 1
 Questa lescha ha l’intent da promover l’egualitad effectiva tranter dunna ed um.
 
-2. secziun
+# 2. secziun Egualitad en la vita professiunala
 
-Egualitad en la vita professiunala
+###### Art. 2 Princip
 
-Art. 2
+Las disposiziuns da questa secziun valan per las relaziuns da lavur tenor il Dretg d’obligaziuns[^4] sco er per tut las relaziuns da lavur da dretg public en la Confederaziun, en ils chantuns ed en las vischnancas.
 
-Princip
+###### Art. 3 Scumond da discriminaziun
 
-Las disposiziuns da questa secziun vala per las relaziuns da lavur tenor il Dretg
-d’obligaziuns3 sco er per tut las relaziuns da lavur da dretg public en la
-Confederaziun, en ils chantuns ed en las vischnancas.
-Art. 3
+<sup>1</sup> Lavurantas e lavurants na dastgan betg vegnir dischavantagiads ni directamain ni indirectamain pervia da lur schlattaina, numnadamain betg sa referind al stadi civil, a la situaziun famigliara u, en cas da lavurantas, ad ina gravidanza.
 
-Scumond da discriminaziun
+<sup>2</sup> Quest scumond vala en spezial per l’engaschament, per l’attribuziun da las incumbensas, per la concepziun da las relaziuns da lavur, per la salarisaziun, per la scolaziun, per la furmaziun supplementara, per la promoziun e per la relaschada.
 
-1 Lavurantas e lavurants na dastgan betg vegnir dischavantagiads ni directamain ni
+<sup>3</sup> Mesiras adequatas per realisar l’egualitad effectiva na muntan betg ina discriminaziun.
 
-indirectamain pervia da lur schlattaina, numnadamain betg sa referind al stadi civil,
-a la situaziun famigliara u, en cas da lavurantas, ad ina gravidanza.
+###### Art. 4 Discriminaziun tras mulestas sexualas
 
-AS 1996 1498
-1
-[BS 1 3; AS 1981 1243]. A las disp. numnadas correspundan oz ils art. 8 al. 3, 41 al. 1
-lit. d, 122 e 173 al. 2 da la SRt. dals 18 d’avr. 1999 (SR 101).
-2
-BBl 1993 I 1248
-3
-SR 220
+Sco cumportament discriminant vegn resguardà mintga cumportament mulestus da natira sexuala u in auter cumportament sin basa da l’appartegnientscha sexuala che pregiuditgescha la dignitad da las dunnas e dals umens a la plazza da lavur. Latiers tutgan en spezial smanatschas, l’empermischun d’avantatgs, l’imposiziun da sforz e l’applicaziun da squitsch per cuntanscher favurs da natira sexuala.
 
-1
+###### Art. 5 Pretensiuns giuridicas
 
-151.1
+<sup>1</sup>
 
-Dretgs fundamentals
+Tgi ch’è pertutgà d’ina discriminaziun en il senn dals artitgels 3 e 4 po dumandar la dretgira u l’autoritad administrativa:
 
-2 Quest
+- a. da scumandar u da tralaschar ina discriminaziun smanatschanta;
+- b. d’eliminar ina discriminaziun existenta;
+- c. da constatar l’existenza d’ina discriminaziun, sche quella chaschuna vinavant disturbis;
+- d. d’ordinar il pajament dal salari debità.
 
-scumond vala en spezial per l’engaschament, per l’attribuziun da las
-incumbensas, per la concepziun da las relaziuns da lavur, per la salarisaziun, per la
-scolaziun, per la furmaziun supplementara, per la promoziun e per la relaschada.4
+<sup>2</sup> Sche la discriminaziun consista d’ina refusa d’in engaschament u d’ina disditga d’ina relaziun da lavur tenor il Dretg d’obligaziuns, ha la persuna pertutgada mo il dretg da survegnir ina indemnisaziun. Quella sto vegnir fixada considerond tut las circumstanzas e vegn calculada sin basa da l’eventual salari u dal salari effectiv.
 
-3 Mesiras
+<sup>3</sup> En cas d’ina discriminaziun tras mulestas sexualas po la dretgira u l’autoritad administrativa conceder a la persuna pertutgada ultra da quai ina indemnisaziun, nun che las patrunas u ils patruns possian cumprovar d’avair prendì mesiras ch’èn tenor l’experientscha necessarias ed adequatas per impedir mulestas sexualas e che pon vegnir pretendidas giustifitgadamain d’ellas e d’els. L’indemnisaziun sto vegnir fixada considerond tut las circumstanzas e vegn calculada sin basa da la media dal salari svizzer.
 
-adequatas per realisar l’egualitad effectiva na muntan betg ina
-discriminaziun.
-Art. 4
+<sup>4</sup> L’indemnisaziun en cas d’ina discriminaziun tras la refusa d’in engaschament tenor l’alinea 2 na dastga betg surpassar l’import che correspunda a trais salaris mensils. La summa totala da las indemnisaziuns na dastga er alura betg surpassar quest import, sche pliras persunas fan valair in dretg d’indemnisaziun pervia d’ina refusa discriminanta da la medema plazza da lavur. Sche la discriminaziun consista en la disditga d’ina relaziun da lavur tenor il Dretg d’obligaziuns tenor l’alinea 2 u en mulestas sexualas tenor l’alinea 3, na dastga l’indemnisaziun betg surpassar l’import che correspunda a sis salaris mensils.
 
-Discriminaziun tras mulestas sexualas
+<sup>5</sup> Resalvads restan ils dretgs d’indemnisaziun e da bunificaziun sco er ulteriurs dretgs contractuals.
 
-Sco cumportament discriminant vegn resguardà mintga cumportament mulestus da
-natira sexuala u in auter cumportament sin basa da l’appartegnientscha sexuala che
-pregiuditgescha la dignitad da las dunnas e dals umens a la plazza da lavur. Latiers
-tutgan en spezial smanatschas, l’empermischun d’avantatgs, l’imposiziun da sforz e
-l’applicaziun da squitsch per cuntanscher favurs da natira sexuala.
-Art. 5
+###### Art. 6 Facilitaziun da la chargia da cumprova
 
-Pretensiuns giuridicas
+En quai che concerna l’attribuziun da las incumbensas, la concepziun da las relaziuns da lavur, la salarisaziun, la scolaziun, la furmaziun supplementara, la promoziun e la relaschada vegn supponida ina discriminaziun, sche quella vegn cumprovada vardaivlamain da la persuna pertutgada.
 
-1 Tgi ch’è pertutgà d’ina discriminaziun en il senn dals artitgels 3 e 4 po dumandar
+###### Art. 7 Plants e recurs d’organisaziuns
 
-la dretgira u l’autoritad administrativa:
-a.
+<sup>1</sup> Organisaziuns che promovan tenor lur statuts l’egualitad tranter dunna ed um u che defendan ils interess da las lavurantas e dals lavurants e che existan dapi almain 2 onns pon laschar constatar en l’agen num ch’igl exista ina discriminaziun, sch’il resultat da la procedura ha previsiblamain consequenzas per in dumber pli grond da relaziuns da lavur. Ellas ston dar l’occasiun a la patruna u al patrun pertutgà da prender posiziun avant ch’ellas appelleschan ad in post da mediaziun u inoltreschan in plant.
 
-da scumandar u da tralaschar ina discriminaziun smanatschanta;
+<sup>2</sup> Dal rest valan las disposiziuns per ils plants e per ils recurs da persunas singulas tenor il senn.
 
-b.
+# 3. secziun Disposiziuns spezialas per relaziuns da lavur tenor il Dretg d’obligaziuns[^5]
 
-d’eliminar ina discriminaziun existenta;
+###### Art. 8 Procedura en cas d’ina refusa discriminanta da l’engaschament
 
-c.
+<sup>1</sup> Persunas, da las qualas l’annunzia per in engaschament n’è betg vegnida resguardada e che fan valair ina discriminaziun pon pretender ina motivaziun en scrit da la patruna u dal patrun.
 
-da constatar l’existenza d’ina discriminaziun, sche quella chaschuna
-vinavant disturbis;
+<sup>2</sup> Il dretg d’ina indemnisaziun tenor l’artitgel 5 alinea 2 è pers, sch’il plant na vegn betg purtà entaifer 3 mais dapi che la patruna u il patrun ha communitgà la refusa da l’engaschament.
 
-d.
+###### Art. 9 Procedura en cas d’ina disditga discriminanta
 
-d’ordinar il pajament dal salari debità.
+Sch’ina lavuranta u in lavurant vegn discriminà tras la disditga, è applitgabel l’artitgel 336*b* dal Dretg d’obligaziuns[^6].
 
-2 Sche la discriminaziun consista d’ina refusa d’in engaschament u d’ina desditga
+###### Art. 10 Protecziun cunter la disditga
 
-d’ina relaziun da lavur tenor il Dretg d’obligaziuns, ha la persuna pertutgada mo il
-dretg da survegnir ina indemnisaziun. Quella sto vegnir fixada considerond tut las
-circumstanzas e vegn calculada sin basa da l’eventual salari u dal salari effectiv.
-3 En cas d’ina discriminaziun tras mulestas sexualas po la dretgira u l’autoritad
+<sup>1</sup> La disditga da la relaziun da lavur tras la patruna u il patrun è contestabla, sch’ella vegn fatga senza in motiv giustifitgà sin basa d’in recurs entaifer il manaschi cunter ina discriminaziun u sin basa d’ina appellaziun che la lavuranta u il lavurant ha fatg al post da mediaziun u a la dretgira.
 
-administrativa conceder a la persuna pertutgada ultra da quai ina indemnisaziun, nun
-che las patrunas u ils patruns possian cumprovar d’avair prendì mesiras ch’èn tenor
-l’experientscha necessarias ed adequatas per impedir mulestas sexualas e che pon
-vegnir pretendidas giustifitgadamain d’ellas e d’els. L’indemnisaziun sto vegnir
-fixada considerond tut las circumstanzas e vegn calculada sin basa da la media dal
-salari svizzer.
-4 L’indemnisaziun en cas d’ina discriminaziun tras la refusa d’in engaschament
+<sup>2</sup> La protecziun cunter la disditga vala entant che la procedura da recurs entaifer il manaschi, ina procedura da mediaziun u ina procedura giudiziala dura sco er anc 6 mais pli ditg.
 
-tenor l’alinea 2 na dastga betg surpassar l’import che correspunda a trais salaris
-mensils. La summa totala da las indemnisaziuns na dastga er alura betg surpassar
-quest import, sche pliras persunas fan valair in dretg d’indemnisaziun pervia d’ina
-refusa discriminanta da la medema plazza da lavur. Sche la discriminaziun consista
-en la desditga d’ina relaziun da lavur tenor il Dretg d’obligaziuns tenor l’alinea 2 u
-en mulestas sexualas tenor l’alinea 3, na dastga l’indemnisaziun betg surpassar
-l’import che correspunda a sis salaris mensils.
-4
+<sup>3</sup> La disditga sto vegnir contestada tar la dretgira avant la fin dal termin da disditga. La dretgira po ordinar il reengaschament provisoric da la lavuranta u dal lavurant per la durada da la procedura, sch’i para dad esser probabel che las premissas per l’aboliziun da la disditga èn ademplidas.
 
-2
+<sup>4</sup> Durant la procedura po la lavuranta u il lavurant desister da cuntinuar la relaziun da lavur e far valair empè da quai ina indemnisaziun tenor l’artitgel 336*a* dal Dretg d’obligaziuns[^7].
 
-Questa midada tenor la LF dals 20 da zercl. 2014 davart il perfecziunament, en vigur dapi
-il 1. da schan. 2017, concerna mo il text franzos e talian (AS 2016 689; BBl 2013 3729).
+<sup>5</sup> Quest artitgel vala tenor il senn per disditgas ch’èn vegnidas fatgas pervia dal plant d’ina organisaziun tenor l’artitgel 7.
 
-Lescha d’egualitad
+###### Art. 11 e 12[^8]
 
-151.1
+# 4. secziun Protecziun giuridica tar relaziuns da lavur da dretg public
 
-5 Resalvads
+###### Art. 13
 
-restan ils dretgs d’indemnisaziun e da bunificaziun sco er ulteriurs
-dretgs contractuals.
-Art. 65
+<sup>1</sup> La protecziun giuridica tar relaziuns da lavur da dretg public sa drizza tenor las disposiziuns generalas da la Lescha federala davart l’organisaziun giudiziala. Per recurs dal persunal da la Confederaziun vala ultra da quai l’artitgel 58 da la Lescha dals 30 da zercladur 1927[^9] davart las funcziunarias ed ils funcziunaris.
 
-Facilitaziun da la chargia da cumprova
+<sup>2</sup> Sch’ina persuna vegn discriminada dal fatg che sia candidatura è vegnida refusada tar l’emprima constituziun d’ina relaziun da lavur, è applitgabel l’artitgel 5 alinea 2. L’indemnisaziun po vegnir pretendida directamain cun in recurs cunter la disposiziun refusanta.
 
-En quai che concerna l’attribuziun da las incumbensas, la concepziun da las
-relaziuns da lavur, la salarisaziun, la scolaziun, la furmaziun supplementara, la
-promoziun e la relaschada vegn supponida ina discriminaziun, sche quella vegn
-cumprovada vardaivlamain da la persuna pertutgada.
-Art. 7
+<sup>3</sup> Emploiadas ed emploiads federals pon sa drizzar ad ina cumissiun da mediaziun entaifer il termin da recurs tenor l’artitgel 50 da la Lescha federala dals 20 da december 1968[^10] davart la procedura administrativa. Quella cusseglia las partidas ed emprova da cuntanscher ina reconciliaziun.[^11]
 
-Plants e recurs d’organisaziuns
+<sup>4</sup> ...[^12]
 
-1 Organisaziuns che promovan tenor lur statuts l’egualitad tranter dunna ed um u che
+<sup>5</sup> La procedura è gratuita; exceptads da quai èn process iniziads da levsenn. En la procedura davant il Tribunal federal sa drizza l’obligaziun da surpigliar ils custs tenor la Lescha federala dals 17 da zercladur 2005[^13] davart il Tribunal federal.[^14]
 
-defendan ils interess da las lavurantas e dals lavurants e che existan dapi almain 2
-onns pon laschar constatar en l’agen num ch’igl exista ina discriminaziun, sch’il
-resultat da la procedura ha previsiblamain consequenzas per in dumber pli grond da
-relaziuns da lavur. Ellas ston dar l’occasiun a la patruna u al patrun pertutgà da
-prender posiziun avant ch’ellas appelleschan ad in post da mediaziun u inoltreschan
-in plant.
-2 Dal rest valan las disposiziuns per ils plants e per ils recurs da persunas singulas
+# 4a. secziun<sup>[^15]</sup> Analisa da l’egualitad da las pajas e verificaziun
 
-tenor il senn.
+###### Art. 13a Obligaziun d’analisar l’egualitad da las pajas
 
-3. secziun
-Disposiziuns spezialas per relaziuns da lavur tenor il
-Dretg d’obligaziuns6
-Art. 8
+<sup>1</sup> Patruns che occupan 100 lavurants u dapli al cumenzament d’in onn, analiseschan l’egualitad da las pajas entaifer il manaschi per quel onn. Ils emprendists na vegnan betg quintads sco lavurants.
 
-Procedura en cas d’ina refusa discriminanta da l’engaschament
+<sup>2</sup> L’analisa da l’egualitad da las pajas vegn repetida mintga 4 onns. Sch’il dumber da lavurants croda durant questa perioda sut 100, vegn l’egualitad da las pajas pir puspè analisada, cur ch’il dumber da 100 lavurants è cuntanschì.
 
-1 Persunas,
+<sup>3</sup> Sche l’analisa da l’egualitad da las pajas mussa che l’egualitad da las pajas vegn observada, vegnan ils patruns deliberads da l’obligaziun da repeter l’analisa.
 
-da las qualas l’annunzia per in engaschament n’è betg vegnida
-resguardada e che fan valair ina discriminaziun pon pretender ina motivaziun en
-scrit da la patruna u dal patrun.
+###### Art. 13b Excepziun da l’obligaziun d’analisar l’egualitad da las pajas
 
-2 Il dretg d’ina indemnisaziun tenor l’artitgel 5 alinea 2 è pers, sch’il plant na vegn
+Betg obligads d’analisar l’egualitad da las pajas n’èn patruns:
 
-betg purtà entaifer 3 mais dapi che la patruna u il patrun ha communitgà la refusa da
-l’engaschament.
-Art. 9
+- a. ch’èn suttamess ad ina controlla davart l’observaziun da l’egualitad da las pajas en il rom d’ina procedura per la surdada d’ina incarica publica;
+- b. ch’èn suttamess ad ina tala controlla en il rom d’ina dumonda da survegnir subvenziuns; u
+- c. ch’èn gia stads suttamess ad ina tala controlla ed han cumprovà ch’els adempleschan las pretensiuns, premess ch’i n’èn betg passads dapli che 4 onns dapi il mais da referenza da la controlla.
 
-Procedura en cas d’ina desditga discriminanta
+###### Art. 13c Metoda da l’analisa da l’egualitad da las pajas
 
-Sch’ina lavuranta u in lavurant vegn discriminà tras la desditga, è applitgabel
-l’artitgel 336b dal Dretg d’obligaziuns7.
+<sup>1</sup> L’egualitad da las pajas sto vegnir analisada tenor ina metoda scientifica e confurma al dretg.
 
-5
-6
-7
+<sup>2</sup> La Confederaziun metta a disposiziun a tut ils patruns in tool da standard gratuit per l’analisa.
 
-Questa midada tenor la LF dals 20 da zercl. 2014 davart il perfecziunament, en vigur dapi
-il 1. da schan. 2017, concerna mo il text franzos e talian (AS 2016 689; BBl 2013 3729).
-SR 220
-SR 220
+###### Art. 13d Verificaziun da l’analisa da l’egualitad da las pajas
 
-3
+<sup>1</sup>
 
-151.1
-Art. 10
+Patruns ch’èn suttamess al Dretg d’obligaziuns[^16] laschan verifitgar lur analisa da l’egualitad da las pajas tras in post independent. Per quest intent pon els tscherner tranter:
 
-Dretgs fundamentals
+- a. ina interpresa da revisiun cun in’admissiun tenor la Lescha dals 16 da december 2005[^17] davart la surveglianza da la revisiun; u
+- b. in’organisaziun tenor l’artitgel 7 u ina represchentanza dals lavurants tenor la Lescha da participaziun dals 17 da december 1993[^18].
 
-Protecziun cunter la desditga
+<sup>2</sup> Il Cussegl federal fixescha ils criteris per la scolaziun dals revisurs directivs.
 
-1 La desditga da la relaziun da lavur tras la patruna u il patrun è contestabla, sch’ella
+<sup>3</sup> Il Cussegl federal regla la realisaziun da la verificaziun da l’analisa da l’egualitad da las pajas tar la Confederaziun.
 
-vegn fatga senza in motiv giustifitgà sin basa d’in recurs entaifer il manaschi cunter
-ina discriminaziun u sin basa d’ina appellaziun che la lavuranta u il lavurant ha fatg
-al post da mediaziun u a la dretgira.
-2 La protecziun cunter la desditga vala entant che la procedura da recurs entaifer il
+<sup>4</sup> Ils chantuns reglan la realisaziun da la verificaziun da las analisas da l’egualitad da las pajas en lur champ da cumpetenza.
 
-manaschi, ina procedura da mediaziun u ina procedura giudiziala dura sco er anc 6
-mais pli ditg.
-3 La desditga sto vegnir contestada tar la dretgira avant la fin dal termin da desditga.
+###### Art. 13e Verificaziun tras ina interpresa da revisiun admessa
 
-La dretgira po ordinar il reengaschament provisoric da la lavuranta u dal lavurant per
-la durada da la procedura, sch’i para dad esser probabel che las premissas per
-l’aboliziun da la desditga èn ademplidas.
-4 Durant la procedura po la lavuranta u il lavurant desister da cuntinuar la relaziun
+<sup>1</sup> Il patrun surdat a l’interpresa da revisiun tut ils documents e tut las infurmaziuns ch’ella dovra per pudair far la verificaziun.
 
-da lavur e far valair empè da quai ina indemnisaziun tenor l’artitgel 336a dal Dretg
-d’obligaziuns8.
-5 Quest artitgel vala tenor il senn per desditgas ch’èn vegnidas fatgas pervia dal plant
+<sup>2</sup> L’interpresa da revisiun verifitgescha, sche l’egualitad da las pajas è vegnida analisada en moda formalmain correcta.
 
-d’ina organisaziun tenor l’artitgel 7.
-Art. 11 e 129
+<sup>3</sup> Entaifer 1 onn suenter la realisaziun da l’analisa da l’egualitad da las pajas redigia ella in rapport davart la realisaziun da l’analisa per mauns da la direcziun da l’interpresa verifitgada.
 
-4. secziun
+###### Art. 13f Verificaziun tras in’organisaziun u tras ina represchentanza dals lavurants
 
-Protecziun giuridica tar relaziuns da lavur da dretg public
+Cun l’organisaziun tenor l’artitgel 7 u cun la represchentanza dals lavurants fa il patrun ina cunvegna davart la procedura da la verificaziun e dal rapport per mauns da la direcziun da l’interpresa.
 
-Art. 13
-1 La protecziun giuridica tar relaziuns da lavur da dretg public sa drizza tenor las
-disposiziuns generalas da la Lescha federala davart l’organisaziun giudiziala. Per
-recurs da persunal da la Confederaziun vala ultra da quai l’artitgel 58 da la Lescha
-davart las funcziunarias ed ils funcziunaris dals 30 da zercladur 192710.
-2 Sch’ina persuna vegn discriminada dal fatg che sia candidatura è vegnida refusada
+###### Art. 13g Infurmaziun per ils lavurants
 
-tar l’emprima constituziun d’ina relaziun da lavur, è applitgabel l’artitgel 5 alinea 2.
-L’indemnisaziun po vegnir pretendida directamain cun in recurs cunter la
-disposiziun refusanta.
-3 Emploiadas ed emploiads federals pon sa drizzar ad ina cumissiun da mediaziun
+Il pli tard 1 onn suenter la terminaziun da la verificaziun infurmeschan ils patruns ils lavurants en scrit davart il resultat da l’analisa da l’egualitad da las pajas.
 
-entaifer il termin da recurs tenor l’artitgel 50 da la Lescha federala dals 20 da
+###### Art. 13h Infurmaziun per ils acziunaris
 
-8
-9
-10
+Las societads cun aczias ch’èn quotadas ad ina bursa publitgeschan il resultat da l’analisa da l’egualitad da las pajas en l’agiunta dal quint annual (art. 959*c* al. 1 cifra 4 dal Dretg d’obligaziuns[^19]).
 
-4
+###### Art. 13i Publicaziun dals resultats en il sectur public
 
-SR 220
-Abolì tras la cifra II 1 da l’agiunta 1 da la Procedura civila dals 19 da dec. 2008, en vigur
-dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
-[BS 1 489; AS 1958 1413 art. 27 lit. c, 1997 2465 agiunta cifra 4, 2000 411 cifra II 1853,
-2001 894 art. 39 al. 1 2197 art. 2 3292 art. 2; AS 2008 3437 cifra I 1]. Vesair oz art. 35 e
-36 da la L davart il persunal da la Confederaziun dals 24 da mars 2000 (SR 172.220.1).
+Ils patruns dal sectur public publitgeschan ils singuls resultats da l’analisa da l’egualitad da las pajas e da la verificaziun.
 
-Lescha d’egualitad
+# 5. secziun Agids finanzials
 
-151.1
+###### Art. 14 Programs da promoziun
 
-december 196811 davart la procedura administrativa. Quella cusseglia las partidas ed
-emprova da cuntanscher ina reconciliaziun.12
-4 …13
-5 La procedura è gratuita; exceptads da quai èn process iniziads da levsenn. En la
+<sup>1</sup> La Confederaziun po conceder agids finanzials ad instituziuns publicas u privatas che mainan tras programs per promover l’egualitad tranter dunna ed um en la vita professiunala. Ella po er sezza manar tras programs.
 
-procedura davant il Tribunal federal sa drizza l’obligaziun da surpigliar ils custs
-tenor la Lescha federala dals 17 da zercladur 200514 davart il Tribunal federal.15
+<sup>2</sup>
 
-5. secziun
+Ils programs pon servir a:
 
-Agids finanzials
+- a. promover la scolaziun e la furmaziun supplementara entaifer u ordaifer il manaschi;
+- b. meglierar la represchentanza da las schlattainas en las differentas professiuns e funcziuns e sin ils differents plauns directivs;
+- c. meglierar la cumpatibilitad d’incumbensas professiunalas e famigliaras;
+- d. promover organisaziuns da lavur ed infrastructuras a la plazza da lavur che favuriseschan l’egualitad.
 
-Art. 14
+<sup>3</sup> En emprima lingia vegnan sustegnids programs cun in cuntegn nov ed exemplaric.
 
-Programs da promoziun
-
-1 La Confederaziun po conceder agids finanzials ad instituziuns publicas u privatas
-
-che mainan tras programs per promover l’egualitad tranter dunna ed um en la vita
-professiunala. Ella po er sezza manar tras programs.
-2 Ils programs pon servir a:
-
-a.16 promover la scolaziun e la furmaziun supplementara entaifer u ordaifer il
-manaschi;
-b.
-
-meglierar la represchentanza da las schlattainas en las differentas professiuns
-e funcziuns e sin ils differents plauns directivs;
-
-c.
-
-meglierar la cumpatibilitad d’incumbensas professiunalas e famigliaras;
-
-d.
-
-promover organisaziuns da lavur ed infrastructuras a la plazza da lavur che
-favuriseschan l’egualitad.
-
-3 En emprima lingia vegnan sustegnids programs cun in cuntegn nov ed exemplaric.
-
-Art. 15
-
-Posts da cussegliaziun
+###### Art. 15 Posts da cussegliaziun
 
 La Confederaziun po conceder ad instituziuns privatas agids finanzials per:
 
-11
-12
-13
-14
-15
-16
+- a. cussegliar ed infurmar dunnas en la vita professiunala;
+- b. promover la reintegraziun da dunnas e d’umens che han interrut lur activitad professiunala a favur d’incumbensas famigliaras.
 
-a.
+# 6. secziun Uffizi federal per l’egualitad tranter dunna ed um
 
-cussegliar ed infurmar dunnas en la vita professiunala;
+###### Art. 16
 
-b.
+<sup>1</sup> L’Uffizi federal per l’egualitad tranter dunna ed um promova l’egualitad da las schlattainas en tut ils secturs da la vita e s’engascha per eliminar tut las furmas da discriminaziun directa u indirecta.
 
-promover la reintegraziun da dunnas e d’umens che han interrut lur activitad
-professiunala a favur d’incumbensas famigliaras.
+<sup>2</sup>
 
-SR 172.021
-Versiun tenor la cifra I da la LF dals 8 d’october 2004, en vigur dapi il 1. da mars 2005
-(AS 2005 1023; BBl 2003 7809).
-Abolì tras la cifra 1 da l’agiunta tar la LF dals 17 da zercl. 2005 davart il TF, en vigur
-dapi il 1. da schan. 2007 (AS 2006 1205; BBl 2001 4202).
-SR 173.110
-Integrà la frasa tras la cifra 1 da l’agiunta tar la LF dals 17 da zercl. 2005 davart il TF, en
-vigur dapi il 1. da schan. 2007 (AS 2006 1205; BBl 2001 4202).
-Questa midada tenor la LF dals 20 da zercl. 2014 davart il perfecziunament, en vigur dapi
-il 1. da schan. 2017, concerna mo il text franzos e talian (AS 2016 689; BBl 2013 3729).
+Per quest intent ademplescha el numnadamain las suandantas incumbensas:
 
-5
+- a. el infurmescha la publicitad;
+- b. el cusseglia autoritads e persunas privatas;
+- c. el fa retschertgas e recumonda mesiras adattadas ad autoritads ed a persunas privatas;
+- d. el po sa participar a projects d’impurtanza per l’entira Svizra;
+- e. el cooperescha a l’elavuraziun da decrets da la Confederaziun, uschenavant che quels èn impurtants per l’egualitad;
+- f. el examinescha las dumondas per agids finanzials tenor ils artitgels 14 e 15 e surveglia la realisaziun da programs da promoziun.
 
-151.1
+# 7. secziun Disposiziuns finalas
 
-Dretgs fundamentals
+###### Art. 17 Disposiziun transitorica
 
-6. secziun
+Pretensiuns tenor l’artitgel 5 alinea 1 litera d vegnan giuditgadas tenor il dretg nov, sch’il plant da dretg civil è vegnì purtà suenter l’entrada en vigur da la lescha u sche l’autoritad ch’è cumpetenta en emprima instanza n’ha anc betg prendì ina disposiziun fin a quest termin.
 
-Uffizi federal per l’egualitad tranter dunna ed um
+###### Art. 17a[^20] Disposiziun transitorica da la midada dals 14 da december 2018
 
-Art. 16
-1 L’Uffizi federal per l’egualitad tranter dunna ed um promova l’egualitad da las
+<sup>1</sup> Il Cussegl federal fixescha, fin cura ch’ils patruns tenor l’artitgel 13*a* ston avair fatg l’emprima analisa da l’egualitad da las pajas.
 
-schlattainas en tut ils secturs da la vita e s’engascha per eliminar tut las furmas da
-discriminaziun directa u indirecta.
-2 Per quest intent ademplescha el numnadamain las suandantas incumbensas:
+<sup>2</sup> El po fixar differents termins tut tenor la grondezza da las interpresas.
 
-a.
+###### Art. 17b[^21] Evaluaziun da l’efficacitad
 
-el infurmescha la publicitad;
+<sup>1</sup> Il Cussegl federal procura per l’evaluaziun da l’efficacitad dals artitgels 13*a*–13*i*.
 
-b.
+<sup>2</sup> Suenter la realisaziun da la segunda analisa da l’egualitad da las pajas, il pli tard dentant 9 onns suenter l’entrada en vigur dals artitgels tenor l’alinea 1, suttametta el in rapport al parlament.
 
-el cusseglia autoritads e persunas privatas;
+###### Art. 18 Referendum ed entrada en vigur
 
-c.
+<sup>1</sup> Questa lescha è suttamessa al referendum facultativ.
 
-el fa retschertgas e recumonda mesiras adattadas ad autoritads ed a persunas
-privatas;
+<sup>2</sup> Il Cussegl federal fixescha l’entrada en vigur.
 
-d.
+Data da l’entrada en vigur: 1. da fanadur 1996[^22]
 
-el po sa participar a projects d’impurtanza per l’entira Svizra;
-
-e.
-
-el cooperescha a l’elavuraziun da relaschs da la Confederaziun, uschenavant
-che quels èn impurtants per l’egualitad;
-
-f.
-
-el examinescha las dumondas per agids finanzials tenor ils artitgels 14 e 15
-e surveglia la realisaziun da programs da promoziun.
-
-7. secziun
-
-Disposiziuns finalas
-
-Art. 17
-
-Disposiziun transitorica
-
-Pretensiuns tenor l’artitgel 5 alinea 1 litera d vegnan giuditgadas tenor il dretg nov,
-sch’il plant da dretg civil è vegnì purtà suenter l’entrada en vigur da la lescha u sche
-l’autoritad ch’è cumpetenta en emprima instanza n’ha anc betg prendì ina
-disposiziun fin a quest termin.
-Art. 18
-
-Referendum ed entrada en vigur
-
-1 Questa lescha è suttamessa al referendum facultativ.
-2 Il Cussegl federal fixescha l’entrada en vigur.
-
-Data da l’entrada en vigur: 1. da fanadur 199617
-
-17
-
-6
-
-COCF dals 25 d’oct. 1995
-
-Lescha d’egualitad
-
-151.1
-Agiunta
-
-Midada da leschas federalas
-…18
-
-18
-
-Las midadas pon vegnir consultadas en la AS 1996 1498.
-
-7
-
-151.1
-
-8
-
-Dretgs fundamentals
+[^1]: SR 101
+[^2]: Versiun tenor la cifra I da la LF dals 14 da dec. 2018, en vigur dapi il 1. da fan. 2020 (AS 2019 2815; BBl 2017 5507).
+[^3]: BBl 1993 I 1248
+[^4]: SR 220
+[^5]: SR 220
+[^6]: SR 220
+[^7]: SR 220
+[^8]: Abolì tras la cifra II 1 da l’agiunta 1 da la Procedura civila dals 19 da dec. 2008, cun effect dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^9]: [BS 1 489; AS 1958 1413 art. 27 lit. c, 1997 2465 agiunta cifra 4, 2000 411 cifra II 1853, 2001 894 art. 39 al. 1 2197 art. 2 3292 art. 2. AS 2008 3437 cifra I 1]. Guardar oz art. 35 e 36 da la LF dals 24 da mars 2000 davart il persunal da la Confederaziun (SR 172.220.1).
+[^10]: SR 172.021
+[^11]: Versiun tenor la cifra I da la LF dals 8 d’oct. 2004, en vigur dapi il 1. da mars 2005 (AS 2005 1023; BBl 2003 7809).
+[^12]: Abolì tras la cifra 1 da l’agiunta da la LF dals 17 da zer. 2005 davart il TF, cun effect dapi il 1. da schan. 2007 (AS 2006 1205; BBl 2001 4202).
+[^13]: SR 173.110
+[^14]: Integrà la frasa tras la cifra 1 da l’agiunta da la LF dals 17 da zer. 2005 davart il TF, en vigur dapi il 1. da schan. 2007 (AS 2006 1205; BBl 2001 4202).
+[^15]: Integrà tras la cifra I da la LF dals 14 da dec. 2018, en vigur dal 1. da fan. 2020 fin ils 30 da zer. 2032 (AS 2019 2815; BBl 2017 5507).
+[^16]: SR 220
+[^17]: SR 221.302
+[^18]: SR 822.14
+[^19]: SR 220
+[^20]: Integrà tras la cifra I da la LF dals 14 da dec. 2018, en vigur dal 1. da fan. 2020 fin ils 30 da zer. 2032 (AS 2019 2815; BBl 2017 5507).
+[^21]: Integrà tras la cifra I da la LF dals 14 da dec. 2018, en vigur dal 1. da fan. 2020 fin ils 30 da zer. 2032 (AS 2019 2815; BBl 2017 5507).
+[^22]: COCF dals 25 d’oct. 1995.
