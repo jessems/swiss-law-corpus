@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.410"
 title: "Hochschulordnung der Pädagogischen Hochschule Zürich"
 lang: "de"
-version: "2018-01-01"
-source: "https://zh.odat.ch/cc/414.410-100.html"
+version: "2020-07-01"
+source: "https://zh.odat.ch/cc/414.410-109.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23563"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -219,11 +219,11 @@ Als Studentin oder Student gilt, wer an der PHZH immatrikuliert ist.
 
 <sup>2</sup> Die Mitarbeitenden gehen offen und reflektiert mit Heterogenität um und respektieren die personelle Vielfalt.
 
-###### § 31 Mitsprache
+###### § 31[^3] Mitwirkung
 
-<sup>1</sup> Die Mitsprache der Angehörigen der PHZH fördert die Gestaltung und Entwicklung der PHZH. Sie erlaubt es den Hochschulangehörigen, ihre Meinung zu betrieblichen und organisatorischen Angelegenheiten wie auch zu personellen Belangen nach Massgabe der entsprechenden Bestimmungen vorzubringen.
+¹ Die Mitwirkung der Angehörigen der PHZH fördert die Gestaltung und Entwicklung der PHZH. Sie erlaubt es den Hochschulangehörigen, ihre Meinung zu betrieblichen und organisatorischen Angelegenheiten wie auch zu personellen Belangen nach Massgabe der entsprechenden Bestimmungen vorzubringen..
 
-<sup>2</sup> Das Mitspracheorgan der PHZH ist die Hochschulversammlung.
+<sup>2</sup> Das Mitwirkungsorgan der PHZH ist die Hochschulversammlung.
 
 ###### § 32 Einrichtungen zugunsten Angehöriger der PHZH
 
@@ -353,7 +353,7 @@ In das Leitungsforum nehmen Einsitz:
 
 ###### § 47 Aufgaben
 
-<sup>1</sup> Die Hochschulversammlung ist das Mitspracheorgan für Geschäfte mit grundlegender Bedeutung für die Hochschule. Sie kann Anträge an die Hochschulleitung stellen.
+<sup>1</sup> Die Hochschulversammlung ist das Mitwirkungsorgan für Geschäfte mit grundlegender Bedeutung für die Hochschule. Sie kann Anträge an die Hochschulleitung stellen.[^3]
 
 <sup>2</sup> Die Geschäftsordnung regelt Aufgaben, Zusammensetzung und Organisation sowie das Verfahren zur Festlegung der Wahlvorschläge für die Einsitznahme in die Wahlausschüsse zur Entsendung der Delegierten in den Fachhochschulrat. Sie bedarf der Genehmigung der Hochschulleitung.
 
@@ -403,9 +403,13 @@ Fachgruppen sind nach disziplinären Kriterien strukturierte ständige Arbeitsgr
 
 Die Kommissionen regeln Aufgaben und Organisation in einer Geschäftsordnung. Diese unterliegt der Genehmigung durch die Hochschulleitung. Die Genehmigung kann delegiert werden.
 
+### E. Schlussbestimmung[^4]
+
 ###### § 55 Inkrafttreten
 
 Diese Hochschulordnung ersetzt diejenige vom 7. April 2008 und tritt nach der Genehmigung durch den Fachhochschulrat am 1. Januar 2018 in Kraft.
 
 [^1]: OS 73, 89; Begründung siehe ABl 2017-12-29. Vom Fachhochschulrat genehmigt am 12. Dezember 2017.
 [^2]: LS 414.10.
+[^3]: Fassung gemäss B vom 18. Dezember 2019 (OS 75, 273; ABl 2020-03-27). In Kraft seit 1. Juli 2020.
+[^4]: Eingefügt durch B vom 18. Dezember 2019 (OS 75, 273; ABl 2020-03-27). In Kraft seit 1. Juli 2020.
