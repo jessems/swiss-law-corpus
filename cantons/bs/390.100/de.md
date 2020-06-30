@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "390.100"
 title: "Gesetz betreffend die Bestattungen"
 lang: "de"
-version: "2012-02-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/390.100/versions/3667/show_as_json"
+version: "2020-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/390.100/versions/4914/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4303"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz betreffend die Bestattungen
 
-Vom 9. Juli 1931 (Stand 1. Februar 2012)
+Vom 9. Juli 1931 (Stand 1. Juli 2020)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -282,6 +282,10 @@ erlässt nachfolgendes Gesetz betreffend das Bestattungs- und Friedhofwesen:
 
 <sup>1</sup> Der Regierungsrat wird zum Erlass der zum Vollzug des vorstehenden Gesetzes notwendigen Verordnungen ermächtigt.
 
+###### § 32 \* Strafbestimmungen
+
+<sup>1</sup> Wer den Vorschriften dieses Gesetzes und seiner Ausführungsbestimmungen zuwiderhandelt, wird mit Busse bestraft.
+
 Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum.
 
 KB 15.07.1931
@@ -327,6 +331,7 @@ KB 15.07.1931
 | 06.04.2011 | 01.02.2012 | § 27 | totalrevidiert | - |
 | 06.04.2011 | 01.01.2012 | § 28 Abs. 2 | geändert | - |
 | 06.04.2011 | 01.01.2012 | § 28 Abs. 3 | geändert | - |
+| 13.02.2019 | 01.07.2020 | § 32 | eingefügt | KB 16.02.2019 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -369,6 +374,7 @@ KB 15.07.1931
 | Titel VII. | 20.11.1996 | 05.01.1997 | aufgehoben | - |
 | § 29 | 20.11.1996 | 05.01.1997 | totalrevidiert | - |
 | § 29a | 20.11.1996 | 05.01.1997 | eingefügt | - |
+| § 32 | 13.02.2019 | 01.07.2020 | eingefügt | KB 16.02.2019 |
 
 [^1]: § 26 Abs. 3: Umbenennung des «Gesundheitsamtes» in «Gesundheitsdienste» gemäss RRB vom 28. 11. 2000; erneute Umbenennung in «Medizinische Dienste» gemäss RRB vom 22. 12. 2015.
 [^2]: § 30 Abs. 1: Eröffnung des Friedhofs am 1. 6. 1932.
