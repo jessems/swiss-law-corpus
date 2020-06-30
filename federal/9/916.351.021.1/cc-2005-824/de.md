@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/824"
 title: "Verordnung des EDI vom 23. November 2005 über die Hygiene bei der Milchproduktion (VHyMP)"
 short: "VHyMP"
 lang: "de"
-version: "2019-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/824/20191001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-824-20191001-de-pdf-a.pdf"
+version: "2020-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/824/20200701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-824-20200701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI
 916.351.021.1
 
 (VHyMP)
-vom 23. November 2005 (Stand am 1. Oktober 2019)
+vom 23. November 2005 (Stand am 1. Juli 2020)
 
 Das Eidgenössische Departement des Innern (EDI)1,
 gestützt auf Artikel 2 der Milchprüfungsverordnung vom 20. Oktober 20102
@@ -144,9 +144,8 @@ Hygiene bei der Milchproduktion. V des EDI
 viertelsweise Leitfähigkeitsmessung als Kontrolle herangezogen werden. Ist die
 Zellzahl der Milch einer Kuh höher als 150 000 oder weicht die Leitfähigkeit der
 Milch eines Viertels um 50 Prozent von der Norm ab, so ist der Schalmtest durchzuführen.
-4 Die Ergebnisse der Kontrollen sind schriftlich festzuhalten und drei Jahre aufzu-
+4 Die Ergebnisse der Kontrollen sind schriftlich festzuhalten und drei Jahre aufzubewahren.7
 
-bewahren.7
 Art. 7
 
 Behandlung mit Arzneimitteln
@@ -274,7 +273,7 @@ Hygiene bei der Milchproduktion. V des EDI
 
 g. Milch, die in den ersten acht Tagen nach Beginn der Laktation gewonnen
 wird;
-h. Milch von Tieren, die weniger als zweimal pro Tag gemolken werden;
+h.14...
 i. Milch von Kühen, die weniger als zwei Liter Milch pro Tag geben;
 j. Milch, die für die vorgesehene Verwendungsart untauglich ist;
 k. Milch aus dem Vorgemelk.
@@ -284,12 +283,12 @@ tragen können, müssen gekennzeichnet werden.
 3 Milch von Tieren mit klinischen Anzeichen einer Euterkrankheit darf nur nach
 
 Anweisung einer Tierärztin oder eines Tierarztes als Lebensmittel verwendet werden.
-4 Kolostrum nach Artikel 66a der Verordnung des EDI vom 23. November 200514
+4 Kolostrum nach Artikel 66a der Verordnung des EDI vom 23. November 200515
 
 über Lebensmittel tierischer Herkunft, das bis maximal fünf Tage nach der Geburt
 gewonnen wurde, darf vermarktet werden. Kolostrum muss getrennt von der übrigen
 Milch und mit entsprechender Bezeichnung abgegeben werden. Eine Vermischung
-von Kolostrum mit Milch ist verboten. Die Hygieneanforderungen an die Milchproduktion gelten für Kolostrum sinngemäss.15
+von Kolostrum mit Milch ist verboten. Die Hygieneanforderungen an die Milchproduktion gelten für Kolostrum sinngemäss.16
 
 5. Abschnitt: Milchgewinnung
 Art. 11
@@ -317,10 +316,12 @@ Milchgeräte sauber und von allfälligem Restwasser befreit sein.
 2 Die Zitzen, das Euter und die angrenzenden Körperteile müssen vor Melkbeginn
 
 sauber sein.
-
 14
 15
+16
 
+Aufgehoben durch Ziff. I der V des EDI vom 27. Mai 2020, mit Wirkung seit 1. Juli 2020
+(AS 2020 2545).
 AS 2005 6043, 2006 4949, 2008 1009 6037, 2009 2019, 2010 4637, 2013 4969.
 AS 2017 973 Art. 105. Siehe heute: V des EDI vom 16. Dez. 2016 (SR 817.022.108).
 Eingefügt durch Ziff. I der V des EDI vom 13. Febr. 2008, in Kraft seit 1. März 2008
@@ -337,9 +338,7 @@ Landwirtschaftliche Produktion
 physikalisch-chemische Merkmale hin kontrolliert werden. Milch mit abweichender
 Organoleptik und abnormen physikalisch-chemischen Merkmalen darf nicht als
 Lebensmittel verwendet werden.
-4 Zitzenbäder und -sprays dürfen verwendet werden, wenn sie nach der Heilmittel-
-
-gesetzgebung oder der Chemikaliengesetzgebung zugelassen sind.16
+4 Zitzenbäder und -sprays dürfen verwendet werden, wenn sie nach der Heilmittelgesetzgebung oder der Chemikaliengesetzgebung zugelassen sind.17
 
 6. Abschnitt: Milchbehandlung und -lagerung
 Art. 13
@@ -368,7 +367,6 @@ wirkungsvoll vorzukühlen.
 innerhalb von zwei Stunden auf eine Temperatur von 8 °C oder tiefer abgekühlt und
 bei dieser Temperatur gelagert werden.
 4 Wird die Milch jeden zweiten Tag geliefert, muss sie weiter auf 6 °C oder tiefer
-
 abgekühlt und bei dieser Temperatur gelagert werden.
 5 Die Produzentin oder der Produzent hat die Kühlzeit und Lagertemperatur regel-
 
@@ -381,7 +379,7 @@ mässig zu überprüfen. Während der Kühlung und Lagerung darf keine qualität
 abweichende Kühltemperaturen festlegen. Die Lagertemperatur darf jedoch maximal
 18 °C betragen. Sofern die Lagertemperatur über 8 °C liegt, muss die Verarbeitung
 
-16
+17
 
 6
 
@@ -393,7 +391,7 @@ Hygiene bei der Milchproduktion. V des EDI
 916.351.021.1
 
 spätestens 24 Stunden nach der Gewinnung des ältesten Gemelkes erfolgen. Die
-Lebensmittelsicherheit ist jederzeit zu gewährleisten.17
+Lebensmittelsicherheit ist jederzeit zu gewährleisten.18
 Art. 15
 
 Milchtransport
@@ -446,7 +444,7 @@ Reinigungsräume
 Räume, in denen Behälter, Melkanlagen und Milchgeräte gereinigt werden, müssen
 verfügen über:
 
-17
+18
 
 a.
 
@@ -495,9 +493,10 @@ Reinigungshilfsmittel
 1 Für die Reinigungs- und Entkeimungsarbeiten dürfen nur hygienisch einwandfreie
 
 Hilfsmittel verwendet werden. Die Verwendung von Tüchern und Lappen ist verboten.
-2 Die für die Reinigung der Milchgeräte bestimmten Hilfsmittel dürfen nicht anderweitig verwendet werden.
+2 Die für die Reinigung der Milchgeräte bestimmten Hilfsmittel dürfen nicht ander-
 
-Art. 2118
+weitig verwendet werden.
+Art. 2119
 
 Unterhalt
 
@@ -526,7 +525,7 @@ Räume, Behälter und Milchgeräte
 1 Räume, in denen Milch gelagert, behandelt und gekühlt wird, müssen so gelegen
 
 und beschaffen sein, dass eine Kontamination der Milch möglichst vermieden wird.
-18
+19
 
 8
 
@@ -537,13 +536,10 @@ Hygiene bei der Milchproduktion. V des EDI
 
 916.351.021.1
 
-2 Behälter und Milchgeräte müssen ebenfalls so beschaffen sein, dass eine Konta-
-
-mination der Milch möglichst vermieden wird.
-3 Behälter
-
-und Milchgeräte dürfen nur zum Melken, für die Milchbehandlung, -kühlung, -lagerung und den Milchtransport sowie zur Rücknahme, jedoch nicht
+2 Behälter und Milchgeräte müssen ebenfalls so beschaffen sein, dass eine Kontamination der Milch möglichst vermieden wird.
+3 Behälter und Milchgeräte dürfen nur zum Melken, für die Milchbehandlung, -kühlung, -lagerung und den Milchtransport sowie zur Rücknahme, jedoch nicht
 zur Lagerung von Schotte und Magermilch verwendet werden.
+
 Art. 24
 
 Milchlagerräume
@@ -612,7 +608,7 @@ Art. 26
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung des EVD vom 13. April 199919 über die Qualitätssicherung bei der
+Die Verordnung des EVD vom 13. April 199920 über die Qualitätssicherung bei der
 Milchproduktion wird aufgehoben.
 Art. 27
 
@@ -620,7 +616,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2006 in Kraft.
 
-19
+20
 
 10
 
@@ -629,7 +625,7 @@ Diese Verordnung tritt am 1. Januar 2006 in Kraft.
 Hygiene bei der Milchproduktion. V des EDI
 
 916.351.021.1
-Anhang 120
+Anhang 121
 (Art. 4 Abs. 2)
 
 Verbotene oder nur beschränkt einsetzbare Futtermittel
@@ -686,7 +682,7 @@ Lauch- und Zwiebelgewächse (Allioideae)
 –
 
 Futtermittel, die die Anforderungen der Futtermittelbuch-Verordnung vom
-10. Juni 199921 nicht erfüllen
+10. Juni 199922 nicht erfüllen
 
 –
 
@@ -694,8 +690,8 @@ Mischfuttermittel, die nicht für Milchtiere bestimmt sind
 
 2 Mengenmässig begrenzt einsetzbare Futtermittel
 
-20
 21
+22
 
 –
 
@@ -732,7 +728,7 @@ Rübenblattsilage: während der Vegetationsperiode verboten
 Bei Verfütterung von Schotte und anderen flüssigen Milchnebenprodukten sind
 folgende Anforderungen einzuhalten:
 
-22
+23
 
 12
 
@@ -754,7 +750,7 @@ oder Kunststoff sein.
 –
 
 Schotte und andere flüssige Milchnebenprodukte sind vor der Verfütterung nach den Vorschriften von Anhang 5 Ziffer 31a der Verordnung vom 25.
-Mai 201122 über die Entsorgung von tierischen Nebenprodukten zu erhitzen.
+Mai 201123 über die Entsorgung von tierischen Nebenprodukten zu erhitzen.
 
 –
 

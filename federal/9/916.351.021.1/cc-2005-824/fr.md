@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/824"
 title: "Ordonnance du DFI du 23 novembre 2005 réglant l'hygiène dans la production laitière (OHyPL)"
 short: "OHyPL"
 lang: "fr"
-version: "2019-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/824/20191001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-824-20191001-fr-pdf-a.pdf"
+version: "2020-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/824/20200701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-824-20200701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ réglant l’hygiène dans la production laitière
 916.351.021.1
 
 (OHyPL)
-du 23 novembre 2005 (Etat le 1er octobre 2019)
+du 23 novembre 2005 (Etat le 1er juillet 2020)
 
 Le Département fédéral de l’intérieur (DFI)1,
 vu l’art. 2 de l’ordonnance du 20 octobre 2010 sur le contrôle du lait2,
@@ -103,8 +103,8 @@ Affouragement
 la qualité du lait. On ne distribuera que des fourrages propres, irréprochables du
 point de vue de l’hygiène et non avariés.
 2 L’annexe 1 dresse la liste des fourrages interdits ou d’utilisation restreinte pour
-
 tous les animaux détenus dans les étables de bétail laitier.
+
 Art. 5
 
 Affouragement sans ensilage
@@ -114,10 +114,8 @@ Affouragement sans ensilage
 nance du 7 décembre 1998 sur le soutien du prix du lait6, l’affouragement des animaux en lactation doit être exempt d’ensilage. L’annexe 2, ch. 1, fixe les exigences
 qui doivent être remplies pour passer à l’affouragement sans ensilage.
 2 Les fourrages visés à l’annexe 2, ch. 2, sont interdits ou d’utilisation restreinte
-
 pendant la durée de la production fromagère et durant les quatre semaines qui la précèdent.
 3 La distribution d’ensilage à d’autres animaux que des animaux en lactation est
-
 autorisée seulement si les conditions et charges figurant à l’annexe 2, ch. 3, sont respectées.
 
 Section 3
@@ -148,6 +146,7 @@ sept jours après l’arrivée à l’alpage.
 Hygiène dans la production laitière. O du DFI
 
 3 Le test de Schalm peut être remplacé par le dénombrement, pour chaque vache, des
+
 cellules du lait de mélange du soir et du matin effectué par les fédérations d’élevage
 ou par la mesure permanente de la conductibilité du lait par quartier. Si le nombre de
 cellules est supérieur à 150 000 ou si la conductibilité du lait d’un quartier s’écarte
@@ -240,8 +239,8 @@ non détectables
 Substances inhibitrices
 
 3 Durant les mois de production laitière, le lait doit être contrôlé au moins deux fois
-
 par mois pour vérifier si les exigences fixées à l’al. 2 sont satisfaites.13
+
 Art. 9
 
 Lait qui ne remplit pas les exigences
@@ -307,10 +306,7 @@ Hygiène dans la production laitière. O du DFI
 
 916.351.021.1
 
-h.
-
-provenant d’animaux traits moins de deux fois par jour;
-
+h.14 ...
 i.
 
 provenant de vaches dont la production journalière est inférieure à deux litres;
@@ -331,10 +327,10 @@ suite à un traitement vétérinaire doivent être identifiés.
 mamelle ne peut être utilisé pour la consommation humaine si ce n’est conformément aux instructions du vétérinaire.
 4 Le colostrum au sens de l’art. 66a de l’ordonnance du DFI du 23 novembre 2005
 
-sur les denrées alimentaires d’origine animale14, trait au cours des cinq premiers
+sur les denrées alimentaires d’origine animale15, trait au cours des cinq premiers
 jours au plus suivant la mise bas, peut être commercialisé. Le colostrum doit être
 séparé de l’autre lait et identifié en tant que tel pour pouvoir être livré. Il est interdit
-de mélanger le colostrum au lait. Les prescriptions d’hygiène en matière de production laitière s’appliquent par analogie.15
+de mélanger le colostrum au lait. Les prescriptions d’hygiène en matière de production laitière s’appliquent par analogie.16
 
 Section 5
 
@@ -350,22 +346,19 @@ niveau élevé de propreté personnelle. Des installations adaptées permettant 
 personnes de se laver régulièrement les mains et les bras doivent être disposées à
 proximité du lieu de traite.
 2 Elles doivent porter des vêtements propres et adaptés.
-3 Les personnes atteintes d’une maladie aiguë transmissible par les denrées alimentaires ou qui excrètent des agents infectieux transmissibles sur les denrées alimentaires ne doivent pas être affectées à la traite ni à la manipulation du lait. Elles doivent
+3 Les personnes atteintes d’une maladie aiguë transmissible par les denrées alimen-
+
+taires ou qui excrètent des agents infectieux transmissibles sur les denrées alimentaires ne doivent pas être affectées à la traite ni à la manipulation du lait. Elles doivent
 déclarer au producteur de lait toute maladie éventuelle décelée par un médecin. Le
 producteur est tenu d’informer son personnel du caractère obligatoire de cette déclaration.
 
-Art. 12
-
-Traite
-
-1 Avant la traite, il faut que les récipients, les ustensiles de traite et les éléments des
-
-installations qui sont en contact avec le lait soient propres et dépourvus de toute eau
-résiduelle.
 14
-
 15
 
+16
+
+Abrogée par le ch. I de l’O du DFI du 27 mai 2020, avec effet au 1er juil. 2020
+(RO 2020 2545).
 [RO 2005 6043, 2006 4949, 2008 1009 6037, 2009 2019, 2010 4637, 2013 4969.
 RO 2017 973 art. 105. Voir actuellement l’O du DFI du 16 décembre 2016
 (RS 817.022.108).
@@ -375,9 +368,16 @@ Introduit par le ch. I de l’O du DFI du 13 fév. 2008, en vigueur depuis le 1e
 5
 
 916.351.021.1
+Art. 12
 
 Production agricole
 
+Traite
+
+1 Avant la traite, il faut que les récipients, les ustensiles de traite et les éléments des
+
+installations qui sont en contact avec le lait soient propres et dépourvus de toute eau
+résiduelle.
 2 Avant de commencer la traite, les trayons, la mamelle et les parties adjacentes doi-
 
 vent être propres.
@@ -385,7 +385,7 @@ vent être propres.
 
 ter des caractéristiques organoleptiques ou physico-chimiques anormales. Le lait
 présentant de telles caractéristiques ne peut pas être utilisé comme denrée alimentaire.
-4 Les bains et sprays pour trayons peuvent être utilisés si la législation sur les produits thérapeutiques ou la législation sur les produits chimiques l’autorise.16
+4 Les bains et sprays pour trayons peuvent être utilisés si la législation sur les produits thérapeutiques ou la législation sur les produits chimiques l’autorise.17
 
 Section 6
 
@@ -413,9 +413,7 @@ et équipé de façon à éviter toute contamination.
 2 Si le lait est livré deux fois par jour, il doit être refroidi efficacement à l’eau froide
 
 courante avant d’être livré.
-3 Si le lait est livré une fois par jour, il doit être ramené dans les deux heures qui sui-
-
-vent la traite à une température de 8 °C ou inférieure et être entreposé à cette température.
+3 Si le lait est livré une fois par jour, il doit être ramené dans les deux heures qui suivent la traite à une température de 8 °C ou inférieure et être entreposé à cette température.
 4 Si le lait est livré tous les deux jours, il doit être refroidi une seconde fois à une
 
 température de 6°C ou moins et être entreposé à cette température.
@@ -426,11 +424,7 @@ de la matière grasse préjudiciable à la qualité du lait ne doit se produire.
 6 La première traite peut être entreposée pendant 48 heures au maximum jusqu’à son
 
 acheminement vers l’établissement de transformation.
-7 Pour la fabrication de fromages, le transformateur de lait peut fixer d’autres tempé-
-
-ratures de refroidissement. La température d’entreposage ne peut cependant dépasser
-
-16
+17
 
 6
 
@@ -441,8 +435,10 @@ Hygiène dans la production laitière. O du DFI
 
 916.351.021.1
 
+7 Pour la fabrication de fromages, le transformateur de lait peut fixer d’autres températures de refroidissement. La température d’entreposage ne peut cependant dépasser
 18 °C. Si elle dépasse 8 °C, le lait doit être transformé au plus tard 24 heures après la
-traite la plus ancienne. La sécurité alimentaire doit être garantie à tout moment.17
+traite la plus ancienne. La sécurité alimentaire doit être garantie à tout moment.18
+
 Art. 15
 
 Transport du lait
@@ -497,7 +493,7 @@ Locaux de nettoyage
 Les locaux où sont nettoyés les récipients, les installations de traite et les ustensiles à
 lait doivent remplir les exigences suivantes:
 
-17
+18
 
 a.
 
@@ -548,9 +544,10 @@ Ustensiles de nettoyage auxiliaires
 1 Ne doivent être utilisés pour les travaux de nettoyage et de désinfection que des
 
 ustensiles de nettoyage auxiliaires hygiéniquement irréprochables. L’usage de torchons et de chiffons est interdit.
-2 Le matériel auxiliaire servant au nettoyage des ustensiles à lait ne doit pas être utilisé à d’autres fins.
+2 Le matériel auxiliaire servant au nettoyage des ustensiles à lait ne doit pas être uti-
 
-Art. 2118
+lisé à d’autres fins.
+Art. 2119
 
 Entretien
 
@@ -572,11 +569,9 @@ Locaux de stabulation, aires extérieures et lieux de traite
 
 à assurer à l’animal de bonnes conditions de vie, de propreté et de santé. Les lieux
 de traite doivent être conçus de façon à garantir la propreté et l’hygiène de la traite.
-2 Les sols des espaces d’attente et des lieux de traite doivent être pourvus d’un re-
+2 Les sols des espaces d’attente et des lieux de traite doivent être pourvus d’un revêtement stable.
 
-vêtement stable.
-
-18
+19
 
 8
 
@@ -596,7 +591,6 @@ Locaux, récipients et ustensiles destinés à l’entreposage du lait
 tués et conçus de façon à limiter autant que faire se peut les risques de contamination
 du lait.
 2 Les récipients et les ustensiles doivent, eux aussi, être conçus de façon à limiter
-
 autant que faire se peut, les risques de contamination du lait.
 3 Les récipients et les ustensiles ne doivent être utilisés que pour la traite, la mani-
 
@@ -675,14 +669,14 @@ Art. 26
 Abrogation du droit en vigueur
 
 L’ordonnance du DFE du 13 avril 1999 réglant l’assurance de la qualité dans
-l’exploitation de production laitière19 est abrogée.
+l’exploitation de production laitière20 est abrogée.
 Art. 27
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2006.
 
-19
+20
 
 10
 
@@ -691,7 +685,7 @@ La présente ordonnance entre en vigueur le 1er janvier 2006.
 Hygiène dans la production laitière. O du DFI
 
 916.351.021.1
-Annexe 120
+Annexe 121
 (art. 4, al. 2)
 
 Fourrages interdits ou dont l’utilisation doit être restreinte
@@ -749,7 +743,7 @@ Poireaux, oignon, ail et autres Allioideae
 –
 
 Fourrages ne répondant pas aux exigences de l’ordonnance du 10 juin 1999
-sur le Livre des aliments pour animaux21
+sur le Livre des aliments pour animaux22
 
 –
 
@@ -757,8 +751,8 @@ Fourrages composés qui ne sont pas destinés aux animaux laitiers.
 
 2. Fourrages à usage quantitativement limité
 
-20
 21
+22
 
 –
 
@@ -769,11 +763,10 @@ par animal et par jour
 
 Feuilles de chou, feuilles de chou-rave, chou moellier, colza, navette, spergule, mélanges fourragers à base de vesces: au total max. 1/3 de la ration totale (matière sèche)
 
-Mise à jour selon le ch. I de l’O du DFI du 30 oct. 2015, en vigueur depuis le
+Mise à jour par le ch. I de l’O du DFI du 30 oct. 2015, en vigueur depuis le
 1er déc. 2015 (RO 2015 4253). Erratum du 1er oct. 2019 (RO 2019 3085).
-[RO 1999 2084, 2002 4313, 2003 5467, 2005 981 6655, 2006 5213 5217, 2007 4477 ch.
-V 21, 2008 3663, 2009 2853, 2010 381 2511. RO 2011 5699 art. 22]. Voir actuellement
-l’O du DEFR du 26 oct. 2011 (RS 916.307.1).
+[RO 1999 2084, 2002 4313, 2003 5467, 2005 981 6655, 2006 5213 5217, 2007 4477
+ch. V 21, 2008 3663, 2009 2853, 2010 381 2511. RO 2011 5699 art. 22]. Voir actuellement l’O du DEFR du 26 oct. 2011 (RS 916.307.1).
 
 11
 
@@ -794,7 +787,7 @@ Ensilage de feuilles de betterave: interdit durant la période de végétation
 En cas d’affouragement de petit-lait et d’autres sous-produits laitiers, il y a lieu de
 respecter les exigences suivantes:
 
-22
+23
 
 12
 
@@ -815,7 +808,7 @@ chrome-nickel ou en matière plastique.
 
 –
 
-Avant l’affouragement, le petit-lait et les autres sous-produits laitiers liquides sont soumis à un traitement thermique conformément aux dispositions de l’annexe 5, ch. 31a, de l’ordonnance du 25 mai 2011 sur l’élimination des sous-produits animaux22.
+Avant l’affouragement, le petit-lait et les autres sous-produits laitiers liquides sont soumis à un traitement thermique conformément aux dispositions de l’annexe 5, ch. 31a, de l’ordonnance du 25 mai 2011 sur l’élimination des sous-produits animaux23.
 
 –
 
