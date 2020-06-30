@@ -3,19 +3,19 @@ jurisdiction: "FR"
 number: "31.1"
 title: "Einführungsgesetz zum Strafgesetzbuch"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/24613/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/190066/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5506"
 format: "pdf"
 ---
 
 31.1
 Einführungsgesetz zum Strafgesetzbuch (EGStGB)
-vom 06.10.2006 (Fassung in Kraft getreten am 01.01.2018)
+vom 06.10.2006 (Fassung in Kraft getreten am 01.07.2020)
 
 Der Grosse Rat des Kantons Freiburg
-gestützt auf das Schweizerische Strafgesetzbuch vom 21. Dezember 1937,
-in der Fassung vom 13. Dezember 2002 mit den Änderungen vom 24. März
+gestützt auf das Schweizerische Strafgesetzbuch vom 21. Dezember 1937, in
+der Fassung vom 13. Dezember 2002 mit den Änderungen vom 24. März
 2006 (das Strafgesetzbuch);
 gestützt auf die Botschaft des Staatsrates vom 29. August 2006;
 auf Antrag dieser Behörde,
@@ -30,14 +30,14 @@ Geltungsbereich
 1
 Dieses Gesetz regelt die Anwendung des Strafgesetzbuches. Es bezeichnet
 insbesondere die zuständigen Behörden und legt die Regeln für den Vollzug
-und für die Vollstreckung der strafrechtlichen Sanktionen fest, mit Ausnah me der strafrechtlichen Freiheitsstrafen und freiheitsbeschränkenden Strafen
-und Massnahmen.
+und für die Vollstreckung der strafrechtlichen Sanktionen fest, mit Ausnahme
+der strafrechtlichen Freiheitsstrafen und freiheitsbeschränkenden Strafen und
+Massnahmen.
 2
-Es regelt zudem die Polizeiübertretungen und die auf die Übertretungen
-des kantonalen Rechts anwendbaren allgemeinen Bestimmungen.
+Es regelt zudem die Polizeiübertretungen und die auf die Übertretungen des
+kantonalen Rechts anwendbaren allgemeinen Bestimmungen.
 3
-Das Strafprozessrecht sowie die mit der Rechtspflege betrauten Organe
-werden in der Spezialgesetzgebung geregelt.
+Das Strafprozessrecht sowie die mit der Rechtspflege betrauten Organe werden in der Spezialgesetzgebung geregelt.
 Art. 2
 Ausführungsbestimmungen
 1
@@ -47,20 +47,14 @@ a) ...
 b) ...
 c) ...
 d) das informatisierte Strafregister;
-
+e) die Zuständigkeit und das Verfahren bei straflosem Schwangerschaftsabbruch.
 1
 
 31.1
 
 Strafgesetzbuch – Einführungsgesetz
 
-e)
-
-2
-
-die Zuständigkeit und das Verfahren bei straflosem Schwangerschaftsabbruch.
-Zuständige Behörden
-
+2 Zuständige Behörden
 Art. 3
 
 ...
@@ -74,11 +68,9 @@ oder bei einem Urteil eines Gerichts der Präsident zuständig.
 Art. 5
 Verwendung zugunsten des Geschädigten
 1
-Zuständig für die Zusprechung gemäss Artikel 73 Abs. 3 StGB ist der
-Richter, der das Urteil gefällt hat, oder der Präsident bei einem Urteil eines
-Gerichts.
+Zuständig für die Zusprechung gemäss Artikel 73 Abs. 3 StGB ist der Richter, der das Urteil gefällt hat, oder der Präsident bei einem Urteil eines Gerichts.
 2
-Der Geschädigte muss sein Gesuch mit einem Urteil oder einer Vereinba rung begründen; dieses oder diese muss über die vom Straftäter geschuldete
+Der Geschädigte muss sein Gesuch mit einem Urteil oder einer Vereinbarung begründen; dieses oder diese muss über die vom Straftäter geschuldete
 Schadenersatz- oder Genugtuungssumme Aufschluss geben.
 3
 Das Verfahren ist kostenlos.
@@ -96,10 +88,14 @@ c) den Friedensgerichten.
 Art. 7
 Begnadigung
 1
-Das Recht der Begnadigung wird in den Fällen, die von den kantonalen
-Behörden in Anwendung des Strafgesetzbuches, eines anderen Bundesgesetzes oder des kantonalen Rechts abgeurteilt werden, vom Grossen Rat ausge übt.
+Das Recht der Begnadigung wird in den Fällen, die von den kantonalen Behörden in Anwendung des Strafgesetzbuches, eines anderen Bundesgesetzes
+oder des kantonalen Rechts abgeurteilt werden, vom Grossen Rat ausgeübt.
 2
 Das begründete Begnadigungsgesuch ist beim Staatsrat einzureichen.
+3
+Nachdem das für den Vollzug der Strafsanktionen zuständige Amt die nötigen Auskünfte eingeholt hat, übermittelt der Staatsrat das Gesuch dem
+Grossen Rat.
+
 1)
 
 Heute: Kantonales Sozialamt.
@@ -109,17 +105,49 @@ Heute: Kantonales Sozialamt.
 31.1
 
 Strafgesetzbuch – Einführungsgesetz
-3
 
-Nachdem das für den Vollzug der Strafsanktionen zuständige Amt die nötigen Auskünfte eingeholt hat, übermittelt der Staatsrat das Gesuch dem
-Grossen Rat.
-4
 Das für den Vollzug der Strafsanktionen zuständige Amt kann den Vollzug
 der ausgefällten Strafe bis zum Entscheid über das Gesuch vorläufig aussetzen, namentlich dann, wenn die Begnadigung ohne diese Massnahme illusorisch würde.
+4
+
 Art. 8
 Durchsuchungshandlungen nach Verwaltungsstrafrecht
 1
-Der Generalstaatsanwalt ist für die Bezeichnung der Amtsperson zustän dig, die gemäss Bundesgesetz über das Verwaltungsstrafrecht der Durchsuchung beiwohnt.
+Der Generalstaatsanwalt ist für die Bezeichnung der Amtsperson zuständig,
+die gemäss Bundesgesetz über das Verwaltungsstrafrecht der Durchsuchung
+beiwohnt.
+Art. 8a
+Kantonale Stelle für Fälle häuslicher Gewalt
+1
+Die Kantonspolizei ist die für Fälle häuslicher Gewalt zuständige kantonale
+Stelle im Sinne von Artikel 55a Abs. 2 des Strafgesetzbuchs.
+2
+Massnahmen, die in Anwendung der strafrechtlichen Bestimmungen zum
+Schutz der Opfer von Gewalt, Drohungen oder Nachstellungen ergriffen werden, müssen der Kantonspolizei gemeldet werden.
+Art. 8b
+Lernprogramm gegen Gewalt
+1
+Der Staatsrat sorgt dafür, dass ein Lernprogramm gegen Gewalt im Sinne
+von Artikel 55a Abs. 2 des Strafgesetzbuchs angeboten wird.
+2
+Mit der Schaffung des Lernprogramms gegen Gewalt kann eine Organisation beauftragt werden, die auf die Begleitung von Gewalt ausübenden Personen spezialisiert und im Kanton Freiburg anerkannt ist.
+3
+Die Organisation, die für die Schaffung sorgt, erhält vom Staat nicht rückzahlbare Beiträge im Sinne des Subventionsgesetzes. Diese werden sowohl
+für das eigentliche Lernprogramm gegen Gewalt, wie auch zur Unterstützung
+der übrigen Leistungen der Organisation gewährt, sofern deren Nutzen für
+die Gewaltprävention erwiesen ist.
+4
+Die Übernahme der Leistungen, die im Rahmen des Lernprogramms gegen
+Gewalt erbracht werden, richtet sich nach den Artikeln 423 und 426 der
+Strafprozessordnung. Der Staatsrat erlässt einen Tarif über die Höhe der Beteiligung von Personen, die zur Teilnahme am Lernprogramm verpflichtet
+wurden.
+
+3
+
+31.1
+
+Strafgesetzbuch – Einführungsgesetz
+
 3
 3.1
 
@@ -133,11 +161,9 @@ Als Widerhandlungen gegen das kantonale Recht gelten:
 a) die Polizeiübertretungen gemäss den Artikeln 11–14;
 b) die Widerhandlungen gegen das kantonale Verwaltungs- und Prozessrecht gemäss Spezialgesetzgebung.
 2
-Widerhandlungen werden nach dem Justizgesetz verfolgt und beurteilt.
-Vorbehalten bleiben die Gesetze, die ein Ordnungsbussenverfahren vorsehen.
+Widerhandlungen werden nach dem Justizgesetz verfolgt und beurteilt. Vorbehalten bleiben die Gesetze, die ein Ordnungsbussenverfahren vorsehen.
 3
-Lediglich die Übertretungen nach kantonalem Recht, die auf dem
-Kantonsgebiet begangen werden, werden nach Freiburger Recht geahndet.
+Lediglich die Übertretungen nach kantonalem Recht, die auf dem Kantonsgebiet begangen werden, werden nach Freiburger Recht geahndet.
 Art. 10
 Anwendbares Recht
 1
@@ -145,66 +171,63 @@ Die Bestimmungen der Artikel 103–109 des Strafgesetzbuches finden auf
 die Widerhandlungen gegen das kantonale Recht Anwendung. Vorbehalten
 bleiben die Gesetze, die ein Ordnungsbussenverfahren vorsehen.
 2
-Die Widerhandlungen gegen das kantonale Recht sind jedoch auch strafbar, wenn sie fahrlässig begangen wurden; anders lautende Bestimmungen
-bleiben vorbehalten.
+Die Widerhandlungen gegen das kantonale Recht sind jedoch auch strafbar,
+wenn sie fahrlässig begangen wurden; anders lautende Bestimmungen bleiben vorbehalten.
 3
 Die Bestimmungen über die Strafbarkeit des Unternehmens (Art. 102 und
 102a des Strafgesetzbuches) gelten sinngemäss.
 4
 Der Mindestbetrag der Busse beträgt stets 50 Franken.
-
-3
-
-31.1
-
-Strafgesetzbuch – Einführungsgesetz
-
 3.2
 
 Polizeiübertretungen
 
 Art. 11
-
 Übertretungen gegen polizeiliche Vorschriften oder Massnahmen
 1
 Mit Busse wird bestraft:
-a) wer den Entscheiden einer polizeilichen Behörde zur Wahrung oder
-zur Wiederherstellung der Ordnung, der Sicherheit oder der öffentlichen Ruhe zuwiderhandelt;
+a) wer den Entscheiden einer polizeilichen Behörde zur Wahrung oder zur
+Wiederherstellung der Ordnung, der Sicherheit oder der öffentlichen
+Ruhe zuwiderhandelt;
 b) wer den Anordnungen oder Massnahmen der Polizei zur Wiederherstellung der Ordnung und Sicherheit zuwiderhandelt;
 c) wer der Aufforderung der Polizei, ihr Nothilfe zu leisten, ohne Grund
 nicht nachkommt;
-d) wer sich trotz berechtigter Aufforderung einer Behörde oder eines Polizeibeamten weigert, seinen Namen und seine Adresse anzugeben
-oder andere Angaben über seine Identität zu machen oder einen
-falschen Namen angibt oder falsche Auskünfte erteilt;
-e) wer ohne Berechtigung die Uniform der Kantonspolizei trägt oder absichtlich Kleidungsstücke trägt, die zu einer Verwechslung mit dieser
+
+4
+
+31.1
+
+Strafgesetzbuch – Einführungsgesetz
+
+d)
+
+e)
+
+wer sich trotz berechtigter Aufforderung einer Behörde oder eines Polizeibeamten weigert, seinen Namen und seine Adresse anzugeben oder
+andere Angaben über seine Identität zu machen oder einen falschen Namen angibt oder falsche Auskünfte erteilt;
+wer ohne Berechtigung die Uniform der Kantonspolizei trägt oder absichtlich Kleidungsstücke trägt, die zu einer Verwechslung mit dieser
 Uniform Anlass geben könnte.
+
 Art. 12
 Übertretungen gegen die öffentliche Ruhe
 1
 Mit Busse wird bestraft:
 a) wer durch Unordnung oder Lärm die öffentliche Ruhe stört;
-b) wer nicht die geeigneten Massnahmen trifft, um die Anwohner vor Belästigung durch Schreie von in seiner Obhut stehenden Tieren zu
-schützen.
+b) wer nicht die geeigneten Massnahmen trifft, um die Anwohner vor Belästigung durch Schreie von in seiner Obhut stehenden Tieren zu schützen.
 Art. 12a
 
 Vermummungsverbot und Verbot des Mitführens gefährlicher
 Gegenstände
 1
 Wer sich bei Veranstaltungen mit einem gesteigerten Gemeingebrauch des
-öffentlichen Grundes unkenntlich macht oder Gegenstände mit sich führt,
-die die körperliche Integrität schädigen oder materielle Schäden verursachen können, wird mit Busse bestraft.
+öffentlichen Grundes unkenntlich macht oder Gegenstände mit sich führt, die
+die körperliche Integrität schädigen oder materielle Schäden verursachen
+können, wird mit Busse bestraft.
 2
-Die Oberamtsperson kann, auf Antrag der Kantonspolizei und der betroffe nen Gemeinde, je nach Zweck der Veranstaltung Ausnahmen bewilligen.
+Die Oberamtsperson kann, auf Antrag der Kantonspolizei und der betroffenen Gemeinde, je nach Zweck der Veranstaltung Ausnahmen bewilligen.
 3
-Gegenstände, die in Verletzung des Verbots mitgeführt oder verwendet
-werden, können von der Kantonspolizei als provisorische Sicherheitsmassnahme im Sinne von Artikel 263 Abs. 3 StPO beschlagnahmt werden.
-
-4
-
-31.1
-
-Strafgesetzbuch – Einführungsgesetz
-
+Gegenstände, die in Verletzung des Verbots mitgeführt oder verwendet werden, können von der Kantonspolizei als provisorische Sicherheitsmassnahme
+im Sinne von Artikel 263 Abs. 3 StPO beschlagnahmt werden.
 Art. 13
 Bettelei
 1
@@ -224,6 +247,12 @@ Art. 15
 
 ...
 
+5
+
+31.1
+
+Strafgesetzbuch – Einführungsgesetz
+
 Art. 16
 
 ...
@@ -235,7 +264,7 @@ Art. 17
 Art. 18
 Geldstrafen, Bussen und Verfahrenskosten – Inkasso
 1
-Die Behörde, die den Entscheid erlassen hat, ist für das Inkasso der Geldstrafe, der Busse und der Verfahrenskosten sowie für die damit zusammen hängenden Massnahmen zuständig.
+Die Behörde, die den Entscheid erlassen hat, ist für das Inkasso der Geldstrafe, der Busse und der Verfahrenskosten sowie für die damit zusammenhängenden Massnahmen zuständig.
 Art. 19
 
 Geldstrafen, Bussen und Verfahrenskosten – Forderungen und
@@ -254,28 +283,27 @@ Andere Massnahmen
 Die anderen Massnahmen werden gemäss den Bestimmungen des Bundesrechts und des kantonalen Rechts vollzogen. Artikel 5 bleibt vorbehalten.
 2
 Die Bestimmungen über die Teilung der eingezogenen Vermögenswerte
-bleiben vorbehalten. Der Erlös fällt dem Staate zu; anders lautende Bestim mungen bleiben vorbehalten.
+bleiben vorbehalten. Der Erlös fällt dem Staate zu; anders lautende Bestimmungen bleiben vorbehalten.
 Art. 21
 
 ...
-5
 
-31.1
-
-Strafgesetzbuch – Einführungsgesetz
-
-5
-
-Schlussbestimmungen
-
+5 Schlussbestimmungen
 Art. 22
 Aufhebung bisherigen Rechts
 1
 Folgende Erlasse werden aufgehoben:
 a) das Einführungsgesetz vom 9. Mai 1974 zum Strafgesetzbuch (SGF
 31.1);
-b) das Gesetz vom 7. Dezember 1967 betreffend Änderung des Tarifs,
-des Bezuges und der Verteilung der Bussen (SGF 31.6).
+b) das Gesetz vom 7. Dezember 1967 betreffend Änderung des Tarifs, des
+Bezuges und der Verteilung der Bussen (SGF 31.6).
+
+6
+
+31.1
+
+Strafgesetzbuch – Einführungsgesetz
+
 Art. 23
 Änderung bisherigen Rechts
 1
@@ -291,11 +319,10 @@ das Gesetz vom 22. November 1949 über die Gerichtsorganisation
 das Gesetz vom 12. Dezember 2002 über den Anwaltsberuf (AnwG)
 (SGF 137.1);
 4.
-das Gesetz vom 25. September 1980 über die Gemeinden (SGF
-140.1);
+das Gesetz vom 25. September 1980 über die Gemeinden (SGF 140.1);
 5.
-das Gesetz vom 23. Mai 1991 über die Verwaltungsrechtspflege
-(VRG) (SGF 150.1);
+das Gesetz vom 23. Mai 1991 über die Verwaltungsrechtspflege (VRG)
+(SGF 150.1);
 6.
 das Einführungsgesetz vom 22. November 1911 zum Schweizerischen
 Zivilgesetzbuch für den Kanton Freiburg (SGF 210.1);
@@ -307,26 +334,30 @@ die Zivilprozessordnung vom 28. April 1953 (ZPO) (SGF 270.1);
 die Strafprozessordnung vom 14. November 1996 (StPO) (SGF 32.1);
 10. das Gesetz vom 2. Oktober 1996 über die Anstalten von Bellechasse
 (SGF 341.1.1);
-11. das Gesetz vom 23. Mai 1985 über den Kindergarten, die Primarschule und die Orientierungsschule (Schulgesetz) (SGF 411.0.1);
-12. das Gesetz vom 27. September 1990 über die Schulzahnpflege und
--prophylaxe (SGF 413.5.1);
+11. das Gesetz vom 23. Mai 1985 über den Kindergarten, die Primarschule
+und die Orientierungsschule (Schulgesetz) (SGF 411.0.1);
+12. das Gesetz vom 27. September 1990 über die Schulzahnpflege und prophylaxe (SGF 413.5.1);
 13. das Gesetz vom 6. Juni 2000 über die direkten Kantonssteuern (DStG)
 (SGF 631.1);
+14. das Gesetz vom 1. Mai 1996 über die Handänderungs- und Grundpfandrechtssteuern (SGF 635.1.1);
+15. das Gesetz vom 14. Dezember 1967 über die Besteuerung der
+Motorfahrzeuge und Anhänger (SGF 635.4.1);
+16. das Gesetz vom 25. September 1974 betreffend die Besteuerung der
+Schiffe (SGF 635.4.2);
+17. das Gesetz vom 28. September 1993 über die Steuer zum Ausgleich der
+Verminderung des Kulturlandes (SGF 635.6.1);
+18. das Raumplanungs- und Baugesetz vom 9. Mai 1983 (SGF 710.1);
+
 2)
 
 Anhang mit den Änderungen in der SGF nicht wiedergegeben.
 
-6
+7
 
 31.1
 
 Strafgesetzbuch – Einführungsgesetz
 
-14.
-15.
-16.
-17.
-18.
 19.
 20.
 21.
@@ -342,18 +373,13 @@ Strafgesetzbuch – Einführungsgesetz
 31.
 32.
 33.
+34.
+35.
 
-das Gesetz vom 1. Mai 1996 über die Handänderungs- und Grundpfandrechtssteuern (SGF 635.1.1);
-das Gesetz vom 14. Dezember 1967 über die Besteuerung der
-Motorfahrzeuge und Anhänger (SGF 635.4.1);
-das Gesetz vom 25. September 1974 betreffend die Besteuerung der
-Schiffe (SGF 635.4.2);
-das Gesetz vom 28. September 1993 über die Steuer zum Ausgleich
-der Verminderung des Kulturlandes (SGF 635.6.1);
-das Raumplanungs- und Baugesetz vom 9. Mai 1983 (SGF 710.1);
 das Gesetz vom 12. November 1964 betreffend die Feuerpolizei und
 den Schutz gegen Elementarschäden (SGF 731.0.1);
-das Gesetz vom 6. Mai 1965 über die Versicherung der Gebäude gegen Brand und andere Schäden (SGF 732.1.1);
+das Gesetz vom 6. Mai 1965 über die Versicherung der Gebäude gegen
+Brand und andere Schäden (SGF 732.1.1);
 das Strassengesetz vom 15. Dezember 1967 (SGF 741.1);
 das Gesetz vom 26. November 1975 über den Wasserbau (SGF
 743.0.1);
@@ -366,25 +392,14 @@ das Gesundheitsgesetz vom 16. November 1999 (SGF 821.0.1);
 das Sozialhilfegesetz vom 14. November 1991 (SGF 831.0.1);
 das Gesetz vom 26. September 1990 über die Familienzulagen (SGF
 836.1);
-das Gesetz vom 24. November 1859 betreffend die Heiligung der
-Sonn- und Feiertage (SGF 865.1);
-das Gesetz vom 26. September 1985 über die Sozialwohnbauförderung (SGF 87.2);
+das Gesetz vom 24. November 1859 betreffend die Heiligung der Sonnund Feiertage (SGF 865.1);
+das Gesetz vom 26. September 1985 über die Sozialwohnbauförderung
+(SGF 87.2);
 das Gesetz vom 16. Mai 1961 über die Verbesserung der Rindvieh-,
 Pferde- und Kleinviehzucht (SGF 913.0.1);
 das Gesetz vom 2. März 1999 über den Wald und den Schutz vor Naturereignissen (WSG) (SGF 921.1);
 das Gesetz vom 6. November 1986 über die Reklamen (SGF 941.2);
-
-7
-
-31.1
-
-Strafgesetzbuch – Einführungsgesetz
-
-34.
-35.
-
-das Gesetz vom 19. Februar 1992 über die Spielapparate und die
-Spielsalons (SGF 946.1);
+das Gesetz vom 19. Februar 1992 über die Spielapparate und die Spielsalons (SGF 946.1);
 das Gesetz vom 24. September 1991 über die öffentlichen Gaststätten
 und den Tanz (GTG) (SGF 952.1).
 
@@ -402,7 +417,6 @@ Datum des Inkrafttretens: 1. Januar 2007 (StRB 28.11.2006).
 31.1
 
 Strafgesetzbuch – Einführungsgesetz
-
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 06.10.2006
@@ -421,6 +435,8 @@ Beschluss
 07.10.2016
 07.10.2016
 07.10.2016
+24.06.2020
+24.06.2020
 
 Berührtes Element
 Erlass
@@ -439,6 +455,8 @@ Art. 15
 Art. 16
 Art. 17
 Art. 21
+Art. 8a
+Art. 8b
 
 Änderungstyp
 Grunderlass
@@ -457,6 +475,8 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+eingefügt
+eingefügt
 
 Inkrafttreten
 01.01.2007
@@ -475,6 +495,8 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.01.2018
+01.07.2020
+01.07.2020
 
 Quelle (ASF seit 2002)
 2006_120
@@ -493,6 +515,8 @@ Quelle (ASF seit 2002)
 2016_127
 2016_127
 2016_127
+2020_085
+2020_085
 
 Inkrafttreten
 01.01.2007
@@ -502,6 +526,8 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2011
+01.07.2020
+01.07.2020
 01.01.2011
 01.07.2015
 01.07.2015
@@ -520,6 +546,8 @@ Quelle (ASF seit 2002)
 2010_066
 2010_066
 2010_066
+2020_085
+2020_085
 2010_066
 2014_103
 2014_103
@@ -539,6 +567,8 @@ Art. 3
 Art. 4
 Art. 5
 Art. 8
+Art. 8a
+Art. 8b
 Art. 9
 Art. 9
 Art. 10
@@ -557,6 +587,8 @@ aufgehoben
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -575,6 +607,8 @@ Beschluss
 31.05.2010
 31.05.2010
 31.05.2010
+24.06.2020
+24.06.2020
 31.05.2010
 19.12.2014
 19.12.2014

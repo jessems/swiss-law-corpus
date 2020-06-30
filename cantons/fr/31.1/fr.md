@@ -3,18 +3,18 @@ jurisdiction: "FR"
 number: "31.1"
 title: "Einführungsgesetz zum Strafgesetzbuch"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/24613/fr"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/190066/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5506"
 format: "pdf"
 ---
 
 31.1
 Loi d'application du code pénal (LACP)
-du 06.10.2006 (version entrée en vigueur le 01.01.2018)
+du 06.10.2006 (version entrée en vigueur le 01.07.2020)
 
 Le Grand Conseil du canton de Fribourg
-Vu le code pénal suisse du 21 décembre 1937, dans sa teneur selon les mo difications du 13 décembre 2002 et du 24 mars 2006 (ci-après: le code pénal);
+Vu le code pénal suisse du 21 décembre 1937, dans sa teneur selon les modifications du 13 décembre 2002 et du 24 mars 2006 (ci-après: le code pénal);
 Vu le message du Conseil d'Etat du 29 août 2006;
 Sur la proposition de cette autorité,
 
@@ -26,8 +26,8 @@ Dispositions générales
 Art. 1
 Champ d'application
 1
-La présente loi régit l'application du code pénal. Elle détermine en particu lier les autorités compétentes et pose les règles en matière d'application et
-d'exécution des sanctions pénales, à l'exception des peines privatives de liberté, des mesures et des peines restrictives de liberté relevant du droit pé nal.
+La présente loi régit l'application du code pénal. Elle détermine en particulier les autorités compétentes et pose les règles en matière d'application et
+d'exécution des sanctions pénales, à l'exception des peines privatives de liberté, des mesures et des peines restrictives de liberté relevant du droit pénal.
 2
 Elle fixe aussi les contraventions de police et les dispositions générales applicables aux infractions de droit cantonal.
 3
@@ -41,6 +41,8 @@ a) ...
 b) ...
 c) ...
 d) le casier judiciaire informatisé;
+e) la compétence et la procédure en matière d'interruption non punissable
+de grossesse.
 
 1
 
@@ -48,12 +50,8 @@ d) le casier judiciaire informatisé;
 
 Code pénal – Loi d'application
 
-e)
-
 2
 
-la compétence et la procédure en matière d'interruption non punissable
-de grossesse.
 Autorités compétentes
 
 Art. 3
@@ -64,21 +62,22 @@ Art. 4
 Levée de l'interdiction d'exercer une profession
 1
 L'autorité compétente pour lever l'interdiction d'exercer une profession ou
-pour en limiter la durée ou le contenu est le magistrat ou le président du tri bunal qui a connu de la cause.
+pour en limiter la durée ou le contenu est le magistrat ou le président du tribunal qui a connu de la cause.
 Art. 5
 Allocation au lésé
 1
 L'autorité compétente pour prendre la mesure prévue à l'article 73 al. 3 du
-code pénal est le magistrat ou le président du tribunal qui a connu de la
-cause.
+code pénal est le magistrat ou le président du tribunal qui a connu de la cause.
 2
-A l'appui de sa demande, le lésé doit produire le jugement ou la conven tion établissant le montant des dommages et intérêts ou de l'indemnité pour
-tort moral dû par l'auteur de l'infraction.
+A l'appui de sa demande, le lésé doit produire le jugement ou la convention
+établissant le montant des dommages et intérêts ou de l'indemnité pour tort
+moral dû par l'auteur de l'infraction.
 3
 La procédure est gratuite.
 4
-Lors du jugement, le juge informe le lésé du prescrit de l'article 73 du
-code pénal et, le cas échéant, de celui de l'article 240 al. 4 du code de pro cédure pénale.
+Lors du jugement, le juge informe le lésé du prescrit de l'article 73 du code
+pénal et, le cas échéant, de celui de l'article 240 al. 4 du code de procédure
+pénale.
 Art. 6
 Violation d'une obligation d'entretien
 1
@@ -90,10 +89,15 @@ c) les justices de paix.
 Art. 7
 Grâce
 1
-Le droit de grâce est exercé par le Grand Conseil dans les causes jugées
-par les autorités cantonales en application du code pénal, d'une autre loi fédérale ou du droit cantonal.
+Le droit de grâce est exercé par le Grand Conseil dans les causes jugées par
+les autorités cantonales en application du code pénal, d'une autre loi fédérale
+ou du droit cantonal.
 2
 Le recours en grâce, qui doit être motivé, est adressé au Conseil d'Etat.
+3
+Le Conseil d'Etat transmet le recours au Grand Conseil après que l'autorité
+chargée de l'application des sanctions pénales a pris les renseignements
+utiles.
 
 1)
 
@@ -104,19 +108,51 @@ Actuellement: Service de l'action sociale.
 31.1
 
 Code pénal – Loi d'application
-3
 
-Le Conseil d'Etat transmet le recours au Grand Conseil après que l'autorité
-chargée de l'application des sanctions pénales a pris les renseignements
-utiles.
-4
 L'autorité chargée de l'application des sanctions pénales peut ordonner la
 suspension provisoire de la peine prononcée, jusqu'à droit connu sur le recours en grâce, notamment lorsque à défaut de cette mesure la grâce serait
 rendue illusoire.
+4
+
 Art. 8
 Perquisition en droit pénal administratif
 1
 L'autorité compétente pour désigner l'officier public qui assiste à la perquisition ordonnée en application de la loi fédérale sur le droit pénal administratif est le procureur général.
+Art. 8a
+Service cantonal chargé des problèmes de violence domestique
+1
+La Police cantonale fait office de service cantonal chargé des problèmes de
+violence domestique au sens de l'article 55a al. 2 du code pénal.
+2
+Les mesures prises en application des dispositions pénales de protection des
+victimes de violence, menaces et harcèlement doivent être communiquées à
+la Police cantonale.
+Art. 8b
+Programme de prévention de la violence
+1
+Le Conseil d'Etat assure l'existence d'un programme de prévention de la violence au sens de l'article 55a al. 2 du code pénal.
+2
+La mise en œuvre de ce programme de prévention de la violence peut être
+confiée à un organisme de prise en charge des auteur-e-s de violence reconnu
+dans le canton de Fribourg.
+3
+L'organisme qui assure cette mise en œuvre bénéficie de contributions non
+remboursables de l'Etat, conformément à la loi sur les subventions. Celles-ci
+sont accordées pour le programme de prévention de la violence lui-même
+ainsi que pour soutenir les autres prestations offertes par l'organisme, à la
+condition que leur utilité en matière de prévention de la violence soit démontrée.
+4
+La prise en charge des prestations offertes dans le cadre du programme de
+prévention de la violence est réglée conformément aux articles 423 et 426 du
+code de procédure pénale. Le Conseil d'Etat édicte un tarif sur le montant de
+la participation des personnes astreintes.
+
+3
+
+31.1
+
+Code pénal – Loi d'application
+
 3
 
 Infractions au droit cantonal
@@ -145,19 +181,13 @@ Les dispositions des articles 103 à 109 du code pénal sont applicables par
 analogie aux infractions au droit cantonal. Les lois prévoyant une procédure
 d'amendes d'ordre sont réservées.
 2
-Toutefois, sauf disposition légale contraire, les infractions au droit cantonal sont punissables même quand elles ont été commises par négligence.
+Toutefois, sauf disposition légale contraire, les infractions au droit cantonal
+sont punissables même quand elles ont été commises par négligence.
 3
-Les dispositions concernant la responsabilité de l'entreprise (art. 102 et
-102a du code pénal) s'appliquent par analogie.
+Les dispositions concernant la responsabilité de l'entreprise (art. 102 et 102a
+du code pénal) s'appliquent par analogie.
 4
 Le minimum de l'amende est toujours de 50 francs.
-
-3
-
-31.1
-
-Code pénal – Loi d'application
-
 3.2
 
 Contraventions de police
@@ -172,10 +202,20 @@ b) contrevient aux ordres et aux mesures de la police destinés à rétablir
 l'ordre et la sécurité publics;
 c) requise par la police de lui prêter assistance en cas d'urgence, refuse,
 sans motif, son concours;
-d) sur la sommation justifiée d'une autorité ou d'un agent de police, re fuse de donner son nom, son adresse ou d'autres renseignements
-d'identité, donne un faux nom ou de faux renseignements;
-e) porte sans droit l'uniforme de la police ou revêt intentionnellement des
+d) sur la sommation justifiée d'une autorité ou d'un agent de police, refuse
+de donner son nom, son adresse ou d'autres renseignements d'identité,
+donne un faux nom ou de faux renseignements;
+4
+
+31.1
+
+Code pénal – Loi d'application
+
+e)
+
+porte sans droit l'uniforme de la police ou revêt intentionnellement des
 vêtements pouvant prêter à confusion avec cet uniforme.
+
 Art. 12
 Contraventions contre la tranquillité publique
 1
@@ -185,38 +225,28 @@ b) ne prend pas les mesures propres à éviter que les cris d'animaux dont
 elle a la garde n'importunent les habitants.
 Art. 12a Interdiction de se masquer et de porter des objets dangereux
 1
-La personne qui se rend méconnaissable ou porte des objets propres à por ter atteinte à l'intégrité corporelle ou à causer un dommage matériel lors de
-manifestations impliquant un usage accru du domaine public est punie de
+La personne qui se rend méconnaissable ou porte des objets propres à porter
+atteinte à l'intégrité corporelle ou à causer un dommage matériel lors de manifestations impliquant un usage accru du domaine public est punie de
 l'amende.
 2
 Le préfet peut, sur le préavis de la Police cantonale et de la commune
-concernée, autoriser des exceptions en rapport avec le but de la manifesta tion.
+concernée, autoriser des exceptions en rapport avec le but de la manifestation.
 3
-Le matériel porté ou utilisé en violation de l'interdiction peut être séquestré par la Police cantonale au titre de mesures de sûreté provisoire, au sens
-de l'article 263 al. 3 CPP.
+Le matériel porté ou utilisé en violation de l'interdiction peut être séquestré
+par la Police cantonale au titre de mesures de sûreté provisoire, au sens de
+l'article 263 al. 3 CPP.
 Art. 13
 Mendicité
 1
-La personne qui, par cupidité ou fainéantise, mendie ou envoie mendier
-des enfants ou des personnes sur lesquelles elle a autorité est punie de
-l'amende.
-
-4
-
-31.1
-
-Code pénal – Loi d'application
-
+La personne qui, par cupidité ou fainéantise, mendie ou envoie mendier des
+enfants ou des personnes sur lesquelles elle a autorité est punie de l'amende.
 Art. 14
 Soustraction de produits de peu de valeur
 1
-La personne qui, dans le dessein de se les approprier sans droit, soustrait
-du bois sur pied ou des produits agricoles ou horticoles non récoltés de peu
-de valeur est, sur plainte, punie de l'amende.
-4
-
-Exécution des sanctions pénales
-
+La personne qui, dans le dessein de se les approprier sans droit, soustrait du
+bois sur pied ou des produits agricoles ou horticoles non récoltés de peu de
+valeur est, sur plainte, punie de l'amende.
+4 Exécution des sanctions pénales
 Art. 15
 
 ...
@@ -229,12 +259,17 @@ Art. 17
 
 ...
 
+5
+
+31.1
+
+Code pénal – Loi d'application
+
 Art. 18
 
 Peines pécuniaires, amendes et frais de procédure – Recouvrement
 1
-Le recouvrement des peines pécuniaires, des amendes et des frais de procédure ainsi que les mesures y relatives incombent à l'autorité qui a rendu la
-décision.
+Le recouvrement des peines pécuniaires, des amendes et des frais de procédure ainsi que les mesures y relatives incombent à l'autorité qui a rendu la décision.
 Art. 19
 
 Peines pécuniaires, amendes et frais de procédure – Créances et
@@ -255,19 +290,11 @@ Les autres mesures sont exécutées conformément aux dispositions du droit
 fédéral et de la législation cantonale. L'article 5 est réservé.
 2
 Les dispositions réglant le partage des valeurs patrimoniales confisquées
-sont réservées. Le produit des confiscations est, sauf disposition contraire,
-attribué à l'Etat.
+sont réservées. Le produit des confiscations est, sauf disposition contraire, attribué à l'Etat.
 Art. 21
+5
 
 ...
-
-5
-
-31.1
-
-Code pénal – Loi d'application
-
-5
 
 Dispositions finales
 
@@ -284,37 +311,6 @@ Les actes législatifs suivants sont modifiés selon les dispositions figurant
 dans l'annexe 2), qui fait partie intégrante de la présente loi:
 1.
 la loi du 23 mai 1986 sur le contrôle des habitants (RSF 114.21.1);
-2.
-la loi du 22 novembre 1949 d'organisation judiciaire (RSF 131.0.1);
-3.
-la loi du 12 décembre 2002 sur la profession d'avocat (LAv) (RSF
-137.1);
-4.
-la loi du 25 septembre 1980 sur les communes (RSF 140.1);
-5.
-le code du 23 mai 1991 de procédure et de juridiction administrative
-(CPJA) (RSF 150.1);
-6.
-la loi du 22 novembre 1911 d'application du code civil suisse pour le
-canton de Fribourg (RSF 210.1);
-7.
-la loi du 20 septembre 1967 sur le notariat (RSF 261.1);
-8.
-le code du 28 avril 1953 de procédure civile (RSF 270.1);
-9.
-le code du 14 novembre 1996 de procédure pénale (CPP) (RSF 32.1);
-10. la loi du 2 octobre 1996 sur les Etablissements de Bellechasse (RSF
-341.1.1);
-11. la loi du 23 mai 1985 sur l'école enfantine, l'école primaire et l'école
-du cycle d'orientation (loi scolaire) (RSF 411.0.1);
-12. la loi du 27 septembre 1990 sur la prophylaxie et les soins dentaires
-scolaires (RSF 413.5.1);
-13. la loi du 6 juin 2000 sur les impôts cantonaux directs (LICD) (RSF
-631.1);
-14. la loi du 1er mai 1996 sur les droits de mutation et les droits sur les
-gages immobiliers (RSF 635.1.1);
-15. la loi du 14 décembre 1967 sur l'imposition des véhicules automobiles
-et des remorques (RSF 635.4.1);
 2)
 
 Annexe modificatrice non reproduite dans le RSF.
@@ -325,6 +321,20 @@ Annexe modificatrice non reproduite dans le RSF.
 
 Code pénal – Loi d'application
 
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+12.
+13.
+14.
+15.
 16.
 17.
 18.
@@ -333,6 +343,48 @@ Code pénal – Loi d'application
 21.
 22.
 23.
+
+la loi du 22 novembre 1949 d'organisation judiciaire (RSF 131.0.1);
+la loi du 12 décembre 2002 sur la profession d'avocat (LAv) (RSF
+137.1);
+la loi du 25 septembre 1980 sur les communes (RSF 140.1);
+le code du 23 mai 1991 de procédure et de juridiction administrative
+(CPJA) (RSF 150.1);
+la loi du 22 novembre 1911 d'application du code civil suisse pour le
+canton de Fribourg (RSF 210.1);
+la loi du 20 septembre 1967 sur le notariat (RSF 261.1);
+le code du 28 avril 1953 de procédure civile (RSF 270.1);
+le code du 14 novembre 1996 de procédure pénale (CPP) (RSF 32.1);
+la loi du 2 octobre 1996 sur les Etablissements de Bellechasse (RSF
+341.1.1);
+la loi du 23 mai 1985 sur l'école enfantine, l'école primaire et l'école du
+cycle d'orientation (loi scolaire) (RSF 411.0.1);
+la loi du 27 septembre 1990 sur la prophylaxie et les soins dentaires
+scolaires (RSF 413.5.1);
+la loi du 6 juin 2000 sur les impôts cantonaux directs (LICD) (RSF
+631.1);
+la loi du 1er mai 1996 sur les droits de mutation et les droits sur les
+gages immobiliers (RSF 635.1.1);
+la loi du 14 décembre 1967 sur l'imposition des véhicules automobiles
+et des remorques (RSF 635.4.1);
+la loi du 25 septembre 1974 sur l'imposition des bateaux (RSF 635.4.2);
+la loi du 28 septembre 1993 sur l'impôt destiné à compenser la diminution de l'aire agricole (RSF 635.6.1);
+la loi du 9 mai 1983 sur l'aménagement du territoire et les constructions
+(RSF 710.1);
+la loi du 12 novembre 1964 sur la police du feu et la protection contre
+les éléments naturels (RSF 731.0.1);
+la loi du 6 mai 1965 sur l'assurance des bâtiments contre l'incendie et
+les autres dommages (RSF 732.1.1);
+la loi du 15 décembre 1967 sur les routes (RSF 741.1);
+la loi du 26 novembre 1975 sur l'aménagement des eaux (RSF 743.0.1);
+la loi du 4 février 1972 sur le domaine public (RSF 750.1);
+
+7
+
+31.1
+
+Code pénal – Loi d'application
+
 24.
 25.
 26.
@@ -346,41 +398,25 @@ Code pénal – Loi d'application
 34.
 35.
 
-la loi du 25 septembre 1974 sur l'imposition des bateaux (RSF
-635.4.2);
-la loi du 28 septembre 1993 sur l'impôt destiné à compenser la diminution de l'aire agricole (RSF 635.6.1);
-la loi du 9 mai 1983 sur l'aménagement du territoire et les constructions (RSF 710.1);
-la loi du 12 novembre 1964 sur la police du feu et la protection contre
-les éléments naturels (RSF 731.0.1);
-la loi du 6 mai 1965 sur l'assurance des bâtiments contre l'incendie et
-les autres dommages (RSF 732.1.1);
-la loi du 15 décembre 1967 sur les routes (RSF 741.1);
-la loi du 26 novembre 1975 sur l'aménagement des eaux (RSF
-743.0.1);
-la loi du 4 février 1972 sur le domaine public (RSF 750.1);
-la loi du 12 novembre 1981 d'application de la législation fédérale sur
-la circulation routière (LALCR) (RSF 781.1);
+la loi du 12 novembre 1981 d'application de la législation fédérale sur la
+circulation routière (LALCR) (RSF 781.1);
 la loi du 13 novembre 1996 sur la gestion des déchets (LGD) (RSF
 810.2);
 la loi du 16 novembre 1999 sur la santé (RSF 821.0.1);
 la loi du 14 novembre 1991 sur l'aide sociale (RSF 831.0.1);
 la loi du 26 septembre 1990 sur les allocations familiales (RSF 836.1);
-la loi du 24 novembre 1859 concernant la sanctification des dimanches et fêtes (RSF 865.1);
-la loi du 26 septembre 1985 encourageant la construction de logements à caractère social (RSF 87.2);
+la loi du 24 novembre 1859 concernant la sanctification des dimanches
+et fêtes (RSF 865.1);
+la loi du 26 septembre 1985 encourageant la construction de logements
+à caractère social (RSF 87.2);
 la loi du 16 mai 1961 sur l'amélioration des espèces bovine, chevaline
 et du menu bétail (RSF 913.0.1);
-la loi du 2 mars 1999 sur les forêts et la protection contre les catas trophes naturelles (LFCN) (RSF 921.1);
+la loi du 2 mars 1999 sur les forêts et la protection contre les catastrophes naturelles (LFCN) (RSF 921.1);
 la loi du 6 novembre 1986 sur les réclames (RSF 941.2);
 la loi du 19 février 1992 sur les appareils de jeu et les salons de jeu
 (RSF 946.1);
 la loi du 24 septembre 1991 sur les établissements publics et la danse
 (LED) (RSF 952.1).
-
-7
-
-31.1
-
-Code pénal – Loi d'application
 
 Art. 24
 Entrée en vigueur
@@ -396,7 +432,6 @@ Date d'entrée en vigueur: 1er janvier 2007 (ACE 28.11.2006).
 31.1
 
 Code pénal – Loi d'application
-
 Tableau des modifications – Par date d'adoption
 Adoption
 
@@ -418,6 +453,8 @@ Elément touché
 07.10.2016
 07.10.2016
 07.10.2016
+24.06.2020
+24.06.2020
 
 Acte
 Art. 4
@@ -435,6 +472,8 @@ Art. 15
 Art. 16
 Art. 17
 Art. 21
+Art. 8a
+Art. 8b
 
 Type de
 modification
@@ -454,6 +493,8 @@ abrogé
 abrogé
 abrogé
 abrogé
+introduit
+introduit
 
 Entrée en
 vigueur
@@ -473,6 +514,8 @@ vigueur
 01.01.2018
 01.01.2018
 01.01.2018
+01.07.2020
+01.07.2020
 
 Source (ROF depuis 2002)
 
@@ -485,6 +528,8 @@ vigueur
 01.01.2011
 01.01.2011
 01.01.2011
+01.07.2020
+01.07.2020
 01.01.2011
 01.07.2015
 01.07.2015
@@ -513,6 +558,8 @@ Source (ROF depuis 2002)
 2016_127
 2016_127
 2016_127
+2020_085
+2020_085
 
 Tableau des modifications – Par article
 Elément touché
@@ -523,6 +570,8 @@ Art. 3
 Art. 4
 Art. 5
 Art. 8
+Art. 8a
+Art. 8b
 Art. 9
 Art. 9
 Art. 10
@@ -542,6 +591,8 @@ abrogé
 modifié
 modifié
 modifié
+introduit
+introduit
 modifié
 modifié
 modifié
@@ -560,6 +611,8 @@ Adoption
 31.05.2010
 31.05.2010
 31.05.2010
+24.06.2020
+24.06.2020
 31.05.2010
 19.12.2014
 19.12.2014
@@ -579,6 +632,8 @@ Adoption
 2010_066
 2010_066
 2010_066
+2020_085
+2020_085
 2010_066
 2014_103
 2014_103
