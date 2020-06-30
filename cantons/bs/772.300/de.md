@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "772.300"
 title: "Gesetz über die Industriellen Werke Basel"
 lang: "de"
-version: "2018-12-13"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/772.300/versions/4554/show_as_json"
+version: "2020-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/772.300/versions/4923/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2834"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Industriellen Werke Basel
 
 (IWB-Gesetz)
 
-Vom 11. Februar 2009 (Stand 13. Dezember 2018)
+Vom 11. Februar 2009 (Stand 1. Juli 2020)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -454,6 +454,16 @@ beschliesst:
 
 <sup>3</sup> Gegen die aufgrund dieses Gesetzes erlassenen Verfügungen der IWB können die Betroffenen gemäss den Bestimmungen des Organisationsgesetzes beim Regierungsrat Beschwerde erheben.
 
+## VIII. 3. Strafbestimmungen \*
+
+###### § 37a \*
+
+<sup>1</sup> Mit Busse wird bestraft, wer:
+
+- a) den Vorschriften über die Einrichtungen oder die Abgabe von Gas, Wasser, Elektrizität und Fernwärme zuwiderhandelt;
+- b) Träger elektrischer Leitungen oder öffentliche Kandelaber besteigt;
+- c) unbefugt Hydranten, die Schlösser an Brunnen und Brunnenstuben öffnet oder den Lauf eines öffentlichen Brunnens verändert.
+
 # IX. Übergangs- und Schlussbestimmungen
 
 ## IX. 1. Errichtung der IWB
@@ -534,6 +544,8 @@ KB 14.02.2009
 | 14.12.2017 | 26.07.2018 | § 30 Abs. 3 | geändert | KB 16.12.2017 |
 | 19.09.2018 | 13.12.2018 | Titel VII. 3. | geändert | KB 22.09.2018 |
 | 19.09.2018 | 13.12.2018 | § 35a | eingefügt | KB 22.09.2018 |
+| 13.02.2019 | 01.07.2020 | Titel VIII. 3. | eingefügt | KB 16.02.2019 |
+| 13.02.2019 | 01.07.2020 | § 37a | eingefügt | KB 16.02.2019 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -560,6 +572,8 @@ KB 14.02.2009
 | § 30 Abs. 3 | 14.12.2017 | 26.07.2018 | geändert | KB 16.12.2017 |
 | Titel VII. 3. | 19.09.2018 | 13.12.2018 | geändert | KB 22.09.2018 |
 | § 35a | 19.09.2018 | 13.12.2018 | eingefügt | KB 22.09.2018 |
+| Titel VIII. 3. | 13.02.2019 | 01.07.2020 | eingefügt | KB 16.02.2019 |
+| § 37a | 13.02.2019 | 01.07.2020 | eingefügt | KB 16.02.2019 |
 | § 45 | 11.01.2017 | 26.02.2017 | eingefügt | KB 14.01.2017 |
 
 [^1]: Softwarebedingte redaktionelle Einfügung von Gliederungsziffern und -buchstaben.
