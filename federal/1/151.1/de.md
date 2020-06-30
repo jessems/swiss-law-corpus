@@ -5,394 +5,274 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/1498_1498_1498"
 title: "Bundesgesetz vom 24. März 1995 über die Gleichstellung von Frau und Mann (Gleichstellungsgesetz, GlG)"
 short: "GlG"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1498_1498_1498/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1498_1498_1498-20170101-de-pdf-a.pdf"
-format: "pdf"
+version: "2020-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1498_1498_1498/20200701/de/xml/fedlex-data-admin-ch-eli-cc-1996-1498_1498_1498-20200701-de-xml-6.xml"
+format: "akn"
 ---
 
-Bundesgesetz
-über die Gleichstellung von Frau und Mann
-
 151.1
+
+Bundesgesetz<br>über die Gleichstellung von Frau und Mann
 
 (Gleichstellungsgesetz, GlG)
-vom 24. März 1995 (Stand am 1. Januar 2017)
+
+vom 24. März 1995 (Stand am 1. Juli 2020)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf die Artikel 4 Absatz 2, 34ter Absatz 1 Buchstabe a, 64 und 85 Ziffer 3
-der Bundesverfassung1,
-nach Einsicht in die Botschaft des Bundesrates vom 24. Februar 19932,
+
+gestützt auf die Artikel 8 Absatz 3, 110 Absatz 1 Buchstabe a, 122 und 173 Absatz 2 der Bundesverfassung[^1],[^2]<br>nach Einsicht in die Botschaft des Bundesrates vom 24. Februar 1993[^3],
+
 beschliesst:
 
-1. Abschnitt: Zweck
-Art. 1
-Dieses Gesetz bezweckt die Förderung der tatsächlichen Gleichstellung von Frau
-und Mann.
+# 1. Abschnitt: Zweck
 
-2. Abschnitt: Gleichstellung im Erwerbsleben
-Art. 2
+###### Art. 1
 
-Grundsatz
+Dieses Gesetz bezweckt die Förderung der tatsächlichen Gleichstellung von Frau und Mann.
 
-Dieser Abschnitt gilt für Arbeitsverhältnisse nach Obligationenrecht3 sowie für alle
-öffentlich-rechtlichen Arbeitsverhältnisse in Bund, Kantonen und Gemeinden.
-Art. 3
+# 2. Abschnitt: Gleichstellung im Erwerbsleben
 
-Diskriminierungsverbot
+###### Art. 2 Grundsatz
 
-1 Arbeitnehmerinnen und Arbeitnehmer dürfen aufgrund ihres Geschlechts weder
+Dieser Abschnitt gilt für Arbeitsverhältnisse nach Obligationenrecht[^4] sowie für alle öffentlich-rechtlichen Arbeitsverhältnisse in Bund, Kantonen und Gemeinden.
 
-direkt noch indirekt benachteiligt werden, namentlich nicht unter Berufung auf den
-Zivilstand, auf die familiäre Situation oder, bei Arbeitnehmerinnen, auf eine
-Schwangerschaft.
-2 Das Verbot gilt insbesondere für die Anstellung, Aufgabenzuteilung, Gestaltung
+###### Art. 3 Diskriminierungsverbot
 
-der Arbeitsbedingungen, Entlöhnung, Aus- und Weiterbildung, Beförderung und
-Entlassung.4
+<sup>1</sup> Arbeitnehmerinnen und Arbeitnehmer dürfen aufgrund ihres Geschlechts weder direkt noch indirekt benachteiligt werden, namentlich nicht unter Berufung auf den Zivilstand, auf die familiäre Situation oder, bei Arbeitnehmerinnen, auf eine Schwangerschaft.
 
-AS 1996 1498
-1
-[BS 1 3; AS 1981 1243]. Den genannten Bestimmungen entsprechen heute: Art. 8 Abs. 3,
-41 Abs. 1 Bst. d, 122 und 173 Abs. 2 der BV vom 18. April 1999 (SR 101).
-2
-BBl 1993 I 1248
-3
-SR 220
-4
-Die Änd. gemäss BG vom 20. Juni 2014 über die Weiterbildung, in Kraft seit
-1. Jan. 2017, betrifft nur den französischen und den italienischen Text (AS 2016 689;
-BBl 2013 3729).
+<sup>2</sup> Das Verbot gilt insbesondere für die Anstellung, Aufgabenzuteilung, Gestaltung der Arbeitsbedingungen, Entlöhnung, Aus- und Weiterbildung, Beförderung und Entlassung.
 
-1
+<sup>3</sup> Angemessene Massnahmen zur Verwirklichung der tatsächlichen Gleichstellung stellen keine Diskriminierung dar.
 
-151.1
+###### Art. 4 Diskriminierung durch sexuelle Belästigung
 
-Rechtsgleichheit
+Diskriminierend ist jedes belästigende Verhalten sexueller Natur oder ein anderes Verhalten aufgrund der Geschlechtszugehörigkeit, das die Würde von Frauen und Männern am Arbeitsplatz beeinträchtigt. Darunter fallen insbesondere Drohungen, das Versprechen von Vorteilen, das Auferlegen von Zwang und das Ausüben von Druck zum Erlangen eines Entgegenkommens sexueller Art.
 
-3 Angemessene Massnahmen zur Verwirklichung der tatsächlichen Gleichstellung
+###### Art. 5 Rechtsansprüche
 
-stellen keine Diskriminierung dar.
-Art. 4
+<sup>1</sup>
 
-Diskriminierung durch sexuelle Belästigung
+Wer von einer Diskriminierung im Sinne der Artikel 3 und 4 betroffen ist, kann dem Gericht oder der Verwaltungsbehörde beantragen:
 
-Diskriminierend ist jedes belästigende Verhalten sexueller Natur oder ein anderes
-Verhalten aufgrund der Geschlechtszugehörigkeit, das die Würde von Frauen und
-Männern am Arbeitsplatz beeinträchtigt. Darunter fallen insbesondere Drohungen,
-das Versprechen von Vorteilen, das Auferlegen von Zwang und das Ausüben von
-Druck zum Erlangen eines Entgegenkommens sexueller Art.
-Art. 5
+- a. eine drohende Diskriminierung zu verbieten oder zu unterlassen;
+- b. eine bestehende Diskriminierung zu beseitigen;
+- c. eine Diskriminierung festzustellen, wenn diese sich weiterhin störend auswirkt;
+- d. die Zahlung des geschuldeten Lohns anzuordnen.
 
-Rechtsansprüche
+<sup>2</sup> Besteht die Diskriminierung in der Ablehnung einer Anstellung oder in der Kündigung eines obligationenrechtlichen Arbeitsverhältnisses, so hat die betroffene Person lediglich Anspruch auf eine Entschädigung. Diese ist unter Würdigung aller Umstände festzusetzen und wird auf der Grundlage des voraussichtlichen oder tatsächlichen Lohnes errechnet.
 
-1 Wer von einer Diskriminierung im Sinne der Artikel 3 und 4 betroffen ist, kann
+<sup>3</sup> Bei einer Diskriminierung durch sexuelle Belästigung kann das Gericht oder die Verwaltungsbehörde der betroffenen Person zudem auch eine Entschädigung zusprechen, wenn die Arbeitgeberinnen oder die Arbeitgeber nicht beweisen, dass sie Massnahmen getroffen haben, die zur Verhinderung sexueller Belästigungen nach der Erfahrung notwendig und angemessen sind und die ihnen billigerweise zugemutet werden können. Die Entschädigung ist unter Würdigung aller Umstände festzusetzen und wird auf der Grundlage des schweizerischen Durchschnittslohns errechnet.
 
-dem Gericht oder der Verwaltungsbehörde beantragen:
-a.
+<sup>4</sup> Die Entschädigung bei Diskriminierung in der Ablehnung einer Anstellung nach Absatz 2 darf den Betrag nicht übersteigen, der drei Monatslöhnen entspricht. Die Gesamtsumme der Entschädigungen darf diesen Betrag auch dann nicht übersteigen, wenn mehrere Personen einen Anspruch auf eine Entschädigung wegen diskriminierender Ablehnung derselben Anstellung geltend machen. Die Entschädigung bei Diskriminierung in der Kündigung eines obligationenrechtlichen Arbeitsverhältnisses nach Absatz 2 und bei Diskriminierung durch sexuelle Belästigung nach Absatz 3 darf den Betrag nicht übersteigen, der sechs Monatslöhnen entspricht.
 
-eine drohende Diskriminierung zu verbieten oder zu unterlassen;
+<sup>5</sup> Vorbehalten bleiben Ansprüche auf Schadenersatz und Genugtuung sowie weitergehende vertragliche Ansprüche.
 
-b.
+###### Art. 6 Beweislasterleichterung
 
-eine bestehende Diskriminierung zu beseitigen;
+Bezüglich der Aufgabenzuteilung, Gestaltung der Arbeitsbedingungen, Entlöhnung, Aus- und Weiterbildung, Beförderung und Entlassung wird eine Diskriminierung vermutet, wenn diese von der betroffenen Person glaubhaft gemacht wird.
 
-c.
+###### Art. 7 Klagen und Beschwerden von Organisationen
 
-eine Diskriminierung festzustellen, wenn diese sich weiterhin störend auswirkt;
+<sup>1</sup> Organisationen, die nach ihren Statuten die Gleichstellung von Frau und Mann fördern oder die Interessen der Arbeitnehmerinnen und Arbeitnehmer wahren und seit mindestens zwei Jahren bestehen, können im eigenen Namen feststellen lassen, dass eine Diskriminierung vorliegt, wenn der Ausgang des Verfahrens sich voraussichtlich auf eine grössere Zahl von Arbeitsverhältnissen auswirken wird. Sie müssen der betroffenen Arbeitgeberin oder dem betroffenen Arbeitgeber Gelegenheit zur Stellungnahme geben, bevor sie eine Schlichtungsstelle anrufen oder eine Klage einreichen.
 
-d.
+<sup>2</sup> Im Übrigen gelten die Bestimmungen für die Klagen und Beschwerden von Einzelpersonen sinngemäss.
 
-die Zahlung des geschuldeten Lohns anzuordnen.
+# 3. Abschnitt: Besondere Bestimmungen für Arbeitsverhältnisse nach Obligationenrecht[^5]
 
-2 Besteht die Diskriminierung in der Ablehnung einer Anstellung oder in der Kün-
+###### Art. 8 Verfahren bei diskriminierender Ablehnung der Anstellung
 
-digung eines obligationenrechtlichen Arbeitsverhältnisses, so hat die betroffene Person lediglich Anspruch auf eine Entschädigung. Diese ist unter Würdigung aller
-Umstände festzusetzen und wird auf der Grundlage des voraussichtlichen oder tatsächlichen Lohnes errechnet.
-3 Bei einer Diskriminierung durch sexuelle Belästigung kann das Gericht oder die
+<sup>1</sup> Personen, deren Bewerbung für eine Anstellung nicht berücksichtigt worden ist und die eine Diskriminierung geltend machen, können von der Arbeitgeberin oder vom Arbeitgeber eine schriftliche Begründung verlangen.
 
-Verwaltungsbehörde der betroffenen Person zudem auch eine Entschädigung zusprechen, wenn die Arbeitgeberinnen oder die Arbeitgeber nicht beweisen, dass sie
-Massnahmen getroffen haben, die zur Verhinderung sexueller Belästigungen nach
-der Erfahrung notwendig und angemessen sind und die ihnen billigerweise zugemutet werden können. Die Entschädigung ist unter Würdigung aller Umstände festzusetzen und wird auf der Grundlage des schweizerischen Durchschnittslohns errechnet.
-4 Die Entschädigung bei Diskriminierung in der Ablehnung einer Anstellung nach
+<sup>2</sup> Der Anspruch auf eine Entschädigung nach Artikel 5 Absatz 2 ist verwirkt, wenn nicht innert drei Monaten, nachdem die Arbeitgeberin oder der Arbeitgeber die Ablehnung der Anstellung mitgeteilt hat, die Klage angehoben wird.
 
-Absatz 2 darf den Betrag nicht übersteigen, der drei Monatslöhnen entspricht. Die
-Gesamtsumme der Entschädigungen darf diesen Betrag auch dann nicht übersteigen,
-wenn mehrere Personen einen Anspruch auf eine Entschädigung wegen diskriminierender Ablehnung derselben Anstellung geltend machen. Die Entschädigung bei Diskriminierung in der Kündigung eines obligationenrechtlichen Arbeitsverhältnisses nach Absatz 2 und bei Diskriminierung durch sexuelle Belästigung
-nach Absatz 3 darf den Betrag nicht übersteigen, der sechs Monatslöhnen entspricht.
-5 Vorbehalten bleiben Ansprüche auf Schadenersatz und Genugtuung sowie weiter-
+###### Art. 9 Verfahren bei diskriminierender Kündigung
 
-gehende vertragliche Ansprüche.
+Wird eine Arbeitnehmerin oder ein Arbeitnehmer durch die Kündigung diskriminiert, ist Artikel 336*b*des Obligationenrechts[^6] anwendbar.
 
-2
+###### Art. 10 Kündigungsschutz
 
-Gleichstellungsgesetz
+<sup>1</sup> Die Kündigung des Arbeitsverhältnisses durch die Arbeitgeberin oder den Arbeitgeber ist anfechtbar, wenn sie ohne begründeten Anlass auf eine innerbetriebliche Beschwerde über eine Diskriminierung oder auf die Anrufung der Schlichtungsstelle oder des Gerichts durch die Arbeitnehmerin oder den Arbeitnehmer folgt.
 
-Art. 65
+<sup>2</sup> Der Kündigungsschutz gilt für die Dauer eines innerbetrieblichen Beschwerdeverfahrens, eines Schlichtungs- oder eines Gerichtsverfahrens sowie sechs Monate darüber hinaus.
 
-151.1
+<sup>3</sup> Die Kündigung muss vor Ende der Kündigungsfrist beim Gericht angefochten werden. Das Gericht kann die provisorische Wiedereinstellung der Arbeitnehmerin oder des Arbeitnehmers für die Dauer des Verfahrens anordnen, wenn es wahrscheinlich erscheint, dass die Voraussetzungen für die Aufhebung der Kündigung erfüllt sind.
 
-Beweislasterleichterung
+<sup>4</sup> Die Arbeitnehmerin oder der Arbeitnehmer kann während des Verfahrens auf die Weiterführung des Arbeitsverhältnisses verzichten und stattdessen eine Entschädigung nach Artikel 336*a* des Obligationenrechts[^7] geltend machen.
 
-Bezüglich der Aufgabenzuteilung, Gestaltung der Arbeitsbedingungen, Entlöhnung,
-Aus- und Weiterbildung, Beförderung und Entlassung wird eine Diskriminierung
-vermutet, wenn diese von der betroffenen Person glaubhaft gemacht wird.
-Art. 7
+<sup>5</sup> Dieser Artikel gilt sinngemäss für Kündigungen, die wegen der Klage einer Organisation nach Artikel 7 erfolgen.
 
-Klagen und Beschwerden von Organisationen
+###### Art. 11 und 12[^8]
 
-1 Organisationen, die nach ihren Statuten die Gleichstellung von Frau und Mann
+# 4. Abschnitt: Rechtsschutz bei öffentlich-rechtlichen Arbeitsverhältnissen
 
-fördern oder die Interessen der Arbeitnehmerinnen und Arbeitnehmer wahren und
-seit mindestens zwei Jahren bestehen, können im eigenen Namen feststellen lassen,
-dass eine Diskriminierung vorliegt, wenn der Ausgang des Verfahrens sich voraussichtlich auf eine grössere Zahl von Arbeitsverhältnissen auswirken wird. Sie müssen der betroffenen Arbeitgeberin oder dem betroffenen Arbeitgeber Gelegenheit zur
-Stellungnahme geben, bevor sie eine Schlichtungsstelle anrufen oder eine Klage
-einreichen.
-2 Im Übrigen gelten die Bestimmungen für die Klagen und Beschwerden von Ein-
+###### Art. 13
 
-zelpersonen sinngemäss.
+<sup>1</sup> Der Rechtsschutz bei öffentlich-rechtlichen Arbeitsverhältnissen richtet sich nach den allgemeinen Bestimmungen über die Bundesrechtspflege. Für Beschwerden von Bundespersonal gilt ausserdem Artikel 58 des Beamtengesetzes vom 30. Juni 1927[^9].
 
-3. Abschnitt:
-Besondere Bestimmungen für Arbeitsverhältnisse
-nach Obligationenrecht6
-Art. 8
+<sup>2</sup> Wird eine Person durch die Abweisung ihrer Bewerbung für die erstmalige Begründung eines Arbeitsverhältnisses diskriminiert, so ist Artikel 5 Absatz 2 anwendbar. Die Entschädigung kann direkt mit Beschwerde gegen die abweisende Verfügung verlangt werden.
 
-Verfahren bei diskriminierender Ablehnung der Anstellung
+<sup>3</sup> Bundesangestellte können sich innerhalb der Beschwerdefrist nach Artikel 50 des Bundesgesetzes vom 20. Dezember 1968[^10] über das Verwaltungsverfahren an eine Schlichtungskommission wenden. Diese berät die Parteien und versucht, eine Einigung herbeizuführen.[^11]
 
-1 Personen, deren Bewerbung für eine Anstellung nicht berücksichtigt worden ist
+<sup>4</sup> …[^12]
 
-und die eine Diskriminierung geltend machen, können von der Arbeitgeberin oder
-vom Arbeitgeber eine schriftliche Begründung verlangen.
-2 Der Anspruch auf eine Entschädigung nach Artikel 5 Absatz 2 ist verwirkt, wenn
+<sup>5</sup> Das Verfahren ist kostenlos; ausgenommen sind Fälle von mutwilliger Prozessführung. Im Verfahren vor dem Bundesgericht richtet sich die Kostenpflicht nach dem Bundesgerichtsgesetz vom 17. Juni 2005[^13].[^14]
 
-nicht innert drei Monaten, nachdem die Arbeitgeberin oder der Arbeitgeber die
-Ablehnung der Anstellung mitgeteilt hat, die Klage angehoben wird.
-Art. 9
+# 4a. Abschnitt:<sup>[^15]</sup> Lohngleichheitsanalyse und Überprüfung
 
-Verfahren bei diskriminierender Kündigung
+###### Art. 13a Pflicht zur Durchführung einer Lohngleichheitsanalyse
 
-Wird eine Arbeitnehmerin oder ein Arbeitnehmer durch die Kündigung diskriminiert, ist Artikel 336b des Obligationenrechts7 anwendbar.
-Art. 10
+<sup>1</sup> Arbeitgeberinnen und Arbeitgeber, die am Anfang eines Jahres 100 oder mehr Arbeitnehmerinnen und Arbeitnehmer beschäftigen, führen für das betreffende Jahr eine betriebsinterne Lohngleichheitsanalyse durch. Lernende werden nicht als Arbeitnehmerinnen und Arbeitnehmer angerechnet.
 
-Kündigungsschutz
+<sup>2</sup> Die Lohngleichheitsanalyse wird alle vier Jahre wiederholt. Fällt die Zahl der Arbeitnehmerinnen und Arbeitnehmer in diesem Zeitraum unter 100, so wird die Lohngleichheitsanalyse erst wieder durchgeführt, wenn die Zahl von 100 erreicht ist.
 
-1 Die Kündigung des Arbeitsverhältnisses durch die Arbeitgeberin oder den Arbeit-
+<sup>3</sup> Zeigt die Lohngleichheitsanalyse, dass die Lohngleichheit eingehalten ist, so werden die Arbeitgeberinnen und Arbeitgeber von der Analysepflicht befreit.
 
-geber ist anfechtbar, wenn sie ohne begründeten Anlass auf eine innerbetriebliche
-5
+###### Art. 13b Ausnahme von der Pflicht zur Durchführung einer Lohngleichheitsanalyse
 
-6
-7
+Die Pflicht zur Durchführung einer Lohngleichheitsanalyse entfällt für Arbeitgeberinnen und Arbeitgeber:
 
-Die Änd. gemäss BG vom 20. Juni 2014 über die Weiterbildung, in Kraft seit
-1. Jan. 2017, betrifft nur den französischen und den italienischen Text (AS 2016 689;
-BBl 2013 3729).
-SR 220
-SR 220
+- a. die im Rahmen eines Verfahrens zur Vergabe eines öffentlichen Auftrags einer Kontrolle über die Einhaltung der Lohngleichheit unterliegen;
+- b. die im Rahmen eines Antrags auf Gewährung von Subventionen einer solchen Kontrolle unterliegen; oder
+- c. bei denen bereits eine solche Kontrolle durchgeführt worden ist und die nachgewiesen haben, dass sie die Anforderungen erfüllen, sofern der Referenzmonat der Kontrolle nicht länger als vier Jahre zurückliegt.
 
-3
+###### Art. 13c Methode der Lohngleichheitsanalyse
 
-151.1
+<sup>1</sup> Die Lohngleichheitsanalyse ist nach einer wissenschaftlichen und rechtskonformen Methode durchzuführen.
 
-Rechtsgleichheit
+<sup>2</sup> Der Bund stellt allen Arbeitgeberinnen und Arbeitgebern ein kostenloses Standard‑Analyse-Tool zur Verfügung.
 
-Beschwerde über eine Diskriminierung oder auf die Anrufung der Schlichtungsstelle
-oder des Gerichts durch die Arbeitnehmerin oder den Arbeitnehmer folgt.
-2 Der Kündigungsschutz gilt für die Dauer eines innerbetrieblichen Beschwerdever-
+###### Art. 13d Überprüfung der Lohngleichheitsanalyse
 
-fahrens, eines Schlichtungs- oder eines Gerichtsverfahrens sowie sechs Monate darüber hinaus.
-3 Die Kündigung muss vor Ende der Kündigungsfrist beim Gericht angefochten
+<sup>1</sup>
 
-werden. Das Gericht kann die provisorische Wiedereinstellung der Arbeitnehmerin
-oder des Arbeitnehmers für die Dauer des Verfahrens anordnen, wenn es wahrscheinlich erscheint, dass die Voraussetzungen für die Aufhebung der Kündigung
-erfüllt sind.
-4 Die Arbeitnehmerin oder der Arbeitnehmer kann während des Verfahrens auf die
+Arbeitgeberinnen und Arbeitgeber, die dem Obligationenrecht[^16] unterstehen, lassen ihre Lohngleichheitsanalyse von einer unabhängigen Stelle überprüfen. Dafür können sie wählen zwischen:
 
-Weiterführung des Arbeitsverhältnisses verzichten und stattdessen eine Entschädigung nach Artikel 336a des Obligationenrechts8 geltend machen.
-5 Dieser Artikel gilt sinngemäss für Kündigungen, die wegen der Klage einer Orga-
+- a. einem Revisionsunternehmen mit einer Zulassung nach dem Revisionsaufsichtsgesetz vom 16. Dezember 2005[^17]; oder
+- b. einer Organisation nach Artikel 7 oder einer Arbeitnehmervertretung gemäss dem Mitwirkungsgesetz vom 17. Dezember 1993[^18].
 
-nisation nach Artikel 7 erfolgen.
-Art. 11 und 129
+<sup>2</sup> Der Bundesrat legt die Kriterien für die Ausbildung der leitenden Revisorinnen und Revisoren fest.
 
-4. Abschnitt:
-Rechtsschutz bei öffentlich-rechtlichen Arbeitsverhältnissen
-Art. 13
-1 Der Rechtsschutz bei öffentlich-rechtlichen Arbeitsverhältnissen richtet sich nach
+<sup>3</sup> Der Bundesrat regelt die Durchführung der Überprüfung der Lohngleichheitsanalyse im Bund.
 
-den allgemeinen Bestimmungen über die Bundesrechtspflege. Für Beschwerden von
-Bundespersonal gilt ausserdem Artikel 58 des Beamtengesetzes vom 30. Juni
-192710.
-2 Wird eine Person durch die Abweisung ihrer Bewerbung für die erstmalige Be-
+<sup>4</sup> Die Kantone regeln die Durchführung der Überprüfung der Lohngleichheitsanalysen in ihrem Zuständigkeitsbereich.
 
-gründung eines Arbeitsverhältnisses diskriminiert, so ist Artikel 5 Absatz 2 anwendbar. Die Entschädigung kann direkt mit Beschwerde gegen die abweisende Verfügung verlangt werden.
-3 Bundesangestellte können sich innerhalb der Beschwerdefrist nach Artikel 50 des
+###### Art. 13e Überprüfung durch ein zugelassenes Revisionsunternehmen
 
-Bundesgesetzes vom 20. Dezember 196811 über das Verwaltungsverfahren an eine
-Schlichtungskommission wenden. Diese berät die Parteien und versucht, eine Einigung herbeizuführen.12
-8
-9
-10
+<sup>1</sup> Die Arbeitgeberin oder der Arbeitgeber übergibt dem Revisionsunternehmen alle Unterlagen und erteilt ihm die Auskünfte, die es für die Erfüllung der Überprüfung benötigt.
 
-11
-12
+<sup>2</sup> Das Revisionsunternehmen überprüft, ob die Lohngleichheitsanalyse formell korrekt durchgeführt wurde.
 
-4
+<sup>3</sup> Es verfasst innerhalb eines Jahres nach Durchführung der Lohngleichheitsanalyse zuhanden der Leitung des überprüften Unternehmens einen Bericht über die Durchführung der Analyse.
 
-SR 220
-Aufgehoben durch Anhang 1 Ziff. II 1 der Zivilprozessordnung vom 19. Dez. 2008, mit
-Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-[BS 1 489; AS 1958 1413 Art. 27 Bst. c, 1997 2465 Anhang Ziff. 4, 2000 411 Ziff. II
-1853, 2001 894 Art. 39 Abs. 1 2197 Art. 2 3292 Art. 2. AS 2008 3437 Ziff. I 1]. Siehe
-heute Art. 35 und 36 des Bundespersonalgesetzes vom 24. März 2000 (SR 172.220.1).
-SR 172.021
-Fassung gemäss Ziff. I des BG vom 8. Okt. 2004, in Kraft seit 1. März 2005
-(AS 2005 1023; BBl 2003 7809)
+###### Art. 13f Überprüfung durch eine Organisation oder eine Arbeitnehmervertretung
 
-Gleichstellungsgesetz
+Die Arbeitgeberin oder der Arbeitgeber schliesst mit der Organisation nach Artikel 7 oder der Arbeitnehmervertretung eine Vereinbarung über das Vorgehen bei der Überprüfung und der Berichterstattung zuhanden der Leitung des Unternehmens ab.
 
-151.1
+###### Art. 13g Information für die Arbeitnehmerinnen und Arbeitnehmer
 
-4 …13
-5 Das Verfahren ist kostenlos; ausgenommen sind Fälle von mutwilliger Prozessfüh-
+Die Arbeitgeberinnen und Arbeitgeber informieren die Arbeitnehmerinnen und Arbeitnehmer bis spätestens ein Jahr nach Abschluss der Überprüfung schriftlich über das Ergebnis der Lohngleichheitsanalyse.
 
-rung. Im Verfahren vor dem Bundesgericht richtet sich die Kostenpflicht nach dem
-Bundesgerichtsgesetz vom 17. Juni 200514.15
+###### Art. 13h Information für die Aktionärinnen und Aktionäre
 
-5. Abschnitt: Finanzhilfen
-Art. 14
+Gesellschaften, deren Aktien an einer Börse kotiert sind, veröffentlichen das Ergebnis der Lohngleichheitsanalyse im Anhang der Jahresrechnung (Art. 959*c* Abs. 1 Ziff. 4 des Obligationenrechts[^19]).
 
-Förderungsprogramme
+###### Art. 13i Veröffentlichung der Ergebnisse im öffentlich-rechtlichen Sektor
 
-1 Der Bund kann öffentlichen oder privaten Institutionen, die Programme zur Förde-
+Die Arbeitgeberinnen und Arbeitgeber im öffentlich-rechtlichen Sektor veröffentlichen die einzelnen Ergebnisse der Lohngleichheitsanalyse und der Überprüfung.
 
-rung der Gleichstellung von Frau und Mann im Erwerbsleben durchführen, Finanzhilfen gewähren. Er kann selbst Programme durchführen.
-2 Die Programme können dazu dienen:
+# 5. Abschnitt: Finanzhilfen
 
-a.16 die inner- oder ausserbetriebliche Aus- und Weiterbildung zu fördern;
-b.
+###### Art. 14 Förderungsprogramme
 
-die Vertretung der Geschlechter in den verschiedenen Berufen, Funktionen
-und Führungsebenen zu verbessern;
+<sup>1</sup> Der Bund kann öffentlichen oder privaten Institutionen, die Programme zur Förderung der Gleichstellung von Frau und Mann im Erwerbsleben durchführen, Finanzhilfen gewähren. Er kann selbst Programme durchführen.
 
-c.
+<sup>2</sup>
 
-die Vereinbarkeit von beruflichen und familiären Aufgaben zu verbessern;
+Die Programme können dazu dienen:
 
-d.
+- a. die inner- oder ausserbetriebliche Aus- und Weiterbildung zu fördern;
+- b. die Vertretung der Geschlechter in den verschiedenen Berufen, Funktionen und Führungsebenen zu verbessern;
+- c. die Vereinbarkeit von beruflichen und familiären Aufgaben zu verbessern;
+- d. Arbeitsorganisationen und Infrastrukturen am Arbeitsplatz zu fördern, welche die Gleichstellung begünstigen.
 
-Arbeitsorganisationen und Infrastrukturen am Arbeitsplatz zu fördern, welche die Gleichstellung begünstigen.
+<sup>3</sup> In erster Linie werden Programme mit neuartigem und beispielhaftem Inhalt unterstützt.
 
-3 In erster Linie werden Programme mit neuartigem und beispielhaftem Inhalt unter-
-
-stützt.
-Art. 15
-
-Beratungsstellen
+###### Art. 15 Beratungsstellen
 
 Der Bund kann privaten Institutionen Finanzhilfen gewähren für:
 
-13
-14
-15
-16
+- a. die Beratung und die Information von Frauen im Erwerbsleben;
+- b. die Förderung der Wiedereingliederung von Frauen und Männern, die ihre berufliche Tätigkeit zugunsten familiärer Aufgaben unterbrochen haben.
 
-a.
+# 6. Abschnitt: Eidgenössisches Büro für die Gleichstellung von Frau und Mann
 
-die Beratung und die Information von Frauen im Erwerbsleben;
+###### Art. 16
 
-b.
+<sup>1</sup> Das Eidgenössische Büro für die Gleichstellung von Frau und Mann fördert die Gleichstellung der Geschlechter in allen Lebensbereichen und setzt sich für die Beseitigung jeglicher Form direkter oder indirekter Diskriminierung ein.
 
-die Förderung der Wiedereingliederung von Frauen und Männern, die ihre
-berufliche Tätigkeit zugunsten familiärer Aufgaben unterbrochen haben.
+<sup>2</sup>
 
-Aufgehoben durch Anhang Ziff. 1 des Bundesgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (AS 2006 1205; BBl 2001 4202).
-SR 173.110
-Satz eingefügt durch Anhang Ziff. 1 des Bundesgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (AS 2006 1205; BBl 2001 4202).
-Die Änd. gemäss BG vom 20. Juni 2014 über die Weiterbildung, in Kraft seit
-1. Jan. 2017, betrifft nur den französischen und den italienischen Text (AS 2016 689;
-BBl 2013 3729).
+Zu diesem Zweck nimmt es namentlich folgende Aufgaben wahr:
 
-5
+- a. es informiert die Öffentlichkeit;
+- b. es berät Behörden und Private;
+- c. es führt Untersuchungen durch und empfiehlt Behörden und Privaten geeignete Massnahmen;
+- d. es kann sich an Projekten von gesamtschweizerischer Bedeutung beteiligen;
+- e. es wirkt an der Ausarbeitung von Erlassen des Bundes mit, soweit diese für die Gleichstellung von Bedeutung sind;
+- f. es prüft die Gesuche um Finanzhilfen nach den Artikeln 14 und 15 und überwacht die Durchführung der Förderungsprogramme.
 
-151.1
+# 7. Abschnitt: Schlussbestimmungen
 
-Rechtsgleichheit
+###### Art. 17 Übergangsbestimmung
 
-6. Abschnitt:
-Eidgenössisches Büro für die Gleichstellung von Frau und Mann
-Art. 16
-1 Das Eidgenössische Büro für die Gleichstellung von Frau und Mann fördert die
+Ansprüche nach Artikel 5 Absatz 1 Buchstabe d werden nach neuem Recht beurteilt, wenn die zivilrechtliche Klage nach dem Inkrafttreten des Gesetzes erhoben worden ist oder die erstinstanzlich zuständige Behörde bis zu diesem Zeitpunkt noch keine Verfügung getroffen hat.
 
-Gleichstellung der Geschlechter in allen Lebensbereichen und setzt sich für die
-Beseitigung jeglicher Form direkter oder indirekter Diskriminierung ein.
-2 Zu diesem Zweck nimmt es namentlich folgende Aufgaben wahr:
+###### Art. 17a[^20] Übergangsbestimmung zur Änderung vom 14. Dezember 2018
 
-a.
+<sup>1</sup> Der Bundesrat legt fest, bis wann die Arbeitgeberinnen und Arbeitgeber nach Artikel 13*a* die erste Lohngleichheitsanalyse durchgeführt haben müssen.
 
-es informiert die Öffentlichkeit;
+<sup>2</sup> Er kann den Zeitpunkt nach Unternehmensgrösse unterschiedlich festlegen.
 
-b.
+###### Art. 17b[^21] Evaluation der Wirksamkeit
 
-es berät Behörden und Private;
+<sup>1</sup> Der Bundesrat sorgt für die Evaluation der Wirksamkeit der Artikel 13*a*–13*i*.
 
-c.
+<sup>2</sup> Er erstattet nach Durchführung der zweiten Lohngleichheitsanalyse, spätestens aber neun Jahre nach Inkrafttreten der Artikel nach Absatz 1, dem Parlament Bericht.
 
-es führt Untersuchungen durch und empfiehlt Behörden und Privaten geeignete Massnahmen;
+###### Art. 18 Referendum und Inkrafttreten
 
-d.
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-es kann sich an Projekten von gesamtschweizerischer Bedeutung beteiligen;
+<sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-e.
+Datum des Inkrafttretens: 1. Juli 1996[^22]
 
-es wirkt an der Ausarbeitung von Erlassen des Bundes mit, soweit diese für
-die Gleichstellung von Bedeutung sind;
-
-f.
-
-es prüft die Gesuche um Finanzhilfen nach den Artikeln 14 und 15 und überwacht die Durchführung der Förderungsprogramme.
-
-7. Abschnitt: Schlussbestimmungen
-Art. 17
-
-Übergangsbestimmung
-
-Ansprüche nach Artikel 5 Absatz 1 Buchstabe d werden nach neuem Recht beurteilt,
-wenn die zivilrechtliche Klage nach dem Inkrafttreten des Gesetzes erhoben worden
-ist oder die erstinstanzlich zuständige Behörde bis zu diesem Zeitpunkt noch keine
-Verfügung getroffen hat.
-Art. 18
-
-Referendum und Inkrafttreten
-
-1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Der Bundesrat bestimmt das Inkrafttreten.
-
-Datum des Inkrafttretens: 1. Juli 199617
-
-17
-
-6
-
-BRB vom 25. Okt. 1995
-
-Gleichstellungsgesetz
-
-151.1
 Anhang
 
-Änderung von Bundesgesetzen
-…18
+# Änderung von Bundesgesetzen
 
-18
+…[^23]
 
-Die Änderungen können unter AS 1996 1498 konsultiert werden.
-
-7
-
-151.1
-
-8
-
-Rechtsgleichheit
+[^1]: SR 101
+[^2]: Fassung gemäss Ziff. I des BG vom 14. Dez. 2018, in Kraft seit 1. Juli 2020 (AS 2019 2815; BBl 2017 5507).
+[^3]: BBl 1993 I 1248
+[^4]: SR 220
+[^5]: SR 220
+[^6]: SR 220
+[^7]: SR 220
+[^8]: Aufgehoben durch Anhang 1 Ziff. II 1 der Zivilprozessordnung vom 19. Dez. 2008, mit Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^9]: [BS 1 489; AS 1958 1413 Art. 27 Bst. c, 1997 2465 Anhang Ziff. 4, 2000 411 Ziff. II 1853, 2001 894 Art. 39 Abs. 1 2197 Art. 2 3292 Art. 2. AS 2008 3437 Ziff. I 1]. Siehe heute Art. 35 und 36 des Bundespersonalgesetzes vom 24. März 2000 (SR 172.220.1).
+[^10]: SR 172.021
+[^11]: Fassung gemäss Ziff. I des BG vom 8. Okt. 2004, in Kraft seit 1. März 2005 (AS 2005 1023; BBl 2003 7809)
+[^12]: Aufgehoben durch Anhang Ziff. 1 des Bundesgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 1205; BBl 2001 4202).
+[^13]: SR 173.110
+[^14]: Satz eingefügt durch Anhang Ziff. 1 des Bundesgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 1205; BBl 2001 4202).
+[^15]: Eingefügt durch Ziff. I des BG vom 14. Dez. 2018, in Kraft vom 1. Juli 2020 bis zum 30. Juni 2032 (AS 2019 2815; BBl 2017 5507).
+[^16]: SR 220
+[^17]: SR 221.302
+[^18]: SR 822.14
+[^19]: SR 220
+[^20]: Eingefügt durch Ziff. I des BG vom 14. Dez. 2018 in Kraft vom 1. Juli 2020 bis zum 30. Juni 2032 (AS 2019 2815; BBl 2017 5507).
+[^21]: Eingefügt durch Ziff. I des BG vom 14. Dez. 2018, in Kraft vom 1. Juli 2020 bis zum 30. Juni 2032 (AS 2019 2815; BBl 2017 5507).
+[^22]: BRB vom 25. Okt. 1995
+[^23]: Die Änderungen können unter AS 1996 1498 konsultiert werden.
