@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "562.530"
 title: "Verordnung zum Trödel- und Pfandleihgewerbe"
 lang: "de"
-version: "2011-07-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/562.530/versions/3731/show_as_json"
+version: "2020-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/562.530/versions/4952/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4457"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung zum Trödel- und Pfandleihgewerbe
 
 (Trödel- und Pfandleihverordnung, TPV)
 
-Vom 21. Juni 2011 (Stand 1. Juli 2011)
+Vom 21. Juni 2011 (Stand 1. Juli 2020)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -219,7 +219,7 @@ Die Bücher und Register haben folgende Angaben zu enthalten:
 
 ###### § 29
 
-<sup>1</sup> Wer den Bestimmungen dieser Verordnung zuwiderhandelt, wird nach den §§ 69 und 80 des Übertretungsstrafgesetzes vom 15. Juni 1978 bestraft.
+<sup>1</sup> Wer den Bestimmungen dieser Verordnung sowie den gestützt darauf erlassenen Vorschriften und Anordnungen der zuständigen Behörden zuwiderhandelt, wird mit Busse bestraft. \*
 
 # V. Übergangs- und Schlussbestimmungen
 
@@ -240,11 +240,13 @@ KB 25.06.2011
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 21.06.2011 | 01.07.2011 | Erlass | Erstfassung | KB 25.06.2011 |
+| 05.05.2020 | 01.07.2020 | § 29 Abs. 1 | geändert | KB 09.05.2020 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 21.06.2011 | 01.07.2011 | Erstfassung | KB 25.06.2011 |
+| § 29 Abs. 1 | 05.05.2020 | 01.07.2020 | geändert | KB 09.05.2020 |
 
 [^1]: SG 211.100.
