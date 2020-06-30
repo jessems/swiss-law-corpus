@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/844"
 title: "Ordonnance du 9 décembre 2011 sur l'informatique et la télécommunication dans l'administration fédérale (Ordonnance sur l'informatique dans l'administration fédérale, OIAF)"
 short: "OIAF"
 lang: "fr"
-version: "2018-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/844/20180401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-844-20180401-fr-pdf-a.pdf"
+version: "2020-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/844/20200701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-844-20200701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ dans l’administration fédérale
 172.010.58
 
 (Ordonnance sur l’informatique dans l’administration fédérale, OIAF)
-du 9 décembre 2011 (Etat le 1er avril 2018)
+du 9 décembre 2011 (Etat le 1er juillet 2020)
 
 Le Conseil fédéral suisse,
 vu les art. 43 et 47 de la loi du 21 mars 1997 sur l’organisation du gouvernement et
@@ -68,6 +68,9 @@ les institutions proches de la Confédération qui poursuivent un but d’intér
 public et veulent recourir aux services des fournisseurs internes visés au
 chap. 5, section 3.
 
+3 Les autorités et offices qui, en vertu de l’al. 2, s’engagent à respecter la présente
+ordonnance et les directives fondées sur celle-ci s’engagent également à respecter
+
 RO 2011 6093
 1
 RS 172.010
@@ -77,9 +80,12 @@ RS 172.010.1
 1
 
 172.010.58
-Art. 3
 
 Conseil fédéral et administration fédérale
+
+l’ordonnance du 27 mai 2020 sur la protection contre les cyberrisques dans
+l’administration fédérale (OPCy)3 et les directives fondées sur celle-ci.4
+Art. 3
 
 Définitions
 
@@ -122,10 +128,7 @@ c.
 
 les normes applicables aux TIC;
 
-d.
-
-les directives sur la sécurité en matière de TIC;
-
+d.5 ...
 e.
 
 le contrôle de gestion des TIC.
@@ -141,11 +144,26 @@ appui aux processus d’affaires.
 mine par leur biais, du point de vue de la rentabilité, de l’interopérabilité, de la
 souplesse et de la sécurité, les fonctions, les interfaces et les produits informatiques
 qui doivent être élaborés ou utilisés de façon similaire.
-8 La sécurité en matière de TIC comprend des mesures visant à protéger l’intégrité et
+8 ...6
+3
+4
+5
+6
 
-la disponibilité des systèmes de TIC, de même que la confidentialité, l’intégrité, la
-disponibilité et la traçabilité des données sauvegardées, traitées et transférées dans
-ces systèmes.
+2
+
+RS 120.73
+Introduit par l’annexe ch. 1 de l’O du 27 mai 2020 sur les cyberrisques, en vigueur depuis
+le 1er juil. 2020 (RO 2020 2107).
+Abrogée par l’annexe ch. 1 de l’O du 27 mai 2020 sur les cyberrisques, avec effet au
+1er juil. 2020 (RO 2020 2107).
+Abrogé par l’annexe ch. 1 de l’O du 27 mai 2020 sur les cyberrisques, avec effet au
+1er juil. 2020 (RO 2020 2107).
+
+O sur l’informatique dans l’administration fédérale
+
+172.010.58
+
 9 Le contrôle de gestion des TIC comprend la collecte, le traitement, la vérification
 
 et l’interprétation d’informations servant au pilotage et à la gestion de l’utilisation
@@ -153,12 +171,6 @@ des TIC.
 10 Un service standard est une prestation en matière de TIC gérée de manière centra-
 
 lisée, fréquemment utilisée dans l’administration fédérale et répondant à des exigences identiques ou similaires des bénéficiaires de prestations.
-2
-
-O sur l’informatique dans l’administration fédérale
-
-172.010.58
-
 11 La sûreté de l’information comprend des mesures visant à protéger des infrastructures vitales telles que les systèmes d’approvisionnement en énergie, les systèmes
 logistiques et le système de santé.
 
@@ -213,16 +225,16 @@ Coordination et documentation
 1 Lors de la mise en œuvre des stratégies et des directives en matière de TIC, les
 
 responsables des projets et des applications veillent à la coordination organisationnelle et méthodologique.
-2 Ils veillent notamment à ce que soit consignée, sous une forme actualisée et pour
-
-chaque projet ou application, la façon dont sont pris en compte les conditions prévues à l’art. 6 ainsi que les objectifs et les directives prévus à l’art. 7.
-
 3
 
 172.010.58
-Art. 9
 
 Conseil fédéral et administration fédérale
+
+2 Ils veillent notamment à ce que soit consignée, sous une forme actualisée et pour
+
+chaque projet ou application, la façon dont sont pris en compte les conditions prévues à l’art. 6 ainsi que les objectifs et les directives prévus à l’art. 7.
+Art. 9
 
 Acquisition des prestations
 
@@ -230,8 +242,8 @@ Acquisition des prestations
 
 l’utilisation des TIC dans leurs domaines respectifs.
 2 Après consultation des bénéficiaires de prestations concernés et des fournisseurs de
-
 prestations internes concernés et en vertu d’analyses de marché et d’analyses comparatives externes, le département ou la Chancellerie fédérale décide:
+
 a.
 
 si une prestation en matière de TIC doit être fournie en interne ou acquise à
@@ -242,54 +254,16 @@ b.
 auprès de quel fournisseur interne la prestation en matière de TIC sera
 acquise le cas échéant.
 
-3 Le Conseil fédéral décide du modèle de marché pour ce qui est des services standard.
+3 Le Conseil fédéral décide du modèle de marché pour ce qui est des services stan-
+
+dard.
 4 Les dispositions de la législation sur les marchés publics sont réservées.
 
-Chapitre 3
-Sécurité en matière de TIC et Etat-major spécial chargé de
-la sûreté de l’information
-Art. 10
+Chapitre 3 ...
+Art. 10 et 117
+Art. 128
 
-Protection des moyens et données en matière de TIC
-
-1 Les unités administratives sont responsables de la protection de leurs systèmes et
-
-applications en matière de TIC et des données à protéger (objets à placer sous protection).
-2 Elles examinent régulièrement les objets à placer sous protection et prennent les
-
-mesures de sécurité nécessaires.
-Art. 11
-
-Rapports et communication
-
-1 Toute unité administrative, organisation ou personne soumise à la présente ordon-
-
-nance et ayant connaissance d’événements en rapport avec la sécurité des objets à
-placer sous protection en informe:
-a.
-
-l’Unité de pilotage informatique de la Confédération (UPIC);
-
-b.
-
-le délégué à la sécurité informatique de son département ou de la Chancellerie fédérale.
-
-2 En fin d’année, les départements et la Chancellerie fédérale font rapport à l’UPIC
-
-sur la mise en œuvre des mesures de sécurité.
-3 Sur la base de ces rapports, l’UPIC informe chaque année le Conseil fédéral de
-
-l’état de la sécurité en matière de TIC.
-
-4
-
-O sur l’informatique dans l’administration fédérale
-
-172.010.58
-
-Art. 123
-
-Chapitre 44
+Chapitre 49
 Participation de la Confédération à l’harmonisation des applications
 spécialisées des domaines judiciaire et policier
 Art. 13
@@ -299,17 +273,31 @@ services de la Confédération qui gèrent des applications spécialisées des
 domaines judiciaire et policier collaborent avec les cantons afin d’harmoniser ces
 applications.
 
-2 Les modalités de cette collaboration, notamment la création d’organes communs à
+7
+8
+9
 
+4
+
+Abrogés par l’annexe ch. 1 de l’O du 27 mai 2020 sur les cyberrisques, avec effet au
+1er juil. 2020 (RO 2020 2107).
+Abrogé par le ch. II 1 de l’annexe 3 à l’O du 2 mars 2018 sur l’État-major fédéral
+Protection de la population, avec effet au 1er avr. 2018 (RO 2018 1093).
+Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
+(RO 2016 1783).
+
+O sur l’informatique dans l’administration fédérale
+
+172.010.58
+
+2 Les modalités de cette collaboration, notamment la création d’organes communs à
 la Confédération et aux cantons, sont fixées dans des conventions conclues avec les
 cantons.
 3 En vertu de la présente ordonnance et conformément aux conventions avec les
-
 cantons, les départements concernés peuvent conclure des conventions d’exécution
 pour les différents projets. Ce faisant, ils veillent à respecter les directives de la
 présente ordonnance.
 4 Ils informent les organes communs des projets en cours et futurs dans le domaine
-
 des applications spécialisées des domaines judiciaire et policier et veillent à ce que
 ces dernières soient conformes aux décisions prises par les organes communs.
 
@@ -324,10 +312,6 @@ Art. 14
 Conseil fédéral
 
 Le Conseil fédéral:
-
-3
-4
-
 a.
 
 définit la stratégie de la Confédération en matière de TIC;
@@ -346,29 +330,16 @@ d.
 décide dans quels domaines il convient d’édicter ou d’adapter des directives
 concernant les TIC;
 
-e.
-
-édicte des instructions sur la sécurité en matière de TIC;
-
+e.10 ...
 f.
 
 décide, dans le cadre du processus budgétaire, de l’attribution aux projets en
 matière de TIC de ressources budgétisées de manière centralisée;
-Abrogé par le ch. II 1 de l’annexe 3 à l’O du 2 mars 2018 sur l’État-major fédéral
-Protection de la population, avec effet au 1er avr. 2018 (RO 2018 1093).
-Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
-(RO 2016 1783).
-
-5
-
-172.010.58
-
-Conseil fédéral et administration fédérale
 
 g.
 
 décide en cas de divergences entre les départements, la Chancellerie fédérale
-et l’UPIC;
+et l’Unité de pilotage informatique de la Confédération (UPIC);
 
 h.
 
@@ -383,22 +354,37 @@ Conférence des secrétaires généraux
 niveau de la Confédération du point de vue de la gestion opérationnelle des affaires
 (intérêt des processus d’affaires sous l’angle des TIC).
 2 Elle participe notamment à la préparation des affaires importantes du Conseil
-
 fédéral relatives aux TIC.
+
+10
+
+Abrogée par l’annexe ch. 1 de l’O du 27 mai 2020 sur les cyberrisques, avec effet au
+1er juil. 2020 (RO 2020 2107).
+
+5
+
+172.010.58
 Art. 16
+
+Conseil fédéral et administration fédérale
 
 Département fédéral des finances
 
 1 Le DFF élabore la stratégie de la Confédération en matière de TIC.
 2 Il édicte des ordonnances administratives dans le cadre de ses tâches.
 
+Art. 16a11
+
+Centre national pour la cybersécurité
+
+Le Centre national pour la cybersécurité (NCSC12) visé à l’art. 12 OPCy13 est consulté lors de l’élaboration de directives informatiques de l’administration fédérale
+qui concernent la cybersécurité et dans le cadre de projets informatiques ayant une
+incidence sur la sécurité.
 Art. 17
 
 Unité de pilotage informatique de la Confédération
 
 1 L’UPIC a notamment pour tâches:
-
-6
 
 a.
 
@@ -429,37 +415,30 @@ la Confédération, ainsi que des instruments d’aide au pilotage et à la gest
 des TIC, notamment en matière de contrôle de gestion des TIC et de gestion
 de portefeuille des TIC;
 
-e.
+e.14 de décider de dérogations aux directives qu’elle a édictées; si ces dérogations ont une incidence sur la sécurité, elle consulte au préalable le délégué à
+la cybersécurité;
 
-de décider de dérogations aux directives qu’elle a édictées;
+11
+12
+13
+14
 
-f.
+6
 
-de statuer sur les propositions des départements, de la Chancellerie fédérale
-et des unités administratives relatives aux réglementations particulières concernant l’octroi de droits et de mandats importants du point de vue de la sé-
+Introduit par l’annexe ch. 1 de l’O du 27 mai 2020 sur les cyberrisques, en vigueur depuis
+le 1er juil. 2020 (RO 2020 2107).
+National Cyber Security Centre
+RS 120.73
+Nouvelle teneur selon l’annexe ch. 1 de l’O du 27 mai 2020 sur les cyberrisques, en
+vigueur depuis le 1er juil. 2020 (RO 2020 2107).
 
 O sur l’informatique dans l’administration fédérale
 
 172.010.58
 
-curité, notamment en rapport avec les pare-feu, les droits d’accès et les privilèges. En cas de risque pour l’administration fédérale, elle décide de mesures
-de sécurité spécifiques en matière de TIC;
-g.
-
-d’enquêter, en qualité d’expert et sur mandat d’un département ou de la
-Chancellerie fédérale, sur des événements supposés ou avérés en rapport
-avec la sécurité;
-
-h.
-
-de désigner le délégué à la sécurité informatique de la Confédération;
-
-i.
-
-de diriger la Centrale d’enregistrement et d’analyse pour la sûreté de
-l’information (MELANI) en collaboration avec le service de renseignements
-de la Confédération;
-
+f. et g.15 ...
+h.16 de désigner un délégué à la sécurité informatique des services standard;
+i.17 ...
 j.
 
 de conduire des programmes en matière de TIC;
@@ -471,17 +450,17 @@ d’assurer la direction opérationnelle de la cyberadministration suisse;
 l.
 
 de diriger le «Service des technologies de l’information dans les marchés
-publics» (art. 21 de l’O du 22 nov. 2006 sur l’organisation des marchés publics de la Confédération5).
+publics» (art. 21 de l’O du 22 nov. 2006 sur l’organisation des marchés publics de la Confédération18).
 
-2 Elle collabore avec les cantons, les organisations pertinentes, les milieux écono-
+2 Elle collabore avec les cantons, les organisations pertinentes, les milieux économiques et des partenaires étrangers; elle représente la Confédération dans les organisations concernées.
+3 Elle institue des organes dans le cadre de ses tâches. Les départements et la Chan-
 
-miques et des partenaires étrangers; elle représente la Confédération dans les organisations concernées.
-3 Elle institue des organes dans le cadre de ses tâches. Les départements et la Chancellerie fédérale désignent leurs représentants, qui doivent répondre aux exigences et
+cellerie fédérale désignent leurs représentants, qui doivent répondre aux exigences et
 disposer des connaissances spécialisées nécessaires.
 4 Elle peut déléguer des décisions de portée mineure concernant notamment des
+
 dérogations à ses directives concernant les TIC, des exigences quant à l’exploitation
 des TIC ou le déroulement de projets et de programmes:
-
 a.
 
 aux départements et à la Chancellerie fédérale;
@@ -496,22 +475,35 @@ Conseil de l’informatique de la Confédération
 
 1 Le Conseil de l’informatique de la Confédération (CI) se compose du délégué au
 
-pilotage des TIC (art. 20a de l’O du 17 fév. 2010 sur l’organisation du Département
-fédéral des finances6) et d’un représentant nommément désigné de chaque département et de la Chancellerie fédérale. Le délégué en assure la présidence.
+pilotage des TIC (art. 20a, al. 2, de l’ordonnance du 17 février 2010 sur l’organisation du Département fédéral des finances19) et d’un représentant nommément
+désigné de chaque département, de la Chancellerie fédérale et du NCSC. Le délégué
+en assure la présidence.20
 2 Un
 
 représentant de l’Administration fédérale des finances (AFF), du Préposé
 fédéral à la protection des données et à la transparence (PFPDT), des fournisseurs de
 prestations internes et des Services du Parlement peut y participer avec voix consultative. Il est possible de faire appel à d’autres personnes à titre consultatif si nécessaire.
 
-5
+15
+16
+17
+18
 
-6
+19
+20
 
+Abrogés par l’annexe ch. 1 de l’O du 27 mai 2020 sur les cyberrisques, avec effet au
+1er juil. 2020 (RO 2020 2107).
+Nouvelle teneur selon l’annexe ch. 1 de l’O du 27 mai 2020 sur les cyberrisques, en
+vigueur depuis le 1er juil. 2020 (RO 2020 2107).
+Abrogée par l’annexe ch. 1 de l’O du 27 mai 2020 sur les cyberrisques, avec effet au
+1er juil. 2020 (RO 2020 2107).
 [RO 2006 5613, 2009 6149 ch. III 2, 2010 3175 annexe 3 ch. 3, 2011 6093 annexe ch. 2.
 RO 2012 5935 art. 39 al. 1]. Voir actuellement l’O du 24 oct. 2012 sur l’organisation des
 marchés publics de l’administration fédérale (RS 172.056.15).
 RS 172.215.1
+Nouvelle teneur selon l’annexe ch. 1 de l’O du 27 mai 2020 sur les cyberrisques, en
+vigueur depuis le 1er juil. 2020 (RO 2020 2107).
 
 7
 
@@ -523,21 +515,7 @@ Conseil fédéral et administration fédérale
 
 tant l’accord des départements et de la Chancellerie fédérale, notamment pour
 l’édiction de directives et l’approbation de dérogations à leur application.
-Art. 19
-
-Comité pour la sécurité informatique
-
-1 Le Comité pour la sécurité informatique (C-SI) comprend les délégués à la sécurité
-
-informatique des départements et de la Chancellerie fédérale.
-2 Un représentant du Contrôle fédéral des finances (CDF), du PFPDT et des Services
-
-du Parlement peut y participer avec voix consultative. Il est possible de faire appel à
-d’autres personnes à titre consultatif si nécessaire.
-3 Le C-SI est dirigé par le délégué à la sécurité informatique de la Confédération.
-4 Il est l’organe consultatif de l’UPIC pour toutes les questions de sécurité relatives
-
-aux TIC.
+Art. 1921
 Art. 20
 
 Comité de pilotage des processus de soutien
@@ -566,13 +544,11 @@ d’armasuisse (Logistique & Immobilier DDPS).
 
 un représentant de la Base d’aide au commandement (BAC) y participent avec voix
 consultative.
-4 Il
-
-coordonne les décisions entre l’AFF, l’OFPER, l’OFCL, la logistique et
+4 Il coordonne les décisions entre l’AFF, l’OFPER, l’OFCL, la logistique et
 l’immobilier du DDPS et l’UPIC en matière d’appui, par les TIC, des processus de
 soutien utilisés dans l’ensemble de l’administration fédérale pour les finances, le
 personnel, les constructions, la logistique, le controlling des achats et la gestion
-immobilière.7
+immobilière.22
 
 Section 2
 
@@ -583,24 +559,11 @@ Art. 21
 Principes
 
 1 Les bénéficiaires de prestations sont les unités et les services mentionnés à l’art. 2.
-2 Les
-
-bénéficiaires de prestations sont responsables du respect des directives
+2 Les bénéficiaires de prestations sont responsables du respect des directives
 concernant les TIC et des décisions du Conseil fédéral, du DFF, de l’UPIC et des
-
-7
-
-8
-
-Nouvelle teneur selon le ch. III 2 de l’O du 18 nov. 2015, en vigueur depuis le
-1er janv. 2016 (RO 2015 4873).
-
-O sur l’informatique dans l’administration fédérale
-
-172.010.58
-
 départements ou de la Chancellerie fédérale dans leurs domaines de compétences
 respectifs.
+
 Art. 22
 
 Tâches des bénéficiaires de prestations
@@ -608,12 +571,26 @@ Tâches des bénéficiaires de prestations
 1 Les bénéficiaires de prestations utilisent les TIC de manière économique et établis-
 
 sent un budget en conséquence.
+
+21
+22
+
+8
+
+Abrogé par l’annexe ch. 1 de l’O du 27 mai 2020 sur les cyberrisques, avec effet au
+1er juil. 2020 (RO 2020 2107).
+Nouvelle teneur selon le ch. III 2 de l’O du 18 nov. 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 4873).
+
+O sur l’informatique dans l’administration fédérale
+
+172.010.58
+
 2 Ils concluent des accords de projets et des conventions de prestations avec les
 
 fournisseurs de prestations et établissent un portefeuille de leurs études, projets et
 applications (portefeuille des TIC).
 3 Ils garantissent, par un contrôle de gestion approprié, que les services des échelons
-
 supérieurs disposent en tout temps des informations nécessaires à la gestion et au
 pilotage.
 
@@ -639,19 +616,11 @@ Tâches des fournisseurs de prestations internes
 
 tions en matière de TIC conformément aux accords de projets et conventions de
 prestations conclus.
-2 Ils tiennent une comptabilité analytique complète et présentent à l’UPIC, périodi-
-
-quement et de manière transparente, les coûts et recettes relatifs aux services standard.
+2 Ils tiennent une comptabilité analytique complète et présentent à l’UPIC, périodiquement et de manière transparente, les coûts et recettes relatifs aux services standard.
 3 Ils garantissent la fourniture opérationnelle des services standard pour lesquels ils
 
 assument les rôles définis par le Conseil fédéral dans le modèle de marché. Dans ce
 contexte, ils sont responsables de l’exploitation, y compris la coordination opérationnelle avec les autres fournisseurs de prestations nécessaires.
-
-9
-
-172.010.58
-
-Conseil fédéral et administration fédérale
 
 Section 4
 Acquisition de prestations en matière de TIC auprès de
@@ -663,26 +632,38 @@ Procédure
 1 La procédure d’acquisition des prestations en matière de TIC auprès de fournis-
 
 seurs externes est régie par:
+
+23
+24
+
 a.
 
-la loi du 16 décembre 1994 sur les marchés publics8;
+la loi du 16 décembre 1994 sur les marchés publics23;
 
 b.
 
-l’ordonnance du 11 décembre 1995 sur les marchés publics9;
+l’ordonnance du 11 décembre 1995 sur les marchés publics24;
+
+RS 172.056.1
+RS 172.056.11
+
+9
+
+172.010.58
+
+Conseil fédéral et administration fédérale
 
 c.
 
 l’ordonnance du 22 novembre 2006 sur l’organisation des marchés publics
-de la Confédération10;
+de la Confédération25;
 
 d.
 
 l’ordonnance du 5 décembre 2008 concernant la gestion de l’immobilier et la
-logistique de la Confédération11;
+logistique de la Confédération26;
 
 2 En cas d’acquisitions de prestations auprès d’un fournisseur externe, les directives
-
 concernant les TIC font partie intégrante du dossier d’appel d’offres.
 3 Le bénéficiaire des prestations vérifie de façon appropriée le respect des directives
 
@@ -693,15 +674,15 @@ Contrats-types
 
 Pour l’acquisition de prestations en matière de TIC auprès de fournisseurs externes,
 l’adjudicateur se conforme aux contrats-types existants.
-Art. 26a12
+Art. 26a27
 
 Accès aux données pour les fournisseurs externes de
 prestations informatiques
 
 1 Les fournisseurs externes de prestations informatiques peuvent obtenir l’accès à
-
 des données qui ne sont pas accessibles au public si les conditions suivantes sont
 réunies:
+
 a.
 
 cet accès est nécessaire pour la fourniture des prestations informatiques;
@@ -718,27 +699,6 @@ garantissant que les données ne seront pas accessibles à des tiers.
 2 Si l’autorité responsable des données donne elle-même l’accès aux données, il
 
 incombe à l’échelon hiérarchique supérieur de donner l’accord prévu à l’al. 1, let. b.
-8
-9
-10
-
-11
-12
-
-10
-
-RS 172.056.1
-RS 172.056.11
-[RO 2006 5613, 2009 6149 ch. III 2, 2010 3175 annexe 3 ch. 3, 2011 6093 annexe ch. 2.
-RO 2012 5935 art. 39 al. 1]. Voir actuellement l’O du 24 oct. 2012 sur l’organisation des
-marchés publics de l’administration fédérale (RS 172.056.15).
-RS 172.010.21
-Introduit par le ch. I de l’O du 30 sept. 2016, en vigueur depuis le 1er nov. 2016
-(RO 2016 3445).
-
-O sur l’informatique dans l’administration fédérale
-
-172.010.58
 
 Chapitre 6
 
@@ -752,11 +712,30 @@ Gestion financière des TIC
 
 budgétisation et la comptabilisation des ressources affectées aux TIC
 s’effectuent en principe de manière décentralisée, conformément aux dispositions de
-la loi du 7 octobre 2005 sur les finances13.
-
+la loi du 7 octobre 2005 sur les finances28.
 2 L’UPIC gère des ressources budgétisées de manière centralisée pour la fourniture
 de services standard. En règle générale, l’exploitation des services standard est
 budgétisée de manière décentralisée par les bénéficiaires de prestations et leur est
+25
+
+26
+27
+28
+
+10
+
+[RO 2006 5613, 2009 6149 ch. III 2, 2010 3175 annexe 3 ch. 3, 2011 6093 annexe ch. 2.
+RO 2012 5935 art. 39 al. 1]. Voir actuellement l’O du 24 oct. 2012 sur l’organisation des
+marchés publics de l’administration fédérale (RS 172.056.15).
+RS 172.010.21
+Introduit par le ch. I de l’O du 30 sept. 2016, en vigueur depuis le 1er nov. 2016
+(RO 2016 3445).
+RS 611.0
+
+O sur l’informatique dans l’administration fédérale
+
+172.010.58
+
 facturée en fonction des prestations acquises. Les bénéficiaires de prestations tiennent compte des aspects quantitatifs et qualitatifs des services standard dans le cadre
 des accords de niveau de service (conventions de prestations).
 3 L’UPIC gère des ressources budgétisées de manière centralisée pour des projets
@@ -764,8 +743,8 @@ des accords de niveau de service (conventions de prestations).
 informatiques qui, selon la planification, ne peuvent pas être financés par les unités
 administratives.
 4 Elle gère des ressources budgétisées de manière centralisée pour des projets non
-
 planifiables.
+
 Art. 28
 
 Audit de l’informatique
@@ -788,7 +767,7 @@ Abrogation et modification du droit en vigueur
 
 1 L’ordonnance du 26 septembre 2003 sur l’informatique dans l’administration fédé-
 
-rale14 est abrogée.
+rale29 est abrogée.
 2 La modification du droit en vigueur est réglée dans l’annexe.
 
 Art. 30
@@ -797,10 +776,8 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2012.
 
-13
-14
+29
 
-RS 611.0
 [RO 2003 3687, 2007 3401 art. 22 al. 2, 2010 635 annexe ch. 2, 2011 4491]
 
 11
@@ -813,9 +790,9 @@ Annexe
 (art. 29, al. 2)
 
 Modification du droit en vigueur
-…15
+…30
 
-15
+30
 
 12
 
