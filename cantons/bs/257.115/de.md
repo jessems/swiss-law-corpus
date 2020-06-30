@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BS"
 number: "257.115"
-title: "Verordnung über die direkte Erhebung von Bussen für Übertretungen des baselstädtischen Rechts"
+title: "Verordnung über das kantonale Ordnungsbussenverfahren"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/187218/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/188877/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4577"
 format: "pdf"
 ---
@@ -13,403 +13,571 @@ Ordnungsbussenverordnung
 
 257.115
 
-Verordnung über die direkte Erhebung von Bussen für Übertretungen des
-baselstädtischen Rechts
-(Baselstädtische Ordnungsbussenverordnung)
-Vom 6. Dezember 2005 (Stand 1. Juli 2016)
+Verordnung über das kantonale Ordnungsbussenverfahren
+(Kantonale Ordnungsbussenverordnung, KOBV)
+Vom 5. Mai 2020 (Stand 1. Juli 2020)
 Der Regierungsrat des Kantons Basel-Stadt,
-gestützt auf § 37 des Gesetzes über die Einführung der Schweizerischen Strafprozessordnung (EG
-StPO) vom 13. Oktober 2010 1), nach Anhörung des Gerichts für Strafsachen, 2)
+gestützt auf §§ 23 Abs. 2 und 32 des Übertretungsstrafgesetzes (ÜStG) vom 13. Februar 2019 1),
+unter Verweis auf seine Erläuterungen Nr. P200656,
 beschliesst:
 § 1
 
-Grundsatz
+Ordnungsbussenliste
 
-Die Kantonspolizei kann nach dieser Verordnung Übertretungen des baselstädtischen Rechts mittels
-Ordnungsbussen bis zu CHF 300 direkt verhängen und einkassieren, sofern der Sachverhalt klar ist
-und die fehlbare Person dieser Erledigung zustimmt.
-1bis
-Für die Verhängung und Einkassierung von Ordnungsbussen nach Ziffern 911, 920.1 bis 920.4 und
-940.1 bis 940.4 des Anhangs zu dieser Verordnung ist zusätzlich auch das Amt für Umwelt und Energie zuständig. 3)
-2
-Vorleben und persönliche Verhältnisse der fehlbaren Person werden nicht berücksichtigt.
+Übertretungen des kantonalen Rechts, die mit Ordnungsbussen geahndet werden, sind mit den entsprechenden Bussenbeträgen im Anhang zu dieser Verordnung (Ordnungsbussenliste) aufgeführt.
 1
 
 § 2
 
-Bussenliste
+Zuständige Polizeiorgane
 
-Die Übertretungen des baselstädtischen Rechts, die mit Ordnungsbussen geahndet werden können,
-sind mit den entsprechenden Bussenbeträgen in einem Anhang zu dieser Verordnung aufgeführt.
+Ordnungsbussen nach den Ziffern 02.1., 02.2., 02.4., 05.1 und 09.1. der Ordnungsbussenliste können
+auch von Angehörigen der Kantonspolizei in zivil erhoben werden.
+2
+Ordnungsbussen nach den Ziffern 06.2., 06.3., 12.1., 12.2., 12.3., 12.4., 12.5., 14.1., 14.2., 14.3. und
+14.4. der Ordnungsbussenliste können auch von Angehörigen des Amts für Umwelt und Energie erhoben werden, die durch ihre Kleidung als solche gekennzeichnet sind.
+3
+Ordnungsbussen nach den Ziffern 13.1. und 13.2. können auch von den Revierförsterinnen und Revierförstern, der Kreisforstingenieurin oder dem Kreisforstingenieur und der Kantonsforstingenieurin
+oder dem Kantonsforstingenieur erhoben werden, die durch ihre Kleidung als solche gekennzeichnet
+sind.
 1
 
 § 3
 1
 
-Ausnahmen
+Weisungsbefugnis der Kantonspolizei
 
-Das Ordnungsbussenverfahren wird nicht angewendet auf:
-a)
-Widerhandlungen, durch die Personen verletzt oder gefährdet wurden oder durch die erheblicher Sachschaden verursacht wurde;
-b) Widerhandlungen, die nicht von einer oder einem Angehörigen des baselstädtischen Polizeikorps festgestellt wurden;
-c)
-Personen, die zum Zeitpunkt der Widerhandlung das 15. Altersjahr nicht zurückgelegt haben;
-d) Personen, die neben einem im Anhang zu dieser Verordnung in der baselstädtischen Ordnungsbussenliste aufgeführten Übertretungstatbestand ein anderes Delikt begangen haben.
+Die Kantonspolizei hat gegenüber den weiteren zuständigen Polizeiorganen Weisungsbefugnis.
 
 § 4
-
-Zusammentreffen mehrerer Übertretungen
-
-Erfüllt die fehlbare Person durch eine oder mehrere Widerhandlungen mehrere Ordnungsbussentatbestände, so werden die Bussen zusammengezählt, sofern nicht ein Tatbestand im andern enthalten ist.
-2
-Lehnt die fehlbare Person das Ordnungsbussenverfahren für eine von mehreren Übertretungen ab
-oder übersteigt die Summe mehrerer Bussenbeträge die Höchstgrenze nach § 1 Abs. 1, so werden alle
-Übertretungen im ordentlichen Verfahren beurteilt.
 1
 
+Quittung
+
+Die Quittung für die Ordnungsbusse enthält die folgenden Angaben:
+a)
+Bezeichnung des zuständigen Polizeiorgans;
+b) Datum, Zeit und Ort der Widerhandlung;
+c)
+erfüllter Übertretungstatbestand;
+d) Bussenbetrag;
+e)
+Beschreibung der allenfalls eingezogenen Gegenstände und Vermögenswerte;
+f)
+Ort und Datum der Ausstellung;
+g) Name und Vorname der Person, welche die Quittung ausgestellt hat.
+
 § 5
-
-Zuständigkeit zur direkten Bussenerhebung
-
-Ordnungsbussen werden direkt durch die ihre Dienstuniform tragenden Angehörigen des baselstädtischen Polizeikorps erhoben.
 1
 
 1)
-2)
-3)
 
-SG 257.100
-Fassung vom 28. Juni 2016, wirksam seit 1. Juli 2016 (KB 02.07.2016)
-§ 1 Abs. 1bis eingefügt durch RRB vom 31. 1. 2012 (wirksam seit 1. 7. 2012).
+Bedenkfristformular
+
+Das Bedenkfristformular hat mindestens die folgenden Angaben zu enthalten:
+a)
+Name, Vorname, Geburtsdatum, Heimatort/Staatsangehörigkeit und Wohnort der fehlbaren
+Person;
+b) Datum der Abgabe des Formulars;
+c)
+Hinweis, dass das ordentliche Strafverfahren durchgeführt wird, sofern die Busse nicht innerhalb von 30 Tagen bezahlt wird; vorbehalten bleibt lit. d;
+SG 253.100
 
 1
 
 Ordnungsbussenverordnung
 
+d)
+
+e)
+f)
+g)
+h)
+i)
+j)
+k)
+
 257.115
 
-Ordnungsbussen nach § 1 Abs. 1bis können zusätzlich direkt von Mitarbeitenden des Amts für Umwelt und Energie erhoben werden, die durch ihre Kleidung als solche gekennzeichnet sind. 4)
+Hinweis, dass der hinterlegte Betrag mit der Ordnungsbusse verrechnet wird, sofern die fehlbare Person die Ordnungsbusse innerhalb von 30 Tagen ausdrücklich akzeptiert oder die Bedenkfrist unbenutzt abläuft;
+Bezeichnung des zuständigen Polizeiorgans;
+Datum, Zeit und Ort der Widerhandlung;
+erfüllter Übertretungstatbestand;
+Bussenbetrag;
+Beschreibung der allenfalls sichergestellten Gegenstände und Vermögenswerte;
+Ort und Datum der Ausstellung;
+Name und Vorname der Person, die das Formular ausgestellt hat.
+
+In Fällen nach § 29 ÜStG kann das Bedenkfristformular als Steckzettel verwendet werden. Dabei hat
+das Bedenkfristformular anstelle der Angaben nach Abs. 1 lit. a das Fahrzeugkennzeichen zu enthalten.
 2
 
 § 6
 
-Bezahlung und Nichtbezahlung
+Erfassung von Personendaten
 
-Die fehlbare Person kann die Busse sofort oder innert 30 Tagen bezahlen.
-Bezahlt sie sofort, so wird ihr eine Quittung ausgestellt, die ihren Namen nicht nennt.
-3
-Bezahlt die fehlbare Person die Busse nicht sofort, so erhält sie ein Bedenkfristformular, von dem
-eine Kopie bei der Kantonspolizei bleibt. Bezahlt sie innert Frist, so wird die Kopie des Bedenkfrist formulars vernichtet. Andernfalls leitet die Kantonspolizei das ordentliche Strafverfahren ein. 5)
-1
+Bezahlt die fehlbare Person die Ordnungsbusse sofort, dürfen die Kantonspolizei und die weiteren
+zuständigen Polizeiorgane weder Personendaten erfassen noch Akten anlegen.
 2
-
-§ 7
+Bezahlt die fehlbare Person die Ordnungsbusse innert der Bedenkfrist, haben die Kantonspolizei und
+die weiteren zuständigen Polizeiorgane die Kopie des Bedenkfristformulars zu vernichten und sämtliche erfassten Personendaten zu löschen.
 1
 
-Kostenlosigkeit
-
-Im Ordnungsbussenverfahren werden keine Kosten erhoben.
-
-Diese Verordnung ist zu publizieren; sie wird am 1. Januar 2006 wirksam.
-
-4)
-5)
-
-§ 5 Abs. 2 beigefügt durch RRB vom 31. 1. 2012 (wirksam seit 1. 7. 2012).
-Fassung vom 28. Juni 2016, wirksam seit 1. Juli 2016 (KB 02.07.2016)
+Schlussbestimmung
+Diese Verordnung ist zu publizieren; sie tritt am 1. Juli 2020 in Kraft. Auf den gleichen Zeitpunkt
+wird die Verordnung über die direkte Erhebung von Bussen für Übertretungen des baselstädtischen
+Rechts (Baselstädtische Ordnungsbussenverordnung) vom 6. Dezember 2005 aufgehoben.
 
 2
 
-Ordnungsbussenverordnung
+Kantonale Ordnungsbussenverordnung
 
 Anhang
 
 257.115
 
-Anhang zu § 2 der Baselstädtischen
-Ordnungsbussenverordnung
-Baselstädtische Ordnungsbussenliste
-Die folgenden Übertretungen des baselstädtischen Rechts werden
-mit Ordnungsbussen geahndet:
+Anhang
+Ordnungsbussenliste 1)
+Übertretungsstrafgesetz (ÜStG) vom 13. Februar 2019:
 Ziffer
-
-910. 1.
-910. 2.
-
-911.
-1.
-2.
-912.
-
-913. 1.
-
-913. 2.
-
-914.
-
-Übertretungstatbestand
-Kantonales Übertretungsstrafgesetz vom
-15. Juni 1978 (ÜStG):
-Betreten verbotener Orte (§ 21 ÜStG) ............................
-Unnötiges Verweilen in einer Parkgarage (§ 21 ÜStG
-und Ziffern II 4 und IV 8 der Vorschriften über die Benützung der Parkgaragen Elisabethen, Steinen, City und
-St. Jakob sowie des Parkplatzes St. Jakob vom 13. Oktober 1992 1)) ...................................................................
-Verbotenes Plakatieren (§ 22 ÜStG und § 1 der Plakatverordnung vom 7. Februar 1933)
-ohne Verwendung von Klebstoff ....................................
-mit Verwendung von Klebstoff.......................................
-Parkieren von Motorfahrzeugen mit mehr als 1’200 kg
-Nutzlast sowie von Anhängern aller Art über Nacht auf
-Allmend ausserhalb besonders markierter Parkplätze
-(§ 23 ÜStG und § 11 Abs. 2 der Verordnung über den
-Strassenverkehr vom 7. Dezember 1964 2)).....................
-Freihalten von Parkflächen auf öffentlichen Strassen
-und Plätzen mittels Aufstellen von privatem Material
-(§ 23 ÜStG und § 7 Abs. 1 und § 11 Abs. 3 der Verordnung über den Strassenverkehr vom 7. Dezember
-1964 3)) ............................................................................
-Aufstellen von Signalen und Abschrankungen auf öffentlichen Strassen und Plätzen ohne Aufschrift der Eigentümerin oder des Eigentümers (§ 23 ÜStG und § 7
-Abs. 2 der Verordnung über den Strassenverkehr vom
-7. Dezember 1964 4)) .......................................................
-Verrichten der Notdurft auf Strassen, Plätzen oder Promenaden (§ 26 ÜStG) .....................................................
-
-CHF
-
-50
-
-50
-
-100
-200
-
-100
-
-100
-
-100
-50
 
 1)
 
-Diese Vorschriften sind aufgehoben. Massgebend sind jetzt Vorschriften über die
-Benutzung der Parkhäuser City, Elisabethen und Steinen sowie St. Jakob mit Aussenparkfläche (Hausordnung) vom 10. 1. 2006 (SG 952.601).
-2)
-Diese Verordnung ist aufgehoben. Massgebend ist jetzt die Verordnung über den
-Strassenverkehr vom 17. 5. 2011, § 10 Abs. 3 (SG 952.200).
-3)
-Diese Verordnung ist aufgehoben. Massgebend ist jetzt die Verordnung über den
-Strassenverkehr vom 17. 5. 2011, § 7 Abs. 2 und 3 sowie § 10 Abs. 2 (SG
-952.200).
-4)
-Diese Verordnung ist aufgehoben. Massgebend ist jetzt die Verordnung über den
-Strassenverkehr vom 17. 5. 2011, § 7 Abs. 3 (SG 952.200).
+Tatbestand
+
+Fr.
+
+01. 1. Unzumutbare Belästigung trotz behördlicher Mahnung (§ 3 Abs. 1 ÜStG)
+
+100
+
+2. Ernsthafte Störung der öffentlichen Sicherheit, Ruhe und Ordnung
+(§ 3 Abs. 1 ÜStG)
+
+150
+
+02. 1. Vorsätzliches oder fahrlässiges Verursachen von Lärm an Ruhetagen oder
+während der Nachtruhe trotz behördlicher Mahnung (§ 5 Abs. 1 lit. a ÜStG)
+
+150
+
+2. Vorsätzliches oder fahrlässiges Benutzen von Lautsprecheranlagen oder in
+elektronischen Geräten verbauten Lautsprechern ohne Bewilligung trotz behördlicher Mahnung (§ 5 Abs. 1 lit. b ÜStG)
+
+100
+
+3. Vorsätzliches oder fahrlässiges Verursachen von übermässigem Lärm durch
+Haus- und Gartenarbeiten oder landwirtschaftlichen Arbeiten trotz behördlicher Mahnung (§ 5 Abs. 1 lit. c ÜStG)
+
+100
+
+4. Vorsätzliches oder fahrlässiges Verursachen von Lärm, der über das üblicherweise zu tolerierende Mass am fraglichen Ort oder zur fraglichen Zeit
+hinausgeht, trotz behördlicher Mahnung (§ 5 Abs. 1 lit. d ÜStG)
+
+100
+
+5. Strassenmusizieren an verbotenem Ort und/oder zu verbotener Zeit trotz behördlicher Mahnung (§ 5 Abs. 1 lit. d ÜStG und §§ 1, 3 und 6 der Verordnung
+betreffend Strassenmusik und Strassenkunst vom 10. Januar 2012)
+
+100
+
+6. Strassenmusizieren länger als eine halbe Stunde am gleichen Ort trotz behördlicher Mahnung (§ 5 Abs. 1 lit. d ÜStG und §§ 2 und 6 der Verordnung betreffend Strassenmusik und Strassenkunst vom 10. Januar 2012)
+
+100
+
+7. Strassenmusizieren mit lautstarken Instrumenten (wie z.B. laut gespielte
+Schlag- und Blasinstrumente), überlautem Gesang sowie elektronischen Tonverstärkern trotz behördlicher Mahnung (§ 5 Abs. 1 lit. d ÜStG und
+§§ 4 und 6 der Verordnung betreffend Strassenmusik und Strassenkunst vom
+10. Januar 2012)
+
+100
+
+03. 1. Vorsätzliche oder fahrlässige unzumutbare Belästigung durch Immissionen
+trotz behördlicher Mahnung (§ 6 Abs. 1 ÜStG)
+
+100
+
+04. 1. Missachten von behördlichen Vorschriften über das Betreten oder Benützen
+von allgemein zugänglichen Orten (§ 7 Abs. 1 lit. a ÜStG)
+
+50
+
+2. Unbefugtes Betreten von Landungsstegen und Fischergalgen
+(§ 7 Abs. 1 lit. b ÜStG)
+
+50
+
+3. Missachten von signalisiertem oder markiertem Badeverbot
+(§ 7 Abs. 1 lit. c ÜStG)
+
+100
+
+4. Benutzen von nicht eingelösten Schlauchbooten oder Strandbooten
+(§ 7 Abs. 1 lit. d ÜStG)
+
+100
+
+In Kraft seit 1. 7. 2020.
+
 1
 
-257.115 Anhang
+Kantonale Ordnungsbussenverordnung
 
-Strafprozess · Rechtshilfe · Opferhilfe
-
-915.
-
-Verbotenes Baden in öffentlichen Gewässern (§ 27
-ÜStG und § 2 der Polizeivorschriften betreffend das
-Baden in den öffentlichen Gewässern des Kantons Basel- Stadt vom 5. August 1985).......................................
-916. 1. Betteln (§ 28 Abs. 1 ÜStG).............................................
-916. 2. Zuwiderhandlung gegen die Kollektiervorschriften
-(§ 28 Abs. 2 ÜStG und § 2 und § 8 des Kollektiergesetzes vom 3. Juni 1982 5))...................................................
-917. 1. Strassenmusizieren an verbotenem Ort und/oder zu
-verbotener Zeit trotz behördlicher Mahnung (§ 30 ÜStG
-und § 1 der Verordnung betreffend das Strassenmusizieren vom 17. März 1981 6)) ..........................................
-917. 2. Strassenmusizieren länger als eine halbe Stunde am
-gleichen Ort trotz behördlicher Mahnung (§ 30 ÜStG
-und § 2 der Verordnung betreffend Strassenmusizieren
-vom 17. März 1981 7)) .....................................................
-918. 1. Lärm und Unfug (§ 31 Abs. 1 ÜStG)..............................
-918. 2. Störung der Nachtruhe (§ 33 ÜStG)................................
-919.
-Öffentliche Gefährdung oder Ärgerniserregung im
-Rauschzustand (§ 35 Abs. 1 ÜStG).................................
-8)
-920. 1. Verbotenes Beseitigen von Kleinabfällen, so genanntes
-Littering (§ 54b Abs. 8 ÜStG und § 28 Abs. 1 des Umweltschutzgesetzes Basel-Stadt vom 13. März 1991 und
-§ 18 lit. b der Verordnung über Abfallsammlungen in
-der Stadt Basel vom 11. Mai 1993).................................
-920. 2. Verbotenes Beseitigen von Haushaltsabfällen in Abfallbehältern auf Allmend (§ 54b Abs. 8 ÜStG und § 18
-lit. d der Verordnung über Abfallsammlungen in der
-Stadt Basel vom 11. Mai 1993).......................................
-9)
-920. 3. Verbotenes Beseitigen von Haushaltabfällen, Sperrgut
-und Elektroschrott auf Allmend (§ 54b Abs. 8 ÜStG
-und § 28 Abs. 1 USG BS)...............................................
-920. 4. 10) Unzeitiges Bereitstellen von Abfall auf Allmend (§ 25
-Abs. 1 ÜStG und § 8 Abs. 1 und Abs. 2 der Verordnung
-über Abfallsammlung) ....................................................
-921.
-Parkieren auf Naturboden (§ 56 Abs. 2 und 4 ÜStG)......
-930. 11 ) Missachten des Zutrittsverbots für Hunde (§ 89 ÜStG
-und § 4 Abs. 1 der Verordnung betreffend das Halten
-von Hunden vom 10. Juli 2007)......................................
-
-5)
-
-100
-50
-
-100
-
-80
-
-80
-100
-100
-100
-
-80
-
-100
-
-200
-
-50
-100
-
-100
-
-Dieses Gesetz ist aufgehoben.
-Diese Verordnung ist aufgehoben. Massgebend ist jetzt die Verordnung betreffend
-Strassenmusik und Strassenkunst vom 10. 1. 2012 (SG 782.420).
-7)
-Diese Verordnung ist aufgehoben. Massgebend ist jetzt die Verordnung betreffend
-Strassenmusik und Strassenkunst vom 10. 1. 2012 (SG 782.420).
-8)
-Ziff. 920.1. in der Fassung des RRB vom 31. 1. 2012 (wirksam seit 1. 7. 2012).
-9)
-Ziff. 920.3. eingefügt durch RRB vom 31. 1. 2012 (wirksam seit 1. 7. 2012).
-10)
-Ziff. 920.4. eingefügt durch RRB vom 31. 1. 2012 (wirksam seit 1. 7.
-2012).
-11)
-Ziff. 930 in der Fassung von § 33 Ziff. 2 der Hundeverordnung vom 10. 7. 2007
-(wirksam seit 1. 7. 2007, publiziert am 18. 7. 2007, SG 365.110).
-6)
-
-2
-
-Ordnungsbussenverordnung
-
-931. 12 )
-932. 13 )
-933. 14 )
-
-934. 16 )
+Ziffer
 
 Anhang
 
-Verbotenes Baden von Hunden in öffentlichen Brunnen
-(§ 89 ÜStG und § 4 Abs. 2 der Verordnung betreffend
-das Halten von Hunden vom 10. Juli 2007) ....................
-Missachten von signalisierten Hundeverboten (§ 89
-ÜStG und § 4 Abs. 4 der Verordnung betreffend das
-Halten von Hunden vom 10. Juli 2007) ..........................
-Missachten der vorgeschriebenen Hundeführung an der
-kurzen Leine (§ 89 ÜStG und § 4 Abs. 4 15) der Verordnung betreffend das Halten von Hunden vom 10. Juli
-2007)...............................................................................
-Missachten der Vorschriften über die Beseitigung von
-Hundekot (§ 89 ÜStG und § 3 Abs. 1 der Verordnung
-betreffend das Halten von Hunden vom 10. Juli 2007) ..
+257.115
 
-935. 17 )
-940. 1. 18) Nichtmitführen der Fischereikarte, des Fangbüchleins
-sowie eines amtlichen Ausweises beim Fischen (§ 90
-ÜStG und § 12 der Fischereiverordnung vom 8. Februar
-2011)...............................................................................
-940. 2. 19) Nichteinhalten der zeitlichen und örtlichen Einschränkungen der Fischerei (§ 90 ÜStG sowie §§ 8, 14 und 21
-der Fischereiverordnung vom 8. Februar 2011) ..............
-940. 3. 20 )Nichteintragen von behändigten Fischen im Fangbüchlein (§ 90 ÜStG und § 19 der Fischereiverordnung vom
-8. Februar 2011)..............................................................
-940. 4. 21 )Nichteintragen des Fischgangs (Datum) im Fangbüchlein (§ 90 ÜStG und § 19 der Fischereiverordnung vom
-8. Februar 2011)..............................................................
+Tatbestand
+
+Fr.
+
+5. Heranschwimmen an Schiffe (§ 7 Abs. 1 lit. d ÜStG)
+
+100
+
+6. Springen von Brücken in öffentliche Gewässer (§ 7 Abs. 1 lit. e ÜStG)
+
+150
+
+05. 1. Verrichten der Notdurft (§ 8 Abs. 1 ÜStG)
+
+50
+
+06. 1. Parkieren auf Naturboden im öffentlichen Raum (§ 14 Abs. 1 lit. a ÜStG)
+
+100
+
+2. Unbefugtes Anbringen von Werbe- oder Informationsmaterial oder anderen
+Anschlägen im öffentlichen Raum oder an öffentlichem Eigentum
+(§ 14 Abs. 1 lit. b ÜStG und § 1 Abs. 1 der Plakatverordnung vom 7. Februar 1933); ohne Verwendung von Klebstoff
+
+100
+
+3. Unbefugtes Anbringen von Werbe- oder Informationsmaterial oder anderen
+Anschlägen im öffentlichen Raum oder an öffentlichem Eigentum
+(§ 14 Abs. 1 lit. b ÜStG und § 1 Abs. 1 der Plakatverordnung vom 7. Februar 1933); mit Verwendung von Klebstoff
+
+150
+
+07. 1. Füttern von frei lebenden Tauben (§ 21 Abs. 1 ÜStG)
+
+100
+
+Gesetz betreffend das Halten von Hunden (Hundegesetz) vom 14. Dezember 2006:
+Ziffer
+
+Tatbestand
+
+Fr.
+
+08. 1. Missachten der Vorschriften über die Beseitigung von Hundekot (§ 21 Abs. 1
+Hundegesetz und § 3 Abs. 1 Hundeverordnung vom 10. Juli 2007)
+
+100
+
+2. Missachten des Zutrittsverbots für Hunde (§ 21 Abs. 1 Hundegesetz und
+§ 4 Abs. 1 Hundeverordnung vom 10. Juli 2007)
+
+50
+
+3. Verbotenes Baden, Badenlassen und Säubern von Hunden in öffentlichen
+Brunnen (§ 21 Abs. 1 Hundegesetz und § 4 Abs. 2 Hundeverordnung vom
+10. Juli 2007)
+
+100
+
+4. Missachten von signalisierten Hundeverboten (§ 21 Abs. 1 Hundegesetz und
+§ 4 Abs. 4 Hundeverordnung vom 10. Juli 2007)
+
+50
+
+5. Missachten der vorgeschriebenen Hundeführung an der kurzen Leine
+(§ 21 Abs. 1 Hundegesetz und § 4 Abs. 4 Hundeverordnung vom 10. Juli 2007)
+
+50
+
+6. Nichtanbringen der Registrierungsmarke (§ 21 Abs. 1 Hundegesetz und
+§ 6 Abs. 5 Hundeverordnung vom 10. Juli 2007)
+
+50
+
+Gesetz betreffend die Kantonspolizei des Kantons Basel-Stadt (Polizeigesetz, PolG)
+vom 13. November 1996:
+Ziffer
+
+Tatbestand
+
+09. 1. Abbrennen von pyrotechnischen Gegenständen ohne Bewilligung
+(§ 66a Abs. 2 PolG)
+
+Fr.
+150
+
+2
+
+Kantonale Ordnungsbussenverordnung
+
+Anhang
 
 257.115
 
-100
+Gesetz betreffend das Erbringen von Taxidienstleistungen (Taxigesetz)
+vom 3. Juni 2015:
+Ziffer
+
+Tatbestand
+
+Fr.
+
+10. 1. Aufstellen eines Taxis in unmittelbarer Nähe zu einem öffentlichen Standplatz
+(§ 14a Abs. 1 Taxigesetz und § 3 Abs. 1 Taxiverordnung vom 25. April 2017)
+
+50
+
+2. Aufstellen eines Taxis auf öffentlichem Standplatz, ohne dass die Taxifahrerin
+oder der Taxifahrer anwesend ist
+(§ 14a Abs. 1 Taxigesetz und § 3 Abs. 2 Taxiverordnung vom 25. April 2017)
+
+50
+
+3. Ausführen von Unterhaltsarbeiten auf öffentlichem Standplatz
+(§ 14a Abs. 1 Taxigesetz und § 3 Abs. 2 Taxiverordnung vom 25. April 2017)
+
+50
+
+4. Anlocken von Kundschaft durch Zurufe oder auf andere Weise
+(§ 14a Abs. 1 Taxigesetz und § 9 Abs. 1 lit. e Taxiverordnung vom 25. April 2017)
 
 100
 
-100
+5. Herumfahren zur Anwerbung von Kundschaft
+(§ 14a Abs. 1 Taxigesetz und § 9 Abs. 1 lit. e Taxiverordnung vom 25. April 2017)
 
 100
 
-40
+6. Durchführen von Privatfahrten, ohne die Taxikennlampe zu entfernen oder
+abzudecken (§ 14a Abs. 1 Taxigesetz und § 9 Abs. 2 Taxiverordnung vom
+25. April 2017)
 
-60
+100
 
-80
+7. Nichtanbringen einer Taxikennlampe oder Anbringen einer nicht den gesetzlichen Erfordernissen entsprechenden Taxikennlampe
+(§ 14a Abs. 1 Taxigesetz und § 10 Abs. 2 Taxiverordnung vom 25. April 2017)
 
-40
+50
 
-12)
+8. Verwenden eines Taxifahrzeugs ohne Beschriftung oder nicht den gesetzlichen Erfordernissen entsprechender Beschriftung
+(§ 14a Abs. 1 Taxigesetz und § 10 Abs. 3 Taxiverordnung vom 25. April 2017)
 
-Ziff. 931 in der Fassung von § 33 Ziff. 2 der Hundeverordnung vom 10. 7.
-2007 (wirksam seit 1. 7. 2007, publiziert am 18. 7. 2007, SG 365.110).
-Ziff. 932 in der Fassung von § 33 Ziff. 2 der Hundeverordnung vom 10. 7.
-2007 (wirksam seit 1. 7. 2007, publiziert am 18. 7. 2007, SG 365.110).
-14)
-Ziff. 933 in der Fassung von § 33 Ziff. 2 der Hundeverordnung vom 10. 7. 2007
-(wirksam seit 1. 7. 2007, publiziert am 18. 7. 2007, SG 365.110).
-15)
-Verweis redaktionell berichtigt.
-16)
-Ziff. 934 in der Fassung von § 33 Ziff. 2 der Hundeverordnung vom 10. 7. 2007
-(wirksam seit 1. 7. 2007, publiziert am 18. 7. 2007, SG 365.110).
-17)
-Ziff. 935 aufgehoben durch § 33 Ziff. 2 der Hundeverordnung vom 10. 7.
-2007 (wirksam seit 1. 7. 2007, publiziert am 18. 7. 2007, SG 365.110).
-18)
-Ziff. 940.1. in der Fassung des RRB vom 31. 1. 2012 (wirksam seit 1. 7.
-2012).
-19)
-Ziff. 940.2. eingefügt durch RRB vom 31. 1. 2012 (wirksam seit 1. 7. 2012).
-20)
-Ziff. 940.3. eingefügt durch RRB vom 31. 1. 2012 (wirksam seit 1. 7. 2012).
-21)
-Ziff. 940.4. eingefügt durch RRB vom 31. 1. 2012 (wirksam seit 1. 7. 2012).
-13)
+50
+
+9. Verwenden eines Taxifahrzeugs ohne Debit- oder Kreditkartenzahlungssystem (§ 14a Abs. 1 Taxigesetz und § 10 Abs. 4 Taxiverordnung vom 25. April 2017)
+
+50
+
+10. Verwenden eines Taxifahrzeugs ohne elektronisches Quittierungssystem
+(§ 14a Abs. 1 Taxigesetz und § 10 Abs. 4 Taxiverordnung vom 25. April 2017)
+
+50
+
+11. Nichtmitführen einer Kindersitzerhöhung
+(§ 14a Abs. 1 Taxigesetz und § 10 Abs. 5 Taxiverordnung vom 25. April 2017)
+
+50
+
+12. Nichtmitführen der Taxitarifverordnung
+(§ 14a Abs. 1 Taxigesetz und § 10 Abs. 6 Taxiverordnung vom 25. April 2017)
+
+20
+
+13. Nichtmitführen des Prüfprotokolls des Taxameters
+(§ 14a Abs. 1 Taxigesetz und § 10 Abs. 6 Taxiverordnung vom 25. April 2017)
+
+20
 
 3
 
-257.115 Anhang
+Kantonale Ordnungsbussenverordnung
 
-950.
+Ziffer
 
-951.
+Anhang
 
-952.
+257.115
 
-953. 1.
-953. 2.
+Tatbestand
+
+Fr.
+
+14. Nichtmitführen eines Stadtplans des Kantons Basel-Stadt mit eingezeichneter
+Kantonsgrenze
+(§ 14a Abs. 1 Taxigesetz und § 10 Abs. 6 Taxiverordnung vom 25. April 2017)
+
+20
+
+15. Nichtanbringen der Taxifahrbewilligung oder Foto sowie Vor- und Nachname
+der Taxifahrerin oder des Taxifahrers für die Kundschaft nicht gut sichtbar
+(§ 14a Abs. 1 Taxigesetz und § 12 Abs. 1 Taxiverordnung vom 25. April 2017)
+
+50
+
+16. Nichtanbringen von Namen und Telefonnummer der Einsatzzentrale, Namen
+des Taxibetriebs sowie Grundtaxe, Fahrtarife, Wartezeittaxe und allfälligen
+Zuschlägen im Innern des Taxifahrzeugs oder Informationen nicht von allen
+Fahrgastplätzen aus gut lesbar
+(§ 14a Abs. 1 Taxigesetz und § 12 Abs. 2 Taxiverordnung vom 25. April 2017)
+
+50
+
+17. Nichtanbringen von Grundtaxe, Fahrtarife, Wartezeittaxe auf der Beifahrerseite des Taxifahrzeugs oder Informationen von aussen nicht gut sichtbar
+(§ 14a Abs. 1 Taxigesetz und § 12 Abs. 3 Taxiverordnung vom 25. April 2017)
+
+50
+
+Gesetz über die Industriellen Werke Basel (IWB-Gesetz) vom 11. Februar 2009:
+Ziffer
+
+Tatbestand
+
+11. 1. Besteigen von Trägern elektrischer Leitungen oder öffentlichen Kandelabern
+(§ 37a Abs. 1 lit. b IWB-Gesetz)
+
+Fr.
+100
+
+Umweltschutzgesetz Basel-Stadt (USG BS) vom 13. März 1991:
+Ziffer
+
+Tatbestand
+
+Fr.
+
+12. 1. Nichtaufstellen eines Abfalleimers während den Öffnungszeiten vor der Verkaufsstelle (§§ 20a Abs. 4 und 51a Abs. 1 lit. b USG BS)
+
+50
+
+2. Unzeitiges Bereitstellen von Abfall auf uneingefriedeten privaten Vorplätzen
+in der Nähe der Allmendgrenze, auf dem Trottoir oder am Strassenrand
+(§§ 28 Abs. 1 und 51a Abs. 1 lit. a USG BS und § 8 Abs. 1 und Abs. 2 der
+Verordnung über Abfallsammlungen in der Stadt Basel vom 11. Mai 1993)
+
+50
+
+3. Verbotenes Beseitigen von Kleinabfällen, sogenanntes Littering
+(§§ 28 Abs. 1 und 51a Abs. 1 lit. g USG BS und § 18 Abs. 1 lit. b der Verordnung über Abfallsammlungen in der Stadt Basel vom 11. Mai 1993)
+
+100
+
+4. Verbotenes Beseitigen von Haushaltabfällen in Abfallbehältern auf Strassen,
+Plätzen und in öffentlichen Anlagen (§§ 28 Abs. 1 und 51a Abs. 1 lit. g USG
+BS und § 18 Abs. 1 lit. d der Verordnung über Abfallsammlungen in der Stadt
+Basel vom 11. Mai 1993)
+
+100
 
 4
 
-Strafprozess · Rechtshilfe · Opferhilfe
+Kantonale Ordnungsbussenverordnung
 
-Taxigesetz vom 17. Januar 1996 (TG)
-Aufstellen eines Taxis näher als 100 m vom nächsten
-öffentlichen Taxistandplatz (§ 23 TG und § 6 Abs. 2
-der Taxiverordnung vom 3. Dezember 1996) .................
-Parkieren auf öffentlichem Taxistandplatz, ohne dass
-die Chauffeuse oder der Chauffeur anwesend ist (§ 23
-TG und § 7 Abs. 3 der Taxiverordnung vom 3. Dezember 1996).........................................................................
-Nichtmitführen der Taxichauffeurbewilligung (§ 23 TG
-und § 12 Abs. 3 der Taxiverordnung vom 3. Dezember
-1996 ................................................................................
-Nichttragen des Namensschildes (§ 23 TG und § 15
-Abs. 1 der Taxiverordnung vom 3. Dezember 1996) ......
-Nichtmitführen des Namensschildes (§ 23 TG und § 15
-Abs. 1 der Taxiverordnung vom 3. Dezember 1996) ......
+Ziffer
 
-40
+Anhang
 
-40
+Tatbestand
+5. Verbotenes Beseitigen von Haushaltabfällen, Sperrgut und Elektroschrott im
+öffentlichen Raum (§§ 28 Abs. 1 und 51a Abs. 1 lit. g USG BS)
 
-20
-20
+257.115
+Fr.
+200
+
+Waldgesetz Basel-Stadt (WaG BS) vom 16. Februar 2000:
+Ziffer
+
+Tatbestand
+
+13. 1. Verbotenes Befahren von Waldstrassen mit Motorfahrzeugen
+(§§ 10 Abs. 1 und 37 Abs. 1 WaG BS)
+2. Verbotenes Radfahren und Reiten ausserhalb von Waldstrassen und dafür
+gekennzeichneten Wegen (§§ 11 Abs. 1 und 37 Abs. 1 WaG BS)
+
+Fr.
+100
 50
+
+Gesetz über die Fischerei im Kanton Basel-Stadt vom 13. Dezember 1978:
+Ziffer
+
+Tatbestand
+
+Fr.
+
+14. 1. Nichtmitführen der Fischereikarte, des Fangbüchleins sowie eines amtlichen
+Ausweises beim Fischen (§ 4 Abs. 1 Gesetz über die Fischerei im Kanton
+Basel-Stadt und § 12 Abs. 1 Fischereiverordnung vom 8. Februar 2011)
+
+50
+
+2. Nichteinhalten der zeitlichen und örtlichen Einschränkungen der Fischerei (§
+4 Abs. 1 Gesetz über die Fischerei im Kanton Basel-Stadt sowie §§ 8, 14 und
+21 Fischereiverordnung vom 8. Februar 2011)
+
+100
+
+3. Nichteintragen von behändigten Fischen im Fangbüchlein (§ 4 Abs. 1 Gesetz
+über die Fischerei im Kanton Basel-Stadt und § 19 Abs. 1 Fischereiverordnung vom 8. Februar 2011)
+
+100
+
+4. Nichteintragen des Fischgangs (Datum) im Fangbüchlein (§ 4 Abs. 1 Gesetz
+über die Fischerei im Kanton Basel-Stadt und § 19 Abs. 2 Fischereiverordnung vom 8. Februar 2011)
+
+50
+
+Verordnung über den Strassenverkehr (Strassenverkehrsverordnung, StVO)
+vom 17. Mai 2011:
+Ziffer
+
+Tatbestand
+
+15. 1. Aufstellen von mobilen Einrichtungen zur Signalisation und Abschrankungen
+im Bereich öffentlicher Strassen ohne Anschrift der Eigentümerin oder des
+Eigentümers (§§ 7 Abs. 3 und 25 Abs. 1 StVO)
+
+Fr.
+
+100
+
+2. Reservieren von Parkraum mittels Aufstellen von privatem Material
+(§§ 10 Abs. 2 und 25 Abs. 1 StVO)
+
+100
+
+3. Parkieren von Motorfahrzeugen mit mehr als 1'200 kg Nutzlast sowie von
+Anhängern aller Art über Nacht auf der Allmend ausserhalb von dafür besonders gekennzeichneten Parkplätze (§§ 10 Abs. 3 und 25 Abs. 1 StVO)
+
+100
+
+4. Reinigen von Fahrzeugen auf Allmend (§§ 11 Abs. 1 und 25 Abs. 1 StVO)
+
+100
+
+5
+
+Kantonale Ordnungsbussenverordnung
+
+Ziffer
+
+Tatbestand
+5. Reparieren von Fahrzeugen auf Allmend ohne Notfallsituation
+(§§ 11 Abs. 2 und 25 Abs. 1 StVO)
+
+Anhang
+
+257.115
+Fr.
+100
+
+6
