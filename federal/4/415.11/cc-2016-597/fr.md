@@ -5,660 +5,305 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/597"
 title: "Ordonnance du 12 octobre 2016 sur les systèmes d'information de la Confédération dans le domaine du sport (OSIS)"
 short: "OSIS"
 lang: "fr"
-version: "2016-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/597/20161101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-597-20161101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2020-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/597/20200701/fr/xml/fedlex-data-admin-ch-eli-cc-2016-597-20200701-fr-xml-2.xml"
+format: "akn"
 ---
 
-Ordonnance
-sur les systèmes d’information de la Confédération
-dans le domaine du sport
-
 415.11
+
+Ordonnance<br>sur les systèmes d’information de la Confédération dans le domaine du sport
 
 (OSIS)
-du 12 octobre 2016 (Etat le 1er novembre 2016)
+
+du 12 octobre 2016 (Etat le 1<sup>er</sup> juillet 2020)
 
 Le Conseil fédéral suisse,
-vu l’art. 57q de la loi du 21 mars 1997 sur l’organisation du gouvernement et de
-l’administration1,
-vu les art. 12 et 36 de la loi fédérale du 19 juin 2015 sur les systèmes d’information
-de la Confédération dans le domaine du sport (LSIS)2,
+
+vu l’art. 57*q* de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^1], <br>vu les art. 12 et 36 de la loi fédérale du 19 juin 2015 sur les systèmes d’information de la Confédération dans le domaine du sport (LSIS)[^2],
+
 arrête:
 
-Section 1
+# Section 1 Dispositions générales
 
-Dispositions générales
-
-Art. 1
-
-Objet
+###### Art. 1 Objet
 
 La présente ordonnance règle le traitement des données personnelles:
-a.
 
-dans le système d’information national pour le sport;
+- a. dans le système d’information national pour le sport;
+- b. dans le système d’information pour les données médicales;
+- c. dans le système d’information pour les résultats du diagnostic de performance;
+- d. dans le sous-système d’information pour les données anthropométriques;
+- e. dans le système d’information de la Haute école fédérale de sport de Macolin (HEFSM);
+- f. dans le système d’information pour l’évaluation des cours;
+- g. dans le système d’information de l’agence nationale de lutte contre le dopage;
+- h. dans la banque d’adresses centralisée de l’Office fédéral du sport (OFSPO);
+- i. dans les systèmes d’information destinés à l’exploitation des bâtiments et des installations de l’OFSPO;
+- j. dans le système d’information pour les médias électroniques.
 
-b.
+###### Art. 2 Règlements de traitement
 
-dans le système d’information pour les données médicales;
+<sup>1</sup> L’OFSPO édicte un règlement de traitement pour les systèmes d’information visés à l’art. 1, let. a à c, e et f. Il y définit les mesures techniques et organisationnelles propres à garantir la sécurité et la protection des données traitées.
 
-c.
+<sup>2</sup> L’agence nationale de lutte contre le dopage édicte un règlement de traitement pour le système d’information visé à l’art. 1, let. g.
 
-dans le système d’information pour les résultats du diagnostic de performance;
+###### Art. 3 Exploitation
 
-d.
+L’OFSPO est responsable de la sécurité de l’exploitation des systèmes d’information et de la légalité du traitement des données. L’art. 31 LSIS est réservé.
 
-dans le sous-système d’information pour les données anthropométriques;
+###### Art. 4 Octroi d’un droit d’accès individuel
 
-e.
+<sup>1</sup> Les collaborateurs de l’OFSPO reçoivent un droit d’accès individuel aux systèmes d’information visés à l’art. 1, let. a, e, f et h à j, dans la mesure où ils ont besoin de cet accès pour accomplir leurs tâches.
 
-dans le système d’information de la Haute école fédérale de sport de Macolin (HEFSM);
+<sup>2</sup> Les responsables d’applications chargés de tâches de maintenance, d’entretien ou de programmation reçoivent au surplus un droit d’accès individuel aux systèmes d’information visés à l’art. 1, let. a à f et h à j, dans la mesure où ils ont besoin de cet accès pour accomplir leurs tâches et que la sécurité des données est garantie. Ce droit ne les habilite pas à modifier le contenu des données.
 
-f.
+###### Art. 4a[^3] Échange automatique avec d’autres systèmes d’information
 
-dans le système d’information pour l’évaluation des cours;
+L’échange automatique de données est autorisé:
 
-g.
+- a. entre, d’une part, les systèmes d’information visés à l’art. 1, let. a à e, i et j, et, d’autre part, la banque d’adresses centralisée de l’OFSPO, à des fins d’adressage et d’actualisation des adresses;
+- b. entre, d’une part, les systèmes d’information visés à l’art. 1, let. a à e, i et j, et, d’autre part, le système d’informations financières utilisé par l’OFSPO, à des fins de facturation;
+- c. entre, d’une part, les systèmes d’information visés à l’art. 1, let. a et e, et, d’autre part, le système d’information destiné à l’exploitation des bâtiments et des installations, à des fins d’organisation et de réalisation de cours, d’entraînements, de formations et de camps.
 
-dans le système d’information de l’agence nationale de lutte contre le dopage;
+# Section 2 Durée de conservation des données du système d’information national pour le sport
 
-h.
+###### Art. 5
 
-dans la banque d’adresses centralisée de l’Office fédéral du sport (OFSPO);
+<sup>1</sup> Les données des personnes qui n’ont fait que participer à des cours et des camps du programme «Jeunesse et sport» (J+S) sont conservées jusqu’à ce que la personne concernée ait atteint l’âge de 30 ans. Les données personnelles qui ne sont plus nécessaires à l’accomplissement des tâches légales peuvent être détruites antérieurement, à la demande des personnes concernées. Les données personnelles qui sont encore utilisées au-delà de cette échéance à des fins statistiques ou scientifiques doivent être rendues anonymes.
 
-i.
+<sup>2</sup> Les données des autres personnes sont conservées, sous réserve de l’al. 3, jusqu’à ce que la personne concernée ait atteint l’âge de 70 ans et que les données la concernant n’aient plus subi de modification depuis cinq ans.
 
-dans les systèmes d’information destinés à l’exploitation des bâtiments et
-des installations de l’OFSPO;
+<sup>3</sup>
 
-j.
+Les données suivantes sont conservées pour une durée réduite:
 
-dans le système d’information pour les médias électroniques.
+- a. données pénales, pour autant qu’elles soient nécessaires pour justifier une décision d’attribution, de suspension ou de retrait de reconnaissance de cadre J+S et qu’elles aient été éliminées du casier judiciaire: jusqu’à ce que la personne concernée demande leur destruction;
+- b. données relatives à des enquêtes et au prononcé de mesures en cas de violation de dispositions relatives à l’éthique et à la sécurité dans le sport: jusqu’au retrait irrévocable de la licence de compétition dans les sports pour lesquels la participation aux compétitions n’est possible qu’avec une licence;
+- c. toutes les autres données n’ayant subi aucune modification pendant dix ans: jusqu’à ce que la personne concernée demande leur destruction.
 
-RO 2016 3555
-1
-RS 172.010
-2
-RS 415.1
+# Section 3 Droit d’accès au système d’information pour les données médicales et durée de conservation de ces données
 
-1
+###### Art. 6 Droit d’accès
 
-415.11
-Art. 2
+Seuls les collaborateurs des sections Médecine du sport, Physiologie du sport, Physiothérapie du sport et Psychologie du sport de l’OFSPO reçoivent un droit d’accès au système d’information pour les données médicales, dans la mesure où ils ont besoin de cet accès pour accomplir leurs tâches. L’art. 4 LSIS est réservé.
 
-Sport et activité physique
-
-Règlements de traitement
-
-1 L’OFSPO édicte un règlement de traitement pour les systèmes d’information visés
-
-à l’art. 1, let. a à c, e et f. Il y définit les mesures techniques et organisationnelles
-propres à garantir la sécurité et la protection des données traitées.
-2 L’agence nationale de lutte contre le dopage édicte un règlement de traitement
-
-pour le système d’information visé à l’art. 1, let. g.
-Art. 3
-
-Exploitation
-
-L’OFSPO est responsable de la sécurité de l’exploitation des systèmes d’information
-et de la légalité du traitement des données. L’art. 31 LSIS est réservé.
-Art. 4
-
-Octroi d’un droit d’accès individuel
-
-1 Les collaborateurs de l’OFSPO reçoivent un droit d’accès individuel aux systèmes
-
-d’information visés à l’art. 1, let. a, e, f et h à j, dans la mesure où ils ont besoin de
-cet accès pour accomplir leurs tâches.
-2 Les responsables d’applications chargés de tâches de maintenance, d’entretien ou
-
-de programmation reçoivent au surplus un droit d’accès individuel aux systèmes
-d’information visés à l’art. 1, let. a à f et h à j, dans la mesure où ils ont besoin de cet
-accès pour accomplir leurs tâches et que la sécurité des données est garantie. Ce
-droit ne les habilite pas à modifier le contenu des données.
-
-Section 2
-Durée de conservation des données du système d’information
-national pour le sport
-Art. 5
-1 Les données des personnes qui n’ont fait que participer à des cours et des camps du
-
-programme «Jeunesse et sport» (J+S) sont conservées jusqu’à ce que la personne
-concernée ait atteint l’âge de 30 ans. Les données personnelles qui ne sont plus
-nécessaires à l’accomplissement des tâches légales peuvent être détruites antérieurement, à la demande des personnes concernées. Les données personnelles qui sont
-encore utilisées au-delà de cette échéance à des fins statistiques ou scientifiques
-doivent être rendues anonymes.
-2 Les données des autres personnes sont conservées, sous réserve de l’al. 3, jusqu’à
-
-ce que la personne concernée ait atteint l’âge de 70 ans et que les données la concernant n’aient plus subi de modification depuis cinq ans.
-3 Les données suivantes sont conservées pour une durée réduite:
-
-a.
-
-2
-
-données pénales, pour autant qu’elles soient nécessaires pour justifier une
-décision d’attribution, de suspension ou de retrait de reconnaissance de cadre
-J+S et qu’elles aient été éliminées du casier judiciaire: jusqu’à ce que la personne concernée demande leur destruction;
-
-Systèmes d’information de la Confédération dans le domaine du sport. O
-
-415.11
-
-b.
-
-données relatives à des enquêtes et au prononcé de mesures en cas de violation de dispositions relatives à l’éthique et à la sécurité dans le sport:
-jusqu’au retrait irrévocable de la licence de compétition dans les sports pour
-lesquels la participation aux compétitions n’est possible qu’avec une licence;
-
-c.
-
-toutes les autres données n’ayant subi aucune modification pendant dix ans:
-jusqu’à ce que la personne concernée demande leur destruction.
-
-Section 3
-Droit d’accès au système d’information pour les données médicales
-et durée de conservation de ces données
-Art. 6
-
-Droit d’accès
-
-Seuls les collaborateurs des sections Médecine du sport, Physiologie du sport, Physiothérapie du sport et Psychologie du sport de l’OFSPO reçoivent un droit d’accès
-au système d’information pour les données médicales, dans la mesure où ils ont
-besoin de cet accès pour accomplir leurs tâches. L’art. 4 LSIS est réservé.
-Art. 7
-
-Durée de conservation des données
+###### Art. 7 Durée de conservation des données
 
 Les données sont conservées dans le système d’information pour les données médicales pendant dix ans à compter de leur dernier traitement, sauf si la personne concernée:
-a.
 
-en demande la destruction antérieurement;
+- a. en demande la destruction antérieurement;
+- b. consent par écrit à ce qu’elles soient conservées et traitées pendant plus de dix ans.
 
-b.
+# Section 4 Droit d’accès au système d’information pour les résultats du diagnostic de performance et durée de conservation de ces données
 
-consent par écrit à ce qu’elles soient conservées et traitées pendant plus de
-dix ans.
+###### Art. 8 Droit d’accès
 
-Section 4
-Droit d’accès au système d’information pour les résultats du diagnostic
-de performance et durée de conservation de ces données
-Art. 8
+Seuls les collaborateurs des sections Médecine du sport, Physiologie du sport, Physiothérapie du sport et Psychologie du sport de l’OFSPO reçoivent un droit d’accès au système d’information pour les résultats du diagnostic de performance, dans la mesure où ils ont besoin de cet accès pour accomplir leurs tâches. L’art. 4 LSIS est réservé.
 
-Droit d’accès
+###### Art. 9 Durée de conservation des données
 
-Seuls les collaborateurs des sections Médecine du sport, Physiologie du sport, Physiothérapie du sport et Psychologie du sport de l’OFSPO reçoivent un droit d’accès
-au système d’information pour les résultats du diagnostic de performance, dans la
-mesure où ils ont besoin de cet accès pour accomplir leurs tâches. L’art. 4 LSIS est
-réservé.
-Art. 9
+Les données sont conservées dans le système d’information pour les résultats du diagnostic de performance pendant dix ans à compter de leur dernier traitement, sauf si la personne concernée:
 
-Durée de conservation des données
+- a. en demande la destruction antérieurement;
+- b. consent par écrit à ce qu’elles soient conservées et traitées pendant plus de dix ans.
 
-Les données sont conservées dans le système d’information pour les résultats du
-diagnostic de performance pendant dix ans à compter de leur dernier traitement, sauf
-si la personne concernée:
+# Section 5 Sous-système d’information pour les données anthropométriques
 
-3
+###### Art. 10 But
 
-415.11
+Le sous-système d’information pour les données anthropométriques permet aux médecins du sport de l’OFSPO et aux spécialistes du diagnostic de la performance de l’OFSPO de proposer aux sportifs les mesures thérapeutiques nécessaires ou des conseils individuels fondés sur les sciences du sport, en particulier dans les domaines de l’entraînement et de l’alimentation.
 
-Sport et activité physique
+###### Art. 11 Objet
 
-a.
+Le sous-système d’information pour les données anthropométriques contient les données suivantes:
 
-en demande la destruction antérieurement;
+- a. nom et prénom;
+- b. taille;
+- c. poids;
+- d. âge;
+- e. sexe;
+- f. taux de graisse corporelle;
+- g. masse corporelle non adipeuse;
+- h. densité osseuse.
 
-b.
+###### Art. 12 Collecte des données
 
-consent par écrit à ce qu’elles soient conservées et traitées pendant plus de
-dix ans.
+L’OFSPO collecte les données au moyen d’un appareil de radiologie spécialement prévu à cet effet et d’un logiciel adéquat avec l’accord de la personne concernée lorsque celle-ci est capable de discernement ou, si elle ne l’est pas, avec l’accord de son représentant légal. Ce dernier est préalablement informé de l’examen, à moins que la personne concernée capable de discernement n’y soit opposée.
 
-Section 5
-Sous-système d’information pour les données anthropométriques
-Art. 10
+###### Art. 13 Transfert des données
 
-But
+Les données visées à l’art. 11 sont transférées dans le système d’information pour les données médicales et dans le système d’information pour les résultats du diagnostic de performance moyennant l’autorisation de la personne concernée.
 
-Le sous-système d’information pour les données anthropométriques permet aux
-médecins du sport de l’OFSPO et aux spécialistes du diagnostic de la performance
-de l’OFSPO de proposer aux sportifs les mesures thérapeutiques nécessaires ou des
-conseils individuels fondés sur les sciences du sport, en particulier dans les domaines de l’entraînement et de l’alimentation.
-Art. 11
+###### Art. 14 Droit d’accès
 
-Objet
+Seuls les collaborateurs des sections Médecine du sport, Physiologie du sport, Physiothérapie du sport et Psychologie du sport de l’OFSPO reçoivent un droit d’accès au sous-système d’information pour les données anthropométriques, dans la mesure où ils ont besoin de cet accès pour accomplir leurs tâches. L’art. 4 LSIS est réservé.
 
-Le sous-système d’information pour les données anthropométriques contient les
-données suivantes:
-a.
+###### Art. 15 Durée de conservation des données
 
-nom et prénom;
+<sup>1</sup> Les données contenues dans le système d’information pour les données anthropométriques sont détruites après leur transfert au sens de l’art. 13.
 
-b.
+<sup>2</sup> Les données non transférées sont détruites un an après leur saisie.
 
-taille;
+# Section 6 Communication et durée de conservation des données du système d’information de la HEFSM
 
-c.
+###### Art. 16 Communication des données
 
-poids;
+L’OFSPO peut donner aux étudiants de la HEFSM un accès en ligne pour leur permettre de consulter les résultats de leurs évaluations de compétences pendant la durée de la filière d’études concernée.
 
-d.
+###### Art. 17 Durée de conservation des données
 
-âge;
+<sup>1</sup> Les données personnelles, les données d’adressage et les données concernant les diplômes de fin d’études sont conservées dans le système d’information de la HEFSM jusqu’à ce que la personne concernée ait 65 ans.
 
-e.
+<sup>2</sup> Les autres données sont conservées dans le système d’information de la HEFSM pendant cinq ans à compter de leur dernier traitement.
 
-sexe;
+# Section 7 Durée de conservation des données contenues dans le système d’information pour l’évaluation des cours
 
-f.
+###### Art. 18
 
-taux de graisse corporelle;
+Les données personnelles et les données d’adressage sont conservées dans le système d’information pour l’évaluation des cours pendant cinq ans à compter de leur dernier traitement.
 
-g.
+# Section 8 Droit d’accès au système d’information de l’agence nationale de lutte contre le dopage
 
-masse corporelle non adipeuse;
+###### Art. 19
 
-h.
+Les collaborateurs de l’agence nationale de lutte contre le dopage qui relèvent des domaines Contrôles, Enquêtes, Travail scientifique, Prévention, Droit, Direction, Commission médicale, Commission juridique et Services centraux reçoivent un droit d’accès au système d’information de l’agence, dans la mesure où ils ont besoin de cet accès pour accomplir leurs tâches.
 
-densité osseuse.
+# Section 9 Banque d’adresses centralisée de l’OFSPO
 
-Art. 12
-
-Collecte des données
-
-L’OFSPO collecte les données au moyen d’un appareil de radiologie spécialement
-prévu à cet effet et d’un logiciel adéquat avec l’accord de la personne concernée
-lorsque celle-ci est capable de discernement ou, si elle ne l’est pas, avec l’accord de
-son représentant légal. Ce dernier est préalablement informé de l’examen, à moins
-que la personne concernée capable de discernement n’y soit opposée.
-Art. 13
-
-Transfert des données
-
-Les données visées à l’art. 11 sont transférées dans le système d’information pour
-les données médicales et dans le système d’information pour les résultats du diagnostic de performance moyennant l’autorisation de la personne concernée.
-
-4
-
-Systèmes d’information de la Confédération dans le domaine du sport. O
-
-Art. 14
-
-415.11
-
-Droit d’accès
-
-Seuls les collaborateurs des sections Médecine du sport, Physiologie du sport, Physiothérapie du sport et Psychologie du sport de l’OFSPO reçoivent un droit d’accès
-au sous-système d’information pour les données anthropométriques, dans la mesure
-où ils ont besoin de cet accès pour accomplir leurs tâches. L’art. 4 LSIS est réservé.
-Art. 15
-
-Durée de conservation des données
-
-1 Les données contenues dans le système d’information pour les données anthropo-
-
-métriques sont détruites après leur transfert au sens de l’art. 13.
-2 Les données non transférées sont détruites un an après leur saisie.
-
-Section 6
-Communication et durée de conservation des données du système
-d’information de la HEFSM
-Art. 16
-
-Communication des données
-
-L’OFSPO peut donner aux étudiants de la HEFSM un accès en ligne pour leur
-permettre de consulter les résultats de leurs évaluations de compétences pendant la
-durée de la filière d’études concernée.
-Art. 17
-
-Durée de conservation des données
-
-1 Les données personnelles, les données d’adressage et les données concernant les
-
-diplômes de fin d’études sont conservées dans le système d’information de la
-HEFSM jusqu’à ce que la personne concernée ait 65 ans.
-2 Les autres données sont conservées dans le système d’information de la HEFSM
-
-pendant cinq ans à compter de leur dernier traitement.
-
-Section 7
-Durée de conservation des données contenues dans le système
-d’information pour l’évaluation des cours
-Art. 18
-Les données personnelles et les données d’adressage sont conservées dans le système d’information pour l’évaluation des cours pendant cinq ans à compter de leur
-dernier traitement.
-
-5
-
-415.11
-
-Sport et activité physique
-
-Section 8
-Droit d’accès au système d’information de l’agence nationale de lutte
-contre le dopage
-Art. 19
-Les collaborateurs de l’agence nationale de lutte contre le dopage qui relèvent des
-domaines Contrôles, Enquêtes, Travail scientifique, Prévention, Droit, Direction,
-Commission médicale, Commission juridique et Services centraux reçoivent un droit
-d’accès au système d’information de l’agence, dans la mesure où ils ont besoin de
-cet accès pour accomplir leurs tâches.
-
-Section 9
-
-Banque d’adresses centralisée de l’OFSPO
-
-Art. 20
-
-But
+###### Art. 20 But
 
 La banque d’adresses centralisée permet à l’OFSPO de traiter la correspondance.
-Art. 21
 
-Objet
+###### Art. 21 Objet
 
-1 La banque d’adresses centralisée contient les données d’adressage de personnes:
+<sup>1</sup>
 
-a.
+La banque d’adresses centralisée contient les données d’adressage de personnes:
 
-qui entretiennent avec l’OFSPO des rapports régis par le droit administratif;
+- a. qui entretiennent avec l’OFSPO des rapports régis par le droit administratif;
+- b. qui s’intéressent aux activités de l’OFSPO.
 
-b.
+<sup>2</sup>
 
-qui s’intéressent aux activités de l’OFSPO.
+Les données personnelles suivantes y sont saisies:
 
-2 Les données personnelles suivantes y sont saisies:
+- a. nom et prénom;
+- b. fonction, titre académique et institution;
+- c. adresse du domicile ou adresse professionnelle;
+- d. numéros de téléphone;
+- e. adresses électroniques;
+- f. langue de correspondance;
+- g. indication des documents créés et des documents envoyés.
 
-a.
+###### Art. 22[^4]
 
-nom et prénom;
+###### Art. 23 Durée de conservation des données
 
-b.
+Les données personnelles et les données d’adressage sont conservées dans la banque d’adresses centralisée pendant cinq ans à compter de leur dernier traitement.
 
-fonction, titre académique et institution;
+# Section 10 Systèmes d’information pour les bâtiments et les installations
 
-c.
+###### Art. 24 But
 
-adresse du domicile ou adresse professionnelle;
+<sup>1</sup> L’OFSPO exploite un système d’information pour les bâtiments et les installations de Macolin, de Bienne et d’Ipsach et un système d’information pour les bâtiments et les installations de Tenero.
 
-d.
+<sup>2</sup>
 
-numéros de téléphone;
+Les systèmes d’information pour les bâtiments et les installations permettent à l’OFSPO:
 
-e.
+- a. de maintenir la sécurité des informations et des services;
+- b. de réserver et d’exploiter les bâtiments et les installations;
+- c. de saisir les prestations payantes;
+- d. de gérer le temps de travail du personnel;
+- e. de contrôler les accès à des fins de sécurité;
+- f. d’informer les utilisateurs des installations.
 
-adresses électroniques;
+###### Art. 25 Objet
 
-f.
+Les systèmes d’information pour les bâtiments et les installations contiennent toutes les données personnelles et informations nécessaires à l’exploitation et à la sécurité des installations, en particulier:
 
-langue de correspondance;
+- a. l’identité des personnes qui réservent ou utilisent les bâtiments et les installations;
+- b. les numéros d’identification personnels et numéros de clés attribués;
+- c. les réservations de bâtiments et d’installations et leur utilisation;
+- d. les données concernant l’autorisation d’utiliser des bâtiments et des installations pour une durée limitée ou illimitée;
+- e. les données concernant les entrées et les sorties effectives de personnes dans les bâtiments et les installations;
+- f. les données concernant les prestations fournies par les stations de vente.
 
-g.
+###### Art. 26 Communication des données
 
-indication des documents créés et des documents envoyés.
+Des informations concernant les réservations et l’utilisation des bâtiments et des installations peuvent être publiées sur le site de l’OFSPO sur des panneaux d’information électroniques accessibles au public.
 
-Art. 22
+###### Art. 27[^5]
 
-Echange automatique avec d’autres systèmes d’information
+###### Art. 28 Durée de conservation des données
 
-1 La
+Les données visées à l’art. 25 sont conservées dans les systèmes d’information pour les bâtiments et les installations pendant cinq ans à compter de leur saisie.
 
-banque d’adresses centralisée est reliée aux autres systèmes d’information
-soumis à la présente ordonnance à des fins d’adressage et d’actualisation des
-adresses.
+# Section 11 Système d’information pour les médias électroniques
 
-2 Elle peut être reliée à des fins de facturation au système d’informations financières
-
-utilisé par l’OFSPO.
-
-6
-
-Systèmes d’information de la Confédération dans le domaine du sport. O
-
-Art. 23
-
-415.11
-
-Durée de conservation des données
-
-Les données personnelles et les données d’adressage sont conservées dans la banque
-d’adresses centralisée pendant cinq ans à compter de leur dernier traitement.
-
-Section 10
-Systèmes d’information pour les bâtiments et les installations
-Art. 24
-
-But
-
-1 L’OFSPO exploite un système d’information pour les bâtiments et les installations
-
-de Macolin, de Bienne et d’Ipsach et un système d’information pour les bâtiments et
-les installations de Tenero.
-2 Les systèmes d’information pour les bâtiments et les installations permettent à
-
-l’OFSPO:
-a.
-
-de maintenir la sécurité des informations et des services;
-
-b.
-
-de réserver et d’exploiter les bâtiments et les installations;
-
-c.
-
-de saisir les prestations payantes;
-
-d.
-
-de gérer le temps de travail du personnel;
-
-e.
-
-de contrôler les accès à des fins de sécurité;
-
-f.
-
-d’informer les utilisateurs des installations.
-
-Art. 25
-
-Objet
-
-Les systèmes d’information pour les bâtiments et les installations contiennent toutes
-les données personnelles et informations nécessaires à l’exploitation et à la sécurité
-des installations, en particulier:
-a.
-
-l’identité des personnes qui réservent ou utilisent les bâtiments et les installations;
-
-b.
-
-les numéros d’identification personnels et numéros de clés attribués;
-
-c.
-
-les réservations de bâtiments et d’installations et leur utilisation;
-
-d.
-
-les données concernant l’autorisation d’utiliser des bâtiments et des installations pour une durée limitée ou illimitée;
-
-e.
-
-les données concernant les entrées et les sorties effectives de personnes dans
-les bâtiments et les installations;
-
-f.
-
-les données concernant les prestations fournies par les stations de vente.
-
-Art. 26
-
-Communication des données
-
-Des informations concernant les réservations et l’utilisation des bâtiments et des
-installations peuvent être publiées sur le site de l’OFSPO sur des panneaux d’information électroniques accessibles au public.
-7
-
-415.11
-
-Sport et activité physique
-
-Art. 27
-
-Echange automatique avec d’autres systèmes d’information
-
-Les systèmes d’information pour les bâtiments et les installations peuvent être reliés
-au système d’informations financières utilisé par l’OFSPO à des fins de facturation
-dans la mesure où cette interconnexion est nécessaire à la facturation automatique.
-Art. 28
-
-Durée de conservation des données
-
-Les données visées à l’art. 25 sont conservées dans les systèmes d’information pour
-les bâtiments et les installations pendant cinq ans à compter de leur saisie.
-
-Section 11
-
-Système d’information pour les médias électroniques
-
-Art. 29
-
-But
+###### Art. 29 But
 
 Le système d’information pour les médias électroniques sert à documenter le développement du sport et à publier des moyens d’enseignement et d’apprentissage.
-Art. 30
 
-Objet
+###### Art. 30 Objet
 
-1 Le
+<sup>1</sup>
 
-système d’information pour les médias électroniques contient les données
-suivantes:
-a.
+Le système d’information pour les médias électroniques contient les données suivantes:
 
-données photographiques;
+- a. données photographiques;
+- b. données vidéo;
+- c. données sonores;
+- d. moyens électroniques d’enseignement et d’apprentissage.
 
-b.
+<sup>2</sup>
 
-données vidéo;
+Les données peuvent être associées notamment aux métadonnées suivantes à des fins d’archivage dans un système structuré:
 
-c.
+- a. lieu de saisie;
+- b. date de saisie;
+- c. description;
+- d. nom de personnes;
+- e. mot clé;
+- f. existence ou non d’une autorisation de publication.
 
-données sonores;
+###### Art. 31 Durée de conservation des données
 
-d.
+<sup>1</sup> Les données visées à l’art. 30 sont conservées aussi longtemps que nécessaire pour l’utilisation prévue.
 
-moyens électroniques d’enseignement et d’apprentissage.
+<sup>2</sup> Si aucune durée de conservation définie ne découle du but visé, les personnes concernées peuvent demander la destruction des données électroniques qui les concernent dix ans après leur saisie.
 
-2 Les données peuvent être associées notamment aux métadonnées suivantes à des
+# Section 12 Participation aux frais
 
-fins d’archivage dans un système structuré:
-a.
+###### Art. 32
 
-lieu de saisie;
+<sup>1</sup> Les autorités et les organisations qui bénéficient d’un accès en ligne à certaines données du système d’information national pour le sport sont tenues de verser une taxe forfaitaire de 4000 francs par an.
 
-b.
+<sup>2</sup>
 
-date de saisie;
+Les émoluments ci-après doivent être versés en plus de la taxe forfaitaire par les autorités suivantes:
 
-c.
+- a. cantons et Principauté de Liechtenstein: 1 franc pour tout cours ou camp J+S réalisé sous leur surveillance;
+- b. cantons, Principauté de Liechtenstein et organisations privées: 1 franc pour toute offre de formation des cadres proposée dans le cadre de J+S et ESA et réalisée sous leur surveillance.
 
-description;
+<sup>3</sup> Aucun émolument n’est perçu auprès des fédérations sportives et des associations de jeunesse soutenues en vertu de la loi du 17 juin 2011 sur l’encouragement du sport[^6].
 
-d.
+<sup>4</sup> Les autorités et les organisations qui bénéficient d’un accès en ligne à certaines données du système d’information national pour le sport assument les frais d’acquisition et d’exploitation des infrastructures informatiques dont ils ont besoin pour utiliser le système d’information, telles que les appareils, les réseaux et les programmes.
 
-nom de personnes;
+# Section 13 Dispositions finales
 
-e.
+###### Art. 33 Abrogation d’un autre acte
 
-mot clé;
+L’ordonnance du 5 septembre 2012 sur les systèmes d’information de la Confédération dans le domaine du sport[^7] est abrogée.
 
-f.
+###### Art. 34 Entrée en vigueur
 
-existence ou non d’une autorisation de publication.
+La présente ordonnance entre en vigueur le 1<sup>er</sup> novembre 2016.
 
-Art. 31
-
-Durée de conservation des données
-
-1 Les données visées à l’art. 30 sont conservées aussi longtemps que nécessaire pour
-
-l’utilisation prévue.
-2 Si aucune durée de conservation définie ne découle du but visé, les personnes
-
-concernées peuvent demander la destruction des données électroniques qui les
-concernent dix ans après leur saisie.
-
-8
-
-Systèmes d’information de la Confédération dans le domaine du sport. O
-
-Section 12
-
-415.11
-
-Participation aux frais
-
-Art. 32
-1 Les autorités et les organisations qui bénéficient d’un accès en ligne à certaines
-
-données du système d’information national pour le sport sont tenues de verser une
-taxe forfaitaire de 4000 francs par an.
-2 Les émoluments ci-après doivent être versés en plus de la taxe forfaitaire par les
-
-autorités suivantes:
-a.
-
-cantons et Principauté de Liechtenstein: 1 franc pour tout cours ou camp J+S
-réalisé sous leur surveillance;
-
-b.
-
-cantons, Principauté de Liechtenstein et organisations privées: 1 franc pour
-toute offre de formation des cadres proposée dans le cadre de J+S et ESA et
-réalisée sous leur surveillance.
-
-3 Aucun émolument n’est perçu auprès des fédérations sportives et des associations
-
-de jeunesse soutenues en vertu de la loi du 17 juin 2011 sur l’encouragement du
-sport3.
-4 Les autorités et les organisations qui bénéficient d’un accès en ligne à certaines
-
-données du système d’information national pour le sport assument les frais
-d’acquisition et d’exploitation des infrastructures informatiques dont ils ont besoin
-pour utiliser le système d’information, telles que les appareils, les réseaux et les
-programmes.
-
-Section 13
-
-Dispositions finales
-
-Art. 33
-
-Abrogation d’un autre acte
-
-L’ordonnance du 5 septembre 2012 sur les systèmes d’information de la Confédération dans le domaine du sport4 est abrogée.
-Art. 34
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er novembre 2016.
-
-3
-4
-
-RS 415.0
-[RO 2012 4645]
-
-9
-
-415.11
-
-10
-
-Sport et activité physique
+[^1]: RS 172.010
+[^2]: RS 415.1
+[^3]: Introduit par le ch. I de l’O du 3 avr. 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 1545).
+[^4]: Abrogé par le ch. I de l’O du 3 avr. 2020, avec effet au 1er juil. 2020 (RO 2020 1545).
+[^5]: Abrogé par le ch. I de l’O du 3 avr. 2020, avec effet au 1er juil. 2020 (RO 2020 1545).
+[^6]: RS 415.0
+[^7]: [RO 2012 4645]
