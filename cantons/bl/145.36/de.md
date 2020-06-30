@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "145.36"
 title: "Verordnung über die Gebühren und besonderen Abgaben der Motorfahrzeugkontrolle"
 lang: "de"
-version: "2017-07-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/145.36/versions/2664/show_as_json"
+version: "2020-07-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/145.36/versions/2671/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3109"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Gebühren und besonderen Abgaben der Motorfahrzeugkontrolle \*
 
-Vom 07.12.2004 (Stand 01.07.2017)
+Vom 07.12.2004 (Stand 01.07.2020)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -49,16 +49,17 @@ beschliesst:
 - c. \* den Verkauf einzelner befristeter Kontrollschilder für Motorfahrzeuge, Motorräder, Kleinmotorräder, landwirtschaftliche Fahrzeuge und Anhänger
 - d. \* den Verkauf eines befristeten Kontrollschilderpaars
 - e. \* die Wiedereinlösung deponierter Kontrollschilder (pro Schild)
+- e<sup>bis</sup>. \* die Wiedereinlösung von Kontrollschildern, die zwischen dem 16. März 2020 und der Beendigung der besonderen Lage oder ausserordentlichen Lage im Sinn des Epidemiengesetzes[^5] zur Deponierung abgegeben wurden und innert 1 Jahr seit der Beendigung wieder eingelöst werden
 - f. \* die Verlängerung der Deponierungsdauer von Kontrollschildern um ein weiteres Jahr
 - g. \* die Reservierung von Kontrollschilderserien (pro Jahr und pro Schild)
 - h. \* die Abgabe gefundener Kontrollschilder (pro Schild)
-- i. \* die Übertragung von Kontrollschildern (besondere Abgabe gemäss § 14 des Strassenverkehrsgesetzes Basel-Landschaft vom 3. Mai 2012[^5])
+- i. \* die Übertragung von Kontrollschildern (besondere Abgabe gemäss § 14 des Strassenverkehrsgesetzes Basel-Landschaft vom 3. Mai 2012[^6])
 - j. \* die Übertragung von Mofaschildern
 - k. \* die Anordnung des polizeilichen Entzugs von Kontrollschildern (ohne besonderen Aufwand)
 
 ###### § 4 Wunschkontrollschilder
 
-<sup>1</sup> Die besonderen Abgaben gemäss § 14 des Strassenverkehrsgesetzes Basel-Landschaft vom 3. Mai 2012[^6] betragen: \*
+<sup>1</sup> Die besonderen Abgaben gemäss § 14 des Strassenverkehrsgesetzes Basel-Landschaft vom 3. Mai 2012[^7] betragen: \*
 
 - a. Motorwagen:
   -  BL 1 - 9
@@ -178,20 +179,20 @@ beschliesst:
 
 <sup>1</sup> Verfügungen über den Entzug der Kontrollschilder und des Fahrzeugausweises aufgrund: \*
 
-- a. \* Nichterfüllung der gesetzlichen Voraussetzungen (Verfahren gemäss Art. 16 Abs. 1 und 4 SVG[^7])
-- b. \* Annullation ohne Ausserverkehrsetzung (Verfahren gemäss Art. 74 Abs. 5 VZV[^8])
-- c. \* Verlust von Kontrollschildern (Verfahren gemäss Art. 87 Abs. 2 VZV[^9])
-- d. \* Aufforderung zur Fahrzeugvorführung (Verfahren gemäss Art. 106 VZV[^10])
-- e. \* Versicherungskündigung (Verfahren gemäss Art. 7 VVV[^11])
-- f. \* Nichterfüllung der Bedingungen betreffend Tagesausweise (Verfahren gemäss Art. 20 Abs. 6 VVV[^12])
+- a. \* Nichterfüllung der gesetzlichen Voraussetzungen (Verfahren gemäss Art. 16 Abs. 1 und 4 SVG[^8])
+- b. \* Annullation ohne Ausserverkehrsetzung (Verfahren gemäss Art. 74 Abs. 5 VZV[^9])
+- c. \* Verlust von Kontrollschildern (Verfahren gemäss Art. 87 Abs. 2 VZV[^10])
+- d. \* Aufforderung zur Fahrzeugvorführung (Verfahren gemäss Art. 106 VZV[^11])
+- e. \* Versicherungskündigung (Verfahren gemäss Art. 7 VVV[^12])
+- f. \* Nichterfüllung der Bedingungen betreffend Tagesausweise (Verfahren gemäss Art. 20 Abs. 6 VVV[^13])
 
 <sup>2</sup> Weitere Verfügungen: \*
 
-- a. \* Verfügungen über den Entzug von Kollektiv-Fahrzeugausweisen (Art. 23a Abs. 1 und 2 VVV[^13])
-- b. \* Verfügungen über die Verweigerung des Umschriebs eines ungültigen ausländischen Führerausweises in einen schweizerischen (Art. 45 VZV[^14])
-- c. \* berufliche Weiterbildung der Fahrlehrer (Verfügungen gemäss Art. 27 FV[^15])
+- a. \* Verfügungen über den Entzug von Kollektiv-Fahrzeugausweisen (Art. 23a Abs. 1 und 2 VVV[^14])
+- b. \* Verfügungen über die Verweigerung des Umschriebs eines ungültigen ausländischen Führerausweises in einen schweizerischen (Art. 45 VZV[^15])
+- c. \* berufliche Weiterbildung der Fahrlehrer (Verfügungen gemäss Art. 27 FV[^16])
 - d. \* Verfügungen auf Verlangen (Feststellungsverfügungen)
-- e. \* Ausnahmebewilligung für Weiterbildungskurse (Verfügung gemäss Art. 150 Abs. 6 VZV[^16])
+- e. \* Ausnahmebewilligung für Weiterbildungskurse (Verfügung gemäss Art. 150 Abs. 6 VZV[^17])
 
 <sup>3</sup> Wird an Stelle einer Verfügung gemäss den Absätzen 1 und 2 eine Verwarnung ausgesprochen, beträgt die Gebühr CHF 40. \*
 
@@ -217,11 +218,11 @@ beschliesst:
 
 ###### § 12 Änderung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung vom 19. Juni 2001[^17] über die Gebühren der Polizei Basel-Landschaft wird wie folgt geändert: ...[^18]
+<sup>1</sup> Die Verordnung vom 19. Juni 2001[^18] über die Gebühren der Polizei Basel-Landschaft wird wie folgt geändert: ...[^19]
 
 ###### § 13 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung vom 18. März 2003[^19] über die Gebühren der Motorfahrzeugkontrolle wird aufgehoben.
+<sup>1</sup> Die Verordnung vom 18. März 2003[^20] über die Gebühren der Motorfahrzeugkontrolle wird aufgehoben.
 
 ###### § 14 Inkrafttreten
 
@@ -356,6 +357,7 @@ GS 35.0356
 | 20.12.2016 | 01.07.2017 | § 11 Abs. 1, Bst. d. | geändert | GS 2016.082 |
 | 20.12.2016 | 01.07.2017 | § 11 Abs. 2 | eingefügt | GS 2016.082 |
 | 20.12.2016 | 01.07.2017 | § 11a | eingefügt | GS 2016.082 |
+| 02.06.2020 | 01.07.2020 | § 3 Abs. 1, Bst. e<sup>bis</sup>. | eingefügt | GS 2020.049 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -382,6 +384,7 @@ GS 35.0356
 | § 3 Abs. 1, Bst. c. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
 | § 3 Abs. 1, Bst. d. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
 | § 3 Abs. 1, Bst. e. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
+| § 3 Abs. 1, Bst. e<sup>bis</sup>. | 02.06.2020 | 01.07.2020 | eingefügt | GS 2020.049 |
 | § 3 Abs. 1, Bst. f. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
 | § 3 Abs. 1, Bst. g. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
 | § 3 Abs. 1, Bst. h. | 21.03.2006 | 01.04.2006 | geändert | GS 35.911 |
@@ -489,18 +492,19 @@ GS 35.0356
 [^2]: SGS 481
 [^3]: SGS 341
 [^4]: SGS 481
-[^5]: SGS 481
+[^5]: SR 818.101
 [^6]: SGS 481
-[^7]: Strassenverkehrsgesetz vom 19. Dezember 1958 (SVG; SR 741.01).
-[^8]: Verkehrszulassungverordnung vom 27. Oktober 1976 (VZV, SR 741.51).
+[^7]: SGS 481
+[^8]: Strassenverkehrsgesetz vom 19. Dezember 1958 (SVG; SR 741.01).
 [^9]: Verkehrszulassungverordnung vom 27. Oktober 1976 (VZV, SR 741.51).
 [^10]: Verkehrszulassungverordnung vom 27. Oktober 1976 (VZV, SR 741.51).
-[^11]: Verkehrsversicherungsverordnung vom 20. November 1959 (VVV, SR 741.31).
+[^11]: Verkehrszulassungverordnung vom 27. Oktober 1976 (VZV, SR 741.51).
 [^12]: Verkehrsversicherungsverordnung vom 20. November 1959 (VVV, SR 741.31).
-[^13]: Verkehrsversicherungsverordnung vom 20.November 1959 (VVV, SR 741.31).
-[^14]: Verkehrszulassungverordnung (VZV, SR 741.51).
-[^15]: Fahrlehrerverordnung (FV, SR 741.522).
-[^16]: Verkehrszulassungverordnung (VZV, SR 741.51).
-[^17]: GS 34.137, SGS 145.35
-[^18]: GS 35.361
-[^19]: GS 34.876, SGS 145.36
+[^13]: Verkehrsversicherungsverordnung vom 20. November 1959 (VVV, SR 741.31).
+[^14]: Verkehrsversicherungsverordnung vom 20.November 1959 (VVV, SR 741.31).
+[^15]: Verkehrszulassungverordnung (VZV, SR 741.51).
+[^16]: Fahrlehrerverordnung (FV, SR 741.522).
+[^17]: Verkehrszulassungverordnung (VZV, SR 741.51).
+[^18]: GS 34.137, SGS 145.35
+[^19]: GS 35.361
+[^20]: GS 34.876, SGS 145.36
