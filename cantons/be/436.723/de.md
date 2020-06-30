@@ -3,388 +3,190 @@ jurisdiction: "BE"
 number: "436.723"
 title: "Verordnung über die kirchlich-theologischen Maturitätsprüfungen des Kantons Bern"
 lang: "de"
-version: "1995-04-01"
-source: "https://www.lexfind.ch/tolv/113909/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/253701/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20990"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Verordnung über die kirchlich-theologischen Maturitätsprüfungen des Kantons Bern
 
-436.723
-
-Verordnung
-über die kirchlich-theologischen Maturitätsprüfungen des Kantons Bern
-vom 17.08.1988 (Stand 01.04.1995)
+vom 17.08.1988 (Stand 01.07.2020)
 
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 11 Absatz 2 des Gesetzes vom 7. Februar 1954 über die
-Universität1) ,
+
+gestützt auf Artikel 11 Absatz 2 des Gesetzes vom 7. Februar 1954 über die Universität[^1] ,
+
 auf Antrag der Erziehungsdirektion,
+
 beschliesst:
 
-1 Kirchlich-theologische Maturitätskommission
-Art. 1
-1
-Die Kirchlich-theologische Maturitätskommission (im weiteren Kommission
-genannt) ist Prüfungsbehörde für die kirchlich-theologischen Maturitätsprüfungen.
-2
+# 1 Kirchlich-theologische Maturitätskommission
 
-Die Kommission setzt sich aus vier von der Evangelisch-theologischen Fakultät vorgeschlagenen Vertreterinnen und Vertretern sowie einer Staatsvertreterin
-bzw. einem Staatsvertreter zusammen.
-3
+###### Art. 1
 
-Die Wahl der Mitglieder erfolgt durch die Erziehungsdirektion auf eine Amtsdauer von vier Jahren.
-4
+<sup>1</sup> Die Kirchlich-theologische Maturitätskommission (im weiteren Kommission genannt) ist Prüfungsbehörde für die kirchlich-theologischen Maturitätsprüfungen.
 
-Die Kommission konstituiert sich selbst.
+<sup>2</sup> Die Kommission setzt sich aus vier von der Evangelisch-theologischen Fakultät vorgeschlagenen Vertreterinnen und Vertretern sowie einer Staatsvertreterin bzw. einem Staatsvertreter zusammen.
 
-5
+<sup>3</sup> Die Wahl der Mitglieder erfolgt durch die Bildungs- und Kulturdirektion auf eine Amtsdauer von vier Jahren. \*
 
-Die Kommission kann für die Vorbereitung und die Durchführung der Prüfungen ihr nicht angehörende Expertinnen und Experten und in Ausnahmefällen
-dem Lehrkörper der Kirchlich-theologischen Schule Bern nicht angehörende
-Examinatorinnen und Examinatoren beiziehen.
-6
+<sup>4</sup> Die Kommission konstituiert sich selbst.
 
-Die Geschäftsführung wird von der Kommission selber besorgt. In besonderen Fällen kann das Sekretariat der kantonalen Maturitätskommission beansprucht werden; die Entschädigung hiefür beantragt die Kommission bei der
-Erziehungsdirektion.
+<sup>5</sup> Die Kommission kann für die Vorbereitung und die Durchführung der Prüfungen ihr nicht angehörende Expertinnen und Experten und in Ausnahmefällen dem Lehrkörper der Kirchlich-theologischen Schule Bern nicht angehörende Examinatorinnen und Examinatoren beiziehen.
 
-1)
+<sup>6</sup> Die Geschäftsführung wird von der Kommission selber besorgt. In besonderen Fällen kann das Sekretariat der kantonalen Maturitätskommission beansprucht werden; die Entschädigung hiefür beantragt die Kommission bei der Bildungs- und Kulturdirektion. \*
 
-Aufgehoben durch Änderung Gesetz über die Universität, BSG 436.11; BAG 11–11
-* Änderungstabellen am Schluss des Erlasses
-1988 d 194 | f 199
+<sup>7</sup> Für die Mitwirkung an den Prüfungen erhalten die Mitglieder der Kommission, die nicht dem Lehrkörper der Kirchlich-theologischen Schule Bern angehörenden Examinatorinnen und Examinatoren sowie die Expertinnen und Experten Entschädigungen, die auf Vorschlag der Kommission von der Bildungs- und Kulturdirektion festgesetzt werden. \*
 
-436.723
+# 2 Zulassung zur Prüfung
 
-2
+###### Art. 2
 
-7
+<sup>1</sup> Zur Prüfung wird zugelassen, wer die Kirchlich-theologische Schule Bern regelmässig besucht hat. \*
 
-Für die Mitwirkung an den Prüfungen erhalten die Mitglieder der Kommission,
-die nicht dem Lehrkörper der Kirchlich-theologischen Schule Bern angehörenden Examinatorinnen und Examinatoren sowie die Expertinnen und Experten
-Entschädigungen, die auf Vorschlag der Kommission von der Erziehungsdirektion festgesetzt werden.
+<sup>2</sup> Wer eine Prüfung nicht bestanden hat, kann diese einmal wiederholen, und zwar innerhalb von zwei Jahren, jedoch frühestens nach sechs Monaten.
 
-2 Zulassung zur Prüfung
-Art. 2
-1
-Zur Prüfung wird zugelassen, wer die Kirchlich-theologische Schule Bern regelmässig besucht hat. *
-2
+<sup>3</sup> Die Wiederholung der Prüfung kann wahlweise erfolgen
 
-Wer eine Prüfung nicht bestanden hat, kann diese einmal wiederholen, und
-zwar innerhalb von zwei Jahren, jedoch frühestens nach sechs Monaten.
-3
+- a ohne Repetition des Kurses der Kirchlich-theologischen Schule Bern,
+- b nach Repetition eines vollen zweijährigen Kurses der Kirchlich-theologischen Schule Bern oder mindestens seiner zweiten Hälfte.
 
-a
-b
+# 3 Die kirchlich-theologische Maturitätsprüfung
 
-Die Wiederholung der Prüfung kann wahlweise erfolgen
-ohne Repetition des Kurses der Kirchlich-theologischen Schule Bern,
-nach Repetition eines vollen zweijährigen Kurses der Kirchlich-theologischen Schule Bern oder mindestens seiner zweiten Hälfte.
+###### Art. 3 Durchführung
 
-3 Die kirchlich-theologische Maturitätsprüfung
-Art. 3
-Durchführung
-1
-Die kirchlich-theologische Maturitätsprüfung findet ordentlicherweise alle zwei
-Jahre im Herbst statt. Für Kandidatinnen und Kandidaten, die die Maturitätsprüfung wiederholen, kann auf Ende eines jeden Semesters eine Prüfung organisiert werden, und zwar unter Einhaltung einer dreimonatigen Anmeldefrist.
-2
+<sup>1</sup> Die kirchlich-theologische Maturitätsprüfung findet ordentlicherweise alle zwei Jahre im Herbst statt. Für Kandidatinnen und Kandidaten, die die Maturitätsprüfung wiederholen, kann auf Ende eines jeden Semesters eine Prüfung organisiert werden, und zwar unter Einhaltung einer dreimonatigen Anmeldefrist.
 
-Die Präsidentin bzw. der Präsident der Kommission bestimmt im Einvernehmen mit der Rektorin bzw. dem Rektor der Kirchlich-theologischen Schule Bern
-den Zeitpunkt der Prüfung, stellt den Prüfungsplan auf und trifft die für den ordentlichen Verlauf der Prüfung notwendigen Anordnungen.
-3
+<sup>2</sup> Die Präsidentin bzw. der Präsident der Kommission bestimmt im Einvernehmen mit der Rektorin bzw. dem Rektor der Kirchlich-theologischen Schule Bern den Zeitpunkt der Prüfung, stellt den Prüfungsplan auf und trifft die für den ordentlichen Verlauf der Prüfung notwendigen Anordnungen.
 
-Examinatorinnen bzw. Examinatoren sind ordentlicherweise die Fachlehrkräfte der Kirchlich-theologischen Schule Bern.
-4
+<sup>3</sup> Examinatorinnen bzw. Examinatoren sind ordentlicherweise die Fachlehrkräfte der Kirchlich-theologischen Schule Bern.
 
-Die Examinatorin bzw. der Examinator stellt die Aufgaben für die schriftliche
-Prüfung und bewertet die Prüfungsarbeiten, beides gemeinsam mit der Expertin bzw. dem Experten.
-5
+<sup>4</sup> Die Examinatorin bzw. der Examinator stellt die Aufgaben für die schriftliche Prüfung und bewertet die Prüfungsarbeiten, beides gemeinsam mit der Expertin bzw. dem Experten.
 
-Die mündliche Prüfung wird von der Examinatorin bzw. vom Examinator in
-Gegenwart einer Expertin bzw. eines Experten abgenommen.
+<sup>5</sup> Die mündliche Prüfung wird von der Examinatorin bzw. vom Examinator in Gegenwart einer Expertin bzw. eines Experten abgenommen.
 
-3
+<sup>6</sup> Behördevertreter und Lehrkräfte der Kirchlich-theologischen Schule Bern dürfen der mündlichen Prüfung beiwohnen. Weitere Bewilligungen kann die Präsidentin bzw. der Präsident der Kommission nach Anhören der Rektorin bzw. des Rektors erteilen.
 
-436.723
+<sup>7</sup> Im übrigen finden die Weisungen der kantonalen Maturitätskommission für die Durchführung der ordentlichen Maturitätsprüfungen sinngemäss Anwendung. \*
 
-6
+###### Art. 4 Umfang
 
-Behördevertreter und Lehrkräfte der Kirchlich-theologischen Schule Bern dürfen der mündlichen Prüfung beiwohnen. Weitere Bewilligungen kann die Präsidentin bzw. der Präsident der Kommission nach Anhören der Rektorin bzw. des
-Rektors erteilen.
-7
+<sup>1</sup> Die Prüfung soll ermitteln, ob die Kandidatin bzw. der Kandidat die Reife für das Studium der Theologie erlangt hat.
 
-Im übrigen finden die Weisungen der kantonalen Maturitätskommission für die
-Durchführung der ordentlichen Maturitätsprüfungen sinngemäss Anwendung. *
-Art. 4
-Umfang
-1
-Die Prüfung soll ermitteln, ob die Kandidatin bzw. der Kandidat die Reife für
-das Studium der Theologie erlangt hat.
-2
+<sup>2</sup> Die Prüfung erstreckt sich im wesentlichen auf den Stoff, der in der Kirchlich-theologischen Schule Bern unterrichtet wird.
 
-Die Prüfung erstreckt sich im wesentlichen auf den Stoff, der in der Kirchlich-theologischen Schule Bern unterrichtet wird.
-Art. 5
-Fächer
-1
-Als Maturitätsfächer gelten Deutsch, Französisch, Latein, Griechisch, Mathematik, Geschichte, Biologie, Zeichnen und Theologie.
-2
+###### Art. 5 Fächer
 
-In den Fächern Deutsch, Französisch und Griechisch wird schriftlich und
-mündlich geprüft, in Mathematik schriftlich, in Geschichte mündlich.
-3
+<sup>1</sup> Als Maturitätsfächer gelten Deutsch, Französisch, Latein, Griechisch, Mathematik, Geschichte, Biologie, Zeichnen und Theologie.
 
-Für den Aufsatz und die Mathematik werden vier, für die übrigen schriftlichen
-Prüfungen (Französisch und Griechisch) werden zwei Stunden eingeräumt. In
-den mündlichen Prüfungen wird jede Kandidatin und jeder Kandidat 20 Minuten
-geprüft, wobei für die Vorbereitungszeit je 20 Minuten zu gewähren sind. *
-Art. 6
-Noten
-1
-Die Leistungen in den unter Artikel 5 Absatz 1 genannten Maturitätsfächern
-sind mit ganzen oder halben Noten zu bewerten: 6 ist die höchste, 1 die niedrigste Note. Noten unter 4 bezeichnen ungenügende Leistungen.
-2
+<sup>2</sup> In den Fächern Deutsch, Französisch und Griechisch wird schriftlich und mündlich geprüft, in Mathematik schriftlich, in Geschichte mündlich.
 
-Die Erfahrungsnote eines Fachs ist das arithmetische Mittel der Zeugnisnoten
-der beiden letzten Semester. Kann sie nicht auf diese Weise ermittelt werden,
-so wird eine schulinterne Fachprüfung durchgeführt. Diese Prüfung wird vor
-Beginn der Maturitätsprüfung unter Verantwortung des Rektorats durch die zuständige Fachlehrerin bzw. durch den zuständigen Fachlehrer abgenommen.
-Die so ermittelten Erfahrungsnoten sind der Präsidentin bzw. dem Präsidenten
-der Kirchlich-theologischen Maturitätskommission schriftlich mitzuteilen. *
+<sup>3</sup> Für den Aufsatz und die Mathematik werden vier, für die übrigen schriftlichen Prüfungen (Französisch und Griechisch) werden zwei Stunden eingeräumt. In den mündlichen Prüfungen wird jede Kandidatin und jeder Kandidat 20 Minuten geprüft, wobei für die Vorbereitungszeit je 20 Minuten zu gewähren sind. \*
 
-436.723
+###### Art. 6 Noten
 
-4
+<sup>1</sup> Die Leistungen in den unter Artikel 5 Absatz 1 genannten Maturitätsfächern sind mit ganzen oder halben Noten zu bewerten: 6 ist die höchste, 1 die niedrigste Note. Noten unter 4 bezeichnen ungenügende Leistungen.
 
-3
+<sup>2</sup> Die Erfahrungsnote eines Fachs ist das arithmetische Mittel der Zeugnisnoten der beiden letzten Semester. Kann sie nicht auf diese Weise ermittelt werden, so wird eine schulinterne Fachprüfung durchgeführt. Diese Prüfung wird vor Beginn der Maturitätsprüfung unter Verantwortung des Rektorats durch die zuständige Fachlehrerin bzw. durch den zuständigen Fachlehrer abgenommen. Die so ermittelten Erfahrungsnoten sind der Präsidentin bzw. dem Präsidenten der Kirchlich-theologischen Maturitätskommission schriftlich mitzuteilen. \*
 
-Die Prüfungsnote ist die Gesamtbewertung der Leistung an der Prüfung in jedem Prüfungsfach; sie wird von der Examinatorin bzw. vom Examinator und
-von der Expertin bzw. vom Experten gemeinsam unter Wägung der verschiedenen Prüfungsteile als ganze oder halbe Zahl festgesetzt.
-4
+<sup>3</sup> Die Prüfungsnote ist die Gesamtbewertung der Leistung an der Prüfung in jedem Prüfungsfach; sie wird von der Examinatorin bzw. vom Examinator und von der Expertin bzw. vom Experten gemeinsam unter Wägung der verschiedenen Prüfungsteile als ganze oder halbe Zahl festgesetzt.
 
-Die Maturitätsnote wird in den Prüfungsfächern durch Mitteln von Erfahrungsnote und Prüfungsnote und anschliessendes Runden auf die nächstliegende
-ganze oder halbe Zahl bestimmt. Ergibt sich beim Runden eine viertelzahlige
-Note, so wird aufgerundet.
-5
+<sup>4</sup> Die Maturitätsnote wird in den Prüfungsfächern durch Mitteln von Erfahrungsnote und Prüfungsnote und anschliessendes Runden auf die nächstliegende ganze oder halbe Zahl bestimmt. Ergibt sich beim Runden eine viertelzahlige Note, so wird aufgerundet.
 
-In den Fächern Latein, Biologie, Zeichnen und Theologie wird die Erfahrungsnote der Kirchlich-theologischen Schule Bern als Maturitätsnote eingesetzt.
-Diese ist durch Runden der Erfahrungsnote auf die nächstliegende ganze oder
-halbe Zahl zu bestimmen. Ergibt sich beim Mitteln eine viertelzahlige Note, so
-wird nach der Richtung der letzten Erfahrungsnote gerundet.
-6
+<sup>5</sup> In den Fächern Latein, Biologie, Zeichnen und Theologie wird die Erfahrungsnote der Kirchlich-theologischen Schule Bern als Maturitätsnote eingesetzt. Diese ist durch Runden der Erfahrungsnote auf die nächstliegende ganze oder halbe Zahl zu bestimmen. Ergibt sich beim Mitteln eine viertelzahlige Note, so wird nach der Richtung der letzten Erfahrungsnote gerundet.
 
-Bei Wiederholung der Prüfung entfällt diese in denjenigen Prüfungsfächern, in
-welchen mindestens die Maturitätsnote 5 erreicht worden ist. Wird die Prüfung
-ohne Repetition der Kirchlich-theologischen Schule Bern wiederholt (gemäss
-Art. 2 Abs. 3 Bst.a), so gelten die bisherigen Erfahrungsnoten. Andernfalls gelten die neu erworbenen Erfahrungsnoten.
-Art. 7 *
-Bestehen der Prüfung
-1
-Die Punktezahl wird ermittelt durch die Zusammenzählung der Maturitätsnoten, wobei die Deutschnote doppelt gezählt wird.
-2
+<sup>6</sup> Bei Wiederholung der Prüfung entfällt diese in denjenigen Prüfungsfächern, in welchen mindestens die Maturitätsnote 5 erreicht worden ist. Wird die Prüfung ohne Repetition der Kirchlich-theologischen Schule Bern wiederholt (gemäss Art. 2 Abs. 3 Bst.a), so gelten die bisherigen Erfahrungsnoten. Andernfalls gelten die neu erworbenen Erfahrungsnoten.
 
-a
-b
-c
+###### Art. 7 \* Bestehen der Prüfung
 
-Die Prüfung ist bestanden, sofern
-mindestens die Punktzahl 40 erreicht ist;
-keine Note unter 2 und höchstens drei Noten unter 4 vorkommen;
-die Summe aller Notenabweichungen von 4 nach unten höchstens 2,5
-Punkte beträgt.
+<sup>1</sup> Die Punktezahl wird ermittelt durch die Zusammenzählung der Maturitätsnoten, wobei die Deutschnote doppelt gezählt wird.
 
-Art. 8
-Unregelmässigkeiten
-1
-Eine Prüfung, die nicht angetreten oder nicht beendigt wird, gilt als nicht bestanden, sofern nicht innert 5 Tagen nach Prüfungsbeginn bzw. nach dem
-Rücktritt von der Prüfung schriftlich bei der Präsidentin bzw. beim Präsidenten
-der Kommission zwingende Gründe (wie Krankheit, Unfall, höhere Gewalt)
-nachgewiesen werden können. Über die Gutheissung bzw. Ablehnung der Begründung entscheidet die Kommission.
+<sup>2</sup> Die Prüfung ist bestanden, sofern
 
-5
+- a mindestens die Punktzahl 40 erreicht ist;
+- b keine Note unter 2 und höchstens drei Noten unter 4 vorkommen;
+- c die Summe aller Notenabweichungen von 4 nach unten höchstens 2,5 Punkte beträgt.
 
-436.723
+###### Art. 8 Unregelmässigkeiten
 
-2
+<sup>1</sup> Eine Prüfung, die nicht angetreten oder nicht beendigt wird, gilt als nicht bestanden, sofern nicht innert 5 Tagen nach Prüfungsbeginn bzw. nach dem Rücktritt von der Prüfung schriftlich bei der Präsidentin bzw. beim Präsidenten der Kommission zwingende Gründe (wie Krankheit, Unfall, höhere Gewalt) nachgewiesen werden können. Über die Gutheissung bzw. Ablehnung der Begründung entscheidet die Kommission.
 
-Unkorrektes Verhalten einer Kandidatin bzw. eines Kandidaten, besonders die
-Benützung, Bereitstellung oder Vermittlung unerlaubter Hilfen, ist der Präsidentin bzw. dem Präsidenten der Kommission sofort zu melden. Sie bzw. er kann
-die Prüfung der Fehlbaren einstellen. Die Kommission kann in einem solchen
-Fall die ganze Prüfung als nicht bestanden erklären.
-Art. 9
-Protokoll
-1
-Die Prüfungsnoten werden je Fach und Kandidatin bzw. Kandidat schriftlich
-festgehalten. Examinatorin bzw. Examinator und Expertin bzw. Experte bestätigen unterschriftlich die Richtigkeit der Eintragung.
-2
+<sup>2</sup> Unkorrektes Verhalten einer Kandidatin bzw. eines Kandidaten, besonders die Benützung, Bereitstellung oder Vermittlung unerlaubter Hilfen, ist der Präsidentin bzw. dem Präsidenten der Kommission sofort zu melden. Sie bzw. er kann die Prüfung der Fehlbaren einstellen. Die Kommission kann in einem solchen Fall die ganze Prüfung als nicht bestanden erklären.
 
-Die Kommission führt ein Prüfungsprotokoll, das jede je Fach und Kandidatin
-bzw. Kandidat erteilte Note enthält und welches von der Kommissionspräsidentin bzw. vom -präsidenten sowie von der Sekretärin bzw. vom Sekretär unterzeichnet wird.
-3
+###### Art. 9 Protokoll
 
-Die im Prüfungsprotokoll festgehaltenen Ergebnisse werden der Kandidatin
-bzw. dem Kandidaten vom Rektorat im Namen der Kommission schriftlich und
-mit einer Rechtsmittelbelehrung eröffnet. *
+<sup>1</sup> Die Prüfungsnoten werden je Fach und Kandidatin bzw. Kandidat schriftlich festgehalten. Examinatorin bzw. Examinator und Expertin bzw. Experte bestätigen unterschriftlich die Richtigkeit der Eintragung.
 
-4 Das kirchlich-theologische Maturitätszeugnis
-Art. 10
-1
-Wer die Prüfung bestanden hat, erhält das kirchlich-theologische Maturitätszeugnis.
-2
+<sup>2</sup> Die Kommission führt ein Prüfungsprotokoll, das jede je Fach und Kandidatin bzw. Kandidat erteilte Note enthält und welches von der Kommissionspräsidentin bzw. vom -präsidenten sowie von der Sekretärin bzw. vom Sekretär unterzeichnet wird.
 
-a
+<sup>3</sup> Die im Prüfungsprotokoll festgehaltenen Ergebnisse werden der Kandidatin bzw. dem Kandidaten vom Rektorat im Namen der Kommission schriftlich und mit einer Rechtsmittelbelehrung eröffnet. \*
 
-Das Zeugnis enthält:
+# 4 Das kirchlich-theologische Maturitätszeugnis
 
-die Hauptaufschrift «Kanton Bern»; darunter den Vermerk «Kirchlich-theologisches Maturitätszeugnis»;
-b
-Name, Vorname, Heimatort (für Ausländerinnen und Ausländer die Staatsangehörigkeit und den Geburtsort) und das Geburtsdatum;
-c
-die Maturitätsnoten der einzelnen Fächer;
-d
-die Bemerkung, dass das Zeugnis aufgrund der vom Regierungsrat des
-Kantons Bern erlassenen Verordnung vom 17. August 1988 über die
-kirchlich-theologischen Maturitätsprüfungen ausgestellt worden ist, und
-dass es ausschliesslich die Hochschulreife für das Studium der Theologie
-bescheinigt.
-3
-Das Zeugnis wird von der Erziehungsdirektorin bzw. vom Erziehungsdirektor,
-der Kommissionspräsidentin bzw. dem -präsidenten und der Rektorin bzw. dem
-Rektor der Kirchlich-theologischen Schule Bern unterschrieben.
+###### Art. 10
 
-436.723
+<sup>1</sup> Wer die Prüfung bestanden hat, erhält das kirchlich-theologische Maturitätszeugnis.
 
-6
+<sup>2</sup> Das Zeugnis enthält:
 
-4
+- a die Hauptaufschrift «Kanton Bern»; darunter den Vermerk «Kirchlich-theologisches Maturitätszeugnis»;
+- b Name, Vorname, Heimatort (für Ausländerinnen und Ausländer die Staatsangehörigkeit und den Geburtsort) und das Geburtsdatum;
+- c die Maturitätsnoten der einzelnen Fächer;
+- d die Bemerkung, dass das Zeugnis aufgrund der vom Regierungsrat des Kantons Bern erlassenen Verordnung vom 17. August 1988 über die kirchlich-theologischen Maturitätsprüfungen ausgestellt worden ist, und dass es ausschliesslich die Hochschulreife für das Studium der Theologie bescheinigt.
 
-Die Anerkennung der kirchlich-theologischen Maturität bleibt den Hochschulen vorbehalten.
+<sup>3</sup> Das Zeugnis wird von der Erziehungsdirektorin bzw. vom Erziehungsdirektor, der Kommissionspräsidentin bzw. dem -präsidenten und der Rektorin bzw. dem Rektor der Kirchlich-theologischen Schule Bern unterschrieben.
 
-5 Beschwerde
-Art. 11 *
-1
-Gegen die Verfügungen der Maturitätskommission kann gemäss den Vorschriften über die Verwaltungsrechtspflege bei der Erziehungsdirektion als erster Instanz Beschwerde geführt werden.
-2
+<sup>4</sup> Die Anerkennung der kirchlich-theologischen Maturität bleibt den Hochschulen vorbehalten.
 
-Die Rüge der Unangemessenheit ist nicht zulässig.
+# 5 Beschwerde
 
-6 Schlussbestimmungen
-Art. 12
-1
-Diese Verordnung tritt auf den 1. August 1989 in Kraft und ersetzt das Reglement vom 5. September 1972 für die kirchlich-theologischen Maturitätsprüfungen des Kantons Bern.
+###### Art. 11 \*
 
-Bern, 17. August 1988
+<sup>1</sup> Gegen die Verfügungen der Maturitätskommission kann gemäss den Vorschriften über die Verwaltungsrechtspflege bei der Bildungs- und Kulturdirektion als erster Instanz Beschwerde geführt werden. \*
 
-Im Namen des Regierungsrates
-Der Präsident: Siegenthaler
-Der Staatsschreiber: Nuspliger
+<sup>2</sup> Die Rüge der Unangemessenheit ist nicht zulässig.
 
-7
+# 6 Schlussbestimmungen
 
-436.723
+###### Art. 12
+
+<sup>1</sup> Diese Verordnung tritt auf den 1. August 1989 in Kraft und ersetzt das Reglement vom 5. September 1972 für die kirchlich-theologischen Maturitätsprüfungen des Kantons Bern.
+
+Bern, 17. August 1988 Im Namen des Regierungsrates Der Präsident: Siegenthaler Der Staatsschreiber: Nuspliger
 
 Änderungstabelle - nach Beschluss
-Beschluss
-17.08.1988
-02.12.1922
-18.01.1995
-18.01.1995
-18.01.1995
-18.01.1995
-18.01.1995
-18.01.1995
 
-Inkrafttreten
-01.08.1989
-31.12.1992
-01.04.1995
-01.04.1995
-01.04.1995
-01.04.1995
-01.04.1995
-01.04.1995
-
-Element
-Erlass
-Art. 11
-Art. 2 Abs. 1
-Art. 3 Abs. 7
-Art. 5 Abs. 3
-Art. 6 Abs. 2
-Art. 7
-Art. 9 Abs. 3
-
-Änderung
-Erstfassung
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-
-BAG-Fundstelle
-1988 d 194 | f 199
-1992 d 440 | f 461
-95-14
-95-14
-95-14
-95-14
-95-14
-95-14
-
-436.723
-
-8
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 17.08.1988 | 01.08.1989 | Erlass | Erstfassung | 1988 d 194 \| f 199 |
+| 02.12.1922 | 31.12.1992 | Art. 11 | geändert | 1992 d 440 \| f 461 |
+| 18.01.1995 | 01.04.1995 | Art. 2 Abs. 1 | geändert | 95-14 |
+| 18.01.1995 | 01.04.1995 | Art. 3 Abs. 7 | eingefügt | 95-14 |
+| 18.01.1995 | 01.04.1995 | Art. 5 Abs. 3 | geändert | 95-14 |
+| 18.01.1995 | 01.04.1995 | Art. 6 Abs. 2 | geändert | 95-14 |
+| 18.01.1995 | 01.04.1995 | Art. 7 | geändert | 95-14 |
+| 18.01.1995 | 01.04.1995 | Art. 9 Abs. 3 | eingefügt | 95-14 |
+| 22.04.2020 | 01.07.2020 | Art. 1 Abs. 3 | geändert | 20-038 |
+| 22.04.2020 | 01.07.2020 | Art. 1 Abs. 6 | geändert | 20-038 |
+| 22.04.2020 | 01.07.2020 | Art. 1 Abs. 7 | geändert | 20-038 |
+| 22.04.2020 | 01.07.2020 | Art. 11 Abs. 1 | geändert | 20-038 |
 
 Änderungstabelle - nach Artikel
-Element
-Erlass
-Art. 2 Abs. 1
-Art. 3 Abs. 7
-Art. 5 Abs. 3
-Art. 6 Abs. 2
-Art. 7
-Art. 9 Abs. 3
-Art. 11
 
-Beschluss
-17.08.1988
-18.01.1995
-18.01.1995
-18.01.1995
-18.01.1995
-18.01.1995
-18.01.1995
-02.12.1922
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 17.08.1988 | 01.08.1989 | Erstfassung | 1988 d 194 \| f 199 |
+| Art. 1 Abs. 3 | 22.04.2020 | 01.07.2020 | geändert | 20-038 |
+| Art. 1 Abs. 6 | 22.04.2020 | 01.07.2020 | geändert | 20-038 |
+| Art. 1 Abs. 7 | 22.04.2020 | 01.07.2020 | geändert | 20-038 |
+| Art. 2 Abs. 1 | 18.01.1995 | 01.04.1995 | geändert | 95-14 |
+| Art. 3 Abs. 7 | 18.01.1995 | 01.04.1995 | eingefügt | 95-14 |
+| Art. 5 Abs. 3 | 18.01.1995 | 01.04.1995 | geändert | 95-14 |
+| Art. 6 Abs. 2 | 18.01.1995 | 01.04.1995 | geändert | 95-14 |
+| Art. 7 | 18.01.1995 | 01.04.1995 | geändert | 95-14 |
+| Art. 9 Abs. 3 | 18.01.1995 | 01.04.1995 | eingefügt | 95-14 |
+| Art. 11 | 02.12.1922 | 31.12.1992 | geändert | 1992 d 440 \| f 461 |
+| Art. 11 Abs. 1 | 22.04.2020 | 01.07.2020 | geändert | 20-038 |
 
-Inkrafttreten
-01.08.1989
-01.04.1995
-01.04.1995
-01.04.1995
-01.04.1995
-01.04.1995
-01.04.1995
-31.12.1992
-
-Änderung
-Erstfassung
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-
-BAG-Fundstelle
-1988 d 194 | f 199
-95-14
-95-14
-95-14
-95-14
-95-14
-95-14
-1992 d 440 | f 461
+[^1]: Aufgehoben durch Änderung Gesetz über die Universität, BSG 436.11; BAG 11–11
