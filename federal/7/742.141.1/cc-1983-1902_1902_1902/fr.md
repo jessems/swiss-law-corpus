@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1902_1902_1902"
 title: "Ordonnance du 23 novembre 1983 sur la construction et l'exploitation des chemins de fer (Ordonnance sur les chemins de fer, OCF)"
 short: "OCF"
 lang: "fr"
-version: "2019-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1902_1902_1902/20191201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1902_1902_1902-20191201-fr-pdf-a.pdf"
+version: "2020-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1902_1902_1902/20200701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1902_1902_1902-20200701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des chemins de fer
 742.141.1
 
 (Ordonnance sur les chemins de fer, OCF)
-du 23 novembre 1983 (Etat le 1er décembre 2019)
+du 23 novembre 1983 (Etat le 1er juillet 2020)
 
 Le Conseil fédéral suisse,
 vu les art. 17, al. 2, et 97 de la loi fédérale du 20 décembre 1957 sur les chemins
@@ -96,7 +96,6 @@ et construits de manière à pouvoir être exploités en toute sécurité et ent
 niques propres à mettre en œuvre le droit ferroviaire. Elles reprennent autant que
 possible des normes harmonisées au niveau européen.
 3 S’il n’est fait référence à aucune norme technique ou qu’il n’en existe aucune, il y a
-
 lieu d’appliquer les règles reconnues de la technique.
 4 Il y a aussi lieu de tenir compte de l’état de la technique si cela permet de réduire
 
@@ -237,8 +236,8 @@ ment d’un agrément de sécurité conformément à l’art. 8a LCdF doit satis
 point de vue du système de gestion de la sécurité, aux exigences de l’art. 9 de la
 directive (UE) 2016/79823 et de l’annexe II du règlement délégué (UE) 2018/76224.25
 1bis Si la demande satisfait en outre aux exigences de l’annexe I dudit règlement
-(UE), l’agrément de sécurité s’étend aux activités suivantes:
 
+(UE), l’agrément de sécurité s’étend aux activités suivantes:
 a.
 
 courses de maintenance sur sa propre infrastructure;
@@ -315,10 +314,10 @@ temps, notamment lorsque le type ou l’ampleur de l’exploitation changent con
 3 L’OFT statue sur la demande d’octroi ou de renouvellement du certificat de sécuri-
 
 té dans un délai de trois mois après réception de tous les documents requis.32
-4 Il révoque le certificat de sécurité s’il n’a pas été utilisé comme prévu au cours de
+4 Il retire le certificat de sécurité s’il n’a pas été utilisé comme prévu au cours de la
 
-la première année qui a suivi son octroi.
-Art. 5c33
+première année qui a suivi son octroi.33
+Art. 5c34
 
 Système de gestion de sécurité et certificats complémentaires
 
@@ -326,18 +325,16 @@ Système de gestion de sécurité et certificats complémentaires
 
 LCdF, le requérant doit garantir que les prescriptions sont respectées et que tous les
 risques inhérents à l’exploitation sont contrôlés et gérés.
-2 Le requérant doit fournir des certificats complémentaires s’il ne montre pas com-
-
-ment son système de gestion de sécurité satisfait aux exigences visées à l’art. 5a, al.
+2 Le requérant doit fournir des certificats complémentaires s’il ne montre pas comment son système de gestion de sécurité satisfait aux exigences visées à l’art. 5a, al.
 1, ou 5b, al. 1.
-Art. 5d34
+
+Art. 5d35
 
 Allègements
 
 1 Une entreprise ferroviaire peut déposer une demande commune d’octroi ou de
 
 renouvellement d’un agrément de sécurité et d’un certificat de sécurité et attester en
-même temps que les exigences sont respectées, à condition que le certificat de sécurité soit valable uniquement pour le transport ferroviaire sur sa propre infrastructure.
 27
 28
 29
@@ -347,6 +344,7 @@ même temps que les exigences sont respectées, à condition que le certificat d
 32
 33
 34
+35
 
 Introduit par le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1659).
@@ -359,6 +357,8 @@ Nouvelle teneur selon le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er
 (RO 2019 3571).
 Nouvelle teneur selon le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er déc. 2019
 (RO 2019 3571).
+Nouvelle teneur selon le ch. I 5 de l’O du 13 mai 2020 sur l’organisation de
+l’infrastructure ferroviaire, en vigueur depuis le 1er juil. 2020 (RO 2020 1915).
 Introduit par le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1659, 2014 487).
 Introduit par le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013
@@ -370,6 +370,7 @@ Introduit par le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2
 
 Chemins de fer
 
+même temps que les exigences sont respectées, à condition que le certificat de sécurité soit valable uniquement pour le transport ferroviaire sur sa propre infrastructure.
 2 Un utilisateur de voies de raccordement peut franchir le point de raccordement sans
 
 disposer d’un certificat de sécurité, si les conditions suivantes sont remplies:
@@ -382,9 +383,9 @@ b.
 
 le gestionnaire d’infrastructure a confirmé que le parcours situé entre la voie
 de raccordement et la voie de gare utilisée dispose d’une protection absolue
-contre les prises en écharpe par rapport aux itinéraires de trains possibles.35
+contre les prises en écharpe par rapport aux itinéraires de trains possibles.36
 
-Art. 5e36
+Art. 5e37
 
 Procédure de l’OFT
 
@@ -392,15 +393,15 @@ La procédure de l’OFT relative à l’octroi et au renouvellement est régie:
 a.
 
 pour l’agrément de sécurité des gestionnaires d’infrastructure: par l’art. 12 de
-la directive (UE) 2016/79837;
+la directive (UE) 2016/79838;
 
 b.
 
 pour le certificat de sécurité des entreprises de transport ferroviaire: par
 l’art. 10 de la directive (UE) 2016/798 ainsi que par l’art. 6 et par l’annexe II
-du règlement d’exécution (UE) 2018/76338.
+du règlement d’exécution (UE) 2018/76339.
 
-Art. 5f39
+Art. 5f40
 
 Agréments et certificats de sécurité européens et étrangers
 
@@ -409,15 +410,14 @@ Agréments et certificats de sécurité européens et étrangers
 l’Agence de l’Union européenne pour les chemins de fer (ERA), l’OFT peut renoncer à vérifier le respect des exigences, pour autant que ledit certificat atteste ce
 respect.
 2 L’OFT peut reconnaître les agréments et les certificats de sécurité étrangers sur les
-
 tronçons limitrophes et pour les courses sur ceux-ci, même sans accord bilatéral
 relatif à la reconnaissance mutuelle de tels agréments et certificats.
 
-35
 36
 37
 38
 39
+40
 
 6
 
@@ -432,7 +432,7 @@ ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3571
 
 O sur les chemins de fer
 
-Art. 5g40
+Art. 5g41
 
 742.141.1
 
@@ -440,8 +440,8 @@ Rapport annuel des entreprises ferroviaires
 
 Chaque année, les entreprises ferroviaires présentent à l’OFT, avant le 1er juin, un
 rapport sur l’année civile précédente contenant les indications visées à l’art. 9, par. 4,
-de la directive 2004/49/CE41 et à l’art. 9, par. 1, du règlement (CE) no 352/200942.
-Art. 5h43
+de la directive 2004/49/CE42 et à l’art. 9, par. 1, du règlement (CE) no 352/200943.
+Art. 5h44
 
 Rapport de sécurité de l’OFT
 
@@ -450,8 +450,8 @@ Rapport de sécurité de l’OFT
 surveillance.
 2 Ce rapport doit contenir au moins les informations visées à l’art. 18 de la directive
 
-2004/49/CE44.
-Art. 5i45
+2004/49/CE45.
+Art. 5i46
 
 Répertoire des véhicules admis
 
@@ -459,24 +459,22 @@ Répertoire des véhicules admis
 
 admis conformément à l’art. 17a LCdF les données de leurs véhicules définies
 comme obligatoires au ch. I de l’annexe de la décision de la commission
-2011/107/UE46.
-2 Ils peuvent inscrire au répertoire les autres données prévues au ch. I de ladite an-
-
-nexe.
+2011/107/UE47.
+2 Ils peuvent inscrire au répertoire les autres données prévues au ch. I de ladite annexe.
 3 Les droits d’accès sont régis par le ch. 3.3 de ladite annexe.
 4 Il n’y a pas lieu d’inscrire au répertoire les véhicules de service (art. 57):
 
-40
 41
-
 42
 
 43
+
 44
 45
 46
-
 47
+
+48
 
 a.
 
@@ -484,7 +482,7 @@ aptes à circuler aussi bien sur les rails que sur les routes (véhicules railro
 
 b.
 
-enraillables et déraillables.47
+enraillables et déraillables.48
 
 Introduit par le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1659).
@@ -511,7 +509,7 @@ Introduit par le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er juil. 
 7
 
 742.141.1
-Art. 5ibis 48
+Art. 5ibis 49
 
 Chemins de fer
 
@@ -519,14 +517,14 @@ Maintenance des véhicules
 
 La personne responsable de la maintenance des véhicules conformément à l’art. 17b
 LCdF doit exploiter un système de maintenance qui satisfait aux exigences de
-l’art. 14, par. 2 et 3, et de l’annexe III de la directive (UE) 2016/79849.
-Art. 5j50
+l’art. 14, par. 2 et 3, et de l’annexe III de la directive (UE) 2016/79850.
+Art. 5j51
 
 Maintenance des wagons
 
 1 La personne responsable de la maintenance de wagons conformément à l’art. 17b
 
-LCdF doit être certifiée conformément au règlement (UE) no 445/201151 lorsque:
+LCdF doit être certifiée conformément au règlement (UE) no 445/201152 lorsque:
 a.
 
 les wagons circulent sur des tronçons interopérables, ou
@@ -540,19 +538,19 @@ maintenance des wagons.
 
 aux exigences est tenue d’en informer l’organisme de certification. L’organisme de
 certification informe sans délai l’OFT des mesures qu’il a prises.
-Art. 5k52
+Art. 5k53
 
 Processus de contrôle
 
 Les entreprises ferroviaires et les personnes responsables de la maintenance des
 véhicules sont soumises aux obligations liées au processus de contrôle visées aux
-art. 3 à 5 et dans l’annexe du règlement (UE) no 1078/201253.
+art. 3 à 5 et dans l’annexe du règlement (UE) no 1078/201254.
 
 Section 3
 
-Planification, construction et exploitation54
+Planification, construction et exploitation55
 
-Art. 655
+Art. 656
 
 Approbation des plans de constructions et d’installations
 
@@ -560,16 +558,16 @@ Approbation des plans de constructions et d’installations
 
 principalement à la construction et à l’exploitation d’un chemin de fer (installations
 
-48
 49
 50
 51
-
 52
-53
 
+53
 54
+
 55
+56
 
 8
 
@@ -596,22 +594,22 @@ O sur les chemins de fer
 742.141.1
 
 ferroviaires) sont soumis à la procédure d’approbation selon l’art. 18 LCdF. La
-procédure d’approbation des plans est régie par l’OPAPIF56.57
+procédure d’approbation des plans est régie par l’OPAPIF57.58
 2 En approuvant les plans, l’OFT constate que les documents approuvés permettent
 
 de construire les ouvrages et les installations conformément aux prescriptions.
 3 L’OFT peut contrôler lui-même les documents ou les faire contrôler par des spécia-
 
-listes compétents et indépendants (experts), ou encore exiger du requérant des attestations et des rapports d’examen d’experts.58
+listes compétents et indépendants (experts), ou encore exiger du requérant des attestations et des rapports d’examen d’experts.59
 4 Il peut, en approuvant les plans, déterminer les ouvrages, les installations ou les
 
 parties de ceux-ci pour lesquels des dossiers de sécurité selon l’art. 8a devront être
-remis.59
-5 …60
+remis.60
+5 ...61
 6 L’approbation des plans, des ouvrages et installations a valeur d’autorisation de
 
 construire.
-Art. 6a61
+Art. 6a62
 
 Décisions incidentes relatives aux véhicules
 
@@ -625,7 +623,7 @@ b.
 
 d’autres aspects du véhicule dont peut dépendre l’homologation de série.
 
-Art. 6b62
+Art. 6b63
 
 Courses d’essai
 
@@ -634,13 +632,13 @@ Courses d’essai
 autant que celles-ci soient nécessaires à l’octroi de l’autorisation d’exploiter et que le
 requérant prouve à l’OFT que la sécurité est garantie.
 
-56
 57
 58
 59
 60
 61
 62
+63
 
 RS 742.142.1
 Nouvelle teneur selon le ch. I de l’O du 19 sept. 2014, en vigueur depuis le 1er nov. 2014
@@ -661,11 +659,10 @@ Introduit par le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er déc. 2
 
 Chemins de fer
 
-2 Pour les courses d’essai, les gestionnaires d’infrastructure sont soumis aux obliga-
+2 Pour les courses d’essai, les gestionnaires d’infrastructure sont soumis aux obligations visées aux art. 21, par. 3 à 5, de la directive (UE) 2016/79764 et 6 du règlement
+d’exécution (UE) 2018/54565.
 
-tions visées aux art. 21, par. 3 à 5, de la directive (UE) 2016/79763 et 6 du règlement
-d’exécution (UE) 2018/54564.
-Art. 765
+Art. 766
 
 Homologation de série
 
@@ -673,22 +670,18 @@ Homologation de série
 
 déposée si elle simplifie les procédures d’autorisation.
 2 Dans la mesure où, dans le cadre d’une procédure d’approbation des plans ou
-
 d’autorisation d’exploiter, le requérant dispose des homologations de série pour
 l’objet ou des parties de l’objet de la demande et qu’il en déclare la conformité de
 type, l’OFT considère que la partie homologuée de l’objet de la demande satisfait
 aux exigences en vigueur au moment de l’octroi de l’homologation de série.
-3 Dans
-
-le cadre de la procédure d’approbation des plans ou d’autorisation
+3 Dans le cadre de la procédure d’approbation des plans ou d’autorisation
 d’exploiter, le requérant doit démontrer que l’homologation de série est applicable à
 l’exploitation prévue ou aux conditions d’utilisation prévues.
-
 4 La déclaration de conformité des véhicules prévus pour être utilisés sur des tron-
 
 çons interopérables (art. 15a, al. 1) est régie par l’art. 15 de la directive (UE)
-2016/79766 et par l’annexe VI du règlement d’exécution (UE) 2019/25067.68
-Art. 869
+2016/79767 et par l’annexe VI du règlement d’exécution (UE) 2019/25068.69
+Art. 870
 
 Autorisation d’exploiter
 
@@ -696,16 +689,16 @@ Autorisation d’exploiter
 
 mise en service:
 
-63
-
 64
 
 65
+
 66
 67
-
 68
+
 69
+70
 
 10
 
@@ -742,10 +735,8 @@ O sur les chemins de fer
 742.141.1
 
 2 Dans les autres cas, l’OFT décide lors de l’approbation des plans si la mise en
-
 service requiert une autorisation d’exploiter.
 3 Si une autorisation d’exploiter est requise, l’entreprise ferroviaire doit présenter à
-
 l’OFT un dossier de sécurité conformément à l’art. 8a.
 4 Après examen du dossier de sécurité, l’OFT octroie l’autorisation d’exploiter si les
 
@@ -759,16 +750,15 @@ expert.
 
 trôle le personnel nécessaire à l’examen et aux essais, ainsi que le matériel et les
 plans, et leur fournit tous les renseignements utiles.
-7 L’OFT édicte pour les installations ferroviaires des directives sur le type, les carac-
+7 L’OFT édicte pour les installations ferroviaires des directives sur le type, les caractéristiques, le contenu et le nombre de documents à présenter.
 
-téristiques, le contenu et le nombre de documents à présenter.
-Art. 8a70
+Art. 8a71
 
 Dossier de sécurité
 
 1 Le dossier de sécurité conformément à l’art. 18w, al. 2, LCdF, doit être établi et
 
-signé par des spécialistes.71
+signé par des spécialistes.72
 2 L’OFT vérifie si le dossier de sécurité est complet. Sur cette base, il contrôle éga-
 
 lement si les mesures décrites dans le rapport de sécurité ont été exécutées.
@@ -781,8 +771,8 @@ l’installation.
 
 générale que des examens soient effectués par des experts. Il renonce à ces examens
 notamment lorsque ceux-ci ne contribuent pas à éviter les erreurs qui ont des effets
-sur la sécurité.72
-Art. 8b73
+sur la sécurité.73
+Art. 8b74
 
 Rapport de sécurité de l’entreprise ferroviaire
 
@@ -793,10 +783,10 @@ pour tous les autres changements significatifs du système ferroviaire.
 2 Le rapport de sécurité repose sur une analyse de sécurité qui détermine les risques
 
 qu’un projet peut présenter pour la construction et l’exploitation; cela étant, il y a
-70
 71
 72
 73
+74
 
 Introduit par le ch. I de l’O du 12 avril 2000, en vigueur depuis le 1er mai 2000
 (RO 2000 1386).
@@ -820,20 +810,20 @@ de son environnement qui sont déterminants pour la sécurité.
 ficatif (art. 8c, al. 1) et présente les mesures qui permettent de remédier aux risques,
 d’assurer que le projet satisfera aux prescriptions et d’établir le dossier de sécurité
 (art. 8a).
-Art. 8c74
+Art. 8c75
 
 Changements significatifs
 
 1 Lors de projets innovants ou complexes à haute importance pour la sécurité (chan-
 
 gements significatifs), l’entreprise ferroviaire réalise le processus de gestion des
-risques conformément à l’annexe I du règlement (CE) no 352/200975, excepté les ch.
-2.5.1 et 2.5.4 à 2.5.7, et à l’annexe du règlement d’exécution (UE) 2015/113676.77
+risques conformément à l’annexe I du règlement (CE) no 352/200976, excepté les ch.
+2.5.1 et 2.5.4 à 2.5.7, et à l’annexe du règlement d’exécution (UE) 2015/113677.78
 2 Il incombe à un organisme d’évaluation des risques d’examiner, dans un rapport
 
 d’évaluation de la sécurité, l’application réglementaire du processus de gestion des
 risques et de ses résultats.
-Art. 8d78
+Art. 8d79
 
 Vérification par l’OFT
 
@@ -845,7 +835,7 @@ sécurité.
 
 2 L’OFT vérifie les rapports par sondage en fonction des risques.
 
-Art. 979
+Art. 980
 
 Surveillance
 
@@ -860,13 +850,13 @@ tises si son activité de surveillance le requiert.
 de son activité de surveillance, exécuter ou ordonner des investigations en matière de
 technique et d’exploitation afin d’en élucider les causes et les circonstances. La
 
-74
 75
 76
-
 77
+
 78
 79
+80
 
 12
 
@@ -888,11 +878,10 @@ O sur les chemins de fer
 742.141.1
 
 compétence du service d’enquête en cas d’accidents visé à l’art. 15a LCdF est réservée.
-4 Si une entreprise ferroviaire est titulaire d’un certificat de sécurité ou d’un agré-
+4 Si une entreprise ferroviaire est titulaire d’un certificat de sécurité ou d’un agrément de sécurité, l’OFT applique, lors de la surveillance, le règlement délégué (UE)
+2018/76181.82
 
-ment de sécurité, l’OFT applique, lors de la surveillance, le règlement délégué (UE)
-2018/76180.81
-Art. 1082
+Art. 1083
 
 Responsabilité
 
@@ -900,12 +889,9 @@ Responsabilité
 
 tion en bonne et due forme, de l’exploitation en toute sécurité et de l’entretien des
 ouvrages, des installations et des véhicules.
-2 Elles sont tenues d’adapter les ouvrages, les installations et les véhicules aux nou-
-
-velles connaissances, au nouveau contexte ou aux nouvelles dispositions si la sécurité l’exige.
+2 Elles sont tenues d’adapter les ouvrages, les installations et les véhicules aux nouvelles connaissances, au nouveau contexte ou aux nouvelles dispositions si la sécurité l’exige.
 3 Elles veillent à ce que leurs ouvrages, leurs installations et leurs véhicules soient
-
-conçus de manière optimisée en matière d’énergie ainsi qu’à une exploitation efficace au plan énergétique.83
+conçus de manière optimisée en matière d’énergie ainsi qu’à une exploitation efficace au plan énergétique.84
 4 S’agissant des installations électriques, l’exploitant au sens de l’art. 46 se substitue
 
 à l’entreprise.
@@ -916,23 +902,23 @@ Organisation de l’exploitation
 L’organisation de l’exploitation et la dotation en personnel doivent correspondre aux
 caractéristiques du chemin de fer, aux particularités des installations et des véhicules
 et tenir compte notamment des exigences que pose l’entretien.
-Art. 11a84
+Art. 11a85
 
 Règles de circulation
 
 1 L’OFT édicte les règles de circulation. Ce faisant, il tient également compte des
 
-exigences spécifiques aux voies de raccordement.85
+exigences spécifiques aux voies de raccordement.86
 2 Pour faciliter le trafic international, il peut déclarer que les règles de circulation de
 
 l’État limitrophe sont applicables sur des tronçons courts et proches de la frontière.
-80
-
 81
+
 82
 83
 84
 85
+86
 
 Règlement délégué (UE) 2018/761 de la Commission du 16 février 2018 établissant des
 méthodes de sécurité communes aux fins de la surveillance exercée par les autorités nationales de sécurité après la délivrance d’un certificat de sécurité unique ou d’un agrément de
@@ -952,7 +938,7 @@ Nouvelle teneur selon l’annexe ch. II 5 de l’O du 25 mai 2016 sur le transpo
 13
 
 742.141.1
-Art. 1286
+Art. 1287
 
 Chemins de fer
 
@@ -964,7 +950,7 @@ l’entretien. Elles veillent à ce que ces prescriptions soient praticables et 
 2 Elles mettent les prescriptions d’exploitation à disposition de l’OFT suffisamment
 
 tôt, en règle générale trois mois avant la date d’entrée en vigueur prévue, à titre de
-base en vue de son activité de surveillance.87 Les prescriptions d’exploitation qui
+base en vue de son activité de surveillance.88 Les prescriptions d’exploitation qui
 divergent des prescriptions de circulation édictées par l’OFT en vertu de l’art. 17, al.
 3, LCdF doivent être soumises à l’OFT pour approbation au moins trois mois avant
 la date d’entrée en vigueur prévue.
@@ -1016,17 +1002,17 @@ la compatibilité électromagnétique.
 
 5 L’OFT veille à assurer l’unité des prescriptions d’exploitation ferroviaire.
 
-Art. 12a88
+Art. 12a89
 
 Vérifications préalables à l’utilisation d’un véhicule
 
 Avant l’utilisation d’un véhicule, les entreprises de transport ferroviaire et les gestionnaires d’infrastructure effectuent les vérifications visées à l’art. 23, par. 1 et 2, de
-la directive (UE) 2016/79789.
+la directive (UE) 2016/79790.
 
-86
 87
 88
 89
+90
 
 14
 
@@ -1040,7 +1026,7 @@ Cf. note de bas de page relative à l’art. 7, al. 4.
 
 O sur les chemins de fer
 
-Art. 12abis 90
+Art. 12abis 91
 
 742.141.1
 
@@ -1066,7 +1052,7 @@ d.
 la protection des marchandises contre les dommages et le déplacement de la
 charge.
 
-Art. 12b91
+Art. 12b92
 
 Traitement des données par l’OFT
 
@@ -1078,7 +1064,7 @@ viaires les données liées aux tronçons visées à l’annexe 3.
 à ce titre, être transmises à d’autres services de la Confédération ou des cantons.
 Art. 13
 
-Principes d’entretien92
+Principes d’entretien93
 
 1 L’entretien et le renouvellement des ouvrages, installations et véhicules devront
 
@@ -1093,21 +1079,20 @@ b.
 
 les agents responsables soient constamment au courant de l’état des ouvrages, des installations et des véhicules.
 
-3 L’entretien sera planifié; on prescrira des processus de travail et on établira des ins-
+3 L’entretien sera planifié; on prescrira des processus de travail et on établira des instructions.
 
-tructions.
-Art. 1493
+Art. 1494
 
 Personnel chargé de la planification, de la construction, de
 l’exploitation et de l’entretien
 
 1 La planification, la construction, l’exploitation et l’entretien ne sont confiés qu’à un
-personnel formé à cet effet.
 
-90
+personnel formé à cet effet.
 91
 92
 93
+94
 
 Anciennement art. 12a. Introduit par le ch. I de l’O du 25 nov. 1998, en vigueur depuis le
 1er janv. 1999 (RO 1999 1083).
@@ -1144,14 +1129,14 @@ Rapports sur l’exploitation et l’entretien
 
 tions et véhicules. Le Département fédéral de l’environnement, des transports, de
 l’énergie et de la communication (DETEC) indique les rapports périodiques à fournir
-à l’OFT.94
+à l’OFT.95
 1bis Les entreprises ferroviaires informent dans un délai de 30 jours le service cantonal chargé de la surveillance de la mensuration officielle de toute modification
-rendant nécessaire une mise à jour de la mensuration officielle.95
+rendant nécessaire une mise à jour de la mensuration officielle.96
 2 Pour le reste, l’ordonnance du 17 décembre 2014 sur les enquêtes de sécurité en cas
 
-d’incident dans le domaine des transports96 est applicable.97
+d’incident dans le domaine des transports97 est applicable.98
 
-Chapitre 1a98 Interopérabilité
+Chapitre 1a99 Interopérabilité
 Section 1
 Dispositions générales
 Art. 15a
@@ -1164,11 +1149,11 @@ Champ d’application
 cations, aux renouvellements et à l’exploitation:
 a.
 
-94
 95
 96
 97
 98
+99
 
 16
 
@@ -1188,7 +1173,7 @@ O sur les chemins de fer
 
 742.141.1
 
-b.99 des véhicules utilisés sur les tronçons interopérables, à l’exception des véhicules spéciaux (art. 56 à 58).
+b.100 des véhicules utilisés sur les tronçons interopérables, à l’exception des véhicules spéciaux (art. 56 à 58).
 2 Pour les tronçons interopérables ne faisant pas partie du réseau principal interopérable conformément à l’annexe 6, il suffit d’attester le respect des spécifications
 techniques d’interopérabilité (STI) dans la mesure nécessaire pour garantir la circulation de véhicules qui y satisfont. L’OFT édicte des directives sur l’attestation en
 question.
@@ -1203,7 +1188,7 @@ Exigences essentielles, dispositions d’exécution techniques
 1 Les exigences essentielles auxquelles doivent satisfaire le système ferroviaire, les
 
 sous-systèmes et les constituants d’interopérabilité y compris leurs interfaces sont
-régies par l’annexe III de la directive (UE) 2016/797100.101
+régies par l’annexe III de la directive (UE) 2016/797101.102
 2 Les
 
 STI énumérées à l’annexe 7 sont considérées comme des dispositions
@@ -1212,14 +1197,14 @@ d’exécution techniques.
 3 Dans la mesure où il n’y a pas de cas spécial ni de dérogations aux STI, les STI
 
 priment sur les autres dispositions de l’OCF.
-Art. 15c102
+Art. 15c103
 
 Mise en service des sous-systèmes
 (art. 23c, al. 1, LCdF)
 
 Les nouveaux sous-systèmes des domaines de l’infrastructure, de l’énergie, du
 contrôle-commande, de la signalisation et des véhicules (sous-systèmes de nature
-structurelle conformément à l’annexe II de la directive [UE] 2016/797103) ne peuvent
+structurelle conformément à l’annexe II de la directive [UE] 2016/797104) ne peuvent
 être mis en exploitation que si l’OFT a délivré une autorisation d’exploiter
 l’installation ferroviaire ou le véhicule dont ils font partie.
 Art. 15d
@@ -1232,11 +1217,11 @@ Modifications
 d’exploiter notamment lors de changements significatifs et lors d’équipements
 touchant le réseau principal interopérable visé à l’annexe 6.
 
-99
 100
 101
 102
 103
+104
 
 Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er juil. 2016
 (RO 2015 4961).
@@ -1254,8 +1239,8 @@ Cf. note de bas de page relative à l’art. 7, al. 4.
 Chemins de fer
 
 2 La modification d’un véhicule requiert une autorisation d’exploiter, pour autant que
+l’art. 21, par. 12, de la directive (UE) 2016/797105 le prévoie.106
 
-l’art. 21, par. 12, de la directive (UE) 2016/797104 le prévoie.105
 Art. 15e
 
 Dérogations aux STI
@@ -1264,11 +1249,11 @@ Dérogations aux STI
 1 Les constructions, les équipements et les renouvellements sont soumis aux STI s’il
 
 n’y a pas de raison de déroger à celles-ci conformément à l’art. 7 de la directive (UE)
-2016/797106.107
+2016/797107.108
 2 Sur demande, l’OFT peut admettre des dérogations à certaines exigences des STI
 
-dans les cas visés à l’art. 7, par. 1, de la directive (UE) 2016/797.108
-3 …109
+dans les cas visés à l’art. 7, par. 1, de la directive (UE) 2016/797.109
+3 ...110
 4 S’agissant des véhicules, l’OFT peut aussi admettre des dérogations aux STI si
 
 elles ne sont pas requises pour l’utilisation sur des tronçons interopérables et si le
@@ -1278,28 +1263,34 @@ Art. 15f
 Registre de l’infrastructure
 (art. 23l LCdF)
 
-1 L’OFT
-
-tient un registre des informations requises pour la circulation sur
+1 L’OFT tient un registre des informations requises pour la circulation sur
 l’infrastructure et qui satisfait aux exigences de l’annexe de la décision d’exécution
-2014/880/UE110 (registre de l’infrastructure).111
-
+2014/880/UE111 (registre de l’infrastructure).112
 2 Les gestionnaires d’infrastructure sont tenus d’inscrire dans le registre de l’infra-
 
 structure les indications requises pour l’accès au réseau.
 3 L’OFT édicte des directives sur la tenue du registre. Il peut déléguer des activités
 
 liées au registre de l’infrastructure à des tiers.
+Art. 15g
 
-104
+Registre européen des types de véhicules ferroviaires autorisés
+(art. 23l LCdF)
+
+1 L’OFT fournit au registre européen des types de véhicules ferroviaires autorisés les
+
+données visées à l’annexe II de la décision d’exécution 2011/665/UE113 dans les
+délais indiqués à l’annexe I de ladite décision d’exécution.114
+
 105
 106
 107
 108
 109
 110
-
 111
+
+112
 
 18
 
@@ -1320,20 +1311,11 @@ Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1e
 
 O sur les chemins de fer
 
-Art. 15g
-
 742.141.1
 
-Registre européen des types de véhicules ferroviaires autorisés
-(art. 23l LCdF)
-
-1 L’OFT fournit au registre européen des types de véhicules ferroviaires autorisés les
-
-données visées à l’annexe II de la décision d’exécution 2011/665/UE112 dans les
-délais indiqués à l’annexe I de ladite décision d’exécution.113
 2 Le registre est accessible aux autorités nationales de sécurité et à l’ERA. Il est
 
-rendu accessible au public dès que l’ERA a validé les données.114
+rendu accessible au public dès que l’ERA a validé les données.115
 
 Section 2
 
@@ -1342,7 +1324,7 @@ Autorisation d’exploiter
 Art. 15h
 
 Attestations requises
-(art. 23c, al. 2, LCdF)115
+(art. 23c, al. 2, LCdF)116
 
 L’entreprise ferroviaire joint à sa demande d’autorisation d’exploiter:
 a.
@@ -1357,7 +1339,7 @@ autres prescriptions déterminantes.
 Art. 15i
 
 Dossier de sécurité de l’infrastructure
-(art. 23c, al. 4, LCdF)116
+(art. 23c, al. 4, LCdF)117
 
 1 Pour attester la sécurité du projet et sa conformité aux prescriptions, l’entreprise
 
@@ -1376,12 +1358,22 @@ l’attestation selon laquelle la réalisation du projet est conforme aux prescr
 
 2 L’OFT peut exiger d’autres documents pour attester le respect des prescriptions.
 
-112
+Art. 15ibis 118 Dossier de sécurité des véhicules
+(art. 23c, al. 4, LCdF)
 
+Pour attester la sécurité du projet et sa conformité aux prescriptions, l’entreprise
+ferroviaire fournit les documents visés à l’art. 21, par. 3, de la directive
+(UE) 2016/797119 ainsi qu’aux art. 28 à 30 et à l’annexe 1 du règlement d’exécution
+(UE) 2018/545120.
 113
+
 114
 115
 116
+117
+118
+119
+120
 
 Décision d’exécution 2011/665/UE de la Commission du 4 octobre 2011 relative au
 registre européen des types de véhicules ferroviaires autorisés, JO L 264 du 8.10.2011,
@@ -1395,21 +1387,17 @@ Nouvelle teneur selon le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er
 (RO 2019 3571).
 Nouvelle teneur selon le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er déc. 2019
 (RO 2019 3571).
+Introduit par le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er déc. 2019
+(RO 2019 3571).
+Cf. note de bas de page relative à l’art. 7, al. 4.
+Cf. note de bas de page relative à l’art. 6b, al. 2.
 
 19
 
 742.141.1
+Art. 15j121
 
 Chemins de fer
-
-Art. 15ibis 117 Dossier de sécurité des véhicules
-(art. 23c, al. 4, LCdF)
-
-Pour attester la sécurité du projet et sa conformité aux prescriptions, l’entreprise
-ferroviaire fournit les documents visés à l’art. 21, par. 3, de la directive
-(UE) 2016/797118 ainsi qu’aux art. 28 à 30 et à l’annexe 1 du règlement d’exécution
-(UE) 2018/545119.
-Art. 15j120
 
 Évaluation de la conformité
 (art. 23j LCdF)
@@ -1417,9 +1405,9 @@ Art. 15j120
 1 L’évaluation
 
 de la conformité de constituants d’interopérabilité est régie par
-l’art. 10 de la directive (UE) 2016/797121, par les STI, par les art. 4 et 5 et l’annexe I
-de la décision 2010/713/UE122 ainsi que par l’annexe V du règlement d’exécution
-(UE) 2019/250123.
+l’art. 10 de la directive (UE) 2016/797122, par les STI, par les art. 4 et 5 et l’annexe I
+de la décision 2010/713/UE123 ainsi que par l’annexe V du règlement d’exécution
+(UE) 2019/250124.
 2 L’évaluation de la conformité de sous-systèmes est régie par l’art. 15 et l’annexe
 
 IV de la directive (UE) 2016/797, par les STI, par l’art. 6 et l’annexe I de la décision
@@ -1450,22 +1438,28 @@ mesure où celles-ci sont concrétisées dans des STI.
 rable visé à l’annexe 6, la conformité aux dispositions applicables des STI peut être
 attestée par des organismes notifiés, des organismes désignés (art. 15v, al. 2) ou des
 experts.
+4 Une attestation de conformité aux STI n’est pas requise lorsque des éléments sont
 
-117
-118
-119
-120
+remplacés par des éléments du même type, à condition que le sous-système ait été
+mis en exploitation avant l’entrée en vigueur des STI déterminantes.
+Art. 15l
+
+Attestation de conformité concernant les règles nationales
+notifiées125
+
+1 Une attestation de conformité établie par un organisme désigné est requise pour
+
+tout sous-système de nature structurelle installé ou utilisé sur les tronçons du réseau
+principal interopérable visé à l’annexe 6.
 121
 122
-
 123
+
+124
+125
 
 20
 
-Introduit par le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er déc. 2019
-(RO 2019 3571).
-Cf. note de bas de page relative à l’art. 7, al. 4.
-Cf. note de bas de page relative à l’art. 6b, al. 2.
 Nouvelle teneur selon le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er déc. 2019
 (RO 2019 3571).
 Cf. note de bas de page relative à l’art. 7, al. 4.
@@ -1474,27 +1468,16 @@ procédures concernant l’évaluation de la conformité, l’aptitude à l’em
 CE à utiliser dans le cadre des spécifications techniques d’interopérabilité adoptées en vertu de la directive 2008/57/CE du Parlement européen et du Conseil, version du JO L 319
 du 4.12.2010, p. 1.
 Cf. note de bas de page relative à l’art. 7, al. 4.
+Nouvelle teneur selon le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er déc. 2019
+(RO 2019 3571).
 
 O sur les chemins de fer
 
 742.141.1
 
-4 Une attestation de conformité aux STI n’est pas requise lorsque des éléments sont
-remplacés par des éléments du même type, à condition que le sous-système ait été
-mis en exploitation avant l’entrée en vigueur des STI déterminantes.
-
-Art. 15l
-
-Attestation de conformité concernant les règles nationales
-notifiées124
-
-1 Une attestation de conformité établie par un organisme désigné est requise pour
-
-tout sous-système de nature structurelle installé ou utilisé sur les tronçons du réseau
-principal interopérable visé à l’annexe 6.
 2 Elle atteste que le sous-système et ses interfaces satisfont aux exigences essen-
 
-tielles, dans la mesure où celles-ci sont concrétisées dans des règles nationales notifiées.125
+tielles, dans la mesure où celles-ci sont concrétisées dans des règles nationales notifiées.126
 Art. 15m
 
 Rapports d’examen d’experts
@@ -1503,7 +1486,7 @@ Rapports d’examen d’experts
 
 que les STI ou les règles nationales notifiées et qu’il s’agit d’un projet de haute
 importance pour la sécurité, des rapports d’examens d’experts sont requis pour
-attester:126
+attester:127
 a.
 
 la sécurité et la conformité aux prescriptions des sous-systèmes et de leurs
@@ -1538,35 +1521,39 @@ peut être exploité en toute sécurité.
 2 Il est tenu d’attester que la réalisation est conforme aux prescriptions en présentant
 
 à l’OFT les déclarations suivantes:
+
+126
+127
+128
+129
+130
+
 a.
 
 pour les sous-systèmes de nature structurelle conformément à l’annexe II, ch.
-1, let. a, de la directive (UE) 2016/797127: les déclarations «CE» de vérifica-
+1, let. a, de la directive (UE) 2016/797128: les déclarations «CE» de vérification visées à l’art. 15, par. 2, de la directive (UE) 2016/797 ainsi qu’aux annexes II et III du règlement d’exécution (UE) 2019/250129;
 
-124
-
-Nouvelle teneur selon le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er déc. 2019
-(RO 2019 3571).
-125 Nouvelle teneur selon le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er déc. 2019
-(RO 2019 3571).
-126 Nouvelle teneur selon le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er déc. 2019
-(RO 2019 3571).
-127 Cf. note de bas de page relative à l’art. 7, al. 4.
-
-21
-
-742.141.1
-
-Chemins de fer
-
-tion visées à l’art. 15, par. 2, de la directive (UE) 2016/797 ainsi qu’aux annexes II et III du règlement d’exécution (UE) 2019/250128;
 b.
 
 pour les constituants d’interopérabilité: les déclarations «CE» visées à l’art. 9
 de la directive (UE) 2016/797 ainsi qu’à l’annexe I du règlement d’exécution
-(UE) 2019/250.129
+(UE) 2019/250.130
 
-Art. 15o130
+Nouvelle teneur selon le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er déc. 2019
+(RO 2019 3571).
+Nouvelle teneur selon le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er déc. 2019
+(RO 2019 3571).
+Cf. note de bas de page relative à l’art. 7, al. 4.
+Cf. note de bas de page relative à l’art. 7, al. 4.
+Nouvelle teneur selon le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er déc. 2019
+(RO 2019 3571).
+
+21
+
+742.141.1
+Art. 15o131
+
+Chemins de fer
 
 Reconnaissance d’autorisations européennes et étrangères
 
@@ -1581,11 +1568,11 @@ des STI et des exigences nationales correspondantes n’est pas vérifié dans l
 où il découle de l’autorisation d’exploiter émise par l’ERA ou par une autorité étrangère.
 Art. 15p
 
-Vérifications de l’OFT relatives à l’infrastructure131
+Vérifications de l’OFT relatives à l’infrastructure132
 
 1 L’OFT vérifie si le requérant a présenté tous les documents requis pour le dossier
 
-de sécurité de l’infrastructure. Il vérifie en particulier:132
+de sécurité de l’infrastructure. Il vérifie en particulier:133
 a.
 
 si les attestations certifiant que l’objet de la demande et ses interfaces respectent les exigences essentielles, y compris toutes les STI et les prescriptions
@@ -1602,10 +1589,6 @@ formité aux prescriptions ou la sécurité du système global, l’OFT exige le
 3 L’OFT vérifie le dossier de sécurité par sondage en fonction des risques. Il vérifie
 
 en particulier:
-
-128
-129
-
 a.
 
 les rapports d’examen d’experts;
@@ -1614,30 +1597,37 @@ b.
 
 la compatibilité technique et la sécurité de l’intégration de l’objet de la demande dans le système global.
 
-Cf. note de bas de page relative à l’art. 7, al. 4.
-Nouvelle teneur selon le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er déc. 2019
-(RO 2019 3571).
-130 Nouvelle teneur selon le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er déc. 2019
-(RO 2019 3571).
-131 Nouvelle teneur selon le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er déc. 2019
-(RO 2019 3571).
-132 Nouvelle teneur selon le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er déc. 2019
-(RO 2019 3571).
-
-22
-
-O sur les chemins de fer
-
-742.141.1
-
-Art. 15pbis 133 Vérifications de l’OFT relatives aux véhicules
-L’OFT vérifie, conformément à l’art. 21, par. 8, de la directive (UE) 2016/797134, si
+Art. 15pbis 134 Vérifications de l’OFT relatives aux véhicules
+L’OFT vérifie, conformément à l’art. 21, par. 8, de la directive (UE) 2016/797135, si
 le requérant a présenté tous les documents requis pour le dossier de sécurité des
 véhicules; en particulier:
 a.
 
+131
+132
+133
+134
+135
+136
+
+22
+
 il vérifie si la demande est complète conformément à l’art. 32 du règlement
-d’exécution (UE) 2018/545135;
+d’exécution (UE) 2018/545136;
+Nouvelle teneur selon le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er déc. 2019
+(RO 2019 3571).
+Nouvelle teneur selon le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er déc. 2019
+(RO 2019 3571).
+Nouvelle teneur selon le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er déc. 2019
+(RO 2019 3571).
+Introduit par le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er déc. 2019
+(RO 2019 3571).
+Cf. note de bas de page relative à l’art. 7, al. 4.
+Cf. note de bas de page relative à l’art. 6b, al. 2.
+
+O sur les chemins de fer
+
+742.141.1
 
 b.
 
@@ -1677,7 +1667,7 @@ L’OFT statue sur l’opposition dans un délai de deux mois.
 un délai de cinq mois après que le requérant a déclaré que ladite demande était
 complète, le requérant est autorisé à mettre en service le véhicule en question.
 
-Chapitre 1b136 Organismes de contrôle indépendants
+Chapitre 1b137 Organismes de contrôle indépendants
 Section 1
 Organismes notifiés
 Art. 15r
@@ -1688,43 +1678,39 @@ Exigences
 
 a.
 
-133
-134
-135
-136
-137
-
-d’être accrédités conformément à l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation137 et de justifier d’une assurance contre les effets de
+d’être accrédités conformément à l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation138 et de justifier d’une assurance contre les effets de
 la responsabilité civile, ou
-Introduit par le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er déc. 2019
-(RO 2019 3571).
-Cf. note de bas de page relative à l’art. 7, al. 4.
-Cf. note de bas de page relative à l’art. 6b, al. 2.
-Introduit par le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1659).
-RS 946.512
 
-23
-
-742.141.1
 b.
-
-Chemins de fer
 
 d’être reconnus par la Suisse dans le cadre d’un accord international et de
 justifier d’une assurance valable en Suisse contre les effets de la responsabilité civile.
 
-2 Pour le reste, les art. 30 à 34 de la directive (UE) 2016/797138 s’appliquent aux
-organismes notifiés.139
+2 Pour le reste, les art. 30 à 34 de la directive (UE) 2016/797139 s’appliquent aux
+organismes notifiés.140
 
+137
+
+Introduit par le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1659).
+138 RS 946.512
+139 Cf. note de bas de page relative à l’art. 7, al. 4.
+140 Introduit par le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er déc. 2019
+(RO 2019 3571).
+
+23
+
+742.141.1
 Art. 15s
+
+Chemins de fer
 
 Droits et obligations
 
 1 Les organismes notifiés ont les droits et les obligations prévus aux art. 34, 41 et 42
 
-ainsi qu’à l’annexe IV de la directive (UE) 2016/797140, dans les STI et dans la
-décision 2010/713/UE141.142
+ainsi qu’à l’annexe IV de la directive (UE) 2016/797141, dans les STI et dans la
+décision 2010/713/UE142.143
 2 Dans les cas explicitement prévus, ils informent immédiatement l’OFT de la res-
 
 triction, de la suspension, de la suppression ou du refus d’octroi d’attestations de
@@ -1745,25 +1731,38 @@ complexité du projet à examiner et de son importance pour la sécurité.
 objets comparables à l’objet examiné.
 3 Les organismes d’évaluation des risques doivent en outre satisfaire aux exigences
 
-de l’annexe II, ch. 3 et 4, du règlement (CE) no 352/2009143.
+de l’annexe II, ch. 3 et 4, du règlement (CE) no 352/2009144.
 4 Les organismes désignés doivent en outre satisfaire aux exigences de l’art. 45,
 
-par. 1, de la directive (UE) 2016/797144.145
+par. 1, de la directive (UE) 2016/797145.146
+Art. 15u
 
-138
-139
-140
+Indépendance
+
+1 Les personnes chargées d’une tâche par un organisme ou des personnes mentionnés
+
+à l’art. 15t ne doivent pas s’être déjà penchées dans le cadre d’autres fonctions sur
+l’objet à examiner.
+2 Elles
+
+doivent être indépendantes dans leur prise de décision. Elles ne doivent
+notamment pas être soumises à des instructions à ce sujet et leur rétribution ne doit
+pas dépendre du résultat.
+
+3 Les organismes d’évaluation des risques doivent en outre satisfaire aux exigences
+
+de l’annexe II, ch. 1, 2 et 5, du règlement (CE) no 352/2009147.
+
 141
 142
 143
 144
 145
+146
+147
 
 24
 
-Cf. note de bas de page relative à l’art. 7, al. 4.
-Introduit par le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er déc. 2019
-(RO 2019 3571).
 Cf. note de bas de page relative à l’art. 7, al. 4.
 Cf. note de bas de page relative à l’art. 15j, al. 1.
 Nouvelle teneur selon le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er déc. 2019
@@ -1772,28 +1771,15 @@ Cf. note relative à l’art. 5g.
 Cf. note de bas de page relative à l’art. 7, al. 4.
 Introduit par le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er déc. 2019
 (RO 2019 3571).
+Cf. note relative à l’art. 5g.
 
 O sur les chemins de fer
 
-Art. 15u
-
 742.141.1
 
-Indépendance
-
-1 Les personnes chargées d’une tâche par un organisme ou des personnes mentionnés
-
-à l’art. 15t ne doivent pas s’être déjà penchées dans le cadre d’autres fonctions sur
-l’objet à examiner.
-2 Elles doivent être indépendantes dans leur prise de décision. Elles ne doivent
-notamment pas être soumises à des instructions à ce sujet et leur rétribution ne doit
-pas dépendre du résultat.
-3 Les organismes d’évaluation des risques doivent en outre satisfaire aux exigences
-
-de l’annexe II, ch. 1, 2 et 5, du règlement (CE) no 352/2009146.
-Art. 15ubis 147 Obligations des organismes désignés
+Art. 15ubis 148 Obligations des organismes désignés
 Les organismes désignés ont les obligations prévues à l’art. 45, par. 2 et 3, de la
-directive (UE) 2016/797148.
+directive (UE) 2016/797149.
 Art. 15v
 
 Reconnaissance
@@ -1811,9 +1797,7 @@ l’organisme désigné satisfait aux exigences spécialisées applicables dans 
 4 La reconnaissance est valable dix ans au plus. Elle est renouvelable aux conditions
 
 de son octroi.
-5 L’OFT révoque la reconnaissance si les conditions de son octroi ne sont plus rem-
-
-plies.
+5 Il retire la reconnaissance si les conditions de son octroi ne sont plus remplies.150
 6 Il publie une liste des organismes et de leurs domaines d’examen.
 
 Art. 15w
@@ -1824,21 +1808,7 @@ Des personnes morales peuvent exercer des activités en tant qu’organismes
 d’évaluation des risques, qu’organismes désignés ou qu’experts si elles emploient
 des personnes qui satisfont aux exigences spécialisées ainsi qu’à l’exigence
 d’indépendance.
-
-146
-147
-
-Cf. note relative à l’art. 5g.
-Introduit par le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er déc. 2019
-(RO 2019 3571).
-148 Cf. note de bas de page relative à l’art. 7, al. 4.
-
-25
-
-742.141.1
 Art. 15x
-
-Chemins de fer
 
 Recrutement, exigences et méthode de travail
 
@@ -1856,7 +1826,21 @@ rance ad hoc.
 3 Ils ne doivent pas restreindre de manière disproportionnée la responsabilité de leurs
 
 rapports ou attestations.
+
+148
+
+Introduit par le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er déc. 2019
+(RO 2019 3571).
+149 Cf. note de bas de page relative à l’art. 7, al. 4.
+150 Nouvelle teneur selon le ch. I 5 de l’O du 13 mai 2020 sur l’organisation de
+l’infrastructure ferroviaire, en vigueur depuis le 1er juil. 2020 (RO 2020 1915).
+
+25
+
+742.141.1
 Art. 15z
+
+Chemins de fer
 
 Vérifications
 
@@ -1883,7 +1867,7 @@ exigences, et ce, par sondages en fonction des risques.
 Chapitre 2
 Section 1
 
-Ouvrages et installations149
+Ouvrages et installations151
 Caractéristiques géométriques de la voie
 
 Art. 16
@@ -1899,20 +1883,7 @@ Art. 17
 Éléments du tracé
 
 Le tracé des lignes de chemins de fer sera choisi de manière à permettre une vitesse
-de marche régulière. Les éléments (courbes, déclivités, dévers, rayons de raccorde-
-
-149
-
-26
-
-Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er juil. 2012
-(RO 2011 6233).
-
-O sur les chemins de fer
-
-742.141.1
-
-ment verticaux) seront adaptés au mode d’exploitation envisagé et fixés compte tenu
+de marche régulière. Les éléments (courbes, déclivités, dévers, rayons de raccordement verticaux) seront adaptés au mode d’exploitation envisagé et fixés compte tenu
 de la sécurité, du confort et de la rentabilité du chemin de fer.
 
 Section 2
@@ -1927,11 +1898,23 @@ Profil d’espace libre
 
 tacles et les espaces de sécurité supplémentaires.
 2 Le gabarit limite des obstacles est déterminé à l’aide du contour de référence défini
-à l’annexe 1 et fixé par l’OFT après entente avec les chemins de fer. Aucun obstacle
-ne doit pénétrer dans l’espace délimité par ledit gabarit.150
-3 Les espaces de sécurité sont: le dégagement à la hauteur des fenêtres, le dégage-
 
-ment de service, le dégagement d’évacuation, l’espace réservé aux voyageurs dans
+à l’annexe 1 et fixé par l’OFT après entente avec les chemins de fer. Aucun obstacle
+ne doit pénétrer dans l’espace délimité par ledit gabarit.152
+151
+
+Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er juil. 2012
+(RO 2011 6233).
+152 Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er juil. 2012
+(RO 2011 6233).
+
+26
+
+O sur les chemins de fer
+
+742.141.1
+
+3 Les espaces de sécurité sont: le dégagement à la hauteur des fenêtres, le dégagement de service, le dégagement d’évacuation, l’espace réservé aux voyageurs dans
 les gares et les distances de sécurité électrique. Les autres espaces, notamment pour
 permettre l’entretien des installations ferroviaires et le déblaiement de la neige, pour
 assurer l’acheminement des envois dépassant le gabarit de chargement, pour assurer
@@ -1956,9 +1939,6 @@ Art. 20
 Voies parallèles dans les gares
 
 Entre les gabarits limites des obstacles des voies parallèles, il sera prévu:
-
-150
-
 a.
 
 un espace pour les voyageurs lorsque ceux-ci utilisent régulièrement l’entrevoie pour monter dans les trains ou en descendre;
@@ -1967,33 +1947,41 @@ b.
 
 une piste de circulation suffisamment large pour le personnel.
 
-Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er juil. 2012
-(RO 2011 6233).
-
-27
-
-742.141.1
 Art. 21
 
-Chemins de fer
-
-Distances sur les quais151
+Distances sur les quais153
 
 1 Les pylônes, mâts et autres constructions seront implantés sur les quais de manière
+
 à entraver le moins possible le trafic des voyageurs et le transbordement des bagages
-et des envois postaux.152
+et des envois postaux.154
 2 Aux endroits où les voyageurs montent dans les trains ou en descendent régulière-
 
 ment, un espace supplémentaire doit leur être réservé entre le gabarit limite des obstacles et les obstacles de grande longueur.
 3 La distance entre le bord du quai et le gabarit limite des obstacles doit être aussi
+faible que possible.155
 
-faible que possible.153
 Art. 22
 
 Signaux limites de garage
 
 Dans les gares, les points à partir desquels les croisements peuvent s’effectuer sans
 danger seront munis de signaux limite de garage. Ces signaux ne sont pas nécessaires
+153
+
+Nouvelle teneur selon le ch. I de l’O du 25 nov. 1998, en vigueur depuis le 1er janv. 1999
+(RO 1999 1083).
+154 Nouvelle teneur selon le ch. I de l’O du 25 nov. 1998, en vigueur depuis le 1er janv. 1999
+(RO 1999 1083).
+155 Nouvelle teneur selon le ch. I de l’O du 25 nov. 1998, en vigueur depuis le 1er janv. 1999
+(RO 1999 1083).
+
+27
+
+742.141.1
+
+Chemins de fer
+
 sur les réseaux de tramways ni dans les gares où les mouvements de manoeuvre sont
 protégés par des signaux.
 Art. 23
@@ -2004,7 +1992,7 @@ Distances entre les routes et les voies ferrées
 
 faut prévoir une distance suffisante entre le bord de la chaussée et l’axe de la voie la
 plus proche.
-2 …154
+2 ...156
 3 La voie ferrée sera délimitée de façon visible par rapport à la chaussée parallèle.
 
 Art. 24
@@ -2015,24 +2003,8 @@ Aucun arbre aucun poteau ou aucune construction ne résistant pas suffisamment a
 vent et aux agents atmosphériques ne doit se trouver à proximité des voies ferrées
 s’il y a risque de chute sur celles-ci.
 
-151
-
-Nouvelle teneur selon le ch. I de l’O du 25 nov. 1998, en vigueur depuis le 1er janv. 1999
-(RO 1999 1083).
-152 Nouvelle teneur selon le ch. I de l’O du 25 nov. 1998, en vigueur depuis le 1er janv. 1999
-(RO 1999 1083).
-153 Nouvelle teneur selon le ch. I de l’O du 25 nov. 1998, en vigueur depuis le 1er janv. 1999
-(RO 1999 1083).
-154 Abrogé par le ch. I de l’O du 4 nov. 2009, avec effet au 1er juil. 2010 (RO 2009 5991).
-
-28
-
-O sur les chemins de fer
-
-742.141.1
-
 Section 3
-Infrastructure, ouvrages d’art et dispositifs de protection155
+Infrastructure, ouvrages d’art et dispositifs de protection157
 Art. 25
 
 Infrastructure
@@ -2053,45 +2025,44 @@ déterminées de concert avec l’OFT.
 déraillés sans qu’il en résulte de grands dommages aux éléments porteurs principaux.
 3 Sur les ponts, le ballastage de la voie sera semblable à celui des tronçons adjacents.
 
-Art. 27156
+Art. 27158
 
 Ouvrages à proximité, au-dessus et au-dessous du chemin de fer
 
 1 Les ouvrages à proximité, au-dessus et au-dessous du chemin de fer doivent être
 
 construits et protégés de manière à garantir une protection appropriée des passagers
+
+156
+157
+
+Abrogé par le ch. I de l’O du 4 nov. 2009, avec effet au 1er juil. 2010 (RO 2009 5991).
+Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er juil. 2010
+(RO 2009 5991).
+158 Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er juil. 2010
+(RO 2009 5991).
+
+28
+
+O sur les chemins de fer
+
+742.141.1
+
 ainsi que des utilisateurs de l’ouvrage contre les dangers provoqués par des véhicules
 ferroviaires qui ont déraillé et quittent la voie.
-2 Dans les cas où, pour un ouvrage existant, le risque de choc est augmenté de ma-
-
-nière significative par des modifications de l’infrastructure ou de l’exploitation
+2 Dans les cas où, pour un ouvrage existant, le risque de choc est augmenté de manière significative par des modifications de l’infrastructure ou de l’exploitation
 ferroviaires, une protection appropriée doit être assurée par l’entreprise de chemin de
 fer.
-3 Dans les cas où, pour un ouvrage existant, le risque de choc est augmenté de ma-
-
-nière significative par des modifications apportées à l’ouvrage lui-même ou à son
+3 Dans les cas où, pour un ouvrage existant, le risque de choc est augmenté de manière significative par des modifications apportées à l’ouvrage lui-même ou à son
 utilisation, une protection appropriée doit être assurée par le propriétaire.
 4 Là où il y a danger que des véhicules routiers ou leur chargement puissent échouer
 
 sur la voie ferrée, des dispositifs de protection adéquats doivent être mis en place par
 le propriétaire de la route ou de la voie ferrée qui est source du danger.
 5 Les installations de transport par conduites à proximité, au-dessus et au-dessous du
-
 chemin de fer doivent être réalisées de manière à ce que les actions statiques, dynamiques, électriques ou électrochimiques n’affectent pas la sécurité du chemin de fer.
 
-155
-
-Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er juil. 2010
-(RO 2009 5991).
-156 Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er juil. 2010
-(RO 2009 5991).
-
-29
-
-742.141.1
-Art. 28157
-
-Chemins de fer
+Art. 28159
 
 Tunnels, autres installations ferroviaires souterraines et galeries
 
@@ -2108,26 +2079,42 @@ Mesures de protection contre les effets du courant électrique
 
 Des mesures de protection appropriées seront prises contre les dangers et les effets
 nuisibles du courant électrique.
-Art. 30158
+Art. 30160
 
 Section 4
 
 Superstructure
 
-Art. 31159
+Art. 31161
 
 Construction de la voie et matériel de voie
 
-Le DETEC160 désigne les règlements, normes et cahiers des charges qui s’appliquent
+Le DETEC162 désigne les règlements, normes et cahiers des charges qui s’appliquent
 aux matériaux de superstructure et à leur mise en œuvre.
+159
+
+Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er juil. 2016
+(RO 2015 4961).
+160 Abrogé par le ch. I de l’O du 12 nov. 2003, avec effet au 14 déc. 2003 (RO 2003 4289).
+161 Nouvelle teneur selon le ch. I de l’O du 25 nov. 1998, en vigueur depuis le 1er janv. 1999
+(RO 1999 1083).
+162 Nouvelle expression selon le ch. I 5 de l’O du 4 nov. 2009 (1re phase de la réforme des
+chemins de fer 2), en vigueur depuis le 1er janv. 2010 (RO 2009 5959). Il a été tenu
+compte de cette mod. dans tous le texte.
+
+29
+
+742.141.1
 Art. 32
+
+Chemins de fer
 
 Branchements
 
 1 Les branchements doivent garantir un guidage irréprochable ainsi qu’un roulement
 
 régulier et sans à-coups des roues de tous les véhicules.
-2 …161
+2 ...163
 
 Art. 33
 
@@ -2141,27 +2128,6 @@ l’usure de la crémaillère.
 
 arrêter et aborder ou quitter la crémaillère en toute sécurité.
 
-157
-158
-159
-160
-
-161
-
-30
-
-Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er juil. 2016
-(RO 2015 4961).
-Abrogé par le ch. I de l’O du 12 nov. 2003, avec effet au 14 déc. 2003 (RO 2003 4289).
-Nouvelle teneur selon le ch. I de l’O du 25 nov. 1998, en vigueur depuis le 1er janv. 1999
-(RO 1999 1083).
-Nouvelle expression selon le ch. I 5 de l’O du 4 nov. 2009 (1re phase de la réforme des
-chemins de fer 2), en vigueur depuis le 1er janv. 2010 (RO 2009 5959). Il a été tenu
-compte de cette mod. dans tous le texte.
-Abrogé par le ch. I de l’O du 4 nov. 2009, avec effet au 1er juil. 2010 (RO 2009 5991).
-
-O sur les chemins de fer
-
 Section 5
 
 Gares
@@ -2170,20 +2136,18 @@ Art. 34
 
 Généralités
 
-742.141.1
-
 1 Les gares seront aménagées de manière que les voies de circulation puissent être
 
 parcourues à la vitesse autorisée sur la ligne.
 2 Dans les gares, la déclivité des voies sur lesquelles les trains sont formés ou dislo-
 
-qués ou sur lesquelles des véhicules sont garés ne doit pas dépasser 2 ‰.162
+qués ou sur lesquelles des véhicules sont garés ne doit pas dépasser 2 ‰.164
 3 Les accès aux quais seront, si possible, aménagés de manière que les voyageurs ne
 
 soient pas obligés de traverser les voies.
 4 Les quais doivent être conçus et équipés pour qu’ils puissent être utilisés en sécu-
 
-rité par le public.163
+rité par le public.165
 5 Les noms des gares doivent être apposés de manière bien visible pour les voya-
 
 geurs.
@@ -2200,38 +2164,37 @@ Bâtiments des gares
 
 bâtiments comprendront les locaux nécessaires à l’activité du personnel
 d’exploitation.
-
 2 Une salle d’attente sera mise à la disposition des voyageurs. On peut y renoncer
-
 pour les lignes de tramways et celles de chemins de fer sur lesquelles la fréquence de
 passage est élevée.
+
+163
+164
+165
+
+30
+
+Abrogé par le ch. I de l’O du 4 nov. 2009, avec effet au 1er juil. 2010 (RO 2009 5991).
+Erratum du 15 mai 2018 (RO 2018 1861).
+Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er juil. 2010
+(RO 2009 5991).
+
+O sur les chemins de fer
+
+742.141.1
+
 3 Dans l’aménagement des bâtiments, il sera tenu compte des dangers dus aux lignes
 
 de contact.
 
-Section 6164 Protection et signalisation des passages à niveau
+Section 6166 Protection et signalisation des passages à niveau
 Art. 37
 
 Définition
 
 Les passages à niveau sont des intersections, sur un même plan, entre des voies de
 chemins de fer situées sur une plate-forme indépendante et des routes ou des chemins.
-
-162
-163
-
-Erratum du 15 mai 2018 (RO 2018 1861).
-Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er juil. 2010
-(RO 2009 5991).
-164 Nouvelle teneur selon le ch. I de l’O du 12 nov. 2003, en vigueur depuis le 14 déc. 2003
-(RO 2003 4289).
-
-31
-
-742.141.1
 Art. 37a
-
-Chemins de fer
 
 Interdiction
 
@@ -2244,74 +2207,71 @@ Généralités
 1 Les passages à niveau doivent, selon la charge de trafic et les risques, soit être sup-
 
 primés, soit être munis de signaux ou d’installations de sorte qu’on puisse les traverser et les emprunter en toute sécurité.
-2 La signalisation et la régulation de la circulation sur le passage à niveau sont déter-
+2 La signalisation et la régulation de la circulation sur le passage à niveau sont déterminées par le mode d’exploitation du chemin de fer.
 
-minées par le mode d’exploitation du chemin de fer.
 Art. 37c
 
 Signaux et installations
 
 1 Les passages à niveau doivent être équipés d’installations de barrières ou de demi-
 
-barrières.165
+barrières.167
 2 Lorsque les passages à niveau sont équipés de demi-barrières, les trottoirs doivent
 
 être munis de barrières.
 3 Les dérogations suivantes sont possibles par rapport à l’al. 1:
 
-a.166 aux passages à niveau où la mise en place de barrières ou de demi-barrières
+a.168 aux passages à niveau où la mise en place de barrières ou de demi-barrières
 génère des coûts disproportionnés et où la circulation des piétons est inexistante ou faible, les barrières ou demi-barrières peuvent être remplacées d’un
 côté de la voie par des signaux à feux clignotants et de l’autre par une installation de demi-barrières;
-b.167 aux passages à niveau où le trafic routier est faible, on admet des installations de signaux à feux clignotants ou des installations de barrières à ouverture sur demande;
-bbis.168 les passages à niveau situés sur des tronçons à voie unique où le trafic routier est très faible et où les conditions de visibilité sont suffisantes peuvent
-être équipés d’installations de signaux lumineux sans barrière qui assurent
-l’arrêt du trafic routier de façon sûre en cas de défaillance;
-c.169 si les conditions de visibilité sont suffisantes ou si les véhicules ferroviaires
-émettent des signaux d’avertissement appropriés en cas de conditions de visibilité temporairement insuffisantes, les passages à niveau peuvent être signalés par des croix de Saint-André seules à condition que:
-165
+
 166
-167
-168
-169
 
-32
-
-Nouvelle teneur selon le ch. I de l’O du 19 sept. 2014, en vigueur depuis le 1er nov. 2014
+Nouvelle teneur selon le ch. I de l’O du 12 nov. 2003, en vigueur depuis le 14 déc. 2003
+(RO 2003 4289).
+167 Nouvelle teneur selon le ch. I de l’O du 19 sept. 2014, en vigueur depuis le 1er nov. 2014
 (RO 2014 3169).
-Nouvelle teneur selon le ch. I de l’O du 19 sept. 2014, en vigueur depuis le 1er nov. 2014
+168 Nouvelle teneur selon le ch. I de l’O du 19 sept. 2014, en vigueur depuis le 1er nov. 2014
 (RO 2014 3169).
-Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er juil. 2010
-(RO 2009 5991).
-Introduite par le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er juil. 2010
-(RO 2009 5991).
-Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er juil. 2010
-(RO 2009 5991).
 
-O sur les chemins de fer
-
-1.
-2.
-3.
+31
 
 742.141.1
 
-la route ou le chemin ne soit ouverts qu’à la circulation des piétons et
+Chemins de fer
+
+b.169 aux passages à niveau où le trafic routier est faible, on admet des installations de signaux à feux clignotants ou des installations de barrières à ouverture sur demande;
+bbis.170 les passages à niveau situés sur des tronçons à voie unique où le trafic routier est très faible et où les conditions de visibilité sont suffisantes peuvent
+être équipés d’installations de signaux lumineux sans barrière qui assurent
+l’arrêt du trafic routier de façon sûre en cas de défaillance;
+c.171 si les conditions de visibilité sont suffisantes ou si les véhicules ferroviaires
+émettent des signaux d’avertissement appropriés en cas de conditions de visibilité temporairement insuffisantes, les passages à niveau peuvent être signalés par des croix de Saint-André seules à condition que:
+1. la route ou le chemin ne soit ouverts qu’à la circulation des piétons et
 que celle-ci soit faible, ou que
-la circulation routière soit faible et le trafic ferroviaire lent, ou que
-la route ou le chemin serve exclusivement à l’exploitation agricole
+2. la circulation routière soit faible et le trafic ferroviaire lent, ou que
+3. la route ou le chemin serve exclusivement à l’exploitation agricole
 (chemin agricole), qu’elle ne desserve pas de bien-fonds habité et
 qu’elle ne soit ouverte, vu la signalisation, qu’à un cercle limité de personnes; le gestionnaire de l’infrastructure doit instruire ces personnes en
 la matière;
-
-d.170 aux passages à niveau qui sont parcourus selon les dispositions d’exploitation des tramways formulées dans les prescriptions suisses de circulation des
+d.172 aux passages à niveau qui sont parcourus selon les dispositions d’exploitation des tramways formulées dans les prescriptions suisses de circulation des
 trains, il est suffisant de poser le signal «Tramway ou chemin de fer routier»
-visé à l’art. 10, al. 4, de l’ordonnance du 5 septembre 1979 sur la signalisation routière171; si nécessaire, ce signal doit être complété par des installations de signaux lumineux ;
-e.172 lorsque les voies servent uniquement aux mouvements de manœuvre, aucun
+visé à l’art. 10, al. 4, de l’ordonnance du 5 septembre 1979 sur la signalisation routière173; si nécessaire, ce signal doit être complété par des installations de signaux lumineux ;
+e.174 lorsque les voies servent uniquement aux mouvements de manœuvre, aucun
 signal ni installation n’est nécessaire si la circulation routière est réglée par le
 personnel d’exploitation lors de l’exécution de mouvements de manœuvre.
 4 Au lieu de signaux à feux clignotants, des signaux lumineux peuvent être utilisés,
 
 lorsque le passage à niveau:
+
+169
+170
+171
+172
+173
+174
+
+32
+
 a.
 
 est équipé d’une installation de passage à niveau sans barrière et se trouve à
@@ -2319,48 +2279,40 @@ une intersection où le trafic routier est réglé par des signaux lumineux, ou
 
 b.
 
-est équipé des deux côtés de la voie d’une installation de barrières ou de barrières à ouverture sur demande.173
+est équipé des deux côtés de la voie d’une installation de barrières ou de barrières à ouverture sur demande.175
 
-4bis Aux passages à niveau munis de demi-barrières, les signaux à feux clignotants
-peuvent être complétés par des signaux lumineux à condition que le passage à niveau
-se trouve à une intersection où le trafic routier est réglé par des signaux lumineux.174
-5 …175
-6 La pose des signaux avancés et des marques routières nécessaires pour garantir la
-
-sécurité du passage à niveau est régie par l’OSR.
-
-170
-171
-172
-173
-174
-175
-
+Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er juil. 2010
+(RO 2009 5991).
+Introduite par le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er juil. 2010
+(RO 2009 5991).
+Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er juil. 2010
+(RO 2009 5991).
 Introduite par le ch. I de l’O du 19 sept. 2014, en vigueur depuis le 1er nov. 2014
 (RO 2014 3169).
 RS 741.21
 Introduite par le ch. I de l’O du 19 sept. 2014, en vigueur depuis le 1er nov. 2014
 (RO 2014 3169).
-Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er juil. 2010
-(RO 2009 5991).
-Introduit par le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er juil. 2010
-(RO 2009 5991).
-Abrogé par le ch. I de l’O du 19 sept. 2014, avec effet au 1er nov. 2014 (RO 2014 3169).
 
-33
+O sur les chemins de fer
 
 742.141.1
-Art. 37d176
 
-Chemins de fer
+4bis Aux passages à niveau munis de demi-barrières, les signaux à feux clignotants
+peuvent être complétés par des signaux lumineux à condition que le passage à niveau
+se trouve à une intersection où le trafic routier est réglé par des signaux lumineux.176
+5 ...177
+6 La pose des signaux avancés et des marques routières nécessaires pour garantir la
+
+sécurité du passage à niveau est régie par l’OSR.
+Art. 37d178
 
 Installations de passage à niveau
 
 Les art. 38 et 39 s’appliquent aux installations de commande et de protection de
 passages à niveau. Font exception les installations de signaux lumineux complétant
 les passages à niveau conformément à l’art. 37c, al. 3, let. d.
-Art. 37e177
-Art. 37f178
+Art. 37e179
+Art. 37f180
 
 Mesures de remplacement lors de la suppression de passages
 à niveau
@@ -2368,31 +2320,21 @@ Mesures de remplacement lors de la suppression de passages
 Si la suppression d’un passage à niveau entraîne l’impraticabilité d’une partie du
 réseau de chemins pédestres inscrit dans les plans cantonaux, le remplacement se fait
 conformément à l’art. 7 de la loi fédérale du 4 octobre 1985 sur les chemins pour
-piétons et les chemins de randonnée pédestre179.
+piétons et les chemins de randonnée pédestre181.
 
 Section 7
 
-Installations de sécurité et applications télématiques180
+Installations de sécurité et applications télématiques182
 
-Art. 38181
+Art. 38183
 
 Principes
 
 1 Les installations de sécurité et les applications télématiques doivent être conçues,
 
 construites, exploitées et entretenues de manière à permettre une exploitation ferroviaire sûre et fiable.
-2 Pour les applications télématiques, seules celles qui sont directement liées à la
-sécurité et à la fiabilité de l’exploitation ferroviaire sont soumises aux dispositions de
-la présente section.
-3 Les installations de sécurité et les applications télématiques peuvent faire partie
 
-intégrante aussi bien de l’infrastructure que des véhicules. Les caractéristiques,
-l’exploitation et l’entretien de ces installations de sécurité ainsi que de ces applications télématiques doivent être coordonnés.182
-4 Afin de garantir la sécurité des chemins de fer ou pour atteindre d’autres objectifs
-
-d’ordre supérieur, l’OFT peut décider:
-a.
-
+175
 176
 177
 178
@@ -2400,11 +2342,13 @@ a.
 180
 181
 182
+183
 
-34
-
-quels tronçons et quels véhicules doivent être équipés de quels genres
-d’installations de sécurité et d’applications télématiques;
+Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er juil. 2010
+(RO 2009 5991).
+Introduit par le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er juil. 2010
+(RO 2009 5991).
+Abrogé par le ch. I de l’O du 19 sept. 2014, avec effet au 1er nov. 2014 (RO 2014 3169).
 Nouvelle teneur selon le ch. I de l’O du 19 sept. 2014, en vigueur depuis le 1er nov. 2014
 (RO 2014 3169).
 Abrogé par le ch. I de l’O du 4 nov. 2009, avec effet au 1er juil. 2010 (RO 2009 5991).
@@ -2415,19 +2359,34 @@ Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er
 (RO 2009 5991).
 Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er juil. 2010
 (RO 2009 5991).
-Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er juil. 2012
-(RO 2011 6233).
 
-O sur les chemins de fer
-
-b.
+33
 
 742.141.1
 
-dans quelle mesure les installations de sécurité et les applications télématiques doivent être compatibles avec d’autres installations ou applications et
-avec les véhicules.183
+Chemins de fer
 
-Art. 39184
+2 Pour les applications télématiques, seules celles qui sont directement liées à la
+
+sécurité et à la fiabilité de l’exploitation ferroviaire sont soumises aux dispositions de
+la présente section.
+3 Les installations de sécurité et les applications télématiques peuvent faire partie
+intégrante aussi bien de l’infrastructure que des véhicules. Les caractéristiques,
+l’exploitation et l’entretien de ces installations de sécurité ainsi que de ces applications télématiques doivent être coordonnés.184
+4 Afin de garantir la sécurité des chemins de fer ou pour atteindre d’autres objectifs
+
+d’ordre supérieur, l’OFT peut décider:
+a.
+
+quels tronçons et quels véhicules doivent être équipés de quels genres
+d’installations de sécurité et d’applications télématiques;
+
+b.
+
+dans quelle mesure les installations de sécurité et les applications télématiques doivent être compatibles avec d’autres installations ou applications et
+avec les véhicules.185
+
+Art. 39186
 
 Installations de sécurité
 
@@ -2457,6 +2416,8 @@ assurer que l’exploitation ferroviaire est commandée et surveillée conformé
 
 3 Les installations de sécurité servent en particulier à:
 
+184
+
 a.
 
 la commande et la protection de parcours;
@@ -2481,7 +2442,20 @@ f.
 
 la commande et la protection d’installations de passages à niveau.
 
-Art. 40185
+Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er juil. 2012
+(RO 2011 6233).
+185 Introduit par le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er juil. 2012
+(RO 2011 6233).
+186 Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er juil. 2010
+(RO 2009 5991).
+
+34
+
+O sur les chemins de fer
+
+Art. 40187
+
+742.141.1
 
 Dispositifs de contrôle des trains
 
@@ -2496,35 +2470,17 @@ pression inadmissibles du pantographe et autres.
 type, leur aménagement et leur mise en réseau sont définis en fonction des facteurs
 de risque, des conditions d’exploitation et des caractéristiques relatives au trafic et à
 la construction.
-183
-
-Introduit par le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er juil. 2012
-(RO 2011 6233).
-184 Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er juil. 2010
-(RO 2009 5991).
-185 Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er juil. 2012
-(RO 2011 6233).
-
-35
-
-742.141.1
-
-Chemins de fer
-
-3 Les gestionnaires d’infrastructure du réseau à voie normale coordonnent la plani-
-
-fication, la construction et l’exploitation de leurs dispositifs de contrôle des trains. Ils
+3 Les gestionnaires d’infrastructure du réseau à voie normale coordonnent la planification, la construction et l’exploitation de leurs dispositifs de contrôle des trains. Ils
 établissent un concept pour l’ensemble du réseau et le soumettent à l’OFT pour
 approbation.
 
 Section 8
 Systèmes d’avertissement des personnes sur les voies
-et aux abords de celles-ci186
-Art. 41187
-1 Les
-
-systèmes d’avertissement des personnes effectuant des travaux sur et aux
+et aux abords de celles-ci188
+Art. 41189
+1 Les systèmes d’avertissement des personnes effectuant des travaux sur et aux
 abords des voies doivent garantir:
+
 a.
 
 que le personnel sur les chantiers, compte tenu du respect des prescriptions,
@@ -2539,11 +2495,27 @@ zones des chantiers.
 
 est requise.
 
+187
+
+Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er juil. 2012
+(RO 2011 6233).
+188 Anciennement avant l’art. 44. Introduit par le ch. I de l’O du 4 nov. 2009 (RO 2009 5991).
+Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er juil. 2012
+(RO 2011 6233).
+189 Anciennement art. 44. Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur
+depuis le 1er juil. 2010 (RO 2009 5991).
+
+35
+
+742.141.1
+
+Chemins de fer
+
 Section 9
 
-Installations électriques188
+Installations électriques190
 
-Art. 42189
+Art. 42191
 
 Exigences de sécurité
 
@@ -2552,38 +2524,14 @@ Exigences de sécurité
 installations de trolleybus doivent être planifiés, construits, exploités et entretenus de
 sorte que les personnes et les objets ne soient pas mis en danger dans des conditions
 d’exploitation conformes aux prescriptions ou en cas de perturbations prévisibles.
-Les installations électriques sont décrites plus en détail à l’annexe 4.190
+Les installations électriques sont décrites plus en détail à l’annexe 4.192
 2 Il y a lieu de prendre toutes les mesures de protection proportionnées propres à
+
 éviter les mises en danger.
 3 Les exigences de sécurité et d’exploitation ferroviaire l’emportent sur d’autres
 
 exigences, notamment esthétiques.
-186
-
-187
-188
-189
-190
-
-36
-
-Anciennement avant l’art. 44. Introduit par le ch. I de l’O du 4 nov. 2009 (RO 2009 5991).
-Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er juil. 2012
-(RO 2011 6233).
-Anciennement art. 44. Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur
-depuis le 1er juil. 2010 (RO 2009 5991).
-Introduit par le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er juil. 2012
-(RO 2011 6233).
-Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er juil. 2012
-(RO 2011 6233).
-Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er juil. 2016
-(RO 2015 4961).
-
-O sur les chemins de fer
-
-Art. 43191
-
-742.141.1
+Art. 43193
 
 Exigences en matière de prévention des perturbations
 
@@ -2600,12 +2548,21 @@ b.
 leur propre exploitation ne soit pas perturbée de manière inacceptable par
 d’autres installations et dispositifs électrotechniques.
 
-Art. 44192
+Art. 44194
 
 Planification et construction
 
 Les dispositions de la présente ordonnance et ses dispositions d’exécution sont
 applicables aux installations et éléments d’installations électriques suivants:
+
+190
+191
+192
+193
+194
+
+36
+
 a.
 
 installations de production et de conversion du courant de traction;
@@ -2630,15 +2587,28 @@ f.
 
 technique de protection et installations de la technique de télésurveillance et
 d’acquisition de données;
+Introduit par le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er juil. 2012
+(RO 2011 6233).
+Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er juil. 2012
+(RO 2011 6233).
+Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er juil. 2016
+(RO 2015 4961).
+Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er juil. 2012
+(RO 2011 6233).
+Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er juil. 2012
+(RO 2011 6233).
 
-g.193 …
-Art. 45194
+O sur les chemins de fer
+
+742.141.1
+
+g.195 ...
+Art. 45196
 
 Travaux sur des installations électriques ou à proximité de telles
 installations
 
 1 Le personnel n’est autorisé à effectuer des travaux sur des installations électriques
-
 ou à proximité de telles installations que s’il est protégé contre les dangers du courant électrique. Il y a notamment lieu de mettre les installations en court-circuit et
 d’effectuer la mise à la terre ou la connexion avec le conducteur de retour de manière
 à éviter tout risque.
@@ -2646,23 +2616,7 @@ d’effectuer la mise à la terre ou la connexion avec le conducteur de retour d
 3 Lors de la planification et de l’exécution des travaux, il faut respecter des distances
 
 de sécurité et des mesures de sécurité particulières.
-
-191
-
-Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er juil. 2012
-(RO 2011 6233).
-192 Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er juil. 2012
-(RO 2011 6233).
-193 Abrogée par le ch. I de l’O du 18 nov. 2015, avec effet au 1er juil. 2016 (RO 2015 4961).
-194 Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er juil. 2012
-(RO 2011 6233).
-
-37
-
-742.141.1
-Art. 46195
-
-Chemins de fer
+Art. 46197
 
 Exploitation et entretien des installations électriques
 
@@ -2671,7 +2625,6 @@ Exploitation et entretien des installations électriques
 responsable d’une installation électrique (exploitant) en garantit
 l’exploitation en toute sécurité et l’entretien ; il garantit également l’exploitation en
 toute sécurité et l’entretien des équipements électriques requis à cet effet.
-
 2 Il édicte les prescriptions d’exploitation nécessaires en veillant à leur praticabilité et
 à leur convivialité. Il les présente à l’OFT en temps utile, en règle générale trois mois
 avant la date de l’entrée en vigueur prévue.
@@ -2684,15 +2637,31 @@ précaution et attestations et les présente à l’OFT à la demande de celui-c
 avec les tiers qui interviennent sur ses installations électriques ou à proximité de
 celles-ci.
 
-Chapitre 3196 Véhicules
+Chapitre 3198 Véhicules
 Section 1
 Exigences essentielles
 Art. 47
 1 Les véhicules doivent être conçus, construits, exploités et entretenus de façon à
-
 permettre une exploitation ferroviaire sûre et fiable sur l’infrastructure en question.
-2 Le gabarit des véhicules et des chargements se détermine d’après le contour de
 
+195
+196
+
+Abrogée par le ch. I de l’O du 18 nov. 2015, avec effet au 1er juil. 2016 (RO 2015 4961).
+Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er juil. 2012
+(RO 2011 6233).
+197 Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er juil. 2012
+(RO 2011 6233).
+198 Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er juil. 2016
+(RO 2015 4961).
+
+37
+
+742.141.1
+
+Chemins de fer
+
+2 Le gabarit des véhicules et des chargements se détermine d’après le contour de
 référence prévu à l’annexe 1.
 
 Section 2
@@ -2700,24 +2669,11 @@ Section 2
 Véhicules interopérables
 
 Art. 48
-1 Les véhicules interopérables sont les véhicules utilisés sur les tronçons interopé-
-
-rables (art. 15a, al. 1, let. a).
+1 Les véhicules interopérables sont les véhicules utilisés sur les tronçons interopérables (art. 15a, al. 1, let. a).
 2 Ils sont régis par les dispositions du chap. 1a. Sont exceptés les véhicules spéciaux
 
 (art. 56 à 58).
 3 L’OFT publie les règles techniques nationales notifiées (art. 23f, al. 2, LCdF).
-
-195
-
-Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er juil. 2012
-(RO 2011 6233).
-196 Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er juil. 2016
-(RO 2015 4961).
-
-38
-
-O sur les chemins de fer
 
 Section 3
 
@@ -2727,16 +2683,14 @@ Art. 49
 
 Généralités
 
-742.141.1
-
 1 Les véhicules non interopérables sont les véhicules utilisés sur les tronçons non
 
 interopérables.
 2 Les véhicules à voie normale circulant sur des tronçons interopérables uniquement
-
 dans un périmètre restreint tel qu’une gare ou une voie de raccordement peuvent être
 homologués sur demande s’ils remplissent les exigences de la présente section, à
 moins que celles-ci s’opposent à l’interopérabilité dans le périmètre en question.
+
 Art. 50
 
 Éléments et systèmes électriques
@@ -2761,8 +2715,14 @@ truits, exploités et entretenus de sorte que les personnes et les objets ne soi
 mis en danger et de manière à résister aux sollicitations durant toute la durée de vie
 prévue.
 2 Les cabines de conduite et les compartiments voyageurs des véhicules doivent
-
 présenter un comportement aux déformations propre à ne pas mettre en danger les
+
+38
+
+O sur les chemins de fer
+
+742.141.1
+
 personnes et les objets dans des conditions d’exploitation conformes aux prescriptions ou en cas de perturbations prévisibles.
 Art. 52
 
@@ -2772,19 +2732,12 @@ Systèmes de freinage
 
 des véhicules moteurs et garantir en tout temps un arrêt sûr des véhicules.
 2 L’effort de freinage doit être fixé en fonction du coefficient moyen d’adhérence
-
 existant entre la roue et le rail.
 3 L’action du frein ne doit pas être entravée par l’usure, le jeu ni d’autres systèmes.
-
 Elle doit être vérifiable à l’arrêt.
 4 Un frein d’immobilisation doit empêcher une dérive inopinée des véhicules.
 
-39
-
-742.141.1
 Art. 53
-
-Chemins de fer
 
 Systèmes des portes
 
@@ -2830,15 +2783,17 @@ c.
 
 les dispositifs de sécurité des convois.
 
+39
+
+742.141.1
 Art. 55
+
+Chemins de fer
 
 Exigences spéciales pour les véhicules des tramways
 
 Pour les véhicules des tramways, le DETEC fixe les exigences spéciales dans les
 domaines suivants:
-
-40
-
 a.
 
 freins;
@@ -2847,8 +2802,6 @@ b.
 
 protection contre les collisions.
 
-O sur les chemins de fer
-
 Section 4
 
 Véhicules spéciaux
@@ -2856,8 +2809,6 @@ Véhicules spéciaux
 Art. 56
 
 Généralités
-
-742.141.1
 
 1 Sont considérés comme des véhicules spéciaux les véhicules de service, les véhi-
 
@@ -2899,23 +2850,23 @@ de systèmes dans ces véhicules sont régies par les dispositions en vigueur au
 de la pose ou de la transformation.
 4 Pour le reste, les art. 50 à 55 sont applicables.
 
-Art. 59 à 70
-Abrogés
+40
 
-41
+O sur les chemins de fer
 
 742.141.1
+
+Art. 59 à 70
+Abrogés
 
 Chapitre 4
 Section 1
 
-Chemins de fer
-
 Exploitation
 Préalables
 
-Art. 71197
-Art. 72198
+Art. 71199
+Art. 72200
 
 Personnel d’exploitation des gares
 
@@ -2947,7 +2898,7 @@ Section 2
 
 Formation et conduite des trains
 
-Art. 75199
+Art. 75201
 
 Formation des trains
 
@@ -2958,25 +2909,23 @@ remplissent les conditions d’une exploitation sûre.
 
 trains prévus pour la circulation, des courses d’essai ou de mesure doivent avoir lieu
 avant le début du service.
-
-197
-198
+199
+200
 
 Abrogé par le ch. I de l’O du 4 nov. 2009, avec effet au 1er juil. 2010 (RO 2009 5991).
 Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er juil. 2012
 (RO 2011 6233).
-199 Nouvelle teneur selon le ch. I de l’O du 25 nov. 1998, en vigueur depuis le 1er janv. 1999
+201 Nouvelle teneur selon le ch. I de l’O du 25 nov. 1998, en vigueur depuis le 1er janv. 1999
 (RO 1999 1083).
 
-42
-
-O sur les chemins de fer
-
-Art. 76
+41
 
 742.141.1
+Art. 76
 
-Vitesse200
+Chemins de fer
+
+Vitesse202
 
 1 La vitesse de marche maximale est fixée en fonction des données suivantes:
 
@@ -3006,11 +2955,11 @@ les conditions d’exploitation.
 
 2 Le DETEC fixe dans les dispositions d’exécution (notamment en fonction de la
 
-pente, des installations et des véhicules) les vitesses maximales admises en général.201
+pente, des installations et des véhicules) les vitesses maximales admises en général.203
 3 En outre, les prescriptions sur la circulation des trains édictées par l’OFT en vertu
-
 de l’art. 17, al. 3, LCdF et les prescriptions d’exploitation du gestionnaire d’infrastructure et de l’entreprise ferroviaire sont déterminantes pour la vitesse maximale
-par train ou mouvement de manœuvre durant l’exploitation.202
+par train ou mouvement de manœuvre durant l’exploitation.204
+
 Art. 77
 
 Freins
@@ -3019,27 +2968,27 @@ Freins
 
 chaque train et, en règle générale, après chaque modification ultérieure de la composition du train.
 2 L’action des freins doit répondre aux exigences de l’exploitation.
-3 à 5 …203
+3 à 5 ...205
 
-200
+202
 
 Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er juil. 2012
 (RO 2011 6233).
-201 Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er juil. 2012
+203 Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er juil. 2012
 (RO 2011 6233).
-202 Introduit par le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er juil. 2012
+204 Introduit par le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er juil. 2012
 (RO 2011 6233).
-203 Abrogés par le ch. I de l’O du 16 nov. 2011, avec effet au 1er juil. 2012 (RO 2011 6233).
+205 Abrogés par le ch. I de l’O du 16 nov. 2011, avec effet au 1er juil. 2012 (RO 2011 6233).
 
-43
+42
+
+O sur les chemins de fer
 
 742.141.1
 
-Chemins de fer
-
-Art. 78204
-Art. 78a et 78b205
-Art. 79206
+Art. 78206
+Art. 78a et 78b207
+Art. 79208
 
 Accompagnement des trains
 
@@ -3059,7 +3008,7 @@ Chapitre 5
 
 Dispositions finales
 
-Art. 81207
+Art. 81209
 
 Dispositions d’exécution
 
@@ -3071,30 +3020,28 @@ Abrogation du droit en vigueur
 
 Sont abrogées:
 
-204
-205
-
 206
 207
+
 208
 209
 210
-
-44
+211
+212
 
 a.
 
-l’ordonnance du 19 mars 1929208 concernant la construction et l’exploitation
+l’ordonnance du 19 mars 1929210 concernant la construction et l’exploitation
 des chemins de fer secondaires suisses;
 
 b.
 
-l’ordonnance du 12 novembre 1929209 concernant le profil d’espace libre et
+l’ordonnance du 12 novembre 1929211 concernant le profil d’espace libre et
 le gabarit des véhicules des chemins de fer suisses à voie normale;
 
 c.
 
-l’ordonnance du 14 juillet 1910210 concernant l’entretien du matériel roulant
+l’ordonnance du 14 juillet 1910212 concernant l’entretien du matériel roulant
 des chemins de fer principaux;
 
 Abrogé par le ch. I 5 de l’O du 4 nov. 2009 (1re phase de la réforme des chemins de fer 2),
@@ -3109,23 +3056,25 @@ Nouvelle teneur selon l’annexe ch. II 5 de l’O du 25 mai 2016 sur le transpo
 [RS 7 43]
 [RS 7 84]
 
-O sur les chemins de fer
+43
 
 742.141.1
 
+Chemins de fer
+
 d.
 
-l’ordonnance du 19 février 1929211 fixant la vitesse maximum des trains sur
+l’ordonnance du 19 février 1929213 fixant la vitesse maximum des trains sur
 les chemins de fer principaux;
 
 e.
 
-l’ordonnance du 24 avril 1929212 concernant l’introduction du frein continu
+l’ordonnance du 24 avril 1929214 concernant l’introduction du frein continu
 pour trains de marchandises sur les réseaux des Chemins de fer fédéraux et
 des chemins de fer privés à voie normale.
 
-Art. 83213
-Art. 83a214
+Art. 83215
+Art. 83a216
 
 Dispositions transitoires de la modification du 29 mai 2013:
 agrément de sécurité
@@ -3142,13 +3091,12 @@ dès le 1er juillet 2016 pour tous les gestionnaires d’infrastructure qui expl
 
 2 La demande doit être présentée douze mois avant le début de l’exploitation prévue.
 
-Art. 83b215
+Art. 83b217
 
 Dispositions transitoires de la modification du 29 mai 2013:
 certificat de sécurité
 
 1 Les entreprises de transport ferroviaire qui disposent d’un certificat de sécurité
-
 doivent obtenir un certificat de sécurité conformément à l’art. 5b dès le 1er janvier
 2014.
 2 Les entreprises de transport ferroviaire qui effectuent des courses exclusivement
@@ -3164,32 +3112,33 @@ dès le 1er janvier 2016 pour les tronçons autres que les tronçons à voie nor
 
 3 La demande doit être présentée douze mois avant le début de l’exploitation prévue.
 
-211
-212
 213
 214
+215
+216
 
 [RS 7 89]
 [RS 7 42]
 Abrogé par le ch. I de l’O du 18 nov. 2015, avec effet au 1er juil. 2016 (RO 2015 4961).
 Introduit par le ch. I de l’O du 25 nov. 1998 (RO 1999 1083). Nouvelle teneur selon le
 ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1659).
-215 Introduit par le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013
+217 Introduit par le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1659).
 
-45
+44
+
+O sur les chemins de fer
+
+Art. 83c218
 
 742.141.1
-Art. 83c216
-
-Chemins de fer
 
 Dispositions transitoires de la modification du 29 mai 2013:
 établissement de rapports
 
 Il y a lieu de présenter le premier rapport annuel visé à l’art. 5g lorsqu’il porte sur la
 première année civile complète après l’octroi du certificat ou de l’agrément de sécurité.
-Art. 83d217
+Art. 83d219
 
 Dispositions transitoires de la modification du 29 mai 2013:
 maintenance des wagons
@@ -3199,8 +3148,8 @@ maintenance des wagons
 1er juillet 2014 pour les wagons utilisés exclusivement en Suisse.
 2 La reconnaissance d’entités non certifiées chargées de la maintenance de wagons
 
-est régie par l’art. 12 du règlement (UE) no 445/2011218.
-Art. 83e219
+est régie par l’art. 12 du règlement (UE) no 445/2011220.
+Art. 83e221
 
 Dispositions transitoires de la modification du 29 mai 2013:
 interopérabilité
@@ -3212,26 +3161,22 @@ avancé le 1er juillet 2013 et qui sont présentées avant le 1er janvier 2015 s
 2 Les véhicules à voie normale peuvent être admis jusqu’au 31 décembre 2017
 
 conformément aux prescriptions applicables en vue de leur utilisation sur des tronçons non interopérables.
-3 …220
+3 ...222
 4 L’OFT peut reconnaître des attestations de conformité visées à l’art. 15k, établies
 par des organismes étrangers d’évaluation de la conformité avant l’entrée en vigueur
 d’accords internationaux.
-5 Les attestations de conformité qui font l’objet de prescriptions notifiées conformé-
-
-ment à l’art. 15l peuvent être établies jusqu’au 31 décembre 2015 par des organismes
+5 Les attestations de conformité qui font l’objet de prescriptions notifiées conformément à l’art. 15l peuvent être établies jusqu’au 31 décembre 2015 par des organismes
 de contrôle indépendants, reconnus ou non.
 6 Dans des cas motivés et jusqu’au 31 décembre 2015, l’OFT peut renoncer sur
 
 demande à un rapport d’examen d’experts conformément à l’art. 15m et vérifier luimême, par sondages en fonction des risques, l’attestation du fabricant, à condition de
 satisfaire aux exigences spécialisées et de ne concurrencer aucun expert reconnu.
 
-216
-217
 218
 219
 220
-
-46
+221
+222
 
 Introduit par le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1659).
@@ -3242,14 +3187,16 @@ Introduit par le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2
 (RO 2013 1659).
 Abrogé par le ch. I de l’O du 18 nov. 2015, avec effet au 1er janv. 2016 (RO 2015 4961).
 
-O sur les chemins de fer
+45
 
 742.141.1
+
+Chemins de fer
 
 7 Il communique pour la première fois avant le 1er janvier 2016 à la Commission
 
 européenne les exigences nationales qui devraient être traitées comme des cas spéciaux dans les STI ou qui requièrent des dispositions dérogatoires au niveau national.
-Art. 83f221
+Art. 83f223
 
 Disposition transitoire de la modification du 19 septembre 2014:
 suppression et adaptation de passages à niveau
@@ -3264,19 +3211,19 @@ d’un an après l’entrée en force de la décision d’approbation des plans 
 l’autorisation de construire.
 3 Les suppressions et les adaptations qui ne requièrent pas d’autorisation en vertu de
 
-l’art. 1a, al. 1, OPAPIF222 doivent être exécutées jusqu’au 31 décembre 2014 au plus
+l’art. 1a, al. 1, OPAPIF224 doivent être exécutées jusqu’au 31 décembre 2014 au plus
 tard.
 4 Aux passages à niveau où les conditions de visibilité sont insuffisantes, il y a lieu
 
 de prendre sans délai toutes les mesures proportionnées visant à réduire les risques.
 Ces mesures ne sont pas soumises à l’obligation de présenter une demande de dérogation conformément à l’art. 5, al. 2.
-Art. 83g223
+Art. 83g225
 
 Dispositions transitoires de la modification du 18 novembre 2015
 
 1 Les véhicules qui étaient en exploitation en Suisse le 1er janvier 1999 sont considé-
 
-rés comme homologués et sont intégrés au registre visé à l’art. 5i.224
+rés comme homologués et sont intégrés au registre visé à l’art. 5i.226
 2 Les véhicules moteurs à convertisseur de fréquences doivent être transformés d’ici
 
 au 31 décembre 2021 de sorte qu’ils aient un comportement passif par rapport au
@@ -3285,7 +3232,7 @@ réseau de courant de traction à une fréquence supérieure à 87 Hertz.
 
 2017. Les gestionnaires d’infrastructure doivent y saisir les indications requises d’ici
 au 15 mars 2018.
-Art. 83h225
+Art. 83h227
 
 Dispositions transitoires de la modification du 6 novembre 2019
 
@@ -3293,11 +3240,13 @@ Dispositions transitoires de la modification du 6 novembre 2019
 
 vent leur validité.
 
-221
-222
 223
 224
 225
+226
+227
+
+46
 
 Introduit par le ch. I de l’O du 19 sept. 2014, en vigueur depuis le 1er nov. 2014
 (RO 2014 3169).
@@ -3308,24 +3257,18 @@ Erratum du 18 oct. 2016 (RO 2016 3537).
 Introduit par le ch. I de l’O du 6 nov. 2019, en vigueur depuis le 1er déc. 2019
 (RO 2019 3571).
 
-47
+O sur les chemins de fer
 
 742.141.1
 
-Chemins de fer
-
-2 Tant
-
-que le gestionnaire d’infrastructure n’a pas inscrit dans le registre de
+2 Tant que le gestionnaire d’infrastructure n’a pas inscrit dans le registre de
 l’infrastructure les indications requises pour l’accès au réseau en vertu de l’art. 15f,
 al. 2, il doit vérifier la compatibilité des véhicules avec l’infrastructure concernée,
 sur la base des données mises à disposition par l’entreprise de transport ferroviaire. Il
 effectue cette vérification gratuitement dans les dix jours ouvrables et indique à
 l’entreprise de transport ferroviaire quels sont les véhicules compatibles avec
 l’infrastructure concernée.
-
 3 Les demandes d’autorisation d’exploiter des véhicules remises le 15 juin 2020 au
-
 plus tard sont, sur demande, évaluées sur la base des dispositions en vigueur
 jusqu’au 30 novembre 2019, si cela est nécessaire à l’octroi d’une autorisation
 d’exploiter étrangère.
@@ -3339,21 +3282,34 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1984.
 
-48
-
-O sur les chemins de fer
+47
 
 742.141.1
-Annexe 1226
+
+Chemins de fer
+
+Annexe 1228
 (art. 18 et 47)
 
 Profil d’espace libre
 Contour de référence
 Définitions
 
-226
+228
+
+48
 
 Anciennement Annexe.
+
+O sur les chemins de fer
+
+742.141.1
+Annexe 2229
+
+229
+
+Introduite par le ch. II de l’O du 25 nov. 1998 (RO 1999 1083). Abrogée par le ch. II al. 1
+de l’O du 18 nov. 2015, avec effet au 1er juil. 2016 (RO 2015 4961).
 
 49
 
@@ -3361,25 +3317,15 @@ Anciennement Annexe.
 
 Chemins de fer
 
-Annexe 2227
-
-227
-
-50
-
-Introduite par le ch. II de l’O du 25 nov. 1998 (RO 1999 1083). Abrogée par le ch. II al. 1
-de l’O du 18 nov. 2015, avec effet au 1er juil. 2016 (RO 2015 4961).
-
-O sur les chemins de fer
-
-742.141.1
-Annexe 3228
+Annexe 3230
 (art. 12b, al. 1)
 
 Données liées aux tronçons
 Sont considérées comme des données liées aux tronçons:
 
-228
+230
+
+50
 
 a.
 
@@ -3408,22 +3354,17 @@ les types de trains.
 Introduite par le ch. I 5 de l’O du 4 nov. 2009 (1re phase de la réforme des chemins de
 fer 2), en vigueur depuis le 1er janv. 2010 (RO 2009 5959).
 
-51
+O sur les chemins de fer
 
 742.141.1
-
-Chemins de fer
-
-Annexe 4229
+Annexe 4231
 (art. 42, al. 1)
 
 Installations électriques
 Les installations électriques sont des installations ou des éléments d’installations
 électriques fixes ou mobiles appartenant à des installations ferroviaires ou de trolleybus. Elles comprennent:
 
-229
-
-52
+231
 
 a.
 
@@ -3463,9 +3404,13 @@ courant;
 Introduite par le ch. II de l’O du 16 nov. 2011 (RO 2011 6233). Mise à jour par le ch. II
 al. 1 de l’O du 29 mai 2013 (RO 2013 1659) et le ch. II al. 2 de l’O du 18 nov. 2015 en vigueur depuis le 1er juil. 2016 (RO 2015 4961).
 
-O sur les chemins de fer
+51
 
 742.141.1
+
+52
+
+Chemins de fer
 
 d.
 
@@ -3507,13 +3452,10 @@ anormaux sur le réseau électrique d’un chemin de fer, à éliminer ces
 données comprennent, en rapport avec le réseau d’alimentation de traction, ladite technique et ses systèmes locaux, destinés exclusivement ou
 en majeure partie à l’exploitation ferroviaire. Elles incluent la transmission des données à distance.
 
-53
+O sur les chemins de fer
 
 742.141.1
-
-Chemins de fer
-
-Annexe 5230
+Annexe 5232
 (art. 15a, al. 1)
 
 Tronçons à voie normale non interopérables:
@@ -3534,17 +3476,18 @@ Arth-Goldau–Rigi–Vitznau
 Niederbipp–Oberbipp
 Wohlen–Villmergen
 
-230
-
-54
+232
 
 Introduite par le ch. II al. 2 de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1659).
 
-O sur les chemins de fer
+53
 
 742.141.1
-Annexe 6231
+
+Chemins de fer
+
+Annexe 6233
 (art. 15a, al. 2)
 
 Réseau principal interopérable
@@ -3576,16 +3519,16 @@ Lécheires (bif)–Bussigny
 Renens VD–Lausanne Sébeillon–Lausanne
 Renens VD–Bussigny
 Bussigny–Cossonay–Daillens (bif)
-231
+233
+
+54
 
 Introduite par le ch. II al. 2 de l’O du 29 mai 2013 (RO 2013 1659). Nouvelle teneur selon
 le ch. II al. 3 de l’O du 18 nov. 2015, en vigueur depuis le 1er juil. 2016 (RO 2015 4961).
 
-55
+O sur les chemins de fer
 
 742.141.1
-
-Chemins de fer
 
 Daillens (bif)–Chavornay
 Chavornay–Yverdon
@@ -3621,11 +3564,11 @@ Frutigen–Frutigen Nordportal (Abzw)
 Thun–Spiez
 Biel/Bienne–Biel Mett (Abzw)
 Biel Mett (Abzw)–Lengnau
-56
-
-O sur les chemins de fer
+55
 
 742.141.1
+
+Chemins de fer
 
 Lengnau–Solothurn West
 Solothurn West–Solothurn
@@ -3661,9 +3604,12 @@ Basel Bad Bf RB W 568–Basel Bad Rbf Staatsgrenze
 Muttenz–Gellert (Abzw)
 Pratteln–Basel SBB RB
 Basel SBB RB–Ruchfeld (Abzw)
-57
+56
+
+O sur les chemins de fer
 
 742.141.1
+
 Basel SBB RB–Basel SBB GB
 Basel SBB GB–Basel SBB
 Ruchfeld (Abzw)–Basel GB
@@ -3698,13 +3644,11 @@ Balerna–Chiasso Sm
 Rupperswil–Lenzburg
 Lenzburg–Gexi (Abzw)
 Gexi (Abzw)–Othmarsingen
-58
-
-Chemins de fer
-
-O sur les chemins de fer
+57
 
 742.141.1
+
+Chemins de fer
 
 Othmarsingen–Gruemet (Abzw)
 Gruemet (Abzw)–Heitersberg-Tunnel–Killwangen-Spreitenbach
@@ -3740,11 +3684,11 @@ Zürich Oerlikon–Zürich Wipkingen–Zürich HB
 Winterthur–Effretikon
 Effretikon–Hürlistein (Abzw)–Bassersdorf
 Bassersdorf–Zürich Flughafen–Opfikon (Abzw)
-59
+58
+
+O sur les chemins de fer
 
 742.141.1
-
-Chemins de fer
 
 Opfikon (Abzw)–Zürich Oerlikon
 Zürich Oerlikon–Hard (Abzw)–Zürich Hardbrücke–Zürich HB
@@ -3775,12 +3719,13 @@ Zürich Aussersihl (Abzw)–Zürich Wiedikon
 Zürich Wiedikon–Thalwil
 Zürich Aussersihl (Abzw)–Zimmerberg-Basistunnel–Thalwil
 
-60
-
-O sur les chemins de fer
+59
 
 742.141.1
-Annexe 7232
+
+Chemins de fer
+
+Annexe 7234
 (art. 15b, al. 2)
 
 Spécifications techniques d’interopérabilité
@@ -3829,17 +3774,17 @@ système ferroviaire de l’Union pour les personnes handicapées et les personn
 Règlement (UE) no 1301/2014 de la Commission du 18 novembre 2014
 concernant les spécifications techniques d’interopérabilité relatives au soussystème «énergie» du système ferroviaire de l’Union, JO L 356 du
 
-232
+234
 
 Intoduite par le ch. II al. 2 de l’O du 29 mai 2013 (RO 2013 1659). Nouvelle teneur selon
 le ch. II al. 3 de l’O du 18 nov. 2015 (RO 2015 4961). Mise à jour par le ch. II de l’O du
 6 nov. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3571).
 
-61
+60
+
+O sur les chemins de fer
 
 742.141.1
-
-Chemins de fer
 
 12.12.2014, p. 179; modifié par le règlement d’exécution (UE) 2018/868 de
 la Commission du 13 juin 2018, JO L 149 du 14.6.2018, p. 16.
@@ -3873,4 +3818,10 @@ la Commission, JO L 356 du 12.12.2014, p. 438; modifié en dernier lieu par
 le règlement d’exécution (UE) 2019/778 de la Commission du 16 mai 2019,
 JO L 139 I du 27.5.2019, p. 356.
 
+61
+
+742.141.1
+
 62
+
+Chemins de fer
