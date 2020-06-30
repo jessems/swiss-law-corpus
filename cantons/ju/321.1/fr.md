@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "321.1"
 title: "Loi d'introduction du Code de procédure pénale suisse"
 lang: "fr"
-version: "2018-09-01"
-source: "https://www.lexfind.ch/tolv/48592/fr"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/189010/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9166"
 format: "pdf"
 ---
@@ -243,8 +243,9 @@ jusqu'à concurrence du montant fixé pour l'inscription au casier judiciaire.
 
 3 Ils sont également compétents pour statuer sur les dénonciations découlant
 
-du non-paiement des amendes d'ordre infligées par la police aux usagers de
-la route selon la loi fédérale sur les amendes d'ordre7).
+du non-paiement des amendes d'ordre infligées en application de la loi
+fédérale du 18 mars 2016 sur les amendes d'ordre26) et de la loi du 29 janvier
+2020 portant introduction de la loi fédérale sur les amendes d'ordre27).25)
 4 Les collaborateurs désignés peuvent en particulier procéder à l'audition du
 
 contrevenant.
@@ -416,7 +417,7 @@ CPP)
 Art. 2720) Sous réserve de l'article 235, alinéas 2, 3 et 4, du Code de
 procédure pénale suisse1), les droits et obligations des prévenus en détention
 dans les établissements du Canton ainsi que les mesures disciplinaires sont
-réglés conformément à la loi sur les établissements de détention 22).
+réglés conformément à la loi sur les établissements de détention22).
 
 Surveillance des
 mesures de
@@ -524,7 +525,9 @@ Article 20a, alinéa 1
 
 321.1
 
-2 La loi sur l'introduction du Code pénal suisse du 9 novembre 197811) est
+2 La loi sur l'introduction du Code pénal suisse
+
+du 9 novembre 197811) est
 
 modifiée comme il suit :
 Articles 6, 23, 23a, 23b, 23c, 26, 26a, 26b, 27, 27a, 28, 29 et 29a
@@ -598,7 +601,7 @@ RSJU 181.1
 4) RSJU 551.1
 5) RS 210
 6) RSJU 211.1
-7) RS 741.03
+7) …
 8) RS 311.0
 9) RSJU 175.1
 10) Texte inséré dans ladite loi
@@ -609,7 +612,7 @@ RSJU 181.1
 15) 1er janvier 2011
 16) Nouvelle teneur selon le ch. XIIl de la loi du 23 mai 2012 portant modification des actes
 législatifs liés à l'adaptation du droit cantonal au nouveau droit fédéral de la protection de
-l'enfant et de l'adulte, en vigueur depuis le 1er janvier 2013
+l'enfant et de l'adulte, en vigueur depuis le 1 er janvier 2013
 2)
 
 11
@@ -626,10 +629,14 @@ en vigueur depuis le 1er mai 2014 (RSJU 342.1)
 2016
 20) Nouvelle teneur selon le ch. I de la loi du 27 septembre 2017, en vigueur depuis le
 1er janvier 2018
-21) Introduit par le ch. I de la loi du 27 septembre 2017, en vigueur depuis le 1er janvier 2018
+21) Introduit par le ch. I de la loi du 27 septembre 2017, en vigueur depuis le 1 er janvier 2018
 22) RSJU 342.1
 23) Nouvelle teneur selon le ch. I de la loi du 23 mai 2018, en vigueur depuis le 1er septembre
 2018
-24) Introduit par le ch. I de la loi du 23 mai 2018, en vigueur depuis le 1er septembre 2018
+24) Introduit par le ch. I de la loi du 23 mai 2018, en vigueur depuis le 1 er septembre 2018
+25) Nouvelle teneur selon l'article 14 de la loi du 29 janvier 2020 portant introduction de la loi
+fédérale sur les amendes d'ordre (LiLAO), en vigueur depuis le 1er juillet 2020
+26) RS 314.1
+27) RSJU 324.1
 
 12
