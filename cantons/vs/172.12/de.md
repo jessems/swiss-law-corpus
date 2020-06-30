@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.12"
 title: "Gesetz betreffend die Bezüge der Magistraten der vollziehenden Behörde"
 lang: "de"
-version: "2015-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/172.12/versions/1605/show_as_json"
+version: "2020-07-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/172.12/versions/3008/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19119"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>betreffend die Bezüge der Magistraten der vollziehenden Behörde
 
-vom 13.05.1981 (Stand 01.01.2015)
+vom 13.05.1981 (Stand 01.07.2020)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -29,7 +29,7 @@ verordnet:
 
 ###### Art. 2 \*
 
-<sup>1</sup> Der Staatskanzler bezieht eine jährliche Besoldung von 193'373 Franken.
+<sup>1</sup> Die Besoldung des Staatskanzlers wird vom Staatsrat festgelegt und entspricht dem Maximum der höchsten Lohnklasse der Lohntabelle der Kantonsverwaltung mit einem Zuschlag von 3 bis 12 Prozent. \*
 
 ###### Art. 3
 
@@ -86,6 +86,7 @@ CSW RO/AGS 1981 f 21 | d 20
 | 12.06.2014 | 01.01.2015 | Art. 6 Abs. 6 | geändert | BO/Abl. 27/2014, 51/2015 |
 | 12.06.2014 | 01.01.2015 | Titel T1 | eingefügt | BO/Abl. 27/2014, 51/2015 |
 | 12.06.2014 | 01.01.2015 | Art. T1-1 | eingefügt | BO/Abl. 27/2014, 51/2015 |
+| 12.02.2021 | 01.07.2020 | Art. 2 Abs. 1 | geändert | RO/AGS 2021-082, 2021-083 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -94,6 +95,7 @@ CSW RO/AGS 1981 f 21 | d 20
 | Erlass | 13.05.1981 | 13.05.1981 | Erstfassung | RO/AGS 1981 f 21 \| d 20 |
 | Art. 1 | 12.06.2014 | 01.01.2015 | totalrevidiert | BO/Abl. 27/2014, 51/2015 |
 | Art. 2 | 12.06.2014 | 01.01.2015 | totalrevidiert | BO/Abl. 27/2014, 51/2015 |
+| Art. 2 Abs. 1 | 12.02.2021 | 01.07.2020 | geändert | RO/AGS 2021-082, 2021-083 |
 | Art. 4 | 20.06.1995 | 01.01.1996 | totalrevidiert | RO/AGS 1995 f 34 \| d 36 |
 | Art. 4 | 11.09.2008 | 01.01.2009 | totalrevidiert | BO/Abl. 39/2008 |
 | Art. 6 | 20.06.1990 | 01.09.1990 | totalrevidiert | RO/AGS 1990 f 57 \| d 58 |
