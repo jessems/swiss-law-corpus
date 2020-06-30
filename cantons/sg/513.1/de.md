@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "513.1"
 title: "Normalarbeitsvertrag für hauswirtschaftliche Arbeitnehmerinnen und Arbeitnehmer"
 lang: "de"
-version: "1986-05-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/513.1/versions/207/show_as_json"
+version: "2020-07-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/513.1/versions/2978/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15503"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Normalarbeitsvertrag für hauswirtschaftliche Arbeitnehmerinnen und Arbeitnehmer
 
-vom 25.02.1986 (Stand 01.05.1986)
+vom 25.02.1986 (Stand 01.07.2020)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 
@@ -27,7 +27,7 @@ als Normalarbeitsvertrag:[^3]
 
 ###### Art. 1 Geltungsbereich a) Grundsatz
 
-<sup>1</sup> Dieser Normalarbeitsvertrag regelt die Arbeitsverhältnisse von Arbeitnehmerinnen und Arbeitnehmern (nachfolgend Arbeitnehmer genannt), die in Privat-, Geschäfts- oder Kollektivhaushalten, wie Heimen, Pensionen, Anstalten, Spitälern, hauptberuflich oder regelmässig teilzeitlich[^4] hauswirtschaftliche Arbeiten verrichten.
+<sup>1</sup> Dieser Normalarbeitsvertrag regelt die Arbeitsverhältnisse von Arbeitnehmerinnen und Arbeitnehmern (nachfolgend Arbeitnehmer genannt), die in Privat-, Geschäfts- oder Kollektivhaushalten, wie Heimen, Pensionen, Anstalten, Spitälern, hauptberuflich oder regelmässig teilzeitlich[^4] Betreuungsarbeiten oder hauswirtschaftliche Arbeiten verrichten.\*
 
 <sup>2</sup> Er gilt auch für Volontär- und Au-pair-Verhältnisse.
 
@@ -66,7 +66,7 @@ als Normalarbeitsvertrag:[^3]
 
 <sup>2</sup> Das Arbeitsverhältnis von regelmässig teilzeitlich[^9] Beschäftigten kann jederzeit unter Einhaltung einer Kündigungsfrist von einem Monat aufgelöst werden. Vorbehalten bleibt Abs. 1 lit. a.
 
-# (3.) III. Einsatz und Haftung des Arbeitnehmers
+# (3.) III. Einsatz des Arbeitnehmers\*
 
 ###### Art. 6 Einsatz
 
@@ -74,31 +74,37 @@ als Normalarbeitsvertrag:[^3]
 
 <sup>2</sup> Er ist zur Verschwiegenheit verpflichtet.
 
-###### Art. 7 Haftung
-
-<sup>1</sup> Der Arbeitnehmer ist für den Schaden verantwortlich, den er dem Arbeitgeber absichtlich oder fahrlässig zufügt. Bei leichter Fahrlässigkeit oder kleinem Schaden haftet er nur im Wiederholungsfall.
+###### Art. 7\* …
 
 # (4.) IV. Lohn
 
 ###### Art. 8 Grundsatz
 
-<sup>1</sup> Der Arbeitnehmer erhält den verabredeten oder den üblichen Lohn als Barlohn oder als Bar- und Naturallohn.
+<sup>1</sup> Der Arbeitnehmer erhält den verabredeten oder den üblichen Lohn als Barlohn oder als Bar- und Naturallohn. Es gelten die Mindestlöhne nach der eidgenössischen Verordnung über den Normalarbeitsvertrag für Arbeitnehmerinnen und Arbeitnehmer in der Hauswirtschaft vom 20. Oktober 2010[^11].\*
 
 <sup>2</sup> Unterkunft, Verpflegung und Besorgung der persönlichen Wäsche im Haushalt des Arbeitgebers sind Naturallohn.
 
-<sup>3</sup> Regelmässig teilzeitlich[^11] Beschäftigte arbeiten in der Regel im Stundenlohn.
+<sup>3</sup> Regelmässig teilzeitlich[^12] Beschäftigte arbeiten in der Regel im Stundenlohn.
 
 ###### Art. 9 Festsetzung
 
 <sup>1</sup> Der Lohn entspricht dem Aufgabenbereich, dem Ausbildungsstand und den Fähigkeiten des Arbeitnehmers und wird jährlich den Leistungen, den Dienstjahren und der Teuerung angepasst.
 
-<sup>2</sup> Er umfasst die nach der eidgenössischen Alters- und Hinterlassenenversicherung[^12] beitragspflichtigen Lohnbestandteile[^13], bei Bezügern von Renten dieser Versicherung[^14] auch den Freibetrag.
+<sup>2</sup> Er umfasst die nach der eidgenössischen Alters- und Hinterlassenenversicherung[^13] beitragspflichtigen Lohnbestandteile[^14], bei Bezügern von Renten dieser Versicherung[^15] auch den Freibetrag.
 
-<sup>3</sup> Familien- und Kinderzulagen sowie andere nach der eidgenössischen Alters- und Hinterlassenenversicherung[^15] nicht beitragspflichtige Bezüge dürfen bei der Festsetzung des Lohns nicht berücksichtigt werden.
+<sup>3</sup> Familien- und Kinderzulagen sowie andere nach der eidgenössischen Alters- und Hinterlassenenversicherung[^16] nicht beitragspflichtige Bezüge dürfen bei der Festsetzung des Lohns nicht berücksichtigt werden.
+
+###### Art. 9a\* Lohnzuschlag
+
+<sup>1</sup> Nachtarbeit zwischen 23 Uhr und 6 Uhr wird mit einem Lohnzuschlag von 25 Prozent abgegolten.
+
+<sup>2</sup> Überstundenarbeit wird entweder mit einem Lohnzuschlag von 25 Prozent abgegolten oder innert eines Jahres durch Freizeit oder Ferien ausgeglichen. Überstunden fallen an, wenn die vereinbarte wöchentliche Arbeitszeit überschritten wird.
 
 ###### Art. 10 Auszahlung
 
-<sup>1</sup> Der Arbeitgeber zahlt den Barlohn einschliesslich Sozialzulagen und Lohnzuschlag von 25 Prozent für Überstunden spätestens am Monatsende.
+<sup>1</sup> Der Arbeitgeber zahlt den Barlohn einschliesslich Sozialzulagen und Lohnzuschlag spätestens am Monatsende.\*
+
+<sup>2</sup> Der Arbeitgeber händigt dem Arbeitnehmer wenigstens einmal monatlich eine detaillierte Lohnabrechnung aus. Die Lohnabrechnung weist den Ferienlohn, die Arbeitszeit während des Tages und der Nacht sowie die Präsenzzeit aus.\*
 
 ###### Art. 11 Lohnfortzahlungspflicht bei Arbeitsverhinderung
 
@@ -132,7 +138,7 @@ als Normalarbeitsvertrag:[^3]
 
 <sup>3</sup> Dem Arbeitnehmer, der das 18. Altersjahr noch nicht vollendet hat, ist eine tägliche Ruhezeit von wenigstens zehn aufeinanderfolgenden Stunden zu gewähren.
 
-<sup>4</sup> Die Arbeitszeit des regelmässig teilzeitlich[^16] Beschäftigten richtet sich nach Vereinbarung.
+<sup>4</sup> Die Arbeitszeit des regelmässig teilzeitlich[^17] Beschäftigten richtet sich nach Vereinbarung.
 
 ###### Art. 14 Überstundenarbeit
 
@@ -140,24 +146,31 @@ als Normalarbeitsvertrag:[^3]
 
 <sup>2</sup> Wird die Überstundenarbeit nicht durch Lohnzahlung mit 25 Prozent Zuschlag abgegolten, so kann sie innert eines Jahres durch Freizeit oder Ferien ausgeglichen werden. In diesem Fall wird jeweils Ende Monat über die Überstundenarbeit abgerechnet.
 
+###### Art. 14a\* Arbeitszeiterfassung
+
+<sup>1</sup> Eine Arbeitszeiterfassung weist wenigstens die aktiven Arbeitsstunden, die Präsenzzeit, die Nachtarbeit zwischen 23 Uhr und 6 Uhr sowie die Ferien aus.
+
+<sup>2</sup> Wenigstens einmal monatlich unterzeichnen Arbeitgeber und Arbeitnehmer die Arbeitszeiterfassung. Der Arbeitgeber händigt dem Arbeitnehmer die unterzeichnete Arbeitszeiterfassung aus.
+
 ###### Art. 15 Arbeitsfreie Tage a) im allgemeinen
 
 <sup>1</sup> Der Arbeitnehmer hat Anspruch auf einen ganzen und einen halben freien Tag je Woche. Arbeitsfreie Tage sind in der Regel zusammenhängend zu gewähren.
 
 <sup>2</sup> Der ganze freie Tag ist nach Möglichkeit am Sonntag zu gewähren, der halbe freie Tag am Nachmittag ohne Arbeitsbereitschaft am Abend.
 
-<sup>3</sup> Der Arbeitnehmer hat Anspruch auf einen halben freien Tag, wenn er an einem öffentlichen Ruhetag[^17], ausser Sonntag, oder an einem hohen Feiertag[^18] arbeitet.
+<sup>3</sup> Der Arbeitnehmer hat Anspruch auf einen halben freien Tag, wenn er an einem öffentlichen Ruhetag[^18], ausser Sonntag, oder an einem hohen Feiertag[^19] arbeitet.
 
 ###### Art. 16 b) besondere Fälle
 
 <sup>1</sup> Der Arbeitnehmer hat Anspruch auf bezahlte arbeitsfreie Tage:
 
-- a) bei Verheiratung zwei Tage;
-- b) bei Heirat von Kindern einen Tag;
-- c) bei Todesfall von Ehegatten, Kindern und Eltern bis drei Tage;
-- d) nach erfolgter Kündigung für das Aufsuchen einer anderen Arbeitsstelle insgesamt einen Tag.
+- a)\* bei Verheiratung oder Eintragung der Partnerschaft zwei Tage;
+- b)\* bei Heirat oder Eintragung der Partnerschaft von Kindern einen Tag;
+- c)\* bei Todesfall von Ehegatten, eingetragenen Partnern, Kindern und Eltern bis drei Tage;
+- d)\* nach erfolgter Kündigung für das Aufsuchen einer anderen Arbeitsstelle insgesamt einen Tag;
+- e)\* bei Geburt von eigenen Kindern oder Adoption von Kindern zwei Tage.
 
-<sup>2</sup> Der männliche Arbeitnehmer hat bei Geburt eines Kindes Anspruch auf einen bezahlten arbeitsfreien Tag.
+<sup>2</sup> …\*
 
 ###### Art. 17 Ferien a) Anspruch
 
@@ -176,15 +189,15 @@ als Normalarbeitsvertrag:[^3]
 
 ###### Art. 19 Unfälle und Berufskrankheiten
 
-<sup>1</sup> Der Arbeitgeber versichert den Arbeitnehmer nach dem Bundesgesetz über die Unfallversicherung (UVG)[^19] für Berufs- und Nichtberufsunfälle sowie für Berufskrankheiten.
+<sup>1</sup> Der Arbeitgeber versichert den Arbeitnehmer nach dem Bundesgesetz über die Unfallversicherung (UVG)[^20] für Berufs- und Nichtberufsunfälle sowie für Berufskrankheiten.
 
 <sup>2</sup> Er trägt die Kosten für die Versicherung für Berufsunfälle und Berufskrankheiten.
 
-<sup>3</sup> Der Arbeitnehmer trägt die Kosten für die Versicherung für Nichtberufsunfälle.[^20]
+<sup>3</sup> Der Arbeitnehmer trägt die Kosten für die Versicherung für Nichtberufsunfälle.[^21]
 
 ###### Art. 20 Krankheit
 
-<sup>1</sup> Der Arbeitgeber sorgt dafür, dass der Arbeitnehmer bei einer anerkannten Krankenkasse[^21] für Krankenpflege versichert ist (Arzt-, Arznei- und Spitalkosten in der Allgemeinen Abteilung).[^22] Der Arbeitnehmer trägt die Kosten.
+<sup>1</sup> Der Arbeitgeber sorgt dafür, dass der Arbeitnehmer bei einer anerkannten Krankenkasse[^22] für Krankenpflege versichert ist (Arzt-, Arznei- und Spitalkosten in der Allgemeinen Abteilung).[^23] Der Arbeitnehmer trägt die Kosten.
 
 <sup>2</sup> Der Arbeitgeber schliesst für den Arbeitnehmer eine Krankengeldversicherung mit einer Leistungsdauer von 720 Tagen innert 900 aufeinanderfolgenden Tagen ab (Taggeld von 80 Prozent des Lohns ab dem 31. Krankheitstag), sofern das Arbeitsverhältnis für mehr als einen Monat eingegangen worden ist. Arbeitgeber und Arbeitnehmer tragen die Kosten je zur Hälfte.
 
@@ -192,7 +205,7 @@ als Normalarbeitsvertrag:[^3]
 
 ###### Art. 21 Berufliche Vorsorge
 
-<sup>1</sup> Der Arbeitgeber versichert den Arbeitnehmer nach den Mindestvorschriften des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG)[^23]. Arbeitgeber und Arbeitnehmer tragen die Kosten je zur Hälfte.
+<sup>1</sup> Der Arbeitgeber versichert den Arbeitnehmer nach den Mindestvorschriften des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG)[^24]. Arbeitgeber und Arbeitnehmer tragen die Kosten je zur Hälfte.
 
 <sup>2</sup> Untersteht der Arbeitnehmer der obligatorischen beruflichen Vorsorge nicht, so hat er Anspruch auf eine Abgangsentschädigung in der Höhe von:
 
@@ -201,7 +214,37 @@ als Normalarbeitsvertrag:[^3]
 - c) fünf Monatslöhnen nach 31 bis 40 Dienstjahren;
 - d) sechs Monatslöhnen nach 40 Dienstjahren.
 
-<sup>3</sup> Ist die Freizügigkeitsleistung[^24] nach BVG[^25] geringer als die Abgangsentschädigung nach Abs. 2, so wird die Differenz dem Altersguthaben[^26] des Arbeitnehmers zugeschlagen.
+<sup>3</sup> Ist die Freizügigkeitsleistung[^25] nach BVG[^26] geringer als die Abgangsentschädigung nach Abs. 2, so wird die Differenz dem Altersguthaben[^27] des Arbeitnehmers zugeschlagen.
+
+# (6<sup>bis</sup>.) VI<sup>bis</sup>. 24-Stunden-Betreuung\*
+
+###### Art. 21a\* Hausgemeinschaft
+
+<sup>1</sup> Die Bestimmungen dieses Abschnitts sind auf Arbeitnehmer anwendbar, die im Rahmen einer 24-Stunden-Betreuung hauswirtschaftliche Leistungen in Form von Hilfe und Unterstützung im Haushalt oder Betreuungsleistungen erbringen und deshalb im Haushalt der zu betreuenden Person wohnen.
+
+<sup>2</sup> Jugendliche können nicht für diese Art der Betreuung angestellt werden.
+
+###### Art. 21b\* Präsenzzeit a) Definition
+
+<sup>1</sup> Die Zeit, während der sich der Arbeitnehmer im Haushalt oder in den Räumen der zu betreuenden Person aufhält, ohne dass ein aktiver Arbeitseinsatz erfolgt, während der er sich aber der zu betreuenden Person zur Verfügung halten muss, gilt als Präsenzzeit. Dasselbe gilt für die Rufbereitschaft, während der ausserhalb des Hauses die telefonische Erreichbarkeit bei Bedarf jederzeit gewährleistet sein muss.
+
+###### Art. 21c\* b) Anrechnung der Präsenzzeit
+
+<sup>1</sup> Die im Rahmen einer 24-Stunden-Betreuung geleistete Präsenzzeit wird wenigstens zu einem Viertel als Arbeitszeit angerechnet.
+
+<sup>2</sup> Sie wird in der Arbeitszeiterfassung gesondert ausgewiesen.
+
+###### Art. 21d\* Minimal anzurechnende Arbeitszeit
+
+<sup>1</sup> Je Einsatztag werden wenigstens sieben Stunden Arbeitszeit angerechnet. Ausgenommen sind freie Tage. Wird ein halber freier Tag bezogen, werden wenigstens dreieinhalb Stunden Arbeitszeit angerechnet und höchstens fünf Stunden Arbeitszeit geleistet.
+
+###### Art. 21e\* Pause
+
+<sup>1</sup> Dem Arbeitnehmer werden täglich wenigstens zwei Stunden Pause gewährt. Die Pause muss nicht am Arbeitsplatz verbracht werden. Mussten in der vorhergehenden Nacht mehrere Einsätze geleistet werden, beträgt die Pause wenigstens vier Stunden.
+
+###### Art. 21f\* Reisekosten
+
+<sup>1</sup> Der Arbeitgeber bezahlt dem Arbeitnehmer die Kosten für die notwendigen An- und Rückreisen zwischen Wohn- und Einsatzort. Die Reisekosten dürfen nicht vom Lohn abgezogen werden.
 
 # (7.) VII. Schlussbestimmungen
 
@@ -211,15 +254,17 @@ als Normalarbeitsvertrag:[^3]
 
 ###### Art. 23 Aushändigung des Normalarbeitsvertrags
 
-<sup>1</sup> Der Arbeitgeber händigt dem Arbeitnehmer zu Beginn des Arbeitsverhältnisses diesen Normalarbeitsvertrag aus.[^27]
+<sup>1</sup> Der Arbeitgeber händigt dem Arbeitnehmer zu Beginn des Arbeitsverhältnisses diesen Normalarbeitsvertrag aus.[^28]
 
-###### Art. 24 Streitigkeiten
+###### Art. 24 Arbeitsrechtliche Klagen\*
 
-<sup>1</sup> Für Streitigkeiten aus dem Arbeitsverhältnis kann nach Art. 65 des Gesetzes über die Zivilrechtspflege[^28] das Arbeitsgericht angerufen werden.
+<sup>1</sup> Für arbeitsrechtliche Klagen ist das Gericht am Wohnsitz oder Sitz der beklagten Partei oder an dem Ort, an dem der Arbeitnehmer gewöhnlich die Arbeit verrichtet, zuständig.[^29]\*
+
+<sup>2</sup> Für Streitigkeiten aus dem Arbeitsverhältnis bis zu einem Streitwert von Fr. 30'000.– gilt das vereinfachte Verfahren.[^30]\*
 
 ###### Art. 25 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Der Normalarbeitsvertrag für hauswirtschaftliche Arbeitnehmer vom 19. Dezember 1972[^29] wird aufgehoben.
+<sup>1</sup> Der Normalarbeitsvertrag für hauswirtschaftliche Arbeitnehmer vom 19. Dezember 1972[^31] wird aufgehoben.
 
 ###### Art. 26 Vollzugsbeginn
 
@@ -232,12 +277,60 @@ nGS 21–53
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 21–53 | 25.02.1986 | 01.05.1986 |
+| Art. 1, Abs. 1 | geändert | 2020-034 | 12.05.2020 | 01.07.2020 |
+| Gliederungstitel 3. | geändert | 2020-034 | 12.05.2020 | 01.07.2020 |
+| Art. 7 | aufgehoben | 2020-034 | 12.05.2020 | 01.07.2020 |
+| Art. 8, Abs. 1 | geändert | 2020-034 | 12.05.2020 | 01.07.2020 |
+| Art. 9a | eingefügt | 2020-034 | 12.05.2020 | 01.07.2020 |
+| Art. 10, Abs. 1 | geändert | 2020-034 | 12.05.2020 | 01.07.2020 |
+| Art. 10, Abs. 2 | eingefügt | 2020-034 | 12.05.2020 | 01.07.2020 |
+| Art. 14a | eingefügt | 2020-034 | 12.05.2020 | 01.07.2020 |
+| Art. 16, Abs. 1, a) | geändert | 2020-034 | 12.05.2020 | 01.07.2020 |
+| Art. 16, Abs. 1, b) | geändert | 2020-034 | 12.05.2020 | 01.07.2020 |
+| Art. 16, Abs. 1, c) | geändert | 2020-034 | 12.05.2020 | 01.07.2020 |
+| Art. 16, Abs. 1, d) | geändert | 2020-034 | 12.05.2020 | 01.07.2020 |
+| Art. 16, Abs. 1, e) | eingefügt | 2020-034 | 12.05.2020 | 01.07.2020 |
+| Art. 16, Abs. 2 | aufgehoben | 2020-034 | 12.05.2020 | 01.07.2020 |
+| Gliederungstitel 6<sup>bis</sup>. | eingefügt | 2020-034 | 12.05.2020 | 01.07.2020 |
+| Art. 21a | eingefügt | 2020-034 | 12.05.2020 | 01.07.2020 |
+| Art. 21b | eingefügt | 2020-034 | 12.05.2020 | 01.07.2020 |
+| Art. 21c | eingefügt | 2020-034 | 12.05.2020 | 01.07.2020 |
+| Art. 21d | eingefügt | 2020-034 | 12.05.2020 | 01.07.2020 |
+| Art. 21e | eingefügt | 2020-034 | 12.05.2020 | 01.07.2020 |
+| Art. 21f | eingefügt | 2020-034 | 12.05.2020 | 01.07.2020 |
+| Art. 24 | Artikeltitel geändert | 2020-034 | 12.05.2020 | 01.07.2020 |
+| Art. 24, Abs. 1 | geändert | 2020-034 | 12.05.2020 | 01.07.2020 |
+| Art. 24, Abs. 2 | eingefügt | 2020-034 | 12.05.2020 | 01.07.2020 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 25.02.1986 | 01.05.1986 | Erlass | Grunderlass | 21–53 |
+| 12.05.2020 | 01.07.2020 | Art. 1, Abs. 1 | geändert | 2020-034 |
+| 12.05.2020 | 01.07.2020 | Gliederungstitel 3. | geändert | 2020-034 |
+| 12.05.2020 | 01.07.2020 | Art. 7 | aufgehoben | 2020-034 |
+| 12.05.2020 | 01.07.2020 | Art. 8, Abs. 1 | geändert | 2020-034 |
+| 12.05.2020 | 01.07.2020 | Art. 9a | eingefügt | 2020-034 |
+| 12.05.2020 | 01.07.2020 | Art. 10, Abs. 1 | geändert | 2020-034 |
+| 12.05.2020 | 01.07.2020 | Art. 10, Abs. 2 | eingefügt | 2020-034 |
+| 12.05.2020 | 01.07.2020 | Art. 14a | eingefügt | 2020-034 |
+| 12.05.2020 | 01.07.2020 | Art. 16, Abs. 1, a) | geändert | 2020-034 |
+| 12.05.2020 | 01.07.2020 | Art. 16, Abs. 1, b) | geändert | 2020-034 |
+| 12.05.2020 | 01.07.2020 | Art. 16, Abs. 1, c) | geändert | 2020-034 |
+| 12.05.2020 | 01.07.2020 | Art. 16, Abs. 1, d) | geändert | 2020-034 |
+| 12.05.2020 | 01.07.2020 | Art. 16, Abs. 1, e) | eingefügt | 2020-034 |
+| 12.05.2020 | 01.07.2020 | Art. 16, Abs. 2 | aufgehoben | 2020-034 |
+| 12.05.2020 | 01.07.2020 | Gliederungstitel 6<sup>bis</sup>. | eingefügt | 2020-034 |
+| 12.05.2020 | 01.07.2020 | Art. 21a | eingefügt | 2020-034 |
+| 12.05.2020 | 01.07.2020 | Art. 21b | eingefügt | 2020-034 |
+| 12.05.2020 | 01.07.2020 | Art. 21c | eingefügt | 2020-034 |
+| 12.05.2020 | 01.07.2020 | Art. 21d | eingefügt | 2020-034 |
+| 12.05.2020 | 01.07.2020 | Art. 21e | eingefügt | 2020-034 |
+| 12.05.2020 | 01.07.2020 | Art. 21f | eingefügt | 2020-034 |
+| 12.05.2020 | 01.07.2020 | Art. 24 | Artikeltitel geändert | 2020-034 |
+| 12.05.2020 | 01.07.2020 | Art. 24, Abs. 1 | geändert | 2020-034 |
+| 12.05.2020 | 01.07.2020 | Art. 24, Abs. 2 | eingefügt | 2020-034 |
 
 [^1]: BG betreffend die Ergänzung des Schweizerischen Zivilgesetzbuchs (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR 220.
 [^2]: sGS 911.1.
@@ -249,22 +342,24 @@ nGS 21–53
 [^8]: Für Lehrlinge beträgt die Kündigungsfrist sieben Tage; vgl. Art. 346 des BG betreffend die Ergänzung des Schweizerischen Zivilgesetzbuchs (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR 220.
 [^9]: Teilzeitlich beschäftigt ist, wer sich zur regelmässigen Leistung von stunden-, halbtage- oder tageweiser Arbeit im Dienst des Arbeitgebers verpflichtet; vgl. Art. 319 Abs. 2 des BG betreffend die Ergänzung des Schweizerischen Zivilgesetzbuchs (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR 220.
 [^10]: Vgl. insbesondere auch Art. 328 des BG betreffend die Ergänzung des Schweizerischen Zivilgesetzbuchs (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR 220.
-[^11]: Teilzeitlich beschäftigt ist, wer sich zur regelmässigen Leistung von stunden-, halbtage- oder tageweiser Arbeit im Dienst des Arbeitgebers verpflichtet; vgl. Art. 319 Abs. 2 des BG betreffend die Ergänzung des Schweizerischen Zivilgesetzbuchs (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR 220.
-[^12]: Vgl. Alters- und Hinterlassenenversicherung, SR 831.1.
-[^13]: Vgl. Art. 5 des BG über die Alters- und Hinterlassenenversicherung vom 20. Dezember 1946, SR 831.10.
-[^14]: Vgl. Alters- und Hinterlassenenversicherung, SR 831.1.
+[^11]: SR 221.215.329.4.
+[^12]: Teilzeitlich beschäftigt ist, wer sich zur regelmässigen Leistung von stunden-, halbtage- oder tageweiser Arbeit im Dienst des Arbeitgebers verpflichtet; vgl. Art. 319 Abs. 2 des BG betreffend die Ergänzung des Schweizerischen Zivilgesetzbuchs (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR 220.
+[^13]: Vgl. Alters- und Hinterlassenenversicherung, SR 831.1.
+[^14]: Vgl. Art. 5 des BG über die Alters- und Hinterlassenenversicherung vom 20. Dezember 1946, SR 831.10.
 [^15]: Vgl. Alters- und Hinterlassenenversicherung, SR 831.1.
-[^16]: Teilzeitlich beschäftigt ist, wer sich zur regelmässigen Leistung von stunden-, halbtage- oder tageweiser Arbeit im Dienst des Arbeitgebers verpflichtet; vgl. Art. 319 Abs. 2 des BG betreffend die Ergänzung des Schweizerischen Zivilgesetzbuchs (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR 220.
-[^17]: Öffentliche Ruhetage sind die Sonntage sowie die Feiertage Neujahr, Karfreitag, Ostermontag, Auffahrt, Pfingstmontag, 1. November, Weihnachten und Stephanstag; vgl. Art. 2RTG, sGS 454.1.
-[^18]: Hohe Feiertage sind der Karfreitag, der Oster- und der Pfingstsonntag, der Eidgenössische Bettag und Weihnachten; vgl. Art. 3RTG, sGS 454.1.
-[^19]: BG über die Unfallversicherung vom 20. März 1981, SR 832.20.
-[^20]: Vgl. Art. 91 Abs. 2 des BG über die Unfallversicherung vom 20. März 1981, SR 832.20.
-[^21]: BG über die Krankenversicherung vom 18. März 1994, SR 832.10.
-[^22]: Vgl. EG zum BG über die Krankenversicherung, sGS 331.11.
-[^23]: BG über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge vom 25. Juni 1982, SR 831.40.
-[^24]: Art. 28 des BG über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge vom 25. Juni 1982, SR 831.40; Art. 331a und 331b des BG betreffend die Ergänzung des Schweizerischen Zivilgesetzbuchs (Fünter Teil: Obligationenrecht) vom 30. März 1911, SR 220.
-[^25]: BG über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge vom 25. Juni 1982, SR 831.40.
-[^26]: Art. 15 des BG über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge vom 25. Juni 1982, SR 831.40.
-[^27]: Dieser Erlass ist zu beziehen bei der Staatskanzlei, Drucksachenverkauf, Regierungsgebäude, 9001 St.Gallen.
-[^28]: sGS 961.1.
-[^29]: nGS 16–56 (sGS 513.1).
+[^16]: Vgl. Alters- und Hinterlassenenversicherung, SR 831.1.
+[^17]: Teilzeitlich beschäftigt ist, wer sich zur regelmässigen Leistung von stunden-, halbtage- oder tageweiser Arbeit im Dienst des Arbeitgebers verpflichtet; vgl. Art. 319 Abs. 2 des BG betreffend die Ergänzung des Schweizerischen Zivilgesetzbuchs (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR 220.
+[^18]: Öffentliche Ruhetage sind die Sonntage sowie die Feiertage Neujahr, Karfreitag, Ostermontag, Auffahrt, Pfingstmontag, 1. November, Weihnachten und Stephanstag; vgl. Art. 2RTG, sGS 454.1.
+[^19]: Hohe Feiertage sind der Karfreitag, der Oster- und der Pfingstsonntag, der Eidgenössische Bettag und Weihnachten; vgl. Art. 3RTG, sGS 454.1.
+[^20]: BG über die Unfallversicherung vom 20. März 1981, SR 832.20.
+[^21]: Vgl. Art. 91 Abs. 2 des BG über die Unfallversicherung vom 20. März 1981, SR 832.20.
+[^22]: BG über die Krankenversicherung vom 18. März 1994, SR 832.10.
+[^23]: Vgl. EG zum BG über die Krankenversicherung, sGS 331.11.
+[^24]: BG über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge vom 25. Juni 1982, SR 831.40.
+[^25]: Art. 28 des BG über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge vom 25. Juni 1982, SR 831.40; Art. 331a und 331b des BG betreffend die Ergänzung des Schweizerischen Zivilgesetzbuchs (Fünter Teil: Obligationenrecht) vom 30. März 1911, SR 220.
+[^26]: BG über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge vom 25. Juni 1982, SR 831.40.
+[^27]: Art. 15 des BG über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge vom 25. Juni 1982, SR 831.40.
+[^28]: Dieser Erlass ist zu beziehen bei der Staatskanzlei, Drucksachenverkauf, Regierungsgebäude, 9001 St.Gallen.
+[^29]: Art. 34 Abs. 1 der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008, SR 272.
+[^30]: Art. 243 ff. der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008, SR 272.
+[^31]: nGS 16–56 (sGS 513.1).
