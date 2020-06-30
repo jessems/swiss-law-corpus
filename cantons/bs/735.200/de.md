@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "735.200"
 title: "Verordnung über den Brandschutz"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/186204/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/240454/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4434"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Brandschutzverordnung
 735.200
 
 Verordnung über den Brandschutz
-Vom 21. Dezember 2004 (Stand 1. Januar 2009)
+Vom 21. Dezember 2004 (Stand 1. Juli 2020)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf das Gebäudeversicherungsgesetz vom 22. März 1973 1), die §§ 59 und 88 des Bau- und
 Planungsgesetzes (BPG) vom 17. November 1999 2) und auf die geltenden Schweizerischen Brandschutzvorschriften der Vereinigung Kantonaler Feuerversicherungen (VKF),
@@ -76,7 +76,7 @@ II. Brandschutzvorschriften
 Unter dem Vorbehalt weitergehender Bestimmungen sind die Schweizerischen Brandschutzvorschriften VKF als kantonales Recht anwendbar.
 2
 Die Liste der anwendbaren Gesetze, Verordnungen, Normen, Richtlinien und Leitsätze kann bei der
-Feuerpolizei oder beim Bauinspektorat 3) (Bau- und Verkehrsdepartement) eingesehen werden. 4)
+Feuerpolizei oder beim Bauinspektorat 3) (Bau- und Verkehrsdepartement) eingesehen werden. *
 1
 
 § 3
@@ -117,17 +117,15 @@ oder einen Sicherheitsbeauftragten zu bestimmen.
 2
 Die Sicherheitsbeauftragte oder der Sicherheitsbeauftragte
 – informiert und berät die Geschäftsleitung in Belangen des Brandschutzes;
-– kontrolliert und wartet alle im Objekt vorhandenen fest installierten und mobilen Brandschutzein richtungen und -geräte;
+– kontrolliert und wartet alle im Objekt vorhandenen fest installierten und mobilen Brandschutzeinrichtungen und -geräte;
 – überwacht Reparaturarbeiten im Objekt, insbesondere die Ausführung feuergefährlicher Arbeiten;
 – verfügt über ein Pflichtenheft mit Aufgabenbeschrieb und Regelung ihrer respektive seiner Kompetenzen;
+– hat Gelegenheit, sich ausbilden und periodisch fortbilden zu lassen;
 1
 
 3)
-4)
 
 § 2 Abs. 2: Jetzt: Bau- und Gastgewerbeinspektorat.
-§ 2 Abs. 2 geändert durch § 3 Ziff. 77 der Zuständigkeitsverordnung vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG
-153.110).
 
 2
 
@@ -135,7 +133,6 @@ Brandschutzverordnung
 
 735.200
 
-– hat Gelegenheit, sich ausbilden und periodisch fortbilden zu lassen;
 – ist Kontaktperson zur Feuerpolizei.
 § 7
 
@@ -204,7 +201,7 @@ Brandschutzverordnung
 
 735.200
 
-1. Wartung von Feuerungs- und Abgasanlagen 5)
+1. Wartung von Feuerungs- und Abgasanlagen 4)
 § 12
 Feuerungsanlagen in Gebäuden müssen periodisch durch Fachleute gereinigt und auf Sicherheitsmängel untersucht werden.
 2
@@ -213,7 +210,8 @@ Die Feuerpolizei legt die Reinigungsintervalle für Feuerungs- und Abgasanlagen 
 Als Fachleute gelten:
 a)
 diplomierte Kaminfegermeisterinnen und -meister;
-b) Personen und Unternehmungen, die zur Reinigung von Feuerungs- und Abgasanlagen zugelassen sind;
+b)
+Personen und Unternehmungen, die zur Reinigung von Feuerungs- und Abgasanlagen zugelassen sind;
 c)
 die unter Aufsicht dieser Personen arbeitenden Hilfspersonen.
 1
@@ -259,7 +257,7 @@ Es sind die notwendigen Auskünfte wahrheitsgetreu zu erteilen.
 Die Kontrollen sind soweit möglich im Beisein der Gebäudeeigentümerin oder des Gebäudeeigentümers sowie nach vorheriger Benachrichtigung der Nutzerinnen und Nutzer durchzuführen.
 1
 
-5)
+4)
 
 Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder -ziffern.
 
@@ -271,7 +269,7 @@ Brandschutzverordnung
 
 3. Offene Feuer
 § 19
-Feuer mit offener Flamme sind immer unter Kontrolle zu halten und müssen jederzeit gelöscht werden können.
+Feuer mit offener Flamme sind immer unter Kontrolle zu halten und müssen jederzeit gelöscht wer den können.
 2
 Infolge Wärmestrahlung oder Funkenflug darf keine Brandgefahr entstehen.
 3
@@ -313,7 +311,7 @@ Die Lagerung und der Verkauf von Feuerwerk und von feuer- und explosionsgefährl
 sind bewilligungspflichtig.
 2
 Die Bewilligung wird von der Feuerpolizei auf den Namen der verantwortlichen Person ausgestellt
-und ist nicht auf andere Personen übertragbar. Die Bewilligung erlischt, wenn der Betrieb oder das La ger verlegt werden.
+und ist nicht auf andere Personen übertragbar. Die Bewilligung erlischt, wenn der Betrieb oder das Lager verlegt werden.
 3
 Der Detailverkauf von Feuerwerk ist nur in der Zeit vom 10. Juli bis zum 1. August gestattet.
 4
@@ -365,12 +363,6 @@ Nach Beendigung feuergefährlicher Arbeiten müssen die notwendigen Kontrollen d
 
 Es sind ausreichende Flucht- und Rettungswege anzulegen und ständig freizuhalten.
 
-6
-
-Brandschutzverordnung
-
-735.200
-
 § 30
 Material, das sich leicht entzünden lässt, ist im Freien soweit von Gebäuden entfernt zu lagern, dass
 diese im Brandfall nicht gefährdet sind. Dies gilt insbesondere für Verpackungsmaterial und für in
@@ -385,29 +377,35 @@ Die Feuerpolizei prüft im Einvernehmen mit dem Kantonalen Arbeitsinspektorat Ba
 1
 
 6. Blitzschutz
-§ 32 6)
+§ 32 *
 1
 2
 
 Die Feuerpolizei entscheidet, welche Gebäude und Anlagen mit Blitzschutzanlagen zu schützen sind.
 Sie macht die entsprechenden Auflagen im Baubewilligungsverfahren.
 
-§ 33 7)
+6
+
+Brandschutzverordnung
+
+735.200
+
+§ 33 *
 1
 
 Die Feuerpolizei organisiert die Abnahme von neu erstellten Blitzschutzanlagen.
 
-§ 34 8)
+§ 34 *
 Bei bestehenden Blitzschutzanlagen koordiniert die Feuerpolizei die periodischen Kontrollen innerhalb der erforderlichen Zeitintervalle.
 1
 
-§ 35 9)
+§ 35 *
 Berechtigt zur Erstellung und Ausführung von Blitzschutzanlagen sind diejenigen Firmen, deren Inhaberin oder Inhaber oder die verantwortliche Fachperson sich über die Teilnahme eines anerkannten
 Instruktionskurses oder eine gleichberechtigte Ausbildung ausweisen können und bei der Feuerpolizei
 registriert sind.
 1
 
-§ 36 10)
+§ 36 *
 Die Gebäudeeigentümerin und der Gebäudeeigentümer sind dafür verantwortlich, dass die Blitzschutzanlagen immer in funktionstüchtigem Zustand sind.
 2
 Nach einem Blitzeinschlag ist die Feuerpolizei zu benachrichtigen.
@@ -416,31 +414,11 @@ Die Feuerpolizei veranlasst, zu Lasten der Gebäudeeigentümerin oder des Gebäu
 erfolgter Meldung die Funktionskontrolle der Blitzschutzanlage durch eine befugte Fachperson.
 1
 
-§ 37 11)
+§ 37 *
 Neu erstellte oder geänderte Blitzschutzanlagen sind der Feuerpolizei durch die verantwortliche
 Fachperson oder durch die Bauherrschaft unaufgefordert zu melden, solange die wesentlichen Teile
 noch sichtbar sind. Nach der Fertigstellung ist die Anlage von der verantwortlichen Fachperson unaufgefordert der Feuerpolizei zur Prüfung anzumelden.
 1
-
-6)
-7)
-8)
-9)
-10)
-11)
-
-§ 32 in der Fassung des RRB vom 6. 3. 2007 (wirksam seit 11. 3. 2007).
-§ 33 in der Fassung des RRB vom 6. 3. 2007 (wirksam seit 11. 3. 2007).
-§ 34 in der Fassung des RRB vom 6. 3. 2007 (wirksam seit 11. 3. 2007).
-§ 35 in der Fassung des RRB vom 6. 3. 2007 (wirksam seit 11. 3. 2007).
-§ 36 in der Fassung des RRB vom 6. 3. 2007 (wirksam seit 11. 3. 2007).
-§ 37 in der Fassung des RRB vom 6. 3. 2007 (wirksam seit 11. 3. 2007).
-
-7
-
-Brandschutzverordnung
-
-735.200
 
 7. Aus-, Weiter- und Fortbildung, Instruktion
 § 38
@@ -454,7 +432,7 @@ Sie orientiert die Einwohnerinnen und Einwohner des Kantons Basel-Stadt in den M
 1
 2
 
-§ 40 12)
+§ 40 *
 
 Gebühren
 
@@ -468,9 +446,29 @@ Werden Mitarbeiterinnen oder Mitarbeiter der Berufsfeuerwehr Basel zu einer Abna
 erfolgt die Verrechnung für ihre Tätigkeit gemäss der Gebührenverordnung der Feuerwehr BaselStadt.
 1
 
+7
+
+Brandschutzverordnung
+
+735.200
+
 V. Rechtsmittel
 § 41
 Verfügungen der Feuerpolizei, die sich auf Brandschutzvorschriften stützen, können nach den allgemeinen Bestimmungen bei der Baurekurskommission angefochten werden (§ 92 BPG).
+1
+
+V.bis Strafbestimmungen *
+§ 41a *
+
+Strafbestimmungen
+
+Wer den Vorschriften dieser Verordnung sowie den darauf gestützten Vorschriften und Anordnungen
+der zuständigen Behörden zuwiderhandelt, wird mit Busse bestraft, insbesondere wer:
+a)
+den Vorschriften über den Betrieb und den Unterhalt von Feuerungs- und Abgasanlagen
+zuwiderhandelt;
+b)
+feuerpolizeilichen Vorschriften zuwiderhandelt, die gebotene Sorgfalt im Umgang mit offenem Feuer verletzt oder sonst wie eine Feuergefahr herbeiführt.
 1
 
 VI. Übergangsbestimmung
@@ -490,8 +488,258 @@ Der folgende Erlass wird aufgehoben: Verordnung über den Brandschutz vom 18. De
 
 Diese Verordnung ist zu publizieren; sie wird am 1. Januar 2005 wirksam.
 
-12)
-
-§ 40 in der Fassung des RRB vom 6. 3. 2007 (wirksam seit 11. 3. 2007).
-
 8
+
+735.200
+
+Brandschutzverordnung
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+21.12.2004
+
+01.01.2005
+
+Erlass
+
+Erstfassung
+
+KB 24.12.2004
+
+06.03.2007
+
+11.03.2007
+
+§ 32
+
+totalrevidiert
+
+-
+
+06.03.2007
+
+11.03.2007
+
+§ 33
+
+totalrevidiert
+
+-
+
+06.03.2007
+
+11.03.2007
+
+§ 34
+
+totalrevidiert
+
+-
+
+06.03.2007
+
+11.03.2007
+
+§ 35
+
+totalrevidiert
+
+-
+
+06.03.2007
+
+11.03.2007
+
+§ 36
+
+totalrevidiert
+
+-
+
+06.03.2007
+
+11.03.2007
+
+§ 37
+
+totalrevidiert
+
+-
+
+06.03.2007
+
+11.03.2007
+
+§ 40
+
+totalrevidiert
+
+-
+
+09.12.2008
+
+01.01.2009
+
+§ 2 Abs. 2
+
+geändert
+
+-
+
+05.05.2020
+
+01.07.2020
+
+Titel V.bis
+
+eingefügt
+
+KB 09.05.2020
+
+05.05.2020
+
+01.07.2020
+
+§ 41a
+
+eingefügt
+
+KB 09.05.2020
+
+9
+
+735.200
+
+Brandschutzverordnung
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+21.12.2004
+
+01.01.2005
+
+Erstfassung
+
+KB 24.12.2004
+
+§ 2 Abs. 2
+
+09.12.2008
+
+01.01.2009
+
+geändert
+
+-
+
+§ 32
+
+06.03.2007
+
+11.03.2007
+
+totalrevidiert
+
+-
+
+§ 33
+
+06.03.2007
+
+11.03.2007
+
+totalrevidiert
+
+-
+
+§ 34
+
+06.03.2007
+
+11.03.2007
+
+totalrevidiert
+
+-
+
+§ 35
+
+06.03.2007
+
+11.03.2007
+
+totalrevidiert
+
+-
+
+§ 36
+
+06.03.2007
+
+11.03.2007
+
+totalrevidiert
+
+-
+
+§ 37
+
+06.03.2007
+
+11.03.2007
+
+totalrevidiert
+
+-
+
+§ 40
+
+06.03.2007
+
+11.03.2007
+
+totalrevidiert
+
+-
+
+Titel V.bis
+
+05.05.2020
+
+01.07.2020
+
+eingefügt
+
+KB 09.05.2020
+
+§ 41a
+
+05.05.2020
+
+01.07.2020
+
+eingefügt
+
+KB 09.05.2020
+
+10
