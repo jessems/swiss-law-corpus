@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "73a"
 title: "Besoldungsverordnung für das Staatspersonal"
 lang: "de"
-version: "2019-07-01"
-source: "https://www.lexfind.ch/tolv/60049/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/188938/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11355"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 73a
 Besoldungsverordnung
 für das Staatspersonal
 (BVO)
-vom 24. September 2002 (Stand 1. Juli 2019)
+vom 24. September 2002 (Stand 1. Juli 2020)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 25 Absätze 4 und 6, 27, 32, 35, 37 Absatz 2, 38, 41, 42 Absatz 2 und
@@ -677,9 +677,8 @@ Bei Teilzeitbeschäftigung besteht ein anteilmässiger Anspruch auf das Dienstal
 
 2
 
-In Ausnahmefällen kann das Dienstaltersgeschenk im gegenseitigen Einvernehmen
-ganz oder teilweise in Form von Geld ausgerichtet werden. In diesem Fall ist 1⁄24 der
-Jahresbesoldung oder ein entsprechender Teilbetrag davon als Dienstaltersgeschenk auszurichten.
+Der besoldete Urlaub ist innerhalb eines Jahres zu beziehen, § 36 Absatz 3 der Personalverordnung findet sinngemäss Anwendung. In Ausnahmefällen kann der Bezug des
+Urlaubs zu einem späteren Zeitpunkt gewährt oder können die Urlaubstage im gegenseitigen Einvernehmen ganz oder teilweise in Form von Geld abgegolten werden. *
 
 § 34 *
 
@@ -813,6 +812,7 @@ Ingress
 § 32 Abs. 3
 § 32a
 § 33
+§ 33 Abs. 2
 § 34
 § 34 Abs. 1
 § 35 Abs. 2
@@ -866,6 +866,7 @@ Beschlussdatum
 14.10.2008
 20.11.2018
 21.05.2013
+04.02.2020
 21.05.2013
 20.11.2018
 01.12.2006
@@ -919,6 +920,7 @@ Inkrafttreten
 01.01.2009
 01.01.2019
 01.01.2014
+01.07.2020
 01.01.2014
 01.01.2019
 01.01.2007
@@ -975,6 +977,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 Inhalt geändert
 Inhalt geändert
 eingefügt
@@ -1025,14 +1028,15 @@ G 2018-073
 G 2008 375
 G 2018-073
 G 2013 254
+G 2020-011
 G 2013 254
 G 2018-073
 G 2006 377
 G 2014 81
 G 2011 319
 G 2014 81
-G 2011 340
 G 2011 319
+G 2011 340
 G 2012 318
 G 2013 164
 G 2013 187
@@ -1101,6 +1105,7 @@ Beschlussdatum
 20.11.2018
 20.11.2018
 11.06.2019
+04.02.2020
 
 Inkrafttreten
 01.01.2003
@@ -1154,6 +1159,7 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.07.2019
+01.07.2020
 
 Element
 Erlass
@@ -1207,6 +1213,7 @@ Ingress
 § 32a
 § 34 Abs. 1
 Anhang 3
+§ 33 Abs. 2
 
 Änderung
 Erstfassung
@@ -1260,6 +1267,7 @@ geändert
 eingefügt
 geändert
 Inhalt geändert
+geändert
 
 Fundstelle G
 G 2002 379
@@ -1313,6 +1321,7 @@ G 2018-073
 G 2018-073
 G 2018-073
 G 2019-020
+G 2020-011
 
 Nr. 73a-A1
 
