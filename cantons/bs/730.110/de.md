@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "730.110"
 title: "Bau- und Planungsverordnung"
 lang: "de"
-version: "2019-04-01"
-source: "https://www.lexfind.ch/tolv/187239/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/188904/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3935"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Bau- und Planungsverordnung
 
 1)
 
-Vom 19. Dezember 2000 (Stand 1. April 2019)
+Vom 19. Dezember 2000 (Stand 1. Juli 2020)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf das Bau- und Planungsgesetz (BPG) vom 17. November 1999 2),
 beschliesst:
@@ -1160,18 +1160,15 @@ Bei offensichtlicher Gesetzwidrigkeit verfügt das Bau- und Gastgewerbeinspektor
 
 (5.B.III.)3. Zwangsmittel
 § 66
+Zur Vollstreckung von Verfügungen ergreift das Bau- und Gastgewerbeinspektorat folgende Massnahmen: 114)
+a) 115) Ersatzvornahme durch das Bau- und Gastgewerbeinspektorat selbst oder durch beauftragte
+Dritte auf Kosten der säumigen oder verhinderten Pflichtigen. Die Kosten sind durch besondere Verfügung festzusetzen.
+b) 116) Einleitung eines Strafverfahrens wegen Widerhandlung gegen baupolizeiliche Bestimmungen
+sowie gegen Vorschriften über die Zweckentfremdung von Wohnraum.
+c) 117) Einleitung eines Strafverfahrens wegen Ungehorsams nach Art. 292 des Schweizerischen
+Strafgesetzbuches vom 21. Dezember 1937, soweit keine andere Strafbestimmung anwendbar
+ist.
 1
-
-Zur Vollstreckung von Verfügungen ergreift das Bauinspektorat 114) folgende Massnahmen:
-a)
-Ersatzvornahme durch das Bauinspektorat 115) selbst oder durch beauftragte Dritte auf Kosten
-der säumigen oder verhinderten Pflichtigen. Die Kosten sind durch besondere Verfügung
-festzusetzen.
-116)
-b) Überweisungen mit Antrag an die Staatsanwaltschaft wegen Widerhandlung gegen baupolizeiliche Bestimmungen sowie gegen Vorschriften über die Zweckentfremdung von
-Wohnraum gemäss dem kantonalen Übertretungsstrafgesetz nach den Vorschriften der Strafprozessordnung.
-c) 117) Überweisungen mit Antrag an die Staatsanwaltschaft wegen Ungehorsams nach Art. 292 des
-Schweizerischen Strafgesetzbuches, soweit keine andere Strafbestimmung anwendbar ist.
 
 Bevor das Bauinspektorat 118) zu Zwangsmitteln greift, droht es sie den Pflichtigen an und räumt ihnen eine angemessene Erfüllungsfrist ein.
 3
@@ -1195,10 +1192,10 @@ Erfüllungsfrist verzichten, wenn Gefahr im Verzuge ist.
 Fassung vom 17. Juni 2014, wirksam seit 1. Juli 2014 (KB 21.06.2014)
 § 65 in der Fassung von § 11 Ziff. 1 der Verordnung über den Abbruch und die Zweckentfremdung von Wohnraum (VAZW) vom 17. 6. 2014
 (wirksam seit 1. 7. 2014, SG 730.400).
-§ 66 Abs. 1: Jetzt: Bau- und Gastgewerbeinspektorat.
-§ 66 Abs. 1 lit. a: Jetzt: Bau- und Gastgewerbeinspektorat.
-Fassung vom 28. Juni 2016, wirksam seit 1. Juli 2016 (KB 02.07.2016)
-Fassung vom 28. Juni 2016, wirksam seit 1. Juli 2016 (KB 02.07.2016)
+Fassung vom 5. Mai 2020, in Kraft seit 1. Juli 2020 (KB 09.05.2020)
+Fassung vom 5. Mai 2020, in Kraft seit 1. Juli 2020 (KB 09.05.2020)
+Fassung vom 5. Mai 2020, in Kraft seit 1. Juli 2020 (KB 09.05.2020)
+Fassung vom 5. Mai 2020, in Kraft seit 1. Juli 2020 (KB 09.05.2020)
 § 66 Abs. 2: Jetzt: Bau- und Gastgewerbeinspektorat.
 § 66 Abs. 3: Jetzt: Bau- und Gastgewerbeinspektorat.
 
