@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "450.250"
 title: "Verordnung zum Gesetz über Ausbildungsbeiträge"
 lang: "de"
-version: "2018-03-01"
-source: "https://www.lexfind.ch/tolv/51338/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/188935/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9744"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung zum Gesetz über Ausbildungsbeiträge
 (Stipendienverordnung, StipVO)
-Vom 19. Juni 2007 (Stand 1. März 2018)
+Vom 19. Juni 2007 (Stand 1. Juli 2020)
 
 Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung1) und Art. 23 des Gesetzes über
 Ausbildungsbeiträge (Stipendiengesetz, StipG) vom 5. Dezember 20062)
@@ -63,7 +63,7 @@ Ausbildungsbeiträge ausgerichtet.
 Erfolgt der Ausbildungswechsel nach dem zweiten Ausbildungsjahr, werden Ausbildungsbeiträge ausgerichtet, wobei jene Zeit, für welche bereits Ausbildungsbeiträge gewährt wurden, abzüglich zweier Jahre, mit der neuen ordentlichen Ausbildungsdauer zeitlich verrechnet wird. Die zeitliche Verrechnung erfolgt am Anfang
 der neuen Ausbildung.
 3
-Erfolgt ein zweiter Ausbildungswechsel, so ist die neu begonnene Ausbildung ausschliesslich darlehensberechtigt. Die Stipendienberechtigung ist erst wieder gege ben, wenn eine Ausbildung erfolgreich abgeschlossen wurde.
+Erfolgt ein zweiter Ausbildungswechsel, so ist die neu begonnene Ausbildung ausschliesslich darlehensberechtigt. Die Stipendienberechtigung ist erst wieder gegeben, wenn eine Ausbildung erfolgreich abgeschlossen wurde.
 4
 Erfolgt ein Wechsel der Ausbildung infolge von Krankheit, Unfall oder Schwangerschaft, so ist die neu begonnene Ausbildung beitragsberechtigt.
 Art. 4
@@ -75,7 +75,7 @@ gewährt werden. *
 2
 Für Ausbildungen von Geistlichen, welche nicht der Glaubensrichtung einer kantonal öffentlichrechtlich anerkannten Landeskirche oder Religionsgemeinschaft angehören, kann die Regierung Ausbildungsbeiträge gewähren.
 3
-Die Beitragsberechtigung für den Besuch einer Mittelschule im Ausland ist gege ben, wenn folgende Voraussetzungen kumulativ erfüllt sind: *
+Die Beitragsberechtigung für den Besuch einer Mittelschule im Ausland ist gegeben, wenn folgende Voraussetzungen kumulativ erfüllt sind: *
 a)
 Die Person in Ausbildung hat die Bündner Aufnahmeprüfung an die Mittelschule bestanden und besucht anschliessend die Mittelschule im Ausland oder
 nimmt während der Ausbildung an einer schweizerischen Mittelschule einen
@@ -102,7 +102,7 @@ Dem Gesuch sind die für die materielle Gesuchsbehandlung erforderlichen Unterla
 3
 Werden Gesuche verspätet eingereicht, können Stipendien nur noch für die Zeit ab
 Einreichung bis zum Ende des Ausbildungsjahres ausgerichtet werden, wobei auf
-ganze Monate abgerundet wird. Die stipendierbare Zeit muss mindestens drei Monate betragen. In begründeten Fällen kann die Fachstelle von dieser Regel abwei chen. *
+ganze Monate abgerundet wird. Die stipendierbare Zeit muss mindestens drei Monate betragen. In begründeten Fällen kann die Fachstelle von dieser Regel abweichen. *
 Art. 6
 Zusätzliche Ausbildungen
 1
@@ -174,10 +174,9 @@ Art. 12
 Kost und Logis
 1
 Es werden folgende Kosten angerechnet:
-a)
-für «Kost und Logis auswärts» die tatsächlichen Kosten bis höchstens
-11 300 Franken; davon werden 5900 Franken für Kost und maximal
-5400 Franken für Logis angerechnet;
+a) * für «Kost und Logis auswärts» die tatsächlichen Kosten bis höchstens
+13 100 Franken; davon werden 5900 Franken für Kost und maximal
+7200 Franken für Logis angerechnet;
 b)
 für «Kost und Logis bei den Eltern mit mindestens 5 Mittagessen pro Woche
 auswärts» 3000 Franken;
@@ -189,7 +188,7 @@ für «Kost und Logis bei den Eltern» 2000 Franken.
 450.250
 2
 
-Für die Ermittlung der anrechenbaren Aufwendungen für Kost und Logis wird darauf abgestellt, ob die «Wegstrecke Wohnort Eltern - Ausbildungsort» im Tagespen delbereich liegt und ob eine Heimkehr zur Einnahme des Mittagessens zumutbar ist.
+Für die Ermittlung der anrechenbaren Aufwendungen für Kost und Logis wird darauf abgestellt, ob die «Wegstrecke Wohnort Eltern - Ausbildungsort» im Tagespendelbereich liegt und ob eine Heimkehr zur Einnahme des Mittagessens zumutbar ist.
 Ausbildungszeiten der stipendienberechtigten Person sind zu berücksichtigen. Bei
 anerkannten Flüchtlingen und Staatenlosen, deren Eltern sich nicht in der Schweiz
 aufhalten, ist die «Wegstrecke Wohnort Stipendiat - Ausbildungsort» massgebend. *
@@ -245,9 +244,9 @@ Art. 17
 Eigenverdienst und Ferienerwerb
 1
 Vom Lehrlingslohn oder einer anderen vertraglichen Entschädigung sind
-1700 Franken pro Jahr frei. Der diese Summe übersteigende Bruttoerwerb wird in
+3600 Franken pro Jahr frei. Der diese Summe übersteigende Bruttoerwerb wird in
 der Stipendienberechnung als Einnahme angerechnet. Ein allfälliger 13. Monatslohn
-oder eine Gratifikation werden nicht angerechnet.
+oder eine Gratifikation werden nicht angerechnet. *
 2
 Bei stipendienberechtigten Personen, die auf Grund ihrer Ausbildung mehr als fünf
 Wochen Ferien pro Jahr zur Verfügung haben und weder Lehrlingslohn noch eine
@@ -305,7 +304,7 @@ im Wohnsitzland der Eltern oder eines Elternteils besteht kein geordnetes System
 Bei erheblichen Veränderungen der totalen Einkünfte kann auf die aktuellen Verhältnisse abgestellt werden. Als erhebliche Veränderung werden mindestens 20 Prozent vorausgesetzt. Bei Eintreten dieser Situation kann die entsprechende Verfügung
 auf Gesuch hin revidiert werden.
 6
-Bilden die massgebenden Einkommen und Vermögen nicht die finanzielle Leistungsfähigkeit der Eltern ab, so kann insbesondere bei privaten Liegenschaften, wel che die Eltern nicht dauernd selbst bewohnen, bei Leistungen der Sozialversicherungen und bei Ermessenstaxationen das massgebende Einkommen und Vermögen entsprechend korrigiert werden. *
+Bilden die massgebenden Einkommen und Vermögen nicht die finanzielle Leistungsfähigkeit der Eltern ab, so kann insbesondere bei privaten Liegenschaften, welche die Eltern nicht dauernd selbst bewohnen, bei Leistungen der Sozialversicherungen und bei Ermessenstaxationen das massgebende Einkommen und Vermögen entsprechend korrigiert werden. *
 Art. 21
 2. Eltern getrennt, geschieden, wiederverheiratet
 1
@@ -328,7 +327,7 @@ Art. 22
 Das massgebende Vermögen der Eltern ist bis zu 190 000 Franken frei. Das diesen
 Betrag übersteigende massgebende Vermögen wird zu sechs Prozent zum massgebenden Einkommen der Eltern gerechnet.
 2
-Das massgebende Einkommen und der zu diesem addierte Anteil des massgeben den Vermögens bilden den Basisbetrag. Der Basisbetrag wird auf 1000 Franken abgerundet.
+Das massgebende Einkommen und der zu diesem addierte Anteil des massgebenden Vermögens bilden den Basisbetrag. Der Basisbetrag wird auf 1000 Franken abgerundet.
 3
 Fliessen keine Alimente oder werden diese durch die Sozialbehörde nicht bevorschusst, werden die massgebenden Vermögen beider Elternteile vollumfänglich kumuliert, zum zu berücksichtigenden Anteil des massgebenden Vermögens umgerechnet und zur Summe der massgebenden Einkommen beider Elternteile addiert. Die
 sich daraus ergebende Summe wird zu zwei Drittel als Basisbetrag für die Umrechnung in den Elternbeitrag berücksichtigt.
@@ -390,7 +389,7 @@ Sind höhere Schul- und Studiengelder zu berücksichtigen, erhöht sich das Maxi
 Art. 28
 Höchstlimite Einnahmen
 1
-Stipendien von Kanton und Bund, Stipendien Dritter sowie übrige Einnahmen dürfen 23 000 Franken nicht übersteigen.
+Stipendien von Kanton und Bund, Stipendien Dritter sowie übrige Einnahmen dürfen 28 000 Franken nicht übersteigen. *
 2
 Entrichten Gesuchstellende höhere Schul- und Studiengelder als 1500 Franken, so
 erhöht sich die Limite im Umfang der entsprechenden Differenz.
@@ -469,7 +468,7 @@ Reinvermögen
 500 000 Franken.
 Weitere Unterstützungspflichten können entsprechend berücksichtigt werden.
 2
-Bilden die massgebenden Einkommen und Vermögen nicht die finanzielle Leistungsfähigkeit der Eltern ab, so kann insbesondere bei privaten Liegenschaften, wel che die Eltern nicht dauernd selbst bewohnen, bei Leistungen der Sozialversicherungen und bei Ermessenstaxationen das massgebende Einkommen und Vermögen entsprechend korrigiert werden. *
+Bilden die massgebenden Einkommen und Vermögen nicht die finanzielle Leistungsfähigkeit der Eltern ab, so kann insbesondere bei privaten Liegenschaften, welche die Eltern nicht dauernd selbst bewohnen, bei Leistungen der Sozialversicherungen und bei Ermessenstaxationen das massgebende Einkommen und Vermögen entsprechend korrigiert werden. *
 3
 Die Summe von Darlehen und Stipendien darf pro Jahr die für die Stipendierung
 massgebende Höchstlimite für Einnahmen nicht übersteigen. *
@@ -593,6 +592,9 @@ Beschluss
 06.06.2017
 06.06.2017
 27.02.2018
+02.07.2019
+02.07.2019
+02.07.2019
 
 14
 
@@ -615,6 +617,9 @@ Inkrafttreten
 09.06.2017
 09.06.2017
 01.03.2018
+01.07.2020
+01.07.2020
+01.07.2020
 
 Element
 Erlass
@@ -635,6 +640,9 @@ Art. 35 Abs. 3
 Art. 12 Abs. 2
 Art. 13 Abs. 2
 Art. 4 Abs. 1
+Art. 12 Abs. 1, a)
+Art. 17 Abs. 1
+Art. 28 Abs. 1
 
 Änderung
 Erstfassung
@@ -655,11 +663,17 @@ eingefügt
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
 
 AGS Fundstelle
 2017-021
 2017-021
 2018-004
+2019-011
+2019-011
+2019-011
 
 450.250
 
@@ -674,10 +688,13 @@ Art. 4 Abs. 3
 Art. 4a
 Art. 5 Abs. 3
 Art. 9
+Art. 12 Abs. 1, a)
 Art. 12 Abs. 2
 Art. 13 Abs. 2
+Art. 17 Abs. 1
 Art. 20 Abs. 6
 Art. 24 Abs. 1
+Art. 28 Abs. 1
 Art. 30
 Art. 32
 Art. 35 Abs. 1
@@ -694,10 +711,13 @@ Beschluss
 20.10.2008
 20.10.2008
 25.06.2013
+02.07.2019
 06.06.2017
 06.06.2017
+02.07.2019
 25.06.2013
 25.06.2013
+02.07.2019
 20.10.2008
 11.12.2012
 25.06.2013
@@ -714,10 +734,13 @@ Inkrafttreten
 01.01.2009
 01.01.2009
 01.08.2013
+01.07.2020
 09.06.2017
 09.06.2017
+01.07.2020
 01.08.2013
 01.08.2013
+01.07.2020
 01.01.2009
 01.01.2013
 01.08.2013
@@ -736,7 +759,10 @@ geändert
 totalrevidiert
 geändert
 geändert
+geändert
+geändert
 eingefügt
+geändert
 geändert
 totalrevidiert
 totalrevidiert
@@ -746,8 +772,11 @@ eingefügt
 
 AGS Fundstelle
 2018-004
+2019-011
 2017-021
 2017-021
+2019-011
+2019-011
 -
 
 15
