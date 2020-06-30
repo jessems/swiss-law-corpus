@@ -5,391 +5,243 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1951/665_663_685"
 title: "Loi fédérale du 29 mars 1950 sur les entreprises de trolleybus (Loi sur les trolleybus, LTro)"
 short: "LTro"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1951/665_663_685/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1951-665_663_685-20100101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2020-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1951/665_663_685/20200701/fr/xml/fedlex-data-admin-ch-eli-cc-1951-665_663_685-20200701-fr-xml-5.xml"
+format: "akn"
 ---
 
-Loi fédérale
-sur les entreprises de trolleybus
-
 744.21
 
-(Loi sur les trolleybus, LTro)1
-du 29 mars 1950 (Etat le 1er janvier 2010)
+Loi fédérale <br>sur les entreprises de trolleybus
+
+(Loi sur les trolleybus, LTro)[^1]
+
+du 29 mars 1950 (État le 1<sup>er</sup> juillet 2020)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu les art. 23, 26, 36, 37bis, 41bis, 64 et 64bis de la constitution2,3
-vu le message du Conseil fédéral du 26 juillet 19494,
+
+vu les art. 23, 26, 36, 37<sup>bis</sup>, 41<sup>bis</sup>, 64 et 64<sup>bis</sup> de la constitution[^2],[^3] <br>vu le message du Conseil fédéral du 26 juillet 1949[^4],
+
 arrête:
 
-I. Dispositions générales
-Art. 1
-Champ
-d’application
+# I. Dispositions générales
 
-1 La présente loi régit les entreprises de transport public dans la me-
+## Champ d’application
 
-sure où elles font usage de trolleybus.
-2 Au sens de la présente loi est considéré comme trolleybus le véhi-
+###### Art. 1
 
-cule, mû par un moteur, qui circule sur la voie publique sans être lié à
-des rails et qui tire d’une ligne de contact l’énergie nécessaire à la
-traction. En cas de doute, le Conseil fédéral décide sur l’application de
-la présente loi.
-3 Sont réservées les dispositions contraires des accords internationaux
+<sup>1</sup> La présente loi régit les entreprises de transport public dans la mesure où elles font usage de trolleybus.
 
-ayant trait aux trolleybus.
-Art. 2
-Expropriation
+<sup>2</sup> Au sens de la présente loi est considéré comme trolleybus le véhicule, mû par un moteur, qui circule sur la voie publique sans être lié à des rails et qui tire d’une ligne de contact l’énergie nécessaire à la traction. En cas de doute, le Conseil fédéral décide sur l’application de la présente loi.
 
-Les entreprises régies par la présente loi peuvent exercer le droit
-d’expropriation conformément à la loi fédérale du 20 juin 1930 sur
-l’expropriation5.
+<sup>3</sup> Sont réservées les dispositions contraires des accords internationaux ayant trait aux trolleybus.
 
-Constitution de
-gages et
-liquidation
-forcée
+## Expropriation
 
-1 Les dispositions de la législation fédérale concernant la constitution
+###### Art. 2
 
-Art. 3
-de gages et la liquidation forcée des chemins de fer sont applicables
-aux entreprises régies par la présente loi.
+Les entreprises régies par la présente loi peuvent exercer le droit d’expropriation conformément à la loi fédérale du 20 juin 1930 sur l’expropriation[^5].
 
-RO 1951 663
-1
-Introduit par le ch. II 19 de la L du 20 mars 2009 sur la réforme des chemins de fer 2, en
-vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269, 2007 2517).
-2
-[RS 1 3; RO 1958 371, 1973 429, 1985 1026]. Aux disp. mentionnées correspondent
-actuellement les art. 81, 82, 87, 92, 122 et 123 de la Cst. du 18 avr. 1999 (RS 101).
-3
-Nouvelle teneur selon le ch. 20 de l’annexe à la L du 24 mars 2000 sur les fors, en vigueur
-depuis le 1er janv. 2001 (RO 2000 2355; FF 1999 2591).
-4
-FF 1949 II 103
-5
-RS 711
+## Constitution de gages et liquidation forcée
 
-1
+###### Art. 3
 
-744.21
+<sup>1</sup> Les dispositions de la législation fédérale concernant la constitution de gages et la liquidation forcée des chemins de fer sont applicables aux entreprises régies par la présente loi.
 
-Entreprises de transport par automobiles et entreprises de trolleybus
+<sup>2</sup> Le gage comprend les biens-fonds et les bâtiments servant à l’exploitation électrique ainsi que les installations électriques.[^6]
 
-2 Le gage comprend les biens-fonds et les bâtiments servant à l’exploi-
+# II. Concession
 
-tation électrique ainsi que les installations électriques.6
+###### Art. 4[^7]
 
-II. Concession
-Art. 47
-Le droit de transporter des voyageurs régulièrement et à titre professionnel est octroyé en vertu des art. 6 à 8 de la loi du 20 mars 2009 sur
-le transport de voyageurs8.
-Art. 5 et 69
+Le droit de transporter des voyageurs régulièrement et à titre professionnel est octroyé en vertu des art. 6 à 8 de la loi du 20 mars 2009 sur le transport de voyageurs[^8].
 
-III. Surveillance
-Art. 7
-…10
+###### Art. 5 et 6[^9]
 
-Le département exerce la surveillance sur les entreprises de trolleybus.
-Il peut déléguer ses pouvoirs à des services subordonnés. Les autorités
-compétentes pour la circulation des véhicules à moteur sont appelées à
-prêter leur concours. Le Conseil fédéral règle la collaboration entre les
-autorités intéressées.
-Art. 811
+# III. Surveillance
 
-IV. Construction et exploitation
-Art. 9
-1. Normalisation
-technique
+## Autorité de surveillance
 
-6
+###### Art. 7[^10]
 
-7
+<sup>1</sup> L’Office fédéral des transports (OFT) exerce la surveillance sur les entreprises.
 
-8
-9
-10
-11
+<sup>2</sup> Il appelle les autorités compétentes pour la circulation des véhicules à moteur à lui prêter leur concours.
 
-2
+<sup>3</sup> Le Conseil fédéral règle la collaboration entre les autorités intéressées.
 
-Le Conseil fédéral, après avoir entendu les cantons intéressés et les
-entreprises concessionnaires, peut édicter des prescriptions sur la normalisation technique des véhicules et des installations.
+## Compétences spéciales de l’OFT
 
-Nouvelle teneur selon le ch. II 19 de la L du 20 mars 2009 sur la réforme des chemins de
-fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
-2007 2517).
-Nouvelle teneur selon le ch. II 19 de la L du 20 mars 2009 sur la réforme des chemins de
-fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
-2007 2517).
-RS 745.1
-Abrogés par le ch. II 19 de la L du 20 mars 2009 sur la réforme des chemins de fer 2, avec
-effet au 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269, 2007 2517).
-Abrogé par le ch. II 19 de la L du 20 mars 2009 sur la réforme des chemins de fer 2, avec
-effet au 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269, 2007 2517).
-Abrogé par le ch. II 19 de la L du 20 mars 2009 sur la réforme des chemins de fer 2, avec
-effet au 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269, 2007 2517).
+###### Art. 8[^11]
 
-744.21
+L’OFT est habilité à annuler des décisions ou des mesures d’organes ou de services des entreprises, ou à empêcher leur exécution si elles enfreignent la présente loi ou des accords internationaux, ou si elles portent atteinte à d’importants intérêts du pays.
 
-L sur les trolleybus
+# IV. Construction et exploitation
 
-Art. 10
-2. Législation sur
-les installations
-électriques
+## 1. Normalisation technique
+
+###### Art. 9
+
+Le Conseil fédéral, après avoir entendu les cantons intéressés et les entreprises concessionnaires, peut édicter des prescriptions sur la normalisation technique des véhicules et des installations.
+
+## 2. Législation sur les installations électriques
+
+###### Art. 10
 
 L’établissement, l’entretien et l’exploitation des installations électriques sont régies par les dispositions de la législation sur ces installations.
-Art. 1112
 
-3. Législation sur 1 Les constructions et installations servant exclusivement ou principales chemins de
-lement à la construction et à l’exploitation d’une ligne de trolleybus
-fer
-a. Approbation
-(installations de trolleybus) ne peuvent être mises en place ou modides plans
+## 3. Législation sur les chemins de fer
 
-fiées que si les plans du projet ont été approuvés par l’autorité de surveillance.
+### a. Approbation des plans
 
-2 La procédure d’approbation des plans est régie par la loi fédérale du
+###### Art. 11[^12]
 
-20 décembre 1957 sur les chemins de fer13.
-Art. 11a14
-b. Autres
-dispositions
+<sup>1</sup> Les constructions et installations servant exclusivement ou principalement à la construction et à l’exploitation d’une ligne de trolleybus (installations de trolleybus) ne peuvent être mises en place ou modifiées que si les plans du projet ont été approuvés par l’autorité de surveillance.
 
-1 L’entreprise est soumise aux dispositions qui s’appliquent aux che-
+<sup>2</sup> La procédure d’approbation des plans est régie par la loi fédérale du 20 décembre 1957 sur les chemins de fer[^13].
 
-mins de fer en ce qui concerne:
-a.
+### b. Autres dispositions
 
-la déclaration des accidents;
+###### Art. 11a[^14]
 
-b.
+<sup>1</sup>
 
-la durée du travail et du repos du personnel.15
+L’entreprise est soumise aux dispositions qui s’appliquent aux chemins de fer en ce qui concerne:
 
-2 Les art. 12 à 15 sont réservés.
+- a. les informations relatives à la surveillance;
+- b. la déclaration des accidents et des incidents graves et les enquêtes y afférentes;
+- c. le traitement des données par l’OFT;
+- d. le temps de travail et de repos du personnel.[^15]
 
-Art. 12
-4. Législation sur
-la circulation des
-véhicules automobiles et des
-cycles
-a. Principe
+<sup>2</sup> Les art. 12 à 15 sont réservés.
 
-L’équipement technique des véhicules et la circulation sur la voie
-publique sont régis par les dispositions de la législation sur la circulation des véhicules automobiles. Sont réservées les dérogations prévues par la présente loi.
+### 3a. Devoir de diligence
 
-b. Mise en
-circulation de
-véhicules et
-ouverture de
-l’exploitation
+###### Art. 11b[^16]
 
-1 La mise en circulation des véhicules et remorques ainsi que l’ouver-
+L’entreprise est responsable de la sécurité de l’exploitation. Elle assure notamment la maintenance des installations et véhicules de manière que la sécurité soit garantie en tout temps.
 
-Art. 13
+## 4. Législation sur la circulation des véhicules automobiles et des cycles
 
-12
+### a. Principe
 
-13
-14
+###### Art. 12
 
-15
+L’équipement technique des véhicules et la circulation sur la voie publique sont régis par les dispositions de la législation sur la circulation des véhicules automobiles. Sont réservées les dérogations prévues par la présente loi.
 
-ture de l’exploitation sont subordonnées à l’autorisation préalable de
-l’autorité de surveillance. Chaque véhicule doit porter le signe distinctif de l’entreprise et un numéro.
+### b. Mise en circulation de véhicules et ouverture de l’exploitation
 
-Nouvelle teneur selon le ch. I 10 de la LF du 18 juin 1999 sur la coordination et la
-simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
-(RO 1999 3071 3124; FF 1998 2221).
-RS 742.101
-Introduit par le le ch. I 10 de la LF du 18 juin 1999 sur la coordination et la simplification
-des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124;
-FF 1998 2221).
-Nouvelle teneur selon le ch. II 19 de la L du 20 mars 2009 sur la réforme des chemins de
-fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
-2007 2517).
+###### Art. 13
 
-3
+<sup>1</sup> La mise en circulation des véhicules et remorques ainsi que l’ouverture de l’exploitation sont subordonnées à l’autorisation préalable de l’autorité de surveillance. Chaque véhicule doit porter le signe distinctif de l’entreprise et un numéro.
 
-744.21
+<sup>2</sup> L’autorisation tient lieu de permis de circulation et le numéro du véhicule remplace la plaque de contrôle. L’autorisation est notifiée tant à l’entreprise qu’à l’autorité cantonale compétente.
 
-Entreprises de transport par automobiles et entreprises de trolleybus
+### c. Permis de conduire
 
-2 L’autorisation tient lieu de permis de circulation et le numéro du
+###### Art. 14
 
-véhicule remplace la plaque de contrôle. L’autorisation est notifiée tant
-à l’entreprise qu’à l’autorité cantonale compétente.
-Art. 14
-c. Permis de
-conduire
+<sup>1</sup> Le Conseil fédéral édictera des dispositions sur la formation et l’examen des conducteurs de trolleybus.
 
-1 Le
+<sup>2</sup> Le permis de conduire est délivré par l’autorité cantonale compétente.
 
-Conseil fédéral édictera des dispositions sur la formation et
-l’examen des conducteurs de trolleybus.
+<sup>3</sup> Le refus et le retrait du permis de conduire doivent être communiqués, avec indication des motifs, à l’autorité de surveillance.
 
-2 Le permis de conduire est délivré par l’autorité cantonale compé-
+# V. Responsabilité et assurance
 
-tente.
-3 Le refus et le retrait du permis de conduire doivent être communi-
+## 1. Responsabilité
 
-qués, avec indication des motifs, à l’autorité de surveillance.
+###### Art. 15
 
-V. Responsabilité et assurance
-Art. 15
-1. Responsabilité 1 Si, par suite de l’emploi d’un trolleybus, une personne est tuée ou
+<sup>1</sup> Si, par suite de l’emploi d’un trolleybus, une personne est tuée ou blessée ou un dommage matériel est causé, l’entreprise est responsable conformément aux dispositions de la loi fédérale du 15 mars 1932[^17] sur la circulation des véhicules automobiles et des cycles. Les dispositions de cette loi relatives à la responsabilité civile en cas de changement de détenteur ne sont pas applicables.
 
-blessée ou un dommage matériel est causé, l’entreprise est responsable
-conformément aux dispositions de la loi fédérale du 15 mars 193216
-sur la circulation des véhicules automobiles et des cycles. Les dispositions de cette loi relatives à la responsabilité civile en cas de changement de détenteur ne sont pas applicables.
-2 Si la mort, les lésions corporelles ou le dommage matériel ont été
+<sup>2</sup> Si la mort, les lésions corporelles ou le dommage matériel ont été causés par l’exploitation d’une installation électrique ou par l’effet du courant électrique sur le véhicule, l’entreprise est responsable conformément aux dispositions de la loi fédérale du 24 juin 1902 concernant les installations électriques à faible et à fort courant[^18].
 
-causés par l’exploitation d’une installation électrique ou par l’effet du
-courant électrique sur le véhicule, l’entreprise est responsable conformément aux dispositions de la loi fédérale du 24 juin 1902 concernant
-les installations électriques à faible et à fort courant17.
-3 …18
+<sup>3</sup> …[^19]
 
-Art. 16
-2. Assurance
+## 2. Assurance
 
-1 L’entreprise doit contracter une assurance responsabilité civile cou-
+###### Art. 16
 
-vrant les dommages causés par son exploitation. Les sommes assurées
-ne doivent pas être inférieures à celles qui sont prescrites par la législation sur la circulation des véhicules automobiles et des cycles au
-détenteur de véhicules automobiles de poids lourd destinés au transport de personnes.
+<sup>1</sup> L’entreprise doit contracter une assurance responsabilité civile couvrant les dommages causés par son exploitation. Les sommes assurées ne doivent pas être inférieures à celles qui sont prescrites par la législation sur la circulation des véhicules automobiles et des cycles au détenteur de véhicules automobiles de poids lourd destinés au transport de personnes.
 
-16
+<sup>2</sup> L’assurance doit être contractée auprès d’une entreprise d’assurance autorisée par le Conseil fédéral à opérer en Suisse ou auprès d’une institution reconnue par l’autorité de surveillance. Le contrat d’assurance doit être approuvé par l’autorité de surveillance.
 
-17
-18
+<sup>3</sup> L’exploitation ne peut être ouverte et maintenue que si une assurance couvre les risques. L’assureur est tenu d’aviser l’autorité de surveillance de toute suspension ou cessation de l’assurance.
 
-4
+# VI. Mesures administratives et dispositions pénales
 
-[RS 7 593 611; RO 1948 519, 1949 II 1595 art. 4, 1960 1209 art. 28 al. 1 ch. 1 1365
-art. 4 al. 6, 1962 1409 art. 99 al. 3. RO 1959 705 art. 107 al. 3]. Voir actuellement la LF du
-19 déc. 1958 sur la circulation routière (RS 741.01).
-RS 734.0
-Abrogé par le ch. 20 de l’annexe à la L du 24 mars 2000 sur les fors, avec effet au
-1er janv. 2000 (RO 2000 2355; FF 1999 2591).
+## 1. Amende administrative et retrait de la concession
 
-L sur les trolleybus
+###### Art. 17
 
-744.21
+<sup>1</sup> …[^20]
 
-2 L’assurance doit être contractée auprès d’une entreprise d’assurance
+<sup>2</sup> En cas d’inobservation grave ou réitérée des prescriptions de la présente loi, de ses dispositions d’exécution ou de la concession, ou lorsque la concession est devenue sans objet, le département pourra retirer la concession sans indemnité au titulaire. Le gouvernement du canton sera préalablement consulté.
 
-autorisée par le Conseil fédéral à opérer en Suisse ou auprès d’une
-institution reconnue par l’autorité de surveillance. Le contrat d’assurance doit être approuvé par l’autorité de surveillance.
-3 L’exploitation ne peut être ouverte et maintenue que si une assurance
+## 2. Délits et contravention
 
-couvre les risques. L’assureur est tenu d’aviser l’autorité de surveillance de toute suspension ou cessation de l’assurance.
+###### Art. 18
 
-VI. Mesures administratives et dispositions pénales
-Art. 17
-1. Amende
-administrative et
-retrait de la
-concession
+<sup>1</sup> Les dispositions pénales de la loi fédérale du 15 mars 1932[^21] sur la circulation des véhicules automobiles et des cycles sont applicables, sauf les dispositions relatives à la circulation sans permis et à la plaque de contrôle.
 
-1 …19
+<sup>2</sup> S’agissant de l’inaptitude au service, les dispositions, notamment pénales, de la loi fédérale du 20 décembre 1957 sur les chemins de fer[^22] sont applicables par analogie.[^23]
 
-2. Délits et
-contravention
+## 3. Redevances
 
-1 Les dispositions pénales de la loi fédérale du 15 mars 193220 sur la
+###### Art. 18a[^24]
 
-2 En cas d’inobservation grave ou réitérée des prescriptions de la pré-
+Le Conseil fédéral fixe les redevances à percevoir pour l’application de la présente loi.
 
-sente loi, de ses dispositions d’exécution ou de la concession, ou lorsque la concession est devenue sans objet, le département pourra retirer
-la concession sans indemnité au titulaire. Le gouvernement du canton
-sera préalablement consulté.
-Art. 18
-circulation des véhicules automobiles et des cycles sont applicables,
-sauf les dispositions relatives à la circulation sans permis et à la plaque
-de contrôle.
-2 S’agissant
+# VII. Dispositions transitoires et finales
 
-de l’inaptitude au service, les dispositions, notamment
-pénales, de la loi fédérale du 20 décembre 1957 sur les chemins de
-fer21 sont applicables par analogie.22
+## Dispositions transitoires
 
-Art. 18a23
-3. Redevances
+###### Art. 19
 
-19
-20
+<sup>1</sup> La présente loi est aussi applicable aux entreprises de trolleybus dont la concession est antérieure à la date de son entrée en vigueur. Les dispositions des concessions seront, dans un délai de trois ans, adaptées dans la mesure requise aux nouvelles prescriptions légales.
 
-21
-22
-23
+<sup>2</sup> Le Conseil fédéral est autorisé à prendre, jusqu’au règlement par la loi, les mesures reconnues nécessaires du fait de nouveautés techniques en matière de trolleybus.
 
-Le Conseil fédéral fixe les redevances à percevoir pour l’application
-de la présente loi.
+## Dispositions transitoires relatives à la modification du 18 juin 1999
 
-Abrogé par l’art. 96 al. 1 ch. 9 de la LF du 20 déc. 1957 sur les chemins de fer, avec effet
-au 1er juil. 1958 (RO 1958 341; FF 1956 I 205).
-[RS 7 593 611; RO 1948 519, 1949 II 1595 art. 4, 1960 1209 art. 28 al. 1 ch. 1 1365 art. 4
-al. 6, 1962 1409 art. 99 al. 3. RO 1959 705 art. 107 al. 3]. Voir actuellement la LF du
-19 déc. 1958 sur la circulation routière (RS 741.01).
-RS 742.101
-Introduit par le ch. II 19 de la L du 20 mars 2009 sur la réforme des chemins de fer 2, en
-vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269, 2007 2517).
-Introduit par le ch. II 19 de la L du 20 mars 2009 sur la réforme des chemins de fer 2, en
-vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269, 2007 2517).
+###### Art. 19a[^25]
 
-5
+<sup>1</sup> Les demandes d’approbation des plans en cours d’examen à l’entrée en vigueur de la présente modification sont régies par les nouvelles règles de la procédure.
 
-744.21
+<sup>2</sup> Les recours pendants sont régis par les anciennes règles de procédure.
 
-Entreprises de transport par automobiles et entreprises de trolleybus
+## Entrée en vigueur et exécution
 
-VII. Dispositions transitoires et finales
-Art. 19
-Dispositions
-transitoires
+###### Art. 20
 
-1 La présente loi est aussi applicable aux entreprises de trolleybus dont
-la concession est antérieure à la date de son entrée en vigueur. Les dispositions des concessions seront, dans un délai de trois ans, adaptées
-dans la mesure requise aux nouvelles prescriptions légales.
-2 Le Conseil fédéral est autorisé à prendre, jusqu’au règlement par la
+Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi et arrête les mesures d’exécution. Il consulte préalablement les autorités compétentes pour la circulation des véhicules automobiles et les entreprises concessionnaires.
 
-loi, les mesures reconnues nécessaires du fait de nouveautés techniques en matière de trolleybus.
-Art. 19a24
-Dispositions
-transitoires
-relatives à la
-modification du
-18 juin 1999
+Date de l’entrée en vigueur: 20 juillet 1951[^26]
 
-1 Les demandes d’approbation des plans en cours d’examen à l’entrée
-
-en vigueur de la présente modification sont régies par les nouvelles
-règles de la procédure.
-2 Les recours pendants sont régis par les anciennes règles de procé-
-
-dure.
-Art. 20
-Entrée en
-vigueur et
-exécution
-
-Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi
-et arrête les mesures d’exécution. Il consulte préalablement les autorités compétentes pour la circulation des véhicules automobiles et les
-entreprises concessionnaires.
-Date de l’entrée en vigueur: 20 juillet 195125
-
-24
-
-25
-
-6
-
-Introduit par le le ch. I 10 de la LF du 18 juin 1999 sur la coordination et la simplification
-des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124;
-FF 1998 2221).
-ACF du 6 juillet 1951
+[^1]: Introduit par le ch. II 19 de la L du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janvier 2010 (RO 2009 5597 5628; FF 2005 2269, 2007 2517).
+[^2]: [RS 1 3; RO 1958 371, 1973 429, 1985 1026]. Aux disp. mentionnées correspondent actuellement les art. 81, 82, 87, 92, 122 et 123 de la Cst. du 18 avril 1999 (RS 101).
+[^3]: Nouvelle teneur selon l’annexe ch. 20 de la L du 24 mars 2000 sur les fors, en vigueur depuis le 1er janvier 2001 (RO 2000 2355; FF 1999 2591).
+[^4]: FF 1949 II 103
+[^5]: RS 711
+[^6]: Nouvelle teneur selon le ch. II 19 de la L du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janvier 2010 (RO 2009 5597 5628; FF 2005 2269, 2007 2517).
+[^7]: Nouvelle teneur selon le ch. II 19 de la L du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janvier 2010 (RO 2009 5597 5628; FF 2005 2269, 2007 2517).
+[^8]: RS 745.1
+[^9]: Abrogés par le ch. II 19 de la L du 20 mars 2009 sur la réforme des chemins de fer 2, avec effet au 1er janvier 2010 (RO 2009 5597 5628; FF 2005 2269, 2007 2517).
+[^10]: Nouvelle teneur selon le ch. I 8 de la LF du 28 septembre 2018 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er juillet 2020 (RO 2020 1889; FF 2016 8399).
+[^11]: Nouvelle teneur selon le ch. I 8 de la LF du 28 septembre 2018 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er juillet 2020 (RO 2020 1889; FF 2016 8399).
+[^12]: Nouvelle teneur selon le ch. I 10 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janvier 2000 (RO 1999 3071 3124; FF 1998 2221).
+[^13]: RS 742.101
+[^14]: Introduit par le le ch. I 10 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janvier 2000 (RO 1999 3071 3124; FF 1998 2221).
+[^15]: Nouvelle teneur selon le ch. I 8 de la LF du 28 septembre 2018 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er juillet 2020 (RO 2020 1889; FF 2016 8399).
+[^16]: Introduit par le ch. I 8 de la LF du 28 septembre 2018 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er juillet 2020 (RO 2020 1889; FF 2016 8399).
+[^17]: [RS 7 593 611; RO 1948 519, 1949 II 1595 art. 4, 1960 1209 art. 28 al. 1 ch. 1 1365 art. 4 al. 6, 1962 1409 art. 99 al. 3. RO 1959 705 art. 107 al. 3]. Voir actuellement la LF du 19 décembre 1958 sur la circulation routière (RS 741.01).
+[^18]: RS 734.0
+[^19]: Abrogé par l’annexe ch. 20 de la L du 24 mars 2000 sur les fors, avec effet au 1er janvier 2001 (RO 2000 2355; FF 1999 2591).
+[^20]: Abrogé par l’art. 96 al. 1 ch. 9 de la LF du 20 décembre 1957 sur les chemins de fer, avec effet au 1er juillet 1958 (RO 1958 341; FF 1956 I 205).
+[^21]: [RS 7 593 611; RO 1948 519, 1949 II 1595 art. 4, 1960 1209 art. 28 al. 1 ch. 1 1365 art. 4 al. 6, 1962 1409 art. 99 al. 3. RO 1959 705 art. 107 al. 3]. Voir actuellement la LF du 19 décembre 1958 sur la circulation routière (RS 741.01).
+[^22]: RS 742.101
+[^23]: Introduit par le ch. II 19 de la L du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janvier 2010 (RO 2009 5597 5628; FF 2005 2269, 2007 2517).
+[^24]: Introduit par le ch. II 19 de la L du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janvier 2010 (RO 2009 5597 5628; FF 2005 2269, 2007 2517).
+[^25]: Introduit par le le ch. I 10 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janvier 2000 (RO 1999 3071 3124; FF 1998 2221).
+[^26]: ACF du 6 juillet 1951
