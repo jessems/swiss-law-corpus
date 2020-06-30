@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "451.1"
 title: "Polizeigesetz"
 lang: "de"
-version: "2018-01-30"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/451.1/versions/2387/show_as_json"
+version: "2020-07-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/451.1/versions/2977/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14416"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Polizeigesetz
 
 (PG)
 
-vom 10.04.1980 (Stand 30.01.2018)
+vom 10.04.1980 (Stand 01.07.2020)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -295,11 +295,13 @@ als Gesetz:[^3]
 
 <sup>2</sup> Die Durchsuchung ist so schonend als möglich durchzuführen. Mit Ausnahme der Durchsuchung auf Waffen dürfen weibliche Personen nur von Frauen durchsucht werden.
 
-###### Art. 32 Register a) Führung
+###### Art. 32 Datenbearbeitung a) Führung von Registern und Datenverarbeitungssystemen\*
 
-<sup>1</sup> Die Polizei führt die zur Erfüllung ihrer Aufgaben erforderlichen Register.
+<sup>1</sup> Die Polizei bearbeitet die zur Erfüllung ihrer Aufgaben notwendigen Daten und führt hierfür Register und Datenverarbeitungssysteme nach den Bestimmungen des kantonalen Datenschutzgesetzes vom 20. Januar 2009[^14].\*
 
-<sup>2</sup> Die elektronische Verarbeitung von Daten über bestimmte Personen dient ausschliesslich der Aufdeckung strafbarer Handlungen und der Fahndung nach den Tätern sowie der Kontrolle des Strassenverkehrs.
+<sup>2</sup> Sie bearbeitet Personendaten, einschliesslich besonders schützenswerte Personendaten, Persönlichkeitsprofile sowie Profiling, soweit dies zur Erfüllung ihrer Aufgaben notwendig ist.\*
+
+<sup>3</sup> Das zuständige Departement genehmigt nach Anhörung der kantonalen Fachstelle für Datenschutz die Datensammlungen der Kantonspolizei.\*
 
 ###### Art. 33\* b) erkennungsdienstliche Unterlagen aa) Begriff
 
@@ -307,13 +309,14 @@ als Gesetz:[^3]
 
 ###### Art. 34\* bb) Voraussetzungen
 
-<sup>1</sup> Die Beschaffung erkennungsdienstlicher Unterlagen im Strafverfahren richtet sich nach der Schweizerischen Strafprozessordnung vom 5. Oktober 2007.[^14]
+<sup>1</sup> Die Beschaffung erkennungsdienstlicher Unterlagen im Strafverfahren richtet sich nach der Schweizerischen Strafprozessordnung vom 5. Oktober 2007.[^15]
 
 <sup>2</sup> Die Polizei kann erkennungsdienstliche Unterlagen beschaffen über:
 
 - a) Personen, die zu einer unbedingten Freiheitsstrafe oder einer freiheitsentziehenden Massnahme verurteilt worden sind. Die Probenahme zum Zweck der DNA-Analyse erfolgt auf Anordnung des Präsidenten des urteilenden Gerichtes;
 - b) Personen, deren Identität nicht auf andere Weise feststellbar ist, insbesondere wenn sie unrichtiger Angaben verdächtigt werden oder wegen ihres Alters, eines Unfalls, dauernder Krankheit, Behinderung, physischer Störung oder Bewusstseinsstörung über ihre Identität nicht Auskunft geben können;
 - c) Personen, die ausgewiesen wurden oder gegen die eine Einreisesperre besteht;
+- c<sup>bis</sup>)\* Personen, die mit Werkzeug oder mit anderen Gegenständen angehalten werden, bei denen konkrete Anhaltspunkte bestehen, dass dieses bzw. diese zur Begehung von Verbrechen oder Vergehen verwendet werden. Die beschafften Unterlagen werden nach spätestens drei Monaten vernichtet, sofern kein Strafverfahren eingeleitet wurde;
 - d) Leichen, deren Identität nicht feststeht.
 
 ###### Art. 35\* …
@@ -381,7 +384,7 @@ als Gesetz:[^3]
 
 ###### Art. 42<sup>bis</sup>\* d) Beendigung
 
-<sup>1</sup> Die Polizei entlässt die in Gewahrsam genommene Person nach Anordnung des Zwangsmassnahmengerichtes oder wenn von ihr keine Gefährdung mehr ausgeht. Vorbehalten bleiben Anordnungen der Kindes- und Erwachsenenschutzbehörde oder eine freiheitsentziehende strafprozessuale Zwangsmassnahme[^15]
+<sup>1</sup> Die Polizei entlässt die in Gewahrsam genommene Person nach Anordnung des Zwangsmassnahmengerichtes oder wenn von ihr keine Gefährdung mehr ausgeht. Vorbehalten bleiben Anordnungen der Kindes- und Erwachsenenschutzbehörde oder eine freiheitsentziehende strafprozessuale Zwangsmassnahme[^16]
 
 <sup>2</sup> Sie informiert gefährdete Personen auf Verlangen über die Entlassung.
 
@@ -391,50 +394,93 @@ als Gesetz:[^3]
 
 <sup>1</sup> Die in Gewahrsam genommene Person kann durch die Anklagekammer überprüfen lassen, ob die Anordnung des Gewahrsams rechtmässig und ob dieser aufgrund der Sachlage zum Zeitpunkt der Überprüfung begründet war.
 
-<sup>2</sup> Ungesetzlicher oder unverschuldeter Freiheitsentzug gibt ihr Anspruch auf Schadenersatz und Genugtuung gegenüber dem Staat. Wer den Entschädigungsfall vorsätzlich oder grobfahrlässig verursacht hat, kann gegenüber dem Staat ersatzpflichtig erklärt werden. Vorbehalten bleiben Ansprüche nach dem Verantwortlichkeitsgesetz.[^16]
+<sup>2</sup> Ungesetzlicher oder unverschuldeter Freiheitsentzug gibt ihr Anspruch auf Schadenersatz und Genugtuung gegenüber dem Staat. Wer den Entschädigungsfall vorsätzlich oder grobfahrlässig verursacht hat, kann gegenüber dem Staat ersatzpflichtig erklärt werden. Vorbehalten bleiben Ansprüche nach dem Verantwortlichkeitsgesetz.[^17]
 
-<sup>3</sup> Das Gesuch um Überprüfung oder Entschädigung ist der Anklagekammer innert eines Jahres nach Entlassung aus dem Gewahrsam schriftlich und begründet einzureichen. Die Anklagekammer gibt dem zuständigen Departement[^17] Gelegenheit zur Stellungnahme. Sie kann eigene Erhebungen durchführen. Sie entscheidet aufgrund der Akten abschliessend.
+<sup>3</sup> Das Gesuch um Überprüfung oder Entschädigung ist der Anklagekammer innert eines Jahres nach Entlassung aus dem Gewahrsam schriftlich und begründet einzureichen. Die Anklagekammer gibt dem zuständigen Departement[^18] Gelegenheit zur Stellungnahme. Sie kann eigene Erhebungen durchführen. Sie entscheidet aufgrund der Akten abschliessend.
 
-###### Art. 43\* Wegweisung und Rückkehrverbot bei häuslicher Gewalt a) Gründe und Dauer
+###### Art. 43\* Wegweisung und polizeiliche Anordnungen bei häuslicher Gewalt oder zum Schutz gegen Gewalt, Drohungen oder Nachstellungen (Stalking) a) Gründe, Massnahmen und Dauer\*
 
-<sup>1</sup> Die Polizei kann eine Person, die andere Personen ernsthaft gefährdet, aus deren Wohnung und ihrer unmittelbaren Umgebung wegweisen sowie die Rückkehr für zehn Tage verbieten.
+<sup>1</sup> Die Polizei kann eine Person, die eine andere Person ernsthaft gefährdet, bedroht oder ihr nachstellt, aus deren Wohnung und ihrer unmittelbaren Umgebung wegweisen sowie ihr für vierzehn Tage durch Erlass einer Verfügung verbieten:\*
+
+- a)\* sich in ihre Wohnung zu begeben, sich in einem bestimmten Umkreis ihrer Wohnung aufzuhalten oder sich ihr anzunähern;
+- b)\* sich an bestimmten Orten, namentlich bestimmten Strassen, Plätzen oder Quartieren, aufzuhalten;
+- c)\* mit ihr direkt oder indirekt Kontakt aufzunehmen, namentlich auf telefonischem, schriftlichem oder elektronischem Weg, oder sie in einer anderen Weise zu belästigen.
 
 ###### Art. 43<sup>bis</sup>\* b) Information
 
-<sup>1</sup> Die Polizei informiert die weggewiesene Person schriftlich:
+<sup>1</sup> Die Polizei informiert die angewiesene Person schriftlich:\*
 
-- a) auf welchen räumlichen Bereich sich Wegweisung und Rückkehrverbot beziehen;
-- b) über die Folgen der Missachtung der amtlichen Verfügung;
+- a)\* auf welchen räumlichen Bereich sich Wegweisung und polizeiliche Anordnungen beziehen;
+- b)\* über die Folgen der Missachtung der Verfügung;
 - c) …
-- d) über Beratungs- und Therapieangebote. Sie übermittelt Namen und Adresse der weggewiesenen Person einer Beratungsstelle. Sie weist die weggewiesene Person vorher darauf hin, dass sie die Übermittlung ablehnen kann.
+- d)\* über Beratungs- und Therapieangebote. Sie übermittelt Namen und Adresse der angewiesenen Person einer Beratungsstelle. Diese bietet der angewiesenen Person Beratung an.
 
 <sup>2</sup> Sie informiert die gefährdete Person über:
 
-- 1. den Inhalt der Wegweisungsverfügung;
-- 2. geeignete Beratungsstellen. Sie übermittelt Namen und Adresse der gefährdeten Person einer Beratungsstelle. Sie weist die gefährdete Person vorher darauf hin, dass sie die Übermittlung ablehnen kann;
-- 3. die Möglichkeit zur Anrufung des Zivilrichters.
+- 1.\* den Inhalt der Verfügung;
+- 2.\* geeignete Beratungsstellen. Sie übermittelt Namen und Adresse der gefährdeten Person einer Beratungsstelle. Diese bietet der gefährdeten Person Beratung an;
+- 3.\* die Möglichkeit zur Anrufung der Zivilrichterin oder des Zivilrichters.
 
-<sup>3</sup> Kommen Kindes- oder Erwachsenenschutzmassnahmen in Betracht, meldet die Polizei die Wegweisung so bald als möglich der Kindes- und Erwachsenenschutzbehörde des Wohnorts oder, bei Gefahr im Verzug, des Aufenthaltsorts der betroffenen Personen oder des betroffenen Kindes.
+<sup>3</sup> Kommen Kindes- oder Erwachsenenschutzmassnahmen in Betracht, übermittelt die Polizei die Verfügung so bald als möglich der Kindes- und Erwachsenenschutzbehörde des Wohnorts oder, bei Gefahr im Verzug, des Aufenthaltsorts der betroffenen Personen oder des betroffenen Kindes.\*
 
 ###### Art. 43<sup>ter</sup>\* c) Vollzug
 
-<sup>1</sup> Die Polizei nimmt der weggewiesenen Person alle Schlüssel zur Wohnung ab.
+<sup>1</sup> Die Polizei nimmt der angewiesenen Person alle Schlüssel zur Wohnung ab.\*
 
-<sup>2</sup> Die weggewiesene Person erhält Gelegenheit, die nötigen Gegenstände des persönlichen Bedarfs mitzunehmen. Sie bezeichnet eine Zustelladresse.
+<sup>2</sup> Die angewiesene Person erhält Gelegenheit, die nötigen Gegenstände des persönlichen Bedarfs mitzunehmen. Sie bezeichnet eine Zustelladresse.\*
 
-<sup>3</sup> Die Polizei kann die Einhaltung des Rückkehrverbots von sich aus kontrollieren.
+<sup>3</sup> Die Polizei kann die Einhaltung der Massnahmen nach Art. 43 dieses Erlasses von sich aus kontrollieren.\*
 
 ###### Art. 43<sup>quater</sup>\* d) Genehmigung
 
-<sup>1</sup> Die Polizei reicht dem Zwangsmassnahmengericht innert 24 Stunden eine Abschrift der Verfügung zur Genehmigung ein, es sei denn, die weggewiesene Person verzichte schriftlich darauf. Das Zwangsmassnahmengericht prüft die Verfügung aufgrund der Akten. Es kann eine mündliche Verhandlung anordnen.
+<sup>1</sup> Die Polizei reicht dem Zwangsmassnahmengericht innert 24 Stunden eine Abschrift der Verfügung zur Genehmigung ein, es sei denn, die angewiesene Person verzichte schriftlich darauf. Das Zwangsmassnahmengericht prüft die Verfügung aufgrund der Akten. Es kann eine mündliche Verhandlung anordnen.\*
 
-<sup>2</sup> Es genehmigt die Verfügung oder hebt sie auf, wenn die Voraussetzungen nicht erfüllt sind. Es begründet seinen Entscheid summarisch und eröffnet ihn den Betroffenen so bald als möglich, spätestens drei Tage nach der Wegweisung. Der Entscheid ist abschliessend.
+<sup>2</sup> Es genehmigt die Verfügung oder hebt sie auf, wenn die Voraussetzungen nicht erfüllt sind. Es begründet seinen Entscheid summarisch und eröffnet ihn den Betroffenen so bald als möglich, spätestens drei Tage nach Erlass der Verfügung. Der Entscheid ist abschliessend.\*
 
 ###### Art. 43<sup>quinquies</sup>\* e) Verlängerung
 
-<sup>1</sup> Hat die gefährdete Person innert sieben Tagen nach Wegweisung beim Zivilrichter um Anordnung von Schutzmassnahmen ersucht, verlängert sich das Rückkehrverbot bis zum Entscheid des Zivilrichters, längstens um zehn Tage.
+<sup>1</sup> Hat die gefährdete Person innert zehn Tagen nach Erlass der Verfügung bei der Zivilrichterin oder beim Zivilrichter um Anordnung von Schutzmassnahmen ersucht, verlängert sich die Geltungsdauer der Verfügung bis zum Entscheid der Zivilrichterin oder des Zivilrichters, längstens um vierzehn Tage.\*
 
-<sup>2</sup> Der Zivilrichter informiert die Polizei unverzüglich über den Eingang des Gesuchs. Die Polizei teilt die Verlängerung den Betroffenen mit.
+<sup>2</sup> Die Zivilrichterin oder der Zivilrichter informiert die Polizei unverzüglich über den Eingang des Gesuchs. Die Polizei teilt die Verlängerung den Betroffenen mit.\*
+
+<sup>3</sup> Hat die angewiesene Person die Verfügung missachtet, verlängert sich die Geltungsdauer der Verfügung um einen Monat.\*
+
+###### Art. 43<sup>sexies</sup>\* f) Koordinationsgruppe Häusliche Gewalt und Stalking aa) Einsetzung
+
+<sup>1</sup> Das zuständige Departement[^19] bestellt eine Koordinationsgruppe Häusliche Gewalt und Stalking. Ihr gehört nebst dem Departement je eine Fachperson an der:
+
+- a) Staatsanwaltschaft;
+- b) Kantonspolizei und Stadtpolizei;
+- c) Psychiatrieverbunde;
+- d) Stiftung Opferhilfe.
+
+<sup>2</sup> Das zuständige Departement überträgt einem Mitglied der Koordinationsgruppe den Vorsitz.
+
+<sup>3</sup> Die Koordinationsgruppe behandelt einen Fall auf Antrag eines ihrer Mitglieder, eines Kreisgerichtes oder des Kantonsgerichtes, des Amtes für Justizvollzug, der Täterberatungsstelle, einer Kindes- und Erwachsenenschutzbehörde, eines kommunalen Sozialamtes oder der Opferhilfe.
+
+###### Art. 43<sup>septies</sup>\* bb) Aufgaben
+
+<sup>1</sup> Die Koordinationsgruppe beurteilt die Gefährlichkeit einer Person im Zusammenhang mit häuslicher Gewalt oder in Fällen von Gewalt, Drohungen oder Nachstellungen (Stalking).
+
+<sup>2</sup> Sie kann der zuständigen Behörde die Anordnung von Massnahmen zum Schutz gefährdeter Personen empfehlen. Sie begründet die Empfehlung.
+
+<sup>3</sup> Die zuständige Behörde kann die betroffenen Personen über die Gefährdung und die Möglichkeiten informieren, Hilfe zu erhalten.
+
+###### Art. 43<sup>octies</sup>\* cc) Verfahren
+
+<sup>1</sup> Die Koordinationsgruppe stützt sich auf Informationen ihrer Mitglieder. Diese können Mitarbeitende oder Mitglieder einer Behörde beiziehen, die für die zu behandelnde Angelegenheit zuständig sind. Für den Beizug von Gerichtspersonen bleibt Art. 38 des Gerichtsgesetzes vom 2. April 1987[^20] vorbehalten.
+
+<sup>2</sup> Die oder der Vorsitzende der Koordinationsgruppe hält empfohlene Schutzmassnahmen in einer Protokollnotiz fest und sorgt für die erforderlichen Mitteilungen.
+
+###### Art. 43<sup>nonies</sup>\* dd) Auskunftsrecht
+
+<sup>1</sup> Die Mitglieder der Koordinationsgruppe sowie die beigezogenen Mitarbeitenden und Behördemitglieder sind ermächtigt, die zum Schutz gefährdeter Personen erforderlichen Informationen bekanntzugeben.
+
+<sup>2</sup> Bei zeitlicher Dringlichkeit sind mitwirkende Ärztinnen und Ärzte, Psychologinnen und Psychologen sowie ihre Hilfspersonen gegenüber Mitgliedern der Koordinationsgruppe vom Berufsgeheimnis entbunden.
+
+###### Art. 43<sup>decies</sup>\* ee) Arbeitsweise
+
+<sup>1</sup> Die Koordinationsgruppe regelt ihre Arbeitsweise in einem Statut.
 
 ###### Art. 44 Körperlicher Zwang
 
@@ -474,16 +520,16 @@ als Gesetz:[^3]
 
 <sup>1</sup> Bei einem Unglücksfall oder bei Gemeingefahr kann die Polizei jedermann zu einer zumutbaren Hilfeleistung verpflichten.
 
-<sup>2</sup> Der Staat oder die Gemeinde haftet ohne Rücksicht auf ein Verschulden ihrer Organe für den Schaden, den Private bei der Hilfeleistung erleiden. Die Vorschriften des Verantwortlichkeitsgesetzes[^18] werden sachgemäss angewendet.
+<sup>2</sup> Der Staat oder die Gemeinde haftet ohne Rücksicht auf ein Verschulden ihrer Organe für den Schaden, den Private bei der Hilfeleistung erleiden. Die Vorschriften des Verantwortlichkeitsgesetzes[^21] werden sachgemäss angewendet.
 
 ###### Art. 50<sup>bis</sup>\* Überwachung des Fernmeldeverkehrs
 
-<sup>1</sup> Eine Überwachung des Fernmeldeverkehrs kann im Rahmen von Art. 1 des Bundesgesetzes betreffend die Überwachung des Post- und Fernmeldeverkehrs vom 18. März 2016[^19] anordnen:\*
+<sup>1</sup> Eine Überwachung des Fernmeldeverkehrs kann im Rahmen von Art. 1 des Bundesgesetzes betreffend die Überwachung des Post- und Fernmeldeverkehrs vom 18. März 2016[^22] anordnen:\*
 
-- a)\* um vermisste Person zu finden:[^20]
+- a)\* um vermisste Person zu finden:[^23]
   -  der Kommandant der Kantonspolizei;
   -  der Kommandant der Stadtpolizei St.Gallen, wenn die Person ab dem Gebiet der Stadt St.Gallen vermisst wird;
-- b)\* um eine Person zu finden, die zu einer Freiheitsstrafe verurteilt wurde oder gegen die eine freiheitsentziehende Massnahme angeordnet wurde[^21]: der Kommandant der Kantonspolizei auf Antrag der zuständigen Justizvollzugsbehörde.
+- b)\* um eine Person zu finden, die zu einer Freiheitsstrafe verurteilt wurde oder gegen die eine freiheitsentziehende Massnahme angeordnet wurde[^24]: der Kommandant der Kantonspolizei auf Antrag der zuständigen Justizvollzugsbehörde.
 
 <sup>2</sup> …\*
 
@@ -493,15 +539,21 @@ als Gesetz:[^3]
 
 ###### Art. 50<sup>ter</sup>\* …
 
+###### Art. 50<sup>quater</sup>\* Veranstaltungsverbot
+
+<sup>1</sup> Veranstaltungen mit Auswirkungen auf den öffentlichen Raum werden von der Polizei verboten, wenn sie nicht mit der demokratischen und rechtsstaatlichen Grundordnung vereinbart werden können und dadurch das Sicherheitsempfinden der Bevölkerung massgeblich beeinträchtigen.
+
+<sup>2</sup> Veranstaltungen auf privatem Grund können nach Abs. 1 nur verboten werden, wenn eine schwere und unmittelbare Gefährdung oder Störung der öffentlichen Sicherheit und Ordnung nicht anders abgewehrt werden kann oder Anzeichen bestehen, dass es zu Verbrechen oder Vergehen kommen könnte.
+
 ###### Art. 51 Privatdetektive
 
-<sup>1</sup> Wer sich gewerbsmässig als Privatdetektiv betätigt, bedarf einer Bewilligung des zuständigen Departementes.[^22]
+<sup>1</sup> Wer sich gewerbsmässig als Privatdetektiv betätigt, bedarf einer Bewilligung des zuständigen Departementes.[^25]
 
 <sup>2</sup> Die Bewilligung wird natürlichen Personen erteilt, die handlungsfähig sind und nach Vorleben und Ausbildung für eine einwandfreie Berufsausübung hinreichend Gewähr bieten.
 
 <sup>3</sup> Die Bewilligung wird entzogen, wenn die Voraussetzungen zur Erteilung nicht mehr bestehen.
 
-<sup>4</sup> Die Regierung regelt die Einzelheiten durch Verordnung.[^23]\*
+<sup>4</sup> Die Regierung regelt die Einzelheiten durch Verordnung.[^26]\*
 
 ###### Art. 51<sup>bis</sup>\* Bewachungsunternehmen
 
@@ -518,12 +570,12 @@ als Gesetz:[^3]
 
 ###### Art. 51<sup>quater</sup>\* Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen
 
-<sup>1</sup> Zuständige Behörden nach Art. 13 Abs. 1 des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen vom 15. November 2007[^24] sind:
+<sup>1</sup> Zuständige Behörden nach Art. 13 Abs. 1 des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen vom 15. November 2007[^27] sind:
 
 - a) für das Gebiet der Stadt St.Gallen die von der politischen Gemeinde St.Gallen bezeichnete Stelle;
 - b) für das übrige Kantonsgebiet das Polizeikommando der Kantonspolizei.
 
-<sup>2</sup> Über die Rechtmässigkeit des Polizeigewahrsams nach Art. 8 Abs. 5 des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen vom 15. November 2007[^25] entscheidet die Anklagekammer.
+<sup>2</sup> Über die Rechtmässigkeit des Polizeigewahrsams nach Art. 8 Abs. 5 des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen vom 15. November 2007[^28] entscheidet die Anklagekammer.
 
 ###### Art. 52 Kostenersatz
 
@@ -548,29 +600,29 @@ als Gesetz:[^3]
 
 <sup>1</sup> Die Kantonspolizei kann Personen und Sachen an allgemein zugänglichen Orten verdeckt beobachten und dabei Bild- und Tonaufzeichnungen machen, wenn:
 
-- a) Anzeichen bestehen, dass es zu einem Verbrechen oder Vergehen.[^26] kommen könnte und
+- a) Anzeichen bestehen, dass es zu einem Verbrechen oder Vergehen.[^29] kommen könnte und
 - b) andere Massnahmen zur Informationsbeschaffung aussichtslos wären oder unverhältnismässig erschwert würden.
 
 <sup>2</sup> Hat eine Observation einen Monat gedauert, bedarf ihre Fortsetzung der Genehmigung durch den Kommandanten der Kantonspolizei.
 
-<sup>3</sup> Art. 283 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007[^27] über die Mitteilung an die von einer Observation betroffenen Personen wird sachgemäss angewendet.
+<sup>3</sup> Art. 283 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007[^30] über die Mitteilung an die von einer Observation betroffenen Personen wird sachgemäss angewendet.
 
 ###### Art. 52<sup>quater</sup>\* Verdeckte Fahndung a) Begriff
 
-<sup>1</sup> Verdeckte Fahndung nach diesem Gesetz hat zum Zweck, mit Angehörigen der Kantonspolizei und der Stadtpolizei St.Gallen, deren wahre Identität und Funktion nicht erkennbar ist, im Rahmen kurzer Einsätze ohne Verwendung einer Legende nach Art. 52septies dieses Gesetzes die Vorbereitung von Verbrechen und Vergehen.[^28] zu erkennen oder solche Straftaten zu verhindern.
+<sup>1</sup> Verdeckte Fahndung nach diesem Gesetz hat zum Zweck, mit Angehörigen der Kantonspolizei und der Stadtpolizei St.Gallen, deren wahre Identität und Funktion nicht erkennbar ist, im Rahmen kurzer Einsätze ohne Verwendung einer Legende nach Art. 52septies dieses Gesetzes die Vorbereitung von Verbrechen und Vergehen.[^31] zu erkennen oder solche Straftaten zu verhindern.
 
 ###### Art. 52<sup>quinquies</sup>\* b) Voraussetzungen
 
 <sup>1</sup> Die Kantonspolizei kann eine verdeckte Fahndung anordnen, wenn:
 
-- a) hinreichende Anzeichen bestehen, dass es zu einem Verbrechen oder Vergehen.[^29] kommen könnte und
+- a) hinreichende Anzeichen bestehen, dass es zu einem Verbrechen oder Vergehen.[^32] kommen könnte und
 - b andere Massnahmen zur Informationsbeschaffung aussichtslos wären oder unverhältnismässig erschwert würden.
 
 <sup>2</sup> Hat eine verdeckte Fahndung einen Monat gedauert, bedarf ihre Fortsetzung der Genehmigung durch den Kommandanten der Kantonspolizei.
 
 ###### Art. 52<sup>sexies</sup>\* c) Durchführung
 
-<sup>1</sup> Es werden sachgemäss die folgenden Bestimmungender Schweizerischen Strafprozessordung vom 5. Oktober 2007[^30] angewendet:
+<sup>1</sup> Es werden sachgemäss die folgenden Bestimmungender Schweizerischen Strafprozessordung vom 5. Oktober 2007[^33] angewendet:
 
 - a) für die Anforderungen an die eingesetzten Polizeibeamten Art. 287;
 - b) für die Aufgaben der verdeckten Fahnder und Führungspersonen Art.291 bis 294;
@@ -584,7 +636,7 @@ als Gesetz:[^3]
 
 <sup>1</sup> Die Kantonspolizei kann eine verdeckte Ermittlunganordnen, wenn:
 
-- a) hinreichende Anzeichen bestehen, dass es zu einer in Art. 286 Abs. 2 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007[^31] genannten Straftat kommen könnte;
+- a) hinreichende Anzeichen bestehen, dass es zu einer in Art. 286 Abs. 2 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007[^34] genannten Straftat kommen könnte;
 - b) die Schwere der Straftat die verdeckte Ermittlung rechtfertigt und
 - c) andere Massnahmen zur Informationsbeschaffung aussichtslos wären oder unverhältnismässig erschwert würden.
 
@@ -592,7 +644,7 @@ als Gesetz:[^3]
 
 ###### Art. 52<sup>novies</sup>\* Durchführung
 
-<sup>1</sup> Es werden sachgemäss die folgenden Bestimmungen der Schweizerischen Strafprozessordnung vom 5. Oktober 2007[^32] angewendet:
+<sup>1</sup> Es werden sachgemäss die folgenden Bestimmungen der Schweizerischen Strafprozessordnung vom 5. Oktober 2007[^35] angewendet:
 
 - a) für die Anforderungen an die eingesetzten Personen Art. 287;
 - b) für Legende und Zusicherung der Anonymität Art. 288 und 151;
@@ -602,22 +654,22 @@ als Gesetz:[^3]
 
 # (V.) V. Schlussbestimmungen
 
-###### Art. 53 [^33]
+###### Art. 53 [^36]
 
-###### Art. 54 [^34]
+###### Art. 54 [^37]
 
-###### Art. 55 [^35]
+###### Art. 55 [^38]
 
-###### Art. 56 [^36]
+###### Art. 56 [^39]
 
-###### Art. 57 [^37]
+###### Art. 57 [^40]
 
 ###### Art. 58 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Es werden aufgehoben:
 
-- a) das Gesetz über die Kantonspolizei vom 9. August 1954;[^38]
-- b)\* Art. 52, 53, 55 bis 57, 133 und 163 des Organisationsgesetzes vom 29. Dezember 1947;[^39]
+- a) das Gesetz über die Kantonspolizei vom 9. August 1954;[^41]
+- b)\* Art. 52, 53, 55 bis 57, 133 und 163 des Organisationsgesetzes vom 29. Dezember 1947;[^42]
 
 ###### Art. 59 Übergangsbestimmung
 
@@ -661,8 +713,13 @@ nGS 37–61
 | Art. 29 | geändert | 44–16 | 18.09.2008 | *keine Angabe* |
 | Art. 29<sup>bis</sup> | eingefügt | 44–16 | 18.09.2008 | *keine Angabe* |
 | Art. 29<sup>ter</sup> | eingefügt | 44–16 | 18.09.2008 | *keine Angabe* |
+| Art. 32 | Artikeltitel geändert | 2020-051 | 21.04.2020 | 01.07.2020 |
+| Art. 32, Abs. 1 | geändert | 2020-051 | 21.04.2020 | 01.07.2020 |
+| Art. 32, Abs. 2 | geändert | 2020-051 | 21.04.2020 | 01.07.2020 |
+| Art. 32, Abs. 3 | eingefügt | 2020-051 | 21.04.2020 | 01.07.2020 |
 | Art. 33 | geändert | 42–30 | 21.11.2006 | *keine Angabe* |
 | Art. 34 | geändert | 45–102 | 03.08.2010 | *keine Angabe* |
+| Art. 34, Abs. 2, c<sup>bis</sup>) | eingefügt | 2020-051 | 21.04.2020 | 01.07.2020 |
 | Art. 35 | aufgehoben | 45–102 | 03.08.2010 | *keine Angabe* |
 | Art. 36, Abs. 1, b) | geändert | 33–106 | 18.06.1998 | *keine Angabe* |
 | Art. 37 | aufgehoben | 44–37 | 20.01.2009 | *keine Angabe* |
@@ -681,11 +738,37 @@ nGS 37–61
 | Art. 42<sup>bis</sup> | geändert | 47–149 | 24.04.2012 | 01.01.2013 |
 | Art. 42<sup>ter</sup> | eingefügt | 37–43 | 04.04.2002 | *keine Angabe* |
 | Art. 43 | geändert | 37–43 | 04.04.2002 | *keine Angabe* |
+| Art. 43 | Artikeltitel geändert | 2020-051 | 21.04.2020 | 01.07.2020 |
+| Art. 43, Abs. 1 | geändert | 2020-051 | 21.04.2020 | 01.07.2020 |
+| Art. 43, Abs. 1, a) | eingefügt | 2020-051 | 21.04.2020 | 01.07.2020 |
+| Art. 43, Abs. 1, b) | eingefügt | 2020-051 | 21.04.2020 | 01.07.2020 |
+| Art. 43, Abs. 1, c) | eingefügt | 2020-051 | 21.04.2020 | 01.07.2020 |
 | Art. 43<sup>bis</sup> | geändert | 44–52 | 01.06.2008 | *keine Angabe* |
 | Art. 43<sup>bis</sup> | geändert | 47–149 | 24.04.2012 | 01.01.2013 |
+| Art. 43<sup>bis</sup>, Abs. 1 | geändert | 2020-051 | 21.04.2020 | 01.07.2020 |
+| Art. 43<sup>bis</sup>, Abs. 1, a) | geändert | 2020-051 | 21.04.2020 | 01.07.2020 |
+| Art. 43<sup>bis</sup>, Abs. 1, b) | geändert | 2020-051 | 21.04.2020 | 01.07.2020 |
+| Art. 43<sup>bis</sup>, Abs. 1, d) | geändert | 2020-051 | 21.04.2020 | 01.07.2020 |
+| Art. 43<sup>bis</sup>, Abs. 2, 1. | geändert | 2020-051 | 21.04.2020 | 01.07.2020 |
+| Art. 43<sup>bis</sup>, Abs. 2, 2. | geändert | 2020-051 | 21.04.2020 | 01.07.2020 |
+| Art. 43<sup>bis</sup>, Abs. 2, 3. | geändert | 2020-051 | 21.04.2020 | 01.07.2020 |
+| Art. 43<sup>bis</sup>, Abs. 3 | geändert | 2020-051 | 21.04.2020 | 01.07.2020 |
 | Art. 43<sup>ter</sup> | eingefügt | 37–43 | 04.04.2002 | *keine Angabe* |
+| Art. 43<sup>ter</sup>, Abs. 1 | geändert | 2020-051 | 21.04.2020 | 01.07.2020 |
+| Art. 43<sup>ter</sup>, Abs. 2 | geändert | 2020-051 | 21.04.2020 | 01.07.2020 |
+| Art. 43<sup>ter</sup>, Abs. 3 | geändert | 2020-051 | 21.04.2020 | 01.07.2020 |
 | Art. 43<sup>quater</sup> | geändert | 45–102 | 03.08.2010 | *keine Angabe* |
+| Art. 43<sup>quater</sup>, Abs. 1 | geändert | 2020-051 | 21.04.2020 | 01.07.2020 |
+| Art. 43<sup>quater</sup>, Abs. 2 | geändert | 2020-051 | 21.04.2020 | 01.07.2020 |
 | Art. 43<sup>quinquies</sup> | eingefügt | 37–43 | 04.04.2002 | *keine Angabe* |
+| Art. 43<sup>quinquies</sup>, Abs. 1 | geändert | 2020-051 | 21.04.2020 | 01.07.2020 |
+| Art. 43<sup>quinquies</sup>, Abs. 2 | geändert | 2020-051 | 21.04.2020 | 01.07.2020 |
+| Art. 43<sup>quinquies</sup>, Abs. 3 | eingefügt | 2020-051 | 21.04.2020 | 01.07.2020 |
+| Art. 43<sup>sexies</sup> | eingefügt | 2020-051 | 21.04.2020 | 01.07.2020 |
+| Art. 43<sup>septies</sup> | eingefügt | 2020-051 | 21.04.2020 | 01.07.2020 |
+| Art. 43<sup>octies</sup> | eingefügt | 2020-051 | 21.04.2020 | 01.07.2020 |
+| Art. 43<sup>nonies</sup> | eingefügt | 2020-051 | 21.04.2020 | 01.07.2020 |
+| Art. 43<sup>decies</sup> | eingefügt | 2020-051 | 21.04.2020 | 01.07.2020 |
 | Art. 48 | geändert | 47–149 | 24.04.2012 | 01.01.2013 |
 | Art. 50<sup>bis</sup> | geändert | 44–16 | 18.09.2008 | *keine Angabe* |
 | Art. 50<sup>bis</sup>, Abs. 1 | geändert | 2014-016 | 19.11.2013 | 01.01.2014 |
@@ -698,6 +781,7 @@ nGS 37–61
 | Art. 50<sup>bis</sup>, Abs. 4 | eingefügt | 2014-016 | 19.11.2013 | 01.01.2014 |
 | Art. 50<sup>bis</sup>, Abs. 4 | geändert | 2018-028 | 30.01.2018 | 30.01.2018 |
 | Art. 50<sup>ter</sup> | aufgehoben | 44–46 | 18.09.2008 | *keine Angabe* |
+| Art. 50<sup>quater</sup> | eingefügt | 2020-051 | 21.04.2020 | 01.07.2020 |
 | Art. 51, Abs. 4 | geändert | 33–106 | 18.09.1998 | *keine Angabe* |
 | Art. 51<sup>bis</sup> | eingefügt | 39–118 | 03.08.2004 | *keine Angabe* |
 | Art. 51<sup>quater</sup> | eingefügt | 47–96 | 07.08.2012 | *keine Angabe* |
@@ -798,6 +882,38 @@ nGS 37–61
 | 30.01.2018 | 30.01.2018 | Art. 50<sup>bis</sup>, Abs. 2 | aufgehoben | 2018-028 |
 | 30.01.2018 | 30.01.2018 | Art. 50<sup>bis</sup>, Abs. 3 | geändert | 2018-028 |
 | 30.01.2018 | 30.01.2018 | Art. 50<sup>bis</sup>, Abs. 4 | geändert | 2018-028 |
+| 21.04.2020 | 01.07.2020 | Art. 32 | Artikeltitel geändert | 2020-051 |
+| 21.04.2020 | 01.07.2020 | Art. 32, Abs. 1 | geändert | 2020-051 |
+| 21.04.2020 | 01.07.2020 | Art. 32, Abs. 2 | geändert | 2020-051 |
+| 21.04.2020 | 01.07.2020 | Art. 32, Abs. 3 | eingefügt | 2020-051 |
+| 21.04.2020 | 01.07.2020 | Art. 34, Abs. 2, c<sup>bis</sup>) | eingefügt | 2020-051 |
+| 21.04.2020 | 01.07.2020 | Art. 43 | Artikeltitel geändert | 2020-051 |
+| 21.04.2020 | 01.07.2020 | Art. 43, Abs. 1 | geändert | 2020-051 |
+| 21.04.2020 | 01.07.2020 | Art. 43, Abs. 1, a) | eingefügt | 2020-051 |
+| 21.04.2020 | 01.07.2020 | Art. 43, Abs. 1, b) | eingefügt | 2020-051 |
+| 21.04.2020 | 01.07.2020 | Art. 43, Abs. 1, c) | eingefügt | 2020-051 |
+| 21.04.2020 | 01.07.2020 | Art. 43<sup>bis</sup>, Abs. 1 | geändert | 2020-051 |
+| 21.04.2020 | 01.07.2020 | Art. 43<sup>bis</sup>, Abs. 1, a) | geändert | 2020-051 |
+| 21.04.2020 | 01.07.2020 | Art. 43<sup>bis</sup>, Abs. 1, b) | geändert | 2020-051 |
+| 21.04.2020 | 01.07.2020 | Art. 43<sup>bis</sup>, Abs. 1, d) | geändert | 2020-051 |
+| 21.04.2020 | 01.07.2020 | Art. 43<sup>bis</sup>, Abs. 2, 1. | geändert | 2020-051 |
+| 21.04.2020 | 01.07.2020 | Art. 43<sup>bis</sup>, Abs. 2, 2. | geändert | 2020-051 |
+| 21.04.2020 | 01.07.2020 | Art. 43<sup>bis</sup>, Abs. 2, 3. | geändert | 2020-051 |
+| 21.04.2020 | 01.07.2020 | Art. 43<sup>bis</sup>, Abs. 3 | geändert | 2020-051 |
+| 21.04.2020 | 01.07.2020 | Art. 43<sup>ter</sup>, Abs. 1 | geändert | 2020-051 |
+| 21.04.2020 | 01.07.2020 | Art. 43<sup>ter</sup>, Abs. 2 | geändert | 2020-051 |
+| 21.04.2020 | 01.07.2020 | Art. 43<sup>ter</sup>, Abs. 3 | geändert | 2020-051 |
+| 21.04.2020 | 01.07.2020 | Art. 43<sup>quater</sup>, Abs. 1 | geändert | 2020-051 |
+| 21.04.2020 | 01.07.2020 | Art. 43<sup>quater</sup>, Abs. 2 | geändert | 2020-051 |
+| 21.04.2020 | 01.07.2020 | Art. 43<sup>quinquies</sup>, Abs. 1 | geändert | 2020-051 |
+| 21.04.2020 | 01.07.2020 | Art. 43<sup>quinquies</sup>, Abs. 2 | geändert | 2020-051 |
+| 21.04.2020 | 01.07.2020 | Art. 43<sup>quinquies</sup>, Abs. 3 | eingefügt | 2020-051 |
+| 21.04.2020 | 01.07.2020 | Art. 43<sup>sexies</sup> | eingefügt | 2020-051 |
+| 21.04.2020 | 01.07.2020 | Art. 43<sup>septies</sup> | eingefügt | 2020-051 |
+| 21.04.2020 | 01.07.2020 | Art. 43<sup>octies</sup> | eingefügt | 2020-051 |
+| 21.04.2020 | 01.07.2020 | Art. 43<sup>nonies</sup> | eingefügt | 2020-051 |
+| 21.04.2020 | 01.07.2020 | Art. 43<sup>decies</sup> | eingefügt | 2020-051 |
+| 21.04.2020 | 01.07.2020 | Art. 50<sup>quater</sup> | eingefügt | 2020-051 |
 
 [^1]: ABl 1979, 855.
 [^2]: Aufgehoben, nGS 25–61 (sGS 111.1).
@@ -812,29 +928,32 @@ nGS 37–61
 [^11]: Art. 106 ff. StP, sGS 962.1.
 [^12]: Art. 112 ff. StP, sGS 962.1.
 [^13]: Vgl. Art. 115 ff. StP, sGS 962.1; Art. 64 Abs. 1 PV, sGS 451.11.
-[^14]: Art. 255 ff. der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0; abgekürzt StPO).
-[^15]: Art. 212 ff. der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0; abgekürzt StPO).
-[^16]: sGS 161.1.
-[^17]: Sicherheits- und Justizdepartement; Art. 26 Bst. c GeschR, sGS 141.3.
-[^18]: sGS 161.1.
-[^19]: SR 780.1 ; abgekürzt BÜPF.
-[^20]: Art. 12 Bst. f dieses Erlasses; Art. 35 und 37 BÜPF, SR 780.1.
-[^21]: Art. 36 f. BÜPF, SR 780.1.
-[^22]: Sicherheits- und Justizdepartement; Art. 26 Bst. d GeschR, sGS 141.3.
-[^23]: Privatdetektivverordnung, sGS 451.13.
-[^24]: sGS 451.51.
-[^25]: sGS 451.51.
-[^26]: Art. 10 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937, (SR 311.0;abgekürzt StGB).
-[^27]: SR 312.0.
-[^28]: Art. 10 StGB, SR 311.0.
-[^29]: Art. 10 StGB, SR 311.0.
+[^14]: sGS 142.1.
+[^15]: Art. 255 ff. der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0; abgekürzt StPO).
+[^16]: Art. 212 ff. der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0; abgekürzt StPO).
+[^17]: sGS 161.1.
+[^18]: Sicherheits- und Justizdepartement; Art. 26 Bst. c GeschR, sGS 141.3.
+[^19]: Sicherheits- und Justizdepartement; Art. 26 Bst. d GeschR, sGS 141.3.
+[^20]: sGS 941.1.
+[^21]: sGS 161.1.
+[^22]: SR 780.1 ; abgekürzt BÜPF.
+[^23]: Art. 12 Bst. f dieses Erlasses; Art. 35 und 37 BÜPF, SR 780.1.
+[^24]: Art. 36 f. BÜPF, SR 780.1.
+[^25]: Sicherheits- und Justizdepartement; Art. 26 Bst. d GeschR, sGS 141.3.
+[^26]: Privatdetektivverordnung, sGS 451.13.
+[^27]: sGS 451.51.
+[^28]: sGS 451.51.
+[^29]: Art. 10 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937, (SR 311.0;abgekürzt StGB).
 [^30]: SR 312.0.
-[^31]: SR 312.0.
-[^32]: SR 312.0.
-[^33]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^34]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^35]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^31]: Art. 10 StGB, SR 311.0.
+[^32]: Art. 10 StGB, SR 311.0.
+[^33]: SR 312.0.
+[^34]: SR 312.0.
+[^35]: SR 312.0.
 [^36]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^37]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^38]: nGS 12–39 (sGS 451.1).
-[^39]: nGS 16–52 (sGS 151.1).
+[^38]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^39]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^40]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^41]: nGS 12–39 (sGS 451.1).
+[^42]: nGS 16–52 (sGS 151.1).
