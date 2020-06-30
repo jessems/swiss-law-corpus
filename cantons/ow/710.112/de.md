@@ -3,224 +3,122 @@ jurisdiction: "OW"
 number: "710.112"
 title: "Ausführungsbestimmungen über die Energieverwendung im Gebäudebereich"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/70168/de"
+version: "2020-07-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/710.112/versions/1417/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13849"
-format: "pdf"
+format: "lexwork"
 ---
 
 710.112
-Ausführungsbestimmungen
-über die Energieverwendung im Gebäudebereich
-vom 7. Februar 2017 (Stand 1. Januar 2018)
+
+Ausführungsbestimmungen<br>über die Energieverwendung im Gebäudebereich
+
+vom 07.02.2017 (Stand 01.07.2020)
+
 Der Regierungsrat des Kantons Obwalden,
-gestützt auf Artikel 75 Ziffer 2 der Kantonsverfassung vom 19. Mai 1968 1)
-und Artikel 4 Buchstabe h und i des Baugesetzes vom 12. Juni 1994 2)
+
+gestützt auf Artikel 75 Ziffer 2 der Kantonsverfassung vom 19. Mai 1968[^1] und Artikel 4 Buchstabe h und i des Baugesetzes vom 12. Juni 1994[^2]
+
 beschliesst:
-Art. 1
-1
 
-Anwendbare Vorschriften
-a. MuKEn Basimodul
+###### Art. 1 Anwendbare Vorschriften a. MuKEn Basimodul
 
-Für die Energieverwendung im Gebäudebereich gelten Teile A bis P des
-Basismoduls der Mustervorschriften der Kantone im Energiebereich (MuKEn), Ausgabe 2014, mit folgenden Ergänzungen:
-a.
-Beim Systemnachweis sind für Standorte, die unter 800 m ü. M. liegen, die Daten der Klimastation Luzern oder für Standorte über 800
-m ü. M. die Daten der Klimastation Engelberg zu verwenden. Auf
-eine Klimakorrektur der Grenzwerte bei den Einzelanforderungen
-wird verzichtet. Beim Systemnachweis gilt der mit den Werten von
-Anhang 3 errechnete Grenzwert Q(h,li) für eine Jahresmitteltemperatur von 8.5 °C. Er wird um 8 % pro K höhere oder tiefere Jahresmitteltemperatur der Klimastation reduziert bzw. erhöht. Die Anpassung des Grenzwerts P(h,li) erfolgt entsprechend der Abweichung
-der Auslegungstemperatur zu -8 °C (Art. 1.7 Abs. 3);
-b.
-Die Höhenkorrektur für die Klimastation Engelberg beträgt 2 kWh/m²
-(Art. 1.23 Abs. 3);
-c.
-Die Ersatzabgabe für die Befreiung von den Anforderungen an die
-Eigenstromerzeugung beträgt Fr. 1 000.– pro nicht realisiertem kW
-Leistung (Art. 1.28).
+<sup>1</sup> Für die Energieverwendung im Gebäudebereich gelten Teile A bis P des Basismoduls der Mustervorschriften der Kantone im Energiebereich (MuKEn), Ausgabe 2014, mit folgenden Ergänzungen:
 
-1)
-2)
+- a. Beim Systemnachweis sind für Standorte, die unter 800 m ü. M. liegen, die Daten der Klimastation Luzern oder für Standorte über 800 m ü. M. die Daten der Klimastation Engelberg zu verwenden. Auf eine Klimakorrektur der Grenzwerte bei den Einzelanforderungen wird verzichtet. Beim Systemnachweis gilt der mit den Werten von Anhang 3 errechnete Grenzwert Q(h,li) für eine Jahresmitteltemperatur von 8.5 °C. Er wird um 8 % pro K höhere oder tiefere Jahresmitteltemperatur der Klimastation reduziert bzw. erhöht. Die Anpassung des Grenzwerts P(h,li) erfolgt entsprechend der Abweichung der Auslegungstemperatur zu -8 °C (Art. 1.7 Abs. 3);
+- b. Die Höhenkorrektur für die Klimastation Engelberg beträgt 2 kWh/m² (Art. 1.23 Abs. 3);
+- c. Die Ersatzabgabe für die Befreiung von den Anforderungen an die Eigenstromerzeugung beträgt Fr. 1 000.– pro nicht realisiertem kW Leistung (Art. 1.28).
 
-GDB 101.0
-GDB 710.1
+###### Art. 2 b. MuKEn Module
 
-OGS 2017, 8
+<sup>1</sup> Es gelten überdies die folgenden Module der Mustervorschriften der Kantone im Energiebereich (MuKEn), Ausgabe 2014:
 
-710.112
-Art. 2
+- a. Modul 3 (Heizungen im Freien und Freiluftbäder);
+- b. Modul 4 (Ferienhäuser und Ferienwohnungen);
+- c. Modul 7 (Ausführungsbestätigung);
+- d. Modul 11 (Wärmedämmung/Ausnützung).
 
-b. MuKEn Module
+###### Art. 3 Bezug der Mustervorschriften
 
-1
+<sup>1</sup> Die Mustervorschriften der Kantone im Energiebereich (MuKEn), Ausgabe 2014, können im Internet[^3] eingesehen oder beim Bau- und Raumentwicklungsdepartement bezogen werden.
 
-Es gelten überdies die folgenden Module der Mustervorschriften der
-Kantone im Energiebereich (MuKEn), Ausgabe 2014:
-a.
-Modul 3 (Heizungen im Freien und Freiluftbäder);
-b.
-Modul 4 (Ferienhäuser und Ferienwohnungen);
-c.
-Modul 7 (Ausführungsbestätigung);
-d.
-Modul 11 (Wärmedämmung/Ausnützung).
-Art. 3
+###### Art. 4 Stand der Technik
 
-Bezug der Mustervorschriften
+<sup>1</sup> Soweit diese Ausführungsbestimmungen nichts anderes bestimmen, gelten als Stand der Technik die Anforderungen und Rechenmethoden der geltenden Normen und Empfehlungen der Fachorganisationen. Das Bau- und Raumentwicklungsdepartement kann diejenigen Normen und Empfehlungen der Fachorganisationen bezeichnen, welche im Kanton nicht als Stand der Technik gelten.
 
-1
+###### Art. 5 Zuständigkeiten a. Kanton
 
-Die Mustervorschriften der Kantone im Energiebereich (MuKEn), Ausgabe 2014, können im Internet 3) eingesehen oder beim Bau- und Raumentwicklungsdepartement bezogen werden.
-Art. 4
+<sup>1</sup> Der Regierungsrat:
 
-Stand der Technik
+- a. erlässt die Grundlagen für die kantonale Energiepolitik;
+- b. bewilligt das jährliche Förderprogramm und erlässt die zugehörigen Bestimmungen.
 
-1
+<sup>2</sup> Das Bau- und Raumentwicklungsdepartement:
 
-Soweit diese Ausführungsbestimmungen nichts anderes bestimmen,
-gelten als Stand der Technik die Anforderungen und Rechenmethoden
-der geltenden Normen und Empfehlungen der Fachorganisationen. Das
-Bau- und Raumentwicklungsdepartement kann diejenigen Normen und
-Empfehlungen der Fachorganisationen bezeichnen, welche im Kanton
-nicht als Stand der Technik gelten.
-Art. 5
+- a. führt eine Energiefachstelle;
+- b. stellt die Kommunikation und die Koordination mit den für die Energie zuständigen Stellen des Bundes, der Kantone und der Gemeinden sicher;
+- c. erarbeitet die Grundlagen für die kantonale Energiepolitik;
+- d. bewilligt im Einzelfall Beiträge gemäss Art. 49 Abs. 2 des Baugesetzes[^4].
 
-Zuständigkeiten
-a. Kanton
+###### Art. 6 b. Einwohnergemeinden
 
-1
+<sup>1</sup> Die Einwohnergemeinden sind für die Erarbeitung und den Erlass der Grundlagen für die kommunale Energiepolitik zuständig und vollziehen die Bestimmungen betreffend den Energiebereich bei Bauten und Anlagen.
 
-Der Regierungsrat:
-a.
-erlässt die Grundlagen für die kantonale Energiepolitik;
-b.
-bewilligt das jährliche Förderprogramm und erlässt die zugehörigen
-Bestimmungen.
-2
+<sup>2</sup> Handelt es sich um baubewilligungspflichtige Vorhaben, erfolgt die Prüfung sowie die Gewährung von Ausnahmen im Rahmen der MuKEn jeweils im Rahmen des Baubewilligungsverfahrens.
 
-Das Bau- und Raumentwicklungsdepartement:
-a.
-führt eine Energiefachstelle;
-b.
-stellt die Kommunikation und die Koordination mit den für die Energie zuständigen Stellen des Bundes, der Kantone und der Gemeinden sicher;
-c.
-erarbeitet die Grundlagen für die kantonale Energiepolitik;
-3)
+###### Art. 6a \* Verwendung der Ersatzabgabe
 
-2
+<sup>1</sup> Die Ersatzabgaben gemäss Art. 1 Abs. 1 Bst. c dieser Ausführungsbestimmungen sind von den Einwohnergemeinden zur Erzeugung von elektrischer Energie aus erneuerbaren Energiequellen innerhalb des Kantons zu verwenden.
 
-http://www.energie-zentralschweiz.ch >Vollzug >Obwalden >MuKEn >MuKEn 2014
-Zusammenfassung (4 Seiten) > MuKEn 2014 (98 Seiten)
+<sup>2</sup> Die Einwohnergemeinden können die Verwaltung und Verwendung der Ersatzabgaben alleine oder mit anderen Einwohnergemeinden zusammen besorgen, oder Dritten übertragen.
 
-710.112
-d.
+<sup>3</sup> Die Rechnungs- bzw. Geschäfts- und Rechnungsprüfungskommission der Einwohnergemeinden beaufsichtigen die Erhebung und die Verwendung der Ersatzabgaben.
 
-bewilligt im Einzelfall Beiträge gemäss Art. 49 Abs. 2 des Baugesetzes4).
+###### Art. 7 Übertragung von Vollzugsaufgaben an Private
 
-Art. 6
+<sup>1</sup> Der Kanton und die Einwohnergemeinden können öffentlich-rechtliche Körperschaften, Private und private Organisationen zum Vollzug beiziehen und diesen insbesondere Prüf-, Kontroll- und Überwachungsaufgaben übertragen. Sie erteilen den zum Vollzug beigezogenen Dritten Leistungsaufträge und überprüfen periodisch deren Tätigkeiten.
 
-b. Einwohnergemeinden
+###### Art. 8 Projektnachweis
 
-1
+<sup>1</sup> Für jede geplante energierelevante Massnahme ist der betreffenden Einwohnergemeinde auf Verlangen hin ein Projektnachweis einzureichen, mit welchem belegt wird, dass die energierelevanten Vorschriften von Bund und Kantonen eingehalten werden.
 
-Die Einwohnergemeinden sind für die Erarbeitung und den Erlass der
-Grundlagen für die kommunale Energiepolitik zuständig und vollziehen
-die Bestimmungen betreffend den Energiebereich bei Bauten und Anlagen.
-2
+<sup>2</sup> Der Projektnachweis ist sowohl von der Bauherrschaft als auch von der projektverantwortlichen Person zu unterzeichnen.
 
-Handelt es sich um baubewilligungspflichtige Vorhaben, erfolgt die Prüfung sowie die Gewährung von Ausnahmen im Rahmen der MuKEn jeweils im Rahmen des Baubewilligungsverfahrens.
-Art. 7
+###### Art. 9 Wärmedämmung
 
-Übertragung von Vollzugsaufgaben an Private
+<sup>1</sup> Im Sinne der Massnahme G5 des Energiekonzepts 2009 wird für Bauten, die den zertifizierten Standard Minergie P oder Minergie P Eco erfüllen, die Konstruktionsstärke der Aussenwand und des Dachs nicht berücksichtigt.
 
-1
+**Informationen zum Erlass**
 
-Der Kanton und die Einwohnergemeinden können öffentlich-rechtliche
-Körperschaften, Private und private Organisationen zum Vollzug beiziehen und diesen insbesondere Prüf-, Kontroll- und Überwachungsaufgaben übertragen. Sie erteilen den zum Vollzug beigezogenen Dritten Leistungsaufträge und überprüfen periodisch deren Tätigkeiten.
-Art. 8
-
-Projektnachweis
-
-1
-
-Für jede geplante energierelevante Massnahme ist der betreffenden
-Einwohnergemeinde auf Verlangen hin ein Projektnachweis einzureichen,
-mit welchem belegt wird, dass die energierelevanten Vorschriften von
-Bund und Kantonen eingehalten werden.
-2
-
-Der Projektnachweis ist sowohl von der Bauherrschaft als auch von der
-projektverantwortlichen Person zu unterzeichnen.
-Art. 9
-
-Wärmedämmung
-
-1
-
-Im Sinne der Massnahme G5 des Energiekonzepts 2009 wird für Bauten, die den zertifizierten Standard Minergie P oder Minergie P Eco erfüllen, die Konstruktionsstärke der Aussenwand und des Dachs nicht berücksichtigt.
-
-4)
-
-GDB 710.1
-3
-
-710.112
-Informationen zum Erlass
 Ursprüngliche Fundstelle: OGS 2017, 8
+
 Ursprüngliches Inkrafttreten: 1. Januar 2018
+
+Geändert durch:
+
+- Nachtrag vom 10. März 2020, in Kraft seit 1. Juli 2020 (OGS 2020, 6)
+
 Aufgehobener Erlass:
-AB über die Energieverwendung im Gebäudebereich vom 17. Mai 2011
-(OGS 2011, 30)
 
-4
-
-710.112
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-07.02.2017
-
-01.01.2018
-
-Erlass
-
-Erstfassung
+AB über die Energieverwendung im Gebäudebereich vom 17. Mai 2011 (OGS 2011, 30)
 
 OGS 2017, 8
 
-5
+# Änderungstabelle - Nach Beschluss
 
-710.112
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 07.02.2017 | 01.01.2018 | Erlass | Erstfassung | OGS 2017, 8 |
+| 10.03.2020 | 01.07.2020 | Art. 6a | eingefügt | OGS 2020, 6 |
 
-Änderungstabelle - Nach Artikel
-Element
+# Änderungstabelle - Nach Artikel
 
-Beschluss
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 07.02.2017 | 01.01.2018 | Erstfassung | OGS 2017, 8 |
+| Art. 6a | 10.03.2020 | 01.07.2020 | eingefügt | OGS 2020, 6 |
 
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Erlass
-
-07.02.2017
-
-01.01.2018
-
-Erstfassung
-
-OGS 2017, 8
-
-6
+[^1]: GDB 101.0
+[^2]: GDB 710.1
+[^3]: http://www.energie-zentralschweiz.ch >Vollzug >Obwalden >MuKEn >MuKEn 2014 Zusammenfassung (4 Seiten) > MuKEn 2014 (98 Seiten)
+[^4]: GDB 710.1
