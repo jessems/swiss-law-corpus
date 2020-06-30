@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "496.100"
 title: "Kantonale Natur- und Heimatschutzverordnung"
 lang: "rm"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/46108/rm"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/208890/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8615"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinaziun chantunala davart la protecziun da la natira e
 da la patria (ONPGR)
-dals 18-04-2011 (versiun dals 01-01-2020)
+dals 18-04-2011 (versiun dals 01-07-2020)
 
 sa basond sin l'art. 45 da la constituziun chantunala1)
 relaschada da la regenza ils 18 d'avrigl 2011
@@ -33,10 +33,25 @@ b)
 l'uffizi da cultura per il sectur da la protecziun da monuments e da
 l'archeologia.
 3
-L'uffizi per la natira e l'ambient è cumpetent per conceder las contribuziuns
-agriculas a surfatschas da cumpensaziun ecologica d'ina qualitad speziala e per
-colliar las surfatschas da cumpensaziun ecologicas (contribuziuns da qualitad
-ecologicas).
+L'Uffizi per la natira e l'ambient e l'Uffizi d'agricultura e da geoinfurmaziun
+fixeschan las directivas e las instrucziuns per projects da colliaziun e per contracts
+da cultivaziun. En il sectur da la protecziun dals biotops e da las spezias tenor dretg
+federal è l'Uffizi per la natira e l'ambient responsabel per las prescripziuns davart il
+cuntegn e per la controlla ch'ellas vegnian realisadas en ils projects da colliaziun.
+Cun agid da controllas casualas controllescha el en quest sectur ils contracts da
+cultivaziun da las surfatschas da promoziun da la biodiversitad dal stgalim da
+qualitad 2 e da la colliaziun ed è cumpetent per controllar l'efficacitad da questas
+mesiras. *
+
+1)
+
+DG 110.100
+
+* tabellas da las modificaziuns a la fin dal relasch
+
+1
+
+496.100
 Art. 2
 Cumissiun per la protecziun da la natira e da la patria
 1
@@ -47,20 +62,8 @@ maximalmain nov commembras e commembers.
 2
 Tar la cumposiziun da la cumissiun ston vegnir resguardads ils differents champs
 d'incumbensas tenor l'artitgel 1 da la lescha chantunala davart la protecziun da la
-natira e da la patria2).
-1)
-2)
-
-DG 110.100
-DG 496.000
-
-* tabellas da las modificaziuns a la fin dal relasch
-
-1
-
-496.100
+natira e da la patria1).
 3
-
 La cumissiun vegn convocada da la presidenta u dal president, sch'igl è avant maun
 ina dumonda d'in departament u d'ina vischnanca u sche las fatschentas pretendan
 quai. Il secretariat vegn manà da la tgira chantunala da monuments.
@@ -76,6 +79,16 @@ En il rom da l'exposiziun publica d'inventaris novs sco er da lur actualisaziuns
 vegnan infurmads ultra da las proprietarias e dals proprietaris da bains immobigliars
 pertutgads er las retschavidras ed ils retschaviders dal dretg da construcziun
 pertutgads.
+2
+Ils inventaris chantunals pon vegnir actualisads dals posts chantunals spezialisads
+en il rom da proceduras d'approvaziun u da permissiun, sche la procedura
+correspunda a las prescripziuns da l'artitgel 4 alinea 1 e da l'artitgel 5 da la Lescha
+chantunala davart la protecziun da la natira e da la patria 2) e sche la decisiun da
+l'autoritad cumpetenta ha per consequenza che objects da l'inventari ston vegnir
+midads. *
+3
+La Regenza po relaschar directivas per l'actualisaziun ordinaria e per l'actualisaziun
+simplifitgada tenor l'artitgel 2 dals inventaris chantunals. *
 
 2. Protecziun da la cuntrada e da la natira
 2.1. PROTECZIUN DA LA CUNTRADA
@@ -84,7 +97,18 @@ Prestaziun cumpensatorica
 1
 L'autezza da la taxa da cumpensaziun vegn eruida a maun da las directivas da la
 regenza.
+
+1)
+2)
+
 2
+
+DG 496.000
+DG 496.000
+
+496.100
+2
+
 L'autezza da la taxa da cumpensaziun correspunda a la media dals custs d'ina
 cumpensaziun reala equivalenta.
 3
@@ -105,10 +129,6 @@ La dumonda vegn acceptada, sch'i po vegnir cumprovà che da vart da las
 chaschunadras e dals chaschunaders da l'intervenziun èn – sin basa facultativa –
 vegnidas fatgas prestaziuns ils ultims 10 onns a favur da la cuntrada che cuvran per
 part u dal tuttafatg la summa da l'obligaziun da cumpensaziun.
-
-2
-
-496.100
 Art. 6
 Utilisaziun da la taxa da cumpensaziun
 1
@@ -138,6 +158,10 @@ cumpensaziun reala equivalenta.
 4
 La taxa da cumpensaziun vegn attribuida ad ina finanziaziun speziala en il senn
 d'in fond per la protecziun da biotops e da la cuntrada. *
+
+3
+
+496.100
 Art. 8
 Utilisaziun da la taxa da cumpensaziun
 1
@@ -155,15 +179,12 @@ meds finanzials sa drizza tenor l'artitgel 21. *
 Art. 9
 Saivs vivas e chagliom
 1
-Sco saivs vivas u sco chagliom valan surfatschas, uschenavant ch'i na sa tracta betg
-da guaud, nua ch'i creschan oravant tut chaglias e bostgs indigens ch'èn almain 5
-onns vegls, che han ina dimensiun d'almain 30 m² u ina lunghezza d'almain 10 m.
-
-3
-
-496.100
+Sco saivs vivas u sco chagliom valan populaziuns da guaud che n'èn betg
+suttamessas a la legislaziun forestala e che consistan da chaglias e da bostgs, ch'èn
+almain 5 onns vegls, per gronda part indigens e dal lieu. Ultra da quai han questas
+populaziuns da guaud ina surfatscha surcreschida d'almain 30 m² u ina lunghezza
+d'almain 10 m. *
 2
-
 La surfatscha da las saivs vivas e dal chagliom vegn furmada da la lingia da
 colliaziun dal center dal tschep al center dal tschep dals bostgs a l'ur da mintga vart u
 – en cas da chaglias – dal center da la chaglia (surfatscha, nua che questas plantas
@@ -192,7 +213,11 @@ Art. 12
 Rimnar bulieus
 1
 En territoris per la protecziun dals bulieus èsi scumandà da rimnar bulieus. *
+4
+
+496.100
 2
+
 Dal 1. fin e cun il 10. di da mintga mais èsi scumandà da rimnar bulieus. Ils
 ulteriurs dis dastgan vegnir rimnads maximalmain 2 kg bulieus per persuna e per di.
 3
@@ -211,12 +236,7 @@ Ils organs da la polizia, dal servetsch forestal, da la surveglianza da chatscha
 pestga sco er las survegliadras ed ils survegliaders auxiliars per la protecziun da las
 plantas e dals bulieus surveglian che las disposiziuns davart la protecziun da las
 plantas e dals bulieus vegnian observadas.
-
-4
-
-496.100
 2
-
 Las survegliadras ed ils survegliaders auxiliars per la protecziun da las plantas e
 dals bulieus vegnan tschernids dal departament mintgamai per ina perioda da 4 onns.
 Per exequir lur activitad envers terzas persunas han ellas ed els la posiziun d'ina
@@ -245,6 +265,9 @@ patria.
 Las mesiras da protecziun preventivas daventan obsoletas, sch'i vegn desistì
 entaifer quest termin d'ordinar mesiras da protecziun definitivas.
 
+5
+
+496.100
 3.2. EXCHAVAZIUNS ARCHEOLOGICAS
 Art. 16
 Exchavaziuns archeologicas
@@ -255,9 +278,6 @@ sch'ina execuziun adequata è garantida.
 L'utilisaziun da detecturs da metal tras terzas persunas per tschertgar objects
 archeologics supponids basegna la permissiun dal post spezialisà.
 
-5
-
-496.100
 4. Contribuziuns chantunalas
 Art. 17
 Dumondas
@@ -294,6 +314,10 @@ Expertisa
 1
 Ils posts spezialisads cumpetents suttamettan dumondas per contribuziuns da passa
 200 000 francs a la cumissiun chantunala per la protecziun da la natira e da la patria.
+
+6
+
+496.100
 Art. 21
 Cumpetenza
 1
@@ -310,11 +334,7 @@ Calculaziun da las contribuziuns
 1
 L'autezza da la contribuziun chantunala sco er ils detagls da sia concessiun vegnan
 reglads cun ina disposiziun u en il rom d'ina cunvegna da prestaziun.
-6
-
-496.100
 2
-
 Sco custs imputabels valan quellas expensas che stattan en in connex direct cun las
 stentas da la protecziun da la natira e da la cuntrada.
 Art. 23
@@ -357,6 +377,9 @@ b) custs da l'acquist
 La contribuziun chantunala a l'acquist d'edifizis ch'èn degns da vegnir protegids e
 che han ina impurtanza naziunala importa maximalmain 20 pertschient dal pretsch
 da cumpra da l'object stimà uffizialmain.
+7
+
+496.100
 Art. 26
 c) lieus da chats archeologics
 1
@@ -368,10 +391,6 @@ po la regenza conceder contribuziuns pli autas.
 3
 La contribuziun chantunala a l'acquist da lieus da chats archeologics importa
 maximalmain 50 pertschient da la valur da stimaziun uffiziala dal bain immobigliar.
-
-7
-
-496.100
 Art. 27
 4. perscrutaziun, lavur da publicitad
 1
@@ -468,6 +487,7 @@ Procedura da multas disciplinaras tenor il dretg federal
 1
 Ils organs designads en l'artitgel 31 èn cumpetents per incassar multas disciplinaras
 tenor la legislaziun federala davart las multas disciplinaras 2).
+
 1)
 2)
 
@@ -488,27 +508,27 @@ Aboliziun dal dretg vertent
 Cun l'entrada en vigur da questa ordinaziun vegnan abolids ils suandants relaschs:
 a)
 disposiziuns executivas tar l'ordinaziun davart la protecziun da la natira e da la
-patria dals 16 da december 19852);
+patria dals 16 da december 19853);
 b)
-ordinaziun davart la protecziun dals bulieus (OPB) dals 9 da december 1996 3);
+ordinaziun davart la protecziun dals bulieus (OPB) dals 9 da december 1996 4);
 c)
 reglament per las survegliadras e per ils survegliaders auxiliars en servetsch
-da la protecziun da las plantas e dals bulieus dals 7 da fanadur 1975 4);
+da la protecziun da las plantas e dals bulieus dals 7 da fanadur 1975 5);
 d)
 reglament per pajar contribuziuns a las mesiras per la protecziun da la natira e
-da la patria dals 19 da favrer 19915).
+da la patria dals 19 da favrer 19916).
 Art. 36
 Entrada en vigur
 1
 Questa ordinaziun entra en vigur ensemen cun lescha chantunala davart la
-protecziun da la natira e da la patria (LNPGR)6).
+protecziun da la natira e da la patria (LNPGR)7).
 
 3)
-2)
 3)
 4)
 5)
 6)
+7)
 
 10
 
@@ -570,6 +590,21 @@ Art. 31 al. 1
 Art. 34a
 Agiunta 3
 
+30-06-2020
+30-06-2020
+30-06-2020
+30-06-2020
+
+01-07-2020
+01-07-2020
+01-07-2020
+01-07-2020
+
+Art. 1 al. 3
+Art. 3 al. 2
+Art. 3 al. 3
+Art. 9 al. 1
+
 Modificaziun
 emprima versiun
 midada
@@ -586,6 +621,10 @@ midada
 integraziun
 midada dal num e dal
 cuntegn
+midada
+integraziun
+integraziun
+midada
 
 Publicaziun en la CUL
 2019-030
@@ -594,6 +633,10 @@ Publicaziun en la CUL
 2019-030
 2019-030
 2019-030
+2020-035
+2020-035
+2020-035
+2020-035
 
 11
 
@@ -602,10 +645,14 @@ Publicaziun en la CUL
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 1 al. 3
+Art. 3 al. 2
+Art. 3 al. 3
 Art. 4 al. 3
 Art. 6 al. 3
 Art. 7 al. 4
 Art. 8 al. 3
+Art. 9 al. 1
 Art. 12 al. 1
 Art. 12 al. 3
 Art. 12 al. 5
@@ -620,10 +667,14 @@ Agiunta 3
 
 Conclus
 18-04-2011
+30-06-2020
+30-06-2020
+30-06-2020
 25-09-2012
 25-09-2012
 25-09-2012
 25-09-2012
+30-06-2020
 05-07-2011
 05-07-2011
 05-07-2011
@@ -636,10 +687,14 @@ Conclus
 
 Entrada en vigur
 01-05-2011
+01-07-2020
+01-07-2020
+01-07-2020
 01-12-2012
 01-12-2012
 01-12-2012
 01-12-2012
+01-07-2020
 01-08-2011
 01-08-2011
 01-08-2011
@@ -652,6 +707,10 @@ Entrada en vigur
 
 Modificaziun
 emprima versiun
+midada
+integraziun
+integraziun
+midada
 midada
 midada
 midada
@@ -668,6 +727,10 @@ midada dal num e dal
 cuntegn
 
 Publicaziun en la CUL
+2020-035
+2020-035
+2020-035
+2020-035
 2019-030
 2019-030
 2019-030
@@ -725,7 +788,7 @@ anthericum liliago
 asplenium adulterinum
 asplenium cuneifolium
 campanula thyrsoides
-cortusa matthiolii
+cortusa matthioli L.
 cyclamen purpurascens Mill.
 daphne mezereum L.
 draba ladina
@@ -746,7 +809,7 @@ saxifraga cernua
 scilla bifolia
 stipa
 swertia perennis
-trientalis europea
+trientalis europaea L.
 
 gilgia-fain
 felesch strivlà falsifitgà
