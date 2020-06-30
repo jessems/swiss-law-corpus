@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "772.110"
 title: "Verordnung zum Energiegesetz"
 lang: "de"
-version: "2018-06-01"
-source: "https://www.lexfind.ch/tolv/187245/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/188908/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3695"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Energieverordnung
 
 Verordnung zum Energiegesetz
 (Energieverordnung, EnV)
-Vom 29. August 2017 (Stand 1. Juni 2018)
+Vom 29. August 2017 (Stand 1. Juli 2020)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf das Energiegesetz (EnG) vom 16. November 2016 1), unter Verweis auf seine Erläuterungen Nr. P171264,
 beschliesst:
@@ -1322,6 +1322,14 @@ Wirtschaft, Soziales und Umwelt zu; vorbehalten bleibt Abs. 2.
 Gegen Verfügungen des Amtes für Umwelt und Energie in Anwendung von § 16 dieser Verordnung steht den Betroffenen ein Rekursrecht an die Baurekurskommission zu.
 1
 
+H.bis Strafbestimmungen 5)
+§ 75a 6)
+1
+
+Strafbestimmungen
+
+Mit Busse wird bestraft, wer den Bestimmungen dieser Verordnung zuwiderhandelt.
+
 I. Übergangs- und Schlussbestimmungen
 § 76
 
@@ -1340,10 +1348,13 @@ des neuen Rechts beendet werden, findet das jeweils günstigere Recht Anwendung.
 Schlussbestimmung
 Diese Verordnung ist zu publizieren; sie tritt am 1. Oktober 2017 in Kraft. Auf den gleichen Zeitpunkt
 wird die Verordnung zum Energiegesetz (Energieverordnung, EnV) vom 9. Februar 2010 aufgehoben.
-
 4)
+5)
+6)
 
 Fassung vom 29. Mai 2018, in Kraft seit 1. Juni 2018 (KB 16.06.2018)
+Eingefügt am 5. Mai 2020, in Kraft seit 1. Juli 2020 (KB 09.05.2020)
+Eingefügt am 5. Mai 2020, in Kraft seit 1. Juli 2020 (KB 09.05.2020)
 
 18
 
