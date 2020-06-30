@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "955"
 title: "Gewerbepolizeigesetz"
 lang: "de"
-version: "2020-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/955/versions/3474/show_as_json"
+version: "2020-07-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/955/versions/3591/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10829"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gewerbepolizeigesetz \*
 
 (GPG)
 
-vom 23.01.1995 (Stand 01.01.2020)
+vom 23.01.1995 (Stand 01.07.2020)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -32,11 +32,11 @@ beschliesst:
 - a. das Marktwesen,
 - b . \* …
 - c. das Unterhaltungsgewerbe,
-- d. das Betreiben von Spiellokalen,
-- e. das Betreiben von Geschicklichkeitsspielgeräten[^2] und
+- d. \* …
+- e. \* …
 - f. \* den Vollzug der bundesrechtlichen Bestimmungen über die Preisbekanntgabe, den Konsumkredit und das Gewerbe der Reisenden,
 - g. \* das gewerbsmässige Einziehen von Forderungen für Dritte,
-- h. \* die Abgabe für Kursäle,
+- h. \* …
 - i. \* das Sexgewerbe.
 
 # 2 Marktwesen
@@ -69,77 +69,33 @@ beschliesst:
 
 - a. Aufführungen veranstaltet,
 - b. Geräte, Einrichtungen oder Anlagen zur Verfügung stellt oder
-- c. in Räumen oder Lokalitäten das Spiel an mehr als drei Geschicklichkeitsspielgeräten anbietet.
+- c. \* …
 
 ###### § 9a \* Jugendschutz im Filmwesen
 
 <sup>1</sup> Der Regierungsrat kann zum Schutz der Jugend durch Verordnung den Zutritt der Jugendlichen zu öffentlichen Filmvorführungen beschränken und Vorschriften über die Freigabe von Filmen erlassen.
 
-# 5 Spiellokale
+# 5 … \*
 
-###### § 10 Begriff
+###### § 10 \* …
 
-<sup>1</sup> Spiellokale sind Räume, in denen gewerbsmässig Gelegenheit zum Spiel an mehr als drei bewilligungs- und steuerpflichtigen Geschicklichkeitsspielgeräten geboten wird. \*
+###### § 11 \* …
 
-<sup>2</sup> Betriebe mit einer Wirtschaftsbewilligung gemäss § 6 Absatz 1a–c des Gastgewerbegesetzes[^3] fallen nicht unter Absatz 1. \*
+###### § 12 \* …
 
-<sup>3</sup> Der Regierungsrat umschreibt in einer Verordnung die räumlichen und technischen Anforderungen.
+###### § 13 \* …
 
-###### § 11 Aufsicht
+# 6 … \*
 
-<sup>1</sup> Der Bewilligungsinhaber hat den Spielbetrieb während der Öffnungszeiten ununterbrochen durch eine im Lokal anwesende Person beaufsichtigen zu lassen.
+###### § 14 \* …
 
-<sup>2</sup> Als Aufsichtsperson darf nur eine handlungsfähige Person eingesetzt werden, die für diese Aufgabe geeignet ist.
+###### § 15 \* …
 
-<sup>3</sup> Die Aufsichtsperson ist zu kennzeichnen.
+###### § 16 \* …
 
-###### § 12 Öffnungszeiten
+###### § 17 \* …
 
-<sup>1</sup> Die Spiellokale dürfen täglich von 10 bis 24 Uhr geöffnet sein, ausgenommen an den hohen Feiertagen.
-
-<sup>2</sup> Die Bewilligungsinstanz ist befugt, die Öffnungszeiten zu beschränken, um unzumutbare Lärmimmissionen und Belästigungen zu vermeiden.
-
-<sup>3</sup> Die Öffnungszeiten sind beim Eingang zum Spiellokal und im Lokal selbst deutlich sichtbar bekanntzugeben.
-
-###### § 13 Aufenthalts- und Alkoholverbot
-
-<sup>1</sup> Jugendlichen unter 16 Jahren ist der Aufenthalt in Spiellokalen untersagt.
-
-<sup>2</sup> Dieses Verbot ist beim Zugang zum Spiellokal und im Lokal selbst deutlich sichtbar bekanntzugeben. Die Aufsichtsperson hat für die Einhaltung des Verbots zu sorgen.
-
-<sup>3</sup> In Spiellokalen darf Alkohol weder ausgeschenkt noch konsumiert werden.
-
-# 6 Geschicklichkeitsspielgeräte \*
-
-###### § 14 \* Begriff
-
-<sup>1</sup> Geschicklichkeitsspielgeräte sind Apparate, die gegen Entgelt ein Spiel anbieten, das im Wesentlichen automatisch abläuft und bei dem der Gewinn von der Geschicklichkeit der Spielerin oder des Spielers abhängt.
-
-###### § 15 \* Unterhaltungsspielgeräte
-
-<sup>1</sup> Unterhaltungsspielgeräte sind Geschicklichkeitsspielgeräte, die in erster Linie der Unterhaltung dienen und weder die Ausschüttung eines Geldgewinns noch eines nach dem Einstandspreis berechneten Sachgewinns im Wert von mehr als 25 Franken in Aussicht stellen.
-
-<sup>2</sup> Der Regierungsrat kann in der Verordnung einzelne Unterhaltungsspielgeräte bezeichnen, die von der Bewilligungs- und der Steuerpflicht befreit sind.
-
-###### § 16 \* Geldspielgeräte
-
-<sup>1</sup> Geldspielgeräte sind Geschicklichkeitsspielgeräte, welche die Ausschüttung eines Geldgewinns oder eines nach dem Einstandspreis berechneten Sachgewinns im Wert von mehr als 25 Franken in Aussicht stellen.
-
-<sup>2</sup> Geldspielgeräte müssen von der eidgenössischen Spielbankenkommission homologiert sein.
-
-###### § 17 \* Betrieb von Geldspielgeräten
-
-<sup>1</sup> Geldspielgeräte dürfen nur in Betrieben mit einer Wirtschaftsbewilligung gemäss § 6 Absatz 1a–c des Gastgewerbegesetzes, bei denen die Betriebsbefugnisse nicht eingeschränkt sind, sowie in Spiellokalen aufgestellt und betrieben werden.
-
-<sup>2</sup> Der Regierungsrat setzt die pro Betrieb zulässige Anzahl Geräte, den Maximaleinsatz sowie den zulässigen Höchstgewinn in der Verordnung fest.
-
-###### § 18 Aufsicht und Spielverbot
-
-<sup>1</sup> Geldspielgeräte müssen in Betrieben mit einer Wirtschaftsbewilligung gemäss § 6 Absatz 1a–c des Gastgewerbegesetzes vom Wirtschaftspersonal ohne besondere Vorkehren ständig überwacht werden können. \*
-
-<sup>2</sup> Sie dürfen insbesondere nicht in Toiletten, Gängen, Vorräumen, Garderoben und Gartenwirtschaften aufgestellt werden.
-
-<sup>3</sup> Jugendlichen unter 16 Jahren ist das Spielen an Geldspielgeräten untersagt. Der Betriebsinhaber ist verpflichtet, Unberechtigte wegzuweisen.
+###### § 18 \* …
 
 # 7 ... \*
 
@@ -149,7 +105,7 @@ beschliesst:
 
 ###### § 20 Preisbekanntgabe \*
 
-<sup>1</sup> Die Luzerner Polizei[^4] vollzieht die bundesrechtlichen Vorschriften über die Bekanntgabe von Preisen.
+<sup>1</sup> Die Luzerner Polizei[^2] vollzieht die bundesrechtlichen Vorschriften über die Bekanntgabe von Preisen.
 
 <sup>2</sup> Sie erhebt bei Widerhandlungen gegen die bundesrechtlichen Vorschriften, die sie bei ihrer Tätigkeit feststellt und auf welche das Ordnungsbussenverfahren angewendet wird, Ordnungsbussen. \*
 
@@ -179,29 +135,15 @@ beschliesst:
 
 <sup>4</sup> Die Gebühren für Bewilligungen im Sexgewerbe richten sich nach § 29j. \*
 
-###### § 22 Sondersteuer
+###### § 22 \* …
 
-<sup>1</sup> Der gewerbsmässige Betrieb von Spiellokalen und Geschicklichkeitsspielgeräten unterliegt einer Sondersteuer. \*
-
-<sup>2</sup> Der Regierungsrat legt die Steuer durch Verordnung innerhalb folgender Grenzen fest, wobei er insbesondere die Grösse des Spiellokals, die Art des Geräts sowie den jeweiligen mutmasslichen Umsatz berücksichtigt: \*
-
-- a. Betreiben eines Spiellokals
-- b. Betreiben eines Geldspielgeräts
-- c. Betreiben eines Unterhaltungsspielgeräts
-
-###### § 22a \* Kursaalabgabe
-
-<sup>1</sup> Für Kursäle wird eine Abgabe in der Höhe von 40 Prozent vom Gesamttotal der eidgenössischen Spielbankenabgabe erhoben, welche dem Bund auf dem Bruttospielertrag zusteht und auch allfällige Nach- und Strafsteuern umfasst.
-
-<sup>2</sup> Der Regierungsrat regelt das Verfahren für die Veranlagung und den Bezug der Abgabe.
-
-<sup>3</sup> Er kann die Veranlagung und den Bezug der Abgabe der eidgenössischen Spielbankenkommission übertragen.
+###### § 22a \* …
 
 # 10 Allgemeine Bestimmungen
 
 ###### § 23 Bewilligungspflicht
 
-<sup>1</sup> Wer ein Unterhaltungsgewerbe, gewerbsmässig ein Spiellokal oder ein Geschicklichkeitsspielgerät betreibt, bedarf einer Bewilligung der Luzerner Polizei. \*
+<sup>1</sup> Wer ein Unterhaltungsgewerbe betreibt, bedarf einer Bewilligung der Luzerner Polizei. \*
 
 <sup>2</sup> Diese Bewilligung ist nicht erforderlich für
 
@@ -219,12 +161,12 @@ beschliesst:
 - a. die gesuchstellende Person
   -  handlungsfähig ist und
   -  nicht wiederholt oder in schwerer Weise gewerbepolizeiliche oder arbeitsrechtliche Vorschriften oder Auflagen verletzt hat,
-- b. das Unterhaltungsgewerbe, Spiellokal oder Geschicklichkeitsspielgerät
+- b. \* das Unterhaltungsgewerbe
   -  die öffentliche Sicherheit und Ordnung nicht gefährdet,
   -  die Nachbarschaft oder die Allgemeinheit nicht durch übermässige Einwirkungen ideeller oder materieller Art belästigt und
   -  weder das sittliche Empfinden verletzt noch eine verrohende Wirkung hat oder zur Begehung strafbarer Handlungen aufreizt,
-- c. das Spiellokal den vorgeschriebenen räumlichen und technischen Anforderungen genügt,
-- d. die Zustimmungserklärung der Person vorliegt, die über den Standort des Geschicklichkeitsspielgeräts verfügungsberechtigt ist, und das Gerät den freien Durchgang nicht behindert.
+- c. \* …
+- d. \* …
 
 <sup>2</sup> Bei juristischen Personen sowie Kollektiv- und Kommanditgesellschaften müssen die zur Vertretung befugten Personen die Anforderungen nach Absatz 1a erfüllen.
 
@@ -238,23 +180,11 @@ beschliesst:
 
 <sup>1</sup> Die Bewilligung für ein Unterhaltungsgewerbe wird für ein bestimmtes Unterhaltungsgewerbe und auf eine bestimmte Dauer erteilt.
 
-<sup>2</sup> Die Bewilligung für ein Spiellokal wird nach Anhören der Gemeinde für genau umschriebene Räumlichkeiten und für längstens vier Jahre erteilt. Sie schliesst die Betriebsbewilligung für Geschicklichkeitsspielgeräte nicht ein. \*
+<sup>2</sup> … \*
 
-<sup>3</sup> Die Bewilligung für ein Geschicklichkeitsspielgerät wird jeweils für das laufende Kalenderjahr erteilt oder verlängert. Mit der Bewilligung wird eine Kontrollmarke abgegeben, die am Gerät gut sichtbar anzubringen ist.
+<sup>3</sup> … \*
 
-###### § 27 Erlöschen der Bewilligung
-
-<sup>1</sup> Die Bewilligung für ein Spiellokal erlischt, wenn die vorgeschriebenen räumlichen oder technischen Einrichtungen geändert werden.
-
-<sup>2</sup> Die Bewilligung für ein Geschicklichkeitsspielgerät erlischt bei
-
-- a. Verzicht,
-- b. Widerruf,
-- c. Wechsel der Person, die über den Standort des Geschicklichkeitsspielgeräts verfügungsberechtigt ist,
-- d. Wechsel des Standorts oder
-- e. Auswechseln eines Geschicklichkeitsspielgeräts durch ein Geschicklichkeitsspielgerät anderer Art oder Kategorie.
-
-<sup>3</sup> Beim Ersatz eines Geschicklichkeitsspielgeräts durch ein Geschicklichkeitsspielgerät der gleichen Art, Fabrikmarke und Kategorie behalten die erteilte Bewilligung und die abgegebene Kontrollmarke ihre Gültigkeit.
+###### § 27 \* …
 
 ###### § 28 Bewilligungsentzug
 
@@ -311,7 +241,7 @@ beschliesst:
 
 <sup>2</sup> Sie ist nicht übertragbar.
 
-<sup>3</sup> Die Bewilligungen nach dem Gastgewerbegesetz vom 15. September 1997[^5] bleiben vorbehalten.
+<sup>3</sup> Die Bewilligungen nach dem Gastgewerbegesetz vom 15. September 1997[^3] bleiben vorbehalten.
 
 ###### § 29e \* Bewilligungsvoraussetzungen
 
@@ -362,7 +292,7 @@ beschliesst:
 
 <sup>3</sup> Die Bewilligungsdaten sind spätestens nach sieben Jahren seit der Bewilligungserteilung zu löschen, soweit sie nicht für ein Strafverfahren beigezogen wurden oder die Bewilligung nicht verlängert wurde.
 
-<sup>4</sup> Im Übrigen kommen die Bestimmungen des Gesetzes über den Schutz von Personendaten (Datenschutzgesetz) vom 2. Juli 1990[^6] zur Anwendung.
+<sup>4</sup> Im Übrigen kommen die Bestimmungen des Gesetzes über den Schutz von Personendaten (Datenschutzgesetz) vom 2. Juli 1990[^4] zur Anwendung.
 
 ###### § 29j \* Gebühren
 
@@ -370,13 +300,13 @@ beschliesst:
 
 <sup>2</sup> Die Gebühr beträgt mindestens 200 und maximal 4000 Franken. Sie hat kostendeckend zu sein.
 
-<sup>3</sup> Im Übrigen sind für die Gebühren die Bestimmungen des Gebührengesetzes vom 14. September 1993[^7] anwendbar.
+<sup>3</sup> Im Übrigen sind für die Gebühren die Bestimmungen des Gebührengesetzes vom 14. September 1993[^5] anwendbar.
 
 # 12 Rechtsschutz
 
 ###### § 30 Rechtsmittel
 
-<sup>1</sup> Die Rechtsmittelvorschriften des Gesetzes über die Verwaltungsrechtspflege[^8] finden Anwendung.
+<sup>1</sup> Die Rechtsmittelvorschriften des Gesetzes über die Verwaltungsrechtspflege[^6] finden Anwendung.
 
 # 13 Strafbestimmungen
 
@@ -389,9 +319,9 @@ beschliesst:
 - c. Bedingungen und Auflagen in Bewilligungen nicht beachtet,
 - d. \* Jugendschutzbestimmungen des Regierungsrates missachtet (§ 9a),
 - e. \* die zeitliche Beschränkung missachtet (§ 12),
-- f. seiner Aufsichts- und Kontrollpflicht nicht nachkommt oder Geldspielgeräte an unzulässigen Orten aufstellt (§§ 11 Abs. 1 und 13 Abs. 2),
-- g. in einem Spiellokal Alkohol ausschenkt oder konsumiert (§ 13 Abs. 3),
-- h. die Kontrollmarke nicht gut sichtbar am Gerät anbringt (§ 26 Abs. 3) oder
+- f. \* seiner Aufsichts- und Kontrollpflicht nicht nachkommt,
+- g. \* …
+- h. \* …
 - i. den Kontrollorganen den Zutritt, die Einsicht in die Bücher und Unterlagen oder die Auskunft verweigert oder unvollständige, unwahre oder irreführende Angaben macht,
 - k. \* einem rechtskräftigen Tätigkeitsverbot nach § 29a zuwiderhandelt,
 - l. \* gegen die sexgewerblichen Bewilligungspflichten (§ 29f) verstösst.
@@ -418,14 +348,14 @@ beschliesst:
 
 # 14 Schlussbestimmungen
 
-###### § 34 Änderung von Erlassen[^9]
+###### § 34 Änderung von Erlassen[^7]
 
 ###### § 35 Aufhebung von Erlassen
 
 <sup>1</sup> Folgende Erlasse werden aufgehoben:
 
-- a. Gesetz betreffend die Handelspolizei vom 30. Januar 1912[^10],
-- b. Gesetz über die gewerbsmässige Vermittlung im Grundstückverkehr vom 7. März 1939[^11].
+- a. Gesetz betreffend die Handelspolizei vom 30. Januar 1912[^8],
+- b. Gesetz über die gewerbsmässige Vermittlung im Grundstückverkehr vom 7. März 1939[^9].
 
 ###### § 36 Übergangsbestimmungen
 
@@ -437,7 +367,7 @@ beschliesst:
 
 ###### § 37 Inkrafttreten
 
-<sup>1</sup> Das Gesetz tritt am 1. April 1995 in Kraft. Es unterliegt dem fakultativen Referendum[^12].
+<sup>1</sup> Das Gesetz tritt am 1. April 1995 in Kraft. Es unterliegt dem fakultativen Referendum[^10].
 
 K 1995 226 | G 1995 81
 
@@ -448,11 +378,14 @@ K 1995 226 | G 1995 81
 | Erlass | 23.01.1995 | 01.04.1995 | Erstfassung | K 1995 226 \| G 1995 81 |
 | Erlasstitel | 03.11.2004 | 01.04.2005 | geändert | G 2005 33 |
 | § 1 Abs. 1, b . | 03.11.2004 | 01.04.2005 | aufgehoben | G 2005 33 |
+| § 1 Abs. 1, d. | 02.12.2019 | 01.07.2020 | aufgehoben | G 2020-010 |
+| § 1 Abs. 1, e. | 02.12.2019 | 01.07.2020 | aufgehoben | G 2020-010 |
 | § 1 Abs. 1, f. | 22.11.1999 | 01.04.2000 | geändert | G 2000 142 |
 | § 1 Abs. 1, f. | 03.11.2004 | 01.04.2005 | geändert | G 2005 33 |
 | § 1 Abs. 1, g. | 22.10.1996 | 01.01.1997 | eingefügt | G 1997 12 |
 | § 1 Abs. 1, h. | 22.11.1999 | 01.04.2000 | eingefügt | G 2000 142 |
 | § 1 Abs. 1, h. | 09.09.2019 | 01.01.2020 | geändert | G 2019-053 |
+| § 1 Abs. 1, h. | 02.12.2019 | 01.07.2020 | aufgehoben | G 2020-010 |
 | § 1 Abs. 1, i. | 09.09.2019 | 01.01.2020 | eingefügt | G 2019-053 |
 | Titel 3 | 03.11.2004 | 01.04.2005 | aufgehoben | G 2005 33 |
 | § 3 | 03.11.2004 | 01.04.2005 | aufgehoben | G 2005 33 |
@@ -462,14 +395,26 @@ K 1995 226 | G 1995 81
 | § 7 | 03.11.2004 | 01.04.2005 | aufgehoben | G 2005 33 |
 | § 8 | 03.11.2004 | 01.04.2005 | aufgehoben | G 2005 33 |
 | § 9 | 03.11.2004 | 01.04.2005 | geändert | G 2005 33 |
+| § 9 Abs. 1, c. | 02.12.2019 | 01.07.2020 | aufgehoben | G 2020-010 |
 | § 9a | 03.11.2004 | 01.04.2005 | eingefügt | G 2005 33 |
+| Titel 5 | 02.12.2019 | 01.07.2020 | aufgehoben | G 2020-010 |
+| § 10 | 02.12.2019 | 01.07.2020 | aufgehoben | G 2020-010 |
 | § 10 Abs. 1 | 03.11.2004 | 01.04.2005 | geändert | G 2005 33 |
 | § 10 Abs. 2 | 03.11.2004 | 01.04.2005 | geändert | G 2005 33 |
+| § 11 | 02.12.2019 | 01.07.2020 | aufgehoben | G 2020-010 |
+| § 12 | 02.12.2019 | 01.07.2020 | aufgehoben | G 2020-010 |
+| § 13 | 02.12.2019 | 01.07.2020 | aufgehoben | G 2020-010 |
 | Titel 6 | 03.11.2004 | 01.04.2005 | geändert | G 2005 33 |
+| Titel 6 | 02.12.2019 | 01.07.2020 | aufgehoben | G 2020-010 |
 | § 14 | 03.11.2004 | 01.04.2005 | geändert | G 2005 33 |
+| § 14 | 02.12.2019 | 01.07.2020 | aufgehoben | G 2020-010 |
 | § 15 | 03.11.2004 | 01.04.2005 | geändert | G 2005 33 |
+| § 15 | 02.12.2019 | 01.07.2020 | aufgehoben | G 2020-010 |
 | § 16 | 03.11.2004 | 01.04.2005 | geändert | G 2005 33 |
+| § 16 | 02.12.2019 | 01.07.2020 | aufgehoben | G 2020-010 |
 | § 17 | 03.11.2004 | 01.04.2005 | geändert | G 2005 33 |
+| § 17 | 02.12.2019 | 01.07.2020 | aufgehoben | G 2020-010 |
+| § 18 | 02.12.2019 | 01.07.2020 | aufgehoben | G 2020-010 |
 | § 18 Abs. 1 | 03.11.2004 | 01.04.2005 | geändert | G 2005 33 |
 | Titel 7 | 22.11.1999 | 01.04.2000 | aufgehoben | G 2000 142 |
 | § 19 | 22.11.1999 | 01.04.2000 | aufgehoben | G 2000 142 |
@@ -481,12 +426,21 @@ K 1995 226 | G 1995 81
 | § 20b Abs. 2 | 09.09.2019 | 01.01.2020 | eingefügt | G 2019-059 |
 | § 21 Abs. 1 | 22.11.1999 | 01.04.2000 | geändert | G 2000 142 |
 | § 21 Abs. 4 | 09.09.2019 | 01.01.2020 | eingefügt | G 2019-053 |
+| § 22 | 02.12.2019 | 01.07.2020 | aufgehoben | G 2020-010 |
 | § 22 Abs. 1 | 03.11.2004 | 01.04.2005 | geändert | G 2005 33 |
 | § 22 Abs. 2 | 03.11.2004 | 01.04.2005 | geändert | G 2005 33 |
 | § 22a | 22.11.1999 | 01.04.2000 | eingefügt | G 2000 142 |
+| § 22a | 02.12.2019 | 01.07.2020 | aufgehoben | G 2020-010 |
 | § 23 Abs. 1 | 03.11.2004 | 01.04.2005 | geändert | G 2005 33 |
+| § 23 Abs. 1 | 02.12.2019 | 01.07.2020 | geändert | G 2020-010 |
 | § 23 Abs. 2, d. | 03.11.2004 | 01.04.2005 | geändert | G 2005 33 |
+| § 24 Abs. 1, b. | 02.12.2019 | 01.07.2020 | geändert | G 2020-010 |
+| § 24 Abs. 1, c. | 02.12.2019 | 01.07.2020 | aufgehoben | G 2020-010 |
+| § 24 Abs. 1, d. | 02.12.2019 | 01.07.2020 | aufgehoben | G 2020-010 |
 | § 26 Abs. 2 | 19.03.2007 | 01.01.2008 | geändert | G 2007 108 |
+| § 26 Abs. 2 | 02.12.2019 | 01.07.2020 | aufgehoben | G 2020-010 |
+| § 26 Abs. 3 | 02.12.2019 | 01.07.2020 | aufgehoben | G 2020-010 |
+| § 27 | 02.12.2019 | 01.07.2020 | aufgehoben | G 2020-010 |
 | § 28 Abs. 3 | 09.09.2019 | 01.01.2020 | eingefügt | G 2019-053 |
 | § 29 Abs. 3 | 10.05.2010 | 01.01.2011 | aufgehoben | G 2010 129 |
 | Titel 11 | 22.10.1996 | 01.01.1997 | eingefügt | G 1997 12 |
@@ -506,6 +460,9 @@ K 1995 226 | G 1995 81
 | § 31 Abs. 1, b. | 09.09.2019 | 01.01.2020 | geändert | G 2019-053 |
 | § 31 Abs. 1, d. | 03.11.2004 | 01.04.2005 | geändert | G 2005 33 |
 | § 31 Abs. 1, e. | 03.11.2004 | 01.04.2005 | geändert | G 2005 33 |
+| § 31 Abs. 1, f. | 02.12.2019 | 01.07.2020 | geändert | G 2020-010 |
+| § 31 Abs. 1, g. | 02.12.2019 | 01.07.2020 | aufgehoben | G 2020-010 |
+| § 31 Abs. 1, h. | 02.12.2019 | 01.07.2020 | aufgehoben | G 2020-010 |
 | § 31 Abs. 1, k. | 22.10.1996 | 01.01.1997 | eingefügt | G 1997 12 |
 | § 31 Abs. 1, k. | 09.09.2019 | 01.01.2020 | geändert | G 2019-053 |
 | § 31 Abs. 1, l. | 09.09.2019 | 01.01.2020 | eingefügt | G 2019-053 |
@@ -584,16 +541,41 @@ K 1995 226 | G 1995 81
 | 09.09.2019 | 01.01.2020 | § 31 Abs. 1, k. | geändert | G 2019-053 |
 | 09.09.2019 | 01.01.2020 | § 31 Abs. 1, l. | eingefügt | G 2019-053 |
 | 09.09.2019 | 01.01.2020 | § 36 Abs. 3 | eingefügt | G 2019-053 |
+| 02.12.2019 | 01.07.2020 | § 1 Abs. 1, d. | aufgehoben | G 2020-010 |
+| 02.12.2019 | 01.07.2020 | § 1 Abs. 1, e. | aufgehoben | G 2020-010 |
+| 02.12.2019 | 01.07.2020 | § 1 Abs. 1, h. | aufgehoben | G 2020-010 |
+| 02.12.2019 | 01.07.2020 | § 9 Abs. 1, c. | aufgehoben | G 2020-010 |
+| 02.12.2019 | 01.07.2020 | Titel 5 | aufgehoben | G 2020-010 |
+| 02.12.2019 | 01.07.2020 | § 10 | aufgehoben | G 2020-010 |
+| 02.12.2019 | 01.07.2020 | § 11 | aufgehoben | G 2020-010 |
+| 02.12.2019 | 01.07.2020 | § 12 | aufgehoben | G 2020-010 |
+| 02.12.2019 | 01.07.2020 | § 13 | aufgehoben | G 2020-010 |
+| 02.12.2019 | 01.07.2020 | Titel 6 | aufgehoben | G 2020-010 |
+| 02.12.2019 | 01.07.2020 | § 14 | aufgehoben | G 2020-010 |
+| 02.12.2019 | 01.07.2020 | § 15 | aufgehoben | G 2020-010 |
+| 02.12.2019 | 01.07.2020 | § 16 | aufgehoben | G 2020-010 |
+| 02.12.2019 | 01.07.2020 | § 17 | aufgehoben | G 2020-010 |
+| 02.12.2019 | 01.07.2020 | § 18 | aufgehoben | G 2020-010 |
+| 02.12.2019 | 01.07.2020 | § 22 | aufgehoben | G 2020-010 |
+| 02.12.2019 | 01.07.2020 | § 22a | aufgehoben | G 2020-010 |
+| 02.12.2019 | 01.07.2020 | § 23 Abs. 1 | geändert | G 2020-010 |
+| 02.12.2019 | 01.07.2020 | § 24 Abs. 1, b. | geändert | G 2020-010 |
+| 02.12.2019 | 01.07.2020 | § 24 Abs. 1, c. | aufgehoben | G 2020-010 |
+| 02.12.2019 | 01.07.2020 | § 24 Abs. 1, d. | aufgehoben | G 2020-010 |
+| 02.12.2019 | 01.07.2020 | § 26 Abs. 2 | aufgehoben | G 2020-010 |
+| 02.12.2019 | 01.07.2020 | § 26 Abs. 3 | aufgehoben | G 2020-010 |
+| 02.12.2019 | 01.07.2020 | § 27 | aufgehoben | G 2020-010 |
+| 02.12.2019 | 01.07.2020 | § 31 Abs. 1, f. | geändert | G 2020-010 |
+| 02.12.2019 | 01.07.2020 | § 31 Abs. 1, g. | aufgehoben | G 2020-010 |
+| 02.12.2019 | 01.07.2020 | § 31 Abs. 1, h. | aufgehoben | G 2020-010 |
 
 [^1]: GR 1994 527
-[^2]: Gemäss Änderung vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33), wurden in den §§ 1, 24, 26 und 27 die Bezeichnungen «Unterhaltungsgerät» beziehungsweise «Spielgerät» durch die Bezeichnung «Geschicklichkeitsspielgerät» ersetzt.
-[^3]: SRL Nr. 980. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^4]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde in den §§ 20, 20a, 20b, 23, 29, 29a, 31 und 33 die Bezeichnung «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
-[^5]: SRL Nr. 980
-[^6]: SRL Nr. 38
-[^7]: SRL Nr. 680
-[^8]: SRL Nr. 40
-[^9]: Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Bestimmung betreffend Fremdänderungen aus dem Erlass entfernt.
-[^10]: G IX 269 (SRL Nr. 955)
-[^11]: G XII 213 (SRL Nr. 965)
-[^12]: Die Referendumsfrist lief am 31. März 1995 unbenützt ab (K 1995 1061).
+[^2]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde in den §§ 20, 20a, 20b, 23, 29, 29a, 31 und 33 die Bezeichnung «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
+[^3]: SRL Nr. 980
+[^4]: SRL Nr. 38
+[^5]: SRL Nr. 680
+[^6]: SRL Nr. 40
+[^7]: Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Bestimmung betreffend Fremdänderungen aus dem Erlass entfernt.
+[^8]: G IX 269 (SRL Nr. 955)
+[^9]: G XII 213 (SRL Nr. 965)
+[^10]: Die Referendumsfrist lief am 31. März 1995 unbenützt ab (K 1995 1061).
