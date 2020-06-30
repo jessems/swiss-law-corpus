@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "861.106"
 title: "Arrêté concernant les mesures temporaires à prendre en cas de sécheresse pour prévenir les incendies"
 lang: "fr"
-version: "2014-03-24"
-source: "https://www.lexfind.ch/tolv/63268/fr"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/225971/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12057"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant les mesures temporaires à prendre en cas de
 sécheresse pour prévenir les incendies
 
 Etat au
-24 mars 2014
+1er juillet 2020
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu les articles 5, alinéa 1, lettre b, et 69, alinéa 2, de la Constitution de la
@@ -45,46 +45,44 @@ d’incendie en période de sécheresse.
 Autorités
 compétentes
 
-Art. 25) 1Le Département de la justice, de la sécurité et de la culture (ci-après:
+Art. 25) 1Le Département de l’économie, de la sécurité et de la culture (ci-après:
 le département) est chargé de l’exécution du présent arrêté.
-2
-
 Le service de la sécurité civile et militaire (SSCM) est l’organe d’exécution du
 département.
-3
+2
 
 Il est notamment chargé de coordonner l’information, les contacts et la
 collaboration avec les autres services cantonaux intéressés, spécialement la
 police neuchâteloise (PNE), le service de la faune, des forêts et de la nature
 (SFFN) et le service de l’agriculture (SAGR), ainsi qu’avec l'Etablissement
 cantonal d'assurance et de prévention.
-Mesures
+3
 
-Art. 3 En fonction de la durée et de l’importance de la sécheresse et du
-niveau de risque d’incendie, les mesures sont prises sous forme, notamment,
-d’informations, de recommandations, d’incitations et d’interdictions.
-
-o
-
-FO 2007 N 73
-1)
-RSN 101
-2)
-RSN 521.1
-3)
-RSN 861.10. Teneur selon R du 24 mars 2014 (RSN 861.100; FO 2014 N° 13) avec effet
+FO 2007 No 73
+1) RSN 101
+2) RSN 521.1
+3) RSN 861.10. Teneur selon R du 24 mars 2014 (RSN 861.100; FO 2014 N° 13) avec effet
 immédiat
-4)
-RSN 921.1
-5)
-Teneur selon R du 24 mars 2014 (RSN 861.100; FO 2014 N° 13) avec effet immédiat
+4) RSN 921.1
+5) Teneur selon R du 24 mars 2014 (RSN 861.100; FO 2014 N° 13) avec effet immédiat. Dans
+tout le texte, la désignation du département a été adaptée en application de l'article 12 de l'A
+fixant les attributions et l'organisation des départements et de la chancellerie d'État, du 26
+juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et
+l'organisation des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21),
+avec effet immédiat.
 
 1
 
 861.106
+Mesures
+
+Art. 3 En fonction de la durée et de l’importance de la sécheresse et du niveau
+de risque d’incendie, les mesures sont prises sous forme, notamment,
+d’informations, de recommandations, d’incitations et d’interdictions.
+
 Seuils d’alarme
 
-Art. 4 1En cas de mesures de prévention contre l’incendie en période de
+Art. 46) 1En cas de mesures de prévention contre l’incendie en période de
 sécheresse prises dans d’autres cantons, dont la topographie et le climat sont
 analogues à ceux du canton de Neuchâtel ou dans lesquels des incendies ont
 effectivement eu lieu, le SSCM analyse la situation en continu et consulte les
@@ -99,19 +97,21 @@ Si des mesures doivent être prises, il en informe la PNE et la population par
 des communiqués de presse incluant des informations sur la situation actuelle,
 l’évolution prévue pour les prochains jours, ainsi que des recommandations et
 des incitations comportementales.
-4
+Interdiction
 
-Si la situation l’exige, sur proposition du SSCM, le Conseil d’Etat arrête une
-interdiction générale de feux ouverts ou assimilables sur tout ou partie du
-territoire; il en informe les autorités par courriel et la population par un
-communiqué de presse.
+Art. 4a7) Si la situation l’exige, sur proposition du SSCM, le chef du
+Département de l’économie, de la sécurité et de la culture, ou en cas d’absence
+de celui-ci, le chef du Département du développement territorial et de
+l’environnement, arrête une interdiction générale de feux ouverts ou
+assimilables sur tout ou partie du territoire; il en informe les autorités par courriel
+et la population par un communiqué de presse.
+
 Communes
 
 Art. 5 Les autorités communales veillent à ce que l’arrêté pris en application
 de l’article 4, alinéa 4, soit affiché au pilier public, ainsi que dans les endroits
-particulièrement exposés et fréquentés, tels que campings, lieux de détente,
-etc. où le public à l’habitude de faire des feux ouverts, tels que barbecues ou
-torrées.
+particulièrement exposés et fréquentés, tels que campings, lieux de détente, etc.
+où le public à l’habitude de faire des feux ouverts, tels que barbecues ou torrées.
 
 Contrôles
 
@@ -129,13 +129,20 @@ Entrée en vigueur
 et publication
 
 Art. 8
-2
 
 1
 
 Le présent arrêté entre en vigueur le 26 septembre 2007.
 
+2
+
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
+6)
+7)
+
 2
+
+Teneur selon A du 1er juillet 2020 (FO 2020 N° 27) avec effet immédiat
+Introduit par A du 1er juillet 2020 (FO 2020 N° 27) avec effet immédiat
