@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "250.1"
 title: "Dekret zum Einführungsgesetz zur Schweizerischen Strafprozessordnung"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/188596/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/188865/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3842"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Dekret
 zum Einführungsgesetz zur Schweizerischen
 Strafprozessordnung (Dekret EG StPO)
-Vom 15. April 2010 (Stand 1. Januar 2015)
+Vom 15. April 2010 (Stand 1. Juli 2020)
 
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 63 Abs. 3 der Verfassung des Kantons Basel-Landschaft vom
@@ -30,8 +30,7 @@ a.
 der Ersten Staatsanwältin oder dem Ersten Staatsanwalt;
 b.
 6 Leitenden Staatsanwältinnen oder Leitenden Staatsanwälten;
-c.
-32,5 Sollstellen für weitere ordentliche Staatsanwältinnen und ordentliche
+c. * 34,5 Sollstellen für weitere ordentliche Staatsanwältinnen und ordentliche
 Staatsanwälte.
 § 2*
 
@@ -118,6 +117,26 @@ Name und Inhalt geändert
 
 GS 2014.048
 
+28.11.2019
+
+01.07.2020
+
+§ 1 Abs. 1, lit. c.
+
+geändert
+
+GS 2020.051
+
+28.11.2019
+
+01.07.2020
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2020.051
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0114
@@ -157,6 +176,16 @@ geändert
 
 GS 2014.048
 
+§ 1 Abs. 1, lit. c.
+
+28.11.2019
+
+01.07.2020
+
+geändert
+
+GS 2020.051
+
 §2
 
 16.01.2014
@@ -187,14 +216,24 @@ Name und Inhalt geändert
 
 GS 2014.048
 
+Anhang 1
+
+28.11.2019
+
+01.07.2020
+
+Inhalt geändert
+
+GS 2020.051
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0114
 
 Erlasstitel:
 
-Dekret
-zum Einführungsgesetz zur Schweizerischen Strafprozessordnung (Dekret EG StPO)
+Dekret zum Einführungsgesetz zur Schweizerischen
+Strafprozessordnung (Dekret EG StPO)
 
 SGS-Nr.
 
@@ -202,7 +241,7 @@ SGS-Nr.
 
 GS-Nr.
 
-37.114
+37.0114
 
 Erlassdatum 15. April 2010 (LRV 2010/060)
 In Kraft seit
@@ -212,29 +251,25 @@ In Kraft seit
 > Übersicht Systematische Gesetzessammlung des Kantons BL
 www.bl.ch
 Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
-woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden
-sind. > Mehr
+woselbst weitere Links auf die entsprechende Landratsvorlage, auf den
+Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu
+finden sind. > Mehr
 Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
 Datum
 
 GS-Nr.
 
-In Kraft seit
+In Kraft seit Bemerkungen
 
-Bemerkungen
+28.11.2019
+
+2020.051
+
+01.07.2020 LRV 2017/186, Projekt Cybercrime
 
 16.01.2014
 
 2014.048
 
-01.01.2015
-
-LRV 2012/227
-
-12.03.2009
-
-37.85
-
-01.01.2011
-
-mit EG StPO
+01.01.2015 LRV 2012/227,Revision
+Polizeigesetz
