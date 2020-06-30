@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "390.100"
 title: "Gesetz betreffend die Bestattungen"
 lang: "de"
-version: "2012-02-01"
-source: "https://www.lexfind.ch/tolv/186294/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/188887/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4303"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Bestattungsgesetz
 390.100
 
 Gesetz betreffend die Bestattungen
-Vom 9. Juli 1931 (Stand 1. Februar 2012)
+Vom 9. Juli 1931 (Stand 1. Juli 2020)
 Der Grosse Rat des Kantons Basel-Stadt,
 auf den Antrag des Regierungsrates,
 erlässt nachfolgendes Gesetz betreffend das Bestattungs- und Friedhofwesen:
@@ -588,16 +588,26 @@ Vollziehungs-Verordnungen
 Der Regierungsrat wird zum Erlass der zum Vollzug des vorstehenden Gesetzes notwendigen Verordnungen ermächtigt.
 1
 
+§ 32 39)
+
+Strafbestimmungen
+
+Wer den Vorschriften dieses Gesetzes und seiner Ausführungsbestimmungen zuwiderhandelt, wird
+mit Busse bestraft.
+1
+
 Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum.
 
 35)
 36)
 37)
 38)
+39)
 
 Abschnittstitel VII aufgehoben durch GRB vom 20. 11. 1996 (wirksam seit 5. 1. 1997).
 § 29 samt Titel in der Fassung des GRB vom 20. 11. 1996 (wirksam seit 5. 1. 1997).
 § 29a eingefügt durch GRB vom 20. 11. 1996 (wirksam seit 5. 1. 1997).
 § 30 Abs. 1: Eröffnung des Friedhofs am 1. 6. 1932.
+Eingefügt am 13. Februar 2019, in Kraft seit 1. Juli 2020 (KB 16.02.2019)
 
 8
