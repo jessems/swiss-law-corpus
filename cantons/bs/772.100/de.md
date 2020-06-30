@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "772.100"
 title: "Energiegesetz"
 lang: "de"
-version: "2017-10-01"
-source: "https://www.lexfind.ch/tolv/187244/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/188907/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3685"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Energiegesetz
 
 1)
 
-Vom 16. November 2016 (Stand 1. Oktober 2017)
+Vom 16. November 2016 (Stand 1. Juli 2020)
 Der Grosse Rat des Kantons Basel-Stadt,
 im Sinne eines Gegenvorschlags zur formulierten Volksinitiative "Basel erneuerbar - Für eine sichere, saubere und günstige Energieversorgung" und nach Einsichtnahme in den Ratschlag des Regie rungsrates Nr. 15.2004.01 vom 12. Januar 2016 sowie in den Bericht der Umwelt-, Verkehrs- und
 Energiekommission Nr. 15.2004.02 vom 21 September 2016,
@@ -41,7 +41,7 @@ II. Zielsetzung
 Der Kanton Basel-Stadt setzt sich im Rahmen seiner Zuständigkeit für eine nachhaltige Energiever sorgung ein, insbesondere für
 a)
 eine effiziente Energienutzung, welche langfristig zu mindestens 90% auf erneuerbaren Energien und nicht anders nutzbarer Abwärme beruht;
-b) eine Reduktion des CO2-Ausstosses auf höchstens eine Tonne pro Einwohnerin oder
+b) eine Reduktion des CO₂-Ausstosses auf höchstens eine Tonne pro Einwohnerin oder
 Einwohner und Jahr bis 2050.
 1
 
@@ -52,7 +52,7 @@ Beim Bezug von Strom im liberalisierten Markt sind im Kanton nur Produkte mit He
 aus erneuerbaren Energien oder aus Wärme-Kraft-Kopplung zu erstehen. Der Anteil der fossilen
 Wärme-Kraft-Kopplung soll ab 2025 5% nicht übersteigen. Der Regierungsrat kann auf Antrag Ausnahmen erlauben, wenn die Mehrkosten für Strom aus erneuerbaren Quellen 5% der Energiekosten inklusive Netz und Abgaben überschreiten.
 4
-Der Regierungsrat sorgt im Rahmen der Konzession oder dem Leistungsauftrag an die Fernwärme netzbetreiberin dafür, dass ab dem Jahr 2020 eine Fernwärmeproduktion aus mindestens 80% CO 2freien Energiequellen realisiert wird.
+Der Regierungsrat sorgt im Rahmen der Konzession oder dem Leistungsauftrag an die Fernwärme netzbetreiberin dafür, dass ab dem Jahr 2020 eine Fernwärmeproduktion aus mindestens 80% CO ₂freien Energiequellen realisiert wird.
 2
 
 III. Grundsätze
@@ -99,7 +99,7 @@ Für die Energieeinsparung im Bereich Verkehr.
 1
 
 Der Regierungsrat überprüft die Grenzwerte mindestens alle drei Jahre und passt sie gegebenenfalls
-dem neuesten Stand der Technik an, um den Energieverbrauch und die Auswirkungen auf die CO2Emissionen möglichst gering zu halten.
+dem neuesten Stand der Technik an, um den Energieverbrauch und die Auswirkungen auf die CO ₂Emissionen möglichst gering zu halten.
 2
 
 § 5
@@ -433,7 +433,7 @@ Der Beitrag wird reduziert oder ganz verweigert, wenn der Wirkungsgrad der Energ
 dem vom Vorhaben betroffenen Objekt unzureichend ist.
 2
 Der Beitrag kann verweigert werden, wenn die Eigentümerschaft des betroffenen Objekts aufgrund
-einer Vereinbarung mit Kanton oder Bund von der CO2-Abgabe befreit ist.
+einer Vereinbarung mit Kanton oder Bund von der CO₂-Abgabe befreit ist.
 3
 Der Beitrag kann verweigert werden, wenn die Massnahme zur Einhaltung einer gesetzlichen Be stimmung dient.
 4
@@ -611,6 +611,12 @@ Hochschulen bzw. Fachhochschulen.
 Die Kommission erlässt Empfehlungen, insbesondere über die Höhe der Beitragssätze und Schwerpunkte bei den Förderungsmassnahmen. Sie überwacht den effizienten und zukunftsgerichteten Einsatz der Mittel.
 1
 
+IXbis Strafbestimmungen 3)
+§ 40a 4)
+1
+
+Wer den Energiesparvorschriften zuwiderhandelt, wird mit Busse bestraft.
+
 X. Übergangs- und Schlussbestimmungen
 § 41
 1
@@ -618,10 +624,23 @@ X. Übergangs- und Schlussbestimmungen
 Der Regierungsrat erlässt die erforderlichen Ausführungsbestimmungen auf dem Verordnungsweg.
 
 Schlussbestimmung
-Dieses Gesetz ist zu publizieren und unterliegt dem Referendum. Nach Eintritt der Rechtskraft bestimmt der Regierungsrat den Zeitpunkt der Wirksamkeit. 3)
 
 3)
+4)
+
+Eingefügt am 13. Februar 2019, in Kraft seit 1. Juli 2020 (KB 16.02.2019)
+Eingefügt am 13. Februar 2019, in Kraft seit 1. Juli 2020 (KB 16.02.2019)
+
+10
+
+Energiegesetz
+
+772.100
+
+Dieses Gesetz ist zu publizieren und unterliegt dem Referendum. Nach Eintritt der Rechtskraft bestimmt der Regierungsrat den Zeitpunkt der Wirksamkeit. 5)
+
+5)
 
 In Kraft seit 1. 10. 2017.
 
-10
+11
