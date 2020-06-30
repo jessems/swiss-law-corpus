@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2020-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20200601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20200601-it-pdf-a.pdf"
+version: "2020-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20200701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20200701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in base allo scopo d’impiego
 631.012
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 4 aprile 2007 (Stato 1° giugno 2020)
+del 4 aprile 2007 (Stato 1° luglio 2020)
 
 Il Dipartimento federale delle finanze (DFF),
 visto l’articolo 14 capoversi 1 lettera b, 2 e 5 della legge del 18 marzo 20051 sulle
@@ -774,8 +774,9 @@ dai n. I delle O del DFF del 12 ago. 2016 (RU 2016 2947), del 28 ott. 2016 (RU 2
 4031), del 28 ott. 2016 (RU 2016 4033), dell’O della DGD dell’11 nov. 2016 (RU 2016
 4035), delle O del DFF dell’11 ago. 2017 (RU 2017 4889), del 1° nov. 2017 (RU 2017
 6665), delle O della DGD del 4 dic. 2018 (RU 2018 4947), del 19 nov. 2019 (RU 2019
-3745), dal n. 1 dell’O del DFF del 9 ago. 2019 (RU 2019 2569) e dal n. 1 dell’O della
-DGD del 19 mag. 2020, in vigore dal 1° giu. 2020 (RU 2020 1763).
+3745), dal n. 1 dell’O del DFF del 9 ago. 2019 (RU 2019 2569), dai n. 1 delle O della
+DGD del 19 mag. 2020 (RU 2020 1763) e del 23 giu. 2020, in vigore dal 1° lug. 2020
+(RU 2020 2601).
 
 11
 
@@ -1176,29 +1177,20 @@ di derrate alimentari, con
 residui per il foraggiamento
 per la fabbricazione
 di derrate alimentari,
-con residui per il foraggiamento
-per la fabbricazione
-di derrate alimentari,
-con residui per il foraggiamento
+con residui per il
+foraggiamento
 per la fabbricazione
 di derrate alimentari,
 con residui per il
 foraggiamento
 per la fabbricazione
 di derrate alimentari,
-con residui per il foraggiamento
-per l’alimentazione
-umana, senza residui per il
-foraggiamento
-per l’alimentazione
-umana, senza residui per il
-foraggiamento
-per l’alimentazione
-umana, senza residui per il
+con residui per il
 foraggiamento
 per la fabbricazione
-di paste alimentari
-per usi tecnici
+di derrate alimentari,
+con residui per il
+foraggiamento
 
 1008.
 
@@ -1213,6 +1205,14 @@ per usi tecnici
 1008.
 
 1008.
+
+1008.
+
+1102.
+1102.
+1102.
+1103.
+1103.
 
 90 29
 
@@ -1230,7 +1230,13 @@ per usi tecnici
 
 60 39
 
-1008.
+90 27
+
+20 10
+90 51
+90 61
+11 19
+11 19
 
 Grano saraceno
 
@@ -1247,19 +1253,6 @@ Quinoa (Chenopodium quinoa)
 Triticale
 
 Altri cereali
-90 27
-
-1102.
-1102.
-1102.
-1103.
-1103.
-
-20 10
-90 51
-90 61
-11 19
-11 19
 
 Farina di granturco
 Farina di riso
@@ -1268,6 +1261,19 @@ Semolino di grano duro, in recipienti
 eccedenti 5 kg
 Semolino di grano duro, in recipienti
 eccedenti 5 kg
+
+per l’alimentazione
+umana, senza residui per il
+foraggiamento
+per l’alimentazione
+umana, senza residui per il
+foraggiamento
+per l’alimentazione
+umana, senza residui per il
+foraggiamento
+per la fabbricazione
+di paste alimentari
+per usi tecnici
 
 Dazio di favore
 Fr. / 100 kg
@@ -1283,13 +1289,13 @@ esente
 
 1.50
 
-5.––
-
-5.––
+5.50
 
 5.50
 
-5.––
+5.50
+
+5.50
 
 20.—
 20.—
