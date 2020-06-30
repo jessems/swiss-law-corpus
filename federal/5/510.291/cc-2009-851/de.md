@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/851"
 title: "Verordnung vom 4. Dezember 2009 über den Nachrichtendienst der Armee (V-NDA)"
 short: "V-NDA"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/851/20190101/de/xml/fedlex-data-admin-ch-eli-cc-2009-851-20190101-de-xml-1.xml"
+version: "2020-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/851/20200701/de/xml/fedlex-data-admin-ch-eli-cc-2009-851-20200701-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über den Nachrichtendienst der Armee
 
 (V-NDA)
 
-vom 4. Dezember 2009 (Stand am 1. Januar 2019)
+vom 4. Dezember 2009 (Stand am 1. Juli 2020)
 
 Der Schweizerische Bundesrat,
 
@@ -69,7 +69,7 @@ Der NDA kann seine Produkte interessierten Stellen von Bund und Kantonen zur Ver
 
 <sup>1</sup> Der NDA arbeitet insbesondere in den gemeinsamen thematischen Bereichen nach dem Nachrichtendienstgesetz vom 25. September 2015[^3] und nach Artikel 99 Absatz 1 MG eng mit dem Nachrichtendienst des Bundes (NDB) zusammen.[^4] NDA und NDB pflegen einen regelmässigen Informationsaustausch und unterstützen sich gegenseitig bei der Erfüllung ihrer Aufgaben.
 
-<sup>2</sup> …[^5]
+<sup>2</sup> ...[^5]
 
 <sup>3</sup> Die Beschaffung, Auswertung und Verbreitung von für die Armee bedeutsamen Informationen liegt im Verantwortungsbereich des NDA.
 
@@ -132,6 +132,89 @@ Der NDA darf Personendaten, die er nach Artikel 99 Absatz 2 MG beschafft hat, an
 
 <sup>3</sup> Personendaten sind nach Ende des Assistenzdiensteinsatzes zu vernichten.
 
+# 5a. Abschnitt:[^8] Informatiksystem Militärischer Nachrichtendienst
+
+###### Art. 10a Verantwortliches Organ und Zweck
+
+<sup>1</sup> Der NDA betreibt zur Erfüllung seiner Aufgaben nach Artikel 99 MG das Informatiksystem Militärischer Nachrichtendienst (Ik MND).
+
+<sup>2</sup> Das Ik MND dient der Ablage nachrichtendienstlicher Daten und Produkte bis zur Klassifizierungsstufe GEHEIM.
+
+###### Art. 10b Daten
+
+Das Ik MND enthält folgende Daten:
+
+- a. nachrichtendienstlich relevante Daten und Produkte wie Berichte und Aufklärungsresultate;
+- b. nach Artikel 8 bearbeitete Personendaten;
+- c. Daten aus offen zugänglichen Quellen.
+
+###### Art. 10c Datenbeschaffung
+
+Der NDA beschafft die Daten für das Ik MND:
+
+- a. mittels eigener nachrichtendienstlicher Tätigkeit;
+- b. bei der Armee und der Militärverwaltung;
+- c. bei Schweizer Verteidigungsattachés im Ausland;
+- d. bei anderen in- und ausländischen Nachrichtendiensten;
+- e. bei weiteren Verwaltungseinheiten des Bundes, der Kantone und der Gemeinden;
+- f. aus offen zugänglichen Quellen.
+
+###### Art. 10d Datenbekanntgabe
+
+<sup>1</sup> Die im Ik MND enthaltenen Produkte des Militärischen Nachrichtendienstes (MND) werden der Armeeführung, den Kommandostellen der Armee sowie interessierten Stellen des Bundes und der Kantone zur Erfüllung ihrer gesetzlichen Aufgaben bekannt gegeben.
+
+<sup>2</sup> Alle übrigen Daten des Ik MND werden nur den Mitarbeiterinnen und Mitarbeitern des MND und des Dienstes für präventiven Schutz der Armee zur Erfüllung ihrer gesetzlichen Aufgaben durch Abrufverfahren zugänglich gemacht.
+
+###### Art. 10e Datenaufbewahrung
+
+Die Daten des Ik MND werden bis auf Widerruf, längstens aber während 45 Jahren nach ihrer Beschaffung aufbewahrt.
+
+# 5b. Abschnitt:[^9] Imagery-Analyst-System
+
+###### Art. 10f Verantwortliches Organ und Zweck
+
+<sup>1</sup> Der NDA betreibt zur Erfüllung seiner Aufgaben nach Artikel 99 MG das Imagery-Analyst-System (IA-System).
+
+<sup>2</sup>
+
+Das IA-System dient:
+
+- a. der Beschaffung und Auswertung von bildbasierten Informationen über das Ausland, die für die Armee bedeutsam sind;
+- b. der Beobachtung und Aufzeichnung von Vorgängen und Einrichtungen insbesondere mittels Fluggeräten und Satelliten.
+
+###### Art. 10g Daten
+
+Das IA-System enthält folgende Daten:
+
+- a. digitale Bilddaten in Form von Roh- oder Metadaten, insbesondere solche von bildgebenden Fluggeräten und Satelliten;
+- b. digitale Produkte und Zwischenprodukte mit ausgewerteten Bilddaten;
+- c. nach Artikel 8 bearbeitete Personendaten.
+
+###### Art. 10h Datenbeschaffung
+
+Der NDA beschafft die Daten für das IA-System:
+
+- a. beim Bundesamt für Landestopografie;
+- b. bei der Armee und der Militärverwaltung;
+- c. bei weiteren Verwaltungseinheiten des Bundes, der Kantone und der Gemeinden;
+- d. bei ausländischen Partnern;
+- e. aus offen zugänglichen Quellen.
+
+###### Art. 10i Datenbekanntgabe
+
+<sup>1</sup>
+
+Der NDA macht die Daten des IA-Systems folgenden Personen zugänglich, soweit dies für die Erfüllung ihrer gesetzlichen Aufgaben notwendig ist:
+
+- a. durch Abrufverfahren: den Mitarbeiterinnen und Mitarbeitern des Nationalen Imagery Intelligence Center;
+- b. durch Pushverfahren: den Mitarbeiterinnen und Mitarbeitern des MND bei der Armee und der Militärverwaltung sowie denjenigen des NDB.
+
+<sup>2</sup> Er kann die Daten des IA-Systems ausgewählten Personen innerhalb der Armee, der Militär- und der übrigen Bundesverwaltung sowie des Sicherheitsverbundes Schweiz selektiv und je nach Inhalt und Klassifizierung in schriftlicher oder mündlicher Form bekannt geben, soweit dies für die Erfüllung ihrer gesetzlichen Aufgaben notwendig ist.
+
+###### Art. 10j Datenaufbewahrung
+
+Die Daten des IA-Systems werden bis auf Widerruf, längstens aber während 45 Jahren nach ihrer Beschaffung aufbewahrt.
+
 # 6. Abschnitt: Quellenschutz
 
 ###### Art. 11
@@ -145,7 +228,7 @@ Nachrichtendienstliche Informationsquellen sind insbesondere:
 - a. Personen, die dem NDA sensitive Informationen weitergeben;
 - b. inländische und ausländische Sicherheitsorgane, mit denen der NDA zusammenarbeitet;
 - c. die Funkaufklärung;
-- d. die Bildaufklärung (IMINT).[^8]
+- d. die Bildaufklärung (IMINT).[^10]
 
 <sup>3</sup>
 
@@ -156,7 +239,7 @@ Bei der Einzelfallabwägung nach Absatz 1 sind folgende Grundsätze zu berücksi
   Die Identität der ausländischen Sicherheitsorgane wird geheimgehalten, ausser wenn:
   - 1. das ausländische Sicherheitsorgan der Weitergabe der Information zustimmt; oder
   - 2. die Weitergabe der Information die Weiterführung der Zusammenarbeit mit dem ausländischen Sicherheitsorgan nicht gefährdet.
-- c.[^9] Bei der Funk- und Bildaufklärung werden alle Informationen zur Infrastruktur, zu den eingesetzten technischen Mitteln und zu den operativen Methoden geheim gehalten, ausser wenn deren Weitergabe die Auftragserfüllung des NDA nicht gefährdet.
+- c.[^11] Bei der Funk- und Bildaufklärung werden alle Informationen zur Infrastruktur, zu den eingesetzten technischen Mitteln und zu den operativen Methoden geheim gehalten, ausser wenn deren Weitergabe die Auftragserfüllung des NDA nicht gefährdet.
 
 <sup>4</sup> Lehnt der NDA eine Weitergabe ab, so erlässt das VBS eine beschwerdefähige Verfügung. Meinungsverschiedenheiten zwischen Behörden werden einvernehmlich beigelegt.
 
@@ -168,9 +251,9 @@ Bei der Einzelfallabwägung nach Absatz 1 sind folgende Grundsätze zu berücksi
 
 <sup>1</sup> Der NDA stellt die Rechtmässigkeit seines Handelns im Sinne einer Selbstkontrolle sicher.
 
-<sup>2</sup> Die Aufsicht über den NDA erfolgt gestützt auf Artikel 99 Absatz 5 MG durch die unabhängige Aufsichtsbehörde über die nachrichtendienstlichen Tätigkeiten.[^10]
+<sup>2</sup> Die Aufsicht über den NDA erfolgt gestützt auf Artikel 99 Absatz 5 MG durch die unabhängige Aufsichtsbehörde über die nachrichtendienstlichen Tätigkeiten.[^12]
 
-###### Art. 13–15[^11]
+###### Art. 13–15[^13]
 
 # 8. Abschnitt: Archivierung
 
@@ -178,7 +261,7 @@ Bei der Einzelfallabwägung nach Absatz 1 sind folgende Grundsätze zu berücksi
 
 <sup>1</sup> Der NDA bietet nicht mehr benötigte oder zur Vernichtung bestimmte Daten dem Bundesarchiv zur Archivierung an.
 
-<sup>2</sup> …[^12]
+<sup>2</sup> ...[^14]
 
 <sup>3</sup> Er vernichtet die vom Bundesarchiv als nicht archivwürdig bezeichneten Daten. Vorbehalten bleiben weitere gesetzliche Bestimmungen über die Datenvernichtung.
 
@@ -203,8 +286,10 @@ Diese Verordnung tritt am 1. Januar 2010 in Kraft.
 [^5]: Aufgehoben durch Ziff. I der V vom 21. Nov. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 4619).
 [^6]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4619).
 [^7]: SR 235.1
-[^8]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4619).
-[^9]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4619).
-[^10]: Fassung gemäss Anhang Ziff. 4 der V vom 16. Aug. 2017 über die Aufsicht über die nachrichtendienstlichen Tätigkeiten, in Kraft seit 1. Sept. 2017 (AS 2017 4231).
-[^11]: Aufgehoben durch Anhang Ziff. 4 der V vom 16. Aug. 2017 über die Aufsicht über die nachrichtendienstlichen Tätigkeiten, mit Wirkung seit 1. Sept. 2017 (AS 2017 4231).
-[^12]: Aufgehoben durch Anhang Ziff. 4 der V vom 16. Aug. 2017 über die Aufsicht über die nachrichtendienstlichen Tätigkeiten, mit Wirkung seit 1. Sept. 2017 (AS 2017 4231).
+[^8]: Eingefügt durch Ziff. I der V vom 20. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2031).
+[^9]: Eingefügt durch Ziff. I der V vom 20. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2031).
+[^10]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4619).
+[^11]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4619).
+[^12]: Fassung gemäss Anhang Ziff. 4 der V vom 16. Aug. 2017 über die Aufsicht über die nachrichtendienstlichen Tätigkeiten, in Kraft seit 1. Sept. 2017 (AS 2017 4231).
+[^13]: Aufgehoben durch Anhang Ziff. 4 der V vom 16. Aug. 2017 über die Aufsicht über die nachrichtendienstlichen Tätigkeiten, mit Wirkung seit 1. Sept. 2017 (AS 2017 4231).
+[^14]: Aufgehoben durch Anhang Ziff. 4 der V vom 16. Aug. 2017 über die Aufsicht über die nachrichtendienstlichen Tätigkeiten, mit Wirkung seit 1. Sept. 2017 (AS 2017 4231).
