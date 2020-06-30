@@ -5,19 +5,17 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/772"
 title: "Ordonnance du 26 octobre 2011 sur la production et la mise en circulation des aliments pour animaux (Ordonnance sur les aliments pour animaux, OSALA)"
 short: "OSALA"
 lang: "fr"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/772/20170501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-772-20170501-fr-pdf-a.pdf"
+version: "2020-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/772/20200701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-772-20200701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
+916.307
 Ordonnance
 sur la production et la mise en circulation
 des aliments pour animaux
-
-916.307
-
 (Ordonnance sur les aliments pour animaux, OSALA)
-du 26 octobre 2011 (Etat le 1er mai 2017)
+du 26 octobre 2011 (Etat le 1er juillet 2020)
 
 Le Conseil fédéral suisse,
 vu les art. 27a, al. 2, 148a, al. 3, 158, al. 2, 159a, 160, al. 1 à 5, 161, 164, 177 et
@@ -56,9 +54,8 @@ b.
 
 à l’importation d’aliments pour animaux qui sont destinés à la réexportation
 vers des pays avec lesquels il n’existe pas de reconnaissance réciproque des
-prescriptions sur les aliments pour animaux ou de l’évaluation de leur conformité;
 
-RO 2011 5409
+RO 1978 25
 1
 RS 910.1
 2
@@ -72,12 +69,12 @@ RS 946.51
 6
 RS 916.020
 
-1
-
 916.307
-c.
 
 Production agricole
+
+prescriptions sur les aliments pour animaux ou de l’évaluation de leur conformité;
+c.
 
 à l’importation d’aliments pour animaux de compagnie destinés à l’usage
 privé.
@@ -136,13 +133,13 @@ a.
 2
 
 matières premières d’aliments pour animaux (matières premières): les produits d’origine végétale ou animale dont l’objectif principal est de satisfaire
-les besoins nutritionnels des animaux, à l’état naturel, frais ou conservés, et
-les dérivés de leur transformation industrielle, ainsi que les substances organiques ou inorganiques, comprenant ou non des additifs pour l’alimentation
 
 O sur les aliments pour animaux
 
 916.307
 
+les besoins nutritionnels des animaux, à l’état naturel, frais ou conservés, et
+les dérivés de leur transformation industrielle, ainsi que les substances organiques ou inorganiques, comprenant ou non des additifs pour l’alimentation
 animale, qui sont destinés à être utilisés pour l’alimentation des animaux par
 voie orale, soit directement en l’état, soit après transformation, ou pour la
 préparation d’aliments composés pour animaux ou en tant que supports des
@@ -199,8 +196,6 @@ i.
 auxiliaire technologique: toute substance qui n’est pas consommée comme
 un aliment pour animaux en tant que tel, utilisée délibérément dans la transformation d’aliments pour animaux ou de matières premières pour aliments
 des animaux pour répondre à un certain objectif technologique pendant le
-traitement ou la transformation et pouvant avoir pour résultat la présence
-non intentionnelle mais techniquement inévitable de résidus de cette substance ou de ses dérivés dans le produit final, à condition que ces résidus
 RS 812.212.1. Le renvoi a été adapté en application de l'art. 12 al. 2 de la Loi du 18 juin
 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2019.
 
@@ -210,6 +205,8 @@ RS 812.212.1. Le renvoi a été adapté en application de l'art. 12 al. 2 de la 
 
 Production agricole
 
+traitement ou la transformation et pouvant avoir pour résultat la présence
+non intentionnelle mais techniquement inévitable de résidus de cette substance ou de ses dérivés dans le produit final, à condition que ces résidus
 n’aient pas d’effet néfaste sur la santé animale, la santé humaine ou l’environnement, et n’aient pas d’effets technologiques sur le produit fini;
 j.
 
@@ -266,14 +263,14 @@ e.
 
 établissement responsable de l’étiquetage: l’établissement ou l’entreprise du
 secteur de l’alimentation animale qui met un aliment pour animaux en circulation pour la première fois ou, le cas échéant, l’établissement ou l’entreprise
-du secteur de l’alimentation animale sous le nom duquel ou de laquelle
-l’aliment pour animaux est mis en circulation;
 
 O sur les aliments pour animaux
 
-f.
-
 916.307
+
+du secteur de l’alimentation animale sous le nom duquel ou de laquelle
+l’aliment pour animaux est mis en circulation;
+f.
 
 présentation: la forme, l’aspect ou l’emballage de l’aliment pour animaux et
 les matériaux d’emballage utilisés pour celui-ci, ainsi que la façon dont il est
@@ -335,10 +332,6 @@ mise en circulation: la détention d’aliments pour animaux en vue de leur
 vente, y compris l’offre en vue de la vente ou toute autre forme de cession, à
 titre gratuit ou onéreux;
 
-e.
-
-traçabilité: la capacité de retracer, à travers toutes les étapes de la production, de la transformation et de la distribution, le cheminement d’un aliment
-
 Nouvelle teneur selon le ch. I de l’O du 20 mai 2015, en vigueur depuis le 1er juil. 2015
 (RO 2015 1791).
 
@@ -348,7 +341,11 @@ Nouvelle teneur selon le ch. I de l’O du 20 mai 2015, en vigueur depuis le 1er
 
 Production agricole
 
+e.
+
+traçabilité: la capacité de retracer, à travers toutes les étapes de la production, de la transformation et de la distribution, le cheminement d’un aliment
 pour animaux, d’un animal de rente ou d’une substance destinée à être incorporée ou susceptible d’être incorporée dans un aliment pour animaux;
+
 f.
 
 vente au détail: la manipulation, le traitement ou la transformation d’aliments pour animaux et leur entreposage sur le lieu de la vente ou de la livraison à l’utilisateur final; en font partie les stations de chargement, les magasins, les grandes surfaces, les centres de distribution et les points de vente
@@ -489,9 +486,7 @@ Production agricole
 pas être dépassées. Les valeurs maximales sont fondées sur des valeurs standard
 internationales ou sur les valeurs maximales en vigueur dans le pays exportateur, ou
 sont scientifiquement fondées.
-3 Il peut fixer quels aliments pour animaux peuvent être importés ou mis en circula-
-
-tion uniquement accompagnés d’une déclaration des autorités compétentes du pays
+3 Il peut fixer quels aliments pour animaux peuvent être importés ou mis en circulation uniquement accompagnés d’une déclaration des autorités compétentes du pays
 exportateur ou d’un service accrédité.
 4 Il établit quelles indications la déclaration doit comprendre et si des documents
 
@@ -579,12 +574,11 @@ Restrictions et interdictions
 
 ou l’utilisation comme aliment pour animaux est interdite ou restreinte. Ces interdictions et restrictions sont également valables pour la production primaire.
 2 L’OFAG peut modifier la liste mentionnée à l’al. 1, compte tenu en particulier des
-
 données scientifiques disponibles, des progrès technologiques, des informations
 attestées du marché international ou des résultats des contrôles officiels.
 3 Le DEFR fixe la teneur maximale en additifs pour l’alimentation animale dans les
-
 matières premières et les aliments complémentaires.
+
 Art. 9
 
 Catalogue des matières premières et obligation d’annoncer
@@ -621,8 +615,8 @@ d.
 les éléments nutritifs principaux contenus dans la matière première.
 
 RS 451.61
-Introduit par l’annexe ch. 9 de l’O de Nagoya du 11 déc. 2015, en vigueur depuis le 1er
-fév. 2016 (RO 2016 277).
+Introduit par l’annexe ch. 9 de l’O de Nagoya du 11 déc. 2015, en vigueur depuis le
+1er fév. 2016 (RO 2016 277).
 La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
 l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a
 été tenu compte de cette mod. dans tout le texte.
@@ -636,7 +630,6 @@ Nouvelle teneur selon le ch. I de l’O du 15 mai 2013, en vigueur depuis le 1er
 Production agricole
 
 2 Le DEFR fixe les matières premières qui ne doivent pas être annoncées. Il s’appuie
-
 pour ce faire sur le droit de l’Union européenne.16
 3 L’OFAG publie une liste des annonces effectuées.
 4 La dénomination d’une matière première répertoriée dans le catalogue des matières
@@ -645,10 +638,10 @@ premières, selon les cas contenue dans un aliment composé ou un aliment diét�
 ne peut être utilisée que si toutes les dispositions applicables dudit catalogue sont
 respectées.
 5 Une matière première figurant dans le catalogue des matières premières qui, selon
-
 la législation sur les médicaments serait considérée comme un médicament, ne peut
 pas être importée, mise en circulation ou utilisée comme matière première pour les
 aliments des animaux. L’OFAG peut prévoir des exceptions.
+
 Art. 10
 
 Responsabilités et obligations des entreprises du secteur
@@ -671,7 +664,6 @@ nelles afférentes, qui donnent droit à la désignation «aliment diététique 
 que si sa destination figure sur la liste des destinations autorisées et s’il satisfait aux
 caractéristiques nutritionnelles essentielles correspondant à la destination spécifique.
 3 Le DEFR intègre dans la liste, de sa propre initiative ou sur la base d’une demande
-
 d’homologation, de nouvelles destinations nutritionnelles et les caractéristiques
 afférentes. La demande peut être présentée par une personne physique ou morale
 établie en Suisse; elle doit être transmise à l’OFAG et démontrer que:
@@ -702,11 +694,12 @@ O sur les aliments pour animaux
 916.307
 
 4 Lorsqu’il modifie la liste des destinations nutritionnelles des aliments diététiques,
+
 le DEFR tient compte de la liste correspondante de l’Union Européenne (UE).
 
 Section 4
 
-Etiquetage, présentation et conditionnement
+Étiquetage, présentation et conditionnement
 
 Art. 12
 
@@ -747,10 +740,10 @@ avant la conclusion d’un contrat. Les indications de durabilité et celles vis
 l’art. 15, al. 1, let. b, d et e, doivent être faites au plus tard au moment de la livraison
 des aliments pour animaux.
 4 Une seule date de durabilité minimale peut être indiquée pour la matière première,
-
 l’aliment composé ou diététique pour animaux, considéré dans son ensemble. Elle
 est déterminée en fonction de la durabilité minimale la plus courte de chacun de ses
 composants.
+
 Art. 13
 
 Responsabilité
@@ -769,9 +762,7 @@ exigences fixées en matière d’étiquetage.
 
 Production agricole
 
-3 Les entreprises du secteur de l’alimentation animale veillent à ce que les indica-
-
-tions d’étiquetage visées à l’art. 15 soient transmises d’un bout à l’autre de la chaîne
+3 Les entreprises du secteur de l’alimentation animale veillent à ce que les indications d’étiquetage visées à l’art. 15 soient transmises d’un bout à l’autre de la chaîne
 alimentaire dans tous les établissements sous leur contrôle.
 4 Les entreprises du secteur de l’alimentation animale responsables d’une activité de
 
@@ -944,7 +935,9 @@ circulation, utilisés ou transformés que s’ils sont homologués.
 langes dont le développement repose sur l’utilisation de ressources génétiques ou de
 connaissances traditionnelles associées à celles-ci, les dispositions de l’ordonnance
 de Nagoya du 11 décembre 201517 sont réservées.18
-2 Les mélanges d’additifs peuvent être vendus à l’utilisateur final si toutes les conditions d’utilisation prévues dans l’homologation de chaque additif sont respectées.
+2 Les mélanges d’additifs peuvent être vendus à l’utilisateur final si toutes les condi-
+
+tions d’utilisation prévues dans l’homologation de chaque additif sont respectées.
 3 Le DEFR fixe les conditions générales applicables à l’utilisation des additifs et des
 
 prémélanges pour l’alimentation animale.
@@ -981,19 +974,19 @@ c.
 
 lier l’utilisation d’un additif à des conditions.
 RS 451.61
-Introduit par l’annexe ch. 9 de l’O de Nagoya du 11 déc. 2015, en vigueur depuis le 1er
-fév. 2016 (RO 2016 277).
+Introduit par l’annexe ch. 9 de l’O de Nagoya du 11 déc. 2015, en vigueur depuis le
+1er fév. 2016 (RO 2016 277).
 
 O sur les aliments pour animaux
 
 916.307
 
 5 Par décision de portée générale, l’OFAG peut autoriser provisoirement, pour une
-
 période maximale d’un an, la mise en circulation et l’utilisation des additifs désignés
 à l’art. 25, al. 1, let. a à c, qui ne figurent pas sur la liste des additifs établie par le
 DEFR conformément à l’al. 1, pour autant qu’ils soient autorisés au sein de l’UE et
 que les exigences de l’art. 28 soient remplies.19
+
 Art. 21
 
 Autorisation d’additifs à des fins de recherche scientifique
@@ -1014,10 +1007,10 @@ Additifs autorisés
 
 demande d’autorisation.
 2 L’OFAG tient compte des décisions de l’UE pour l’octroi de l’autorisation. Il peut
-
 limiter la durée d’autorisation. Il tient compte pour ce faire de la durée de l’autorisation fixée par l’UE.
 3 L’autorisation est personnelle et incessible.
 4 Les commerçants en aval n’ont pas besoin d’une nouvelle autorisation si un additif
+
 a été importé ou mis en circulation avec une autorisation.
 5 L’OFAG peut assortir l’autorisation de charges et fixer des exigences portant sur
 
@@ -1062,7 +1055,6 @@ la mise en circulation et l’utilisation de quantités restreintes
 d’aliments composés destinés aux animaux de compagnie contenant des additifs
 désignés à l’art. 25, al. 1, let. a à e, non homologués en Suisse, mais autorisés au sein
 de l’UE, peuvent être autorisées au cas par cas par l’OFAG.22
-
 Art. 24
 
 Conditions d’homologation
@@ -1179,9 +1171,9 @@ siège social, ou une succursale, se trouve en Suisse.
 ou des entreprises dont le domicile ou le siège social, ou une succursale, se trouve en
 Suisse sauf accord excluant cette exigence.
 4 Si la demande ne satisfait pas aux exigences, l’OFAG impartit au requérant un
-
 délai pour la compléter. Si les indications requises ne sont pas fournies dans ce délai,
 la demande n’est pas examinée.
+
 Art. 27
 
 Dossier de demande
@@ -1371,7 +1363,7 @@ marchandise en stock.
 
 Section 3
 
-Etiquetage et emballage des additifs et des prémélanges
+Étiquetage et emballage des additifs et des prémélanges
 
 Art. 32
 1 Aucun additif ou prémélange d’additifs ne peut être mis en circulation sans étique-
@@ -1432,19 +1424,14 @@ additifs incorporés.
 placée par les termes «mélange de substances aromatiques». Cette disposition n’est
 pas applicable aux substances aromatiques soumises à limitation quantitative pour
 utilisation dans l’alimentation animale et l’eau potable.
-4 En
-
-ce qui concerne les prémélanges, le terme «prémélange» doit figurer sur
+4 En ce qui concerne les prémélanges, le terme «prémélange» doit figurer sur
 l’étiquette. Les supports doivent être indiqués, en ce qui concerne les matières
 premières pour animaux, conformément à l’art. 15, et, dans les cas où l’eau est
 utilisée comme support, la teneur en eau du prémélange doit être indiquée. Une seule
 date de durabilité minimale peut être indiquée pour chaque prémélange considéré
 dans son ensemble; cette date est déterminée en fonction de la date de durabilité du
 composant qui échoit le plus rapidement.
-
-5 Les additifs et prémélanges ne peuvent être commercialisés que dans des embal-
-
-lages ou des récipients fermés et dont le système de fermeture est nécessairement
+5 Les additifs et prémélanges ne peuvent être commercialisés que dans des emballages ou des récipients fermés et dont le système de fermeture est nécessairement
 endommagé lors de l’ouverture et ne peut servir à nouveau.
 6 Le
 
@@ -1463,9 +1450,7 @@ Confidentialité
 
 de façon confidentielle parce que leur divulgation pourrait nuire sensiblement à sa
 position concurrentielle. Dans de tels cas, une justification vérifiable doit être apportée.
-2 L’OFAG détermine, après consultation du demandeur, quelles sont les informa-
-
-tions autres que celles mentionnées à l’al. 3 qui devraient rester confidentielles et
+2 L’OFAG détermine, après consultation du demandeur, quelles sont les informations autres que celles mentionnées à l’al. 3 qui devraient rester confidentielles et
 elle informe le demandeur de sa décision.
 3 Ne sont en aucun cas considérées comme confidentielles:
 
@@ -1510,9 +1495,8 @@ f.
 les informations qui doivent être fournies afin de protéger la santé humaine,
 la santé animale ou l’environnement.
 
-4 Si un demandeur retire ou a retiré sa demande, l’OFAG respecte le caractère confi-
+4 Si un demandeur retire ou a retiré sa demande, l’OFAG respecte le caractère confidentiel de toutes les informations commerciales et industrielles, y compris en matière de recherche et de développement.
 
-dentiel de toutes les informations commerciales et industrielles, y compris en matière de recherche et de développement.
 Art. 34
 
 Protection des informations du dossier
@@ -1530,7 +1514,6 @@ dans ce domaine, l’OFAG peut statuer quant à l’utilisation des informations
 faisant, il veille à garantir un équilibre raisonnable entre les intérêts des parties
 concernées.
 3 Au terme de la période d’autorisation, les résultats de l’évaluation réalisée sur la
-
 base des données scientifiques et des informations contenues dans le dossier de
 demande peuvent être utilisés entièrement ou en partie par l’OFAG au profit d’un
 autre demandeur.
@@ -1613,8 +1596,8 @@ des mesures identiques à celles visées dans l’al. 1.
 29
 
 RS 813.12
-Introduit par l’annexe 11 ch. 4 de l’O du 20 juin 2014, en vigueur depuis le
-15 juil. 2014 (RO 2014 2073).
+Introduit par l’annexe 11 ch. 4 de l’O du 20 juin 2014, en vigueur depuis le 15 juil. 2014
+(RO 2014 2073).
 
 23
 
@@ -1690,8 +1673,8 @@ rente tient à jour un registre où sont consignées les indications pertinentes
 traçabilité des aliments pour animaux.
 2 Le DEFR peut fixer des exigences relatives au registre.
 3 Les indications visées à l’al. 1 doivent être conservées pendant au moins trois ans
-
 et remises à l’OFAG sur demande.
+
 Art. 44
 
 Système d’analyse des risques et maîtrise des points critiques
@@ -1803,10 +1786,10 @@ b.
 agréée, lorsque l’agrément est requis conformément à l’art. 48.
 
 2 Dans le cas de personnes actives dans la production primaire d’aliments pour
-
 animaux, l’enregistrement obligatoire et la procédure de notification sont régies par
 les dispositions de l’art. 3 de l’ordonnance du 23 novembre 2005 sur la production
 primaire31.
+
 Art. 47
 
 Obligation d’annoncer
@@ -1867,10 +1850,10 @@ prémélanges contenant les additifs suivants:
 4. les oligo-éléments que sont le cuivre et le sélénium.
 
 2 Quiconque fabrique, pour la mise en circulation ou pour les besoins exclusifs de
-
 son exploitation, des aliments composés ou des aliments diététiques en utilisant des
 additifs ou des prémélanges contenant les additifs suivants doit être agréé par
 l’OFAG:
+
 a.
 
 coccidiostatiques et histomonostatiques;
@@ -1973,8 +1956,8 @@ O sur les aliments pour animaux
 916.307
 
 2 Ces entreprises doivent présenter à l’OFAG une déclaration, sous la forme exigée,
-
 attestant que les aliments pour animaux qu’elles mettent en circulation sont conformes aux conditions fixées dans la présente ordonnance.
+
 Art. 54
 
 Registre des établissements enregistrés et agréés
@@ -1998,7 +1981,7 @@ Guides de bonnes pratiques
 
 Art. 55
 
-Elaboration, diffusion et utilisation des guides
+Élaboration, diffusion et utilisation des guides
 
 1 L’OFAG encourage l’élaboration, la diffusion et l’utilisation de guides nationaux
 
@@ -2037,9 +2020,9 @@ que leur mise en pratique soit effectuée dans le respect des art. 41, 42 et 44
 et des prescriptions applicables aux aliments pour animaux..
 
 3 Il peut, sur demande, valider l’utilisation de guides communautaires agréés par les
-
 autorités de l’UE à condition que ces guides lui aient été soumis pour approbation
 dans leur version complète, non abrégée.
+
 34
 
 R (CE) no 183/2005 du Parlement européen et du Conseil du 12 janv. 2005 établissant des
@@ -2098,7 +2081,7 @@ Art. 59
 Système d’alerte rapide
 
 Lorsqu’un aliment pour animaux, même s’il est destiné à des animaux de compagnie, présente un risque sérieux pour la santé humaine ou animale ou pour
-l’environnement, l’OFAG peut transmettre cette information aux autorités des Etats
+l’environnement, l’OFAG peut transmettre cette information aux autorités des États
 Membres de l’UE lorsqu’un accord prévoit l’échange mutuel de ces informations.
 
 Chapitre 6
@@ -2164,9 +2147,9 @@ sur la liste des aliments OGM pour animaux visée à l’art. 61, al. 2, peuvent
 en circulation, utilisés ou transformés, à condition qu’ils soient homologués selon les
 art. 20 à 22.
 4 Pour la mise en circulation d’aliments pour animaux génétiquement modifiés dont
-
 le développement repose sur l’utilisation de ressources génétiques ou de connaissances traditionnelles associées à celles-ci, les dispositions de l’ordonnance de
 Nagoya du 11 décembre 201535 sont réservées.36
+
 Art. 62
 
 Homologation des matières premières et des additifs
@@ -2195,8 +2178,8 @@ modifiés peuvent être introduits pour 10 ans au maximum dans la liste des alim
 37
 
 RS 451.61
-Introduit par l’annexe ch. 9 de l’O de Nagoya du 11 déc. 2015, en vigueur depuis le 1er
-fév. 2016 (RO 2016 277).
+Introduit par l’annexe ch. 9 de l’O de Nagoya du 11 déc. 2015, en vigueur depuis le
+1er fév. 2016 (RO 2016 277).
 RS 814.911
 
 31
@@ -2216,13 +2199,12 @@ b.
 contient les dernières connaissances scientifiques, sur la base desquelles aucune nouvelle évaluation de l’homologation ne s’avère nécessaire.38
 
 4 L’OFAG peut homologuer les matières premières déjà homologuées à l’étranger,
-
 comprenant ou consistant en des OGM qui ne peuvent se multiplier, lorsque la
 procédure d’autorisation appliquée à l’étranger est équivalente à celle de la Suisse.39
 5 Il peut exiger des données supplémentaires après l’homologation et en tout temps
-
 limiter ou annuler l’homologation, lorsque l’aliment a d’importants effets secondaires nuisibles, lorsqu’il est susceptible de présenter des risques ou que tel est
 effectivement le cas, pour l’homme, les animaux ou l’environnement.
+
 Art. 63
 
 Demande d’homologation
@@ -2236,6 +2218,7 @@ dossier de demande doit contenir les données prévues par l’annexe 1 de
 l’ordonnance du DFI du 23 novembre 2005 sur les denrées alimentaires génétiquement modifiées40.
 
 3 Le dossier de demande doit en outre démontrer de manière adéquate et suffisante
+
 que les conditions fixées à l’art. 61 et dans l’ordonnance du 10 septembre 2008 sur
 la dissémination dans l’environnement41 sont remplies.
 4 S’il s’agit d’un additif, les documents et indications prévus à l’art. 27 doivent
@@ -2250,9 +2233,7 @@ Séparation du flux des marchandises
 importe, produit ou met en circulation des aliments pour animaux
 génétiquement modifiés est tenu de fixer des directives et de prendre des mesures
 pour séparer les flux des marchandises et empêcher les mélanges avec des organismes non génétiquement modifiés.
-
-2 A cet effet, il doit se doter d’un système d’assurance qualité propre à garantir
-
+2 À cet effet, il doit se doter d’un système d’assurance qualité propre à garantir
 notamment:
 
 38
@@ -2321,7 +2302,7 @@ indiquer à l’acquéreur, par écrit, les identificateurs uniques reconnus au 
 international ou, en l’absence d’un tel code, la dénomination des organismes
 ainsi que leurs propriétés et caractéristiques principales.
 
-2 A chaque étape de la mise en circulation, les indications visées à l’al. 1 doivent être
+2 À chaque étape de la mise en circulation, les indications visées à l’al. 1 doivent être
 
 transmises à l’acquéreur par écrit.
 3 Tout établissement ou personne soumis à l’enregistrement obligatoire qui importe
@@ -2363,11 +2344,10 @@ Production agricole
 
 Toutes les caractéristiques d’un aliment pour animaux génétiquement modifié qui sont citées dans l’autorisation doivent être indiquées.
 
-2 Ces exigences d’étiquetage ne s’appliquent pas aux aliments pour animaux renfer-
-
-mant un matériel contenant des OGM, consistant en de tels organismes ou produit à
+2 Ces exigences d’étiquetage ne s’appliquent pas aux aliments pour animaux renfermant un matériel contenant des OGM, consistant en de tels organismes ou produit à
 partir de tels organismes dans une proportion n’excédant pas 0,9 % de l’aliment et
 de chacun de ses composants, à condition que cette présence soit fortuite ou techniquement inévitable.
+
 Art. 67
 
 Contaminations fortuites ou techniquement inévitables
@@ -2401,7 +2381,6 @@ l’ordonnance du 23 novembre 2005 sur les denrées alimentaires et les objets
 usuels43.
 
 2 Lorsqu’un lot de matière première importée présente des traces fortuites d’OGM
-
 non homologués autres que ceux mentionnés à l’al. 1, l’OFAG peut autoriser exceptionnellement, sur demande, la mise en circulation d’aliments pour animaux contenant ces traces à condition que:
 
 42
@@ -2417,7 +2396,7 @@ le taux de contamination n’excède pas 0,5 %;
 b.
 
 ces organismes puissent légalement être mis en circulation comme aliments
-pour animaux au Canada ou aux Etats-Unis;
+pour animaux au Canada ou aux États-Unis;
 
 c.
 
@@ -2443,7 +2422,6 @@ e.
 le demandeur fournisse les informations permettant de vérifier si les conditions visées aux let. a à d sont remplies.
 
 3 L’OFAG fixe les tolérances admises pour les traces d’OGM dont l’homologation a
-
 été radiée.
 
 Chapitre 7
@@ -2463,15 +2441,15 @@ analyses.
 3 Il fixe la méthode pour le calcul de la valeur nutritive des aliments composés.
 4 Il peut fixer des conditions pour le transport des aliments pour animaux.
 5 Pour autant que la sécurité des denrées alimentaires ou des aliments pour animaux
-
 l’exige, il peut prescrire les analyses que les entreprises doivent effectuer.44
+
 Art. 70
 
 Compétences de l’OFAG
 
-1 Sauf
+1 Sauf dispositions
 
-dispositions contraires, l’exécution de la présente ordonnance incombe à
+contraires, l’exécution de la présente ordonnance incombe à
 l’OFAG. Il autorise notamment les additifs et les destinations nutritionnelles des
 aliments diététiques pour animaux et contrôle les aliments pour animaux ainsi que
 les entreprises à toutes les étapes de la production, de la transformation et de la
@@ -2505,7 +2483,6 @@ Introduit par le ch. I de l’O du 15 mai 2013, en vigueur depuis le 1er juil. 2
 Production agricole
 
 6 L’OFAG peut adapter les annexes de l’ordonnance du 26 octobre 2011 sur le Livre
-
 des aliments pour animaux45 au droit européen modifié, lorsque les modifications
 sont de portée limitée.
 7 …46
@@ -2575,9 +2552,10 @@ O sur les aliments pour animaux
 
 916.307
 
-2bis La fréquence minimale des contrôles de processus dans les entreprises est définie
-à la section 3 de l’ordonnance du 16 décembre 2016 sur le plan de contrôle national
-de la chaîne alimentaire et des objets usuels48.49
+2bis Les contrôles des processus dans les entreprises sont régis par l’ordonnance du
+
+27 mai 2020 sur le plan de contrôle national pluriannuel de la chaîne agroalimentaire
+et des objets usuels48.49
 3 Il procède à des audits internes ou fait procéder à des audits externes, et il prend les
 mesures appropriées à la lumière de leurs résultats pour s’assurer que les objectifs
 fixés par la présente ordonnance sont atteints. Ces audits font l’objet d’un examen
@@ -2597,7 +2575,6 @@ Collaboration entre autorités
 
 1 L’OFAG peut associer les agents des douanes à son activité de contrôle.
 2 Si un aliment pour animaux ne peut être importé qu’aux conditions prévues à
-
 l’art. 5 ou 58, les agents de douane peuvent prendre des mesures adéquates sur
 instruction du contrôle officiel des aliments pour animaux.
 3 S’agissant de l’application des dispositions relatives aux aliments pour animaux
@@ -2625,9 +2602,10 @@ ce qui est des questions de délimitation entre matières premières ou additifs
 51
 
 RS 817.032
-Nouvelle teneur selon l’annexe 3 ch. 6 de l’O du 16 déc. 2016 sur le plan de contrôle
-national de la chaîne alimentaire et des objets usuels, en vigueur depuis le 1er mai 2017
-(RO 2017 339).
+Introduit par l’annexe 3 ch. 6 de l’O du 16 déc. 2016 sur le plan de contrôle national de la
+chaîne alimentaire et des objets usuels (RO 2017 339). Nouvelle teneur selon l’annexe 4
+ch. 6 de l’O du 27 mai 2020 sur le plan de contrôle national pluriannuel de la chaîne
+agroalimentaire et des objets usuels, en vigueur depuis le 1er juil. 2020 (RO 2020 2441).
 La désignation de l’unité administrative a été adaptée au 1er janv. 2014 en application de
 l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a
 été tenu compte de cette mod. dans tout le texte.

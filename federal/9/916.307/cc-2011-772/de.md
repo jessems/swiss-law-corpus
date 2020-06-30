@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/772"
 title: "Verordnung vom 26. Oktober 2011 über die Produktion und das Inverkehrbringen von Futtermitteln (Futtermittel-Verordnung, FMV)"
 short: "FMV"
 lang: "de"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/772/20170501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-772-20170501-de-pdf-a.pdf"
+version: "2020-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/772/20200701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-772-20200701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ von Futtermitteln
 916.307
 
 (Futtermittel-Verordnung, FMV)
-vom 26. Oktober 2011 (Stand am 1. Mai 2017)
+vom 26. Oktober 2011 (Stand am 1. Juli 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 27a Absatz 2, 148a Absatz 3, 158 Absatz 2, 159a,
@@ -457,15 +457,13 @@ gefährden, verbieten.
 werden dürfen. Diese Höchstwerte haben sich nach internationalen Standards oder
 nach den im Ausfuhrland bestehenden Grenzwerten zu richten oder müssen wissenschaftlich begründet sein.
 3 Es kann festlegen, welche Futtermittel nur mit einer Erklärung der zuständigen
-
 Behörde des Ausfuhrlandes oder einer akkreditierten Stelle eingeführt oder in Verkehr gebracht werden dürfen.
 4 Es legt fest, welche Angaben die Erklärung beinhalten muss und ob der Erklärung
-
 Dokumente beizulegen sind.
 5 Sendungen, für die die Dokumente nach Absatz 4 bei der Einfuhr nicht vorgelegt
-
 werden können, werden zurückgewiesen oder, wenn eine Gefährdung besteht,
 vernichtet.
+
 7
 
 916.307
@@ -556,8 +554,9 @@ Verbote und Beschränkungen gelten auch für die Primärproduktion.
 2 Das BLW kann die Liste nach Absatz 1 aufgrund neuer wissenschaftlicher Er-
 
 kenntnisse, technischer Entwicklungen, nachweislicher internationaler Marktinformationen oder von Ergebnissen aus den amtlichen Kontrollen anpassen.
-3 Das WBF legt den zulässigen Höchstgehalt an Futtermittelzusatzstoffen in Einzelfuttermitteln und Ergänzungsfuttermitteln fest.
+3 Das WBF legt den zulässigen Höchstgehalt an Futtermittelzusatzstoffen in Einzel-
 
+futtermitteln und Ergänzungsfuttermitteln fest.
 Art. 9
 
 Katalog der Einzelfuttermittel und Meldepflicht
@@ -589,9 +588,7 @@ die Hauptnährstoffe, die das Einzelfuttermittel enthält.
 
 stützt sich dabei auf das Recht der Europäischen Union.16
 3 Das BLW veröffentlicht eine Liste der eingegangenen Meldungen.
-4 Für ein Einzelfuttermittel oder ein Einzelfuttermittel, das in einem Mischfuttermit-
-
-tel oder einem Diätfuttermittel enthalten ist, darf die Bezeichnung eines im Katalog
+4 Für ein Einzelfuttermittel oder ein Einzelfuttermittel, das in einem Mischfuttermittel oder einem Diätfuttermittel enthalten ist, darf die Bezeichnung eines im Katalog
 aufgeführten Einzelfuttermittels nur verwendet werden, wenn es genau den Angaben
 im Katalog entspricht.
 5 Ein Einzelfuttermittel, das im Katalog der Einzelfuttermittel aufgeführt ist, nach
@@ -627,7 +624,6 @@ Art. 11
 
 besonderen Ernährungsmerkmalen, die dazu berechtigen, ein Futtermittel als Futtermittel für besondere Ernährungszwecke (Diätfuttermittel) zu bezeichnen.
 2 Ein Diätfuttermittel darf als solches nur in Verkehr gebracht werden, wenn der
-
 vorgesehene Verwendungszweck in der Liste der vorgesehenen Verwendungszwecke aufgenommen wurde und es die wichtigsten Ernährungsmerkmale des entsprechenden besonderen Ernährungszwecks gemäss der genannten Liste erfüllt.
 3 Neue Verwendungszwecke und deren besonderen Ernährungsmerkmale nimmt das
 
@@ -647,9 +643,7 @@ c.
 das Einzelfuttermittel oder Mischfuttermittel keine schädlichen Auswirkungen auf die Gesundheit von Mensch oder Tier, auf die Umwelt oder das
 Wohlbefinden der Tiere hat.
 
-4 Bei Anpassungen der Liste der Verwendungszwecke für Diätfuttermittel berück-
-
-sichtigt das WBF die entsprechende Liste der Europäischen Union (EU).
+4 Bei Anpassungen der Liste der Verwendungszwecke für Diätfuttermittel berücksichtigt das WBF die entsprechende Liste der Europäischen Union (EU).
 
 4. Abschnitt: Kennzeichnung, Aufmachung und Verpackung
 Art. 12
@@ -684,7 +678,6 @@ die Kennzeichnung nach dem Katalog der Einzelfuttermittel nach Artikel 9.
 
 ckungen oder Behältnissen in Verkehr gebracht werden, ist ein Begleitpapier beizufügen, das alle vorgeschriebenen Kennzeichnungsangaben enthält.
 3 Wird ein Einzel-, Misch- oder Diätfuttermittel über ein Fernkommunikationsmittel
-
 zum Verkauf angeboten, so müssen die in diesem Kapitel vorgeschriebenen Kennzeichnungsangaben, mit Ausnahme der Haltbarkeitsangaben und der Angaben nach
 Artikel 15 Absatz 1 Buchstaben b, d und e, auf dem Material, auf das sich das Versandgeschäft stützt, erscheinen oder auf eine andere angemessene Weise vor dem
 Abschluss eines Vertrags bekannt gegeben werden. Die Angaben über die Haltbarkeit und die Angaben nach Artikel 15 Absatz 1 Buchstaben b, d und e müssen spätestens zum Zeitpunkt der Futtermittellieferung gemacht werden.
@@ -727,10 +720,10 @@ lesbarer und unauslöschlicher Weise in mindestens einer der Amtssprachen anzubr
 Landwirtschaftliche Produktion
 
 2 Die Kennzeichnungsangaben müssen leicht erkennbar sein und dürfen nicht durch
-
 andere Informationen verdeckt werden. Sie sind in einer Farbe, Schriftart und
 -grösse anzubringen, durch die kein Teil der Informationen verdeckt oder betont
 wird, es sei denn, es werden Sicherheitshinweise hervorgehoben.
+
 Art. 15
 
 Allgemeine Kennzeichnungsanforderungen
@@ -783,9 +776,8 @@ Art. 16
 Ausnahmen und freiwillige Angaben
 
 1 Das WBF legt die Ausnahmen für die Kennzeichnung fest.
-2 Es regelt, welche zusätzlichen Kennzeichnungen und Angaben bei Einzel-, Misch-
+2 Es regelt, welche zusätzlichen Kennzeichnungen und Angaben bei Einzel-, Mischund Diätfuttermitteln gemacht werden dürfen.
 
-und Diätfuttermitteln gemacht werden dürfen.
 Art. 17
 
 Verpackung
@@ -802,9 +794,8 @@ Futtermittel-Verordnung
 
 sind so zu verschliessen, dass der Verschluss beim Öffnen beschädigt wird und nicht
 wieder verwendet werden kann.
-2 Die folgenden Einzel-, Misch- und Diätfuttermittel dürfen lose oder in nicht ver-
+2 Die folgenden Einzel-, Misch- und Diätfuttermittel dürfen lose oder in nicht verschlossenen Verpackungen oder Behältnissen in Verkehr gebracht werden:
 
-schlossenen Verpackungen oder Behältnissen in Verkehr gebracht werden:
 a.
 
 Einzelfuttermittel ohne besonderen Ernährungszweck;
@@ -866,18 +857,14 @@ verarbeitet werden, wenn sie zugelassen sind.
 
 Landwirtschaftliche Produktion
 
-1bis Für
-
-das Inverkehrbringen von Futtermittelzusatzstoffen und Vormischungen,
+1bis Für das Inverkehrbringen von Futtermittelzusatzstoffen und Vormischungen,
 deren Entwicklung auf genutzten genetischen Ressourcen oder auf sich darauf
 beziehendem traditionellem Wissen basiert, bleiben die Bestimmungen der NagoyaVerordnung vom 11. Dezember 201517 vorbehalten.18
-
 2 Mischungen von Futtermittelzusatzstoffen dürfen an die Endverwenderin verkauft
 
 werden, wenn die in der Zulassung für jeden einzelnen Futtermittelzusatzstoff festgelegten Verwendungsbedingungen eingehalten werden.
-3 Das WBF legt die allgemeinen Voraussetzungen für die Verwendung von Futter-
+3 Das WBF legt die allgemeinen Voraussetzungen für die Verwendung von Futtermittelzusatzstoffen und Vormischungen fest.
 
-mittelzusatzstoffen und Vormischungen fest.
 Art. 20
 
 Liste der zugelassenen Futtermittelzusatzstoffe
@@ -887,7 +874,6 @@ Liste der zugelassenen Futtermittelzusatzstoffe
 Aufnahme in die Liste der Futtermittelzusatzstoffe vom WBF zugelassen. Das WBF
 berücksichtigt dabei die Entscheide der EU.
 2 Das WBF nimmt neue Futtermittelzusatzstoffe selbst oder auf ein entsprechendes
-
 Begehren hin in die Liste auf.
 3 Es kann die Einfuhr, das Inverkehrbringen und die Verwendung der Futtermittel-
 
@@ -940,9 +926,9 @@ Futtermittel-Verordnung
 916.307
 
 3 Tiere, die bewilligte Futtermittelzusatzstoffe nach Absatz 1 aufgenommen haben,
-
 dürfen nur dann der Gewinnung von Lebensmitteln dienen, wenn das BLW bestätigt
 hat, dass sich der Futtermittelzusatzstoff nicht schädlich auf die menschliche Gesundheit auswirkt.
+
 Art. 22
 
 Bewilligte Futtermittelzusatzstoffe
@@ -979,7 +965,6 @@ erfüllt sind und bewiesen ist, dass die Verwendung des Futtermittelzusatzstoffe
 den Schutz von Tieren unentbehrlich ist; bei der Beurteilung stützt sich das BLW
 auf allgemein bekannte Tatsachen und Angaben.
 2 Die Einfuhr, das Inverkehrbringen und die Verwendung von begrenzten Mengen
-
 an Mischfuttermitteln für Heimtiere, die in der Schweiz nicht zugelassene, in der EU
 jedoch bewilligte Futtermittelzusatzstoffe nach Artikel 25 Absatz 1 Buchstaben a–e
 enthalten, können vom BLW von Fall zu Fall bewilligt werden.22
@@ -1098,25 +1083,23 @@ Kategorie 5: Kokzidiostatika und Histomonostatika.
 2 Innerhalb der Kategorien nach Absatz 1 werden die Futtermittelzusatzstoffe einer
 
 oder mehreren Funktionsgruppen entsprechend der vom WBF erstellten Nomenklatur zugeordnet.
-3 Soweit es aufgrund des Fortschritts der technischen Erkenntnisse oder der wissen-
-
-schaftlichen Entwicklungen erforderlich ist, legt das WBF weitere Kategorien und
+3 Soweit es aufgrund des Fortschritts der technischen Erkenntnisse oder der wissenschaftlichen Entwicklungen erforderlich ist, legt das WBF weitere Kategorien und
 Funktionsgruppen für Futtermittelzusatzstoffe fest.
+
 Art. 26
 
 Begehren und Gesuche
 
 1 Begehren und Gesuche sind an das BLW zu richten.
 2 Begehren um Aufnahme eines Futtermittelzusatzstoffs in die Liste nach Artikel 20
-
 können von Personen oder Firmen mit Wohn- oder Geschäftssitz oder Zweigniederlassung in der Schweiz gestellt werden.
 3 Gesuche um Bewilligungen nach Artikel 22 können von Personen oder Firmen mit
 
 Wohn- oder Geschäftssitz oder Zweigniederlassung in der Schweiz eingereicht
 werden, es sei denn, dass durch ein Abkommen vereinbart ist, dass diese Anforderung keine Anwendung findet.
 4 Genügt das Begehren oder das Gesuch den Anforderungen nicht, so räumt das
-
 BLW eine Frist zur Ergänzung ein. Werden die erforderlichen Angaben nicht innerhalb dieser Frist geliefert, so wird auf das Begehren oder das Gesuch nicht eingetreten.
+
 Art. 27
 
 Einzureichende Unterlagen
@@ -1231,10 +1214,9 @@ vor und stellt sie beim BLW einen Antrag mit den entsprechenden Informationen, s
 prüft das BLW die neuen Elemente und ändert die bestehende Bewilligung aufgrund
 seiner Prüfung ab.
 5 Widerruft das BLW eine Zulassung und betreffen die Gründe für den Widerruf
-
 nicht eine als unannehmbar erachtete, potenziell gefährliche Wirkung, so kann es
 eine Frist für die Entsorgung, die Lagerung und das Inverkehrbringen der Lagerbestände gewähren.
-6 …24
+6 ...24
 
 Art. 31
 
@@ -1367,7 +1349,6 @@ Behältern in Verkehr gebracht werden, die so verschlossen sein müssen, dass de
 Verschluss beim Öffnen beschädigt wird und nicht wieder verwendet werden kann.
 
 6 Das WBF regelt die besonderen Kennzeichnungsvorschriften für Vormischungen
-
 und bestimmte Futtermittelzusatzstoffe.
 
 4. Abschnitt: Vertraulichkeit der Geschäftsgeheimnisse
@@ -1380,7 +1361,6 @@ Vertraulichkeit
 aufgrund der Tatsache vertraulich behandelt werden sollen, dass deren Bekanntgabe
 ihrer oder seiner Wettbewerbsposition erheblich schaden könnte. Es ist eine nachprüfbare Begründung anzugeben.
 2 Das BLW bestimmt nach Rücksprache mit der Person nach Absatz 1, welche
-
 Informationen, mit Ausnahme der Informationen nach Absatz 3, vertraulich behandelt werden, und informiert die Person über seine Entscheidung.
 3 In keinem Fall als vertraulich gelten:
 
@@ -1479,9 +1459,8 @@ dukteverordnung vom 18. Mai 200527.28
 2 Bei Anpassungen der Liste nach Absatz 1 berücksichtigt das WBF jeweils die
 
 Liste der Höchstwerte und der Aktionsgrenzwerte, die in der EU Gültigkeit haben.
-3 Futtermittel, deren Gehalt an unerwünschten Stoffen die Höchstwerte nach Ab-
+3 Futtermittel, deren Gehalt an unerwünschten Stoffen die Höchstwerte nach Absatz 1 überschreiten, dürfen nicht als Futtermittel verwendet oder in Verkehr gebracht werden.
 
-satz 1 überschreiten, dürfen nicht als Futtermittel verwendet oder in Verkehr gebracht werden.
 Art. 37
 
 Verdünnungsverbot und Entgiftung
@@ -1591,9 +1570,8 @@ Aufzeichnungspflicht für Nutztierfuttermittel
 
 für die Rückverfolgbarkeit der Futtermittel relevanten Angaben aufzeichnen.
 2 Das WBF kann Anforderungen an die Aufzeichnungen festlegen.
-3 Die Aufzeichnungen nach Absatz 1 sind während mindestens drei Jahren aufzube-
+3 Die Aufzeichnungen nach Absatz 1 sind während mindestens drei Jahren aufzubewahren und dem BLW auf Verlangen abzugeben.
 
-wahren und dem BLW auf Verlangen abzugeben.
 Art. 44
 
 Gefahrenanalyse und kritische Lenkungspunkte (HACCP)
@@ -1859,8 +1837,8 @@ Befreiung von Besichtigungen vor Ort
 satz 3 von Futtermittelunternehmen durchzuführen, die ausschliesslich als Händler
 tätig sind und die keine Erzeugnisse auf ihrem Betriebsgelände aufbewahren.
 2 Diese Futtermittelunternehmen legen dem BLW eine Erklärung in der verlangten
-
 Form vor, mit der sie bestätigen, dass die von ihnen in Verkehr gebrachten Futtermittel den Bedingungen dieser Verordnung entsprechen.
+
 Art. 54
 
 Verzeichnis der registrierten und zugelassenen Betriebe
@@ -1892,9 +1870,8 @@ Ausarbeitung, Verbreitung und Anwendung von Leitlinien
 
 nationalen Leitlinien für eine gute Verfahrenspraxis im Futtermittelsektor sowie für
 die Anwendung der HACCP-Grundsätze nach Artikel 56.
-2 Die Anwendung der nationalen Leitlinien für eine gute Verfahrenspraxis ist frei-
+2 Die Anwendung der nationalen Leitlinien für eine gute Verfahrenspraxis ist freiwillig.
 
-willig.
 Art. 56
 
 Nationale Leitlinien
@@ -1926,9 +1903,7 @@ c.
 als Leitlinien die ordnungsgemässe Anwendung der Artikel 41, 42 und 44 in
 den betreffenden Sektoren und/oder für die betreffenden Futtermittel gewährleisten.
 
-3 Es kann auf Gesuch hin die Anwendung gemeinschaftlicher Leitlinien genehmi-
-
-gen, die von den Behörden der EU bewilligt wurden, vorausgesetzt, dass diese
+3 Es kann auf Gesuch hin die Anwendung gemeinschaftlicher Leitlinien genehmigen, die von den Behörden der EU bewilligt wurden, vorausgesetzt, dass diese
 Leitlinien vollständig und ungekürzt dem BLW zur Genehmigung unterbreitet
 werden.
 4 Es kann Kodizes für eine gute Kennzeichnungspraxis genehmigen. Dabei werden
@@ -1957,10 +1932,9 @@ Einfuhr von Futtermitteln
 termitteln zugelassen ist, so kann das WBF eine entsprechende Liste der Länder
 erlassen, aus denen Futtermittel, die die Voraussetzungen nach Artikel 7 oder 19
 erfüllen, eingeführt werden können.
-2 Das
-
-BLW kann besondere Bestimmungen für die Kontrolle von eingeführten
+2 Das BLW kann besondere Bestimmungen für die Kontrolle von eingeführten
 Futtermitteln erlassen.
+
 Art. 58
 
 Verstärkte Kontrollen
@@ -2050,21 +2024,20 @@ oder verarbeitet werden, wenn sie nach Artikel 62 zugelassen sind.
 
 der GVO-Futtermittelliste nach Artikel 62 Absatz 1 enthalten sind, können in Verkehr gebracht, verwendet oder verarbeitet werden, wenn sie gemäss Artikel 20–22
 zugelassen sind.
-4 Für das Inverkehrbringen von gentechnisch veränderten Futtermitteln, deren Ent-
-
-wicklung auf genutzten genetischen Ressourcen oder auf sich darauf beziehendem
+4 Für das Inverkehrbringen von gentechnisch veränderten Futtermitteln, deren Entwicklung auf genutzten genetischen Ressourcen oder auf sich darauf beziehendem
 traditionellem Wissen basiert, bleiben die Bestimmungen der Nagoya-Verordnung
 vom 11. Dezember 201534 vorbehalten.35
+
 Art. 62
 
 Zulassung von gentechnisch veränderten Einzelfuttermitteln und
 Futtermittelzusatzstoffen
 
 1 Gentechnisch veränderte Futtermittel werden mit der Aufnahme in die Liste der
-
 gentechnisch veränderten Futtermittel (GVO-Futtermittelliste) vom BLW zugelassen.
-2 Das BLW nimmt gentechnisch veränderte Futtermittel in die GVO-Futtermittelliste auf, wenn sie:
+2 Das BLW nimmt gentechnisch veränderte Futtermittel in die GVO-Futtermittel-
 
+liste auf, wenn sie:
 a.
 
 die Anforderungen nach Artikel 61 Absatz 1 erfüllen;
@@ -2107,8 +2080,8 @@ die neusten wissenschaftlichen Erkenntnisse enthält, aufgrund deren sich eine N
 vermehrungsfähigen gentechnisch veränderten Organismen bestehen oder solche
 enthalten, in die GVO-Futtermittelliste aufnehmen, wenn das ausländische Zulassungsverfahren dem schweizerischen äquivalent ist.38
 5 Das BLW kann nach der Zulassung zusätzliche Daten verlangen und jederzeit die
-
 Zulassung begrenzen oder zurückziehen, wenn wesentliche nachteilige Nebenwirkungen oder Gefahren für Mensch, Tier oder Umwelt vermutet werden oder nachgewiesen sind.
+
 Art. 63
 
 Begehren
@@ -2181,9 +2154,8 @@ f.
 
 die Dokumentation der Vorgaben und Massnahmen nach den Buchstaben a–e.
 
-3 Dem BLW ist auf Verlangen Einsicht in sämtliche Massnahmen der Qualitäts-
+3 Dem BLW ist auf Verlangen Einsicht in sämtliche Massnahmen der Qualitätssicherung zu gewähren.
 
-sicherung zu gewähren.
 Art. 65
 
 Informations- und Buchführungspflichten
@@ -2210,9 +2182,8 @@ als registrierungspflichtiger Betrieb oder registrierungspflichtige Person
 gentechnisch veränderte Futtermittel einführt oder in Verkehr bringt, muss den
 Buchführungspflichten nachkommen.
 
-4 Die Angaben nach den Absätzen 1–3 sind während mindestens fünf Jahren aufzu-
+4 Die Angaben nach den Absätzen 1–3 sind während mindestens fünf Jahren aufzubewahren und dem BLW auf Verlangen zur Einsicht vorzulegen und abzugeben.
 
-bewahren und dem BLW auf Verlangen zur Einsicht vorzulegen und abzugeben.
 Art. 66
 
 Anforderungen an die Kennzeichnung
@@ -2243,10 +2214,10 @@ c.
 Alle in der Bewilligung genannten Merkmale eines gentechnisch veränderten Futtermittels sind anzugeben.
 
 2 Diese Kennzeichnungsanforderungen gelten nicht für Futtermittel, die Material
-
 enthalten, das GVO enthält, aus solchen besteht oder aus solchen hergestellt ist, mit
 einem Anteil, der nicht höher ist als 0,9 Prozent des Futtermittels und der Futtermittelbestandteile, aus denen es zusammengesetzt ist, vorausgesetzt, dieser Anteil ist
 unbeabsichtigt oder technisch nicht zu vermeiden.
+
 Art. 67
 
 Unbeabsichtigte oder technisch unvermeidbare Verunreinigungen
@@ -2324,9 +2295,7 @@ e.
 sie oder er die nötigen Angaben liefert, damit überprüft werden kann, ob die
 Bedingungen nach den Buchstaben a–d erfüllt sind.
 
-3 Das
-
-BLW legt die erlaubten Toleranzen für Spuren gentechnisch veränderter
+3 Das BLW legt die erlaubten Toleranzen für Spuren gentechnisch veränderter
 Organismen fest, deren Zulassung aufgehoben wurde.
 
 7. Kapitel: Vollzug
@@ -2340,9 +2309,8 @@ zugesicherten Nährstoffgehalt fest.
 2 Es kann Probenahme- und Analysevorschriften erlassen.
 3 Es bestimmt die Methode zur Berechnung des Nährwertes von Mischfuttermitteln.
 4 Es kann Anforderungen an den Transport von Futtermitteln festlegen.
-5 Es kann, soweit die Lebensmittel- und Futtermittelsicherheit es erfordert, bestim-
+5 Es kann, soweit die Lebensmittel- und Futtermittelsicherheit es erfordert, bestimmen, welche Analysen die Betriebe durchführen müssen.43
 
-men, welche Analysen die Betriebe durchführen müssen.43
 Art. 70
 
 Kompetenzen des BLW
@@ -2351,11 +2319,8 @@ Kompetenzen des BLW
 
 insbesondere die Futtermittelzusatzstoffe und die Ernährungszwecke für Diätfuttermittel und kontrolliert die Futtermittel sowie die Unternehmen auf allen Stufen der
 Produktion, der Verarbeitung und des Vertriebs der Futtermittel.
-2 Das BLW kann Weisungen zur Abgrenzung von Einzelfuttermitteln, Futtermittel-
-
-zusatzstoffen und anderen Erzeugnissen wie Tierarzneimitteln erlassen. Es berücksichtigt dabei die entsprechenden Entscheidungen der EU.
+2 Das BLW kann Weisungen zur Abgrenzung von Einzelfuttermitteln, Futtermittelzusatzstoffen und anderen Erzeugnissen wie Tierarzneimitteln erlassen. Es berücksichtigt dabei die entsprechenden Entscheidungen der EU.
 3 Es kann Proben nehmen oder einfordern und sie untersuchen oder untersuchen
-
 lassen.
 4 Es kann jährlich pro Produkt eine Probe oder mehrere Proben untersuchen oder
 
@@ -2381,15 +2346,14 @@ kontrollierten Futtermittel gewinnen, herstellen, einführen, neu verpacken, ver
 6 Das BLW kann die Anhänge der Futtermittelbuch-Verordnung vom 26. Oktober
 
 201144 an Änderungen des europäischen Rechts anpassen, sofern diese von beschränkter Tragweite sind.
-7 …45
-8 Im Falle einer Dringlichkeit in Bezug auf die menschliche Gesundheit, die Tier-
-
-gesundheit oder den Umweltschutz und vorbehaltlich der Bestimmungen über das
+7 ...45
+8 Im Falle einer Dringlichkeit in Bezug auf die menschliche Gesundheit, die Tiergesundheit oder den Umweltschutz und vorbehaltlich der Bestimmungen über das
 geistige Eigentum kann das BLW dem Käufer Informationen übermitteln, die bei
 ihm gemäss Absatz 1 vorhanden sind, nachdem es nach Abwägung der entsprechenden legitimen Interessen der Hersteller und der Käufer zu dem Schluss kommt, dass
 eine solche Übermittlung von Informationen gerechtfertigt ist. Gegebenenfalls
 übermittelt das BLW diese Informationen vorbehaltlich der Unterzeichnung einer
 Vertraulichkeitsklausel durch den Käufer.
+
 Art. 71
 
 Anforderungen an die Futtermittelkontrolle
@@ -2450,9 +2414,9 @@ g.
 geeignete und korrekt instand gehaltene Anlagen und Ausrüstungen zur Verfügung stehen, dank denen die amtlichen Futtermittelkontrollen wirksam
 und effizient durchgeführt werden können.
 
-2bis Die Mindesthäufigkeit der Prozesskontrollen in den Betrieben ist im 3. Abschnitt
-der Verordnung vom 16. Dezember 201647 über den nationalen Kontrollplan der
-Lebensmittelkette und Gebrauchsgegenstände festgelegt.48
+2bis Die Kontrollen richten sich nach der Verordnung vom 27. Mai 202047 über den
+
+mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände.48
 3 Es nimmt interne Audits vor oder veranlasst externe Audits und trifft unter Be-
 
 rücksichtigung der Ergebnisse die entsprechenden Massnahmen um sicherzustellen,
@@ -2474,9 +2438,7 @@ Zusammenarbeit der Behörden
 
 gebunden, so können die Zollorgane Massnahmen nach Anweisungen der amtlichen
 Futtermittelkontrolle treffen.
-3 Beim Vollzug von Vorschriften über Futtermittel, die aus gentechnisch veränder-
-
-ten Organismen bestehen oder solche enthalten, leitet und koordiniert das BLW das
+3 Beim Vollzug von Vorschriften über Futtermittel, die aus gentechnisch veränderten Organismen bestehen oder solche enthalten, leitet und koordiniert das BLW das
 Verfahren unter Beizug des Bundesamtes für Umwelt (BAFU) und des Bundesamtes
 für Lebensmittelsicherheit und Veterinärwesen (BLV)49. Das BLW entscheidet mit
 Zustimmung des BAFU und des BLV.
@@ -2484,12 +2446,7 @@ Zustimmung des BAFU und des BLV.
 
 mittel richtet sich die Mitwirkung des BAFU nach den Artikeln 62a und 62b des
 Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 199750.
-Art. 74
 
-Anhörung des Schweizerischen Heilmittelinstituts
-
-Das Schweizerische Heilmittelinstitut ist als beratendes Organ in Fragen der Abgrenzung Einzelfuttermittel und Futtermittelzusatzstoffe von Tierarzneimitteln
-anzuhören.
 47
 48
 
@@ -2498,8 +2455,10 @@ anzuhören.
 50
 
 SR 817.032
-Eingefügt durch Anhang 3 Ziff. 6 der V vom 16. Dez. 2016 über den nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände, in Kraft seit 1. Mai 2017
-(AS 2017 339).
+Eingefügt durch Anhang 3 Ziff. 6 der V vom 16. Dez. 2016 über den nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände (AS 2017 339). Fassung
+gemäss Anhang 4 Ziff. 6 der V vom 27. Mai 2020 über den mehrjährigen nationalen
+Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände, in Kraft seit
+1. Juli 2020 (AS 2020 2441).
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2014 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 SR 172.010
@@ -2507,9 +2466,15 @@ SR 172.010
 37
 
 916.307
-Art. 75
+Art. 74
 
 Landwirtschaftliche Produktion
+
+Anhörung des Schweizerischen Heilmittelinstituts
+
+Das Schweizerische Heilmittelinstitut ist als beratendes Organ in Fragen der Abgrenzung Einzelfuttermittel und Futtermittelzusatzstoffe von Tierarzneimitteln
+anzuhören.
+Art. 75
 
 Zusammenarbeit mit Kontrollstellen
 
@@ -2549,16 +2514,6 @@ Art. 77
 Aufhebung bisherigen Rechts
 
 Die Futtermittelverordnung vom 26. Mai 199952 wird aufgehoben.
-Art. 78
-
-Übergangsbestimmungen
-
-1 Die vor dem Inkrafttreten dieser Verordnung erteilten Bewilligungen für Futtermit-
-
-telzusatzstoffe bleiben gültig.
-2 Die vor dem Inkrafttreten dieser Verordnung erfolgten Betriebsregistrierungen und
-
--zulassungen bleiben gültig.
 
 51
 
@@ -2575,11 +2530,21 @@ Ziff. 14, 2009 2599, 2011 2405]
 
 Futtermittel-Verordnung
 
+Art. 78
+
 916.307
 
-3 Futtermittel dürfen bis zum 31. Dezember 2012 nach bisherigem Recht gekennzeichnet und verpackt werden. Sie dürfen bis zur Erschöpfung der Bestände in
-Verkehr gebracht werden.
+Übergangsbestimmungen
 
+1 Die vor dem Inkrafttreten dieser Verordnung erteilten Bewilligungen für Futtermit-
+
+telzusatzstoffe bleiben gültig.
+2 Die vor dem Inkrafttreten dieser Verordnung erfolgten Betriebsregistrierungen und
+-zulassungen bleiben gültig.
+3 Futtermittel dürfen bis zum 31. Dezember 2012 nach bisherigem Recht gekenn-
+
+zeichnet und verpackt werden. Sie dürfen bis zur Erschöpfung der Bestände in
+Verkehr gebracht werden.
 Art. 79
 
 Inkrafttreten
