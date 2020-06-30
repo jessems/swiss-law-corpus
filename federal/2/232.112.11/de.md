@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/709"
 title: "Verordnung des WBF vom 15. November 2016 über die Verwendung von schweizerischen Herkunftsangaben für Lebensmittel (HasLV-WBF)"
 short: "HasLV-WBF"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/709/20200101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-709-20200101-de-pdf-a.pdf"
+version: "2020-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/709/20200701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-709-20200701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Herkunftsangaben für Lebensmittel
 232.112.11
 
 (HasLV-WBF)
-vom 15. November 2016 (Stand am 1. Januar 2020)
+vom 15. November 2016 (Stand am 1. Juli 2020)
 
 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF),
 gestützt auf die Artikel 8 und 9 Absatz 1 der Verordnung vom 2. September 20151
@@ -70,7 +70,7 @@ BioNach der Bio-Verordnung vom 22. September 19973 produWeisszucker aus zierter 
 Zuckerrüben
 Für die Verwendung in nach der Bio-Verordnung produzierten Produkten.
 
-31.12.2020
+31.12.2022
 
 CalciumTrockensubstanz: 94 %;
 Kaseinat-Pulver Protein: 90 %;
@@ -88,7 +88,7 @@ Kleinkinder gemäss 2. Kapitel 3. Abschnitt der Verordnung
 des EDI vom 16. Dezember 20165 über Lebensmittel
 für Personen mit besonderem Ernährungsbedarf (VLBE).
 
-31.12.2020
+31.12.2021
 
 Fruchtkonzentrate aus Aprikosen, Brombeeren, Erdbeeren,
 Kirschen,
@@ -140,8 +140,8 @@ in Feingebäck.
 31.12.2021
 
 Fassung gemäss Ziff. I der V des WBF vom 1. Juni 2018 (AS 2018 2335). Bereinigt
-gemäss Ziff. I der V des WBF vom 7. Nov. 2018 (AS 2018 4321) und vom
-19. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4299).
+gemäss Ziff. I der V des WBF vom 7. Nov. 2018 (AS 2018 4321), vom 19. Nov. 2019
+(AS 2019 4299) und vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2121).
 SR 910.18
 SR 817.022.15
 SR 817.022.104
@@ -276,21 +276,26 @@ der Ausnahme
 Laktose für
 Speziallebensmittel
 
-Wasserfreie Laktose in der Trockenmasse: mind. 99 % m/m; 31.12.2020
-Gehalt an Pestizidrückständen gemäss den Anhänge 2, 3 und
-4 der Verordnung des EDI vom 16. Dezember 20169 über die
-Höchstgehalte für Pestizidrückstände in oder auf Erzeugnissen pflanzlicher und tierischer Herkunft (VPRH) und gemäss
-Art. 22 der Verordnung des EDI vom 16. Dezember 201610
-über Lebensmittel für Personen mit besonderem Ernährungsbedarf (VLBE);
+Wasserfreie Laktose in der Trockenmasse: mind. 99 % m/m; 31.12.2022
+Gehalt an Pestizidrückständen gemäss den Anhängen 2, 3
+und 4 der Verordnung des EDI vom 16. Dezember 20169
+über die Höchstgehalte für Pestizidrückstände in oder auf
+Erzeugnissen pflanzlicher und tierischer Herkunft (VPRH)
+und gemäss Art. 22 der Verordnung des EDI vom 16. Dezember 2016 über Lebensmittel für Personen mit besonderem
+Ernährungsbedarf (VLBE);
 Melamin-Höchstgehalt: 1 mg/kg;
 Blei-Höchstgehalt: 0,05 mg/kg Pulver;
 Mikrobiologische Parameter: gemäss Anhang 1 und Art. 69
 Abs. 3 der Hygieneverordnung EDI vom 16. Dezember
-201611 (HyV);
+201610 (HyV);
 Für die Verwendung in Lebensmitteln für Personen mit
 besonderem Ernährungsbedarf gemäss VLBE bzw. gemäss
-ausländischem Recht sowie in Speziallebensmitteln mit
-gesetzlich festgelegten Nährwertprofilen nach der Verordnung des EDI vom 23. November 200512 über Speziallebensmittel.
+ausländischem Recht.
+Für die Verwendung in Speziallebensmitteln mit gesetzlich
+31.12.2021
+festgelegten Nährwertprofilen nach der Verordnung des EDI
+11
+vom 23. November 2005 über Speziallebensmittel.
 
 Mandelkaramell- Hauchdünne Mandelkaramellplättchen auf Basis von Zucker
 plättchen, hauch- und Mandeln. Leichtes Röstaroma, schmeckt nach Mandel
@@ -301,7 +306,7 @@ Schokoladeprodukten.
 31.12.2021
 
 Molkenproteinkonzentrat
-mind. 43%
+mind. 43 %
 Proteingehalt
 
 Protein (N x 6,38): 45–92 % in der Trockenmasse;
@@ -314,12 +319,9 @@ besondere mikrobiologische Anforderungen: gemäss Art. 69
 Abs. 3 HyV;
 Für die Verwendung in Säuglingsanfangs- und Folgenahrung
 und diätetischen Lebensmitteln für besondere medizinische
-Zwecke gemäss VLBE bzw. gemäss ausländischem Recht
-sowie in Speziallebensmitteln mit gesetzlich festgelegten
-Nährwertprofilen nach der Verordnung des EDI vom 23.
-November 2005 über Speziallebensmittel.
+Zwecke gemäss VLBE bzw. gemäss ausländischem Recht.
 
-31.12.2020
+31.12.2022
 
 MolkenproteinPulver, 50 %
 Proteingehalt,
@@ -337,15 +339,13 @@ Käsezubereitungen.
 9
 10
 11
-12
 
 4
 
 SR 817.021.23
-SR 817.022.104
 SR 817.024.1
-AS 2005 5953, 2006 4919, 2007 1065, 2008 961 6035, 2009 1997, 2010 973 4615, 2011
-6253, 2013 4919, 2014 405
+AS 2005 5953, 2006 4919, 2007 1065, 2008 961 6035, 2009 1997, 2010 973 4615,
+2011 6253, 2013 4919, 2014 405
 
 Verwendung von schweizerischen Herkunftsangaben für Lebensmittel.
 V des WBF
@@ -365,19 +365,18 @@ Proteingehalt,
 demineralisiert
 
 Protein (N x 6,38): mind. 10–13 %;
-31.12.2020
+31.12.2022
 Laktose: 80–90 %;
 Fett: < 1,5 %;
 Asche 0,6–3,0 %;
 Anforderungen bezüglich Pestizidrückstände: gemäss Art. 22
 Abs. 4 VLBE;
 Anforderungen bezüglich anderer Kontaminanten: MelaminHöchstgehalt: 1 mg/kg, Blei-Höchstgehalt: 0,05 mg/kg;
-besondere mikrobiologische Parameter: gemäss Art. 69 Abs.
-3 HyV.
+besondere mikrobiologische Parameter: gemäss Art. 69
+Abs. 3 HyV.
 Für die Verwendung in Säuglingsanfangs- und Folgenahrung
 gemäss 2. Kap. Abschnitte 1 und 2 VLBE bzw. gemäss
-ausländischem Recht sowie in Speziallebensmitteln mit
-gesetzlich festgelegten Nährwertprofilen gemäss der Verordnung des EDI vom 23. November 2005 über Speziallebensmittel.
+ausländischem Recht.
 
 NatriumNatrium-Kaseinat sprühgetrocknet;
 Kaseinat-Pulver Protein: mind. 93 %;
@@ -393,7 +392,7 @@ und andere Beikost für Säuglinge und Kleinkinder.
 Für die Verwendung in Getreidebeikost für Säuglinge und
 Kleinkinder gemäss 2. Kapitel 3. Abschnitt VLBE.
 
-31.12.2020
+31.12.2021
 
 Schwarze
 Johannisbeeren,
@@ -432,7 +431,7 @@ und andere Beikost für Säuglinge und Kleinkinder.
 Für die Verwendung in Getreidebeikost für Säuglinge und
 Kleinkinder gemäss 2. Kapitel 3. Abschnitt VLBE.
 
-31.12.2020
+31.12.2021
 
 Weichweizen
 mit hohem
@@ -451,34 +450,20 @@ Für die Verwendung in Backwaren.
 
 31.12.2020
 
+Weizenstärke
+
+Native Weizenstärke;
+Für die Verwendung in Füllungen und Teig.
+
+31.12.2022
+
 5
 
 232.112.11
 
 Gewerblicher Rechtsschutz
 
-Naturprodukte
-
-Spezifikation
-
-Befristung
-der Ausnahme
-
-Weizenstärke
-
-Native Weizenstärke;
-Für die Verwendung in Füllungen und Teig.
-
-31.12.2020
-
-6
-
-Verwendung von schweizerischen Herkunftsangaben für Lebensmittel.
-V des WBF
-
-232.112.11
-
-Anhang 213
+Anhang 212
 (Art. 2)
 
 Für bestimmte Verwendungszwecke in der Schweiz nicht
@@ -549,7 +534,7 @@ Lebensmitteln für besondere medizinische
 Zwecke gemäss 2. und 3.
 Kap. der Verordnung des
 EDI vom 16. Dezember
-201614 über Lebensmittel für Personen mit
+201613 über Lebensmittel für Personen mit
 besonderem Ernährungsbedarf (VLBE) bzw.
 gemäss entsprechendem
 ausländischem Recht
@@ -560,17 +545,20 @@ Galactooligosaccharide: >
 Gehalt an Rückständen: gemäss
 den Anhänge 2, 3 und 4 der
 Verordnung des EDI vom 16.
-Dezember 201615 über die
+Dezember 201614 über die
 Höchstgehalte für Pestizidrückstände in oder auf Erzeugnissen
 pflanzlicher und tierischer Herkunft (VPRH) und gemäss Art. 22
 VLBE;
 Mikrobiologische Parameter:
 gemäss Anhang 1 der Hygieneverordnung EDI vom 16. Dezember
-201616 (HyV).
+201615 (HyV).
 
+12
 13
 14
 15
+
+6
 
 31.12.2022
 
@@ -578,21 +566,24 @@ Fassung gemäss Ziff. I der V des WBF vom 1. Juni 2018, in Kraft seit 1. Jan. 20
 (AS 2018 2335).
 SR 817.022.104
 SR 817.021.23
+SR 817.024.1
 
-7
+Verwendung von schweizerischen Herkunftsangaben für Lebensmittel.
+V des WBF
 
 232.112.11
-
-Gewerblicher Rechtsschutz
 
 Naturprodukt
 
 Verwendungszweck
 
+Befristung
+der Ausnahme
+
 Honig
 
 Zur industriellen Verar- Honig gemäss Art. 96 der Verordbeitung in Lebensmitteln nung des EDI vom 16. Dezember
-201617 über Lebensmittel tierischer Herkunft (VLtH);
+201616 über Lebensmittel tierischer Herkunft (VLtH);
 Homogen in der Konsistenz und
 im Geschmack;
 Industrielle Verarbeitbarkeit,
@@ -683,22 +674,16 @@ GVO-frei.
 31.12.2022
 
 16
-17
-
-8
-
-SR 817.024.1
-SR 817.022.108
 
 Technische Anforderungen
 
-Befristung
-der Ausnahme
+SR 817.022.108
 
-Verwendung von schweizerischen Herkunftsangaben für Lebensmittel.
-V des WBF
+7
 
 232.112.11
+
+Gewerblicher Rechtsschutz
 
 Naturprodukt
 
@@ -725,10 +710,4 @@ Lebensmitteln.
 
 31.12.2022
 
-9
-
-232.112.11
-
-10
-
-Gewerblicher Rechtsschutz
+8
