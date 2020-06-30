@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "911.600"
 title: "Waldgesetz Basel-Stadt"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/911.600/versions/4029/show_as_json"
+version: "2020-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/911.600/versions/4929/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3030"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Waldgesetz Basel-Stadt
 
 (WaG BS)
 
-Vom 16. Februar 2000 (Stand 1. Januar 2008)
+Vom 16. Februar 2000 (Stand 1. Juli 2020)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -301,7 +301,7 @@ erlässt folgendes Gesetz:
 
 ###### § 37 Widerhandlung und Strafverfolgung
 
-<sup>1</sup> Wer diesem Gesetz oder seinen Ausführungsbestimmungen zuwiderhandelt, unterliegt den Strafbestimmungen des kantonalen Übertretungsstrafgesetzes.
+<sup>1</sup> Wer den Vorschriften dieses Gesetzes oder seiner Ausführungsbestimmungen oder den gestützt darauf erlassenen Vorschriften und Anordnungen der zuständigen Behörden zuwiderhandelt, wird mit Busse bestraft. \*
 
 <sup>2</sup> Die Revierförsterinnen und Revierförster, die Kreisforstingenieurin oder der Kreisforstingenieur sowie die Kantonsforstingenieurin oder der Kantonsforstingenieur haben polizeiliche Befugnisse. Sie sind verpflichtet, Widerhandlungen gegen das Waldrecht nachzugehen, Verdächtige anzuhalten und gegebenenfalls Strafanzeige einzureichen.
 
@@ -334,6 +334,7 @@ KB 19.02.2000
 |---|---|---|---|---|
 | 16.02.2000 | 01.01.2002 | Erlass | Erstfassung | KB 19.02.2000 |
 | 07.11.2007 | 01.01.2008 | § 29 Abs. 4 | eingefügt | - |
+| 13.02.2019 | 01.07.2020 | § 37 Abs. 1 | geändert | KB 16.02.2019 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -341,6 +342,7 @@ KB 19.02.2000
 |---|---|---|---|---|
 | Erlass | 16.02.2000 | 01.01.2002 | Erstfassung | KB 19.02.2000 |
 | § 29 Abs. 4 | 07.11.2007 | 01.01.2008 | eingefügt | - |
+| § 37 Abs. 1 | 13.02.2019 | 01.07.2020 | geändert | KB 16.02.2019 |
 
 [^1]: SR 921.0.
 [^2]: SR 921.01.
