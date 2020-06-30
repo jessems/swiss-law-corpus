@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "510.100"
 title: "Gesetz betreffend die Kantonspolizei des Kantons Basel-Stadt"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/510.100/versions/4736/show_as_json"
+version: "2020-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/510.100/versions/4917/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3434"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz betreffend die Kantonspolizei des Kantons Basel-Stadt
 
 (Polizeigesetz, PolG[^1])
 
-Vom 13. November 1996 (Stand 1. Januar 2020)
+Vom 13. November 1996 (Stand 1. Juli 2020)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -455,6 +455,8 @@ unabhängig davon, ob die gefährdende Person und die gefährdete Person den sel
 - 2. Einsätze zur Wiederherstellung oder Aufrechterhaltung der öffentlichen Sicherheit und Ordnung, insbesondere durch Polizeikräfte, Feuerwehr oder Rettungsdienste, behindern;
 - 3. die Kantonspolizei an der Durchsetzung vollstreckbarer Anordnungen hindern.
 
+<sup>2</sup> Sie kann Anwerbende von einzelnen Orten oder generell wegweisen, wenn Anzeichen dafür bestehen, dass bei der Anwerbung widerrechtliche, namentlich täuschende oder unlautere Methoden angewendet, oder Passantinnen und Passanten in unzumutbarer Weise belästigt werden. \*
+
 ###### § 42a \* Befristeter Platzverweis
 
 <sup>1</sup> Die Kantonspolizei kann eine Person von einem bestimmten öffentlichen Ort für höchstens 72 Stunden wegweisen, wenn diese Person
@@ -694,6 +696,8 @@ sowie bei wiederholter Wegweisung oder im Falle der Missachtung einer Wegweisung
 
 <sup>3</sup> Bewilligungsinhaberinnen und -inhaber haben alles zu unterlassen, was zu Verwechslungen mit Polizeiorganen führen könnte.
 
+<sup>4</sup> Zuwiderhandelnde werden mit Busse bestraft. \*
+
 ###### § 65 Entzug der Bewilligung
 
 <sup>1</sup> Die Kantonspolizei kann die Bewilligung entziehen bzw. aberkennen, wenn
@@ -711,6 +715,18 @@ sowie bei wiederholter Wegweisung oder im Falle der Missachtung einer Wegweisung
 - 2. beträchtlicher Sachschaden entstehen; oder
 - 3. umfangreiche verkehrspolizeiliche Massnahmen erforderlich sein könnten.
 
+<sup>3</sup> Die Polizei kann nicht bewilligte Veranstaltungen jederzeit aufheben. \*
+
+###### § 66a \* Bewilligung für Feuerwerk und Schiessen
+
+<sup>1</sup> Das Abbrennen von pyrotechnischen Gegenständen, namentlich Feuerwerks-, oder Knallkörper, und das Schiessen mit Waffen im Sinne der eidgenössischen Waffengesetzgebung in bewohntem, öffentlichem oder bewohntem, allgemein zugänglichem Gebiet oder an Orten, wo Menschen, Tiere oder Sachen unmittelbar gefährdet sind, bedürfen einer Bewilligung der Kantonspolizei.
+
+<sup>2</sup> Wer ohne die erforderliche Bewilligung pyrotechnische Gegenstände abbrennt oder mit Waffen im Sinne der eidgenössischen Waffengesetzgebung schiesst, wird mit Busse bestraft. Die pyrotechnischen Gegenstände und Waffen können sichergestellt und eingezogen werden.
+
+###### § 66b \* Bewilligung für Lautsprecher
+
+<sup>1</sup> Der Betrieb von Lautsprecheranlagen oder in elektronischen Geräten verbauten Lautsprechern im öffentlichen Raum an Ruhetagen und von 22.00 bis 07.00 Uhr bedarf einer Bewilligung der Kantonspolizei.
+
 ###### § 67 Private Alarmanlagen
 
 <sup>1</sup> Private Sicherungseinrichtungen zur direkten Alarmierung der Kantonspolizei bei Überfällen und Einbrüchen bedürfen einer Bewilligung der Kantonspolizei.
@@ -721,6 +737,10 @@ sowie bei wiederholter Wegweisung oder im Falle der Missachtung einer Wegweisung
 - 2. bei welchen Risiken eine technisch ausgelöste direkte Alarmierung der Kantonspolizei zulässig ist;
 - 3. die Massnahmen bei einer Häufung von Fehlalarmen;
 - 4. die Gebühren.
+
+###### § 67a \* Schliessung von Prostitutionssalons
+
+<sup>1</sup> Die Kantonspolizei kann nach vorgängiger Androhung die Schliessung eines Prostitutionssalons anordnen, wenn durch dessen Betrieb Anwohnerinnen und Anwohner in unzumutbarer Weise belästigt werden. Bei der Interessenabwägung kommt dem Standort des Salons besondere Bedeutung zu.
 
 ###### § 68 Übertragung von polizeilichen Aufgaben
 
@@ -826,6 +846,12 @@ KB 16.11.1996
 | 13.02.2019 | 01.01.2020 | § 37e Abs. 5 | aufgehoben | KB 16.02.2019 |
 | 13.02.2019 | 01.01.2020 | § 37f | eingefügt | KB 16.02.2019 |
 | 13.02.2019 | 01.01.2020 | § 37g | eingefügt | KB 16.02.2019 |
+| 13.02.2019 | 01.07.2020 | § 42 Abs. 2 | eingefügt | KB 16.02.2019 |
+| 13.02.2019 | 01.07.2020 | § 64 Abs. 4 | eingefügt | KB 16.02.2019 |
+| 13.02.2019 | 01.07.2020 | § 66 Abs. 3 | eingefügt | KB 16.02.2019 |
+| 13.02.2019 | 01.07.2020 | § 66a | eingefügt | KB 16.02.2019 |
+| 13.02.2019 | 01.07.2020 | § 66b | eingefügt | KB 16.02.2019 |
+| 13.02.2019 | 01.07.2020 | § 67a | eingefügt | KB 16.02.2019 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -873,10 +899,16 @@ KB 16.11.1996
 | § 37e Abs. 5 | 13.02.2019 | 01.01.2020 | aufgehoben | KB 16.02.2019 |
 | § 37f | 13.02.2019 | 01.01.2020 | eingefügt | KB 16.02.2019 |
 | § 37g | 13.02.2019 | 01.01.2020 | eingefügt | KB 16.02.2019 |
+| § 42 Abs. 2 | 13.02.2019 | 01.07.2020 | eingefügt | KB 16.02.2019 |
 | § 42a | 15.10.2008 | 01.04.2009 | eingefügt | - |
 | § 43a Abs. 1 | 11.11.2009 | 01.05.2010 | eingefügt | - |
 | § 43a Abs. 2 | 11.11.2009 | 01.05.2010 | eingefügt | - |
 | § 43a Abs. 3 | 10.04.2013 | 26.05.2013 | geändert | - |
+| § 64 Abs. 4 | 13.02.2019 | 01.07.2020 | eingefügt | KB 16.02.2019 |
+| § 66 Abs. 3 | 13.02.2019 | 01.07.2020 | eingefügt | KB 16.02.2019 |
+| § 66a | 13.02.2019 | 01.07.2020 | eingefügt | KB 16.02.2019 |
+| § 66b | 13.02.2019 | 01.07.2020 | eingefügt | KB 16.02.2019 |
+| § 67a | 13.02.2019 | 01.07.2020 | eingefügt | KB 16.02.2019 |
 
 [^1]: Titel: Abkürzung redaktionell ergänzt.
 [^2]: § 12 Abs. 2: Diese Ordnung ist aufgehoben. Massgebend sind jetzt die StPO vom 5. 10. 2007 (SR 312.0) und das EG StPO vom 13. 10. 2010 (SG 257.100).
