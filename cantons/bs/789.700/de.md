@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "789.700"
 title: "Baumschutzgesetz"
 lang: "de"
-version: "2009-11-29"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/789.700/versions/4030/show_as_json"
+version: "2020-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/789.700/versions/4926/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3165"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Baumschutzgesetz \*
 
 (BSchG)
 
-Vom 16. Oktober 1980 (Stand 29. November 2009)
+Vom 16. Oktober 1980 (Stand 1. Juli 2020)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -148,7 +148,7 @@ erlässt folgendes Gesetz:
 
 ###### § 23 Strafbestimmung
 
-<sup>1</sup> Wer einen geschützten Baum ohne Bewilligung beseitigt oder beschädigt oder auf andere Weise den Bestimmungen dieses Gesetzes oder dessen Ausführungsvorschriften zuwiderhandelt, wird gemäss kantonalem Übertretungsstrafrecht bestraft.
+<sup>1</sup> Wer den Vorschriften dieses Gesetzes und seiner Ausführungsbestimmungen zuwiderhandelt, namentlich wer einen geschützten Baum ohne Bewilligung beseitigt oder beschädigt, wird mit Busse bestraft. \*
 
 ###### § 24 Ausführungsbestimmungen
 
@@ -192,6 +192,7 @@ KB 18.10.1980
 | 14.10.2009 | 29.11.2009 | § 16 | aufgehoben | - |
 | 14.10.2009 | 29.11.2009 | § 20 | totalrevidiert | - |
 | 14.10.2009 | 29.11.2009 | § 22 | totalrevidiert | - |
+| 13.02.2019 | 01.07.2020 | § 23 Abs. 1 | geändert | KB 16.02.2019 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -208,6 +209,7 @@ KB 18.10.1980
 | § 16 | 14.10.2009 | 29.11.2009 | aufgehoben | - |
 | § 20 | 14.10.2009 | 29.11.2009 | totalrevidiert | - |
 | § 22 | 14.10.2009 | 29.11.2009 | totalrevidiert | - |
+| § 23 Abs. 1 | 13.02.2019 | 01.07.2020 | geändert | KB 16.02.2019 |
 | § 25 | 26.04.1995 | 11.06.1995 | totalrevidiert | - |
 
 [^1]: § 28 Abs. 1: Das Gesetz wurde mit RRB vom 3. 3. 1981 (publiziert am 7. 3. 1981) in Wirksamkeit erklärt.
