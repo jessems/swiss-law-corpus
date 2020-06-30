@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "131.1"
 title: "Dekret zum Gesetz über die Organisation und die Geschäftsführung des Landrats"
 lang: "de"
-version: "2019-07-01"
-source: "https://www.lexfind.ch/tolv/13132/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/188861/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3212"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Dekret
 zum Gesetz über die Organisation und die
 Geschäftsführung des Landrats (Geschäftsordnung des
 Landrats)
-Vom 21. November 1994 (Stand 1. Juli 2019)
+Vom 21. November 1994 (Stand 1. Juli 2020)
 
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 70 Absatz 2 der Kantonsverfassung1),
@@ -865,7 +865,7 @@ eine knappe Darstellung des geltenden Rechtszustandes, wenn dieser
 geändert werden soll;
 d.
 Erörterungen über die rechtlichen Auswirkungen der Vorlage;
-e. * Ausführungen über die finanziellen, volkswirtschaftlichen, gesellschaftlichen und wesentlichen regionalen Auswirkungen der Vorlage;
+e. * Ausführungen über die finanziellen, volkswirtschaftlichen, gesellschaftlichen, ökologischen und wesentlichen regionalen Auswirkungen der Vorlage;
 ebis. * Ausführungen über die finanziellen und die übrigen Auswirkungen der
 Vorlage auf die Gemeinden;
 f.
@@ -873,9 +873,7 @@ einen Hinweis auf die Übereinstimmung oder Nichtübereinstimmung mit
 dem Regierungsprogramm oder mit dem Jahresprogramm;
 g.
 Ausführungen über die Behandlung parlamentarischer Vorstösse.
-*
-h.
-Ausführungen über allfällige Auswirkungen im Informatikbereich.
+h. * Ausführungen über allfällige Auswirkungen im Informatikbereich.
 2
 Vorlagen zu Informatikprojekten müssen Auskunft geben über: *
 a.
@@ -3786,6 +3784,26 @@ Inhalt geändert
 
 GS 2019.046
 
+13.02.2020
+
+01.07.2020
+
+§ 58 Abs. 1, lit. e.
+
+geändert
+
+GS 2020.015
+
+13.02.2020
+
+01.07.2020
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2020.015
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.77
@@ -5326,6 +5344,16 @@ geändert
 
 GS 2018.034
 
+§ 58 Abs. 1, lit. e.
+
+13.02.2020
+
+01.07.2020
+
+geändert
+
+GS 2020.015
+
 § 58 Abs. 1, lit. ebis.
 
 21.06.2007
@@ -5456,16 +5484,6 @@ geändert
 
 GS 2018.061
 
-§ 64 Abs. 2bis
-
-01.12.2005
-
-01.01.2006
-
-eingefügt
-
-GS 35.762
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.77
@@ -5482,6 +5500,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 64 Abs. 2bis
+
+01.12.2005
+
+01.01.2006
+
+eingefügt
+
+GS 35.762
 
 § 65 Abs. 2
 
@@ -5883,16 +5911,6 @@ totalrevidiert
 
 GS 35.762
 
-§ 85 Abs. 2
-
-10.04.2014
-
-01.07.2015
-
-geändert
-
-GS 2014.100
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.77
@@ -5909,6 +5927,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 85 Abs. 2
+
+10.04.2014
+
+01.07.2015
+
+geändert
+
+GS 2014.100
 
 § 85 Abs. 4
 
@@ -6220,14 +6248,24 @@ Inhalt geändert
 
 GS 2019.046
 
+Anhang 1
+
+13.02.2020
+
+01.07.2020
+
+Inhalt geändert
+
+GS 2020.015
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.77
 
 Erlasstitel
 
-Dekret zum Gesetz über die Organisation und die Geschäftsführung des Landrats
-(Geschäftsordnung des Landrats)
+Dekret zum Gesetz über die Organisation und die Geschäftsführung des Landrats (Geschäftsordnung des
+Landrats)
 
 SGS-Nr.
 
@@ -6255,14 +6293,21 @@ In Kraft seit
 
 Bemerkungen
 
+13.02.2020
+
+2020.015
+
+01.07.2020
+
+LRV 2019/589
+
 29.08.2019
 
 2019.046
 
 01.07.2019
 
-LRV 2019-515, Anpassung
-Entschädigungen
+LRV 2019/515
 
 13.09.2018
 
@@ -6270,7 +6315,7 @@ Entschädigungen
 
 01.10.2018
 
-LRV 2018-704, Eintretensdebatte
+LRV 2018/704
 
 17.05.2018
 
@@ -6278,7 +6323,7 @@ LRV 2018-704, Eintretensdebatte
 
 17.05.2018
 
-LRV 2017-327
+LRV 2017/327
 
 01.06.2017
 
@@ -6286,7 +6331,7 @@ LRV 2017-327
 
 01.01.2018
 
-LRV 2015-435 (Rest)
+LRV 2015/435 (Rest)
 
 01.06.2017
 
@@ -6294,7 +6339,7 @@ LRV 2015-435 (Rest)
 
 01.11.2017
 
-LRV 2015-435, §§ 79 und 79a
+LRV 2015/435, §§ 79 und 79a
 
 15.06.2017
 
@@ -6302,7 +6347,7 @@ LRV 2015-435, §§ 79 und 79a
 
 01.07.2017
 
-LRV 2017-135
+LRV 2017/135
 
 08.09.2016
 
@@ -6350,11 +6395,15 @@ LRV 2012/018
 
 01.07.2014
 
+LRV 2013/056
+
 07.02.2013
 
 38.61
 
 01.07.2013
+
+LRV 2013/037
 
 08.03.2012
 
@@ -6362,7 +6411,7 @@ LRV 2012/018
 
 01.01.2013
 
-wg. Kindesschutz; EG ZGB
+LRV 2011/295
 
 28.10.2010
 
@@ -6370,7 +6419,7 @@ wg. Kindesschutz; EG ZGB
 
 01.07.2011
 
-wg. Berichtswesen
+LRV 2010/033
 
 12.03.2009
 
@@ -6378,7 +6427,7 @@ wg. Berichtswesen
 
 01.01.2011
 
-mit EG StPO
+LRV 2008/148
 
 29.01.2009
 
@@ -6386,7 +6435,7 @@ mit EG StPO
 
 01.07.2009
 
-mit Ombudsmangesetz
+LRV 2008/129
 
 10.12.2008
 
