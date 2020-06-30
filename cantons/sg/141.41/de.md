@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "141.41"
 title: "Ermächtigungsverordnung"
 lang: "de"
-version: "2020-06-01"
-source: "https://www.lexfind.ch/tolv/188584/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/189134/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15975"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 141.41
 
 Ermächtigungsverordnung
-vom 4. Januar 2011 (Stand 1. Juni 2020)
+vom 4. Januar 2011 (Stand 1. Juli 2020)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -214,9 +214,9 @@ Anhang 3
 Anhang 3
 Anhang 3
 Anhang 3
+Anhang 3
 Anhang 4
 Anhang 4
-Anhang 5
 Anhang 5
 Anhang 5
 Anhang 5
@@ -300,8 +300,8 @@ Vollzugsbeginn
 2018-001
 2020-030
 2014-020
-2015-042
 2015-041
+2015-042
 2016-001
 2017-023
 2017-046
@@ -310,22 +310,22 @@ Vollzugsbeginn
 2016-025
 2016-056
 2017-046
-2018-001
 2018-017
+2018-001
 2018-052
 2019-002
 2019-020
 2019-036
-2019-048
 2019-047
+2019-048
 2020-017
 2020-028
+2020-054
 2015-020
 2018-001
 2015-019
 2016-055
 2017-023
-2018-001
 
 05.12.2017
 05.12.2017
@@ -351,12 +351,12 @@ Vollzugsbeginn
 18.06.2019
 24.03.2020
 05.05.2020
+23.06.2020
 03.02.2015
 05.12.2017
 27.01.2015
 17.05.2016
 14.03.2017
-05.12.2017
 
 01.01.2018
 01.01.2018
@@ -382,20 +382,22 @@ Vollzugsbeginn
 01.08.2019
 01.06.2020
 16.03.2020
+17.03.2020
 01.01.2015
 01.01.2018
 01.01.2015
 01.06.2016
 01.04.2017
-01.01.2018
 
 141.41
 Bestimmung
+Anhang 5
 Anhang 5
 Anhang 6
 Anhang 6
 Anhang 6
 Anhang 6
+Anhang 7
 Anhang 7
 Anhang 7
 Anhang 7
@@ -423,8 +425,11 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
+2018-001
 2020-020
 2017-033
 2017-046
@@ -436,12 +441,14 @@ nGS-Fundstelle
 2018-001
 2019-036
 2020-004
+2020-043
 2017-017
 2018-001
 2019-089
 2020-042
 
 Erlassdatum
+05.12.2017
 04.04.2020
 16.05.2017
 27.06.2017
@@ -453,12 +460,14 @@ Erlassdatum
 05.12.2017
 16.04.2019
 07.01.2020
+26.05.2020
 13.12.2016
 05.12.2017
 03.12.2019
 19.05.2020
 
 Vollzugsbeginn
+01.01.2018
 08.04.2020
 01.07.2017
 01.10.2017
@@ -470,6 +479,7 @@ Vollzugsbeginn
 01.01.2018
 01.06.2019
 01.01.2020
+01.07.2020
 01.06.2017
 01.01.2018
 01.01.2020
@@ -498,8 +508,6 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 eingefügt
-geändert
-geändert
 
 nGS-Fundstelle
 46–2
@@ -523,8 +531,6 @@ nGS-Fundstelle
 2017-046
 2017-046
 2017-046
-2018-001
-2018-001
 2018-001
 
 * Änderungstabelle - Nach Erlassdatum
@@ -551,8 +557,6 @@ Erlassdatum
 27.06.2017
 27.06.2017
 05.12.2017
-05.12.2017
-05.12.2017
 
 Vollzugsbeginn
 01.02.2011
@@ -576,8 +580,6 @@ Vollzugsbeginn
 01.10.2017
 01.10.2017
 01.10.2017
-01.01.2018
-01.01.2018
 01.01.2018
 
 Bestimmung
@@ -603,16 +605,25 @@ Anhang 2
 Anhang 3
 Anhang 6
 Art. 1, Abs. 3
-Art. 2, Abs. 1
-Art. 2, Abs. 1, a)
 
 5
 
 141.41
-Erlassdatum Vollzugsbeginn Bestimmung
+Erlassdatum
 05.12.2017
+05.12.2017
+05.12.2017
+
+Vollzugsbeginn
 01.01.2018
+01.01.2018
+01.01.2018
+
+Bestimmung
+Art. 2, Abs. 1
+Art. 2, Abs. 1, a)
 Art. 5
+
 05.12.2017
 05.12.2017
 05.12.2017
@@ -650,6 +661,8 @@ Art. 6
 05.05.2020
 05.05.2020
 19.05.2020
+26.05.2020
+23.06.2020
 
 01.01.2018
 01.01.2018
@@ -676,6 +689,8 @@ Art. 6
 01.06.2020
 16.03.2020
 01.06.2020
+01.07.2020
+17.03.2020
 
 Art. 6, Abs. 1
 Art. 6a
@@ -702,16 +717,22 @@ Anhang 5
 Anhang 1
 Anhang 3
 Anhang 8
+Anhang 7
+Anhang 3
 
 6
 
 Änderungstyp
+geändert
+geändert
 Artikeltitel geändert
 geändert
 eingefügt
 Artikeltitel geändert
 geändert
 eingefügt
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -744,8 +765,10 @@ nGS-Fundstelle
 2018-001
 2018-001
 2018-001
-2018-017
 2018-001
+2018-001
+2018-001
+2018-017
 2018-001
 2018-001
 2018-001
@@ -756,8 +779,8 @@ nGS-Fundstelle
 2019-020
 2019-036
 2019-036
-2019-048
 2019-047
+2019-048
 2019-089
 2019-102
 2020-004
@@ -766,6 +789,8 @@ nGS-Fundstelle
 2020-030
 2020-028
 2020-042
+2020-043
+2020-054
 
 141.41
 Anhang
@@ -3633,22 +3658,51 @@ Umschreibung
 
 Grundlage
 
-DI.B.03.0929
-
-Amt für
+DI.B.03.09 29 Amt für
 Soziales
 
 Prüfung von
 Gesuchen,
-Ausrichtung
-Darlehen und
-Rückforderung
+Ausrichtung und
+Ausfallentschädigungen
 
-Art. 6 und Art. 7 der
+Art. 1 Abs. 2
+der Vollzugs­
+verordnung zur
+eidgenössischen
 Verordnung über
-die Finanzierung
-der familienergänzenden Kinderbetreuung im Zusammenhang mit dem
-Coronavirus
+die Abfederung
+der wirtschaftlichen Auswirkungen der Massnahmen zur
+Bekämpfung
+des Coronavirus
+(Covid-19) auf
+die institutionelle
+familienergänzende Kinderbetreuung
+
+Leiterin oder Leiter
+der Abteilung
+Kinder und Jugend
+des Amtes für
+Soziales
+
+DI.B.03.10 30
+
+Rückforderung
+von Ausfallentschädigungen
+
+Art. 4 der Vollzugsverordnung zur
+eidgenössischen
+Verordnung über
+die Abfederung der
+wirtschaft­lichen
+Auswirkungen der
+Massnahmen zur
+Bekämpfung
+des Coronavirus
+(Covid-19) auf
+die institutionelle
+familienergänzende
+Kinderbetreuung
 
 Leiterin oder Leiter
 der Dienststelle
@@ -3656,7 +3710,32 @@ Controlling, IVSE
 und Informatik des
 Amtes für Soziales
 
-DI.B.04 30
+Amt für
+Soziales
+
+29	Geändert durch Abschnitt II der VV zur eidgenössischen V über die Abfederung der wirtschaftlichen Auswirkungen der Massnahmen zur Bekämpfung des Coronavirus (Covid-19) auf die
+institutionelle familienergänzende Kinderbetreuung vom 23. Juni 2020, nGS 2020-054 (sGS
+221.201).
+30	Eingefügt durch Abschnitt II der VV zur eidgenössischen V über die Abfederung der wirtschaftlichen Auswirkungen der Massnahmen zur Bekämpfung des Coronavirus (Covid-19) auf die
+institutionelle familienergänzende Kinderbetreuung vom 23. Juni 2020, nGS 2020-054 (sGS
+221.201).
+
+141.41
+Angelegenheit
+Nr.
+
+Zuständige
+Dienststelle
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Umschreibung
+
+Grundlage
+
+DI.B.04 31
 
 Grundbuchaufsicht
 
@@ -3689,7 +3768,7 @@ Mitarbeiter
 der Abteilung
 Grundbuchaufsicht
 
-DI.B.05 31
+DI.B.05 32
 
 …
 
@@ -3699,7 +3778,7 @@ DI.B.05 31
 
 …
 
-DI.B.05.0132
+DI.B.05.0133
 
 Amt für Kultur
 
@@ -3715,25 +3794,6 @@ zum Planungsund Baugesetz
 Leiterin oder Leiter
 der Abteilung
 Denkmalpflege
-
-29	Eingefügt durch Abschnitt II der V über die Finanzierung der familienergänzenden Kinderbetreuung im Zusammenhang mit dem Coronavirus vom 5. Mai 2020, nGS 2020-028
-(sGS 221.201).
-30	Geändert durch XII. Nachtrag vom 24. März 2020, nGS 2020-017.
-31	Aufgehoben durch Abschnitt II der V über Kantonsbeiträge an unbewegliche Kulturgüter
-vom 19. Juni 2018, nGS 2018-052 (sGS 277.11).
-32	Eingefügt durch VIII. Nachtrag vom 27. Juni 2017, nGS 2017-046.
-
-141.41
-Angelegenheit
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-Nr.
-
-Zuständige
-Dienststelle
 
 DI.B.05.0233
 
@@ -3782,7 +3842,32 @@ Leiterin oder Leiter
 der Abteilung
 Archäologie
 
-DI.B.05.05 35
+31	Geändert durch XII. Nachtrag vom 24. März 2020, nGS 2020-017.
+32	Aufgehoben durch Abschnitt II der V über Kantonsbeiträge an unbewegliche Kulturgüter
+vom 19. Juni 2018, nGS 2018-052 (sGS 277.11).
+33	Eingefügt durch VIII. Nachtrag vom 27. Juni 2017, nGS 2017-046.
+34	Aufgehoben durch Abschnitt II Ziff. 2 der Kulturerbeverordnung vom 18. Juni 2019, nGS
+2019-048 (sGS 277.12).
+35	Eingefügt durch Abschnitt II Ziff. 2 der Kulturerbeverordnung vom 18. Juni 2019, nGS
+2019-048 (sGS 277.12).
+
+141.41
+Angelegenheit
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Nr.
+
+Zuständige
+Dienststelle
+
+Umschreibung
+
+Grundlage
+
+DI.B.05.05 36
 
 Amt für Kultur
 
@@ -3800,7 +3885,7 @@ Leiterin oder Leiter
 der Abteilung
 Archäologie
 
-DI.B.05.06 35
+DI.B.05.06 36
 
 Amt für Kultur
 
@@ -3821,15 +3906,30 @@ Leiterin oder Leiter
 oder Fachperson
 Kulturerbe
 
-Umschreibung
+DI.B.05.0737
 
-Grundlage
+Amt für Kultur
 
-33	Eingefügt durch VIII. Nachtrag vom 27. Juni 2017, nGS 2017-046.
-34	Aufgehoben durch Abschnitt II Ziff. 2 der Kulturerbeverordnung vom 18. Juni 2019, nGS
-2019-048 (sGS 277.12).
-35	Eingefügt durch Abschnitt II Ziff. 2 der Kulturerbeverordnung vom 18. Juni 2019, nGS
-2019-048 (sGS 277.12).
+Massnahmen
+und Entscheide
+betreffend
+Kantonsbeiträge
+
+Art. 13 Abs. 3,
+Art. 15, Art. 16,
+Art. 17, Art. 20,
+Art. 21, Art. 22
+und Art. 23 der
+Kulturförderungsverordnung
+
+Leiterin oder Leiter
+oder Fachperson
+Kulturförderung
+
+36	Eingefügt durch Abschnitt II Ziff. 2 der Kulturerbeverordnung vom 18. Juni 2019, nGS
+2019-048.
+37	Eingefügt durch Abschnitt II der Kulturförderungsverordnung vom 18. Juni 2019, nGS
+2019-047.
 
 141.41
 Anhang
@@ -6900,23 +7000,45 @@ SJD.A.12 3
 
 …
 
-SJD.B.01.014 Migrationsamt
+SJD.A.134
 
-Verfügungen
+Sicherheitsund Justiz­
+departement
+
+Bewilligung von
+Motorfahrzeug­
+rennen
+
+Art. 15 Abs. 1 der
+Einführungsverordnung zum
+eidgenössischen
+Strassenverkehrs­
+gesetz
+
+Leiterin oder Leiter
+der Abteilung
+Verkehrstechnik
+der Kantonspolizei
+
+SJD.B.01.015
+
+Migrationsamt Verfügungen
 betreffend Einreise
 und Aufenthalt
 
-Bundesgesetzgebung über die
-Ausländerinnen
-und Ausländer
+Bundesgesetz
+über die Ausländerinnen und
+Ausländer
+und über die
+Integra­tion
 
 Sachbearbeiterin
 oder
 Sachbearbeiter
 
-SJD.B.01.024 Migrationsamt
+SJD.B.01.026
 
-Verfügungen
+Migrationsamt Verfügungen
 im Asylbereich
 
 Bundesgesetzgebung über die
@@ -6926,33 +7048,30 @@ Sachbearbeiterin
 oder
 Sachbearbeiter
 
-SJD.B.01.034 Migrationsamt
+SJD.B.01.035
 
-Zwangsmassnahmen Art. 73 ff. des
+Migrationsamt Zwangsmassnahmen Art. 73 ff. des
 Bundesgesetzes
-über die
-Ausländerinnen
-und Ausländer
+über die Ausländerinnen und
+Ausländer
+und über die
+Integra­tion
 
-Abteilungsleiterin
-oder
-Abteilungsleiter
+Leiterin
+oder Leiter
+Wegweisung
 
-SJD.B.01.045 Migrationsamt
+SJD.B.01.047
 
-Verfügungen Arrest
+…
 
-Art. 49 der Verordnung über die
-Gefängnisse und
-Vollzugsanstalten
+…
 
-Abteilungsleiterin
-oder
-Abteilungs­leiter
+…
 
-SJD.B.02.014 Kantonspolizei
+SJD.B.02.016
 
-Verfügungen,
+Kantonspolizei Verfügungen,
 Anordnungen,
 Bewilligungen und
 Weisungen
@@ -6963,32 +7082,160 @@ Strassenverkehr
 Sachbear­beiterin
 oder Sachbearbeiter Verkehrstechnik
 
-SJD.B.02.026 …
-
-…
-
-…
-
-…
-
-SJD.B.02.036
-
-…
-
-…
-
-…
-
 …
 
 3	Aufgehoben durch Abschnitt II der V über die kantonale Einwohnerdatenplattform vom
 7. Januar 2020, nGS 2020-004 (sGS 453.11).
 4
-Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+Eingefügt durch XV. Nachtrag vom 26. Mai 2020, nGS 2020-043.
 5
-Eingefügt durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+Geändert durch XV. Nachtrag vom 26. Mai 2020, nGS 2020-043.
 6
+Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+7
+Aufgehoben durch XV. Nachtrag vom 26. Mai 2020, nGS 2020-043.
+
+141.41
+
+Nr.
+
+Zuständige
+Dienststelle
+
+Angelegenheit
+Umschreibung
+
+Grundlage
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+SJD.B.02.028
+
+…
+
+…
+
+…
+
+…
+
+SJD.B.02.038
+
+…
+
+…
+
+…
+
+…
+
+SJD.B.02.049
+
+…
+
+…
+
+…
+
+…
+
+SJD.B.02.04.01 Kantonspolizei Verfügungen
+10
+betreffend Lagerung
+von Sprengmitteln
+
+Art. 2 Bst. d und e
+der Vollzugs­
+verordnung zur
+eidgenössischen
+Sprengstoffgesetzgebung
+
+Leiterin oder Leiter
+Abteilung
+Sicherheitsdienste /
+Waffen / Sprengstoffe
+
+SJD.B.02.04.02 Kantonspolizei Bewilligung zur
+10
+Verwendung von
+Schiesspulver für die
+Feier historischer
+Anlässe oder für
+ähnliche Bräuche
+
+Art. 2 Bst. c der
+Vollzugsverordnung zur
+eidgenössischen
+Sprengstoffgesetzgebung
+
+Mitarbeiterin
+oder Mitarbeiter
+Abteilung
+Sicherheitsdienste /
+Waffen / Sprengstoffe
+
+SJD.B.02.04.03 Kantonspolizei Erwerbsschein für
+10
+Sprengmittel und
+pyrotechnische
+Gegenstände
+
+Art. 2 Bst. b der
+Vollzugsverordnung zur eidgenössischen
+Sprengstoffgesetzgebung
+
+Mitarbeiterin
+oder Mitarbeiter
+Abteilung
+Sicherheitsdienste /
+Waffen / Sprengstoffe
+
+SJD.B.02.04.04 Kantonspolizei Entzug von
+10
+Sprengausweisen
+und Verwendungsausweisen für
+pyrotechnische
+Gegenstände
+
+Art. 2 Bst. g der
+Vollzugsverordnung zur eidgenössischen Sprengstoffgesetzgebung;
+Art. 60 der eidgenössischen Sprengstoffverordnung
+
+Leiterin oder Leiter
+Abteilung Sicherheitsdienste /
+Waffen / Sprengstoffe
+
+SJD.B.02.04.05 Kantonspolizei Ausstellung der
+10
+Zuverlässigkeitsbescheinigung
+
+Art. 55 Abs. 1 Bst. b
+der eidgenössischen Sprengstoffverordnung
+
+Mitarbeiterin
+oder Mitarbeiter
+Abteilung Sicherheitsdienste /
+Waffen / Sprengstoffe
+
+SJD.B.02.059
+
+…
+
+…
+
+8
+9
+10
+
+…
+
+…
+
 Aufgehoben durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+Aufgehoben durch XV. Nachtrag vom 26. Mai 2020, nGS 2020-043.
+Eingefügt durch XV. Nachtrag vom 26. Mai 2020, nGS 2020-043.
 
 141.41
 Angelegenheit
@@ -6997,89 +7244,106 @@ Dienststelle
 
 Nr.
 
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
 Umschreibung
 
 Grundlage
 
-SJD.B.02.047 Kantonspolizei
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
 
-Verfügungen betreffend Lagerung von
-Sprengmitteln
+SJD.B.02.05.01 Kantonspolizei Beschlagnahmun11
+gen, Einziehungen
 
-Bundesgesetzgebung über
-explosionsgefährliche Stoffe
-
-Leiterin oder
-Leiter Abteilung
-Sicherheitsfirmen /
-Waffen / Sprengstoffe
-
-SJD.B.02.057 Kantonspolizei
-
-Bewilligung
-zur Verwendung
-von Schiesspulver
-für die Feier
-historischer Anlässe
-oder für ähnliche
-Bräuche
-
-Art. 15 Abs. 5
-des eidgenössischen Sprengstoffgesetzes
-
-Mitarbeiterin
-oder Mitarbeiter
-Abteilung Sicherheitsfirmen /
-Waffen / Sprengstoffe
-
-SJD.B.02.067 Kantonspolizei
-
-Verfügungen,
-Beschlagnahmen
-
-Bundesgesetzgebung über
-Waffen, Waffenzubehör und
-Munition
-
-Mitarbeiterin
-oder Mitarbeiter
-Abteilung Sicherheitsfirmen /
-Waffen / Sprengstoffe
-
-SJD.B.02.07
-
-Waffenhandelsbewilligung
-
-Art. 17 des
+Art. 31 des
 eidgenössischen
 Waffengesetzes
 
-Kommandantin
-oder Kommandant
-der Kantonspolizei
+Leiterin oder Leiter
+Abteilung
+Sicherheitsdienste /
+Waffen / Sprengstoffe
 
-SJD.B.02.087 Kantonspolizei
+SJD.B.02.05.02 Kantonspolizei Waffenhandels11
+bewilligungen
 
-Verfügung betreffend Seriefeuerwaffe, Einzug von
-Waffen
+Art. 17 des
+eidgenössischen
+Waffengesetzes;
+Art. 9b Abs. 2 der
+eidgenössischen
+Waffenverordnung
 
-Art. 5, 20 und 31
+Leiterin oder Leiter
+Abteilung
+Sicherheitsdienste /
+Waffen / Sprengstoffe
+
+SJD.B.02.05.03 Kantonspolizei Ausnahmebewil11
+ligungen für Erwerb
+und Besitz von
+verbotenen Waffen
+
+Art. 5 und 28b ff.
 des eidgenössischen Waffengesetzes
+
+Mitarbeiterin
+oder Mitarbeiter
+Abteilung Sicherheitsdienste /
+Waffen / Sprengstoffe
+
+SJD.B.02.05.04 Kantonspolizei Waffenerwerbs11
+scheine / Ausnahmebewilligungen
+für Angehörige
+bestimmmter
+Staaten / weitere
+Bewilligungen
+
+Art. 8 ff. und Art. 7
+des eidgenössischen Waffengesetzes
+
+Mitarbeiterin
+oder Mitarbeiter
+Abteilung Sicherheitsdienste /
+Waffen / Sprengstoffe
+
+SJD.B.02.0612 …
+
+…
+
+…
+
+…
+
+SJD.B.02.0712 …
+
+…
+
+…
+
+…
+
+SJD.B.02.0812
+
+…
+
+…
+
+…
+
+Art. 51und 51bis
 
 Leiterin oder
 Leiter Abteilung
 Sicherheitsfirmen /
 Waffen / Sprengstoffe
 
-SJD.B.02.097 Kantonspolizei
+SJD.B.02.0913
 
-Bewilligungen
+…
 
-Art. 51und 51bis
+Kantonspolizei Bewilligungen
+
 des Polizeigesetzes;
 Privatdetektivverordnung und
 Verordnung über
@@ -7088,16 +7352,31 @@ von Bewachungs-,
 Ordnungs- und
 Sicherheitsaufgaben
 
-Leiterin oder
-Leiter Abteilung
-Sicherheitsfirmen /
-Waffen / Sprengstoffe
+11
+12
+13
 
-SJD.B.03.017 Strassenverkehrs- und
-Schifffahrtsamt
+Eingefügt durch XV. Nachtrag vom 26. Mai 2020, nGS 2020-043.
+Aufgehoben durch XV. Nachtrag vom 26. Mai 2020, nGS 2020-043.
+Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
 
-Veranlagung von
-Abgaben, Einspracheentscheide,
+141.41
+Angelegenheit
+Nr.
+
+Zuständige
+Dienststelle
+
+Umschreibung
+
+Grundlage
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+SJD.B.03.0114 StrassenVeranlagung von
+verkehrs- und Abgaben, EinSchifffahrtsamt spracheentscheide,
 Betreibungen
 einschliesslich
 Rechtsöffnungsverfahren
@@ -7111,33 +7390,9 @@ Sachbearbeiterin
 oder
 Sachbearbeiter
 
-7
-
-Kantonspolizei
-
-Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
-
-141.41
-Angelegenheit
-Nr.
-
-Zuständige
-Dienststelle
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-Umschreibung
-
-Grundlage
-
-SJD.B.03.02 8 Strassenverkehrs- und
-Schifffahrtsamt
-
-Zulassung von
-Fahrzeugen und
-Schiffen, Entzug
+SJD.B.03.02 14 StrassenZulassung von
+verkehrs- und Fahrzeugen und
+Schifffahrtsamt Schiffen, Entzug
 von Kontrollschildern und
 Ausweisen, Fahrzeug- und Schiffsprüfungen
 
@@ -7154,12 +7409,9 @@ oder Sachbearbeiter, Verkehrsexpertin oder Verkehrsexperte und
 Schiffsexpertin
 oder Schiffsexperte
 
-SJD.B.03.038 Strassenverkehrs- und
-Schifffahrtsamt
-
-Zulassung von
-Personen zum
-Strassen- und
+SJD.B.03.0314 StrassenZulassung von
+verkehrs- und Personen zum
+Schifffahrtsamt Strassen- und
 Schiffsverkehr
 einschliesslich
 Führerprüfungen
@@ -7180,10 +7432,8 @@ oder Sachbearbeiter, Verkehrsexpertin oder Verkehrsexperte und
 Schiffsexpertin
 oder Schiffsexperte
 
-SJD.B.03.048 Strassenverkehrs- und
+SJD.B.03.0414 StrassenSonderverkehrs- und bewilligungen
 Schifffahrtsamt
-
-Sonderbewilligungen
 
 Art. 76 ff. der
 eidgenössischen
@@ -7200,7 +7450,7 @@ Sachbearbeiterin
 oder
 Sachbearbeiter
 
-8
+14
 
 Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
 
@@ -7211,18 +7461,15 @@ Dienststelle
 
 Nr.
 
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
 Umschreibung
 
 Grundlage
 
-SJD.B.03.05 9 Strassenverkehrs- und
-Schifffahrtsamt
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
 
-Erteilung und Entzug von Bewilligungen für die Selbstabnahme typengeprüfter Fahrzeuge
+SJD.B.03.05 15 StrassenErteilung und Entverkehrs- und zug von BewilligunSchifffahrtsamt gen für die Selbstabnahme typengeprüfter Fahrzeuge
 und CE-zertifizierter Schiffe sowie
 die Abgasnachuntersuchung und die
 periodische Kontrolle der Partikelfiltersysteme an
@@ -7253,11 +7500,8 @@ Sachbearbeiterin
 oder Sachbearbeiter, Verkehrsexpertin oder
 Verkehrsexperte
 
-SJD.B.03.069 Strassenverkehrs- und
-Schifffahrtsamt
-
-Verfügung von
-Verkehrsan­ordnungen und
+SJD.B.03.0615 StrassenVerfügung von
+verkehrs- und Verkehrsan­Schifffahrtsamt ordnungen und
 Anbringung von
 Schifffahrtszeichen
 
@@ -7272,12 +7516,9 @@ oder Abteilungsleiter Schifffahrt
 
 SJD.B.03.07
 
-Strassenverkehrs- und
-Schifffahrtsamt
-
-Zulassung von
-und Aufsicht über
-Fahrlehrpersonen
+StrassenZulassung von
+verkehrs- und und Aufsicht über
+Schifffahrtsamt Fahrlehrpersonen
 und Fahrschulen
 
 Art. 47 ff. der
@@ -7292,12 +7533,10 @@ Abteilungsleiterin
 oder Abteilungsleiter, Fachleiterin
 oder Fachleiter
 
-SJD.B.03.0810 Strassenverkehrs- und
-Schifffahrtsamt
-
-Massnahmen und
+SJD.B.03.0816 StrassenverMassnahmen und
+kehrs- und
 Entscheide
-betreffend Erhalt
+Schifffahrtsamt betreffend Erhalt
 der Schiffbarkeit,
 Entfernen von
 Schifffahrtshindernissen sowie
@@ -7312,8 +7551,8 @@ Abteilungsleiterin
 oder Abteilungs­
 leiter Schifffahrt
 
-9
-10
+15
+16
 
 Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
 Eingefügt durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
@@ -7333,7 +7572,7 @@ Ermächtigte
 Mitarbeiterinnen
 und Mitarbeiter
 
-SJD.B.04.0111 Amt für Militär Disziplinar­
+SJD.B.04.0117 Amt für Militär Disziplinar­
 und Zivilschutz strafverfügung
 
 Art. 195 Abs. 4 des
@@ -7347,7 +7586,7 @@ Zivilschutz und
 Kreiskommandantin oder
 Kreiskom­man­dant
 
-SJD.B.04.0211 Amt für Militär Strafverfügung
+SJD.B.04.0217 Amt für Militär Strafverfügung
 und Zivilschutz betreffend
 Kontrollwesen
 
@@ -7364,7 +7603,7 @@ Zivilschutz und
 Kreiskommandantin oder
 Kreiskom­mandant
 
-SJD.B.04.0311 Amt für Militär Beschwerde­
+SJD.B.04.0317 Amt für Militär Beschwerde­
 und Zivilschutz entscheide gegen
 Bussenver­fügungen
 der Sektionschefinnen und Sektionschefs
@@ -7383,7 +7622,7 @@ Kreiskomman­
 dantin oder
 Kreiskom­mandant
 
-SJD.B.04.0411 Amt für Militär Umwandlung von
+SJD.B.04.0417 Amt für Militär Umwandlung von
 und Zivilschutz Bussen in Arrest
 
 Art. 189 Abs. 6 des
@@ -7398,7 +7637,7 @@ Kreiskomman­
 dantin oder
 Kreiskommandant
 
-SJD.B.04.0511 Amt für Militär Verfügungen
+SJD.B.04.0517 Amt für Militär Verfügungen
 und Zivilschutz nach der Bundes­
 gesetz­gebung über
 die Wehrpflicht­
@@ -7414,7 +7653,7 @@ Leiterin oder
 Leiter
 Wehrpflichtersatz­abgabe
 
-SJD.B.04.0612 Amt für Militär Vorzeitige
+SJD.B.04.0618 Amt für Militär Vorzeitige
 und Zivilschutz Entlassung von
 Schutzdienst­
 pflichtigen
@@ -7427,8 +7666,8 @@ Zivilschutz
 Leiterin oder
 Leiter Zivilschutz
 
-11 Fassung gemäss Nachtrag vom 22. Februar 2011, nGS 46–52.
-12	Geändert durch Abschnitt II des XII. Nachtrags zur Einführungsverordnung zum Schweizerischen Zivilgesetzbuch vom 16. April 2019, nGS 2019-036 (sGS 911.11).
+17 Fassung gemäss Nachtrag vom 22. Februar 2011, nGS 46–52.
+18	Geändert durch Abschnitt II des XII. Nachtrags zur Einführungsverordnung zum Schweizerischen Zivilgesetzbuch vom 16. April 2019, nGS 2019-036 (sGS 911.11).
 
 141.41
 Angelegenheit
@@ -7445,7 +7684,7 @@ Ermächtigte
 Mitarbeiterinnen
 und Mitarbeiter
 
-SJD.B.04.0713 Amt für Militär Verfügung über
+SJD.B.04.0719 Amt für Militär Verfügung über
 und Zivilschutz die Abkürzung von
 Ausbildungsgängen
 von Dienstpflich­
@@ -7462,7 +7701,7 @@ Zivilschutzkurse
 Leiterin oder
 Leiter Zivilschutz
 
-SJD.B.04.0813 Amt für Militär Aufhebung von
+SJD.B.04.0819 Amt für Militär Aufhebung von
 und Zivilschutz Schutzräumen
 
 Art. 49 des
@@ -7473,7 +7712,7 @@ Zivilschutz­gesetzes
 Leiterin oder
 Leiter Bevölkerungsschutz
 
-SJD.B.04.0913 Amt für Militär Festlegung von Art,
+SJD.B.04.0919 Amt für Militär Festlegung von Art,
 und Zivilschutz Anzahl und Ort von
 Bauten
 
@@ -7486,7 +7725,7 @@ Zivilschutz
 Leiterin oder
 Leiter Bevölkerungsschutz
 
-SJD.B.04.1013 Amt für Militär Anordnung von
+SJD.B.04.1019 Amt für Militär Anordnung von
 und Zivilschutz Ersatzvornahmen,
 Festlegung von
 Ausgleichsgebieten,
@@ -7503,7 +7742,7 @@ Zivilschutz
 Leiterin oder
 Leiter Bevölkerungsschutz
 
-SJD.B.04.1114 Amt für Militär Verfügung der
+SJD.B.04.1120 Amt für Militär Verfügung der
 und Zivilschutz Gebühr für ein
 Duplikat-Dienstbüchlein
 
@@ -7517,7 +7756,7 @@ Kreiskomman­
 dantin oder
 Kreiskommandant
 
-SJD.B.04.1213 Amt für Militär Verwendung von
+SJD.B.04.1219 Amt für Militär Verwendung von
 und Zivilschutz Ersatzbeiträgen
 
 Art. 40bis Abs. 2
@@ -7531,9 +7770,9 @@ bei Infrastrukturbelangen die
 Leiterin oder der
 Leiter Bevölkerungsschutz
 
-13	Geändert durch Abschnitt II des XII. Nachtrags zur EV zum Schweizerischen Zivilgesetzbuch
+19	Geändert durch Abschnitt II des XII. Nachtrags zur EV zum Schweizerischen Zivilgesetzbuch
 vom 16. April 2019, nGS 2019-036 (sGS 911.11).
-14 Fassung gemäss Nachtrag vom 22. Februar 2011, nGS 46–52.
+20 Fassung gemäss Nachtrag vom 22. Februar 2011, nGS 46–52.
 
 141.41
 Angelegenheit
@@ -7544,7 +7783,7 @@ Dienststelle
 
 Umschreibung
 
-SJD.B.04.1315 Amt für Militär Zuweisung
+SJD.B.04.1321 Amt für Militär Zuweisung
 und Zivilschutz von Schutzdienst­
 pflichtigen
 zur Personalreserve
@@ -7564,7 +7803,7 @@ Zivilschutz
 Leiterin oder
 Leiter Zivilschutz
 
-SJD.B.04.1415 Amt für Militär Freiwillige
+SJD.B.04.1421 Amt für Militär Freiwillige
 Art. 6 Abs. 2 der
 und Zivilschutz Schutzdienst­leistung Verordnung zum
 Einführungs­gesetz
@@ -7574,7 +7813,7 @@ Zivilschutz
 Leiterin oder
 Leiter Zivilschutz
 
-SJD.B.05.0116 Amt für
+SJD.B.05.0122 Amt für
 Feuerschutz
 
 Brandschutztech­Art. 16 Abs. 1
@@ -7596,7 +7835,7 @@ oder Bereichsleiter
 technischer
 Brandschutz
 
-SJD.B.05.0216 Amt für
+SJD.B.05.0222 Amt für
 Feuerschutz
 
 Aufforderung zur
@@ -7617,9 +7856,9 @@ Vollzugsverordnung
 zum Gesetz über
 den Feuerschutz
 
-15	Geändert durch Abschnitt II des XII. Nachtrags zur EV zum Schweizerischen Zivilgesetzbuch
+21	Geändert durch Abschnitt II des XII. Nachtrags zur EV zum Schweizerischen Zivilgesetzbuch
 vom 16. April 2019, nGS 2019-036 (sGS 911.11).
-16	Eingefügt durch Abschnitt II Ziff. 1 des IX. Nachtrags zum Geschäftsreglement der Regierung und der Staatskanzlei vom 17. Mai 2016, nGS 2016-055 (sGS 141.3).
+22	Eingefügt durch Abschnitt II Ziff. 1 des IX. Nachtrags zum Geschäftsreglement der Regierung und der Staatskanzlei vom 17. Mai 2016, nGS 2016-055 (sGS 141.3).
 
 141.41
 Anhang
