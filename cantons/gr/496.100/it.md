@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "496.100"
 title: "Kantonale Natur- und Heimatschutzverordnung"
 lang: "it"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/46108/it"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/208890/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8615"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinanza cantonale sulla protezione della natura e del
 paesaggio (OCNP)
-del 18 aprile 2011 (stato 1 gennaio 2020)
+del 18 aprile 2011 (stato 1 luglio 2020)
 
 emanata dal Governo il 18 aprile 2011
 visto l'art. 45 della Costituzione cantonale1)
@@ -32,30 +32,30 @@ b)
 per i settori conservazione dei monumenti storici e archeologia l'Ufficio della
 cultura.
 3
-L'Ufficio per la natura e l'ambiente è competente per la concessione di sussidi agricoli per superfici di compensazione ecologica di qualità particolare e per il colloca mento di superfici di compensazione ecologica (contributi per la qualità ecologica).
+L'Ufficio per la natura e l'ambiente e l'Ufficio per l'agricoltura e la geoinformazione definiscono le direttive e le istruzioni per progetti di interconnessione e contratti
+di gestione. Nel settore della protezione dei biotopi e delle specie, secondo il diritto
+federale l'Ufficio per la natura e l'ambiente è competente per le direttive contenutistiche e la verifica della loro attuazione all'interno dei progetti di interconnessione. In
+questo settore esso procede alla verifica a campione di contratti di gestione delle superfici per la promozione della biodiversità del livello qualitativo 2 e dell'interconnessione ed è competente per il controllo dell'efficacia in relazione a queste misure. *
 Art. 2
 Commissione per la protezione della natura e del paesaggio
 1
 Il presidente e i membri della Commissione per la protezione della natura e del
 paesaggio vengono nominati dal Governo per un periodo di carica di quattro anni.
 La Commissione è composta da al massimo nove membri.
-2
-Per la composizione della Commissione bisogna considerare i diversi settori di
-competenza conformemente all'articolo 1 della legge cantonale sulla protezione della natura e del paesaggio2).
-
 1)
-2)
 
 CSC 110.100
-CSC 496.000
 
 * Tabelle con le modifiche in fondo all'atto normativo
 
 1
 
 496.100
-3
+2
 
+Per la composizione della Commissione bisogna considerare i diversi settori di
+competenza conformemente all'articolo 1 della legge cantonale sulla protezione della natura e del paesaggio1).
+3
 La Commissione viene convocata dal presidente se vi è una richiesta da parte di un
 dipartimento o di un comune, oppure se lo esigono le pendenze. Il segretariato è gestito dal Servizio monumenti cantonale.
 4
@@ -67,6 +67,14 @@ Inventari
 1
 Nel quadro dell'esposizione pubblica di nuovi inventari, nonché dei loro aggiornamenti, oltre ai proprietari fondiari interessati vengono informati anche i titolari del
 diritto di superficie interessati.
+2
+Gli inventari cantonali possono essere tenuti a giorno dai servizi specializzati nel
+quadro di procedure di approvazione o di autorizzazione, se la procedura è conforme
+alle direttive di cui all'articolo 4 capoverso 1 e all'articolo 5 della legge cantonale
+sulla protezione della natura e del paesaggio 2) e se la decisione dell'autorità competente comporta modifiche agli oggetti dell'inventario. *
+3
+Il Governo può emanare direttive per la tenuta a giorno ordinaria degli inventari
+cantonali e per quella semplificata secondo il capoverso 2. *
 
 2. Protezione del paesaggio e della natura
 2.1. PROTEZIONE DEL PAESAGGIO
@@ -85,11 +93,22 @@ Art. 5
 Riduzione della tassa di compensazione o esonero
 1
 Le domande di riduzione della tassa di compensazione o di esonero in caso di interventi in paesaggi cantonali protetti vanno presentate al servizio specializzato.
+1)
+2)
+
 2
+
+CSC 496.000
+CSC 496.000
+
+496.100
+2
+
 Il servizio specializzato esamina le domande e presenta richiesta al Governo.
-3
 La domanda viene accolta se può essere dimostrato che chi causa l'intervento negli
 ultimi dieci anni ha effettuato prestazioni volontarie a favore del paesaggio che coprono integralmente o in parte la tassa di compensazione.
+3
+
 Art. 6
 Impiego della tassa di compensazione
 1
@@ -99,11 +118,7 @@ nella stessa regione.
 2
 Le domande di stanziamento di mezzi per misure compensative vanno indirizzate
 al servizio specializzato.
-2
-
-496.100
 3
-
 Il servizio specializzato esamina le domande presentate. La competenza per la con cessione di mezzi si conforma all'articolo 21. *
 
 2.2. PROTEZIONE DELLA NATURA
@@ -133,12 +148,16 @@ Le domande di stanziamento di mezzi per misure compensative vanno indirizzate
 all'ufficio specializzato.
 3
 Il servizio specializzato esamina le domande presentate. La competenza per la con cessione di mezzi si conforma all'articolo 21. *
+
+3
+
+496.100
 Art. 9
 Siepi e boschetti campestri
 1
-Sono considerati siepi o boschetti campestri le superfici coperte da arbusti e piante
-di almeno cinque anni, prevalentemente indigeni, pari ad almeno 30 m² o con una
-lunghezza di almeno 10 m, se non sono considerate bosco.
+Sono considerati siepi o boschetti campestri i popolamenti non soggetti alla legislazione forestale composti da arbusti e piante di almeno cinque anni, prevalentemente
+indigeni e adatti alle caratteristiche locali, nonché con una superficie pari almeno a
+30 m² o con una lunghezza di almeno 10 m. *
 2
 La superficie delle siepi e dei boschetti campestri viene delimitata dalla linea che
 collega i centri dei tronchi delle piante esterne, dai centri dei polloni se si tratta di
@@ -148,9 +167,6 @@ stabilite secondo l'appendice 1.
 3
 La cura delle siepi e dei boschetti campestri avviene in accordo con il servizio fore stale competente, secondo le sue istruzioni. Esso controlla la cura delle siepi nel quadro dei suoi compiti sovrani.
 
-3
-
-496.100
 2.2.2. Protezione delle specie
 Art. 10
 Piante e animali protetti a livello cantonale
@@ -176,6 +192,10 @@ escluse le famiglie. *
 L'utilizzo di rastrelli, zappe e altri arnesi per raccogliere i funghi, nonché la distruzione intenzionale di funghi non sono ammessi.
 5
 In singoli casi, per scopi scientifici o didattici, il servizio specializzato può autorizzare deroghe ai divieti e alle limitazioni secondo i capoversi da 1 a 3. *
+
+4
+
+496.100
 Art. 13
 Vigilanza
 1
@@ -188,9 +208,6 @@ dal Dipartimento per la durata di quattro anni. Essi svolgono la loro attività 
 a terzi in veste di collaboratori cantonali a titolo accessorio e ricevono una tessera di
 legittimazione dal Dipartimento.
 
-4
-
-496.100
 3. Protezione del paesaggio
 3.1. SERVIZIO MONUMENTI
 Art. 14
@@ -219,6 +236,9 @@ Il servizio specializzato può autorizzare scavi archeologici da parte di terzi 
 L'impiego di metal detector da parte di terzi per cercare oggetti archeologici di cui
 si presume la presenza è soggetto all'autorizzazione del servizio specializzato.
 
+5
+
+496.100
 4. Sussidi cantonali
 Art. 17
 Domande
@@ -230,10 +250,6 @@ I lavori e i provvedimenti possono essere avviati solo dopo la decisione dell'au
 3
 In casi urgenti l'autorità competente per la concessione dei sussidi può autorizzare
 l'inizio anticipato dei lavori. Questa autorizzazione non dà alcun diritto alla concessione di sussidi.
-
-5
-
-496.100
 Art. 18
 Cambiamenti considerevoli
 1
@@ -264,6 +280,10 @@ dell'educazione, cultura e protezione dell'ambiente.
 3
 La concessione di sussidi che superano questi importi rientra nella competenza del
 Governo.
+
+6
+
+496.100
 Art. 22
 
 Calcolo dei sussidi
@@ -281,12 +301,7 @@ del sussidio federale.
 2
 Un sussidio cantonale viene concesso solo se i comuni il cui territorio è incluso nel
 parco partecipano finanziariamente alle spese in misura adeguata.
-
-6
-
-496.100
 3
-
 L'ammontare del sussidio cantonale, nonché i dettagli della concessione dei sussidi
 vengono disciplinati nel quadro di un accordo di prestazioni con l'ente responsabile
 del parco.
@@ -322,18 +337,18 @@ può concedere sussidi più elevati.
 3
 Il sussidio cantonale all'acquisto di siti archeologici ammonta al massimo al 50 per
 cento del valore del fondo secondo la stima ufficiale.
+7
+
+496.100
 Art. 27
 4. Ricerca, pubbliche relazioni
 1
-A progetti di ricerca vengono versati sussidi cantonali solo se dai risultati può essere attesa un'utilità concreta per l'esecuzione della legislazione cantonale sulla protezione della natura e del paesaggio. Sono computabili le spese per il lavoro sul terreno e le relative analisi.
+A progetti di ricerca vengono versati sussidi cantonali solo se dai risultati può esse re attesa un'utilità concreta per l'esecuzione della legislazione cantonale sulla protezione della natura e del paesaggio. Sono computabili le spese per il lavoro sul terreno e le relative analisi.
 2
 I sussidi cantonali a progetti di ricerca e a provvedimenti per sensibilizzare l'opinione pubblica sull'importanza della protezione della natura e del paesaggio ammontano al massimo al 35 per cento delle spese computabili.
 3
 I sussidi cantonali a progetti di ricerca dipendono di regola dalle possibilità finanziarie del richiedente, nonché dalle prestazioni dei comuni e di altri enti e istituzioni
 di diritto pubblico.
-7
-
-496.100
 Art. 28
 Condizioni e oneri
 1
@@ -367,8 +382,17 @@ Procedura di multa disciplinare secondo il diritto cantonale
 Le contravvenzioni alle disposizioni cantonali sulla protezione dei funghi e delle
 piante possono essere punite nella procedura di multa disciplinare secondo la legge
 d'applicazione del Codice di diritto processuale penale svizzero (LACPP) del 16 giugno 20101). *
+1)
+
+8
+
+CSC 350.100
+
+496.100
 2
+
 L'ammontare delle multe è elencato nell'appendice 3. *
+
 Art. 31
 2. Organi competenti
 1
@@ -383,13 +407,6 @@ procedura di multa disciplinare.
 2
 Se l'autore si oppone alla procedura di multa disciplinare, si applica la procedura
 penale dinanzi alle autorità amministrative.
-1)
-
-8
-
-CSC 350.100
-
-496.100
 Art. 33
 4. Pagamento
 1
@@ -410,49 +427,48 @@ Gli organi indicati nell'articolo 31 sono competenti per la riscossione di multe
 2
 La procedura si conforma alla legge federale sulle multe disciplinari 2).
 
+1)
+2)
+
+RS 741.03; RS 741.031
+RS 741.03
+
+9
+
+496.100
 6. Disposizioni finali
 Art. 35
 Abrogazione del diritto previgente
 1
 Con l'entrata in vigore della presente ordinanza sono abrogati i seguenti atti normativi:
 a)
-disposizioni di attuazione dell'ordinanza sulla protezione della natura e del patrimonio culturale del 16 dicembre 19853);
+disposizioni di attuazione dell'ordinanza sulla protezione della natura e del patrimonio culturale del 16 dicembre 19852);
 b)
 ordinanza sulla protezione dei funghi (Ordinanza protezione funghi, OPF) del
-9 dicembre 19964);
+9 dicembre 19963);
 c)
 regolamento per i sorveglianti ausiliari al servizio della protezione delle piante
-e dei funghi del 7 luglio 19755);
+e dei funghi del 7 luglio 19754);
 d)
-regolamento per il versamento di sussidi alle misure della protezione della natura e dei beni culturali del 19 febbraio 19916).
+regolamento per il versamento di sussidi alle misure della protezione della natura e dei beni culturali del 19 febbraio 19915).
+Art. 36
+Entrata in vigore
+1
+La presente ordinanza entra in vigore insieme alla legge cantonale sulla protezione
+della natura e del paesaggio6).
 
-1)
 2)
 3)
 4)
 5)
 6)
 
-RS 741.03; RS 741.031
-RS 741.03
+10
+
 AGS 1985, 1587
 AGS 1996, 3786
 AGS 1975, 849
 AGS 1991, 2747
-
-9
-
-496.100
-Art. 36
-Entrata in vigore
-1
-La presente ordinanza entra in vigore insieme alla legge cantonale sulla protezione
-della natura e del paesaggio5).
-
-5)
-
-10
-
 1° maggio 2011
 
 496.100
@@ -506,6 +522,21 @@ Art. 31 cpv. 1
 Art. 34a
 Allegato 3
 
+30.06.2020
+30.06.2020
+30.06.2020
+30.06.2020
+
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+
+Art. 1 cpv. 3
+Art. 3 cpv. 2
+Art. 3 cpv. 3
+Art. 9 cpv. 1
+
 Cambiamento
 prima versione
 modifica
@@ -521,6 +552,10 @@ modifica
 modifica
 introduzione
 nome e contenuto modificati
+modifica
+introduzione
+introduzione
+modifica
 
 Rimando AGS
 2019-030
@@ -529,6 +564,10 @@ Rimando AGS
 2019-030
 2019-030
 2019-030
+2020-035
+2020-035
+2020-035
+2020-035
 
 11
 
@@ -537,10 +576,14 @@ Rimando AGS
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 1 cpv. 3
+Art. 3 cpv. 2
+Art. 3 cpv. 3
 Art. 4 cpv. 3
 Art. 6 cpv. 3
 Art. 7 cpv. 4
 Art. 8 cpv. 3
+Art. 9 cpv. 1
 Art. 12 cpv. 1
 Art. 12 cpv. 3
 Art. 12 cpv. 5
@@ -555,10 +598,14 @@ Allegato 3
 
 Decisione
 18.04.2011
+30.06.2020
+30.06.2020
+30.06.2020
 25.09.2012
 25.09.2012
 25.09.2012
 25.09.2012
+30.06.2020
 05.07.2011
 05.07.2011
 05.07.2011
@@ -571,10 +618,14 @@ Decisione
 
 Entrata in vigore
 01.05.2011
+01.07.2020
+01.07.2020
+01.07.2020
 01.12.2012
 01.12.2012
 01.12.2012
 01.12.2012
+01.07.2020
 01.08.2011
 01.08.2011
 01.08.2011
@@ -587,6 +638,10 @@ Entrata in vigore
 
 Cambiamento
 prima versione
+modifica
+introduzione
+introduzione
+modifica
 modifica
 modifica
 modifica
@@ -602,6 +657,10 @@ introduzione
 nome e contenuto modificati
 
 Rimando AGS
+2020-035
+2020-035
+2020-035
+2020-035
 2019-030
 2019-030
 2019-030
@@ -654,7 +713,7 @@ Anthericum liliago
 Asplenium adulterinum
 Asplenium cuneifolium
 Campanula thyrsoides
-Cortusa matthiolii
+Cortusa matthioli L.
 Cyclamen purpurascens Mill.
 Daphne Mezereum L.
 Draba ladina
@@ -675,7 +734,7 @@ Saxifraga cernua
 Scilla bifolia
 Stipa, tutte le specie
 Swertia perennis
-Trientalis europea
+Trientalis europaea L.
 
 Lilioasfodelo maggiore
 Asplenio ibrido
