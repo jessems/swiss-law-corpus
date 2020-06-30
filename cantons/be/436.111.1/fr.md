@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.111.1"
 title: "Verordnung über die Universität"
 lang: "fr"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/114332/fr"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/188847/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21035"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur l’Université (OUni)
-du 12.09.2012 (état au 01.08.2019)
+du 12.09.2012 (état au 01.07.2020)
 
 vu les articles 5, 18, 21, 22, 24, 27, 29, 29d, 29f, 62a, 63, 64a, 65, 65a, 65b,
 67, 68, 78a et 81 de la loi du 5 septembre 1996 sur l’Université (LUni)1), *
@@ -98,8 +98,9 @@ h * le groupe de théâtre universitaire bernois et
 i * l’Uni Big Band.
 2
 L’Université peut gérer et soutenir financièrement d'autres institutions sociales
-ou culturelles pour une durée limitée. La Direction de l'instruction publique désigne ces dernières par voie d'ordonnance sur proposition de l'Université et fixe
-la durée du soutien. *
+ou culturelles pour une durée limitée. La Direction de l'instruction publique et
+de la culture désigne ces dernières par voie d'ordonnance sur proposition de
+l'Université et fixe la durée du soutien. *
 
 2 Etudes
 2.1 Année universitaire
@@ -595,7 +596,7 @@ f
 
 les exigences pour l’octroi des diplômes de bachelor et master et du doctorat.
 3
-La Direction de l’instruction publique approuve ces règlements.
+La Direction de l’instruction publique et de la culture approuve ces règlements. *
 
 2.7 Durée des études, prolongation et congé
 Art. 34
@@ -768,8 +769,8 @@ La taxe de doctorat s’élève à 200 francs par semestre.
 
 3
 
-La Direction de l’instruction publique fixe le montant des taxes prélevées pour
-la promotion et l’habilitation conformément à l’article 65b LUni.
+La Direction de l’instruction publique et de la culture fixe le montant des taxes
+prélevées pour la promotion et l’habilitation conformément à l’article 65b LUni. *
 Art. 45
 Auditeurs et auditrices
 1
@@ -1784,7 +1785,7 @@ ont exercé une activité annexe au cours de l’année visée.
 Le recteur ou la rectrice établit chaque année un rapport sur l’ensemble des
 activités annexes des professeurs et des professeures ordinaires et extraordinaires. Ce rapport est approuvé par la direction de l’Université qui prend des
 mesures le cas échéant. Celle-ci adresse une copie du rapport à la Direction
-de l’instruction publique pour information.
+de l’instruction publique et de la culture pour information. *
 
 35
 
@@ -1868,9 +1869,8 @@ consacrer à leurs recherches en étant déchargés de toute activité d’ensei
 Art. 99
 Congé à l’expiration du mandat
 1
-La Direction de l’instruction publique peut octroyer sur demande au recteur ou
-à la rectrice ou au vice-recteur ou à la vice-rectrice un congé exceptionnel à
-l’expiration de son mandat.
+La Direction de l’instruction publique et de la culture peut octroyer sur demande au recteur ou à la rectrice ou au vice-recteur ou à la vice-rectrice un
+congé exceptionnel à l’expiration de son mandat. *
 2
 
 La direction de l’Université peut octroyer aux doyens et aux doyennes un
@@ -2067,16 +2067,16 @@ des services permanents n’indemnisent pas leurs collaborateurs et collaboratri
 Art. 113
 Procédure
 1
-La Direction de l’instruction publique et le sénat élaborent une proposition
-commune à l’intention du Conseil-exécutif s’agissant de la désignation ou de
-l’engagement des membres de la direction de l’Université.
+La Direction de l’instruction publique et de la culture et le sénat élaborent une
+proposition commune à l’intention du Conseil-exécutif s’agissant de la désignation ou de l’engagement des membres de la direction de l’Université. *
 2
 
 S’ils ne parviennent pas à établir une proposition commune, le Conseil-exécutif institue une direction intérimaire pour l’Université jusqu’à ce qu’une décision
 définitive soit prise.
 3
 
-La Direction de l’instruction publique fixe la procédure de désignation ou d’engagement des membres de la direction de l’Université par voie d’ordonnance.
+La Direction de l’instruction publique et de la culture fixe la procédure de désignation ou d’engagement des membres de la direction de l’Université par voie
+d’ordonnance. *
 Art. 114
 Durée du mandat
 1
@@ -2124,12 +2124,12 @@ Le délai de résiliation applicable au poste de directeur administratif ou de d
 Art. 118
 Procédure
 1
-Si la Direction de l’instruction publique et le sénat envisagent conjointement
-de ne pas reconduire à son poste ou de révoquer un membre de la direction de
-l’Université ou de licencier le directeur administratif ou la directrice administrative, ils doivent en faire la demande commune au Conseil-exécutif.
+Si la Direction de l’instruction publique et de la culture et le sénat envisagent
+conjointement de ne pas reconduire à son poste ou de révoquer un membre de
+la direction de l’Université ou de licencier le directeur administratif ou la directrice administrative, ils doivent en faire la demande commune au Conseil-exécutif. *
 2
 
-En cas de désaccord, la Direction de l’instruction publique décide si une demande doit ou non être déposée auprès du Conseil-exécutif.
+En cas de désaccord, la Direction de l’instruction publique et de la culture décide si une demande doit ou non être déposée auprès du Conseil-exécutif. *
 
 5.3 Contrats
 Art. 119
@@ -2187,8 +2187,8 @@ Il contribue à coordonner la politique cantonale de l’enseignement supérieur
 et constitue la base de la participation du canton de Berne au plan de développement fédéral des hautes écoles.
 3
 
-La Direction de l’instruction publique assure la collaboration des Direc-tions
-concernées, la direction de l’Université celle des unités administratives concernées.
+La Direction de l’instruction publique et de la culture assure la collaboration
+des Directions concernées, la direction de l’Université celle des unités administratives concernées. *
 
 6.2 Mandat de prestations
 Art. 123
@@ -2197,7 +2197,8 @@ Le mandat de prestations du Conseil-exécutif est en général conclu pour une
 période de quatre ans.
 2
 
-La Direction de l’instruction publique élabore le mandat de prestations en collaboration avec l’Université.
+La Direction de l’instruction publique et de la culture élabore le mandat de
+prestations en collaboration avec l’Université. *
 3
 
 Les valeurs financières de référence liées à la fourniture des prestations sont
@@ -2223,10 +2224,12 @@ Art. 124
 Remise
 1
 L’Université présente chaque année au service compétent de la Direction de
-l’instruction publique son rapport de gestion comportant les priorités de l’exercice et l’état des comptes annuels.
+l’instruction publique et de la culture son rapport de gestion comportant les
+priorités de l’exercice et l’état des comptes annuels. *
 2
 
-La Direction de l’instruction publique détermine la date de la remise du rapport de gestion en tenant compte des processus cantonaux.
+La Direction de l’instruction publique et de la culture détermine la date de la
+remise du rapport de gestion en tenant compte des processus cantonaux. *
 3
 
 Le rapport de gestion est porté à la connaissance du Grand Conseil en même
@@ -2248,11 +2251,12 @@ conformes aux normes de présentation des comptes de la comptabilité financièr
 3
 
 Les comptes annuels sont révisés par le Contrôle des finances du canton
-dans le délai fixé par la Direction de l’instruction publique sur la base des processus cantonaux.
+dans le délai fixé par la Direction de l’instruction publique et de la culture sur la
+base des processus cantonaux. *
 4
 
-La Direction de l’instruction publique présente les comptes annuels au
-Conseil-exécutif pour approbation accompagnés du rapport du Contrôle des finances.
+La Direction de l’instruction publique et de la culture présente les comptes annuels au Conseil-exécutif pour approbation accompagnés du rapport du
+Contrôle des finances. *
 
 436.111.1
 
@@ -2261,9 +2265,9 @@ Conseil-exécutif pour approbation accompagnés du rapport du Contrôle des fina
 6.3.2 Rapport sur l’exécution des prestations et rapports intermédiaires
 Art. 127
 1
-L’Université présente chaque année à la Direction de l’instruction publique un
-rapport intermédiaire rendant compte du niveau d’exécution du mandat de
-prestations.
+L’Université présente chaque année à la Direction de l’instruction publique et
+de la culture un rapport intermédiaire rendant compte du niveau d’exécution du
+mandat de prestations. *
 2
 
 En règle générale, il n’est pas nécessaire de réaliser un rapport intermédiaire
@@ -2272,7 +2276,7 @@ durant l’année de parution du rapport sur l’exécution des prestations.
 6.4 Procédure de controlling
 Art. 128
 1
-Au moins un entretien de controlling est organisé chaque année entre la Direction de l’instruction publique et l’Université.
+Au moins un entretien de controlling est organisé chaque année entre la Direction de l’instruction publique et de la culture et l’Université. *
 2
 
 L’entretien de controlling permet d’évaluer le niveau de réalisation des objectifs contenus dans le mandat de prestations.
@@ -2283,16 +2287,15 @@ Les rapports présentés par l’Université constituent la base de l’entretie
 4
 
 Chaque année, dans le cadre de l’approbation des comptes annuels et de la
-lecture du rapport de gestion, la Direction de l’instruction publique établit un
-rapport à l’intention du Conseil-exécutif, dans lequel elle évalue le niveau de
-réalisation des objectifs.
+lecture du rapport de gestion, la Direction de l’instruction publique et de la
+culture établit un rapport à l’intention du Conseil-exécutif, dans lequel elle évalue le niveau de réalisation des objectifs. *
 5
 
 Le Conseil-exécutif mène en règle générale un entretien annuel avec la direction de l’Université à propos des enjeux et des priorités de la politique de la formation.
 6
 
-La Direction de l’instruction publique assure la collaboration des Directions
-concernées.
+La Direction de l’instruction publique et de la culture assure la collaboration
+des Directions concernées. *
 
 6.5 Financement
 Art. 129
@@ -2362,7 +2365,7 @@ Les comptes sont clos au 31 décembre.
 5
 
 L’Université élabore un manuel relatif à la présentation des comptes, qui doit
-être vérifié par le Contrôle des finances et approuvé par la Direction de l’instruction publique.
+être vérifié par le Contrôle des finances et approuvé par la Direction de l’instruction publique et de la culture. *
 Art. 132
 Gestion des liquidités
 1
@@ -2411,9 +2414,8 @@ leurs droits et obligations.
 6.6 Immeubles
 Art. 135
 1
-L’Université coordonne ses besoins en locaux et établit un plan de développement immobilier périodique à l’intention de la Direction de l’instruction publique
-en tenant compte du plan de développement des hautes écoles et du mandat
-de prestations.
+L’Université coordonne ses besoins en locaux et établit un plan de développement immobilier périodique à l’intention de la Direction de l’instruction publique et de la culture en tenant compte du plan de développement des hautes
+écoles et du mandat de prestations. *
 2
 
 Dans le cadre de la procédure de controlling, elle rend compte de sa consommation de surface durant la période sous revue en s’appuyant sur des chiffres
@@ -2436,8 +2438,8 @@ transférée par legs ou donation.
 
 Si, dans le cadre de l’exécution de mandats de tiers, l’Université loue des immeubles pour une durée limitée à la charge des moyens correspondants, le
 contrat de location applicable doit être porté à la connaissance de la Direction
-de l’instruction publique et de la Direction des travaux publics, des transports et
-de l’énergie.
+de l’instruction publique et de la culture et de la Direction des travaux publics et
+des transports. *
 
 7 Commission de recours
 Art. 136 * Composition
@@ -3365,6 +3367,28 @@ Décision
 19.12.2018
 19.12.2018
 19.12.2018
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
 
 436.111.1
 Entrée en vigueur
@@ -3375,6 +3399,28 @@ Entrée en vigueur
 01.08.2019
 01.08.2019
 01.08.2019
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
 
 Elément
 
@@ -3389,6 +3435,28 @@ Art. 86 al. 1
 Art. 86 al. 2
 Titre T3
 Art. T3-1
+Art. 4 al. 2
+Art. 33 al. 3
+Art. 44 al. 3
+Art. 94 al. 3
+Art. 99 al. 1
+Art. 113 al. 1
+Art. 113 al. 3
+Art. 118 al. 1
+Art. 118 al. 2
+Art. 122 al. 3
+Art. 123 al. 2
+Art. 124 al. 1
+Art. 124 al. 2
+Art. 126 al. 3
+Art. 126 al. 4
+Art. 127 al. 1
+Art. 128 al. 1
+Art. 128 al. 4
+Art. 128 al. 6
+Art. 131 al. 5
+Art. 135 al. 1
+Art. 135 al. 5
 
 abrogé
 modifié
@@ -3397,6 +3465,28 @@ modifié
 modifié
 introduit
 introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 19-002
 19-002
@@ -3405,6 +3495,28 @@ introduit
 19-002
 19-002
 19-002
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
 
 436.111.1
 
@@ -3426,6 +3538,7 @@ Art. 4 al. 1, g
 Art. 4 al. 1, h
 Art. 4 al. 1, i
 Art. 4 al. 2
+Art. 4 al. 2
 Art. 10 al. 2
 Art. 10 al. 3
 Art. 12 al. 3
@@ -3442,9 +3555,11 @@ Art. 27 al. 3
 Art. 29 al. 4
 Art. 31 al. 1
 Art. 31 al. 1a
+Art. 33 al. 3
 Art. 35 al. 1
 Art. 36 al. 1
 Art. 39 al. 1a
+Art. 44 al. 3
 Art. 49 al. 1, e1
 Art. 50 al. 1, a
 Art. 50 al. 1, c
@@ -3453,9 +3568,6 @@ Art. 50 al. 1, e
 Art. 50 al. 1, e1
 Art. 50 al. 1, e2
 Art. 50 al. 2
-Art. 51 al. 3
-Art. 51a
-Art. 51a al. 2
 
 12.09.2012
 22.06.2016
@@ -3468,6 +3580,7 @@ Art. 51a al. 2
 22.06.2016
 22.06.2016
 22.06.2016
+22.04.2020
 22.06.2016
 22.06.2016
 22.06.2016
@@ -3484,9 +3597,11 @@ Art. 51a al. 2
 19.12.2018
 19.12.2018
 19.12.2018
+22.04.2020
 19.12.2018
 19.12.2018
 06.12.2017
+22.04.2020
 19.12.2018
 19.12.2018
 19.12.2018
@@ -3494,9 +3609,6 @@ Art. 51a al. 2
 19.12.2018
 19.12.2018
 19.12.2018
-19.12.2018
-22.06.2016
-22.06.2016
 19.12.2018
 
 Entrée en vigueur
@@ -3511,6 +3623,7 @@ Entrée en vigueur
 01.09.2016
 01.09.2016
 01.09.2016
+01.07.2020
 01.09.2016
 01.09.2016
 01.09.2016
@@ -3527,9 +3640,11 @@ Entrée en vigueur
 01.02.2019
 01.02.2019
 01.02.2019
+01.07.2020
 01.02.2019
 01.02.2019
 01.02.2018
+01.07.2020
 01.02.2019
 01.08.2019
 01.08.2019
@@ -3537,9 +3652,6 @@ Entrée en vigueur
 01.02.2019
 01.02.2019
 01.02.2019
-01.02.2019
-01.09.2016
-01.09.2016
 01.02.2019
 
 Modification
@@ -3557,6 +3669,7 @@ introduit
 introduit
 introduit
 introduit
+modifié
 abrogé
 abrogé
 modifié
@@ -3575,16 +3688,15 @@ modifié
 introduit
 modifié
 modifié
+modifié
 introduit
+modifié
 introduit
 modifié
 abrogé
 abrogé
 modifié
 introduit
-introduit
-modifié
-modifié
 introduit
 modifié
 
@@ -3599,6 +3711,7 @@ modifié
 16-045
 16-045
 16-045
+20-038
 16-045
 16-045
 16-045
@@ -3615,9 +3728,11 @@ modifié
 19-001
 19-001
 19-001
+20-038
 19-001
 19-001
 18-005
+20-038
 19-001
 19-002
 19-002
@@ -3625,9 +3740,6 @@ modifié
 19-001
 19-001
 19-001
-19-001
-16-045
-16-045
 19-001
 
 57
@@ -3638,6 +3750,9 @@ Elément
 
 Décision
 
+Art. 51 al. 3
+Art. 51a
+Art. 51a al. 2
 Art. 51a al. 3
 Art. 51a al. 5
 Art. 51a al. 5
@@ -3679,10 +3794,10 @@ Art. 83 al. 4
 Titre 3.3.7.1a
 Art. 83a
 Art. 83b
-Titre 3.3.7.2
-Titre 3.3.7.2
-Art. 84 al. 1
 
+22.06.2016
+22.06.2016
+19.12.2018
 19.12.2018
 22.06.2016
 19.12.2018
@@ -3712,9 +3827,6 @@ Art. 84 al. 1
 19.12.2018
 19.12.2018
 22.06.2016
-19.12.2018
-19.12.2018
-19.12.2018
 19.12.2018
 19.12.2018
 19.12.2018
@@ -3729,6 +3841,9 @@ Art. 84 al. 1
 19.12.2018
 
 Entrée en vigueur
+01.09.2016
+01.09.2016
+01.02.2019
 01.02.2019
 01.08.2017
 01.02.2019
@@ -3770,14 +3885,14 @@ Entrée en vigueur
 01.08.2019
 01.08.2019
 01.08.2019
-01.02.2019
-01.08.2019
-01.08.2019
 
 Modification
 
 Référence ROB
 
+modifié
+introduit
+modifié
 modifié
 introduit
 modifié
@@ -3819,10 +3934,10 @@ modifié
 introduit
 introduit
 introduit
-modifié
-modifié
-abrogé
 
+16-045
+16-045
+19-001
 19-001
 16-045
 19-001
@@ -3862,9 +3977,6 @@ abrogé
 19-001
 19-001
 19-002
-19-002
-19-002
-19-001
 19-002
 19-002
 
@@ -3876,6 +3988,9 @@ Elément
 
 Décision
 
+Titre 3.3.7.2
+Titre 3.3.7.2
+Art. 84 al. 1
 Art. 84 al. 3
 Art. 85 al. 1
 Art. 85 al. 1
@@ -3888,16 +4003,229 @@ Art. 86 al. 2
 Art. 86 al. 2
 Art. 91 al. 2
 Art. 91 al. 4
+Art. 94 al. 3
 Art. 95 al. 3
+Art. 99 al. 1
 Art. 110 al. 1, i
 Art. 110 al. 2
+Art. 113 al. 1
+Art. 113 al. 3
+Art. 118 al. 1
+Art. 118 al. 2
+Art. 122 al. 3
+Art. 123 al. 2
+Art. 124 al. 1
+Art. 124 al. 2
+Art. 126 al. 3
+Art. 126 al. 4
+Art. 127 al. 1
+Art. 128 al. 1
+Art. 128 al. 4
+Art. 128 al. 6
 Art. 131 al. 3
+Art. 131 al. 5
+Art. 135 al. 1
+Art. 135 al. 5
 Art. 136
 Art. 137 al. 1
 Titre T1
 Art. T1-1
 Art. T1-2
 Art. T1-3
+
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+22.06.2016
+22.06.2016
+22.04.2020
+22.06.2016
+22.04.2020
+22.06.2016
+19.12.2018
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.06.2016
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2015
+22.04.2015
+22.06.2016
+22.06.2016
+22.06.2016
+22.06.2016
+
+Entrée en vigueur
+01.02.2019
+01.08.2019
+01.08.2019
+01.02.2019
+01.02.2019
+01.08.2019
+01.08.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.08.2019
+01.02.2019
+01.08.2019
+01.09.2016
+01.09.2016
+01.07.2020
+01.09.2016
+01.07.2020
+01.09.2016
+01.02.2019
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.09.2016
+01.07.2020
+01.07.2020
+01.07.2020
+01.05.2015
+01.05.2015
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+
+Modification
+
+Référence ROB
+
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+abrogé
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+
+19-001
+19-002
+19-002
+19-001
+19-001
+19-002
+19-002
+19-001
+19-001
+19-001
+19-002
+19-001
+19-002
+16-045
+16-045
+20-038
+16-045
+20-038
+16-045
+19-001
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+16-045
+20-038
+20-038
+20-038
+15-33
+15-33
+16-045
+16-045
+16-045
+16-045
+
+59
+
+436.111.1
+
+Elément
+
+Décision
+
 Art. T1-4
 Titre T2
 Art. T2-1
@@ -3920,200 +4248,6 @@ Art. A2-1 al. 1, i
 Art. A2-1 al. 1, j
 Art. A2-1 al. 1, 1.
 Art. A2-1 al. 1, 2.
-
-19.12.2018
-19.12.2018
-19.12.2018
-19.12.2018
-19.12.2018
-19.12.2018
-19.12.2018
-19.12.2018
-19.12.2018
-19.12.2018
-22.06.2016
-22.06.2016
-22.06.2016
-22.06.2016
-19.12.2018
-22.06.2016
-22.04.2015
-22.04.2015
-22.06.2016
-22.06.2016
-22.06.2016
-22.06.2016
-22.06.2016
-06.12.2017
-06.12.2017
-19.12.2018
-19.12.2018
-22.06.2016
-22.06.2016
-22.06.2016
-22.06.2016
-22.06.2016
-22.06.2016
-22.06.2016
-22.06.2016
-22.06.2016
-22.06.2016
-22.06.2016
-22.06.2016
-22.06.2016
-22.06.2016
-22.06.2016
-22.06.2016
-22.06.2016
-
-Entrée en vigueur
-01.02.2019
-01.02.2019
-01.08.2019
-01.08.2019
-01.02.2019
-01.02.2019
-01.02.2019
-01.08.2019
-01.02.2019
-01.08.2019
-01.09.2016
-01.09.2016
-01.09.2016
-01.09.2016
-01.02.2019
-01.09.2016
-01.05.2015
-01.05.2015
-01.09.2016
-01.09.2016
-01.09.2016
-01.09.2016
-01.09.2016
-01.02.2018
-01.02.2018
-01.08.2019
-01.08.2019
-01.09.2016
-01.09.2016
-01.09.2016
-01.09.2016
-01.09.2016
-01.09.2016
-01.09.2016
-01.09.2016
-01.09.2016
-01.09.2016
-01.09.2016
-01.09.2016
-01.09.2016
-01.09.2016
-01.09.2016
-01.09.2016
-01.09.2016
-
-Modification
-
-Référence ROB
-
-modifié
-modifié
-modifié
-abrogé
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-abrogé
-abrogé
-abrogé
-modifié
-modifié
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-abrogé
-abrogé
-
-19-001
-19-001
-19-002
-19-002
-19-001
-19-001
-19-001
-19-002
-19-001
-19-002
-16-045
-16-045
-16-045
-16-045
-19-001
-16-045
-15-33
-15-33
-16-045
-16-045
-16-045
-16-045
-16-045
-18-005
-18-005
-19-002
-19-002
-16-045
-16-045
-16-045
-16-045
-16-045
-16-045
-16-045
-16-045
-16-045
-16-045
-16-045
-16-045
-16-045
-16-045
-16-045
-16-045
-16-045
-
-59
-
-436.111.1
-
-Elément
-
-Décision
-
 Art. A2-1 al. 1, 3.
 Art. A2-1 al. 1, 4.
 Art. A2-1 al. 1, 5.
@@ -4123,6 +4257,28 @@ Art. A2-1 al. 2, b
 Art. A2-1 al. 3
 
 22.06.2016
+06.12.2017
+06.12.2017
+19.12.2018
+19.12.2018
+22.06.2016
+22.06.2016
+22.06.2016
+22.06.2016
+22.06.2016
+22.06.2016
+22.06.2016
+22.06.2016
+22.06.2016
+22.06.2016
+22.06.2016
+22.06.2016
+22.06.2016
+22.06.2016
+22.06.2016
+22.06.2016
+22.06.2016
+22.06.2016
 22.06.2016
 22.06.2016
 22.06.2016
@@ -4131,6 +4287,28 @@ Art. A2-1 al. 3
 22.06.2016
 
 Entrée en vigueur
+01.09.2016
+01.02.2018
+01.02.2018
+01.08.2019
+01.08.2019
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
 01.09.2016
 01.09.2016
 01.09.2016
@@ -4143,6 +4321,28 @@ Modification
 
 Référence ROB
 
+introduit
+introduit
+introduit
+introduit
+introduit
+abrogé
+abrogé
+abrogé
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+abrogé
+abrogé
 abrogé
 abrogé
 abrogé
@@ -4151,6 +4351,28 @@ introduit
 introduit
 abrogé
 
+16-045
+18-005
+18-005
+19-002
+19-002
+16-045
+16-045
+16-045
+16-045
+16-045
+16-045
+16-045
+16-045
+16-045
+16-045
+16-045
+16-045
+16-045
+16-045
+16-045
+16-045
+16-045
 16-045
 16-045
 16-045
