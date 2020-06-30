@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "230"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2019-03-26"
-source: "https://www.lexfind.ch/tolv/123116/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/189006/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22160"
 format: "pdf"
 ---
@@ -39,7 +39,7 @@ die Zivilstandskreise fest.
 2 Umfasst ein Kreis das Gebiet mehrerer Gemeinden, so regeln die
 Gemeinden in einem Vertrag, wer die Rechte und Pflichten wahrnimmt, die nach Gesetz der Gemeinde oder einem Gemeindeorgan
 zukommen. Die Verordnung regelt das Nähere.
-1. 4. 19 - 104
+1. 7. 20 - 109
 
 1
 
@@ -117,7 +117,7 @@ das Verzeichnis der Beibehaltungs- und Unterstellungserklärungen
 (Art. 9 e und 10 b Schlusstitel ZGB20).
 2 Es verwahrt das geschlossene Güterrechtsregister.
 
-1. 4. 19 - 104
+1. 7. 20 - 109
 
 3
 
@@ -130,7 +130,9 @@ EG ZGB
 V. Polizei61
 § 42 a.61 1 Die Polizei ist die zuständige Stelle im Sinne von
 Art. 28 b Abs. 4 ZGB20.
-2 Liegt ein Fall häuslicher Gewalt im Sinne von § 2 des Gewaltschutzgesetzes vom 19. Juni 2006 (GSG)8 vor, richtet sich das Verfahren nach diesem Gesetz.
+2 Liegt ein Fall von häuslicher Gewalt oder Stalking im Sinne von
+§ 2 des Gewaltschutzgesetzes vom 19. Juni 2006 (GSG)8 vor, richtet sich
+das Verfahren nach diesem Gesetz.80
 3 In den übrigen Fällen sind die §§ 3 Abs. 3, 4, 5 und 7 Abs. 1 GSG8
 sinngemäss anwendbar.
 
@@ -193,7 +195,7 @@ Erster Abschnitt: Personenrecht
 Recht der Persönlichkeit nach Massgabe der besonderen Gesetze und,
 soweit diese nichts bestimmen, sobald der Wille, als Körperschaft zu
 bestehen, aus den Statuten ersichtlich ist.
-1. 4. 19 - 104
+1. 7. 20 - 109
 
 5
 
@@ -261,7 +263,7 @@ PartG22).59
 § 70.74
 § 71.53
 
-1. 4. 19 - 104
+1. 7. 20 - 109
 
 7
 
@@ -329,7 +331,7 @@ Gemeinde abzugeben.
 Abis.38
 § 124 a.38
 
-1. 4. 19 - 104
+1. 7. 20 - 109
 
 9
 
@@ -396,7 +398,7 @@ der Einsprachen einzelner Erben anordnen.
 § 134 a.65 Die Bestellung von Sachverständigen für die Feststellung des Anrechnungswertes von Grundstücken nach Art. 618 ZGB20
 erfolgt durch das Einzelgericht gemäss § 137 lit. k GOG2.
 
-1. 4. 19 - 104
+1. 7. 20 - 109
 
 11
 
@@ -470,7 +472,7 @@ I. Recht zu bauen und zu graben
 § 168. Wird jemand dadurch, dass ein Grundeigentümer sein
 Eigentumsrecht überschreitet (Art. 679 und 684 ZGB20), geschädigt
 oder mit Schaden bedroht, so kann er zunächst den Schutz der Polizeibehörde anrufen.
-1. 4. 19 - 104
+1. 7. 20 - 109
 
 13
 
@@ -542,7 +544,7 @@ V. Einfriedigung
 Grundeigentümers nicht näher, als die Hälfte ihrer Höhe beträgt,
 jedenfalls aber nicht näher als 60 cm von der Grenze gehalten werden.
 
-1. 4. 19 - 104
+1. 7. 20 - 109
 
 15
 
@@ -608,7 +610,7 @@ nicht verpflichtet, im Interesse des Fusswegberechtigten, welcher hohe
 Lasten tragen will, die Bäume längs des Fussweges höher als zwei
 Meter aufzustücken.
 
-1. 4. 19 - 104
+1. 7. 20 - 109
 
 17
 
@@ -677,7 +679,7 @@ und Erschliessungsanlagen, für Beiträge an die Kosten der Erstellung von Priva
 der Pflicht zur Erstellung von Fahrzeugabstellplätzen (§ 246 Planungs- und Baugesetz10) und für Ersatzabgaben für Grundwasseranreicherungsanlagen (§ 71 Wasserwirtschaftsgesetz12),
 a.
 
-1. 4. 19 - 104
+1. 7. 20 - 109
 
 19
 
@@ -755,7 +757,7 @@ werden.
 2 Der Verpfänder ist berechtigt, das Pfand jederzeit durch Zahlung
 des Darlehens und der Zinsen einzulösen.
 
-1. 4. 19 - 104
+1. 7. 20 - 109
 
 21
 
@@ -820,7 +822,7 @@ Beurkundung herstellen (Art. 948 ZGB20).
 2 Das Obergericht erlässt die näheren Vorschriften über die Art der
 Ausstellung, Prüfung und Unterzeichnung der Pfandtitel6. Es kann für
 die Kontrolle weitere Bestimmungen aufstellen.
-1. 4. 19 - 104
+1. 7. 20 - 109
 
 23
 
@@ -883,7 +885,7 @@ Geschäfte sie vermitteln,
 die Geschäftsbücher der Gewerbetreibenden und Handwerker für
 ihre Kunden und Angestellten, Arbeiter und Gesellen.
 
-1. 4. 19 - 104
+1. 7. 20 - 109
 
 25
 
@@ -960,7 +962,7 @@ die Abtretung oder Belastung von Grundeigentum abgeschlossen wird.
 die nicht unterzeichnen können, sowie über die Form der Beurkundung und die Aufbewahrung der Urkunden. Es kann für bestimmte
 Beurkundungsgeschäfte abweichende Vorschriften aufstellen.
 
-1. 4. 19 - 104
+1. 7. 20 - 109
 
 27
 
@@ -1026,7 +1028,7 @@ III. Eltern- und Kindesrecht
 
 IV. Vormundschaftsrecht
 § 256.
-1. 4. 19 - 104
+1. 7. 20 - 109
 
 29
 
@@ -1094,7 +1096,7 @@ entweder abzulösen oder auf das ganze Grundstück auszudehnen.
 nicht eingetragenen dinglichen Rechte erlöschen, sofern sie nicht binnen zwei Jahren zur Eintragung gelangen (Art. 44 Abs. 2 Schlusstitel
 ZGB20).
 
-1. 4. 19 - 104
+1. 7. 20 - 109
 
 31
 
@@ -1171,21 +1173,21 @@ OS 29, 145 und GS II, 214. Vom Bundesrat genehmigt am 19. Mai 1911.
 LS 211.1.
 3 LS 232.3.
 4 LS 242.
+5 LS 242.2.
+6 LS 252.
 2
 
-1. 4. 19 - 104
+1. 7. 20 - 109
 
 33
 
 230
-5
+7
 
 EG ZGB
 
-LS 242.2.
-LS 252.
-7 LS 252.1.
-8 LS 351.
+LS 252.1.
+LS 351.
 9 LS 631.1.
 10 LS 700.1.
 11 LS 722.1.
@@ -1223,7 +1225,9 @@ Kraft seit 1. Januar 1983 (OS 48, 618).
 1. Januar 1988.
 40 Fassung gemäss Notariatsgesetz vom 9. Juni 1985 (OS 49, 423). In Kraft seit
 1. Januar 1989 (OS 50, 530).
-6
+41 Eingefügt durch Staatsbeitragsgesetz vom 1. April 1990 (OS 51, 77). In Kraft
+seit 1. Januar 1991 (OS 51, 350).
+8
 
 34
 
@@ -1231,11 +1235,9 @@ EG ZGB
 
 230
 
-41
+42
 
-Eingefügt durch Staatsbeitragsgesetz vom 1. April 1990 (OS 51, 77). In Kraft
-seit 1. Januar 1991 (OS 51, 350).
-42 Fassung gemäss Wasserwirtschaftsgesetz vom 2. Juni 1991 (OS 51, 707). In
+Fassung gemäss Wasserwirtschaftsgesetz vom 2. Juni 1991 (OS 51, 707). In
 Kraft seit 1. Januar 1993 (OS 52, 255).
 43 Eingefügt durch G vom 20. Februar 1994 (OS 52, 817). In Kraft seit 1. November 1994 (OS 52, 819).
 44 Eingefügt durch G vom 12. März 1995 (OS 53, 167). In Kraft seit 1. Januar
@@ -1274,19 +1276,19 @@ des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006
 Kraft seit 1. Januar 2008.
 60 Fassung gemäss G über die Anpassung des kantonalen Rechts an das Partnerschaftsgesetz des Bundes vom 9. Juli 2007 (OS 62, 429; ABl 2006, 1703). In
 Kraft seit 1. Januar 2008.
+61 Eingefügt durch G vom 24. September 2007 (OS 62, 595; ABl 2007, 409). In
+Kraft seit 1. Januar 2008.
 
-1. 4. 19 - 104
+1. 7. 20 - 109
 
 35
 
 230
-61
+62
 
 EG ZGB
 
-Eingefügt durch G vom 24. September 2007 (OS 62, 595; ABl 2007, 409). In
-Kraft seit 1. Januar 2008.
-62 Fassung gemäss G vom 24. September 2007 (OS 62, 595; ABl 2007, 409). In
+Fassung gemäss G vom 24. September 2007 (OS 62, 595; ABl 2007, 409). In
 Kraft seit 1. Januar 2008.
 63 Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
 2010.
@@ -1322,5 +1324,6 @@ seit 1. April 2016.
 78 Fassung gemäss Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 201304-19). In Kraft seit 1. Januar 2018.
 79 Fassung gemäss Berichtigung vom 26. März 2019 (OS 74, 149). In Kraft seit
 26. März 2019.
+80 Fassung gemäss Gewaltschutzgesetz vom 13. Januar 2020 (OS 75, 301; ABl 201903-22). In Kraft seit 1. Juli 2020.
 
 36
