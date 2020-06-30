@@ -4,8 +4,8 @@ sr: "910.18"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2498_2498_2498"
 title: "Verordnung vom 22. September 1997 über die biologische Landwirtschaft und die Kennzeichnung biologisch produzierter Erzeugnisse und Lebensmittel (Bio-Verordnung)"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2498_2498_2498/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2498_2498_2498-20190101-de-pdf-a.pdf"
+version: "2020-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2498_2498_2498/20200701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2498_2498_2498-20200701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Erzeugnisse und Lebensmittel1
 910.18
 
 (Bio-Verordnung)
-vom 22. September 1997 (Stand am 1. Januar 2019)
+vom 22. September 1997 (Stand am 1. Juli 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 14 Absatz 1 Buchstabe a, 15 und 177 des Landwirtschaftsgesetzes vom 29. April 19982 (LwG),
@@ -76,9 +76,8 @@ Ausdruck gemäss Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
 Förderung der Landwirtschaft im Allgemeinen
 
 2 Sie gilt auch für als Lebensmittel oder Futtermittel verwendete Hefen.9
-3 Sie gilt nicht für Insekten im Sinne der Lebensmittelgesetzgebung und für Erzeug-
+3 Sie gilt nicht für Insekten im Sinne der Lebensmittelgesetzgebung und für Erzeugnisse der Jagd, der Fischerei und der Aquakultur.10
 
-nisse der Jagd, der Fischerei und der Aquakultur.10
 Art. 211
 
 Kennzeichnung
@@ -190,9 +189,10 @@ b.
 
 Der Einsatz chemisch-synthetischer Hilfsstoffe und Zutaten wird vermieden.
 
-c.23 Gentechnisch veränderte Organismen und deren Folgeprodukte dürfen nicht
-verwendet werden; davon ausgenommen sind veterinärmedizinische Erzeugnisse.
-d.
+c.23 Nicht in Lebens- oder Futtermitteln oder als Lebensmittel, Futtermittel, Verarbeitungshilfsstoff, Pflanzenschutzmittel, Düngemittel, Bodenverbesserer,
+Pflanzenvermehrungsmaterial, Mikroorganismus oder Tier dürfen verwendet
+werden:
+1. gentechnisch veränderte Organismen;
 16
 17
 18
@@ -201,9 +201,6 @@ d.
 21
 22
 23
-
-Die Erzeugnisse werden nicht mit ionisierenden Strahlen behandelt, und es
-werden keine bestrahlten Produkte verwendet.
 
 Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6181).
@@ -218,14 +215,26 @@ Fassung gemäss Ziff. I der V vom 23. Aug. 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2491).
 Fassung gemäss Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 6317).
-Fassung gemäss Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 6317).
+Fassung gemäss Anhang Ziff. 1 der V vom 27. Mai 2020, in Kraft seit 1. Juli 2020
+(AS 2020 2229).
 
 3
 
 910.18
 
 Förderung der Landwirtschaft im Allgemeinen
+
+2.
+3.
+d.
+
+Erzeugnisse, die aus gentechnisch veränderten Organismen hergestellt
+wurden;
+Erzeugnisse, die durch gentechnisch veränderte Organismen hergestellt
+wurden.
+
+Die Erzeugnisse werden nicht mit ionisierenden Strahlen behandelt, und es
+werden keine bestrahlten Produkte verwendet.
 
 e.24 Die Zahl der Nutztiere ist an die für das Verwenden der Hofdünger geeignete eigene oder gepachtete landwirtschaftliche Nutzfläche anzupassen.
 f.25 Die Nutztiere werden während ihrer gesamten Lebensdauer auf Biobetrieben
@@ -252,13 +261,6 @@ c.32 Aufbereitung: Arbeitsgänge zur Haltbarmachung und/oder Verarbeitung
 landwirtschaftlicher Erzeugnisse einschliesslich der Schlachtung und der
 Zerlegung tierischer Erzeugnisse sowie Verpackung und/oder Veränderung
 der Form des Hinweises auf die biologische Landwirtschaft bei der Etikettierung frischer, haltbar gemachter und/oder verarbeiteter Erzeugnisse;
-d.
-
-Vermarktung: das Vorrätighalten zum Verkauf, der Verkauf oder ein anderes
-Inverkehrbringen und das Ausliefern eines Erzeugnisses;
-
-e.33 Folgeprodukte von gentechnisch veränderten Organismen: Stoffe, die aus
-oder durch gentechnisch veränderte Organismen erzeugt werden, jedoch keine gentechnisch veränderten Organismen enthalten;
 
 24
 25
@@ -270,7 +272,6 @@ oder durch gentechnisch veränderte Organismen erzeugt werden, jedoch keine gent
 30
 31
 32
-33
 
 4
 
@@ -290,13 +291,18 @@ Fassung gemäss Ziff. I der V vom 23. Aug. 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2491).
 Fassung gemäss Ziff. I der V vom 23. Aug. 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2491).
-Eingefügt durch Ziff. I der V vom 23. Aug. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2491).
 
 910.18
 
 Bio-Verordnung
 
+d.
+
+Vermarktung: das Vorrätighalten zum Verkauf, der Verkauf oder ein anderes
+Inverkehrbringen und das Ausliefern eines Erzeugnisses;
+
+e.33 Folgeprodukte von gentechnisch veränderten Organismen: Stoffe, die aus
+oder durch gentechnisch veränderte Organismen erzeugt werden, jedoch keine gentechnisch veränderten Organismen enthalten;
 f.34 Kontrolldossier: alle für die Kontrolle und die Zertifizierung eines Unternehmens relevanten Informationen und Dokumente.
 Art. 535
 
@@ -337,19 +343,15 @@ Ausnahmen von der Gesamtbetrieblichkeit
 1 Innerhalb eines Biobetriebes können Flächen mit Dauerkulturen nicht biologisch
 
 bewirtschaftet werden, sofern für diese Flächen der ökologische Leistungsnachweis
-nach den Artikeln 11–25 der Direktzahlungsverordnung vom 23. Oktober 201338
-(DZV) erbracht wird.39
-2 Innerhalb eines nicht biologisch bewirtschafteten Betriebes können Flächen mit
 
-Dauerkulturen biologisch bewirtschaftet werden, sofern für den nicht biologisch
-
+33
 34
 35
 36
 37
-38
-39
 
+Eingefügt durch Ziff. I der V vom 23. Aug. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2491).
 Eingefügt durch Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015
 (AS 2014 3969).
 Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
@@ -357,9 +359,6 @@ Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
 SR 910.91
 Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015
 (AS 2014 3969).
-SR 910.13
-Fassung gemäss Anhang 9 Ziff. 14 der Direktzahlungsverordnung vom 23. Okt. 2013,
-in Kraft seit 1. Jan. 2014 (AS 2013 4145).
 
 5
 
@@ -367,12 +366,14 @@ in Kraft seit 1. Jan. 2014 (AS 2013 4145).
 
 Förderung der Landwirtschaft im Allgemeinen
 
+nach den Artikeln 11–25 der Direktzahlungsverordnung vom 23. Oktober 201338
+(DZV) erbracht wird.39
+2 Innerhalb eines nicht biologisch bewirtschafteten Betriebes können Flächen mit
+
+Dauerkulturen biologisch bewirtschaftet werden, sofern für den nicht biologisch
 bewirtschafteten Betriebsteil der ökologische Leistungsnachweis nach den Artikeln 11–25 DZV erbracht wird.40
-3 Flächen mit Dauerkulturen nach den Absätzen 1 und 2 müssen während mindes-
-
-tens fünf Jahren dieselben sein.
+3 Flächen mit Dauerkulturen nach den Absätzen 1 und 2 müssen während mindestens fünf Jahren dieselben sein.
 4 Eine Dauerkultur nach einem der Buchstaben a–i von Artikel 22 Absatz 1 der
-
 landwirtschaftlichen Begriffsverordnung vom 7. Dezember 199841 muss innerhalb
 eines Betriebes entweder gesamthaft biologisch oder gesamthaft nicht biologisch
 bewirtschaftet werden.
@@ -414,19 +415,20 @@ schriftliche Stellungnahme des Kantons ein, in dessen Gebiet der Betrieb liegt.4
 
 auch nicht biologisch produzieren, sofern zwischen den Produktionsbereichen ein
 getrennter Warenfluss besteht.44
-8 Für Forschungszwecke kann das WBF einzelnen Betrieben Ausnahmen vom Erfor-
 
-dernis der Gesamtbetrieblichkeit bewilligen.45
-
+38
+39
 40
 41
 42
 43
 44
-45
 
 6
 
+SR 910.13
+Fassung gemäss Anhang 9 Ziff. 14 der Direktzahlungsverordnung vom 23. Okt. 2013,
+in Kraft seit 1. Jan. 2014 (AS 2013 4145).
 Fassung gemäss Anhang 9 Ziff. 14 der Direktzahlungsverordnung vom 23. Okt. 2013,
 in Kraft seit 1. Jan. 2014 (AS 2013 4145).
 SR 910.91
@@ -436,12 +438,14 @@ Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
 (AS 2017 6083).
 Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
 (AS 2017 6083).
-Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 6083).
 
 910.18
 
 Bio-Verordnung
+
+8 Für Forschungszwecke kann das WBF einzelnen Betrieben Ausnahmen vom Erfor-
+
+dernis der Gesamtbetrieblichkeit bewilligen.45
 
 2. Abschnitt: Umstellung
 Art. 8
@@ -468,10 +472,13 @@ den, so kann ein Biobetrieb mit Wein-, Obst-, Gemüse- oder Zierpflanzenanbau
 schrittweise auf die biologische Produktion umstellen. Der gesamte Betrieb muss
 innert fünf Jahren vollständig umgestellt werden; vorbehalten bleiben Betriebe nach
 Artikel 7 Absatz 1.
-2 Die Zertifizierungsstelle entscheidet über die Zulassung der schrittweisen Umstel-
-
-lung.48
+2 Die Zertifizierungsstelle entscheidet über die Zulassung der schrittweisen Umstellung.48
 3 Voraussetzung dazu ist insbesondere:
+
+45
+46
+47
+48
 
 a.
 
@@ -490,25 +497,14 @@ d.
 
 die getrennte Ernte und Lagerung der unterschiedlich produzierten Erzeugnisse;
 
-e.49 die Erbringung des ökologischen Leistungsnachweises nach den Artikeln 11–25 DZV50 für die nicht biologisch bewirtschafteten Flächen;
-f.
-
-46
-47
-48
-49
-50
-
-die jährliche Entnahme einer Stichprobe zur Rückstandsanalyse von den biologisch produzierten Produkten;
+Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6083).
 Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6181).
 Eingefügt durch Ziff. I der V vom 7. Dez. 1998 (AS 1999 399). Fassung gemäss Ziff. I
 der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6083).
 Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
 (AS 2017 6083).
-Fassung gemäss Anhang 9 Ziff. 14 der Direktzahlungsverordnung vom 23. Okt. 2013,
-in Kraft seit 1. Jan. 2014 (AS 2013 4145).
-SR 910.13
 
 7
 
@@ -516,9 +512,13 @@ SR 910.13
 
 Förderung der Landwirtschaft im Allgemeinen
 
+e.49 die Erbringung des ökologischen Leistungsnachweises nach den Artikeln 11–25 DZV50 für die nicht biologisch bewirtschafteten Flächen;
+f.
+
+die jährliche Entnahme einer Stichprobe zur Rückstandsanalyse von den biologisch produzierten Produkten;
+
 g.51 Die Einhaltung der weiteren Anforderungen im Anhang 1.
 4 Ist die sofortige vollständige Umstellung der Nutztierhaltung nicht zumutbar, so
-
 kann die Zertifizierungsstelle dem Betrieb gestatten, die Tierhaltung innert drei
 Jahren schrittweise nach Tierkategorien umzustellen.52
 5 Nicht zulässig ist die Parallelproduktion von:
@@ -540,6 +540,16 @@ Fruchtbarkeit und biologische Aktivität des Bodens
 
 möglich zu steigern. Zu diesem Zweck sind insbesondere folgende Massnahmen zu
 treffen:
+
+49
+50
+51
+52
+53
+54
+
+8
+
 a.
 
 Der Boden ist so zu bewirtschaften, dass er aufgrund seiner physikalischen,
@@ -560,22 +570,9 @@ Im Ackerbau muss die Bodenbedeckung so hoch sein, dass Bodenerosion
 sowie Verluste von Nährstoffen und Pflanzenschutzmitteln möglichst gering
 sind.
 
-e.
-
-Die Nutzungsintensität im Futterbau muss differenziert und dem Standort
-angepasst sein.
-
-2 Hydrokultur ist nicht gestattet.55
-
-51
-52
-53
-54
-
-55
-
-8
-
+Fassung gemäss Anhang 9 Ziff. 14 der Direktzahlungsverordnung vom 23. Okt. 2013,
+in Kraft seit 1. Jan. 2014 (AS 2013 4145).
+SR 910.13
 Fassung gemäss Ziff. I der V vom 23. Aug. 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2491).
 Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
@@ -585,12 +582,17 @@ Eingefügt durch Ziff. I der V vom 23. Aug. 2000, in Kraft seit 1. Jan. 2001
 Fassung des Ausdrucks gemäss Anhang 2 Ziff. 6 der Pflanzenschutzmittel-Verordnung
 vom 23. Juni 1999, in Kraft seit 1. Aug. 1999 (AS 1999 2045). Diese Änd. ist im ganzen
 Erlass berücksichtigt.
-Eingefügt durch Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 6317).
 
 910.18
 
 Bio-Verordnung
+
+e.
+
+Die Nutzungsintensität im Futterbau muss differenziert und dem Standort
+angepasst sein.
+
+2 Hydrokultur ist nicht gestattet.55
 
 Art. 11
 
@@ -638,14 +640,8 @@ Spritzentest
 Die Anforderungen an den Spritzentest und Spülwassertank für im Pflanzenschutz
 eingesetzte zapfwellenangetriebenen oder selbstfahrenden Geräte nach Anhang 1
 Ziffer 6.1 DZV59 sind einzuhalten. Demeter-Betriebe, die mit ihren Geräten ausschliesslich biologisch-dynamische Präparate ausbringen, sind davon ausgenommen.
-Art. 12
 
-Düngung
-
-1 Organische Dünger wie Hofdünger und Komposte müssen nach Möglichkeit aus
-
-dem eigenen Betrieb stammen.
-
+55
 56
 
 57
@@ -653,6 +649,8 @@ dem eigenen Betrieb stammen.
 
 59
 
+Eingefügt durch Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6317).
 [AS 2005 3035 4097 5211, 2006 4851, 2007 821 Ziff. III 1469 Anhang 4 Ziff. 54 1843
 4541 6291, 2008 2155 4377 Anhang 5 Ziff. 11 5271, 2009 401 Anhang Ziff. 3 2845,
 2010 2101. AS 2010 2331 Art. 84]. Siehe heute: die V vom 12. Mai 2010 (SR 916.161).
@@ -666,9 +664,15 @@ SR 910.13
 9
 
 910.18
+Art. 12
 
 Förderung der Landwirtschaft im Allgemeinen
 
+Düngung
+
+1 Organische Dünger wie Hofdünger und Komposte müssen nach Möglichkeit aus
+
+dem eigenen Betrieb stammen.
 2 Das WBF bestimmt die Dünger, die zulässig sind, und legt ihre Verwendung fest.
 
 Mineralische Stickstoffdünger dürfen nicht verwendet werden.60
@@ -679,7 +683,6 @@ kel 13 DZV61 und den Anforderungen nach Anhang 1 Ziffer 2 DZV nachzuweisen.62
 
 zugekaufte Dünger) darf bei besten Bedingungen im Talgebiet höchstens 2,5 Düngergrossvieheinheiten (DGVE) entsprechen. Sie ist nach Bodenbelastbarkeit, Höhenlage und topographischen Verhältnissen abzustufen. Liegen die kantonal festgelegten Grenzwerte gemäss Gewässerschutzgesetzgebung tiefer, so gelten diese.
 5 Für die Aktivierung von Kompost oder Boden können geeignete Mittel auf der
-
 Basis von Mikroorganismen oder auf pflanzlicher Basis, wie z. B. biodynamische
 Präparate, sowie Gesteinsmehle verwendet werden.
 6 Es dürfen nur Hofdüngerlieferungen von und zu Betrieben erfolgen, welche den
@@ -700,9 +703,9 @@ sein.
 3 Abweichend von Absatz 1 darf in-vitro vermehrtes, nach der Saatgut-Verordnung
 
 vom 7. Dezember 199864 zertifiziertes Pflanzmaterial verwendet werden.65
-3bis Das WBF legt eine Liste der Arten oder Untergruppen von Arten fest, von welchen in der Schweiz ausreichende Mengen an Saatgut und vegetativem Vermehrungsmaterial aus biologischer Landwirtschaft und eine ausreichende Anzahl von
-Sorten aus biologischer Landwirtschaft vorhanden sind.66
-4 Die Anforderungen der Saatgut-Verordnung bleiben vorbehalten.
+3bis Das WBF legt eine Liste der Arten oder Untergruppen von Arten fest, von wel-
+
+chen in der Schweiz ausreichende Mengen an Saatgut und vegetativem Vermeh-
 
 60
 61
@@ -711,7 +714,6 @@ Sorten aus biologischer Landwirtschaft vorhanden sind.66
 
 64
 65
-66
 
 10
 
@@ -725,13 +727,14 @@ Anhang 9 Ziff. 14 der Direktzahlungsverordnung vom 23. Okt. 2013, in Kraft seit
 1. Jan. 2014 (AS 2013 4145).
 SR 916.151
 Fassung gemäss Ziff. I der V vom 7. Dez. 1998, in Kraft seit 1. Jan. 1999 (AS 1999 399).
-Eingefügt durch Ziff. I der V vom 26. Nov. 2003 (AS 2003 5347). Fassung gemäss
-Anhang 9 Ziff. 14 der Direktzahlungsverordnung vom 23. Okt. 2013, in Kraft seit
-1. Jan. 2014 (AS 2013 4145).
 
 910.18
 
 Bio-Verordnung
+
+rungsmaterial aus biologischer Landwirtschaft und eine ausreichende Anzahl von
+Sorten aus biologischer Landwirtschaft vorhanden sind.66
+4 Die Anforderungen der Saatgut-Verordnung bleiben vorbehalten.
 
 Art. 13a67
 
@@ -758,9 +761,7 @@ Informationssystem nach Artikel 33a.
 muss dem Betreiber des Informationssystems gemäss Artikel 33a die Menge des
 eingesetzten Saatgutes oder vegetativen Vermehrungsmaterials und die verwendete
 Sorte melden.
-4 Für Arten oder Untergruppen von Arten ohne oder mit nur sehr geringer Versor-
-
-gung an biologisch erzeugtem Saatgut oder vegetativem Vermehrungsmaterial kann
+4 Für Arten oder Untergruppen von Arten ohne oder mit nur sehr geringer Versorgung an biologisch erzeugtem Saatgut oder vegetativem Vermehrungsmaterial kann
 nicht biologisches Saatgut oder vegetatives Vermehrungsmaterial ohne Nachweis
 nach Absatz 2 und ohne Meldung nach Absatz 3 verwendet werden. Der Betreiber
 des Informationssystems bezeichnet die entsprechenden Sorten und Arten im Informationssystem nach Weisungen des BLW68.
@@ -774,18 +775,18 @@ Untersuchungen im Rahmen von Feldversuchen kleinen Umfangs oder zur Sortenerhalt
 
 wendet werden, wenn sie nicht mit Pflanzenschutzmitteln behandelt worden sind;
 ausgenommen sind die Behandlung mit Pflanzenschutzmitteln, die für die biologische Produktion zulässig sind, und chemische Behandlungen, die aus Gründen der
-Pflanzengesundheit für alle Sorten einer bestimmten Art im Anbaugebiet vorgeschrieben wurden.69
+66
 
 67
 68
-69
 
+Eingefügt durch Ziff. I der V vom 26. Nov. 2003 (AS 2003 5347). Fassung gemäss
+Anhang 9 Ziff. 14 der Direktzahlungsverordnung vom 23. Okt. 2013, in Kraft seit
+1. Jan. 2014 (AS 2013 4145).
 Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 5347).
 Ausdruck gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015
 (AS 2014 3969). Die Änd. wurde im ganzen Erlass berücksichtigt.
-Fassung gemäss Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 6317).
 
 11
 
@@ -793,6 +794,7 @@ Fassung gemäss Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
 
 Förderung der Landwirtschaft im Allgemeinen
 
+Pflanzengesundheit für alle Sorten einer bestimmten Art im Anbaugebiet vorgeschrieben wurden.69
 Art. 14
 
 Sammeln von Wildpflanzen
@@ -843,20 +845,17 @@ Weiden und Laufhöfe.
 3 Es kann Tierhaltungsvorschriften auch für die übrigen Nutztierkategorien erlas-
 
 sen.73
-Art. 15a74
 
-Anbindehaltung
-
-1 Es ist nicht zulässig, Tiere angebunden zu halten.
-
+69
 70
 71
 72
 73
-74
 
 12
 
+Fassung gemäss Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6317).
 Fassung gemäss Ziff. I der V vom 23. Aug. 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2491).
 SR 910.13
@@ -864,13 +863,16 @@ Fassung gemäss Anhang 9 Ziff. 14 der Direktzahlungsverordnung vom 23. Okt. 2013
 in Kraft seit 1. Jan. 2014 (AS 2013 4145).
 Fassung gemäss Ziff. I der V vom 7. Nov. 2001, in Kraft seit 1. Jan. 2002
 (AS 2001 3542).
-Eingefügt durch Ziff. I der V vom 23. Aug. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2491).
 
 910.18
 
 Bio-Verordnung
 
+Art. 15a74
+
+Anbindehaltung
+
+1 Es ist nicht zulässig, Tiere angebunden zu halten.
 2 In Absprache mit der Zertifizierungsstelle können jedoch angebunden gehalten
 
 werden:
@@ -880,7 +882,7 @@ einzelne Tiere für begrenzte Zeit aus Sicherheits- bzw. Tierschutzgründen;
 
 b.75 Tiere der Rindergattung, sofern die Bestimmungen über den regelmässigen
 Auslauf im Freien nach Artikel 75 DZV76 eingehalten werden.
-3 …77
+3 ...77
 
 Art. 15b78
 
@@ -896,9 +898,8 @@ Fütterungsgrundsätze
 
 schiedenen Entwicklungsstadien decken und eher der Qualitätsproduktion als der
 Maximierung der Erzeugung dienen.
-2 Mastmethoden mit Zwangsfütterung sowie die Haltung von Tieren unter Bedin-
+2 Mastmethoden mit Zwangsfütterung sowie die Haltung von Tieren unter Bedingungen, die zu Anämie führen können, sind nicht zulässig.
 
-gungen, die zu Anämie führen können, sind nicht zulässig.
 Art. 16a81
 
 Futtermittel
@@ -909,11 +910,8 @@ verwenden sind.
 2 Es kann die Verwendung bestimmter Futtermittelzusatzstoffe und -verarbeitungs-
 
 hilfsstoffe sowie bestimmte Verarbeitungsmethoden verbieten.82
-3 Es kann in Abweichung vom Grundsatz nach Artikel 3 Buchstabe c Futtermittel-
 
-zusatzstoffe und -verarbeitungshilfsstoffe, die durch gentechnisch veränderte Organismen hergestellt wurden, zulassen, wenn sie:
-a.
-
+74
 75
 76
 77
@@ -924,8 +922,8 @@ a.
 81
 82
 
-nicht durch andere Stoffe ersetzt werden können; und
-
+Eingefügt durch Ziff. I der V vom 23. Aug. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2491).
 Fassung gemäss Anhang 9 Ziff. 14 der Direktzahlungsverordnung vom 23. Okt. 2013,
 in Kraft seit 1. Jan. 2014 (AS 2013 4145).
 SR 910.13
@@ -945,9 +943,17 @@ Fassung gemäss Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
 13
 
 910.18
-b.
 
 Förderung der Landwirtschaft im Allgemeinen
+
+3 Es kann in Abweichung vom Grundsatz nach Artikel 3 Buchstabe c Futtermittel-
+
+zusatzstoffe und -verarbeitungshilfsstoffe, die durch gentechnisch veränderte Organismen hergestellt wurden, zulassen, wenn sie:
+a.
+
+nicht durch andere Stoffe ersetzt werden können; und
+
+b.
 
 nicht anders hergestellt auf dem Markt erhältlich sind.83
 
@@ -975,20 +981,14 @@ der Futterbereitung möglichst naturnah und energieschonend sein. Futtermittel
 dürfen keine Spuren von gentechnisch veränderten Organismen oder von Folgeprodukten gentechnisch veränderter Organismen enthalten, die anteilmässig über den
 futtermittelrechtlich festgelegten Höchstschwellen für unvermeidbare Verunreinigungen liegen.
 8 Tiere in Wanderherden sowie gesömmerte Tiere dürfen vorübergehend auf nicht
-
 biologisch bewirtschafteten Flächen weiden. Die dabei aufgenommene Futtermenge
 darf, bezogen auf die Trockensubstanz, nicht über 10 Prozent der jährlichen Gesamtfuttermenge liegen.87
-9 Der
-
-Futtermittelanteil aus nicht biologischem Anbau darf für Pensionspferde
-10 Prozent des gesamten Futterverzehrs betragen.88
 
 83
 84
 85
 86
 87
-88
 
 14
 
@@ -1002,12 +1002,15 @@ Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
 (AS 2005 5527).
 Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6181).
-Eingefügt durch Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 6317).
 
 910.18
 
 Bio-Verordnung
+
+9 Der
+
+Futtermittelanteil aus nicht biologischem Anbau darf für Pensionspferde
+10 Prozent des gesamten Futterverzehrs betragen.88
 
 Art. 16b89
 
@@ -1016,16 +1019,14 @@ Spezifische Ernährungsvorschriften
 1 Wiederkäuer müssen mindestens 60 Prozent der Futter-Trockensubstanz in Form
 
 von frischem, getrocknetem oder siliertem Raufutter erhalten.
-2 Junge Säugetiere müssen auf der Grundlage von unveränderter Milch, vorzugs-
-
-weise Muttermilch, ernährt werden. Alle Säugetiere sind während eines Mindestzeitraums mit unveränderter Milch zu ernähren. Der Mindestzeitraum bemisst sich nach
+2 Junge Säugetiere müssen auf der Grundlage von unveränderter Milch, vorzugsweise Muttermilch, ernährt werden. Alle Säugetiere sind während eines Mindestzeitraums mit unveränderter Milch zu ernähren. Der Mindestzeitraum bemisst sich nach
 der Tierart. Er beträgt bei Rindern (einschliesslich Bubalus- und Bison-Arten) und
 Tieren der Pferdegattung drei Monate, bei Schafen und Ziegen 35 Tage und bei
 Schweinen 40 Tage.
 3 Bei Geflügel muss das im Maststadium verabreichte Futter zu 65 Prozent aus
-
 Getreidekörnern und Körnerleguminosen (deren Produkte und Nebenprodukte)
 sowie Ölsaaten (deren Produkte und Nebenprodukte) bestehen.
+
 Art. 16c90
 
 Zucht
@@ -1035,29 +1036,22 @@ Zucht
 die Qualität der tierischen Erzeugnisse sind durch die Wahl geeigneter Rassen und
 Zuchtmethoden zu fördern.
 2 Die Reproduktion der Nutztiere muss auf natürlichen Methoden beruhen.
-3 Die künstliche Besamung ist erlaubt. Nicht zulässig sind andere Formen der künst-
-
-lichen oder anderweitig beeinflussten Reproduktion (z. B. Embryotransfer). Diese
+3 Die künstliche Besamung ist erlaubt. Nicht zulässig sind andere Formen der künstlichen oder anderweitig beeinflussten Reproduktion (z. B. Embryotransfer). Diese
 dürfen nach vorgängiger schriftlicher Zustimmung durch die Zertifizierungsstelle
 angewendet werden, wenn dies zur Erhaltung von gefährdeten genetischen Ressourcen nötig ist. Entsprechende Tiere und deren Produkte dürfen nicht mit dem Hinweis
 auf die biologische Landwirtschaft vermarktet werden.91
-4 Es dürfen keine aus Embryotransfer stammenden Tiere eingestallt werden. Aus-
-
-genommen sind Tiere der Rindergattung im Aufzuchtvertrag mit einem nicht biologisch geführten Betrieb. Die Tiere müssen in diesem Fall nach einer vertraglich
+4 Es dürfen keine aus Embryotransfer stammenden Tiere eingestallt werden. Ausgenommen sind Tiere der Rindergattung im Aufzuchtvertrag mit einem nicht biologisch geführten Betrieb. Die Tiere müssen in diesem Fall nach einer vertraglich
 festgelegten Frist wieder auf den Ursprungsbetrieb zurückkehren. Tiere aus Embryotransfer, welche bereits vor der Umstellung des Betriebes auf dem Betrieb gehalten
 wurden, können noch bis zu ihrem Abgang nach den Bestimmungen dieser Verordnung gehalten werden.92
-Art. 16d93
 
-Tiergesundheit
-
-1 Die Krankheitsvorsorge muss auf folgenden Grundsätzen beruhen:
-
+88
 89
 90
 91
 92
-93
 
+Eingefügt durch Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6317).
 Eingefügt durch Ziff. I der V vom 23. Aug. 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2491).
 Eingefügt durch Ziff. I der V vom 23. Aug. 2000, in Kraft seit 1. Jan. 2001
@@ -1066,14 +1060,18 @@ Fassung gemäss Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
 (AS 2004 4891).
 Fassung gemäss Ziff. I der V vom 7. Nov. 2001, in Kraft seit 1. Jan. 2002
 (AS 2001 3542).
-Eingefügt durch Ziff. I der V vom 23. Aug. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2491).
 
 15
 
 910.18
 
 Förderung der Landwirtschaft im Allgemeinen
+
+Art. 16d93
+
+Tiergesundheit
+
+1 Die Krankheitsvorsorge muss auf folgenden Grundsätzen beruhen:
 
 a.
 
@@ -1127,14 +1125,13 @@ Die präventive Verabreichung chemisch-synthetischer allopathischer Tierarzneimi
 Einzelheiten der Diagnose, die Art der Verabreichung, die Dauer der Behandlung
 und die vorgeschriebene Wartezeit müssen eindeutig, schriftlich und unlöschbar im
 Behandlungsjournal festgehalten werden.
-5 Die behandelten Tiere sind jederzeit eindeutig als solche – im Falle grosser Tiere
-
-einzeln, im Falle von Geflügel oder Kleinvieh einzeln oder herdenweise – identifizierbar.
-
+93
 94
 
 16
 
+Eingefügt durch Ziff. I der V vom 23. Aug. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2491).
 Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015
 (AS 2014 3969).
 
@@ -1142,12 +1139,12 @@ Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015
 
 Bio-Verordnung
 
-6 Bei bestehender Gefährdung der Tiergesundheit sind Impfungen und Entwurmun-
+5 Die behandelten Tiere sind jederzeit eindeutig als solche – im Falle grosser Tiere
 
-gen erlaubt.
-7 …95
+einzeln, im Falle von Geflügel oder Kleinvieh einzeln oder herdenweise – identifizierbar.
+6 Bei bestehender Gefährdung der Tiergesundheit sind Impfungen und Entwurmungen erlaubt.
+7 ...95
 8 Die Wartezeit zwischen der letzten Verabreichung eines chemisch-synthetischen
-
 allopathischen Tierarzneimittels unter normalen Anwendungsbedingungen und der
 Gewinnung von einem solchen Tier stammenden Lebensmitteln aus biologischer
 Landwirtschaft muss doppelt so lang sein wie die gesetzlich vorgeschriebene Zeit.
@@ -1176,19 +1173,12 @@ Flügeln beim Geflügel, das Kapaunisieren, die Enthornung von adulten Tieren so
 die Verwendung von Nasenringen und das Einsetzen von Klammern und Drähten in
 die Rüsselscheibe bei Schweinen sind nicht zulässig.98
 2bis In begründeten Fällen zulässig ist die Enthornung von adulten Tieren aus Sicherheitsgründen, sofern sie vom Tierarzt oder der Tierärztin fachgerecht unter Anästhesie und nicht während der Monate Mai, Juni, Juli und August durchgeführt wird.99
-3 Bei einzelnen Tieren dürfen folgende Eingriffe vorgenommen werden:
-
-a.
 
 95
 96
 97
 98
 99
-
-das Anbringen von Gummibändern an Schwänzen von Schafen, falls dies
-zur Verbesserung der Gesundheit, des Wohlbefindens oder der Hygiene der
-Tiere erforderlich ist;
 
 Aufgehoben durch Ziff. I der V vom 26. Okt. 2011, mit Wirkung seit 1. Jan. 2012
 (AS 2011 5309).
@@ -1207,6 +1197,14 @@ Eingefügt durch Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
 
 Förderung der Landwirtschaft im Allgemeinen
 
+3 Bei einzelnen Tieren dürfen folgende Eingriffe vorgenommen werden:
+
+a.
+
+das Anbringen von Gummibändern an Schwänzen von Schafen, falls dies
+zur Verbesserung der Gesundheit, des Wohlbefindens oder der Hygiene der
+Tiere erforderlich ist;
+
 b.100 die Enthornung von Jungtieren, mit Ausnahme von Yaks, Wasserbüffeln und
 Bisons, unter Betäubung, falls dies aus Sicherheitsgründen notwendig ist;
 c.101 die Kastration zur Sicherstellung der Qualität der Erzeugnisse.
@@ -1215,15 +1213,10 @@ Art. 16ebis 102 Praxisversuche im Bereich der Impfung gegen Ebergeruch
 
 auf Biobetrieben zur Impfung gegen Ebergeruch bewilligen, insbesondere zur Untersuchung von Fragen in den Bereichen Ethologie, Effizienz, Wirtschaftlichkeit und
 Produktqualität.
-2 Gesuche für Versuche können von einer unabhängigen wissenschaftlichen Institu-
-
-tion eingereicht werden, welche die Verantwortung für den Versuch innehat. Im
+2 Gesuche für Versuche können von einer unabhängigen wissenschaftlichen Institution eingereicht werden, welche die Verantwortung für den Versuch innehat. Im
 Gesuch sind die Versuchsziele und die Versuchsmethodik darzulegen und die beteiligten Biobetriebe und die betroffene Anzahl Tiere aufzuführen.
-3 Die
-
-Vermarktung der geimpften Tiere ist bis zum Endverkäufer lückenlos zu
+3 Die Vermarktung der geimpften Tiere ist bis zum Endverkäufer lückenlos zu
 dokumentieren. Die betroffenen Produkte dürfen nicht ausgeführt werden.
-
 4 Das BLW kann weitere Voraussetzungen und Auflagen für die Praxisversuche
 
 festlegen.
@@ -1248,19 +1241,6 @@ Regeln dieser Verordnung gehalten werden:
 
 18
 
-a.
-
-Tiere der Pferde- und der Rindergattung (einschliesslich Bubalus- und Bison-Arten) für die Fleischerzeugung während 12 Monaten und mindestens
-drei Vierteln ihres Lebens;
-
-b.
-
-kleine Wiederkäuer und Schweine während mindestens 6 Monaten;
-
-c.
-
-Milch produzierende Tiere während mindestens 6 Monaten;
-
 Fassung gemäss Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 6317).
 Fassung gemäss Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
@@ -1276,6 +1256,19 @@ Bio-Verordnung
 
 910.18
 
+a.
+
+Tiere der Pferde- und der Rindergattung (einschliesslich Bubalus- und Bison-Arten) für die Fleischerzeugung während 12 Monaten und mindestens
+drei Vierteln ihres Lebens;
+
+b.
+
+kleine Wiederkäuer und Schweine während mindestens 6 Monaten;
+
+c.
+
+Milch produzierende Tiere während mindestens 6 Monaten;
+
 d.
 
 Geflügel für die Fleischerzeugung, das eingestallt wurde, bevor es drei Tage
@@ -1285,7 +1278,7 @@ e.
 
 Geflügel für die Eiererzeugung während mindestens 6 Wochen.
 
-3 …105
+3 ...105
 4 Sind zur Ergänzung der natürlichen Bestandesvergrösserung oder zur Bestandeser-
 
 neuerung Tiere aus Biobetrieben nicht in ausreichender Menge verfügbar, so dürfen
@@ -1296,11 +1289,10 @@ zu 20 Prozent des Bestands an ausgewachsenen Schweinen, Schafen oder Ziegen aus
 nicht biologischen Betrieben eingestallt werden. Für Biobetriebe mit weniger als
 10 Tieren der Rinder- oder der Pferdegattung oder mit weniger als fünf Schweinen,
 Schafen oder Ziegen ist die Erneuerung auf ein Tier im Jahr beschränkt.
-5 Ein Betrieb kann nach vorgängiger schriftlicher Zustimmung durch die Zertifizie-
-
-rungsstelle Tiere aus nicht biologischen Betrieben im Umfang bis zu 40 Prozent des
+5 Ein Betrieb kann nach vorgängiger schriftlicher Zustimmung durch die Zertifizierungsstelle Tiere aus nicht biologischen Betrieben im Umfang bis zu 40 Prozent des
 Bestandes einstallen, sofern Tiere aus Biobetrieben nicht in ausreichender Menge
 verfügbar sind, bei:
+
 a.
 
 erheblicher Ausweitung der Haltung;
@@ -1322,15 +1314,11 @@ e.
 Gefahr, dass eine bestimmte Rasse der Landwirtschaft verloren geht.106
 
 6 Bei hoher Mortalität auf Grund einer Seuche oder einer Katastrophensituation kann
-
 der Tierbestand nach vorgängiger schriftlicher Zustimmung durch die Zertifizierungsstelle mit Tieren aus nicht biologischen Betrieben erneuert oder wieder aufgebaut werden, sofern Tiere aus Biobetrieben nicht in ausreichender Menge verfügbar
 sind.107
 7 Männliche Zuchttiere aus nicht biologischen Betrieben können jederzeit zugekauft
 
 werden.
-8 Sind Tiere aus Biobetrieben nicht in ausreichender Menge verfügbar, so darf zum
-
-Aufbau eines neuen Tierbestandes Geflügel aus nicht biologischen Betrieben zugekauft werden, wenn die Küken spätestens am dritten Lebenstag eingestallt werden.108
 
 105
 
@@ -1340,8 +1328,6 @@ Aufgehoben durch Ziff. I der V vom 10. Nov. 2004, mit Wirkung seit 1. Jan. 2005
 (AS 2004 4891).
 107 Fassung gemäss Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
 (AS 2004 4891).
-108 Eingefügt durch Ziff. I der V vom 23. Nov. 2005 (AS 2005 5527). Fassung gemäss Ziff. I
-der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6181).
 
 19
 
@@ -1349,6 +1335,9 @@ der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6181).
 
 Förderung der Landwirtschaft im Allgemeinen
 
+8 Sind Tiere aus Biobetrieben nicht in ausreichender Menge verfügbar, so darf zum
+
+Aufbau eines neuen Tierbestandes Geflügel aus nicht biologischen Betrieben zugekauft werden, wenn die Küken spätestens am dritten Lebenstag eingestallt werden.108
 Art. 16g109
 
 Mindestschlachtalter bei Geflügel
@@ -1403,6 +1392,21 @@ und Kontrolle, Gewinnung, Verarbeitung und Lagerung von Imkereierzeugnissen.
 Erzeugnisse nicht mit dem Hinweis auf die biologische Landwirtschaft vermarktet
 werden dürfen.
 
+108
+
+Eingefügt durch Ziff. I der V vom 23. Nov. 2005 (AS 2005 5527). Fassung gemäss Ziff. I
+der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6181).
+109 Eingefügt durch Ziff. I der V vom 23. Aug. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2491).
+110 Eingefügt durch Ziff. I der V vom 7. Nov. 2001, in Kraft seit 1. Jan. 2002
+(AS 2001 3542).
+
+20
+
+910.18
+
+Bio-Verordnung
+
 2a. Kapitel:111
 Anforderungen an die Verarbeitung von Lebensmitteln und
 Futtermitteln
@@ -1414,22 +1418,7 @@ Lebensmittel
 Neben den allgemeinen Grundsätzen nach Artikel 3 gelten für die Herstellung verarbeiteter biologischer Lebensmittel folgende Grundsätze:
 a.
 
-109
-
 Biologische Lebensmittel müssen aus biologischen landwirtschaftlichen Zutaten hergestellt sein, es sei denn, eine Zutat ist auf dem Markt nicht als biologisches Erzeugnis erhältlich.
-
-Eingefügt durch Ziff. I der V vom 23. Aug. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2491).
-110 Eingefügt durch Ziff. I der V vom 7. Nov. 2001, in Kraft seit 1. Jan. 2002
-(AS 2001 3542).
-111 Eingefügt durch Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 6317).
-
-20
-
-910.18
-
-Bio-Verordnung
 
 b.
 
@@ -1466,6 +1455,20 @@ b.112 Es dürfen nur Zusatzstoffe, Verarbeitungshilfsstoffe, Aromastoffe, Wasser
 Salz, Zubereitungen aus Mikroorganismen und Enzymen, Mineralstoffe,
 Spurenelemente, Vitamine sowie Aminosäuren und andere Mikronährstoffe
 in Lebensmitteln, die für eine besondere Ernährung bestimmt sind, verwendet werden, wenn sie nach Artikel 16k für die Verwendung in der biologischen Produktion zugelassen worden sind.
+
+111
+
+Eingefügt durch Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6317).
+112 Fassung gemäss Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5859).
+
+21
+
+910.18
+
+Förderung der Landwirtschaft im Allgemeinen
+
 c.
 
 Nicht biologische Zutaten landwirtschaftlichen Ursprungs113 dürfen nur
@@ -1475,25 +1478,8 @@ d.
 
 Eine biologische Zutat darf nicht zusammen mit der gleichen nicht biologischen oder im Rahmen der Umstellung erzeugten Zutat verwendet werden.
 
-e.114 Das Erzeugnis und seine Zutaten müssen bezüglich der gentechnisch veränderten Organismen den Anforderungen nach Artikel 7 Absatz 8 der Verordnung des EDI vom 23. November 2005115 über gentechnisch veränderte Lebensmittel entsprechen; ausgenommen sind Stoffe, die nach Artikel 16k
-Buchstabe 2bis zugelassen sind.
-
-112
-
-Fassung gemäss Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5859).
-113 Ausdruck gemäss Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6353).
-114 Fassung gemäss Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6353).
-115 SR 817.022.51
-
-21
-
-910.18
+e.114 ...
 f.
-
-Förderung der Landwirtschaft im Allgemeinen
 
 Das Erzeugnis und seine Zutaten dürfen nicht mit ionisierenden Strahlen behandelt werden.
 
@@ -1529,28 +1515,39 @@ Natur vorkommen und dürfen nur mechanischen, physikalischen, biologischen,
 enzymatischen oder mikrobiologischen Prozessen unterzogen worden sein, es sei
 denn, die betreffenden Erzeugnisse und Stoffe sind aus solchen Quellen nicht in
 ausreichender Menge oder Qualität auf dem Markt erhältlich.
-2bis Das WBF kann in Abweichung vom Grundsatz nach Artikel 3 Buchstabe c
+2bis Das
+
+WBF kann in Abweichung vom Grundsatz nach Artikel 3 Buchstabe c
 Stoffe nach Artikel 16j Absatz 2 Buchstabe b, die durch gentechnisch veränderte
 Organismen hergestellt wurden, zulassen, wenn sie:
-
 a.
 
 nicht durch andere Stoffe ersetzt werden können; und
 
 b.
 
-nicht anders hergestellt auf dem Markt erhältlich sind.116
+nicht anders hergestellt auf dem Markt erhältlich sind.115
 
 3 Solange das WBF nicht über die Zulässigkeit von Erzeugnissen und Stoffen nach
 
 Artikel 16j Absatz 2 Buchstabe c entschieden hat, kann das BLW ihre Verwendung
-auf Gesuch hin zeitlich und mengenmässig beschränkt bewilligen, wenn die lebensmittelrechtlichen Vorschriften erfüllt sind und eine Mangelsituation vorliegt. Im
-Gesuch ist darzulegen:
+113
 
-116
+Ausdruck gemäss Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6353).
+114 Aufgehoben durch Anhang Ziff. 1 der V vom 27. Mai 2020, mit Wirkung seit 1. Juli 2020
+(AS 2020 2229).
+115 Eingefügt durch Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6353).
 
 22
 
+910.18
+
+Bio-Verordnung
+
+auf Gesuch hin zeitlich und mengenmässig beschränkt bewilligen, wenn die lebensmittelrechtlichen Vorschriften erfüllt sind und eine Mangelsituation vorliegt. Im
+Gesuch ist darzulegen:
 a.
 
 dass eine Mangelsituation vorliegt;
@@ -1568,14 +1565,7 @@ d.
 welche Massnahmen zur Behebung der Mangelsituation getroffen werden
 sollen.
 
-Eingefügt durch Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6353).
-
-910.18
-
-Bio-Verordnung
-
-Art. 16kbis117 Spezifische Grundsätze für die Herstellung verarbeiteter biologischer
+Art. 16kbis116 Spezifische Grundsätze für die Herstellung verarbeiteter biologischer
 Futtermittel
 Neben den allgemeinen Grundsätzen nach Artikel 3 gelten für die Herstellung verarbeiteter biologischer Futtermittel folgende Grundsätze:
 a.
@@ -1596,7 +1586,7 @@ Anwendung biologischer, mechanischer und physikalischer Methoden.
 Art. 16l
 
 Vorschriften für die Herstellung verarbeiteter
-biologischer Futtermittel118
+biologischer Futtermittel117
 
 1 Die Herstellung verarbeiteter biologischer Futtermittel muss räumlich oder zeitlich
 
@@ -1609,11 +1599,27 @@ werden.
 
 2bis Futtermittel-Ausgangsprodukte, die bei der Herstellung biologischer Futtermittel
 
-eingesetzt oder weiterverarbeitet werden, dürfen nicht unter Einsatz chemischsynthetischer Lösungsmittel hergestellt worden sein.119
+eingesetzt oder weiterverarbeitet werden, dürfen nicht unter Einsatz chemischsynthetischer Lösungsmittel hergestellt worden sein.118
 3 Es dürfen keine Stoffe verwendet werden und keine Verfahren zur Anwendung
 
 kommen, die bei der Verarbeitung und Lagerung biologischer Futtermittel verloren
 gegangene Eigenschaften wiederherstellen, das Ergebnis nachlässiger Verarbeitung
+
+116
+
+Eingefügt durch Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6353).
+117 Fassung gemäss Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6353).
+118 Eingefügt durch Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6353).
+
+23
+
+910.18
+
+Förderung der Landwirtschaft im Allgemeinen
+
 korrigieren oder anderweitig in Bezug auf die tatsächliche Beschaffenheit dieser
 Erzeugnisse irreführend sein könnten.
 Art. 16m
@@ -1624,23 +1630,7 @@ Für die Herstellung von biologischer Hefe dürfen nur biologisch erzeugte Subst
 verwendet werden. Andere Erzeugnisse und Stoffe dürfen nur verwendet werden,
 wenn sie nach Artikel 16k für die Verwendung in der biologischen Verarbeitung
 zugelassen wurden.
-
-117
-
-Eingefügt durch Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6353).
-118 Fassung gemäss Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6353).
-119 Eingefügt durch Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6353).
-
-23
-
-910.18
-
-Förderung der Landwirtschaft im Allgemeinen
-
-Art. 16n120
+Art. 16n119
 
 Vorschriften für die Herstellung von biologischem Wein
 
@@ -1654,12 +1644,12 @@ Höchstwerten zugelassen ist, falls die aussergewöhnlichen Witterungsbedingunge
 in einem bestimmten Erntejahr den Gesundheitszustand von biologischen Trauben in
 diesen Gebieten durch heftigen Bakterien- oder Pilzbefall beeinträchtigen und falls
 davon ausgegangen werden muss, dass mehr Schwefeldioxid als in den Vorjahren
-verwendet werden muss, um ein vergleichbares Enderzeugnis zu erhalten.121
+verwendet werden muss, um ein vergleichbares Enderzeugnis zu erhalten.120
 
-3. Kapitel:122 Kennzeichnung
+3. Kapitel:121 Kennzeichnung
 Art. 17
 
-Nicht zum Verzehr bestimmte Erzeugnisse123
+Nicht zum Verzehr bestimmte Erzeugnisse122
 
 1 Erzeugnisse, die nicht zum Verzehr bestimmt sind, dürfen nur dann als biologische
 
@@ -1673,23 +1663,14 @@ b.
 sie biologisch produziert oder aufbereitet oder nach Artikel 22 eingeführt
 wurden;
 
-c.124 sie von einem Unternehmen produziert, aufbereitet, eingeführt, gelagert oder
+c.123 sie von einem Unternehmen produziert, aufbereitet, eingeführt, gelagert oder
 vermarktet wurden, das einem Kontrollsystem nach dem 5. Kapitel unterliegt;
-d.125 …
-2 Das
 
-WBF kann zusätzliche Vorschriften für Futtermittel, vegetatives Vermehrungsmaterial und Saatgut für den Anbau erlassen.126
-
-3 …127
-
+119
 120
 121
 122
 123
-124
-125
-126
-127
 
 24
 
@@ -1703,18 +1684,19 @@ Eingefügt durch Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 6317).
 Fassung gemäss Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
 (AS 2004 4891).
-Aufgehoben durch Ziff. I der V vom 18. Nov. 2009, mit Wirkung seit 1. Jan. 2010
-(AS 2009 6317).
-Eingefügt durch Ziff. I der V vom 23. Aug. 2000 (AS 2000 2491). Fassung gemäss
-Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5823).
-Eingefügt durch Ziff. I der V vom 7. Nov. 2001 (AS 2001 3542). Aufgehoben durch
-Ziff. I der V vom 26. Nov. 2003, mit Wirkung seit 1. Jan. 2004 (AS 2003 5347).
 
 910.18
 
 Bio-Verordnung
 
-Art. 18128
+d.124 ...
+2 Das
+
+WBF kann zusätzliche Vorschriften für Futtermittel, vegetatives Vermehrungsmaterial und Saatgut für den Anbau erlassen.125
+
+3 ...126
+
+Art. 18127
 
 Verarbeitete Lebensmittel
 
@@ -1758,63 +1740,86 @@ gemacht werden. Im Verzeichnis der Zutaten muss der Gesamtanteil der biologische
 
 Farbe und Grösse und im selben Schrifttyp wie die übrigen Angaben im Verzeichnis
 der Zutaten erscheinen.
-Art. 19129
-Art. 20
+Art. 19128
 
-Erzeugnisse aus Umstellungsbetrieben130
-
-1 Nach Artikel 17 oder 18 Absatz 1 gekennzeichnete Erzeugnisse, die in Umstel-
-
-lungsbetrieben produziert wurden, müssen mit dem Umstellungsvermerk «hergestellt im Rahmen der Umstellung auf den ökologischen Landbau» oder «hergestellt
-im Rahmen der Umstellung auf die biologische Landwirtschaft» versehen werden.131
-
+124
+125
+126
+127
 128
 
+Aufgehoben durch Ziff. I der V vom 18. Nov. 2009, mit Wirkung seit 1. Jan. 2010
+(AS 2009 6317).
+Eingefügt durch Ziff. I der V vom 23. Aug. 2000 (AS 2000 2491). Fassung gemäss
+Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5823).
+Eingefügt durch Ziff. I der V vom 7. Nov. 2001 (AS 2001 3542). Aufgehoben durch
+Ziff. I der V vom 26. Nov. 2003, mit Wirkung seit 1. Jan. 2004 (AS 2003 5347).
 Fassung gemäss Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 6317).
-129 Aufgehoben durch Ziff. I der V vom 18. Nov. 2009, mit Wirkung seit 1. Jan. 2010
-(AS 2009 6317).
-130 Eingefügt durch Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 6317).
-131 Fassung gemäss Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
+Aufgehoben durch Ziff. I der V vom 18. Nov. 2009, mit Wirkung seit 1. Jan. 2010
 (AS 2009 6317).
 
 25
 
 910.18
+Art. 20
 
 Förderung der Landwirtschaft im Allgemeinen
 
-2 Erzeugnisse aus Umstellungsbetrieben dürfen erst vier Monate nach dem Umstellungsdatum als biologische Erzeugnisse gekennzeichnet werden.
+Erzeugnisse aus Umstellungsbetrieben129
+
+1 Nach Artikel 17 oder 18 Absatz 1 gekennzeichnete Erzeugnisse, die in Umstellungsbetrieben produziert wurden, müssen mit dem Umstellungsvermerk «hergestellt im Rahmen der Umstellung auf den ökologischen Landbau» oder «hergestellt
+im Rahmen der Umstellung auf die biologische Landwirtschaft» versehen werden.130
+2 Erzeugnisse aus Umstellungsbetrieben dürfen erst vier Monate nach dem Umstel-
+
+lungsdatum als biologische Erzeugnisse gekennzeichnet werden.
 3 Solche Erzeugnisse dürfen nicht den Eindruck erwecken, dass sie aus vollständig
 
 umgestellten Betrieben stammen.
-4 Der Umstellungsvermerk darf hinsichtlich Farbe, Grösse und Schrifttyp nicht auf-
-
-fallender als die Sachbezeichnung sein. Die Worte «ökologischer Landbau»/«biologische Landwirtschaft» dürfen nicht stärker hervorgehoben sein als die Worte «hergestellt im Rahmen der Umstellung auf»; die Hinweise auf die biologische Landwirtschaft dürfen hinsichtlich Farbe, Grösse und Schrifttyp nicht auffallender sein
+4 Der Umstellungsvermerk darf hinsichtlich Farbe, Grösse und Schrifttyp nicht auffallender als die Sachbezeichnung sein. Die Worte «ökologischer Landbau»/«biologische Landwirtschaft» dürfen nicht stärker hervorgehoben sein als die Worte «hergestellt im Rahmen der Umstellung auf»; die Hinweise auf die biologische Landwirtschaft dürfen hinsichtlich Farbe, Grösse und Schrifttyp nicht auffallender sein
 als der Umstellungsvermerk.
-5 Auf Zutaten landwirtschaftlichen Ursprungs, die in Umstellungsbetrieben produ-
-
-ziert wurden, darf in der Kennzeichnung nach Artikel 18 Absätze 2 und 3 mit dem
+5 Auf Zutaten landwirtschaftlichen Ursprungs, die in Umstellungsbetrieben produziert wurden, darf in der Kennzeichnung nach Artikel 18 Absätze 2 und 3 mit dem
 Umstellungsvermerk hingewiesen werden. Sie werden nicht zum Gesamtanteil der
-biologischen Zutaten nach Artikel 18 Absatz 5 gerechnet.132
+biologischen Zutaten nach Artikel 18 Absatz 5 gerechnet.131
 6 In der Sachbezeichnung darf ein Bezug auf die biologische Landwirtschaft nur
 
-erfolgen, wenn das Erzeugnis nicht mehr als eine Zutat landwirtschaftlichen Ursprungs enthält.133
+erfolgen, wenn das Erzeugnis nicht mehr als eine Zutat landwirtschaftlichen Ursprungs enthält.132
 7 Erzeugnisse aus Betrieben mit schrittweiser Umstellung dürfen nach einer Umstel-
 
 lungszeit der betreffenden Parzelle von zwei Jahren ohne Umstellungsvermerk
 gekennzeichnet werden, sofern sich sämtliche Betriebszweige in Umstellung befinden.
-Art. 21134
-Art. 21a135
+Art. 21133
+Art. 21a134
 
 Kennzeichnung von Futtermitteln
 
 1 Auf verarbeiteten Futtermitteln dürfen die Bezeichnungen nach Artikel 2 Absatz 2
 
 verwendet werden, sofern die folgenden Anforderungen erfüllt sind:
-
+129
+130
+131
 132
+133
+134
+
+26
+
+Eingefügt durch Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6317).
+Fassung gemäss Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6317).
+Fassung gemäss Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6317).
+Fassung gemäss Ziff. I der V vom 7. Dez. 1998, in Kraft seit 1. Jan. 1999 (AS 1999 399).
+Aufgehoben durch Ziff. I der V vom 18. Nov. 2009, mit Wirkung seit 1. Jan. 2010
+(AS 2009 6317).
+Eingefügt durch Ziff. I der V vom 26. Nov. 2003 (AS 2003 5347). Fassung gemäss Ziff. I
+der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6353).
+
+910.18
+
+Bio-Verordnung
 
 a.
 
@@ -1830,26 +1835,11 @@ c.
 Mindestens 95 Prozent der Trockenmasse des Erzeugnisses bestehen aus
 Futtermittel-Ausgangsprodukten biologischen Ursprungs.
 
-Fassung gemäss Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 6317).
-133 Fassung gemäss Ziff. I der V vom 7. Dez. 1998, in Kraft seit 1. Jan. 1999 (AS 1999 399).
-134 Aufgehoben durch Ziff. I der V vom 18. Nov. 2009, mit Wirkung seit 1. Jan. 2010
-(AS 2009 6317).
-135 Eingefügt durch Ziff. I der V vom 26. Nov. 2003 (AS 2003 5347). Fassung gemäss Ziff. I
-der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6353).
+2 Bei verarbeiteten Futtermitteln, die eine der Anforderungen nach Absatz 1 Buchstabe b oder c nicht erfüllen, darf ausschliesslich der Hinweis «gemäss BioVerordnung in der biologischen Landwirtschaft verwendbar» oder «gemäss BioVerordnung im ökologischen Landbau verwendbar» verwendet werden.
 
-26
+Art. 21b135
 
-910.18
-
-Bio-Verordnung
-
-2 Bei verarbeiteten Futtermitteln, die eine der Anforderungen nach Absatz 1 Buch-
-
-stabe b oder c nicht erfüllen, darf ausschliesslich der Hinweis «gemäss BioVerordnung in der biologischen Landwirtschaft verwendbar» oder «gemäss BioVerordnung im ökologischen Landbau verwendbar» verwendet werden.
-Art. 21b136
-
-Weitere Anforderungen an die Kennzeichnung von Futtermitteln137
+Weitere Anforderungen an die Kennzeichnung von Futtermitteln136
 
 Die Angaben nach Artikel 21a müssen folgende Anforderungen erfüllen:
 a.
@@ -1861,12 +1851,12 @@ b.
 Sie müssen im selben Sichtfeld, bezogen auf die organische Substanz, den
 prozentualen Anteil an Futtermitteln, die auf biologischen Flächen und Futtermitteln, die auf Umstellungsflächen produziert wurden, angeben.
 
-c.138 …
+c.137 ...
 d.
 
 Sie müssen mit einer Auflistung der Bezeichnungen der FuttermittelAusgangsprodukte aus biologischem Landbau oder aus Umstellungsproduktion versehen sein.
 
-Art. 21c139
+Art. 21c138
 
 Gemeinsame Kennzeichnungsbestimmungen
 
@@ -1883,34 +1873,27 @@ b.
 
 Sie muss eine Bezeichnung mit Bezug auf die biologische Produktion enthalten.
 
-c.
-
-Sie muss eine von der Schweizerischen Akkreditierungsstelle oder, bei Produkten, die durch ausländische Stellen zertifiziert werden, eine von der zuständigen Behörde vergebene Referenznummer enthalten.
-
-2 Das BLW kann Weisungen zum Format der Codenummer erlassen.140
-
-136
-137
-138
-139
-140
+135
 
 Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Juli 2004
 (AS 2003 5347).
-Fassung gemäss Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
+136 Fassung gemäss Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 6317).
-Aufgehoben durch Ziff. I der V vom 18. Nov. 2009, mit Wirkung seit 1. Jan. 2010
+137 Aufgehoben durch Ziff. I der V vom 18. Nov. 2009, mit Wirkung seit 1. Jan. 2010
 (AS 2009 6317).
-Eingefügt durch Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
+138 Eingefügt durch Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 6317).
-Eingefügt durch Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5859).
 
 27
 
 910.18
+c.
 
 Förderung der Landwirtschaft im Allgemeinen
+
+Sie muss eine von der Schweizerischen Akkreditierungsstelle oder, bei Produkten, die durch ausländische Stellen zertifiziert werden, eine von der zuständigen Behörde vergebene Referenznummer enthalten.
+
+2 Das BLW kann Weisungen zum Format der Codenummer erlassen.139
 
 4. Kapitel: Ausländische Erzeugnisse
 Art. 22
@@ -1919,7 +1902,7 @@ Grundsätze
 
 Eingeführte Erzeugnisse dürfen als biologische Erzeugnisse gekennzeichnet werden,
 wenn:
-a.141 sie nach Regeln produziert und aufbereitet worden sind, die jenen der Kapitel 2, 2a und 3 gleichwertig sind;
+a.140 sie nach Regeln produziert und aufbereitet worden sind, die jenen der Kapitel 2, 2a und 3 gleichwertig sind;
 b.
 
 die Produktion einem Kontrollverfahren unterliegt, welches jenem des
@@ -1932,10 +1915,9 @@ Länderliste
 1 Das WBF erstellt eine Liste der Länder, die garantieren können, dass ihre Erzeug-
 
 nisse die Bedingungen von Artikel 22 erfüllen.
-2 Die Liste gibt für jedes Land die zuständige Behörde sowie die anerkannten Zerti-
+2 Die Liste gibt für jedes Land die zuständige Behörde sowie die anerkannten Zertifizierungsstellen an. Es können zudem die Produkte, die Regionen oder die Unternehmen spezifiziert sein.
 
-fizierungsstellen an. Es können zudem die Produkte, die Regionen oder die Unternehmen spezifiziert sein.
-Art. 23a142
+Art. 23a141
 
 Anerkennung von Zertifizierungsstellen und Kontrollbehörden
 ausserhalb der Länderliste
@@ -1945,20 +1927,29 @@ ausserhalb der Länderliste
 in Ländern tätig sind, die nicht in der Liste nach Artikel 23 aufgeführt sind, mit einer
 Aufnahme in eine Liste anerkennen, wenn die Zertifizierungsstellen und Kontrollbehörden nachweisen, dass die betroffenen Erzeugnisse die Bedingungen nach Artikel
 22 erfüllen.
-2 Die Begehren sind beim BLW einzureichen. Die Unterlagen müssen alle Informa-
-
-tionen enthalten, die erforderlich sind, um zu prüfen, ob die Zertifizierungsstellen
+2 Die Begehren sind beim BLW einzureichen. Die Unterlagen müssen alle Informationen enthalten, die erforderlich sind, um zu prüfen, ob die Zertifizierungsstellen
 und Kontrollbehörden die Bedingungen nach Artikel 22 erfüllen.
 3 Das WBF gibt in der Liste für jede Zertifizierungsstelle und Kontrollbehörde die
 
 zugehörigen Länder, Codenummern, Erzeugniskategorien und Ausnahmen sowie
 allenfalls eine Befristung der Gültigkeit an.
-4 Das BLW kann Zertifizierungsstellen und Kontrollbehörden von der Liste strei-
+139
 
-chen sowie Einträge ändern und befristen.
+Eingefügt durch Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5859).
+140 Fassung gemäss Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6317).
+141 Eingefügt durch Ziff. I der V vom 18. Nov. 2009 (AS 2009 6317). Fassung gemäss Ziff. I
+der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6083).
+
+28
+
+910.18
+
+Bio-Verordnung
+
+4 Das BLW kann Zertifizierungsstellen und Kontrollbehörden von der Liste streichen sowie Einträge ändern und befristen.
 5 Die anerkannten Zertifizierungsstellen und Kontrollbehörden sind verpflichtet:
-
-141
 
 a.
 
@@ -1969,70 +1960,44 @@ b.
 das BLW sofort über Änderungen bezüglich der Organisation, der Tätigkeit,
 der Verfahren und der Massnahmen zu informieren;
 
-Fassung gemäss Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 6317).
-142 Eingefügt durch Ziff. I der V vom 18. Nov. 2009 (AS 2009 6317). Fassung gemäss Ziff. I
-der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6083).
-
-28
-
-910.18
-
-Bio-Verordnung
-
 c.
 
 das BLW bei Unregelmässigkeiten und Verdacht auf Verstösse unverzüglich
 zu informieren.
 
-6 Das BLW kann bei den Zertifizierungsstellen und Kontrollbehörden Stichproben-
-
-kontrollen durchführen.
-7 Die
-
-Zertifizierungsstellen und Kontrollbehörden müssen interessierten Kreisen
+6 Das BLW kann bei den Zertifizierungsstellen und Kontrollbehörden Stichprobenkontrollen durchführen.
+7 Die Zertifizierungsstellen und Kontrollbehörden müssen interessierten Kreisen
 eine Liste aller von ihnen kontrollierten Unternehmen und zertifizierten Produkte in
 elektronischer Form zugänglich machen und regelmässig aktualisieren.
-
 8 Sie müssen dem BLW jeweils bis zum 31. März einen Jahresbericht vorlegen.
 
-Art. 24143
+Art. 24142
 
 Kontrollbescheinigung
 
 1 Für Einfuhren ist eine Kontrollbescheinigung im System zur elektronischen Be-
 
 scheinigung von Einfuhren biologischer Erzeugnisse der EU (Traces) nach der
-Verordnung (EG) 1235/2008144 auszustellen. Wird die Sendung vor der Veranlagung in mehrere Partien aufgeteilt, so muss für jede Partie, die sich aus der Aufteilung ergibt, eine Teilkontrollbescheinigung in Traces ausgestellt werden.
+Verordnung (EG) 1235/2008143 auszustellen. Wird die Sendung vor der Veranlagung in mehrere Partien aufgeteilt, so muss für jede Partie, die sich aus der Aufteilung ergibt, eine Teilkontrollbescheinigung in Traces ausgestellt werden.
 2 Die Schweiz nutzt das Informationssystem Traces der EU.
 3 Das BLW erteilt den Zertifizierungsstellen und Unternehmen in der Schweiz die
 
 Zugangsrechte zu Traces. Es stützt sich dabei auf die Prüfung, die die Zertifizierungsstellen in Bezug auf die Identität der bei ihnen unter Vertrag stehenden Unternehmen vorgenommen haben. Es kann die Zugangsrechte zu Traces weiteren Behörden des Bundes und der Kantone erteilen, wenn dies zur Erfüllung ihrer
 Aufgaben nötig ist.
-4 In Fällen, in denen das Informationssystem Traces nicht funktioniert, können Kon-
-
-trollbescheinigungen und Teilkontrollbescheinigungen ausgestellt und mit einem
+4 In Fällen, in denen das Informationssystem Traces nicht funktioniert, können Kontrollbescheinigungen und Teilkontrollbescheinigungen ausgestellt und mit einem
 Sichtvermerk versehen werden, ohne dass Traces verwendet wird.
 5 Das WBF kann die Kontrollbescheinigungspflicht für Einfuhren aus Ländern nach
 
 Artikel 23 oder für solche, die von Stellen nach Artikel 23a zertifiziert worden sind,
 erleichtern oder aufheben.
-6 Es
-
-regelt die Kontrollbescheinigungen und die Teilkontrollbescheinigungen in
-Traces sowie die Verfahren.
-Art. 24a145
-
-143
+142
 
 Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
 (AS 2017 6083).
-144 Verordnung (EG) Nr. 1235/2008 der Kommission vom 8. Dezember 2008 mit Durchführungsvorschriften zur Verordnung (EG) Nr. 834/2007 des Rates hinsichtlich der Regelung
+143 Verordnung (EG) Nr. 1235/2008 der Kommission vom 8. Dezember 2008 mit Durchführungsvorschriften zur Verordnung (EG) Nr. 834/2007 des Rates hinsichtlich der Regelung
 der Einfuhren von ökologischen/biologischen Erzeugnissen aus Drittländern, ABl. L 334
 vom 12.12.2008, S. 25; zuletzt geändert durch Durchführungsverordnung (EU)
 2017/1473, ABl. L 210 vom 15.8.2017, S. 4.
-145 Eingefügt durch Ziff. I der V vom 26. Juni 2002 (AS 2002 1939). Aufgehoben durch Ziff.
-I der V vom 18. Okt. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6083).
 
 29
 
@@ -2040,9 +2005,14 @@ I der V vom 18. Okt. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6083).
 
 Förderung der Landwirtschaft im Allgemeinen
 
+6 Es regelt die Kontrollbescheinigungen und die Teilkontrollbescheinigungen in
+Traces sowie die Verfahren.
+
+Art. 24a144
+
 5. Kapitel: Kontrollverfahren
 1. Abschnitt: Pflichten der Unternehmen
-Art. 24abis 146 Allgemeine Pflichten
+Art. 24abis 145 Allgemeine Pflichten
 1 Das Unternehmen ist verpflichtet:
 
 a.
@@ -2086,9 +2056,21 @@ die betreffende Zertifizierungsstelle unverzüglich über etwaige Unregelmässig
 Erzeugnisses oder von biologischen Erzeugnissen, die sie von anderen Unternehmern oder Subunternehmern bezogen haben, beeinträchtigen.
 
 2 Das Unternehmen muss schriftlich erklären, dass es die Pflichten nach Absatz 1
-
 einhält. In der Erklärung sind zudem die Beschreibung und die Massnahmen nach
 Anhang 1 Ziffer 1.1. Absatz 1 festzuhalten.
+144
+
+Eingefügt durch Ziff. I der V vom 26. Juni 2002 (AS 2002 1939). Aufgehoben durch Ziff.
+I der V vom 18. Okt. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6083).
+145 Eingefügt durch Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 3969).
+
+30
+
+910.18
+
+Bio-Verordnung
+
 Art. 25
 
 Produzentinnen und Produzenten
@@ -2097,20 +2079,9 @@ Produzentinnen und Produzenten
 
 a.
 
-146
-
-30
-
 eine Buchhaltung zu führen;
 
-Eingefügt durch Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 3969).
-
-910.18
-
-Bio-Verordnung
-
-b.147 detaillierte Aufzeichnungen über den Pflanzenbau, die Nutztierhaltung und
+b.146 detaillierte Aufzeichnungen über den Pflanzenbau, die Nutztierhaltung und
 den Futter- und Hilfsstoffeinsatz zu führen;
 c.
 
@@ -2122,9 +2093,9 @@ d.
 der Zertifizierungsstelle zu Inspektionszwecken Zugang zu sämtlichen Wirtschaftsräumen und Parzellen sowie Einsicht in die Betriebsbuchhaltung und
 den entsprechenden Belegen zu gewähren und ihr zu Inspektionszwecken alle zweckdienlichen Auskünfte zu erteilen.
 
-2 Im Übrigen gelten die Bestimmungen im Anhang 1.148
+2 Im Übrigen gelten die Bestimmungen im Anhang 1.147
 
-Art. 26149
+Art. 26148
 
 Aufbereitungs-, Ein- und Ausfuhrunternehmen
 
@@ -2162,28 +2133,14 @@ zweckdienlichen Auskünfte zu erteilen.
 über jede ein- oder ausgeführte Sendung ausweisen können.
 3 Im Übrigen gelten die Bestimmungen in Anhang 1.
 
-Art. 27
-
-Vermarktungsunternehmen und Lagerhalter150
-
-1 Die Vermarktungsunternehmen und Lagerhalter sind verpflichtet:151
-
-147
-148
-149
-150
-151
+146
 
 Fassung gemäss Ziff. I der V vom 23. Aug. 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2491).
-Fassung gemäss Ziff. I der V vom 23. Aug. 2000, in Kraft seit 1. Jan. 2001
+147 Fassung gemäss Ziff. I der V vom 23. Aug. 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2491).
-Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
+148 Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 5823).
-Fassung gemäss Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 4891).
-Fassung gemäss Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 4891).
 
 31
 
@@ -2191,7 +2148,13 @@ Fassung gemäss Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
 
 Förderung der Landwirtschaft im Allgemeinen
 
-a.152 für alle Produkte, die unter diese Verordnung fallen, die entsprechenden Belege eines zertifizierten Produktions-, Aufbereitungs-, Vermarktungs-, Lagerhaltungs- oder Einfuhrunternehmens vorweisen zu können;
+Art. 27
+
+Vermarktungsunternehmen und Lagerhalter149
+
+1 Die Vermarktungsunternehmen und Lagerhalter sind verpflichtet:150
+
+a.151 für alle Produkte, die unter diese Verordnung fallen, die entsprechenden Belege eines zertifizierten Produktions-, Aufbereitungs-, Vermarktungs-, Lagerhaltungs- oder Einfuhrunternehmens vorweisen zu können;
 b.
 
 Erzeugnisse, die nicht unter diese Verordnung fallen, getrennt zu lagern;
@@ -2202,45 +2165,36 @@ alle Massnahmen zu treffen, die zur Identifizierung der Warenpartien und
 zur Vermeidung der Vermischung mit Erzeugnissen, die nicht gemäss dieser
 Verordnung gewonnen wurden, erforderlich sind;
 
-d.153 der Zertifizierungsstelle zu Inspektionszwecken Zugang zu den Betriebsstätten sowie Einsicht in die Buchführung und die entsprechenden Belege zu
+d.152 der Zertifizierungsstelle zu Inspektionszwecken Zugang zu den Betriebsstätten sowie Einsicht in die Buchführung und die entsprechenden Belege zu
 gewähren und ihr zu Inspektionszwecken alle zweckdienlichen Auskünfte zu
 erteilen.
-2 Im Übrigen gelten die Bestimmungen im Anhang 1.154
+2 Im Übrigen gelten die Bestimmungen im Anhang 1.153
 
-Art. 27a155
+Art. 27a154
 
 Besondere Anforderungen an die Kontrolle von tierischen
 Erzeugnissen
 
-1 Bei der Fleischerzeugung sind auf allen Stufen von Erzeugung, Schlachtung, Zer-
-
-legung und sonstigen Aufbereitungen bis hin zum Verkauf an die Konsumentinnen
+1 Bei der Fleischerzeugung sind auf allen Stufen von Erzeugung, Schlachtung, Zerlegung und sonstigen Aufbereitungen bis hin zum Verkauf an die Konsumentinnen
 und Konsumenten alle Kontrollen vorzunehmen, die erforderlich sind, um – soweit
 dies technisch möglich ist – Herkunft und Verbleib der tierischen Erzeugnisse in der
 Produktions-, Verarbeitungs- und Aufbereitungskette von der Einheit, in der die
 Tiere erzeugt werden, bis zur Einheit der endgültigen Verpackung und/oder Kennzeichnung nachzuweisen.
-2 Für andere Erzeugnisse als Fleisch sind die besonderen Massnahmen zur Nach-
+2 Für andere Erzeugnisse als Fleisch sind die besonderen Massnahmen zur Nachweisführung im Anhang 1 festgelegt.
 
-weisführung im Anhang 1 festgelegt.
-
-2. Abschnitt: Anforderungen an die Zertifizierungsstellen156
-Art. 28157
-
-Anforderungen und Auflagen
-
-1 Die Zertifizierungsstellen müssen für ihre Tätigkeit gemäss dieser Verordnung auf
-
-Gesuch hin vom BLW zugelassen sein. Für die Zulassung müssen die Zertifizierungsstellen:
-
+149
+150
+151
 152
 153
 154
-155
-156
-157
 
 32
 
+Fassung gemäss Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 4891).
+Fassung gemäss Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 4891).
 Fassung gemäss Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
 (AS 2004 4891).
 Eingefügt durch Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
@@ -2249,19 +2203,23 @@ Fassung gemäss Ziff. I der V vom 23. Aug. 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2491).
 Eingefügt durch Ziff. I der V vom 23. Aug. 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2491).
-Fassung gemäss Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6353).
-Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 6083).
 
 910.18
 
 Bio-Verordnung
 
+2. Abschnitt: Anforderungen an die Zertifizierungsstellen155
+Art. 28156
+
+Anforderungen und Auflagen
+
+1 Die Zertifizierungsstellen müssen für ihre Tätigkeit gemäss dieser Verordnung auf
+
+Gesuch hin vom BLW zugelassen sein. Für die Zulassung müssen die Zertifizierungsstellen:
 a.
 
 für ihre Tätigkeit nach der Akkreditierungs- und Bezeichnungsverordnung
-vom 17. Juni 1996158 akkreditiert sein;
+vom 17. Juni 1996157 akkreditiert sein;
 
 b.
 
@@ -2289,37 +2247,24 @@ f.
 im Hinblick auf die Kontroll- und Zertifizierungstätigkeit gemäss dieser
 Verordnung unabhängig und frei von jeglichem Interessenkonflikt sein.
 
-2 Sie müssen zudem die Aufgaben nach Anhang 1 und die Pflichten nach den Arti-
-
-keln 30–30e erfüllen.
+2 Sie müssen zudem die Aufgaben nach Anhang 1 und die Pflichten nach den Artikeln 30–30e erfüllen.
 3 Die Zertifizierungsstellen müssen dem BLW Zugang zu ihren Räumen und Ein-
 
 richtungen gewähren und jede Auskunft geben und Unterstützung leisten, die dem
 BLW zur Erfüllung seiner Aufgaben erforderlich sind. Dies schliesst die Mitwirkung
 bei der Inspektion des schweizerischen Kontrollsystems oder bei der Überprüfung
 durch ausländische Behörden (Peer Reviews) mit ein.
-4 Das BLW kann die Zulassung einer Zertifizierungsstelle suspendieren oder entzie-
-
-hen, wenn eine Zertifizierungsstelle die Anforderungen und Auflagen nicht erfüllt.
+4 Das BLW kann die Zulassung einer Zertifizierungsstelle suspendieren oder entziehen, wenn eine Zertifizierungsstelle die Anforderungen und Auflagen nicht erfüllt.
 Das BLW informiert die Schweizerische Akkreditierungsstelle (SAS) umgehend
 über den Entscheid.
-Art. 29159
 
-Ausländische Zertifizierungsstellen
+155
 
-1 Das BLW anerkennt nach Rücksprache mit der SAS ausländische Zertifizierungs-
-
-stellen zur Tätigkeit auf schweizerischem Territorium, wenn diese eine gleichwertige Qualifikation wie die in der Schweiz geforderte nachweisen können.160
-2 Die Zertifizierungsstellen haben insbesondere:
-
-158
-159
-
-SR 946.512
-Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 3969).
-160 Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
+Fassung gemäss Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6353).
+156 Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
 (AS 2017 6083).
+157 SR 946.512
 
 33
 
@@ -2327,8 +2272,17 @@ Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015
 
 Förderung der Landwirtschaft im Allgemeinen
 
-a.161 die Anforderungen und Auflagen nach Artikel 28 zu erfüllen;
-b.162 …
+Art. 29158
+
+Ausländische Zertifizierungsstellen
+
+1 Das BLW anerkennt nach Rücksprache mit der SAS ausländische Zertifizierungs-
+
+stellen zur Tätigkeit auf schweizerischem Territorium, wenn diese eine gleichwertige Qualifikation wie die in der Schweiz geforderte nachweisen können.159
+2 Die Zertifizierungsstellen haben insbesondere:
+
+a.160 die Anforderungen und Auflagen nach Artikel 28 zu erfüllen;
+b.161 ...
 c.
 
 die betreffende schweizerische Gesetzgebung zu kennen.
@@ -2337,9 +2291,8 @@ die betreffende schweizerische Gesetzgebung zu kennen.
 
 Absätzen 1 und 2 erfüllt werden.
 4 Vorbehalten bleibt Artikel 18 Absatz 3 THG.
-5 Das BLW kann die Anerkennung befristen und mit Auflagen verbinden. Insbeson-
+5 Das BLW kann die Anerkennung befristen und mit Auflagen verbinden. Insbesondere kann der Stelle zur Auflage gemacht werden:
 
-dere kann der Stelle zur Auflage gemacht werden:
 a.
 
 die Überwachungstätigkeit des BLW über die in der Schweiz ausgeübten
@@ -2369,8 +2322,25 @@ Rücklagen zu bilden.
 
 und Auflagen nicht erfüllt werden.
 
-3. Abschnitt: Pflichten der Zertifizierungsstellen163
-Art. 30164
+158
+
+Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 3969).
+159 Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6083).
+160 Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6083).
+161 Aufgehoben durch Ziff. I der V vom 18. Okt. 2017, mit Wirkung seit 1. Jan. 2018
+(AS 2017 6083).
+
+34
+
+910.18
+
+Bio-Verordnung
+
+3. Abschnitt: Pflichten der Zertifizierungsstellen162
+Art. 30163
 
 Kontrollen
 
@@ -2381,32 +2351,13 @@ mindestens zweimal jährlich eine Kontrolle pro Unternehmen durch. Sie überprü
 alle der Zertifizierungspflicht unterstehenden Unternehmen darauf, ob sie die Vorschriften dieser Verordnung vollständig einhalten.
 
 2 Zusätzlich führt die Zertifizierungsstelle stichprobenweise Kontrollen durch. Die
-
 Häufigkeit der Stichprobenkontrollen richtet sich nach der Risikobewertung der
 Unternehmen nach Artikel 30abis; sie muss bei mindestens 10 Prozent der nach
-161
-
-Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 6083).
-162 Aufgehoben durch Ziff. I der V vom 18. Okt. 2017, mit Wirkung seit 1. Jan. 2018
-(AS 2017 6083).
-163 Eingefügt durch Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6353).
-164 Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 3969).
-
-34
-
-910.18
-
-Bio-Verordnung
-
 Absatz 1 der Zertifizierungspflicht unterstehenden Unternehmen durchgeführt
 werden.
-3 Mindestens 10 Prozent aller nach den Absätzen 1 und 2 durchgeführten Inspekti-
+3 Mindestens 10 Prozent aller nach den Absätzen 1 und 2 durchgeführten Inspektions- und Kontrollbesuche müssen unangekündigt sein.
 
-ons- und Kontrollbesuche müssen unangekündigt sein.
-Art. 30a165
+Art. 30a164
 
 Probenahme
 
@@ -2424,10 +2375,27 @@ suchenden Proben muss mindestens 5 Prozent der Zahl der ihrer Kontrolle unterste
 zu entnehmen sind, richtet sich nach der allgemeinen Bewertung des Risikos der
 Nichteinhaltung der Vorschriften für die biologische Produktion. Bei der allgemeinen Bewertung des Risikos werden alle Stadien der Produktion, der Aufbereitung
 und des Vertriebs berücksichtigt.
-Art. 30abis 166 Risikobewertung von Unternehmen
+Art. 30abis 165 Risikobewertung von Unternehmen
 Die Zertifizierungsstellen legen dem BLW Unterlagen über ihr Verfahren der Risikobewertung der ihrer Kontrolle unterliegenden Unternehmen vor. Die Risikobewertung berücksichtigt die Resultate früherer Kontrollen, die Menge der betroffenen
 Produkte und das Risiko der Vermischung biologischer mit nicht biologischer Ware.
 Die Risikobewertung ist die Grundlage für die Festlegung:
+162
+
+Eingefügt durch Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6353).
+163 Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 3969).
+164 Eingefügt durch Ziff. I der V vom 27. Okt. 2010 (AS 2010 5859). Fassung gemäss Ziff. I
+der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3969).
+165 Eingefügt durch Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 3969).
+
+35
+
+910.18
+
+Förderung der Landwirtschaft im Allgemeinen
+
 a.
 
 der Intensität der unangekündigten oder angekündigten jährlichen Kontrollen;
@@ -2445,20 +2413,7 @@ d.
 der Unternehmen, bei denen unangekündigte Inspektionen und Besuche
 durchzuführen sind.
 
-165
-
-Eingefügt durch Ziff. I der V vom 27. Okt. 2010 (AS 2010 5859). Fassung gemäss Ziff. I
-der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3969).
-166 Eingefügt durch Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 3969).
-
-35
-
-910.18
-
-Förderung der Landwirtschaft im Allgemeinen
-
-Art. 30ater 167 Bescheinigung
+Art. 30ater 166 Bescheinigung
 1 Die Zertifizierungsstelle nach Artikel 23a, 28 oder 29 oder gegebenenfalls die
 
 Kontrollbehörde nach Artikel 23a stellt jedem Unternehmen, das ihren Kontrollen
@@ -2466,14 +2421,11 @@ unterliegt und in ihrem Tätigkeitsbereich die Anforderungen dieser Verordnung
 erfüllt, eine entsprechende Bescheinigung aus. Die Bescheinigung muss über die
 Identität des Unternehmens, die Art oder das Sortiment der Erzeugnisse sowie über
 die Geltungsdauer der Bescheinigung Aufschluss geben.
-2 Die Bescheinigung kann auch elektronisch ausgestellt werden, sofern ihre Authen-
-
-tizität mittels einer anerkannten fälschungssicheren elektronischen Methode gewährleistet ist.
-3 Die Zertifizierungsstellen sind verpflichtet, ein gemeinsames, aktualisiertes Ver-
-
-zeichnis der gültigen Bescheinigungen zu veröffentlichen. Das BLW kann ihnen
+2 Die Bescheinigung kann auch elektronisch ausgestellt werden, sofern ihre Authentizität mittels einer anerkannten fälschungssicheren elektronischen Methode gewährleistet ist.
+3 Die Zertifizierungsstellen sind verpflichtet, ein gemeinsames, aktualisiertes Verzeichnis der gültigen Bescheinigungen zu veröffentlichen. Das BLW kann ihnen
 vorschreiben, wo die Bescheinigungen veröffentlicht werden müssen.
-Art. 30b168
+
+Art. 30b167
 
 Kontrollmassnahmen
 
@@ -2492,37 +2444,20 @@ Produktion verwendet wird.
 
 2 Das WBF kann Mindestanforderungen für diese Kontrollmassnahmen erlassen.
 
-Art. 30c169
+Art. 30c168
 
 Bericht
 
 Über jede Inspektion oder Überwachung wird ein Bericht angefertigt, der von der
 für das Unternehmen verantwortlichen Person gegenzuzeichnen ist.
-Art. 30d170
 
-Verzeichnis der kontrollierten Unternehmen
-
-1 Die Zertifizierungsstellen führen ein aktuelles Verzeichnis der Unternehmen, die
-
-ihrer Kontrolle unterstehen. Das Verzeichnis enthält insbesondere folgende Angaben:
-
-167
-
-a.
-
-Name und Adresse des Unternehmens;
-
-b.
-
-Art der Tätigkeit und der Erzeugnisse;
+166
 
 Eingefügt durch Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015
 (AS 2014 3969).
+167 Eingefügt durch Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5859).
 168 Eingefügt durch Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5859).
-169 Eingefügt durch Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5859).
-170 Eingefügt durch Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5859).
 
 36
@@ -2530,6 +2465,21 @@ Eingefügt durch Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015
 910.18
 
 Bio-Verordnung
+
+Art. 30d169
+
+Verzeichnis der kontrollierten Unternehmen
+
+1 Die Zertifizierungsstellen führen ein aktuelles Verzeichnis der Unternehmen, die
+
+ihrer Kontrolle unterstehen. Das Verzeichnis enthält insbesondere folgende Angaben:
+a.
+
+Name und Adresse des Unternehmens;
+
+b.
+
+Art der Tätigkeit und der Erzeugnisse;
 
 c.
 
@@ -2544,9 +2494,9 @@ für das laufende Jahr neu angemeldeten Unternehmen und legen alljährlich einen
 zusammenfassenden Bericht vor, namentlich über die Absprachen in Zusammenhang mit den Ausnahmen nach den Artikeln 16a Absatz 6, 16c Absatz 3, 16e Absatz
 2 und 16f Absätze 5 und 6. Das BLW kann diesbezüglich Weisungen erlassen.
 3 Das WBF kann Vorschriften betreffend die Übermittlung der Daten nach den
+Absätzen 1 und 2 erlassen.170
 
-Absätzen 1 und 2 erlassen.171
-Art. 30e172
+Art. 30e171
 
 Meldepflicht und Informationsaustausch
 
@@ -2556,8 +2506,11 @@ rungsstellen oder durch von diesen beauftragte Dritte kontrolliert, so tauschen 
 beteiligten Zertifizierungsstellen untereinander beziehungsweise mit den von ihnen
 beauftragten Dritten die relevanten Informationen über die von ihnen kontrollierten
 Arbeitsgänge aus.
-2 Die Zertifizierungsstelle meldet dem BLW und den zuständigen Organen der
+2 Die
+
+Zertifizierungsstelle meldet dem BLW und den zuständigen Organen der
 kantonalen Lebensmittelkontrolle unverzüglich, wenn ein ihr unterstehendes Unternehmen oder dessen Auftragnehmer zu einer anderen Zertifizierungsstelle wechselt.
+
 3 Die
 
 bisherige Zertifizierungsstelle übergibt der neuen Zertifizierungsstelle die
@@ -2568,7 +2521,24 @@ Berichte nach Anhang 1 Ziffer 1.1.4.
 
 bisherigen Zertifizierungsstelle festgehaltene Nichtkonformitäten behoben hat oder
 dabei ist, diese zu beheben.
-4bis Die Zertifizierungsstelle teilt ihre Entscheide nach den Artikeln 7–9 dieser Verordnung dem BLW und der zuständigen kantonalen Vollzugsbehörde mit.173
+4bis Die Zertifizierungsstelle teilt ihre Entscheide nach den Artikeln 7–9 dieser Verordnung dem BLW und der zuständigen kantonalen Vollzugsbehörde mit.172
+169
+
+Eingefügt durch Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5859).
+170 Eingefügt durch Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 3969).
+171 Eingefügt durch Ziff. I der V vom 27. Okt. 2010 (AS 2010 5859). Fassung gemäss Ziff. I
+der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3969).
+172 Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6083).
+
+37
+
+910.18
+
+Förderung der Landwirtschaft im Allgemeinen
+
 5 In folgenden Fällen informiert die Zertifizierungsstelle unverzüglich das BLW und
 
 das zuständigen Organ der kantonalen Lebensmittelkontrolle:
@@ -2585,30 +2555,14 @@ c.
 wenn sie bei Erzeugnissen, die der Kontrolle anderer Zertifizierungsstellen
 unterliegen, Unregelmässigkeiten oder Verstösse feststellt.
 
-171
-
-Eingefügt durch Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 3969).
-172 Eingefügt durch Ziff. I der V vom 27. Okt. 2010 (AS 2010 5859). Fassung gemäss Ziff. I
-der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3969).
-173 Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 6083).
-
-37
-
-910.18
-
-Förderung der Landwirtschaft im Allgemeinen
-
 6 Das BLW und das zuständige Organ der kantonalen Lebensmittelkontrolle können
-
 bei der Zertifizierungsstelle jede weitere Information über Unregelmässigkeiten oder
 Verstösse anfordern. Die Zertifizierungsstelle übermittelt diese Informationen unverzüglich.
 
-6. und 7. Kapitel:174 …
+6. und 7. Kapitel:173 ...
 8. Kapitel: Schlussbestimmungen
 1. Abschnitt: Vollzug
-Art. 31175
+Art. 31174
 
 BLW
 
@@ -2640,7 +2594,20 @@ e.
 
 3 Es kann Expertinnen und Experten beiziehen.
 
-Art. 32176
+173
+
+Aufgehoben durch Ziff. I der V vom 7. Dez. 1998, mit Wirkung seit 1. Jan. 1999
+(AS 1999 399).
+174 Ursprünglich im Kap. 6. Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit
+1. Jan. 2015 (AS 2014 3969).
+
+38
+
+910.18
+
+Bio-Verordnung
+
+Art. 32175
 
 Überwachung der Zertifizierungsstellen
 
@@ -2657,29 +2624,12 @@ die Überprüfung der Vorgehensweise im Falle von Nichtkonformitäten und
 bei Einsprüchen und Beschwerden.
 
 2 Das BLW stimmt seine Überwachungstätigkeit auf die Tätigkeit der SAS ab.
-174
-
-Aufgehoben durch Ziff. I der V vom 7. Dez. 1998, mit Wirkung seit 1. Jan. 1999
-(AS 1999 399).
-175 Ursprünglich im Kap. 6. Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit
-1. Jan. 2015 (AS 2014 3969).
-176 Ursprünglich im Kap. 7. Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit
-1. Jan. 2015 (AS 2014 3969).
-
-38
-
-910.18
-
-Bio-Verordnung
-
-3 Das BLW stellt im Rahmen seiner Überwachungstätigkeit sicher, dass die Anfor-
-
-derungen nach den Artikeln 28 und 29 Absatz 2 erfüllt sind.
-4 …177
+3 Das BLW stellt im Rahmen seiner Überwachungstätigkeit sicher, dass die Anforderungen nach den Artikeln 28 und 29 Absatz 2 erfüllt sind.
+4 ...176
 5 Es kann Weisungen an die Zertifizierungsstellen erlassen. Die Weisungen umfas-
 
 sen auch einen Katalog zur Harmonisierung des Vorgehens der Zertifizierungsstellen bei Unregelmässigkeiten.
-Art. 33178
+Art. 33177
 
 Jährliche Inspektion der Zertifizierungsstellen
 
@@ -2706,33 +2656,32 @@ Behörden,
 4. Durchführung von Erst- und Folgekontrollen der ihrer Kontrolle unterliegenden Unternehmen,
 5. Anwendung und Weiterverfolgung der getroffenen Massnahmen nach
 Artikel 32 Absatz 5 im Falle von Unregelmässigkeiten oder Verstössen,
-6. Einhaltung der Vorschriften des Bundesgesetzes vom 19. Juni 1992179
-über den Datenschutz.
 
-Art. 33a180
+175
 
-Informationssystem für biologisches Saatgut und vegetatives
-Vermehrungsmaterial
-
-1 Das Forschungsinstitut für biologischen Landbau (FiBL) Frick führt ein Informati-
-
-onssystem «OrganicXseeds» für biologisches Saatgut und vegetatives Vermehrungsmaterial. Dieses Informationssystem:
-
-177
-
-Aufgehoben durch Ziff. I der V vom 18. Okt. 2017, mit Wirkung seit 1. Jan. 2018
+Ursprünglich im Kap. 7. Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit
+1. Jan. 2015 (AS 2014 3969).
+176 Aufgehoben durch Ziff. I der V vom 18. Okt. 2017, mit Wirkung seit 1. Jan. 2018
 (AS 2017 6083).
-178 Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015
+177 Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015
 (AS 2014 3969).
-179 SR 235.1
-180 Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5347).
 
 39
 
 910.18
 
 Förderung der Landwirtschaft im Allgemeinen
+
+6.
+
+Art. 33a179
+
+Einhaltung der Vorschriften des Bundesgesetzes vom 19. Juni 1992178
+über den Datenschutz.
+Informationssystem für biologisches Saatgut und vegetatives
+Vermehrungsmaterial
+
+1 Das Forschungsinstitut für biologischen Landbau (FiBL) Frick führt ein Informationssystem «OrganicXseeds» für biologisches Saatgut und vegetatives Vermehrungsmaterial. Dieses Informationssystem:
 
 a.
 
@@ -2757,7 +2706,7 @@ b.
 
 den Zugang zu den Daten.
 
-Art. 34181
+Art. 34180
 
 Kantone
 
@@ -2779,25 +2728,14 @@ betreffenden Vollzugsorgane die Zertifizierungsstellen und die Organe der kanton
 5 Die Nichteinhaltung von Vorschriften der Gewässerschutz-, der Umweltschutz und
 der Natur- und Heimatschutzgesetzgebung muss mit einem rechtskräftigen Entscheid festgestellt werden.
 
-Art. 34a182
+178
+179
 
-Vollzug bei Futtermitteln
-
-1 Der Vollzug der Vorschriften nach dieser Verordnung bei Futtermitteln auf allen
-
-Stufen der Produktion, der Verarbeitung und des Vertriebs der Futtermittel obliegt
-dem BLW im Rahmen der Regelung nach Artikel 70 der Futtermittel-Verordnung
-vom 26. Oktober 2011183.
-2 Stellt das BLW Verstösse bei Futtermitteln fest, so trifft es die erforderlichen
-
-Verwaltungsmassnahmen. Es informiert das zuständige Organ der kantonalen Lebensmittelkontrolle und die Zertifizierungsstellen.
-181
-
-Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015
+SR 235.1
+Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5347).
+180 Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015
 (AS 2014 3969).
-182 Eingefügt durch Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 3969).
-183 SR 916.307
 
 40
 
@@ -2805,43 +2743,49 @@ Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015
 
 Bio-Verordnung
 
+Art. 34a181
+
+Vollzug bei Futtermitteln
+
+1 Der Vollzug der Vorschriften nach dieser Verordnung bei Futtermitteln auf allen
+
+Stufen der Produktion, der Verarbeitung und des Vertriebs der Futtermittel obliegt
+dem BLW im Rahmen der Regelung nach Artikel 70 der Futtermittel-Verordnung
+vom 26. Oktober 2011182.
+2 Stellt das BLW Verstösse bei Futtermitteln fest, so trifft es die erforderlichen
+
+Verwaltungsmassnahmen. Es informiert das zuständige Organ der kantonalen Lebensmittelkontrolle und die Zertifizierungsstellen.
+
 2. Abschnitt: Änderung bisherigen Rechts
 Art. 35
-…184
+...183
 
 3. Abschnitt: Übergangsbestimmungen
-Art. 36185
-Art. 36a186
-Art. 37187
+Art. 36184
+Art. 36a185
+Art. 37186
 Art. 38
 
-Weinbau188
+Weinbau187
 
 1 Bis zum 31. Dezember 2008 können im Weinbau einzelne Parzellen unabhängig
-
 vom Rest des Betriebes biologisch bewirtschaftet werden, sofern für den Rest des
-Betriebes der ökologische Leistungsnachweis nach den Artikeln 11–25 DZV189
-erbracht wird.190
-1bis Betriebe, die gestützt auf die Übergangsbestimmung nach Absatz 1 im Jahr 2008
+Betriebes der ökologische Leistungsnachweis nach den Artikeln 11–25 DZV188
+erbracht wird.189
 
-einzelne Parzellen im Weinbau unabhängig vom Rest des Betriebes biologisch bewirtschafteten, können diese Parzellen unter denselben Voraussetzungen noch bis zum
-31. Dezember 2011 biologisch bewirtschaften.191
-2 …192
-3 Die Zertifizierungsstelle trifft geeignete Kontrollmassnahmen, insbesondere bezüg-
-
-lich der Warenflüsse und der Rückstände unzulässiger Hilfsstoffe. Das WBF kann
-Mindestanforderungen für diese Kontrollmassnahmen erlassen.
-
+181
+182
+183
 184
 185
 186
 187
 188
 189
-190
-191
-192
 
+Eingefügt durch Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 3969).
+SR 916.307
 Die Änderungen können unter AS 1997 2498 konsultiert werden.
 Aufgehoben durch Ziff. I der V vom 26. Nov. 2003, mit Wirkung seit 1. Jan. 2004
 (AS 2003 5347).
@@ -2854,10 +2798,6 @@ Bundesrechts, in Kraft seit 1. Jan. 2008 (AS 2007 4477).
 SR 910.13
 Fassung gemäss Anhang 9 Ziff. 14 der Direktzahlungsverordnung vom 23. Okt. 2013, in
 Kraft seit 1. Jan. 2014 (AS 2013 4145).
-Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6181).
-Aufgehoben durch Ziff. IV 59 der V vom 22. Aug. 2007 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 
 41
 
@@ -2865,51 +2805,55 @@ Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 
 Förderung der Landwirtschaft im Allgemeinen
 
+1bis Betriebe, die gestützt auf die Übergangsbestimmung nach Absatz 1 im Jahr 2008
+einzelne Parzellen im Weinbau unabhängig vom Rest des Betriebes biologisch bewirtschafteten, können diese Parzellen unter denselben Voraussetzungen noch bis zum
+31. Dezember 2011 biologisch bewirtschaften.190
+2 ...191
+3 Die Zertifizierungsstelle trifft geeignete Kontrollmassnahmen, insbesondere bezüg-
+
+lich der Warenflüsse und der Rückstände unzulässiger Hilfsstoffe. Das WBF kann
+Mindestanforderungen für diese Kontrollmassnahmen erlassen.
 4 Die Zertifizierungsstelle meldet die Betriebe nach Absatz 1 unmittelbar nach Auf-
 
-nahme des Kontrollverfahrens dem BLW.193
-Art. 39194
+nahme des Kontrollverfahrens dem BLW.192
+Art. 39193
 
 Saatgut und vegetatives Vermehrungsmaterial
 
 Saatgut und vegetatives Vermehrungsmaterial, das vor dem 1. Januar 2004 in Abweichung von Artikel 13a bestellt wurde, darf auch nach diesem Datum noch verwendet werden.
-Art. 39a und 39b195
-Art. 39c196
+Art. 39a und 39b194
+Art. 39c195
 
 Beachtung allgemein anerkannter Regeln der Tierhaltung
 
 Bis zum Erlass von Tierhaltungsvorschriften nach Artikel 15 Absatz 3 sind die entsprechenden allgemein anerkannten Regeln der biologischen Landwirtschaft zu
 beachten.
-Art. 39d197
+Art. 39d196
 
 Anbindehaltung
 
 1 Ziegen dürfen bis zum 31. Dezember 2022 in bereits vor dem 1. Januar 2001
 
-bestehenden Gebäuden angebunden gehalten werden, sofern:198
+bestehenden Gebäuden angebunden gehalten werden, sofern:197
 a.
 
-die Vorschriften über den regelmässigen Auslauf im Freien eingehalten werden; und
-
-b.
-
-die Tiere auf reichlich mit Einstreu versehenen Flächen gehalten und individuell betreut werden.
-
-2 …199
-
-Art. 39e200
-
+190
+191
+192
 193
 194
 195
 196
 197
-198
-199
-200
 
 42
 
+die Vorschriften über den regelmässigen Auslauf im Freien eingehalten werden; und
+
+Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6181).
+Aufgehoben durch Ziff. IV 59 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 Eingefügt durch Ziff. I der V vom 7. Dez. 1998, in Kraft seit 1. Jan. 1999 (AS 1999 399).
 Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 5347).
@@ -2921,60 +2865,57 @@ Eingefügt durch Ziff. I der V vom 23. Aug. 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2491).
 Fassung gemäss Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019
 (AS 2018 4181).
-Eingefügt durch Ziff. I der V vom 7. Nov. 2001 (AS 2001 3542). Aufgehoben durch
-Ziff. I der V vom 30. Okt. 2002, mit Wirkung seit 1. Jan. 2003 (AS 2002 3731).
-Eingefügt durch Ziff. I der V vom 23. Aug. 2000 (AS 2000 2491). Aufgehoben durch
-Ziff. IV 59 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts,
-mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 
 910.18
 
 Bio-Verordnung
 
-Art. 39f201
-Art. 39g202
-Art. 39h203
+b.
+
+die Tiere auf reichlich mit Einstreu versehenen Flächen gehalten und individuell betreut werden.
+
+2 ...198
+
+Art. 39e199
+Art. 39f200
+Art. 39g201
+Art. 39h202
 
 Tiere aus Embryotransfer
 
 Tiere aus Embryotransfer, welche bereits vor dem 1. Januar 2001 auf dem Betrieb
 gehalten wurden, können noch bis zu ihrem Abgang nach den Bestimmungen dieser
 Verordnung gehalten werden.
-Art. 39i204
-Art. 39j205
+Art. 39i203
+Art. 39j204
 
 Kennzeichnung
 
 Für die Kennzeichnung von Erzeugnissen gelten folgende Übergangsfristen:
-a.206 Bis zum 31. Dezember 2012 kann die Codenummer der Zertifizierungsstelle
+a.205 Bis zum 31. Dezember 2012 kann die Codenummer der Zertifizierungsstelle
 nach bisherigem Recht angegeben werden. Erzeugnisse und Verpackungsmaterial können ab dem 1. Januar 2013 noch bis zu deren Erschöpfung an
 Konsumentinnen und Konsumenten abgegeben werden.
 b.
 
-Hefe und Hefeprodukte können bis zum 31. Dezember 2013 zu den Zutaten
-nicht landwirtschaftlichen Ursprungs gerechnet werden.
+198
+199
 
-Art. 39k207
-
-Kennzeichnung von Futtermitteln
-
-1 Futtermittel können bis zum 31. Dezember 2014 nach bisherigem Recht gekenn-
-
-zeichnet werden.
-2 Am 1. Januar 2015 vorhandene Lagerbestände von Futtermitteln, die nach bisheri-
-
-gem Recht gekennzeichnet sind, können noch bis zur Erschöpfung der Bestände
-verkauft beziehungsweise bis zum Ablauf des Haltbarkeitsdatums verfüttert werden.
-
+200
 201
-202
 
+202
 203
 204
 205
-206
-207
 
+Hefe und Hefeprodukte können bis zum 31. Dezember 2013 zu den Zutaten
+nicht landwirtschaftlichen Ursprungs gerechnet werden.
+
+Eingefügt durch Ziff. I der V vom 7. Nov. 2001 (AS 2001 3542). Aufgehoben durch
+Ziff. I der V vom 30. Okt. 2002, mit Wirkung seit 1. Jan. 2003 (AS 2002 3731).
+Eingefügt durch Ziff. I der V vom 23. Aug. 2000 (AS 2000 2491). Aufgehoben durch
+Ziff. IV 59 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts,
+mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 Eingefügt durch Ziff. I der V vom 23. Aug. 2000 (AS 2000 2491). Aufgehoben durch
 Ziff. I der V vom 23. Nov. 2005, mit Wirkung seit 1. Jan. 2006 (AS 2005 5527).
 Eingefügt durch Ziff. I der V vom 23. Aug. 2000 (AS 2000 2491). Aufgehoben durch
@@ -2988,15 +2929,24 @@ Eingefügt durch Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 6317).
 Fassung gemäss Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5859).
-Eingefügt durch Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6353).
 
 43
 
 910.18
-Art. 39l208
+Art. 39k206
 
 Förderung der Landwirtschaft im Allgemeinen
+
+Kennzeichnung von Futtermitteln
+
+1 Futtermittel können bis zum 31. Dezember 2014 nach bisherigem Recht gekenn-
+
+zeichnet werden.
+2 Am 1. Januar 2015 vorhandene Lagerbestände von Futtermitteln, die nach bisheri-
+
+gem Recht gekennzeichnet sind, können noch bis zur Erschöpfung der Bestände
+verkauft beziehungsweise bis zum Ablauf des Haltbarkeitsdatums verfüttert werden.
+Art. 39l207
 
 Übergangsbestimmung zur Änderung vom 29. Oktober 2014
 
@@ -3004,7 +2954,7 @@ Wurde vom BLW eine Einzelermächtigung nach Artikel 24 des bisherigen Rechts
 erteilt, so können die Erzeugnisse noch bis zum Ablauf der Einzelermächtigung als
 biologische Produkte vermarktet werden. Gesuche um Erteilung einer Einzelermächtigung, die bis zum 31. Dezember 2014 eingereicht wurden, werden nach bisherigem
 Recht behandelt.
-Art. 39m209
+Art. 39m208
 
 Übergangsbestimmungen zur Änderung vom 18. Oktober 2017
 
@@ -3023,11 +2973,13 @@ Artikel 28 Absatz 1 Buchstabe a akkreditiert sind, gelten als zugelassen als Zer
 Art. 40
 Diese Verordnung tritt am 1. Januar 1998 in Kraft.
 
-208
+206
 
-Eingefügt durch Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015
+Eingefügt durch Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6353).
+207 Eingefügt durch Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015
 (AS 2014 3969).
-209 Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
+208 Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
 (AS 2017 6083).
 
 44
@@ -3036,7 +2988,7 @@ Bio-Verordnung
 
 910.18
 
-Anhang 1210
+Anhang 1209
 (Art. 9 Abs. 3, 24abis, 25 Abs. 2, 26 Abs. 3, 27 Abs. 2, 27a Abs. 2 und 28 Abs. 2)
 
 1
@@ -3092,7 +3044,7 @@ zugelassene Mittel auf den betreffenden Parzellen auszubringen.
 
 6. Das Unternehmen teilt der Zertifizierungsstelle innert nützlicher Frist jede Änderung der Beschreibung oder der Massnahmen und Vorkehrungen mit.
 
-210
+209
 
 Fassung gemäss Ziff. II der V vom 18. Nov. 2009 (AS 2009 6317). Bereinigt gemäss
 Ziff. II der V vom 26. Okt. 2011 (AS 2011 5309), Anhang 9 Ziff. 14 der Direktzahlungsverordnung vom 23. Okt. 2013 (AS 2013 4145) und Ziff. II der V vom 29. Okt. 2014, in
@@ -3261,7 +3213,7 @@ tierischer Herkunft.
 Folgendes umfassen:
 a.
 
-die Aufzeichnung nach Anhang 1 Ziffer 1 DZV211;
+die Aufzeichnung nach Anhang 1 Ziffer 1 DZV210;
 
 b.
 
@@ -3297,10 +3249,10 @@ kleinen Säugetieren.
 
 Aufzeichnungen
 
-Nach der TVD-Verordnung vom 26. Oktober 2011212 führt jeder Tierhalter und jede
+Nach der TVD-Verordnung vom 26. Oktober 2011211 führt jeder Tierhalter und jede
 Tierhalterin ein Verzeichnis der Tiere der Rinder- und Schweinegattung und der
+210
 211
-212
 
 48
 
@@ -3675,9 +3627,9 @@ vor der Einlagerung biologischer Erzeugnisse geeignete Reinigungsmassnahmen durc
 
 Bio-Verordnung
 
-Anhang 2213
+Anhang 2212
 
-213
+212
 
 Aufgehoben durch Ziff. II der V vom 7. Dez. 1998, mit Wirkung seit 1. Jan. 1999
 (AS 1999 399).
