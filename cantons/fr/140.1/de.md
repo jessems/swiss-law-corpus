@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "140.1"
 title: "Gesetz über die Gemeinden"
 lang: "de"
-version: "2019-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/140.1/versions/6536/show_as_json"
+version: "2020-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/140.1/versions/6563/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5456"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Gemeinden
 
 (GG)
 
-vom 25.09.1980 (Fassung in Kraft getreten am 01.01.2019)
+vom 25.09.1980 (Fassung in Kraft getreten am 01.07.2020)
 
 Der Grosse Rat des Kantons Freiburg[^1]
 
@@ -1518,7 +1518,7 @@ unterliegen dem Referendum, wenn ein Zehntel der Aktivbürger der Gemeinde es sc
 
 ###### Art. 135 Übergangsordnung – Gemeinderat a) Grundsatz
 
-<sup>1</sup> Für die Legislaturperiode, zu Beginn oder im Verlauf derer der Zusammenschluss wirksam wird, werden die Sitze des Gemeinderates nach dem Verhältnis der Einwohnerzahl unter die sich zusammenschliessenden Gemeinden verteilt, wobei jede Gemeinde auf mindestens einen Sitz Anrecht hat. Falls Wahlen stattfinden, bildet jede Gemeinde einen Wahlkreis. Die Artikel 136a Abs. 2 und 3, 136b und 136c bleiben vorbehalten.
+<sup>1</sup> Für die Legislaturperiode, zu Beginn oder im Verlauf derer der Zusammenschluss wirksam wird, werden die Sitze des Gemeinderates nach dem Verhältnis der Einwohnerzahl unter die sich zusammenschliessenden Gemeinden verteilt, wobei jede Gemeinde auf mindestens einen Sitz Anrecht hat. Falls Wahlen stattfinden, bildet jede Gemeinde einen Wahlkreis. Die Artikel 136a Abs. 2, 2<sup>ter</sup> und 3, 136b und 136c bleiben vorbehalten.
 
 <sup>2</sup> …
 
@@ -1545,6 +1545,8 @@ unterliegen dem Referendum, wenn ein Zehntel der Aktivbürger der Gemeinde es sc
 <sup>2</sup> In Abweichung von Artikel 135 Abs. 1 kann die Fusionsvereinbarung vorsehen, dass sich mehrere Gemeinden zusammenschliessen, um gemeinsam Anrecht auf mindestens einen Sitz im Gemeinderat zu haben; diese Gemeinden bilden für die Dauer der Übergangsordnung zusammen einen Wahlkreis. Die Fusionsvereinbarung bestimmt auch den Sitz des Wahlbüros der Gemeinden, die einen solchen Wahlkreis bilden.
 
 <sup>2<sup>bis</sup></sup> Die Möglichkeit der Zusammenlegung der Kreise nach Absatz 2 dieses Artikels besteht gegebenenfalls auch für die Vertretung der Gemeinden im Generalrat (in Abweichung von Artikel 136 Abs. 2).
+
+<sup>2<sup>ter</sup></sup> In Abweichung von Artikel 135 Abs. 1 kann die Fusionsvereinbarung für die Wahl des Gemeinderates einen einzigen Wahlkreis vorsehen und gleichzeitig jeder Gemeinde, einzeln oder in Zusammenlegung mit anderen Gemeinden im Sinne von Absatz 2, mindestens einen Sitz garantieren. Die Fusionsvereinbarung legt die Modalitäten für die Organisation der Wahl fest.
 
 <sup>3</sup> In Abweichung von Artikel 135 Abs. 1 kann die Fusionsvereinbarung vorsehen, dass eine gewählte Person oder eine Ersatzperson, die ihren Wohnsitz von einem Wahlkreis in einen anderen innerhalb der neuen Gemeinde verlegt, ihren Sitz behalten bzw. für gewählt erklärt werden kann.
 
@@ -1590,7 +1592,9 @@ unterliegen dem Referendum, wenn ein Zehntel der Aktivbürger der Gemeinde es sc
 
 <sup>1</sup> Die neue Gemeinde vereinheitlicht die Reglemente der zusammengeschlossenen Gemeinden innert zwei Jahren ab Rechtskraft des Zusammenschlusses.
 
-<sup>2</sup> Die früheren Reglemente bleiben bis zu ihrer Vereinheitlichung in Kraft.
+<sup>2</sup> Die früheren Reglemente bleiben bis zu ihrer Vereinheitlichung in Kraft; Absatz 4 bleibt vorbehalten.
+
+<sup>4</sup> In Abweichung von Absatz 2 kann die Fusionsvereinbarung spezifische Bestimmungen vorsehen. Die Anwendung der Spezialgesetzgebung gemäss den Gemeindebaureglementen bleibt jedoch vorbehalten.
 
 ###### Art. 142 Wirkungen des Zusammenschlusses – Zuordnung zum Verwaltungsbezirk
 
@@ -2351,6 +2355,10 @@ BL/AGS 1980 f 163 / d 165
 | 12.09.2018 | Art. 28 Abs. 2 | geändert | 01.01.2019 | 2018_074 |
 | 12.09.2018 | Art. 55 Abs. 2 | geändert | 01.01.2019 | 2018_074 |
 | 12.09.2018 | Art. 87 Abs. 3 | geändert | 01.01.2019 | 2018_074 |
+| 25.06.2020 | Art. 135 Abs. 1 | geändert | 01.07.2020 | 2020_086 |
+| 25.06.2020 | Art. 136a Abs. 2<sup>ter</sup> | eingefügt | 01.07.2020 | 2020_086 |
+| 25.06.2020 | Art. 141 Abs. 2 | geändert | 01.07.2020 | 2020_086 |
+| 25.06.2020 | Art. 141 Abs. 4 | eingefügt | 01.07.2020 | 2020_086 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -2678,11 +2686,13 @@ BL/AGS 1980 f 163 / d 165
 | Art. 135 | geändert | 27.09.1999 | 01.01.2000 | BL/AGS 1999 f 326 / d 331 |
 | Art. 135 | geändert | 11.02.2009 | 01.07.2009 | 2009_018 |
 | Art. 135 | geändert | 20.11.2014 | 01.01.2015 | 2014_087 |
+| Art. 135 Abs. 1 | geändert | 25.06.2020 | 01.07.2020 | 2020_086 |
 | Art. 135a | eingefügt | 11.02.2009 | 01.07.2009 | 2009_018 |
 | Art. 136 | geändert | 27.09.1999 | 01.01.2000 | BL/AGS 1999 f 326 / d 331 |
 | Art. 136 | geändert | 11.02.2009 | 01.07.2009 | 2009_018 |
 | Art. 136a | eingefügt | 11.02.2009 | 01.07.2009 | 2009_018 |
 | Art. 136a | geändert | 07.10.2014 | 01.07.2015 | 2014_077 |
+| Art. 136a Abs. 2<sup>ter</sup> | eingefügt | 25.06.2020 | 01.07.2020 | 2020_086 |
 | Art. 136b | eingefügt | 11.02.2009 | 01.07.2009 | 2009_018 |
 | Art. 136b | geändert | 20.11.2014 | 01.01.2015 | 2014_087 |
 | Art. 136c | eingefügt | 20.11.2014 | 01.01.2015 | 2014_087 |
@@ -2692,6 +2702,8 @@ BL/AGS 1980 f 163 / d 165
 | Art. 138 | geändert | 17.03.2015 | 01.01.2016 | 2015_029 |
 | Art. 139 | geändert | 15.12.2015 | 01.01.2017 | 2015_145 |
 | Art. 141 | geändert | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
+| Art. 141 Abs. 2 | geändert | 25.06.2020 | 01.07.2020 | 2020_086 |
+| Art. 141 Abs. 4 | eingefügt | 25.06.2020 | 01.07.2020 | 2020_086 |
 | Art. 142 | geändert | 17.03.2015 | 01.01.2016 | 2015_029 |
 | Art. 142a | eingefügt | 09.12.2010 | 01.01.2012 | 2010_150 |
 | Art. 142b | eingefügt | 09.12.2010 | 01.01.2012 | 2010_150 |
