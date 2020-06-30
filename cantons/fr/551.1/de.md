@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "551.1"
 title: "Gesetz über die Kantonspolizei"
 lang: "de"
-version: "2014-04-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/551.1/versions/6402/show_as_json"
+version: "2020-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/551.1/versions/7188/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6180"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Kantonspolizei
 
 (PolG)
 
-vom 15.11.1990 (Fassung in Kraft getreten am 01.04.2014)
+vom 15.11.1990 (Fassung in Kraft getreten am 01.07.2020)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -43,7 +43,8 @@ beschliesst:
 - b) gemäss den Bestimmungen der Strafprozessordnung die strafbaren Handlungen festzustellen, die Beweise dafür zu sichern und die Täter zu ermitteln;
 - c) den Vollzug der Verwaltungs- und Gerichtsentscheide sicherzustellen, wenn dazu ein Polizeieinsatz notwendig wird;
 - d) bei schwerer Gefahr oder bei Unfällen Beistand zu leisten;
-- e) in einem Katastrophenfall Alarm auszulösen und erste Massnahmen zu ergreifen.
+- e) in einem Katastrophenfall Alarm auszulösen und erste Massnahmen zu ergreifen;
+- f) Straftaten zu verhindern.
 
 <sup>2</sup> Im Übrigen erfüllt sie die Aufgaben, die ihr durch die Spezialgesetzgebung übertragen werden.
 
@@ -55,7 +56,7 @@ beschliesst:
 
 ###### Art. 4 Anforderung
 
-<sup>1</sup> Die Kantonspolizei kann in den vom Gesetz vorgesehenen Fällen von den durch das Gesetz bestimmten Behörden angefordert werden.
+<sup>1</sup> Die Kantonspolizei kann in den vom Gesetz vorgesehenen Fällen und sofern der Einsatz von Polizeigewalt notwendig erscheint, von den durch das Gesetz bestimmten Behörden angefordert werden.
 
 <sup>2</sup> Von diesen Behörden sind befugt, die Kantonspolizei direkt anzufordern:
 
@@ -85,7 +86,7 @@ beschliesst:
 
 ###### Art. 7 Kommando
 
-<sup>1</sup> Die Kantonspolizei wird von einem Kommandanten geleitet, dem ein Stab beratend zur Seite steht.
+<sup>1</sup> Die Kantonspolizei wird von einem Kommandanten geleitet, dem ein Stab einschliesslich eines Stellvertreters des Kommandanten beratend zur Seite steht.
 
 <sup>2</sup> Der Staatsrat legt die Zusammensetzung des Stabs fest.
 
@@ -124,11 +125,11 @@ beschliesst:
 - a) ein Regionalzentrum, das mit einer mobilen Polizeieinheit die ständige Einsatzbereitschaft sicherstellt;
 - b) eine Einheit der bürgernahen Polizei, die nach Sektoren oder Quartieren organisiert ist.
 
-Die Standorte der Regionalzentren und der dezentralisierten Posten werden vom Staatsrat festgesetzt.
+Die Standorte der Regionalzentren werden vom Staatsrat festgesetzt. Die Standorte der dezentralisierten Posten werden von der Direktion auf Antrag der Kantonspolizei festgesetzt.
 
 ###### Art. 11 Gendarmerie – Uniform und Bewaffnung
 
-<sup>1</sup> Die Gendarmen tragen die Uniform und leisten ihren Dienst bewaffnet. Der Kommandant bestimmt die Ausnahmen.
+<sup>1</sup> Die Gendarmen tragen die Uniform und leisten ihren Dienst bewaffnet. Der Kommandant oder sein Stellvertreter bestimmt die Ausnahmen.
 
 <sup>2</sup> Die Hilfspolizisten tragen eine Uniform, die sich von jener der Gendarmen unterscheidet. Sie sind bewaffnet, wenn sie Aufgaben erfüllen, die dies erfordern.
 
@@ -140,21 +141,19 @@ Die Standorte der Regionalzentren und der dezentralisierten Posten werden vom St
 
 <sup>3</sup> Sie besorgt den kriminaltechnischen Dienst.
 
-###### Art. 13 Kriminalpolizei – Standort
-
-<sup>1</sup> Die Kriminalpolizei ist in Freiburg stationiert.
+###### Art. 13 …
 
 ###### Art. 14 Kriminalpolizei – Bewaffnung und Bekleidung
 
-<sup>1</sup> Die Inspektoren leisten ihren Dienst bewaffnet; der Kommandant regelt die Ausnahmen. Sie tragen keine Uniform.
+<sup>1</sup> Die Inspektoren leisten ihren Dienst bewaffnet; der Kommandant oder sein Stellvertreter regelt die Ausnahmen. Sie tragen keine Uniform.
 
 ###### Art. 15 Ergänzendes Recht
 
 <sup>1</sup> Der Staatsrat
 
-- a) regelt die Organisation der Gendarmerie und der Kriminalpolizei;
-- b) bestimmt die Aufgaben und die Organisation der Stabsdienste sowie die Stellung der diesen Diensten zugeteilten Beamten;
-- c) bestimmt die Aufgaben des Kommandanten und regelt dessen Stellvertretung;
+- a) regelt die Organisation der Kantonspolizei;
+- b) …
+- c) …
 - d) bestimmt die Funktionen, die von Polizeioffizieren ausgeübt werden, und die damit verbundenen Dienstgrade;
 - e) bestimmt die Aufgaben, deren Erfüllung ganz oder teilweise Hilfspolizisten übertragen wird;
 - f) legt die Bekleidung, die Ausrüstung und die Bewaffnung der Beamten fest.
@@ -197,7 +196,7 @@ Die Standorte der Regionalzentren und der dezentralisierten Posten werden vom St
 
 ###### Art. 18 Anstellung
 
-<sup>1</sup> Der Kommandant und die Polizeioffiziere werden vom Staatsrat angestellt, die übrigen Polizeibeamten von der Direktion.
+<sup>1</sup> Der Kommandant und die Mitglieder des Stabs werden vom Staatsrat angestellt, die übrigen Polizeibeamten von der Direktion.
 
 <sup>2</sup> Mit dem Dienstantritt werden die Polizeibeamten offiziell anerkannt.
 
@@ -211,9 +210,9 @@ Die Standorte der Regionalzentren und der dezentralisierten Posten werden vom St
 
 <sup>2</sup> Sie werden periodisch einer neuen Stelle zugeteilt.
 
-<sup>3</sup> Die erste Zuteilung und die Versetzungen werden, nach vorheriger Anhörung der betroffenen Beamten, vom Polizeikommandanten angeordnet.
+<sup>3</sup> Die erste Zuteilung und die Versetzungen werden, nach vorheriger Anhörung der betroffenen Beamten, vom Polizeikommandanten oder seinem Stellvertreter angeordnet.
 
-<sup>4</sup> Bei Versetzungen, die einen Wechsel des Dienstortes nach sich ziehen, trägt der Polizeikommandant soweit möglich der familiären Situation der Beamten Rechnung.
+<sup>4</sup> Bei Versetzungen, die einen Wechsel des Dienstortes nach sich ziehen, trägt der Polizeikommandant oder sein Stellvertreter soweit möglich der familiären Situation der Beamten Rechnung.
 
 ###### Art. 21 Wohnsitz
 
@@ -239,7 +238,7 @@ Die Standorte der Regionalzentren und der dezentralisierten Posten werden vom St
 
 ###### Art. 25 Disziplinarrecht – Zuständigkeit
 
-<sup>1</sup> Der Kommandant der Kantonspolizei ist zuständig, gegen Polizeioffiziere und übrige Polizeibeamte die Disziplinarstrafen des Verweises und der Busse auszusprechen.
+<sup>1</sup> Der Kommandant der Kantonspolizei oder sein Stellvertreter ist zuständig, gegen Polizeioffiziere und übrige Polizeibeamte die Disziplinarstrafen des Verweises und der Busse auszusprechen.
 
 ###### Art. 26 Disziplinarrecht – Verfahren
 
@@ -247,7 +246,7 @@ Die Standorte der Regionalzentren und der dezentralisierten Posten werden vom St
 
 <sup>2</sup> Der Disziplinarentscheid wird unter Angabe der Gründe schriftlich bestätigt.
 
-<sup>3</sup> Gegen den Entscheid des Kommandanten kann innert dreissig Tagen bei der Direktion Beschwerde erhoben werden.
+<sup>3</sup> Gegen den Entscheid des Kommandanten oder seines Stellvertreters kann innert dreissig Tagen bei der Direktion Beschwerde erhoben werden.
 
 ###### Art. 27 …
 
@@ -307,6 +306,65 @@ Die Standorte der Regionalzentren und der dezentralisierten Posten werden vom St
 
 <sup>2</sup> Muss die Magistratsperson für einen reibungslosen Ablauf der Operationen sorgen oder zusätzliche Massnahmen anordnen, so wird die Mitteilung unverzüglich gemacht.
 
+## 4.1a Bedrohungsmanagement
+
+###### Art. 30f Zweck
+
+<sup>1</sup> Das Bedrohungsmanagement bezweckt die Früherkennung und die Verhinderung der Begehung von Straftaten durch Personen (gefährdende Personen), deren Verhalten oder Äusserungen auf eine ausgeprägte Neigung zu zielgerichteter Gewalt gegen Dritte hindeuten und die mutmasslich imstande sind, die physische, psychische und sexuelle Integrität Dritter schwer zu beeinträchtigen.
+
+###### Art. 30g Organisation – Abteilung
+
+<sup>1</sup> Die mit dem Bedrohungsmanagement einhergehenden Aufgaben werden von einer Organisationseinheit der Kantonspolizei (Abteilung Bedrohungsmanagement) erfüllt.
+
+<sup>2</sup> Die Abteilung Bedrohungsmanagement nimmt eine Risikoeinschätzung vor und arbeitet bei der Prüfung allfälliger Massnahmen mit allen betroffenen Partnern zusammen.
+
+<sup>3</sup> Die Abteilung steht unter der Leitung des Kommandanten oder seines Stellvertreters.
+
+<sup>4</sup> Der Staatsrat erlässt die Ausführungsbestimmungen über die Zusammensetzung und die Arbeitsweise der Abteilung Bedrohungsmanagement.
+
+###### Art. 30h Organisation – Fachgruppe
+
+<sup>1</sup> Der Staatsrat ernennt auf Vorschlag der Direktion eine Fachgruppe als beratendes Organ.
+
+<sup>2</sup> Auf Verlangen der Abteilung Bedrohungsmanagement bezieht die Fachgruppe Stellung zur Risikoeinschätzung und zum Fallmonitoring.
+
+###### Art. 30i Organisation – Meldenetzwerk und Partnerschaft
+
+<sup>1</sup> Folgende Partner und die Abteilung Bedrohungsmanagement teilen im Fall eines bedeutenden Risikos der Begehung einer Gewalttat, welche die physische, psychische oder sexuelle Integrität Dritter beeinträchtigen könnte, alle entsprechenden Informationen:
+
+- a) die Dienststellen des Staates, der Gemeinden und der übrigen öffentlich-rechtlichen Körperschaften und der öffentlich-rechtlichen Anstalten;
+- b) die Gerichtsbehörden;
+- c) private Institutionen, soweit sie öffentlich-rechtliche Aufgaben erfüllen;
+- d) Gesundheitsfachpersonen;
+- e) Vereine mit sozialem, präventivem oder unterstützendem Zweck und Religionsgemeinschaften.
+
+<sup>2</sup> Verwaltungsangestellte und Behördenmitglieder sind im Rahmen der Beziehungen zwischen der Abteilung Bedrohungsmanagement und ihren Partnern vom Amtsgeheimnis entbunden.
+
+<sup>3</sup> Gesundheitsfachpersonen sind unter den Bedingungen gemäss Gesundheitsgesetz vom Berufsgeheimnis entbunden.
+
+<sup>4</sup> Geistliche und ihre Hilfspersonen sind in ihren Beziehungen zur Abteilung Bedrohungsmanagement vom Berufsgeheimnis entbunden.
+
+###### Art. 30j Massnahmen
+
+<sup>1</sup> Wenn die zusammengetragenen Informationen befürchten lassen, dass eine gefährdende Person eine Straftat im Sinne von Artikel 30f begehen könnte, kann die Abteilung Bedrohungsmanagement:
+
+- a) ermitteln, um die Gefährlichkeit einer gefährdenden Person einzuschätzen;
+- b) Personendaten, einschliesslich besonders schützenswerter Personendaten, die für die Weiterverfolgung von Gefahrensituationen notwendig sind, beschaffen und bearbeiten;
+- c) zu präventiven Zwecken das Gespräch mit der gefährdenden Person suchen;
+- d) in Zusammenarbeit und Koordination mit den betroffenen Partnern Unterstützungsmassnahmen für die gefährdende Person und ihr Umfeld treffen;
+- e) die Massnahmen zwischen den betroffenen Partnern koordinieren und diese beim Monitoring der gefährdenden Personen unterstützen;
+- f) bei ernster Gefahr den Einsatz der Polizei anfordern.
+
+###### Art. 30k Aufsicht
+
+<sup>1</sup> Die Abteilung Bedrohungsmanagement steht unter der Aufsicht der Direktion, der sie regelmässig über ihre Tätigkeiten Bericht erstattet.
+
+###### Art. 30l Oberaufsicht
+
+<sup>1</sup> Die Direktion erstattet dem Staatsrat jährlich Bericht.
+
+<sup>2</sup> Der Staatsrat übermittelt den Tätigkeitsbericht an die kantonale Behörde für Öffentlichkeit und Datenschutz.
+
 ## 4.2 Polizeiliche Massnahmen und polizeilicher Zwang
 
 ###### Art. 31 Grundsätze
@@ -328,27 +386,27 @@ Die Standorte der Regionalzentren und der dezentralisierten Posten werden vom St
 <sup>1</sup> Die Kantonspolizei schreibt eine Person aus, deren Aufenthaltsort nicht bekannt ist, wenn:
 
 - a) sie vermisst wird, oder
-- b) ihr Verhalten den ernstlichen Verdacht begründet, sie werde ein schweres Verbrechen begehen oder bereite ein solches vor.
+- b) ihr Verhalten den ernstlichen Verdacht begründet, sie werde ein Verbrechen begehen oder bereite ein solches vor.
 
 <sup>2</sup> Die Ausschreibung wird widerrufen, sobald der Grund weggefallen ist.
 
-###### Art. 31c Ortung einer vermissten Person
+###### Art. 31c Notsuche und Fahndung nach verurteilten Personen
 
-<sup>1</sup> Ausserhalb von Strafverfahren kann eine auf Teilnehmeridentifikation und Verkehrsdaten beschränkte Überwachung des Fernmeldeverkehrs angeordnet werden, um eine vermisste Person zu finden.
+<sup>1</sup> Zuständige Behörde im Sinne der Artikel 35 und 36 des Bundesgesetzes vom 18. März 2016 betreffend die Überwachung des Post- und Fernmeldeverkehrs (BÜPF) ist die Kantonspolizei, die über einen diensthabenden Offizier handelt.
 
-<sup>2</sup> Als vermisst gilt eine Person, deren Aufenthalt von der Polizei als unbekannt festgestellt wird, soweit dringende Anhaltspunkte für eine schwere Gefährdung ihrer Gesundheit oder ihres Lebens bestehen.
+<sup>2</sup> Die Überwachungsanordnung muss innert 24 Stunden dem Zwangsmassnahmengericht zur Genehmigung unterbreitet werden (Art. 18 Abs. 1 StPO).
 
-<sup>3</sup> Die Kantonspolizei ist über einen Offizier der Gerichtspolizei für die Anordnung der Überwachung des Fernmeldeverkehrs bei der Suche nach einer vermissten Person zuständig.
+<sup>3</sup> Das Zwangsmassnahmengericht entscheidet mit kurzer Begründung innert fünf Tagen ab der Anordnung der Überwachung. Es kann die Überwachung vorläufig genehmigen sowie eine Ergänzung der Akten oder weitere Abklärungen verlangen.
 
-<sup>4</sup> Die Überwachungsanordnung muss innert 24 Stunden dem Präsidenten der Strafkammer des Kantonsgerichts zur Genehmigung unterbreitet werden; dieser prüft, ob der Eingriff in die Persönlichkeitsrechte gerechtfertigt ist.
+<sup>4</sup> Die Kosten der Überwachung werden denjenigen Personen auferlegt, welche die Massnahme veranlasst haben. Bei deren Tod müssen die Erben für die Kosten aufkommen. Im Übrigen gelten die Verordnungsbestimmungen über die Gebühren der Kantonspolizei.
 
-<sup>5</sup> Der Präsident der Strafkammer entscheidet mit kurzer Begründung innert fünf Tagen seit der Anordnung der Überwachung. Er kann die Überwachung vorläufig genehmigen, eine Ergänzung der Akten oder weitere Abklärungen verlangen sowie zusätzliche Vorkehren zum Schutz der Persönlichkeit treffen.
+<sup>5</sup> Personen, deren Post- und Fernmeldeverkehr überwacht wurde oder welche die überwachte Postadresse oder den überwachten Fernmeldedienst benutzt haben, können innert zehn Tagen ab Erhalt der Mitteilung bei der Strafkammer des Kantonsgerichts Beschwerde erheben. Artikel 37 BÜPF bleibt vorbehalten.
 
-<sup>6</sup> Die Genehmigung wird für höchstens drei Monate erteilt und kann mit Auflagen verbunden werden.
+<sup>6</sup> …
 
-<sup>7</sup> Der Präsident der Strafkammer teilt seinen Entscheid umgehend dem Dienst des Bundes für die Überwachung des Post- und Fernmeldeverkehrs mit.
+<sup>7</sup> …
 
-<sup>8</sup> Die Kosten der Überwachung werden denjenigen Personen auferlegt, die die Massnahme veranlasst haben. Bei deren Tod haben die Erben für diese Kosten aufzukommen. Im Übrigen gelten die Verordnungsbestimmungen über die Gebühren der Kantonspolizei.
+<sup>8</sup> …
 
 ###### Art. 31d Wegweisung und Fernhaltung
 
@@ -388,7 +446,7 @@ Die Standorte der Regionalzentren und der dezentralisierten Posten werden vom St
 
 <sup>1</sup> Ist es zur Erfüllung ihrer Aufgaben nötig, so kann die Polizei an einer Person, deren Identität durch kein anderes Mittel festgestellt werden konnte, erkennungsdienstliche Massnahmen wie fotografische Aufnahmen und Fingerabdrücke vornehmen.
 
-<sup>2</sup> Widersetzt die Person sich den Massnahmen, so wird der Entscheid von einem Polizeioffizier getroffen.
+<sup>2</sup> Widersetzt die Person sich den Massnahmen, so wird der Entscheid von einem diensthabenden Offizier getroffen.
 
 <sup>3</sup> Unter Vorbehalt besonderer gesetzlicher Regelung sind erkennungsdienstlich erhobene Daten zu vernichten, sobald die Identität der Person festgestellt wurde oder der Grund für die Erhebung der Daten weggefallen ist. Darüber wird ein Protokoll erstellt und der betroffenen Person eine Kopie davon zugestellt.
 
@@ -398,7 +456,7 @@ Die Standorte der Regionalzentren und der dezentralisierten Posten werden vom St
 
 ###### Art. 33a Präventive Observation
 
-<sup>1</sup> Um zu verhindern, dass Verbrechen oder Vergehen begangen werden, kann die Kantonspolizei auf Anordnung eines Offiziers der Gerichtspolizei, falls notwendig mit technischen Mitteln, Personen und Sachen an allgemein zugänglichen Orten verdeckt beobachten und Bild- und Tonaufzeichnungen machen, wenn:
+<sup>1</sup> Um zu verhindern, dass Verbrechen oder Vergehen begangen werden, kann die Kantonspolizei auf Anordnung eines diensthabenden Offiziers, falls notwendig mit technischen Mitteln, Personen und Sachen an allgemein zugänglichen Orten verdeckt beobachten und Bild- und Tonaufzeichnungen machen, wenn:
 
 - a) ernsthafte Anzeichen dafür bestehen, dass ein Verbrechen oder ein Vergehen begangen werden könnte; und
 - b) andere Massnahmen zur Informationsbeschaffung aussichtslos sind oder unverhältnismässig erschwert werden.
@@ -409,7 +467,7 @@ Die Standorte der Regionalzentren und der dezentralisierten Posten werden vom St
 
 ###### Art. 33b Präventive verdeckte Fahndung
 
-<sup>1</sup> Um zu verhindern, dass Verbrechen oder Vergehen begangen werden, kann die Kantonspolizei auf Anordnung eines Offiziers der Gerichtspolizei präventive verdeckte Fahndungen anstellen, wenn:
+<sup>1</sup> Um zu verhindern, dass Verbrechen oder Vergehen begangen werden, kann die Kantonspolizei auf Anordnung eines diensthabenden Offiziers präventive verdeckte Fahndungen anstellen, wenn:
 
 - a) ernsthafte Anzeichen dafür bestehen, dass ein Verbrechen oder ein Vergehen begangen werden könnte; und
 - b) andere Massnahmen zur Informationsbeschaffung aussichtslos sind oder unverhältnismässig erschwert werden.
@@ -422,17 +480,21 @@ Die Standorte der Regionalzentren und der dezentralisierten Posten werden vom St
 
 ###### Art. 33c Präventive verdeckte Ermittlung
 
-<sup>1</sup> Um zu verhindern, dass Verbrechen oder Vergehen begangen werden, kann die Kantonspolizei auf Anordnung eines Offiziers der Gerichtspolizei eine präventive verdeckte Ermittlung anordnen, wenn:
+<sup>1</sup> Um zu verhindern, dass Verbrechen oder Vergehen begangen werden, kann die Kantonspolizei auf Anordnung eines diensthabenden Offiziers eine präventive verdeckte Ermittlung anordnen, wenn:
 
 - a) ernsthafte Anzeichen dafür bestehen, dass eine Straftat nach Artikel 286 Abs. 2 StPO begangen werden könnte;
 - b) die Schwere dieser Straftat die Anwendung der Methode rechtfertigt; und
 - c) andere Massnahmen zur Informationsbeschaffung aussichtslos sind oder unverhältnismässig erschwert werden.
 
-<sup>2</sup> Der Kommandant der Kantonspolizei kann die verdeckten Ermittler mit einer falschen Identität (Legende) ausstatten.
+<sup>2</sup> Der Kommandant der Kantonspolizei oder sein Stellvertreter kann die verdeckten Ermittler mit einer falschen Identität (Legende) ausstatten.
 
 <sup>3</sup> Der Einsatz von verdeckten Ermittlern muss vorgängig vom Zwangsmassnahmengericht genehmigt werden. In dringenden Fällen kann die Kantonspolizei den Antrag spätestens 24 Stunden nach der Anordnung der verdeckten Ermittlung stellen.
 
 <sup>4</sup> Im Übrigen gelten die Artikel 141, 151 und 285a–298 StPO sinngemäss.
+
+###### Art. 33d Verdeckte Registrierung und gezielte Kontrolle
+
+<sup>1</sup> Unter den Voraussetzungen der Bundesverordnung vom 8. März 2013 über den nationalen Teil des Schengener Informationssystems (N-SIS-Verordnung) und das SIRENE-Büro kann die Kantonspolizei im Schengener Informationssystem (SIS) Personen, Fahrzeuge, Wasserfahrzeuge, Luftfahrzeuge und Container zum Zweck der verdeckten Registrierung oder der gezielten Kontrolle ausschreiben.
 
 ###### Art. 34 Durchsuchung von Personen
 
@@ -513,7 +575,7 @@ Die Standorte der Regionalzentren und der dezentralisierten Posten werden vom St
 
 ###### Art. 38c Beschaffen von Daten – Besonders schützenswerte Personendaten
 
-<sup>1</sup> Die Kantonspolizei darf besonders schützenswerte Personendaten nur beschaffen, soweit ein laufendes Ermittlungsverfahren es erfordert.
+<sup>1</sup> Die Kantonspolizei darf besonders schützenswerte Personendaten nur beschaffen, soweit ein laufendes Ermittlungsverfahren oder das Bedrohungsmanagement es erfordert.
 
 <sup>2</sup> Die Artikel 33a–33c dieses Gesetzes sind vorbehalten.
 
@@ -522,6 +584,8 @@ Die Standorte der Regionalzentren und der dezentralisierten Posten werden vom St
 <sup>1</sup> Die Kantonspolizei kann die Daten, die sie bei der Erfüllung ihrer Aufgaben beschafft hat, zu den im Gesetz über den Datenschutz vorgesehenen Bedingungen im Hinblick auf eine Wiederverwendung zu polizeilichen Zwecken aufbewahren.
 
 <sup>1<sup>bis</sup></sup> Die Kantonspolizei vernichtet die Daten, die im Rahmen der Massnahmen im Sinne von Artikel 33a–33c aufgezeichnet wurden, sobald feststeht, dass diese nicht zur Verfolgung einer Straftat verwendet werden, spätestens jedoch 3 Monate nach dem Abschluss der Aufnahme, sofern keine Untersuchung eröffnet wurde.
+
+<sup>1<sup>ter</sup></sup> Die Kantonspolizei bewahrt die Daten, die sie im Rahmen der im Sinne der Artikel 30f–30j getroffenen Massnahmen gespeichert hat, so lange auf, wie es das Monitoring der gefährdenden Personen erfordert, aber höchstens 5 Jahre seit der letzten Meldung.
 
 <sup>2</sup> Die Direktion erlässt Richtlinien über die Dauer der Aufbewahrung der verschiedenen Kategorien von Polizeidaten.
 
@@ -557,6 +621,16 @@ Die Standorte der Regionalzentren und der dezentralisierten Posten werden vom St
 - b) ein anderes öffentliches Organ sie ausnahmsweise für polizeiliche Zwecke braucht;
 - c) die Bekanntgabe zur Verhinderung einer schweren und unmittelbar drohenden Gefahr nötig ist;
 - d) die betroffene Person der Bekanntgabe zugestimmt hat oder ihre Einwilligung nach den Umständen eindeutig vorausgesetzt werden kann.
+
+###### Art. 38h Bekanntgabe von Daten im Rahmen des Bedrohungsmanagements
+
+<sup>1</sup> Im Rahmen des Bedrohungsmanagements kann die Kantonspolizei bedrohten Personen (potenziellen Opfern) Personendaten und besonders schützenswerte Daten von gefährdenden Personen bekanntgeben, sofern dies zur Abwendung einer ernsten Gefahr erforderlich und angemessen ist.
+
+<sup>2</sup> Die Kantonspolizei kann den Partnern des Meldenetzwerks gemäss Artikel 30i Personendaten und besonders schützenswerte Daten von gefährdenden Personen bekanntgeben, sofern dies für das Fallmanagement erforderlich und angemessen ist.
+
+<sup>3</sup> Die Polizeibeamten und das Personal der Einsatz- und Alarmzentrale verfügen bei ihren Einsätzen über die Informationen über die gefährdende Person, die zur Erfüllung ihrer Aufgaben notwendig sind.
+
+<sup>4</sup> Die gefährdende Person kann über die Bekanntgabe von Daten gemäss Absatz 1 informiert werden. Bei überwiegenden öffentlichen oder privaten Interessen wird die Bekanntgabe der ihr betreffenden Daten aufgeschoben oder verweigert.
 
 # 5 Verschiedene Bestimmungen
 
@@ -750,6 +824,48 @@ BL/AGS 1990 f 477 / d 485
 | 11.09.2013 | Art. 38d | geändert | 01.01.2014 | 2013_070 |
 | 11.09.2013 | Art. 39 | geändert | 01.01.2014 | 2013_070 |
 | 12.12.2013 | Art. 42 | geändert | 01.04.2014 | 2013_130 |
+| 16.10.2019 | Art. 2 Abs. 1, f) | eingefügt | 01.07.2020 | 2019_082 |
+| 16.10.2019 | Art. 4 Abs. 1 | geändert | 01.07.2020 | 2019_082 |
+| 16.10.2019 | Art. 7 Abs. 1 | geändert | 01.07.2020 | 2019_082 |
+| 16.10.2019 | Art. 10 Abs. 2 | geändert | 01.07.2020 | 2019_082 |
+| 16.10.2019 | Art. 11 Abs. 1 | geändert | 01.07.2020 | 2019_082 |
+| 16.10.2019 | Art. 13 | aufgehoben | 01.07.2020 | 2019_082 |
+| 16.10.2019 | Art. 14 Abs. 1 | geändert | 01.07.2020 | 2019_082 |
+| 16.10.2019 | Art. 15 Abs. 1, a) | geändert | 01.07.2020 | 2019_082 |
+| 16.10.2019 | Art. 15 Abs. 1, b) | aufgehoben | 01.07.2020 | 2019_082 |
+| 16.10.2019 | Art. 15 Abs. 1, c) | aufgehoben | 01.07.2020 | 2019_082 |
+| 16.10.2019 | Art. 18 Abs. 1 | geändert | 01.07.2020 | 2019_082 |
+| 16.10.2019 | Art. 20 Abs. 3 | geändert | 01.07.2020 | 2019_082 |
+| 16.10.2019 | Art. 20 Abs. 4 | geändert | 01.07.2020 | 2019_082 |
+| 16.10.2019 | Art. 25 Abs. 1 | geändert | 01.07.2020 | 2019_082 |
+| 16.10.2019 | Art. 26 Abs. 3 | geändert | 01.07.2020 | 2019_082 |
+| 16.10.2019 | Abschnitt 4.1a | eingefügt | 01.07.2020 | 2019_082 |
+| 16.10.2019 | Art. 30f | eingefügt | 01.07.2020 | 2019_082 |
+| 16.10.2019 | Art. 30g | eingefügt | 01.07.2020 | 2019_082 |
+| 16.10.2019 | Art. 30h | eingefügt | 01.07.2020 | 2019_082 |
+| 16.10.2019 | Art. 30i | eingefügt | 01.07.2020 | 2019_082 |
+| 16.10.2019 | Art. 30j | eingefügt | 01.07.2020 | 2019_082 |
+| 16.10.2019 | Art. 30k | eingefügt | 01.07.2020 | 2019_082 |
+| 16.10.2019 | Art. 30l | eingefügt | 01.07.2020 | 2019_082 |
+| 16.10.2019 | Art. 31b Abs. 1, b) | geändert | 01.07.2020 | 2019_082 |
+| 16.10.2019 | Art. 31c | Titel geändert | 01.07.2020 | 2019_082 |
+| 16.10.2019 | Art. 31c Abs. 1 | geändert | 01.07.2020 | 2019_082 |
+| 16.10.2019 | Art. 31c Abs. 2 | geändert | 01.07.2020 | 2019_082 |
+| 16.10.2019 | Art. 31c Abs. 3 | geändert | 01.07.2020 | 2019_082 |
+| 16.10.2019 | Art. 31c Abs. 4 | geändert | 01.07.2020 | 2019_082 |
+| 16.10.2019 | Art. 31c Abs. 5 | geändert | 01.07.2020 | 2019_082 |
+| 16.10.2019 | Art. 31c Abs. 6 | aufgehoben | 01.07.2020 | 2019_082 |
+| 16.10.2019 | Art. 31c Abs. 7 | aufgehoben | 01.07.2020 | 2019_082 |
+| 16.10.2019 | Art. 31c Abs. 8 | aufgehoben | 01.07.2020 | 2019_082 |
+| 16.10.2019 | Art. 33 Abs. 2 | geändert | 01.07.2020 | 2019_082 |
+| 16.10.2019 | Art. 33a Abs. 1 | geändert | 01.07.2020 | 2019_082 |
+| 16.10.2019 | Art. 33b Abs. 1 | geändert | 01.07.2020 | 2019_082 |
+| 16.10.2019 | Art. 33c Abs. 1 | geändert | 01.07.2020 | 2019_082 |
+| 16.10.2019 | Art. 33c Abs. 2 | geändert | 01.07.2020 | 2019_082 |
+| 16.10.2019 | Art. 33d | eingefügt | 01.07.2020 | 2019_082 |
+| 16.10.2019 | Art. 38c Abs. 1 | geändert | 01.07.2020 | 2019_082 |
+| 16.10.2019 | Art. 38d Abs. 1<sup>ter</sup> | eingefügt | 01.07.2020 | 2019_082 |
+| 16.10.2019 | Art. 38h | eingefügt | 01.07.2020 | 2019_082 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -757,18 +873,28 @@ BL/AGS 1990 f 477 / d 485
 |---|---|---|---|---|
 | Erlass | Grunderlass | 15.11.1990 | 01.01.1992 | BL/AGS 1990 f 477 / d 485 |
 | Ingress | geändert | 18.06.2008 | 01.01.2009 | 2008_068 |
+| Art. 2 Abs. 1, f) | eingefügt | 16.10.2019 | 01.07.2020 | 2019_082 |
 | Art. 3 | geändert | 18.09.1997 | 01.12.1998 | BL/AGS 1997 f 376 / d 383 |
 | Art. 3 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 3 | geändert | 31.05.2010 | 01.01.2011 | 2010_066 |
+| Art. 4 Abs. 1 | geändert | 16.10.2019 | 01.07.2020 | 2019_082 |
 | Art. 5 | geändert | 18.06.2008 | 01.01.2009 | 2008_068 |
 | Art. 6 | geändert | 18.06.2008 | 01.01.2009 | 2008_068 |
 | Art. 7 | geändert | 18.06.2008 | 01.01.2009 | 2008_068 |
+| Art. 7 Abs. 1 | geändert | 16.10.2019 | 01.07.2020 | 2019_082 |
 | Art. 9 | geändert | 18.06.2008 | 01.01.2009 | 2008_068 |
 | Art. 10 | geändert | 23.09.1999 | 01.01.2002 | BL/AGS 1999 f 314 / d 319 |
 | Art. 10 | geändert | 18.06.2008 | 01.01.2009 | 2008_068 |
+| Art. 10 Abs. 2 | geändert | 16.10.2019 | 01.07.2020 | 2019_082 |
+| Art. 11 Abs. 1 | geändert | 16.10.2019 | 01.07.2020 | 2019_082 |
 | Art. 12 | geändert | 18.06.2008 | 01.01.2009 | 2008_068 |
 | Art. 13 | geändert | 18.06.2008 | 01.01.2009 | 2008_068 |
+| Art. 13 | aufgehoben | 16.10.2019 | 01.07.2020 | 2019_082 |
+| Art. 14 Abs. 1 | geändert | 16.10.2019 | 01.07.2020 | 2019_082 |
 | Art. 15 | geändert | 18.06.2008 | 01.01.2009 | 2008_068 |
+| Art. 15 Abs. 1, a) | geändert | 16.10.2019 | 01.07.2020 | 2019_082 |
+| Art. 15 Abs. 1, b) | aufgehoben | 16.10.2019 | 01.07.2020 | 2019_082 |
+| Art. 15 Abs. 1, c) | aufgehoben | 16.10.2019 | 01.07.2020 | 2019_082 |
 | Abschnitt 2a | eingefügt | 18.06.2008 | 01.01.2009 | 2008_068 |
 | Art. 15a | eingefügt | 18.06.2008 | 01.01.2009 | 2008_068 |
 | Art. 15b | eingefügt | 18.06.2008 | 01.01.2009 | 2008_068 |
@@ -776,11 +902,16 @@ BL/AGS 1990 f 477 / d 485
 | Art. 17 | geändert | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Art. 18 | geändert | 18.02.1991 | 01.01.1992 | FO 1991/8 |
 | Art. 18 | geändert | 11.12.2002 | 01.01.2003 | 2002_149 |
+| Art. 18 Abs. 1 | geändert | 16.10.2019 | 01.07.2020 | 2019_082 |
 | Art. 19 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 20 Abs. 3 | geändert | 16.10.2019 | 01.07.2020 | 2019_082 |
+| Art. 20 Abs. 4 | geändert | 16.10.2019 | 01.07.2020 | 2019_082 |
 | Art. 24 | geändert | 09.09.2009 | 01.01.2011 | 2009_096 |
 | Art. 25 | geändert | 11.12.2002 | 01.01.2003 | 2002_149 |
+| Art. 25 Abs. 1 | geändert | 16.10.2019 | 01.07.2020 | 2019_082 |
 | Art. 26 | geändert | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 26 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 26 Abs. 3 | geändert | 16.10.2019 | 01.07.2020 | 2019_082 |
 | Art. 27 | aufgehoben | 11.12.2002 | 01.01.2003 | 2002_149 |
 | Art. 28 | geändert | 11.01.1994 | 01.01.1994 | BL/AGS 1994 f 56 / d 57 |
 | Art. 30 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
@@ -791,19 +922,43 @@ BL/AGS 1990 f 477 / d 485
 | Art. 30c | eingefügt | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Art. 30d | eingefügt | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Art. 30e | eingefügt | 31.05.2010 | 01.01.2011 | 2010_066 |
+| Abschnitt 4.1a | eingefügt | 16.10.2019 | 01.07.2020 | 2019_082 |
+| Art. 30f | eingefügt | 16.10.2019 | 01.07.2020 | 2019_082 |
+| Art. 30g | eingefügt | 16.10.2019 | 01.07.2020 | 2019_082 |
+| Art. 30h | eingefügt | 16.10.2019 | 01.07.2020 | 2019_082 |
+| Art. 30i | eingefügt | 16.10.2019 | 01.07.2020 | 2019_082 |
+| Art. 30j | eingefügt | 16.10.2019 | 01.07.2020 | 2019_082 |
+| Art. 30k | eingefügt | 16.10.2019 | 01.07.2020 | 2019_082 |
+| Art. 30l | eingefügt | 16.10.2019 | 01.07.2020 | 2019_082 |
 | Abschnitt 4.2 | eingefügt | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Art. 31 | geändert | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Art. 31a | eingefügt | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Art. 31b | eingefügt | 31.05.2010 | 01.01.2011 | 2010_066 |
+| Art. 31b Abs. 1, b) | geändert | 16.10.2019 | 01.07.2020 | 2019_082 |
 | Art. 31c | eingefügt | 31.05.2010 | 01.01.2011 | 2010_066 |
+| Art. 31c | Titel geändert | 16.10.2019 | 01.07.2020 | 2019_082 |
+| Art. 31c Abs. 1 | geändert | 16.10.2019 | 01.07.2020 | 2019_082 |
+| Art. 31c Abs. 2 | geändert | 16.10.2019 | 01.07.2020 | 2019_082 |
+| Art. 31c Abs. 3 | geändert | 16.10.2019 | 01.07.2020 | 2019_082 |
+| Art. 31c Abs. 4 | geändert | 16.10.2019 | 01.07.2020 | 2019_082 |
+| Art. 31c Abs. 5 | geändert | 16.10.2019 | 01.07.2020 | 2019_082 |
+| Art. 31c Abs. 6 | aufgehoben | 16.10.2019 | 01.07.2020 | 2019_082 |
+| Art. 31c Abs. 7 | aufgehoben | 16.10.2019 | 01.07.2020 | 2019_082 |
+| Art. 31c Abs. 8 | aufgehoben | 16.10.2019 | 01.07.2020 | 2019_082 |
 | Art. 31d | eingefügt | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Art. 31e | eingefügt | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Art. 32 | geändert | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Art. 33 | geändert | 12.10.2005 | 01.01.2006 | 2005_104 |
 | Art. 33 | geändert | 31.05.2010 | 01.01.2011 | 2010_066 |
+| Art. 33 Abs. 2 | geändert | 16.10.2019 | 01.07.2020 | 2019_082 |
 | Art. 33a | eingefügt | 11.09.2013 | 01.01.2014 | 2013_070 |
+| Art. 33a Abs. 1 | geändert | 16.10.2019 | 01.07.2020 | 2019_082 |
 | Art. 33b | eingefügt | 11.09.2013 | 01.01.2014 | 2013_070 |
+| Art. 33b Abs. 1 | geändert | 16.10.2019 | 01.07.2020 | 2019_082 |
 | Art. 33c | eingefügt | 11.09.2013 | 01.01.2014 | 2013_070 |
+| Art. 33c Abs. 1 | geändert | 16.10.2019 | 01.07.2020 | 2019_082 |
+| Art. 33c Abs. 2 | geändert | 16.10.2019 | 01.07.2020 | 2019_082 |
+| Art. 33d | eingefügt | 16.10.2019 | 01.07.2020 | 2019_082 |
 | Art. 34 | geändert | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Art. 35 | geändert | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Art. 36 | geändert | 10.05.2007 | 01.07.2007 | 2007_057 |
@@ -818,13 +973,16 @@ BL/AGS 1990 f 477 / d 485
 | Art. 38b | eingefügt | 25.11.1994 | 01.07.1995 | BL/AGS 1994 f 599 / d 604 |
 | Art. 38c | eingefügt | 25.11.1994 | 01.07.1995 | BL/AGS 1994 f 599 / d 604 |
 | Art. 38c | geändert | 11.09.2013 | 01.01.2014 | 2013_070 |
+| Art. 38c Abs. 1 | geändert | 16.10.2019 | 01.07.2020 | 2019_082 |
 | Art. 38d | eingefügt | 25.11.1994 | 01.07.1995 | BL/AGS 1994 f 599 / d 604 |
 | Art. 38d | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 38d | geändert | 11.09.2013 | 01.01.2014 | 2013_070 |
+| Art. 38d Abs. 1<sup>ter</sup> | eingefügt | 16.10.2019 | 01.07.2020 | 2019_082 |
 | Art. 38e | eingefügt | 25.11.1994 | 01.07.1995 | BL/AGS 1994 f 599 / d 604 |
 | Art. 38f | eingefügt | 25.11.1994 | 01.07.1995 | BL/AGS 1994 f 599 / d 604 |
 | Art. 38f | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 38g | eingefügt | 25.11.1994 | 01.07.1995 | BL/AGS 1994 f 599 / d 604 |
+| Art. 38h | eingefügt | 16.10.2019 | 01.07.2020 | 2019_082 |
 | Art. 39 | geändert | 11.09.2013 | 01.01.2014 | 2013_070 |
 | Art. 40 | aufgehoben | 25.11.1994 | 01.07.1995 | BL/AGS 1994 f 599 / d 604 |
 | Art. 41a | eingefügt | 09.09.2009 | 01.01.2011 | 2009_096 |
@@ -834,5 +992,5 @@ BL/AGS 1990 f 477 / d 485
 | Art. 51 | aufgehoben | 11.12.2002 | 01.01.2003 | 2002_149 |
 | Art. 51a | eingefügt | 11.01.1994 | 01.01.1994 | BL/AGS 1994 f 56 / d 57 |
 
-[^1]: Heute: Sicherheits- und Justizdirektion.
+[^1]: Heute: Sicherheits-, Justiz- und Sportdirektion.
 [^2]: Datum des Inkrafttretens: 1. Januar 1992 (StRB 26.03.1991).
