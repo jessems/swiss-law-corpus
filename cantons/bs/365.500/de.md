@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "365.500"
 title: "Verordnung über den Tierschutz"
 lang: "de"
-version: "2012-02-12"
-source: "https://www.lexfind.ch/tolv/187260/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/236015/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2943"
 format: "pdf"
 ---
@@ -18,9 +18,9 @@ Verordnung über den Tierschutz
 
 1)
 
-Vom 7. Februar 2012 (Stand 12. Februar 2012)
+Vom 7. Februar 2012 (Stand 1. Juli 2020)
 Der Regierungsrat des Kantons Basel-Stadt,
-gestützt auf Art. 42 des Tierschutzgesetzes (TSchG) vom 16. Dezember 2005 2) und § 87 des Übertretungsstrafgesetzes vom 15. Juni 1978 3),
+gestützt auf Art. 42 des Tierschutzgesetzes (TSchG) vom 16. Dezember 2005 2) und § 19 des Übertretungsstrafgesetzes (ÜStG) vom 13. Februar 2019 3), 4)
 beschliesst:
 
 I. Organisation
@@ -55,7 +55,7 @@ Die Gemeinden sind in ihrem Bereich zur Mithilfe beim Vollzug der Tierschutzgese
 Kantonspolizei
 
 Die Kantonspolizei leistet dem Kantonalen Veterinäramt die nötige Amts- und Vollzugshilfe.
-Sie ist neben dem Kantonalen Veterinäramt zuständig für die Verfolgung von Widerhandlungen gegen die Tierschutzgesetzgebung.
+Sie ist neben dem Kantonalen Veterinäramt zuständig für die Verfolgung von Widerhandlungen ge gen die Tierschutzgesetzgebung.
 3
 Sie vollzieht die Vorschriften über die Ausbildung von Jagdhunden in Absprache mit dem Kantonalen Veterinäramt.
 4
@@ -77,10 +77,12 @@ Der Regierungsrat wählt die Mitglieder der Kommission und bestimmt deren Präsi
 1)
 2)
 3)
+4)
 
 Vom Eidg. Volkswirtschaftsdepartement formell zur Kenntnis genommen am 16. 11. 2012.
-SR 455.
-SG 253.100.
+SR 455
+SG 253.100
+Fassung vom 5. Mai 2020, in Kraft seit 1. Juli 2020 (KB 09.05.2020)
 
 1
 
@@ -90,7 +92,7 @@ Tierschutzverordnung
 
 Die Tierversuchskommission vollzieht die ihr durch die eidgenössische Tierschutzgesetzgebung zugewiesenen Aufgaben.
 4
-Das Gesundheitsdepartement erlässt ein Reglement, das die Aufgaben der Kommission näher umschreibt und deren Geschäftsgang regelt 4). Das Sekretariat der Kommission wird vom Kantonalen Veterinäramt geführt.
+Das Gesundheitsdepartement erlässt ein Reglement, das die Aufgaben der Kommission näher umschreibt und deren Geschäftsgang regelt 5). Das Sekretariat der Kommission wird vom Kantonalen Veterinäramt geführt.
 5
 Das Gesundheitsdepartement kann mit anderen Kantonen Vereinbarungen über die Einsetzung einer
 gemeinsamen Tierversuchskommission abschliessen.
@@ -158,7 +160,7 @@ Die urteilende Behörde stellt Strafurteile, Strafbefehle und Einstellungsverfü
 Rechtskraft erwachsen sind.
 1
 
-4)
+5)
 
 § 5 Abs. 4: Reglement für die gemeinsame Kommission für Tierversuche der Kantone Basel-Stadt, Basel-Landschaft und Aargau (Reglement
 Tierversuchskommission) vom 19. 10. 2012 ( KtBl: 2012 II 1931).
@@ -170,12 +172,12 @@ Tierschutzverordnung
 365.500
 
 Schlussbestimmung
-¹ Diese Verordnung ist zu publizieren. Sie wird sofort wirksam. 5) Auf den gleichen Zeitpunkt wird die
+¹ Diese Verordnung ist zu publizieren. Sie wird sofort wirksam. 6) Auf den gleichen Zeitpunkt wird die
 Verordnung betreffend den Tierschutz und das Halten gefährlicher Tiere (Tierschutzverordnung) vom
 22. Dezember 1981 aufgehoben.
 ² Die Verordnung ist gemäss Art. 42 Abs. 2 TSchG dem Eidgenössischen Volkswirtschaftsdepartement zur Kenntnis zu bringen.
 
-5)
+6)
 
 Wirksam seit 12. 2. 2012.
 
