@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "390.110"
 title: "Verordnung über das Bestattungs- und Friedhofwesen"
 lang: "de"
-version: "2013-07-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/390.110/versions/2611/show_as_json"
+version: "2020-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/390.110/versions/4948/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3128"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über das Bestattungs- und Friedhofwesen
 
 (Friedhofordnung)
 
-Vom 18. Juni 2013 (Stand 1. Juli 2013)
+Vom 18. Juni 2013 (Stand 1. Juli 2020)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -486,7 +486,7 @@ beschliesst:
 
 <sup>5</sup> Wird das Grabmal nicht innert eines Jahres nach Erteilen der Bewilligung aufgestellt resp. ausgetauscht oder verlegt, erlischt die Bewilligung, sofern nicht vorgängig eine Verlängerung beantragt wurde.
 
-<sup>6</sup> Wird ein Grabmal ohne Bewilligung gesetzt, ausgetauscht oder verlegt, erfolgt eine Überweisung mit Antrag gemäss § 80 dieser Verordnung.
+<sup>6</sup> Wird ein Grabmal ohne Bewilligung gesetzt, ausgetauscht oder verlegt, erfolgt die Einleitung eines Strafverfahrens wegen Widerhandlung gegen das Gesetz betreffend die Bestattungen. \*
 
 <sup>7</sup> Gegen die Verfügung der Stadtgärtnerei kann innerhalb von 30 Tagen seit der Eröffnung des Verfügungsentscheids schriftlich begründet Einsprache bei der Leiterin oder dem Leiter der Stadtgärtnerei erhoben werden.
 
@@ -763,9 +763,7 @@ beschliesst:
 
 <sup>2</sup> Die Stadtgärtnerei übernimmt keinerlei Haftung für Unfälle und Schäden, die durch den privaten Fahrverkehr verursacht werden.
 
-###### § 80 Strafbestimmungen
-
-<sup>1</sup> Widerhandlungen gegen Bestimmungen dieser Verordnung werden gemäss § 46 des Kantonalen Übertretungsstrafgesetzes geahndet.
+###### § 80 \* …
 
 ###### § 81 Ergänzende Reglemente und Verfügungen
 
@@ -775,7 +773,7 @@ beschliesst:
 
 <sup>1</sup> Mit dem Erlass dieser Verordnung wird die Verordnung über Gebühren im Bestattungswesen vom 14. Dezember 2004[^2] wie folgt geändert:[^3]
 
-Schlussbestimmung
+*Schlussbestimmung*
 
 Diese Verordnung ist zu publizieren; sie wird auf den 1. Juli 2013 wirksam. Auf den gleichen Zeitpunkt wird die Verordnung über das Bestattungs- und Friedhofwesen (Friedhofordnung) vom 30. März 1999 aufgehoben.
 
@@ -786,12 +784,16 @@ KB 22.06.2013
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 18.06.2013 | 01.07.2013 | Erlass | Erstfassung | KB 22.06.2013 |
+| 05.05.2020 | 01.07.2020 | § 49 Abs. 6 | geändert | KB 09.05.2020 |
+| 05.05.2020 | 01.07.2020 | § 80 | aufgehoben | KB 09.05.2020 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 18.06.2013 | 01.07.2013 | Erstfassung | KB 22.06.2013 |
+| § 49 Abs. 6 | 05.05.2020 | 01.07.2020 | geändert | KB 09.05.2020 |
+| § 80 | 05.05.2020 | 01.07.2020 | aufgehoben | KB 09.05.2020 |
 
 [^1]: SG 390.100.
 [^2]: SG 390.500.
