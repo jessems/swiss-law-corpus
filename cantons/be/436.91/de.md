@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.91"
 title: "Gesetz über die deutschsprachige Pädagogische Hochschule"
 lang: "de"
-version: "2018-02-01"
-source: "https://www.lexfind.ch/tolv/113678/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/202071/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20969"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Gesetz
 über die deutschsprachige Pädagogische Hochschule (PHG)
-vom 08.09.2004 (Stand 01.02.2018)
+vom 08.09.2004 (Stand 01.07.2020)
 
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
@@ -592,9 +592,7 @@ Der Regierungsrat wählt die Präsidentin oder den Präsidenten sowie die Mitgli
 Persönlichkeiten sollen die Aufgaben- und Auftragsbereiche der Pädagogischen Hochschule angemessen abdecken. Zweimalige Wiederwahl ist möglich. Die Dozentinnen und Dozenten und die Studierenden delegieren ihre Vertreterin oder ihren Vertreter je selbstständig. *
 4
 
-Die zuständige Stelle der Erziehungsdirektion delegiert eine Vertreterin oder
-einen Vertreter, die oder der mit beratender Stimme an den Sitzungen des
-Schulrates teilnimmt.
+Die zuständige Stelle der Bildungs- und Kulturdirektion delegiert eine Vertreterin oder einen Vertreter, die oder der mit beratender Stimme an den Sitzungen des Schulrates teilnimmt. *
 Art. 37
 Zuständigkeit
 1
@@ -625,8 +623,8 @@ h * beschliesst den Mehrjahresplan der Pädagogischen Hochschule,
 i * beschliesst den Geschäftsbericht,
 k * beschliesst die weiteren Berichte gemäss Artikel 47,
 l * entscheidet über die Errichtung, Zusammenlegung und Aufhebung von Instituten,
-m* …
-n* …
+m–n *
+…
 o * stellt die Institutsleiterinnen und Institutsleiter auf Antrag der Rektorin oder
 des Rektors an,
 p
@@ -657,21 +655,22 @@ Sie oder er ist dem Schulrat gegenüber für die Geschäftsführung verantwortli
 
 Sie oder er steht der Verwaltungsleiterin oder dem Verwaltungsleiter der
 Pädagogischen Hochschule vor.
-
-13
-
-436.91
-
 Art. 39
 Zuständigkeit
 1
 Die Rektorin oder der Rektor
 a
+
+vertritt die Pädagogische Hochschule gegen innen und aussen,
+
+13
+
+436.91
+
 b
 c
 d
 
-vertritt die Pädagogische Hochschule gegen innen und aussen,
 führt den Vorsitz in der Schulleitung,
 setzt die Beschlüsse der kantonalen Behörden und des Schulrates um,
 beschliesst auf Antrag der Schulleitung über die Zuteilung der kantonalen
@@ -706,21 +705,22 @@ der Verwaltungsleiterin oder dem Verwaltungsleiter.
 2
 
 Werden der Pädagogischen Hochschule Lehrerbildungsinstitutionen mit privater Trägerschaft angegliedert, so gilt Artikel 73.
+3
+
+a
+b
+
+Die Schulleitung
+unterstützt die Rektorin oder den Rektor in der operativen Führung der
+Pädagogischen Hochschule,
+koordiniert die Studiengänge, die Weiterbildung, die anwendungsorientierte Forschung und Entwicklung sowie die Dienstleistungen,
 
 436.91
-3
 
 14
 
-Die Schulleitung
-
-a
-
-unterstützt die Rektorin oder den Rektor in der operativen Führung der
-Pädagogischen Hochschule,
-b
-koordiniert die Studiengänge, die Weiterbildung, die anwendungsorientierte Forschung und Entwicklung sowie die Dienstleistungen,
 c
+
 bestimmt die Delegierten für wissenschafts- und hochschulpolitische Gremien.
 4
 Das Statut regelt das Nähere.
@@ -780,13 +780,13 @@ oder welcher das Institut gegen aussen vertritt.
 Die Institutsleiterinnen und Institutsleiter unterstehen der Rektorin oder dem
 Rektor. Sie entscheiden in allen Angelegenheiten, die das Institut betreffen und
 keinem andern Organ übertragen sind.
-
-15
 3
 
-436.91
-
 Das Statut regelt das Nähere.
+
+15
+
+436.91
 
 5 Planung, Steuerung und Finanzierung *
 Art. 45
@@ -802,11 +802,7 @@ die Leistungen der angegliederten Lehrerbildungsinstitutionen sind zu berücksic
 
 Die Steuerung erfolgt durch Leistungsauftrag des Regierungsrates. *
 
-4
-
-…*
-
-5
+4–5
 
 …*
 
@@ -833,32 +829,31 @@ Er berücksichtigt die strategischen Zielsetzungen des Kantons in den anderen
 öffentlichen Aufgabenbereichen, namentlich in der Wirtschaftsförderung.
 4
 
-Die Erziehungsdirektion kann für bestimmte Bereiche, insbesondere für die
-Bereiche Weiterbildung sowie Forschung und Entwicklung, periodisch einen
-Leistungsauftrag erteilen, welcher denjenigen des Regierungsrats konkretisiert.
+Die Bildungs- und Kulturdirektion kann für bestimmte Bereiche, insbesondere
+für die Bereiche Weiterbildung sowie Forschung und Entwicklung, periodisch
+einen Leistungsauftrag erteilen, welcher denjenigen des Regierungsrats konkretisiert. *
 Art. 47 *
 1
-Die Pädagogische Hochschule legt der Erziehungsdirektion vor:
+Die Pädagogische Hochschule legt der Bildungs- und Kulturdirektion vor: *
 a
-b
 
 jährlich den Geschäftsbericht (Tätigkeitsschwerpunkte, Jahresrechnung,
 Bericht der Revisionsstelle),
+b
 periodisch den Zwischenbericht über den Stand der Erfüllung des Leistungsauftrags des Regierungsrates,
+c
+im Jahr vor Ablauf des Leistungsauftrags des Regierungsrates den Leistungsbericht über dessen Erfüllung.
+2
+Der periodische Zwischenbericht über den Stand der Erfüllung des Leistungsauftrags ist nicht öffentlich.
 
 436.91
 
 16
 
-c
-
-im Jahr vor Ablauf des Leistungsauftrags des Regierungsrates den Leistungsbericht über dessen Erfüllung.
-2
-Der periodische Zwischenbericht über den Stand der Erfüllung des Leistungsauftrags ist nicht öffentlich.
 Art. 48 *
 Controlling *
 1
-Die Erziehungsdirektion führt das Controlling durch.
+Die Bildungs- und Kulturdirektion führt das Controlling durch. *
 2
 
 Sie beurteilt die jährliche und periodische Berichterstattung der Pädagogischen Hochschule und bringt dem Regierungsrat die Ergebnisse der Beurteilung zur Kenntnis.
@@ -901,18 +896,17 @@ Art. 50a * Tresorerie
 1
 Die Verwaltung der finanziellen Mittel der Pädagogischen Hochschule kann
 durch den Kanton erfolgen.
-
-17
-
-436.91
-
 Art. 50b * Prüfung und Genehmigung der Rechnung
 1
 Die Finanzkontrolle des Kantons ist die Revisionsstelle.
 2
 
 Sie prüft die Rechnung der Pädagogischen Hochschule und beurteilt das finanzielle Risiko für den Kanton.
+
+17
 3
+
+436.91
 
 Der Regierungsrat genehmigt die Rechnung der Pädagogischen Hochschule.
 
@@ -961,17 +955,21 @@ Die Studiengebühren für die Vorbereitungskurse decken höchstens 50 Prozent de
 
 Die Prüfungsgebühren betragen 150 bis 500 Franken.
 
-436.91
-
-18
-
 5
 
 Bei ausserkantonalen Studierenden, deren Wohnsitzkanton keine Studiengebühren gemäss der Interkantonalen Fachhochschulvereinbarung ab 2005 vom
 12. Juni 2003 (FHV1)) übernimmt, kann eine erhöhte, jedoch maximal kostendeckende Studiengebühr erhoben werden. *
+1)
+
+BSG 439.21
+
+436.91
+
+18
+
 6
 
-Der Regierungsrat regelt die Gebühren durch Verordnung. Er kann diese Befugnis ganz oder teilweise der Erziehungsdirektion übertragen. *
+Der Regierungsrat regelt die Gebühren durch Verordnung. Er kann diese Befugnis ganz oder teilweise der Bildungs- und Kulturdirektion übertragen. *
 Art. 54
 Gebühren für die Weiterbildung der Lehrkräfte
 1
@@ -982,7 +980,8 @@ für Lehrkräfte Gebühren von den Teilnehmenden.
 Die Studien- oder Kursgebühren sowie die Prüfungsgebühren decken die gesamten Kosten nach Abzug allfälliger Beiträge des Kantons oder Dritter.
 3
 
-Der Regierungsrat regelt die Gebühren durch Verordnung. Er kann diese Befugnis ganz oder teilweise der Erziehungsdirektion oder dem Schulrat übertragen. *
+Der Regierungsrat regelt die Gebühren durch Verordnung. Er kann diese Befugnis ganz oder teilweise der Bildungs- und Kulturdirektion oder dem Schulrat
+übertragen. *
 Art. 55
 
 Gebühren für Dienstleistungen für Dritte und Weiterbildungsangebote für Dritte
@@ -994,35 +993,33 @@ Die Gebühren für Dienstleistungen für Dritte und Weiterbildungsangebote für
 Dritte decken die gesamten Kosten.
 3
 
-Der Regierungsrat regelt die Gebühren durch Verordnung. Er kann diese Befugnis ganz oder teilweise der Erziehungsdirektion oder dem Schulrat übertragen. *
+Der Regierungsrat regelt die Gebühren durch Verordnung. Er kann diese Befugnis ganz oder teilweise der Bildungs- und Kulturdirektion oder dem Schulrat
+übertragen. *
 Art. 55a * Auskultantengebühren
 1
 Die Pädagogische Hochschule erhebt für Auskultantinnen und Auskultanten
 Gebühren. Die Gebühren betragen höchstens 150 Franken pro Semesterwochenstunde und höchstens 1200 Franken pro Semester.
 2
 
-Der Regierungsrat regelt die Gebühren durch Verordnung. Er kann diese Befugnis ganz oder teilweise der Erziehungsdirektion übertragen.
+Der Regierungsrat regelt die Gebühren durch Verordnung. Er kann diese Befugnis ganz oder teilweise der Bildungs- und Kulturdirektion übertragen. *
 Art. 56
 Gebühren für Dienstleistungen im Bereich Bildungsmedien
 1
 Die Pädagogische Hochschule erhebt für Dienstleistungen im Bereich Bildungsmedien Gebühren von den Nachfragenden.
-1)
+2
 
-BSG 439.21
+Die Gebühren decken in der Regel die gesamten Kosten nach Abzug allfälliger Beiträge des Kantons oder Dritter.
 
 19
 
 436.91
 
-2
-
-Die Gebühren decken in der Regel die gesamten Kosten nach Abzug allfälliger Beiträge des Kantons oder Dritter.
 3
 
 Der Regierungsrat regelt die Gebühren durch Verordnung. Er kann einzelne
 Kategorien von Nachfragenden von der Gebührenpflicht ausschliessen. Er
-kann diese Befugnisse ganz oder teilweise der Erziehungsdirektion oder dem
-Schulrat übertragen. *
+kann diese Befugnisse ganz oder teilweise der Bildungs- und Kulturdirektion
+oder dem Schulrat übertragen. *
 Art. 57
 Abgabe für soziale und kulturelle Einrichtungen
 1
@@ -1055,24 +1052,21 @@ Die Rektorin oder der Rektor ist für die Annahme zuständig. *
 3
 
 Legate und unselbstständige Stiftungen, deren Zweckbestimmung entfällt
-oder nicht mehr sachgerecht verfolgt werden kann, können durch die Erziehungsdirektion auf Antrag der Rektorin oder des Rektors mit anderen Legaten
-oder unselbstständigen Stiftungen mit ähnlicher Zweckbestimmung zusammengelegt werden. *
+oder nicht mehr sachgerecht verfolgt werden kann, können durch die Bildungsund Kulturdirektion auf Antrag der Rektorin oder des Rektors mit anderen Legaten oder unselbstständigen Stiftungen mit ähnlicher Zweckbestimmung zusammengelegt werden. *
 4
 
-Die Erziehungsdirektion kann auf Antrag der Rektorin oder des Rektors in den
-Fällen von Absatz 3 die Zweckbestimmung von Legaten und unselbstständigen
-Stiftungen ändern oder ergänzen, wenn eine Zusammenlegung nach Absatz 3
-nicht möglich ist. *
-
-436.91
-
-20
+Die Bildungs- und Kulturdirektion kann auf Antrag der Rektorin oder des Rektors in den Fällen von Absatz 3 die Zweckbestimmung von Legaten und unselbstständigen Stiftungen ändern oder ergänzen, wenn eine Zusammenlegung nach Absatz 3 nicht möglich ist. *
 
 6 Kantonale Behörden
 Art. 60
 Grosser Rat
 1
 Der Grosse Rat übt die Oberaufsicht aus. *
+
+436.91
+
+20
+
 2
 
 Er nimmt Kenntnis vom Geschäftsbericht der Pädagogischen Hochschule und
@@ -1095,7 +1089,7 @@ c* …
 d * beschliesst den jährlichen Kantonsbeitrag an die Pädagogische Hochschule.
 2
 Er kann die Befugnis gemäss Absatz 1 Buchstabe d durch Verordnung an die
-Erziehungsdirektion übertragen. *
+Bildungs- und Kulturdirektion übertragen. *
 3
 
 Er erfüllt die weiteren Aufgaben, die ihm durch die Gesetzgebung über die
@@ -1120,19 +1114,19 @@ Grundzüge der Qualitätssicherung und -entwicklung,
 die Anstellung und die berufliche Vorsorge der Mitarbeiterinnen und Mitarbeiter,
 die Entschädigung der Mitglieder des Schulrats.
 
+Art. 62
+Bildungs- und Kulturdirektion *
+1
+Die Bildungs- und Kulturdirektion übt die direkte Aufsicht über die Pädagogische Hochschule aus. Die Pädagogische Hochschule ist verpflichtet, der Bildungs- und Kulturdirektion Auskünfte zu erteilen, Einsicht in sämtliche Akten zu
+gewähren, Zutritt zu den Einrichtungen zu verschaffen und sie in allen Belangen zu unterstützen, soweit dies für die Wahrnehmung der Aufsicht erforderlich
+ist. *
+
 21
+2
 
 436.91
 
-Art. 62
-Erziehungsdirektion
-1
-Die Erziehungsdirektion übt die direkte Aufsicht über die Pädagogische Hochschule aus. Die Pädagogische Hochschule ist verpflichtet, der Erziehungsdirektion Auskünfte zu erteilen, Einsicht in sämtliche Akten zu gewähren, Zutritt zu
-den Einrichtungen zu verschaffen und sie in allen Belangen zu unterstützen,
-soweit dies für die Wahrnehmung der Aufsicht erforderlich ist. *
-2
-
-Die Erziehungsdirektion *
+Die Bildungs- und Kulturdirektion *
 
 a
 b
@@ -1158,8 +1152,8 @@ Art. 64
 Rechtspflege
 1
 Gegen Verfügungen des Schulrates, der Schulleitung und der Rektorin oder
-des Rektors kann Beschwerde bei der Erziehungsdirektion erhoben werden.
-Vorbehalten bleibt Absatz 4. *
+des Rektors kann Beschwerde bei der Bildungs- und Kulturdirektion erhoben
+werden. Vorbehalten bleibt Absatz 4. *
 2
 
 Gegen Verfügungen anderer Organe der Pädagogischen Hochschule, die in
@@ -1169,6 +1163,14 @@ Absatz 4. *
 
 Gegen Beschwerdeentscheide der Rekurskommission kann Beschwerde
 beim Verwaltungsgericht geführt werden. *
+4
+
+Die Rechtsmittel gegen Verfügungen in personalrechtlichen Angelegenheiten
+richten sich nach der Personalgesetzgebung. *
+5
+
+Bei Beschwerden gegen Ergebnisse von Prüfungen ist die Rüge der Unangemessenheit unzulässig.
+
 1)
 
 BSG 155.21
@@ -1177,13 +1179,6 @@ BSG 155.21
 
 22
 
-4
-
-Die Rechtsmittel gegen Verfügungen in personalrechtlichen Angelegenheiten
-richten sich nach der Personalgesetzgebung. *
-5
-
-Bei Beschwerden gegen Ergebnisse von Prüfungen ist die Rüge der Unangemessenheit unzulässig.
 Art. 65
 Strafbestimmung
 1
@@ -1218,11 +1213,6 @@ Art. 68
 Finanzhilfen
 1
 Der Kanton entrichtet Finanzhilfen an angegliederte Lehrerbildungsinstitutionen.
-
-23
-
-436.91
-
 2
 
 Die Finanzhilfen pro Studierenden entsprechen grundsätzlich den Beiträgen,
@@ -1230,7 +1220,15 @@ die gemäss den Artikeln 8 bis 10 der Interkantonalen Fachhochschulvereinbarung 
 3
 
 Der Regierungsrat beschliesst unter Vorbehalt der Ausgabenbefugnisse der
-Erziehungsdirektion abschliessend über die Finanzhilfen.
+Bildungs- und Kulturdirektion abschliessend über die Finanzhilfen. *
+1)
+
+Nicht mehr gültig; jetzt GRB vom 12. Juni 2003 über den Beitritt des Kantons Bern zur Interkan tonalen Fachhochschulvereinbarung (FHV) ;BSG 439.21
+
+23
+
+436.91
+
 Art. 69
 Aufgaben
 1
@@ -1250,26 +1248,18 @@ Rahmen eines ein- oder mehrjährigen Vertrags geregelt.
 Der Vertrag über die Leistungen wird zwischen der angegliederten Lehrerbildungsinstitution und der Pädagogischen Hochschule abgeschlossen.
 3
 
-Er wird von der Erziehungsdirektion genehmigt.
+Er wird von der Bildungs- und Kulturdirektion genehmigt. *
 
 4
 
-Die angegliederte Lehrerbildungsinstitution erstellt zuhanden der Pädagogischen Hochschule und der Erziehungsdirektion jährlich den Geschäftsbericht
-und periodisch den Bericht über die Umsetzung des Vertrags über die Leistungen sowie ihre Beurteilung des finanziellen Risikos für den Kanton.
+Die angegliederte Lehrerbildungsinstitution erstellt zuhanden der Pädagogischen Hochschule und der Bildungs- und Kulturdirektion jährlich den Geschäftsbericht und periodisch den Bericht über die Umsetzung des Vertrags
+über die Leistungen sowie ihre Beurteilung des finanziellen Risikos für den
+Kanton. *
 Art. 71
 Anwendbare Bestimmungen
 1
-Für die vereinbarten Leistungen der angegliederten Lehrerbildungsinstitutionen gelten die Bestimmungen der Artikel 25 bis 27a und 30 bis 31a. Die Bestimmungen der Artikel 2 bis 4, 6 bis 9, 12 bis 18, 32, 33, 63, 64 Absätze 2 bis
+Für die vereinbarten Leistungen der angegliederten Lehrerbildungsinstitutionen gelten die Bestimmungen der Artikel 25 bis 27a und 30 bis 31a. Die Be stimmungen der Artikel 2 bis 4, 6 bis 9, 12 bis 18, 32, 33, 63, 64 Absätze 2 bis
 4 und 65 gelten sinngemäss. *
-
-1)
-
-Nicht mehr gültig; jetzt GRB vom 12. Juni 2003 über den Beitritt des Kantons Bern zur Interkan tonalen Fachhochschulvereinbarung (FHV) ;BSG 439.21
-
-436.91
-
-24
-
 2
 
 Folgende Erlasse und Vorgaben des Schulrates gelten für die vereinbarten
@@ -1283,7 +1273,11 @@ Reglemente über Bereiche, welche die Pädagogische Hochschule als Gesamtheit be
 Organisation,
 Studienreglemente,
 Leitbild,
-der Leistungsauftrag des Regierungsrates, mit Ausnahme des präzisierenden Leistungsauftrags der Erziehungsdirektion.
+der Leistungsauftrag des Regierungsrates, mit Ausnahme des präzisierenden Leistungsauftrags der Bildungs- und Kulturdirektion.
+
+436.91
+
+24
 
 Art. 72
 Rektorin oder Rektor
@@ -1316,11 +1310,6 @@ Art. 75
 Alle Rechte und Pflichten des Kantons sowie der Universität Bern, die diese
 für den Aufgabenbereich der Lehrerinnen- und Lehrerbildung bis zum 31. August 2005 eingegangen sind, gehen auf den 1. September 2005 an die
 Pädagogische Hochschule über.
-
-25
-
-436.91
-
 Art. 76
 Personal
 1
@@ -1332,6 +1321,11 @@ Die Pädagogische Hochschule nimmt die Neuanstellungen auf den 1. September 2005
 3
 
 Die Pädagogische Hochschule strebt an, die in der Lehrerinnen- und Lehrerbildung bis 31. August 2005 bestehenden Dienstverhältnisse zu übernehmen.
+
+25
+
+436.91
+
 Art. 77
 Regierungsrat
 1
@@ -1372,11 +1366,6 @@ Pädagogischen Ausbildungszentrums NMS
 1
 Das Institut für Lehrerinnen- und Lehrerbildung des Pädagogischen Ausbildungszentrums NMS wird der Pädagogischen Hochschule per 1. September
 2005 angegliedert.
-
-436.91
-
-26
-
 Art. 80
 Patentprüfungen für Sekundarlehrerinnen und Sekundarlehrer
 1
@@ -1390,6 +1379,11 @@ der Lehrproben.
 
 Die Amtsdauer der Patentprüfungskommission für Sekundarlehrerinnen und
 Sekundarlehrer endet am 31. August 2006.
+
+436.91
+
+26
+
 Art. 81
 Änderung von Erlassen
 1
@@ -1402,7 +1396,7 @@ Folgende Erlasse werden geändert:
 
 Volksschulgesetz vom 19. März 1992 (VSG1)):
 Gesetz vom 5. September 1996 über die Universität (UniG 2)):
-Gesetz vom 7. Februar 1954 über die Universität 3):
+Gesetz vom 7. Februar 1954 über die Universität3):
 Gesetz vom 19. Juni 2003 über die Berner Fachhochschule (FaG 4)):
 Gesetz vom 23. November 2000 über den Beitritt des Kantons Bern zum
 interkantonalen Konkordat zur Schaffung einer gemeinsamen Pädagogischen Hochschule der Kantone Bern, Jura und Neuenburg (HEP-BEJUNE5)):
@@ -1416,6 +1410,10 @@ Folgende Erlasse werden aufgehoben:
 3.
 4.
 5.
+6.
+7.
+8.
+9.
 
 1)
 2)
@@ -1431,6 +1429,16 @@ in der Lehrerinnen- und Lehrerbildung (LLBDD) (BSG 430.210.11),
 Dekret vom 23. November 2000 über die deutschsprachige Lehrerinnenund Lehrerbildung (LLBD) (BSG 430.210.13),
 Dekret vom 4. Februar 1980 über die Ausbildung von Sekundarlehrern im
 deutschsprachigen Teil des Kantons Bern (BSG 430.213.111),
+Dekret vom 19. November 1969 über die Ausbildung von Sekundarlehrern
+und -lehrerinnen des französischsprachigen Kantonsteils (BSG
+430.213.121),
+Grossratsbeschluss vom 14. August 1990 über die Grundsätze zur Gesamtkonzeption der Lehrerbildung (BSG 430.103.12),
+Grossratsbeschluss vom 15. Mai 1984 über die Errichtung und Führung
+eines Sonderpädagogischen Seminars für den deutschsprachigen Teil des
+Kantons Bern (BSG 430.210.51),
+Arrêté du Grand Conseil du 15 septembre 1976 concernant la création à
+Bienne d’une Ecole normale de langue française assurant la formation
+d’enseignants d’école enfantine (RSB 430.211.381),
 BSG 432.210
 BSG 436.11
 Aufgehoben durch Änderung Gesetz über die Universität, BSG 436.11; BAG 11–11
@@ -1441,18 +1449,6 @@ BSG 439.28
 
 436.91
 
-6.
-
-Dekret vom 19. November 1969 über die Ausbildung von Sekundarlehrern
-und -lehrerinnen des französischsprachigen Kantonsteils (BSG
-430.213.121),
-7. Grossratsbeschluss vom 14. August 1990 über die Grundsätze zur Gesamtkonzeption der Lehrerbildung (BSG 430.103.12),
-8. Grossratsbeschluss vom 15. Mai 1984 über die Errichtung und Führung
-eines Sonderpädagogischen Seminars für den deutschsprachigen Teil des
-Kantons Bern (BSG 430.210.51),
-9. Arrêté du Grand Conseil du 15 septembre 1976 concernant la création à
-Bienne d’une Ecole normale de langue française assurant la formation
-d’enseignants d’école enfantine (RSB 430.211.381),
 10. Grossratsbeschluss vom 16. Februar 1978 betreffend Verlängerung und
 Reform der Primarlehrerausbildung (BSG 430.212.511),
 11. Beschluss des Grossen Rates vom 20. November 1947 betreffend die Errichtung eines staatlichen Haushaltungslehrerinnenseminars (BSG
@@ -1620,8 +1616,8 @@ geändert
 geändert
 aufgehoben
 aufgehoben
-Titel geändert
 geändert
+Titel geändert
 eingefügt
 geändert
 Titel geändert
@@ -1861,10 +1857,10 @@ geändert
 geändert
 Titel geändert
 geändert
-Titel geändert
 geändert
 Titel geändert
 geändert
+Titel geändert
 eingefügt
 eingefügt
 eingefügt
@@ -1948,6 +1944,26 @@ Beschluss
 21.01.2015
 21.01.2015
 07.06.2017
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
 
 30
 Inkrafttreten
@@ -1964,6 +1980,26 @@ Inkrafttreten
 01.08.2015
 01.08.2015
 01.02.2018
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
 
 Element
 Art. 19 Abs. 2, d
@@ -1979,6 +2015,26 @@ Art. 64 Abs. 2
 Art. 64 Abs. 4
 Art. 71 Abs. 2, a
 Art. 27 Abs. 1
+Art. 36 Abs. 4
+Art. 46 Abs. 4
+Art. 47 Abs. 1
+Art. 48 Abs. 1
+Art. 53 Abs. 6
+Art. 54 Abs. 3
+Art. 55 Abs. 3
+Art. 55a Abs. 2
+Art. 56 Abs. 3
+Art. 59 Abs. 3
+Art. 59 Abs. 4
+Art. 61 Abs. 2
+Art. 62
+Art. 62 Abs. 1
+Art. 62 Abs. 2
+Art. 64 Abs. 1
+Art. 68 Abs. 3
+Art. 70 Abs. 3
+Art. 70 Abs. 4
+Art. 71 Abs. 2, d
 
 Änderung
 eingefügt
@@ -1992,6 +2048,26 @@ eingefügt
 geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 
@@ -2009,6 +2085,26 @@ BAG-Fundstelle
 15-46
 15-46
 17-059
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
 
 31
 
@@ -2044,6 +2140,7 @@ Art. 30 Abs. 2, b
 Art. 31a
 Art. 36 Abs. 1
 Art. 36 Abs. 3
+Art. 36 Abs. 4
 Art. 37 Abs. 1, b
 Art. 37 Abs. 1, c
 Art. 37 Abs. 1, f
@@ -2057,7 +2154,6 @@ Art. 37 Abs. 1, n
 Art. 37 Abs. 1, o
 Art. 37 Abs. 1, q
 Art. 39 Abs. 1, e
-Art. 39 Abs. 1, f
 
 Beschluss
 08.09.2004
@@ -2088,6 +2184,7 @@ Beschluss
 03.06.2010
 03.06.2010
 03.06.2010
+22.04.2020
 03.06.2010
 03.06.2010
 03.06.2010
@@ -2101,7 +2198,6 @@ Beschluss
 02.04.2008
 02.04.2008
 03.06.2010
-02.04.2008
 
 Inkrafttreten
 01.09.2005
@@ -2132,6 +2228,7 @@ Inkrafttreten
 01.08.2011
 01.08.2011
 01.08.2011
+01.07.2020
 01.01.2014
 01.08.2011
 01.01.2014
@@ -2145,7 +2242,6 @@ Inkrafttreten
 01.01.2009
 01.01.2009
 01.01.2014
-01.01.2009
 
 Änderung
 Erstfassung
@@ -2184,9 +2280,9 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
-aufgehoben
 geändert
+aufgehoben
+aufgehoben
 geändert
 geändert
 geändert
@@ -2220,6 +2316,7 @@ BAG-Fundstelle
 11-11 | 11-52
 11-11 | 11-52
 11-11 | 11-52
+20-038
 11-11 | 13-93
 11-11 | 11-52
 11-11 | 13-93
@@ -2233,10 +2330,10 @@ BAG-Fundstelle
 08-108
 08-108
 11-11 | 13-93
-08-108
 
 436.91
 Element
+Art. 39 Abs. 1, f
 Art. 39 Abs. 1, i
 Art. 39 Abs. 1, k
 Art. 39 Abs. 1, k
@@ -2251,9 +2348,12 @@ Art. 45 Abs. 4
 Art. 45 Abs. 5
 Art. 46
 Art. 46
+Art. 46 Abs. 4
 Art. 47
+Art. 47 Abs. 1
 Art. 48
 Art. 48
+Art. 48 Abs. 1
 Art. 49
 Art. 49
 Art. 50
@@ -2265,26 +2365,23 @@ Art. 53 Abs. 2
 Art. 53 Abs. 3
 Art. 53 Abs. 5
 Art. 53 Abs. 6
+Art. 53 Abs. 6
+Art. 54 Abs. 3
 Art. 54 Abs. 3
 Art. 55 Abs. 3
+Art. 55 Abs. 3
 Art. 55a
+Art. 55a Abs. 2
+Art. 56 Abs. 3
 Art. 56 Abs. 3
 Art. 58
 Art. 59 Abs. 1
 Art. 59 Abs. 2
 Art. 59 Abs. 3
-Art. 59 Abs. 4
-Art. 60 Abs. 1
-Art. 60 Abs. 2
-Art. 60 Abs. 3
-Art. 61 Abs. 1, a
-Art. 61 Abs. 1, c
-Art. 61 Abs. 1, d
-Art. 61 Abs. 2
-Art. 61 Abs. 4
 
 32
 Beschluss
+02.04.2008
 02.04.2008
 03.06.2010
 21.01.2015
@@ -2299,9 +2396,12 @@ Beschluss
 03.06.2010
 03.06.2010
 03.06.2010
+22.04.2020
+03.06.2010
+22.04.2020
 03.06.2010
 03.06.2010
-03.06.2010
+22.04.2020
 03.06.2010
 03.06.2010
 03.06.2010
@@ -2313,25 +2413,22 @@ Beschluss
 27.03.2007
 03.06.2010
 03.06.2010
+22.04.2020
 03.06.2010
+22.04.2020
 03.06.2010
+22.04.2020
 03.06.2010
+22.04.2020
 03.06.2010
-03.06.2010
-03.06.2010
-03.06.2010
-03.06.2010
-03.06.2010
-03.06.2010
-03.06.2010
-03.06.2010
-03.06.2010
+22.04.2020
 03.06.2010
 03.06.2010
 03.06.2010
 03.06.2010
 
 Inkrafttreten
+01.01.2009
 01.01.2009
 01.08.2011
 01.08.2015
@@ -2346,9 +2443,12 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2014
+01.07.2020
+01.01.2014
+01.07.2020
 01.01.2014
 01.01.2014
-01.01.2014
+01.07.2020
 01.01.2014
 01.01.2014
 01.01.2014
@@ -2360,20 +2460,16 @@ Inkrafttreten
 01.08.2008
 01.08.2011
 01.08.2011
+01.07.2020
 01.08.2011
+01.07.2020
 01.08.2011
+01.07.2020
 01.08.2011
+01.07.2020
 01.08.2011
+01.07.2020
 01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.08.2011
-01.08.2011
-01.08.2011
-01.02.2011
-01.02.2011
 01.01.2014
 01.01.2014
 01.01.2014
@@ -2382,6 +2478,7 @@ Inkrafttreten
 geändert
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 geändert
@@ -2395,11 +2492,14 @@ geändert
 Titel geändert
 geändert
 geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
 Titel geändert
 geändert
 Titel geändert
-geändert
-Titel geändert
 eingefügt
 eingefügt
 eingefügt
@@ -2409,23 +2509,20 @@ geändert
 eingefügt
 geändert
 geändert
+geändert
+geändert
+geändert
 eingefügt
+geändert
+geändert
 geändert
 aufgehoben
 geändert
 geändert
 eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-aufgehoben
-aufgehoben
-geändert
-geändert
-aufgehoben
 
 BAG-Fundstelle
+08-108
 08-108
 11-11 | 11-52
 15-46
@@ -2440,9 +2537,12 @@ BAG-Fundstelle
 11-11 | 13-93
 11-11 | 13-93
 11-11 | 13-93
+20-038
+11-11 | 13-93
+20-038
 11-11 | 13-93
 11-11 | 13-93
-11-11 | 13-93
+20-038
 11-11 | 13-93
 11-11 | 13-93
 11-11 | 13-93
@@ -2454,79 +2554,155 @@ BAG-Fundstelle
 08-7
 11-11 | 11-52
 11-11 | 11-52
+20-038
 11-11 | 11-52
+20-038
 11-11 | 11-52
+20-038
 11-11 | 11-52
+20-038
 11-11 | 11-52
+20-038
 11-11 | 13-93
-11-11 | 13-93
-11-11 | 13-93
-11-11 | 13-93
-11-11 | 13-93
-11-11 | 11-52
-11-11 | 11-52
-11-11 | 11-52
-11-11
-11-11
 11-11 | 13-93
 11-11 | 13-93
 11-11 | 13-93
 
 33
 Element
+Art. 59 Abs. 3
+Art. 59 Abs. 4
+Art. 59 Abs. 4
+Art. 60 Abs. 1
+Art. 60 Abs. 2
+Art. 60 Abs. 3
+Art. 61 Abs. 1, a
+Art. 61 Abs. 1, c
+Art. 61 Abs. 1, d
+Art. 61 Abs. 2
+Art. 61 Abs. 2
+Art. 61 Abs. 4
 Art. 61a
+Art. 62
+Art. 62 Abs. 1
 Art. 62 Abs. 1
 Art. 62 Abs. 2
+Art. 62 Abs. 2
+Art. 64 Abs. 1
 Art. 64 Abs. 1
 Art. 64 Abs. 2
 Art. 64 Abs. 3
 Art. 64 Abs. 4
 Art. 66
+Art. 68 Abs. 3
+Art. 70 Abs. 3
+Art. 70 Abs. 4
 Art. 71 Abs. 1
 Art. 71 Abs. 2, a
 Art. 71 Abs. 2, a
 Art. 71 Abs. 2, b
 Art. 71 Abs. 2, d
+Art. 71 Abs. 2, d
 
 436.91
 Beschluss
+22.04.2020
+03.06.2010
+22.04.2020
 03.06.2010
 03.06.2010
 03.06.2010
+03.06.2010
+03.06.2010
+03.06.2010
+03.06.2010
+22.04.2020
+03.06.2010
+03.06.2010
+22.04.2020
+03.06.2010
+22.04.2020
+03.06.2010
+22.04.2020
 21.01.2015
+22.04.2020
 21.01.2015
 10.04.2008
 21.01.2015
 03.06.2010
+22.04.2020
+22.04.2020
+22.04.2020
 03.06.2010
 03.06.2010
 21.01.2015
 03.06.2010
 03.06.2010
+22.04.2020
 
 Inkrafttreten
+01.07.2020
 01.01.2014
+01.07.2020
 01.08.2011
 01.08.2011
+01.08.2011
+01.02.2011
+01.02.2011
+01.01.2014
+01.01.2014
+01.07.2020
+01.01.2014
+01.01.2014
+01.07.2020
+01.08.2011
+01.07.2020
+01.08.2011
+01.07.2020
 01.08.2015
+01.07.2020
 01.08.2015
 01.01.2009
 01.08.2015
 01.08.2011
+01.07.2020
+01.07.2020
+01.07.2020
 01.08.2011
 01.08.2011
 01.08.2015
 01.08.2011
 01.08.2011
+01.07.2020
 
 Änderung
-eingefügt
 geändert
 eingefügt
 geändert
 geändert
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+Titel geändert
+geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -2535,16 +2711,36 @@ geändert
 geändert
 
 BAG-Fundstelle
+20-038
 11-11 | 13-93
+20-038
 11-11 | 11-52
 11-11 | 11-52
+11-11 | 11-52
+11-11
+11-11
+11-11 | 13-93
+11-11 | 13-93
+20-038
+11-11 | 13-93
+11-11 | 13-93
+20-038
+11-11 | 11-52
+20-038
+11-11 | 11-52
+20-038
 15-46
+20-038
 15-46
 08-109
 15-46
 11-11 | 11-52
+20-038
+20-038
+20-038
 11-11 | 11-52
 11-11 | 11-52
 15-46
 11-11 | 11-52
 11-11 | 11-52
+20-038

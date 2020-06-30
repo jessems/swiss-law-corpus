@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.91"
 title: "Gesetz über die deutschsprachige Pädagogische Hochschule"
 lang: "fr"
-version: "2018-02-01"
-source: "https://www.lexfind.ch/tolv/113678/fr"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/202071/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20969"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur la Haute école pédagogique germanophone (LHEP)
-du 08.09.2004 (état au 01.02.2018)
+du 08.09.2004 (état au 01.07.2020)
 
 Le Grand Conseil du canton de Berne,
 sur proposition du Conseil-exécutif,
@@ -292,7 +292,7 @@ les langues d’enseignement. *
 Art. 19
 Législation sur le personnel, traitements, engagement *
 1
-Le statut du personnel de la Haute école pédagogique est régi par la législa tion sur le personnel sauf dispositions contraires de la présente loi ou de ses
+Le statut du personnel de la Haute école pédagogique est régi par la législation sur le personnel sauf dispositions contraires de la présente loi ou de ses
 textes d’application.
 2
 
@@ -349,7 +349,7 @@ Art. 21
 Qualifications
 1
 En règle générale, les membres du corps enseignant doivent être titulaires
-d’un diplôme de haute école dans la spécialité à enseigner et posséder les aptitudes didactiques et méthodologiques requises dans le domaine de la formation des adultes. L’enseignement dans les branches propres au métier d’enseignant ou d’enseignante requiert en outre, en règle générale, un diplôme d’enseignement et une expérience professionnelle de plusieurs années.
+d’un diplôme de haute école dans la spécialité à enseigner et posséder les aptitudes didactiques et méthodologiques requises dans le domaine de la forma tion des adultes. L’enseignement dans les branches propres au métier d’enseignant ou d’enseignante requiert en outre, en règle générale, un diplôme d’enseignement et une expérience professionnelle de plusieurs années.
 2
 
 Le Conseil-exécutif règle les modalités de détail par voie d’ordonnance, en
@@ -621,8 +621,9 @@ choisies. Le mandat peut être renouvelé deux fois. Les membres du corps enseig
 respectifs de manière autonome. *
 4
 
-Le service compétent de la Direction de l’instruction publique délègue une
-personne qui participe aux séances du conseil de l’école avec voix consultative.
+Le service compétent de la Direction de l’instruction publique et de la culture
+délègue une personne qui participe aux séances du conseil de l’école avec
+voix consultative. *
 
 436.91
 
@@ -650,8 +651,8 @@ h * arrête le plan pluriannuel de la Haute école pédagogique;
 i * arrête le rapport de gestion;
 k * arrête les autres rapports visés à l’article 47;
 l * statue sur la création, le regroupement et la suppression d'instituts;
-m* …
-n* …
+m–n *
+…
 o * engage les responsables d’instituts sur proposition du recteur ou de la
 rectrice;
 p
@@ -821,11 +822,7 @@ corps enseignant doivent être prises en compte. *
 3
 
 Le pilotage est effectué au moyen du mandat de prestations du Conseil-exécutif. *
-4
-
-…*
-
-5
+4–5
 
 …*
 
@@ -850,9 +847,8 @@ Il tient compte des objectifs stratégiques fixés par le canton pour les autres
 champs d’activités publics, notamment pour la promotion de l’économie.
 4
 
-La Direction de l’instruction publique peut pour certains domaines, notamment
-en matière de formation continue, de recherche et de développement, confier
-périodiquement un mandat de prestations explicitant celui du Conseil-exécutif.
+La Direction de l’instruction publique et de la culture peut pour certains domaines, notamment en matière de formation continue, de recherche et de développement, confier périodiquement un mandat de prestations explicitant celui
+du Conseil-exécutif. *
 
 436.91
 
@@ -861,7 +857,7 @@ périodiquement un mandat de prestations explicitant celui du Conseil-exécutif.
 Art. 47 *
 Rapports
 1
-La Haute école pédagogique présente à la Direction de l’instruction publique
+La Haute école pédagogique présente à la Direction de l’instruction publique et de la culture *
 a
 
 le rapport de gestion annuel (priorités de l’exercice, comptes annuels, rapport de l’organe de révision),
@@ -877,7 +873,7 @@ de prestations du Conseil-exécutif n’est pas public.
 Art. 48 *
 Controlling *
 1
-La Direction de l’instruction publique effectue le controlling.
+La Direction de l’instruction publique et de la culture effectue le controlling. *
 2
 
 Elle évalue les rapports annuels et périodiques de la Haute école pédagogique et porte les résultats de cette évaluation à la connaissance du Conseilexécutif.
@@ -909,7 +905,7 @@ La Haute école pédagogique cherche d’autres sources de financement.
 Art. 50 *
 Reddition des comptes *
 1
-La reddition des comptes de la Haute école pédagogique répond à des standards établis.
+La reddition des comptes de la Haute école pédagogique répond à des stan dards établis.
 
 17
 
@@ -997,19 +993,19 @@ spécialisées à partir de 2005 (AHES)1). *
 6
 
 Le Conseil-exécutif règle les taxes par voie d’ordonnance. Il peut déléguer
-partiellement ou totalement cette compétence à la Direction de l’instruction publique. *
+partiellement ou totalement cette compétence à la Direction de l’instruction publique et de la culture. *
 Art. 54
 Taxes pour la formation continue du corps enseignant
 1
 La Haute école pédagogique prélève auprès des participants et des participantes des taxes pour les cours de formation continue qu’elle organise.
 2
 
-Les taxes d’études ou de cours ainsi que les taxes d’examens couvrent l’ensemble des coûts, déduction faite d’éventuelles contributions du canton ou de
+Les taxes d’études ou de cours ainsi que les taxes d’examens couvrent l’en semble des coûts, déduction faite d’éventuelles contributions du canton ou de
 tiers.
 3
 
 Le Conseil-exécutif règle les taxes par voie d’ordonnance. Il peut déléguer
-partiellement ou totalement cette compétence à la Direction de l’instruction publique ou au conseil de l’école. *
+partiellement ou totalement cette compétence à la Direction de l’instruction publique et de la culture ou au conseil de l’école. *
 Art. 55
 
 Emoluments pour les prestations de services fournies à des tiers
@@ -1025,7 +1021,7 @@ cours de formation continue dispensés à des tiers couvrent l’ensemble des
 coûts.
 3
 
-Le Conseil-exécutif règle les émoluments par voie d’ordonnance. Il peut déléguer partiellement ou totalement cette compétence à la Direction de l’instruction publique ou au conseil de l’école. *
+Le Conseil-exécutif règle les émoluments par voie d’ordonnance. Il peut déléguer partiellement ou totalement cette compétence à la Direction de l’instruction publique et de la culture ou au conseil de l’école. *
 1)
 
 RSB 439.21
@@ -1040,7 +1036,7 @@ La Haute école pédagogique prélève des taxes auprès des auditeurs et auditr
 2
 
 Le Conseil-exécutif règle les taxes par voie d’ordonnance. Il peut déléguer
-partiellement ou totalement cette compétence à la Direction de l’instruction publique.
+partiellement ou totalement cette compétence à la Direction de l’instruction publique et de la culture. *
 Art. 56
 
 Emoluments pour les prestations de services fournies dans le domaine des médias didactiques
@@ -1056,7 +1052,7 @@ faite d’éventuelles contributions du canton ou de tiers.
 Le Conseil-exécutif règle les émoluments par voie d’ordonnance. Il peut
 exempter certaines catégories de destinataires du versement des émoluments.
 Il peut déléguer partiellement ou totalement cette compétence à la Direction de
-l’instruction publique ou au conseil de l’école. *
+l’instruction publique et de la culture ou au conseil de l’école. *
 Art. 57
 Taxe pour les institutions sociales et culturelles
 1
@@ -1094,9 +1090,10 @@ Il appartient au recteur ou à la rectrice d’accepter ces legs et fondations. 
 
 3
 
-La Direction de l’instruction publique peut, sur proposition du recteur ou de la
-rectrice, joindre à d’autres legs ou fondations non autonomes ayant respectivement une affectation ou un but semblables les legs ou les fondations non autonomes qui n’ont plus d’objet ou dont le but ne peut plus être convenablement
-poursuivi. *
+La Direction de l’instruction publique et de la culture peut, sur proposition du
+recteur ou de la rectrice, joindre à d’autres legs ou fondations non autonomes
+ayant respectivement une affectation ou un but semblables les legs ou les fondations non autonomes qui n’ont plus d’objet ou dont le but ne peut plus être
+convenablement poursuivi. *
 4
 
 Elle peut, sur proposition du recteur ou de la rectrice, modifier ou compléter
@@ -1130,7 +1127,7 @@ c* …
 d * arrête la subvention cantonale annuelle accordée à la Haute école pédagogique.
 2
 Il peut déléguer par voie d’ordonnance la compétence visée à l’alinéa 1, lettre
-d à la Direction de l’instruction publique. *
+d à la Direction de l’instruction publique et de la culture. *
 3
 
 Il accomplit les autres tâches qui lui sont assignées par la législation sur la
@@ -1160,14 +1157,15 @@ l’engagement et la prévoyance professionnelle des collaborateurs et collabora
 l’indemnisation des membres du conseil de l’école.
 
 Art. 62
-Direction de l’instruction publique
+Direction de l’instruction publique et de la culture *
 1
-La Direction de l’instruction publique exerce la surveillance directe sur la
-Haute école pédagogique. La Haute école pédagogique est tenue de renseigner la Direction de l’instruction publique, de lui donner accès aux dossiers ainsi qu’aux installations et de la soutenir dans tous les domaines pour autant que
-ces mesures soient nécessaires à l’exercice de la surveillance. *
+La Direction de l’instruction publique et de la culture exerce la surveillance directe sur la Haute école pédagogique. La Haute école pédagogique est tenue
+de renseigner la Direction de l’instruction publique et de la culture, de lui donner accès aux dossiers ainsi qu’aux installations et de la soutenir dans tous les
+domaines pour autant que ces mesures soient nécessaires à l’exercice de la
+surveillance. *
 2
 
-La Direction de l’instruction publique *
+La Direction de l’instruction publique et de la culture *
 
 a
 b
@@ -1189,7 +1187,6 @@ Procédure
 1
 La loi du 23 mai 1989 sur la procédure et la juridiction administratives (LPJA) 1)
 est applicable si la présente loi ne fixe pas de dispositions particulières.
-
 1)
 
 RSB 155.21
@@ -1201,9 +1198,9 @@ RSB 155.21
 Art. 64
 Voies de droit
 1
-Recours peut être formé auprès de la Direction de l’instruction publique
-contre les décisions émanant du conseil de l’école, de la direction de l’école ou
-du recteur ou de la rectrice. L’alinéa 4 est réservé. *
+Recours peut être formé auprès de la Direction de l’instruction publique et de
+la culture contre les décisions émanant du conseil de l’école, de la direction de
+l’école ou du recteur ou de la rectrice. L’alinéa 4 est réservé. *
 2
 
 Recours peut être formé auprès de la commission de recours de la Haute
@@ -1270,8 +1267,7 @@ du canton.
 3
 
 Le Conseil-exécutif est seul compétent pour décider des aides financières,
-sous réserve des compétences dévolues à la Direction de l’instruction publique
-en matière d’autorisation de dépenses.
+sous réserve des compétences dévolues à la Direction de l’instruction publique et de la culture en matière d’autorisation de dépenses. *
 Art. 69
 Tâches
 1
@@ -1294,7 +1290,7 @@ L’accord sur les prestations est conclu entre l’institution affiliée et la 
 
 1)
 
-Il est approuvé par la Direction de l’instruction publique.
+Il est approuvé par la Direction de l’instruction publique et de la culture. *
 
 N'est plus valable; actuellement AGC du 23.11.2004 concernant l'adhésion du canton de Berne
 à l'Accord intercantonal du 12 juin 2003 sur les hautes écoles spécialisées (AHES); RSB 439.21
@@ -1307,8 +1303,9 @@ N'est plus valable; actuellement AGC du 23.11.2004 concernant l'adhésion du can
 
 L’institution affiliée de formation du corps enseignant élabore un rapport de
 gestion annuel à l’intention de la Haute école pédagogique et de la Direction de
-l’instruction publique, et fait état périodiquement de la mise en oeuvre de l’accord sur les prestations et de son appréciation quant aux risques financiers
-pour le canton.
+l’instruction publique et de la culture, et fait état périodiquement de la mise en
+oeuvre de l’accord sur les prestations et de son appréciation quant aux risques
+financiers pour le canton. *
 Art. 71
 Dispositions applicables
 1
@@ -1328,7 +1325,7 @@ règlements concernant la Haute école pédagogique dans son ensemble,
 règlements d’études,
 charte,
 mandat de prestations du Conseil-exécutif, à l’exception du mandat de
-prestations de la Direction de l’instruction publique apportant des précisions.
+prestations de la Direction de l’instruction publique et de la culture apportant des précisions.
 
 Art. 72
 Rectrice ou recteur
@@ -1453,11 +1450,11 @@ Les actes législatifs suivants sont modifiés:
 
 Loi du 19 mars 1992 sur l’école obligatoire (LEO):1)
 Loi du 5 septembre 1996 sur l’Université (LUni):2)
-Loi du 7 février 1954 sur l’Université: 3)
+Loi du 7 février 1954 sur l’Université:3)
 Loi du 19 juin 2003 sur la Haute école spécialisée bernoise (LHESB): 4)
 Loi du 23 novembre 2000 concernant l’adhésion du canton de Berne au
 concordat intercantonal créant une Haute Ecole Pédagogique commune
-aux cantons de Berne, Jura et Neuchâtel (HEP-BEJUNE): 5)
+aux cantons de Berne, Jura et Neuchâtel (HEP-BEJUNE):5)
 RSB 432.210
 RSB 436.11
 Abrogée par la modification du 3.6.2010 de la loi du 5. 9. 1996 sur l 'Université (LUni); RSB
@@ -1662,8 +1659,8 @@ modifié
 modifié
 abrogé
 abrogé
-titre modifié
 modifié
+titre modifié
 introduit
 modifié
 titre modifié
@@ -1902,10 +1899,10 @@ modifié
 modifié
 titre modifié
 modifié
-titre modifié
 modifié
 titre modifié
 modifié
+titre modifié
 introduit
 introduit
 introduit
@@ -1987,6 +1984,26 @@ Décision
 21.01.2015
 21.01.2015
 07.06.2017
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
 
 30
 Entrée en vigueur
@@ -2005,6 +2022,26 @@ Entrée en vigueur
 01.08.2015
 01.08.2015
 01.02.2018
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
 
 Elément
 
@@ -2027,6 +2064,26 @@ Art. 64 al. 2
 Art. 64 al. 4
 Art. 71 al. 2, a
 Art. 27 al. 1
+Art. 36 al. 4
+Art. 46 al. 4
+Art. 47 al. 1
+Art. 48 al. 1
+Art. 53 al. 6
+Art. 54 al. 3
+Art. 55 al. 3
+Art. 55a al. 2
+Art. 56 al. 3
+Art. 59 al. 3
+Art. 59 al. 4
+Art. 61 al. 2
+Art. 62
+Art. 62 al. 1
+Art. 62 al. 2
+Art. 64 al. 1
+Art. 68 al. 3
+Art. 70 al. 3
+Art. 70 al. 4
+Art. 71 al. 2, d
 
 introduit
 introduit
@@ -2041,6 +2098,26 @@ introduit
 modifié
 modifié
 introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 
@@ -2059,6 +2136,26 @@ modifié
 15-46
 15-46
 17-059
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
 
 31
 
@@ -2097,6 +2194,7 @@ Art. 30 al. 2, b
 Art. 31a
 Art. 36 al. 1
 Art. 36 al. 3
+Art. 36 al. 4
 Art. 37 al. 1, b
 Art. 37 al. 1, c
 Art. 37 al. 1, f
@@ -2109,7 +2207,6 @@ Art. 37 al. 1, m
 Art. 37 al. 1, n
 Art. 37 al. 1, o
 Art. 37 al. 1, q
-Art. 39 al. 1, e
 
 08.09.2004
 03.06.2010
@@ -2139,6 +2236,7 @@ Art. 39 al. 1, e
 03.06.2010
 03.06.2010
 03.06.2010
+22.04.2020
 03.06.2010
 03.06.2010
 03.06.2010
@@ -2151,7 +2249,6 @@ Art. 39 al. 1, e
 03.06.2010
 02.04.2008
 02.04.2008
-03.06.2010
 
 Entrée en vigueur
 01.09.2005
@@ -2182,6 +2279,7 @@ Entrée en vigueur
 01.08.2011
 01.08.2011
 01.08.2011
+01.07.2020
 01.01.2014
 01.08.2011
 01.01.2014
@@ -2194,7 +2292,6 @@ Entrée en vigueur
 01.01.2014
 01.01.2009
 01.01.2009
-01.01.2014
 
 Modification
 
@@ -2236,9 +2333,9 @@ modifié
 modifié
 modifié
 modifié
-abrogé
-abrogé
 modifié
+abrogé
+abrogé
 modifié
 modifié
 
@@ -2270,6 +2367,7 @@ modifié
 11-11 | 11-52
 11-11 | 11-52
 11-11 | 11-52
+20-038
 11-11 | 13-93
 11-11 | 11-52
 11-11 | 13-93
@@ -2282,7 +2380,6 @@ modifié
 11-11 | 13-93
 08-108
 08-108
-11-11 | 13-93
 
 436.91
 
@@ -2292,6 +2389,7 @@ Elément
 
 Décision
 
+Art. 39 al. 1, e
 Art. 39 al. 1, f
 Art. 39 al. 1, i
 Art. 39 al. 1, k
@@ -2307,9 +2405,12 @@ Art. 45 al. 4
 Art. 45 al. 5
 Art. 46
 Art. 46
+Art. 46 al. 4
 Art. 47
+Art. 47 al. 1
 Art. 48
 Art. 48
+Art. 48 al. 1
 Art. 49
 Art. 49
 Art. 50
@@ -2321,22 +2422,19 @@ Art. 53 al. 2
 Art. 53 al. 3
 Art. 53 al. 5
 Art. 53 al. 6
+Art. 53 al. 6
+Art. 54 al. 3
 Art. 54 al. 3
 Art. 55 al. 3
+Art. 55 al. 3
 Art. 55a
+Art. 55a al. 2
+Art. 56 al. 3
 Art. 56 al. 3
 Art. 58
 Art. 59 al. 1
-Art. 59 al. 2
-Art. 59 al. 3
-Art. 59 al. 4
-Art. 60 al. 1
-Art. 60 al. 2
-Art. 60 al. 3
-Art. 61 al. 1, a
-Art. 61 al. 1, c
-Art. 61 al. 1, d
 
+03.06.2010
 02.04.2008
 02.04.2008
 03.06.2010
@@ -2352,9 +2450,12 @@ Art. 61 al. 1, d
 03.06.2010
 03.06.2010
 03.06.2010
+22.04.2020
+03.06.2010
+22.04.2020
 03.06.2010
 03.06.2010
-03.06.2010
+22.04.2020
 03.06.2010
 03.06.2010
 03.06.2010
@@ -2366,23 +2467,20 @@ Art. 61 al. 1, d
 27.03.2007
 03.06.2010
 03.06.2010
+22.04.2020
 03.06.2010
+22.04.2020
 03.06.2010
+22.04.2020
 03.06.2010
+22.04.2020
 03.06.2010
-03.06.2010
-03.06.2010
-03.06.2010
-03.06.2010
-03.06.2010
-03.06.2010
-03.06.2010
-03.06.2010
-03.06.2010
+22.04.2020
 03.06.2010
 03.06.2010
 
 Entrée en vigueur
+01.01.2014
 01.01.2009
 01.01.2009
 01.08.2011
@@ -2398,9 +2496,12 @@ Entrée en vigueur
 01.01.2014
 01.01.2014
 01.01.2014
+01.07.2020
+01.01.2014
+01.07.2020
 01.01.2014
 01.01.2014
-01.01.2014
+01.07.2020
 01.01.2014
 01.01.2014
 01.01.2014
@@ -2412,20 +2513,16 @@ Entrée en vigueur
 01.08.2008
 01.08.2011
 01.08.2011
+01.07.2020
 01.08.2011
+01.07.2020
 01.08.2011
+01.07.2020
 01.08.2011
+01.07.2020
 01.08.2011
+01.07.2020
 01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.08.2011
-01.08.2011
-01.08.2011
-01.02.2011
-01.02.2011
 01.01.2014
 
 Modification
@@ -2436,6 +2533,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 introduit
 introduit
 modifié
@@ -2449,11 +2547,14 @@ modifié
 titre modifié
 modifié
 modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
 titre modifié
 modifié
 titre modifié
-modifié
-titre modifié
 introduit
 introduit
 introduit
@@ -2463,20 +2564,17 @@ modifié
 introduit
 modifié
 modifié
-introduit
 modifié
-abrogé
 modifié
 modifié
 introduit
-introduit
 modifié
-introduit
-introduit
-abrogé
+modifié
+modifié
 abrogé
 modifié
 
+11-11 | 13-93
 08-108
 08-108
 11-11 | 11-52
@@ -2492,9 +2590,12 @@ modifié
 11-11 | 13-93
 11-11 | 13-93
 11-11 | 13-93
+20-038
+11-11 | 13-93
+20-038
 11-11 | 13-93
 11-11 | 13-93
-11-11 | 13-93
+20-038
 11-11 | 13-93
 11-11 | 13-93
 11-11 | 13-93
@@ -2506,20 +2607,16 @@ modifié
 08-7
 11-11 | 11-52
 11-11 | 11-52
+20-038
 11-11 | 11-52
+20-038
 11-11 | 11-52
+20-038
 11-11 | 11-52
+20-038
 11-11 | 11-52
+20-038
 11-11 | 13-93
-11-11 | 13-93
-11-11 | 13-93
-11-11 | 13-93
-11-11 | 13-93
-11-11 | 11-52
-11-11 | 11-52
-11-11 | 11-52
-11-11
-11-11
 11-11 | 13-93
 
 33
@@ -2530,68 +2627,148 @@ Elément
 
 Décision
 
+Art. 59 al. 2
+Art. 59 al. 3
+Art. 59 al. 3
+Art. 59 al. 4
+Art. 59 al. 4
+Art. 60 al. 1
+Art. 60 al. 2
+Art. 60 al. 3
+Art. 61 al. 1, a
+Art. 61 al. 1, c
+Art. 61 al. 1, d
+Art. 61 al. 2
 Art. 61 al. 2
 Art. 61 al. 4
 Art. 61a
+Art. 62
+Art. 62 al. 1
 Art. 62 al. 1
 Art. 62 al. 2
+Art. 62 al. 2
+Art. 64 al. 1
 Art. 64 al. 1
 Art. 64 al. 2
 Art. 64 al. 3
 Art. 64 al. 4
 Art. 66
+Art. 68 al. 3
+Art. 70 al. 3
+Art. 70 al. 4
 Art. 71 al. 1
 Art. 71 al. 2, a
 Art. 71 al. 2, a
 Art. 71 al. 2, b
 Art. 71 al. 2, d
+Art. 71 al. 2, d
 
 03.06.2010
 03.06.2010
+22.04.2020
+03.06.2010
+22.04.2020
 03.06.2010
 03.06.2010
 03.06.2010
+03.06.2010
+03.06.2010
+03.06.2010
+03.06.2010
+22.04.2020
+03.06.2010
+03.06.2010
+22.04.2020
+03.06.2010
+22.04.2020
+03.06.2010
+22.04.2020
 21.01.2015
+22.04.2020
 21.01.2015
 10.04.2008
 21.01.2015
 03.06.2010
+22.04.2020
+22.04.2020
+22.04.2020
 03.06.2010
 03.06.2010
 21.01.2015
 03.06.2010
 03.06.2010
+22.04.2020
 
 Entrée en vigueur
 01.01.2014
 01.01.2014
+01.07.2020
 01.01.2014
+01.07.2020
 01.08.2011
 01.08.2011
+01.08.2011
+01.02.2011
+01.02.2011
+01.01.2014
+01.01.2014
+01.07.2020
+01.01.2014
+01.01.2014
+01.07.2020
+01.08.2011
+01.07.2020
+01.08.2011
+01.07.2020
 01.08.2015
+01.07.2020
 01.08.2015
 01.01.2009
 01.08.2015
 01.08.2011
+01.07.2020
+01.07.2020
+01.07.2020
 01.08.2011
 01.08.2011
 01.08.2015
 01.08.2011
 01.08.2011
+01.07.2020
 
 Modification
 
 Référence ROB
 
 modifié
+introduit
+modifié
+introduit
+modifié
+modifié
+introduit
+introduit
+abrogé
+abrogé
+modifié
+modifié
+modifié
 abrogé
 introduit
+titre modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
 modifié
 introduit
 modifié
 modifié
 modifié
-introduit
+modifié
 modifié
 modifié
 modifié
@@ -2601,16 +2778,36 @@ modifié
 
 11-11 | 13-93
 11-11 | 13-93
+20-038
 11-11 | 13-93
+20-038
 11-11 | 11-52
 11-11 | 11-52
+11-11 | 11-52
+11-11
+11-11
+11-11 | 13-93
+11-11 | 13-93
+20-038
+11-11 | 13-93
+11-11 | 13-93
+20-038
+11-11 | 11-52
+20-038
+11-11 | 11-52
+20-038
 15-46
+20-038
 15-46
 08-109
 15-46
 11-11 | 11-52
+20-038
+20-038
+20-038
 11-11 | 11-52
 11-11 | 11-52
 15-46
 11-11 | 11-52
 11-11 | 11-52
+20-038
