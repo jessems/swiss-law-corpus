@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "420.111"
 title: "Energieverordnung"
 lang: "de"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/84890/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/189032/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17204"
 format: "pdf-layout"
 ---
@@ -21,13 +21,13 @@ beschliesst:
 
 # I. Organisation
 
-###### § 1 Departement und Energiefachstelle
+###### § 1[^3] Departement und Energiefachstelle
 
-<sup>1</sup> Das Baudepartement ist das zuständige Departement gemäss § 3 des Gesetzes.
+<sup>1</sup> Das Umweltdepartement ist das zuständige Departement gemäss § 3 des Gesetzes.
 
 <sup>2</sup> Das Departement reicht die Gesuche um Globalbeiträge beim Bundesamt ein. Es erstattet dem Regierungsrat und dem Bundesamt jährlich Bericht über die Verwendung der Fördergelder und der vom Bund zur Verfügung gestellten Globalbeiträge.
 
-<sup>3</sup> Das Hochbauamt führt die Energiefachstelle.
+<sup>3</sup> Das Amt für Umwelt und Energie führt die Energiefachstelle.
 
 # II. Allgemeine Bestimmungen
 
@@ -250,7 +250,7 @@ Grossverbraucher, die Zielvereinbarungen gemäss § 9 des Gesetzes abschliessen 
 
 # V. Fördermassnahmen
 
-###### § 30[^3] Grundsatz
+###### § 30[^4] Grundsatz
 
 <sup>1</sup> Auf Förderbeiträge nach dieser Verordnung besteht kein Rechtsanspruch.
 
@@ -260,7 +260,7 @@ Grossverbraucher, die Zielvereinbarungen gemäss § 9 des Gesetzes abschliessen 
 
 <sup>4</sup> Öffentliche Bauten von Bund und Kanton sind nicht förderbeitragsberechtigt.
 
-###### § 31[^4] Beitragsgesuch
+###### § 31[^5] Beitragsgesuch
 
 <sup>1</sup> Gesuche sind vor Baubeginn eines Vorhabens zusammen mit den notwendigen Unterlagen der Energiefachstelle einzureichen. Auf Gesuche, welche erst später eingereicht werden, wird nicht eingetreten.
 
@@ -270,15 +270,15 @@ Grossverbraucher, die Zielvereinbarungen gemäss § 9 des Gesetzes abschliessen 
 
 <sup>4</sup> Der Regierungsrat kann die Gesuchsprüfung Dritten übertragen.
 
-###### § 32[^5] Beitragsberechtigung – a) Gebäudehülle und erneuerbare Energien
+###### § 32[^6] Beitragsberechtigung – a) Gebäudehülle und erneuerbare Energien
 
 Beitragsberechtigt sind Sanierungen mit Einzelmassnahmen (HFM 2015, M-01 bis M-08) sowie umfassende Gesamtsanierungen ohne Etappierung (HFM 2015, M-12) gemäss Anhang 11.
 
-###### § 33[^6] b) Energieberatung
+###### § 33[^7] b) Energieberatung
 
 Der Kanton fördert die energetische Gebäudeanalyse (Vor-Ort-Energieberatung) mit einem Pauschalbeitrag gemäss Anhang 12.
 
-###### § 34[^7] Beitragsbedingungen
+###### § 34[^8] Beitragsbedingungen
 
 <sup>1</sup> Förderberechtigt sind Gebäude, welche vor dem 1. Januar 2000 rechtskräftig bewilligt worden sind.
 
@@ -288,11 +288,11 @@ Der Kanton fördert die energetische Gebäudeanalyse (Vor-Ort-Energieberatung) m
 
 # VI. Schlussbestimmungen
 
-###### § 35 Private Kontrolle
+###### § 35[^9] Private Kontrolle
 
 <sup>1</sup> Für den Beizug von Privaten zur Kontrolle der baulichen Anforderungen an eine sparsame und rationelle Energienutzung gilt die Interkantonale Vereinbarung vom 16. Februar 2010 über den Vollzug der privaten Kontrolle im Energiebereich.
 
-<sup>2</sup> Das Baudepartement bestellt die Vertretung des Kantons in der Steuerungskommission und nimmt alle innerkantonalen Aufgaben im Zusammenhang mit dieser Vereinbarung wahr.
+<sup>2</sup> Das Umweltdepartement bestellt die Vertretung des Kantons in der Steuerungskommission und nimmt alle innerkantonalen Aufgaben im Zusammenhang mit dieser Vereinbarung wahr.
 
 ###### § 36 Übergangsbestimmung
 
@@ -300,13 +300,13 @@ Der Nachweis über den Wärmeschutz von Gebäuden (§ 7) kann bei Baueingaben, d
 
 ###### § 37 Aufhebung bisherigen Rechts
 
-Die Vollzugsverordnung zur Verordnung über das Energiesparen bei Bauten und Anlagen vom 1. April 2003[^8] wird aufgehoben.
+Die Vollzugsverordnung zur Verordnung über das Energiesparen bei Bauten und Anlagen vom 1. April 2003[^10] wird aufgehoben.
 
 ###### § 38 Inkrafttreten
 
 <sup>1</sup> Diese Verordnung wird mit den Anhängen im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Sie tritt am 1. April 2010 in Kraft.[^9]
+<sup>2</sup> Sie tritt am 1. April 2010 in Kraft.[^11]
 
 # Anhang 1
 
@@ -319,7 +319,8 @@ Als massgebenden Stand der Technik gelten:
 | SIA-Norm 380/1 | Thermische Energie im Hochbau | Ausgabe 2009 |
 | SIA-Norm 382/1 | Lüftungs- und Klimaanlagen – Allgemeine Grundlagen und Anforderungen | Ausgabe 2007 |
 | SIA-Norm 384/1 | Heizungsanlagen in Gebäuden – Grundlagen und Anforderungen | Ausgabe 2009 |
-| SIA-Norm 384.201 | Heizungsanlagen in Gebäuden – Verfahren zur Berechnung der Norm-Heizlast | Ausgabe 2003 |
+| SIA-Norm 384.201 | Heizungsanlagen in Gebäuden – Verfahren zur Berechnung der Norm- | Ausgabe 2003 |
+|  | Heizlast |  |
 | SIA-Merkblatt 2024 | Standard-Nutzungsbedingungen für Energie- und Gebäudetechnik | Ausgabe 2007 |
 | SIA-Merkblatt 2028 | Klimadaten für Bauphysik, Energie- und Gebäudetechnik | Ausgabe 2009 |
 
@@ -508,7 +509,9 @@ UR-Werte für erdverlegte Leitungen gemäss § 19 Abs. 2
 |---|---|
 | 3/4’’ | 1’’ 5/4’’ 1,5’’ 2’’ 2,5’’ 3’’ 4’’ 5’’ 6’’ 7’’ 8’’ |
 
-Für starre Rohre [W/mK] 0,14 0,17 0,18 0,21 0,22 0,25 0,27 0,28 0,31 0,34 0,36 0,37 Für flexible Rohre sowie Doppelrohre [W/mK] 0,16 0,18 0,18 0,24 0,27 0,27 0,28 0,31 0,34 0,36 0,38 0,40
+Für starre Rohre [W/mK] 0,14 0,17 0,18 0,21 0,22 0,25 0,27 0,28 0,31 0,34 0,36 0,37
+
+Für flexible Rohre sowie Doppelrohre [W/mK] 0,16 0,18 0,18 0,24 0,27 0,27 0,28 0,31 0,34 0,36 0,38 0,40
 
 # Anhang 10
 
@@ -518,7 +521,7 @@ Dämmstärken bei Luftkanälen, Rohren und Geräten von Lüftungs- und Klimaanla
 |---|---|---|---|
 | Dämmstärke in mm bei λ > 0,03 W/mK bis λ ≤ 0,05 W/mK | 30 | 60 | 100 |
 
-# Anhang 11[^10]
+# Anhang 11[^12]
 
 Förderbeiträge an Gebäude- und Gebäudetechniksanierungen mit Einzelmassnahmen sowie umfassende Gesamtsanierungen ohne Etappierung gemäss § 32
 
@@ -542,7 +545,7 @@ M-08: Solarkollektoranlage
 
 M-12: Umfassende Gesamtsanierung mit Minergie-Zertifikat (ohne Etappierung)
 
-# Anhang 12[^11]
+# Anhang 12[^13]
 
 Förderbeitrag Energieberatung gemäss § 33
 
@@ -552,14 +555,16 @@ Beitrag an die Energieberatung mit Bericht und Begehung vor Ort
 |---|---|
 | für alle anderen Gebäudekategorien | Fr. 1100.-- |
 
-[^1]: GS 22-94 mit Änderung vom 7. Dezember 2010 (GS 22-128), vom 20. Dezember 2016 (GS 24-94), vom 12. Dezember 2017 (GS 25-14) und vom 3. Juli 2018 (GS 25-27).
+[^1]: GS 22-94 mit Änderung vom 7. Dezember 2010 (GS 22-128), vom 20. Dezember 2016 (GS 24-94), vom 12. Dezember 2017 (GS 25-14), vom 3. Juli 2018 (GS 25-27) und vom 3. Juni 2020 (RRB Anpassung diverser Erlasse aufgrund der Reorganisation des Umweltdepartements, GS 26-7j).
 [^2]: SRSZ 420.100.
-[^3]: Abs. 2, 3 und 4 in der Fassung vom und Abs. 5 aufgehoben am 20. Dezember 2016.
-[^4]: Überschrift, Abs. 2 in der Fassung vom und Abs. 3 neu eingefügt am 20. Dezember 2016, bisheriger Abs. 3 wird zu Abs. 4.
-[^5]: Überschrift und Abs. 1 in der Fassung vom 12. Dezember 2017; Abs. 2 aufgehoben am 3. Juli 2018.
-[^6]: Fassung vom 20. Dezember 2016.
-[^7]: Abs. 1 und 3 in der Fassung vom 20. Dezember 2016; Abs. 2 in der Fassung vom 12. Dezember 2017.
-[^8]: SRSZ 420.111.
-[^9]: Abl 2010 443; Änderungen vom 7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2720), vom 20. Dezember 2016 am 1. Januar 2017 (Abl 2016 3011), vom 12. Dezember 2017 am 1. Januar 2018 (Abl 2017 2852) und vom 3. Juli 2018 am 1. August 2018 (Abl 2018 1619) in Kraft getreten.
-[^10]: Fassung vom 12. Dezember 2017.
-[^11]: Fassung vom 12. Dezember 2017.
+[^3]: Abs. 1 und 3 in der Fassung vom 3. Juni 2020.
+[^4]: Abs. 2, 3 und 4 in der Fassung vom und Abs. 5 aufgehoben am 20. Dezember 2016.
+[^5]: Überschrift, Abs. 2 in der Fassung vom und Abs. 3 neu eingefügt am 20. Dezember 2016, bisheriger Abs. 3 wird zu Abs. 4.
+[^6]: Überschrift und Abs. 1 in der Fassung vom 12. Dezember 2017; Abs. 2 aufgehoben am 3. Juli 2018.
+[^7]: Fassung vom 20. Dezember 2016.
+[^8]: Abs. 1 und 3 in der Fassung vom 20. Dezember 2016; Abs. 2 in der Fassung vom 12. Dezember 2017.
+[^9]: Abs. 2 in der Fassung vom 3. Juni 2020.
+[^10]: SRSZ 420.111.
+[^11]: Abl 2010 443; Änderungen vom 7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2720), vom 20. Dezember 2016 am 1. Januar 2017 (Abl 2016 3011), vom 12. Dezember 2017 am 1. Januar 2018 (Abl 2017 2852), vom 3. Juli 2018 am 1. August 2018 (Abl 2018 1619) und vom 3. Juni 2020 am 1. Juli 2020 (Abl 2020 1478) in Kraft getreten.
+[^12]: Fassung vom 12. Dezember 2017.
+[^13]: Fassung vom 12. Dezember 2017.
