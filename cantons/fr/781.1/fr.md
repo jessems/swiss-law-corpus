@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "781.1"
 title: "Gesetz zur Ausführung der Bundesgesetzgebung über den Strassenverkehr"
 lang: "fr"
-version: "2014-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/781.1/versions/6408/show_as_json"
+version: "2020-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/781.1/versions/6448/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5400"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi d'application de la législation fédérale sur la circulation routière
 
 (LALCR)
 
-du 12.11.1981 (version entrée en vigueur le 01.01.2014)
+du 12.11.1981 (version entrée en vigueur le 01.07.2020)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -157,7 +157,7 @@ Décrète:
 
 ###### Art. 18 Compétence du préfet
 
-<sup>1</sup> Les infractions prévues aux articles 90 al. 1, 91 al. 3, 92 al. 1, 93 al. 2, 96 al. 1, 98 et 99 LCR ainsi que les infractions aux ordonnances du Conseil fédéral sont dévolues à la connaissance du préfet.
+<sup>1</sup> Les infractions prévues aux articles 90 al. 1, 91 al. 1 let. c, 92 al. 1, 93 al. 2, 96 al. 1, 98 et 99 LCR ainsi que les infractions aux ordonnances du Conseil fédéral sont dévolues à la connaissance du préfet.
 
 <sup>2</sup> En cas de doute sur la gravité d'une violation des règles de la circulation (art. 90 LCR), le préfet transmet le dossier au Ministère public, qui statue sur la compétence.
 
@@ -280,6 +280,7 @@ BL/AGS 1981 f 279 / d 279
 | 31.05.2010 | Art. 22 | modifié | 01.01.2011 | 2010_066 |
 | 31.05.2010 | Art. 23 | modifié | 01.01.2011 | 2010_066 |
 | 11.09.2013 | Art. 18 | modifié | 01.01.2014 | 2013_070 |
+| 16.10.2019 | Art. 18 al. 1 | modifié | 01.07.2020 | 2019_082 |
 
 # Tableau des modifications – Par article
 
@@ -327,6 +328,7 @@ BL/AGS 1981 f 279 / d 279
 | Art. 18 | modifié | 14.11.2002 | 01.01.2005 | 2002_120 |
 | Art. 18 | modifié | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Art. 18 | modifié | 11.09.2013 | 01.01.2014 | 2013_070 |
+| Art. 18 al. 1 | modifié | 16.10.2019 | 01.07.2020 | 2019_082 |
 | Art. 19 | modifié | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Art. 21 | modifié | 18.09.1997 | 01.12.1998 | BL/AGS 1997 f 376 / d 383 |
 | Art. 21 | modifié | 17.02.1998 | 01.01.1999 | BL/AGS 1998 f 103 / d 105 |
