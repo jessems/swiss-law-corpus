@@ -3,173 +3,110 @@ jurisdiction: "BS"
 number: "568.400"
 title: "Verordnung über explosionsgefährliche Stoffe"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/187189/de"
+version: "2020-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/568.400/versions/4953/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3703"
-format: "pdf"
+format: "lexwork"
 ---
 
 568.400
 
-Sprengstoffverordnung
+Verordnung über explosionsgefährliche Stoffe[^1]
 
-Verordnung über explosionsgefährliche Stoffe
 (Kantonale Sprengstoffverordnung)
 
-1)
+Vom 13. Oktober 1981 (Stand 1. Juli 2020)
 
-Vom 13. Oktober 1981 (Stand 1. Januar 2009)
 Der Regierungsrat des Kantons Basel-Stadt,
-in Ausführung von Art. 42 des Bundesgesetzes vom 25. März 1977 über explosionsgefährliche
-Stoffe (Sprengstoffgesetz, SprstG) 2) und der Verordnung vom 26. März 1980 über explosionsgefährliche Stoffe (Sprengstoffverordnung, SprstV) 3),
+
+in Ausführung von Art. 42 des Bundesgesetzes vom 25. März 1977 über explosionsgefährliche Stoffe (Sprengstoffgesetz, SprstG) [^2] und der Verordnung vom 26. März 1980 über explosionsgefährliche Stoffe (Sprengstoffverordnung, SprstV) [^3],
+
 erlässt folgende Verordnung:
-§ 1 4)
 
-Vollzugsbehörde
+###### § 1 \* Vollzugsbehörde
 
-Der Vollzug der Bundesgesetzgebung über explosionsgefährliche Stoffe wird, soweit er dem Kanton
-obliegt und nicht andere Vollzugsorgane bestimmt werden, dem Justiz- und Sicherheitsdepartement
-übertragen.
-1
+<sup>1</sup> Der Vollzug der Bundesgesetzgebung über explosionsgefährliche Stoffe wird, soweit er dem Kanton obliegt und nicht andere Vollzugsorgane bestimmt werden, dem Justiz- und Sicherheitsdepartement übertragen.
 
-§ 2
-1
+###### § 2 Zuständigkeit der Kantonspolizei
 
-Die Kantonspolizei ist insbesondere zuständig für
-a)
-die Erteilung und den Widerruf von Erwerbsscheinen zum Kauf von Sprengmitteln und pyrotechnischen Gegenständen (Art. 12 des Sprengstoffgesetzes, Art. 20 und 21 der Sprengstoffverordnung),
-b) die Ausstellung der Bescheinigungen (Art. 29 Abs. 2 der Sprengstoffverordnung) an Bewerber für Sprengstoffausweise,
-c)
-den Entzug von Sprengausweisen (Art. 30 Abs. 3 der Sprengstoffverordnung),
-d) die Erteilung und den Entzug von Bewilligungen zum Handel mit Sprengmitteln und Schiesspulver (Art. 10 des Sprengstoffgesetzes, Art. 13 Abs. 4, 17 und 18 der Sprengstoffverordnung),
-e)
-die Überwachung der Herstellung und des Handels von und mit Sprengmitteln, pyrotechnischen Gegenständen und Schiesspulver (Art. 28, 29 und 32 des Sprengstoffgesetzes, Art. 32 und 34 der Sprengstoffverordnung).
+<sup>1</sup> Die Kantonspolizei ist insbesondere zuständig für
 
-§ 3
-1
+- a) die Erteilung und den Widerruf von Erwerbsscheinen zum Kauf von Sprengmitteln und pyrotechnischen Gegenständen (Art. 12 des Sprengstoffgesetzes, Art. 20 und 21 der Sprengstoffverordnung),
+- b) die Ausstellung der Bescheinigungen (Art. 29 Abs. 2 der Sprengstoffverordnung) an Bewerber für Sprengstoffausweise,
+- c) den Entzug von Sprengausweisen (Art. 30 Abs. 3 der Sprengstoffverordnung),
+- d) die Erteilung und den Entzug von Bewilligungen zum Handel mit Sprengmitteln und Schiesspulver (Art. 10 des Sprengstoffgesetzes, Art. 13 Abs. 4, 17 und 18 der Sprengstoffverordnung),
+- e) die Überwachung der Herstellung und des Handels von und mit Sprengmitteln, pyrotechnischen Gegenständen und Schiesspulver (Art. 28, 29 und 32 des Sprengstoffgesetzes, Art. 32 und 34 der Sprengstoffverordnung).
 
-Zuständigkeit der Kantonspolizei
+###### § 3 Zuständigkeit des Feuerwehrinspektorates
 
-Zuständigkeit des Feuerwehrinspektorates
+<sup>1</sup> Das Feuerwehrinspektorat ist insbesondere zuständig für
 
-Das Feuerwehrinspektorat ist insbesondere zuständig für
-a)
-die Erteilung und den Entzug von Bewilligungen zum Handel mit pyrotechnischen Gegenständen zu Vergnügungszwecken (Art. 10 und 44 des Sprengstoffgesetzes, Art. 17 und 18 der
-Sprengstoffverordnung),
-b) die Überwachung der Schutz- und Sicherheitsvorschriften (Art. 17 bis 22 und 54 bis 57 des
-Sprengstoffgesetzes),
-c)
-die Einhaltung der baulichen Vorschriften (Art. 42 bis 48 sowie Anhang 2 bis 9 der Spreng stoffverordnung).
+- a) die Erteilung und den Entzug von Bewilligungen zum Handel mit pyrotechnischen Gegenständen zu Vergnügungszwecken (Art. 10 und 44 des Sprengstoffgesetzes, Art. 17 und 18 der Sprengstoffverordnung),
+- b) die Überwachung der Schutz- und Sicherheitsvorschriften (Art. 17 bis 22 und 54 bis 57 des Sprengstoffgesetzes),
+- c) die Einhaltung der baulichen Vorschriften (Art. 42 bis 48 sowie Anhang 2 bis 9 der Sprengstoffverordnung).
 
-Vor der Erteilung einer Bewilligung zum Handel mit Sprengmitteln und Schiesspulver gemäss § 2 lit.
-d dieser Verordnung hat das Feuerwehrinspektorat zu prüfen, ob die gesetzlichen Bestimmungen zur
-Lagerung solcher Stoffe eingehalten sind.
-2
+<sup>2</sup> Vor der Erteilung einer Bewilligung zum Handel mit Sprengmitteln und Schiesspulver gemäss § 2 lit. d dieser Verordnung hat das Feuerwehrinspektorat zu prüfen, ob die gesetzlichen Bestimmungen zur Lagerung solcher Stoffe eingehalten sind.
 
-1)
-2)
-3)
-4)
+###### § 4 Zuständigkeit des Amtes für Gewerbe, Industrie und Berufsbildung[^4]
 
-Vom Bundesrat genehmigt am 10. 12. 1981.
-SR 941.41.
-SR 941.411.
-§ 1 geändert durch § 3 Ziff. 61 der Zuständigkeitsverordnung vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153. 110).
+<sup>1</sup> Das Amt für Gewerbe, Industrie und Berufsbildung[^5] ist zuständig für die Kontrolle der Massnahmen zum Schutze der Arbeitnehmer (Art. 23 und 34 des Sprengstoffgesetzes).
 
-1
+###### § 5 Historische Anlässe
 
-Sprengstoffverordnung
+<sup>1</sup> Die fachgerechte Verwendung von Schiess- und Schwarzpulver bei historischen Anlässen wie Vogel Gryff, Barbaraschiessen, 1. August ist - unter Vorbehalt von § 66a des Gesetzes betreffend die Kantonspolizei des Kantons Basel-Stadt (Polizeigesetz, PolG) vom 13. November 1996 - erlaubt. \*
 
-§ 4
+###### § 6 Verfahrensvorschriften
 
-568.400
+<sup>1</sup> Wer mit Sprengmitteln, Schiesspulver oder pyrotechnischen Gegenständen für industrielle, technische oder landwirtschaftliche Zwecke handeln will, hat ein schriftliches Gesuch an die Kantonspolizei zu richten, wer mit pyrotechnischen Gegenständen zu Vergnügungszwecken handeln will, an das Feuerwehrinspektorat.
 
-Zuständigkeit des Amtes für Gewerbe, Industrie und Berufsbildung 5)
+<sup>2</sup> Personen mit Wohnsitz im Kanton Basel-Stadt haben Erwerbsscheine für Sprengmittel oder pyrotechnische Gegenstände für technische und industrielle sowie land- und forstwirtschaftliche Zwecke (Art. 20 Abs. 4 der Sprengstoffverordnung) bei der Kantonspolizei zu beantragen. Sie haben sich darüber auszuweisen, dass sie Gewähr für eine gesetzeskonforme und sachgemässe Verwendung dieser Stoffe bieten.
 
-Das Amt für Gewerbe, Industrie und Berufsbildung 6) ist zuständig für die Kontrolle der Massnahmen
-zum Schutze der Arbeitnehmer (Art. 23 und 34 des Sprengstoffgesetzes).
-1
+###### § 7 Rechtsmittel
 
-§ 5
+<sup>1</sup> Die Weiterziehung von Verfügungen der kantonalen Vollzugsbehörden richtet sich nach den Normen des kantonalen Verwaltungsverfahrens und der eidgenössischen Sprengstoffgesetzgebung (Art. 36 Sprengstoffgesetz).
 
-Historische Anlässe
+###### § 8 Gebühren
 
-Die fachgerechte Verwendung von Schiess- und Schwarzpulver bei historischen Anlässen wie Vogel
-Gryff, Barbaraschiessen, 1. August usw. ist – unter Vorbehalt von § 93 des Kantonalen Übertretungsstrafgesetzes vom 15. Juni 1978 – erlaubt.
-1
+<sup>1</sup> Die Gebühren betragen:
 
-§ 6
+- a) Verkaufsbewilligungen:
+- b) Prüfung betreffend Sprengstoffausweise:
+- c) Sprengausweise:
+- d) Erwerbsscheine
+  -  für Grossverbraucher (generelle Bewilligung pro Kalenderjahr):
+  -  für Kleinverbraucher:
+- e) besondere Kontrollen:
 
-Verfahrensvorschriften
+###### § 9 Aufhebung bisherigen Rechts
 
-Wer mit Sprengmitteln, Schiesspulver oder pyrotechnischen Gegenständen für industrielle, technische oder landwirtschaftliche Zwecke handeln will, hat ein schriftliches Gesuch an die Kantonspolizei
-zu richten, wer mit pyrotechnischen Gegenständen zu Vergnügungszwecken handeln will, an das Feuerwehrinspektorat.
-2
-Personen mit Wohnsitz im Kanton Basel-Stadt haben Erwerbsscheine für Sprengmittel oder pyrotechnische Gegenstände für technische und industrielle sowie land- und forstwirtschaftliche Zwecke
-(Art. 20 Abs. 4 der Sprengstoffverordnung) bei der Kantonspolizei zu beantragen. Sie haben sich darüber auszuweisen, dass sie Gewähr für eine gesetzeskonforme und sachgemässe Verwendung dieser
-Stoffe bieten.
-1
+<sup>1</sup> ...[^6]
 
-§ 7
+###### § 10 Inkrafttreten
 
-Rechtsmittel
+<sup>1</sup> Diese Verordnung ist zu publizieren; sie wird mit der Genehmigung durch den Bundesrat wirksam.[^7]
 
-Die Weiterziehung von Verfügungen der kantonalen Vollzugsbehörden richtet sich nach den Normen
-des kantonalen Verwaltungsverfahrens und der eidgenössischen Sprengstoffgesetzgebung (Art. 36
-Sprengstoffgesetz).
-1
+KB 19.12.1981
 
-§ 8
-1
+# Änderungstabelle - Nach Beschluss
 
-Gebühren
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 13.10.1981 | 10.12.1981 | Erlass | Erstfassung | KB 19.12.1981 |
+| 09.12.2008 | 01.01.2009 | § 1 | totalrevidiert | - |
+| 05.05.2020 | 01.07.2020 | § 5 Abs. 1 | geändert | KB 09.05.2020 |
 
-Die Gebühren betragen:
-a)
-b)
-c)
-d)
+# Änderungstabelle - Nach Artikel
 
-Verkaufsbewilligungen:
-CHF 20 bis CHF 200
-Prüfung betreffend Sprengstoffausweise:
-CHF 20 bis CHF 200
-Sprengausweise:
-CHF 20
-Erwerbsscheine
-1.
-für Grossverbraucher (generelle Bewilligung pro Kalenderjahr):
-CHF 40
-2.
-für Kleinverbraucher:
-CHF 10
-e)
-besondere Kontrollen:
-CHF 50 bis CHF 200
-§ 9
-1
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 13.10.1981 | 10.12.1981 | Erstfassung | KB 19.12.1981 |
+| § 1 | 09.12.2008 | 01.01.2009 | totalrevidiert | - |
+| § 5 Abs. 1 | 05.05.2020 | 01.07.2020 | geändert | KB 09.05.2020 |
 
-...
-
-Aufhebung bisherigen Rechts
-
-7)
-
-§ 10
-1
-
-5)
-6)
-7)
-8)
-
-Inkrafttreten
-
-Diese Verordnung ist zu publizieren; sie wird mit der Genehmigung durch den Bundesrat wirksam. 8)
-
-§ 4 Titel: Jetzt Amt für Wirtschaft und Arbeit (AWA).
-§ 4: Jetzt Amt für Wirtschaft und Arbeit (AWA).
-§ 9 ist hinfällig und wird hier nicht abgedruckt.
-Vom Bundesrat genehmigt am 10. 12. 1981.
-
-2
+[^1]: Vom Bundesrat genehmigt am 10. 12. 1981.
+[^2]: SR 941.41.
+[^3]: SR 941.411.
+[^4]: § 4 Titel: Jetzt Amt für Wirtschaft und Arbeit (AWA).
+[^5]: § 4: Jetzt Amt für Wirtschaft und Arbeit (AWA).
+[^6]: § 9 ist hinfällig und wird hier nicht abgedruckt.
+[^7]: Vom Bundesrat genehmigt am 10. 12. 1981.
