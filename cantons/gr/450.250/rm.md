@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "450.250"
 title: "Verordnung zum Gesetz über Ausbildungsbeiträge"
 lang: "rm"
-version: "2018-03-01"
-source: "https://www.lexfind.ch/tolv/51338/rm"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/188935/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9744"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinaziun tar la lescha davart las contribuziuns da
 scolaziun (ordinaziun da stipendis, OStip)
-dals 19-06-2007 (versiun dals 01-03-2018)
+dals 19-06-2007 (versiun dals 01-07-2020)
 
 sa basond sin l'art. 45 al. 1 da la constituziun chantunala1) e sin l'art. 23 da la lescha
 davart las contribuziuns da scolaziun (lescha da stipendis, LStip) dals 5 da december
@@ -98,8 +98,8 @@ dà, sche las suandantas premissas èn ademplidas en moda cumulativa: *
 a)
 la persuna en scolaziun ha fatg cun success l'examen d'admissiun per ina scola
 media dal Grischun e frequenta silsuenter ina scola media a l'exteriur u mida
-durant la scolaziun en ina scola media svizra ad ina scola media a l'exteriur;
-en quest connex ston las disposiziuns da promoziun da la scola media svizra
+durant la scolaziun en ina scola media svizra ad ina scola media a l'exteriur; en
+quest connex ston las disposiziuns da promoziun da la scola media svizra
 esser ademplidas;
 b)
 l'attestat da maturitad ester è renconuschì dal post d'admissiun per l'access ad
@@ -207,10 +207,9 @@ Art. 12
 Dunsena ed alloschi
 1
 Ils suandants custs vegnan quintads:
-a)
-ils custs effectivs fin maximalmain 11 300 francs per «dunsena ed alloschi
+a) * ils custs effectivs fin maximalmain 13 100 francs per «dunsena ed alloschi
 ordaifer»; da quels vegnan quintads 5900 francs per la dunsena e
-maximalmain 5400 francs per l'alloschi;
+maximalmain 7200 francs per l'alloschi;
 b)
 3000 francs per «dunsena ed alloschi tar il geniturs cun almain 5 gentars per
 emna ordaifer»;
@@ -293,9 +292,9 @@ Art. 17
 Agen gudogn e gudogn durant las vacanzas
 1
 Dal salari d'emprendista u d'emprendist u d'ina autra indemnisaziun contractuala èn
-libers 1700 francs per onn. Il gudogn brut che surpassa quest import vegn quintà sco
+libers 3600 francs per onn. Il gudogn brut che surpassa quest import vegn quintà sco
 entrada tar la calculaziun dals stipendis. In eventual 13avel salari mensil u ina
-gratificaziun na vegn betg quintà.
+gratificaziun na vegn betg quintà. *
 2
 Tar persunas che han il dretg da survegnir stipendis e che han a disposiziun –
 pervia da lur scolaziun – passa 5 emnas vacanzas per onn e che na survegnan ni in
@@ -490,7 +489,7 @@ Art. 28
 Limita maximala da las entradas
 1
 Ils stipendis dal chantun e da la confederaziun, ils stipendis da terzas persunas e las
-ulteriuras entradas na dastgan betg surpassar 23 000 francs.
+ulteriuras entradas na dastgan betg surpassar 28 000 francs. *
 2
 Sche petentas e sche petents pajan daners da scola e da studi ch'èn pli auts che
 1500 francs, s'augmenta la limita en la dimensiun da la differenza correspundenta.
@@ -707,6 +706,9 @@ Conclus
 06-06-2017
 06-06-2017
 27-02-2018
+02-07-2019
+02-07-2019
+02-07-2019
 
 14
 
@@ -729,6 +731,9 @@ Entrada en vigur
 09-06-2017
 09-06-2017
 01-03-2018
+01-07-2020
+01-07-2020
+01-07-2020
 
 Element
 relasch
@@ -749,6 +754,9 @@ Art. 35 al. 3
 Art. 12 al. 2
 Art. 13 al. 2
 Art. 4 al. 1
+Art. 12 al. 1, a)
+Art. 17 al. 1
+Art. 28 al. 1
 
 Modificaziun
 emprima versiun
@@ -769,11 +777,17 @@ integraziun
 midada
 midada
 midada
+midada
+midada
+midada
 
 Publicaziun en la CUL
 2017-021
 2017-021
 2018-004
+2019-011
+2019-011
+2019-011
 
 450.250
 
@@ -788,10 +802,13 @@ Art. 4 al. 3
 Art. 4a
 Art. 5 al. 3
 Art. 9
+Art. 12 al. 1, a)
 Art. 12 al. 2
 Art. 13 al. 2
+Art. 17 al. 1
 Art. 20 al. 6
 Art. 24 al. 1
+Art. 28 al. 1
 Art. 30
 Art. 32
 Art. 35 al. 1
@@ -808,10 +825,13 @@ Conclus
 20-10-2008
 20-10-2008
 25-06-2013
+02-07-2019
 06-06-2017
 06-06-2017
+02-07-2019
 25-06-2013
 25-06-2013
+02-07-2019
 20-10-2008
 11-12-2012
 25-06-2013
@@ -828,10 +848,13 @@ Entrada en vigur
 01-01-2009
 01-01-2009
 01-08-2013
+01-07-2020
 09-06-2017
 09-06-2017
+01-07-2020
 01-08-2013
 01-08-2013
+01-07-2020
 01-01-2009
 01-01-2013
 01-08-2013
@@ -850,7 +873,10 @@ midada
 revisiun totala
 midada
 midada
+midada
+midada
 integraziun
+midada
 midada
 revisiun totala
 revisiun totala
@@ -860,8 +886,11 @@ integraziun
 
 Publicaziun en la CUL
 2018-004
+2019-011
 2017-021
 2017-021
+2019-011
+2019-011
 -
 
 15
