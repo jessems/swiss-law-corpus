@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "952.1"
 title: "Gesetz über die öffentlichen Gaststätten"
 lang: "de"
-version: "2017-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/952.1/versions/6338/show_as_json"
+version: "2020-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/952.1/versions/7224/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5879"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die öffentlichen Gaststätten
 
 (ÖGG)
 
-vom 24.09.1991 (Fassung in Kraft getreten am 01.07.2017)
+vom 24.09.1991 (Fassung in Kraft getreten am 01.07.2020)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -158,6 +158,12 @@ beschliesst:
 
 <sup>2</sup> Bei Bedarf erstellt es einen Bericht zuhanden des Amtes und des Oberamtmanns.
 
+###### Art. 10a Amt für den Arbeitsmarkt
+
+<sup>1</sup> Das Amt für den Arbeitsmarkt sorgt mit dem Arbeitsinspektorat und der Arbeitsmarktüberwachung für den Schutz der Arbeitnehmenden und die Bekämpfung der Schwarzarbeit in den öffentlichen Gaststätten.
+
+<sup>2</sup> Es kann in diesem Zusammenhang die Schliessung einer Gaststätte anordnen.
+
 ###### Art. 11 …
 
 ###### Art. 12 Fachprüfungskommission
@@ -194,7 +200,7 @@ beschliesst:
 - C Patent für einen Betrieb ohne Alkohol;
 - D Patent für eine Diskothek oder ein Kabarett;
 - E Zusatzpatent für eine Hotelbar;
-- F Patent für ein Nachtrestaurant;
+- F Patent für durchgehende Restauration;
 - G Patent für einen Betrieb, der einem Lebensmittelgeschäft angegliedert ist;
 - H Sonderpatent;
 - I Patent für einen hotelähnlichen Betrieb;
@@ -211,9 +217,9 @@ beschliesst:
 
 ###### Art. 16 Patente B und B+
 
-<sup>1</sup> Das Patent B berechtigt den Inhaber, Getränke, die an Ort und Stelle konsumiert werden können, abzugeben und solche zum Mitnehmen zu verkaufen. Für Restaurationsbetriebe berechtigt es den Inhaber ausserdem, Speisen, die an Ort und Stelle konsumiert werden können, abzugeben und solche zum Mitnehmen zu verkaufen. Sein Inhaber darf ausnahmsweise Veranstaltungen musikalischer Art oder Übertragungen von Sportereignissen oder kulturellen Ereignissen auf einer Leinwand durchführen.
+<sup>1</sup> Das Patent B berechtigt den Inhaber, Getränke, die an Ort und Stelle konsumiert werden können, abzugeben und solche zum Mitnehmen zu verkaufen. Für Restaurationsbetriebe berechtigt es den Inhaber ausserdem, Speisen, die an Ort und Stelle konsumiert werden können, abzugeben und solche zum Mitnehmen zu verkaufen. Sein Inhaber darf ausnahmsweise Veranstaltungen durchführen.
 
-<sup>2</sup> Das Patent B+ ergänzt das Patent B; es lässt am Samstag und am Sonntag verlängerte Öffnungszeiten zu und berechtigt den Inhaber, unter den im Reglement festgelegten Bedingungen regelmässig Veranstaltungen musikalischer Art oder Übertragungen von Sportereignissen oder kulturellen Ereignissen auf einer Leinwand durchzuführen. Das Patent ist Betrieben vorbehalten, deren Standort und Betriebskonzept eine Beeinträchtigung der Nachbarschaft ausschliessen.
+<sup>2</sup> Das Patent B+ ergänzt das Patent B; es lässt am Donnerstag, Freitag und Samstag verlängerte Öffnungszeiten zu und berechtigt den Inhaber, unter den im Reglement festgelegten Bedingungen regelmässig Veranstaltungen durchzuführen und in der Nacht kulinarische Leistungen anzubieten.
 
 ###### Art. 17 Patent C
 
@@ -221,7 +227,7 @@ beschliesst:
 
 ###### Art. 18 Patent D
 
-<sup>1</sup> Das Patent D für eine Diskothek oder ein Kabarett berechtigt den Inhaber, Speisen und Getränke, die an Ort und Stelle konsumiert werden können, abzugeben sowie Darbietungen vorzuführen; der Inhaber muss über eine der Öffentlichkeit zugängliche Tanzfläche verfügen.
+<sup>1</sup> Das Patent D für eine Diskothek oder ein Kabarett berechtigt den Inhaber, einen für das Tanzen eingerichteten Raum bereitzustellen, Vorstellungen, Konzerte oder Darbietungen vorzuführen sowie Speisen und Getränke, die an Ort und Stelle konsumiert werden können, abzugeben.
 
 ###### Art. 19 Patent E
 
@@ -233,9 +239,9 @@ beschliesst:
 
 ###### Art. 20 Patent F
 
-<sup>1</sup> Das Patent F für ein Nachtrestaurant berechtigt den Inhaber, Speisen und Getränke, die an Ort und Stelle konsumiert werden können, abzugeben sowie solche zum Mitnehmen zu verkaufen.
+<sup>1</sup> Das Patent F für durchgehende Restauration berechtigt den Inhaber, Speisen und Getränke, die an Ort und Stelle konsumiert werden können, abzugeben sowie solche zum Mitnehmen zu verkaufen.
 
-<sup>2</sup> Auf dem Kantonsgebiet können vier Patente dieser Kategorie erteilt werden, wovon eines ausschliesslich und zu besonderen Bedingungen einem Kasinobetrieb vorbehalten ist.
+<sup>2</sup> Es bleibt Betrieben vorbehalten, deren Betriebskonzept ausschliesslich auf kulinarische Leistungen ausgerichtet ist und deren Standort geeignet ist, Lärmbelästigungen vorzubeugen.
 
 ###### Art. 21 Patent G
 
@@ -466,9 +472,9 @@ beschliesst:
 
 <sup>1</sup> Betriebe mit einem Patent A, B, C, I oder K dürfen um 6.00 Uhr geöffnet werden. Sie müssen spätestens um 24.00 Uhr geschlossen werden.
 
-<sup>1<sup>bis</sup></sup> Die Betriebe mit einem Patent B+ dürfen am Samstag und am Sonntag jedoch bis um 3.00 Uhr geöffnet werden.
+<sup>1<sup>bis</sup></sup> Die Betriebe mit einem Patent B+ dürfen am Donnerstag, Freitag und Samstag bis 3 Uhr geöffnet bleiben.
 
-<sup>2</sup> Die Betriebe mit einem Patent D für eine Diskothek oder ein Kabarett dürfen von 14.00 Uhr bis 4.00 Uhr geöffnet werden.
+<sup>2</sup> Die Betriebe mit einem Patent D für eine Diskothek oder ein Kabarett dürfen von 16 Uhr bis 6 Uhr geöffnet werden.
 
 <sup>3</sup> …
 
@@ -476,7 +482,7 @@ beschliesst:
 
 <sup>5</sup> Die Hotelbars dürfen von 11.00 Uhr bis 3.00 Uhr geöffnet werden.
 
-<sup>6</sup> Die Betriebe mit einem Patent F für ein Nachtrestaurant dürfen von 11.00 Uhr bis 6 Uhr geöffnet werden.
+<sup>6</sup> Die Betriebe mit einem Patent F für durchgehende Restauration dürfen tagsüber und nachts ohne Einschränkung geöffnet werden.
 
 <sup>7</sup> Die Betriebe mit einem Patent G dürfen nur zu den Öffnungszeiten des Lebensmittelgeschäfts, dem sie angegliedert sind, geöffnet werden.
 
@@ -500,6 +506,8 @@ beschliesst:
 
 - a) für Betriebe mit einem Patent A, B, C, H, I oder K wird die Bewilligung nur in Ausnahmefällen erteilt;
 - b) für Betriebe mit einem Patent B+ betrifft die Bewilligung der verlängerten Öffnungszeit ausschliesslich jene Tage, die nicht in Artikel 46 Abs. 1<sup>bis</sup> geregelt sind.
+
+<sup>1a</sup> Auf vorgängiges, begründetes Gesuch kann der Oberamtmann die Öffnungsdauer eines Betriebes mit einem Patent K am Freitag und Samstag über die gesetzliche Schliessungszeit hinaus bewilligen, jedoch höchstens bis 4.00 Uhr.
 
 <sup>2</sup> Ohne vorgängiges, begründetes Gesuch kann die Schliessungszeit um höchstens zwei Stunden hinausgeschoben werden. Die Verlängerung muss spätestens zu der in Artikel 46 Abs. 1 und 8 vorgesehenen Schliessungszeit auf ein vom Oberamtmann abgegebenes Formular eingetragen werden. Die so bewilligte Verlängerungszeit darf je Trimester und Betrieb 25 Stunden nicht überschreiten. Für Betriebe mit einem Patent B+ wird jedoch die Verlängerungszeit auf höchstens zwölf Stunden je Trimester beschränkt.
 
@@ -531,7 +539,7 @@ beschliesst:
 
 <sup>2</sup> Der Betriebsführer eines Restaurationsbetriebes ist ferner verpflichtet, zu den Essenszeiten Speisen zum Mitnehmen zu verkaufen.
 
-<sup>3</sup> Der Betriebsführer eines Nachtrestaurants ist verpflichtet, bis 5.00 Uhr warme Speisen abzugeben.
+<sup>3</sup> …
 
 <sup>4</sup> …
 
@@ -822,6 +830,18 @@ BL/AGS 1991 f 429 / d 435
 | 04.11.2016 | Art. 42 | geändert | 01.01.2017 | 2016_144 |
 | 04.11.2016 | Art. 46 | geändert | 01.01.2017 | 2016_144 |
 | 22.06.2017 | Art. 12 | geändert | 01.07.2017 | 2017_057 |
+| 05.02.2020 | Art. 10a | eingefügt | 01.07.2020 | 2020_016 |
+| 05.02.2020 | Art. 14 Abs. 1, F | geändert | 01.07.2020 | 2020_016 |
+| 05.02.2020 | Art. 16 Abs. 1 | geändert | 01.07.2020 | 2020_016 |
+| 05.02.2020 | Art. 16 Abs. 2 | geändert | 01.07.2020 | 2020_016 |
+| 05.02.2020 | Art. 18 Abs. 1 | geändert | 01.07.2020 | 2020_016 |
+| 05.02.2020 | Art. 20 Abs. 1 | geändert | 01.07.2020 | 2020_016 |
+| 05.02.2020 | Art. 20 Abs. 2 | geändert | 01.07.2020 | 2020_016 |
+| 05.02.2020 | Art. 46 Abs. 1<sup>bis</sup> | geändert | 01.07.2020 | 2020_016 |
+| 05.02.2020 | Art. 46 Abs. 2 | geändert | 01.07.2020 | 2020_016 |
+| 05.02.2020 | Art. 46 Abs. 6 | geändert | 01.07.2020 | 2020_016 |
+| 05.02.2020 | Art. 48 Abs. 1a | eingefügt | 01.07.2020 | 2020_016 |
+| 05.02.2020 | Art. 51 Abs. 3 | aufgehoben | 01.07.2020 | 2020_016 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -858,6 +878,7 @@ BL/AGS 1991 f 429 / d 435
 | Art. 9 | geändert | 10.10.2012 | 01.01.2013 | 2012_096 |
 | Art. 10 | aufgehoben | 09.02.1996 | 01.01.1997 | BL/AGS 1996 f 83 / d 84 |
 | Art. 10 | geändert | 10.10.2012 | 01.01.2013 | 2012_096 |
+| Art. 10a | eingefügt | 05.02.2020 | 01.07.2020 | 2020_016 |
 | Art. 11 | aufgehoben | 09.02.1996 | 01.01.1997 | BL/AGS 1996 f 83 / d 84 |
 | Art. 12 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 12 | geändert | 22.06.2017 | 01.07.2017 | 2017_057 |
@@ -868,16 +889,22 @@ BL/AGS 1991 f 429 / d 435
 | Art. 14 | geändert | 17.03.2010 | 01.01.2011 | 2010_045 |
 | Art. 14 | geändert | 10.10.2012 | 01.01.2013 | 2012_096 |
 | Art. 14 | geändert | 04.11.2016 | 01.01.2017 | 2016_144 |
+| Art. 14 Abs. 1, F | geändert | 05.02.2020 | 01.07.2020 | 2020_016 |
 | Art. 15 | geändert | 09.02.1996 | 01.01.1997 | BL/AGS 1996 f 83 / d 84 |
 | Art. 15 | geändert | 17.03.2006 | 01.07.2006 | 2006_023 |
 | Art. 16 | geändert | 17.03.2006 | 01.07.2006 | 2006_023 |
 | Art. 16 | geändert | 10.10.2012 | 01.01.2013 | 2012_096 |
+| Art. 16 Abs. 1 | geändert | 05.02.2020 | 01.07.2020 | 2020_016 |
+| Art. 16 Abs. 2 | geändert | 05.02.2020 | 01.07.2020 | 2020_016 |
 | Art. 17 | geändert | 17.03.2006 | 01.07.2006 | 2006_023 |
 | Art. 18 | geändert | 09.02.1996 | 01.01.1997 | BL/AGS 1996 f 83 / d 84 |
 | Art. 18 | geändert | 10.10.2012 | 01.01.2013 | 2012_096 |
+| Art. 18 Abs. 1 | geändert | 05.02.2020 | 01.07.2020 | 2020_016 |
 | Art. 19 | geändert | 09.02.1996 | 01.01.1997 | BL/AGS 1996 f 83 / d 84 |
 | Art. 20 | geändert | 09.02.1996 | 01.01.1997 | BL/AGS 1996 f 83 / d 84 |
 | Art. 20 | geändert | 17.03.2006 | 01.07.2006 | 2006_023 |
+| Art. 20 Abs. 1 | geändert | 05.02.2020 | 01.07.2020 | 2020_016 |
+| Art. 20 Abs. 2 | geändert | 05.02.2020 | 01.07.2020 | 2020_016 |
 | Art. 21 | geändert | 09.02.1996 | 01.01.1997 | BL/AGS 1996 f 83 / d 84 |
 | Art. 21 | geändert | 17.03.2006 | 01.07.2006 | 2006_023 |
 | Art. 21 | geändert | 04.11.2016 | 01.01.2017 | 2016_144 |
@@ -933,11 +960,15 @@ BL/AGS 1991 f 429 / d 435
 | Art. 46 | geändert | 09.02.1996 | 01.01.1997 | BL/AGS 1996 f 83 / d 84 |
 | Art. 46 | geändert | 10.10.2012 | 01.01.2013 | 2012_096 |
 | Art. 46 | geändert | 04.11.2016 | 01.01.2017 | 2016_144 |
+| Art. 46 Abs. 1<sup>bis</sup> | geändert | 05.02.2020 | 01.07.2020 | 2020_016 |
+| Art. 46 Abs. 2 | geändert | 05.02.2020 | 01.07.2020 | 2020_016 |
+| Art. 46 Abs. 6 | geändert | 05.02.2020 | 01.07.2020 | 2020_016 |
 | Art. 46a | eingefügt | 11.05.1999 | 01.01.2000 | BL/AGS 1999 f 141 / d 144 |
 | Art. 46a | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 48 | geändert | 09.02.1996 | 01.01.1997 | BL/AGS 1996 f 83 / d 84 |
 | Art. 48 | geändert | 11.05.1999 | 01.01.2000 | BL/AGS 1999 f 141 / d 144 |
 | Art. 48 | geändert | 10.10.2012 | 01.01.2013 | 2012_096 |
+| Art. 48 Abs. 1a | eingefügt | 05.02.2020 | 01.07.2020 | 2020_016 |
 | Art. 49 | geändert | 09.02.1996 | 01.01.1997 | BL/AGS 1996 f 83 / d 84 |
 | Art. 49 | geändert | 11.05.1999 | 01.01.2000 | BL/AGS 1999 f 141 / d 144 |
 | Art. 49 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
@@ -948,6 +979,7 @@ BL/AGS 1991 f 429 / d 435
 | Art. 50 | geändert | 10.10.2012 | 01.01.2013 | 2012_096 |
 | Art. 51 | geändert | 09.02.1996 | 01.01.1997 | BL/AGS 1996 f 83 / d 84 |
 | Art. 51 | geändert | 10.10.2012 | 01.01.2013 | 2012_096 |
+| Art. 51 Abs. 3 | aufgehoben | 05.02.2020 | 01.07.2020 | 2020_016 |
 | Art. 53 | geändert | 10.10.2012 | 01.01.2013 | 2012_096 |
 | Art. 53a | eingefügt | 17.03.2006 | 01.07.2006 | 2006_023 |
 | Art. 54 | geändert | 09.02.1996 | 01.01.1997 | BL/AGS 1996 f 83 / d 84 |
@@ -986,6 +1018,6 @@ BL/AGS 1991 f 429 / d 435
 | Art. 72 | geändert | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Art. 73-76 | aufgehoben | 10.10.2012 | 01.01.2013 | 2012_096 |
 
-[^1]: Heute: Sicherheits- und Justizdirektion.
+[^1]: Heute: Sicherheits-, Justiz- und Sportdirektion.
 [^2]: Heute: Finanzdirektion.
 [^3]: Datum des Inkrafttretens: 1. Januar 1993 (StRB 10.02.1992).
