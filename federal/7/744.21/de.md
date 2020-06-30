@@ -5,399 +5,246 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1951/665_663_685"
 title: "Bundesgesetz vom 29. März 1950 über die Trolleybusunternehmen (Trolleybus-Gesetz, TrG)"
 short: "TrG"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1951/665_663_685/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1951-665_663_685-20100101-de-pdf-a.pdf"
-format: "pdf"
+version: "2020-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1951/665_663_685/20200701/de/xml/fedlex-data-admin-ch-eli-cc-1951-665_663_685-20200701-de-xml-5.xml"
+format: "akn"
 ---
 
-Bundesgesetz
-über die Trolleybusunternehmen
-
 744.21
 
-(Trolleybus-Gesetz, TrG)1
-vom 29. März 1950 (Stand am 1. Januar 2010)
+Bundesgesetz<br>über die Trolleybusunternehmen
+
+(Trolleybus-Gesetz, TrG)[^1]
+
+vom 29. März 1950 (Stand am 1. Juli 2020)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf die Artikel 23, 26, 36, 37bis, 41bis, 64 und 64bis der Bundesverfassung2,3
-nach Einsicht in eine Botschaft des Bundesrates vom 26. Juli 19494,
+
+gestützt auf die Artikel 23, 26, 36, 37<sup>bis</sup>, 41<sup>bis</sup>, 64 und 64<sup>bis</sup> der Bundesverfassung[^2],[^3] <br>nach Einsicht in eine Botschaft des Bundesrates vom 26. Juli 1949[^4],
+
 beschliesst:
 
-I. Allgemeine Bestimmungen
-Art. 1
-Geltungsbereich
+# I. Allgemeine Bestimmungen
 
-1 Diesem Gesetz unterstehen die Unternehmen5 des öffentlichen Ver-
+## Geltungsbereich
 
-kehrs, soweit sie Trolleybusfahrzeuge verwenden.
-2 Trolleybus im Sinne dieses Gesetzes ist das motorisch angetriebene
+###### Art. 1
 
-Fahrzeug, welches die zur Bewegung benötigte elektrische Energie aus
-einer Fahrleitung entnimmt und auf öffentlichen Strassen verkehrt,
-ohne an Schienen gebunden zu sein. In Zweifelsfällen entscheidet der
-Bundesrat über die Anwendbarkeit dieses Gesetzes.
-3 Vorbehalten bleiben von diesem Gesetz abweichende Bestimmungen
+<sup>1</sup> Diesem Gesetz unterstehen die Unternehmen[^5] des öffentlichen Verkehrs, soweit sie Trolleybusfahrzeuge verwenden.
 
-zwischenstaatlicher Vereinbarungen, welche auf Trolleybusfahrzeuge
-anwendbar sind.
-Art. 2
-Enteignung
+<sup>2</sup> Trolleybus im Sinne dieses Gesetzes ist das motorisch angetriebene Fahrzeug, welches die zur Bewegung benötigte elektrische Energie aus einer Fahrleitung entnimmt und auf öffentlichen Strassen verkehrt, ohne an Schienen gebunden zu sein. In Zweifelsfällen entscheidet der Bundesrat über die Anwendbarkeit dieses Gesetzes.
 
-Den diesem Gesetz unterstehenden Unternehmen steht das Enteignungsrecht nach Massgabe des Bundesgesetzes vom 20. Juni 19306
-über die Enteignung zu.
+<sup>3</sup> Vorbehalten bleiben von diesem Gesetz abweichende Bestimmungen zwischenstaatlicher Vereinbarungen, welche auf Trolleybusfahrzeuge anwendbar sind.
 
-AS 1951 665
-1
-Fassung gemäss Ziff. II 19 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft
-seit 1. Jan. 2010 (AS 2009 5597 5629; BBl 2005 2415, 2007 2681).
-2
-[BS 1 3; AS 1958 362, 1973 429, 1985 1026]. Den genannten Bestimmungen entsprechen
-heute die Art. 81, 82, 87, 92, 122 und 123 der BV vom 18. April 1999 (SR 101).
-3
-Fassung gemäss Anhang Ziff. 20 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft
-seit 1. Jan. 2001 (SR 272).
-4
-BBl 1949 II 107
-5
-Ausdruck gemäss Ziff. II 19 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft
-seit 1. Jan. 2010 (AS 2009 5597 5629; BBl 2005 2415, 2007 2681). Die Anpassung wurde
-im ganzen Text vorgenommen.
-6
-SR 711
+## Enteignung
 
-1
+###### Art. 2
 
-744.21
+Den diesem Gesetz unterstehenden Unternehmen steht das Enteignungsrecht nach Massgabe des Bundesgesetzes vom 20. Juni 1930[^6] über die Enteignung zu.
 
-Automobilunternehmen und Trolleybusunternehmen
+## Verpfändung und Zwangsvollstreckung
 
-Art. 3
-Verpfändung
-und Zwangsvollstreckung
+###### Art. 3
 
-1 Auf
+<sup>1</sup> Auf die diesem Gesetz unterstehenden Unternehmen finden die Vorschriften der Bundesgesetzgebung über die Verpfändung und Zwangsliquidation von Eisenbahnunternehmen[^7] Anwendung.
 
-die diesem Gesetz unterstehenden Unternehmen finden die
-Vorschriften der Bundesgesetzgebung über die Verpfändung und
-Zwangsliquidation von Eisenbahnunternehmen7 Anwendung.
+<sup>2</sup> Das Pfandrecht umfasst die dem elektrischen Betrieb dienenden Grundstücke, Hochbauten und elektrischen Anlagen.[^8]
 
-2 Das
+# II. Konzession
 
-Pfandrecht umfasst die dem elektrischen Betrieb dienenden
-Grundstücke, Hochbauten und elektrischen Anlagen.8
+###### Art. 4[^9]
 
-II. Konzession
-Art. 49
-Das Recht, Reisende regelmässig und gewerbsmässig zu befördern,
-wird nach den Artikeln 6–8 des Personenbeförderungsgesetzes vom
-20. März 200910 erteilt.
-Art. 5 und 611
+Das Recht, Reisende regelmässig und gewerbsmässig zu befördern, wird nach den Artikeln 6–8 des Personenbeförderungsgesetzes vom 20. März 2009[^10] erteilt.
 
-III. Aufsicht
-Art. 7
-…12
+###### Art. 5 und 6[^11]
 
-7
+# III. Aufsicht
 
-8
-9
-10
-11
-12
-13
+## Aufsichtsbehörde
 
-2
+###### Art. 7[^12]
 
-Das Departement führt die Aufsicht über die Trolleybusunternehmen13. Es kann sie durch nachgeordnete Amtsstellen ausüben lassen.
-Die für den Motorfahrzeugverkehr zuständigen Behörden sind zur
-Mitwirkung heranzuziehen. Der Bundesrat ordnet die Zusammenarbeit
-der beteiligten Behörden.
+<sup>1</sup> Das Bundesamt für Verkehr (BAV) übt die Aufsicht über die Unternehmen aus.
 
-Ausdruck gemäss Ziff. II 19 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft
-seit 1. Jan. 2010 (AS 2009 5597 5629; BBl 2005 2415, 2007 2681). Die Anpassung wurde
-im ganzen Text vorgenommen.
-Fassung gemäss Ziff. II 19 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft
-seit 1. Jan. 2010 (AS 2009 5597 5629; BBl 2005 2415, 2007 2681).
-Fassung gemäss Ziff. II 19 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft
-seit 1. Jan. 2010 (AS 2009 5597 5629; BBl 2005 2415, 2007 2681).
-SR 745.1
-Aufgehoben durch Ziff. II 19 des BG vom 20. März 2009 über die Bahnreform 2,
-mit Wirkung seit 1. Jan. 2010 (AS 2009 5597 5629; BBl 2005 2415, 2007 2681).
-Aufgehoben durch Ziff. II 19 des BG vom 20. März 2009 über die Bahnreform 2,
-mit Wirkung seit 1. Jan. 2010 (AS 2009 5597 5629; BBl 2005 2415, 2007 2681).
-Ausdruck gemäss Ziff. II 19 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft
-seit 1. Jan. 2010 (AS 2009 5597 5629; BBl 2005 2415, 2007 2681). Die Anpassung wurde
-im ganzen Text vorgenommen.
+<sup>2</sup> Es zieht die für den Motorfahrzeugverkehr zuständigen Behörden zur Mitarbeit heran.
 
-744.21
+<sup>3</sup> Der Bundesrat regelt die Zusammenarbeit der beteiligten Behörden.
 
-Trolleybusunternehmen
+## Besondere Befugnisse des BAV
 
-Art. 814
+###### Art. 8[^13]
 
-IV. Bestimmungen über Bau und Betrieb
-Art. 9
-1. Technische
-Normalisierung
+Das BAV ist befugt, Beschlüsse und Anordnungen von Organen oder Dienststellen der Unternehmen aufzuheben oder ihre Durchführung zu verhindern, wenn sie gegen dieses Gesetz oder internationale Vereinbarungen verstossen oder wichtige Landesinteressen verletzen.
 
-Der Bundesrat kann, nach Anhörung der beteiligten Kantone und der
-konzessionierten Unternehmen, Vorschriften über die technische
-Normalisierung der Anlagen und Fahrzeuge erlassen.
-Art. 10
+# IV. Bestimmungen über Bau und Betrieb
 
-2. Elektrizitätsgesetzgebung
+## 1. Technische Normalisierung
+
+###### Art. 9
+
+Der Bundesrat kann, nach Anhörung der beteiligten Kantone und der konzessionierten Unternehmen, Vorschriften über die technische Normalisierung der Anlagen und Fahrzeuge erlassen.
+
+## 2. Elektrizitätsgesetzgebung
+
+###### Art. 10
 
 Auf die Erstellung, den Unterhalt und Betrieb der elektrischen Anlagen und Einrichtungen finden die Bestimmungen der Bundesgesetzgebung über elektrische Anlagen Anwendung.
-Art. 1115
 
-3. Eisenbahngesetzgebung
-a. Plangenehmigung
+## 3. Eisenbahngesetzgebung
 
-1 Bauten
+### a. Plangenehmigung
 
-und Anlagen, die ganz oder überwiegend dem Bau und
-Betrieb einer Trolleybuslinie dienen (Trolleybusanlagen), dürfen nur
-mit einer Plangenehmigung der Aufsichtsbehörde erstellt oder geändert werden.
+###### Art. 11[^14]
 
-2 Das Plangenehmigungsverfahren richtet sich nach dem Eisenbahn-
+<sup>1</sup> Bauten und Anlagen, die ganz oder überwiegend dem Bau und Betrieb einer Trolleybuslinie dienen (Trolleybusanlagen), dürfen nur mit einer Plangenehmigung der Aufsichtsbehörde erstellt oder geändert werden.
 
-gesetz vom 20. Dezember 195716.
-Art. 11a17
-b. Weitere
-Vorschriften
+<sup>2</sup> Das Plangenehmigungsverfahren richtet sich nach dem Eisenbahngesetz vom 20. Dezember 1957[^15].
 
-1 Das Unternehmen untersteht den für Eisenbahnen gültigen Vorschrif-
+### b. Weitere Vorschriften
 
-ten in Bezug auf:
-a.
+###### Art. 11a[^16]
 
-die Meldung von Unfällen;
+<sup>1</sup>
 
-b.
+Das Unternehmen untersteht den für Eisenbahnen gültigen Vorschriften in Bezug auf:
 
-die Arbeits- und Ruhezeit des Personals.18
+- a. die Information über die Aufsichtstätigkeit;
+- b. die Meldung und die Untersuchung von Unfällen und schweren Vorfällen;
+- c. die Datenbearbeitung durch das BAV;
+- d. die Arbeits- und die Ruhezeit des Personals.[^17]
 
-2 Die Artikel 12–15 bleiben vorbehalten.
+<sup>2</sup> Die Artikel 12–15 bleiben vorbehalten.
 
-14
-15
+### 3a. Sorgfaltspflicht
 
-16
-17
+###### Art. 11b[^18]
 
-18
+Das Unternehmen ist für die Sicherheit des Betriebs verantwortlich. Namentlich muss es die Anlagen und die Fahrzeuge so instand halten, dass die Sicherheit jederzeit gewährleistet ist.
 
-Aufgehoben durch Ziff. II 19 des BG vom 20. März 2009 über die Bahnreform 2,
-mit Wirkung seit 1. Jan. 2010 (AS 2009 5597 5629; BBl 2005 2415, 2007 2681).
-Fassung gemäss Ziff. I 10 des BG vom 18. Juni 1999 über die Koordination und
-Ver-einfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
-BBl 1998 2591).
-SR 742.101
-Eingefügt durch Ziff. I 10 des BG vom 18. Juni 1999 über die Koordination und
-Ver-einfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
-BBl 1998 2591).
-Fassung gemäss Ziff. II 19 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft
-seit 1. Jan. 2010 (AS 2009 5597 5629; BBl 2005 2415, 2007 2681).
+## 4. Motorfahrzeugverkehrsgesetzgebung
 
-3
+### a. Grundsatz
 
-744.21
+###### Art. 12
 
-Automobilunternehmen und Trolleybusunternehmen
+Für die technische Ausrüstung der Fahrzeuge und den Verkehr auf der Strasse gelten die Vorschriften der Bundesgesetzgebung über den Motorfahrzeugverkehr. Vorbehalten bleiben die in diesem Gesetz genannten Ausnahmen.
 
-Art. 12
-4. Motorfahrzeugverkehrsgesetzgebung
-a. Grundsatz
+### b. Zulassung <br>der Fahrzeuge und Betriebseröffnung
 
-Für die technische Ausrüstung der Fahrzeuge und den Verkehr auf der
-Strasse gelten die Vorschriften der Bundesgesetzgebung über den
-Motorfahrzeugverkehr. Vorbehalten bleiben die in diesem Gesetz
-genannten Ausnahmen.
-Art. 13
+###### Art. 13
 
-b. Zulassung
-der Fahrzeuge
-und Betriebseröffnung
+<sup>1</sup> Die Zulassung der Fahrzeuge und Anhänger zum Verkehr sowie die Eröffnung des Betriebes bedürfen der vorherigen Bewilligung der Aufsichtsbehörde. Jedes Fahrzeug muss das Kennzeichen des Unternehmens und eine Nummer tragen.
 
-1 Die Zulassung der Fahrzeuge und Anhänger zum Verkehr sowie die
+<sup>2</sup> Die Bewilligung ersetzt den Fahrzeugausweis und die Nummer das Kontrollschild. Die Bewilligung wird sowohl des Unternehmens als der zuständigen kantonalen Behörde mitgeteilt.
 
-Eröffnung des Betriebes bedürfen der vorherigen Bewilligung der
-Aufsichtsbehörde. Jedes Fahrzeug muss das Kennzeichen des Unternehmens und eine Nummer tragen.
-2 Die Bewilligung ersetzt den Fahrzeugausweis und die Nummer das
+## c. Führerausweis
 
-Kontrollschild. Die Bewilligung wird sowohl des Unternehmens als
-der zuständigen kantonalen Behörde mitgeteilt.
-Art. 14
-c. Führerausweis
+###### Art. 14
 
-1 Der Bundesrat erlässt Vorschriften über die Ausbildung und Prüfung
+<sup>1</sup> Der Bundesrat erlässt Vorschriften über die Ausbildung und Prüfung von Trolleybusführern.
 
-von Trolleybusführern.
-2 Der Führerausweis wird von der zuständigen kantonalen Behörde
+<sup>2</sup> Der Führerausweis wird von der zuständigen kantonalen Behörde erteilt.
 
-erteilt.
-3 Die Verweigerung und der Entzug von Führerausweisen sind mit der
+<sup>3</sup> Die Verweigerung und der Entzug von Führerausweisen sind mit der Begründung der Aufsichtsbehörde mitzuteilen.
 
-Begründung der Aufsichtsbehörde mitzuteilen.
+# V. Haftpflicht und Versicherung
 
-V. Haftpflicht und Versicherung
-Art. 15
-1. Haftpflicht
+## 1. Haftpflicht
 
-1 Wird
+###### Art. 15
 
-durch den Betrieb eines Trolleybusfahrzeuges ein Mensch
-getötet oder verletzt oder Sachschaden verursacht, so haftet das Unternehmen nach den Bestimmungen des Bundesgesetzes vom 15. März
-193219 über den Motorfahrzeug- und Fahrradverkehr. Dessen Bestimmungen über die Haftpflicht beim Wechsel des Halters finden jedoch
-keine Anwendung.
-2 Ist
+<sup>1</sup> Wird durch den Betrieb eines Trolleybusfahrzeuges ein Mensch getötet oder verletzt oder Sachschaden verursacht, so haftet das Unternehmen nach den Bestimmungen des Bundesgesetzes vom 15. März 1932[^19] über den Motorfahrzeug- und Fahrradverkehr. Dessen Bestimmungen über die Haftpflicht beim Wechsel des Halters finden jedoch keine Anwendung.
 
-die Tötung oder Verletzung oder der Sachschaden durch den
-Betrieb einer elektrischen Anlage oder die Einwirkung des elektrischen Stromes auf das Fahrzeug verursacht, so haftet das Unternehmen
-nach den Bestimmungen des Bundesgesetzes vom 24. Juni 190220
-betreffend die Schwach- und Starkstromanlagen.
-19
+<sup>2</sup> Ist die Tötung oder Verletzung oder der Sachschaden durch den Betrieb einer elektrischen Anlage oder die Einwirkung des elektrischen Stromes auf das Fahrzeug verursacht, so haftet das Unternehmen nach den Bestimmungen des Bundesgesetzes vom 24. Juni 1902[^20] betreffend die Schwach- und Starkstromanlagen.
 
-20
+<sup>3</sup> …[^21]
 
-4
+## 2. Versicherung
 
-[BS 7 595 614; AS 1948 531, 1949 II 1491 Art. 4, AS 1959 679 Art. 107 Abs. 3,
-1960 1157 Art. 28 Abs. 1 Ziff. 1, 1308 Art. 4 Abs. 6, 1962 1364 Art. 99 Abs. 3].
-Heute: nach den Bestimmungen des Strassenverkehrsgesetzes (SR 741.01).
-SR 734.0
+###### Art. 16
 
-Trolleybusunternehmen
+<sup>1</sup> Das Unternehmen hat eine Haftpflichtversicherung abzuschliessen zur Deckung des durch ihren Betrieb verursachten Schadens. Die Versicherungssummen dürfen nicht geringer sein als diejenigen, welche die Bundesgesetzgebung über den Motorfahrzeugverkehr dem Halter von schweren Motorwagen zum Personentransport vorschreibt.
 
-744.21
+<sup>2</sup> Die Versicherung muss bei einem vom Bundesrat in der Schweiz zum Geschäftsbetrieb zugelassenen Versicherungsunternehmen[^22] oder einer andern, von der Aufsichtsbehörde anerkannten Einrichtung abgeschlossen sein. Der Versicherungsvertrag bedarf der Genehmigung der Aufsichtsbehörde.
 
-3 …21
+<sup>3</sup> Der Betrieb darf erst eröffnet und nur solange aufrechterhalten werden, als die Versicherung besteht. Der Versicherer ist verpflichtet, das Aussetzen oder Aufhören der Versicherung der Aufsichtsbehörde zu melden.
 
-Art. 16
-2. Versicherung
+# VI. Verwaltungsmassnahmen und Strafbestimmungen
 
-1 Das Unternehmen hat eine Haftpflichtversicherung abzuschliessen
+## 1. Ordnungsbusse und <br>Aufhebung der <br>Konzession
 
-zur Deckung des durch ihren Betrieb verursachten Schadens. Die Versicherungssummen dürfen nicht geringer sein als diejenigen, welche
-die Bundesgesetzgebung über den Motorfahrzeugverkehr dem Halter
-von schweren Motorwagen zum Personentransport vorschreibt.
-2 Die Versicherung muss bei einem vom Bundesrat in der Schweiz
+###### Art. 17
 
-zum Geschäftsbetrieb zugelassenen Versicherungsunternehmen22 oder
-einer andern, von der Aufsichtsbehörde anerkannten Einrichtung abgeschlossen sein. Der Versicherungsvertrag bedarf der Genehmigung der
-Aufsichtsbehörde.
-3 Der Betrieb darf erst eröffnet und nur solange aufrechterhalten wer-
+<sup>1</sup> …[^23]
 
-den, als die Versicherung besteht. Der Versicherer ist verpflichtet, das
-Aussetzen oder Aufhören der Versicherung der Aufsichtsbehörde zu
-melden.
+<sup>2</sup> Bei schwerer oder wiederholter Zuwiderhandlung gegen dieses Gesetz, seine Vollziehungsvorschriften und gegen die Bestimmungen der Konzession, oder, wenn die Konzession gegenstandslos geworden ist, kann das Departement die Konzession ohne Entschädigung an den Inhaber aufheben. Die Kantonsregierung ist vorher anzuhören.
 
-VI. Verwaltungsmassnahmen und Strafbestimmungen
-Art. 17
-1. Ordnungsbusse und
-Aufhebung der
-Konzession
+## 2. Vergehen und Übertretungen
 
-1 …23
+###### Art. 18
 
-2. Vergehen und
-Übertretungen
+<sup>1</sup> Die Strafbestimmungen des Bundesgesetzes vom 15. März 1932[^24] über den Motorfahrzeug- und Fahrradverkehr finden Anwendung, mit Ausnahme derjenigen über das Fahren ohne Fahrzeugausweis und über das Kontrollschild.
 
-1 Die Strafbestimmungen des Bundesgesetzes vom 15. März 193224
+<sup>2</sup> Die Bestimmungen, insbesondere die Strafbestimmungen, des Eisenbahngesetzes vom 20. Dezember 1957[^25] über die Dienstunfähigkeit gelten sinngemäss.[^26]
 
-2 Bei
+## 3. Abgaben
 
-schwerer oder wiederholter Zuwiderhandlung gegen dieses
-Gesetz, seine Vollziehungsvorschriften und gegen die Bestimmungen
-der Konzession, oder, wenn die Konzession gegenstandslos geworden
-ist, kann das Departement die Konzession ohne Entschädigung an den
-Inhaber aufheben. Die Kantonsregierung ist vorher anzuhören.
-Art. 18
+###### Art. 18a[^27]
 
-21
-22
+Der Bundesrat setzt die für den Vollzug dieses Gesetzes zu erhebenden Abgaben fest.
 
-23
-24
+# VII. Übergangs- und Schlussbestimmungen
 
-über den Motorfahrzeug- und Fahrradverkehr finden Anwendung, mit
-Ausnahme derjenigen über das Fahren ohne Fahrzeugausweis und über
-das Kontrollschild.
+## Übergangsbestimmungen
 
-Aufgehoben durch Anhang Ziff. 20 des Gerichtsstandsgesetzes vom 24. März 2000
-(SR 272).
-Ausdruck gemäss Ziff. II 19 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft
-seit 1. Jan. 2010 (AS 2009 5597 5629; BBl 2005 2415, 2007 2681). Die Anpassung wurde
-im ganzen Text vorgenommen.
-Aufgehoben durch Art. 96 Abs. 1 Ziff. 9 des Eisenbahngesetzes vom 20. Dez. 1957
-(SR 742.101).
-[BS 7 595 614; AS 1948 531, 1949 II 1491 Art. 4, 1959 679 Art. 107 Abs. 3, 1960 1157
-Art. 28 Abs. 1 Ziff. 1, 1308 Art. 4 Abs. 6, AS 1962 1364 Art. 99 Abs. 3]. Heute:
-Die Strafbestimmungen des BG vom 19. Dez. 1958 über den Strassenverkehr (SR 741.01).
+###### Art. 19
 
-5
+<sup>1</sup> Dieses Gesetz findet auch Anwendung auf vor seinem Inkrafttreten konzessionierte Trolleybusunternehmen. Soweit nötig, sind die Konzessionen innert drei Jahren den gesetzlichen Bestimmungen anzupassen.
 
-744.21
+<sup>2</sup> Der Bundesrat ist ermächtigt, bei neuen technischen Erscheinungen bei Trolleybusfahrzeugen diejenigen Massnahmen zu treffen, die sich bis zur gesetzlichen Regelung als notwendig erweisen.
 
-Automobilunternehmen und Trolleybusunternehmen
+## Übergangsbestimmungen <br>zur Änderung <br>vom 18. Juni 1999
 
-2 Die Bestimmungen, insbesondere die Strafbestimmungen, des Eisen-
+###### Art. 19a[^28]
 
-bahngesetzes vom 20. Dezember 195725 über die Dienstunfähigkeit
-gelten sinngemäss.26
-Art. 18a27
-3. Abgaben
+<sup>1</sup> Gesuche, die bei Inkrafttreten dieser Änderung hängig sind, werden nach neuem Verfahrensrecht beurteilt.
 
-Der Bundesrat setzt die für den Vollzug dieses Gesetzes zu erhebenden
-Abgaben fest.
+<sup>2</sup> Auf hängige Beschwerden ist das alte Verfahrensrecht anwendbar.
 
-VII. Übergangs- und Schlussbestimmungen
-Art. 19
-Übergangsbestimmungen
+## Inkrafttreten <br>und Vollzug
 
-1 Dieses Gesetz findet auch Anwendung auf vor seinem Inkrafttreten
+###### Art. 20
 
-konzessionierte Trolleybusunternehmen. Soweit nötig, sind die Konzessionen innert drei Jahren den gesetzlichen Bestimmungen anzupassen.
-2 Der Bundesrat ist ermächtigt, bei neuen technischen Erscheinungen
+Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens und erlässt die Vollziehungsvorschriften. Er hört vor dem Erlass die für den Motorfahrzeugverkehr zuständigen Behörden und die konzessionierten Unternehmen an.
 
-bei Trolleybusfahrzeugen diejenigen Massnahmen zu treffen, die sich
-bis zur gesetzlichen Regelung als notwendig erweisen.
-Art. 19a28
-Übergangsbestimmungen
-zur Änderung
-vom 18. Juni
-1999
+Datum des Inkrafttretens: 20. Juli 1951[^29]
 
-1 Gesuche, die bei Inkrafttreten dieser Änderung hängig sind, werden
-
-nach neuem Verfahrensrecht beurteilt.
-2 Auf hängige Beschwerden ist das alte Verfahrensrecht anwendbar.
-
-Art. 20
-Inkrafttreten
-und Vollzug
-
-Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens und erlässt
-die Vollziehungsvorschriften. Er hört vor dem Erlass die für den
-Motorfahrzeugverkehr zuständigen Behörden und die konzessionierten
-Unternehmen an.
-Datum des Inkrafttretens: 20. Juli 195129
-
-25
-26
-27
-28
-
-29
-
-6
-
-SR 742.101
-Eingefügt durch Ziff. II 19 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft
-seit 1. Jan. 2010 (AS 2009 5597 5629; BBl 2005 2415, 2007 2681).
-Eingefügt durch Ziff. II 19 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft
-seit 1. Jan. 2010 (AS 2009 5597 5629; BBl 2005 2415, 2007 2681).
-Eingefügt durch Ziff. I 10 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
-BBl 1998 2591).
-BRB vom 6. Juli 1951 (AS 1951 670).
+[^1]: Fassung gemäss Ziff. II 19 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft seit 1. Januar 2010 (AS 2009 5597 5629; BBl 2005 2415, 2007 2681).
+[^2]: [BS 1 3; AS 1958 362, 1973 429, 1985 1026]. Den genannten Bestimmungen entsprechen heute die Art. 81, 82, 87, 92, 122 und 123 der BV vom 18. April 1999 (SR 101).
+[^3]: Fassung gemäss Anhang Ziff. 20 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft seit 1. Januar 2001 (AS 2000 2355; BBl 1999 2829).
+[^4]: BBl 1949 II 107
+[^5]: Ausdruck gemäss Ziff. II 19 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft seit 1. Januar 2010 (AS 2009 5597 5629; BBl 2005 2415, 2007 2681). Die Anpassung wurde im ganzen Text vorgenommen.
+[^6]: SR 711
+[^7]: Ausdruck gemäss Ziff. II 19 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft seit 1. Januar 2010 (AS 2009 5597 5629; BBl 2005 2415, 2007 2681). Die Anpassung wurde im ganzen Text vorgenommen.
+[^8]: Fassung gemäss Ziff. II 19 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft seit 1. Januar 2010 (AS 2009 5597 5629; BBl 2005 2415, 2007 2681).
+[^9]: Fassung gemäss Ziff. II 19 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft seit 1. Januar 2010 (AS 2009 5597 5629; BBl 2005 2415, 2007 2681).
+[^10]: SR 745.1
+[^11]: Aufgehoben durch Ziff. II 19 des BG vom 20. März 2009 über die Bahnreform 2, mit Wirkung seit 1. Januar 2010 (AS 2009 5597 5629; BBl 2005 2415, 2007 2681).
+[^12]: Fassung gemäss Ziff. I 8 des BG vom 28. September 2018 über die Organisation der Bahninfrastruktur, in Kraft seit 1. Juli 2020 (AS 2020 1889; BBl 2016 8661).
+[^13]: Fassung gemäss Ziff. I 8 des BG vom 28. September 2018 über die Organisation der Bahninfrastruktur, in Kraft seit 1. Juli 2020 (AS 2020 1889; BBl 2016 8661).
+[^14]: Fassung gemäss Ziff. I 10 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Januar 2000 (AS 1999 3071 3124; BBl 1998 2591).
+[^15]: SR 742.101
+[^16]: Eingefügt durch Ziff. I 10 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Januar 2000 (AS 1999 3071 3124; BBl 1998 2591).
+[^17]: Fassung gemäss Ziff. I 8 des BG vom 28. September 2018 über die Organisation der Bahninfrastruktur, in Kraft seit 1. Juli 2020 (AS 2020 1889; BBl 2016 8661).
+[^18]: Eingefügt durch Ziff. I 8 des BG vom 28. September 2018 über die Organisation der Bahninfrastruktur, in Kraft seit 1. Juli 2020 (AS 2020 1889; BBl 2016 8661).
+[^19]: [BS 7 595 614; AS 1948 531, 1949 II 1491 Art. 4, AS 1959 679 Art. 107 Abs. 3, 1960 1157 Art. 28 Abs. 1 Ziff. 1, 1308 Art. 4 Abs. 6, 1962 1364 Art. 99 Abs. 3]. Heute: nach den Bestimmungen des Strassenverkehrsgesetzes (SR 741.01).
+[^20]: SR 734.0
+[^21]: Aufgehoben durch Anhang Ziff. 20 des Gerichtsstandsgesetzes vom 24. März 2000, mit Wirkung seit 1. Januar 2001 (AS 2000 2355; BBl 1999 2829).
+[^22]: Ausdruck gemäss Ziff. II 19 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft seit 1. Januar 2010 (AS 2009 5597 5629; BBl 2005 2415, 2007 2681). Die Anpassung wurde im ganzen Text vorgenommen.
+[^23]: Aufgehoben durch Art. 96 Abs. 1 Ziff. 9 des Eisenbahngesetzes vom 20. Dezember 1957, mit Wirkung seit 1. Juli 1958 (AS 1958 335; BBl 1956 I 213).
+[^24]: [BS 7 595 614; AS 1948 531, 1949 II 1491 Art. 4, 1959 679 Art. 107 Abs. 3, 1960 1157 Art. 28 Abs. 1 Ziff. 1, 1308 Art. 4 Abs. 6, AS 1962 1364 Art. 99 Abs. 3]. Heute: Die Strafbestimmungen des BG vom 19. Dezember 1958 über den Strassenverkehr (SR 741.01).
+[^25]: SR 742.101
+[^26]: Eingefügt durch Ziff. II 19 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft seit 1. Januar 2010 (AS 2009 5597 5629; BBl 2005 2415, 2007 2681).
+[^27]: Eingefügt durch Ziff. II 19 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft seit 1. Januar 2010 (AS 2009 5597 5629; BBl 2005 2415, 2007 2681).
+[^28]: Eingefügt durch Ziff. I 10 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Januar 2000 (AS 1999 3071 3124; BBl 1998 2591).
+[^29]: BRB vom 6. Juli 1951
