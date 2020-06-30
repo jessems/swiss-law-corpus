@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/739"
 title: "Ordinanza del 4 novembre 2009 sul trasporto di viaggiatori (OTV)"
 short: "OTV"
 lang: "it"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/739/20160701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-739-20160701-it-pdf-a.pdf"
+version: "2020-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/739/20200701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-739-20200701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul trasporto di viaggiatori
 745.11
 
 (OTV)
-del 4 novembre 2009 (Stato 1° luglio 2016)
+del 4 novembre 2009 (Stato 1° luglio 2020)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20a capoverso 6 e 63 capoverso 1 della legge federale del
@@ -113,8 +113,8 @@ Funzione di collegamento
 
 un punto di raccordo con la rete interregionale, nazionale o internazionale dei trasporti pubblici e all’altra estremità o tra le due estremità della linea una località.
 2 Sono considerate località gli agglomerati in cui tutto l’anno almeno 100 abitanti
-
 risiedono in:
+
 a.
 
 zone edificabili adiacenti secondo la legge del 22 giugno 19793 sulla pianificazione del territorio, comprese le zone di protezione delle acque, i siti caratteristici, i luoghi storici e i monumenti culturali;
@@ -263,12 +263,11 @@ Concessioni e autorizzazioni per linee
 
 minate linee.
 2 Per linea si intendono tutte le corse con uno stesso punto iniziale e finale, comprese
-
 le corse supplementari nonché le corse al mattino e alla sera su singoli tratti. Per
 punto iniziale e finale si intendono anche i nodi e i punti dove la funzione di collegamento cambia.
 3 Le prestazioni di trasporto che hanno diverse funzioni di collegamento sulla stessa
-tratta sono considerate una linea.
 
+tratta sono considerate una linea.
 Art. 10
 
 Concessioni e autorizzazioni di zona
@@ -288,52 +287,21 @@ le reti del traffico locale.
 
 per gli stessi servizi di trasporto.
 
-Sezione 2: Concessioni
-Art. 11
-
-Condizioni per il rilascio
-(art. 9 cpv. 1 e 2 LTV)
-
-1 Una concessione può essere rilasciata soltanto se:
-
-a.
-
 4
-
-la prestazione di trasporto prevista può essere fornita in modo adeguato ed
-economicamente sostenibile, in particolare soltanto se interessi essenziali in
 
 Trasporto di viaggiatori. O
 
 745.11
 
-materia di pianificazione del territorio e di protezione dell’ambiente non vi si
-oppongono;
-b.
+Sezione 2: Concessioni
+Art. 116
 
-non nascono situazioni di concorrenza svantaggiose dal punto di vista
-dell’economia pubblica per l’offerta esistente di altre imprese di trasporto, in
-particolare se:
-1. non è pregiudicata l’esistenza di offerte di trasporto che hanno ricevuto
-una concessione dalla Confederazione,
-2. le offerte di trasporto esistenti e cofinanziate dall’ente pubblico con
-contributi d’esercizio o d’investimento non sono esposte a una sensibile
-concorrenza;
+Trasferimenti dagli aeroporti
+(art. 9 cpv. 2 LTV)
 
-c.
-
-l’impresa possiede tutti i diritti necessari per l’utilizzazione delle vie di
-comunicazione;
-
-d.
-
-l’impresa garantisce il rispetto delle disposizioni legali.
-
-2 Nel caso dei trasferimenti da un aeroporto si suppone che essi non espongano ad
-
-una sensibile concorrenza le offerte di trasporto esistenti e cofinanziate dall’ente
-pubblico.
-Art. 126
+Nell’esaminare la domanda per un’offerta di trasferimenti da un aeroporto si suppone che non nascano situazioni di concorrenza svantaggiose dal punto di vista
+dell’economia pubblica per l’offerta esistente di altre imprese di trasporto pubblico.
+Art. 127
 
 Domanda di concessione
 
@@ -342,29 +310,44 @@ Domanda di concessione
 mesi e al più tardi tre mesi prima dell’inizio o dell’ampliamento delle corse. Se la
 domanda è inoltrata nell’ambito di una messa a concorso secondo l’articolo 32 LTV,
 i termini sono retti dall’articolo 27e capoverso 2 dell’ordinanza dell’11 novembre
-20097 sulle indennità per il traffico regionale viaggiatori.
+20098 sulle indennità per il traffico regionale viaggiatori.
 2 La domanda deve essere motivata e contenere le indicazioni menzionate nell’alle-
 
 gato. In caso di rinnovo o di modifica della concessione l’UFT può rinunciare a
 singoli documenti.
-3 La domanda dev’essere inoltrata in forma cartacea e firmata con firma giuri-
-
-dicamente valida. La documentazione può essere inoltrata in forma elettronica.
-L’UFT può esigere altre copie della domanda e della documentazione in forma
-cartacea.
+3 La domanda dev’essere inoltrata con firma giuridicamente valida. La domanda e la
+documentazione possono essere inoltrate in forma elettronica. L’UFT può esigere
+altre copie della domanda e della documentazione in forma cartacea.9
 4 In caso di messa a concorso l’impresa inoltra la domanda di concessione unita-
 
 mente all’offerta. La domanda deve contenere le informazioni di cui all’allegato,
 numero I lettere a, d, f, i, k, l e n nonché all’allegato, numero II lettera a. Prima
 dell’inizio della consultazione, i committenti possono esigere informazioni supplementari dall’impresa che ha presentato l’offerta economicamente più favorevole
 secondo l’articolo 32g capoverso 1 LTV.
+Art. 13
+
+Consultazione
+(art. 6 cpv. 1 LTV)
+
+1 Prima del rilascio di una concessione, l’UFT sente i Cantoni, le associazioni di
+trasporto, le imprese di trasporto e i gestori dell’infrastruttura interessati.10
+2 Spetta ai Cantoni sentire i Comuni nonché altre autorità e cerchie interessati.
 
 6
 7
+8
+9
+10
 
+Nuovo testo giusta il n. I 8 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura
+ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1915).
 Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1695).
 RS 745.16
+Nuovo testo giusta il n. I 8 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura
+ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1915).
+Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1695).
 
 5
 
@@ -372,23 +355,13 @@ RS 745.16
 
 Trasporto di viaggiatori
 
-Art. 13
-
-Consultazione
-(art. 6 cpv. 1 LTV)
-
-1 Prima del rilascio di una concessione, l’UFT sente i Cantoni, le associazioni di
-
-trasporto, le imprese di trasporto e i gestori dell’infrastruttura interessati.8
-2 Spetta ai Cantoni sentire i Comuni nonché altre autorità e cerchie interessati.
-
-Art. 149
+Art. 1411
 
 Coordinamento all’interno dei trasporti pubblici
 
 Per il rilascio della concessione, l’UFT tiene conto delle esigenze di coordinamento
 all’interno dei trasporti pubblici.
-Art. 1510
+Art. 1512
 
 Durata della concessione
 (art. 6 cpv. 3 LTV)
@@ -415,7 +388,7 @@ una messa a concorso prevede una durata di validità inferiore.
 
 sione può essere rilasciata o rinnovata per un periodo più lungo, ma non superiore a
 25 anni.
-4 ...11
+4 ...13
 
 Art. 16
 
@@ -428,30 +401,7 @@ Art. 17
 
 Modifica della concessione
 
-1 L’UFT può modificare la concessione durante il suo periodo di validità.12
-
-8
-9
-10
-11
-12
-
-6
-
-Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1695).
-Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1695).
-Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1695).
-Abrogato dal n. III dell’O del 2 set. 2015, con effetto dal 1° ott. 2015 (RU 2015 3167).
-Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1695).
-
-Trasporto di viaggiatori. O
-
-745.11
-
+1 L’UFT può modificare la concessione durante il suo periodo di validità.14
 2 Le deroghe alla concessione di lieve entità, in particolare per quanto concerne la
 
 denominazione della linea, non richiedono una modifica della concessione.
@@ -463,7 +413,26 @@ lo comunica all’impresa entro quattro settimane dalla notifica.
 
 massimo per un anno con un mezzo di trasporto diverso da quello previsto nella
 concessione, senza che quest’ultima debba essere modificata.
+11
+12
+13
+14
+
+6
+
+Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1695).
+Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1695).
+Abrogato dal n. III dell’O del 2 set. 2015, con effetto dal 1° ott. 2015 (RU 2015 3167).
+Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1695).
+
+Trasporto di viaggiatori. O
+
 Art. 18
+
+745.11
 
 Trasferimento della concessione
 
@@ -482,12 +451,13 @@ derazione per quanto concerne l’adempimento degli obblighi.
 
 pubblico mediante contributi d’esercizio o d’investimento, l’impresa concessionaria
 garantisce l’osservanza delle prescrizioni relative alla presentazione dei conti di cui
-all’articolo 35 LTV.13
+all’articolo 35 LTV.15
 4 I contratti d’esercizio sono inviati all’UFT per informazione.
 
 Art. 20
 
 Procedura in caso di modifica o trasferimento della concessione
+(art. 9 cpv. 1 e 2 LTV)16
 
 In caso di modifica o trasferimento della concessione, si applicano per analogia gli
 articoli 11–14.
@@ -498,31 +468,28 @@ Ritiro della concessione
 Se intende rinunciare alla sua attività, il titolare della concessione deve presentare
 una domanda di ritiro all’UFT. Esso non può cessare l’esercizio prima del ritiro
 della concessione.
-Art. 2214
-
-Revoca della concessione
-(art. 9 cpv. 3 e 4 LTV)
-
-L’UFT revoca la concessione interamente o parzialmente se non sono più soddisfatte
-le condizioni per il rilascio.
-13
-14
-
-Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1695).
-Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1695).
-
-7
-
-745.11
+Art. 2217
 Art. 23
-
-Trasporto di viaggiatori
 
 Designazione ufficiale
 
 D’intesa con l’impresa, l’UFT stabilisce la sua designazione ufficiale e le sue iniziali. Queste sono vincolanti per le pubblicazioni degli orari e delle tariffe.
+
+15
+16
+17
+
+Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1695).
+Nuovo testo giusta il n. I 8 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura
+ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1915).
+Abrogato dal n. I 8 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, con effetto dal 1° lug. 2020 (RU 2020 1915).
+
+7
+
+745.11
+
+Trasporto di viaggiatori
 
 Sezione 3:
 Immatricolazione di veicoli per le offerte di trasporto concessionarie
@@ -536,11 +503,11 @@ esamina i veicoli stradali e i battelli che devono essere immatricolati
 nell’ambito di una concessione, secondo le prescrizioni concernenti l’immatricolazione di veicoli stradali e battelli.
 
 2 Per i veicoli stradali, in singoli casi l’UFT può affidare l’esame alle autorità di
+
 immatricolazione cantonali o alle aziende e organizzazioni da queste abilitate e che
 garantiscono un’esecuzione conforme alle prescrizioni. Esse rendono conto all’UFT
 delle verifiche effettuate.
-
-Art. 2515
+Art. 2518
 
 Immatricolazione dei veicoli
 
@@ -570,8 +537,15 @@ che e degli esami eccezionali dei veicoli stradali dopo la loro immatricolazione
 2 L’UFT è responsabile delle verifiche periodiche e degli esami eccezionali dei
 
 battelli dopo la loro immatricolazione.
+Art. 28
 
-15
+Sostituzione, trasformazione e non conformità dei veicoli
+
+La sostituzione, la trasformazione e la dichiarazione di non conformità dei veicoli
+stradali e dei battelli da parte della polizia devono essere notificate senza indugio
+all’UFT.
+
+18
 
 8
 
@@ -580,16 +554,9 @@ Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 201
 
 Trasporto di viaggiatori. O
 
-Art. 28
+Art. 29
 
 745.11
-
-Sostituzione, trasformazione e non conformità dei veicoli
-
-La sostituzione, la trasformazione e la dichiarazione di non conformità dei veicoli
-stradali e dei battelli da parte della polizia devono essere notificate senza indugio
-all’UFT.
-Art. 29
 
 Modifiche successive dei veicoli
 
@@ -597,29 +564,8 @@ Se la sicurezza del traffico o altri importanti motivi lo richiedono, l’autori
 completati.
 
 Sezione 4: Autorizzazioni cantonali
-Art. 30
-
-Condizioni per il rilascio
-(art. 9 cpv. 1 e 2 LTV)
-
-Un’autorizzazione può essere rilasciata soltanto se:
-a.
-
-le offerte esistenti di trasporti pubblici non sono pregiudicate;
-
-b.
-
-le offerte di trasporto esistenti e cofinanziate dall’ente pubblico con contributi d’esercizio o d’investimento non sono esposte a una sensibile concorrenza;
-
-c.
-
-non vi si oppongono interessi essenziali in materia di pianificazione del territorio e di protezione dell’ambiente; e
-
-d.
-
-l’impresa garantisce il rispetto delle disposizioni legali.
-
-Art. 30a16
+Art. 3019
+Art. 30a20
 
 Esonerazione dagli obblighi fondamentali
 (art. 7 cpv. 3 LTV)
@@ -638,17 +584,6 @@ Art. 32
 Modifica e trasferimento dell’autorizzazione
 
 L’autorizzazione può essere modificata o trasferita su domanda del titolare.
-
-16
-
-Introdotto dal n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1695).
-
-9
-
-745.11
-
-Trasporto di viaggiatori
-
 Art. 33
 
 Rinuncia all’autorizzazione
@@ -671,6 +606,19 @@ sezione.
 Cantone sul cui territorio si trova la scuola o il luogo di lavoro. Per gli altri trasporti
 oltre i confini cantonali è responsabile il Cantone sul cui territorio si trova il punto di
 partenza delle corse. I Cantoni interessati devono essere sentiti. In caso di controversia decide l’UFT.
+
+19
+20
+
+Abrogato dal n. I 8 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, con effetto dal 1° lug. 2020 (RU 2020 1915).
+Introdotto dal n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1695).
+
+9
+
+745.11
+
+Trasporto di viaggiatori
+
 Art. 35
 
 Comunicazione all’UFT
@@ -702,9 +650,6 @@ Art. 38
 Trasporto di viaggiatori con autorizzazione federale
 
 Un’autorizzazione federale è necessaria per:
-
-10
-
 a.
 
 il servizio di linea internazionale;
@@ -718,16 +663,14 @@ c.
 le corse analoghe al servizio di linea, in particolare il trasporto su richiesta e
 le corse collettive.
 
-Trasporto di viaggiatori. O
-
 Art. 39
-
-745.11
 
 Deroghe alla privativa sul trasporto di viaggiatori
 (art. 5 LTV)
 
 1 Non sottostanno alla privativa sul trasporto di viaggiatori:
+
+10
 
 a.
 
@@ -754,9 +697,13 @@ f.
 le corse del traffico turistico nell’ambito delle quali gruppi di viaggiatori
 previamente costituiti sono depositati in una destinazione di viaggio comune
 e ricondotti al punto di partenza comune mediante un’ulteriore corsa effettuata dalla stessa impresa purché, oltre alla prestazione di trasporto
+
+Trasporto di viaggiatori. O
+
+745.11
+
 nell’ambito dell’offerta forfettaria, sia previsto per i viaggiatori l’alloggio
 nel luogo di destinazione (corse pendolari con alloggio);
-
 g.
 
 le corse circolari;
@@ -806,12 +753,6 @@ le imprese di trasporto partecipanti.
 
 3 Il foglio di viaggio è distribuito dall’UFT o da un servizio da esso designato.
 
-11
-
-745.11
-
-Trasporto di viaggiatori
-
 Art. 42
 
 Itinerario e fermate
@@ -819,9 +760,7 @@ Itinerario e fermate
 1 Quale itinerario deve essere scelto un percorso diretto tra il luogo di partenza e il
 
 luogo di destinazione.
-2 Le fermate possono essere allestite solo nei punti nodali più importanti del traspor-
-
-to pubblico. L’UFT può limitare il loro numero per servizio di trasporto.
+2 Le fermate possono essere allestite solo nei punti nodali più importanti del trasporto pubblico. L’UFT può limitare il loro numero per servizio di trasporto.
 3 Sono fatte salve le deroghe previste dagli accordi internazionali.
 4 I Cantoni provvedono a istituire fermate adeguate e ne assicurano il collegamento
 
@@ -829,6 +768,13 @@ al trasporto pubblico.
 5 D’intesa con le autorità interessate, l’UFT può stabilire i valichi di frontiera che
 
 devono essere utilizzati.
+
+11
+
+745.11
+
+Trasporto di viaggiatori
+
 Art. 43
 
 Ripartizione della prestazione di trasporto
@@ -846,19 +792,14 @@ a.
 
 l’impresa garantisce il rispetto delle disposizioni legali;
 
-b.17 ...
-c.18 non è gravemente pregiudicata l’esistenza, sui tratti diretti interessati, di
+b.21
+
+...
+
+c.22 non è gravemente pregiudicata l’esistenza, sui tratti diretti interessati, di
 un’offerta di trasporto comparabile coperta da uno o più contratti di pubblico
 servizio;
-d.19 ...
-
-17
-18
-19
-20
-
-12
-
+d.23 ...
 e.
 
 le corse sono effettuate con i veicoli direttamente a disposizione dell’impresa;
@@ -870,7 +811,7 @@ sono fatte salve le deroghe previste dagli accordi internazionali;
 
 g.
 
-tutte le imprese partecipanti dispongono di un’assicurazione minima conformemente all’articolo 3 dell’ordinanza del 20 novembre 195920 sull’assicurazione dei veicoli, che si applica in tutti gli Stati interessati;
+tutte le imprese partecipanti dispongono di un’assicurazione minima conformemente all’articolo 3 dell’ordinanza del 20 novembre 195924 sull’assicurazione dei veicoli, che si applica in tutti gli Stati interessati;
 
 h.
 
@@ -881,18 +822,8 @@ i.
 
 l’effettuazione del servizio di trasporto può avvenire in conformità con le
 disposizioni concernenti i tempi di guida e di riposo dei conducenti.
-Abrogata dal n. I dell’O del 2 set. 2015, con effetto dal 1° gen. 2016 (RU 2015 3217).
-Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° gen. 2016
-(RU 2015 3217).
-Abrogata dal n. I dell’O del 2 set. 2015, con effetto dal 1° gen. 2016 (RU 2015 3217).
-RS 741.31
-
-Trasporto di viaggiatori. O
-
-745.11
 
 2 L’autorizzazione può essere rilasciata soltanto se è stata approvata da tutti gli Stati
-
 interessati.
 3 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comuni-
 
@@ -906,7 +837,24 @@ trasporto e di sicurezza del traffico stradale.
 la verifica del rispetto delle disposizioni concernenti i tempi di guida e di riposo dei
 conducenti, in particolare per la verifica del rispetto dei piani di servizio presentati
 con la domanda.
+21
+22
+23
+24
+
+12
+
+Abrogata dal n. I dell’O del 2 set. 2015, con effetto dal 1° gen. 2016 (RU 2015 3217).
+Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° gen. 2016
+(RU 2015 3217).
+Abrogata dal n. I dell’O del 2 set. 2015, con effetto dal 1° gen. 2016 (RU 2015 3217).
+RS 741.31
+
+Trasporto di viaggiatori. O
+
 Art. 45
+
+745.11
 
 Rinnovo e modifica dell’autorizzazione
 
@@ -929,12 +877,12 @@ dell’autorizzazione ha ricevuto la relativa dichiarazione.
 4 L’impresa deve comunicare alla clientela e al pubblico la cessazione del servizio di
 
 trasporto.
-Art. 47
+Art. 4725
 
-Revoca dell’autorizzazione
+Ritiro dell’autorizzazione
 (art. 9 cpv. 3 lett. b LTV)
 
-Il DATEC revoca l’autorizzazione se non sono più soddisfatte le condizioni per il
+Il DATEC ritira l’autorizzazione se non sono più soddisfatte le condizioni per il
 rilascio.
 Art. 48
 
@@ -947,13 +895,7 @@ al più tardi sei mesi prima dell’inizio o del proseguimento delle corse.
 2 Le domande devono contenere le indicazioni menzionate al numero VI dell’alle-
 
 gato.
-
-13
-
-745.11
 Art. 49
-
-Trasporto di viaggiatori
 
 Consultazione
 
@@ -973,8 +915,17 @@ trasporto a un’altra impresa, purché ciò sia previsto nell’autorizzazione.
 2 L’autorizzazione contiene le seguenti indicazioni:
 
 a.
+25
 
 il tipo di servizio di trasporto;
+Nuovo testo giusta il n. I 8 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura
+ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1915).
+
+13
+
+745.11
+
+Trasporto di viaggiatori
 
 b.
 
@@ -1044,13 +995,7 @@ i cognomi e i nomi dei passeggeri nonché il luogo in cui salgono e scendono.
 
 3 Il titolare dell’autorizzazione provvede a cancellare i dati rilevati entro 100 giorni.
 
-14
-
-Trasporto di viaggiatori. O
-
 Art. 52
-
-745.11
 
 Informazioni ai passeggeri
 
@@ -1068,25 +1013,32 @@ prevedibile e temporanea, ad eccezione di carenze di capacità, possono essere i
 2 I veicoli impiegati devono essere immatricolati nel luogo ove ha sede il titolare
 
 dell’autorizzazione.
+
+14
+
+Trasporto di viaggiatori. O
+
 Art. 54
+
+745.11
 
 Battelli
 
 Le disposizioni concernenti l’immatricolazione di veicoli per le offerte di trasporto
 concessionarie di cui agli articoli 24–29 si applicano per analogia alle offerte di
 trasporto internazionale con i battelli.
-Art. 55
+Art. 5526
 
 Competenza
 
-Il DATEC è competente per il rilascio e la revoca delle autorizzazioni. L’UFT è
-competente per il rinnovo e la modifica.
+1 Il DATEC è competente per il rilascio, la revoca e il ritiro delle autorizzazioni.
+2 L’UFT è competente per il rinnovo e la modifica delle autorizzazioni.
 
 Capitolo 4: Contratto di trasporto
 Sezione 1:
 Trasporto di viaggiatori nel traffico concessionario e nel trasporto
 internazionale autorizzato
-Art. 55a21
+Art. 55a27
 
 Obblighi relativi alle tariffe
 (art. 15 LTV)
@@ -1095,24 +1047,12 @@ Obblighi relativi alle tariffe
 
 veicoli, all’attrattiva dell’offerta e alle coincidenze.
 2 Le imprese coordinano la tariffazione in modo da attenuare i picchi della domanda
-
 ed equilibrare i gradi di utilizzo dei veicoli e dell’infrastruttura.
 3 Nel caso di titoli di trasporto validi solo su determinate tratte e vincolati a una o
 
 più corse, dev’essere possibile modificarne la validità mediante il pagamento di un
 adeguato supplemento.
-
-21
-
-Introdotto dal n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1695).
-
-15
-
-745.11
-
-Trasporto di viaggiatori
-
-Art. 5622
+Art. 5628
 
 Trasporto diretto nel traffico concessionario
 (art. 16 LTV)
@@ -1127,6 +1067,11 @@ ordinato in virtù dell’articolo 28 capoverso 1 LTV e nel traffico a lunga dis
 3 Nell’ambito del restante traffico concessionario, le imprese devono offrire il tra-
 
 sporto diretto se:
+
+26
+27
+28
+
 a.
 
 le condizioni tecniche lo permettono;
@@ -1134,6 +1079,18 @@ le condizioni tecniche lo permettono;
 b.
 
 il vantaggio per i viaggiatori supera il dispendio economico per le imprese.
+
+Nuovo testo giusta il n. I 8 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura
+ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1915).
+Introdotto dal n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1695).
+Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1695).
+
+15
+
+745.11
+
+Trasporto di viaggiatori
 
 4 La concessione stabilisce per quali linee dei trasporti a lunga distanza, regionali e
 
@@ -1144,7 +1101,6 @@ Titolo di trasporto
 (art. 19 e 20 LTV)
 
 1 I viaggiatori devono essere in possesso di titoli di trasporto validi. Essi devono
-
 conservarli per la durata del viaggio e presentarli su richiesta alle persone incaricate
 del controllo.
 2 Le tariffe possono prevedere l’obbligo per i viaggiatori di obliterare i titoli di
@@ -1162,11 +1118,6 @@ con autobus
 
 le, l’impresa deve emettere per i passeggeri un titolo di trasporto individuale o
 collettivo sul quale figurano:
-
-22
-
-16
-
 a.
 
 il nome e l’indirizzo dell’impresa di trasporto;
@@ -1191,20 +1142,13 @@ f.
 
 il cognome e il nome del passeggero o dei passeggeri;
 
-Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1695).
-
-Trasporto di viaggiatori. O
-
 g.
-
-745.11
 
 le condizioni contrattuali che, per quanto ammissibile, derogano alle disposizioni legali.
 
 2 Sono fatte salve le deroghe previste dagli accordi internazionali.
 
-Art. 58a23
+Art. 58a29
 
 Sistemi d’informazione sui viaggiatori senza titolo di trasporto
 valido: trattamento dei dati, accesso e sicurezza dei dati
@@ -1217,6 +1161,17 @@ l’identificazione dei viaggiatori stessi.
 2 I dati possono essere consultati e trattati soltanto dalle persone che li necessitano
 
 per riscuotere un supplemento o identificare un viaggiatore.
+
+29
+
+16
+
+Introdotto dal n. I dell’O del 2 set. 2015, in vigore dal 1° gen. 2016 (RU 2015 3217).
+
+Trasporto di viaggiatori. O
+
+745.11
+
 3 Chiunque è messo a conoscenza di mutazioni, deve rettificare senza indugio i dati
 
 in suo possesso.
@@ -1226,7 +1181,7 @@ i dati sono resi accessibili mediante procedura di richiamo, il gestore del
 sistema d’informazione e l’impresa richiamante devono garantire che i dati stessi
 possano essere richiamati soltanto dalle persone che li necessitano per riscuotere il
 supplemento o identificare un viaggiatore.
-Art. 58b24
+Art. 58b30
 
 Sistemi d’informazione sui viaggiatori senza titolo di trasporto
 valido: accesso e rettifica
@@ -1237,18 +1192,14 @@ valido: accesso e rettifica
 viaggiatori senza titolo di trasporto valido o la rettifica dei dati stessi, occorre presentare una domanda scritta al gestore del sistema d’informazione. Nella domanda è
 necessario identificarsi.
 2 Il gestore del sistema d’informazione deve verificare almeno una volta al mese se
-vi sono dati da cancellare secondo l’articolo 20a capoverso 4 lettera b LTV.
 
+vi sono dati da cancellare secondo l’articolo 20a capoverso 4 lettera b LTV.
 Art. 59
 
 Esclusione dal trasporto in generale
-(art. 12 cpv. 2 LTV)25
+(art. 12 cpv. 2 LTV)31
 
 1 L’impresa può escludere dal trasporto le persone che:
-
-23
-24
-25
 
 a.
 
@@ -1263,17 +1214,6 @@ c.
 non osservano le prescrizioni sull’uso e il comportamento oppure non si
 conformano agli ordini del personale.
 
-Introdotto dal n. I dell’O del 2 set. 2015, in vigore dal 1° gen. 2016 (RU 2015 3217).
-Introdotto dal n. I dell’O del 2 set. 2015, in vigore dal 1° gen. 2016 (RU 2015 3217).
-Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004
-sulle pubblicazioni ufficiali (RS 170.512)
-
-17
-
-745.11
-
-Trasporto di viaggiatori
-
 2 Per motivi di sicurezza, i bambini possono essere esclusi da determinati generi di
 
 trasporto anche se accompagnati da un adulto.
@@ -1287,12 +1227,24 @@ traffico concessionario
 
 to alla pratica di uno sport se le condizioni meteorologiche sono sfavorevoli per tale
 tipo di sport, in particolare nel caso di pericolo di valanghe.
-2 Il contratto di trasporto può prevedere la possibilità da parte dell’impresa di esclu-
-
-dere una persona dal trasporto finalizzato alla pratica di uno sport e, in caso di
+2 Il contratto di trasporto può prevedere la possibilità da parte dell’impresa di escludere una persona dal trasporto finalizzato alla pratica di uno sport e, in caso di
 recidiva o in casi gravi, di ritirare il relativo titolo di trasporto se, nella zona servita
 dall’impresa e immediatamente prima del trasporto previsto, tale persona ha messo
 in pericolo terzi e vi è motivo di ritenere che possa continuare a farlo.
+
+30
+31
+
+Introdotto dal n. I dell’O del 2 set. 2015, in vigore dal 1° gen. 2016 (RU 2015 3217).
+Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004
+sulle pubblicazioni ufficiali (RS 170.512)
+
+17
+
+745.11
+
+Trasporto di viaggiatori
+
 3 Un pericolo per terzi può essere dato in particolare dal fatto che la persona interes-
 
 sata:
@@ -1319,8 +1271,8 @@ Mancata coincidenza nel traffico concessionario
 (art. 21 LTV)
 
 1 Se il ritardo o la soppressione di una corsa nel traffico concessionario impedisce
-
 loro di proseguire il viaggio con la corsa prevista nell’orario, i viaggiatori possono:
+
 a.
 
 rinunciare al proseguimento del viaggio e chiedere il rimborso del prezzo del
@@ -1345,17 +1297,9 @@ acconsentire al proseguimento del viaggio con un altro vettore di trasporto.
 
 borso delle spese supplementari, al massimo tuttavia per un pernottamento e una
 prima colazione.
-3 I viaggiatori devono annunciare le loro pretese senza indugio, altrimenti ne per-
-
-dono il diritto.
-
-18
-
-Trasporto di viaggiatori. O
+3 I viaggiatori devono annunciare le loro pretese senza indugio, altrimenti ne perdono il diritto.
 
 Art. 62
-
-745.11
 
 Bagaglio a mano
 (art. 23 cpv. 1 LTV)
@@ -1368,9 +1312,22 @@ Bagagli a mano esclusi
 
 1 Non possono essere portati come bagagli a mano:
 
-a.26 le materie e gli oggetti il cui trasporto è vietato, in particolare in base
-all’ordinanza del 29 novembre 200227 concernente il trasporto di merci pericolose su strada (SDR);
+a.32 le materie e gli oggetti il cui trasporto è vietato, in particolare in base
+all’ordinanza del 29 novembre 200233 concernente il trasporto di merci pericolose su strada (SDR);
+32
+33
+
+18
+
+Nuovo testo giusta l’all. n. II 7 dell’O del 25 mag. 2016 sul trasporto di merci, in vigore
+dal 1° lug. 2016 (RU 2016 1859).
+RS 741.621
+
+Trasporto di viaggiatori. O
+
 b.
+
+745.11
 
 le cose che non soddisfano le disposizioni tariffali su massa, dimensioni e
 imballaggio;
@@ -1384,11 +1341,12 @@ d.
 le cose che recano incomodo agli altri viaggiatori o che possono provocare
 danni.
 
-2 Se vi è il sospetto che il viaggiatore porti con sé cose escluse dal trasporto,
+2 Se vi è il sospetto che il viaggiatore porti
 
+con sé cose escluse dal trasporto,
 l’impresa può ispezionare il contenuto del bagaglio a mano in presenza del viaggiatore.
-3 Le tariffe disciplinano le condizioni di ammissione di cani e piccoli animali docili.
 
+3 Le tariffe disciplinano le condizioni di ammissione di cani e piccoli animali docili.
 Esse determinano se e per quali animali deve essere pagato un prezzo di trasporto.
 
 Sezione 2: Trasporto di bagagli
@@ -1398,8 +1356,8 @@ Bagagli esclusi dal trasporto nel traffico concessionario
 
 1 Non possono essere inviati come bagagli:
 
-a. 28 le materie e gli oggetti il cui trasporto è vietato, in particolare in base alla
-SDR29;
+a. 34 le materie e gli oggetti il cui trasporto è vietato, in particolare in base alla
+SDR35;
 b.
 
 le cose che non soddisfano le disposizioni tariffali su massa, dimensioni e
@@ -1412,25 +1370,7 @@ animali viventi.
 2 Se vi è il sospetto che siano trasportate cose escluse dal trasporto, l’impresa può
 
 ispezionare i bagagli.
-
-26
-27
-28
-29
-
-Nuovo testo giusta il n. II 7 dell’all. all’O del 25 mag. 2016 sul trasporto di merci, in
-vigore dal 1° lug. 2016 (RU 2016 1859).
-RS 741.621
-Nuovo testo giusta il n. II 7 dell’all. all’O del 25 mag. 2016 sul trasporto di merci, in
-vigore dal 1° lug. 2016 (RU 2016 1859).
-RS 741.621
-
-19
-
-745.11
 Art. 65
-
-Trasporto di viaggiatori
 
 Trasporto di bagagli nel traffico concessionario
 
@@ -1447,12 +1387,22 @@ Trasporto di bagagli nel servizio di linea internazionale con autobus
 
 rale possono essere trasportati solo i bagagli a mano e i bagagli dei passeggeri che
 viaggiano con la stessa corsa.
-2 Al passeggero è consegnato un documento di trasporto. Quest’ultimo rende possi-
+2 Al passeggero è consegnato un documento di trasporto. Quest’ultimo rende possibile una chiara identificazione di ogni unità di bagaglio e contiene il nome e l’indirizzo dell’impresa.
 
-bile una chiara identificazione di ogni unità di bagaglio e contiene il nome e l’indirizzo dell’impresa.
-3 È vietato il trasporto di bagagli nello spazio riservato ai passeggeri. Nel portabaga-
+34
+35
 
-gli possono essere trasportati esclusivamente i bagagli.
+Nuovo testo giusta l’all. n. II 7 dell’O del 25 mag. 2016 sul trasporto di merci, in vigore
+dal 1° lug. 2016 (RU 2016 1859).
+RS 741.621
+
+19
+
+745.11
+
+Trasporto di viaggiatori
+
+3 È vietato il trasporto di bagagli nello spazio riservato ai passeggeri. Nel portabagagli possono essere trasportati esclusivamente i bagagli.
 4 Ogni passeggero ha diritto al trasporto di almeno un’unità di bagaglio di dimen-
 
 sioni e peso adeguati.
@@ -1494,18 +1444,10 @@ Vendita dei bagagli non ritirati nel traffico concessionario
 1 Nel traffico concessionario, i bagagli non ritirati possono essere venduti dopo tre
 
 mesi dalla scadenza del termine di ritiro.
-
-20
-
-Trasporto di viaggiatori. O
-
-745.11
-
 2 I bagagli il cui contenuto è visibilmente deperibile o quelli il cui valore non copre
 
 le spese di conservazione possono essere venduti immediatamente.
 3 L’avente diritto deve essere avvertito almeno cinque giorni prima della vendita, se
-
 la natura dei bagagli lo consente.
 4 L’impresa ha i diritti e gli obblighi di una mandataria dell’avente diritto. Essa
 
@@ -1521,9 +1463,14 @@ riconsegnati o messi a disposizione entro 14 giorni dal termine di consegna.
 2 Se i bagagli non sono riconsegnati, l’avente diritto può esigere che gli sia attestata
 
 la data in cui ne ha chiesto la riconsegna.
-3 Nel caso di perdita totale o parziale dei bagagli, l’impresa deve risarcire o rimbor-
+20
 
-sare esclusivamente:
+Trasporto di viaggiatori. O
+
+745.11
+
+3 Nel caso di perdita totale o parziale dei bagagli, l’impresa deve risarcire o rimborsare esclusivamente:
+
 a.
 
 il danno comprovato, tuttavia per un massimo di 2000 franchi per unità di
@@ -1567,17 +1514,11 @@ b.
 sono stati annunciati dall’avente diritto al momento della riconsegna o, se il
 danno non era visibile, entro tre giorni dalla riconsegna.
 
-21
-
-745.11
-
-Trasporto di viaggiatori
-
 2 Nel verbale sono riportati la massa e lo stato dei bagagli e, se possibile, la portata
-
 del danno, la sua causa e il momento in cui si è verificato. Il verbale deve essere
 compilato possibilmente in presenza dell’avente diritto.
 3 Una copia del verbale deve essere consegnata gratuitamente all’avente diritto.
+
 Quest’ultimo può chiedere un accertamento giudiziale.
 4 In caso di danneggiamento, l’impresa deve pagare un’indennità corrispondente al
 
@@ -1591,6 +1532,12 @@ in caso di danneggiamento totale, l’importo pagabile per perdita totale;
 b.
 
 in caso di danneggiamento parziale, l’importo pagabile per perdita della parte danneggiata.
+
+21
+
+745.11
+
+Trasporto di viaggiatori
 
 Art. 74
 
@@ -1645,14 +1592,9 @@ Veicoli a motore accompagnati (carico di autoveicoli)
 1 L’impresa risponde, per i veicoli a motore accompagnati ammessi al trasporto, fino
 
 a concorrenza di 8000 franchi per veicolo.
+2 Nel caso di riconsegna ritardata, l’indennità non può eccedere il prezzo del tra-
 
-22
-
-Trasporto di viaggiatori. O
-
-745.11
-
-2 Nel caso di riconsegna ritardata, l’indennità non può eccedere il prezzo del trasporto.
+sporto.
 3 L’impresa non è responsabile del danneggiamento o della perdita di oggetti lasciati
 
 nel veicolo. Essa risponde del danneggiamento o della perdita degli oggetti trasportati nel veicolo soltanto se i danni sono dovuti a sua colpa.
@@ -1663,6 +1605,13 @@ Art. 77
 
 gnarla senza indugio al personale della stessa.
 2 L’impresa è considerata ritrovatore, ma non ha diritto alla mercede.
+
+22
+
+Trasporto di viaggiatori. O
+
+745.11
+
 3 Se la conosce, l’impresa deve avvisare la persona che ha smarrito la cosa e custo-
 
 dire debitamente la cosa trovata.
@@ -1671,7 +1620,6 @@ dire debitamente la cosa trovata.
 cosa trovata. La vendita all’incanto deve essere pubblicata. Le cose trovate il cui
 valore attuale non supera i 50 franchi possono essere vendute all’incanto o a trattative private già dopo un mese. Il ricavo della vendita sostituisce la cosa.
 5 Le cose trovate che richiedono spese di conservazione elevate o che sono esposte a
-
 rapido deterioramento possono essere vendute immediatamente. Il ricavo della vendita sostituisce la cosa.
 
 Capitolo 5: Controlli, obblighi di collaborazione e trattamento di dati
@@ -1701,19 +1649,13 @@ b.
 
 procurarsi in loco copie o estratti dei libri contabili e dei documenti.
 
-23
-
-745.11
-
-Trasporto di viaggiatori
-
 4 Le interruzioni dell’esercizio impreviste, segnatamente in caso di calamità naturali
 
 o incidenti, devono essere annunciate immediatamente all’UFT e alla clientela
 interessata.
-5 Per il resto, si applica l’ordinanza del 28 giugno 200030 concernente le inchieste
-
+5 Per il resto, si applica l’ordinanza del 28 giugno 200036 concernente le inchieste
 sugli infortuni.
+
 Art. 79
 
 Trattamento dei dati da parte dell’UFT
@@ -1722,6 +1664,19 @@ Trattamento dei dati da parte dell’UFT
 1 Ai fini della pianificazione dei trasporti, l’UFT può chiedere alle imprese i seguenti
 
 dati concernenti le linee, i tratti di linee e le zone:
+
+36
+
+[RU 2000 2103, 2006 4705 II 68, 2011 4573 art. 2 lett. b 4575. RU 2015 215 art. 59. n.
+2]. Vedi ora l’O del 17 dic. 2014 concernente le inchieste sulla sicurezza in caso di eventi
+imprevisti nei trasporti (RS 742.161).
+
+23
+
+745.11
+
+Trasporto di viaggiatori
+
 a.
 
 numero di passeggeri per il traffico giornaliero medio, per il traffico feriale
@@ -1765,24 +1720,9 @@ autorizzazioni, nonché il contenuto e la durata della relativa concessione o au
 Capitolo 6: Misure amministrative
 Art. 81
 (art. 61 LTV)
-1 Se constata che un’impresa viola ripetutamente la privativa sul trasporto di viag-
-
-giatori o le disposizioni della concessione o dell’autorizzazione, l’UFT concede
+1 Se constata che un’impresa viola ripetutamente la privativa sul trasporto di viaggiatori o le disposizioni della concessione o dell’autorizzazione, l’UFT concede
 all’impresa un termine entro il quale conformarsi ai suoi obblighi, avvertendola che,
 in caso di mancato adempimento, saranno disposte sanzioni amministrative.
-
-30
-
-24
-
-[RU 2000 2103, 2006 4705 II 68, 2011 4573 art. 2 lett. b 4575. RU 2015 215 art. 59. n.
-2]. Vedi ora l’o del 17 dic. 2014 concernente le inchieste sulla sicurezza in caso di eventi
-imprevisti nei trasporti (RS 742.161).
-
-Trasporto di viaggiatori. O
-
-745.11
-
 2 L’UFT può disporre sanzioni amministrative quando:
 
 a.
@@ -1812,6 +1752,12 @@ vietare la presa in consegna di passeggeri.
 
 re i veicoli.
 
+24
+
+Trasporto di viaggiatori. O
+
+745.11
+
 Capitolo 7: Disposizioni finali
 Art. 82
 
@@ -1820,17 +1766,17 @@ Diritto previgente: abrogazione
 Sono abrogate le seguenti ordinanze:
 1.
 
-ordinanza del 25 novembre 199831 sulla concessione per il trasporto di viaggiatori,
+ordinanza del 25 novembre 199837 sulla concessione per il trasporto di viaggiatori,
 
 2.
 
-ordinanza del 5 novembre 198632 sul trasporto pubblico.
+ordinanza del 5 novembre 198638 sul trasporto pubblico.
 
 Art. 83
 
 Modifica del diritto vigente
 
-…33
+...39
 Art. 84
 
 Disposizioni transitorie
@@ -1849,9 +1795,9 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2010.
 
-31
-32
-33
+37
+38
+39
 
 [RU 1999 721, 2000 2103 all. n. II 5, 2005 1167 all. n. II 5, 2008 3547]
 [RU 1986 1991, 1994 1848 2714, 1996 3035, 1999 719, 2004 2697]
@@ -1863,7 +1809,7 @@ La mod. può essere consultata alla RU 2009 6027.
 
 Trasporto di viaggiatori
 
-Allegato34
+Allegato40
 (art. 12 cpv. 2 e 48 cpv. 2)
 I
 Tutte le domande di concessione devono contenere:
@@ -1928,7 +1874,7 @@ informazioni sulle condizioni di lavoro e sui contratti collettivi di lavoro.
 II
 Le domande di concessione per autobus devono contenere, oltre a quanto menzionato nel numero I:
 
-34
+40
 
 26
 
@@ -1942,7 +1888,9 @@ b.
 una copia dell’autorizzazione di accesso alla professione di trasportatore su
 strada.
 
-Aggiornato dal n. II dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1695).
+Aggiornato dal n. II dell’O del 29 mag. 2013 (RU 2013 1695) e dal n. I 8 dell’O del 13
+mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020
+(RU 2020 1915).
 
 Trasporto di viaggiatori. O
 
@@ -1971,7 +1919,8 @@ V
 Le domande di concessione per le ferrovie devono contenere, oltre a quanto menzionato nel numero I:
 a.
 
-l’attestazione del diritto di utilizzare l’infrastruttura ferroviaria conformemente all’articolo 5 della legge federale del 20 dicembre 195735 sulle ferrovie o all’articolo 3 dell’ordinanza del 25 novembre 199836 concernente
+l’attestazione del diritto di utilizzare l’infrastruttura ferroviaria conformemente agli articoli 8c e 8d della legge federale del 20 dicembre 195741 sulle
+ferrovie o all’articolo 3 dell’ordinanza del 25 novembre 199842 concernente
 l’accesso alla rete ferroviaria;
 
 b.
@@ -1983,8 +1932,8 @@ del 25 novembre 1998 concernente l’accesso alla rete ferroviaria.
 VI
 1. Le domande di autorizzazione federale devono contenere:
 
-35
-36
+41
+42
 
 a.
 
