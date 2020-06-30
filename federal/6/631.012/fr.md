@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2020-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20200601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20200601-fr-pdf-a.pdf"
+version: "2020-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20200701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20200701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’allégements douaniers selon leur emploi
 631.012
 
 (Ordonnance sur les allégements douaniers, OADou)
-du 4 avril 2007 (Etat le 1er juin 2020)
+du 4 avril 2007 (Etat le 1er juillet 2020)
 
 Le Département fédéral des finances (DFF),
 vu l’art. 14, al. 1, let. b, 2 et 5 de la loi du 18 mars 2005 sur les douanes (LD)1,
@@ -802,8 +802,8 @@ Mise à jour par le ch. I des O du DFF du 12 août 2016 (RO 2016 2947), du 28 oc
 (RO 2016 4035), des O du DFF du 11 août 2017 (RO 2017 4889), du 1er nov. 2017
 (RO 2017 6665), le ch. I de l’O de la DGD du 4 déc. 2018 (RO 2018 4947), le ch. I de l’O
 du DFF du 9 août 2019 (RO 2019 2569), le ch. I de l’O du DFF du 19 nov. 2019
-(RO 2019 3745), le ch. I de l’O de la DGD du 19 mai 2020, en vigueur depuis le
-1er juin 2020 (RO 2020 1763).
+(RO 2019 3745) et le ch. I des O de la DGD du 19 mai 2020 (RO 2020 1763) et du
+23 juin 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2601).
 
 11
 
@@ -1232,18 +1232,6 @@ pour la fabrication de
 denrées alimentaires avec
 résidus pour
 l’affouragement
-pour l’alimentation
-humaine sans résidus pour
-l’affouragement
-pour l’alimentation
-humaine sans résidus pour
-l’affouragement
-pour l’alimentation
-humaine sans résidus pour
-l’affouragement
-pour la fabrication de
-pâtes alimentaires
-pour usages techniques
 
 1008.
 
@@ -1256,6 +1244,16 @@ pour usages techniques
 1008.
 
 1008.
+
+1008.
+
+1102.
+1102.
+1102.
+1103.
+1103.
+1103.
+1103.
 
 10 29
 
@@ -1271,7 +1269,15 @@ pour usages techniques
 
 60 39
 
-1008.
+90 27
+
+20 10
+90 51
+90 61
+11 19
+11 19
+11 99
+13 90
 
 Sarrasin
 
@@ -1286,27 +1292,23 @@ Quinoa (Chenopodium quinoa)
 Triticale
 
 Autres céréales
-90 27
-
-1102.
-1102.
-1102.
-1103.
-1103.
-1103.
-1103.
-
-20 10
-90 51
-90 61
-11 19
-11 19
-11 99
-13 90
 
 Farine de maïs
 Farine de riz
 Farines d’autres céréales
+
+pour l’alimentation
+humaine sans résidus pour
+l’affouragement
+pour l’alimentation
+humaine sans résidus pour
+l’affouragement
+pour l’alimentation
+humaine sans résidus pour
+l’affouragement
+pour la fabrication de
+pâtes alimentaires
+pour usages techniques
 
 Semoule de blé dur, en récipients
 de plus de 5 kg
@@ -1331,13 +1333,13 @@ exempt
 
 1.50
 
-5.––
-
-5.––
+5.50
 
 5.50
 
-5.––
+5.50
+
+5.50
 
 20.—
 20.—
