@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "710.112"
 title: "Ausführungsbestimmungen über die Energieverwendung im Gebäudebereich"
 lang: "de"
-version: "2018-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/710.112/versions/1407/show_as_json"
+version: "2020-07-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/710.112/versions/1417/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13849"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über die Energieverwendung im Gebäudebereich
 
-vom 07.02.2017 (Stand 01.01.2018)
+vom 07.02.2017 (Stand 01.07.2020)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -66,6 +66,14 @@ beschliesst:
 
 <sup>2</sup> Handelt es sich um baubewilligungspflichtige Vorhaben, erfolgt die Prüfung sowie die Gewährung von Ausnahmen im Rahmen der MuKEn jeweils im Rahmen des Baubewilligungsverfahrens.
 
+###### Art. 6a \* Verwendung der Ersatzabgabe
+
+<sup>1</sup> Die Ersatzabgaben gemäss Art. 1 Abs. 1 Bst. c dieser Ausführungsbestimmungen sind von den Einwohnergemeinden zur Erzeugung von elektrischer Energie aus erneuerbaren Energiequellen innerhalb des Kantons zu verwenden.
+
+<sup>2</sup> Die Einwohnergemeinden können die Verwaltung und Verwendung der Ersatzabgaben alleine oder mit anderen Einwohnergemeinden zusammen besorgen, oder Dritten übertragen.
+
+<sup>3</sup> Die Rechnungs- bzw. Geschäfts- und Rechnungsprüfungskommission der Einwohnergemeinden beaufsichtigen die Erhebung und die Verwendung der Ersatzabgaben.
+
 ###### Art. 7 Übertragung von Vollzugsaufgaben an Private
 
 <sup>1</sup> Der Kanton und die Einwohnergemeinden können öffentlich-rechtliche Körperschaften, Private und private Organisationen zum Vollzug beiziehen und diesen insbesondere Prüf-, Kontroll- und Überwachungsaufgaben übertragen. Sie erteilen den zum Vollzug beigezogenen Dritten Leistungsaufträge und überprüfen periodisch deren Tätigkeiten.
@@ -80,11 +88,15 @@ beschliesst:
 
 <sup>1</sup> Im Sinne der Massnahme G5 des Energiekonzepts 2009 wird für Bauten, die den zertifizierten Standard Minergie P oder Minergie P Eco erfüllen, die Konstruktionsstärke der Aussenwand und des Dachs nicht berücksichtigt.
 
-Informationen zum Erlass
+**Informationen zum Erlass**
 
 Ursprüngliche Fundstelle: OGS 2017, 8
 
 Ursprüngliches Inkrafttreten: 1. Januar 2018
+
+Geändert durch:
+
+- Nachtrag vom 10. März 2020, in Kraft seit 1. Juli 2020 (OGS 2020, 6)
 
 Aufgehobener Erlass:
 
@@ -97,12 +109,14 @@ OGS 2017, 8
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 07.02.2017 | 01.01.2018 | Erlass | Erstfassung | OGS 2017, 8 |
+| 10.03.2020 | 01.07.2020 | Art. 6a | eingefügt | OGS 2020, 6 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 07.02.2017 | 01.01.2018 | Erstfassung | OGS 2017, 8 |
+| Art. 6a | 10.03.2020 | 01.07.2020 | eingefügt | OGS 2020, 6 |
 
 [^1]: GDB 101.0
 [^2]: GDB 710.1
