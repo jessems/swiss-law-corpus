@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.111.1"
 title: "Verordnung über die Universität"
 lang: "de"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/114332/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/188847/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21035"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Universität (UniV)
-vom 12.09.2012 (Stand 01.08.2019)
+vom 12.09.2012 (Stand 01.07.2020)
 
 gestützt auf die Artikel 5, 18, 21, 22, 24, 27, 29, 29d, 29f, 62a, 63, 64a, 65, 65a,
 65b, 67, 68, 78a und 81 des Gesetzes vom 5. September 1996 über die Universität (UniG)1),
@@ -98,8 +98,8 @@ g * den Chor der Universität,
 h * das Bernische Studententheater sowie
 i * die Uni Big Band.
 2
-Die Universität kann weitere soziale und kulturelle Einrichtungen für eine beschränkte Dauer unterhalten und unterstützen. Die Erziehungsdirektion bezeichnet diese auf Antrag der Universität durch Verordnung und legt die Dauer
-fest. *
+Die Universität kann weitere soziale und kulturelle Einrichtungen für eine beschränkte Dauer unterhalten und unterstützen. Die Bildungs- und Kulturdirektion bezeichnet diese auf Antrag der Universität durch Verordnung und legt die
+Dauer fest. *
 
 2 Studium
 2.1 Akademisches Jahr
@@ -555,7 +555,7 @@ die Anerkennung anderer Studienleistungen,
 die Anforderungen für die Verleihung von Bachelor- und Masterdiplomen
 sowie Doktoraten.
 3
-Die Erziehungsdirektion genehmigt die Reglemente.
+Die Bildungs- und Kulturdirektion genehmigt die Reglemente. *
 
 2.7 Studiendauer, Verlängerung und Beurlaubung
 Art. 34
@@ -713,7 +713,8 @@ Die Doktorandengebühr beträgt 200 Franken pro Semester.
 
 3
 
-Die Erziehungsdirektion legt die Gebühren für die Promotion und die Habilitation gemäss Artikel 65b UniG fest.
+Die Bildungs- und Kulturdirektion legt die Gebühren für die Promotion und die
+Habilitation gemäss Artikel 65b UniG fest. *
 Art. 45
 Auskultantinnen und Auskultanten
 1
@@ -1683,8 +1684,7 @@ und Dozenten sowie die Assistentinnen und Assistenten nur, sofern sie im Bericht
 
 Die Rektorin oder der Rektor erstellt jährlich einen Bericht über sämtliche
 Nebenbeschäftigungen der ordentlichen und ausserordentlichen Professorinnen und Professoren. Die Universitätsleitung genehmigt den Bericht und leitet
-allfällige Massnahmen ein. Sie stellt der Erziehungsdirektion eine Kopie des
-Berichts zur Kenntnisnahme zu.
+allfällige Massnahmen ein. Sie stellt der Bildungs- und Kulturdirektion eine Kopie des Berichts zur Kenntnisnahme zu. *
 Art. 95
 Bewilligung
 1
@@ -1752,8 +1752,8 @@ der zuständigen Fakultät einen Urlaub gewähren, damit sie frei von Lehrverpfl
 Art. 99
 Urlaub nach Ablauf der Amtstätigkeit
 1
-Die Erziehungsdirektion kann der Rektorin oder dem Rektor bzw. den Vizerektorinnen oder Vizerektoren auf Antrag nach Ablauf ihrer Amtstätigkeit einen
-ausserordentlichen Urlaub gewähren.
+Die Bildungs- und Kulturdirektion kann der Rektorin oder dem Rektor bzw.
+den Vizerektorinnen oder Vizerektoren auf Antrag nach Ablauf ihrer Amtstätigkeit einen ausserordentlichen Urlaub gewähren. *
 2
 
 Die Universitätsleitung kann den Dekaninnen oder Dekanen nach Ablauf ihrer
@@ -1936,16 +1936,15 @@ Dienstleistungen keine Leistungsentgelte an ihre Mitarbeiterinnen und Mitarbeite
 Art. 113
 Verfahren
 1
-Die Erziehungsdirektion und der Senat stellen dem Regierungsrat gemeinsam
-Antrag auf Wahl oder Anstellung der Mitglieder der Universitätsleitung.
+Die Bildungs- und Kulturdirektion und der Senat stellen dem Regierungsrat
+gemeinsam Antrag auf Wahl oder Anstellung der Mitglieder der Universitätsleitung. *
 2
 
 Kommt kein gemeinsamer Antrag zustande, so setzt der Regierungsrat bis zu
 einem definitiven Entscheid eine interimistische Universitätsleitung ein.
 3
 
-Die Erziehungsdirektion regelt das Verfahren für die Wahl oder Anstellung von
-Mitgliedern der Universitätsleitung durch Verordnung.
+Die Bildungs- und Kulturdirektion regelt das Verfahren für die Wahl oder Anstellung von Mitgliedern der Universitätsleitung durch Verordnung. *
 Art. 114
 Amtsdauer
 1
@@ -1995,12 +1994,12 @@ Die Kündigungsfrist für die Anstellung als Verwaltungsdirektorin oder Verwaltu
 Art. 118
 Verfahren
 1
-Beabsichtigt die Erziehungsdirektion gemeinsam mit dem Senat die Nichtwiederwahl eines Mitglieds der Universitätsleitung, seine Abberufung während der
-Amtsperiode oder die Kündigung der Verwaltungsdirektorin oder des Verwaltungsdirektors, so ist dem Regierungsrat ein entsprechender gemeinsamer Antrag zu stellen.
+Beabsichtigt die Bildungs- und Kulturdirektion gemeinsam mit dem Senat die
+Nichtwiederwahl eines Mitglieds der Universitätsleitung, seine Abberufung während der Amtsperiode oder die Kündigung der Verwaltungsdirektorin oder des
+Verwaltungsdirektors, so ist dem Regierungsrat ein entsprechender gemeinsamer Antrag zu stellen. *
 2
 
-Bei Uneinigkeit entscheidet die Erziehungsdirektion, ob dem Regierungsrat
-Antrag gestellt wird.
+Bei Uneinigkeit entscheidet die Bildungs- und Kulturdirektion, ob dem Regierungsrat Antrag gestellt wird. *
 
 5.3 Verträge
 Art. 119
@@ -2053,22 +2052,20 @@ die Grundlage für die Mitwirkung des Kantons bei der Hochschulplanung des
 Bundes.
 3
 
-Die Erziehungsdirektion stellt die Mitwirkung der betroffenen Direktionen, die
-Universitätsleitung diejenige der betroffenen Organisationseinheiten sicher.
-
-6.2 Leistungsauftrag
-Art. 123
-1
-Der Leistungsauftrag des Regierungsrates wird in der Regel für einen Zeitraum von vier Jahren beschlossen.
+Die Bildungs- und Kulturdirektion stellt die Mitwirkung der betroffenen Direktionen, die Universitätsleitung diejenige der betroffenen Organisationseinheiten
+sicher. *
 
 41
 
 436.111.1
 
+6.2 Leistungsauftrag
+Art. 123
+1
+Der Leistungsauftrag des Regierungsrates wird in der Regel für einen Zeitraum von vier Jahren beschlossen.
 2
 
-Die Erziehungsdirektion erarbeitet den Leistungsauftrag in Zusammenarbeit
-mit der Universität.
+Die Bildungs- und Kulturdirektion erarbeitet den Leistungsauftrag in Zusammenarbeit mit der Universität. *
 3
 
 Die finanziellen Eckwerte der Leistungserbringung werden gemäss Artikel 129
@@ -2087,11 +2084,13 @@ Finanzhaushalts Kürzungen vorgenommen, passt der Regierungsrat den Leistungsauf
 Art. 124
 Abgabe
 1
-Die Universität legt der zuständigen Stelle der Erziehungsdirektion jährlich ihren Geschäftsbericht mit den Tätigkeitsschwerpunkten und der Jahresrechnung
-vor.
+Die Universität legt der zuständigen Stelle der Bildungs- und Kulturdirektion
+jährlich ihren Geschäftsbericht mit den Tätigkeitsschwerpunkten und der
+Jahresrechnung vor. *
 2
 
-Die Erziehungsdirektion bestimmt den Zeitpunkt der Abgabe unter Berücksichtigung der gesamtstaatlichen Prozesse.
+Die Bildungs- und Kulturdirektion bestimmt den Zeitpunkt der Abgabe unter
+Berücksichtigung der gesamtstaatlichen Prozesse. *
 3
 
 Der Geschäftsbericht wird dem Grossen Rat zur Kenntnis gebracht, zusammen mit dem Bericht der Finanzkontrolle zur Jahresrechnung und dem Genehmigungsbeschluss des Regierungsrates.
@@ -2106,29 +2105,28 @@ Jahresrechnung
 1
 Die Jahresrechnung der Universität besteht aus Bilanz, Erfolgsrechnung,
 Geldflussrechnung und einem Anhang.
-2
-
-Der Anhang enthält ergänzende und erläuternde Informationen nach den Vorgaben des Rechnungslegungsstandards der Finanzbuchhaltung gemäss Artikel
-131 Absatz 2.
 
 436.111.1
 
 42
 
+2
+
+Der Anhang enthält ergänzende und erläuternde Informationen nach den Vorgaben des Rechnungslegungsstandards der Finanzbuchhaltung gemäss Artikel
+131 Absatz 2.
 3
 
 Die Jahresrechnung ist durch die Finanzkontrolle des Kantons bis zu dem von
-der Erziehungsdirektion nach Massgabe der gesamtstaatlichen Prozesse vorgegebenen Termin zu prüfen.
+der Bildungs- und Kulturdirektion nach Massgabe der gesamtstaatlichen Prozesse vorgegebenen Termin zu prüfen. *
 4
 
-Die Erziehungsdirektion legt die Jahresrechnung dem Regierungsrat mit dem
-Bericht der Finanzkontrolle zur Genehmigung vor.
+Die Bildungs- und Kulturdirektion legt die Jahresrechnung dem Regierungsrat
+mit dem Bericht der Finanzkontrolle zur Genehmigung vor. *
 
 6.3.2 Leistungsbericht und Zwischenberichte
 Art. 127
 1
-Die Universität legt der Erziehungsdirektion jährlich einen Zwischenbericht
-über den jeweiligen Stand der Erfüllung des Leistungsauftrags vor.
+Die Universität legt der Bildungs- und Kulturdirektion jährlich einen Zwischenbericht über den jeweiligen Stand der Erfüllung des Leistungsauftrags vor. *
 2
 
 Im Jahr des Leistungsberichts ist in der Regel kein Zwischenbericht zu erstellen.
@@ -2136,7 +2134,8 @@ Im Jahr des Leistungsberichts ist in der Regel kein Zwischenbericht zu erstellen
 6.4 Controllingverfahren
 Art. 128
 1
-Zwischen der Erziehungsdirektion und der Universität findet jährlich mindestens ein Controlling-Gespräch statt.
+Zwischen der Bildungs- und Kulturdirektion und der Universität findet jährlich
+mindestens ein Controlling-Gespräch statt. *
 2
 
 Das Controlling-Gespräch dient der Beurteilung des Standes der Zielerreichung des Leistungsauftrags.
@@ -2146,25 +2145,26 @@ Grundlage des Gesprächs bildet die Berichterstattung der Universität.
 
 4
 
-Die Erziehungsdirektion erstattet dem Regierungsrat im Rahmen der Genehmigung der Jahresrechnung und Kenntnisnahme des Geschäftsberichts jährlich Bericht über ihre Beurteilung des Standes der Zielerreichung.
+Die Bildungs- und Kulturdirektion erstattet dem Regierungsrat im Rahmen der
+Genehmigung der Jahresrechnung und Kenntnisnahme des Geschäftsberichts
+jährlich Bericht über ihre Beurteilung des Standes der Zielerreichung. *
 5
 
 Der Regierungsrat führt mit der Universitätsleitung in der Regel jährlich ein
 Gespräch über bildungspolitische Herausforderungen und Schwerpunkte.
 6
 
-Die Erziehungsdirektion stellt die Mitwirkung der betroffenen Direktionen sicher.
+Die Bildungs- und Kulturdirektion stellt die Mitwirkung der betroffenen Direktionen sicher. *
+
+43
+
+436.111.1
 
 6.5 Finanzierung
 Art. 129
 Jährlicher Kantonsbeitrag
 1
 Der Regierungsrat beschliesst den jährlichen Kantonsbeitrag an die Universität.
-
-43
-
-436.111.1
-
 2
 
 Ausgehend vom Leistungsauftrag wird der jährliche Kantonsbeitrag unter Berücksichtigung folgender Faktoren festgelegt:
@@ -2215,14 +2215,7 @@ Stichtag des Abschlusses ist der 31. Dezember.
 5
 
 Die Universität erarbeitet ein Handbuch zur Rechnungslegung, das von der
-Finanzkontrolle zu prüfen und von der Erziehungsdirektion zu genehmigen ist.
-Art. 132
-Liquiditätsmanagement
-1
-Der Kanton stellt die Liquidität der Universität sicher.
-2
-
-Das Liquiditätsmanagement der Universität erfolgt durch die Zentrale Tresorerie des Kantons.
+Finanzkontrolle zu prüfen und von der Bildungs- und Kulturdirektion zu genehmigen ist. *
 1)
 
 Fachempfehlung zur Rechnungslegung 2010/2011 SWISS GAAP FER
@@ -2231,6 +2224,13 @@ Fachempfehlung zur Rechnungslegung 2010/2011 SWISS GAAP FER
 
 44
 
+Art. 132
+Liquiditätsmanagement
+1
+Der Kanton stellt die Liquidität der Universität sicher.
+2
+
+Das Liquiditätsmanagement der Universität erfolgt durch die Zentrale Tresorerie des Kantons.
 3
 
 Die Parteien schliessen einen Vertrag über die zu erbringenden Leistungen
@@ -2262,7 +2262,7 @@ sowie über ihre Rechte und Pflichten ab.
 6.6 Liegenschaften
 Art. 135
 1
-Die Universität koordiniert ihren Raumbedarf und erstellt hierzu eine periodische, mit der Hochschulplanung und dem Leistungsauftrag abgestimmte Entwicklungsplanung zuhanden der Erziehungsdirektion.
+Die Universität koordiniert ihren Raumbedarf und erstellt hierzu eine periodische, mit der Hochschulplanung und dem Leistungsauftrag abgestimmte Entwicklungsplanung zuhanden der Bildungs- und Kulturdirektion. *
 2
 
 Sie legt im Rahmen des Controllingverfahrens Rechenschaft über den Flächenkonsum mit nationalen Vergleichszahlen für die vergangene Periode ab.
@@ -2275,15 +2275,15 @@ Amt für Grundstücke und Gebäude die Bereitstellung der notwendigen räumliche
 Die Universität teilt dem Amt für Hochschulen sowie dem Amt für Grundstücke
 und Gebäude mit, welche Liegenschaften ihr durch Legate oder Schenkungen
 zu Eigentum übertragen worden sind.
-5
-
-Begründet die Universität für die Erfüllung von Aufträgen Dritter und zulasten
-der entsprechenden Mittel ein befristetes Mietverhältnis, so ist der entsprechende Mietvertrag der Erziehungsdirektion sowie der Bau-, Verkehrs- und
-Energiedirektion zur Kenntnis zu bringen.
 
 45
 
 436.111.1
+
+5
+
+Begründet die Universität für die Erfüllung von Aufträgen Dritter und zulasten
+der entsprechenden Mittel ein befristetes Mietverhältnis, so ist der entsprechende Mietvertrag der Bildungs- und Kulturdirektion sowie der Bau- und Verkehrsdirektion zur Kenntnis zu bringen. *
 
 7 Rekurskommission
 Art. 136 * Zusammensetzung
@@ -2324,19 +2324,15 @@ Reglement
 Der Senat erlässt ein Reglement über die Rekurskommission, insbesondere
 über deren Arbeitsweise und das Sekretariat.
 
+436.111.1
+
+46
+
 8 Übergangs- und Schlussbestimmungen
 Art. 139
 Beitrag an Einkauf in Pensionskasse
 1
 Bei Darlehensverträgen, die gestützt auf Artikel 17 des Dekrets vom 10. Dezember 1991 über die Besoldung und Versicherung der Dozentinnen und Dozenten der Universität1) abgeschlossen worden sind, vermindert sich die rückzahlungspflichtige Summe weiterhin je vollendetes Dienstjahr um vier Prozent.
-1)
-
-Aufgehoben durch UniG vom 5.9.1996, BSG 436.11
-
-436.111.1
-
-46
-
 Art. 140
 Aufhebung von Erlassen
 1
@@ -2374,15 +2370,19 @@ Art. T1-3 *
 1
 Die Dauer der nach bisherigem Recht abgeschlossenen Arbeitsverhältnisse
 ist an die Anstellungsdauer gemäss Artikel 51a Absatz 2 UniV anrechenbar.
+1)
+
+Aufgehoben durch UniG vom 5.9.1996, BSG 436.11
+
+47
+
+436.111.1
+
 Art. T1-4 *
 1
 Die geänderten Zulassungsbedingungen zum Medizinstudium in der
 Schweiz in Anhang 2 zu Artikel 11 gelten erstmalig für die Zulassung für das
 Herbstsemester 2017.
-
-47
-
-436.111.1
 
 T2 Übergangsbestimmung der Änderung vom 06.12.2017 *
 Art. T2-1 *
@@ -2416,22 +2416,20 @@ Art. A2-1
 Bei der Zulassung zum Medizinstudium sind Schweizerinnen und Schweizern
 gleichgestellt: *
 a*
-b*
-
 1)
 
 Staatsangehörige aus Liechtenstein;
-in der Schweiz oder in Liechtenstein niedergelassene Ausländerinnen und
-Ausländer;
 
 BAG 19-002
 
 436.111.1
-c*
+b*
 
 48
 
-Staatsangehörige eines Mitgliedstaats der Europäischen Union sowie von
+in der Schweiz oder in Liechtenstein niedergelassene Ausländerinnen und
+Ausländer;
+c * Staatsangehörige eines Mitgliedstaats der Europäischen Union sowie von
 Island und Norwegen, die in der Schweiz eine Aufenthaltsbewilligung
 EU/EFTA mit dem Vermerk „Erwerbstätigkeit“ besitzen und eine berufliche
 Tätigkeit nachweisen können, die in engem Zusammenhang mit dem Medizinstudium steht;
@@ -2456,8 +2454,6 @@ den universitären Hochschulen2));
 i * Kinder, deren Eltern in der Schweiz Diplomatenstatus geniessen;
 j * in der Schweiz anerkannte Flüchtlinge.
 1. * …
-2. * …
-3. * …
 1)
 2)
 
@@ -2468,6 +2464,8 @@ SR 413.14
 
 436.111.1
 
+2. * …
+3. * …
 4. * …
 5. * …
 2
@@ -3207,6 +3205,28 @@ Beschluss
 19.12.2018
 19.12.2018
 19.12.2018
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
 
 436.111.1
 Inkrafttreten
@@ -3219,6 +3239,28 @@ Inkrafttreten
 01.08.2019
 01.08.2019
 01.08.2019
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
 
 Element
 Art. 83b
@@ -3230,6 +3272,28 @@ Art. 86 Abs. 1
 Art. 86 Abs. 2
 Titel T3
 Art. T3-1
+Art. 4 Abs. 2
+Art. 33 Abs. 3
+Art. 44 Abs. 3
+Art. 94 Abs. 3
+Art. 99 Abs. 1
+Art. 113 Abs. 1
+Art. 113 Abs. 3
+Art. 118 Abs. 1
+Art. 118 Abs. 2
+Art. 122 Abs. 3
+Art. 123 Abs. 2
+Art. 124 Abs. 1
+Art. 124 Abs. 2
+Art. 126 Abs. 3
+Art. 126 Abs. 4
+Art. 127 Abs. 1
+Art. 128 Abs. 1
+Art. 128 Abs. 4
+Art. 128 Abs. 6
+Art. 131 Abs. 5
+Art. 135 Abs. 1
+Art. 135 Abs. 5
 
 Änderung
 eingefügt
@@ -3241,6 +3305,28 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 19-002
@@ -3252,6 +3338,28 @@ BAG-Fundstelle
 19-002
 19-002
 19-002
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
 
 436.111.1
 
@@ -3270,6 +3378,7 @@ Art. 4 Abs. 1, g
 Art. 4 Abs. 1, h
 Art. 4 Abs. 1, i
 Art. 4 Abs. 2
+Art. 4 Abs. 2
 Art. 10 Abs. 2
 Art. 10 Abs. 3
 Art. 12 Abs. 3
@@ -3286,9 +3395,11 @@ Art. 27 Abs. 3
 Art. 29 Abs. 4
 Art. 31 Abs. 1
 Art. 31 Abs. 1a
+Art. 33 Abs. 3
 Art. 35 Abs. 1
 Art. 36 Abs. 1
 Art. 39 Abs. 1a
+Art. 44 Abs. 3
 Art. 49 Abs. 1, e1
 Art. 50 Abs. 1, a
 Art. 50 Abs. 1, c
@@ -3298,9 +3409,6 @@ Art. 50 Abs. 1, e1
 Art. 50 Abs. 1, e2
 Art. 50 Abs. 2
 Art. 51 Abs. 3
-Art. 51a
-Art. 51a Abs. 2
-Art. 51a Abs. 3
 
 Beschluss
 12.09.2012
@@ -3314,6 +3422,7 @@ Beschluss
 22.06.2016
 22.06.2016
 22.06.2016
+22.04.2020
 22.06.2016
 22.06.2016
 22.06.2016
@@ -3330,9 +3439,11 @@ Beschluss
 19.12.2018
 19.12.2018
 19.12.2018
+22.04.2020
 19.12.2018
 19.12.2018
 06.12.2017
+22.04.2020
 19.12.2018
 19.12.2018
 19.12.2018
@@ -3342,9 +3453,6 @@ Beschluss
 19.12.2018
 19.12.2018
 22.06.2016
-22.06.2016
-19.12.2018
-19.12.2018
 
 Inkrafttreten
 01.01.2013
@@ -3358,6 +3466,7 @@ Inkrafttreten
 01.09.2016
 01.09.2016
 01.09.2016
+01.07.2020
 01.09.2016
 01.09.2016
 01.09.2016
@@ -3374,9 +3483,11 @@ Inkrafttreten
 01.02.2019
 01.02.2019
 01.02.2019
+01.07.2020
 01.02.2019
 01.02.2019
 01.02.2018
+01.07.2020
 01.02.2019
 01.08.2019
 01.08.2019
@@ -3386,9 +3497,6 @@ Inkrafttreten
 01.02.2019
 01.02.2019
 01.09.2016
-01.09.2016
-01.02.2019
-01.02.2019
 
 Änderung
 Erstfassung
@@ -3402,6 +3510,7 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
 aufgehoben
 aufgehoben
 geändert
@@ -3420,16 +3529,15 @@ geändert
 eingefügt
 geändert
 geändert
+geändert
 eingefügt
+geändert
 eingefügt
 geändert
 aufgehoben
 aufgehoben
 geändert
 eingefügt
-eingefügt
-geändert
-geändert
 eingefügt
 geändert
 geändert
@@ -3446,6 +3554,7 @@ BAG-Fundstelle
 16-045
 16-045
 16-045
+20-038
 16-045
 16-045
 16-045
@@ -3462,9 +3571,11 @@ BAG-Fundstelle
 19-001
 19-001
 19-001
+20-038
 19-001
 19-001
 18-005
+20-038
 19-001
 19-002
 19-002
@@ -3474,12 +3585,12 @@ BAG-Fundstelle
 19-001
 19-001
 16-045
-16-045
-19-001
-19-001
 
 55
 Element
+Art. 51a
+Art. 51a Abs. 2
+Art. 51a Abs. 3
 Art. 51a Abs. 5
 Art. 51a Abs. 5
 Art. 52 Abs. 4
@@ -3522,14 +3633,14 @@ Art. 83a
 Art. 83b
 Titel 3.3.7.2
 Titel 3.3.7.2
-Art. 84 Abs. 1
-Art. 84 Abs. 3
-Art. 85 Abs. 1
 
 436.111.1
 Beschluss
 22.06.2016
 19.12.2018
+19.12.2018
+22.06.2016
+19.12.2018
 22.06.2016
 19.12.2018
 22.06.2016
@@ -3556,9 +3667,6 @@ Beschluss
 19.12.2018
 19.12.2018
 22.06.2016
-19.12.2018
-19.12.2018
-19.12.2018
 19.12.2018
 19.12.2018
 19.12.2018
@@ -3575,6 +3683,9 @@ Beschluss
 19.12.2018
 
 Inkrafttreten
+01.09.2016
+01.02.2019
+01.02.2019
 01.08.2017
 01.02.2019
 01.09.2016
@@ -3617,11 +3728,11 @@ Inkrafttreten
 01.08.2019
 01.02.2019
 01.08.2019
-01.08.2019
-01.02.2019
-01.02.2019
 
 Änderung
+eingefügt
+geändert
+geändert
 eingefügt
 geändert
 aufgehoben
@@ -3664,13 +3775,13 @@ eingefügt
 eingefügt
 geändert
 geändert
-aufgehoben
-geändert
-geändert
 
 BAG-Fundstelle
 16-045
 19-001
+19-001
+16-045
+19-001
 16-045
 19-001
 16-045
@@ -3711,12 +3822,12 @@ BAG-Fundstelle
 19-002
 19-001
 19-002
-19-002
-19-001
-19-001
 
 436.111.1
 Element
+Art. 84 Abs. 1
+Art. 84 Abs. 3
+Art. 85 Abs. 1
 Art. 85 Abs. 1
 Art. 85 Abs. 2
 Art. 85 Abs. 3
@@ -3727,10 +3838,29 @@ Art. 86 Abs. 2
 Art. 86 Abs. 2
 Art. 91 Abs. 2
 Art. 91 Abs. 4
+Art. 94 Abs. 3
 Art. 95 Abs. 3
+Art. 99 Abs. 1
 Art. 110 Abs. 1, i
 Art. 110 Abs. 2
+Art. 113 Abs. 1
+Art. 113 Abs. 3
+Art. 118 Abs. 1
+Art. 118 Abs. 2
+Art. 122 Abs. 3
+Art. 123 Abs. 2
+Art. 124 Abs. 1
+Art. 124 Abs. 2
+Art. 126 Abs. 3
+Art. 126 Abs. 4
+Art. 127 Abs. 1
+Art. 128 Abs. 1
+Art. 128 Abs. 4
+Art. 128 Abs. 6
 Art. 131 Abs. 3
+Art. 131 Abs. 5
+Art. 135 Abs. 1
+Art. 135 Abs. 5
 Art. 136
 Art. 137 Abs. 1
 Titel T1
@@ -3740,6 +3870,198 @@ Art. T1-3
 Art. T1-4
 Titel T2
 Art. T2-1
+
+56
+Beschluss
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+22.06.2016
+22.06.2016
+22.04.2020
+22.06.2016
+22.04.2020
+22.06.2016
+19.12.2018
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.06.2016
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2015
+22.04.2015
+22.06.2016
+22.06.2016
+22.06.2016
+22.06.2016
+22.06.2016
+06.12.2017
+06.12.2017
+
+Inkrafttreten
+01.08.2019
+01.02.2019
+01.02.2019
+01.08.2019
+01.08.2019
+01.02.2019
+01.02.2019
+01.02.2019
+01.08.2019
+01.02.2019
+01.08.2019
+01.09.2016
+01.09.2016
+01.07.2020
+01.09.2016
+01.07.2020
+01.09.2016
+01.02.2019
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.09.2016
+01.07.2020
+01.07.2020
+01.07.2020
+01.05.2015
+01.05.2015
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.02.2018
+01.02.2018
+
+Änderung
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+BAG-Fundstelle
+19-002
+19-001
+19-001
+19-002
+19-002
+19-001
+19-001
+19-001
+19-002
+19-001
+19-002
+16-045
+16-045
+20-038
+16-045
+20-038
+16-045
+19-001
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+16-045
+20-038
+20-038
+20-038
+15-33
+15-33
+16-045
+16-045
+16-045
+16-045
+16-045
+18-005
+18-005
+
+57
+Element
 Titel T3
 Art. T3-1
 Titel A1
@@ -3761,190 +4083,6 @@ Art. A2-1 Abs. 1,
 1.
 Art. A2-1 Abs. 1,
 2.
-
-56
-Beschluss
-19.12.2018
-19.12.2018
-19.12.2018
-19.12.2018
-19.12.2018
-19.12.2018
-19.12.2018
-19.12.2018
-22.06.2016
-22.06.2016
-22.06.2016
-22.06.2016
-19.12.2018
-22.06.2016
-22.04.2015
-22.04.2015
-22.06.2016
-22.06.2016
-22.06.2016
-22.06.2016
-22.06.2016
-06.12.2017
-06.12.2017
-19.12.2018
-19.12.2018
-22.06.2016
-22.06.2016
-22.06.2016
-22.06.2016
-22.06.2016
-22.06.2016
-22.06.2016
-22.06.2016
-22.06.2016
-22.06.2016
-22.06.2016
-22.06.2016
-22.06.2016
-22.06.2016
-22.06.2016
-22.06.2016
-
-Inkrafttreten
-01.08.2019
-01.08.2019
-01.02.2019
-01.02.2019
-01.02.2019
-01.08.2019
-01.02.2019
-01.08.2019
-01.09.2016
-01.09.2016
-01.09.2016
-01.09.2016
-01.02.2019
-01.09.2016
-01.05.2015
-01.05.2015
-01.09.2016
-01.09.2016
-01.09.2016
-01.09.2016
-01.09.2016
-01.02.2018
-01.02.2018
-01.08.2019
-01.08.2019
-01.09.2016
-01.09.2016
-01.09.2016
-01.09.2016
-01.09.2016
-01.09.2016
-01.09.2016
-01.09.2016
-01.09.2016
-01.09.2016
-01.09.2016
-01.09.2016
-01.09.2016
-01.09.2016
-01.09.2016
-01.09.2016
-
-Änderung
-geändert
-aufgehoben
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-
-BAG-Fundstelle
-19-002
-19-002
-19-001
-19-001
-19-001
-19-002
-19-001
-19-002
-16-045
-16-045
-16-045
-16-045
-19-001
-16-045
-15-33
-15-33
-16-045
-16-045
-16-045
-16-045
-16-045
-18-005
-18-005
-19-002
-19-002
-16-045
-16-045
-16-045
-16-045
-16-045
-16-045
-16-045
-16-045
-16-045
-16-045
-16-045
-16-045
-16-045
-16-045
-16-045
-16-045
-
-22.06.2016
-
-01.09.2016
-
-aufgehoben
-
-16-045
-
-57
-Element
 Art. A2-1 Abs. 1,
 3.
 Art. A2-1 Abs. 1,
@@ -3958,15 +4096,99 @@ Art. A2-1 Abs. 3
 
 436.111.1
 Beschluss
+19.12.2018
+19.12.2018
+22.06.2016
+22.06.2016
+22.06.2016
+22.06.2016
+22.06.2016
+22.06.2016
+22.06.2016
+22.06.2016
+22.06.2016
+22.06.2016
+22.06.2016
+22.06.2016
+22.06.2016
+22.06.2016
+22.06.2016
 22.06.2016
 
 Inkrafttreten
+01.08.2019
+01.08.2019
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
 01.09.2016
 
 Änderung
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 aufgehoben
 
 BAG-Fundstelle
+19-002
+19-002
+16-045
+16-045
+16-045
+16-045
+16-045
+16-045
+16-045
+16-045
+16-045
+16-045
+16-045
+16-045
+16-045
+16-045
+16-045
+16-045
+
+22.06.2016
+
+01.09.2016
+
+aufgehoben
+
+16-045
+
+22.06.2016
+
+01.09.2016
+
+aufgehoben
+
 16-045
 
 22.06.2016
