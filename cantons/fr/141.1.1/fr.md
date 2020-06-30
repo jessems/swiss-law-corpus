@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "141.1.1"
 title: "Gesetz über die Förderung der Gemeindezusammenschlüsse"
 lang: "fr"
-version: "2016-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/141.1.1/versions/5087/show_as_json"
+version: "2020-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/141.1.1/versions/7099/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5303"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi relative à l'encouragement aux fusions de communes
 
 (LEFC)
 
-du 09.12.2010 (version entrée en vigueur le 01.07.2016)
+du 09.12.2010 (version entrée en vigueur le 01.07.2020)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -109,7 +109,7 @@ Décrète:
 
 <sup>1</sup> Le montant de base s'élève à 200 francs par commune, multiplié par le chiffre de sa population légale.
 
-<sup>2</sup> Le chiffre de la population légale retenue est celui qui est établi au moment de l'entrée en vigueur de la présente loi. Jusqu'à l'expiration de la présente loi (art. 18), il n'est pas soumis à modification.
+<sup>2</sup> Le chiffre de la population légale retenu est celui qui est établi au moment de l'entrée en vigueur de la modification du 25 juin 2020 de la présente loi.
 
 ###### Art. 12 Aide financière – Multiplicateur
 
@@ -145,7 +145,7 @@ Décrète:
 
 ###### Art. 17 Exécution
 
-<sup>1</sup> Les communes qui envisagent une fusion et souhaitent bénéficier d'une aide financière doivent présenter leur demande au Conseil d'Etat, conformément à l'article 14 al. 1, au plus tard le 30 juin 2020. Les votes aux urnes doivent avoir lieu dans les délais prévus par l'article 134d al. 4 et 5 LCo. La fusion devra entrer en vigueur au plus tard le 1<sup>er</sup> janvier 2022.
+<sup>1</sup> Les communes qui envisagent une fusion et souhaitent bénéficier d'une aide financière doivent transmettre leur demande au Conseil d'Etat, conformément à l'article 14 al. 1. Les votes aux urnes doivent avoir lieu dans les délais prévus par l'article 134d al. 4 et 5 LCo.
 
 <sup>2</sup> Les demandes peuvent être présentées pour des fusions ayant lieu à partir du 1<sup>er</sup> janvier 2011.
 
@@ -230,7 +230,7 @@ Décrète:
 
 ###### Art. 18 Entrée en vigueur
 
-<sup>1</sup> Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.[^3] Celle-ci expire le 31 décembre 2023. L'expiration ne concerne pas la modification de la loi du 25 septembre 1980 sur les communes.
+<sup>1</sup> Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.[^3]
 
 <sup>2</sup> La présente loi est soumise au referendum financier obligatoire.
 
@@ -258,6 +258,9 @@ Décrète:
 | 13.05.2016 | Art. 17j | introduit | 01.07.2016 | 2016_076 |
 | 13.05.2016 | Section 3 | introduit | 01.07.2016 | 2016_076 |
 | 13.05.2016 | Art. 18 | modifié | 01.07.2016 | 2016_076 |
+| 25.06.2020 | Art. 11 al. 2 | modifié | 01.07.2020 | 2020_086 |
+| 25.06.2020 | Art. 17 al. 1 | modifié | 01.07.2020 | 2020_086 |
+| 25.06.2020 | Art. 18 al. 1 | modifié | 01.07.2020 | 2020_086 |
 
 # Tableau des modifications – Par article
 
@@ -267,7 +270,9 @@ Décrète:
 | Section 1 | introduit | 13.05.2016 | 01.07.2016 | 2016_076 |
 | Art. 1 | modifié | 13.05.2016 | 01.07.2016 | 2016_076 |
 | Art. 2 | modifié | 13.05.2016 | 01.07.2016 | 2016_076 |
+| Art. 11 al. 2 | modifié | 25.06.2020 | 01.07.2020 | 2020_086 |
 | Art. 17 | modifié | 13.05.2016 | 01.07.2016 | 2016_076 |
+| Art. 17 al. 1 | modifié | 25.06.2020 | 01.07.2020 | 2020_086 |
 | Section 2 | introduit | 13.05.2016 | 01.07.2016 | 2016_076 |
 | Art. 17a | introduit | 13.05.2016 | 01.07.2016 | 2016_076 |
 | Art. 17b | introduit | 13.05.2016 | 01.07.2016 | 2016_076 |
@@ -281,6 +286,7 @@ Décrète:
 | Art. 17j | introduit | 13.05.2016 | 01.07.2016 | 2016_076 |
 | Section 3 | introduit | 13.05.2016 | 01.07.2016 | 2016_076 |
 | Art. 18 | modifié | 13.05.2016 | 01.07.2016 | 2016_076 |
+| Art. 18 al. 1 | modifié | 25.06.2020 | 01.07.2020 | 2020_086 |
 
 [^1]: Actuellement: Service des communes.
 [^2]: Actuellement: Direction des institutions, de l'agriculture et des forêts.
