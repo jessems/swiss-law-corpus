@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "131.1"
 title: "Dekret zum Gesetz über die Organisation und die Geschäftsführung des Landrats"
 lang: "de"
-version: "2019-07-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/131.1/versions/2472/show_as_json"
+version: "2020-07-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/131.1/versions/2564/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3212"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Dekret<br>zum Gesetz über die Organisation und die Geschäftsführung des Landr
 
 (Geschäftsordnung des Landrats)
 
-Vom 21.11.1994 (Stand 01.07.2019)
+Vom 21.11.1994 (Stand 01.07.2020)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -562,7 +562,7 @@ beschliesst:
 - b. die Ergebnisse des Vernehmlassungsverfahrens;
 - c. eine knappe Darstellung des geltenden Rechtszustandes, wenn dieser geändert werden soll;
 - d. Erörterungen über die rechtlichen Auswirkungen der Vorlage;
-- e. \* Ausführungen über die finanziellen, volkswirtschaftlichen, gesellschaftlichen und wesentlichen regionalen Auswirkungen der Vorlage;
+- e. \* Ausführungen über die finanziellen, volkswirtschaftlichen, gesellschaftlichen, ökologischen und wesentlichen regionalen Auswirkungen der Vorlage;
 - e<sup>bis</sup>. \* Ausführungen über die finanziellen und die übrigen Auswirkungen der Vorlage auf die Gemeinden;
 - f. einen Hinweis auf die Übereinstimmung oder Nichtübereinstimmung mit dem Regierungsprogramm oder mit dem Jahresprogramm;
 - g. Ausführungen über die Behandlung parlamentarischer Vorstösse.
@@ -884,7 +884,7 @@ GS 32.77
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/5759)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/6688)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -1123,6 +1123,8 @@ GS 32.77
 | 29.08.2019 | 01.07.2019 | § 10 Abs. 2 | geändert | GS 2019.046 |
 | 29.08.2019 | 01.07.2019 | § 10 Abs. 3 | geändert | GS 2019.046 |
 | 29.08.2019 | 01.07.2019 | Anhang 1 | Inhalt geändert | GS 2019.046 |
+| 13.02.2020 | 01.07.2020 | § 58 Abs. 1, Bst. e. | geändert | GS 2020.015 |
+| 13.02.2020 | 01.07.2020 | Anhang 1 | Inhalt geändert | GS 2020.015 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -1275,6 +1277,7 @@ GS 32.77
 | § 57 Abs. 1 | 15.06.2017 | 01.07.2017 | geändert | GS 2017.035 |
 | § 57 Abs. 2 | 10.04.2014 | 01.07.2015 | geändert | GS 2014.100 |
 | § 58 Abs. 1, Bst. e. | 17.05.2018 | 17.05.2018 | geändert | GS 2018.034 |
+| § 58 Abs. 1, Bst. e. | 13.02.2020 | 01.07.2020 | geändert | GS 2020.015 |
 | § 58 Abs. 1, Bst. e<sup>bis</sup>. | 21.06.2007 | 01.01.2008 | eingefügt | GS 36.263 |
 | § 58 Abs. 1, Bst. h. | 01.12.2005 | 01.01.2006 | eingefügt | GS 35.762 |
 | § 58 Abs. 2 | 01.12.2005 | 01.01.2006 | eingefügt | GS 35.762 |
@@ -1361,6 +1364,7 @@ GS 32.77
 | Anhang 1 | 17.05.2018 | 17.05.2018 | Inhalt geändert | GS 2018.034 |
 | Anhang 1 | 13.09.2018 | 01.10.2018 | Inhalt geändert | GS 2018.061 |
 | Anhang 1 | 29.08.2019 | 01.07.2019 | Inhalt geändert | GS 2019.046 |
+| Anhang 1 | 13.02.2020 | 01.07.2020 | Inhalt geändert | GS 2020.015 |
 
 [^1]: GS 29.276, SGS 100
 [^2]: GS 29.704, SGS 160
