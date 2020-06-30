@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "761.111"
 title: "Jagd- und Wildschutzverordnung"
 lang: "de"
-version: "2018-05-01"
-source: "https://www.lexfind.ch/tolv/84552/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/189015/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17125"
 format: "pdf-layout"
 ---
@@ -25,9 +25,9 @@ beschliesst:
 
 Das Umweltdepartement ist das zuständige Departement im Sinne von § 4 JWG.
 
-###### § 2 b) Amt für Natur, Jagd und Fischerei
+###### § 2[^2] b) Departementssekretariat
 
-<sup>1</sup> Das Amt für Natur, Jagd und Fischerei (ANJF) ist das zuständige Amt im Sinne von § 5 JWG.
+<sup>1</sup> Das Departementssekretariat des Umweltdepartements ist das zuständige Amt im Sinne von § 5 JWG.
 
 <sup>2</sup> Dem Amtsvorsteher unterstehen der Abteilungsleiter Jagd und die kantonale Wildhut.
 
@@ -273,9 +273,9 @@ Das Gesuch für das Jagdpatent ist auf dem amtlichen Formular innert folgenden F
 
 <sup>1</sup> Als Gefährdung Dritter oder von Sachwerten bei der Ausübung der Jagd gemäss § 26 Abs. 1 Bst. b JWG gelten insbesondere:
 
-- a) der Einsatz einer Waffe bei Angetrunkenheit oder unter Drogeneinfluss im Sinne der Bestimmungen des Strassenverkehrsgesetzes vom 19. Dezember 1958[^2];
+- a) der Einsatz einer Waffe bei Angetrunkenheit oder unter Drogeneinfluss im Sinne der Bestimmungen des Strassenverkehrsgesetzes vom 19. Dezember 1958[^3];
 - b) die Missachtung von Sicherheitsvorschriften bei der Handhabung und beim Einsatz von Waffen;
-- c) Widerhandlungen gemäss den Strafbestimmungen des Waffengesetzes vom 20. Juni 1997[^3];
+- c) Widerhandlungen gemäss den Strafbestimmungen des Waffengesetzes vom 20. Juni 1997[^4];
 - d) die Missachtung von jagdpolizeilichen Anordnungen oder Anweisungen der Nachsucheführer bei Nachsuchen.
 
 <sup>2</sup> Insbesondere bei Verdacht auf Angetrunkenheit oder Drogeneinfluss zieht die Wildhut zur Klärung des Sachverhalts die Polizei bei.
@@ -402,7 +402,7 @@ Die Fachgruppe Jagdhundewesen ist zuständig für:
 
 <sup>1</sup> Muttertiere sind während der Brut- und Aufzuchtzeit geschützt.
 
-<sup>2</sup> Es gelten die publizierten eidgenössischen Schonzeiten gemäss Art. 5 des Bundesgesetzes über die Jagd und den Schutz der wildlebenden Säugetiere und Vögel vom 20. Juni 1986 (Jagdgesetz, JSG)[^4].
+<sup>2</sup> Es gelten die publizierten eidgenössischen Schonzeiten gemäss Art. 5 des Bundesgesetzes über die Jagd und den Schutz der wildlebenden Säugetiere und Vögel vom 20. Juni 1986 (Jagdgesetz, JSG)[^5].
 
 <sup>3</sup> Für den Abschuss dürfen nur zulässige Jagdwaffen und Munitionsarten verwendet werden. Ausnahmen können von der Wildhut in Absprache mit dem Amt bewilligt werden.
 
@@ -563,17 +563,17 @@ Als Hegemassnahmen gelten insbesondere:
 
 <sup>3</sup> Die Schutzeinrichtungen sind zu beseitigen, wenn der Jungwald nicht mehr gefährdet ist oder wenn sie mangels Unterhalt ihren Zweck nicht mehr erfüllen.
 
-###### § 53 c) Beiträge
+###### § 53[^6] c) Beiträge
 
 <sup>1</sup> Wildschadenverhütungsbeiträge werden an Massnahmen, die dem Schutz der natürlichen und künstlichen Verjüngung von standortgerechten Baumarten dienen, ausgerichtet, wenn keine oder nur beschränkte Beiträge von Dritten fliessen.
 
-<sup>2</sup> Die Beiträge bemessen sich in der Regel nach der Pauschalierungstabelle des AWN. Das ANJF richtet diese im Rahmen der verfügbaren Mittel aus.
+<sup>2</sup> Die Beiträge bemessen sich in der Regel nach der Pauschalierungstabelle des AWN. Das zuständige Amt richtet diese im Rahmen der verfügbaren Mittel aus.
 
 <sup>3</sup> Für Verhütungsmassnahmen, die das AWN anordnet und die im Rahmen von forstlich subventionierten Projekten zur Ausführung gelangen, werden keine Beiträge ausgerichtet.
 
-###### § 54 Wildschadenverhütung in der Landwirtschaft – a) Grundsatz
+###### § 54[^7] Wildschadenverhütung in der Landwirtschaft – a) Grundsatz
 
-Die Bewirtschafter erstellen nach den Vorgaben des ANJF und des Amtes für Landwirtschaft die notwendigen und zumutbaren Wildschadenverhütungsmassnahmen.
+Die Bewirtschafter erstellen nach den Vorgaben des zuständigen Amtes und des Amtes für Landwirtschaft die notwendigen und zumutbaren Wildschadenverhütungsmassnahmen.
 
 ###### § 55 b) Beiträge
 
@@ -605,7 +605,7 @@ Die Bewirtschafter erstellen nach den Vorgaben des ANJF und des Amtes für Landw
 
 <sup>2</sup> Bagatellschäden sind Schäden unter einem Betrag von Fr. 150.-- und werden nicht entschädigt.
 
-<sup>3</sup> Für Grossraubwild und geschützte Arten gelten die Regelungen gemäss Art. 9<sup>bis</sup>, Art. 10 und Art. 10<sup>ter</sup> der Verordnung über die Jagd und den Schutz wildlebender Säugetiere und Vögel vom 29. Februar 1988 (Jagdverordnung, JSV)[^5].
+<sup>3</sup> Für Grossraubwild und geschützte Arten gelten die Regelungen gemäss Art. 9<sup>bis</sup>, Art. 10 und Art. 10<sup>ter</sup> der Verordnung über die Jagd und den Schutz wildlebender Säugetiere und Vögel vom 29. Februar 1988 (Jagdverordnung, JSV)[^8].
 
 ###### § 57 Meldung des Schadens
 
@@ -706,7 +706,7 @@ Die Bewirtschafter erstellen nach den Vorgaben des ANJF und des Amtes für Landw
 
 ###### § 67 Änderung von Erlassen
 
-Die Vollzugsverordnung zum Kantonalen Waldgesetz vom 18. Dezember 2001[^6] wird wie folgt geändert:
+Die Vollzugsverordnung zum Kantonalen Waldgesetz vom 18. Dezember 2001[^9] wird wie folgt geändert:
 
 § 8 Abs. 2 Bst. e
 
@@ -716,21 +716,24 @@ Die Vollzugsverordnung zum Kantonalen Waldgesetz vom 18. Dezember 2001[^6] wird 
 
 Mit Inkrafttreten dieser Verordnung werden aufgehoben:
 
-- a) Reglement über die Jägerprüfung vom 10. Dezember 1991[^7];
-- b) Wildschadenreglement vom 12. März 1991[^8].
+- a) Reglement über die Jägerprüfung vom 10. Dezember 1991[^10];
+- b) Wildschadenreglement vom 12. März 1991[^11].
 
 ###### § 69 Publikation, Inkrafttreten
 
 <sup>1</sup> Diese Verordnung wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Sie tritt am 1. Mai 2018 in Kraft[^9].
+<sup>2</sup> Sie tritt am 1. Mai 2018 in Kraft[^12].
 
-[^1]: GS 25-21.
-[^2]: SR 741.01.
-[^3]: SR 514.54.
-[^4]: SR 922.0.
-[^5]: SR 922.01.
-[^6]: SRSZ 313.111.
-[^7]: GS 18-156.
-[^8]: GS 18-120.
-[^9]: Abl 2018 705.
+[^1]: GS 25-21 mit Änderungen vom 3. Juni 2020 (RRB Anpassung diverser Erlasse aufgrund der Reorganisation des Umweltdepartements, GS 26-7k).
+[^2]: Überschrift und Abs. 1 in der Fassung vom 3. Juni 2020.
+[^3]: SR 741.01.
+[^4]: SR 514.54.
+[^5]: SR 922.0.
+[^6]: Abs. 2 in der Fassung vom 3. Juni 2020.
+[^7]: Fassung vom 3. Juni 2020.
+[^8]: SR 922.01.
+[^9]: SRSZ 313.111.
+[^10]: GS 18-156.
+[^11]: GS 18-120.
+[^12]: Abl 2018 705; Änderungen vom 3. Juni 2020 am 1. Juli 2020 (Abl 2020 1478) in Kraft getreten.
