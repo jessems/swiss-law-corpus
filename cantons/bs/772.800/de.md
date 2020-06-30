@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "772.800"
 title: "Ausführungsbestimmungen von IWB Industrielle Werke Basel betreffend die Abgabe von Trinkwasser"
 lang: "de"
-version: "2020-02-01"
-source: "https://www.lexfind.ch/tolv/186237/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/189175/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4257"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Ausführungsbestimmungen von IWB Industrielle Werke Basel betreffend
 die Abgabe von Trinkwasser
 1) 2)
 
-Vom 28. November 2011 (Stand 1. Februar 2020)
+Vom 28. November 2011 (Stand 1. Juli 2020)
 Der Verwaltungsrat der IWB Industrielle Werke Basel,
 gestützt auf § 10 Abs. 2 lit. h und § 23 Abs. 1 lit. a des Gesetzes über die Industriellen Werke Basel
 (IWB-Gesetz) vom 11. Februar 2009 3),
@@ -1073,118 +1073,117 @@ Anhang 772.800
 
 Abgabe von Trinkwasser: Ausführungsbestimmungen
 
-Anhang (§§ 22ff. und § 30)
-1. Anschlussgebühren (§§ 22ff.)
+Anhang Kosten 1)
+
+Anschlussgebühren (§§ 22ff.)
 (pauschale Kostenanteile für Anschlussleitungen)
-1.1. Fälle ohne Bauarbeiten
-Nominaler Rohrinnendurchmesser DN
+1. Fälle ohne Bauarbeiten
+Nominaler Rohrinnendurchmesser
 Rohrleitungslänge
+bis DN 40
 
-bis 40
+DN 50
 
-50
-
-65
-
-CHF
-
-CHF
-
-CHF
+DN 65
 
 1m
 
-550
+Fr. 550
 
-815
+Fr. 815
 
-1’080
+Fr. 1’080
 
 2m
 
-600
+Fr. 600
 
-880
+Fr. 880
 
-1’160
+Fr. 1’160
 
 3m
 
-650
+Fr. 650
 
-945
+Fr. 945
 
-1’240
+Fr. 1’240
 
 4m
 
-700
+Fr. 700
 
-1’010
+Fr. 1’010
 
-1’320
+Fr. 1’320
 
 5m
 
-750
+Fr. 750
 
-1’075
+Fr. 1’075
 
-1’400
+Fr. 1’400
 
 6m
 
-800
+Fr. 800
 
-1’140
+Fr. 1’140
 
-1’480
+Fr. 1’480
 
 7m
 
-850
+Fr. 850
 
-1’205
+Fr. 1’205
 
-1’560
+Fr. 1’560
 
 8m
 
-900
+Fr. 900
 
-1’270
+Fr. 1’270
 
-1’640
+Fr. 1’640
 
 9m
 
-950
+Fr. 950
 
-1’335
+Fr. 1’335
 
-1’720
+Fr. 1’720
 
 10 m
 
-1’000
+Fr. 1’000
 
-1’400
+Fr. 1’400
 
-1’800
+Fr. 1’800
 
 jeder weitere Meter
 
-30
+Fr. 30
 
-45
+Fr. 45
 
-55
+Fr. 55
 
-Die Anschlussleitungslängen werden jeweils auf einen Meter aufgerundet.
-Für grössere Rohrdurchmesser als DN 65 werden die pauschalen Kostenbeiträge jeweils aufgrund der
+Die Rohrleitungslängen werden jeweils auf einen Meter aufgerundet.
+Für Rohrinnendurchmesser grösser DN 65 werden die pauschalen Kostenbeiträge jeweils aufgrund der
 verbindlichen Projektunterlagen kalkuliert.
-Die Anschlussgebühren für Rohrleitungen mit einem Durchmesser kleiner als DN 40 sind gleich wie
-diejenigen für Rohrleitungen mit einem Durchmesser von DN 40.
+Die Anschlussgebühren für Rohrleitungen mit einem Rohrinnendurchmesser kleiner als DN 40 sind
+gleich wie diejenigen für Rohrleitungen mit einem Rohrinnendurchmesser von DN 40.
+Für Anschlussleitungen mit spezieller Verlegungsart oder Leitungsführung gilt § 26.
+
+1)
+
+Anhang in der Fassung des VRB vom 21. 2. 2020 (in Kraft seit 1. 7. 2020).
 
 1
 
@@ -1192,1065 +1191,108 @@ Anhang 772.800
 
 Abgabe von Trinkwasser: Ausführungsbestimmungen
 
-1.2. Fälle mit Bauarbeiten im normalen Baugrund mit Erd- oder Asphaltoberfläche
-a) bis nominaler Rohrinnendurchmesser DN 40 der Hauseinführung
-Rohrleitungslänge bis
-und mit
-Hauseinführung
+2. Fälle mit Bauarbeiten im normalen Baugrund mit Erd- oder Asphaltoberfläche
+Nominaler Rohrinnendurchmesser
+Rohrleitungslänge
+bis DN 40
 
-Rohrleitungslänge nach der Hauseinführung
-0m
+DN 50
 
-1m
-
-2m
-
-3m
-
-4m
-
-5m
-
-6m
-
-7m
-
-8m
-
-9m
-
-10 m
-
-Jeder
-weitere
-Meter
-
-CHF
-
-CHF
-
-CHF
-
-CHF
-
-CHF
-
-CHF
-
-CHF
-
-CHF
-
-CHF
-
-CHF
-
-CHF
-
-CHF
+DN 65
 
 1m
 
-1’350
+Fr. 1’350
 
-1’400
+Fr. 1’615
 
-1’450
-
-1’500
-
-1’550
-
-1’600
-
-1’650
-
-1’700
-
-1’750
-
-1’800
-
-1’850
-
-30
+Fr. 1’880
 
 2m
 
-1’600
+Fr. 1’600
 
-1’650
+Fr. 1’880
 
-1’700
-
-1’750
-
-1’800
-
-1’850
-
-1’900
-
-1’950
-
-2’000
-
-2’050
-
-2’100
-
-30
+Fr. 2’160
 
 3m
 
-1’850
+Fr. 1’850
 
-1’900
+Fr. 2’145
 
-1’950
-
-2’000
-
-2’050
-
-2’100
-
-2’150
-
-2’200
-
-2’250
-
-2’300
-
-2’350
-
-30
+Fr. 2’440
 
 4m
 
-2’100
+Fr. 2’100
 
-2’150
+Fr. 2’410
 
-2’200
-
-2’250
-
-2’300
-
-2’350
-
-2’400
-
-2’450
-
-2’500
-
-2’550
-
-2’600
-
-30
+Fr. 2’720
 
 5m
 
-2’350
+Fr. 2’350
 
-2’400
+Fr. 2’675
 
-2’450
-
-2’500
-
-2’550
-
-2’600
-
-2’650
-
-2’700
-
-2’750
-
-2’800
-
-2’850
-
-30
+Fr. 3’000
 
 6m
 
-2’600
+Fr. 2’600
 
-2’650
+Fr. 2’940
 
-2’700
-
-2’750
-
-2’800
-
-2’850
-
-2’900
-
-2’950
-
-3’000
-
-3’050
-
-3’100
-
-30
+Fr. 3’280
 
 7m
 
-2’850
+Fr. 2’850
 
-2’900
+Fr. 3’205
 
-2’950
-
-3’000
-
-3’050
-
-3’100
-
-3’150
-
-3’200
-
-3’250
-
-3’300
-
-3’350
-
-30
+Fr. 3’560
 
 8m
 
-3’100
+Fr. 3’100
 
-3’150
+Fr. 3’470
 
-3’200
-
-3’250
-
-3’300
-
-3’350
-
-3’400
-
-3’450
-
-3’500
-
-3’550
-
-3’600
-
-30
+Fr. 3’840
 
 9m
 
-3’350
+Fr. 3’350
 
-3’400
+Fr. 3’735
 
-3’450
-
-3’500
-
-3’550
-
-3’600
-
-3’650
-
-3’700
-
-3’750
-
-3’800
-
-3’855
-
-30
+Fr. 4’120
 
 10 m
 
-3’600
+Fr. 3’600
 
-3’650
+Fr. 4’000
 
-3’700
-
-3’750
-
-3’800
-
-3’850
-
-3’900
-
-3’950
-
-4’000
-
-4’050
-
-4’100
-
-30
+Fr. 4’400
 
 jeder weitere Meter
 
-180
+Fr. 180
 
-180
+Fr. 195
 
-180
+Fr. 205
 
-180
-
-180
-
-180
-
-180
-
-180
-
-180
-
-180
-
-180
-
-Die Anschlussleitungslängen werden jeweils auf einen Meter aufgerundet.
+Die Rohrleitungslängen werden jeweils auf einen Meter aufgerundet.
+Für Rohrinnendurchmesser grösser DN 65 werden die pauschalen Kostenbeiträge jeweils aufgrund der
+verbindlichen Projektunterlagen kalkuliert.
+Die Anschlussgebühren für Rohrleitungen mit einem Rohrinnendurchmesser kleiner als DN 40 sind
+gleich wie diejenigen für Rohrleitungen mit einem Rohrinnendurchmesser von DN 40.
 Für Anschlussleitungen mit spezieller Verlegungsart oder Leitungsführung gilt § 26.
 
 2
-
-Anhang 772.800
-
-Abgabe von Trinkwasser: Ausführungsbestimmungen
-
-b) bis nominaler Rohrinnendurchmesser DN 50 der Hauseinführung
-Rohrleitungslänge
-bis und mit
-Hauseinführung
-
-Rohrleitungslänge nach der Hauseinführung
-0m
-
-1m
-
-2m
-
-3m
-
-4m
-
-5m
-
-6m
-
-7m
-
-8m
-
-9m
-
-10 m
-
-Jeder
-weitere
-Meter
-
-CHF
-
-CHF
-
-CHF
-
-CHF
-
-CHF
-
-CHF
-
-CHF
-
-CHF
-
-CHF
-
-CHF
-
-CHF
-
-CHF
-
-1m
-
-1’615
-
-1’680
-
-1’745
-
-1’810
-
-1’875
-
-1’940
-
-2’005
-
-2’070
-
-2’135
-
-2’200
-
-2’265
-
-45
-
-2m
-
-1’880
-
-1’945
-
-2’010
-
-2’075
-
-2’140
-
-2’205
-
-2’270
-
-2’335
-
-2’400
-
-2’465
-
-2’530
-
-45
-
-3m
-
-2’145
-
-2’210
-
-2’275
-
-2’340
-
-2’405
-
-2’470
-
-2’535
-
-2’600
-
-2’665
-
-2’730
-
-2’795
-
-45
-
-4m
-
-2’410
-
-2’475
-
-2’540
-
-2’605
-
-2’670
-
-2’735
-
-2’800
-
-2’865
-
-2’930
-
-2’995
-
-3’060
-
-45
-
-5m
-
-2’675
-
-2’740
-
-2’805
-
-2’870
-
-2’935
-
-3’000
-
-3’065
-
-3’130
-
-3’195
-
-3’260
-
-3’325
-
-45
-
-6m
-
-2’940
-
-3’005
-
-3’070
-
-3’135
-
-3’200
-
-3’265
-
-3’330
-
-3’395
-
-3’460
-
-3’525
-
-3’590
-
-45
-
-7m
-
-3’205
-
-3’270
-
-3’335
-
-3’400
-
-3’465
-
-3’530
-
-3’595
-
-3’660
-
-3’725
-
-3’790
-
-3’855
-
-45
-
-8m
-
-3’470
-
-3’535
-
-3’600
-
-3’665
-
-3’730
-
-3’795
-
-3’860
-
-3’925
-
-3’990
-
-4’055
-
-4’120
-
-45
-
-9m
-
-3’735
-
-3’800
-
-3’865
-
-3’930
-
-3’995
-
-4’060
-
-4’125
-
-4’190
-
-4’255
-
-4’320
-
-4’385
-
-45
-
-10 m
-
-4’000
-
-4’065
-
-4’130
-
-4’195
-
-4’260
-
-4’325
-
-4’390
-
-4’455
-
-4’520
-
-4’585
-
-4’650
-
-45
-
-jeder weitere Meter
-
-195
-
-195
-
-195
-
-195
-
-195
-
-195
-
-195
-
-195
-
-195
-
-195
-
-195
-
-Die Anschlussleitungslängen werden jeweils auf einen Meter aufgerundet.
-Für Anschlussleitungen mit spezieller Verlegungsart oder Leitungsführung gilt § 26.
-
-3
-
-Anhang 772.800
-
-Abgabe von Trinkwasser: Ausführungsbestimmungen
-
-c) bis nominaler Rohrinnendurchmesser DN 65 der Hauseinführung
-Rohrleitungslänge
-bis und mit
-Hauseinführung
-
-Rohrleitungslänge nach der Hauseinführung
-0m
-
-1m
-
-2m
-
-3m
-
-4m
-
-5m
-
-6m
-
-7m
-
-8m
-
-9m
-
-10 m
-
-Jeder
-weitere
-Meter
-
-CHF
-
-CHF
-
-CHF
-
-CHF
-
-CHF
-
-CHF
-
-CHF
-
-CHF
-
-CHF
-
-CHF
-
-CHF
-
-CHF
-
-1m
-
-1’880
-
-1’960
-
-2’040
-
-2’120
-
-2200
-
-2’280
-
-2’360
-
-2’440
-
-2’520
-
-2’600
-
-2’680
-
-55
-
-2m
-
-2’160
-
-2’240
-
-2’320
-
-2’400
-
-2’480
-
-2’560
-
-2’640
-
-2’720
-
-2’800
-
-2’880
-
-2’960
-
-55
-
-3m
-
-2’440
-
-2’520
-
-2’600
-
-2’680
-
-2’760
-
-2’840
-
-2’920
-
-3’000
-
-3’080
-
-3’160
-
-3’240
-
-55
-
-4m
-
-2’720
-
-2’800
-
-2’880
-
-2’960
-
-3’040
-
-3’120
-
-3’200
-
-3’280
-
-3’360
-
-3’440
-
-3’520
-
-55
-
-5m
-
-3’000
-
-3’080
-
-3’160
-
-3’240
-
-3’320
-
-3400
-
-3’480
-
-3’560
-
-3’640
-
-3720
-
-3’800
-
-55
-
-6m
-
-3’280
-
-3’360
-
-3’440
-
-3’520
-
-3’600
-
-3’680
-
-3’760
-
-3’840
-
-3’920
-
-4’000
-
-4’080
-
-55
-
-7m
-
-3’560
-
-3’640
-
-3’720
-
-3’800
-
-3’880
-
-3’960
-
-4’040
-
-4’120
-
-4’200
-
-4’280
-
-4’360
-
-55
-
-8m
-
-3’840
-
-3’920
-
-4’000
-
-4’080
-
-4’160
-
-4’240
-
-4’320
-
-4’400
-
-4’480
-
-4’560
-
-4’640
-
-55
-
-9m
-
-4’120
-
-4’200
-
-4’280
-
-4’360
-
-4’440
-
-4’520
-
-4’600
-
-4’680
-
-4’760
-
-4’840
-
-4’920
-
-55
-
-10 m
-
-4’400
-
-4’480
-
-4’560
-
-4’640
-
-4’720
-
-4’800
-
-4’880
-
-4’960
-
-5’040
-
-5’120
-
-5’200
-
-55
-
-jeder weitere Meter
-
-205
-
-205
-
-205
-
-205
-
-205
-
-205
-
-205
-
-205
-
-205
-
-205
-
-205
-
-Die Anschlussleitungslängen werden jeweils auf einen Meter aufgerundet.
-Für grössere Rohrdurchmesser als DN 65 werden die pauschalen Kostenbeiträge jeweils aufgrund der verbindlichen Projektunterlagen kalkuliert.
-Für Anschlussleitungen mit spezieller Verlegungsart oder Leitungsführung gilt § 26.
-
-4
-
-Abgabe von Trinkwasser: Ausführungsbestimmungen
-
-Anhang 772.800
-
-2. Kosten für neue Hausinstallationen vor dem Zähler (§ 30)
-Für Hausinstallationen bis zu einem Rohrdurchmesser von DN 50 (2˝) werden inklusive einfacher
-Mauerdurchbrüche berechnet:
-Für den ersten Meter Leitungslänge:
-Für jeden weiteren Meter Leitungslänge:
-
-CHF 200
-CHF 100
-
-Die Leitungslängen werden jeweils auf einen Meter aufgerundet.
-Hausinstallationen mit grösseren Rohrdurchmessern als DN 50 (2˝) werden als Kostenpauschale aufgrund der verbindlichen Projektunterlagen berechnet.
-
-5
