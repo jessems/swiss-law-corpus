@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "52"
 title: "Verordnung zum Personalgesetz"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/53043/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/188937/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9965"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 52
 Verordnung
 zum Personalgesetz
 (Personalverordnung, PVO)
-vom 24. September 2002 (Stand 1. Januar 2020)
+vom 24. September 2002 (Stand 1. Juli 2020)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 1 Absatz 3, 3 Absatz 3, 8 Absatz 3, 21 Absatz 3, 22 Absatz 4, 38 Absatz 1a, 43 Absatz 3, 47, 53 Absatz 2, 57, 59 Absatz 5, 60 Absatz 4, 61 Absatz 1, 66, 69
@@ -244,7 +244,7 @@ Die Dienstverhältnisse für besondere Funktionen sind öffentlich-rechtlicher N
 
 Grundsatz
 Die allgemeine wöchentliche Arbeitszeit der Angestellten im Vollamt beträgt im
-Jahresdurchschnitt 43,25 Stunden, die allgemeine tägliche Arbeitszeit 8,65 Stunden. Die
+Jahresdurchschnitt 42 Stunden, die allgemeine tägliche Arbeitszeit 8,4 Stunden. Die
 Dienststelle Personal errechnet unter Berücksichtigung der allgemeinen wöchentlichen
 Arbeitszeit und der arbeitsfreien Tage die jährliche Soll-Arbeitszeit. *
 1
@@ -893,9 +893,9 @@ Tagen bewilligen.
 
 2
 
-Die Erteilung eines längeren Urlaubs, insbesondere zum Zweck der Aus- und Weiterbildung, liegt im Ermessen der zuständigen Behörde. Diese gewährt den Urlaub, wenn
-der geordnete Dienstbetrieb gewährleistet bleibt und keine überwiegenden öffentlichen
-Interessen entgegenstehen.
+Die Erteilung eines längeren Urlaubs, insbesondere zum Zweck der Aus- und Weiterbildung, liegt im Ermessen der zuständigen Behörde. Vorbehalten bleibt § 43 Absatz 5.
+Die zuständige Behörde gewährt den Urlaub, wenn der geordnete Dienstbetrieb
+gewährleistet bleibt und keine überwiegenden öffentlichen Interessen entgegenstehen. *
 
 § 43
 1
@@ -906,7 +906,7 @@ Ein Kurzurlaub gemäss § 42 Absatz 1 wird besoldet.
 
 Ein längerer Urlaub wird besoldet, wenn der Grund für die Freistellung der oder des
 Angestellten im überwiegenden öffentlichen Interesse liegt. Die Besoldung wird in der
-Regel höchstens für drei Monate ausgerichtet.
+Regel höchstens für zwölf Wochen ausgerichtet. *
 
 16
 
@@ -923,10 +923,9 @@ Ein unbesoldeter Urlaub wird erteilt, wenn der Grund für die Freistellung über
 im Interesse der oder des Angestellten liegt.
 5
 
-Die zuständige Behörde kann Angestellten in einem unbefristeten Arbeitsverhältnis
-nach Erfüllung von mindestens fünf Dienstjahren beim gleichen Gemeinwesen einen
-teilweise besoldeten, in Ausnahmefällen einen ganz besoldeten Urlaub für insgesamt
-maximal sechs Monate bewilligen, sofern der Urlaubszweck im Interesse des Gemeinwesens liegt.
+Das zuständige Departement, die Staatskanzlei und das oberste Gericht können Angestellten in einem unbefristeten Arbeitsverhältnis nach Erfüllung von mindestens zehn
+Dienstjahren beim gleichen Gemeinwesen einen teilweise besoldeten Urlaub bewilligen,
+sofern der Urlaubszweck im Interesse des Gemeinwesens liegt (Sabbatical). Der besoldete Teil des Urlaubs dauert mindestens zwei und maximal sechs Wochen, der unbesoldete Teil mindestens zwei Wochen. Die Dienststelle Personal erlässt Weisungen dazu. *
 
 7 Elternschaft
 § 44 *
@@ -1685,8 +1684,7 @@ Nr. 52
 Im Anhang 1 zu dieser Verordnung wird der Rahmen der ordentlichen wöchentlichen
 Zahl der Unterrichtslektionen, die innerhalb der ordentlichen Arbeitszeit zu leisten sind,
 pro Lehrpersonenkategorie festgelegt. Auf der Sekundarstufe II und der Tertiärstufe
-kann die zuständige Behörde andere Arbeitszeitmodelle (z.B. Jahresarbeitszeit mit Stellenbeschrieb und umfassender Tätigkeitserfassung) bewilligen, die auf diesen Vorgaben
-basieren.12 *
+kann die zuständige Behörde andere Arbeitszeitmodelle (z.B. Jahresarbeitszeit mit Stellenbeschrieb und umfassender Tätigkeitserfassung) bewilligen. *
 5
 
 Für die Aufteilung der Arbeitszeit der Lehrpersonen der Volksschulen und der kantonalen Schulen der Sekundarstufen I und II in die einzelnen Aufgabenbereiche des Berufsauftrags werden vom Bildungs- und Kulturdepartement Richtwerte festgelegt. *
@@ -1709,7 +1707,7 @@ Mehrlektionen, die aus betrieblichen Gründen nicht ausgeglichen werden können,
 4
 
 Den Schulleitungsmitgliedern der kantonalen Schulen und den Lehrpersonen auf der
-Tertiärstufe, Funktionsgruppe B gemäss § 2 der Besoldungsordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste vom 2. Mai 200513, darf die zuständige Behörde die Vergütung eines positiven Arbeitszeitsaldos nur in den Fällen gemäss
+Tertiärstufe, Funktionsgruppe B gemäss § 2 der Besoldungsordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste vom 2. Mai 200512, darf die zuständige Behörde die Vergütung eines positiven Arbeitszeitsaldos nur in den Fällen gemäss
 § 15 Absatz 4 bewilligen. § 15 Absatz 5 gilt sinngemäss. *
 
 § 79
@@ -1725,27 +1723,23 @@ Die Überstunden sind durch Freizeit im gleichen Ausmass auszugleichen, sobald e
 betrieblich möglich ist. Überstunden, die aus betrieblichen Gründen nicht innerhalb von
 zwei Schuljahren ausgeglichen werden können, werden vergütet. Vorbehalten bleiben
 die Absätze 3 und 4. *
+3
+
+Angestellte, die einer kantonalen Schule als Dienststellenleiterin oder Dienststellenleiter vorstehen, haben keinen Anspruch auf Vergütung der Überstunden. *
 
 12
 
-13
-
-Die Änderung tritt für die Lehrpersonen der Höheren Fachschulen, der Fachhochschulen und der Universität Luzern auf den 1. Oktober 2006 und für die übrigen Lehrpersonen und Fachpersonen der
-schulischen Dienste auf den 1. August 2006 in Kraft.
 SRL Nr. 74
 
 30
 
 Nr. 52
 
-3
-
-Angestellte, die einer kantonalen Schule als Dienststellenleiterin oder Dienststellenleiter vorstehen, haben keinen Anspruch auf Vergütung der Überstunden. *
 4
 
 Den übrigen Schulleitungsmitgliedern der kantonalen Schulen und den Lehrpersonen
 auf der Tertiärstufe, Funktionsgruppe B gemäss § 2 der Besoldungsordnung für die
-Lehrpersonen und die Fachpersonen der schulischen Dienste vom 2. Mai 2005 14, darf
+Lehrpersonen und die Fachpersonen der schulischen Dienste vom 2. Mai 2005 13, darf
 die zuständige Behörde die Vergütung eines positiven Arbeitszeitsaldos nur in den Fällen
 gemäss § 15 Absatz 4 bewilligen. § 15 Absatz 5 gilt sinngemäss. *
 
@@ -1792,19 +1786,19 @@ besteht der Ferienanspruch nur im Verhältnis zur tatsächlichen Beschäftigungs
 
 Die Ferien müssen nach Vorgabe der Schulleitung während der ordentlichen Schulferien bezogen werden.
 
-14
+§ 83
+1
+
+13
+
+Berufliche Weiterbildung *
+Die berufliche Weiterbildung gehört zu den Rechten und Pflichten jeder Lehrperson. *
 
 SRL Nr. 74
 
 Nr. 52
 
 31
-
-§ 83
-1
-
-Berufliche Weiterbildung *
-Die berufliche Weiterbildung gehört zu den Rechten und Pflichten jeder Lehrperson. *
 
 2
 
@@ -1854,7 +1848,7 @@ landwirtschaftlichen Betrieben und Haushalten
 
 Die Arbeitszeit der Angestellten in landwirtschaftlichen Betrieben oder Haushalten
 richtet sich nach dem kantonalen Normalarbeitsvertrag für das landwirtschaftliche
-Arbeitsverhältnis vom 5. Mai 200015.
+Arbeitsverhältnis vom 5. Mai 200014.
 
 17 Schlussbestimmungen
 § 85
@@ -1862,17 +1856,17 @@ Arbeitsverhältnis vom 5. Mai 200015.
 Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
 a.
-Verordnung zum Personalgesetz (Personalverordnung) vom 11. Juli 198916,
+Verordnung zum Personalgesetz (Personalverordnung) vom 11. Juli 198915,
 b.
-Verordnung über die Vereidigung von Behörden sowie Mitarbeitern und Mitarbeiterinnen in einem öffentlich-rechtlichen Dienstverhältnis vom 22. August 199517.
+Verordnung über die Vereidigung von Behörden sowie Mitarbeitern und Mitarbeiterinnen in einem öffentlich-rechtlichen Dienstverhältnis vom 22. August 199516.
 1
 
 § 86
 
 Änderung der Personal- und Besoldungsverordnung für die Lehrpersonen
 1
-Die Personal- und Besoldungsverordnung für die Lehrpersonen vom 27. April 199918
-wird gemäss Anhang19 geändert.
+Die Personal- und Besoldungsverordnung für die Lehrpersonen vom 27. April 199917
+wird gemäss Anhang18 geändert.
 
 § 87
 
@@ -1887,11 +1881,11 @@ Anstellungsverhältnisse aus der Zeit vor Inkrafttreten des Personalgesetzes vom
 26. Juni 2001 sind an die gemäss § 9 Absatz 2 des Personalgesetzes geltende Höchstdauer von Lehraufträgen und anderen befristeten Arbeitsverhältnissen nicht anrechenbar.
 1
 
+14
 15
 16
 17
 18
-19
 
 SRL Nr. 854a
 K 1989 1378 und G 1990 77 (SRL Nr. 52)
@@ -1932,6 +1926,7 @@ Ingress
 § 8a Abs. 1
 § 8b
 § 9a
+§ 11 Abs. 1
 § 11 Abs. 1
 § 11 Abs. 2
 § 11 Abs. 5
@@ -1978,7 +1973,6 @@ Ingress
 § 38 Abs. 1
 § 38 Abs. 2
 § 41 Abs. 1, a.
-§ 41 Abs. 2, a.
 
 Beschlussdatum
 24.09.2002
@@ -1995,6 +1989,7 @@ Beschlussdatum
 05.07.2016
 01.10.2010
 17.01.2017
+04.02.2020
 18.09.2018
 18.09.2018
 18.09.2018
@@ -2046,6 +2041,7 @@ Inkrafttreten
 01.08.2016
 01.11.2010
 01.07.2017
+01.07.2020
 01.01.2019
 01.01.2019
 01.01.2019
@@ -2095,6 +2091,7 @@ geändert
 eingefügt
 geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -2148,6 +2145,7 @@ G 2018-073
 G 2016 118
 G 2010 239
 G 2017-010
+G 2020-011
 G 2018-054
 G 2018-054
 G 2018-054
@@ -2211,25 +2209,25 @@ G 2017-010
 18.09.2018
 18.09.2018
 01.12.2006
-01.12.2006
 
 01.01.2019
 01.01.2019
 01.01.2007
-01.01.2007
 
-geändert
 geändert
 geändert
 geändert
 
 G 2018-054
 G 2018-054
-G 2006 377
 G 2006 377
 
 Nr. 52
 Element
+§ 41 Abs. 2, a.
+§ 42 Abs. 2
+§ 43 Abs. 2
+§ 43 Abs. 5
 § 44
 § 44 Abs. 6
 § 44 Abs. 8
@@ -2266,6 +2264,7 @@ Titel 16.1
 § 76
 § 77 Abs. 2
 § 77 Abs. 4
+§ 77 Abs. 4
 § 77 Abs. 5
 § 78 Abs. 2
 § 78 Abs. 3
@@ -2290,10 +2289,13 @@ Anhang 2
 Anhang 2
 Anhang 2
 Anhang 2
-Anhang 2
 
 35
 Beschlussdatum
+01.12.2006
+07.04.2020
+07.04.2020
+07.04.2020
 07.06.2005
 04.04.2017
 15.05.2007
@@ -2330,6 +2332,7 @@ Beschlussdatum
 10.06.2008
 05.03.2013
 17.06.2005
+04.02.2020
 10.06.2008
 12.04.2016
 03.09.2019
@@ -2354,9 +2357,12 @@ Beschlussdatum
 24.05.2016
 24.05.2016
 15.01.2019
-03.09.2019
 
 Inkrafttreten
+01.01.2007
+01.07.2020
+01.07.2020
+01.07.2020
 01.07.2005
 01.05.2017
 01.07.2007
@@ -2393,6 +2399,7 @@ Inkrafttreten
 01.08.2008
 01.04.2013
 01.08.2006
+01.07.2020
 01.08.2008
 01.08.2016
 01.01.2020
@@ -2417,9 +2424,12 @@ Inkrafttreten
 01.08.2016
 01.01.2017
 01.08.2019
-01.01.2020
 
 Änderung
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 eingefügt
@@ -2456,6 +2466,7 @@ geändert
 geändert
 eingefügt
 geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -2480,9 +2491,12 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Name und Inhalt geändert
-Inhalt geändert
 
 Fundstelle G
+G 2006 377
+G 2020-031
+G 2020-031
+G 2020-031
 G 2005 127
 G 2017-053
 G 2007 57
@@ -2519,6 +2533,7 @@ G 2019-003
 G 2008 225
 G 2013 57
 G 2005 148
+G 2020-011
 G 2008 225
 G 2016 89
 G 2019-039
@@ -2543,11 +2558,27 @@ G 2012 377
 G 2016 83
 G 2016 83
 G 2019-003
-G 2019-039
 
 36
+Element
+Anhang 2
 
 Nr. 52
+Beschlussdatum
+03.09.2019
+
+Inkrafttreten
+01.01.2020
+
+Änderung
+Inhalt geändert
+
+Fundstelle G
+G 2019-039
+
+Nr. 52
+
+37
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -2860,9 +2891,9 @@ G 2017-010
 G 2017-010
 G 2017-010
 
-Nr. 52
+38
 
-37
+Nr. 52
 
 Beschlussdatum
 17.01.2017
@@ -2935,6 +2966,10 @@ Inkrafttreten
 03.09.2019
 03.09.2019
 03.09.2019
+04.02.2020
+04.02.2020
+07.04.2020
+07.04.2020
 
 01.08.2017
 01.08.2017
@@ -2989,6 +3024,10 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
 
 Element
 § 34 Abs. 1, Tabelle, "bis
@@ -3052,6 +3091,10 @@ Anhang 2
 § 78 Abs. 3
 § 78 Abs. 4
 Anhang 2
+§ 11 Abs. 1
+§ 77 Abs. 4
+§ 42 Abs. 2
+§ 43 Abs. 2
 
 Änderung
 geändert
@@ -3124,6 +3167,10 @@ aufgehoben
 geändert
 eingefügt
 Inhalt geändert
+geändert
+geändert
+geändert
+geändert
 
 G 2017-010
 G 2017-037
@@ -3178,6 +3225,27 @@ G 2019-020
 G 2019-039
 G 2019-039
 G 2019-039
+G 2020-011
+G 2020-011
+G 2020-031
+G 2020-031
+
+Nr. 52
+Beschlussdatum
+07.04.2020
+
+39
+Inkrafttreten
+01.07.2020
+
+Element
+§ 43 Abs. 5
+
+Änderung
+geändert
+
+Fundstelle G
+G 2020-031
 
 Nr. 52-A1
 
