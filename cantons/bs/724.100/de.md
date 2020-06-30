@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "724.100"
 title: "Gesetz über die Nutzung des öffentlichen Raumes"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/724.100/versions/2770/show_as_json"
+version: "2020-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/724.100/versions/4920/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2995"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Nutzung des öffentlichen Raumes
 
 (NöRG)
 
-Vom 16. Oktober 2013 (Stand 1. Januar 2014)
+Vom 16. Oktober 2013 (Stand 1. Juli 2020)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -385,7 +385,7 @@ beschliesst:
 
 ###### § 48 Strafrechtliche Bestimmung
 
-<sup>1</sup> Wer den Vorschriften dieses Gesetzes, dessen Ausführungsbestimmungen und den gestützt darauf erlassenen Verfügungen zuwiderhandelt, wird nach den Bestimmungen des kantonalen Übertretungsstrafgesetzes bestraft.
+<sup>1</sup> Wer den Vorschriften dieses Gesetzes, dessen Ausführungsbestimmungen und den gestützt darauf erlassenen Verfügungen zuwiderhandelt, wird mit Busse bestraft. \*
 
 # 10. Haftung
 
@@ -418,7 +418,7 @@ beschliesst:
 - 4. Das Gesetz über die Basler Herbstmesse vom 14. März 2012[^5] wird wie folgt geändert:[^6]
 - 5. Das Gesetz über den Betrieb von Taxis (Taxigesetz) vom 17. Januar 1996[^7] wird wie folgt geändert:[^8]
 
-Publikation, Referendum, Rechtskraft und Wirksamkeit
+*Publikation, Referendum, Rechtskraft und Wirksamkeit*
 
 Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum und wird nach Eintritt der Rechtskraft auf den 1. Januar 2014 wirksam.
 
@@ -429,12 +429,14 @@ KB 19.10.2013
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 16.10.2013 | 01.01.2014 | Erlass | Erstfassung | KB 19.10.2013 |
+| 13.02.2019 | 01.07.2020 | § 48 Abs. 1 | geändert | KB 16.02.2019 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 16.10.2013 | 01.01.2014 | Erstfassung | KB 19.10.2013 |
+| § 48 Abs. 1 | 13.02.2019 | 01.07.2020 | geändert | KB 16.02.2019 |
 
 [^1]: SG 111.100.
 [^2]: SG 790.100.
