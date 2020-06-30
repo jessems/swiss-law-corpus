@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "365.100"
 title: "Gesetz betreffend das Halten von Hunden"
 lang: "de"
-version: "2007-02-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/365.100/versions/3396/show_as_json"
+version: "2020-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/365.100/versions/4913/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3460"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz betreffend das Halten von Hunden
 
 (Hundegesetz)
 
-Vom 14. Dezember 2006 (Stand 1. Februar 2007)
+Vom 14. Dezember 2006 (Stand 1. Juli 2020)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -207,7 +207,7 @@ c) Werden die Voraussetzungen gemäss § 10 hievor nicht vollumfänglich erfüll
 
 ###### § 21 Strafbestimmungen
 
-<sup>1</sup> Zuwiderhandlungen gegen dieses Gesetz und dessen Vollzugserlasse werden nach den Bestimmungen des Kantonalen Übertretungsstrafgesetzes (ÜstG) bestraft.
+<sup>1</sup> Wer den Vorschriften dieses Gesetzes und seiner Ausführungsbestimmungen zuwiderhandelt, wird mit Busse bestraft. \*
 
 ###### § 22 Ausführungsbestimmungen
 
@@ -228,11 +228,13 @@ KB 20.12.2006
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 14.12.2006 | 01.02.2007 | Erlass | Erstfassung | KB 20.12.2006 |
+| 13.02.2019 | 01.07.2020 | § 21 Abs. 1 | geändert | KB 16.02.2019 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 14.12.2006 | 01.02.2007 | Erstfassung | KB 20.12.2006 |
+| § 21 Abs. 1 | 13.02.2019 | 01.07.2020 | geändert | KB 16.02.2019 |
 
 [^1]: Wirksam seit 1. 2. 2007.
