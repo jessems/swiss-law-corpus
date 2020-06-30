@@ -3,19 +3,23 @@ jurisdiction: "BS"
 number: "BeE 153.840"
 title: "Reglement betreffend die Erhebung von Verwaltungsgebühren"
 lang: "de"
-version: "2010-10-10"
-source: "https://www.lexfind.ch/tolv/186614/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/240860/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5021"
 format: "pdf"
 ---
 
-Gebührenreglement
+Verwaltungsgebührenreglement
 
 BeE 153.840
 
 Reglement betreffend die Erhebung von Verwaltungsgebühren
-Vom 31. August 2010 (Stand 10. Oktober 2010)
-Der Gemeinderat Bettingen
+(Verwaltungsgebührenreglement)
+Vom 15. Juni 2020 (Stand 1. Juli 2020)
+Der Gemeinderat Bettingen,
+gestützt auf die Verfassung des Kantons Basel-Stadt vom 23. März 2005 1), § 1 Abs. 1 des Gesetzes
+über die Verwaltungsgebühren vom 9. März 1972 2), § 15 Abs. 3 des Gesetzes über Niederlassung und
+Aufenthalt (NAG) vom 11. Januar 2017 3) und die Gemeindeordnung der Einwohnergemeinde Bettingen vom 26. April 2016 4),
 beschliesst:
 
 A. Allgemeines
@@ -33,209 +37,372 @@ Definition und Höhe der Gebühren
 Die Gebühren sind das Entgelt für Verwaltungshandlungen der Gemeinde und alle damit notwendig
 zusammenhängenden Tätigkeiten wie Abklärungen, Beratungen und Verhandlungen.
 2
-Die Gebühren bemessen sich grundsätzlich nach dem Aufwand und sollen kostendeckend sein.
+Die Gebühren bemessen sich grundsätzlich nach dem gesamten mittelbaren und unmittelbaren Ver waltungsaufwand und sollen kostendeckend sein. Im Übrigen sind die Grundsätze des Gesetzes über
+die Verwaltungsgebühren massgeblich.
 3
-Für ausserordentlichen Aufwand in erheblichem Umfang für Abklärungen, Porti, Telefonate und Publikationen sowie andere Dienstleistungen kann nach Aufwand eine spezielle Aufwandentschädigung
-verlangt werden.
+Für ausserordentlichen Verwaltungsaufwand sowie bei besonders hohen Vermögensinteressen der
+Gebührenpflichtigen kann die Gebühr um das Doppelte erhöht werden.
 1
 
 § 3
-
-Zahlungsmodalitäten
-
-Gebühren bis CHF 100.00 sind bar zu bezahlen. Die Zahlungsfrist für Gebühren über CHF 100.00
-beträgt 30 Tage.
-2
-Nach Ablauf der Zahlungsfrist kann ein Verzugszins erhoben werden. Es gilt der vom Gemeinderat
-für die Steuern festgesetzte Zinssatz.
-1
-
-§ 4
 
 Gebührenerlass
 
 Gebühren können auf Antrag ganz oder teilweise erlassen werden, wenn ein finanzieller Härtefall
 vorliegt, wenn gemeinnützige Zwecke verfolgt werden oder wenn die Gebühr unter Würdigung der
-gesamten Umstände als zu hoch erscheint. Das begründete Erlassgesuch ist vorgängig an die Gemeindeverwaltung zu richten.
-1
-
-§ 5
-
-Einsprache
-
-Gegen Verfügungen, die sich auf dieses Reglement stützen, kann innert 10 Tagen seit der Eröffnung
-schriftlich und begründet Einsprache beim Gemeinderat erhoben werden.
+gesamten Umstände als zu hoch erscheint. Das begründete Erlassgesuch ist an die Gemeindeverwaltung zu richten.
 1
 
 B. Gebühren
-§ 6
+§ 4
 1
-1a
 
 1)
+2)
+3)
+4)
 
-Die Gemeindeverwaltung erhebt folgende Gebühren:
-a) Einwohnerdienste 1)
+Kanzleigebühren
+
+Es werden folgende Kanzleigebühren erhoben:
 1.
-Abmeldung
-CHF 10.00
+Für das Erstellen von Fotokopien / A4, pro Kopie
 2.
-Adressbekanntgabe - einfache, schriftliche Auskunft
-CHF 10.00
+Für das Erstellen von Fotokopien / A3, pro Kopie
 3.
-Adressbekanntgabe - schriftliche Auskunft mit vorliegendem Interessennachweis
-CHF 20.00
-Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder -ziffern.
+Spesen für Porti, Telefon, Fax, Publikationen usw.
+
+Fr. 0.50
+Fr. 1.00
+nach Aufwand
+
+SG 111.100
+SG 153.800
+SG 122.200
+BeE 111.100
 
 1
 
-Gebührenreglement
+Verwaltungsgebührenreglement
+
+§ 5
 
 BeE 153.840
 
-4.
-5.
+Zahlungsfristen und Mahngebühren
 
-Adressbekanntgabe für Klassenzusammenkünfte
-gratis
-Adressetiketten und -listen:
-5.1.
-Grundpauschale pro Auftrag für administrativen Aufwand
-CHF 30.00
-5.2.
-Preis pro Adresse (Etikettendruck, Papier etc.)
-CHF 0.10
-6.
-Anmeldung
-CHF 20.00
-7.
-Beglaubigung einer Unterschrift
-CHF 10.00
-8.
-Beglaubigung einer Abschrift, Fotokopie oder eines Auszuges
-CHF 10.00
-9.
-Beglaubigung von Unterschriften eines Ehepaares
-CHF 20.00
-10. Bestätigung Personalien
-CHF 10.00
-11. Bettinger Fähnli
-CHF 5.00
-12. Bewilligung zum Befahren von für den Verkehr gesperrten Strassen
-CHF 20.00
-13. Fotokopie / A4 - pro Stück
-CHF 0.50
-14. Fotokopie / A3 - pro Stück
-CHF 1.00
-15. Heimatausweis
-CHF 20.00
-16. Heimatausweis - Verlängerung
-CHF 10.00
-17. Identitätskarte - Erwachsene
-CHF 70.00
-18. Identitätskarte - Kinder
-CHF 35.00
-19. Jagdpass - Tagespass Gäste
-CHF 50.00
-20. Jagdpass - Jahresbewilligung
-CHF 100.00
-21. Kosten für Porti, Telefon und Fax
-nach Aufwand
-22. Lebensbescheinigung
-CHF 10.00
-23. Pass - Erwachsene
-CHF 125.00
-24. Pass - Kinder
-CHF 60.00
-25. Pass und Identitätskarte - Erwachsene
-CHF 138.00
-26. Pass und Identitätskarte - Kinder
-CHF 73.00
-27. Postkarten von Bettingen
-CHF 0.50
-28. Verlustgebühr Identitätskarte
-CHF 10.00
-29. Verlustgebühr Pass
-CHF 35.00
-30. Vorladungen, die wegen Versäumnissen zu erlassen sind
-CHF 30.00
-31. Wohnsitzbescheinigung je Einzelperson
-CHF 20.00
-32. Wohnsitzbescheinigung für Familien (2 Erwachsene und Kinder, Anzahl unbeschränkt)
-CHF 50.00
-1b
-
-b) Bauwesen / Werkhof
-1.
-Arbeiten und Dienstleistungen des Aussendienstes pro Stunde und Mitarbeitenden
-gemäss Tarif BRB 2008
-2.
-Aufgrabungsgesuch
-CHF 20.00
-3.
-Gratis-Zeitungsboxen / Arealnutzung pro Box und Jahr
-CHF 300.00
-4.
-Hausnummern
-CHF 40.00
-5.
-Materialbezug ab Werkhof
-nach Aufwand
-6.
-Ortsplan - mit Werbung
-gratis
-7.
-Ortsplan - Riehen / Bettingen
-CHF 12.00
-8.
-Plankopien / A3 schwarz-weiss
-CHF 1.00
-9.
-Signalisation und Absperrmaterial - abgeholt ab Werkhof:
-9.1.
-Miete
-CHF 10.00
-9.2.
-Depot
-CHF 30.00
-10. Tischgarnituren / Miete pro Stk. - Bestellung Bettingen
-CHF 5.00
-11. Tischgarnituren / Miete pro Stk. - Bestellung Bettingen / Lieferung Mo - Fr in
-Bettingen
-CHF 10.00
-12. Tischgarnituren / Miete pro Stk. - Bestellung Riehen und Basel
-12.1.
-Miete pro Stk.
-CHF 10.00
-12.2.
-Depot
-CHF 500.00
+Die Zahlungsfrist von Gebühren beträgt 30 Tage. Nach Ablauf dieser Frist kann ein Verzugszins von
+5% erhoben werden.
 2
+Für nicht rechtzeitig bezahlte Gebühren können Mahngebühren und Umtriebsgebühren für Inkassomassnahmen erhoben werden. Diese betragen:
+1.
+erste Mahnung
+gratis
+2.
+Mahngebühren ab zweiter Mahnung je
+Fr. 40.00
+3.
+Umtriebsgebühr für Inkassomassnahmen
+Fr. 50.00
+1
 
-Gebührenreglement
+§ 6
+1
+
+Besondere Gebühren der Gemeindeverwaltung
+
+Die Gemeindeverwaltung erhebt folgende Gebühren im Bereich Einwohnerdienste:
+Art der Gebühr
+
+Gebühr
+
+1.
+
+Abmeldung pro Person
+
+Fr. 20.00
+
+2.
+
+Abmeldung pro Haushalt
+
+Fr. 40.00
+
+3.
+
+Adressbekanntgabe - einfache schriftliche Auskunft
+
+Fr. 10.00
+
+4.
+
+Adressbekanntgabe - schriftliche Auskunft mit vorliegendem Interessennachweis
+
+Fr. 20.00
+
+5.
+
+Adressbekanntgabe - für Klassenzusammenkünfte
+
+gratis
+
+6.
+
+Adressetiketten- und listen:
+6.1 Grundpauschale pro Auftrag für administrativen Aufwand
+
+Fr. 30.00
+
+6.2 Preis pro Adresse (Etikettendruck, Papier etc.)
+
+Fr. 00.10
+
+7.
+
+Anmeldung
+
+Fr. 25.00
+
+8.
+
+Beglaubigung einer Unterschrift
+
+Fr. 15.00
+
+9.
+
+Beglaubigung einer Abschrift, Fotokopie oder eines Auszuges
+
+Fr. 15.00
+
+10.
+
+Beglaubigung von Unterschriften eines Ehepaares oder einer eingetragenen Partnerschaft
+
+Fr. 20.00
+
+11.
+
+Bestätigung Personalien
+
+Fr. 10.00
+
+12.
+
+Heimatausweis
+
+Fr. 25.00
 
 13.
 
-Partyzelt 3×4m / pro Wochenende
+Heimatausweis - Verlängerung
 
-BeE 153.840
-CHF 70.00
+Fr. 15.00
 
-Die übrigen Gebühren für die vorübergehende Inanspruchnahmevon Allmend richten sich nach der
-Verordnung zum Allmendgebührengesetz.
-1.
-Allmendgebühr pro m² und Woche
-CHF 2.20
-2.
-Mindestgebühr pro Bewilligung
-CHF 22.00
+14.
+
+Identitätskarte - Erwachsene
+
+Fr. 70.00
+
+15.
+
+Identitätskarte - Kinder
+
+Fr. 35.00
+
+16.
+
+Jagdpass - Tagespass Gäste
+
+Fr. 50.00
+
+17.
+
+Jagdpass - Jahresbewilligung
+
+Fr. 100.00
+
+18.
+
+Lebensbescheinigung pro Person
+
+Fr. 10.00
+
+19.
+
+Lebensbescheinigung, die besonderen zeitlichen Aufwand erfordern
+
+Fr. 20.00
+
+20.
+
+Verlustgebühr Identitätskarte
+
+Fr. 20.00
+
+21.
+
+Vorladungen, die wegen Versäumnissen zu erlassen sind
+
+Fr. 30.00
+
+22.
+
+Wohnsitzbescheinigung je Einzelperson
+
+Fr. 20.00
+
+23.
+
+Wohnsitzbescheinigung für das Generalabonnement der SBB, pro Familie
+
+Fr. 20.00
+
+24.
+
+Wohnsitzbescheinigung für Familien (2 Erwachsene und Kinder, Anzahl unbeschränkt)
+
+Fr. 50.00
+
 2
 
-Dieses Reglement ist zu publizieren; es wird sofort wirksam. 2) Auf den gleichen Zeitpunkt wird das
-Reglement betreffend die Erhebung von Kanzleigebühren vom 26. September 1995 aufgehoben.
+Verwaltungsgebührenreglement
+2
 
-2)
+BeE 153.840
 
-Wirksam seit 10. 10. 2010.
+Die Gemeindeverwaltung erhebt folgende Gebühren im Bereich Bauwesen / Werkhof:
+Art der Gebühr
+
+Gebühr
+
+1.
+
+Arbeiten und Dienstleistungen des Aussendienstes pro Stunde und Mitarbeitenden
+
+Fr. 90.00
+
+2.
+
+Transport- und Spezialfahrzeuge inkl. Bedienung
+
+Fr. 120.00
+
+3.
+
+Hausnummern
+
+Fr. 40.00
+
+4.
+
+Materialbezug ab Werkhof
+
+nach Aufwand
+
+5.
+
+Absperrmaterial und Signalisation - abgeholft ab Werkhof:
+
+6.
+
+7.
+
+8.
+
+5.1 Miete
+
+Fr. 10.00
+
+5.2 Depot
+
+Fr. 30.00
+
+Tischgarnituren zur Nutzung in Bettingen:
+6.1 Miete pro Stück und Bestellung
+
+Fr. 5.00
+
+6.2 Miete pro Stück und Bestellung inkl. Lieferung in Bettingen
+
+Fr. 10.00
+
+Tischgarnituren zur Nutzung in Riehen und Basel:
+7.1 Miete pro Stück und Bestellung
+
+Fr. 10.00
+
+7.2 Depot
+
+Fr. 500.00
+
+Partyzelt 3x4m pro Wochenende
+
+Fr. 70.00
+
+Die Ansätze der Gebühren für die Inanspruchnahme des öffentlichen Raums richten sich nach der
+Verordnung zum Allmendgebührengesetz vom 26. November 2002.
+4
+Der Verkauf von Tageskarten Gemeinde der SBB durch die Gemeindeverwaltung wird in einem separaten Gemeinderatsbeschluss geregelt.
+3
+
+Schlussbestimmung
+Dieses Reglement ist zu publizieren; es tritt am 1. Juli 2020 in Kraft. Auf den gleichen Zeitpunkt wird
+das Reglement betreffend die Erhebung von Verwaltungsgebühren vom 31. August 2010 aufgehoben.
 
 3
+
+BeE 153.840
+
+Verwaltungsgebührenreglement
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+15.06.2020
+
+01.07.2020
+
+Erlass
+
+Erstfassung
+
+KB 24.06.2020
+
+4
+
+BeE 153.840
+
+Verwaltungsgebührenreglement
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+15.06.2020
+
+01.07.2020
+
+Erstfassung
+
+KB 24.06.2020
+
+5
