@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.410"
 title: "Hochschulordnung der Pädagogischen Hochschule Zürich"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/132287/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/189020/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23563"
 format: "pdf"
 ---
@@ -49,7 +49,7 @@ b. Weiterbildung,
 c. Forschung und Entwicklung,
 d. Dienstleistungen.
 
-1. 4. 18 - 100
+1. 7. 20 - 109
 
 1
 
@@ -134,7 +134,7 @@ der kantonalen Erziehungsdirektoren (EDK) anerkanntes Lehrdiplom.
 Die Hochschulleitung kann abweichende Zulassungsvoraussetzungen
 festlegen. Sie regelt das Verfahren.
 
-1. 4. 18 - 100
+1. 7. 20 - 109
 
 3
 
@@ -222,7 +222,7 @@ stellen.
 § 28. Als Studentin oder Student gilt, wer an der PHZH immatri- Definition
 kuliert ist.
 
-1. 4. 18 - 100
+1. 7. 20 - 109
 
 5
 
@@ -248,12 +248,11 @@ ihrer Angehörigen ein und schützt sie vor Diskriminierung jeglicher
 Art.
 2 Die Mitarbeitenden gehen offen und reflektiert mit Heterogenität um und respektieren die personelle Vielfalt.
 
-Mitsprache
+Mitwirkung
 
-§ 31. 1 Die Mitsprache der Angehörigen der PHZH fördert die
-Gestaltung und Entwicklung der PHZH. Sie erlaubt es den Hochschulangehörigen, ihre Meinung zu betrieblichen und organisatorischen Angelegenheiten wie auch zu personellen Belangen nach Massgabe der
-entsprechenden Bestimmungen vorzubringen.
-2 Das Mitspracheorgan der PHZH ist die Hochschulversammlung.
+§ 31.4 ¹ Die Mitwirkung der Angehörigen der PHZH fördert die
+Gestaltung und Entwicklung der PHZH. Sie erlaubt es den Hochschulangehörigen, ihre Meinung zu betrieblichen und organisatorischen Angelegenheiten wie auch zu personellen Belangen nach Massgabe der entsprechenden Bestimmungen vorzubringen..
+2 Das Mitwirkungsorgan der PHZH ist die Hochschulversammlung.
 
 Einrichtungen
 zugunsten
@@ -312,7 +311,7 @@ auf ihre Organisationseinheiten und legen Rechenschaft über den Einsatz der Mit
 § 39. 1 Die Verwaltungsdirektion erbringt für den Betrieb der VerwaltungsHochschule zentrale Dienstleistungen, stellt Führungsinformationen direktion
 und -instrumente zur Verfügung und liefert die Grundlagen für die
 Ressourcenbewirtschaftung.
-1. 4. 18 - 100
+1. 7. 20 - 109
 
 7
 
@@ -390,7 +389,7 @@ a. die Mitglieder der Hochschulleitung,
 b. die Führungspersonen der zweiten und dritten Führungsebene,
 c. die Präsidentin oder der Präsident der Hochschulversammlung.
 
-1. 4. 18 - 100
+1. 7. 20 - 109
 
 Zusammensetzung
 
@@ -403,9 +402,9 @@ Hochschulordnung der Pädagogischen Hochschule Zürich
 IV. Hochschulversammlung
 Aufgaben
 
-§ 47. 1 Die Hochschulversammlung ist das Mitspracheorgan für
+§ 47. 1 Die Hochschulversammlung ist das Mitwirkungsorgan für
 Geschäfte mit grundlegender Bedeutung für die Hochschule. Sie kann
-Anträge an die Hochschulleitung stellen.
+Anträge an die Hochschulleitung stellen.4
 2 Die Geschäftsordnung regelt Aufgaben, Zusammensetzung und
 Organisation sowie das Verfahren zur Festlegung der Wahlvorschläge
 für die Einsitznahme in die Wahlausschüsse zur Entsendung der Delegierten in den Fachhochschulrat. Sie bedarf der Genehmigung der Hochschulleitung.
@@ -466,6 +465,8 @@ bereich im Interesse der Hochschule ständig bearbeiten.
 § 54. Die Kommissionen regeln Aufgaben und Organisation in Aufgaben und
 einer Geschäftsordnung. Diese unterliegt der Genehmigung durch die Organisation
 Hochschulleitung. Die Genehmigung kann delegiert werden.
+
+E. Schlussbestimmung3
 § 55. Diese Hochschulordnung ersetzt diejenige vom 7. April 2008 Inkrafttreten
 und tritt nach der Genehmigung durch den Fachhochschulrat am 1. Januar 2018 in Kraft.
 
@@ -473,6 +474,10 @@ und tritt nach der Genehmigung durch den Fachhochschulrat am 1. Januar 2018 in K
 
 OS 73, 89; Begründung siehe ABl 2017-12-29. Vom Fachhochschulrat genehmigt am 12. Dezember 2017.
 2 LS 414.10.
-1. 4. 18 - 100
+3 Eingefügt durch B vom 18. Dezember 2019 (OS 75, 273; ABl 2020-03-27). In
+Kraft seit 1. Juli 2020.
+4 Fassung gemäss B vom 18. Dezember 2019 (OS 75, 273; ABl 2020-03-27). In
+Kraft seit 1. Juli 2020.
+1. 7. 20 - 109
 
 11
