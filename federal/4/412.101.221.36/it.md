@@ -4,741 +4,386 @@ sr: "412.101.221.36"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/758"
 title: "Ordinanza della SEFRI del 20 settembre 2010 sulla formazione professionale di base Droghiera/Droghiere con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/758/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-758-20180101-it-pdf-a.pdf"
-format: "pdf"
+version: "2020-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/758/20200701/it/xml/fedlex-data-admin-ch-eli-cc-2010-758-20200701-it-xml-2.xml"
+format: "akn"
 ---
 
-Ordinanza della SEFRI
-sulla formazione professionale di base
-Droghiera/Droghiere
-con attestato federale di capacità (AFC)
-
 412.101.221.36
 
-del 20 settembre 2010 (Stato 1° gennaio 2018)
+Ordinanza della SEFRI<br>sulla formazione professionale di base <br>Droghiera/Droghiere <br>con attestato federale di capacità (AFC)
 
-70604
+del 20 settembre 2010 (Stato 1° luglio 2020)
 
-Droghiera AFC/Droghiere AFC
-Drogistin EFZ/Drogist EFZ
-Droguiste CFC
+| 70604 | Droghiera AFC/Droghiere AFC Drogistin EFZ/Drogist EFZ Droguiste CFC |
+|---|---|
 
 La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI),
-visto l’articolo 19 della legge del 13 dicembre 20021 sulla formazione professionale;
-visto l’articolo 12 dell’ordinanza del 19 novembre 20032 sulla formazione
-professionale (OFPr);
-visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 20073 sulla protezione
-dei giovani lavoratori (OLL 5),
-ordina:4
 
-Sezione 1: Oggetto e durata
-Art. 1
+visto l’articolo 19 della legge del 13 dicembre 2002[^1] sulla formazione professionale;<br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] sulla formazione professionale (OFPr);<br>visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 2007[^3] sulla protezione dei giovani lavoratori (OLL 5),
 
-Profilo professionale
+ordina:*[^4]*
+
+# Sezione 1: Oggetto e durata
+
+###### Art. 1 Profilo professionale
 
 I droghieri di livello AFC svolgono, in particolare, le seguenti attività e si contraddistinguono per i seguenti comportamenti:
-a.
 
-hanno solide conoscenze nell’automedicazione nonché nei prodotti per la
-salute, la cosmesi, il benessere e l’economia domestica. Offrono consulenza
-ai clienti secondo le esigenze nella lingua locale e in una seconda lingua
-nazionale;
+- a. hanno solide conoscenze nell’automedicazione nonché nei prodotti per la salute, la cosmesi, il benessere e l’economia domestica. Offrono consulenza ai clienti secondo le esigenze nella lingua locale e in una seconda lingua nazionale;
+- b. grazie alle loro ampie conoscenze in materia di cure per la salute e di possibili disturbi e malattie, sono in grado di vendere principi attivi per l’automedicazione, nonché prodotti e servizi per la cosmesi, il benessere e l’economia domestica;
+- c. sono in grado di preparare medicamenti in base a una formula propria (specialità della casa) nel rispetto delle disposizioni di legge;
+- d. applicano la strategia aziendale tenendo conto dei fondamenti di economia aziendale, ottimizzano il flusso della merce e svolgono attività amministrative e di incentivazione alla vendita.
 
-b.
+Rientrano nella loro attività lavorativa l’attitudine e l’orientamento al lavoro di gruppo, i legami con il settore del benessere e della salute, il comportamento ecologico nonché il contatto aperto e mirato con la clientela.
 
-grazie alle loro ampie conoscenze in materia di cure per la salute e di possibili disturbi e malattie, sono in grado di vendere principi attivi per l’automedicazione, nonché prodotti e servizi per la cosmesi, il benessere e
-l’economia domestica;
+###### Art. 2 Durata e inizio
 
-c.
+<sup>1</sup> La formazione professionale di base dura quattro anni.
 
-sono in grado di preparare medicamenti in base a una formula propria (specialità della casa) nel rispetto delle disposizioni di legge;
+<sup>2</sup> L’inizio della formazione professionale di base segue il calendario scolastico della relativa scuola professionale.
 
-RU 2010 5377
-1
-RS 412.10
-2
-RS 412.101
-3
-RS 822.115
-4
-Nuovo testo giusta il n. I 98 dell’O della SEFRI del 24 nov. 2017 concernente la modifica
-delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+# Sezione 2: Competenze operative
 
-1
+###### Art. 3 Competenze operative
 
-412.101.221.36
-d.
+<sup>1</sup> Gli obiettivi e le esigenze della formazione professionale di base sono espressi sotto forma di competenze operative agli articoli 4–6.
 
-Istruzione professionale
+<sup>2</sup> Tali obiettivi ed esigenze valgono per tutti i luoghi di formazione.
 
-applicano la strategia aziendale tenendo conto dei fondamenti di economia
-aziendale, ottimizzano il flusso della merce e svolgono attività amministrative e di incentivazione alla vendita.
-
-Rientrano nella loro attività lavorativa l’attitudine e l’orientamento al lavoro di
-gruppo, i legami con il settore del benessere e della salute, il comportamento ecologico nonché il contatto aperto e mirato con la clientela.
-Art. 2
-
-Durata e inizio
-
-1 La formazione professionale di base dura quattro anni.
-2 L’inizio della formazione professionale di base segue il calendario scolastico della
-
-relativa scuola professionale.
-
-Sezione 2: Competenze operative
-Art. 3
-
-Competenze operative
-
-1 Gli obiettivi e le esigenze della formazione professionale di base sono espressi
-
-sotto forma di competenze operative agli articoli 4–6.
-2 Tali obiettivi ed esigenze valgono per tutti i luoghi di formazione.
-
-Art. 4
-
-Competenza professionale
+###### Art. 4 Competenza professionale
 
 La competenza professionale comprende conoscenze e capacità nei seguenti ambiti:
-a.
 
-consulenza;
+- a. consulenza;
+- b. vendita;
+- c. fabbricazione di prodotti;
+- d. gestione della merce;
+- e. promozione delle vendite e pubblicità;
+- f. organizzazione aziendale;
+- g. identità professionale e contesto.
 
-b.
-
-vendita;
-
-c.
-
-fabbricazione di prodotti;
-
-d.
-
-gestione della merce;
-
-e.
-
-promozione delle vendite e pubblicità;
-
-f.
-
-organizzazione aziendale;
-
-g.
-
-identità professionale e contesto.
-
-Art. 5
-
-Competenza metodologica
+###### Art. 5 Competenza metodologica
 
 La competenza metodologica comprende conoscenze e capacità nei seguenti ambiti:
 
-2
+- a. pianificazione e tecniche di lavoro;
+- b. metodi di consulenza e di vendita;
+- c. analisi del caso;
+- d. conduzione di colloqui;
+- e. strategie di informazione e di comunicazione;
+- f. tecniche di apprendimento e di trasferimento delle conoscenze;
+- g. comportamento ecologico;
+- h. approccio reticolare, orientato ai processi, a livello teorico e operativo;
+- i. pensiero sistemico;
+- j. tecniche di presentazione.
 
-a.
+###### Art. 6 Competenza sociale e personale
 
-pianificazione e tecniche di lavoro;
+La competenza sociale e personale comprende conoscenze e capacità nei seguenti ambiti:
 
-b.
+- a. autonomia e senso di responsabilità;
+- b. sviluppo personale;
+- c. capacità di comunicare;
+- d. capacità di gestire i conflitti;
+- e. empatia;
+- f. capacità di lavorare in gruppo;
+- g. forme comportamentali;
+- h. capacità di lavorare sotto pressione.
 
-metodi di consulenza e di vendita;
+# Sezione 3: Sicurezza sul lavoro, protezione della salute e dell’ambiente
 
-c.
+###### Art. 7[^5]
 
-analisi del caso;
+<sup>1</sup> All’inizio e durante la formazione gli operatori forniscono e spiegano alle persone in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente, in particolare quelle relative alla comunicazione dei pericoli (simboli di pericolo e di obbligo, pittogrammi).
 
-d.
+<sup>2</sup> Dette prescrizioni e raccomandazioni sono fornite in tutti i luoghi di formazione e considerate nelle procedure di qualificazione.
 
-conduzione di colloqui;
+<sup>3</sup> Tutti i luoghi di formazione sensibilizzano le persone in formazione allo sviluppo sostenibile, con particolare attenzione all’equilibrio tra interessi sociali, ecologici ed economici.
 
-e.
+<sup>4</sup> In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4 capoverso 4 OLL 5 è ammesso l’impiego di persone in formazione in conformità con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
 
-strategie di informazione e di comunicazione;
+<sup>5</sup> L’impiego di persone in formazione secondo il capoverso 4 presuppone che dette persone siano formate, istruite e sorvegliate in maniera adeguata al più elevato pericolo d’infortunio; tali precauzioni particolari sono fissate in allegato al piano di formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul lavoro e la protezione della salute.
 
-f.
+# Sezione 4: Parti svolte dai luoghi di formazione e lingua d’insegnamento
 
-tecniche di apprendimento e di trasferimento delle conoscenze;
+###### Art. 8 Parti svolte dai luoghi di formazione
 
-Formazione professionale di base Droghiera/Droghiere con AFC.
-O della SEFRI
+<sup>1</sup> La formazione professionale pratica si svolge in media su 3,5 giorni alla settimana per tutta la durata della formazione professionale di base.
 
-412.101.221.36
+<sup>2</sup> L’insegnamento scolastico obbligatorio comprende 2000 lezioni. Di queste, 240 sono dedicate all’insegnamento dello sport.
 
-g.
+<sup>3</sup> I corsi interaziendali hanno una durata complessiva minima di 12 e massima di 16 giornate di otto ore. Nell’ultimo semestre della formazione professionale di base non si svolgono corsi interaziendali.
 
-comportamento ecologico;
+###### Art. 9 Lingua d’insegnamento
 
-h.
+<sup>1</sup> La lingua d’insegnamento è di norma la lingua nazionale del luogo in cui si trova la scuola professionale.
 
-approccio reticolare, orientato ai processi, a livello teorico e operativo;
+<sup>2</sup> È raccomandato l’insegnamento bilingue nella lingua nazionale locale e in un’altra lingua nazionale o in inglese.
 
-i.
+<sup>3</sup> I Cantoni possono autorizzare altre lingue d’insegnamento.
 
-pensiero sistemico;
+# Sezione 5: Piano di formazione e cultura generale
 
-j.
+###### Art. 10[^6] Piano di formazione
 
-tecniche di presentazione.
+<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^7] della competente organizzazione del mondo del lavoro.
 
-Art. 6
+<sup>2</sup>
 
-Competenza sociale e personale
+Il piano di formazione:
 
-La competenza sociale e personale comprende conoscenze e capacità nei seguenti
-ambiti:
-a.
+- a. precisa i contenuti della formazione di base e le disposizioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente e determina quali competenze operative sono trasmesse e apprese in ciascun luogo di formazione;
+- b. precisa anche le conoscenze specifiche per la fornitura di sostanze e preparati secondo l’articolo 66 capoverso 1 dell’ordinanza del 5 giugno 2015[^8] sui prodotti chimici e secondo l’allegato 1 dell’ordinanza del DFI del 28 giugno 2005[^9] sulla competenza specifica richiesta per la fornitura di determinate sostanze e preparati pericolosi;
+- c. riporta la griglia delle lezioni della scuola professionale;
+- d. designa l’ente responsabile dei corsi interaziendali e definisce l’organizzazione dei corsi e la loro ripartizione sulla durata della formazione professionale di base;
+- e. rapporta coerentemente le competenze operative alle procedure di qualificazione, di cui precisa le modalità.
 
-autonomia e senso di responsabilità;
+<sup>3</sup> Al piano di formazione è allegato l’elenco degli strumenti volti a garantire e attuare la formazione professionale di base nonché a promuovere la qualità, con indicazione dell’ente presso cui possono essere ottenuti.
 
-b.
+###### Art. 11 Cultura generale
 
-sviluppo personale;
+Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^10] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
-c.
+# Sezione 6: Requisiti per i formatori e numero massimo di persone in formazione in azienda[^11]
 
-capacità di comunicare;
+###### Art. 12 Requisiti professionali richiesti ai formatori[^12]
 
-d.
+Il formatore soddisfa i requisiti professionali se possiede una delle qualifiche seguenti:[^13]
 
-capacità di gestire i conflitti;
+- a. attestato federale di capacità di droghiere con almeno due anni di esperienza professionale nel campo d’insegnamento;
+- b. attestato federale di capacità di droghiere qualificato con almeno due anni di esperienza professionale nel campo d’insegnamento;
+- c.[^14] attestato federale di capacità di una professione affine con le necessarie conoscenze professionali nel campo di attività del droghiere AFC e almeno 5 anni di esperienza professionale nel campo d’insegnamento;
+- d. titolo della formazione professionale superiore in ambito pertinente.
 
-e.
+###### Art. 13[^15] Numero massimo di persone in formazione in azienda
 
-empatia;
+<sup>1</sup> Nelle aziende che impiegano un formatore al 100 per cento o due formatori ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione.
 
-f.
+<sup>2</sup> Per ogni altro specialista impiegato al 100 per cento o per ogni due specialisti in più impiegati ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione in più.
 
-capacità di lavorare in gruppo;
+<sup>3</sup> È considerato specialista il titolare di un attestato federale di capacità o di una qualifica equivalente nel campo della persona in formazione.
 
-g.
+<sup>4</sup> Nelle aziende che possono impiegare soltanto una persona in formazione una seconda persona può iniziare il tirocinio quando la prima inizia l’ultimo anno della formazione professionale di base.
 
-forme comportamentali;
+<sup>5</sup> In casi particolari l’autorità cantonale può autorizzare un numero maggiore di persone in formazione nelle aziende che da più anni svolgono la loro funzione di formazione con risultati particolarmente positivi.
 
-h.
+# Sezione 7: Documentazione dell’apprendimento, rapporto di formazione e documentazione delle prestazioni[^16]
 
-capacità di lavorare sotto pressione.
+###### Art. 14 Documentazione dell’apprendimento[^17]
 
-Sezione 3: Sicurezza sul lavoro, protezione della salute e dell’ambiente
-Art. 75
-1 All’inizio e durante la formazione gli operatori forniscono e spiegano alle persone
+<sup>1</sup> La persona in formazione tiene una documentazione dell’apprendimento, in cui annota regolarmente i principali lavori eseguiti, le capacità acquisite e le esperienze fatte in azienda.
 
-in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro
-e alla protezione della salute e dell’ambiente, in particolare quelle relative alla
-comunicazione dei pericoli (simboli di pericolo e di obbligo, pittogrammi).
-2 Dette prescrizioni e raccomandazioni sono fornite in tutti i luoghi di formazione e
+<sup>2</sup> Il formatore controlla e firma tale documentazione una volta al semestre. La discute con la persona in formazione almeno una volta al semestre.
 
-considerate nelle procedure di qualificazione.
-3 Tutti i luoghi di formazione sensibilizzano le persone in formazione allo sviluppo
+<sup>3</sup> Alla fine di ogni semestre, il formatore rileva in un rapporto il livello raggiunto dalla persona in formazione.
 
-sostenibile, con particolare attenzione all’equilibrio tra interessi sociali, ecologici ed
-economici.
-4 In deroga all’articolo 4 capoverso 1 OLL 5 e secondo le prescrizioni dell’articolo 4
+###### Art. 14a[^18] Rapporto di formazione
 
-capoverso 4 OLL 5 è ammesso l’impiego di persone in formazione in conformità
-con il loro stato di formazione per le attività elencate in allegato al piano di formazione.
+<sup>1</sup> Alla fine di ogni semestre, il formatore rileva in un rapporto il livello raggiunto dalla persona in formazione. A tal fine si basa sulle prestazioni nella formazione professionale pratica e sui resoconti delle prestazioni nella scuola professionale e nei corsi interaziendali. Discute il rapporto con la persona in formazione.
 
-5
+<sup>2</sup> Se necessario, il formatore e la persona in formazione concordano misure per il raggiungimento degli obiettivi di formazione e fissano apposite scadenze. Le decisioni prese e le misure concordate sono annotate per iscritto.
 
-Nuovo testo giusta il n. II 98 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori
-pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+<sup>3</sup> Dopo la scadenza prefissata il formatore verifica l’efficacia delle misure concordate e ne riporta l’esito nel successivo rapporto di formazione.
 
-3
+<sup>4</sup> Se nonostante le misure concordate gli obiettivi non sono raggiunti o se è a rischio il buon esito della formazione, il formatore lo comunica per iscritto alle parti contraenti e all’autorità cantonale.
 
-412.101.221.36
+###### Art. 15 Documentazione delle prestazioni nella formazione scolastica e nella formazione di base organizzata dalla scuola[^19]
 
-Istruzione professionale
+Gli operatori della formazione scolastica e della formazione di base organizzata dalla scuola documentano le prestazioni delle persone in formazione nelle materie insegnate e consegnano loro una pagella alla fine di ogni semestre.
 
-5 L’impiego di persone in formazione secondo il capoverso 4 presuppone che dette
+###### Art. 16 Documentazione delle prestazioni nei corsi interaziendali[^20]
 
-persone siano formate, istruite e sorvegliate in maniera adeguata al più elevato
-pericolo d’infortunio; tali precauzioni particolari sono fissate in allegato al piano di
-formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul
-lavoro e la protezione della salute.
+<sup>1</sup> Gli operatori dei corsi interaziendali documentano le prestazioni delle persone in formazione mediante controlli delle competenze secondo le disposizioni del piano di formazione.
 
-Sezione 4:
-Parti svolte dai luoghi di formazione e lingua d’insegnamento
-Art. 8
+<sup>2</sup> I controlli delle competenze vengono espressi in note e confluiscono nel calcolo della nota dei luoghi di formazione di cui all’articolo 20 capoverso 3.
 
-Parti svolte dai luoghi di formazione
+# Sezione 8: Procedure di qualificazione
 
-1 La formazione professionale pratica si svolge in media su 3,5 giorni alla settimana
+###### Art. 17[^21] Ammissione
 
-per tutta la durata della formazione professionale di base.
-2 L’insegnamento scolastico obbligatorio comprende 2000 lezioni. Di queste, 240
+È ammesso alle procedure di qualificazione chi:
 
-sono dedicate all’insegnamento dello sport.
-3 I corsi interaziendali hanno una durata complessiva minima di 12 e massima di
+- a.
+  ha assolto la formazione professionale di base:
+  - 1. secondo le disposizioni della presente ordinanza,
+  - 2. in un istituto di formazione riconosciuto dal Cantone, o
+  - 3.
+    al di fuori di un ciclo di formazione regolamentato, se:
+    - – ha maturato l’esperienza di cui all’articolo 32 OFPr,
+    - – ha svolto almeno quattro anni di tale esperienza nel campo del droghiere AFC, e
+    - – rende verosimile il possesso dei requisiti per la rispettiva procedura di qualificazione; e
+- b. ha conseguito il certificato che comprova il possesso delle nozioni fondamentali secondo l’ordinanza del DFI del 28 giugno 2005[^22] sulle conoscenze specifiche richieste per la fornitura di determinate sostanze e preparati pericolosi.
 
-16 giornate di otto ore. Nell’ultimo semestre della formazione professionale di base
-non si svolgono corsi interaziendali.
-Art. 9
+###### Art. 18 Oggetto
 
-Lingua d’insegnamento
+Nelle procedure di qualificazione si deve dimostrare di aver acquisito le competenze operative di cui agli articoli 4–6.
 
-1 La lingua d’insegnamento è di norma la lingua nazionale del luogo in cui si trova
+###### Art. 19 Durata e svolgimento della procedura di qualificazione con esame finale
 
-la scuola professionale.
-2 È raccomandato l’insegnamento bilingue nella lingua nazionale locale e in un’altra
+<sup>1</sup>
 
-lingua nazionale o in inglese.
-3 I Cantoni possono autorizzare altre lingue d’insegnamento.
+Nella procedura di qualificazione con esame finale vengono esaminati i campi di qualificazione sotto elencati nel modo seguente:
 
-Sezione 5: Piano di formazione e cultura generale
-Art. 10
+- a. «lavoro pratico», sotto forma di lavoro pratico prestabilito della durata da 1 a 2 ore. L’esame ha luogo verso la fine della formazione professionale di base. La persona in formazione deve dimostrare di essere in grado di svolgere le attività richieste in modo professionalmente corretto e adeguato alle necessità e alla situazione. È ammessa come ausilio la consultazione della documentazione dell’apprendimento e dei corsi interaziendali;
+- b. «conoscenze professionali», della durata di quattro ore. L’esame ha luogo verso la fine della formazione professionale di base. L’esame è scritto oppure sia scritto sia orale. Se si svolge un esame orale, la durata massima è di un’ora;
+- c. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 27 aprile 2006[^23] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
-Piano di formazione
+<sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
-1 Al momento dell’entrata in vigore della presente ordinanza è disponibile un piano
+###### Art. 20 Superamento dell’esame finale, calcolo e ponderazione delle note
 
-di formazione redatto dalla competente organizzazione del mondo del lavoro e
-approvato dalla SEFRI.
-2 Il piano di formazione specifica le competenze operative di cui agli articoli 4–6
+<sup>1</sup>
 
-come segue:
+La procedura di qualificazione con esame finale è superata se:
 
-4
+- a. per il campo di qualificazione «lavoro pratico» viene attribuito il 4 o una nota superiore;
+- b. la media della nota del campo di qualificazione «conoscenze professionali» e della nota dell’insegnamento professionale raggiunge o supera il 4; e
+- c. la nota complessiva raggiunge o supera il 4.
 
-a.
+<sup>2</sup>
 
-spiega la loro rilevanza per la formazione professionale di base;
+La nota complessiva è data dalla media, arrotondata a un decimale, delle note ponderate dei singoli campi di qualificazione dell’esame finale e della nota ponderata dei luoghi di formazione. Vale la seguente ponderazione:
 
-b.
+- a. lavoro pratico: 30 per cento;
+- b. conoscenze professionali: 20 per cento;
+- c. cultura generale: 20 per cento;
+- d. nota dei luoghi di formazione: 30 per cento.
 
-definisce il tipo di comportamento atteso in determinate situazioni operative
-sul posto di lavoro;
+<sup>3</sup>
 
-c.
+Per nota dei luoghi di formazione si intende la media arrotondata a un decimale della seguenti note ponderate:
 
-precisa le competenze operative mediante obiettivi di valutazione concreti;
+- a. nota relativa all’insegnamento professionale: conta due volte;
+- b. nota dei corsi interaziendali: conta una volta sola.
 
-Formazione professionale di base Droghiera/Droghiere con AFC.
-O della SEFRI
+<sup>4</sup> Per nota relativa all’insegnamento professionale si intende la media arrotondata al punto o al mezzo punto di tutte le note semestrali ottenute per l’insegnamento professionale.
 
-d.
+<sup>5</sup> Per nota relativa ai corsi interaziendali si intende la media arrotondata al punto o al mezzo punto delle note conseguite nei tre controlli delle competenze.[^24]
 
-412.101.221.36
+###### Art. 21 Ripetizioni
 
-rapporta coerentemente le competenze operative alle procedure di qualificazione, di cui precisa le modalità.
+<sup>1</sup> La ripetizione della procedura di qualificazione è disciplinata dall’articolo 33 OFPr. Qualora debba essere ripetuto un campo di qualificazione, esso va ripetuto interamente.
 
-3 Il piano di formazione stabilisce inoltre:
+<sup>2</sup> Qualora si ripeta l’esame finale senza frequentare nuovamente la scuola professionale, resta valida la nota conseguita in precedenza. Se si ripetono almeno due semestri di insegnamento professionale, per il calcolo della nota dei luoghi di formazione fanno stato solo le nuove note.
 
-a.
+- [tab] <sup>3</sup> Qualora si ripeta l’esame finale senza frequentare nuovamente i corsi interaziendali, resta valida la nota conseguita in precedenza. Se si ripetono gli ultimi due corsi interaziendali valutati, per il calcolo della nota dei luoghi di formazione fanno stato solo le nuove note.
 
-la struttura curricolare della formazione professionale di base;
+###### Art. 22 Caso particolare
 
-b.
+<sup>1</sup> Per le persone che hanno assolto la formazione al di fuori di un ciclo di formazione regolamentato e che hanno sostenuto l’esame finale secondo la presente ordinanza, viene meno la nota dei luoghi di formazione.
 
-l’organizzazione dei corsi interaziendali e la loro ripartizione sulla durata
-della formazione di base;
+<sup>2</sup>
 
-c.
+Per il calcolo della nota complessiva valgono le note sotto elencate con la seguente ponderazione:
 
-le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla
-protezione della salute e dell’ambiente.
+- a. lavoro pratico: 50 per cento;
+- b. conoscenze professionali: 30 per cento;
+- c. cultura generale: 20 per cento.
 
-4 Nel piano di formazione sono riportate le conoscenze di base necessarie per la
+# Sezione 9: Attestazioni e titolo
 
-vendita di sostanze e preparati pericolosi secondo quanto stabilito nell’allegato 1
-dell’ordinanza del DFI del 28 giugno 20056 sulla competenza specifica richiesta per
-la fornitura di sostanze e preparati particolarmente pericolosi.
-5 Al
+###### Art. 23
 
-piano di formazione è allegato l’elenco della documentazione concernente
-l’attuazione della formazione professionale di base con indicazione di titolo, data e
-centro di distribuzione.
-Art. 11
+<sup>1</sup> Chi ha superato una procedura di qualificazione consegue l’attestato federale di capacità (AFC).
 
-Cultura generale
+<sup>2</sup> L’attestato federale di capacità conferisce al titolare il diritto di avvalersi del titolo legalmente protetto di «droghiera AFC»/«droghiere AFC».
 
-Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del
-27 aprile 20067 sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+<sup>3</sup>
 
-Sezione 6:
-Requisiti per gli operatori della formazione di base organizzata
-dall’azienda
-Art. 12
+Se l’attestato federale di capacità è stato conseguito mediante procedura di qualificazione con esame finale, nel certificato delle note sono riportate:
 
-Requisiti professionali minimi richiesti ai formatori
+- a. la nota complessiva;
+- b. le note di ogni campo di qualificazione dell’esame finale e, fatto salvo l’articolo 22 capoverso 1, la nota dei luoghi di formazione.
 
-I requisiti professionali minimi ai sensi dell’articolo 44 capoverso 1 lettere a e b
-OFPr sono soddisfatti se il formatore possiede una delle seguenti qualifiche:
+# Sezione 10:[^25] Sviluppo della qualità e organizzazione
 
-6
-7
+###### Art. 24
 
-a.
+<sup>1</sup>
 
-attestato federale di capacità di droghiere con almeno due anni di esperienza
-professionale nel campo d’insegnamento;
+La Commissione svizzera per lo sviluppo professionale e la qualità della formazione dei droghieri AFC è composta da:
 
-b.
+- a. da tre a cinque rappresentanti dell’Associazione svizzera dei droghieri;
+- b. tre rappresentanti dei docenti di materie professionali;
+- c. almeno un rappresentante della Confederazione e almeno uno dei Cantoni.
 
-attestato federale di capacità di droghiere qualificato con almeno due anni di
-esperienza professionale nel campo d’insegnamento;
+<sup>2</sup>
 
-c.
+Per la composizione della Commissione vale inoltre quanto segue:
 
-attestato federale di capacità di una professione affine con le necessarie conoscenze professionali nel campo di attività di droghiere AFC e almeno tre
-anni di esperienza professionale nel campo d’insegnamento;
+- a. si cerca di raggiungere una rappresentanza paritetica di entrambi i sessi;
+- b. le regioni linguistiche sono adeguatamente rappresentate.
 
-d.
+<sup>3</sup> La Commissione si autocostituisce.
 
-titolo della formazione professionale superiore in ambito pertinente.
+<sup>4</sup>
 
-RS 813.131.21
-RS 412.101.241
+Essa svolge in particolare i compiti seguenti:
 
-5
+- a. verifica almeno ogni cinque anni la presente ordinanza e il piano di formazione in relazione agli sviluppi economici, tecnologici, ecologici e didattici; nella verifica tiene conto di eventuali nuovi aspetti organizzativi della formazione professionale di base;
+- b. se osserva sviluppi che richiedono una modifica della presente ordinanza, chiede all’organizzazione del mondo del lavoro competente di proporre alla SEFRI la corrispondente modifica;
+- c. se osserva sviluppi che richiedono una modifica del piano di formazione, presenta all’organizzazione del mondo del lavoro competente una proposta di adeguamento del piano di formazione;
+- d. esprime un parere riguardo agli strumenti volti a garantire e attuare la formazione professionale di base nonché a promuovere la qualità, in particolare sulle disposizioni esecutive per la procedura di qualificazione con esame finale.
 
-412.101.221.36
-Art. 13
+# Sezione 11: Disposizioni finali
 
-Istruzione professionale
+###### Art. 25 Diritto previgente: abrogazione
 
-Numero massimo di persone in formazione
+<sup>1</sup>
 
-1 Una persona in formazione può svolgere il tirocinio in un’azienda se:
+Sono abrogati:
 
-a.
+- a. il regolamento del 20 marzo 1996[^26] concernente il tirocinio e l’esame finale di tirocinio – Droghiere;
+- b. il programma del 20 marzo 1996[^27] d’insegnamento professionale – Droghiere.
 
-vi è occupato al 100 per cento un formatore qualificato; oppure
+<sup>2</sup> È revocata l’approvazione del regolamento del 29 settembre 1998 concernente i corsi d’introduzione per droghieri.
 
-b.
+###### Art. 26 Disposizioni transitorie
 
-vi sono occupati due formatori qualificati, ciascuno almeno al 60 per cento.
+<sup>1</sup> Le persone che hanno iniziato la formazione di droghieri prima del 1<sup>o</sup> gennaio 2011 la portano a termine in base al diritto anteriore.
 
-2 Quando una persona arriva all’ultimo anno della formazione professionale di base,
+<sup>2</sup> Chi ripete l’esame finale di tirocinio per droghiere entro il 31 dicembre 2016 viene valutato, su richiesta, in base al diritto anteriore.
 
-un’altra persona in formazione può iniziare il tirocinio.
-3 Per ogni altro specialista occupato al 100 per cento o per ogni due specialisti in più
+###### Art. 26a[^28] Disposizioni transitorie della modifica del 20 maggio 2020
 
-occupati ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in
-formazione in più.
-4 È considerato specialista il titolare di un attestato federale di capacità nel campo
+<sup>1</sup> I formatori di cui all’articolo 12 lettera c che al momento dell’entrata in vigore della modifica del 20 maggio 2020 sono già titolari di un’autorizzazione valida per formare apprendisti continuano a svolgere l’attività di formatore.
 
-della persona in formazione o chi dispone di una qualifica equivalente.
-5 In casi particolari l’autorità cantonale può autorizzare il superamento del numero
+<sup>2</sup> L’articolo 17 lettera b si applica dal 1° gennaio 2024.
 
-massimo di persone in formazione nelle aziende di tirocinio che da più anni svolgono la loro funzione di formazione con un successo superiore alla media.
+<sup>3</sup> Per le persone che hanno iniziato la formazione di droghiere AFC prima del 1° gennaio 2020 valgono le condizioni di ammissione alle procedure di qualificazione (art. 17) secondo il diritto anteriore, al massimo però fino al 31 dicembre 2025.
 
-Sezione 7: Documentazione dell’apprendimento e delle prestazioni
-Art. 14
+###### Art. 27 Entrata in vigore
 
-Formazione in azienda
+<sup>1</sup> La presente ordinanza entra in vigore il 1° gennaio 2011.
 
-1 La persona in formazione tiene una documentazione dell’apprendimento, in cui
+<sup>2</sup> Le disposizioni concernenti le procedure di qualificazione, le attestazioni e il titolo (art. 17–23) entrano in vigore il 1° gennaio 2015.
 
-annota regolarmente i principali lavori eseguiti, le capacità acquisite e le esperienze
-fatte in azienda.
-2 Il formatore controlla e firma tale documentazione una volta al semestre. La dis-
-
-cute con la persona in formazione almeno una volta al semestre.
-3 Alla fine di ogni semestre, il formatore rileva in un rapporto il livello raggiunto
-
-dalla persona in formazione.
-Art. 15
-
-Formazione scolastica e formazione di base organizzata dalla scuola
-
-Gli operatori della formazione scolastica e della formazione di base organizzata
-dalla scuola documentano le prestazioni delle persone in formazione nelle materie
-insegnate e consegnano loro una pagella alla fine di ogni semestre.
-Art. 16
-
-Formazione nei corsi interaziendali
-
-1 Gli operatori dei corsi interaziendali documentano le prestazioni delle persone in
-
-formazione mediante controlli delle competenze secondo le disposizioni del piano di
-formazione.
-2 I controlli delle competenze vengono espressi in note e confluiscono nel calcolo
-della nota dei luoghi di formazione di cui all’articolo 20 capoverso 3.
-
-6
-
-Formazione professionale di base Droghiera/Droghiere con AFC.
-O della SEFRI
-
-412.101.221.36
-
-Sezione 8: Procedure di qualificazione
-Art. 17
-
-Ammissione
-
-È ammesso alle procedure di qualificazione chi ha assolto la formazione professionale di base:
-a.
-
-secondo le disposizioni della presente ordinanza;
-
-b.
-
-in un istituto di formazione autorizzato dal Cantone; o
-
-c.
-
-al di fuori di un ciclo di formazione regolamentato, se:
-1. ha maturato l’esperienza di cui all’articolo 32 OFPr;
-2. di tale esperienza professionale ha svolto almeno quattro anni nel campo del droghiere AFC;
-3. rende verosimile il possesso dei requisiti per l’esame finale (art. 19).
-
-Art. 18
-
-Oggetto
-
-Nelle procedure di qualificazione si deve dimostrare di aver acquisito le competenze
-operative di cui agli articoli 4–6.
-Art. 19
-
-Durata e svolgimento della procedura di qualificazione con esame
-finale
-
-1 Nella procedura di qualificazione con esame finale vengono esaminati i campi di
-
-qualificazione sotto elencati nel modo seguente:
-a.
-
-«lavoro pratico», sotto forma di lavoro pratico prestabilito della durata da 1 a
-2 ore. L’esame ha luogo verso la fine della formazione professionale di base.
-La persona in formazione deve dimostrare di essere in grado di svolgere le
-attività richieste in modo professionalmente corretto e adeguato alle necessità e alla situazione. È ammessa come ausilio la consultazione della documentazione dell’apprendimento e dei corsi interaziendali;
-
-b.
-
-«conoscenze professionali», della durata di quattro ore. L’esame ha luogo
-verso la fine della formazione professionale di base. L’esame è scritto oppure sia scritto sia orale. Se si svolge un esame orale, la durata massima è di
-un’ora;
-
-c.
-
-«cultura generale». Per questo campo di qualificazione fa stato l’ordinanza
-della SEFRI del 27 aprile 20068 sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
-
-2 Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti
-
-d’esame.
-
-8
-
-RS 412.101.241
-
-7
-
-412.101.221.36
-Art. 20
-
-Istruzione professionale
-
-Superamento dell’esame finale, calcolo e ponderazione delle note
-
-1 La procedura di qualificazione con esame finale è superata se:
-
-a.
-
-per il campo di qualificazione «lavoro pratico» viene attribuito il 4 o una
-nota superiore;
-
-b.
-
-la media della nota del campo di qualificazione «conoscenze professionali»
-e della nota dell’insegnamento professionale raggiunge o supera il 4; e
-
-c.
-
-la nota complessiva raggiunge o supera il 4.
-
-2 La nota complessiva è data dalla media, arrotondata a un decimale, delle note
-
-ponderate dei singoli campi di qualificazione dell’esame finale e della nota ponderata dei luoghi di formazione. Vale la seguente ponderazione:
-a.
-
-lavoro pratico: 30 per cento;
-
-b.
-
-conoscenze professionali: 20 per cento;
-
-c.
-
-cultura generale: 20 per cento;
-
-d.
-
-nota dei luoghi di formazione: 30 per cento.
-
-3 Per nota dei luoghi di formazione si intende la media arrotondata a un decimale
-
-della seguenti note ponderate:
-a.
-
-nota relativa all’insegnamento professionale: conta due volte;
-
-b.
-
-nota dei corsi interaziendali: conta una volta sola.
-
-4 Per nota relativa all’insegnamento professionale si intende la media arrotondata al
-
-punto o al mezzo punto di tutte le note semestrali ottenute per l’insegnamento professionale.
-5 Per nota relativa ai corsi interaziendali si intende la media arrotondata al punto o al
-
-mezzo punto delle note conseguite nei controlli delle competenze.
-Art. 21
-
-Ripetizioni
-
-1 La
-
-ripetizione della procedura di qualificazione è disciplinata dall’articolo 33
-OFPr. Qualora debba essere ripetuto un campo di qualificazione, esso va ripetuto
-interamente.
-
-2 Qualora si ripeta l’esame finale senza frequentare nuovamente la scuola professio-
-
-nale, resta valida la nota conseguita in precedenza. Se si ripetono almeno due semestri di insegnamento professionale, per il calcolo della nota dei luoghi di formazione
-fanno stato solo le nuove note.
-3 Qualora si ripeta l’esame finale senza frequentare nuovamente i corsi interazienda-
-
-li, resta valida la nota conseguita in precedenza. Se si ripetono gli ultimi due corsi
-interaziendali valutati, per il calcolo della nota dei luoghi di formazione fanno stato
-solo le nuove note.
-
-8
-
-Formazione professionale di base Droghiera/Droghiere con AFC.
-O della SEFRI
-
-Art. 22
-
-412.101.221.36
-
-Caso particolare
-
-1 Per le persone che hanno assolto la formazione al di fuori di un ciclo di formazione
-
-regolamentato e che hanno sostenuto l’esame finale secondo la presente ordinanza,
-viene meno la nota dei luoghi di formazione.
-2 Per il calcolo della nota complessiva valgono le note sotto elencate con la seguente
-ponderazione:
-
-a.
-
-lavoro pratico: 50 per cento;
-
-b.
-
-conoscenze professionali: 30 per cento;
-
-c.
-
-cultura generale: 20 per cento.
-
-Sezione 9: Attestazioni e titolo
-Art. 23
-1 Chi ha superato una procedura di qualificazione consegue l’attestato federale di
-
-capacità (AFC).
-2 L’attestato federale di capacità conferisce al titolare il diritto di avvalersi del titolo
-
-legalmente protetto di «droghiera AFC»/«droghiere AFC».
-3 Se l’attestato federale di capacità è stato conseguito mediante procedura di qualifi-
-
-cazione con esame finale, nel certificato delle note sono riportate:
-a.
-
-la nota complessiva;
-
-b.
-
-le note di ogni campo di qualificazione dell’esame finale e, fatto salvo
-l’articolo 22 capoverso 1, la nota dei luoghi di formazione.
-
-Sezione 10:
-Commissione svizzera per lo sviluppo professionale e la qualità
-Art. 24
-1 La Commissione svizzera per lo sviluppo professionale e la qualità ha la seguente
-
-composizione:
-a.
-
-da tre a cinque rappresentanti dell’Associazione svizzera dei droghieri;
-
-b.
-
-tre rappresentanti dei docenti di materie professionali;
-
-c.
-
-almeno un rappresentante, rispettivamente, della Confederazione e dei
-Cantoni.
-
-2 Le regioni linguistiche devono essere adeguatamente rappresentate.
-3 La Commissione si autocostituisce.
-
-9
-
-412.101.221.36
-
-Istruzione professionale
-
-4 La Commissione ha i seguenti compiti:
-
-a.
-
-adegua costantemente, ma almeno ogni cinque anni, il piano di formazione
-di cui all’articolo 10 agli sviluppi economici, tecnologici, ecologici e didattici. A tal fine tiene conto di eventuali nuovi aspetti organizzativi della formazione professionale di base. Gli adeguamenti devono essere approvati dai
-rappresentanti della Confederazione e dei Cantoni e convalidati dalla SEFRI;
-
-b.
-
-richiede alla SEFRI modifiche della presente ordinanza, qualora gli sviluppi
-osservati interessino disposizioni della stessa, segnatamente le competenze
-operative di cui agli articoli 4–6.
-
-Sezione 11: Disposizioni finali
-Art. 25
-
-Diritto previgente: abrogazione
-
-1 Sono abrogati:
-
-a.
-
-il regolamento del 20 marzo 19969 concernente il tirocinio e l’esame finale
-di tirocinio – Droghiere;
-
-b.
-
-il programma del 20 marzo 199610 d’insegnamento professionale – Droghiere.
-
-2 È revocata l’approvazione del regolamento del 29 settembre 1998 concernente i
-
-corsi d’introduzione per droghieri.
-Art. 26
-
-Disposizioni transitorie
-
-1 Le persone che hanno iniziato la formazione di droghieri prima del 1o gennaio
-
-2011 la portano a termine in base al diritto anteriore.
-2 Chi ripete l’esame finale di tirocinio per droghiere entro il 31 dicembre 2016 viene
-
-valutato, su richiesta, in base al diritto anteriore.
-Art. 27
-
-Entrata in vigore
-
-1 La presente ordinanza entra in vigore il 1° gennaio 2011.
-2 Le disposizioni concernenti le procedure di qualificazione, le attestazioni e il titolo
-
-(art. 17–23) entrano in vigore il 1° gennaio 2015.
-
-9
-10
-
-10
-
-FF 1996 1271
-FF 1996 1271
+[^1]: RS 412.10
+[^2]: RS 412.101
+[^3]: RS 822.115
+[^4]: Nuovo testo giusta il n. I 98 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^5]: Nuovo testo giusta il n. II 98 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^6]: Nuovo testo giusta il n. I dell’O della SEFRI del 20 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2129).
+[^7]: Il piano del 20 maggio 2020 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z
+[^8]: RS 813.11
+[^9]: RS 813.131.21
+[^10]: RS 412.101.241
+[^11]: Nuovo testo giusta il n. I dell’O della SEFRI del 20 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2129).
+[^12]: Nuovo testo giusta il n. I dell’O della SEFRI del 20 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2129).
+[^13]: Nuovo testo giusta il n. I dell’O della SEFRI del 20 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2129).
+[^14]: Nuovo testo giusta il n. I dell’O della SEFRI del 20 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2129).
+[^15]: Nuovo testo giusta il n. I dell’O della SEFRI del 20 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2129).
+[^16]: Nuovo testo giusta il n. I dell’O della SEFRI del 20 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2129).
+[^17]: Nuovo testo giusta il n. I dell’O della SEFRI del 20 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2129).
+[^18]: Introdotto dal n. I dell’O della SEFRI del 20 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2129).
+[^19]: Nuovo testo giusta il n. I dell’O della SEFRI del 20 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2129).
+[^20]: Nuovo testo giusta il n. I dell’O della SEFRI del 20 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2129).
+[^21]: Nuovo testo giusta il n. I dell’O della SEFRI del 20 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2129).
+[^22]: RS 813.131.21
+[^23]: RS 412.101.241
+[^24]: Nuovo testo giusta il n. I dell’O della SEFRI del 20 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2129).
+[^25]: Nuovo testo giusta il n. I dell’O della SEFRI del 20 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2129).
+[^26]: FF 1996 1271
+[^27]: FF 1996 1271
+[^28]: Introdotto dal n. I dell’O della SEFRI del 20 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2129).
