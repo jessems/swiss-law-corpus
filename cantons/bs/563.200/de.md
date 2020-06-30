@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "563.200"
 title: "Gesetz betreffend das Erbringen von Taxidienstleistungen"
 lang: "de"
-version: "2017-05-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/563.200/versions/4130/show_as_json"
+version: "2020-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/563.200/versions/4980/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3802"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz betreffend das Erbringen von Taxidienstleistungen
 
 (Taxigesetz)
 
-Vom 3. Juni 2015 (Stand 1. Mai 2017)
+Vom 3. Juni 2015 (Stand 1. Juli 2020)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -63,7 +63,7 @@ beschliesst:
 
 <sup>1</sup> Wer auf dem Gebiet des Kantons Basel-Stadt einen Taxibetrieb führen will, benötigt eine Taxibetriebsbewilligung.
 
-<sup>2</sup> Sie berechtigt die Inhaberin oder den Inhaber mit dem zugelassenen Fahrzeug Taxifahrten anzubieten und durchzuführen sowie hierfür eine Kennlampe mit der Aufschrift «Taxi» zu verwenden und sich auf den öffentlichen Standplätzen aufzustellen. mit dem zugelassenen Fahrzeug Taxifahrten anzubieten und durchzuführen sowie hierfür eine Kennlampe mit der Aufschrift «Taxi» zu verwenden und sich auf den öffentlichen Standplätzen aufzustellen.
+<sup>2</sup> Sie berechtigt die Inhaberin oder den Inhaber mit dem zugelassenen Fahrzeug Taxifahrten anzubieten und durchzuführen sowie hierfür eine Kennlampe mit der Aufschrift «Taxi» zu verwenden und sich auf den öffentlichen Standplätzen aufzustellen.
 
 <sup>3</sup> Die Inhaberin oder der Inhaber kann Taxifahrerinnen und Taxifahrer beschäftigen.
 
@@ -177,6 +177,12 @@ beschliesst:
 
 <sup>3</sup> Der Regierungsrat legt die Gebührenhöhe in der Verordnung fest.
 
+# VII<sup>bis</sup>. Strafbestimmungen \*
+
+###### § 14a \* Strafbestimmungen
+
+<sup>1</sup> Wer den Vorschriften dieses Gesetzes und seiner Ausführungsbestimmungen sowie den gestützt darauf erlassenen Vorschriften und Anordnungen der zuständigen Behörden zuwiderhandelt, wird mit Busse bestraft.
+
 # VIII. Schlussbestimmungen
 
 ###### § 15 Vollzugsbestimmungen
@@ -207,7 +213,7 @@ Es wird folgender neuer § 23b eingefügt:
 
 <sup>3</sup> Bisherige Taxichauffeurbewilligungen behalten ihre Gültigkeit für die Dauer der regelmässigen Berufsausübung.
 
-Publikation und Wirksamkeit
+*Publikation und Wirksamkeit*
 
 Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum.[^4]
 
@@ -220,12 +226,16 @@ KB 10.06.2015
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 03.06.2015 | 01.05.2017 | Erlass | Erstfassung | KB 10.06.2015 |
+| 13.02.2019 | 01.07.2020 | Titel VII<sup>bis</sup>. | eingefügt | KB 16.02.2019 |
+| 13.02.2019 | 01.07.2020 | § 14a | eingefügt | KB 16.02.2019 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 03.06.2015 | 01.05.2017 | Erstfassung | KB 10.06.2015 |
+| Titel VII<sup>bis</sup>. | 13.02.2019 | 01.07.2020 | eingefügt | KB 16.02.2019 |
+| § 14a | 13.02.2019 | 01.07.2020 | eingefügt | KB 16.02.2019 |
 
 [^1]: SR 741.01.
 [^2]: Datum redaktionell berichtigt.
