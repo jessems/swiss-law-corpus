@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "569.100"
 title: "Gesetz betreffend öffentliche Filmvorführungen und Abgabe von elektronischen Trägermedien"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/569.100/versions/2395/show_as_json"
+version: "2020-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/569.100/versions/4919/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3037"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz betreffend öffentliche Filmvorführungen und Abgabe von elektronischen T
 
 (FTG)
 
-Vom 9. Juni 2010 (Stand 1. Januar 2013)
+Vom 9. Juni 2010 (Stand 1. Juli 2020)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -125,7 +125,13 @@ Die Abgabe hat auch in diesen Fällen altersgerecht zu erfolgen.
 
 ###### § 13 Strafbestimmungen
 
-<sup>1</sup> Wer den Bestimmungen dieses Gesetzes zuwiderhandelt, wird gemäss kantonalem Übertretungsstrafgesetz bestraft.
+<sup>1</sup> Mit Busse wird bestraft, wer: \*
+
+- a) \* zu einer Zeit, in der es gemäss § 3 nicht gestattet ist, vorsätzlich einen Film öffentlich vorführt;
+- b) \* als Veranstalterin oder als Veranstalter einer öffentlichen Filmvorführung vorsätzlich einer Person Zutritt zu einem Film, einem anderen Film, einem Filmteil oder einem Vorfilm usw. gewährt, wenn diese Person das von Gesetzes wegen oder auf Anordnung der Medienkommission für diesen Film, anderen Film, Filmteil oder Vorfilm usw. und für den gegebenen Umstand geltende Zutrittsalter nicht erreicht hat;
+- c) \* als Veranstalterin oder als Veranstalter einer öffentlichen Filmvorführung vorsätzlich das zugelassene Zutrittsalter weder am Eingang noch an der Kinokasse gut sichtbar bekannt macht;
+- d) \* vorsätzlich einer weniger als 18 Jahre alten Person ein für diese nicht geeignetes Trägermedium wie einen Videofilm, eine DVD, ein Computer-, Konsolen- oder Videospiel oder ein vergleichbares Produkt zur Verfügung stellt, verkauft oder überlässt. Familienangehörige und Erziehungsberechtigte sind nicht strafbar;
+- e) \* im Rahmen ihrer oder seiner Gewerbetätigkeit vorsätzlich elektronische Trägermedien wie Videofilme, DVDs, Computer-, Konsolen- oder Videospiele oder vergleichbare Produkte Personen, die das in den Empfehlungen der Herstellerinnen und Hersteller oder in den von der Medienkommission anerkannten Bewertungssystemen oder in der von der Medienkommission abgegebenen Beurteilung angegebene Alter unterschreiten, zur Verfügung stellt, verkauft oder an sie abgibt. Der Höchstbetrag der Busse ist CHF 20'000.
 
 # V. Schlussbestimmungen
 
@@ -146,12 +152,24 @@ KB 12.06.2010
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 09.06.2010 | 01.01.2013 | Erlass | Erstfassung | KB 12.06.2010 |
+| 13.02.2019 | 01.07.2020 | § 13 Abs. 1 | geändert | KB 16.02.2019 |
+| 13.02.2019 | 01.07.2020 | § 13 Abs. 1, lit. a) | eingefügt | KB 16.02.2019 |
+| 13.02.2019 | 01.07.2020 | § 13 Abs. 1, lit. b) | eingefügt | KB 16.02.2019 |
+| 13.02.2019 | 01.07.2020 | § 13 Abs. 1, lit. c) | eingefügt | KB 16.02.2019 |
+| 13.02.2019 | 01.07.2020 | § 13 Abs. 1, lit. d) | eingefügt | KB 16.02.2019 |
+| 13.02.2019 | 01.07.2020 | § 13 Abs. 1, lit. e) | eingefügt | KB 16.02.2019 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 09.06.2010 | 01.01.2013 | Erstfassung | KB 12.06.2010 |
+| § 13 Abs. 1 | 13.02.2019 | 01.07.2020 | geändert | KB 16.02.2019 |
+| § 13 Abs. 1, lit. a) | 13.02.2019 | 01.07.2020 | eingefügt | KB 16.02.2019 |
+| § 13 Abs. 1, lit. b) | 13.02.2019 | 01.07.2020 | eingefügt | KB 16.02.2019 |
+| § 13 Abs. 1, lit. c) | 13.02.2019 | 01.07.2020 | eingefügt | KB 16.02.2019 |
+| § 13 Abs. 1, lit. d) | 13.02.2019 | 01.07.2020 | eingefügt | KB 16.02.2019 |
+| § 13 Abs. 1, lit. e) | 13.02.2019 | 01.07.2020 | eingefügt | KB 16.02.2019 |
 
 [^1]: SG 253.100.
 [^2]: Diese Änderung wird hier nicht abgedruckt.
