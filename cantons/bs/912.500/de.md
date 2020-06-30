@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "912.500"
 title: "Gesetz über die Fischerei im Kanton Basel-Stadt"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/912.500/versions/4031/show_as_json"
+version: "2020-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/912.500/versions/4930/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4194"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz über die Fischerei im Kanton Basel-Stadt[^1]
 
-Vom 13. Dezember 1978 (Stand 1. Januar 2002)
+Vom 13. Dezember 1978 (Stand 1. Juli 2020)
 
 Der Grosse Rat des Kantons Basel-Stadt
 
@@ -37,7 +37,7 @@ erlässt auf Antrag des Regierungsrates folgendes Gesetz:
 
 ###### § 4 Strafbestimmungen
 
-<sup>1</sup> Übertretungen dieses Gesetzes und der gestützt darauf erlassenen Ausführungsbestimmungen werden, soweit nicht Strafbestimmungen des Bundes zur Anwendung kommen, nach dem kantonalen Übertretungsstrafrecht geahndet.
+<sup>1</sup> Wer den Vorschriften dieses Gesetzes und seiner Ausführungsbestimmungen zuwiderhandelt, wird mit Busse bestraft, soweit nicht anderes Recht zur Anwendung gelangt. \*
 
 ###### § 5 Aufhebung bisherigen Rechts
 
@@ -54,12 +54,14 @@ KB 16.12.1978
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 13.12.1978 | 05.03.1979 | Erlass | Erstfassung | KB 16.12.1978 |
+| 13.02.2019 | 01.07.2020 | § 4 Abs. 1 | geändert | KB 16.02.2019 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 13.12.1978 | 05.03.1979 | Erstfassung | KB 16.12.1978 |
+| § 4 Abs. 1 | 13.02.2019 | 01.07.2020 | geändert | KB 16.02.2019 |
 
 [^1]: Vom Eidgenössischen Departement des Innern genehmigt am 5. 3. 1979.
 [^2]: § 3: Der grenzüberschreitenden Fischerei in der Birs auf dem Abschnitt Häfeliwuhr bis Birsmündung mit RRB vom 16. 10. 2001 (wirksam seit 1. 1. 2002) zugestimmt.
