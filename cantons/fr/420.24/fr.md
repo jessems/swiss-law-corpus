@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "420.24"
 title: "Reglement für das Lehrpersonal, das der Volkswirtschaftsdirektion untersteht"
 lang: "fr"
-version: "2018-05-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/420.24/versions/5195/show_as_json"
+version: "2020-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/420.24/versions/6555/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5085"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement relatif au personnel enseignant dépendant de la Direction de l'écon
 
 (RPEns DEE)
 
-du 11.10.2011 (version entrée en vigueur le 01.05.2018)
+du 11.10.2011 (version entrée en vigueur le 01.07.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -43,7 +43,7 @@ Arrête:
 
 ###### Art. 3 Personnel enseignant
 
-<sup>1</sup> Sont considérés comme personnel enseignant les maîtres et maîtresses professionnels ainsi que les doyens et doyennes des écoles professionnelles, de stages et de métiers (ci-après: les Ecoles).
+<sup>1</sup> Sont considérés comme personnel enseignant les maîtres et maîtresses professionnels des écoles professionnelles, de stages et de métiers (ci-après: les Ecoles).
 
 <sup>2</sup> Les intervenants et intervenantes externes mandatés pour des cours ponctuels sont soumis à une réglementation particulière.
 
@@ -53,9 +53,19 @@ Arrête:
 
 <sup>2</sup> La Direction, en tant qu'autorité d'engagement du personnel des Ecoles, peut déléguer au Service une partie de ses attributions en matière de gestion du personnel.
 
-###### Art. 5 Attributions des directeurs et directrices des Ecoles
+###### Art. 5 …
 
-<sup>1</sup> Les directeurs et directrices des Ecoles sont compétents pour exercer les attributions découlant des articles 67 al. 1, 68 al. 1 let. a, 70 al. 1 let. a pour les congés jusqu'à trois jours, 79 al. 2 et 123 al. 2 RPers. Ils assument en outre toutes les tâches de gestion du personnel dévolues aux supérieur-e-s hiérarchiques par le règlement du personnel de l'Etat.
+###### Art. 5a Directeurs et directrices et doyens et doyennes des Ecoles
+
+<sup>1</sup> Les directeurs et directrices des Ecoles ainsi que les doyens et doyennes sont considérés comme personnel administratif et assument en outre toutes les tâches de gestion du personnel dévolues aux supérieur‑e‑s hiérarchiques par la législation sur le personnel de l'Etat.
+
+<sup>2</sup> Les directeurs et directrices des Ecoles sont compétents pour exercer les attributions découlant des articles 67 al. 1, 68 al. 1 let. a, 70 al. 1 let. a pour les congés jusqu'à trois jours, 79 al. 2 et 123 al. 2 RPers.
+
+<sup>3</sup> Les doyens et doyennes sont membres de la direction de l'Ecole, sous l'autorité et la responsabilité du directeur ou de la directrice. Ils dirigent la section sous ses aspects tant pédagogiques qu'administratifs. Ils assurent la responsabilité pédagogique du personnel enseignant qui leur est subordonné.
+
+<sup>4</sup> La fonction de doyen ou doyenne comprend également une part d'enseignement correspondant à 25 % d'un plein-temps. Cette activité fait partie intégrante du temps de travail comme personnel administratif selon le contrat d'engagement. Le taux dévolu à l'enseignement et les tâches qui y sont liées sont régis par les articles 17 et 18 du présent règlement.
+
+<sup>5</sup> Les doyens et doyennes sont engagés par un seul contrat qui indique les traitements des activités de «doyen/ne» et de «maître/sse professionnel/le». Une résiliation du contrat d'engagement est valable pour les deux activités.
 
 ###### Art. 6 Année scolaire et année administrative
 
@@ -157,9 +167,9 @@ Arrête:
 
 <sup>1</sup> Le mandat professionnel est une approche qualitative et quantitative de l'activité professionnelle du corps enseignant dans son ensemble. Il comprend le descriptif des champs d'activité et la détermination du temps de travail dévolu à chacun de ces champs.
 
-<sup>2</sup> Le descriptif des champs d'activité et la définition du mandat professionnel, au sens des articles 16 et 17, sont applicables aux doyens et doyennes pour la part de l'enseignement.
+<sup>2</sup> …
 
-<sup>3</sup> Les doyens et doyennes sont membres de la direction de l'Ecole, sous l'autorité et la responsabilité du directeur ou de la directrice. Ils assurent la responsabilité pédagogique des enseignants et enseignantes qui leur sont subordonnés.
+<sup>3</sup> …
 
 <sup>4</sup> Les enseignants et enseignantes consacrent principalement leur temps à l'enseignement et peuvent être chargés de tâches annexes ponctuelles ou permanentes.
 
@@ -285,7 +295,7 @@ Arrête:
 
 <sup>3</sup> Le financement de cette formation est octroyé sous forme d'une décharge et fait l'objet d'une convention entre l'autorité d'engagement et l'enseignant ou l'enseignante. Les dispositions de la réglementation relative à la formation continue du personnel de l'Etat sont en outre applicables, notamment celles qui sont liées à l'obligation de remboursement et du temps de redevance.
 
-<sup>4</sup> La décharge octroyée pour l'ensemble de la formation comprend la finance d'inscription et des modules. Cette décharge est répartie au prorata du taux d'activité et selon les besoins en formation exigés par la législation fédérale, précisés à l'alinéa 2, dans le cadre d'une fourchette allant d'une unité d'enseignement par module de formation de 150 heures, au minimum, jusqu'à douze unités d'enseignement pour la formation de 1800 heures, au maximum.
+<sup>4</sup> La décharge octroyée pour l'ensemble de la formation comprend la finance d'inscription et des modules. Cette décharge est répartie au prorata du taux d'activité et selon les besoins en formation exigés par la législation fédérale, précisés à l'alinéa 2, dans le cadre d'une fourchette allant d'une unité d'enseignement par tranche de formation de 150 heures, au minimum, jusqu'à douze unités d'enseignement pour la formation de 1800 heures, au maximum.
 
 <sup>5</sup> L'attribution de la décharge est réglée par les directions des Ecoles, en accord avec le Service.
 
@@ -476,6 +486,10 @@ Arrête:
 
 # 11 Dispositions finales
 
+###### Art. 54a Droit transitoire relatif à la modification du 29 juin 2020
+
+<sup>1</sup> Les contrats d'engagement en vigueur au 1<sup>er</sup> août 2017 peuvent, durant une phase transitoire allant jusqu'au 31 juillet 2022, dépasser la part de l'enseignement prévue à l'article 5a al. 4 du présent règlement.
+
 ###### Art. 55 Abrogation
 
 <sup>1</sup> L'arrêté du 16 juillet 1993 concernant le statut et la rémunération du personnel enseignant des écoles professionnelles accomplissant une formation auprès de l'Institut suisse de pédagogie pour la formation professionnelle (ISP-FP) (RSF 420.24) est abrogé.
@@ -528,6 +542,13 @@ Arrête:
 | 17.04.2018 | Art. 47 | modifié | 01.05.2018 | 2018_024 |
 | 17.04.2018 | Art. 48 | abrogé | 01.05.2018 | 2018_024 |
 | 17.04.2018 | Art. 48a | introduit | 01.05.2018 | 2018_024 |
+| 29.06.2020 | Art. 3 al. 1 | modifié | 01.07.2020 | 2020_083 |
+| 29.06.2020 | Art. 5 | abrogé | 01.07.2020 | 2020_083 |
+| 29.06.2020 | Art. 5a | introduit | 01.07.2020 | 2020_083 |
+| 29.06.2020 | Art. 16 al. 2 | abrogé | 01.07.2020 | 2020_083 |
+| 29.06.2020 | Art. 16 al. 3 | abrogé | 01.07.2020 | 2020_083 |
+| 29.06.2020 | Art. 28 al. 4 | modifié | 01.07.2020 | 2020_083 |
+| 29.06.2020 | Art. 54a | introduit | 01.07.2020 | 2020_083 |
 
 # Tableau des modifications – Par article
 
@@ -536,7 +557,10 @@ Arrête:
 | Acte | acte de base | 11.10.2011 | 01.09.2011 | 2011_098 |
 | Art. 2 | modifié | 24.05.2016 | 01.05.2016 | 2016_077 |
 | Art. 3 | modifié | 24.05.2016 | 01.05.2016 | 2016_077 |
+| Art. 3 al. 1 | modifié | 29.06.2020 | 01.07.2020 | 2020_083 |
 | Art. 5 | modifié | 24.05.2016 | 01.05.2016 | 2016_077 |
+| Art. 5 | abrogé | 29.06.2020 | 01.07.2020 | 2020_083 |
+| Art. 5a | introduit | 29.06.2020 | 01.07.2020 | 2020_083 |
 | Art. 6 | modifié | 24.05.2016 | 01.05.2016 | 2016_077 |
 | Art. 8 | modifié | 24.05.2016 | 01.05.2016 | 2016_077 |
 | Art. 9 | modifié | 24.05.2016 | 01.05.2016 | 2016_077 |
@@ -544,6 +568,8 @@ Arrête:
 | Art. 14 | modifié | 24.05.2016 | 01.05.2016 | 2016_077 |
 | Art. 15 | modifié | 24.05.2016 | 01.05.2016 | 2016_077 |
 | Art. 16 | modifié | 24.05.2016 | 01.05.2016 | 2016_077 |
+| Art. 16 al. 2 | abrogé | 29.06.2020 | 01.07.2020 | 2020_083 |
+| Art. 16 al. 3 | abrogé | 29.06.2020 | 01.07.2020 | 2020_083 |
 | Art. 17 | modifié | 24.05.2016 | 01.08.2016 | 2016_077 |
 | Art. 19 | modifié | 24.05.2016 | 01.05.2016 | 2016_077 |
 | Art. 21 | modifié | 24.05.2016 | 01.08.2016 | 2016_077 |
@@ -551,6 +577,7 @@ Arrête:
 | Art. 23 | modifié | 24.05.2016 | 01.05.2016 | 2016_077 |
 | Art. 27 | modifié | 24.05.2016 | 01.05.2016 | 2016_077 |
 | Art. 28 | modifié | 24.05.2016 | 01.05.2016 | 2016_077 |
+| Art. 28 al. 4 | modifié | 29.06.2020 | 01.07.2020 | 2020_083 |
 | Art. 29 | modifié | 24.05.2016 | 01.05.2016 | 2016_077 |
 | Art. 30 | abrogé | 24.05.2016 | 01.05.2016 | 2016_077 |
 | Art. 31 | modifié | 24.05.2016 | 01.05.2016 | 2016_077 |
@@ -565,3 +592,4 @@ Arrête:
 | Art. 48a | introduit | 17.04.2018 | 01.05.2018 | 2018_024 |
 | Art. 50 | modifié | 24.05.2016 | 01.05.2016 | 2016_077 |
 | Art. 50 al. 1, b) | modifié | 24.05.2016 | 01.08.2016 | 2016_077 |
+| Art. 54a | introduit | 29.06.2020 | 01.07.2020 | 2020_083 |

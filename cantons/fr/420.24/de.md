@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "420.24"
 title: "Reglement für das Lehrpersonal, das der Volkswirtschaftsdirektion untersteht"
 lang: "de"
-version: "2018-05-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/420.24/versions/5195/show_as_json"
+version: "2020-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/420.24/versions/6555/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5085"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement für das Lehrpersonal, das der Volkswirtschaftsdirektion untersteht
 
 (LPR VWD)
 
-vom 11.10.2011 (Fassung in Kraft getreten am 01.05.2018)
+vom 11.10.2011 (Fassung in Kraft getreten am 01.07.2020)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -43,7 +43,7 @@ beschliesst:
 
 ###### Art. 3 Lehrpersonal
 
-<sup>1</sup> Lehrpersonal im Sinne dieses Reglements sind: die Berufsfachschullehrerinnen und Berufsfachschullehrer sowie die Abteilungsvorsteherinnen und Abteilungsvorsteher der Berufsfachschulen, der Schulen mit Praktikum und der Lehrwerkstätten (die Schulen).
+<sup>1</sup> Lehrpersonal im Sinne dieses Reglements sind: die Berufsfachschullehrerinnen und Berufsfachschullehrer der Berufsfachschulen, der Schulen mit Praktikum und der Lehrwerkstätten (die Schulen).
 
 <sup>2</sup> Für externe Referentinnen und Referenten, die für vereinzelte Kurse beauftragt werden, gelten besondere Vorschriften.
 
@@ -53,9 +53,19 @@ beschliesst:
 
 <sup>2</sup> Die Direktion als Anstellungsbehörde des Schulpersonals kann einen Teil ihrer Befugnisse im Bereich der Personalverwaltung an das Amt delegieren.
 
-###### Art. 5 Befugnisse der Schuldirektorinnen und Schuldirektoren
+###### Art. 5 …
 
-<sup>1</sup> Die Schuldirektorinnen und Schuldirektoren üben die Befugnisse nach den Artikeln 67 Abs. 1, 68 Abs. 1 Bst. a, 70 Abs. 1 Bst. a für Urlaube bis zu drei Tagen und nach den Artikeln 79 Abs. 2 und 123 Abs. 2 StPR aus. Sie führen ausserdem alle Personalverwaltungsaufgaben aus, die das Staatspersonalreglement den direkten Vorgesetzten überträgt.
+###### Art. 5a Schuldirektorinnen und Schuldirektoren sowie Abteilungsvorsteherinnen und Abteilungsvorsteher
+
+<sup>1</sup> Die Schuldirektorinnen und Schuldirektoren sowie die Abteilungsvorsteherinnen und Abteilungsvorsteher gelten als Verwaltungspersonal und führen alle Personalverwaltungsaufgaben aus, welche die Gesetzgebung über das Staatspersonal den direkten Vorgesetzten überträgt.
+
+<sup>2</sup> Die Schuldirektorinnen und Schuldirektoren üben die Befugnisse nach den Artikeln 67 Abs. 1, 68 Abs. 1 Bst. a, 70 Abs. 1 Bst. a für Urlaube bis zu drei Tagen und nach den Artikeln 79 Abs. 2 und 123 Abs. 2 StPR aus.
+
+<sup>3</sup> Die Abteilungsvorsteherinnen und Abteilungsvorsteher sind Mitglieder der Schuldirektion und sind der Direktorin oder dem Direktor unterstellt. Sie leiten ihre Abteilung in pädagogischer und administrativer Hinsicht und tragen die pädagogische Verantwortung für die ihnen unterstellten Lehrpersonen.
+
+<sup>4</sup> Die Funktion der Abteilungsvorsteherinnen und Abteilungsvorsteher umfasst zudem eine Unterrichtstätigkeit von 25 % eines Vollzeitpensums. Diese Tätigkeit ist integrierender Bestandteil der Arbeitszeit als Verwaltungspersonal gemäss Anstellungsvertrag. Für den Anteil der Beschäftigung, der dem Unterricht und den damit verbundenen Aufgaben gewidmet ist, gelten die Artikel 17 und 18.
+
+<sup>5</sup> Die Abteilungsvorsteherinnen und Abteilungsvorsteher erhalten einen einzigen Anstellungsvertrag, in dem die Gehälter für ihre Tätigkeit als «Abteilungsvorsteher/in» und als «Berufsfachschullehrer/in» aufgeführt sind. Eine Kündigung des Anstellungsvertrags gilt für beide Tätigkeiten.
 
 ###### Art. 6 Schuljahr und administratives Jahr
 
@@ -157,9 +167,9 @@ beschliesst:
 
 <sup>1</sup> Der Berufsauftrag setzt sich aus einem qualitativen und einem quantitativen Beschrieb der beruflichen Tätigkeiten für den gesamten Lehrkörper zusammen. Er besteht aus der Beschreibung der Arbeitsbereiche und der dafür notwendigen Arbeitszeit.
 
-<sup>2</sup> Die Definition des Berufsauftrags und die Beschreibung der Arbeitsbereiche im Sinne von Artikel 16 und 17 sind für die Abteilungsvorsteherinnen und Abteilungsvorsteher auf den Anteil ihrer Tätigkeit anwendbar, der dem Unterricht gewidmet ist.
+<sup>2</sup> …
 
-<sup>3</sup> Die Abteilungsvorsteherinnen und Abteilungsvorsteher sind Mitglieder der Schuldirektion und sind der Direktorin oder dem Direktor unterstellt. Sie tragen die pädagogische Verantwortung für die ihnen unterstellten Lehrpersonen.
+<sup>3</sup> …
 
 <sup>4</sup> Die Lehrpersonen setzen ihre Arbeitszeit grösstenteils für den Unterricht ein und können mit gelegentlichen oder ständigen Zusatzaufgaben betraut werden.
 
@@ -285,7 +295,7 @@ beschliesst:
 
 <sup>3</sup> Die Finanzierung dieser Ausbildung erfolgt in Form einer Entlastung und ist Gegenstand einer Vereinbarung zwischen der Anstellungsbehörde und der Lehrperson. Im Übrigen gelten die gesetzlichen Regelungen über die Weiterbildung des Staatspersonals, insbesondere die Bestimmungen über die Rückzahlungspflicht und die zeitliche Bindung.
 
-<sup>4</sup> Die für die gesamte Ausbildung gewährte Entlastung umfasst die Anmeldegebühr und die Modulkosten. Die Entlastung richtet sich nach dem Beschäftigungsgrad und dem im Absatz 2 erwähnten Bildungsbedarf gemäss den Anforderungen der Bundesgesetzgebung und reicht von einer Unterrichtseinheit für ein Bildungsmodul von 150 Lernstunden bis zu höchstens zwölf Unterrichtseinheiten für eine Bildung von 1800 Lernstunden.
+<sup>4</sup> Die für die gesamte Ausbildung gewährte Entlastung umfasst die Anmeldegebühr und die Modulkosten. Die Entlastung richtet sich nach dem Beschäftigungsgrad und dem im Absatz 2 erwähnten Bildungsbedarf gemäss den Anforderungen der Bundesgesetzgebung und reicht von einer Unterrichtseinheit pro Bildungsabschnitt von 150 Lernstunden bis zu höchstens zwölf Unterrichtseinheiten für die gesamte Ausbildung von 1800 Lernstunden.
 
 <sup>5</sup> Die Zuteilung der Entlastung wird von den Schuldirektionen im Einvernehmen mit dem Amt geregelt.
 
@@ -476,6 +486,10 @@ beschliesst:
 
 # 11 Schlussbestimmungen
 
+###### Art. 54a Übergangsrecht zur Änderung vom 29. Juni 2020
+
+<sup>1</sup> In den am 1. August 2017 geltenden Anstellungsverträgen kann während der Übergangsfrist bis 31. Juli 2022 der Anteil für die Unterrichtstätigkeit nach Artikel 5a Abs. 4 überstiegen werden.
+
 ###### Art. 55 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Der Beschluss vom 16. Juli 1993 über das Dienstverhältnis und die Besoldung des Lehrpersonals der Berufsschulen, das eine Ausbildung beim Schweizerischen Institut für Berufspädagogik (SIBP) absolviert (SGF 420.24), wird aufgehoben.
@@ -528,6 +542,13 @@ beschliesst:
 | 17.04.2018 | Art. 47 | geändert | 01.05.2018 | 2018_024 |
 | 17.04.2018 | Art. 48 | aufgehoben | 01.05.2018 | 2018_024 |
 | 17.04.2018 | Art. 48a | eingefügt | 01.05.2018 | 2018_024 |
+| 29.06.2020 | Art. 3 Abs. 1 | geändert | 01.07.2020 | 2020_083 |
+| 29.06.2020 | Art. 5 | aufgehoben | 01.07.2020 | 2020_083 |
+| 29.06.2020 | Art. 5a | eingefügt | 01.07.2020 | 2020_083 |
+| 29.06.2020 | Art. 16 Abs. 2 | aufgehoben | 01.07.2020 | 2020_083 |
+| 29.06.2020 | Art. 16 Abs. 3 | aufgehoben | 01.07.2020 | 2020_083 |
+| 29.06.2020 | Art. 28 Abs. 4 | geändert | 01.07.2020 | 2020_083 |
+| 29.06.2020 | Art. 54a | eingefügt | 01.07.2020 | 2020_083 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -536,7 +557,10 @@ beschliesst:
 | Erlass | Grunderlass | 11.10.2011 | 01.09.2011 | 2011_098 |
 | Art. 2 | geändert | 24.05.2016 | 01.05.2016 | 2016_077 |
 | Art. 3 | geändert | 24.05.2016 | 01.05.2016 | 2016_077 |
+| Art. 3 Abs. 1 | geändert | 29.06.2020 | 01.07.2020 | 2020_083 |
 | Art. 5 | geändert | 24.05.2016 | 01.05.2016 | 2016_077 |
+| Art. 5 | aufgehoben | 29.06.2020 | 01.07.2020 | 2020_083 |
+| Art. 5a | eingefügt | 29.06.2020 | 01.07.2020 | 2020_083 |
 | Art. 6 | geändert | 24.05.2016 | 01.05.2016 | 2016_077 |
 | Art. 8 | geändert | 24.05.2016 | 01.05.2016 | 2016_077 |
 | Art. 9 | geändert | 24.05.2016 | 01.05.2016 | 2016_077 |
@@ -544,6 +568,8 @@ beschliesst:
 | Art. 14 | geändert | 24.05.2016 | 01.05.2016 | 2016_077 |
 | Art. 15 | geändert | 24.05.2016 | 01.05.2016 | 2016_077 |
 | Art. 16 | geändert | 24.05.2016 | 01.05.2016 | 2016_077 |
+| Art. 16 Abs. 2 | aufgehoben | 29.06.2020 | 01.07.2020 | 2020_083 |
+| Art. 16 Abs. 3 | aufgehoben | 29.06.2020 | 01.07.2020 | 2020_083 |
 | Art. 17 | geändert | 24.05.2016 | 01.08.2016 | 2016_077 |
 | Art. 19 | geändert | 24.05.2016 | 01.05.2016 | 2016_077 |
 | Art. 21 | geändert | 24.05.2016 | 01.08.2016 | 2016_077 |
@@ -551,6 +577,7 @@ beschliesst:
 | Art. 23 | geändert | 24.05.2016 | 01.05.2016 | 2016_077 |
 | Art. 27 | geändert | 24.05.2016 | 01.05.2016 | 2016_077 |
 | Art. 28 | geändert | 24.05.2016 | 01.05.2016 | 2016_077 |
+| Art. 28 Abs. 4 | geändert | 29.06.2020 | 01.07.2020 | 2020_083 |
 | Art. 29 | geändert | 24.05.2016 | 01.05.2016 | 2016_077 |
 | Art. 30 | aufgehoben | 24.05.2016 | 01.05.2016 | 2016_077 |
 | Art. 31 | geändert | 24.05.2016 | 01.05.2016 | 2016_077 |
@@ -565,3 +592,4 @@ beschliesst:
 | Art. 48a | eingefügt | 17.04.2018 | 01.05.2018 | 2018_024 |
 | Art. 50 | geändert | 24.05.2016 | 01.05.2016 | 2016_077 |
 | Art. 50 Abs. 1, b) | geändert | 24.05.2016 | 01.08.2016 | 2016_077 |
+| Art. 54a | eingefügt | 29.06.2020 | 01.07.2020 | 2020_083 |
