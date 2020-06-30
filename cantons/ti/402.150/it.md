@@ -3,152 +3,180 @@ jurisdiction: "TI"
 number: "402.150"
 title: "Regolamento sulla medicina scolastica"
 lang: "it"
-version: "2018-03-09"
-source: "https://www.lexfind.ch/tolv/123654/it"
+version: "2020-07-01"
+source: "https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/700"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22239"
-format: "pdf"
+format: "portal-html"
 ---
 
-402.150
-
 Regolamento
+
 sulla medicina scolastica
-(del 23 settembre 1998)
+
+(del 19 febbraio 2020)
+
 IL CONSIGLIO DI STATO
+
 DELLA REPUBBLICA E CANTONE TICINO
-visti gli art. 22, 23, 26, 28, 44, 47 e 64 cpv. 2 della legge 18 aprile 1989 sulla promozione della
-salute e il coordinamento sanitario (legge sanitaria),
+
+vista la legge sulla promozione della salute e il coordinamento sanitario del 18 aprile 1989 (Legge sanitaria, LSan) e segnatamente gli articoli 26, 28, 44 e 47;
+
+vista la legge della scuola del 1° febbraio 1990 e segnatamente gli articoli 11 cpv. 4 e 89;
+
+vista la legge federale sulla lotta contro le malattie trasmissibili dell’essere umano del 28 settembre 2012 (Legge sulle epidemie, LEp) e segnatamente gli articoli 21, 24 e 40,
+
 decreta:
-Scopo
-1Questo regolamento precisa e definisce i compiti, i requisiti per la designazione, e la
-Art. 1
-retribuzione dei medici scolastici.
-2Il Dipartimento della sanità e della socialità è l’Autorità competente per l’applicazione di questo
-regolamento.1
-3L’attività dei medici scolastici riguarda gli allievi delle scuole medie, elementari e dell’infanzia,
-pubbliche e private.
-Circondari sanitari
-1Il territorio del Cantone è suddiviso in circondari che corrispondono a quelli delle
-Art. 2
-scuole elementari.
-2Per ogni circondario possono essere designati uno o più medici scolastici.
-3Ogni medico scolastico designa tra i medici scolastici un suo supplente e concorda con questi le
-assenze; ne dà comunicazione tempestiva al Medico cantonale.
-Medici scolastici
-1Possono essere designati medici scolastici i medici con titolo di specialista FMH in
-Art. 3
-pediatria o con particolari esperienze nel campo della medicina scolastica e della salute pubblica.
-2Il Dipartimento, previo pubblico concorso e sentito il Medico cantonale, designa i medici scolastici
-entro l’anno successivo alle elezioni politiche cantonali e li attribuisce ai rispettivi circondari. Il
-mandato di regola ha una durata di quattro anni.
-Compiti dei medici scolastici
-1Il medico scolastico svolge attività di protezione e di promozione della salute della
-Art. 4
-popolazione scolastica, in un’ottica di salute pubblica. Egli persegue obiettivi di educazione alla
-salute e di prevenzione delle malattie.
-2Il medico scolastico assicura in particolare le attività seguenti:
-a) regolari:
-- sorveglianza epidemiologica delle malattie infettive (copertura vaccinale, test di
-screening), dello sviluppo psicofisico e della morbilità psicosociale;
-- consulenza dell’autorità scolastica e dei servizi specialistici attivi nella scuola;
-- elaborazione di linee guida per problemi legati alla salute;
-- educazione alla salute;
-- prevenzione delle malattie;
-- formazione dei docenti.2
-b) saltuarie:
-- interventi in casi acuti (contenimento della propagazione di malattie infettive,
-informazione);
-- realizzazione di progetti particolari in ambito epidemiologico, preventivo e di promozione
-della salute.
-3Il medico scolastico si impegna a seguire regolarmente gli aggiornamenti specifici inerenti questi
-compiti, promossi dal Collegio e dal Medico cantonale.
-4Il Medico cantonale, tramite apposite direttive, può stabilire le modalità per la loro esecuzione e
-conferire altri compiti.
 
-1
-2
+###### Art. 1 Scopo e autorità competente
 
-Cpv. modificato dal DE 12.3.2002; in vigore dal 15.3.2002 - BU 2002, 76.
-Lett. modificata dal R 7.3.2018; in vigore dal 9.3.2018 - BU 2018, 89.
-1
+<sup>1</sup> Il presente regolamento definisce il campo d’intervento, l’organizzazione, i compiti, il funzionamento e il finanziamento della medicina scolastica.
 
-402.150
-Provvedimenti urgenti
-Art. 5
-Il medico scolastico ordina in via provvisionale i provvedimenti sanitari urgenti, che
-ritiene necessari per evitare pericoli gravi e imminenti per la salute della popolazione scolastica nel
-suo circondario. Egli deve darne immediata informazione al Medico cantonale.
-Collegio dei medici scolastici
-1I medici scolastici sono diretti e coordinati dal Medico cantonale.
-Art. 6
-2I medici scolastici formano un collegio, presieduto da uno di essi. Il Medico cantonale vi partecipa
-di diritto.
-Presidente del Collegio
-1Il Presidente del Collegio raccoglie le segnalazioni e le proposte dei medici scolastici e
-Art. 7
-collabora con il Medico cantonale, con gli uffici dell’insegnamento della Divisione della scuola e
-con il Dipartimento.
-2Egli organizza le attività dei medici scolastici, li riunisce almeno due volte all’anno per giornate di
-studio e di aggiornamento, e stende un programma e un rapporto d’attività.
-3È retribuito con una indennità annuale stabilita dal Dipartimento.
-Personale infermieristico e paramedico
-1Per coordinare e sostenere operativamente lo svolgimento dei compiti dei medici
-Art. 83
-scolastici, il Medico cantonale può avvalersi della collaborazione di personale infermieristico e/o
-paramedico.
-2Questo personale opera sotto la direzione del Medico cantonale e ha funzioni di coordinazione,
-documentazione e sostegno di puntuali progetti nell’ambito della medicina scolastica.
-Retribuzione
-1I medici scolastici sono retribuiti per l’esecuzione dei loro compiti con un’indennità di
-Art. 9
-base e con compensi forfettari per le attività regolari e per quelle saltuarie previste all’art. 4.
-2L’indennità di base è il corrispettivo per le piccole attività amministrative e le mansioni di carattere
-generico, che non possono essere quantificate a parte ma che fanno parte del complesso delle
-attività del medico scolastico.
-3Le indennità e i compensi forfettari sono stabilite come segue:
-a) indennità di base: fr. 2000.-- annui;
-b) compensi per attività regolari: fr. 120.-- orari, ritenuto un massimo annuo individuale di fr.
-8000.--;
-c) compensi per attività saltuarie: fr. 120.-- orari, ritenuto un massimo annuo individuale di fr.
-4000.--.
-Progetti particolari
-1Il Medico cantonale può, nell’ambito dei crediti disponibili nel preventivo annuale,
-Art. 10
-assegnare mandati per l’esecuzione di progetti particolari e per la loro valutazione.
-2Parimenti può assegnare indennità per esigenze di formazione, perfezionamento e
-aggiornamento.
-Pagamento delle prestazioni
-1Le indennità e i compensi dovuti dallo Stato ai medici scolastici sono computate per
-Art. 11
-anno scolastico, sulla base dei dati desunti dalla distinta delle prestazioni che i medici stessi
-inoltrano all’Ufficio di sanità del Dipartimento alla fine di ogni anno scolastico.
-2L’Ufficio di sanità provvede alla fatturazione e all’incasso presso i Comuni delle partecipazioni alle
-spese per le prestazioni dei medici scolastici, previste dall’art. 47 legge sulla promozione della
-salute e il coordinamento sanitario.
-Controllo
-1L’Ufficio di sanità esercita il controllo dell’applicazione della tariffa e decide sulle
-Art. 12
-contestazioni.
-2Contro le decisioni dell’Ufficio di sanità è ammesso reclamo.
-3Contro le decisioni sul reclamo è dato ricorso al Consiglio di Stato.
+<sup>2</sup> Il Dipartimento della sanità e della socialità (di seguito Dipartimento) è l’autorità competente per l’applicazione del presente regolamento.
 
-3
+###### Art. 2 Beneficiari
 
-2
+<sup>1</sup> Beneficiano dell’attività della medicina scolastica gli allievi delle scuole dell’obbligo pubbliche e private parificate o non parificate.
 
-L'entrata in vigore dell'art. 8 è sospesa fino a decisione del Consiglio di Stato.
+<sup>2</sup> Possono beneficiare dell’attività della medicina scolastica anche gli allievi e il personale scolastico delle scuole di ogni ordine e grado su indicazione del Medico cantonale.
 
-402.150
-Norma finale
-1È abrogato il Regolamento del 16 gennaio 1991 sui medici delegati e scolastici.
-Art. 13
-2Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi del
-Cantone Ticino ed entra immediatamente in vigore4 (fatta eccezione dell’art. 8 che resta
-sospeso fino a decisione del Consiglio di Stato).
+<sup>3</sup> Parimenti, su indicazione del Medico cantonale e per motivi legati alla protezione della salute della collettività, possono eccezionalmente beneficiare dell’attività della medicina scolastica anche i minorenni che frequentano strutture di accoglienza collettiva e il personale di tali strutture.
 
-Pubblicato nel BU 1998, 296.
+###### Art. 3 Organizzazione della medicina scolastica
 
-4
+<sup>1</sup> La medicina scolastica è coordinata dal Medico cantonale.
 
-Entrata in vigore: 25 settembre 1998 - BU 1998, 296.
-3
+<sup>2</sup> La medicina scolastica è composta dai seguenti elementi che collaborano e interagiscono come specificato dal presente regolamento:
+
+- a) il Servizio di medicina scolastica;
+- b) i medici scolastici.
+
+###### Art. 4 Servizio di medicina scolastica
+
+<sup>1</sup> Il Servizio di medicina scolastica (di seguito Servizio) è un servizio interno all’Ufficio del medico cantonale.
+
+<sup>2</sup> Il Servizio si avvale di personale sanitario e amministrativo. È dotato di un capo Servizio che organizza, dirige e supervisiona le attività previste.
+
+<sup>3</sup> Al Servizio sono affidati i compiti di:
+
+- a) coordinare, documentare, sostenere operativamente i medici scolastici nelle attività per loro previste;
+- b) programmare e implementare le attività indicate negli orientamenti strategici per la medicina scolastica;
+- c) condurre in modo autonomo interventi rivolti alla salute della popolazione scolastica;
+- d) pianificare e realizzare studi per valutare sul territorio aspetti epidemiologici rilevanti per la salute pubblica;
+- e) intervenire puntualmente nelle sedi scolastiche per attività legate alla sorveglianza epidemiologica e al contenimento delle malattie infettive;
+- f) gestire gli aspetti amministrativi e finanziari legati alla medicina scolastica.
+
+<sup>4</sup> Al Servizio è attribuito, inoltre, il compito di organizzare ed eseguire gli accertamenti della vista e dell’udito presso la popolazione scolastica, gestendo i dati necessari per l’esecuzione del compito. Le modalità sanitarie dell’accertamento sono concordate con il Medico cantonale e in accordo con i medici scolastici e i medici specialisti.
+
+###### Art. 5 Medico scolastico
+
+<sup>1</sup> Il medico scolastico svolge attività di protezione, di prevenzione e promozione della salute nella popolazione scolastica, in un’ottica di salute pubblica.
+
+<sup>2</sup> Il medico scolastico è il medico di riferimento per le scuole a lui attribuite. È tenuto a garantire le attività previste nel mansionario e in particolare:
+
+- a) consulenza all’autorità scolastica e ai servizi specialistici attivi nella scuola;
+- b) contenimento delle malattie trasmissibili;
+- c) prevenzione e promozione della salute;
+- d) formazione dei docenti in ambito sanitario.
+
+<sup>3</sup> Il medico scolastico segue regolarmente gli aggiornamenti specifici inerenti questi compiti promossi dal Comitato di cui all’art. 11.
+
+<sup>4</sup> Il Medico cantonale può stabilire le modalità di esecuzione delle attività e conferire altri compiti.
+
+###### Art. 6 Provvedimenti urgenti del medico scolastico
+
+<sup>1</sup> Il medico scolastico ordina in via provvisionale i provvedimenti sanitari urgenti che ritiene necessari per evitare pericoli gravi e imminenti per la salute della popolazione scolastica e lo comunica immediatamente al Medico cantonale.
+
+<sup>2</sup> Il Medico cantonale si pronuncerà sugli stessi nei termini previsti dalla legge.
+
+###### Art. 7 Designazione dei medici scolastici
+
+<sup>1</sup> Possono essere designati medici scolastici i medici in possesso dell’autorizzazione al libero esercizio nel Cantone, con un titolo di specialista in pediatria o in medicina interna generale e con particolari interessi nel campo della medicina scolastica e della salute pubblica.
+
+<sup>2</sup> Costituiscono titoli preferenziali:
+
+- a) la conoscenza del sistema sanitario e scolastico ticinesi;
+- b) esperienze e diplomi relativi all’età evolutiva, all’epidemiologia e alla salute pubblica.
+
+<sup>3</sup> A parità di requisiti e titoli preferenziali di cui sopra, sarà data priorità alla localizzazione geografica dello studio e/o al comprovato radicamento al territorio.
+
+<sup>4</sup> Il Dipartimento, previo pubblico concorso e sentito il Medico cantonale, designa venti medici scolastici entro l’anno successivo alle elezioni politiche cantonali. La designazione ha, di regola, una durata di quattro anni.
+
+###### Art. 8 Attribuzione delle sedi scolastiche
+
+<sup>1</sup> Il Dipartimento, sentito il Medico cantonale e le Divisioni della scuola e della formazione professionale, attribuisce le sedi scolastiche ai medici scolastici designati tenendo in considerazione un’equa distribuzione del numero degli allievi, favorendo laddove possibile la prossimità territoriale e la continuità nel tempo.
+
+<sup>2</sup> Il Dipartimento attribuisce a ogni sede scolastica un medico scolastico supplente che possa intervenire in assenza del medico scolastico titolare.
+
+###### Art. 9 Collegio dei medici scolastici
+
+<sup>1</sup> I medici scolastici formano un Collegio.
+
+<sup>2</sup> Il Collegio si riunisce almeno due volte all’anno in Assemblea, il Medico cantonale e il capo Servizio vi partecipano di diritto.
+
+<sup>3</sup> Il Collegio:
+
+- a) elegge un Presidente e due Vicepresidenti in occasione della prima Assemblea dopo la designazione;
+- b) discute e approva gli orientamenti strategici e il rapporto di attività per la medicina scolastica;
+- c) può organizzarsi in gruppi d’interesse per approfondire temi, proporre attività e progetti legati al presente regolamento e agli orientamenti strategici;
+- d) si esprime sulle proposte di modifica del presente regolamento.
+
+###### Art. 10 Presidenza del Collegio
+
+<sup>1</sup> Il Presidente rappresenta il Collegio verso le istituzioni e gli enti esterni. I Vicepresidenti suppliscono il Presidente in caso di assenza.
+
+<sup>2</sup> Sono retribuiti con un’indennità annuale come segue:
+
+- a) Presidente: fr. 3’000.–;
+- b) Vicepresidente: fr. 2’000.–.
+
+###### Art. 11 Comitato
+
+<sup>1</sup> Il Comitato è composto dal Presidente, dai Vicepresidenti, dal Medico cantonale e dal capo Servizio di medicina scolastica.
+
+<sup>2</sup> Il Comitato si riunisce almeno due volte all’anno e riunisce il Collegio in Assemblea.
+
+<sup>3</sup> Il Comitato:
+
+- a) collabora con le autorità scolastiche e con il Dipartimento;
+- b) definisce gli orientamenti strategici della medicina scolastica e stende un rapporto di attività;
+- c) organizza incontri di studio e aggiornamento;
+- d) assicura i rapporti con la medicina scolastica di altri Cantoni.
+
+###### Art. 12 Progetti particolari
+
+<sup>1</sup> Il Medico cantonale può, nell’ambito dei crediti disponibili nel preventivo annuale, assegnare mandati per l’esecuzione di progetti particolari e per la loro valutazione.
+
+<sup>2</sup> Parimenti il Medico cantonale può assegnare indennità ai medici scolastici per compiti specifici, per esigenze di formazione, perfezionamento e aggiornamento.
+
+###### Art. 13 Retribuzione dei medici scolastici
+
+<sup>1</sup> Il medico scolastico è retribuito per l’esecuzione dei suoi compiti con un’indennità di base e con un compenso orario.
+
+<sup>2</sup> La retribuzione è stabilita come segue:
+
+- a) indennità di base: fr. 2’000.– annui;
+- b) compenso orario: fr. 180.– ritenuto un massimo annuo individuale di fr. 15’000.–.
+
+<sup>3</sup> La partecipazione all’Assemblea è computata con un forfait di fr. 200.–.
+
+<sup>4</sup> Le indennità e i compensi dovuti dallo Stato ai medici scolastici sono computati per anno scolastico sulla base dei dati forniti dal medico scolastico stesso al Servizio al termine di ogni anno scolastico.
+
+###### Art. 14 Partecipazione ai costi
+
+Il Servizio provvede alla fatturazione e all’incasso presso i Comuni delle partecipazioni alle spese per le prestazioni dei medici scolastici, previste dall’art. 47 della legge sanitaria.
+
+###### Art. 15 Controllo
+
+<sup>1</sup> L’Ufficio del medico cantonale esercita il controllo dell’applicazione della tariffa e decide sulle contestazioni.
+
+<sup>2</sup> Contro le decisioni dell’Ufficio del medico cantonale è dato ricorso al Consiglio di Stato.
+
+###### Art. 16 Abrogazione
+
+Il regolamento sulla medicina scolastica del 23 settembre 1998 è abrogato.
+
+###### Art. 17 Entrata in vigore
+
+Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi ed entra in vigore il 1° luglio 2020.
+
+Pubblicato nel BU **2020**, 60.
