@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "952.1"
 title: "Gesetz über die öffentlichen Gaststätten"
 lang: "fr"
-version: "2017-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/952.1/versions/6338/show_as_json"
+version: "2020-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/952.1/versions/7224/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5879"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur les établissements publics
 
 (LEPu)
 
-du 24.09.1991 (version entrée en vigueur le 01.07.2017)
+du 24.09.1991 (version entrée en vigueur le 01.07.2020)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -158,6 +158,12 @@ Décrète:
 
 <sup>2</sup> Au besoin, il établit un rapport à l'intention du Service et du préfet.
 
+###### Art. 10a Service public de l'emploi
+
+<sup>1</sup> Le Service public de l'emploi, par l'inspection du travail et la surveillance du marché du travail, veille à la protection des travailleurs et à la lutte contre le travail au noir dans les établissements publics.
+
+<sup>2</sup> Il peut dans ce contexte ordonner la fermeture d'un établissement.
+
 ###### Art. 11 …
 
 ###### Art. 12 Commission des examens professionnels
@@ -194,7 +200,7 @@ Décrète:
 - C Patente d'établissement sans alcool;
 - D Patente de discothèque ou de cabaret;
 - E Patente complémentaire de bar d'hôtel;
-- F Patente de restaurant de nuit;
+- F Patente de restauration permanente;
 - G Patente d'établissement dépendant d'un commerce d'alimentation;
 - H Patente spéciale;
 - I Patente d'établissement parahôtelier;
@@ -211,9 +217,9 @@ Décrète:
 
 ###### Art. 16 Patentes B et B+
 
-<sup>1</sup> La patente B donne le droit de servir des boissons à consommer sur place ainsi que de les vendre à emporter. Pour les établissements avec restauration, elle donne en outre le droit de servir des mets à consommer sur place ainsi que de les vendre à emporter. Elle permet de proposer à titre exceptionnel des animations de nature musicale ou des retransmissions sportives ou culturelles sur écran.
+<sup>1</sup> La patente B donne le droit de servir des boissons à consommer sur place ainsi que de les vendre à emporter. Pour les établissements avec restauration, elle donne en outre le droit de servir des mets à consommer sur place ainsi que de les vendre à emporter. Elle permet de proposer à titre exceptionnel des animations.
 
-<sup>2</sup> La patente B+ complète la patente B; elle autorise une ouverture prolongée le samedi et le dimanche et donne le droit de proposer de manière régulière des animations de nature musicale ou des retransmissions sportives ou culturelles sur écran, aux conditions fixées par le règlement. Elle est réservée aux établissements qui, par leur emplacement et leur concept d'exploitation, garantissent une exploitation compatible avec le voisinage.
+<sup>2</sup> La patente B+ complète la patente B; elle autorise une ouverture prolongée le jeudi, le vendredi et le samedi et donne le droit de proposer de manière régulière des animations et des prestations culinaires nocturnes, aux conditions fixées par le règlement.
 
 ###### Art. 17 Patente C
 
@@ -221,7 +227,7 @@ Décrète:
 
 ###### Art. 18 Patente D
 
-<sup>1</sup> La patente D de discothèque ou de cabaret donne le droit de servir des mets et des boissons à consommer sur place et de présenter des attractions, avec l'obligation de disposer d'une piste de danse pour le public.
+<sup>1</sup> La patente D de discothèque ou de cabaret donne le droit d'organiser la danse dans un espace aménagé à cet effet, de mettre sur pied des spectacles, des concerts ou des attractions et de servir des mets et des boissons à consommer sur place.
 
 ###### Art. 19 Patente E
 
@@ -233,9 +239,9 @@ Décrète:
 
 ###### Art. 20 Patente F
 
-<sup>1</sup> La patente F de restaurant de nuit donne le droit de servir des mets et des boissons à consommer sur place ainsi que de les vendre à emporter.
+<sup>1</sup> La patente F de restauration permanente donne le droit de servir des mets et des boissons à consommer sur place ainsi que de les vendre à emporter.
 
-<sup>2</sup> Pour le territoire du canton, quatre patentes de ce type peuvent être octroyées, dont une est réservée exclusivement et à des conditions particulières à l'exploitation d'un casino.
+<sup>2</sup> Elle est réservée à des établissements dont le concept d'exploitation est axé exclusivement sur des prestations culinaires et dont l'emplacement est adapté sous l'angle de la prévention des nuisances.
 
 ###### Art. 21 Patente G
 
@@ -466,9 +472,9 @@ Décrète:
 
 <sup>1</sup> Les établissements soumis aux patentes A, B, C, I et K peuvent être ouverts dès 6 heures du matin. Ils doivent être fermés au plus tard à 24 heures.
 
-<sup>1<sup>bis</sup></sup> Les établissements bénéficiant d'une patente B+ peuvent toutefois rester ouverts jusqu'à 3 heures du matin le samedi et le dimanche.
+<sup>1<sup>bis</sup></sup> Les établissements bénéficiant d'une patente B+ peuvent rester ouverts le jeudi, le vendredi et le samedi jusqu'à 3 heures du matin.
 
-<sup>2</sup> Les établissements soumis à la patente D de discothèque ou de cabaret peuvent être ouverts de 14 heures à 4 heures du matin.
+<sup>2</sup> Les établissements soumis à une patente D de discothèque ou de cabaret peuvent être ouverts de 16 heures à 6 heures du matin.
 
 <sup>3</sup> …
 
@@ -476,7 +482,7 @@ Décrète:
 
 <sup>5</sup> Les bars d'hôtels peuvent être ouverts de 11 heures à 3 heures du matin.
 
-<sup>6</sup> Les établissements soumis à la patente F de restaurant de nuit peuvent être ouverts de 11 heures à 6 heures du matin.
+<sup>6</sup> Les établissements soumis à la patente F de restauration permanente peuvent être ouverts de jour comme de nuit sans restriction d'horaire.
 
 <sup>7</sup> Les établissements bénéficiant de la patente G ne peuvent être exploités qu'aux heures d'ouverture du commerce d'alimentation dont ils dépendent.
 
@@ -500,6 +506,8 @@ Décrète:
 
 - a) pour les établissements au bénéfice d'une patente A, B, C, H, I ou K, l'autorisation délivrée doit demeurer exceptionnelle;
 - b) pour les établissements au bénéfice d'une patente B+, l'autorisation d'ouverture prolongée concerne exclusivement les jours non visés par l'article 46 al. 1<sup>bis</sup>.
+
+<sup>1a</sup> Sur requête préalable motivée, le préfet peut autoriser pour le vendredi et le samedi l'ouverture d'un établissement au bénéfice de la patente K au-delà de l'heure légale de fermeture, mais au maximum jusqu'à 4 heures du matin.
 
 <sup>2</sup> Sans requête motivée préalable, l'heure de fermeture peut être repoussée de deux heures au maximum. La prolongation doit être inscrite, au plus tard à l'heure de fermeture prévue à l'article 46 al. 1 et 8, sur une formule mise à disposition par le préfet. Le nombre d'heures de prolongations ainsi admis ne peut dépasser vingt-cinq heures par trimestre. Le nombre d'heures de prolongation est toutefois limité à douze heures au plus par trimestre pour les établissements au bénéfice d'une patente B+.
 
@@ -531,7 +539,7 @@ Décrète:
 
 <sup>2</sup> Aux heures de repas, l'exploitant d'un établissement avec restauration a également l'obligation de vendre à l'emporter des mets.
 
-<sup>3</sup> L'exploitant d'un restaurant de nuit a l'obligation de servir des menus chauds jusqu'à 5 heures du matin.
+<sup>3</sup> …
 
 <sup>4</sup> …
 
@@ -822,6 +830,18 @@ BL/AGS 1991 f 429 / d 435
 | 04.11.2016 | Art. 42 | modifié | 01.01.2017 | 2016_144 |
 | 04.11.2016 | Art. 46 | modifié | 01.01.2017 | 2016_144 |
 | 22.06.2017 | Art. 12 | modifié | 01.07.2017 | 2017_057 |
+| 05.02.2020 | Art. 10a | introduit | 01.07.2020 | 2020_016 |
+| 05.02.2020 | Art. 14 al. 1, F | modifié | 01.07.2020 | 2020_016 |
+| 05.02.2020 | Art. 16 al. 1 | modifié | 01.07.2020 | 2020_016 |
+| 05.02.2020 | Art. 16 al. 2 | modifié | 01.07.2020 | 2020_016 |
+| 05.02.2020 | Art. 18 al. 1 | modifié | 01.07.2020 | 2020_016 |
+| 05.02.2020 | Art. 20 al. 1 | modifié | 01.07.2020 | 2020_016 |
+| 05.02.2020 | Art. 20 al. 2 | modifié | 01.07.2020 | 2020_016 |
+| 05.02.2020 | Art. 46 al. 1<sup>bis</sup> | modifié | 01.07.2020 | 2020_016 |
+| 05.02.2020 | Art. 46 al. 2 | modifié | 01.07.2020 | 2020_016 |
+| 05.02.2020 | Art. 46 al. 6 | modifié | 01.07.2020 | 2020_016 |
+| 05.02.2020 | Art. 48 al. 1a | introduit | 01.07.2020 | 2020_016 |
+| 05.02.2020 | Art. 51 al. 3 | abrogé | 01.07.2020 | 2020_016 |
 
 # Tableau des modifications – Par article
 
@@ -858,6 +878,7 @@ BL/AGS 1991 f 429 / d 435
 | Art. 9 | modifié | 10.10.2012 | 01.01.2013 | 2012_096 |
 | Art. 10 | abrogé | 09.02.1996 | 01.01.1997 | BL/AGS 1996 f 83 / d 84 |
 | Art. 10 | modifié | 10.10.2012 | 01.01.2013 | 2012_096 |
+| Art. 10a | introduit | 05.02.2020 | 01.07.2020 | 2020_016 |
 | Art. 11 | abrogé | 09.02.1996 | 01.01.1997 | BL/AGS 1996 f 83 / d 84 |
 | Art. 12 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 12 | modifié | 22.06.2017 | 01.07.2017 | 2017_057 |
@@ -868,16 +889,22 @@ BL/AGS 1991 f 429 / d 435
 | Art. 14 | modifié | 17.03.2010 | 01.01.2011 | 2010_045 |
 | Art. 14 | modifié | 10.10.2012 | 01.01.2013 | 2012_096 |
 | Art. 14 | modifié | 04.11.2016 | 01.01.2017 | 2016_144 |
+| Art. 14 al. 1, F | modifié | 05.02.2020 | 01.07.2020 | 2020_016 |
 | Art. 15 | modifié | 09.02.1996 | 01.01.1997 | BL/AGS 1996 f 83 / d 84 |
 | Art. 15 | modifié | 17.03.2006 | 01.07.2006 | 2006_023 |
 | Art. 16 | modifié | 17.03.2006 | 01.07.2006 | 2006_023 |
 | Art. 16 | modifié | 10.10.2012 | 01.01.2013 | 2012_096 |
+| Art. 16 al. 1 | modifié | 05.02.2020 | 01.07.2020 | 2020_016 |
+| Art. 16 al. 2 | modifié | 05.02.2020 | 01.07.2020 | 2020_016 |
 | Art. 17 | modifié | 17.03.2006 | 01.07.2006 | 2006_023 |
 | Art. 18 | modifié | 09.02.1996 | 01.01.1997 | BL/AGS 1996 f 83 / d 84 |
 | Art. 18 | modifié | 10.10.2012 | 01.01.2013 | 2012_096 |
+| Art. 18 al. 1 | modifié | 05.02.2020 | 01.07.2020 | 2020_016 |
 | Art. 19 | modifié | 09.02.1996 | 01.01.1997 | BL/AGS 1996 f 83 / d 84 |
 | Art. 20 | modifié | 09.02.1996 | 01.01.1997 | BL/AGS 1996 f 83 / d 84 |
 | Art. 20 | modifié | 17.03.2006 | 01.07.2006 | 2006_023 |
+| Art. 20 al. 1 | modifié | 05.02.2020 | 01.07.2020 | 2020_016 |
+| Art. 20 al. 2 | modifié | 05.02.2020 | 01.07.2020 | 2020_016 |
 | Art. 21 | modifié | 09.02.1996 | 01.01.1997 | BL/AGS 1996 f 83 / d 84 |
 | Art. 21 | modifié | 17.03.2006 | 01.07.2006 | 2006_023 |
 | Art. 21 | modifié | 04.11.2016 | 01.01.2017 | 2016_144 |
@@ -933,11 +960,15 @@ BL/AGS 1991 f 429 / d 435
 | Art. 46 | modifié | 09.02.1996 | 01.01.1997 | BL/AGS 1996 f 83 / d 84 |
 | Art. 46 | modifié | 10.10.2012 | 01.01.2013 | 2012_096 |
 | Art. 46 | modifié | 04.11.2016 | 01.01.2017 | 2016_144 |
+| Art. 46 al. 1<sup>bis</sup> | modifié | 05.02.2020 | 01.07.2020 | 2020_016 |
+| Art. 46 al. 2 | modifié | 05.02.2020 | 01.07.2020 | 2020_016 |
+| Art. 46 al. 6 | modifié | 05.02.2020 | 01.07.2020 | 2020_016 |
 | Art. 46a | introduit | 11.05.1999 | 01.01.2000 | BL/AGS 1999 f 141 / d 144 |
 | Art. 46a | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 48 | modifié | 09.02.1996 | 01.01.1997 | BL/AGS 1996 f 83 / d 84 |
 | Art. 48 | modifié | 11.05.1999 | 01.01.2000 | BL/AGS 1999 f 141 / d 144 |
 | Art. 48 | modifié | 10.10.2012 | 01.01.2013 | 2012_096 |
+| Art. 48 al. 1a | introduit | 05.02.2020 | 01.07.2020 | 2020_016 |
 | Art. 49 | modifié | 09.02.1996 | 01.01.1997 | BL/AGS 1996 f 83 / d 84 |
 | Art. 49 | modifié | 11.05.1999 | 01.01.2000 | BL/AGS 1999 f 141 / d 144 |
 | Art. 49 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
@@ -948,6 +979,7 @@ BL/AGS 1991 f 429 / d 435
 | Art. 50 | modifié | 10.10.2012 | 01.01.2013 | 2012_096 |
 | Art. 51 | modifié | 09.02.1996 | 01.01.1997 | BL/AGS 1996 f 83 / d 84 |
 | Art. 51 | modifié | 10.10.2012 | 01.01.2013 | 2012_096 |
+| Art. 51 al. 3 | abrogé | 05.02.2020 | 01.07.2020 | 2020_016 |
 | Art. 53 | modifié | 10.10.2012 | 01.01.2013 | 2012_096 |
 | Art. 53a | introduit | 17.03.2006 | 01.07.2006 | 2006_023 |
 | Art. 54 | modifié | 09.02.1996 | 01.01.1997 | BL/AGS 1996 f 83 / d 84 |
@@ -986,6 +1018,6 @@ BL/AGS 1991 f 429 / d 435
 | Art. 72 | modifié | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Art. 73-76 | abrogé | 10.10.2012 | 01.01.2013 | 2012_096 |
 
-[^1]: Actuellement: Direction de la sécurité et de la justice.
+[^1]: Actuellement: Direction de la sécurité, de la justice et du sport.
 [^2]: Actuellement: Direction des finances.
 [^3]: Date d'entrée en vigueur: 1<sup>er</sup> janvier 1993 (ACE 10.02.1992).
