@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "172.111"
 title: "Standeskommissionsbeschluss über die Departemente, Amtsstellen und Kommissionen"
 lang: "de"
-version: "2019-01-22"
-source: "https://www.lexfind.ch/tolv/4449/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/188836/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1250"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Standeskommissionsbeschluss über die
 Departemente, Amtsstellen und
 Kommissionen *
 (StKB Dep)
-vom 3. April 2001 (Stand 22. Januar 2019)
+vom 3. April 2001 (Stand 1. Juli 2020)
 Die Standeskommission des Kantons Appenzell I. Rh.,
 gestützt auf Art. 10 der Verordnung über die Departemente (DepV) vom
 26. März 2001 und Art. 30 Abs. 5 der Kantonsverfassung vom 24. Wintermonat 1872, *
@@ -79,12 +79,13 @@ Kommissionen: *
 
 a)
 b)
-c)
+c) *
 d)
 e)
 f)
 g)
 h)
+i) *
 3
 
 Departementssekretariat
@@ -95,12 +96,13 @@ Jagd- und Fischereiverwaltung
 Amt für Hochbau und Energie
 Nomenklaturkommission
 Fachkommission Heimatschutz
-Kontaktgremium Umwelt- und Gewässerschutz
+…
 Jagdkommission
 Jagdprüfungskommission
 Wildschadenkommission
 Hegekommission
 Fischereiprüfungskommission
+Fischereikommission
 
 Weitere Aufgaben:
 
@@ -117,42 +119,28 @@ Art. 3 *
 Erziehungsdepartement *
 
 a)
-b)
+b) *
 c)
 d)
 e)
 f)
 g)
-h)
 2
 
 Erziehungsdepartement
 
 Departementssekretariat
-Schulamt
+Volksschulamt
 Amt für Pädagogisch-therapeutische Dienste
 Amt für Mittel- und Hochschulen
 Amt für Berufsbildung und Berufsberatung
 Kulturamt
 Sportamt
-Gymnasium
 
 Kanton Appenzell Innerrhoden
+h)
 i)
 2
-
-Kastenvogtei
-Kommissionen: *
-
-a)
-b)
-c)
-d)
-e)
-f)
-g)
-h)
-3
 
 Landesschulkommission
 Herausgabekommission "Innerrhoder Schriften"
@@ -169,14 +157,29 @@ a)
 b)
 4
 
+Gymnasium
+Kastenvogtei
+
+Kommissionen: *
+
+a)
+b)
+c)
+d)
+e)
+f)
+g)
+h)
+3
+
 Freizeitgestaltung
 Erwachsenenbildung
 
 Administrativ zugewiesen:
 
-a)
+a) *
 
-Museum Appenzell
+…
 
 Art. 4 *
 1
@@ -223,7 +226,6 @@ Weitere Aufgaben:
 a) *
 
 Geschäftsleitung Versicherungskasse Appenzell Innerrhoden
-
 3
 
 172.111
@@ -238,12 +240,17 @@ Appenzeller Kantonalbank
 Art. 5 *
 1
 
-Verbindungsstelle IVSE
-Koordinationsstelle gemäss AHVG
+b) *
+c) *
+
+Verbindungsstelle Interkantonale Vereinbarung für soziale Einrichtungen (IVSE)
+Koordinationsstelle gemäss AHV-Gesetz
+Kontrollstelle Krankenversicherungsgesetz
 
 Administrativ zugeordnet:
 
 a) *
+b) *
 5
 
 Aufsichtsbehörde der Ausgleichskasse
@@ -255,8 +262,8 @@ Kommission für Gesundheitsförderung
 
 Weitere Aufgaben: *
 
-a)
-b)
+a) *
+
 4
 
 Departementssekretariat
@@ -264,7 +271,7 @@ Gesundheitsamt
 Interkantonales Labor (extern)
 Kantonsarzt
 Sozialamt
-Kindes- und Erwachsenenschutzbehörde
+Sekretariat Kindes- und Erwachsenenschutz
 
 Kommissionen:
 
@@ -277,6 +284,7 @@ f)
 3
 
 Gesundheitszentrum Appenzell
+Kindes- und Erwachsenenschutzbehörde
 
 Verbindungsdepartement für: *
 
@@ -284,7 +292,7 @@ a)
 b) *
 
 Ausgleichskassen
-Lungenliga Appenzell I.Rh.
+…
 
 Art. 6 *
 1
@@ -294,9 +302,6 @@ Justiz-, Polizei- und Militärdepartement
 Amtsstellen:
 
 a)
-b)
-c)
-d)
 4
 
 Gesundheits- und Sozialdepartement
@@ -314,18 +319,18 @@ f) *
 Kanton Appenzell Innerrhoden
 
 Departementssekretariat
-Strassenverkehrsamt
-Kantonspolizei
-Verwaltungspolizei
 
 Kanton Appenzell Innerrhoden
+b)
+c)
+d)
 e)
 f) *
 g)
 h) *
 i) *
 j)
-k)
+k) *
 l)
 2
 
@@ -342,13 +347,16 @@ a)
 b)
 4
 
+Strassenverkehrsamt
+Kantonspolizei
+Verwaltungspolizei
 Amt für Ausländerfragen
 Amt für Militär
 Zivilstandsamt
 Amt für Bevölkerungsschutz
-Eichamt
+…
 Gerichtskanzlei
-Jugendanwaltschaft
+…
 Staatsanwaltschaft
 
 Kommissionen: *
@@ -368,12 +376,18 @@ Weitere Aufgaben: *
 
 a)
 b) *
+c) *
+d) *
 
 Feuerschutzwesen
 Anlauf- und Abklärungsstelle für Einbürgerungen
+Jugendanwaltschaft
+Eichwesen
 
 Art. 7 *
 1
+
+172.111
 
 Land- und Forstwirtschaftsdepartement
 
@@ -382,52 +396,52 @@ Amtsstellen:
 a)
 b) *
 c)
-d)
+d) *
 e)
 f)
-g)
-2
-
-172.111
 
 Departementssekretariat
 …
 Landwirtschaftsamt
-Vermessungsamt
+Amt für Geoinformation
 Oberforstamt
 Meliorationsamt
+5
+
+172.111
+g)
+2
+
 Veterinäramt (extern)
 
 Kommissionen:
 
 a)
 b)
-
-Aufsichtskommission für die landwirtschaftliche Berufsbildung
-Bodenrechtskommission
-5
-
-172.111
 c)
 d)
 e)
+f) *
 3
 
+Aufsichtskommission für die landwirtschaftliche Berufsbildung
+Bodenrechtskommission
 Landwirtschaftskommission
 Kommission für Hilfen und Beiträge
 Fondskommission für die Unterstützung der Wasserversorgungen
+Ökokommission
 
 Weitere Aufgaben:
 
 a)
 b)
-c)
+c) *
 d)
 e)
 
 Landwasserversorgung
 Wildkirchli-Stiftung
-Naturschutz
+…
 Bieneninspektorat
 Sanierung der Wohnverhältnisse im Berggebiet
 
@@ -452,24 +466,8 @@ c)
 d)
 e)
 f)
+g) *
 
-Wirtschaftsförderungskommission
-Einigungsstelle
-Grenzkommission
-Schlichtungsstelle Gleichstellung von Frau und Mann
-Tripartite Kommission
-Erbschaftsbehörden
-
-Art. 9 *
-1
-
-Ratskanzlei
-
-Amtsstellen: *
-
-a)
-b)
-c)
 6
 
 Volkswirtschaftsdepartement
@@ -489,11 +487,25 @@ i)
 
 Kanton Appenzell Innerrhoden
 
-Sekretariat
-Rechtsdienst
-Weibeldienst und Materialzentrale
+Wirtschaftsförderungskommission
+Einigungsstelle
+Grenzkommission
+Schlichtungsstelle Gleichstellung von Frau und Mann
+Tripartite Kommission
+Erbschaftsbehörden
+Lenkungsgruppe Neue Regionalpolitik
 
 Kanton Appenzell Innerrhoden
+Art. 9 *
+1
+
+Ratskanzlei
+
+Amtsstellen: *
+
+a)
+b)
+c) *
 d)
 e)
 f)
@@ -501,6 +513,9 @@ f)
 
 172.111
 
+Sekretariat
+Rechtsdienst
+Weibel- und Supportdienst
 Kommunikationsstelle
 Landesarchiv
 Kantonsbibliothek
@@ -513,7 +528,7 @@ c) *
 
 Schlichtungsstelle für Mietverhältnisse
 Stiftungsrat "Landammann Dr. Albert Broger"
-Stiftungsrat "Pro Innerrhoden"
+Stiftungsrat "Pro Innerrhoden" mit Museum Appenzell
 
 Art. 10 *
 Dieser Beschluss tritt nach Annahme durch die Standeskommission in
@@ -1002,6 +1017,206 @@ aufgehoben
 
 1-2019
 
+23.06.2020
+
+01.07.2020
+
+Art. 2 Abs. 2, c)
+
+aufgehoben
+
+2020-17
+
+23.06.2020
+
+01.07.2020
+
+Art. 2 Abs. 2, i)
+
+eingefügt
+
+2020-17
+
+23.06.2020
+
+01.07.2020
+
+Art. 3 Abs. 1, b)
+
+geändert
+
+2020-17
+
+23.06.2020
+
+01.07.2020
+
+Art. 3 Abs. 4, a)
+
+aufgehoben
+
+2020-17
+
+23.06.2020
+
+01.07.2020
+
+Art. 5 Abs. 1, f)
+
+geändert
+
+2020-17
+
+23.06.2020
+
+01.07.2020
+
+Art. 5 Abs. 3, a)
+
+geändert
+
+2020-17
+
+23.06.2020
+
+01.07.2020
+
+Art. 5 Abs. 3, b)
+
+geändert
+
+2020-17
+
+23.06.2020
+
+01.07.2020
+
+Art. 5 Abs. 3, c)
+
+eingefügt
+
+2020-17
+
+23.06.2020
+
+01.07.2020
+
+Art. 5 Abs. 4, b)
+
+eingefügt
+
+2020-17
+
+23.06.2020
+
+01.07.2020
+
+Art. 5 Abs. 5, b)
+
+aufgehoben
+
+2020-17
+
+23.06.2020
+
+01.07.2020
+
+Art. 6 Abs. 1, i)
+
+aufgehoben
+
+2020-17
+
+23.06.2020
+
+01.07.2020
+
+Art. 6 Abs. 1, k)
+
+aufgehoben
+
+2020-17
+
+23.06.2020
+
+01.07.2020
+
+Art. 6 Abs. 4, c)
+
+eingefügt
+
+2020-17
+
+23.06.2020
+
+01.07.2020
+
+Art. 6 Abs. 4, d)
+
+eingefügt
+
+2020-17
+
+23.06.2020
+
+01.07.2020
+
+Art. 7 Abs. 1, d)
+
+geändert
+
+2020-17
+
+23.06.2020
+
+01.07.2020
+
+Art. 7 Abs. 2, f)
+
+eingefügt
+
+2020-17
+
+23.06.2020
+
+01.07.2020
+
+Art. 7 Abs. 3, c)
+
+aufgehoben
+
+2020-17
+
+23.06.2020
+
+01.07.2020
+
+Art. 8 Abs. 2, g)
+
+eingefügt
+
+2020-17
+
+23.06.2020
+
+01.07.2020
+
+Art. 9 Abs. 1, c)
+
+geändert
+
+2020-17
+
+23.06.2020
+
+01.07.2020
+
+Art. 9 Abs. 2, c)
+
+geändert
+
+2020-17
+
 9
 
 172.111
@@ -1139,6 +1354,26 @@ geändert
 
 -
 
+Art. 2 Abs. 2, c)
+
+23.06.2020
+
+01.07.2020
+
+aufgehoben
+
+2020-17
+
+Art. 2 Abs. 2, i)
+
+23.06.2020
+
+01.07.2020
+
+eingefügt
+
+2020-17
+
 Art. 2 Abs. 3, b)
 
 05.12.2017
@@ -1189,6 +1424,16 @@ geändert
 
 -
 
+Art. 3 Abs. 1, b)
+
+23.06.2020
+
+01.07.2020
+
+geändert
+
+2020-17
+
 Art. 3 Abs. 2
 
 05.12.2017
@@ -1198,6 +1443,16 @@ Art. 3 Abs. 2
 geändert
 
 -
+
+Art. 3 Abs. 4, a)
+
+23.06.2020
+
+01.07.2020
+
+aufgehoben
+
+2020-17
 
 Art. 4
 
@@ -1259,6 +1514,16 @@ geändert
 
 -
 
+Art. 5 Abs. 1, f)
+
+23.06.2020
+
+01.07.2020
+
+geändert
+
+2020-17
+
 Art. 5 Abs. 2, c)
 
 05.12.2017
@@ -1279,6 +1544,21 @@ geändert
 
 --
 
+10
+
+172.111
+
+Kanton Appenzell Innerrhoden
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
 Art. 5 Abs. 3
 
 18.08.2014
@@ -1289,6 +1569,36 @@ geändert
 
 -
 
+Art. 5 Abs. 3, a)
+
+23.06.2020
+
+01.07.2020
+
+geändert
+
+2020-17
+
+Art. 5 Abs. 3, b)
+
+23.06.2020
+
+01.07.2020
+
+geändert
+
+2020-17
+
+Art. 5 Abs. 3, c)
+
+23.06.2020
+
+01.07.2020
+
+eingefügt
+
+2020-17
+
 Art. 5 Abs. 4, a)
 
 05.12.2017
@@ -1298,6 +1608,16 @@ Art. 5 Abs. 4, a)
 geändert
 
 --
+
+Art. 5 Abs. 4, b)
+
+23.06.2020
+
+01.07.2020
+
+eingefügt
+
+2020-17
 
 Art. 5 Abs. 5
 
@@ -1319,6 +1639,16 @@ geändert
 
 -
 
+Art. 5 Abs. 5, b)
+
+23.06.2020
+
+01.07.2020
+
+aufgehoben
+
+2020-17
+
 Art. 6
 
 01.07.2003
@@ -1328,21 +1658,6 @@ Art. 6
 geändert
 
 -
-
-10
-
-172.111
-
-Kanton Appenzell Innerrhoden
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
 
 Art. 6
 
@@ -1384,6 +1699,26 @@ geändert
 
 -
 
+Art. 6 Abs. 1, i)
+
+23.06.2020
+
+01.07.2020
+
+aufgehoben
+
+2020-17
+
+Art. 6 Abs. 1, k)
+
+23.06.2020
+
+01.07.2020
+
+aufgehoben
+
+2020-17
+
 Art. 6 Abs. 2
 
 29.01.2013
@@ -1414,6 +1749,26 @@ eingefügt
 
 -
 
+Art. 6 Abs. 4, c)
+
+23.06.2020
+
+01.07.2020
+
+eingefügt
+
+2020-17
+
+Art. 6 Abs. 4, d)
+
+23.06.2020
+
+01.07.2020
+
+eingefügt
+
+2020-17
+
 Art. 7
 
 03.05.2011
@@ -1434,6 +1789,36 @@ aufgehoben
 
 1-2019
 
+Art. 7 Abs. 1, d)
+
+23.06.2020
+
+01.07.2020
+
+geändert
+
+2020-17
+
+Art. 7 Abs. 2, f)
+
+23.06.2020
+
+01.07.2020
+
+eingefügt
+
+2020-17
+
+Art. 7 Abs. 3, c)
+
+23.06.2020
+
+01.07.2020
+
+aufgehoben
+
+2020-17
+
 Art. 8
 
 03.05.2011
@@ -1443,6 +1828,16 @@ Art. 8
 geändert
 
 -
+
+Art. 8 Abs. 2, g)
+
+23.06.2020
+
+01.07.2020
+
+eingefügt
+
+2020-17
 
 Art. 9
 
@@ -1464,6 +1859,16 @@ geändert
 
 -
 
+Art. 9 Abs. 1, c)
+
+23.06.2020
+
+01.07.2020
+
+geändert
+
+2020-17
+
 Art. 9 Abs. 2, c)
 
 05.12.2017
@@ -1473,6 +1878,16 @@ Art. 9 Abs. 2, c)
 eingefügt
 
 -
+
+Art. 9 Abs. 2, c)
+
+23.06.2020
+
+01.07.2020
+
+geändert
+
+2020-17
 
 Art. 10
 
@@ -1485,3 +1900,9 @@ geändert
 -
 
 11
+
+172.111
+
+12
+
+Kanton Appenzell Innerrhoden
