@@ -3,53 +3,67 @@ jurisdiction: "BS"
 number: "724.500"
 title: "Verordnung über die Strassenprostitution"
 lang: "de"
-version: "2008-05-25"
-source: "https://www.lexfind.ch/tolv/186193/de"
+version: "2020-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/724.500/versions/4955/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2775"
-format: "pdf"
+format: "lexwork"
 ---
-
-Strassenprostitution: Verordnung
 
 724.500
 
 Verordnung über die Strassenprostitution
-Vom 19. Dezember 2006 (Stand 25. Mai 2008)
+
+Vom 19. Dezember 2006 (Stand 1. Juli 2020)
+
 Der Regierungsrat des Kantons Basel-Stadt,
-gestützt auf § 38 des Kantonalen Übertretungsstrafgesetzes vom 15. Juni 1978 1),
+
+gestützt auf § 10 Abs. 1 des Übertretungsstrafgesetzes (ÜStG) vom 13. Februar 2019[^1], \*
+
 beschliesst:
-§ 1
-Wer sich in erkennbarer Bereitschaft zur Prostitution ausserhalb der von den Behörden bezeichneten
-geeigneten Örtlichkeiten aufhält und dadurch eine unzumutbare Belästigung der Anwohnerinnen und
-Anwohner verursacht, macht sich nach § 38 des Kantonalen Übertretungsstrafgesetzes vom 15. Juni
-1978 strafbar.
-2
-Die Übertretungsstrafen sind Geldbusse oder Haft; diese können miteinander verbunden werden.
-1
 
-§ 2
-Als geeignete Örtlichkeiten im Sinne der vorgenannten Bestimmung (sog. Toleranzzonen) werden
-festgelegt:
-1
+###### § 1 \* …
 
-Grossbasel:
-Güterbahnhof Wolf 2)
+###### § 2
+
+<sup>1</sup> Als Toleranzzonen gelten:
+
+**Grossbasel:**
+
+**Güterbahnhof Wolf**
+
 vor Dienstgebäude und Frachtgutexpedition.
-Kleinbasel:
-Webergasse / Ochsengasse / Teichgässlein
+
+**Kleinbasel:**
+
+**Webergasse / Ochsengasse / Teichgässlein**
+
 Webergasse: Teilstück Untere Rebgasse bis Ochsengasse,
+
 Ochsengasse: Teilstück Webergasse bis Teichgässlein,
-Teichgässlein: Teilstück Ochsengasse bis Untere Rebgasse.
 
-Diese Verordnung ist zu publizieren; sie wird sofort wirksam. 3) Auf den gleichen Zeitpunkt werden
-die Ausführungsvorschriften betreffend die Toleranzzonen im Sinne von § 38 des Kantonalen Übertretungsstrafgesetzes vom 18. August 2005 aufgehoben.
+Teichgässlein: Teilstück Ochsengasse bis Untere Rebgasse. \*
 
-1)
-2)
-3)
+Diese Verordnung ist zu publizieren; sie wird sofort wirksam.[^2] Auf den gleichen Zeitpunkt werden die Ausführungsvorschriften betreffend die Toleranzzonen im Sinne von § 38 des Kantonalen Übertretungsstrafgesetzes vom 18. August 2005 aufgehoben.
 
-SG 253.100.
-§ 2: Toleranzzone Güterbahnhof DB gestrichen durch RRB vom 20. 5. 2008 (wirksam seit 25. 5. 2008).
-Wirksam seit 24. 12. 2006.
+KB 23.12.2006
 
-1
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 19.12.2006 | 24.12.2006 | Erlass | Erstfassung | KB 23.12.2006 |
+| 05.05.2020 | 01.07.2020 | Ingress | geändert | KB 09.05.2020 |
+| 05.05.2020 | 01.07.2020 | § 1 | aufgehoben | KB 09.05.2020 |
+| 05.05.2020 | 01.07.2020 | § 2 Abs. 1 | geändert | KB 09.05.2020 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 19.12.2006 | 24.12.2006 | Erstfassung | KB 23.12.2006 |
+| Ingress | 05.05.2020 | 01.07.2020 | geändert | KB 09.05.2020 |
+| § 1 | 05.05.2020 | 01.07.2020 | aufgehoben | KB 09.05.2020 |
+| § 2 Abs. 1 | 05.05.2020 | 01.07.2020 | geändert | KB 09.05.2020 |
+
+[^1]: SG 253.100
+[^2]: Wirksam seit 24. 12. 2006.
