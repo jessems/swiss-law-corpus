@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "771.920"
 title: "Verordnung betreffend die Wässerungsverhältnisse am Riehenteich"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/771.920/versions/3939/show_as_json"
+version: "2020-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/771.920/versions/4958/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3347"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung betreffend die Wässerungsverhältnisse am Riehenteich[^1]
 
-Vom 30. April 1895 (Stand 1. Januar 2009)
+Vom 30. April 1895 (Stand 1. Juli 2020)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -65,7 +65,7 @@ in Ausführung des Grossratsbeschlusses vom 14. Februar 1895 betreffend die Gene
 
 ###### § 9
 
-<sup>1</sup> Zuwiderhandlungen gegen die Bestimmungen der in § 2 dieser Verordnung aufgeführten Verträge oder gegen diese Verordnung unterliegen der Bestrafung gemäss den §§ 127 und 147 des Polizeistrafgesetzes.[^6]
+<sup>1</sup> Zuwiderhandlungen gegen die Bestimmungen der in § 2 dieser Verordnung aufgeführten Verträge oder gegen diese Verordnung unterliegen der Bestrafung gemäss § 14 des Übertretungsstrafgesetzes (ÜStG) vom 13. Februar 2019. \*
 
 00.00.0000
 
@@ -77,6 +77,7 @@ in Ausführung des Grossratsbeschlusses vom 14. Februar 1895 betreffend die Gene
 | 09.12.2008 | 01.01.2009 | § 6 Abs. 2 | geändert | - |
 | 09.12.2008 | 01.01.2009 | § 7 | totalrevidiert | - |
 | 09.12.2008 | 01.01.2009 | § 8 Abs. 2 | geändert | - |
+| 05.05.2020 | 01.07.2020 | § 9 Abs. 1 | geändert | KB 09.05.2020 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -86,10 +87,10 @@ in Ausführung des Grossratsbeschlusses vom 14. Februar 1895 betreffend die Gene
 | § 6 Abs. 2 | 09.12.2008 | 01.01.2009 | geändert | - |
 | § 7 | 09.12.2008 | 01.01.2009 | totalrevidiert | - |
 | § 8 Abs. 2 | 09.12.2008 | 01.01.2009 | geändert | - |
+| § 9 Abs. 1 | 05.05.2020 | 01.07.2020 | geändert | KB 09.05.2020 |
 
 [^1]: Diese Verordnung ist nur noch soweit in Kraft, als sie nicht im Widerspruch steht zur Vereinbarung vom 30. 4. / 12. 6. 1909 betreffend Änderung der Vollzugsbestimmungen zum Staatsvertrag von 1756 mit Baden über Wasserbenützung aus der Wiese. Zu berücksichtigen ist ferner, dass die im Text erwähnte Teichkorporation nicht mehr besteht und die Aufsicht über die Teichbenützung heute durch die Industriellen Werke Basel ausgeübt wird. Dadurch sind insbesondere § 3 und § 4 Abs. 2 und 3 hinfällig geworden und müssen andere Bestimmungen, in denen von der Teichkorporation und deren Organen die Rede ist, entsprechend modifiziert werden.
 [^2]: Diese Vereinbarung ist formell nie aufgehoben worden, dürfte aber heute kaum mehr von Bedeutung sein.
 [^3]: § 3: Diese Verordnung ist nur noch soweit in Kraft, als sie nicht im Widerspruch steht zur Vereinbarung vom 30. 4. / 12. 6. 1909 betreffend Änderung der Vollzugsbestimmungen zum Staatsvertrag von 1756 mit Baden über Wasserbenützung aus der Wiese. Zu berücksichtigen ist ferner, dass die im Text erwähnte Teichkorporation nicht mehr besteht und die Aufsicht über die Teichbenützung heute durch die Industriellen Werke Basel ausgeübt wird. Dadurch sind insbesondere § 3 und § 4 Abs. 2 und 3 hinfällig geworden und müssen andere Bestimmungen, in denen von der Teichkorporation und deren Organen die Rede ist, entsprechend modifiziert werden.
 [^4]: Zwei nachfolgende Absätze sind hinfällig; vgl. hiezu: Diese Verordnung ist nur noch soweit in Kraft, als sie nicht im Widerspruch steht zur Vereinbarung vom 30. 4. / 12. 6. 1909 betreffend Änderung der Vollzugsbestimmungen zum Staatsvertrag von 1756 mit Baden über Wasserbenützung aus der Wiese. Zu berücksichtigen ist ferner, dass die im Text erwähnte Teichkorporationnicht mehr besteht und die Aufsicht über die Teichbenützung heute durch die Industriellen Werke Basel ausgeübt wird. Dadurch sind insbesondere § 3 und § 4 Abs. 2 und 3 hinfällig geworden und müssen andere Bestimmungen, in denen von der Teichkorporation und deren Organen die Rede ist, entsprechend modifiziert werden.
 [^5]: § 7: Die Gemeinde Riehen hat am 23. 10. 1904 eine Wässerungsordnung betreffend den Mühleteich erlassen, die aber heute hinfällig ist, da die Bewässerung der Matten und die Reinigung des Teichbettes von den Industriellen Werken Basel besorgt wird.
-[^6]: Das Polizeistrafgesetz von 1872 ist aufgehoben; siehe jetzt § 55 des Kantonalen Übertretungsstrafgesetzes vom 15. 6. 1978.
