@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "822.100"
 title: "Legge d’applicazione della legge federale sugli stupefacenti"
 lang: "it"
-version: "2020-04-01"
-source: "https://www.lexfind.ch/tolv/185567/it"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/188971/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20883"
 format: "pdf"
 ---
@@ -147,8 +147,7 @@ b) l’istituzione e la gestione di servizi e centri, ambulatoriali o residenzia
 medico-psicologica, educativi, d’assistenza, di reintegrazione sociale, di formazione, di
 riqualificazione professionale e di altri interventi atti a favorire l’occupazione di persone con
 problemi legati all’uso di stupefacenti;
-3. Documentazione, ricerca, formazione
-del personale e sperimentazione20
+3. Documentazione, ricerca, formazione del personale e sperimentazione20
 c) la documentazione, la ricerca, la formazione del personale, la valutazione e la gestione di
 programmi sperimentali nell’ambito delle tossicomanie.
 B. Provvedimenti singoli
@@ -308,8 +307,8 @@ dei tossicomani ivi ricoverati.
 2Il Consiglio di Stato può ammettere e disciplinare la prescrizione, la consegna e la
 somministrazione di determinati stupefacenti anche per il trattamento ambulatoriale di
 tossicomani.51
-D. Istituzione e gestione di servizi e
-centri residenziali e ambulatoriali52
+D. Istituzione e gestione di servizi e centri residenziali e ambulatoriali52
+
 Art. modificato dalla L 9.3.1999; in vigore dal 1.11.1999 - BU 1999, 259.
 Nota marginale modificata dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 520.
 43 Numero dell'articolo modificato dalla L 9.3.1999; in vigore dal 1.11.1999 - BU 1999, 259.
@@ -353,7 +352,11 @@ Art. 2459 1Vengono concessi sussidi unicamente per provvedimenti riconosciuti da
 Stato ai sensi del capitolo II.
 2Il sussidiamento può essere concesso, escluse le sperimentazioni, unicamente per provvedimenti
 che soddisfano i requisiti stabiliti dalla legge e dal regolamento d’applicazione.
-3…60
+3Nell’assunzione del personale, i servizi ambulatoriali e i centri residenziali autorizzati ai sensi
+dell’art. 22 che hanno un contratto di prestazione con il Cantone, a parità di requisiti e qualifiche e
+salvaguardando gli obiettivi aziendali, danno la precedenza alle persone residenti, purché idonee a
+occupare il posto di lavoro offerto. Essi tengono in debita considerazione candidature di chi si trova
+in disoccupazione o al beneficio dell’assistenza.60
 4La sottoscrizione di un contratto di prestazione con i servizi ambulatoriali e i centri residenziali
 autorizzati ai sensi dell’art. 22 è subordinata, nella misura in cui i rapporti di impiego non sono
 disciplinati da normative di diritto pubblico, alla verifica del rispetto delle condizioni di lavoro usuali
@@ -365,10 +368,6 @@ II. Spese computabili62
 Art. 2563 64 Nei casi in cui il sussidio è concesso secondo gli art. 30, 31 e 33, il Consiglio di Stato
 stabilisce le spese computabili per il calcolo del sussidio e la base del loro accertamento.
 III. Verifica dei bilanci65
-Art. 2666 67 1Il Consiglio di Stato approva i conti preventivi degli istituti sussidiati secondo gli art. 30,
-31 e 33, ordina le opportune modifiche e dà le necessarie istruzioni di ordine contabile e statistico.
-2I conti d’esercizio ed i bilanci patrimoniali degli istituti sussidiati secondo gli art. 30, 31 e 33, devono
-essere sottoposti all’approvazione del Consiglio di Stato entro il 31 marzo di ogni anno.
 
 Art. modificato dalla L 9.3.1999; in vigore dal 1.11.1999 - BU 1999, 259.
 Norma transitoria: vedi BU 1999, 265; testo completo nota a fine legge.
@@ -378,22 +377,24 @@ Norma transitoria: vedi BU 1999, 265; testo completo nota a fine legge.
 58 Nota marginale modificata dalla L 9.3.1999; in vigore dal 1.11.1999 - BU 1999, 259.
 59 Art. modificato dalla L 9.3.1999; in vigore dal 1.11.1999 - BU 1999, 259; precedente modifica: BU 1988,
 279 e 280.
-60 Cpv. abrogato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 29.
+60 Cpv. reintrodotto dalla L 24.6.2019; in vigore dal 1.7.2020 - BU 2020, 200; precedente modifica: BU
+2009, 29.
 61 Cpv. introdotto dalla L 9.12.2019; in vigore dal 1.4.2020 - BU 2020, 102.
 62 Nota marginale modificata dalla L 9.3.1999; in vigore dal 1.11.1999 - BU 1999, 259.
 63 Art. modificato dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 262; precedente modifica: BU 1999,
 259.
 64 Entrata in vigore generalizzata dal 1.1.2006 - BU 2005, 354.
 65 Nota marginale modificata dalla L 9.3.1999; in vigore dal 1.11.1999 - BU 1999, 259.
-66 Art. modificato dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 262; precedente modifica: BU 1999,
-259.
-67 Entrata in vigore generalizzata dal 1.1.2006 - BU 2005, 354.
 53
 54
 
 6
 
 822.100
+Art. 2666 67 1Il Consiglio di Stato approva i conti preventivi degli istituti sussidiati secondo gli art. 30,
+31 e 33, ordina le opportune modifiche e dà le necessarie istruzioni di ordine contabile e statistico.
+2I conti d’esercizio ed i bilanci patrimoniali degli istituti sussidiati secondo gli art. 30, 31 e 33, devono
+essere sottoposti all’approvazione del Consiglio di Stato entro il 31 marzo di ogni anno.
 IV. Approvazione di tariffe e rette68
 Art. 2769 I servizi e i centri riconosciuti ai fini del sussidiamento e situati nel Cantone, soggiacciono
 all’obbligo dell’approvazione preventiva di tariffe e rette da parte del Consiglio di Stato.
@@ -410,14 +411,12 @@ I. Prevenzione LST art. 15a cpv. 174
 Art. 3075 Per la realizzazione di progetti di prevenzione secondo l’art. 8 lett. a), lo Stato può
 concedere un sussidio sino ad un massimo del 75% della spesa preventivata.
 II. Presa a carico LST art. 15a cpv. 2
-1. spese d’investimento di servizi
-e centri ambulatoriali e residenziali76
+1. spese d’investimento di servizi e centri ambulatoriali e residenziali76
 Art. 3177 Lo Stato può concedere sussidi fino ad un massimo del 60% della spesa preventivata
 per l’acquisto di terreni ed immobili, la costruzione, l’ampliamento, l’ammodernamento,
 l’arredamento e l’acquisto di attrezzature da parte di servizi e centri sia ambulatoriali sia residenziali
 per la presa a carico (cura e reintegrazione) di persone con problemi legati all’uso di stupefacenti.
-2. spese d’esercizio di servizi e
-centri ambulatoriali78
+2. spese d’esercizio di servizi e centri ambulatoriali78
 Art. 3279 80 1Il finanziamento delle spese di esercizio dei servizi e centri ambulatoriali è assicurato
 da tutte le entrate d’esercizio e dal contributo globale dello Stato.
 2Il contributo globale è calcolato annualmente sulla base dei compiti attribuiti mediante contratto di
@@ -426,14 +425,13 @@ di intervento cantonale.
 3Il contributo globale è fisso e rimane acquisito all’ente sussidiato. Esso viene versato a rate.
 4Il contributo globale non può superare il 75% dei costi di gestione.
 5Le spese d’esercizio di servizi e centri residenziali non vengono sussidiate.
-III. Documentazione, ricerca, formazione
-del personale e sperimentazione81
-Art. 3382 Per la documentazione, la ricerca, la formazione del personale, la valutazione e la
-gestione di programmi sperimentali nell’ambito delle tossicomanie, lo Stato concede un sussidio
-sino ad un massimo del 75% della spesa preventivata.
+III. Documentazione, ricerca, formazione del personale e sperimentazione81
 
-Nota marginale modificata dalla L 9.3.1999; in vigore dal 1.11.1999 - BU 1999, 259.
-Art. modificato dalla L 9.3.1999; in vigore dal 1.11.1999 - BU 1999, 259.
+66 Art. modificato dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 262; precedente modifica: BU 1999,
+259.
+67 Entrata in vigore generalizzata dal 1.1.2006 - BU 2005, 354.
+68 Nota marginale modificata dalla L 9.3.1999; in vigore dal 1.11.1999 - BU 1999, 259.
+69 Art. modificato dalla L 9.3.1999; in vigore dal 1.11.1999 - BU 1999, 259.
 70 Nota marginale modificata dalla L 9.3.1999; in vigore dal 1.11.1999 - BU 1999, 259.
 71 Art. modificato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 473.
 72 Nota marginale modificata dalla L 9.3.1999; in vigore dal 1.11.1999 - BU 1999, 259.
@@ -447,19 +445,18 @@ Art. modificato dalla L 9.3.1999; in vigore dal 1.11.1999 - BU 1999, 259.
 259.
 80 Entrata in vigore generalizzata dal 1.1.2006 - BU 2005, 354.
 81 Nota marginale modificata dalla L 9.3.1999; in vigore dal 1.11.1999 - BU 1999, 259.
-82 Art. modificato dalla L 9.3.1999; in vigore dal 1.11.1999 - BU 1999, 259.
-68
-69
 
 7
 
 822.100
+Art. 3382 Per la documentazione, la ricerca, la formazione del personale, la valutazione e la
+gestione di programmi sperimentali nell’ambito delle tossicomanie, lo Stato concede un sussidio
+sino ad un massimo del 75% della spesa preventivata.
 84
 
 Capitolo VI83
 Assunzione delle spese
-Assunzione delle spese di singole persone
-con problemi legati all’uso di stupefacenti
+Assunzione delle spese di singole persone con problemi legati all’uso di stupefacenti
 a) Principio85
 Art. 3486 1Le domande tese alla garanzia di pagamento e/o all’assunzione da parte dello Stato
 delle spese di presa a carico derivanti dalla cura, dal trattamento e/o dal collocamento di persone
@@ -498,12 +495,9 @@ legge sui sussidi cantonali concernenti la restituzione di sussidi e la relativa
 Capitolo VII91
 Disposizioni penali e di polizia
 A. Reati LST art. 28 cpv. 192
-Art. 3793 1Tutti i reati previsti agli art. da 19 a 28 LST sono perseguiti dall’Autorità giudiziaria.
-2L’Autorità giudiziaria competente ordina parimenti i provvedimenti di cura e di reintegrazione ritenuti
-necessari. Nei casi previsti dall’art. 19a cpv. 3 LST, designa il medico responsabile del trattamento
-o dell’assistenza prescritti.
+Art. modificato dalla L 9.3.1999; in vigore dal 1.11.1999 - BU 1999, 259.
 Titolo del capitolo modificato dalla L 9.3.1999; in vigore dal 1.11.1999 - BU 1999, 259.
-Norma transitoria degli articoli del capitolo VI; vedi BU 1999, 265; testo completo nota a fine legge.
+84 Norma transitoria degli articoli del capitolo VI; vedi BU 1999, 265; testo completo nota a fine legge.
 85 Nota marginale modificata dalla L 9.3.1999; in vigore dal 1.11.1999 - BU 1999, 259.
 86 Art. modificato dalla L 9.3.1999; in vigore dal 1.11.1999 - BU 1999, 259.
 87 Nota marginale modificata dalla L 9.3.1999; in vigore dal 1.11.1999 - BU 1999, 259.
@@ -512,13 +506,16 @@ Norma transitoria degli articoli del capitolo VI; vedi BU 1999, 265; testo compl
 90 Art. modificato dalla L 9.3.1999; in vigore dal 1.11.1999 - BU 1999, 259.
 91 Numero del capitolo modificato dalla L 9.3.1999; in vigore dal 1.11.1999 - BU 1999, 259.
 92 Nota marginale modificata dalla L 9.3.1999; in vigore dal 1.11.1999 - BU 1999, 259.
-93 Art. modificato dalla L 9.3.1999; in vigore dal 1.11.1999 - BU 1999, 259.
+82
 83
-84
 
 8
 
 822.100
+Art. 3793 1Tutti i reati previsti agli art. da 19 a 28 LST sono perseguiti dall’Autorità giudiziaria.
+2L’Autorità giudiziaria competente ordina parimenti i provvedimenti di cura e di reintegrazione ritenuti
+necessari. Nei casi previsti dall’art. 19a cpv. 3 LST, designa il medico responsabile del trattamento
+o dell’assistenza prescritti.
 B. Altre contravvenzioni94
 Art. 3895 Le contravvenzioni a questa legge ed alle sue disposizioni esecutive, che non siano
 perseguibili in base all’articolo precedente oppure in base all’art. 21 della legge sui sussidi cantonali,
@@ -553,11 +550,10 @@ Procedura
 Autorità di ricorso
 Art. 43105 1Contro le decisioni del Dipartimento è dato ricorso al Consiglio di Stato, le cui decisioni
 sono impugnabili davanti al Tribunale cantonale amministrativo.
-2La procedura è quella prevista dalla legge sulla procedura amministrativa del 24 settembre 2013.106
-Capitolo IX107
-Norme transitorie e finali
-Nota marginale modificata dalla L 9.3.1999; in vigore dal 1.11.1999 - BU 1999, 259.
+
 Art. modificato dalla L 9.3.1999; in vigore dal 1.11.1999 - BU 1999, 259.
+Nota marginale modificata dalla L 9.3.1999; in vigore dal 1.11.1999 - BU 1999, 259.
+95 Art. modificato dalla L 9.3.1999; in vigore dal 1.11.1999 - BU 1999, 259.
 96 Nota marginale modificata dalla L 9.3.1999; in vigore dal 1.11.1999 - BU 1999, 259.
 97 Numero dell'articolo modificato dalla L 9.3.1999; in vigore dal 1.11.1999 - BU 1999, 259.
 98 Nota marginale modificata dalla L 9.3.1999; in vigore dal 1.11.1999 - BU 1999, 259.
@@ -571,14 +567,16 @@ modifica: BU 1999, 259.
 104 Numero del capitolo modificato dalla L 9.3.1999; in vigore dal 1.11.1999 - BU 1999, 259.
 105 Cpv. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 29; precedente modifica: BU
 1999, 259.
-106 Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 481.
-107 Capitolo introdotto dalla L 9.3.1999; in vigore dal 1.11.1999 - BU 1999, 259.
+93
 94
-95
 
 9
 
 822.100
+2La procedura è quella prevista dalla legge sulla procedura amministrativa del 24 settembre 2013.106
+
+Capitolo IX107
+Norme transitorie e finali
 Norme abrogative
 Art. 44108 Sono abrogate le disposizioni seguenti:
 a) l’art. 83 della legge sanitaria 18 novembre 1954;
@@ -599,11 +597,13 @@ dall’entrata in vigore della presente modifica.
 della presente modifica.
 Pubblicata nel BU 1978, 143.
 
-Numero dell'articolo modificato dalla L 9.3.1999; in vigore dal 1.11.1999 - BU 1999, 259.
-Numero dell'articolo modificato dalla L 9.3.1999; in vigore dal 1.11.1999 - BU 1999, 259.
+Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 481.
+Capitolo introdotto dalla L 9.3.1999; in vigore dal 1.11.1999 - BU 1999, 259.
+108 Numero dell'articolo modificato dalla L 9.3.1999; in vigore dal 1.11.1999 - BU 1999, 259.
+109 Numero dell'articolo modificato dalla L 9.3.1999; in vigore dal 1.11.1999 - BU 1999, 259.
 110 Approvazione federale: 2.6.1978 - BU 1978, 152.
 111 Entrata in vigore: 1.10.1978 - BU 1978, 152.
-108
-109
+106
+107
 
 10
