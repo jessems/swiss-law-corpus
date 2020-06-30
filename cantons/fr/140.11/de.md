@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "140.11"
 title: "Ausführungsreglement zum Gesetz über die Gemeinden"
 lang: "de"
-version: "2019-07-01"
-source: "https://www.lexfind.ch/tolv/22187/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/188925/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5057"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 140.11
 Ausführungsreglement zum Gesetz über die Gemeinden
 (ARGG)
-vom 28.12.1981 (Fassung in Kraft getreten am 01.07.2019)
+vom 28.12.1981 (Fassung in Kraft getreten am 01.07.2020)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 25. September 1980 über die Gemeinden (GG);
@@ -1427,6 +1427,22 @@ Art. 77
 
 ... (gegenstandslos gewordenes Übergangsrecht)
 
+Art. 77a
+
+Umsetzung des neuen Rechts über den Finanzhaushalt der
+Gemeinden
+1
+Die Gemeinden, die Gemeindeanstalten mit Rechtspersönlichkeit, die
+Gemeindeverbände, die Agglomerationen und die Bürgergemeinden (die
+gemeinderechtlichen Körperschaften) können wählen, ob sie das neue Recht
+nach dem Gesetz vom 22. März 2018 über den Finanzhaushalt der Gemeinden (GFHG) und der dazugehörigen Verordnung vom 14. Oktober 2019
+(GFHV) auf 2021 oder auf 2022 umsetzen wollen.
+2
+Die gemeinderechtlichen Körperschaften, die sich für eine Umsetzung auf
+2021 entscheiden, erarbeiten und verabschieden ihr Budget 2021 gemäss den
+Regeln, die nach neuem Recht gelten, und geben sich ihr eigenes Finanzreglement, sodass dieses am 1. Januar 2021 in Kraft treten kann.
+3
+Die gemeinderechtlichen Körperschaften teilen dem Amt ihre Wahl bis spätestens am 30. September 2020 mit.
 8 Schlussbestimmungen
 Art. 78
 Änderung des allgemeinen Reglementes für die Primarschulen
@@ -1441,9 +1457,15 @@ Handelspolizei
 
 Die Vollziehungsverordnung vom 17. Februar 1959 zum Gesetz über die
 Handelspolizei wird wie folgt geändert:
-...
 1
 
+30
+
+140.11
+
+Gemeinden – R
+
+...
 Art. 80
 
 Änderung der Ausführungsverordnung zum Gesetz über die
@@ -1458,13 +1480,6 @@ Art. 81
 Die Ausführungsverordnung vom 15. Februar 1965 zum Baugesetz wird
 wie folgt geändert:
 ...
-
-30
-
-140.11
-
-Gemeinden – R
-
 Art. 82
 
 Änderung der Verordnung betreffend die Feuerpolizei und den
@@ -1493,23 +1508,29 @@ g) der Beschluss vom 19. März 1965 betreffend die Gemeindearchive;
 h) der Beschluss vom 10. November 1967 betreffend Kompetenzabtretung
 in Sachen Regelung der Öffnung und Schliessung der Ladengeschäfte
 des Detailhandels an die Gemeinderäte;
-i)
-der Beschluss vom 13. Februar 1970 betreffend die Einführung obligatorischer Ausbildungskurse für Gemeindekassiere;
-j)
-der Beschluss vom 17. September 1971 über die Benützung der
-Gemeindekanalisationen durch Privatpersonen (Obligatorische Anschlussgebühren für Gemeinden im Genuss staatlicher Sonderhilfe);
-k) die Richtlinien vom 10. Oktober 1974 des Departementes der Gemeinden und Pfarreien für Gemeinde- und Pfarreiräte;
-l)
-der Beschluss vom 15. März 1976 betreffend das Verfahren im Falle
-von Uneinigkeit zwischen den Gemeinden bezüglich der Gemeindegrenzregulierungen, die wegen höherem öffentlichen Interesse oder
-zum Zwecke der Katasterbereinigung notwendig sind;
-m) der Beschluss vom 31. Oktober 1977 betreffend die Darstellung der
-Gemeindevoranschläge und der Gemeinderechnungen.
 31
 
 140.11
 
 Gemeinden – R
+
+i)
+j)
+
+k)
+l)
+
+m)
+
+der Beschluss vom 13. Februar 1970 betreffend die Einführung obligatorischer Ausbildungskurse für Gemeindekassiere;
+der Beschluss vom 17. September 1971 über die Benützung der
+Gemeindekanalisationen durch Privatpersonen (Obligatorische Anschlussgebühren für Gemeinden im Genuss staatlicher Sonderhilfe);
+die Richtlinien vom 10. Oktober 1974 des Departementes der Gemeinden und Pfarreien für Gemeinde- und Pfarreiräte;
+der Beschluss vom 15. März 1976 betreffend das Verfahren im Falle
+von Uneinigkeit zwischen den Gemeinden bezüglich der Gemeindegrenzregulierungen, die wegen höherem öffentlichen Interesse oder
+zum Zwecke der Katasterbereinigung notwendig sind;
+der Beschluss vom 31. Oktober 1977 betreffend die Darstellung der
+Gemeindevoranschläge und der Gemeinderechnungen.
 
 Art. 84
 Inkrafttreten
@@ -2113,6 +2134,7 @@ Beschluss
 04.06.2019
 04.06.2019
 04.06.2019
+16.06.2020
 
 Berührtes Element
 Art. 42c
@@ -2128,11 +2150,11 @@ Art. 69b
 Art. 73b
 Art. 74
 Art. 3
+Art. 28
 Art. 1
 Art. 1a
 Art. 1b
 Art. 5
-Art. 28
 Art. 42
 Art. 58
 Art. 9
@@ -2162,6 +2184,7 @@ Art. 64 Abs. 1
 Art. 64 Abs. 2
 Art. 64 Abs. 3
 Art. 64 Abs. 4
+Art. 77a
 
 Änderungstyp
 eingefügt
@@ -2178,9 +2201,9 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-eingefügt
 geändert
+eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -2208,6 +2231,7 @@ geändert
 geändert
 eingefügt
 aufgehoben
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -2262,6 +2286,7 @@ Inkrafttreten
 01.07.2019
 01.07.2019
 01.07.2019
+01.07.2020
 
 Quelle (ASF seit 2002)
 2010_146
@@ -2277,11 +2302,11 @@ Quelle (ASF seit 2002)
 2010_146
 2010_146
 2012_078
-2012_130
-2012_130
-2012_130
-2012_130
 2012_129
+2012_130
+2012_130
+2012_130
+2012_130
 2012_130
 2012_130
 2015_051
@@ -2304,13 +2329,14 @@ Quelle (ASF seit 2002)
 2016_067
 2016_068
 2016_068
-2016_068 (d)
+2016_068
 2016_068
 2019_043
 2019_043
 2019_043
 2019_043
 2019_043
+2020_077
 
 140.11
 
@@ -2903,6 +2929,7 @@ Art. 73i
 Art. 74
 Art. 75
 Art. 77
+Art. 77a
 Art. 84
 
 Änderungstyp
@@ -2952,6 +2979,7 @@ eingefügt
 geändert
 aufgehoben
 geändert
+eingefügt
 geändert
 
 Beschluss
@@ -3001,6 +3029,7 @@ Beschluss
 14.12.2010
 05.12.1989
 05.12.1989
+16.06.2020
 03.12.2002
 
 38
@@ -3052,11 +3081,12 @@ Inkrafttreten
 01.01.2011
 01.02.1990
 01.02.1990
+01.07.2020
 01.01.2003
 
 Quelle (ASF seit 2002)
 2006_100
-2016_068 (d)
+2016_068
 2006_100
 BL/AGS 1998 f 199 / d 199
 BL/AGS 1998 f 199 / d 199
@@ -3101,4 +3131,5 @@ BL/AGS 2001 f 508 / d 516
 2010_146
 BL/AGS 1989 f 442 / d 448
 BL/AGS 1989 f 442 / d 448
+2020_077
 2002_132

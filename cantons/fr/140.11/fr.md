@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "140.11"
 title: "Ausführungsreglement zum Gesetz über die Gemeinden"
 lang: "fr"
-version: "2019-07-01"
-source: "https://www.lexfind.ch/tolv/22187/fr"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/188925/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5057"
 format: "pdf"
 ---
 
 140.11
 Règlement d'exécution de la loi sur les communes (RELCo)
-du 28.12.1981 (version entrée en vigueur le 01.07.2019)
+du 28.12.1981 (version entrée en vigueur le 01.07.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 25 septembre 1980 sur les communes (LCo);
@@ -1397,6 +1397,24 @@ Art. 77
 
 ... (droit transitoire devenu sans objet)
 
+Art. 77a Mise en œuvre du nouveau droit sur les finances communales
+1
+Les communes, les établissements communaux personnalisés, les associations de communes, les agglomérations et les bourgeoisies (ci-après: les collectivités publiques locales) peuvent choisir de mettre en œuvre le nouveau
+droit prévu par la loi du 22 mars 2018 sur les finances communales (LFCo) et
+son ordonnance du 14 octobre 2019 (OFCo) pour l'année 2021 ou pour l'année 2022.
+2
+Les collectivités publiques locales qui choisissent une mise en œuvre pour
+l'année 2021 élaborent et adoptent leur budget 2021 conformément aux règles
+applicables au nouveau droit et se dotent de leur propre réglementation des finances de manière que celle-ci puisse entrer en vigueur le 1er janvier 2021.
+28
+
+140.11
+
+Communes – R
+
+Les collectivités publiques locales communiquent leur choix au Service jusqu'au 30 septembre 2020 au plus tard.
+3
+
 8
 
 Dispositions finales
@@ -1407,13 +1425,6 @@ Modification du règlement général des écoles primaires
 Le règlement général du 27 octobre 1942 des écoles primaires du canton de
 Fribourg est modifié comme il suit:
 ...
-
-28
-
-140.11
-
-Communes – R
-
 Art. 79
 
 Modification du règlement d'exécution de la loi sur la police du
@@ -1449,22 +1460,19 @@ Abrogation
 Sont abrogés:
 a) l'arrêté du 1er février 1865 fixant le prix de réception bourgeoisiale des
 communes du canton;
-b) l'arrêté du 7 janvier 1867 concernant la rentrée des amendes prononcées
-en faveur des communes;
-c) le règlement du 22 avril 1874 concernant le mode de procéder dans les
-assemblées communales;
-d) l'arrêté du 17 juillet 1877 sur l'administration des fonds d'école;
-e) l'arrêté d'exécution du 9 octobre 1877 déterminant les attributions et les
-devoirs du secrétaire réviseur des comptes attaché à la Direction de l'intérieur;
-f)
-l'arrêté du 13 mars 1886 concernant la prise des mulots;
-g) l'arrêté du 19 mars 1965 concernant les archives communales;
 29
 
 140.11
 
 Communes – R
 
+b)
+c)
+d)
+e)
+
+f)
+g)
 h)
 
 i)
@@ -1476,6 +1484,15 @@ l)
 
 m)
 
+l'arrêté du 7 janvier 1867 concernant la rentrée des amendes prononcées
+en faveur des communes;
+le règlement du 22 avril 1874 concernant le mode de procéder dans les
+assemblées communales;
+l'arrêté du 17 juillet 1877 sur l'administration des fonds d'école;
+l'arrêté d'exécution du 9 octobre 1877 déterminant les attributions et les
+devoirs du secrétaire réviseur des comptes attaché à la Direction de l'intérieur;
+l'arrêté du 13 mars 1886 concernant la prise des mulots;
+l'arrêté du 19 mars 1965 concernant les archives communales;
 l'arrêté du 10 novembre 1967 déléguant aux conseils communaux une
 compétence en matière de réglementation des heures d'ouverture et de
 fermeture des entreprises du commerce de détail;
@@ -2094,6 +2111,7 @@ Elément touché
 04.06.2019
 04.06.2019
 04.06.2019
+16.06.2020
 
 Art. 42a
 Art. 42b
@@ -2110,11 +2128,11 @@ Art. 69b
 Art. 73b
 Art. 74
 Art. 3
+Art. 28
 Art. 1
 Art. 1a
 Art. 1b
 Art. 5
-Art. 28
 Art. 42
 Art. 58
 Art. 9
@@ -2144,6 +2162,7 @@ Art. 64 al. 1
 Art. 64 al. 2
 Art. 64 al. 3
 Art. 64 al. 4
+Art. 77a
 
 Type de
 modification
@@ -2163,9 +2182,9 @@ modifié
 modifié
 modifié
 modifié
-introduit
-introduit
 modifié
+introduit
+introduit
 modifié
 modifié
 modifié
@@ -2193,6 +2212,7 @@ modifié
 modifié
 introduit
 abrogé
+introduit
 introduit
 introduit
 introduit
@@ -2250,6 +2270,7 @@ vigueur
 01.07.2019
 01.07.2019
 01.07.2019
+01.07.2020
 
 Source (ROF depuis 2002)
 2010_146
@@ -2267,11 +2288,11 @@ Source (ROF depuis 2002)
 2010_146
 2010_146
 2012_078
-2012_130
-2012_130
-2012_130
-2012_130
 2012_129
+2012_130
+2012_130
+2012_130
+2012_130
 2012_130
 2012_130
 2015_051
@@ -2294,13 +2315,14 @@ Source (ROF depuis 2002)
 2016_067
 2016_068
 2016_068
-2016_068 (d)
+2016_068
 2016_068
 2019_043
 2019_043
 2019_043
 2019_043
 2019_043
+2020_077
 
 140.11
 
@@ -2889,6 +2911,7 @@ Art. 73i
 Art. 74
 Art. 75
 Art. 77
+Art. 77a
 Art. 84
 
 Type de
@@ -2941,6 +2964,7 @@ introduit
 modifié
 abrogé
 modifié
+introduit
 modifié
 
 Adoption
@@ -2992,6 +3016,7 @@ Adoption
 14.12.2010
 05.12.1989
 05.12.1989
+16.06.2020
 03.12.2002
 
 36
@@ -3046,13 +3071,14 @@ vigueur
 01.01.2011
 01.02.1990
 01.02.1990
+01.07.2020
 01.01.2003
 
 Source (ROF depuis 2002)
 2006_100
 2006_100
 2006_100
-2016_068 (d)
+2016_068
 2006_100
 BL/AGS 1998 f 199 / d 199
 BL/AGS 1998 f 199 / d 199
@@ -3097,4 +3123,5 @@ BL/AGS 2001 f 508 / d 516
 2010_146
 BL/AGS 1989 f 442 / d 448
 BL/AGS 1989 f 442 / d 448
+2020_077
 2002_132
