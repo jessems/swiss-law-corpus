@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "851.1"
 title: "Sozialhilfegesetz"
 lang: "de"
-version: "2020-04-01"
-source: "https://zh.odat.ch/cc/851.1-108.html"
+version: "2020-07-01"
+source: "https://zh.odat.ch/cc/851.1-109.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23022"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -468,15 +468,22 @@ Die Fürsorgebehörde und die mit der Durchführung der öffentlichen Sozialhilf
 
 <sup>3</sup> Vorbehalten bleiben bundesrechtliche Schweigepflichten.
 
-###### § 47c[^6] Informationen unter Sozialhilfeorganen
+###### § 47c[^29] Informationen unter Sozialhilfeorganen
 
-<sup>1</sup> Die im Einzelfall betroffenen Sozialhilfeorgane informieren sich gegenseitig über Beginn, Ausmass, Art, Dauer und Ursachen gewährter wirtschaftlicher Hilfe, über Abtretungen und Auszahlungen gemäss § 19 sowie über die Realisierung von Vermögenswerten gemäss § 20.
+<sup>1</sup> Die im Einzelfall betroffenen Sozialhilfeorgane informieren sich gegenseitig über
+
+- a. Beginn, Ausmass, Art, Dauer und Ursachen gewährter wirtschaftlicher Hilfe,
+- b. Auflagen, Weisungen und Sanktionen,
+- c. Abtretungen und Auszahlungen gemäss § 19,
+- d. Realisierung von Vermögenswerten gemäss § 20.
 
 <sup>2</sup> Die Informationen müssen für die Erfüllung der gesetzlichen Aufgaben der Sozialhilfeorgane geeignet und erforderlich sein. Dazu gehören insbesondere:
 
 - a. ordentliche Übergabe von Fällen,
 - b. Klärung von Zuständigkeitsfragen,
 - c. Abklärungen über die Subsidiarität und die Rückerstattung von Sozialhilfeleistungen.
+
+<sup>3</sup> Bei einem Wegzug des Hilfesuchenden aus der bisherigen Wohn- oder Aufenthaltsgemeinde kann diese dessen Sozialhilfe-Dossier dem neu zuständigen Sozialhilfeorgan übergeben. Dieses kann im Zeitpunkt des Wegzugs bereits angeordnete Auflagen, Weisungen und Sanktionen übernehmen.
 
 ###### § 47d[^6] Datenaustausch bei der Interinstitutionellen Zusammenarbeit
 
@@ -502,19 +509,19 @@ Im Rahmen der Interinstitutionellen Zusammenarbeit sind die Sozialhilfeorgane er
 
 <sup>4</sup> Vorbehalten bleiben bundesrechtliche Schweigepflichten.
 
-# H. Strafbestimmungen[^29]
+# H. Strafbestimmungen[^30]
 
-###### § 48a[^29] Strafbestimmung
+###### § 48a[^30] Strafbestimmung
 
 <sup>1</sup> Wer für sich oder andere durch unwahre oder unvollständige Angaben, durch Verschweigen von veränderten Verhältnissen oder in anderer Weise Leistungen nach diesem Gesetz unrechtmässig erwirkt, wird mit Busse bestraft.
 
 <sup>2</sup> Die Untersuchung und Beurteilung von Widerhandlungen obliegt den Statthalterämtern.[^18]
 
-# I. Schlussbestimmungen[^30]
+# I. Schlussbestimmungen[^31]
 
 ###### § 49 Änderung bisherigen Rechts
 
-Die nachstehenden Gesetze werden wie folgt geändert: . . .[^31]
+Die nachstehenden Gesetze werden wie folgt geändert: . . .[^32]
 
 ###### § 50 Übergangsbestimmungen – a. Bisher Unterstützte
 
@@ -546,7 +553,7 @@ Gemeinden, die bisher die Armenfürsorge gemeinsam besorgt haben, regeln ihren Z
 
 <sup>1</sup> Dieses Gesetz untersteht der Volksabstimmung.
 
-<sup>2</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^32].
+<sup>2</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^33].
 
 <sup>3</sup> Auf den gleichen Zeitpunkt wird das Gesetz über die Armenfürsorge vom 23. Oktober 1927 aufgehoben.
 
@@ -584,9 +591,10 @@ Die Informationen nach §§ 47 a–47 d sowie die Auskünfte auf Ersuchen nach �
 [^26]: Fassung gemäss Finanzausgleichsgesetz vom 12. Juli 2010 (OS 66, 747; ABl 2009, 172). In Kraft seit 1. Januar 2012.
 [^27]: LS 855.2.
 [^28]: SR 851.1.
-[^29]: Eingefügt durch G vom 6. Februar 2006 (OS 62, 265). In Kraft seit 1. Januar 2008.
-[^30]: Fassung gemäss G vom 6. Februar 2006 (OS 62, 265). In Kraft seit 1. Januar 2008.
-[^31]: Text siehe OS 48, 204.
-[^32]: In Kraft seit 1. Januar 1982 (OS 48, 264).
-[^33]: Formale Anpassung der Marginalien gemäss G vom 12. Juli 2010 (OS 66, 839; ABl 2009, 1834). In Kraft seit 1. Januar 2012.
-[^34]: Aufgehoben durch G vom 3. April 2017 (OS 73, 8; ABl 2016-10-07). In Kraft seit 1. März 2018.
+[^29]: Fassung gemäss G vom 13. Januar 2020 (OS 75, 337; ABl 2019-04-12). In Kraft seit 1. Juli 2020.
+[^30]: Eingefügt durch G vom 6. Februar 2006 (OS 62, 265). In Kraft seit 1. Januar 2008.
+[^31]: Fassung gemäss G vom 6. Februar 2006 (OS 62, 265). In Kraft seit 1. Januar 2008.
+[^32]: Text siehe OS 48, 204.
+[^33]: In Kraft seit 1. Januar 1982 (OS 48, 264).
+[^34]: Formale Anpassung der Marginalien gemäss G vom 12. Juli 2010 (OS 66, 839; ABl 2009, 1834). In Kraft seit 1. Januar 2012.
+[^35]: Aufgehoben durch G vom 3. April 2017 (OS 73, 8; ABl 2016-10-07). In Kraft seit 1. März 2018.
