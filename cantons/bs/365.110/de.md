@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "365.110"
 title: "Verordnung betreffend das Halten von Hunden"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/365.110/versions/3878/show_as_json"
+version: "2020-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/365.110/versions/4946/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3623"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung betreffend das Halten von Hunden
 
 (Hundeverordnung)
 
-Vom 10. Juli 2007 (Stand 1. Juli 2016)
+Vom 10. Juli 2007 (Stand 1. Juli 2020)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -31,9 +31,9 @@ beschliesst:
 
 <sup>2</sup> Der Bereich Gesundheitsschutz[^2], Abteilung Kantonales Veterinäramt, vollzieht als zuständige Stelle die Hundegesetzgebung, übt die Aufsicht über die Hundekontrolle aus und organisiert und führt den Bezug der Hundesteuer durch.
 
-<sup>3</sup> Uniformierte Angehörige der Kantonspolizei haben das Recht, im Ordnungsbussenverfahren Bussen gegen fehlbare Hundehaltende auszusprechen und/oder gegen Fehlbare eine Überweisung mit Antrag an die Staatsanwaltschaft zu veranlassen. \*
+<sup>3</sup> … \*
 
-<sup>4</sup> Mitarbeiterinnen und Mitarbeiter der Stadtgärtnerei und der Stadtreinigung des Bau- und Verkehrsdepartementes und der Gemeindeverwaltungen von Bettingen und Riehen haben ebenfalls das Recht, in Befolgung der Vorschriften dieser Verordnung gegen Fehlbare eine Überweisung mit Antrag an die Staatsanwaltschaft zu veranlassen. \*
+<sup>4</sup> … \*
 
 ###### § 2 Pflichten der Hundehaltenden
 
@@ -183,7 +183,7 @@ beschliesst:
 
 <sup>1</sup> Wer die Hundesteuer nicht rechtzeitig entrichtet, wird vom Veterinäramt gemäss § 14b der Verordnung zum Gesetz über die Verwaltungsgebühren schriftlich gemahnt.
 
-<sup>2</sup> Wird nach der dritten Mahnung die Steuer nicht bezahlt, erfolgt eine Überweisung mit Antrag an die Staatsanwaltschaft. \*
+<sup>2</sup> Wird nach der dritten Mahnung die Steuer nicht bezahlt, erfolgt die Einleitung eines Strafverfahrens. \*
 
 <sup>3</sup> Wird nach einer rechtskräftigen Verurteilung die Steuer nicht innert 14 Tagen bezahlt, so kann das Veterinäramt ein Hundehalteverbot gegenüber der Halterin oder dem Halter eines Hundes, für dessen Haltung die Steuern nicht entrichtet wurde, aussprechen. Das Hundehalteverbot entbindet nicht von der Steuerpflicht. \*
 
@@ -300,11 +300,7 @@ beschliesst:
 
 <sup>1</sup> Das Veterinäramt erhebt für seine Tätigkeiten Gebühren. Diese werden in einer separaten Verordnung geregelt.
 
-###### § 31 Strafbestimmungen
-
-<sup>1</sup> Zuwiderhandlungen gegen das Hundegesetz und die Vorschriften dieser Verordnung werden gemäss § 89 des Übertretungsstrafgesetzes vom 15. Juni 1978 bestraft.
-
-<sup>2</sup> Das Veterinäramt ist zur Überweisung mit Antrag an die Staatsanwaltschaft ermächtigt. \*
+###### § 31 \* …
 
 ###### § 32 Übergangsbestimmung
 
@@ -332,27 +328,27 @@ KB 18.07.2007
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 10.07.2007 | 01.07.2007 | Erlass | Erstfassung | KB 18.07.2007 |
-| 09.12.2008 | 01.01.2009 | § 1 Abs. 4 | geändert | - |
 | 09.12.2008 | 01.01.2009 | § 4 Abs. 4 | geändert | - |
 | 09.12.2008 | 01.01.2009 | § 25 Abs. 2 | geändert | - |
-| 28.06.2016 | 01.07.2016 | § 1 Abs. 3 | geändert | KB 02.07.2016 |
-| 28.06.2016 | 01.07.2016 | § 1 Abs. 4 | geändert | KB 02.07.2016 |
-| 28.06.2016 | 01.07.2016 | § 13 Abs. 2 | geändert | KB 02.07.2016 |
 | 28.06.2016 | 01.07.2016 | § 13 Abs. 3 | geändert | KB 02.07.2016 |
 | 28.06.2016 | 01.07.2016 | § 31 Abs. 2 | geändert | KB 02.07.2016 |
+| 05.05.2020 | 01.07.2020 | § 1 Abs. 3 | aufgehoben | KB 09.05.2020 |
+| 05.05.2020 | 01.07.2020 | § 1 Abs. 4 | aufgehoben | KB 09.05.2020 |
+| 05.05.2020 | 01.07.2020 | § 13 Abs. 2 | geändert | KB 09.05.2020 |
+| 05.05.2020 | 01.07.2020 | § 31 | aufgehoben | KB 09.05.2020 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 10.07.2007 | 01.07.2007 | Erstfassung | KB 18.07.2007 |
-| § 1 Abs. 3 | 28.06.2016 | 01.07.2016 | geändert | KB 02.07.2016 |
-| § 1 Abs. 4 | 09.12.2008 | 01.01.2009 | geändert | - |
-| § 1 Abs. 4 | 28.06.2016 | 01.07.2016 | geändert | KB 02.07.2016 |
+| § 1 Abs. 3 | 05.05.2020 | 01.07.2020 | aufgehoben | KB 09.05.2020 |
+| § 1 Abs. 4 | 05.05.2020 | 01.07.2020 | aufgehoben | KB 09.05.2020 |
 | § 4 Abs. 4 | 09.12.2008 | 01.01.2009 | geändert | - |
-| § 13 Abs. 2 | 28.06.2016 | 01.07.2016 | geändert | KB 02.07.2016 |
+| § 13 Abs. 2 | 05.05.2020 | 01.07.2020 | geändert | KB 09.05.2020 |
 | § 13 Abs. 3 | 28.06.2016 | 01.07.2016 | geändert | KB 02.07.2016 |
 | § 25 Abs. 2 | 09.12.2008 | 01.01.2009 | geändert | - |
+| § 31 | 05.05.2020 | 01.07.2020 | aufgehoben | KB 09.05.2020 |
 | § 31 Abs. 2 | 28.06.2016 | 01.07.2016 | geändert | KB 02.07.2016 |
 
 [^1]: SG 365.100.
