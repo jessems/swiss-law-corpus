@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/416"
 title: "Ordonnance du 23 avril 2008 sur la protection des animaux (OPAn)"
 short: "OPAn"
 lang: "fr"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20200101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-416-20200101-fr-pdf-a.pdf"
+version: "2020-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20200701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-416-20200701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la protection des animaux
 455.1
 
 (OPAn)
-du 23 avril 2008 (Etat le 1er janvier 2020)
+du 23 avril 2008 (Etat le 1er juillet 2020)
 
 Le Conseil fédéral suisse,
 vu la loi du 16 décembre 2005 sur la protection des animaux (LPA)1,
@@ -244,12 +244,9 @@ Principes16
 
 corporelles et leur comportement ne soient pas gênés et que leur faculté d’adaptation
 ne soit pas sollicitée de manière excessive.17
-2 Les
-
-logements et les enclos doivent être munis de mangeoires, d’abreuvoirs,
+2 Les logements et les enclos doivent être munis de mangeoires, d’abreuvoirs,
 d’emplacements de défécation et d’urinement, de lieux de repos et de retraite couverts, de possibilités d’occupation, de dispositifs pour les soins corporels et d’aires
 climatisées adéquats.
-
 3 L’alimentation et les soins sont appropriés s’ils répondent aux besoins des animaux
 
 à la lumière de l’expérience acquise et des connaissances en physiologie, éthologie
@@ -406,6 +403,7 @@ Exigences minimales
 
 les annexes 1 à 3.
 2 Lorsque les systèmes de détention font l’objet d’une remise en état qui va au-delà
+
 du remplacement de quelques éléments de l’équipement d’étable, il faut vérifier si
 ces opérations permettent une subdivision de l’espace de sorte que les couches, les
 logettes, les aires de repos, les couloirs et les stalles et aires d’affouragement respectent les dimensions minimales fixées à l’annexe 1 pour les locaux de stabulation
@@ -600,10 +598,10 @@ Protection des animaux. O
 m.22 d’utiliser des systèmes de clôtures donnant des décharges électriques au
 moyen d’un récepteur fixé sur le corps de l’animal.
 3 L’autorité cantonale peut obliger les organisateurs de concours et de compétitions
-
 sportives à procéder à des contrôles antidopage sur les animaux ou à demander de
 tels contrôles à la fédération sportive nationale. Les frais sont à la charge de
 l’organisateur.
+
 Art. 17
 
 Pratiques interdites sur les bovins
@@ -1012,8 +1010,8 @@ propre à l’espèce qui rendrait très difficile, voire impossible la vie avec
 congénères.
 
 4 Le détenteur d’animaux doit prendre les mesures que l’on peut raisonnablement
-
 exiger de lui afin d’empêcher une reproduction excessive de ses animaux.
+
 Art. 26
 
 Méthodes de reproduction
@@ -1032,9 +1030,7 @@ Utilisation de méthodes de reproduction artificielle
 
 diplôme de vétérinaire ou du certificat de capacité de technicien-inséminateur délivré par l’OSAV51 en vertu de l’art. 51, al. 1, let. c, de l’ordonnance du 27 juin 1995
 sur les épizooties (OFE)52.
-2 Quiconque pratique l’insémination artificielle uniquement dans sa propre exploita-
-
-tion doit disposer du certificat de capacité prévu à l’art. 51, al. 1, let. a, OFE pour les
+2 Quiconque pratique l’insémination artificielle uniquement dans sa propre exploitation doit disposer du certificat de capacité prévu à l’art. 51, al. 1, let. a, OFE pour les
 personnes qui inséminent des animaux de leur propre exploitation.
 3 Les personnes qui utilisent des méthodes de reproduction artificielle dans l’élevage
 
@@ -1088,7 +1084,6 @@ d’animaux de compagnie, de chiens utilitaires ou d’animaux
 sauvages
 
 1 Quiconque élève des animaux de compagnie, des chiens utilitaires ou des animaux
-
 sauvages à titre professionnel doit tenir un registre d’élevage.
 2 Le registre d’élevage doit contenir les informations suivantes:
 
@@ -1199,7 +1194,6 @@ Conditions posées aux personnes qui détiennent des animaux
 domestiques ou qui en assument la garde
 
 1 Quiconque assume la garde de plus de 10 unités de gros bétail de rente doit avoir
-
 suivi une des formations agricoles définies à l’art. 194.
 
 16
@@ -1293,7 +1287,6 @@ les aires de repos et de retraite et dans les pondoirs si les animaux peuvent se
 en permanence sur un autre emplacement suffisamment éclairé. L’intensité de
 l’éclairage pour la volaille domestique est fixée à l’art. 67.
 4 Il faut utiliser des sources de lumière artificielle adéquates supplémentaires si
-
 l’intensité lumineuse dans les locaux au 1er septembre 2008 ne peut être obtenue
 avec de la lumière du jour naturelle moyennant un investissement ou un travail
 raisonnables pour la pose de fenêtres ou de surfaces translucides.
@@ -1314,8 +1307,8 @@ Sols
 repos, ils doivent être suffisamment secs et satisfaire aux besoins de chaleur des
 animaux.
 2 Les sols perforés doivent être adaptés à la taille et au poids des animaux, constituer
-
 une surface plane et leurs éléments être inamovibles.
+
 Art. 35
 
 Installations visant à influencer le comportement des animaux à
@@ -1393,9 +1386,7 @@ l’étable lors de conditions météorologiques extrêmes, ils doivent avoir ac
 abri naturel ou artificiel adéquat où ils peuvent se réfugier tous ensemble et en même
 temps, et se protéger de la pluie, du vent et d’un fort ensoleillement. Les animaux
 doivent disposer d’une place de repos suffisamment sèche.
-2 S’il n’existe pas dans la région d’estivage de protection adaptée contre les condi-
-
-tions météorologiques extrêmes, des mesures appropriées doivent être prises pour
+2 S’il n’existe pas dans la région d’estivage de protection adaptée contre les conditions météorologiques extrêmes, des mesures appropriées doivent être prises pour
 satisfaire les besoins de repos et de protection des animaux.
 3 La couverture herbeuse des prés doit être adaptée à la taille du groupe. Si ce n’est
 
@@ -1464,11 +1455,10 @@ Aire de repos
 en état de gestation avancée et des taureaux d’élevage, des buffles et des yacks doit
 être pourvue d’une litière suffisante et appropriée.
 2 L’aire de repos des autres bovins doit être recouverte d’une litière suffisante et
-
 appropriée ou d’un matériau souple et qui épouse la forme de l’animal.
 3 Les bovins âgés de plus de cinq mois destinés à l’engraissement ne doivent pas être
-
 exclusivement détenus dans des box à un seul compartiment pourvu de litière profonde. Le mode de leur détention doit garantir l’usure de leurs onglons.59
+
 Art. 40
 
 Stabulation entravée
@@ -1495,7 +1485,6 @@ Protection des animaux. O
 455.1
 
 3 Les veaux de vaches mères ou de vaches nourrices détenues à l’attache ne doivent
-
 avoir accès à leur mère ou nourrice que le temps de la tétée.
 4 Il est interdit de construire de nouvelles couches destinées à des buffles.
 5 Les yacks ne doivent pas être détenus à l’attache.
@@ -1516,8 +1505,8 @@ munies à l’avant d’un rebord ou d’une poutre.
 suffisamment grand où elles puissent se mouvoir librement. Font exception à cette
 règle les mises bas au pâturage et celles qui ont lieu de façon imprévisible.
 4 Les animaux doivent disposer d’une place suffisamment large pour la prise du
-
 fourrage de base, sauf dans les cas de formes appropriées d’affouragement à discrétion.
+
 Art. 42
 
 Possibilités de rafraîchissement pour les buffles et les yacks
@@ -1585,9 +1574,9 @@ Sols et surfaces de repos des porcheries
 repos composée de grandes surfaces formant un tout et n’ayant qu’une faible proportion de perforations pour permettre l’écoulement des liquides; l’aire de repos est
 composée de surfaces assez grandes formant un tout.
 2 La logette pour les truies ne peut comporter un sol perforé que sur la moitié de la
-
 surface du local de saillie et que sur un tiers de la surface du box d’alimentation et
 de repos.
+
 Art. 48
 
 Détention
@@ -1634,12 +1623,11 @@ Box de mise bas
 ner librement. Pendant la phase de mise bas, la truie peut être enfermée si elle est
 agressive avec ses porcelets ou si elle a des problèmes au niveau des articulations.
 2 Quelques jours avant la mise bas, on mettra suffisamment de paille longue ou de
-
 matériel approprié dans le box pour que la truie puisse construire un nid. On lui
 fournira suffisamment de litière durant la période d’allaitement.
 3 Dans l’aire de repos des porcelets, il doit régner un microclimat qui tienne compte
-
 de leurs besoins en termes de température.
+
 Art. 51
 
 Cages pour porcelets
@@ -1711,9 +1699,7 @@ Le pâturage à l’attache n’est pas considéré comme une sortie.
 
 l’attache, sauf dans les chèvreries des régions d’estivage utilisées uniquement de
 manière saisonnière.
-3 Les chèvres doivent disposer d’une aire de repos recouverte d’une litière appro-
-
-priée et suffisante. Les niches de repos surélevées ne doivent pas être pourvues de
+3 Les chèvres doivent disposer d’une aire de repos recouverte d’une litière appropriée et suffisante. Les niches de repos surélevées ne doivent pas être pourvues de
 litière.
 4 Les chèvres détenues individuellement doivent avoir un contact visuel avec des
 
@@ -1776,7 +1762,6 @@ Alimentation
 
 1 Les lamas et les alpagas doivent avoir accès à de l’eau en permanence.
 2 Les lamas et les alpagas doivent avoir accès en permanence à du fourrage grossier
-
 ou à un pré.
 
 Section 7
@@ -1800,7 +1785,6 @@ appropriée, propre et sèche.
 
 équidé. Dans des cas justifiés, les autorités cantonales peuvent délivrer une dérogation temporaire pour continuer à détenir seul un équidé âgé.
 4 Après leur sevrage et jusqu’à l’âge de 30 mois ou jusqu’au début de leur utilisation
-
 régulière, les équidés doivent être détenus en groupes.63
 5 Si des équidés sont détenus en groupes, des aménagements leur permettant de
 
@@ -1843,7 +1827,6 @@ Mouvement
 
 L’utilisation ou la sortie de l’équidé sont également considérées comme du mouvement.
 2 L’aire de sortie doit avoir les dimensions minimales fixées à l’annexe 1, tableau 7,
-
 ch. 3. Il faut, dans la mesure du possible, mettre à la disposition des équidés les
 surfaces de sortie recommandées figurant à l’annexe 1, tableau 7, ch. 4.
 3 Lorsque les conditions météorologiques ou l’état du sol sont extrêmement défavo-
@@ -1899,9 +1882,7 @@ Art. 6367
 Interdiction du fil de fer barbelé
 
 1 Il est interdit de clôturer des enclos avec du fil de fer barbelé.
-2 L’autorité cantonale peut accorder des dérogations temporaires permettant l’utili-
-
-sation du fil de fer barbelé si les pâturages sont vastes et si le fil est doublé d’un
+2 L’autorité cantonale peut accorder des dérogations temporaires permettant l’utilisation du fil de fer barbelé si les pâturages sont vastes et si le fil est doublé d’un
 autre obstacle.
 
 Section 8
@@ -2108,7 +2089,6 @@ enclos attenant. Cette exigence ne doit pas être remplie si les chiens ont des 
 avec un être humain ou avec d’autres chiens en dehors de leur enclos dans le cours
 de la journée sur une durée totale de cinq heures au moins.72
 3 Les contacts des chiens utilitaires avec les êtres humains et d’autres congénères
-
 doivent être adaptés à l’utilisation qui est faite des chiens.
 4 Les chiots ne doivent pas être séparés de leur mère ou de leur nourrice avant l’âge
 
@@ -2142,10 +2122,10 @@ mouvoir librement sans être tenus en laisse.
 les jours dans un enclos. Le séjour au chenil et la détention du chien attaché à une
 chaîne courante ne sont pas considérés comme des sorties.
 3 Les chiens détenus à l’attache doivent pouvoir se mouvoir librement la journée
-
 durant au moins cinq heures. Le reste du temps, attachés à une chaîne courante, ils
 doivent pouvoir se mouvoir dans un espace d’au moins 20 m2. Il est interdit de les
 attacher avec un collier étrangleur.
+
 Art. 72
 
 Logement, sols
@@ -2156,8 +2136,11 @@ repos appropriée. Cette règle ne s’applique pas aux chiens de protection des
 2 Les chiens doivent disposer d’une couche en matériau approprié.
 3 Les chiens ne doivent pas être détenus sur des sols perforés.
 4 En cas de détention en box ou en chenil, les enclos doivent satisfaire aux exigences
+
 de l’annexe 1, tableau 10.73
-4bis En cas de détention en box ou en chenil, chaque chien doit disposer d’une surface de repos surélevée et d’un abri où il peut se retirer. Dans des cas fondés, notamment si le chien est malade ou âgé, cet abri peut être omis.74
+4bis En cas de détention en box ou en chenil, chaque chien doit disposer d’une sur-
+
+face de repos surélevée et d’un abri où il peut se retirer. Dans des cas fondés, notamment si le chien est malade ou âgé, cet abri peut être omis.74
 5 Les chenils et les box adjacents doivent être munis d’écrans appropriés.
 
 Art. 73
@@ -2229,8 +2212,8 @@ les chiens qui sont utilisés ou destinés à être utilisés par des entreprise
 sécurité privées reconnues selon le droit cantonal.
 
 2 La personne responsable de la formation au travail de défense doit en tout temps
-
 pouvoir apporter la preuve que:
+
 a.
 
 les chiens sont correctement identifiés et enregistrés;
@@ -2253,10 +2236,8 @@ ne peut être dispensée que par des organisations reconnues à cet effet par l�
 La formation ne peut être donnée que sous la surveillance et en présence d’auxiliaires formés. Le règlement de formation et d’examen doit être approuvé par
 l’OSAV.
 5 Le détenteur du chien doit communiquer au service compétent visé à l’art. 16,
-
 al. 1, OFE77 le début de la formation au travail de défense.78
 6 Le service compétent saisit le début de la formation au travail de défense dans la
-
 banque de données visée à l’art. 30, al. 2, LFE79.80
 
 75
@@ -2373,9 +2354,9 @@ gréables pour le chien. Elle vérifie que la personne a les capacités requises
 avoir entendu les cantons, le Département fédéral de l’intérieur (DFI) fixe le contenu
 et la forme de la formation et de l’examen.82
 4 Celui qui utilise des appareils soumis à autorisation doit en documenter chaque
-
 utilisation. Cette personne adresse, à l’autorité cantonale, à la fin de chaque année
 civile, une liste des utilisations de ces appareils qui mentionne:
+
 a.
 
 la date de chaque utilisation;
@@ -2484,9 +2465,7 @@ Vérification des faits et mesures
 
 s’assurer le concours d’experts à cette fin.
 2 …87
-3 S’il apparaît, lors de la vérification des faits, que le chien présente un comporte-
-
-ment attirant l’attention, notamment un comportement d’agression supérieur à la
+3 S’il apparaît, lors de la vérification des faits, que le chien présente un comportement attirant l’attention, notamment un comportement d’agression supérieur à la
 norme, le service cantonal compétent ordonne les mesures nécessaires.
 4 Le service cantonal compétent saisit les annonces et les mesures ordonnées dans le
 
@@ -2499,6 +2478,7 @@ Chats domestiques
 
 Art. 8090
 1 Les chats détenus individuellement doivent avoir tous les jours des contacts avec
+
 des êtres humains ou un contact visuel avec des congénères.
 2 Les enclos doivent répondre aux exigences fixées à l’annexe 1, tableau 11.
 3 Les chats peuvent être détenus au maximum trois semaines dans les cages de
@@ -2574,6 +2554,7 @@ g.
 autres installations avec lesquelles les animaux entrent fréquemment en contact.
 
 3 Le système de stabulation doit être agréé globalement, même si les éléments qui le
+
 composent l’ont déjà été.
 4 Les
 
@@ -2594,7 +2575,6 @@ l’OSAV et joint les documents nécessaires à l’évaluation du système ou d
 examen est effectué par l’OSAV ou par un autre service qualifié. Le requérant
 supporte une partie des frais. L’OSAV lui soumet un devis et peut exiger le paiement d’une avance.
 3 Le requérant doit mettre gratuitement à la disposition de l’OSAV les systèmes de
-
 stabulation et les équipements d’étable à examiner.
 4 L’OSAV délivre l’autorisation. Il peut limiter sa durée de validité et l’assortir de
 
@@ -2613,8 +2593,8 @@ l’annexe 1, si le système de stabulation ou les équipements d’étable remp
 exigences d’une détention conforme aux besoins des animaux.
 
 6 Une autorisation peut être retirée si à la lumière de nouvelles connaissances les
-
 critères de conformité aux besoins des animaux ne sont plus remplis ou si des défauts rédhibitoires apparaissent dans la pratique.
+
 Art. 83
 
 Commission des équipements d’étable
@@ -2656,13 +2636,13 @@ Art. 85
 Conditions posées aux personnes qui détiennent des animaux
 sauvages ou qui en assument la garde
 
-1 Dans les établissements soumis à autorisation qui détiennent des animaux sau-
+1 Dans les établissements soumis à autorisation qui détiennent des animaux sauvages, la personne qui assume la garde des animaux doit être un gardien d’animaux.
+2 Dans les petits établissements ne détenant
 
-vages, la personne qui assume la garde des animaux doit être un gardien d’animaux.
-2 Dans les petits établissements ne détenant qu’un groupe d’animaux ayant des
-
+qu’un groupe d’animaux ayant des
 besoins analogues en termes de détention, la personne qui assume la garde des
 animaux doit avoir suivi la formation visée à l’art. 197.
+
 91
 92
 
@@ -2678,9 +2658,9 @@ Protection des animaux. O
 455.1
 
 3 Dans les établissements privés où le titulaire de l’autorisation assume lui-même la
-
 garde des animaux, une attestation de compétences suffit lorsque l’établissement
 détient les animaux suivants:
+
 a.
 
 furet, coati, raton laveur, wallaby de Bennet, wallaby de Parma et animaux
@@ -2987,7 +2967,6 @@ b.103 les diminutions d’effectif (date, nom et adresse de l’acquéreur ou mo
 animaux, cause de leur mort si elle est connue, mode de mise à mort et
 nombre d’animaux).
 3 Le registre des exploitations aquacoles doit être tenu conformément à l’art. 22,
-
 al. 1 et 2, OFE104.105
 
 Section 3
@@ -3118,7 +3097,6 @@ Conditions posées aux personnes qui travaillent avec des poissons et
 des décapodes marcheurs
 
 1 Tout pêcheur professionnel doit avoir suivi une des formations professionnelles
-
 prévues à l’art. 196.
 2 Quiconque
 
@@ -3171,14 +3149,12 @@ Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1e
 
 Protection de la nature, du paysage et des animaux
 
-2 Le tri des poissons de consommation, des poissons de repeuplement et des déca-
-
-podes marcheurs ainsi que l’obtention de produits de la reproduction doivent être
+2 Le tri des poissons de consommation, des poissons de repeuplement et des décapodes marcheurs ainsi que l’obtention de produits de la reproduction doivent être
 effectués par des personnes disposant des connaissances nécessaires et au moyen
 d’installations et de méthodes appropriées.
 3 Les poissons et les décapodes marcheurs doivent rester dans l’eau durant le tri, ou
-
 du moins être suffisamment humidifiés.
+
 Art. 100
 
 Capture
@@ -3187,7 +3163,6 @@ Capture
 
 gement. Les méthodes et les appareils de capture ne doivent pas causer de dommages inutiles aux animaux.
 2 Les poissons destinés à la consommation doivent être mis à mort immédiatement.
-
 Les exceptions sont réglées aux art. 3 et 5b de l’ordonnance du 24 novembre 1993
 relative à la loi fédérale sur la pêche112.
 3 Quiconque exploite des installations où sont déversés des poissons ayant atteint la
@@ -3195,7 +3170,6 @@ relative à la loi fédérale sur la pêche112.
 longueur de capture requise pour être pêchés à la ligne doit encadrer les pêcheurs et
 les informer des dispositions pertinentes de la législation sur la protection des animaux.
 4 Lorsque des poissons ayant atteint la longueur de capture requise sont déversés
-
 dans des eaux dormantes uniquement à des fins de capture ultérieure, la pêche ne
 peut débuter qu’après une période de protection d’au moins un jour.
 
@@ -3352,7 +3326,6 @@ dans les pensions et refuges pour animaux d’une capacité maximale de
 b.123 dans les autres établissements où sont pris en charge au maximum 19 animaux à titre professionnel;
 c. et d.124 ...
 3 Dans les pensions et refuges pour animaux d’une capacité maximale de 5 places ou
-
 dans les autres établissements de prise en charge professionnelle d’animaux d’une
 capacité maximale de 5 places, il suffit que la personne responsable de la prise en
 charge des animaux dispose de la formation requise pour la détention de l’espèce
@@ -3423,7 +3396,6 @@ Régime de l’autorisation
 demandes d’autorisation pour le commerce d’animaux ou la publicité au
 moyen d’animaux doivent être adressées à l’autorité cantonale selon le modèle de
 formulaire établi par l’OSAV.
-
 2 En ce qui concerne le commerce de bétail, la patente de marchand de bétail (art. 34
 
 OFE133) a valeur d’autorisation.134
@@ -3709,9 +3681,9 @@ particuliers: aux gardiens d’animaux et aux personnes qui peuvent prouver
 qu’elles ont les connaissances et les capacités requises pour prendre en
 charge correctement des animaux.
 2 L’autorité cantonale ordonne une formation additionnelle si des connaissances ou
+
 des capacités particulières sont requises en raison de la taille de l’animalerie, de
 l’espèce animale, du modèle animal ou pour d’autres raisons.142
-
 Art. 116
 
 Conditions de formation posées aux personnes qui assument la garde
@@ -3766,8 +3738,8 @@ permettre un examen de l’état de santé de tous les animaux sans les dérange
 façon excessive. Si une espèce animale ne figure pas à l’annexe 3, les exigences
 minimales des annexes 1 et 2 sont applicables.145
 4 Toute animalerie doit avoir à disposition, ou pouvoir utiliser, suffisamment de
-
 locaux et d’installations afin:
+
 a.
 
 de pouvoir isoler les animaux malades ou au statut sanitaire indéfini;
@@ -3805,11 +3777,9 @@ Manière de traiter les animaux d’expérience
 samment accoutumés aux conditions de détention locales et aux contacts avec l’être
 humain, notamment aux manipulations nécessaires à l’expérience.
 2 Les animaux d’expérience d’espèces sociables doivent être détenus en groupes
-
 avec des congénères. La détention individuelle est admise à titre exceptionnel et
 pour une durée limitée.
 3 Des espèces animales différentes ne peuvent être détenues dans le même local que
-
 si cela ne représente pas une contrainte pour elles.
 
 145
@@ -3948,9 +3918,7 @@ animaux génétiquement modifiés et des mutants présentant un phénotype inval
 La caractérisation de la contrainte doit être différenciée selon l’espèce animale, l’âge
 des animaux, les connaissances disponibles sur la lignée ou la souche et l’ampleur
 de l’utilisation prévue.
-3 Lorsque des animaux génétiquement modifiés ou des mutants présentant un phéno-
-
-type invalidant sont cédés à des tiers, un résumé de la documentation relative à la
+3 Lorsque des animaux génétiquement modifiés ou des mutants présentant un phénotype invalidant sont cédés à des tiers, un résumé de la documentation relative à la
 caractérisation de la contrainte doit être remis en même temps que l’animal.
 4 Si la caractérisation de la contrainte est lacunaire au moment de l’achat d’animaux
 
@@ -3988,7 +3956,6 @@ Obligation de notifier les lignées ou souches présentant un
 phénotype invalidant
 
 1 Si la caractérisation de la contrainte révèle qu’une lignée ou une souche produit des
-
 mutants présentant un phénotype invalidant, l’autorité cantonale doit en être informée.
 2 La notification doit comporter des informations concernant:
 
@@ -4015,7 +3982,6 @@ Décision quant à l’admissibilité des lignées ou souches présentant un
 phénotype invalidant
 
 1 Lors de l’évaluation de la contrainte admissible que peut subir une lignée ou une
-
 souche présentant un phénotype invalidant, une pesée des intérêts doit être réalisée
 entre la gravité de la contrainte et l’utilité de l’expérience en application de
 l’art. 137. Lors de cette pesée des intérêts, il faut tenir compte notamment de
@@ -4128,8 +4094,8 @@ haute école attestant des connaissances de base en anatomie, physiologie, zoolo
 éthologie, génétique, biologie moléculaire, hygiène et biostatistique, et avoir suivi
 une formation au sens de l’art. 197 sur la direction des expériences sur animaux.
 2 Pour être admis à la formation au sens de l’art. 197, il faut avoir suivi la formation
-
 d’expérimentateur et avoir trois ans d’expérience pratique en expérimentation animale.
+
 Art. 130
 
 Attributions du directeur du domaine de l’expérimentation animale
@@ -4198,7 +4164,6 @@ Conditions posées au directeur de l’expérience
 
 directeur de l’expérience est tenu de satisfaire aux exigences visées à
 l’art. 129b.155
-
 2 Quiconque
 
 entend diriger des expériences sur des animaux d’une espèce peu
@@ -4232,14 +4197,13 @@ doit avoir suivi une formation au sens de l’art. 197 sur
 l’exécution des expériences sur les animaux.156
 
 2 Quiconque entend exécuter des expériences sur des animaux d’une espèce peu
-
 utilisée ou au moyen de méthodes non standardisées doit justifier de connaissances
 spéciales pour cette espèce et ces méthodes.
 3 Le nombre d’expérimentateurs doit être fixé en fonction du nombre d’interventions
-
 à effectuer, des mesures à prendre et du temps qu’elles requièrent. L’effectif doit
 permettre une suppléance réglée, notamment pour la surveillance des animaux
 soumis à une expérience et pour les travaux de documentation prescrits.
+
 Art. 135
 
 Exécution des expériences
@@ -4279,7 +4243,6 @@ l’expérience le permet ou que les critères d’arrêt de l’expérience son
 animaux doivent être retirés de l’expérience et éventuellement mis à mort.
 
 5 Lorsque des interventions ou d’autres mesures provoquent plus que des douleurs
-
 insignifiantes, elles ne peuvent être pratiquées, si tant est que l’objectif de l’expérience le permette, que sous anesthésie locale ou générale et avec administration
 consécutive d’un analgésique adéquat.
 6 Les interventions et les mesures techniquement difficiles ne peuvent être effectuées
@@ -4368,10 +4331,9 @@ k.
 dans lesquelles sont utilisées des souches ou des lignées dont l’élevage produit plus de 80 % d’individus qui ne présentent pas les caractéristiques recherchées ou dont l’élevage n’est possible qu’au moyen d’une fécondation
 in vitro.
 
-2 Pour
-
-évaluer le caractère proportionné d’une expérience, l’OSAV définit des
+2 Pour évaluer le caractère proportionné d’une expérience, l’OSAV définit des
 catégories de contrainte en fonction de l’importance de la contrainte.
+
 Art. 137
 
 Critères d’évaluation du caractère indispensable des expériences
@@ -4469,8 +4431,8 @@ déposée au moyen du système informatique. Lorsque la situation le justifie,
 l’autorité cantonale peut accepter des demandes formulées sur papier si elles sont
 présentées selon le modèle de formulaire de l’OSAV.161
 1bis Pour chaque expérience sur animaux, la demande doit contenir les informations
-suivantes:
 
+suivantes:
 a.
 
 le titre et la problématique de l’expérience;
@@ -4515,7 +4477,6 @@ d’études sur le terrain menées dans plusieurs cantons, la demande d’autori
 être déposée auprès de l’autorité du canton où l’expérience est réalisée principalement. Cette autorité informe les autres autorités cantonales concernées et prend en
 considération leur avis.
 3 L’autorité cantonale examine la demande et décide immédiatement s’il s’agit d’une
-
 expérience sur animaux qui cause des contraintes à l’animal.
 4 L’autorité cantonale soumet les demandes d’autorisation d’expériences sur ani-
 
@@ -4572,8 +4533,8 @@ les responsabilités de l’animalerie avant, pendant et après l’expérience 
 été définies.
 
 2 Pour les expériences ne causant pas de contraintes aux animaux, les conditions
-
 d’octroi de l’autorisation sont fixées aux let. e à i.
+
 Art. 141
 
 Contenu de l’autorisation de pratiquer des expériences sur animaux
@@ -4594,7 +4555,6 @@ Protection des animaux. O
 455.1
 
 2 Elle est valable pour des expériences ou des séries d’expériences pratiquées aux
-
 fins d’apporter des réponses à un certain nombre de questions précises ou visant un
 but bien déterminé. La durée de validité de l’autorisation est limitée à trois ans.
 3 L’autorisation peut prévoir des dérogations nécessaires concernant:
@@ -4734,7 +4694,6 @@ le marquage éventuel.
 animaux génétiquement modifiés et les mutants présentant un phénotype
 invalidant doivent être inscrits séparément dans le registre des animaux par souche
 ou par lignée.
-
 3 Les relevés doivent être établis de manière compréhensible, tenus à la disposition
 
 des autorités d’exécution et conservés durant trois ans.
@@ -4919,7 +4878,6 @@ Protection des animaux. O
 2 Pour l’établissement et la publication des statistiques, l’OSAV tient compte des
 réglementations et des recommandations internationales.
 3 L’OSAV publie périodiquement un rapport en collaboration avec la Commission
-
 fédérale pour les expériences sur animaux concernant les efforts de protection des
 animaux déployés dans le domaine de l’expérimentation animale, des animaux
 d’expérience et des animaux génétiquement modifiés.
@@ -4942,10 +4900,8 @@ des spécialistes des questions de protection des animaux.
 dent. Pour le surplus, la commission se constitue elle-même et établit son règlement
 intérieur. L’OSAV en assure le secrétariat.
 3 L’OSAV peut faire appel à la commission pour toutes les questions concernant les
-
 expériences sur animaux, mais aussi pour celles qui ont trait à l’examen des décisions cantonales selon l’art. 25 LPA.
 4 La commission collabore au besoin avec la Commission fédérale d’éthique pour la
-
 biotechnologie dans le domaine non humain et fait le point avec elle, au moins une
 fois par an, sur l’état de ses travaux concernant les animaux génétiquement modifiés.
 5 Si des cantons font appel aux services de la commission, les frais leur sont facturés
@@ -4983,16 +4939,14 @@ Art. 150171
 Formation et formation continue du personnel des entreprises
 de commerce de bétail et de transport d’animaux
 
-1 Dans les entreprises de commerce de bétail et de transport d’animaux, les chauf-
-
-feurs, les personnes qui assument la garde des animaux et les personnes qui exercent
+1 Dans les entreprises de commerce de bétail et de transport d’animaux, les chauffeurs, les personnes qui assument la garde des animaux et les personnes qui exercent
 une fonction dirigeante dans le domaine du transport, tel un agent de transport ou un
 membre du comité de direction, doivent avoir suivi une formation au sens de
 l’art. 197. La formation doit être spécifique à la tâche exercée.
 2 La personne qui exerce une fonction dirigeante dans le domaine du transport
-
 professionnel d’animaux doit veiller à la formation et à la formation continue de ses
 collaborateurs.
+
 Art. 151
 
 Responsabilité des détenteurs d’animaux
@@ -5036,7 +4990,6 @@ aviser immédiatement le destinataire de l’arrivée des animaux;
 e.172 consigner par écrit la durée du trajet et la durée du transport au moment de la
 livraison des animaux à onglons et des animaux conduits à l’abattage..
 2 Le chauffeur est responsable de l’hébergement et des soins aux animaux dès leur
-
 prise en charge et jusqu’à leur livraison au destinataire.
 
 171
@@ -5149,7 +5102,6 @@ traiter avec ménagement.
 pétent ou ayant reçu des instructions suffisantes et, au besoin, être abreuvés et nourris. Le personnel doit contrôler les animaux régulièrement et veiller à leur accorder
 les pauses nécessaires.
 3 La présence du personnel chargé de s’occuper des animaux n’est pas indispensable
-
 s’il est garanti que les animaux auront, au besoin, de l’eau et des aliments à leur
 disposition tout au long du transport ou lors des haltes et qu’ils recevront des soins.
 4 Le bétail laitier en lactation doit être trait deux fois par jour.
@@ -5175,9 +5127,9 @@ plus. Si la hauteur mesurée entre le bord supérieur du pont du camion et le so
 moins de 25 cm, l’utilisation d’une rampe n’est pas obligatoire, à condition que les
 animaux puissent sortir et entrer la tête en avant.174
 1bis Les rampes ne doivent pas être trop raides ni comporter des fentes trop larges
+
 risquant de blesser les animaux.175
 1ter Les rampes doivent être munies de traverses appropriées si la pente dépasse
-
 10 degrés et pourvues de protections latérales adaptées à la taille et au poids des
 
 174
@@ -5209,6 +5161,7 @@ Traitement différencié suivant l’espèce animale
 jusqu’à l’âge de 30 mois, les équidés doivent être attachés durant le transport. Il est
 interdit de les attacher au licol à corde, au licol à nœuds ou à la bride.177
 2 Les bovins ne doivent pas être attachés par les cornes ou par la boucle nasale, ni au
+
 moyen de ficelles.
 3 Les bovins dont le poids dépasse 500 kg et qui sont transportés attachés ne doivent
 
@@ -5232,7 +5185,6 @@ qu’un chargement et un déchargement sécurisés ont été prises.
 pas été au préalable habitué au transport.
 6 Les décapodes doivent être maintenus suffisamment humides durant leur transport.
 7 Les grenouilles vivantes ne doivent pas être transportées empilées les unes sur les
-
 autres. Si l’amoncellement ne peut être évité durant le transport, les grenouilles
 arrivées à destination doivent être immédiatement sorties de leur conteneur de transport et placées dans un environnement approprié.178
 8 Lorsque
@@ -5241,7 +5193,6 @@ des animaux sont transportés pendant une expérience ou lorsque des
 animaux présentant un phénotype invalidant sont transportés, les mesures nécessaires doivent être prises pour qu’ils soient atteints le moins possible dans leur bienêtre. La durée du transport doit rester courte.
 
 9 Lors du transport d’animaux d’expérience au statut sanitaire défini, il y a lieu de
-
 prendre les dispositions nécessaires afin d’empêcher la contamination par des microorganismes ou la dissémination de ceux-ci.
 176
 
@@ -5264,8 +5215,8 @@ Manière de conduire
 
 1 La manière de conduire doit ménager les animaux.
 2 Lors de la composition des trains, les wagons doivent être manœuvrés le moins
-
 possible et sans à-coups.
+
 Art. 162179
 
 Dérogation à la durée maximale du trajet
@@ -5506,7 +5457,6 @@ Autorisation
 vers l’étranger soit de l’étranger en Suisse, doivent être titulaires d’une autorisation
 cantonale.
 2 L’autorisation est délivrée uniquement si l’entreprise établit qu’elle remplit les
-
 exigences en termes d’équipement technique des moyens de transport et de formation des collaborateurs.
 3 L’autorisation est valable cinq ans au maximum.
 4 L’entreprise de transport qui a son siège social dans un État membre de l’Union
@@ -5541,10 +5491,10 @@ Protection de la nature, du paysage et des animaux
 doit être établi pour tout transport professionnel de bovins, d’équidés, de moutons,
 de chèvres et de porcs.
 2 La personne responsable du bien-être des animaux inscrit sur le carnet de route les
-
 heures et les lieux où les animaux transportés ont été affouragés et abreuvés et où ils
 ont pu prendre du repos. Ce document doit être présenté sur demande à l’autorité
 compétente.
+
 Art. 173
 
 Équipements particuliers
@@ -5560,11 +5510,8 @@ Mesures préventives particulières en cas de transport international
 précédant la date de mise base correspondant à 10 % au moins de la durée de la
 gestation ni pendant une semaine au moins après la mise bas.
 2 Les très jeunes mammifères ne doivent pas être transportés avant la cicatrisation
-
 complète de l’ombilic.
-3 L’aptitude au transport doit être vérifiée par un vétérinaire officiel avant le char-
-
-gement des animaux pour un transport international. Cette disposition n’est pas
+3 L’aptitude au transport doit être vérifiée par un vétérinaire officiel avant le chargement des animaux pour un transport international. Cette disposition n’est pas
 applicable aux équidés avec passeport transportés pour un séjour temporaire à
 l’étranger.
 4 L’al. 1 n’est pas applicable aux échanges avec les exploitations d’estivage situées
@@ -5611,12 +5558,12 @@ animaux
 
 vertébrés et des décapodes marcheurs.186
 1bis Par compétentes, on entend les personnes qui ont eu la possibilité d’acquérir
+
 sous la direction et la surveillance d’un spécialiste les connaissances et l’expérience
 pratique nécessaires à la mise à mort d’un animal et qui mettent régulièrement à
 mort des animaux.187
-2 Le personnel de l’abattoir doit avoir suivi la formation visée à l’art. 197. La forma-
+2 Le personnel de l’abattoir doit avoir suivi la formation visée à l’art. 197. La formation doit être spécifique aux activités suivantes:
 
-tion doit être spécifique aux activités suivantes:
 a.
 
 le déchargement, l’acheminement, l’hébergement et les soins aux animaux
@@ -5630,8 +5577,8 @@ l’étourdissement et la saignée des animaux dans les abattoirs.
 
 domaine à option «production de viande», conforme à l’art. 38 LFPr188 sont dispensées de la formation visée à l’al. 2.
 4 Les personnes qui ont une formation agricole au sens de l’art. 194 sont dispensées
-
 de la formation visée à l’al. 2, let. a.
+
 Art. 177a189
 Art. 178190
 
@@ -5698,6 +5645,7 @@ Mise à mort correcte
 pour traiter l’animal avec ménagement et assurer une mise à mort instantanée. Elle
 doit surveiller le processus de mise à mort jusqu’à son terme.
 2 La méthode de mise à mort choisie doit conduire infailliblement à la mort de
+
 l’animal.
 3 L’OSAV peut fixer, après avoir consulté les autorités cantonales, les méthodes de
 
@@ -5805,8 +5753,8 @@ décapodes marcheurs:
 – destruction mécanique du cerveau.
 
 2 L’OSAV peut prévoir d’autres procédés d’étourdissement après avoir consulté les
-
 autorités cantonales.
+
 Art. 179b196
 
 Étourdissement
@@ -5845,7 +5793,6 @@ Appareils et installations d’étourdissement
 
 par jour ouvrable avant la reprise du travail pour s’assurer de leur bon fonctionnement et être nettoyés plusieurs fois par jour si nécessaire. Des appareils de remplacement doivent être prêts à être utilisés.
 2 Il faut contrôler le fonctionnement des appareils et installations d’étourdissement
-
 durant leur utilisation, en vérifiant si l’étourdissement a eu l’effet escompté, de sorte
 que les dysfonctionnements techniques pouvant provoquer un étourdissement insuffisant puissent être immédiatement constatés et corrigés.
 3 L’entretien des appareils et installations d’étourdissement, la vérification de leur
@@ -5860,9 +5807,7 @@ Saignée
 seaux sanguins du cou. Elle doit être pratiquée aussi rapidement que possible après
 l’étourdissement et tant que l’animal est dans un état d’insensibilité et
 d’inconscience.
-2 Les animaux dont l’étourdissement est obligatoire en vertu de l’art. 21 LPA doi-
-
-vent être plongés dans un état d’insensibilité et d’inconscience jusqu’au moment de
+2 Les animaux dont l’étourdissement est obligatoire en vertu de l’art. 21 LPA doivent être plongés dans un état d’insensibilité et d’inconscience jusqu’au moment de
 leur mort par saignée.
 3 Si du retard est pris lors de la saignée des animaux étourdis, l’étourdissement
 
@@ -6012,13 +5957,15 @@ l’instrument.
 limitée à des cas de nécessité absolue.
 3 Les passages doivent permettre de déplacer les animaux avec ménagement.
 4 Les systèmes de déplacement d’animaux dans les abattoirs doivent être conçus et
-
 utilisés de manière à éviter les douleurs et les blessures.
+
 Art. 183 à 187202
 
 Section 3203 Coordination des contrôles dans les abattoirs
 Art. 188
-1 Les cantons fixent les tâches et les compétences des vétérinaires officiels en matière d’exécution de la législation sur la protection des animaux dans les abattoirs.
+1 Les cantons fixent les tâches et les compétences des vétérinaires officiels en ma-
+
+tière d’exécution de la législation sur la protection des animaux dans les abattoirs.
 
 202
 203
@@ -6130,7 +6077,9 @@ Art. 191
 Mesures de formation ou de formation continue exigées
 par l’autorité cantonale209
 
-1 Si elle constate des lacunes dans la manière d’alimenter les animaux, de les prendre en charge ou de les soigner, ou toute autre infraction aux dispositions de la
+1 Si elle constate des lacunes dans la manière d’alimenter les animaux, de les pren-
+
+dre en charge ou de les soigner, ou toute autre infraction aux dispositions de la
 législation sur la protection des animaux, l’autorité cantonale peut obliger les détenteurs d’animaux, les personnes qui prennent en charge des animaux ou le personnel
 d’un établissement à suivre une formation ou une formation continue.210
 2 Si l’autorité cantonale constate des lacunes dans la manière de traiter un chien, elle
@@ -6138,7 +6087,6 @@ d’un établissement à suivre une formation ou une formation continue.210
 peut obliger le détenteur du chien à suivre des cours d’éducation canine ou à passer
 un examen de vérification des aptitudes acquises.
 3 Les coûts de la formation additionnelle sont à la charge des établissements ou des
-
 détenteurs concernés.211
 
 Section 2
@@ -6179,9 +6127,8 @@ Protection des animaux. O
 
 c.214 une formation spécifique reconnue par l’OSAV assurant la transmission de
 connaissances ou d’aptitudes spécifiques.
-2 Une formation est réputée «spécifique» lorsqu’elle fournit les connaissances néces-
+2 Une formation est réputée «spécifique» lorsqu’elle fournit les connaissances nécessaires pour assumer la garde des animaux, comprendre leurs besoins et leur comportement et savoir comment les traiter.
 
-saires pour assumer la garde des animaux, comprendre leurs besoins et leur comportement et savoir comment les traiter.
 Art. 193
 
 Attestation de formation
@@ -6366,6 +6313,7 @@ Reconnaissance des formations par l’OSAV et par l’autorité
 cantonale
 
 1 L’OSAV reconnaît les formations visées à l’art. 197 et les cours visés à l’art. 198,
+
 al. 2. Il publie la liste des formations reconnues.227
 2 Il peut confier à des organisations le contrôle de la qualité des formations et des
 
@@ -6412,17 +6360,15 @@ contenir des précisions sur l’examen.230
 
 présente ordonnance ou s’écarte considérablement de la documentation fournie à
 l’appui de la demande de reconnaissance.231
-5 Dans sa demande de renouvellement de la reconnaissance, le requérant doit en-
-
-voyer la documentation prévue à l’al. 2 et une attestation confirmant qu’il a suivi les
+5 Dans sa demande de renouvellement de la reconnaissance, le requérant doit envoyer la documentation prévue à l’al. 2 et une attestation confirmant qu’il a suivi les
 cours de formation continue prévus à l’art. 190, al. 1.232
 6 Quiconque dispense une formation au sens de l’art. 197 ou un cours au sens de
-
 l’art. 198, al. 2, peut se voir interdire par l’OSAV la délivrance de l’attestation de
 formation au sens de l’art. 193, al. 1, let. b et c, si le déroulement de la formation ou
 du cours qu’il donne contrevient à la législation sur la protection des animaux ou
 s’écarte considérablement de ce qui est prévu dans la documentation fournie à
 l’appui de la demande de reconnaissance.233
+
 Art. 200a234
 
 Reconnaissance des diplômes étrangers
@@ -6547,8 +6493,8 @@ manière de détenir les animaux et de les traiter, doit avoir lui-même suivi l
 animale concernée. La formation doit être sanctionnée par un examen. Le DFI
 établit le règlement des examens.
 2 L’OSAV reconnaît les cours pour formateurs si les exigences prévues à l’art. 197
-
 sont complétées par des connaissances sur:
+
 a.
 
 les bases didactiques et juridiques;
@@ -6827,8 +6773,9 @@ Art. 211
 
 Caution
 
-1 Les cantons peuvent exiger le versement d’une caution pour la délivrance de
+1 Les cantons peuvent exiger le versement
 
+d’une caution pour la délivrance de
 l’autorisation de détenir des animaux sauvages à titre professionnel ou de faire du
 commerce professionnel d’animaux. Le montant de la caution est fixé en fonction de
 l’espèce et du nombre d’animaux.
@@ -6847,8 +6794,8 @@ secteur vétérinaire public), en vigueur depuis le 1er janv. 2012 (RO 2011 5803
 Protection de la nature, du paysage et des animaux
 
 2 La caution peut servir à couvrir les frais qui incombent au canton en vertu de
-
 l’art. 24 LPA.
+
 Art. 212
 
 Refus et retrait d’autorisations
@@ -6911,25 +6858,15 @@ Protection des animaux. O
 
 455.1
 
-2 La fréquence et la coordination des contrôles sont régies par l’ordonnance du 16
+2 Les contrôles sont régis par l’ordonnance du 27 mai 2020 sur le plan de contrôle
 
-décembre 2016 sur le plan de contrôle national de la chaîne alimentaire et des objets
-usuels261 et par l’ordonnance du 23 octobre 2013 sur la coordination des contrôles
-dans les exploitations agricoles262.263
+national pluriannuel de la chaîne agroalimentaire et des objets usuels261.262
 3 Chaque année, le service cantonal spécialisé établit un rapport selon le modèle de
 
 l’OSAV où il présente ses activités de contrôle et les décisions qu’il a prises.
-4 Les autorités cantonales compétentes veillent à ce que les résultats des contrôles
+4 et 5 ...263
 
-officiels effectués dans les troupeaux d’animaux de rente soient saisis dans le système d’information pour les données de contrôle (Acontrol) visé aux art. 6 à 9 de
-l’ordonnance du 23 octobre 2013 sur les systèmes d’information dans le domaine de
-l’agriculture264.265
-5 Les contrôles ne peuvent être confiés à des organisations privées que dans la mesure où elles ont été accréditées conformément à la norme européenne ISO/IEC
-17020 «Critères généraux pour le fonctionnement de différents types d’organismes
-procédant à l’inspection»266 et à l’ordonnance du 17 juin 1996 sur l’accréditation et
-la désignation267.
-
-Art. 214268
+Art. 214264
 
 Établissements tenus de disposer d’une autorisation de détention des
 animaux sauvages
@@ -6943,44 +6880,11 @@ les contrôles peut être prolongé à quatre ans au maximum.
 
 nent des animaux sauvages destinés à la production de denrées alimentaires sont
 régis par l’art. 213.
-
-261
-262
-263
-
-264
-265
-
-266
-267
-268
-
-RS 817.032
-RS 910.15
-Nouvelle teneur selon l’annexe 3 ch. 2 de l’O du 16 déc. 2016 sur le plan de contrôle
-national de la chaîne alimentaire et des objets usuels, en vigueur depuis le 1er mai 2017
-(RO 2017 339).
-RS 919.117.71
-Nouvelle teneur selon l’annexe 3 ch. II 2 de l’O du 6 juin 2014 concernant les systèmes
-d’information du service vétérinaire public, en vigueur depuis le 1er juil. 2014
-(RO 2014 1691).
-Le texte de cette norme peut être obtenu contre paiement auprès de l’Association suisse
-de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
-RS 946.512
-Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3709).
-
-95
-
-455.1
-
-Protection de la nature, du paysage et des animaux
-
 Art. 215
 
 Établissements qui font du commerce d’animaux, établissements
 détenant et élevant des animaux de compagnie, refuges et pensions
-pour animaux269
+pour animaux265
 
 1 L’autorité cantonale contrôle les établissements qui font du commerce d’animaux
 
@@ -6988,13 +6892,42 @@ au moins une fois par an. Si deux contrôles consécutifs n’ont donné lieu à
 contestation, l’intervalle entre les contrôles peut être porté à trois ans au maximum.
 Les bourses d’animaux, les expositions d’animaux et les marchés aux petits animaux
 lors desquels il est fait du commerce d’animaux, de même que l’utilisation
-d’animaux à des fins publicitaires, doivent être contrôlés par sondage.270
+d’animaux à des fins publicitaires, doivent être contrôlés par sondage.266
 2 Le service cantonal spécialisé ordonne des contrôles non annoncés à un rythme
-
 bisannuel dans tous les établissements professionnels de détention et d’élevage, et
 dans les pensions et refuges pour animaux. Si deux contrôles consécutifs n’ont
 donné lieu à aucune contestation, l’intervalle des contrôles peut être prolongé à cinq
 ans au maximum.
+
+261
+262
+
+263
+
+264
+265
+266
+
+RS 817.032
+Nouvelle teneur selon l’annexe 4 ch. 2 de l’O du 27 mai 2020 sur le plan de contrôle
+national pluriannuel de la chaîne agroalimentaire et des objets usuels, en vigueur depuis le
+1er juil. 2020 (RO 2020 2441).
+Abrogés par l’annexe 4 ch. 2 de l’O du 27 mai 2020 sur le plan de contrôle national
+pluriannuel de la chaîne agroalimentaire et des objets usuels, avec effet au 1er juil. 2020
+(RO 2020 2441).
+Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3709).
+Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018
+(RO 2018 573).
+Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018
+(RO 2018 573).
+
+95
+
+455.1
+
+Protection de la nature, du paysage et des animaux
+
 Art. 216
 
 Animaleries d’expérimentation et expériences sur les animaux
@@ -7029,8 +6962,6 @@ d’animaux utilisés, le degré de technicité des expériences et les défauts
 précédemment.
 4 Les contrôles portent notamment sur:
 
-269
-
 a.
 
 la conformité du déroulement de l’expérience et le respect des dispositions
@@ -7052,17 +6983,6 @@ e.
 
 le personnel.
 
-Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018
-(RO 2018 573).
-270 Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018
-(RO 2018 573).
-
-96
-
-455.1
-
-Protection des animaux. O
-
 Art. 217
 
 Transports d’animaux
@@ -7074,6 +6994,12 @@ Art. 218
 Vérification des activités de contrôle confiées à des tiers
 
 Si le service cantonal spécialisé fait appel à des tiers privés pour effectuer les contrôles, il vérifie leurs activités par sondage.
+
+96
+
+455.1
+
+Protection des animaux. O
 
 Section 4
 
@@ -7115,7 +7041,7 @@ Dispositions transitoires et dérogatoires
 Art. 221
 
 Dispositions transitoires relatives à la modification
-du 27 juin 2001271
+du 27 juin 2001267
 
 Les établissements détenant des animaux sauvages qui existaient le 1er septembre
 2001, exception faite des enclos pour aras, cacatoès et grands iguanes, disposent
@@ -7123,17 +7049,7 @@ d’un délai transitoire expirant fin août 2011 pour adapter leurs enclos et b
 leurs dimensions sont inférieures à 90 % des dimensions minimales prescrites à
 l’annexe 2 (animaux sauvages) ou s’ils ne satisfont pas aux exigences en matière
 d’aménagement.
-
-271
-
-RO 2001 2063
-
-97
-
-455.1
 Art. 222
-
-Protection de la nature, du paysage et des animaux
 
 Dérogations
 
@@ -7143,13 +7059,25 @@ agricole ou comme détenteur d’animaux au sens de l’art. 31, al. 4, ne sont 
 de rattraper la formation à la détention d’animaux prévue à l’art. 31, al. 1 et 4.
 2 Les personnes qui peuvent établir qu’elles dirigeaient le 1er septembre 2008 un
 établissement de détention professionnel d’équidés ne sont pas tenues de présenter
-d’attestation de formation visée à l’art. 31, al. 5. 272
-3 Les exigences de formation auxquelles doivent satisfaire les directeurs d’expé-
+d’attestation de formation visée à l’art. 31, al. 5. 268
 
-riences sur animaux visés à l’art. 132, et les personnes qui effectuent des expériences
+267
+268
+
+RO 2001 2063
+Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er mars 2009
+(RO 2009 565).
+
+97
+
+455.1
+
+Protection de la nature, du paysage et des animaux
+
+3 Les exigences de formation auxquelles doivent satisfaire les directeurs d’expériences sur animaux visés à l’art. 132, et les personnes qui effectuent des expériences
 en vertu de l’art. 134 ne sont pas applicables aux personnes qui exerçaient déjà cette
 fonction avant le 1er juillet 1999.
-4 …273
+4 …269
 
 Art. 223
 
@@ -7159,12 +7087,11 @@ Dispositions transitoires concernant l’expérimentation animale
 
 1er septembre 2008.
 2 L’ancien droit reste applicable aux expériences sur animaux pour lesquelles une
-
 demande a été déposée avant le 1er juillet 2008.
 3 L’ancien droit reste applicable jusqu’au 1er septembre 2011 aux expériences sur
-
 animaux que l’autorité cantonale a déclaré non soumises à autorisation avant le
 1er septembre 2008.
+
 Art. 224
 
 Disposition transitoire concernant la dérogation à l’obligation
@@ -7177,7 +7104,7 @@ Art. 225
 Autres dispositions transitoires
 
 Les autres dispositions transitoires sont fixées à l’annexe 5.
-Art. 225a274
+Art. 225a270
 
 Dispositions transitoires de la modification du 23 octobre 2013
 
@@ -7185,21 +7112,6 @@ Dispositions transitoires de la modification du 23 octobre 2013
 
 être titulaires d’une autorisation en vertu du nouvel art. 101 à partir du 1er janvier
 2017.
-
-272
-
-Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er mars 2009
-(RO 2009 565).
-273 Abrogé par le ch. I de l’O du 23 nov. 2016, avec effet au 1er janv. 2017 (RO 2016 4871)
-274 Introduit par le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3709).
-
-98
-
-Protection des animaux. O
-
-455.1
-
 2 Doivent remplir les exigences de formation d’ici au 1er janvier 2017 les personnes
 qui:
 
@@ -7214,15 +7126,30 @@ b.
 remettent à des tiers les animaux visés à l’art. 101, let. c: selon l’art. 102,
 al. 2, let. d;
 
-c.275 assurent les soins des onglons de bovins ou des sabots d’équidés: selon l’art.
+c.271 assurent les soins des onglons de bovins ou des sabots d’équidés: selon l’art.
 102, al. 5.
+269
+270
+
+Abrogé par le ch. I de l’O du 23 nov. 2016, avec effet au 1er janv. 2017 (RO 2016 4871)
+Introduit par le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3709).
+271 Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018
+(RO 2018 573).
+
+98
+
+Protection des animaux. O
+
+455.1
+
 3 Les exploitations autorisées au moment de l’entrée en vigueur de la présente modification doivent remplir les exigences visées à l’annexe 2, tableau 2, relatives à la
 détention des autruches africaines dès le 1er janvier 2024.
 4 Les compartiments de l’espace de chargement des véhicules de transport d’ani-
 
 maux en circulation le 1er septembre 2010 devront avoir la hauteur minimale prévue
 à l’annexe 4 à partir du 1er septembre 2020.
-Art. 225b276
+Art. 225b272
 
 Dispositions transitoires de la modification du 10 janvier 2018
 
@@ -7244,20 +7171,7 @@ l’art. 200, le 31 août 2018 au plus tard.
 
 débuté avant le 28 février 2018 pourront être achevées selon l’ancien droit.
 
-275
-
-Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018
-(RO 2018 573).
-276 Introduit par le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018
-(RO 2018 573).
-
-99
-
-455.1
-
 Section 3
-
-Protection de la nature, du paysage et des animaux
 
 Entrée en vigueur
 
@@ -7269,12 +7183,17 @@ l’al. 2.
 art. 3, deuxième phrase, 5b et 5d de l’annexe 6, ch. II/4, entrent en vigueur le
 1er janvier 2009.
 
-100
+272
 
-Protection des animaux. O
+Introduit par le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018
+(RO 2018 573).
+
+99
+
+Protection de la nature, du paysage et des animaux
 
 455.1
-Annexe 1277
+Annexe 1273
 (art. 10)
 
 Exigences minimales pour la détention d’animaux domestiques
@@ -7282,16 +7201,16 @@ Remarque préliminaire
 Sauf mention contraire, les dimensions indiquées à l’annexe 1 délimitent les espaces libres de tout obstacle. Elles ne peuvent être réduites que par
 arrondissement des angles ou par des équipements d’alimentation et d’abreuvement placés dans les angles.
 
-277
+273
 
-101
+100
 
 Mise à jour selon le ch. II de l’O du 14 janv. 2009 (RO 2009 565), le ch. II al. 1 de l’O du 23 oct. 2013 (RO 2013 3709), l’erratum du 9 avr. 2015
 (RO 2015 1023) et le ch. II de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 573).
 
 455.1
 
-Protection de la nature, du paysage et des animaux
+Protection des animaux. O
 
 Tableau 1
 
@@ -7538,7 +7457,7 @@ animal
 
 789
 
-102
+101
 
 cm
 
@@ -7546,15 +7465,16 @@ cm
 
 455.1
 
-Protection des animaux. O
+Protection de la nature, du paysage et des animaux
 
 Catégorie d’animaux
+
+34
 
 Longueur de la place à la mangeoire, y cm
 compris couloir10
 Couloir derrière la rangée des logettes10 cm
 
-34
 35
 
 Veaux
@@ -7656,9 +7576,9 @@ L’aire de repos peut être réduite de 10 % au maximum, si les animaux dispose
 accès en tout temps.
 Est applicable aux places à la mangeoire nouvellement aménagées.
 
-103
+102
 
-Protection de la nature, du paysage et des animaux
+Protection des animaux. O
 
 10
 
@@ -7671,11 +7591,11 @@ d’évitement soient prévues.
 12 Est applicable aux couloirs nouvellement aménagés.
 13 Dans ces étables, une tolérance de 1 cm est autorisée dans le cas d’arceaux qui n’ont pas d’appui à l’arrière
 
-104
+103
 
 455.1
 
-Protection des animaux. O
+Protection de la nature, du paysage et des animaux
 
 Tableau 2
 
@@ -7688,12 +7608,12 @@ jusqu’à 200 kg
 1
 11
 
-105
+104
 
 Détention en groupe dans l’étable à stabulation libre
-Surface au sol en cas de détention sur sol entière1,8
-ment perforé, par animal
+Surface au sol en cas de détention sur sol entièrement perforé, par animal
 m2
+1,8
 
 200–250 kg
 
@@ -7713,7 +7633,7 @@ plus de 450 kg
 
 455.1
 
-Protection de la nature, du paysage et des animaux
+Protection des animaux. O
 
 Tableau 3
 
@@ -7959,9 +7879,9 @@ m2
 21
 22
 
-106
+105
 
-Protection des animaux. O
+Protection de la nature, du paysage et des animaux
 
 455.1
 
@@ -7986,11 +7906,11 @@ zone où elle se déplace d’une aire de repos d’un seul tenant d’au moins 
 125 cm. La largeur minimale des box de mise bas doit être de 150 cm. Dans les box plus étroits que 170 cm, aucun équipement ne doit occuper l’espace des derniers 150 cm du box.
 2
 
-107
+106
 
 455.1
 
-Protection de la nature, du paysage et des animaux
+Protection des animaux. O
 
 Tableau 4
 
@@ -8086,11 +8006,11 @@ La largeur peut être réduite de 40 % si les râteliers sont circulaires.
 La surface du box doit être de 1 m2 au moins.
 Également applicable aux brebis séparées avec leurs agneaux.
 
-108
+107
 
 455.1
 
-Protection des animaux. O
+Protection de la nature, du paysage et des animaux
 
 Tableau 5
 
@@ -8234,11 +8154,11 @@ La couche ne doit pas être perforée sur la longueur minimale exigée.
 Dont au moins 75 % d’aire de repos. Lorsque des niches surélevées sont installées, la surface peut-être comptée comme aire de repos à raison de 80 %.
 La surface du box doit être de 1 m2 au moins.
 
-109
+108
 
 455.1
 
-Protection de la nature, du paysage et des animaux
+Protection des animaux. O
 
 Tableau 6
 
@@ -8250,13 +8170,6 @@ Catégorie d’animaux
 1
 11
 12
-
-m2
-m2
-
-250
-30
-
 13
 
 Surfaces des enclos
@@ -8264,10 +8177,6 @@ Groupes comptant jusqu’à 6 animaux;
 Groupes de plus de 6 animaux, en plus: à partir du 7e au
 12e animal, par animal
 à partir du 13e animal, par animal
-
-m2
-
-10
 
 2
 21
@@ -8289,16 +8198,26 @@ m2
 
 4
 
+m2
+m2
+
+250
+30
+
+m2
+
+10
+
 Annotation du tableau 6 – Lamas et alpagas
 1
 
 La détention des descendants dans le même enclos est admise jusqu’à l’âge de 6 mois.
 
-110
+109
 
 455.1
 
-Protection des animaux. O
+Protection de la nature, du paysage et des animaux
 
 Tableau 7
 
@@ -8391,7 +8310,7 @@ m2
 21
 150
 
-111
+110
 
 162–175 cm
 
@@ -8401,8 +8320,8 @@ Hauteur du local en m dans le secteur où se tiennent les
 équidés
 Hauteur minimale
 m
-Valeurs de tolérance5
 m
+Valeurs de tolérance5
 
 1,8
 
@@ -8433,7 +8352,7 @@ m
 36
 150
 
-Protection de la nature, du paysage et des animaux
+Protection des animaux. O
 
 455.1
 
@@ -8462,11 +8381,11 @@ La surface des aires de sortie à aménagement réversible, utilisables par tous
 cinq équidés y sont détenus. Dans les écuries de groupe avec aire de sortie accessible en permanence, il est recommandé d’ajouter à compter du sixième équidé
 75 m2 par équidé supplémentaire.
 
-112
+111
 
 455.1
 
-Protection des animaux. O
+Protection de la nature, du paysage et des animaux
 
 Tableau 8
 
@@ -8601,11 +8520,11 @@ cm2
 4000
 2800
 
-113
+112
 
 455.1
 
-Protection de la nature, du paysage et des animaux
+Protection des animaux. O
 
 Catégorie d’animaux
 
@@ -8683,11 +8602,11 @@ elle doit être compartimentée.
 Les surfaces minimales indiquées aux ch. 6 et 7 sont également applicables aux jeunes qui sont détenus avec la lapine et dont l’âge est compris entre le 36e jour
 ou le 57e jour (voir annotation 1) et leur maturité sexuelle.
 
-114
+113
 
 455.1
 
-Protection des animaux. O
+Protection de la nature, du paysage et des animaux
 
 Tableau 9
 
@@ -8852,13 +8771,13 @@ cm
 115
 116
 
-115
+114
 
 21
 
 455.1
 
-Protection de la nature, du paysage et des animaux
+Protection des animaux. O
 
 Tableau 9-1
 
@@ -8874,7 +8793,7 @@ Tableau 9-1
 34
 4
 
-116
+115
 
 Catégorie d’animaux
 
@@ -8950,8 +8869,8 @@ comportant
 à 150 animaux:
 nbre (n) d’animaux/m2
 n
-plus de 150 animaux: nbre (n) d’animaux/m2
 n
+plus de 150 animaux: nbre (n) d’animaux/m2
 
 14
 15
@@ -8971,10 +8890,10 @@ surface grillagée: 3,5
 Surfaces sur lesquelles les animaux peuvent se
 déplacer, par animal7 dans les unités de détention8 comportant
 jusqu’à 20 animaux: poids total/m2
+poids total/m2
 21–40 animaux:
-poids total/m2
-poids total/m2
 41-80 animaux:
+poids total/m2
 plus de 80 animaux: poids total/m2
 
 kg
@@ -9024,7 +8943,7 @@ plus de 2 kg
 
 455.1
 
-Protection des animaux. O
+Protection de la nature, du paysage et des animaux
 
 Notes du tableau 9-1 – volaille domestique
 1
@@ -9075,7 +8994,7 @@ sans possibilité de voler librement chaque jour
 Pigeons durant la couvaison et l’élevage des jeunes
 avec possibilité de voler librement chaque jour
 
-117
+116
 
 Enclos intérieura),b)
 
@@ -9132,7 +9051,7 @@ Exigences particulières
 
 455.1
 
-Protection de la nature, du paysage et des animaux
+Protection des animaux. O
 
 Tab. 9-3
 
@@ -9192,11 +9111,11 @@ Les compartiments qui remplissent les conditions en termes de surface minimale p
 raison de 100% au plus de la surface de base à disposition sans les compartiments. Un tel compartiment vaut comme surface surélevée pour deux pigeons. Les
 cellules dont les surfaces sont plus petites ne valent que comme nid et comme surface surélevée.
 
-118
+117
 
 455.1
 
-Protection des animaux. O
+Protection de la nature, du paysage et des animaux
 
 Tableau 10
 
@@ -9284,11 +9203,11 @@ Note du tableau 10 – Chiens domestiques
 Si une chienne est détenue dans un chenil avec sa portée, elle doit disposer jusqu’au sevrage, en plus de la surface du chenil, d’un box toujours accessible d’une
 surface de 2, 4 ou 5 m2, lorsque son poids, respectivement, ne dépasse pas les 20 kg, est compris entre 20 et 45 kg ou est supérieur à 45 kg.
 
-119
+118
 
 455.1
 
-Protection de la nature, du paysage et des animaux
+Protection des animaux. O
 
 Tableau 11
 
@@ -9352,12 +9271,12 @@ Notes du tableau 11 – Chats domestiques
 Le tableau indique le nombre maximal de chats admis par unité de surface. Les jeunes animaux peuvent être détenus en plus jusqu’au sevrage.
 Le rapport entre la longueur et la largeur ne doit pas dépasser 2:1.
 
-120
+119
 
-Protection des animaux. O
+Protection de la nature, du paysage et des animaux
 
 455.1
-Annexe 2278
+Annexe 2274
 (art. 10)
 
 Exigences minimales concernant la détention d’animaux sauvages (avec ou sans autorisation)
@@ -9397,14 +9316,14 @@ F.
 L’enclos extérieur normalement requis pour une espèce donnée peut être omis si les besoins de l’espèce sont satisfaits d’une autre manière,
 p. ex. en ouvrant les fenêtres, les portes ou les toits coulissants afin de laisser pénétrer directement la lumière du soleil, pour autant que la
 
-278
+274
 
 Nouvelle teneur selon le ch. II al. 2 de l’O du 23 oct. 2013 (RO 2013 3709). Mise à jour selon l’erratum du 9 avr. 2015 (RO 2015 1023) et le ch. II de l’O du 10
 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 573).
 
-121
+120
 
-Protection de la nature, du paysage et des animaux
+Protection des animaux. O
 
 455.1
 
@@ -9449,9 +9368,9 @@ M.
 Dans les grands enclos conçus de manière à être semblables au milieu naturel, le bien-être des animaux doit être vérifié en contrôlant à une
 fréquence suffisante et régulière le fonctionnement des installations et des équipements techniques, y compris les mesures de sécurité empêchant les animaux de s’échapper, en s’assurant que les besoins en termes d’alimentation et de conditions de vie appropriées sont satisfaits et en surveillant les variations de l’effectif.
 
-122
+121
 
-Protection des animaux. O
+Protection de la nature, du paysage et des animaux
 
 455.1
 
@@ -9471,11 +9390,11 @@ Indépendamment des instructions données de cas en cas dans les tableaux, les e
 les besoins particuliers des différentes espèces animales en termes de climat et d’hygiène soient pris en considération dans la mesure qui
 convient.
 
-123
+122
 
 455.1
 
-Protection de la nature, du paysage et des animaux
+Protection des animaux. O
 
 Tableau 1
 
@@ -9732,7 +9651,7 @@ Espèces animales
 15
 16
 
-124
+123
 
 Échidnés
 Couscous, opossums, phalangers
@@ -9752,7 +9671,7 @@ Exigences particulières
 
 455.1
 
-Protection des animaux. O
+Protection de la nature, du paysage et des animaux
 
 Enclos pour mammifères
 
@@ -9773,8 +9692,8 @@ intérieur
 (n)
 
 Surfaceb) Volume
-m2
 m3
+m2
 
 Surfaceb)
 m2
@@ -10067,11 +9986,11 @@ c)e)
 2) 6) 11) 12) 14) 34)
 2) 6) 11) 14)
 
-125
+124
 
 455.1
 
-Protection de la nature, du paysage et des animaux
+Protection des animaux. O
 
 Enclos pour mammifères
 
@@ -10092,8 +10011,8 @@ intérieur
 (n)
 
 Surfaceb) Volume
-m3
 m2
+m3
 
 Surfaceb)
 m2
@@ -10256,6 +10175,32 @@ longueur
 
 2) 39) 41)
 
+40
+41
+42
+43
+44
+45
+46
+
+Cobaye/cochon d’Inde Cavia porcellus
+Hamster Mesocricetus sp.
+Souris Mus musculus
+Gerbille de Mongolie
+Rat Rattus norvegicus
+Dégu
+Chinchilla
+
+d)
+
+2
+1
+2
+5
+5
+5
+2
+
 –
 –
 –
@@ -10313,6 +10258,17 @@ longueur
 39) 41) 42) 43) 44) 45) 46)
 47)
 
+47
+48
+
+Tamias
+Écureuils terrestres, xérus, spermophiles
+
+c)
+
+1
+5
+
 –
 20
 
@@ -10336,44 +10292,8 @@ longueur
 de 80 cm
 
 39
-40
-41
-42
-43
-44
-45
-46
 
-Cobaye/cochon d’Inde Cavia porcellus
-Hamster Mesocricetus sp.
-Souris Mus musculus
-Gerbille de Mongolie
-Rat Rattus norvegicus
-Dégu
-Chinchilla
-
-d)
-
-2
-1
-2
-5
-5
-5
-2
-
-47
-48
-
-Tamias
-Écureuils terrestres, xérus, spermophiles
-
-c)
-
-1
-5
-
-126
+125
 
 d)f)g)
 d)
@@ -10383,7 +10303,7 @@ d)
 
 455.1
 
-Protection des animaux. O
+Protection de la nature, du paysage et des animaux
 
 Enclos pour mammifères
 
@@ -10404,8 +10324,8 @@ intérieur
 (n)
 
 Surfaceb) Volume
-m2
 m3
+m2
 
 Surfaceb)
 m2
@@ -10692,11 +10612,11 @@ renard polaire, renard corsac, renard véloce), octocyon, chien viverin
 
 1) 3) 6) 8) 11)
 
-127
+126
 
 455.1
 
-Protection de la nature, du paysage et des animaux
+Protection des animaux. O
 
 Enclos pour mammifères
 
@@ -10714,17 +10634,17 @@ extérieur
 
 intérieur
 
-m2
-
-m2
-
 (n)
 
 Surfaceb) Volume
-m3
 m2
+m3
 
 Surfaceb)
+m2
+
+m2
+
 m2
 
 Volume
@@ -10996,7 +10916,7 @@ Moufette
 1) 3) 6) 17) pour quelques
 espèces: 18)
 
-128
+127
 
 c)
 c)e)
@@ -11007,7 +10927,7 @@ c)e)
 
 455.1
 
-Protection des animaux. O
+Protection de la nature, du paysage et des animaux
 
 Enclos pour mammifères
 
@@ -11024,20 +10944,19 @@ Enclos intérieura)
 extérieur
 
 intérieur
+m2
 
 (n)
 
 Surfaceb) Volume
-m2
 m3
+m2
 
 Surfaceb)
 m2
 
 Volume
 m3
-
-m2
 
 m2
 
@@ -11311,11 +11230,11 @@ c)e)
 
 2) 4) 6) 11) 15) 21) 52) 53)
 
-129
+128
 
 455.1
 
-Protection de la nature, du paysage et des animaux
+Protection des animaux. O
 
 Enclos pour mammifères
 
@@ -11332,6 +11251,15 @@ Enclos intérieura)
 extérieur
 
 intérieur
+
+(n)
+
+Surfaceb) Volume
+m2
+m3
+
+Surfaceb)
+m2
 
 m2
 
@@ -11350,15 +11278,6 @@ m2
 1) 6) 11) 21) 53)
 1) 3)
 2) 8) 36)
-
-(n)
-
-Surfaceb) Volume
-m3
-m2
-
-Surfaceb)
-m2
 
 Volume
 m3
@@ -11598,11 +11517,11 @@ c)
 
 8)
 
-130
+129
 
 455.1
 
-Protection des animaux. O
+Protection de la nature, du paysage et des animaux
 
 Enclos pour mammifères
 
@@ -11644,17 +11563,22 @@ extérieur
 
 intérieur
 
+m2
+
+m2
+
+Volume
+m3
+
+Exigences particulières
+
 (n)
 
 Surfaceb) Volume
-m2
 m3
+m2
 
 Surfaceb)
-m2
-
-m2
-
 m2
 
 3
@@ -11726,11 +11650,6 @@ daim 30) 31) 52)
 8) 18) à l’exception du
 renne 27) 29) à l’exception
 du renne 30) 31) 52)
-
-Volume
-m3
-
-Exigences particulières
 
 125
 
@@ -11868,13 +11787,13 @@ Gazelles
 
 6) 8) 27) 52)
 
-131
+130
 
 c)e)
 
 455.1
 
-Protection de la nature, du paysage et des animaux
+Protection des animaux. O
 
 Enclos pour mammifères
 
@@ -11892,17 +11811,17 @@ extérieur
 
 intérieur
 
-m2
-
-m2
-
 (n)
 
 Surfaceb) Volume
-m3
 m2
+m3
 
 Surfaceb)
+m2
+
+m2
+
 m2
 
 Volume
@@ -12022,9 +11941,9 @@ f) Les surfaces surélevées sur lesquelles les animaux peuvent se déplacer peu
 requise.
 g) Pour les jeunes cochons d’Inde (<700 g), la surface supplémentaire à partir du 3e animal est de 0,1 m2 par animal.
 
-132
+131
 
-Protection des animaux. O
+Protection de la nature, du paysage et des animaux
 
 455.1
 
@@ -12057,9 +11976,9 @@ requis.
 19) Mettre régulièrement à disposition des branches pour l’entretien des dents et l’occupation des animaux.
 20) Enclos extérieur avec un diffuseur de chaleur.
 
-133
+132
 
-Protection de la nature, du paysage et des animaux
+Protection des animaux. O
 
 455.1
 
@@ -12093,9 +12012,9 @@ pieds ou un traitement vétérinaire.
 profondeur de 30 cm.
 41) Une ou plusieurs possibilités de retrait où tous les animaux trouvent de la place. Pour les chinchillas, il y a lieu de prévoir une possibilité de retrait en hauteur.
 
-134
+133
 
-Protection des animaux. O
+Protection de la nature, du paysage et des animaux
 
 455.1
 
@@ -12114,17 +12033,17 @@ approriées supplémentaires permettant l’usure des griffes.
 53) Les aliments doivent être présentés de telle manière que l’animal soit incité à fournir un effort pour les obtenir.
 54) Fourrage de structure grossière, tels que du foin ou de la paille, et fourrage riche en vitamine C.
 55) Il est également possible de prévoir des étages, à condition que la surface de base minimale soit respectée. La hauteur de l’espace intérieur utilisable entre le sol
-et le premier étage doit alors correspondre au moins à la longueur du corps d’un animal adulte (sans la queue).279
+et le premier étage doit alors correspondre au moins à la longueur du corps d’un animal adulte (sans la queue).275
 
-279
+275
 
-135
+134
 
 Erratum du 27 déc. 2013 (RO 2013 5575).
 
 455.1
 
-Protection de la nature, du paysage et des animaux
+Protection des animaux. O
 
 Tableau 2
 
@@ -12214,7 +12133,6 @@ m2
 1) 3) 24)
 2) 3) 4) 24) 26)
 1) 3) 24) 25) 26)
-6) 7)
 
 1
 
@@ -12257,6 +12175,8 @@ e)g)
 –
 
 3
+
+6) 7)
 
 6
 
@@ -12422,11 +12342,11 @@ e)
 4) 7) 8) 10) 11)
 7) 10) 11)
 
-136
+135
 
 455.1
 
-Protection des animaux. O
+Protection de la nature, du paysage et des animaux
 
 Enclos pour oiseaux
 
@@ -12753,11 +12673,11 @@ e)f)
 5) 14) 16) 18) 19) 20)
 22)
 
-137
+136
 
 455.1
 
-Protection de la nature, du paysage et des animaux
+Protection des animaux. O
 
 Enclos pour oiseaux
 
@@ -12936,7 +12856,7 @@ psittacidés: 18)
 40
 41
 
-138
+137
 
 Limicoles
 Labbes, goélands
@@ -12967,7 +12887,7 @@ Exigences particulières
 10) 14)
 4) 10) 14)
 
-Protection des animaux. O
+Protection de la nature, du paysage et des animaux
 
 455.1
 
@@ -12998,9 +12918,9 @@ enclos extérieurs ou promenades («parades des manchots»).
 7) Pour les bassins, voir tableau 4. Un bassin approprié est également requis pour les espèces ne figurant pas dans le tableau 4.
 8) Aménager des possibilités de se baigner également dans l’enclos intérieur.
 
-139
+138
 
-Protection de la nature, du paysage et des animaux
+Protection des animaux. O
 
 455.1
 
@@ -13031,11 +12951,11 @@ de la surface totale doit être recouverte d’une litière appropriée (p. ex. 
 bain de poussière, suffisamment de cachettes, et, pour les cailles pondeuses, la possibilité de pondre dans un nid ou une cachette sans être dérangées. Les nids
 doivent avoir au moins une hauteur de 16 cm et une aire de 20×20 cm. Ils doivent être partiellement couverts et pourvus d’une litière dont le matériau est approprié. Pour les groupes de plus de 10 cailles, il faut prévoir au moins 2 équipements d’alimentation et d’abreuvement par enclos.
 
-140
+139
 
 455.1
 
-Protection des animaux. O
+Protection de la nature, du paysage et des animaux
 
 Tableau 3
 
@@ -13213,6 +13133,9 @@ Lions de mer, otaries à fourrure
 10
 15
 
+1)
+1)
+
 3
 
 250
@@ -13237,18 +13160,15 @@ Dauphins, marsouinsb)
 
 2) 3) 4)
 
-141
+140
 
 Par animal en plusa)
 
 Exigences particulières
 
-1)
-1)
-
 455.1
 
-Protection de la nature, du paysage et des animaux
+Protection des animaux. O
 
 Bassins pour mammifères
 
@@ -13272,6 +13192,10 @@ Par animal en plusa)
 
 Exigences particulières
 
+400
+
+4
+
 25
 
 2) 5)
@@ -13279,10 +13203,6 @@ Exigences particulières
 19
 
 Dauphins de rivière asiatiquesb)
-
-4
-
-400
 
 4
 
@@ -13330,11 +13250,11 @@ indépendant en eau.
 6) Le bassin doit être structuré avec du bois que le castor peut couper. Le bois doit être régulièrement renouvelé.
 7) L’enclos intérieur doit aussi être équipé d’un bassin.
 
-142
+141
 
 455.1
 
-Protection des animaux. O
+Protection de la nature, du paysage et des animaux
 
 Tableau 4
 
@@ -13446,9 +13366,9 @@ Exigences particulières
 1) Bassin à bords abrupts avec des sorties.
 2) Profondeur variable avec haut-fond.
 
-143
+142
 
-Protection de la nature, du paysage et des animaux
+Protection des animaux. O
 
 455.1
 
@@ -13485,11 +13405,11 @@ E.
 La profondeur indiquée est celle où le bassin est le plus profond. Pour certaines espèces, le bassin doit en outre présenter par endroits une
 surface plane immergée moins profonde.
 
-144
+143
 
 455.1
 
-Protection des animaux. O
+Protection de la nature, du paysage et des animaux
 
 Tableau 5
 
@@ -13506,7 +13426,7 @@ Espèces animales
 
 5
 
-145
+144
 
 Tortues terrestres (Testudinidés [Testudinidae])
 a)
@@ -13643,7 +13563,7 @@ certaines espèces: 1) 3) 7) 26)
 
 455.1
 
-Protection de la nature, du paysage et des animaux
+Protection des animaux. O
 
 Enclos pour reptiles
 
@@ -13661,7 +13581,7 @@ Espèces animales
 
 8a
 
-146
+145
 
 Tortue serpentine (Chelydra spp.)
 
@@ -13806,7 +13726,7 @@ certaines espèces: 4) 26)
 
 455.1
 
-Protection des animaux. O
+Protection de la nature, du paysage et des animaux
 
 Enclos pour reptiles
 
@@ -13821,7 +13741,7 @@ Espèces animales
 
 12
 
-147
+146
 
 Émydidés (Emydidae)
 Tortues d’ornement et tortues peintes
@@ -13830,8 +13750,8 @@ Clemmys guttata, Deirochelys spp.,
 Emydoidea blandingii, Emys spp., Glyptemys spp., Graptemys spp., Malaclemys terrapin, Pseudemys spp., Trachemys spp.)
 Tortues-boîtes (Terrapene spp.)
 Pleurodires (Pleurodira)
-Pélomédusidés (Pelomedusidae)
 a)
+Pélomédusidés (Pelomedusidae)
 (Pelomedusa spp., Pelusios spp.)
 a)
 Tortues à cou de serpent (Chelidae)
@@ -13961,7 +13881,7 @@ certaines espèces: 4)
 
 455.1
 
-Protection de la nature, du paysage et des animaux
+Protection des animaux. O
 
 Enclos pour reptiles
 
@@ -13998,7 +13918,7 @@ LC
 
 17a
 
-148
+147
 
 Podocnémidés (Podocnemidae) de taille
 moyenne et petite (Erymnochelys madagascariensis, Peltocephalus dumeriliana,
@@ -14149,7 +14069,7 @@ selon l’espèce: 1) 3) 4) 5) 8) 9)
 
 455.1
 
-Protection des animaux. O
+Protection de la nature, du paysage et des animaux
 
 Enclos pour reptiles
 
@@ -14348,7 +14268,7 @@ certaines espèces: 1) 4) 5) 9)
 
 26
 
-149
+148
 
 Lézards (Lacertidés [Lacertidae])
 Lézards des souches, lézards verts, lézards des îles Canaries (Lacerta spp., Gallotia spp.)
@@ -14356,8 +14276,8 @@ Petits lézards communs (Podarcis spp.)
 Lézards vivipares et Algyroides
 (Zootoca vivipara, Algyroides spp.)
 Tégus ou téjus (Teiidés [Teiidae], Tejus])
-a)
 Dracènes et lézard-caïman
+a)
 (Dracaena spp., Crocodilurus spp.)
 
 3) 5) 8) 9) 26)
@@ -14372,7 +14292,7 @@ certaines espèces: 4) 13)
 
 455.1
 
-Protection de la nature, du paysage et des animaux
+Protection des animaux. O
 
 Enclos pour reptiles
 
@@ -14392,7 +14312,7 @@ Espèces animales
 
 32
 
-150
+149
 
 Tégus (Tupinambis spp.)
 Scinques (Scincidés [Scincidae])
@@ -14565,42 +14485,17 @@ certaines espèces: 4) 7)
 
 455.1
 
-Protection des animaux. O
+Protection de la nature, du paysage et des animaux
 
 Enclos pour reptiles
 
 Pour des groupes jusqu’à n animaux
 
-33a
+Espèces animales
 
-Cordyles (Cordylidés [Cordylidae])
-Cordyles (Cordylus spp., Hemicordylus
-spp., Pseudocordylus spp.)
-Lézards des rochers (Platysaurus spp.)
+Nombre Terrain
 
-34
-
-Zonures géants (Cordylus giganteus)
-
-33
-
-35
-35a
-
-36
-37
-
-38
-
-280
-281
-
-151
-
-Hélodermes (Heloderma)
-Héloderme granuleux
-(Heloderma horridum)
-Lézard perlé (Heloderma suspectum)
+Bassin
 
 (n)
 
@@ -14610,13 +14505,8 @@ LC
 Surfaceb)
 LC
 
-2
-
-5×3
-
-2
-
-Exigences particulières
+Par animal en plus
+Enclos
 
 Terrain
 
@@ -14634,6 +14524,12 @@ LC
 Surface
 LC
 
+Exigences particulières
+
+2
+
+5×3
+
 –
 
 –
@@ -14643,6 +14539,15 @@ LC
 2×2
 
 –
+
+33a
+
+Cordyles (Cordylidés [Cordylidae])
+Cordyles (Cordylus spp., Hemicordylus
+spp., Pseudocordylus spp.)
+Lézards des rochers (Platysaurus spp.)
+
+2
 
 8×2
 
@@ -14655,6 +14560,10 @@ LC
 2×1
 
 –
+
+34
+
+Zonures géants (Cordylus giganteus)
 
 2
 
@@ -14762,24 +14671,35 @@ certaines espèces: 7) 8) 9) 12)
 
 2) 3) 5) 6) 8) 9) 12) 26)
 
+33
+
+35
+35a
+
+36
+37
+
+38
+
+276
+277
+
+150
+
+Hélodermes (Heloderma)
+Héloderme granuleux
+(Heloderma horridum)
+Lézard perlé (Heloderma suspectum)
+
 Varans (Varanidés [Varanidae])
-Varans terricoles de grande taille provea)
-nant des régions arides280
+a)
+Varans terricoles de grande taille provenant des régions arides276
 a)
 Varans terricoles de grande taille provenant des régions semi-arides à humides
 (Varanus bengalensis, V. komodoensis,
 V. nebulosus)
 Varans arboricoles de grande taille prove- a)
-nant des régions humides281
-
-Bassin
-
-Par animal en plus
-Enclos
-
-Espèces animales
-
-Nombre Terrain
+nant des régions humides277
 
 Varanus albigularis, V. exanthematicus, V. giganteus, V. gouldii, V. griseus, V. nesterovi. V. panoptes, V. rosenbergi, V. spenceri, V. varius, V. yemenensis.
 Varanus caerulivirens, V. cerambonensis, V. doreanus, V. dumerilii, V. finschi, V. indicus, V. jobiensis, V. juxtindicus, V. macraei, V. melinus, V. obor, V.
@@ -14787,7 +14707,7 @@ rudicollis, V. salvadorii, V. spinulosus, V. yuwonoi.
 
 455.1
 
-Protection de la nature, du paysage et des animaux
+Protection des animaux. O
 
 Enclos pour reptiles
 
@@ -14803,16 +14723,16 @@ Espèces animales
 
 43b
 
-Varans semi-aquatiques de grande taille282 a)
-Varan aquatique de Mertens
+Varans semi-aquatiques de grande taille278 a)
 a)
+Varan aquatique de Mertens
 (Varanus mertensi)
 Varans herbivores de grande taille
 a)
 (Varanus mabitang, V. olivaceus)
 Pythons (Pythonidés [Pythonidae]) et boas
 (Boïdés [Boidae])
-Boïdés de grande taille283
+Boïdés de grande taille279
 a)
 Anacondas (Eunectes spp.)
 a)
@@ -14990,24 +14910,24 @@ certaines espèces: 4)
 45
 
 Couleuvres vraies (Colubridés [Colubridae])
-Couleuvres aquatiques d’Asie orientale
 a)
+Couleuvres aquatiques d’Asie orientale
 (Rhabdophis spp.)
 Couleuvres de Ceylan (Balanophis spp.) a)
 
-282
-283
+278
+279
 
 Varanus bangonorum,V. cumingi, V. dalubhasa, V. marmoratus, V. niloticus, V. nuchalis, V. ornatus, V. palawanensis, V. rasmusseni, V. salvator, V. togianus.
 Epicrates angulifer, Liasis olivaceus, L. oenpelliensis, L. papuanus, Morelia amethistina, M. boeleni, Python molurus, P. natalensis, P. reticulatus, P. sebae.
 
 44
 
-152
+151
 
 455.1
 
-Protection des animaux. O
+Protection de la nature, du paysage et des animaux
 
 Enclos pour reptiles
 
@@ -15049,7 +14969,7 @@ a)
 54
 55
 
-153
+152
 
 Exigences particulières
 
@@ -15246,7 +15166,7 @@ les espèces à déplacement par déroulement latéral
 
 455.1
 
-Protection de la nature, du paysage et des animaux
+Protection des animaux. O
 
 Enclos pour reptiles
 
@@ -15308,7 +15228,7 @@ a)
 57
 
 Vipéridés et crotalidés à déplacement
-par déroulement latéral284
+par déroulement latéral280
 Vipéridés et crotalidés arboricoles
 
 3) 5) 11) 12) 23) 24)
@@ -15356,7 +15276,7 @@ a)
 59
 
 Crocodiliens (Crocodylia)
-Crocodiles285
+Crocodiles281
 
 a)
 
@@ -15404,15 +15324,15 @@ a) Une autorisation au sens de l’art. 89 est obligatoire pour détenir ces ani
 b) Les chiffres indiqués prescrivent non seulement la surface qui résulte de leur multiplication mais aussi le rapport à respecter entre la longueur et la largeur de la
 surface minimale.
 
-284
-285
+280
+281
 
-154
+153
 
 Bitis peringueyi, B. schneideri, Cerastes spp., Crotalus cerastes, Eristicophis macmahoni, Pseudocerastes persicus.
 Alligator spp., Caiman spp., Crocodylus spp., Gavialis spp., Mecistops spp., Melanosuchus spp., Osteolaemus spp., Paleosuchus spp., Tomistoma spp.
 
-Protection des animaux. O
+Protection de la nature, du paysage et des animaux
 
 455.1
 
@@ -15445,9 +15365,9 @@ retirer.
 19) Les coins de l’aquarium doivent être arrondis. Idéalement, le bassin devrait être ovale ou cylindrique.
 20) L’aquarium doit être recouvert de manière à empêcher toute fuite.
 
-155
+154
 
-Protection de la nature, du paysage et des animaux
+Protection des animaux. O
 
 455.1
 
@@ -15459,9 +15379,9 @@ sérums.
 25) La preuve doit être apportée que les animaux peuvent se procurer suffisamment de nourriture conforme à leur espèce.
 26) Pour certaines espèces diurnes, il faut utiliser des lampes claires (HQL, HQI ou autres lampes comparables) permettant aux animaux de se réchauffer localement, sauf si les animaux sont détenus en plein air ou dans des enclos avec ensoleillement direct. L’utilisation exclusive de chauffage au sol ou de lampes infrarouge n’est pas admise.
 
-156
+155
 
-Protection des animaux. O
+Protection de la nature, du paysage et des animaux
 
 455.1
 Tableau 6
@@ -15489,11 +15409,11 @@ Les aliments des amphibiens après métamorphose (jeunes et adultes) doivent êt
 Les animaux fourrage doivent être de bonne qualité et éventuellement enrichis de vitamines et de sels minéraux. Ils doivent pouvoir être
 absorbés en entier.
 
-157
+156
 
 455.1
 
-Protection de la nature, du paysage et des animaux
+Protection des animaux. O
 
 Amphibiens
 Enclos pour amphibiens
@@ -15511,7 +15431,7 @@ Espèces animales
 5
 5a
 
-158
+157
 
 Hylidés (Hylidae), Hyperoliidés (Hyperoliidae), Cératophryidés (Ceratophrydae)
 et Rhacophoridés (Rhacophoridae)
@@ -15677,7 +15597,7 @@ certaines espèces: 5) 7)
 
 455.1
 
-Protection des animaux. O
+Protection de la nature, du paysage et des animaux
 
 Enclos pour amphibiens
 
@@ -15688,38 +15608,6 @@ Espèces animales
 Grenouilles vraies (Ranidés [Ranidae])
 Grenouilles d’eau
 (Lithobates spp., Pelophylax spp.)
-
-9
-
-Crapauds (Bufonidés [Bufonidae])
-Crapauds en provenance de zones tempérées
-(p. ex.. Bufo bufo, B. viridis, B. calamita)
-Crapauds en provenance de zones tropicales
-et subtropicales (par ex. Bufo alvarius,
-B. guttatus, B. mauretanicus, B. marinus,
-B. pardalis)
-Crapauds arboricoles (Pedostibes spp.)
-
-10
-
-Salamandridés (Salamandridae)
-Salamandre terrestre (Salamandra spp.)
-
-7
-8
-
-11
-
-12
-
-159
-
-Tritons (Pachytriton spp., Taricha spp., Triturus spp.)
-Salamandre géante et ménopome
-(Cryptobranchidés [Cryptobranchidae])
-Salamandre géante, ménopome
-c)
-(Andrias spp., Cryptobranchus alleganiensis)
 
 Pour des groupes jusqu’à n animauxa)
 Nombre
@@ -15786,6 +15674,11 @@ certaines espèces: 6)
 
 ––
 
+1) 3) 6)
+certaines espèces: 2) 7)
+1) 3) 7)
+certaines espèces: 8)
+
 2
 
 6×4
@@ -15800,10 +15693,16 @@ certaines espèces: 6)
 
 ––
 
-1) 3) 6)
-certaines espèces: 2) 7)
-1) 3) 7)
-certaines espèces: 8)
+9
+
+Crapauds (Bufonidés [Bufonidae])
+Crapauds en provenance de zones tempérées
+(p. ex.. Bufo bufo, B. viridis, B. calamita)
+Crapauds en provenance de zones tropicales
+et subtropicales (par ex. Bufo alvarius,
+B. guttatus, B. mauretanicus, B. marinus,
+B. pardalis)
+Crapauds arboricoles (Pedostibes spp.)
 
 2
 
@@ -15820,6 +15719,11 @@ certaines espèces: 8)
 –
 
 1) 2) 3) 4) 7)
+
+10
+
+Salamandridés (Salamandridae)
+Salamandre terrestre (Salamandra spp.)
 
 2
 
@@ -15868,11 +15772,27 @@ certaines espèces: 7) 9)
 
 3×2
 
+7
+8
+
+11
+
+12
+
+158
+
+Tritons (Pachytriton spp., Taricha spp., Triturus spp.)
+Salamandre géante et ménopome
+(Cryptobranchidés [Cryptobranchidae])
+Salamandre géante, ménopome
+c)
+(Andrias spp., Cryptobranchus alleganiensis)
+
 3) 10) 12)
 
 455.1
 
-Protection de la nature, du paysage et des animaux
+Protection des animaux. O
 
 Enclos pour amphibiens
 
@@ -15982,9 +15902,9 @@ c) Une autorisation au sens de l’art. 89 est obligatoire pour détenir ces ani
 d) Les chiffres indiqués prescrivent non seulement la surface qui résulte de leur multiplication mais aussi le rapport à respecter entre la longueur et la largeur de la
 surface minimale.
 
-160
+159
 
-Protection des animaux. O
+Protection de la nature, du paysage et des animaux
 
 455.1
 
@@ -16003,11 +15923,11 @@ sociables peuvent être détenus dans un enclos de taille minimale.
 11) Climat saisonnier avec de grandes variations. Provoquer une forte chute de température durant la nuit.
 12) Filtre ou arrivée d’eau fraîche.
 
-161
+160
 
 455.1
 
-Protection de la nature, du paysage et des animaux
+Protection des animaux. O
 
 Tableau 7
 
@@ -16136,7 +16056,7 @@ jours-degrés 100
 
 280
 
-162
+161
 
 0,02
 1,5
@@ -16150,7 +16070,7 @@ jours-degrés 100
 1,5
 5,5–9,0
 
-Protection des animaux. O
+Protection de la nature, du paysage et des animaux
 
 455.1
 
@@ -16161,9 +16081,9 @@ c) Dans des conditions justifiées, la densité maximale de peuplement pour les 
 consécutifs au maximum.
 d) Dans des conditions justifiées, la durée de privation d’alimentation imposée aux salmonidés peut être prolongée à 200 jours-degrés au maximum.
 
-163
+162
 
-Protection de la nature, du paysage et des animaux
+Protection des animaux. O
 
 455.1
 Tableau 8
@@ -16194,11 +16114,11 @@ E.
 Pour les bassins destinés à la détention des koïs dans les commerces, les exigences du tableau 7 concernant les cyprinidés sont applicables
 en lieu et place des exigences du tableau 8.
 
-164
+163
 
 455.1
 
-Protection des animaux. O
+Protection de la nature, du paysage et des animaux
 
 Aquariums et étangs
 Aquariumsa),b)
@@ -16294,12 +16214,12 @@ longueur du bassin: au moins 3× la longueur du corps du plus grand poisson
 largeur du bassin: au moins 2× la longueur du corps du plus grand poisson
 profondeur de l’eau: au moins 1× la longueur du corps du plus grand poisson
 
-165
+164
 
-Protection de la nature, du paysage et des animaux
+Protection des animaux. O
 
 455.1
-Annexe 3286
+Annexe 3282
 (art. 10)
 
 Exigences minimales pour la détention d’animaux d’expérience
@@ -16314,15 +16234,15 @@ Les installations où sont effectuées des expériences sur les poissons sont é
 par cas. Des dimensions inférieures à celles prescrites à l’annexe 2 sont admises dans la mesure où elles sont nécessaires et autorisées pour
 atteindre le but de l’expérience. Les exigences pour la détention de poissons sont fixées individuellement pour chaque établissement.
 
-286
+282
 
-166
+165
 
 Mise à jour selon le ch. II de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 573).
 
 455.1
 
-Protection des animaux. O
+Protection de la nature, du paysage et des animaux
 
 Tableau 1
 
@@ -16351,7 +16271,7 @@ Cochon d’Inde Cavia porcellus
 300–700 g
 > 700 g
 
-167
+166
 
 Surface minimale du sol
 de la cage
@@ -16447,7 +16367,7 @@ cm
 
 Notes
 
-Protection de la nature, du paysage et des animaux
+Protection des animaux. O
 
 Notes du tableau 1 (rongeurs non utilisés pour l’élevage)
 1)
@@ -16458,7 +16378,7 @@ Notes du tableau 1 (rongeurs non utilisés pour l’élevage)
 6)
 7)
 
-168
+167
 
 Sols en dur avec une litière appropriée, p. ex. avec des granulés de bois dépoussiérés.
 Aliments grossièrement structurés, tels le foin ou la paille.
@@ -16472,7 +16392,7 @@ Litière qui se prête à être creusée ou un tunnel non translucide d’une lo
 
 455.1
 
-Protection des animaux. O
+Protection de la nature, du paysage et des animaux
 
 Tableau 2
 
@@ -16518,13 +16438,13 @@ Cochon d’Inde Cavia porcellus
 1) 3) 5) 7) 8)
 1) 2) 3) 4) 8) 12)
 
-169
+168
 
 Notes
 
 cm
 
-Protection de la nature, du paysage et des animaux
+Protection des animaux. O
 
 455.1
 
@@ -16543,11 +16463,11 @@ Notes du tableau 2 (rongeurs, utilisés pour l’élevage)
 12) Pour chaque animal adulte supplémentaire de moins de 700 g: 1000 cm2; pour chaque autre animal adulte de plus de 700 g: 1500 cm2. Si plus de 20 animaux
 sont détenus, la surface au sol par mère peut être réduite à 900 cm2.
 
-170
+169
 
 455.1
 
-Protection des animaux. O
+Protection de la nature, du paysage et des animaux
 
 Tableau 3
 
@@ -16630,11 +16550,11 @@ sociables, prévoir un box pour chaque animal.
 dans des enclos plus petits, mais de 15 m3 au moins, s’ils ont accès durant les périodes d’activités au grand enclos de sortie de 45 m3 au moins cinq heures par
 jour.
 
-171
+170
 
 455.1
 
-Protection de la nature, du paysage et des animaux
+Protection des animaux. O
 
 Tableau 4
 
@@ -16643,7 +16563,7 @@ La température de l’eau doit se situer entre 18 °C et 22 °C.
 
 Xenopus
 
-172
+171
 
 Longueur du corps
 
@@ -16681,9 +16601,9 @@ cm
 
 455.1
 
-Protection des animaux. O
+Protection de la nature, du paysage et des animaux
 
-Annexe 4287
+Annexe 4283
 (art. 165, al. 1, let. f)
 
 Espace minimal requis pour le transport d’animaux de rente
@@ -16692,15 +16612,15 @@ Les dimensions indiquées correspondent au besoin d’espace moyen minimal par a
 Une augmentation appropriée des dimensions minimales peut s’imposer selon la durée du transport, l’état de santé des animaux et les conditions
 météorologiques.
 
-287
+283
 
-173
+172
 
 Mise à jour selon le ch. I de l’O du 25 juin 2008 (RO 2008 2979) et le ch. II al. 1 de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3709).
 
 455.1
 
-Protection de la nature, du paysage et des animaux
+Protection des animaux. O
 
 Tableau 1
 
@@ -16793,11 +16713,11 @@ plus de 200 kg
 110 cm
 110 cm
 
-174
+173
 
 455.1
 
-Protection des animaux. O
+Protection de la nature, du paysage et des animaux
 
 Tableau 2
 
@@ -16879,7 +16799,7 @@ d’élevage
 Brebis
 Béliers
 
-175
+174
 
 Surface par animal
 m2
@@ -16918,7 +16838,7 @@ Hauteur au garrot +40 cm
 
 455.1
 
-Protection de la nature, du paysage et des animaux
+Protection des animaux. O
 
 Tableau 3
 
@@ -16956,7 +16876,7 @@ plus de 15,0 kg
 35
 40
 
-176
+175
 
 Espace minimal requis pour le transport de poussins
 d’un jour
@@ -16982,9 +16902,9 @@ cm
 
 455.1
 
-Protection des animaux. O
+Protection de la nature, du paysage et des animaux
 
-Annexe 5288
+Annexe 5284
 (art. 225)
 
 Dispositions transitoires
@@ -17042,9 +16962,9 @@ Formation agricole pour plus de
 
 5 ans
 
-288
+284
 
-177
+176
 
 5 ans
 
@@ -17052,7 +16972,7 @@ Mise à jour selon le ch. I de l’O du 25 juin 2008 (RO 2008 2979), le ch. II d
 
 455.1
 
-Protection de la nature, du paysage et des animaux
+Protection des animaux. O
 
 Chiffre
 
@@ -17137,6 +17057,8 @@ autorisés
 Unités d’élevage existant le
 1er septembre 2008
 
+9
+
 Art. 37, al. 1
 
 Accès à de l’eau pour les veaux
@@ -17145,6 +17067,8 @@ Accès à de l’eau pour les veaux
 
 Unités d’élevage existant le
 1er septembre 2008
+
+10
 
 Art. 37, al. 4
 
@@ -17157,14 +17081,11 @@ leurs besoins en fibre grossière
 Unités d’élevage existant le
 1er septembre 2008
 
-9
-10
-
-178
+177
 
 455.1
 
-Protection des animaux. O
+Protection de la nature, du paysage et des animaux
 
 Chiffre
 
@@ -17287,11 +17208,11 @@ Occupation des porcs
 Unités d’élevage existant le
 1er septembre 2008
 
-179
+178
 
 455.1
 
-Protection de la nature, du paysage et des animaux
+Protection des animaux. O
 
 Chiffre
 
@@ -17384,7 +17305,7 @@ détenues à l’attache
 
 2 ans
 
-180
+179
 
 S’agissant des box avec caillebotis total ou partiel, et des box
 avec endroit de défécation séparé, la surface totale par animal
@@ -17409,7 +17330,7 @@ Unités d’élevage existant le
 
 455.1
 
-Protection des animaux. O
+Protection de la nature, du paysage et des animaux
 
 Chiffre
 
@@ -17496,7 +17417,7 @@ Art. 61, al. 4
 Unités d’élevage existant le
 1er septembre 2008
 
-181
+180
 
 Sorties pour les juments d’élevage
 avec leur poulain, les jeunes
@@ -17505,7 +17426,7 @@ utilisés
 
 455.1
 
-Protection de la nature, du paysage et des animaux
+Protection des animaux. O
 
 Chiffre
 
@@ -17614,11 +17535,11 @@ domestiques
 Unités d’élevage existant le
 1er septembre 2008
 
-182
+181
 
 455.1
 
-Protection des animaux. O
+Protection de la nature, du paysage et des animaux
 
 Chiffre
 
@@ -17729,14 +17650,14 @@ Unités d’élevage existant le
 1er septembre 2008, sauf pour les
 primates, les chiens et les chats
 
-183
+182
 
 Unités d’élevage existant le
 1er septembre 2008
 
 455.1
 
-Protection de la nature, du paysage et des animaux
+Protection des animaux. O
 
 Chiffre
 
@@ -17839,7 +17760,7 @@ de formation a été effectué
 
 Formation des détenteurs de chiens
 
-184
+183
 
 Véhicules et remorques existant le
 1er septembre 2008
@@ -17849,7 +17770,7 @@ moins 20 % du personnel concerné.
 
 455.1
 
-Protection des animaux. O
+Protection de la nature, du paysage et des animaux
 
 Chiffre
 
@@ -17938,17 +17859,17 @@ et note 7
 Unités d’élevage existant le
 1er septembre 2008
 
-185
+184
 
 455.1
 
-Protection de la nature, du paysage et des animaux
+Protection des animaux. O
 
 Chiffre
 
 51
 
-186
+185
 
 A
 
@@ -18009,7 +17930,7 @@ tons
 
 455.1
 
-Protection des animaux. O
+Protection de la nature, du paysage et des animaux
 
 Chiffre
 
@@ -18099,14 +18020,14 @@ Unités d’élevage existant le
 inférieure à 75 % des dimensions
 minimales indiquées dans le tableau
 
-187
+186
 
 Les équidés doivent pouvoir se coucher,
 se reposer et se lever de manière conforme à l’espèce.
 
 455.1
 
-Protection de la nature, du paysage et des animaux
+Protection des animaux. O
 
 Chiffre
 
@@ -18221,11 +18142,11 @@ Unités d’élevage existant le
 1er septembre 2008 pour rongeurs
 utilisés dans les laboratoires
 
-188
+187
 
 455.1
 
-Protection des animaux. O
+Protection de la nature, du paysage et des animaux
 
 Chiffre
 
@@ -18275,26 +18196,31 @@ transport de la volaille
 
 5 ans
 
-189
+188
+
+Protection des animaux. O
 
 455.1
-
-Protection de la nature, du paysage et des animaux
-
 Annexe 6
 (art. 220)
 
 Abrogation et modification du droit en vigueur
 I
-L’ordonnance du 27 mai 1981 sur la protection des animaux289 est abrogée.
+L’ordonnance du 27 mai 1981 sur la protection des animaux285 est abrogée.
 II
 Les ordonnances ci-après sont modifiées comme suit:
-…290
+…286
 
-289
+285
 
 [RO 1981 572, 1986 1408, 1991 2349, 1996 208 art. 2 let. c, 1997 1121, 1998 2303,
 2001 1337 annexe ch. 1 2063, 2006 1427 5217 annexe ch. 2, 2007 1847 annexe 3 ch. 1]
-290 Les mod. peuvent être consultées au RO 2008 2985.
+286 Les mod. peuvent être consultées au RO 2008 2985.
+
+189
+
+455.1
 
 190
+
+Protection de la nature, du paysage et des animaux
