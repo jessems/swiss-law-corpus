@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/697"
 title: "Ordonnance du 14 octobre 2015 sur les concessions, la planification et le financement de l'infrastructure ferroviaire (OCPF)"
 short: "OCPF"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/697/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-697-20170101-fr-pdf-a.pdf"
+version: "2020-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/697/20200701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-697-20200701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance
 sur les concessions, la planification et le financement
 de l’infrastructure ferroviaire
 (OCPF)
-du 14 octobre 2015 (Etat le 1er janvier 2017)
+du 14 octobre 2015 (Etat le 1er juillet 2020)
 
 Le Conseil fédéral suisse,
 vu les art. 1, al. 3, 6, 8, 9b, 57, al. 3, et 97 de la loi fédérale du 20 décembre 1957
@@ -104,14 +104,15 @@ qui sont fournies avec le personnel et les installations de l’infrastructure s
 les compensations accordées au titre de l’utilisation d’ouvrages, d’installations, en
 particulier de biens-fonds, et d’aménagements au sens des art. 34 et 35 LCdF.
 3 Si les exigences requises aux al. 1 et 2 ne peuvent être satisfaites autrement, les
+
 gestionnaires d’infrastructure doivent tenir un compte des coûts d’exploitation et un
 compte des prestations. Le Département fédéral de l’environnement, des transports,
 de l’énergie et de la communication (DETEC) règle les modalités de la tenue des
 comptes.
 4 L’OFT peut exempter des gestionnaires d’infrastructure étrangers de l’obligation
-
 de tenir des comptes par secteurs si les coûts non couverts des tronçons concernés
 sont attestés par un autre moyen.
+
 Art. 4
 
 Dérogation à l’obligation de séparer les comptes
@@ -196,9 +197,9 @@ le cas échéant, l’adaptation des prestations à fournir, des objectifs conve
 ou la modification de la convention de financement.
 
 3 L’OFT fixe au cas par cas les délais des phases du processus et les communique à
+
 l’avance aux gestionnaires d’infrastructure, aux sociétés de construction et aux
 autres services responsables de la planification (art. 15, al. 2).
-
 Art. 7
 
 Documents publics
@@ -208,7 +209,6 @@ Documents publics
 conventions de prestations, les rapports sur l’état du réseau et les plans
 d’investissement des gestionnaires d’infrastructure et des sociétés de construction
 sont publics.
-
 2 L’OFT les rend accessibles de manière appropriée.
 3 Il peut publier les dossiers et documents visés aux art. 27 et 31.
 
@@ -300,9 +300,8 @@ Audition
 
 d’une concession pour transport de voyageurs et des gestionnaires de l’infrastructure
 concernés.
-2 Les cantons publient de manière appropriée les demandes d’octroi ou de modifica-
+2 Les cantons publient de manière appropriée les demandes d’octroi ou de modification des concessions. Ils informent l’OFT des prises de position reçues de tiers.
 
-tion des concessions. Ils informent l’OFT des prises de position reçues de tiers.
 4
 
 4
@@ -314,8 +313,8 @@ Concessions, planification et financement de l’infrastructure ferroviaire. O
 742.120
 
 3 Lorsqu’il s’agit de nouvelles lignes, le délai d’audition est de trois mois. Dans les
-autres cas, il est d’un mois.
 
+autres cas, il est d’un mois.
 Art. 10
 
 Contenu
@@ -370,9 +369,7 @@ Statistique
 
 tiques relatives à leur activité dans le secteur concessionnaire. L’OFT définit le
 contenu des statistiques dans une directive.
-2 Les données concernant la production et les prestations ainsi que les valeurs finan-
-
-cières peuvent être publiées par tronçon ou par concession, dans le cadre de la statistique sur les transports publics.
+2 Les données concernant la production et les prestations ainsi que les valeurs financières peuvent être publiées par tronçon ou par concession, dans le cadre de la statistique sur les transports publics.
 3 Les gestionnaires d’infrastructure veillent à mettre à la disposition de l’OFT, à
 
 temps et dans une qualité satisfaisante, les données relatives aux prestations de
@@ -401,12 +398,11 @@ structure. Pour ce faire, ils tiennent compte des principes de planification vis
 l’art. 15, al. 1, et concertent les principaux contenus de cette planification avec
 l’OFT.
 2 L’OFT informe les gestionnaires d’infrastructure au moins deux ans à l’avance des
-
 conditions-cadre des conventions de prestations visées à l’art. 51 LCdF.
 3 Les gestionnaires d’infrastructure assurent l’harmonisation entre les projets du
-
 maintien de la qualité des infrastructures et les mesures des étapes d’aménagement
 visées à l’art. 48c LCdF.
+
 Art. 14
 
 Examen d’offres de rechange
@@ -485,14 +481,12 @@ des intérêts des cantons concernés.
 
 des tiers, de préparer le projet d’offre pour le trafic grandes lignes. Les mandataires
 doivent tenir compte des intérêts des cantons concernés.
-4 L’OFT coordonne les projets d’offre, les adapte si nécessaire et charge les entre-
-
-prises ferroviaires de développer les mesures requises sur l’infrastructure et sur le
+4 L’OFT coordonne les projets d’offre, les adapte si nécessaire et charge les entreprises ferroviaires de développer les mesures requises sur l’infrastructure et sur le
 matériel roulant. Il évalue chacune des mesures, les priorise et les classe par degrés
 d’urgence.
 5 Il élabore un projet d’offre pour le transport de voyageurs et de marchandises à
-
 partir de mesures sélectionnées dans le premier degré d’urgence. Les mesures infrastructurelles nécessaires à cet effet forment une étape d’aménagement.6
+
 Art. 17
 
 Modification de mesures
@@ -786,7 +780,6 @@ Offres
 
 gestionnaires d’infrastructure soumettent à l’OFT une offre contraignante
 dûment signée, qui correspond aux prescriptions financières et fonctionnelles.
-
 2 L’offre comprend notamment les documents suivants:
 
 a.
@@ -891,6 +884,7 @@ Art. 31
 des objectifs
 
 1 L’OFT a le droit de consulter les documents et les données des gestionnaires
+
 d’infrastructure concernant le secteur Infrastructure.
 2 Les gestionnaires d’infrastructure remettent périodiquement à l’OFT un rapport sur
 
@@ -995,7 +989,6 @@ Financement de mesures supplémentaires ou de substitution par
 des tiers
 
 1 Si les cantons ou des tiers veulent financer des mesures supplémentaires ou de
-
 substitution, l’OFT examine s’il est possible d’intégrer ces mesures dans le plan
 d’aménagement ou, à titre de travaux d’aménagement subordonnés (art. 51, al. 2,
 LCdF), dans la planification du maintien de la qualité des infrastructures.
@@ -1073,9 +1066,14 @@ Rapports et surveillance de l’aménagement
 ment à l’OFT un rapport sur les aménagements. Il ou elle y rend compte des prestations, des coûts, des finances, des délais et des risques. Le DETEC règle les détails
 de l’établissement des rapports.
 2 L’OFT surveille les prestations fournies dans le cadre des conventions de mise en
-
 œuvre.
 3 Il dresse annuellement un rapport sur l’avancement de l’aménagement.
+
+Section 7a19 Contrat concernant les tâches systémiques
+Art. 37a
+Le contrat concernant les tâches systémiques visées à l’art. 37 LCdF a une durée
+indéterminée. Il peut être résilié pour la fin d’une année civile moyennant un délai
+de douze mois.
 
 Section 8
 
@@ -1084,12 +1082,27 @@ Investissements dans les installations de transport à câbles
 Art. 38
 1 Les investissements dans les installations de transport à câbles indemnisées par la
 
-Confédération et les cantons conformément aux art. 28 à 31c LTV19 peuvent faire
+Confédération et les cantons conformément aux art. 28 à 31c LTV20 peuvent faire
 l’objet de conventions de financement. Ces conventions sont valables jusqu’à
 l’achèvement du projet.
 2 Sont considérés comme investissements dans l’infrastructure des installations de
 
-transport à câbles au sens de l’art. 18a, let. b, de la loi du 23 juin 2006 sur les installations à câbles20 50 % d’un investissement global. Les contributions d’investissement sont versées à fonds perdus.
+transport à câbles au sens de l’art. 18a, let. b, de la loi du 23 juin 2006 sur les installations à câbles21 50 % d’un investissement global. Les contributions d’investissement sont versées à fonds perdus.
+
+19
+20
+21
+
+Introduite par le ch. I 3 de l’O du 13 mai 2020 sur l’organisation de l’infrastructure
+ferroviaire, en vigueur depuis le 1er juil. 2020 (RO 2020 1915).
+RS 745.1
+RS 743.01
+
+15
+
+742.120
+
+Chemins de fer
 
 Section 9
 
@@ -1103,19 +1116,7 @@ Les aides financières visées à l’art. 59 LCdF peuvent être accordées lors
 réparation des dommages dépasse les moyens financiers des gestionnaires d’infrastructure, notamment au cas où la réparation entraînerait des coûts non couverts dans
 les comptes annuels de plus de 20 pour cent des indemnités annuelles d’exploitation
 ou de plus d’un million de francs.
-
-19
-20
-
-RS 745.1
-RS 743.01
-
-15
-
-742.120
 Art. 40
-
-Chemins de fer
 
 Imputation d’autres prestations
 
@@ -1139,32 +1140,21 @@ accorder des avances.
 
 Section 10
 
-Recherche21
+Recherche22
 
 Art. 42
 1 L’OFT statue sur les demandes de financement de la recherche. Ce faisant, il tient
 
 compte de leur utilité pour la conservation de la valeur et pour l’efficience et la
 sécurité de l’infrastructure ferroviaire ainsi que de la délimitation par rapport à
-d’autres instruments d’encouragement.22
+d’autres instruments d’encouragement.23
 2 Les travaux de planification visés aux art. 48a à 48e LCdF ne sont pas considérés
 comme des travaux de recherche.
 3 Les principes généraux d’encouragement énoncés à l’art. 9 de la loi fédérale du
 
-14 décembre 2012 sur l’encouragement de la recherche et de l’innovation23 sont
+14 décembre 2012 sur l’encouragement de la recherche et de l’innovation24 sont
 applicables.
 
-Section 11
-
-Dispositions finales
-
-Art. 43
-
-Abrogation d’un autre acte
-
-L’ordonnance du 4 novembre 2009 sur les concessions et le financement de l’infrastructure ferroviaire24 est abrogée.
-
-21
 22
 23
 24
@@ -1176,13 +1166,21 @@ Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1e
 Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017
 (RO 2016 4159).
 RS 420.1
-[RO 2009 5981, 2013 1649]
 
 Concessions, planification et financement de l’infrastructure ferroviaire. O
 
-Art. 44
+Section 11
+
+Dispositions finales
+
+Art. 43
+
+Abrogation d’un autre acte
 
 742.120
+
+L’ordonnance du 4 novembre 2009 sur les concessions et le financement de l’infrastructure ferroviaire25 est abrogée.
+Art. 44
 
 Dispositions transitoires
 
@@ -1196,7 +1194,6 @@ vigueur et sont financées par le fonds d’infrastructure ferroviaire à partir
 vigueur. La contribution de la Confédération et des cantons concernés prévue pour
 2016 est prélevée sur le fonds d’infrastructure ferroviaire.
 3 Les projets d’aménagement mentionnés dans les conventions sur les prestations
-
 2013–2016 et qui ne sont pas encore achevés le 31 décembre 2016 restent financés
 par les conventions sur les prestations dans l’étendue prévue et jusqu’à l’achèvement
 des travaux.
@@ -1210,6 +1207,10 @@ Art. 45
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2016.
+
+25
+
+[RO 2009 5981, 2013 1649]
 
 17
 
