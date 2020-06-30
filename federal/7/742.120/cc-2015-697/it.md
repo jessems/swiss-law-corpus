@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/697"
 title: "Ordinanza del 14 ottobre 2015 sulle concessioni, sulla pianificazione e sul finanziamento dell'infrastruttura ferroviaria (OCPF)"
 short: "OCPF"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/697/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-697-20170101-it-pdf-a.pdf"
+version: "2020-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/697/20200701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-697-20200701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 sulle concessioni, sulla pianificazione e sul finanziamento
 dell’infrastruttura ferroviaria
 (OCPF)
-del 14 ottobre 2015 (Stato 1° gennaio 2017)
+del 14 ottobre 2015 (Stato 1° luglio 2020)
 
 Il Consiglio federale svizzero,
 visti gli articoli 1 capoverso 3, 6, 8, 9b, 57 capoverso 3 e 97 della legge federale
@@ -90,7 +90,6 @@ Separazione tra trasporti e infrastruttura: conto per settori
 
 può obbligare il gestore dell’infrastruttura a suddividere il settore
 dell’infrastruttura per tratte e nodi ferroviari.
-
 2 Le rimunerazioni per prestazioni fornite al di fuori del regime di accesso alla rete
 
 con personale e impianti dell’infrastruttura sono considerate ricavi. Devono coprire
@@ -359,7 +358,6 @@ Statistiche
 
 sulla propria attività nel settore oggetto della concessione. L’UFT stabilisce i contenuti delle statistiche in una direttiva.
 2 Nel quadro delle statistiche sui trasporti pubblici i dati inerenti alla produzione e
-
 alle prestazioni fornite nonché pure i valori finanziari possono essere pubblicati per
 tratta o per concessione.
 3 Il gestore dell’infrastruttura assicura che siano disponibili, per tempo e con una
@@ -462,7 +460,6 @@ l’ordine di priorità e li armonizzano tra loro. Possono esprimersi in merito 
 ge i rappresentanti del settore del trasporto di merci e tiene conto delle esigenze dei
 Cantoni interessati.
 3 Incarica le imprese di trasporto ferroviario attive nel traffico viaggiatori a lunga
-
 distanza oppure terzi di predisporre il programma d’offerta per il traffico a lunga
 distanza. Gli incaricati devono considerare le esigenze dei Cantoni interessati.
 4 L’UFT coordina i programmi d’offerta, li adegua per quanto necessario e incarica
@@ -471,9 +468,9 @@ le imprese ferroviarie di sviluppare le misure necessarie per l’infrastruttura
 materiale rotabile. Valuta le singole misure, ne stabilisce l’ordine di priorità e le
 classifica in livelli di urgenza.
 5 Sulla base di misure scelte dal primo livello di urgenza, elabora un programma
-
 d’offerta per il traffico viaggiatori e il trasporto di merci. Le necessarie misure
 infrastrutturali rappresentano la relativa fase di ampliamento.7
+
 Art. 17
 
 Modifica di misure
@@ -680,7 +677,6 @@ sia per i Cantoni i viaggiatori-chilometri e i treni-chilometri ordinati congiun
 nel traffico regionale viaggiatori.
 
 2 L’UFT calcola ogni anno le partecipazioni per l’anno successivo sulla base dei dati
-
 previsionali delle convenzioni sull’offerta di cui all’articolo 31a LTV17 concluse per
 l’anno precedente. Nel calcolo tiene conto delle offerte di trasporto su tratte e tronchi per la cui infrastruttura vengono erogati contributi dal Fondo per l’infrastruttura
 ferroviaria. Comunica ai Cantoni il risultato del calcolo per l’anno seguente alla fine
@@ -740,9 +736,7 @@ Concessioni, pianificazione e finanziamento dell’infrastruttura ferroviaria. O
 
 imprese di trasporto prendono in considerazione gli interessi dei committenti delle
 offerte di trasporto secondo l’articolo 28 LTV19.
-2 In particolare convengono rimunerazioni che, oltre all’imputazione dei costi finan-
-
-ziari, prevedono un interesse calcolato. Questo generalmente non supera cinque
+2 In particolare convengono rimunerazioni che, oltre all’imputazione dei costi finanziari, prevedono un interesse calcolato. Questo generalmente non supera cinque
 franchi per metro quadrato e per anno.
 
 Sezione 6:
@@ -841,6 +835,7 @@ deroghe rilevanti alle ipotesi di fondo che esulano dall’ambito di responsabil
 gestori dell’infrastruttura, le parti contraenti avviano trattative al fine di adeguare la
 convenzione stessa.
 2 Durante il processo riguardante il preventivo della Confederazione sono possibili,
+
 nell’ambito di una convenzione sulle prestazioni, trasferimenti tra indennità di
 esercizio e contributi agli investimenti. Se in questo processo viene decisa una
 riduzione del limite di spesa, l’UFT verifica, d’intesa con i gestori dell’infrastruttura,
@@ -861,14 +856,11 @@ Rendiconto e verifica del raggiungimento degli obiettivi
 1 L’UFT ha il diritto di consultare i documenti e i dati dei gestori dell’infrastruttura
 
 concernenti il settore infrastruttura.
-2 I gestori dell’infrastruttura presentano periodicamente all’UFT un rapporto riguar-
-
-dante il raggiungimento degli obiettivi, lo stato della rete, il volume di traffico e il
+2 I gestori dell’infrastruttura presentano periodicamente all’UFT un rapporto riguardante il raggiungimento degli obiettivi, lo stato della rete, il volume di traffico e il
 grado di sfruttamento dell’infrastruttura nonché lo stato degli investimenti e il coinvolgimento delle imprese di trasporto ferroviario. L’UFT disciplina i dettagli del
 rendiconto.
 3 L’UFT può pubblicare i rapporti.
 4 Se le prestazioni ordinate non sono fornite come convenuto o se gli obiettivi o i
-
 termini fissati non sono rispettati, l’UFT può disporre le misure del caso o esigere il
 rimborso di prestazioni finanziarie.
 5 Se un progetto comporta rischi notevoli, in particolare geologici, l’UFT può esi-
@@ -941,7 +933,6 @@ Modifica della convenzione di attuazione
 deroghe rilevanti alle ipotesi o agli obiettivi stabiliti, le parti contraenti avviano
 trattative al fine di adeguare la convenzione stessa.
 2 L’UFT può convenire con i gestori dell’infrastruttura o con le società costruttrici
-
 deroghe minori al procedimento, all’organizzazione o alle disposizioni tecniche
 stabiliti nella convenzione di attuazione (art. 33 cpv. 2 lett. d–f).
 3 Le modifiche della convenzione di attuazione vanno stabilite per scritto.
@@ -1037,20 +1028,19 @@ Concessioni, pianificazione e finanziamento dell’infrastruttura ferroviaria. O
 
 742.120
 
-2 L’UFT sorveglia la corretta fornitura delle prestazioni nell’ambito delle conven-
-
-zioni di attuazione.
+2 L’UFT sorveglia la corretta fornitura delle prestazioni nell’ambito delle convenzioni di attuazione.
 3 Redige annualmente un rapporto sullo stato dei lavori di ampliamento.
+
+Sezione 7a:20 Convenzione su compiti sistemici
+Art. 37a
+La convenzione su compiti sistemici di cui all’articolo 37 Lferr ha durata illimitata.
+Può essere denunciata con un preavviso di 12 mesi per la fine di un anno civile.
 
 Sezione 8: Investimenti in impianti a fune
 Art. 38
-1 In caso di investimenti in impianti a fune beneficiari di indennità della Confedera-
-
-zione e dei Cantoni secondo gli articoli 28–31c LTV20, si possono concludere convenzioni di finanziamento. Esse sono valide fino alla conclusione del progetto.
-2 Sono
-
-considerati investimenti nell’infrastruttura di impianti a fune ai sensi
-dell’articolo 18a lettera b della legge del 23 giugno 200621 sugli impianti a fune il
+1 In caso di investimenti in impianti a fune beneficiari di indennità della Confederazione e dei Cantoni secondo gli articoli 28–31c LTV21, si possono concludere convenzioni di finanziamento. Esse sono valide fino alla conclusione del progetto.
+2 Sono considerati investimenti nell’infrastruttura di impianti a fune ai sensi
+dell’articolo 18a lettera b della legge del 23 giugno 200622 sugli impianti a fune il
 50 per cento degli investimenti complessivi. I contributi agli investimenti sono
 concessi a fondo perso.
 
@@ -1070,7 +1060,22 @@ Imputazione di altre prestazioni
 Nel determinare l’importo dell’aiuto finanziario si tiene conto dei contributi concessi
 dalla Confederazione in base ad altri atti normativi e delle prestazioni fornite da
 assicurazioni pubbliche e private.
+
+20
+21
+22
+
+Introdotta dal n. I 3 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura
+ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1915).
+RS 745.1
+RS 743.01
+
+15
+
+742.120
 Art. 41
+
+Ferrovie
 
 Procedura
 
@@ -1084,37 +1089,24 @@ inoltrata e la data di versamento in funzione dei crediti disponibili.
 
 esamina e approva i conteggi. Può concedere anticipi in caso d’urgenza.
 
-20
-21
-
-RS 745.1
-RS 743.01
-
-15
-
-742.120
-
-Ferrovie
-
-Sezione 10: Ricerca22
+Sezione 10: Ricerca23
 Art. 42
 1 L’UFT decide in merito a domande di finanziamento di ricerche. A tal fine tiene
-
 conto dei benefici per il mantenimento del valore e per l’efficienza e la sicurezza
 dell’esercizio dell’infrastruttura ferroviaria, nonché della delimitazione rispetto ad
-altri strumenti di promozione.23
+altri strumenti di promozione.24
 2 I lavori di pianificazione e progettazione di cui agli articoli 48a–48e Lferr non
 sono considerati lavori di ricerca.
 3 Sono applicabili i principi generali di promozione di cui all’articolo 9 della legge
 
-federale del 14 dicembre 201224 sulla promozione della ricerca e dell’innovazione.
+federale del 14 dicembre 201225 sulla promozione della ricerca e dell’innovazione.
 
 Sezione 11: Disposizioni finali
 Art. 43
 
 Abrogazione di un altro atto normativo
 
-L’ordinanza del 4 novembre 200925 sulle concessioni e sul finanziamento dell’infrastruttura ferroviaria è abrogata.
+L’ordinanza del 4 novembre 200926 sulle concessioni e sul finanziamento dell’infrastruttura ferroviaria è abrogata.
 Art. 44
 
 Disposizioni transitorie
@@ -1124,19 +1116,14 @@ Disposizioni transitorie
 dal Fondo per i grandi progetti ferroviari, rimangono in vigore e dal 1° gennaio 2016
 sono finanziate dal Fondo per l’infrastruttura ferroviaria.
 2 Le convenzioni sulle prestazioni 2013–16 concluse secondo la Lferr restano in
+
 vigore. Il contributo della Confederazione e dei Cantoni coinvolti previsto per il
 2016 viene erogato dal Fondo per l’infrastruttura ferroviaria.
-3 I progetti di ampliamento compresi nelle convenzioni sulle prestazioni 2013–16 e
 
-non conclusi entro il 31 dicembre 2016 vengono finanziati nella misura prevista
-tramite le convenzioni sulle prestazioni fino alla loro conclusione.
-4 In caso di costruzioni, impianti, installazioni e veicoli a utilizzazione mista appartenenti a gestori dell’infrastruttura, rimane in vigore il diritto anteriore
-all’indennizzo delle spese conseguenti del finanziamento con capitale di terzi convenute prima del 1° gennaio 2016.
-
-22
 23
 24
 25
+26
 
 16
 
@@ -1149,9 +1136,17 @@ RS 420.1
 
 Concessioni, pianificazione e finanziamento dell’infrastruttura ferroviaria. O
 
-Art. 45
-
 742.120
+
+3 I progetti di ampliamento compresi nelle convenzioni sulle prestazioni 2013–16 e
+
+non conclusi entro il 31 dicembre 2016 vengono finanziati nella misura prevista
+tramite le convenzioni sulle prestazioni fino alla loro conclusione.
+4 In caso di costruzioni, impianti, installazioni e veicoli a utilizzazione mista appar-
+
+tenenti a gestori dell’infrastruttura, rimane in vigore il diritto anteriore
+all’indennizzo delle spese conseguenti del finanziamento con capitale di terzi convenute prima del 1° gennaio 2016.
+Art. 45
 
 Entrata in vigore
 

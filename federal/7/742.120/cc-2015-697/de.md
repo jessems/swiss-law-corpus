@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/697"
 title: "Verordnung vom 14. Oktober 2015 über die Konzessionierung, Planung und Finanzierung der Bahninfrastruktur (KPFV)"
 short: "KPFV"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/697/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-697-20170101-de-pdf-a.pdf"
+version: "2020-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/697/20200701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-697-20200701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 über die Konzessionierung, Planung und Finanzierung
 der Bahninfrastruktur
 (KPFV)
-vom 14. Oktober 2015 (Stand am 1. Januar 2017)
+vom 14. Oktober 2015 (Stand am 1. Juli 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 1 Absatz 3, 6, 8, 9b, 57 Absatz 3 und 97 des
@@ -97,11 +97,11 @@ die Grenzkosten decken. Ebenfalls als Nebenerlöse der Infrastruktur gelten die
 Entgelte für die Benützung von Bauten, Anlagen, insbesondere Landflächen, und
 Einrichtungen im Sinne der Artikel 34 und 35 EBG.
 3 Lassen sich die Anforderungen nach den Absätzen 1 und 2 nicht anders darstellen,
-
 so muss die Infrastrukturbetreiberin eine Betriebskosten- und Leistungsrechnung
 führen. Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) regelt die Einzelheiten der Rechnungsführung.
-4 Das BAV kann ausländische Infrastrukturbetreiberinnen von der Pflicht zur Führung der Spartenrechnung befreien, wenn sich die ungedeckten Kosten der betreffenden Strecken auf andere Weise nachweisen lassen.
+4 Das BAV kann ausländische Infrastrukturbetreiberinnen von der Pflicht zur Füh-
 
+rung der Spartenrechnung befreien, wenn sich die ungedeckten Kosten der betreffenden Strecken auf andere Weise nachweisen lassen.
 Art. 4
 
 Ausnahme von der Pflicht zur Trennung
@@ -356,7 +356,6 @@ Statistik
 ihre Geschäftstätigkeit im konzessionierten Bereich vorlegen. Das BAV legt die
 Inhalte der Statistik in einer Richtlinie fest.
 2 Produktions- und Leistungsdaten sowie finanzielle Werte können im Rahmen der
-
 Statistik über den öffentlichen Verkehr pro Strecke oder Konzession publiziert
 werden.
 3 Die
@@ -383,12 +382,9 @@ Substanzerhalt der Infrastruktur
 1 Die Infrastrukturbetreiberinnen planen den Substanzerhalt ihrer Infrastruktur. Sie
 
 berücksichtigen dabei die Planungsgrundsätze nach Artikel 15 Absatz 1 und stimmen die wichtigsten Planungsinhalte mit dem BAV ab.
-2 Das
-
-BAV informiert die Infrastrukturbetreiberinnen mindestens zwei Jahre im
+2 Das BAV informiert die Infrastrukturbetreiberinnen mindestens zwei Jahre im
 Voraus über die Rahmenbedingungen für die Leistungsvereinbarungen nach Artikel
 51 EBG.
-
 3 Die Infrastrukturbetreiberinnen stellen die Abstimmung zwischen den Projekten
 
 des Substanzerhalts und den Massnahmen der Ausbauschritte nach Artikel 48c EBG
@@ -469,8 +465,8 @@ haben die Anliegen der betroffenen Kantone zu berücksichtigen.
 beauftragt die Eisenbahnunternehmen, die dazu erforderlichen Massnahmen für die
 Infrastruktur und das Rollmaterial zu entwickeln. Es bewertet die einzelnen Massnahmen, priorisiert sie und teilt sie in Dringlichkeitsstufen ein.
 5 Es erarbeitet aus ausgewählten Massnahmen der ersten Dringlichkeitsstufe ein
-
 Angebotskonzept für den Personenverkehr und den Gütertransport. Die dafür erforderlichen Infrastrukturmassnahmen bilden den jeweiligen Ausbauschritt.7
+
 Art. 17
 
 Änderung von Massnahmen
@@ -667,15 +663,13 @@ Mitfinanzierung durch die Kantone
 Artikel 57 Absatz 1 EBG gewichtet die gemeinsam von Bund und Kantonen im
 regionalen Personenverkehr bestellten Personen- und Zugskilometer je zur Hälfte.
 2 Das BAV berechnet jährlich die Beteiligungen für das nachfolgende Beitragsjahr
-
 anhand der Plandaten der für das Vorjahr abgeschlossenen Angebotsvereinbarungen
 nach Artikel 31a PBG17. Dabei berücksichtigt es die Angebote auf Strecken und
 Streckenabschnitten, für die Infrastrukturbeiträge aus dem Bahninfrastrukturfonds
 ausgerichtet werden. Es teilt den Kantonen das Ergebnis der Berechnung für das
 nachfolgende Beitragsjahr jeweils Ende Februar mit.
-3 Die Einlage wird dem Kanton quartalsweise seinem Kontokorrent bei der Schwei-
+3 Die Einlage wird dem Kanton quartalsweise seinem Kontokorrent bei der Schweizerischen Nationalbank belastet.
 
-zerischen Nationalbank belastet.
 Art. 24
 
 Investitionsplan
@@ -716,23 +710,19 @@ Konzessionierung, Planung und Finanzierung der Bahninfrastruktur. V
 vom 5. Oktober 199018 vorgesehenen Fällen fordert das BAV die Rückzahlung der
 Darlehen.
 3 Das BAV entscheidet über den Verzicht auf die Rückzahlung von Darlehen oder
+
 deren Umwandlung in Eigenkapital nach Artikel 51b Absatz 3 EBG. Bei Beträgen
 über 10 Millionen Franken handelt es im Einvernehmen mit der Eidgenössischen
 Finanzverwaltung (EFV).
-
 Art. 26
 
 Vereinbarungen über die Zusammenarbeit zwischen
 Transportunternehmen
 
-1 Die Transportunternehmen berücksichtigen bei Vereinbarungen über die Vergü-
-
-tung für die Benützung von Bauten, Anlagen und Einrichtungen (Art. 34 Abs. 2 und
+1 Die Transportunternehmen berücksichtigen bei Vereinbarungen über die Vergütung für die Benützung von Bauten, Anlagen und Einrichtungen (Art. 34 Abs. 2 und
 35 EBG), insbesondere von Landflächen und Verkaufsstellen, die Interessen der
 Besteller von Verkehrsangeboten nach Artikel 28 PBG19.
-2 Sie vereinbaren insbesondere Vergütungen, die neben der Anlastung der pagatori-
-
-schen Kosten eine kalkulatorische Verzinsung vorsehen. Diese darf in der Regel
+2 Sie vereinbaren insbesondere Vergütungen, die neben der Anlastung der pagatorischen Kosten eine kalkulatorische Verzinsung vorsehen. Diese darf in der Regel
 nicht mehr als fünf Franken pro Quadratmeter und Jahr betragen.
 
 6. Abschnitt: Finanzierung des Betriebs und des Substanzerhalts
@@ -954,8 +944,8 @@ finanzieren, so prüft das BAV, ob diese in die Ausbauplanung oder als untergeor
 aufgenommen werden können.
 
 2 Ist die Umsetzung der Massnahme möglich, so legt das BAV deren Finanzierung
-
 in der Vereinbarung so fest, dass dem Bund weder in der Bau- noch in der Betriebsphase Mehrkosten entstehen. Es berücksichtigt dabei folgende Grundsätze:
+
 a.
 
 Die durch die Massnahme ausgelösten Mehr- oder Minderkosten für Betrieb
@@ -980,7 +970,6 @@ funktionaler, zeitlicher und räumlicher Nähe zu ihr liegen.
 
 Absätze 1–4 sind auf bahnfremde Baumassnahmen Dritter, welche die
 Bahninfrastruktur berühren, sinngemäss anwendbar.
-
 6 Das BAV publiziert periodisch die Vorgabewerte für Anpassungen an die Teue-
 
 rung und den Kalkulationszinssatz aufgrund der konjunkturellen Entwicklung.
@@ -1014,12 +1003,10 @@ Konzessionierung, Planung und Finanzierung der Bahninfrastruktur. V
 
 742.120
 
-2 Für vorfinanzierte Massnahmen schliesst das UVEK mit den beteiligten Infrastruk-
-
-turbetreiberinnen oder Erstellergesellschaften Umsetzungsvereinbarungen ab.
+2 Für vorfinanzierte Massnahmen schliesst das UVEK mit den beteiligten Infrastrukturbetreiberinnen oder Erstellergesellschaften Umsetzungsvereinbarungen ab.
 3 Hat die Bundesversammlung nur die Projektierung einer Massnahme beschlossen,
-
 so beschränkt sich die Vorfinanzierung auf die Projektierungskosten.
+
 Art. 37
 
 Berichterstattung und Überwachung des Ausbaus
@@ -1036,14 +1023,34 @@ Berichterstattung.
 zungsvereinbarungen.
 3 Es erstellt jährlich einen Bericht über den Stand des Ausbaus.
 
+7a. Abschnitt:20 Vertrag über Systemaufgaben
+Art. 37a
+Der Vertrag über Systemaufgaben nach Artikel 37 EBG ist unbefristet. Er kann mit
+einer Frist von zwölf Monaten auf das Ende eines Kalenderjahres gekündigt werden.
+
 8. Abschnitt: Investitionen in Seilbahnen
 Art. 38
 1 Für Investitionen in Seilbahnen, die von Bund und Kantonen Abgeltungen nach
 
-den Artikeln 28–31c PBG20 erhalten, können Finanzierungsvereinbarungen abgeschlossen werden. Diese sind bis zum Abschluss des Projekts gültig.
+den Artikeln 28–31c PBG21 erhalten, können Finanzierungsvereinbarungen abgeschlossen werden. Diese sind bis zum Abschluss des Projekts gültig.
 2 Als Investitionen in die Infrastruktur der Seilbahnen im Sinne von Artikel 18a
 
-Buchstabe b des Seilbahngesetzes vom 23. Juni 200621 gelten 50 Prozent der Gesamtinvestition. Die Investitionsbeiträge werden à fonds perdu gewährt.
+Buchstabe b des Seilbahngesetzes vom 23. Juni 200622 gelten 50 Prozent der Gesamtinvestition. Die Investitionsbeiträge werden à fonds perdu gewährt.
+
+20
+21
+22
+
+Eingefügt durch Ziff. I 3 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit
+1. Juli 2020 (AS 2020 1915).
+SR 745.1
+SR 743.01
+
+15
+
+742.120
+
+Eisenbahnen
 
 9. Abschnitt: Schäden durch Naturereignisse
 Art. 39
@@ -1061,66 +1068,34 @@ Anrechnung anderer Leistungen
 Die Beiträge, die der Bund aufgrund anderer Erlasse leistet, und die Leistungen
 öffentlicher und privater Versicherungen werden bei der Bemessung der Finanzhilfe
 berücksichtigt.
-20
-21
-
-SR 745.1
-SR 743.01
-
-15
-
-742.120
 Art. 41
-
-Eisenbahnen
 
 Verfahren
 
 1 Die Infrastrukturbetreiberinnen reichen dem BAV innert Jahresfrist nach Eintritt
 
 der Schäden ein Gesuch mit den nötigen Nachweisen ein.
-2 Das BAV bestimmt die Höhe der Finanzhilfe aufgrund der eingereichten Unter-
-
-lagen und den Zeitpunkt der Auszahlung aufgrund der verfügbaren Kredite.
+2 Das BAV bestimmt die Höhe der Finanzhilfe aufgrund der eingereichten Unterlagen und den Zeitpunkt der Auszahlung aufgrund der verfügbaren Kredite.
 3 Es
 
 wacht über die bestimmungsgemässe Verwendung des Bundesbeitrags und
 prüft und genehmigt die Abrechnungen. Es kann in dringenden Fällen Vorschüsse
 gewähren.
 
-10. Abschnitt: Forschung22
+10. Abschnitt: Forschung23
 Art. 42
 1 Über Gesuche um Finanzierung von Forschung entscheidet das BAV. Es berück-
 
-sichtigt dabei den Nutzen für den Werterhalt und den effizienten und sicheren Betrieb der Bahninfrastruktur sowie die Abgrenzung zu anderen Förderinstrumenten.23
+sichtigt dabei den Nutzen für den Werterhalt und den effizienten und sicheren Betrieb der Bahninfrastruktur sowie die Abgrenzung zu anderen Förderinstrumenten.24
 2 Die Planungs- und Projektierungsarbeiten nach den Artikeln 48a–48e EBG gelten
 
 nicht als Forschung.
 3 Die
 
 allgemeinen Fördergrundsätze nach Artikel 9 des Bundesgesetzes vom
-14. Dezember 201224 über die Förderung der Forschung und der Innovation sind
+14. Dezember 201225 über die Förderung der Forschung und der Innovation sind
 anwendbar.
 
-11. Abschnitt: Schlussbestimmungen
-Art. 43
-
-Aufhebung eines anderen Erlasses
-
-Die Verordnung vom 4. November 200925 über die Konzessionierung und Finanzierung der Eisenbahninfrastruktur wird aufgehoben.
-Art. 44
-
-Übergangsbestimmungen
-
-1 Bestehende Finanzierungsvereinbarungen, aufgrund deren Mittel aus dem Fonds
-
-für Eisenbahngrossprojekte gewährt werden, bleiben in Kraft und werden ab dem
-1. Januar 2016 aus dem Bahninfrastrukturfonds finanziert.
-2 Die Leistungsvereinbarungen 2013–16 nach EBG bleiben in Kraft. Dabei wird der
-
-für 2016 vorgesehene Beitrag des Bundes und der beteiligten Kantone aus dem
-Bahninfrastrukturfonds gewährt.
-22
 23
 24
 25
@@ -1132,24 +1107,43 @@ Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017
 Fassung gemäss Ziff. I der V vom 16. Nov. 2016, in Kraft seit 1. Jan. 2017
 (AS 2016 4159).
 SR 420.1
-[AS 2009 5981, 2013 1649]
 
 Konzessionierung, Planung und Finanzierung der Bahninfrastruktur. V
 
 742.120
 
+11. Abschnitt: Schlussbestimmungen
+Art. 43
+
+Aufhebung eines anderen Erlasses
+
+Die Verordnung vom 4. November 200926 über die Konzessionierung und Finanzierung der Eisenbahninfrastruktur wird aufgehoben.
+Art. 44
+
+Übergangsbestimmungen
+
+1 Bestehende Finanzierungsvereinbarungen, aufgrund deren Mittel aus dem Fonds
+
+für Eisenbahngrossprojekte gewährt werden, bleiben in Kraft und werden ab dem
+1. Januar 2016 aus dem Bahninfrastrukturfonds finanziert.
+2 Die Leistungsvereinbarungen 2013–16 nach EBG bleiben in Kraft. Dabei wird der
+für 2016 vorgesehene Beitrag des Bundes und der beteiligten Kantone aus dem
+Bahninfrastrukturfonds gewährt.
 3 Ausbauprojekte aus den Leistungsvereinbarungen 2013–16, die am 31. Dezember
 
 2016 nicht fertiggestellt sind, werden im vorgesehenen Ausmass bis zu ihrem Abschluss weiterhin über Leistungsvereinbarungen finanziert.
-4 Bei Bauten, Anlagen, Einrichtungen und Fahrzeugen von Infrastrukturbetreiberin-
-
-nen bleiben die Folgekosten von Fremdfinanzierungen, die vor dem 1. Januar 2016
+4 Bei Bauten, Anlagen, Einrichtungen und Fahrzeugen von Infrastrukturbetreiberinnen bleiben die Folgekosten von Fremdfinanzierungen, die vor dem 1. Januar 2016
 vereinbart wurden, nach bisherigem Recht abgeltungsberechtigt.
+
 Art. 45
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2016 in Kraft.
+
+26
+
+[AS 2009 5981, 2013 1649]
 
 17
 
