@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "210.1"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "fr"
-version: "2015-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/210.1/versions/5117/show_as_json"
+version: "2020-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/210.1/versions/6590/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5717"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi d'application du code civil suisse
 
 (LACC)
 
-du 10.02.2012 (version entrée en vigueur le 01.07.2015)
+du 10.02.2012 (version entrée en vigueur le 01.07.2020)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -83,7 +83,7 @@ Décrète:
 
 <sup>1</sup> La Police cantonale est compétente, par un officier ou une officière de police judiciaire, pour prendre à l'égard de l'auteur-e de violence, de menaces ou de harcèlement les décisions suivantes:
 
-- a) l'expulsion immédiate du logement commun en cas de crise, pour une durée maximale de dix jours, avec l'interdiction d'y retourner et le retrait des clés y donnant accès;
+- a) l'expulsion immédiate du logement commun en cas de crise, pour une durée maximale de vingt jours, avec l'interdiction d'y retourner et le retrait des clés y donnant accès;
 - b) les arrêts de police pour une durée maximale de vingt-quatre heures, dans le but d'assurer l'exécution de la décision d'expulsion immédiate ou de protéger une victime d'un danger sérieux et imminent pour son intégrité physique ou psychique. Pour le surplus, les modalités des arrêts de police sont réglées par les articles 217 et suivants du code de procédure pénale suisse du 5 octobre 2007 relatifs à l'arrestation provisoire, applicables par analogie.
 
 <sup>2</sup> La décision est notifiée par l'officier ou l'officière de police judiciaire à l'auteur-e de l'atteinte. Cette personne-ci est informée de son droit de contester la décision et de la possibilité de s'adresser à un organisme de consultation.
@@ -92,7 +92,15 @@ Décrète:
 
 <sup>4</sup> Les décisions prises par la Police cantonale peuvent, dans les trois jours, faire l'objet d'une contestation auprès du président ou de la présidente du tribunal. Les règles de la procédure sommaire sont applicables; toutefois, la contestation n'a pas d'effet suspensif.
 
-<sup>5</sup> Le Conseil d'Etat fixe les conditions de la reconnaissance des organisations qui prennent en charge les auteur-e-s et les victimes d'actes de violence, de menaces ou de harcèlement. L'Etat peut participer, par le versement de contributions non remboursables, au financement de ces organisations ainsi qu'aux thérapies qu'elles dispensent.
+<sup>5</sup> Le Conseil d'Etat fixe les conditions de la reconnaissance des organisations qui prennent en charge les victimes et les auteur‑e‑s d'actes de violence, de menaces ou de harcèlement. L'Etat participe, par le versement de contributions non remboursables, au financement de ces organisations ainsi qu'aux prestations qu'elles dispensent.
+
+<sup>6</sup> En cas d'expulsion du logement commun prononcée conformément à l'article 6 al. 1 let. a, l'auteur‑e de violence est astreint‑e à des entretiens de sensibilisation auprès d'un organisme reconnu de prise en charge des auteur‑e‑s de violence domestique. Les modalités de ce suivi sont réglées par le Conseil d'Etat, par voie d'ordonnance.
+
+###### Art. 6b Communication des mesures (CCS 28b al. 3<sup>bis</sup>)
+
+<sup>1</sup> Les mesures prises en application des dispositions civiles de protection des victimes de violence, menaces et harcèlement doivent être communiquées à la Police cantonale, service cantonal chargé des problèmes de violence domestique au sens de l'article 8a al. 1 LACP.
+
+<sup>2</sup> Conformément à l'article 28b al. 3<sup>bis</sup> CCS, ces mesures sont communiquées à l'autorité de protection de l'enfant et de l'adulte si cela semble nécessaire à l'accomplissement de ses tâches, à la protection du demandeur ou si cela sert à l'exécution de la décision.
 
 ###### Art. 7 Personnes morales de droit cantonal (CCS 59)
 
@@ -806,12 +814,20 @@ Décrète:
 | 19.12.2014 | Art. 9a | introduit | 01.07.2015 | 2014_103 |
 | 19.12.2014 | Art. 14 | modifié | 01.07.2015 | 2014_103 |
 | 19.12.2014 | Art. 28 | modifié | 01.07.2015 | 2014_103 |
+| 24.06.2020 | Art. 6 al. 1, a) | modifié | 01.07.2020 | 2020_085 |
+| 24.06.2020 | Art. 6 al. 5 | modifié | 01.07.2020 | 2020_085 |
+| 24.06.2020 | Art. 6 al. 6 | introduit | 01.07.2020 | 2020_085 |
+| 24.06.2020 | Art. 6b | introduit | 01.07.2020 | 2020_085 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 10.02.2012 | 01.01.2013 | 2012_016 |
+| Art. 6 al. 1, a) | modifié | 24.06.2020 | 01.07.2020 | 2020_085 |
+| Art. 6 al. 5 | modifié | 24.06.2020 | 01.07.2020 | 2020_085 |
+| Art. 6 al. 6 | introduit | 24.06.2020 | 01.07.2020 | 2020_085 |
+| Art. 6b | introduit | 24.06.2020 | 01.07.2020 | 2020_085 |
 | Art. 9 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 9a | introduit | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 14 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |

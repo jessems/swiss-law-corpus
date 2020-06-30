@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "210.1"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2015-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/210.1/versions/5117/show_as_json"
+version: "2020-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/210.1/versions/6590/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5717"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
 (EGZGB)
 
-vom 10.02.2012 (Fassung in Kraft getreten am 01.07.2015)
+vom 10.02.2012 (Fassung in Kraft getreten am 01.07.2020)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -83,7 +83,7 @@ beschliesst:
 
 <sup>1</sup> Bei Gewalt, Drohungen oder Nachstellungen ist die Kantonspolizei über eine Offizierin oder einen Offizier der Gerichtspolizei zuständig, gegenüber der verletzenden Person:
 
-- a) im Krisenfall die sofortige Ausweisung aus der gemeinsamen Wohnung für die Dauer von bis zu 10 Tagen, verbunden mit einem Rückkehrverbot und der Abnahme der Wohnungsschlüssel, zu verfügen;
+- a) im Krisenfall die sofortige Ausweisung aus der gemeinsamen Wohnung für die Dauer von bis zu 20 Tagen, verbunden mit einem Rückkehrverbot und der Abnahme der Wohnungsschlüssel, zu verfügen;
 - b) Polizeihaft für die Dauer von bis zu 24 Stunden zu verfügen mit dem Ziel, die Vollstreckung der sofortigen Ausweisung sicherzustellen oder eine bedrohte Person vor einer unmittelbaren und ernsthaften Gefährdung ihrer körperlichen oder psychischen Integrität zu schützen. Ausserdem werden die Einzelheiten der Polizeihaft in den Artikeln 217 ff. der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 über die vorläufige Festnahme geregelt, die sinngemäss gelten.
 
 <sup>2</sup> Die Offizierin oder der Offizier der Gerichtspolizei stellt die Verfügung der verletzenden Person zu. Diese wird auf ihr Recht, die Verfügung anzufechten, und auf die Möglichkeit hingewiesen, sich an eine Beratungsstelle zu wenden.
@@ -92,7 +92,15 @@ beschliesst:
 
 <sup>4</sup> Gegen die Verfügungen der Kantonspolizei kann bei der Gerichtspräsidentin oder beim Gerichtspräsidenten innert drei Tagen Einsprache erhoben werden. Es gelten die Regeln über das summarische Verfahren; die Einsprache hat jedoch keine aufschiebende Wirkung.
 
-<sup>5</sup> Der Staatsrat legt die Voraussetzungen für die Anerkennung von Organisationen fest, die Urheberinnen und Urheber oder Opfer von Gewalt, Drohungen und Nachstellungen betreuen. Der Staat kann sich mit der Ausrichtung von nicht rückzahlbaren Beiträgen an der Finanzierung dieser Organisationen und der von ihnen angebotenen Therapien beteiligen.
+<sup>5</sup> Der Staatsrat legt die Voraussetzungen für die Anerkennung von Organisationen fest, die Opfer oder Urheberinnen und Urheber von Gewalt, Drohungen oder Nachstellungen begleiten. Der Staat beteiligt sich mit der Ausrichtung von nicht rückzahlbaren Beiträgen an der Finanzierung dieser Organisationen und an den Leistungen, die sie erbringen.
+
+<sup>6</sup> Bei einer Ausweisung aus der gemeinsamen Wohnung gemäss Artikel 6 Abs. 1 Bst. a wird die Gewalt ausübende Person verpflichtet, bei einer Organisation, die auf die Begleitung von Urheberinnen und Urhebern häuslicher Gewalt spezialisiert ist, an Sensibilisierungsgesprächen teilzunehmen. Der Staatsrat legt die Einzelheiten der Begleitung in einer Verordnung fest.
+
+###### Art. 6b Meldung von Massnahmen (ZGB 28b Abs. 3<sup>bis</sup>)
+
+<sup>1</sup> Die Massnahmen, die in Anwendung der zivilrechtlichen Bestimmungen zum Schutz der Opfer von Gewalt, Drohungen oder Nachstellungen ergriffen werden, müssen der Kantonspolizei, welche die zuständige kantonale Stelle für Fälle häuslicher Gewalt im Sinne von Artikel 8a Abs. 1 EGStGB ist, gemeldet werden.
+
+<sup>2</sup> Gemäss Artikel 28b Abs. 3<sup>bis</sup> ZGB werden diese Massnahmen der Kindes- und Erwachsenenschutzbehörde mitgeteilt, soweit dies zu deren Aufgabenerfüllung oder zum Schutz der klagenden Person notwendig erscheint oder der Vollstreckung des Entscheides dient.
 
 ###### Art. 7 Juristische Personen des kantonalen Rechts (ZGB 59)
 
@@ -806,12 +814,20 @@ beschliesst:
 | 19.12.2014 | Art. 9a | eingefügt | 01.07.2015 | 2014_103 |
 | 19.12.2014 | Art. 14 | geändert | 01.07.2015 | 2014_103 |
 | 19.12.2014 | Art. 28 | geändert | 01.07.2015 | 2014_103 |
+| 24.06.2020 | Art. 6 Abs. 1, a) | geändert | 01.07.2020 | 2020_085 |
+| 24.06.2020 | Art. 6 Abs. 5 | geändert | 01.07.2020 | 2020_085 |
+| 24.06.2020 | Art. 6 Abs. 6 | eingefügt | 01.07.2020 | 2020_085 |
+| 24.06.2020 | Art. 6b | eingefügt | 01.07.2020 | 2020_085 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 10.02.2012 | 01.01.2013 | 2012_016 |
+| Art. 6 Abs. 1, a) | geändert | 24.06.2020 | 01.07.2020 | 2020_085 |
+| Art. 6 Abs. 5 | geändert | 24.06.2020 | 01.07.2020 | 2020_085 |
+| Art. 6 Abs. 6 | eingefügt | 24.06.2020 | 01.07.2020 | 2020_085 |
+| Art. 6b | eingefügt | 24.06.2020 | 01.07.2020 | 2020_085 |
 | Art. 9 | geändert | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 9a | eingefügt | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 14 | geändert | 19.12.2014 | 01.07.2015 | 2014_103 |
