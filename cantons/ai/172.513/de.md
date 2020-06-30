@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "172.513"
 title: "Gebührentarif"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/6368/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/188837/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1686"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Appenzell Innerrhoden
 
 Gebührentarif
 (GebT)
-vom 17. September 2019 (Stand 1. Januar 2020)
+vom 17. September 2019 (Stand 1. Juli 2020)
 Die Standeskommission des Kantons Appenzell I.Rh.,
 gestützt auf Art. 12 und 26 der Gebührenverordnung vom 24. Juni 2019,
 beschliesst:
@@ -1289,8 +1289,7 @@ Art. 35
 
 Eichwesen (Verordnung über das Eichwesen)
 
-Die Reiseauslagen des Eichamts werden pauschal entschädigt (Art. 6
-EichgebV) bei Eichungen und Kontrollen:
+Die amtlichen Reiseauslagen werden pauschal entschädigt (Art. 6 EichgebV) bei Eichungen und Kontrollen: *
 1
 
 1.
@@ -1303,11 +1302,11 @@ von anderen Messmitteln: pro Betrieb mit
 25.--;
 15.--.
 
-Die Auslagen des Eichamts für die Reise und für den Transport von
-Gewichten zur Eichung und Kontrollen von Waagen mit einer Wiegefähigkeit
-bis 2000 kg werden pauschal entschädigt. Sind in einem Betrieb mehrere
-Waagen zu eichen, wird die Pauschale für die Waage mit der höchsten Wiegefähigkeit erhoben und für jede weitere Waage ein Zuschlag von 10% der
-für sie gültigen Pauschale. Die Pauschale beträgt bei Wiegefähigkeit:
+Die amtlichen Auslagen im Eichwesen für die Reise und für den Transport
+von Gewichten zur Eichung und die Kontrollen von Waagen mit einer Wiegefähigkeit bis 2000 kg werden pauschal entschädigt. Sind in einem Betrieb
+mehrere Waagen zu eichen, wird die Pauschale für die Waage mit der
+höchsten Wiegefähigkeit erhoben und für jede weitere Waage ein Zuschlag
+von 10% der für sie gültigen Pauschale. Die Pauschale beträgt bei Wiegefähigkeit: *
 2
 
 1.
@@ -1318,7 +1317,6 @@ für sie gültigen Pauschale. Die Pauschale beträgt bei Wiegefähigkeit:
 6.
 7.
 8.
-3
 
 bis 20 kg
 20 kg bis 50 kg
@@ -1329,18 +1327,24 @@ bis 20 kg
 1000 kg bis 1500 kg
 1500 kg bis 2000 kg
 
-Die übrigen Auslagen des Eichamts werden nach Aufwand erhoben.
+15.-19.-25.-35.-40.-51.-62.-78.--
 
+Die übrigen amtlichen Auslagen im Eichwesen werden nach Aufwand erhoben. *
+3
+
+20
+
+Kanton Appenzell Innerrhoden
 Art. 36
 1
 
-20
+172.513
 
 Inkrafttreten
 
 Dieser Standeskommissionsbeschluss tritt am 1. Januar 2020 in Kraft.
 
-15.-19.-25.-35.-40.-51.-62.-78.--
+21
 
 172.513
 
@@ -1367,7 +1371,37 @@ Erstfassung
 
 2019-23
 
-21
+23.06.2020
+
+01.07.2020
+
+Art. 35 Abs. 1
+
+geändert
+
+2020-18
+
+23.06.2020
+
+01.07.2020
+
+Art. 35 Abs. 2
+
+geändert
+
+2020-18
+
+23.06.2020
+
+01.07.2020
+
+Art. 35 Abs. 3
+
+geändert
+
+2020-18
+
+22
 
 172.513
 
@@ -1394,4 +1428,34 @@ Erstfassung
 
 2019-23
 
-22
+Art. 35 Abs. 1
+
+23.06.2020
+
+01.07.2020
+
+geändert
+
+2020-18
+
+Art. 35 Abs. 2
+
+23.06.2020
+
+01.07.2020
+
+geändert
+
+2020-18
+
+Art. 35 Abs. 3
+
+23.06.2020
+
+01.07.2020
+
+geändert
+
+2020-18
+
+23
