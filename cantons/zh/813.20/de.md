@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "813.20"
 title: "Spitalplanungs- und -finanzierungsgesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/133769/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/189041/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23869"
 format: "pdf"
 ---
@@ -49,7 +49,7 @@ Leistungseinheit:
 von Diagnosen und Behandlungen,
 Leistungsgruppen: Zusammenzug von medizinischen Leistungseinheiten nach medizinischen und ökonomischen
 Kriterien zur Vergabe von Leistungsaufträgen,
-1. 1. 18 - 99
+1. 7. 20 - 109
 
 1
 
@@ -118,7 +118,7 @@ a. die für eine bedarfsgerechte Spitalversorgung erforderlich sind,
 b. mit denen die Zielsetzungen gemäss § 4 bestmöglich verwirklicht
 werden können,
 c. welche die Anforderungen gemäss § 5 bestmöglich erfüllen.
-2 Zur Förderung des Wettbewerbs können über den Bedarf hinausgehende Leistungsaufträge erteilt werden.
+2 . . .14
 § 7. 1 Der Regierungsrat genehmigt die Spitalplanung und be- d. Spitalliste
 schliesst die Spitalliste, mit der den Spitälern und Geburtshäusern die
 Leistungsaufträge, gegliedert in Leistungsgruppen, zugesprochen werden. Bei verändertem Bedarf passt er die Spitalliste an.
@@ -131,17 +131,15 @@ Nähere zu den Leistungsaufträgen vereinbaren. Kommt keine Einigung zustande, e
 5 Die Publikation der Spitalliste im Amtsblatt kann sich auf die
 Verteilung der Leistungsgruppen auf die Spitäler und Geburtshäuser
 beschränken.
-
-1. 1. 18 - 99
+6 Die Direktion passt den Anhang der Spitalliste soweit notwendig
+an Änderungen der eidgenössischen Tarifstrukturen und die medizinische Entwicklung an.
+1. 7. 20 - 109
 
 3
 
 813.20
 
 Spitalplanungs- und -finanzierungsgesetz (SPFG)
-
-6 Die Direktion passt den Anhang der Spitalliste soweit notwendig
-an Änderungen der eidgenössischen Tarifstrukturen und die medizinische Entwicklung an.
 
 e. Dauer der
 Leistungsaufträge
@@ -182,15 +180,16 @@ d. Nichtpflichtleistungen, die im Rahmen neuer Untersuchungs- und
 Behandlungsmethoden erbracht werden,
 e. Leistungen, die im Rahmen neuer Versorgungsmodelle erbracht
 werden.
+2 Subventionen nach Abs. 1 lit. a werden in der Regel nur in dem
+Umfang gewährt, in dem die ungedeckten Kosten nicht durch Gewinne
+aus Zusatzleistungen gedeckt werden können.
+
 4
 
 Spitalplanungs- und -finanzierungsgesetz (SPFG)
 
 813.20
 
-2 Subventionen nach Abs. 1 lit. a werden in der Regel nur in dem
-Umfang gewährt, in dem die ungedeckten Kosten nicht durch Gewinne
-aus Zusatzleistungen gedeckt werden können.
 3 Subventionen werden in der Regel in der Form von leistungsbezogenen Pauschalen gewährt.
 
 § 12. 1 Der Regierungsrat kann den Listenspitälern Darlehen bis Finanzierung
@@ -220,7 +219,8 @@ die entsprechende Auszahlung.
 § 15. Die Direktion kann einen angemessenen Beitrag bis zu 100% Hospitalisaan die ungedeckten Kosten von Behandlungen von Zürcher Patientin- tionen in Nichtnen und Patienten ausrichten, wenn diese aus medizinischen Gründen listenspitälern
 in Vertragsspitälern oder Spitälern ohne KVG-Bezug hospitalisiert
 werden müssen.
-1. 1. 18 - 99
+
+1. 7. 20 - 109
 
 5
 
@@ -309,7 +309,7 @@ die Spitäler für bestimmte Untersuchungen und Behandlungen von der
 Dokumentationspflicht ganz oder teilweise befreien.
 4 Die Direktion kann jederzeit umfassend Einsicht in die Patientenunterlagen nehmen.
 
-1. 1. 18 - 99
+1. 7. 20 - 109
 
 7
 
@@ -394,7 +394,7 @@ b. Bei den übrigen Spitälern werden sie zu ihrem Restbuchwert in ein
 Darlehen zugunsten des Kantons und zulasten der Eigentümer der
 Anlagen umgewandelt.
 
-1. 1. 18 - 99
+1. 7. 20 - 109
 
 9
 
@@ -467,9 +467,11 @@ Inkrafttreten: 1. Januar 2012.
 12 Fassung gemäss Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 201304-19). In Kraft seit 1. Januar 2018.
 13 Eingefügt durch G vom 12. Juni 2017 (OS 72, 562; ABl 2016-07-08). In Kraft
 seit 1. Januar 2018.
+14 Aufgehoben durch G vom 30. September 2019 (OS 75, 326; ABl 2018-11-02).
+In Kraft seit 1. Juli 2020.
 2
 
-1. 1. 18 - 99
+1. 7. 20 - 109
 
 11
 
