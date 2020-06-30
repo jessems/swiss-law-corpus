@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/142"
 title: "Ordonnance du 25 novembre 1998 sur l'accès au réseau ferroviaire (OARF)"
 short: "OARF"
 lang: "fr"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/142/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-142-20190101-fr-pdf-a.pdf"
+version: "2020-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/142/20200701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-142-20200701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’accès au réseau ferroviaire
 742.122
 
 (OARF)
-du 25 novembre 1998 (Etat le 1er janvier 2019)
+du 25 novembre 1998 (Etat le 1er juillet 2020)
 
 Le Conseil fédéral suisse,
 vu les art. 9a, al. 3 et 6, 9b, al. 4, 9c, al. 4, et 97 de la loi fédérale du
@@ -105,12 +105,11 @@ Capacité financière
 ses indications laissent supposer qu’elle est à même de remplir pendant au moins un
 an ses obligations financières.
 2 Si la capacité financière est insuffisante, mais qu’un assainissement financier est en
-
 cours, l’OFT peut octroyer une autorisation provisoire pour une période maximale
 de six mois.
 3 Les indications à fournir pour attester de la capacité financière sont définies à
-l’annexe 1.6
 
+l’annexe 1.6
 Art. 5a7
 
 Garanties financières pour les gestionnaires d’infrastructure
@@ -163,20 +162,20 @@ Couverture d’assurance
 qu’elle est assurée contre les conséquences de la responsabilité civile pour au moins
 100 millions de francs par sinistre ou lorsqu’elle présente des sécurités équivalentes.
 2 Si le contrat d’assurance arrive à échéance avant la date indiquée dans l’attestation
-
 d’assurance, la compagnie d’assurance s’engage à couvrir malgré tout les prétentions en dommages et intérêts jusqu’au retrait de l’autorisation selon les dispositions
 du contrat, mais au plus tard pendant les quinze jours à compter de la date à partir de
 laquelle l’OFT a été informé de la fin du contrat. Est réputé jour du retrait celui où la
 décision de retrait est entrée en force.
+
 Art. 6
 
 Honorabilité des responsables de la gestion
 (art. 8d, al. 1, let. c, LCdF)
 
 1 Au cours des dix années qui précèdent le dépôt de la demande, l’entreprise de
+
 transport ferroviaire et les personnes chargées de sa gestion ne doivent pas avoir été
 condamnées pour:
-
 a.
 
 un crime;
@@ -204,7 +203,7 @@ Art. 7
 Prescriptions du droit du travail, conditions de travail de la branche
 (art. 8d, al. 1, let. d, LCdF)
 
-L’entreprise de transport ferroviaire présente sa convention collective de travail. A
+L’entreprise de transport ferroviaire présente sa convention collective de travail. À
 défaut de convention collective de travail, elle fournit à l’OFT au moins des indications sur les salaires, sur le temps de travail hebdomadaire et sur le droit aux vacances.
 8
 
@@ -236,9 +235,8 @@ Art. 9a
 
 Contenu12
 
-1 Chaque plan d’utilisation du réseau comprend un graphique réticulaire et notam-
+1 Chaque plan d’utilisation du réseau comprend un graphique réticulaire et notamment des indications sur:
 
-ment des indications sur:
 a.
 
 les sillons réservés aux corridors de fret européens;
@@ -264,7 +262,7 @@ les restrictions dues à des fermetures prolongées de tronçon.
 2 Si nécessaire, il contient des indications sur les heures prévues d’arrivée, de départ
 
 et de passage.
-3 …13
+3 ...13
 
 9
 10
@@ -366,7 +364,6 @@ Délais pour la réservation des sillons
 L’OFT fixe les délais concernant les demandes de réservation et la procédure
 d’attribution en même temps que les dates relatives à la procédure de l’horaire.
 2 Si une entreprise demande un sillon en dehors des délais prévus à l’al. 1, mais au
-
 moins 60 jours avant la première course, elle est informée dans les 30 jours si le
 sillon souhaité est encore disponible.
 3 Le dernier délai pour une demande de sillon échoit
@@ -437,6 +434,7 @@ expéditeurs ou les destinataires.25
 tionnaire d’infrastructure assume ses propres coûts et les coûts de remplacement des
 trains. L’entreprise de transport ferroviaire assume ses propres coûts.27
 5 Dans les autres transports, le gestionnaire d’infrastructure indemnise les entreprises
+
 de transport ferroviaire à hauteur des surcoûts des prestations de transport liés à la
 déviation. L’OFT règle le calcul de l’indemnité.28
 6 Si le gestionnaire d’infrastructure n’a pas communiqué la fermeture dans les délais,
@@ -537,7 +535,6 @@ Convention-cadre
 port (art. 9a, al. 4, LCdF) peuvent conclure une convention-cadre sur l’accès au
 réseau. Cette convention fixe les caractéristiques des sillons à attribuer.38
 2 La convention-cadre est conclue en général pour deux périodes d’horaire, mais au
-
 maximum pour dix ans.
 3 Elle ne doit pas garantir de droits d’usage exclusifs.
 4 Le gestionnaire d’infrastructure peut la résilier dans la perspective d’une meilleure
@@ -619,7 +616,6 @@ remplacement (horaire d’urgence). Il publie l’horaire d’urgence de manièr
 disponibles. Les correspondances en transport de voyageurs indiquées dans l’horaire
 d’urgence doivent être garanties.
 4 Si la perturbation entraîne une fermeture du tronçon qui dure plus de trois jours, le
-
 gestionnaire d’infrastructure détermine la part de trafic marchandises des différentes
 entreprises de transport ferroviaire sur le tronçon concerné et sur le tronçon
 d’évitement.41 Il attribue les sillons sur le tronçon d’évitement aux entreprises de
@@ -672,7 +668,7 @@ b.
 l’admissibilité du recours aux sous-traitants ou entreprises partenaires et les
 informations à échanger dans ce cas;
 
-c.43 …
+c.43 ...
 d.
 
 la durée de la convention;
@@ -815,8 +811,8 @@ b.
 par train selon l’usure que génèrent ses véhicules (prix de base lié à l’usure).
 
 3 Le prix de base lié au sillon est conditionné par les coefficients, suppléments et
-
 rabais suivants:
+
 a.
 
 un coefficient lié à la demande par sillon;
@@ -952,7 +948,7 @@ Chemins de fer
 
 Bonus-bruit
 
-1 A condition d’en faire la demande, l’entreprise de transport ferroviaire a droit, pour
+1 À condition d’en faire la demande, l’entreprise de transport ferroviaire a droit, pour
 
 les courses du trafic marchandises avec des véhicules équipés de freins à disques, de
 freins à tambour ou de sabots de frein en matériau composite, à un bonus-bruit de:
@@ -978,8 +974,8 @@ de freins à disques et dont les roues ont un diamètre supérieur ou égal à
 d’autres systèmes de freinage ou de systèmes de freinage combinés. Cela étant, il
 tient compte de la valeur admise et des valeurs d’exploitation.
 3 Les demandes de bonus-bruit doivent être présentées à l’OFT pour une année civile
-
 et au plus tard fin juin de l’année suivante. Elles comprennent:
+
 a.
 
 une liste des véhicules pour lesquels le bonus-bruit est demandé;
@@ -999,11 +995,8 @@ demande.
 
 3bis Le droit au bonus-bruit est caduc si le délai de présentation des demandes n’est
 pas respecté.58
-4 Les
-
-demandes approuvées par l’OFT sont présentées aux gestionnaires
+4 Les demandes approuvées par l’OFT sont présentées aux gestionnaires
 d’infrastructure concernés.
-
 5 Le bonus-bruit est restitué par les gestionnaires d’infrastructure.
 
 Art. 19c59
@@ -1011,7 +1004,6 @@ Art. 19c59
 Rabais pour dispositif d’arrêt automatique ETCS60
 
 1 Sur demande, un rabais de 25 000 francs par année et par équipement de véhicule
-
 est accordé sur le prix du sillon pour les courses sur les tronçons équipés du dispositif d’arrêt automatique ETCS.
 
 57
@@ -1035,7 +1027,6 @@ Accès au réseau ferroviaire. O
 742.122
 
 2 Le rabais est accordé jusqu’au 31 décembre 2024 pour les véhicules mis en service
-
 avant le 1er janvier 2013 qui ne circulent ni sur le tronçon Mattstetten – Rothrist ni
 sur les lignes de base du Loetschberg, du Saint-Gothard ou du Ceneri.
 3 Les véhicules dont l’équipement ETCS a été subventionné par la Confédération ne
@@ -1054,8 +1045,9 @@ Redevance d’annulation
 sillon qui lui est attribué définitivement, une redevance d’annulation est perçue au
 lieu du prix du sillon. Cette redevance couvre notamment les frais d’administration
 occasionnés et une partie des frais de mise à disposition.
-2 La redevance d’annulation se calcule à partir du prix de base lié au sillon conformément à l’art. 19, al. 3, let. a à c, multiplié par les coefficients suivants:
+2 La redevance d’annulation se calcule à partir du prix de base lié au sillon confor-
 
+mément à l’art. 19, al. 3, let. a à c, multiplié par les coefficients suivants:
 a.
 
 0,2 en cas de renonciation 60 jours à l’avance;
@@ -1123,8 +1115,8 @@ s’élève à 0,0027 franc par kilomètre de l’offre, à l’exception des co
 
 verture est déterminé par les recettes de la vente de titres de transport, des réservations, des suppléments et du transport de bagages.66
 2 L’autorité concédante fixe de la manière suivante la contribution de couverture du
-
 transport des voyageurs soumis à concession:
+
 a.
 
 pour les services commandés, elle est fixée 18 mois avant le début de
@@ -1346,7 +1338,7 @@ Prestations de service
 
 Les prestations de service peuvent aussi être achetées à des prix librement négociables auprès d’autres entreprises que les gestionnaires d’infrastructure. Elles ne font
 pas partie de l’accès au réseau et comprennent notamment:
-a.86 …
+a.86 ...
 b.
 
 les prestations de distribution;
@@ -1374,9 +1366,8 @@ Droit de contrôle du gestionnaire d’infrastructure
 
 1 Le gestionnaire d’infrastructure peut contrôler si les entreprises de transport ferro-
 
-viaire respectent les prescriptions. A moins de soupçons objectivement fondés, les
+viaire respectent les prescriptions. À moins de soupçons objectivement fondés, les
 contrôles ne doivent pas entraver l’exploitation.88
-
 82
 83
 84
@@ -1413,29 +1404,25 @@ mis en danger, le gestionnaire d’infrastructure peut interdire à un train de 
 sa course. Il en informe l’OFT dans un délai de trois jours ouvrables.
 Art. 2589
 
-Commission d’arbitrage
+RailCom
 
-1 Les membres de la commission d’arbitrage selon l’art. 40a LCdF ne doivent pas
+1 La Commission des chemins de fer (RailCom) notifie sa décision aux parties dans
 
-nécessairement être des ressortissants suisses.
-2 La commission est tenue d’arrêter sa décision dans les deux mois suivant la fin de
+les deux mois qui suivent la fin de l’instruction.
+2 Lorsqu’elle doit apprécier des questions de principe qui touchent la loi du 6 oc-
 
-l’instruction et de la notifier aux parties.
-3 Lorsqu’elle doit apprécier des questions de principe qui touchent la loi du 6 oc-
+tobre 1995 sur les cartels90, elle invite la commission de la concurrence à prendre
+position. Elle mentionne l’avis de celle-ci dans sa décision.
+3 Elle assume les tâches énumérées à l’art. 20 du règlement (UE) no 913/201091. Elle
+échange les informations et les données requises avec les autres organismes de
+contrôle compétents.
 
-tobre 1995 sur les cartels90, elle consulte la commission des cartels. Elle mentionne
-l’avis de celle-ci dans sa décision.
 Art. 26
 
 Consultation des conventions
 
-1 L’OFT
-
-et la commission d’arbitrage peuvent demander au gestionnaire
-d’infrastructure de leur soumettre les conventions pour consultation.
-
+1 ...92
 2 Celui qui peut justifier d’un intérêt digne de protection, notamment celui qui utilise
-
 un tronçon ou envisage de l’utiliser, peut demander qu’on lui communique les prix
 des sillons. La commission d’arbitrage statue sur les litiges concernant le droit de
 consultation.
@@ -1456,12 +1443,19 @@ service qui a délivré l’autorisation.
 
 89
 90
+91
+
+92
 
 20
 
-Nouvelle teneur selon le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1651).
+Nouvelle teneur selon le ch. I 4 de l’O du 13 mai 2020 sur l’organisation de
+l’infrastructure ferroviaire, en vigueur depuis le 1er juil. 2020 (RO 2020 1915).
 RS 251
+Règlement (UE) no 913/2010 du Parlement européen et du Conseil du 22 septembre 2010
+relatif au réseau ferroviaire européen pour un fret compétitif, version du JO L 276 du
+20.10.2010, p. 22.
+Abrogé par le ch. I 4 de l’O du 13 mai 2020 sur l’organisation de l’infrastructure ferroviaire, avec effet au 1er juil. 2020 (RO 2020 1915).
 
 Accès au réseau ferroviaire. O
 
@@ -1475,14 +1469,14 @@ Modification du droit en vigueur
 
 742.122
 
-…91
+...93
 Art. 29
 
 Dispositions transitoires
 
 1 Pour les services de transport commandés en vertu de l’ordonnance du 18 décem-
 
-bre 1995 sur les indemnités92, les prix des sillons valables lors de l’entrée en vigueur
+bre 1995 sur les indemnités94, les prix des sillons valables lors de l’entrée en vigueur
 de la présente ordonnance et les indemnités pour les gares et tronçons communs
 actuels resteront en vigueur jusqu’au changement d’horaire de 1999. Le délai mentionné à l’art. 20, al. 1, let. a, s’appliquera la première fois à l’année de l’horaire
 2001/2002.
@@ -1492,7 +1486,7 @@ voies étrangères avant l’entrée en vigueur de la présente ordonnance verro
 demandes d’autorisation d’accès au réseau être traitées comme des demandes de
 renouvellement de cette autorisation. L’OFT accordera un délai de 6 à 24 mois pour
 les adaptations nécessaires qui résultent du nouveau droit. Aucun certificat de sécurité n’est nécessaire pendant ce délai.
-Art. 29a93
+Art. 29a95
 
 Dispositions transitoires de la modification du 29 mai 2013
 
@@ -1500,7 +1494,6 @@ Dispositions transitoires de la modification du 29 mai 2013
 
 valables jusqu’à leur expiration.
 2 Une autorisation d’accès au réseau n’est pas exigée avant le 1er janvier 2015 des
-
 entreprises de transport ferroviaire qui effectuent des courses exclusivement sur
 leurs propres tronçons à voie normale.
 3 Une autorisation d’accès au réseau n’est pas exigée avant le 1er janvier 2016 des
@@ -1513,9 +1506,9 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1999.
 
-91
-92
 93
+94
+95
 
 Les mod. peuvent être consultées au RO 1999 1070.
 RS 742.101.1
@@ -1528,7 +1521,7 @@ Introduit par le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2
 
 Chemins de fer
 
-Annexe 194
+Annexe 196
 (art. 5)
 
 Indications sur la capacité financière
@@ -1577,17 +1570,18 @@ points visés au ch. 1.
 disponibles à l’intérieur du pays, l’OFT peut exiger une garantie bancaire ou la
 caution d’une entreprise suisse solvable.
 
-94
+96
 
 22
 
 Nouvelle teneur selon le ch. II al. 1 de l’O du 29 mai 2013, en vigueur depuis le
 1er juil. 2013 (RO 2013 1651).
 
+742.122
+
 Accès au réseau ferroviaire. O
 
-742.122
-Annexe 295
+Annexe 297
 (art. 19a, al. 6)
 
 Lignes en zone frontalière
@@ -1601,11 +1595,11 @@ Basel Bad Bf–Frontière (–Basel Bad Rbf)
 
 3.
 
-Basel Bad Bf–Frontière d’infrastructure BEV96/CFF–Basel SBB PB97/RB98
+Basel Bad Bf–Frontière d’infrastructure BEV98/CFF–Basel SBB PB99/RB100
 
 4.
 
-Basel RB-Nordkopf–Basel St. Jakob–Basel GB99–Basel SBB
+Basel RB-Nordkopf–Basel St. Jakob–Basel GB101–Basel SBB
 
 5.
 
@@ -1636,18 +1630,16 @@ Schaffhausen–Frontière (–Gottmadingen)
 16. Genève-Cornavin–La Plaine–Frontière (France)
 17. Chiasso Smistamento–Frontière (Italie)
 
-95
-96
 97
-98
-99
 
 Nouvelle teneur selon le ch. II de l’O du 5 sept. 2018, en vigueur depuis le 1er janv. 2019
 (RO 2018 3277).
+98
 BEV: Bundeseisenbahnvermögen (de la République fédérale d’Allemagne)
+99
 PB: Personenbahnhof (gare voyageurs)
-RB: Rangierbahnhof (gare de triage)
-GB: Güterbahnhof (gare marchandises)
+100 RB: Rangierbahnhof (gare de triage)
+101 GB: Güterbahnhof (gare marchandises)
 
 23
 
