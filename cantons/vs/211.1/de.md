@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "211.1"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2018-02-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/211.1/versions/2403/show_as_json"
+version: "2020-07-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/211.1/versions/2661/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18982"
 format: "lexwork"
 ---
@@ -15,15 +15,15 @@ Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
 (EGZGB)
 
-vom 24.03.1998 (Stand 01.02.2018)
+vom 24.03.1998 (Stand 01.07.2020)
 
 Der Grosse Rat des Kantons Wallis
 
-eingesehen den Artikel 52 des Schlusstitels des Zivilgesetzbuches;
+eingesehen Artikel 52 des Schlusstitels des Zivilgesetzbuches;
 
 eingesehen die Artikel 31 und 42 Absätze 1 und 2 der Verfassung des Kantons Wallis;
 
-auf Vorschlag des Staatsrates,
+auf Vorschlag des Staatsrates, \*
 
 verordnet:
 
@@ -107,7 +107,8 @@ verordnet:
 
 <sup>1</sup> Dem zuständigen Departement kommen folgende Aufgaben zu:
 
-- a) die Ausübung der Amtsbefugnisse der Aufsichtsbehörde im Bereich des Zivilstandswesens, im Rahmen der entsprechenden kantonalen Gesetzgebung (Art. 39 ff. ZGB);
+- a) \* die Vollstreckung angeordneter elektronischer Überwachungsmassnahmen gemäss der Bestimmung über Gewalt, Drohungen oder Nachstellungen (Art. 28b ZGB);
+- a<sup>bis</sup>) \* die Ausübung der Befugnisse der Aufsichtsbehörde für das Zivilstandswesen im Rahmen der einschlägigen kantonalen Gesetzgebung (Art. 39ff ZGB);
 - b) die Klageerhebung zur Auflösung einer juristischen Person, deren Zweck rechts- oder sittenwidrig geworden ist;
 - c) \* die Aufsicht über die Stiftungen, die nach ihrer Bestimmung dem Kanton oder mehreren Bezirken desselben angehören (Art. 84 ZGB);
 - d) die Änderungen der Organisation, des Zwecks oder der Auflagen einer Stiftung, ungeachtet der entsprechend ihrem Zweck zuständigen kantonalen Behörde (Art. 85, 86, 86a und 88 Abs. 1 ZGB);
@@ -267,6 +268,12 @@ Die letztwilligen Verfügungen sowie die Erbverträge werden einerseits der kant
 
 #### 1.2.2.1 Personenrecht
 
+###### Art. 20a \* Elektronische Überwachung
+
+<sup>1</sup> Die für die Vollstreckung von Strafen und Massnahmen zuständige Dienststelle ist für die Vollstreckung angeordneter elektronischer Überwachungsmassnahmen zuständig, die gemäss der Bestimmung über Gewalt, Drohungen oder Nachstellungen verhängt werden.
+
+<sup>2</sup> Das in der Verordnung über die elektronische Überwachung vorgesehene Verfahren gilt sinngemäss.
+
 ###### Art. 21 Namensänderung
 
 <sup>1</sup> Die Namensänderung beim Jugendlichen kann nur nach Anhörung seiner nächsten Verwandten in aufsteigender Linie ausgesprochen werden.
@@ -313,7 +320,12 @@ Die letztwilligen Verfügungen sowie die Erbverträge werden einerseits der kant
 
 ###### Art. 27 Adoption
 
-<sup>1</sup> Das Adoptionsgesuch ist an das zuständige Departement zu richten, welches nach einer Untersuchung beim kantonalen Jugendamt entscheidet. \*
+<sup>1</sup> Das Adoptionsgesuch ist an das zuständige Departement zu richten. Im Falle der Adoption eines minderjährigen Kindes entscheidet das Departement nach einer Untersuchung bei der Dienststelle für die Jugend. \*
+
+<sup>2</sup> Auf deren Wunsch bietet die kantonale Dienststelle für die Jugend Beratungen an: \*
+
+- a) den Adoptivkindern bei der Suche nach ihrer Abstammung;
+- b) den biologischen Eltern und deren direkten Nachkommen bei der Suche nach Informationen über ihre Kinder beziehungsweise ihre Geschwister.
 
 #### 1.2.2.4 Ernennung und Entschädigung des Beistands und des Vormundes \*
 
@@ -338,9 +350,9 @@ Die letztwilligen Verfügungen sowie die Erbverträge werden einerseits der kant
 
 ###### Art. 30 \* Wiedererwägung der Ernennung und Beschwerde
 
-<sup>1</sup> Die gegen ihren Willen ernannte Person kann innert zehn Tagen nach Mitteilung der Ernennung bei der Schutzbehörde einen Ablehnungsgrund geltend machen.
+<sup>1</sup> … \*
 
-<sup>2</sup> Ablehnungsgründe im Sinne von Artikel 400 Absatz 2 ZGB sind namentlich starke familiäre oder berufliche Belastungen oder bereits übernommene öffentliche Aufgaben auf einem höheren Niveau.
+<sup>2</sup> … \*
 
 <sup>3</sup> Ausserdem kann jede Person, die ein Interesse hat, die Wahl innert zehn Tagen, nachdem sie von ihr Kenntnis erhalten hat, als gesetzwidrig anfechten.
 
@@ -348,7 +360,7 @@ Die letztwilligen Verfügungen sowie die Erbverträge werden einerseits der kant
 
 <sup>5</sup> Der Beistand, der die Wahl ablehnt oder dessen Ernennung angefochten wird, hat das Mandat zu führen, bis die Schutzbehörde entschieden hat.
 
-<sup>6</sup> Der Beistand, der sich weigert, das Amt auszuüben und der keinen Einspruch erhoben hat oder dessen Einspruch abgewiesen wurde, kann mit Busse bestraft werden, welche gemäss den Bestimmungen über die administrativen Strafentscheide ausgesprochen wird. Überdies kann ihm die Schutzbehörde die durch seine Nachlässigkeit zusätzlich verursachten Kosten auferlegen.
+<sup>6</sup> … \*
 
 ###### Art. 31 \* Entschädigung und Vergütung der Spesen
 
@@ -382,7 +394,7 @@ Die letztwilligen Verfügungen sowie die Erbverträge werden einerseits der kant
 
 ###### Art. 33 \* Inventar
 
-<sup>1</sup> Das vom Beistand bei der Übernahme des Mandats (Art. 405 Abs. 2 ZGB) erstellte Vermögensinventar ist in analoger Anwendung der Artikel 98 und 99 des vorliegenden Gesetzes zu errichten.
+<sup>1</sup> Das vom Beistand oder vom Vormund bei Amtsantritt erstellte Inventar (Art. 405 Abs. 2 ZGB) ist in analoger Anwendung der Artikel 98 und 99 des vorliegenden Gesetzes zu errichten. \*
 
 <sup>2</sup> Ordnet die Schutzbehörde ein öffentliches Inventar an (Art. 405 Abs. 3 ZGB), sind die Artikel 106 und 108 des vorliegenden Gesetzes analog anwendbar.
 
@@ -392,7 +404,7 @@ Die letztwilligen Verfügungen sowie die Erbverträge werden einerseits der kant
 
 <sup>1</sup> Der Staatsrat erlässt Bestimmungen über die Aufbewahrung und Erhaltung von Wertsachen, Kostbarkeiten und wichtigen Dokumenten der betroffenen Person.
 
-<sup>2</sup> Er bestimmt die Institute, die für die Entgegennahme von Wertsachen und Vermögensanlagen in Frage kommen.
+<sup>2</sup> … \*
 
 <sup>3</sup> Die vom Bundesrat gemäss Artikel 408 Absatz 3 ZGB erlassenen Bestimmungen bleiben vorbehalten.
 
@@ -400,7 +412,7 @@ Die letztwilligen Verfügungen sowie die Erbverträge werden einerseits der kant
 
 ###### Art. 35 \* Versteigerung
 
-<sup>1</sup> Der Verkauf von Gegenständen oder Rechten mit einem geschätzten Wert von 10'000 Franken und darüber sowie der Verkauf von Grundstücken erfolgt durch öffentliche Versteigerung, ausser die Erwachsenenschutzbehörde bewillige einen freihändigen Verkauf.
+<sup>1</sup> … \*
 
 <sup>2</sup> Die öffentliche Versteigerung erfolgt nach den Anforderungen von Artikel. 189 des vorliegenden Gesetzes.
 
@@ -415,9 +427,9 @@ Die letztwilligen Verfügungen sowie die Erbverträge werden einerseits der kant
 
 <sup>1</sup> Die Rechnung hat alle Einnahmen und Ausgaben des Rechnungsjahres sowie den aktuellen Vermögensstand der betroffenen Person auszuweisen.
 
-<sup>2</sup> Der Beistand hat der Schutzbehörde alle Belege zu den Kontoeintragungen zur Verfügung zu halten.
+<sup>2</sup> Der Beistand oder der Vormund hat der Schutzbehörde alle Belege zu den Kontoeintragungen zur Verfügung zu halten. \*
 
-<sup>3</sup> Darüber hinaus bestimmt der Staatsrat die formellen Anforderungen an die periodische Rechnungsablage und Berichterstattung (Art. 410 und 411 ZGB) des Beistands.
+<sup>3</sup> Darüber hinaus bestimmt der Staatsrat die formellen Anforderungen an die periodische Rechnungsablage und Berichterstattung des Beistands oder des Vormunds zuhanden der Schutzbehörde (Art. 410 und 411 ZGB) . \*
 
 ###### Art. 37 \* Ergänzende Bestimmungen
 
@@ -940,12 +952,12 @@ Die letztwilligen Verfügungen sowie die Erbverträge werden einerseits der kant
 <sup>4</sup> Der Präsident kann zu diesem Zweck folgende Kompetenzen einem einzelnen Mitglied der Behörde oder einem delegierten Beisitzer übertragen: \*
 
 - a) die Aufforderung an die Eltern zu einer Mediation (Art. 314 Abs. 2 ZGB);
-- b) die Verantwortung, Massnahmen zum Schutze des Kindesvermögens zu treffen in den Fällen von Artikel. 318 bis 322 ZGB;
+- b) \* die Verantwortung, Massnahmen zum Schutze des Kindesvermögens zu treffen in den Fällen von Artikel 318 bis 322 ZGB;
 - c) die Feststellung der Gültigkeit, der Annahme, der Auslegung und Ergänzung eines Vorsorgeauftrags (Art. 363 und 364 ZGB);
 - d) die Verantwortung, einzuschreiten, wenn die Interessen der Person im Rahmen der eigenen Vorsorge oder von Massnahmen von Gesetzes wegen auf dem Spiel stehen, unter dem Vorbehalt der Beschränkung oder des Entzugs der Vertretungsbefugnis und der Errichtung einer Beistandschaft (Art. 366, 367, 368, 373, 376, 381, 385 und 386 ZGB);
 - e) die Suche nach geeigneten Personen für die Übernahme eines Mandats als Beistand oder Vormund (Art. 400 Abs. 1 und 2; 327c Abs. 2 ZGB);
 - f) die Verantwortung dafür zu sorgen, dass der Beistand oder Vormund die erforderliche Instruktion, Beratung und Unterstützung zur Erfüllung seiner Aufgaben erhält (Art. 400 Abs. 3 und 327c Abs. 2 ZGB);
-- g) die Verantwortung für die Mitwirkung der Schutzbehörde bei der Errichtung eines Eingangsinventars und die Anordnung eines öffentlichen Inventars, wenn die Umstände es rechtfertigen (Art. 405 Abs. 2 und 3 ZGB);
+- g) \* die Verantwortung für die Mitwirkung bei der Errichtung eines Inventars bei Amtsantritt des Beistands oder des Vormunds und die Anordnung eines öffentlichen Inventars, wenn die Umstände es rechtfertigen (Art. 405 Abs. 2 und 3 ZGB);
 - h) die Mitteilung an die Schuldner über das Bestehen einer Beistandschaft, welche die Handlungsfähigkeit einer Person einschränkt (Art. 452 Abs. 2 ZGB);
 - i) die Mitteilung an das Zivilstandsamt über das Bestehen einer umfassenden Beistandschaft oder eines Vorsorgeauftrags (Art. 449c ZGB);
 - j) die vorgängige Überprüfung von Rechnungen, die der Schutzbehörde zur Genehmigung unterbreitet werden und die Prüfung der Berichte an die Schutzbehörde (Art. 318 Abs. 3, 322 Abs. 2 und 324 Abs. 2 ZGB; 327c Abs. 2, 368 Abs. 2, 415 Abs. 1 und 425 Abs. 1 ZGB);
@@ -975,7 +987,7 @@ Die letztwilligen Verfügungen sowie die Erbverträge werden einerseits der kant
 
 <sup>1</sup> Die zuständige Rechtsmittelinstanz ist:
 
-- a) die Schutzbehörde für Beschwerden gegen Handlungen und Unterlassungen des Beistands oder einer Drittperson oder Stelle, der die Schutzbehörde einen Auftrag erteilt hat (Art. 419 ZGB);
+- a) \* die Schutzbehörde für Beschwerden gegen Handlungen und Unterlassungen des Beistands, des Vormunds oder einer Drittperson oder Stelle, der die Schutzbehörde einen Auftrag erteilt hat (Art. 419 ZGB);
 - b) ein durch das Kantonsgericht ernannter spezialisierter Richter für Berufungen gestützt auf Artikel 439 ZGB;
 - c) das Kantonsgericht für Beschwerden:
   -  gegen Beschwerdeentscheide der Schutzbehörde (Art. 114 Abs. 1 Bst. a),
@@ -2298,12 +2310,30 @@ CSW RO/AGS 1998 f 27, 356 | d 28
 | 14.12.2017 | 01.02.2018 | Art. 118f | Titel geändert | BO/Abl. 2/2018, 4/2018 |
 | 14.12.2017 | 01.02.2018 | Art. 118f Abs. 1 | aufgehoben | BO/Abl. 2/2018, 4/2018 |
 | 14.12.2017 | 01.02.2018 | Art. 118f Abs. 2 | aufgehoben | BO/Abl. 2/2018, 4/2018 |
+| 12.12.2019 | 01.07.2020 | Ingress | geändert | RO/AGS 2020-041, 2020-042 |
+| 12.12.2019 | 01.07.2020 | Art. 10 Abs. 1, a) | geändert | RO/AGS 2020-041, 2020-042 |
+| 12.12.2019 | 01.07.2020 | Art. 10 Abs. 1, a<sup>bis</sup>) | eingefügt | RO/AGS 2020-041, 2020-042 |
+| 12.12.2019 | 01.07.2020 | Art. 20a | eingefügt | RO/AGS 2020-041, 2020-042 |
+| 12.12.2019 | 01.07.2020 | Art. 27 Abs. 1 | geändert | RO/AGS 2020-041, 2020-042 |
+| 12.12.2019 | 01.07.2020 | Art. 27 Abs. 2 | eingefügt | RO/AGS 2020-041, 2020-042 |
+| 12.12.2019 | 01.07.2020 | Art. 30 Abs. 1 | aufgehoben | RO/AGS 2020-041, 2020-042 |
+| 12.12.2019 | 01.07.2020 | Art. 30 Abs. 2 | aufgehoben | RO/AGS 2020-041, 2020-042 |
+| 12.12.2019 | 01.07.2020 | Art. 30 Abs. 6 | aufgehoben | RO/AGS 2020-041, 2020-042 |
+| 12.12.2019 | 01.07.2020 | Art. 33 Abs. 1 | geändert | RO/AGS 2020-041, 2020-042 |
+| 12.12.2019 | 01.07.2020 | Art. 34 Abs. 2 | aufgehoben | RO/AGS 2020-041, 2020-042 |
+| 12.12.2019 | 01.07.2020 | Art. 35 Abs. 1 | aufgehoben | RO/AGS 2020-041, 2020-042 |
+| 12.12.2019 | 01.07.2020 | Art. 36 Abs. 2 | geändert | RO/AGS 2020-041, 2020-042 |
+| 12.12.2019 | 01.07.2020 | Art. 36 Abs. 3 | geändert | RO/AGS 2020-041, 2020-042 |
+| 12.12.2019 | 01.07.2020 | Art. 112 Abs. 4, b) | geändert | RO/AGS 2020-041, 2020-042 |
+| 12.12.2019 | 01.07.2020 | Art. 112 Abs. 4, g) | geändert | RO/AGS 2020-041, 2020-042 |
+| 12.12.2019 | 01.07.2020 | Art. 114 Abs. 1, a) | geändert | RO/AGS 2020-041, 2020-042 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 24.03.1998 | 01.01.1999 | Erstfassung | RO/AGS 1998 f 27, 356 \| d 28 |
+| Ingress | 12.12.2019 | 01.07.2020 | geändert | RO/AGS 2020-041, 2020-042 |
 | Art. 1 Abs. 1 | 11.02.2009 | 01.01.2011 | geändert | BO/Abl. 13/2009, 26/2010 |
 | Art. 1 Abs. 3 | 11.02.2009 | 01.01.2011 | geändert | BO/Abl. 13/2009, 26/2010 |
 | Art. 1 Abs. 4 | 11.02.2009 | 01.01.2011 | geändert | BO/Abl. 13/2009, 26/2010 |
@@ -2315,6 +2345,8 @@ CSW RO/AGS 1998 f 27, 356 | d 28
 | Art. 5 Abs. 2, b) | 11.10.2006 | 01.01.2007 | aufgehoben | BO/Abl. 43/2006 |
 | Art. 6 Abs. 1, a) | 11.02.2009 | 01.01.2013 | geändert | BO/Abl. 13/2009, 26/2010 |
 | Art. 8 Abs. 1, b) | 22.09.1999 | 01.01.2000 | aufgehoben | RO/AGS 1999 f 46, 395 \| d 47, 401 |
+| Art. 10 Abs. 1, a) | 12.12.2019 | 01.07.2020 | geändert | RO/AGS 2020-041, 2020-042 |
+| Art. 10 Abs. 1, a<sup>bis</sup>) | 12.12.2019 | 01.07.2020 | eingefügt | RO/AGS 2020-041, 2020-042 |
 | Art. 10 Abs. 1, c) | 16.06.2011 | 01.11.2011 | geändert | BO/Abl. 25/2011, 38/2011 |
 | Art. 10 Abs. 1, e) | 22.09.1999 | 01.01.2000 | geändert | RO/AGS 1999 f 46, 395 \| d 47, 401 |
 | Art. 10 Abs. 1, g) | 11.02.2009 | 01.01.2013 | aufgehoben | BO/Abl. 13/2009, 26/2010 |
@@ -2339,6 +2371,7 @@ CSW RO/AGS 1998 f 27, 356 | d 28
 | Art. 19 | 11.02.2009 | 01.01.2013 | totalrevidiert | BO/Abl. 13/2009, 26/2010 |
 | Art. 19a | 11.02.2009 | 01.01.2013 | eingefügt | BO/Abl. 13/2009, 26/2010 |
 | Art. 19b | 11.02.2009 | 01.01.2013 | eingefügt | BO/Abl. 13/2009, 26/2010 |
+| Art. 20a | 12.12.2019 | 01.07.2020 | eingefügt | RO/AGS 2020-041, 2020-042 |
 | Art. 22 Abs. 2 | 22.09.1999 | 01.01.2000 | eingefügt | RO/AGS 1999 f 46, 395 \| d 47, 401 |
 | Art. 23 Abs. 4 | 11.02.2009 | 01.01.2013 | eingefügt | BO/Abl. 13/2009, 26/2010 |
 | Art. 25 Abs. 1 | 11.02.2009 | 01.01.2013 | geändert | BO/Abl. 13/2009, 26/2010 |
@@ -2346,19 +2379,29 @@ CSW RO/AGS 1998 f 27, 356 | d 28
 | Art. 25 Abs. 3 | 11.02.2009 | 01.01.2013 | geändert | BO/Abl. 13/2009, 26/2010 |
 | Art. 26 Abs. 1 | 11.02.2009 | 01.01.2013 | geändert | BO/Abl. 13/2009, 26/2010 |
 | Art. 27 Abs. 1 | 11.02.2009 | 01.01.2013 | geändert | BO/Abl. 13/2009, 26/2010 |
+| Art. 27 Abs. 1 | 12.12.2019 | 01.07.2020 | geändert | RO/AGS 2020-041, 2020-042 |
+| Art. 27 Abs. 2 | 12.12.2019 | 01.07.2020 | eingefügt | RO/AGS 2020-041, 2020-042 |
 | Titel 1.2.2.4 | 11.02.2009 | 01.01.2013 | geändert | BO/Abl. 13/2009, 26/2010 |
 | Art. 28 | 11.02.2009 | 01.01.2013 | totalrevidiert | BO/Abl. 13/2009, 26/2010 |
 | Art. 29 | 11.02.2009 | 01.01.2013 | totalrevidiert | BO/Abl. 13/2009, 26/2010 |
 | Art. 30 | 11.02.2009 | 01.01.2013 | totalrevidiert | BO/Abl. 13/2009, 26/2010 |
+| Art. 30 Abs. 1 | 12.12.2019 | 01.07.2020 | aufgehoben | RO/AGS 2020-041, 2020-042 |
+| Art. 30 Abs. 2 | 12.12.2019 | 01.07.2020 | aufgehoben | RO/AGS 2020-041, 2020-042 |
+| Art. 30 Abs. 6 | 12.12.2019 | 01.07.2020 | aufgehoben | RO/AGS 2020-041, 2020-042 |
 | Art. 31 | 11.02.2009 | 01.01.2013 | totalrevidiert | BO/Abl. 13/2009, 26/2010 |
 | Art. 31 Abs. 4, b) | 14.12.2017 | 01.02.2018 | geändert | BO/Abl. 2/2018, 4/2018 |
 | Art. 31 Abs. 6 | 14.12.2017 | 01.02.2018 | eingefügt | BO/Abl. 2/2018, 4/2018 |
 | Titel 1.2.2.4a | 11.02.2009 | 01.01.2013 | eingefügt | BO/Abl. 13/2009, 26/2010 |
 | Art. 32 | 11.02.2009 | 01.01.2013 | totalrevidiert | BO/Abl. 13/2009, 26/2010 |
 | Art. 33 | 11.02.2009 | 01.01.2013 | totalrevidiert | BO/Abl. 13/2009, 26/2010 |
+| Art. 33 Abs. 1 | 12.12.2019 | 01.07.2020 | geändert | RO/AGS 2020-041, 2020-042 |
 | Art. 34 | 11.02.2009 | 01.01.2013 | totalrevidiert | BO/Abl. 13/2009, 26/2010 |
+| Art. 34 Abs. 2 | 12.12.2019 | 01.07.2020 | aufgehoben | RO/AGS 2020-041, 2020-042 |
 | Art. 35 | 11.02.2009 | 01.01.2013 | totalrevidiert | BO/Abl. 13/2009, 26/2010 |
+| Art. 35 Abs. 1 | 12.12.2019 | 01.07.2020 | aufgehoben | RO/AGS 2020-041, 2020-042 |
 | Art. 36 | 11.02.2009 | 01.01.2013 | totalrevidiert | BO/Abl. 13/2009, 26/2010 |
+| Art. 36 Abs. 2 | 12.12.2019 | 01.07.2020 | geändert | RO/AGS 2020-041, 2020-042 |
+| Art. 36 Abs. 3 | 12.12.2019 | 01.07.2020 | geändert | RO/AGS 2020-041, 2020-042 |
 | Art. 37 | 11.02.2009 | 01.01.2013 | totalrevidiert | BO/Abl. 13/2009, 26/2010 |
 | Art. 38 | 11.02.2009 | 01.01.2013 | aufgehoben | BO/Abl. 13/2009, 26/2010 |
 | Art. 39 | 11.02.2009 | 01.01.2013 | aufgehoben | BO/Abl. 13/2009, 26/2010 |
@@ -2462,10 +2505,13 @@ CSW RO/AGS 1998 f 27, 356 | d 28
 | Art. 112 Abs. 1, e) | 08.05.2014 | 01.07.2014 | geändert | BO/Abl. 22/2014, 23/2014 |
 | Art. 112 Abs. 3, b) | 08.05.2014 | 01.07.2014 | geändert | BO/Abl. 22/2014, 23/2014 |
 | Art. 112 Abs. 4 | 14.09.2006 | 01.01.2008 | geändert | BO/Abl. 38/2006, 44/2007 |
+| Art. 112 Abs. 4, b) | 12.12.2019 | 01.07.2020 | geändert | RO/AGS 2020-041, 2020-042 |
+| Art. 112 Abs. 4, g) | 12.12.2019 | 01.07.2020 | geändert | RO/AGS 2020-041, 2020-042 |
 | Art. 113 | 11.02.2009 | 01.01.2013 | totalrevidiert | BO/Abl. 13/2009, 26/2010 |
 | Art. 113 Abs. 1 | 06.05.2010 | 01.01.2011 | geändert | BO/Abl. 26/2010 |
 | Art. 113 Abs. 4 | 06.05.2010 | 01.01.2011 | geändert | BO/Abl. 26/2010 |
 | Art. 114 | 11.02.2009 | 01.01.2013 | totalrevidiert | BO/Abl. 13/2009, 26/2010 |
+| Art. 114 Abs. 1, a) | 12.12.2019 | 01.07.2020 | geändert | RO/AGS 2020-041, 2020-042 |
 | Titel 1.3.2.2.6 | 06.03.2003 | 01.09.2003 | geändert | RO/AGS 2003 f 13, 292 \| d 13, 298 |
 | Titel 1.3.2.2.6 | 11.02.2009 | 01.01.2013 | aufgehoben | BO/Abl. 13/2009, 26/2010 |
 | Art. 115 | 11.02.2009 | 01.01.2013 | aufgehoben | BO/Abl. 13/2009, 26/2010 |

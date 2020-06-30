@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "211.1"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "fr"
-version: "2018-02-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/211.1/versions/2403/show_as_json"
+version: "2020-07-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/211.1/versions/2661/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18982"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>d'application du code civil suisse
 
 (LACC)
 
-du 24.03.1998 (état 01.02.2018)
+du 24.03.1998 (état 01.07.2020)
 
 Le Grand Conseil du canton du Valais
 
@@ -23,7 +23,7 @@ vu l'article 52 du Titre final du code civil suisse;
 
 vu les articles 31 et 42 alinéas 1 et 2 de la Constitution cantonale;
 
-sur la proposition du Conseil d'Etat,
+sur la proposition du Conseil d'Etat, \*
 
 ordonne:
 
@@ -107,7 +107,8 @@ ordonne:
 
 <sup>1</sup> Relèvent du Département compétent les attributions suivantes:
 
-- a) exercer les prérogatives de l'autorité de surveillance en matière d'état civil, dans les limites de la législation cantonale y relative (art. 39 ss CC);
+- a) \* exécuter des mesures de surveillance électronique prononcées en vertu de la disposition sur la violence, les menaces et le harcèlement;
+- a<sup>bis</sup>) \* exercer des prérogatives de l'autorité de surveillance en matière d'état civil, dans les limites de la législation cantonale y relative (art. 39ss CC);
 - b) intenter l'action en dissolution d'une personne morale dont le but est devenu illicite ou contraire aux moeurs;
 - c) \* surveiller les fondations relevant par leur but du canton ou de plusieurs districts (art. 84 CC);
 - d) modifier l'organisation, le but ou les charges d'une fondation, quelle que soit l'autorité cantonale compétente à raison de son but (art. 85, 86, 86a et 88 al. 1 CC);
@@ -265,6 +266,12 @@ ordonne:
 
 #### 1.2.2.1 Droit des personnes physiques
 
+###### Art. 20a \* Surveillance électronique
+
+<sup>1</sup> Le service dont relève l'application des peines et mesures est compétent pour l'exécution des mesures de surveillance électronique prononcées en vertu de la disposition sur la violence, les menaces et le harcèlement.
+
+<sup>2</sup> La procédure prévue dans l'ordonnance sur la surveillance électronique est applicable par analogie.
+
 ###### Art. 21 Changement de nom
 
 <sup>1</sup> Le changement de nom du mineur ne peut être prononcé qu'après consultation de ses plus proches ascendants.
@@ -311,7 +318,12 @@ ordonne:
 
 ###### Art. 27 Adoption
 
-<sup>1</sup> La requête en vue de l'adoption est adressée au Département compétent qui décide après enquête auprès du service cantonal de la jeunesse. \*
+<sup>1</sup> La requête en vue de l'adoption est adressée au Département compétent. Dans le cas d'un enfant mineur, le Département décide après enquête auprès du service cantonal de la jeunesse. \*
+
+<sup>2</sup> A leur demande, le service cantonal de la jeunesse dispense des conseils: \*
+
+- a) aux enfants adoptés à la recherche de leurs origines;
+- b) aux parents biologiques et à leurs descendants directs, à la recherche d'informations sur leur(s) enfant(s), respectivement frère(s) et sœur(s).
 
 #### 1.2.2.4 Désignation et rémunération du curateur et du tuteur \*
 
@@ -336,9 +348,9 @@ ordonne:
 
 ###### Art. 30 \* Reconsidération de la nomination et recours
 
-<sup>1</sup> La personne désignée en qualité de curateur contre son gré peut faire valoir ses motifs de dispense auprès de l'autorité de protection dans les dix jours à partir de celui où elle a été avisée de sa nomination.
+<sup>1</sup> … \*
 
-<sup>2</sup> Peuvent notamment constituer de justes motifs de dispense au sens de l'article 400 alinéa 2 CC des charges familiales ou professionnelles particulièrement lourdes, ou encore l'exercice de fonctions publiques à un niveau supérieur.
+<sup>2</sup> … \*
 
 <sup>3</sup> La nomination peut aussi être contestée par tout intéressé dans les dix jours à partir de celui où il en a eu connaissance si elle est jugée contraire aux exigences de la loi.
 
@@ -346,7 +358,7 @@ ordonne:
 
 <sup>5</sup> Le curateur qui décline sa désignation ou dont la nomination est contestée est néanmoins tenu d'exercer le mandat jusqu'à ce que l'autorité de protection ait statué.
 
-<sup>6</sup> Le curateur qui refuse d'exercer sa charge et qui n'a pas formulé d'opposition ou dont l'opposition a été rejetée est passible de l'amende infligée conformément aux dispositions sur les prononcés pénaux administratifs ainsi que de se voir mettre à charge, par l'autorité de protection, les frais supplémentaires dus au défaut de diligence.
+<sup>6</sup> … \*
 
 ###### Art. 31 \* Rémunération et remboursement des frais
 
@@ -380,7 +392,7 @@ ordonne:
 
 ###### Art. 33 \* Inventaire
 
-<sup>1</sup> L'inventaire dressé par le curateur lors de l'entrée en fonction (art. 405 al. 2 CC) est établi selon les règles énoncées par les articles 98 et 99 de la présente loi, dispositions applicables par analogie.
+<sup>1</sup> L'inventaire dressé par le curateur ou le tuteur lors de l'entrée en fonction (art. 405 al. 2 CC) est établi selon les règles énoncées par les articles 98 et 99 de la présente loi, dispositions applicables par analogie. \*
 
 <sup>2</sup> Si l'autorité de protection ordonne un inventaire public (art. 405 al. 3 CC), les articles 106 et 108 de la présente loi sont applicables par analogie.
 
@@ -390,7 +402,7 @@ ordonne:
 
 <sup>1</sup> Le Conseil d'Etat édicte les dispositions pour la garde et la conser-vation des valeurs, objets précieux et documents importants de la personne concernée.
 
-<sup>2</sup> Il désigne les établissements susceptibles de recevoir valeurs et placements.
+<sup>2</sup> … \*
 
 <sup>3</sup> Les dispositions prises par le Conseil fédéral au sens de l'article 408 alinéa 3 CC demeurent réservées.
 
@@ -398,7 +410,7 @@ ordonne:
 
 ###### Art. 35 \* Vente aux enchères
 
-<sup>1</sup> La vente d'objets mobiliers ou de droits estimés à 10'000 francs et plus, de même que celle des immeubles, a lieu aux enchères publiques à moins que l'autorité de protection n'autorise une vente de gré à gré.
+<sup>1</sup> … \*
 
 <sup>2</sup> La vente aux enchères publiques a lieu conformément aux exigences de l'article 189 de la présente loi.
 
@@ -413,9 +425,9 @@ ordonne:
 
 <sup>1</sup> Les comptes doivent faire apparaître toutes les recettes et dépenses de l'année comptable, de même que l'état actuel de la fortune de la personne concernée.
 
-<sup>2</sup> Le curateur doit tenir à disposition de l'autorité de protection toutes les pièces justificatives des écritures comptables.
+<sup>2</sup> Le curateur ou le tuteur doit tenir à disposition de l'autorité de protection toutes les pièces justificatives des écritures comptables. \*
 
-<sup>3</sup> Pour le surplus, les exigences formelles des comptes et des rapports que le curateur doit soumettre périodiquement à l'autorité de protection (art. 410 et 411 CC) sont arrêtées par le Conseil d'Etat.
+<sup>3</sup> Pour le surplus, les exigences formelles des comptes et des rapports que le curateur ou le tuteur doit soumettre périodiquement à l'autorité de protection (art. 410 et 411 CC) sont arrêtées par le Conseil d'Etat. \*
 
 ###### Art. 37 \* Dispositions complémentaires
 
@@ -938,12 +950,12 @@ ordonne:
 <sup>4</sup> Peuvent être délégués par le président à un seul membre de l'autorité ou à un assesseur délégué à cet effet: \*
 
 - a) l'invitation expresse aux parents de tenter une médiation (art. 314 al. 2 CC);
-- b) le soin d'intervenir pour assurer la sauvegarde des biens de l'enfant dans les cas prévus par les articles 318 à 322 CC;
+- b) \* le soin d'intervenir pour assurer la sauvegarde des biens de l'enfant dans les cas prévus par les articles 318 à 322 CC;
 - c) la constatation de la validité, l'acceptation, l'interprétation et le complètement d'un mandat pour cause d'inaptitude (art. 363 et 364 CC);
 - d) le soin d'intervenir lorsque les intérêts de la personne au bénéfice d'une mesure personnelle anticipée ou d'une mesure appliquée de plein droit sont en jeu, sous réserve de la restriction ou du retrait d'un pouvoir de représentation et de l'institution d'une curatelle (art. 366, 367, 368, 373, 376, 381, 385 et 386 CC);
 - e) la recherche de personnes en mesure d'assumer un mandat de curateur ou de tuteur (art. 400 al. 1 et 2; 327c al. 2 CC);
 - f) le soin de donner au curateur ou au tuteur les instructions, les conseils et le soutien dont il a besoin pour accomplir ses tâches (art. 400 al. 3 et 327c al. 2 CC);
-- g) le soin de collaborer à l'établissement de l'inventaire établi à l'entrée en fonction du curateur et d'ordonner, au besoin, un inventaire public (art. 405 al. 2 et 3 CC);
+- g) \* le soin de collaborer à l'établissement de l'inventaire établi à l'entrée en fonction du curateur ou du tuteur et d'ordonner, au besoin, un inventaire public (art. 405 al. 2 et 3 CC);
 - h) la communication aux débiteurs de l'existence d'une curatelle restreignant l'exercice des droits civils (art. 452 al. 2 CC);
 - i) la communication à l'office de l'état civil de l'existence d'une curatelle de portée générale ou d'un mandat pour cause d'inaptitude (art. 449c CC);
 - j) la vérification préalable des comptes soumis à l'approbation de l'autorité de protection et l'examen des rapports adressés à celle-ci (art. 318 al. 3, 322 al. 2 et 324 al. 2 CC; 327c al. 2, 368 al. 2, 415 al. 1 et 425 al. 1 CC);
@@ -973,7 +985,7 @@ ordonne:
 
 <sup>1</sup> L'autorité de recours est:
 
-- a) l'autorité de protection pour connaître des recours contre les actes ou les omissions du curateur, ou ceux du tiers ou de l'office mandaté (art. 419 CC);
+- a) \* l'autorité de protection pour connaître des recours contre les actes ou les omissions du curateur, du tuteur, ou ceux du tiers ou de l'office mandaté (art. 419 CC);
 - b) un juge spécialisé désigné par le Tribunal cantonal pour connaître des appels fondés sur l'article 439 CC;
 - c) le Tribunal cantonal pour connaître des recours contre:
   -  les décisions sur recours de l'autorité de protection (art. 114 al. 1 let. a),
@@ -2296,12 +2308,30 @@ RCV RO/AGS 1998 f 27, 356 | d 28
 | 14.12.2017 | 01.02.2018 | Art. 118f | titre modifié | BO/Abl. 2/2018, 4/2018 |
 | 14.12.2017 | 01.02.2018 | Art. 118f al. 1 | abrogé | BO/Abl. 2/2018, 4/2018 |
 | 14.12.2017 | 01.02.2018 | Art. 118f al. 2 | abrogé | BO/Abl. 2/2018, 4/2018 |
+| 12.12.2019 | 01.07.2020 | Préambule | modifié | RO/AGS 2020-041, 2020-042 |
+| 12.12.2019 | 01.07.2020 | Art. 10 al. 1, a) | modifié | RO/AGS 2020-041, 2020-042 |
+| 12.12.2019 | 01.07.2020 | Art. 10 al. 1, a<sup>bis</sup>) | introduit | RO/AGS 2020-041, 2020-042 |
+| 12.12.2019 | 01.07.2020 | Art. 20a | introduit | RO/AGS 2020-041, 2020-042 |
+| 12.12.2019 | 01.07.2020 | Art. 27 al. 1 | modifié | RO/AGS 2020-041, 2020-042 |
+| 12.12.2019 | 01.07.2020 | Art. 27 al. 2 | introduit | RO/AGS 2020-041, 2020-042 |
+| 12.12.2019 | 01.07.2020 | Art. 30 al. 1 | abrogé | RO/AGS 2020-041, 2020-042 |
+| 12.12.2019 | 01.07.2020 | Art. 30 al. 2 | abrogé | RO/AGS 2020-041, 2020-042 |
+| 12.12.2019 | 01.07.2020 | Art. 30 al. 6 | abrogé | RO/AGS 2020-041, 2020-042 |
+| 12.12.2019 | 01.07.2020 | Art. 33 al. 1 | modifié | RO/AGS 2020-041, 2020-042 |
+| 12.12.2019 | 01.07.2020 | Art. 34 al. 2 | abrogé | RO/AGS 2020-041, 2020-042 |
+| 12.12.2019 | 01.07.2020 | Art. 35 al. 1 | abrogé | RO/AGS 2020-041, 2020-042 |
+| 12.12.2019 | 01.07.2020 | Art. 36 al. 2 | modifié | RO/AGS 2020-041, 2020-042 |
+| 12.12.2019 | 01.07.2020 | Art. 36 al. 3 | modifié | RO/AGS 2020-041, 2020-042 |
+| 12.12.2019 | 01.07.2020 | Art. 112 al. 4, b) | modifié | RO/AGS 2020-041, 2020-042 |
+| 12.12.2019 | 01.07.2020 | Art. 112 al. 4, g) | modifié | RO/AGS 2020-041, 2020-042 |
+| 12.12.2019 | 01.07.2020 | Art. 114 al. 1, a) | modifié | RO/AGS 2020-041, 2020-042 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 24.03.1998 | 01.01.1999 | première version | RO/AGS 1998 f 27, 356 \| d 28 |
+| Préambule | 12.12.2019 | 01.07.2020 | modifié | RO/AGS 2020-041, 2020-042 |
 | Art. 1 al. 1 | 11.02.2009 | 01.01.2011 | modifié | BO/Abl. 13/2009, 26/2010 |
 | Art. 1 al. 3 | 11.02.2009 | 01.01.2011 | modifié | BO/Abl. 13/2009, 26/2010 |
 | Art. 1 al. 4 | 11.02.2009 | 01.01.2011 | modifié | BO/Abl. 13/2009, 26/2010 |
@@ -2313,6 +2343,8 @@ RCV RO/AGS 1998 f 27, 356 | d 28
 | Art. 5 al. 2, b) | 11.10.2006 | 01.01.2007 | abrogé | BO/Abl. 43/2006 |
 | Art. 6 al. 1, a) | 11.02.2009 | 01.01.2013 | modifié | BO/Abl. 13/2009, 26/2010 |
 | Art. 8 al. 1, b) | 22.09.1999 | 01.01.2000 | abrogé | RO/AGS 1999 f 46, 395 \| d 47, 401 |
+| Art. 10 al. 1, a) | 12.12.2019 | 01.07.2020 | modifié | RO/AGS 2020-041, 2020-042 |
+| Art. 10 al. 1, a<sup>bis</sup>) | 12.12.2019 | 01.07.2020 | introduit | RO/AGS 2020-041, 2020-042 |
 | Art. 10 al. 1, c) | 16.06.2011 | 01.11.2011 | modifié | BO/Abl. 25/2011, 38/2011 |
 | Art. 10 al. 1, e) | 22.09.1999 | 01.01.2000 | modifié | RO/AGS 1999 f 46, 395 \| d 47, 401 |
 | Art. 10 al. 1, g) | 11.02.2009 | 01.01.2013 | abrogé | BO/Abl. 13/2009, 26/2010 |
@@ -2337,6 +2369,7 @@ RCV RO/AGS 1998 f 27, 356 | d 28
 | Art. 19 | 11.02.2009 | 01.01.2013 | révisé totalement | BO/Abl. 13/2009, 26/2010 |
 | Art. 19a | 11.02.2009 | 01.01.2013 | introduit | BO/Abl. 13/2009, 26/2010 |
 | Art. 19b | 11.02.2009 | 01.01.2013 | introduit | BO/Abl. 13/2009, 26/2010 |
+| Art. 20a | 12.12.2019 | 01.07.2020 | introduit | RO/AGS 2020-041, 2020-042 |
 | Art. 22 al. 2 | 22.09.1999 | 01.01.2000 | introduit | RO/AGS 1999 f 46, 395 \| d 47, 401 |
 | Art. 23 al. 4 | 11.02.2009 | 01.01.2013 | introduit | BO/Abl. 13/2009, 26/2010 |
 | Art. 25 al. 1 | 11.02.2009 | 01.01.2013 | modifié | BO/Abl. 13/2009, 26/2010 |
@@ -2344,19 +2377,29 @@ RCV RO/AGS 1998 f 27, 356 | d 28
 | Art. 25 al. 3 | 11.02.2009 | 01.01.2013 | modifié | BO/Abl. 13/2009, 26/2010 |
 | Art. 26 al. 1 | 11.02.2009 | 01.01.2013 | modifié | BO/Abl. 13/2009, 26/2010 |
 | Art. 27 al. 1 | 11.02.2009 | 01.01.2013 | modifié | BO/Abl. 13/2009, 26/2010 |
+| Art. 27 al. 1 | 12.12.2019 | 01.07.2020 | modifié | RO/AGS 2020-041, 2020-042 |
+| Art. 27 al. 2 | 12.12.2019 | 01.07.2020 | introduit | RO/AGS 2020-041, 2020-042 |
 | Titre 1.2.2.4 | 11.02.2009 | 01.01.2013 | modifié | BO/Abl. 13/2009, 26/2010 |
 | Art. 28 | 11.02.2009 | 01.01.2013 | révisé totalement | BO/Abl. 13/2009, 26/2010 |
 | Art. 29 | 11.02.2009 | 01.01.2013 | révisé totalement | BO/Abl. 13/2009, 26/2010 |
 | Art. 30 | 11.02.2009 | 01.01.2013 | révisé totalement | BO/Abl. 13/2009, 26/2010 |
+| Art. 30 al. 1 | 12.12.2019 | 01.07.2020 | abrogé | RO/AGS 2020-041, 2020-042 |
+| Art. 30 al. 2 | 12.12.2019 | 01.07.2020 | abrogé | RO/AGS 2020-041, 2020-042 |
+| Art. 30 al. 6 | 12.12.2019 | 01.07.2020 | abrogé | RO/AGS 2020-041, 2020-042 |
 | Art. 31 | 11.02.2009 | 01.01.2013 | révisé totalement | BO/Abl. 13/2009, 26/2010 |
 | Art. 31 al. 4, b) | 14.12.2017 | 01.02.2018 | modifié | BO/Abl. 2/2018, 4/2018 |
 | Art. 31 al. 6 | 14.12.2017 | 01.02.2018 | introduit | BO/Abl. 2/2018, 4/2018 |
 | Titre 1.2.2.4a | 11.02.2009 | 01.01.2013 | introduit | BO/Abl. 13/2009, 26/2010 |
 | Art. 32 | 11.02.2009 | 01.01.2013 | révisé totalement | BO/Abl. 13/2009, 26/2010 |
 | Art. 33 | 11.02.2009 | 01.01.2013 | révisé totalement | BO/Abl. 13/2009, 26/2010 |
+| Art. 33 al. 1 | 12.12.2019 | 01.07.2020 | modifié | RO/AGS 2020-041, 2020-042 |
 | Art. 34 | 11.02.2009 | 01.01.2013 | révisé totalement | BO/Abl. 13/2009, 26/2010 |
+| Art. 34 al. 2 | 12.12.2019 | 01.07.2020 | abrogé | RO/AGS 2020-041, 2020-042 |
 | Art. 35 | 11.02.2009 | 01.01.2013 | révisé totalement | BO/Abl. 13/2009, 26/2010 |
+| Art. 35 al. 1 | 12.12.2019 | 01.07.2020 | abrogé | RO/AGS 2020-041, 2020-042 |
 | Art. 36 | 11.02.2009 | 01.01.2013 | révisé totalement | BO/Abl. 13/2009, 26/2010 |
+| Art. 36 al. 2 | 12.12.2019 | 01.07.2020 | modifié | RO/AGS 2020-041, 2020-042 |
+| Art. 36 al. 3 | 12.12.2019 | 01.07.2020 | modifié | RO/AGS 2020-041, 2020-042 |
 | Art. 37 | 11.02.2009 | 01.01.2013 | révisé totalement | BO/Abl. 13/2009, 26/2010 |
 | Art. 38 | 11.02.2009 | 01.01.2013 | abrogé | BO/Abl. 13/2009, 26/2010 |
 | Art. 39 | 11.02.2009 | 01.01.2013 | abrogé | BO/Abl. 13/2009, 26/2010 |
@@ -2460,10 +2503,13 @@ RCV RO/AGS 1998 f 27, 356 | d 28
 | Art. 112 al. 1, e) | 08.05.2014 | 01.07.2014 | modifié | BO/Abl. 22/2014, 23/2014 |
 | Art. 112 al. 3, b) | 08.05.2014 | 01.07.2014 | modifié | BO/Abl. 22/2014, 23/2014 |
 | Art. 112 al. 4 | 14.09.2006 | 01.01.2008 | modifié | BO/Abl. 38/2006, 44/2007 |
+| Art. 112 al. 4, b) | 12.12.2019 | 01.07.2020 | modifié | RO/AGS 2020-041, 2020-042 |
+| Art. 112 al. 4, g) | 12.12.2019 | 01.07.2020 | modifié | RO/AGS 2020-041, 2020-042 |
 | Art. 113 | 11.02.2009 | 01.01.2013 | révisé totalement | BO/Abl. 13/2009, 26/2010 |
 | Art. 113 al. 1 | 06.05.2010 | 01.01.2011 | modifié | BO/Abl. 26/2010 |
 | Art. 113 al. 4 | 06.05.2010 | 01.01.2011 | modifié | BO/Abl. 26/2010 |
 | Art. 114 | 11.02.2009 | 01.01.2013 | révisé totalement | BO/Abl. 13/2009, 26/2010 |
+| Art. 114 al. 1, a) | 12.12.2019 | 01.07.2020 | modifié | RO/AGS 2020-041, 2020-042 |
 | Titre 1.3.2.2.6 | 06.03.2003 | 01.09.2003 | modifié | RO/AGS 2003 f 13, 292 \| d 13, 298 |
 | Titre 1.3.2.2.6 | 11.02.2009 | 01.01.2013 | abrogé | BO/Abl. 13/2009, 26/2010 |
 | Art. 115 | 11.02.2009 | 01.01.2013 | abrogé | BO/Abl. 13/2009, 26/2010 |
