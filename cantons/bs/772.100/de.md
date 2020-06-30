@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "772.100"
 title: "Energiegesetz"
 lang: "de"
-version: "2017-10-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/772.100/versions/4298/show_as_json"
+version: "2020-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/772.100/versions/4922/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3685"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Energiegesetz[^1]
 
 (EnG)
 
-Vom 16. November 2016 (Stand 1. Oktober 2017)
+Vom 16. November 2016 (Stand 1. Juli 2020)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -40,13 +40,13 @@ beschliesst:[^2]
 <sup>1</sup> Der Kanton Basel-Stadt setzt sich im Rahmen seiner Zuständigkeit für eine nachhaltige Energieversorgung ein, insbesondere für
 
 - a) eine effiziente Energienutzung, welche langfristig zu mindestens 90% auf erneuerbaren Energien und nicht anders nutzbarer Abwärme beruht;
-- b) eine Reduktion des CO2-Ausstosses auf höchstens eine Tonne pro Einwohnerin oder Einwohner und Jahr bis 2050.
+- b) eine Reduktion des CO₂-Ausstosses auf höchstens eine Tonne pro Einwohnerin oder Einwohner und Jahr bis 2050.
 
 <sup>2</sup> Der Regierungsrat setzt periodisch Zwischenziele und überwacht die Zielerreichung. Er berichtet dem Grossen Rat alle vier Jahre und macht Vorschläge zur Weiterentwicklung der Massnahmen.
 
 <sup>3</sup> Beim Bezug von Strom im liberalisierten Markt sind im Kanton nur Produkte mit Herkunftsnachweis aus erneuerbaren Energien oder aus Wärme-Kraft-Kopplung zu erstehen. Der Anteil der fossilen Wärme-Kraft-Kopplung soll ab 2025 5% nicht übersteigen. Der Regierungsrat kann auf Antrag Ausnahmen erlauben, wenn die Mehrkosten für Strom aus erneuerbaren Quellen 5% der Energiekosten inklusive Netz und Abgaben überschreiten.
 
-<sup>4</sup> Der Regierungsrat sorgt im Rahmen der Konzession oder dem Leistungsauftrag an die Fernwärmenetzbetreiberin dafür, dass ab dem Jahr 2020 eine Fernwärmeproduktion aus mindestens 80% CO<sub>2</sub>-freien Energiequellen realisiert wird.
+<sup>4</sup> Der Regierungsrat sorgt im Rahmen der Konzession oder dem Leistungsauftrag an die Fernwärmenetzbetreiberin dafür, dass ab dem Jahr 2020 eine Fernwärmeproduktion aus mindestens 80% CO₂-freien Energiequellen realisiert wird.
 
 # III. Grundsätze
 
@@ -74,7 +74,7 @@ beschliesst:[^2]
 - b) Für die Energieeinsparung und den Umweltschutz an technischen Anlagen, wie insbesondere Wirkungsgrade, Leistungsziffern, die rationelle Wärme- und Kälteerzeugung und -nutzung in der Haustechnik sowie für Wärmerückgewinnung.
 - c) Für die Energieeinsparung im Bereich Verkehr.
 
-<sup>2</sup> Der Regierungsrat überprüft die Grenzwerte mindestens alle drei Jahre und passt sie gegebenenfalls dem neuesten Stand der Technik an, um den Energieverbrauch und die Auswirkungen auf die CO2-Emissionen möglichst gering zu halten.
+<sup>2</sup> Der Regierungsrat überprüft die Grenzwerte mindestens alle drei Jahre und passt sie gegebenenfalls dem neuesten Stand der Technik an, um den Energieverbrauch und die Auswirkungen auf die CO₂-Emissionen möglichst gering zu halten.
 
 ###### § 5 Anforderungen an Neubauten
 
@@ -282,7 +282,7 @@ Die Verordnung kann Abweichungen zulassen, wenn überwiegende öffentliche Inter
 
 <sup>1</sup> Der Beitrag wird reduziert oder ganz verweigert, wenn der Wirkungsgrad der Energienutzung bei dem vom Vorhaben betroffenen Objekt unzureichend ist.
 
-<sup>2</sup> Der Beitrag kann verweigert werden, wenn die Eigentümerschaft des betroffenen Objekts aufgrund einer Vereinbarung mit Kanton oder Bund von der CO<sub>2</sub>-Abgabe befreit ist.
+<sup>2</sup> Der Beitrag kann verweigert werden, wenn die Eigentümerschaft des betroffenen Objekts aufgrund einer Vereinbarung mit Kanton oder Bund von der CO₂-Abgabe befreit ist.
 
 <sup>3</sup> Der Beitrag kann verweigert werden, wenn die Massnahme zur Einhaltung einer gesetzlichen Bestimmung dient.
 
@@ -418,6 +418,12 @@ Die Verordnung kann Abweichungen zulassen, wenn überwiegende öffentliche Inter
 
 <sup>2</sup> Die Kommission erlässt Empfehlungen, insbesondere über die Höhe der Beitragssätze und Schwerpunkte bei den Förderungsmassnahmen. Sie überwacht den effizienten und zukunftsgerichteten Einsatz der Mittel.
 
+# IX<sup>bis</sup> Strafbestimmungen \*
+
+###### § 40a \*
+
+<sup>1</sup> Wer den Energiesparvorschriften zuwiderhandelt, wird mit Busse bestraft.
+
 # X. Übergangs- und Schlussbestimmungen
 
 ###### § 41
@@ -435,12 +441,16 @@ KB 03.12.2016
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 16.11.2016 | 01.10.2017 | Erlass | Erstfassung | KB 03.12.2016 |
+| 13.02.2019 | 01.07.2020 | Titel IX<sup>bis</sup> | eingefügt | KB 16.02.2019 |
+| 13.02.2019 | 01.07.2020 | § 40a | eingefügt | KB 16.02.2019 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 16.11.2016 | 01.10.2017 | Erstfassung | KB 03.12.2016 |
+| Titel IX<sup>bis</sup> | 13.02.2019 | 01.07.2020 | eingefügt | KB 16.02.2019 |
+| § 40a | 13.02.2019 | 01.07.2020 | eingefügt | KB 16.02.2019 |
 
 [^1]: Titel redaktionell beigefügt.
 [^2]: Ingress redaktionell beigefügt.
