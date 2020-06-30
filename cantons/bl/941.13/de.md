@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "941.13"
 title: "Verordnung über die Pflegeheimliste"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/17895/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/189774/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4170"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Pflegeheimliste
-Vom 5. Dezember 1995 (Stand 1. Januar 2020)
+Vom 5. Dezember 1995 (Stand 1. Juli 2020)
 
 Der Regierungsrat,
 gestützt auf § 74 der Verfassung des Kantons Basel-Landschaft vom 17. Mai
@@ -234,6 +234,16 @@ eingefügt
 
 GS 2019.080
 
+11.08.2020
+
+01.07.2020
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2020.065
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.345
@@ -373,6 +383,16 @@ Name und Inhalt geändert
 
 GS 2019.080
 
+Anhang 1
+
+11.08.2020
+
+01.07.2020
+
+Inhalt geändert
+
+GS 2020.065
+
 Anhang 2
 
 15.03.2016
@@ -417,308 +437,203 @@ GS 2019.080
 
 GS 32.345
 
-Anhang zu SGS 941.13, Stand 01.01.2020
+Anhang zu SGS 941.13, Stand 01.07.2020
 
 1
 
 Anhang 1 1: Bewilligte Betten in Alters- und Pflegeheimen
-
 Institution
 
 Ort
 
+Alterszentrum «Im Brüel»
+Aesch
+Alterszentrum Am Bachgraben
+Allschwil
+2
+Adullam Spital und Pflegezentren
+Basel
+Stiftung Landruhe
+Arlesheim
+Stiftung Obesunne
+Arlesheim
+Stiftung Alters- und Pflegeheime Binningen 3
+Binningen
+Verein Pflegewohnungen
+Binningen
+Alterszentrum Birsfelden
+Birsfelden
+Wohn- und Pflegeheim Am Weiher
+Bubendorf
+Dahay AG, gepflegt wohnen im Alter
+Frenkendorf
+Seniorenzentrum Schönthal
+Füllinsdorf
+Altersheimstiftung Bürgergemeinde Gelterkinden
+Gelterkinden
+«zum eibach»
+Spitex CASA GmbH
+Hölstein
+Rosengarten Seniorenzentrum Laufental
+Laufen
+Laufen/
+BreitenZentrum Passwang
+bach
+Alters- und Pflegeheim Homburg
+Läufelfingen
+Pflegezentrum Brunnmatt
+Liestal
+Leben, Wohnen und Betreuung im Alter,
+Liestal
+Frenkenbündten
+Wohn- und Pflegezentrum Rebgarten/Tertianum
+Liestal
+AG
+Stiftung Hofmatt
+Münchenstein
+Alters- und Pflegeheim Zum Park
+Muttenz
+5
+Alters- und Pflegeheim Käppeli
+Muttenz
+Gritt Seniorenzentrum Waldenburgertal
+Niederdorf
+6
+DREILINDEN, leben und wohnen im Alter
+Oberwil
+7
+Zentrum Ergolz
+Ormalingen
+Alters- und Pflegeheim Madle
+Pratteln
+8
+Alters- und Pflegeheim Nägelin-Stiftung
+Pratteln
+Senevita Sonnenpark AG
+Pratteln
+Alters- und Pflegeheim Moosmatt
+Reigoldswil
+9
+Senevita, Projekt auf dem Stöcklin-Areal
+Reinach/Aesch
+Seniorenzentrum Aumatt
+Reinach
+Mülimatt Sissach, Zentrum für Pflege und BeSissach
+treuung 10
+
 bewilligte
 Betten
-
-davon Demenzbetten
-
-Alterszentrum «Im Brüel»
-
-Aesch
-
 126
-
-24
-
-Alterszentrum Am Bachgraben
-
-Allschwil
-
 214
-
-140
-
-Adullam Spital und Pflegezentren 2
-
-Basel
-
 30
-
-Stiftung Landruhe
-
-Arlesheim
-
 30
-
-Arlesheim
-
 122
-
-29
-
-Binningen
-
 175
-
-24
-
-Verein Pflegewohnungen
-
-Binningen
-
 35
-
-29
-
-Alterszentrum Birsfelden
-Wohn- und Pflegeheim Am Weiher
-
-Birsfelden
-Bubendorf
-
 170
 21
-
-26
-
-Dahay AG, gepflegt wohnen im Alter
-
-Frenkendorf
-
 64
-
-13
-
-Seniorenzentrum Schönthal
-
-Füllinsdorf
-
 95
 
-26
-
-Altersheimstiftung Bürgergemeinde Gelterkinden Gelterkinden
-«zum eibach»
+davon Demenzbetten
+24
+140
 
 84
 
 4
 
-Rosengarten Seniorenzentrum Laufental
+2
 
-Laufen
+13
+26
 
+8
 130
 
 35
-
-Zentrum Passwang
-
-Laufen/ Breitenbach
 
 30
 
 10
 
-Alters- und Pflegeheim Homburg
-
-Läufelfingen
-
 56
-
-8
-
-Pflegezentrum Brunnmatt
-
-Liestal
-
 74
 
+8
 15
-
-Leben, Wohnen und Betreuung im Alter,
-Frenkenbündten
-
-Liestal
 
 139
 
 24
 
-Wohn- und Pflegezentrum Rebgarten/Tertianum Liestal
-AG
-
 40
-
-Stiftung Hofmatt
-
-Münchenstein
-
 165
-
-74
-
-Alters- und Pflegeheim Zum Park
-
-Muttenz
-
 138
-
-19
-
-Alters- und Pflegeheim Käppeli 5
-
-Muttenz
-
 67
-
-Niederdorf
-
 140
-
-26
-
-Oberwil
-
 176
-
-28
-
-Zentrum Ergolz 7
-
-Ormalingen
-
 107
-
-55
-
-Alters- und Pflegeheim Madle
-
-Pratteln
-
 115
-
-14
-
-Alters- und Pflegeheim Nägelin-Stiftung 8
-
-Pratteln
-
 59
-
-9
-
-Senevita Sonnenpark AG
-
-Pratteln
-
 50
-
-25
-
-Stiftung Obesunne
-Stiftung Alters- und Pflegeheime Binningen
-
-Gritt Seniorenzentrum Waldenburgertal
-DREILINDEN, leben und wohnen im Alter
-
-1
-2
-3
-4
-5
-6
-7
-8
-
-6
-
-3
-
-Fassung vom 17. Dezember 2019 (GS 2019.080), in Kraft seit 1. Januar 2020.
-Gemäss Leistungsvereinbarung mit Gemeinde Allschwil.
-Davon werden 32 Betten als Gerontopsychiatriebetten betrieben (ehemals 24 Betten Psychiatrie Baselland).
-Integratives Pflegekonzept, Menschen mit einer demenziellen Erkrankung werden aufgenommen.
-Durchmischte Abteilungen, Demenz nicht mehr separat.
-Theoretisch weitere 40 Betten als Demenzbetten nutzbar.
-103 Betten in Betrieb für Daueraufenthalt, zusätzlich 4 Betten für Ferienzimmer (Entlastungsangebote).
-Inkl. 2 Ferienbetten.
-
-Anhang zu SGS 941.13, Stand 01.01.2020
-
-2
-
-Alters- und Pflegeheim Moosmatt
-
-Reigoldswil
-
 67
-
-Reinach/Aesch
-
 88
-
-Seniorenzentrum Aumatt
-
-Reinach
-
 169
 
-29
-
-Mülimatt Sissach, Zentrum für Pflege und Betreuung 10
-
-Sissach
+74
+19
 
 145
 
 24
 
-Stiftung Blumenrain 11
-
-Therwil
-
-138
-
-21
-
-Alters- und Pflegeheim Jakobushaus
-
-Thürnen
-
-57
-
-13
-
-3'316
-
-750
-
-Senevita, Projekt auf dem Stöcklin-Areal
-
-Total
-
-9
-
-Geplante Eröffnung Anfang 2023.
-
+Fassung vom 11. August 2020 (GS 2020.065), rückwirkend in Kraft seit 1. Juli 2020.
+Gemäss Leistungsvereinbarung mit Gemeinde Allschwil.
+3 Davon werden 32 Betten als Gerontopsychiatriebetten betrieben (ehemals 24 Betten Psychiatrie Baselland).
+4 Integratives Pflegekonzept, Menschen mit einer demenziellen Erkrankung werden aufgenommen.
+5 Durchmischte Abteilungen, Demenz nicht mehr separat.
+6 Theoretisch weitere 40 Betten als Demenzbetten nutzbar.
+7 103 Betten in Betrieb für Daueraufenthalt, zusätzlich 4 Betten für Ferienzimmer (Entlastungsangebote).
+8 Inkl. 2 Ferienbetten.
+9 Geplante Eröffnung Anfang 2023.
 10 140 Betten in Betrieb.
+1
+
+29
+24
+29
+26
+
+26
+28
+55
+14
+9
+25
+10
+29
+
+Anhang zu SGS 941.13, Stand 01.01.2020
+
+2
+
+Stiftung Blumenrain 11
+Alters- und Pflegeheim Jakobushaus
+Total
 
 11 14 Plätze in Pflegewohnung Ettingen.
 
-9
+Therwil
+Thürnen
 
-10
+138
+57
+3'324
+
+21
+13
+750
 
 Anhang zu SGS 941.13, Stand 01.01.2020
 
