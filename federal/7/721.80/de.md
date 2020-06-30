@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/33/189_191_191"
 title: "Bundesgesetz vom 22. Dezember 1916 über die Nutzbarmachung der Wasserkräfte (Wasserrechtsgesetz, WRG)"
 short: "WRG"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/33/189_191_191/20200101/de/pdf-a/fedlex-data-admin-ch-eli-cc-33-189_191_191-20200101-de-pdf-a.pdf"
+version: "2020-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/33/189_191_191/20200701/de/pdf-a/fedlex-data-admin-ch-eli-cc-33-189_191_191-20200701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 721.80
 
 (Wasserrechtsgesetz, WRG)1
-vom 22. Dezember 1916 (Stand am 1. Januar 2020)
+vom 22. Dezember 1916 (Stand am 1. Juli 2020)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 76 und 81 der Bundesverfassung2,3
@@ -333,7 +333,7 @@ halten.
 3 Erhebt ein Kanton im Zeitpunkt der Inanspruchnahme eine besondere
 Steuer im Sinne des Artikels 49 Absatz 3, so ist er für deren Wegfall
 schadlos zu halten.
-4 …18
+4 ...18
 
 15
 16
@@ -375,7 +375,7 @@ eine Partnerwerk-Aktiengesellschaft zu bezahlen wäre.21
 
 oder teilweise den durch den Steuerausfall betroffenen Gemeinden,
 Bezirken oder andern Körperschaften zuzuwenden.
-4 …22
+4 ...22
 
 Art. 15
 9. Ausgleich
@@ -420,7 +420,7 @@ Wasserrechtsgesetz
 721.80
 
 ihnen aus der Ausführung dieser Werke erwachsen, zu den Kosten
-herangezogen werden. …23
+herangezogen werden. ...23
 Art. 16
 b. Regulierung
 des Abflusses
@@ -553,7 +553,7 @@ seit 1. Nov. 1992 (AS 1992 1860; BBl 1987 II 1061).
 
 Wasserrechtsgesetz
 
-4 …30
+4 ...30
 5 Der Bundesrat regelt die Ausgestaltung der Ausgleichsbeiträge.31
 
 Art. 23
@@ -663,13 +663,14 @@ wendigen Flössereieinrichtungen und zu deren Bedienung verpflichtet,
 wenn die daraus erwachsenden Kosten mit der Bedeutung der Flösserei in einem angemessenen Verhältnis stehen.
 2 Bei schon bestehenden Wasserwerken kann der Besitzer nur gegen
 billige Entschädigung zum Bau und zur Bedienung neuer Anlagen für
-die Flösserei verhalten werden. …37
+die Flösserei verhalten werden. ...37
 
 Art. 2938
 VI. Hydrometrie
 1. Grundlagen
 
 1 Bund und Kantone haben das Recht, hydrometrische Erhebungen an
+
 privaten und öffentlichen Gewässern vorzunehmen und die dazu erforderlichen Arbeiten auszuführen, insbesondere Messstationen zu errichten. Sie können die benötigten Rechte und Grundstücke notfalls durch
 Enteignung erwerben. Die Kantone können die Enteignung nach
 Bundesrecht durchführen.
@@ -974,7 +975,7 @@ auf einen andern übertragen werden.51
 2 Die Behörde soll ihre Zustimmung nicht verweigern, wenn der neue
 
 Erwerber allen Erfordernissen der Konzession genügt und keine Gründe des öffentlichen Wohls der Übertragung entgegenstehen.52
-3 …53
+3 ...53
 
 Art. 43
 1 Die Konzession verschafft dem Konzessionär nach Massgabe des
@@ -989,7 +990,7 @@ Behörde
 
 öffentlichen Wohles und gegen volle Entschädigung zurückgezogen
 oder geschmälert werden.
-3 …55
+3 ...55
 
 Art. 44
 1 Wird der Konzessionär in der Ausnutzung seiner Wasserkraft durch
@@ -1033,7 +1034,7 @@ Auf sein Begehren hin setzt die Behörde, welche die Arbeiten ausführen lässt,
 onsbauten oder andere wasserpolizeiliche Arbeiten vorübergehend
 erschwert oder unterbrochen, so hat der Konzessionär keinen Anspruch auf Schadenersatz, es sei denn, dass die Arbeiten unnötig
 verzögert werden.58
-3 …59
+3 ...59
 
 Art. 4560
 III. Verhältnis
@@ -1410,7 +1411,7 @@ d.84 über die Tarife für die Abgabe der erzeugten elektrischen
 Energie, über die unentgeltlich oder zu Vorzugspreisen abzugebende elektrische Energie, über die Herabsetzung der
 Strompreise bei erhöhtem Gewinn, über die Versorgung einer
 Gegend mit elektrischer Energie;
-e.85 …
+e.85 ...
 Art. 5686
 III. Rechnungswesen
 
@@ -1480,6 +1481,10 @@ neuen Restwasservorschriften ohne Einschränkung angewendet.
 Höchstdauer einer vorzeitig erneuerten Konzession berechnet
 sich vom Tage der mit dem Konzessionär vereinbarten Inkraftsetzung
 an. Diese hat jedoch spätestens 25 Jahre nach dem Konzessionsentscheid zu erfolgen.
+5 Als Ausgangszustand im Sinne von Artikel 10b Absatz 2 Buchstabe
+a des Umweltschutzgesetzes vom 7. Oktober 198390 gilt für die Festlegung von Schutz-, Wiederherstellungs- und Ersatzmassnahmen nach
+dem Bundesgesetz vom 1. Juli 196691 über den Natur- und Heimatschutz der Zustand im Zeitpunkt der Gesuchseinreichung.92
+
 Art. 59
 H. Aufnahme in
 das Grundbuch
@@ -1495,20 +1500,13 @@ unter Vorbehalt der folgenden Bestimmungen durch die Kantone
 I. Bei kantonalen
 Gewässern
 geregelt.
-2 Die
-
-Gesuche um Verleihung sollen veröffentlicht werden unter
-Ansetzung einer angemessenen Frist, während welcher wegen Verletzung öffentlicher oder privater Interessen Einsprache gegen die Verleihung erhoben werden kann.
-
-3 Mit der Veröffentlichung darf die Androhung, dass nicht rechtzeitig
-angemeldete Rechte verwirkt seien, nicht verbunden werden.
-3bis Die Konzession kann ohne Ausschreibung verliehen werden. Die
-Verleihung hat in einem diskriminierungsfreien und transparenten
-Verfahren zu erfolgen.90
+2 Die Gesuche um Verleihung sollen veröffentlicht werden unter Ansetzung einer angemessenen Frist, während welcher wegen Verletzung
 
 88
 89
 90
+91
+92
 
 22
 
@@ -1516,18 +1514,27 @@ Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. Mai 1997
 (AS 1997 991; BBl 1995 IV 991).
 Eingefügt durch Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. Mai 1997
 (AS 1997 991; BBl 1995 IV 991).
-Eingefügt durch Ziff. I 1 des BG vom 23. Dez. 2011, in Kraft seit 1. Jul 2012
-(AS 2012 3229; BBl 2011 2901 3907).
+SR 814.01
+SR 451
+Eingefügt durch Ziff. I des BG vom 20. Dez. 2019, in Kraft seit 1. Juli 2020
+(AS 2020 2049; BBl 2019 5575 5809).
 
 Wasserrechtsgesetz
 
 721.80
 
+öffentlicher oder privater Interessen Einsprache gegen die Verleihung
+erhoben werden kann.
+3 Mit der Veröffentlichung darf die Androhung, dass nicht rechtzeitig
+angemeldete Rechte verwirkt seien, nicht verbunden werden.
+3bis Die Konzession kann ohne Ausschreibung verliehen werden. Die
+Verleihung hat in einem diskriminierungsfreien und transparenten
+Verfahren zu erfolgen.93
 3ter Für örtlich begrenzte Vorhaben mit wenigen eindeutig bestimm-
 
 baren Betroffenen und insgesamt nur geringen Auswirkungen ist ein
 vereinfachtes Verfahren vorzusehen. Verzichten die Kantone auf eine
-Veröffentlichung nach Absatz 2, so stellen sie sicher, dass die Betroffenen ihre Rechte trotzdem wahren können.91
+Veröffentlichung nach Absatz 2, so stellen sie sicher, dass die Betroffenen ihre Rechte trotzdem wahren können.94
 4 Der Bundesrat kann weitere Vorschriften über das Verfahren auf-
 
 stellen.
@@ -1538,9 +1545,9 @@ Gewässern
 1 Werden mehrere Kantone durch die Verleihung berührt, so ist das
 
 Verfahren in jedem nach dessen Vorschriften durchzuführen.
-2 Die Anstände, die hieraus entstehen, entscheidet das Departement.92
+2 Die Anstände, die hieraus entstehen, entscheidet das Departement.95
 
-Art. 6293
+Art. 6296
 III. Bei Bundeskonzessionen
 1. Zuständigkeit
 
@@ -1550,25 +1557,25 @@ III. Bei Bundeskonzessionen
 Anlagen erforderlichen Pläne.
 2 Das Konzessionsverfahren richtet sich nach diesem Gesetz und sub-
 
-sidiär nach dem EntG94.
-2bis Die Konzession kann ohne Ausschreibung erteilt werden. Die
-Erteilung hat in einem diskriminierungsfreien und transparenten Verfahren zu erfolgen.95
+sidiär nach dem EntG97.
+2bis Die
+
+Konzession kann ohne Ausschreibung erteilt werden. Die
+Erteilung hat in einem diskriminierungsfreien und transparenten Verfahren zu erfolgen.98
 3 Mit der Konzession werden sämtliche nach Bundesrecht erforder-
 
 lichen Bewilligungen erteilt.
-4 Kantonale
 
-Bewilligungen und Pläne sind nicht erforderlich. Das
-kantonale Recht ist zu berücksichtigen, soweit es den Konzessionär in
-der Erfüllung seiner Aufgaben nicht unverhältnismässig einschränkt.
-
-91
-92
 93
-
 94
 95
+96
 
+97
+98
+
+Eingefügt durch Ziff. I 1 des BG vom 23. Dez. 2011, in Kraft seit 1. Jul 2012
+(AS 2012 3229; BBl 2011 2901 3907).
 Eingefügt durch Anhang Ziff. II 6 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit
 1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
 Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. Mai 1997
@@ -1586,14 +1593,18 @@ Eingefügt durch Ziff. I 1 des BG vom 23. Dez. 2011, in Kraft seit 1. Jul 2012
 
 Wasserbau und Wasserwirtschaft
 
-Art. 62a96
+4 Kantonale Bewilligungen und Pläne sind nicht erforderlich. Das
+kantonale Recht ist zu berücksichtigen, soweit es den Konzessionär in
+der Erfüllung seiner Aufgaben nicht unverhältnismässig einschränkt.
+
+Art. 62a99
 2. Ordentliches
 Verfahren
 a. Einleitung
 
 Das Konzessionsgesuch ist mit den erforderlichen Unterlagen beim
 Bundesamt einzureichen. Dieses prüft die Unterlagen auf ihre Vollständigkeit und verlangt allenfalls Ergänzungen.
-Art. 62b97
+Art. 62b100
 
 b. Aussteckung
 
@@ -1605,7 +1616,7 @@ er Profile aufzustellen.
 2 Einwände gegen die Aussteckung oder die Aufstellung von Profilen
 
 sind sofort, jedenfalls aber vor Ablauf der Auflagefrist beim Bundesamt vorzubringen.
-Art. 62c98
+Art. 62c101
 c. Anhörung,
 Publikation
 und Auflage
@@ -1620,47 +1631,41 @@ Kantone und Gemeinden zu publizieren und während 30 Tagen öffentlich aufzulege
 
 den Enteignungsbann nach den Arti-
 
-keln 42–44 EntG99 zur Folge.
-Art. 62d100
-d. Persönliche
-Anzeige
+keln 42–44 EntG102 zur Folge.
 
-96
-
-Spätestens mit der öffentlichen Auflage des Gesuchs muss der Konzessionsbewerber den Entschädigungsberechtigten nach Artikel 31
-EntG101 eine persönliche Anzeige über die zu enteignenden Rechte
-zustellen.
-
-Eingefügt durch Ziff. I 6 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 1999 3071;
-BBl 1998 2591).
-97
-Eingefügt durch Ziff. I 6 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 1999 3071;
-BBl 1998 2591).
-98
-Eingefügt durch Ziff. I 6 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 1999 3071;
-BBl 1998 2591).
 99
-SR 711
+
+Eingefügt durch Ziff. I 6 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 1999 3071;
+BBl 1998 2591).
 100 Eingefügt durch Ziff. I 6 des BG vom 18. Juni 1999 über die Koordination und
 Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 1999 3071;
 BBl 1998 2591).
-101 SR 711
+101 Eingefügt durch Ziff. I 6 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 1999 3071;
+BBl 1998 2591).
+102 SR 711
 
 24
 
-721.80
-
 Wasserrechtsgesetz
 
-Art. 62e102
+721.80
+
+Art. 62d103
+d. Persönliche
+Anzeige
+
+Spätestens mit der öffentlichen Auflage des Gesuchs muss der Konzessionsbewerber den Entschädigungsberechtigten nach Artikel 31
+EntG104 eine persönliche Anzeige über die zu enteignenden Rechte
+zustellen.
+Art. 62e105
+
 e. Einsprache
 
 1 Wer nach den Vorschriften des Bundesgesetzes vom 20. Dezember
 
-1968103 über das Verwaltungsverfahren oder des EntG104 Partei ist,
+1968106 über das Verwaltungsverfahren oder des EntG107 Partei ist,
 kann während der Auflagefrist beim Bundesamt Einsprache erheben.
 Wer keine Einsprache erhebt, ist vom weiteren Verfahren ausgeschlossen.
 2 Innerhalb der Auflagefrist sind auch sämtliche enteignungsrechtlichen Einwände sowie Begehren um Entschädigung oder Sachleistung
@@ -1668,46 +1673,35 @@ geltend zu machen. Nachträgliche Einsprachen und Begehren nach den
 Artikeln 39–41 EntG sind beim Bundesamt einzureichen.
 3 Die betroffenen Gemeinden wahren ihre Interessen mit Einsprache.
 
-Art. 62f105
+Art. 62f108
 f. Bereinigung
 in der Bundesverwaltung
 
 Das Bereinigungsverfahren in der Bundesverwaltung richtet sich nach
 Artikel 62b des Regierungs- und Verwaltungsorganisationsgesetzes
-vom 21. März 1997106.
-Art. 62g107
+vom 21. März 1997109.
+Art. 62g110
 
 3. Entscheid
 
-Mit der Erteilung der Konzession entscheidet das Departement gleichzeitig auch über die enteignungsrechtlichen Einsprachen.
-Art. 62h108
-
-4. Vereinfachtes
-Verfahren
-
-102
-
 103
+
 104
 105
 
 106
 107
-
 108
 
-1 Das vereinfachte Verfahren wird angewendet bei:
+109
+110
 
-a.
+Mit der Erteilung der Konzession entscheidet das Departement gleichzeitig auch über die enteignungsrechtlichen Einsprachen.
 
-örtlich begrenzten Vorhaben mit wenigen, eindeutig bestimmbaren Betroffenen;
-
-b.
-
-Anlagen, deren Änderung während der Dauer der Konzession
-das äussere Erscheinungsbild nicht wesentlich verändert, keine
-schutzwürdigen Interessen Dritter berührt und sich nur unerheblich auf Raum und Umwelt auswirkt;
-
+Eingefügt durch Ziff. I 6 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 1999 3071;
+BBl 1998 2591).
+SR 711
 Eingefügt durch Ziff. I 6 des BG vom 18. Juni 1999 über die Koordination und
 Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 1999 3071;
 BBl 1998 2591).
@@ -1720,15 +1714,28 @@ SR 172.010
 Eingefügt durch Ziff. I 6 des BG vom 18. Juni 1999 über die Koordination und
 Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 1999 3071;
 BBl 1998 2591).
-Eingefügt durch Ziff. I 6 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 1999 3071;
-BBl 1998 2591).
 
 25
 
 721.80
 
 Wasserbau und Wasserwirtschaft
+
+Art. 62h111
+4. Vereinfachtes
+Verfahren
+
+1 Das vereinfachte Verfahren wird angewendet bei:
+
+a.
+
+örtlich begrenzten Vorhaben mit wenigen, eindeutig bestimmbaren Betroffenen;
+
+b.
+
+Anlagen, deren Änderung während der Dauer der Konzession
+das äussere Erscheinungsbild nicht wesentlich verändert, keine
+schutzwürdigen Interessen Dritter berührt und sich nur unerheblich auf Raum und Umwelt auswirkt;
 
 c.
 
@@ -1746,14 +1753,14 @@ nicht publiziert und nicht öffentlich aufgelegt. Das Bundesamt unterbreitet die
 4 Im Übrigen gelten die Bestimmungen für das ordentliche Verfahren.
 
 Im Zweifelsfall wird dieses durchgeführt.
-Art. 62i109
+Art. 62i112
 5. Schätzungsverfahren;
 vorzeitige
 Besitzeinweisung
 
 1 Nach Abschluss des Konzessionsverfahrens wird, soweit erforderlich,
 
-das Schätzungsverfahren vor der Eidgenössischen Schätzungskommission (Schätzungskommission) nach den Bestimmungen des EntG110
+das Schätzungsverfahren vor der Eidgenössischen Schätzungskommission (Schätzungskommission) nach den Bestimmungen des EntG113
 durchgeführt. Es werden nur angemeldete Forderungen behandelt.
 2 Das Bundesamt übermittelt dem Präsidenten der Schätzungskommis-
 
@@ -1763,7 +1770,23 @@ vollstreckbaren Konzessionsentscheid die vorzeitige Besitzeinweisung
 bewilligen. Dabei wird vermutet, dass dem Enteigner ohne die vorzeitige Besitzeinweisung bedeutende Nachteile entstünden. Im Übrigen
 gilt Artikel 76 EntG.
 
-Art. 62k111
+111
+
+Eingefügt durch Ziff. I 6 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 1999 3071;
+BBl 1998 2591).
+112 Eingefügt durch Ziff. I 6 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 1999 3071;
+BBl 1998 2591).
+113 SR 711
+
+26
+
+721.80
+
+Wasserrechtsgesetz
+
+Art. 62k114
 6. Mitwirkung
 der Kantone
 
@@ -1773,30 +1796,15 @@ nicht in der Nähe der Anlage verwertet oder abgelagert werden können, so bezei
 
 ligung des betroffenen Kantons vor, so kann das Departement den
 Standort für ein Zwischenlager bezeichnen und dessen Nutzung mit
-Bedingungen und Auflagen verbinden. Es gelten die Verfahrensbe109
-
-Eingefügt durch Ziff. I 6 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 1999 3071;
-BBl 1998 2591).
-110 SR 711
-111 Eingefügt durch Ziff. I 6 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 1999 3071;
-BBl 1998 2591).
-
-26
-
-721.80
-
-Wasserrechtsgesetz
-
-stimmungen dieses Gesetzes. Der Kanton bezeichnet innerhalb von
+Bedingungen und Auflagen verbinden. Es gelten die Verfahrensbestimmungen dieses Gesetzes. Der Kanton bezeichnet innerhalb von
 fünf Jahren die Standorte für die Entsorgung des Materials.
-Art. 63112
+Art. 63115
 K. Ende der
 Konzession
 I. Durch Rückkauf
 
 1 Das verfügungsberechtigte Gemeinwesen kann sich bei der Erteilung
+
 der Konzession das Recht zum Rückkauf vorbehalten.
 2 Der Rückkauf darf erst nach Ablauf des zweiten Drittels der Konzes-
 
@@ -1810,7 +1818,7 @@ Art. 64
 II. Durch
 Erlöschung
 
-Die Konzession erlischt ohne weiteres:113
+Die Konzession erlischt ohne weiteres:116
 a.
 
 durch Ablauf ihrer Dauer;
@@ -1819,12 +1827,31 @@ b.
 
 durch ausdrücklichen Verzicht.
 
-Art. 65114
+Art. 65117
 III. Durch
 Verwirkung
 
 Die Konzession kann durch die Verleihungsbehörde als verwirkt
 erklärt werden:
+
+114
+
+Eingefügt durch Ziff. I 6 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 1999 3071;
+BBl 1998 2591).
+115 Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. Mai 1997
+(AS 1997 991; BBl 1995 IV 991).
+116 Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. Mai 1997
+(AS 1997 991; BBl 1995 IV 991).
+117 Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. Mai 1997
+(AS 1997 991; BBl 1995 IV 991).
+
+27
+
+721.80
+
+Wasserbau und Wasserwirtschaft
+
 a.
 
 wenn der Konzessionär die ihm durch die Konzession auferlegten Fristen, namentlich für den Finanzausweis, den Bau und
@@ -1841,22 +1868,7 @@ c.
 wenn der Konzessionär wichtige Pflichten trotz Mahnung
 gröblich verletzt.
 
-112
-
-Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. Mai 1997
-(AS 1997 991; BBl 1995 IV 991).
-113 Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. Mai 1997
-(AS 1997 991; BBl 1995 IV 991).
-114 Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. Mai 1997
-(AS 1997 991; BBl 1995 IV 991).
-
-27
-
-721.80
-
-Wasserbau und Wasserwirtschaft
-
-Art. 66115
+Art. 66118
 IV. Folgen der
 Erlöschung
 1. Im
@@ -1866,7 +1878,7 @@ Sofern die Konzession nichts anderes bestimmt, ist der Konzessionär,
 dessen Anlagen nach Ablauf oder Hinfall der Konzession nicht weiter
 benutzt werden, verpflichtet, die Sicherungsarbeiten vorzunehmen, die
 durch das Eingehen des Werkes nötig werden.
-Art. 67116
+Art. 67119
 
 2. Infolge Heim- 1 Beim Heimfall der Werke ist, sofern die Konzession nichts anderes
 falls
@@ -1896,6 +1908,19 @@ denen das Heimfallrecht besteht, in betriebsfähigem Zustand zu erhalten.
 Erweiterung in Absprache mit dem heimfallberechtigten Gemeinwesen
 vorgenommen hat. Die Vergütung entspricht höchstens dem Restwert
 der Investition bei branchenüblicher Abschreibung unter Berücksichtigung der Veränderung des Geldwertes.
+118
+
+Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. Mai 1997
+(AS 1997 991; BBl 1995 IV 991).
+119 Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. Mai 1997
+(AS 1997 991; BBl 1995 IV 991).
+
+28
+
+Wasserrechtsgesetz
+
+721.80
+
 5 Das heimfallberechtigte Gemeinwesen kann den Wert des Heimfall-
 
 rechts mit Zustimmung des Konzessionärs als Beteiligungsquote in das
@@ -1908,31 +1933,16 @@ dem Gebiete
 mehrerer
 Kantone
 
-115
-
 1 Befinden sich die benutzten Gewässerstrecken auf dem Gebiete meh-
 
 rerer Kantone, so wird das Wasserwerk beim Heimfall, soweit es von
-ihm betroffen wird, Miteigentum dieser Kantone. Der Anteil der Kan-
-
-Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. Mai 1997
-(AS 1997 991; BBl 1995 IV 991).
-116 Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. Mai 1997
-(AS 1997 991; BBl 1995 IV 991).
-
-28
-
-Wasserrechtsgesetz
-
-721.80
-
-tone am Miteigentum bemisst sich nach dem Verhältnis, in dem jeder
+ihm betroffen wird, Miteigentum dieser Kantone. Der Anteil der Kantone am Miteigentum bemisst sich nach dem Verhältnis, in dem jeder
 Kanton zur Gewinnung der Wasserkraft beiträgt.
 2 Können sich die Kantone über die weitere Benutzung und den Anteil
 
 jedes Kantons daran nicht einigen, so entscheidet das Departement
-(Art. 6).117
-Art. 69118
+(Art. 6).120
+Art. 69121
 3. Infolge
 Ablaufs,
 Verwirkung
@@ -1948,7 +1958,7 @@ so hat das Gemeinwesen dem Konzessionär eine nach billiger Erwägung aller Umst
 3 Bei Verwirkung oder Verzicht bleibt dem Gemeinwesen das Recht
 
 vorbehalten, das Werk nach Massgabe der Vorschriften der Konzession über Rückkauf oder Heimfall zu erwerben, unter Berücksichtigung der vorzeitigen Geltendmachung dieser Rechte.
-Art. 69a119
+Art. 69a122
 V. Umbaumassnahmen
 vor Ablauf der
 Konzession
@@ -1957,23 +1967,14 @@ In den letzten zehn Jahren vor Ablauf der Konzession hat der Konzessionär gegen
 durchzuführen, die von der Verleihungs- oder Genehmigungsbehörde
 im Hinblick auf den Übergang des Werkes an einen anderen Betreiber
 verlangt werden.
-Art. 70120
 
-L. Streitigkeiten
-I. Zwischen
-Nutzungsberechtigten
-
-Entsteht zwischen dem Konzessionär und andern Nutzungsberechtigten Streit über den Umfang ihrer Nutzungsrechte, so entscheiden darüber die Gerichte.
-
-117
+120
 
 Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. Mai 1997
 (AS 1997 991; BBl 1995 IV 991).
-118 Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. Mai 1997
+121 Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. Mai 1997
 (AS 1997 991; BBl 1995 IV 991).
-119 Eingefügt durch Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. Mai 1997
-(AS 1997 991; BBl 1995 IV 991).
-120 Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. Mai 1997
+122 Eingefügt durch Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. Mai 1997
 (AS 1997 991; BBl 1995 IV 991).
 
 29
@@ -1982,7 +1983,14 @@ Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. Mai 1997
 
 Wasserbau und Wasserwirtschaft
 
-Art. 71121
+Art. 70123
+L. Streitigkeiten
+I. Zwischen
+Nutzungsberechtigten
+
+Entsteht zwischen dem Konzessionär und andern Nutzungsberechtigten Streit über den Umfang ihrer Nutzungsrechte, so entscheiden darüber die Gerichte.
+Art. 71124
+
 1 Entsteht zwischen dem Konzessionär und der Verleihungsbehörde
 II. Zwischen
 der Verleihungsbehörde und dem Streit über die sich aus dem Konzessionsverhältnis ergebenden Rechte
@@ -1993,7 +2001,7 @@ nichts anderes bestimmt, in erster Instanz die zuständige kantonale
 Gerichtsbehörde und in zweiter das Bundesgericht.
 2 Ist die Konzession von mehreren Kantonen, vom Bundesrat oder
 
-vom Departement erteilt worden, so erlässt das Departement im Streitfall eine Verfügung. Gegen diese kann nach den allgemeinen Bestimmungen über die Bundesrechtspflege Beschwerde geführt werden.122
+vom Departement erteilt worden, so erlässt das Departement im Streitfall eine Verfügung. Gegen diese kann nach den allgemeinen Bestimmungen über die Bundesrechtspflege Beschwerde geführt werden.125
 
 Vierter Abschnitt:
 Ausführungs- und Übergangsbestimmungen
@@ -2007,33 +2015,25 @@ Allgemeinen
 er erlässt alle dazu erforderlichen eidgenössischen Ausführungsbestimmungen.
 2 Er bezeichnet auf dem Wege der Verordnung die Bestimmungen des
 Gesetzes, die auf kleinere Wasserwerke keine Anwendung finden.
-3 …123
+3 ...126
 
-Art. 73124
+Art. 73127
 II. Wasserwirtschaftskommission
+
+123
+124
+125
+126
+127
+
+30
 
 Das Departement ernennt zur Vorbereitung und Begutachtung von
 Fragen und Geschäften aus dem Gebiet der Wasserwirtschaft eine
 Kommission; deren Befugnisse und Organisation sind durch Verordnung zu bestimmen.
-Art. 74
 
-B. Übergangsbestimmungen
-I. Rückwirkende
-Kraft
-
-121
-122
-123
-124
-
-125
-
-30
-
-1 Die Artikel 7a, 8, 9 und 12–16 sowie der zweite Abschnitt gelten für
-
-alle bestehenden Wasserrechte.125
-
+Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. Mai 1997
+(AS 1997 991; BBl 1995 IV 991).
 Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. Mai 1997
 (AS 1997 991; BBl 1995 IV 991).
 Fassung gemäss Anhang Ziff. 67 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
@@ -2043,28 +2043,34 @@ mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 Fassung gemäss Anh. Ziff. II 4 des BG vom 22. März 2002 über die Anpassung von
 Organisationsbestimmungen des Bundesrechts, in Kraft seit 1. Febr. 2003
 (AS 2003 187; BBl 2001 3845).
-Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. Mai 1997
-(AS 1997 991; BBl 1995 IV 991).
 
 Wasserrechtsgesetz
 
 721.80
 
+Art. 74
+B. Übergangsbestimmungen
+I. Rückwirkende
+Kraft
+
+1 Die Artikel 7a, 8, 9 und 12–16 sowie der zweite Abschnitt gelten für
+
+alle bestehenden Wasserrechte.128
 2 Vom dritten Abschnitte gelten für die vor dem 25. Oktober 1908
 begründeten Wasserrechte nur die Bestimmungen über die Störung
 eines Wasserwerkes durch öffentliche Bauten (Art. 44), über das Enteignungsrecht (Art. 46 und 47), über die Abgabe von Wasser zu öffentlichen Zwecken (Art. 53) und über die Entscheidung von Streitigkeiten (Art. 70 und 71). Wenn jedoch dem Inhaber eines älteren
 Wasserwerkes nach diesem Zeitpunkt neue Wasserkräfte verliehen
 worden sind oder noch verliehen werden, so gilt bezüglich der für
 diese neuen Wasserkräfte zu entrichtenden wiederkehrenden Leistungen ebenfalls das gegenwärtige Gesetz.
-3 …126
-3bis Artikel 49 Absatz 1 gilt, soweit keine wohlerworbenen Rechte verletzt werden.127
+3 ...129
+3bis Artikel 49 Absatz 1 gilt, soweit keine wohlerworbenen Rechte verletzt werden.130
 4 Artikel
 
 50 findet nicht Anwendung auf Wasserrechte, die vom
 25. Oktober 1908 an bis zum Inkrafttreten dieses Gesetzes gegeben
 worden sind.
 
-5 …128
+5 ...131
 
 Art. 75
 II. Ausführungsmassnahmen
@@ -2080,7 +2086,25 @@ Wasserrechtsverzeichnis für ihr Gebiet anzulegen.
 ermitteln, mit dem die Wirkung verbunden werden kann, dass nicht
 angemeldete Rechte untergehen oder als nicht bestehend vermutet
 werden.
-Art. 75a129
+
+128
+
+Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. Mai 1997
+(AS 1997 991; BBl 1995 IV 991).
+129 Aufgehoben durch Ziff. I des BG vom 13. Dez. 1996, mit Wirkung seit 1. Mai 1997
+(AS 1997 991; BBl 1995 IV 991).
+130 Eingefügt durch Ziff. I des BG vom 8. Okt. 1976 (AS 1977 171; BBl 1975 II 2138).
+Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. Mai 1997
+(AS 1997 991; BBl 1995 IV 991).
+131 Gegenstandslose UeB.
+
+31
+
+721.80
+
+Wasserbau und Wasserwirtschaft
+
+Art. 75a132
 III. Übergangsbestimmungen
 zur Änderung
 vom 18. Juni
@@ -2089,41 +2113,22 @@ vom 18. Juni
 Das alte Verfahrensrecht ist anwendbar auf:
 a. Konzessionsgesuche, die zwei Jahre oder länger hängig sind;
 b. hängige Baugesuche;
-
-126
-
-Aufgehoben durch Ziff. I des BG vom 13. Dez. 1996, mit Wirkung seit 1. Mai 1997
-(AS 1997 991; BBl 1995 IV 991).
-127 Eingefügt durch Ziff. I des BG vom 8. Okt. 1976 (AS 1977 171; BBl 1975 II 2138).
-Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. Mai 1997
-(AS 1997 991; BBl 1995 IV 991).
-128 Gegenstandslose UeB.
-129 Eingefügt durch Ziff. I 6 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 1999 3071;
-BBl 1998 2591).
-
-31
-
-721.80
-
-Wasserbau und Wasserwirtschaft
-
-c.
-
-Baugesuche für Anlagen, die zur Ausübung einer nach altem
+c. Baugesuche für Anlagen, die zur Ausübung einer nach altem
 Verfahrensrecht erteilten Konzession erforderlich sind, wenn
 sie innerhalb von zehn Jahren nach Inkrafttreten dieser Änderung eingereicht werden;
-
 d.
 
 hängige Beschwerden.
 
 Art. 76
 Der Bundesrat setzt den Beginn der Wirksamkeit dieses Gesetzes fest.
-Datum des Inkrafttretens: 1. Januar 1918130
+Datum des Inkrafttretens: 1. Januar 1918133
 
-130
+132
+
+Eingefügt durch Ziff. I 6 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 1999 3071;
+BBl 1998 2591).
+133 BRB vom 20. April 1917
 
 32
-
-BRB vom 20. April 1917
