@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "365.100"
 title: "Gesetz betreffend das Halten von Hunden"
 lang: "de"
-version: "2007-02-01"
-source: "https://www.lexfind.ch/tolv/187258/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/240535/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3460"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Hundegesetz
 
 Gesetz betreffend das Halten von Hunden
 (Hundegesetz)
-Vom 14. Dezember 2006 (Stand 1. Februar 2007)
+Vom 14. Dezember 2006 (Stand 1. Juli 2020)
 Der Grosse Rat des Kantons Basel-Stadt,
 nach Einsichtnahme in den Ratschlag des Regierungsrates Nr. 05.2052.01 vom 4. Juli 2006 sowie
 in den Bericht der Gesundheits- und Sozialkommission Nr. 05.2052.02 vom 8. November 2006,
@@ -35,7 +35,7 @@ Grundsätze und Pflichten
 
 Hunde müssen so gehalten werden, dass weder Mensch noch Tier durch sie weder belästigt noch gefährdet werden.
 2
-Die Hundehaltung hat den von der Tierschutzgesetzgebung und der Tierseuchengesetzgebung ver langten Anforderungen zu entsprechen.
+Die Hundehaltung hat den von der Tierschutzgesetzgebung und der Tierseuchengesetzgebung verlangten Anforderungen zu entsprechen.
 3
 Hundehalterinnen und Hundehalter sind zur Beseitigung des Kots ihrer Hunde auf öffentlichem
 Grund und Boden sowie auf landwirtschaftlich genutzten Bodenflächen verpflichtet.
@@ -76,7 +76,8 @@ Für jeden im Kanton gehaltenen Hund ist eine jährliche Steuer zu entrichten.
 Die Steuerpflicht wird begründet:
 a)
 wenn der Hund ein Alter von drei Monaten erreicht
-b) wenn der Hund für länger als sechs Wochen im Kantonsgebiet gehalten werden soll.
+b)
+wenn der Hund für länger als sechs Wochen im Kantonsgebiet gehalten werden soll.
 1
 
 365.100
@@ -106,19 +107,20 @@ Erlass der Hundesteuer
 Keine Steuer muss bezahlt werden für
 a)
 Diensthunde der Polizei, des Grenzwachtkorps und des Militärs;
-b) Hunde, die zur Durchführung von bewilligten Tierversuchen gehalten werden;
+b)
+Hunde, die zur Durchführung von bewilligten Tierversuchen gehalten werden;
 c)
-Hunde in Tierheimen, die bei einer neuen Halterin oder einem neuen Halter platziert werden
-sollen;
-d) Hunde, die sich nur vorübergehend und jährlich längstens sechs Wochen im Kantonsgebiet
-aufhalten und mittels Mikrochip oder mittels Tätowierung markiert sind.
+Hunde in Tierheimen, die bei einer neuen Halterin oder einem neuen Halter platziert werden sollen;
+d)
+Hunde, die sich nur vorübergehend und jährlich längstens sechs Wochen im Kantonsgebiet aufhalten und mittels Mikrochip oder mittels Tätowierung markiert sind.
 
 2
 
 Die Steuer kann ganz oder teilweise erlassen werden
 a)
 für Blindenführhunde;
-b) aus sozialen Gründen und in Härtefällen.
+b)
+aus sozialen Gründen und in Härtefällen.
 
 Die vom zuständigen Departement bezeichnete Stelle entscheidet über entsprechende Gesuche.
 3
@@ -177,17 +179,15 @@ e)
 
 f)
 
-sie bzw. er verfügt über einen ungetrübten Leumund und ist nicht wegen eines Deliktes vorbestraft, welches das Halten eines potentiell gefährlichen Hundes als problematisch für das
-Leben, die Gesundheit oder das Eigentum Dritter erscheinen lässt;
+sie bzw. er verfügt über einen ungetrübten Leumund und ist nicht wegen eines Deliktes
+vorbestraft, welches das Halten eines potentiell gefährlichen Hundes als problematisch
+für das Leben, die Gesundheit oder das Eigentum Dritter erscheinen lässt;
 die Gesuchstellerin oder der Gesuchsteller ist mindestens 18 Jahre alt;
 es wurde ein Herkunftsnachweis des Hundes erbracht, aus dem hervorgeht, dass der Hund
 aus einer Zucht oder einer Haltung stammt, die den kynologischen Anforderungen genügt
 und der Tierschutzgesetzgebung entspricht;
-es wurden keine offensichtlichen Verhaltensauffälligkeiten beim Hund festgestellt; werden
-solche festgestellt und wären alle anderen Voraussetzungen gegeben, kann die Bewilligung
-mit sichernden Auflagen verbunden werden;
-wenn kein weiterer Hund im Alter von mehr als 12 Wochen im gleichen Haushalt gehalten
-wird.
+es wurden keine offensichtlichen Verhaltensauffälligkeiten beim Hund festgestellt; werden solche festgestellt und wären alle anderen Voraussetzungen gegeben, kann die Bewilligung mit sichernden Auflagen verbunden werden;
+wenn kein weiterer Hund im Alter von mehr als 12 Wochen im gleichen Haushalt gehalten wird.
 
 Falls notwendig, können im Einzelfall mit der Bewilligungserteilung weitere Auflagen und Bedingungen verbunden werden.
 2
@@ -233,7 +233,7 @@ Verbot von potentiell gefährlichen Hunden
 Der Regierungsrat wird ermächtigt, auf Antrag des zuständigen Departementes den Import, die Zucht
 und/oder die Haltung von bestimmten Rassen potentiell gefährlicher Hunde für das ganze Kantonsgebiet zu verbieten.
 2
-Der Regierungsrat erstellt auf Antrag des zuständigen Departementes eine Liste der als potentiell ge fährlich eingestuften Hunderassen und deren Kreuzungen.
+Der Regierungsrat erstellt auf Antrag des zuständigen Departementes eine Liste der als potentiell gefährlich eingestuften Hunderassen und deren Kreuzungen.
 1
 
 3
@@ -269,17 +269,21 @@ Zeigt ein Hund Verhaltensauffälligkeiten, entscheidet die vom Regierungsrat als
 Als Massnahmen können einzeln oder kumulativ angeordnet werden:
 a)
 Unterstellung des Hundes unter temporäre Beobachtung;
-b) Verpflichtung der Hundehalterin oder des Hundehalters zum Besuche einer Verhaltenstherapie mit dem Hund;
+b)
+Verpflichtung der Hundehalterin oder des Hundehalters zum Besuche einer Verhaltenstherapie mit dem Hund;
 c)
 Durchführung eines Verhaltenstestes mit dem Hund;
-d) Bezeichnung bzw. Festlegung von Personen, welche den Hund ausführen dürfen;
+d)
+Bezeichnung bzw. Festlegung von Personen, welche den Hund ausführen dürfen;
 e)
 Verpflichtung zum Anlegen eines völlig sichernden Maulkorbes ausserhalb privater
 Wohnräume;
 f)
 Verpflichtung, den Hund immer an der Leine zu führen;
-g) Verbot, einen Hund zum Schutzdienst auszubilden und einzusetzen;
-h) Entzug des Hundes zur Neuplatzierung;
+g)
+Verbot, einen Hund zum Schutzdienst auszubilden und einzusetzen;
+h)
+Entzug des Hundes zur Neuplatzierung;
 i)
 Einschläferung des Hundes.
 1
@@ -299,7 +303,8 @@ Hat die zuständige Stelle Grund zur Annahme, dass eine Person den Pflichten ein
 oder ihre Pflichten in grober Weise verletzt, kann sie einzeln oder kumulativ
 a)
 dieser Person das Halten von Hunden generell verbieten;
-b) dieser Person das Ausführen von Hunden generell verbieten.
+b)
+dieser Person das Ausführen von Hunden generell verbieten.
 1
 
 § 19
@@ -325,7 +330,8 @@ Tierärztinnen und Tierärzte, Ärztinnen und Ärzte, Polizeiorgane, Zollorgane 
 sind verpflichtet, der zuständigen Stelle Vorfälle zu melden, bei denen ein Hund:
 a)
 Menschen oder Tiere erheblich verletzt hat;
-b) Anzeichen eines ausgeprägten Aggressionsverhaltens zeigt.
+b)
+Anzeichen eines ausgeprägten Aggressionsverhaltens zeigt.
 1
 
 Die zuständige Stelle nimmt ebenfalls Meldungen von geschädigten Personen und aus der Bevölkerung entgegen.
@@ -340,7 +346,8 @@ IV. Schlussbestimmungen
 
 Strafbestimmungen
 
-Zuwiderhandlungen gegen dieses Gesetz und dessen Vollzugserlasse werden nach den Bestimmungen des Kantonalen Übertretungsstrafgesetzes (ÜstG) bestraft.
+Wer den Vorschriften dieses Gesetzes und seiner Ausführungsbestimmungen zuwiderhandelt, wird
+mit Busse bestraft. *
 1
 
 § 22
@@ -371,3 +378,77 @@ sofort wirksam. 1)
 Wirksam seit 1. 2. 2007.
 
 5
+
+365.100
+
+Hundegesetz
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+14.12.2006
+
+01.02.2007
+
+Erlass
+
+Erstfassung
+
+KB 20.12.2006
+
+13.02.2019
+
+01.07.2020
+
+§ 21 Abs. 1
+
+geändert
+
+KB 16.02.2019
+
+6
+
+365.100
+
+Hundegesetz
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+14.12.2006
+
+01.02.2007
+
+Erstfassung
+
+KB 20.12.2006
+
+§ 21 Abs. 1
+
+13.02.2019
+
+01.07.2020
+
+geändert
+
+KB 16.02.2019
+
+7
