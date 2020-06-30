@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "866"
 title: "Gesetz über die Verbilligung von Prämien der Krankenversicherung"
 lang: "de"
-version: "2020-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/866/versions/3505/show_as_json"
+version: "2020-07-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/866/versions/3592/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11023"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Verbilligung von Prämien der Krankenversicherung
 
 (Prämienverbilligungsgesetz)
 
-vom 24.01.1995 (Stand 01.01.2020)
+vom 24.01.1995 (Stand 01.07.2020)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -85,23 +85,30 @@ beschliesst:
 
 ###### § 6 \* Anrechenbare Prämien
 
-<sup>1</sup> Für die Berechnung des Anspruchs auf Prämienverbilligung sind die Richtprämien massgebend, die der Regierungsrat pro Kalenderjahr festsetzt. Dabei orientiert sich der Regierungsrat an den Prämien der Krankenpflege-Grundversicherung.
+<sup>1</sup> Für die Berechnung des Anspruchs auf Prämienverbilligung sind die Richtprämien massgebend, die der Regierungsrat pro Kalenderjahr festsetzt. Sie betragen mindestens 84 Prozent der Durchschnittsprämien gemäss dem Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 6. Oktober 2016[^4]. \*
 
 ###### § 7 \* Anspruch auf Prämienverbilligung im Allgemeinen
 
-<sup>1</sup> Anspruch auf Prämienverbilligung besteht unter Vorbehalt von Absatz 6, soweit die Richtprämien einen bestimmten Prozentsatz des massgebenden Einkommens übersteigen. Die Prämien für Kinder und junge Erwachsene können unabhängig von den Einkommensverhältnissen verbilligt werden. Bei unteren und mittleren Einkommen sind die Prämien für Kinder und junge Erwachsene in Ausbildung um mindestens 50 Prozent zu verbilligen.
+<sup>1</sup> Anspruch auf Prämienverbilligung besteht unter Vorbehalt von Absatz 6, soweit die anrechenbaren Prämien einen bestimmten Prozentsatz des massgebenden Einkommens übersteigen. Dieser Prozentsatz darf höchstens 10 Prozent zuzüglich höchstens 0,00015 Prozentpunkten für jeden Franken des massgebenden Einkommens betragen. Die Prämien für Kinder und junge Erwachsene können unabhängig von den Einkommensverhältnissen verbilligt werden. \*
 
-<sup>2</sup> Zur Bestimmung des massgebenden Einkommens im Sinn von Absatz 1 ist vom Nettoeinkommen gemäss der Steuerveranlagung auszugehen. Als Nettoeinkommen gelten die um die Aufwendungen nach den §§ 33–39 sowie 40 Absatz 1a–g des Steuergesetzes vom 22. November 1999[^4] verminderten steuerbaren Einkünfte. Hinzuzuzählen sind
+<sup>1<sup>bis</sup></sup> Eltern oder Elternteile, unter deren Obhut Kinder bis zum vollendeten 18. Altersjahr leben, haben Anspruch auf die Verbilligung der anrechenbaren Prämien für Kinder um mindestens 80 Prozent, sofern ihr massgebendes Einkommen im Sinn der Absätze 2–6 eine bestimmte Einkommensgrenze nicht überschreitet. Bei Eltern entspricht die Einkommensgrenze mindestens dem Median des Reineinkommens Verheirateter mit einem Kind gemäss der kantonalen Steuerstatistik abzüglich des geltenden Pauschalbetrages für ein Kind gemäss Absatz 2. Bei einem Elternteil beträgt die Einkommensgrenze mindestens 80 Prozent dieses Medians abzüglich des geltenden Pauschalbetrages für ein Kind. \*
+
+<sup>1<sup>ter</sup></sup> Bei jungen Erwachsenen in Ausbildung, die bei ihren unterhaltspflichtigen Eltern oder einem unterhaltspflichtigen Elternteil wohnen, besteht ein Anspruch auf die Verbilligung der anrechenbaren Prämien für junge Erwachsene um mindestens 50 Prozent, wenn das gemeinsame massgebende Einkommen im Sinn der Absätze 2–6 eine bestimmte Einkommensgrenze nicht überschreitet. Bei Eltern entspricht die Einkommensgrenze mindestens dem Median des Reineinkommens Verheirateter mit einem Kind gemäss der kantonalen Steuerstatistik abzüglich des geltenden Pauschalbetrages für einen jungen Erwachsenen in Ausbildung gemäss Absatz 2. Bei einem Elternteil beträgt die Einkommensgrenze mindestens 80 Prozent dieses Medians abzüglich des geltenden Pauschalbetrages für einen jungen Erwachsenen in Ausbildung. \*
+
+<sup>2</sup> Zur Bestimmung des massgebenden Einkommens im Sinn der Absätze 1–1<sup>ter</sup> ist vom Nettoeinkommen gemäss der Steuerveranlagung auszugehen. Als Nettoeinkommen gelten die um die Aufwendungen nach den §§ 33–39 sowie 40 Absatz 1a–g des Steuergesetzes vom 22. November 1999[^5] verminderten steuerbaren Einkünfte. Hinzuzuzählen sind \*
 
 - a. die Einkäufe in die berufliche Vorsorge und die Arbeitnehmeranteile der Beiträge von Selbständigerwerbenden an die berufliche Vorsorge im Sinn von § 40 Absatz 1d des Steuergesetzes, soweit sie einen durch Verordnung festzusetzenden Pauschalbetrag übersteigen,
 - b. Beiträge an anerkannte Formen der Selbstvorsorge gemäss § 40 Absatz 1e des Steuergesetzes,
 - c. verrechenbare Geschäftsverluste aus Vorjahren gemäss § 38 des Steuergesetzes,
 - d. die im vereinfachten Abrechnungsverfahren versteuerten Einkünfte gemäss § 59a des Steuergesetzes,
-- e. 10 Prozent des Reinvermögens; als Reinvermögen gilt das Vermögen vor Abzug der steuerfreien Beträge gemäss § 52 des Steuergesetzes.
+- d.<sup>bis</sup> \* Abzüge für die Unterhalts- und Verwaltungskosten von Liegenschaften im Privatvermögen, soweit sie 20 Prozent des Bruttomietertrages oder des steuerbaren Mietwerts von Gebäuden übersteigen (§ 39 Abs. 2 und 3 Steuergesetz),
+- e. \* 10 Prozent des Reinvermögens; als Reinvermögen gilt das Vermögen vor Abzug der steuerfreien Beträge gemäss § 52 des Steuergesetzes; vorbehalten bleibt Absatz 2<sup>ter</sup>.
 
-Davon abzuziehen sind die krankheits-, unfall- und behinderungsbedingten Kosten (§ 40 Abs. 1h Steuergesetz) sowie ein Pauschalbetrag für Kinder und junge Erwachsene in Ausbildung.
+Davon abzuziehen sind die krankheits-, unfall- und behinderungsbedingten Kosten (§ 40 Abs. 1h Steuergesetz) sowie ein Pauschalbetrag von mindestens 9000 Franken pro Kind und jungen Erwachsenen in Ausbildung.
 
-<sup>3</sup> Der Regierungsrat regelt das Nähere durch Verordnung, insbesondere den Prozentsatz des massgebenden Einkommens, den Pauschalabzug für Kinder und junge Erwachsene in Ausbildung, den Pauschalbetrag gemäss Absatz 2a und die Einzelheiten der Verbilligung von Prämien für Kinder und junge Erwachsene. Er kann den Prozentsatz des massgebenden Einkommens je nach Einkommenshöhe linear oder progressiv ausgestalten. Der Regierungsrat legt die Berechnung der Prämienverbilligung jährlich nach Massgabe der verfügbaren Mittel fest. Er hört die Gemeinden vorher in geeigneter Weise an.
+<sup>2<sup>ter</sup></sup> Übersteigt das Reinvermögen bei Verheirateten 200 000 Franken und bei Alleinstehenden 100 000 Franken, besteht kein Anspruch auf Prämienverbilligung. Wohnen Kinder oder junge Erwachsene in Ausbildung bei den Eltern oder einem Elternteil, erhöht sich diese Vermögensgrenze um 50 000 Franken pro Kind und jungen Erwachsenen in Ausbildung. \*
+
+<sup>3</sup> Der Regierungsrat regelt das Nähere durch Verordnung, insbesondere den Prozentsatz des massgebenden Einkommens, den Pauschalbetrag gemäss Absatz 2a und die Einzelheiten der Verbilligung von Prämien für Kinder und junge Erwachsene in Ausbildung. Er legt die Berechnung der Prämienverbilligung jährlich im Rahmen des Bundesrechts und des kantonalen Rechts sowie nach Massgabe der verfügbaren Mittel fest. Er hört die Gemeinden vorher in geeigneter Weise an. \*
 
 <sup>4</sup> Massgebend sind die Steuerwerte der letzten rechtskräftigen Steuerveranlagung gemäss Steuergesetz. Liegt die Steuerveranlagung mehr als vier Jahre zurück, sistiert die Ausgleichskasse in der Regel das Verfahren. Liegen genügend zuverlässige Grundlagen vor, kann die Ausgleichskasse gestützt darauf die Prämienverbilligung ohne rechtskräftige Steuerveranlagung definitiv festlegen. Bei Personen, die aus dem Ausland zuziehen, ist die erste rechtsgültige Steuerveranlagung oder die Festsetzung des Quellensteuereinkommens des Zuzugsjahres abzuwarten.
 
@@ -115,9 +122,9 @@ Davon abzuziehen sind die krankheits-, unfall- und behinderungsbedingten Kosten 
 
 <sup>1</sup> Der Anspruch von Personen, die an der Quelle besteuert werden, wird aufgrund von 75 Prozent des der Quellensteuer zugrundeliegenden Einkommens berechnet.
 
-<sup>2</sup> Personen, die Ergänzungsleistungen zur AHV/IV beziehen, haben Anspruch auf Verbilligung der vollen Durchschnittsprämie gemäss dem Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 6. Oktober 2006[^5], sofern die Voraussetzungen von § 5 Absätze 1 und 3 erfüllt sind. Für das Verfahren gelten sinngemäss die Bestimmungen über die Ergänzungsleistungen. Die §§ 12, 13 Absatz 1, 14, 15 und 17 Absatz 1 finden keine Anwendung. \*
+<sup>2</sup> Personen, die Ergänzungsleistungen zur AHV/IV beziehen, haben Anspruch auf Verbilligung der vollen Durchschnittsprämie gemäss dem Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 6. Oktober 2006[^6], sofern die Voraussetzungen von § 5 Absätze 1 und 3 erfüllt sind. Für das Verfahren gelten sinngemäss die Bestimmungen über die Ergänzungsleistungen. Die §§ 12, 13 Absatz 1, 14, 15 und 17 Absatz 1 finden keine Anwendung. \*
 
-<sup>3</sup> Personen, die wirtschaftliche Sozialhilfe gemäss den §§ 27 Absatz 1, 53 Absatz 1 oder 54 Absatz 1 des Sozialhilfegesetzes vom 16. März 2015[^6] beziehen und deren Anspruch auf Prämienverbilligung von Bundesrechts wegen nicht sistiert ist, haben vorbehältlich § 7 Absatz 7 Anspruch auf Verbilligung der vollen Richtprämie. Der Anspruch besteht auch rückwirkend für die Zeit, für die die versicherte Person gestützt auf Artikel 64a Absatz 2 KVG betrieben wurde. Die §§ 12, 13 Absatz 1, 14 und 15 finden keine Anwendung. Diese Regelung gilt nicht für hilfebedürftige vorläufig aufgenommene Personen und für hilfebedürftige vorläufig aufgenommene Flüchtlinge, soweit die Kosten für die wirtschaftliche Sozialhilfe vom Bund übernommen werden. \*
+<sup>3</sup> Personen, die wirtschaftliche Sozialhilfe gemäss den §§ 27 Absatz 1, 53 Absatz 1 oder 54 Absatz 1 des Sozialhilfegesetzes vom 16. März 2015[^7] beziehen und deren Anspruch auf Prämienverbilligung von Bundesrechts wegen nicht sistiert ist, haben vorbehältlich § 7 Absatz 7 Anspruch auf Verbilligung der vollen Richtprämie. Der Anspruch besteht auch rückwirkend für die Zeit, für die die versicherte Person gestützt auf Artikel 64a Absatz 2 KVG betrieben wurde. Die §§ 12, 13 Absatz 1, 14 und 15 finden keine Anwendung. Diese Regelung gilt nicht für hilfebedürftige vorläufig aufgenommene Personen und für hilfebedürftige vorläufig aufgenommene Flüchtlinge, soweit die Kosten für die wirtschaftliche Sozialhilfe vom Bund übernommen werden. \*
 
 <sup>4</sup> In Ausbildung stehende Personen unter 25 Jahren, die bei ihren unterhaltspflichtigen Eltern wohnen, haben mit diesen zusammen einen gemeinsamen Anspruch auf Prämienverbilligung im Sinn von § 5 Absatz 2. Der Anspruch wird aufgrund der Einkommen und Vermögen sowie der Prämien der in Ausbildung stehenden Personen und ihrer Eltern berechnet.
 
@@ -139,15 +146,19 @@ Davon abzuziehen sind die krankheits-, unfall- und behinderungsbedingten Kosten 
 
 <sup>1</sup> Die aus der Durchführung des Gesetzes entstehenden Kosten werden durch die Beiträge des Bundes, des Kantons und der Gemeinden finanziert. Die Beiträge an Bezügerinnen und Bezüger von wirtschaftlicher Sozialhilfe gemäss § 8 Absatz 3 tragen vollumfänglich die Gemeinden. Die Beiträge an die übrigen Anspruchsberechtigten werden nach Abzug des Beitrages des Bundes je hälftig vom Kanton und den Gemeinden getragen. \*
 
-<sup>2</sup> Das Gesundheits- und Sozialdepartement[^7] macht die Bundesbeiträge geltend.
+<sup>1<sup>bis</sup></sup> Die Beiträge des Kantons und der Gemeinden haben jeweils mindestens den Beiträgen des Vorjahres zu entsprechen. \*
+
+<sup>2</sup> Das Gesundheits- und Sozialdepartement[^8] macht die Bundesbeiträge geltend.
 
 <sup>3</sup> Der Finanzierungsanteil der einzelnen Gemeinden berechnet sich nach der ständigen Wohnbevölkerung des Vorjahres gemäss den Erhebungen der Lustat Statistik Luzern. \*
+
+<sup>3<sup>bis</sup></sup> Die Prämienverbilligung ist auch auszurichten, wenn der Kantonsrat am 1. Januar des Jahres, für das Prämienverbilligung beansprucht wird, noch keinen Voranschlag festgesetzt hat. \*
 
 # 3 Verfahren
 
 ###### § 10a \* Grundsatz
 
-<sup>1</sup> Soweit dieses Gesetz nichts anderes bestimmt, richtet sich das Verfahren bei Gesuchen um Prämienverbilligung nach den Bestimmungen des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000[^8].
+<sup>1</sup> Soweit dieses Gesetz nichts anderes bestimmt, richtet sich das Verfahren bei Gesuchen um Prämienverbilligung nach den Bestimmungen des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000[^9].
 
 ###### § 11 Information
 
@@ -178,7 +189,7 @@ Davon abzuziehen sind die krankheits-, unfall- und behinderungsbedingten Kosten 
 
 ###### § 14 \* Prüfung und Ergänzung der Anmeldung
 
-<sup>1</sup> Das Sozialversicherungszentrum prüft die Anmeldungen auf Vollständigkeit. Es kontrolliert und ergänzt die Personalien und trägt die zur Berechnung des Anspruchs notwendigen Steuerdaten ein. Zu diesem Zweck kann es die erforderlichen Daten von der kantonalen Einwohnerplattform gemäss § 9 des Registergesetzes vom 25. Mai 2009[^9] und von der Steuerdatenbank gemäss § 135 des Steuergesetzes beschaffen. \*
+<sup>1</sup> Das Sozialversicherungszentrum prüft die Anmeldungen auf Vollständigkeit. Es kontrolliert und ergänzt die Personalien und trägt die zur Berechnung des Anspruchs notwendigen Steuerdaten ein. Zu diesem Zweck kann es die erforderlichen Daten von der kantonalen Einwohnerplattform gemäss § 9 des Registergesetzes vom 25. Mai 2009[^10] und von der Steuerdatenbank gemäss § 135 des Steuergesetzes beschaffen. \*
 
 ###### § 15 Ergänzende Abklärungen
 
@@ -230,7 +241,7 @@ Davon abzuziehen sind die krankheits-, unfall- und behinderungsbedingten Kosten 
 
 ###### § 23 Strafbestimmungen
 
-<sup>1</sup> Mit Geldstrafe bis zu 180 Tagessätzen, sofern nicht ein mit einer höheren Strafe bedrohtes Verbrechen oder Vergehen gemäss Schweizerischem Strafgesetzbuch[^10] vorliegt, wird bestraft, wer \*
+<sup>1</sup> Mit Geldstrafe bis zu 180 Tagessätzen, sofern nicht ein mit einer höheren Strafe bedrohtes Verbrechen oder Vergehen gemäss Schweizerischem Strafgesetzbuch[^11] vorliegt, wird bestraft, wer \*
 
 - a. sich durch unwahre oder unvollständige Angaben oder in anderer Weise der Versicherungspflicht ganz oder teilweise entzieht,
 - b. durch unwahre oder unvollständige Angaben oder in anderer Weise für sich oder andere Leistungen nach diesem Gesetz, die ihm nicht zukommen, erwirkt,
@@ -241,7 +252,7 @@ Davon abzuziehen sind die krankheits-, unfall- und behinderungsbedingten Kosten 
 - a. in Verletzung der Auskunftspflicht unwahre Auskunft erteilt oder die Auskunft verweigert,
 - b. sich der Auskunftspflicht nach § 13 entzieht.
 
-###### § 24 Änderung eines Erlasses[^11]
+###### § 24 Änderung eines Erlasses[^12]
 
 ###### § 25 Übergangsbestimmung
 
@@ -259,9 +270,15 @@ Davon abzuziehen sind die krankheits-, unfall- und behinderungsbedingten Kosten 
 
 <sup>3</sup> Verfahren, die im Zeitpunkt des Inkrafttretens der Änderung vom 28. Januar 2013 beim Kantonsgericht hängig sind, sind nach bisherigem Verfahrensrecht zu erledigen.
 
+###### § 25b \* Übergangsbestimmung der Änderung vom 21. Oktober 2019
+
+<sup>1</sup> Die Prämienverbilligung für das Jahr 2020 wird nach bisherigem Recht durchgeführt.
+
+<sup>2</sup> Die Beiträge des Kantons und der Gemeinden gemäss § 10 Absatz 1<sup>bis</sup> für das Jahr 2021 haben mindestens den Beiträgen für das Jahr 2020 zu entsprechen.
+
 ###### § 26 Inkrafttreten
 
-<sup>1</sup> Das Gesetz tritt unter Vorbehalt der Genehmigung des Bundes am 1. April 1995 in Kraft[^12]. Es unterliegt dem fakultativen Referendum[^13].
+<sup>1</sup> Das Gesetz tritt unter Vorbehalt der Genehmigung des Bundes am 1. April 1995 in Kraft[^13]. Es unterliegt dem fakultativen Referendum[^14].
 
 K 1995 217 | G 1995 72
 
@@ -285,7 +302,16 @@ K 1995 217 | G 1995 72
 | § 4 Abs. 3 | 10.09.2018 | 01.01.2019 | aufgehoben | G 2018-066 |
 | § 5 Abs. 3 | 28.01.2013 | 01.07.2013 | geändert | G 2013 149 |
 | § 6 | 28.01.2013 | 01.07.2013 | geändert | G 2013 149 |
+| § 6 Abs. 1 | 21.10.2019 | 01.07.2020 | geändert | G 2020-007 |
 | § 7 | 28.01.2013 | 01.07.2013 | geändert | G 2013 149 |
+| § 7 Abs. 1 | 21.10.2019 | 01.07.2020 | geändert | G 2020-007 |
+| § 7 Abs. 1<sup>bis</sup> | 21.10.2019 | 01.07.2020 | eingefügt | G 2020-007 |
+| § 7 Abs. 1<sup>ter</sup> | 21.10.2019 | 01.07.2020 | eingefügt | G 2020-007 |
+| § 7 Abs. 2 | 21.10.2019 | 01.07.2020 | geändert | G 2020-007 |
+| § 7 Abs. 2, d.<sup>bis</sup> | 21.10.2019 | 01.07.2020 | eingefügt | G 2020-007 |
+| § 7 Abs. 2, e. | 21.10.2019 | 01.07.2020 | geändert | G 2020-007 |
+| § 7 Abs. 2<sup>ter</sup> | 21.10.2019 | 01.07.2020 | eingefügt | G 2020-007 |
+| § 7 Abs. 3 | 21.10.2019 | 01.07.2020 | geändert | G 2020-007 |
 | § 8 Abs. 2 | 28.01.2013 | 01.07.2013 | geändert | G 2013 149 |
 | § 8 Abs. 3 | 28.01.2013 | 01.07.2013 | geändert | G 2013 149 |
 | § 8 Abs. 3 | 16.03.2015 | 01.01.2016 | geändert | G 2015 253 |
@@ -294,8 +320,10 @@ K 1995 217 | G 1995 72
 | § 9 Abs. 2 | 10.09.2018 | 01.01.2019 | geändert | G 2018-066 |
 | § 10 Abs. 1 | 10.09.2007 | 01.01.2008 | geändert | G 2007 342 |
 | § 10 Abs. 1 | 18.02.2019 | 01.01.2020 | geändert | G 2019-017 |
+| § 10 Abs. 1<sup>bis</sup> | 21.10.2019 | 01.07.2020 | eingefügt | G 2020-007 |
 | § 10 Abs. 3 | 16.09.1996 | 01.01.1997 | eingefügt | G 1996 267 |
 | § 10 Abs. 3 | 10.09.2018 | 01.01.2019 | geändert | G 2018-066 |
+| § 10 Abs. 3<sup>bis</sup> | 21.10.2019 | 01.07.2020 | eingefügt | G 2020-007 |
 | § 10a | 28.01.2013 | 01.07.2013 | geändert | G 2013 149 |
 | § 11 Abs. 1 | 10.09.2018 | 01.01.2019 | geändert | G 2018-066 |
 | § 11 Abs. 2 | 28.01.2013 | 01.07.2013 | aufgehoben | G 2013 149 |
@@ -328,6 +356,7 @@ K 1995 217 | G 1995 72
 | § 23 Abs. 1 | 11.09.2006 | 01.01.2007 | geändert | G 2006 277 |
 | § 23 Abs. 2 | 11.09.2006 | 01.01.2007 | geändert | G 2006 277 |
 | § 25a | 28.01.2013 | 01.07.2013 | eingefügt | G 2013 149 |
+| § 25b | 21.10.2019 | 01.07.2020 | eingefügt | G 2020-007 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -392,17 +421,30 @@ K 1995 217 | G 1995 72
 | 10.09.2018 | 01.01.2019 | § 21 Abs. 1 | geändert | G 2018-066 |
 | 10.09.2018 | 01.01.2019 | § 21 Abs. 2 | geändert | G 2018-066 |
 | 18.02.2019 | 01.01.2020 | § 10 Abs. 1 | geändert | G 2019-017 |
+| 21.10.2019 | 01.07.2020 | § 6 Abs. 1 | geändert | G 2020-007 |
+| 21.10.2019 | 01.07.2020 | § 7 Abs. 1 | geändert | G 2020-007 |
+| 21.10.2019 | 01.07.2020 | § 7 Abs. 1<sup>bis</sup> | eingefügt | G 2020-007 |
+| 21.10.2019 | 01.07.2020 | § 7 Abs. 1<sup>ter</sup> | eingefügt | G 2020-007 |
+| 21.10.2019 | 01.07.2020 | § 7 Abs. 2 | geändert | G 2020-007 |
+| 21.10.2019 | 01.07.2020 | § 7 Abs. 2, d.<sup>bis</sup> | eingefügt | G 2020-007 |
+| 21.10.2019 | 01.07.2020 | § 7 Abs. 2, e. | geändert | G 2020-007 |
+| 21.10.2019 | 01.07.2020 | § 7 Abs. 2<sup>ter</sup> | eingefügt | G 2020-007 |
+| 21.10.2019 | 01.07.2020 | § 7 Abs. 3 | geändert | G 2020-007 |
+| 21.10.2019 | 01.07.2020 | § 10 Abs. 1<sup>bis</sup> | eingefügt | G 2020-007 |
+| 21.10.2019 | 01.07.2020 | § 10 Abs. 3<sup>bis</sup> | eingefügt | G 2020-007 |
+| 21.10.2019 | 01.07.2020 | § 25b | eingefügt | G 2020-007 |
 
 [^1]: GR 1994 1201
 [^2]: SRL Nr. 880
 [^3]: SR 832.10. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^4]: SRL Nr. 620. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^5]: SR 831.30
-[^6]: G 2015 253 (SRL Nr. 892). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^7]: Gemäss § 70 des Organisationsgesetzes vom 13. März 1995 (G 1995 263), in Kraft seit dem 1. Juli 1995 (K 1995 1895), wurde die Bezeichnung «Gesundheitsdepartement» durch «Gesundheits- und Sozialdepartement» ersetzt.
-[^8]: SR 830.1. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^9]: SRL Nr. 25
-[^10]: SR 311.0
-[^11]: Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Bestimmung betreffend Fremdänderungen aus dem Erlass entfernt.
-[^12]: Gemäss Mitteilung des Eidgenössischen Departements des Innern vom 18. April 1995 bedarf das Gesetz über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsgesetz) vom 24. Januar 1995 keiner Genehmigung durch den Bund, weil es nicht in direktem Zusammenhang mit der Durchführung der obligatorischen Krankenversicherung steht.
-[^13]: Die Referendumsfrist lief am 31. März 1995 unbenützt ab (K 1995 1061).
+[^4]: SR 831.30
+[^5]: SRL Nr. 620. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^6]: SR 831.30
+[^7]: G 2015 253 (SRL Nr. 892). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^8]: Gemäss § 70 des Organisationsgesetzes vom 13. März 1995 (G 1995 263), in Kraft seit dem 1. Juli 1995 (K 1995 1895), wurde die Bezeichnung «Gesundheitsdepartement» durch «Gesundheits- und Sozialdepartement» ersetzt.
+[^9]: SR 830.1. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^10]: SRL Nr. 25
+[^11]: SR 311.0
+[^12]: Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Bestimmung betreffend Fremdänderungen aus dem Erlass entfernt.
+[^13]: Gemäss Mitteilung des Eidgenössischen Departements des Innern vom 18. April 1995 bedarf das Gesetz über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsgesetz) vom 24. Januar 1995 keiner Genehmigung durch den Bund, weil es nicht in direktem Zusammenhang mit der Durchführung der obligatorischen Krankenversicherung steht.
+[^14]: Die Referendumsfrist lief am 31. März 1995 unbenützt ab (K 1995 1061).
