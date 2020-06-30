@@ -5,881 +5,575 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/161"
 title: "Ordonnance du DFI du 16 décembre 2016 sur l'adjonction de vitamines, de sels minéraux et de certaines autres substances aux denrées alimentaires (OASM)"
 short: "OASM"
 lang: "fr"
-version: "2018-06-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/161/20180605/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-161-20180605-fr-pdf-a.pdf"
-format: "pdf"
+version: "2020-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/161/20200701/fr/xml/fedlex-data-admin-ch-eli-cc-2017-161-20200701-fr-xml-1.xml"
+format: "akn"
 ---
 
 817.022.32
-Ordonnance du DFI
-sur l’adjonction de vitamines, de sels minéraux et de
-certaines autres substances aux denrées alimentaires
+
+Ordonnance du DFI<br>sur l’adjonction de vitamines, de sels minéraux et de certaines autres substances aux denrées alimentaires
+
 (OASM)
-du 16 décembre 2016 (Etat le 5 juin 2018)
+
+du 16 décembre 2016 (Etat le 1<sup>er</sup> juillet 2020)
 
 Le Département fédéral de l’intérieur (DFI),
-vu les art. 10, al. 4, let. a, 25, al. 2, 26, al. 3, et 36, al. 3 et 4, de l’ordonnance du 16
-décembre 2016 sur les denrées alimentaires et les objets usuels1,
+
+vu les art. 10, al. 4, let. a, 25, al. 2, 26, al. 3, et 36, al. 3 et 4, de l’ordonnance du 16 décembre 2016 sur les denrées alimentaires et les objets usuels[^1],
+
 arrête:
 
-Art. 1
+###### Art. 1 Objet et champ d’application
 
-Objet et champ d’application
+<sup>1</sup>
 
-1 La présente ordonnance fixe les règles relatives à l’adjonction aux denrées alimen-
+La présente ordonnance fixe les règles relatives à l’adjonction aux denrées alimentaires et à l’étiquetage:
 
-taires et à l’étiquetage:
-a.
+- a. de vitamines, de sels minéraux et d’autres substances ayant un effet nutritionnel ou physiologique;
+- b. de cultures de bactéries vivantes.
 
-de vitamines, de sels minéraux et d’autres substances ayant un effet nutritionnel ou physiologique;
+<sup>2</sup> L’utilisation de vitamines, de sels minéraux et d’autres substances selon l’al. 1 à titre d’additifs est régie par les dispositions de l’ordonnance du DFI du 25 novembre 2013 sur les additifs admis dans les denrées alimentaires[^2].
 
-b.
+<sup>3</sup>
 
-de cultures de bactéries vivantes.
+La présente ordonnance ne s’applique pas:
 
-2 L’utilisation de vitamines, de sels minéraux et d’autres substances selon l’al. 1 à
+- a. aux compléments alimentaires selon l’ordonnance du DFI du 16 décembre 2016 sur les compléments alimentaires[^3];
+- b.[^4] aux denrées alimentaires destinées aux personnes ayant des besoins nutritionnels particuliers selon l’ordonnance du DFI du 16 décembre 2016 sur les denrées alimentaires destinées aux personnes ayant des besoins nutritionnels particuliers[^5].
 
-titre d’additifs est régie par les dispositions de l’ordonnance du DFI du 25 novembre
-2013 sur les additifs admis dans les denrées alimentaires2.
-3 La présente ordonnance ne s’applique pas:
+<sup>4</sup> Les dispositions spécifiques s’appliquant aux diverses catégories de denrées alimentaires sont réservées.
 
-a.
+###### Art. 2 Adjonction de vitamines, de sels minéraux et d’autres substances
 
-aux compléments alimentaires selon l’ordonnance du DFI du 16 décembre
-2016 sur les compléments alimentaires3;
+<sup>1</sup>
 
-b.
+Des vitamines, des sels minéraux et d’autres substances peuvent être ajoutés aux denrées alimentaires:
 
-aux denrées alimentaires destinées aux sportifs selon l’ordonnance du DFI
-du 16 décembre 2016 sur les denrées alimentaires destinées aux personnes
-ayant des besoins nutritionnels particuliers4.
+- a. pour en maintenir ou en améliorer la valeur nutritionnelle;
+- b. pour des raisons tenant à la santé publique.
 
-4 Les dispositions spécifiques s’appliquant aux diverses catégories de denrées ali-
+<sup>2</sup>
 
-mentaires sont réservées.
-Art. 2
+Est autorisée l’adjonction de vitamines, de sels minéraux et d’autres substances:
 
-Adjonction de vitamines, de sels minéraux et d’autres substances
+- a.[^6] selon l’annexe 1;
+- b. selon l’ordonnance du DFI du 16 décembre 2016 sur les nouvelles sortes de denrées alimentaires[^7].
 
-1 Des vitamines, des sels minéraux et d’autres substances peuvent être ajoutés aux
+<sup>2bis</sup> Les restrictions définies à l’annexe 2 s’appliquent en outre aux autres substances.[^8]
 
-denrées alimentaires:
-a.
+<sup>3</sup> Il est interdit d’ajouter une substance selon l’al. 1 aux denrées alimentaires énumérées à l’annexe 3.
 
-pour en maintenir ou en améliorer la valeur nutritionnelle;
+<sup>4</sup> Il est interdit d’ajouter les substances selon l’annexe 4 aux denrées alimentaires.
 
-RO 2017 1495
-1
-RS 817.02
-2
-RS 817.022.31
-3
-RS 817.022.14
-4
-RS 817.022.104
+<sup>5</sup>
 
-1
+L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV) peut, sur demande motivée, inscrire d’autres substances aux annexes 1 et 2. La demande d’autorisation doit contenir la preuve que les conditions suivantes sont remplies:
 
-817.022.32
-b.
+- a. la quantité proposée ne présente pas de risque sanitaire;
+- b. l’emploi des substances et composés ne peut induire le consommateur en erreur.
 
-Denrées alimentaires et objets usuels
+###### Art. 3 Exigences applicables aux additifs
 
-pour des raisons tenant à la santé publique.
+<sup>1</sup> Seuls des vitamines, sels minéraux et autres substances biodisponibles au corps humain peuvent être ajoutés aux denrées alimentaires.
 
-2 Est autorisée l’adjonction de vitamines, de sels minéraux et d’autres substances:
+<sup>2</sup> Les composés selon l’annexe 5 sont autorisés. Pour les substances énumérées à l’annexe 5, les critères de pureté spécifiques pour les additifs, définis dans l’annexe du règlement (UE) n° 231/2012[^9], sont applicables. Les critères de pureté généralement admis, recommandés par des organismes internationaux tels que l’Organisation des Nations Unies pour l’alimentation et l’agriculture ou l’Organisation mondiale de la santé et par les pharmacopées internationales s’appliquent aux substances énumérées à l’annexe 5 pour lesquelles les critères de pureté n’ont pas été définis.
 
-a.
+<sup>3</sup> Les exigences fixées à l’annexe 6 s’appliquent à l’utilisation des cultures de bactéries vivantes.
 
-selon les annexes 1 et 2;
+###### Art. 4[^10] Quantités minimales et quantités maximales
 
-b.
+<sup>1</sup> L’adjonction de vitamines, de sels minéraux ou d’autres substances doit être calculée de telle manière que la ration journalière contienne une quantité significative de ces substances. La quantité est considérée comme significative si elle est conforme aux exigences fixées à l’annexe 10, partie A, ch. 2, de l’ordonnance du DFI du 16 décembre 2016 concernant l’information sur les denrées alimentaires (OIDAl)[^11].
 
-selon l’ordonnance du DFI du 16 décembre 2016 sur les nouvelles sortes de
-denrées alimentaires5.
+<sup>2</sup> Les quantités maximales de vitamines et de sels minéraux pouvant être ajoutées aux denrées alimentaires par ration journalière définie à l’annexe 7 sont fixées à l’annexe 1.
 
-3 Il est interdit d’ajouter une substance selon l’al. 1 aux denrées alimentaires énu-
+<sup>3</sup> Les quantités maximales d’autres substances ayant un effet nutritionnel ou physiologique pouvant être ajoutées aux denrées alimentaires par ration journalière définie à l’annexe 7 sont fixées à l’annexe 2.
 
-mérées à l’annexe 3.
-4 Il est interdit d’ajouter les substances selon l’annexe 4 aux denrées alimentaires.
-5 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV) peut,
+<sup>4</sup> Afin de compenser les pertes en vitamines survenant lors de l’entreposage des denrées alimentaires, la teneur initiale de chaque vitamine dans la denrée alimentaire doit être calculée de telle manière que la quantité déclarée de vitamines au moment de la remise aux consommateurs puisse être garantie.
 
-sur demande motivée, inscrire d’autres substances aux annexes 1 et 2. La demande
-d’autorisation doit contenir la preuve que les conditions suivantes sont remplies:
-a.
+<sup>5</sup> En cas d’adjonction de cultures de bactéries vivantes, la ration journalière fixée à l’annexe 7 doit contenir au moins 10<sup>8</sup> UFC[^12].
 
-la quantité proposée ne présente pas de risque sanitaire;
+###### <sup>Art. 5</sup> Adjonction de substances au sel comestible
 
-b.
+<sup>1</sup> L’adjonction de fluorure, d’iodure ou d’iodate au sel comestible est admise pour autant qu’elle se justifie sur le plan de la santé publique.
 
-l’emploi des substances et composés ne peut induire le consommateur en erreur.
+<sup>2</sup> Le sel comestible additionné de fluorure doit contenir, par kilogramme, au maximum 250 mg de fluorure, calculé en fluor.
 
-Art. 3
+<sup>3</sup> Le sel comestible additionné d’iodure ou d’iodate doit contenir, par kilogramme, 20 à 40 mg d’iodure ou d’iodate, calculé en iode.
 
-Exigences applicables aux additifs
+###### Art. 6 Étiquetage
 
-1 Seuls des vitamines, sels minéraux et autres substances biodisponibles au corps
+<sup>1</sup>
 
-humain peuvent être ajoutés aux denrées alimentaires.
-2 Les composés selon l’annexe 5 sont autorisés. Pour les substances énumérées à
+L’ajout de cultures bactériennes vivantes à une denrée alimentaire doit être mentionné dans la liste des ingrédients et dans la dénomination spécifique comme suit:
 
-l’annexe 5, les critères de pureté spécifiques pour les additifs, définis dans l’annexe
-du règlement (UE) n° 231/20126, sont applicables. Les critères de pureté généralement admis, recommandés par des organismes internationaux tels que l’Organisation
-des Nations Unies pour l’alimentation et l’agriculture ou l’Organisation mondiale de
-la santé et par les pharmacopées internationales s’appliquent aux substances énumérées à l’annexe 5 pour lesquelles les critères de pureté n’ont pas été définis.
-3 Les
+- a. par leur nom scientifique spécifique selon les règles du Comité international de la systématique des procaryotes[^13], ou
+- b. avec la mention «avec des ferments lactiques».[^14]
 
-exigences fixées à l’annexe 6 s’appliquent à l’utilisation des cultures de
-bactéries vivantes.
-Art. 4
+<sup>2</sup> La déclaration nutritionnelle au sens de l’art. 22 OIDAl[^15] ne s’applique pas au sel comestible, au sel de cuisine ou au sel iodé ou fluoré remis comme tel.
 
-Quantités minimales et quantités maximales
+<sup>3</sup> Le sel comestible, le sel de cuisine ou le sel iodé doit être désigné par la mention «sel comestible iodé», «sel de cuisine iodé» ou «sel iodé».
 
-1 L’adjonction de vitamines, de sels minéraux ou d’autres substances doit être calculée
+<sup>4</sup> Le sel comestible, le sel de cuisine ou le sel fluoré doit être désigné par la mention «sel comestible fluoré», «sel de cuisine fluoré» ou «sel fluoré».
 
-de telle manière que la ration quotidienne fixée à l’annexe 7 contienne une quantité
-significative de substances selon les annexes 1 et 2. La quantité est considérée comme significative si elle est conforme aux exigences fixées à l’annexe 10, let. A, ch. 2, de
-l’ordonnance du DFI du 16 décembre 2016 concernant l’information sur les denrées
-alimentaires (OIDAl)7.
+<sup>5</sup>
 
-5
-6
+Pour le sel comestible, les mentions suivantes sont admises:
 
-7
+- a. pour le sel iodé: «Un apport suffisant d’iode empêche la formation d’un goitre»;
+- b. pour le sel fluoré: «Le fluorure est efficace contre les caries».
 
-2
+###### Art. 7 Actualisation des annexes
 
-RS 817.022.2
-Règlement (UE) n° 231/2012 du 9 mars 2012 établissant les spécifications des additifs
-alimentaires énumérés aux annexes II et III du règlement (CE) n° 1333/2008 du Parlement européen et du Conseil, JO L 83 du 22.3.2012, p. 1, modifié en dernier lieu par le
-règlement (UE) 2015/1739, JO L 253 du 30.09.2015, p. 3.
-RS 817.022.16
+<sup>1</sup> L’OSAV adapte régulièrement les annexes selon l’évolution des connaissances scientifiques et techniques ainsi que des législations des principaux partenaires commerciaux de la Suisse. Ce faisant, il tient compte notamment des avis de l’Autorité européenne de sécurité des aliments (EFSA[^16]).
 
-Adjonction de vitamines, de sels minéraux et de certaines autres substances
-aux denrées alimentaires. O du DFI
+<sup>2</sup> Il peut édicter des dispositions transitoires.
 
-817.022.32
+###### Art. 8 Abrogation d’un autre acte
 
-2 L’adjonction de vitamines et de sels minéraux doit être calculée de telle manière
+L’ordonnance du DFI du 23 novembre 2005 sur l’addition de substances essentielles ou physiologiquement utiles aux denrées alimentaires[^17] est abrogée.
 
-que la ration quotidienne fixée à l’annexe 7 ne dépasse pas l’apport journalier
-recommandé pour les adultes selon l’annexe 1.
-3 Les quantités maximales fixées à l’annexe 2 par ration journalière selon l’annexe 7
+###### Art. 8a[^18] Disposition transitoire de la modification du 27 mai 2020
 
-sont applicables à l’adjonction aux denrées alimentaires de substances ayant un effet
-nutritionnel ou physiologique.
-4 Afin de compenser les pertes en vitamines survenant lors de l’entreposage, la
+Les denrées alimentaires non conformes à la modification du 27 mai 2020 peuvent encore être importées, fabriquées et étiquetées selon l’ancien droit jusqu’au 30 juin 2022 et remises au consommateur jusqu’à épuisement des stocks.
 
-teneur initiale de chaque vitamine dans la denrée alimentaire doit être calculée de
-telle manière que la quantité déclarée de vitamines puisse être garantie au moment
-de la remise aux consommateurs, compte tenu des tolérances fixées à l’annexe 8.
-5 En cas d’adjonction de cultures de bactéries vivantes, la ration journalière fixée à
+###### Art. 9 Entrée en vigueur
 
-l’annexe 7 doit contenir au moins 108 UFC8.
-Art. 5
-
-Adjonction de substances au sel comestible
-
-1 L’adjonction de fluorure, d’iodure ou d’iodate au sel comestible est admise pour
-
-autant qu’elle se justifie sur le plan de la santé publique.
-2 Le sel comestible additionné de fluorure doit contenir, par kilogramme, au maxi-
-
-mum 250 mg de fluorure, calculé en fluor.
-3 Le sel comestible additionné d’iodure ou d’iodate doit contenir, par kilogramme,
-
-20 à 40 mg d’iodure ou d’iodate, calculé en iode.
-Art. 6
-
-Étiquetage
-
-1 Si une vitamine, un sel minéral ou une autre substance ayant un effet nutritionnel
-
-ou physiologique est ajouté à une denrée alimentaire, le composé et les cultures de
-bactéries vivantes ajoutés doivent être indiqués dans la liste des ingrédients de la
-denrée alimentaire.
-2 La déclaration nutritionnelle au sens de l’art. 22 OIDAl9 ne s’applique pas au sel
-comestible, au sel de cuisine ou au sel iodé ou fluoré remis comme tel.
-3 Le sel comestible, le sel de cuisine ou le sel iodé doit être désigné par la mention
-
-«sel comestible iodé», «sel de cuisine iodé» ou «sel iodé».
-4 Le sel comestible, le sel de cuisine ou le sel fluoré doit être désigné par la mention
-
-«sel comestible fluoré», «sel de cuisine fluoré» ou «sel fluoré».
-5 Pour le sel comestible, les mentions suivantes sont admises:
-
-8
-9
-
-a.
-
-pour le sel iodé: «Un apport suffisant d’iode empêche la formation d’un goitre»;
-
-b.
-
-pour le sel fluoré: «Le fluorure est efficace contre les caries».
-
-UFC = unités formant colonie
-RS 817.022.16
-
-3
-
-817.022.32
-Art. 7
-
-Denrées alimentaires et objets usuels
-
-Actualisation des annexes
-
-1 L’OSAV adapte régulièrement les annexes selon l’évolution des connaissances
-
-scientifiques et techniques ainsi que des législations des principaux partenaires
-commerciaux de la Suisse. Ce faisant, il tient compte notamment des avis de
-l’Autorité européenne de sécurité des aliments (EFSA10).
-2 Il peut édicter des dispositions transitoires.
-
-Art. 8
-
-Abrogation d’un autre acte
-
-L’ordonnance du DFI du 23 novembre 2005 sur l’addition de substances essentielles
-ou physiologiquement utiles aux denrées alimentaires11 est abrogée.
-Art. 9
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er mai 2017.
-
-10
-11
-
-4
-
-EFSA = European Food Safety Authority
-[RO 2005 6345, 2008 1049, 2009 2305, 2010 4659, 2013 5285]
-
-Adjonction de vitamines, de sels minéraux et de certaines autres substances
-aux denrées alimentaires. O du DFI
-
-817.022.32
+La présente ordonnance entre en vigueur le 1<sup>er</sup> mai 2017.
 
 Annexe 1
+
 (art. 2, al. 2, let. a, et 5, et 4, al. 1 et 2)
 
-Vitamines et sels minéraux pouvant être ajoutés aux denrées
-alimentaires
-Substance
+# Vitamines et sels minéraux pouvant être ajoutés aux denrées alimentaires
 
-Apport journalier
-recommandé aux adultes
-
-1 Vitamines
-Vitamine A
-Vitamine D
-Vitamine E
-Vitamine C
-Vitamine K
-Vitamine B1, ou thiamine
-Vitamine B2, ou riboflavine
-Niacine, ou vitamine PP
-Vitamine B6
-Acide folique/folate
-Vitamine B12
-Biotine
-Acide pantothénique
-
-800 µg
-15 µg
-12 mg
-100 mg
-75 µg
-1,1 mg
-1,4 mg
-16 mg
-1,4 mg
-300 µg
-3,0 µg
-50 µg
-6 mg
-
-2 Sels minéraux
-Calcium
-Phosphore
-Fer
-Magnésium
-Zinc
-Iode
-Sélénium
-Cuivre
-Manganèse
-Chrome
-Molybdène
-Fluorure
-Potassium
-Chlore
-
-1000 mg
-700 mg
-14 mg
-375 mg
-10 mg
-150 µg
-60 µg
-1 mg
-2 mg
-40 µg
-50 µg
-3,5 mg
-2000 mg
-800 mg
-
-5
-
-817.022.32
-
-Denrées alimentaires et objets usuels
+| Substance | Quantité maximale par ration journalière | Conditions d’utilisation |
+|---|---|---|
+| 1 Vitamines |  |  |
+| Vitamine A | 450 µg[^19] (correspond à 2,7 mg de bêta-carotène) | Uniquement sous forme de bêta-carotène |
+| Vitamine D | 23 µg |  |
+| Vitamine E | 68 mg |  |
+| Vitamine C | 250 mg |  |
+| Vitamine K | 24 µg |  |
+| Vitamine B1, ou thiamine | Aucune |  |
+| Vitamine B2, ou riboflavine | Aucune |  |
+| Niacine, ou vitamine PP | 200 mg |  |
+| Vitamine B6 | 5 mg |  |
+| Acide folique | 250 µg |  |
+| Vitamine B12 | Aucune |  |
+| Biotine | Aucune |  |
+| Acide pantothénique | Aucune |  |
+| 2 Sels minéraux |  |  |
+| Calcium | 250 mg |  |
+|  | 700 mg | Uniquement dans les succédanés du lait ou de produits laitiers |
+| Phosphore | Uniquement sous forme d’ions d’accompagnement |  |
+| Fer | 7 mg |  |
+| Magnésium | 250 mg |  |
+| Zinc | 1,8 mg |  |
+| Iode | 200 µg |  |
+| Sélénium | 55 µg |  |
+| Cuivre | 0,5 mg |  |
+| Manganèse | 1 mg |  |
+| Chrome | 62 µg |  |
+| Molybdène | 100 µg |  |
+| Chlorures | Uniquement sous forme d’ions d’accompagnement |  |
+| Potassium | 750 mg |  |
 
 Annexe 2
-(art. 2, al. 2, let. a, et 5, et 4, al. 1 et 3)
 
-Autres substances pouvant être ajoutées aux
-denrées alimentaires
-Substance
+(art. 2, al. 2<sup>bis</sup> et 5, et 4, al. 3)
 
-Choline
-Bétaïne
-Lycopène
-Acides gras:
-Acides gras polyinsaturés (n-6)
-Acide alpha-linolénique
-Acide eicosapentanoïque et acide docosahexanoïque réunis (EPA + DHA) (n-3)
-Cultures de bactéries vivantes
+# Quantités maximales d’autres substances pouvant être ajoutées aux denrées alimentaires
 
-6
-
-Quantité maximale par
-apport journalier
-
-550 mg
-1.5 g
-15 mg
-10 g
-2g
-500 mg
-
-Adjonction de vitamines, de sels minéraux et de certaines autres substances
-aux denrées alimentaires. O du DFI
-
-817.022.32
+| Substance | Quantité maximale par ration journalière |  |
+|---|---|---|
+| Lactulose | 3,5 g |  |
 
 Annexe 3
+
 (art. 2, al. 3)
 
-Liste des denrées alimentaires ne pouvant faire l’objet d’une
-adjonction de vitamines, de sels minéraux ou d’autres substances
+# Liste des denrées alimentaires ne pouvant faire l’objet d’une adjonction de vitamines, de sels minéraux ou d’autres substances
+
 Les denrées alimentaires énumérées ci-après ne peuvent faire l’objet d’une adjonction de vitamines, de sels minéraux ou de certaines autres substances:
-1.
 
-denrées alimentaires non transformées, en particulier les fruits, les légumes,
-la viande, y compris la volaille et le poisson;
-
-2.
-
-eau potable;
-
-3.
-
-boissons titrant plus de 1,2 % vol. d’alcool.
-
-7
-
-817.022.32
-
-Denrées alimentaires et objets usuels
+- 1. denrées alimentaires non transformées, en particulier les fruits, les légumes, la viande, y compris la volaille et le poisson;
+- 2. eau potable;
+- 3. boissons titrant plus de 1,2 % vol. d’alcool.
 
 Annexe 4
+
 (art. 2, al. 4)
 
-Substances ne devant pas être ajoutées aux denrées alimentaires
+# Substances ne devant pas être ajoutées aux denrées alimentaires
+
 Les substances suivantes ne doivent pas être ajoutées aux denrées alimentaires:
 
-8
+- 1. diméthylamylamine
+- 2. 2,4-dinitrophénol
+- 3. mélatonine
+- 4. *Monascus purpureus*
 
-1.
+Annexe 5
 
-lactulose;
-
-2.
-
-mélatonine;
-
-3.
-
-monascus purpureus.
-
-Adjonction de vitamines, de sels minéraux et de certaines autres substances
-aux denrées alimentaires. O du DFI
-
-817.022.32
-
-Annexe 512
 (art. 3, al. 2)
 
-Associations admises de vitamines, de sels minéraux et d’autres
-substances
-Numéro
+# Complexes nutritifs admis de vitamines et de sels minéraux
 
-Nom
+| Numéro | Dénomination |
+|---|---|
 
-1
+## 1 Vitamines
 
-Vitamines
+**1.1 Vitamine A**
 
-1.1
-
-Vitamine A
-Rétinol
-Acétate de rétinyl
-Palmitate de rétinyl
 Bêta-carotène
 
-1.2
+**1.2 Vitamine D**
 
-Vitamine D
-Vitamine D3, ou cholécalciférol
-Vitamine D2, ou ergocalciférol
+Vitamine D3 ou cholécalciférol
 
-1.3
+Vitamine D2 ou ergocalciférol
 
-Vitamine E
+**1.3 Vitamine E**
+
 D-alpha-tocophérol
+
 DL-alpha-tocophérol
-Acétate de D-alpha-tocophérol
-Acétate de DL-alpha-tocophérol
-Succinate acide de D-alpha-tocophérol
 
-1.4
+Acétate de D-alpha-tocophéryl
 
-Vitamine K
-Phylloquinone, ou phytoménadione
-Ménaquinone13
+Acétate de DL-alpha-tocophéryl
 
-1.5
+succinate acide de D-alpha-tocophéryl
 
-Vitamine B1
+**1.4 Vitamine C**
+
+Acide L-ascorbique
+
+L-Ascorbate de sodium
+
+L-ascorbate de calcium
+
+L-Ascorbate de potassium
+
+L-Ascorbyl-6-palmitate
+
+**1.5 Vitamine K**
+
+Phylloquinone ou phytoménadione
+
+Ménaquinone[^20]
+
+**1.6 Vitamine B****<sub>1</sub>**
+
 Chlorhydrate de thiamine
+
 Nitrate de thiamine
 
-1.6
+**1.7 Vitamine B****<sub>2</sub>**
 
-Vitamine B2
 Riboflavine
-Riboflavine-5-phosphate de sodium
 
-1.7
+Riboflavine-5’-phosphate de sodium
 
-Niacine
-Acide nicotinique
+**1.8 Niacine**
+
 Nicotinamide
 
-12
-13
+**1.9 Vitamine B****<sub>6</sub>**
 
-Mis à jour selon l’erratum du 5 juin 2018 (RO 2018 2275).
-Ménaquinone se présentant principalement sous la forme de ménaquinone-7 et, dans une
-moindre mesure, de ménaquinone-6.
-
-9
-
-817.022.32
-
-Denrées alimentaires et objets usuels
-
-1.8
-
-Acide pantothénique
-D-pantothénate de calcium
-D-pantothénate de sodium
-D-panthénol
-
-1.9
-
-Vitamine B6
 Chlorhydrate de pyridoxine
-Pyridoxine-5-phosphate
+
+Pyridoxine-5’-phosphate
+
 Dipalmitate de pyridoxine
 
-1.10
+**1.10 Acide folique**
 
-Acide folique
 Acide ptéroylglutamique
+
 Calcium-L-méthylfolate
 
-1.11
+**1.11 Vitamine B****<sub>12</sub>**
 
-Vitamine B12
 Cyanocobalamine
+
 Hydroxocobalamine
 
-1.12
+**1.12 Biotine**
 
-Biotine
-D-biotine
+D-Biotine
 
-1.13
+**1.13 Acide pantothénique**
 
-Vitamine C
-Acide L-ascorbique
-L-ascorbate de sodium
-L-ascorbate de calcium
-L-ascorbate de potassium
-L-ascorbyl 6-palmitate
+Sodium-D-pantothénate
 
-2
+Sodium-D-pantothénate
 
-Sels minéraux
+D-Panthénol
 
-2.1
+## 2 Sels minéraux
 
-Chrome
-Chlorure de chrome (III) et sa forme hexahydratée
-Sulfate de chrome (III) et sa forme hexahydratée
-Picolinate de chrome
-Lactate de chrome (III) trihydraté
+**2.1 Calcium**
 
-2.2
-
-Fluor
-Fluorure de sodium
-Fluorure de potassium
-
-2.3
-
-Potassium
-Bicarbonate de potassium
-Carbonate de potassium
-Chlorure de potassium
-Citrate de potassium
-Gluconate de potassium
-Glycérophosphate de potassium
-Lactate de potassium
-
-10
-
-Adjonction de vitamines, de sels minéraux et de certaines autres substances
-aux denrées alimentaires. O du DFI
-
-817.022.32
-
-Hydroxyde de potassium
-Sels potassiques de l’acide orthophosphorique
-2.4
-
-Calcium
 Carbonate de calcium
+
 Chlorure de calcium
-Malate de citrate de calcium
-Sels calciques de l’acide citrique
+
+Citrate malate de calcium
+
+Sels de calcium de l’acide citrique
+
 Gluconate de calcium
+
 Glycérophosphate de calcium
+
 Lactate de calcium
-Sels calciques de l’acide orthophosphorique
+
+Sels de calcium de l’acide orthophosphorique
+
 Hydroxyde de calcium
+
 Malate de calcium
+
 Oxyde de calcium
+
 Sulfate de calcium
 
-2.5
+Oligosaccharides phosphorylés de calcium
 
-Magnésium
-Acétate de magnésium
-Carbonate de magnésium
-Chlorure de magnésium
-Sels de magnésium de l’acide citrique
-Gluconate de magnésium
-Glycérophosphate de magnésium
-Sels de magnésium de l’acide orthophosphorique
-Lactate de magnésium
-Hydroxide de magnésium
-Oxyde de magnésium
-Citrate de potassium-magnésium
-Sulfate de magnésium
+Algues rouges calcaires ou maërl[^21]
 
-2.6
+**2.2 Fer**
 
-Molybdène
-Molybdate d’ammonium (molybdène [VI])
-Molybdate de sodium (molybdène [VI])
-
-2.7
-
-Fer
 Bisglycinate ferreux
+
 Carbonate de fer
-Citrate de fer
-Citrate de fer ammoniacal
-Gluconate de fer
-Fumarate de fer
-Diphosphate sodique de fer
+
+Citrate ferreux
+
+Citrate d’ammonium ferrique
+
+Gluconate ferreux
+
+Fumarate ferreux
+
+Diphosphate sodique ferrique
+
 Lactate de fer
+
 Sulfate de fer
-Phosphate d’ammonium ferreux
+
+Phosphate d’ammonium ferreux (II)
+
 Sel de sodium de l’édétate de fer (III)
-11
-
-817.022.32
-
-Denrées alimentaires et objets usuels
 
 Diphosphate de fer (pyrophosphate de fer)
-Saccharate de fer
-Fer élémentaire (somme du fer carbonylique,
-du fer électrolytique et du fer réduit à l’hydrogène)
-2.8
 
-Iode
-Iodure de potassium
-Iodate de potassium
-Iodure de sodium
-Iodate de sodium
+Saccharate ferrique
 
-2.9
+Fer élémentaire (somme du fer carbonylique, du fer électrolytique <br>et du fer réduit à l’hydrogène)
 
-Cuivre
-Carbonate de cuivre
-Citrate de cuivre
-Gluconate de cuivre
-Sulfate de cuivre
-Complexe cuivre-lysine
+**2.3 Magnésium**
 
-2.10
+Acétate de magnésium
 
-Manganèse
-Carbonate de manganèse
-Chlorure de manganèse
-Citrate de manganèse
-Gluconate de manganèse
-Glycérophosphate de manganèse
-Sulfate de manganèse
+Carbonate de magnésium
 
-2.11
+Chlorure de magnésium
 
-Sélénium
-Levure enrichie en sélénium14
-Sélénate de sodium
-Hydrogénosélénite de sodium
-Sélénite de sodium
+Sels de magnésium de l’acide citrique
 
-2.12
+Gluconate de magnésium
 
-Zinc
+Glycérophosphate de magnésium
+
+Sels de magnésium de l’acide orthophosphorique
+
+Lactate de magnésium
+
+Hydroxydes de magnésium
+
+Oxydes de magnésium
+
+Citrate magnésium-potassium
+
+Sulfate de magnésium
+
+**2.4 Zinc**
+
 Acétate de zinc
-Bisglycinate de zinc
+
+Glycinate de zinc
+
 Chlorure de zinc
+
 Citrate de zinc
+
 Carbonate de zinc
+
 Gluconate de zinc
+
 Lactate de zinc
 
-14
-
-12
-
-Levures enrichies en sélénium produites par culture en présence de sélénite de sodium
-comme source de sélénium et dont la teneur en sélénium, sous la forme déshydratée telle
-que commercialisée, est de 2,5 mg/g au plus. L’espèce prédominante de sélénium organique présente dans la levure est la sélénométhionine, qui constitue entre 60 et 85 % de la totalité du sélénium extrait dans le produit. La teneur en autres composés contenant du sélénium organique, notamment la sélénocystéine, ne peut dépasser 10 % du total du
-sélénium extrait. La teneur en sélénium inorganique ne dépasse normalement pas 1 % du
-total du sélénium extrait.
-
-Adjonction de vitamines, de sels minéraux et de certaines autres substances
-aux denrées alimentaires. O du DFI
-
-817.022.32
-
 Oxyde de zinc
+
 Sulfate de zinc
 
-3
+**2.5 Iode**
 
-Autres substances
+Iodure de potassium
 
-3.1
+Iodate de potassium
 
-Bétaïne
-Chlorhydrate de betaïne
+Iodure de sodium
 
-3.2
+Iodate de sodium
 
-Choline
-Choline
-Chlorure de choline
-Tartrate de choline
-Citrate de choline
+**2.6 Sélénium**
 
-3.3
+Levure enrichie au sélénium[^22]
 
-Acides gras
+Sélénate de sodium
 
-3.4
+Hydrogénosélénite de sodium
 
-Lycopène
+Sélénite de sodium
 
-13
+**2.7 Cuivre**
 
-817.022.32
+Carbonate de cuivre
 
-Denrées alimentaires et objets usuels
+Citrate de cuivre
+
+Gluconate de cuivre
+
+Sulfate de cuivre
+
+Complexe cuivre-lysine
+
+**2.8 Manganèse**
+
+Carbonate de manganèse
+
+Chlorure de manganèse
+
+Citrate de manganèse
+
+Gluconate de manganèse
+
+Glycéro-phosphate de manganèse
+
+Sulfate de manganèse
+
+**2.9 Chrome**
+
+Chlorure de chrome (III) et sa forme hexahydratée
+
+Sulfate de chrome (III) et sa forme hexahydratée
+
+Picolinate de chrome
+
+Lactate de chrome (III) trihydraté
+
+**2.10 Molybdène**
+
+Molybdate d’ammonium (molybdène [VI])
+
+Molybdate de sodium (molybdène [VI])
+
+**2.11 Potassium**
+
+Bicarbonate de potassium
+
+Carbonate de potassium
+
+Chlorure de potassium
+
+Citrate de potassium
+
+Gluconate de potassium
+
+Glycérophosphate de potassium
+
+Lactate de potassium
+
+Hydroxyde de potassium
+
+Sels potassiques de l’acide orthophosphorique
 
 Annexe 6
+
 (art. 3, al. 3)
 
-Exigences applicables aux cultures de bactéries vivantes
-1
+# Exigences applicables aux cultures de bactéries vivantes
 
-Les cultures de bactéries vivantes utilisées dans les denrées alimentaires
-doivent être propres à la consommation humaine et ne présenter aucun danger pour la santé.
+- 1 Les cultures de bactéries vivantes utilisées dans les denrées alimentaires doivent être propres à la consommation humaine et ne présenter aucun danger pour la santé.
+- 2 Des cellules vivantes provenant de souches d’une ou de plusieurs espèces bactériennes peuvent être utilisées.
+- 3 Elles doivent remplir les critères suivants:
+- 3.1 elles doivent être, de préférence, d’origine humaine et ne pas présenter de propriétés pathogènes pour l’être humain, ni transmettre de résistances aux antibiotiques;
+- 3.2 elles doivent figurer dans une collection de souches reconnue internationalement;
+- 3.3
+  l’espèce et la souche doivent être caractérisées par des méthodes de biologie moléculaire. En d’autres termes:
+  - a. *espèce:* hybridation ADN-ADN ou analyse des séquences géniques ARNr 16S,
+  - b. *souche:* méthode de biologie moléculaire reconnue internationalement telle que les techniques de l’empreinte digitale PFGE ou RAPD.
 
-2
+Annexe 7
 
-Des cellules vivantes provenant de souches d’une ou de plusieurs espèces
-bactériennes peuvent être utilisées.
-
-3
-
-Elles doivent remplir les critères suivants:
-
-3.1
-
-elles doivent être, de préférence, d’origine humaine et ne pas présenter de
-propriétés pathogènes pour l’être humain, ni transmettre de résistances aux
-antibiotiques;
-
-3.2
-
-elles doivent figurer dans une collection de souches reconnue internationalement;
-
-3.3
-
-l’espèce et la souche doivent être caractérisées par des méthodes de biologie
-moléculaire. En d’autres termes:
-a. espèce: hybridation ADN-ADN ou analyse des séquences géniques
-ARNr 16S,
-b. souche: méthode de biologie moléculaire reconnue internationalement
-telle que les techniques de l’empreinte digitale PFGE ou RAPD.
-
-14
-
-817.022.32
-
-Adjonction de vitamines, de sels minéraux et de certaines autres substances
-aux denrées alimentaires. O du DFI
-
-Annexe 715
 (art. 4, al. 1 à 3 et 5)
 
-Rations quotidiennes
-Denrées alimentaires
+# Rations quotidiennes
 
-Lait et boissons laitières de toutes les catégories de teneur
-en matière grasse
-Laits acidulés, toutes catégories
-Fromage, produits à base de fromage
-Beurre, margarine, minarine, matières grasses tartinables
-Huiles et grasses comestibles
-Extraits de levure, levure sèche
-Céréales, produits de mouture
-– consommés secs comme les germes de blé
-– pour des préparations hydratées
-Boissons de petit-déjeuner (préparations déshydratées)
-Céréales pour petit-déjeuner
-Pain, articles de boulangerie
-Articles de biscuiterie et de biscotterie
-Pâtes (produits déshydratés)
-Fruits et légumes transformés
-Pommes de terre transformées
-Jus de fruits et jus de légumes
-Jus de citron
-Limonades, thé froid, boissons de table, boissons contenant
-de la caféine, etc.
-Energy shot
-Confitures, gelées, produits à tartiner
-Produits à base de viande et de poisson
-Articles de confiserie
-Thé, infusions de plantes ou de fruits et boissons chaudes
-analogues
-
-15
-16
-
-Ration quotidienne
-en g16
-
-500
-250
-100
-20
-30
-10
-30
-100
-40
-50
-100
-100
-100
-200
-150
-250
-30
-500
-100
-50
-150
-25
-500
-
-Erratum du 6 fév. 2018 (RU 2018 551).
-Des écarts sont possibles si le fabricant peut les justifier sous l’angle nutritionnel et
-physiologique.
-
-15
-
-817.022.32
-
-Denrées alimentaires et objets usuels
+| Denrées alimentaires | Ration quotidienne en g<sup>[^23]</sup> |
+|---|---|
+| Lait et boissons laitières de toutes les catégories de teneur <br>en matière grasse | 500 |
+| Laits acidulés, toutes catégories | 250 |
+| Fromage, produits à base de fromage | 100 |
+| Beurre, margarine, minarine, matières grasses tartinables | 20 |
+| Huiles et graisses comestibles | 30 |
+| Extraits de levure, levure sèche | 10 |
+| Céréales, produits de mouture |  |
+| – consommés secs comme les germes de blé | 30 |
+| – pour des préparations hydratées | 100 |
+| Boissons de petit-déjeuner (préparations déshydratées) | 40 |
+| Céréales pour petit-déjeuner | 50 |
+| Pain, articles de boulangerie | 100 |
+| Articles de biscuiterie et de biscotterie | 100 |
+| Pâtes (produits déshydratés) | 100 |
+| Fruits et légumes transformés | 200 |
+| Pommes de terre transformées | 150 |
+| Jus de fruits et jus de légumes | 250 |
+| Jus de citron | 30 |
+| Limonades, thé froid, boissons de table, boissons contenant<br>de la caféine, etc. | 500 |
+| Energy shot | 100 |
+| Confitures, gelées, produits à tartiner | 50 |
+| Produits à base de viande et de poisson | 150 |
+| Articles de confiserie | 25 |
+| Thé, infusions de plantes ou de fruits et boissons chaudes <br>analogues | 500 |
 
 Annexe 8
-(art. 4, al. 4)
 
-Tolérances
-Tolérances pour les aliments enrichis contenant au moins 15 % de l’apport journalier
-recommandé selon les annexes 1 et 2:
-Vitamines
-Sels minéraux
-
-limite supérieure
-
-limite inférieure
-
-+50 %
-+45 %
-
-– incertitude de mesure
-– incertitude de mesure
-
-Tolérances pour les aliments enrichis contenant > 50 % de l’apport journalier
-recommandé:
-Vitamines
-Sels minéraux
-
-16
-
-limite supérieure
-
-limite inférieure
-
-+50 %
-+45 %
-
-– 35%
-– 35%
+[^1]: RS 817.02
+[^2]: RS 817.022.31
+[^3]: RS 817.022.14
+[^4]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2389).
+[^5]: RS 817.022.104
+[^6]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2389).
+[^7]: 5 RS 817.022.2
+[^8]: Introduit par le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2389).
+[^9]: Règlement (UE) n° 231/2012 du 9 mars 2012 établissant les spécifications des additifs alimentaires énumérés aux annexes II et III du règlement (CE) n° 1333/2008 du Parlement européen et du Conseil, JO L 83 du 22.3.2012, p. 1, modifié en dernier lieu par le règlement (UE) 2015/1739, JO L 253 du 30.09.2015, p. 3.
+[^10]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2389).
+[^11]: RS 817.022.16
+[^12]: UFC = unités formant colonie
+[^13]: ICSP; www.the-icsp.org
+[^14]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2389).
+[^15]: RS 817.022.16
+[^16]: EFSA = European Food Safety Authority
+[^17]: [RO 2005 6345, 2008 1049, 2009 2305, 2010 4659, 2013 5285]
+[^18]: Introduit par le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2389).
+[^19]: Équivalents de rétinol, facteur de conversion: bêta-carotène = 6 × équivalents de rétinol
+[^20]: On trouve la ménaquinone principalement sous forme de ménaquinone-7 et dans une moindre mesure sous forme de ménaquinone-6.
+[^21]: Algues calcifiées des genres Lithothamnium corallioides et Phymatolithon calcareum ou leurs mélanges
+[^22]: Espèces de levures obtenues par culture en présence de sélénite de sodium comme source de sélénium et qui ne contient pas plus de 2,5 mg Se/g sous la forme séchée vendue dans le commerce. L’espèce prédominante de sélénium organique présente dans la levure est la sélénométhionine, qui constitue entre 60 et 85 % de la totalité du sélénium extrait dans le produit. La teneur en d’autres composés contenant du sélénium organique, notamment la sélénocystéine, ne peut dépasser 10 % du total du sélénium extrait. Les teneurs en sélénium inorganique ne peuvent généralement dépasser 1 % du total du sélénium extrait.
+[^23]: Des écarts sont possibles si le fabricant peut les justifier sous l’angle nutritionnel et physiologique.
