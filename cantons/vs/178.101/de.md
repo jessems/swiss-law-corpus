@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "178.101"
 title: "Reglement betreffend das Notariatsgesetz"
 lang: "de"
-version: "2019-12-01"
-source: "https://www.lexfind.ch/tolv/95864/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/189195/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18940"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Reglement
 betreffend das Notariatsgesetz
 (RNG)
-vom 07.09.2005 (Stand 01.12.2019)
+vom 07.09.2005 (Stand 01.07.2020)
 
 Der Staatsrat des Kantons Wallis
 eingesehen die Artikel 57 Absatz 1 der Verfassung des Kantons Wallis und
@@ -774,11 +774,11 @@ muss, oder wenn ein Testator sein Testament zurückverlangt, ist gemäss
 Artikel 105 des Notariatsgesetzes vorzugehen.
 3
 
-Im Übrigen ist das Reglement betreffend die Archive der Staatsverwaltung
-vom 17. November 1982 vorbehalten.
 4
 
 14
+
+…*
 
 178.101
 9 Verfügungen von Todes wegen
@@ -939,6 +939,7 @@ Beschluss
 16.10.2019
 16.10.2019
 16.10.2019
+06.07.2020
 
 18
 
@@ -960,6 +961,7 @@ Inkrafttreten
 01.12.2019
 01.12.2019
 01.12.2019
+01.07.2020
 
 Element
 Erlass
@@ -979,6 +981,7 @@ Art. 14 Abs. 3
 Art. 14 Abs. 4
 Titel T1
 Art. T1-1
+Art. 43 Abs. 4
 
 Änderung
 Erstfassung
@@ -998,6 +1001,7 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+aufgehoben
 
 Quelle Publikation
 BO/Abl. 46/2005
@@ -1017,6 +1021,7 @@ RO/AGS 2019-088
 RO/AGS 2019-088
 RO/AGS 2019-088
 RO/AGS 2019-088
+RO/AGS 2020-052
 
 178.101
 
@@ -1037,6 +1042,7 @@ Art. 14 Abs. 4
 Art. 20 Abs. 1
 Art. 20 Abs. 2
 Art. 21 Abs. 1
+Art. 43 Abs. 4
 Titel T1
 Art. T1-1
 
@@ -1056,6 +1062,7 @@ Beschluss
 04.12.2013
 10.12.2007
 18.06.2014
+06.07.2020
 16.10.2019
 16.10.2019
 
@@ -1075,6 +1082,7 @@ Inkrafttreten
 01.03.2014
 01.01.2008
 01.01.2015
+01.07.2020
 01.12.2019
 01.12.2019
 
@@ -1094,6 +1102,7 @@ eingefügt
 geändert
 aufgehoben
 geändert
+aufgehoben
 eingefügt
 eingefügt
 
@@ -1113,6 +1122,7 @@ RO/AGS 2019-088
 BO/Abl. 9/2014
 BO/Abl. 50/2007
 BO/Abl. 26/2014
+RO/AGS 2020-052
 RO/AGS 2019-088
 RO/AGS 2019-088
 

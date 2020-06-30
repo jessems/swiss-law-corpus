@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "178.101"
 title: "Reglement betreffend das Notariatsgesetz"
 lang: "fr"
-version: "2019-12-01"
-source: "https://www.lexfind.ch/tolv/95864/fr"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/189195/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18940"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Règlement
 concernant la loi sur le notariat
 (RLN)
-du 07.09.2005 (état 01.12.2019)
+du 07.09.2005 (état 01.07.2020)
 
 Le Conseil d'Etat du canton du Valais
 vu les articles 57 alinéa 1 de la Constitution cantonale et 88 de la loi sur
@@ -796,9 +796,9 @@ testateur veut retirer un testament, il est procédé conformément à l'article
 105 de la loi sur le notariat.
 3
 
-Pour le surplus, le règlement concernant les archives des organismes de
-l'Etat du 17 novembre 1982 est réservé.
 4
+
+…*
 
 9 Actes pour cause de mort
 Art. 44
@@ -974,6 +974,7 @@ BO/Abl. 46/2005
 16.10.2019
 16.10.2019
 16.10.2019
+06.07.2020
 
 01.01.2008
 17.06.2011
@@ -991,6 +992,7 @@ BO/Abl. 46/2005
 01.12.2019
 01.12.2019
 01.12.2019
+01.07.2020
 
 Art. 20 al. 2
 Art. 1 al. 5
@@ -1008,6 +1010,7 @@ Art. 14 al. 3
 Art. 14 al. 4
 Titre T1
 Art. T1-1
+Art. 43 al. 4
 
 première
 version
@@ -1027,6 +1030,7 @@ modifié
 introduit
 introduit
 introduit
+abrogé
 
 BO/Abl. 50/2007
 BO/Abl. 24/2011
@@ -1044,6 +1048,7 @@ RO/AGS 2019-088
 RO/AGS 2019-088
 RO/AGS 2019-088
 RO/AGS 2019-088
+RO/AGS 2020-052
 
 17
 
@@ -1076,6 +1081,7 @@ Art. 14 al. 4
 Art. 20 al. 1
 Art. 20 al. 2
 Art. 21 al. 1
+Art. 43 al. 4
 Titre T1
 Art. T1-1
 
@@ -1093,6 +1099,7 @@ Art. T1-1
 04.12.2013
 10.12.2007
 18.06.2014
+06.07.2020
 16.10.2019
 16.10.2019
 
@@ -1110,6 +1117,7 @@ Art. T1-1
 01.03.2014
 01.01.2008
 01.01.2015
+01.07.2020
 01.12.2019
 01.12.2019
 
@@ -1135,6 +1143,7 @@ introduit
 modifié
 abrogé
 modifié
+abrogé
 introduit
 introduit
 
@@ -1153,5 +1162,6 @@ RO/AGS 2019-088
 BO/Abl. 9/2014
 BO/Abl. 50/2007
 BO/Abl. 26/2014
+RO/AGS 2020-052
 RO/AGS 2019-088
 RO/AGS 2019-088
