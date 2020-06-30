@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "145.36"
 title: "Verordnung über die Gebühren und besonderen Abgaben der Motorfahrzeugkontrolle"
 lang: "de"
-version: "2017-07-01"
-source: "https://www.lexfind.ch/tolv/188369/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/188863/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3109"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Gebühren und besonderen Abgaben der
 Motorfahrzeugkontrolle *
-Vom 7. Dezember 2004 (Stand 1. Juli 2017)
+Vom 7. Dezember 2004 (Stand 1. Juli 2020)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 1 des Gesetzes vom 17. Oktober 20131) über die Motorfahrzeugsteuer sowie § 14 des Strassenverkehrsgesetzes Basel-Landschaft (SVG BL)
@@ -87,6 +87,10 @@ CHF 55.–;
 e. * die Wiedereinlösung deponierter Kontrollschilder (pro
 Schild)
 CHF 20.–;
+ebis. * die Wiedereinlösung von Kontrollschildern, die zwischen
+dem 16. März 2020 und der Beendigung der besonderen
+Lage oder ausserordentlichen Lage im Sinn des Epidemiengesetzes1) zur Deponierung abgegeben wurden und innert 1
+Jahr seit der Beendigung wieder eingelöst werden CHF 0.– (kostenlos);
 f. * die Verlängerung der Deponierungsdauer von Kontrollschildern um ein weiteres Jahr
 CHF 40.–;
 g. * die Reservierung von Kontrollschilderserien (pro Jahr und
@@ -95,7 +99,7 @@ CHF 40.–;
 h. * die Abgabe gefundener Kontrollschilder (pro Schild)
 CHF 40.–;
 i. * die Übertragung von Kontrollschildern (besondere Abgabe
-gemäss § 14 des Strassenverkehrsgesetzes Basel-Landschaft vom 3. Mai 20121))
+gemäss § 14 des Strassenverkehrsgesetzes Basel-Landschaft vom 3. Mai 20122))
 CHF 140.–;
 *
 j.
@@ -106,29 +110,20 @@ CHF 330.–.
 § 4
 Wunschkontrollschilder
 1
-Die besonderen Abgaben gemäss § 14 des Strassenverkehrsgesetzes BaselLandschaft vom 3. Mai 20122) betragen: *
+Die besonderen Abgaben gemäss § 14 des Strassenverkehrsgesetzes BaselLandschaft vom 3. Mai 20123) betragen: *
 a.
 Motorwagen:
 1. * BL 1 - 9
 CHF 4'000.–;
 2. * BL 10 - 99
 CHF 3'000.–;
-3. * BL 100 - 999
-CHF 2'000.–;
 *
-4.
-BL 1'000 - 9'999
-CHF 1'000.–;
-5. * BL 10'000 - 99'999
-CHF 240.–;
-6. * Zuteilung von 6-stelligen Wunschkontrollschildern
-CHF 200.–.
-b.
-Motorräder:
-1. * BL 1 - 9
+3.
+BL 100 - 999
 CHF 2'000.–;
-1) SGS 481
+1) SR 818.101
 2) SGS 481
+3) SGS 481
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -138,15 +133,25 @@ GS 35.0356
 
 145.36
 
+4. * BL 1'000 - 9'999
+CHF 1'000.–;
+5. * BL 10'000 - 99'999
+CHF 240.–;
+6. * Zuteilung von 6-stelligen Wunschkontrollschildern
+CHF 200.–.
+b.
+Motorräder:
+1. * BL 1 - 9
+CHF 2'000.–;
 2. * BL 10 - 99
 CHF 1'500.–;
-3. * BL 100 - 999
+*
+3.
+BL 100 - 999
 CHF 500.–;
 4. * BL 1'000 - 9'999
 CHF 200.–;
-*
-5.
-Zuteilung eines 5-stelligen Wunschkontrollschilds:
+5. * Zuteilung eines 5-stelligen Wunschkontrollschilds:
 CHF 200.–.
 2
 In den Ansätzen gemäss Abs. 1 sind die Gebühren für den Fahrzeugausweis
@@ -164,7 +169,9 @@ b. * die Abgabe eines zweiten oder weiteren Kollektiv-Fahrzeugausweises
 CHF 110.–;
 c. * die Bewilligung gelber Gefahrenlichter
 CHF 40.–;
-d. * die Bewilligung blauer Gefahrenlichter und eines Wechselklanghorns
+*
+d.
+die Bewilligung blauer Gefahrenlichter und eines Wechselklanghorns
 CHF 40.–.
 § 6
 Sonstige Gebühren
@@ -177,9 +184,6 @@ d. * …
 e. * …
 f. * Jahresvignetten für Motorfahrräder
 g. * die Einleitung des Fahrzeugausweis- und Kontrollschilderentzugsverfahrens aufgrund von Versicherungskündigungen
-h. * die Ausschreibung von Kontrollschildern im Fahndungsregister des Bundes (RIPOL) aufgrund von Versicherungskündigungen, Nichtvorführung von Fahrzeugen, missbräuchliche Verwendung von Kontrollschildern und Fahrzeugausweisen sowie Nichtbezahlung der Verkehrsabgaben und/
-oder der Gebühren der MFK
-i. * die schriftliche Auskunftserteilung auf Gesuch hin von Angaben aus dem Fahrzeugausweis
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -191,14 +195,21 @@ CHF 25.–;
 
 CHF 40.–;
 
-CHF 55.–;
-CHF 30.–.
-
 GS 35.0356
 
-4
-
 145.36
+
+4
+h. *
+
+i. *
+
+die Ausschreibung von Kontrollschildern im Fahndungsregister des Bundes (RIPOL) aufgrund von Versicherungskündigungen, Nichtvorführung von Fahrzeugen, missbräuchliche Verwendung von Kontrollschildern und Fahrzeugausweisen sowie Nichtbezahlung der Verkehrsabgaben und/
+oder der Gebühren der MFK
+die schriftliche Auskunftserteilung auf Gesuch hin von Angaben aus dem Fahrzeugausweis
+
+CHF 55.–;
+CHF 30.–.
 
 3 Gebühren für Führerzulassungen
 § 7
@@ -212,9 +223,7 @@ c. * Nachträge und Ergänzungen in Lernfahrausweisen
 Die Gebühren betragen für:
 a. * die Gesuchsbehandlung um Erteilung eines Lernfahrausweises der Kategorien A, A1, B, B1, BE, F und G (inkl.
 Strafregisterauszug und Unterlagen)
-bis *
-a.
-die Gesuchsbehandlung um Erteilung eines Lernfahrausweises oder Zulassungsbewilligung der Kategorien C, C1,
+a.bis * die Gesuchsbehandlung um Erteilung eines Lernfahrausweises oder Zulassungsbewilligung der Kategorien C, C1,
 CE, C1E, D, D1, DE, D1E und BPT (inkl. Strafregisterauszug und Unterlagen)
 b. * die Gesuchsbehandlung der Kategorie M (inkl. Unterlagen)
 c. * die Gesuchsbehandlung um Erteilung einer Ausbildungsbewilligung für LKW-Lehrlinge
@@ -229,17 +238,6 @@ c. * die Ausstellung eines weiteren Führerausweises im Kreditkartenformat infol
 d. * internationale Führerausweise
 2
 …*
-3
-Die Gebühren betragen für:
-a. * Gesuche um Umschrieb eines ausländischen Führerausweises in einen schweizerischen
-*
-b.
-…
-c. * …
-d. * Gesuche für die Fahrlehrerweiterbildung
-e. * …
-f. * Gesuche um Erteilung einer Parkierungsbewilligung für
-Gehbehinderte
 * Änderungstabellen am Schluss des Erlasses
 
 CHF 35.–;
@@ -257,16 +255,28 @@ CHF 45.–;
 CHF 40.–;
 CHF 45.–.
 
-CHF 70.–;
-
-CHF 70.–;
-
-CHF 30.–.
 GS 35.0356
 
 5
 
 145.36
+
+3
+
+Die Gebühren betragen für:
+a. * Gesuche um Umschrieb eines ausländischen Führerausweises in einen schweizerischen
+b. * …
+c. * …
+d. * Gesuche für die Fahrlehrerweiterbildung
+e. * …
+f. * Gesuche um Erteilung einer Parkierungsbewilligung für
+Gehbehinderte
+
+CHF 70.–;
+
+CHF 70.–;
+
+CHF 30.–.
 
 4 Weitere Gebühren
 § 9
@@ -277,45 +287,56 @@ a. * Bestätigungen, Bewilligungen und Ersatzformulare
 CHF 30.–;
 b. * die Bewilligung der ausserkantonalen Vorführung
 CHF 30.–;
-*
-c.
-die Verlängerung befristeter Ausweise und Bewilligungen
+c. * die Verlängerung befristeter Ausweise und Bewilligungen
 CHF 30.–;
 d. * die Parkierungsbewilligung für Gehbehinderte und Behindertentransporte
 gebührenfrei;
 e. * die Aufforderung zur Änderung der Adressen in Ausweisen
 CHF 30.–;
-f. * die polizeiliche Zustellung von Verfügungen
+*
+f.
+die polizeiliche Zustellung von Verfügungen
 CHF 370.–;
 g. * Fotokopien (bis 3 Stück)
 CHF 3.–;
-*
-h.
-die schriftliche Abgabe von 1 bis 5 Adressen
+h. * die schriftliche Abgabe von 1 bis 5 Adressen
 CHF 5.–;
 i. * die schriftliche Abgabe von 6 und mehr Adressen (pro
 Adresse)
 CHF 0.50;
 k. * Telefon- und Faxspesen
 CHF 6.–;
-l. * die Einleitung des Betreibungsverfahrens wegen Nichtbezahlung von Verkehrsabgaben und/oder Gebühren der MFK
+*
+l.
+die Einleitung des Betreibungsverfahrens wegen Nichtbezahlung von Verkehrsabgaben und/oder Gebühren der MFK
 CHF 55.–;
-m. * den Versand einer Mahnung
+*
+m. den Versand einer Mahnung
 CHF 20.–;
 n. * die Auslandsüberweisung
 CHF 15.–;
-*
-o.
-…
+o. * …
 p. * …
 q. * eine 1. zulässige Verschiebung der periodischen Prüfung,
 die nicht online verschoben werden kann
 gebührenfrei;
-r. * eine zulässige Verschiebung der periodischen Prüfung, die
+*
+r.
+eine zulässige Verschiebung der periodischen Prüfung, die
 Kunden online verschieben könnten und von der
 Motorfahrzeugkontrolle verschoben wird, pro Fahrzeug
 CHF 10.–;
-s. * jede weitere zulässige Verschiebung der periodischen Prüfung, pro Fahrzeug
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0356
+
+145.36
+
+6
+s. *
+
+jede weitere zulässige Verschiebung der periodischen Prüfung, pro Fahrzeug
 CHF 10.–;
 t. * die Briefzustellung per A- oder B-Post
 gebührenfrei;
@@ -330,16 +351,7 @@ gemäss Auslagen;
 y. * anfallende Sondergebühren für die Zustellung, z.B. Express gemäss Auslagen;
 z. * Überprüfung und Bestätigung der Personalien in Zusammenhang mit der Gesuchsbehandlung für Lehrfahr-/Führerausweise
 CHF 10.–.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 35.0356
-
-6
-
-145.36
-
 2
-
 Bei der Abgabe von Tagesausweisen kann eine Kaution von bis zu
 CHF 500.– erhoben werden. *
 3
@@ -381,39 +393,46 @@ CHF 140.–.
 Weitere Verfügungen: *
 a. * Verfügungen über den Entzug von Kollektiv-Fahrzeugausweisen (Art. 23a Abs. 1 und 2 VVV7))
 CHF 140.–;
-*
-b.
-Verfügungen über die Verweigerung des Umschriebs eines
-ungültigen ausländischen Führerausweises in einen schweizerischen (Art. 45 VZV8))
-CHF 140.–;
-c. * berufliche Weiterbildung der Fahrlehrer (Verfügungen gemäss Art. 27 FV9))
-CHF 140.–;
-d. * Verfügungen auf Verlangen (Feststellungsverfügungen) CHF 200–400.–;
-e. * Ausnahmebewilligung für Weiterbildungskurse (Verfügung
-gemäss Art. 150 Abs. 6 VZV10))
-CHF 140.–.
-3
-Wird an Stelle einer Verfügung gemäss den Absätzen 1 und 2 eine Verwarnung ausgesprochen, beträgt die Gebühr CHF 40. *
+1)
+2)
+3)
+4)
+5)
+6)
+7)
 
-1) Strassenverkehrsgesetz vom 19. Dezember 1958 (SVG; SR 741.01).
-2) Verkehrszulassungverordnung vom 27. Oktober 1976 (VZV, SR 741.51).
-3) Verkehrszulassungverordnung vom 27. Oktober 1976 (VZV, SR 741.51).
-4) Verkehrszulassungverordnung vom 27. Oktober 1976 (VZV, SR 741.51).
-5) Verkehrsversicherungsverordnung vom 20. November 1959 (VVV, SR 741.31).
-6) Verkehrsversicherungsverordnung vom 20. November 1959 (VVV, SR 741.31).
-7) Verkehrsversicherungsverordnung vom 20.November 1959 (VVV, SR 741.31).
-8) Verkehrszulassungverordnung (VZV, SR 741.51).
-9) Fahrlehrerverordnung (FV, SR 741.522).
-10) Verkehrszulassungverordnung (VZV, SR 741.51).
+Strassenverkehrsgesetz vom 19. Dezember 1958 (SVG; SR 741.01).
+Verkehrszulassungverordnung vom 27. Oktober 1976 (VZV, SR 741.51).
+Verkehrszulassungverordnung vom 27. Oktober 1976 (VZV, SR 741.51).
+Verkehrszulassungverordnung vom 27. Oktober 1976 (VZV, SR 741.51).
+Verkehrsversicherungsverordnung vom 20. November 1959 (VVV, SR 741.31).
+Verkehrsversicherungsverordnung vom 20. November 1959 (VVV, SR 741.31).
+Verkehrsversicherungsverordnung vom 20.November 1959 (VVV, SR 741.31).
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0356
 
-7
-
 145.36
 
+7
+b. *
+
+Verfügungen über die Verweigerung des Umschriebs eines
+ungültigen ausländischen Führerausweises in einen schweizerischen (Art. 45 VZV1))
+CHF 140.–;
+*
+c.
+berufliche Weiterbildung der Fahrlehrer (Verfügungen gemäss Art. 27 FV2))
+CHF 140.–;
+*
+d.
+Verfügungen auf Verlangen (Feststellungsverfügungen) CHF 200–400.–;
+e. * Ausnahmebewilligung für Weiterbildungskurse (Verfügung
+gemäss Art. 150 Abs. 6 VZV3))
+CHF 140.–.
+3
+Wird an Stelle einer Verfügung gemäss den Absätzen 1 und 2 eine Verwarnung ausgesprochen, beträgt die Gebühr CHF 40. *
 § 11
 Gebühren nach Aufwand
 1
@@ -424,7 +443,9 @@ b.
 besonderen Aufwand für den polizeilichen Einzug von Kontrollschildern,
 c.
 Versicherungsprämien,
-d. * besondere Leistungen der Motorfahrzeugkontrolle.
+*
+d.
+besondere Leistungen der Motorfahrzeugkontrolle.
 2
 Für die Weiterverrechnung gilt ein Stundenansatz von CHF 160.–. *
 § 11a * Zuständigkeit Gebührenerlass
@@ -439,19 +460,38 @@ ab CHF 5'001.– der Regierungsrat.
 § 12
 Änderung bisherigen Rechts
 1
-Die Verordnung vom 19. Juni 2001 2) über die Gebühren der Polizei BaselLandschaft wird wie folgt geändert: ... 3)
+Die Verordnung vom 19. Juni 2001 4) über die Gebühren der Polizei BaselLandschaft wird wie folgt geändert: ... 5)
 § 13
 Aufhebung bisherigen Rechts
 1
-Die Verordnung vom 18. März 20034) über die Gebühren der Motorfahrzeugkontrolle wird aufgehoben.
+Die Verordnung vom 18. März 20036) über die Gebühren der Motorfahrzeugkontrolle wird aufgehoben.
+
+1)
+2)
+3)
+4)
+5)
+6)
+
+Verkehrszulassungverordnung (VZV, SR 741.51).
+Fahrlehrerverordnung (FV, SR 741.522).
+Verkehrszulassungverordnung (VZV, SR 741.51).
+GS 34.137, SGS 145.35
+GS 35.361
+GS 34.876, SGS 145.36
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0356
+
+8
+
+145.36
+
 § 14
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 2005 in Kraft.
-
-2) GS 34.137, SGS 145.35
-3) GS 35.361
-4) GS 34.876, SGS 145.36
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -459,7 +499,7 @@ GS 35.0356
 
 145.36
 
-8
+9
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -858,7 +898,7 @@ GS 35.0356
 
 145.36
 
-9
+10
 Beschluss
 
 Inkraft seit
@@ -1285,7 +1325,7 @@ GS 35.0356
 
 145.36
 
-10
+11
 Beschluss
 
 Inkraft seit
@@ -1712,7 +1752,7 @@ GS 35.0356
 
 145.36
 
-11
+12
 Beschluss
 
 Inkraft seit
@@ -1753,13 +1793,23 @@ eingefügt
 
 GS 2016.082
 
+02.06.2020
+
+01.07.2020
+
+§ 3 Abs. 1, lit. ebis.
+
+eingefügt
+
+GS 2020.049
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0356
 
 145.36
 
-12
+13
 
 Änderungstabelle - Nach Artikel
 Element
@@ -1982,6 +2032,16 @@ geändert
 
 GS 2016.082
 
+§ 3 Abs. 1, lit. ebis.
+
+02.06.2020
+
+01.07.2020
+
+eingefügt
+
+GS 2020.049
+
 § 3 Abs. 1, lit. f.
 
 20.12.2016
@@ -2142,23 +2202,13 @@ geändert
 
 GS 2016.082
 
-§ 4 Abs. 1, lit. a., 6.
-
-20.12.2016
-
-01.07.2017
-
-geändert
-
-GS 2016.082
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0356
 
 145.36
 
-13
+14
 Element
 
 Beschluss
@@ -2168,6 +2218,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 4 Abs. 1, lit. a., 6.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
 
 § 4 Abs. 1, lit. b., 1.
 
@@ -2569,23 +2629,13 @@ geändert
 
 GS 2016.082
 
-§ 9 Abs. 1, lit. a.
-
-20.12.2016
-
-01.07.2017
-
-geändert
-
-GS 2016.082
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0356
 
 145.36
 
-14
+15
 Element
 
 Beschluss
@@ -2595,6 +2645,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 9 Abs. 1, lit. a.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
 
 § 9 Abs. 1, lit. b.
 
@@ -2996,23 +3056,13 @@ eingefügt
 
 GS 2016.082
 
-§ 10 Abs. 3
-
-20.12.2016
-
-01.07.2017
-
-geändert
-
-GS 2016.082
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0356
 
 145.36
 
-15
+16
 Element
 
 Beschluss
@@ -3022,6 +3072,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 10 Abs. 3
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
 
 § 11 Abs. 1, lit. d.
 
