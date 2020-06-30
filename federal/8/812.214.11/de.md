@@ -4,8 +4,8 @@ sr: "812.214.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/443"
 title: "Verordnung des Schweizerischen Heilmittelinstituts vom 9. November 2001 über den Erlass der Pharmakopöe und die Anerkennung von Arzneibüchern"
 lang: "de"
-version: "2020-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20200401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20200401-de-pdf-a.pdf"
+version: "2020-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20200701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20200701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 des Schweizerischen Heilmittelinstituts
 über den Erlass der Pharmakopöe und die Anerkennung
 von Arzneibüchern1
-vom 9. November 2001 (Stand am 1. April 2020)
+vom 9. November 2001 (Stand am 1. Juli 2020)
 
 Der Institutsrat des Schweizerischen Heilmittelinstituts (Institutsrat),
 gestützt auf Artikel 52 Absatz 1 des Heilmittelgesetzes vom 15. Dezember 20002
@@ -32,13 +32,9 @@ Pharmakopöe
 Als Pharmakopöe gelten:
 a.
 
-Pharmacopoea Europaea, 10. Ausgabe7 (Ph. Eur. 10), vom November 2018
-und Nachtrag 10.1 zur Pharmacopoea Europaea vom März 2019;
-
-b.
-
-Pharmacopoea Helvetica, 11. Ausgabe8 (Ph. Helv. 11), vom März 2012,
-Supplement 11.1 vom Juni 2013 zur Pharmacopoea Helvetica, Supplement
+Pharmacopoea Europaea, 10. Ausgabe7 (Ph. Eur. 10), vom November 2018,
+Nachtrag 10.1 zur Pharmacopoea Europaea vom März 2019 und Nachtrag
+10.2 zur Pharmacopoea Europaea vom Juni 2019;
 
 AS 2001 3008
 1
@@ -56,8 +52,8 @@ Ziff. 1, 2015 1497 Art. 27 Ziff. 2 1901 Ziff. II, 2016 1171 Ziff. I 3, 2017 2785
 Fassung gemäss Anhang 7 Ziff. I der Komplementär- und Phytoarzneimittelverordnung
 vom 22. Juni 2006, in Kraft seit 1. Okt. 2006 (AS 2006 3641).
 6
-Fassung gemäss Ziff. I der V des Institutsrats vom 22. Nov. 2019, in Kraft seit
-1. April 2020 (AS 2019 4769).
+Fassung gemäss Ziff. I der V des Institutsrats vom 8. Mai 2020, in Kraft seit 1. Juli 2020
+(AS 2020 1851).
 7
 Die Pharmacopoea Europaea wird im Original vom Europarat herausgegeben.
 Die französische Originalausgabe kann beim Bundesamt für Bauten und Logistik (BBL),
@@ -65,18 +61,18 @@ Verkauf Bundespublikationen, 3003 Bern, www.bundespublikationen.admin.ch, zu den
 der Gebührenverordnung Publikationen vom 19. Nov. 2014 (GebV-Publ; SR 172.041.11)
 vorgesehenen Bedingungen bezogen werden. Bis zur Herausgabe der deutschen Fassung
 können einzelne Texte in deutscher Sprache als Druckfahne bei der Abteilung Pharmakopöe des Schweizerischen Heilmittelinstituts (Swissmedic) bezogen werden.
-8
-Die Pharmacopoea Helvetica wird von der Swissmedic herausgegeben und kann unter
-www.phhelv.ch abgerufen oder beim BBL, Verkauf Bundespublikationen, 3003 Bern,
 
 1
 
 812.214.11
+b.
 
 Heilmittel
 
-11.2 vom Mai 2015 zur Pharmacopoea Helvetica und Supplement 11.3 vom
-Mai 2019 zur Pharmacopoea Helvetica.
+Pharmacopoea Helvetica, 11. Ausgabe8 (Ph. Helv. 11), vom März 2012,
+Supplement 11.1 vom Juni 2013 zur Pharmacopoea Helvetica, Supplement 11.2 vom Mai 2015 zur Pharmacopoea Helvetica und Supplement
+11.3 vom Mai 2019 zur Pharmacopoea Helvetica.
+
 Art. 1a9
 
 Anerkannte Arzneibücher
@@ -89,10 +85,14 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2002 in Kraft.
 
+8
+
 9
 
 2
 
+Die Pharmacopoea Helvetica wird von der Swissmedic herausgegeben und kann unter
+www.phhelv.ch abgerufen oder beim BBL, Verkauf Bundespublikationen, 3003 Bern,
 www.bundespublikationen.admin.ch, zu den in der GebV-Publ vorgesehenen Bedingungen bezogen werden.
 Eingefügt durch Anhang 7 Ziff. I der Komplementär- und Phytoarzneimittelverordnung
 vom 22. Juni 2006, in Kraft seit 1. Okt. 2006 (AS 2006 3641).
