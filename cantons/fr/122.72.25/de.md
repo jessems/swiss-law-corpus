@@ -3,108 +3,90 @@ jurisdiction: "FR"
 number: "122.72.25"
 title: "Verordnung über die Einreihung der Funktionen in die Sondergehaltsskala"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/23404/de"
+version: "2020-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.72.25/versions/6417/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5323"
-format: "pdf"
+format: "lexwork"
 ---
 
 122.72.25
-Verordnung über die Einreihung der Funktionen in die
-Sondergehaltsskala
-vom 09.12.2003 (Fassung in Kraft getreten am 01.01.2004)
+
+Verordnung über die Einreihung der Funktionen in die Sondergehaltsskala
+
+vom 09.12.2003 (Fassung in Kraft getreten am 01.07.2020)
 
 Der Staatsrat des Kantons Freiburg
+
 gestützt auf Artikel 17 des Gesetzes vom 17. Oktober 2001 über das Staatspersonal (StPG);
 
 beschliesst:
-Art. 1
-Grundsätze
-1
-Diese Verordnung legt die Einreihung der Referenzfunktionen in die
-Sondergehaltsskala fest.
-2
-Sind einer Referenzfunktion mehrere Klassen zugeordnet, so nimmt der
-Staatsrat nach Stellungnahme des Amtes für Personal und Organisation die
-entsprechende Einreihung vor.
-3
-Die Zuordnung einer Stelle zu einer in der Sondergehaltsskala eingereihten
-Referenzfunktion wird vom Staatsrat nach Stellungnahme des Amtes für
-Personal und Organisation beschlossen.
-4
-Sofern nicht vertraglich eine Gehaltsentwicklung vereinbart worden ist,
-bestimmt der Staatsrat ein festes Gehalt innerhalb der der Funktion und der
-betreffenden Stelle zugeordneten Klasse.
-Art. 2
-Einreihungsänderung
-1
-Einreihungsänderungen in der Sondergehaltsskala werden vom Staatsrat
-nach Stellungnahme des Amtes für Personal und Organisation beschlossen.
-Art. 3
-Einreihung
-1
-In der Sondergehaltsskala sind eingereiht:
-Code
 
-Funktion
+###### Art. 1 Grundsätze
 
-Klasse
+<sup>1</sup> Diese Verordnung legt die Einreihung der Referenzfunktionen in die Sondergehaltsskala fest.
 
-6_31 020
+<sup>2</sup> Sind einer Referenzfunktion mehrere Klassen zugeordnet, so nimmt der Staatsrat nach Stellungnahme des Amtes für Personal und Organisation die entsprechende Einreihung vor.
 
-Chefarzt-Direktor / Chefärztin-Direktorin
+<sup>3</sup> Die Zuordnung einer Stelle zu einer in der Sondergehaltsskala eingereihten Referenzfunktion wird vom Staatsrat nach Stellungnahme des Amtes für Personal und Organisation beschlossen.
 
-3
+<sup>4</sup> Sofern nicht vertraglich eine Gehaltsentwicklung vereinbart worden ist, bestimmt der Staatsrat ein festes Gehalt innerhalb der der Funktion und der betreffenden Stelle zugeordneten Klasse.
 
-6_31 030
+###### Art. 2 Einreihungsänderung
 
-Chefarzt-Dienstchef / Chefärztin-Dienstchefin
+<sup>1</sup> Einreihungsänderungen in der Sondergehaltsskala werden vom Staatsrat nach Stellungnahme des Amtes für Personal und Organisation beschlossen.
 
-3
+###### Art. 3 Einreihung
 
-1_10 820
+<sup>1</sup> In der Sondergehaltsskala sind eingereiht:
 
-Gewählte Magistratspersonen
+| Code | Funktion | Klasse |
+|---|---|---|
+| 6 31 020 | Chefärztin-Direktorin/Chefarzt-Direktor | 3 |
+| 6 31 030 | Transversale Chefärztin/Transversaler Chefarzt | 3 |
+| 6 31 040 | Chefärztin/Chefarzt eines Standortes | 3 |
+| 6 31 050 | Chefärztin/Chefarzt einer Abteilung | 3 |
+| 6 31 060 | Stellvertretende Chefärztin/Stellvertretender Chefarzt | 2 |
+| 6 31 070 | Leitende Ärztin/Leitender Arzt | 1 |
+| 1 10 820 | Gewählte Magistratsperson | 4 |
 
-4
+###### Art. 4 Inkrafttreten
 
-1
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 
-122.72.25
-Art. 4
-Inkrafttreten
-1
-Diese Verordnung tritt am 1. Januar 2004 in Kraft.
-
-2
-
-122.72.25
-Änderungstabelle – Nach Beschlussdatum
-Beschluss
-09.12.2003
-
-Berührtes Element
-Erlass
-
-Änderungstyp
-Grunderlass
-
-Inkrafttreten Quelle (ASF seit 2002)
-01.01.2004
 2003_185
 
-Änderungstabelle – Nach Artikel
-Berührtes Element
-Erlass
+# Änderungstabelle – Nach Beschlussdatum
 
-Änderungstyp
-Grunderlass
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 09.12.2003 | Erlass | Grunderlass | 01.01.2004 | 2003_185 |
+| 03.12.2019 | Art. 3 Abs. 1, Tabelle, "6 31 020" | umbenannt | 01.07.2020 | 2019_097 |
+| 03.12.2019 | Art. 3 Abs. 1, Tabelle, "6 31 020" / "Funktion" | geändert | 01.07.2020 | 2019_097 |
+| 03.12.2019 | Art. 3 Abs. 1, Tabelle, "Funktion" | umbenannt | 01.07.2020 | 2019_097 |
+| 03.12.2019 | Art. 3 Abs. 1, Tabelle, "Klasse" | umbenannt | 01.07.2020 | 2019_097 |
+| 03.12.2019 | Art. 3 Abs. 1, Tabelle, "6 31 030" | umbenannt | 01.07.2020 | 2019_097 |
+| 03.12.2019 | Art. 3 Abs. 1, Tabelle, "6 31 030" / "" | geändert | 01.07.2020 | 2019_097 |
+| 03.12.2019 | Art. 3 Abs. 1, Tabelle, "6 31 040" | eingefügt | 01.07.2020 | 2019_097 |
+| 03.12.2019 | Art. 3 Abs. 1, Tabelle, "6 31 050" | eingefügt | 01.07.2020 | 2019_097 |
+| 03.12.2019 | Art. 3 Abs. 1, Tabelle, "6 31 060" | eingefügt | 01.07.2020 | 2019_097 |
+| 03.12.2019 | Art. 3 Abs. 1, Tabelle, "6 31 070" | eingefügt | 01.07.2020 | 2019_097 |
+| 03.12.2019 | Art. 3 Abs. 1, Tabelle, "1 10 820" | umbenannt | 01.07.2020 | 2019_097 |
+| 03.12.2019 | Art. 3 Abs. 1, Tabelle, "1 10 820" / "" | geändert | 01.07.2020 | 2019_097 |
 
-Beschluss
-09.12.2003
+# Änderungstabelle – Nach Artikel
 
-3
-
-Inkrafttreten Quelle (ASF seit 2002)
-01.01.2004
-2003_185
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 09.12.2003 | 01.01.2004 | 2003_185 |
+| Art. 3 Abs. 1, Tabelle, "6 31 020" | umbenannt | 03.12.2019 | 01.07.2020 | 2019_097 |
+| Art. 3 Abs. 1, Tabelle, "6 31 020" / "Funktion" | geändert | 03.12.2019 | 01.07.2020 | 2019_097 |
+| Art. 3 Abs. 1, Tabelle, "Funktion" | umbenannt | 03.12.2019 | 01.07.2020 | 2019_097 |
+| Art. 3 Abs. 1, Tabelle, "Klasse" | umbenannt | 03.12.2019 | 01.07.2020 | 2019_097 |
+| Art. 3 Abs. 1, Tabelle, "6 31 030" | umbenannt | 03.12.2019 | 01.07.2020 | 2019_097 |
+| Art. 3 Abs. 1, Tabelle, "6 31 030" / "" | geändert | 03.12.2019 | 01.07.2020 | 2019_097 |
+| Art. 3 Abs. 1, Tabelle, "6 31 040" | eingefügt | 03.12.2019 | 01.07.2020 | 2019_097 |
+| Art. 3 Abs. 1, Tabelle, "6 31 050" | eingefügt | 03.12.2019 | 01.07.2020 | 2019_097 |
+| Art. 3 Abs. 1, Tabelle, "6 31 060" | eingefügt | 03.12.2019 | 01.07.2020 | 2019_097 |
+| Art. 3 Abs. 1, Tabelle, "6 31 070" | eingefügt | 03.12.2019 | 01.07.2020 | 2019_097 |
+| Art. 3 Abs. 1, Tabelle, "1 10 820" | umbenannt | 03.12.2019 | 01.07.2020 | 2019_097 |
+| Art. 3 Abs. 1, Tabelle, "1 10 820" / "" | geändert | 03.12.2019 | 01.07.2020 | 2019_097 |
