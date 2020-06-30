@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "300.100"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2020-03-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/300.100/versions/4822/show_as_json"
+version: "2020-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/300.100/versions/4969/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3319"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesundheitsgesetz
 
 (GesG)
 
-Vom 21. September 2011 (Stand 1. März 2020)
+Vom 21. September 2011 (Stand 1. Juli 2020)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -677,6 +677,8 @@ eine Betriebsbewilligung.
 
 <sup>4</sup> Im Fall einer Wiederholung innert fünf Jahren nach der rechtskräftigen Verurteilung beträgt die Busse mindestens CHF 10'000.
 
+<sup>5</sup> Die urteilende Behörde kann Gegenstände, die zu einer verbotenen Handlung gedient haben oder dazu bestimmt waren, einziehen. \*
+
 ###### § 64 Widerhandlungen in Betrieben
 
 <sup>1</sup> Wird eine Widerhandlung in Ausübung geschäftlicher oder dienstlicher Verrichtungen einer juristischen Person, Kollektiv- oder Kommanditgesellschaft, Einzelfirma oder Personengesamtheit ohne Rechtspersönlichkeit oder sonst in Ausübung geschäftlicher oder dienstlicher Verrichtungen für eine andere Person begangen, so sind die Strafbestimmungen nach § 63 auf diejenige natürliche Person anwendbar, welche die Tat verübt hat.
@@ -684,6 +686,23 @@ eine Betriebsbewilligung.
 <sup>2</sup> Die Geschäftsherrin oder der Geschäftsherr, die Arbeitgeberin oder der Arbeitgeber, die Auftraggeberin oder der Auftraggeber oder die oder der Vertretene, die oder der es vorsätzlich oder fahrlässig in Verletzung einer Rechtspflicht unterlässt, eine Widerhandlung der oder des Untergebenen, der oder des Beauftragten oder der Vertreterin oder des Vertreters abzuwenden oder in ihren Wirkungen aufzuheben, untersteht den Strafbestimmungen, die für die Person gelten, welche die Tat verübt hat.
 
 <sup>3</sup> Ist die Geschäftsherrin oder der Geschäftsherr, die Arbeitgeberin oder der Arbeitgeber, die Auftraggeberin oder der Auftraggeber oder die oder der Vertretene eine juristische Person, Kollektiv- oder Kommanditgesellschaft, Einzelfirma oder Personengesamtheit ohne Rechtspersönlichkeit, so wird Abs. 2 auf die schuldigen Organe, Organmitglieder, geschäftsführenden Gesellschafterinnen oder Gesellschafter, tatsächlich leitenden Personen oder Liquidatorinnen oder Liquidatoren angewendet.
+
+###### § 64a \* Verkaufsverbot von Tabakwaren an Minderjährige
+
+<sup>1</sup> Mit Busse wird bestraft, wer vorsätzlich oder fahrlässig:
+
+- a) Tabakwaren, Tabakersatzprodukte oder elektronische Zigaretten an Minderjährige verkauft. Das Verkaufspersonal ist berechtigt und bei Zweifeln über die Volljährigkeit der Kundinnen und Kunden verpflichtet, das Alter mittels einer Ausweisprüfung zu kontrollieren;
+- b) Tabakwaren, Tabakersatzprodukte oder elektronische Zigaretten über Automaten verkauft, es sei denn, die Betreiberin oder der Betreiber kann durch geeignete Kontrollen den Verkauf an Minderjährige verunmöglichen.
+
+<sup>2</sup> Für die vom zuständigen Departement durchzuführenden Kontrollen können Testkäufe durch Minderjährige vorgenommen werden.
+
+###### § 64b \* Plakatwerbung für Alkohol und Tabakwaren auf privatem Grund
+
+<sup>1</sup> Mit Busse wird bestraft, wer Plakatwerbung für alkoholische Getränke, Wein und Bier ausgenommen, oder für Tabakwaren, Tabakersatzprodukte oder elektronische Zigaretten auf vom öffentlichen Grund einsehbarem privatem Grund anbringt oder anbringen lässt.
+
+###### § 64c \* Hygienische Missstände und Schädlingsbekämpfung
+
+<sup>1</sup> Mit Busse wird bestraft, wer den Vorschriften betreffend hygienische Missstände und Schädlingsbekämpfung zuwiderhandelt.
 
 # IX. Vollzugsbestimmungen
 
@@ -800,6 +819,8 @@ KB 24.09.2011
 | 06.12.2017 | 01.05.2018 | § 60 Abs. 2 | eingefügt | KB 09.12.2017 |
 | 06.12.2017 | 01.05.2018 | § 60 Abs. 3 | eingefügt | KB 09.12.2017 |
 | 06.12.2017 | 01.05.2018 | § 63 Abs. 1, lit. c) | geändert | KB 09.12.2017 |
+| 13.02.2019 | 01.07.2020 | § 63 Abs. 5 | eingefügt | KB 16.02.2019 |
+| 13.02.2019 | 01.07.2020 | § 64c | eingefügt | KB 16.02.2019 |
 | 11.12.2019 | 01.03.2020 | Titel V.4. | geändert | KB 14.12.2019 |
 | 11.12.2019 | 01.03.2020 | § 24 Abs. 1 | geändert | KB 14.12.2019 |
 | 11.12.2019 | 01.03.2020 | § 25 Abs. 1 | geändert | KB 14.12.2019 |
@@ -819,6 +840,8 @@ KB 24.09.2011
 | 11.12.2019 | 01.03.2020 | § 32 Abs. 1, lit. d) | geändert | KB 14.12.2019 |
 | 11.12.2019 | 01.03.2020 | § 35 Abs. 1 | geändert | KB 14.12.2019 |
 | 11.12.2019 | 01.03.2020 | § 52 Abs. 1 | geändert | KB 14.12.2019 |
+| 11.12.2019 | 01.07.2020 | § 64a | eingefügt | KB 14.12.2019 |
+| 11.12.2019 | 01.07.2020 | § 64b | eingefügt | KB 14.12.2019 |
 | 11.12.2019 | 01.03.2020 | § 69a | eingefügt | KB 14.12.2019 |
 
 # Änderungstabelle - Nach Artikel
@@ -891,6 +914,10 @@ KB 24.09.2011
 | § 60 Abs. 2 | 06.12.2017 | 01.05.2018 | eingefügt | KB 09.12.2017 |
 | § 60 Abs. 3 | 06.12.2017 | 01.05.2018 | eingefügt | KB 09.12.2017 |
 | § 63 Abs. 1, lit. c) | 06.12.2017 | 01.05.2018 | geändert | KB 09.12.2017 |
+| § 63 Abs. 5 | 13.02.2019 | 01.07.2020 | eingefügt | KB 16.02.2019 |
+| § 64a | 11.12.2019 | 01.07.2020 | eingefügt | KB 14.12.2019 |
+| § 64b | 11.12.2019 | 01.07.2020 | eingefügt | KB 14.12.2019 |
+| § 64c | 13.02.2019 | 01.07.2020 | eingefügt | KB 16.02.2019 |
 | Titel X. | 10.12.2014 | 10.05.2015 | geändert | - |
 | Titel X.2. | 10.12.2014 | 10.05.2015 | geändert | - |
 | § 67 Abs. 1 | 10.12.2014 | 10.05.2015 | geändert | - |
