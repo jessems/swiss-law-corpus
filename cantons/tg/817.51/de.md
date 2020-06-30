@@ -3,259 +3,119 @@ jurisdiction: "TG"
 number: "817.51"
 title: "Verordnung über das Schlachten und die Fleischkontrolle"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/188112/de"
+version: "2020-07-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/817.51/versions/2265/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18210"
-format: "pdf"
+format: "lexwork"
 ---
 
 817.51
 
-Verordnung über das Schlachten und die Fleischkontrolle *
+Verordnung über das Schlachten und die Fleischkontrolle \*
+
 (TG VSFK)
-vom 23. Januar 2007 (Stand 1. Januar 2020)
 
-§ 1
-Aufsicht
-1 Dem Departement für Inneres und Volkswirtschaft obliegt die Aufsicht über den
-Vollzug der Verordnung des Bundesrates über das Schlachten und die Fleischkontrolle.
-§ 2
-Vollzug
-1 Der Vollzug obliegt unter der Leitung des Kantonstierarztes oder der Kantonstierärztin dem Veterinäramt.
-2 Zuständig sind:
-1.
-der Amtstierarzt oder die Amtstierärztin für Lebensmittel tierischen Ursprungs;
-2.
-die tierärztlichen Fleischkontrolleure und -kontrolleurinnen;
-3.
-die vom Amt beigezogenen amtlichen Tierärzte und Tierärztinnen.
-3 Die Kontrolle in Zerlege-, Verarbeitungs- und Lagerbetrieben erfolgt im Einvernehmen mit dem kantonalen Laboratorium.
-§ 3
-Gebühren
-1 Die Gebühren für die Schlachttier- und Fleischuntersuchung betragen je Schlachttier:
-1. * Tiere der Rindergattung, die älter sind als 6 Wochen
-Fr. 12
-2. * Tiere der Rindergattung, die jünger sind als 6 Wochen
-Fr. 8
-3. * Schaf
-Fr. 8
-3a. * Ziege
-Fr. 8
-4.
-Schwein
-Fr. 8
-5.
-Pferd
-Fr. 12
-6.
-anderes Schlachtvieh
-Fr. 8
-6a. * Hausgeflügel, Hauskaninchen
-Fr. 0.20
-7. * Gehegewild
-Fr. 8
-8. * Federwild, Hasen
-Fr. 0.20
-9. * anderes Wild
-Fr. 8
-2 Zusätzlich ist pro Besuch des Schlachtbetriebes eine Grundgebühr von Fr. 20 zu
-entrichten. *
+vom 23.01.2007 (Stand 01.07.2020)
 
-* Änderungstabelle am Schluss des Erlasses
+###### § 1 Aufsicht
 
-1
+<sup>1</sup> Dem Departement für Inneres und Volkswirtschaft obliegt die Aufsicht über den Vollzug der Verordnung des Bundesrates über das Schlachten und die Fleischkontrolle.
 
-817.51
+###### § 2 Vollzug
 
-TG VSFK
+<sup>1</sup> Der Vollzug obliegt unter der Leitung des Kantonstierarztes oder der Kantonstierärztin dem Veterinäramt.
 
-Für die Schlachttieruntersuchung im Herkunftsbestand werden eine Grundgebühr
-von Fr. 30 und zusätzlich folgende Gebühren je Schlachttier erhoben: *
-1. * Tiere der Rindergattung, die älter sind als sechs Wochen
-Fr. 7.50
-2. * Tiere der Rindergattung, die jünger sind als sechs Wochen
-Fr. 3
-3. * Schaf
-Fr. 0.30
-4. * Ziege
-Fr. 0.30
-5. * Schwein
-Fr. 1.50
-6. * Pferd
-Fr. 4.50
-7. * anderes Schlachtvieh
-Fr. 4.50
-8. * Hausgeflügel, Hauskaninchen
-Fr. 0.01
-9. * Gehegewild
-Fr. 0.75
-10. * Federwild, Hasen
-Fr. 0.01
-11. * anderes Wild
-Fr. 0.50
-4 Bei Grossbetrieben kann nach Zeitaufwand abgerechnet werden. *
-3
+<sup>2</sup> Zuständig sind:
 
-§ 4
-Strafurteile
-1 Bezirksämter und Gerichte haben Urteile über Widerhandlungen gegen die Lebensmittelgesetzgebung im Bereich Tierhaltung und Schlachtung dem Veterinäramt mitzuteilen.
-§ 5
-Einsprache
-1 Gegen Entscheide der Fleischkontrolleure und -kontrolleurinnen kann innert fünf
-Tagen beim Veterinäramt Einsprache erhoben werden.
-§ 6*
+- 1. der Amtstierarzt oder die Amtstierärztin für Lebensmittel tierischen Ursprungs;
+- 2. die tierärztlichen Fleischkontrolleure und -kontrolleurinnen;
+- 3. die vom Amt beigezogenen amtlichen Tierärzte und Tierärztinnen.
 
-…
+<sup>3</sup> Die Kontrolle in Zerlege-, Verarbeitungs- und Lagerbetrieben erfolgt im Einvernehmen mit dem kantonalen Laboratorium.
 
-§ 7*
+###### § 3 Gebühren
 
-…
+<sup>1</sup> Die Gebühren für die Schlachttier- und Fleischuntersuchung im Schlachtbetrieb und für die Schlachttieruntersuchung im Herkunftsbestand betragen je Schlachttier: \*
 
-2
+- 1. \* Tier der Rindergattung, das 8 Monate alt oder älter ist
+- 2. \* Tier der Rindergattung, das jünger ist als 8 Monate
+- 3. \* Schaf
+- 3a. \* Ziege
+- 4. Schwein
+- 5. Pferd
+- 6. anderes Schlachtvieh
+- 6a. \* Hausgeflügel, Hauskaninchen
+- 7. \* Gehegewild
+- 8. \* Federwild, Hasen
+- 9. \* anderes Wild
 
-817.51
+<sup>2</sup> Zusätzlich ist eine Grundgebühr zu entrichten von: \*
 
-TG VSFK
+- 1. \* Fr. 20 für einen Besuch im Schlachtbetrieb;
+- 2. \* Fr. 30 für eine Schlachttieruntersuchung im Herkunftsbestand.
 
-Änderungstabelle - Nach Paragraph
-Element
-Erlass
-Erlasstitel
-§ 3 Abs. 1, 1.
-§ 3 Abs. 1, 2.
-§ 3 Abs. 1, 3.
-§ 3 Abs. 1, 3a.
-§ 3 Abs. 1, 6a.
-§ 3 Abs. 1, 7.
-§ 3 Abs. 1, 8.
-§ 3 Abs. 1, 9.
-§ 3 Abs. 2
-§ 3 Abs. 3
-§ 3 Abs. 3, 1.
-§ 3 Abs. 3, 2.
-§ 3 Abs. 3, 3.
-§ 3 Abs. 3, 4.
-§ 3 Abs. 3, 5.
-§ 3 Abs. 3, 6.
-§ 3 Abs. 3, 7.
-§ 3 Abs. 3, 8.
-§ 3 Abs. 3, 9.
-§ 3 Abs. 3, 10.
-§ 3 Abs. 3, 11.
-§ 3 Abs. 4
-§6
-§7
+<sup>3</sup> … \*
 
-Beschluss
-23.01.2007
-05.05.2020
-05.05.2020
-05.05.2020
-05.05.2020
-05.05.2020
-05.05.2020
-05.05.2020
-05.05.2020
-05.05.2020
-05.05.2020
-05.05.2020
-05.05.2020
-05.05.2020
-05.05.2020
-05.05.2020
-05.05.2020
-05.05.2020
-05.05.2020
-05.05.2020
-05.05.2020
-05.05.2020
-05.05.2020
-05.05.2020
-05.05.2020
-05.05.2020
+<sup>4</sup> Bei Grossbetrieben kann nach Zeitaufwand abgerechnet werden. Unter Vorbehalt einer abweichenden Regelung im Einzelfall beträgt dabei die Gebühr unabhängig von der Tierart: \*
 
-Inkrafttreten
-01.02.2007
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
+- 1. \* Fr. 150, maximal jedoch Fr. 160 pro Stunde für die Tätigkeiten der amtlichen Tierärzte und Tierärztinnen;
+- 2. \* Fr. 90, maximal jedoch Fr. 100 pro Stunde für die Tätigkeiten der amtlichen Fachassistenten und Fachassistentinnen.
 
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-aufgehoben
+<sup>5</sup> Für eine Überwachung einer Hof- oder Weidetötung zur Fleischgewinnung durch die amtlichen Tierärzte und Tierärztinnen ist eine Gebühr zu entrichten, die unter Vorbehalt einer abweichenden Regelung im Einzelfall Fr. 150, maximal jedoch Fr. 160 pro Stunde beträgt. \*
 
-Amtsblatt
+<sup>6</sup> Für Tätigkeiten ausserhalb der Arbeitszeiten (von Montag bis Freitag, 06.00 bis 20.00 Uhr) wird auf den Gebühren nach Abs. 1, Abs. 2, Abs. 4 und Abs. 5 ein Zuschlag von 50 % erhoben. \*
+
+###### § 4 Strafurteile
+
+<sup>1</sup> Bezirksämter und Gerichte haben Urteile über Widerhandlungen gegen die Lebensmittelgesetzgebung im Bereich Tierhaltung und Schlachtung dem Veterinäramt mitzuteilen.
+
+###### § 5 Einsprache
+
+<sup>1</sup> Gegen Entscheide der Fleischkontrolleure und -kontrolleurinnen kann innert fünf Tagen beim Veterinäramt Einsprache erhoben werden.
+
+###### § 6–7 \* …
+
 ABl. 4/2007
-19/2020
-19/2020
-19/2020
-19/2020
-19/2020
-19/2020
-19/2020
-19/2020
-19/2020
-19/2020
-19/2020
-19/2020
-19/2020
-19/2020
-19/2020
-19/2020
-19/2020
-19/2020
-19/2020
-19/2020
-19/2020
-19/2020
-19/2020
-19/2020
-19/2020
 
-3
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 23.01.2007 | 01.02.2007 | Erstfassung | ABl. 4/2007 |
+| Erlasstitel | 05.05.2020 | 01.01.2020 | geändert | 19/2020 |
+| § 3 Abs. 1 | 22.09.2020 | 01.07.2020 | geändert | 39/2020 |
+| § 3 Abs. 1, 1. | 05.05.2020 | 01.01.2020 | geändert | 19/2020 |
+| § 3 Abs. 1, 1. | 22.09.2020 | 01.07.2020 | geändert | 39/2020 |
+| § 3 Abs. 1, 2. | 05.05.2020 | 01.01.2020 | geändert | 19/2020 |
+| § 3 Abs. 1, 2. | 22.09.2020 | 01.07.2020 | geändert | 39/2020 |
+| § 3 Abs. 1, 3. | 05.05.2020 | 01.01.2020 | geändert | 19/2020 |
+| § 3 Abs. 1, 3a. | 05.05.2020 | 01.01.2020 | eingefügt | 19/2020 |
+| § 3 Abs. 1, 6a. | 05.05.2020 | 01.01.2020 | eingefügt | 19/2020 |
+| § 3 Abs. 1, 7. | 05.05.2020 | 01.01.2020 | geändert | 19/2020 |
+| § 3 Abs. 1, 8. | 05.05.2020 | 01.01.2020 | geändert | 19/2020 |
+| § 3 Abs. 1, 9. | 05.05.2020 | 01.01.2020 | eingefügt | 19/2020 |
+| § 3 Abs. 2 | 05.05.2020 | 01.01.2020 | geändert | 19/2020 |
+| § 3 Abs. 2 | 22.09.2020 | 01.07.2020 | geändert | 39/2020 |
+| § 3 Abs. 2, 1. | 22.09.2020 | 01.07.2020 | eingefügt | 39/2020 |
+| § 3 Abs. 2, 2. | 22.09.2020 | 01.07.2020 | eingefügt | 39/2020 |
+| § 3 Abs. 3 | 05.05.2020 | 01.01.2020 | geändert | 19/2020 |
+| § 3 Abs. 3 | 22.09.2020 | 01.07.2020 | aufgehoben | 39/2020 |
+| § 3 Abs. 3, 1. | 05.05.2020 | 01.01.2020 | eingefügt | 19/2020 |
+| § 3 Abs. 3, 2. | 05.05.2020 | 01.01.2020 | eingefügt | 19/2020 |
+| § 3 Abs. 3, 3. | 05.05.2020 | 01.01.2020 | eingefügt | 19/2020 |
+| § 3 Abs. 3, 4. | 05.05.2020 | 01.01.2020 | eingefügt | 19/2020 |
+| § 3 Abs. 3, 5. | 05.05.2020 | 01.01.2020 | eingefügt | 19/2020 |
+| § 3 Abs. 3, 6. | 05.05.2020 | 01.01.2020 | eingefügt | 19/2020 |
+| § 3 Abs. 3, 7. | 05.05.2020 | 01.01.2020 | eingefügt | 19/2020 |
+| § 3 Abs. 3, 8. | 05.05.2020 | 01.01.2020 | eingefügt | 19/2020 |
+| § 3 Abs. 3, 9. | 05.05.2020 | 01.01.2020 | eingefügt | 19/2020 |
+| § 3 Abs. 3, 10. | 05.05.2020 | 01.01.2020 | eingefügt | 19/2020 |
+| § 3 Abs. 3, 11. | 05.05.2020 | 01.01.2020 | eingefügt | 19/2020 |
+| § 3 Abs. 4 | 05.05.2020 | 01.01.2020 | eingefügt | 19/2020 |
+| § 3 Abs. 4 | 22.09.2020 | 01.07.2020 | geändert | 39/2020 |
+| § 3 Abs. 4, 1. | 22.09.2020 | 01.07.2020 | eingefügt | 39/2020 |
+| § 3 Abs. 4, 2. | 22.09.2020 | 01.07.2020 | eingefügt | 39/2020 |
+| § 3 Abs. 5 | 22.09.2020 | 01.07.2020 | eingefügt | 39/2020 |
+| § 3 Abs. 6 | 22.09.2020 | 01.07.2020 | eingefügt | 39/2020 |
+| § 6 | 05.05.2020 | 01.01.2020 | aufgehoben | 19/2020 |
+| § 7 | 05.05.2020 | 01.01.2020 | aufgehoben | 19/2020 |
