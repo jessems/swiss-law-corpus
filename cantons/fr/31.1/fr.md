@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "31.1"
 title: "Einführungsgesetz zum Strafgesetzbuch"
 lang: "fr"
-version: "2018-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/31.1/versions/5152/show_as_json"
+version: "2020-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/31.1/versions/6592/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5506"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi d'application du code pénal
 
 (LACP)
 
-du 06.10.2006 (version entrée en vigueur le 01.01.2018)
+du 06.10.2006 (version entrée en vigueur le 01.07.2020)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -86,6 +86,22 @@ Décrète:
 ###### Art. 8 Perquisition en droit pénal administratif
 
 <sup>1</sup> L'autorité compétente pour désigner l'officier public qui assiste à la perquisition ordonnée en application de la loi fédérale sur le droit pénal administratif est le procureur général.
+
+###### Art. 8a Service cantonal chargé des problèmes de violence domestique
+
+<sup>1</sup> La Police cantonale fait office de service cantonal chargé des problèmes de violence domestique au sens de l'article 55a al. 2 du code pénal.
+
+<sup>2</sup> Les mesures prises en application des dispositions pénales de protection des victimes de violence, menaces et harcèlement doivent être communiquées à la Police cantonale.
+
+###### Art. 8b Programme de prévention de la violence
+
+<sup>1</sup> Le Conseil d'Etat assure l'existence d'un programme de prévention de la violence au sens de l'article 55a al. 2 du code pénal.
+
+<sup>2</sup> La mise en œuvre de ce programme de prévention de la violence peut être confiée à un organisme de prise en charge des auteur‑e‑s de violence reconnu dans le canton de Fribourg.
+
+<sup>3</sup> L'organisme qui assure cette mise en œuvre bénéficie de contributions non remboursables de l'Etat, conformément à la loi sur les subventions. Celles-ci sont accordées pour le programme de prévention de la violence lui-même ainsi que pour soutenir les autres prestations offertes par l'organisme, à la condition que leur utilité en matière de prévention de la violence soit démontrée.
+
+<sup>4</sup> La prise en charge des prestations offertes dans le cadre du programme de prévention de la violence est réglée conformément aux articles 423 et 426 du code de procédure pénale. Le Conseil d'Etat édicte un tarif sur le montant de la participation des personnes astreintes.
 
 # 3 Infractions au droit cantonal
 
@@ -250,6 +266,8 @@ Décrète:
 | 07.10.2016 | Art. 16 | abrogé | 01.01.2018 | 2016_127 |
 | 07.10.2016 | Art. 17 | abrogé | 01.01.2018 | 2016_127 |
 | 07.10.2016 | Art. 21 | abrogé | 01.01.2018 | 2016_127 |
+| 24.06.2020 | Art. 8a | introduit | 01.07.2020 | 2020_085 |
+| 24.06.2020 | Art. 8b | introduit | 01.07.2020 | 2020_085 |
 
 # Tableau des modifications – Par article
 
@@ -262,6 +280,8 @@ Décrète:
 | Art. 4 | modifié | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Art. 5 | modifié | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Art. 8 | modifié | 31.05.2010 | 01.01.2011 | 2010_066 |
+| Art. 8a | introduit | 24.06.2020 | 01.07.2020 | 2020_085 |
+| Art. 8b | introduit | 24.06.2020 | 01.07.2020 | 2020_085 |
 | Art. 9 | modifié | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Art. 9 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 10 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |

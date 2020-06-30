@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "31.1"
 title: "Einführungsgesetz zum Strafgesetzbuch"
 lang: "de"
-version: "2018-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/31.1/versions/5152/show_as_json"
+version: "2020-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/31.1/versions/6592/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5506"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Strafgesetzbuch
 
 (EGStGB)
 
-vom 06.10.2006 (Fassung in Kraft getreten am 01.01.2018)
+vom 06.10.2006 (Fassung in Kraft getreten am 01.07.2020)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -86,6 +86,22 @@ beschliesst:
 ###### Art. 8 Durchsuchungshandlungen nach Verwaltungsstrafrecht
 
 <sup>1</sup> Der Generalstaatsanwalt ist für die Bezeichnung der Amtsperson zuständig, die gemäss Bundesgesetz über das Verwaltungsstrafrecht der Durchsuchung beiwohnt.
+
+###### Art. 8a Kantonale Stelle für Fälle häuslicher Gewalt
+
+<sup>1</sup> Die Kantonspolizei ist die für Fälle häuslicher Gewalt zuständige kantonale Stelle im Sinne von Artikel 55a Abs. 2 des Strafgesetzbuchs.
+
+<sup>2</sup> Massnahmen, die in Anwendung der strafrechtlichen Bestimmungen zum Schutz der Opfer von Gewalt, Drohungen oder Nachstellungen ergriffen werden, müssen der Kantonspolizei gemeldet werden.
+
+###### Art. 8b Lernprogramm gegen Gewalt
+
+<sup>1</sup> Der Staatsrat sorgt dafür, dass ein Lernprogramm gegen Gewalt im Sinne von Artikel 55a Abs. 2 des Strafgesetzbuchs angeboten wird.
+
+<sup>2</sup> Mit der Schaffung des Lernprogramms gegen Gewalt kann eine Organisation beauftragt werden, die auf die Begleitung von Gewalt ausübenden Personen spezialisiert und im Kanton Freiburg anerkannt ist.
+
+<sup>3</sup> Die Organisation, die für die Schaffung sorgt, erhält vom Staat nicht rückzahlbare Beiträge im Sinne des Subventionsgesetzes. Diese werden sowohl für das eigentliche Lernprogramm gegen Gewalt, wie auch zur Unterstützung der übrigen Leistungen der Organisation gewährt, sofern deren Nutzen für die Gewaltprävention erwiesen ist.
+
+<sup>4</sup> Die Übernahme der Leistungen, die im Rahmen des Lernprogramms gegen Gewalt erbracht werden, richtet sich nach den Artikeln 423 und 426 der Strafprozessordnung. Der Staatsrat erlässt einen Tarif über die Höhe der Beteiligung von Personen, die zur Teilnahme am Lernprogramm verpflichtet wurden.
 
 # 3 Widerhandlungen gegen das kantonale Recht
 
@@ -250,6 +266,8 @@ beschliesst:
 | 07.10.2016 | Art. 16 | aufgehoben | 01.01.2018 | 2016_127 |
 | 07.10.2016 | Art. 17 | aufgehoben | 01.01.2018 | 2016_127 |
 | 07.10.2016 | Art. 21 | aufgehoben | 01.01.2018 | 2016_127 |
+| 24.06.2020 | Art. 8a | eingefügt | 01.07.2020 | 2020_085 |
+| 24.06.2020 | Art. 8b | eingefügt | 01.07.2020 | 2020_085 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -262,6 +280,8 @@ beschliesst:
 | Art. 4 | geändert | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Art. 5 | geändert | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Art. 8 | geändert | 31.05.2010 | 01.01.2011 | 2010_066 |
+| Art. 8a | eingefügt | 24.06.2020 | 01.07.2020 | 2020_085 |
+| Art. 8b | eingefügt | 24.06.2020 | 01.07.2020 | 2020_085 |
 | Art. 9 | geändert | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Art. 9 | geändert | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 10 | geändert | 19.12.2014 | 01.07.2015 | 2014_103 |
