@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "390.110"
 title: "Verordnung über das Bestattungs- und Friedhofwesen"
 lang: "de"
-version: "2013-07-01"
-source: "https://www.lexfind.ch/tolv/187263/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/188888/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3128"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Friedhofordnung
 
 Verordnung über das Bestattungs- und Friedhofwesen
 (Friedhofordnung)
-Vom 18. Juni 2013 (Stand 1. Juli 2013)
+Vom 18. Juni 2013 (Stand 1. Juli 2020)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf § 31 des Gesetzes betreffend die Bestattungen vom 9. Juli 1931 1),
 beschliesst:
@@ -852,8 +852,8 @@ Die schriftliche Bewilligung kann mit zwingenden Auflagen verbunden werden.
 Wird das Grabmal nicht innert eines Jahres nach Erteilen der Bewilligung aufgestellt resp. ausge tauscht oder verlegt, erlischt die Bewilligung, sofern nicht vorgängig eine Verlängerung beantragt
 wurde.
 6
-Wird ein Grabmal ohne Bewilligung gesetzt, ausgetauscht oder verlegt, erfolgt eine Überweisung mit
-Antrag gemäss § 80 dieser Verordnung.
+Wird ein Grabmal ohne Bewilligung gesetzt, ausgetauscht oder verlegt, erfolgt die Einleitung eines
+Strafverfahrens wegen Widerhandlung gegen das Gesetz betreffend die Bestattungen. 2)
 7
 Gegen die Verfügung der Stadtgärtnerei kann innerhalb von 30 Tagen seit der Eröffnung des Verfügungsentscheids schriftlich begründet Einsprache bei der Leiterin oder dem Leiter der Stadtgärtnerei
 erhoben werden.
@@ -883,9 +883,13 @@ Aus Gründen der Religionszugehörigkeit kann die Stadtgärtnerei besondere Vors
 § 51
 1
 
+2)
+
 Material
 
 Als Werkstoffe für Grabmäler sind zugelassen: Naturstein europäischer Herkunft, Holz und Metall.
+Fassung vom 5. Mai 2020, in Kraft seit 1. Juli 2020 (KB 09.05.2020)
+
 12
 
 390.110
@@ -1365,13 +1369,9 @@ Die Stadtgärtnerei übernimmt keinerlei Haftung für Unfälle und Schäden, die
 Fahrverkehr verursacht werden.
 1
 
-§ 80
+§ 80 3)
 
 Strafbestimmungen
-
-Widerhandlungen gegen Bestimmungen dieser Verordnung werden gemäss § 46 des Kantonalen
-Übertretungsstrafgesetzes geahndet.
-1
 
 § 81
 
@@ -1386,16 +1386,18 @@ ergänzenden Reglemente und Verfügungen zu erlassen.
 Änderung anderer Erlasse
 
 Mit dem Erlass dieser Verordnung wird die Verordnung über Gebühren im Bestattungswesen vom
-14. Dezember 2004 2) wie folgt geändert: 3)
+14. Dezember 2004 4) wie folgt geändert: 5)
 1
 
 Schlussbestimmung
 Diese Verordnung ist zu publizieren; sie wird auf den 1. Juli 2013 wirksam. Auf den gleichen Zeit punkt wird die Verordnung über das Bestattungs- und Friedhofwesen (Friedhofordnung) vom 30.
 März 1999 aufgehoben.
 
-2)
 3)
+4)
+5)
 
+Aufgehoben am 5. Mai 2020, in Kraft seit 1. Juli 2020 (KB 09.05.2020)
 SG 390.500.
 Diese Änderungen werden hier nicht abgedruckt.
 
