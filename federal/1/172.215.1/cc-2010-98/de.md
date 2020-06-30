@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/98"
 title: "Organisationsverordnung vom 17. Februar 2010 für das Eidgenössische Finanzdepartement (OV-EFD)"
 short: "OV-EFD"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/98/20200101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-98-20200101-de-pdf-a.pdf"
+version: "2020-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/98/20200701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-98-20200701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ für das Eidgenössische Finanzdepartement
 172.215.1
 
 (OV-EFD)
-vom 17. Februar 2010 (Stand am 1. Januar 2020)
+vom 17. Februar 2010 (Stand am 1. Juli 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 43 Absatz 2 und 47 Absatz 2 des Regierungs- und
@@ -287,9 +287,7 @@ Delegierte oder Delegierter des Bundes für Cybersicherheit
 1 Die oder der Delegierte des Bundes für Cybersicherheit führt die Geschäftsstelle
 
 Cybersicherheit Bund. Diese ist administrativ dem Generalsekretariat zugeordnet.
-2 Die oder der Delegierte untersteht direkt dem Weisungsrecht des Departements-
-
-vorstehers oder der Departementsvorsteherin.
+2 Die oder der Delegierte untersteht direkt dem Weisungsrecht des Departementsvorstehers oder der Departementsvorsteherin.
 
 2. Abschnitt: Staatssekretariat für internationale Finanzfragen
 Art. 7
@@ -408,8 +406,8 @@ für die ständige Zahlungsbereitschaft des Bundes und sichert diesem eine
 bevorzugte Stellung am Geld- und Kapitalmarkt.
 
 2 Zur Verfolgung ihrer Ziele nimmt die EFV insbesondere die folgenden Funktionen
-
 wahr:
+
 a.
 
 Sie entwirft Sanierungs- und Sparmassnahmen, wenn sich dies zur zeitgerechten Erreichung der Haushaltziele als notwendig erweist.
@@ -496,7 +494,7 @@ b.
 
 die Eidgenössische Münzstätte (Swissmint).31
 
-4 …32
+4 ...32
 
 4. Abschnitt: Eidgenössisches Personalamt
 Art. 10
@@ -517,7 +515,7 @@ personellen Ressourcen sicher.
 
 c.33 Es fördert innerhalb der Bundesverwaltung die Gleichstellung von Frau und
 Mann.
-d.34 …
+d.34 ...
 e.35 Es stellt eine bedarfsgerechte und praxisnahe Aus- und Weiterbildung des
 Personals sicher; ausgenommen ist die Fachausbildung.
 2 Zur Verfolgung seiner Ziele nimmt das EPA insbesondere die folgenden Funk-
@@ -640,9 +638,8 @@ Fassung gemäss Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020
 
 Bundesrat und Bundesverwaltung
 
-2 Zur Verfolgung ihrer Ziele nimmt die ESTV insbesondere die folgenden Funktio-
+2 Zur Verfolgung ihrer Ziele nimmt die ESTV insbesondere die folgenden Funktionen wahr:
 
-nen wahr:
 a.
 
 Sie erarbeitet die Rechtserlasse im Bereich des Steuerrechts. Dabei trägt sie
@@ -869,13 +866,12 @@ Art. 18
 
 Besondere Bestimmungen
 
-1 …48
+1 ...48
 2 Das BIT verrechnet seinen Kunden die Leistungen und sorgt gegenüber dem EFD
 
 für Kostentransparenz.49
 3 Es erbringt Querschnittsleistungen nach den Vorgaben des IRB.
 4 Es kann seine Leistungen auch anderen Bundesstellen und gemäss den Vorgaben
-
 der Finanzhaushaltgesetzgebung auch Dritten erbringen.
 
 8. Abschnitt: Bundesamt für Bauten und Logistik
@@ -999,32 +995,30 @@ Eingefügt durch Ziff. I der V vom 17. Aug. 2011 (AS 2011 3787). Fassung gemäss
 
 Organisationsverordnung für das EFD
 
-c.
-
 172.215.1
 
-Es unterstützt den sicheren Betrieb kritischer Informationsinfrastrukturen in
-der Schweiz.
+c.54 ...
+4 Zur Verfolgung seiner Ziele nimmt das ISB insbesondere die in der Bundesinfor-
 
-4 Zur Verfolgung seiner Ziele nimmt das ISB insbesondere die in der Bundesinformatikverordnung vom 9. Dezember 201154 aufgeführten Aufgaben und Funktionen
+matikverordnung vom 9. Dezember 201155 aufgeführten Aufgaben und Funktionen
 wahr.
 
 3. Kapitel: Verwaltungseinheiten der dezentralen Bundesverwaltung
-1. Abschnitt: …
-Art. 21 und 2255
+1. Abschnitt: ...
+Art. 21 und 2256
 
 2. Abschnitt: Eidgenössische Finanzmarktaufsicht
 Art. 23
 1 Die FINMA ist die Aufsichtsbehörde des Bundes über den Finanzmarkt.
 2 Ihre Stellung, ihre Aufgaben, ihre Zuständigkeiten sowie ihre Organisation richten
 
-sich nach dem FINMAG56.
+sich nach dem FINMAG57.
 
 3. Abschnitt: Pensionskasse des Bundes PUBLICA
 Art. 24
 1 Die Pensionskasse des Bundes PUBLICA führt für die Arbeitgeber nach Artikel 4
 
-des PUBLICA-Gesetzes vom 20. Dezember 200657 die berufliche Vorsorge durch.
+des PUBLICA-Gesetzes vom 20. Dezember 200658 die berufliche Vorsorge durch.
 2 Ihre Stellung, ihre Aufgaben, ihre Zuständigkeiten sowie ihre Organisation richten
 
 sich nach dem PUBLICA-Gesetz.
@@ -1038,12 +1032,14 @@ Ziele und Funktionen
 
 des Bundes. Sie nimmt ihre Aufgaben im Rahmen der Gesetzgebung selbstständig
 und unabhängig wahr.
-
 54
 55
 56
 57
+58
 
+Aufgehoben durch Anhang Ziff. 2 der Cyberrisikenverordnung vom 27. Mai 2020, mit
+Wirkung seit 1. Juli 2020 (AS 2020 2107).
 SR 172.010.58
 Aufgehoben durch Anhang 2 Ziff. II 4 der Alkoholverordnung vom 15. Sept. 2017, mit
 Wirkung seit 1. Jan. 2018 (AS 2017 5161).
@@ -1086,27 +1082,27 @@ Art. 28
 
 Aufhebung bisherigen Rechts
 
-Die Organisationsverordnung vom 11. Dezember 200058 für das Eidgenössische
+Die Organisationsverordnung vom 11. Dezember 200059 für das Eidgenössische
 Finanzdepartement wird aufgehoben.
 Art. 29
 
 Änderung bisherigen Rechts
 
 Die Änderung bisherigen Rechts wird im Anhang geregelt.
-Art. 29a59
+Art. 29a60
 
 Übergangsbestimmungen zur Änderung vom 15. September 2017
 
 Bis zum Inkrafttreten der Artikel 27, 38, 52, 71 und 76b der Änderungen vom 30.
-September 201660 des Alkoholgesetzes vom 2. Juni 193261 (AlkG) erfüllt die EZV
+September 201661 des Alkoholgesetzes vom 2. Juni 193262 (AlkG) erfüllt die EZV
 alle Aufgaben des Alkoholrechts mit folgenden Ausnahmen:
-a.62 Bewilligungen nach Artikel 27 Absatz 2 AlkG werden von der Eidgenössischen Alkoholverwaltung (EAV) erteilt.
+a.63 Bewilligungen nach Artikel 27 Absatz 2 AlkG werden von der Eidgenössischen Alkoholverwaltung (EAV) erteilt.
 
-58
 59
 60
 61
 62
+63
 
 16
 
@@ -1133,12 +1129,12 @@ c.
 Die EAV führt den Betrieb in Schachen, Kanton Luzern, weiter und wickelt
 alle damit verbundenen Rechtsgeschäfte ab.
 
-Art. 29b63
+Art. 29b64
 
 Übergangsbestimmung zur Änderung vom 28. September 2018
 
 Bis zum Inkrafttreten der Artikel 71 und 76b der Änderungen vom 30. September
-201664 des AlkG65:
+201665 des AlkG66:
 a.
 
 erfüllt die EZV alle Aufgaben des Alkoholrechts;
@@ -1154,10 +1150,10 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. März 2010 in Kraft.
 
-63
-
 64
+
 65
+66
 
 Eingefügt durch Art. 4 der V vom 28. Sept. 2018 über die Vermögensausscheidung der
 Eidgenössischen Alkoholverwaltung zugunsten des Bundes, in Kraft seit 1. Nov. 2018
@@ -1176,9 +1172,9 @@ Anhang
 
 Änderung bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…66
+...67
 
-66
+67
 
 18
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/98"
 title: "Ordonnance du 17 février 2010 sur l'organisation du Département fédéral des finances (Org DFF)"
 short: "Org DFF"
 lang: "fr"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/98/20200101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-98-20200101-fr-pdf-a.pdf"
+version: "2020-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/98/20200701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-98-20200701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur l’organisation du Département fédéral des finances
 (Org DFF)
-du 17 février 2010 (Etat le 1er janvier 2020)
+du 17 février 2010 (Etat le 1er juillet 2020)
 
 Le Conseil fédéral suisse,
 vu les art. 43, al. 2, et 47, al. 2, de la loi fédérale du 21 mars 1997 sur l’organisation
@@ -39,7 +39,6 @@ sur le plan international, et guidée par les principes de l’efficience, de l�
 l’équité et de la proximité avec le citoyen.
 
 2 Il veille à ce que la quote-part fiscale et la quote-part de l’État soient parmi les plus
-
 basses au sein de l’Organisation de coopération et de développement économiques.
 3 Le DFF poursuit les objectifs suivants:
 
@@ -112,10 +111,10 @@ i.
 prestations de soutien: assurer la fourniture économique de prestations répétitives et standardisées en recourant à des centres de services.
 
 4 Le DFF poursuit ces objectifs en tenant compte des évolutions observées aux
-
 niveaux européen et mondial. Il défend, en collaboration notamment avec le Département fédéral des affaires étrangères (DFAE), le Département fédéral de l’économie, de la formation et de la recherche (DEFR)3 (affaires économiques extérieures),
 la Banque nationale suisse (BNS) et l’Autorité fédérale de surveillance des marchés
 financiers (FINMA), les intérêts de la Suisse en ce qui concerne les affaires financières, fiscales et monétaires internationales.
+
 Art. 2
 
 Principes régissant les activités du département
@@ -165,13 +164,11 @@ Compétences particulières
 
 du 22 juin 2007 sur la surveillance des marchés financiers (LFINMA)4 et des lois sur
 les marchés financiers visées à l’art. 1 LFINMA (art. 50, al. 1, LFINMA).
-2 Il exécute, dans son domaine de compétence, la loi du 14 mars 1958 sur la respon-
-
-sabilité5.
+2 Il exécute, dans son domaine de compétence, la loi du 14 mars 1958 sur la responsabilité5.
 3 Il instruit les recours dirigés contre les décisions du Département fédéral de justice
-
 et police qui ne se fondent pas sur le droit du personnel de la Confédération (art. 75,
 al. 2 de la loi du 20 déc. 1968 sur la procédure administrative6).
+
 Art. 4
 
 Dispositions communes à l’ensemble des unités administratives
@@ -479,7 +476,6 @@ elle gère le Centre de services en matière de finances du DFF;
 e.31 elle donne l’approbation du DFF nécessaire à la conclusion des contrats
 d’assurance.
 2 L’AFF définit les modalités de la gestion budgétaire, de la comptabilité et des
-
 paiements de l’administration fédérale. Elle édicte les directives requises en la
 matière.
 3 Les unités suivantes sont subordonnées à l’AFF:
@@ -517,7 +513,7 @@ b.
 
 la Monnaie fédérale (Swissmint).32
 
-4 …33
+4 ...33
 
 Section 4
 
@@ -541,7 +537,7 @@ humaines;
 
 c.34 il encourage au sein de l’administration fédérale l’égalité entre hommes et
 femmes;
-d.35 …
+d.35 ...
 e.36 il assure une formation et un perfectionnement du personnel adaptés aux besoins et axés sur la pratique, à l’exception de la formation spécialisée.
 2 Dans ce cadre, l’OFPER exerce en particulier les fonctions suivantes:
 
@@ -902,9 +898,8 @@ Art. 18
 
 Dispositions particulières
 
-1 …49
+1 ...49
 2 L’OFIT facture ses services à ses clients et veille à garantir la transparence des
-
 coûts vis-à-vis du DFF.50
 3 Il fournit des prestations interdépartementales conformément aux directives du CI.
 4 Il peut également proposer ses prestations à d’autres services fédéraux, ainsi qu’à
@@ -1042,23 +1037,18 @@ Organisation du DFF. O
 172.215.1
 
 toute la Suisse, une administration efficace, proche des citoyens et des milieux économiques;
-c.
-
-favoriser l’exploitation sûre d’infrastructures informatiques importantes en
-Suisse.
-
+c.55 ...
 4 Dans la poursuite de ses objectifs, l’UPIC assume en particulier les tâches et les
-
 fonctions énumérées dans l’ordonnance du 9 décembre 2011 sur l’informatique dans
-l’administration fédérale55.
+l’administration fédérale56.
 
 Chapitre 3
 Section 1
 
 Unités de l’administration fédérale décentralisée
-…
+...
 
-Art. 21 et 2256
+Art. 21 et 2257
 
 Section 2
 
@@ -1071,7 +1061,7 @@ marchés financiers.
 2 Son
 
 rôle, ses tâches, ses compétences et son organisation sont régis par la
-FINMA57.
+FINMA58.
 
 Section 3
 
@@ -1080,16 +1070,18 @@ Caisse fédérale de pensions PUBLICA
 Art. 24
 1 La Caisse fédérale de pensions PUBLICA gère la prévoyance sociale des em-
 
-ployeurs visés à l’art. 4 de la loi du 20 décembre 2006 relative à PUBLICA58;
+ployeurs visés à l’art. 4 de la loi du 20 décembre 2006 relative à PUBLICA59;
 2 Son rôle, ses tâches, ses compétences et son organisation sont régis par la loi
-
 relative à PUBLICA.
 
 55
 56
 57
 58
+59
 
+Abrogée par l’annexe ch. 2 de l’O du 27 mai 2020 sur les cyberrisques, avec effet au
+1er juil. 2020 (RO 2020 2107).
 RS 172.010.58
 Abrogés par l’annexe 2 ch. II 4 de l’O du 15 sept. 2017 sur l’alcool, avec effet au 1er janv.
 2018 (RO 2017 5161).
@@ -1126,9 +1118,9 @@ le Parlement, dans l’exercice de sa haute surveillance de l’administration e
 de la justice fédérales.
 
 3 En examinant la gestion financière à chaque phase de l’exécution du budget, le
-
 CDF s’assure, dans le domaine qui lui est attribué par la loi, que cette gestion répond
 aux critères de la régularité, de la légalité et de l’efficience.
+
 Art. 26
 
 Avis à l’intention du Conseil fédéral
@@ -1150,14 +1142,14 @@ Art. 28
 Abrogation du droit en vigueur
 
 L’ordonnance du 11 décembre 2000 sur l’organisation du Département fédéral des
-finances59 est abrogée.
+finances60 est abrogée.
 Art. 29
 
 Modification du droit en vigueur
 
 La modification du droit en vigueur est réglée en annexe.
 
-59
+60
 
 16
 
@@ -1166,7 +1158,7 @@ La modification du droit en vigueur est réglée en annexe.
 
 Organisation du DFF. O
 
-Art. 29a60
+Art. 29a61
 
 172.215.1
 
@@ -1174,10 +1166,10 @@ Dispositions transitoires relatives à la modification
 du 15 septembre 2017
 
 Jusqu’à l’entrée en vigueur des art. 27, 38, 52, 71 et 76b de la modification du
-30 septembre 201661 de la loi fédérale du 2 juin 1932 sur l’alcool (LAlc)62, l’AFD
+30 septembre 201662 de la loi fédérale du 2 juin 1932 sur l’alcool (LAlc)63, l’AFD
 assume toutes les tâches découlant de la législation sur l’alcool, sous réserve des
 exceptions suivantes:
-a.63 la Régie fédérale des alcools (RFA) octroie les autorisations visées à
+a.64 la Régie fédérale des alcools (RFA) octroie les autorisations visées à
 l’art. 27, al. 2, LAlc.
 b.
 
@@ -1188,13 +1180,13 @@ c.
 la RFA continue de gérer l’exploitation de Schachen, située dans le canton
 de Lucerne, et conclut les actes juridiques correspondants.
 
-Art. 29b64
+Art. 29b65
 
 Dispositions transitoires relatives à la modification du
 28 septembre 2018
 
 Jusqu’à l’entrée en vigueur des art. 71 et 76b de la modification du 30 septembre
-201665 de la LAlc66:
+201666 de la LAlc67:
 a.
 
 l’AFD assume toutes les tâches découlant de la législation sur l’alcool;
@@ -1210,13 +1202,13 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mars 2010.
 
-60
 61
 62
 63
 64
 65
 66
+67
 
 Introduit par l’annexe 2 ch. II 4 de l’O du 15 sept. 2017 sur l’alcool, en vigueur depuis le
 1er janv. 2018 (RO 2017 5161).
@@ -1239,9 +1231,9 @@ Annexe
 (art. 29)
 
 Modification du droit en vigueur
-…67
+...68
 
-67
+68
 
 18
 
