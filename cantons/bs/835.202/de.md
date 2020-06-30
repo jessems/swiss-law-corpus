@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "835.202"
 title: "Verordnung zur Ausrichtung von Unterstützungsleistungen im Kultursektor zur Abfederung der wirtschaftlichen Auswirkungen des Coronavirus"
 lang: "de"
-version: "2020-04-09"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/835.202/versions/4865/show_as_json"
+version: "2020-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/835.202/versions/4977/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32470"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung zur Ausrichtung von Unterstützungsleistungen im Kultursektor zur Abf
 
 (COVID-19-Verordnung Unterstützung Kultursektor)
 
-Vom 8. April 2020 (Stand 9. April 2020)
+Vom 8. April 2020 (Stand 1. Juli 2020)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -31,7 +31,7 @@ beschliesst:
 
 <sup>1</sup> Soweit die COVID-Verordnung Kultur eine ergänzende Finanzierung durch den Kanton vorsieht, erfolgt diese gestützt auf § 4 des Gesetzes betreffend den Fonds zur Bekämpfung der Arbeitslosigkeit vom 6. Dezember 1995.
 
-<sup>2</sup> Die ergänzende Finanzierung über den Fonds zur Bekämpfung der Arbeitslosigkeit ist auf 10 Mio. Franken begrenzt.
+<sup>2</sup> Die ergänzende Finanzierung über den Fonds zur Bekämpfung der Arbeitslosigkeit ist auf 15 Mio. Franken begrenzt. \*
 
 ###### § 3 Abgrenzungen
 
@@ -60,12 +60,14 @@ KB 11.04.2020
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 08.04.2020 | 09.04.2020 | Erlass | Erstfassung | KB 11.04.2020 |
+| 30.06.2020 | 01.07.2020 | § 2 Abs. 2 | geändert | KB 04.07.2020 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 08.04.2020 | 09.04.2020 | Erstfassung | KB 11.04.2020 |
+| § 2 Abs. 2 | 30.06.2020 | 01.07.2020 | geändert | KB 04.07.2020 |
 
 [^1]: SR 442.15
 [^2]: SG 835.200
