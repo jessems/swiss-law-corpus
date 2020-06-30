@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "152.11"
 title: "Vollzugsverordnung zum Gesetz über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/181304/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/188946/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32138"
 format: "pdf"
 ---
@@ -48,7 +48,7 @@ Die Finanzdirektion erfüllt die Aufgaben auf dem Gebiete des Finanzhaushaltes, 
 Die Baudirektion erfüllt die Aufgaben auf dem Gebiet der Mobilität, des
 Gefahrenmanagements, des Hochbaus und der Liegenschaftsverwaltung, der Raumplanung einschliesslich Natur- und Landschaftsschutz sowie der amtlichen Vermessung.
 
-Stand: 15. Januar 2020
+Stand: 1. Juli 2020
 
 1
 
@@ -143,25 +143,26 @@ von der Staatskanzlei dem Regierungsrat zur direkten Erledigung zuzuleiten; sie 
 
 § 13
 
-Instruktion der Beschwerdeentscheide
+Instruktion der Beschwerdeentscheide14
 
-1 Beschwerdeentscheide des Regierungsrates gegen die Verfügung einer Amtsstelle werden unter Beizug des Rechtsdienstes von der vorgesetzten Direktion instruiert.
-2 Richtet sich die Beschwerde gegen eine Verfügung einer Direktion oder einer Gemeindebehörde, wird der Beschwerdeentscheid unter Beizug des Rechtsdienstes von der Justizdirektion instruiert.
-
-Stand: 15. Januar 2020
-
-3
-
-152.11
+Beschwerdeentscheide des Regierungsrates werden unter Beizug des
+Rechtsdienstes durch die Justiz- und Sicherheitsdirektion instruiert.
 § 14
-
-Regierungsratsverordnung
 
 Direktionsanträge
 1. Form
 
 1 Direktionsanträge sind bis spätestens Freitag, 08.00 Uhr, schriftlich bei
 der Staatskanzlei einzureichen; sie sind in jener Form (Sachverhalt, Erwägungen, Beschluss, Rechtsmittelbelehrung, Verteiler) abzufassen, in
+
+Stand: 1. Juli 2020
+
+3
+
+152.11
+
+Regierungsratsverordnung
+
 welcher sie nach der Beschlussfassung durch den Regierungsrat ausgefertigt werden.
 2 Anträge, die nicht bis zu diesem Zeitpunkt eingereicht sind, werden
 ausnahmsweise nur mit Zustimmung des Landammanns behandelt.
@@ -200,20 +201,20 @@ oder zum Mitbericht zu verlangen. In diesem Fall wird die Behandlung
 unterbrochen, und das Geschäft wird erst weiterbehandelt, wenn der Mitbericht dem Regierungsrat vorliegt.
 2
 
-4
-
 Mitberichte sind schriftlich abzufassen und den Akten beizulegen.
-
-Regierungsratsverordnung
-
-152.11
 
 3 Sie sind in der Regel innerhalb eines Monats bei der federführenden
 Direktion einzureichen und können auf einem Formular abgefasst werden; die mitberichtende Direktion kann aber auch durch ihre Unterschrift
 bekunden, dass sie mit dem vorliegenden Antrag einverstanden ist.
 4 Mitberichte sind bis nach der Beschlussfassung durch den Regierungsrat weder Dritten noch der Öffentlichkeit zugänglich.
 
+4
+
+Regierungsratsverordnung
+
 § 19
+
+152.11
 
 Gesetzgebungsverfahren
 1. allgemein
@@ -245,27 +246,20 @@ Beratung
 1. Reihenfolge
 
 1 Der Regierungsrat behandelt die ordnungsgemäss aufgelegten Geschäfte in folgender Reihenfolge:
+1. Protokoll;
+2. Bekanntgabe der Überweisungen;
+3. Routinegeschäfte;
+4. Landratsgeschäfte;
+5. allgemeine Regierungsgeschäfte;
+6. Direktionsanträge.
 
-Stand: 15. Januar 2020
+Stand: 1. Juli 2020
 
 5
 
 152.11
-1.
-2.
-3.
-4.
-5.
-6.
 
 Regierungsratsverordnung
-
-Protokoll;
-Bekanntgabe der Überweisungen;
-Routinegeschäfte;
-Landratsgeschäfte;
-allgemeine Regierungsgeschäfte;
-Direktionsanträge.
 
 2 Bei der Behandlung der Direktionsanträge sorgt der Landammann in
 der Reihenfolge für einen regelmässigen Wechsel.
@@ -305,13 +299,6 @@ Der Regierungsrat fasst alle Beschlüsse in offener Abstimmung.
 
 1 Der Regierungsrat kann auf einen Beschluss zurückkommen, wenn
 dieser noch nicht zugestellt ist und mindestens drei Mitglieder dem Rückkommensantrag zustimmen.
-
-6
-
-Regierungsratsverordnung
-
-152.11
-
 2 Vorbehalten bleibt Art. 65 des Verwaltungsrechtspflegegesetzes
 (VRG)4.13
 
@@ -321,6 +308,13 @@ Regierungsratsverordnung
 
 1 Jedes Mitglied ist berechtigt, zuhanden des Protokolls eine persönliche Erklärung abzugeben, wieso es einem Beschluss nicht zustimmen
 kann.
+
+6
+
+Regierungsratsverordnung
+
+152.11
+
 2 Die Erklärung muss eine kurzgefasste Begründung enthalten und ist
 unter der mit dem Buchstaben a) ergänzten Geschäftsnummer des
 Hauptbeschlusses als selbständiger Beschluss zu protokollieren.
@@ -344,20 +338,9 @@ Mitglieder, mindestens aber von vier Mitgliedern.
 Wahlen
 Ausschüsse und Kommissionen
 
-Der Regierungsrat wählt für die durch ihn zu bestimmenden Ausschüsse und Kommissionen die Mitglieder, das Präsidium und das Sekretariat.
-1
-
+1 Der Regierungsrat wählt für die durch ihn zu bestimmenden Ausschüsse und Kommissionen die Mitglieder, das Präsidium und das Sekretariat.
 2 Bei Erneuerungswahlen sind die vorgeschlagenen Mitglieder in der
 Reihenfolge ihres Wahlalters und bei gleichem Wahlalter in alphabetischer Reihenfolge zur Wahl zu bringen; die Ersatzwahl für ausgeschiedene Mitglieder ist anschliessend vorzunehmen.
-
-Stand: 15. Januar 2020
-
-7
-
-152.11
-
-Regierungsratsverordnung
-
 3 Werden nicht mehr Kandidatinnen und Kandidaten vorgeschlagen als
 Mitglieder zu wählen sind, erfolgt die Wahl gemeinsam.
 
@@ -367,6 +350,15 @@ Zeitpunkt
 
 1 Die Wahlen sind in der Regel an der konstituierenden Sitzung vorzunehmen; die bisher gewählten Ausschüsse und Kommissionen bleiben
 bis zu diesem Zeitpunkt im Amt.
+
+Stand: 1. Juli 2020
+
+7
+
+152.11
+
+Regierungsratsverordnung
+
 2 Während der Amtsdauer ausscheidende Personen werden für den
 Rest der Amtsdauer ersetzt.
 
@@ -394,8 +386,6 @@ der Sitzung festzuhalten.
 
 § 33
 
-8
-
 2. Genehmigung
 
 1
@@ -406,18 +396,23 @@ Das Protokoll ist allen Mitgliedern zuzustellen.
 
 Die Genehmigung des Protokolls erfolgt an der nächsten Sitzung.
 
-Regierungsratsverordnung
-
 § 34
-
-152.11
 
 Unterzeichnung
 
-1 Erlasse mit allgemeinverbindlichen Vorschriften sowie Schreiben an
+Erlasse mit allgemeinverbindlichen Vorschriften sowie Schreiben an
 eidgenössische und ausserkantonale Behörden werden vom Landammann und von der Landschreiberin oder dem Landschreiber unterzeichnet.
+1
+
 2 Verträge werden vom Landammann und von der Landschreiberin oder
 dem Landschreiber unterzeichnet, sofern der Regierungsrat für die Vertragsunterzeichnung nicht besondere Vollmachten erteilt.
+
+8
+
+Regierungsratsverordnung
+
+152.11
+
 3 Protokollauszüge und übrige Schreiben werden von der Landschreiberin oder dem Landschreiber unterzeichnet; Faksimileunterschrift ist zulässig.
 
 II.
@@ -451,14 +446,6 @@ allfälliger weiterer Drucksachen;
 
 1.
 
-Stand: 15. Januar 2020
-
-9
-
-152.11
-
-Regierungsratsverordnung
-
 Das Geschäftsreglement5 des Landrates bestimmt die Aufgaben der
 Staatskanzlei für den Landrat.
 2
@@ -467,22 +454,35 @@ Staatskanzlei für den Landrat.
 
 Rechtsdienst
 
-1 Der Staatskanzlei ist der Rechtsdienst angegliedert, dessen Vorsteherin
+Der Staatskanzlei ist der Rechtsdienst angegliedert, dessen Vorsteherin
 oder Vorsteher ständiger Rechtskonsulent des Regierungsrates ist.
+1
 
-Der Rechtsdienst:
-wirkt bei der Rechtsetzung durch die Ausarbeitung, Überarbeitung
-und Überprüfung von Erlassen mit;
-2. begutachtet Rechtsfragen des Regierungsrates und des Landrates;
-3. unterstützt die Direktionen bei der Beschwerdeinstruktion und berät
-sie in Rechtsfragen, die diese nicht selbständig erledigen oder beantworten können;
-4. vertritt den Kanton in Rechtsstreitigkeiten.
 2
 
 1.
 
+Der Rechtsdienst:
+wirkt bei der Rechtsetzung durch die Ausarbeitung, Überarbeitung
+und Überprüfung von Erlassen mit;
+
+Stand: 1. Juli 2020
+
+9
+
+152.11
+2.
+3.
+
+4.
 § 38
 
+Regierungsratsverordnung
+
+begutachtet Rechtsfragen des Regierungsrates und des Landrates;
+unterstützt die Direktionen bei der Beschwerdeinstruktion und berät
+sie in Rechtsfragen, die diese nicht selbständig erledigen oder beantworten können;
+vertritt den Kanton in Rechtsstreitigkeiten.
 Staatsarchiv
 
 1 Der Staatskanzlei ist das Staatsarchiv angegliedert, das von der
@@ -492,11 +492,9 @@ Die Aufgaben des Staatsarchivs sind im Archivierungsgesetz6 umschrieben.9
 2
 
 III.
-
-DIREKTIONEN
-
 § 39
 
+DIREKTIONEN
 Gliederung
 
 Die Gliederung der einzelnen Direktionen in Ämter wird vom Regierungsrat im Anhang gemäss Organigramm bestimmt; die Ämter können durch
@@ -506,6 +504,15 @@ die Direktionsvorsteherin oder den Direktionsvorsteher in weitere Abteilungen ge
 Aufgaben
 
 1 Die Direktionsvorsteherin oder der Direktionsvorsteher führt die Direktion und trägt dafür die politische Verantwortung.
+
+Die Direktionsvorsteherin oder der Direktionsvorsteher:
+leitet die Direktion, gibt die Ziele vor und setzt die Prioritäten;
+überträgt, soweit erforderlich, die unmittelbare Erfüllung der Aufgaben der Direktion auf die unterstellten Amtsstellen sowie Mitarbeiterinnen und Mitarbeiter;
+3. informiert den Regierungsrat rechtzeitig über alle wichtigen Vorgänge aus dem Bereich der Direktion und bereitet die dem Regierungsrat zustehenden Entscheide vor;
+4. legt im Rahmen der Gesetzgebung die nähere Organisation der Direktion fest, insbesondere die Wahlkompetenzen auf allen Stufen für
+die Mitarbeiterinnen und Mitarbeiter;
+5. trifft die Entscheide der Direktion;
+6. beurteilt die Leistungen und überwacht die Zielerreichung der unterstellten Ämter sowie zugewiesenen Anstalten.
 2
 
 1.
@@ -513,26 +520,9 @@ Aufgaben
 
 10
 
-Die Direktionsvorsteherin oder der Direktionsvorsteher:
-leitet die Direktion, gibt die Ziele vor und setzt die Prioritäten;
-überträgt, soweit erforderlich, die unmittelbare Erfüllung der Aufgaben der Direktion auf die unterstellten Amtsstellen sowie Mitarbeiterinnen und Mitarbeiter;
-
 Regierungsratsverordnung
 
-3.
-
 152.11
-
-informiert den Regierungsrat rechtzeitig über alle wichtigen Vorgänge aus dem Bereich der Direktion und bereitet die dem Regierungsrat zustehenden Entscheide vor;
-legt im Rahmen der Gesetzgebung die nähere Organisation der Direktion fest, insbesondere die Wahlkompetenzen auf allen Stufen für
-die Mitarbeiterinnen und Mitarbeiter;
-trifft die Entscheide der Direktion;
-beurteilt die Leistungen und überwacht die Zielerreichung der unterstellten Ämter sowie zugewiesenen Anstalten.
-
-4.
-
-5.
-6.
 
 3 Die Direktionsvorsteherin oder der Direktionsvorsteher verfügt innerhalb der Direktion grundsätzlich über uneingeschränkte Weisungs- und
 Kontrollrechte.
@@ -541,8 +531,7 @@ Kontrollrechte.
 
 Delegation
 
-Die Direktionsvorsteherin oder der Direktionsvorsteher kann die Direktionssekretärin oder den Direktionssekretär beziehungsweise die Amtsvorsteherinnen oder Amtsvorsteher ermächtigen, bestimmte Geschäfte
-in ihrem oder seinem Namen und Auftrag zu unterzeichnen.
+Die Direktionsvorsteherin oder der Direktionsvorsteher kann die Direktionssekretärin oder den Direktionssekretär beziehungsweise die Amtsvorsteherinnen oder Amtsvorsteher ermächtigen, bestimmte Geschäfte in ihrem oder seinem Namen und Auftrag zu unterzeichnen.
 § 42
 
 Direktionssekretariat
@@ -566,15 +555,6 @@ Koordinationsorgane
 1 Die Direktionssekretärenkonferenz nimmt unter der Leitung der Landschreiberin oder des Landschreibers Koordinationsaufgaben wahr; der
 Regierungsrat kann ihr besondere Aufgaben übertragen.
 2 Der Regierungsrat kann weitere ständige Stabs- und Koordinationsorgane als institutionalisierte Konferenzen einsetzen.
-
-Stand: 15. Januar 2020
-
-11
-
-152.11
-
-Regierungsratsverordnung
-
 3 Er kann zur Bearbeitung wichtiger direktionsübergreifender Aufgaben,
 die zeitlich befristet sind, Projektorganisationen bilden.
 
@@ -585,6 +565,15 @@ die zeitlich befristet sind, Projektorganisationen bilden.
 1 Die Amtsvorsteherinnen und Amtsvorsteher sind gegenüber ihren Vorgesetzten für die Führung der ihnen unterstellten Abteilungen sowie für
 die Erfüllung der ihnen übertragenen Aufgaben verantwortlich.
 2 Der Amtsleitung stehen jene Kompetenzen zu, die für eine rechtmässige, zweckmässige und rationelle Aufgabenerfüllung notwendig und
+
+Stand: 1. Juli 2020
+
+11
+
+152.11
+
+Regierungsratsverordnung
+
 nicht ausdrücklich einer andern Instanz vorbehalten sind; vorbehalten
 bleiben ferner abweichende Bestimmungen der Gesetzgebung.
 3 Die Amtsvorsteherinnen und Amtsvorsteher legen die Organisation
@@ -609,8 +598,10 @@ erlassen.
 
 Interne Kompetenzverteilung
 
-1 Die Vorsteherinnen und Vorsteher der Direktionen und Ämter ordnen
+Die Vorsteherinnen und Vorsteher der Direktionen und Ämter ordnen
 die interne Kompetenzverteilung.
+1
+
 2 Die Direktionsvorsteherinnen und Direktionsvorsteher legen für die
 ihnen unterstellten Mitarbeiterinnen und Mitarbeiter die Zielvorgaben fest
 und umschreiben in Pflichtenheften den Aufgabenbereich, die Kompetenzen und den Verantwortungsbereich.
@@ -622,13 +613,6 @@ Amtsverkehr
 1 Die Direktionsvorsteherin oder der Direktionsvorsteher verkehrt in bezug auf ihren oder seinen Zuständigkeitsbereich unmittelbar mit andern
 kantonalen sowie kommunalen und eidgenössischen Behörden und
 Amtsstellen und mit Privaten.
-
-12
-
-Regierungsratsverordnung
-
-152.11
-
 2 Das Gleiche gilt auch für die Vorsteherinnen oder Vorsteher der Ämter,
 doch sind sie zu einem direkten Verkehr mit eidgenössischen Instanzen
 nur berechtigt, wenn dies in der Gesetzgebung oder im Pflichtenheft ausdrücklich geregelt oder durch den Direktionsvorsteher im Einzelfall bewilligt wird.
@@ -639,6 +623,13 @@ Finanzkompetenzen
 
 1 Die Direktionen verfügen über die ihnen im Voranschlag oder durch
 besondere Beschlüsse des Landrates eingeräumten Kredite, sofern der
+
+12
+
+Regierungsratsverordnung
+
+152.11
+
 Betrag und die Empfangsberechtigten bestimmt bezeichnet sind (Besoldungen, Entschädigungen, Beiträge an bestimmte Körperschaften, Zinsen, Amortisationen usw.).
 2 Sind der Betrag und die Empfangsberechtigten nicht bestimmt bezeichnet (Anschaffungen aller Art, allgemeine Beiträge und Subventionen
 usw.), haben die Direktionen den Entscheid des Regierungsrates einzuholen, sofern die einzelne Ausgabe einen vom Regierungsrat in einem
@@ -664,29 +655,25 @@ Sekretärin oder vom Sekretär unterzeichnet;
 der Vorsteher und ihre Stellvertreterin oder sein Stellvertreter;
 4.7 für bestimmte Sachgebiete einer Direktion die Sachbearbeiterinnen
 oder Sachbearbeiter, sofern ihnen durch die Gesetzgebung oder
+durch Beschluss des Regierungsrates hierfür die Unterschriftsberechtigung eingeräumt wird;
+5.7 für bestimmte Sachgebiete eines Amtes die Sachbearbeiterinnen oder Sachbearbeiter, sofern ihnen durch die Gesetzgebung oder
+durch Beschluss der Direktion hierfür die Unterschriftsberechtigung
+eingeräumt wird.
 2
 
 1.
 
-Stand: 15. Januar 2020
+3 Der Regierungsrat kann für bestimmte Dienststellen und Sachgebiete
+Kollektivzeichnung vorschreiben.
+
+Stand: 1. Juli 2020
 
 13
 
 152.11
-
-5.7
+§ 50
 
 Regierungsratsverordnung
-
-durch Beschluss des Regierungsrates hierfür die Unterschriftsberechtigung eingeräumt wird;
-für bestimmte Sachgebiete eines Amtes die Sachbearbeiterinnen oder Sachbearbeiter, sofern ihnen durch die Gesetzgebung oder
-durch Beschluss der Direktion hierfür die Unterschriftsberechtigung
-eingeräumt wird.
-
-3 Der Regierungsrat kann für bestimmte Dienststellen und Sachgebiete
-Kollektivzeichnung vorschreiben.
-
-§ 50
 
 2. Zahlungsverkehr12
 a) Grundsatz
@@ -709,6 +696,13 @@ entsprechenden Konto berechtigt, zu zweit:
 2. weitere Personen zur Kollektivzeichnung zu bevollmächtigten.
 4 Der Regierungsrat kann Fachbereiche festlegen, in denen die zuständigen Stellen eigenständig Post- oder Bankkonten eröffnen können.
 
+§ 50b
+
+Beschwerdeentscheide14
+
+Die Direktionen erlassen ihre Beschwerdeentscheide unter Beizug des
+Rechtsdienstes.
+
 IV.
 
 SCHLUSSBESTIMMUNG
@@ -719,6 +713,16 @@ Rechtskraft
 
 Diese Verordnung tritt rückwirkend auf den 1. Juli 1998 in Kraft; sie ist im
 Amtsblatt zu veröffentlichen und in die Gesetzessammlung aufzunehmen.
+______________________
+1
+
+A 1998, 1335, 1371
+NG 152.1
+NG 151.1
+4
+NG 265.1
+2
+3
 
 14
 
@@ -726,20 +730,10 @@ Regierungsratsverordnung
 
 152.11
 
-______________________
-1
-
-A 1998, 1335, 1371
-NG 152.1
-3
-NG 151.1
-4
-NG 265.1
 5
+
 NG 151.11
-6
 NG 323.1
-7
 Fassung gemäss Regierungsratsbeschluss vom 30. Oktober 2001, A 2001, 1521; in
 Kraft seit 1. Januar 2002
 8
@@ -760,8 +754,12 @@ seit 1. Oktober 2016
 13
 Fassung gemäss Regierungsratsbeschluss vom 10. Dezember 2019, A 2019, 2233; in
 Kraft seit 1. Januar 2020
-2
+14
+Fassung gemäss Regierungsratsbeschluss vom 2. Juni 2020, A 2020, 1279; in Kraft seit
+1. Juli 2020
+6
+7
 
-Stand: 15. Januar 2020
+Stand: 1. Juli 2020
 
 15
