@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "952.11"
 title: "Reglement über die öffentlichen Gaststätten"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/26708/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/189228/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5812"
 format: "pdf"
 ---
 
 952.11
 Reglement über die öffentlichen Gaststätten (ÖGR)
-vom 16.11.1992 (Fassung in Kraft getreten am 01.01.2017)
+vom 16.11.1992 (Fassung in Kraft getreten am 01.07.2020)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 24. September 1991 über die öffentlichen Gaststätten und den Tanz (GTG);
@@ -55,16 +55,15 @@ Vergleich zum Verkauf dieser Produkte zum Mitnehmen eine untergeordnete Rolle sp
 Die Art des Betriebes und die damit verbundenen Rechte werden im Patent
 festgelegt.
 Art. 3a
-Diskothek oder Kabarett (Patent D)
-1
-Zu einer Diskothek oder einem Kabarett gehört ein Raum mit mindestens
-sechzig Sitzplätzen und einer Tanzfläche. Deren Ausmass muss der Grösse
-des Raumes angepasst sein, aber mindestens 25 m² betragen.
+
+…
+
 Art. 3b
-Nachtrestaurant (Patent F)
+Betrieb mit durchgehender Restauration (Patent F)
 1
-Das Nachtrestaurant ist ein Betrieb mit Alkohol, der besonderen, von Fall
-zu Fall gestellten Anforderungen namentlich an den Standort, das Aufnahmevermögen und den Ruf des Betriebsführers erfüllen muss.
+Ein Betrieb mit durchgehender Restauration muss Leistungen in Form von
+Speisen und Getränken sowohl für den Konsum vor Ort als auch mit einem
+Konzept für den Verkauf zum Mitnehmen anbieten.
 Art. 3c
 
 Betrieb, der einem Lebensmittelgeschäft angegliedert ist (Patent G)
@@ -82,13 +81,6 @@ Fahrende Küche (Patent V)
 1
 Fahrzeuge oder Anhänger, ab denen zubereitete oder weiterverarbeitete
 Speisen zum Mitnehmen verkauft werden, dürfen über kein zusätzliches Mobiliar für den Konsum vor Ort verfügen.
-
-2
-
-952.11
-
-Öffentliche Gaststätten – R
-
 2
 2.1
 
@@ -101,7 +93,15 @@ Patentgesuch für einen neuen Betrieb
 Das Patentgesuch für eine neue öffentliche Gaststätte ist schriftlich an das
 Amt für Gewerbepolizei (das Amt) zu richten; folgende Unterlagen und Auskünfte sind beizulegen:
 a) ein Plan, auf dem der Standort des geplanten Betriebes festgestellt werden kann, mit Angabe der Artikelnummer im Grundbuch;
-b) Baupläne, die vorgängig vom Amt für Lebensmittelsicherheit und Veterinärwesen visiert werden, mit einer Beschreibung aller der Öffentlichkeit zugänglichen Räumlichkeiten, einschliesslich der Terrassen und
+2
+
+952.11
+
+Öffentliche Gaststätten – R
+
+b)
+
+Baupläne, die vorgängig vom Amt für Lebensmittelsicherheit und Veterinärwesen visiert werden, mit einer Beschreibung aller der Öffentlichkeit zugänglichen Räumlichkeiten, einschliesslich der Terrassen und
 der sanitären Installationen, sowie der Standorte der Ausgänge, der Hinweisschilder und der Feuerlöscher;
 c) der Name des Betriebes;
 d) ein Auszug aus dem Grundbuch oder aus dem Kaufvertrag, der bescheinigt, dass der Gesuchsteller Eigentümer ist, oder die schriftliche Zustimmung des Eigentümers;
@@ -122,13 +122,7 @@ l)
 in den gesetzlich vorgeschriebenen Fällen ein Fähigkeitsausweis für
 Betriebsführer öffentlicher Gaststätten, ein gleichwertiges Dokument
 oder gegebenenfalls eine Bescheinigung über die Art und Dauer der Tätigkeit, die über die erworbene berufliche Erfahrung Auskunft gibt.
-
-3
-
-952.11
-
-Öffentliche Gaststätten – R
-
+2
 Die ausländischen Gesuchsteller müssen anstelle der in Absatz 1 Bst. e, g, i
 und l aufgezählten Unterlagen die durch die zuständige Behörde ihres Heimatstaates ausgestellten, als gleichwertig anerkannten Dokumente oder notwendigen Bescheinigungen einreichen.
 3
@@ -138,7 +132,13 @@ Ist die in Absatz 1 Bst. l aufgeführte berufliche Voraussetzung nicht von
 vornherein erfüllt, so muss der Gesuchsteller die obligatorische Ausbildung
 im Rahmen des nächsten Kurses, der nach der Erteilung des Patentes durchgeführt wird, nachholen. Wird der Gesuchsteller zum Kurs zugelassen und
 liegt eine entsprechende Bestätigung vor, so wird ihm ein provisorisches Patent erteilt, das höchstens zwölf Monate lang gültig ist.
-5
+
+3
+
+952.11
+
+Öffentliche Gaststätten – R
+
 Wird das Patent gemäss Artikel 26 des Gesetzes im Auftrag einer juristischen Person einem verantwortlichen Betriebsleiter erteilt, so sind dem Patentgesuch folgende Dokumente und Auskünfte beizulegen:
 a) ein Handelsregisterauszug;
 b) ein Auszug des Betreibungsamtes und des Konkursamtes des Sitzes
@@ -146,7 +146,7 @@ oder der Sitze der juristischen Person für die letzten fünf Jahre;
 c) anstelle der Nachweise gemäss Absatz 1 Bst. d ein Auszug aus dem
 Grundbuch oder aus dem Kaufvertrag, der bescheinigt, dass die juristische Person Eigentümerin ist, oder die schriftliche Zustimmung des
 Eigentümers.
-2
+5
 
 Art. 5
 Patentgesuch für einen im Umbau befindlichen Betrieb
@@ -166,16 +166,17 @@ Das Patentgesuch für eine zeitweilige Veranstaltung ist schriftlich an den
 Oberamtmann zu richten; folgende Auskünfte sind beizulegen:
 a) der genaue Standort und das Aufnahmevermögen der Veranstaltung;
 b) die Art, das Datum und die Dauer der Veranstaltung;
+c) der Name und die Adresse der verantwortlichen Person.
+2
+Wenn die Umstände es rechtfertigen, kann der Oberamtmann zusätzliche
+Auskünfte oder Dokumente anfordern; er kann insbesondere die Ausarbeitung eines Betriebskonzepts verlangen, das die Bereiche Gesundheit, Sicherheit, Lebensmittelsicherheit, Transport und Jugendschutz abdeckt.
+
 4
 
 952.11
 
 Öffentliche Gaststätten – R
 
-c) der Name und die Adresse der verantwortlichen Person.
-2
-Wenn die Umstände es rechtfertigen, kann der Oberamtmann zusätzliche
-Auskünfte oder Dokumente anfordern; er kann insbesondere die Ausarbeitung eines Betriebskonzepts verlangen, das die Bereiche Gesundheit, Sicherheit, Lebensmittelsicherheit, Transport und Jugendschutz abdeckt.
 Art. 7a
 
 Patentgesuch für eine Bar, die einem Prostitutions-Lokal angegliedert ist
@@ -207,13 +208,6 @@ Erstellung des Dossiers
 Das Amt kontrolliert die eingereichten Unterlagen und Auskünfte und erstellt das für die Prüfung des Gesuches erforderliche Dossier.
 2
 Auf Verlangen der Entscheidbehörde kann es weitere Auskünfte einholen.
-
-5
-
-952.11
-
-Öffentliche Gaststätten – R
-
 Art. 10
 Fristen
 1
@@ -221,7 +215,12 @@ Bevor ein Patentgesuch für eine neue öffentliche Gaststätte oder für den
 Umbau eines bestehenden Betriebes sowie ein Folgegesuch für ein Patent B+
 gestellt werden kann, muss ein Baugesuch eingereicht werden. Um die Koordination der Verfahren zu gewährleisten, wird die Einhaltung der Bedingungen, die von den für die Anwendung des Raumplanungs- und Baugesetzes
 zuständigen Behörden aufgestellt werden, im Entscheid über die Patenterteilung ausdrücklich vorbehalten.
-2
+5
+
+952.11
+
+Öffentliche Gaststätten – R
+
 Wird ein laufender Betrieb übernommen, so muss das Patentgesuch spätestens sechzig Tage vor der Betriebsaufnahme gestellt werden.
 3
 Das Patentgesuch für eine zeitweilige Veranstaltung muss spätestens 60
@@ -235,6 +234,8 @@ für den Abschluss des Baubewilligungsverfahrens, das für das dauerhafte
 oder regelmässige Abstellen der mobilen Einrichtung an einem Ort oder für
 den Betrieb allfälliger zusätzlicher Lager- oder Produktionsräumlichkeiten
 obligatorisch ist.
+2
+
 Art. 11
 
 …
@@ -257,6 +258,16 @@ b) beim Amt für Lebensmittelsicherheit und Veterinärwesen / Kantonschemiker;
 c) beim Bau- und Raumplanungsamt;
 d) beim kantonalen Feuerinspektorat;
 e) beim Amt für Umwelt.
+2
+Es holt ausserdem die Stellungnahme ein:
+a) des Freiburger Tourismusverbandes: für Hotels oder hotelähnliche
+Betriebe;
+b) des Tiefbauamts, wenn die Umstände es rechtfertigen.
+Art. 14
+Fahrende Küche
+1
+Für das Patentgesuch für die Inbetriebnahme einer fahrenden Küche braucht
+es die Stellungnahme des Amts für Lebensmittelsicherheit und Veterinärwesen, durch den Kantonschemiker, und des Amts für Umwelt.
 
 6
 
@@ -264,24 +275,14 @@ e) beim Amt für Umwelt.
 
 Öffentliche Gaststätten – R
 
-Es holt ausserdem die Stellungnahme ein:
-a) des Freiburger Tourismusverbandes: für Hotels oder hotelähnliche
-Betriebe;
-b) des Tiefbauamts, wenn die Umstände es rechtfertigen.
-2
-
-Art. 14
-Fahrende Küche
-1
-Für das Patentgesuch für die Inbetriebnahme einer fahrenden Küche braucht
-es die Stellungnahme des Amts für Lebensmittelsicherheit und Veterinärwesen, durch den Kantonschemiker, und des Amts für Umwelt.
-2
 Um die Koordination mit den Gesuchen um ein Patent K für eine temporäre
 Veranstaltung mit fahrenden Küchen sicherzustellen, übermittelt das Amt das
 Gesuch an die Oberamtsbehörden.
 3
 Beinhaltet das Gesuch auch den Betrieb zusätzlicher Räumlichkeiten, so
 sind die Stellungnahmen nach Artikel 13 Abs. 1 erforderlich.
+2
+
 Art. 15
 Im Umbau befindlicher Betrieb
 1
@@ -304,13 +305,6 @@ Massnahmen getroffen worden sind, die in den Bereichen der öffentlichen
 Ordnung und Sicherheit, der Lebensmittelsicherheit, des Jugendschutzes, der
 sanitären Installationen, des Umweltschutzes und der Feuerpolizei notwendig
 sind.
-
-7
-
-952.11
-
-Öffentliche Gaststätten – R
-
 Art. 18
 Patent B+
 1
@@ -329,6 +323,12 @@ Art. 19
 Art. 20
 
 …
+
+7
+
+952.11
+
+Öffentliche Gaststätten – R
 
 Art. 21
 Kurs
@@ -357,13 +357,6 @@ e) …
 3
 Das Amt kann, in Berücksichtigung bereits früher erworbener Fähigkeitsausweise und Diplome, weitere Gründe für eine teilweise Befreiung vom
 Kurs vorsehen.
-
-8
-
-952.11
-
-Öffentliche Gaststätten – R
-
 Art. 22a Befreiung vom Kurs aufgrund erworbener Berufserfahrung
 1
 Vom Kurs gemäss Artikel 29 teilweise befreit ist, wer bereits eine Tätigkeit
@@ -376,7 +369,16 @@ Betriebsleiter, wenn der Begünstigte für die betreffende Tätigkeit eine
 vorherige Ausbildung nachweist, die durch ein vom Kanton oder von
 einem Staat anerkanntes Zeugnis bestätigt oder von einer zuständigen
 Berufs- oder Handelsinstitution als vollwertig anerkannt ist;
-c) ununterbrochene zweijährige Tätigkeit als Selbständiger oder als
+
+8
+
+952.11
+
+Öffentliche Gaststätten – R
+
+c)
+
+ununterbrochene zweijährige Tätigkeit als Selbständiger oder als
 Betriebsleiter, wenn der Begünstigte für die betreffende Tätigkeit eine
 mindestens dreijährige Tätigkeit als Unselbständiger nachweist. Die
 betreffende Tätigkeit darf nicht länger als zehn Jahre vor Einreichung
@@ -400,13 +402,6 @@ Wer am Kurs teilnehmen will, muss sich mit dem offiziellen Formular beim
 Amt einschreiben und die in Artikel 4 Abs. 1 Bst. e-j aufgezählten Unterlagen und Auskünfte beibringen.
 2
 …
-
-9
-
-952.11
-
-Öffentliche Gaststätten – R
-
 Art. 24
 Aufnahme
 1
@@ -419,6 +414,13 @@ Anzahl der Kurse
 1
 Die Anzahl der jährlich durchgeführten Kurse wird in Zusammenarbeit mit
 dem Amt je nach Anzahl der Einschreibungen bestimmt.
+
+9
+
+952.11
+
+Öffentliche Gaststätten – R
+
 Art. 26
 Gebühren
 1
@@ -454,21 +456,11 @@ b) Lebensmittelsicherheit
 Küchenorganisation;
 2.
 Lebensmittel;
-10
-
-952.11
-
-Öffentliche Gaststätten – R
-
-c)
-
-d)
-
 3.
 Kochmethoden;
 4.
 Lebensmittelhygiene und -mikrobiologie;
-Prävention
+c) Prävention
 1.
 Kenntnis der Getränke;
 2.
@@ -479,6 +471,14 @@ Vorbeugung von Alkohol- und Suchtmittelmissbrauch;
 Alkohol am Steuer;
 5.
 Brandprävention;
+10
+
+952.11
+
+Öffentliche Gaststätten – R
+
+d)
+
 6.
 Sicherheit am Arbeitsplatz;
 Unternehmensführung
@@ -510,13 +510,6 @@ ein Patent G, T oder V erlangen möchte, einen Kurs über das Bewilligungssystem
 Arbeitsrecht, die Schwarzarbeit, die Lohnabrechnungen und die Sozialversicherungen besuchen; wer ein Patent U erlangen möchte, muss einen Kurs
 zum Bewilligungssystem, über die Lebensmittelsicherheit und die Sicherheit
 am Arbeitsplatz besuchen.
-
-11
-
-952.11
-
-Öffentliche Gaststätten – R
-
 2.3.2
 
 Prüfung
@@ -533,6 +526,13 @@ Die Prüfung umfasst das Ausbildungsprogramm, das der Kandidat nach den
 Artikeln 28 und 29 belegen musste.
 2
 Der Prüfungsstoff kann auf mehrere Prüfungen aufgeteilt werden.
+
+11
+
+952.11
+
+Öffentliche Gaststätten – R
+
 Art. 32
 Anmeldung
 1
@@ -564,13 +564,6 @@ der Regel handelt es sich um die Person, unter deren Leitung der entsprechende K
 3
 Die Experten werden nach den gleichen Bestimmungen entschädigt wie die
 Mitglieder staatlicher Kommissionen.
-
-12
-
-952.11
-
-Öffentliche Gaststätten – R
-
 Art. 36
 Prüfungsart
 1
@@ -583,8 +576,6 @@ Leistungen
 
 Bewertung
 
-Note
-
 a) In qualitativer und quantitativer Hinsicht überdurchschnittlich
 
 hervorragend 6
@@ -594,11 +585,23 @@ Höchstnote aber nicht ganz ausreichend
 
 sehr gut
 
-5,5
-
 c) Den Zielvorgaben entsprechend, mit unbedeutenden Fehlern gut
 
+12
+
+Note
+
+5,5
 5
+
+952.11
+
+Öffentliche Gaststätten – R
+Leistungen
+
+Bewertung
+
+Note
 
 d) Befriedigend, doch mit einigen Fehlern und kleineren
 Lücken
@@ -656,17 +659,9 @@ Die Prüfung ist bestanden, wenn der Kandidat mindestens die Note 4,0 erreicht.
 2
 Die Prüfung ist bestanden, wenn der Kandidat sämtliche Einzelprüfungen
 bestanden hat.
-
-13
-
-952.11
-
-Öffentliche Gaststätten – R
-
+3
 Hat der Kandidat die Prüfung bestanden, so erhält er einen Ausweis oder
 eine Bestätigung im Sinne von Artikel 44.
-3
-
 Art. 40
 
 …
@@ -683,6 +678,11 @@ höchstens zweimal in einem Zeitraum von einem Jahr wiederholen.
 Art. 43
 
 …
+13
+
+952.11
+
+Öffentliche Gaststätten – R
 
 Art. 44
 Fähigkeitsausweis
@@ -710,13 +710,6 @@ von öffentlichen Gaststätten entsprechen.
 Probleme im Zusammenhang mit der Anzahl und der Anordnung der Parkplätze müssen dem Amt für Mobilität unterbreitet werden.
 3
 Probleme im Hinblick auf die Zugänglichkeit der Sanitärräume und -installationen für behinderte Personen müssen der Kommission für behindertengerechtes Bauen unterbreitet werden.
-
-14
-
-952.11
-
-Öffentliche Gaststätten – R
-
 Art. 46
 Feuerpolizei
 1
@@ -733,11 +726,19 @@ Umweltschutz
 Die durch den Betrieb einer öffentlichen Gaststätte, einer fahrenden Küche
 oder eine zeitweilige Veranstaltung entstehenden Immissionen müssen der
 Gesetzgebung über den Lärmschutz entsprechen.
-2
+
+14
+
+952.11
+
+Öffentliche Gaststätten – R
+
 Das Amt für Umwelt setzt von Fall zu Fall Massnahmen zur Begrenzung
 dieser Immissionen fest.
 3
 …
+2
+
 Art. 49
 Bezugsbewilligung
 1
@@ -763,13 +764,6 @@ Genügen die genutzten Räumlichkeiten den Anforderungen an die Hygiene
 oder an die gute Ordnung nicht mehr oder hält sich der Betriebsführer nicht
 an die Gesetzgebung über den Tourismus, so kann das Amt das neue Patent
 mit Auflagen und Bedingungen versehen.
-
-15
-
-952.11
-
-Öffentliche Gaststätten – R
-
 Art. 52
 Entzug
 1
@@ -780,6 +774,13 @@ In leichten Fällen wird anstelle des fakultativen Entzugs eine Verwarnung
 ausgesprochen.
 3
 Wenn die Umstände es rechtfertigen, holt die zuständige Behörde die Stellungnahme des Oberamtmanns ein.
+
+15
+
+952.11
+
+Öffentliche Gaststätten – R
+
 2.6
 
 Gebühren und Abgaben (Art. 41, 42 und 48 ÖGG)
@@ -835,22 +836,19 @@ Art. 55
 …
 
 Art. 56
+
 Namensänderung
-1
+
 Wird der Name einer öffentlichen Gaststätte geändert, ohne dass der Betrieb
 unterbrochen wird, so erhebt die für die Genehmigung zuständige Behörde
 eine Gebühr von 100 Franken.
+1
+
 Art. 57
 Vorverlegung der Öffnungszeit
 1
 Die Gebühr für die Bewilligung einer Vorverlegung der Öffnungszeit einer
 öffentlichen Gaststätte nach Artikel 47 des Gesetzes beträgt 100 Franken.
-16
-
-952.11
-
-Öffentliche Gaststätten – R
-
 Art. 58
 Verlängerungen
 1
@@ -861,6 +859,13 @@ mit besonderen Schwierigkeiten verbunden ist.
 2
 Die Gebühr für eine Verlängerungsbewilligung nach Artikel 48 Abs. 2 GTG
 beträgt 15 Franken pro Formular.
+
+16
+
+952.11
+
+Öffentliche Gaststätten – R
+
 Art. 59
 Zutrittsalter
 1
@@ -899,23 +904,24 @@ Wird die Tätigkeit im Verlauf eines Jahres aufgegeben oder unterbrochen,
 so wird die geschuldete Betriebsabgabe vom Amt verhältnismässig herabgesetzt.
 2
 Das Amt setzt den Betrag der vom neuen Inhaber geschuldeten Abgabe gestützt auf die vorhandenen Informationen provisorisch fest.
+3
+Nachdem der neue Inhaber das Formular mit der Angabe seines Umsatzes
+eingereicht hat, wird die Abgabe definitiv festgesetzt.
+Art. 63
+Rechtsmittel
+1
+Gegen Entscheide über die Festsetzung der Betriebsabgabe für eine öffentliche Gaststätte kann beim Amt innert dreissig Tagen Einsprache erhoben werden.
+
 17
 
 952.11
 
 Öffentliche Gaststätten – R
 
-Nachdem der neue Inhaber das Formular mit der Angabe seines Umsatzes
-eingereicht hat, wird die Abgabe definitiv festgesetzt.
-3
-
-Art. 63
-Rechtsmittel
-1
-Gegen Entscheide über die Festsetzung der Betriebsabgabe für eine öffentliche Gaststätte kann beim Amt innert dreissig Tagen Einsprache erhoben werden.
-2
 Die Einspracheentscheide können mit Beschwerde beim Kantonsgericht
 angefochten werden.
+2
+
 Art. 64
 Gebührentabelle
 1
@@ -960,29 +966,28 @@ d) Patent F
 Bruttoumsatz bis Fr. 400'000: Abgabe Fr. 1000
 2.
 Bruttoumsatz 400'001 – 1'000'000: Abgabe Fr. 1001 – 1750
+3.
+Bruttoumsatz 1'000'001 – 1'500'000: Abgabe Fr. 1751 – 2200
+4.
+Bruttoumsatz 1'500'001 – 5'700'000: Abgabe Fr. 2201 – 5000
+5.
+Bruttoumsatz über Fr. 5'700'000: Abgabe Fr. 5000
+Art. 65
+Inkasso
+1
+Die Betriebsabgaben für die Patente A-I sowie für die Patente T-V werden
+vom Amt eingezogen.
 18
 
 952.11
 
 Öffentliche Gaststätten – R
 
-3.
-4.
-5.
-
-Bruttoumsatz 1'000'001 – 1'500'000: Abgabe Fr. 1751 – 2200
-Bruttoumsatz 1'500'001 – 5'700'000: Abgabe Fr. 2201 – 5000
-Bruttoumsatz über Fr. 5'700'000: Abgabe Fr. 5000
-
-Art. 65
-Inkasso
-1
-Die Betriebsabgaben für die Patente A-I sowie für die Patente T-V werden
-vom Amt eingezogen.
-2
 Das Oberamt kassiert die Betriebsabgaben für das Patent K ein.
-3
 Die Abgabe ist innert dreissig Tagen nach Erhalt der Rechnung zu entrichten.
+2
+3
+
 Art. 65a Verteilung des Ertrags der Betriebsabgaben
 1
 Als Grundlage für die Verteilung des Ertrags der Betriebsabgaben dient der
@@ -1010,13 +1015,6 @@ Betrieb erteilt werden, der an einer Hauptverkehrsstrasse oder Haupteisenbahnstr
 Der Oberamtmann holt die Stellungnahme der Gemeindebehörden ein.
 3
 Die Bewilligung wird für längstens ein Jahr erteilt; danach nimmt der Oberamtmann eine Überprüfung vor.
-
-19
-
-952.11
-
-Öffentliche Gaststätten – R
-
 Art. 67
 Verlängerungen
 1
@@ -1026,9 +1024,17 @@ Oberamt die Verlängerungsformulare für die seinen Bedürfnissen entsprechende 
 Beschliesst der Betriebsführer, die Schliessungszeit hinauszuschieben, so
 füllt er eines seiner Formulare aus, unterzeichnet es und schlägt es an einem
 von aussen gut sichtbaren Ort an. Ein Formular entspricht jeweils einer Verlängerung um eine Stunde.
-3
+
+19
+
+952.11
+
+Öffentliche Gaststätten – R
+
 Nach Gebrauch stellt er das Formular unverzüglich dem Oberamt zu; dieses
 sorgt dafür, dass jeder Betrieb die bewilligte Anzahl Stunden einhält.
+3
+
 Art. 68
 
 …
@@ -1060,6 +1066,9 @@ Patent H – Fähigkeitsausweis
 Der Inhaber eines Patentes H muss im Besitz eines kantonalen Fähigkeitsausweises für Betriebsführer öffentlicher Gaststätten sein, wenn der Betrieb
 mehr als zwanzig Sitzplätze im Innern aufweist und die angebotenen Leistungen hinsichtlich Speisen und Getränken mit jenen eines Café-Restaurants
 vergleichbar sind.
+Art. 71a Patent I
+1
+Der Artikel 71 gilt ebenfalls für den Inhaber eines Patentes I.
 
 20
 
@@ -1067,9 +1076,6 @@ vergleichbar sind.
 
 Öffentliche Gaststätten – R
 
-Art. 71a Patent I
-1
-Der Artikel 71 gilt ebenfalls für den Inhaber eines Patentes I.
 Art. 72
 Lärmgrenzwert
 1
@@ -1116,17 +1122,15 @@ Bei Kongressen, Versammlungen und Gruppenreisen müssen die Gäste die
 persönlichen Ankunftsscheine nicht ausfüllen. Der Verantwortliche übergibt
 dem Betriebsführer ein vollständiges Verzeichnis, in dem mindestens Namen,
 Vornamen, Nationalität und Wohnsitz sowie das Ankunftsdatum der Teilnehmer angegeben sind.
+3 Tanz
+Art. 78
 
+…
 21
 
 952.11
 
 Öffentliche Gaststätten – R
-
-3 Tanz
-Art. 78
-
-…
 
 Art. 79
 
@@ -1175,6 +1179,7 @@ Art. 90
 Das Ausführungsreglement vom 20. Mai 1974 zum Gesetz vom 21. November 1972 über die öffentlichen Gaststätten, den Tanz und den Getränkehandel
 wird wie folgt geändert:
 ...
+
 22
 
 952.11
@@ -1274,7 +1279,6 @@ Art. 8
 Art. 11
 Art. 12
 Art. 13
-Art. 14
 Art. 18
 Art. 20
 Art. 21
@@ -1285,7 +1289,6 @@ Art. 27
 Art. 28
 Art. 29
 Art. 31
-Art. 32
 Art. 36
 Art. 43
 Art. 44
@@ -1310,6 +1313,8 @@ Art. 71a
 Art. 75
 Art. 78
 Art. 80
+Art. 81
+Art. 82-85
 
 Änderungstyp
 Grunderlass
@@ -1327,8 +1332,6 @@ aufgehoben
 aufgehoben
 geändert
 aufgehoben
-aufgehoben
-geändert
 geändert
 geändert
 geändert
@@ -1360,6 +1363,8 @@ geändert
 geändert
 eingefügt
 aufgehoben
+geändert
+geändert
 geändert
 geändert
 
@@ -1432,7 +1437,6 @@ BL/AGS 1996 f 761 / d 772
 BL/AGS 1996 f 761 / d 772
 BL/AGS 1996 f 761 / d 772
 BL/AGS 1996 f 761 / d 772
-BL/AGS 1996 f 761/ d 772
 BL/AGS 1996 f 761 / d 772
 BL/AGS 1996 f 761 / d 772
 BL/AGS 1996 f 761 / d 772
@@ -1443,7 +1447,8 @@ BL/AGS 1996 f 761 / d 772
 BL/AGS 1996 f 761 / d 772
 BL/AGS 1996 f 761 / d 772
 BL/AGS 1996 f 761 / d 772
-BL/AGS 1996 f 761/ d 772
+BL/AGS 1996 f 761 / d 772
+BL/AGS 1996 f 761 / d 772
 BL/AGS 1996 f 761 / d 772
 BL/AGS 1996 f 761 / d 772
 BL/AGS 1996 f 761 / d 772
@@ -1527,8 +1532,8 @@ Beschluss
 14.11.2002
 
 Berührtes Element
-Art. 81
-Art. 82-85
+Art. 14
+Art. 32
 Art. 4
 Abschnitt 2.3.1
 Art. 19
@@ -1581,7 +1586,7 @@ Art. 48
 Art. 51
 
 Änderungstyp
-geändert
+aufgehoben
 geändert
 geändert
 geändert
@@ -1691,8 +1696,8 @@ Inkrafttreten
 01.01.2003
 
 Quelle (ASF seit 2002)
-BL/AGS 1996 f 761 / d 772
-BL/AGS 1996 f 761 / d 772
+BL/AGS 1996 f 761/ d 772
+BL/AGS 1996 f 761/ d 772
 BL/AGS 1999 f 563 / d 577
 BL/AGS 1999 f 563 / d 577
 BL/AGS 1999 f 563 / d 577
@@ -2314,6 +2319,9 @@ Beschluss
 12.12.2016
 12.12.2016
 12.12.2016
+29.06.2020
+29.06.2020
+29.06.2020
 
 Berührtes Element
 Art. 82-85
@@ -2332,6 +2340,9 @@ Art. 48
 Art. 53
 Art. 64
 Art. 65
+Art. 3a
+Art. 3b
+Art. 3b Abs. 1
 
 Änderungstyp
 aufgehoben
@@ -2350,6 +2361,9 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
+Titel geändert
+geändert
 
 Inkrafttreten
 01.01.2013
@@ -2368,6 +2382,9 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
+01.07.2020
+01.07.2020
+01.07.2020
 
 Quelle (ASF seit 2002)
 2012_124
@@ -2386,6 +2403,9 @@ Quelle (ASF seit 2002)
 2016_162
 2016_162
 2016_162
+2020_082
+2020_082
+2020_082
 
 Inkrafttreten
 01.01.1993
@@ -2397,7 +2417,10 @@ Inkrafttreten
 01.07.2006
 01.01.1997
 01.01.2013
+01.07.2020
 01.01.1997
+01.07.2020
+01.07.2020
 01.01.1997
 01.07.2006
 01.01.2013
@@ -2411,12 +2434,6 @@ Inkrafttreten
 01.01.2008
 01.01.2013
 01.01.2003
-01.01.2013
-01.01.2003
-01.01.2013
-01.01.2013
-01.01.2011
-01.01.2017
 
 Quelle (ASF seit 2002)
 BL/AGS 1992 f 470 / d 471
@@ -2428,7 +2445,10 @@ BL/AGS 1996 f 761 / d 772
 2006_050
 BL/AGS 1996 f 761 / d 772
 2012_124
+2020_082
 BL/AGS 1996 f 761 / d 772
+2020_082
+2020_082
 BL/AGS 1996 f 761 / d 772
 2006_050
 2012_124
@@ -2442,12 +2462,6 @@ BL/AGS 1999 f 563 / d 577
 2007_125
 2012_124
 2002_120
-2012_124
-2002_120
-2012_124
-2012_124
-2010_129
-2016_162
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -2460,7 +2474,10 @@ Art. 3
 Art. 3
 Art. 3a
 Art. 3a
+Art. 3a
 Art. 3b
+Art. 3b
+Art. 3b Abs. 1
 Art. 3c
 Art. 3c
 Art. 3c
@@ -2474,12 +2491,6 @@ Art. 4
 Art. 4
 Art. 4
 Art. 5
-Art. 5
-Art. 6
-Art. 6
-Art. 7
-Art. 7a
-Art. 7b
 
 Änderungstyp
 Grunderlass
@@ -2491,26 +2502,23 @@ geändert
 geändert
 eingefügt
 geändert
+aufgehoben
 eingefügt
+Titel geändert
+geändert
 eingefügt
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 eingefügt
-eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 Beschluss
 16.11.1992
@@ -2522,7 +2530,10 @@ Beschluss
 27.06.2006
 02.12.1996
 11.12.2012
+29.06.2020
 02.12.1996
+29.06.2020
+29.06.2020
 02.12.1996
 27.06.2006
 11.12.2012
@@ -2536,12 +2547,6 @@ Beschluss
 10.12.2007
 11.12.2012
 14.11.2002
-11.12.2012
-14.11.2002
-11.12.2012
-11.12.2012
-23.11.2010
-12.12.2016
 
 28
 
@@ -2549,6 +2554,12 @@ Beschluss
 
 Öffentliche Gaststätten – R
 Berührtes Element
+Art. 5
+Art. 6
+Art. 6
+Art. 7
+Art. 7a
+Art. 7b
 Art. 8
 Art. 8
 Art. 9
@@ -2595,14 +2606,14 @@ Art. 25
 Art. 25
 Art. 25
 Art. 25
-Art. 26
-Art. 26
-Art. 27
-Art. 27
-Art. 27
-Art. 28
 
 Änderungstyp
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
 aufgehoben
 geändert
 geändert
@@ -2649,14 +2660,14 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 
 Beschluss
+11.12.2012
+14.11.2002
+11.12.2012
+11.12.2012
+23.11.2010
+12.12.2016
 02.12.1996
 11.12.2012
 14.11.2002
@@ -2703,16 +2714,16 @@ Beschluss
 08.04.2003
 10.12.2007
 11.12.2012
-08.04.2003
-11.12.2012
-02.12.1996
-21.12.1999
-14.11.2002
-02.12.1996
 
 29
 
 Inkrafttreten
+01.01.2013
+01.01.2003
+01.01.2013
+01.01.2013
+01.01.2011
+01.01.2017
 01.01.1997
 01.01.2013
 01.01.2003
@@ -2759,14 +2770,14 @@ Inkrafttreten
 01.01.2003
 01.01.2008
 01.01.2013
-01.01.2003
-01.01.2013
-01.01.1997
-01.01.2000
-01.01.2003
-01.01.1997
 
 Quelle (ASF seit 2002)
+2012_124
+2002_120
+2012_124
+2012_124
+2010_129
+2016_162
 BL/AGS 1996 f 761 / d 772
 2012_124
 2002_120
@@ -2813,17 +2824,17 @@ BL/AGS 1999 f 563 / d 577
 2003_054
 2007_125
 2012_124
-2003_054
-2012_124
-BL/AGS 1996 f 761 / d 772
-BL/AGS 1999 f 563 / d 577
-2002_120
-BL/AGS 1996 f 761 / d 772
 
 952.11
 
 Öffentliche Gaststätten – R
 Berührtes Element
+Art. 26
+Art. 26
+Art. 27
+Art. 27
+Art. 27
+Art. 28
 Art. 28
 Art. 28
 Art. 28
@@ -2870,12 +2881,6 @@ Art. 44
 Art. 44
 Art. 44
 Art. 44
-Art. 44
-Abschnitt 2.4
-Abschnitt 2.4
-Art. 45
-Art. 45
-Art. 46
 
 Änderungstyp
 geändert
@@ -2913,18 +2918,18 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 aufgehoben
 aufgehoben
 geändert
 geändert
 geändert
 aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -2932,6 +2937,12 @@ geändert
 geändert
 
 Beschluss
+08.04.2003
+11.12.2012
+02.12.1996
+21.12.1999
+14.11.2002
+02.12.1996
 21.12.1999
 08.04.2003
 10.12.2007
@@ -2978,16 +2989,16 @@ Beschluss
 19.11.2002
 08.04.2003
 27.06.2006
-11.12.2012
-11.12.2012
-12.12.2016
-14.11.2002
-11.12.2012
-12.12.2016
 
 30
 
 Inkrafttreten
+01.01.2003
+01.01.2013
+01.01.1997
+01.01.2000
+01.01.2003
+01.01.1997
 01.01.2000
 01.01.2003
 01.01.2008
@@ -3034,14 +3045,14 @@ Inkrafttreten
 01.06.2002
 01.01.2003
 01.07.2006
-01.01.2013
-01.01.2013
-01.01.2017
-01.01.2003
-01.01.2013
-01.01.2017
 
 Quelle (ASF seit 2002)
+2003_054
+2012_124
+BL/AGS 1996 f 761 / d 772
+BL/AGS 1999 f 563 / d 577
+2002_120
+BL/AGS 1996 f 761 / d 772
 BL/AGS 1999 f 563 / d 577
 2003_054
 2007_125
@@ -3088,17 +3099,17 @@ BL/AGS 1999 f 563 / d 577
 2002_125
 2003_054
 2006_050
-2012_124
-2012_124
-2016_162
-2002_120
-2012_124
-2016_162
 
 952.11
 
 Öffentliche Gaststätten – R
 Berührtes Element
+Art. 44
+Abschnitt 2.4
+Abschnitt 2.4
+Art. 45
+Art. 45
+Art. 46
 Art. 47
 Art. 47
 Art. 47
@@ -3145,12 +3156,6 @@ Art. 64
 Art. 65
 Art. 65
 Art. 65
-Art. 65
-Art. 65
-Art. 65a
-Art. 65a
-Abschnitt 2.7
-Abschnitt 2.7
 
 Änderungstyp
 geändert
@@ -3165,6 +3170,12 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -3196,17 +3207,17 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
 geändert
 geändert
 geändert
 
 Beschluss
+11.12.2012
+11.12.2012
+12.12.2016
+14.11.2002
+11.12.2012
+12.12.2016
 02.12.1996
 11.12.2012
 12.12.2016
@@ -3253,16 +3264,16 @@ Beschluss
 21.12.1999
 14.11.2002
 10.12.2007
-23.11.2010
-12.12.2016
-02.12.1996
-14.11.2002
-02.12.1996
-27.06.2006
 
 31
 
 Inkrafttreten
+01.01.2013
+01.01.2013
+01.01.2017
+01.01.2003
+01.01.2013
+01.01.2017
 01.01.1997
 01.01.2013
 01.01.2017
@@ -3309,14 +3320,14 @@ Inkrafttreten
 01.01.2000
 01.01.2003
 01.01.2008
-01.01.2011
-01.01.2017
-01.01.1997
-01.01.2003
-01.01.1997
-01.07.2006
 
 Quelle (ASF seit 2002)
+2012_124
+2012_124
+2016_162
+2002_120
+2012_124
+2016_162
 BL/AGS 1996 f 761 / d 772
 2012_124
 2016_162
@@ -3363,17 +3374,17 @@ BL/AGS 1996 f 761 / d 772
 BL/AGS 1999 f 563 / d 577
 2002_120
 2007_125
-2010_129
-2016_162
-BL/AGS 1996 f 761 / d 772
-2002_120
-BL/AGS 1996 f 761 / d 772
-2006_050
 
 952.11
 
 Öffentliche Gaststätten – R
 Berührtes Element
+Art. 65
+Art. 65
+Art. 65a
+Art. 65a
+Abschnitt 2.7
+Abschnitt 2.7
 Abschnitt 2.7
 Art. 65b
 Art. 66
@@ -3414,6 +3425,12 @@ Art. 87
 
 Änderungstyp
 geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -3452,6 +3469,12 @@ geändert
 aufgehoben
 
 Beschluss
+23.11.2010
+12.12.2016
+02.12.1996
+14.11.2002
+02.12.1996
+27.06.2006
 11.12.2012
 27.06.2006
 11.12.2012
@@ -3493,6 +3516,12 @@ Beschluss
 32
 
 Inkrafttreten
+01.01.2011
+01.01.2017
+01.01.1997
+01.01.2003
+01.01.1997
+01.07.2006
 01.01.2013
 01.07.2006
 01.01.2013
@@ -3532,6 +3561,12 @@ Inkrafttreten
 01.01.2013
 
 Quelle (ASF seit 2002)
+2010_129
+2016_162
+BL/AGS 1996 f 761 / d 772
+2002_120
+BL/AGS 1996 f 761 / d 772
+2006_050
 2012_124
 2006_050
 2012_124

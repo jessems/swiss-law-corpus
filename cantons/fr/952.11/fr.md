@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "952.11"
 title: "Reglement über die öffentlichen Gaststätten"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/26708/fr"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/189228/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5812"
 format: "pdf"
 ---
 
 952.11
 Règlement sur les établissements publics (REPu)
-du 16.11.1992 (version entrée en vigueur le 01.01.2017)
+du 16.11.1992 (version entrée en vigueur le 01.07.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 24 septembre 1991 sur les établissements publics et la danse
@@ -61,16 +61,15 @@ l'article 3c.
 3
 La patente détermine le type d'établissement et les droits qui lui sont rattachés.
 Art. 3a
-Discothèque ou cabaret (patente D)
-1
-Une discothèque ou un cabaret doit comprendre un local pouvant accueillir
-au moins soixante personnes assises et ayant une piste de danse proportionnée à la grandeur du local, mais d'une surface minimale de 25 m².
+
+…
+
 Art. 3b
-Restaurant de nuit (patente F)
+Etablissement de restauration permanente (patente F)
 1
-Le restaurant de nuit est un établissement avec alcool qui doit répondre à
-des exigences particulières fixées de cas en cas et relatives notamment à son
-emplacement, à sa capacité d'accueil et à la réputation de son exploitant.
+L'établissement de restauration permanente doit offrir des prestations sous
+forme de mets et de boissons tant en vue d'une consommation sur place qu'au
+travers d'un concept de vente à emporter.
 Art. 3c
 
 Etablissement dépendant d'un commerce d'alimentation (patente
@@ -1304,7 +1303,6 @@ Art. 8
 Art. 11
 Art. 12
 Art. 13
-Art. 14
 Art. 18
 Art. 20
 Art. 21
@@ -1315,7 +1313,6 @@ Art. 27
 Art. 28
 Art. 29
 Art. 31
-Art. 32
 Art. 36
 Art. 43
 Art. 44
@@ -1339,6 +1336,8 @@ Art. 71
 Art. 71a
 Art. 75
 Art. 78
+Art. 80
+Art. 81
 
 Type de
 modification
@@ -1357,8 +1356,6 @@ abrogé
 abrogé
 modifié
 abrogé
-abrogé
-modifié
 modifié
 modifié
 modifié
@@ -1390,6 +1387,8 @@ modifié
 modifié
 introduit
 abrogé
+modifié
+modifié
 modifié
 
 24
@@ -1461,7 +1460,6 @@ BL/AGS 1996 f 761 / d 772
 BL/AGS 1996 f 761 / d 772
 BL/AGS 1996 f 761 / d 772
 BL/AGS 1996 f 761 / d 772
-BL/AGS 1996 f 761/ d 772
 BL/AGS 1996 f 761 / d 772
 BL/AGS 1996 f 761 / d 772
 BL/AGS 1996 f 761 / d 772
@@ -1472,7 +1470,8 @@ BL/AGS 1996 f 761 / d 772
 BL/AGS 1996 f 761 / d 772
 BL/AGS 1996 f 761 / d 772
 BL/AGS 1996 f 761 / d 772
-BL/AGS 1996 f 761/ d 772
+BL/AGS 1996 f 761 / d 772
+BL/AGS 1996 f 761 / d 772
 BL/AGS 1996 f 761 / d 772
 BL/AGS 1996 f 761 / d 772
 BL/AGS 1996 f 761 / d 772
@@ -1556,9 +1555,9 @@ Elément touché
 14.11.2002
 14.11.2002
 
-Art. 80
-Art. 81
 Art. 82-85
+Art. 14
+Art. 32
 Art. 4
 Section 2.3.1
 Art. 19
@@ -1611,7 +1610,7 @@ Art. 45
 Type de
 modification
 modifié
-modifié
+abrogé
 modifié
 modifié
 modifié
@@ -1720,8 +1719,8 @@ vigueur
 
 Source (ROF depuis 2002)
 BL/AGS 1996 f 761 / d 772
-BL/AGS 1996 f 761 / d 772
-BL/AGS 1996 f 761 / d 772
+BL/AGS 1996 f 761/ d 772
+BL/AGS 1996 f 761/ d 772
 BL/AGS 1999 f 563 / d 577
 BL/AGS 1999 f 563 / d 577
 BL/AGS 1999 f 563 / d 577
@@ -2346,6 +2345,9 @@ Elément touché
 12.12.2016
 12.12.2016
 12.12.2016
+29.06.2020
+29.06.2020
+29.06.2020
 
 Art. 78
 Art. 79
@@ -2367,6 +2369,9 @@ Art. 48
 Art. 53
 Art. 64
 Art. 65
+Art. 3a
+Art. 3b
+Art. 3b al. 1
 
 Type de
 modification
@@ -2389,6 +2394,9 @@ modifié
 modifié
 modifié
 modifié
+modifié
+abrogé
+titre modifié
 modifié
 
 Entrée en
@@ -2413,6 +2421,9 @@ vigueur
 01.01.2017
 01.01.2017
 01.01.2017
+01.07.2020
+01.07.2020
+01.07.2020
 
 Source (ROF depuis 2002)
 
@@ -2427,7 +2438,10 @@ vigueur
 01.07.2006
 01.01.1997
 01.01.2013
+01.07.2020
 01.01.1997
+01.07.2020
+01.07.2020
 01.01.1997
 01.07.2006
 01.01.2013
@@ -2435,12 +2449,6 @@ vigueur
 01.01.1997
 01.01.2013
 01.01.2000
-01.01.2003
-01.06.2002
-01.07.2006
-01.01.2008
-01.01.2013
-01.01.2003
 
 Source (ROF depuis 2002)
 
@@ -2464,6 +2472,9 @@ Source (ROF depuis 2002)
 2016_162
 2016_162
 2016_162
+2020_082
+2020_082
+2020_082
 
 Tableau des modifications – Par article
 Elément touché
@@ -2476,7 +2487,10 @@ Art. 3
 Art. 3
 Art. 3a
 Art. 3a
+Art. 3a
 Art. 3b
+Art. 3b
+Art. 3b al. 1
 Art. 3c
 Art. 3c
 Art. 3c
@@ -2484,12 +2498,6 @@ Art. 3d
 Section 2.1
 Section 2.1
 Art. 4
-Art. 4
-Art. 4
-Art. 4
-Art. 4
-Art. 4
-Art. 5
 
 Type de
 modification
@@ -2502,17 +2510,14 @@ modifié
 modifié
 introduit
 modifié
+abrogé
 introduit
+titre modifié
+modifié
 introduit
 modifié
 modifié
 introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 modifié
 modifié
 modifié
@@ -2527,7 +2532,10 @@ Adoption
 27.06.2006
 02.12.1996
 11.12.2012
+29.06.2020
 02.12.1996
+29.06.2020
+29.06.2020
 02.12.1996
 27.06.2006
 11.12.2012
@@ -2535,12 +2543,6 @@ Adoption
 02.12.1996
 11.12.2012
 21.12.1999
-14.11.2002
-19.11.2002
-27.06.2006
-10.12.2007
-11.12.2012
-14.11.2002
 
 28
 
@@ -2553,7 +2555,10 @@ BL/AGS 1996 f 761 / d 772
 2006_050
 BL/AGS 1996 f 761 / d 772
 2012_124
+2020_082
 BL/AGS 1996 f 761 / d 772
+2020_082
+2020_082
 BL/AGS 1996 f 761 / d 772
 2006_050
 2012_124
@@ -2561,17 +2566,17 @@ BL/AGS 1996 f 761 / d 772
 BL/AGS 1996 f 761 / d 772
 2012_124
 BL/AGS 1999 f 563 / d 577
-2002_120
-2002_125
-2006_050
-2007_125
-2012_124
-2002_120
 
 952.11
 
 Etablissements publics – R
 Elément touché
+Art. 4
+Art. 4
+Art. 4
+Art. 4
+Art. 4
+Art. 5
 Art. 5
 Art. 6
 Art. 6
@@ -2617,12 +2622,6 @@ Art. 22a
 Art. 23
 Art. 23
 Art. 23
-Art. 24
-Art. 24
-Art. 25
-Art. 25
-Art. 25
-Art. 25
 
 Type de
 modification
@@ -2630,37 +2629,6 @@ modifié
 modifié
 modifié
 modifié
-introduit
-introduit
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-abrogé
-modifié
-abrogé
-modifié
-modifié
-modifié
 modifié
 modifié
 modifié
@@ -2668,17 +2636,54 @@ modifié
 modifié
 modifié
 introduit
+introduit
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+abrogé
+modifié
+abrogé
 modifié
 modifié
 modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+introduit
 modifié
 modifié
 modifié
 
 Adoption
+14.11.2002
+19.11.2002
+27.06.2006
+10.12.2007
+11.12.2012
+14.11.2002
 11.12.2012
 14.11.2002
 11.12.2012
@@ -2724,17 +2729,17 @@ Adoption
 21.12.1999
 14.11.2002
 11.12.2012
-02.12.1996
-14.11.2002
-02.12.1996
-21.12.1999
-08.04.2003
-10.12.2007
 
 29
 
 Entrée en
 vigueur
+01.01.2003
+01.06.2002
+01.07.2006
+01.01.2008
+01.01.2013
+01.01.2003
 01.01.2013
 01.01.2003
 01.01.2013
@@ -2780,14 +2785,14 @@ vigueur
 01.01.2000
 01.01.2003
 01.01.2013
-01.01.1997
-01.01.2003
-01.01.1997
-01.01.2000
-01.01.2003
-01.01.2008
 
 Source (ROF depuis 2002)
+2002_120
+2002_125
+2006_050
+2007_125
+2012_124
+2002_120
 2012_124
 2002_120
 2012_124
@@ -2833,17 +2838,17 @@ BL/AGS 1999 f 563 / d 577
 BL/AGS 1999 f 563 / d 577
 2002_120
 2012_124
-BL/AGS 1996 f 761 / d 772
-2002_120
-BL/AGS 1996 f 761 / d 772
-BL/AGS 1999 f 563 / d 577
-2003_054
-2007_125
 
 952.11
 
 Etablissements publics – R
 Elément touché
+Art. 24
+Art. 24
+Art. 25
+Art. 25
+Art. 25
+Art. 25
 Art. 25
 Art. 26
 Art. 26
@@ -2889,12 +2894,6 @@ Art. 39
 Art. 40
 Art. 41
 Art. 42
-Art. 42
-Art. 43
-Art. 43
-Art. 44
-Art. 44
-Art. 44
 
 Type de
 modification
@@ -2940,17 +2939,23 @@ modifié
 modifié
 modifié
 modifié
-abrogé
-abrogé
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
 abrogé
-modifié
-modifié
+abrogé
 modifié
 
 Adoption
+02.12.1996
+14.11.2002
+02.12.1996
+21.12.1999
+08.04.2003
+10.12.2007
 11.12.2012
 08.04.2003
 11.12.2012
@@ -2996,17 +3001,17 @@ Adoption
 21.12.1999
 21.12.1999
 21.12.1999
-11.12.2012
-02.12.1996
-21.12.1999
-02.12.1996
-21.12.1999
-19.11.2002
 
 30
 
 Entrée en
 vigueur
+01.01.1997
+01.01.2003
+01.01.1997
+01.01.2000
+01.01.2003
+01.01.2008
 01.01.2013
 01.01.2003
 01.01.2013
@@ -3052,14 +3057,14 @@ vigueur
 01.01.2000
 01.01.2000
 01.01.2000
-01.01.2013
-01.01.1997
-01.01.2000
-01.01.1997
-01.01.2000
-01.06.2002
 
 Source (ROF depuis 2002)
+BL/AGS 1996 f 761 / d 772
+2002_120
+BL/AGS 1996 f 761 / d 772
+BL/AGS 1999 f 563 / d 577
+2003_054
+2007_125
 2012_124
 2003_054
 2012_124
@@ -3105,17 +3110,17 @@ BL/AGS 1999 f 563 / d 577
 BL/AGS 1999 f 563 / d 577
 BL/AGS 1999 f 563 / d 577
 BL/AGS 1999 f 563 / d 577
-2012_124
-BL/AGS 1996 f 761 / d 772
-BL/AGS 1999 f 563 / d 577
-BL/AGS 1996 f 761 / d 772
-BL/AGS 1999 f 563 / d 577
-2002_125
 
 952.11
 
 Etablissements publics – R
 Elément touché
+Art. 42
+Art. 43
+Art. 43
+Art. 44
+Art. 44
+Art. 44
 Art. 44
 Art. 44
 Art. 44
@@ -3161,17 +3166,17 @@ Art. 62
 Art. 62
 Art. 63
 Art. 63
-Art. 63
-Art. 64
-Art. 64
-Art. 64
-Art. 64
-Art. 64
 
 Type de
 modification
 modifié
 modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -3203,12 +3208,6 @@ modifié
 modifié
 modifié
 abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 modifié
 modifié
 modifié
@@ -3223,6 +3222,12 @@ modifié
 modifié
 
 Adoption
+11.12.2012
+02.12.1996
+21.12.1999
+02.12.1996
+21.12.1999
+19.11.2002
 08.04.2003
 27.06.2006
 11.12.2012
@@ -3268,17 +3273,17 @@ Adoption
 14.11.2002
 02.12.1996
 14.11.2002
-08.01.2008
-13.12.1994
-02.12.1996
-10.12.2007
-23.11.2010
-12.12.2016
 
 31
 
 Entrée en
 vigueur
+01.01.2013
+01.01.1997
+01.01.2000
+01.01.1997
+01.01.2000
+01.06.2002
 01.01.2003
 01.07.2006
 01.01.2013
@@ -3324,14 +3329,14 @@ vigueur
 01.01.2003
 01.01.1997
 01.01.2003
-01.01.2008
-01.01.1994
-01.01.1997
-01.01.2008
-01.01.2011
-01.01.2017
 
 Source (ROF depuis 2002)
+2012_124
+BL/AGS 1996 f 761 / d 772
+BL/AGS 1999 f 563 / d 577
+BL/AGS 1996 f 761 / d 772
+BL/AGS 1999 f 563 / d 577
+2002_125
 2003_054
 2006_050
 2012_124
@@ -3377,17 +3382,17 @@ BL/AGS 1999 f 563 / d 577
 2002_120
 BL/AGS 1996 f 761 / d 772
 2002_120
-2008_001
-BL/AGS 1994 f 670 / d 677
-BL/AGS 1996 f 761 / d 772
-2007_125
-2010_129
-2016_162
 
 952.11
 
 Etablissements publics – R
 Elément touché
+Art. 63
+Art. 64
+Art. 64
+Art. 64
+Art. 64
+Art. 64
 Art. 65
 Art. 65
 Art. 65
@@ -3433,7 +3438,6 @@ Art. 82-85
 Art. 82-85
 Art. 86
 Art. 87
-Art. 87
 
 Type de
 modification
@@ -3442,17 +3446,7 @@ modifié
 modifié
 modifié
 modifié
-introduit
 modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-abrogé
 modifié
 modifié
 modifié
@@ -3462,6 +3456,22 @@ introduit
 modifié
 modifié
 modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
 abrogé
 modifié
 abrogé
@@ -3482,9 +3492,14 @@ modifié
 abrogé
 abrogé
 modifié
-abrogé
 
 Adoption
+08.01.2008
+13.12.1994
+02.12.1996
+10.12.2007
+23.11.2010
+12.12.2016
 21.12.1999
 14.11.2002
 10.12.2007
@@ -3530,12 +3545,17 @@ Adoption
 11.12.2012
 11.12.2012
 16.07.1993
-11.12.2012
 
 32
 
 Entrée en
 vigueur
+01.01.2008
+01.01.1994
+01.01.1997
+01.01.2008
+01.01.2011
+01.01.2017
 01.01.2000
 01.01.2003
 01.01.2008
@@ -3581,9 +3601,14 @@ vigueur
 01.01.2013
 01.01.2013
 01.01.1993
-01.01.2013
 
 Source (ROF depuis 2002)
+2008_001
+BL/AGS 1994 f 670 / d 677
+BL/AGS 1996 f 761 / d 772
+2007_125
+2010_129
+2016_162
 BL/AGS 1999 f 563 / d 577
 2002_120
 2007_125
@@ -3629,4 +3654,25 @@ BL/AGS 1996 f 761 / d 772
 2012_124
 2012_124
 BL/AGS 1993 f 363 / d 367
+
+952.11
+
+Etablissements publics – R
+Elément touché
+Art. 87
+
+Type de
+modification
+abrogé
+
+Adoption
+11.12.2012
+
+33
+
+Entrée en
+vigueur
+01.01.2013
+
+Source (ROF depuis 2002)
 2012_124
