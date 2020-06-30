@@ -1,182 +1,196 @@
 ---
 jurisdiction: "GE"
 number: "K 1 21"
-title: "Loi relative à la qualité, la rapidité et l’efficacité des transports sanitaires urgents"
+title: "Loi sur les transports sanitaires urgents et l’aide sanitaire associée"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/177693/fr"
+version: "2020-07-01"
+source: "https://silgeneve.ch/legis/program/books/rsg/htm/rsg_k1_21.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31627"
-format: "pdf"
+format: "portal-html"
 ---
 
-Loi relative à la qualité, la rapidité et l’efficacité
-des transports sanitaires urgents
-(LTSU)
+**Dernières modifications au 1<sup>er</sup> juillet 2020**
 
-K 1 21
+Loi sur les transports sanitaires urgents et l’aide sanitaire associée[^1]<br>(LTSU)
 
-Tableau historique
 du 29 octobre 1999
-(Entrée en vigueur : 1 er janvier 2001)
+
+(Entrée en vigueur : 1<sup>er</sup> janvier 2001)
 
 Le GRAND CONSEIL de la République et canton de Genève
+
 décrète ce qui suit :
-Art. 1 But
-1 La présente loi a pour but d’assurer la qualité, la rapidité et l’efficacité des secours apportés aux personnes malades et aux personnes blessées dont la vie ou l’intégrité corporelle
-sont en danger ainsi qu’aux parturientes.
-2 Afin d’assurer la bonne exécution de cette tâche d’intérêt public, la présente loi :
-a) définit l’organisation des transports sanitaires urgents effectués dans le canton;
-b) charge le Conseil d’Etat de veiller à ce qu’une brigade sanitaire publique soit à même d’assurer les transports sanitaires urgents de concert avec les entreprises privées de
-transports sanitaires.
-3 A cet effet, la loi :
-a) définit les transports sanitaires urgents et leur organisation;
-b) crée une centrale téléphonique centralisant et coordonnant les appels relatifs aux transports sanitaires urgents;
-c) établit les principes permettant à la centrale téléphonique de coordonner et de répartir l’intervention des divers moyens de transports sanitaires urgents;
-d) définit les obligations incombant aux services publics et aux entreprises privées;
-e) définit les instances chargées de l’application de la loi et de ses dispositions d’exécution.
-Art. 2 Définition
-1 Est considérée comme transport sanitaire urgent toute course devant être effectuée le plus rapidement possible par un moyen de transport équipé spécialement pour transporter les
-personnes malades et les personnes blessées dont la vie ou l’intégrité corporelle sont en danger ainsi que les parturientes.
-2 Est assimilé à un transport sanitaire urgent tout transport devant être opéré dans le cadre de secours aux victimes d’un sinistre ou d’une catastrophe.
-Art. 3 Services publics et entreprises privées
-Les transports sanitaires urgents sont effectués :
-a) par la brigade sanitaire de l’Etat de Genève;
-b) par le service incendie et secours de la Ville de Genève;
-c) par des entreprises privées d’ambulances, selon les modalités d’un contrat de prestations conclu avec le Conseil d’Etat.
-Art. 4 Exigences
-Les services publics et les entreprises privées effectuant les transports sanitaires urgents doivent :
-a) répondre aux exigences de la loi sur la santé, du 7 avril 2006; (3)
-b) assurer une disponibilité 24 heures sur 24, 7 jours sur 7, y compris les jours fériés;
-c) justifier de l’expérience professionnelle, qualitative et quantitative nécessaire afin d’assurer la sécurité des patients et la qualité des soins prodigués, selon les normes édictées
-par le Conseil d’Etat;
-d) être techniquement raccordés à la centrale téléphonique définie à l’article 6 de la présente loi;
-e) respecter les obligations prévues par la présente loi et par ses dispositions d’exécution.
-Art. 5 Signalisation
-1 Les véhicules effectuant les transports sanitaires urgents sont munis d’avertisseurs spéciaux, acoustiques et lumineux, ainsi que d’un système de localisation et de disponibilité des
-véhicules en temps réel.
-2 Le numéro 144 de la centrale figure de manière distincte et visible sur la carrosserie des véhicules effectuant les transports sanitaires urgents.
-3 Aucune autre indication que le numéro de la centrale et la raison sociale de l’entreprise propriétaire du véhicule ne peut figurer sur la carrosserie.
-Art. 6 Centrale téléphonique
-1 Il est institué une centrale téléphonique centralisant pour le canton les appels relatifs aux transports sanitaires urgents (ci-après : la centrale).
-2 La centrale est placée sous l’autorité du médecin cantonal. Elle est dirigée par un médecin spécialiste des urgences, qui en assume les responsabilités médicales et administratives.
-3 Seule la centrale est compétente pour :
-a) réguler, 24 heures sur 24 et 7 jours sur 7, y compris les jours fériés, les appels sanitaires relatifs aux transports sanitaires urgents;
-b) coordonner et répartir l’intervention des divers moyens de transports publics ou privés.
-4 Tous les appels sanitaires concernant un transport sanitaire urgent qui aboutissent aux centrales téléphoniques de la police, des pompiers et des entreprises privées doivent,
-obligatoirement et immédiatement, être déviés sur la centrale. Cette dernière est dotée des équipements téléphoniques permettant la collaboration entre les centrales, notamment le
-basculement et l’exploitation simultanée de l’appel.
-5 La centrale dévie les appels sur les centrales, publiques et privées, des médecins de garde lorsque, à l’issue de l’évaluation, un transport sanitaire urgent ne semble pas s’imposer.
-Art. 7 Coordination et répartition des interventions
-1 La centrale coordonne et répartit les interventions des divers moyens, publics et privés, de transports sanitaires urgents :
-a) en veillant à ce que le moyen de transport mobilisé réponde par son équipement à la nature et à la gravité du cas;
-b) en donnant la priorité au véhicule disponible permettant d’assurer la prise en charge la plus rapide possible.
-2 Dans les cas très graves, la centrale met en œuvre un cardiomobile, une ambulance médicalisée ou un hélicoptère.
-3 En cas de désincarcération, d’intoxication par matières dangereuses, d’irradiation, de feu, de noyade ou d’explosion, la centrale fait systématiquement appel aux ambulances du
-service d’incendie et de secours de la Ville de Genève. Lors de désincarcération, la présence d’un médecin est obligatoire.
-4 Les ambulances stationnées à l’Aéroport international de Genève interviennent dans le périmètre de l’aéroport, conformément à l’article 12. En outre, ces ambulances peuvent, le cas
-échéant, être mobilisées par la centrale en dehors du périmètre de l’aéroport en application de l’alinéa 1 du présent article.
-Art. 8 Responsabilité médicale
-Chaque service d’ambulances est placé sous la responsabilité d’un médecin répondant, titulaire d’un droit de pratique dans le canton et ayant l’expérience de l’urgence.
-Art. 9 Secret professionnel
-Les ambulanciers et le personnel de la centrale sont soumis au secret professionnel au sens de l’article 321 du code pénal suisse.
-Art. 10 Commission consultative
-1 Il est institué une commission consultative qui veille au bon fonctionnement de la centrale et des transports sanitaires urgents.
-2 Cette commission consultative se compose d’un président et de 9 membres nommés par le Conseil d’Etat. Elle comprend notamment des représentants des services publics, des
-entreprises privées, des assureurs-maladie, des médecins privés et des utilisateurs.
-Art. 11 Tarif
-1 Un tarif unique pour tout transport sanitaire d’urgence, régulé par la centrale, est fixé chaque année par le Conseil d’Etat. Ce tarif est indépendant du temps consacré, de la distance
-parcourue et du moment de l’intervention.
-2 Sont notamment inclus dans ce tarif :
-a) les médicaments ou fournitures définis par le Conseil d’Etat;
-b) une participation forfaitaire aux frais de formation;
-c) un forfait par course fixé conformément aux principes posés par la législation fédérale sur l’assurance-maladie obligatoire.
-3 Ce tarif unique ne s’applique pas aux transports sanitaires urgents effectués par hélicoptère. En cas d’intervention du cardiomobile ou d’une ambulance médicalisée, l’intervention du
-médecin est facturée en sus.
-4 Chaque intervenant facture directement son intervention accompagnée du bon délivré par la centrale justifiant du caractère d’urgence de la course sanitaire effectuée.
-Art. 12 Aéroport international de Genève
-1 La présente loi ne définit pas l’organisation des transports ambulanciers sur le territoire de l’Aéroport international de Genève.
 
-2 Ceux-ci restent placés, dans le cadre des dispositions internationales et fédérales en la matière, sous la responsabilité de l’aéroport.
-Art. 13 Sanctions pour les agents publics
-En cas d’infraction aux dispositions de la présente loi et de ses dispositions d’application, les agents publics sont soumis aux sanctions disciplinaires découlant des statuts et
-règlements de la fonction publique qui leur sont applicables.
-Art. 14 Sanctions administratives pour les entreprises privées
-1 En cas d’infraction aux dispositions de la présente loi et de ses dispositions d’application, les sanctions suivantes sont infligées par le département de la sécurité, de l'emploi et de la
-santé(10) aux entreprises privées d’ambulances et à leur personnel :
-a) l’avertissement;
-b) le blâme;
-c) l’amende jusqu’à 50 000 francs.
-2 L’amende peut être cumulée avec l’avertissement et le blâme.
-3 Dans les cas graves, le Conseil d’Etat peut prononcer à l’égard des entreprises privées d’ambulances la suspension temporaire, respectivement la révocation de l’autorisation
-d’exploitation.
-Art. 15 Procédure et recours
-1 La loi sur la procédure administrative, du 12 septembre 1985, est applicable.
-2 La chambre administrative de la Cour de justice (7) est compétente pour connaître des recours dirigés contre les décisions prises en application de la présente loi et ses dispositions
-d’exécution.
-Art. 16(4)
-Art. 17 Entrée en vigueur
+###### Art. 1 But
+
+<sup>1</sup> La présente loi a pour but d’assurer la qualité, la rapidité et l’efficacité des secours apportés aux personnes malades et aux personnes blessées dont la vie ou l’intégrité corporelle sont en danger ainsi qu’aux parturientes.
+
+<sup>2</sup> Afin d’assurer la bonne exécution de cette tâche d’intérêt public, la présente loi :
+
+- a) définit l’organisation des transports sanitaires urgents et de l’aide sanitaire associée du canton;[^1]
+- b) charge le Conseil d’Etat de veiller à ce qu’une brigade sanitaire cantonale soit à même d’assurer les transports sanitaires urgents et l’aide sanitaire associée de concert avec les entreprises publiques et privées.[^1]
+
+<sup>3</sup> A cet effet, la loi :
+
+- a) définit qui sont les partenaires des transports sanitaires urgents et de l’aide sanitaire associée;[^1]
+- b) crée une centrale téléphonique centralisant et coordonnant les appels relatifs aux transports sanitaires urgents et à l’aide sanitaire associée;[^1]
+- c) établit les principes permettant à la centrale téléphonique de coordonner et de répartir l’intervention des divers moyens des transports sanitaires urgents et de l’aide sanitaire associée;[^1]
+- d) définit les obligations incombant aux services publics et aux entreprises privées;
+- e) définit les instances chargées de l’application de la loi et de ses dispositions d’exécution.
+
+<sup>4</sup> Elle ne s’applique pas à l’organisation des transports sanitaires urgents et de l’aide sanitaire associée sur le territoire de l’Aéroport international de Genève, laquelle reste soumise, sous la responsabilité de ce dernier, aux dispositions internationales et fédérales en la matière. L’article 7, alinéa 3, est réservé.[^1]
+
+###### Art. 1A[^1] Autorité
+
+Le département chargé de la santé (ci-après : département) est l’autorité compétente chargée de l’application de la présente loi et de son règlement d’application.
+
+###### Art. 2[^1] Définition
+
+<sup>1</sup> Est considérée comme transport sanitaire urgent ou aide sanitaire associée toute intervention des transports sanitaires urgents ou de l’aide sanitaire associée, coordonnée par la centrale cantonale d’appels sanitaires urgents (ci‑après : CASU).
+
+<sup>2</sup> Par transport sanitaire urgent, on entend toute course devant être effectuée le plus rapidement possible par un moyen de transport, terrestre ou aérien, équipé spécialement, selon les directives de l’Interassociation de sauvetage (ci-après : IAS), pour acheminer des malades, des blessés, dont la vie ou l’intégrité corporelle sont en danger qu’elle qu’en soit la raison, ainsi que les parturientes.
+
+  <sup>3</sup> Par aide médicale associée, on entend toute réponse médicalisée effectuée le plus rapidement possible par un professionnel de santé au moyen d’un véhicule ou d’un aéronef, équipé spécialement selon les directives de l’IAS, au bénéfice de personnes mentionnées à l’alinéa 2.
+
+###### Art. 3[^1] Partenaires des transports sanitaires urgents et de l’aide sanitaire associée
+
+Les transports sanitaires urgents et l’aide sanitaire associée sont assurés par :
+
+- a) la brigade sanitaire cantonale;
+- b) les services publics comprenant le service d’incendie et de secours de la Ville de Genève (SIS) et le service de sauvetage et de lutte contre les incendies aéroportuaires (SSLIA);
+- c) les entreprises privées d’ambulances;
+- d) la CASU.
+
+###### Art. 4[^1] Exigences
+
+<sup>1</sup> Les institutions et les professionnels de la santé désignés aux articles 2 et 3 de la présente loi doivent être au bénéfice d’une autorisation d’exploiter ou de pratiquer, délivrée conformément à la législation applicable.
+
+<sup>2</sup> Les services publics et les entreprises privées effectuant les transports sanitaires urgents et l’aide sanitaire associée doivent notamment :
+
+- a) avoir conclu une convention de collaboration avec la CASU;
+- b) répondre aux exigences de la loi sur la santé, du 7 avril 2006;
+- c) assurer une disponibilité 24 heures sur 24, 7 jours sur 7, y compris les jours fériés;
+- d) justifier de l’expérience professionnelle, qualitative et quantitative nécessaire afin d’assurer la sécurité des patients et la qualité des soins prodigués, selon les normes édictées par le Conseil d’Etat;
+- e) être techniquement raccordés à la centrale téléphonique définie à l’article 6 de la présente loi;
+- f) respecter les obligations prévues par la présente loi et par ses dispositions d’exécution.
+
+<sup>3</sup> Le service d’incendie et de secours de la Ville de Genève (SIS) et le service de sauvetage et de lutte contre les incendies aéroportuaires (SSLIA) mettent conjointement à disposition, en sus du dispositif cantonal, une ambulance dédiée pour les besoins particuliers des sapeurs-pompiers et de la police.
+
+<sup>4</sup> Le Conseil d’Etat peut fixer des exigences spécifiques en lien avec les besoins des transports sanitaires urgents et de l’aide sanitaire associée par voie réglementaire.
+
+###### Art. 5[^1] Planification
+
+<sup>1</sup> La planification des moyens d’intervention affectés aux transports sanitaires urgents et à l’aide sanitaire associée est établie par le médecin responsable de la CASU, selon l’évolution des besoins, mais au moins tous les 4 ans.
+
+<sup>2</sup> La planification peut prévoir des charges ou des conditions s’imposant aux partenaires, pour autant qu’elles servent à garantir la couverture des besoins des transports sanitaires urgents et de l’aide sanitaire associée et qu’elles préservent la diversité des partenaires sur le long terme en veillant à ce que les moyens d’intervention ne dépassent pas les besoins planifiés. Les charges et les conditions sont fixées par voie réglementaire. Les modalités de couverture des besoins définis par la planification sont déterminées par voie conventionnelle.
+
+<sup>3</sup> Le contenu et les modalités d’approbation de cette planification sont définis par voie réglementaire.
+
+###### Art. 6[^1] Centrale cantonale d’appels sanitaires urgents (CASU)
+
+<sup>1</sup> La CASU réceptionne tout appel relatif aux transports sanitaires urgents et à l’aide sanitaire associée. Elle est placée sous l’autorité du département.
+
+<sup>2</sup> Elle est dirigée par un médecin spécialiste au bénéfice d’une formation en médecine d’urgence de la Société suisse de médecine d’urgence et de sauvetage (SSMUS) ou disposant d’un titre jugé équivalent, qui en assume les responsabilités médicale et administrative.
+
+<sup>3</sup> Le personnel de régulation de la CASU est constitué de collaborateurs spécialisés dans le domaine de la régulation sanitaire d’urgence, de préférence au bénéfice d’une formation d’ambulanciers professionnels reconnue par l’IAS.
+
+<sup>4</sup> La CASU est seule compétente pour :
+
+- a) réguler, 24 heures sur 24 et 7 jours sur 7, y compris les jours fériés, les appels relatifs aux transports sanitaires urgents et à l’aide sanitaire associée;
+- b) coordonner et répartir l’intervention des divers moyens des transports sanitaires urgents et de l’aide sanitaire associée, publics ou privés. L’article 7, alinéa 2, est réservé.
+
+<sup>5</sup> Tout appel concernant les transports sanitaires urgents et l’aide sanitaire associée aboutissant aux centrales téléphoniques de la police, du service d’incendie et de secours de la Ville de Genève et des entreprises privées doit être immédiatement dévié à la CASU, qui est dotée d’équipements permettant la collaboration entre centrales, en particulier le basculement et l’exploitation simultanée d’appels. Lorsqu’un appel aboutit à la centrale d’incendie et de secours (CETA) ou à la centrale d’engagement du service de sauvetage et de lutte contre les incendies aéroportuaires (SSLIA) (CESSLIA), celles-ci peuvent mobiliser l’ambulance dédiée aux missions particulières des sapeurs-pompiers et de la police. Elles informent immédiatement la CASU qui procède à la régulation et à l’engagement des moyens sanitaires requis par les circonstances.
+
+<sup>6</sup> La CASU dévie les appels vers une centrale de consultations médicales appropriée si les transports sanitaires urgents et l’aide sanitaire associée ne semblent pas s’imposer.
+
+###### Art. 7[^1] Coordination et répartition des interventions
+
+<sup>1</sup> La CASU coordonne et répartit les interventions des divers moyens, publics et privés, des transports sanitaires urgents et de l’aide sanitaire associée en veillant à :
+
+- a) engager les transports sanitaires urgents et l’aide sanitaire associée répondant à la nature et à la gravité des cas, de par leur équipement et leur équipage;
+- b) donner la priorité aux moyens disponibles permettant d’assurer la prise en charge la plus rapide possible.
+
+<sup>2</sup> En cas de péril avéré, la CASU engage sans délai tout moyen qu’elle estime nécessaire, afin de prodiguer les premiers secours. En cas de péril supposé ou avéré lors de missions particulières des sapeurs-pompiers et de la police, l’engagement de l’ambulance dédiée doit être simultané. La CASU se coordonne immédiatement avec le service d’incendie et de secours de la Ville de Genève selon les procédures d’engagement conjointes pour ces situations.
+
+<sup>3</sup> En cas de nécessité, le département peut mobiliser tout moyen supplémentaire afin de répondre aux besoins.
+
+###### Art. 8[^1]
+
+###### Art. 9 Secret professionnel
+
+Les ambulanciers et le personnel de la centrale sont soumis au secret professionnel au sens de l’article 321 du code pénal suisse, du 21 décembre 1937.
+
+###### Art. 10[^1] Commission consultative
+
+<sup>1</sup> Le Conseil d’Etat institue une commission consultative des transports sanitaires urgents et de l’aide sanitaire associée. Il définit sa composition par voie réglementaire.
+
+<sup>2</sup> Cette commission assiste le département dans le cadre de l’application de la présente loi et de son règlement d’application.
+
+A cette fin, elle est chargée :
+
+- a) d’émettre des préavis non contraignants, sur demande du département, à propos de questions touchant à la planification, au fonctionnement et à l’organisation des transports sanitaires urgents et de l’aide sanitaire associée;
+- b) de proposer toute mesure utile pour améliorer l’efficacité et l’efficience des transports sanitaires urgents et de l’aide sanitaire associée.
+
+<sup>3</sup> La loi sur les commissions officielles, du 18 septembre 2009, et son règlement d’exécution, du 10 mars 2010, sont applicables.
+
+###### Art. 11[^1] Tarifs
+
+<sup>1</sup> Un tarif unique et forfaitaire, négocié entre les partenaires des transports sanitaires urgents et de l’aide sanitaire associée et les assureurs, est soumis à l’approbation du Conseil d’Etat. A défaut d’un accord entre les partenaires, il est fixé par le Conseil d’Etat.
+
+<sup>2</sup> Il est fixé en tenant compte notamment :
+
+- a) du coût des médicaments ou fournitures;
+- b) d’une participation aux frais de formation;
+- c) d’un montant fixé par course, quelle que soit la distance parcourue, le moment de l’intervention et sa durée, conformément aux principes dégagés par la législation fédérale sur l’assurance-maladie obligatoire.
+
+<sup>3</sup> Chaque intervenant facture directement son intervention, accompagnée du bon délivré par la CASU justifiant du caractère d’urgence de la course sanitaire effectuée.
+
+<sup>4</sup> Le tarif applicable aux interventions sans transport ambulancier, mais au cours desquelles des soins ont été prodigués, est fixé par une convention entre les prestataires concernés et les assureurs.
+
+<sup>5</sup> Les ambulances mises en attente sur un lieu de sinistre par la CASU, sans prise en charge de patients, sont rémunérées par le département, selon un tarif fixé par voie réglementaire.
+
+*Autres tarifs*
+
+<sup>6</sup> En cas d’intervention d’un service mobile d’urgence et de réanimation (SMUR), le tarif comprend le déplacement du véhicule et de l’ambulancier. L’intervention du médecin est facturée en sus.
+
+<sup>7</sup> En cas d’intervention héliportée, le tarif appliqué est celui convenu entre la Garde aérienne suisse de sauvetage (REGA) et les assureurs.
+
+###### Art. 12[^1]
+
+###### Art. 13 Sanctions pour les agents publics
+
+En cas d’infraction aux dispositions de la présente loi et de ses dispositions d’application, les agents publics sont soumis aux sanctions disciplinaires découlant des statuts et règlements de la fonction publique qui leur sont applicables.
+
+###### Art. 14[^1] Sanctions administratives pour les entreprises privées
+
+Les articles 125A à 134 de la loi sur la santé, du 7 avril 2006, sont applicables en cas de violation de la présente loi et de ses dispositions d’exécution.
+
+###### Art. 15 Procédure et recours
+
+<sup>1</sup> La loi sur la procédure administrative, du 12 septembre 1985, est applicable.
+
+<sup>2</sup> La chambre administrative de la Cour de justice[^2] est compétente pour connaître des recours dirigés contre les décisions prises en application de la présente loi et ses dispositions d’exécution.
+
+###### Art. 16[^3]
+
+###### Art. 17 Entrée en vigueur
+
 Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
-Art. 18 Dispositions transitoires
-1 Dans les 6 mois qui suivent l’entrée en vigueur de la loi, le Conseil d’Etat est chargé de constituer une seule brigade sanitaire publique.
-2 Placée sous la direction d’un médecin spécialiste des urgences, la brigade sanitaire cantonale intègre :
-a) la brigade sanitaire de la police;
-b) la brigade sanitaire du service de sécurité de l’aéroport;
-c) le cardiomobile;
-d) un hélicoptère médicalisé.
-3 Les membres du personnel des différentes entités définies à l’alinéa 2 du présent article peuvent être transférés à la brigade sanitaire cantonale. Leurs rémunérations et leurs droits à
-la retraite sont acquis.
-4 Dans la constitution de la brigade sanitaire cantonale, le Conseil d’Etat veille à la concertation avec les différents membres du personnel concernés et avec les organisations les
-représentant.
 
-RSG
+# Tableau des modifications
 
-Intitulé
+| RSG Intitulé | Date d'adoption | Entrée en vigueur |
+|---|---|---|
+| K 1 21 L sur les transports sanitaires urgents et l’aide sanitaire associée | 29.10.1999 | 01.01.2001 |
 
-K 1 21
-
-L relative à la qualité, la rapidité et l'efficacité des transports sanitaires urgents
-
-Date d'adoption
-
-Entrée en vigueur
-
-29.10.1999
-
-01.01.2001
-
-11.05.2001
-28.02.2006
-07.04.2006
-17.11.2006
-18.05.2010
-
-01.09.2001
-28.02.2006
-01.09.2006
-27.01.2007
-18.05.2010
-
-02.07.2010
-01.01.2011
-15.05.2014
-04.09.2018
-14.05.2019
-
-31.08.2010
-01.01.2011
-15.05.2014
-04.09.2018
-14.05.2019
-
-Modifications :
-1. n.t. : 4/a
-2. n.t. : rectification selon 7C/1, B 2 05 (14)
-3. n.t. : 4/a
-4. a. : 16
-5. n.t. : rectification selon 7C/1, B 2 05
-(14/1 phr. 1)
-6. a. : 10/3
-7. n.t. : rectification selon 7C/1, B 2 05 (15/2)
-8. n.t. : rectification selon 7C/1, B 2 05 (14/1 phr. 1)
-9. n.t. : rectification selon 7C/1, B 2 05 (14/1 phr. 1)
-10. n.t. : rectification selon 7C/1, B 2 05 (14/1 phr. 1)
+[^1]: *n.* : 1/4, 1A; *n.t.* : intitulé de la loi, 1/2a, 1/2b, 1/3a, 1/3b, 1/3c, 2, 3, 4, 5, 6, 7, 10, 11, 14; *a.* : 8, 12, 18 (adopté 17.01.2020, en vigueur 01.07.2020)
+[^2]: *n.t.* : rectification selon 7C/1, B 2 05 (15/2) (adopté 01.01.2011, en vigueur 01.01.2011)
+[^3]: *a.* : 16 (adopté 17.11.2006, en vigueur 27.01.2007)
+[^4]: *n.t.* : 4/a (adopté 11.05.2001, en vigueur 01.09.2001)
+[^5]: *n.t.* : rectification selon 7C/1, B 2 05 (14) (adopté 28.02.2006, en vigueur 28.02.2006)
+[^6]: *n.t.* : 4/a (adopté 07.04.2006, en vigueur 01.09.2006)
+[^7]: *n.t.* : rectification selon 7C/1, B 2 05 (14/1 phr. 1) (adopté 18.05.2010, en vigueur 18.05.2010)
+[^8]: *a.* : 10/3 (adopté 02.07.2010, en vigueur 31.08.2010)
+[^9]: *n.t.* : rectification selon 7C/1, B 2 05 (14/1 phr. 1) (adopté 15.05.2014, en vigueur 15.05.2014)
+[^10]: *n.t.* : rectification selon 7C/1, B 2 05 (14/1 phr. 1) (adopté 04.09.2018, en vigueur 04.09.2018)
+[^11]: *n.t.* : rectification selon 7C/1, B 2 05 (14/1 phr. 1) (adopté 14.05.2019, en vigueur 14.05.2019)
