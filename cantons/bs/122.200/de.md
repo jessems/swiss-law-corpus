@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "122.200"
 title: "Gesetz über Niederlassung und Aufenthalt"
 lang: "de"
-version: "2017-07-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/122.200/versions/4199/show_as_json"
+version: "2020-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/122.200/versions/6200/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3820"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Gesetz über Niederlassung und Aufenthalt
 
 (NAG)
 
-Vom 11. Januar 2017 (Stand 1. Juli 2017)
+Vom 11. Januar 2017 (Stand 1. Juli 2020)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
-gestützt auf Art. 3 und 24 der Schweizerischen Bundesverfassung (BV) vom 18. April 1999[^1], Art. 21 des Bundesgesetzes über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister (Registerharmonisierungsgesetz; RHG) vom 23. Juni 2006[^2], Art. 124 Abs. 2 des Bundesgesetzes über die Ausländerinnen und Ausländer (Ausländergesetz; AuG) vom 16. Dezember 2005[^3] und Art. 88 Abs. 1 der Verordnung über Zulassung, Aufenthalt und Erwerbstätigkeit (VZAE) vom 24. Oktober 2007[^4], nach Einsichtnahme in den Ratschlag des Regierungsrates Nr. 16.0775.01 vom 24. Mai 2016 und in den Bericht der Justiz-, Sicherheits- und Sportkommission Nr. 16.0775.02 vom 7. Dezember 2016,
+gestützt auf Art. 3 und 24 der Schweizerischen Bundesverfassung (BV) vom 18. April 1999[^1], Art. 21 des Bundesgesetzes über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister (Registerharmonisierungsgesetz; RHG) vom 23. Juni 2006[^2], Art. 124 Abs. 2 des Bundesgesetzes über die Ausländerinnen und Ausländer (Ausländergesetz; AuG) vom 16. Dezember 2005[^3] und Art. 88 Abs. 1 der Verordnung über Zulassung, Aufenthalt und Erwerbstätigkeit (VZAE) vom 24. Oktober 2007[^4], nach Einsichtnahme in den Ratschlag des Regierungsrates Nr. 16.0775.01 vom 24. Mai 2016 und in den Bericht der Justiz-, Sicherheits- und Sportkommission Nr. 16.0775.02 vom 7. Dezember 2016, \*
 
 beschliesst:
 
@@ -151,7 +151,7 @@ beschliesst:
 
 ###### § 14 Strafbestimmung
 
-<sup>1</sup> Wer den §§ 4, 5, 7 und 8 dieses Gesetzes vorsätzlich zuwiderhandelt, wird in Anwendung von §§ 47 und 48 des kantonalen Übertretungsstrafgesetzes vom 15. Juni 1978 mit Busse bestraft.
+<sup>1</sup> Wer den §§ 4, 5, 7 und 8 dieses Gesetzes zuwiderhandelt, wird mit Busse bestraft. \*
 
 <sup>2</sup> Art. 115 – 120 AuG bleiben vorbehalten.
 
@@ -190,12 +190,16 @@ KB 14.01.2017
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 11.01.2017 | 01.07.2017 | Erlass | Erstfassung | KB 14.01.2017 |
+| 13.02.2019 | 01.07.2020 | Ingress | geändert | KB 16.02.2019 |
+| 13.02.2019 | 01.07.2020 | § 14 Abs. 1 | geändert | KB 16.02.2019 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 11.01.2017 | 01.07.2017 | Erstfassung | KB 14.01.2017 |
+| Ingress | 13.02.2019 | 01.07.2020 | geändert | KB 16.02.2019 |
+| § 14 Abs. 1 | 13.02.2019 | 01.07.2020 | geändert | KB 16.02.2019 |
 
 [^1]: SR 101.
 [^2]: SR 431.02.
