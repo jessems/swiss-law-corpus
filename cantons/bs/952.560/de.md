@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "952.560"
 title: "Verordnung über die Parkraumbewirtschaftung"
 lang: "de"
-version: "2019-03-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/952.560/versions/4625/show_as_json"
+version: "2020-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/952.560/versions/4967/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3510"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Parkraumbewirtschaftung \*
 
 (Parkraumbewirtschaftung, PRBV)
 
-Vom 19. August 2014 (Stand 1. März 2019)
+Vom 19. August 2014 (Stand 1. Juli 2020)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -332,7 +332,7 @@ beschliesst:
 
 ###### § 20 Strafbestimmung
 
-<sup>1</sup> Widerhandlungen gegen Vorschriften dieser Verordnung oder gegen Verfügungen, die in Anwendung dieser Verordnung erlassen werden, werden gemäss § 23 des kantonalen Übertretungsstrafgesetzes vom 15. Juni 1978 bestraft, soweit nicht eidgenössische Strafbestimmungen Anwendung finden.
+<sup>1</sup> Widerhandlungen gegen Vorschriften dieser Verordnung oder gegen Verfügungen, die in Anwendung dieser Verordnung erlassen werden, werden mit Busse bestraft. Vorbehalten bleiben die einschlägigen Bestimmungen des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937 und des Strassenverkehrsgesetzes (SVG) vom 19. Dezember 1958. \*
 
 # E. Übergangs- und Schlussbestimmungen
 
@@ -439,6 +439,7 @@ KB 23.08.2014
 | 30.10.2018 | 01.03.2019 | § 18 Abs. 4 | geändert | KB 03.11.2018 |
 | 30.10.2018 | 01.03.2019 | § 19 | aufgehoben | KB 03.11.2018 |
 | 30.10.2018 | 01.03.2019 | § 21 Abs. 2 | aufgehoben | KB 03.11.2018 |
+| 05.05.2020 | 01.07.2020 | § 20 Abs. 1 | geändert | KB 09.05.2020 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -530,6 +531,7 @@ KB 23.08.2014
 | § 15 <sup>bis</sup> | 30.10.2018 | 01.03.2019 | eingefügt | KB 03.11.2018 |
 | § 18 Abs. 4 | 30.10.2018 | 01.03.2019 | geändert | KB 03.11.2018 |
 | § 19 | 30.10.2018 | 01.03.2019 | aufgehoben | KB 03.11.2018 |
+| § 20 Abs. 1 | 05.05.2020 | 01.07.2020 | geändert | KB 09.05.2020 |
 | § 21 Abs. 2 | 30.10.2018 | 01.03.2019 | aufgehoben | KB 03.11.2018 |
 
 [^1]: SG 724.100
