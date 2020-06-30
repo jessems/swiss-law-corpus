@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "276"
 title: "Kantonsratsbeschluss über die Zahl und den Beschäftigungsgrad der Staatsanwältinnen und -anwälte und der Jugendanwältinnen und -anwälte"
 lang: "de"
-version: "2016-04-01"
-source: "https://www.lexfind.ch/tolv/184697/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/188939/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11800"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Kantonsratsbeschluss
 über die Zahl und den Beschäftigungsgrad
 der Staatsanwältinnen und -anwälte
 und der Jugendanwältinnen und -anwälte
-vom 10. Mai 2010 (Stand 1. April 2016)
+vom 10. Mai 2010 (Stand 1. Juli 2020)
 
 Der Kantonsrat des Kantons Luzern,
 gestützt auf § 61 Absatz 1 des Justizgesetzes vom 10. Mai 20101, *
@@ -25,10 +25,9 @@ beschliesst:
 Staatsanwältinnen und -anwälte
 Die Zahl und der Beschäftigungsgrad der Staatsanwältinnen und -anwälte werden wie
 folgt festgelegt: *
-a. * 33 vollamtliche Staatsanwältinnen oder -anwälte,
-b.
-2 hauptamtliche Staatsanwältinnen oder -anwälte mit einem Beschäftigungsgrad
-von 80 beziehungsweise 50 Prozent.
+a. * 35 vollamtliche Staatsanwältinnen oder -anwälte,
+b. * 4 hauptamtliche Staatsanwältinnen oder -anwälte mit einem Beschäftigungsgrad
+von 80 Prozent (1 Stelle) beziehungsweise 50 Prozent (3 Stellen).
 1
 
 § 2
@@ -91,6 +90,8 @@ Ingress
 § 1 Abs. 1
 § 1 Abs. 1, a.
 § 1 Abs. 1, a.
+§ 1 Abs. 1, a.
+§ 1 Abs. 1, b.
 
 Beschlussdatum
 10.05.2010
@@ -98,6 +99,8 @@ Beschlussdatum
 14.09.2015
 10.12.2012
 14.09.2015
+18.05.2020
+18.05.2020
 
 Inkrafttreten
 01.01.2011
@@ -105,9 +108,13 @@ Inkrafttreten
 01.04.2016
 01.01.2013
 01.04.2016
+01.07.2020
+01.07.2020
 
 Änderung
 Erstfassung
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -119,6 +126,8 @@ G 2015 231
 G 2015 231
 G 2012 393
 G 2015 231
+G 2020-042
+G 2020-042
 
 4
 
@@ -131,6 +140,8 @@ Beschlussdatum
 14.09.2015
 14.09.2015
 14.09.2015
+18.05.2020
+18.05.2020
 
 Inkrafttreten
 01.01.2011
@@ -138,6 +149,8 @@ Inkrafttreten
 01.04.2016
 01.04.2016
 01.04.2016
+01.07.2020
+01.07.2020
 
 Element
 Erlass
@@ -145,9 +158,13 @@ Erlass
 Ingress
 § 1 Abs. 1
 § 1 Abs. 1, a.
+§ 1 Abs. 1, a.
+§ 1 Abs. 1, b.
 
 Änderung
 Erstfassung
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -159,3 +176,5 @@ G 2012 393
 G 2015 231
 G 2015 231
 G 2015 231
+G 2020-042
+G 2020-042
