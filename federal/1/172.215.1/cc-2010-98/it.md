@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/98"
 title: "Ordinanza del 17 febbraio 2010 sull'organizzazione del Dipartimento federale delle finanze (Org-DFF)"
 short: "Org-DFF"
 lang: "it"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/98/20200101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-98-20200101-it-pdf-a.pdf"
+version: "2020-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/98/20200701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-98-20200701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ delle finanze
 172.215.1
 
 (Org-DFF)
-del 17 febbraio 2010 (Stato 1° gennaio 2020)
+del 17 febbraio 2010 (Stato 1° luglio 2020)
 
 Il Consiglio federale svizzero,
 visti gli articoli 43 capoverso 2 e 47 capoverso 2 della legge federale
@@ -113,13 +113,13 @@ prestazioni relative al supporto: garantire la fornitura economica di attività
 ripetitive e standardizzate tramite centri di servizi.
 
 4 Nel perseguire questi obiettivi, il DFF tiene conto degli sviluppi a livello europeo e
-
 mondiale. In particolare difende – in collaborazione con il Dipartimento federale
 degli affari esteri (DFAE), il Dipartimento federale dell’economia, della formazione
 e della ricerca (DEFR)3 (economia esterna), la Banca nazionale svizzera (BNS) e
 l’Autorità federale di vigilanza sui mercati finanziari (FINMA) – nei confronti
 dell’estero gli interessi della Svizzera per quanto riguarda le questioni finanziarie,
 fiscali e monetarie internazionali.
+
 Art. 2
 
 Principi delle attività dipartimentali
@@ -523,11 +523,10 @@ garantisce un impiego parsimonioso ed economico delle risorse finanziarie e
 del personale;
 
 c.33 promuove, all’interno dell’Amministrazione federale, la parità dei sessi;
-d.34 …
+d.34 ...
 e.35 garantisce una formazione e un perfezionamento del personale conformi alle
 esigenze e alla prassi; fa eccezione la formazione specializzata.
 2 Allo scopo di perseguire i suoi obiettivi, l’UFPER svolge in particolare le seguenti
-
 funzioni:
 
 31
@@ -738,9 +737,9 @@ Nuovo testo giusta il n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 202
 
 Organizzazione del DFF. O
 
-172.215.1
-
 a.
+
+172.215.1
 
 sorveglia e controlla il traffico viaggiatori e il traffico merci attraverso il
 confine doganale;
@@ -925,8 +924,8 @@ del processo logistico:
 3. delle unità aggregate a livello amministrativo all’Amministrazione federale.
 
 2 Allo scopo di perseguire i suoi obiettivi, l’UFCL svolge in particolare le seguenti
-
 funzioni:
+
 a.
 
 provvede a una gestione immobiliare integrale;
@@ -1005,26 +1004,23 @@ b.
 promuovere, per mezzo delle tecnologie dell’informazione e della comunicazione, un’amministrazione efficiente, vicina ai cittadini ed economica nei
 governi e nelle amministrazioni pubbliche di tutta la Svizzera;
 
-c.
-
-sostenere l’esercizio sicuro di infrastrutture dell’informazione d’importanza
-vitale in Svizzera.
-
+c.54 ...
 4 Allo scopo di perseguire i suoi obiettivi, l’ODIC svolge in particolare i compiti e le
 
-funzioni menzionati nell’ordinanza del 9 dicembre 201154 sull’informatica
+funzioni menzionati nell’ordinanza del 9 dicembre 201155 sull’informatica
 nell’Amministrazione federale.
 
 Capitolo 3:
 Unità amministrative dell’Amministrazione federale decentralizzata
 Sezione 1: ...
-Art. 21 e 2255
+Art. 21 e 2256
 
 52
 53
 
 54
 55
+56
 
 14
 
@@ -1033,6 +1029,8 @@ del 9 dic. 2014 (RS 933.01).
 Introdotta dal n. I dell’O del 17 ago. 2011 (RU 2011 3787). Nuovo testo giusta l’all.
 n. 3 dell’O del 9 dic. 2011 sull’informatica nell’Amministrazione federale, in vigore dal
 1° gen. 2012 (RU 2011 6093).
+Abrogata dall’all. n. 2 dell’O del 27 mag. 2020 sui ciber-rischi, con effetto dal 1° lug.
+2020 (RU 2020 2107).
 RS 172.010.58
 Abrogati dall’all. 2 n. II 4 dell’O del 15 set. 2017 sull’acol, con effetto dal 1° gen. 2018
 (RU 2017 5161).
@@ -1046,13 +1044,11 @@ Art. 23
 1 La FINMA è l’autorità che vigila sui mercati finanziari.
 2 Il suo ruolo, i suoi compiti, le sue competenze e la sua organizzazione sono disci-
 
-plinati nella LFINMA56.
+plinati nella LFINMA57.
 
 Sezione 3: Cassa pensioni della Confederazione PUBLICA
 Art. 24
-1 La Cassa pensioni della Confederazione PUBLICA attua la previdenza professio-
-
-nale per i datori di lavoro di cui all’articolo 4 della legge del 20 dicembre 200657 su
+1 La Cassa pensioni della Confederazione PUBLICA attua la previdenza professionale per i datori di lavoro di cui all’articolo 4 della legge del 20 dicembre 200658 su
 PUBLICA.
 2 Il suo ruolo, i suoi compiti, le sue competenze e la sua organizzazione sono disci-
 
@@ -1087,8 +1083,8 @@ Pareri all’attenzione del Consiglio federale
 Nell’ambito della procedura di corapporto il CDF può formulare autonomamente
 pareri all’attenzione del Consiglio federale.
 
-56
 57
+58
 
 RS 956.1
 RS 172.222.1
@@ -1109,19 +1105,19 @@ Art. 28
 
 Diritto previgente: abrogazione
 
-Ordinanza dell’11 dicembre 200058 sull’organizzazione del Dipartimento federale
+Ordinanza dell’11 dicembre 200059 sull’organizzazione del Dipartimento federale
 delle finanze è abrogata.
 Art. 29
 
 Modifica del diritto vigente
 
 La modifica del diritto vigente è disciplinata nell’allegato.
-Art. 29a59
+Art. 29a60
 
 Disposizioni transitorie della modifica del 15 settembre 2017
 
 Fino all’entrata in vigore degli articoli 27, 38, 52, 71 e 76b della modifica del
-30 settembre 201660 della legge del 2 giugno 193261 sull’alcool (LAlc), l’AFD
+30 settembre 201661 della legge del 2 giugno 193262 sull’alcool (LAlc), l’AFD
 svolge tutti i compiti previsti nella legislazione sull’alcol, con le seguenti eccezioni:
 a.
 
@@ -1137,21 +1133,21 @@ c.
 la RFA gestisce l’azienda di Schachen, nel Cantone di Lucerna, e conclude
 tutti i negozi giuridici ad essa connessi.
 
-Art. 29b62
+Art. 29b63
 
 Disposizione transitoria della modifica del 28 settembre 2018
 
 Fino all’entrata in vigore degli articoli 71 e 76b della modifica del 30 settembre
-201663 della LAlc64:
+201664 della LAlc65:
 
-58
 59
 60
 61
 62
-
 63
+
 64
+65
 
 16
 
@@ -1195,9 +1191,9 @@ Allegato
 (art. 29)
 
 Modifica del diritto vigente
-…65
+...66
 
-65
+66
 
 18
 
