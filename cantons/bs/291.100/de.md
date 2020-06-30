@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "291.100"
 title: "Advokaturgesetz"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/291.100/versions/3831/show_as_json"
+version: "2020-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/291.100/versions/4911/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4114"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Advokaturgesetz
 
-Vom 15. Mai 2002 (Stand 1. Juli 2016)
+Vom 15. Mai 2002 (Stand 1. Juli 2020)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -265,6 +265,15 @@ ist das Auftreten als berufsmässige Vertretung vor den Gerichten des Kantons Ba
 
 <sup>4</sup> Für die Eintragung in das kantonale Anwaltsregister gilt § 13.
 
+# VI<sup>bis</sup>. Strafbestimmungen \*
+
+###### § 28a \* Strafbestimmungen
+
+<sup>1</sup> Mit Busse bis CHF 40'000 wird bestraft, wer:
+
+- a) ohne Berechtigung die Tätigkeit einer Advokatin oder eines Advokaten ausübt oder ohne Eintragung in einem kantonalen Anwaltsregister berufsmässig Dritte vor den Gerichten des Kantons Basel-Stadt vertritt;
+- b) ohne ein Anwaltspatent zu besitzen die Bezeichnung Advokatin oder Advokat, Anwältin oder Anwalt, Advokaturbüro oder Anwaltskanzlei oder gleichwertige Bezeichnungen verwendet.
+
 # VII. Änderung und Aufhebung bisheriger Gesetze, Übergangs- und Schlussbestimmungen
 
 ###### § 29 Änderung und Aufhebung bisheriger Gesetze[^2]
@@ -316,6 +325,8 @@ KB 18.05.2002
 | 03.06.2015 | 01.07.2016 | § 9 Abs. 1 | geändert | KB 06.06.2015 |
 | 03.06.2015 | 01.07.2016 | § 15 Abs. 2 | geändert | KB 06.06.2015 |
 | 03.06.2015 | 01.07.2016 | § 16 Abs. 1 | geändert | KB 06.06.2015 |
+| 13.02.2019 | 01.07.2020 | Titel VI<sup>bis</sup>. | eingefügt | KB 16.02.2019 |
+| 13.02.2019 | 01.07.2020 | § 28a | eingefügt | KB 16.02.2019 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -332,6 +343,8 @@ KB 18.05.2002
 | § 16 Abs. 1 | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
 | § 21 Abs. 3 | 14.10.2009 | 29.11.2009 | geändert | - |
 | § 28 Abs. 1 | 06.06.2007 | 11.05.2008 | geändert | - |
+| Titel VI<sup>bis</sup>. | 13.02.2019 | 01.07.2020 | eingefügt | KB 16.02.2019 |
+| § 28a | 13.02.2019 | 01.07.2020 | eingefügt | KB 16.02.2019 |
 
 [^1]: SR 935.61.
 [^2]: § 29: Diese Änderungen anderer Erlasse werden hier nicht abgedruckt.
