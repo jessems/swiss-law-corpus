@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/709"
 title: "Ordonnance du DEFR du 15 novembre 2016 sur l'utilisation des indications de provenance suisses pour les denrées alimentaires (OIPSD-DEFR)"
 short: "OIPSD-DEFR"
 lang: "fr"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/709/20200101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-709-20200101-fr-pdf-a.pdf"
+version: "2020-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/709/20200701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-709-20200701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance du DEFR
 sur l’utilisation des indications de provenance suisses
 pour les denrées alimentaires
 (OIPSD-DEFR)
-du 15 novembre 2016 (Etat le 1er janvier 2020)
+du 15 novembre 2016 (Etat le 1er juillet 2020)
 
 Le Département fédéral de l’économie, de la formation et de la recherche (DEFR),
 vu les art. 8 et 9, al. 1, de l’ordonnance du 2 septembre 2015 sur l’utilisation des
@@ -68,7 +68,7 @@ Amidon de blé
 Amidon natif de blé;
 Pour utilisation dans la masse de remplissage et la pâte.
 
-31.12.2020
+31.12.2022
 
 Blé tendre
 Protéines: min. 14 %;
@@ -148,8 +148,8 @@ instantanées.
 31.12.2021
 
 Nouvelle teneur selon le ch. I de l’O du DEFR du 1er juin 2018 (RO 2018 2335). Mise à
-jour par le ch. I des O du DEFR du 7 nov. 2018 (RO 2018 4321) et du 19 nov. 2019, en
-vigueur depuis le 1er janv. 2020 (RO 2019 4299).
+jour par le ch. I des O du DEFR du 7 nov. 2018 (RO 2018 4321), du 19 nov. 2019
+(RO 2019 4299) et du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2121).
 RS 817.022.17
 
 Utilisation des indications de provenance suisses
@@ -164,9 +164,9 @@ la dérogation
 
 Spécification
 
-31.12.2020
 Concentré de
 Protéines (N x 6,38): 45–92 % dans l’extrait sec;
+31.12.2022
 protéines de petit- Lactose: 3–45 %;
 lait au min. 43 % Matière grasse: 1,5–6,0 %;
 de teneur en
@@ -184,9 +184,7 @@ de l’ordonnance du DFI du 16 décembre 2016 sur l’hygiène
 Pour utilisation dans les préparations pour nourrissons, dans
 les préparations de suite, dans les aliments diététiques destinés
 à des fins médicales spéciales au sens de l’OBNP ou du droit
-étranger et dans les aliments spéciaux dont les caractéristiques
-nutritionnelles sont fixées dans l’ordonnance du DFI du 23
-novembre 2005 sur les aliments spéciaux6.
+étranger.
 Concentré
 Concentré de purée de framboises avec ou sans pépins;
 31.12.2020
@@ -211,39 +209,46 @@ préparations à
 base de céréales
 pour bébés
 
-Teneur en mycotoxines selon l’ordonnance du 16 décembre 31.12.2020
-2016 sur les contaminants (OCont)7 pour les préparations à
+Teneur en mycotoxines selon l’ordonnance du 16 décembre 31.12.2021
+2016 sur les contaminants (OCont)6 pour les préparations à
 base de céréales et aliments pour bébés destinés aux nourrissons et aux enfants en bas âge.
 Pour utilisation dans les préparations à base de céréales
 destinées aux nourrissons et aux enfants en bas âge au sens du
-chap. 2, section 3, de l’ordonnance du DFI du 16 décembre
-2016 sur les denrées alimentaires destinées aux personnes
-ayant des besoins nutritionnels particuliers(OBNP)8.
+chap. 2, section 3, OBNP.
 
 Farine
 d’épeautre pour
 les préparations
 à base de céréales pour bébés
 
-Teneur en mycotoxines selon l’OCont pour les préparations 31.12.2020
+Teneur en mycotoxines selon l’OCont pour les préparations 31.12.2021
 à base de céréales et aliments pour bébés destinés
 aux nourrissons et aux enfants en bas âge.
 Pour utilisation dans les préparations à base de céréales
 destinées aux nourrissons et aux enfants en bas âge au sens du
-chap. 2, section 3, OBNP
+chap. 2, section 3, OBNP.
+
+Farine de seigle
+pour les préparations à base de
+céréales pour
+bébés
+
+Teneur en mycotoxines selon l’OCont pour les préparations
+à base de céréales et aliments pour bébés destinés
+aux nourrissons et aux enfants en bas âge.
+Pour utilisation dans les préparations à base de céréales
+destinées aux nourrissons et aux enfants en bas âge au sens
+du chap. 2, section 3, OBNP.
 
 4
 5
 6
-7
-8
+
+31.12.2021
 
 RS 817.022.104
 RS 817.024.1
-RO 2005 5953, 2006 4919, 2007 1065, 2008 961 6035, 2009 1997, 2010 973 4615, 2011
-6253, 2013 4919, 2014 405
 RS 817.022.15
-RS 817.022.104
 
 3
 
@@ -257,20 +262,6 @@ Spécification
 
 Limitation de
 la dérogation
-
-Farine de seigle
-pour les préparations à base de
-céréales pour
-bébés
-
-Teneur en mycotoxines selon l’OCont pour les préparations
-à base de céréales et aliments pour bébés destinés
-aux nourrissons et aux enfants en bas âge.
-Pour utilisation dans les préparations à base de céréales
-destinées aux nourrissons et aux enfants en bas âge au sens
-du chap. 2, section 3, OBNP
-
-31.12.2020
 
 Fécule de pommes de terre
 
@@ -297,15 +288,17 @@ Gélatine pour
 Gélatine alimentaire issue de matières premières bovines ou 31.12.2020
 la fabrication de porcines selon les art. 11 et 12 de l’ordonnance du DFI du
 denrées alimen- 16 décembre 2016 sur les denrées alimentaires d’origine
-taires contenant de animale (ODAIAn)9;
+taires contenant de animale (ODAIAn)7;
 Résistance de gel (Bloom): 100–270 g selon les Official
 la gélatine
-Methods of Analyses of AOAC International de 201610;
+Methods of Analyses of AOAC International de 20168;
 Pour utilisation dans les oursons de gomme et autres produits
 présentant une part de gélatine de 4–12 %.
 Haricots blancs
 
 Pour utilisation dans des articles de boulangerie-biscuiterie
+
+31.12.2020
 
 Lactose
 
@@ -317,15 +310,38 @@ Pour utilisation dans le fromage fondu, dans les préparations
 contenant du lait, dans les crèmes battues et les crèmes supportant la cuisson, dans les confiseries ainsi que dans la masse
 de remplissage pour articles de boulangerie.
 
+Lactose pour
+Lactose exempt d’eau dans l’extrait sec: min. 99 % m/m;
+31.12.2022
+aliments spéciaux Teneur en résidus de pesticides selon les annexes 2, 3 et 4 de
+l’ordonnance du DFI du 16 décembre 2016 sur les limites
+maximales applicables aux résidus de pesticides présents dans
+ou sur les produits d’origine végétale ou animale (OPOVA)9
+et l’art. 22 OBNP;
+Teneur maximale en mélamine: 1 mg/kg;
+Teneur maximale en plomb: 0,05 mg/kg poudre;
+Paramètres microbiologiques: selon l’annexe 1 et l’art. 69,
+al. 3, OHyg;
+Pour utilisation dans les denrées alimentaires destinées aux
+personnes ayant des besoins nutritionnels particuliers au sens
+de l’OBNP ou du droit étranger.
+Pour utilisation dans les aliments spéciaux dont les caractéris- 31.12.2021
+tiques nutritionnelles sont fixées dans l’ordonnance du DFI du
+23 novembre 2005 sur les aliments spéciaux10.
+
+7
+8
+
 9
 10
 
 4
 
-31.12.2020
-
 RS 817.022.108
 Ces méthodes peuvent être téléchargées contre paiement depuis le site d’AOAC International: www.aoac.org > Programs and Services > Publications > Official Methods of Analysis of AOAC INTERNATIONAL (OMA), 20th Edition (2016).
+RS 817.021.23
+RO 2005 5953, 2006 4919, 2007 1065, 2008 961 6035, 2009 1997, 2010 973 4615,
+2011 6253, 2013 4919, 2014 405
 
 Utilisation des indications de provenance suisses
 pour les denrées alimentaires. O du DEFR
@@ -339,33 +355,17 @@ la dérogation
 
 Spécification
 
-Lactose pour
-Lactose exempt d’eau dans l’extrait sec: min. 99 % m/m;
-31.12.2020
-aliments spéciaux Teneur en résidus de pesticides selon les annexes 2, 3 et 4 de
-l’ordonnance du DFI du 16 décembre 2016 sur les limites
-maximales applicables aux résidus de pesticides présents dans
-ou sur les produits d’origine végétale ou animale (OPOVA)11
-et l’art. 22 OBNP;
-Teneur maximale en mélamine: 1 mg/kg;
-Teneur maximale en plomb: 0,05 mg/kg poudre;
-Paramètres microbiologiques: selon l’annexe 1 et l’art. 69,
-al. 3, OHyg;
-Pour utilisation dans les denrées alimentaires destinées aux
-personnes ayant des besoins nutritionnels particuliers au sens
-de l’OBNP ou du droit étranger et dans les aliments spéciaux
-dont les caractéristiques nutritionnelles sont fixées dans
-l’ordonnance du DFI du 23 novembre 2005 sur les aliments
-spéciaux.
 Petit-lait en
 Protéines (N x 6,38): min. 10–13 %;
-31.12.2020
+31.12.2022
 poudre au
-Lactose: 80-90 %;
-min. 10-13 % de Matière grasse: < 1,5 %;
-teneur en proCendres: 0,6–3,0 %;
-téines, déminérali- Exigences en matière de résidus de pesticides selon l’art. 22,
-sé
+Lactose: 80–90 %;
+min. 10–13 %
+Matière grasse: < 1,5 %;
+de teneur en
+Cendres: 0,6–3,0 %;
+protéines, déminé- Exigences en matière de résidus de pesticides selon l’art. 22,
+ralisé
 al. 4, OBNP;
 Exigences concernant d’autres contaminants: teneur maximale
 en mélamine: 1 mg/kg, teneur maximale en plomb: 0,05
@@ -373,10 +373,7 @@ mg/kg; paramètres microbiologiques particuliers: selon
 l’art. 69, al. 3, OHyg;
 Pour utilisation dans les préparations pour nourrissons, dans
 les préparations de suite au sens du chapitre 2, sections 1 et 2,
-OBNP ou du droit étranger et dans les aliments spéciaux dont
-les caractéristiques nutritionnelles sont fixées dans
-l’ordonnance du DFI du 23 novembre 2005 sur les aliments
-spéciaux.
+OBNP ou du droit étranger.
 Poudre caraméli- À base de sucre, de graisse et de composants du lait. Teneur
 sée
 en graisse 22 %, en protéines 8 %. Pour utilisation dans le
@@ -411,20 +408,6 @@ graisse végétale, d’extrait de malt, de crème en poudre, de lait
 maigre en poudre et d’émulsifiants. Pour une utilisation dans
 la biscuiterie
 
-11
-
-RS 817.021.23
-
-5
-
-232.112.11
-
-Produits naturels
-
-Propriété industrielle
-
-Spécification
-
 Protéines du petit- Protéines du petit-lait en poudre;
 lait en poudre,
 Extrait sec: max. 85 %;
@@ -436,9 +419,6 @@ Lactose: 35 %;
 Pour utilisation dans la masse de remplissage pour articles
 lactose 35 %
 de boulangerie et dans les préparations à base de fromage.
-
-Limitation de
-la dérogation
 
 31.12.2020
 
@@ -465,11 +445,24 @@ Extrait sec: 99 %;
 Valeur pH: 3,0–4,5;
 Pour utilisation dans la masse claire de chocolat au lait.
 
+5
+
+232.112.11
+
+Propriété industrielle
+
+Produits naturels
+
+Spécification
+
+Limitation de
+la dérogation
+
 Sucre cristallisé
 bio issu de betteraves sucrières
 
-Sucre cristallisé bio issu de betteraves sucrières produit selon 31.12.2020
-l’ordonnance du 22 septembre 1997 sur l’agriculture biologique12;
+Sucre cristallisé bio issu de betteraves sucrières produit selon 31.12.2022
+l’ordonnance du 22 septembre 1997 sur l’agriculture biologique11;
 Pour utilisation dans des produits conformes à l’ordonnance
 sur l’agriculture biologique.
 
@@ -488,7 +481,7 @@ Vin industriel
 pour la fabrication de fondue
 prête à l’emploi
 
-12
+11
 
 6
 
@@ -499,7 +492,7 @@ pour les denrées alimentaires. O du DEFR
 
 232.112.11
 
-Annexe 213
+Annexe 212
 (art. 2)
 
 Produits naturels destinés à un usage précis
@@ -581,7 +574,7 @@ Cendres: max. 0,1 %.
 
 31.12.2022
 
-13
+12
 
 Nouvelle teneur selon le ch. I de l’O du DEFR du 1er juin 2018, en vigueur depuis le
 1er janv. 2019 (RO 2018 2335).
@@ -616,7 +609,7 @@ du 16 décembre 2016 sur
 les denrées alimentaires
 destinées aux personnes
 ayant des besoins nutritionnels particuliers
-(OBNP)14 ou selon le
+(OBNP)13 ou selon le
 droit étranger.
 
 31.12.2022
@@ -627,12 +620,12 @@ DFI du 16 décembre 2016 sur les
 limites maximales applicables aux
 résidus de pesticides présents dans
 ou sur les produits d’origine
-végétale ou animale (OPOVA)15 et
+végétale ou animale (OPOVA)14 et
 l’art. 22 OBPN;
 Paramètres microbiologiques: selon
 l’annexe 1 de l’ordonnance du DFI
 du 16 décembre 2016 sur l’hygiène
-(OHyg)16.
+(OHyg)15.
 
 Germes de blé Pour utilisation dans les
 granulés de germes de
@@ -677,10 +670,10 @@ Pour la transformation
 industrielle en denrées
 alimentaires
 
+13
 14
 15
 16
-17
 
 8
 
@@ -692,7 +685,7 @@ RS 817.022.108
 Miel au sens de l’art. 96 de l’ordon- 31.12.2022
 nance du DFI du 16 décembre 2016
 sur les denrées alimentaires
-d’origine animale (ODAIAn)17;
+d’origine animale (ODAIAn)16;
 Homogène en ce qui concerne la
 consistance et la saveur;
 Transformabilité industrielle, en
