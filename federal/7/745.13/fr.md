@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/740"
 title: "Ordonnance du 4 novembre 2009 sur les horaires (OH)"
 short: "OH"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/740/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-740-20100101-fr-pdf-a.pdf"
+version: "2020-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/740/20200701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-740-20200701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les horaires
 745.13
 
 (OH)
-du 4 novembre 2009 (Etat le 1er janvier 2010)
+du 4 novembre 2009 (Etat le 1er juillet 2020)
 
 Le Conseil fédéral suisse,
 vu l’art. 13, al. 3, de la loi du 20 mars 2009 sur le transport de voyageurs (LTV)1,
@@ -57,11 +57,12 @@ Contenu et durée de validité de l’horaire
 Suisse et valable pour une période déterminée (période d’horaire). Celle-ci est en
 général de deux ans.
 2 L’OFT détermine le début et la fin de la période d’horaire; ce faisant, il tient
+
 compte des réglementations des pays voisins.
 
 Section 2
 
-Etablissement de l’horaire
+Établissement de l’horaire
 
 Art. 3
 
@@ -89,8 +90,8 @@ l’établissement des horaires par ligne;
 
 c.
 
-l’attribution provisoire des sillons selon l’ordonnance du 25 novembre 1998
-sur l’accès au réseau ferroviaire (OARF)2;
+l’attribution provisoire des sillons2 selon l’ordonnance du 25 novembre 1998
+sur l’accès au réseau ferroviaire (OARF)3;
 
 d.
 
@@ -116,7 +117,6 @@ tances, lequel servira de base pour la planification de l’offre donnant droit 
 indemnisation et pour l’élaboration du projet d’horaire. Elles le présentent à l’OFT,
 à la Direction générale des douanes et aux cantons.
 2 Le projet de trafic longues distances concerne le trafic suisse longues distances et
-
 le trafic international.
 3 La Direction générale des douanes se prononce sur le trafic transfrontalier.
 4 L’OFT et les cantons peuvent soumettre aux entreprises des demandes motivées de
@@ -131,27 +131,24 @@ Projet d’horaire
 
 Une fois que les commanditaires ont décidé quelles offres retenir dans l’horaire et
 que les gestionnaires de l’infrastructure ont attribué provisoirement les sillons selon
-l’OARF3, les entreprises établissent un projet d’horaire pour les lignes du trafic
+l’OARF4, les entreprises établissent un projet d’horaire pour les lignes du trafic
 régional et du trafic longues distances.
 Art. 6
 
 Horaire définitif
 
-Lorsque les sillons sont attribués définitivement sur la base de l’OARF4, les entreprises établissent l’horaire définitif. Celui-ci est contraignant sous réserve de
+Lorsque les sillons sont attribués définitivement sur la base de l’OARF5, les entreprises établissent l’horaire définitif. Celui-ci est contraignant sous réserve de
 l’art. 11.
-Art. 7
-
-Consultation des milieux intéressés
-
-Durant la procédure d’établissement de l’horaire, les cantons consultent de manière
-appropriée les milieux intéressés. A cette fin, l’OFT met à disposition une plateforme Internet accessible au public.
 
 2
 3
 4
+5
 
 2
 
+Nouvelle expression en vigueur depuis le 1er juil. 2020, ne concerne que le texte italien
+(RO 2020 1915).
 RS 742.122
 RS 742.122
 RS 742.122
@@ -160,6 +157,12 @@ RS 742.122
 
 Horaires. O
 
+Art. 7
+
+Consultation des milieux intéressés
+
+Durant la procédure d’établissement de l’horaire, les cantons consultent de manière
+appropriée les milieux intéressés. À cette fin, l’OFT met à disposition une plateforme Internet accessible au public.
 Art. 8
 
 Coordination
@@ -182,7 +185,6 @@ Principes
 
 1 Les horaires sont publiés officiellement pour un an (année d’horaire).
 2 Il n’est pas obligatoire de publier officiellement les horaires pour les lignes servant
-
 au trafic local et pour les offres sans fonction de desserte. Mais il faut publier au
 moins la désignation des lignes et leurs heures d’exploitation. Les horaires doivent
 par ailleurs être transmis à un service désigné par l’OFT pour qu’ils soient intégrés
@@ -218,24 +220,21 @@ Modification de l’horaire pendant la durée de validité
 peut être modifié lorsqu’il se produit des circonstances qui étaient
 imprévisibles au moment de son élaboration.
 
-2 Une entreprise qui a l’intention de modifier son horaire est tenue de présenter le
-
-projet de modification à l’OFT au moins huit semaines avant l’entrée en vigueur
-prévue et informer les cantons concernés. Si la modification concerne le trafic transfrontalier, elle en informe aussi la Direction générale des douanes. Il y a lieu de
-justifier la modification.
-
 3
 
 745.13
 
 Transport de voyageurs
 
+2 Une entreprise qui a l’intention de modifier son horaire est tenue de présenter le
+projet de modification à l’OFT au moins huit semaines avant l’entrée en vigueur
+prévue et informer les cantons concernés. Si la modification concerne le trafic transfrontalier, elle en informe aussi la Direction générale des douanes. Il y a lieu de
+justifier la modification.
 3 Les
 
 modifications qui concernent des prestations commandées sur la base de
-l’ordonnance du 11 novembre 2009 sur l’indemnisation du trafic régional des voyageurs5 ou qui leur portent atteinte ne peuvent être effectuées qu’avec l’accord des
+l’ordonnance du 11 novembre 2009 sur l’indemnisation du trafic régional des voyageurs6 ou qui leur portent atteinte ne peuvent être effectuées qu’avec l’accord des
 commanditaires.
-
 4 Les entreprises publient les modifications au moins deux semaines avant leur mise
 
 en application, de manière à informer un nombre de clients aussi grand que possible.
@@ -250,7 +249,6 @@ interruption d’exploitation ne figurant pas dans l’horaire, à la fois à l�
 cause et la durée prévisible de l’interruption, mais aussi les mesures prises pour
 établir des liaisons provisoires.
 2 Les interruptions d’exploitation prévisibles doivent faire l’objet d’une publication
-
 officielle, sauf lorsque les correspondances et la desserte de tous les arrêts restent
 garanties.
 3 Les
@@ -276,6 +274,16 @@ Surveillance
 
 L’OFT veille à l’établissement, à la publication et au respect de l’horaire.
 
+6
+
+4
+
+RS 745.16
+
+745.13
+
+Horaires. O
+
 Section 5
 
 Dispositions finales
@@ -284,25 +292,16 @@ Art. 15
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 25 novembre 1998 sur les horaires6 est abrogée.
-
-5
-6
-
-4
-
-RS 745.16
-[RO 1999 698]
-
-745.13
-
-Horaires. O
-
+L’ordonnance du 25 novembre 1998 sur les horaires7 est abrogée.
 Art. 16
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2010.
+
+7
+
+[RO 1999 698]
 
 5
 
