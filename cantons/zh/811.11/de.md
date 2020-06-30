@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "811.11"
 title: "Verordnung über die universitären Medizinalberufe"
 lang: "de"
-version: "2015-09-01"
-source: "https://zh.odat.ch/cc/811.11-090.html"
+version: "2020-07-01"
+source: "https://zh.odat.ch/cc/811.11-109.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23027"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -230,19 +230,27 @@ Für die Beschäftigung von Chiropraktorinnen und Chiropraktoren in Spitälern, 
 
 ## 4. Abschnitt: Apothekerinnen und Apotheker
 
-###### § 24[^6] Tätigkeitsbereich
+###### § 24[^7] Tätigkeitsbereich
 
 <sup>1</sup> Bewilligungen der zuständigen Stelle berechtigen Heilmittel in Verkehr zu bringen.
 
 <sup>2</sup> Apothekerinnen und Apotheker dürfen in öffentlichen Apotheken Aufgaben zur Förderung und Erhaltung der Gesundheit sowie zur Verhütung von Krankheiten übernehmen, sofern sie aufgrund ihrer Fachkenntnisse befähigt sind, diese nach dem aktuellen Stand der Wissenschaften auszuführen.
 
-<sup>3</sup> Sie sind im Rahmen ihrer Berufsausübung zur Anwendung von verschreibungspflichtigen und nicht verschreibungspflichtigen Arzneimitteln berechtigt. Mit Bewilligung der Gesundheitsdirektion sind sie befugt, ohne ärztliche Verschreibung an gesunden Personen ab 16 Jahren folgende Impfungen vorzunehmen:
+<sup>3</sup> Sie sind im Rahmen ihrer Berufsausübung zur Anwendung von verschreibungspflichtigen und nicht verschreibungspflichtigen Arzneimitteln berechtigt. Mit Bewilligung der Gesundheitsdirektion sind sie befugt, ohne ärztliche Verschreibung an Personen ab 16 Jahren folgende Impfungen vorzunehmen:
 
 - a. Impfung gegen Grippe,
 - b. Impfung gegen Frühsommer-Meningoenzephalitis (FSME),
-- c. Folgeimpfungen Hepatitis A, Hepatitis B und Hepatitis A und B, wenn die erste Impfung durch eine Ärztin oder einen Arzt erfolgt ist.
+- c. Impfung gegen Hepatitis A und B,
+- d. Impfung gegen Diphtherie, Tetanus, Pertussis und Poliomyelitis.
 
-<sup>4</sup> Die Bewilligung nach Abs. 3 Satz 2 wird Apothekerinnen und Apothekern erteilt, die über eine genügende fachliche Aus- oder Weiterbildung verfügen.
+<sup>4</sup> Impfungen durch Apothekerinnen und Apotheker sind unzulässig bei Vorliegen einer
+
+- a. Kontraindikation,
+- b. Schwangerschaft,
+- c. Immunschwäche,
+- d. Autoimmunkrankheit.
+
+<sup>5</sup> Die Bewilligung nach Abs. 3 Satz 2 wird Apothekerinnen und Apothekern erteilt, die über eine genügende fachliche Aus- oder Weiterbildung verfügen.
 
 ###### § 25 Tätigkeit in Institutionen des Gesundheitswesens
 
@@ -321,3 +329,4 @@ Diese Verordnung tritt am 1. Juli 2008 in Kraft.
 [^4]: LS 810.1.
 [^5]: SR 832.102.
 [^6]: Fassung gemäss RRB vom 27. Mai 2015 (OS 70, 305; ABl 2015-06-05). In Kraft seit 1. September 2015 (ABl 2015-09-18).
+[^7]: Fassung gemäss RRB vom 29. April 2020 (OS 75, 310; ABl 2020-05-08). In Kraft seit 1. Juli 2020.
