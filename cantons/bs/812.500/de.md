@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "812.500"
 title: "Verordnung betreffend den Vollzug des Bundesgesetzes über die Heimarbeit vom 20. März 1981"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/812.500/versions/3893/show_as_json"
+version: "2020-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/812.500/versions/4964/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4234"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung betreffend den Vollzug des Bundesgesetzes über die Heimarbeit vom 20. März 1981 \*
 
-Vom 6. März 1984 (Stand 1. Juli 2016)
+Vom 6. März 1984 (Stand 1. Juli 2020)
 
 Der Regierungsrat des Kantons Basel-Stadt
 
@@ -53,13 +53,13 @@ was folgt:
 
 ###### § 7 Übertretungen (Art. 14 HArG)
 
-<sup>1</sup> Übertretungen des Bundesgesetzes werden von der Staatsanwaltschaft beurteilt. Die Überweisungen mit Antrag an die Staatsanwaltschaft erlässt das Amt für Wirtschaft und Arbeit (AWA)[^6]. Die Staatsanwaltschaft hat von jedem rechtskräftigen Urteil wegen Zuwiderhandlung gegen das Bundesgesetz dem Amt für Wirtschaft und Arbeit (AWA)[^7] ohne Verzug zwei Ausfertigungen zuzustellen. \*
+<sup>1</sup> Die Staatsanwaltschaft hat von jedem rechtskräftigen Urteil wegen Zuwiderhandlung gegen das Bundesgesetz dem Amt für Wirtschaft und Arbeit (AWA) ohne Verzug zwei Ausfertigungen zuzustellen. \*
 
 ###### § 8 Zivilrechtliche Streitigkeiten (Art. 342 und Art. 343 OR)
 
 <sup>1</sup> Zivilrechtliche Streitigkeiten zwischen Heimarbeitern und Arbeitgebern werden durch das Arbeitsgericht entschieden (Gesetz betreffend die Organisation der Gerichte und der Staatsanwaltschaft (Gerichtsorganisationsgesetz, GOG vom 3. Juni 2015). \*
 
-Diese Verordnung ist zu publizieren; sie wird sofort wirksam.[^8] Auf diesen Zeitpunkt wird die Verordnung betreffend den Vollzug des Bundesgesetzes über die Heimarbeit vom 12. Dezember 1940, vom 13. März 1942 aufgehoben.
+Diese Verordnung ist zu publizieren; sie wird sofort wirksam.[^6] Auf diesen Zeitpunkt wird die Verordnung betreffend den Vollzug des Bundesgesetzes über die Heimarbeit vom 12. Dezember 1940, vom 13. März 1942 aufgehoben.
 
 KB 10.03.1984
 
@@ -69,8 +69,8 @@ KB 10.03.1984
 |---|---|---|---|---|
 | 06.03.1984 | 11.03.1984 | Erlass | Erstfassung | KB 10.03.1984 |
 | 09.12.2008 | 01.01.2009 | Erlasstitel | geändert | - |
-| 28.06.2016 | 01.07.2016 | § 7 Abs. 1 | geändert | KB 02.07.2016 |
 | 28.06.2016 | 01.07.2016 | § 8 Abs. 1 | geändert | KB 02.07.2016 |
+| 05.05.2020 | 01.07.2020 | § 7 Abs. 1 | geändert | KB 09.05.2020 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -78,7 +78,7 @@ KB 10.03.1984
 |---|---|---|---|---|
 | Erlass | 06.03.1984 | 11.03.1984 | Erstfassung | KB 10.03.1984 |
 | Erlasstitel | 09.12.2008 | 01.01.2009 | geändert | - |
-| § 7 Abs. 1 | 28.06.2016 | 01.07.2016 | geändert | KB 02.07.2016 |
+| § 7 Abs. 1 | 05.05.2020 | 01.07.2020 | geändert | KB 09.05.2020 |
 | § 8 Abs. 1 | 28.06.2016 | 01.07.2016 | geändert | KB 02.07.2016 |
 
 [^1]: SR 822.31.
@@ -86,6 +86,4 @@ KB 10.03.1984
 [^3]: § 1: Heutige Bezeichnung «Amt für Wirtschaft und Arbeit (AWA)» eingeführt durch RRB vom 4. 11. 2003 (wirksam seit 1. 1. 2004). Ursprüngliche Bezeichnung «Amt für Gewerbe, Industrie und Berufsbildung». Dieser Name geändert durch RRB vom 13. 1. 1998 in «Kantonales Amt für Industrie, Gewerbe und Arbeit (KIGA)».
 [^4]: § 3 Abs. 1: Heutige Bezeichnung «Amt für Wirtschaft und Arbeit (AWA)» eingeführt durch RRB vom 4. 11. 2003 (wirksam seit 1. 1. 2004). Ursprüngliche Bezeichnung «Amt für Gewerbe, Industrie und Berufsbildung». Dieser Name geändert durch RRB vom 13. 1. 1998 in «Kantonales Amt für Industrie, Gewerbe und Arbeit (KIGA)».
 [^5]: § 4 Abs. 1: Heutige Bezeichnung «Amt für Wirtschaft und Arbeit (AWA)» eingeführt durch RRB vom 4. 11. 2003 (wirksam seit 1. 1. 2004). Ursprüngliche Bezeichnung «Amt für Gewerbe, Industrie und Berufsbildung». Dieser Name geändert durch RRB vom 13. 1. 1998 in «Kantonales Amt für Industrie, Gewerbe und Arbeit (KIGA)».
-[^6]: § 7: Heutige Bezeichnung «Amt für Wirtschaft und Arbeit (AWA)» eingeführt durch RRB vom 4. 11. 2003 (wirksam seit 1. 1. 2004). Ursprüngliche Bezeichnung «Amt für Gewerbe, Industrie und Berufsbildung». Dieser Name geändert durch RRB vom 13. 1. 1998 in «Kantonales Amt für Industrie, Gewerbe und Arbeit (KIGA)».
-[^7]: § 7: Heutige Bezeichnung «Amt für Wirtschaft und Arbeit (AWA)» eingeführt durch RRB vom 4. 11. 2003 (wirksam seit 1. 1. 2004). Ursprüngliche Bezeichnung «Amt für Gewerbe, Industrie und Berufsbildung». Dieser Name geändert durch RRB vom 13. 1. 1998 in «Kantonales Amt für Industrie, Gewerbe und Arbeit (KIGA)».
-[^8]: Wirksam seit 11. 3. 1984.
+[^6]: Wirksam seit 11. 3. 1984.
