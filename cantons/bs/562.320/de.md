@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "562.320"
 title: "Verordnung betreffend Messen und Märkte in der Stadt Basel"
 lang: "de"
-version: "2017-02-26"
-source: "https://www.lexfind.ch/tolv/185966/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/222833/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3471"
 format: "pdf"
 ---
@@ -14,10 +14,9 @@ Messen und Märkte: Verordnung
 562.320
 
 Verordnung betreffend Messen und Märkte in der Stadt Basel
-Vom 16. Juni 2009 (Stand 26. Februar 2017)
+Vom 16. Juni 2009 (Stand 1. Juli 2020)
 Der Regierungsrat des Kantons Basel-Stadt,
-gestützt auf § 73 des Kantonalen Übertretungsstrafgesetzes 1) und gestützt auf § 1 des Gesetzes über
-die Inanspruchnahme der Allmend durch die Verwaltung und durch Private 2),
+gestützt auf § 50 des Gesetzes über die Nutzung des öffentlichen Raumes (NöRG) vom 16. Oktober 2013 1), 2)
 beschliesst:
 
 I. Allgemeine Bestimmungen
@@ -75,8 +74,8 @@ Die Bewilligungsbehörde kann zusätzlich zu den in dieser Verordnung enthaltene
 1)
 2)
 
-SG 253.100.
-SG 724.100.
+SG 724.100
+Fassung vom 5. Mai 2020, in Kraft seit 1. Juli 2020 (KB 09.05.2020)
 
 1
 
@@ -113,10 +112,9 @@ statt.
 2
 Als massgebliche Kriterien sind dabei in erster Linie zu beachten:
 a)
-die Attraktivität des Standes, insbesondere Angebot und Präsentation, unter Berücksichtigung
-des Charakters der Veranstaltung und des Publikumsbedürfnisses,
-b) das Rotationsprinzip: bei gleichwertigen Ständen hat regelmässig ein Wechsel stattzufinden,
-vorbehalten bleibt § 6 Abs. 3,
+die Attraktivität des Standes, insbesondere Angebot und Präsentation, unter Berücksichtigung des Charakters der Veranstaltung und des Publikumsbedürfnisses,
+b)
+das Rotationsprinzip: bei gleichwertigen Ständen hat regelmässig ein Wechsel stattzufinden, vorbehalten bleibt § 6 Abs. 3,
 c)
 das öffentliche Interesse an Ruhe, Ordnung und Sicherheit.
 1
@@ -351,7 +349,8 @@ Marktzeiten
 Es gelten folgende Marktzeiten:
 a)
 Montag bis Donnerstag: 08.00–14.00 Uhr
-b) Freitag und Samstag: 08.00–18.00 Uhr
+b)
+Freitag und Samstag: 08.00–18.00 Uhr
 
 Spätestens eine Stunde nach Marktschluss müssen alle Marktstände weggeräumt und der Marktplatz
 frei von Geschäften und Fahrzeugen sein.
@@ -449,9 +448,11 @@ Marktzeiten
 
 Es gelten folgende Marktzeiten:
 a)
-Barfüsserplatz: vom zweiten Mittwoch im Januar bis zum zweiten Mittwoch im Oktober jeweils am zweiten und vierten Mittwoch eines jeden Monats von 6.30–19.00 Uhr.
-b) Petersplatz: in der Zeit vom ersten Samstag im Januar bis zum ersten oder zweiten Samstag
-im Oktober sowie ab dem vierten Samstag im November bis am Samstag vor der Weih nachtswoche grundsätzlich jeden Samstag von 7.30–16.00 Uhr.
+Barfüsserplatz: vom zweiten Mittwoch im Januar bis zum zweiten Mittwoch im Oktober
+jeweils am zweiten und vierten Mittwoch eines jeden Monats von 6.30–19.00 Uhr.
+b)
+Petersplatz: in der Zeit vom ersten Samstag im Januar bis zum ersten oder zweiten Sams tag im Oktober sowie ab dem vierten Samstag im November bis am Samstag vor der
+Weihnachtswoche grundsätzlich jeden Samstag von 7.30–16.00 Uhr.
 
 2
 
@@ -482,13 +483,7 @@ Die Durchführung von Quartiermärkten wird auf Anfrage von Anspruchsgruppen des
 Quartiers geprüft und realisiert.
 1
 
-6
-
-Messen und Märkte: Verordnung
-
 § 37
-
-562.320
 
 Marktstandorte
 
@@ -497,25 +492,34 @@ Quartiermärkte werden auf geeigneten, von der Bewilligungsbehörde in Absprache
 
 7. Abschnitt: Weihnachtsbaummarkt
 § 38 13)
+13)
 
-Begriff
+…
+
+Aufgehoben am 14. Februar 2017, wirksam seit 26. Februar 2017 (KB 25.02.2017)
+
+6
+
+Messen und Märkte: Verordnung
 
 § 39 14)
 
-Marktzeiten
+…
 
 § 40 15)
 
-Marktstandorte
+…
+
+562.320
 
 8. Abschnitt: Zirkusse
 § 41 16)
 
-Begriff
+…
 
 § 42 17)
 
-Standort
+…
 
 III. Weitere Bestimmungen
 § 43
@@ -529,15 +533,19 @@ Die Bewilligung kann nach Mahnung und Gewährung des rechtlichen Gehörs insbeso
 a)
 Wenn die Voraussetzungen für die Erteilung nicht mehr bestehen oder Tatsachen bekannt
 werden, aufgrund derer die Bewilligung hätte verweigert werden müssen;
-b) Wenn die Betriebsführung zu Beanstandungen Anlass gibt;
+b)
+Wenn die Betriebsführung zu Beanstandungen Anlass gibt;
 c)
 Wenn die Gebühren nicht fristgerecht entrichtet werden;
-d) Wenn den Weisungen der Fachstelle Messen und Märkte oder der Kantonspolizei nicht Folge
-geleistet wird;
+d)
+Wenn den Weisungen der Fachstelle Messen und Märkte oder der Kantonspolizei nicht
+Folge geleistet wird;
 e)
-Wenn von der Bewilligung kein oder nicht gemäss den Vorgaben Gebrauch gemacht wird;
+Wenn von der Bewilligung kein oder nicht gemäss den Vorgaben Gebrauch gemacht
+wird;
 f)
-Wenn die in der Bewilligung festgelegten Bedingungen beziehungsweise Auflagen nicht befolgt werden.
+Wenn die in der Bewilligung festgelegten Bedingungen beziehungsweise Auflagen nicht
+befolgt werden.
 1
 
 Bei schwerwiegenden Verstössen oder wenn Gefahr in Verzug ist, kann der Stand überdies sofort
@@ -549,37 +557,38 @@ Als administrative Massnahme kann auch eine gebührenpflichtige Verwarnung ausge
 3
 
 § 44
-
-Strafrechtliche Massnahmen
-
-Die Abteilung Aussenbeziehungen und Standortmarketing ist ermächtigt, bei Verstössen gegen diese
-Verordnung oder den entsprechenden Vorschriften im Sinne der massgeblichen Bestimmungen zu verzeigen.
 1
 
-13)
-14)
-15)
-16)
-17)
+Strafbestimmungen 18)
 
-Aufgehoben am 14. Februar 2017, wirksam seit 26. Februar 2017 (KB 25.02.2017)
-Aufgehoben am 14. Februar 2017, wirksam seit 26. Februar 2017 (KB 25.02.2017)
-Aufgehoben am 14. Februar 2017, wirksam seit 26. Februar 2017 (KB 25.02.2017)
-§ 41 aufgehoben durch RRB vom 17. 9. 2013 (wirksam seit 1. 1. 2014).
-§ 42 aufgehoben durch RRB vom 17. 9. 2013 (wirksam seit 1. 1. 2014).
-
-7
-
-Messen und Märkte: Verordnung
+Wer den Vorschriften dieser Verordnung zuwiderhandelt, wird mit Busse bestraft. 19)
 
 § 45
-
-562.320
 
 Rechtspflege
 
 Das Rechtsmittelverfahren gegen auf diese Verordnung gestützte Verfügungen oder Entscheide richtet sich nach den Vorschriften des Gesetzes über die Organisation des Regierungsrates und der Ver waltung des Kantons Basel-Stadt.
 1
+
+14)
+15)
+16)
+17)
+18)
+19)
+
+Aufgehoben am 14. Februar 2017, wirksam seit 26. Februar 2017 (KB 25.02.2017)
+Aufgehoben am 14. Februar 2017, wirksam seit 26. Februar 2017 (KB 25.02.2017)
+§ 41 aufgehoben durch RRB vom 17. 9. 2013 (wirksam seit 1. 1. 2014).
+§ 42 aufgehoben durch RRB vom 17. 9. 2013 (wirksam seit 1. 1. 2014).
+Fassung vom 5. Mai 2020, in Kraft seit 1. Juli 2020 (KB 09.05.2020)
+Fassung vom 5. Mai 2020, in Kraft seit 1. Juli 2020 (KB 09.05.2020)
+
+7
+
+Messen und Märkte: Verordnung
+
+562.320
 
 IV. Schlussbestimmungen
 § 46
@@ -589,7 +598,8 @@ Aufhebung bisherigen Rechts
 Auf den Zeitpunkt des Wirksamwerdens dieser Verordnung werden folgende Verordnungen aufgehoben:
 a)
 Mess- und Fronfastenmarktordnung für die Stadt Basel vom 8. Januar 1921,
-b) Verordnung betreffend die Märkte in Basel vom 8. Oktober 1929,
+b)
+Verordnung betreffend die Märkte in Basel vom 8. Oktober 1929,
 c)
 Verordnung über die Zuteilung von Standplätzen im Bereich Messen und Märkte vom 28.
 März 2000.
