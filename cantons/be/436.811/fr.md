@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.811"
 title: "Verordnung über die Berner Fachhochschule"
 lang: "fr"
-version: "2018-02-01"
-source: "https://www.lexfind.ch/tolv/113817/fr"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/202055/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20975"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur la Haute école spécialisée bernoise (OHESB)
-du 05.05.2004 (état au 01.02.2018)
+du 05.05.2004 (état au 01.07.2020)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 57, alinéas 2 et 3 de la loi du 19 juin 2003 sur la Haute école spécia lisée bernoise (LHESB)1),
@@ -115,7 +115,7 @@ avec des tiers portant sur un montant total supérieur à 250'000 francs par an
 recteur ou de la rectrice. L’approbation tient compte de la liberté académique. *
 2
 
-Les autres contrats conclus avec des tiers doivent être portés à la connaissance du recteur ou de la rectrice. *
+Les autres contrats conclus avec des tiers doivent être portés à la connais sance du recteur ou de la rectrice. *
 3
 
 …*
@@ -485,13 +485,13 @@ et perçoivent une indemnité de fonction annuelle de 2000 à 20'000 francs. *
 
 Le conseil de l’école fixe l’ampleur de l’allégement horaire et le montant de
 l’indemnité de fonction dans un règlement qui doit être porté à la connaissance
-de la Direction de l’instruction publique et de la Direction des finances.
+de la Direction de l’instruction publique et de la culture et de la Direction des finances. *
 Art. 25
 
 Congés de recherche ou de formation
 1. Principe
 1
-Un congé de recherche ou de formation permet à un enseignant ou à une en seignante de consacrer généralement un semestre à des travaux scientifiques
+Un congé de recherche ou de formation permet à un enseignant ou à une enseignante de consacrer généralement un semestre à des travaux scientifiques
 ou à une formation continue dans son domaine de spécialité en étant déchargé
 de toute obligation d’enseignement.
 2
@@ -839,11 +839,7 @@ En pareils cas, la prévoyance professionnelle est conforme au minimum exigé
 par la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse,
 survivants et invalidité (LPP)1). Elle est confiée à une institution de prévoyance
 reconnue par la LPP.
-Art. 45a *
-
-…
-
-Art. 46 *
+Art. 45a–46 *
 
 …
 
@@ -868,34 +864,23 @@ L’admission aux études de bachelor est régie par la législation fédérale.
 Le conseil de l’école édicte un règlement d’admission aux études de bachelor
 qui détermine, pour chaque type d’études, les professions apparentées et les
 filières équivalant aux formations préalables prévues par la législation fédérale.
-Art. 50
+Art. 50–52 *
+
 1)
 
 RS 831.40
 
-…
+…*
 
 17
 
 436.811
 
-Art. 51 *
-
-…
-
-Art. 52 *
-
-…*
-
 Art. 53
-1
+1–2
 …*
 
 Examen d’admission *
-
-2
-
-…*
 
 3
 
@@ -905,7 +890,8 @@ examens d’admission prévus par la législation fédérale pour l’admission 
 études de bachelor. *
 4
 
-Le conseil de l’école fixe les modalités de l’examen d’admission dans un règlement soumis à l’approbation de la Direction de l’instruction publique.
+Le conseil de l’école fixe les modalités de l’examen d’admission dans un règlement soumis à l’approbation de la Direction de l’instruction publique et de la
+culture. *
 Art. 54 *
 
 …
@@ -913,7 +899,9 @@ Art. 54 *
 Art. 55 *
 Examen d’aptitude *
 1
-Le conseil de l’école fixe, dans un règlement soumis à l’approbation de la Direction de l’instruction publique, le contenu et les modalités des examens d’aptitude prévus par la législation fédérale pour l’admission aux études de bachelor.
+Le conseil de l’école fixe, dans un règlement soumis à l’approbation de la Direction de l’instruction publique et de la culture, le contenu et les modalités des
+examens d’aptitude prévus par la législation fédérale pour l’admission aux
+études de bachelor. *
 Art. 56 *
 Reconnaissance d’études *
 1
@@ -925,7 +913,7 @@ L’admission aux études de master est régie par la législation fédérale.
 2
 
 Le conseil de l’école peut fixer des conditions d’admission supplémentaires
-dans les règlements soumis à l’approbation de la Direction de l’instruction publique. *
+dans les règlements soumis à l’approbation de la Direction de l’instruction publique et de la culture. *
 Art. 57
 Immatriculation
 1
@@ -937,18 +925,20 @@ Restriction d’admission
 1
 Il y a restriction d’admission lorsque dans un département, un domaine de
 spécialité ou une filière d’études, le nombre de places est fixé. *
-
-436.811
 2
-
-18
-
-La fixation d’une restriction d’admission présuppose que
 
 a
 
+La fixation d’une restriction d’admission présuppose que
 la Haute école spécialisée bernoise ait pris les dispositions propres à éviter les restrictions;
-b * les ressources du canton et de la Haute école spécialisée bernoise ne
+
+436.811
+
+18
+
+b*
+
+les ressources du canton et de la Haute école spécialisée bernoise ne
 permettent pas d’améliorer la capacité d’accueil et que
 c
 la formation ne puisse plus être assurée autrement dans des conditions
@@ -956,10 +946,11 @@ satisfaisantes.
 3
 Le Conseil-exécutif fixe le nombre de places pour le département, le domaine
 de spécialité ou la filière d’études concernés pour la première année d’études,
-sur proposition de la Direction de l’instruction publique. *
+sur proposition de la Direction de l’instruction publique et de la culture. *
 4
 
-La Direction de l’instruction publique entend au préalable le recteur ou la rectrice et le département.
+La Direction de l’instruction publique et de la culture entend au préalable le
+recteur ou la rectrice et le département. *
 5
 
 La restriction d’admission est fixée pour une année d’études.
@@ -973,7 +964,7 @@ puisse être assuré et que la qualité de l’enseignement reste acceptable. *
 Art. 60
 3. Immatriculation en cas de restrictions d’admission
 1
-Dans les départements, domaines de spécialité et filières d’études pour lesquels des restrictions d’admission ont été fixées, les places sont attribuées en
+Dans les départements, domaines de spécialité et filières d’études pour les quels des restrictions d’admission ont été fixées, les places sont attribuées en
 fonction des aptitudes des candidats et des candidates. *
 2
 
@@ -983,11 +974,7 @@ organisé dans la branche considérée avant ou après l’admission.
 
 Elle est prescrite sur le plan du contenu par les départements et coordonnée
 par la direction de la haute école spécialisée. Sur proposition de cette dernière,
-le conseil de l’école édicte un règlement approuvé par la Direction de l’instruction publique.
-
-19
-
-436.811
+le conseil de l’école édicte un règlement approuvé par la Direction de l’instruction publique et de la culture. *
 
 3.3.3 … *
 Art. 61
@@ -997,10 +984,15 @@ Peut être admis dans la même filière d’études après une exclusion défini
 d’une haute école spécialisée telle que stipulée à l’article 25 LHESB, à l’expiration d’un délai de deux ans, quiconque peut attester d’une activité professionnelle de deux ans dans le domaine de spécialité de la filière de formation. Les
 autres conditions d’admission sont réservées. *
 
+19
+
+436.811
+
 3.3.4 Règlement-cadre pour les attestations de compétence *
 Art. 62
 1
-Le conseil de l’école édicte un règlement-cadre pour les attestations de compétence ainsi que les règlements d’études de la Haute école spécialisée bernoise, qui sont soumis à l’approbation de la Direction de l’instruction publique. *
+Le conseil de l’école édicte un règlement-cadre pour les attestations de compétence ainsi que les règlements d’études de la Haute école spécialisée bernoise, qui sont soumis à l’approbation de la Direction de l’instruction publique
+et de la culture. *
 
 4 Organisation
 4.1 Dispositions générales
@@ -1026,18 +1018,13 @@ Les indemnités suivantes sont versées chaque année:
 a
 b
 c
+d
 
 25'000 francs pour le président ou la présidente;
 20'000 francs pour le vice-président ou la vice-présidente;
 15'000 francs pour les autres membres du conseil de l’école disposant du
 droit de vote, ayant une charge de travail supplémentaire et ne faisant pas
 partie du personnel de la Haute école spécialisée bernoise;
-
-436.811
-d
-
-20
-
 5000 francs pour les autres membres du conseil de l’école disposant du
 droit de vote et ne faisant pas partie du personnel de la Haute école spécialisée bernoise.
 
@@ -1046,6 +1033,11 @@ Art. 66
 1
 En règle générale, l’année d’études commence le 1er août et se termine le 31
 juillet de l’année suivante. Les règlements d’études peuvent prévoir que l’année d’études s’étend du 1er février au 31 janvier de l’année suivante. *
+
+436.811
+
+20
+
 2
 
 L’année d’études se compose de deux semestres. Le semestre d’automne
@@ -1071,12 +1063,8 @@ Il contribue à coordonner la politique cantonale de l’enseignement supérieur
 et constitue la base de la participation du canton de Berne au plan de développement fédéral des hautes écoles.
 3
 
-La Direction de l’instruction publique assure la participation des Directions
-concernées, la Haute école spécialisée bernoise celle des unités administratives concernées.
-
-21
-
-436.811
+La Direction de l’instruction publique et de la culture assure la participation
+des Directions concernées, la Haute école spécialisée bernoise celle des unités administratives concernées. *
 
 5.1a Mandat de prestations *
 Art. 68 *
@@ -1085,7 +1073,8 @@ Le mandat de prestations du Conseil-exécutif est en général conclu pour une
 période de quatre ans.
 2
 
-La Direction de l’instruction publique élabore le mandat de prestations en collaboration avec la Haute école spécialisée bernoise.
+La Direction de l’instruction publique et de la culture élabore le mandat de
+prestations en collaboration avec la Haute école spécialisée bernoise. *
 3
 
 Les valeurs financières de référence liées à la fourniture des prestations sont
@@ -1094,6 +1083,11 @@ définies conformément à l’article 69e, alinéa 2.
 
 Des indicateurs et des valeurs cibles permettant d’évaluer la réalisation des
 objectifs sont fixés dans le mandat de prestations.
+
+21
+
+436.811
+
 5
 
 Si des coupes sont pratiquées dans le cadre de mesures visant à maintenir
@@ -1108,7 +1102,8 @@ Remise *
 La Haute école spécialisée bernoise présente chaque année à l’Office de l’enseignement supérieur son rapport de gestion comportant les priorités de l’exercice et l’état des comptes annuels.
 2
 
-La Direction de l’instruction publique détermine la date de la remise du rapport de gestion en tenant compte des processus cantonaux.
+La Direction de l’instruction publique et de la culture détermine la date de la
+remise du rapport de gestion en tenant compte des processus cantonaux. *
 3
 
 Le rapport de gestion est porté à la connaissance du Grand Conseil en même
@@ -1122,11 +1117,6 @@ Art. 69b * Comptes annuels
 1
 Les comptes annuels de la Haute école spécialisée bernoise se composent
 du bilan, du compte de résultat, du tableau des flux de trésorerie et d’une annexe.
-
-436.811
-
-22
-
 2
 
 L’annexe contient des informations complémentaires et explicatives
@@ -1134,18 +1124,24 @@ conformes aux normes de présentation des comptes de la comptabilité financièr
 3
 
 Les comptes annuels sont révisés par le Contrôle des finances du canton
-dans le délai fixé par la Direction de l’instruction publique sur la base des processus cantonaux.
+dans le délai fixé par la Direction de l’instruction publique et de la culture sur la
+base des processus cantonaux. *
 4
 
-La Direction de l’instruction publique présente les comptes annuels au
-Conseil-exécutif pour approbation accompagnés du rapport du Contrôle des finances.
+La Direction de l’instruction publique et de la culture présente les comptes annuels au Conseil-exécutif pour approbation accompagnés du rapport du
+Contrôle des finances. *
+
+436.811
+
+22
 
 5.1b.2 Rapport sur l’exécution des prestations et rapports
 intermédiaires *
 Art. 69c *
 1
 La Haute école spécialisée bernoise présente chaque année à la Direction de
-l’instruction publique un rapport intermédiaire rendant compte du niveau d’exécution du mandat de prestations.
+l’instruction publique et de la culture un rapport intermédiaire rendant compte
+du niveau d’exécution du mandat de prestations. *
 2
 
 En règle générale, il n’est pas nécessaire de réaliser un rapport intermédiaire
@@ -1154,7 +1150,8 @@ durant l’année de parution du rapport sur l’exécution des prestations.
 5.1c Procédure de controlling *
 Art. 69d *
 1
-Au moins un entretien de controlling est organisé chaque année entre la Direction de l’instruction publique et la Haute école spécialisée bernoise.
+Au moins un entretien de controlling est organisé chaque année entre la Direction de l’instruction publique et de la culture et la Haute école spécialisée
+bernoise. *
 2
 
 L’entretien de controlling permet d’évaluer le niveau de réalisation des objectifs contenus dans le mandat de prestations.
@@ -1165,28 +1162,27 @@ base de l’entretien.
 4
 
 Chaque année, dans le cadre de l’approbation des comptes annuels et de la
-lecture du rapport de gestion, la Direction de l’instruction publique établit un
-rapport à l’intention du Conseil-exécutif, dans lequel elle évalue le niveau de
-réalisation des objectifs.
+lecture du rapport de gestion, la Direction de l’instruction publique et de la
+culture établit un rapport à l’intention du Conseil-exécutif, dans lequel elle évalue le niveau de réalisation des objectifs. *
 5
 
 Le Conseil-exécutif mène en règle générale un entretien annuel avec la direction de la Haute école spécialisée bernoise à propos des enjeux et des priorités
 de la politique de la formation.
-
-23
-
-436.811
-
 6
 
-La Direction de l’instruction publique assure la collaboration des Directions
-concernées.
+La Direction de l’instruction publique et de la culture assure la collaboration
+des Directions concernées. *
 
 5.1d Financement *
 Art. 69e * Subvention cantonale annuelle
 1
 Le Conseil-exécutif arrête la subvention cantonale annuelle accordée à la
 Haute école spécialisée bernoise.
+
+23
+
+436.811
+
 2
 
 Le montant de la subvention cantonale annuelle est fixé sur la base du mandat de prestations et des critères suivants:
@@ -1208,7 +1204,7 @@ sont exclus en cas d’excédents ou de découverts.
 Art. 69f * Autres moyens financiers
 1
 La Haute école spécialisée bernoise se finance au travers de la subvention
-cantonale annuelle ainsi que d’autres sources telles que les subventions fédérales, les contributions qui lui sont versées par étudiant ou étudiante en vertu
+cantonale annuelle ainsi que d’autres sources telles que les subventions fédé rales, les contributions qui lui sont versées par étudiant ou étudiante en vertu
 de conventions intercantonales et les fonds de tiers.
 2
 
@@ -1226,16 +1222,6 @@ comprend une comptabilité financière et une comptabilité analytique d’explo
 
 La comptabilité financière est établie selon les normes de présentation des
 comptes SWISS GAAP RPC1).
-
-1)
-
-Swiss Generally Accepted Accounting Principles – Recommandations relatives à la présentation
-des comptes SWISS GAAP RPC, à commander sous http://www.verlagskv.ch (Webshop)
-
-436.811
-
-24
-
 3
 
 La comptabilité analytique d’exploitation se fonde sur le manuel de calcul des
@@ -1248,7 +1234,17 @@ Les comptes sont clos au 31 décembre.
 5
 
 La Haute école spécialisée bernoise élabore un manuel relatif à la présentation des comptes, qui doit être vérifié par le Contrôle des finances et approuvé
-par la Direction de l’instruction publique.
+par la Direction de l’instruction publique et de la culture. *
+
+1)
+
+Swiss Generally Accepted Accounting Principles – Recommandations relatives à la présentation
+des comptes SWISS GAAP RPC, à commander sous http://www.verlagskv.ch (Webshop)
+
+436.811
+
+24
+
 Art. 69h * Gestion des liquidités
 1
 Le canton garantit des liquidités suffisantes à la Haute école spécialisée bernoise.
@@ -1279,19 +1275,19 @@ L’administration des traitements s’effectue au moyen du système d’informa
 
 Le canton et la Haute école spécialisée bernoise concluent un contrat stipulant les prestations à fournir ainsi que leurs droits et obligations.
 
-25
-
-436.811
-
 5.1e Immeubles *
 Art. 69l *
 1
 La Haute école spécialisée bernoise coordonne ses besoins en locaux et établit un plan de développement immobilier périodique à l’intention de la Direction
-de l’instruction publique en tenant compte du plan de développement des
-hautes écoles et du mandat de prestations.
+de l’instruction publique et de la culture en tenant compte du plan de développement des hautes écoles et du mandat de prestations. *
 2
 
 Dans le cadre de la procédure de controlling, elle rend compte de sa consommation de surface durant la période sous revue.
+
+25
+
+436.811
+
 3
 
 L’Office de l’enseignement supérieur contrôle le plan de développement immobilier et demande à l’Office des immeubles et des constructions qu’il mette à
@@ -1304,7 +1300,8 @@ dont la propriété lui a été transférée par legs ou donation.
 
 Si, dans le cadre de l’exécution de mandats de tiers, la Haute école spécialisée bernoise loue des immeubles pour une durée limitée à la charge des
 moyens correspondants, le contrat de location applicable doit être porté à la
-connaissance de la Direction de l’instruction publique et de la Direction des travaux publics, des transports et de l’énergie.
+connaissance de la Direction de l’instruction publique et de la culture et de la
+Direction des travaux publics et des transports. *
 
 5.2 Taxes
 Art. 70
@@ -1324,16 +1321,12 @@ Examen d’admission
 1
 La taxe d’inscription aux examens d’admission s’élève à 50 francs.
 2
-3
 
 La taxe d’examen s’élève à 150 francs.
 
+3
+
 Si le candidat ou la candidate réussit l’examen, la taxe d’inscription est déduite de la taxe d’examen.
-
-436.811
-
-26
-
 Art. 71a * Taxe pour l’examen d’aptitude
 1
 La taxe prélevée pour l’examen d’aptitude des candidats et candidates organisé avant l’admission s’élève à
@@ -1348,6 +1341,11 @@ Taxe pour les études de bachelor et de master *
 1
 La taxe prélevée pour les études de bachelor et de master se monte à 750
 francs par semestre. *
+
+436.811
+
+26
+
 1a
 
 Les étudiants étrangers et les étudiantes étrangères s'acquittent d'une taxe
@@ -1378,7 +1376,17 @@ La taxe de mise en congé s'élève à 100 francs par semestre.
 
 Les étudiants et étudiantes mis en congé et qui font partie de l’Association
 des étudiants et des étudiantes de la Haute école spécialisée bernoise s’acquittent de surcroît de la taxe visée à l’article 28, alinéa 3 LHESB 3).
-
+Art. 73 *
+Dispense de taxes
+1
+Les étudiants et les étudiantes qui sont immatriculés dans une autre haute
+école spécialisée ou dans une université, mais étudient provisoirement à la
+Haute école spécialisée bernoise en vertu d’une convention, sont dispensés de
+la taxe d’études et de la redevance en faveur des institutions sociales, culturelles et sportives.
+Art. 74
+Taxes d’examen *
+1
+Le conseil de l’école fixe les taxes d’examen par voie de règlement. *
 1)
 
 2)
@@ -1393,17 +1401,6 @@ RSB 435.411
 
 436.811
 
-Art. 73 *
-Dispense de taxes
-1
-Les étudiants et les étudiantes qui sont immatriculés dans une autre haute
-école spécialisée ou dans une université, mais étudient provisoirement à la
-Haute école spécialisée bernoise en vertu d’une convention, sont dispensés de
-la taxe d’études et de la redevance en faveur des institutions sociales, cultu relles et sportives.
-Art. 74
-Taxes d’examen *
-1
-Le conseil de l’école fixe les taxes d’examen par voie de règlement. *
 2
 
 Les taxes d’examen perçues pour une filière d’études achevée sans répétition
@@ -1442,15 +1439,14 @@ Les auditeurs et les auditrices sont des personnes qui fréquentent certains
 cours pour lesquels elles manifestent un intérêt. Elles s’acquittent de 150
 francs par heure de cours hebdomadaire sur une base semestrielle, mais au
 maximum de 1200 francs par semestre. *
-
-436.811
-
-28
-
 Art. 78
 Taxes pour les prestations de service de droit public *
 1
 Le conseil de l’école fixe les taxes pour les prestations de service de droit public. *
+
+436.811
+
+28
 
 5.3 Pour mille du salaire
 Art. 79 *
@@ -1460,7 +1456,7 @@ comme étudiants et étudiantes, les collaborateurs et les collaboratrices de la
 Haute école spécialisée bernoise versent une redevance annuelle correspondant à un pour mille de leur traitement annuel (13 e mois compris, mais allocations familiales et allocations d’entretien exclues) pour contribuer au financement des institutions sociales, culturelles et sportives désignées dans les statuts de l’école. *
 2
 
-Les étudiants et les étudiantes versent une redevance de 24 francs par semestre pour les institutions sociales, culturelles et sportives désignées dans les
+Les étudiants et les étudiantes versent une redevance de 24 francs par se mestre pour les institutions sociales, culturelles et sportives désignées dans les
 statuts de l’école.
 
 5.3a Legs et fondations non autonomes *
@@ -1468,7 +1464,7 @@ Art. 79a *
 1
 Le conseil de l’école édicte un règlement pour chaque legs et fondation non
 autonome au sens de l’article 55 LHESB1), en le portant à la connaissance de
-la Direction de l’instruction publique.
+la Direction de l’instruction publique et de la culture. *
 
 6 Procédure, voies de droit et dispositions disciplinaires *
 Art. 80
@@ -1483,13 +1479,17 @@ Les autres membres sont
 
 a*
 b*
-c
-1)
 
 deux enseignants ou enseignantes,
 un assistant ou une assistante ou un collaborateur ou une collaboratrice
 scientifique et
+c
 un étudiant ou une étudiante.
+3
+Le conseil de l’école désigne les membres et le président ou la présidente de
+la commission de recours pour trois ans. Leur mandat est renouvelable.
+
+1)
 
 RSB 435.411
 
@@ -1497,10 +1497,6 @@ RSB 435.411
 
 436.811
 
-3
-
-Le conseil de l’école désigne les membres et le président ou la présidente de
-la commission de recours pour trois ans. Leur mandat est renouvelable.
 4
 
 Si nécessaire, la commission de recours peut faire appel à des spécialistes
@@ -1528,8 +1524,10 @@ Il ou elle désigne les spécialistes auxquels il faut faire appel.
 Art. 82
 Règlement
 1
-Le conseil de l’école édicte un règlement concernant la commission de recours, qui est soumis à l’approbation de la Direction de l’instruction publique.
-Celui-ci fixe en particulier le mode de travail de la commission ainsi que l’indemnisation du président ou de la présidente et des autres membres.
+Le conseil de l’école édicte un règlement concernant la commission de recours, qui est soumis à l’approbation de la Direction de l’instruction publique et
+de la culture. Celui-ci fixe en particulier le mode de travail de la commission
+ainsi que l’indemnisation du président ou de la présidente et des autres
+membres. *
 Art. 82a * Droit disciplinaire
 1
 Il y a infraction au règlement disciplinaire lorsque des étudiants ou des étu diantes contreviennent aux règlements internes ou aux règlements d’études ou
@@ -1539,23 +1537,22 @@ enfreignent, pendant leurs études, les interdictions ou prescriptions légales.
 Il y a infraction au principe d’intégrité de la science lorsque des étudiants ou
 des étudiantes *
 a
-b
-c
 
 utilisent les résultats de recherche de tiers sans en citer la source et les
 font passer ainsi pour les leurs;
+b
 falsifient des résultats de recherche en présentant intentionnellement de
 manière erronée le processus de recherche ou
+c
 contreviennent d’une autre manière aux règles de bonne pratique scientifique.
+3
+En cas d’infraction mineure au règlement disciplinaire ou au principe d’intégrité de la science, le ou la responsable de département compétents peut donner
+un avertissement à la personne fautive.
 
 436.811
 
 30
 
-3
-
-En cas d’infraction mineure au règlement disciplinaire ou au principe d’intégrité de la science, le ou la responsable de département compétents peut donner
-un avertissement à la personne fautive.
 4
 
 En cas d’infractions graves ou répétées au règlement disciplinaire ou au principe d’intégrité de la science, le recteur ou la rectrice peut décider
@@ -1592,27 +1589,28 @@ Modification d’actes législatifs
 Les actes législatifs suivants sont modifiés:
 1.
 2.
+3.
 
 1)
 2)
 3)
+4)
 
 Ordonnance du 12 mai 1993 sur les statut général de la fonction publique
 (Ordonnance sur le personnel, OPers)2)
-Ordonnance du 26 juin 1996 sur les traitements (OTr)3)
+Ordonnance du 26 juin 1996 sur les traitements (OTr) 3)
+Ordonnance du 21 décembre 1994 sur le statut du personnel enseignant
+(OSE)4)
 
 RSB 435.411
 RSB 153.011.1
 RSB 153.311.1
+Abrogée par O du 28.3.2007 sur le statut du corps enseignant (OSE); RSB 430.251.0; ROB 07–
+57
 
 31
 
 436.811
-
-3.
-
-Ordonnance du 21 décembre 1994 sur le statut du personnel enseignant
-(OSE)4)
 
 Art. 85
 Abrogation d’un acte législatif
@@ -1653,18 +1651,13 @@ enseignantes avant le 1er juin 2008.
 2
 
 Les soldes horaires antérieurs au 1er juin 2008 peuvent faire l'objet d'une indemnisation financière selon l'article 22b.
-4)
+3
 
-Abrogée par O du 28.3.2007 sur le statut du corps enseignant (OSE); RSB 430.251.0; ROB 07–
-57
+Le conseil de l'école exerce la compétence visée à l'article 49, alinéa 2 la première fois en prévision du début de l'année d'études 2008/2009. Les dispositions actuelles restent applicables jusqu'à la fin de l'année d'études 2007/2008.
 
 436.811
 
 32
-
-3
-
-Le conseil de l'école exerce la compétence visée à l'article 49, alinéa 2 la première fois en prévision du début de l'année d'études 2008/2009. Les dispositions actuelles restent applicables jusqu'à la fin de l'année d'études 2007/2008.
 
 T2 Dispositions transitoires de la modification du 9.11.2011 *
 Art. T2-1 *
@@ -2082,29 +2075,29 @@ Art. 32 al. 1
 Art. 32 al. 4
 Art. 45a
 
-titre modifié
 modifié
-modifié
-abrogé
-modifié
-modifié
-abrogé
 titre modifié
 modifié
 abrogé
-abrogé
-abrogé
-titre modifié
-abrogé
-abrogé
+modifié
 modifié
 abrogé
 modifié
 titre modifié
+abrogé
+abrogé
+abrogé
+titre modifié
+abrogé
+abrogé
 modifié
+abrogé
 titre modifié
 modifié
 titre modifié
+modifié
+titre modifié
+modifié
 introduit
 modifié
 introduit
@@ -2320,8 +2313,8 @@ Art. 21 al. 1, a
 modifié
 introduit
 introduit
-titre modifié
 modifié
+titre modifié
 introduit
 abrogé
 modifié
@@ -2559,8 +2552,8 @@ modifié
 modifié
 modifié
 introduit
-titre modifié
 modifié
+titre modifié
 abrogé
 abrogé
 abrogé
@@ -2684,6 +2677,10 @@ Décision
 20.12.2017
 20.12.2017
 20.12.2017
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
 
 38
 Entrée en vigueur
@@ -2727,6 +2724,10 @@ Entrée en vigueur
 01.02.2018
 01.02.2018
 01.02.2018
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
 
 Elément
 
@@ -2774,6 +2775,10 @@ Art. T5-1
 Art. 72 al. 1a
 Titre T6
 Art. T6-1
+Art. 24 al. 3
+Art. 53 al. 4
+Art. 55 al. 1
+Art. 56a al. 2
 
 abrogé
 introduit
@@ -2815,6 +2820,10 @@ introduit
 introduit
 introduit
 introduit
+modifié
+modifié
+modifié
+modifié
 
 13-94
 13-94
@@ -2856,10 +2865,119 @@ introduit
 18-004
 18-004
 18-004
+20-038
+20-038
+20-038
+20-038
 
 39
+Décision
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
 
 436.811
+Entrée en vigueur
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 58 al. 3
+Art. 58 al. 4
+Art. 60 al. 3
+Art. 62 al. 1
+Art. 67 al. 3
+Art. 68 al. 2
+Art. 69 al. 2
+Art. 69b al. 3
+Art. 69b al. 4
+Art. 69c al. 1
+Art. 69d al. 1
+Art. 69d al. 4
+Art. 69d al. 6
+Art. 69g al. 5
+Art. 69l al. 1
+Art. 69l al. 5
+Art. 79a al. 1
+Art. 82 al. 1
+
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+
+436.811
+
+40
 
 Tableau des modifications par disposition
 Elément
@@ -3028,8 +3146,8 @@ introduit
 introduit
 introduit
 introduit
-titre modifié
 modifié
+titre modifié
 modifié
 modifié
 introduit
@@ -3081,9 +3199,9 @@ modifié
 13-94
 08-114
 
-436.811
+41
 
-40
+436.811
 
 Elément
 
@@ -3107,6 +3225,7 @@ Art. 22b al. 1, c
 Art. 23
 Art. 24 al. 1
 Art. 24 al. 2
+Art. 24 al. 3
 Art. 29 al. 1
 Art. 30 al. 1
 Art. 30 al. 2, b
@@ -3132,7 +3251,6 @@ Art. 42 al. 2, b
 Art. 43
 Art. 43
 Art. 43
-Art. 43
 
 15.10.2008
 30.10.2013
@@ -3152,6 +3270,7 @@ Art. 43
 25.05.2011
 12.03.2008
 12.03.2008
+22.04.2020
 25.05.2011
 15.10.2008
 17.12.2008
@@ -3176,7 +3295,6 @@ Art. 43
 28.06.2006
 28.06.2006
 15.10.2008
-30.10.2013
 30.10.2013
 
 Entrée en vigueur
@@ -3198,6 +3316,7 @@ Entrée en vigueur
 01.08.2011
 01.06.2008
 01.06.2008
+01.07.2020
 01.08.2011
 01.01.2009
 01.01.2009
@@ -3222,7 +3341,6 @@ Entrée en vigueur
 01.09.2006
 01.09.2006
 01.01.2009
-01.01.2014
 01.01.2014
 
 Modification
@@ -3253,6 +3371,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 abrogé
 introduit
 modifié
@@ -3272,7 +3391,6 @@ modifié
 modifié
 modifié
 titre modifié
-modifié
 
 08-114
 13-94
@@ -3292,6 +3410,7 @@ modifié
 11-49
 08-36
 08-36
+20-038
 11-49
 08-114
 09-12
@@ -3317,16 +3436,16 @@ modifié
 06-78
 08-114
 13-94
-13-94
-
-41
 
 436.811
+
+42
 
 Elément
 
 Décision
 
+Art. 43
 Art. 44
 Art. 45a
 Art. 45a
@@ -3348,30 +3467,30 @@ Art. 53 al. 1
 Art. 53 al. 1
 Art. 53 al. 2
 Art. 53 al. 3
+Art. 53 al. 4
 Art. 54
 Art. 54 al. 1
 Art. 55
 Art. 55
 Art. 55
+Art. 55 al. 1
 Art. 56
 Art. 56
 Art. 56a
 Art. 56a
 Art. 56a
 Art. 56a al. 2
+Art. 56a al. 2
 Art. 58 al. 1
 Art. 58 al. 2, b
 Art. 58 al. 3
 Art. 58 al. 3
+Art. 58 al. 3
+Art. 58 al. 4
 Art. 59 al. 1
 Art. 60 al. 1
-Titre 3.3.3
-Art. 61
-Art. 61 al. 1
-Art. 61 al. 1
-Art. 61 al. 1
-Titre 3.3.4
 
+30.10.2013
 30.10.2013
 17.12.2008
 30.10.2013
@@ -3393,31 +3512,31 @@ Titre 3.3.4
 12.03.2008
 12.03.2008
 12.03.2008
+22.04.2020
 12.03.2008
 28.06.2006
 28.06.2006
 12.03.2008
 12.03.2008
+22.04.2020
 12.03.2008
 12.03.2008
 28.06.2006
 12.03.2008
 12.03.2008
 30.10.2013
+22.04.2020
 25.05.2011
 25.05.2011
 25.05.2011
 30.10.2013
+22.04.2020
+22.04.2020
 25.05.2011
 25.05.2011
-28.06.2006
-25.05.2011
-25.05.2011
-30.10.2013
-06.05.2015
-28.06.2006
 
 Entrée en vigueur
+01.01.2014
 01.01.2014
 01.01.2009
 01.01.2014
@@ -3439,34 +3558,34 @@ Entrée en vigueur
 01.06.2008
 01.06.2008
 01.06.2008
+01.07.2020
 01.06.2008
 01.09.2006
 01.09.2006
 01.06.2008
 01.06.2008
+01.07.2020
 01.06.2008
 01.06.2008
 01.09.2006
 01.06.2008
 01.06.2008
 01.01.2014
+01.07.2020
 01.08.2011
 01.08.2011
 01.08.2011
 01.01.2014
+01.07.2020
+01.07.2020
 01.08.2011
 01.08.2011
-01.09.2006
-01.08.2011
-01.08.2011
-01.01.2014
-01.08.2015
-01.09.2006
 
 Modification
 
 Référence ROB
 
+modifié
 abrogé
 introduit
 abrogé
@@ -3488,6 +3607,7 @@ modifié
 abrogé
 abrogé
 modifié
+modifié
 abrogé
 modifié
 modifié
@@ -3495,6 +3615,7 @@ modifié
 titre modifié
 modifié
 titre modifié
+modifié
 introduit
 modifié
 titre modifié
@@ -3504,14 +3625,12 @@ modifié
 modifié
 modifié
 modifié
-modifié
-abrogé
-titre modifié
 modifié
 modifié
 modifié
 modifié
 
+13-94
 13-94
 09-12
 13-94
@@ -3533,38 +3652,45 @@ modifié
 08-36
 08-36
 08-36
+20-038
 08-36
 06-78
 06-78
 08-36
 08-36
+20-038
 08-36
 08-36
 06-78
 08-36
 08-36
 13-94
+20-038
 11-49
 11-49
 11-49
 13-94
+20-038
+20-038
 11-49
 11-49
-06-78
-11-49
-11-49
-13-94
-15-41
-06-78
+
+43
 
 436.811
-
-42
 
 Elément
 
 Décision
 
+Art. 60 al. 3
+Titre 3.3.3
+Art. 61
+Art. 61 al. 1
+Art. 61 al. 1
+Art. 61 al. 1
+Titre 3.3.4
+Art. 62 al. 1
 Art. 62 al. 1
 Art. 65
 Art. 65
@@ -3578,39 +3704,39 @@ Art. 66 al. 3
 Titre 5
 Titre 5.1
 Art. 67
+Art. 67 al. 3
 Titre 5.1a
 Art. 68
 Art. 68
+Art. 68 al. 2
 Titre 5.1b
 Titre 5.1b.1
 Art. 69
 Art. 69
 Art. 69
+Art. 69 al. 2
 Art. 69a
 Art. 69b
+Art. 69b al. 3
+Art. 69b al. 4
 Titre 5.1b.2
 Art. 69c
+Art. 69c al. 1
 Titre 5.1c
 Art. 69d
-Titre 5.1d
-Art. 69e
-Art. 69f
-Art. 69g
-Art. 69h
-Art. 69i
-Art. 69k
-Titre 5.1e
-Art. 69l
-Art. 70 al. 1
-Art. 70 al. 3
-Art. 71a
-Art. 71a al. 1, b
-Art. 72
-Art. 72 al. 1
-Art. 72 al. 1
-Art. 72 al. 1a
+Art. 69d al. 1
+Art. 69d al. 4
+Art. 69d al. 6
 
+22.04.2020
 28.06.2006
+25.05.2011
+25.05.2011
+30.10.2013
+06.05.2015
+28.06.2006
+28.06.2006
+22.04.2020
 13.04.2005
 28.06.2006
 30.10.2013
@@ -3623,40 +3749,40 @@ Art. 72 al. 1a
 30.10.2013
 30.10.2013
 30.10.2013
+22.04.2020
+30.10.2013
+28.06.2006
+30.10.2013
+22.04.2020
+30.10.2013
 30.10.2013
 28.06.2006
 30.10.2013
 30.10.2013
-30.10.2013
-28.06.2006
-30.10.2013
+22.04.2020
 30.10.2013
 30.10.2013
+22.04.2020
+22.04.2020
 30.10.2013
 30.10.2013
+22.04.2020
 30.10.2013
 30.10.2013
-30.10.2013
-30.10.2013
-30.10.2013
-30.10.2013
-30.10.2013
-30.10.2013
-30.10.2013
-30.10.2013
-30.10.2013
-30.10.2013
-30.10.2013
-30.10.2013
-28.06.2006
-30.10.2013
-28.06.2006
-28.06.2006
-09.11.2011
-20.12.2017
+22.04.2020
+22.04.2020
+22.04.2020
 
 Entrée en vigueur
+01.07.2020
 01.09.2006
+01.08.2011
+01.08.2011
+01.01.2014
+01.08.2015
+01.09.2006
+01.09.2006
+01.07.2020
 01.09.2005
 01.09.2006
 01.01.2014
@@ -3669,43 +3795,44 @@ Entrée en vigueur
 01.01.2014
 01.01.2014
 01.01.2014
+01.07.2020
+01.01.2014
+01.09.2006
+01.01.2014
+01.07.2020
+01.01.2014
 01.01.2014
 01.09.2006
 01.01.2014
 01.01.2014
-01.01.2014
-01.09.2006
-01.01.2014
+01.07.2020
 01.01.2014
 01.01.2014
+01.07.2020
+01.07.2020
 01.01.2014
 01.01.2014
+01.07.2020
 01.01.2014
 01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.09.2006
-01.01.2014
-01.09.2006
-01.09.2006
-01.01.2012
-01.02.2018
+01.07.2020
+01.07.2020
+01.07.2020
 
 Modification
 
 Référence ROB
 
 modifié
+abrogé
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -3721,36 +3848,35 @@ modifié
 introduit
 modifié
 modifié
+modifié
 introduit
 introduit
+modifié
 modifié
 titre modifié
 modifié
 introduit
 introduit
+modifié
+modifié
 introduit
 introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
+modifié
 introduit
 introduit
 modifié
 modifié
-introduit
 modifié
-titre modifié
-modifié
-modifié
-introduit
 
+20-038
 06-78
+11-49
+11-49
+13-94
+15-41
+06-78
+06-78
+20-038
 05-34
 06-78
 13-94
@@ -3763,46 +3889,58 @@ introduit
 13-94
 13-94
 13-94
+20-038
+13-94
+06-78
+13-94
+20-038
+13-94
 13-94
 06-78
 13-94
 13-94
-13-94
-06-78
-13-94
+20-038
 13-94
 13-94
+20-038
+20-038
 13-94
 13-94
+20-038
 13-94
 13-94
-13-94
-13-94
-13-94
-13-94
-13-94
-13-94
-13-94
-13-94
-13-94
-13-94
-13-94
-13-94
-06-78
-13-94
-06-78
-06-78
-11-134
-18-004
-
-43
+20-038
+20-038
+20-038
 
 436.811
+
+44
 
 Elément
 
 Décision
 
+Titre 5.1d
+Art. 69e
+Art. 69f
+Art. 69g
+Art. 69g al. 5
+Art. 69h
+Art. 69i
+Art. 69k
+Titre 5.1e
+Art. 69l
+Art. 69l al. 1
+Art. 69l al. 5
+Art. 70 al. 1
+Art. 70 al. 3
+Art. 71a
+Art. 71a al. 1, b
+Art. 72
+Art. 72 al. 1
+Art. 72 al. 1
+Art. 72 al. 1a
 Art. 72 al. 3
 Art. 72a
 Art. 72a
@@ -3822,9 +3960,205 @@ Art. 79
 Art. 79 al. 1
 Titre 5.3a
 Art. 79a
+Art. 79a al. 1
 Titre 6
 Art. 80 al. 2, a
 Art. 80 al. 2, b
+Art. 82 al. 1
+
+30.10.2013
+30.10.2013
+30.10.2013
+30.10.2013
+22.04.2020
+30.10.2013
+30.10.2013
+30.10.2013
+30.10.2013
+30.10.2013
+22.04.2020
+22.04.2020
+30.10.2013
+30.10.2013
+28.06.2006
+30.10.2013
+28.06.2006
+28.06.2006
+09.11.2011
+20.12.2017
+28.06.2006
+06.05.2015
+06.05.2015
+12.03.2008
+06.05.2015
+28.06.2006
+30.10.2013
+28.06.2006
+13.04.2005
+12.03.2008
+30.10.2013
+06.05.2015
+25.05.2011
+25.05.2011
+25.05.2011
+13.04.2005
+25.05.2011
+12.03.2008
+12.03.2008
+22.04.2020
+25.05.2011
+25.05.2011
+25.05.2011
+22.04.2020
+
+Entrée en vigueur
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.07.2020
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.07.2020
+01.07.2020
+01.01.2014
+01.01.2014
+01.09.2006
+01.01.2014
+01.09.2006
+01.09.2006
+01.01.2012
+01.02.2018
+01.09.2006
+01.08.2015
+01.08.2015
+01.06.2008
+01.08.2015
+01.09.2006
+01.01.2014
+01.09.2006
+01.09.2005
+01.06.2008
+01.01.2014
+01.08.2015
+01.08.2011
+01.08.2011
+01.08.2011
+01.09.2005
+01.08.2011
+01.06.2008
+01.06.2008
+01.07.2020
+01.08.2011
+01.08.2011
+01.08.2011
+01.07.2020
+
+Modification
+
+Référence ROB
+
+introduit
+introduit
+introduit
+introduit
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+titre modifié
+modifié
+modifié
+introduit
+introduit
+titre modifié
+modifié
+introduit
+introduit
+modifié
+titre modifié
+modifié
+modifié
+modifié
+abrogé
+introduit
+modifié
+titre modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+introduit
+modifié
+
+13-94
+13-94
+13-94
+13-94
+20-038
+13-94
+13-94
+13-94
+13-94
+13-94
+20-038
+20-038
+13-94
+13-94
+06-78
+13-94
+06-78
+06-78
+11-134
+18-004
+06-78
+15-41
+15-41
+08-36
+15-41
+06-78
+13-94
+06-78
+05-34
+08-36
+13-94
+15-41
+11-49
+11-49
+11-49
+05-34
+11-49
+08-36
+08-36
+20-038
+11-49
+11-49
+11-49
+20-038
+
+45
+
+436.811
+
+Elément
+
+Décision
+
 Art. 82a
 Art. 82a al. 2
 Art. 82a al. 5
@@ -3844,28 +4178,6 @@ Titre A1
 Titre A1
 Titre A2
 
-28.06.2006
-06.05.2015
-06.05.2015
-12.03.2008
-06.05.2015
-28.06.2006
-30.10.2013
-28.06.2006
-13.04.2005
-12.03.2008
-30.10.2013
-06.05.2015
-25.05.2011
-25.05.2011
-25.05.2011
-13.04.2005
-25.05.2011
-12.03.2008
-12.03.2008
-25.05.2011
-25.05.2011
-25.05.2011
 25.05.2011
 30.10.2013
 30.10.2013
@@ -3886,28 +4198,6 @@ Titre A2
 12.03.2008
 
 Entrée en vigueur
-01.09.2006
-01.08.2015
-01.08.2015
-01.06.2008
-01.08.2015
-01.09.2006
-01.01.2014
-01.09.2006
-01.09.2005
-01.06.2008
-01.01.2014
-01.08.2015
-01.08.2011
-01.08.2011
-01.08.2011
-01.09.2005
-01.08.2011
-01.06.2008
-01.06.2008
-01.08.2011
-01.08.2011
-01.08.2011
 01.08.2011
 01.01.2014
 01.01.2014
@@ -3932,28 +4222,6 @@ Modification
 Référence ROB
 
 introduit
-modifié
-titre modifié
-introduit
-introduit
-modifié
-titre modifié
-modifié
-modifié
-modifié
-abrogé
-introduit
-modifié
-titre modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-modifié
-modifié
-introduit
-introduit
 introduit
 introduit
 introduit
@@ -3972,28 +4240,6 @@ modifié
 abrogé
 abrogé
 
-06-78
-15-41
-15-41
-08-36
-15-41
-06-78
-13-94
-06-78
-05-34
-08-36
-13-94
-15-41
-11-49
-11-49
-11-49
-05-34
-11-49
-08-36
-08-36
-11-49
-11-49
-11-49
 11-49
 13-94
 13-94
