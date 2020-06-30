@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/832"
 title: "Verordnung vom 21. November 2012 über das Eidgenössische Institut für Metrologie (EIMV)"
 short: "EIMV"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/832/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-832-20180101-de-pdf-a.pdf"
+version: "2020-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/832/20200701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-832-20200701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 941.272
 
 (EIMV)
-vom 21. November 2012 (Stand am 1. Januar 2018)
+vom 21. November 2012 (Stand am 1. Juli 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 1 Absatz 3, 3 Absätze 4 und 5, 4 Absatz 2, 7, 9 Absatz 2
@@ -28,9 +28,8 @@ Art. 1
 
 Firma und Sitz
 
-1 Das
+1 Das Eidgenössische Institut für Metrologie (METAS) wird im Handelsregister
 
-Eidgenössische Institut für Metrologie (METAS) wird im Handelsregister
 unter folgender Bezeichnung eingetragen:
 Eidgenössisches Institut für Metrologie METAS
 Institut fédéral de métrologie METAS
@@ -45,7 +44,6 @@ Vertretung in internationalen Organisationen und Vereinigungen
 1 Das METAS vertritt die Schweiz an der Generalkonferenz für Mass und Gewicht
 
 nach dem Vertrag vom 20. Mai 18752 betreffend die Errichtung eines internationalen Mass- und Gewichtsbüros (Metervertrag).
-
 2 Es vertritt die Schweiz im Komitee der Internationalen Organisation für das gesetz-
 
 liche Messwesen nach dem Übereinkommen vom 12. Oktober 19553 zur Errichtung
@@ -75,21 +73,17 @@ Fassung gemäss Ziff. I der V vom 11. Okt. 2017, in Kraft seit 1. Jan. 2018
 1
 
 941.272
+b.
 
 Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
-b.
-
 Es erbringt wissenschaftlich-technische Dienstleistungen für die Eidgenössische Zollverwaltung; insbesondere führt es chemische Analysen durch.
 
-c.
-
-Es erbringt wissenschaftlich-technische Dienstleistungen für das Bundesamt
+c.5 Es erbringt wissenschaftlich-technische Dienstleistungen für das Bundesamt
 für Lebensmittelsicherheit und Veterinärwesen; insbesondere ist es unter
-Vorbehalt der Artikel 56 und 57 Absatz 4 der Verordnung vom 16. Dezember 20165 über den Vollzug der Lebensmittelgesetzgebung als nationales
-Referenzlaboratorium nach Artikel 43 des Lebensmittelgesetzes vom
-20. Juni 20146 tätig.
-
+Vorbehalt von Artikel 60 der Verordnung vom 27. Mai 20206 über den
+Vollzug der Lebensmittelgesetzgebung als nationales Referenzlaboratorium
+nach Artikel 43 des Lebensmittelgesetzes vom 20. Juni 20147 tätig.
 d.
 
 Es erbringt wissenschaftlich-technische Dienstleistungen für das Bundesamt
@@ -105,16 +99,15 @@ Designierte Institute
 
 Artikel 3 Absatz 2 Buchstaben a–d EIMG Personen des öffentlichen oder privaten
 Rechts (designierte Institute) beiziehen.
-
 2 Das designierte Institut muss Gewähr für eine einwandfreie Erfüllung seiner Auf-
 
 gaben bieten. Für Aufgaben nach Artikel 3 Absatz 2 Buchstaben a und b EIMG
 muss es insbesondere die Anforderungen des «Arrangement de reconnaissance
 mutuelle des étalons nationaux de mesure et des certificats d’étalonnage et de mesurage émis par les laboratoires nationaux de métrologie» vom 14. Oktober 1999,
-revidiert im Oktober 20037, erfüllen.
+revidiert im Oktober 20038, erfüllen.
 3 Das METAS schliesst mit dem designierten Institut einen öffentlich-rechtlichen
-
 Vertrag ab, der insbesondere folgende Punkte regelt:
+
 a.
 
 die Aufgaben des designierten Instituts;
@@ -144,6 +137,7 @@ Entschädigung der Mitglieder des Institutsrats
 5
 6
 7
+8
 
 2
 
@@ -155,6 +149,7 @@ b.
 
 Sitzungstaggeld der übrigen Mitglieder: 2200 Franken.
 
+Fassung gemäss Art. 117 Ziff. 1 der V vom 27. Mai 2020 über den Vollzug der Lebensmittelgesetzgebung, in Kraft seit 1. Juli 2020 (AS 2020 2465).
 SR 817.042
 SR 817.0
 Der Text des Arrangements kann auf Französisch und Englisch eingesehen werden beim
@@ -177,11 +172,10 @@ Arbeitsverhältnis der Direktorin oder des Direktors
 
 Wegfall der gedeihlichen Zusammenarbeit mit der Vorsteherin oder dem Vorsteher
 des Eidgenössischen Justiz- und Polizeidepartements als Grund für eine ordentliche
-Kündigung wegen Wegfalls einer gesetzlichen oder vertraglichen Anstellungsbedingung im Sinn des Bundespersonalgesetzes vom 24. März 20008 (BPG) fest.
+Kündigung wegen Wegfalls einer gesetzlichen oder vertraglichen Anstellungsbedingung im Sinn des Bundespersonalgesetzes vom 24. März 20009 (BPG) fest.
 2 Bei Kündigung nach Absatz 1 hat die Direktorin oder der Direktor Anspruch auf
 
 eine Entschädigung in der Höhe eines Jahreslohns.
-
 3 Keine Entschädigung erhält die Direktorin oder der Direktor, wenn sie oder er:
 
 a.
@@ -202,7 +196,7 @@ Arbeitsverhältnisses mit dem METAS bei einem Arbeitgeber nach Artikel 3 BPG
 angestellt, so muss die Entschädigung entsprechend der in dieses Jahr fallenden
 Anzahl Anstellungsmonate beim neuen Arbeitgeber dem METAS anteilsmässig
 zurückerstattet werden.
-Art. 6a9
+Art. 6a10
 
 Befristete Arbeitsverhältnisse
 
@@ -224,8 +218,8 @@ Art. 9
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2013 in Kraft.
-8
 9
+10
 
 SR 172.220.1
 Eingefügt durch Ziff. I der V vom 26. Juni 2013, in Kraft seit 1. Juli 2013
@@ -242,9 +236,9 @@ Anhang
 
 Änderung bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…10
+...11
 
-10
+11
 
 4
 
