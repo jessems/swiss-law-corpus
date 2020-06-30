@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "842.111.1"
 title: "Kantonale Krankenversicherungsverordnung"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/103305/fr"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/188853/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19920"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 cantonale sur l'assurance-maladie (OCAMal)
-du 25.10.2000 (état au 01.01.2020)
+du 25.10.2000 (état au 01.07.2020)
 
 Le Conseil-exécutif du canton de Berne,
 vu la loi du 6 juin 2000 portant introduction des lois fédérales sur l'assurancemaladie, sur l'assurance-accidents et sur l'assurance militaire (LiLAMAM) 1) ,
@@ -693,7 +693,14 @@ a * son conjoint ou sa conjointe,
 b * son ou sa partenaire enregistrée,
 c* …
 5
-La demande doit être transmise à l’OAS au moyen du formulaire officiel accompagné des annexes requises sur support papier ou sous forme électronique. Elle requiert dans tous les cas une signature autographe sur papier. *
+La demande prévue aux alinéas 2 et 4 est transmise *
+a*
+b*
+
+soit sur support papier au moyen du formulaire officiel muni d’une signature manuscrite,
+soit sous forme électronique avec une validation expresse, le cas échéant
+au moyen d’une signature manuscrite (déclaration de validation).
+
 Art. 14
 Notification du droit
 1
@@ -1639,8 +1646,8 @@ titre modifié
 modifié
 modifié
 introduit
-titre modifié
 modifié
+titre modifié
 introduit
 introduit
 titre modifié
@@ -3568,6 +3575,9 @@ Décision
 04.09.2019
 04.09.2019
 04.09.2019
+13.05.2020
+13.05.2020
+13.05.2020
 
 842.111.1
 Entrée en vigueur
@@ -3607,6 +3617,9 @@ Entrée en vigueur
 01.01.2020
 01.01.2020
 01.01.2020
+01.07.2020
+01.07.2020
+01.07.2020
 
 Elément
 
@@ -3650,6 +3663,9 @@ Art. 10f al. 2
 Art. 10g al. 2a
 Art. 10g al. 3, c
 Art. 10g al. 4, c
+Art. 13 al. 5
+Art. 13 al. 5, a
+Art. 13 al. 5, b
 
 introduit
 introduit
@@ -3687,6 +3703,9 @@ abrogé
 abrogé
 modifié
 modifié
+modifié
+introduit
+introduit
 
 17-039
 17-039
@@ -3724,6 +3743,9 @@ modifié
 19-046
 19-046
 19-046
+20-049
+20-049
+20-049
 
 842.111.1
 
@@ -5229,8 +5251,8 @@ introduit
 abrogé
 introduit
 introduit
-modifié
 titre modifié
+modifié
 modifié
 modifié
 renommé
@@ -6000,6 +6022,9 @@ Art. 13 al. 4, b
 Art. 13 al. 4, c
 Art. 13 al. 5
 Art. 13 al. 5
+Art. 13 al. 5
+Art. 13 al. 5, a
+Art. 13 al. 5, b
 Art. 14 al. 1
 Art. 15
 Art. 15
@@ -6026,9 +6051,6 @@ Art. 19 al. 1
 Art. 19 al. 2
 Art. 19 al. 2
 Art. 19 al. 2
-Art. 19 al. 3
-Art. 19 al. 3
-Art. 19a
 
 24.10.2001
 17.10.2007
@@ -6045,6 +6067,9 @@ Art. 19a
 14.09.2011
 16.09.2015
 31.10.2018
+13.05.2020
+13.05.2020
+13.05.2020
 14.09.2011
 29.10.2003
 14.09.2011
@@ -6071,9 +6096,6 @@ Art. 19a
 24.06.2009
 14.09.2011
 26.10.2011
-14.09.2011
-26.10.2011
-24.06.2009
 
 Entrée en vigueur
 01.01.2002
@@ -6091,6 +6113,9 @@ Entrée en vigueur
 01.01.2012
 01.01.2016
 01.01.2019
+01.07.2020
+01.07.2020
+01.07.2020
 01.01.2012
 01.01.2004
 01.01.2012
@@ -6117,9 +6142,6 @@ Entrée en vigueur
 01.01.2010
 01.01.2012
 01.01.2012
-01.01.2012
-01.01.2012
-01.01.2010
 
 Modification
 
@@ -6141,6 +6163,9 @@ abrogé
 introduit
 modifié
 modifié
+introduit
+introduit
+modifié
 modifié
 abrogé
 modifié
@@ -6166,9 +6191,6 @@ modifié
 modifié
 modifié
 modifié
-modifié
-modifié
-introduit
 
 01-82
 07-106
@@ -6185,6 +6207,9 @@ introduit
 11-106
 15-70
 18-075
+20-049
+20-049
+20-049
 11-106
 03-105
 11-106
@@ -6211,9 +6236,6 @@ introduit
 09-72
 11-106
 11-129
-11-106
-11-129
-09-72
 
 842.111.1
 
@@ -6223,6 +6245,9 @@ Elément
 
 Décision
 
+Art. 19 al. 3
+Art. 19 al. 3
+Art. 19a
 Art. 19a
 Art. 19a al. 1
 Art. 19a al. 2
@@ -6267,6 +6292,9 @@ Art. T1-1 al. 3
 
 14.09.2011
 26.10.2011
+24.06.2009
+14.09.2011
+26.10.2011
 26.10.2011
 24.06.2009
 14.09.2011
@@ -6308,6 +6336,9 @@ Art. T1-1 al. 3
 26.10.2011
 
 Entrée en vigueur
+01.01.2012
+01.01.2012
+01.01.2010
 01.01.2012
 01.01.2012
 01.01.2012
@@ -6356,6 +6387,9 @@ Référence ROB
 
 modifié
 modifié
+introduit
+modifié
+modifié
 modifié
 introduit
 modifié
@@ -6398,6 +6432,9 @@ modifié
 
 11-106
 11-129
+09-72
+11-106
+11-129
 11-129
 09-72
 11-106
@@ -6437,3 +6474,7 @@ modifié
 11-106
 11-129
 11-129
+
+57
+
+842.111.1

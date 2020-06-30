@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "842.111.1"
 title: "Kantonale Krankenversicherungsverordnung"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/103305/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/188853/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19920"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 842.111.1
 
 Kantonale Krankenversicherungsverordnung (KKVV)
-vom 25.10.2000 (Stand 01.01.2020)
+vom 25.10.2000 (Stand 01.07.2020)
 
 Der Regierungsrat des Kantons Bern
 gestützt auf das Gesetz vom 6. Juni 2000 betreffend die Einführung der Bundesgesetze über die Kranken-, Unfall- und die Militärversicherung (EG
@@ -653,8 +653,13 @@ a * der Ehegattin oder dem Ehegatten oder
 b * der eingetragenen Partnerin oder dem eingetragenen Partner.
 c* …
 5
-Der Antrag ist mit dem entsprechenden amtlichen Formular in Papierform
-oder in elektronischer Form und den erforderlichen Beilagen beim ASV einzureichen. Er bedarf in jedem Fall der handschriftlichen Unterzeichnung auf Papier. *
+Der Antrag nach Absatz 2 und 4 ist wie folgt einzureichen: *
+a*
+b*
+
+in Papierform mit dem entsprechenden amtlichen Formular und handschriftlich unterzeichnet,
+in elektronischer Form mit ausdrücklicher Freigabe, die weiterhin handschriftlich unterzeichnet erfolgen kann (Freigabequittung).
+
 Art. 14
 Eröffnen des Anspruchs
 1
@@ -1578,8 +1583,8 @@ Art. 19 Abs. 2
 geändert
 geändert
 eingefügt
-Titel geändert
 geändert
+Titel geändert
 eingefügt
 eingefügt
 Titel geändert
@@ -3440,6 +3445,9 @@ Beschluss
 04.09.2019
 04.09.2019
 04.09.2019
+13.05.2020
+13.05.2020
+13.05.2020
 
 36
 Inkrafttreten
@@ -3459,6 +3467,9 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2020
+01.07.2020
+01.07.2020
+01.07.2020
 
 Element
 Art. 9 Abs. 2, d
@@ -3477,6 +3488,9 @@ Art. 10f Abs. 2
 Art. 10g Abs. 2a
 Art. 10g Abs. 3, c
 Art. 10g Abs. 4, c
+Art. 13 Abs. 5
+Art. 13 Abs. 5, a
+Art. 13 Abs. 5, b
 
 Änderung
 geändert
@@ -3495,6 +3509,9 @@ aufgehoben
 aufgehoben
 geändert
 geändert
+geändert
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 19-046
@@ -3513,6 +3530,9 @@ BAG-Fundstelle
 19-046
 19-046
 19-046
+20-049
+20-049
+20-049
 
 37
 
@@ -4921,8 +4941,8 @@ eingefügt
 aufgehoben
 eingefügt
 eingefügt
-geändert
 Titel geändert
+geändert
 geändert
 geändert
 umbenannt
@@ -5599,6 +5619,9 @@ Art. 13 Abs. 4, b
 Art. 13 Abs. 4, c
 Art. 13 Abs. 5
 Art. 13 Abs. 5
+Art. 13 Abs. 5
+Art. 13 Abs. 5, a
+Art. 13 Abs. 5, b
 Art. 14 Abs. 1
 Art. 15
 Art. 15
@@ -5627,9 +5650,6 @@ Art. 19 Abs. 2
 Art. 19 Abs. 2
 Art. 19 Abs. 3
 Art. 19 Abs. 3
-Art. 19a
-Art. 19a
-Art. 19a Abs. 1
 
 842.111.1
 Beschluss
@@ -5647,6 +5667,9 @@ Beschluss
 14.09.2011
 16.09.2015
 31.10.2018
+13.05.2020
+13.05.2020
+13.05.2020
 14.09.2011
 29.10.2003
 14.09.2011
@@ -5675,9 +5698,6 @@ Beschluss
 26.10.2011
 14.09.2011
 26.10.2011
-24.06.2009
-14.09.2011
-26.10.2011
 
 Inkrafttreten
 01.01.2008
@@ -5694,6 +5714,9 @@ Inkrafttreten
 01.01.2012
 01.01.2016
 01.01.2019
+01.07.2020
+01.07.2020
+01.07.2020
 01.01.2012
 01.01.2004
 01.01.2012
@@ -5722,9 +5745,6 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
-01.01.2010
-01.01.2012
-01.01.2012
 
 Änderung
 eingefügt
@@ -5742,6 +5762,9 @@ aufgehoben
 eingefügt
 geändert
 geändert
+eingefügt
+eingefügt
+geändert
 geändert
 aufgehoben
 geändert
@@ -5767,9 +5790,6 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-eingefügt
 geändert
 geändert
 
@@ -5788,6 +5808,9 @@ BAG-Fundstelle
 11-106
 15-70
 18-075
+20-049
+20-049
+20-049
 11-106
 03-105
 11-106
@@ -5816,12 +5839,12 @@ BAG-Fundstelle
 11-129
 11-106
 11-129
-09-72
-11-106
-11-129
 
 842.111.1
 Element
+Art. 19a
+Art. 19a
+Art. 19a Abs. 1
 Art. 19a Abs. 2
 Art. 19b
 Art. 19b
@@ -5864,6 +5887,9 @@ Art. T1-1 Abs. 3
 
 54
 Beschluss
+24.06.2009
+14.09.2011
+26.10.2011
 26.10.2011
 24.06.2009
 14.09.2011
@@ -5905,6 +5931,9 @@ Beschluss
 26.10.2011
 
 Inkrafttreten
+01.01.2010
+01.01.2012
+01.01.2012
 01.01.2012
 01.01.2010
 01.01.2012
@@ -5946,6 +5975,9 @@ Inkrafttreten
 01.01.2012
 
 Änderung
+eingefügt
+geändert
+geändert
 geändert
 eingefügt
 geändert
@@ -5987,6 +6019,9 @@ geändert
 geändert
 
 BAG-Fundstelle
+09-72
+11-106
+11-129
 11-129
 09-72
 11-106
