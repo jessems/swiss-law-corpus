@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "212.5.1"
 title: "Gesetz über den Kindes- und Erwachsenenschutz"
 lang: "fr"
-version: "2013-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/212.5.1/versions/5125/show_as_json"
+version: "2020-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/212.5.1/versions/6591/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5805"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi concernant la protection de l'enfant et de l'adulte
 
 (LPEA)
 
-du 15.06.2012 (version entrée en vigueur le 01.01.2013)
+du 15.06.2012 (version entrée en vigueur le 01.07.2020)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -39,7 +39,7 @@ Décrète:
 
 <sup>2</sup> La suspension des délais prévue à l'article 145 CPC ne s'applique pas aux procédures de protection de l'enfant et de l'adulte.
 
-<sup>3</sup> En complément de l'article 443 al. 2 CC, le Conseil d'Etat peut prévoir d'autres obligations d'aviser l'autorité de protection de l'enfant et de l'adulte. Il peut également délier du secret professionnel les personnes concernées, afin qu'elles puissent aviser l'autorité. En outre, il coordonne les droits et obligations d'aviser au sens de la législation sur la protection de l'adulte et de l'enfant avec le droit d'annonce prévu par la législation sur les stupéfiants.
+<sup>3</sup> En complément des articles 314d et 443 al. 2 CC, le Conseil d'Etat peut prévoir d'autres obligations d'aviser l'autorité de protection de l'enfant et de l'adulte. Il peut également délier du secret professionnel les personnes concernées, afin qu'elles puissent aviser l'autorité. En outre, il coordonne les droits et obligations d'aviser au sens de la législation sur la protection de l'enfant et de l'adulte avec le droit d'annonce prévu par la législation sur les stupéfiants.
 
 # 2 Autorité de protection de l'enfant et de l'adulte
 
@@ -210,7 +210,9 @@ Décrète:
 
 ###### Art. 21 Exécution de la décision de placement
 
-<sup>1</sup> Lorsque le recours à la contrainte physique est indispensable, le président ou la présidente de l'autorité de protection ou le ou la médecin qui ordonne le placement peut requérir, par l'intermédiaire du préfet, l'intervention de la police pour faire exécuter la décision de placement.
+<sup>1</sup> Lorsque le recours à la contrainte physique est indispensable, le président ou la présidente de l'autorité de protection peut requérir l'intervention de la police pour faire exécuter la décision de placement.
+
+<sup>1a</sup> Lorsque le recours à la contrainte physique est indispensable, le ou la médecin qui ordonne le placement peut requérir, par l'intermédiaire du préfet, l'intervention de la police pour faire exécuter la décision de placement.
 
 <sup>2</sup> La personne qui a requis l'intervention de la police doit, sauf circonstances exceptionnelles, être présente lors de l'intervention.
 
@@ -380,11 +382,17 @@ Décrète:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 15.06.2012 | Acte | acte de base | 01.01.2013 | 2012_052 |
+| 16.10.2019 | Art. 21 al. 1 | modifié | 01.07.2020 | 2019_082 |
+| 16.10.2019 | Art. 21 al. 1a | introduit | 01.07.2020 | 2019_082 |
+| 24.06.2020 | Art. 1 al. 3 | modifié | 01.07.2020 | 2020_085 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 15.06.2012 | 01.01.2013 | 2012_052 |
+| Art. 1 al. 3 | modifié | 24.06.2020 | 01.07.2020 | 2020_085 |
+| Art. 21 al. 1 | modifié | 16.10.2019 | 01.07.2020 | 2019_082 |
+| Art. 21 al. 1a | introduit | 16.10.2019 | 01.07.2020 | 2019_082 |
 
 [^1]: Actuellement: Service de l'enfance et de la jeunesse.
