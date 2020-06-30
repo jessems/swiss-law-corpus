@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/340"
 title: "Ordinanza del 12 maggio 2010 concernente l'immissione sul mercato di prodotti fitosanitari (Ordinanza sui prodotti fitosanitari, OPF)"
 short: "OPF"
 lang: "it"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/340/20200101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-340-20200101-it-pdf-a.pdf"
+version: "2020-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/340/20200701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-340-20200701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di prodotti fitosanitari
 916.161
 
 (Ordinanza sui prodotti fitosanitari, OPF)
-del 12 maggio 2010 (Stato 1° gennaio 2020)
+del 12 maggio 2010 (Stato 1° luglio 2020)
 Il Consiglio federale svizzero,
 vista la legge federale del 15 dicembre 20001 sui prodotti chimici (LPChim);
 visti gli articoli 148a capoverso 3, 158 capoverso 2, 159a, 160 capoversi 3–5, 161,
@@ -1109,10 +1109,10 @@ uno Stato con il quale la Svizzera ha concluso un accordo che fissa la non appli
 16
 
 RS 451.61
-Introdotto dal n. 7 dell’all. all’O di Nagoya dell’11 dic. 2015, in vigore dal 1° feb. 2016
+Introdotto dall’all. n. 7 dell’O di Nagoya dell’11 dic. 2015, in vigore dal 1° feb. 2016
 (RU 2016 277).
-Nuovo testo giusta il n. 12 dell’all. 5 all’O del 9 mag. 2012 sull’impiego confinato, in
-vigore dal 1° giu. 2012 (RU 2012 2777).
+Nuovo testo giusta l’all. 5 n. 12 dell’O del 9 mag. 2012 sull’impiego confinato, in vigore
+dal 1° giu. 2012 (RU 2012 2777).
 RS 814.912
 RS 814.911
 Introdotta dal n. I dell’O del 23 mag. 2012, in vigore dal 1° dic. 2012 (RU 2012 3451).
@@ -1468,8 +1468,7 @@ RS 814.911
 
 Produzione agricola
 
-8bis Per la domanda di autorizzazione di un prodotto fitosanitario contenente o
-costituito da macrorganismi si applicano i requisiti di cui alla linea guida PM6/2
+8bis Per la domanda di autorizzazione di un prodotto fitosanitario contenente o costituito da macrorganismi si applicano i requisiti di cui alla linea guida PM6/2
 dell’OEPP49.50
 9 La documentazione allegata alla domanda deve essere presentata:
 
@@ -2222,7 +2221,7 @@ effetti sulla salute umana o degli animali o il possibile impatto sull’ambient
 32
 
 Introdotta dal n. I dell’O del 23 mag. 2012, in vigore dal 1° dic. 2012 (RU 2012 3451).
-Nuovo testo giusta il n. 4 dell’all. all’O del 7 nov. 2012, in vigore dal 1° dic. 2012
+Nuovo testo giusta l’all. n. 4 dell’O del 7 nov. 2012, in vigore dal 1° dic. 2012
 (RU 2012 6103).
 Vedi ora l’OAOVA (RS 817.021.23).
 
@@ -2419,7 +2418,7 @@ attivo, il fitoprotettore o il sinergizzante, i coadiuvanti e il prodotto fitosa
 73
 74
 
-Nuovo testo giusta il n. 4 dell’all. all’O del 7 nov. 2012, in vigore dal 1° dic. 2012
+Nuovo testo giusta l’all. n. 4 dell’O del 7 nov. 2012, in vigore dal 1° dic. 2012
 (RU 2012 6103).
 Cfr. nota a piè di pagina relativa all’art. 3 cpv. 1 lett. d.
 Introdotto dal n. I dell’O del 23 mag. 2012, in vigore dal 1° dic. 2012 (RU 2012 3451).
@@ -2787,7 +2786,7 @@ bevande o mangimi devono essere imballati in modo da ridurre al minimo la possib
 
 40
 
-Nuovo testo giusta il n. 4 dell’all. all’O del 7 nov. 2012, in vigore dal 1° dic. 2012
+Nuovo testo giusta l’all. n. 4 dell’O del 7 nov. 2012, in vigore dal 1° dic. 2012
 (RU 2012 6103).
 RS 813.11
 Nuovo testo giusta il n. I dell’O del 20 mag. 2015, in vigore dal 1° lug. 2015
@@ -3204,7 +3203,7 @@ RS 813.11
 Nuovo testo giusta il n. I dell’O del 20 mag. 2015, in vigore dal 1° lug. 2015
 (RU 2015 1781).
 RS 813.11
-Nuovo testo giusta il n. 4 dell’all. all’O del 4 nov. 2015, in vigore dal 1° gen. 2016
+Nuovo testo giusta l’all. n. 4 dell’O del 4 nov. 2015, in vigore dal 1° gen. 2016
 (RU 2015 4791).
 
 O sui prodotti fitosanitari
@@ -3258,7 +3257,7 @@ titolo gratuito.
 115
 
 Vedi ora l’OAOVA (RS 817.021.23).
-Nuovo testo giusta il n. 4 dell’all. all’O del 4 nov. 2015, in vigore dal 1° gen. 2016
+Nuovo testo giusta l’all. n. 4 dell’O del 4 nov. 2015, in vigore dal 1° gen. 2016
 (RU 2015 4791).
 116 RS 813.11
 117 Nuovo testo giusta il n. I dell’O del 20 mag. 2015, in vigore dal 1° lug. 2015
@@ -3753,7 +3752,7 @@ consegnata una scheda di dati di sicurezza redatta secondo il diritto anteriore.
 
 Introdotto dal n. I dell’O del 23 mag. 2012, in vigore dal 1° dic. 2012 (RU 2012 3451).
 Cfr. nota ad art. 3 cpv. 1 lett. d.
-Abrogato dal n. 4 dell’all. all’O del 7 nov. 2012, con effetto dal 1° dic. 2012
+Abrogato dall’all. n. 4 dell’O del 7 nov. 2012, con effetto dal 1° dic. 2012
 (RU 2012 6103).
 140 Introdotto dal n. I dell’O del 20 mag. 2015, in vigore dal 1° lug. 2015 (RU 2015 1781).
 
@@ -3833,7 +3832,6 @@ avermectin B1
 3-dodecyl-1,4-dihydro-1,4-dioxo-2-naphthyl acetate
 
 Acequinocyl
-
 143
 
 56
@@ -3881,7 +3879,8 @@ acaricida
 Aggiornato dal n. I dell’O del DEFR del 17 giu. 2011 (RU 2011 2927), dal n. II cpv. 1 dell’O del 23 mag. 2012 (RU 2012 3451), dai n. I delle O del DEFR
 dell’11 dic. 2012 (RU 2013 249), del 12 nov. 2014 (RU 2014 4215), dal n. II delle O del DEFR 28 ott. 2015 (RU 2015 4551), del 28 ott. 2015 (RU 2015 4555),
 dal n. I cpv. 1 dell’O del DEFR del 16 set. 2016 (RU 2016 3345), dai n. I delle O del DEFR del 9 giu. 2017 (RU 2017 3501), del 28 mag. 2018 (RU 2018
-2377), del 31 ott. 2018 (RU 2018 4421), del 25 giu. 2019 (RU 2019 2091) e del 12 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4263).
+2377), del 31 ott. 2018 (RU 2018 4421), del 25 giu. 2019 (RU 2019 2091), del 12 nov. 2019 (RU 2019 4263) e del 2 giu. 2020, in vigore dal 1° lug. 2020 (RU
+2020 2165).
 
 916.161
 
@@ -4171,7 +4170,6 @@ beta-Ciflutrin
 (1RS,3RS;1RS,3SR)-3-(2,2-Dichlorvinyl)-2,2dimethylcyclopropancarboxylsäure(SR)-α-cyano-(4fluor-3-phenoxy-phenyl)methylester
 isopropyl 3-(4-methoxybiphenyl-3-yl)carbazate
 methyl 5-(2,4-dichlorophenoxy)-2-nitrobenzoate
-2-methylbiphenyl-3-ylmethyl (Z)-(1RS;3RS)-3(2-chloro-3,3,3-trifluoroprop-1-enyl)-2,2dimethylcyclopropanecarboxylate
 N-(3',4'-dichloro-5-fluoro[1,1'-biphenyl]-2-yl)-3(difluoromethyl)-1-methyl-1H-pyrazole-4-carboxamide
 2-Chloro-N-(4’-chlorobiphenyl-2-yl)nicotinamide
 3-[3-(4’-bromobiphenyl-4-yl)-3-hydroxy-1phenylpropyl]-4-hydroxycoumarin
@@ -4183,6 +4181,8 @@ Variante: bromoxynil-potassium
 5-butyl-2-ethylamino-6-methylpyrimidin-4-yl
 dimethylsulfamate
 (Z)-2-tert-butylimino-3-isopropyl-5-phenyl-1,3,5thiadiazinan-4-one
+calcium 3-oxido-5-oxo-4-propionylcyclohex-3enecarboxylate
+N-(trichloromethylthio)cyclohex-4-ene-1,2dicarboximide
 
 68359-37-5
 
@@ -4193,20 +4193,14 @@ semenza
 
 149877-41-8
 42576-02-3
-82657-04-3
+581809-46-3
 
 736
 413
-415
+819
 
 acaricida
 erbicida
-insetticida, acaricida
-
-581809-46-3
-
-819
-
 fungicida
 
 188425-85-6
@@ -4246,9 +4240,12 @@ fungicida
 
 insetticida
 
+127277-53-6
+
+567.020
+
 Bifenazato
 Bifenox
-Bifentrin
 Bixafen
 Boscalid
 Bromadiolone
@@ -4257,12 +4254,21 @@ Bromoxinil
 Bromuconazolo
 Bupirimate
 Buprofezin
+Calcio-proesadione
+Captano
 
 60
 
+133-06-2
+
 Numero CIPAC
 
+40
+
 Funzione/Condizioni specifiche e limitazioni
+
+fitoregolatore
+fungicida
 
 916.161
 
@@ -4274,80 +4280,67 @@ Denominazione IUPAC
 
 Numero CAS
 
+Carbonato di calcio
+
+calcium carbonate
+
+471-34-1
+
+Carfentrazone-etile
+
+Ethyl 2-chloro-3-(2-chloro-4-fluoro-5-[4(difluoromethyl)-4,5,dihydro-3-methyl-5-oxo-1H
+1,2,4,triazol-1-yl]phenyl)propanoate
+
+128639-02-1
+
+Cerevisane
+2-Ethyl-1,6-dioxaspiro[4,4]nonan
+aminoformonitrile
+
+Ciazofamid
+
+4-chloro-2-cyano-N,N-dimethyl-5-p-tolylimidazole-1sulfonamide
+(±)-2-[1-(ethoxyimino)butyl]-3-hydroxy-5-thian-3ylcyclohex-2-enone
+1-(2-cyano-2-methoxyiminoacetyl)-3-ethylurea
+(RS)--cyano-3-phenoxybenzyl (1RS,3RS;1RS,3SR)3-(2,2-dichlorovinyl)-2,2dimethylcyclopropanecarboxylate
+(RS)--yano-3-phenoxybenzyl (1RS)-cis,trans
+(> 80 %: < 20 %)-3-(2,2-dichlorovinyl)-2,2dimethylcyclopropanecarboxylate
+(2RS,3RS;2RS,3SR)-2-(4-chlorophenyl)-3cyclopropyl-1-(1H-1,2,4-triazol-1-yl)butan-2-ol
+
+Cimoxanil
+Cipermetrina
+Cipermetrina high-cis
+Ciproconazolo
+
+61
+
+587.202
+980
+
+Chalcogran
+Cianammide
+
+Ciclossidim
+
 Numero CIPAC
 
 Funzione/Condizioni specifiche e limitazioni
 
-Calcio-proesadione
-
-calcium 3-oxido-5-oxo-4-propionylcyclohex-3enecarboxylate
-N-(trichloromethylthio)cyclohex-4-ene-1,2dicarboximide
-(R)-1-(ethylcarbamoyl)ethyl carbanilate
-calcium carbonate
-
-127277-53-6
-
-567.020
-
-fitoregolatore
-
-Captano
-Carbetamide
-Carbonato di calcio
-Carbossina
-Carfentrazone-etile
-Chalcogran
-Cianammide
-Ciazofamid
-Ciclossidim
-Cimoxanil
-Cipermetrina
-
-61
-
-133-06-2
-
-40
-
-fungicida
-
-16118-49-3
-471-34-1
-
-95
--
-
-5,6-dihydro-2-methyl-1,4-oxathi-ine-3-carboxanilide
-Ethyl 2-chloro-3-(2-chloro-4-fluoro-5-[4(difluoromethyl)-4,5,dihydro-3-methyl-5-oxo-1H
-1,2,4,triazol-1-yl]phenyl)propanoate
-2-Ethyl-1,6-dioxaspiro[4,4]nonan
-aminoformonitrile
-
-5234-68-4
-128639-02-1
-
-273
-587.202
-
-erbicida
 insetticida, repellente
 antiselvaggina
-fungicida
 erbicida
 
 420-04-2
 
 685
 
-4-chloro-2-cyano-N,N-dimethyl-5-p-tolylimidazole-1sulfonamide
-(±)-2-[1-(ethoxyimino)butyl]-3-hydroxy-5-thian-3ylcyclohex-2-enone
-1-(2-cyano-2-methoxyiminoacetyl)-3-ethylurea
-(RS)--cyano-3-phenoxybenzyl (1RS,3RS;1RS,3SR)3-(2,2-dichlorovinyl)-2,2dimethylcyclopropanecarboxylate
-
 120116-88-3
 
 653
 
+stimolatore di difese
+naturali, sostanza a
+basso rischio
 feromone
 erbicida,
 fitoregolatore
@@ -4368,28 +4361,6 @@ erbicida
 fungicida
 insetticida
 
--
-
-916.161
-
-Produzione agricola
-
-Nome comune, numero d’identificazione
-
-Denominazione IUPAC
-
-Numero CAS
-
-Numero CIPAC
-
-Cipermetrina high-cis
-
-(RS)--yano-3-phenoxybenzyl (1RS)-cis,trans
-(> 80 %: < 20 %)-3-(2,2-dichlorovinyl)-2,2dimethylcyclopropanecarboxylate
-(2RS,3RS;2RS,3SR)-2-(4-chlorophenyl)-3cyclopropyl-1-(1H-1,2,4-triazol-1-yl)butan-2-ol
-4-cyclopropyl-6-methyl-N-phenylpyrimidin-2-amine
-N-cyclopropyl-1,3,5-triazine-2,4,6-triamine
-
 52315-07-8
 
 -
@@ -4402,38 +4373,36 @@ insetticida
 
 fungicida
 
+-
+
+916.161
+
+Produzione agricola
+
+Nome comune, numero d’identificazione
+
+Denominazione IUPAC
+
+Ciprodinil
+Cletodim
+
+4-cyclopropyl-6-methyl-N-phenylpyrimidin-2-amine
 121552-61-2
-66215-27-8
-
-511
-420
-
 (±)-2-[(E)-1-[(E)-3-chloroallyloxyimino]propyl]-599129-21-2
 [2-(ethylthio)propyl]-3-hydroxycyclohex-2-enone
 prop-2-ynyl (R)-2-[4-(5-chloro-3-fluoropyridin105512-06-9
 2-yloxy)phenoxy]propionate
 3,6-bis(2-chlorophenyl)-1,2,4,5-tetrazine
 74115-24-5
-2-(2-chlorobenzyl)-4,4-dimethyl-1,2-oxazolidin81777-89-1
-3-one
+81777-89-1
+2-(2-chlorobenzyl)-4,4-dimethyl-1,2-oxazolidin3-one
 3,6-dichloropyridine-2-carboxylic acid
 1702-17-6
 1-methylhexyl (5-chloroquinolin-8-yloxy)acetate
 99607-70-2
-500008-45-7
-3-Bromo-N-[4-chloro-2-methyl-6(methylcarbamoyl)phenyl]-1-(3-chloropyridin-2-yl)-1 Hpyrazole-5-carboxyamide
+3-Bromo-N-[4-chloro-2-methyl-6500008-45-7
+(methylcarbamoyl)phenyl]-1-(3-chloropyridin-2-yl)-1 Hpyrazole-5-carboxyamide
 
-508
-
-fungicida
-insetticida;
-fitoregolatore
-erbicida
-
-Ciproconazolo
-Ciprodinil
-Ciromazina
-Cletodim
 Clodinafop-propargyl
 Clofentezine
 Clomazone
@@ -4444,9 +4413,24 @@ Clormequat
 (Clormequat)
 (Cloruro di clormequat)
 Clorotalonil (TCPN)
+Clorotoluron
+Clorpirifos
+Clorpirifos-metile
+Copolimeri stirene-butilacrilati
+
 62
 
+Numero CAS
+
+Numero CIPAC
+
 Funzione/Condizioni specifiche e limitazioni
+
+511
+508
+
+fungicida
+erbicida
 
 683.225
 
@@ -4469,16 +4453,36 @@ fitoregolatore
 2-cloroetiltrimetilammonio
 Cloruro di 2- cloroetiltrimetilammonio
 tetrachloroisophthalonitrile
+3-(3-chloro-p-tolyl)-1,1-dimethylurea
+O,O-diethyl O-3,5,6-trichloro-2-pyridyl phosphorothioate
+O,O-dimethyl O-3,5,6-trichloro-2-pyridyl phosphorothioate
 
 7003-89-6
 999-81-5
 1897-45-6
+15545-48-9
+2921-88-2
 
 143
 143.302
 288
+217
+221
+
+5598-13-0
+
+486
+
+insetticida, acaricida
+
+-
+
+repellente
+antiselvaggina
 
 fungicida
+erbicida
+insetticida
 
 916.161
 
@@ -4490,60 +4494,22 @@ Denominazione IUPAC
 
 Numero CAS
 
-Clorotoluron
-Clorpirifos
-
-3-(3-chloro-p-tolyl)-1,1-dimethylurea
-O,O-diethyl O-3,5,6-trichloro-2-pyridyl phosphorothioate
-O,O-dimethyl O-3,5,6-trichloro-2-pyridyl phosphorothioate
-Isopropyl 3-chlorocarbanilate
-
-15545-48-9
-2921-88-2
-
-217
-221
-
-erbicida
-insetticida
-
-5598-13-0
-
-486
-
-insetticida, acaricida
-
-101-21-3
-
-43
-
-210880-92-5
-
-738
-
-erbicida, fitoregolatore
-insetticida
-
-Clorpirifos-metile
-Clorprofam (CIPC)
-Clothianidin
-
-(E)-1-(2-chloro-1,3-thiazol-5-ylmethyl)-3-methyl2-nitroguanidine
-
-Numero CIPAC
-
-Copolimeri stirene-butilacrilati
-
--
-
 Copolimeri vinilici
-
--
-
 COS-OGA
 
+Cyflufenamid
 Daminozide
 Dazomet (DMTT)
+d-Carvone
+Deltametrina
+Dicamba
+Diclorprop-P
+Difenoconazolo
+Diflubenzuron
+Diflufenican
+Dimethachlor
+
+63
 
 Copolimero lineare di acidi α-1,4-D-galattopiranosiluronici e di acidi galattopiranosiluronici metilesterificati (da 9 a 20 residui) con copolimero lineare di 2ammino-2-deossi-D-glucopiranosi con legame β-1,4 e di
 2-acetamido-2-deossi-D-glucopiranosi (da 5 a 10 residui)
@@ -4553,62 +4519,14 @@ N-dimethylaminosuccinamic acid
 1596-84-5
 3,5-dimethyl-1,3,5-thiadiazinane-2-thione
 533-74-4
-
-d-Carvone
-
 d-2-Methyl-5-isopropenyl-2-cyclohexene-1-on
-
-Cyflufenamid
-
-63
-
 2244-16-8
-
-979
-
-Funzione/Condizioni specifiche e limitazioni
-
-repellente
-antiselvaggina
-repellente
-antiselvaggina
-fungicida, sostanza a
-basso rischio
-
-759
-
-fungicida
-
-330
-146
-
-fitoregolatore
-nematicida, fungicida,
-erbicida, insetticida
-fitoregolatore
-
-602
-
-916.161
-
-Produzione agricola
-
-Nome comune, numero d’identificazione
-
-Denominazione IUPAC
-
-Deltametrina
-
 (S)--cyano-3-phenoxybenzyl (1R,3R)-3-(2,252918-63-5
 dibromovinyl)-2,2-dimethylcyclopropanecarboxylate
-ethyl 3-phenylcarbamoyloxyphenylcarbamate
-13684-56-5
 3,6-dichloro-o-anisic acid
 1918-00-9
 (R)-2-(2,4-dichlorophenoxy)propionic acid
 15165-67-0
-isopropyl 3,4-diethoxycarbanilate
-87130-20-9
 cis,trans-3-chloro-4-[4-methyl-2-(1H-1,2,4-triazol-1119446-68-3
 ylmethyl)-1,3-dioxolan-2-yl]phenyl 4-chlorophenyl ether
 1-(4-chlorophenyl)-3-(2,6-difluorobenzoyl)urea
@@ -4617,59 +4535,41 @@ ylmethyl)-1,3-dioxolan-2-yl]phenyl 4-chlorophenyl ether
 tolyloxy)nicotinanilide
 2-chloro-N-(2-methoxyethyl)aceto-2’,6’-xylidide
 50563-36-5
-S-2-chloro-N-(2,4-dimethyl-3-thienyl)-N-(2163515-14-8
-methoxy-1-methylethyl)-acetamide
-O,O-dimethyl S-methylcarbamoylmethyl phosphor60-51-5
-odithioate
-(E,Z 4-[3-(4-chlorophenyl)-3-(3,4110488-70-5
-dimethoxyphenyl)acryloyl]morpholine
-1,1´-ethylene-2.2´bipyridyldiylium
-2764-72-9
-5,10-dihydro-5,10-dioxonaphtho[2,3-b]-1,4-dithi-in3347-22-6
-2,3-dicarbonitrile
-3-(3,4-dichlorophenyl)-1,1-dimethylurea
-330-54-1
-4-cyclododecyl-2,6-dimethylmorpholine
-1593-77-7
-
-Desmedifam
-Dicamba
-Diclorprop-P
-Dietofencarb
-Difenoconazolo
-Diflubenzuron
-Diflufenican
-Dimethachlor
-Dimethenamid-P
-Dimetoato
-Dimetomorf
-Diquat
-Ditianon
-Diuron
-Dodemorph
-
-64
-
-Numero CAS
 
 Numero CIPAC
 
 Funzione/Condizioni specifiche e limitazioni
 
+-
+
+repellente
+antiselvaggina
+fungicida, sostanza a
+basso rischio
+
+979
+
+759
+
+fungicida
+
+330
+146
+602
 333
 
+fitoregolatore
+nematicida, fungicida,
+erbicida, insetticida
+fitoregolatore
 insetticida
 
-477
 85
 476
-513
 687
 
 erbicida
 erbicida
-erbicida
-fungicida
 fungicida
 
 339
@@ -4679,34 +4579,12 @@ insetticida
 erbicida
 
 688
-638
 
 erbicida
-erbicida
-
-59
-
-insetticida; acaricida
-
-483
-
-fungicida
-
-55
-153
-
-erbicida
-fungicida
-
-100
-300
-
-erbicida
-fungicida
 
 916.161
 
-O sui prodotti fitosanitari
+Produzione agricola
 
 Nome comune, numero d’identificazione
 
@@ -4714,14 +4592,13 @@ Denominazione IUPAC
 
 Numero CAS
 
-Dodina
-E2Z13-18 Ac
-E3Z13-18 Ac
-E7Z9-12 Ac
-E8-12 Ac
-E8E10-12 OH (Codlemone)
-Emamectin benzoate
+Dimethenamid-P
 
+S-2-chloro-N-(2,4-dimethyl-3-thienyl)-N-(2methoxy-1-methylethyl)-acetamide
+(E,Z 4-[3-(4-chlorophenyl)-3-(3,4dimethoxyphenyl)acryloyl]morpholine
+5,10-dihydro-5,10-dioxonaphtho[2,3-b]-1,4-dithi-in2,3-dicarbonitrile
+3-(3,4-dichlorophenyl)-1,1-dimethylurea
+4-cyclododecyl-2,6-dimethylmorpholine
 1-dodecylguanidinium acetate
 E,Z-2,13 Octadecadien-1-yl acetate
 E,Z-3,13 Octadecadien-1-yl acetate
@@ -4733,6 +4610,26 @@ E,Z-3,13 Octadecadien-1-yl acetate
 (4RS5RS)-5-(4-chlorophenyl)-N-cyclohexyl4-methyl-2-oxothiazolidine-3-carboxamide
 methyl ester of decadiene-carboxylic acid
 
+163515-14-8
+
+638
+
+erbicida
+
+110488-70-5
+
+483
+
+fungicida
+
+3347-22-6
+
+153
+
+fungicida
+
+330-54-1
+1593-77-7
 2439-10-3
 086252-74-6
 053120-26-6
@@ -4741,9 +4638,13 @@ methyl ester of decadiene-carboxylic acid
 33956-49-9
 155569-91-8
 
+100
+300
 101
 791
 
+erbicida
+fungicida
 fungicida
 feromone
 feromone
@@ -4768,6 +4669,61 @@ acaricida
 
 feromone
 
+-
+
+fungicida, battericida
+
+Dimetomorf
+Ditianon
+Diuron
+Dodemorph
+Dodina
+E2Z13-18 Ac
+E3Z13-18 Ac
+E7Z9-12 Ac
+E8-12 Ac
+E8E10-12 OH (Codlemone)
+Emamectin benzoate
+Epoxiconazol
+Essitiazox
+Estere metilico dell’acido
+dodecadien carbossilico
+Estratto di equiseto
+
+64
+
+Numero CIPAC
+
+Funzione/Condizioni specifiche e limitazioni
+
+916.161
+
+O sui prodotti fitosanitari
+
+Nome comune, numero d’identificazione
+
+Estratto di quassia
+Etefon
+Etilene
+Etofenprox
+Etofumesate
+Etoxazol
+Famoxadone
+
+Denominazione IUPAC
+
+Numero CAS
+
+Numero CIPAC
+
+2-Chloroethylphosphonic acid
+etilene
+2-(4-ethoxyphenyl)-2-methylpropyl 3-phenoxybenzyl
+ether
+(±)-2-ethoxy-2,3-dihydro-3,3-dimethylbenzofuran5-yl methanesufonate
+(RS)-5-tert-butyl-2-[2-(2,6-difluorophenyl)4,5-dihydro-1,3-oxazol-4-yl]phenetole
+3-anilino-5-methyl-5-(4-phenoxyphenyl)-1,3oxazolidine-2,4-dione
+
 16672-87-0
 74-85-1
 80844-07-1
@@ -4776,7 +4732,6 @@ feromone
 839
 471
 
-fungicida, battericida
 insetticida
 fitoregolatore
 fitoregolatore
@@ -4787,44 +4742,6 @@ insetticida
 233
 
 erbicida
-
-Epoxiconazol
-Essitiazox
-Estere metilico dell’acido
-dodecadien carbossilico
-Estratto di equiseto
-Estratto di quassia
-Etefon
-Etilene
-Etofenprox
-Etofumesate
-
-65
-
-2-Chloroethylphosphonic acid
-etilene
-2-(4-ethoxyphenyl)-2-methylpropyl 3-phenoxybenzyl
-ether
-(±)-2-ethoxy-2,3-dihydro-3,3-dimethylbenzofuran5-yl methanesufonate
-
-Numero CIPAC
-
-Funzione/Condizioni specifiche e limitazioni
-
-916.161
-
-Produzione agricola
-
-Nome comune, numero d’identificazione
-
-Denominazione IUPAC
-
-Numero CAS
-
-Etoxazol
-
-(RS)-5-tert-butyl-2-[2-(2,6-difluorophenyl)4,5-dihydro-1,3-oxazol-4-yl]phenetole
-3-anilino-5-methyl-5-(4-phenoxyphenyl)-1,3oxazolidine-2,4-dione
 
 153233-91-1
 
@@ -4838,6 +4755,31 @@ acaricida
 
 fungicida
 
+-
+
+Farina di senapa
+Farine animali
+Fenazaquin
+Fenbuconazolo
+Fenhexamid
+Fenmedifam
+Fenossaprop-P-etile
+Fenoxicarb
+
+65
+
+4-tert-butylphenethyl quinazolin-4-yl ether
+4-(4-chlorophenyl)-2-phenyl-2-(1H-1,2,4-triazol-1ylmethyl)butyronitrile
+1-Methyl-cyclohexanecarboxyloic acid 2,3-dichloro4-hydroxy-phenyl)-amide
+methyl 3-(3-methylcarbaniloyloxy)carbanilate
+(R)-2-[4-(6-chloro-2-benzoxazol-2yloxy)phenoxy]propionate
+ethyl 2-(4-phenoxyphenoxy)ethylcarbamate
+
+Funzione/Condizioni specifiche e limitazioni
+
+120928-09-8
+114369-43-6
+
 693
 694
 
@@ -4847,9 +4789,14 @@ antiselvaggina
 acaricida
 fungicida
 
+126833-17-8
+
 603
 
 fungicida
+
+13684-63-4
+71283-80-2
 
 77
 484.202
@@ -4857,10 +4804,69 @@ fungicida
 erbicida
 erbicida
 
+72490-01-8
+
 425
-695
 
 insetticida
+
+916.161
+
+Produzione agricola
+
+Nome comune, numero d’identificazione
+
+Denominazione IUPAC
+
+Fenpiroximate
+
+tert-butyl (E)--(1,3-dimethyl-5-phenoxypyrazol-4111812-58-9
+ylmethyleneamino-oxy)-p-toluate
+(RS)-1-[3-(4-tert-butylphenyl)-267306-00-7
+methylpropyl]piperidine
+S-Allyl-5-amino-2,3-dihydro- 2-isopropyl-3-oxo-4-(o- 473798-59-3
+tolyl) pyrazol-1-carbothioat
+1-(4,6-dimethoxypyrimidin-2-yl)-3-(3-trifluoromethyl-2- 104040-78-0
+pyridylsulfonyl)urea
+N-cyanomethyl-4-(trifluoromethyl)nicotinamide
+158062-67-0
+2’,6’,8-trifluoro-5-methoxy[1,2,4]triazolo[1,5145701-23-1
+c]pyrimidine-2-sulfonanilide
+butyl-(R)-2-[4-(5-trifluormethyl-279241-46-6
+pyridyloxy)phenoxy]propionat
+3-chloro-N-(3-chloro-5-trifluoromethyl-2-pyridyl)79622-59-6
+,,-trifluoro-2,6-dinitro-p-toluidine
+4-(2,2-difluoro-1,3-benzodioxol-4-yl)pyrrole-3131341-86-1
+carbonitrile
+N-(4-fluoro-phenyl)-N-isopropyl-2-(5-trifluoro-methyl- 142459-58-3
+[1,3,4]thiadiazol-2-yloxy)-acetamide
+7-fluoro-6-[(3,4,5,6-tetrahydro)phtalimido]-4103361-09-7
+(2-propynyl)-1,4-benzoxazion-3(2H)-one
+2,6-dichloro-N-[3-chloro-5-(trifluorométhyl)- 2239110-15-7
+pyridylméthyl]benzamide
+
+Fenpropidin
+Fenpyrazamine
+Flazasulfuron
+Flonicamid
+Florasulam
+Fluazifop-P-butile
+Fluazinam
+Fludioxonil
+Flufenacet
+Flumiossazina
+Fluopicolide
+
+66
+
+Numero CAS
+
+Numero CIPAC
+
+Funzione/Condizioni specifiche e limitazioni
+
+695
+
 acaricida
 
 520
@@ -4875,46 +4881,35 @@ fungicida
 
 erbicida
 
-Famoxadone
-Farina di senapa
-Farine animali
-Fenazaquin
-Fenbuconazolo
-Fenhexamid
-Fenmedifam
-Fenossaprop-P-etile
-Fenoxicarb
-Fenpiroximate
-Fenpropidin
-Fenpyrazamine
-Flazasulfuron
+763
+
 
-66
+insetticida
+erbicida
 
-4-tert-butylphenethyl quinazolin-4-yl ether
-120928-09-8
-4-(4-chlorophenyl)-2-phenyl-2-(1H-1,2,4-triazol-1114369-43-6
-ylmethyl)butyronitrile
-1-Methyl-cyclohexanecarboxyloic acid 2,3-dichloro126833-17-8
-4-hydroxy-phenyl)-amide
-methyl 3-(3-methylcarbaniloyloxy)carbanilate
-13684-63-4
-(R)-2-[4-(6-chloro-2-benzoxazol-271283-80-2
-yloxy)phenoxy]propionate
-ethyl 2-(4-phenoxyphenoxy)ethylcarbamate
-72490-01-8
-tert-butyl (E)--(1,3-dimethyl-5-phenoxypyrazol-4111812-58-9
-ylmethyleneamino-oxy)-p-toluate
-(RS)-1-[3-(4-tert-butylphenyl)-267306-00-7
-methylpropyl]piperidine
-S-Allyl-5-amino-2,3-dihydro- 2-isopropyl-3-oxo-4-(o- 473798-59-3
-tolyl) pyrazol-1-carbothioat
-1-(4,6-dimethoxypyrimidin-2-yl)-3-(3-trifluoromethyl-2- 104040-78-0
-pyridylsulfonyl)urea
+467.205
 
-Numero CIPAC
+erbicida
 
-Funzione/Condizioni specifiche e limitazioni
+521
+
+fungicida
+
+522
+
+fungicida
+
+588
+
+erbicida
+
+578
+
+erbicida
+
+787
+
+fungicida
 
 916.161
 
@@ -4924,142 +4919,16 @@ Nome comune, numero d’identificazione
 
 Denominazione IUPAC
 
-Numero CAS
-
-Flonicamid
-Florasulam
-
-N-cyanomethyl-4-(trifluoromethyl)nicotinamide
-2’,6’,8-trifluoro-5-methoxy[1,2,4]triazolo[1,5c]pyrimidine-2-sulfonanilide
-butyl-(R)-2-[4-(5-trifluormethyl-2pyridyloxy)phenoxy]propionat
-3-chloro-N-(3-chloro-5-trifluoromethyl-2-pyridyl),,-trifluoro-2,6-dinitro-p-toluidine
-4-(2,2-difluoro-1,3-benzodioxol-4-yl)pyrrole-3carbonitrile
-N-(4-fluoro-phenyl)-N-isopropyl-2-(5-trifluoro-methyl[1,3,4]thiadiazol-2-yloxy)-acetamide
-7-fluoro-6-[(3,4,5,6-tetrahydro)phtalimido]-4(2-propynyl)-1,4-benzoxazion-3(2H)-one
-2,6-dichloro-N-[3-chloro-5-(trifluorométhyl)- 2pyridylméthyl]benzamide
-N-{2-[3-chloro-5-(trifluoromethyl)-2-pyridyl]ethyl}á,á,á-trifluoro-o-toluamide
-(E)-{2-[6-(2-chlorophenoxy)-5-fluoropyrimidin-4yloxy]phenyl}(5,6-dihydro-1,4,2-dioxazin-3yl)methanone O-methyloxime
-3-(2,4-dichlorophenyl)-6-fluoro-2-(1H-1,2,4-triazol-1yl)quinazolin-4(3H)-one
-(3RS,4RS;3RS,4SR)-3-cloro-4-chloromethyl-1(-trifluoro-m-tolyl)-2-pyrrolidone
-
-158062-67-0
-145701-23-1
-
-763
-
-
-79241-46-6
-
-467.205
-
-erbicida
-
-79622-59-6
-
-521
-
-fungicida
-
-131341-86-1
-
-522
-
-fungicida
-
-142459-58-3
-
-588
-
-erbicida
-
-103361-09-7
-
-578
-
-erbicida
-
-239110-15-7
-
-787
-
-fungicida
-
-658066-35-4
-
-807
-
-fungicida
-
-361377-29-9
-
-746
-
-fungicida
-
-136426-54-5
-
-474
-
-fungicida
-
-61213-25-0
-
-430
-
-erbicida
-
-Fluazifop-P-butile
-Fluazinam
-Fludioxonil
-Flufenacet
-Flumiossazina
-Fluopicolide
 Fluopyram
-Fluoxastrobin
-Fluquinconazolo
-Flurocloridone
 
-67
-
-Numero CIPAC
-
-Funzione/Condizioni specifiche e limitazioni
-
-insetticida
-erbicida
-
-916.161
-
-Produzione agricola
-
-Nome comune, numero d’identificazione
-
-Denominazione IUPAC
-
-Fluroxypyr
-Flutolanil
-Fluxapyroxad
-Folpet
-Foramsulfuron
-Fosetil
 Fosfato ferrico III
-Fosfonato di disodio
-Fosfuro di calcio
-Fosfuro di zinco
-Fosmet
-Glifosato
-Glifosato-trimesium
-Grasso di lana
-Grasso di pecora
 
-68
-
-Numero CAS
-
-Numero CIPAC
-
-Funzione/Condizioni specifiche e limitazioni
-
+N-{2-[3-chloro-5-(trifluoromethyl)-2-pyridyl]ethyl}658066-35-4
+á,á,á-trifluoro-o-toluamide
+(E)-{2-[6-(2-chlorophenoxy)-5-fluoropyrimidin-4361377-29-9
+yloxy]phenyl}(5,6-dihydro-1,4,2-dioxazin-3yl)methanone O-methyloxime
+(3RS,4RS;3RS,4SR)-3-cloro-4-chloromethyl-161213-25-0
+(-trifluoro-m-tolyl)-2-pyrrolidone
 4-amino-3,5-dichloro-6-fluoro-2-pyridyloxyacetic acid 69377-81-7
 Variante: fluroxypyr-meptyl
 81406-37-3
@@ -5069,15 +4938,59 @@ Variante: fluroxypyr-meptyl
 2-yl) pyrazol-4-carboxamid
 N-(trichloromethylthio)phthalimide
 133-07-3
-173159-57-4
-1-(4, 6-dimethoxypyrimidin-2yl)-3-(2dimethylcarbamoyl-5-formamidophenylsulfonyl)urea
+1-(4, 6-dimethoxypyrimidin-2yl)-3-(2173159-57-4
+dimethylcarbamoyl-5-formamidophenylsulfonyl)urea
 ethyl hydrogen phosphonate
 15845-66-6
-39148-24-8
 Variante: Fosetil alluminio (Fosetil-Al)
+39148-24-8
 alluminio-tris-(O-ethylphosphonat)
 ferric phosphate
 10045-86-0
+
+Fosfonato di disodio
+Fosfuro di calcio
+Fosfuro di zinco
+Fosmet
+
+disodium phosphonate
+Ca3P2
+difosfuro di trizinco
+O,O-dimethyl S-phthalimidomethyl phosphorodithioate
+
+Fluoxastrobin
+Flurocloridone
+Fluroxypyr
+Flutolanil
+Fluxapyroxad
+Folpet
+Foramsulfuron
+Fosetil
+
+67
+
+Numero CAS
+
+13708-85-5
+1305-99-3
+1314-84-7
+732-11-6
+
+Numero CIPAC
+
+Funzione/Condizioni specifiche e limitazioni
+
+807
+
+fungicida
+
+746
+
+fungicida
+
+430
+
+erbicida
 
 431
 431.214
@@ -5099,43 +5012,20 @@ erbicida
 
 fungicida
 
-disodium phosphonate
-13708-85-5
-Ca3P2
-1305-99-3
-difosfuro di trizinco
-1314-84-7
-O,O-dimethyl S-phthalimidomethyl phosphorodithioate 732-11-6
-N-(phosphonomethyl)glycine
-1071-83-6
-N-(Phosphonomethyl)-glycin-trimethylsulfoniumsalz
-81591-81-3
-
 808
 505
 69
 318
-284
-284.114
--
-
--
 
 molluschicida, sostanza a basso rischio
 fungicida
 rodenticida
 rodenticida
 insetticida; acaricida
-erbicida
-erbicida
-repellente
-antiselvaggina
-repellente
-antiselvaggina
 
 916.161
 
-O sui prodotti fitosanitari
+Produzione agricola
 
 Nome comune, numero d’identificazione
 
@@ -5147,7 +5037,19 @@ Numero CIPAC
 
 Funzione/Condizioni specifiche e limitazioni
 
-Halauxifen-methyl
+Glifosato
+Glifosato-trimesium
+Grasso di lana
+
+N-(phosphonomethyl)glycine
+N-(Phosphonomethyl)-glycin-trimethylsulfoniumsalz
+
+1071-83-6
+81591-81-3
+
+284
+284.114
+-
 
 4-amino-3-chloro-6-(4- chloro-2-fluoro-3methoxyphenyl)pyridine-2-carboxylate di metile
 (R)-Methyl-2-[4-(3-chloro-5-(trifluoro-methyl)2-pyridyloxy)-phenoxyl]-propionate
@@ -5157,6 +5059,12 @@ Halauxifen-methyl
 
 970.201
 
+erbicida
+erbicida
+repellente
+antiselvaggina
+repellente
+antiselvaggina
 erbicida
 
 72619-32-0
@@ -5179,6 +5087,16 @@ disinfettante per
 semenza
 pasta cicatrizzante
 
+6-hydroxy-2H-pyridazine-3-one
+(±)-1-(-allyloxy-2,4-dichlorophenylethyl)imidazole
+(RS)-2-(4-isopropyl-4-methyl-5-oxo-2-imidazolin2-yl)-5-methoxymethylnicotinic acid
+1-(6-chloro-3-pyridinylmethyl)-N-nitroimidazolidin-2ylideneamine
+(S)-methyl 7-chloro-2,5-dihydro-2[[(methoxycarbonyl) [4-(trifluoromethoxy)phenyl]amino]carbonyl]-indeno[1,2e][1,3,4]oxadiazine-4a (3H)-carboxylate
+
+123-33-1
+35554-44-0
+114311-32-9
+
 310
 335
 619
@@ -5187,22 +5105,20 @@ fitoregolatore
 fungicida
 erbicida
 
+138261-41-3
+
 582
 
 insetticida
+
+173584-44-6
 
 612
 
 insetticida
 
-634
-
-erbicida
-
-620
-
-fungicida
-
+Grasso di pecora
+Halauxifen-methyl
 Haloxyfop-R-metilestere
 Hymexazol
 Idrossido di calcio (calce
@@ -5213,22 +5129,18 @@ Imazamox
 Imidacloprid
 Indoxacarb
 
-Iodosulfuron
-Iprovalicarb
-Ipsdienol
-Isoxadifen-etile
-69
+68
 
-6-hydroxy-2H-pyridazine-3-one
-123-33-1
-(±)-1-(-allyloxy-2,4-dichlorophenylethyl)imidazole
-35554-44-0
-(RS)-2-(4-isopropyl-4-methyl-5-oxo-2-imidazolin114311-32-9
-2-yl)-5-methoxymethylnicotinic acid
-1-(6-chloro-3-pyridinylmethyl)-N-nitroimidazolidin-2- 138261-41-3
-ylideneamine
-(S)-methyl 7-chloro-2,5-dihydro-2[[(methoxy173584-44-6
-carbonyl) [4-(trifluoromethoxy)phenyl]amino]carbonyl]-indeno[1,2e][1,3,4]oxadiazine-4a (3H)-carboxylate
+916.161
+
+O sui prodotti fitosanitari
+
+Nome comune, numero d’identificazione
+
+Denominazione IUPAC
+
+Iodosulfuron
+
 methyl 4-iodo-2-[3-(4-methoxy-6-methyl-1,2,5-triazin-2- 144550-36-7
 yl)ureidosulfonyl]benzoate, sodium salt
 {2-Methyl-1-[1-(4-methylphenyl)-ethylcarbonyl]140923-17-7
@@ -5237,25 +5149,13 @@ propyl}-carbamic acid isopropyl ester
 35628-00-3
 Ethyl 5,5-diphenyl-2-isoxazoline-3-carboxylate
 163520-33-0
-
-666.202
-
-insetticida
-erbicida «safener»
-
-916.161
-
-Produzione agricola
-
-Nome comune, numero d’identificazione
-
-Denominazione IUPAC
-
-Isoxaflutole
-
 5-cyclopropyl-1,2-oxazol-4-yl ,,-trifluoro-2-mesyl- 141112-29-0
 p-tolyl ketone
 
+Iprovalicarb
+Ipsdienol
+Isoxadifen-etile
+Isoxaflutole
 Japan Myths Oil
 Kaolin
 Kresoxim-metile
@@ -5264,12 +5164,8 @@ lambda-Cialotrina
 Laminarin
 Lecitina
 Lenacil
-Limatura cornea (polvere
-cornea)
-Limonen
-Lufenuron
 
-70
+69
 
 Kaolin (denominazione CA)
 methyl (E)-2-methoxyimino-[2-(otolyloxymethyl)phenyl]acetate
@@ -5282,11 +5178,23 @@ Numero CAS
 
 Numero CIPAC
 
-575
+Funzione/Condizioni specifiche e limitazioni
+
+634
 
 erbicida
 
+620
+
+fungicida
+
+666.202
+575
 -
+
+insetticida
+erbicida «safener»
+erbicida
 
 1332-58-7
 143390-89-0
@@ -5318,35 +5226,55 @@ basso rischio
 fungicida
 erbicida
 
+916.161
+
+Produzione agricola
+
+Nome comune, numero d’identificazione
+
+Limatura cornea (polvere
+cornea)
+Limonen
+Magnesio fosfuro
+Maltodestrina
+Mancozeb
+Mandipropamide
+MCPA
+MCPB
+Mecoprop-P
+Mefenpir-dietile
+Mepanipyrim
+Mepiquat
+Meptildinocap
+Mesosulfuron-metile
+
+70
+
+Denominazione IUPAC
+
 4-isopropenyl-1-metyhlcyclohexene
-(RS)-1-[2,5-dichloro-4-(1,1,2,3,3,3-hexafluoropropoxy)phenyl]-3-(2,6-difluorobenzoyl)urea
+trimagnesium diphosphide
+
+manganese ethylenebis(dithiocarbamate) (polymeric)
+complex with zinc salt
+(RS)-2-(4-chlorophenyl)-N-[3-methoxy-4-(prop-2ynyloxy)phenethyl]-2-(prop-2-ynyloxy)acetamide
+(4-chloro-2-methylphenoxy)acetic acid
+4-(4-chloro-o-tolyloxy)butyric acid
+(R)-2-(4-chloro-o-tolyloxy)propionic acid
+diethyl (RS)-1-(2,4-dichlororphenyl)-5-methyl-2pyrazoline-3,5-dicarboxylate
+N-(4-methyl-6-prop-1-ynylpyrimidin-2-yl)aniline
+1,1-dimethylpiperidinium
+Variante: Mepiquat-chloride
+Miscela al 75-100 % di (RS)-2-(1- methylheptyl)-4,6dinitrophenyl crotonate e al 25-0 % di (RS)-2-(1- methylheptyl)-4,6- dinitrophenyl isocrotonate
+methyl 2-[3-(4,6-dimethoxypyrimidin-2yl)ureidosulfonyl]-4methanesulfonamidomethylbenzoate
+
+Numero CAS
+
+Numero CIPAC
 
 Funzione/Condizioni specifiche e limitazioni
 
 5989-27-5
-103055-07-8
-
-704
-
-repellente
-antiselvaggina
-feromone
-insetticida, acaricida
-
-916.161
-
-O sui prodotti fitosanitari
-
-Nome comune, numero d’identificazione
-
-Denominazione IUPAC
-
-Numero CAS
-
-Magnesio fosfuro
-
-trimagnesium diphosphide
-
 12057-74-8
 
 228
@@ -5357,6 +5285,9 @@ trimagnesium diphosphide
 801
 34
 
+repellente
+antiselvaggina
+feromone
 prodotti per la
 protezione dei raccolti
 insetticida, acaricida
@@ -5402,169 +5333,6 @@ fitoregolatore
 
 erbicida
 
-104206-82-8
-70630-17-0
-108-62-3
-
-625
-580
-62
-
-Maltodestrina
-Mancozeb
-Mandipropamide
-MCPA
-MCPB
-Mecoprop-P
-Mefenpir-dietile
-Mepanipyrim
-Mepiquat
-Meptildinocap
-Mesosulfuron-metile
-Mesotrione
-Metalaxil-M
-Metaldeide
-71
-
-manganese ethylenebis(dithiocarbamate) (polymeric)
-complex with zinc salt
-(RS)-2-(4-chlorophenyl)-N-[3-methoxy-4-(prop-2ynyloxy)phenethyl]-2-(prop-2-ynyloxy)acetamide
-(4-chloro-2-methylphenoxy)acetic acid
-4-(4-chloro-o-tolyloxy)butyric acid
-(R)-2-(4-chloro-o-tolyloxy)propionic acid
-diethyl (RS)-1-(2,4-dichlororphenyl)-5-methyl-2pyrazoline-3,5-dicarboxylate
-N-(4-methyl-6-prop-1-ynylpyrimidin-2-yl)aniline
-1,1-dimethylpiperidinium
-Variante: Mepiquat-chloride
-Miscela al 75-100 % di (RS)-2-(1- methylheptyl)-4,6dinitrophenyl crotonate e al 25-0 % di (RS)-2-(1- methylheptyl)-4,6- dinitrophenyl isocrotonate
-methyl 2-[3-(4,6-dimethoxypyrimidin-2yl)ureidosulfonyl]-4methanesulfonamidomethylbenzoate
-2-(4-mesyl-2-nitrobenzoyl)cyclohexane-1,3-dione
-methyl N-(methocyacetyl)-N-2,6-xylyl-D-alaninate
-r-2,c-4,c-6,c-8-tetramethyl-1,3,5,7-tetroxocane
-
-Numero CIPAC
-
-Funzione/Condizioni specifiche e limitazioni
-
-fungicida
-
-erbicida
-fungicida
-molluschicida
-
-916.161
-
-Produzione agricola
-
-Nome comune, numero d’identificazione
-
-Denominazione IUPAC
-
-Numero CAS
-
-Metamitron
-
-4-amino-4,5-dihydro-3-methyl-6-phenyl-1,2,4-triazin41394-05-2
-5-one
-Metazaclor
-2-chloro-N-(pyrazol-1-ylmethyl)acet-2’,6’-xylidide
-67129-08-2
-Metconazolo
-(1RS,5RS;1RS,5SR)-5-(4-chlorobenzyl)-2,2-dimethyl-1- 125116-23-6
-(1H-1,2,4-triazol-1ylmethyl)cyclopentanol
-Metilbutenolo
-2-methyl-3-buten-2-ol
-115-18-4
-Metiocarb (Mercaptodimethur) 4-methylthio-3,5-xylyl methylcarbamate
-2032-65-7
-Metiram
-
-9006-42-2
-
-3060-89-7
-
-Metobromuron
-Metomil
-Metossifenozide
-Metosulam
-Metrafenone
-Metribuzin
-Metsulfuron-metile
-Miclobutanil
-
-72
-
-zinc ammoniate ethylenebis(dithiocarbamate) – poly(ethylenethiuram disulfide)
-3-(4-bromophenyl)- 1-methoxy-1-methylurea
-S-methyl N-(methylcarbamoyloxy)thioacetimidate
-N-tert-butyl-N’-(3-methoxy-o-toluoyl)-3,5xylohydrazide
-N-(2,6-dichloro-3-methylphenyl)-5,7-dimethoxy[1,2,4]triazolo[1,5-a]pyrimidine-2-sulphonamide
-3’-bromo-2,3,4,6’-tetramethoxy-2’,6dimethylbenzophenone
-4-amino-6-tert-butyl-4,5-dihydro-3-methylthio-1,2,4triazin-5-one
-methyl-2-[[[[(4-methoxy-6-methyl-1,3,5-triazin-zyl)amino]carbonyl]amino]sulfonil]benzoate
-2-p-chlorophenyl-2-(1H-1,2,4-triazole-1ylmethyl)hexanenitrile
-
-Numero CIPAC
-
-Funzione/Condizioni specifiche e limitazioni
-
-381
-
-erbicida
-
-411
-706
-
-erbicida
-fungicida
-
-165
-478
-
-feromone
-molluschicida,
-insetticida, acaricida
-fungicida
-
-16752-77-5
-161050-58-4
-
-168
-264
-656
-
-erbicida
-insetticida, acaricida
-insetticida
-
-139528-85-1
-
-707
-
-erbicida
-
-220899-03-6
-
-752
-
-fungicida
-
-21087-64-9
-
-283
-
-erbicida
-
-74223-64-6
-
-441.201
-
-erbicida
-
-88671-89-0
-
-442
-
 fungicida
 
 916.161
@@ -5575,12 +5343,116 @@ Nome comune, numero d’identificazione
 
 Denominazione IUPAC
 
+Mesotrione
+Metalaxil-M
+Metaldeide
+Metamitron
+
+2-(4-mesyl-2-nitrobenzoyl)cyclohexane-1,3-dione
+104206-82-8
+methyl N-(methocyacetyl)-N-2,6-xylyl-D-alaninate
+70630-17-0
+r-2,c-4,c-6,c-8-tetramethyl-1,3,5,7-tetroxocane
+108-62-3
+4-amino-4,5-dihydro-3-methyl-6-phenyl-1,2,4-triazin41394-05-2
+5-one
+2-chloro-N-(pyrazol-1-ylmethyl)acet-2’,6’-xylidide
+67129-08-2
+(1RS,5RS;1RS,5SR)-5-(4-chlorobenzyl)-2,2-dimethyl-1- 125116-23-6
+(1H-1,2,4-triazol-1ylmethyl)cyclopentanol
+2-methyl-3-buten-2-ol
+115-18-4
+zinc ammoniate ethylenebis(dithiocarbamate) – po9006-42-2
+ly(ethylenethiuram disulfide)
+3-(4-bromophenyl)- 1-methoxy-1-methylurea
+3060-89-7
+N-tert-butyl-N’-(3-methoxy-o-toluoyl)-3,5161050-58-4
+xylohydrazide
+3’-bromo-2,3,4,6’-tetramethoxy-2’,6220899-03-6
+dimethylbenzophenone
+4-amino-6-tert-butyl-4,5-dihydro-3-methylthio-1,2,421087-64-9
+triazin-5-one
+methyl-2-[[[[(4-methoxy-6-methyl-1,3,5-triazin-zyl)74223-64-6
+amino]carbonyl]amino]sulfonil]benzoate
+2-p-chlorophenyl-2-(1H-1,2,4-triazole-188671-89-0
+ylmethyl)hexanenitrile
+
+Metazaclor
+Metconazolo
+Metilbutenolo
+Metiram
+Metobromuron
+Metossifenozide
+Metrafenone
+Metribuzin
+Metsulfuron-metile
+Miclobutanil
+
+71
+
+Numero CAS
+
+Numero CIPAC
+
+Funzione/Condizioni specifiche e limitazioni
+
+625
+580
+62
+381
+
+erbicida
+fungicida
+molluschicida
+erbicida
+
+411
+706
+
+erbicida
+fungicida
+
+478
+
+feromone
+fungicida
+
+168
+656
+
+erbicida
+insetticida
+
+752
+
+fungicida
+
+283
+
+erbicida
+
+441.201
+
+erbicida
+
+442
+
+fungicida
+
+916.161
+
+Produzione agricola
+
+Nome comune, numero d’identificazione
+
+Denominazione IUPAC
+
 Milbemectin
 
 51596-10-2
 mixture of 70 % (10E,14E,16E)(1R,4S,5’S,6R,6’R,8R,13R,20R,21R,24S)-6’-ethyl(milbemycin A3)
-+ 51596-11-3
-21,24-dihydroxy-5’,11,13,22-tetramethyl-(3,7,19trioxatetracyclo[15.6.1.14,8.020,24]pentacosa(milbemycin A4)
+21,24-dihydroxy-5’,11,13,22-tetramethyl-(3,7,19+ 51596-11-3
+trioxatetracyclo[15.6.1.14,8.020,24]pentacosa(milbemycin A4)
 10,14,16,22-tetraene)-6-spiro-2’-(tetrahydropyran)-2-one
 and 30 % (10E,14E,16E)(1R,4S,5’S,6R,6’R,8R,13R,20R,21R,24S)-21,24dihydroxy-5’,6’,11,13,22-pentamethyl-(3,7,19trioxatetracyclo[15.6.1.14,8.020,24]pentacosa10,14,16,22-tetraene)-6-spiro-2’-(tetrahydropyran)-2-one
 (RS)-N,N-diethyl-2-(1-naphthyloxy)propionamide
@@ -5646,13 +5518,13 @@ spearmint oil
 
 908
 
-73
+72
 
 Funzione/Condizioni specifiche e limitazioni
 
 916.161
 
-Produzione agricola
+O sui prodotti fitosanitari
 
 Nome comune, numero d’identificazione
 
@@ -5680,7 +5552,7 @@ Pendimetalin
 Penoxsulam
 Penthiopyrad
 
-74
+73
 
 1-(2,4-dichloro--propylphenethyl)-1H-1,2,4-triazole
 N-(1-ethylpropyl)-2,6-dinitro-3,4-xylidine
@@ -5752,7 +5624,7 @@ fungicida
 
 916.161
 
-O sui prodotti fitosanitari
+Produzione agricola
 
 Nome comune, numero d’identificazione
 
@@ -5764,8 +5636,6 @@ Petoxamide
 1-enyl)acetamide
 4-amino-3,5,6-trichloropyridine-2-carboxylic acid
 1918-02-1
-(E)-4,5-dihydro-6-methyl-4-(3-pyridylmethyleneamino)- 123312-89-0
-1,2,4-triazin-3(2H)-one
 8-(2,6-diethyl-p-tolyl)-1,2,4,5-tetrahydro-7-oxo-7H243973-20-8
 pyrazolo[1,2-d][1,4,5]oxadiazepin-9-yl 2,2dimethylpropionate
 2-(2-butoxyethoxy)ethyl 6-propypiperonyl ether
@@ -5784,13 +5654,9 @@ Vinylesterpolymere
 erbicida
 
 174
-593
-
-erbicida
-insetticida
-
 776
 
+erbicida
 erbicida
 
 33
@@ -5820,13 +5686,21 @@ fungicida
 
 N-propyl-N-[2-(2,4,6-trichlorophenoxy)ethyl]imidazole- 67747-09-5
 1-carboxamide
+propyl 3-(dimethylamino)propylcarbamate
+24579-73-5
+Variante: propamocarb hydrochloride
+25606-41-1
 
 407
 
 fungicida
 
+399
+399.601
+
+fungicida
+
 Picloram
-Pimetrozina
 Pinoxaden
 Piperonilbutossido
 Piretrine
@@ -5837,8 +5711,9 @@ Polimeri di esteri vinilici
 Potassio fosfato bibasico
 anidro
 Procloraz
+Propamocarb
 
-75
+74
 
 Numero CAS
 
@@ -5848,7 +5723,7 @@ Funzione/Condizioni specifiche e limitazioni
 
 916.161
 
-Produzione agricola
+O sui prodotti fitosanitari
 
 Nome comune, numero d’identificazione
 
@@ -5856,16 +5731,9 @@ Denominazione IUPAC
 
 Numero CAS
 
-Numero CIPAC
+Propaquizafop
 
-Funzione/Condizioni specifiche e limitazioni
-
-Propamocarb
-
-propyl 3-(dimethylamino)propylcarbamate
-Variante: propamocarb hydrochloride
 2-isopropylideneamino-oxyethyl (R)-2-[4-(6chloroquinoxalin-2-yloxy)phenoxy]propionate
-(±)-1-[2-(2,4-dichlorophenyl)-4-propyl-1,3-dioxolan-2ylmethyl]-1H-1,2,4-triazole
 3,5-dichloro-N-(1,1-dimethylpropynyl)benzamide
 methyl 2-(4,5-dihydro-4-methyl-5-oxo-3-propoxy-1H1,2,4-triazol-1-yl)carboxamidosulfonylbenzoate,
 sodium salt
@@ -5873,22 +5741,11 @@ sodium salt
 S-benzyl dipropylthiocarbamate
 1-(4-methoxy-6-methyl-1,3,5-triazin-2-yl)-3-[2-(3,3,3trifluoropropyl)-phenylsulfonyl]-urea
 
-24579-73-5
-25606-41-1
 111479-05-1
 
-399
-399.601
 713
 
-fungicida
 erbicida
-
-60207-90-1
-
-408
-
-fungicida
 
 23950-58-5
 181274-15-7
@@ -5911,8 +5768,6 @@ fungicida
 erbicida
 erbicida
 
-Propaquizafop
-Propiconazolo
 Propizamide
 Propoxicarbazona-sodio
 Proquinazid
@@ -5923,13 +5778,24 @@ Protioconazolo
 Pyraclostrobin
 Pyraflufen-etile
 Pyrimethanil
+Pyroxsulam
+Quinmerac
+Quizalofop-P-etile
 
-76
+75
+
+Numero CIPAC
 
 (RS)-2-[2-(1-chlorocyclopropyl)-3-(2-chlorophenyl)-2hydroxypropyl]-2,4-dihydro-1,2,4-triazole-3-thione
 methyl N-(2-{[1-(4-chlorophenyl)-1H-pyrazol-3yl]oxymethyl}phenyl) N-methoxy carbamate
 ethyl 2-chloro-5-(4-chloro-5-difluoromethoxy-1methylpyrazol-3-yl)-4-fluorophenoxyacetate
 N-(4,6-dimethylpyrimidin-2-yl)aniline
+N-(5,7-dimethoxy[1,2,4]triazolo[1,5-a]pyrimidin-2-yl)2-methoxy-4-(trifluoromethyl)pyridine-3-sulfonamide
+7-chloro-3-methylquinolin-8-carboxylic acid
+ethyl (R)-2-[4-(6-chlorquinoxalin-2-yloxy) phenoxy]
+propionate
+
+Funzione/Condizioni specifiche e limitazioni
 
 178928-70-6
 
@@ -5952,28 +5818,33 @@ fungicida
 erbicida
 
 53112-28-0
+422556-08-9
 
 714
+793
 
 fungicida
+erbicida
+
+90717-03-6
+100646-51-3
+
+563
+641.202
+
+erbicida
+erbicida
 
 916.161
 
-O sui prodotti fitosanitari
+Produzione agricola
 
 Nome comune, numero d’identificazione
 
 Denominazione IUPAC
 
-Pyroxsulam
+Rame
 
-N-(5,7-dimethoxy[1,2,4]triazolo[1,5-a]pyrimidin-2-yl)- 422556-08-9
-2-methoxy-4-(trifluoromethyl)pyridine-3-sulfonamide
-7-chloro-3-methylquinolin-8-carboxylic acid
-90717-03-6
-ethyl (R)-2-[4-(6-chlorquinoxalin-2-yloxy) phenoxy]
-100646-51-3
-propionate
 12002-03-8
 copper
 12069-69-1
@@ -6000,41 +5871,27 @@ copper(II) tetraoxosulfate
 Variante (esaidrossosolfato di tetrarame):
 cupric sulfate-tricupric hydroxide
 
-Quinmerac
-Quizalofop-P-etile
-Rame
-
 Repellente contro la brucatura
 della selvaggina (materia di
 base)
+Repellenti olfattivi di origine Olio di pesce
+animale o vegetale/olio di
+pesce
+Rimsulfuron
+1-(4,6-dimethoxypyrimidin-2-yl)-3-(etylsulfonyl-2pyridylsulfonyl)urea
 
-77
+76
 
 Numero CAS
 
 Numero CIPAC
 
-Funzione/Condizioni specifiche e limitazioni
-
-793
-
-erbicida
-
-563
-641.202
-
-erbicida
-erbicida
-
 44
--
-
-fungicida
-fungicida
-
 44.305
 44.604
 
+fungicida
+fungicida
 fungicida, battericida
 fungicida, battericida
 fungicida
@@ -6055,94 +5912,19 @@ fungicida, battericida
 
 -
 
+100085-40-3
+122931-48-0
+
+Funzione/Condizioni specifiche e limitazioni
+
 fungicida
 repellente
 antiselvaggina
-
-916.161
-
-Produzione agricola
-
-Nome comune, numero d’identificazione
-
-Denominazione IUPAC
-
-Numero CAS
-
-Rimsulfuron
-
-1-(4,6-dimethoxypyrimidin-2-yl)-3-(etylsulfonyl-2pyridylsulfonyl)urea
-[S-(1,2,5)]-4,6,6-trimethylbicyclo[3.1.1]-hept3-en-2-ol
-
-122931-48-0
+repellente antiselvaggina
 
 716
 
 erbicida
-
-18881-04-4
-
--
-
-feromone
-
-(S)-cis-verbenol
-Sali minerali
-Sapone potassico
-S-Metolaclor
-Solfato doppio di alluminio e
-di potassio
-Solfato ferroso (II)
-Spinetoram
-
-Spinosad
-Spirodiclofen
-Spirotetramat
-
-78
-
-Numero CIPAC
-
--
-
-(S)-2-chloro-N-(2-ethyl-6-methyl-phenyl)-N-(2methoxy- 87392-12-9
-1-methyl-ethyl)-acetamide
-7784-24-9
-FeO4S X H2O
-13463-43-9
-(1S,2R,5R,7R,9R,10S,14R,15S,19S)-7-(6-deoxy-3-O935545-74-7
-ethyl-2,4-di-O-methyl-á-L-mannopyranosyloxy)-15[(2R,5S,6R)-5-(dimethylamino)tetrahydro-6methylpyran-2-yloxy]-19-ethyl-14-methyl-20oxatetracyclo[10.10.0.02,10.05,9]docos-11-ene-13,21dion
-mixture of spinosyn A and spinosyn D
-168316-95-8
-3-(2,4-dichlorophenyl)-2-oxo-1-oxaspiro[4.5]dec-3-en-4- 148477-71-8
-yl 2,2 dimethylbutyrate
-cis-4-(ethoxycarbonyloxy)-8-methoxy-3-(2,5-xylyl)-1- 203313-25-1
-azaspiro[4.5]dec-3-en-2-one
-
-607
-
-Funzione/Condizioni specifiche e limitazioni
-
-repellente
-antiselvaggina
-fungicida
-erbicida
-battericida
-
-802
-
-erbicida
-insetticida
-
-636
-737
-
-insetticida
-acaricida
-
-795
-
-insetticida
 
 916.161
 
@@ -6152,12 +5934,93 @@ Nome comune, numero d’identificazione
 
 Denominazione IUPAC
 
-Spiroxamina
+Numero CAS
 
-8-tert-butyl-1,4-dioxaspiro[4.5]decan-2118134-30-8
-ylmethyl(ethyl)(propyl)amine
-2-(2-chloro-4-mesylbenzoyl)-1,3-cyclohexane-1,399105-77-8
-dione
+(S)-cis-verbenol
+
+[S-(1,2,5)]-4,6,6-trimethylbicyclo[3.1.1]-hept3-en-2-ol
+
+18881-04-4
+
+Sali minerali
+Sapone potassico
+S-Metolaclor
+Solfato doppio di alluminio e
+di potassio
+Solfato ferroso (II)
+Spinetoram
+
+Spinosad
+Spirotetramat
+Spiroxamina
+Sulcotrione
+
+77
+
+Numero CIPAC
+
+-
+
+(S)-2-chloro-N-(2-ethyl-6-methyl-phenyl)-N-(2methoxy- 87392-12-9
+1-methyl-ethyl)-acetamide
+7784-24-9
+FeO4S X H2O
+(1S,2R,5R,7R,9R,10S,14R,15S,19S)-7-(6-deoxy-3-Oethyl-2,4-di-O-methyl-á-L-mannopyranosyloxy)-15[(2R,5S,6R)-5-(dimethylamino)tetrahydro-6methylpyran-2-yloxy]-19-ethyl-14-methyl-20oxatetracyclo[10.10.0.02,10.05,9]docos-11-ene-13,21dion
+mixture of spinosyn A and spinosyn D
+cis-4-(ethoxycarbonyloxy)-8-methoxy-3-(2,5-xylyl)-1azaspiro[4.5]dec-3-en-2-one
+8-tert-butyl-1,4-dioxaspiro[4.5]decan-2ylmethyl(ethyl)(propyl)amine
+2-(2-chloro-4-mesylbenzoyl)-1,3-cyclohexane-1,3dione
+
+607
+
+Funzione/Condizioni specifiche e limitazioni
+
+feromone
+repellente
+antiselvaggina
+fungicida
+erbicida
+battericida
+
+13463-43-9
+935545-74-7
+
+802
+
+erbicida
+insetticida
+
+168316-95-8
+203313-25-1
+
+636
+795
+
+insetticida
+insetticida
+
+118134-30-8
+
+572
+
+fungicida
+
+99105-77-8
+
+723
+
+erbicida
+
+916.161
+
+Produzione agricola
+
+Nome comune, numero d’identificazione
+
+Denominazione IUPAC
+
+Sulfosulfuron
+
 1-(4,6-dimethoxypyrimidin-2-yl)-3-(2141776-32-1
 ethylsulfonylimidazo[1,2-a]pyridin-3-yl-sulfonylurea
 [methyl(oxo){1-[6-(trifluoromethyl)-3-pyridyl] ethyl}- 946578-00-3
@@ -6172,40 +6035,36 @@ N-tert-butyl-N’-(4-ethylbenzoyl)-3,5112410-23-8
 dimethylbenzohydrazide
 N-(4-tert-butylbenzyl)-4-chloro-3-ethyl-1119168-77-3
 methylpyrazole-5-carboxamide
-1-(3,5-dichloro-2,4-difluorophenyl)-3-(2,683121-18-0
-difluorobenzoyl)urea
 2,3,5,6-tetrafluoro-4-methylbenzyl (Z)-(1RS,3RS)-3-(2- 79538-32-2
 chloro-3,3,3-trifluoroprop-1-enyl)-2,2dimethylcyclopropanecarboxylate
 2-{2-chloro-4-mesyl-3-[(2,2,2335104-84-2
 trifluoroethoxy)methyl]benzoyl}cyclohexane-1,3-dione
+N2-tert-butyl-6-chloro-N4-ethyl-1,3,5-triazine-2,45915-41-3
+diamine
+2-(thiazol-4-yl)benzimidazole
+148-79-8
+N-{3-[(6chloro-3-pyridinyl)methyl]-1,3-thiazolan-2111988-49-9
+yliden}cyanamide
 
-Sulcotrione
-Sulfosulfuron
 Sulfoxaflor
 Sulfuryl fluoride
 Tau-fluvalinato
 Tebuconazolo
 Tebufenozide
 Tebufenpirad
-Teflubenzuron
 Tefluthrin
 Tembotrione
+Terbutilazina
+Tiabendazolo
+Tiacloprid
 
-79
+78
 
 Numero CAS
 
 Numero CIPAC
 
 Funzione/Condizioni specifiche e limitazioni
-
-572
-
-fungicida
-
-723
-
-erbicida
 
 601
 
@@ -6233,10 +6092,6 @@ insetticida
 
 acaricida
 
-450
-
-insetticida
-
 451
 
 insetticida
@@ -6244,65 +6099,6 @@ insetticida
 790
 
 insetticida
-
-916.161
-
-Produzione agricola
-
-Nome comune, numero d’identificazione
-
-Denominazione IUPAC
-
-Terbutilazina
-
-N2-tert-butyl-6-chloro-N4-ethyl-1,3,5-triazine-2,45915-41-3
-diamine
-2-(thiazol-4-yl)benzimidazole
-148-79-8
-N-{3-[(6chloro-3-pyridinyl)methyl]-1,3-thiazolan-2111988-49-9
-yliden}cyanamide
-(EZ)-3-(2-chloro-1,3-thiazol-5-ylmethyl)-5-methyl153719-23-4
-1,3,5-oxadiazinan-4-ylidene(nitro)amine
-methyl 4-[(4,5-dihydro-3-methoxy-4-methyl-5-oxo-1 H- 317815-83-1
-1,2,4-triazol-1 -yl)carbonylsulfamoyl]-5methylthiophene-3-carboxylate
-3-(4-methoxy-6-methyl-1,3,5-triazin-279277-27-3
-ylcarbamoylsulamoyl)thiophen-2-carboxylic acid
-dimethyl 4,4’-(o-phenylene)bis(3-thioallophanate)
-23564-05-8
-
-Tiabendazolo
-Tiacloprid
-Tiametoxam
-Tiencarbazone
-
-Tifensulfuron-metile
-Tiofanato-metile
-Tolclofos-metile
-Triadimenol
-Triazoxide
-Tribenuron
-Tribenuron-metile
-Triclopir
-
-80
-
-Numero CAS
-
-O-2,6-dichloro-p-tolyl O,O-dimethyl phosphorothioate 57018-04-9
-(1RS,2RS;1RS,2SR)-1-(4-chlorophenoxy)-3,3-dimethyl- 55219-65-3
-1-(1H-1,2,4-triazol-1-yl)butan-2-ol
-7-chloro-3-imidazol-1-yl-1,2,4-benzotriazine 1-oxide
-72459-58-6
-2-[4-methoxy-6-methyl-1,3,5-triazin-2106040-48-6
-yl(methyl)carbamoylsulfamoyl]benzoic acid
-methyl ester of 2-[4-methoxy-6-methyl-1,3,5-triazin101200-48-0
-2-yl(methyl)carbamoylsulfamoyl]benzoic acid
-3,5,6-trichloro-2-pyridyloxyacetic acid
-55335-06-3
-
-Numero CIPAC
-
-Funzione/Condizioni specifiche e limitazioni
 
 234
 
@@ -6314,9 +6110,61 @@ erbicida
 fungicida
 insetticida
 
-637
+916.161
 
-insetticida
+O sui prodotti fitosanitari
+
+Nome comune, numero d’identificazione
+
+Denominazione IUPAC
+
+Tiencarbazone
+
+methyl 4-[(4,5-dihydro-3-methoxy-4-methyl-5-oxo-1 H- 317815-83-1
+1,2,4-triazol-1 -yl)carbonylsulfamoyl]-5methylthiophene-3-carboxylate
+3-(4-methoxy-6-methyl-1,3,5-triazin-279277-27-3
+ylcarbamoylsulamoyl)thiophen-2-carboxylic acid
+dimethyl 4,4’-(o-phenylene)bis(3-thioallophanate)
+23564-05-8
+
+Tifensulfuron-metile
+Tiofanato-metile
+Tolclofos-metile
+Triazoxide
+Tribenuron
+Tribenuron-metile
+Triclopir
+Trifloxystrobin
+Triflusulfuron-metile
+Trinexapac-etile
+Triticonazolo
+
+79
+
+Numero CAS
+
+O-2,6-dichloro-p-tolyl O,O-dimethyl phosphorothioate 57018-04-9
+7-chloro-3-imidazol-1-yl-1,2,4-benzotriazine 1-oxide
+72459-58-6
+2-[4-methoxy-6-methyl-1,3,5-triazin-2106040-48-6
+yl(methyl)carbamoylsulfamoyl]benzoic acid
+methyl ester of 2-[4-methoxy-6-methyl-1,3,5-triazin101200-48-0
+2-yl(methyl)carbamoylsulfamoyl]benzoic acid
+3,5,6-trichloro-2-pyridyloxyacetic acid
+55335-06-3
+141517-21-7
+(E,E)-methoxyimino-{2-[1-(3-trifluoromethylphenyl)-ethylideneaminooxymethyl]-phenyl}-acetic acid
+methyl ester
+Methyl 2-[4-dimethylamino-6-(2,2,2-trifluoroethoxy)126535-15-7
+1,3,5-triazin-2-ylcarbamoylsulfamoyl]-m-toluic acid
+ethyl 4-cyclopropyl(hydroxy)methylene-3,595266-40-3
+dioxocyclohexanecarboxylate
+(±)-(E)-5+(4-chlorobenzylidene)-2,2-dimethyl-1-(1H131983-72-7
+1,2,4-triazol-1-methyl)cyclopentanol
+
+Numero CIPAC
+
+Funzione/Condizioni specifiche e limitazioni
 
 797
 
@@ -6328,16 +6176,12 @@ erbicida
 
 262
 479
-398
+729
+546
 
 fungicida, pasta
 cicatrizzante
 fungicida
-fungicida
-
-729
-546
-
 fungicida
 erbicida
 
@@ -6346,74 +6190,9 @@ erbicida
 erbicida
 
 376
-
-erbicida
-
-916.161
-
-O sui prodotti fitosanitari
-
-Nome comune, numero d’identificazione
-
-Denominazione IUPAC
-
-Trifloxystrobin
-
-(E,E)-methoxyimino-{2-[1-(3-trifluoromethyl141517-21-7
-phenyl)-ethylideneaminooxymethyl]-phenyl}-acetic acid
-methyl ester
-(E)-4-chloro-,,-trifluoro-N-(1-imidazol-1-yl-268694-11-1
-propoxyethylidene)-o-toluidine
-Methyl 2-[4-dimethylamino-6-(2,2,2-trifluoroethoxy)126535-15-7
-1,3,5-triazin-2-ylcarbamoylsulfamoyl]-m-toluic acid
-ethyl 4-cyclopropyl(hydroxy)methylene-3,595266-40-3
-dioxocyclohexanecarboxylate
-(±)-(E)-5+(4-chlorobenzylidene)-2,2-dimethyl-1-(1H131983-72-7
-1,2,4-triazol-1-methyl)cyclopentanol
-1-(4-methoxy-6-trifluoromethyl-1,3,5-triazin-2-yl)-3142469-14-5
-(2-trifluoromethylbenzenesulfonyl)urea
-Methyl-N-(isopropoxycarbonyl)-L-valyl- (3RS)-3-(4283159-90-0
-chlorphenyl)-β-alaninat
-(Z)-tetradec-11-en-1-yl acetate
-20711-10-8
-(Z)-11-Tetradecen-1-ol
-34010-15-6
-(Z,Z)-3,13-octadecadienyl acetate
-53120-27-7
-(Z)-dodec-8-en-1-yl acetate
-28079-04-1
-(Z)-dodec-9-en-1-yl acetate
-(Z)-tetradec-9-en-1-yl acetate
-16725-53-4
-
-Triflumizolo
-Triflusulfuron-metile
-Trinexapac-etile
-Triticonazolo
-Tritosulfuron
-Valifenalate
-Winter Green Oil
-Z11-14 Ac
-Z11-14OH
-Z3Z13-18Ac
-Z8-12 Ac
-Z9-12 Ac
-Z9-14Ac
-
-81
-
-Numero CAS
-
-Numero CIPAC
-
-Funzione/Condizioni specifiche e limitazioni
-
 617
 
-fungicida
-
-730
-
+erbicida
 fungicida
 
 731.201
@@ -6428,26 +6207,6 @@ fitoregolatore
 
 fungicida
 
-735
-
-erbicida
-
-857
-
-fungicida
-
--
-
-insetticida
-feromone
-feromone
-feromone
-feromone
-feromone
-feromone
-
--
-
 916.161
 
 Produzione agricola
@@ -6458,8 +6217,16 @@ Denominazione IUPAC
 
 Numero CAS
 
-zeta-Cipermetrina
+Tritosulfuron
 
+1-(4-methoxy-6-trifluoromethyl-1,3,5-triazin-2-yl)-3(2-trifluoromethylbenzenesulfonyl)urea
+Methyl-N-(isopropoxycarbonyl)-L-valyl- (3RS)-3-(4chlorphenyl)-β-alaninat
+(Z)-tetradec-11-en-1-yl acetate
+(Z)-11-Tetradecen-1-ol
+(Z,Z)-3,13-octadecadienyl acetate
+(Z)-dodec-8-en-1-yl acetate
+(Z)-dodec-9-en-1-yl acetate
+(Z)-tetradec-9-en-1-yl acetate
 (S)--cyano-3-phenoxybenzyl(1RS,3RS;1RS,3SR)-3(2,2-dichlorovinyl)-2,2-dimethylcyclopropanecarboxylate (S);(1RS,3RS)/(S);(1RS,3SR) 45–55
 to 55–45 resp.
 zinc bis(dimethyldithiocarbamate)
@@ -6467,10 +6234,37 @@ sulfur
 Calcium polysulfide
 3,5-Dichloro-N-(3-chloro-1-ethyl-1-methyl-2oxopropyl)-p-toluamide
 
+142469-14-5
+
+735
+
+erbicida
+
+283159-90-0
+
+857
+
+fungicida
+
+20711-10-8
+34010-15-6
+53120-27-7
+28079-04-1
+
+-
+
+16725-53-4
 52315-07-8
 
 733
 
+insetticida
+feromone
+feromone
+feromone
+feromone
+feromone
+feromone
 insetticida
 
 137-30-4
@@ -6488,81 +6282,56 @@ fungicida, acaricida
 fungicida
 fungicida
 
+Valifenalate
+Winter Green Oil
+Z11-14 Ac
+Z11-14OH
+Z3Z13-18Ac
+Z8-12 Ac
+Z9-12 Ac
+Z9-14Ac
+zeta-Cipermetrina
+
 Ziram
 Zolfo
 Zolfo calcico
 Zoxamid
 
+80
+
 Numero CIPAC
 
 Funzione/Condizioni specifiche e limitazioni
+
+916.161
+
+O sui prodotti fitosanitari
 
 Parte B: Microrganismi
 Nome comune, numero d’identificazione
 
 Descrizione
 
-Organismo
-
-Funzioni/condizioni
-specifiche e limitazioni
-
 Ampelomyces quisqualis
+Fungo antagonista
 – ceppo M10
 Aureobasidium pullulans
+Fungo antagonista
 – ceppi DSM 14940, DSM 14941
+Batterio antagonista
 Bacillus amyloliquefaciens
 – ceppi QST 713, FZB24
 Bacillus amyloliquefaciens sp plantarum
+Batterio antagonista
 – ceppo D747
 Bacillus firmus
-– ceppi I-1582, I-1583
-
-Fungo antagonista
-
-Funghi
-
-fungicida
-
-Fungo antagonista
-
-Funghi
-
-battericida
-
-Batterio antagonista
-
-Batteri
-
-battericida, fungicida
-
-Batterio antagonista
-
-Batteri
-
-fungicida
-
 Batterio patogeno
-
-Batteri
-
-nematocida
-
-82
-
-916.161
-
-O sui prodotti fitosanitari
-
-Nome comune, numero d’identificazione
-
-Descrizione
-
+– ceppi I-1582, I-1583
+Batterio entomopatogeno
 Bacillus thuringiensis var. aizawai
-Batterio entomopatogeno
 – ceppi GC-91, ABTS-1857
-Batterio entomopatogeno
 Bacillus thuringiensis var. israeliensis
+Batterio entomopatogeno
 – ceppi AM65-52, BMP 144
 Bacillus thuringiensis var. kurstaki
 Batterio entomopatogeno
@@ -6573,81 +6342,60 @@ Bacillus thuringiensis var. tenebrionis
 Beauveria bassiana
 Fungo entomopatogeno
 – ceppo ATCC 74040
+Fungo entomopatogeno
 Beauveria brongniartii
-Fungo entomopatogeno
 – ceppi BIPESCO2, FAL 546
-Fungo antagonista
-Coniothyrium minitans
-– ceppi CON/M/91-08, K1
-Gliocladium catenulatum
-Fungo antagonista
-– ceppo J1446
-Metarhizium anisopliae
-Fungo entomopatogeno
-– ceppi BIPESCO5 (F52), FAL 997
-Paecilomyces fumosoroseus
-Fungo entomopatogeno
-Paecilomyces lilacinus
-Fungo patogeno
-– ceppo 251
-Pepino mosaic virus
-Virus antagonista
-– ceppo CH2, isolato 1906
 
-83
+81
 
 Organismo
 
 Funzioni/condizioni
 specifiche e limitazioni
 
-Batteri
-
-insetticida
-
-Batteri
-
-insetticida
-
-Batteri
-
-insetticida
-
-Batteri
-
-insetticida
-
-Funghi
-
-insetticida
-
-Funghi
-
-insetticida
-
 Funghi
 
 fungicida
 
 Funghi
 
+battericida
+
+Batteri
+
+battericida, fungicida
+
+Batteri
+
 fungicida
 
-Funghi
+Batteri
 
-insetticida
-
-Funghi
-Funghi
-
-insetticida
 nematocida
 
-Virus
+Batteri
 
-virucida, sostanza a basso
-rischio, è autorizzato solo
-l’impiego in serra
+insetticida
+
+Batteri
+
+insetticida
+
+Batteri
+
+insetticida
+
+Batteri
+
+insetticida
+
+Funghi
+
+insetticida
+
+Funghi
+
+insetticida
 
 916.161
 
@@ -6662,6 +6410,49 @@ Organismo
 Funzioni/condizioni
 specifiche e limitazioni
 
+Coniothyrium minitans
+– ceppi CON/M/91-08, K1
+Gliocladium catenulatum
+– ceppo J1446
+Metarhizium anisopliae
+– ceppi BIPESCO5 (F52), FAL 997
+Paecilomyces fumosoroseus
+Paecilomyces lilacinus
+– ceppo 251
+Pepino mosaic virus
+– ceppo CH2, isolato 1906
+
+Fungo antagonista
+
+Funghi
+
+fungicida
+
+Fungo antagonista
+
+Funghi
+
+fungicida
+
+Fungo entomopatogeno
+
+Funghi
+
+insetticida
+
+Fungo entomopatogeno
+Fungo patogeno
+
+Funghi
+Funghi
+
+insetticida
+nematocida
+
+Virus antagonista
+
+Virus
+
 Phlebiopsis gigantea
 – ceppo VRA 1835
 Photorhabdus luminescens
@@ -6674,22 +6465,14 @@ Streptomyces griseoviridis
 – ceppo K61
 Trichoderma asperellum
 – ceppo ICC 012
-Trichoderma gamsii
-– ceppo ICC 080
-Verticillium lecanii
-– ceppi IMI 328553, IMI 528555
-Virus della granulosi della capua
-– isolato GV-0001
-Virus della granulosi della carpocapsa
-– isolati CpGV NPP-R2, CpGV NPP-R5, CpGV GV0003, CpGV-I12, CpGV GV-0013, CpGV GV-0006,
-CpGV GV-0014
-Virus della poliendrosi nucleare di Helicoverpa armigera
-– ceppo HaNPV-BJ
 
 Fungo antagonista
 
 Funghi
 
+virucida, sostanza a basso
+rischio, è autorizzato solo
+l’impiego in serra
 fungicida
 
 Batteri entomopatogeni
@@ -6722,6 +6505,35 @@ Funghi
 
 fungicida
 
+82
+
+916.161
+
+O sui prodotti fitosanitari
+
+Nome comune, numero d’identificazione
+
+Descrizione
+
+Organismo
+
+Funzioni/condizioni
+specifiche e limitazioni
+
+Trichoderma gamsii
+– ceppo ICC 080
+Verticillium lecanii
+– ceppi IMI 328553, IMI 528555
+Virus della granulosi della capua
+– isolato GV-0001
+Virus della granulosi della carpocapsa
+– isolati CpGV NPP-R2, CpGV NPP-R5, CpGV GV0003, CpGV-I12, CpGV GV-0013, CpGV GV-0006,
+CpGV GV-0014
+Virus della poliendrosi nucleare di Helicoverpa armigera
+– ceppo HaNPV-BJ
+Xenorhabdus bovienii
+– ceppo ATCC35271
+
 Fungo antagonista
 
 Funghi
@@ -6752,24 +6564,6 @@ Virus
 
 insetticida
 
-84
-
-916.161
-
-O sui prodotti fitosanitari
-
-Nome comune, numero d’identificazione
-
-Descrizione
-
-Organismo
-
-Funzioni/condizioni
-specifiche e limitazioni
-
-Xenorhabdus bovienii
-– ceppo ATCC35271
-
 Batteri entomopatogeni
 
 Batteri
@@ -6790,6 +6584,37 @@ Adalia bipunctata
 Amblyseius barkeri (mackenziei)
 Amblyseius californicus
 Amblyseius degenerans
+
+Coleottero predatore
+Acaro predatore
+Acaro predatore
+Acaro predatore
+
+Insetti
+Acari
+Acari
+Acari
+
+insetticida
+insetticida
+insetticida
+insetticida
+
+83
+
+916.161
+
+Produzione agricola
+
+Nome comune, numero d’identificazione
+
+Descrizione
+
+Organismo
+
+Funzione/Condizioni specifiche e
+limitazioni
+
 Anisopteromalus calandrae
 Anthocoris nemoralis
 Aphelinus abdominalis
@@ -6801,11 +6626,18 @@ Chrysoperla carnea
 Cryptolaemus montrouzieri
 Dacnusa sibirica
 Diglyphus isaea
+Encarsia formosa
+Encyrtus lecaniorum
+Ephedrus cerasicola
+Eretmocerus eremicus
+Eretmocerus mundus
+Feltiella acarisuga
+Habrobracon hebetor
+Heterorhabditis bacteriophora
+Heterorhabditis megidis
+Heterorhabditis sp.
+Hypoaspis aculeifer
 
-Coleottero predatore
-Acaro predatore
-Acaro predatore
-Acaro predatore
 Imenottero parassita
 Cimice predatrice
 Imenottero parassita
@@ -6817,19 +6649,152 @@ Neurottero predatore
 Coleottero predatore
 Imenottero parassita
 Imenottero parassita
+Imenottero parassita
+Imenottero parassita
+Imenottero parassita
+Imenottero parassita
+Imenottero parassita
+Cecidomidi predatrice
+Imenottero parassita
+Nematode entomoparassita
+Nematode entomoparassita
+Nematode entomoparassita
+Acaro predatore
 
 Insetti
+Insetti
+Insetti
+Insetti
+Insetti
+Insetti
+Insetti
+Insetti
+Insetti
+Insetti
+Insetti
+Insetti
+Insetti
+Insetti
+Insetti
+Insetti
+Insetti
+Insetti
+Nematodi
+Nematodi
+Nematodi
 Acari
+
+insetticida
+insetticida
+insetticida
+insetticida
+insetticida
+insetticida
+insetticida
+insetticida
+insetticida
+insetticida
+insetticida
+insetticida
+insetticida
+insetticida
+insetticida
+insetticida
+insetticida
+insetticida
+insetticida
+insetticida
+insetticida
+insetticida
+
+84
+
+916.161
+
+O sui prodotti fitosanitari
+
+Nome comune, numero d’identificazione
+
+Descrizione
+
+Organismo
+
+Funzione/Condizioni specifiche e
+limitazioni
+
+Lariophagus distinguendus
+Leptomastidea abnormis
+Leptomastix dactylopii
+Macrolophus pigmaeus
+Metaphycus helvolus
+Microterys flavus
+Neoseiulus cucumeris
+(sinonimo: Amblyseius cucumeris)
+Orius insidiosus
+Orius laevigatus
+Orius majusculus
+Phasmarhabditis hermaphrodita
+Phytoseiulus persimilis
+Praon volucre
+Pseudaphycus maculipennis
+Steinernema carpocapsae
+Steinernema carpocapsae all strain
+Steinernema feltiae
+Stratiolaelaps scimitus
+Trichogramma brassicae Bezdenko
+Trichogramma cacoeciae
+Trichogramma evanescens
+
+Imenottero parassita
+Imenottero parassita
+Imenottero parassita
+Cimice predatrice
+Imenottero parassita
+Imenottero parassita
+Acaro predatore
+
+Insetti
+Insetti
+Insetti
+Insetti
+Insetti
+Insetti
 Acari
+
+insetticida
+insetticida
+insetticida
+insetticida
+insetticida
+insetticida
+insetticida
+
+Cimice predatrice
+Cimice predatrice
+Cimice predatrice
+Nematode parassita di molluschi
+Acaro predatore
+Imenottero parassita
+Imenottero parassita
+Nematode entomoparassita
+Nematode entomoparassita
+Nematode entomoparassita
+Acaro predatore
+Imenottero parassita
+Imenottero parassita
+Imenottero parassita
+
+Insetti
+Insetti
+Insetti
+Nematodi
 Acari
 Insetti
 Insetti
-Insetti
-Insetti
-Insetti
-Insetti
-Insetti
-Insetti
+Nematodi
+Nematodi
+Nematodi
+Acari
 Insetti
 Insetti
 Insetti
@@ -6837,8 +6802,7 @@ Insetti
 insetticida
 insetticida
 insetticida
-insetticida
-insetticida
+molluschicida
 insetticida
 insetticida
 insetticida
@@ -6865,172 +6829,14 @@ Organismo
 Funzione/Condizioni specifiche e
 limitazioni
 
-Encarsia formosa
-Encyrtus lecaniorum
-Ephedrus cerasicola
-Eretmocerus eremicus
-Eretmocerus mundus
-Feltiella acarisuga
-Habrobracon hebetor
-Heterorhabditis bacteriophora
-Heterorhabditis megidis
-Heterorhabditis sp.
-Hypoaspis aculeifer
-Lariophagus distinguendus
-Leptomastidea abnormis
-Leptomastix dactylopii
-Macrolophus pigmaeus
-Metaphycus helvolus
-Microterys flavus
-Neoseiulus cucumeris
-(sinonimo: Amblyseius cucumeris)
-Orius insidiosus
-Orius laevigatus
-Orius majusculus
-
-Imenottero parassita
-Imenottero parassita
-Imenottero parassita
-Imenottero parassita
-Imenottero parassita
-Cecidomidi predatrice
-Imenottero parassita
-Nematode entomoparassita
-Nematode entomoparassita
-Nematode entomoparassita
-Acaro predatore
-Imenottero parassita
-Imenottero parassita
-Imenottero parassita
-Cimice predatrice
-Imenottero parassita
-Imenottero parassita
-Acaro predatore
-
-Insetti
-Insetti
-Insetti
-Insetti
-Insetti
-Insetti
-Insetti
-Nematodi
-Nematodi
-Nematodi
-Acari
-Insetti
-Insetti
-Insetti
-Insetti
-Insetti
-Insetti
-Acari
-
-insetticida
-insetticida
-insetticida
-insetticida
-insetticida
-insetticida
-insetticida
-insetticida
-insetticida
-insetticida
-insetticida
-insetticida
-insetticida
-insetticida
-insetticida
-insetticida
-insetticida
-insetticida
-
-Cimice predatrice
-Cimice predatrice
-Cimice predatrice
-
-Insetti
-Insetti
-Insetti
-
-insetticida
-insetticida
-insetticida
-
-86
-
-916.161
-
-O sui prodotti fitosanitari
-
-Nome comune, numero d’identificazione
-
-Descrizione
-
-Organismo
-
-Funzione/Condizioni specifiche e
-limitazioni
-
-Phasmarhabditis hermaphrodita
-Phytoseiulus persimilis
-Praon volucre
-Pseudaphycus maculipennis
-Steinernema carpocapsae
-Steinernema carpocapsae all strain
-Steinernema feltiae
-Stratiolaelaps scimitus
-Trichogramma brassicae Bezdenko
-Trichogramma cacoeciae
-Trichogramma evanescens
 Typhlodromips swirskii
 
-Nematode parassita di molluschi
-Acaro predatore
-Imenottero parassita
-Imenottero parassita
-Nematode entomoparassita
-Nematode entomoparassita
-Nematode entomoparassita
-Acaro predatore
-Imenottero parassita
-Imenottero parassita
-Imenottero parassita
 Acaro predatore
 
-Nematodi
-Acari
-Insetti
-Insetti
-Nematodi
-Nematodi
-Nematodi
-Acari
-Insetti
-Insetti
-Insetti
 Acari
 
-molluschicida
-insetticida
-insetticida
-insetticida
-insetticida
-insetticida
-insetticida
-insetticida
-insetticida
-insetticida
-insetticida
 insetticida
 
-87
-
-916.161
-
-Produzione agricola
-
-Parte D: Sostanze di base
 Nome comune
 
 Specifica
@@ -7049,11 +6855,6 @@ sulle derrate alimentari
 
 Utilizzo come esca per trappole a bicchiere per
 la cattura.
-Utilizzo nella lotta contro il mal dell’esca della
-vite per incorporazione nel suolo; dose max.
-500 kg/ha
-
-Estratto d’ortica
 
 Miscela di carbone di legna e di bentonite.
 Carbone di legna: purezza richiesta dal regolamento (UE) n. 231/2012144
@@ -7064,25 +6865,22 @@ pesanti: 40 ppm
 Purezza 970 g/kg
 Derrata alimentare secondo la legislazione
 sulle derrate alimentari
-Purezza conforme alle specifiche della Farmacopea europea
-100% d’estratto d’ortica
 
-Fruttosio
-N. CAS: 57-48-7
+Utilizzo nella lotta contro il mal dell’esca della
+vite per incorporazione nel suolo; dose max.
+500 kg/ha
 
-Derrata alimentare secondo la legislazione
-sulle derrate alimentari
+Parte D: Sostanze di base
 
 Chitosano cloridrato
 N. CAS: 9012-76-4
 Cloruro di sodio
 N. CAS: 7647-14-5
-Equisetum arvense L.
 
 144
 145
 
-88
+86
 
 Utilizzo come fungicida e battericida per il
 trattamento delle sementi o per applicazione
@@ -7090,13 +6888,6 @@ fogliare; dose max. 800 g a.i/ha
 Utilizzo come fungicida contro l’oidio della
 vite, stadi BBCH 10–57; dose max. 6 kg a.i/ha
 e anno; periodo d’attesa 30 giorni
-Estrazione per decozione in acqua calda del
-fusto aereo sterile essiccato
-Estrazione per fermentazione in acqua e
-filtrazione
-Utilizzo contro i vermi dei frutti del melo;
-dose max. 100 g/ha; max. 7 applicazioni
-all’anno
 
 Regolamento (UE) n. 231/2012 della Commissione, del 9 marzo 2012, che stabilisce le specifiche degli additivi alimentari elencati negli allegati II e III del
 regolamento (CE) n. 1333/2008 del Parlamento europeo e del Consiglio, GU L 83 del 22.3.2012, pag. 1.
@@ -7113,12 +6904,31 @@ Specifica
 
 Funzione/condizioni specifiche e limitazioni
 
+Equisetum arvense L.
+Estratto d’ortica
+
+Purezza conforme alle specifiche della Farmacopea europea
+100% d’estratto d’ortica
+
+Fruttosio
+N. CAS: 57-48-7
+
+Derrata alimentare secondo la legislazione
+sulle derrate alimentari
+
 Olio di cipolla
 N. CAS: 8002-72-0
 
 Derrata alimentare secondo la legislazione
 sulle derrate alimentari
 
+Estrazione per decozione in acqua calda del
+fusto aereo sterile essiccato
+Estrazione per fermentazione in acqua e
+filtrazione
+Utilizzo contro i vermi dei frutti del melo;
+dose max. 100 g/ha; max. 7 applicazioni
+all’anno
 Su ombrellifere contro la mosca della carota
 
 Olio di girasole
@@ -7143,6 +6953,8 @@ livelli seguenti (espressi in mg/kg di sostanza
 secca): bario: 300 mg/kg, fluoruro: 50 mg/kg,
 arsenico: 3 mg/kg, piombo: 2 mg/kg.
 
+87
+
 Utilizzo come fungicida su pomodoro contro
 l’oidio; stadi 32–71; concentrazione max.
 0,5%; non trattare il fiore
@@ -7155,8 +6967,6 @@ stadi BBCH 12–89; concentrazione max.:
 Utilizzo soltanto al di fuori del periodo vegetativo su frutta a granella e a nocciolo per la
 lotta contro i cancri. Applicazione con il
 pennello sui cancri.
-
-89
 
 916.161
 
@@ -7189,7 +6999,7 @@ bevande.
 146
 147
 
-90
+88
 
 RS 817.024.1
 RS 817.022.12
@@ -7228,7 +7038,7 @@ dose max. 225 g a.i/ha;
 85; dose max. 225 g a.i/ha; periodo d’attesa
 30 giorni.
 
-91
+89
 
 916.161
 
@@ -7275,7 +7085,7 @@ Polvere di semi di mostarda
 
 148
 
-92
+90
 
 Comitato congiunto di esperti sugli additivi alimentari della FAO e dell’OMS
 
@@ -7324,7 +7134,7 @@ Vino
 Aceto di vino
 N. CAS: 90132-02-8
 
-93
+91
 
 Funzione/condizioni specifiche e limitazioni
 
@@ -7349,11 +7159,9 @@ Nome comune, numero d’identificazione
 
 Numero CAS
 
-1-methilciclopropene (1-MCP)
 Aclonifen
 alfa-Cipermetrina
 Benzovindiflupyr
-Bifentrin
 Bromadiolone
 Bromuconazolo
 Clortoluron
@@ -7361,8 +7169,6 @@ Ciproconazolo
 Ciprodinil
 Difenoconazolo
 Diflufenican
-Dimetoato
-Diquat
 Epoxiconazol
 Etofenprox
 Etoxazol
@@ -7371,7 +7177,6 @@ Fludioxonil
 Flufenacet
 Flumiossazina
 Fluopicolide
-Fluquinconazolo
 Haloxyfop-(R)-metilesterer
 Imazamox
 Rame
@@ -7386,12 +7191,16 @@ Variante (sotto forma di ottanoato): copper octanoate
 Variante (sotto forma di ossicloruro):
 dicopper chloride trihydroxide
 Variante (sotto forma di solfato): copper(II) tetraoxosulfate
+Variante (esaidrossosolfato di tetrarame):
+cupric sulfate-tricupric hydroxide
+Lambda-Cyhalothrin
+Lenacil
+Metconazolo
+Metossifenozide
 
-3100-04-7
 74070-46-5
 67375-30-8
 1072957-71-1
-82657-04-3
 28772-56-7
 116255-48-2
 15545-48-9
@@ -7399,8 +7208,6 @@ Variante (sotto forma di solfato): copper(II) tetraoxosulfate
 121552-61-2
 119446-68-3
 83164-33-4
-60-51-5
-2764-72-9
 133855-98-8
 80844-07-1
 153233-91-1
@@ -7409,13 +7216,12 @@ Variante (sotto forma di solfato): copper(II) tetraoxosulfate
 142459-58-3
 103361-09-7
 239110-15-7
-136426-54-5
 72619-32-0
 114311-32-9
 12002-03-8
 12069-69-1
 
-94
+92
 
 20427-59-2
 8011-63-0
@@ -7423,6 +7229,11 @@ Variante (sotto forma di solfato): copper(II) tetraoxosulfate
 20543-04-8
 1332-40-7
 7758-98-7
+1333-22-8
+91465-08-6
+2164-08-1
+125116-23-6
+161050-58-4
 
 O sui prodotti fitosanitari
 
@@ -7432,14 +7243,6 @@ Nome comune, numero d’identificazione
 
 Numero CAS
 
-Variante (esaidrossosolfato di tetrarame):
-cupric sulfate-tricupric hydroxide
-Lambda-Cyhalothrin
-Lenacil
-Lufenuron
-Metconazolo
-Metomil
-Metossifenozide
 Metribuzin
 Metsulfuron-methile
 Miclobutanil
@@ -7449,8 +7252,6 @@ Paclobutrazolo
 Pendimetalin
 Pirimicarb
 Procloraz
-Propiconazolo
-Propoxicarbazona-sodio
 Prosulfuron
 Sulcotrione
 Tebuconazolo
@@ -7459,13 +7260,6 @@ Tiacloprid
 Triazoxide
 Ziram
 
-1333-22-8
-91465-08-6
-2164-08-1
-103055-07-8
-125116-23-6
-16752-77-5
-161050-58-4
 21087-64-9
 74223-64-6
 88671-89-0
@@ -7475,8 +7269,6 @@ Ziram
 40487-42-1
 23103-98-2
 67747-09-5
-60207-90-1
-181274-15-7
 94125-34-5
 99105-77-8
 107534-96-3
@@ -7485,7 +7277,7 @@ Ziram
 72459-58-6
 137-30-4
 
-95
+93
 
 916.161
 
@@ -7539,7 +7331,7 @@ informazioni che possano consentire di eliminare tali restrizioni.
 
 149
 
-96
+94
 
 Aggiornato dal n. II dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4199).
 
@@ -7600,7 +7392,7 @@ pag. 33.
 istituisce un quadro per l’azione comunitaria in materia di acque, GU L 327 del
 22.12.2000, pag. 1.
 
-97
+95
 
 916.161
 
@@ -7627,7 +7419,7 @@ agli antimicrobici utilizzati in medicina umana o veterinaria.
 5.2.2. I baculovirus sono considerati a basso rischio a meno che a livello del ceppo
 si siano riscontrati effetti nefasti sugli insetti non bersaglio.
 
-98
+96
 
 916.161
 
@@ -7654,7 +7446,7 @@ Nuovo testo giusta il n. I cpv. 2 dell’O del DEFR del 16 set. 2016, in vigore 
 1° nov. 2016 (RU 2016 3345).
 155 Cfr. nota a piè di pagina relativa all’art. 3 cpv. 2
 
-99
+97
 
 916.161
 
@@ -7670,7 +7462,7 @@ regolamento (CE) n. 1107/2009156.
 
 156
 
-100
+98
 
 Cfr. nota ad art. 3 cpv. 2.
 
@@ -7730,7 +7522,7 @@ Aggiornato dal n. II cpv. 1 dell’O del 23 mag. 2012 (RU 2012 3451), dal n. II 
 4555) e dal n. I dell’O del DFFR del 9 giu. 2017, in vigore dal 1° lug. 2017 (RU 2017
 3501).
 
-101
+99
 
 916.161
 f.
@@ -7802,7 +7594,7 @@ mercato dei prodotti fitosanitari, versione della GU L 93 del 3.4.2013, pag. 1.
 163 RS 455
 164 RS 813.112.1
 
-102
+100
 
 O sui prodotti fitosanitari
 
@@ -7848,7 +7640,7 @@ d’omologazione
 RS 817.021.23
 Cfr. nota a n. 2 cpv. 1.
 
-103
+101
 
 916.161
 
@@ -7900,7 +7692,7 @@ comprendere un rapporto completo e obiettivo sugli studi svolti, con descrizione
 
 167
 
-104
+102
 
 Aggiornato dal n. II cpv. 1 dell’O del 23 mag. 2012 (RU 2012 3451), dal n. II dell’O del
 20 mag. 2015 (RU 2015 1781) e dal n. II dell’O del DEFR del 28 ott. 2015, in vigore dal
@@ -7975,7 +7767,7 @@ requisiti relativi ai dati applicabili ai prodotti fitosanitari, conformemente a
 mercato dei prodotti fitosanitari, versione della GU L 93 del 3.4.2013, pag. 85.
 173 RS 813.11
 
-105
+103
 
 916.161
 
@@ -8034,15 +7826,16 @@ d’omologazione
 175
 176
 
-106
+104
 
 RS 455
 RS 813.112.1
 Cfr. nota a n. 2 cpv. 1.
 
+916.161
+
 O sui prodotti fitosanitari
 
-916.161
 Allegato 7177
 (art. 55)
 
@@ -8059,23 +7852,6 @@ n. 284/2013180.
 
 ai servizi di valutazione stabilire se si giustifichi o meno una determinata frase R
 (rischi particolari) o S (consigli di prudenza). A tal fine, si prendono in considerazione l’uso, la natura del preparato, l’imballaggio e altri fattori che possono comportare un rischio prevedibile.
-
-177
-
-Aggiornato dal n. II cpv. 1 dell’O del 23 mag. 2012 (RU 2012 3451), dal n. 4 dell’all.
-all’O del 7 nov. 2012 (RU 2012 6103), dal n. II dell’O del 20 mag. 2015 (RU 2015 1781)
-e dal n. I cpv. 1 dell’O del DEFR del 16 set. 2016, in vigore dal 1° nov. 2016 (RU 2016
-3345).
-178 RS 813.11
-179 Cfr. nota a piè di pagina relativa all’all. 5 n. 2 cpv. 1.
-180 Cfr. nota a piè di pagina relativa all’all. 6 n. 2 cpv. 1.
-
-107
-
-916.161
-
-Produzione agricola
-
 Codice
 
 Rischi particolari
@@ -8101,6 +7877,33 @@ anche se vi sono prove di tossicità sistemica
 nell’essere umano in seguito a contatto
 oculare.
 
+177
+
+178
+179
+180
+181
+
+Aggiornato dal n. II cpv. 1 dell’O del 23 mag. 2012 (RU 2012 3451), dall’all. n. 4 dell’O
+del 7 nov. 2012 (RU 2012 6103), dal n. II dell’O del 20 mag. 2015 (RU 2015 1781) e dal
+n. I cpv. 1 dell’O del DEFR del 16 set. 2016, in vigore dal 1° nov. 2016 (RU 2016 3345).
+RS 813.11
+Cfr. nota a piè di pagina relativa all’all. 5 n. 2 cpv. 1.
+Cfr. nota a piè di pagina relativa all’all. 6 n. 2 cpv. 1.
+Cfr. nota a piè di pagina relativa all’all. 6 n. 2 cpv. 1.
+
+105
+
+916.161
+
+Produzione agricola
+
+Codice
+
+Rischi particolari
+
+Criteri per l’attribuzione delle frasi tipo
+
 RSh 2
 
 Può causare
@@ -8116,27 +7919,13 @@ superiore.
 In questi casi devono essere specificate
 misure di protezione personale, come indicato nelle disposizioni generali dell’allegato 8.
 
-181
-
-108
-
-Cfr. nota a piè di pagina relativa all’all. 6 n. 2 cpv. 1.
-
-916.161
-
-O sui prodotti fitosanitari
-
-Codice
-
-Rischi particolari
-
 RSh 3
 
-Questa frase deve essere utilizzata, ove
 Il contatto con il vapore
+Questa frase deve essere utilizzata, ove
 può causare ustioni della appropriato, per i prodotti fitosanitari prepapelle e bruciori agli occhi; rati sotto forma di gas liquefatti (p. es. per i
-il contatto con il liquido
 preparati di bromuro di metile).
+il contatto con il liquido
 può causare congelamento. In questi casi devono essere specificate
 misure di protezione personale, come indicato nelle disposizioni generali
 dell’allegato 8.
@@ -8150,17 +7939,14 @@ OPChim.
 
 182
 
-Criteri per l’attribuzione delle frasi tipo
+106
 
 RU 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103, 2013 201
 3041, 2014 2073 3857
 
-109
+O sui prodotti fitosanitari
 
 916.161
-
-Produzione agricola
-
 Allegato 8183
 (art. 55)
 
@@ -8200,6 +7986,9 @@ manipolazione di materiali trattati di recente, come vegetali o suolo, o l’acc
 zone trattate di recente.
 3 A ciò si possono aggiungere specifiche relative ai controlli tecnici, come per esempio:
 
+183
+184
+
 a.
 
 deve essere utilizzato un sistema di trasferimento stagno per trasferire il prodotto fitosanitario dall’imballaggio al serbatoio del nebulizzatore;
@@ -8213,17 +8002,14 @@ c.
 i controlli tecnici possono sostituire i dispositivi di protezione individuale se
 offrono un livello di protezione pari o superiore a esso.
 
-183
-184
-
-110
-
 Aggiornato dal n. II dell’O del 20 mag. 2015, in vigore dal 1° lug. 2015 (RU 2015 1781).
 RS 813.11
 
+107
+
 916.161
 
-O sui prodotti fitosanitari
+Produzione agricola
 
 Codice
 
@@ -8293,14 +8079,14 @@ causare danni all’operatore.
 
 185
 
+108
+
 RU 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103, 2013 201
 3041, 2014 2073 3857
 
-111
-
 916.161
 
-Produzione agricola
+O sui prodotti fitosanitari
 
 Codice
 
@@ -8322,6 +8108,8 @@ Precauzioni specifiche per l’ambiente (SPe)
 Codice
 
 Disposizioni specifiche
+
+Criteri per l’attribuzione delle frasi tipo
 
 SPe 1
 
@@ -8367,25 +8155,21 @@ cuscinetto non trattata di
 [zona non coltivata/corpi
 idrici superficiali].
 
-112
-
-Criteri per l’attribuzione delle frasi tipo
-
 Questa frase deve essere utilizzata per proteggere piante e artropodi non bersaglio e/o
 organismi acquatici qualora una valutazione
 conforme ai principi uniformi evidenzi che,
 per uno o più degli usi previsti, sono necessarie misure di limitazione dei rischi al fine di
 evitare effetti inaccettabili.
 
+109
+
 916.161
 
-O sui prodotti fitosanitari
+Produzione agricola
 
 Codice
 
 Disposizioni specifiche
-
-Criteri per l’attribuzione delle frasi tipo
 
 SPe 4
 
@@ -8433,11 +8217,13 @@ una valutazione conforme ai principi uniforuccelli.
 mi evidenzi che, per uno o più degli usi
 previsti, è necessaria una misura di limitazione dei rischi.
 
-113
+110
+
+Criteri per l’attribuzione delle frasi tipo
 
 916.161
 
-Produzione agricola
+O sui prodotti fitosanitari
 
 Codice
 
@@ -8477,6 +8263,8 @@ Codice
 
 Disposizioni specifiche
 
+Criteri per l’attribuzione delle frasi tipo
+
 SPa 1
 
 Per evitare l’insorgere di
@@ -8492,15 +8280,13 @@ caso) per più di (numero di
 applicazioni o durata da
 precisare).
 
-114
-
-Criteri per l’attribuzione delle frasi tipo
+111
 
 916.161
 
-O sui prodotti fitosanitari
-
 2.4
+
+Produzione agricola
 
 Precauzioni specifiche relative ai rodenticidi (SPr)
 
@@ -8544,15 +8330,15 @@ dello stesso. Non devono
 essere gettati nei rifiuti o
 nelle discariche.
 
+112
+
 Per evitare l’avvelenamento secondario di
 animali, questa frase deve essere utilizzata
 per tutti i rodenticidi contenenti anticoagulanti come principi attivi.
 
-115
-
 916.161
 
-Produzione agricola
+O sui prodotti fitosanitari
 
 Allegato 9186
 (art. 17 e 24)
@@ -8617,14 +8403,14 @@ della salute umana, animale e dell’ambiente.
 
 186
 
-116
-
 Aggiornato dal n. I dell’O del DFFR del 9 giu. 2017, in vigore dal 1° lug. 2017
 (RU 2017 3501).
 
-O sui prodotti fitosanitari
+113
 
 916.161
+
+Produzione agricola
 
 2 Nella valutazione delle domande e nella concessione delle autorizzazioni, i servizi
 
@@ -8684,11 +8470,11 @@ b.
 
 identificano gli eventuali pericoli per l’essere umano, gli animali o l’ambiente, ne valutano l’entità ed esprimono un giudizio.
 
-117
+114
+
+O sui prodotti fitosanitari
 
 916.161
-
-Produzione agricola
 
 2 Nel valutare le domande, i servizi di valutazione si adoperano affinché le valutazioni eseguite tengano conto delle condizioni pratiche d’uso proposte; ciò deve
 includere in particolare le finalità d’impiego, le dosi, le modalità, la frequenza e i
@@ -8745,11 +8531,11 @@ Scopo divergente dalla lotta contro un organismo
 
 Quando l’uso proposto è diverso dalla lotta o la protezione contro un organismo, i
 servizi di valutazione valutano l’eventualità di danni, perdite o disturbi significativi,
-118
-
-O sui prodotti fitosanitari
+115
 
 916.161
+
+Produzione agricola
 
 nelle condizioni agricole, fitosanitarie, ambientali, ivi comprese quelle climatiche,
 nella zona di applicazione proposta qualora il prodotto fitosanitario non venisse
@@ -8823,14 +8609,14 @@ Forma di miscela estemporanea
 Quando l’etichetta proposta include prescrizioni o raccomandazioni per l’uso del
 prodotto fitosanitario in associazione con altri prodotti fitosanitari e/o con coadiuvanti in forma di miscela estemporanea, i servizi di valutazione eseguono le valutazioni di cui ai numeri 2.1.1–2.1.4 in base alle informazioni fornite su detta miscela
 estemporanea.
-119
+116
 
-916.161
+O sui prodotti fitosanitari
 
 9BI-2.2
 9BI-2.2.1
 
-Produzione agricola
+916.161
 
 Impatto sui vegetali o sui prodotti vegetali
 Portata degli effetti dannosi
@@ -8894,13 +8680,13 @@ terreni e/o nelle sostanze vegetali dopo l’impiego del prodotto fitosanitario 
 le modalità proposte, i servizi di valutazione valutano l’entità degli effetti dannosi
 sulle colture successive. Questa valutazione viene eseguita conformemente al numero 2.2.1.
 
-120
+117
 
-O sui prodotti fitosanitari
+916.161
 
 9BI-2.2.3
 
-916.161
+Produzione agricola
 
 Forma di miscela estemporanea
 
@@ -8958,11 +8744,11 @@ b.
 le altre informazioni relative al principio attivo, come le proprietà fisiche e
 chimiche;
 
-121
+118
+
+O sui prodotti fitosanitari
 
 916.161
-
-Produzione agricola
 
 c.
 
@@ -9030,15 +8816,14 @@ I servizi di valutazione esaminano la fattura e le caratteristiche degli indumen
 delle attrezzature di protezione proposti, specie per quanto riguarda i seguenti aspetti:
 a.
 
-122
-
 la disponibilità e l’adeguatezza;
 
-O sui prodotti fitosanitari
-
-b.
+119
 
 916.161
+b.
+
+Produzione agricola
 
 la facilità d’impiego, tenuto conto dello sforzo fisico necessario e delle condizioni climatiche.
 
@@ -9098,13 +8883,13 @@ c.
 il comportamento dei residui del principio attivo e dei suoi metaboliti dal
 momento dell’applicazione al momento della raccolta o, nel caso di usi postraccolta, del prelievo dei prodotti vegetali immagazzinati.
 
-123
+120
 
-916.161
+O sui prodotti fitosanitari
 
 9BI-2.4.2.2
 
-Produzione agricola
+916.161
 
 Residui presenti in prodotti di origine animale
 
@@ -9169,15 +8954,15 @@ attivo o che danno origine agli stessi residui.
 
 187
 
-124
-
 Cfr. nota ad art. 86 cpv. 1 lett. a.
 
-O sui prodotti fitosanitari
+121
+
+916.161
 
 9BI-2.4.2.6
 
-916.161
+Produzione agricola
 
 Potenziale esposizione degli animali
 
@@ -9208,8 +8993,6 @@ nel suolo nella zona d’uso prevista dopo l’impiego del prodotto fitosanitari
 le modalità proposte.
 2 Questa valutazione prende in considerazione quanto segue:
 
-188
-
 a.
 
 le informazioni specifiche relative al destino e al comportamento nel suolo
@@ -9232,17 +9015,20 @@ c.
 tutte le informazioni riguardanti il prodotto fitosanitario di cui all’allegato 6
 numero 2, incluse quelle sulla distribuzione e dissipazione nel suolo;
 
+188
+
+122
+
 I residui non estraibili nei vegetali e nei suoli sono quei prodotti chimici originati dagli
 antiparassitari usati secondo la buona pratica agricola, che non possono essere estratti
 senza che ne risulti significativamente alterata la natura chimica. Ai residui di questo tipo
 non appartengono i metaboliti che vengono trasformati in prodotti naturali.
 
-125
+O sui prodotti fitosanitari
 
-916.161
 d.
 
-Produzione agricola
+916.161
 
 se del caso, altri usi autorizzati nella zona di applicazione proposta per prodotti fitosanitari contenenti lo stesso principio attivo o che danno origine agli
 stessi residui.
@@ -9301,12 +9087,11 @@ g.
 se del caso, i dati provenienti dalla sorveglianza relativi alla presenza o
 all’assenza nelle acque sotterranee del principio attivo e di suoi metaboliti,
 prodotti di degradazione o di reazione, per effetto di una precedente utilizzazione di prodotti fitosanitari contenenti il principio attivo o che producono i
-
-126
-
-O sui prodotti fitosanitari
+123
 
 916.161
+
+Produzione agricola
 
 medesimi residui; questi dati devono essere interpretati secondo coerenza
 scientifica.
@@ -9362,12 +9147,14 @@ e.
 
 se del caso, altri usi autorizzati nella zona di applicazione proposta per prodotti fitosanitari contenenti lo stesso principio attivo o che danno origine agli
 stessi residui;
-127
 
-916.161
+124
+
+O sui prodotti fitosanitari
+
 f.
 
-Produzione agricola
+916.161
 
 se del caso, i dati riguardanti i procedimenti relativi alla presa e al trattamento di acqua potabile nella zona di applicazione proposta.
 
@@ -9424,11 +9211,11 @@ Rischi per gli uccelli e altri vertebrati terrestri
 
 vertebrati terrestri al prodotto fitosanitario nelle condizioni d’uso proposte; se esiste
 questa possibilità, essi valutano l’entità del rischio a breve e a lungo termine, e in
-128
-
-O sui prodotti fitosanitari
+125
 
 916.161
+
+Produzione agricola
 
 particolare, quello per la riproduzione, cui tali organismi potrebbero essere oggetti
 dopo l’uso del prodotto fitosanitario secondo le modalità proposte.
@@ -9493,16 +9280,18 @@ le altre informazioni pertinenti riguardanti il principio attivo, quali:
 1. la solubilità in acqua,
 2. il coefficiente di ripartizione ottanolo/acqua,
 3. la tensione di vapore,
-129
 
-916.161
+126
+
+O sui prodotti fitosanitari
+
 4.
 5.
 6.
 7.
 8.
 
-Produzione agricola
+916.161
 
 il tasso di volatilizzazione,
 il KOC,
@@ -9569,15 +9358,13 @@ le altre informazioni riguardanti il principio attivo, quali:
 1. la solubilità in acqua,
 2. il coefficiente di ripartizione ottanolo/acqua,
 3. la tensione di vapore,
+127
 
-130
-
-O sui prodotti fitosanitari
-
+916.161
 4.
 5.
 
-916.161
+Produzione agricola
 
 il tasso di degradazione fotochimica e l’identità dei prodotti di degradazione,
 il meccanismo di azione (p. es. attività di regolazione della crescita degli insetti);
@@ -9637,14 +9424,16 @@ altre informazioni relative al prodotto fitosanitario citate nell’allegato 6 n
 1. gli effetti su artropodi utili differenti dalle api,
 2. la tossicità nei confronti delle api,
 3. i dati disponibili ricavati dallo screening biologico primario,
-131
 
-916.161
+128
+
+O sui prodotti fitosanitari
+
 4.
 5.
 d.
 
-Produzione agricola
+916.161
 
 il tasso massimo di applicazione,
 il numero massimo e i tempi delle applicazioni;
@@ -9711,14 +9500,13 @@ NOEC sulla concentrazione nell’ambiente prevista a lungo termine);
 d.
 
 se del caso, la bioconcentrazione e la persistenza dei residui nei lombrichi.
+129
 
-132
-
-O sui prodotti fitosanitari
+916.161
 
 9BI-2.5.2.6
 
-916.161
+Produzione agricola
 
 Rischi per l’attività microbica nel suolo
 
@@ -9783,13 +9571,13 @@ c.
 
 i limiti di individuazione e di determinazione dei metodi proposti in relazione alle impurezze.
 
-133
+130
 
-916.161
+O sui prodotti fitosanitari
 
 9BI-2.6.2
 
-Produzione agricola
+916.161
 
 Analisi dei residui
 
@@ -9852,8 +9640,6 @@ a.
 
 189
 
-134
-
 i dati relativi alle proprietà fisiche e chimiche del principio attivo di cui
 all’allegato 5 numero 2 e i risultati della loro valutazione;
 
@@ -9862,11 +9648,12 @@ Fifth Edition, prepared by the Group on Specifications of the FAO panel of Exper
 Pesticide Specifications, Registration Requirements and Application Standards and Prior
 Informed Consent, January 1999.
 
-O sui prodotti fitosanitari
-
-b.
+131
 
 916.161
+b.
+
+Produzione agricola
 
 i dati relativi a proprietà fisiche e chimiche del prodotto fitosanitario di cui
 all’allegato 6 numero 2.
@@ -9916,13 +9703,15 @@ delle specie non bersaglio.
 di cui al numero 2 (principi specifici). Tuttavia:
 a.
 
+132
+
 quando uno o più dei requisiti specifici decisionali di cui ai numeri 2.1, 2.2,
 2.3 o 2.7 non sono del tutto soddisfatti, l’autorizzazione viene concessa solo
-nel caso in cui i vantaggi dell’uso del prodotto fitosanitario secondo le mo135
+nel caso in cui i vantaggi dell’uso del prodotto fitosanitario secondo le mo-
+
+O sui prodotti fitosanitari
 
 916.161
-
-Produzione agricola
 
 dalità proposte siano superiori agli eventuali svantaggi. Le eventuali restrizioni nell’uso del prodotto, connesse alla mancata osservanza di alcuni dei
 requisiti summenzionati, devono essere indicate sull’etichetta e la mancata
@@ -9960,15 +9749,15 @@ dopo e durante l’uso del prodotto fitosanitario.
 definite nel capoverso 7 lettere a e b invitandolo a fornire tutti i dati e le informazioni supplementari necessari per dimostrare le prestazioni o i rischi potenziali che
 sorgono nelle condizioni modificate di applicazione del prodotto.
 
-136
+133
 
-O sui prodotti fitosanitari
+916.161
 
 9CI-2
 9CI-2.1
 9CI-2.1.1
 
-916.161
+Produzione agricola
 
 Principi specifici
 Efficacia
@@ -10010,13 +9799,13 @@ tutte le condizioni d’uso proposte, salvo nel caso in cui le diciture dell’e
 specifichino che il preparato è destinato all’uso in circostanze specifiche e limitate
 (p. es. infestazioni leggere, particolari tipi di suolo, particolari condizioni di crescita).
 
-137
+134
 
-916.161
+O sui prodotti fitosanitari
 
 9CI-2.1.5
 
-Produzione agricola
+916.161
 
 Miscela estemporanea
 
@@ -10069,13 +9858,13 @@ Effetti sulle colture successive
 Non si devono avere ripercussioni inaccettabili sulle colture successive a meno che
 l’etichetta non specifichi che particolari vegetali sono suscettibili di essere danneggiati dal prodotto e non devono essere coltivati dopo il trattamento della coltura.
 
-138
+135
 
-O sui prodotti fitosanitari
+916.161
 
 9CI-2.2.6
 
-916.161
+Produzione agricola
 
 Effetti sulle colture adiacenti
 
@@ -10133,13 +9922,13 @@ animale.
 
 190
 
+136
+
 RS 817.021.23
 
-139
+O sui prodotti fitosanitari
 
 916.161
-
-Produzione agricola
 
 9CI-2.4.1.2 Indumenti o dispositivi di protezione
 Qualora le condizioni d’uso proposte richiedano abbigliamento e dispositivi di
@@ -10175,11 +9964,11 @@ Le autorizzazioni devono assicurare che i residui provengano dalle quantità min
 di prodotto fitosanitario necessarie per un trattamento adeguato secondo la buona
 pratica agricola, applicate in maniera tale (intervalli pre-raccolta, periodi di attesa o
 
-140
-
-O sui prodotti fitosanitari
+137
 
 916.161
+
+Produzione agricola
 
 di stoccaggio) da ridurre al minimo la presenza di residui alla raccolta, alla macellazione ovvero, a seconda dei casi, dopo lo stoccaggio.
 
@@ -10221,11 +10010,11 @@ Destino e comportamento nell’ambiente
 
 profilo tossicologico, ecotossicologico o ambientale, i metaboliti, i prodotti di de-
 
-141
+138
+
+O sui prodotti fitosanitari
 
 916.161
-
-Produzione agricola
 
 gradazione o i prodotti di reazione derivanti dall’uso del prodotto secondo le modalità proposte:
 a.
@@ -10275,13 +10064,13 @@ operatori, astanti e lavoratori di cui al numero 2.4.1, sono superati.
 
 191
 
-142
-
 RS 814.201
 
-O sui prodotti fitosanitari
+139
 
 916.161
+
+Produzione agricola
 
 9CI-2.5.2
 Effetto sulle specie non bersaglio
@@ -10328,11 +10117,11 @@ normali condizioni operative, non si determinano, dopo l’impiego del prodotto
 fitosanitario secondo le modalità proposte, conseguenze inaccettabili sulle larve, sul
 comportamento delle api, sulla sopravvivenza delle colonie e sul loro sviluppo.
 
-143
+140
+
+O sui prodotti fitosanitari
 
 916.161
-
-Produzione agricola
 
 9CI-2.5.2.4 Rischi per altri artropodi utili
 Se esiste una possibilità di esposizione degli artropodi utili diversi dalle api,
@@ -10374,13 +10163,13 @@ Il metodo deve consentire di determinare e identificare il principio attivo (i p
 attivi) e, se del caso, eventuali impurezze e altri coformulanti, rilevanti dal profilo
 tossicologico, ecotossicologico e ambientale.
 
-144
+141
 
 916.161
 
-O sui prodotti fitosanitari
-
 9CI-2.6.2
+
+Produzione agricola
 
 Analisi dei residui
 
@@ -10461,13 +10250,13 @@ Disponibilità di una specifica FAO appropriata
 
 Se esiste una specifica FAO appropriata, essa deve essere rispettata.
 
-145
+142
 
 916.161
 
-9CI-2.7.2
+O sui prodotti fitosanitari
 
-Produzione agricola
+9CI-2.7.2
 
 Mancanza di una specifica FAO appropriata
 
@@ -10513,11 +10302,11 @@ con altri prodotti fitosanitari e/o coadiuvanti in forma di miscela estemporanea
 include indicazioni sulla compatibilità del preparato con altri prodotti fitosanitari in
 forma di miscela estemporanea, questi prodotti o coadiuvanti devono essere fisicamente e chimicamente compatibili nella miscela estemporanea.
 
-146
-
-O sui prodotti fitosanitari
+143
 
 916.161
+
+Produzione agricola
 
 Parte II
 Principi uniformi per la valutazione e l’autorizzazione dei prodotti
@@ -10574,11 +10363,11 @@ che si tratti di prodotti fitosanitari microbici, si traducano nell’applicazio
 requisiti di cui all’articolo 17 della presente ordinanza con un elevato livello di
 protezione della salute umana e animale e dell’ambiente.
 
-147
+144
+
+O sui prodotti fitosanitari
 
 916.161
-
-Produzione agricola
 
 2 Nella valutazione delle domande di rilascio delle autorizzazioni i servizi di valuta-
 
@@ -10634,11 +10423,11 @@ esprimono giudizi che devono essere basati su principi scientifici, preferibilme
 riconosciuti sul piano internazionale, ed essere formulati previa consultazione di
 esperti.
 
-148
-
-O sui prodotti fitosanitari
+145
 
 916.161
+
+Produzione agricola
 
 7 Un prodotto fitosanitario microbico può contenere microrganismi vitali e non
 vitali, compresi i virus, e coformulanti. Esso può anche contenere metaboliti/tossine
@@ -10651,8 +10440,6 @@ tutti sottoposti a valutazione.
 dell’OEDA192. La valutazione completata nel quadro di tale direttiva deve essere
 fornita e tenuta in considerazione.
 10 Definizioni e spiegazioni di termini di microbiologia:
-
-192
 
 a.
 
@@ -10691,13 +10478,16 @@ f.
 
 nicchia ecologica: posizione unica occupata nell’ambiente da una specie particolare, intesa in termini di spazio fisico effettivo occupato e di funzione
 svolta nell’ambito della comunità o dell’ecosistema;
+
+192
+
+146
+
 RS 814.911
 
-149
+O sui prodotti fitosanitari
 
 916.161
-
-Produzione agricola
 
 g.
 
@@ -10770,13 +10560,12 @@ viroide: appartenente a una classe di agenti infettivi formati da un breve filam
 proteine e non è tradotto, ma replicato dagli enzimi della cellula ospite. È
 noto che i viroidi causano numerose fitopatie;
 
-150
-
-O sui prodotti fitosanitari
-
-v.
+147
 
 916.161
+v.
+
+Produzione agricola
 
 virulenza: misurazione del grado di attitudine di un microrganismo a causare
 una malattia, indicato dalla gravità della malattia indotta. Misura della dose
@@ -10839,14 +10628,15 @@ valutano le informazioni fornite conformemente ai requisiti di cui agli allegati
 numero 3 e 6 numero 3, in particolare:
 a.
 
+148
+
 individuano i pericoli, ne valutano l’entità ed esprimono un giudizio sui probabili rischi per l’uomo, gli animali o l’ambiente; e
 
-151
+O sui prodotti fitosanitari
 
-916.161
 b.
 
-Produzione agricola
+916.161
 
 stimano le prestazioni del prodotto fitosanitario in termini di efficacia e fitotossicità/patogenicità per ciascun uso per cui viene richiesta l’autorizzazione.
 
@@ -10905,12 +10695,11 @@ e.
 
 essere corredati di informazioni che precisino le modalità di calcolo di una
 stima fornita, della spiegazione di tutti i dati inseriti nel modello e dei particolari della loro derivazione.
-
-152
-
-O sui prodotti fitosanitari
+149
 
 916.161
+
+Produzione agricola
 
 9 I requisiti indicati negli allegati 5 numero 3 e 6 numero 3 contengono orientamenti
 sulle modalità e i tempi di presentazione di alcune informazioni e sulle procedure da
@@ -10954,11 +10743,11 @@ qualitativo fornite in merito alla composizione del prodotto fitosanitario, qual
 riguardanti il microrganismo (cfr. n. 2.1.1), i metaboliti/tossine rilevanti, il terreno di
 coltura residuo, i coformulanti e i contaminanti microbici presenti.
 
-153
+150
+
+O sui prodotti fitosanitari
 
 916.161
-
-Produzione agricola
 
 9BII-2.2
 9BII-2.2.1
@@ -11014,11 +10803,9 @@ induzione di resistenza nei vegetali;
 c.
 
 interferenza con la virulenza di un organismo patogeno bersaglio;
+151
 
-154
-
-O sui prodotti fitosanitari
-
+916.161
 d.
 
 crescita endofitica;
@@ -11026,6 +10813,8 @@ crescita endofitica;
 e.
 
 colonizzazione delle radici;
+
+Produzione agricola
 
 f.
 
@@ -11038,8 +10827,6 @@ parassitizzazione;
 h.
 
 patogenicità per gli invertebrati.
-
-916.161
 
 9BII-2.2.1.4 Effetti sugli organismi non bersaglio
 Per valutare gli eventuali effetti sugli organismi non bersaglio, le informazioni sulla
@@ -11070,11 +10857,11 @@ Molti microrganismi producono sostanze antibiotiche che causano interferenze
 normali nella comunità microbica. Occorre valutare la resistenza agli agenti antimicrobici importanti in medicina umana e veterinaria, come pure la possibilità di
 trasferire geni che codificano per la resistenza agli agenti antimicrobici.
 
-155
+152
+
+O sui prodotti fitosanitari
 
 916.161
-
-Produzione agricola
 
 9BII-2.2.2
 
@@ -11110,14 +10897,14 @@ prodotti fitosanitari in una miscela estemporanea, tali prodotti fitosanitari o 
 che ciascun prodotto fitosanitario contenuto nella miscela agisce come previsto e
 senza antagonismo.
 
-156
+153
 
-O sui prodotti fitosanitari
+916.161
 
 9BII-2.3
 9BII-2.3.1
 
-916.161
+Produzione agricola
 
 Ulteriori informazioni
 Controllo di qualità della produzione del microrganismo
@@ -11172,11 +10959,10 @@ b.
 le condizioni agricole e ambientali, comprese quelle climatiche, se necessario per ottenere un’efficacia accettabile, tali dati/informazioni dovrebbero
 essere forniti anche per il periodo precedente e per quello successivo
 all’applicazione;
-157
 
-916.161
+154
 
-Produzione agricola
+O sui prodotti fitosanitari
 
 c.
 
@@ -11185,6 +10971,8 @@ la presenza e la densità dell’organismo dannoso;
 d.
 
 lo stadio di sviluppo della coltura e dell’organismo;
+
+916.161
 
 e.
 
@@ -11239,8 +11027,6 @@ se del caso, con uno o più prodotti di riferimento adeguati, se esistono, e/o c
 testimone non trattato.
 a.
 
-158
-
 La valutazione tiene conto di quanto segue:
 1. dati di efficacia,
 2. altre informazioni pertinenti relative al prodotto fitosanitario, come la
@@ -11249,11 +11035,12 @@ tempi delle applicazioni e l’incompatibilità con altri trattamenti colturali,
 3. tutte le informazioni pertinenti relative al microrganismo, incluse le
 proprietà biologiche, per esempio il meccanismo d’azione, la sopravvivenza e la specificità dell’ospite.
 
-O sui prodotti fitosanitari
-
-b.
+155
 
 916.161
+b.
+
+Produzione agricola
 
 Questa valutazione comprende:
 1. la natura, la frequenza, il livello e la durata degli effetti fitotossici/fitopatogeni osservati e le condizioni agricole, fitosanitarie e ambientali, comprese quelle climatiche, che influiscono su di essi,
@@ -11297,11 +11084,11 @@ salute degli animali bersaglio; quando l’effetto previsto è l’uccisione del
 bersaglio, essi valutano il tempo necessario per ottenere la morte dell’animale e le
 condizioni nelle quali sopraggiunge la morte. La valutazione tiene conto di quanto
 segue:
-159
+156
+
+O sui prodotti fitosanitari
 
 916.161
-
-Produzione agricola
 
 a.
 
@@ -11367,11 +11154,11 @@ d.
 
 la quantificabilità dei metodi proposti.
 
-160
-
-O sui prodotti fitosanitari
+157
 
 916.161
+
+Produzione agricola
 
 9BII-2.5.2 Metodi di analisi per la determinazione dei residui
 9BII-2.5.2.1 Residui non vitali
@@ -11438,14 +11225,14 @@ Impatto sulla salute dell’uomo o degli animali
 Occorre valutare l’impatto sulla salute dell’uomo o degli animali. I servizi di valutazione devono tener conto, in particolare, dei seguenti principi:
 a.
 
+158
+
 a causa della capacità di riprodursi dei microrganismi, esiste una chiara differenza tra sostanze chimiche e microrganismi utilizzati come prodotti fitosanitari. I rischi che ne derivano non sono necessariamente della stessa natura di quelli presentati dalle sostanze chimiche, specialmente in relazione alla
 capacità dei microrganismi di persistere e moltiplicarsi in ambienti diversi;
 
-161
+O sui prodotti fitosanitari
 
 916.161
-
-Produzione agricola
 
 b.
 
@@ -11493,15 +11280,14 @@ dovrà essere usata una banca dati europea armonizzata sull’esposizione ai pro
 fitosanitari:
 a.
 
-162
-
 La valutazione tiene conto di quanto segue:
 1. i dati medici e gli studi sulla tossicità, l’infettività e la patogenicità previsti nell’allegato 5 numero 3, e le risultanze della relativa valutazione.
 I test della fase 1 dovrebbero consentire di effettuare una valutazione di
 un microrganismo in relazione alla sua capacità di persistere o svilupparsi nell’ospite e di causare effetti/reazioni in esso. I parametri che indicano l’assenza della capacità di persistere e moltiplicarsi nell’ospite e
 di produrre effetti (nocivi o non nocivi) includono la rapida e completa
+159
 
-O sui prodotti fitosanitari
+916.161
 
 2.
 
@@ -11510,7 +11296,7 @@ O sui prodotti fitosanitari
 
 b.
 
-916.161
+Produzione agricola
 
 eliminazione dal corpo, la mancata attivazione del sistema immunitario,
 l’assenza di cambiamenti istopatologici e temperature di riproduzione
@@ -11551,11 +11337,12 @@ contaminanti),
 4. effetti osservati o attesi dei metaboliti/tossine rilevanti.
 Se sono presenti segni di colonizzazione nell’ospite e/o si osservano effetti
 nocivi, indicativi di tossicità/infettività, tenuto conto delle condizioni di
-163
+
+160
+
+O sui prodotti fitosanitari
 
 916.161
-
-Produzione agricola
 
 esposizione (p. es. esposizione acuta o ripetuta), si consiglia di procedere a
 ulteriori test.
@@ -11619,13 +11406,12 @@ c.
 
 la facilità d’impiego, tenuto conto dello sforzo fisico necessario e delle condizioni climatiche;
 
-164
-
-O sui prodotti fitosanitari
-
-d.
+161
 
 916.161
+d.
+
+Produzione agricola
 
 la resistenza al prodotto fitosanitario e la compatibilità con esso.
 
@@ -11668,14 +11454,15 @@ protezione dell’uomo e degli animali,
 3. il tasso massimo di applicazione,
 4. il volume minimo di applicazione dello spray,
 
-165
+162
 
-916.161
+O sui prodotti fitosanitari
+
 5.
 6.
 7.
 
-Produzione agricola
+916.161
 
 la composizione del preparato,
 i residui di trattamento sui vegetali e prodotti vegetali, tenendo conto
@@ -11743,11 +11530,11 @@ conseguenza di microrganismi presenti in natura.
 di degradazione, tenendo conto in particolare delle informazioni specifiche fornite ai
 sensi negli allegati 5 numero 3 e 6 numero 3.
 
-166
-
-O sui prodotti fitosanitari
+163
 
 916.161
+
+Produzione agricola
 
 3 Se i residui non vitali o i loro prodotti di degradazione sono considerati rilevanti
 
@@ -11820,12 +11607,13 @@ c.
 
 il meccanismo d’azione del microrganismo;
 
-167
+164
 
-916.161
+O sui prodotti fitosanitari
+
 d.
 
-Produzione agricola
+916.161
 
 le proprietà biologiche del microrganismo (p. es., la specificità dell’ospite).
 
@@ -11883,15 +11671,15 @@ sotterranee qualora la sostanza attiva sia applicata in regioni caratterizzate d
 
 193
 
-168
-
 Cfr. nota ad art. 86 cpv. 1 lett. a.
 
-O sui prodotti fitosanitari
+165
+
+916.161
 
 9BII-2.7.2
 
-916.161
+Produzione agricola
 
 Rischio per il comparto acquatico
 
@@ -11972,11 +11760,11 @@ d.
 
 livello naturale di fondo del microrganismo se indigeno;
 
-169
+166
+
+O sui prodotti fitosanitari
 
 916.161
-
-Produzione agricola
 
 e.
 
@@ -12043,11 +11831,13 @@ nei sistemi ospiti di uccelli e mammiferi. Occorre valutare se i rischi individu
 potrebbero essere modificati o no in conseguenza della formulazione del prodotto
 fitosanitario, tenendo conto delle seguenti informazioni relative al microrganismo:
 a.
-170
 
 il suo meccanismo d’azione;
+167
 
-O sui prodotti fitosanitari
+916.161
+
+Produzione agricola
 
 b.
 
@@ -12060,8 +11850,6 @@ studi sulla tossicità, la patogenicità e l’infettività per i mammiferi;
 d.
 
 studi sulla tossicità, la patogenicità e l’infettività per gli uccelli.
-
-916.161
 
 9BII-2.8.1.2 Effetti tossici dovuti all’azione di tossine o coformulanti
 
@@ -12119,11 +11907,11 @@ b.
 
 informazioni sul destino e sul comportamento nelle diverse parti dell’ambiente.
 
-171
+168
+
+O sui prodotti fitosanitari
 
 916.161
-
-Produzione agricola
 
 2 Se durante i test si osservano mortalità o segni di intossicazione, la valutazione
 deve comprendere un calcolo dei rapporti tossicità/esposizione sulla base del quoziente di CE50 e/o di NOEC e dell’esposizione prevista.
@@ -12180,13 +11968,13 @@ in artropodi diversi dalle api. Occorre valutare se i rischi individuati potrebb
 essere modificati o no in conseguenza della formulazione del prodotto fitosanitario,
 tenendo conto delle seguenti informazioni relative al microrganismo:
 a.
-172
 
 il suo meccanismo d’azione;
-
-O sui prodotti fitosanitari
+169
 
 916.161
+
+Produzione agricola
 
 b.
 
@@ -12251,11 +12039,11 @@ b. informazioni sul destino e sul comportamento nelle diverse parti dell’ambie
 2 Se durante i test si osservano mortalità o segni di intossicazione, la valutazione
 
 deve comprendere un calcolo dei rapporti di tossicità/esposizione sulla base del
-173
+170
+
+O sui prodotti fitosanitari
 
 916.161
-
-Produzione agricola
 
 quoziente di LC50 e dell’esposizione prevista espressa in mg/kg di peso secco del
 terreno.
@@ -12303,13 +12091,13 @@ b.
 
 tutte le informazioni disponibili desunte da uno screening biologico primario.
 
-174
+171
 
-O sui prodotti fitosanitari
+916.161
 
 9BII-2.9
 
-916.161
+Produzione agricola
 
 Conclusioni e proposte
 
@@ -12359,14 +12147,16 @@ requisiti di cui al numero 2.4, devono essere indicate sull’etichetta. Tali va
 possono:
 a.
 
+172
+
 favorire le misure di lotta integrata e i metodi di produzione biologica di
 prodotti agricoli ed essere con essi compatibili;
-175
 
-916.161
+O sui prodotti fitosanitari
+
 b.
 
-Produzione agricola
+916.161
 
 facilitare le strategie per ridurre al minimo il rischio di sviluppo di resistenza;
 
@@ -12421,17 +12211,17 @@ I principi specifici si applicano in aggiunta ai principi generali di cui alla s
 
 194
 
-176
-
 FAO & WHO. 2003. Recommended international codex of practice. General principles
 of food hygiene, CAC/RCP 1 - 1969, Rev. 4-2003, including «Annex on Hazard Analysis
 Critical Control Point (HACCP) System and Guidelines for its Application
 
-O sui prodotti fitosanitari
+173
+
+916.161
 
 9CII-2.1
 
-916.161
+Produzione agricola
 
 Identità
 
@@ -12478,13 +12268,13 @@ del possibile.
 
 195
 
+174
+
 CropLife International: Technical Monograf No. 2, 5th Edition, 2002
 
-177
+O sui prodotti fitosanitari
 
 916.161
-
-Produzione agricola
 
 9CII-2.4
 Efficacia
@@ -12521,11 +12311,11 @@ Quando l’etichetta proposta prescrive l’uso del preparato in associazione co
 prodotti fitosanitari specifici o coadiuvanti in una miscela estemporanea, la miscela
 deve raggiungere l’effetto desiderato e soddisfare i principi di cui ai numeri da
 2.4.1.1 a 2.4.1.4.
-178
-
-O sui prodotti fitosanitari
+175
 
 916.161
+
+Produzione agricola
 
 Quando l’etichetta proposta raccomanda l’uso del preparato in associazione con altri
 prodotti fitosanitari o coadiuvanti specifici, le raccomandazioni sono accettate solo
@@ -12564,11 +12354,11 @@ applicato alle colture destinate alla trasformazione.
 9CII-2.4.2.4 Effetti nocivi
 Non si devono verificare effetti nocivi inaccettabili sulle piante o sui prodotti vegetali trattati utilizzati a fini di propagazione o riproduzione, come effetti sulla vitalità,
 la germinazione, la crescita, la radicazione e l’attecchimento, tranne qualora le
-179
+176
+
+O sui prodotti fitosanitari
 
 916.161
-
-Produzione agricola
 
 indicazioni riportate in etichetta specifichino che il preparato non deve essere applicato alle piante o ai prodotti vegetali destinati alla propagazione o alla riproduzione.
 
@@ -12609,13 +12399,13 @@ es. tossine, impurità e coformulanti) presenti nel prodotto fitosanitario. Se i
 fitosanitario contiene più di un microrganismo, i metodi raccomandati devono essere
 atti a identificare e determinare il tenore di ciascuno di essi.
 
-180
+177
 
-O sui prodotti fitosanitari
+916.161
 
 9CII-2.5.2
 
-916.161
+Produzione agricola
 
 Metodo di analisi dei residui
 
@@ -12664,11 +12454,11 @@ ulteriori indumenti e attrezzature di protezione.
 2 Se le condizioni d’uso previste prescrivono l’impiego di indumenti di protezione,
 
 l’autorizzazione è concessa soltanto se tali indumenti sono efficaci e conformi alla
-181
+178
+
+O sui prodotti fitosanitari
 
 916.161
-
-Produzione agricola
 
 disposizioni comunitarie pertinenti, sono facilmente ottenibili dall’utilizzatore e
 possono effettivamente essere utilizzati nella situazione di impiego del prodotto
@@ -12701,16 +12491,16 @@ speciali misure di precauzione.
 Le condizioni di autorizzazione devono essere conformi alla direttiva 98/24/CE196, e
 alla direttiva 2000/54/CE197. Devono essere esaminati i dati sperimentali e le infor196
 
-182
-
 Direttiva 98/24/CE del Consiglio del 7 apr. 1998 sulla protezione della salute e della
 sicurezza dei lavoratori contro i rischi derivanti da agenti chimici durante il lavoro,
 GU L 131 del 5 mag. 1998, pag. 11, modificata da ultimo dalla direttiva 2007/30/CE,
 GU L 165 del 27 giu. 2007, pag. 21.
 
-O sui prodotti fitosanitari
+179
 
 916.161
+
+Produzione agricola
 
 mazioni pertinenti per il riconoscimento dei sintomi di infezione o patogenicità e
 relative all’efficacia delle previste misure di pronto soccorso e terapeutiche. Le
@@ -12759,13 +12549,13 @@ materia di sicurezza e salute per l’uso da parte dei lavoratori di attrezzatur
 individuale durante il lavoro, GU L 393 del 30 dic. 1989, pag. 18, modificata da ultimo
 dalla direttiva 2007/30/CE, GU L 165 del 27 giu. 2007, pag. 21.
 
-183
+180
 
-916.161
+O sui prodotti fitosanitari
 
 9CII-2.7.2
 
-Produzione agricola
+916.161
 
 Contaminazione delle acque
 
@@ -12819,13 +12609,13 @@ L’autorizzazione è concessa soltanto se esistono informazioni sufficienti sul
 rilevanti nelle o sulle colture, nelle condizioni ambientali prevalenti al momento
 dell’uso e successivamente.
 
-184
+181
 
-O sui prodotti fitosanitari
+916.161
 
 9CII-2.7.7
 
-916.161
+Produzione agricola
 
 Persistenza nell’ambiente
 
@@ -12882,11 +12672,12 @@ in caso di effetti tossici causati dai componenti del prodotto fitosanitario,
 come per esempio i metaboliti/tossine rilevanti, il rapporto tossicità/esposizione è inferiore a 100 in casi di tossicità acuta (CE50) per la dafnia e i pesci
 e a 10 per la tossicità a lungo termine/cronica per le alghe (CE50), la dafnia
 (NOEC) e i pesci (NOEC), tranne qualora sia chiaramente stabilito mediante
-185
+
+182
+
+O sui prodotti fitosanitari
 
 916.161
-
-Produzione agricola
 
 un’idonea valutazione del rischio che, in condizioni reali, non si verifica –
 direttamente o indirettamente – un impatto inaccettabile sulla vitalità delle
@@ -12941,13 +12732,13 @@ componenti del prodotto fitosanitario, come per esempio i metaboliti/tossine ril
 stabilito mediante un’idonea valutazione del rischio che, in condizioni reali, le
 popolazioni di lombrichi non sono a rischio dopo l’impiego del prodotto fitosanitario secondo le modalità previste.
 
-186
+183
 
-O sui prodotti fitosanitari
+916.161
 
 9CII-2.8.6
 
-916.161
+Produzione agricola
 
 Rischio per l’attività microbica
 
@@ -12957,11 +12748,11 @@ cento dopo 100 giorni, tranne qualora sia chiaramente stabilito mediante un’id
 valutazione del rischio che, in condizioni reali, non sussiste un impatto inaccettabile
 sulla comunità microbica dopo l’impiego del prodotto fitosanitario secondo le modalità previste, tenuto conto della capacità dei microrganismi di moltiplicarsi.
 
-187
+184
 
 916.161
 
-Produzione agricola
+O sui prodotti fitosanitari
 
 Allegato 10200
 (art. 9 e 10 )
@@ -12972,222 +12763,62 @@ Nome comune, numero d’identificazione
 
 Denominazione IUPAC
 
+Clorotalonil (TCPN)
+Clorpirifos
+Clorpirifos-metile
+Diuron
+Epoxiconazol
+
+tetrachloroisophthalonitrile
+1897-45-6
+O,O-diethyl O-3,5,6-trichloro-2-pyridyl phosphorothioate 2921-88-2
+O,O-dimethyl O-3,5,6-trichloro-2-pyridyl phosphorothioate 5598-13-0
+3-(3,4-dichlorophenyl)-1,1-dimethylurea
+330-54-1
+(2RS,3SR)-1-[3-(2-chlorophenyl)-2,3-epoxy-2133855-98-8
+(4-fluorophenyl)propyl]-1H-1,2,4-triazole
+N-{3-[(6chloro-3-pyridinyl)methyl]-1,3-thiazolan-2111988-49-9
+yliden}cyanamide
+
+Tiacloprid
+
 Numero CAS
 
 Inserimento
 nell’allegato
 
-Funzione/Condizioni
-specifiche e limitazioni
-
-Bifentrin
-
-82657-04-3
-
-1.1.2020
-
-insetticida, acaricida
-
-Carbetamide
-Carbossina
-Ciromazina
-
-2-methylbiphenyl-3-ylmethyl (Z)-(1RS;3RS)-3(2-chloro-3,3,3-trifluoroprop-1-enyl)-2,2dimethylcyclopropanecarboxylate
-(R)-1-(ethylcarbamoyl)ethyl carbanilate
-5,6-dihydro-2-methyl-1,4-oxathi-ine-3-carboxanilide
-N-cyclopropyl-1,3,5-triazine-2,4,6-triamine
-
-16118-49-3
-5234-68-4
-66215-27-8
-
-1.1.2020
-1.1.2020
-1.1.2020
-
-Clorotalonil (TCPN)
-Clorprofam (CIPC)
-
-tetrachloroisophthalonitrile
-Isopropyl 3-chlorocarbanilate
-
-1897-45-6
-101-21-3
+Funzione/Condizioni specifiche e limitazioni
 
 1.8.2019
-1.1.2020
+1.7.2020
+1.7.2020
+1.7.2020
+1.7.2020
 
-Clothianidin
-
-(E)-1-(2-chloro-1,3-thiazol-5-ylmethyl)-3-methyl2-nitroguanidine
-ethyl 3-phenylcarbamoyloxyphenylcarbamate
-isopropyl 3,4-diethoxycarbanilate
-O,O-dimethyl S-methylcarbamoylmethyl
-phosphorodithioate
-
-210880-92-5
-
-1.1.2020
-
+fungicida
+insetticida
+insetticida, acaricida
 erbicida
 fungicida
-insetticida,
-fitoregolatore
-fungicida
-erbicida,
-fitoregolatore
+
+1.7.2020
+
 insetticida
 
-13684-56-5
-87130-20-9
-60-51-5
-
-1.1.2020
-1.1.2020
-1.1.2020
-
-erbicida
-fungicida
-insetticida, acaricida
-
-Desmedifam
-Dietofencarb
-Dimetoato
+Parte B: Microorganismi
 
 200
 
-188
+185
 
-Aggiornato dai n. I delle O del DEFR del 25 giu. 2019 (RU 2019 2091) e del 12 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4263).
-
-916.161
-
-O sui prodotti fitosanitari
-
-Nome comune, numero d’identificazione
-
-Denominazione IUPAC
-
-Numero CAS
-
-Inserimento
-nell’allegato
-
-Funzione/Condizioni
-specifiche e limitazioni
-
-Diquat
-Fluquinconazolo
-
-1,1´-ethylene-2.2´bipyridyldiylium
-3-(2,4-dichlorophenyl)-6-fluoro-2-(1H-1,2,4-triazol-1yl)quinazolin-4(3H)-one
-(RS)-1-[2,5-dichloro-4-(1,1,2,3,3,3-hexafluoropropoxy)
-phenyl]-3-(2,6-difluorobenzoyl)urea
-4-methylthio-3,5-xylyl methylcarbamate
-
-2764-72-9
-136426-54-5
-
-1.8.2019
-1.1.2020
-
-erbicida
-fungicida
-
-103055-07-8
-
-1.1.2020
-
-insetticida, acaricida
-
-2032-65-7
-
-1.1.2020
-
-16752-77-5
-139528-85-1
-
-1.1.2020
-1.1.2020
-
-molluschicida,
-insetticida, acaricida
-insetticida, acaricida
-erbicida
-
-123312-89-0
-
-1.8.2019
-
-insetticida
-
-60207-90-1
-
-1.8.2019
-
-fungicida
-
-148477-71-8
-
-1.1.2020
-
-acaricida
-
-83121-18-0
-
-1.1.2020
-
-insetticida
-
-153719-23-4
-
-1.1.2020
-
-insetticida
-
-55219-65-3
-
-1.1.2020
-
-fungicida
-
-68694-11-1
-
-1.1.2020
-
-fungicida
-
-Lufenuron
-Metiocarb
-(Mercaptodimethur)
-Metomil
-Metosulam
-Pimetrozina
-Propiconazolo
-Spirodiclofen
-Teflubenzuron
-Tiametoxam
-Triadimenol
-Triflumizolo
-
-189
-
-S-methyl N-(methylcarbamoyloxy)thioacetimidate
-N-(2,6-dichloro-3-methylphenyl)-5,7-dimethoxy[1,2,4]triazolo[1,5-a]pyrimidine-2-sulphonamide
-(E)-4,5-dihydro-6-methyl-4-(3-pyridylmethyleneamino)1,2,4-triazin-3(2H)-one
-(±)-1-[2-(2,4-dichlorophenyl)-4-propyl-1,3-dioxolan-2ylmethyl]-1H-1,2,4-triazole
-3-(2,4-dichlorophenyl)-2-oxo-1-oxaspiro[4.5]dec-3en-4-yl 2,2 dimethylbutyrate
-1-(3,5-dichloro-2,4-difluorophenyl)-3-(2,6difluorobenzoyl)urea
-(EZ)-3-(2-chloro-1,3-thiazol-5-ylmethyl)-5-methyl1,3,5-oxadiazinan-4-ylidene(nitro)amine
-(1RS,2RS;1RS,2SR)-1-(4-chlorophenoxy)-3,3-dimethyl1-(1H-1,2,4-triazol-1-yl)butan-2-ol
-(E)-4-chloro-α,α,α-trifluoro-N-(1-imidazol-1-yl-2propoxyethylidene)-o-toluidine
+Aggiornato dai n. I delle O del DEFR del 25 giu. 2019 (RU 2019 2091), del 12 nov. 2019 (RU 2019 4263) e del 2 giu. 2020, in vigore dal 1° lug. 2020
+(RU 2020 2165).
 
 Produzione agricola
 
-Parte B: Microorganismi
 Parte C: Macroorganismi
 
-190
+186
 
 916.161
 
@@ -13249,7 +12880,7 @@ dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6135).
 202 Le norme IUPAC possono essere scaricate dal sito Internet dell’Unione internazionale di
 chimica pura e applicata: www.iupac.org.
 
-191
+187
 
 916.161
 
@@ -13296,4 +12927,10 @@ prodotto fitosanitario e dell’imballaggio;
 19. l’indicazione del divieto di riutilizzo dell’imballaggio;
 20. i pittogrammi di pericolo, le avvertenze, le frasi di rischio e i consigli di prudenza necessari in base alla classificazione secondo l’articolo 18 capoverso 4;
 21. se del caso, le categorie di utilizzatori autorizzati a utilizzare il prodotto fitosanitario.
-192
+188
+
+O sui prodotti fitosanitari
+
+916.161
+
+189
