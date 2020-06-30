@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "145.11"
 title: "Dienstordnung der Sicherheitsdirektion"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/183087/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/188862/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3116"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Dienstordnung
 der Sicherheitsdirektion *
-Vom 23. Oktober 1984 (Stand 1. Januar 2019)
+Vom 23. Oktober 1984 (Stand 1. Juli 2020)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 20 Abs. 4 und § 24 des Gesetzes vom 28. September 20171)
@@ -293,8 +293,8 @@ g. *
 Kommunikation;
 Rechtsetzung;
 …
-Administrative Aufsicht Kindes- und Erwachsenenschutzbehörde
-(KESB) / Schuldbetreibung und Konkurs (SchKG);
+Administrative Aufsicht Kindes- und Erwachsenenschutzbehörden
+(KESB) / Administrative Aufsicht Schuldbetreibung und Konkurs (SchK);
 Swisslos-Fonds.
 
 § 6b *
@@ -314,9 +314,8 @@ Verfügungen betreffend Staatshaftung;
 4. * Verfügungen betreffend Gastgewerbe, Alkoholverkauf, Spielautomaten, Geschicklichkeits- und Unterhaltungsspiele, Totalisatorwetten,
 Reisendengewerbe, Taxiwesen, öffentliche Sammlungen, gewerbsmässige Partnerschaftsvermittlungen vom und ins Ausland,
 Konsumkreditvermittlungen und -vergaben, freiwillige Fahrnisversteigerung;
-c.
-Administrative Aufsicht Kindes- und Erwachsenenschutzbehörde
-(KESB) / Schuldbetreibung und Konkurs (SchKG):
+c. * Administrative Aufsicht Kindes- und Erwachsenenschutzbehörden
+(KESB):
 1.
 Verfügungen betreffend Aufsicht.
 § 6c *
@@ -337,12 +336,9 @@ Sozialdienst Gefängnisse;
 Beratungsstelle bei Wegweisung;
 c.
 Gefängnisse;
-d.
-Opferhilfe und häusliche Gewalt:
-1.
-Opferhilfe;
-2.
-Interventionsstelle gegen häusliche Gewalt;
+d. * Opferhilfe:
+1. * …
+2. * …
 * Änderungstabellen am Schluss des Erlasses
 
 GS 28.710
@@ -350,11 +346,10 @@ GS 28.710
 145.11
 
 7
+dbis. * Interventionsstelle gegen häusliche Gewalt;
 e.
-f.
-
 Vollzugsbehörde Zivil- und Verwaltungsrecht;
-Bedrohungsmanagement.
+f. * …
 
 § 6d *
 Amt für Justizvollzug, selbständige Aufgabenerledigung
@@ -778,8 +773,10 @@ b.
 die Verfolgung von Straftaten, die von einer Personenmehrheit ausgehen,
 deren Organisationsgrad jener einer blossen Bande deutlich übersteigt
 und nicht gleichzeitig der Wirtschaftskriminalität zugeordnet werden können;
-c.
-Verfahren, in denen eine verdeckte Ermittlung angeordnet wird.
+c. * Verfahren, in denen eine verdeckte Ermittlung angeordnet wird;
+d. * die Verfolgung von Cyber-Kriminalität aus der gesamten Straf- und
+Nebengesetzgebung gemäss Weisung der Ersten Staatsanwältin oder
+des Ersten Staatsanwalts.
 3
 Die Hauptabteilung Wirtschaftskriminalität ist zuständig für die Verfolgung von
 Verbrechen und Vergehen, die auf dem Gebiet des kaufmännischen Verkehrs
@@ -803,9 +800,6 @@ Vergehen, sofern:
 sie mit wenig Untersuchungshandlungen verbunden sind und
 2.
 voraussichtlich keine Zwangsmassnahmen (ausgenommen Vorladungen gemäss Art. 201–205 der Schweizerischen Strafprozessordnung3)) erforderlich sind und
-3.
-voraussichtlich mittels Strafbefehl, Nichtanhandnahmeverfügung
-oder Einstellungsverfügung erledigt werden können.
 1) SR 311.0
 2) SR 812.121
 3) SR 312.0
@@ -817,6 +811,10 @@ GS 28.710
 145.11
 
 15
+3.
+
+voraussichtlich mittels Strafbefehl, Nichtanhandnahmeverfügung
+oder Einstellungsverfügung erledigt werden können.
 
 § 19h * Abweichende sachliche Zuständigkeiten
 1
@@ -3297,6 +3295,96 @@ eingefügt
 
 GS 2018.079
 
+09.06.2020
+
+01.07.2020
+
+§ 6a Abs. 1, lit. f.
+
+geändert
+
+GS 2020.052
+
+09.06.2020
+
+01.07.2020
+
+§ 6b Abs. 1, lit. c.
+
+geändert
+
+GS 2020.052
+
+09.06.2020
+
+01.07.2020
+
+§ 6c Abs. 1, lit. d.
+
+geändert
+
+GS 2020.052
+
+09.06.2020
+
+01.07.2020
+
+§ 6c Abs. 1, lit. d., 1.
+
+aufgehoben
+
+GS 2020.052
+
+09.06.2020
+
+01.07.2020
+
+§ 6c Abs. 1, lit. d., 2.
+
+aufgehoben
+
+GS 2020.052
+
+09.06.2020
+
+01.07.2020
+
+§ 6c Abs. 1, lit. dbis.
+
+eingefügt
+
+GS 2020.052
+
+09.06.2020
+
+01.07.2020
+
+§ 6c Abs. 1, lit. f.
+
+aufgehoben
+
+GS 2020.052
+
+09.06.2020
+
+01.07.2020
+
+§ 19g Abs. 2, lit. c.
+
+geändert
+
+GS 2020.052
+
+09.06.2020
+
+01.07.2020
+
+§ 19g Abs. 2, lit. d.
+
+eingefügt
+
+GS 2020.052
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 28.710
@@ -4350,6 +4438,16 @@ geändert
 
 GS 2018.024
 
+§ 6a Abs. 1, lit. f.
+
+09.06.2020
+
+01.07.2020
+
+geändert
+
+GS 2020.052
+
 § 6a Abs. 1, lit. g.
 
 20.03.2018
@@ -4410,6 +4508,16 @@ eingefügt
 
 GS 2018.024
 
+§ 6b Abs. 1, lit. c.
+
+09.06.2020
+
+01.07.2020
+
+geändert
+
+GS 2020.052
+
 § 6c
 
 20.03.2018
@@ -4419,6 +4527,56 @@ GS 2018.024
 eingefügt
 
 GS 2018.024
+
+§ 6c Abs. 1, lit. d.
+
+09.06.2020
+
+01.07.2020
+
+geändert
+
+GS 2020.052
+
+§ 6c Abs. 1, lit. d., 1.
+
+09.06.2020
+
+01.07.2020
+
+aufgehoben
+
+GS 2020.052
+
+§ 6c Abs. 1, lit. d., 2.
+
+09.06.2020
+
+01.07.2020
+
+aufgehoben
+
+GS 2020.052
+
+§ 6c Abs. 1, lit. dbis.
+
+09.06.2020
+
+01.07.2020
+
+eingefügt
+
+GS 2020.052
+
+§ 6c Abs. 1, lit. f.
+
+09.06.2020
+
+01.07.2020
+
+aufgehoben
+
+GS 2020.052
 
 § 6d
 
@@ -4479,6 +4637,23 @@ GS 34.760
 aufgehoben
 
 GS 2017.079
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 28.710
+
+145.11
+
+25
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 § 10a
 
@@ -4549,23 +4724,6 @@ GS 2017.079
 eingefügt
 
 GS 2017.079
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 28.710
-
-145.11
-
-25
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 11
 
@@ -4907,6 +5065,23 @@ geändert
 
 GS 2017.079
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 28.710
+
+145.11
+
+26
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 12a Abs. 1, lit. a.
 
 12.12.2017
@@ -4976,23 +5151,6 @@ wg. GS 37.1145
 aufgehoben
 
 GS 2017.079
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 28.710
-
-145.11
-
-26
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 12a Abs. 1, lit. a., 6.
 
@@ -5334,6 +5492,23 @@ Titel geändert
 
 GS 2018.040
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 28.710
+
+145.11
+
+27
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 13 Abs. 1
 
 05.07.2016
@@ -5403,23 +5578,6 @@ GS 2018.040
 geändert
 
 GS 2018.040
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 28.710
-
-145.11
-
-27
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 13 Abs. 2, lit. c.
 
@@ -5701,6 +5859,26 @@ totalrevidiert
 
 GS 38.202
 
+§ 19g Abs. 2, lit. c.
+
+09.06.2020
+
+01.07.2020
+
+geändert
+
+GS 2020.052
+
+§ 19g Abs. 2, lit. d.
+
+09.06.2020
+
+01.07.2020
+
+eingefügt
+
+GS 2020.052
+
 § 19h
 
 25.06.2013
@@ -5742,5 +5920,13 @@ aufgehoben
 GS 34.760
 
 * Änderungstabellen am Schluss des Erlasses
+
+GS 28.710
+
+28
+
+* Änderungstabellen am Schluss des Erlasses
+
+145.11
 
 GS 28.710
