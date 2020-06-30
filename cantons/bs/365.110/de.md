@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "365.110"
 title: "Verordnung betreffend das Halten von Hunden"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/187259/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/240537/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3623"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Hundeverordnung
 
 Verordnung betreffend das Halten von Hunden
 (Hundeverordnung)
-Vom 10. Juli 2007 (Stand 1. Juli 2016)
+Vom 10. Juli 2007 (Stand 1. Juli 2020)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf § 22 des Gesetzes betreffend das Halten von Hunden (Hundegesetz) vom 14. Dezem ber 2006 1),
 beschliesst:
@@ -30,13 +30,9 @@ Der Bereich Gesundheitsschutz 2), Abteilung Kantonales Veterinäramt, vollzieht 
 die Hundegesetzgebung, übt die Aufsicht über die Hundekontrolle aus und organisiert und führt den
 Bezug der Hundesteuer durch.
 3
-Uniformierte Angehörige der Kantonspolizei haben das Recht, im Ordnungsbussenverfahren Bussen
-gegen fehlbare Hundehaltende auszusprechen und/oder gegen Fehlbare eine Überweisung mit Antrag
-an die Staatsanwaltschaft zu veranlassen. 3)
+…*
 4
-Mitarbeiterinnen und Mitarbeiter der Stadtgärtnerei und der Stadtreinigung des Bau- und Verkehrsdepartementes und der Gemeindeverwaltungen von Bettingen und Riehen haben ebenfalls das Recht,
-in Befolgung der Vorschriften dieser Verordnung gegen Fehlbare eine Überweisung mit Antrag an die
-Staatsanwaltschaft zu veranlassen. 4)
+…*
 1
 2
 
@@ -70,23 +66,7 @@ Von dieser Pflicht ausgenommen sind nur Personen, die dazu wegen körperlicher B
 nicht in der Lage sind.
 1
 
-1)
-2)
-3)
-4)
-
-SG 365.100.
-§ 1 Abs. 2: Umbenennung «Bereich Gesundheitsschutz» in «Kantonales Veterinäramt» gemäss RRB vom 22. 12. 2015.
-Fassung vom 28. Juni 2016, wirksam seit 1. Juli 2016 (KB 02.07.2016)
-Fassung vom 28. Juni 2016, wirksam seit 1. Juli 2016 (KB 02.07.2016)
-
-1
-
-Hundeverordnung
-
 § 4
-
-365.110
 
 Zutritts- und Badeverbote
 
@@ -95,7 +75,20 @@ Es ist verboten, Hunde mitzunehmen
 – auf Kinderspielplätze,
 – auf Friedhöfe,
 – auf offizielle Badeplätze und in öffentliche Schwimmbäder.
-2
+1
+
+1)
+2)
+
+SG 365.100.
+§ 1 Abs. 2: Umbenennung «Bereich Gesundheitsschutz» in «Kantonales Veterinäramt» gemäss RRB vom 22. 12. 2015.
+
+1
+
+Hundeverordnung
+
+365.110
+
 Es ist verboten, Hunde in öffentlichen Brunnen zu baden und/oder zu säubern oder sie darin baden zu
 lassen.
 3
@@ -103,8 +96,8 @@ lassen.
 für die entsprechenden Einrichtungen zuständigen Verantwortungsträger.
 4
 Das Veterinäramt kann im Einvernehmen mit der Kantonspolizei und der Stadtgärtnerei sowie, im
-Falle der Gemeinden Bettingen und Riehen mit dem betreffenden Gemeinderat, weitere Orte bestimmen, die von Hunden überhaupt nicht betreten werden dürfen oder an denen Hunde an der kurzen Leine zu führen sind. Diese Orte sind mit Verbots- bzw. Hinweistafeln zu kennzeichnen und im Kantons blatt zu publizieren. Sie werden ebenfalls auf der Internetseite des Veterinäramtes publiziert. 5)
-1
+Falle der Gemeinden Bettingen und Riehen mit dem betreffenden Gemeinderat, weitere Orte bestimmen, die von Hunden überhaupt nicht betreten werden dürfen oder an denen Hunde an der kurzen Leine zu führen sind. Diese Orte sind mit Verbots- bzw. Hinweistafeln zu kennzeichnen und im Kantons blatt zu publizieren. Sie werden ebenfalls auf der Internetseite des Veterinäramtes publiziert. *
+2
 
 § 5
 
@@ -140,44 +133,40 @@ Die Kennzeichnung muss von Tierärztinnen und Tierärzten vorgenommen werden. Di
 Anlässlich der Kennzeichnung mittels eines Mikrochips werden folgende Daten über den Hund erhoben
 a)
 Name;
-b) Geschlecht;
+b)
+Geschlecht;
 c)
 Geburtsdatum;
-d) Rasse oder Rassetyp;
+d)
+Rasse oder Rassetyp;
 e)
 Abstammung des Hundes (Mikrochip- oder Tätowierungsnummern der Eltern);
 f)
 Fellfarbe;
+g)
+Name und Adresse der Tierhalterin oder des Tierhalters, wo der Hund geboren wurde,
+und der Tierhalterin oder des Tierhalters zum Zeitpunkt der Kennzeichnung. Als Hundehalterinnen und Hundehalter dürfen Personen, die das 16. Altersjahr zurückgelegt haben,
+sowie Firmen eingetragen werden.
+h)
+Name der kennzeichnenden Tierärztin oder des kennzeichnenden Tierarztes;
+i)
+Datum der Kennzeichnung.
 1
 
-5)
-
-§ 4 Abs. 4 geändert durch § 3 Ziff. 39 der Zuständigkeitsverordnung vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG
-153.110).
+Alle im Kanton Basel-Stadt gehaltenen Hunde, die älter als 3 Monate sind, müssen mit einer vom
+Veterinäramt abgegebenen und am Halsband des Hundes deutlich sichtbar angebrachten Registrierungsmarke gekennzeichnet sein. Diese Marke wird bei der Registrierung des Hundes unentgeltlich
+abgegeben und gilt solange, als der Hund im Kanton angemeldet ist.
+5
 
 2
 
 Hundeverordnung
 
-g)
-
-h)
-i)
-
 365.110
 
-Name und Adresse der Tierhalterin oder des Tierhalters, wo der Hund geboren wurde, und
-der Tierhalterin oder des Tierhalters zum Zeitpunkt der Kennzeichnung. Als Hundehalterinnen und Hundehalter dürfen Personen, die das 16. Altersjahr zurückgelegt haben, sowie Firmen eingetragen werden.
-Name der kennzeichnenden Tierärztin oder des kennzeichnenden Tierarztes;
-Datum der Kennzeichnung.
-
-Alle im Kanton Basel-Stadt gehaltenen Hunde, die älter als 3 Monate sind, müssen mit einer vom
-Veterinäramt abgegebenen und am Halsband des Hundes deutlich sichtbar angebrachten Registrierungsmarke gekennzeichnet sein. Diese Marke wird bei der Registrierung des Hundes unentgeltlich
-abgegeben und gilt solange, als der Hund im Kanton angemeldet ist.
-6
 Für eine verlorene oder nicht mehr lesbare Registrierungsmarke ist möglichst rasch, spätestens aber
 innert 10 Tagen seit Feststellen des Umstandes, beim Veterinäramt eine neue zu lösen. Diese ist ge bührenpflichtig.
-5
+6
 
 § 7
 
@@ -215,23 +204,16 @@ Entlaufene Hunde sind unverzüglich durch die Halterin oder den Halter bei der k
 3
 Zugelaufene oder herrenlose Hunde sind unverzüglich dem Veterinäramt, der Tierfundmeldestelle
 oder ausnahmsweise der Polizei zwecks Identifikation vorzuführen. Die betroffene Stelle meldet diese
-Hunde möglichst rasch der Tierfundmeldestelle, falls die Besitzerin oder der Besitzer nicht direkt benachrichtigt werden kann. Liegt bei der Tierfundmeldestelle zum Zeitpunkt der Übernahme eines
+Hunde möglichst rasch der Tierfundmeldestelle, falls die Besitzerin oder der Besitzer nicht direkt be nachrichtigt werden kann. Liegt bei der Tierfundmeldestelle zum Zeitpunkt der Übernahme eines
 Hundes keine Vermisstmeldung vor, überführt die Polizei zugelaufene oder herrenlose Hunde ins Veterinäramt.
 4
 Um einen in Gewahrsam des Veterinäramtes verbrachten Hund auslösen zu können, muss die Halterin oder der Halter vorgängig die fällige Hundesteuer, die Auslösegebühr und die Kosten für Unter kunft, Futter, Betreuung und Transporte begleichen.
 5
-Halterinnen oder Halter, die über das Auffinden ihres Hundes orientiert sind, müssen den Hund in nerhalb einer Woche beim Veterinäramt gemäss Abs. 4 hievor auslösen. Über nicht fristgerecht ausge löste Hunde verfügt das Veterinäramt definitiv.
+Halterinnen oder Halter, die über das Auffinden ihres Hundes orientiert sind, müssen den Hund in nerhalb einer Woche beim Veterinäramt gemäss Abs. 4 hievor auslösen. Über nicht fristgerecht ausgelöste Hunde verfügt das Veterinäramt definitiv.
+6
+Zugelaufene oder herrenlose Hunde, auf welche die Halterin oder der Halter keinen rechtlichen An spruch mehr hat, können von der Finderin oder dem Finder übernommen werden. Dabei kann die Finderin oder der Finder zur Übernahme der dem Veterinäramt entstandenen Kosten verpflichtet werden.
 1
 2
-
-3
-
-Hundeverordnung
-
-365.110
-
-Zugelaufene oder herrenlose Hunde, auf welche die Halterin oder der Halter keinen rechtlichen An spruch mehr hat, können von der Finderin oder dem Finder übernommen werden. Dabei kann die Finderin oder der Finder zur Übernahme der dem Veterinäramt entstandenen Kosten verpflichtet werden.
-6
 
 III. Hundesteuer
 § 10
@@ -239,7 +221,14 @@ III. Hundesteuer
 Melde- und Steuerpflicht
 
 Auf dem Kantonsgebiet gehaltene Hunde müssen innerhalb von 10 Tagen, seitdem sie im Kanton anwesend sind, bei der Hundekontrolle des Veterinäramtes zur Besteuerung angemeldet werden. Angebrochene Monate werden als ganze Monate verrechnet.
-2
+1
+
+3
+
+Hundeverordnung
+
+365.110
+
 Hunde, die innerhalb des Kantons an eine andere Halterin oder einen anderen Halter übergehen, sind
 dem Veterinäramt innert 10 Tagen nach dem Wechsel zur Umregistrierung zu melden.
 3
@@ -248,7 +237,7 @@ Tagen seit dem erfolgten Wegzug oder Tod beim Veterinäramt schriftlich abzumeld
 4
 Zum Zwecke der Steuererhebung führt das Veterinäramt ein Register mit den Daten der Hunde und
 der Hundehalterinnen und Hundehalter. Dieses wird auch der Kantonspolizei zugänglich gemacht.
-1
+2
 
 § 11
 
@@ -260,12 +249,12 @@ Von der Besteuerung ausgenommen ist das Halten von Blindenführhunden und von Hu
 Für Personen, die Ergänzungsleistungen gemäss Gesetz über die Einführung des Bundesgesetzes
 über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung sowie über die
 Ausrichtung von kantonalen Beihilfen (EG/ELG) vom 11. November 1987 oder Unterstützungsleistungen der Sozialhilfe der Stadt Basel oder der Gemeinden Bettingen und Riehen erhalten, kann die
-Steuer um 70% reduziert werden. Pro Haushalt kann nur die Steuer für einen (den ersten) Hund ermäs sigt werden. Für weitere Hunde ist die übliche Steuer zu entrichten.
+Steuer um 70% reduziert werden. Pro Haushalt kann nur die Steuer für einen (den ersten) Hund ermässigt werden. Für weitere Hunde ist die übliche Steuer zu entrichten.
 3
 Gesuche sind unter Beilage entsprechender Belege jährlich beim Veterinäramt einzureichen. Dieses
 entscheidet über die Gewährung der Steuerreduktion.
 4
-Wer mit seinem Hund regelmässig und erfolgreich einen vom Veterinäramt anerkannten HundeErziehungskurs im Sinne von § 15 hienach besucht hat, kann für diesen Hund eine einmalige Ermässi gung von 50% der Jahressteuer beanspruchen. Die Kursbestätigung ist hierfür beim Veterinäramt einzureichen. Kein Anspruch besteht, wenn der Besuch des Hunde-Erziehungskurses als verwaltungs rechtliche Massnahme vom Veterinäramt angeordnet worden ist. Auf Erziehungskurse im Rahmen der
+Wer mit seinem Hund regelmässig und erfolgreich einen vom Veterinäramt anerkannten HundeErziehungskurs im Sinne von § 15 hienach besucht hat, kann für diesen Hund eine einmalige Ermässi gung von 50% der Jahressteuer beanspruchen. Die Kursbestätigung ist hierfür beim Veterinäramt einzureichen. Kein Anspruch besteht, wenn der Besuch des Hunde-Erziehungskurses als verwaltungsrechtliche Massnahme vom Veterinäramt angeordnet worden ist. Auf Erziehungskurse im Rahmen der
 Bewilligungserteilung zur Haltung von potentiell gefährlichen Hunden erfolgt keine Reduktion.
 1
 
@@ -273,35 +262,22 @@ Bewilligungserteilung zur Haltung von potentiell gefährlichen Hunden erfolgt ke
 
 Rückerstattung der Hundesteuer
 
-Auf Antrag der Hundehalterin oder des Hundehalters erfolgt bei fristgerechter Abmeldung des Hun des beim Veterinäramt und bei der Registrierungsstelle eine anteilmässige Rückerstattung der Hundesteuer.
+Auf Antrag der Hundehalterin oder des Hundehalters erfolgt bei fristgerechter Abmeldung des Hundes beim Veterinäramt und bei der Registrierungsstelle eine anteilmässige Rückerstattung der Hunde steuer.
 1
 
 § 13
 
 Nichtbezahlen der Hundesteuer
 
-Wer die Hundesteuer nicht rechtzeitig entrichtet, wird vom Veterinäramt gemäss § 14b der Verordnung zum Gesetz über die Verwaltungsgebühren schriftlich gemahnt.
+Wer die Hundesteuer nicht rechtzeitig entrichtet, wird vom Veterinäramt gemäss § 14b der Verord nung zum Gesetz über die Verwaltungsgebühren schriftlich gemahnt.
 2
-Wird nach der dritten Mahnung die Steuer nicht bezahlt, erfolgt eine Überweisung mit Antrag an die
-Staatsanwaltschaft. 6)
+Wird nach der dritten Mahnung die Steuer nicht bezahlt, erfolgt die Einleitung eines Strafverfahrens. *
 3
 Wird nach einer rechtskräftigen Verurteilung die Steuer nicht innert 14 Tagen bezahlt, so kann das
 Veterinäramt ein Hundehalteverbot gegenüber der Halterin oder dem Halter eines Hundes, für dessen
 Haltung die Steuern nicht entrichtet wurde, aussprechen. Das Hundehalteverbot entbindet nicht von
-der Steuerpflicht. 7)
+der Steuerpflicht. *
 1
-
-6)
-7)
-
-Fassung vom 28. Juni 2016, wirksam seit 1. Juli 2016 (KB 02.07.2016)
-Fassung vom 28. Juni 2016, wirksam seit 1. Juli 2016 (KB 02.07.2016)
-
-4
-
-Hundeverordnung
-
-365.110
 
 IV. Potentiell gefährliche Hunde
 § 14
@@ -315,7 +291,13 @@ Die Bewilligung zur Anschaffung und Haltung eines potentiell gefährlichen Hunde
 genannten Bedingungen erfüllt sind.
 1
 
+4
+
+Hundeverordnung
+
 § 15
+
+365.110
 
 Kynologische Fachkenntnisse
 
@@ -371,19 +353,12 @@ Das Veterinäramt kann ohne Vorliegen von besonderen Gründen verlangen, dass ei
 Würfe mit Welpen, auf welche die Definition von potentiell gefährlichen Hunden gemäss § 8 des
 Hundegesetzes zutrifft, müssen dem Veterinäramt innerhalb von 10 Tagen seit dem Wurf gemeldet
 werden.
-1
-
-5
-
-Hundeverordnung
-
-365.110
-
+3
 Welpen gemäss Abs. 2 hievor dürfen im Kanton Basel-Stadt nur an Personen abgegeben werden, die
 über eine Bewilligung zur Haltung von potentiell gefährlichen Hunden gemäss § 9 des Hundegesetzes
 verfügen oder im Zusammenhang mit der beabsichtigten Übernahme des Welpen um eine Bewilligung
 nachgesucht haben und die Bewilligungsvoraussetzungen erfüllen.
-3
+1
 
 § 20
 
@@ -395,10 +370,17 @@ Bewilligungsvoraussetzungen nicht erfüllt sind.
 2
 Sie kann entzogen werden, wenn die Bewilligungsvoraussetzungen nicht oder nicht mehr erfüllt sind
 und/oder die in der Bewilligung festgehaltenen Auflagen nicht eingehalten werden.
-3
+1
+
+5
+
+Hundeverordnung
+
+365.110
+
 Zeigt ein potentiell gefährlicher Hund Verhaltensauffälligkeiten, entscheidet das Veterinäramt über
 die zu treffenden Massnahmen.
-1
+3
 
 § 21
 
@@ -415,9 +397,9 @@ Haltung mehrerer Hunde
 Die Bewilligung zur Haltung von mehr als zwei Hunden gemäss § 7 des Hundegesetzes und/oder
 zum gewerbsmässigen Züchten wird erteilt, wenn folgende Voraussetzungen erfüllt sind:
 a)
-der in der Tierschutzgesetzgebung verlangte Platz steht zur Verfügung und die notwendige
-Betreuung ist gesichert;
-b) es liegen keine begründeten Einwendungen gegen die Haltung von mehr als zwei Hunden
+der in der Tierschutzgesetzgebung verlangte Platz steht zur Verfügung und die notwendige Betreuung ist gesichert;
+b)
+es liegen keine begründeten Einwendungen gegen die Haltung von mehr als zwei Hunden
 von dritter Seite vor.
 1
 
@@ -450,28 +432,29 @@ möglich. Sie müssen schriftlich erfolgen.
 Anonymen Meldungen wird nicht nachgegangen. Ebenso erhalten verleumderische Meldungen keinen behördlichen Schutz.
 1
 
-6
-
-Hundeverordnung
-
 § 25
-
-365.110
 
 Vorführung und Beschlagnahme von Hunden
 
 Hunde, welche zu Beanstandungen Anlass geben, sind beim Veterinäramt zur amtstierärztlichen Un tersuchung vorzuführen.
 2
 Bei einer offensichtlichen Übertretung des Hundegesetzes oder dieser Verordnung oder bei Vorliegen
-eines begründeten Verdachts, dass ein Hund gefährlich ist oder sonstwie ernstzunehmende Auffällig keiten zeigt, sind die mit dem Vollzug beauftragten Mitarbeitenden des Gesundheitsdepartements und
-des Justiz- und Sicherheitsdepartements sowie die Gemeindebehörden von Bettingen und Riehen berechtigt, den betreffenden Hund zu beschlagnahmen und in die Tierstation des Veterinäramtes zu ver bringen. Die Auslösung solcher Hunde richtet sich nach § 9 Abs. 4 hievor. 8)
-3
+eines begründeten Verdachts, dass ein Hund gefährlich ist oder sonstwie ernstzunehmende Auffälligkeiten zeigt, sind die mit dem Vollzug beauftragten Mitarbeitenden des Gesundheitsdepartements und
+des Justiz- und Sicherheitsdepartements sowie die Gemeindebehörden von Bettingen und Riehen berechtigt, den betreffenden Hund zu beschlagnahmen und in die Tierstation des Veterinäramtes zu ver bringen. Die Auslösung solcher Hunde richtet sich nach § 9 Abs. 4 hievor. *
+1
+
+6
+
+Hundeverordnung
+
+365.110
+
 Halterinnen oder Halter, die über das Verbringen ihres Hundes in die Tierstation des Veterinäramtes
 orientiert sind, müssen den Hund innerhalb einer Woche beim Veterinäramt gemäss § 9 Abs. 4 hievor
 auslösen. Durch die vorgängige Bezahlung der Betreuungskosten kann diese Frist angemessen verlängert werden.
 4
 Über nicht fristgerecht ausgelöste Hunde verfügt das Veterinäramt definitiv.
-1
+3
 
 § 26
 
@@ -501,7 +484,7 @@ zu bringen.
 
 Rechtliches Gehör
 
-Das rechtliche Gehör und das Rekursverfahren nach dem Gesetz betreffend die Organisation des Re gierungsrates und der Verwaltung des Kantons Basel-Stadt vom 22. April 1976 sind gewährleistet.
+Das rechtliche Gehör und das Rekursverfahren nach dem Gesetz betreffend die Organisation des Regierungsrates und der Verwaltung des Kantons Basel-Stadt vom 22. April 1976 sind gewährleistet.
 1
 
 § 29
@@ -515,30 +498,12 @@ Das Gesundheitsdepartement erlässt die notwendigen ergänzenden Erlasse.
 
 Gebühren
 
-Das Veterinäramt erhebt für seine Tätigkeiten Gebühren. Diese werden in einer separaten Verord nung geregelt.
+Das Veterinäramt erhebt für seine Tätigkeiten Gebühren. Diese werden in einer separaten Verordnung geregelt.
 1
 
-§ 31
+§ 31 *
 
-Strafbestimmungen
-
-Zuwiderhandlungen gegen das Hundegesetz und die Vorschriften dieser Verordnung werden gemäss
-§ 89 des Übertretungsstrafgesetzes vom 15. Juni 1978 bestraft.
-1
-
-8)
-
-§ 25 Abs. 2 geändert durch § 3 Ziff. 39 der Zuständigkeitsverordnung vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG
-153.110).
-
-7
-
-Hundeverordnung
-2
-
-365.110
-
-Das Veterinäramt ist zur Überweisung mit Antrag an die Staatsanwaltschaft ermächtigt. 9)
+…
 
 § 32
 
@@ -555,7 +520,13 @@ Reduktionen auf Kursbesuche gemäss § 11 Abs. 4 hievor werden nur gewährt, wen
 dem Wirksamwerden dieser Verordnung begonnen worden ist.
 1
 
+7
+
+Hundeverordnung
+
 § 33
+
+365.110
 
 Aufhebung und Änderung bisherigen Rechts
 
@@ -567,19 +538,231 @@ Aufhebung und Änderung bisherigen Rechts
 § 34
 1
 
+3)
+4)
+
 Die Verordnung betreffend das Halten von Hunden vom 30. März 1982 wird aufgehoben.
-Die Verordnung über die direkte Erhebung von Bussen für Übertretungen des baselstädtischen Rechts (Baselstädtische Ordnungsbussenverordnung) vom 6. Dezember 2005 wird wie
-folgt geändert: 10)
+Die Verordnung über die direkte Erhebung von Bussen für Übertretungen des baselstädtischen Rechts (Baselstädtische Ordnungsbussenverordnung) vom 6. Dezember 2005 wird
+wie folgt geändert: 3)
 Wirksamkeit
 
-Diese Verordnung ist zu publizieren; sie wird am 1. Juli 2007 wirksam. 11)
+Diese Verordnung ist zu publizieren; sie wird am 1. Juli 2007 wirksam. 4)
 
-9)
-10)
-11)
-
-Fassung vom 28. Juni 2016, wirksam seit 1. Juli 2016 (KB 02.07.2016)
 Diese Änderung wird hier nicht abgedruckt.
 Publiziert am 18. 7. 2007.
 
 8
+
+365.110
+
+Hundeverordnung
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+10.07.2007
+
+01.07.2007
+
+Erlass
+
+Erstfassung
+
+KB 18.07.2007
+
+09.12.2008
+
+01.01.2009
+
+§ 4 Abs. 4
+
+geändert
+
+-
+
+09.12.2008
+
+01.01.2009
+
+§ 25 Abs. 2
+
+geändert
+
+-
+
+28.06.2016
+
+01.07.2016
+
+§ 13 Abs. 3
+
+geändert
+
+KB 02.07.2016
+
+28.06.2016
+
+01.07.2016
+
+§ 31 Abs. 2
+
+geändert
+
+KB 02.07.2016
+
+05.05.2020
+
+01.07.2020
+
+§ 1 Abs. 3
+
+aufgehoben
+
+KB 09.05.2020
+
+05.05.2020
+
+01.07.2020
+
+§ 1 Abs. 4
+
+aufgehoben
+
+KB 09.05.2020
+
+05.05.2020
+
+01.07.2020
+
+§ 13 Abs. 2
+
+geändert
+
+KB 09.05.2020
+
+05.05.2020
+
+01.07.2020
+
+§ 31
+
+aufgehoben
+
+KB 09.05.2020
+
+9
+
+365.110
+
+Hundeverordnung
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+10.07.2007
+
+01.07.2007
+
+Erstfassung
+
+KB 18.07.2007
+
+§ 1 Abs. 3
+
+05.05.2020
+
+01.07.2020
+
+aufgehoben
+
+KB 09.05.2020
+
+§ 1 Abs. 4
+
+05.05.2020
+
+01.07.2020
+
+aufgehoben
+
+KB 09.05.2020
+
+§ 4 Abs. 4
+
+09.12.2008
+
+01.01.2009
+
+geändert
+
+-
+
+§ 13 Abs. 2
+
+05.05.2020
+
+01.07.2020
+
+geändert
+
+KB 09.05.2020
+
+§ 13 Abs. 3
+
+28.06.2016
+
+01.07.2016
+
+geändert
+
+KB 02.07.2016
+
+§ 25 Abs. 2
+
+09.12.2008
+
+01.01.2009
+
+geändert
+
+-
+
+§ 31
+
+05.05.2020
+
+01.07.2020
+
+aufgehoben
+
+KB 09.05.2020
+
+§ 31 Abs. 2
+
+28.06.2016
+
+01.07.2016
+
+geändert
+
+KB 02.07.2016
+
+10
