@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "561.110"
 title: "Regolamento sulla polizia"
 lang: "it"
-version: "2020-02-14"
-source: "https://www.lexfind.ch/tolv/182817/it"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/188969/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21747"
 format: "pdf"
 ---
@@ -714,17 +714,16 @@ Collaborazione con il Ministero pubblico
 (art. 307 CPP e art. 2 cpv. 2 e 3 LPol)
 Art. 54c64 La polizia cantonale si organizza in modo autonomo per garantire l’esecuzione efficace
 delle istruzioni del Ministero pubblico e degli atti di cui all’articolo 2 capoverso 3 LPol.
+Scambio di informazioni essenziali per casi di violenza domestica
+(art. 55a CP e 46b CPM)
+Art. 54d65 La polizia cantonale e l’ufficio dell’assistenza riabilitativa sono abilitati a ricevere e a
+fornire informazioni dall’autorità penale ai sensi degli art. 55a cpv. 2 CP e 46b cpv. 2 CPM.
 Capitolo V
 Disposizioni finali
 I. Disposizioni abrogative
 Art. 55
 È abrogato il regolamento di applicazione della legge 22 gennaio 1963 sulla polizia
-cantonale, del 7 maggio 1965.
-II. Entrata in vigore
-Art. 56
-Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi
-ed entra in vigore con effetto retroattivo al 1° gennaio 1990.
-Pubblicato nel BU 1990, 63.
+cantonale del 7 maggio 1965.
 Nota marginale modificata dal R 1.7.2014; in vigore dal 4.7.2014 - BU 2014, 337.
 Art. modificato dal R 1.7.2014; in vigore dal 4.7.2014 - BU 2014, 337.
 57 Art. abrogati dal R 7.10.2015; in vigore dal 9.10.2015 - BU 2015, 471.
@@ -736,7 +735,17 @@ Art. modificato dal R 1.7.2014; in vigore dal 4.7.2014 - BU 2014, 337.
 63 Art. modificato dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436; precedente modifica: BU
 2010, 442.
 64 Art. introdotto dal R 9.11.2010; in vigore dal 1.1.2011 - BU 2010, 442.
+65 Art. introdotto dal R 24.6.2020; in vigore dal 1.7.2020 - BU 2020, 213.
 55
 56
 
 11
+
+561.110
+II. Entrata in vigore
+Art. 56
+Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi
+ed entra in vigore con effetto retroattivo al 1° gennaio 1990.
+Pubblicato nel BU 1990, 63.
+
+12
