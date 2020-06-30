@@ -5,623 +5,305 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/597"
 title: "Ordinanza del 12 ottobre 2016 sui sistemi d'informazione della Confederazione nel campo dello sport (OSISpo)"
 short: "OSISpo"
 lang: "it"
-version: "2016-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/597/20161101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-597-20161101-it-pdf-a.pdf"
-format: "pdf"
+version: "2020-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/597/20200701/it/xml/fedlex-data-admin-ch-eli-cc-2016-597-20200701-it-xml-2.xml"
+format: "akn"
 ---
 
-Ordinanza
-sui sistemi d’informazione della Confederazione
-nel campo dello sport
-
 415.11
+
+Ordinanza<br>sui sistemi d’informazione della Confederazione<br>nel campo dello sport
 
 (OSISpo)
-del 12 ottobre 2016 (Stato 1° novembre 2016)
+
+del 12 ottobre 2016 (Stato 1° luglio 2020)
 
 Il Consiglio federale svizzero,
-visto l’articolo 57q della legge del 21 marzo19971 sull’organizzazione del Governo
-e dell’Amministrazione;
-visti gli articoli 12 e 36 della legge federale del 19 giugno 20152 sui sistemi
-d’informazione della Confederazione nel campo dello sport (LSISpo),
+
+visto l’articolo 57*q* della legge del 21 marzo1997[^1] sull’organizzazione del Governo e dell’Amministrazione;<br>visti gli articoli 12 e 36 della legge federale del 19 giugno 2015[^2] sui sistemi d’informazione della Confederazione nel campo dello sport (LSISpo),
+
 ordina:
 
-Sezione 1: Disposizioni generali
-Art. 1
+# Sezione 1: Disposizioni generali
 
-Oggetto
+###### Art. 1 Oggetto
 
 La presente ordinanza disciplina il trattamento di dati personali:
-a.
 
-nel sistema nazionale d’informazione per lo sport;
+- a. nel sistema nazionale d’informazione per lo sport;
+- b. nel sistema d’informazione per i dati medici;
+- c. nel sistema d’informazione per i dati riguardanti la diagnostica delle prestazioni;
+- d. nel sottosistema d’informazione per l’antropometria;
+- e. nel sistema d’informazione della Scuola universitaria federale dello sport Macolin (SUFSM);
+- f. nel sistema d’informazione per la valutazione dei corsi;
+- g. nel sistema d’informazione dell’agenzia nazionale antidoping;
+- h. nella banca dati centrale degli indirizzi dell’Ufficio federale dello sport (UFSPO);
+- i. nei sistemi d’informazione per l’esercizio degli edifici e degli impianti dell’UFSPO;
+- j. nel sistema d’informazione per i media elettronici.
 
-b.
+###### Art. 2 Regolamenti per il trattamento
 
-nel sistema d’informazione per i dati medici;
+<sup>1</sup> Per i sistemi d’informazione di cui all’articolo 1 lettere a–c, e ed f l’UFSPO emana un regolamento sul trattamento dei dati. Vi stabilisce le misure tecniche ed organizzative atte a garantire la sicurezza e la protezione dei dati trattati.
 
-c.
+<sup>2</sup> L’agenzia nazionale antidoping emana un regolamento sul trattamento dei dati per il sistema d’informazione di cui all’articolo 1 lettera g.
 
-nel sistema d’informazione per i dati riguardanti la diagnostica delle prestazioni;
+###### Art. 3 Esercizio
 
-d.
+L’UFSPO è responsabile della sicurezza di esercizio dei sistemi d’informazione e della legalità del trattamento dei dati. È fatto salvo l’articolo 31 LSISpo.
 
-nel sottosistema d’informazione per l’antropometria;
+###### Art. 4 Concessione del diritto di accesso individuale
 
-e.
+<sup>1</sup> L’accesso individuale ai sistemi d’informazione di cui all’articolo 1 lettere a, e, f, nonché h–j, è concesso ai collaboratori dell’UFSPO, se ciò è necessario per l’adempimento dei rispettivi compiti.
 
-nel sistema d’informazione della Scuola universitaria federale dello sport
-Macolin (SUFSM);
+<sup>2</sup> L’accesso individuale ai sistemi d’informazione di cui all’articolo 1 lettere a–f e h–j è concesso inoltre ai responsabili delle applicazioni informatiche che si occupano di manutenzione, esercizio e programmazione, se ciò è necessario per l’adempimento dei rispettivi compiti e se la sicurezza dei dati è garantita. Il contenuto dei dati non può essere modificato.
 
-f.
+###### Art. 4a[^3] Scambio automatico con altri sistemi d’informazione
 
-nel sistema d’informazione per la valutazione dei corsi;
+Lo scambio automatico d’informazioni è ammesso:
 
-g.
+- a. fra i sistemi d’informazione di cui all’articolo 1 lettere a–e, i e j, da un lato, e la banca dati centrale degli indirizzi dell’UFSPO dall’altro, ai fini dell’invio della corrispondenza e dell’aggiornamento degli indirizzi;
+- b. fra i sistemi d’informazione di cui all’articolo 1 lettere a–e, i e j, da un lato, e il sistema di informazione finanziaria utilizzato dall’UFSPO dall’altro, ai fini della fatturazione;
+- c. fra i sistemi d’informazione di cui all’articolo 1 lettere a nonché e, da un lato, e il sistema d’informazione per l’esercizio degli edifici e degli impianti dell’UFSPO dall’altro, ai fini dell’organizzazione e dello svolgimento di corsi, allenamenti, formazioni e campi.
 
-nel sistema d’informazione dell’agenzia nazionale antidoping;
+# Sezione 2: Durata del periodo di conservazione dei dati del sistema nazionale d’informazione per lo sport
 
-h.
+###### Art. 5
 
-nella banca dati centrale degli indirizzi dell’Ufficio federale dello sport
-(UFSPO);
+<sup>1</sup> I dati di persone che hanno soltanto partecipato a corsi e campi del programma «Gioventù+Sport» (G+S) sono conservati fino a quando le persone interessate compiono 30 anni. I dati personali non più necessari per l’adempimento dei compiti previsti dalla legge possono essere distrutti prima, su richiesta della persona interessata. I dati personali utilizzati a fini statistici o per la ricerca nel campo dello sport dopo tale momento devono essere anonimizzati.
 
-i.
+<sup>2</sup> Fatto salvo il capoverso 3, i dati relativi alle altre persone sono conservati fino a quando queste compiono 70 anni, se tali dati non sono stati modificati nei cinque anni precedenti.
 
-nei sistemi d’informazione per l’esercizio degli edifici e degli impianti
-dell’UFSPO;
+<sup>3</sup>
 
-j.
+I seguenti dati sono conservati per le seguenti durate abbreviate:
 
-nel sistema d’informazione per i media elettronici.
+- a. dati penali, se necessari per motivare una decisione di rilascio, sospensione o revoca di un riconoscimento di quadro «G+S» e sempre che siano stati eliminati dal casellario giudiziale: fino a quando la persona interessata ne richiede la distruzione;
+- b. indicazioni su inchieste e sulla pronuncia di misure in relazione a violazioni delle norme per la correttezza e sicurezza nello sport: fino al ritiro definitivo della licenza di competizione negli sport in cui essa costituisca il presupposto indispensabile per la partecipazione alle competizioni;
+- c. tutti gli altri dati che non sono stati modificati per dieci anni: fino a quando la persona interessata ne richiede la cancellazione.
 
-RU 2016 3555
-1
-RS 172.010
-2
-RS 415.1
+# Sezione 3: Diritto di accesso al sistema d’informazione per i dati medici e durata del periodo di conservazione di tali dati
 
-1
+###### Art. 6 Diritto di accesso
 
-415.11
-Art. 2
+L’accesso al sistema d’informazione per i dati medici è concesso soltanto ai collaboratori delle sezioni medicina dello sport, fisiologia dello sport, fisioterapia dello sport e psicologia dello sport dell’UFSPO, se esso è necessario per l’adempimento dei rispettivi compiti. È fatto salvo l’articolo 4 della LSISpo.
 
-Sport e attività fisica
+###### Art. 7 Durata del periodo di conservazione
 
-Regolamenti per il trattamento
+I dati sono conservati nel sistema d’informazione per i dati medici per dieci anni a decorrere dall’ultimo trattamento, salvo se la persona interessata:
 
-1 Per i sistemi d’informazione di cui all’articolo 1 lettere a–c, e ed f l’UFSPO emana
+- a. ne esige la distruzione in un momento precedente;
+- b. ne autorizza per iscritto la conservazione e il trattamento anche oltre la scadenza dei dieci anni.
 
-un regolamento sul trattamento dei dati. Vi stabilisce le misure tecniche ed organizzative atte a garantire la sicurezza e la protezione dei dati trattati.
-2 L’agenzia nazionale antidoping emana un regolamento sul trattamento dei dati per
+# Sezione 4: Diritto d’accesso al sistema d’informazione per i dati riguardanti la diagnostica delle prestazioni e durata del periodo di conservazione di tali dati
 
-il sistema d’informazione di cui all’articolo 1 lettera g.
-Art. 3
+###### Art. 8 Diritto d’accesso
 
-Esercizio
+L’accesso al sistema d’informazione per i dati riguardanti la diagnostica delle prestazioni è concesso soltanto ai collaboratori delle sezioni medicina dello sport, fisiologia dello sport, fisioterapia dello sport e psicologia dello sport dell’UFSPO, se esso è necessario per l’adempimento dei rispettivi compiti. È fatto salvo l’articolo 4 della LSISpo.
 
-L’UFSPO è responsabile della sicurezza di esercizio dei sistemi d’informazione e
-della legalità del trattamento dei dati. È fatto salvo l’articolo 31 LSISpo.
-Art. 4
+###### Art. 9 Durata del periodo di conservazione
 
-Concessione del diritto di accesso individuale
+I dati sono conservati nel sistema d’informazione per i dati riguardanti la diagnostica delle prestazioni per dieci anni a decorrere dall’ultimo trattamento, salvo se la persona interessata:
 
-1 L’accesso individuale ai sistemi d’informazione di cui all’articolo 1 lettere a, e, f,
+- a. ne esige la distruzione in un momento precedente;
+- b. ne autorizza per iscritto la conservazione e il trattamento anche oltre la scadenza dei dieci anni.
 
-nonché h–j, è concesso ai collaboratori dell’UFSPO, se ciò è necessario per l’adempimento dei rispettivi compiti.
-2 L’accesso individuale ai sistemi d’informazione di cui all’articolo 1 lettere a–f e
+# Sezione 5: Sottosistema d’informazione per l’antropometria
 
-h–j è concesso inoltre ai responsabili delle applicazioni informatiche che si occupano di manutenzione, esercizio e programmazione, se ciò è necessario per l’adempimento dei rispettivi compiti e se la sicurezza dei dati è garantita. Il contenuto dei dati
-non può essere modificato.
+###### Art. 10 Scopo
 
-Sezione 2:
-Durata del periodo di conservazione dei dati del sistema nazionale
-d’informazione per lo sport
-Art. 5
-1 I dati di persone che hanno soltanto partecipato a corsi e campi del programma
+Il sottosistema d’informazione per l’antropometria serve a medici sportivi e specialisti in diagnostica delle prestazioni dell’UFSPO per proporre agli atleti le misure terapeutiche necessarie o una consulenza personalizzata nel campo delle scienze dello sport, in particolare nell’ambito dell’allenamento e dell’alimentazione.
 
-«Gioventù+Sport» (G+S) sono conservati fino a quando le persone interessate compiono 30 anni. I dati personali non più necessari per l’adempimento dei compiti
-previsti dalla legge possono essere distrutti prima, su richiesta della persona interessata. I dati personali utilizzati a fini statistici o per la ricerca nel campo dello sport
-dopo tale momento devono essere anonimizzati.
-2 Fatto salvo il capoverso 3, i dati relativi alle altre persone sono conservati fino a
-
-quando queste compiono 70 anni, se tali dati non sono stati modificati nei cinque
-anni precedenti.
-3 I seguenti dati sono conservati per le seguenti durate abbreviate:
-
-a.
-
-2
-
-dati penali, se necessari per motivare una decisione di rilascio, sospensione o
-revoca di un riconoscimento di quadro «G+S» e sempre che siano stati eliminati dal casellario giudiziale: fino a quando la persona interessata ne
-richiede la distruzione;
-
-Sistemi d’informazione della Confederazione nel campo dello sport. O
-
-415.11
-
-b.
-
-indicazioni su inchieste e sulla pronuncia di misure in relazione a violazioni
-delle norme per la correttezza e sicurezza nello sport: fino al ritiro definitivo
-della licenza di competizione negli sport in cui essa costituisca il presupposto indispensabile per la partecipazione alle competizioni;
-
-c.
-
-tutti gli altri dati che non sono stati modificati per dieci anni: fino a quando
-la persona interessata ne richiede la cancellazione.
-
-Sezione 3:
-Diritto di accesso al sistema d’informazione per i dati medici e durata
-del periodo di conservazione di tali dati
-Art. 6
-
-Diritto di accesso
-
-L’accesso al sistema d’informazione per i dati medici è concesso soltanto ai collaboratori delle sezioni medicina dello sport, fisiologia dello sport, fisioterapia dello
-sport e psicologia dello sport dell’UFSPO, se esso è necessario per l’adempimento
-dei rispettivi compiti. È fatto salvo l’articolo 4 della LSISpo.
-Art. 7
-
-Durata del periodo di conservazione
-
-I dati sono conservati nel sistema d’informazione per i dati medici per dieci anni a
-decorrere dall’ultimo trattamento, salvo se la persona interessata:
-a.
-
-ne esige la distruzione in un momento precedente;
-
-b.
-
-ne autorizza per iscritto la conservazione e il trattamento anche oltre la scadenza dei dieci anni.
-
-Sezione 4:
-Diritto d’accesso al sistema d’informazione per i dati riguardanti
-la diagnostica delle prestazioni e durata del periodo di conservazione
-di tali dati
-Art. 8
-
-Diritto d’accesso
-
-L’accesso al sistema d’informazione per i dati riguardanti la diagnostica delle prestazioni è concesso soltanto ai collaboratori delle sezioni medicina dello sport, fisiologia dello sport, fisioterapia dello sport e psicologia dello sport dell’UFSPO, se
-esso è necessario per l’adempimento dei rispettivi compiti. È fatto salvo l’articolo 4
-della LSISpo.
-Art. 9
-
-Durata del periodo di conservazione
-
-I dati sono conservati nel sistema d’informazione per i dati riguardanti la diagnostica
-delle prestazioni per dieci anni a decorrere dall’ultimo trattamento, salvo se la persona interessata:
-
-3
-
-415.11
-
-Sport e attività fisica
-
-a.
-
-ne esige la distruzione in un momento precedente;
-
-b.
-
-ne autorizza per iscritto la conservazione e il trattamento anche oltre la scadenza dei dieci anni.
-
-Sezione 5: Sottosistema d’informazione per l’antropometria
-Art. 10
-
-Scopo
-
-Il sottosistema d’informazione per l’antropometria serve a medici sportivi e specialisti in diagnostica delle prestazioni dell’UFSPO per proporre agli atleti le misure
-terapeutiche necessarie o una consulenza personalizzata nel campo delle scienze
-dello sport, in particolare nell’ambito dell’allenamento e dell’alimentazione.
-Art. 11
-
-Oggetto
+###### Art. 11 Oggetto
 
 Il sottosistema d’informazione per l’antropometria contiene i seguenti dati:
-a.
 
-cognome e nome;
+- a. cognome e nome;
+- b. statura;
+- c. peso;
+- d. età;
+- e. sesso;
+- f. quota di grasso corporeo;
+- g. quota di massa corporea magra;
+- h. densità ossea.
 
-b.
+###### Art. 12 Raccolta dei dati
 
-statura;
+L’UFSPO raccoglie i dati tramite un apparecchio per radiografie appositamente previsto a tale scopo e un software adeguato, con il consenso della persona interessata, se capace di discernimento, oppure con il consenso del suo rappresentante legale, se incapace di discernimento. Il rappresentate legale è previamente informato dell’esame, salvo se la persona interessata capace di discernimento vi si oppone.
 
-c.
+###### Art. 13 Trasmissione dei dati
 
-peso;
+Previo consenso della persona interessata, i dati di cui all’articolo 11 sono trasmessi al sistema d’informazione per i dati medici e al sistema d’informazione per i dati riguardanti la diagnostica delle prestazioni.
 
-d.
+###### Art. 14 Diritto di accesso
 
-età;
+L’accesso è concesso soltanto ai collaboratori delle sezioni medicina dello sport, fisiologia dello sport, fisioterapia dello sport e psicologia dello sport dell’UFSPO, se esso è necessario per l’adempimento dei rispettivi compiti. È fatto salvo l’articolo 4 della LSISpo.
 
-e.
+###### Art. 15 Durata del periodo di conservazione
 
-sesso;
+<sup>1</sup> Dopo la trasmissione secondo l’articolo 13 i dati vengono cancellati nel sistema d’informazione per l’antropometria.
 
-f.
+<sup>2</sup> I dati non trasmessi vengono cancellati dopo un anno dalla loro raccolta.
 
-quota di grasso corporeo;
+# Sezione 6: Comunicazione dei dati e durata del periodo di conservazione dei dati nel sistema d’informazione della SUFSM
 
-g.
+###### Art. 16 Comunicazione dei dati
 
-quota di massa corporea magra;
+Per la durata dei rispettivi cicli di studio, l’UFSPO può concedere agli studenti della SUFSM l’accesso mediante procedura di richiamo alle valutazioni delle loro competenze.
 
-h.
+###### Art. 17 Durata del periodo di conservazione
 
-densità ossea.
+<sup>1</sup> I dati personali e quelli relativi agli indirizzi nonché ai diplomi sono conservati nel sistema d’informazione della SUFSM fino a quando la persona interessata ha compiuto 65 anni.
 
-Art. 12
+<sup>2</sup> Gli altri dati sono conservati nel sistema d’informazione della SUFSM per cinque anni a decorrere dal loro ultimo trattamento.
 
-Raccolta dei dati
+# Sezione 7: Durata del periodo di conservazione dei dati del sistema d’informazione per la valutazione dei corsi
 
-L’UFSPO raccoglie i dati tramite un apparecchio per radiografie appositamente previsto a tale scopo e un software adeguato, con il consenso della persona interessata,
-se capace di discernimento, oppure con il consenso del suo rappresentante legale, se
-incapace di discernimento. Il rappresentate legale è previamente informato dell’esame, salvo se la persona interessata capace di discernimento vi si oppone.
-Art. 13
+###### Art. 18
 
-Trasmissione dei dati
+I dati e quelli relativi agli indirizzi sono conservati nel sistema d’informazione per la valutazione dei corsi per cinque anni a decorrere dal loro ultimo trattamento.
 
-Previo consenso della persona interessata, i dati di cui all’articolo 11 sono trasmessi
-al sistema d’informazione per i dati medici e al sistema d’informazione per i dati
-riguardanti la diagnostica delle prestazioni.
-Art. 14
+# Sezione 8: Diritto d’accesso al sistema d’informazione dell’agenzia nazionale antidoping
 
-Diritto di accesso
+###### Art. 19
 
-L’accesso è concesso soltanto ai collaboratori delle sezioni medicina dello sport,
-fisiologia dello sport, fisioterapia dello sport e psicologia dello sport dell’UFSPO, se
+L’accesso al sistema d’informazione dell’agenzia nazionale antidoping è concesso ai collaboratori dell’agenzia nazionale antidoping dei settori Controlli, Indagini, Scienza, Prevenzione, Diritto, Direzione, Commissione medica, Commissione legale e Servizi centrali, se esso è necessario per l’adempimento dei rispettivi compiti.
 
-4
+# Sezione 9: Banca dati centrale degli indirizzi dell’UFSPO
 
-Sistemi d’informazione della Confederazione nel campo dello sport. O
+###### Art. 20 Scopo
 
-415.11
+La banca dati centrale degli indirizzi serve all’UFSPO come sistema d’informazione ai fini della corrispondenza.
 
-esso è necessario per l’adempimento dei rispettivi compiti. È fatto salvo l’articolo 4
-della LSISpo.
-Art. 15
+###### Art. 21 Oggetto
 
-Durata del periodo di conservazione
+<sup>1</sup>
 
-1 Dopo la trasmissione secondo l’articolo 13 i dati vengono cancellati nel sistema
+La banca dati centrale degli indirizzi contiene gli indirizzi di persone:
 
-d’informazione per l’antropometria.
-2 I dati non trasmessi vengono cancellati dopo un anno dalla loro raccolta.
+- a. che si trovano in un rapporto di diritto amministrativo con l’UFSPO;
+- b. interessate all’attività dell’UFSPO.
 
-Sezione 6:
-Comunicazione dei dati e durata del periodo di conservazione dei dati
-nel sistema d’informazione della SUFSM
-Art. 16
+<sup>2</sup>
 
-Comunicazione dei dati
+Sono raccolti i seguenti dati personali:
 
-Per la durata dei rispettivi cicli di studio, l’UFSPO può concedere agli studenti della
-SUFSM l’accesso mediante procedura di richiamo alle valutazioni delle loro competenze.
-Art. 17
+- a. cognome e nome;
+- b. funzione, titolo accademico e istituzione;
+- c. indirizzo privato o professionale;
+- d. numeri di telefono;
+- e. indirizzi per la comunicazione elettronica;
+- f. lingua per la corrispondenza;
+- g. rimandi a documenti redatti e inviati.
 
-Durata del periodo di conservazione
+###### Art. 22[^4]
 
-1 I dati personali e quelli relativi agli indirizzi nonché ai diplomi sono conservati nel
-
-sistema d’informazione della SUFSM fino a quando la persona interessata ha compiuto 65 anni.
-2 Gli altri dati sono conservati nel sistema d’informazione della SUFSM per cinque
-
-anni a decorrere dal loro ultimo trattamento.
-
-Sezione 7:
-Durata del periodo di conservazione dei dati del sistema
-d’informazione per la valutazione dei corsi
-Art. 18
-I dati e quelli relativi agli indirizzi sono conservati nel sistema d’informazione per la
-valutazione dei corsi per cinque anni a decorrere dal loro ultimo trattamento.
-
-Sezione 8:
-Diritto d’accesso al sistema d’informazione dell’agenzia nazionale
-antidoping
-Art. 19
-L’accesso al sistema d’informazione dell’agenzia nazionale antidoping è concesso ai
-collaboratori dell’agenzia nazionale antidoping dei settori Controlli, Indagini, Scien5
-
-415.11
-
-Sport e attività fisica
-
-za, Prevenzione, Diritto, Direzione, Commissione medica, Commissione legale e
-Servizi centrali, se esso è necessario per l’adempimento dei rispettivi compiti.
-
-Sezione 9: Banca dati centrale degli indirizzi dell’UFSPO
-Art. 20
-
-Scopo
-
-La banca dati centrale degli indirizzi serve all’UFSPO come sistema d’informazione
-ai fini della corrispondenza.
-Art. 21
-
-Oggetto
-
-1 La banca dati centrale degli indirizzi contiene gli indirizzi di persone:
-
-a.
-
-che si trovano in un rapporto di diritto amministrativo con l’UFSPO;
-
-b.
-
-interessate all’attività dell’UFSPO.
-
-2 Sono raccolti i seguenti dati personali:
-
-a.
-
-cognome e nome;
-
-b.
-
-funzione, titolo accademico e istituzione;
-
-c.
-
-indirizzo privato o professionale;
-
-d.
-
-numeri di telefono;
-
-e.
-
-indirizzi per la comunicazione elettronica;
-
-f.
-
-lingua per la corrispondenza;
-
-g.
-
-rimandi a documenti redatti e inviati.
-
-Art. 22
-
-Scambio automatico con altri sistemi d’informazione
-
-1 Ai fini dell’invio della corrispondenza e dell’aggiornamento degli indirizzi, la
-
-banca dati centrale degli indirizzi è collegata agli altri sistemi d’informazione che
-rientrano nel campo d’applicazione della presente ordinanza.
-2 Ai fini della fatturazione, essa può essere collegata al sistema d’informazione
-
-finanziaria usato dall’UFSPO.
-Art. 23
-
-Durata del periodo di conservazione
+###### Art. 23 Durata del periodo di conservazione
 
 I dati personali e quelli relativi agli indirizzi sono conservati nella banca dati centrale degli indirizzi per cinque anni a decorrere dall’ultimo trattamento.
 
-6
+# Sezione 10: Sistemi d’informazione per edifici e impianti
 
-Sistemi d’informazione della Confederazione nel campo dello sport. O
+###### Art. 24 Scopo
 
-415.11
+<sup>1</sup> L’UFSPO gestisce un sistema d’informazione per gli edifici e gli impianti a Macolin, Bienne e Ipsach nonché un sistema d’informazione per gli edifici e gli impianti a Tenero.
 
-Sezione 10: Sistemi d’informazione per edifici e impianti
-Art. 24
+<sup>2</sup>
 
-Scopo
+I sistemi d’informazione per gli edifici e gli impianti servono all’UFSPO per:
 
-1 L’UFSPO gestisce un sistema d’informazione per gli edifici e gli impianti a Maco-
+- a. mantenere la sicurezza delle informazioni e dei servizi;
+- b. prenotare e amministrare gli edifici e gli impianti;
+- c. rilevare le spese delle utenze;
+- d. amministrare l’orario di lavoro dei collaboratori;
+- e. controllare gli accessi nell’interesse della sicurezza;
+- f. informare gli utilizzatori degli impianti.
 
-lin, Bienne e Ipsach nonché un sistema d’informazione per gli edifici e gli impianti a
-Tenero.
-2 I sistemi d’informazione per gli edifici e gli impianti servono all’UFSPO per:
+###### Art. 25 Oggetto
 
-a.
+I sistemi d’informazione per gli edifici e gli impianti contengono tutti i dati personali e le informazioni necessari per l’esercizio e la sicurezza degli impianti, in particolare:
 
-mantenere la sicurezza delle informazioni e dei servizi;
+- a. le generalità delle persone che prenotano o utilizzano edifici e impianti;
+- b. l’abbinamento tra persona e numero di documento e di chiave;
+- c. la prenotazione e l’utilizzazione di edifici e impianti;
+- d. i dati relativi all’autorizzazione di utilizzare edifici e impianti per una durata limitata o illimitata;
+- e. i dati relativi ai movimenti effettivi di persone in entrata o in uscita inerenti agli edifici e agli impianti;
+- f. i dati relativi alle prestazioni fruite presso i punti vendita automatici.
 
-b.
+###### Art. 26 Comunicazione dei dati
 
-prenotare e amministrare gli edifici e gli impianti;
+Informazioni relative alla prenotazione e all’utilizzazione di edifici e impianti possono essere pubblicate, nel perimetro dell’UFSPO, su pannelli elettronici accessibili al pubblico.
 
-c.
+###### Art. 27[^5]
 
-rilevare le spese delle utenze;
+###### Art. 28 Durata del periodo di conservazione
 
-d.
+I dati di cui all’articolo 25 sono conservati nei sistemi d’informazione per gli edifici e gli impianti per cinque anni a decorrere dalla loro raccolta.
 
-amministrare l’orario di lavoro dei collaboratori;
+# Sezione 11: Sistema d’informazione per i media elettronici
 
-e.
+###### Art. 29 Scopo
 
-controllare gli accessi nell’interesse della sicurezza;
+Il sistema d’informazione per i media elettronici viene utilizzato per documentare l’evoluzione nel campo dello sport e per produrre media didattici per l’insegnamento e l’apprendimento.
 
-f.
+###### Art. 30 Oggetto
 
-informare gli utilizzatori degli impianti.
+<sup>1</sup>
 
-Art. 25
+Il sistema d’informazione per i media elettronici contiene i seguenti dati:
 
-Oggetto
+- a. dati fotografici;
+- b. dati video;
+- c. dati sonori;
+- d. media didattici per l’insegnamento e l’apprendimento.
 
-I sistemi d’informazione per gli edifici e gli impianti contengono tutti i dati personali
-e le informazioni necessari per l’esercizio e la sicurezza degli impianti, in particolare:
-a.
+<sup>2</sup>
 
-le generalità delle persone che prenotano o utilizzano edifici e impianti;
+Ai fini dell’archiviazione in un sistema di cartelle strutturato, i dati possono essere corredati con i seguenti metadati:
 
-b.
+- a. luogo della ripresa;
+- b. data della ripresa;
+- c. descrizione;
+- d. nome della persona;
+- e. parola chiave;
+- f. nota sull’eventuale consenso alla pubblicazione.
 
-l’abbinamento tra persona e numero di documento e di chiave;
+###### Art. 31 Durata del periodo di conservazione
 
-c.
+<sup>1</sup> I dati di cui all’articolo 30 sono conservati fino a quando sono necessari per un uso conforme alle disposizioni.
 
-la prenotazione e l’utilizzazione di edifici e impianti;
+<sup>2</sup> Nella misura in cui dallo scopo dell’utilizzazione non si evinca una durata del periodo di conservazione certa, la persona interessata può chiedere la cancellazione di dati elettronici dopo dieci anni a decorrere dalla loro raccolta.
 
-d.
+# Sezione 12: Partecipazione alle spese
 
-i dati relativi all’autorizzazione di utilizzare edifici e impianti per una durata
-limitata o illimitata;
+###### Art. 32
 
-e.
+<sup>1</sup> Le autorità e le organizzazioni alle quali vengono resi accessibili dati del sistema nazionale d’informazione per lo sport mediante procedura di richiamo sono tenute al pagamento di un emolumento forfettario di 4000 franchi all’anno.
 
-i dati relativi ai movimenti effettivi di persone in entrata o in uscita inerenti
-agli edifici e agli impianti;
+<sup>2</sup>
 
-f.
+Oltre all’emolumento forfettario:
 
-i dati relativi alle prestazioni fruite presso i punti vendita automatici.
+- a. i Cantoni e il Principato del Liechtenstein versano 1 franco per ogni corso G+S o campo G+S svolto sotto il loro controllo;
+- b. i Cantoni, il Principato del Liechtenstein e le organizzazioni private versano 1 franco per ogni offerta di formazione dei quadri nell’ambito del programma G+S e di ESA svolta sotto il loro controllo.
 
-Art. 26
+<sup>3</sup> Non sono riscossi emolumenti da federazioni sportive e associazioni giovanili sostenute ai sensi della legge federale del 17 giugno 2011[^6] sulla promozione dello sport.
 
-Comunicazione dei dati
+<sup>4</sup> Le autorità e le organizzazioni a cui vengono resi accessibili dati del sistema nazionale d’informazione per lo sport tramite procedura di richiamo assumono le spese per l’acquisto e l’esercizio delle infrastrutture informatiche (apparecchiature, reti e programmi) necessarie all’uso del sistema d’informazione.
 
-Informazioni relative alla prenotazione e all’utilizzazione di edifici e impianti possono essere pubblicate, nel perimetro dell’UFSPO, su pannelli elettronici accessibili
-al pubblico.
-Art. 27
+# Sezione 13: Disposizioni finali
 
-Scambio automatico con altri sistemi d’informazione
+###### Art. 33 Abrogazione di un altro atto normativo
 
-Ai fini della fatturazione, i sistemi d’informazione per gli edifici e gli impianti possono essere collegati al sistema d’informazione finanziaria usato dall’UFSPO, ove
-ciò sia necessario per l’automatizzazione della fatturazione.
+L’ordinanza del 5 settembre 2012[^7] sui sistemi d’informazione della Confederazione nel campo dello sport è abrogata.
 
-7
-
-415.11
-Art. 28
-
-Sport e attività fisica
-
-Durata del periodo di conservazione
-
-I dati di cui all’articolo 25 sono conservati nei sistemi d’informazione per gli edifici
-e gli impianti per cinque anni a decorrere dalla loro raccolta.
-
-Sezione 11: Sistema d’informazione per i media elettronici
-Art. 29
-
-Scopo
-
-Il sistema d’informazione per i media elettronici viene utilizzato per documentare
-l’evoluzione nel campo dello sport e per produrre media didattici per l’insegnamento
-e l’apprendimento.
-Art. 30
-
-Oggetto
-
-1 Il sistema d’informazione per i media elettronici contiene i seguenti dati:
-
-a.
-
-dati fotografici;
-
-b.
-
-dati video;
-
-c.
-
-dati sonori;
-
-d.
-
-media didattici per l’insegnamento e l’apprendimento.
-
-2 Ai fini dell’archiviazione in un sistema di cartelle strutturato, i dati possono essere
-
-corredati con i seguenti metadati:
-a.
-
-luogo della ripresa;
-
-b.
-
-data della ripresa;
-
-c.
-
-descrizione;
-
-d.
-
-nome della persona;
-
-e.
-
-parola chiave;
-
-f.
-
-nota sull’eventuale consenso alla pubblicazione.
-
-Art. 31
-
-Durata del periodo di conservazione
-
-1 I dati di cui all’articolo 30 sono conservati fino a quando sono necessari per un uso
-
-conforme alle disposizioni.
-2 Nella misura in cui dallo scopo dell’utilizzazione non si evinca una durata del
-
-periodo di conservazione certa, la persona interessata può chiedere la cancellazione
-di dati elettronici dopo dieci anni a decorrere dalla loro raccolta.
-
-8
-
-Sistemi d’informazione della Confederazione nel campo dello sport. O
-
-415.11
-
-Sezione 12: Partecipazione alle spese
-Art. 32
-1 Le autorità e le organizzazioni alle quali vengono resi accessibili dati del sistema
-
-nazionale d’informazione per lo sport mediante procedura di richiamo sono tenute al
-pagamento di un emolumento forfettario di 4000 franchi all’anno.
-2 Oltre all’emolumento forfettario:
-
-a.
-
-i Cantoni e il Principato del Liechtenstein versano 1 franco per ogni corso
-G+S o campo G+S svolto sotto il loro controllo;
-
-b.
-
-i Cantoni, il Principato del Liechtenstein e le organizzazioni private versano
-1 franco per ogni offerta di formazione dei quadri nell’ambito del programma G+S e di ESA svolta sotto il loro controllo.
-
-3 Non sono riscossi emolumenti da federazioni sportive e associazioni giovanili
-
-sostenute ai sensi della legge federale del 17 giugno 20113 sulla promozione dello
-sport.
-4 Le autorità e le organizzazioni a cui vengono resi accessibili dati del sistema nazionale d’informazione per lo sport tramite procedura di richiamo assumono le spese
-per l’acquisto e l’esercizio delle infrastrutture informatiche (apparecchiature, reti e
-programmi) necessarie all’uso del sistema d’informazione.
-
-Sezione 13: Disposizioni finali
-Art. 33
-
-Abrogazione di un altro atto normativo
-
-L’ordinanza del 5 settembre 20124 sui sistemi d’informazione della Confederazione
-nel campo dello sport è abrogata.
-Art. 34
-
-Entrata in vigore
+###### Art. 34 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° novembre 2016.
 
-3
-4
-
-RS 415.0
-[RU 2012 4645]
-
-9
-
-415.11
-
-10
-
-Sport e attività fisica
+[^1]: RS 172.010
+[^2]: RS 415.1
+[^3]: Introdotto dal n. I dell’O del 3 apr. 2020, in vigore dal 1° lug. 2020 (RU 2020 1545).
+[^4]: Abrogato dal n. I dell’O del 3 apr. 2020, con effetto dal 1° lug. 2020 (RU 2020 1545).
+[^5]: Abrogato dal n. I dell’O del 3 apr. 2020, con effetto dal 1° lug. 2020 (RU 2020 1545).
+[^6]: RS 415.0
+[^7]: [RU 2012 4645]
