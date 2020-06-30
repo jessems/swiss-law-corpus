@@ -1,27 +1,27 @@
 ---
 jurisdiction: "LU"
 number: "994"
-title: "Verordnung über die Verwendung der Lotteriegelder"
+title: "Verordnung über die Verwendung der Reingewinne von Lotterien, Sportwetten und Geschicklichkeitsspielen"
 lang: "de"
-version: "2014-07-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/994/versions/2720/show_as_json"
+version: "2020-07-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/994/versions/3587/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11613"
 format: "lexwork"
 ---
 
 994
 
-Verordnung<br>über die Verwendung der Lotteriegelder
+Verordnung<br>über die Verwendung der Reingewinne von Lotterien, Sportwetten und Geschicklichkeitsspielen \*
 
 (Lotteriegelderverordnung)
 
-vom 28.11.2006 (Stand 01.07.2014)
+vom 28.11.2006 (Stand 01.07.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 8b Absatz 6 des Lotteriegesetzes vom 12. Mai 1986[^1],
+gestützt auf § 7 des Einführungsgesetzes zum Bundesgesetz über Geldspiele (EGBGS) vom 2. Dezember 2019[^1],
 
-auf Antrag des Justiz- und Sicherheitsdepartementes,
+auf Antrag des Justiz- und Sicherheitsdepartementes, \*
 
 beschliesst:
 
@@ -64,7 +64,7 @@ beschliesst:
 
 ###### § 7 \* …
 
-## 1.3 Beiträge für Projekte der ausserschulischen Jugendförderung und der Elternbildung
+## 1.3 Beiträge für Belange der ausserschulischen Kinder- und Jugendförderung und der Elternbildung \*
 
 ###### § 8 Grundsatz
 
@@ -143,6 +143,12 @@ beschliesst:
 
 <sup>1</sup> Es können Beiträge geleistet werden für nicht rein kommerzielle Auftritte des Kantons oder seiner Regionen an Veranstaltungen, welche bezwecken, die Eigenheiten des Kantons, insbesondere dessen Kultur, in der Öffentlichkeit bekannt zu machen und das Interesse daran zu fördern (z.B. Auftritte als Gastkanton an Messen und Veranstaltungen).
 
+<sup>2</sup> Diese Beiträge sind nur zulässig, wenn: \*
+
+- a. damit ausschliesslich gemeinnützigen Zwecken dienende Ausgabenposten solcher Auftritte unterstützt werden,
+- b. die Veranstaltung öffentlich ist,
+- c. vom Anlass eine breite Publikumswirkung im Einzugsgebiet der Landeslotterie ausgeht.
+
 # 2 Verfahren
 
 ###### § 17 Beitragsgesuche
@@ -187,6 +193,16 @@ beschliesst:
 
 <sup>3</sup> Vorbehalten bleiben die Vorschriften über die Finanzkontrolle.
 
+###### § 22a \* Information der Öffentlichkeit
+
+<sup>1</sup> Die für die Verteilung der Beiträge zuständigen Behörden veröffentlichen jährlich einen Bericht mit folgenden Angaben:
+
+- a. den Namen der aus den Fonds Begünstigten,
+- b. der Art der unterstützten Projekte,
+- c. der Rechnung der Fonds.
+
+<sup>2</sup> Die Gewährung eines Beitrages kann mit der Auflage verbunden werden, die Öffentlichkeit in angemessener Weise über die Unterstützung aus dem Fonds zu informieren.
+
 ###### § 23 Rückforderung von Beiträgen
 
 <sup>1</sup> Die Rückforderung von Beiträgen richtet sich nach den Bestimmungen des Staatsbeitragsgesetzes vom 17. September 1996[^3].
@@ -208,15 +224,20 @@ G 2006 365
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 28.11.2006 | 01.01.2007 | Erstfassung | G 2006 365 |
+| Erlasstitel | 19.05.2020 | 01.07.2020 | geändert | G 2020-040 |
+| Ingress | 19.05.2020 | 01.07.2020 | geändert | G 2020-040 |
 | Titel 1.2 | 03.06.2014 | 01.07.2014 | aufgehoben | G 2014 273 |
 | § 3 | 03.06.2014 | 01.07.2014 | aufgehoben | G 2014 273 |
 | § 4 | 03.06.2014 | 01.07.2014 | aufgehoben | G 2014 273 |
 | § 5 | 03.06.2014 | 01.07.2014 | aufgehoben | G 2014 273 |
 | § 6 | 03.06.2014 | 01.07.2014 | aufgehoben | G 2014 273 |
 | § 7 | 03.06.2014 | 01.07.2014 | aufgehoben | G 2014 273 |
+| Titel 1.3 | 19.05.2020 | 01.07.2020 | geändert | G 2020-040 |
 | § 13 Abs. 1, b. | 03.07.2012 | 01.08.2012 | geändert | G 2012 184 |
 | Titel 1.9 | 03.07.2012 | 01.08.2012 | eingefügt | G 2012 184 |
 | § 16a | 03.07.2012 | 01.08.2012 | eingefügt | G 2012 184 |
+| § 16a Abs. 2 | 19.05.2020 | 01.07.2020 | eingefügt | G 2020-040 |
+| § 22a | 19.05.2020 | 01.07.2020 | eingefügt | G 2020-040 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -232,6 +253,11 @@ G 2006 365
 | 03.06.2014 | 01.07.2014 | § 5 | aufgehoben | G 2014 273 |
 | 03.06.2014 | 01.07.2014 | § 6 | aufgehoben | G 2014 273 |
 | 03.06.2014 | 01.07.2014 | § 7 | aufgehoben | G 2014 273 |
+| 19.05.2020 | 01.07.2020 | Erlasstitel | geändert | G 2020-040 |
+| 19.05.2020 | 01.07.2020 | Ingress | geändert | G 2020-040 |
+| 19.05.2020 | 01.07.2020 | Titel 1.3 | geändert | G 2020-040 |
+| 19.05.2020 | 01.07.2020 | § 16a Abs. 2 | eingefügt | G 2020-040 |
+| 19.05.2020 | 01.07.2020 | § 22a | eingefügt | G 2020-040 |
 
 [^1]: SRL Nr. 991
 [^2]: SRL Nr. 916
