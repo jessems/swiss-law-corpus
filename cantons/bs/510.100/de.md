@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "510.100"
 title: "Gesetz betreffend die Kantonspolizei des Kantons Basel-Stadt"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/185932/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/188893/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3434"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Gesetz betreffend die Kantonspolizei des Kantons Basel-Stadt
 (Polizeigesetz, PolG )
 1)
 
-Vom 13. November 1996 (Stand 1. Januar 2020)
+Vom 13. November 1996 (Stand 1. Juli 2020)
 Der Grosse Rat des Kantons Basel-Stadt,
 auf Antrag seiner Kommission,
 beschliesst:
@@ -906,23 +906,22 @@ Einsätze zur Wiederherstellung oder Aufrechterhaltung der öffentlichen Sicherh
 die Kantonspolizei an der Durchsetzung vollstreckbarer Anordnungen hindern.
 1
 
-§ 42a 47)
+Sie kann Anwerbende von einzelnen Orten oder generell wegweisen, wenn Anzeichen dafür bestehen, dass bei der Anwerbung widerrechtliche, namentlich täuschende oder unlautere Methoden angewendet, oder Passantinnen und Passanten in unzumutbarer Weise belästigt werden. 47)
+2
+
+§ 42a 48)
 
 Befristeter Platzverweis
 
 Die Kantonspolizei kann eine Person von einem bestimmten öffentlichen Ort für höchstens 72 Stunden wegweisen, wenn diese Person
 1.
 Dritte gefährdet oder Dritten mit einer ernsthaften Gefährdung droht;
-2.
-durch ihr Verhalten die unmittelbare Gefahr einer gewalttätigen Auseinandersetzung schafft.
 1
 
-2
-
-Die betroffene Person kann formlos innert 10 Tagen den Erlass einer Verfügung verlangen.
-
 47)
+48)
 
+Eingefügt am 13. Februar 2019, in Kraft seit 1. Juli 2020 (KB 16.02.2019)
 § 42a beigefügt durch GRB vom 15. 10. 2008 (wirksam seit 1. 4. 2009; Ratschlag Nr. 08.0568.01, Kommissionsbericht Nr. 08.0568.02).
 
 11
@@ -930,8 +929,14 @@ Die betroffene Person kann formlos innert 10 Tagen den Erlass einer Verfügung v
 510.100
 
 Polizeigesetz
+
+2.
+2
 3
 
+durch ihr Verhalten die unmittelbare Gefahr einer gewalttätigen Auseinandersetzung schafft.
+
+Die betroffene Person kann formlos innert 10 Tagen den Erlass einer Verfügung verlangen.
 In schwerwiegenden Fällen, namentlich wenn eine Person
 1.
 Dritte in ihrer körperlichen Integrität verletzt;
@@ -978,11 +983,11 @@ Notsuche vermisster Personen
 
 Die Kantonspolizei ist im Rahmen der Suche und Rettung vermisster Personen gemäss Art. 3a des
 Bundesgesetzes betreffend die Überwachung des Post- und Fernmeldeverkehrs (BÜPF) befugt, ausserhalb eines Strafverfahrens die Überwachung des Fernmeldeverkehrs (Teilnehmeridentifikation und
-Verkehrsdaten) anzuordnen. 48)
+Verkehrsdaten) anzuordnen. 49)
 2
-Die Kantonspolizei legt die interne Zuständigkeit fest. 49)
+Die Kantonspolizei legt die interne Zuständigkeit fest. 50)
 3
-Die Anordnung der Notsuche ist nachträglich durch das Zwangsmassnahmengericht zu genehmigen. 50)
+Die Anordnung der Notsuche ist nachträglich durch das Zwangsmassnahmengericht zu genehmigen. 51)
 1
 
 § 44
@@ -1005,14 +1010,10 @@ dritten Person erforderlich erscheint;
 2.
 Gründe für ein polizeiliches Festhalten nach diesem oder einem anderen Gesetz gegeben
 sind;
-3.
-begründeter Verdacht besteht, dass sie Sachen in Gewahrsam hat, die von Gesetzes wegen sichergestellt werden dürfen;
-4.
-dies zur Identitätsfeststellung notwendig ist;
 
-48)
 49)
 50)
+51)
 
 § 43a Abs. 1 eingefügt durch GRB vom 11. 11. 2009 (wirksam seit 1. 5. 2010; Ratschlag Nr. 09.0907.01).
 § 43a Abs. 2 eingefügt durch GRB vom 11. 11. 2009 (wirksam seit 1. 5. 2010; Ratschlag Nr. 09.0907.01).
@@ -1025,8 +1026,12 @@ dies zur Identitätsfeststellung notwendig ist;
 
 Polizeigesetz
 
+3.
+4.
 5.
 
+begründeter Verdacht besteht, dass sie Sachen in Gewahrsam hat, die von Gesetzes wegen sichergestellt werden dürfen;
+dies zur Identitätsfeststellung notwendig ist;
 sie sich erkennbar in einem die freie Willensbetätigung aus- schliessenden Zustand befindet
 und die Durchsuchung zu ihrem Schutz erforderlich ist.
 
@@ -1095,18 +1100,18 @@ Umstände es zulassen.
 Ein Warnschuss darf nur abgegeben werden, sofern die Umstände die Wirkung eines Warnrufes vereiteln.
 2
 
+13
+
+510.100
+
+Polizeigesetz
+
 § 49
 
 Hilfeleistung
 
 Wird unmittelbarer Zwang angewendet, ist Verletzten, soweit es nötig ist und die Umstände es zulassen, unverzüglich Beistand zu leisten und ärztliche Hilfe zu verschaffen.
 1
-
-13
-
-510.100
-
-Polizeigesetz
 
 § 50
 1
@@ -1181,7 +1186,7 @@ Die Sachen werden gekennzeichnet und in amtliche Verwahrung genommen.
 
 Verwertung, Vernichtung
 
-Eine sichergestellte Sache darf – unter Vorbehalt der Bestimmungen der Strafprozessordnung 51) –
+Eine sichergestellte Sache darf – unter Vorbehalt der Bestimmungen der Strafprozessordnung 52) –
 verwertet werden, wenn
 1.
 sie von der berechtigten Person trotz Aufforderung nicht innert drei Monaten abgeholt wird.
@@ -1190,14 +1195,9 @@ Die Verwertungsfolge ist in der Abholungsaufforderung anzudrohen;
 niemand Anspruch auf die Sache erhebt;
 3.
 die Sache schneller Wertverminderung ausgesetzt ist;
-4.
-ihre Verwahrung, Pflege oder Erhaltung mit unverhältnismässig hohen Kosten oder Schwierigkeiten verbunden ist.
 1
 
-Sachen können vernichtet werden, wenn die Voraussetzungen der Verwertung vorliegen und die Aufwendungen für die Aufbewahrung und Verwertung den erzielbaren Erlös offensichtlich übersteigen.
-2
-
-51)
+52)
 
 § 54 Abs. 1: Diese Ordnung ist aufgehoben. Massgebend sind jetzt die StPO vom 5. 10. 2007 (SR 312.0) und das EG StPO vom 13. 10. 2010
 (SG 257.100).
@@ -1207,9 +1207,15 @@ Sachen können vernichtet werden, wenn die Voraussetzungen der Verwertung vorlie
 510.100
 
 Polizeigesetz
-3
 
+4.
+
+ihre Verwahrung, Pflege oder Erhaltung mit unverhältnismässig hohen Kosten oder Schwierigkeiten verbunden ist.
+
+Sachen können vernichtet werden, wenn die Voraussetzungen der Verwertung vorliegen und die Aufwendungen für die Aufbewahrung und Verwertung den erzielbaren Erlös offensichtlich übersteigen.
+3
 Für gefährliche Gegenstände finden die Bestimmungen des Waffengesetzes Anwendung.
+2
 
 § 55
 
@@ -1266,6 +1272,12 @@ werden.
 Sie vernichtet, unter Vorbehalt von § 59, die Aufnahmen sobald feststeht, dass diese zur Strafverfol gung nicht mehr benötigt werden.
 1
 
+15
+
+510.100
+
+Polizeigesetz
+
 § 59
 
 Bild- und Tonaufnahmen zu Dokumentations- und Schulungszwecken
@@ -1274,12 +1286,6 @@ Die Kantonspolizei kann Bild- und Tonaufnahmen zu Dokumentations- und Schulungsz
 2
 Eine personenbezogene Auswertung, Registrierung oder Aufbewahrung ist nicht gestattet.
 1
-
-15
-
-510.100
-
-Polizeigesetz
 
 B. Polizeiliche Berichte zur Person
 § 60
@@ -1348,6 +1354,12 @@ die Voraussetzungen zur Bewilligungserteilung erfüllt.
 Die Bewilligung setzt den Nachweis einer Haftpflichtversicherung voraus. Der Regierungsrat bestimmt deren Mindestanforderungen.
 1
 
+16
+
+510.100
+
+Polizeigesetz
+
 § 64
 
 Zusammenarbeit mit der Kantonspolizei
@@ -1360,15 +1372,11 @@ alles zu unterlassen, was die Erfüllung der Aufgaben der Kantonspolizei beeintr
 könnte.
 1
 
-16
-
-510.100
-
-Polizeigesetz
-
 Die Kantonspolizei kann Privaten untersagen, ihre Tätigkeit weiterzuführen, wenn die öffentliche Sicherheit und Ordnung dies erfordern.
 3
 Bewilligungsinhaberinnen und -inhaber haben alles zu unterlassen, was zu Verwechslungen mit Polizeiorganen führen könnte.
+4
+Zuwiderhandelnde werden mit Busse bestraft. 53)
 2
 
 § 65
@@ -1400,6 +1408,41 @@ beträchtlicher Sachschaden entstehen; oder
 umfangreiche verkehrspolizeiliche Massnahmen erforderlich sein könnten.
 1
 
+3
+
+Die Polizei kann nicht bewilligte Veranstaltungen jederzeit aufheben. 54)
+
+53)
+54)
+
+Eingefügt am 13. Februar 2019, in Kraft seit 1. Juli 2020 (KB 16.02.2019)
+Eingefügt am 13. Februar 2019, in Kraft seit 1. Juli 2020 (KB 16.02.2019)
+
+17
+
+510.100
+
+Polizeigesetz
+
+§ 66a 55)
+
+Bewilligung für Feuerwerk und Schiessen
+
+Das Abbrennen von pyrotechnischen Gegenständen, namentlich Feuerwerks-, oder Knallkörper, und
+das Schiessen mit Waffen im Sinne der eidgenössischen Waffengesetzgebung in bewohntem, öffentlichem oder bewohntem, allgemein zugänglichem Gebiet oder an Orten, wo Menschen, Tiere oder Sachen unmittelbar gefährdet sind, bedürfen einer Bewilligung der Kantonspolizei.
+2
+Wer ohne die erforderliche Bewilligung pyrotechnische Gegenstände abbrennt oder mit Waffen im
+Sinne der eidgenössischen Waffengesetzgebung schiesst, wird mit Busse bestraft. Die pyrotechnischen
+Gegenstände und Waffen können sichergestellt und eingezogen werden.
+1
+
+§ 66b 56)
+
+Bewilligung für Lautsprecher
+
+Der Betrieb von Lautsprecheranlagen oder in elektronischen Geräten verbauten Lautsprechern im öffentlichen Raum an Ruhetagen und von 22.00 bis 07.00 Uhr bedarf einer Bewilligung der Kantonspolizei.
+1
+
 § 67
 
 Private Alarmanlagen
@@ -1416,6 +1459,14 @@ bei welchen Risiken eine technisch ausgelöste direkte Alarmierung der Kantonspo
 die Massnahmen bei einer Häufung von Fehlalarmen;
 4.
 die Gebühren.
+1
+
+§ 67a 57)
+
+Schliessung von Prostitutionssalons
+
+Die Kantonspolizei kann nach vorgängiger Androhung die Schliessung eines Prostitutionssalons anordnen, wenn durch dessen Betrieb Anwohnerinnen und Anwohner in unzumutbarer Weise belästigt
+werden. Bei der Interessenabwägung kommt dem Standort des Salons besondere Bedeutung zu.
 1
 
 § 68
@@ -1446,7 +1497,15 @@ Ausgenommen sind die Haftung und die Leistung einer Genugtuung für rechtmässig
 gegen Störerinnen und Störer.
 1
 
-17
+55)
+56)
+57)
+
+Eingefügt am 13. Februar 2019, in Kraft seit 1. Juli 2020 (KB 16.02.2019)
+Eingefügt am 13. Februar 2019, in Kraft seit 1. Juli 2020 (KB 16.02.2019)
+Eingefügt am 13. Februar 2019, in Kraft seit 1. Juli 2020 (KB 16.02.2019)
+
+18
 
 510.100
 
@@ -1480,7 +1539,7 @@ IX. Übergangs- und Schlussbestimmungen
 Ausführungsbestimmungen
 
 Der Regierungsrat erlässt die notwendigen Ausführungsbestimmungen.
-Die Kantonspolizei erlässt aufgrund dieses Gesetzes und der Strafprozessordnung 52) die notwendigen
+Die Kantonspolizei erlässt aufgrund dieses Gesetzes und der Strafprozessordnung 58) die notwendigen
 Dienstvorschriften.
 1
 2
@@ -1504,14 +1563,14 @@ Wer eine Tätigkeit nach § 62 ausübt, hat innert einem Jahr nach Inkrafttreten
 Inkrafttreten
 
 Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum und wird vom Regierungsrat nach
-Eintritt der Rechtskraft wirksam erklärt. 53)
+Eintritt der Rechtskraft wirksam erklärt. 59)
 1
 
-52)
-53)
+58)
+59)
 
 § 72 Abs. 2: Diese Ordnung ist aufgehoben. Massgebend sind jetzt die StPO vom 5. 10. 2007 (SR 312.0) und das EG StPO vom 13. 10. 2010
 (SG 257.100).
 §§ 1–32, 34–37 und 38–75 wirksam seit 1. 7 1997, § 33 wirksam seit 1. 7. 1999.
 
-18
+19
