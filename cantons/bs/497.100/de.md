@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "497.100"
 title: "Gesetz über den Denkmalschutz"
 lang: "de"
-version: "2014-01-26"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/497.100/versions/4658/show_as_json"
+version: "2020-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/497.100/versions/4916/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3187"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz über den Denkmalschutz
 
-Vom 20. März 1980 (Stand 26. Januar 2014)
+Vom 20. März 1980 (Stand 1. Juli 2020)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -306,6 +306,14 @@ erlässt folgendes Gesetz:
 
 <sup>1</sup> Der Regierungsrat kann die Gemeinden zur Leistung von angemessenen Beiträgen an die Kosten verpflichten, die für die Denkmalpflege im Gemeindegebiet aufgewendet werden.
 
+# VI<sup>bis</sup>. Strafbestimmungen \*
+
+###### § 31a \* Strafbestimmungen
+
+<sup>1</sup> Wer den Vorschriften dieses Gesetzes und seiner Ausführungsbestimmungen zuwiderhandelt, wird mit Busse bestraft.
+
+<sup>2</sup> Vorsätzliche Übertretungen werden mit Busse bis zu Fr. 40'000 bestraft, fahrlässige Übertretungen mit Busse bis zu Fr. 10'000. Die urteilende Behörde ist nicht an diesen Betrag gebunden, wenn die Täterin oder der Täter aus Gewinnsucht handelt.
+
 # VII. Schlussbestimmungen
 
 ###### § 32 Übergangsbestimmung
@@ -360,6 +368,8 @@ KB 22.03.1980
 | 14.11.2012 | 01.01.2013 | § 24b | eingefügt | - |
 | 14.11.2012 | 01.01.2013 | § 30 | totalrevidiert | - |
 | 11.12.2013 | 26.01.2014 | § 11 Abs. 3 | geändert | - |
+| 13.02.2019 | 01.07.2020 | Titel VI<sup>bis</sup>. | eingefügt | KB 16.02.2019 |
+| 13.02.2019 | 01.07.2020 | § 31a | eingefügt | KB 16.02.2019 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -386,6 +396,8 @@ KB 22.03.1980
 | § 26 | 17.11.1999 | 01.01.2001 | totalrevidiert | - |
 | § 27 Abs. 2 | 07.06.2000 | 01.07.2001 | geändert | - |
 | § 30 | 14.11.2012 | 01.01.2013 | totalrevidiert | - |
+| Titel VI<sup>bis</sup>. | 13.02.2019 | 01.07.2020 | eingefügt | KB 16.02.2019 |
+| § 31a | 13.02.2019 | 01.07.2020 | eingefügt | KB 16.02.2019 |
 
 [^1]: § 18 Abs. 3: Jetzt: Bau- und Gastgewerbeinspektorat.
 [^2]: § 18 Abs. 3: Jetzt: Bau- und Gastgewerbeinspektorat.
