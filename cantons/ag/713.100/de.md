@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "713.100"
 title: "Gesetz über Raumentwicklung und Bauwesen"
 lang: "de"
-version: "2017-05-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/713.100/versions/2385/show_as_json"
+version: "2020-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/713.100/versions/2851/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/471"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über Raumentwicklung und Bauwesen[^1] \*
 
 (Baugesetz, BauG)
 
-Vom 19.01.1993 (Stand 01.05.2017)
+Vom 19.01.1993 (Stand 01.07.2020)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -1481,6 +1481,8 @@ beschliesst:
 
 <sup>2</sup> In Enteignungsverfahren, in denen Entschädigungen zugesprochen werden, sind die Kosten des Verfahrens in der Regel vom entschädigungspflichtigen Gemeinwesen zu tragen.
 
+<sup>3</sup> Die kantonalen Verwaltungsbehörden, das Spezialverwaltungsgericht und das Verwaltungsgericht haben in Enteignungsverfahren und in Verfahren betreffend die Mehrwertabgabe das Recht zur Einsicht in die Daten des Grundbuchs samt den Belegen, soweit sie die Daten zur Erfüllung ihrer gesetzlichen Aufgaben benötigen. \*
+
 ### 9.3.2. Verfahren der formellen Enteignung
 
 ###### § 150 Vorbereitende Handlungen
@@ -1959,6 +1961,7 @@ Bd. 14 S. 309
 | 20.09.2016 | 01.05.2017 | § 28i | eingefügt | 2017/4-04 |
 | 20.09.2016 | 01.05.2017 | § 28j | eingefügt | 2017/4-04 |
 | 20.09.2016 | 01.05.2017 | § 30a | eingefügt | 2017/4-04 |
+| 20.09.2016 | 01.07.2020 | § 149 Abs. 3 | eingefügt | 2020/9-01 |
 | 20.09.2016 | 01.05.2017 | § 153 Abs. 1 | geändert | 2017/4-04 |
 | 20.09.2016 | 01.05.2017 | § 153 Abs. 2 | eingefügt | 2017/4-04 |
 | 20.09.2016 | 01.05.2017 | § 163 Abs. 1, lit. a), 1. | geändert | 2017/4-04 |
@@ -2177,6 +2180,7 @@ Bd. 14 S. 309
 | § 148 Abs. 3 | 04.12.2007 | 01.01.2009 | geändert | 2008 S. 368 |
 | § 148 Abs. 3 | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/5-02 |
 | § 149 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 149 Abs. 3 | 20.09.2016 | 01.07.2020 | eingefügt | 2020/9-01 |
 | § 150 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 151 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 151 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
