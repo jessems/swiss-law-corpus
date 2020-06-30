@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.11"
 title: "Gesetz über die Universität"
 lang: "fr"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/114482/fr"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/202070/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21050"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur l'Université (LUni)
-du 05.09.1996 (état au 01.08.2015)
+du 05.09.1996 (état au 01.07.2020)
 
 Le Grand Conseil du canton de Berne,
 vu l'article 44 de la Constitution cantonale1),
@@ -769,9 +769,9 @@ Le mandat peut être renouvelé. *
 
 3
 
-La Direction de l’instruction publique définit la procédure régissant l’engagement ou la désignation des membres de la direction de l’Université. La Direction de l’instruction publique et le sénat présentent ensemble une proposition
-en vue de l’engagement ou de la désignation des membres de la direction de
-l’Université. *
+La Direction de l’instruction publique et de la culture définit la procédure régissant l’engagement ou la désignation des membres de la direction de l’Université. La Direction de l’instruction publique et de la culture et le sénat présentent
+ensemble une proposition en vue de l’engagement ou de la désignation des
+membres de la direction de l’Université. *
 4
 
 En matière de résiliation, de révocation et de non reconduction du mandat,
@@ -1099,7 +1099,7 @@ champs d’activités publics, notamment dans le domaine médical et la promotio
 Art. 60
 Rapports
 1
-L’Université présente à la Direction de l’instruction publique *
+L’Université présente à la Direction de l’instruction publique et de la culture *
 a*
 
 le rapport de gestion annuel (priorités de l’exercice, comptes annuels, rapport de l’organe de révision),
@@ -1111,7 +1111,7 @@ précédant la fin du mandat de prestations du Conseilexécutif.
 Le rapport intermédiaire périodique sur l’état d’exécution du mandat de prestations du Conseil-exécutif n’est pas public. *
 Art. 60a * Controlling
 1
-La Direction de l’instruction publique effectue le controlling.
+La Direction de l’instruction publique et de la culture effectue le controlling. *
 2
 
 Elle évalue les rapports annuels et périodiques de l’Université et porte les résultats de cette évaluation à la connaissance du Conseil-exécutif.
@@ -1175,7 +1175,7 @@ Le Conseil-exécutif approuve les comptes de l’Université.
 Art. 63
 Immeubles *
 1
-Le canton est propriétaire ou locataire des immeubles utilisés par l’Universi té. *
+Le canton est propriétaire ou locataire des immeubles utilisés par l’Université. *
 2
 
 Il met en temps utile à la disposition de l’Université les immeubles dont elle a
@@ -1213,7 +1213,7 @@ Si l’accès aux études est limité, une taxe de 100 à 500 francs peut être 
 discipline considérée.
 2
 
-Le Conseil-exécutif règle la taxe par voie d’ordonnance. Il peut déléguer partiellement ou totalement cette compétence à la Direction de l’instruction publique.
+Le Conseil-exécutif règle la taxe par voie d’ordonnance. Il peut déléguer partiellement ou totalement cette compétence à la Direction de l’instruction publique et de la culture. *
 Art. 65
 2 Taxes d’études *
 1
@@ -1238,7 +1238,7 @@ internationaux, être prélevées pour les étudiants et étudiantes étrangers 
 6
 
 Le Conseil-exécutif règle les taxes par voie d’ordonnance. Il peut déléguer
-partiellement ou totalement cette compétence à la Direction de l’instruction publique. *
+partiellement ou totalement cette compétence à la Direction de l’instruction publique et de la culture. *
 
 23
 
@@ -1256,7 +1256,7 @@ Les taxes prélevées auprès des auditeurs et des auditrices s’élèvent au m
 3
 
 Le Conseil-exécutif règle les taxes par voie d’ordonnance. Il peut déléguer
-partiellement ou totalement cette compétence à la Direction de l’instruction publique.
+partiellement ou totalement cette compétence à la Direction de l’instruction publique et de la culture. *
 Art. 65b * 4 Taxes d’examen, de promotion et d’habilitation
 1
 Les taxes prélevées pour l’ensemble des contrôles de connaissances
@@ -1268,7 +1268,7 @@ s’élèvent au maximum à 600 francs chacune.
 3
 
 Le Conseil-exécutif règle les taxes par voie d’ordonnance. Il peut déléguer
-partiellement ou totalement cette compétence à la Direction de l’instruction publique.
+partiellement ou totalement cette compétence à la Direction de l’instruction publique et de la culture. *
 Art. 66
 Participation financière
 1
@@ -1302,7 +1302,7 @@ d’études. *
 
 Le Conseil-exécutif désigne par voie d’ordonnance les institutions concernées
 et règle le montant des taxes. Il peut déléguer partiellement ou totalement cette
-compétence à la Direction de l’instruction publique. *
+compétence à la Direction de l’instruction publique et de la culture. *
 Art. 68
 
 Services permanents
@@ -1318,8 +1318,8 @@ couvrant les coûts est insuffisant. *
 3
 
 Le Conseil-exécutif règle les émoluments par voie d’ordonnance. Il peut déclarer obligatoires des conventions tarifaires conclues avec les services de
-santé ou avec les services de médecine vétérinaire. Il peut déléguer partiellement ou totalement ces compétences à la Direction de l’instruction publique ou
-à la direction de l’Université. *
+santé ou avec les services de médecine vétérinaire. Il peut déléguer partiellement ou totalement ces compétences à la Direction de l’instruction publique et
+de la culture ou à la direction de l’Université. *
 4
 
 …*
@@ -1388,9 +1388,10 @@ Il appartient à la direction de l’Université d’accepter ces legs et fondat
 
 3
 
-La Direction de l’instruction publique peut, sur proposition de la direction de
-l’Université, joindre à d’autres legs ou fondations non autonomes ayant respectivement une affectation ou un but semblables les legs ou les fondations non
-autonomes qui n’ont plus d’objet ou dont le but ne peut plus être convenablement poursuivi. *
+La Direction de l’instruction publique et de la culture peut, sur proposition de
+la direction de l’Université, joindre à d’autres legs ou fondations non autonomes ayant respectivement une affectation ou un but semblables les legs ou
+les fondations non autonomes qui n’ont plus d’objet ou dont le but ne peut plus
+être convenablement poursuivi. *
 4
 
 Elle peut, sur proposition de la direction de l’Université, modifier ou compléter
@@ -1416,19 +1417,19 @@ Conseil-exécutif
 L'Université est placée sous la surveillance du Conseil-exécutif.
 2
 
-Le Conseil-exécutif arrête la subvention cantonale annuelle accordée à l’Université. Il peut déléguer cette compétence à la Direction de l’instruction publique par voie d’ordonnance. *
+Le Conseil-exécutif arrête la subvention cantonale annuelle accordée à l’Université. Il peut déléguer cette compétence à la Direction de l’instruction publique et de la culture par voie d’ordonnance. *
 3
 
 Il accomplit les autres tâches qui lui sont assignées par la législation sur l’Université. *
 Art. 74
-Direction de l'instruction publique
+Direction de l'instruction publique et de la culture *
 1
-La Direction de l’instruction publique exerce la surveillance directe sur l’Université. L’Université est tenue de renseigner la Direction de l’instruction publique, de lui donner accès aux dossiers ainsi qu’aux installations et de la soutenir dans tous les domaines pour autant que ces mesures soient nécessaires
-à l’exercice de la surveillance. *
+La Direction de l’instruction publique et de la culture exerce la surveillance directe sur l’Université. L’Université est tenue de renseigner la Direction de l’instruction publique et de la culture, de lui donner accès aux dossiers ainsi qu’aux
+installations et de la soutenir dans tous les domaines pour autant que ces mesures soient nécessaires à l’exercice de la surveillance. *
 2
 
-La Direction de l’instruction publique approuve les règlements d’études. *
-
+La Direction de l’instruction publique et de la culture approuve les règlements
+d’études. *
 3
 
 Elle remplit les autres tâches qui lui sont assignées par la législation sur l'Université.
@@ -1451,11 +1452,7 @@ Recours peut être formé auprès d'une commission de recours contre les décisi
 
 Recours peut être formé auprès du Tribunal administratif contre les décisions
 sur recours émanant de la commission de recours. *
-3
 
-Recours peut être formé auprès de la Direction de l'instruction publique contre
-les décisions émanant du sénat, de la direction de l’Université ou du recteur ou
-de la rectrice. *
 1)
 
 RSB 155.21
@@ -1464,6 +1461,11 @@ RSB 155.21
 
 436.11
 
+3
+
+Recours peut être formé auprès de la Direction de l'instruction publique et de
+la culture contre les décisions émanant du sénat, de la direction de l’Université
+ou du recteur ou de la rectrice. *
 4
 
 Le grief d'inopportunité n'est pas recevable dans les recours formés contre
@@ -1510,34 +1512,26 @@ Le Conseil-exécutif édicte les dispositions d'exécution.
 Il édicte en particulier les dispositions concernant
 
 a*
-b
-c
 
 les principes applicables à l'assurance et au développement de la qualité,
-le statut et la prévoyance professionnelle du personnel universitaire,
-les activités annexes,
 
 436.11
-d*
-e*
-f*
-g*
-h*
-i*
-k*
 
 28
 
+b
+c
+d*
+
+le statut et la prévoyance professionnelle du personnel universitaire,
+les activités annexes,
 la procédure d'engagement des professeurs et professeures ordinaires et
 extraordinaires,
-le plan de développement, le pilotage et le financement,
-l'organisation de la commission de recours et la désignation de ses
+e * le plan de développement, le pilotage et le financement,
+f * l'organisation de la commission de recours et la désignation de ses
 membres,
+g–k *
 …
-…
-…
-…
-
 Art. 82
 Modification de textes législatifs
 1
@@ -1570,6 +1564,10 @@ Si la loi entre en vigueur de manière échelonnée, le Conseil-exécutif préci
 dans l'arrêté fixant la date d'entrée en vigueur, les articles des textes législatifs
 en vigueur qui sont abrogés.
 
+T1 Dispositions transitoires du 5.9.1996
+Art. T1-1
+1
+Lors de sa séance constitutive, le sénat adopte à l'intention du Conseil-exécutif les propositions de nomination pour le recteur ou la rectrice et les vice-rec teurs ou les vice-rectrices, conformément à l'article 36, 1er alinéa, lettre h LUni.
 1)
 
 2)
@@ -1582,10 +1580,6 @@ Abrogée par L du 26. 3. 2002 sur le pilotage des finances et des prestations (L
 
 436.11
 
-T1 Dispositions transitoires du 5.9.1996
-Art. T1-1
-1
-Lors de sa séance constitutive, le sénat adopte à l'intention du Conseil-exécutif les propositions de nomination pour le recteur ou la rectrice et les vice-rec teurs ou les vice-rectrices, conformément à l'article 36, 1 er alinéa, lettre h LUni.
 2
 
 Jusqu'à la création de la Conférence cantonale des institutions de formation
@@ -1618,11 +1612,6 @@ Le Conseil-exécutif fixe pour l'Université, la Haute école spécialisée bern
 et la Haute école pédagogique la date du passage au mode de financement
 prévu par la présente modification. La déclaration donnant force obligatoire au
 plan financier est annulée à cette même date.
-
-436.11
-
-30
-
 5
 
 Il arrête au moment du passage au nouveau mode de financement selon la
@@ -1633,6 +1622,11 @@ bilans d'ouverture contiennent les réserves figurant au compte spécial.
 Les rapports de gestion présentés durant l'année où le passage au nouveau
 mode de financement mentionné au chiffre 5 a lieu sont régis par l'ancien droit
 et examinés et traités conformément à l'ancien droit.
+
+436.11
+
+30
+
 7
 
 Les compétences pour l'arrêt et l'approbation des statuts et des règlements
@@ -2827,6 +2821,22 @@ Décision
 21.01.2015
 21.01.2015
 21.01.2015
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
 
 36
 Entrée en vigueur
@@ -2841,6 +2851,22 @@ Entrée en vigueur
 01.08.2015
 01.08.2015
 01.08.2015
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
 
 Elément
 
@@ -2859,6 +2885,22 @@ Art. 18 al. 3, c
 Art. 18 al. 3, d
 Art. 18 al. 3, e
 Art. 18 al. 3, f
+Art. 38 al. 3
+Art. 60 al. 1
+Art. 60a al. 1
+Art. 64a al. 2
+Art. 65 al. 6
+Art. 65a al. 3
+Art. 65b al. 3
+Art. 67 al. 4
+Art. 68 al. 3
+Art. 71 al. 3
+Art. 71 al. 4
+Art. 73 al. 2
+Art. 74
+Art. 74 al. 1
+Art. 74 al. 2
+Art. 76 al. 3
 
 introduit
 introduit
@@ -2871,6 +2913,22 @@ introduit
 introduit
 introduit
 introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
 
 11-11 | 12-74
 11-11 | 12-74
@@ -2883,6 +2941,22 @@ introduit
 15-46
 15-46
 15-46
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
 
 37
 
@@ -3370,6 +3444,7 @@ Art. 38
 Art. 38 al. 1
 Art. 38 al. 2
 Art. 38 al. 3
+Art. 38 al. 3
 Art. 38 al. 4
 Art. 39 al. 1, a
 Art. 39 al. 1, b
@@ -3397,7 +3472,6 @@ Art. 53 al. 1
 Art. 53 al. 2
 Art. 53 al. 3
 Art. 54 al. 2
-Art. 54 al. 2
 
 03.06.2010
 03.06.2010
@@ -3415,6 +3489,7 @@ Art. 54 al. 2
 03.06.2010
 03.06.2010
 03.06.2010
+22.04.2020
 03.06.2010
 03.06.2010
 03.06.2010
@@ -3442,7 +3517,6 @@ Art. 54 al. 2
 05.06.2005
 05.06.2005
 02.04.2008
-03.06.2010
 
 Entrée en vigueur
 01.02.2011
@@ -3461,6 +3535,7 @@ Entrée en vigueur
 01.02.2011
 01.02.2011
 01.02.2011
+01.07.2020
 01.02.2011
 01.02.2011
 01.02.2011
@@ -3488,7 +3563,6 @@ Entrée en vigueur
 01.01.2006
 01.01.2006
 01.01.2009
-01.02.2011
 
 Modification
 
@@ -3510,6 +3584,7 @@ titre modifié
 modifié
 modifié
 introduit
+modifié
 introduit
 modifié
 modifié
@@ -3537,7 +3612,6 @@ modifié
 modifié
 introduit
 modifié
-modifié
 
 11-11
 11-11
@@ -3555,6 +3629,7 @@ modifié
 11-11
 11-11
 11-11
+20-038
 11-11
 11-11
 11-11
@@ -3582,7 +3657,6 @@ modifié
 05.106
 05-106
 08-108
-11-11
 
 436.11
 
@@ -3592,6 +3666,7 @@ Elément
 
 Décision
 
+Art. 54 al. 2
 Art. 54 al. 4
 Art. 54 al. 5
 Art. 55
@@ -3614,11 +3689,13 @@ Art. 59 al. 2, c
 Art. 59 al. 3
 Art. 59 al. 3
 Art. 60 al. 1
+Art. 60 al. 1
 Art. 60 al. 1, a
 Art. 60 al. 1, b
 Art. 60 al. 1, c
 Art. 60 al. 2
 Art. 60a
+Art. 60a al. 1
 Art. 62
 Art. 62 al. 1
 Art. 62 al. 2
@@ -3633,10 +3710,8 @@ Art. 63 al. 2
 Art. 63 al. 3
 Art. 63 al. 4
 Art. 63 al. 5
-Art. 64a
-Art. 65
-Art. 65
 
+03.06.2010
 03.06.2010
 03.06.2010
 02.04.2008
@@ -3659,6 +3734,13 @@ Art. 65
 19.06.2003
 03.06.2010
 03.06.2010
+22.04.2020
+03.06.2010
+03.06.2010
+03.06.2010
+03.06.2010
+03.06.2010
+22.04.2020
 03.06.2010
 03.06.2010
 03.06.2010
@@ -3672,17 +3754,10 @@ Art. 65
 03.06.2010
 03.06.2010
 03.06.2010
-03.06.2010
-03.06.2010
-03.06.2010
-03.06.2010
-03.06.2010
-03.06.2010
-03.06.2010
-29.11.2000
 03.06.2010
 
 Entrée en vigueur
+01.02.2011
 01.02.2011
 01.02.2011
 01.01.2009
@@ -3705,6 +3780,13 @@ Entrée en vigueur
 01.01.2004
 01.01.2013
 01.01.2013
+01.07.2020
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.07.2020
 01.01.2013
 01.01.2013
 01.01.2013
@@ -3719,20 +3801,13 @@ Entrée en vigueur
 01.01.2013
 01.01.2013
 01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.02.2011
-01.09.2001
-01.02.2011
 
 Modification
 
 Référence ROB
 
 modifié
+modifié
 introduit
 modifié
 modifié
@@ -3756,9 +3831,11 @@ modifié
 modifié
 modifié
 modifié
+modifié
 introduit
 introduit
 introduit
+modifié
 titre modifié
 modifié
 introduit
@@ -3773,10 +3850,8 @@ modifié
 modifié
 introduit
 introduit
-introduit
-titre modifié
-titre modifié
 
+11-11
 11-11
 11-11
 08-108
@@ -3799,6 +3874,13 @@ titre modifié
 03-114
 11-11 | 12-74
 11-11 | 12-74
+20-038
+11-11 | 12-74
+11-11 | 12-74
+11-11 | 12-74
+11-11 | 12-74
+11-11 | 12-74
+20-038
 11-11 | 12-74
 11-11 | 12-74
 11-11 | 12-74
@@ -3813,14 +3895,6 @@ titre modifié
 11-11 | 12-74
 11-11 | 12-74
 11-11 | 12-74
-11-11 | 12-74
-11-11 | 12-74
-11-11 | 12-74
-11-11 | 12-74
-11-11 | 12-74
-11-11
-01-43
-11-11
 
 41
 
@@ -3830,20 +3904,29 @@ Elément
 
 Décision
 
+Art. 64a
+Art. 64a al. 2
+Art. 65
+Art. 65
 Art. 65 al. 2
 Art. 65 al. 4
 Art. 65 al. 5
 Art. 65 al. 5
 Art. 65 al. 6
+Art. 65 al. 6
 Art. 65a
+Art. 65a al. 3
 Art. 65b
+Art. 65b al. 3
 Art. 67 al. 2
 Art. 67 al. 3
+Art. 67 al. 4
 Art. 67 al. 4
 Art. 68
 Art. 68 al. 1
 Art. 68 al. 1
 Art. 68 al. 2
+Art. 68 al. 3
 Art. 68 al. 3
 Art. 68 al. 3
 Art. 68 al. 4
@@ -3857,40 +3940,40 @@ Art. 70 al. 3
 Art. 71 al. 1
 Art. 71 al. 2
 Art. 71 al. 3
+Art. 71 al. 3
+Art. 71 al. 4
 Art. 71 al. 4
 Art. 72 al. 1
 Art. 72 al. 2
 Art. 73 al. 2
 Art. 73 al. 2
 Art. 73 al. 2
-Art. 73 al. 3
-Art. 74 al. 1
-Art. 74 al. 2
-Titre 7
-Art. 76 al. 2
-Art. 76 al. 3
-Art. 78 al. 1
-Art. 78a
-Art. 78a al. 1
-Art. 78a al. 2
-Art. 78a al. 2, a
 
+03.06.2010
+22.04.2020
+29.11.2000
+03.06.2010
 29.11.2000
 29.11.2000
 29.11.2000
 03.06.2010
 03.06.2010
+22.04.2020
+03.06.2010
+22.04.2020
+03.06.2010
+22.04.2020
 03.06.2010
 03.06.2010
 03.06.2010
-03.06.2010
-03.06.2010
+22.04.2020
 03.06.2010
 08.09.2004
 03.06.2010
 03.06.2010
 30.04.1997
 03.06.2010
+22.04.2020
 03.06.2010
 03.06.2010
 03.06.2010
@@ -3902,41 +3985,41 @@ Art. 78a al. 2, a
 03.06.2010
 03.06.2010
 03.06.2010
+22.04.2020
 03.06.2010
+22.04.2020
 03.06.2010
 03.06.2010
 08.09.2004
 02.04.2008
 03.06.2010
-03.06.2010
-03.06.2010
-03.06.2010
-08.09.2004
-10.04.2008
-03.06.2010
-14.12.2004
-08.09.2004
-03.06.2010
-03.06.2010
-03.06.2010
 
 Entrée en vigueur
+01.02.2011
+01.07.2020
+01.09.2001
+01.02.2011
 01.09.2001
 01.09.2001
 01.09.2001
 01.02.2011
 01.02.2011
+01.07.2020
+01.02.2011
+01.07.2020
+01.02.2011
+01.07.2020
 01.02.2011
 01.02.2011
 01.02.2011
-01.02.2011
-01.02.2011
+01.07.2020
 01.02.2011
 01.09.2005
 01.02.2011
 01.02.2011
 01.01.1998
 01.02.2011
+01.07.2020
 01.02.2011
 01.02.2011
 01.02.2011
@@ -3948,39 +4031,39 @@ Entrée en vigueur
 01.02.2011
 01.02.2011
 01.02.2011
+01.07.2020
 01.02.2011
+01.07.2020
 01.02.2011
 01.02.2011
 01.09.2005
 01.01.2009
 01.01.2013
-01.02.2011
-01.02.2011
-01.02.2011
-01.09.2005
-01.01.2009
-01.02.2011
-01.01.2007
-01.09.2005
-01.02.2011
-01.02.2011
-01.02.2011
 
 Modification
 
 Référence ROB
 
-modifié
-modifié
-introduit
-introduit
-introduit
-introduit
 introduit
 modifié
-introduit
-introduit
 titre modifié
+titre modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+introduit
+modifié
+introduit
+modifié
+modifié
+introduit
+introduit
+modifié
+titre modifié
+modifié
 modifié
 modifié
 modifié
@@ -3997,40 +4080,40 @@ introduit
 modifié
 introduit
 introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 modifié
 introduit
 modifié
 modifié
-introduit
+modifié
+modifié
+modifié
+modifié
 
+11-11
+20-038
+01-43
+11-11
 01-43
 01-43
 01-43
 11-11
 11-11
+20-038
+11-11
+20-038
+11-11
+20-038
 11-11
 11-11
 11-11
-11-11
-11-11
+20-038
 11-11
 05-65
 11-11
 11-11
 97-131
 11-11
+20-038
 11-11
 11-11
 11-11
@@ -4042,23 +4125,14 @@ introduit
 11-11
 11-11
 11-11
+20-038
 11-11
+20-038
 11-11
 11-11
 05-65
 08-108
 11-11 | 12-74
-11-11
-11-11
-11-11
-05-65
-08-109
-11-11
-06-129
-05-65
-11-11
-11-11
-11-11
 
 436.11
 
@@ -4068,6 +4142,22 @@ Elément
 
 Décision
 
+Art. 73 al. 2
+Art. 73 al. 3
+Art. 74
+Art. 74 al. 1
+Art. 74 al. 1
+Art. 74 al. 2
+Art. 74 al. 2
+Titre 7
+Art. 76 al. 2
+Art. 76 al. 3
+Art. 76 al. 3
+Art. 78 al. 1
+Art. 78a
+Art. 78a al. 1
+Art. 78a al. 2
+Art. 78a al. 2, a
 Art. 78a al. 2, b
 Art. 81 al. 2, a
 Art. 81 al. 2, d
@@ -4080,6 +4170,22 @@ Art. 81 al. 2, i
 Art. 81 al. 2, i
 Art. 81 al. 2, k
 
+22.04.2020
+03.06.2010
+22.04.2020
+03.06.2010
+22.04.2020
+03.06.2010
+22.04.2020
+08.09.2004
+10.04.2008
+03.06.2010
+22.04.2020
+14.12.2004
+08.09.2004
+03.06.2010
+03.06.2010
+03.06.2010
 03.06.2010
 03.06.2010
 02.04.2008
@@ -4093,6 +4199,22 @@ Art. 81 al. 2, k
 03.06.2010
 
 Entrée en vigueur
+01.07.2020
+01.02.2011
+01.07.2020
+01.02.2011
+01.07.2020
+01.02.2011
+01.07.2020
+01.09.2005
+01.01.2009
+01.02.2011
+01.07.2020
+01.01.2007
+01.09.2005
+01.02.2011
+01.02.2011
+01.02.2011
 01.02.2011
 01.02.2011
 01.01.2009
@@ -4109,6 +4231,22 @@ Modification
 
 Référence ROB
 
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+introduit
 introduit
 modifié
 modifié
@@ -4121,6 +4259,22 @@ modifié
 abrogé
 abrogé
 
+20-038
+11-11
+20-038
+11-11
+20-038
+11-11
+20-038
+05-65
+08-109
+11-11
+20-038
+06-129
+05-65
+11-11
+11-11
+11-11
 11-11
 11-11
 08-108
