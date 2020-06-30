@@ -3,402 +3,250 @@ jurisdiction: "BS"
 number: "562.530"
 title: "Verordnung zum Trödel- und Pfandleihgewerbe"
 lang: "de"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/187177/de"
+version: "2020-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/562.530/versions/4952/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4457"
-format: "pdf"
+format: "lexwork"
 ---
-
-Trödel- und Pfandleihverordnung
 
 562.530
 
 Verordnung zum Trödel- und Pfandleihgewerbe
+
 (Trödel- und Pfandleihverordnung, TPV)
-Vom 21. Juni 2011 (Stand 1. Juli 2011)
+
+Vom 21. Juni 2011 (Stand 1. Juli 2020)
+
 Der Regierungsrat des Kantons Basel-Stadt,
-gestützt auf §§ 202 und 213a des Gesetzes betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 27. April 1911 1),
+
+gestützt auf §§ 202 und 213a des Gesetzes betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 27. April 1911[^1],
+
 beschliesst:
 
-I. Allgemeine Bestimmungen
-§ 1
+# I. Allgemeine Bestimmungen
 
-Vollzugsbehörden
+###### § 1 Vollzugsbehörden
 
-Das Einwohneramt des Bereichs Bevölkerungsdienste und Migration des Justiz- und Sicherheitsdepartements des Kantons Basel- Stadt ist für den Vollzug dieser Verordnung zuständig und erteilt die
-entsprechenden Bewilligungen.
-2
-Trödler- und Pfandleihgeschäfte haben dem Einwohneramt oder den von diesem beauftragten Behörden, namentlich der Kantonspolizei Basel-Stadt, jederzeit Zutritt zu den Geschäftsräumen und Einsichtnahme in sämtliche geschäftsrelevanten Unterlagen zu gewähren.
-1
+<sup>1</sup> Das Einwohneramt des Bereichs Bevölkerungsdienste und Migration des Justiz- und Sicherheitsdepartements des Kantons Basel- Stadt ist für den Vollzug dieser Verordnung zuständig und erteilt die entsprechenden Bewilligungen.
 
-II. Trödelgewerbe
-§ 2
+<sup>2</sup> Trödler- und Pfandleihgeschäfte haben dem Einwohneramt oder den von diesem beauftragten Behörden, namentlich der Kantonspolizei Basel-Stadt, jederzeit Zutritt zu den Geschäftsräumen und Einsichtnahme in sämtliche geschäftsrelevanten Unterlagen zu gewähren.
 
-Geltungsbereich
+# II. Trödelgewerbe
 
-Trödlerin oder Trödler ist, wer gewerbsmässig mit gebrauchten Gegenständen, mit Altmetallen oder
-mit Metallabfällen handelt.
-2
-Vom Geltungsbereich dieser Verordnung ausgenommen ist der Handel mit Antiquitäten sowie mit
-gebrauchten Motorfahrzeugen und Kleidern.
-1
+###### § 2 Geltungsbereich
 
-§ 3
+<sup>1</sup> Trödlerin oder Trödler ist, wer gewerbsmässig mit gebrauchten Gegenständen, mit Altmetallen oder mit Metallabfällen handelt.
 
-Meldepflicht und Gebühr
+<sup>2</sup> Vom Geltungsbereich dieser Verordnung ausgenommen ist der Handel mit Antiquitäten sowie mit gebrauchten Motorfahrzeugen und Kleidern.
 
-Wer sich als Trödlerin oder als Trödler betätigen will, wer das Geschäft aufgibt, oder wer es an einer
-neuen Adresse betreibt, hat dies dem Einwohneramt zu melden.
-2
-Das Einwohneramt führt über die gemeldeten Personen und deren Geschäftsadressen ein Register.
-3
-Die Meldung hat den Namen, den Vornamen, das Geburtsdatum der Trödlerin oder des Trödlers sowie die Adresse des Geschäftslokales zu enthalten. Die Meldegebühr beträgt CHF 50.
-1
+###### § 3 Meldepflicht und Gebühr
 
-§ 4
+<sup>1</sup> Wer sich als Trödlerin oder als Trödler betätigen will, wer das Geschäft aufgibt, oder wer es an einer neuen Adresse betreibt, hat dies dem Einwohneramt zu melden.
 
-Evidenzführung
+<sup>2</sup> Das Einwohneramt führt über die gemeldeten Personen und deren Geschäftsadressen ein Register.
 
-Trödlerinnen und Trödler müssen die getätigten Geschäfte schriftlich nachweisen.
-Der Nachweis erfolgt mittels eines Kontrollblocks, der den Trödlerinnen und Trödlern zum Selbstkostenpreis nach der Anmeldung abgegeben wird.
-3
-Der Kontrollblock hat insbesondere die Personalien der Käuferin oder des Käufers und der Verkäuferin oder des Verkäufers, die Beschreibung des Gegenstandes sowie Kaufpreis und Verkaufsdatum zu
-enthalten.
-4
-Die von den Trödlerinnen und Trödlern geführten Kontrollblöcke sind durch diese während fünf
-Jahren aufzubewahren.
-1
-2
+<sup>3</sup> Die Meldung hat den Namen, den Vornamen, das Geburtsdatum der Trödlerin oder des Trödlers sowie die Adresse des Geschäftslokales zu enthalten. Die Meldegebühr beträgt CHF 50.
 
-1)
+###### § 4 Evidenzführung
 
-SG 211.100.
+<sup>1</sup> Trödlerinnen und Trödler müssen die getätigten Geschäfte schriftlich nachweisen.
 
-1
+<sup>2</sup> Der Nachweis erfolgt mittels eines Kontrollblocks, der den Trödlerinnen und Trödlern zum Selbstkostenpreis nach der Anmeldung abgegeben wird.
 
-Trödel- und Pfandleihverordnung
+<sup>3</sup> Der Kontrollblock hat insbesondere die Personalien der Käuferin oder des Käufers und der Verkäuferin oder des Verkäufers, die Beschreibung des Gegenstandes sowie Kaufpreis und Verkaufsdatum zu enthalten.
 
-§ 5
+<sup>4</sup> Die von den Trödlerinnen und Trödlern geführten Kontrollblöcke sind durch diese während fünf Jahren aufzubewahren.
 
-562.530
+###### § 5 Anzeigepflicht
 
-Anzeigepflicht
+<sup>1</sup> Trödlerinnen und Trödler haben sich bei Ankäufen im Wert von über CHF 100 der Identität der Verkäuferin oder des Verkäufers durch Einsichtnahme in einen amtlichen Ausweis zu vergewissern.
 
-Trödlerinnen und Trödler haben sich bei Ankäufen im Wert von über CHF 100 der Identität der Verkäuferin oder des Verkäufers durch Einsichtnahme in einen amtlichen Ausweis zu vergewissern.
-2
-Trödlerinnen und Trödler haben unverzüglich die Polizei zu benachrichtigen, wenn ihnen Gegenstände unter Umständen angeboten werden, welche gegenüber der Anbieterin oder dem Anbieter den Verdacht des rechtswidrigen Erwerbs erwecken müssen.
-1
+<sup>2</sup> Trödlerinnen und Trödler haben unverzüglich die Polizei zu benachrichtigen, wenn ihnen Gegenstände unter Umständen angeboten werden, welche gegenüber der Anbieterin oder dem Anbieter den Verdacht des rechtswidrigen Erwerbs erwecken müssen.
 
-§ 6
+###### § 6 Auskunftspflicht
 
-Auskunftspflicht
+<sup>1</sup> Trödlerinnen und Trödler sind verpflichtet, den zuständigen Behörden jederzeit Zutritt in ihre Geschäftslokale und Einsicht in sämtliche Unterlagen zu gestatten. Ausserdem sind sie verpflichtet, ihnen jede Auskunft über den Geschäftsbetrieb zu erteilen.
 
-Trödlerinnen und Trödler sind verpflichtet, den zuständigen Behörden jederzeit Zutritt in ihre Geschäftslokale und Einsicht in sämtliche Unterlagen zu gestatten. Ausserdem sind sie verpflichtet, ihnen
-jede Auskunft über den Geschäftsbetrieb zu erteilen.
-1
+###### § 7 Verbot von Geschäften mit Minderjährigen
 
-§ 7
-1
+<sup>1</sup> Trödlerinnen oder Trödlern ist es verboten, von Minderjährigen Gegenstände anzukaufen.
 
-Verbot von Geschäften mit Minderjährigen
+# III. Pfandleihgewerbe
 
-Trödlerinnen oder Trödlern ist es verboten, von Minderjährigen Gegenstände anzukaufen.
+###### § 8 Vorbehalt der Bestimmungen des Zivilgesetzbuches
 
-III. Pfandleihgewerbe
-§ 8
+<sup>1</sup> Für Versatzpfänder gelten die Bestimmungen der Art. 907–915 des Schweizerischen Zivilgesetzbuches (ZGB) vom 10. Dezember 1907.
 
-Vorbehalt der Bestimmungen des Zivilgesetzbuches
+###### § 9 Bewilligungspflicht
 
-Für Versatzpfänder gelten die Bestimmungen der Art. 907–915 des Schweizerischen Zivilgesetzbuches (ZGB) vom 10. Dezember 1907.
-1
+<sup>1</sup> Wer ein Pfandleihgewerbe betreiben will, bedarf einer Bewilligung.
 
-§ 9
+<sup>2</sup> Die Bewilligung wird nur an handlungsfähige Personen erteilt, die keine Betreibungen und Verlustscheine aufweisen und nicht wegen Delikten verurteilt wurden, die einen Bezug zur bewilligungspflichtigen Tätigkeit haben.
 
-Bewilligungspflicht
+<sup>3</sup> Die das Gesuch stellende Person hat die für die Bewilligung des Pfandleihgewerbes erforderlichen Nachweise zu erbringen.
 
-Wer ein Pfandleihgewerbe betreiben will, bedarf einer Bewilligung.
-Die Bewilligung wird nur an handlungsfähige Personen erteilt, die keine Betreibungen und Verlustscheine aufweisen und nicht wegen Delikten verurteilt wurden, die einen Bezug zur bewilligungspflichtigen Tätigkeit haben.
-3
-Die das Gesuch stellende Person hat die für die Bewilligung des Pfandleihgewerbes erforderlichen
-Nachweise zu erbringen.
-1
-2
+###### § 10 Bewilligungserteilung
 
-§ 10
+<sup>1</sup> Die Pfandleihbewilligung wird jeweils bis Ende des laufenden Jahres erteilt.
 
-Bewilligungserteilung
+<sup>2</sup> Die erstmalige Bewilligungserteilung wird mit der Auflage verbunden, dass die Geschäftsaufnahme nur erfolgen darf, wenn die gemäss § 22 Abs. 2 dieser Verordnung erforderliche Versicherung vorliegt.
 
-Die Pfandleihbewilligung wird jeweils bis Ende des laufenden Jahres erteilt.
-Die erstmalige Bewilligungserteilung wird mit der Auflage verbunden, dass die Geschäftsaufnahme
-nur erfolgen darf, wenn die gemäss § 22 Abs. 2 dieser Verordnung erforderliche Versicherung vor liegt.
-1
-2
+###### § 11 Inhalt der Bewilligung
 
-§ 11
+<sup>1</sup> Die ausgestellte Bewilligung hat den Namen, den Vornamen, den Wohn- und Heimatort der Bewerberin oder des Bewerbers sowie die Adresse des Geschäftslokales zu enthalten.
 
-Inhalt der Bewilligung
+<sup>2</sup> Bewilligungen für Ausländerinnen und Ausländer haben zudem die Staatsangehörigkeit der Bewerberin oder des Bewerbers zu enthalten.
 
-Die ausgestellte Bewilligung hat den Namen, den Vornamen, den Wohn- und Heimatort der Bewerberin oder des Bewerbers sowie die Adresse des Geschäftslokales zu enthalten.
-2
-Bewilligungen für Ausländerinnen und Ausländer haben zudem die Staatsangehörigkeit der Bewerberin oder des Bewerbers zu enthalten.
-1
+###### § 12 Gebühren
 
-§ 12
+<sup>1</sup> Die Bewilligung wird gegen eine zum Voraus zahlbare Gebühr von CHF 100 erteilt. Für die Verweigerung und den Widerruf der Bewilligung ist eine Gebühr von CHF 300 zu entrichten. In besonderen Fällen kann die Gebühr bis auf CHF 50 herabgesetzt werden.
 
-Gebühren
+<sup>2</sup> Ein besonderer Fall liegt insbesondere dann vor, wenn die Bewilligung im Laufe des Kalenderjahres erteilt wird und bis zum Ablauf der Bewilligung nur noch eine kurze Frist verbleibt.
 
-Die Bewilligung wird gegen eine zum Voraus zahlbare Gebühr von CHF 100 erteilt. Für die Verweigerung und den Widerruf der Bewilligung ist eine Gebühr von CHF 300 zu entrichten. In besonderen
-Fällen kann die Gebühr bis auf CHF 50 herabgesetzt werden.
-2
-Ein besonderer Fall liegt insbesondere dann vor, wenn die Bewilligung im Laufe des Kalenderjahres
-erteilt wird und bis zum Ablauf der Bewilligung nur noch eine kurze Frist verbleibt.
-1
+###### § 13 Anzeigepflicht
 
-2
+<sup>1</sup> Pfandleiherinnen und Pfandleiher haben sich bei der Entgegennahme von Pfandstücken im Wert von über CHF 100 der Identität der Verpfänderin oder des Verpfänders durch Einsichtnahme in einen amtlichen Ausweis zu vergewissern.
 
-Trödel- und Pfandleihverordnung
+<sup>2</sup> Pfandleiherinnen und Pfandleiher haben unverzüglich die Polizei zu benachrichtigen, wenn ihnen Gegenstände zum Versatz unter Umständen angeboten werden, die gegenüber der Verpfänderin oder dem Verpfänder den Verdacht des rechtswidrigen Erwerbs erwecken müssen.
 
-§ 13
+###### § 14 Verbot von Geschäften mit Minderjährigen
 
-562.530
+<sup>1</sup> Pfandleiherinnen und Pfandleiher dürfen von Minderjährigen keine Pfandgegenstände entgegennehmen.
 
-Anzeigepflicht
+###### § 15 Buchführung
 
-Pfandleiherinnen und Pfandleiher haben sich bei der Entgegennahme von Pfandstücken im Wert von
-über CHF 100 der Identität der Verpfänderin oder des Verpfänders durch Einsichtnahme in einen amt lichen Ausweis zu vergewissern.
-2
-Pfandleiherinnen und Pfandleiher haben unverzüglich die Polizei zu benachrichtigen, wenn ihnen
-Gegenstände zum Versatz unter Umständen angeboten werden, die gegenüber der Verpfänderin oder
-dem Verpfänder den Verdacht des rechtswidrigen Erwerbs erwecken müssen.
-1
+<sup>1</sup> Die Bücher müssen dauerhaft gebunden und mit fortlaufenden Seitenzahlen versehen sein. Die Einträge haben in chronologischer Reihenfolge zu erfolgen. Bei Führung eines elektronischen Registers haben die Registereinträge desgleichen in chronologischer Reihenfolge zu erfolgen und sind ebenfalls mit fortlaufenden Seitenzahlen zu versehen.
 
-§ 14
-
-Verbot von Geschäften mit Minderjährigen
-
-Pfandleiherinnen und Pfandleiher dürfen von Minderjährigen keine Pfandgegenstände entgegennehmen.
-1
-
-§ 15
-
-Buchführung
-
-Die Bücher müssen dauerhaft gebunden und mit fortlaufenden Seitenzahlen versehen sein. Die Einträge haben in chronologischer Reihenfolge zu erfolgen. Bei Führung eines elektronischen Registers
-haben die Registereinträge desgleichen in chronologischer Reihenfolge zu erfolgen und sind ebenfalls
-mit fortlaufenden Seitenzahlen zu versehen.
 Die Bücher und Register haben folgende Angaben zu enthalten:
-a)
-die Ordnungsnummer;
-b) das Datum des Geschäftsabschlusses;
-c)
-den Namen, den Vornamen, das Geburtsdatum und die Adresse der Verpfänderin oder des
-Verpfänders;
-d) die genaue Bezeichnung des Pfandes (wie z.B. Fabrikationsmarke und -nummer oder Mass);
-e)
-den Betrag des geschätzten Wertes des Pfandes;
-f)
-die Höhe des Darlehens und der monatlichen Zinsen;
-g) die Dauer des Pfandvertrages bzw. den Verfalltag;
-h) das Datum der Einlösung oder Veräusserung des Pfandes;
-i)
-den Erlös;
-j)
-den der Verpfänderin oder dem Verpfänder eventuell zukommenden Betrag;
-k) den Tag der Verwertung;
-l)
-die Höhe und den allfälligen Mehrwert des Verwertungserlöses; und
-m) bei Verlust des Pfandscheines das Datum der Verlustmeldung.
-1
 
-§ 16
+- a) die Ordnungsnummer;
+- b) das Datum des Geschäftsabschlusses;
+- c) den Namen, den Vornamen, das Geburtsdatum und die Adresse der Verpfänderin oder des Verpfänders;
+- d) die genaue Bezeichnung des Pfandes (wie z.B. Fabrikationsmarke und -nummer oder Mass);
+- e) den Betrag des geschätzten Wertes des Pfandes;
+- f) die Höhe des Darlehens und der monatlichen Zinsen;
+- g) die Dauer des Pfandvertrages bzw. den Verfalltag;
+- h) das Datum der Einlösung oder Veräusserung des Pfandes;
+- i) den Erlös;
+- j) den der Verpfänderin oder dem Verpfänder eventuell zukommenden Betrag;
+- k) den Tag der Verwertung;
+- l) die Höhe und den allfälligen Mehrwert des Verwertungserlöses; und
+- m) bei Verlust des Pfandscheines das Datum der Verlustmeldung.
 
-Aufbewahrungsfrist
+###### § 16 Aufbewahrungsfrist
 
-Die von den Pfandleiherinnen und Pfandleihern geführten Bücher bzw. elektronischen Register sind
-durch diese während fünf Jahren aufzubewahren.
-1
+<sup>1</sup> Die von den Pfandleiherinnen und Pfandleihern geführten Bücher bzw. elektronischen Register sind durch diese während fünf Jahren aufzubewahren.
 
-§ 17
+###### § 17 Anzeigepflicht
 
-Anzeigepflicht
+<sup>1</sup> Die Wahl und jede Veränderung der Geschäftslokalitäten sowie der Versicherung sind der für die Erteilung der Bewilligung zuständigen Behörde anzuzeigen.
 
-Die Wahl und jede Veränderung der Geschäftslokalitäten sowie der Versicherung sind der für die Erteilung der Bewilligung zuständigen Behörde anzuzeigen.
-1
+###### § 18 Pfandscheine
 
-§ 18
+<sup>1</sup> Pfandleiherinnen und Pfandleiher sind verpflichtet, der Verpfänderin oder dem Verpfänder einen von ihnen unterschriebenen Pfandschein auszustellen.
 
-Pfandscheine
+<sup>2</sup> Der Pfandschein muss mit dem im Pfandbuch bzw. Pfandregister vorgenommenen Eintrag wörtlich übereinstimmen.
 
-Pfandleiherinnen und Pfandleiher sind verpflichtet, der Verpfänderin oder dem Verpfänder einen von
-ihnen unterschriebenen Pfandschein auszustellen.
-2
-Der Pfandschein muss mit dem im Pfandbuch bzw. Pfandregister vorgenommenen Eintrag wörtlich
-übereinstimmen.
-1
+###### § 19 Erneuerung eines Pfandvertrages
 
-3
+<sup>1</sup> Bei Erneuerung eines Pfandvertrages sind ein neuer Eintrag im Pfandbuch bzw. Pfandregister vorzunehmen und ein neuer Pfandschein auszustellen.
 
-Trödel- und Pfandleihverordnung
+###### § 20 Pfandleihzins im Allgemeinen
 
-§ 19
+<sup>1</sup> Der für die Darlehensgewährung zu entrichtende Jahreszins darf höchstens 15% betragen.
 
-562.530
+<sup>2</sup> Darin enthalten sind sämtliche Aufwendungen der Pfandleiherin oder des Pfandleihers, insbesondere jene für die Aufbewahrung und die Versicherung des Pfandgegenstandes. Ausgenommen sind allfällige Verwertungskosten.
 
-Erneuerung eines Pfandvertrages
+<sup>3</sup> Ein zusätzliches Entgelt darf von der Verpfänderin oder dem Verpfänder nicht erhoben werden.
 
-Bei Erneuerung eines Pfandvertrages sind ein neuer Eintrag im Pfandbuch bzw. Pfandregister vorzunehmen und ein neuer Pfandschein auszustellen.
-1
+###### § 21 Pfandleihzins bei besonderen Pfandleihobjekten
 
-§ 20
+<sup>1</sup> Handelt es sich beim Pfandleihobjekt um einen sperrigen Gegenstand, namentlich um ein Automobil oder ein Schiff, dürfen der Verpfänderin oder dem Verpfänder bei der Wahl eines Höchstzinssatzes von maximal 12% neben allfälligen Verwertungskosten zusätzlich die Unterhalts-, die marktüblichen Versicherungs- sowie die ortsüblichen Platzierungs- bzw. Aufbewahrungskosten berechnet werden.
 
-Pfandleihzins im Allgemeinen
+<sup>2</sup> Die zusätzlich zum Höchstzins gemäss Abs. 1 pro Zeiteinheit geschuldeten Versicherungs- und Platzierungskosten- bzw. Aufbewahrungskosten müssen im Pfandvertrag detailliert und betragsmässig aufgeführt sein.
 
-Der für die Darlehensgewährung zu entrichtende Jahreszins darf höchstens 15% betragen.
-Darin enthalten sind sämtliche Aufwendungen der Pfandleiherin oder des Pfandleihers, insbesondere
-jene für die Aufbewahrung und die Versicherung des Pfandgegenstandes. Ausgenommen sind allfällige Verwertungskosten.
-3
-Ein zusätzliches Entgelt darf von der Verpfänderin oder dem Verpfänder nicht erhoben werden.
-1
-2
+###### § 22 Aufbewahren der verpfändeten Gegenstände
 
-§ 21
+<sup>1</sup> Die Pfandleiherin oder der Pfandleiher darf die verpfändeten Gegenstände nicht weiterverpfänden.
 
-Pfandleihzins bei besonderen Pfandleihobjekten
+<sup>2</sup> Die verpfändeten Gegenstände sind in zweckentsprechenden Lokalitäten aufzubewahren und gegen Feuer- und Wasserschäden sowie gegen Diebstahl zu versichern.
 
-Handelt es sich beim Pfandleihobjekt um einen sperrigen Gegenstand, namentlich um ein Automobil
-oder ein Schiff, dürfen der Verpfänderin oder dem Verpfänder bei der Wahl eines Höchstzinssatzes
-von maximal 12% neben allfälligen Verwertungskosten zusätzlich die Unterhalts-, die marktüblichen
-Versicherungs- sowie die ortsüblichen Platzierungs- bzw. Aufbewahrungskosten berechnet werden.
-2
-Die zusätzlich zum Höchstzins gemäss Abs. 1 pro Zeiteinheit geschuldeten Versicherungs- und Platzierungskosten- bzw. Aufbewahrungskosten müssen im Pfandvertrag detailliert und betragsmässig
-aufgeführt sein.
-1
+###### § 23 Auslösung des Pfandes
 
-§ 22
+<sup>1</sup> Für die Auslösung des Pfandes sind die Art. 912 und 913 ZGB massgebend.
 
-Aufbewahren der verpfändeten Gegenstände
+###### § 24 Pfandverwertung
 
-Die Pfandleiherin oder der Pfandleiher darf die verpfändeten Gegenstände nicht weiterverpfänden.
-Die verpfändeten Gegenstände sind in zweckentsprechenden Lokalitäten aufzubewahren und gegen
-Feuer- und Wasserschäden sowie gegen Diebstahl zu versichern.
-1
-2
+<sup>1</sup> Hat die Verpfänderin oder der Verpfänder das Pfand auf den vereinbarten Termin nicht ausgelöst, so kann die Pfandleiherin oder der Pfandleiher bei der Zivilgerichtspräsidentin oder beim Zivilgerichtspräsidenten um Bewilligung der gerichtlichen Versteigerung des Pfandgegenstandes nachsuchen. Dazu hat die Pfandleiherin oder der Pfandleiher das Pfandbuch beziehungsweise Pfandregister und das Verzeichnis der verfallenen Pfandscheine vorzulegen.
 
-§ 23
-1
+<sup>2</sup> Nach Bewilligungserteilung durch die Zivilgerichtspräsidentin oder den Zivilgerichtspräsidenten hat die Pfandleiherin oder der Pfandleiher die Zeit und den Ort der Versteigerung sowie die Pfandscheinnummern der zu versteigernden Pfänder im Kantonsblatt publizieren zu lassen. Die Versteigerung darf frühestens drei Wochen nach erfolgter Bekanntmachung stattfinden. Sie erfolgt gemäss den Vorschriften des Gesetzes betreffend das Gantwesen vom 8. Oktober 1936.
 
-Auslösung des Pfandes
+<sup>3</sup> Solange der Pfandgegenstand nicht verkauft ist, kann die Verpfänderin oder der Verpfänder gegen die drohende Versteigerung Einsprache erheben, wenn sie oder er die auf dem Pfand haftenden Beträge tatsächlich anbietet.
 
-Für die Auslösung des Pfandes sind die Art. 912 und 913 ZGB massgebend.
+<sup>4</sup> Resultiert nach der Versteigerung des Pfandes und nach Abzug der im Verwertungsverfahren bezahlten Gebühren ein Mehrerlös über den Darlehensbetrag und die Zinsschuld, so hat die Pfandleiherin oder der Pfandleiher diesen der Verpfänderin oder dem Verpfänder auszuzahlen beziehungsweise ihr oder ihm zur Verfügung zu halten.
 
-§ 24
+<sup>5</sup> Die eingeschriebene Verpfänderin oder der eingeschriebene Verpfänder kann einen allfälligen Mehrerlös innerhalb von fünf Jahren seit der Versteigerung auch ohne Vorweisung des Pfandscheines einfordern, wenn sie oder er sich anderweitig, namentlich mit einem amtlichen Ausweis, legitimieren kann.
 
-Pfandverwertung
+###### § 25 Kautionspflicht
 
-Hat die Verpfänderin oder der Verpfänder das Pfand auf den vereinbarten Termin nicht ausgelöst, so
-kann die Pfandleiherin oder der Pfandleiher bei der Zivilgerichtspräsidentin oder beim Zivilgerichts präsidenten um Bewilligung der gerichtlichen Versteigerung des Pfandgegenstandes nachsuchen.
-Dazu hat die Pfandleiherin oder der Pfandleiher das Pfandbuch beziehungsweise Pfandregister und das
-Verzeichnis der verfallenen Pfandscheine vorzulegen.
-2
-Nach Bewilligungserteilung durch die Zivilgerichtspräsidentin oder den Zivilgerichtspräsidenten hat
-die Pfandleiherin oder der Pfandleiher die Zeit und den Ort der Versteigerung sowie die Pfandscheinnummern der zu versteigernden Pfänder im Kantonsblatt publizieren zu lassen. Die Versteigerung darf
-frühestens drei Wochen nach erfolgter Bekanntmachung stattfinden. Sie erfolgt gemäss den Vorschriften des Gesetzes betreffend das Gantwesen vom 8. Oktober 1936.
-3
-Solange der Pfandgegenstand nicht verkauft ist, kann die Verpfänderin oder der Verpfänder gegen
-die drohende Versteigerung Einsprache erheben, wenn sie oder er die auf dem Pfand haftenden Beträge tatsächlich anbietet.
-4
-Resultiert nach der Versteigerung des Pfandes und nach Abzug der im Verwertungsverfahren bezahl ten Gebühren ein Mehrerlös über den Darlehensbetrag und die Zinsschuld, so hat die Pfandleiherin
-oder der Pfandleiher diesen der Verpfänderin oder dem Verpfänder auszuzahlen beziehungsweise ihr
-oder ihm zur Verfügung zu halten.
-1
+<sup>1</sup> Zur Sicherung der Ansprüche der Verpfänderinnen und Verpfänder sowie des Staates gegenüber der Pfandleihanstalt hat die Pfandleiherin oder der Pfandleiher bei der Finanzverwaltung des Kantons Basel-Stadt eine Kaution von CHF 20'000 in bar zu leisten.
 
-4
+<sup>2</sup> Diese Kaution haftet für Entschädigungsansprüche, welche im Kanton Basel-Stadt eingeklagt werden, sowie für alle Strafen und Kosten, die der Pfandleiherin oder dem Pfandleiher infolge Nichtbeachtung der Bestimmungen über das Pfandleihgewerbe erwachsen.
 
-Trödel- und Pfandleihverordnung
+<sup>3</sup> Die Kaution wird marktüblich verzinst.
 
-562.530
+###### § 26 Auskunftspflicht
 
-Die eingeschriebene Verpfänderin oder der eingeschriebene Verpfänder kann einen allfälligen Mehrerlös innerhalb von fünf Jahren seit der Versteigerung auch ohne Vorweisung des Pfandscheines einfordern, wenn sie oder er sich anderweitig, namentlich mit einem amtlichen Ausweis, legitimieren
-kann.
-5
+<sup>1</sup> Pfandleiherinnen und Pfandleiher sind verpflichtet, den zuständigen Behörden jederzeit Zutritt in ihre Geschäftslokale und Einsicht in sämtliche Unterlagen zu gestatten. Ausserdem sind sie verpflichtet, jede Auskunft über den Geschäftsbetrieb zu erteilen.
 
-§ 25
+###### § 27 Widerruf der Bewilligung
 
-Kautionspflicht
+<sup>1</sup> Die Bewilligung zum Betrieb des Pfandleihgewerbes kann widerrufen werden, wenn
 
-Zur Sicherung der Ansprüche der Verpfänderinnen und Verpfänder sowie des Staates gegenüber der
-Pfandleihanstalt hat die Pfandleiherin oder der Pfandleiher bei der Finanzverwaltung des Kantons Basel-Stadt eine Kaution von CHF 20'000 in bar zu leisten.
-2
-Diese Kaution haftet für Entschädigungsansprüche, welche im Kanton Basel-Stadt eingeklagt werden, sowie für alle Strafen und Kosten, die der Pfandleiherin oder dem Pfandleiher infolge Nichtbeachtung der Bestimmungen über das Pfandleihgewerbe erwachsen.
-3
-Die Kaution wird marktüblich verzinst.
-1
+- a) die Voraussetzungen der Bewilligungserteilung nicht mehr erfüllt sind;
+- b) mit der Bewilligung verbundene Auflagen oder Bedingungen nicht oder nicht mehr erfüllt werden; oder
+- c) die Bestimmungen über die Ausübung des Pfandleihgewerbes verletzt werden.
 
-§ 26
+###### § 28 Schliessung des Betriebes
 
-Auskunftspflicht
+<sup>1</sup> Ein Grund für den Widerruf der Bewilligung im Sinne von § 27 der Verordnung ist namentlich dann gegeben, wenn keine Gewähr für eine ordentliche Betriebsführung mehr besteht.
 
-Pfandleiherinnen und Pfandleiher sind verpflichtet, den zuständigen Behörden jederzeit Zutritt in ihre
-Geschäftslokale und Einsicht in sämtliche Unterlagen zu gestatten. Ausserdem sind sie verpflichtet,
-jede Auskunft über den Geschäftsbetrieb zu erteilen.
-1
+<sup>2</sup> Die Gewähr für eine ordentliche Betriebsführung besteht insbesondere dann nicht mehr, wenn die Räumlichkeiten nicht mehr den Anforderungen für eine reibungslose Abwicklung der Geschäfte genügen, der von der Verordnung geforderte Versicherungsschutz nicht mehr besteht, der Betrieb mehrfach zu polizeilichen bzw. behördlichen Interventionen Anlass gegeben hat oder die Bewilligungsinhaberin oder der Bewilligungsinhaber wegen Straftaten verurteilt wurde, die einen direkten Bezug zur ausgeübten Tätigkeit aufweisen.
 
-§ 27
-1
+<sup>3</sup> Für die Schliessung des Betriebs wird in der Regel eine angemessene Frist gewährt.
 
-Widerruf der Bewilligung
+# IV. Strafbestimmungen
 
-Die Bewilligung zum Betrieb des Pfandleihgewerbes kann widerrufen werden, wenn
-a)
-die Voraussetzungen der Bewilligungserteilung nicht mehr erfüllt sind;
-b) mit der Bewilligung verbundene Auflagen oder Bedingungen nicht oder nicht mehr erfüllt
-werden; oder
-c)
-die Bestimmungen über die Ausübung des Pfandleihgewerbes verletzt werden.
+###### § 29
 
-§ 28
+<sup>1</sup> Wer den Bestimmungen dieser Verordnung sowie den gestützt darauf erlassenen Vorschriften und Anordnungen der zuständigen Behörden zuwiderhandelt, wird mit Busse bestraft. \*
 
-Schliessung des Betriebes
+# V. Übergangs- und Schlussbestimmungen
 
-Ein Grund für den Widerruf der Bewilligung im Sinne von § 27 der Verordnung ist namentlich dann
-gegeben, wenn keine Gewähr für eine ordentliche Betriebsführung mehr besteht.
-2
-Die Gewähr für eine ordentliche Betriebsführung besteht insbesondere dann nicht mehr, wenn die
-Räumlichkeiten nicht mehr den Anforderungen für eine reibungslose Abwicklung der Geschäfte genügen, der von der Verordnung geforderte Versicherungsschutz nicht mehr besteht, der Betrieb mehrfach
-zu polizeilichen bzw. behördlichen Interventionen Anlass gegeben hat oder die Bewilligungsinhaberin
-oder der Bewilligungsinhaber wegen Straftaten verurteilt wurde, die einen direkten Bezug zur ausgeübten Tätigkeit aufweisen.
-3
-Für die Schliessung des Betriebs wird in der Regel eine angemessene Frist gewährt.
-1
+###### § 30 Übergangsbestimmung
 
-IV. Strafbestimmungen
-§ 29
-Wer den Bestimmungen dieser Verordnung zuwiderhandelt, wird nach den §§ 69 und 80 des Übertretungsstrafgesetzes vom 15. Juni 1978 bestraft.
-1
+<sup>1</sup> Mit Wirksamwerden dieser Verordnung behalten bestehende Bewilligungen zum Betrieb einer Pfandleihanstalt bis zu ihrem Ablauf ihre Gültigkeit.
 
-V. Übergangs- und Schlussbestimmungen
-§ 30
+<sup>2</sup> Trödlerinnen und Trödler, die zum Zeitpunkt des Wirksamwerdens dieser Verordnung über eine Bewilligung nach bisherigem Recht verfügen, werden gebührenfrei in das Register gemäss § 3 Abs. 2 aufgenommen.
 
-Übergangsbestimmung
+*Schlussbestimmung*
 
-Mit Wirksamwerden dieser Verordnung behalten bestehende Bewilligungen zum Betrieb einer
-Pfandleihanstalt bis zu ihrem Ablauf ihre Gültigkeit.
-1
+Diese Verordnung ist zu publizieren; sie wird am 1. Juli 2011 wirksam. Auf den gleichen Zeitpunkt wird die Verordnung vom 16. Juni 1934 zum Gesetz über das Hausierwesen, die Wanderlager, den zeitweiligen Gewerbebetrieb, die öffentlichen Aufführungen und Schaustellungen sowie das Trödel und Pfandleihgewerbe vom 7. Dezember 1933 aufgehoben.
 
-5
+KB 25.06.2011
 
-Trödel- und Pfandleihverordnung
+# Änderungstabelle - Nach Beschluss
 
-562.530
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 21.06.2011 | 01.07.2011 | Erlass | Erstfassung | KB 25.06.2011 |
+| 05.05.2020 | 01.07.2020 | § 29 Abs. 1 | geändert | KB 09.05.2020 |
 
-Trödlerinnen und Trödler, die zum Zeitpunkt des Wirksamwerdens dieser Verordnung über eine Bewilligung nach bisherigem Recht verfügen, werden gebührenfrei in das Register gemäss § 3 Abs. 2
-aufgenommen.
-2
+# Änderungstabelle - Nach Artikel
 
-Schlussbestimmung
-Diese Verordnung ist zu publizieren; sie wird am 1. Juli 2011 wirksam. Auf den gleichen Zeitpunkt
-wird die Verordnung vom 16. Juni 1934 zum Gesetz über das Hausierwesen, die Wanderlager, den
-zeitweiligen Gewerbebetrieb, die öffentlichen Aufführungen und Schaustellungen sowie das Trödel
-und Pfandleihgewerbe vom 7. Dezember 1933 aufgehoben.
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 21.06.2011 | 01.07.2011 | Erstfassung | KB 25.06.2011 |
+| § 29 Abs. 1 | 05.05.2020 | 01.07.2020 | geändert | KB 09.05.2020 |
 
-6
+[^1]: SG 211.100.
