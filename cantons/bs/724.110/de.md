@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "724.110"
 title: "Verordnung zum Gesetz über die Nutzung des öffentlichen Raumes"
 lang: "de"
-version: "2020-02-20"
-source: "https://www.lexfind.ch/tolv/187388/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/188901/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5241"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Nutzung des öffentlichen Raumes: Verordnung
 
 Verordnung zum Gesetz über die Nutzung des öffentlichen Raumes
 (NöRV)
-Vom 14. Februar 2017 (Stand 20. Februar 2020)
+Vom 14. Februar 2017 (Stand 1. Juli 2020)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf das Gesetz über die Nutzung des öffentlichen Raumes vom 16. Oktober 2013 unter
 Verweis auf seine Erläuterungen Nr. P151652,
@@ -862,6 +862,9 @@ Nutzungsberechtigten rechtfertigen.
 § 61
 1
 
+2)
+3)
+
 Vollstreckungsmassnahmen
 
 Zur Vollstreckung von Verfügungen ergreift das Tiefbauamt folgende Massnahmen:
@@ -869,14 +872,16 @@ a)
 Ersatzvornahme durch das Tiefbauamt selbst oder durch beauftragte Dritte auf Kosten der
 säumigen oder verhinderten Pflichtigen. Die Kosten sind durch eine besondere Verfügung
 festzusetzen.
-b) Überweisung mit Antrag an die Staatsanwaltschaft wegen Widerhandlung gegen § 56 Übertretungsstrafgesetz.
+2)
+b) Einleitung eines Strafverfahrens wegen Widerhandlung gegen § 48 Abs. 1 NöRG und § 14
+Abs. 1 lit. a des Übertretungsstrafgesetzes (ÜStG) vom 13. Februar 2019 .
+3)
 c)
-Überweisung mit Antrag an die Staatsanwaltschaft wegen Ungehorsams nach Art. 292 des
-Schweizerischen Strafgesetzbuches, soweit keine andere Strafbestimmung anwendbar ist.
-
-Bevor das Tiefbauamt zu Zwangsmitteln greift, droht es sie den Pflichtigen an und räumt ihnen eine
-angemessene Erfüllungsfrist ein.
-2
+Einleitung eines Strafverfahrens wegen Ungehorsams nach Art. 292 des Schweizerischen
+Strafgesetzbuches vom 21. Dezember 1937, soweit keine andere Strafbestimmung anwendbar
+ist.
+Fassung vom 5. Mai 2020, in Kraft seit 1. Juli 2020 (KB 09.05.2020)
+Fassung vom 5. Mai 2020, in Kraft seit 1. Juli 2020 (KB 09.05.2020)
 
 11
 
@@ -884,8 +889,11 @@ Nutzung des öffentlichen Raumes: Verordnung
 
 724.110
 
-Bei den Ersatzmassnahmen kann das Tiefbauamt auf die Androhung und die Einräumung einer Erfüllungsfrist verzichten, wenn Gefahr im Verzug ist oder wenn aufgrund der Kürze der bewilligten Nutzungsdauer die Androhung und Einräumung einer Erfüllungsfrist ins Leere laufen würde.
+Bevor das Tiefbauamt zu Zwangsmitteln greift, droht es sie den Pflichtigen an und räumt ihnen eine
+angemessene Erfüllungsfrist ein.
 3
+Bei den Ersatzmassnahmen kann das Tiefbauamt auf die Androhung und die Einräumung einer Erfüllungsfrist verzichten, wenn Gefahr im Verzug ist oder wenn aufgrund der Kürze der bewilligten Nutzungsdauer die Androhung und Einräumung einer Erfüllungsfrist ins Leere laufen würde.
+2
 
 § 62
 
