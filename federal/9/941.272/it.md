@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/832"
 title: "Ordinanza del 21 novembre 2012 sull'Istituto federale di metrologia (OIFM)"
 short: "OIFM"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/832/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-832-20180101-it-pdf-a.pdf"
+version: "2020-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/832/20200701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-832-20200701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’Istituto federale di metrologia
 941.272
 
 (OIFM)
-del 21 novembre 2012 (Stato 1° gennaio 2018)
+del 21 novembre 2012 (Stato 1° luglio 2020)
 
 Il Consiglio federale svizzero,
 visti gli articoli 1 capoverso 3, 3 capoversi 4 e 5, 4 capoverso 2, 7, 9 capoverso 2 e
@@ -31,7 +31,6 @@ Ragione sociale e sede
 1 L’Istituto federale di metrologia (METAS) è iscritto nel registro di commercio
 
 sotto la seguente denominazione:
-
 Eidgenössisches Institut für Metrologie METAS
 Institut fédéral de métrologie METAS
 Istituto federale di metrologia METAS
@@ -46,7 +45,6 @@ Rappresentanza in organizzazioni e associazioni internazionali
 
 misure conformemente al Trattato del 20 maggio 18752 sullo stabilimento di un
 Ufficio internazionale di pesi e misure (Convenzione del metro).
-
 2 Rappresenta inoltre la Svizzera in seno al Comitato dell’Organizzazione interna-
 
 zionale di metrologia legale conformemente alla Convenzione del 12 ottobre 19553
@@ -76,20 +74,17 @@ Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 
 1
 
 941.272
+b.
 
 Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
-b.
-
 fornisce prestazioni tecnico-scientifiche per l’Amministrazione federale delle dogane; effettua in particolare analisi chimiche;
 
-c.
-
-fornisce prestazioni tecnico-scientifiche per l’Ufficio federale della sicurezza
-alimentare e di veterinaria; fatti salvi gli articoli 56 e 57 capoverso 4
-dell’ordinanza del 16 dicembre 20165 sull’esecuzione della legislazione sulle
-derrate alimentari, funge in particolare da laboratorio nazionale di riferimento secondo l’articolo 43 della legge del 20 giugno 20146 sulle derrate alimentari;
-
+c.5 fornisce prestazioni tecnico-scientifiche per l’Ufficio federale della sicurezza
+alimentare e di veterinaria; fatto salvo l’articolo 60 dell’ordinanza del 27
+maggio 20206 sull’esecuzione della legislazione sulle derrate alimentari,
+funge in particolare da laboratorio nazionale di riferimento secondo
+l’articolo 43 della legge del 20 giugno 20147 sulle derrate alimentari;
 d.
 
 fornisce prestazioni tecnico-scientifiche per l’Ufficio federale della sanità
@@ -104,17 +99,16 @@ Istituti designati
 1 Dopo aver consultato il Consiglio dell’Istituto, il METAS può incaricare persone
 
 di diritto pubblico o privato (istituti designati) di adempiere i compiti di cui all’articolo 3 capoverso 2 lettere a–d LIFM.
-
 2 L’istituto designato deve garantire il perfetto adempimento dei compiti. In merito
 
 ai compiti previsti nell’articolo 3 capoverso 2 lettere a e b LIFM deve in particolare
 soddisfare i requisiti dell’«Arrangement de reconnaissance mutuelle des étalons
 nationaux de mesure et des certificats d’étalonnage et de mesurage émis par les
 laboratoires nationaux de métrologie» del 14 ottobre 1999, riveduto nell’ottobre
-20037.
+20038.
 3 Il METAS conclude con l’istituto designato un contratto di diritto pubblico che
-regola in particolare i seguenti punti:
 
+regola in particolare i seguenti punti:
 a.
 
 i compiti dell’istituto designato;
@@ -144,6 +138,7 @@ Indennità dei membri del Consiglio dell’Istituto
 5
 6
 7
+8
 
 2
 
@@ -155,6 +150,7 @@ b.
 
 indennità giornaliera per seduta degli altri membri: 2200 franchi.
 
+Nuovo testo giusta l’art. 117 n. 1 dell’O del 27 mag. 2020 sull’esecuzione della legislazione sulle derrate alimentari, in vigore dal 1° lug. 2020 (RU 2020 2465).
 RS 817.042
 RS 817.0
 Il testo dell’Arrangement è consultabile in francese e in inglese presso l’Istituto federale
@@ -167,8 +163,8 @@ Istituto federale di metrologia. O
 
 2 L’indennità giornaliera per seduta include il lavoro di preparazione della stessa.
 3 Il rimborso delle spese è disciplinato dalle corrispondenti disposizioni applicabili
-
 al personale federale.
+
 Art. 6
 
 Rapporti di lavoro del direttore
@@ -177,12 +173,11 @@ Rapporti di lavoro del direttore
 
 zione della collaborazione proficua con il capo del Dipartimento federale di giustizia
 e polizia costituisce motivo di disdetta ordinaria per il venir meno di una condizione
-di assunzione legale o contrattuale conformemente alla legge del 24 marzo 20008 sul
+di assunzione legale o contrattuale conformemente alla legge del 24 marzo 20009 sul
 personale federale (LPers).
 2 In caso di disdetta secondo il capoverso 1, il direttore ha diritto a un’indennità
 
 corrispondente a un anno di stipendio.
-
 3 Non viene versata alcuna indennità al direttore che:
 
 a.
@@ -202,7 +197,7 @@ riceve una rendita di vecchiaia della previdenza professionale.
 un anno dalla risoluzione del rapporto di lavoro con il METAS deve restituire
 l’indennità al METAS in proporzione al numero di mesi di assunzione nell’anno in
 questione presso il nuovo datore di lavoro.
-Art. 6a9
+Art. 6a10
 
 Rapporto di lavoro a tempo determinato
 
@@ -226,8 +221,8 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2013.
 
-8
 9
+10
 
 RS 172.220.1
 Introdotto dal n. I dell’O del 26 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 2143).
@@ -242,9 +237,9 @@ Allegato
 (art. 7)
 
 Modifica del diritto vigente
-…10
+...11
 
-10
+11
 
 4
 
