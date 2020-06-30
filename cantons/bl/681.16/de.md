@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "681.16"
 title: "Verordnung über die Organisation und Durchführung der Qualifikationsverfahren der beruflichen Grundbildung"
 lang: "de"
-version: "2016-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/681.16/versions/2647/show_as_json"
+version: "2020-07-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/681.16/versions/2687/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1879"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Organisation und Durchführung der Qualifikationsverfahr
 
 (Prüfungsverordnung)
 
-Vom 17.03.2009 (Stand 01.01.2016)
+Vom 17.03.2009 (Stand 01.07.2020)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -135,7 +135,7 @@ beschliesst:
 
 <sup>2<sup>quater</sup></sup> Nur die gemäss Abs. 2<sup>ter</sup> genehmigten Kostensteigerungen unterliegen dem Weiterverrechnungsverzicht gemäss Abs. 2<sup>bis</sup>. \*
 
-<sup>3</sup> Kandidatinnen und Kandidaten, die nach Art. 31 und Art. 32 BBV das Qualifikationsverfahren ablegen, haben die Kosten gemäss Art. 39 Abs. 2 BBV selber zu tragen.
+<sup>3</sup> … \*
 
 ###### § 13 Zutritt zu den Qualifikationsverfahren
 
@@ -223,6 +223,7 @@ GS 36.1015
 | 30.06.2015 | 01.01.2016 | § 12 Abs. 2<sup>bis</sup> | eingefügt | GS 2015.042 |
 | 30.06.2015 | 01.01.2016 | § 12 Abs. 2<sup>ter</sup> | eingefügt | GS 2015.042 |
 | 30.06.2015 | 01.01.2016 | § 12 Abs. 2<sup>quater</sup> | eingefügt | GS 2015.042 |
+| 16.06.2020 | 01.07.2020 | § 12 Abs. 3 | aufgehoben | GS 2020.059 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -236,6 +237,7 @@ GS 36.1015
 | § 12 Abs. 2<sup>bis</sup> | 30.06.2015 | 01.01.2016 | eingefügt | GS 2015.042 |
 | § 12 Abs. 2<sup>ter</sup> | 30.06.2015 | 01.01.2016 | eingefügt | GS 2015.042 |
 | § 12 Abs. 2<sup>quater</sup> | 30.06.2015 | 01.01.2016 | eingefügt | GS 2015.042 |
+| § 12 Abs. 3 | 16.06.2020 | 01.07.2020 | aufgehoben | GS 2020.059 |
 
 [^1]: SGS 100
 [^2]: SGS 640
