@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "178.101"
 title: "Reglement betreffend das Notariatsgesetz"
 lang: "fr"
-version: "2019-12-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/178.101/versions/2569/show_as_json"
+version: "2020-07-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/178.101/versions/2682/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18940"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement<br>concernant la loi sur le notariat
 
 (RLN)
 
-du 07.09.2005 (état 01.12.2019)
+du 07.09.2005 (état 01.07.2020)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -396,7 +396,7 @@ Le notaire dit au déclarant: "Vous jurez (ou vous promettez) que la déclaratio
 
 <sup>3</sup> Si une minute déposée aux archives doit être déposée en justice, ou si un testateur veut retirer un testament, il est procédé conformément à l'article 105 de la loi sur le notariat.
 
-<sup>4</sup> Pour le surplus, le règlement concernant les archives des organismes de l'Etat du 17 novembre 1982 est réservé.
+<sup>4</sup> … \*
 
 # 9 Actes pour cause de mort
 
@@ -491,6 +491,7 @@ RCV BO/Abl. 46/2005
 | 16.10.2019 | 01.12.2019 | Art. 14 al. 4 | introduit | RO/AGS 2019-088 |
 | 16.10.2019 | 01.12.2019 | Titre T1 | introduit | RO/AGS 2019-088 |
 | 16.10.2019 | 01.12.2019 | Art. T1-1 | introduit | RO/AGS 2019-088 |
+| 06.07.2020 | 01.07.2020 | Art. 43 al. 4 | abrogé | RO/AGS 2020-052 |
 
 # Tableau des modifications par disposition
 
@@ -511,5 +512,6 @@ RCV BO/Abl. 46/2005
 | Art. 20 al. 1 | 04.12.2013 | 01.03.2014 | modifié | BO/Abl. 9/2014 |
 | Art. 20 al. 2 | 10.12.2007 | 01.01.2008 | abrogé | BO/Abl. 50/2007 |
 | Art. 21 al. 1 | 18.06.2014 | 01.01.2015 | modifié | BO/Abl. 26/2014 |
+| Art. 43 al. 4 | 06.07.2020 | 01.07.2020 | abrogé | RO/AGS 2020-052 |
 | Titre T1 | 16.10.2019 | 01.12.2019 | introduit | RO/AGS 2019-088 |
 | Art. T1-1 | 16.10.2019 | 01.12.2019 | introduit | RO/AGS 2019-088 |
