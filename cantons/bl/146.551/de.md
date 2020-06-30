@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "146.551"
 title: "Verordnung über die Gebühren der Hauptabteilung Berufsbildung und Berufsberatung der Dienststelle Berufsbildung, Mittelschulen und Hochschulen (BMH)"
 lang: "de"
-version: "2018-07-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/146.551/versions/2685/show_as_json"
+version: "2020-07-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/146.551/versions/2686/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3090"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Gebühren der Hauptabteilung Berufsbildung und Berufsberatung der Dienststelle Berufsbildung, Mittelschulen und Hochschulen (BMH) \*
 
-Vom 09.03.2010 (Stand 01.07.2018)
+Vom 09.03.2010 (Stand 01.07.2020)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -38,7 +38,7 @@ beschliesst:
 
 - a. Gebühr für Umtriebe bei Abmeldung vom Qualifikationsverfahren ohne triftige Gründe nach Erhalt des Aufgebotes
 - b. Gebühr für Umtriebe bei unentschuldigtem Fernbleiben vom Qualifikationsverfahren (Material wird separat verrechnet)
-- c. Gebühr für die Begleitung von Dossiers bei Eintritt in andere Qualifikationsverfahren gemäss Art. 31 der Bundesverordnung vom 19. November 2003[^3] über die Berufsbildung
+- c. \* …
 
 ###### § 4 Dienstleistungsgebühren
 
@@ -62,7 +62,7 @@ beschliesst:
 
 ###### § 7 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung vom 3. Dezember 2002[^4] über die Gebühren des Amtes für Berufsbildung wird aufgehoben.
+<sup>1</sup> Die Verordnung vom 3. Dezember 2002[^3] über die Gebühren des Amtes für Berufsbildung wird aufgehoben.
 
 ###### § 8 Inkrafttreten
 
@@ -83,6 +83,7 @@ GS 37.0035
 | 10.04.2018 | 01.07.2018 | § 4 Abs. 1 | geändert | GS 2018.026 |
 | 10.04.2018 | 01.07.2018 | § 5 Abs. 1 | geändert | GS 2018.026 |
 | 10.04.2018 | 01.07.2018 | § 6 Abs. 1 | geändert | GS 2018.026 |
+| 16.06.2020 | 01.07.2020 | § 3 Abs. 1, Bst. c. | aufgehoben | GS 2020.059 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -94,11 +95,11 @@ GS 37.0035
 | § 1 Abs. 1 | 10.04.2018 | 01.07.2018 | geändert | GS 2018.026 |
 | § 2 Abs. 1 | 10.04.2018 | 01.07.2018 | geändert | GS 2018.026 |
 | § 3 Abs. 1 | 10.04.2018 | 01.07.2018 | geändert | GS 2018.026 |
+| § 3 Abs. 1, Bst. c. | 16.06.2020 | 01.07.2020 | aufgehoben | GS 2020.059 |
 | § 4 Abs. 1 | 10.04.2018 | 01.07.2018 | geändert | GS 2018.026 |
 | § 5 Abs. 1 | 10.04.2018 | 01.07.2018 | geändert | GS 2018.026 |
 | § 6 Abs. 1 | 10.04.2018 | 01.07.2018 | geändert | GS 2018.026 |
 
 [^1]: SGS 146.55
 [^2]: SR 412.10
-[^3]: SR 412.101
-[^4]: GS 34.707
+[^3]: GS 34.707
