@@ -5,857 +5,364 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/251"
 title: "Zollverordnung des EFD vom 4. April 2007 (ZV-EFD)"
 short: "ZV-EFD"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/251/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-251-20190101-de-pdf-a.pdf"
-format: "pdf"
+version: "2020-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/251/20200701/de/xml/fedlex-data-admin-ch-eli-cc-2007-251-20200701-de-xml-1.xml"
+format: "akn"
 ---
 
-Zollverordnung des EFD
-
 631.011
+
+Zollverordnung des EFD
 
 (ZV-EFD)
-vom 4. April 2007 (Stand am 1. Januar 2019)
+
+vom 4. April 2007 (Stand am 1. Juli 2020)
 
 Das Eidgenössische Finanzdepartement (EFD),
-gestützt auf die Artikel 3 Absatz 5, 8 Absatz 1 Buchstabe b, 73 Absatz 2,
-74 Absatz 4, 97 Absatz 3 des Zollgesetzes vom 18. März 20051 (ZG),
-die Artikel 66 Absatz 3, 68 Absatz 3, 119 Absatz 2, 187, 188 Absatz 2, 218,
-221 Absatz 3 der Zollverordnung vom 1. November 20062 (ZV),
-und auf die Artikel 20 Absatz 2 und 20a der Organisationsverordnung für
-das Eidgenössische Finanzdepartement vom 11. Dezember 20003 (OV-EFD),
+
+gestützt auf die Artikel 3 Absatz 5, 8 Absatz 1 Buchstabe b, 73 Absatz 2, <br>74 Absatz 4, 97 Absatz 3 des Zollgesetzes vom 18. März 2005[^1] (ZG), <br>die Artikel 66 Absatz 3, 68 Absatz 3, 119 Absatz 2, 187, 188 Absatz 2, 218, <br>221 Absatz 3 der Zollverordnung vom 1. November 2006[^2] (ZV), <br>und auf die Artikel 20 Absatz 2 und 20*a* der Organisationsverordnung für <br>das Eidgenössische Finanzdepartement vom 11. Dezember 2000[^3] (OV-EFD),
+
 verordnet:
 
-1. Abschnitt: Geschenksendungen
+# 1. Abschnitt: Geschenksendungen
+
 (Art. 8 Abs. 1 Bst. b ZG)
 
-Art. 1
-1 Von Privatpersonen mit Wohnsitz im Zollausland an Privatpersonen mit Wohnsitz
+###### Art. 1
 
-im Zollgebiet gesandte Geschenke sind bis zu einem Wert von 100 Franken pro
-Sendung zollfrei.
-2 Von der Wertfreigrenze nach Absatz 1 ausgenommen sind:
+<sup>1</sup> Von Privatpersonen mit Wohnsitz im Zollausland an Privatpersonen mit Wohnsitz im Zollgebiet gesandte Geschenke sind bis zu einem Wert von 100 Franken pro Sendung zollfrei.
 
-a.
+<sup>2</sup>
 
-Tabakfabrikate;
+Von der Wertfreigrenze nach Absatz 1 ausgenommen sind:
 
-b.
+- a. Tabakfabrikate;
+- b. alkoholische Getränke.
 
-alkoholische Getränke.
+# 2. Abschnitt: Reiseverkehr
 
-2. Abschnitt: Reiseverkehr
-Art. 24
+###### Art. 2[^4]
 
-AS 2007 1617
-1
-SR 631.0
-2
-SR 631.01
-3
-[AS 2001 267, 2003 1801 Art. 19 2122 3687 Anhang Ziff. II 1, 2007 1409, 2008 2181
-Ziff. II 1 5363 Anhang Ziff. 2. AS 2010 635 Art. 28]. Siehe heute: die Organisationsverordnung für das eidgenössische Finanzdepartement vom 17. Febr. 2010 (SR 172.215.1).
-4
-Aufgehoben durch Ziff. I der V des EFD vom 2. April 2014, mit Wirkung seit
-1. Juli 2014 (AS 2014 983).
+###### Art. 3 ...[^5] (Art. 16 ZG; Art. 68 Abs. 3 ZV)
 
-1
+<sup>1</sup> Für zollpflichtige Waren des Reiseverkehrs gelten die Pauschalansätze nach Anhang 1.
 
-631.011
-Art. 3
+<sup>2</sup> In den Pauschalansätzen inbegriffen sind die Zollabgaben, die Bier-, Tabak- und Mineralölsteuer sowie die Monopolgebühr.
 
-Zollordnung im Allgemeinen
+<sup>3</sup> In den Pauschalansätzen nicht inbegriffen sind die Mehrwertsteuer und alle übrigen Steuern und Gebühren.
 
-…5
-(Art. 16 ZG; Art. 68 Abs. 3 ZV)
+# 3. Abschnitt: Grenzweidegang
 
-1 Für zollpflichtige Waren des Reiseverkehrs gelten die Pauschalansätze nach An-
-
-hang 1.
-2 In den Pauschalansätzen inbegriffen sind die Zollabgaben, die Bier-, Tabak- und
-
-Mineralölsteuer sowie die Monopolgebühr.
-3 In den Pauschalansätzen nicht inbegriffen sind die Mehrwertsteuer und alle übri-
-
-gen Steuern und Gebühren.
-
-3. Abschnitt: Grenzweidegang
-Art. 4
-
-Begriffe
-(Art. 43 Abs. 1 Bst. a ZG; Art. 119 Abs. 2 ZV)
+###### Art. 4 Begriffe (Art. 43 Abs. 1 Bst. a ZG; Art. 119 Abs. 2 ZV)
 
 Für den Grenzweidegang bedeuten:
-a.
 
-Tiere: Tiere der Pferde-, Rinder-, Schaf-, Ziegen- und Schweinegattung;
+- a. *Tiere:*Tiere der Pferde-, Rinder-, Schaf-, Ziegen- und Schweinegattung;
+- b. *inländische* *Tiere:* Tiere mit ordentlichem Standplatz im Zollgebiet;
+- c. *ausländische* *Tiere:* Tiere mit ordentlichem Standplatz im Zollausland;
+- d. *Grenzweidegang:* Weideaufenthalt inländischer Tiere im Zollausland oder ausländischer Tiere im Zollgebiet für die Dauer von mehr als einem Tag;
+- e. *Herkunftsland:* Land, in dem die Tiere ihre ordentlichen Standplätze haben.
 
-b.
-
-inländische Tiere: Tiere mit ordentlichem Standplatz im Zollgebiet;
-
-c.
-
-ausländische Tiere: Tiere mit ordentlichem Standplatz im Zollausland;
-
-d.
-
-Grenzweidegang: Weideaufenthalt inländischer Tiere im Zollausland oder
-ausländischer Tiere im Zollgebiet für die Dauer von mehr als einem Tag;
-
-e.
-
-Herkunftsland: Land, in dem die Tiere ihre ordentlichen Standplätze haben.
-
-Art. 5
-
-Anmeldepflichtige Person
-(Art. 43 Abs. 1 Bst. a ZG; Art. 119 Abs. 2 ZV)
+###### Art. 5 Anmeldepflichtige Person (Art. 43 Abs. 1 Bst. a ZG; Art. 119 Abs. 2 ZV)
 
 Anmeldepflichtige Person ist die Tierhalterin oder der Tierhalter.
-Art. 6
 
-Zuständigkeit
-(Art. 43 Abs. 1 Bst. a ZG; Art. 119 Abs. 2 ZV)
+###### Art. 6 Zuständigkeit (Art. 43 Abs. 1 Bst. a ZG; Art. 119 Abs. 2 ZV)
 
 Die Oberzolldirektion bestimmt die Zollstellen, die für die Veranlagung des Grenzweidegangs zuständig sind.
-Art. 7
 
-Anmeldung des Grenzweidegangs
-(Art. 43 Abs. 1 Bst. a ZG; Art. 119 Abs. 2 ZV)
+###### Art. 7 Anmeldung des Grenzweidegangs (Art. 43 Abs. 1 Bst. a ZG; Art. 119 Abs. 2 ZV)
 
-1 Die Tierhalterin oder der Tierhalter muss das Eintreffen einer Herde der Zollstelle
+<sup>1</sup> Die Tierhalterin oder der Tierhalter muss das Eintreffen einer Herde der Zollstelle zwei Tage im Voraus melden.
 
-zwei Tage im Voraus melden.
-2 Die Zollstelle entscheidet über Zeit und Ort der Veranlagung.
+<sup>2</sup> Die Zollstelle entscheidet über Zeit und Ort der Veranlagung.
 
-5
+###### Art. 8 Voraussetzungen für den Grenzweidegang (Art. 43 Abs. 1 Bst. a ZG; Art. 119 Abs. 2 ZV)
 
-2
+<sup>1</sup> Die Tierhalterin oder der Tierhalter muss nachweisen, dass für den Grenzweidegang die nach Gattung und Tierzahl erforderlichen Weideplätze oder Futtervorräte zur Verfügung stehen.
 
-Aufgehoben durch Ziff. I der V des EFD vom 2. April 2014, mit Wirkung seit
-1. Juli 2014 (AS 2014 983).
+<sup>2</sup> Die Tiere müssen vor einem Grenzweidegang für mindestens einen Monat in ihrem Herkunftsland gewesen sein.
 
-Zollverordnung des EFD
+###### Art. 9 Tier- und Geräteverzeichnis (Art. 43 Abs. 1 Bst. a ZG; Art. 119 Abs. 2 ZV)
 
-Art. 8
+<sup>1</sup> Mit der Zollanmeldung ist ein Tier- und ein Geräteverzeichnis abzugeben.
 
-631.011
+<sup>2</sup>
 
-Voraussetzungen für den Grenzweidegang
-(Art. 43 Abs. 1 Bst. a ZG; Art. 119 Abs. 2 ZV)
+Das Tierverzeichnis muss folgende Angaben enthalten:
 
-1 Die Tierhalterin oder der Tierhalter muss nachweisen, dass für den Grenzweide-
+- a. Anzahl, Gattung, Rasse, Geschlecht, Alter, Herkunftsort und Identitätsmerkmale der Tiere;
+- b. Anzahl der trächtigen Tiere mit Angabe des ungefähren Zeitpunktes der Geburt;
+- c. Anzahl der Nutztiere, sofern die Milch oder die daraus hergestellten Milchprodukte ins Zollgebiet eingeführt werden sollen;
+- d. Ort des Grenzweideganges;
+- e. Name und Adresse der Tiereigentümerin oder des Tiereigentümers.
 
-gang die nach Gattung und Tierzahl erforderlichen Weideplätze oder Futtervorräte
-zur Verfügung stehen.
-2 Die Tiere müssen vor einem Grenzweidegang für mindestens einen Monat in ihrem
+<sup>3</sup> Im Geräteverzeichnis sind die Gegenstände, die zur Bewirtschaftung dienen oder zum Haushalt der Tierhalterin oder des Tierhalters gehören, detailliert aufzuführen.
 
-Herkunftsland gewesen sein.
-Art. 9
+###### Art. 10 Viehregister (Art. 43 Abs. 1 Bst. a ZG; Art. 119 Abs. 2 ZV)
 
-Tier- und Geräteverzeichnis
-(Art. 43 Abs. 1 Bst. a ZG; Art. 119 Abs. 2 ZV)
+<sup>1</sup> Die Tierhalterin oder der Tierhalter muss während der Dauer des Grenzweideganges ein Viehregister führen. Alle Veränderungen in der Zahl der Tiere, namentlich Geburt, Tod oder Verkauf, sind unter Angabe des Datums einzutragen.
 
-1 Mit der Zollanmeldung ist ein Tier- und ein Geräteverzeichnis abzugeben.
-2 Das Tierverzeichnis muss folgende Angaben enthalten:
+<sup>2</sup> Bei der Rückkehr der Tiere in das Herkunftsland muss die Tierhalterin oder der Tierhalter das Register der Zollstelle vorlegen.
 
-a.
+###### Art. 11 Jungtiere (Art. 43 Abs. 1 Bst. a ZG; Art. 119 Abs. 2 ZV)
 
-Anzahl, Gattung, Rasse, Geschlecht, Alter, Herkunftsort und Identitätsmerkmale der Tiere;
+<sup>1</sup> Im Zollgebiet geborene Tiere müssen spätestens mit der Herde ins Herkunftsland ausgeführt werden. Sie sind zum Ausfuhrverfahren anzumelden.
 
-b.
+<sup>2</sup> Im Zollausland geborene Tiere sind zum Verfahren der Überführung in den zollrechtlich freien Verkehr anzumelden. Sie sind zollfrei, wenn sie im Viehregister vermerkt sind und spätestens mit der Herde ins Zollgebiet verbracht werden.
 
-Anzahl der trächtigen Tiere mit Angabe des ungefähren Zeitpunktes der Geburt;
+###### Art. 12 Milch und Milchprodukte (Art. 43 Abs. 1 Bst. a ZG; Art. 119 Abs. 2 ZV)
 
-c.
+<sup>1</sup> Milch und Milchprodukte der Nutztiere, die im Tierverzeichnis nach Artikel 9 Absatz 2 aufgeführt sind, sind zollfrei.
 
-Anzahl der Nutztiere, sofern die Milch oder die daraus hergestellten Milchprodukte ins Zollgebiet eingeführt werden sollen;
+<sup>2</sup> Milchprodukte von inländischen Tieren müssen innerhalb eines Monats nach der Wiedereinfuhr der Tiere ins Zollgebiet verbracht werden.
 
-d.
+<sup>3</sup> Milch und Milchprodukte von ausländischen Tieren müssen der Zollstelle nur gemeldet werden, wenn sie aus dem Zollgebiet verbracht werden.
 
-Ort des Grenzweideganges;
+###### Art. 13 Tote Tiere (Art. 43 Abs. 1 Bst. a ZG; Art. 119 Abs. 2 ZV)
 
-e.
+<sup>1</sup> Frisches Fleisch, rohe Häute und Felle von im Zollausland gestorbenen oder notgeschlachteten inländischen Tieren sind zollfrei.
 
-Name und Adresse der Tiereigentümerin oder des Tiereigentümers.
+<sup>2</sup> Im Zollgebiet gestorbene oder notgeschlachtete ausländische Tiere müssen nicht ausgeführt werden, wenn sie im Zollgebiet vernichtet werden. Der Zollstelle ist eine amtliche Bescheinigung über die Vernichtung vorzuweisen.
 
-3 Im Geräteverzeichnis sind die Gegenstände, die zur Bewirtschaftung dienen oder
+###### Art. 14[^6] Kontrollen (Art. 43 Abs. 1 Bst. a ZG; Art. 119 Abs. 2 ZV)
 
-zum Haushalt der Tierhalterin oder des Tierhalters gehören, detailliert aufzuführen.
-Art. 10
+Die Eidgenössische Zollverwaltung (EZV) ist berechtigt, während der Dauer des Grenzweideganges das Viehregister zu überprüfen.
 
-Viehregister
-(Art. 43 Abs. 1 Bst. a ZG; Art. 119 Abs. 2 ZV)
+# 4. Abschnitt: Zollschuld
 
-1 Die Tierhalterin oder der Tierhalter muss während der Dauer des Grenzweide-
-
-ganges ein Viehregister führen. Alle Veränderungen in der Zahl der Tiere, namentlich Geburt, Tod oder Verkauf, sind unter Angabe des Datums einzutragen.
-2 Bei der Rückkehr der Tiere in das Herkunftsland muss die Tierhalterin oder der
-
-Tierhalter das Register der Zollstelle vorlegen.
-Art. 11
-
-Jungtiere
-(Art. 43 Abs. 1 Bst. a ZG; Art. 119 Abs. 2 ZV)
-
-1 Im Zollgebiet geborene Tiere müssen spätestens mit der Herde ins Herkunftsland
-
-ausgeführt werden. Sie sind zum Ausfuhrverfahren anzumelden.
-2 Im Zollausland geborene Tiere sind zum Verfahren der Überführung in den zoll-
-
-rechtlich freien Verkehr anzumelden. Sie sind zollfrei, wenn sie im Viehregister
-vermerkt sind und spätestens mit der Herde ins Zollgebiet verbracht werden.
-
-3
-
-631.011
-Art. 12
-
-Zollordnung im Allgemeinen
-
-Milch und Milchprodukte
-(Art. 43 Abs. 1 Bst. a ZG; Art. 119 Abs. 2 ZV)
-
-1 Milch und Milchprodukte der Nutztiere, die im Tierverzeichnis nach Artikel 9
-
-Absatz 2 aufgeführt sind, sind zollfrei.
-2 Milchprodukte von inländischen Tieren müssen innerhalb eines Monats nach der
-
-Wiedereinfuhr der Tiere ins Zollgebiet verbracht werden.
-3 Milch und Milchprodukte von ausländischen Tieren müssen der Zollstelle nur
-
-gemeldet werden, wenn sie aus dem Zollgebiet verbracht werden.
-Art. 13
-
-Tote Tiere
-(Art. 43 Abs. 1 Bst. a ZG; Art. 119 Abs. 2 ZV)
-
-1 Frisches Fleisch, rohe Häute und Felle von im Zollausland gestorbenen oder not-
-
-geschlachteten inländischen Tieren sind zollfrei.
-2 Im Zollgebiet gestorbene oder notgeschlachtete ausländische Tiere müssen nicht
-
-ausgeführt werden, wenn sie im Zollgebiet vernichtet werden. Der Zollstelle ist eine
-amtliche Bescheinigung über die Vernichtung vorzuweisen.
-Art. 146
-
-Kontrollen
-(Art. 43 Abs. 1 Bst. a ZG; Art. 119 Abs. 2 ZV)
-
-Die Eidgenössische Zollverwaltung (EZV) ist berechtigt, während der Dauer des
-Grenzweideganges das Viehregister zu überprüfen.
-
-4. Abschnitt: Zollschuld
-Art. 157
-
-Zahlungsweise
-(Art. 73 Abs. 2 ZG)
+###### Art. 15[^7] Zahlungsweise (Art. 73 Abs. 2 ZG)
 
 Die Zollschuld kann wie folgt bezahlt werden:
 
-6
-7
+- a. im Rahmen des zentralisierten Abrechnungsverfahrens der EZV (ZAZ): bargeldlos gegen Rechnung;
+- b. bar in Schweizerfranken;
+- c. bar in von der EZV anerkannten ausländischen Währungen zu von dieser festgelegten Wechselkursen;
+- d. mittels von der EZV anerkannter Kredit- oder Debitkarten;
+- e. mittels von der EZV anerkannter Schecks.
 
-4
+###### Art. 16 Zahlungserleichterungen (Art. 73 Abs. 2 ZG)
 
-a.
+<sup>1</sup> Im Rahmen des ZAZ beträgt die Zahlungsfrist höchstens 60 Tage, sofern eine entsprechende Barhinterlage geleistet wird.
 
-im Rahmen des zentralisierten Abrechnungsverfahrens der EZV (ZAZ): bargeldlos gegen Rechnung;
+<sup>2</sup> Die EZV[^8] kann auf Gesuch hin Ratenzahlungen bewilligen, wenn die Zahlung der gesamten Zollschuld aufgrund der Verhältnisse der Zollschuldnerin oder des Zollschuldners zu erheblichen wirtschaftlichen oder sozialen Schwierigkeiten führen würde.
 
-b.
+###### Art. 17[^9] Verzugs- und Vergütungszins (Art. 74 Abs. 2 und 4 ZG; Art. 187 Abs. 1 und 188 Abs. 2 ZV)
 
-bar in Schweizerfranken;
+Für die Höhe des Verzugs- und des Vergütungszinses sowie für die Ausnahme von der Zinspflicht gilt die Verordnung des EFD vom 11. Dezember 2009[^10] über die Verzugs- und die Vergütungszinssätze.
 
-c.
+# 5. Abschnitt: Zollpfandverwertung und Verwertung von Wertpapieren
 
-bar in von der EZV anerkannten ausländischen Währungen zu von dieser
-festgelegten Wechselkursen;
+###### Art. 18[^11]
 
-d.
+###### Art. 19 Bekanntmachung der Versteigerung (Art. 87 Abs. 3 ZG; Art. 221d ZV)[^12]
 
-mittels von der EZV anerkannter Kredit- oder Debitkarten;
+<sup>1</sup> Die EZV macht die Versteigerung eines Zollpfands öffentlich bekannt.
 
-e.
+<sup>2</sup>
 
-mittels von der EZV anerkannter Schecks.
+Sie informiert mit eingeschriebenem Brief folgende Personen über die Verwertung, sofern diese der EZV bekannt sind und Wohnsitz oder ein Zustelldomizil in der Schweiz haben:[^13]
 
-Fassung gemäss Ziff. I der V des EFD vom 19. Okt. 2016, in Kraft seit 1. Jan. 2017
-(AS 2016 3681).
-Fassung gemäss Ziff. I der V des EFD vom 19. Okt. 2016, in Kraft seit 1. Jan. 2017
-(AS 2016 3681).
+- a. die Zollschuldnerin oder den Zollschuldner bzw. die Bürgin oder den Bürgen;
+- b. die Eigentümerin oder den Eigentümer des Zollpfands;
+- c. die Personen, in deren Besitz oder Gewahrsam sich die Ware oder Sache befindet.
 
-Zollverordnung des EFD
+###### Art. 20 Steigerungsbedingungen (Art. 87 Abs. 3 ZG; Art. 221d ZV)[^14]
 
-Art. 16
+<sup>1</sup>
 
-631.011
+Die EZV stellt vor der Versteigerung die Steigerungsbedingungen auf. Diese enthalten:
 
-Zahlungserleichterungen
-(Art. 73 Abs. 2 ZG)
+- a. die Art des Ausrufs der zu versteigernden Waren (einzeln oder partienweise);
+- b. den Mindestzuschlagspreis;
+- c. die Zahlungsweise; und
+- d. den Hinweis, dass keine Gewährleistung für die versteigerten Waren erfolgt (Art. 234 Abs. 3 des Obligationenrechts, OR[^15]).
 
-1 Im Rahmen des ZAZ beträgt die Zahlungsfrist höchstens 60 Tage, sofern eine
+<sup>2</sup> Die EZV legt den Mindestzuschlagspreis so fest, dass er dem Betrag der Forderung entspricht, für die das Zollpfand haftet.
 
-entsprechende Barhinterlage geleistet wird.
-2 Die EZV8 kann auf Gesuch hin Ratenzahlungen bewilligen, wenn die Zahlung der
+###### Art. 21 Verfahren (Art. 87 Abs. 3 ZG; Art. 221d ZV)[^16]
 
-gesamten Zollschuld aufgrund der Verhältnisse der Zollschuldnerin oder des Zollschuldners zu erheblichen wirtschaftlichen oder sozialen Schwierigkeiten führen
-würde.
-Art. 179
+<sup>1</sup> Die Betreibungsämter oder die nach dem kantonalen Recht dafür zuständigen Amtsstellen oder Organisationen sind zuständig für die Durchführung der Versteigerungen.
 
-Verzugs- und Vergütungszins
-(Art. 74 Abs. 2 und 4 ZG; Art. 187 Abs. 1 und 188 Abs. 2 ZV)
+<sup>2</sup> Die Versteigerung darf frühestens zehn Tage nach der Bekanntmachung erfolgen.
 
-Für die Höhe des Verzugs- und des Vergütungszinses sowie für die Ausnahme von
-der Zinspflicht gilt die Verordnung des EFD vom 11. Dezember 200910 über die
-Verzugs- und die Vergütungszinssätze.
+<sup>3</sup> Die für die Versteigerung zuständige Stelle erteilt den Zuschlag an die meistbietende Person, sofern deren Angebot den Mindestzuschlagspreis erreicht. Sie kann nach Rücksprache mit der EZV den Zuschlag auch zu einem niedrigeren Preis gestatten, sofern nach den Umständen in einer zweiten Versteigerung kein höheres Angebot zu erwarten ist.
 
-5. Abschnitt: Zollpfandverwertung und Verwertung von Wertpapieren
-Art. 1811
-Art. 19
+<sup>4</sup> Sie muss über die Versteigerung ein Protokoll führen und eine Kopie davon der EZV zustellen.
 
-Bekanntmachung der Versteigerung
-(Art. 87 Abs. 3 ZG; Art. 221d ZV)12
+<sup>5</sup> Eine Anfechtung der Versteigerung nach Artikel 230 OR[^17] ist zulässig.
 
-1 Die EZV macht die Versteigerung eines Zollpfands öffentlich bekannt.
-2 Sie informiert mit eingeschriebenem Brief folgende Personen über die Verwertung,
+###### Art. 22 Bezahlung des Steigerungspreises (Art. 87 Abs. 3 ZG; Art. 221d ZV)[^18]
 
-sofern diese der EZV bekannt sind und Wohnsitz oder ein Zustelldomizil in der
-Schweiz haben:13
+<sup>1</sup> Die Person, die den Zuschlag erhalten hat, ist an ihr Angebot gebunden (Art. 231 OR[^19]).
 
-8
-9
-10
-11
-12
-13
+<sup>2</sup> Die versteigerte Ware oder Sache wird erst nach Bezahlung oder geleisteter Sicherheit ausgehändigt. Die Aufbewahrung erfolgt auf Rechnung und Gefahr der Steigerin oder des Steigerers.
 
-a.
+<sup>3</sup> Kommt die Steigerin oder der Steigerer den Verpflichtungen nicht nach, so kann die EZV entweder den Rücktritt vom Kaufvertrag erklären oder die Vollstreckung der Kaufpreisforderung unter Inanspruchnahme der geleisteten Sicherheit einleiten.
 
-die Zollschuldnerin oder den Zollschuldner bzw. die Bürgin oder den Bürgen;
+###### Art. 23 Zweite Versteigerung (Art. 87 Abs. 3 ZG; Art. 221d ZV)[^20]
 
-b.
+<sup>1</sup> Wurde kein Zuschlag erteilt oder der Rücktritt vom Kaufvertrag erklärt, so wird eine zweite Versteigerung angeordnet.
 
-die Eigentümerin oder den Eigentümer des Zollpfands;
+<sup>2</sup> Bei der zweiten Versteigerung wird kein Mindestzuschlagspreis festgesetzt.
 
-c.
+<sup>3</sup> Die Bestimmungen der Artikel 19–22 sind sinngemäss anwendbar.
 
-die Personen, in deren Besitz oder Gewahrsam sich die Ware oder Sache befindet.
+<sup>4</sup> Wird das Zollpfand auch nach der zweiten Versteigerung nicht verkauft, so erfolgt ein Freihandverkauf.
 
-Ausdruck gemäss Ziff. I der V des EFD vom 19. Okt. 2016, in Kraft seit 1. Jan. 2017
-(AS 2016 3681). Die Anpassung wurde im ganzen Text vorgenommen.
-Fassung gemäss Ziff. I der V des EFD vom 25. Febr. 2011, in Kraft seit 1. April 2011
-(AS 2011 1073).
-SR 641.207.1
-Aufgehoben durch Ziff. I der V des EFD vom 27. Juni 2012, mit Wirkung seit
-1. Aug. 2012 (AS 2012 3845).
-Fassung gemäss Ziff. I der V des EFD vom 27. Juni 2012, in Kraft seit 1. Aug. 2012
-(AS 2012 3845).
-Fassung gemäss Ziff. I der V des EFD vom 27. Juni 2012, in Kraft seit 1. Aug. 2012
-(AS 2012 3845).
+###### Art. 24 und 25[^21]
 
-5
+###### Art. 26 Verkauf von Wertpapieren (Art. 87 Abs. 3 ZG; Art. 221d ZV)[^22]
 
-631.011
-Art. 20
+<sup>1</sup> Die EZV setzt vor dem Verkauf hinterlegter Wertpapiere eine Frist zur Bezahlung der Zollschuld.
 
-Zollordnung im Allgemeinen
+<sup>2</sup>
 
-Steigerungsbedingungen
-(Art. 87 Abs. 3 ZG; Art. 221d ZV)14
+Der Verkauf von Wertpapieren ist nur zulässig, wenn:
 
-1 Die
+- a. ein rechtskräftiger Entscheid der EZV vorliegt; und
+- b. die gesetzte Frist zur Bezahlung der Zollschuld nach Artikel 196 ZV unbenützt verstrichen ist.
 
-EZV stellt vor der Versteigerung die Steigerungsbedingungen auf. Diese
-enthalten:
-a.
+<sup>3</sup> Der Verkauf der Wertpapiere erfolgt auf Anordnung der EZV durch die Schweizerische Nationalbank.
 
-die Art des Ausrufs der zu versteigernden Waren (einzeln oder partienweise);
+<sup>4</sup> Im Übrigen gilt Artikel 25 sinngemäss.
 
-b.
+# 6. Abschnitt: Eidgenössische Zollverwaltung[^23]
 
-den Mindestzuschlagspreis;
+###### Art. 27 Funktionen und Grade im Grenzwachtkorps (Art. 91 Abs. 1 ZG; Art. 221e Abs. 2 ZV)[^24]
 
-c.
+<sup>1</sup> Die Funktionen der Angehörigen des Grenzwachtkorps und die den Funktionen zugeordneten Grade sind im Anhang 2 festgelegt.
 
-die Zahlungsweise; und
+<sup>2</sup> Sind einer Funktion mehrere Grade zugeordnet, so legt die Chefin oder der Chef des Grenzwachtkorps den Grad im Einzelfall fest.
 
-d.
+<sup>3</sup> Bei einem Wechsel in eine Funktion, der ein tieferer Grad zugeordnet ist, entscheidet die Chefin oder der Chef des Grenzwachtkorps, ob der bisherige Grad beibehalten werden kann.
 
-den Hinweis, dass keine Gewährleistung für die versteigerten Waren erfolgt
-(Art. 234 Abs. 3 des Obligationenrechts, OR15).
+<sup>4</sup> Die Chefin oder der Chef des Grenzwachtkorps kann Angehörigen des Grenzwachtkorps, die in Ausübung ihrer Funktion eine Aufgabe erfüllen, die besondere Ansprüche stellt, vorübergehend einen höheren Grad verleihen.[^25]
 
-2 Die EZV legt den Mindestzuschlagspreis so fest, dass er dem Betrag der Forderung
+###### Art. 28[^26]
 
-entspricht, für die das Zollpfand haftet.
-Art. 21
+###### Art. 29[^27] Zollkreise und Grenzwachtregionen (Art. 91 Abs. 1 und 2 ZG; Art. 221e Abs. 2 ZV)
 
-Verfahren
-(Art. 87 Abs. 3 ZG; Art. 221d ZV)16
+<sup>1</sup>
 
-1 Die
+Das Gebiet der Schweiz besteht aus den folgenden sechs Zollkreisen:
 
-Betreibungsämter oder die nach dem kantonalen Recht dafür zuständigen
-Amtsstellen oder Organisationen sind zuständig für die Durchführung der Versteigerungen.
+- a. Nord: die Kantone Basel-Stadt, Basel-Landschaft und Aargau;
+- b. Nordost: die Kantone Zürich, Luzern, Schwyz, Obwalden, Nidwalden, Glarus, Zug, Schaffhausen und Thurgau;
+- c. Ost: die Kantone Appenzell Ausserrhoden, Appenzell Innerrhoden, St. Gallen und Graubünden;
+- d. Süd: die Kantone Uri und Tessin;
+- e. West: die Kantone Waadt, Wallis und Genf;
+- f. Mitte: die Kantone Bern, Freiburg, Solothurn, Neuenburg und Jura.
 
-2 Die Versteigerung darf frühestens zehn Tage nach der Bekanntmachung erfolgen.
-3 Die für die Versteigerung zuständige Stelle erteilt den Zuschlag an die meistbie-
+<sup>2</sup> Das Gebiet der Schweiz besteht aus sechs Grenzwachtregionen. Sie entsprechen den Zollkreisen nach Absatz 1.
 
-tende Person, sofern deren Angebot den Mindestzuschlagspreis erreicht. Sie kann
-nach Rücksprache mit der EZV den Zuschlag auch zu einem niedrigeren Preis
-gestatten, sofern nach den Umständen in einer zweiten Versteigerung kein höheres
-Angebot zu erwarten ist.
-4 Sie muss über die Versteigerung ein Protokoll führen und eine Kopie davon der
+###### Art. 29a[^28]
 
-EZV zustellen.
-5 Eine Anfechtung der Versteigerung nach Artikel 230 OR17 ist zulässig.
+# 7. Abschnitt: Schlussbestimmungen
 
-Art. 22
-
-Bezahlung des Steigerungspreises
-(Art. 87 Abs. 3 ZG; Art. 221d ZV)18
-
-1 Die Person, die den Zuschlag erhalten hat, ist an ihr Angebot gebunden (Art. 231
-
-OR19).
-
-14
-15
-16
-17
-18
-19
-
-6
-
-Fassung des Verweises gemäss Ziff. I der V des EFD vom 27. Juni 2012, in Kraft seit
-1. Aug. 2012 (AS 2012 3845).
-SR 220
-Fassung des Verweises gemäss Ziff. I der V des EFD vom 27. Juni 2012, in Kraft seit
-1. Aug. 2012 (AS 2012 3845).
-SR 220
-Fassung des Verweises gemäss Ziff. I der V des EFD vom 27. Juni 2012, in Kraft seit
-1. Aug. 2012 (AS 2012 3845).
-SR 220
-
-Zollverordnung des EFD
-
-631.011
-
-2 Die versteigerte Ware oder Sache wird erst nach Bezahlung oder geleisteter Si-
-
-cherheit ausgehändigt. Die Aufbewahrung erfolgt auf Rechnung und Gefahr der
-Steigerin oder des Steigerers.
-3 Kommt die Steigerin oder der Steigerer den Verpflichtungen nicht nach, so kann
-
-die EZV entweder den Rücktritt vom Kaufvertrag erklären oder die Vollstreckung
-der Kaufpreisforderung unter Inanspruchnahme der geleisteten Sicherheit einleiten.
-Art. 23
-
-Zweite Versteigerung
-(Art. 87 Abs. 3 ZG; Art. 221d ZV)20
-
-1 Wurde kein Zuschlag erteilt oder der Rücktritt vom Kaufvertrag erklärt, so wird
-
-eine zweite Versteigerung angeordnet.
-2 Bei der zweiten Versteigerung wird kein Mindestzuschlagspreis festgesetzt.
-3 Die Bestimmungen der Artikel 19–22 sind sinngemäss anwendbar.
-4 Wird das Zollpfand auch nach der zweiten Versteigerung nicht verkauft, so erfolgt
-
-ein Freihandverkauf.
-Art. 24 und 2521
-Art. 26
-
-Verkauf von Wertpapieren
-(Art. 87 Abs. 3 ZG; Art. 221d ZV)22
-
-1 Die EZV setzt vor dem Verkauf hinterlegter Wertpapiere eine Frist zur Bezahlung
-
-der Zollschuld.
-2 Der Verkauf von Wertpapieren ist nur zulässig, wenn:
-
-a.
-
-ein rechtskräftiger Entscheid der EZV vorliegt; und
-
-b.
-
-die gesetzte Frist zur Bezahlung der Zollschuld nach Artikel 196 ZV unbenützt verstrichen ist.
-
-3 Der Verkauf der Wertpapiere erfolgt auf Anordnung der EZV durch die Schweize-
-
-rische Nationalbank.
-4 Im Übrigen gilt Artikel 25 sinngemäss.
-
-20
-21
-22
-
-Fassung des Verweises gemäss Ziff. I der V des EFD vom 27. Juni 2012, in Kraft seit
-1. Aug. 2012 (AS 2012 3845).
-Aufgehoben durch Ziff. I der V des EFD vom 27. Juni 2012, mit Wirkung seit
-1. Aug. 2012 (AS 2012 3845).
-Fassung des Verweises gemäss Ziff. I der V des EFD vom 27. Juni 2012, in Kraft seit
-1. Aug. 2012 (AS 2012 3845).
-
-7
-
-631.011
-
-Zollordnung im Allgemeinen
-
-6. Abschnitt: Eidgenössische Zollverwaltung23
-Art. 27
-
-Funktionen und Grade im Grenzwachtkorps
-(Art. 91 Abs. 1 ZG; Art. 221e Abs. 2 ZV)24
-
-1 Die Funktionen der Angehörigen des Grenzwachtkorps und die den Funktionen
-
-zugeordneten Grade sind im Anhang 2 festgelegt.
-2 Sind einer Funktion mehrere Grade zugeordnet, so legt die Chefin oder der Chef
-
-des Grenzwachtkorps den Grad im Einzelfall fest.
-3 Bei einem Wechsel in eine Funktion, der ein tieferer Grad zugeordnet ist, entschei-
-
-det die Chefin oder der Chef des Grenzwachtkorps, ob der bisherige Grad beibehalten werden kann.
-4 Die Chefin oder der Chef des Grenzwachtkorps kann Angehörigen des Grenz-
-
-wachtkorps, die in Ausübung ihrer Funktion eine Aufgabe erfüllen, die besondere
-Ansprüche stellt, vorübergehend einen höheren Grad verleihen.25
-Art. 2826
-Art. 2927
-
-Zollkreise
-(Art. 91 Abs. 1 ZG; Art. 221e Abs. 2 ZV)
-
-Das Gebiet der Eidgenossenschaft besteht aus den folgenden vier Zollkreisen:
-
-23
-24
-25
-26
-27
-
-8
-
-a.
-
-erster Zollkreis, mit Sitz in Basel: Er umfasst die Kantone Bern, Luzern,
-Obwalden, Nidwalden, Solothurn, Basel-Stadt, Basel-Landschaft und Aargau;
-
-b.
-
-zweiter Zollkreis, mit Sitz in Schaffhausen: Er umfasst die Kantone Zürich,
-Uri, Schwyz, Glarus, Zug, Schaffhausen, Appenzell Ausserrhoden, Appenzell Innerrhoden, St. Gallen, Graubünden und Thurgau;
-
-c.
-
-dritter Zollkreis, mit Sitz in Genf: Er umfasst die Kantone Freiburg, Waadt,
-Wallis, Neuenburg, Genf und Jura;
-
-d.
-
-vierter Zollkreis, mit Sitz in Lugano: Er umfasst den Kanton Tessin.
-
-Fassung gemäss Ziff. I der V des EFD vom 19. Okt. 2016, in Kraft seit 1. Jan. 2017
-(AS 2016 3681).
-Fassung gemäss Ziff. I der V des EFD vom 14. Nov. 2018, in Kraft seit 1. Jan. 2019
-(AS 2018 4329).
-Eingefügt durch Ziff. I der V des EFD vom 25. Febr. 2011, in Kraft seit 1. April 2011
-(AS 2011 1073).
-Aufgehoben durch Ziff. I der V des EFD vom 19. Okt. 2016, mit Wirkung seit
-1. Jan. 2017 (AS 2016 3681).
-Fassung gemäss Ziff. I der V des EFD vom 14. Nov. 2018, in Kraft seit 1. Jan. 2019
-(AS 2018 4329).
-
-Zollverordnung des EFD
-
-Art. 29a28
-
-631.011
-
-Grenzwachtregionen
-(Art. 91 Abs. 2 ZG; Art. 221e Abs. 2 ZV)29
-
-Das Gebiet der Eidgenossenschaft besteht aus den folgenden sieben Grenzwachtregionen:
-a.
-
-Grenzwachtregion I mit Kommando in Basel: Sie umfasst die Kantone Bern,
-Luzern, Obwalden, Nidwalden, Solothurn, Basel-Stadt, Basel-Landschaft
-und Aargau;
-
-b.
-
-Grenzwachtregion II mit Kommando in Schaffhausen: Sie umfasst die Kantone Zürich, Uri, Schwyz, Zug, Schaffhausen und Thurgau;
-
-c.
-
-Grenzwachtregion III mit Kommando in Chur: Sie umfasst die Kantone Glarus, Appenzell Ausserrhoden, Appenzell Innerrhoden, St. Gallen und Graubünden;
-
-d.30 Grenzwachtregion IV mit Kommando in Bellinzona: Sie umfasst den Kanton Tessin;
-e.
-
-Grenzwachtregion V mit Kommando in Lausanne: Sie umfasst die Kantone
-Freiburg, Waadt und Wallis;
-
-f.
-
-Grenzwachtregion VI mit Kommando in Genf-Meyrin: Sie umfasst den
-Kanton Genf;
-
-g.
-
-Grenzwachtregion VIII mit Kommando in Pruntrut: Sie umfasst die Kantone
-Neuenburg und Jura.
-
-7. Abschnitt: Schlussbestimmungen
-Art. 30
-
-Aufhebung bisherigen Rechts
+###### Art. 30 Aufhebung bisherigen Rechts
 
 Die Aufhebung bisherigen Rechts wird im Anhang 3 geregelt.
-Art. 31
 
-Inkrafttreten
+###### Art. 31 Inkrafttreten
 
 Diese Verordnung tritt am 1. Mai 2007 in Kraft.
 
-28
-29
-30
+Anhang 1
 
-Eingefügt durch Ziff. I der V des EFD vom 25. Febr. 2011, in Kraft seit 1. April 2011
-(AS 2011 1073).
-Fassung gemäss Ziff. I der V des EFD vom 14. Nov. 2018, in Kraft seit 1. Jan. 2019
-(AS 2018 4329).
-Fassung gemäss Ziff. I der V des EFD vom 14. Nov. 2018, in Kraft seit 1. Jan. 2019
-(AS 2018 4329).
-
-9
-
-631.011
-
-Zollordnung im Allgemeinen
-
-Anhang 131
 (Art. 3)
 
-Zolltarif für den Reiseverkehr
-Zolltarifgruppe
+# Zolltarif für den Reiseverkehr
 
-Warenbezeichnung
+| Zolltarifgruppe | Warenbezeichnung |  | Pauschalansatz <br>in Franken |
+|---|---|---|---|
+| 1 | Fleisch und Fleischzubereitungen, mit Ausnahme <br>von Wild |  |  |
+|  | – bis 10 kg pro Person |  | 17.– je kg |
+|  | – mehr als 10 kg pro Person |  | 23.– je kg |
+| 2 | Butter, Rahm |  | 16.– je kg/l |
+| 3 | Öle, Fette, Margarine zu Speisezwecken |  | 2.– je kg/l |
+| 4 | Alkoholische Getränke: |  |  |
+|  | – mit einem Alkoholgehalt bis 18 % Vol. |  | 2.– je l |
+|  | – mit einem Alkoholgehalt von über 18 % Vol. |  | 15.– je l |
+| 5 | Tabakfabrikate: |  |  |
+|  | – Zigaretten/Zigarren |  | –.25 je Stück |
+|  | – andere Tabakfabrikate |  | –.10 je Gramm |
+| 6 | Treibstoffe |  | –.75 je l |
+| 7 | Andere Waren |  | zollfrei |
 
-1
+Anhang 2
 
-Fleisch und Fleischzubereitungen, mit Ausnahme
-von Wild
-– bis 10 kg pro Person
-– mehr als 10 kg pro Person
-
-17.– je kg
-23.– je kg
-
-2
-
-Butter, Rahm
-
-16.– je kg/l
-
-3
-
-Öle, Fette, Margarine zu Speisezwecken
-
-2.– je kg/l
-
-4
-
-Alkoholische Getränke:
-– mit einem Alkoholgehalt bis 18 % Vol.
-– mit einem Alkoholgehalt von über 18 % Vol.
-
-2.– je l
-15.– je l
-
-Tabakfabrikate:
-– Zigaretten/Zigarren
-– andere Tabakfabrikate
-
-–.25 je Stück
-–.10 je Gramm
-
-6
-
-Treibstoffe
-
-–.75 je l
-
-7
-
-Andere Waren
-
-zollfrei
-
-5
-
-31
-
-10
-
-Pauschalansatz
-in Franken
-
-Fassung gemäss Ziff. I der V des EFD vom 2. April 2014 (AS 2014 983). Bereinigt gemäss Ziff. I der V des EFD vom 5. Dez. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5655).
-
-631.011
-
-Zollverordnung des EFD
-
-Anhang 232
 (Art. 27 Abs. 1)
 
-Funktionen und Grade im Grenzwachtkorps
-Funktionen
+# Funktionen und Grade im Grenzwachtkorps
 
-Grade
-
-Chef/in Grenzwachtkorps
-Brigadier im GWK
-(Hauptabteilungschef/in bzw. Vizedirektor/in)
-Stv Chef/in Grenzwachtkorps
-
-Oberst im GWK
-
-Grenzwachtkommandant/in
-
-Oberst oder Oberstleutnant im GWK
-
-Chef/in Kommandobereich
-
-Oberstleutnant oder Major im GWK
-
-Stv Grenzwachtkommandant/in
-Stv Chef/in Kommandobereich
-
-Major oder Hauptmann im GWK
-
-Chef/in Fachbereich
-Einsatzoffizier/in
-Chef/in Dienstbereich
-Verbindungsoffizier/in
-Offizier/in
-
-Hauptmann im GWK
-
-Fachspezialist/in
-
-Oberleutnant, Leutnant, Stabsadjutant, Adjutant oder Feldweibel im
-GWK
-
-Dienstchef/in
-
-Adjutant im GWK
-
-Postenchef/in
-
-Oberleutnant, Leutnant oder Adjutant
-im GWK
-
-Teamchef/in Sonderformation (SOFO)
-
-Adjutant im GWK
-
-Stv Postenchef/in
-Teamchef/in
-
-Feldweibel im GWK
-
-Stv Teamchef/in
-Chef/in Reiseverkehr
-
-Feldweibel oder Wachtmeister im
-GWK
-
-Einsatzleiter/in
-Operator/in
-Sachbearbeiter/in
-
-Wachtmeister im GWK
-
-Grenzwächter/in
-Sachbearbeiter/in
-
-Korporal oder Gefreiter im GWK
-oder Grenzwächter
-
-32
-
-Fassung gemäss Ziff. I der V des EFD vom 17. Sept. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 4039).
-
-11
-
-631.011
-
-Zollordnung im Allgemeinen
+| Funktionen | Grade |
+|---|---|
+| Chef/in Grenzwachtkorps<br>(Hauptabteilungschef/in bzw. Vizedirektor/in) | Brigadier im GWK |
+| Stv Chef/in Grenzwachtkorps | Oberst im GWK |
+| Grenzwachtkommandant/in | Oberst oder Oberstleutnant im GWK |
+| Chef/in Kommandobereich | Oberstleutnant oder Major im GWK |
+| Stv Grenzwachtkommandant/in <br>Stv Chef/in Kommandobereich | Major oder Hauptmann im GWK |
+| Chef/in Fachbereich<br>Einsatzoffizier/in<br>Chef/in Dienstbereich<br>Verbindungsoffizier/in<br>Offizier/in | Hauptmann im GWK |
+| Fachspezialist/in | Oberleutnant, Leutnant, Stabsadjutant, Adjutant oder Feldweibel im GWK |
+| Dienstchef/in | Adjutant im GWK |
+| Postenchef/in | Oberleutnant, Leutnant oder Adjutant im GWK |
+| Teamchef/in Sonderformation (SOFO) | Adjutant im GWK |
+| Stv Postenchef/in <br>Teamchef/in | Feldweibel im GWK |
+| Stv Teamchef/in <br>Chef/in Reiseverkehr | Feldweibel oder Wachtmeister im GWK |
+| Einsatzleiter/in <br>Operator/in <br>Sachbearbeiter/in | Wachtmeister im GWK |
+| Grenzwächter/in <br>Sachbearbeiter/in | Korporal oder Gefreiter im GWK oder Grenzwächter |
 
 Anhang 3
+
 (Art. 30)
 
-Aufhebung bisherigen Rechts
+# Aufhebung bisherigen Rechts
+
 Folgende Erlasse werden aufgehoben:
 
-33
-34
-35
-36
-37
-38
-39
-40
+- 1. Verfügung des EFZD vom 5. Oktober 1959[^29] betreffend das Zollausschlussgebiet Samnaun und Sampuoir
+- 2. Verordnung vom 24. August 1973[^30] über Zollermässigung auf Übersiedlungsgut-Motorfahrzeugen
+- 3. Verfügung des EFZD vom 1. März 1968[^31] über die Transitlagerung in den Rheinhäfen
+- 4. Verfügung des EFZD vom 31. Dezember 1964[^32] über die Transitlagerung von Getreide und ähnlichen Massengütern in den Rheinhäfen
+- 5. Verordnung vom 4. April 1972[^33] über die Zollbehandlung von Sömmerungs- und Winterungsvieh
+- 6. Verordnung des EFD vom 1. Februar 2002[^34] über den Zolltarif für den Reisendenverkehr
+- 7. Verordnung des EFD vom 10. Dezember 2002[^35] über die Strafkompetenzen der Zollverwaltung
+- 8. Reglement vom 2. Dezember 1971[^36] über die zollfreie Einfuhr von Kriegsmaterial das Bundes
 
-12
-
-1.
-
-Verfügung des EFZD vom 5. Oktober 195933 betreffend das Zollausschlussgebiet Samnaun und Sampuoir
-
-2.
-
-Verordnung vom 24. August 197334 über Zollermässigung auf Übersiedlungsgut-Motorfahrzeugen
-
-3.
-
-Verfügung des EFZD vom 1. März 196835 über die Transitlagerung in den
-Rheinhäfen
-
-4.
-
-Verfügung des EFZD vom 31. Dezember 196436 über die Transitlagerung
-von Getreide und ähnlichen Massengütern in den Rheinhäfen
-
-5.
-
-Verordnung vom 4. April 197237 über die Zollbehandlung von Sömmerungs- und Winterungsvieh
-
-6.
-
-Verordnung des EFD vom 1. Februar 200238 über den Zolltarif für den Reisendenverkehr
-
-7.
-
-Verordnung des EFD vom 10. Dezember 200239 über die Strafkompetenzen
-der Zollverwaltung
-
-8.
-
-Reglement vom 2. Dezember 197140 über die zollfreie Einfuhr von Kriegsmaterial das Bundes
-
-[AS 1959 877]
-[AS 1973 1389]
-[AS 1968 355]
-[AS 1965 37, 1987 2591]
-[AS 1972 729]
-[AS 2002 335, 2007 35 37]
-[AS 2002 4206]
-Sammelband des Militäramtsblatts (SMA) 88 970
+[^1]: SR 631.0
+[^2]: SR 631.01
+[^3]: [AS 2001 267, 2003 1801 Art. 19 2122 3687 Anhang Ziff. II 1, 2007 1409, 2008 2181 Ziff. II 1 5363 Anhang Ziff. 2. AS 2010 635 Art. 28]. Siehe heute: die Organisationsverordnung für das eidgenössische Finanzdepartement vom 17. Febr. 2010 (SR 172.215.1).
+[^4]: Aufgehoben durch Ziff. I der V des EFD vom 2. April 2014, mit Wirkung seit 1. Juli 2014 (AS 2014 983).
+[^5]: Aufgehoben durch Ziff. I der V des EFD vom 2. April 2014, mit Wirkung seit 1. Juli 2014 (AS 2014 983).
+[^6]: Fassung gemäss Ziff. I der V des EFD vom 19. Okt. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3681).
+[^7]: Fassung gemäss Ziff. I der V des EFD vom 19. Okt. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3681).
+[^8]: Ausdruck gemäss Ziff. I der V des EFD vom 19. Okt. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3681). Die Anpassung wurde im ganzen Text vorgenommen.
+[^9]: Fassung gemäss Ziff. I der V des EFD vom 25. Febr. 2011, in Kraft seit 1. April 2011 (AS 2011 1073).
+[^10]: SR 641.207.1
+[^11]: Aufgehoben durch Ziff. I der V des EFD vom 27. Juni 2012, mit Wirkung seit 1. Aug. 2012 (AS 2012 3845).
+[^12]: Fassung gemäss Ziff. I der V des EFD vom 27. Juni 2012, in Kraft seit 1. Aug. 2012 (AS 2012 3845).
+[^13]: Fassung gemäss Ziff. I der V des EFD vom 27. Juni 2012, in Kraft seit 1. Aug. 2012 (AS 2012 3845).
+[^14]: Fassung des Verweises gemäss Ziff. I der V des EFD vom 27. Juni 2012, in Kraft seit 1. Aug. 2012 (AS 2012 3845).
+[^15]: SR 220
+[^16]: Fassung des Verweises gemäss Ziff. I der V des EFD vom 27. Juni 2012, in Kraft seit 1. Aug. 2012 (AS 2012 3845).
+[^17]: SR 220
+[^18]: Fassung des Verweises gemäss Ziff. I der V des EFD vom 27. Juni 2012, in Kraft seit 1. Aug. 2012 (AS 2012 3845).
+[^19]: SR 220
+[^20]: Fassung des Verweises gemäss Ziff. I der V des EFD vom 27. Juni 2012, in Kraft seit 1. Aug. 2012 (AS 2012 3845).
+[^21]: Aufgehoben durch Ziff. I der V des EFD vom 27. Juni 2012, mit Wirkung seit 1. Aug. 2012 (AS 2012 3845).
+[^22]: Fassung des Verweises gemäss Ziff. I der V des EFD vom 27. Juni 2012, in Kraft seit 1. Aug. 2012 (AS 2012 3845).
+[^23]: Fassung gemäss Ziff. I der V des EFD vom 19. Okt. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3681).
+[^24]: Fassung gemäss Ziff. I der V des EFD vom 14. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4329).
+[^25]: Eingefügt durch Ziff. I der V des EFD vom 25. Febr. 2011, in Kraft seit 1. April 2011 (AS 2011 1073).
+[^26]: Aufgehoben durch Ziff. I der V des EFD vom 19. Okt. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 3681).
+[^27]: Fassung gemäss Ziff. I der V des EFD vom 25. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2135).
+[^28]: Eingefügt durch Ziff. I der V des EFD vom 25. Febr. 2011 (AS 2011 1073). Aufgehoben durch Ziff. I der V des EFD vom 25. Mai 2020, mit Wirkung seit 1. Juli 2020 (AS 2020 2135).
+[^29]: [AS 1959 877]
+[^30]: [AS 1973 1389]
+[^31]: [AS 1968 355]
+[^32]: [AS 1965 37, 1987 2591]
+[^33]: [AS 1972 729]
+[^34]: [AS 2002 335, 2007 35 37]
+[^35]: [AS 2002 4206]
+[^36]: Sammelband des Militäramtsblatts (SMA) 88 970
