@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "851.1"
 title: "Sozialhilfegesetz"
 lang: "de"
-version: "2020-04-01"
-source: "https://www.lexfind.ch/tolv/185650/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/189012/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23022"
 format: "pdf"
 ---
@@ -48,7 +48,7 @@ tion der Hilfeempfänger in die Gesellschaft dienen.
 Sozialhilfeleistungen in besonderen Vereinbarungen fest.
 3 Bei der Bemessung und Ausgestaltung der Sozialhilfe berücksichtigen sie die Arbeits- und weiteren Gegenleistungen angemessen.
 
-1. 4. 20 - 108
+1. 7. 20 - 109
 
 1
 
@@ -141,7 +141,7 @@ a. Gewährleistung der persönlichen Hilfe,
 b. Durchführung der wirtschaftlichen Hilfe,
 c. Berichterstattung an die Oberbehörden,
 
-1. 4. 20 - 108
+1. 7. 20 - 109
 
 b. Aufgaben
 
@@ -232,7 +232,7 @@ persönliche Förderung und Ausbildung zu ermöglichen.
 4 Während einer Ausbildung auf Tertiärstufe werden nur in Ausnahmefällen wirtschaftliche Hilfe gewährt und ausbildungsbedingte Kosten übernommen.32
 § 15 a.34 1 Bei der Berechnung des sozialen Existenzminimums wer- b. Krankenden die Prämien für die obligatorische Krankenpflegeversicherung ab- versicherungszüglich der Prämienverbilligung nach Art. 65 Abs. 1 des Bundesgesetzes prämien
 vom 18. März 1994 über die Krankenversicherung6 als Auslagen eingesetzt.
-1. 4. 20 - 108
+1. 7. 20 - 109
 
 5
 
@@ -316,7 +316,7 @@ vermögensrechtliche Ansprüche gegenüber Dritten bis zur Höhe der
 empfangenen Leistungen an die Fürsorgebehörde abtritt, soweit eine
 Abtretung zulässig ist.
 
-1. 4. 20 - 108
+1. 7. 20 - 109
 
 7
 
@@ -413,7 +413,7 @@ oder teilweise zurückgefordert werden, wenn
 a. der Hilfeempfänger rückwirkend Leistungen von Sozial- oder Privatversicherungen oder von haftpflichtigen oder anderen Dritten
 erhält, entsprechend der Höhe der in der gleichen Zeitspanne ausgerichteten wirtschaftlichen Hilfe,
 
-1. 4. 20 - 108
+1. 7. 20 - 109
 
 9
 
@@ -510,7 +510,7 @@ d. an seinem Aufenthaltsort in den übrigen Fällen.
 4 Erhält das minderjährige Kind einen eigenen Wohnsitz, so wird
 ihm für die Regelung der Kostenersatzpflicht des Kantons die bisherige Wohnsitzdauer angerechnet.
 
-1. 4. 20 - 108
+1. 7. 20 - 109
 
 11
 
@@ -611,7 +611,7 @@ Ausländerbehörde wesentlich sind.
 2 Die Sozialhilfeorgane können andere Tatsachen, die für das ausländerrechtliche Bewilligungsverfahren bedeutsam sein können, der
 zuständigen Ausländerbehörde unaufgefordert melden.
 
-1. 4. 20 - 108
+1. 7. 20 - 109
 
 13
 
@@ -636,15 +636,20 @@ Informationen
 unter
 Sozialhilfeorganen
 
-§ 47 c.24 1 Die im Einzelfall betroffenen Sozialhilfeorgane informieren sich gegenseitig über Beginn, Ausmass, Art, Dauer und Ursachen
-gewährter wirtschaftlicher Hilfe, über Abtretungen und Auszahlungen
-gemäss § 19 sowie über die Realisierung von Vermögenswerten gemäss
-§ 20.
+§ 47 c.35 1 Die im Einzelfall betroffenen Sozialhilfeorgane informieren sich gegenseitig über
+a. Beginn, Ausmass, Art, Dauer und Ursachen gewährter wirtschaftlicher Hilfe,
+b. Auflagen, Weisungen und Sanktionen,
+c. Abtretungen und Auszahlungen gemäss § 19,
+d. Realisierung von Vermögenswerten gemäss § 20.
 2 Die Informationen müssen für die Erfüllung der gesetzlichen Aufgaben der Sozialhilfeorgane geeignet und erforderlich sein. Dazu gehören insbesondere:
 a. ordentliche Übergabe von Fällen,
 b. Klärung von Zuständigkeitsfragen,
 c. Abklärungen über die Subsidiarität und die Rückerstattung von
 Sozialhilfeleistungen.
+3 Bei einem Wegzug des Hilfesuchenden aus der bisherigen Wohnoder Aufenthaltsgemeinde kann diese dessen Sozialhilfe-Dossier dem
+neu zuständigen Sozialhilfeorgan übergeben. Dieses kann im Zeitpunkt
+des Wegzugs bereits angeordnete Auflagen, Weisungen und Sanktionen
+übernehmen.
 
 Datenaustausch
 bei der Interinstitutionellen
@@ -656,22 +661,18 @@ Stellen gemäss § 3 c Informationen insbesondere über die Personalien
 sowie die persönlichen, beruflichen und finanziellen Verhältnisse des
 Hilfesuchenden auszutauschen, sofern dies für die Förderung seiner
 Eingliederung geeignet und erforderlich ist.
-
-Auskünfte
-auf Ersuchen
-
-§ 48.25 1 Die Sozialhilfeorgane erteilen folgenden Stellen im Einzelfall und auf Ersuchen mündlich oder schriftlich Auskunft, soweit
-dies für die Erfüllung der gesetzlichen Aufgaben der anfragenden Stelle
-geeignet und erforderlich ist:
-a. Gerichten sowie Verwaltungsbehörden des Kantons und seiner
-Gemeinden,
-
 14
 
 Sozialhilfegesetz (SHG)
 
 851.1
 
+§ 48.25 1 Die Sozialhilfeorgane erteilen folgenden Stellen im Ein- Auskünfte
+zelfall und auf Ersuchen mündlich oder schriftlich Auskunft, soweit auf Ersuchen
+dies für die Erfüllung der gesetzlichen Aufgaben der anfragenden Stelle
+geeignet und erforderlich ist:
+a. Gerichten sowie Verwaltungsbehörden des Kantons und seiner
+Gemeinden,
 b. Gerichten und Verwaltungsbehörden des Bundes,
 c. Gerichten sowie Verwaltungsbehörden anderer Kantone und ihrer
 Gemeinden,
@@ -696,16 +697,18 @@ sen oder in anderer Weise Leistungen nach diesem Gesetz unrechtmässig erwirkt, 
 2 Die Untersuchung und Beurteilung von Widerhandlungen obliegt
 den Statthalterämtern.16
 
-I. Schlussbestimmungen18
-§ 49. Die nachstehenden Gesetze werden wie folgt geändert: . . .11 Änderung bisherigen Rechts
-
-1. 4. 20 - 108
+1. 7. 20 - 109
 
 15
 
 851.1
 
 Sozialhilfegesetz (SHG)
+
+I. Schlussbestimmungen18
+Änderung bisherigen Rechts
+
+§ 49. Die nachstehenden Gesetze werden wie folgt geändert: . . .11
 
 Übergangsbestimmungen
 a. Bisher
@@ -801,7 +804,7 @@ Kraft seit 1. Januar 2008.
 2009, 172). In Kraft seit 1. Januar 2012.
 2
 
-1. 4. 20 - 108
+1. 7. 20 - 109
 
 17
 
@@ -832,5 +835,7 @@ seit 1. Oktober 2019.
 seit 1. April 2020.
 34 Eingefügt durch Einführungsgesetz zum Krankenversicherungsgesetz vom
 29. April 2019 (OS 75, 174; ABl 2016-10-07). In Kraft seit 1. April 2020.
+35 Fassung gemäss G vom 13. Januar 2020 (OS 75, 337; ABl 2019-04-12). In Kraft
+seit 1. Juli 2020.
 
 18
