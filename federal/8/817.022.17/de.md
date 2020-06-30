@@ -5,5523 +5,2130 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/181"
 title: "Verordnung des EDI vom 16. Dezember 2016 über Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz (VLpH)"
 short: "VLpH"
 lang: "de"
-version: "2018-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/181/20180501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-181-20180501-de-pdf-a.pdf"
-format: "pdf"
+version: "2020-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/181/20200701/de/xml/fedlex-data-admin-ch-eli-cc-2017-181-20200701-de-xml-2.xml"
+format: "akn"
 ---
 
-Verordnung des EDI
-über Lebensmittel pflanzlicher Herkunft,
-Pilze und Speisesalz
-
 817.022.17
+
+Verordnung des EDI<br>über Lebensmittel pflanzlicher Herkunft, <br>Pilze und Speisesalz
 
 (VLpH)
-vom 16. Dezember 2016 (Stand am 1. Mai 2018)
+
+vom 16. Dezember 2016 (Stand am 1. Juli 2020)
 
 Das Eidgenössische Departement des Innern (EDI),
-gestützt auf die Artikel 14 Absatz 1 sowie 36 Absätze 3 und 4 der Lebensmittel- und
-Gebrauchsgegenständeverordnung vom 16. Dezember 20161 (LGV),
+
+gestützt auf die Artikel 14 Absatz 1 sowie 36 Absätze 3 und 4 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 16. Dezember 2016[^1] (LGV),
+
 verordnet:
 
-1. Kapitel: Allgemeine Bestimmungen
-Art. 1
+# 1. Kapitel: Allgemeine Bestimmungen
 
-Gegenstand
+###### Art. 1 Gegenstand
 
-Diese Verordnung umschreibt folgende Lebensmittel, legt die Anforderungen an sie
-fest und regelt ihre besondere Kennzeichnung:
-a.
+Diese Verordnung umschreibt folgende Lebensmittel, legt die Anforderungen an sie fest und regelt ihre besondere Kennzeichnung:
 
-Ölsaaten;
+- a. Ölsaaten;
+- b.
+  pflanzliche Öle und Fette und daraus hergestellte Erzeugnisse:
+  - 1. Speiseöl und Speisefett,
+  - 2. Olivenöl und Oliventresteröl,
+  - 3. Streichfette;
+- c. Speiseeis;
+- d.
+  Obst, Gemüse, Speisepilze und daraus hergestellte Produkte:
+  - 1. Obst, Gemüse und Mikroalgen,
+  - 2. Speisepilze,
+  - 3. Konfitüre, Gelée, Marmelade, Maronencrème, Brotaufstrich und Milchkonfitüre;
+- e.
+  Süsswaren:
+  - 1. Kakao, Schokoladen, andere Kakao- und Schokoladeerzeugnisse,
+  - 2. Konditorei- und Zuckerwaren und sonstige Süsswaren;
+- f.
+  Getreide, Hülsenfrüchte, Müllereiprodukte und Teigwaren:
+  - 1. Getreide, stärkehaltige Körnerfrüchte, Hülsenfrüchte und Müllereiprodukte,
+  - 2. Teigwaren;
+- g.
+  Backwaren:
+  - 1. Brot,
+  - 2. Fein- und Dauerbackwaren;
+- h.
+  Zuckerarten und Erzeugnisse aus Zuckerarten:
+  - 1. Zuckerarten,
+  - 2. Melasse, Fruchtsüsse und Ahornsirup,
+  - 3. Erzeugnisse aus Zuckerarten;
+- i.
+  Speisesalz, Gewürze, Essig, Mayonnaisen, Salat- und Proteinprodukte:
+  - 1. Speisesalz,
+  - 2. Küchenkräuter, Gewürze und Gewürzzubereitungen,
+  - 3. Würze,
+  - 4. Gärungsessig und Essigsäure zu Speisezwecken,
+  - 5. Senf,
+  - 6. Mayonnaise und Sojasauce,
+  - 7. Hefe und Nährhefe,
+  - 8. Tofu, Tempeh und andere Produkte aus Pflanzenproteinen.
 
-b.
+###### Art. 2 Geltungsbereich
 
-pflanzliche Öle und Fette und daraus hergestellte Erzeugnisse:
-1. Speiseöl und Speisefett,
-2. Olivenöl und Oliventresteröl,
-3. Streichfette;
+<sup>1</sup> Diese Verordnung gilt für pflanzliche Lebensmittel nach Artikel 1.
 
-c.
+<sup>2</sup> Sie gilt auch für Lebensmittel nach Artikel 1, die Bestandteile tierischer Lebensmittel enthalten.
 
-Speiseeis;
+###### Art. 3 Pflanzen, die nicht als Lebensmittel verwendet werden dürfen
 
-d.
+<sup>1</sup> Pflanzen, Pflanzenteile oder daraus hergestellte Zubereitungen nach Anhang 1 dürfen nicht als Lebensmittel verwendet und dürfen Lebensmitteln nicht zugesetzt werden.
 
-Obst, Gemüse, Speisepilze und daraus hergestellte Produkte:
-1. Obst, Gemüse und Mikroalgen,
-2. Speisepilze,
-3. Konfitüre, Gelée, Marmelade, Maronencrème, Brotaufstrich und Milchkonfitüre;
+<sup>2</sup> Die Verwendung von Aromen von Pflanzen, Pflanzenteilen oder Zubereitungen nach Absatz 1 richtet sich nach der Aromenverordnung des EDI vom 16. Dezember 2016[^2].
 
-e.
+# 2. Kapitel: Ölsaaten
 
-Süsswaren:
-1. Kakao, Schokoladen, andere Kakao- und Schokoladeerzeugnisse,
-2. Konditorei- und Zuckerwaren und sonstige Süsswaren;
+###### Art. 4
 
-f.
+Ölsaaten sind kleinkörnige Pflanzensamen wie Raps, Sonnenblumenkerne, Leinsamen, Mohn oder Sesam, die vorwiegend zur Gewinnung von Pflanzenölen oder die ganz oder zerkleinert als Zutat zu anderen Lebensmitteln dienen.
 
-Getreide, Hülsenfrüchte, Müllereiprodukte und Teigwaren:
-1. Getreide, stärkehaltige Körnerfrüchte, Hülsenfrüchte und Müllereiprodukte,
-2. Teigwaren;
+# 3. Kapitel: Pflanzliche Öle und Fette und daraus hergestellte Erzeugnisse
 
-AS 2017 1769
-1
-SR 817.02
+## 1. Abschnitt: Speiseöl und Speisefett
 
-1
+###### Art. 5 Pflanzliche Speiseöle und Speisefette
 
-817.022.17
+Pflanzliche Speiseöle und Speisefette stammen aus den Samen, den Keimen oder den Früchten von Pflanzen. Sie bestehen vorwiegend aus Glycerinester der natürlichen Fettsäuren. Bei Raumtemperatur sind Speiseöle flüssig, Speisefette fest.
 
-Lebensmittel und Gebrauchsgegenstände
+###### Art. 6 Anforderungen und Kategorien
 
-g.
+<sup>1</sup> Speiseöl und Speisefett darf mit geschmacksgebenden Zutaten, wie Gewürzen oder Kräutern, sowie mit Aromen aromatisiert werden.
 
-Backwaren:
-1. Brot,
-2. Fein- und Dauerbackwaren;
+<sup>2</sup>
 
-h.
+Der Säuregrad darf je 100 g Öl oder Fett folgende Werte nicht übersteigen:
 
-Zuckerarten und Erzeugnisse aus Zuckerarten:
-1. Zuckerarten,
-2. Melasse, Fruchtsüsse und Ahornsirup,
-3. Erzeugnisse aus Zuckerarten;
+- a. in Speiseöl: 10 ml NaOH (1 mol/l),
+- b. in Kokosnussfett und Palmkernfett sowie in gehärteten Fetten: 2 ml NaOH (1 mol/l).
 
-i.
+<sup>3</sup> Die Summe der Trans-Fettsäuren darf 2 g pro 100 g Speiseöl oder Speisefett nicht überschreiten.
 
-Speisesalz, Gewürze, Essig, Mayonnaisen, Salat- und Proteinprodukte:
-1. Speisesalz,
-2. Küchenkräuter, Gewürze und Gewürzzubereitungen,
-3. Würze,
-4. Gärungsessig und Essigsäure zu Speisezwecken,
-5. Senf,
-6. Mayonnaise und Sojasauce,
-7. Hefe und Nährhefe,
-8. Tofu, Tempeh und andere Produkte aus Pflanzenproteinen.
+<sup>4</sup> Der polare Anteil in Speisefetten und Speiseölen zum Frittieren darf 27 Prozent nicht übersteigen.
 
-Art. 2
+<sup>5</sup>
 
-Geltungsbereich
+Pflanzliches Speiseöl gilt als:
 
-1 Diese Verordnung gilt für pflanzliche Lebensmittel nach Artikel 1.
-2 Sie gilt auch für Lebensmittel nach Artikel 1, die Bestandteile tierischer Lebens-
+- a.
+  «kaltgepresst» «kaltgeschlagen», «nativ», «nativ extra», «naturbelassen» oder «unraffiniert», wenn:
+  - 1. es durch Pressung oder durch Zentrifugierung aus zuvor nicht erhitzten Rohstoffen gewonnen wurde,
+  - 2. die Temperatur bei der Pressung 50 °C nicht überstiegen hat, und
+  - 3. es keiner Raffination, d. h. keiner Neutralisation, keiner Behandlung mit Adsorbentien oder Bleicherde und keiner Ausdämpfung unterworfen wurde;
+- b. «schonend gedämpft», wenn sich die Raffination ausschliesslich auf eine Ausdämpfung beschränkt hat und dabei 130 °C nicht überschritten worden sind;
+- c.
+  «kaltgepresst, schonend gedämpft», wenn:
+  - 1. es nach Buchstabe a Ziffern 1 und 2 erzeugt wurde, und
+  - 2. nach Buchstabe b gedämpft wurde;
+- d. «schonend raffiniert», wenn das Öl unter milden Bedingungen raffiniert wurde.
 
-mittel enthalten.
-Art. 3
+###### Art. 7 Sachbezeichnung
 
-Pflanzen, die nicht als Lebensmittel verwendet werden dürfen
+<sup>1</sup>
 
-1 Pflanzen,
+Für Mischungen von Speiseölen, die kein Olivenöl oder Oliventresteröl enthalten, und Mischungen von Speisefetten gilt folgendes:
 
-Pflanzenteile oder daraus hergestellte Zubereitungen nach Anhang 1
-dürfen nicht als Lebensmittel verwendet und dürfen Lebensmitteln nicht zugesetzt
-werden.
+- a. Mischungen von Speiseölen müssen als «Speiseöl» bezeichnet werden und Mischungen von Speisefetten als «Kochfett» oder «Speisefett».
+- b. Bei ausschliesslicher Verwendung pflanzlicher Öle ist für Mischungen von Speiseölen die Bezeichnung «Pflanzenöl» zulässig.
+- c. Bei ausschliesslicher Verwendung pflanzlicher Fette ist für Mischungen von Speisefetten die Bezeichnung «Pflanzenfett» zulässig.
+- d. Die Sachbezeichnung kann auch durch Nennung der verschiedenen verwendeten Rohstoffe erfolgen, wenn deren Gehalte mengenmässig angegeben werden, wie «Sonnenblumenöl mit 15 Prozent Sesamöl».
 
-2 Die Verwendung von Aromen von Pflanzen, Pflanzenteilen oder Zubereitungen
+<sup>2</sup> Aromatisierte Speiseöle und Speisefette müssen in der Sachbezeichnung einen Hinweis auf die Aromatisierung enthalten, wie «mit Kräutern» oder «mit Zitronen-Aroma».
 
-nach Absatz 1 richtet sich nach der Aromenverordnung des EDI vom 16. Dezember
-20162.
+###### Art. 8 Übrige Kennzeichnung
 
-2. Kapitel: Ölsaaten
-Art. 4
-Ölsaaten sind kleinkörnige Pflanzensamen wie Raps, Sonnenblumenkerne, Leinsamen, Mohn oder Sesam, die vorwiegend zur Gewinnung von Pflanzenölen oder die
-ganz oder zerkleinert als Zutat zu anderen Lebensmitteln dienen.
+<sup>1</sup> Speiseöl darf mit einer Bezeichnung nach Artikel 6 Absatz 5 gekennzeichnet werden, wenn es die dort festgelegten Anforderungen erfüllt.
 
-2
+<sup>2</sup> Ganz oder teilweise gehärtetes Öl und Fett muss als solches bezeichnet werden, wie «Sonnenblumenöl gehärtet» oder «Speiseöl, teilweise gehärtet».
 
-2
+## 2. Abschnitt: Olivenöl und Oliventresteröl
 
-SR 817.022.41
-
-Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
-
-817.022.17
-
-3. Kapitel:
-Pflanzliche Öle und Fette und daraus hergestellte Erzeugnisse
-1. Abschnitt: Speiseöl und Speisefett
-Art. 5
-
-Pflanzliche Speiseöle und Speisefette
-
-Pflanzliche Speiseöle und Speisefette stammen aus den Samen, den Keimen oder
-den Früchten von Pflanzen. Sie bestehen vorwiegend aus Glycerinester der natürlichen Fettsäuren. Bei Raumtemperatur sind Speiseöle flüssig, Speisefette fest.
-Art. 6
-
-Anforderungen und Kategorien
-
-1 Speiseöl und Speisefett darf mit geschmacksgebenden Zutaten, wie Gewürzen oder
-
-Kräutern, sowie mit Aromen aromatisiert werden.
-2 Der Säuregrad darf je 100 g Öl oder Fett folgende Werte nicht übersteigen:
-
-a.
-
-in Speiseöl: 10 ml NaOH (1 mol/l),
-
-b.
-
-in Kokosnussfett und Palmkernfett sowie in gehärteten Fetten: 2 ml NaOH
-(1 mol/l).
-
-3 Die Summe der Trans-Fettsäuren darf 2 g pro 100 g Speiseöl oder Speisefett nicht
-
-überschreiten.
-4 Der polare Anteil in Speisefetten und Speiseölen zum Frittieren darf 27 Prozent
-
-nicht übersteigen.
-5 Pflanzliches Speiseöl gilt als:
-
-a.
-
-«kaltgepresst» «kaltgeschlagen», «nativ», «nativ extra», «naturbelassen» oder «unraffiniert», wenn:
-1. es durch Pressung oder durch Zentrifugierung aus zuvor nicht erhitzten
-Rohstoffen gewonnen wurde,
-2. die Temperatur bei der Pressung 50 °C nicht überstiegen hat, und
-3. es keiner Raffination, d. h. keiner Neutralisation, keiner Behandlung
-mit Adsorbentien oder Bleicherde und keiner Ausdämpfung unterworfen wurde;
-
-b.
-
-«schonend gedämpft», wenn sich die Raffination ausschliesslich auf eine
-Ausdämpfung beschränkt hat und dabei 130 °C nicht überschritten worden
-sind;
-
-c.
-
-«kaltgepresst, schonend gedämpft», wenn:
-1. es nach Buchstabe a Ziffern 1 und 2 erzeugt wurde, und
-2. nach Buchstabe b gedämpft wurde;
-
-d.
-
-«schonend raffiniert», wenn das Öl unter milden Bedingungen raffiniert
-wurde.
-
-3
-
-817.022.17
-Art. 7
-
-Lebensmittel und Gebrauchsgegenstände
-
-Sachbezeichnung
-
-1 Für Mischungen von Speiseölen, die kein Olivenöl oder Oliventresteröl enthalten,
-
-und Mischungen von Speisefetten gilt folgendes:
-a.
-
-Mischungen von Speiseölen müssen als «Speiseöl» bezeichnet werden und
-Mischungen von Speisefetten als «Kochfett» oder «Speisefett».
-
-b.
-
-Bei ausschliesslicher Verwendung pflanzlicher Öle ist für Mischungen von
-Speiseölen die Bezeichnung «Pflanzenöl» zulässig.
-
-c.
-
-Bei ausschliesslicher Verwendung pflanzlicher Fette ist für Mischungen von
-Speisefetten die Bezeichnung «Pflanzenfett» zulässig.
-
-d.
-
-Die Sachbezeichnung kann auch durch Nennung der verschiedenen verwendeten Rohstoffe erfolgen, wenn deren Gehalte mengenmässig angegeben
-werden, wie «Sonnenblumenöl mit 15 Prozent Sesamöl».
-
-2 Aromatisierte Speiseöle und Speisefette müssen in der Sachbezeichnung einen
-
-Hinweis auf die Aromatisierung enthalten, wie «mit Kräutern» oder «mit ZitronenAroma».
-Art. 8
-
-Übrige Kennzeichnung
-
-1 Speiseöl
-
-darf mit einer Bezeichnung nach Artikel 6 Absatz 5 gekennzeichnet
-werden, wenn es die dort festgelegten Anforderungen erfüllt.
-
-2 Ganz oder teilweise gehärtetes Öl und Fett muss als solches bezeichnet werden,
-
-wie «Sonnenblumenöl gehärtet» oder «Speiseöl, teilweise gehärtet».
-
-2. Abschnitt: Olivenöl und Oliventresteröl
-Art. 9
-
-Definitionen
+###### Art. 9 Definitionen
 
 In dieser Verordnung bedeuten:
 
-4
+- a. *natives Olivenöl:* aus der Frucht des Ölbaums gewonnenes Öl;
+- b. *raffiniertes Olivenöl:* durch Raffinieren von nativem Olivenöl gewonnenes Öl;
+- c. *Olivenöl, bestehend aus raffinierten Olivenölen und nativen Olivenölen:* Verschnitt von nativem und raffiniertem Olivenöl, ausser Lampantöl;
+- d. *rohes Oliventresteröl:* Öl aus Oliventrester, das den für diese Kategorie vorgesehenen Merkmalen nach Anhang 2 entspricht und entweder durch Behandlung mit Lösungsmitteln oder auf physikalische Weise gewonnen wurde oder das, mit Ausnahme bestimmter Anforderungen nach Anhang 2, Lampantöl entspricht; nicht als rohes Oliventresteröl gilt Öl, das durch Wiederveresterungsverfahren oder durch Mischung mit Ölen anderer Art gewonnen wurde;
+- e. *raffiniertes Oliventresteröl:* Öl, das durch Raffinieren von rohem Oliventresteröl gewonnen wurde;
+- f. *Oliventresteröl:* Verschnitt von raffiniertem Oliventresteröl und nativem Olivenöl, ausser Lampantöl.
 
-a.
+###### Art. 10 Anforderungen und Güteklassen
 
-natives Olivenöl: aus der Frucht des Ölbaums gewonnenes Öl;
+<sup>1</sup> Zur Herstellung und zur Gewinnung von nativem Olivenöl sind ausschliesslich mechanische oder sonstige physikalische Verfahren unter Bedingungen zulässig, die nicht zu einer Verschlechterung des Öls führen. Zur Reinigung und zur Abtrennung sind Waschen, Dekantieren, Zentrifugieren und Filtrieren zulässig. Öl, das mittels Lösungsmitteln, chemischen oder biochemischen Hilfsmitteln oder durch Wiederveresterungsverfahren gewonnen wurde, sowie jede Mischung mit Ölen anderer Art gilt nicht als natives Olivenöl.
 
-b.
+<sup>2</sup> Für Olivenöl und Oliventresteröl gelten die Anforderungen nach Artikel 6 Absatz 3 und nach Anhang 2 dieser Verordnung.[^3]
 
-raffiniertes Olivenöl: durch Raffinieren von nativem Olivenöl gewonnenes
-Öl;
+<sup>3</sup>
 
-c.
+Für Olivenöl gelten überdies die folgenden Anforderungen:
 
-Olivenöl, bestehend aus raffinierten Olivenölen und nativen Olivenölen:
-Verschnitt von nativem und raffiniertem Olivenöl, ausser Lampantöl;
+- a. Die Angabe «erste Kaltpressung» ist nur zulässig bei nativem Olivenöl extra und nativem Olivenöl, das durch die erste mechanische Pressung der Olivenmasse bei höchstens 27 °C in einem traditionellen Extraktionssystem mit hydraulischer Presse gewonnen wurde.
+- b. Die Angabe «Kaltextraktion» ist nur zulässig bei nativem Olivenöl extra und nativem Olivenöl, das durch Perkolation oder Zentrifugierung der Olivenmasse bei höchstens 27 °C gewonnen wurde.
 
-d.
+<sup>4</sup>
 
-rohes Oliventresteröl: Öl aus Oliventrester, das den für diese Kategorie vorgesehenen Merkmalen nach Anhang 2 entspricht und entweder durch Behandlung mit Lösungsmitteln oder auf physikalische Weise gewonnen wurde oder das, mit Ausnahme bestimmter Anforderungen nach Anhang 2,
-Lampantöl entspricht; nicht als rohes Oliventresteröl gilt Öl, das durch Wiederveresterungsverfahren oder durch Mischung mit Ölen anderer Art gewonnen wurde;
+Natives Olivenöl wird in folgende Güteklassen eingeteilt:
 
-e.
+- a. natives Olivenöl extra;
+- b. natives Olivenöl;
+- c. Lampantöl.
 
-raffiniertes Oliventresteröl: Öl, das durch Raffinieren von rohem Oliventresteröl gewonnen wurde;
+<sup>5</sup>
 
-Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
+An Konsumentinnen und Konsumenten dürfen nur abgegeben werden:
 
-f.
+- a. natives Olivenöl extra;
+- b. natives Olivenöl;
+- c. Olivenöl, bestehend aus raffinierten Olivenölen und nativen Olivenölen;
+- d. Oliventresteröl.
 
-817.022.17
+###### Art. 11 Bestimmungen für die Sachbezeichnung für Olivenöl und Oliventresteröl und für Mischungen mit diesen Ölen
 
-Oliventresteröl: Verschnitt von raffiniertem Oliventresteröl und nativem
-Olivenöl, ausser Lampantöl.
+<sup>1</sup> Als Sachbezeichnung für Olivenöl und Oliventresteröl müssen die in den Artikeln 9 und 10 Absatz 4 aufgeführten Bezeichnungen verwendet werden.
 
-Art. 10
+<sup>2</sup> Wird bei Mischungen von Pflanzenölen mit Olivenöl, nativem Olivenöl oder nativem Olivenöl extra durch Text, Bild oder grafische Darstellung auf den Olivenölgehalt hingewiesen, so muss die Sachbezeichnung «Mischung von Pflanzenölen (oder genaue Bezeichnung der betreffenden Pflanzenöle) mit Olivenöl» lauten.
 
-Anforderungen und Güteklassen
+<sup>3</sup> Wird einer Mischung Oliventresteröl beigegeben, so muss die Bezeichnung «Oliventresteröl» verwendet werden.
 
-1 Zur Herstellung und zur Gewinnung von nativem Olivenöl sind ausschliesslich
+###### Art. 12 Übrige Kennzeichnung
 
-mechanische oder sonstige physikalische Verfahren unter Bedingungen zulässig, die
-nicht zu einer Verschlechterung des Öls führen. Zur Reinigung und zur Abtrennung
-sind Waschen, Dekantieren, Zentrifugieren und Filtrieren zulässig. Öl, das mittels
-Lösungsmitteln, chemischen oder biochemischen Hilfsmitteln oder durch Wiederveresterungsverfahren gewonnen wurde, sowie jede Mischung mit Ölen anderer Art
-gilt nicht als natives Olivenöl.
-2 Für Olivenöl und Oliventresteröl gelten die Anforderungen nach Artikel 6 Absatz 3
+- [tab] <sup>1</sup> Die folgenden Öle müssen zusätzlich zur Sachbezeichnung deutlich erkennbar, jedoch nicht in unmittelbarer Nähe, die folgenden Angaben tragen:
 
-und nach Anhang 2 dieser Verordnung.3
-3 Für Olivenöl gelten überdies die folgenden Anforderungen:
+| a. natives Olivenöl extra: | «erste Güteklasse, direkt aus Oliven ausschliesslich mit mechanischen Verfahren gewonnen»; |
+|---|---|
+| b. natives Olivenöl: | «direkt aus Oliven ausschliesslich mit mechanischen Verfahren gewonnen»; |
+| c. Olivenöl, bestehend aus raffiniertem Olivenöl und nativem Olivenöl: | «enthält ausschliesslich raffiniertes Olivenöl und direkt aus Oliven gewonnenes Öl»; |
+| d. Oliventresteröl: | «enthält ausschliesslich Öl aus der Behandlung von Rückständen der Olivenölgewinnung und direkt aus Oliven gewonnenes Öl»; oder «enthält ausschliesslich Öl aus der Behandlung von Oliventrester und direkt aus Oliven gewonnenes Öl». |
 
-a.
+<sup>2</sup> Die Angabe des Produktionslandes kann mit «Mischung aus Olivenöl aus verschiedenen Ländern» angegeben werden, sofern es sich um eine Mischung aus Olivenölen aus verschiedenen Ländern handelt. Das Herkunftsland der Oliven ist in Abweichung von Artikel 16 Absatz 1 der Verordnung des EDI vom 16. Dezember 2016[^4] betreffend die Information über Lebensmittel (LIV) immer anzugeben, wenn das Land nicht mit dem Produktionsland des Olivenöls übereinstimmt.[^5]
 
-Die Angabe «erste Kaltpressung» ist nur zulässig bei nativem Olivenöl extra
-und nativem Olivenöl, das durch die erste mechanische Pressung der Olivenmasse bei höchstens 27 °C in einem traditionellen Extraktionssystem mit
-hydraulischer Presse gewonnen wurde.
+<sup>3</sup> Die Angaben nach den Absätzen 1 Buchstaben a und b und 2 müssen auf der Verpackung oder einem damit verbundenen Etikett im gleichen Hauptsichtfeld vollständig in einem homogenen Textblock angegeben sein.
 
-b.
+<sup>4</sup> Natives Olivenöl extra und natives Olivenöl können mit einem Erntejahr gekennzeichnet werden. Diese Angabe ist nur zulässig, wenn 100 Prozent des Inhalts der Verpackung aus dem betreffenden Erntejahr stammt.
 
-Die Angabe «Kaltextraktion» ist nur zulässig bei nativem Olivenöl extra und
-nativem Olivenöl, das durch Perkolation oder Zentrifugierung der Olivenmasse bei höchstens 27 °C gewonnen wurde.
+<sup>5</sup> Auf organoleptische Eigenschaften betreffend Geschmack oder Geruch darf nur bei nativem Olivenöl extra und nativem Olivenöl hingewiesen werden. Die Begriffe nach Anhang XII Ziffer 3.3 der Verordnung (EWG) Nr. 2568/91[^6] dürfen nur zur Kennzeichnung verwendet werden, wenn sie auf den Ergebnissen einer in Anhang XII der Verordnung (EWG) Nr. 2568/91 vorgesehenen organoleptischen Prüfung basieren.
 
-4 Natives Olivenöl wird in folgende Güteklassen eingeteilt:
+<sup>6</sup> Die Angabe des Säuregehalts oder des Säurehöchstgehalts bei Olivenöl, nativem Olivenöl, nativem Olivenöl extra und Oliventresteröl ist nur zulässig, wenn zusätzlich die Werte der Peroxidzahl, des Wachsgehalts und der Absorption im Ultraviolettbereich, die nach der Verordnung (EWG) Nr. 2568/91 bestimmt wurden, in gleicher Schriftgrösse und im gleichen Sichtfeld angeführt werden.
 
-a.
+<sup>7</sup> Bei Mischungen nach Artikel 11 Absatz 2 darf durch Bilder oder grafische Darstellungen in der Etikettierung auf den Olivenölgehalt nur dann hingewiesen werden, wenn dieser mehr als 50 Prozent beträgt.
 
-natives Olivenöl extra;
+<sup>8</sup> Wird bei anderen Lebensmitteln als nach Artikel 11 Absatz 2 im Rahmen der Kennzeichnung, ausserhalb der Zutatenliste, durch Text, Bild oder grafische Darstellungen auf das Vorhandensein von Olivenöl oder Oliventresteröl hingewiesen, so ist unmittelbar nach der Sachbezeichnung des Lebensmittels der Anteil des hinzugefügten Olivenöls oder Oliventresteröls als Prozentsatz des Nettogesamtgewichts anzugeben. Ausgenommen sind ausschliesslich in Olivenöl haltbargemachte feste Lebensmittel, insbesondere Thunfisch oder Sardinen in Olivenöl. Anstelle des Olivenölanteils am Nettogesamtgewicht kann der prozentuale Anteil des Olivenöls am Gesamtfettgewicht mit einem entsprechenden Hinweis angegeben werden.
 
-b.
+## 3. Abschnitt: Streichfette
 
-natives Olivenöl;
+###### Art. 13 Definition
 
-c.
+<sup>1</sup> Streichfette sind durch Emulgieren gewonnene wasserhaltige Mischungen von pflanzlichen oder tierischen Speisefetten oder Speiseölen. Die Emulsionen sind überwiegend vom Typ Wasser in Öl.
 
-Lampantöl.
+<sup>2</sup> Sie können weitere Zutaten enthalten wie Milch, Milchfett oder Milchprodukte, Eiprodukte, Proteine, Stärke, Speisesalz oder Zuckerarten. Die Milchprodukte können mit Milchsäurebakterien angesäuert sein.
 
-5 An Konsumentinnen und Konsumenten dürfen nur abgegeben werden:
+<sup>3</sup> Erzeugnisse mit einem Milchfettgehalt im Enderzeugnis von höchstens 3 Prozent des Fettgehalts können als «Margarine» bezeichnet werden. Erzeugnisse deren Milchfettgehalt im Enderzeugnis zwischen 10–80 Prozent des Fettgehalts beträgt, werden als «Mischfett» bezeichnet.
 
-a.
+###### Art. 14 Anforderungen
 
-natives Olivenöl extra;
+<sup>1</sup>
 
-b.
+Der Fettgehalt muss betragen:
 
-natives Olivenöl;
+- a. in Margarine oder Mischfett: mindestens 800 und weniger als 900 g pro Kilogramm (g/kg);
+- b. in Dreiviertelfettmargarine oder Dreiviertelmischfett: mindestens 600 und höchstens 620 g/kg;
+- c. in Minarine, Halbfettmargarine oder Halbmischfett: mindestens 390 und höchstens 410 g/kg;
+- d.
+  in Streichfetten oder Mischstreichfetten, ausser den Produkten nach den Buchstaben a–c:
+  - 1. mehr als 100 und weniger als 390 g/kg,
+  - 2. mehr als 410 und weniger als 600 g/kg, oder
+  - 3. mehr als 620 und weniger als 800 g/kg.
 
-c.
+<sup>2</sup> Der Säuregrad des Fettes darf höchstens 5 ml NaOH (1 mol/l) je 100 g Fett betragen.
 
-Olivenöl, bestehend aus raffinierten Olivenölen und nativen Olivenölen;
+<sup>3</sup> Der Anteil an Speisesalz darf, ausser bei gesalzenen Erzeugnissen nach Absatz 1, höchstens 0,5 Massenprozent betragen.
 
-d.
+###### Art. 15 Sachbezeichnung
 
-Oliventresteröl.
+<sup>1</sup> Die Sachbezeichnungen «Margarine», «Dreiviertelfettmargarine», «Halbfettmargarine», «Minarine» oder «Streichfett» «Mischfett», «Dreiviertelmischfett», «Halbmischfett» oder «Mischstreichfett» sind entsprechend dem jeweiligen Fettgehalt nach Artikel 14 Absatz 1 zu verwenden.
 
-Art. 11
+<sup>2</sup> Bei Streichfetten und Mischstreichfetten nach Artikel 14 Absatz 1 Buchstabe d ist die Sachbezeichnung mit der Angabe des Fettgehaltes in Prozenten zu ergänzen: «Streichfett X %» oder «Mischstreichfett X %». Anstelle dieser Sachbezeichnung dürfen die Bezeichnungen «Margarine X % Fett» oder «Mischfett X % Fett» verwendet werden.
 
-Bestimmungen für die Sachbezeichnung für Olivenöl und
-Oliventresteröl und für Mischungen mit diesen Ölen
+<sup>3</sup> Dreiviertelfette Streichfette nach Artikel 14 Absatz 1 Buchstabe b können auch mit der Angabe «fettreduziert», halbfette Streichfette und Minarine nach Artikel 14 Absatz 1 Buchstabe c mit der Angabe «leicht» oder «light» bezeichnet werden.
 
-1 Als Sachbezeichnung für Olivenöl und Oliventresteröl müssen die in den Arti-
+<sup>4</sup> Streichfette können als «pflanzlich» oder als «Pflanzen-» bezeichnet werden, sofern sie nur aus Fetten pflanzlichen Ursprungs hergestellt worden sind; dabei gilt eine fabrikationstechnisch bedingte Toleranz für Fett tierischen Ursprungs von höchstens 2 Massenprozent des Gesamtfettgehaltes.
 
-keln 9 und 10 Absatz 4 aufgeführten Bezeichnungen verwendet werden.
-2 Wird
+###### Art. 16 Übrige Kennzeichnung
 
-bei Mischungen von Pflanzenölen mit Olivenöl, nativem Olivenöl oder
-nativem Olivenöl extra durch Text, Bild oder grafische Darstellung auf den Oli-
+<sup>1</sup> Zusätzlich zu den Angaben nach Artikel 3 LIV[^7] ist der Fettgehalt in Prozenten anzugeben.[^8]
 
-3
+<sup>2</sup> Auf die Zugabe eines bestimmten Fettes oder Öles, wie Sonnenblumenöl, darf nur hingewiesen werden, wenn dieses weder gehärtet noch umgeestert ist.
 
-Fassung gemäss Ziff. I der V des EDI vom 28. März 2018, in Kraft seit 1. Mai 2018
-(AS 2018 1247).
+<sup>3</sup> Erzeugnisse nach Artikel 14 Absatz 1 mit mehr als 0,5 Massenprozent Speisesalz sind als «gesalzen» zu bezeichnen. Der Salzgehalt ist im Verzeichnis der Zutaten in Prozenten anzugeben.
 
-5
+# 4. Kapitel: Speiseeis
 
-817.022.17
+###### Art. 17 Definition
 
-Lebensmittel und Gebrauchsgegenstände
+Speiseeis ist eine gefrorene oder halbgefrorene Zubereitung, die dazu bestimmt ist, in gefrorenem Zustand verzehrt zu werden.
 
-venölgehalt hingewiesen, so muss die Sachbezeichnung «Mischung von Pflanzenölen (oder genaue Bezeichnung der betreffenden Pflanzenöle) mit Olivenöl» lauten.
-3 Wird einer Mischung Oliventresteröl beigegeben, so muss die Bezeichnung «Oli-
+###### Art. 18 Anforderungen
 
-ventresteröl» verwendet werden.
-Art. 12
+<sup>1</sup> Zugaben wie Nüsse, Backwaren, Zuckerwaren, Obst- oder Gemüseprodukte, Honig, Schokolade oder alkoholische Getränke sind erlaubt.
 
-Übrige Kennzeichnung
+<sup>2</sup> Die für die Herstellung von Speiseeis bestimmten Grundmischungen müssen vor dem Einfrieren pasteurisiert werden. Ausgenommen sind Erzeugnisse nach Artikel 20.
 
-1 Die folgenden Öle müssen zusätzlich zur Sachbezeichnung deutlich erkennbar,
+<sup>3</sup> Das Gewicht des Speiseeises darf 450 g je Liter Fertigprodukt nicht unterschreiten.
 
-jedoch nicht in unmittelbarer Nähe, die folgenden Angaben tragen:
-a.
+###### Art. 19 Sachbezeichnung
 
-natives Olivenöl extra:
+<sup>1</sup> Anstelle der Sachbezeichnung «Speiseeis» können auch die entsprechenden Sachbezeichnungen nach Anhang 3 verwendet werden, die die entsprechenden Anforderungen erfüllen.
 
-«erste Güteklasse, direkt aus Oliven ausschliesslich mit mechanischen Verfahren
-gewonnen»;
+<sup>2</sup> Bei überwiegender Verwendung von fermentierten Milchprodukten anstelle von Milch kann in der Sachbezeichnung darauf hingewiesen werden.
 
-b.
+###### Art. 20 Speiseeispulver und flüssige Zubereitungen zur Herstellung von Speiseeis
 
-natives Olivenöl:
+<sup>1</sup> Speiseeispulver ist eine hitzebehandelte, haltbare Mischung, die nach Zugabe von Zutaten wie Trinkwasser, pasteurisierter Milch oder pasteurisiertem Rahm, mit oder ohne Zusätze wie Aromen, Früchte, Fruchtsäfte, Nüsse oder Schokolade, in gefrorenem oder halbgefrorenem Zustand Speiseeis ergibt.
 
-«direkt aus Oliven ausschliesslich mit mechanischen Verfahren gewonnen»;
+<sup>2</sup> Flüssige Zubereitungen zur Herstellung von gefrorenem oder halbgefrorenem Speiseeis sind hitzebehandelte, haltbare Mischungen, die mit oder ohne Zusätze wie Aromen, Früchte, Fruchtsäfte, Nüsse oder Schokolade in gefrorenem oder halbgefrorenem Zustand Speiseeis ergeben.
 
-c.
+<sup>3</sup> Für Speiseeis, das nach den Absätzen 1 und 2 hergestellt wird, gelten die Vorschriften für Speiseeis nach den Artikeln 17–19.
 
-Olivenöl, bestehend aus raffiniertem Olivenöl und nativem
-Olivenöl:
+# 5. Kapitel: Obst, Gemüse, Speisepilze und daraus hergestellte Produkte
 
-«enthält ausschliesslich raffiniertes Olivenöl und direkt aus Oliven gewonnenes Öl»;
+## 1. Abschnitt: Obst, Gemüse und Mikroalgen
 
-d.
+###### Art. 21 Obst und Obstarten
 
-Oliventresteröl:
+<sup>1</sup> Obst oder Früchte sind unverarbeitete Pflanzenerzeugnisse, die der menschlichen Ernährung dienen.
 
-«enthält ausschliesslich Öl aus der Behandlung von Rückständen der Olivenölgewinnung und direkt aus Oliven gewonnenes
-Öl»; oder
-«enthält ausschliesslich Öl aus der Behandlung von Oliventrester und direkt aus Oliven gewonnenes Öl».
+<sup>2</sup>
 
-2 Die Angabe des Produktionslandes oder des Herkunftslandes kann mit «Mischung
+Es werden folgende Obstarten unterschieden:
 
-aus Olivenöl aus verschiedenen Ländern» angegeben werden, sofern es sich um eine
-Mischung aus Olivenölen aus verschiedenen Ländern handelt.
-3 Die Angaben nach den Absätzen 1 Buchstaben a und b und 2 müssen auf der
+- a. Kernobst, wie Äpfel, Birnen und Quitten;
+- b. Steinobst, wie Aprikosen, Kirschen, Pfirsiche, Pflaumen, Zwetschgen, Mirabellen und Reineclauden;
+- c. Beerenobst, wie Brombeeren, Erdbeeren, Heidelbeeren, Himbeeren, Johannisbeeren, Stachelbeeren und Trauben;
+- d. Zitrusfrüchte oder Agrumen, wie Grapefruits, Mandarinen, Klementinen, Orangen und Zitronen;
+- e. exotische Früchte, wie Ananas, Bananen, Datteln, Feigen und Avocados;
+- f. Hartschalenobst oder Schalenfrüchte, wie Edelkastanien, Haselnüsse, Kokosnüsse, Mandeln, Paranüsse, Pistazien und Baumnüsse oder Walnüsse.
 
-Verpackung oder einem damit verbundenen Etikett im gleichen Hauptsichtfeld
-vollständig in einem homogenen Textblock angegeben sein.
-4 Natives Olivenöl extra und natives Olivenöl können mit einem Erntejahr gekenn-
+<sup>3</sup> Obst muss bei der Abgabe an die Konsumentinnen und Konsumenten sauber und reif, in Form, Farbe und innerer Beschaffenheit normal entwickelt und frei von Fehlern sein, die den Konsumwert beeinträchtigen.
 
-zeichnet werden. Diese Angabe ist nur zulässig, wenn 100 Prozent des Inhalts der
-Verpackung aus dem betreffenden Erntejahr stammt.
-5 Auf organoleptische Eigenschaften betreffend Geschmack oder Geruch darf nur
+<sup>4</sup> Einmachobst oder Kochobst ist Obst, das den Anforderungen an Tafelobst nicht genügt, sich aber zum Kochen, Dörren, Trocknen und für andere Konservierungs- oder Verwendungsarten eignet. Es darf äussere Fehler aufweisen, nicht voll ausgereift oder leicht überreif, in Frische und Haltbarkeit leicht beeinträchtigt, leicht geschrumpft und durch ungeeignete oder zu lange Lagerung oder durch Transportschäden leicht entwertet sein.
 
-bei nativem Olivenöl extra und nativem Olivenöl hingewiesen werden. Die Begriffe
-nach Anhang XII Ziffer 3.3 der Verordnung (EWG) Nr. 2568/914 dürfen nur zur
-Kennzeichnung verwendet werden, wenn sie auf den Ergebnissen einer in Anhang XII der Verordnung (EWG) Nr. 2568/91 vorgesehenen organoleptischen
-Prüfung basieren.
-6 Die Angabe des Säuregehalts oder des Säurehöchstgehalts bei Olivenöl, nativem
+###### Art. 22 Fruchtpulpe, Fruchtmark und wässrige Auszüge einer Frucht
 
-Olivenöl, nativem Olivenöl extra und Oliventresteröl ist nur zulässig, wenn zusätzlich die Werte der Peroxidzahl, des Wachsgehalts und der Absorption im Ultravio4
+<sup>1</sup> Pulpe, Fruchtpulpe, Fruchtfleisch oder Zellen ist der geniessbare Teil der ganzen, erforderlichenfalls geschälten oder entkernten Frucht. Er kann in Stücke geteilt oder zerdrückt werden, darf jedoch nicht zu Mark verarbeitet sein. Bei Zitrusfrüchten sind Fruchtfleisch oder Zellen die aus dem Endokarp gewonnenen Saftsäcke.
 
-6
+<sup>2</sup> Fruchtmark oder Fruchtpüree bezeichnet den geniessbaren Teil der ganzen, erforderlichenfalls geschälten oder entkernten Frucht, der durch Passieren oder ein ähnliches Verfahren zu Mark verarbeitet ist.
 
-Siehe Fussnote zu Art. 10 Abs. 2.
+<sup>3</sup> Konzentriertes Fruchtmark ist das aus Fruchtmark und durch physikalisches Abtrennen eines bestimmten Anteils des natürlichen Wassergehalts gewonnene Erzeugnis. Ihm können Restaurationsaromen hinzugefügt werden. Die Restaurationsarmomen müssen mit geeigneten physikalischen Verfahren nach Anhang 3 der Verordnung des EDI vom 16. Dezember 2016[^9] über Getränke erzeugt und von derselben Fruchtart gewonnen sein.
 
-Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
+<sup>4</sup> Als wässriger Auszug einer Frucht gilt der gesamte in Wasser lösliche Teil der Frucht, ausser den technisch unvermeidbaren Verlusten.
 
-817.022.17
+###### Art. 23 Sachbezeichnung von Äpfeln und Birnen
 
-lettbereich, die nach der Verordnung (EWG) Nr. 2568/91 bestimmt wurden, in
-gleicher Schriftgrösse und im gleichen Sichtfeld angeführt werden.
-7 Bei Mischungen nach Artikel 11 Absatz 2 darf durch Bilder oder grafische Darstel-
+Auf Gebinden und Packungen von Äpfeln und Birnen muss die Sorte angegeben werden.
 
-lungen in der Etikettierung auf den Olivenölgehalt nur dann hingewiesen werden,
-wenn dieser mehr als 50 Prozent beträgt.
-8 Wird bei anderen Lebensmitteln als nach Artikel 11 Absatz 2 im Rahmen der
+###### Art. 24 Gemüse
 
-Kennzeichnung, ausserhalb der Zutatenliste, durch Text, Bild oder grafische Darstellungen auf das Vorhandensein von Olivenöl oder Oliventresteröl hingewiesen, so ist
-unmittelbar nach der Sachbezeichnung des Lebensmittels der Anteil des hinzugefügten Olivenöls oder Oliventresteröls als Prozentsatz des Nettogesamtgewichts anzugeben. Ausgenommen sind ausschliesslich in Olivenöl haltbargemachte feste
-Lebensmittel, insbesondere Thunfisch oder Sardinen in Olivenöl. Anstelle des
-Olivenölanteils am Nettogesamtgewicht kann der prozentuale Anteil des Olivenöls
-am Gesamtfettgewicht mit einem entsprechenden Hinweis angegeben werden.
+<sup>1</sup> Gemüse sind Pflanzen oder Pflanzenteile, die der menschlichen Ernährung dienen.
 
-3. Abschnitt: Streichfette
-Art. 13
+<sup>2</sup>
 
-Definition
+Es werden folgende Gemüsearten unterschieden:
 
-1 Streichfette
+- a. Knollen- und Wurzelgemüse, wie Kartoffeln, Karotten, Knollensellerie, Randen, Schwarzwurzeln, Bodenkohlrabi, Radieschen und Rettiche;
+- b. Stengelgemüse, wie Stielmangold oder Krautstiel, Rhabarber, Spargeln, Fenchel und Stangensellerie oder Bleichsellerie;
+- c. Blattgemüse, wie alle Blattkohle, Spinat, Lattich, Kopfsalate und andere Blattsalate und Catalonia;
+- d. Fruchtgemüse, wie Gurken, Tomaten, Zucchetti, Auberginen und Melonen;
+- e. frische Hülsenfrüchte und frisches Hülsengemüse, wie Bohnen, Erbsen, Erdnüsse, Kefen, Soja und Linsen;
+- f. Zwiebelgewächse, wie alle Zwiebelsorten und Knoblauch;
+- g. Zichoriengewächse wie Treibzichorien oder Witloof, roter und grüner Cicorino und Zuckerhut;
+- h. Blütengemüse wie Artischocken, Blumenkohl und Broccoli;
+- i. Algen, wie Grün-, Braun- und Rotalgen, die üblicherweise wie Gemüse zubereitet oder als solche verzehrt werden, ausgenommen Mikroalgen wie Spirulina oder Chlorella und kalziumhaltige Rotalgen;
+- j. essbare gekeimte Samen (Keimlinge) sowie die grünen Austriebe von Getreiden, Hülsenfrüchten und anderen Pflanzen.
 
-sind durch Emulgieren gewonnene wasserhaltige Mischungen von
-pflanzlichen oder tierischen Speisefetten oder Speiseölen. Die Emulsionen sind
-überwiegend vom Typ Wasser in Öl.
+<sup>3</sup> Gemüse muss bei der Abgabe an die Konsumentinnen und Konsumenten sauber, unversehrt und sortentypisch, normal entwickelt, erntereif und wenn es gewaschen wurde, gut abgetropft sein.
 
-2 Sie können weitere Zutaten enthalten wie Milch, Milchfett oder Milchprodukte,
+<sup>4</sup> Kartoffeln müssen bei der Abgabe an die Konsumentinnen und Konsumenten sortenrein und möglichst frei von Erdbesatz sein.
 
-Eiprodukte, Proteine, Stärke, Speisesalz oder Zuckerarten. Die Milchprodukte
-können mit Milchsäurebakterien angesäuert sein.
-3 Erzeugnisse mit einem Milchfettgehalt im Enderzeugnis von höchstens 3 Prozent
+<sup>5</sup> Das Beschweren von frischem Gemüse mit Wasser ist verboten. Nicht als Beschweren gilt das handelsübliche, ausschliesslich zur Frischhaltung erforderliche Befeuchten.
 
-des Fettgehalts können als «Margarine» bezeichnet werden. Erzeugnisse deren
-Milchfettgehalt im Enderzeugnis zwischen 10–80 Prozent des Fettgehalts beträgt,
-werden als «Mischfett» bezeichnet.
-Art. 14
+###### Art. 25 Sachbezeichnung von Kartoffeln und Algen
 
-Anforderungen
+<sup>1</sup> Auf Gebinden und Packungen von Kartoffeln muss die Sorte angegeben werden.
 
-1 Der Fettgehalt muss betragen:
+<sup>2</sup> Auf Packungen und Etiketten von Algen ist die Algenart anzugeben. Gibt es keine handelsübliche Bezeichnung oder ist sie nicht eindeutig, so muss die lateinische Bezeichnung des Algenstammes angegeben werden.
 
-a.
-
-in Margarine oder Mischfett: mindestens 800 und weniger als 900 g pro Kilogramm (g/kg);
-
-b.
-
-in Dreiviertelfettmargarine oder Dreiviertelmischfett: mindestens 600 und
-höchstens 620 g/kg;
-
-c.
-
-in Minarine, Halbfettmargarine oder Halbmischfett: mindestens 390 und
-höchstens 410 g/kg;
-
-d.
-
-in Streichfetten oder Mischstreichfetten, ausser den Produkten nach den
-Buchstaben a–c:
-1. mehr als 100 und weniger als 390 g/kg,
-2. mehr als 410 und weniger als 600 g/kg, oder
-7
-
-817.022.17
-3.
-
-Lebensmittel und Gebrauchsgegenstände
-
-mehr als 620 und weniger als 800 g/kg.
-
-2 Der Säuregrad des Fettes darf höchstens 5 ml NaOH (1 mol/l) je 100 g Fett betra-
-
-gen.
-3 Der Anteil an Speisesalz darf, ausser bei gesalzenen Erzeugnissen nach Absatz 1,
-
-höchstens 0,5 Massenprozent betragen.
-Art. 15
-
-Sachbezeichnung
-
-1 Die Sachbezeichnungen «Margarine», «Dreiviertelfettmargarine», «Halbfettmarga-
-
-rine», «Minarine» oder «Streichfett» «Mischfett», «Dreiviertelmischfett», «Halbmischfett» oder «Mischstreichfett» sind entsprechend dem jeweiligen Fettgehalt
-nach Artikel 14 Absatz 1 zu verwenden.
-2 Bei Streichfetten und Mischstreichfetten nach Artikel 14 Absatz 1 Buchstabe d ist
-
-die Sachbezeichnung mit der Angabe des Fettgehaltes in Prozenten zu ergänzen:
-«Streichfett X %» oder «Mischstreichfett X %». Anstelle dieser Sachbezeichnung
-dürfen die Bezeichnungen «Margarine X % Fett» oder «Mischfett X % Fett» verwendet werden.
-3 Dreiviertelfette Streichfette nach Artikel 14 Absatz 1 Buchstabe b können auch mit
-
-der Angabe «fettreduziert», halbfette Streichfette und Minarine nach Artikel 14
-Absatz 1 Buchstabe c mit der Angabe «leicht» oder «light» bezeichnet werden.
-4 Streichfette
-
-können als «pflanzlich» oder als «Pflanzen-» bezeichnet werden,
-sofern sie nur aus Fetten pflanzlichen Ursprungs hergestellt worden sind; dabei gilt
-eine fabrikationstechnisch bedingte Toleranz für Fett tierischen Ursprungs von
-höchstens 2 Massenprozent des Gesamtfettgehaltes.
-Art. 16
-
-Übrige Kennzeichnung
-
-1 Zusätzlich zu den Angaben nach Artikel 3 der Verordnung des EDI vom 16. De-
-
-zember 20165 betreffend die Information über Lebensmittel (LIV) ist der Fettgehalt
-in Prozenten anzugeben.
-2 Auf die Zugabe eines bestimmten Fettes oder Öles, wie Sonnenblumenöl, darf nur
-
-hingewiesen werden, wenn dieses weder gehärtet noch umgeestert ist.
-3 Erzeugnisse nach Artikel 14 Absatz 1 mit mehr als 0,5 Massenprozent Speisesalz
-
-sind als «gesalzen» zu bezeichnen. Der Salzgehalt ist im Verzeichnis der Zutaten in
-Prozenten anzugeben.
-
-4. Kapitel: Speiseeis
-Art. 17
-
-Definition
-
-Speiseeis ist eine gefrorene oder halbgefrorene Zubereitung, die dazu bestimmt ist,
-in gefrorenem Zustand verzehrt zu werden.
-5
-
-8
-
-SR 817.022.16
-
-Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
-
-Art. 18
-
-817.022.17
-
-Anforderungen
-
-1 Zugaben
-
-wie Nüsse, Backwaren, Zuckerwaren, Obst- oder Gemüseprodukte,
-Honig, Schokolade oder alkoholische Getränke sind erlaubt.
-
-2 Die für die Herstellung von Speiseeis bestimmten Grundmischungen müssen vor
-
-dem Einfrieren pasteurisiert werden. Ausgenommen sind Erzeugnisse nach Artikel 20.
-3 Das Gewicht des Speiseeises darf 450 g je Liter Fertigprodukt nicht unterschreiten.
-
-Art. 19
-
-Sachbezeichnung
-
-1 Anstelle der Sachbezeichnung «Speiseeis» können auch die entsprechenden Sach-
-
-bezeichnungen nach Anhang 3 verwendet werden, die die entsprechenden Anforderungen erfüllen.
-2 Bei überwiegender Verwendung von fermentierten Milchprodukten anstelle von
-
-Milch kann in der Sachbezeichnung darauf hingewiesen werden.
-Art. 20
-
-Speiseeispulver und flüssige Zubereitungen zur Herstellung
-von Speiseeis
-
-1 Speiseeispulver ist eine hitzebehandelte, haltbare Mischung, die nach Zugabe von
-
-Zutaten wie Trinkwasser, pasteurisierter Milch oder pasteurisiertem Rahm, mit oder
-ohne Zusätze wie Aromen, Früchte, Fruchtsäfte, Nüsse oder Schokolade, in gefrorenem oder halbgefrorenem Zustand Speiseeis ergibt.
-2 Flüssige
-
-Zubereitungen zur Herstellung von gefrorenem oder halbgefrorenem
-Speiseeis sind hitzebehandelte, haltbare Mischungen, die mit oder ohne Zusätze wie
-Aromen, Früchte, Fruchtsäfte, Nüsse oder Schokolade in gefrorenem oder halbgefrorenem Zustand Speiseeis ergeben.
-
-3 Für Speiseeis, das nach den Absätzen 1 und 2 hergestellt wird, gelten die Vor-
-
-schriften für Speiseeis nach den Artikeln 17–19.
-
-5. Kapitel: Obst, Gemüse, Speisepilze und daraus hergestellte Produkte
-1. Abschnitt: Obst, Gemüse und Mikroalgen
-Art. 21
-
-Obst und Obstarten
-
-1 Obst oder Früchte sind unverarbeitete Pflanzenerzeugnisse, die der menschlichen
-
-Ernährung dienen.
-2 Es werden folgende Obstarten unterschieden:
-
-a.
-
-Kernobst, wie Äpfel, Birnen und Quitten;
-
-b.
-
-Steinobst, wie Aprikosen, Kirschen, Pfirsiche, Pflaumen, Zwetschgen, Mirabellen und Reineclauden;
-
-9
-
-817.022.17
-
-Lebensmittel und Gebrauchsgegenstände
-
-c.
-
-Beerenobst, wie Brombeeren, Erdbeeren, Heidelbeeren, Himbeeren, Johannisbeeren, Stachelbeeren und Trauben;
-
-d.
-
-Zitrusfrüchte oder Agrumen, wie Grapefruits, Mandarinen, Klementinen,
-Orangen und Zitronen;
-
-e.
-
-exotische Früchte, wie Ananas, Bananen, Datteln, Feigen und Avocados;
-
-f.
-
-Hartschalenobst oder Schalenfrüchte, wie Edelkastanien, Haselnüsse, Kokosnüsse, Mandeln, Paranüsse, Pistazien und Baumnüsse oder Walnüsse.
-
-3 Obst muss bei der Abgabe an die Konsumentinnen und Konsumenten sauber und
-
-reif, in Form, Farbe und innerer Beschaffenheit normal entwickelt und frei von
-Fehlern sein, die den Konsumwert beeinträchtigen.
-4 Einmachobst oder Kochobst ist Obst, das den Anforderungen an Tafelobst nicht
-
-genügt, sich aber zum Kochen, Dörren, Trocknen und für andere Konservierungsoder Verwendungsarten eignet. Es darf äussere Fehler aufweisen, nicht voll ausgereift oder leicht überreif, in Frische und Haltbarkeit leicht beeinträchtigt, leicht
-geschrumpft und durch ungeeignete oder zu lange Lagerung oder durch Transportschäden leicht entwertet sein.
-Art. 22
-
-Fruchtpulpe, Fruchtmark und wässrige Auszüge einer Frucht
-
-1 Pulpe, Fruchtpulpe, Fruchtfleisch oder Zellen ist der geniessbare Teil der ganzen,
-
-erforderlichenfalls geschälten oder entkernten Frucht. Er kann in Stücke geteilt oder
-zerdrückt werden, darf jedoch nicht zu Mark verarbeitet sein. Bei Zitrusfrüchten sind
-Fruchtfleisch oder Zellen die aus dem Endokarp gewonnenen Saftsäcke.
-2 Fruchtmark oder Fruchtpüree bezeichnet den geniessbaren Teil der ganzen, erfor-
-
-derlichenfalls geschälten oder entkernten Frucht, der durch Passieren oder ein ähnliches Verfahren zu Mark verarbeitet ist.
-3 Konzentriertes Fruchtmark ist das aus Fruchtmark und durch physikalisches Ab-
-
-trennen eines bestimmten Anteils des natürlichen Wassergehalts gewonnene Erzeugnis. Ihm können Restaurationsaromen hinzugefügt werden. Die Restaurationsarmomen müssen mit geeigneten physikalischen Verfahren nach Anhang 3 der
-Verordnung des EDI vom 16. Dezember 20166 über Getränke erzeugt und von
-derselben Fruchtart gewonnen sein.
-4 Als wässriger Auszug einer Frucht gilt der gesamte in Wasser lösliche Teil der
-
-Frucht, ausser den technisch unvermeidbaren Verlusten.
-Art. 23
-
-Sachbezeichnung von Äpfeln und Birnen
-
-Auf Gebinden und Packungen von Äpfeln und Birnen muss die Sorte angegeben
-werden.
-
-6
-
-10
-
-SR 817.022.12
-
-Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
-
-Art. 24
-
-817.022.17
-
-Gemüse
-
-1 Gemüse sind Pflanzen oder Pflanzenteile, die der menschlichen Ernährung dienen.
-2 Es werden folgende Gemüsearten unterschieden:
-
-a.
-
-Knollen- und Wurzelgemüse, wie Kartoffeln, Karotten, Knollensellerie,
-Randen, Schwarzwurzeln, Bodenkohlrabi, Radieschen und Rettiche;
-
-b.
-
-Stengelgemüse, wie Stielmangold oder Krautstiel, Rhabarber, Spargeln,
-Fenchel und Stangensellerie oder Bleichsellerie;
-
-c.
-
-Blattgemüse, wie alle Blattkohle, Spinat, Lattich, Kopfsalate und andere
-Blattsalate und Catalonia;
-
-d.
-
-Fruchtgemüse, wie Gurken, Tomaten, Zucchetti, Auberginen und Melonen;
-
-e.
-
-frische Hülsenfrüchte und frisches Hülsengemüse, wie Bohnen, Erbsen,
-Erdnüsse, Kefen, Soja und Linsen;
-
-f.
-
-Zwiebelgewächse, wie alle Zwiebelsorten und Knoblauch;
-
-g.
-
-Zichoriengewächse wie Treibzichorien oder Witloof, roter und grüner Cicorino und Zuckerhut;
-
-h.
-
-Blütengemüse wie Artischocken, Blumenkohl und Broccoli;
-
-i.
-
-Algen, wie Grün-, Braun- und Rotalgen, die üblicherweise wie Gemüse zubereitet oder als solche verzehrt werden, ausgenommen Mikroalgen wie Spirulina oder Chlorella und kalziumhaltige Rotalgen;
-
-j.
-
-essbare gekeimte Samen (Keimlinge) sowie die grünen Austriebe von Getreiden, Hülsenfrüchten und anderen Pflanzen.
-
-3 Gemüse muss bei der Abgabe an die Konsumentinnen und Konsumenten sauber,
-
-unversehrt und sortentypisch, normal entwickelt, erntereif und wenn es gewaschen
-wurde, gut abgetropft sein.
-4 Kartoffeln
-
-müssen bei der Abgabe an die Konsumentinnen und Konsumenten
-sortenrein und möglichst frei von Erdbesatz sein.
-
-5 Das Beschweren von frischem Gemüse mit Wasser ist verboten. Nicht als Be-
-
-schweren gilt das handelsübliche, ausschliesslich zur Frischhaltung erforderliche
-Befeuchten.
-Art. 25
-
-Sachbezeichnung von Kartoffeln und Algen
-
-1 Auf Gebinden und Packungen von Kartoffeln muss die Sorte angegeben werden.
-2 Auf Packungen und Etiketten von Algen ist die Algenart anzugeben. Gibt es keine
-
-handelsübliche Bezeichnung oder ist sie nicht eindeutig, so muss die lateinische
-Bezeichnung des Algenstammes angegeben werden.
-Art. 26
-
-Obst- und Gemüsekonserven
+###### Art. 26 Obst- undGemüsekonserven
 
 Obst- und Gemüsekonserven sind Konserven aus Obst oder Gemüse, deren Haltbarkeit und Lagerfähigkeit durch geeignete Verfahren verlängert wurden.
-11
 
-817.022.17
-Art. 27
+###### Art. 27 Anforderungen an Obst- undGemüsekonserven
 
-Lebensmittel und Gebrauchsgegenstände
+<sup>1</sup> Nasskonserven (schwach sauer oder sauer) dürfen als Zutaten zur Haltbarmachung Spirituosen, pflanzliche Öle, Gärungsessig, Speisesalz sowie Zuckerarten enthalten. Zudem dürfen Zutaten wie Gewürze oder Kräuter zugegeben werden.
 
-Anforderungen an Obst- und Gemüsekonserven
+<sup>2</sup> In Spinatkonserven, die als küchenfertig oder ähnlich bezeichnet werden, darf der Gehalt an Mehl, auf wasserfreie Stärke berechnet, 2 Massenprozent des Produktes nicht übersteigen.
 
-1 Nasskonserven (schwach sauer oder sauer) dürfen als Zutaten zur Haltbarmachung
+<sup>3</sup> Dörrobst darf zur Konservierung nebst den zulässigen Zusatzstoffen auch Speisesalz oder Zuckerarten enthalten.
 
-Spirituosen, pflanzliche Öle, Gärungsessig, Speisesalz sowie Zuckerarten enthalten.
-Zudem dürfen Zutaten wie Gewürze oder Kräuter zugegeben werden.
-2 In Spinatkonserven, die als küchenfertig oder ähnlich bezeichnet werden, darf der
+<sup>4</sup> Gedörrtem Gemüse darf Speisesalz zugegeben werden.
 
-Gehalt an Mehl, auf wasserfreie Stärke berechnet, 2 Massenprozent des Produktes
-nicht übersteigen.
-3 Dörrobst darf zur Konservierung nebst den zulässigen Zusatzstoffen auch Speise-
+###### Art. 28 Mikroalgen
 
-salz oder Zuckerarten enthalten.
-4 Gedörrtem Gemüse darf Speisesalz zugegeben werden.
+<sup>1</sup>
 
-Art. 28
+Als Lebensmittel geeignete einzellige Mikroalgen sind:
 
-Mikroalgen
+- a. die Chlorella-Algenarten *Chlorella vulgaris* und *Chlorella pyrenoidosa* einschliesslich der Algenarten mit synonymen Bezeichnungen;
+- b. die Spirulina-Algenarten (Arthospira) *Spirulina platensis* oder *Spirulina pacifica* und *Sp**i**rulina maxima*;
+- c. die Alge *Aphanizomenon flos-aquae*.
 
-1 Als Lebensmittel geeignete einzellige Mikroalgen sind:
+<sup>2</sup> Die Alge *Aphanizomenon flos-aquae*darf höchstens 2 Mikrogramm Microcystine pro Tagesration für Erwachsene enthalten, berechnet als Microcystin-LR (µg/l) in der Trockenmasse.
 
-a.
+###### Art. 29 Sachbezeichnung von Mikroalgen
 
-die Chlorella-Algenarten Chlorella vulgaris und Chlorella pyrenoidosa einschliesslich der Algenarten mit synonymen Bezeichnungen;
+Auf Packungen und Etiketten von Mikroalgen ist die Algenart anzugeben. Gibt es keine übliche Bezeichnung oder ist sie nicht eindeutig, so muss die lateinische Bezeichnung des Algenstammes angegeben werden.
 
-b.
+## 2. Abschnitt: Speisepilze
 
-die Spirulina-Algenarten (Arthospira) Spirulina platensis oder Spirulina pacifica und Spirulina maxima;
+###### Art. 30 Definitionen
 
-c.
+<sup>1</sup> Speisepilze sind die essbaren Fruchtkörper der höheren Pilzarten, die als Lebensmittel geeignet sind. Unter Umständen ist eine vorgängige Behandlung erforderlich.
 
-die Alge Aphanizomenon flos-aquae.
+<sup>2</sup> Verarbeitete Speisepilze sind Lebensmittel aus frischen oder haltbar gemachten Speisepilzen, die zu Granulat, Pulver, Pasten, Garniermassen, Extrakten oder Konzentraten verarbeitet worden sind und als solche oder in küchenfertigen Lebensmitteln an Konsumentinnen und Konsumenten abgegeben werden.
 
-2 Die Alge Aphanizomenon flos-aquae darf höchstens 2 Mikrogramm Microcystine
+###### Art. 31[^10] Anforderungen
 
-pro Tagesration für Erwachsene enthalten, berechnet als Microcystin-LR (µg/l) in
-der Trockenmasse.
-Art. 29
+Speisepilze, die nur unter spezifischen Anforderungen in Verkehr gebracht werden dürfen, und die entsprechenden Anforderungen sind in Anhang 4 aufgeführt.
 
-Sachbezeichnung von Mikroalgen
-
-Auf Packungen und Etiketten von Mikroalgen ist die Algenart anzugeben. Gibt es
-keine übliche Bezeichnung oder ist sie nicht eindeutig, so muss die lateinische
-Bezeichnung des Algenstammes angegeben werden.
-
-2. Abschnitt: Speisepilze
-Art. 30
-
-Definitionen
-
-1 Speisepilze sind die essbaren Fruchtkörper der höheren Pilzarten, die als Lebens-
-
-mittel geeignet sind. Unter Umständen ist eine vorgängige Behandlung erforderlich.
-2 Verarbeitete Speisepilze sind Lebensmittel aus frischen oder haltbar gemachten
-
-Speisepilzen, die zu Granulat, Pulver, Pasten, Garniermassen, Extrakten oder Konzentraten verarbeitet worden sind und als solche oder in küchenfertigen Lebensmitteln an Konsumentinnen und Konsumenten abgegeben werden.
-Art. 31
-
-Zulässige Speisepilze
-
-Als Speisepilze sind nur die in Anhang 4 aufgeführten Pilze zulässig.
-12
-
-Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
-
-Art. 32
-
-817.022.17
-
-Pilzkonserven
+###### Art. 32 Pilzkonserven
 
 Pilzkonserven sind Konserven aus Speisepilzen, deren Haltbarkeit und Lagerfähigkeit durch geeignete Verfahren verlängert wurden.
-Art. 33
 
-Anforderungen an frische Speisepilze
+###### Art. 33 Anforderungen an frische Speisepilze
 
-1 Speisepilze, die zum Konsum abgegeben werden, müssen genügend ausgewachsen
+<sup>1</sup> Speisepilze, die zum Konsum abgegeben werden, müssen genügend ausgewachsen und ausgereift sein, sodass sie ohne besonderen Aufwand identifiziert werden können.
 
-und ausgereift sein, sodass sie ohne besonderen Aufwand identifiziert werden können.
-2 Frische Speisepilze müssen einen artspezifischen Geruch und Geschmack aufwei-
+<sup>2</sup> Frische Speisepilze müssen einen artspezifischen Geruch und Geschmack aufweisen. Sie müssen sauber sein und dürfen nicht mit Wasser beschwert werden.
 
-sen. Sie müssen sauber sein und dürfen nicht mit Wasser beschwert werden.
-3 Speisepilze gelten nicht als frisch und dürfen nicht an Konsumentinnen und Kon-
+<sup>3</sup>
 
-sumenten abgegeben werden, wenn:
-a.
+Speisepilze gelten nicht als frisch und dürfen nicht an Konsumentinnen und Konsumenten abgegeben werden, wenn:
 
-sie überreif, überlang gelagert oder beschädigt sind;
+- a. sie überreif, überlang gelagert oder beschädigt sind;
+- b. sie von Schimmel oder von Insekten‑ oder Madenfrass befallen sind;
+- c. sich die gestochenen Stellen nicht ausschneiden lassen.
 
-b.
+<sup>4</sup> Frische Speisepilze dürfen vor der Abgabe an Konsumentinnen und Konsumenten nur einer trockenen, mechanischen Reinigung der Oberfläche unterzogen werden.
 
-sie von Schimmel oder von Insekten- oder Madenfrass befallen sind;
+<sup>5</sup> Für den Transport und die Abgabe an Konsumentinnen und Konsumenten müssen frische Speisepilze luftdurchlässig gelagert werden.
 
-c.
+<sup>6</sup>
 
-sich die gestochenen Stellen nicht ausschneiden lassen.
+Für vorverpackte Speisepilze, die an Konsumentinnen und Konsumenten abgegeben werden, gelten folgende Anforderungen:
 
-4 Frische Speisepilze dürfen vor der Abgabe an Konsumentinnen und Konsumenten
+- a. In Packungen von frischen und von tiefgefrorenen Speisepilzen müssen annähernd gleich viele Pilzhüte wie Pilzfüsse enthalten sein.
+- b. In Packungen von frischen, tiefgefrorenen Pilzen sind ganze Hüte allein zulässig.
 
-nur einer trockenen, mechanischen Reinigung der Oberfläche unterzogen werden.
-5 Für den Transport und die Abgabe an Konsumentinnen und Konsumenten müssen
+###### Art. 34 Anforderungen an konservierte Speisepilze und Speisepilzerzeugnisse
 
-frische Speisepilze luftdurchlässig gelagert werden.
-6 Für vorverpackte Speisepilze, die an Konsumentinnen und Konsumenten abgege-
+<sup>1</sup> Getrocknete Speisepilze müssen in ihrer Art makroskopisch erkennbar bleiben.
 
-ben werden, gelten folgende Anforderungen:
-a.
+<sup>2</sup> Der Anteil an Pilzteilen von getrockneten Speisepilzen, der ein Sieb von 5 (±0,25) mm Maschenweite passiert (Pilzbruch), darf 6 Massenprozent nicht überschreiten.
 
-In Packungen von frischen und von tiefgefrorenen Speisepilzen müssen annähernd gleich viele Pilzhüte wie Pilzfüsse enthalten sein.
+<sup>3</sup>
 
-b.
+Der Wassergehalt getrockneter Speisepilzen darf folgende Werte nicht überschreiten:
 
-In Packungen von frischen, tiefgefrorenen Pilzen sind ganze Hüte allein zulässig.
+- a. gefriergetrocknete Pilze: 06 Massenprozent;
+- b. luftgetrocknete Pilze: 12 Massenprozent;
+- c. getrocknete Shiitake-Pilze: 13 Massenprozent.
 
-Art. 34
+<sup>4</sup>
 
-Anforderungen an konservierte Speisepilze und
-Speisepilzerzeugnisse
+Für Speisepilzkonserven, die an Konsumentinnen und Konsumenten abgegeben werden, gelten folgende Anforderungen:
 
-1 Getrocknete Speisepilze müssen in ihrer Art makroskopisch erkennbar bleiben.
-2 Der
+- a. In Nasskonserven müssen annähernd gleich viele Pilzhüte wie Pilzfüsse enthalten sein.
+- b. In Packungen von getrockneten Speisepilzen sowie in Nasskonserven sind ganze Hüte allein zulässig.
 
-Anteil an Pilzteilen von getrockneten Speisepilzen, der ein Sieb von
-5 (0,25) mm Maschenweite passiert (Pilzbruch), darf 6 Massenprozent nicht überschreiten.
+<sup>5</sup> Pilzextrakte sind mit Trinkwasser oder mit Speisefetten hergestellte Auszüge von Speisepilzen. Sie können mit Speisesalz haltbar gemacht werden.
 
-3 Der Wassergehalt getrockneter Speisepilzen darf folgende Werte nicht überschrei-
+<sup>6</sup> Pilzkonzentrate sind Auszüge von Speisepilzen, die durch Eindicken bis zu einem zähflüssigen Zustand, auch unter Verwendung von Speisesalz, haltbar gemacht werden.
 
-ten:
-a.
+<sup>7</sup> «Jus de truffes» ist der flüssige Extrakt, der durch das erstmalige Sterilisieren von ganzen Trüffeln oder von Trüffelteilen der *Tuber*-Arten entsteht.[^11]
 
-gefriergetrocknete Pilze:
+<sup>8</sup> Der Zusatz von Speisesalz bis höchstens 5 Massenprozenten, von Gewürzen oder von Branntwein ist erlaubt.
 
-06 Massenprozent;
+<sup>9</sup>
 
-b.
+Der Wassergehalt von Pilzgranulat und Pilzpulver darf folgende Werte nicht überschreiten:
 
-luftgetrocknete Pilze:
+- a. Pilzgranulat: 13 Massenprozent;
+- b. Pilzpulver: 09 Massenprozent.
 
-12 Massenprozent;
+###### Art. 35 Fehlertoleranzen
 
-c.
+Für den gewerbsmässigen Handel mit Speisepilzen gelten die Fehlertoleranzen nach Anhang 5.
 
-getrocknete Shiitake-Pilze:
+###### Art. 36 Sachbezeichnung
 
-13 Massenprozent.
+<sup>1</sup> Auf Gebinden und Packungen von Speisepilzen ist die Pilzart anzugeben. Gibt es keine amtssprachliche Bezeichnung für die Pilzart oder ist sie nicht eindeutig, so muss die lateinische Bezeichnung angegeben werden.
 
-4 Für Speisepilzkonserven, die an Konsumentinnen und Konsumenten abgegeben
+<sup>2</sup> Als «Steinpilz» dürfen die fünf Arten *Boletus aereus*, *Boletus aestivalis* (*Boletus reticul**a**tus*), *Boletus edulis, Boletus mamorensis* und *Boletus pinophilus* bezeichnet werden. Wird als Sachbezeichnung eine dieser Arten angegeben, so darf nur diese Art vorhanden sein.
 
-werden, gelten folgende Anforderungen:
-13
+<sup>3</sup> Bei vorverpackten Speisepilzen, die als ganze Hüte allein abgegeben werden, lautet die Sachbezeichnung «X-Hüte» (X = Pilzart).
 
-817.022.17
+<sup>4</sup> Die Sachbezeichnung von Pilzextrakten und Pilzkonzentraten lautet: «X-Extrakt» oder «X-Konzentrat» (X = Pilzart).
 
-Lebensmittel und Gebrauchsgegenstände
+###### Art. 37 Übrige Kennzeichnung
 
-a.
+<sup>1</sup>
 
-In Nasskonserven müssen annähernd gleich viele Pilzhüte wie Pilzfüsse enthalten sein.
+Zusätzlich zu den Angaben nach Artikel 3 LIV[^12] sind anzugeben:
 
-b.
+- a. bei Produkten aus getrockneten Pilzen: ein Hinweis wie «aus getrockneten Pilzen hergestellt»;
+- b. bei kultivierten frischen Speisepilzen: die Bezeichnung «Kulturpilz» oder «kultivierter Speisepilz»;
+- c.[^13] bei frischen Speisepilzen nach Anhang 4: die spezifischen Anforderungen in Bezug auf die Zubereitung.
 
-In Packungen von getrockneten Speisepilzen sowie in Nasskonserven sind
-ganze Hüte allein zulässig.
+<sup>2</sup>
 
-5 Pilzextrakte sind mit Trinkwasser oder mit Speisefetten hergestellte Auszüge von
+Getrüffelte Lebensmittel sind wie folgt zu kennzeichnen:
 
-Speisepilzen. Sie können mit Speisesalz haltbar gemacht werden.
-6 Pilzkonzentrate sind Auszüge von Speisepilzen, die durch Eindicken bis zu einem
+- a. «getrüffelt», «truffé» oder «mit Trüffeln», wenn der Anteil an Trüffeln mindestens 3 Massenprozent, bezogen auf das Endprodukt, beträgt;
+- b.[^14] «getrüffelt zu X %», «truffé à X %» oder «mit X % Trüffeln», wenn der Anteil an Trüffeln weniger als 3 Massenprozent, bezogen auf das Endprodukt, beträgt.
 
-zähflüssigen Zustand, auch unter Verwendung von Speisesalz, haltbar gemacht
-werden.
-7 «Jus de truffes» ist der flüssige Extrakt, der durch das erstmalige Sterilisieren von
+<sup>3</sup> ...[^15]
 
-ganzen Trüffeln oder von Trüffelteilen der Tuber-Arten nach Anhang 4 entsteht.
-8 Der Zusatz von Speisesalz bis höchstens 5 Massenprozenten, von Gewürzen oder
+## 3. Abschnitt: Konfitüre, Gelée, Marmelade, Maronencrème, Brotaufstrich und Milchkonfitüre
 
-von Branntwein ist erlaubt.
-9 Der
-
-Wassergehalt von Pilzgranulat und Pilzpulver darf folgende Werte nicht
-überschreiten:
-a.
-
-Pilzgranulat:
-
-13 Massenprozent;
-
-b.
-
-Pilzpulver:
-
-09 Massenprozent.
-
-Art. 35
-
-Fehlertoleranzen
-
-Für den gewerbsmässigen Handel mit Speisepilzen gelten die Fehlertoleranzen nach
-Anhang 5.
-Art. 36
-
-Sachbezeichnung
-
-1 Auf Gebinden und Packungen von Speisepilzen ist die Pilzart anzugeben. Gibt es
-
-keine amtssprachliche Bezeichnung für die Pilzart oder ist sie nicht eindeutig, so
-muss die lateinische Bezeichnung angegeben werden.
-2 Als «Steinpilz» dürfen die fünf Arten Boletus aereus, Boletus aestivalis (Boletus
-
-reticulatus), Boletus edulis, Boletus mamorensis und Boletus pinophilus bezeichnet
-werden. Wird als Sachbezeichnung eine dieser Arten angegeben, so darf nur diese
-Art vorhanden sein.
-3 Bei
-
-vorverpackten Speisepilzen, die als ganze Hüte allein abgegeben werden,
-lautet die Sachbezeichnung «X-Hüte» (X = Pilzart).
-
-4 Die Sachbezeichnung von Pilzextrakten und Pilzkonzentraten lautet: «X-Extrakt»
-
-oder «X-Konzentrat» (X = Pilzart).
-Art. 37
-
-Übrige Kennzeichnung
-
-1 Zusätzlich zu den Angaben nach Artikel 3 LIV7 sind anzugeben:
-
-7
-
-14
-
-SR 817.022.16
-
-Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
-
-817.022.17
-
-a.
-
-bei Produkten aus getrockneten Pilzen: ein Hinweis wie «aus getrockneten
-Pilzen hergestellt»;
-
-b.
-
-bei kultivierten frischen Speisepilzen: die Bezeichnung «Kulturpilz» oder
-«kultivierter Speisepilz».
-
-2 Getrüffelte Lebensmittel sind wie folgt zu kennzeichnen:
-
-a.
-
-«getrüffelt», «truffé» oder «mit Trüffeln», wenn der Anteil an Trüffeln mindestens 3 Massenprozent, bezogen auf das Endprodukt, beträgt;
-
-b.
-
-«getrüffelt zu X %», «truffé à X %» oder «mit X % Trüffeln», wenn der Anteil an Trüffeln mindestens 1 Massenprozent, bezogen auf das Endprodukt,
-beträgt.
-
-3 Lebensmittel, deren Anteil an Trüffeln weniger als 1 Massenprozent bezogen auf
-
-das Endprodukt beträgt, dürfen nicht mit einem besonderen Hinweis auf Trüffel
-gekennzeichnet werden.
-
-3. Abschnitt:
-Konfitüre, Gelée, Marmelade, Maronencrème, Brotaufstrich und
-Milchkonfitüre
-Art. 38
-
-Geltungsbereich
+###### Art. 38 Geltungsbereich
 
 Die Bestimmungen über Obst in diesem Abschnitt gelten auch für:
-a.
 
-Tomaten, die geniessbaren Teile von Rhabarberstängeln, Karotten, Süsskartoffeln, Gurken, Kürbisse, Melonen und Wassermelonen;
+- a. Tomaten, die geniessbaren Teile von Rhabarberstängeln, Karotten, Süsskartoffeln, Gurken, Kürbisse, Melonen und Wassermelonen;
+- b. die frischen oder haltbar gemachten geniessbaren Wurzeln der Ingwerpflanze.
 
-b.
+###### Art. 39 Konfitüre, Konfitüre extra, Gelée und Gelée extra
 
-die frischen oder haltbar gemachten geniessbaren Wurzeln der Ingwerpflanze.
+<sup>1</sup> Konfitüre ist die auf die geeignete gelierte Konsistenz gebrachte Mischung von Zuckerarten oder Fruchtsüsse und Pulpe oder Fruchtmark aus einer oder mehreren Fruchtsorten und Wasser.
 
-Art. 39
+<sup>2</sup> Konfitüre extra ist die auf die geeignete gelierte Konsistenz gebrachte Mischung von Zuckerarten oder Fruchtsüsse, nicht konzentrierter Pulpe aus einer oder mehreren Fruchtsorten und Wasser.
 
-Konfitüre, Konfitüre extra, Gelée und Gelée extra
+<sup>3</sup> Gelée und Gelée extra sind hinreichend gelierte Mischungen von Zuckerarten oder Fruchtsüsse und Saft oder wässrigen Auszügen aus einer oder mehreren Fruchtsorten oder Blüten (Blumen), die sich zu Lebensmittelzwecken eignen.
 
-1 Konfitüre ist die auf die geeignete gelierte Konsistenz gebrachte Mischung von
+###### Art. 40 Anforderungen an Konfitüre, Konfitüre extra, Gelée und Gelée extra
 
-Zuckerarten oder Fruchtsüsse und Pulpe oder Fruchtmark aus einer oder mehreren
-Fruchtsorten und Wasser.
-2 Konfitüre extra ist die auf die geeignete gelierte Konsistenz gebrachte Mischung
+<sup>1</sup> Für die Herstellung von 1000 g Konfitüre müssen mindestens 350 g Pulpe oder Fruchtmark und für Gelée mindestens 350 g Saft oder wässrige Auszüge verwendet werden.
 
-von Zuckerarten oder Fruchtsüsse, nicht konzentrierter Pulpe aus einer oder mehreren Fruchtsorten und Wasser.
-3 Gelée und Gelée extra sind hinreichend gelierte Mischungen von Zuckerarten oder
+<sup>2</sup>
 
-Fruchtsüsse und Saft oder wässrigen Auszügen aus einer oder mehreren Fruchtsorten oder Blüten (Blumen), die sich zu Lebensmittelzwecken eignen.
-Art. 40
+Abweichend von Absatz 1 gelten für:
 
-Anforderungen an Konfitüre, Konfitüre extra, Gelée und Gelée extra
+- a. schwarze und rote Johannisbeeren, Vogelbeeren, Sanddorn, Hagebutten und Quitten: 250 g;
+- b. Ingwer: 150 g;
+- c. Kaschuäpfel: 160 g;
+- d. Passionsfrüchte: 60 g.
 
-1 Für die Herstellung von 1000 g Konfitüre müssen mindestens 350 g Pulpe oder
+<sup>3</sup> Für die Herstellung von 1000 g Konfitüre extra müssen mindestens 450 g Pulpe und für Gelée extra mindestens 450 g Saft oder wässrige Auszüge verwendet werden.
 
-Fruchtmark und für Gelée mindestens 350 g Saft oder wässrige Auszüge verwendet
-werden.
-15
+<sup>4</sup>
 
-817.022.17
+Abweichend von Absatz 3 gelten für:
 
-Lebensmittel und Gebrauchsgegenstände
+- a. schwarze und rote Johannisbeeren, Vogelbeeren, Sanddorn, Hagebutten und Quitten: 350 g;
+- b. Ingwer: 250 g;
+- c. Kaschuäpfel: 230 g;
+- d. Passionsfrüchte: 80 g.
 
-2 Abweichend von Absatz 1 gelten für:
+<sup>5</sup> Hagebuttenkonfitüre extra sowie kernlose Konfitüre extra von Himbeeren, Brombeeren, schwarzen und roten Johannisbeeren oder Heidelbeeren kann ganz oder teilweise aus nicht konzentriertem Fruchtmark hergestellt werden.
 
-a.
+<sup>6</sup> Bei der Berechnung der Mengen nach den Absätzen 1–4 wird bei Gelée und Gelée extra das Gewicht des Wassers abgezogen, das für die Zubereitung der wässerigen Auszüge verwendet wurde.
 
-schwarze und rote Johannisbeeren, Vogelbeeren, Sanddorn, Hagebutten und
-Quitten: 250 g;
+<sup>7</sup> Konfitüre und Konfitüre extra von Zitrusfrüchten dürfen aus der in Streifen oder in Stücke geschnittenen ganzen Frucht hergestellt werden.
 
-b.
+<sup>8</sup> Konfitüre, Konfitüre extra, Gelée und Gelée extra müssen mindestens 50 Prozent lösliche Trockenmasse (Refraktometerwert) enthalten. Ausgenommen sind die Erzeugnisse, bei denen die Zuckerarten oder die Fruchtsüsse ganz oder teilweise durch Süssungsmittel ersetzt wurden.
 
-Ingwer: 150 g;
+<sup>9</sup> Bei Mischungen wird der in den Absätzen 1–4 vorgeschriebene Mindestanteil der einzelnen Fruchtsorten proportional zu den verwendeten Prozentanteilen angepasst.
 
-c.
+###### Art. 41 Marmelade und Gelée-Marmelade
 
-Kaschuäpfel: 160 g;
+<sup>1</sup> Marmelade ist die auf die geeignete gelierte Konsistenz gebrachte Mischung von Wasser, Zuckerarten oder Fruchtsüsse und einem oder mehreren der nachstehenden Erzeugnisse aus Zitrusfrüchten: Pulpe, Fruchtmark, Saft, wässriger Auszug, Schale.
 
-d.
+<sup>2</sup> Gelée-Marmelade ist Marmelade, bei der sämtliche unlöslichen Bestandteile mit Ausnahme allfälliger kleiner Anteile an feingeschnittener Schale entfernt worden sind.
 
-Passionsfrüchte: 60 g.
+###### Art. 42 Anforderungen an Marmelade und Gelée-Marmelade
 
-3 Für die Herstellung von 1000 g Konfitüre extra müssen mindestens 450 g Pulpe
+<sup>1</sup> Für die Herstellung von 1000 g Marmelade müssen mindestens 200 g Zitrusfrüchte verwendet werden. Davon müssen mindestens 75 g dem Endokarp entstammen.
 
-und für Gelée extra mindestens 450 g Saft oder wässrige Auszüge verwendet werden.
-4 Abweichend von Absatz 3 gelten für:
+<sup>2</sup> Marmelade und Gelée-Marmelade müssen mindestens 50 Prozent lösliche Trockenmasse (Refraktometerwert) enthalten. Ausgenommen sind die Erzeugnisse, bei denen die Zuckerarten oder die Fruchtsüsse ganz oder teilweise durch Süssungsmittel ersetzt wurden.
 
-a.
+###### Art. 43 Maronencrème
 
-schwarze und rote Johannisbeeren, Vogelbeeren, Sanddorn, Hagebutten und
-Quitten: 350 g;
+Maronencrème, Maronenkrem, Maronenpüree oder Kastanienpüree ist die auf die geeignete Konsistenz gebrachte Mischung von Wasser und Zuckerarten oder Fruchtsüsse und dem Mark der Edelkastanie (*Castanea sativa Mill.*).
 
-b.
+###### Art. 44 Anforderungen an Maronencrème
 
-Ingwer: 250 g;
+<sup>1</sup> Für die Herstellung von 1000 g Maronencrème muss mindestens 380 g Mark der Edelkastanie verwendet werden.
 
-c.
+<sup>2</sup> Maronencrème muss mindestens 50 Prozent lösliche Trockenmasse (Refraktometerwert) enthalten. Ausgenommen sind die Erzeugnisse, bei denen die Zuckerarten oder die Fruchtsüsse ganz oder teilweise durch Süssungsmittel ersetzt wurden.
 
-Kaschuäpfel: 230 g;
+###### Art. 45 Brotaufstrich
 
-d.
+Brotaufstrich, wie Fruchtaufstrich oder Nussaufstrich, ist ein Lebensmittel aus Zutaten wie Fruchtsaftkonzentrat oder Nusspaste, das sich aufgrund seiner Konsistenz zum Aufstrich auf Brot eignet.
 
-Passionsfrüchte: 80 g.
+###### Art. 46 Milchkonfitüre
 
-5 Hagebuttenkonfitüre extra sowie kernlose Konfitüre extra von Himbeeren, Brom-
+Milchkonfitüre oder Confiture de lait ist ein Erzeugnis mit karamelartigem Geschmack, das durch Eindicken von Milch und Zucker bis zu einer pastenartigen Konsistenz gewonnen wird.
 
-beeren, schwarzen und roten Johannisbeeren oder Heidelbeeren kann ganz oder
-teilweise aus nicht konzentriertem Fruchtmark hergestellt werden.
-6 Bei der Berechnung der Mengen nach den Absätzen 1–4 wird bei Gelée und Gelée
-
-extra das Gewicht des Wassers abgezogen, das für die Zubereitung der wässerigen
-Auszüge verwendet wurde.
-7 Konfitüre und Konfitüre extra von Zitrusfrüchten dürfen aus der in Streifen oder in
-
-Stücke geschnittenen ganzen Frucht hergestellt werden.
-8 Konfitüre, Konfitüre extra, Gelée und Gelée extra müssen mindestens 50 Prozent
-
-lösliche Trockenmasse (Refraktometerwert) enthalten. Ausgenommen sind die
-Erzeugnisse, bei denen die Zuckerarten oder die Fruchtsüsse ganz oder teilweise
-durch Süssungsmittel ersetzt wurden.
-9 Bei Mischungen wird der in den Absätzen 1–4 vorgeschriebene Mindestanteil der
-
-einzelnen Fruchtsorten proportional zu den verwendeten Prozentanteilen angepasst.
-Art. 41
-
-Marmelade und Gelée-Marmelade
-
-1 Marmelade ist die auf die geeignete gelierte Konsistenz gebrachte Mischung von
-
-Wasser, Zuckerarten oder Fruchtsüsse und einem oder mehreren der nachstehenden
-Erzeugnisse aus Zitrusfrüchten: Pulpe, Fruchtmark, Saft, wässriger Auszug, Schale.
-2 Gelée-Marmelade ist Marmelade, bei der sämtliche unlöslichen Bestandteile mit
-
-Ausnahme allfälliger kleiner Anteile an feingeschnittener Schale entfernt worden
-sind.
-
-16
-
-Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
-
-Art. 42
-
-817.022.17
-
-Anforderungen an Marmelade und Gelée-Marmelade
-
-1 Für die Herstellung von 1000 g Marmelade müssen mindestens 200 g Zitrusfrüchte
-
-verwendet werden. Davon müssen mindestens 75 g dem Endokarp entstammen.
-2 Marmelade und Gelée-Marmelade müssen mindestens 50 Prozent lösliche Tro-
-
-ckenmasse (Refraktometerwert) enthalten. Ausgenommen sind die Erzeugnisse, bei
-denen die Zuckerarten oder die Fruchtsüsse ganz oder teilweise durch Süssungsmittel ersetzt wurden.
-Art. 43
-
-Maronencrème
-
-Maronencrème, Maronenkrem, Maronenpüree oder Kastanienpüree ist die auf die
-geeignete Konsistenz gebrachte Mischung von Wasser und Zuckerarten oder Fruchtsüsse und dem Mark der Edelkastanie (Castanea sativa Mill.).
-Art. 44
-
-Anforderungen an Maronencrème
-
-1 Für die Herstellung von 1000 g Maronencrème muss mindestens 380 g Mark der
-
-Edelkastanie verwendet werden.
-2 Maronencrème muss mindestens 50 Prozent lösliche Trockenmasse (Refraktome-
-
-terwert) enthalten. Ausgenommen sind die Erzeugnisse, bei denen die Zuckerarten
-oder die Fruchtsüsse ganz oder teilweise durch Süssungsmittel ersetzt wurden.
-Art. 45
-
-Brotaufstrich
-
-Brotaufstrich, wie Fruchtaufstrich oder Nussaufstrich, ist ein Lebensmittel aus
-Zutaten wie Fruchtsaftkonzentrat oder Nusspaste, das sich aufgrund seiner Konsistenz zum Aufstrich auf Brot eignet.
-Art. 46
-
-Milchkonfitüre
-
-Milchkonfitüre oder Confiture de lait ist ein Erzeugnis mit karamelartigem Geschmack, das durch Eindicken von Milch und Zucker bis zu einer pastenartigen
-Konsistenz gewonnen wird.
-Art. 47
-
-Zulässige Zutaten
+###### Art. 47 Zulässige Zutaten
 
 Folgende Zutaten können zugesetzt werden:
-a.
 
-bei Lebensmitteln nach den Artikeln 39, 41 und 43:
-1. Speiseöl und -fett zur Verhütung von Schaumbildung,
-2. Honig als Ersatz für den gesamten Anteil oder einen Teil der Zuckerarten oder der Fruchtsüsse,
-3. Spirituosen, Wein und Likörwein, Hartschalenobst, Erdnüsse, Kräuter,
-Gewürze,
-4. Pektin,
-5. Vanille und Vanilleauszüge;
+- a.
+  bei Lebensmitteln nach den Artikeln 39, 41 und 43:
+  - 1. Speiseöl und ‑fett zur Verhütung von Schaumbildung,
+  - 2. Honig als Ersatz für den gesamten Anteil oder einen Teil der Zuckerarten oder der Fruchtsüsse,
+  - 3. Spirituosen, Wein und Likörwein, Hartschalenobst, Erdnüsse, Kräuter, Gewürze,
+  - 4. Pektin,
+  - 5. Vanille und Vanilleauszüge;
+- b. bei Konfitüre extra, Konfitüre, Gelée extra und Gelée: Schalen von Zitrusfrüchten;
+- c. bei Konfitüre extra, Konfitüre, Gelée extra und Gelée, die nicht aus Zitrusfrüchten hergestellt sind: Zitrussaft;
+- d. bei Konfitüre extra, Konfitüre, Gelée extra und Gelée, die aus Quitten hergestellt sind: Blätter von *Pelargonium odoratissimum*;
+- e. bei Konfitüre und Gelée, die aus Erdbeeren, Himbeeren, Stachelbeeren, roten Johannisbeeren oder Pflaumen hergestellt sind: Randensaft;
+- f. bei Konfitüre extra und Konfitüre, die aus Hagebutten, Erdbeeren, Himbeeren, Stachelbeeren, roten Johannisbeeren, Rhabarber oder Pflaumen hergestellt sind: Saft aus roten Früchten;
+- g. bei Konfitüre: Fruchtsäfte;
+- h. bei Marmelade und Gelée-Marmelade: ätherische Öle aus Zitrusfrüchten;
+- i. bei Maronencrème: Stärke in kleinen Mengen.
 
-17
+###### Art. 48 Behandlung und Aufbewahrung von Ausgangserzeugnissen
 
-817.022.17
+<sup>1</sup>
 
-Lebensmittel und Gebrauchsgegenstände
+Obst, einschliesslich Tomaten, die geniessbaren Teile von Rhabarberstängeln, Karotten, Süsskartoffeln, Gurken, Kürbisse, Melonen und Wassermelonen sowie Fruchtpulpe, Fruchtmark, Zitrusschalen und wässrige Auszüge von Früchten, die zur Herstellung der Lebensmittel nach den Artikeln 39, 41 und 43 bestimmt sind, dürfen folgenden Behandlungen unterzogen werden, sofern sie sich technisch dafür eignen:
 
-b.
+- a. einer Wärme- oder Kältebehandlung;
+- b. der Gefriertrocknung;
+- c. der Konzentrierung.
 
-bei Konfitüre extra, Konfitüre, Gelée extra und Gelée: Schalen von Zitrusfrüchten;
+<sup>2</sup> Aprikosen und Pflaumen, die zur Herstellung von Konfitüre bestimmt sind, dürfen auch anderen Trocknungsverfahren als der Gefriertrocknung unterzogen werden.
 
-c.
+<sup>3</sup> Zitrusschalen dürfen in Salzlake haltbar gemacht werden.
 
-bei Konfitüre extra, Konfitüre, Gelée extra und Gelée, die nicht aus Zitrusfrüchten hergestellt sind: Zitrussaft;
+<sup>4</sup> Ingwer darf getrocknet oder in Sirup haltbar gemacht werden.
 
-d.
+###### Art. 49 Kennzeichnung
 
-bei Konfitüre extra, Konfitüre, Gelée extra und Gelée, die aus Quitten hergestellt sind: Blätter von Pelargonium odoratissimum;
+<sup>1</sup>
 
-e.
+Zusätzlich zu den Angaben nach Artikel 3 LIV[^16] sind bei den Erzeugnissen nach den Artikeln 39, 41 und 43 anzugeben:
 
-bei Konfitüre und Gelée, die aus Erdbeeren, Himbeeren, Stachelbeeren, roten Johannisbeeren oder Pflaumen hergestellt sind: Randensaft;
+- a. ein Hinweis wie «hergestellt aus ... g Früchten je 100 g Fertigprodukt» im selben Sichtfeld wie die Sachbezeichnung, nach Abzug des Gewichtes des für die Zubereitung der wässrigen Auszüge verwendeten Wassers;
+- b. die Angabe «Gesamtzuckergehalt: ... g je 100 g» im selben Sichtfeld wie die Sachbezeichnung, sofern diese Angabe nicht bereits in einer Nährwertkennzeichnung vorhanden ist; die angegebene Zahl stellt den bei 20 °C ermittelten Refraktometerwert des Fertigproduktes dar; bei der refraktometrischen Bestimmung ist eine Abweichung von ±3 Massenprozent zulässig.
 
-f.
+<sup>2</sup> Die Angabe nach Absatz 1 ist nicht erforderlich für Erzeugnisse, die durch die Herstellerin oder den Hersteller direkt an die Konsumentinnen und Konsumenten oder an lokale Lebensmittelbetriebe abgegeben werden, die diese unmittelbar an die Konsumentinnen und Konsumenten abgeben.
 
-bei Konfitüre extra und Konfitüre, die aus Hagebutten, Erdbeeren, Himbeeren, Stachelbeeren, roten Johannisbeeren, Rhabarber oder Pflaumen hergestellt sind: Saft aus roten Früchten;
+<sup>3</sup> Die Sachbezeichnung ist mit der Angabe der verwendeten Früchte in absteigender Reihenfolge des Gewichtsanteils der verwendeten Ausgangsstoffe zu ergänzen. Die Angabe der verwendeten Früchte kann bei Erzeugnissen, die aus drei oder mehr Früchten hergestellt wurden, durch den Hinweis «Mehrfrucht», eine ähnliche Angabe oder die Angabe der Zahl der verwendeten Früchte ersetzt werden.
 
-g.
+# 6. Kapitel: Süsswaren
 
-bei Konfitüre: Fruchtsäfte;
+## 1. Abschnitt: Kakao, Schokoladen, andere Kakao- und Schokoladeerzeugnisse
 
-h.
+###### Art. 50 Definition
 
-bei Marmelade und Gelée-Marmelade: ätherische Öle aus Zitrusfrüchten;
+Kakaobohnen und -kerne und daraus hergestellte Erzeugnisse, Schokolade, Schokoladeerzeugnisse und andere Erzeugnisse aus Schokolade oder Kakao sind in Anhang 6 definiert.
 
-i.
+###### Art. 51 Anforderungen
 
-bei Maronencrème: Stärke in kleinen Mengen.
+<sup>1</sup> Die Erzeugnisse nach Artikel 50 müssen den Anforderungen nach Anhang 6 entsprechen. Zusätzlich zu den Zuckerarten nach Anhang 9 sind auch die Mono- und Disaccharide nach der Verordnung des EDI vom 16. Dezember 2016[^17] über neuartige Lebensmittel zulässig.
 
-Art. 48
+<sup>2</sup> Den Schokoladen nach Anhang 6 Ziffern 6–9, 11 und 12 dürfen neben Kakaobutter die pflanzlichen Fette nach Anhang 7 zugesetzt werden. Der Zusatz darf höchstens 5 Massenprozent nach Abzug des Anteils der weiteren Zutaten nach Absatz 3 betragen. Der vorgeschriebene Mindestgehalt für Kakaobutter und für die Gesamtkakaotrockenmasse darf dabei nicht herabgesetzt werden.
 
-Behandlung und Aufbewahrung von Ausgangserzeugnissen
+<sup>3</sup>
 
-1 Obst,
+Die Zugabe von weiteren Lebensmitteln zu den Schokoladen nach Anhang 6 Ziffern 6–9, 11 und 12 ist gestattet. Der Anteil dieser zugesetzten Lebensmittel darf gesamthaft nicht mehr als 40 Massenprozent des Gesamtgewichtes betragen. Nicht gestattet ist die Zugabe von:
 
-einschliesslich Tomaten, die geniessbaren Teile von Rhabarberstängeln,
-Karotten, Süsskartoffeln, Gurken, Kürbisse, Melonen und Wassermelonen sowie
-Fruchtpulpe, Fruchtmark, Zitrusschalen und wässrige Auszüge von Früchten, die zur
-Herstellung der Lebensmittel nach den Artikeln 39, 41 und 43 bestimmt sind, dürfen
-folgenden Behandlungen unterzogen werden, sofern sie sich technisch dafür eignen:
-a.
+- a. tierischen Fetten und Ölen, die nicht ausschliesslich aus Milch gewonnen werden; und
+- b. Getreidemehl und Stärke, ausgenommen für die Produkte nach Anhang 6 Ziffern 11 und 12.
 
-einer Wärme- oder Kältebehandlung;
+<sup>4</sup> Den in Anhang 6 Ziffer 5–9, 11 und 12 beschriebenen Erzeugnissen dürfen nur Aromen zugesetzt werden, mit denen der Geschmack von Schokolade oder von Milchfett nicht nachgeahmt wird.
 
-b.
+###### Art. 52 Berechnung der Anteile
 
-der Gefriertrocknung;
+<sup>1</sup>
 
-c.
+Bei den Lebensmitteln nach Anhang 6 Ziffern 6–9, 11 und 12 sind, bevor die in Anhang 6 aufgeführten Anteile berechnet werden, von der Masse des Enderzeugnisses folgende Bestandteile abzuziehen:
 
-der Konzentrierung.
+- a. die Zutaten nach Artikel 51 Absatz 3;
+- b. die zugesetzten Aromen;
+- c. die zugesetzten Emulgatoren.
 
-2 Aprikosen und Pflaumen, die zur Herstellung von Konfitüre bestimmt sind, dürfen
+<sup>2</sup> Bei gefüllten Schokoladen und Pralinés wird der Mindestgehalt nach Abzug des Gewichts der Zutaten nach Artikel 51 Absatz 3 und nach Abzug des Gewichts der Füllung berechnet.
 
-auch anderen Trocknungsverfahren als der Gefriertrocknung unterzogen werden.
-3 Zitrusschalen dürfen in Salzlake haltbar gemacht werden.
-4 Ingwer darf getrocknet oder in Sirup haltbar gemacht werden.
+<sup>3</sup> Bei gefüllten Schokoladen und Pralinés wird der Schokoladeanteil in Bezug auf das Gesamtgewicht des Enderzeugnisses einschliesslich der Füllung berechnet.
 
-Art. 49
+###### Art. 53 Sachbezeichnung
 
-Kennzeichnung
+<sup>1</sup> Aus Kakaobohnen und -kernen hergestellte Erzeugnisse, Schokolade, Schokoladeerzeugnisse und andere Erzeugnisse aus Schokolade oder Kakao dürfen nur dann mit einer der in Anhang 6 festgelegten Sachbezeichnungen an Konsumentinnen oder Konsumenten abgegeben werden, wenn sie die für das betreffende Erzeugnis festgelegten Anforderungen erfüllen.
 
-1 Zusätzlich zu den Angaben nach Artikel 3 LIV8 sind bei den Erzeugnissen nach
+<sup>2</sup>
 
-den Artikeln 39, 41 und 43 anzugeben:
+Ein Hinweis in der Sachbezeichnung auf Zutaten nach Artikel 51 Absatz 3 ist untersagt bei der Zugabe von:
 
-8
+- a. Milch und Milcherzeugnissen zu Erzeugnissen auf der Basis von Schokolade;
+- b. Kaffee und Spirituosen, wenn die Menge der Zutat weniger als 1 Massenprozent des fertigen Erzeugnisses ausmacht;
+- c. anderen Zutaten, die in praktisch nicht erkennbarer Weise mitverarbeitet wurden, wenn die Menge der Zutat weniger als 5 Massenprozent des Fertigerzeugnisses ausmacht.
 
-18
+<sup>3</sup> Die Sachbezeichnungen nach Anhang 6 dürfen ergänzend zur Bezeichnung anderer Erzeugnisse verwendet werden, wenn diese nicht mit den umschriebenen Erzeugnissen verwechselt werden können.
 
-a.
+<sup>4</sup> Bei den Erzeugnissen nach Anhang 6 Ziffern 6–10 und 13, die als Mischungen in Verkehr gebracht werden, können die Sachbezeichnungen ersetzt werden durch die Bezeichnungen «Schokolademischung», «Pralinémischung», «Mischung von gefüllter Schokolade», «Mischung gefüllter Pralinés» oder eine ähnliche Bezeichnung. In diesem Fall kann das Etikett eine einzige Zutatenliste für alle Erzeugnisse der Mischung enthalten.
 
-ein Hinweis wie «hergestellt aus … g Früchten je 100 g Fertigprodukt» im
-selben Sichtfeld wie die Sachbezeichnung, nach Abzug des Gewichtes des
-für die Zubereitung der wässrigen Auszüge verwendeten Wassers;
+###### Art. 54 Übrige Kennzeichnung
 
-b.
+<sup>1</sup>
 
-die Angabe «Gesamtzuckergehalt: … g je 100 g» im selben Sichtfeld wie
-die Sachbezeichnung, sofern diese Angabe nicht bereits in einer Nährwertkennzeichnung vorhanden ist; die angegebene Zahl stellt den bei 20 °C er-
+Zusätzlich zu den Angaben nach Artikel 3 LIV[^18] ist anzugeben:
 
-SR 817.022.16
+- a. bei den Erzeugnissen nach Anhang 6 Ziffern 5.3 und 5.4, 6–8, 11 und 12: der Mindestgehalt an Kakaotrockenmasse in Massenprozent als «Kakao: ... % mindestens»;
+- b. bei fettarmem oder bei magerem Kakaopulver sowie bei fettarmem, gezuckerten oder bei magerem, gezuckertem Kakaopulver: der Gehalt an Kakaobutter.
 
-Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
+<sup>2</sup>
 
-817.022.17
+In Abweichung von Artikel 15 Absatz 3 LIV gilt:
 
-mittelten Refraktometerwert des Fertigproduktes dar; bei der refraktometrischen Bestimmung ist eine Abweichung von ±3 Massenprozent zulässig.
-2 Die Angabe nach Absatz 1 ist nicht erforderlich für Erzeugnisse, die durch die
+- a. Schokoladen nach Anhang 6 Ziffern 6–8 und 14 gelten nur dann als in der Schweiz produziert, wenn diese von der Kakaobohne beziehungsweise von der Kakaomasse an vollständig in der Schweiz hergestellt werden.
+- b. Weisse Schokoladen nach Anhang 6 Ziffern 9 und 15 gelten nur dann als in der Schweiz produziert, wenn diese von der Kakaobutter an vollständig in der Schweiz hergestellt werden.
+- c. Bei Erzeugnissen nach Anhang 6 Ziffern 10, 13 und 16, die nicht ausschliesslich mit Schokolade nach Buchstabe a hergestellt werden, muss zusätzlich das Land angegeben werden, aus dem diese Schokolade stammt.
 
-Herstellerin oder den Hersteller direkt an die Konsumentinnen und Konsumenten
-oder an lokale Lebensmittelbetriebe abgegeben werden, die diese unmittelbar an die
-Konsumentinnen und Konsumenten abgeben.
-3 Die Sachbezeichnung ist mit der Angabe der verwendeten Früchte in absteigender
+<sup>3</sup> Bei stückweise verkauften Schokoladeerzeugnissen in Form von Eiern, Hasen, Maikäfern und ähnlichen Produkten und bei stückweise verkauften Schokolade-Konfiseriewaren, deren Einzelgewicht weniger als 50 g beträgt, sind die Angaben nach Absatz 1 mindestens auf einem gut sichtbaren, in unmittelbarer Nähe der betreffenden Erzeugnisse angebrachten Schild aufzuführen.
 
-Reihenfolge des Gewichtsanteils der verwendeten Ausgangsstoffe zu ergänzen. Die
-Angabe der verwendeten Früchte kann bei Erzeugnissen, die aus drei oder mehr
-Früchten hergestellt wurden, durch den Hinweis «Mehrfrucht», eine ähnliche Angabe oder die Angabe der Zahl der verwendeten Früchte ersetzt werden.
+<sup>4</sup>
 
-6. Kapitel: Süsswaren
-1. Abschnitt:
-Kakao, Schokoladen, andere Kakao- und Schokoladeerzeugnisse
-Art. 50
+Schokoladeerzeugnisse nach Anhang 6 Ziffern 6–9, 11 und 12, die neben Kakaobutter auch andere pflanzliche Fette enthalten, müssen auf dem Etikett zusätzlich den Hinweis «enthält neben Kakaobutter auch andere pflanzliche Fette» tragen. Dieser Hinweis muss:
 
-Definition
+- a. im selben Blickfeld wie die Liste der Zutaten stehen;
+- b. deutlich abgesetzt von dieser Liste sein;
+- c. in der Nähe der Sachbezeichnung stehen; und
+- d. in mindestens genauso grosser Schrift und in Fettdruck gehalten sein.
 
-Kakaobohnen und -kerne und daraus hergestellte Erzeugnisse, Schokolade, Schokoladeerzeugnisse und andere Erzeugnisse aus Schokolade oder Kakao sind in
-Anhang 6 definiert.
-Art. 51
+## 2. Abschnitt: Konditorei- und Zuckerwaren und sonstige Süsswaren
 
-Anforderungen
-
-1 Die Erzeugnisse nach Artikel 50 müssen den Anforderungen nach Anhang 6 ent-
-
-sprechen. Zusätzlich zu den Zuckerarten nach Anhang 9 sind auch die Mono- und
-Disaccharide nach der Verordnung des EDI vom 16. Dezember 20169 über neuartige
-Lebensmittel zulässig.
-2 Den Schokoladen nach Anhang 6 Ziffern 6–9, 11 und 12 dürfen neben Kakaobutter
-
-die pflanzlichen Fette nach Anhang 7 zugesetzt werden. Der Zusatz darf höchstens
-5 Massenprozent nach Abzug des Anteils der weiteren Zutaten nach Absatz 3 betragen. Der vorgeschriebene Mindestgehalt für Kakaobutter und für die Gesamtkakaotrockenmasse darf dabei nicht herabgesetzt werden.
-3 Die
-
-Zugabe von weiteren Lebensmitteln zu den Schokoladen nach Anhang 6
-Ziffern 6–9, 11 und 12 ist gestattet. Der Anteil dieser zugesetzten Lebensmittel darf
-gesamthaft nicht mehr als 40 Massenprozent des Gesamtgewichtes betragen. Nicht
-gestattet ist die Zugabe von:
-
-9
-
-a.
-
-tierischen Fetten und Ölen, die nicht ausschliesslich aus Milch gewonnen
-werden; und
-
-b.
-
-Getreidemehl und Stärke, ausgenommen für die Produkte nach Anhang 6
-Ziffern 11 und 12.
-
-SR 817.022.2
-
-19
-
-817.022.17
-
-Lebensmittel und Gebrauchsgegenstände
-
-4 Den in Anhang 6 Ziffer 5–9, 11 und 12 beschriebenen Erzeugnissen dürfen nur
-
-Aromen zugesetzt werden, mit denen der Geschmack von Schokolade oder von
-Milchfett nicht nachgeahmt wird.
-Art. 52
-
-Berechnung der Anteile
-
-1 Bei den Lebensmitteln nach Anhang 6 Ziffern 6–9, 11 und 12 sind, bevor die in
-
-Anhang 6 aufgeführten Anteile berechnet werden, von der Masse des Enderzeugnisses folgende Bestandteile abzuziehen:
-a.
-
-die Zutaten nach Artikel 51 Absatz 3;
-
-b.
-
-die zugesetzten Aromen;
-
-c.
-
-die zugesetzten Emulgatoren.
-
-2 Bei gefüllten Schokoladen und Pralinés wird der Mindestgehalt nach Abzug des
-
-Gewichts der Zutaten nach Artikel 51 Absatz 3 und nach Abzug des Gewichts der
-Füllung berechnet.
-3 Bei gefüllten Schokoladen und Pralinés wird der Schokoladeanteil in Bezug auf
-das Gesamtgewicht des Enderzeugnisses einschliesslich der Füllung berechnet.
-
-Art. 53
-
-Sachbezeichnung
-
-1 Aus Kakaobohnen und -kernen hergestellte Erzeugnisse, Schokolade, Schokolade-
-
-erzeugnisse und andere Erzeugnisse aus Schokolade oder Kakao dürfen nur dann mit
-einer der in Anhang 6 festgelegten Sachbezeichnungen an Konsumentinnen oder
-Konsumenten abgegeben werden, wenn sie die für das betreffende Erzeugnis festgelegten Anforderungen erfüllen.
-2 Ein Hinweis in der Sachbezeichnung auf Zutaten nach Artikel 51 Absatz 3 ist
-untersagt bei der Zugabe von:
-
-a.
-
-Milch und Milcherzeugnissen zu Erzeugnissen auf der Basis von Schokolade;
-
-b.
-
-Kaffee und Spirituosen, wenn die Menge der Zutat weniger als 1 Massenprozent des fertigen Erzeugnisses ausmacht;
-
-c.
-
-anderen Zutaten, die in praktisch nicht erkennbarer Weise mitverarbeitet
-wurden, wenn die Menge der Zutat weniger als 5 Massenprozent des Fertigerzeugnisses ausmacht.
-
-3 Die Sachbezeichnungen nach Anhang 6 dürfen ergänzend zur Bezeichnung anderer
-
-Erzeugnisse verwendet werden, wenn diese nicht mit den umschriebenen Erzeugnissen verwechselt werden können.
-4 Bei den Erzeugnissen nach Anhang 6 Ziffern 6–10 und 13, die als Mischungen in
-
-Verkehr gebracht werden, können die Sachbezeichnungen ersetzt werden durch die
-Bezeichnungen «Schokolademischung», «Pralinémischung», «Mischung von gefüllter Schokolade», «Mischung gefüllter Pralinés» oder eine ähnliche Bezeichnung. In
-diesem Fall kann das Etikett eine einzige Zutatenliste für alle Erzeugnisse der Mischung enthalten.
-20
-
-Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
-
-Art. 54
-
-817.022.17
-
-Übrige Kennzeichnung
-
-1 Zusätzlich zu den Angaben nach Artikel 3 LIV10 ist anzugeben:
-
-a.
-
-bei den Erzeugnissen nach Anhang 6 Ziffern 5.3 und 5.4, 6–8, 11 und 12:
-der Mindestgehalt an Kakaotrockenmasse in Massenprozent als «Kakao:
-… % mindestens»;
-
-b.
-
-bei fettarmem oder bei magerem Kakaopulver sowie bei fettarmem, gezuckerten oder bei magerem, gezuckertem Kakaopulver: der Gehalt an Kakaobutter.
-
-2 In Abweichung von Artikel 15 Absatz 3 LIV gilt:
-
-a.
-
-Schokoladen nach Anhang 6 Ziffern 6–8 und 14 gelten nur dann als in der
-Schweiz produziert, wenn diese von der Kakaobohne beziehungsweise von
-der Kakaomasse an vollständig in der Schweiz hergestellt werden.
-
-b.
-
-Weisse Schokoladen nach Anhang 6 Ziffern 9 und 15 gelten nur dann als in
-der Schweiz produziert, wenn diese von der Kakaobutter an vollständig in
-der Schweiz hergestellt werden.
-
-c.
-
-Bei Erzeugnissen nach Anhang 6 Ziffern 10, 13 und 16, die nicht ausschliesslich mit Schokolade nach Buchstabe a hergestellt werden, muss zusätzlich das Land angegeben werden, aus dem diese Schokolade stammt.
-
-3 Bei stückweise verkauften Schokoladeerzeugnissen in Form von Eiern, Hasen,
-
-Maikäfern und ähnlichen Produkten und bei stückweise verkauften SchokoladeKonfiseriewaren, deren Einzelgewicht weniger als 50 g beträgt, sind die Angaben
-nach Absatz 1 mindestens auf einem gut sichtbaren, in unmittelbarer Nähe der
-betreffenden Erzeugnisse angebrachten Schild aufzuführen.
-4 Schokoladeerzeugnisse nach Anhang 6 Ziffern 6–9, 11 und 12, die neben Kakao-
-
-butter auch andere pflanzliche Fette enthalten, müssen auf dem Etikett zusätzlich
-den Hinweis «enthält neben Kakaobutter auch andere pflanzliche Fette» tragen.
-Dieser Hinweis muss:
-a.
-
-im selben Blickfeld wie die Liste der Zutaten stehen;
-
-b.
-
-deutlich abgesetzt von dieser Liste sein;
-
-c.
-
-in der Nähe der Sachbezeichnung stehen; und
-
-d.
-
-in mindestens genauso grosser Schrift und in Fettdruck gehalten sein.
-
-2. Abschnitt: Konditorei- und Zuckerwaren und sonstige Süsswaren
-Art. 55
-
-Konditorei- und Zuckerwaren
+###### Art. 55 Konditorei- und Zuckerwaren
 
 Konditorei- und Zuckerwaren sind süss schmeckende Lebensmittel, die zum wesentlichen Teil Zuckerarten enthalten.
 
-10
+###### Art. 56 Kaugummi
 
-SR 817.022.16
+Kaugummi ist eine elastische, leicht verformbare Süssware, die zum wesentlichen Teil aus einer wasserunlöslichen und unverdaubaren Kaumasse, Zuckerarten und Aromen besteht.
 
-21
+###### Art. 57 Marzipan und Persipan
 
-817.022.17
-Art. 56
+<sup>1</sup> Marzipan ist eine Mischung von geschälten, geriebenen Mandeln und Zuckerarten.
 
-Lebensmittel und Gebrauchsgegenstände
+<sup>2</sup> Persipan ist eine Mischung aus entbitterten Aprikosen- oder Pfirsichkernen und Zuckerarten.
 
-Kaugummi
+<sup>3</sup> Marzipan und Persipan müssen die Anforderungen nach Anhang 8 Ziffern 1 und 2 erfüllen.
 
-Kaugummi ist eine elastische, leicht verformbare Süssware, die zum wesentlichen
-Teil aus einer wasserunlöslichen und unverdaubaren Kaumasse, Zuckerarten und
-Aromen besteht.
-Art. 57
+###### Art. 58 Trüffel oder Trüffelmasse
 
-Marzipan und Persipan
+<sup>1</sup> Trüffel oder Trüffelmasse ist eine Mischung aus Milchbestandteilen, Kakao und Zuckerarten.
 
-1 Marzipan ist eine Mischung von geschälten, geriebenen Mandeln und Zuckerarten.
-2 Persipan ist eine Mischung aus entbitterten Aprikosen- oder Pfirsichkernen und
+<sup>2</sup> Es können ölhaltige Samenfrüchte, wie Baumnüsse, Haselnüsse, Mandeln, Pistazien, und Spirituosen zugegeben werden; diese müssen in der Sachbezeichnung aufgeführt werden.
 
-Zuckerarten.
-3 Marzipan und Persipan müssen die Anforderungen nach Anhang 8 Ziffern 1 und 2
+###### Art. 59 Milchbonbon und Rahmbonbon
 
-erfüllen.
-Art. 58
+Milch- und Rahmbonbons sind Bonbons, die die Anforderungen nach Anhang 8 Ziffern 3 und 4 erfüllen.
 
-Trüffel oder Trüffelmasse
+# 7. Kapitel: Getreide, Hülsenfrüchte, Müllereiprodukte und Teigwaren
 
-1 Trüffel oder Trüffelmasse ist eine Mischung aus Milchbestandteilen, Kakao und
+## 1. Abschnitt: Getreide, stärkehaltige Körnerfrüchte, Hülsenfrüchte und Müllereiprodukte
 
-Zuckerarten.
-2 Es können ölhaltige Samenfrüchte, wie Baumnüsse, Haselnüsse, Mandeln, Pista-
-
-zien, und Spirituosen zugegeben werden; diese müssen in der Sachbezeichnung
-aufgeführt werden.
-Art. 59
-
-Milchbonbon und Rahmbonbon
-
-Milch- und Rahmbonbons sind Bonbons, die die Anforderungen nach Anhang 8
-Ziffern 3 und 4 erfüllen.
-
-7. Kapitel:
-Getreide, Hülsenfrüchte, Müllereiprodukte und Teigwaren
-1. Abschnitt:
-Getreide, stärkehaltige Körnerfrüchte, Hülsenfrüchte und
-Müllereiprodukte
-Art. 60
-
-Getreide und stärkehaltige Körnerfrüchte
+###### Art. 60 Getreide und stärkehaltige Körnerfrüchte
 
 Es werden unterschieden:
 
-22
+- a. Getreide oder Cerealien: Schliessfrüchte (*Karyopsen*) von Gräsern (*Graminae*), wie Weich- und Hartweizen, Dinkel, Roggen, Mais, Reis, Gerste, Hafer, Sorghum, Hirse, Triticale, Emmer und Einkorn;
+- b. stärkehaltige Körnerfrüchte, Pseudocerealien oder Pseudogetreide, wie Buchweizen, Amarant und Quinoa.
 
-a.
+###### Art. 61 Hülsenfrüchte
 
-Getreide oder Cerealien: Schliessfrüchte (Karyopsen) von Gräsern (Graminae), wie Weich- und Hartweizen, Dinkel, Roggen, Mais, Reis, Gerste,
-Hafer, Sorghum, Hirse, Triticale, Emmer und Einkorn;
+Hülsenfrüchte sind die reifen, trockenen Samen von Schmetterlingsblütlern oder Leguminosen, wie Erbsen, Linsen, Bohnen, Erdnüsse und Sojabohnen, die zur Herstellung von Müllereiprodukten geeignet sind.
 
-b.
+###### Art. 62 Müllereiprodukte
 
-stärkehaltige Körnerfrüchte, Pseudocerealien oder Pseudogetreide, wie
-Buchweizen, Amarant und Quinoa.
+<sup>1</sup> Müllereiprodukte sind mechanisch zerkleinerte Getreide, stärkehaltige Körnerfrüchte, Hülsenfrüchte oder Ölsaaten. Sie können zusätzlich behandelt sein.
 
-Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
+<sup>2</sup>
 
-Art. 61
+Je nach Herstellungsverfahren werden unterschieden:
 
-817.022.17
+- a. Graupen: rundliche, geschälte und polierte Ganz- oder Teilkörner;
+- b. Grütze: geschälte, grob gebrochene oder geschnittene Teilkörner;
+- c. Flocken, Flöckli: aus ganzem geschältem Getreide, stärkehaltigen Körnerfrüchten, Nacktgetreide, Grütze oder Graupen mit Dampf und anschliessendem Trocknen hergestelltes Müllereiprodukt;
+- d. Schrot: durch grobe Zerkleinerung von ganzen Körnern, einschliesslich Keimlinge, entstehendes Müllereiprodukt;
+- e. Griess: durch Schroten oder Mahlen entstehendes schalenfreie Endospermteilchen;
+- f. Dunst: weiter zerkleinerter und gereinigter feiner Griess;
+- g. Mehl: fein vermahlene Körner und Teile von Körnern mit einer Partikelgrösse von mehrheitlich weniger als 180 μm;
+- h. Keimling: fett- und proteinhaltiger Embryo, mit oder ohne Scutellum, Schildchen oder Kotyledon; er kann durch Hitzebehandlung stabilisiert werden;
+- i. Kleie: Müllereiprodukt, das die äusseren nahrungsfaserhaltigen Schichten des Korns und Teile der darunterliegenden Aleuronschicht umfasst;
+- j. Gluten oder Weizenkleber: Proteinfraktion von Weizen und sämtlichen Triticum-Arten, Roggen, Gerste, Hafer oder ihren Kreuzungen und Derivaten, die in Wasser und 0,5 Molarer Natriumchloridlösung nicht löslich ist;
+- k. Quellmehl: Mehl mit verkleistertem Stärkeanteil.
 
-Hülsenfrüchte
+###### Art. 63 Normalmehl
 
-Hülsenfrüchte sind die reifen, trockenen Samen von Schmetterlingsblütlern oder
-Leguminosen, wie Erbsen, Linsen, Bohnen, Erdnüsse und Sojabohnen, die zur
-Herstellung von Müllereiprodukten geeignet sind.
-Art. 62
+<sup>1</sup> Normalmehl oder Mehl ist das aus Weizen hergestellte Mehl.
 
-Müllereiprodukte
+<sup>2</sup>
 
-1 Müllereiprodukte
+Folgende Sorten werden unterschieden:
 
-sind mechanisch zerkleinerte Getreide, stärkehaltige Körnerfrüchte, Hülsenfrüchte oder Ölsaaten. Sie können zusätzlich behandelt sein.
+- a. Weissmehl: vorwiegend aus dem inneren Teil des Getreidekornes gewonnenes Mehl;
+- b. Halbweissmehl: nahezu schalenfreies Mehl;
+- c. Ruchmehl: Mehl, das noch einen Teil der äusseren Schalenschichten enthält;
+- d. Vollkornmehl: aus dem ganzen Getreidekorn gewonnenes Mehl, mit oder ohne äusserste Schalenteile; die Gesamtausbeute muss mindestens 98 Massenprozent des gesamten Getreidekorns betragen.
 
-2 Je nach Herstellungsverfahren werden unterschieden:
+###### Art. 64 Spezialmehl
 
-a.
+<sup>1</sup> Spezialmehl ist Mehl, das sich von Normalmehl entweder durch seine Zusammensetzung oder durch den Verwendungszweck deutlich unterscheidet, wie Dinkelmehl, Roggenmehl, Gerstenmehl, Fünfkornmehl, Mehl mit Zugabe von Weizenkeimlingen, Kuchenmehl oder Biskuitmehl.
 
-Graupen: rundliche, geschälte und polierte Ganz- oder Teilkörner;
+<sup>2</sup> Spezialvollkornmehl ist ein aus dem ganzen Getreidekorn oder aus ganzen stärkehaltigen Körnerfrüchten gewonnenes Mehl; ausgenommen ist Weizen.
 
-b.
+###### Art. 65 Paniermehl
 
-Grütze: geschälte, grob gebrochene oder geschnittene Teilkörner;
+Paniermehl ist ein Lebensmittel aus getrocknetem Brot oder speziell vorbereitetem Gebäck, das zerkleinert, geröstet und gesichtet oder durch Extrusionsverfahren hergestellt wird.
 
-c.
+###### Art. 66 Malz, Malzmehl, Malzextrakt
 
-Flocken, Flöckli: aus ganzem geschältem Getreide, stärkehaltigen Körnerfrüchten, Nacktgetreide, Grütze oder Graupen mit Dampf und anschliessendem Trocknen hergestelltes Müllereiprodukt;
+<sup>1</sup> Malz, Malzmehl und Malzextrakt werden aus gekeimtem und gedarrtem Getreide hergestellt.
 
-d.
+<sup>2</sup> Malzextrakt kann auch aus einem Gemisch von Malz und Gerste unter Zusatz von im Malz natürlicherweise vorhandenen Enzymen gewonnen werden.
 
-Schrot: durch grobe Zerkleinerung von ganzen Körnern, einschliesslich
-Keimlinge, entstehendes Müllereiprodukt;
+###### Art. 67 Anforderungen an Müllereiprodukte
 
-e.
+<sup>1</sup> Der Wassergehalt von Müllereiprodukten darf 15,5 Massenprozent nicht übersteigen.
 
-Griess: durch Schroten oder Mahlen entstehendes schalenfreie Endospermteilchen;
+<sup>2</sup>
 
-f.
+Normalmehl muss, bezogen auf die Trockensubstanz, folgende Mineralstoffgehalte oder Aschegehalte aufweisen:
 
-Dunst: weiter zerkleinerter und gereinigter feiner Griess;
+- a. Weissmehl max. 0,63 Massenprozent
+- b. Halbweissmehl 0,64–0,90 Massenprozent
+- c. Ruchmehl 0,91–1,69 Massenprozent
 
-g.
+<sup>3</sup> Zur Verbesserung der Backfähigkeit können dem Normalmehl bis insgesamt höchstens 5 Massenprozent Dinkel, Roggen, Quellmehle, Gluten oder Weizenkleber, Weizenkeimlinge und enzymaktives Malzmehl sowie Acerolapulver oder andere geeignete Lebensmittel mit einem hohen natürlichen Gehalt an Ascorbinsäure zugegeben werden.
 
-Mehl: fein vermahlene Körner und Teile von Körnern mit einer Partikelgrösse von mehrheitlich weniger als 180 m;
+<sup>4</sup> Acerolapulver darf als Trägerstoffe Zutaten wie Stärke oder Maltodextrin bis zu 70 Massenprozent enthalten.
 
-h.
+###### Art. 68 Behandlungsverfahren von Müllereiprodukten
 
-Keimling: fett- und proteinhaltiger Embryo, mit oder ohne Scutellum,
-Schildchen oder Kotyledon; er kann durch Hitzebehandlung stabilisiert werden;
+<sup>1</sup> Die Behandlung von Getreide, wie Reis oder Gerste, mit Stärkezucker, Speiseölen oder Speisefetten ist bis 0,8 Massenprozent gestattet.
 
-i.
+<sup>2</sup> Verboten sind die Bleichung von Mehl und die Behandlung von Müllereiprodukten mit nitrosen Gasen, sauerstoffhaltigen Halogenverbindungen, Persulfaten und anderen sauerstoffabgebenden Stoffen, mit Chlor oder chlorabgebenden Stoffen oder mit Verbindungen von ähnlicher Wirkung.
 
-Kleie: Müllereiprodukt, das die äusseren nahrungsfaserhaltigen Schichten
-des Korns und Teile der darunterliegenden Aleuronschicht umfasst;
+###### Art. 69 Kennzeichnung
 
-j.
+<sup>1</sup> Bei Malz, Malzmehl und Malzextrakt sowie bei Spezialvollkornmehl muss die Getreideart angegeben werden, wie Gerstenmalz oder Roggenvollkornmehl.
 
-Gluten oder Weizenkleber: Proteinfraktion von Weizen und sämtlichen Triticum-Arten, Roggen, Gerste, Hafer oder ihren Kreuzungen und Derivaten,
-die in Wasser und 0,5 Molarer Natriumchloridlösung nicht löslich ist;
+<sup>2</sup> Zugaben nach Artikel 67 Absatz 3, einschliesslich der Trägerstoffe der natürlichen Ascorbinsäurequelle, müssen im Verzeichnis der Zutaten aufgeführt werden.
 
-k.
+## 2. Abschnitt: Teigwaren
 
-Quellmehl: Mehl mit verkleistertem Stärkeanteil.
+###### Art. 70 Definition
 
-Art. 63
+<sup>1</sup> Teigwaren sind Lebensmittel, die aus Müllereiprodukten hergestellt werden.
 
-Normalmehl
+<sup>2</sup> Sie dürfen Zutaten wie Eier, Milch oder Gemüse enthalten.
 
-1 Normalmehl oder Mehl ist das aus Weizen hergestellte Mehl.
-2 Folgende Sorten werden unterschieden:
+<sup>3</sup> Frische Teigwaren sind Teigwaren, die bei der Herstellung nicht getrocknet oder lediglich angetrocknet werden. Die Behandlung mit heissem Wasser oder mit Wasserdampf ist erlaubt, ebenso die Pasteurisation, die Kühlung oder die Tiefkühlung.
 
-a.
+<sup>4</sup> Sterilisierte Teigwaren sind frische Teigwaren, die vor dem Inverkehrbringen sterilisiert werden.
 
-Weissmehl: vorwiegend aus dem inneren Teil des Getreidekornes gewonnenes Mehl;
+###### Art. 71 Anforderungen
 
-b.
+<sup>1</sup> Der Wassergehalt von Trockenteigwaren jeder Art darf 13 Massenprozent nicht überschreiten.
 
-Halbweissmehl: nahezu schalenfreies Mehl;
+<sup>2</sup> Die titrierbare Säure von Trockenteigwaren darf nicht mehr als 10 ml NaOH (1 mol/l) pro 100 g betragen; ausgenommen sind Eierteigwaren.
 
-c.
+<sup>3</sup> Die Zugabe von Hühnereiweiss, Klebereiweiss, Speisefett, Speiseöl und Speisesalz ist gestattet.
 
-Ruchmehl: Mehl, das noch einen Teil der äusseren Schalenschichten enthält;
+###### Art. 72 Sachbezeichnung
 
-23
+<sup>1</sup> Als «Teigwaren» bezeichnete Produkte dürfen nur aus Weizenmahlprodukten hergestellt sein.
 
-817.022.17
-d.
+<sup>2</sup> Werden Teigwaren mit anderen Müllereiprodukten, wie Mehl von Roggen, Gerste, Hafer, Dinkel oder Soja, hergestellt, so ist dies in der Sachbezeichnung entsprechend anzugeben.
 
-Lebensmittel und Gebrauchsgegenstände
+<sup>3</sup>
 
-Vollkornmehl: aus dem ganzen Getreidekorn gewonnenes Mehl, mit oder
-ohne äusserste Schalenteile; die Gesamtausbeute muss mindestens 98 Massenprozent des gesamten Getreidekorns betragen.
+Die Zugabe von Gemüse oder andern Zutaten muss in der Sachbezeichnung angegeben werden. Ausgenommen sind:
 
-Art. 64
+- a. die Zutaten nach Artikel 71 Absatz 3;
+- b. Eier;
+- c. Milch.
 
-Spezialmehl
+<sup>4</sup> Enthält das Erzeugnis mindestens 135 g Eierinhalt von Schalen- oder Gefriereiern oder 36 g Trockenvollei pro Kilogramm Müllereiprodukte, so darf in der Sachbezeichnung «Eierteigwaren» angegeben werden. Bei der Verwendung von Eierkonserven muss das Verhältnis von Eiweiss und Eigelb demjenigen von Vollei entsprechen.
 
-1 Spezialmehl ist Mehl, das sich von Normalmehl entweder durch seine Zusammen-
+<sup>5</sup> Enthalten Eierteigwaren Eier, die nicht vom Huhn stammen, so muss die zugegebene Eierart in der Sachbezeichnung angegeben werden.
 
-setzung oder durch den Verwendungszweck deutlich unterscheidet, wie Dinkelmehl,
-Roggenmehl, Gerstenmehl, Fünfkornmehl, Mehl mit Zugabe von Weizenkeimlingen, Kuchenmehl oder Biskuitmehl.
-2 Spezialvollkornmehl ist ein aus dem ganzen Getreidekorn oder aus ganzen stärke-
+<sup>6</sup> Enthält das Erzeugnis mindestens 20 g Milchtrockenmasse pro Kilogramm Müllereiprodukte, so darf in der Sachbezeichnung «Milchteigwaren» angegeben werden.
 
-haltigen Körnerfrüchten gewonnenes Mehl; ausgenommen ist Weizen.
-Art. 65
+# 8. Kapitel: Backwaren
 
-Paniermehl
+## 1. Abschnitt: Begriffe
 
-Paniermehl ist ein Lebensmittel aus getrocknetem Brot oder speziell vorbereitetem
-Gebäck, das zerkleinert, geröstet und gesichtet oder durch Extrusionsverfahren
-hergestellt wird.
-Art. 66
+###### Art. 73
 
-Malz, Malzmehl, Malzextrakt
+<sup>1</sup> Backwaren sind durch Backen oder ähnliche Verfahren, wie Extrusion, hergestellte Lebensmittel aus Müllereiprodukten und weiteren Zutaten, wie Getreide, Hülsenfrüchten, Stärke, Zuckerarten, Fetten, Eiern oder Eierbestandteilen.
 
-1 Malz, Malzmehl und Malzextrakt werden aus gekeimtem und gedarrtem Getreide
+<sup>2</sup>
 
-hergestellt.
-2 Malzextrakt kann auch aus einem Gemisch von Malz und Gerste unter Zusatz von
+Sie werden in folgende Untergruppen eingeteilt:
 
-im Malz natürlicherweise vorhandenen Enzymen gewonnen werden.
-Art. 67
+- a. Brot;
+- b. Feinbackwaren oder feine Backwaren und Dauerbackwaren.
 
-Anforderungen an Müllereiprodukte
+## 2. Abschnitt: Brot
 
-1 Der Wassergehalt von Müllereiprodukten darf 15,5 Massenprozent nicht überstei-
+###### Art. 74 Definition
 
-gen.
-2 Normalmehl muss, bezogen auf die Trockensubstanz, folgende Mineralstoffgehalte
+<sup>1</sup> Brot ist der gebackene Teig, der aus Normalmehl, Wasser und Speisesalz sowie Backhefe oder Sauerteig hergestellt worden ist.
 
-oder Aschegehalte aufweisen:
-a.
+<sup>2</sup> Es können weitere Zutaten wie Milch, Fett, Früchte oder Nahrungsfasern zugesetzt werden. Das Normalmehl kann ganz oder teilweise durch Spezialmehl ersetzt werden.
 
-Weissmehl
+###### Art. 75 Sachbezeichnung
 
-max. 0,63 Massenprozent
+<sup>1</sup> Als «Weiss-», «Halbweiss-», «Ruch-» oder «Vollkornbrot» darf nur Brot aus Normalmehl bezeichnet werden.
 
-b.
+<sup>2</sup>
 
-Halbweissmehl
+Brot mit Spezialmehl muss entsprechend bezeichnet werden, wie Roggenbrot, Dinkelbrot, Grahambrot, Fünfkornbrot, Milchbrot, Butterzopf, Toastbrot oder Früchtebrot. Dabei gelten folgende Anforderungen:
 
-0,64–0,90 Massenprozent
+- a.
+  Wird es nach einer Getreideart benannt, so muss deren Anteil an der Gesamtgetreidemenge betragen:
+  - 1. bei Weizen-, Dinkel- und Roggenmehl: mehr als 50 Massenprozent;
+  - 2. bei Mais, Reis, Gerste, Hafer, Sorghum, Hirse und Triticale: mehr als 25 Massenprozent.
+- b. Wird es als «Milchbrot» bezeichnet, so muss zu dessen Herstellung mindestens so viel Milch wie Wasser oder die entsprechende Menge Vollmilchpulver verwendet worden sein.
+- c. Wird es als «Magermilchbrot» bezeichnet, so muss zu dessen Herstellung mindestens so viel Magermilch wie Wasser oder die entsprechende Menge Magermilchpulver verwendet worden sein.
+- d. Weisst das Erzeugnis in der Trockenmasse einen Butterfettgehalt von mindestens 70 g/kg auf, so darf in der Sachbezeichnung auf einen Buttergehalt hingewiesen werden wie «Butterzopf». Die Zugabe von Speisefetten, Speiseölen, Margarinen und Minarinen ist in diesem Fall nicht erlaubt.
 
-c.
+###### Art. 76 Übrige Kennzeichnung
 
-Ruchmehl
+Wird Brot aus Normalmehl hergestellt, dem Zutaten nach Artikel 67 Absatz 3 zugegeben worden sind, so sind diese, einschliesslich der Trägerstoffe der natürlichen Ascorbinsäurequelle, im Verzeichnis der Zutaten aufzuführen.
 
-0,91–1,69 Massenprozent
+## 3. Abschnitt: Fein- und Dauerbackwaren
 
-3 Zur
+###### Art. 77 Definition
 
-Verbesserung der Backfähigkeit können dem Normalmehl bis insgesamt
-höchstens 5 Massenprozent Dinkel, Roggen, Quellmehle, Gluten oder Weizenkleber, Weizenkeimlinge und enzymaktives Malzmehl sowie Acerolapulver oder andere geeignete Lebensmittel mit einem hohen natürlichen Gehalt an Ascorbinsäure
-zugegeben werden.
+<sup>1</sup> Feinbackwaren oder feine Backwaren sind Backwaren, die aus Teigen oder Massen unter Verwendung von Getreide, stärkehaltigen Körnerfrüchten oder Müllereiprodukten sowie Stärken, Fetten und Zuckerarten durch Backen, Rösten, Trocknen oder ähnliche Verfahren, wie Extrusion, hergestellt werden. Als weitere Zutaten können namentlich Milch, Milchprodukte, Kakao, Schokolade, Couverture, Glasurmassen, Honig, Gewürze, Nüsse und Fruchtzubereitungen verwendet werden.
 
-4 Acerolapulver darf als Trägerstoffe Zutaten wie Stärke oder Maltodextrin bis zu
+<sup>2</sup> Dauerbackwaren sind Feinbackwaren, die bei sachgemässer Lagerung mindestens einen Monat haltbar sind.
 
-70 Massenprozent enthalten.
+###### Art. 78 Sachbezeichnung
 
-24
+Wird in der Sachbezeichnung auf eine der nachstehenden Zutaten hingewiesen, so gelten folgende Anforderungen:
 
-Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
+- a. Milch: Das Erzeugnis muss mindestens 100 g Milch oder die entsprechende Menge Vollmilchpulver pro Kilogramm Gebäckanteil enthalten.
+- b. Butter: Das Erzeugnis muss mindestens 82 g Milchfett oder Butterfett pro Kilogramm Gebäckanteil enthalten. Die Zugabe von Speisefetten, Speiseölen, Margarinen und Minarinen ist, ausser beim traditionellen Petit-Beurre, nicht erlaubt. Beim Petit-Beurre müssen der Buttergehalt mindestens 25 g/kg Fertigprodukt und der Butterfettgehalt mindestens 20 Massenprozent des gesamten Fettanteils betragen.
+- c. Eier: Das Erzeugnis muss mindestens 100 g Eierinhalt oder die entsprechende Menge Trockenvollei pro Kilogramm Gebäckanteil enthalten.
+- d. Honig: Das Erzeugnis muss mindestens gleich viel Honig wie Zuckerarten enthalten.
+- e. Vollkorn: Der Mehlanteil muss mindestens 70 Massenprozent Vollkornmahl- oder Spezialvollkornmahlprodukt enthalten.
 
-Art. 68
+###### Art. 79 Übrige Kennzeichnung
 
-817.022.17
+Werden Fein- oder Dauerbackwaren aus Normalmehl hergestellt, dem Zutaten nach Artikel 67 Absatz 3 zugegeben worden sind, so sind diese, einschliesslich der Trägerstoffe der natürlichen Ascorbinsäurequelle, im Verzeichnis der Zutaten aufzuführen.
 
-Behandlungsverfahren von Müllereiprodukten
+# 9. Kapitel: Zuckerarten und Erzeugnisse aus Zuckerarten
 
-1 Die Behandlung von Getreide, wie Reis oder Gerste, mit Stärkezucker, Speiseölen
+## 1. Abschnitt: Zuckerarten
 
-oder Speisefetten ist bis 0,8 Massenprozent gestattet.
-2 Verboten sind die Bleichung von Mehl und die Behandlung von Müllereiprodukten
-
-mit nitrosen Gasen, sauerstoffhaltigen Halogenverbindungen, Persulfaten und anderen sauerstoffabgebenden Stoffen, mit Chlor oder chlorabgebenden Stoffen oder mit
-Verbindungen von ähnlicher Wirkung.
-Art. 69
-
-Kennzeichnung
-
-1 Bei Malz, Malzmehl und Malzextrakt sowie bei Spezialvollkornmehl muss die
-
-Getreideart angegeben werden, wie Gerstenmalz oder Roggenvollkornmehl.
-2 Zugaben nach Artikel 67 Absatz 3, einschliesslich der Trägerstoffe der natürlichen
-
-Ascorbinsäurequelle, müssen im Verzeichnis der Zutaten aufgeführt werden.
-
-2. Abschnitt: Teigwaren
-Art. 70
-
-Definition
-
-1 Teigwaren sind Lebensmittel, die aus Müllereiprodukten hergestellt werden.
-2 Sie dürfen Zutaten wie Eier, Milch oder Gemüse enthalten.
-3 Frische Teigwaren sind Teigwaren, die bei der Herstellung nicht getrocknet oder
-
-lediglich angetrocknet werden. Die Behandlung mit heissem Wasser oder mit Wasserdampf ist erlaubt, ebenso die Pasteurisation, die Kühlung oder die Tiefkühlung.
-4 Sterilisierte
-
-Teigwaren sind frische Teigwaren, die vor dem Inverkehrbringen
-sterilisiert werden.
-Art. 71
-
-Anforderungen
-
-1 Der Wassergehalt von Trockenteigwaren jeder Art darf 13 Massenprozent nicht
-
-überschreiten.
-2 Die
-
-titrierbare Säure von Trockenteigwaren darf nicht mehr als 10 ml NaOH
-(1 mol/l) pro 100 g betragen; ausgenommen sind Eierteigwaren.
-
-3 Die Zugabe von Hühnereiweiss, Klebereiweiss, Speisefett, Speiseöl und Speisesalz
-
-ist gestattet.
-Art. 72
-
-Sachbezeichnung
-
-1 Als
-
-«Teigwaren» bezeichnete Produkte dürfen nur aus Weizenmahlprodukten
-hergestellt sein.
-
-2 Werden Teigwaren mit anderen Müllereiprodukten, wie Mehl von Roggen, Gerste,
-
-Hafer, Dinkel oder Soja, hergestellt, so ist dies in der Sachbezeichnung entsprechend
-anzugeben.
-25
-
-817.022.17
-
-Lebensmittel und Gebrauchsgegenstände
-
-3 Die Zugabe von Gemüse oder andern Zutaten muss in der Sachbezeichnung ange-
-
-geben werden. Ausgenommen sind:
-a.
-
-die Zutaten nach Artikel 71 Absatz 3;
-
-b.
-
-Eier;
-
-c.
-
-Milch.
-
-4 Enthält das Erzeugnis mindestens 135 g Eierinhalt von Schalen- oder Gefriereiern
-
-oder 36 g Trockenvollei pro Kilogramm Müllereiprodukte, so darf in der Sachbezeichnung «Eierteigwaren» angegeben werden. Bei der Verwendung von Eierkonserven muss das Verhältnis von Eiweiss und Eigelb demjenigen von Vollei entsprechen.
-5 Enthalten Eierteigwaren Eier, die nicht vom Huhn stammen, so muss die zugege-
-
-bene Eierart in der Sachbezeichnung angegeben werden.
-6 Enthält das Erzeugnis mindestens 20 g Milchtrockenmasse pro Kilogramm Mül-
-
-lereiprodukte, so darf in der Sachbezeichnung «Milchteigwaren» angegeben werden.
-
-8. Kapitel: Backwaren
-1. Abschnitt: Begriffe
-Art. 73
-1 Backwaren sind durch Backen oder ähnliche Verfahren, wie Extrusion, hergestellte
-
-Lebensmittel aus Müllereiprodukten und weiteren Zutaten, wie Getreide, Hülsenfrüchten, Stärke, Zuckerarten, Fetten, Eiern oder Eierbestandteilen.
-2 Sie werden in folgende Untergruppen eingeteilt:
-
-a.
-
-Brot;
-
-b.
-
-Feinbackwaren oder feine Backwaren und Dauerbackwaren.
-
-2. Abschnitt: Brot
-Art. 74
-
-Definition
-
-1 Brot ist der gebackene Teig, der aus Normalmehl, Wasser und Speisesalz sowie
-
-Backhefe oder Sauerteig hergestellt worden ist.
-2 Es können weitere Zutaten wie Milch, Fett, Früchte oder Nahrungsfasern zugesetzt
-
-werden. Das Normalmehl kann ganz oder teilweise durch Spezialmehl ersetzt werden.
-Art. 75
-1 Als
-
-Sachbezeichnung
-
-«Weiss-», «Halbweiss-», «Ruch-» oder «Vollkornbrot» darf nur Brot aus
-Normalmehl bezeichnet werden.
-
-26
-
-Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
-
-817.022.17
-
-2 Brot
-
-mit Spezialmehl muss entsprechend bezeichnet werden, wie Roggenbrot,
-Dinkelbrot, Grahambrot, Fünfkornbrot, Milchbrot, Butterzopf, Toastbrot oder
-Früchtebrot. Dabei gelten folgende Anforderungen:
-a.
-
-Wird es nach einer Getreideart benannt, so muss deren Anteil an der Gesamtgetreidemenge betragen:
-1. bei Weizen-, Dinkel- und Roggenmehl: mehr als 50 Massenprozent;
-2. bei Mais, Reis, Gerste, Hafer, Sorghum, Hirse und Triticale: mehr als
-25 Massenprozent.
-
-b.
-
-Wird es als «Milchbrot» bezeichnet, so muss zu dessen Herstellung mindestens so viel Milch wie Wasser oder die entsprechende Menge Vollmilchpulver verwendet worden sein.
-
-c.
-
-Wird es als «Magermilchbrot» bezeichnet, so muss zu dessen Herstellung
-mindestens so viel Magermilch wie Wasser oder die entsprechende Menge
-Magermilchpulver verwendet worden sein.
-
-d.
-
-Weisst das Erzeugnis in der Trockenmasse einen Butterfettgehalt von mindestens 70 g/kg auf, so darf in der Sachbezeichnung auf einen Buttergehalt
-hingewiesen werden wie «Butterzopf». Die Zugabe von Speisefetten, Speiseölen, Margarinen und Minarinen ist in diesem Fall nicht erlaubt.
-
-Art. 76
-
-Übrige Kennzeichnung
-
-Wird Brot aus Normalmehl hergestellt, dem Zutaten nach Artikel 67 Absatz 3 zugegeben worden sind, so sind diese, einschliesslich der Trägerstoffe der natürlichen
-Ascorbinsäurequelle, im Verzeichnis der Zutaten aufzuführen.
-
-3. Abschnitt: Fein- und Dauerbackwaren
-Art. 77
-
-Definition
-
-1 Feinbackwaren oder feine Backwaren sind Backwaren, die aus Teigen oder Mas-
-
-sen unter Verwendung von Getreide, stärkehaltigen Körnerfrüchten oder Müllereiprodukten sowie Stärken, Fetten und Zuckerarten durch Backen, Rösten, Trocknen
-oder ähnliche Verfahren, wie Extrusion, hergestellt werden. Als weitere Zutaten
-können namentlich Milch, Milchprodukte, Kakao, Schokolade, Couverture, Glasurmassen, Honig, Gewürze, Nüsse und Fruchtzubereitungen verwendet werden.
-2 Dauerbackwaren sind Feinbackwaren, die bei sachgemässer Lagerung mindestens
-
-einen Monat haltbar sind.
-Art. 78
-
-Sachbezeichnung
-
-Wird in der Sachbezeichnung auf eine der nachstehenden Zutaten hingewiesen, so
-gelten folgende Anforderungen:
-a.
-
-Milch: Das Erzeugnis muss mindestens 100 g Milch oder die entsprechende
-Menge Vollmilchpulver pro Kilogramm Gebäckanteil enthalten.
-27
-
-817.022.17
-
-Lebensmittel und Gebrauchsgegenstände
-
-b.
-
-Butter: Das Erzeugnis muss mindestens 82 g Milchfett oder Butterfett pro
-Kilogramm Gebäckanteil enthalten. Die Zugabe von Speisefetten, Speiseölen, Margarinen und Minarinen ist, ausser beim traditionellen Petit-Beurre,
-nicht erlaubt. Beim Petit-Beurre müssen der Buttergehalt mindestens 25 g/kg
-Fertigprodukt und der Butterfettgehalt mindestens 20 Massenprozent des gesamten Fettanteils betragen.
-
-c.
-
-Eier: Das Erzeugnis muss mindestens 100 g Eierinhalt oder die entsprechende Menge Trockenvollei pro Kilogramm Gebäckanteil enthalten.
-
-d.
-
-Honig: Das Erzeugnis muss mindestens gleich viel Honig wie Zuckerarten
-enthalten.
-
-e.
-
-Vollkorn: Der Mehlanteil muss mindestens 70 Massenprozent Vollkornmahl- oder Spezialvollkornmahlprodukt enthalten.
-
-Art. 79
-
-Übrige Kennzeichnung
-
-Werden Fein- oder Dauerbackwaren aus Normalmehl hergestellt, dem Zutaten nach
-Artikel 67 Absatz 3 zugegeben worden sind, so sind diese, einschliesslich der Trägerstoffe der natürlichen Ascorbinsäurequelle, im Verzeichnis der Zutaten aufzuführen.
-
-9. Kapitel: Zuckerarten und Erzeugnisse aus Zuckerarten
-1. Abschnitt: Zuckerarten
-Art. 80
-
-Definition
+###### Art. 80 Definition
 
 Als Zuckerarten gelten die in Anhang 9 definierten Mono- und Disaccharide.
-Art. 81
 
-Sachbezeichnung
+###### Art. 81 Sachbezeichnung
 
-1 Die in Anhang 9 aufgeführten Bezeichnungen sind den dort aufgeführten Zucker-
+<sup>1</sup> Die in Anhang 9 aufgeführten Bezeichnungen sind den dort aufgeführten Zuckerarten vorbehalten und zur Bezeichnung dieser Zuckerarten zu verwenden.
 
-arten vorbehalten und zur Bezeichnung dieser Zuckerarten zu verwenden.
-2 Wird Glukosesirup ausschliesslich aus Stärke gewonnen, so kann die Bezeichnung
+<sup>2</sup> Wird Glukosesirup ausschliesslich aus Stärke gewonnen, so kann die Bezeichnung «Stärkesirup» verwendet werden.
 
-«Stärkesirup» verwendet werden.
-3 Wird getrockneter Glukosesirup ausschliesslich aus Stärke gewonnen, so kann die
+<sup>3</sup> Wird getrockneter Glukosesirup ausschliesslich aus Stärke gewonnen, so kann die Bezeichnung «Stärkezucker» verwendet werden.
 
-Bezeichnung «Stärkezucker» verwendet werden.
-4 Enthält Glukosesirup oder getrockneter Glukosesirup bezogen auf die Trocken-
+<sup>4</sup>
 
-masse mehr als 5 Massenprozent Fruktose, so ist er als:
+Enthält Glukosesirup oder getrockneter Glukosesirup bezogen auf die Trockenmasse mehr als 5 Massenprozent Fruktose, so ist er als:
 
-28
+- a. Glukose-Fruktosesirup oder getrockneter Glukose-Fruktosesirup zu bezeichnen, wenn der Glukoseanteil den grösseren Anteil ausmacht;
+- b. Fruktose-Glukosesirup oder getrockneter Fruktose-Glukosesirup zu bezeichnen, wenn der Fruktoseanteil den grösseren Anteil ausmacht.
 
-a.
+###### Art. 82 Übrige Kennzeichnung
 
-Glukose-Fruktosesirup oder getrockneter Glukose-Fruktosesirup zu bezeichnen, wenn der Glukoseanteil den grösseren Anteil ausmacht;
+<sup>1</sup> Bei Erzeugnissen nach Artikel 87 und nach Anhang 9 Ziffern 1–13 , die weniger als 20 g wiegen, kann auf die Angabe des Nettogewichtes verzichtet werden.
 
-b.
+<sup>2</sup> Bei Flüssigzucker, Invertflüssigzucker und Invertzuckersirup nach Anhang 9 Ziffern 4–6 ist der Gehalt an Trockenmasse und Invertzucker anzugeben.
 
-Fruktose-Glukosesirup oder getrockneter Fruktose-Glukosesirup zu bezeichnen, wenn der Fruktoseanteil den grösseren Anteil ausmacht.
+<sup>3</sup> Bei Invertzuckersirup, der Kristalle in der Lösung enthält, ist in der Etikettierung der Zusatz «kristallisiert» anzugeben.
 
-Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
+## 2. Abschnitt: Melasse, Fruchtsüsse und Ahornsirup
 
-Art. 82
+###### Art. 83 Definitionen
 
-817.022.17
+<sup>1</sup> Melasse ist das dickflüssige Nebenprodukt, das bei der Zuckergewinnung oder der Fruktosegewinnung anfällt.
 
-Übrige Kennzeichnung
+<sup>2</sup> Fruchtsüsse ist eine konzentrierte wässrige Lösung aus den süssenden Stoffe einer oder mehrerer Fruchtarten in ihrem originären Verhältnis. Diese Stoffe werden aus dem jeweiligen Fruchtsaft nach Entzug der Fruchtsäuren, der Farbstoffe, der Mineralstoffe, der Aromastoffe und anderer Fruchtinhaltsstoffe gewonnen. Fruchtsüsse muss die Anforderungen nach Anhang 10 Ziffer 1 erfüllen. Artikel 85 Absatz 5 bleibt vorbehalten.
 
-1 Bei Erzeugnissen nach Artikel 87 und nach Anhang 9 Ziffern 1–13 , die weniger
+<sup>3</sup> Ahornsirup ist ein aus Zuckerahorn (*Acer saccharum*) oder aus anderen geeigneten Ahornarten gewonnener und eingedickter Blutungssaft.
 
-als 20 g wiegen, kann auf die Angabe des Nettogewichtes verzichtet werden.
-2 Bei
+###### Art. 84 Anforderungen an Ahornsirup
 
-Flüssigzucker, Invertflüssigzucker und Invertzuckersirup nach Anhang 9
-Ziffern 4–6 ist der Gehalt an Trockenmasse und Invertzucker anzugeben.
+Die lösliche Trockenmasse von Ahornsirup muss mindestens 60 Massenprozent betragen.
 
-3 Bei Invertzuckersirup, der Kristalle in der Lösung enthält, ist in der Etikettierung
+###### Art. 85 Kennzeichnung
 
-der Zusatz «kristallisiert» anzugeben.
+<sup>1</sup> Zur Bezeichnung von Mischungen aus Melasse und Honig darf das Wort «Honig» nicht verwendet werden.
 
-2. Abschnitt: Melasse, Fruchtsüsse und Ahornsirup
-Art. 83
+<sup>2</sup> Zur Bezeichnung der Fruchtsüsse wird der Name der Ausgangsfrucht vorangestellt, wie «Ananasfruchtsüsse».
 
-Definitionen
+<sup>3</sup> Auf das Vorhandensein von Sorbit in Fruchtsüsse oder in fruchtsüssehaltigen Produkten muss hingewiesen werden, wenn vom Fertigprodukt bei üblicher Verzehrsmenge eine abführende Wirkung erwartet werden kann. In diesem Fall ist der Warnhinweis «Sorbit kann in Mengen ab 10 g pro Tag abführend wirken, das entspricht X» (X = Teelöffel, Stück, g, ml) anzubringen.
 
-1 Melasse ist das dickflüssige Nebenprodukt, das bei der Zuckergewinnung oder der
+<sup>4</sup> Bei Fruchtsüssen dürfen hervorhebende Bezeichnungen wie «Natur-», «natürlich», «Voll-», «Vollwert-» und andere Bezeichnungen des gleichen Typs nicht verwendet werden.
 
-Fruktosegewinnung anfällt.
-2 Fruchtsüsse ist eine konzentrierte wässrige Lösung aus den süssenden Stoffe einer
+<sup>5</sup> Wird für bestimmte Weiterverarbeitungszwecke die Fruchtsüsse handelsüblich mit einer Trockenmasse verwendet, die geringer ist als der Wert nach Anhang 10 Ziffer 1, so ist der Gehalt an der Trockenmasse zu deklarieren.
 
-oder mehrerer Fruchtarten in ihrem originären Verhältnis. Diese Stoffe werden aus
-dem jeweiligen Fruchtsaft nach Entzug der Fruchtsäuren, der Farbstoffe, der Mineralstoffe, der Aromastoffe und anderer Fruchtinhaltsstoffe gewonnen. Fruchtsüsse
-muss die Anforderungen nach Anhang 10 Ziffer 1 erfüllen. Artikel 85 Absatz 5
-bleibt vorbehalten.
-3 Ahornsirup ist ein aus Zuckerahorn (Acer saccharum) oder aus anderen geeigneten
+## 3. Abschnitt: Erzeugnisse aus Zuckerarten
 
-Ahornarten gewonnener und eingedickter Blutungssaft.
-Art. 84
-
-Anforderungen an Ahornsirup
-
-Die lösliche Trockenmasse von Ahornsirup muss mindestens 60 Massenprozent
-betragen.
-Art. 85
-
-Kennzeichnung
-
-1 Zur Bezeichnung von Mischungen aus Melasse und Honig darf das Wort «Honig»
-
-nicht verwendet werden.
-2 Zur Bezeichnung der Fruchtsüsse wird der Name der Ausgangsfrucht vorange-
-
-stellt, wie «Ananasfruchtsüsse».
-3 Auf
-
-das Vorhandensein von Sorbit in Fruchtsüsse oder in fruchtsüssehaltigen
-Produkten muss hingewiesen werden, wenn vom Fertigprodukt bei üblicher Verzehrsmenge eine abführende Wirkung erwartet werden kann. In diesem Fall ist der
-Warnhinweis «Sorbit kann in Mengen ab 10 g pro Tag abführend wirken, das entspricht X» (X = Teelöffel, Stück, g, ml) anzubringen.
-
-4 Bei Fruchtsüssen dürfen hervorhebende Bezeichnungen wie «Natur-», «natürlich»,
-
-«Voll-», «Vollwert-» und andere Bezeichnungen des gleichen Typs nicht verwendet
-werden.
-
-29
-
-817.022.17
-
-Lebensmittel und Gebrauchsgegenstände
-
-5 Wird für bestimmte Weiterverarbeitungszwecke die Fruchtsüsse handelsüblich mit
-
-einer Trockenmasse verwendet, die geringer ist als der Wert nach Anhang 10 Ziffer 1, so ist der Gehalt an der Trockenmasse zu deklarieren.
-
-3. Abschnitt: Erzeugnisse aus Zuckerarten
-Art. 86
-
-Erzeugnisse aus Zuckerarten
+###### Art. 86 Erzeugnisse aus Zuckerarten
 
 Als Erzeugnisse aus Zuckerarten gelten Lebensmittel nach Anhang 10 Ziffer 2.
-Art. 87
 
-Gelierzucker
+###### Art. 87 Gelierzucker
 
-1 Gelierzucker ist eine Mischung aus Zucker und Zusatzstoffen.
-2 Er kann in geringen Mengen pflanzliches Speiseöl enthalten.
+<sup>1</sup> Gelierzucker ist eine Mischung aus Zucker und Zusatzstoffen.
 
-Art. 88
+<sup>2</sup> Er kann in geringen Mengen pflanzliches Speiseöl enthalten.
 
-Karamelisierter Zucker oder Caramelzucker
+###### Art. 88 Karamelisierter Zucker oder Caramelzucker
 
-Karamelisierter Zucker oder Caramelzucker ist das Erzeugnis, das ausschliesslich
-durch kontrolliertes Erhitzen von Saccharose, allenfalls mit Zusatz anderer Zuckerarten, gewonnen wird. Das Zusetzen von Basen, Mineralsäuren oder anderen chemischen Zusatzstoffen ist nicht erlaubt.
-Art. 89
+Karamelisierter Zucker oder Caramelzucker ist das Erzeugnis, das ausschliesslich durch kontrolliertes Erhitzen von Saccharose, allenfalls mit Zusatz anderer Zuckerarten, gewonnen wird. Das Zusetzen von Basen, Mineralsäuren oder anderen chemischen Zusatzstoffen ist nicht erlaubt.
 
-Zuckerarten in tablettierter Form
+###### Art. 89 Zuckerarten in tablettierter Form
 
 Zuckerarten in tablettierter Form dürfen Kakaobutter und Stärke enthalten.
-Art. 90
 
-Anforderungen an Zuckerarten in tablettierter Form
+###### Art. 90 Anforderungen an Zuckerarten in tablettierter Form
 
 Zuckerarten in tablettierter Form müssen die Anforderungen nach Anhang 10 Ziffer 2 erfüllen.
 
-10. Kapitel:
-Speisesalz, Gewürze, Essig, Mayonnaisen, Salat- und Proteinprodukte
-1. Abschnitt: Speisesalz
-Art. 91
+# 10. Kapitel: Speisesalz, Gewürze, Essig, Mayonnaisen, Salat- und Proteinprodukte
 
-Definitionen
+## 1. Abschnitt: Speisesalz
 
-1 Speisesalz
+###### Art. 91 Definitionen
 
-oder Kochsalz ist Salz, das aus unterirdischen Steinsalzlagern, aus
-Meerwasser oder aus natürlicher Sole gewonnen wird und für die menschliche
-Ernährung geeignet ist.
-2 Speisesalz mit besonderen Zusätzen ist eine Mischung von Speisesalz und Zusät-
+<sup>1</sup> Speisesalz oder Kochsalz ist Salz, das aus unterirdischen Steinsalzlagern, aus Meerwasser oder aus natürlicher Sole gewonnen wird und für die menschliche Ernährung geeignet ist.
 
-zen wie Gewürzen oder Aromen. Es darf zusätzlich aroma- und geschmacksbeeinflussende Zutaten wie Hefe, Hefeextrakt, Malz, Zuckerarten oder stärkehaltige
-Mehle enthalten.
+<sup>2</sup> Speisesalz mit besonderen Zusätzen ist eine Mischung von Speisesalz und Zusätzen wie Gewürzen oder Aromen. Es darf zusätzlich aroma- und geschmacksbeeinflussende Zutaten wie Hefe, Hefeextrakt, Malz, Zuckerarten oder stärkehaltige Mehle enthalten.
 
-30
+###### Art. 92 Anforderungen
 
-Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
+Speisesalz und Speisesalz mit besonderen Zusätzen müssen die Anforderungen nach Anhang 11 erfüllen.
 
-Art. 92
+###### Art. 93 Kennzeichnung
 
-817.022.17
+<sup>1</sup> Bei Speisesalz, das besondere Zusätze enthält, darf in der Kennzeichnung auf diese Zusätze hingewiesen werden, wie «Gewürzsalz» oder «Salz mit Raucharomen».
 
-Anforderungen
+<sup>2</sup> Bei Speisesalz, das mehr als 3 Massenprozent Wasser enthält, muss der Wassergehalt in der Nähe der Sachbezeichnung angegeben werden.
 
-Speisesalz und Speisesalz mit besonderen Zusätzen müssen die Anforderungen nach
-Anhang 11 erfüllen.
-Art. 93
+<sup>3</sup> Speisesalz aus Meerwasser darf als Meersalz bezeichnet werden. Wird es als solches bezeichnet, so muss in der Nähe der Sachbezeichnung der Gehalt an Natriumchlorid und allfälligen Begleitsalzen, vorwiegend Kalium‑, Kalzium- und Magnesium-Chloriden und ‑Sulfaten, angegeben werden.
 
-Kennzeichnung
+<sup>4</sup> Fein kristallisiertes oder fein gemahlenes Speisesalz darf als Tafelsalz bezeichnet werden.
 
-1 Bei Speisesalz, das besondere Zusätze enthält, darf in der Kennzeichnung auf diese
+## 2. Abschnitt: Küchenkräuter, Gewürze und Gewürzzubereitungen
 
-Zusätze hingewiesen werden, wie «Gewürzsalz» oder «Salz mit Raucharomen».
-2 Bei Speisesalz, das mehr als 3 Massenprozent Wasser enthält, muss der Wasser-
+###### Art. 94 Küchenkräuter und Gewürze
 
-gehalt in der Nähe der Sachbezeichnung angegeben werden.
-3 Speisesalz
+<sup>1</sup> Küchenkräuter sind frische oder getrocknete aromaintensive Pflanzen und Pflanzenteile, wie Blüten, Blätter, oder junge Triebe, die Lebensmitteln zum Zwecke der Geschmacksbeeinflussung zugegeben werden.[^19]
 
-aus Meerwasser darf als Meersalz bezeichnet werden. Wird es als
-solches bezeichnet, so muss in der Nähe der Sachbezeichnung der Gehalt an Natriumchlorid und allfälligen Begleitsalzen, vorwiegend Kalium-, Kalzium- und Magnesium-Chloriden und -Sulfaten, angegeben werden.
+<sup>2</sup> Gewürze sind getrocknete, kräftig riechende oder schmeckende Pflanzenteile, wie Wurzeln, Wurzelstöcke, Zwiebeln, Rinden, Blätter, Kräuter, Blüten, Früchte, Samen oder Teile davon, die Lebensmitteln zum Zwecke der Geschmacksbeeinflussung zugegeben werden.
 
-4 Fein kristallisiertes oder fein gemahlenes Speisesalz darf als Tafelsalz bezeichnet
+<sup>3</sup> Gewürzmischungen sind Mischungen, die ausschliesslich aus Gewürzen bestehen.
 
-werden.
+###### Art. 95 Gewürzextrakt
 
-2. Abschnitt: Küchenkräuter, Gewürze und Gewürzzubereitungen
-Art. 94
+<sup>1</sup> Gewürzextrakte sind Extrakte, die durch physikalische Verfahren, einschliesslich der Destillation, aus Gewürzen gewonnen werden.
 
-Küchenkräuter und Gewürze
+<sup>2</sup> Die Verwendung von Gewürzextrakten anstelle von Gewürzen ist im Rahmen der guten Herstellungspraxis zulässig, soweit die Lebensmittelgesetzgebung nichts anderes bestimmt.
 
-1 Küchenkräuter sind frische oder getrocknete aromaintensive Pflanzen und Pflan-
+###### Art. 96 Gewürzzubereitungen
 
-zenteile, wie Blüten, Blätter, oder junge Triebe, die Lebensmitteln zum Zwecke der
-Geschmacksbeeinflussung zugegeben werden.11
-2 Gewürze sind getrocknete, kräftig riechende oder schmeckende Pflanzenteile, wie
+<sup>1</sup> Gewürzzubereitungen sind Mischungen von Gewürzen oder Küchenkräutern und weiteren Zutaten, wie Ölen, Fetten, Zuckerarten, Stärken, Hefeextrakt oder Speisesalz, die zum Zwecke der Geschmacksbeeinflussung, der Aromatisierung oder der besseren Anwendung zugegeben werden.
 
-Wurzeln, Wurzelstöcke, Zwiebeln, Rinden, Blätter, Kräuter, Blüten, Früchte, Samen
-oder Teile davon, die Lebensmitteln zum Zwecke der Geschmacksbeeinflussung
-zugegeben werden.
-3 Gewürzmischungen sind Mischungen, die ausschliesslich aus Gewürzen bestehen.
+<sup>2</sup> Curry ist eine Mischung von Gewürzen wie Kurkuma, das auch als farbgebender Bestandteil zugegeben wird, Pfeffer, Paprika, Ingwer, Koriander, Kardamom, Nelken und Zimt. Es können auch andere aroma- und geschmacksbeeinflussende Zutaten wie Stärke, Zuckerarten oder Speisesalz zugegeben werden.
 
-Art. 95
+<sup>3</sup> Vanillezucker ist eine Mischung von getrockneter Vanillefrucht oder der entsprechenden Menge Vanilleextrakt und Zucker.
 
-Gewürzextrakt
+<sup>4</sup> Vanillinzucker ist eine Mischung von Vanillin und Zucker.
 
-1 Gewürzextrakte sind Extrakte, die durch physikalische Verfahren, einschliesslich
-
-der Destillation, aus Gewürzen gewonnen werden.
-2 Die Verwendung von Gewürzextrakten anstelle von Gewürzen ist im Rahmen der
-
-guten Herstellungspraxis zulässig, soweit die Lebensmittelgesetzgebung nichts
-anderes bestimmt.
-
-11
-
-Fassung gemäss Ziff. I der V des EDI vom 28. März 2018, in Kraft seit 1. Mai 2018
-(AS 2018 1247).
-
-31
-
-817.022.17
-Art. 96
-
-Lebensmittel und Gebrauchsgegenstände
-
-Gewürzzubereitungen
-
-1 Gewürzzubereitungen sind Mischungen von Gewürzen oder Küchenkräutern und
-
-weiteren Zutaten, wie Ölen, Fetten, Zuckerarten, Stärken, Hefeextrakt oder Speisesalz, die zum Zwecke der Geschmacksbeeinflussung, der Aromatisierung oder der
-besseren Anwendung zugegeben werden.
-2 Curry ist eine Mischung von Gewürzen wie Kurkuma, das auch als farbgebender
-
-Bestandteil zugegeben wird, Pfeffer, Paprika, Ingwer, Koriander, Kardamom, Nelken und Zimt. Es können auch andere aroma- und geschmacksbeeinflussende Zutaten wie Stärke, Zuckerarten oder Speisesalz zugegeben werden.
-3 Vanillezucker ist eine Mischung von getrockneter Vanillefrucht oder der entspre-
-
-chenden Menge Vanilleextrakt und Zucker.
-4 Vanillinzucker ist eine Mischung von Vanillin und Zucker.
-
-Art. 97
-
-Anforderungen an Curry, Vanillezucker und Vanillinzucker
+###### Art. 97 Anforderungen an Curry, Vanillezucker und Vanillinzucker
 
 Curry, Vanillezucker und Vanillinzucker müssen die Anforderungen nach Anhang 11 erfüllen.
-Art. 98
 
-Kennzeichnung von Gewürzzubereitungen
+###### Art. 98 Kennzeichnung von Gewürzzubereitungen
 
-1 Werden bei Gewürzzubereitungen ausschliesslich Küchenkräuter verwendet, so
+<sup>1</sup> Werden bei Gewürzzubereitungen ausschliesslich Küchenkräuter verwendet, so kann die Sachbezeichnung «Kräuterzubereitung» oder «Küchenkräuterzubereitung» lauten.
 
-kann die Sachbezeichnung «Kräuterzubereitung» oder «Küchenkräuterzubereitung»
-lauten.
-2 Mischungen von Vanillezucker und Vanillinzucker oder Vanillin sind als «Vanil-
+<sup>2</sup> Mischungen von Vanillezucker und Vanillinzucker oder Vanillin sind als «Vanillinzucker» zu bezeichnen.
 
-linzucker» zu bezeichnen.
+## 3. Abschnitt: Würze
 
-3. Abschnitt: Würze
-Art. 99
+###### Art. 99 Definition
 
-Definition
+<sup>1</sup> Würze ist das flüssige, halbfeste oder feste Abbauprodukt von Eiweissstoffen, das der Geschmacksbeeinflussung von Speisen dient.
 
-1 Würze ist das flüssige, halbfeste oder feste Abbauprodukt von Eiweissstoffen, das
+<sup>2</sup> Zur Erzielung bestimmter Geschmacksrichtungen können ihr Zutaten, wie Fleisch‑, Hefe‑, Pilz‑, Gewürz- oder Gemüseextrakte, sowie Zuckerarten zugegeben werden.
 
-der Geschmacksbeeinflussung von Speisen dient.
-2 Zur
-
-Erzielung bestimmter Geschmacksrichtungen können ihr Zutaten, wie
-Fleisch-, Hefe-, Pilz-, Gewürz- oder Gemüseextrakte, sowie Zuckerarten zugegeben
-werden.
-Art. 100
-
-Anforderungen
+###### Art. 100 Anforderungen
 
 Würze muss die Anforderungen nach Anhang 11 erfüllen.
-Art. 101
 
-Kennzeichnung
+###### Art. 101 Kennzeichnung
 
 Bei Würze sind Angaben und Abbildungen, die auf Fleisch hinweisen, verboten.
 
-32
+###### Art. 102 Streuwürze
 
-Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
+<sup>1</sup> Streuwürze ist ein festes, mischfähiges, auf Basis von Speisesalz hergestelltes Erzeugnis.
 
-Art. 102
+<sup>2</sup> Ihr können weitere Zutaten, wie Hefe, Gemüse, Pilze und Gewürze, sowie zur Erzielung einer besseren Rieselfähigkeit Zutaten wie Stärke oder Fett, zugegeben werden.[^20]
 
-817.022.17
+###### Art. 103 Würzmischung
 
-Streuwürze
+Eine Würzmischung besteht aus Streuwürze mit mindestens 10 Massenprozent Gewürzen, Küchenkräutern oder deren Mischungen.
 
-1 Streuwürze ist ein festes, mischfähiges, auf Basis von Speisesalz hergestelltes
+## 4. Abschnitt: Gärungsessig und Essigsäure zu Speisezwecken
 
-Erzeugnis.
-2 Ihr können weitere Zutaten, wie Hefe, Gemüse, Pilze und Gewürze, sowie zur
+###### Art. 104 Gärungsessig
 
-Erzielung einer besseren Rieselfähigkeit Zutaten wie Stärke oder Fett, zugegeben
-werden.12
-Art. 103
+<sup>1</sup> Gärungsessig ist Essig, der aus alkoholhaltigen Flüssigkeiten durch Essigsäuregärung hergestellt wird.
 
-Würzmischung
+<sup>2</sup>
 
-Eine Würzmischung besteht aus Streuwürze mit mindestens 10 Massenprozent
-Gewürzen, Küchenkräutern oder deren Mischungen.
+Gärungsessigarten sind:
 
-4. Abschnitt: Gärungsessig und Essigsäure zu Speisezwecken
-Art. 104
+- a. Weinessig: Gärungsessig, der ausschliesslich aus Wein hergestellt wird;
+- b. Obstessig: Gärungsessig, der ausschliesslich aus Obstwein oder aus vergorenem Obstsaftkonzentrat hergestellt wird;
+- c. Alkoholessig oder Essig aus reinem Alkohol: Gärungsessig aus Alkohol, der aus pflanzlichem Material gewonnen wird;
+- d. Molkenessig: Gärungsessig aus Molke;
+- e. Milchserumessig: Gärungsessig aus Milchserum oder Ultrafiltrat (Permeat);
+- f. weitere Arten von Gärungsessig, wie Malz-, Bier- oder Honigessig: Gärungsessig, der aus kohlenhydrathaltigen Lebensmitteln durch alkoholische Gärung und Essigsäuregärung hergestellt wird.
 
-Gärungsessig
+<sup>3</sup>
 
-1 Gärungsessig ist Essig, der aus alkoholhaltigen Flüssigkeiten durch Essigsäuregä-
+Gärungsessigmischungen sind:
 
-rung hergestellt wird.
-2 Gärungsessigarten sind:
+- a. Essigwein: Erzeugnis, das ausschliesslich aus Wein durch teilweise Essigsäuregärung oder durch Mischung von Weinessig und Wein hergestellt wird;
+- b. Zitronenessig: Erzeugnis, bei dessen Herstellung der Gärungsessig teilweise durch Zitronensaft ersetzt wird;
+- c. Mischungen der unter Absatz 2 genannten Essigarten;
+- d. Gärungsessig mit aromatisierenden Zutaten wie Honig, Gewürzen oder deren Extrakten;
+- e. Gärungsessig, dem ein oder mehrere Frucht- oder Beerensäfte zugegeben werden.
 
-a.
+<sup>4</sup> «Aceto Balsamico» ist eine nach einem traditionellen Verfahren hergestellte Essigspezialität auf Basis von vergorenem Traubenmost.
 
-Weinessig: Gärungsessig, der ausschliesslich aus Wein hergestellt wird;
+###### Art. 105 Anforderungen an Gärungsessig
 
-b.
+<sup>1</sup>
 
-Obstessig: Gärungsessig, der ausschliesslich aus Obstwein oder aus vergorenem Obstsaftkonzentrat hergestellt wird;
+Für Gärungsessig gelten folgende Anforderungen:
 
-c.
+- a. Der als Essigsäure berechnete Gesamtsäuregehalt muss mindestens 45 g pro Liter betragen.
+- b. Der Ethylalkoholgehalt darf 0,5 Volumenprozent, bei Weinessig 1 Volumenprozent nicht überschreiten.
+- c. Der Zusatz von Nährstoffen, wie Phosphaten, Sulfaten, Spurenelementen und Glukose (höchstens 0,1 Massenprozent), die für das Wachstum der Bakterien notwendig sind, ist erlaubt.
+- d. Das Entfärben der Gärungsessigarten und des Rotweins, der zur Herstellung von Essig verwendet wird, mit reiner Aktivkohle ist erlaubt.
+- e. Die Verwendung von Tresterauslaugsäften zur Herstellung von Gärungsessig ist verboten.
+- f. Das Mischen von Gärungsessig mit Essigsäure ist verboten.
 
-Alkoholessig oder Essig aus reinem Alkohol: Gärungsessig aus Alkohol, der
-aus pflanzlichem Material gewonnen wird;
+<sup>2</sup>
 
-d.
+Für die einzelnen Gärungsessigarten, ihre Rohstoffe und ihre Zutaten gelten zusätzlich folgende Anforderungen:
 
-Molkenessig: Gärungsessig aus Molke;
+- a. Wein und Obstwein zur Essigherstellung müssen, ausgenommen der Essigstichigkeit und der Trübung, den Anforderungen von Titel 6 Kapitel 3 und 7 der Verordnung des EDI vom 16. Dezember 2016[^21] über Getränke genügen.
+- b. Weinessig muss, bezogen auf den als Essigsäure berechneten Gesamtsäuregehalt, mindestens 14 Massenprozent zuckerfreien Extrakt enthalten. Der Aschegehalt wird in gleicher Weise berechnet und muss mindestens 1,4 Massenprozent betragen.
+- c. Essigwein muss einen als Essigsäure berechneten Gesamtsäuregehalt von 30–45 g pro Liter und einen Alkoholgehalt von 3–6 Volumenprozent aufweisen.
+- d. Molken- und Milchserumessig müssen als Säure hauptsächlich Essigsäure und Milchsäure enthalten. Die Essigsäure muss mengenmässig überwiegen. Der Laktoserestgehalt darf 5 g pro Liter nicht überschreiten.
+- e. Das Aufspriten der Rohstoffe zur Herstellung von Gärungsessigarten ist verboten.
 
-e.
+<sup>3</sup>
 
-Milchserumessig: Gärungsessig aus Milchserum oder Ultrafiltrat (Permeat);
+Für Gärungsessigmischungen gelten folgende Anforderungen:
 
-f.
+- a. Zitronenessig muss zu mindestens einem Drittel seines Volumens aus Zitronensaft bestehen; der Zitronensaft kann ganz oder teilweise durch die entsprechende Menge Zitronensaftkonzentrat ersetzt werden; zum Säureausgleich ist ein Zusatz von reiner Zitronensäure zulässig.
+- b.
+  Soll Gärungsessig mit Speisesalz, aromatisierenden Zusätzen und Fruchtsäften gemischt werden, so müssen diese Zusätze den entsprechenden Anforderungen genügen:
+  - 1. Wird Fruchtsaft zugegeben, so muss dieser bezogen auf das Endprodukt mindestens 5 Massenprozent betragen.
+  - 2. Gewürze oder deren Extrakte müssen geschmacklich deutlich wahrnehmbar sein.
+- c. Die Absätze 1 und 2 gelten sinngemäss.
 
-weitere Arten von Gärungsessig, wie Malz-, Bier- oder Honigessig: Gärungsessig, der aus kohlenhydrathaltigen Lebensmitteln durch alkoholische
-Gärung und Essigsäuregärung hergestellt wird.
+<sup>4</sup>
 
-3 Gärungsessigmischungen sind:
+Für «Aceto Balsamico» gelten folgende Anforderungen:
 
-12
+- a. Er muss einen Säuregehalt von mindestens 6 Gramm pro 100 ml aufweisen.
+- b. Er darf einen Alkoholgehalt von höchstens 1,5 Volumenprozent aufweisen.
+- c. Er muss einen Gehalt an zuckerfreiem Extrakt von mindestens 30 g pro Liter aufweisen.
 
-a.
+###### Art. 106 Kennzeichnung von Gärungsessig
 
-Essigwein: Erzeugnis, das ausschliesslich aus Wein durch teilweise Essigsäuregärung oder durch Mischung von Weinessig und Wein hergestellt wird;
+<sup>1</sup> Alkoholessig und Mischungen von Gärungsessigarten können auch als «Tafelessig» oder als «Speiseessig» bezeichnet werden.
 
-b.
+<sup>2</sup>
 
-Zitronenessig: Erzeugnis, bei dessen Herstellung der Gärungsessig teilweise
-durch Zitronensaft ersetzt wird;
+Zusätzlich zu den Angaben nach Artikel 3 LIV[^22] sind anzugeben:
 
-c.
+- a. der als Essigsäure berechnete Säuregehalt in Massenprozent oder in Gramm pro Liter;
+- b. bei Essigwein: der Alkoholgehalt in Volumenprozent.
 
-Mischungen der unter Absatz 2 genannten Essigarten;
+###### Art. 107 Essigsäure zu Speisezwecken
 
-d.
+Essigsäure zu Speisezwecken ist Essigsäure, die auf chemischem Weg hergestellt und mit Trinkwasser verdünnt worden ist.
 
-Gärungsessig mit aromatisierenden Zutaten wie Honig, Gewürzen oder deren Extrakten;
+###### Art. 108 Anforderungen an Essigsäure zu Speisezwecken
 
-Fassung gemäss Ziff. I der V des EDI vom 28. März 2018, in Kraft seit 1. Mai 2018
-(AS 2018 1247).
+<sup>1</sup> Essigsäure zu Speisezwecken darf einen Säuregehalt von höchstens 14 Massenprozent aufweisen.
 
-33
+<sup>2</sup> Aromatisierende Zusätze sind gestattet.
 
-817.022.17
-e.
+###### Art. 109 Sachbezeichnung von Essigsäure zu Speisezwecken
 
-Lebensmittel und Gebrauchsgegenstände
+Die Sachbezeichnung lautet: «Essigsäure zu Speisezwecken». Bezeichnungen wie «Essig» ohne weitere Angaben oder «Essigessenz» sind nicht zulässig.
 
-Gärungsessig, dem ein oder mehrere Frucht- oder Beerensäfte zugegeben
-werden.
+## 5. Abschnitt: Senf
 
-4 «Aceto Balsamico» ist eine nach einem traditionellen Verfahren hergestellte Es-
+###### Art. 110 Definition
 
-sigspezialität auf Basis von vergorenem Traubenmost.
-Art. 105
+<sup>1</sup> Senf ist eine Mischung von Senfsamen oder Senfkörnern und Essig, Wein oder Wasser.
 
-Anforderungen an Gärungsessig
+<sup>2</sup> Senf können Zutaten, wie Speisesalz, Zuckerarten, Gewürze, Reis- oder Stärkemehl, zugegeben werden.
 
-1 Für Gärungsessig gelten folgende Anforderungen:
-
-a.
-
-Der als Essigsäure berechnete Gesamtsäuregehalt muss mindestens 45 g pro
-Liter betragen.
-
-b.
-
-Der Ethylalkoholgehalt darf 0,5 Volumenprozent, bei Weinessig 1 Volumenprozent nicht überschreiten.
-
-c.
-
-Der Zusatz von Nährstoffen, wie Phosphaten, Sulfaten, Spurenelementen
-und Glukose (höchstens 0,1 Massenprozent), die für das Wachstum der Bakterien notwendig sind, ist erlaubt.
-
-d.
-
-Das Entfärben der Gärungsessigarten und des Rotweins, der zur Herstellung
-von Essig verwendet wird, mit reiner Aktivkohle ist erlaubt.
-
-e.
-
-Die Verwendung von Tresterauslaugsäften zur Herstellung von Gärungsessig ist verboten.
-
-f.
-
-Das Mischen von Gärungsessig mit Essigsäure ist verboten.
-
-2 Für die einzelnen Gärungsessigarten, ihre Rohstoffe und ihre Zutaten gelten zu-
-
-sätzlich folgende Anforderungen:
-
-13
-
-34
-
-a.
-
-Wein und Obstwein zur Essigherstellung müssen, ausgenommen der Essigstichigkeit und der Trübung, den Anforderungen von Titel 6 Kapitel 3
-und 7 der Verordnung des EDI vom 16. Dezember 201613 über Getränke genügen.
-
-b.
-
-Weinessig muss, bezogen auf den als Essigsäure berechneten Gesamtsäuregehalt, mindestens 14 Massenprozent zuckerfreien Extrakt enthalten. Der
-Aschegehalt wird in gleicher Weise berechnet und muss mindestens
-1,4 Massenprozent betragen.
-
-c.
-
-Essigwein muss einen als Essigsäure berechneten Gesamtsäuregehalt von
-30–45 g pro Liter und einen Alkoholgehalt von 3–6 Volumenprozent aufweisen.
-
-d.
-
-Molken- und Milchserumessig müssen als Säure hauptsächlich Essigsäure
-und Milchsäure enthalten. Die Essigsäure muss mengenmässig überwiegen.
-Der Laktoserestgehalt darf 5 g pro Liter nicht überschreiten.
-
-e.
-
-Das Aufspriten der Rohstoffe zur Herstellung von Gärungsessigarten ist verboten.
-
-SR 817.022.12
-
-Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
-
-817.022.17
-
-3 Für Gärungsessigmischungen gelten folgende Anforderungen:
-
-a.
-
-Zitronenessig muss zu mindestens einem Drittel seines Volumens aus Zitronensaft bestehen; der Zitronensaft kann ganz oder teilweise durch die entsprechende Menge Zitronensaftkonzentrat ersetzt werden; zum Säureausgleich ist ein Zusatz von reiner Zitronensäure zulässig.
-
-b.
-
-Soll Gärungsessig mit Speisesalz, aromatisierenden Zusätzen und Fruchtsäften gemischt werden, so müssen diese Zusätze den entsprechenden Anforderungen genügen:
-1. Wird Fruchtsaft zugegeben, so muss dieser bezogen auf das Endprodukt
-mindestens 5 Massenprozent betragen.
-2. Gewürze oder deren Extrakte müssen geschmacklich deutlich wahrnehmbar sein.
-
-c.
-
-Die Absätze 1 und 2 gelten sinngemäss.
-
-4 Für «Aceto Balsamico» gelten folgende Anforderungen:
-
-a.
-
-Er muss einen Säuregehalt von mindestens 6 Gramm pro 100 ml aufweisen.
-
-b.
-
-Er darf einen Alkoholgehalt von höchstens 1,5 Volumenprozent aufweisen.
-
-c.
-
-Er muss einen Gehalt an zuckerfreiem Extrakt von mindestens 30 g pro Liter
-aufweisen.
-
-Art. 106
-
-Kennzeichnung von Gärungsessig
-
-1 Alkoholessig und Mischungen von Gärungsessigarten können auch als «Tafel-
-
-essig» oder als «Speiseessig» bezeichnet werden.
-2 Zusätzlich zu den Angaben nach Artikel 3 LIV14 sind anzugeben:
-
-a.
-
-der als Essigsäure berechnete Säuregehalt in Massenprozent oder in Gramm
-pro Liter;
-
-b.
-
-bei Essigwein: der Alkoholgehalt in Volumenprozent.
-
-Art. 107
-
-Essigsäure zu Speisezwecken
-
-Essigsäure zu Speisezwecken ist Essigsäure, die auf chemischem Weg hergestellt
-und mit Trinkwasser verdünnt worden ist.
-Art. 108
-
-Anforderungen an Essigsäure zu Speisezwecken
-
-1 Essigsäure zu Speisezwecken darf einen Säuregehalt von höchstens 14 Massen-
-
-prozent aufweisen.
-2 Aromatisierende Zusätze sind gestattet.
-
-14
-
-SR 817.022.16
-
-35
-
-817.022.17
-Art. 109
-
-Lebensmittel und Gebrauchsgegenstände
-
-Sachbezeichnung von Essigsäure zu Speisezwecken
-
-Die Sachbezeichnung lautet: «Essigsäure zu Speisezwecken». Bezeichnungen wie
-«Essig» ohne weitere Angaben oder «Essigessenz» sind nicht zulässig.
-
-5. Abschnitt: Senf
-Art. 110
-
-Definition
-
-1 Senf ist eine Mischung von Senfsamen oder Senfkörnern und Essig, Wein oder
-
-Wasser.
-2 Senf können Zutaten, wie Speisesalz, Zuckerarten, Gewürze, Reis- oder Stärke-
-
-mehl, zugegeben werden.
-Art. 111
-
-Anforderungen
+###### Art. 111 Anforderungen
 
 Senf muss die Anforderungen nach Anhang 11 erfüllen.
 
-6. Abschnitt: Mayonnaisen und Sojasauce
-Art. 112
+## 6. Abschnitt: Mayonnaisen und Sojasauce
 
-Mayonnaise und Salatmayonnaise
+###### Art. 112 Mayonnaise und Salatmayonnaise
 
-1 Mayonnaise und Salatmayonnaise sind Zubereitungen aus Speiseöl, Vollei oder
+<sup>1</sup> Mayonnaise und Salatmayonnaise sind Zubereitungen aus Speiseöl, Vollei oder Eigelb von Hühnern und Gärungsessig.
 
-Eigelb von Hühnern und Gärungsessig.
-2 Mayonnaise und Salatmayonnaise können Speisesalz, Gewürze, Senf und andere
+<sup>2</sup> Mayonnaise und Salatmayonnaise können Speisesalz, Gewürze, Senf und andere Zutaten, wie Zuckerarten oder Zitronensaft, zugegeben werden.
 
-Zutaten, wie Zuckerarten oder Zitronensaft, zugegeben werden.
-Art. 113
-
-Anforderungen an Mayonnaise und Salatmayonnaise
+###### Art. 113 Anforderungen an Mayonnaise und Salatmayonnaise
 
 Der Anteil an Speiseöl muss betragen:
-a.
 
-in Mayonnaise:
+- a. in Mayonnaise: mindestens 70 Massenprozent;
+- b. in Salatmayonnaise: mindestens 50 Massenprozent.
 
-b.
+###### Art. 114 Sojasauce
 
-in Salatmayonnaise: mindestens 50 Massenprozent.
+<sup>1</sup> Sojasauce ist eine würzähnliche Sauce, die durch enzymatischen und teilweise säurehydrolytischen Abbau überwiegend von Sojabohnen und entfettetem Sojamehl hergestellt wird.
 
-Art. 114
+<sup>2</sup> Zur Geschmacksbeeinflussung kann sie Zutaten wie Speisesalz oder Zuckerarten enthalten.
 
-mindestens 70 Massenprozent;
-
-Sojasauce
-
-1 Sojasauce ist eine würzähnliche Sauce, die durch enzymatischen und teilweise
-
-säurehydrolytischen Abbau überwiegend von Sojabohnen und entfettetem Sojamehl
-hergestellt wird.
-2 Zur Geschmacksbeeinflussung kann sie Zutaten wie Speisesalz oder Zuckerarten
-
-enthalten.
-Art. 115
-
-Anforderungen an Sojasauce
+###### Art. 115 AnforderungenanSojasauce
 
 Sojasauce muss die Anforderungen nach Anhang 11 erfüllen.
 
-36
+## 7. Abschnitt: Hefe und Nährhefe
 
-Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
+###### Art. 116 Hefe
 
-817.022.17
+<sup>1</sup> Backhefe ist obergärige Kulturhefe (*Saccharomyces cerevisiae*und deren Hybriden), die zur Teiglockerung verwendet wird.
 
-7. Abschnitt: Hefe und Nährhefe
-Art. 116
+<sup>2</sup> Presshefe ist von Wasser teilweise befreite Backhefe.
 
-Hefe
+<sup>3</sup> Trockenbackhefe ist schonend getrocknete Backhefe, die vor der Verwendung rehydratisiert werden muss.
 
-1 Backhefe ist obergärige Kulturhefe (Saccharomyces cerevisiae und deren Hybri-
+<sup>4</sup> Instanttrockenhefe ist schonend getrocknete Backhefe, die bei der Teigbereitung in trockener Form dem Mehl direkt zugemischt werden kann.
 
-den), die zur Teiglockerung verwendet wird.
-2 Presshefe ist von Wasser teilweise befreite Backhefe.
-3 Trockenbackhefe
+<sup>5</sup> Flüssighefe ist Backhefe mit einem hohen Wassergehalt.
 
-ist schonend getrocknete Backhefe, die vor der Verwendung
-rehydratisiert werden muss.
+###### Art. 117 Anforderungen an Hefe
 
-4 Instanttrockenhefe ist schonend getrocknete Backhefe, die bei der Teigbereitung in
+<sup>1</sup> Presshefe darf höchstens 1 Massenprozent Stärke aus der Verwendung als Filterhilfsmittel und 0,3 Massenprozent Speiseöl aus der Verwendung als Pfundieröl enthalten. Der Wassergehalt darf 75 Massenprozent nicht übersteigen.
 
-trockener Form dem Mehl direkt zugemischt werden kann.
-5 Flüssighefe ist Backhefe mit einem hohen Wassergehalt.
+<sup>2</sup> Sie muss eine homogene, feuchte, teigartige oder bröcklige Masse von graugelblicher Farbe bilden, darf sich nicht klebrig oder schmierig anfühlen und muss einen schwach säuerlichen, an Gärungsprodukte erinnernden Geruch besitzen.
 
-Art. 117
+<sup>3</sup> Die Trockenmasse von Trockenbackhefe muss mindestens 90, die Trockenmasse von Instanttrockenhefe mindestens 93 Massenprozent betragen.
 
-Anforderungen an Hefe
+<sup>4</sup> Der Wassergehalt von Flüssighefe darf 80 Massenprozent nicht überschreiten.
 
-1 Presshefe darf höchstens 1 Massenprozent Stärke aus der Verwendung als Filter-
+<sup>5</sup> Hefeextrakt, der als solcher an Konsumentinnen und Konsumenten abgegeben wird, darf nicht mehr als 25 Massenprozent Wasser und nicht mehr als 15 Massenprozent Speisesalz enthalten. Der Gehalt an Aminosäure-Stickstoff muss mindestens 3 Massenprozent betragen.
 
-hilfsmittel und 0,3 Massenprozent Speiseöl aus der Verwendung als Pfundieröl
-enthalten. Der Wassergehalt darf 75 Massenprozent nicht übersteigen.
-2 Sie muss eine homogene, feuchte, teigartige oder bröcklige Masse von graugelb-
+###### Art. 118 Nährhefe
 
-licher Farbe bilden, darf sich nicht klebrig oder schmierig anfühlen und muss einen
-schwach säuerlichen, an Gärungsprodukte erinnernden Geruch besitzen.
-3 Die Trockenmasse von Trockenbackhefe muss mindestens 90, die Trockenmasse
+Nährhefe ist ein Erzeugnis aus den Hefen *Saccharomyces cerevisiae* und *Candida utilis*, die für die menschliche Ernährung geeignet sind. Sie wird mit oder ohne Aufbereitung, wie Entbitterung, Inaktivierung, Zellwandaufschluss, abgegeben.
 
-von Instanttrockenhefe mindestens 93 Massenprozent betragen.
-4 Der Wassergehalt von Flüssighefe darf 80 Massenprozent nicht überschreiten.
-5 Hefeextrakt,
+###### Art. 119 Kennzeichnung von Nährhefe
 
-der als solcher an Konsumentinnen und Konsumenten abgegeben
-wird, darf nicht mehr als 25 Massenprozent Wasser und nicht mehr als 15 Massenprozent Speisesalz enthalten. Der Gehalt an Aminosäure-Stickstoff muss mindestens
-3 Massenprozent betragen.
-Art. 118
+Auf den Packungen und Etiketten sind die Hefeart und die Behandlungsart anzugeben. Gibt es keine übliche Bezeichnung für die Hefeart oder ist sie nicht eindeutig, so muss die lateinische Bezeichnung angegeben werden.
 
-Nährhefe
+## 8. Abschnitt: Tofu, Tempeh und andere Produkte aus Pflanzenproteinen
 
-Nährhefe ist ein Erzeugnis aus den Hefen Saccharomyces cerevisiae und Candida
-utilis, die für die menschliche Ernährung geeignet sind. Sie wird mit oder ohne
-Aufbereitung, wie Entbitterung, Inaktivierung, Zellwandaufschluss, abgegeben.
-Art. 119
+###### Art. 120 Tofu und Tempeh
 
-Kennzeichnung von Nährhefe
+<sup>1</sup> Tofu ist ein Erzeugnis, das aus Sojabohnen und Wasser unter Zusatz eines Koagulierungsmittels mit oder ohne Abscheidung von Flüssigkeit hergestellt wird.
 
-Auf den Packungen und Etiketten sind die Hefeart und die Behandlungsart anzugeben. Gibt es keine übliche Bezeichnung für die Hefeart oder ist sie nicht eindeutig,
-so muss die lateinische Bezeichnung angegeben werden.
+<sup>2</sup> Zur Koagulierung dürfen die Mittel nach Anhang 12 verwendet werden.
 
-37
+<sup>3</sup> Tempeh ist ein Erzeugnis aus Sojabohnen, das mit geeigneten Kulturen, wie Rhizopus oligosporus, fermentiert wird. Es kann auch aus Getreide hergestellt werden.
 
-817.022.17
+###### Art. 121 Andere Produkte aus Pflanzenproteinen
 
-Lebensmittel und Gebrauchsgegenstände
+Andere Produkte aus Pflanzenproteinen sind Erzeugnisse, die aus Getreideproteinen oder Proteinen aus Hülsenfrüchten und aus weiteren rein pflanzlichen Zutaten hergestellt werden und die nicht Produkte nach Artikel 120 sind.
 
-8. Abschnitt:
-Tofu, Tempeh und andere Produkte aus Pflanzenproteinen
-Art. 120
+###### Art. 122 Sachbezeichnung von anderen Produkten aus Pflanzenproteinen
 
-Tofu und Tempeh
+Die Sachbezeichnung richtet sich nach Artikel 6 LIV[^23].
 
-1 Tofu ist ein Erzeugnis, das aus Sojabohnen und Wasser unter Zusatz eines Koagu-
+# 11. Kapitel: Nachführen der Anhänge
 
-lierungsmittels mit oder ohne Abscheidung von Flüssigkeit hergestellt wird.
-2 Zur Koagulierung dürfen die Mittel nach Anhang 12 verwendet werden.
-3 Tempeh ist ein Erzeugnis aus Sojabohnen, das mit geeigneten Kulturen, wie Rhi-
+###### Art. 123
 
-zopus oligosporus, fermentiert wird. Es kann auch aus Getreide hergestellt werden.
-Art. 121
+<sup>1</sup> Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen passt die Anhänge dem Stand von Wissenschaft und Technik sowie dem Recht der wichtigsten Handelspartner der Schweiz an.
 
-Andere Produkte aus Pflanzenproteinen
+<sup>2</sup> Es kann Übergangsbestimmungen festlegen.
 
-Andere Produkte aus Pflanzenproteinen sind Erzeugnisse, die aus Getreideproteinen
-oder Proteinen aus Hülsenfrüchten und aus weiteren rein pflanzlichen Zutaten hergestellt werden und die nicht Produkte nach Artikel 120 sind.
-Art. 122
+# 12. Kapitel: Schlussbestimmungen
 
-Sachbezeichnung von anderen Produkten aus Pflanzenproteinen
-
-Die Sachbezeichnung richtet sich nach Artikel 6 LIV15.
-
-11. Kapitel: Nachführen der Anhänge
-Art. 123
-1 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen passt die Anhänge
-
-dem Stand von Wissenschaft und Technik sowie dem Recht der wichtigsten Handelspartner der Schweiz an.
-2 Es kann Übergangsbestimmungen festlegen.
-
-12. Kapitel: Schlussbestimmungen
-Art. 124
-
-Aufhebung anderer Erlasse
+###### Art. 124 Aufhebung anderer Erlasse
 
 Die folgenden Erlasse werden aufgehoben:
 
-15
-16
-17
+- 1. die Verordnung des EDI vom 23. November 2005[^24] über Zuckerarten, süsse Lebensmittel und Kakaoerzeugnisse;
+- 2. die Verordnung des EDI vom 23. November 2005[^25] über Suppen, Gewürze und Essig;
+- 3. die Verordnung des EDI vom 23. November 2005[^26] über Speiseöl, Speisefett und daraus hergestellte Erzeugnisse;
+- 4. die Verordnung des EDI vom 23. November 2005[^27] über Speisepilze und Hefe;
+- 5. die Verordnung des EDI vom 23. November 2005[^28] über Obst, Gemüse, Konfitüre und konfitüreähnliche Produkte;
+- 6. die Verordnung des EDI vom 23. November 2005[^29] über Getreide, Hülsenfrüchte, Pflanzenproteine und deren Erzeugnisse.
 
-38
+###### Art. 124a[^30] Übergangsbestimmung zur Änderung vom 27. Mai 2020
 
-1.
+Lebensmittel, die der Änderung vom 27. Mai 2020 nicht entsprechen, dürfen noch bis zum 30. Juni 2021 nach bisherigem Recht eingeführt, hergestellt und gekennzeichnet und noch bis zum Abbau der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
 
-die Verordnung des EDI vom 23. November 200516 über Zuckerarten, süsse
-Lebensmittel und Kakaoerzeugnisse;
-
-2.
-
-die Verordnung des EDI vom 23. November 200517 über Suppen, Gewürze
-und Essig;
-
-SR 817.022.16
-[AS 2005 5909, 2006 4913, 2009 1977 2565, 2010 885]
-[AS 2005 5941, 2006 4917, 2009 1995]
-
-Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
-
-817.022.17
-
-3.
-
-die Verordnung des EDI vom 23. November 200518 über Speiseöl, Speisefett und daraus hergestellte Erzeugnisse;
-
-4.
-
-die Verordnung des EDI vom 23. November 200519 über Speisepilze und
-Hefe;
-
-5.
-
-die Verordnung des EDI vom 23. November 200520 über Obst, Gemüse,
-Konfitüre und konfitüreähnliche Produkte;
-
-6.
-
-die Verordnung des EDI vom 23. November 200521 über Getreide, Hülsenfrüchte, Pflanzenproteine und deren Erzeugnisse.
-
-Art. 125
-
-Inkrafttreten
+###### Art. 125 Inkrafttreten
 
 Diese Verordnung tritt am 1. Mai 2017 in Kraft.
 
-18
-19
-20
-21
+Anhang 1
 
-[AS 2005 6009, 2006 4941, 2008 993, 2009 1023, 2013 4943, 2015 1053 3403]
-[AS 2005 6017, 2008 995]
-[AS 2005 6033, 2006 4945, 2008 1007, 2010 4631, 2012 5427]
-[AS 2005 6087, 2006 4965, 2010 4639, 2013 4975]
-
-39
-
-817.022.17
-
-Lebensmittel und Gebrauchsgegenstände
-
-Anhang 122
 (Art. 3)
 
-Liste der Pflanzen, Pflanzenteile und daraus hergestellter Zubereitungen, deren Verwendung in Lebensmitteln
-nicht zulässig ist
-Wissenschaftliche, botanische Bezeichnung
+# Liste der Pflanzen, Pflanzenteile und daraus hergestellter Zubereitungen, deren Verwendung in Lebensmitteln nicht zulässig ist
+
+| Wissenschaftliche, botanische Bezeichnung | Deutsche Bezeichnung | Pflanzenteile | Bemerkungen |
+|---|---|---|---|
+| Aconitum napellus L. | Eisenhut, blauer | Alle Pflanzenteile |  |
+| Acorus calamus L. | Kalmus | Wurzelstock | Tetraploide Form |
+| Adonis vernalis L. | Adonisröschen | Kraut |  |
+| Alkanna tuberculata (FORSSK.) MEIKLE | Färberkraut | Wurzel |  |
+| Aloe barbadensis MILL. | Aloe vera | Blattsaft (Exsudat) | Ausgenommen Gel aus Blattparenchym |
+| Aloe ferox MILL. | Kap-Aloe | Blattsaft (Exsudat) | Ausgenommen Gel aus Blattparenchym |
+| Anemone spp. | Windröschen-Arten | Alle Pflanzenteile |  |
+| Aquilegia vulgaris L. | Akelei, gemeine | Alle Pflanzenteile |  |
+| Arctostaphylos uva-ursi (L.) SPRENGEL | Bärentraube | Blatt |  |
+| Areca catechu L. | Betel | Frucht |  |
+| Argyreia nervosa (BURM. f.) BOJ. | Holzrose, hawaiianische | Samen |  |
+| Aristolochia spp. | Aristolochia-Arten | Alle Pflanzenteile |  |
+| Arnica montana L. | Arnika | Blüte |  |
+| Artemisia cina O.C. BERG | Wurmsamen | Blüte, Samen |  |
+| Arum spp. | Aronstab-Arten | Alle Pflanzenteile |  |
+| Asarum europaeum L. | Haselwurz | Alle Pflanzenteile |  |
+| Aspidosperma quebrachoblanco SCHLECHT. | Quebrachobaum | Rinde, Holz |  |
+| Atropa belladonna L. | Tollkirsche | Alle Pflanzenteile |  |
+| Azadirachta indica A.Juss. | Niembaum | Blätter, Samen |  |
+| Banisteriopsis caapi (SPRUCE ex GRISEB.) MORTON | Banisteriopsis caapi | Rinde, Holz |  |
+| Brugmansia spp. | Engelstrompete-Arten | Alle Pflanzenteile |  |
+| Bryonia spp. | Zaunrübe | Alle Pflanzenteile |  |
+| Buxus sempervirens L. | Buchsbaum, immergrüner | Alle Pflanzenteile |  |
+| Cassia senna L. | Senna | Blatt, Frucht |  |
+| Catharanthus roseus (L.) G. DON | Madagaskar-Immergrün | Alle Pflanzenteile |  |
+| Caulophyllum thalictroides (L.) MICHX. | Hahnenfuss, blau | Alle Pflanzenteile |  |
+| Cephaelis ipecacuanha (BROT.) A. RICH. | Brechwurzel | Wurzel |  |
+| Chelidonium majus L. | Schöllkraut | Kraut |  |
+| Chenopodium ambrosioides L. var. Anthelminticum A. GRAY | Epazote | Alle Pflanzenteile |  |
+| Chondodendron tomentosum RUIZ et PAV. | Knorpelbaum, behaarter | Alle Pflanzenteile |  |
+| Cicuta virosa L. | Wasserschierling | Alle Pflanzenteile |  |
+| Cimicifuga racemosa (L.) NUTT. | Traubensilberkerze | Wurzelstock |  |
+| Citrullus colocynthis (L.) SCHRAD. | Koloquinte | Alle Pflanzenteile |  |
+| Colchicum autumnale L. | Herbstzeitlose | Alle Pflanzenteile |  |
+| Colutea arborescens L. | Blasenstrauch, gelber | Alle Pflanzenteile |  |
+| Conium spp. | Schierling | Alle Pflanzenteile |  |
+| Convallaria majalis L. | Maiglöckchen | Alle Pflanzenteile |  |
+| Convolvulus scammonia L. | Skammonium | Alle Pflanzenteile |  |
+| Croton spp. | Kroton-Arten | Alle Pflanzenteile |  |
+| Cyclamen spp. | Alpenveilchen-Arten | Wurzelknolle |  |
+| Cynoglossum officinale L. | Hundszunge | Kraut |  |
+| Cytisus scoparius (L.) LINK | Besenginster | Alle Pflanzenteile |  |
+| Daphne spp. | Seidelbast-Arten | Alle Pflanzenteile |  |
+| Datura spp. | Stechapfel | Alle Pflanzenteile |  |
+| Delphinium elatum L. | Rittersporn, hoher | Alle Pflanzenteile |  |
+| Delphinium staphisagria L. | Stephanskraut | Alle Pflanzenteile |  |
+| Digitalis spp. | Fingerhut-Arten | Alle Pflanzenteile |  |
+| Dryopteris filix-mas (L.) SCHOTT | Wurmfarn | Alle Pflanzenteile |  |
+| Ecballium elaterium (L.) A. RICH | Spritzgurke | Alle Pflanzenteile |  |
+| Echinopsis peruviana (BRITTON et ROSE) H.FRIEDRICH et G.D.ROWLEY | Stangenkaktus, peruanischer | Alle Pflanzenteile |  |
+| Ephedra spp. | Meerträubel, Ephedra | Alle Pflanzenteile |  |
+| Erysimum cheiri (L.) CRANTZ | Goldlack | Alle Pflanzenteile |  |
+| Euphorbia spp. | Euphorbia-Arten | Alle Pflanzenteile |  |
+| Galanthus spp. | Schneeglöckchen | Alle Pflanzenteile |  |
+| Galega officinalis L | Geissraute | Alle Pflanzenteile |  |
+| Gelsemium sempervirens (L.) JAUME ST.-HIL. | Gelsemium | Wurzelstock |  |
+| Genista tinctoria L. | Färberginster | Blüte |  |
+| Gloriosa superba L. und Gloriosa rothschildiana O’BRIEN. und Gloriosa simplex L. | Hakenlilie | Alle Pflanzenteile |  |
+| Gratiola officinalis L. | Gottesgnadenkraut | Alle Pflanzenteile |  |
+| Griffonia simplicifolia Baill. | Griffonia | Samen |  |
+| Gymnema silvestre (WILLD.) R. BR. | Gymnema | Blatt |  |
+| Helleborus spp. | Nieswurz-Arten | Alle Pflanzenteile |  |
+| Heracleum mantegazzianum Sommier et Levier | Riesen-Bärenklau | Alle Pflanzenteile |  |
+| Hoodia goordonii (MASS.) SWEET | Hoodia | Alle Pflanzenteile |  |
+| Hyoscyamus spp. | Bilsenkraut-Arten | Alle Pflanzenteile |  |
+| Hypericum perforatum L. | Johanniskraut | Kraut, Blüte | Nur als Aroma in alkoholischen Getränken |
+| Ilex aquifolium L. | Stechpalme | Frucht, Blatt |  |
+| Ipomoea purga (WENDER.) HAYNE | Jalape, echte | Alle Pflanzenteile |  |
+| Ipomoea violacea L. | Prunkwinde, himmelblaue | Samen |  |
+| Juniperus sabina L. | Sadebaum | Alle Pflanzenteile |  |
+| Laburnum anagyroides MEDICUS | Goldregen, gemeiner | Alle Pflanzenteile |  |
+| Lactuca virosa L. | Giftlattich | Alle Pflanzenteile |  |
+| Ledum palustre L. | Porst | Kraut |  |
+| Leucojum vernum L. | Märzenbecher | Alle Pflanzenteile |  |
+| Ligustrum vulgare L. | Liguster | Alle Pflanzenteile |  |
+| Lobelia spp. | Lobelie-Arten | Alle Pflanzenteile |  |
+| Lycopodium clavatum L. | Bärlapp | Kraut |  |
+| Lycopus europaeus L. und Lycopus virginicus L. | Wolfstrapp | Kraut |  |
+| Mandragora officinarum L. | Alraune | Wurzel |  |
+| Mitragyna speciosa Korth. | Kratombaum | Blatt |  |
+| Mucuna pruriens (L.) DC. | Juckbohne | Alle Pflanzenteile |  |
+| Narcissus spp. | Osterglocke, Narzisse | Alle Pflanzenteile |  |
+| Nerium oleander L. | Oleander | Alle Pflanzenteile |  |
+| Papaver somniferum L. | Schlafmohn | Alle Pflanzenteile | Ausgenommen Samen |
+| Pausinystalia yohimbe (K.SCHUM.) PIERRE ex BEILLE | Yohimbe | Alle Pflanzenteile |  |
+| Peganum harmala L. | Steppenraute | Alle Pflanzenteile |  |
+| Petasites spp. | Pestwurz-Arten | Alle Pflanzenteile |  |
+| Physostigma venenosum BALFOUR | Calabarbohne | Samen |  |
+| Phytolacca americana L. | Kermesbeere, amerikanische | Frucht |  |
+| Pilocarpus jaborandi HOLMES | Jaborandi | Blatt |  |
+| Piper methysticum G. FORST. | Kava-Kava | Wurzelstock |  |
+| Podophyllum peltatum L. | Maiapfel | Wurzel, Harz |  |
+| Polygonatum multiflorum (L.) ALL. | Weisswurz, vielblütiger, Salomonssiegel | Alle Pflanzenteile |  |
+| Psychotria viridis RUIZ et PAV. | Psychotria viridis | Alle Pflanzenteile |  |
+| Pteridium aquilinum (L.) KUHN | Adlerfarn, gemeiner | Alle Pflanzenteile |  |
+| Pulsatilla pratensis (L.) MILL. | Küchenschelle, nickende | Alle Pflanzenteile |  |
+| Pulsatilla vulgaris MILL. | Küchenschelle, gemeine | Alle Pflanzenteile |  |
+| Rauvolfia serpentina (L.) BENTH. ex KURZ | Schlangenwurzel | Wurzel |  |
+| Rhamnus catharticus L. | Kreuzdorn, echter | Frucht, Rinde |  |
+| Rhamnus frangula L. | Faulbaum | Frucht, Rinde |  |
+| Rhamnus purshiana DC. | Cascararinde | Rinde |  |
+| Rheum officinale BAILLON und Rheum palmatum L. | Rhabarber | Wurzel | Nur als Aroma in alkoholischen Getränken |
+| Rhus toxicodendron L. | Giftsumach | Alle Pflanzenteile |  |
+| Ricinus communis L. | Rizinus | Samen |  |
+| Rubia tinctorum L. | Krapp | Wurzel |  |
+| Sassafras spp. | Sassafras | Alle Pflanzenteile |  |
+| Schoenocaulon officinale (SCHLECHTEND. et CHAM.) A. GRAY | Sabadill | Samen |  |
+| Scopolia spp. | Tollkraut-Arten | Alle Pflanzenteile |  |
+| Senecio spp. | Kreuzkraut-Arten | Alle Pflanzenteile |  |
+| Sida cordifolia L. | Sandmalve | Alle Pflanzenteile |  |
+| Solanum dulcamara L. | Nachtschatten, bittersüsser | Stängel |  |
+| Solanum nigrum L. emend. MILL. | Nachtschatten, schwarzer | Alle Pflanzenteile |  |
+| Spartium junceum L. | Binsenginster, Pfriemenginster | Alle Pflanzenteile |  |
+| Strophantus spp. | Strophantus-Arten | Alle Pflanzenteile |  |
+| Strychnos ignatii BERG. | Ignatiusbohne | Samen |  |
+| Strychnos nux vomica L. | Brechnuss | Samen |  |
+| Tabernanthe iboga BAILL. | Iboga | Wurzel |  |
+| Tamus communis L. | Schmerwurz | Alle Pflanzenteile |  |
+| Tanacetum vulgare L. | Rainfarn | Blüte, Kraut |  |
+| Taxus spp. | Eibe | Alle Pflanzenteile | Ausgenommen Samenmantel |
+| Teucrium chamaedrys L. | Edelgamander | Alle Pflanzenteile |  |
+| Thevetia peruviana (PERS.) K. SCHUM. | Schellenbaum | Alle Pflanzenteile |  |
+| Thuja spp. | Thuja-Arten | Alle Pflanzenteile |  |
+| Urginea maritima (L.) BAKER | Meerzwiebel | Zwiebel |  |
+| Veratrum album L. | Germer, weisser | Wurzelstock |  |
+| Viburnum lantana L. | Schneeball, wolliger | Alle Pflanzenteile |  |
+| Viburnum opulus L. | Schneeball, gemeiner | Alle Pflanzenteile |  |
+| Vinca minor L. | Immergrün, kleines | Kraut |  |
+| Viscum album L. | Mistel | Frucht, Kraut |  |
+| Voacanga africana STAPF. und Voacanga thuarsii Roem-Schu | Voacanga | Alle Pflanzenteile |  |
+| Wisteria spp. | Blauregen-Arten | Alle Pflanzenteile |  |
+| Xysmalobium undulatum (L.) R. BR. | Uzara | Wurzel |  |
+
+Anhang 2
 
-Deutsche Bezeichnung
-
-Pflanzenteile
-
-Aconitum napellus L.
-Acorus calamus L.
-Adonis vernalis L.
-Alkanna tuberculata (FORSSK.) MEIKLE
-Aloe barbadensis MILL.
-Aloe ferox MILL.
-Anemone spp.
-Aquilegia vulgaris L.
-Arctostaphylos uva-ursi (L.) SPRENGEL
-Areca catechu L.
-Argyreia nervosa (BURM. f.) BOJ.
-Aristolochia spp.
-Arnica montana L.
-Artemisia cina O.C. BERG
-Arum spp.
-Asarum europaeum L.
-Aspidosperma quebrachoblanco SCHLECHT.
-Atropa belladonna L.
-Azadirachta indica A.Juss.
-Banisteriopsis caapi (SPRUCE ex GRISEB.)
-MORTON
-Brugmansia spp.
-Bryonia spp.
-Buxus sempervirens L.
-
-Eisenhut, blauer
-Kalmus
-Adonisröschen
-Färberkraut
-Aloe vera
-Kap-Aloe
-Windröschen-Arten
-Akelei, gemeine
-Bärentraube
-Betel
-Holzrose, hawaiianische
-Aristolochia-Arten
-Arnika
-Wurmsamen
-Aronstab-Arten
-Haselwurz
-Quebrachobaum
-Tollkirsche
-Niembaum
-Banisteriopsis caapi
-
-Alle Pflanzenteile
-Wurzelstock
-Kraut
-Wurzel
-Blattsaft (Exsudat)
-Blattsaft (Exsudat)
-Alle Pflanzenteile
-Alle Pflanzenteile
-Blatt
-Frucht
-Samen
-Alle Pflanzenteile
-Blüte
-Blüte, Samen
-Alle Pflanzenteile
-Alle Pflanzenteile
-Rinde, Holz
-Alle Pflanzenteile
-Blätter, Samen
-Rinde, Holz
-
-Engelstrompete-Arten
-Zaunrübe
-Buchsbaum, immergrüner
-
-Alle Pflanzenteile
-Alle Pflanzenteile
-Alle Pflanzenteile
-
-22
-
-40
-
-Bereinigt gemäss Ziff. II der V des EDI vom 28. März 2018, in Kraft seit 1. Mai 2018 (AS 2018 1247).
-
-Bemerkungen
-
-Tetraploide Form
-Ausgenommen Gel aus Blattparenchym
-Ausgenommen Gel aus Blattparenchym
-
-817.022.17
-
-Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
-
-Wissenschaftliche, botanische Bezeichnung
-
-Deutsche Bezeichnung
-
-Pflanzenteile
-
-Cassia senna L.
-Catharanthus roseus (L.) G. DON
-Caulophyllum thalictroides (L.) MICHX.
-Cephaelis ipecacuanha (BROT.) A. RICH.
-Chelidonium majus L.
-Cheiranthus cheiri L.
-Chenopodium ambrosioides L. var. Anthelminticum A. GRAY
-Chondodendron tomentosum RUIZ et PAV.
-Cicuta virosa L.
-Cimicifuga racemosa (L.) NUTT.
-Citrullus colocynthis (L.) SCHRAD.
-Colchicum autumnale L.
-Colutea arborescens L.
-Conium spp.
-Convallaria majalis L.
-Convolvulus scammonia L.
-Croton spp.
-Cyclamen spp.
-Cynoglossum officinale L.
-Cytisus scoparius (L.) LINK
-Daphne spp.
-Datura spp.
-Delphinium elatum L.
-Delphinium staphisagria L.
-Digitalis spp.
-Dryopteris filix-mas (L.) SCHOTT
-Ecballium elaterium (L.) A. RICH
-Echinopsis peruviana (BRITTON et ROSE)
-H.FRIEDRICH et G.D.ROWLEY
-Ephedra spp.
-Erysimum cheiri (L.) CRANTH
-Euphorbia spp.
-Galanthus spp
-Galega officinalis L
-
-Senna
-Madagaskar-Immergrün
-Hahnenfuss, blau
-Brechwurzel
-Schöllkraut
-Goldlack
-Epazote
-
-Blatt, Frucht
-Alle Pflanzenteile
-Alle Pflanzenteile
-Wurzel
-Kraut
-Alle Pflanzenteile
-Alle Pflanzenteile
-
-Knorpelbaum, behaarter
-Wasserschierling
-Traubensilberkerze
-Koloquinte
-Herbstzeitlose
-Blasenstrauch, gelber
-Schierling
-Maiglöckchen
-Skammonium
-Kroton-Arten
-Alpenveilchen-Arten
-Hundszunge
-Besenginster
-Seidelbast-Arten
-Stechapfel
-Rittersporn, hoher
-Stephanskraut
-Fingerhut-Arten
-Wurmfarn
-Spritzgurke
-Stangenkaktus, peruanischer
-
-Alle Pflanzenteile
-Alle Pflanzenteile
-Wurzelstock
-Alle Pflanzenteile
-Alle Pflanzenteile
-Alle Pflanzenteile
-Alle Pflanzenteile
-Alle Pflanzenteile
-Alle Pflanzenteile
-Alle Pflanzenteile
-Wurzelknolle
-Kraut
-Alle Pflanzenteile
-Alle Pflanzenteile
-Alle Pflanzenteile
-Alle Pflanzenteile
-Alle Pflanzenteile
-Alle Pflanzenteile
-Alle Pflanzenteile
-Alle Pflanzenteile
-Alle Pflanzenteile
-
-Meerträubel, Ephedra
-Goldlack
-Euphorbia-Arten
-Schneeglöckchen
-Geissraute
-
-Alle Pflanzenteile
-Alle Pflanzenteile
-Alle Pflanzenteile
-Alle Pflanzenteile
-Alle Pflanzenteile
-
-41
-
-Bemerkungen
-
-817.022.17
-
-Lebensmittel und Gebrauchsgegenstände
-
-Wissenschaftliche, botanische Bezeichnung
-
-Deutsche Bezeichnung
-
-Pflanzenteile
-
-Gelsemium sempervirens (L.) JAUME ST:-HIL.
-Genista tinctoria L.
-Gloriosa superba L. und Gloriosa rothschildiana
-O’BRIEN. und Gloriosa simplex L.
-Gratiola officinalis L.
-Griffonia simplicifolia Baill.
-Gymnema silvestre (WILLD.) R. BR.
-Helleborus spp.
-Heracleum mantegazzianum Sommier et Levier
-Hoodia goordonii (MASS.) SWEET
-Hyoscyamus spp.
-Hypericum perforatum L.
-Ilex aquifolium L.
-Ipomoea purga (WENDER.) HAYNE
-Ipomoea violacea L.
-Juniperus sabina L.
-Laburnum anagyroides MEDICUS
-Lactuca virosa L.
-Ledum palustre L.
-Leucojum vernum L.
-Ligustrum vulgare L.
-Lobelia spp.
-Lycopodium clavatum L.
-Lycopus europaeus L. und Lycopus virginicus L.
-Mandragora officinarum L.
-Mitragyna speciosa Korth.
-Mucuna pruriens (L.) DC.
-Narcissus spp.
-Nerium oleander L.
-Papaver somniferum L.
-Pausinystalia yohimbe (K.SCHUM.) PIERRE ex
-BEILLE
-Peganum harmala L.
-Petasites spp.
-
-Gelsemium
-Färberginster
-Hakenlilie
-
-Wurzelstock
-Blüte
-Alle Pflanzenteile
-
-Gottesgnadenkraut
-Griffonia
-Gymnema
-Nieswurz-Arten
-Riesen-Bärenklau
-Hoodia
-Bilsenkraut-Arten
-Johanniskraut
-Stechpalme
-Jalape, echte
-Prunkwinde, himmelblaue
-Sadebaum
-Goldregen, gemeiner
-Giftlattich
-Porst
-Märzenbecher
-Liguster
-Lobelie-Arten
-Bärlapp
-Wolfstrapp
-Alraune
-Kratombaum
-Juckbohne
-Osterglocke, Narzisse
-Oleander
-Schlafmohn
-Yohimbe
-
-Alle Pflanzenteile
-Samen
-Blatt
-Alle Pflanzenteile
-Alle Pflanzenteile
-Alle Pflanzenteile
-Alle Pflanzenteile
-Kraut, Blüte
-Frucht, Blatt
-Alle Pflanzenteile
-Samen
-Alle Pflanzenteile
-Alle Pflanzenteile
-Alle Pflanzenteile
-Kraut
-Alle Pflanzenteile
-Alle Pflanzenteile
-Alle Pflanzenteile
-Kraut
-Kraut
-Wurzel
-Blatt
-Alle Pflanzenteile
-Alle Pflanzenteile
-Alle Pflanzenteile
-Alle Pflanzenteile
-Alle Pflanzenteile
-
-Steppenraute
-Pestwurz-Arten
-
-Alle Pflanzenteile
-Alle Pflanzenteile
-
-42
-
-Bemerkungen
-
-Nur als Aroma in alkoholischen Getränken
-
-Ausgenommen Samen
-
-817.022.17
-
-Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
-
-Wissenschaftliche, botanische Bezeichnung
-
-Deutsche Bezeichnung
-
-Pflanzenteile
-
-Physostigma venenosum BALFOUR
-Phytolacca americana L.
-Pilocarpus jaborandi HOLMES
-Piper methysticum G. FORST.
-Podophyllum peltatum L.
-Polygonatum multiflorum (L.) ALL.
-
-Calabarbohne
-Kermesbeere, amerikanische
-Jaborandi
-Kava-Kava
-Maiapfel
-Weisswurz, vielblütiger, Salomonssiegel
-Psychotria viridis
-Adlerfarn, gemeiner
-Küchenschelle, nickende
-Küchenschelle, gemeine
-Schlangenwurzel
-Kreuzdorn, echter
-Faulbaum
-Cascararinde
-Rhabarber
-
-Samen
-Frucht
-Blatt
-Wurzelstock
-Wurzel, Harz
-Alle Pflanzenteile
-Alle Pflanzenteile
-Alle Pflanzenteile
-Alle Pflanzenteile
-Alle Pflanzenteile
-Wurzel
-Frucht, Rinde
-Frucht, Rinde
-Rinde
-Wurzel
-
-Giftsumach
-Rizinus
-Krapp
-Sassafras
-Sabadill
-
-Alle Pflanzenteile
-Samen
-Wurzel
-Alle Pflanzenteile
-Samen
-
-Tollkraut-Arten
-Kreuzkraut-Arten
-Sandmalve
-Nachtschatten, bittersüsser
-Nachtschatten, schwarzer
-Binsenginster, Pfriemenginster
-Strophantus-Arten
-Ignatiusbohne
-Brechnuss
-Iboga
-Schmerwurz
-Rainfarn
-
-Alle Pflanzenteile
-Alle Pflanzenteile
-Alle Pflanzenteile
-Stängel
-Alle Pflanzenteile
-Alle Pflanzenteile
-Alle Pflanzenteile
-Samen
-Samen
-Wurzel
-Alle Pflanzenteile
-Blüte, Kraut
-
-Psychotria viridis RUIZ et PAV.
-Pteridium aquilinum (L.) KUHN
-Pulsatilla pratensis (L.) MILL.
-Pulsatilla vulgaris MILL.
-Rauvolfia serpentina (L.) BENTH. Ex KURZ
-Rhamnus catharticus L.
-Rhamnus frangula L.
-Rhamnus purshiana DC.
-Rheum officinale BAILLON und Rheum palmatum L.
-Rhus toxicodendron L.
-Ricinus communis L.
-Rubia tinctorum L.
-Sassafras spp.
-Schoenocaulon officinale (SCHLECHTEND. Et
-CHAM.) A. GRAY
-Scopolia spp.
-Senecio spp.
-Sida cordifolia L.
-Solanum dulcamara L.
-Solanum nigrum L. emend. MILL.
-Spartium junceum L.
-Strophantus spp.
-Strychnos ignatii BERG.
-Strychnos nux vomica L.
-Tabernanthe iboga BAILL.
-Tamus communis L.
-Tanacetum vulgare L.
-
-43
-
-Bemerkungen
-
-817.022.17
-
-Lebensmittel und Gebrauchsgegenstände
-
-Wissenschaftliche, botanische Bezeichnung
-
-Deutsche Bezeichnung
-
-Pflanzenteile
-
-Bemerkungen
-
-Taxus spp.
-Teucrium chamaedrys L.
-Thevetia peruviana (PERS.) K. SCHUM.
-Thuja spp.
-Urginea maritima (L) BAKER
-Veratrum album L.
-Viburnum lantana L.
-Viburnum opulus L.
-Vinca minor L.
-Viscum album L.
-Voacanga africana STAPF. und Voacanga thuarsii
-Roem-Schu
-Wisteria spp.
-Xysmalobium undulatum (L.) R. BR.
-
-Eibe
-Edelgamander
-Schellenbaum
-Thuja-Arten
-Meerzwiebel
-Germer, weisser
-Schneeball, wolliger
-Schneeball, gemeiner
-Immergrün, kleines
-Mistel
-Voacanga
-
-Alle Pflanzenteile
-Alle Pflanzenteile
-Alle Pflanzenteile
-Alle Pflanzenteile
-Zwiebel
-Wurzelstock
-Alle Pflanzenteile
-Alle Pflanzenteile
-Kraut
-Frucht, Kraut
-Alle Pflanzenteile
-
-Ausgenommen Samenmantel
-
-Blauregen-Arten
-Uzara
-
-Alle Pflanzenteile
-Wurzel
-
-44
-
-Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
-
-817.022.17
-
-Anhang 223
 (Art. 9 Bst. d und 10 Abs. 2)
 
-Anforderungen an Olivenöle und Oliventresteröle
-Für Olivenöl und Oliventresteröl gelten die Anforderungen nach Anhang I der
-Verordnung (EWG) Nr. 2568/9124. Es gelten die Probenahme- und Analysemethoden nach den Anhängen Ia und II–XX derselben Verordnung.
+# Anforderungen an Olivenöle und Oliventresteröle
 
-23
-24
-
-Fassung gemäss Ziff. II der V des EDI vom 28. März 2018, in Kraft seit 1. Mai 2018
-(AS 2018 1247).
-Verordnung (EWG) Nr. 2568/91 der Kommission vom 11. Juli 1991 über die Merkmale
-von Olivenölen und Oliventresterölen sowie die Verfahren zu ihrer Bestimmung,
-ABl. L 248 vom 5.9.1991, S. 1; zuletzt geändert durch Delegierte Verordnung (EU)
-Nr. 2016/2095, ABl. L 326 vom 1.12.2016, S. 1.
-
-45
-
-817.022.17
-
-Lebensmittel und Gebrauchsgegenstände
+Für Olivenöl und Oliventresteröl gelten die Anforderungen nach Anhang I der Verordnung (EWG) Nr. 2568/91[^31]. Es gelten die Probenahme- und Analysemethoden nach den Anhängen I*a* und II–XX derselben Verordnung.
 
 Anhang 3
+
 (Art. 19 Abs. 1)
 
-Anforderungen an Speiseeis
-1. Rahmeis
-1.1.
+# Anforderungen an Speiseeis
 
-Rahmeis, Ice Cream oder Rahmglace ist Speiseeis aus einer gefrorenen
-Mischung von Rahm, Milch und Zuckerarten. Anstelle von flüssigem Rahm
-oder Milch können auch Butter, Rahmpulver oder Milchpulver verwendet
-werden. Ergänzend können andere Milchprodukte zugegeben werden.
+## 1. Rahmeis
 
-1.2.
+- 1.1. Rahmeis, Ice Cream oder Rahmglace ist Speiseeis aus einer gefrorenen Mischung von Rahm, Milch und Zuckerarten. Anstelle von flüssigem Rahm oder Milch können auch Butter, Rahmpulver oder Milchpulver verwendet werden. Ergänzend können andere Milchprodukte zugegeben werden.
+- 1.2. Rahmeis muss folgende Anforderungen erfüllen:
 
-Rahmeis muss folgende Anforderungen erfüllen:
-a. Milchfettgehalt, wenn Zutaten
-nach Artikel 18 Absatz 1 zugegeben
-worden sind
-min. 6 Massenprozent
-b. Milchfettgehalt, wenn keine Zutaten
-nach Artikel 18 Absatz 1 zugegeben
-min. 8 Massenprozent
-worden sind
-c. Gesamttrockenmasse
+| a. Milchfettgehalt, wenn Zutaten nach Artikel 18 Absatz 1 zugegeben worden sind | min. 6 Massenprozent |
+|---|---|
+| b. Milchfettgehalt, wenn keine Zutaten nach Artikel 18 Absatz 1 zugegeben worden sind | min. 8 Massenprozent |
+| c. Gesamttrockenmasse | min. 30 Massenprozent |
 
-1.3.
+- 1.3. In Rahmeis dürfen nur Fette aus Zutaten enthalten sein, die nach Artikel 18 Absatz 1 und Ziffer 1.1 erlaubt sind.
 
-min. 30 Massenprozent
+## 2. Doppelrahmeis
 
-In Rahmeis dürfen nur Fette aus Zutaten enthalten sein, die nach Artikel 18
-Absatz 1 und Ziffer 1.1 erlaubt sind.
+Doppelrahmeis ist Speiseeis, das nach den Vorschriften für Rahmeis hergestellt ist und folgende Anforderungen erfüllt:
 
-2. Doppelrahmeis
-Doppelrahmeis ist Speiseeis, das nach den Vorschriften für Rahmeis hergestellt ist
-und folgende Anforderungen erfüllt:
-a.
+- a. Milchfettgehalt min. 12 Massenprozent
+- b. Gesamttrockenmasse min. 33 Massenprozent
 
-Milchfettgehalt
+## 3. Milcheis
 
-min. 12 Massenprozent
+Milcheis, Milchglace oder Ice Milk ist Speiseeis, das nach den Vorschriften für Rahmeis hergestellt ist und folgende Anforderungen erfüllt:
 
-b.
+- a. Milchfettgehalt min. 3 Massenprozent
+- b. fettfreie Milchtrockenmasse min. 8 Massenprozent
+- c. Gesamttrockenmasse min. 30 Massenprozent
 
-Gesamttrockenmasse
+## 4. Sorbet
 
-min. 33 Massenprozent
-
-3. Milcheis
-Milcheis, Milchglace oder Ice Milk ist Speiseeis, das nach den Vorschriften für
-Rahmeis hergestellt ist und folgende Anforderungen erfüllt:
-
-46
-
-a.
-
-Milchfettgehalt
-
-min. 3 Massenprozent
-
-b.
-
-fettfreie Milchtrockenmasse
-
-min. 8 Massenprozent
-
-c.
-
-Gesamttrockenmasse
-
-min. 30 Massenprozent
-
-Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
-
-817.022.17
-
-4. Sorbet
 Sorbet ist Speiseeis, das folgende Anforderungen erfüllt:
-a.
 
-b.
+- a. Fruchtanteil von Fruchtsorbets
+  - – Zitronen min. 6 Massenprozent
+  - – Zitrusfrüchte ohne Zitronen min. 10 Massenprozent
+  - – übrige Früchte min. 20 Massenprozent
+- b. Gesamttrockenmasse min. 25 Massenprozent
 
-Fruchtanteil von Fruchtsorbets
-– Zitronen
-– Zitrusfrüchte ohne Zitronen
-– übrige Früchte
+## 5. Wassereis
 
-min. 6 Massenprozent
-min. 10 Massenprozent
-min. 20 Massenprozent
-
-Gesamttrockenmasse
-
-min. 25 Massenprozent
-
-5. Wassereis
 Wassereis ist Speiseeis, das folgende Anforderungen erfüllt:
-a.
 
-Gesamtfett
+- a. Gesamtfett max. 3 Massenprozent
+- b. Gesamttrockenmasse min. 15 Massenprozent
 
-max. 3 Massenprozent
+## 6. Glace
 
-b.
-
-Gesamttrockenmasse
-
-min. 15 Massenprozent
-
-6. Glace
 Glace ist Speiseeis, das folgende Anforderungen erfüllt:
-a.
 
-Gesamtfett
+- a. Gesamtfett min. 3 Massenprozent
+- b. fettfreie Milchtrockenmasse min. 8 Massenprozent
+- c. Gesamttrockenmasse min. 30 Massenprozent
 
-min. 3 Massenprozent
+## 7. Softeis
 
-b.
-
-fettfreie Milchtrockenmasse
-
-min. 8 Massenprozent
-
-c.
-
-Gesamttrockenmasse
-
-min. 30 Massenprozent
-
-7. Softeis
-Softeis oder Soft Ice ist halbgefrorenes Speiseeis, das zum unmittelbaren Genuss
-bestimmt ist.
-
-47
-
-817.022.17
-
-Lebensmittel und Gebrauchsgegenstände
+Softeis oder Soft Ice ist halbgefrorenes Speiseeis, das zum unmittelbaren Genuss bestimmt ist.
 
 Anhang 4
-(Art. 31 und 34 Abs. 7)
 
-Liste der als Speisepilze zulässigen Pilze (Positivliste)
-Bemerkungen zur Positivliste:
-A
-
-Speisepilze, die kultiviert werden dürfen
-
-B
-
-Speisepilze, nur aus Kultur stammend
-
-C
-
-Keine geschlossenen Pilzeier
-
-D
-
-Pilz muss blanchiert oder getrocknet sein
-
-Pilzname lateinisch
-
-Agaricus
-Agaricus arvensis
-Schaeff.: Fr.
-Agaricus augustus Fr.
-Agaricus bisporus
-(J.E. Lange) Pilát
-(et varietates)
-Agaricus blazei Murrill
-Agaricus campestris L.
-Agaricus haemorrhoidarius Schulzer
-Agaricus silvaticus
-Schaeff.
-Agaricus silvicola
-(Vittad.) Peck
-Agaricus urinascens
-(Jul. Schäff. &
-F.H. Møller) Singer
-
-Synonyme Pilznamen lateinisch
-
-Champignons, Egerlinge
-Schafchampignon,
-Weisser Anis-Champignon, Gemeiner AnisChampignon
-Riesen-Champignon
-Weisser und Brauner
-Zucht-Champignon,
-Zweispor-Champignon
-Mandel-Champignon,
-Mandel-Egerling
-Wiesen-Champignon,
-Feld-Champignon
-Wird oft als Synonym
-Grosser Waldvon Agaricus silvatiChampignon, Blutcus angesehen
-Champignon
-Kleiner oder Blasser
-Wald-Champignon
-Dünnfleischiger AnisChampignon
-Grosssporiger ChamAgaricus macrosporus
-pignon
-(Moell et Schaeff.) Pilat
-Agaricus albertii Bon
-
-Agrocybe
-Agrocybe cylindracea
-(DC) Gillet
-
-Agrocybe aegerita
-(Brig.) Sing.
-
-Albatrellus
-Albatrellus ovinus
-(Schaeff.) Kotl.& Pouzar
-
-Scutiger ovinus
-(Schaeff.) Murrill
-
-48
-
-Pilzname deutsch
-
-Ackerlinge, Erdschüpplinge
-Südlicher Ackerling
-Porlinge
-Schafporling
-
-Bemerkungen
-
-A
-
-A
-B
-
-A
-
-Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
-
-Pilzname lateinisch
-
-Synonyme Pilznamen lateinisch
-
-817.022.17
-
-Pilzname deutsch
-
-Amanita
-Amanita caesarea (Scop.)
-Pers.
-Amanita rubescens Pers.
-
-Wulstlinge
-Kaiserling
-
-Armillaria
-Armillaria mellea (Vahl)
-P. Kumm. agg.
-
-Hallimasch
-Honiggelber Hallimasch
-
-Auricularia
-Auricularia auriculajudae (Fr.) Quél.
-Auricularia polytricha
-(Mont.) Sacc.
-
-Hirneola auriculajudae (L.) Berk.
-
-Boletus reticulatus
-Schaeff.
-
-Boletus pinicola
-(Vittad.)
-
-Calocybe
-Calocybe gambosa (Fr.)
-Singer
-Calvatia
-Calvatia utriformis (Bull.)
-Jaap
-Cantharellus
-Cantharellus aurora
-(Batsch) Kuyper
-Cantharellus cibarius Fr.
-Cantharellus cinereus
-Pers.
-
-Ohrlappenpilz
-Judasohr
-Vielhaariges Judasohr
-
-Boletus erythropus Pers.
-Boletus mamorensis
-Redeuilh
-Boletus pinophilus Pilat et
-Dermek
-
-C
-
-Perlpilz
-
-Boletus
-Boletus aereus Bull.
-Boletus aestivalis (Paulet)
-Fr.
-Boletus appendiculatus
-Schaeff.
-Boletus edulis Bull.
-
-Bemerkungen
-
-D
-
-A
-A
-
-Röhrlinge
-Schwarzhütiger Steinpilz, Bronzeröhrling
-Sommer-Steinpilz
-Anhängsel-Röhrling,
-Gelber Bronzeröhrling
-Steinpilz, Herrenpilz,
-Fichten-Steinpilz
-Flockenstieliger Hexenröhrling
-Marokkanischer
-Steinpilz
-Kiefern-Steinpilz
-Schönköpfe
-Maipilz, Mairitterling
-
-Handkea utriformis
-(Bull.) Kreisel
-Cantharellus lutescens
-(Pers.: Fr.) Fr.
-Cantharellus xanthopus (Pers.) Duby
-
-Bauchpilze
-Hasenstäubling
-Leistlinge, Pfifferlinge
-Starkriechender Pfifferling, Gelbe Kraterelle,
-Goldstieliger Leistling
-Eierschwamm, Pfifferling
-Grauer Leistling
-
-49
-
-817.022.17
-
-Pilzname lateinisch
-
-Cantharellus tubaeformis
-(Bull.) Fr.
-
-Lebensmittel und Gebrauchsgegenstände
-
-Synonyme Pilznamen lateinisch
-
-Pilzname deutsch
-
-Bemerkungen
-
-Trompeten-Pfifferling,
-Durchbohrter Leistling
-
-Chroogomphus
-Chroogomphus helveticus
-(Singer) M.M. Moser
-Chroogomphus rutilus
-(Schaeff.) O. K. Mill.
-
-Gelbfüsse
-Filziger Gelbfuss
-
-Clitocybe
-Clitocybe geotropa (Bull.)
-Quél.
-
-Trichterlinge
-Mönchskopf
-
-Clitopilus
-Clitopilus prunulus
-(Scop.) P. Kumm.
-
-Räslinge
-Mehl-Räsling
-
-Coprinus
-Coprinus comatus (forma
-ovatus) (O.F. Müll.) Pers.
-
-Tintlinge
-Schopf-Tintling
-
-Cortinarius
-Cortinarius praestans
-Cordier
-
-Schleierlinge
-Schleiereule
-
-Craterellus
-Craterellus cornucopioides (L.) Pers.
-
-Trompeten
-Herbst-Trompete,
-Toten-Trompete
-
-Dendropolyporus
-Dendropolyporus umbellatus (Pers.) Jülich
-
-Eichhasen
-Eichhase, Gemeiner
-Eichhase
-
-A
-
-Flammulina
-Flammulina velutipes
-(Curtis) Singer
-
-Samtfussrüblinge
-Gemeiner Samtfussrübling, Winterrübling
-
-A
-
-Ganoderma
-Ganoderma lucidum
-(Curtis) P.Karst.
-
-Lackporlinge
-Glänzender Lackporling, Reishi, Ling Zhi
-
-A
-
-Gomphidius
-Gomphidius glutinosus
-(Schaeff.) Fr.
-
-Schmierlinge, Gelbfüsse
-Grosser Schmierling,
-Kuhmaul
-
-Gomphus
-Gomphus clavatus
-(Pers.: Fr.) Gray
-
-50
-
-Kupferroter Gelbfuss
-
-Schweinsohr
-
-B
-
-Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
-
-Pilzname lateinisch
-
-Synonyme Pilznamen lateinisch
-
-Grifola
-Grifola frondosa (Dicks.)
-Gray
-
-817.022.17
-
-Pilzname deutsch
-
-Klapperschwamm
-
-Hericium
-Hericium erinaceus (Bull.)
-Pers.
-
-Stachelbart
-Igel-Stachelbart
-
-Hydnum
-Hydnum repandum L.
-
-Stachel-, Stoppelpilze
-Gelblicher Semmelstoppelpilz
-Rötlicher Semmelstoppelpilz
-
-Hydnum rufescens Pers.
-Hygrophorus
-Hygrophorus marzuolus
-(Fr.) Bres.
-Kuehneromyces
-Kuehneromyces mutabilis
-(Schaeff.) Singer &
-A.H. Sm.
-
-Laccaria bicolor (Maire)
-P.D. Orton
-Laccaria laccata (Scop.)
-Fr.
-Lactarius
-Lactarius deliciosus (L.)
-Gray
-Lactarius deterrimus
-Gröger
-Lactarius lignyotus Fr.
-Lactarius picinus Fr
-Lactarius salmonicolor
-R. Heim & Leclair
-Lactarius sanguifluus
-(Paulet) Fr.
-Lactarius semisanguifluus
-R. Heim & Leclair
-Lactarius volemus (Fr.) Fr.
-
-A
-
-B
-
-Schnecklinge
-März-Schneckling
-
-Pholiota mutabilis
-(Schaeff.) P. Kumm.
-
-Laccaria
-Laccaria amethystea
-(Bull.) Murrill
-
-Bemerkungen
-
-Laccaria amethystina
-Cooke
-
-Stockschwämmchen
-
-B
-
-Bläulinge, Lacktrichterlinge
-Violetter Lacktrichterling, Amethystfarbiger
-Lacktrichterling
-Zweifarbiger Lacktrichterling
-Rötlicher Lacktrichterling
-Milchlinge
-Edel-Reizker
-Fichten-Reizker
-Mohrenkopf-Milchling
-Pechschwarzer
-Milchling
-Lachs-Reizker
-Weinroter KiefernReizker
-Spangrüner KiefernReizker
-Brätling
-
-51
-
-817.022.17
-
-Pilzname lateinisch
-
-Langermannia
-Langermannia gigantea
-(Batsch) Rostk..
-Leccinum
-Leccinum aurantiacum
-(Bull.) Gray
-Leccinum carpini
-(R. Schulz) M.M. Moser
-ex D.A. Reid
-Leccinum duriusculum
-(Schulzer) Singer
-Leccinum scabrum (Bull.)
-Gray
-Leccinum versipelle
-(Fr. & Hök) Snell
-Lentinula
-Lentinula edodes (Berk.)
-Pegler
-Lepista
-Lepista irina (Fr.)
-H.E. Bigelow
-Lepista nuda (Bull.)
-Cooke
-Lepista saeva (Fr.)
-P.D. Orton
-
-Lebensmittel und Gebrauchsgegenstände
-
-Synonyme Pilznamen lateinisch
-
-Calvatia gigantea
-(Batsch) Lloyd
-Leccinum rufum
-(Schaeff.).) Kreisel
-
-Lyophyllum fumosum
-(Pers.) P.D. Orton
-Lyophyllum ulmarium
-(Bull.) Kühner
-
-52
-
-Bemerkungen
-
-Riesenbovist
-Rauhstielröhrling
-Espen-Rotkappe
-HainbuchenRauhstielröhrling
-(Brauner) PappelRauhstielröhrling
-Birkenpilz, BirkenRauhstielröhrling
-Birken-Rotkappe,
-Heide-Rotkappe
-
-Lentinus edodes
-(Berk.) Singer
-
-Shiitakepilz
-Shiitake-Pilz
-
-Rötelritterlinge
-VeilchenRötelritterling
-Violetter Rötelritterling, Nackter Rötelritterling
-Lepista personata (Fr.)
-Maskenn-RötelritterCooke
-ling, Lilastiel-Rötelritterling
-
-Lycoperdon
-Lycoperdon perlatum
-Pers.
-Lycoperdon pyriforme
-Schaeff.
-Lyophyllum
-Lyophyllum decastes (Fr.)
-Singer
-
-Pilzname deutsch
-
-A
-
-A
-
-Stäublinge
-Flaschen-Stäubling
-Birnen-Stäubling
-
-Lyophyllum loricatum
-(Fr.) Kuehner
-Lyophyllum aggregatum (Schaeff.) Kühner
-
-Hypsizygus ulmarius
-(Bull.) Redhead,
-Hypsizygus tessulatus
-
-Raslinge, Graublätter
-Ockerbrauner BüschelRasling, Büscheliger
-Rasling, Geselliger
-Rasling, Gepanzerter
-Rasling, Knochpeliger
-Rasling
-Frost-Rasling
-Ulmen-Rasling, Buchenpilz, Shimeji-Pilz
-
-A
-
-Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
-
-Pilzname lateinisch
-
-Macrolepiota
-Macrolepiota procera
-(Scop.) Singer
-Macrolepiota rhacodes
-(Vittad.) Singer
-
-Synonyme Pilznamen lateinisch
-
-Pilzname deutsch
-
-Bemerkungen
-
-Riesenschirmlinge
-Parasolpilz, Riesenschirmling
-SafranMacrolepiota rachodes
-Riesenschirmling
-Chlorophyllum rhacodes (Vittad.) Vellinga
-
-Marasmius
-Marasmius oreades
-(Bolton) Fr.
-Morchella
-Morchella conica Krombh.
-Morchella esculenta
-(L.: Fr.) Pers. (et varietates)
-Morchella semilibera
-DC.: Fr.
-
-817.022.17
-
-Schwindlinge
-Nelken-Schwindling,
-Feld-Schwindling
-Morchella elata Fr.
-(et varietates)
-
-Morcheln
-Spitzmorchel
-Speise-Morchel
-
-Morchella gigas
-(Batsch: Fr.) Pers.
-(et varietates)
-
-Halbfreie Morchel,
-Käppchen-Morchel
-
-Pholiota
-Pholiota nameko (T. Itô)
-S. Ito & S. Imai
-
-Schüpplinge, Flämmlinge
-Klebriger Schüppling,
-Namekotakepilz, japanisches Stockschwämmchen
-
-Pleurotus
-Pleurotus cornucopiae
-(Paulet) Rolland
-Pleurotus eryngii
-(DC.: Fr.) Gillet
-Pleurotus ostreatus
-(Jacq.: Fr.) P. Kumm.
-(et varietates)
-
-Seitlinge
-Rillstieliger Seitling
-
-B
-
-Kräuter-Seitling
-
-B
-
-Austern-Seitling,
-Taubenblauer Seitling
-
-A
-
-Rozites
-Rozites caperatus (Pers.)
-P. Karst.
-Russula
-Russula cyanoxantha
-(Schaeff.) Fr.
-Russula integra L. Fr.
-Russula mustelina Fr.
-Russula vesca Fr.
-
-B
-
-Zigeuner, Reifpilz
-Täublinge
-Frauen-Täubling
-Brauner LederTäubling
-Wiesel-Täubling
-Fleischroter SpeiseTäubling
-
-53
-
-817.022.17
-
-Pilzname lateinisch
-
-Lebensmittel und Gebrauchsgegenstände
-
-Synonyme Pilznamen lateinisch
-
-Russula virescens
-(Schaeff.) Fr.
-
-Pilzname deutsch
-
-Bemerkungen
-
-Grüngefelderter Täubling
-
-Sarcodon
-Sarcodon imbricatus
-(L.: Fr.) P. Karst.
-
-Habichtspilz
-
-Sparassis
-Sparassis brevipes Krombh.
-Sparassis crispa (Wulfen)
-Fr.
-
-Glucken
-Breitblättrige Glucke
-
-A
-
-Krause Glucke
-
-A
-
-Stropharia
-Stropharia rugosoannulata Farl. ex Murrill.
-
-Träuschlinge
-Rotbrauner Riesen-Träuschling
-
-A
-
-Suillus
-Suillus bovinus (Pers.)
-Roussel
-Suillus collinitus (Fr.)
-O.Kuntze
-Suillus granulatus (L.)
-Roussel
-Suillus grevillei (Klotsch)
-Singer
-Suillus luteus (L.) Roussel
-
-Schmierröhrlinge
-Kuh-Röhrling
-
-Suillus flavus (With.)
-Singer
-
-Ringloser Butterröhrling
-Körnchen-Röhrling,
-Schmerling
-Gold-Röhrling
-Butterpilz, Butterröhrling
-
-Terfezia
-Terfezia arenaria (Moris)
-Trappe
-Terfezia boudieri Chatin.
-
-Wüstentrüffel
-Elegante Wüstentrüffel
-
-Tremella
-Tremella fuciformis Berk.
-
-Zitterlinge
-Spindelförmiger
-Zitterling, Weisser Zitterling, Silberohr
-
-B
-
-Ritterlinge
-Krokodil-Ritterling,
-Matsutake-Ritterling
-
-B
-
-Tricholoma
-Tricholoma matsutake
-(S. Ito & S. Imai) Singer
-
-Tricholoma portentosum
-(Fr.) Quél.
-
-54
-
-Boudiers Wüstentrüffel
-
-Tricholoma caligatum
-(Viv.) Ricken;
-Tricholoma nauseosum
-(Blytt) Kytövuori;
-Tricholoma dulciolens
-Kytövuori
-
-Schwarzfaseriger
-Ritterling
-
-Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
-
-Pilzname lateinisch
-
-Tuber
-Tuber aestivum Vittad.
-
-Synonyme Pilznamen lateinisch
-
-Tuber uncinatum
-Chatin
-
-Tuber borchii Vittad.
-
-Tuber albidum Pico
-
-Tuber brumale Vittad.
-Tuber indicum Cooke &
-Massee
-Tuber magnatum Pico
-
-Tuber himalayense
-Zhang & Minter
-
-Verpa
-Verpa bohemica
-(O.F. Müll.) Sw.
-
-Xerocomus
-Xerocomus badius (Fr.)
-Kühner
-Xerocomus chrysenteron
-(Bull.) Quél.
-Xerocomus subtomentosus
-(L.) Fr.
-
-Pilzname deutsch
-
-Bemerkungen
-
-Trüffel
-Sommer-Trüffel,
-Herbst-Trüffel, Burgunder Trüffel
-Weisslicher Trüffel,
-Weisse Frühlingstrüffel
-Winter-Trüffel
-Chinesische Trüffel
-Piemont-Trüffel, AlbaTrüffel
-Perigord-Trüffel,
-Echte schwarze Trüffel
-Teer-Trüffel, PetrolTrüffel, BagnoliTrüffel
-
-Tuber melanosporum
-Vittad.
-Tuber mesentericum
-Vittad.
-
-Volvariella
-Volvariella esculenta
-(Massee) Singer
-
-817.022.17
-
-Verpel
-Böhmische Verpel,
-Runzel-Verpel
-Volvariella volvacea
-(Bull.) Singer
-
-Scheidlinge
-Reisstroh-Scheidling
-
-B
-
-Filzröhrlinge
-Maronen-Röhrling
-Rotfuss-Röhrling
-Ziegenlippe
-
-55
-
-817.022.17
-
-Lebensmittel und Gebrauchsgegenstände
+(Art. 31 und 37 Abs. 1 Bst. c)
+
+# Speisepilze, die nur unter spezifischen Anforderungen in Verkehr gebracht werden dürfen, und die entsprechenden Anforderungen
+
+| Pilzname lateinisch | Synonyme Pilznamen lateinisch | Pilzname deutsch | Anforderungen |
+|---|---|---|---|
+| Albatrellus | [tab] | [tab] | [tab] |
+| *Albatrellus confluens (Alb. & Schwein.)* | *Albatrellus confluens (Alb. & Schwein.) Kotl. & Pouzar* *Scutiger confluens (Alb. & Schwein.) Bondartsev & Singer* | [tab]Semmelporling | [tab]Alte Exemplare vermeiden (bitter). |
+| *Albatrellus ovinus (Schaeff.) Kotl.& Pouzar* | *Scutiger ovinus (Schaeff.) Murrill* | [tab]Gemeiner Schafeuterporling | [tab]Alte Exemplare vermeiden (bitter). |
+| Amanita |  |  |  |
+| *Amanita**caesarea*(Scop.) Pers. | [tab] | [tab]Kaiserling | Keine geschlossenen Pilzeier (sogenannte Ovuli). |
+| *Amanita rubescens Pers.* |  | [tab]Perlpilz | Mindestens 20 Minuten kochen. |
+| Armillaria | [tab] |  |  |
+| *Armillaria borealis Marxm. & Korhonen* | [tab] | [tab]Nördlicher Hallimasch | Nur junge Exemplare: 5 Minuten separat in Wasser kochen, Kochwasser weggiessen, fertigkochen. Kann ohne Vorkochen getrocknet und später normal verwendet werden (mind. 20 Minuten kochen). |
+| *Armillaria cepistipes Velen. [as 'cepaestipes'], České Houby* | [tab] | [tab]Zwiebelfüssiger Hallimasch |  |
+| *Armillaria gallica*Marxm. & Romagn*.* | *Armillaria bulbosa*sensu auct. brit. | [tab]Fleischfarbener Hallimasch |  |
+| *Armillaria**mellea*(Vahl) P. Kumm. agg. | [tab] | [tab]Honiggelber Hallimasch |  |
+| *Armillaria ostoyae (Romagn.) Herink* | *Armillaria obscura* sensu auct. | [tab]Dunkler Hallimasch |  |
+| *Armillaria tabescens*(Scop.) Emel | *Desarmillaria tabescens (Scop.) R.A. Koch & Aime* | [tab]Ringloser Hallimasch |  |
+| Boletus | [tab] |  |  |
+| *Boletus erythropus*Pers. | *Neoboletus erythropus (Pers.) C. Hahn* | [tab]Flockenstieliger Hexenröhrling | Mindestens 20 Minuten kochen. |
+| Chlorophyllum | [tab] | [tab] |  |
+| *Chlorophyllum rhacodes (Vittad.) Vellinga* | *Macrolepiota rachodes (Vittad.) Singer* *Macrolepiota rhacodes (Vittad.) Singer* | [tab]Safran-Riesenschirmling | Mindestens 20 Minuten kochen/braten. Nur den Hut zubereiten, nicht den Stiel. |
+| Kuehneromyces | [tab] | [tab] |  |
+| *Kuehneromyces mutabilis (Schaeff.) Singer & A.H. Sm.* | *Pholiota mutabilis (Schaeff.) P. Kumm.* | [tab]Gemeines Stockschwämmchen | Nur aus Zucht (Verwechslungsgefahr mit *Galerina marginata*). |
+| Lentinula | [tab] |  |  |
+| *Lentinula edodes (Berk.) Pegler* | *Lentinus edodes (Berk.) Singer* | [tab]Kultur-Shiitake | Mindestens 20 Minuten kochen. |
+| Macrolepiota | [tab] |  |  |
+| *Macrolepiota procera (Scop.) Singer* | [tab] | [tab]Parasol | Mindestens 20 Minuten kochen/braten. Nur den Hut zubereiten, nicht den Stiel. |
+| *Russula* | [tab] | [tab] |  |
+| *Russula olivacea (Schaeff.) Fr.* | [tab] | [tab]Rotstieliger Ledertäubling | Mindestens 20 Minuten kochen. |
+| *Sarcodon* | [tab] | [tab] |  |
+| *Sarcodon imbricatus (L.) P. Karst.* | *Sarcodon imbricatum (L.) P. Karst* | [tab]Habichtspilz | Alte Exemplare vermeiden (bitter). |
+| *Suillus* | [tab] | [tab] |  |
+| *Suillus bovinus (L.) Roussel* | [tab] | [tab]Kuhröhrling | Huthaut entfernen. |
+| *Suillus collinitus (Fr.) Kuntze* | [tab] | [tab]Ringloser Butterpilz |  |
+| *Suillus granulatus (L.) Roussel* | [tab] | [tab]Körnchenröhrling |  |
+| *Suillus grevillei (Klotsch) Singer* | *Suillus flavus (With.) Singer* | [tab]Goldgelber Lärchenröhrling |  |
+| *Suillus luteus (L.) Roussel* | [tab] | [tab]Butterpilz |  |
 
 Anhang 5
+
 (Art. 35)
 
-Fehlertoleranzen für Pilze
+# Fehlertoleranzen für Pilze
+
 Anmerkung: Alle Angaben gelten als Höchstwerte in Massenprozent im Prüflos.
-Handelsform
 
-Art des Fehlers
-Mineralische Organische
-Verunreini- Verunreinigung
-gunga)
-
-Verkohlte
-oder
-angekohlte
-Pilze
-
-Verschimmelte Pilze,
-von blossem
-Auge
-sichtbar
-
-Madig
-perforierte
-Pilze
-Total
-
-Frische Speisepilze
-– aus Kulturen stammende
-– wild gewachsene
-
-0,5
-1
-
-8b)
-0,3
-
-–
-–
-
-–
-–
-
-1
-6/10c)
-
-Tiefgefrorene Speisepilze
-– aus Kulturen stammende
-– wild gewachsene
-
-0,2
-0,2
-
-0,02
-0,02
-
-–
-–
-
-–
-–
-
-1
-6/10c)
-
-Getrocknete Speisepilze
-– aus Kulturen stammende
-– wild gewachsene
-
-2
-2
-
-1
-1
-
-2
-2
-
-2
-2
-
-0,5
-
-Pilzgranulat und Pilzpulver
-
-2
-
-–
-
-–
-
-–
-
-–
-
-Pilze in Nasskonserven inkl.
-Pilzpasten
-– aus Kulturen stammende
-– wild gewachsene
-
-0,2
-0,2
-
-0,02
-0,02
-
-–
-–
-
-–
-–
-
-1
-6/10c)
-
-a)
-b)
-c)
-d)
-
-56
-
-Verunreinigungen pflanzlicher Herkunft
-inkl. anhaftender Kompost
-Gattung Boletus (Steinpilze)
-Differenz zu 15 Prozent Gesamtfehler
-
-d)
-
-Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
-
-817.022.17
+| Handelsform | Art des Fehlers |  |  |  |  |
+|---|---|---|---|---|---|
+|  | Mineralische Verunreinigung | Organische Verunreinigung<sup>a)</sup> | Verkohlte oder angekohlte Pilze | Verschimmelte Pilze, von blossem Auge sichtbar | Madig perforierte Pilze |
+|  |  |  |  |  | Total |
+| Frische Speisepilze |  |  |  |  |  |
+| – aus Kulturen stammende | 0,5 | 8<sup>b)</sup> | – | – | 1 |
+| – wild gewachsene | 1 | 0,3 | – | – | 6/10<sup>c)</sup> |
+| Tiefgefrorene Speisepilze |  |  |  |  |  |
+| – aus Kulturen stammende | 0,2 | 0,02 | – | – | 1 |
+| – wild gewachsene | 0,2 | 0,02 | – | – | 6/10<sup>c)</sup> |
+| Getrocknete Speisepilze |  |  |  |  |  |
+| – aus Kulturen stammende | 2 | 1 | 2 | 2 | 0,5 |
+| – wild gewachsene | 2 | 1 | 2 | 2 | <sup>d)</sup> |
+| Pilzgranulat und Pilzpulver | 2 | – | – | – | – |
+| Pilze in Nasskonserven inkl. Pilzpasten |  |  |  |  |  |
+| – aus Kulturen stammende | 0,2 | 0,02 | – | – | 1 |
+| – wild gewachsene | 0,2 | 0,02 | – | – | 6/10<sup>c)</sup> |
+| <sup>a)</sup> Verunreinigungen pflanzlicher Herkunft<sup>b)</sup> inkl. anhaftender Kompost <sup>c)</sup> Gattung *Boletus*(Steinpilze)<sup>d)</sup> Differenz zu 15 Prozent Gesamtfehler |  |  |  |  |  |
 
 Anhang 6
-(Art. 50, 51 Abs. 1–4, 52 Abs. 1, 53 Abs. 1 ,3 und 4, 54 Abs. 1 Bst. a und 2 Bst. a–c
-sowie 4)
 
-Kakaobohnen und -kerne, Schokolade und Erzeugnisse daraus
-1. Kakaobohnen
-Kakaobohnen sind fermentierte und getrocknete Samen des Kakaobaumes (Theobroma cacao L.)
+(Art. 50, 51 Abs. 1–4, 52 Abs. 1, 53 Abs. 1 ,3 und 4, 54 Abs. 1 Bst. a und 2 Bst. a–c sowie 4)
 
-2. Kakaokerne
+# Kakaobohnen und -kerne, Schokolade und Erzeugnisse daraus
+
+## 1. Kakaobohnen
+
+Kakaobohnen sind fermentierte und getrocknete Samen des Kakaobaumes (*Th**e**obroma cacao L*.)
+
+## 2. Kakaokerne
+
 Kakaokerne sind geröstete oder nicht geröstete, gereinigte und geschälte Kakaobohnen.
 
-3. Kakaomasse
-Kakaomasse ist die Masse, die durch ein mechanisches Verfahren aus verarbeiteten
-Kakaokernen gewonnen wird, denen keine natürlichen Fette entzogen worden sind.
+## 3. Kakaomasse
 
-4. Kakaobutter
+Kakaomasse ist die Masse, die durch ein mechanisches Verfahren aus verarbeiteten Kakaokernen gewonnen wird, denen keine natürlichen Fette entzogen worden sind.
+
+## 4. Kakaobutter
+
 Kakaobutter ist das aus Kakaobohnen oder deren Teilen gewonnene Fett mit folgenden Merkmalen:
-a.
 
-Gehalt an freien Fettsäuren
-(in Ölsäure ausgedrückt)
+| a. Gehalt an freien Fettsäuren (in Ölsäure ausgedrückt) | max. 1,75 Massenprozent |
+|---|---|
+| b. Gehalt an unverseifbaren Stoffen (mittels Petroläther bestimmt) | max. 0,5 Massenprozent |
+| c. Gehalt an unverseifbaren Stoffen bei Kakaopressbutter (mittels Petroläther bestimmt) | max. 0,35 Massenprozent |
 
-max. 1,75 Massenprozent
+## 5. Erzeugnisse auf der Basis von Kakao
 
-b.
+### 5.1 Kakaopulver, Kakao
 
-Gehalt an unverseifbaren Stoffen (mittels Petroläther bestimmt)
-
-max. 0,5 Massenprozent
-
-c.
-
-Gehalt an unverseifbaren Stoffen bei Kakaopressbutter (mittels Petroläther bestimmt)
-
-max. 0,35 Massenprozent
-
-5. Erzeugnisse auf der Basis von Kakao
-5.1 Kakaopulver, Kakao
 Erzeugnis aus zu Pulver verarbeiteten, gereinigten, geschälten und gerösteten Kakaobohnen mit folgenden Merkmalen:
-a.
-b.
 
-Gehalt an Kakaobutter (bezogen auf die Trockenmasse)
+| a. Gehalt an Kakaobutter (bezogen auf die Trockenmasse) | min. 20 Massenprozent |
+|---|---|
+| b. Wassergehalt | max. 9 Massenprozent |
 
-min. 20 Massenprozent
+### 5.2 Fettarmes Kakaopulver (mageres Kakaopulver, fettarmer oder magerer Kakao, stark entöltes Kakaopulver, stark entölter Kakao)
 
-Wassergehalt
-
-max. 9 Massenprozent
-
-57
-
-817.022.17
-
-Lebensmittel und Gebrauchsgegenstände
-
-5.2 Fettarmes Kakaopulver (mageres Kakaopulver, fettarmer oder
-magerer Kakao, stark entöltes Kakaopulver, stark entölter Kakao)
 Kakaopulver mit folgendem Merkmal:
+
 Gehalt an Kakaobutter
-(bezogen auf die Trockenmasse)
 
-weniger als 20 Massenprozent
+(bezogen auf die Trockenmasse) weniger als 20 Massenprozent
 
-5.3 Schokoladenpulver
-Durch Mischung von Kakaopulver und Zuckerarten gewonnene Erzeugnisse mit
-folgendem Merkmal:
-Gehalt an Kakaopulver
+### 5.3 Schokoladenpulver
 
-min. 32 Massenprozent
+Durch Mischung von Kakaopulver und Zuckerarten gewonnene Erzeugnisse mit folgendem Merkmal:
 
-5.4 Trinkschokoladenpulver, gezuckertes Kakaopulver
-oder gezuckerter Kakao und gezuckertes Haushaltskakaopulver,
-gezuckerter Haushaltskakao, Haushaltsschokoladenpulver
-5.4.1 Durch Mischung von Kakaopulver und Zuckerarten gewonnene Erzeugnisse
-mit folgendem Merkmal:
-Gehalt an Kakaopulver
+Gehalt an Kakaopulver min. 32 Massenprozent
 
-min. 25 Massenprozent
+### 5.4 Trinkschokoladenpulver, gezuckertes Kakaopulver oder gezuckerter Kakao und gezuckertes Haushaltskakaopulver, gezuckerter Haushaltskakao, Haushaltsschokoladenpulver
 
-5.4.2 Diese Bezeichnungen werden mit der Angabe «fettarm» oder «mager» oder
-«stark entölt» ergänzt, wenn das Erzeugnis nach Ziffer 5.2 fettarm oder mager oder
-stark entölt ist.
+5.4.1 Durch Mischung von Kakaopulver und Zuckerarten gewonnene Erzeugnisse mit folgendem Merkmal:
 
-6. Erzeugnisse auf der Basis von Schokolade
-6.1 Schokolade, einschliesslich Haushaltsschokolade
+Gehalt an Kakaopulver min. 25 Massenprozent
+
+5.4.2 Diese Bezeichnungen werden mit der Angabe «fettarm» oder «mager» oder «stark entölt» ergänzt, wenn das Erzeugnis nach Ziffer 5.2 fettarm oder mager oder stark entölt ist.
+
+## 6. Erzeugnisse auf der Basis von Schokolade
+
+### 6.1 Schokolade, einschliesslich Haushaltsschokolade
+
 Erzeugnis aus Kakaokernen, Kakaomasse, Kakaopulver oder fettarmem Kakaopulver und Zuckerarten mit oder ohne Zugabe von Kakaobutter mit folgenden Merkmalen (vorbehältlich Ziffern 6.2–6.4; Berechnung nach Art. 52):
 
-58
+| a. Gesamtkakaotrockenmasse | mindestens 35 Massenprozent |
+|---|---|
+| b. Kakaobutter | mindestens 18 Massenprozent |
+| c. entölte oder fettfreie Kakaotrockenmasse | mindestens 14 Massenprozent |
 
-a.
+### 6.2 Schokoladestreusel, Schokoladeflocken
 
-Gesamtkakaotrockenmasse
+Wird die Bezeichnung Schokolade mit dem Ausdruck «-streusel» oder «-flocken» ergänzt, so muss das Erzeugnis in Form von Streuseln oder Flocken folgende Merkmale aufweisen:
 
-mindestens 35 Massenprozent
+| a. Gesamtkakaotrockenmasse | mindestens 32 Massenprozent |
+|---|---|
+| b. davon Kakaobutter, und | mindestens 12 Massenprozent |
+| c. entölte (fettfreie) Kakaotrockenmasse | mindestens 14 Massenprozent |
 
-b.
+### 6.3 Schokoladeüberzugsmasse, -kuvertüre oder -couverture
 
-Kakaobutter
+Wird die Bezeichnung Schokolade mit dem Ausdruck «-kuvertüre» oder «‑couverture» ergänzt, so muss das Erzeugnis folgende Merkmale aufweisen:
 
-mindestens 18 Massenprozent
+| a. Gesamtkakaotrockenmasse | mindestens 35 Massenprozent |
+|---|---|
+| b. davon Kakaobutter, und | mindestens 31 Massenprozent |
+| c. entölte (fettfreie) Kakaotrockenmasse | mindestens 2,5 Massenprozent |
 
-c.
+### 6.4 Gianduja-Haselnussschokolade
 
-entölte oder fettfreie Kakaotrockenmasse
+6.4.1 Wird die Bezeichnung Schokolade mit dem Ausdruck «Gianduja»-Haselnuss- (oder eine von «Gianduja» abgeleitete Bezeichnung) ergänzt, so muss das Erzeugnis aus Schokolade hergestellt sein mit:
 
-mindestens 14 Massenprozent
-
-Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
-
-817.022.17
-
-6.2 Schokoladestreusel, Schokoladeflocken
-Wird die Bezeichnung Schokolade mit dem Ausdruck «-streusel» oder «-flocken»
-ergänzt, so muss das Erzeugnis in Form von Streuseln oder Flocken folgende
-Merkmale aufweisen:
-a.
-
-Gesamtkakaotrockenmasse
-
-mindestens 32 Massenprozent
-
-b.
-
-davon Kakaobutter, und
-
-mindestens 12 Massenprozent
-
-c.
-
-entölte (fettfreie) Kakaotrockenmasse
-
-mindestens 14 Massenprozent
-
-6.3 Schokoladeüberzugsmasse, -kuvertüre oder -couverture
-Wird die Bezeichnung Schokolade mit dem Ausdruck «-kuvertüre» oder «-couverture» ergänzt, so muss das Erzeugnis folgende Merkmale aufweisen:
-a.
-
-Gesamtkakaotrockenmasse
-
-mindestens 35 Massenprozent
-
-b.
-
-davon Kakaobutter, und
-
-mindestens 31 Massenprozent
-
-c.
-
-entölte (fettfreie) Kakaotrockenmasse
-
-mindestens 2,5 Massenprozent
-
-6.4 Gianduja-Haselnussschokolade
-6.4.1 Wird die Bezeichnung Schokolade mit dem Ausdruck «Gianduja»-Haselnuss(oder eine von «Gianduja» abgeleitete Bezeichnung) ergänzt, so muss das Erzeugnis
-aus Schokolade hergestellt sein mit:
-a.
-
-Gesamtkakaotrockenmasse
-
-mindestens 32 Massenprozent (bezogen auf den Schokoladeanteil)
-
-b.
-
-entölte oder fettfreie Kakaotrockenmasse
-
-mindestens 8 Massenprozent (bezogen auf den Schokoladeanteil)
-
-c.
-
-fein gemahlene Haselnüsse
-
-mindestens 20 Massenprozent und
-höchstens 40 Massenprozent (bezogen auf das Endprodukt)
+| a. Gesamtkakaotrockenmasse | mindestens 32 Massenprozent (bezogen auf den Schokoladeanteil) |
+|---|---|
+| b. entölte oder fettfreie Kakaotrockenmasse | mindestens 8 Massenprozent (bezogen auf den Schokoladeanteil) |
+| c. fein gemahlene Haselnüsse | mindestens 20 Massenprozent und höchstens 40 Massenprozent (bezogen auf das Endprodukt) |
 
 6.4.2 Folgende Zusätze sind zulässig:
-a.
 
-Milch und/oder aus verdampfter Milch stammende Milchtrockenmasse in
-einem solchen Verhältnis, dass das Enderzeugnis nicht mehr als 5 % Milchtrockenmasse enthält;
+- a. Milch und/oder aus verdampfter Milch stammende Milchtrockenmasse in einem solchen Verhältnis, dass das Enderzeugnis nicht mehr als 5 % Milchtrockenmasse enthält;
+- b. Mandeln, Haselnüsse und andere Nüsse, ganz oder in Stücken, wenn das Gewicht dieser Zusätze, einschliesslich der gemahlenen Haselnüsse, 60 % des Gesamtgewichts des Erzeugnisses nicht übersteigt.
 
-b.
+## 7. Erzeugnisse auf der Basis von Milchschokolade
 
-Mandeln, Haselnüsse und andere Nüsse, ganz oder in Stücken, wenn das
-Gewicht dieser Zusätze, einschliesslich der gemahlenen Haselnüsse, 60 %
-des Gesamtgewichts des Erzeugnisses nicht übersteigt.
+### 7.1 Milchschokolade
 
-59
+Erzeugnis aus Kakaoerzeugnissen, Zuckerarten und Milch oder Milcherzeugnissen, das vorbehältlich Ziffer 7.2–7.4, folgende Merkmale hat (Berechnung nach Art. 52):
 
-817.022.17
+| a. Gesamtkakaotrockenmasse | mindestens 25 Massenprozent |
+|---|---|
+| b. entölte oder fettfreie Kakaotrockenmasse | mindestens 2,5 Massenprozent |
+| c. Milchtrockenmasse | mindestens 14 Massenprozent aus teilweise oder vollständig getrockneter Vollmilch, teil- oder vollentrahmter Milch, Rahm, teilweise oder vollständig getrocknetem Rahm, Butter oder Milchfett |
+| d. Milchfett | mindestens 3,5 Massenprozent |
+| e. Gesamtfettgehalt (aus Kakaobutter und Milchfett) | mindestens 25 Massenprozent |
 
-Lebensmittel und Gebrauchsgegenstände
+### 7.2 Milchschokoladestreusel, Milchschokoladeflocken
 
-7. Erzeugnisse auf der Basis von Milchschokolade
-7.1 Milchschokolade
-Erzeugnis aus Kakaoerzeugnissen, Zuckerarten und Milch oder Milcherzeugnissen,
-das vorbehältlich Ziffer 7.2–7.4, folgende Merkmale hat (Berechnung nach Art. 52):
-a.
+Wird die Bezeichnung «Milchschokolade» mit der Angabe «-streusel» oder «‑flocken» ergänzt, so muss das Erzeugnis in Form von Streuseln oder Flocken folgende Merkmale aufweisen:
 
-Gesamtkakaotrockenmasse
+| a. Gesamtkakaotrockenmasse | mindestens 20 Massenprozent |
+|---|---|
+| b. Milchtrockenmasse | mindestens 12 Massenprozent aus teilweise oder vollständig getrockneter Vollmilch, teil- oder vollentrahmter Milch, Rahm, teilweise oder vollständig getrocknetem Rahm, Butter oder Milchfett |
+| c. Gesamtfett (aus Kakaobutter und Milchfett) | mindestens 12 Massenprozent |
 
-b.
+### 7.3 Milchschokoladeüberzugsmasse, -kuvertüre oder -couverture
 
-entölte oder fettfreie Kakaotrockenmasse
+Wird die Bezeichnung Milchschokolade mit dem Ausdruck «-kuvertüre» oder «‑couverture» ergänzt, so muss das Erzeugnis folgende Merkmale aufweisen:
 
-mindestens 25 Massenprozent
-
-c.
-
-Milchtrockenmasse
-
-mindestens 14 Massenprozent aus teilweise oder vollständig getrockneter Vollmilch, teil- oder vollentrahmter Milch,
-Rahm, teilweise oder vollständig getrocknetem Rahm, Butter oder Milchfett
-
-d.
-
-Milchfett
-
-mindestens 3,5 Massenprozent
-
-e.
-
-Gesamtfettgehalt (aus Kakaobutter und Milchfett)
-
-mindestens 25 Massenprozent
-
-mindestens 2,5 Massenprozent
-
-7.2 Milchschokoladestreusel, Milchschokoladeflocken
-Wird die Bezeichnung «Milchschokolade» mit der Angabe «-streusel» oder
-«-flocken» ergänzt, so muss das Erzeugnis in Form von Streuseln oder Flocken
-folgende Merkmale aufweisen:
-a.
-
-Gesamtkakaotrockenmasse
-
-mindestens 20 Massenprozent
-
-b.
-
-Milchtrockenmasse
-
-mindestens 12 Massenprozent aus teilweise oder vollständig getrockneter Vollmilch, teil- oder vollentrahmter Milch,
-Rahm, teilweise oder vollständig getrocknetem Rahm, Butter oder Milchfett
-
-c.
-
-Gesamtfett (aus Kakaobutter und
-Milchfett)
-mindestens 12 Massenprozent
-
-7.3 Milchschokoladeüberzugsmasse, -kuvertüre oder -couverture
-Wird die Bezeichnung Milchschokolade mit dem Ausdruck «-kuvertüre» oder
-«-couverture» ergänzt, so muss das Erzeugnis folgende Merkmale aufweisen:
 Gesamtfettgehalt
-(aus Kakaobutter und Milchfett)
 
-60
+(aus Kakaobutter und Milchfett) mindestens 31 Massenprozent
 
-mindestens 31 Massenprozent
+### 7.4 Gianduja-Haselnussmilchschokolade
 
-Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
+7.4.1 Wird die Bezeichnung Milchschokolade mit dem Ausdruck «Gianduja»-Haselnuss- oder mit einer von «Gianduja» abgeleiteten Bezeichnung ergänzt, so muss das Erzeugnis aus Milchschokolade hergestellt sein mit:
 
-817.022.17
-
-7.4 Gianduja-Haselnussmilchschokolade
-7.4.1 Wird die Bezeichnung Milchschokolade mit dem Ausdruck «Gianduja»Haselnuss- oder mit einer von «Gianduja» abgeleiteten Bezeichnung ergänzt, so
-muss das Erzeugnis aus Milchschokolade hergestellt sein mit:
-a.
-
-Gesamtmilchtrockenmasse
-
-mindestens 10 Massenprozent (bezogen
-auf den Schokoladeanteil), aus teilweise
-oder vollständig getrockneter Vollmilch,
-teil- oder vollentrahmter Milch, Rahm,
-teilweise oder vollständig getrocknetem
-Rahm, Butter oder Milchfett
-
-b.
-
-fein gemahlene Haselnüsse
-
-mindestens 15 und höchstens 40 Massenprozent (bezogen auf das Endprodukt)
+| a. Gesamtmilchtrockenmasse | mindestens 10 Massenprozent (bezogen auf den Schokoladeanteil), aus teilweise oder vollständig getrockneter Vollmilch, teil- oder vollentrahmter Milch, Rahm, teilweise oder vollständig getrocknetem Rahm, Butter oder Milchfett |
+|---|---|
+| b. fein gemahlene Haselnüsse | mindestens 15 und höchstens 40 Massenprozent (bezogen auf das Endprodukt) |
 
 7.4.2 Folgende Zusätze sind zulässig:
-Mandeln, Haselnüsse und andere Nüsse, ganz oder in Stücken, wenn das Gewicht
-dieser Zusätze, einschliesslich der gemahlenen Haselnüsse, 60 % des Gesamtgewichts des Erzeugnisses nicht übersteigt.
 
-7.5 Rahmschokolade
-Wird in der Bezeichnung «Milchschokolade» das Wort «Milch-» durch das Wort
-«Rahm» ersetzt, so muss das Erzeugnis aus Milchschokolade folgende Merkmale
-aufweisen (Berechnung nach Art. 52):
-Milchfett
+Mandeln, Haselnüsse und andere Nüsse, ganz oder in Stücken, wenn das Gewicht dieser Zusätze, einschliesslich der gemahlenen Haselnüsse, 60 % des Gesamtgewichts des Erzeugnisses nicht übersteigt.
 
-mindestens 5,5 Massenprozent
+### 7.5 Rahmschokolade
 
-7.6 Doppelrahmschokolade
-Wird in der Bezeichnung «Milchschokolade» das Wort «Milch-» durch das Wort
-«Doppelrahm» ersetzt, so muss das Erzeugnis aus Milchschokolade folgende Merkmale aufweisen (Berechnung nach Art. 52):
-Milchfett
+Wird in der Bezeichnung «Milchschokolade» das Wort «Milch-» durch das Wort «Rahm» ersetzt, so muss das Erzeugnis aus Milchschokolade folgende Merkmale aufweisen (Berechnung nach Art. 52):
 
-mindestens 10 Massenprozent
+Milchfett mindestens 5,5 Massenprozent
 
-7.7 Magermilchschokolade
-Wird in der Bezeichnung «Milchschokolade» das Wort «Milch-» durch das Wort
-«Magermilch» ersetzt, so muss das Erzeugnis aus Milchschokolade folgende Merkmale aufweisen (Berechnung nach Art. 52):
-Milchfett
+### 7.6 Doppelrahmschokolade
 
-höchstens 1 Massenprozent
+Wird in der Bezeichnung «Milchschokolade» das Wort «Milch-» durch das Wort «Doppelrahm» ersetzt, so muss das Erzeugnis aus Milchschokolade folgende Merkmale aufweisen (Berechnung nach Art. 52):
 
-61
+Milchfett mindestens 10 Massenprozent
 
-817.022.17
+### 7.7 Magermilchschokolade
 
-Lebensmittel und Gebrauchsgegenstände
+Wird in der Bezeichnung «Milchschokolade» das Wort «Milch-» durch das Wort «Magermilch» ersetzt, so muss das Erzeugnis aus Milchschokolade folgende Merkmale aufweisen (Berechnung nach Art. 52):
 
-8. Haushaltsmilchschokolade
-Erzeugnis aus Kakaoerzeugnissen, Zuckerarten und Milch oder Milcherzeugnissen,
-mit folgenden Merkmalen (Berechnung nach Art. 52):
-a.
+Milchfett höchstens 1 Massenprozent
 
-Gesamtkakaotrockenmasse
+## 8. Haushaltsmilchschokolade
 
-mindestens 20 Massenprozent
+Erzeugnis aus Kakaoerzeugnissen, Zuckerarten und Milch oder Milcherzeugnissen, mit folgenden Merkmalen (Berechnung nach Art. 52):
 
-b.
+| a. Gesamtkakaotrockenmasse | mindestens 20 Massenprozent |
+|---|---|
+| b. entölte oder fettfreie Kakaotrockenmasse | mindestens 2,5 Massenprozent |
+| c. Milchtrockenmasse | mindestens 20 Massenprozent aus teilweise oder vollständig getrockneter Vollmilch, teil- oder vollentrahmter Milch, Rahm, teilweise oder vollständig getrocknetem Rahm, Butter oder Milchfett |
+| d. Milchfett | mindestens 5 Massenprozent |
+| e. Gesamtfettgehalt (aus Kakaobutter und Milchfett) | mindestens 25 Massenprozent |
 
-entölte oder fettfreie Kakaotrockenmasse
+## 9. Weisse Schokolade
 
-mindestens 2,5 Massenprozent
-
-c.
-
-Milchtrockenmasse
-
-mindestens 20 Massenprozent aus teilweise oder vollständig getrockneter Vollmilch, teil- oder vollentrahmter Milch,
-Rahm, teilweise oder vollständig getrocknetem Rahm, Butter oder Milchfett
-
-d.
-
-Milchfett
-
-mindestens 5 Massenprozent
-
-e.
-
-Gesamtfettgehalt (aus Kakaobutter und Milchfett)
-
-mindestens 25 Massenprozent
-
-9. Weisse Schokolade
 Erzeugnis aus Kakaobutter, Zuckerarten, Milch oder Milcherzeugnissen, mit folgenden Merkmalen (Berechnung nach Art. 52):
-a.
 
-Kakaobutter
+| a. Kakaobutter | mindestens 20 Massenprozent |
+|---|---|
+| b. Gesamtmilchtrockenmasse | mindestens 14 Massenprozent aus teilweise oder vollständig getrockneter Vollmilch, teil- oder vollentrahmter Milch, Rahm, teilweise oder vollständig getrocknetem Rahm, Butter oder Milchfett |
+| c. davon Milchfett | mindestens 3,5 Massenprozent |
 
-mindestens 20 Massenprozent
+## 10. Gefüllte Schokolade, Schokolade mit ...füllung
 
-b.
+10.1 Gefüllte Schokolade oder Schokolade mit ...füllung ist ein Lebensmittel, dessen Aussenschicht aus einer der Schokoladen nach den Ziffern 6, 7, 8, 9, 14 und 15 besteht und folgenden festgelegten Mindestgehalt aufweist (Berechnung nach Art. 52):
 
-Gesamtmilchtrockenmasse
+Schokolade nach Ziffern 6, 7, 8, 9, 14 und 15 mindestens 25 Massenprozent
 
-mindestens 14 Massenprozent aus teilweise oder vollständig getrockneter Vollmilch, teil- oder vollentrahmter Milch,
-Rahm, teilweise oder vollständig getrocknetem Rahm, Butter oder Milchfett
+10.2 Backwaren, feine Backwaren oder Feinbackwaren oder Speiseeis, die eine Aussenschicht aufweisen, fallen nicht unter diese Bestimmung.
 
-c.
+## 11. Chocolate a la taza
 
-davon Milchfett
+Erzeugnis aus Kakaoerzeugnissen, Zuckerarten und Mehl oder Weizen-, Reis- oder Maisstärke, mit folgenden Merkmalen:
 
-mindestens 3,5 Massenprozent
+| a. Gesamtkakaotrockenmasse | mindestens 35 Massenprozent |
+|---|---|
+| b. Kakaobutter | mindestens 18 Massenprozent |
+| c. entölte oder fettfreie Kakaotrockenmasse | mindestens 14 Massenprozent |
+| d. Mehl oder Stärke | höchstens 8 Massenprozent |
 
-10. Gefüllte Schokolade, Schokolade mit …füllung
-10.1 Gefüllte Schokolade oder Schokolade mit …füllung ist ein Lebensmittel,
-dessen Aussenschicht aus einer der Schokoladen nach den Ziffern 6, 7, 8, 9, 14 und
-15 besteht und folgenden festgelegten Mindestgehalt aufweist (Berechnung nach
-Art. 52):
-Schokolade nach Ziffern 6, 7, 8, 9, 14 und 15
+## 12. Chocolate familiar a la taza
 
-mindestens 25 Massenprozent
+Erzeugnis aus Kakaoerzeugnissen, Zuckerarten und Mehl oder Weizen-, Reis- oder Maisstärke, mit folgenden Merkmalen:
 
-10.2 Backwaren, feine Backwaren oder Feinbackwaren oder Speiseeis, die eine
-Aussenschicht aufweisen, fallen nicht unter diese Bestimmung.
+| a. Gesamtkakaotrockenmasse | mindestens 30 Massenprozent |
+|---|---|
+| b. Kakaobutter | mindestens 18 Massenprozent |
+| c. entölte oder fettfreie Kakaotrockenmasse | mindestens 12 Massenprozent |
+| d. Mehl oder Stärke | höchstens 18 Massenprozent |
 
-62
+## 13. Pralinés, Pralinen
 
-Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
-
-817.022.17
-
-11. Chocolate a la taza
-Erzeugnis aus Kakaoerzeugnissen, Zuckerarten und Mehl oder Weizen-, Reis- oder
-Maisstärke, mit folgenden Merkmalen:
-a.
-
-Gesamtkakaotrockenmasse
-
-mindestens 35 Massenprozent
-
-b.
-
-Kakaobutter
-
-mindestens 18 Massenprozent
-
-c.
-
-entölte oder fettfreie Kakaotrockenmasse
-
-mindestens 14 Massenprozent
-
-d.
-
-Mehl oder Stärke
-
-höchstens 8 Massenprozent
-
-12. Chocolate familiar a la taza
-Erzeugnis aus Kakaoerzeugnissen, Zuckerarten und Mehl oder Weizen-, Reis- oder
-Maisstärke, mit folgenden Merkmalen:
-a.
-
-Gesamtkakaotrockenmasse
-
-mindestens 30 Massenprozent
-
-b.
-
-Kakaobutter
-
-mindestens 18 Massenprozent
-
-c.
-
-entölte oder fettfreie Kakaotrockenmasse
-
-mindestens 12 Massenprozent
-
-Mehl oder Stärke
-
-höchstens 18 Massenprozent
-
-d.
-
-13. Pralinés, Pralinen
 13.1 Pralinés oder Pralinen sind Lebensmittel in mundgerechter Grösse aus:
-a.
 
-gefüllter Schokolade;
+- a. gefüllter Schokolade;
+- b. einer einzigen Schokoladenart nach den Ziffern 6, 7, 8, 9, 14 und 15;
+- c. zusammengesetzten Schichten von Schokoladen nach den Ziffern 6, 7, 8, 9, 14 und 15 und Schichten aus anderen Lebensmitteln; der Anteil der verwendeten Schokoladen beträgt mindestens 25 Massenprozent (Berechnung nach Art. 52); oder
+- d. einem Gemisch aus Schokoladen nach den Ziffern 6, 7, 8, 9, 14 und 15 und anderen Lebensmitteln; der Anteil der verwendeten Schokoladen beträgt mindestens 25 Massenprozent (Berechnung nach Art. 52).
 
-b.
+## 14. Dunkle Schokoladeüberzugsmasse, dunkle Kuvertüre oder dunkle Couverture
 
-einer einzigen Schokoladenart nach den Ziffern 6, 7, 8, 9, 14 und 15;
-
-c.
-
-zusammengesetzten Schichten von Schokoladen nach den Ziffern 6, 7, 8, 9,
-14 und 15 und Schichten aus anderen Lebensmitteln; der Anteil der verwendeten Schokoladen beträgt mindestens 25 Massenprozent (Berechnung nach
-Art. 52); oder
-
-d.
-
-einem Gemisch aus Schokoladen nach den Ziffern 6, 7, 8, 9, 14 und 15 und
-anderen Lebensmitteln; der Anteil der verwendeten Schokoladen beträgt
-mindestens 25 Massenprozent (Berechnung nach Art. 52).
-
-14. Dunkle Schokoladeüberzugsmasse, dunkle Kuvertüre oder
-dunkle Couverture
 Erzeugnis aus Schokolade mit folgenden Merkmalen:
-a.
 
-Kakaobutter
+- a. Kakaobutter mindestens 31 Massenprozent
+- b. entölte Kakaotrockenmasse mindestens 16 Massenprozent
 
-mindestens 31 Massenprozent
+## 15. Weisse Schokoladeüberzugsmasse, weisse Kuvertüre oder weisse Couverture
 
-b.
-
-entölte Kakaotrockenmasse
-
-mindestens 16 Massenprozent
-
-63
-
-817.022.17
-
-Lebensmittel und Gebrauchsgegenstände
-
-15. Weisse Schokoladeüberzugsmasse, weisse Kuvertüre oder
-weisse Couverture
 Erzeugnis aus weisser Schokolade mit folgenden Merkmalen:
-Fettgehalt
 
-mindestens 31 Massenprozent
+Fettgehalt mindestens 31 Massenprozent
 
-16. Schokolade-Konfiseriewaren
-Schokolade-Konfiseriewaren, mit Ausnahme von Pralinés, sind Erzeugnisse wie
-Bouchées, Branches oder kleine Stengel, denen Schokolade nach den Ziffern 6.1,
-7.1, 7.5–7.7, 8 und 9 oder Kakaobutter zugesetzt sind oder die Schokoladeüberzugsmasse überzogen sind. Sie weisen mindestens eines der folgenden Merkmale
-auf:
-a.
+## 16. Schokolade-Konfiseriewaren
 
-Schokolade
-(Ziff. 6.1, 7.1, 7.5–7.7, 8 und 9)
+Schokolade-Konfiseriewaren, mit Ausnahme von Pralinés, sind Erzeugnisse wie Bouchées, Branches oder kleine Stengel, denen Schokolade nach den Ziffern 6.1, 7.1, 7.5–7.7, 8 und 9 oder Kakaobutter zugesetzt sind oder die Schokoladeüberzugsmasse überzogen sind. Sie weisen mindestens eines der folgenden Merkmale auf:
 
-mindestens 10 Massenprozent
+| a. Schokolade <br>(Ziff. 6.1, 7.1, 7.5–7.7, 8 und 9) | mindestens 10 Massenprozent |
+|---|---|
+| b. Kakaobutter | mindestens 10 Massenprozent |
+| c. Schokoladeüberzugsmasse (Ziff. 6.3, 7.3, 14 und 15) | mindestens 20 Massenprozent |
 
-b.
+## 17. Produkte zur Herstellung von Kakaogetränken
 
-Kakaobutter
+Produkte zur Herstellung von Kakaogetränken sind Mischungen aus Kakaopulver oder fettarmem Kakaopulver in Form von Pulver, Granulat oder Lösung (Konzentrat) mit Zutaten wie Zuckerarten, Milch oder Milchbestandteilen.
 
-mindestens 10 Massenprozent
+## 18. Wasserglasuren
 
-c.
-
-Schokoladeüberzugsmasse
-(Ziff. 6.3, 7.3, 14 und 15)
-
-mindestens 20 Massenprozent
-
-17. Produkte zur Herstellung von Kakaogetränken
-Produkte zur Herstellung von Kakaogetränken sind Mischungen aus Kakaopulver
-oder fettarmem Kakaopulver in Form von Pulver, Granulat oder Lösung (Konzentrat) mit Zutaten wie Zuckerarten, Milch oder Milchbestandteilen.
-
-18. Wasserglasuren
 Wasserglasuren sind Mischungen aus Kakao oder Schokolade, Zucker und Wasser.
 
-19. Fettglasuren
-Fettglasuren sind Mischungen aus Kakao oder Schokolade, Zucker und Pflanzenoder Milchfett.
+## 19. Fettglasuren
 
-64
-
-817.022.17
-
-Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
+Fettglasuren sind Mischungen aus Kakao oder Schokolade, Zucker und Pflanzen- oder Milchfett.
 
 Anhang 7
+
 (Art. 51 Abs. 2)
 
-In Schokoladen zulässige pflanzliche Fette ausser Kakaobutter
-1.
+# In Schokoladen zulässige pflanzliche Fette ausser Kakaobutter
 
-Die pflanzlichen Fette sind einzeln oder als Mischungen Kakaobutteräquivalente und entsprechen folgenden Kriterien:
+- 1. Die pflanzlichen Fette sind einzeln oder als Mischungen Kakaobutteräquivalente und entsprechen folgenden Kriterien:
+- 1.1 Es sind nicht-laurinsäurehaltige pflanzliche Fette, die reich an symmetrischen, einfach ungesättigten Triglyceriden vom Typ POP, POSt und StOSt[^32] sind.
+- 1.2 Sie sind mit Kakaobutter in jedem Verhältnis mischbar und mit deren physikalischen Eigenschaften kompatibel (Schmelzpunkt und Kristallisierungstemperatur, Schmelzgeschwindigkeit, Notwendigkeit einer Temperierung).
+- 1.3 Sie werden nur durch die Verfahren der Raffination oder Fraktionierung gewonnen; eine enzymatische Veränderung der Triglyceridstruktur ist ausgeschlossen.
+- 2. In Übereinstimmung mit den Kriterien nach Ziffer 1 können die folgenden pflanzlichen Fette, gewonnen aus den nachstehend aufgeführten Pflanzen, verwendet werden:
 
-1.1
+| übliche Bezeichnung der pflanzlichen Fette | wissenschaftliche Bezeichnung der Pflanzen, aus denen die nebenstehenden Fette gewonnen werden können |
+|---|---|
+| Illipe, Borneo-Talg, Tengkawang | Shorea spp. |
+| Sal | Shorea robusta |
+| Palmöl | Elaeis guineensis <br>Elaeis olifera |
+| Shea | Butyrospermum parkii |
+| Kokum gurgi | Garcinia indica |
+| Mangokern | Mangifera indica |
 
-Es sind nicht-laurinsäurehaltige pflanzliche Fette, die reich an symmetrischen, einfach ungesättigten Triglyceriden vom Typ POP, POSt und StOSt25
-sind.
-
-1.2
-
-Sie sind mit Kakaobutter in jedem Verhältnis mischbar und mit deren physikalischen Eigenschaften kompatibel (Schmelzpunkt und Kristallisierungstemperatur, Schmelzgeschwindigkeit, Notwendigkeit einer Temperierung).
-
-1.3
-
-Sie werden nur durch die Verfahren der Raffination oder Fraktionierung gewonnen; eine enzymatische Veränderung der Triglyceridstruktur ist ausgeschlossen.
-
-2.
-
-In Übereinstimmung mit den Kriterien nach Ziffer 1 können die folgenden
-pflanzlichen Fette, gewonnen aus den nachstehend aufgeführten Pflanzen,
-verwendet werden:
-
-3.
-
-25
-
-übliche Bezeichnung der pflanzlichen Fette
-
-wissenschaftliche Bezeichnung der Pflanzen,
-aus denen die nebenstehenden Fette gewonnen
-werden können
-
-Illipe, Borneo-Talg, Tengkawang
-
-Shorea spp.
-
-Sal
-
-Shorea robusta
-
-Palmöl
-
-Elaeis guineensis
-Elaeis olifera
-
-Shea
-
-Butyrospermum parkii
-
-Kokum gurgi
-
-Garcinia indica
-
-Mangokern
-
-Mangifera indica
-
-In Schokolade, die für die Herstellung von Eiscreme und ähnlichen gefrorenen Erzeugnissen verwendet wird, ist die Verwendung von Kokosnussöl zulässig.
-
-P (Palmitinsäure); O (Oelsäure), St (Stearinsäure)
-
-65
-
-817.022.17
-
-Lebensmittel und Gebrauchsgegenstände
+- 3. In Schokolade, die für die Herstellung von Eiscreme und ähnlichen gefrorenen Erzeugnissen verwendet wird, ist die Verwendung von Kokosnussöl zulässig.
 
 Anhang 8
+
 (Art. 57 Abs. 3 und 59)
 
-Anforderungen an Konditorei- und Zuckerwaren
-1. Marzipan
-a.
+# Anforderungen an Konditorei- und Zuckerwaren
 
-Gehalt an Zuckerarten
+## 1. Marzipan
 
-max. 68 Massenprozent
+- a. Gehalt an Zuckerarten max. 68 Massenprozent
+- b. Wassergehalt max. 12,5 Massenprozent
 
-b.
+## 2. Persipan
 
-Wassergehalt
+- a. Gehalt an Zuckerarten max. 74 Massenprozent
+- b. Wassergehalt max. 8 Massenprozent
+- c. Stärkezusatz max. 0,2 Massenprozent
 
-max. 12,5 Massenprozent
+## 3. Milchbonbon
 
-2. Persipan
-a.
+Gehalt an Milchfett min. 2,5 Massenprozent
 
-Gehalt an Zuckerarten
+## 4. Rahmbonbon
 
-max. 74 Massenprozent
-
-b.
-
-Wassergehalt
-
-max. 8
-
-c.
-
-Stärkezusatz
-
-max. 0,2 Massenprozent
-
-Massenprozent
-
-3. Milchbonbon
-Gehalt an Milchfett
-
-min. 2,5 Massenprozent
-
-4. Rahmbonbon
-Gehalt an Milchfett
-
-66
-
-min. 4
-
-Massenprozent
-
-Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
-
-817.022.17
+Gehalt an Milchfett min. 4 Massenprozent
 
 Anhang 9
+
 (Art. 80, 81 Abs. 1, 82 Abs. 1 und 2)
 
-Zuckerarten
-1. Zucker oder Weisszucker
-Gereinigte und kristallisierte Saccharose von einwandfreier und handelsüblicher
-Qualität mit folgenden Merkmalen:
-a.
+# Zuckerarten
 
-Polarisation
+## 1. Zucker oder Weisszucker
 
-min. 99,7 °Z
+Gereinigte und kristallisierte Saccharose von einwandfreier und handelsüblicher Qualität mit folgenden Merkmalen:
 
-b.
+| a. Polarisation | min. 99,7 °Z |
+|---|---|
+| b. Gehalt an Invertzucker | max. 0,04 Massenprozent |
+| c. Verlust beim Trocknen | max. 0,06 Massenprozent |
 
-Gehalt an Invertzucker
+## 2. Halbweisszucker
 
-max. 0,04 Massenprozent
+Gereinigte und kristallisierte Saccharose von einwandfreier und handelsüblicher Qualität mit folgenden Merkmalen:
 
-c.
+| a. Polarisation | min. 99,5 °Z |
+|---|---|
+| b. Gehalt an Invertzucker | max. 0,1 Massenprozent |
+| c. Verlust beim Trocknen | max. 0,1 Massenprozent |
 
-Verlust beim Trocknen
+## 3. Rohzucker
 
-max. 0,06 Massenprozent
+Rohzucker ist teilweise gereinigte Saccharose, die aus teilweise gereinigtem Zuckersaft kristallisiert wurde ohne weitere Reinigung ausser der Zentrifugation oder der Trocknung. Charakteristisch sind die mit einem Melassefilm überzogenen Saccharosekristalle.
 
-2. Halbweisszucker
-Gereinigte und kristallisierte Saccharose von einwandfreier und handelsüblicher
-Qualität mit folgenden Merkmalen:
-a.
+## 4. Flüssigzucker
 
-Polarisation
-
-min. 99,5 °Z
-
-b.
-
-Gehalt an Invertzucker
-
-max. 0,1 Massenprozent
-
-c.
-
-Verlust beim Trocknen
-
-max. 0,1 Massenprozent
-
-3. Rohzucker
-Rohzucker ist teilweise gereinigte Saccharose, die aus teilweise gereinigtem Zuckersaft kristallisiert wurde ohne weitere Reinigung ausser der Zentrifugation oder
-der Trocknung. Charakteristisch sind die mit einem Melassefilm überzogenen Saccharosekristalle.
-
-4. Flüssigzucker
 Wässrige Lösung von Saccharose mit folgenden Merkmalen:
-a.
 
-Trockenmasse
+| a. Trockenmasse | min. 62 Massenprozent |
+|---|---|
+| b. Gehalt an Invertzucker (Verhältnis von Fruktose zu Glukose: 1,0 ± 0,2) | max. 3 Massenprozent (bezogen auf die Trockenmasse) |
+| c. Leitfähigkeitsasche | max. 0,1 Massenprozent (bezogen auf die Trockenmasse) |
 
-min. 62
+## 5. Invertflüssigzucker
 
-Massenprozent
+Wässrige Lösung von teilweise durch Hydrolyse invertierter Saccharose, in der der Anteil an Invertzucker nicht vorherrscht und die die folgenden Merkmalen aufweist:
 
-b.
+| a. Trockenmasse | min. 62 Massenprozent |
+|---|---|
+| b. Gehalt an Invertzucker (Verhältnis von Fruktose zu Glukose: 1,0 ± 0,1) | min. 3 Massenprozent (bezogen auf die Trockenmasse) |
+| [tab] | max. 50 Massenprozent (bezogen auf die Trockenmasse) |
+| c. Leitfähigkeitsasche | max. 0,4 Massenprozent (bezogen auf die Trockenmasse) |
 
-Gehalt an Invertzucker (Verhältnis
-max. 3 Massenprozent
-von Fruktose zu Glukose: 1,0 ± 0,2)
-(bezogen auf die Trockenmasse)
+## 6. Invertzuckersirup
 
-c.
+Wässrige, auch kristallisierte Lösung von teilweise durch Hydrolyse invertierter Saccharose, die den folgenden Anforderungen entspricht:
 
-Leitfähigkeitsasche
+| a. Trockenmasse | min. 62 Massenprozent |
+|---|---|
+| b. Gehalt an Invertzucker (Verhältnis von Fruktose zu Glukose: 1,0 ± 0,1) | über 50 Massenprozent (bezogen auf die Trockenmasse) |
+| c. Leitfähigkeitsasche | max. 0,4 Massenprozent (bezogen auf die Trockenmasse) |
 
-max. 0,1 Massenprozent
-(bezogen auf die Trockenmasse)
+## 7. Glukosesirup
 
-67
+Gereinigte und konzentrierte Lösung von zur Ernährung geeigneten, aus Stärke oder Inulin gewonnenen Sacchariden mit folgenden Merkmalen:
 
-817.022.17
+| a. Trockenmasse | min. 70 Massenprozent |
+|---|---|
+| b. Dextroseäquivalent | min. 20 Massenprozent, (bezogen auf die Trockenmasse) in D-Glukose ausgedrückt |
+| c. Sulfatasche | max. 1 Massenprozent (bezogen auf die Trockenmasse) |
+| d. Gehalt an Fruktose | max. 5 Massenprozent (bezogen auf die Trockenmasse) |
 
-Lebensmittel und Gebrauchsgegenstände
+## 8. getrockneter Glukosesirup
 
-5. Invertflüssigzucker
-Wässrige Lösung von teilweise durch Hydrolyse invertierter Saccharose, in der der
-Anteil an Invertzucker nicht vorherrscht und die die folgenden Merkmalen aufweist:
-a.
-
-Trockenmasse
-
-min. 62
-
-b.
-
-Gehalt an Invertzucker (Verhältnis
-min. 3 Massenprozent
-von Fruktose zu Glukose: 1,0 ± 0,1)
-(bezogen auf die Trockenmasse)
-max. 50
-
-c.
-
-Leitfähigkeitsasche
-
-Massenprozent
-
-Massenprozent
-(bezogen auf die Trockenmasse)
-
-max. 0,4 Massenprozent
-(bezogen auf die Trockenmasse)
-
-6. Invertzuckersirup
-Wässrige, auch kristallisierte Lösung von teilweise durch Hydrolyse invertierter
-Saccharose, die den folgenden Anforderungen entspricht:
-a.
-
-Trockenmasse
-
-min. 62
-
-Massenprozent
-
-b.
-
-Gehalt an Invertzucker (Verhältnis
-über 50 Massenprozent
-von Fruktose zu Glukose: 1,0 ± 0,1)
-(bezogen auf die Trockenmasse)
-
-c.
-
-Leitfähigkeitsasche
-
-max. 0,4 Massenprozent
-(bezogen auf die Trockenmasse)
-
-7. Glukosesirup
-Gereinigte und konzentrierte Lösung von zur Ernährung geeigneten, aus Stärke oder
-Inulin gewonnenen Sacchariden mit folgenden Merkmalen:
-
-68
-
-a.
-
-Trockenmasse
-
-min. 70 Massenprozent
-
-b.
-
-Dextroseäquivalent
-
-min. 20 Massenprozent,
-(bezogen auf die Trockenmasse) in D-Glukose ausgedrückt
-
-c.
-
-Sulfatasche
-
-max. 1 Massenprozent
-(bezogen auf die Trockenmasse)
-
-d.
-
-Gehalt an Fruktose
-
-max. 5 Massenprozent
-(bezogen auf die Trockenmasse)
-
-Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
-
-817.022.17
-
-8. getrockneter Glukosesirup
 Teilweise getrockneter Glukosesirup mit folgenden Merkmalen:
-a.
 
-Trockenmasse
+| a. Trockenmasse | min. 93 Massenprozent |
+|---|---|
+| b. Dextroseäquivalent | min. 20 Massenprozent (bezogen auf die Trockenmasse), in D-Glukose ausgedrückt |
+| c. Sulfatasche | max. 1 Massenprozent (bezogen auf die Trockenmasse) |
+| d. Gehalt an Fruktose | max. 5 Massenprozent (bezogen auf die Trockenmasse) |
 
-min. 93 Massenprozent
+## 9. Glukose, Traubenzucker oder Dextrose, kristallwasserhaltig
 
-b.
+Gereinigte und kristallisierte D-Glukose mit einem Molekül Kristallwasser, die die folgenden Merkmale aufweist:
 
-Dextroseäquivalent
+| a. Gehalt an D-Glukose (Dextrose) | min. 99,5 Massenprozent (bezogen auf die Trockenmasse) |
+|---|---|
+| b. Trockenmasse | min. 90 Massenprozent |
+| c. Sulfatasche | max. 0,25 Massenprozent (bezogen auf die Trockenmasse) |
 
-min. 20 Massenprozent
-(bezogen auf die Trockenmasse), in D-Glukose ausgedrückt
+## 10. Glukose, Traubenzucker oder Dextrose, kristallwasserfrei
 
-c.
-
-Sulfatasche
-
-max. 1 Massenprozent
-(bezogen auf die Trockenmasse)
-
-d.
-
-Gehalt an Fruktose
-
-max. 5 Massenprozent
-(bezogen auf die Trockenmasse)
-
-9. Glukose, Traubenzucker oder Dextrose, kristallwasserhaltig
-Gereinigte und kristallisierte D-Glukose mit einem Molekül Kristallwasser, die die
-folgenden Merkmale aufweist:
-a.
-
-Gehalt an D-Glukose (Dextrose)
-
-min. 99,5 Massenprozent
-(bezogen auf die Trockenmasse)
-
-b.
-
-Trockenmasse
-
-min. 90
-
-c.
-
-Sulfatasche
-
-max. 0,25 Massenprozent
-(bezogen auf die Trockenmasse)
-
-Massenprozent
-
-10. Glukose, Traubenzucker oder Dextrose, kristallwasserfrei
 Gereinigte und kristallisierte D-Glukose ohne Kristallwasser mit folgenden Merkmalen:
-a.
 
-Gehalt an Glukose
+| a. Gehalt an Glukose | min. 99,5 Massenprozent (bezogen auf die Trockenmasse) |
+|---|---|
+| b. Trockenmasse | min. 98 Massenprozent |
+| c. Sulfatasche | max. 0,25 Massenprozent (bezogen auf die Trockenmasse) |
 
-min. 99,5 Massenprozent
-(bezogen auf die Trockenmasse)
+## 11. Fruchtzucker, Fruktose oder Laevulose
 
-b.
-
-Trockenmasse
-
-min. 98
-
-c.
-
-Sulfatasche
-
-max. 0,25 Massenprozent
-(bezogen auf die Trockenmasse)
-
-Massenprozent
-
-69
-
-817.022.17
-
-Lebensmittel und Gebrauchsgegenstände
-
-11. Fruchtzucker, Fruktose oder Laevulose
 Gereinigte und kristallisierte D-Fruktose mit folgenden Merkmalen:
-a.
 
-Gehalt an Fruktose
+| a. Gehalt an Fruktose | min. 98 Massenprozent (bezogen auf die Trockenmasse) |
+|---|---|
+| b. Trockenmasse | min. 99,5 Massenprozent |
+| c. Sulfatasche | max. 0,1 Massenprozent (bezogen auf die Trockenmasse) |
+| d. Gehalt an Glukose | max. 0,5 Massenprozent |
 
-min. 98
+## 12. Milchzucker oder Laktose
 
-Massenprozent
-(bezogen auf die Trockenmasse)
+12.1 Milchzucker oder Laktose ist eine in der Milch natürlicherweise vorkommende Zuckerart, die üblicherweise aus Molke gewonnen wird und die folgenden Merkmale aufweist:
 
-b.
-
-Trockenmasse
-
-min. 99,5 Massenprozent
-
-c.
-
-Sulfatasche
-
-max. 0,1 Massenprozent
-(bezogen auf die Trockenmasse)
-
-d.
-
-Gehalt an Glukose
-
-max. 0,5 Massenprozent
-
-12. Milchzucker oder Laktose
-12.1 Milchzucker oder Laktose ist eine in der Milch natürlicherweise vorkommende
-Zuckerart, die üblicherweise aus Molke gewonnen wird und die folgenden Merkmale aufweist:
-Gehalt an wasserfreier Laktose
-
-min. 99 Massenprozent
-(bezogen auf die Trockenmasse)
+| Gehalt an wasserfreier Laktose | min. 99 Massenprozent (bezogen auf die Trockenmasse) |
+|---|---|
 
 12.2 Sie kann wasserfrei sein, ein Molekül Kristallwasser enthalten oder eine Mischung von beiden Formen darstellen.
 
-13. Malzzucker oder Maltose
+## 13. Malzzucker oder Maltose
+
 Malzzucker oder Maltose ist die Zuckerart, die durch enzymatische Spaltung stärkehaltiger Rohstoffe gewonnen wird.
 
-70
-
-Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
-
-817.022.17
-
 Anhang 10
+
 (Art. 83 Abs. 2, 85 Abs. 5, 86 und 90)
 
-Erzeugnisse aus Zuckerarten oder Fruchtsüsse
-1. Fruchtsüsse
-a.
+# Erzeugnisse aus Zuckerarten oder Fruchtsüsse
 
-Trockenmasse
+## 1. Fruchtsüsse
 
-min. 70
+| a. Trockenmasse | min. 70 Massenprozent |
+|---|---|
+| b. Asche | max. 0,18 Massenprozent |
 
-b.
+## 2. Zuckerarten in tablettierter Form
 
-Asche
-
-max. 0,18 Massenprozent
-
-Massenprozent
-
-2. Zuckerarten in tablettierter Form
-Gehalt an Kakaobutter, Stärke und zulässigen Zusatzstoffen
-
-max. 5 Massenprozent
-
-71
-
-817.022.17
-
-Lebensmittel und Gebrauchsgegenstände
+| Gehalt an Kakaobutter, Stärke und zulässigen Zusatzstoffen | max. 5 Massenprozent |
+|---|---|
 
 Anhang 11
+
 (Art. 92, 97, 100, 111 und 115)
 
-Anforderungen an Speisesalz, würzende Zutaten und Saucen
-1. Speisesalz
-a.
+# Anforderungen an Speisesalz, würzende Zutaten und Saucen
 
-unlösliche Begleitstoffe
+## 1. Speisesalz
 
-b.
+| a. unlösliche Begleitstoffe | höchstens 1 Massenprozent (bezogen auf die Trockenmasse) |
+|---|---|
+| b. Natriumchlorid (nur bei Speisesalz, das nicht aus Meerwasser gewonnen wurde) | mindestens 97 Massenprozent (bezogen auf die Trockenmasse) |
 
-Natriumchlorid (nur bei Speisesalz, das nicht aus Meerwasser
-gewonnen wurde)
+## 2. Speisesalz mit besonderen Zusätzen
 
-höchstens 1 Massenprozent
-(bezogen auf die Trockenmasse)
-mindestens 97 Massenprozent
-(bezogen auf die Trockenmasse)
+Gehalt an Speisesalz mindestens 40 Massenprozent
 
-2. Speisesalz mit besonderen Zusätzen
-Gehalt an Speisesalz
+## 3. Curry
 
-mindestens 40 Massenprozent
+- a. Speisesalz höchstens 5 Massenprozent
+- b. andere Zutaten höchstens 10 Massenprozent
 
-3. Curry
-a.
+## 4. Vanillezucker
 
-Speisesalz
+| Gehalt an getrockneter Vanillefrucht oder dieser Menge entsprechendem Extrakt | min. 10 Massenprozent |
+|---|---|
 
-höchstens 5 Massenprozent
+## 5. Vanillinzucker
 
-b.
+Gehalt an Vanillin min. 2 Massenprozent
 
-andere Zutaten
+## 6. Würze
 
-höchstens 10 Massenprozent
+| a. Dichte | mindestens 1220 kg/m<sup>3</sup> (20 °C) |
+|---|---|
+| b. Aminosäure-Stickstoff | mindestens 1,3 Massenprozent (bezogen auf die Trockenmasse) |
+| c. Gesamtstickstoff | mindestens 4 Massenprozent (bezogen auf die Trockenmasse) |
+| d. Speisesalzgehalt | höchstens 50 Massenprozent (bezogen auf die Trockenmasse) |
 
-4. Vanillezucker
-Gehalt an getrockneter Vanillefrucht oder
-dieser Menge entsprechendem Extrakt
-min. 10 Massenprozent
+## 7. Senf
 
-5. Vanillinzucker
-Gehalt an Vanillin
+| Gehalt an Reis- und Stärkemehl | höchstens 10 Massenprozent (bezogen auf die Trockensubstanz) |
+|---|---|
 
-min. 2 Massenprozent
+## 8. Sojasauce
 
-6. Würze
-
-72
-
-a.
-
-Dichte
-
-mindestens 1220 kg/m3 (20 °C)
-
-b.
-
-Aminosäure-Stickstoff
-
-mindestens 1,3 Massenprozent (bezogen auf die Trockenmasse)
-
-c.
-
-Gesamtstickstoff
-
-mindestens 4 Massenprozent (bezogen auf die Trockenmasse)
-
-d.
-
-Speisesalzgehalt
-
-höchstens 50 Massenprozent (bezogen auf die Trockenmasse)
-
-Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz. V des EDI
-
-817.022.17
-
-7. Senf
-Gehalt an Reis- und Stärkemehl
-
-höchstens 10 Massenprozent (bezogen auf die Trockensubstanz)
-
-8. Sojasauce
-a.
-
-Aminosäure-Stickstoff
-
-mindestens 0,4 Massenprozent
-
-b.
-
-Gesamtstickstoff
-
-mindestens 1 Massenprozent
-
-c.
-
-Trockensubstanz
-
-mindestens 25 Massenprozent
-
-73
-
-817.022.17
-
-Lebensmittel und Gebrauchsgegenstände
+- a. Aminosäure-Stickstoff mindestens 0,4 Massenprozent
+- b. Gesamtstickstoff mindestens 1 Massenprozent
+- c. Trockensubstanz mindestens 25 Massenprozent
 
 Anhang 12
+
 (Art. 120 Abs. 2)
 
-Für die Tofuherstellung zulässige Koagulierungsmittel
-Bei der Herstellung von Tofu dürfen zur Koagulierung folgende Mittel verwendet
-werden:
-1.
+# Für die Tofuherstellung zulässige Koagulierungsmittel
 
-74
+Bei der Herstellung von Tofu dürfen zur Koagulierung folgende Mittel verwendet werden:
 
-Nigari, Magnesiumchlorid und Magnesiumsulfat
+- 1. Nigari, Magnesiumchlorid und Magnesiumsulfat
+- 2. Kalziumsulfat, Kalziumchlorid
+- 3. Magnesiumchlorid,
+- 4. Glucono-delta-Lacton
+- 5. Genusssäuren
+- 6. Kulturen von gesundheitlich unbedenklichen Milchsäurebakterien
 
-2.
-
-Kalziumsulfat, Kalziumchlorid
-
-3.
-
-Magnesiumchlorid,
-
-4.
-
-Glucono-delta-Lacton
-
-5.
-
-Genusssäuren
-
-6.
-
-Kulturen von gesundheitlich unbedenklichen Milchsäurebakterien
+[^1]: SR 817.02
+[^2]: SR 817.022.41
+[^3]: Fassung gemäss Ziff. I der V des EDI vom 28. März 2018, in Kraft seit 1. Mai 2018 (AS 2018 1247).
+[^4]: SR 817.022.16
+[^5]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2353).
+[^6]: Siehe Fussnote zu Art. 10 Abs. 2.
+[^7]: SR 817.022.16
+[^8]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2353).
+[^9]: SR 817.022.12
+[^10]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2353).
+[^11]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2353).
+[^12]: SR 817.022.16
+[^13]: Eingefügt durch Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2353).
+[^14]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2353).
+[^15]: Aufgehoben durch Ziff. I der V des EDI vom 27. Mai 2020, mit Wirkung seit 1. Juli 2020 (AS 2020 2353).
+[^16]: SR 817.022.16
+[^17]: SR 817.022.2
+[^18]: SR 817.022.16
+[^19]: Fassung gemäss Ziff. I der V des EDI vom 28. März 2018, in Kraft seit 1. Mai 2018 (AS 2018 1247).
+[^20]: Fassung gemäss Ziff. I der V des EDI vom 28. März 2018, in Kraft seit 1. Mai 2018 (AS 2018 1247).
+[^21]: SR 817.022.12
+[^22]: SR 817.022.16
+[^23]: SR 817.022.16
+[^24]: [AS 2005 5909, 2006 4913, 2009 1977 2565, 2010 885]
+[^25]: [AS 2005 5941, 2006 4917, 2009 1995]
+[^26]: [AS 2005 6009, 2006 4941, 2008 993, 2009 1023, 2013 4943, 2015 1053 3403]
+[^27]: [AS 2005 6017, 2008 995]
+[^28]: [AS 2005 6033, 2006 4945, 2008 1007, 2010 4631, 2012 5427]
+[^29]: [AS 2005 6087, 2006 4965, 2010 4639, 2013 4975]
+[^30]: Eingefügt durch Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2353).
+[^31]: Verordnung (EWG) Nr. 2568/91 der Kommission vom 11. Juli 1991 über die Merkmale von Olivenölen und Oliventresterölen sowie die Verfahren zu ihrer Bestimmung, ABl. L 248 vom 5.9.1991, S. 1; zuletzt geändert durch Durchführungsverordnung (EU) 2019/1604, ABl. L 250 vom 30.9.2019, S. 14.
+[^32]: P (Palmitinsäure); O (Oelsäure), St (Stearinsäure)
