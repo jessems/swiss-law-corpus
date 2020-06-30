@@ -4,8 +4,8 @@ sr: "814.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122"
 title: "Bundesgesetz vom 7. Oktober 1983 über den Umweltschutz (Umweltschutzgesetz, USG)"
 lang: "rm"
-version: "2020-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122/20200301/rm/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1122_1122_1122-20200301-rm-pdf-a.pdf"
+version: "2020-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122/20200701/rm/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1122_1122_1122-20200701-rm-pdf-a.pdf"
 format: "pdf"
 ---
 

@@ -4,8 +4,8 @@ sr: "814.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122"
 title: "Bundesgesetz vom 7. Oktober 1983 über den Umweltschutz (Umweltschutzgesetz, USG)"
 lang: "en"
-version: "2020-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122/20200301/en/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1122_1122_1122-20200301-en-pdf-a.pdf"
+version: "2020-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122/20200701/en/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1122_1122_1122-20200701-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ provided for information purposes only and has no legal force.
 Federal Act
 on the Protection of the Environment
 (Environmental Protection Act, EPA)
-of 7 October 1983 (Status as of 1 March 2020)
+of 7 October 1983 (Status as of 1 July 2020)
 
 The Federal Assembly of the Swiss Confederation,
 based on the Article 74 paragraphs 1 of the Federal Constitution1,2
@@ -210,7 +210,7 @@ landscape protection, waters protection, protection against natural hazards, for
 conservation, hunting, fishing, gene technology and climate protection.19
 9 Biogenic motor and thermal fuels are liquid or gaseous motor and thermal fuels
 
-that are produced from biomass or other renewable energy sources.20 21
+that are produced from biomass or other renewable energy sources.20
 
 Art. 8
 
@@ -218,7 +218,7 @@ Assessment of effects
 
 Effects are assessed individually, collectively and according to their actions in
 combination.
-Art. 922
+Art. 921
 Art. 10
 
 Disaster prevention
@@ -226,7 +226,7 @@ Disaster prevention
 1 Any person who operates or intends to operate installations which, in exceptional
 
 circumstances, could seriously damage people or their natural environment must
-take the measures required to protect the population and the environment.23 In
+take the measures required to protect the population and the environment.22 In
 particular, suitable sites must be chosen, the required safety distances must be observed, technical safety measures must be taken and the monitoring of the installation and organisation of the alarm system must be ensured.
 
 2 The cantons coordinate the services responsible for disaster prevention and desig-
@@ -234,7 +234,7 @@ particular, suitable sites must be chosen, the required safety distances must be
 nate a reporting agency.
 3 The operator of the installation must immediately report any extraordinary event to
 
-the reporting agency.24
+the reporting agency.23
 4 The Federal Council may prohibit by ordinance certain production methods and the
 
 keeping of certain stocks if there is no other way of protecting the population and the
@@ -242,19 +242,20 @@ natural environment adequately.
 
 19
 20
+
 21
 22
 23
-24
 
 4
 
 Inserted by Art. 2 No I of the FD of 27 Sept. 2013 (Aarhus Convention), in force since 1
 June 2014 (AS 2014 1021; BBl 2012 4323).
-Corrected by the Federal Assembly Drafting Committee (Art. 58 para. 1 ParlA;
-SR 171.10).
-Inserted by the Annex to the FA of 21 March 2014, in force from 1 Aug. 2016 until
-30 June 2020 (AS 2016 2661; BBl 2013 5737 5783).
+Inserted by the Annex to the FA of 21 March 2014 (AS 2016 2661; BBl 2013 5737
+5783). Amended by No I 3 of the FA of 20 Dec. 2019 on the Extension of the Time Limit
+for Tax Relief for Natural Gas, Liquid Gas and Biogenic Fuels and on the Amendment of
+the Federal Act on the Reduction of CO2 Emissions, in force from 1 July 2020 to 31 Dec.
+2023 (AS 2020 1269; BBl 2019 5679 5813).
 Repealed by No I of the FA of 20 Dec. 2006, with effect from 1 July 2007
 (AS 2007 2701; BBl 2005 5351 5391).
 Amended by No I of the FA of 21 Dec. 1995, in force since 1 July 1997
@@ -266,7 +267,7 @@ Environmental Protection Act
 
 814.01
 
-Chapter 325 Environmental Impact Assessment
+Chapter 324 Environmental Impact Assessment
 Art. 10a
 
 Environmental impact assessment
@@ -302,7 +303,7 @@ a.
 
 the existing condition;
 
-b.26 the project, including proposed measures for the protection of the environment and in the event of disaster, and an outline of the main alternatives, if
+b.25 the project, including proposed measures for the protection of the environment and in the event of disaster, and an outline of the main alternatives, if
 need be studied by the applicant;
 c.
 
@@ -317,8 +318,8 @@ the environmental protection measures required, the results of the preliminary i
 call for expert reports; before doing so, the authority must allow interested parties
 the opportunity to state their opinions.
 
+24
 25
-26
 
 Inserted by No I of the FA of 20 Dec. 2006, in force since 1 July 2007
 (AS 2007 2701; BBl 2005 5351 5391).
@@ -354,7 +355,7 @@ assessment unless overriding public or private interests require secrecy.
 
 2 Trade and business secrecy must be preserved in all cases.
 
-Chapter 427 Environmental Information
+Chapter 426 Environmental Information
 Art. 10e
 
 Environmental information and advice
@@ -385,7 +386,7 @@ recommend measures to reduce environmental pollution.
 
 records.
 
-27
+26
 
 6
 
@@ -413,11 +414,11 @@ to request information from the authorities about the content of these documents
 
 2 In the case of federal authorities, this right is governed by the Freedom of Infor-
 
-mation Act of 17 December 200428 (FoIA). Article 23 FoIA applies only to documents that contain information under paragraph 1 relating to nuclear installations.
+mation Act of 17 December 200427 (FoIA). Article 23 FoIA applies only to documents that contain information under paragraph 1 relating to nuclear installations.
 3 The right to inspect also applies in the case of public corporations and private
 
 individuals who have been entrusted with enforcement duties but which do not have
-the power to issue rulings in accordance with Article 5 of the Administrative Procedure Act of 20 December 196829. In these cases, the competent enforcement authority shall issue rulings under Article 15 FoIA.
+the power to issue rulings in accordance with Article 5 of the Administrative Procedure Act of 20 December 196828. In these cases, the competent enforcement authority shall issue rulings under Article 15 FoIA.
 4 In the case of cantonal authorities, the right is governed by cantonal law. If the
 
 cantons have not issued provisions on the access to documents, they shall apply the
@@ -450,8 +451,8 @@ Limitation of emissions
 
 1 Emissions are limited by issuing:
 
+27
 28
-29
 
 a.
 
@@ -572,7 +573,7 @@ paragraph 2 is disproportionate in a particular case.
 
 2 The ambient limit values for air pollutants and the alarm values for ambient noise
 
-levels must not, however, be exceeded.30
+levels must not, however, be exceeded.29
 Art. 18
 
 Structural alteration or extension of installations requiring
@@ -606,7 +607,7 @@ providing soundproof windows or by other similar building measures.
 soundproofing measures unless they can prove that when the planning application
 was made for the building in question:
 
-30
+29
 
 a.
 
@@ -646,7 +647,7 @@ are issued, subject to paragraph 2, only if the ambient limit values are not exc
 2 If the ambient limit values are exceeded, building permits for new buildings in-
 
 tended for use as long-stay accommodation are issued only if the rooms are suitably
-arranged and any necessary additional soundproofing measures are taken.31
+arranged and any necessary additional soundproofing measures are taken.30
 
 Art. 23
 
@@ -664,7 +665,7 @@ Standards for building zones
 tended as long-stay accommodation may be planned only in areas where ambient
 noise levels do not exceed the planning values or in areas where these values can be
 met by the application of planning, design or structural measures. The rezoning of
-building zones does not constitute the definition of new building zones.32
+building zones does not constitute the definition of new building zones.31
 2 If the planning values are exceeded in an existing but as yet undeveloped building
 
 zone intended for residential buildings or other buildings intended as long-stay
@@ -683,8 +684,8 @@ area; the planning authority may request a forecast of noise levels.
 
 particular in relation to spatial planning, and compliance with the planning values
 
+30
 31
-32
 
 10
 
@@ -697,7 +698,7 @@ Environmental Protection Act
 
 814.01
 
-would place a disproportionate burden on the project.33 However, subject to paragraph 3, the ambient limit values must not be exceeded in this case.
+would place a disproportionate burden on the project.32 However, subject to paragraph 3, the ambient limit values must not be exceeded in this case.
 3 If ambient limit values cannot be met during the construction of new roads, air-
 
 ports, railway installations or other public or licensed fixed installations by measures
@@ -715,16 +716,16 @@ Self-regulation
 
 1 The putting into circulation of substances for uses where, when handled correctly,
 
-they, their derivatives or waste may present a danger to the environment or indirectly endanger people is prohibited.34
+they, their derivatives or waste may present a danger to the environment or indirectly endanger people is prohibited.33
 
 2 To
 
 this end, the manufacturer or importer is responsible for their own selfregulation.
 
 3 The Federal Council issues regulations on the nature, extent and supervision of the
-self-regulation.35
+self-regulation.34
 
-Art. 2736
+Art. 2735
 
 Information for recipients
 
@@ -741,13 +742,13 @@ correctly, they do not present a danger to the environment or indirectly endange
 
 2 The Federal Council issues regulations on the nature, content and extent of the
 
-information given to recipients.37
+information given to recipients.36
 
+32
 33
 34
 35
 36
-37
 
 Amended by No I of the FA of 21 Dec. 1995, in force since 1 July 1997
 (AS 1997 1155; BBl 1993 II 1445).
@@ -766,7 +767,7 @@ Amended by Annex No II 2 of the Chemicals Act of 15 Dec. 2000, in force since
 
 Protection of the Ecological Balance
 
-Art. 2838
+Art. 2837
 
 Environmentally safe handling
 
@@ -795,7 +796,7 @@ b.
 substances or their derivatives that can accumulate in the environment, such
 as chlorinated organic compounds and heavy metals.
 
-Chapter 339 Handling Organisms
+Chapter 338 Handling Organisms
 Art. 29a
 
 Principles
@@ -813,7 +814,7 @@ do not harm biological diversity or its sustainable use.
 
 2 The handling of genetically modified organisms is governed by the Gene Technol-
 
-ogy Act of 21 March 200340.
+ogy Act of 21 March 200339.
 
 3 Regulations in other federal acts that serve to protect people’s health against im-
 
@@ -828,10 +829,10 @@ mental purposes (Art. 29c) or put into circulation for uses in the environment
 (Art. 29d) must take all the containment measures required, in particular due to the
 risk that the organisms represent to the environment and to people.
 
+37
 38
-39
 
-40
+39
 
 12
 
@@ -900,7 +901,7 @@ in the light of current scientific knowledge or experience, an infringement of p
 
 Protection of the Ecological Balance
 
-Art. 29dbis 41
+Art. 29dbis 40
 
 Objection procedure
 
@@ -910,7 +911,7 @@ and 29f paragraph 2 letter b shall be published by the issuing authority in the 
 Gazette and made available for public inspection for 30 days.
 2 Any person who is a party in accordance with the Federal Act of 20 December
 
-196842 on Administrative Procedure may file an objection with the issuing authority
+196841 on Administrative Procedure may file an objection with the issuing authority
 during the public inspection period. Persons who fail to file an objection are excluded from any further proceedings.
 Art. 29e
 
@@ -971,8 +972,8 @@ Advisory committees
 The Swiss Expert Committee for Biosafety and the Federal Ethics Committee on
 Non-human Biotechnology (Art. 22 and 23 of the Gene Technology Act of
 
+40
 41
-42
 
 14
 
@@ -984,11 +985,11 @@ Environmental Protection Act
 
 814.01
 
-21 March 200343) advise the Federal Council on the issue of regulations and on the
+21 March 200342) advise the Federal Council on the issue of regulations and on the
 enforcement of provisions on organisms.
-Art. 29h44
+Art. 29h43
 
-Chapter 445 Waste
+Chapter 444 Waste
 Section 1
 Avoidance and Disposal of Waste
 Art. 30
@@ -1041,9 +1042,9 @@ to charge a minimum deposit and to refund this when the product is returned.
 3 It may arrange for the establishment of a deposit compensation fund and specifical-
 
 ly require:
+42
 43
 44
-45
 
 SR 814.91
 Repealed by Art. 2 No I of the FD of 27 Sept. 2013 (Aarhus Convention), with effect
@@ -1145,7 +1146,7 @@ canton.
 
 teed.
 
-4 ...46
+4 ...45
 
 Art. 30g
 
@@ -1155,7 +1156,7 @@ Handling of other forms of waste
 
 graphs 1 and 2 on handling of other forms of waste, if environmentally compatible
 disposal is not guaranteed.
-2 ...47
+2 ...46
 
 Art. 30h
 
@@ -1196,8 +1197,8 @@ cantons cooperate on waste management and disposal. They avoid overcapacity in w
 mediation by the Confederation does not lead to agreement, the Federal Council may
 order the cantons:
 
+45
 46
-47
 
 Repealed by No I 2 of the FA of 21 Dec. 2007 on the Abolition and Simplification of
 Licensing Procedures, with effect from 1 June 2008 (AS 2008 2265; BBl 2007 315).
@@ -1237,7 +1238,7 @@ federal regulations, the duty of disposal is governed by Article 31c.
 
 2 The cantons determine the catchment areas for these forms of waste and ensure
 
-that the waste disposal facilities are operated economically.48
+that the waste disposal facilities are operated economically.47
 
 3 The holder must hand over the waste for collection by the services organised by
 
@@ -1272,15 +1273,15 @@ the Federal Council regulates the bearing of the cost in some other way.
 2 If the holder cannot be identified or if he cannot fulfil his obligation under para-
 
 graph 1 because he is unable to pay, the cantons bear the cost of disposal.
-Art. 32a49
+Art. 32a48
 
 Financing for municipal waste
 
 1 The cantons ensure that the cost of disposing of municipal waste, insofar as it is
 
 their responsibility, is passed on to those responsible for producing the waste
+47
 48
-49
 
 18
 
@@ -1327,7 +1328,7 @@ reserves.
 
 public.
 
-Art. 32abis 50
+Art. 32abis 49
 
 Prepaid disposal fee
 
@@ -1340,7 +1341,7 @@ public corporations.
 
 2 The Federal Council sets the minimum and maximum amount of the fee on the
 basis of the cost of disposal. Within this framework, the Federal Department of the
-Environment, Transport, Energy and Communications51 determines the level of the
+Environment, Transport, Energy and Communications50 determines the level of the
 fee.
 3 The Federal Council lays down the methods of collecting and using the fee. It may,
 
@@ -1354,8 +1355,8 @@ Financial guarantee for landfills
 
 costs of closure, after-care and remediation are covered by making reserves, by
 taking out insurance or in some other way.
+49
 50
-51
 
 Originally Art. 32a.
 The designation of the administrative entity was amended according to Art. 16 para. 3 of
@@ -1386,7 +1387,7 @@ b.
 make provision for the land on which the landfill is situated to become the
 property of the canton when the site is closed, and enact regulations concerning any compensation.
 
-Art. 32bbis 52
+Art. 32bbis 51
 
 Financing in the case of excavation material from polluted sites
 
@@ -1416,7 +1417,7 @@ vant civil procedure code applies.
 
 3 Claims under paragraph 1 may be filed at the latest by 1 November 2021.
 
-Section 453
+Section 452
 
 Remediation of Polluted Sites
 
@@ -1429,8 +1430,8 @@ Obligation to remediate
 are remediated if such sites lead to harmful effects or nuisances or if there is a concrete risk that such effects may arise. The Federal Council may enact regulations
 about the need for remediation and on the objectives and urgency of remediation
 work.
+51
 52
-53
 
 20
 
@@ -1481,7 +1482,7 @@ requests or if the authority is carrying out the measures itself.
 
 entry is planned reveals that the site is not polluted, the public authority concerned
 bears the costs of the investigative measures required.
-Art. 32dbis 54
+Art. 32dbis 53
 
 Security for costs
 
@@ -1498,7 +1499,7 @@ knowledge of the situation.
 
 tered in the register of polluted sites requires the authority's authorisation. Authorisation is granted if:
 
-54
+53
 
 a.
 
@@ -1541,7 +1542,7 @@ waste.
 
 1bis In the case of landfills in which only non-contaminated waste is deposited, a
 charge may only be required if it is necessary in order to fund the recovery of such
-waste.55
+waste.54
 2 The Federal Council determines the rates of the charge, taking special account of
 the expected costs and the various types of landfill. The maximum rates of the
 charge are as follows:
@@ -1558,18 +1559,18 @@ b.
 for waste deposited abroad:
 1. in the case of underground landfills; CHF 30/t,
 2. in the case of other landfills: as much as it would cost to deposit the
-waste in a landfill in Switzerland.56
+waste in a landfill in Switzerland.55
 
 2bis The Federal Council may adjust the rate of the charge under paragraph 2 in line
-with Swiss Consumer Price Index.57
+with Swiss Consumer Price Index.56
 3 The Confederation uses the income from the charges exclusively to pay the costs
 
 of the following measures:
 
+54
 55
 56
 57
-58
 
 22
 
@@ -1581,7 +1582,7 @@ been given the opportunity by 1 November 2007 to state their opinion on inclusio
 b.
 
 the investigation, monitoring and remediation of polluted sites in which no
-waste has been deposited since 1 February 2001 if:58
+waste has been deposited since 1 February 2001 if:57
 1. the person responsible cannot be identified or is unable to pay, or
 2. a significant proportion of the waste deposited on the site is municipal
 waste;
@@ -1599,14 +1600,14 @@ Environmental Protection Act
 
 814.01
 
-c.59 the investigation, monitoring and remediation of polluted sites at shooting
+c.58 the investigation, monitoring and remediation of polluted sites at shooting
 ranges that do not serve a predominantly commercial purpose if:
 1. on sites in groundwater protection zones, no further waste has been deposited after 31 December 2012,
-2.60 on other sites, no further waste has been deposited after 31 December
+2.59 on other sites, no further waste has been deposited after 31 December
 2020 or only the waste from historical shooting events or field shooting
 events that are held no more than once per year and that had already
 been held regularly at the same location before 31 December 2020;
-cbis.61 adequate protection measures, such as the use of butts, are taken at historical shooting events or field shooting events that are held no more than once
+cbis.60 adequate protection measures, such as the use of butts, are taken at historical shooting events or field shooting events that are held no more than once
 per year and that had already been held regularly at the same location before
 31 December 2020;
 d.
@@ -1622,32 +1623,32 @@ a.
 for payments in accordance with paragraph 3 letter a, a flat-rate payment of
 500 francs per site;
 
-b.62 for payments in accordance with paragraph 3 letter b:
+b.61 for payments in accordance with paragraph 3 letter b:
 1. 40 per cent of the chargeable costs if no waste has been deposited at the
 site since 1 February 1996,
 2. 30 per cent of the chargeable costs if waste was deposited at the site after 1 February 1996 but no later than 31 January 2001.
-c.63 for payments in accordance with paragraph 3 letter c:
+c.62 for payments in accordance with paragraph 3 letter c:
 1. in the case of 300m shooting ranges, a flat-rate payment of 8000 francs
 per target,
 2. in the case of other shooting ranges, 40 per cent of the chargeable costs;
-d.64 for payments in accordance with paragraph 3 letter d, 40 per cent of the
-chargeable costs.65
+d.63 for payments in accordance with paragraph 3 letter d, 40 per cent of the
+chargeable costs.64
 5 The Federal Council issues regulations on the procedure for collecting the charges
 
 and making the payments as well as on the chargeable costs.
+58
 59
 60
 61
 62
 63
 64
-65
 
 Amended by No I of the FA of 20 March 2009 (Rights to Payment for the Remediation of
 Shooting Ranges), in force since 1 Oct. 2009 (AS 2009 4739; BBl 2008 9213 9223).
-Fassung gemäss Ziff. I des BG vom 27. Sept. 2019, in Kraft seit 1. März 2020
+Amended by No I des BG of 27 Sept. 2019, in force since 1 March 2020
 (AS 2020 513; BBl 2019 3257 3269).
-Eingefügt durch Ziff. I des BG vom 27. Sept. 2019, in Kraft seit 1. März 2020
+Inserted by No I of the FA of 27 Sept. 2019, in force since 1 March 2020
 (AS 2020 513; BBl 2019 3257 3269).
 Amended by No I of the FA of 26 Sept. 2014, in force since 1 April 2015
 (AS 2015 865; BBl 2014 3673 3685).
@@ -1668,7 +1669,7 @@ Protection of the Ecological Balance
 
 investigation, monitoring and remediation of polluted sites.
 
-Chapter 566 Soil Pollution
+Chapter 565 Soil Pollution
 Art. 33
 
 Measures against soil pollution
@@ -1676,7 +1677,7 @@ Measures against soil pollution
 1 For the long-term preservation of soil fertility, measures against chemical and
 
 biological soil pollution must be laid down in the implementing regulations to the
-Federal Act on the Protection of Water of 24 January 199167, on disaster management, on air pollution control, on environmentally hazardous substances and organisms, on waste and on incentive taxes.68
+Federal Act on the Protection of Water of 24 January 199166, on disaster management, on air pollution control, on environmentally hazardous substances and organisms, on waste and on incentive taxes.67
 2 The soil may be physically affected only to the extent that its fertility is not durably
 
 degraded; this does not apply to land used for building. The Federal Council may
@@ -1694,7 +1695,7 @@ installations, the use of substances and organisms or physical impacts on soil.
 2 If the soil pollution endangers humans, animals or plants, the cantons must restrict
 
 the use of the soil to the required extent.
-3 If the soil is intended for horticultural, agricultural or forestry use69 and it is impos-
+3 If the soil is intended for horticultural, agricultural or forestry use68 and it is impos-
 
 sible to cultivate it in a normal way in that location without endangering humans,
 animals or plants, the cantons must enact measures to reduce the soil pollution at
@@ -1712,10 +1713,10 @@ sessing pollution of the soil.
 scientific knowledge or experience, soil fertility is no longer guaranteed in the long
 term.
 
+65
 66
 67
 68
-69
 
 24
 
@@ -1736,7 +1737,7 @@ Environmental Protection Act
 current scientific knowledge or experience, certain uses are not possible without
 endangering humans, animals or plants.
 
-Chapter 670 Incentive Taxes
+Chapter 669 Incentive Taxes
 Art. 35a
 
 Volatile organic compounds
@@ -1799,7 +1800,7 @@ are less harmful to the environment.
 8 The Federal Council shall introduce the tax in stages and set the timetable and the
 
 rate for each stage in advance.
-70
+69
 
 Inserted by No I of the FA of 21 Dec. 1995, in force since 1 July 1997
 (AS 1997 1155; BBl 1993 II 1445).
@@ -1822,7 +1823,7 @@ Sulphur content of extra light heating oil
 1 Any person who imports, or in Switzerland manufactures or extracts extra light
 
 heating oil with a sulphur content of more than 0.1 per cent (% by mass) must pay
-an incentive tax to the Confederation.71
+an incentive tax to the Confederation.70
 
 2 Extra light heating oil with a sulphur content of more than 0.1 percent (% by mass)
 
@@ -1852,7 +1853,7 @@ the requirements of the national economic supply.
 tion costs, is shared equally among the population. The Federal Council regulates
 the distribution procedure. It may instruct the cantons, public corporations or private
 individuals to make the distribution.
-Art. 35bbis 72
+Art. 35bbis 71
 
 Sulphur content of petrol and diesel
 
@@ -1867,8 +1868,8 @@ are exempted from the tax if they are in transit or being exported.
 account of inflation from the date on which this provision comes into force.
 4 The Federal Council may fix rates of tax that are different for petrol and diesel.
 
+70
 71
-72
 
 26
 
@@ -1914,11 +1915,11 @@ Tax liability and procedure
 a.
 
 for the tax on volatile organic compounds: those liable to pay tax on imports
-under the Customs Act of 1 October 192573 (CA) as well as manufacturers
+under the Customs Act of 1 October 192572 (CA) as well as manufacturers
 and producers in Switzerland;
 
-b.74 for the tax on extra light heating oil and on petrol and diesel: those liable to
-pay tax under the Mineral Oil Tax Act of 21 June 199675 (MinOTA).76
+b.73 for the tax on extra light heating oil and on petrol and diesel: those liable to
+pay tax under the Mineral Oil Tax Act of 21 June 199674 (MinOTA).75
 2 If the conditions for exemption cannot be proved until after the tax has been col-
 
 lected, the taxes are refunded. The Federal Council may stipulate the requirements
@@ -1926,19 +1927,19 @@ of proof and refuse a refund if this would cause disproportionate costs.
 
 3 The Federal Council stipulates the procedure for the collection and refund of the
 tax on volatile organic compounds. In the case of import or export, the relevant
-procedural provisions of the customs legislation apply.77
+procedural provisions of the customs legislation apply.76
 3bis In the case of the import or export, or manufacture or extraction within Switzer-
 
 land of extra light heating oil, the relevant procedural provisions of the MinOTA
-apply to the collection and refund of the tax.78
+apply to the collection and refund of the tax.77
+
+72
 
 73
-
 74
 75
 76
 77
-78
 
 [BS 6 465; AS 1956 587, 1959 1343 Art. 11 No III, 1973 644, 1974 1857 Annex No 7,
 1980 1793 No I 1, 1992 1670 No III, 1994 1634 No I 3, 1995 1816, 1996 3371 Annex 2
@@ -1966,12 +1967,12 @@ Protection of the Ecological Balance
 
 to the tax must declare them.
 
-Chapter 779
+Chapter 778
 Putting Biogenic Motor and Thermal Fuels into Circulation
 Art. 35d
 1 If a substantial volume of biogenic motor and thermal fuels or mixtures that con-
 
-tain biogenic motor and thermal fuels that do not meet the requirements of Article 12b paragraphs 1 and 3 of the Mineral Oil Tax Act of 21 June 199680 are put into
+tain biogenic motor and thermal fuels that do not meet the requirements of Article 12b paragraphs 1 and 3 of the Mineral Oil Tax Act of 21 June 199679 are put into
 circulation, the Federal Council may provide that certain biogenic motor and thermal
 fuels that it designates may only be put into circulation if they meet specific ecological or social requirements.
 2 Ethanol used for thermal purposes is exempted from the authorisation requirement.
@@ -1999,21 +2000,24 @@ Art. 36
 Enforcement powers of the cantons
 
 Subject to the reservation of Article 41, the enforcement of this Act is the responsibility of the cantons.
-Art. 3781
+Art. 3780
 
 Cantonal implementing provisions
 
 Cantonal implementing provisions on disaster prevention (Art. 10), the environmental impact assessment (Art. 10a), improvement (Art. 16–18), soundproofing of
 buildings (Art. 20 and 21) and waste (Art. 30–32 and 32abis–32e) require the approval of the Confederation to be valid.
+78
 
 79
 80
-81
 
 28
 
-Inserted by the Annex to the FA of 21 March 2014, in force from 1 Aug. 2016 until
-30 June 2020 (AS 2016 2661; BBl 2013 5737 5783).
+Inserted by the Annex to the FA of 21 March 2014 (AS 2016 2661; BBl 2013 5737
+5783). Amended by No I 3 of the FA of 20 Dec. 2019 on the Extension of the Time Limit
+for Tax Relief for Natural Gas, Liquid Gas and Biogenic Fuels and on the Amendment of
+the Federal Act on the Reduction of CO2 Emissions, in force from 1 July 2020 to 31 Dec.
+2023 (AS 2020 1269; BBl 2019 5679 5813).
 SR 641.61
 Amended by No I of the FA of 20 December 2006, in force since 1 July 2007
 (AS 2007 2701, 2012 2389; BBl 2005 5351 5391).
@@ -2053,16 +2057,16 @@ to these regulations and standards to be applicable;
 b.
 
 provide that the regulations and standards declared to be applicable are published in a specific manner and that translation into the official languages is
-dispensed with.82
+dispensed with.81
 
-2 It may conclude international agreements on:83
+2 It may conclude international agreements on:82
 
 a.
 
 technical regulations;
 
-abis.84 environmentally hazardous substances (Art. 26–29);
-b.85 waste avoidance and disposal;
+abis.83 environmentally hazardous substances (Art. 26–29);
+b.84 waste avoidance and disposal;
 c.
 
 cooperation in frontier zones by the establishment of international commissions with advisory status;
@@ -2075,13 +2079,13 @@ e.
 
 research and training.
 
-3 ...86
+3 ...85
 
+81
 82
 83
 84
 85
-86
 
 Inserted by Annex No II 2 of the Chemicals Act of 15 Dec. 2000, in force since
 1 Jan. 2005 (AS 2004 4763, 2005 2293; BBl 2000 687).
@@ -2097,7 +2101,7 @@ effect from 1 Sept. 2005 (AS 2005 4099; BBl 2004 533).
 29
 
 814.01
-Art. 4087
+Art. 4086
 
 Protection of the Ecological Balance
 
@@ -2117,40 +2121,41 @@ Enforcement powers of the Confederation
 
 1 The Confederation enforces Article 12 paragraph 1 letter e (Regulations on thermal
 
-and motor fuels), 26 (self-regulation), 27 (Information for recipients), 29 (Regulations on substances), 29a–29h (Environmentally hazardous organisms),
-30b paragraph 3 (Deposit compensation fund), 30f and 30g (Import and export of
-waste), 31a paragraph 2 and 31c paragraph 3 (Federal waste disposal measures),
-32abis (Pre-paid disposal fee), 32e paragraphs 1–4 (Charge to finance remediation),
-35a–35c (Incentive taxes), 35d (Putting biogenic motor and thermal fuels into circulation), 39 (Implementing provisions and international law agreements), 40 (Placing
-series-produced installations on the market) and 46 paragraph 3 (Information on
-substances and organisms); it may require the cantons to carry out certain duties.88
+and motor fuels), 26 (self-regulation), 27 (Information for recipients), 29 (Regulations on substances), 29a–29h (Environmentally hazardous organisms), 30b paragraph 3 (Deposit compensation fund), 30f and 30g (Import and export of waste), 31a
+paragraph 2 and 31c paragraph 3 (Federal waste disposal measures), 32abis (Pre-paid
+disposal fee), 32e paragraphs 1–4 (Charge to finance remediation), 35a–35c (Incentive taxes), 35d (Putting biogenic motor and thermal fuels into circulation), 39
+(Implementing provisions and international law agreements), 40 (Placing seriesproduced installations on the market) and 46 paragraph 3 (Information on substances
+and organisms); it may require the cantons to carry out certain duties.87
 2 Any federal authority that enforces another Federal Act or an international agree-
 
 ment is, in fulfilling this duty, also responsible for the enforcement of the Environmental Protection Act. It must consult the cantons concerned before making its
 decision. The Federal Office and the other federal agencies concerned cooperate in
-accordance with Articles 62a and 62b of the Government and Administration Organisation Act of 21 March 199789 in relation to enforcement.90
+accordance with Articles 62a and 62b of the Government and Administration Organisation Act of 21 March 199788 in relation to enforcement.89
 3 If the procedure under paragraph 2 is not suitable for certain duties, the Federal
 
-Council regulates enforcement by the federal agencies concerned.91
+Council regulates enforcement by the federal agencies concerned.90
 4 The federal enforcement authorities must take account of cantonal environmental
 
-protection measures.92
+protection measures.91
 
+86
 87
+
 88
 89
+
 90
 
 91
-
-92
 
 30
 
 Amended by Annex No 2 of the FA of 6 Oct. 1995 on Technical Barriers to Trade, in
 force since 1 July 1996 (AS 1996 1725; BBl 1995 II 521).
-Amended by the Annex to the FA of 21 March 2014, in force from 1 Aug. 2016 until
-30 June 2020 (AS 2016 2661; BBl 2013 5737 5783).
+Amended by No I 3 of the FA of 20 Dec. 2019 on the Extension of the Time Limit for
+Tax Relief for Natural Gas, Liquid Gas and Biogenic Fuels and on the Amendment of the
+Federal Act on the Reduction of CO2 Emissions, in force from 1 July 2020 to 31 Dec.
+2023 (AS 2020 1269; BBl 2019 5679 5813).
 SR 172.010
 Amended by No I 14 of the FA of 18 June 1999 on the Coordination and Simplification
 of Decision-making Procedures, in force since 1 Jan. 2000 (AS 1999 3071; BBl 1998
@@ -2164,7 +2169,7 @@ Environmental Protection Act
 
 814.01
 
-Section 2a93 Cooperation with the Private Sector
+Section 2a92 Cooperation with the Private Sector
 Art. 41a
 1 The Confederation and, within the scope of their responsibilities, the cantons shall
 
@@ -2191,15 +2196,15 @@ Environmental protection agencies
 
 designate existing public agencies to carry out this task.
 
-2 The Federal Office is the specialist agency for the Confederation.94
+2 The Federal Office is the specialist agency for the Confederation.93
 
 Art. 43
 
-Delegation of enforcement duties95
+Delegation of enforcement duties94
 
 The enforcement authorities may entrust public corporations or private entities with
 enforcement duties, and in particular with control and monitoring.
-Art. 43a96
+Art. 43a95
 
 Eco-labelling and environmental management
 
@@ -2218,10 +2223,10 @@ protection in establishments (environmental management and auditing).
 
 nised technical standards.
 
+92
 93
 94
 95
-96
 
 Inserted by No I of the FA of 21 Dec. 1995, in force since 1 July 1997
 (AS 1997 1155; BBl 1993 II 1445).
@@ -2251,9 +2256,9 @@ tions.
 
 3 It decides what information on substances and organisms collected in terms of the
 
-legislation on gene technology, foodstuffs, therapeutic products, chemicals, agriculture, epidemics and epizootic diseases is made available to the Federal Office.97
+legislation on gene technology, foodstuffs, therapeutic products, chemicals, agriculture, epidemics and epizootic diseases is made available to the Federal Office.96
 
-Art. 44a98
+Art. 44a97
 
 Action plans for air pollution
 
@@ -2269,7 +2274,7 @@ immediately and measures for which the legal framework still has to be enacted.
 
 Confederation, the cantons must make the necessary applications to the Federal
 Council.
-Art. 4599
+Art. 4598
 
 Regular inspections
 
@@ -2284,22 +2289,23 @@ enforce this Act and, if necessary, to conduct or acquiesce in the conduct of en
 2 The Federal Council or the cantons may order that registers be kept on air pollu-
 
 tion, noise and vibrations, waste and its disposal, and the types, amounts and assessment of substances and organisms, and that such registers be stored and made
-available to the authorities on request.100
+available to the authorities on request.99
 
+96
 97
+98
+99
+
+32
 
 Amended by Annex No 4 of the Gene Technology Act of 21 March 2003, in force since
 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
-98
 Inserted by No I of the FA of 21 Dec. 1995, in force since 1 July 1997
 (AS 1997 1155; BBl 1993 II 1445).
-99
 Amended by No I of the FA of 21 Dec. 1995, in force since 1 July 1997
 (AS 1997 1155; BBl 1993 II 1445).
-100 Amended by No I of the FA of 21 Dec. 1995, in force since 1 July 1997
+Amended by No I of the FA of 21 Dec. 1995, in force since 1 July 1997
 (AS 1997 1155; BBl 1993 II 1445).
-
-32
 
 Environmental Protection Act
 
@@ -2308,12 +2314,12 @@ Environmental Protection Act
 3 The Federal Council may order that information be provided on substances and
 
 organisms that may present a threat to the environment or which are being put into
-circulation for the first time.101
+circulation for the first time.100
 Art. 47
 
-Information and professional secrecy102
+Information and professional secrecy101
 
-1 and 2 ...103
+1 and 2 ...102
 3 All those responsible for enforcing this Act as well as experts and members of
 
 commissions and technical committees are bound by official secrecy.
@@ -2321,7 +2327,7 @@ commissions and technical committees are bound by official secrecy.
 
 closed to foreign authorities and international organisations only if this is provided
 for in an international agreement, decisions of international organisations, or a
-federal act.104 The Federal Council regulates responsibilities and the procedure.105
+federal act.103 The Federal Council regulates responsibilities and the procedure.104
 Art. 48
 
 Fees
@@ -2341,21 +2347,21 @@ Training and research
 
 1 The Confederation may promote the basic and continuing education and training of
 
-personnel entrusted with duties in terms of this Act.106
-2 It may commission or support research studies and technology assessments.107
+personnel entrusted with duties in terms of this Act.105
+2 It may commission or support research studies and technology assessments.106
 3 It may promote the development of installations and processes that can reduce
 
 pollution in the public interest. Financial aid may not normally exceed 50 per cent of
 the costs. In the event of the commercial exploitation of the development results, it
 
+100
 101
 102
 103
 104
 105
-106
 
-107
+106
 
 Amended by No I of the FA of 21 Dec. 1995, in force since 1 July 1997
 (AS 1997 1155; BBl 1993 II 1445).
@@ -2381,8 +2387,8 @@ Amended by Annex No 4 of the Gene Technology Act of 21 March 2003, in force sinc
 Protection of the Ecological Balance
 
 must be refunded in proportion to the earnings made. The Federal Council makes a
-general assessment of the effect of the promotion and reports to the Federal Assembly on the results at five-yearly intervals.108
-Art. 50109
+general assessment of the effect of the promotion and reports to the Federal Assembly on the results at five-yearly intervals.107
+Art. 50108
 
 Contributions towards environmental protection measures along
 roads
@@ -2394,7 +2400,7 @@ a.
 
 of environmental protection measures along national roads and main roads to
 be upgraded with federal aid according to the provisions of the Federal Act of
-22 March 1985110 on the Application of the Earmarked Mineral Oil Tax
+22 March 1985109 on the Application of the Earmarked Mineral Oil Tax
 (MinOA); in the case of main roads, these contributions are part of the global contributions under the MinOA;
 
 b.
@@ -2421,17 +2427,17 @@ Waste disposal facilities
 1 The Confederation may provide credit guarantees for the construction of waste
 
 disposal facilities, especially those which are used by holders of waste from two or
-more cantons, provided financing cannot be secured in any other way.111
+more cantons, provided financing cannot be secured in any other way.110
 2 The Federal Assembly authorises the maximum amount of credit guaranteed by
 
-means of a commitment credit over several years.112
+means of a commitment credit over several years.111
 
+107
 108
-109
 
+109
 110
 111
-112
 
 34
 
@@ -2448,7 +2454,7 @@ Inserted by Annex No 18 of the Subsidies Act of 5 Oct. 1990, in force since 1 Ap
 
 Environmental Protection Act
 
-Art. 53113
+Art. 53112
 
 814.01
 
@@ -2483,18 +2489,18 @@ Chapter 3
 Section 1
 
 Procedures
-Appeals114
+Appeals113
 
-Art. 54115
+Art. 54114
 
-...116
+...115
 
 Appeal proceedings are governed by the general provisions on the administration of
 federal justice.
 
 Section 2
-Organisations’ Right of Appeal against Rulings on Installations117
-Art. 55118
+Organisations’ Right of Appeal against Rulings on Installations116
+Art. 55117
 
 Organisations with the right to appeal
 
@@ -2502,13 +2508,13 @@ Organisations with the right to appeal
 
 the cantonal or federal authorities on the planning, construction or modification of
 
-113
+112
 
+113
 114
 115
 116
 117
-118
 
 Repealed by Annex No 18 of the Subsidies Act of 5 Oct. 1990 (AS 1991 857;
 BBl 1997 I 369). Amended by No I of the FA of 20 June 2003, in force since 1 Jan. 2004
@@ -2552,7 +2558,7 @@ that have formed their objects in terms of their articles for a minimum of ten y
 
 cantonal subsidiary organisations to file objections and on a case-by-case basis to
 file appeals that relate to their local field of activity.
-Art. 55a119
+Art. 55a118
 
 Notification of the ruling
 
@@ -2563,14 +2569,14 @@ organ of publication.
 2 If federal or cantonal law provides for an objection procedure, applications must
 
 also be published in accordance with paragraph 1.
-Art. 55b120
+Art. 55b119
 
 Loss of the right to appeal
 
 1 Organisations that have not sought legal recourse may only participate in subse-
 
 quent proceedings as a party if they are prejudiced by a change in the ruling. For
-compulsory purchases, the Federal Act of 20 June 1930121 on Compulsory Purchase
+compulsory purchases, the Federal Act of 20 June 1930120 on Compulsory Purchase
 applies.
 2 If an organisation has not participated in objection proceedings under federal or
 
@@ -2582,19 +2588,19 @@ effect, the organisation may no longer file the same complaints in subsequent pr
 4 Paragraphs 2 and 3 also apply to objections and appeals under cantonal law against
 land use plans.
 
-119
+118
 
 Inserted by No I of the FA of 20 Dec. 2006, in force since 1 July 2007
 (AS 2007 2701; BBl 2005 5351 5391).
-120 Inserted by No I of the FA of 20 Dec. 2006, in force since 1 July 2007
+119 Inserted by No I of the FA of 20 Dec. 2006, in force since 1 July 2007
 (AS 2007 2701; BBl 2005 5351 5391).
-121 SR 711
+120 SR 711
 
 36
 
 Environmental Protection Act
 
-Art. 55c122
+Art. 55c121
 
 814.01
 
@@ -2604,7 +2610,7 @@ Agreements between applicants and organisations
 
 to public law matters, these agreements are deemed exclusively to be joint applications to the authority. The authority takes account of the result in its ruling or in its
 decision. It does not take account of the result if it is defective in terms of Article 49
-of the Federal Act of 20 December 1968123 on Administrative Procedure.
+of the Federal Act of 20 December 1968122 on Administrative Procedure.
 
 2 Agreements between applicants and organisations on financial or other benefits are
 
@@ -2625,20 +2631,20 @@ compensation for a waiver of legal action or for any other procedural conduct.
 3 The appeal authority does not consider an appeal if it constitutes an abuse of the
 
 law or if the organisation has demanded unlawful benefits in terms of paragraph 2.
-Art. 55d124
+Art. 55d123
 
 Early start to construction work
 
 Construction work may begin before conclusion of the proceedings provided the
 outcome of the proceedings cannot have any influence on the work.
-Art. 55e125
+Art. 55e124
 
 Procedural costs
 
 If the organisation loses the proceedings, it is liable for the costs of conducting the
 appeal before the federal authorities.
 
-Section 3126
+Section 3125
 Organisations’ Right of Appeal against the Authorisation of Organisms
 Art. 55f
 1 Environmental protection organisations have a right of appeal against any authori-
@@ -2646,11 +2652,11 @@ Art. 55f
 sation for putting pathogenic organisms in circulation for lawful use in the environment, subject to the following requirements:
 a.
 
+121
 122
 123
 124
 125
-126
 
 The organisation is active in Switzerland on a national basis.
 Inserted by No I of the FA of 20 Dec. 2006, in force since 1 July 2007
@@ -2677,19 +2683,19 @@ It was established at least ten years prior to the filing of the appeal.
 
 Section 4
 Public Authority Appeals and Appeals by Communal Authorities,
-Compulsory Purchase, Costs of Safety and Remedial Measures127
+Compulsory Purchase, Costs of Safety and Remedial Measures126
 Art. 56
 
 Public authority appeal
 
 1 The Federal Office has a right of appeal under federal and cantonal law against
 
-rulings by the cantonal authorities made on the basis of this Act and its implementing provisions.128
+rulings by the cantonal authorities made on the basis of this Act and its implementing provisions.127
 2 The cantons also have this right in cases where effects from neighbouring cantons
 
 on their territory are a matter of contention.
 
-3 ...129
+3 ...128
 
 Art. 57
 
@@ -2705,17 +2711,17 @@ Compulsory purchase
 
 1 Where enforcement of this law so requires, the Confederation and the cantons have
 
-a right of compulsory purchase or may assign this right to third parties.130
-2 The cantons may declare the Federal Act of 20 June 1930131 on Compulsory Pur-
+a right of compulsory purchase or may assign this right to third parties.129
+2 The cantons may declare the Federal Act of 20 June 1930130 on Compulsory Pur-
 
 chase Act to be applicable in their implementing provisions. They provide that:
 
+126
 127
-128
 
+128
 129
 130
-131
 
 38
 
@@ -2747,10 +2753,10 @@ Environmental Protection Act
 3 Federal
 
 legislation on compulsory purchase applies to projects located on the
-territory of more than one canton.132 The Federal Department of the Environment,
+territory of more than one canton.131 The Federal Department of the Environment,
 Transport, Energy and Communications decides on the compulsory purchase in such
 cases.
-Art. 59133
+Art. 59132
 
 Cost of safety and remedial measures
 
@@ -2758,19 +2764,19 @@ The cost of measures taken by the authorities to prevent imminent pollution of t
 environment, to establish its existence, or to remedy it are charged to the person
 responsible for the pollution.
 
-Title 4134
+Title 4133
 
 Liability
 
 Art. 59a
 
-General provisions135
+General provisions134
 
 1 The operator of an establishment or an installation that represents a special threat
 
 to the environment is liable for the loss or damage arising from effects that occur
 when this threat becomes reality. In the case of loss or damage that arises from the
-handling of pathogenic organisms, Article 59abis applies.136
+handling of pathogenic organisms, Article 59abis applies.135
 
 2 As a rule, the following establishments and installations are regarded as represent-
 
@@ -2789,19 +2795,19 @@ c.
 
 those in which liquids which may pollute water are handled;
 
-d.137 those in which substances are present for which the Federal Council has introduced a licensing requirement or other special regulations to protect the
+d.136 those in which substances are present for which the Federal Council has introduced a licensing requirement or other special regulations to protect the
 environment.
 3 Any person who proves that the loss or damage was caused by force majeure or by
 
 gross negligence on the part of the injured party or of a third party is relieved of
 liability.
 
+131
 132
 133
 134
 135
 136
-137
 
 Amended by No I of the FA of 21 Dec. 1995, in force since 1 July 1997
 (AS 1997 1155; BBl 1993 II 1445).
@@ -2822,12 +2828,12 @@ Amended by Annex No 4 of the Gene Technology Act of 21 March 2003, in force sinc
 
 Protection of the Ecological Balance
 
-4 Articles 42–47 and 49–53 of the Code of Obligations138 apply.139
+4 Articles 42–47 and 49–53 of the Code of Obligations137 apply.138
 5 The reservation in Article 3 applies to liability provisions in other federal acts.
 6 The Confederation, cantons and communes may also be held liable in accordance
 
 with paragraphs 1–5.
-Art. 59abis 140 Pathogenic organisms
+Art. 59abis 139 Pathogenic organisms
 1 Persons subject to an authorisation or notification obligation who handle pathogen-
 
 ic organisms in a contained system, release such organisms for experimental purposes or put them into circulation without authorisation are liable for any loss or damage that arises from such conduct.
@@ -2838,7 +2844,7 @@ products from such establishments by pathogenic organisms that are authorised to
 put into circulation if the organisms:
 a.
 
-are contained in auxiliary agents used in agriculture or forestry141; or
+are contained in auxiliary agents used in agriculture or forestry140; or
 
 b.
 
@@ -2876,15 +2882,15 @@ improved product has subsequently been put into circulation.
 
 7 The loss or damage must be due to the pathogenicity of the organisms.
 
+137
 138
-139
 
 SR 220
 Amended by Annex No 4 of the Gene Technology Act of 21 March 2003, in force since
 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
-140 Inserted by Annex No 4 of the Gene Technology Act of 21 March 2003, in force since
+139 Inserted by Annex No 4 of the Gene Technology Act of 21 March 2003, in force since
 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
-141 Expression in German version in accordance with No II 1 of the FA of 19 March 2010, in
+140 Expression in German version in accordance with No II 1 of the FA of 19 March 2010, in
 force since 1 Aug. 2010 (AS 2010 3233; BBl 2009 5435). This amendment has been
 made throughout the Act.
 
@@ -2910,7 +2916,7 @@ public authority concerned.
 10 Any person who proves that the loss or damage was caused by force majeure or
 by gross negligence on the part of the injured party or of a third party is relieved of
 liability.
-11 Articles 42–47 and 49–53 of the Code of Obligations142 apply.
+11 Articles 42–47 and 49–53 of the Code of Obligations141 apply.
 12 The Confederation, cantons and communes may also be held liable in accordance
 with paragraphs 1–11.
 
@@ -2919,12 +2925,12 @@ Art. 59b
 Guarantee
 
 For the protection of injured parties, the Federal Council may:
-a.143 require that the operators of certain establishments or installations as well as
+a.142 require that the operators of certain establishments or installations as well as
 the persons required to obtain authorisation or file a report that handle pathogenic organisms to provide a guarantee for their potential liability through
 insurance or in another manner;
 
+141
 142
-143
 
 b.
 
@@ -2956,13 +2962,13 @@ Amended by Annex No 4 of the Gene Technology Act of 21 March 2003, in force sinc
 
 Protection of the Ecological Balance
 
-Art. 59c144
+Art. 59c143
 
 Prescription
 
 1 The right to damages prescribes in accordance with Article 60 of the Code of
 
-Obligations145.
+Obligations144.
 
 2 If the loss or damage occurs due to the handling of pathogenic organisms, the right
 
@@ -2978,7 +2984,7 @@ b.
 
 the pathogenic organisms were put into circulation.
 
-Art. 59d146
+Art. 59d145
 
 Prescription of the right of recourse
 
@@ -2986,7 +2992,7 @@ The right of recourse prescribes in accordance with Article 59c. The three-year
 period begins to run as soon as payment of the damages has been made in full and
 the identity of the person jointly liable is known.
 
-Title 5147
+Title 5146
 
 Criminal Provisions
 
@@ -2996,13 +3002,13 @@ Misdemeanours
 
 1 Liable to a custodial sentence not exceeding three years or a monetary penalty is
 
-any person who wilfully:148
+any person who wilfully:147
 
+143
 144
 145
 146
 147
-148
 
 42
 
@@ -3042,17 +3048,17 @@ Amended by No II 1 of the FA of 19 March 2010, in force since 1 Aug. 2010 (AS 20
 
 Environmental Protection Act
 
-e.149 infringes regulations on substances or organisms (Art. 29, 29b para. 2, 29f,
+e.148 infringes regulations on substances or organisms (Art. 29, 29b para. 2, 29f,
 30a let. b and 34 para. 1);
-f.150 handles organisms in such a manner that the principles contained in Article 29a paragraph 1 are infringed;
-g.151 fails to take all the containment measures required when handling pathogenic organisms (Art. 29b para. 1);
-h.152 without authorisation, releases pathogenic organisms for experimental purposes or puts them into circulation for uses in the environment (Art. 29c para. 1 and 29d paras. 3 and 4);
-i.153 puts organisms into circulation that he knows or must assume will infringe
+f.149 handles organisms in such a manner that the principles contained in Article 29a paragraph 1 are infringed;
+g.150 fails to take all the containment measures required when handling pathogenic organisms (Art. 29b para. 1);
+h.151 without authorisation, releases pathogenic organisms for experimental purposes or puts them into circulation for uses in the environment (Art. 29c para. 1 and 29d paras. 3 and 4);
+i.152 puts organisms into circulation that he knows or must assume will infringe
 the principles contained in Article 29a paragraph 1 when used in a certain
 manner (Art. 29d para. 1);
-j.154 puts organisms into circulation without providing recipients with the required information and instructions (Art. 29e para. 1);
-k.155 handles organisms contrary to the instructions (Art. 29e para. 2);
-l.156 ...
+j.153 puts organisms into circulation without providing recipients with the required information and instructions (Art. 29e para. 1);
+k.154 handles organisms contrary to the instructions (Art. 29e para. 2);
+l.155 ...
 m. constructs or operates a landfill without authorisation (Art. 30e para. 2);
 n.
 
@@ -3077,10 +3083,11 @@ without
 
 authorisation
 
-q.157 infringes regulations on waste (Art. 30a let. b).
+q.156 infringes regulations on waste (Art. 30a let. b).
 2 If the offender acts negligently, he or she is liable to a monetary penalty not ex-
 
-ceeding 180 daily penalty units.158
+ceeding 180 daily penalty units.157
+148
 149
 150
 151
@@ -3089,7 +3096,6 @@ ceeding 180 daily penalty units.158
 154
 155
 156
-157
 
 Amended by Annex No 4 of the Gene Technology Act of 21 March 2003, in force since
 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
@@ -3119,7 +3125,7 @@ Protection of the Ecological Balance
 
 Contraventions
 
-1 Liable to a fine not exceeding 20,000 francs is any person who wilfully:159
+1 Liable to a fine not exceeding 20,000 francs is any person who wilfully:158
 
 a.
 
@@ -3176,37 +3182,37 @@ m. infringes the regulations on physical impacts on and the use of the soil
 (Art. 33 para. 2 and 34 para. 1 and 2) or on measures to reduce the soil pollution (Art. 34 para. 3);
 n.
 
-infringes the regulations on placing series-produced installations160 on the
+infringes the regulations on placing series-produced installations159 on the
 market (Art. 40);
 
 o.
 
 refuses to provide information to the competent authority or provides incorrect information (Art. 46);
 
-p.161 infringes the regulations on providing a guarantee for liability (Art. 59b).
+p.160 infringes the regulations on providing a guarantee for liability (Art. 59b).
 2 If the offender acts negligently, the penalty is a fine.
 3 Attempts and complicity are also offences.
 
-158
+157
 
 Amended by No II 1 of the FA of 19 March 2010, in force since 1 Aug. 2010 (AS 2010
 3233; BBl 2009 5435).
-159 Amended by No II 1 of the FA of 19 March 2010, in force since 1 Aug. 2010 (AS 2010
+158 Amended by No II 1 of the FA of 19 March 2010, in force since 1 Aug. 2010 (AS 2010
 3233; BBl 2009 5435).
-160 Previously: type approval testing and labelling
-161 Amended by No II 1 of the FA of 19 March 2010, in force since 1 Aug. 2010 (AS 2010
+159 Previously: type approval testing and labelling
+160 Amended by No II 1 of the FA of 19 March 2010, in force since 1 Aug. 2010 (AS 2010
 3233; BBl 2009 5435).
 
 44
 
 Environmental Protection Act
 
-Art. 61a162
+Art. 61a161
 
 814.01
 
 Offences against the regulations on incentive taxes and on biogenic
-motor and thermal fuels163
+motor and thermal fuels162
 
 1 Any person who wilfully or negligently evades payment or obstructs the collection
 
@@ -3214,68 +3220,80 @@ of a tax in terms of Articles 35a, 35b or 35bbis or obtains for himself or anoth
 unlawful tax advantage (exemption from or refund of tax) is liable to a fine not
 exceeding five times the amount of the tax that is evaded or the collection of which
 is obstructed, or of the advantage gained. If the amount of tax cannot be precisely
-quantified, it must be estimated.164
+quantified, it must be estimated.163
 2 Any person who wilfully or negligently puts biogenic motor or thermal fuels into
 
 circulation without authorisation in terms of Article 35d or obtains authorisation by
-providing false, inaccurate or incomplete information is liable to a fine not exceeding 500 000 francs.165
-3 Any attempt to commit an offence under paragraphs 1 and 2 is an offence.166
-4 The Customs Administration is the prosecuting and adjudicating authority.167
+providing false, inaccurate or incomplete information is liable to a fine not exceeding 500 000 francs.164
+3 Any attempt to commit an offence under paragraphs 1 and 2 is an offence.165
+4 The Customs Administration is the prosecuting and adjudicating authority.166
 5 If any act is an offence in accordance with paragraphs 1 to 3 and at the same time
 
 another offence against federal legislation that must be judged by the Customs
 Administration, the penalty carried by the more serious offence applies; this may be
-increased appropriately.168
+increased appropriately.167
 Art. 62
 
 Application of administrative criminal law
 
-1 Articles 6 and 7 of the Federal Act of 22 March 1974169 on Administrative Crimi-
+1 Articles 6 and 7 of the Federal Act of 22 March 1974168 on Administrative Crimi-
 
 nal Law apply to offences under this Act.
-2 For offences against Article 61a, the other provisions of the Federal Act of 22
-March 1974 on Administrative Criminal Law also apply.170
-
+161
 162
+
 163
 164
+
 165
+
 166
+
 167
+
 168
-169
-170
 
 Inserted by No I of the FA of 21 Dec. 1995, in force since 1 July 1997
 (AS 1997 1155; BBl 1993 II 1445).
-Amended by the Annex to the FA of 21 March 2014, in force from 1 Aug. 2016 until
-30 June 2020 (AS 2016 2661; BBl 2013 5737 5783).
+Amended by No I 3 of the FA of 20 Dec. 2019 on the Extension of the Time Limit for
+Tax Relief for Natural Gas, Liquid Gas and Biogenic Fuels and on the Amendment of the
+Federal Act on the Reduction of CO2 Emissions, in force from 1 July 2020 to 31 Dec.
+2023 (AS 2020 1269; BBl 2019 5679 5813).
 Amended by No I of the FA of 20 June 2003, in force since 1 Jan. 2004
 (AS 2003 4215; BBl 2002 6464).
-Amended by the Annex to the FA of 21 March 2014, in force from 1 Aug. 2016 until
-30 June 2020 (AS 2016 2661; BBl 2013 5737 5783).
-Amended by the Annex to the FA of 21 March 2014, in force from 1 Aug. 2016 until
-30 June 2020 (AS 2016 2661; BBl 2013 5737 5783).
-Amended by the Annex to the FA of 21 March 2014, in force from 1 Aug. 2016 until
-30 June 2020 (AS 2016 2661; BBl 2013 5737 5783).
-Inserted by the Annex to the FA of 21 March 2014, in force from 1 Aug. 2016 until
-30 June 2020 (AS 2016 2661; BBl 2013 5737 5783).
+Amended by No I 3 of the FA of 20 Dec. 2019 on the Extension of the Time Limit for
+Tax Relief for Natural Gas, Liquid Gas and Biogenic Fuels and on the Amendment of the
+Federal Act on the Reduction of CO2 Emissions, in force from 1 July 2020 to 31 Dec.
+2023 (AS 2020 1269; BBl 2019 5679 5813).
+Amended by No I 3 of the FA of 20 Dec. 2019 on the Extension of the Time Limit for
+Tax Relief for Natural Gas, Liquid Gas and Biogenic Fuels and on the Amendment of the
+Federal Act on the Reduction of CO2 Emissions, in force from 1 July 2020 to 31 Dec.
+2023 (AS 2020 1269; BBl 2019 5679 5813).
+Amended by No I 3 of the FA of 20 Dec. 2019 on the Extension of the Time Limit for
+Tax Relief for Natural Gas, Liquid Gas and Biogenic Fuels and on the Amendment of the
+Federal Act on the Reduction of CO2 Emissions, in force from 1 July 2020 to 31 Dec.
+2023 AS 2020 1269; BBl 2019 5679 5813).
+Inserted by the Annex to the FA of 21 March 2014 (AS 2016 2661; BBl 2013 5737
+5783). Amended by No I 3 of the FA of 20 Dec. 2019 on the Extension of the Time Limit
+for Tax Relief for Natural Gas, Liquid Gas and Biogenic Fuels and on the Amendment of
+the Federal Act on the Reduction of CO2 Emissions, in force from 1 July 2020 to 31 Dec.
+2023 (AS 2020 1269; BBl 2019 5679 5813).
 SR 313.0
-Inserted by No I of the FA of 21 Dec. 1995 (AS 1997 1155; BBl 1993 II 1445). Amended
-by the Annex to the FA of 21 March 2014, in force from 1 Aug. 2016 until 30 June 2020
-(AS 2016 2661; BBl 2013 5737 5783).
 
 45
 
 814.01
 
-Title 6171
-
 Protection of the Ecological Balance
+
+2 For offences against Article 61a, the other provisions of the Federal Act of 22
+March 1974 on Administrative Criminal Law also apply.169
+
+Title 6170
 
 Final Provisions
 
-Art. 63172
+Art. 63171
 Art. 64
 
 Adaptation of federal ordinances
@@ -3293,32 +3311,31 @@ nances, the cantons may enact their own regulations in terms of this Act, after 
 2 The cantons may not stipulate any new ambient limit values, alarm levels or plan-
 
 ning values nor enact any new regulations governing conformity assessments for
-series-produced installations or for the handling of substances or organisms.173
+series-produced installations or for the handling of substances or organisms.172
 Existing cantonal regulations apply until related Federal Council regulations come
 into force.
-Art. 65a174
+Art. 65a173
 
 Transitional provision to the Amendment of 26 September 2014
 
 Applications for payments towards the costs of measures under Article 32e paragraph 4 letter b number 2 shall in derogation from Article 36 of the Subsidies Act of
-5 October 1990175 be assessed in accordance with the law applicable after the date
+5 October 1990174 be assessed in accordance with the law applicable after the date
 on which the application is filed if work began on the measures before the Amendment of 26 September 2014 comes into force. The applications must be filed two
 years at the latest after the Amendment comes into force.
-Art. 66
 
-Amendment of federal legislation
+169
 
-...176
-
+170
 171
 172
 173
 174
-175
-176
 
 46
 
+Inserted by No I of the FA of 21 Dec. 1995 (AS 1997 1155; BBl 1993 II 1445). Amended
+by the Annex to the FA of 21 March 2014 Amended by No I 3 of the FA of 20 Dec. 2019
+on the Extension of the Time Limit for Tax Relief for Natural Gas, Liquid Gas and Biogenic Fuels and on the Amendment of the Federal Act on the Reduction of CO2 Emissions, in force from 1 July 2020 to 31 Dec. 2023 (AS 2020 1269; BBl 2019 5679 5813).
 Originally Title 5.
 Repealed by No II 32 of the FA of 20 March 2008 on the Formal Revision of Federal
 Legislation, with effect from 1 Aug. 2008 (AS 2008 3437; BBl 2007 6121).
@@ -3327,23 +3344,29 @@ Amended by Annex No 4 of the Gene Technology Act of 21 March 2003, in force sinc
 Inserted by No I of the FA of 26 Sept. 2014, in force since 1 April 2015
 (AS 2015 865; BBl 2014 3673 3685).
 SR 616.1
-The amendments may be inspected in AS 1984 1122.
 
 Environmental Protection Act
 
-Art. 67
+Art. 66
 
 814.01
+
+Amendment of federal legislation
+
+...175
+Art. 67
 
 Referendum and commencement
 
 1 This Act is subject to an optional referendum.
 2 The Federal Council determines the commencement date.
 
-Commencement date: 1 January 1985177
+Commencement date: 1 January 1985176
 
-177
+175
+176
 
+The amendments may be consulted under AS 1984 1122.
 FCD of 12 Sept. 1984.
 
 47
