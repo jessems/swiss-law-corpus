@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "416.100"
 title: "Verordnung über die Ausbildungsbeiträge (Stipendien und Ausbildungsdarlehen)"
 lang: "fr"
-version: "2019-07-01"
-source: "https://www.lexfind.ch/tolv/94717/fr"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/188958/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18769"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Ordonnance
 sur les allocations de formation (bourses et
 prêts d'études) *
 (OAF)
-du 24.06.2011 (état 01.07.2019)
+du 24.06.2011 (état 01.07.2020)
 
 Le Conseil d'Etat du canton du Valais
 vu la loi sur les allocations de formation du 18 novembre 2010;
@@ -202,7 +202,9 @@ de la famille, défini à l'alinéa 1 du présent article. *
 416.100
 En cas d'excédent de revenu disponible des parents, la part contributive
 des parents est calculée en divisant ce revenu par le nombre d’enfants à
-charge. Lorsque l’un ou les deux parents sont remariés, leur(s) part(s)
+charge; un coefficient, déterminé par le département, peut être appliqué à
+cette part contributive des parents en fonction des enveloppes budgétaires
+disponibles. Lorsque l’un ou les deux parents sont remariés, leur(s) part(s)
 contributive(s) est réduite de 50 pour cent. *
 3
 
@@ -245,7 +247,6 @@ Ne seront pas alloué: *
 
 a) * les bourses d'un montant inférieur à 500 francs;
 b) * les prêts d'un montant inférieur à 1'000 francs.
-
 5
 
 416.100
@@ -1284,6 +1285,8 @@ Décision
 29.05.2019
 29.05.2019
 29.05.2019
+27.05.2020
+27.05.2020
 
 Entrée en
 vigueur
@@ -1295,6 +1298,8 @@ vigueur
 01.07.2019
 01.07.2019
 01.07.2019
+01.07.2020
+01.07.2020
 
 Elément
 
@@ -1310,6 +1315,8 @@ Art. 7 al. 4
 Art. 12 al. 1, c)
 Art. 13a al. 1
 Art. 16 al. 1
+Art. 7 al. 3
+Art. 9 al. 2
 
 titre modifié
 modifié
@@ -1319,6 +1326,8 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
 
 RO/AGS 2019-050
 RO/AGS 2019-050
@@ -1328,6 +1337,8 @@ RO/AGS 2019-050
 RO/AGS 2019-050
 RO/AGS 2019-050
 RO/AGS 2019-050
+RO/AGS 2020-043
+RO/AGS 2020-043
 
 15
 
@@ -1406,6 +1417,7 @@ Art. 7 al. 2
 Art. 7 al. 2
 Art. 7 al. 3
 Art. 7 al. 3
+Art. 7 al. 3
 Art. 7 al. 4
 Art. 7 al. 4
 Art. 8 al. 1
@@ -1415,6 +1427,7 @@ Art. 8 al. 1, b)
 Art. 8 al. 1, b)
 Art. 8 al. 1, c)
 Art. 9 al. 1
+Art. 9 al. 2
 Art. 9 al. 2
 Art. 9 al. 3
 Art. 9 al. 3, a)
@@ -1432,6 +1445,7 @@ Art. 10
 29.05.2019
 03.09.2014
 29.05.2019
+27.05.2020
 03.09.2014
 29.05.2019
 03.09.2014
@@ -1442,6 +1456,7 @@ Art. 10
 03.09.2014
 03.09.2014
 03.09.2014
+27.05.2020
 03.09.2014
 03.09.2014
 03.09.2014
@@ -1458,6 +1473,7 @@ Art. 10
 01.07.2019
 01.08.2014
 01.07.2019
+01.07.2020
 01.08.2014
 01.07.2019
 01.08.2014
@@ -1468,6 +1484,7 @@ Art. 10
 01.08.2014
 01.08.2014
 01.08.2014
+01.07.2020
 01.08.2014
 01.08.2014
 01.08.2014
@@ -1478,17 +1495,11 @@ Art. 10
 Art. 11
 Art. 12 al. 1
 Art. 12 al. 1, a)
-Art. 12 al. 1, b)
-Art. 12 al. 1, c)
 
 03.09.2014
 03.09.2014
 03.09.2014
-03.09.2014
-03.09.2014
 
-01.08.2014
-01.08.2014
 01.08.2014
 01.08.2014
 01.08.2014
@@ -1529,6 +1540,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 introduit
 modifié
 modifié
@@ -1538,6 +1550,7 @@ modifié
 modifié
 modifié
 abrogé
+modifié
 modifié
 modifié
 introduit
@@ -1548,8 +1561,6 @@ révisé
 totalement
 abrogé
 modifié
-introduit
-introduit
 introduit
 
 RO/AGS 2019-050
@@ -1576,6 +1587,7 @@ BO/Abl. 37/2014
 RO/AGS 2019-050
 BO/Abl. 37/2014
 RO/AGS 2019-050
+RO/AGS 2020-043
 BO/Abl. 37/2014
 RO/AGS 2019-050
 BO/Abl. 37/2014
@@ -1586,8 +1598,7 @@ BO/Abl. 37/2014
 BO/Abl. 37/2014
 BO/Abl. 37/2014
 BO/Abl. 37/2014
-BO/Abl. 37/2014
-BO/Abl. 37/2014
+RO/AGS 2020-043
 BO/Abl. 37/2014
 BO/Abl. 37/2014
 BO/Abl. 37/2014
@@ -1603,6 +1614,8 @@ Elément
 
 Décision
 
+Art. 12 al. 1, b)
+Art. 12 al. 1, c)
 Art. 12 al. 1, c)
 Art. 12 al. 2
 Art. 12 al. 3
@@ -1612,6 +1625,8 @@ Art. 13a
 Art. 13a al. 1
 Art. 14
 
+03.09.2014
+03.09.2014
 29.05.2019
 03.09.2014
 03.09.2014
@@ -1623,6 +1638,8 @@ Art. 14
 
 Entrée en
 vigueur
+01.08.2014
+01.08.2014
 01.07.2019
 01.08.2014
 01.08.2014
@@ -1635,6 +1652,8 @@ vigueur
 Modification
 
 Source publication
+BO/Abl. 37/2014
+BO/Abl. 37/2014
 RO/AGS 2019-050
 BO/Abl. 37/2014
 BO/Abl. 37/2014
@@ -1646,6 +1665,8 @@ BO/Abl. 37/2014
 
 01.07.2016
 
+introduit
+introduit
 modifié
 modifié
 modifié
@@ -1773,7 +1794,6 @@ Tableau, "Repas
 de midi hors
 domicile" / "Frais
 maximum admis"
-Art. A2-1
 
 22.06.2016
 
@@ -1800,15 +1820,6 @@ BO/Abl. 27/2016
 modifié
 
 BO/Abl. 27/2016
-
-20.06.2012
-
-01.09.2012
-
-révisé
-totalement
-
-BO/Abl. 27/2012
 
 BO/Abl. 37/2014
 BO/Abl. 35/2017
@@ -1843,10 +1854,16 @@ Décision
 
 Art. A2-1
 
-03.09.2014
+20.06.2012
 
 Entrée en
 vigueur
+01.09.2012
+
+Art. A2-1
+
+03.09.2014
+
 01.08.2014
 
 Art. A2-1 al. 1,
@@ -1897,10 +1914,6 @@ Art. A2-1 al. 1,
 Tableau, "12" /
 "Besoins minimaux
 admis"
-Art. A2-1 al. 1,
-Tableau, "13" /
-"Besoins minimaux
-admis"
 
 23.08.2017
 
@@ -1909,111 +1922,105 @@ admis"
 Modification
 
 Source publication
+BO/Abl. 27/2012
 
+01.07.2017
+
+révisé
+totalement
 révisé
 totalement
 modifié
 
+23.08.2017
+
+01.07.2017
+
+modifié
+
+BO/Abl. 35/2017
+
+23.08.2017
+
+01.07.2017
+
+modifié
+
+BO/Abl. 35/2017
+
+23.08.2017
+
+01.07.2017
+
+modifié
+
+BO/Abl. 35/2017
+
+23.08.2017
+
+01.07.2017
+
+modifié
+
+BO/Abl. 35/2017
+
+23.08.2017
+
+01.07.2017
+
+modifié
+
+BO/Abl. 35/2017
+
+23.08.2017
+
+01.07.2017
+
+modifié
+
+BO/Abl. 35/2017
+
+23.08.2017
+
+01.07.2017
+
+modifié
+
+BO/Abl. 35/2017
+
+23.08.2017
+
+01.07.2017
+
+modifié
+
+BO/Abl. 35/2017
+
+23.08.2017
+
+01.07.2017
+
+modifié
+
+BO/Abl. 35/2017
+
+23.08.2017
+
+01.07.2017
+
+modifié
+
+BO/Abl. 35/2017
+
+23.08.2017
+
+01.07.2017
+
+modifié
+
+BO/Abl. 35/2017
+
 BO/Abl. 37/2014
-
-01.07.2017
-
-23.08.2017
-
-01.07.2017
-
-modifié
-
-BO/Abl. 35/2017
-
-23.08.2017
-
-01.07.2017
-
-modifié
-
-BO/Abl. 35/2017
-
-23.08.2017
-
-01.07.2017
-
-modifié
-
-BO/Abl. 35/2017
-
-23.08.2017
-
-01.07.2017
-
-modifié
-
-BO/Abl. 35/2017
-
-23.08.2017
-
-01.07.2017
-
-modifié
-
-BO/Abl. 35/2017
-
-23.08.2017
-
-01.07.2017
-
-modifié
-
-BO/Abl. 35/2017
-
-23.08.2017
-
-01.07.2017
-
-modifié
-
-BO/Abl. 35/2017
-
-23.08.2017
-
-01.07.2017
-
-modifié
-
-BO/Abl. 35/2017
-
-23.08.2017
-
-01.07.2017
-
-modifié
-
-BO/Abl. 35/2017
-
-23.08.2017
-
-01.07.2017
-
-modifié
-
-BO/Abl. 35/2017
-
-23.08.2017
-
-01.07.2017
-
-modifié
-
-BO/Abl. 35/2017
-
-23.08.2017
-
-01.07.2017
-
-modifié
-
-BO/Abl. 35/2017
-
 BO/Abl. 35/2017
 
 416.100
@@ -2021,6 +2028,11 @@ Elément
 
 Décision
 
+Art. A2-1 al. 1,
+23.08.2017
+Tableau, "13" /
+"Besoins minimaux
+admis"
 Art. A2-1 al. 1,
 23.08.2017
 Tableau, "14" /
@@ -2039,6 +2051,12 @@ vigueur
 Modification
 
 Source publication
+
+modifié
+
+BO/Abl. 35/2017
+
+01.07.2017
 
 modifié
 

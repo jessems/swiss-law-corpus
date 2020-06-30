@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "416.100"
 title: "Verordnung über die Ausbildungsbeiträge (Stipendien und Ausbildungsdarlehen)"
 lang: "de"
-version: "2019-07-01"
-source: "https://www.lexfind.ch/tolv/94717/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/188958/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18769"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Verordnung
 über die Ausbildungsbeiträge (Stipendien und
 Ausbildungsdarlehen) *
 (VAB)
-vom 24.06.2011 (Stand 01.07.2019)
+vom 24.06.2011 (Stand 01.07.2020)
 
 Der Staatsrat des Kantons Wallis
 eingesehen das Gesetz über die Ausbildungsbeiträge vom 18. November
@@ -201,7 +201,8 @@ Verordnung und den unter Absatz 1 dieses Artikels beschriebenen Bedürfnissen de
 2
 
 Bei einem Überschuss des verfügbaren Einkommens der Eltern wird der
-Elternbeitrag berechnet, indem dieses Einkommen durch die Anzahl unterhaltspflichtiger Kinder geteilt wird. Ist ein oder sind beide Elternteile wiederverheiratet, wird sein/ihr Elternbeitrag um 50 Prozent reduziert. *
+Elternbeitrag berechnet, indem dieses Einkommen durch die Anzahl unterhaltspflichtiger Kinder geteilt wird; auf diesen Elternbeitrag kann ein vom
+Departement festgelegter Koeffizient angewendet werden, der vom verfügbaren Globalbudget abhängt. Ist ein oder sind beide Elternteile wiederverheiratet, wird sein/ihr Elternbeitrag um 50 Prozent reduziert. *
 3
 
 Ist das verfügbare Einkommen der Eltern negativ, beträgt der anrechenbare Elternbeitrag 0 und der Anteil der Person in Ausbildung am Negativsaldo des Familienbudgets wird berechnet, indem die absoluten Zahlen dieses
@@ -232,11 +233,10 @@ Art. 9
 Beschränkung der finanziellen Hilfe
 
 …*
-
 5
 
 416.100
-Ist das gemäss Artikel 6a Absatz 1 der vorliegenden Verordnung errechnete aufgewertete Bruttoeinkommen höher als 1'000'000 Franken, wird ein
+Ist das gemäss Artikel 6a Absatz 1 der vorliegenden Verordnung errechnete aufgewertete Bruttovermögen höher als 1'000'000 Franken, wird ein
 allfälliger Ausbildungsbeitrag für Ausbildungen auf tertiärer Ebene nur in
 Form eines Darlehens gewährt. *
 2
@@ -1192,6 +1192,8 @@ Inkrafttreten
 29.05.2019
 29.05.2019
 29.05.2019
+27.05.2020
+27.05.2020
 
 01.07.2019
 01.07.2019
@@ -1208,6 +1210,8 @@ Inkrafttreten
 01.07.2019
 01.07.2019
 01.07.2019
+01.07.2020
+01.07.2020
 
 16
 
@@ -1232,6 +1236,8 @@ Art. 7 Abs. 4
 Art. 12 Abs. 1, c)
 Art. 13a Abs. 1
 Art. 16 Abs. 1
+Art. 7 Abs. 3
+Art. 9 Abs. 2
 
 Änderung
 geändert
@@ -1254,6 +1260,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 
 RO/AGS 2019-050
 RO/AGS 2019-050
@@ -1270,6 +1278,8 @@ RO/AGS 2019-050
 RO/AGS 2019-050
 RO/AGS 2019-050
 RO/AGS 2019-050
+RO/AGS 2020-043
+RO/AGS 2020-043
 
 416.100
 
@@ -1298,6 +1308,7 @@ Art. 7 Abs. 2
 Art. 7 Abs. 2
 Art. 7 Abs. 3
 Art. 7 Abs. 3
+Art. 7 Abs. 3
 Art. 7 Abs. 4
 Art. 7 Abs. 4
 Art. 8 Abs. 1
@@ -1307,6 +1318,7 @@ Art. 8 Abs. 1, b)
 Art. 8 Abs. 1, b)
 Art. 8 Abs. 1, c)
 Art. 9 Abs. 1
+Art. 9 Abs. 2
 Art. 9 Abs. 2
 Art. 9 Abs. 3
 Art. 9 Abs. 3, a)
@@ -1324,8 +1336,6 @@ Art. 12 Abs. 2
 Art. 12 Abs. 3
 Art. 12 Abs. 4
 Art. 13
-Art. 13a
-Art. 13a Abs. 1
 
 Beschluss
 24.06.2011
@@ -1351,6 +1361,7 @@ Beschluss
 29.05.2019
 03.09.2014
 29.05.2019
+27.05.2020
 03.09.2014
 29.05.2019
 03.09.2014
@@ -1361,6 +1372,7 @@ Beschluss
 03.09.2014
 03.09.2014
 03.09.2014
+27.05.2020
 03.09.2014
 03.09.2014
 03.09.2014
@@ -1377,8 +1389,6 @@ Beschluss
 03.09.2014
 03.09.2014
 03.09.2014
-03.09.2014
-29.05.2019
 
 Inkrafttreten
 01.07.2011
@@ -1404,6 +1414,7 @@ Inkrafttreten
 01.07.2019
 01.08.2014
 01.07.2019
+01.07.2020
 01.08.2014
 01.07.2019
 01.08.2014
@@ -1414,6 +1425,7 @@ Inkrafttreten
 01.08.2014
 01.08.2014
 01.08.2014
+01.07.2020
 01.08.2014
 01.08.2014
 01.08.2014
@@ -1430,8 +1442,6 @@ Inkrafttreten
 01.08.2014
 01.08.2014
 01.08.2014
-01.08.2014
-01.07.2019
 
 Änderung
 Erstfassung
@@ -1457,6 +1467,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -1466,6 +1477,7 @@ geändert
 geändert
 geändert
 aufgehoben
+geändert
 geändert
 geändert
 eingefügt
@@ -1483,8 +1495,6 @@ geändert
 geändert
 aufgehoben
 aufgehoben
-eingefügt
-geändert
 
 Quelle Publikation
 BO/Abl. 27/2011
@@ -1510,6 +1520,7 @@ BO/Abl. 37/2014
 RO/AGS 2019-050
 BO/Abl. 37/2014
 RO/AGS 2019-050
+RO/AGS 2020-043
 BO/Abl. 37/2014
 RO/AGS 2019-050
 BO/Abl. 37/2014
@@ -1520,6 +1531,7 @@ BO/Abl. 37/2014
 BO/Abl. 37/2014
 BO/Abl. 37/2014
 BO/Abl. 37/2014
+RO/AGS 2020-043
 BO/Abl. 37/2014
 BO/Abl. 37/2014
 BO/Abl. 37/2014
@@ -1536,13 +1548,13 @@ BO/Abl. 37/2014
 BO/Abl. 37/2014
 BO/Abl. 37/2014
 BO/Abl. 37/2014
-BO/Abl. 37/2014
-RO/AGS 2019-050
 
 17
 
 416.100
 Element
+Art. 13a
+Art. 13a Abs. 1
 Art. 14
 Art. 15 Abs. 1
 Art. 15 Abs. 1
@@ -1601,6 +1613,8 @@ Art. A2-1
 
 Beschluss
 03.09.2014
+29.05.2019
+03.09.2014
 03.09.2014
 23.08.2017
 03.09.2014
@@ -1627,6 +1641,8 @@ Beschluss
 
 Inkrafttreten
 01.08.2014
+01.07.2019
+01.08.2014
 01.08.2014
 01.07.2017
 01.08.2014
@@ -1652,6 +1668,8 @@ Inkrafttreten
 01.07.2016
 
 Änderung
+eingefügt
+geändert
 totalrevidiert
 geändert
 geändert
@@ -1678,6 +1696,8 @@ totalrevidiert
 geändert
 
 Quelle Publikation
+BO/Abl. 37/2014
+RO/AGS 2019-050
 BO/Abl. 37/2014
 BO/Abl. 37/2014
 BO/Abl. 35/2017
