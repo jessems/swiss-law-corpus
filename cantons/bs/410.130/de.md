@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "410.130"
 title: "Verordnung über den Schulbesuch, die Absenzen, Dispensationen und Disziplinarmassnahmen"
 lang: "de"
-version: "2017-08-14"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/410.130/versions/4209/show_as_json"
+version: "2020-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/410.130/versions/5979/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5197"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über den Schulbesuch, die Absenzen, Dispensationen und Disziplinarma
 
 (Absenzen- und Disziplinarverordnung)
 
-Vom 20. Mai 2014 (Stand 14. August 2017)
+Vom 20. Mai 2014 (Stand 1. Juli 2020)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -110,7 +110,7 @@ beschliesst:
 - g) Schülerinnen- und Schüleraustausche;
 - h) in den Volksschulen und den Sonderschulen mit kantonalem Auftrag: Familienurlaub (§ 12).
 
-<sup>2</sup> In den Schulen der beruflichen Grundbildung entlasten Verpflichtungen des Lehrbetriebs nicht vom Besuch des Unterrichts. Lehrbetriebe, die ihre Lernenden vom Besuch der Schule abhalten, werden auf Antrag der Schulleitung durch den Bereich Mittelschulen und Berufsbildung verwarnt. Im Wiederholungsfall erfolgt durch den Bereich Mittelschulen und Berufsbildung eine Anzeige im Sinne von § 81 des Übertretungsstrafgesetzes. Die Massnahmen sind den Erziehungsberechtigten mitzuteilen.
+<sup>2</sup> In den Schulen der beruflichen Grundbildung entlasten Verpflichtungen des Lehrbetriebs nicht vom Besuch des Unterrichts. Lehrbetriebe, die ihre Lernenden vom Besuch der Schule abhalten, werden auf Antrag der Schulleitung durch den Bereich Mittelschulen und Berufsbildung verwarnt. Im Wiederholungsfall erfolgt durch den Bereich Mittelschulen und Berufsbildung eine Strafanzeige wegen Widerhandlung gegen § 51 Abs. 1 des Kantonalen Gesetzes über die Berufsbildung vom 12. September 2007. Die Massnahmen sind den Erziehungsberechtigten mitzuteilen. \*
 
 ###### § 12 Familienurlaub in den Volksschulen und den Sonderschulen mit kantonalem Auftrag
 
@@ -144,7 +144,7 @@ beschliesst:
 
 <sup>2</sup> Die Schulleitungen entscheiden über die Bewilligung von Urlauben.
 
-<sup>3</sup> Die Schulleitungen können in den Fällen von § 11 Abs. 1 lit. a und b die Schulbesuchsfähigkeit vom Kinder- und Jugendgesundheitsdienst abklären lassen.
+<sup>3</sup> Die Schulleitungen können in den Fällen von § 11 Abs. 1 lit. a und b die Schulbesuchsfähigkeit vom Kinder- und Jugendgesundheitsdienst[^3] abklären lassen.
 
 ###### § 15 Absenzenkontrolle
 
@@ -226,7 +226,7 @@ beschliesst:
 
 <sup>2</sup> Die Dispensationsgesuche sind, soweit möglich, drei Wochen vor dem betreffenden Termin schriftlich und von den Erziehungsberechtigten oder dem Lehrbetrieb unterzeichnet der Schule zu unterbreiten.
 
-<sup>3</sup> Sollen Schülerinnen, Schüler und Lernende länger als drei Wochen aus gesundheitlichen Gründen dispensiert werden, haben die behandelnden Ärztinnen und Ärzte auf dem vom Kinder- und Jugendgesundheitsdienst vorgegebenen Formular das Dispensationsgesuch bei diesem einzureichen. Das Gesuch hat eine genaue Begründung für die Dispensation und Angaben über deren Umfang und Dauer zu enthalten. Die Schulärztinnen und -ärzte überprüfen das Gesuch und leiten ihren Bericht an die zuständige Schulleitung weiter. Bei Bedarf können die Schulärztinnen und -ärzte eine Untersuchung der Schülerinnen, Schüler und Lernenden durch den Kinder- und Jugendgesundheitsdienst anordnen.
+<sup>3</sup> Sollen Schülerinnen, Schüler und Lernende länger als drei Wochen aus gesundheitlichen Gründen dispensiert werden, haben die behandelnden Ärztinnen und Ärzte auf dem vom Kinder- und Jugendgesundheitsdienst[^4] vorgegebenen Formular das Dispensationsgesuch bei diesem einzureichen. Das Gesuch hat eine genaue Begründung für die Dispensation und Angaben über deren Umfang und Dauer zu enthalten. Die Schulärztinnen und -ärzte überprüfen das Gesuch und leiten ihren Bericht an die zuständige Schulleitung weiter. Bei Bedarf können die Schulärztinnen und -ärzte eine Untersuchung der Schülerinnen, Schüler und Lernenden durch den Kinder- und Jugendgesundheitsdienst[^5] anordnen.
 
 <sup>3<sup>bis</sup></sup> Dispensationen aufgrund des Besuchs von Förderangeboten für besonders leistungsfähige Schülerinnen, Schüler und Lernende (§ 21a) und aufgrund von besonderem Bildungsbedarf in den Volksschulen (§ 22) werden auf Antrag des zuständigen pädagogischen Teams, oder in den Mittelschulen, der Wirtschaftsmittelschule und den Brückenangeboten auf Gesuch der Erziehungsberechtigten, erteilt. In den übrigen Schulen der beruflichen Vor- und Grundbildung werden die Dispensationen auf Gesuch des Lehrbetriebs erteilt. \*
 
@@ -236,7 +236,7 @@ beschliesst:
 
 <sup>1</sup> Über Dispensationen in den Fällen von §§ 20-22 entscheiden die Schulleitungen, über Dispensationen in den Fällen von § 23 die zuständige Stelle der Volksschulleitung oder der Gemeinden. Sofern sich die Dispensation in den Schulen der beruflichen Grundbildung auch auf die Qualifikationsverfahren auswirkt, entscheidet die Lehraufsicht nach Anhören der Schulleitung. \*
 
-<sup>2</sup> Die Schulleitungen können in den Fällen von § 20 die Schulbesuchsfähigkeit vom Kinder- und Jugendgesundheitsdienst abklären lassen.
+<sup>2</sup> Die Schulleitungen können in den Fällen von § 20 die Schulbesuchsfähigkeit vom Kinder- und Jugendgesundheitsdienst[^6] abklären lassen.
 
 ###### § 26 Befristung
 
@@ -288,8 +288,8 @@ beschliesst:
 - a) schriftliche Verwarnung unter gleichzeitiger Benachrichtigung der Berufsbildnerinnen und -bildner sowie der Erziehungsberechtigten;
 - b) Wegweisung bis zu zwei Wochen und höchstens fünf Berufsschultagen mit sofortiger Benachrichtigung des Lehrbetriebs und der Erziehungsberechtigten;
 - c) Ausschluss von freiwilligem Unterricht;
-- d) schriftliche Verwarnung mit Androhung von Massnahmen, wie Anzeige aufgrund von § 81 des Übertretungsstrafgesetzes oder Antrag an den Bereich Mittelschulen und Berufsbildung zur Auflösung des Lehrverhältnisses gemäss Art. 24 Abs. 5 BBG;
-- e) Anzeige nach § 81 des Übertretungsstrafgesetzes;
+- d) \* schriftliche Verwarnung mit Androhung eines Antrags auf Auflösung des Lehrverhältnisses gemäss lit. f;
+- e) \* …
 - f) Antrag an den Bereich Mittelschulen und Berufsbildung zur Auflösung des Lehrverhältnisses gemäss Art. 24 Abs. 5 BBG.
 
 <sup>2</sup> Massnahmen nach lit. b – f sind den Lernenden, den Erziehungsberechtigten sowie dem Bereich Mittelschulen und Berufsbildung schriftlich zur Kenntnis zu bringen.
@@ -347,6 +347,9 @@ KB 24.05.2014
 | 04.07.2017 | 14.08.2017 | § 22 Abs. 1 | geändert | KB 08.07.2017 |
 | 04.07.2017 | 14.08.2017 | § 24 Abs. 3<sup>bis</sup> | eingefügt | KB 08.07.2017 |
 | 04.07.2017 | 14.08.2017 | § 25 Abs. 1 | geändert | KB 08.07.2017 |
+| 05.05.2020 | 01.07.2020 | § 11 Abs. 2 | geändert | KB 09.05.2020 |
+| 05.05.2020 | 01.07.2020 | § 31 Abs. 1, lit. d) | geändert | KB 09.05.2020 |
+| 05.05.2020 | 01.07.2020 | § 31 Abs. 1, lit. e) | aufgehoben | KB 09.05.2020 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -361,6 +364,7 @@ KB 24.05.2014
 | § 5 Abs. 3 | 04.07.2017 | 14.08.2017 | aufgehoben | KB 08.07.2017 |
 | § 6 | 04.07.2017 | 14.08.2017 | Titel geändert | KB 08.07.2017 |
 | § 10 Abs. 1 | 04.07.2017 | 14.08.2017 | geändert | KB 08.07.2017 |
+| § 11 Abs. 2 | 05.05.2020 | 01.07.2020 | geändert | KB 09.05.2020 |
 | § 13 Abs. 1<sup>bis</sup> | 04.07.2017 | 14.08.2017 | eingefügt | KB 08.07.2017 |
 | § 13 Abs. 3 | 04.07.2017 | 14.08.2017 | eingefügt | KB 08.07.2017 |
 | § 17 Abs. 3 | 04.07.2017 | 14.08.2017 | geändert | KB 08.07.2017 |
@@ -371,6 +375,12 @@ KB 24.05.2014
 | § 22 Abs. 1 | 04.07.2017 | 14.08.2017 | geändert | KB 08.07.2017 |
 | § 24 Abs. 3<sup>bis</sup> | 04.07.2017 | 14.08.2017 | eingefügt | KB 08.07.2017 |
 | § 25 Abs. 1 | 04.07.2017 | 14.08.2017 | geändert | KB 08.07.2017 |
+| § 31 Abs. 1, lit. d) | 05.05.2020 | 01.07.2020 | geändert | KB 09.05.2020 |
+| § 31 Abs. 1, lit. e) | 05.05.2020 | 01.07.2020 | aufgehoben | KB 09.05.2020 |
 
 [^1]: SG 410.100.
 [^2]: SG 420.200.
+[^3]: Umbenennung von «Kinder- und Jugendgesundheitsdienst» in «Schulärztlicher Dienst» per 1. August 2023.
+[^4]: Umbenennung von «Kinder- und Jugendgesundheitsdienst» in «Schulärztlicher Dienst» per 1. August 2023.
+[^5]: Umbenennung von «Kinder- und Jugendgesundheitsdienst» in «Schulärztlicher Dienst» per 1. August 2023.
+[^6]: Umbenennung von «Kinder- und Jugendgesundheitsdienst» in «Schulärztlicher Dienst» per 1. August 2023.
