@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "320.31"
 title: "Taxordnung des Kantonsspitals St.Gallen"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/185501/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/188962/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17295"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 320.31
 
 Taxordnung des Kantonsspitals St.Gallen
-vom 15. Dezember 2016 (Stand 1. Januar 2017)
+vom 15. Dezember 2016 (Stand 1. Juli 2020)
 
 Der Verwaltungsrat der Spitalverbunde
 erlässt
@@ -37,25 +37,17 @@ Art. 2
 
 Taxtarif
 
-Der Verwaltungsrat der Spitalverbunde erlässt gestützt auf diesen Erlass einen
-Taxtarif für das Kantonsspital St.Gallen, der die jeweils gültigen betragsmässigen
-Preise und Abrechnungsregeln enthält.
+Der Verwaltungsrat der Spitalverbunde erlässt gestützt auf diesen Erlass je einen
+Taxtarif für das Kantonsspital St.Gallen, das Institut für Rechtsmedizin am Kantonsspital St.Gallen und die Rettung St.Gallen, welche die jeweils gültigen betragsmässigen Preise und Abrechnungsregeln enthalten.*
 1
 
-Art. 3
+Art. 3*
 
-Pauschalpreisreglement für Selbstzahlerinnen und Selbstzahler
+…
 
-Die Geschäftsleitung des Kantonsspitals St.Gallen erlässt gestützt auf diesen Erlass und den Taxtarif ein Pauschalpreisreglement für Selbstzahlerinnen und Selbstzahler.
-1
+Art. 4*
 
-Art. 4
-
-Eingriffsliste
-
-Die Geschäftsleitung des Kantonsspitals St.Gallen erlässt gestützt auf diesen Erlass und den Taxtarif eine Eingriffsliste für die Kategorisierung der Eingriffe der
-Halbprivat- und Privatpatientinnen und -patienten.
-1
+…
 
 1
 2
@@ -259,9 +251,9 @@ Selbstzahlerinnen und Selbstzahler leisten den vom Kantonsspital St.Gallen festg
 
 Bei Wahleintritt ist der Kostenvorschuss spätestens am Eintrittstag zu leisten.
 
-Ansonsten richten sich die Leistungen der Selbstzahlerinnen und Selbstzahler
-nach dem Pauschalpreisreglement nach Art. 3 dieses Erlasses.
 3
+
+…*
 
 III. Preise
 
@@ -277,10 +269,11 @@ Grundsatz
 Für stationäre Patientinnen und Patienten erhebt das Kantonsspital St.Gallen:
 a) Fallpauschalen nach SwissDRG16;
 b) Sonderentgelte (insbesondere Zusatzentgelte) gemäss SwissDRG;
-c) Zuschläge für besondere Leistungen nach dem Taxtarif des Kantonsspitals
+c)* Taxen für besondere Leistungen nach dem Taxtarif des Kantonsspitals
 St.Gallen;
-d) Entgelte für Halbprivat- und Privatpatientinnen und -patienten nach dem
-Taxtarif des Kantonsspitals St.Gallen.
+d)* Entgelte für Halbprivat- und Privatpatientinnen und -patienten nach den
+Verträgen mit den Zusatzversicherern und dem Taxtarif des Kantonsspitals
+St.Gallen.
 1
 
 Für Personen im Straf- oder Massnahmenvollzug ohne Wohnsitz im Kanton
@@ -322,7 +315,8 @@ Stationären Halbprivat- und Privatpatientinnen und -patienten werden zusätzlic
 a) Zuschlag für Hotellerie (Komfortzuschlag für Ein- oder Zweibettzimmer),
 ausgenommen in der Zentralen Notfallaufnahme, auf der Intensivstation und
 auf der Neonatologie;
-b) Zuschlag für freie Arztwahl.
+b)* Zuschlag für freie Arztwahl;
+c)* Zuschlag für Service.
 1
 
 Für den Ein- und den Austrittstag wird jeweils der volle Zuschlag für Hotellerie
@@ -343,13 +337,13 @@ Grundsatz
 Für ambulante Patientinnen und Patienten gilt grundsätzlich die Einzelleistungsverrechnung nach dem Taxtarif und dem aktuell gültigen TARMED-Tarif.
 1
 
+6
+
+320.31
 Vertragliche Vereinbarungen zur Abgeltung von ambulanten Leistungen mittels
 Pauschalen sind möglich.
 2
 
-6
-
-320.31
 3. Besondere Leistungen
 Art. 18
 
@@ -385,6 +379,15 @@ Autopsien bei in anderen Spitälern verstorbenen Patientinnen und Patienten
 werden dem Auftrag gebenden Spital in Rechnung gestellt.
 1
 
+18
+19
+
+SR 832.10.
+Art. 20a der Verordnung des EDI über Leistungen in der obligatorischen Krankenversicherung, SR 832.112.31.
+
+7
+
+320.31
 IV. Schlussbestimmungen
 Art. 20
 
@@ -393,62 +396,172 @@ Art. 20
 Publikation
 
 Dieser Erlass wird in der Gesetzessammlung des Kantons St.Gallen sowie auf der
-Internetseite des Kantonsspitals St.Gallen20 publiziert.21
+Internetseite des Kantonsspitals St.Gallen20 publiziert.21, 22*
 1
 
-18
-19
-20
-21
-
-SR 832.10.
-Art. 20a der Verordnung des EDI über Leistungen in der obligatorischen Krankenversicherung, SR 832.112.31.
-www.kssg.ch.
-Art. 35 Abs. 2 des Statuts der Spitalverbunde des Kantons St.Gallen, sGS 320.30.
-
-7
-
-320.31
-Der Taxtarif des Kantonsspitals St.Gallen wird auf dessen Internetseite 22 publiziert.
+Die Taxtarife des Kantonsspitals St.Gallen, des Instituts für Rechtsmedizin am
+Kantonsspital St.Gallen und der Rettung St.Gallen werden auf dessen Internetseiten23 publiziert.*
 2
 
-Das Pauschalpreisreglement für Selbstzahlerinnen und Selbstzahler und die Eingriffsliste des Kantonsspitals St.Gallen werden auf dessen Internetseite 23 publiziert.
 3
 
+…*
+
+20
+21
 22
 23
 
 8
 
 www.kssg.ch.
-www.kssg.ch.
+Art. 35 Abs. 2 des Statuts der Spitalverbunde des Kantons St.Gallen, sGS 320.30.
+Ziff. 4 Bst. j der Eigentümerstrategie des Kantons St.Gallen für die Spitalverbunde (RRB
+2017/609).
+www.kssg.ch, www.rechtsmedizin.kssg.ch, www.retttung-sg.ch.
 
 320.31
 
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 2, Abs. 1
+Art. 3
+Art. 4
+Art. 13, Abs. 3
+Art. 14, Abs. 1, c)
+Art. 14, Abs. 1, d)
+Art. 16, Abs. 1, b)
+Art. 16, Abs. 1, c)
+Art. 20, Abs. 1
+Art. 20, Abs. 2
+Art. 20, Abs. 3
 
 Änderungstyp
 Grunderlass
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
 
 nGS-Fundstelle
 2017-016
+2020-047
+2020-047
+2020-047
+2020-047
+2020-047
+2020-047
+2020-047
+2020-047
+2020-047
+2020-047
+2020-047
 
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 15.12.2016
+15.05.2020
+15.05.2020
+15.05.2020
+15.05.2020
+15.05.2020
+15.05.2020
+15.05.2020
+15.05.2020
+15.05.2020
+15.05.2020
+15.05.2020
+
+Vollzugsbeginn
 01.01.2017
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+
+Änderungstyp
+Grunderlass
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+
+nGS-Fundstelle
+2017-016
+2020-047
+2020-047
+2020-047
+2020-047
+2020-047
+2020-047
+2020-047
+2020-047
+2020-047
+2020-047
+2020-047
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn Bestimmung
+Erlassdatum
 15.12.2016
+15.05.2020
+15.05.2020
+15.05.2020
+15.05.2020
+15.05.2020
+15.05.2020
+15.05.2020
+15.05.2020
+15.05.2020
+15.05.2020
+15.05.2020
+
+Vollzugsbeginn
 01.01.2017
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+
+Bestimmung
 Erlass
-
-Änderungstyp
-Grunderlass
-
-nGS-Fundstelle
-2017-016
+Art. 2, Abs. 1
+Art. 3
+Art. 4
+Art. 13, Abs. 3
+Art. 14, Abs. 1, c)
+Art. 14, Abs. 1, d)
+Art. 16, Abs. 1, b)
+Art. 16, Abs. 1, c)
+Art. 20, Abs. 1
+Art. 20, Abs. 2
+Art. 20, Abs. 3
 
 9
