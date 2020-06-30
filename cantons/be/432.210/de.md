@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.210"
 title: "Volksschulgesetz"
 lang: "de"
-version: "2020-03-01"
-source: "https://www.lexfind.ch/tolv/183076/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/202046/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21173"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 432.210
 
 Volksschulgesetz (VSG)
-vom 19.03.1992 (Stand 01.03.2020)
+vom 19.03.1992 (Stand 01.07.2020)
 
 Der Grosse Rat des Kantons Bern,
 gestützt auf Artikel 87 der Staatsverfassung1),
@@ -120,14 +120,7 @@ SR 210
 432.210
 Die Träger der Volksschule werden im weiteren als Gemeinden bezeichnet.
 
-Art. 6 *
-
-…
-
-Art. 6a *
-
-…
-
+Art. 6–6a * …
 Art. 7 *
 Schulungsort
 1
@@ -148,11 +141,7 @@ auf Gesuch hin über die Zuweisung oder über die Einführung eines entsprechend
 Die Trägergemeinden von französischsprachigen Volksschulen regeln die Organisation des ersten Jahrs des gymnasialen Bildungsgangs. Bietet eine
 Gemeinde dieses erste Jahr des gymnasialen Bildungsgangs nicht an, regelt
 sie dessen Besuch in einer anderen kommunalen Volksschule oder, in besonderen Fällen, in einem kantonalen Gymnasium durch Vertrag. *
-5
-
-…*
-
-6
+5–6
 
 …*
 
@@ -168,16 +157,17 @@ Gemeinde verfügt, in der sie oder er den zivilrechtlichen Wohnsitz hat.
 Die Wohnsitzgemeinde leistet eine Kostengutsprache, wenn der spezifischstrukturierte Ausbildungsgang die Vereinbarkeit von schulischer Ausbildung
 und Hochbegabungsförderung besser erlaubt als die ordentliche öffentliche
 Schule am Aufenthaltsort und wenn die Schülerin oder der Schüler eine qualifizierte Bestätigung ihrer oder seiner Hochbegabung vorweist.
+3
+
 1)
+
+…*
 
 BSG 439.38
 
 432.210
-3
 
 4
-
-…*
 
 Art. 8
 
@@ -264,12 +254,8 @@ Sinn sowie auf die Vermittlung von Kenntnissen in Kunst und Kultur;
 e * Bewegung und Gesundheit: eine Bewegungs- und Gesundheitserziehung,
 ausgerichtet auf die Entwicklung von motorischen Fähigkeiten und körperlicher Leistungsfähigkeit sowie auf die Förderung des physischen und
 psychischen Wohlbefindens.
-2
+2–3
 …*
-3
-
-…*
-
 4
 
 Der fakultative Unterricht dient der Festigung, Vertiefung und Erweiterung der
@@ -574,20 +560,45 @@ die Organisation des Spezialunterrichts und der besonderen Klassen,
 die Massnahmen zur besonderen Förderung,
 die Zuweisungsverfahren.
 
-Art. 17a * Rückkehrklassen
+Art. 17a * Klassen im Asyl- und Flüchtlingsbereich *
 1
-In ausserordentlichen Situationen kann die Erziehungsdirektion den Gemeinden bewilligen, für vorübergehend in der Schweiz sich aufhaltende schulpflichtige Kinder zusätzliche Klassen (Rückkehrklassen) zu führen oder andere
-Massnahmen zur Vorbereitung auf die Rückkehr zu treffen.
+Aus wichtigen Gründen kann die Bildungs- und Kulturdirektion den Gemeinden bewilligen, für die Schulung von schulpflichtigen Kindern aus dem Asylund Flüchtlingsbereich zusätzliche Klassen zu führen oder andere schulische
+Massnahmen im Hinblick auf den Verbleib der Kinder in der Schweiz oder auf
+deren Rückkehr zu treffen. *
 2
 
 Die Bewilligung ist zu befristen.
 
+3
+
+Auf begründetes Gesuch der Gemeinde kann der Kanton für schulpflichtige
+Kinder, die sich in den Zentren des Bundes sowie in den kantonalen
+Kollektivunterkünften, in denen nur die Nothilfe gewährt wird, aufhalten, die
+Klassen führen oder Dritte mit der Führung beauftragen. *
+4
+
+Der Regierungsrat kann durch Verordnung für Klassen nach Absatz 1 und 3
+Abweichungen von den Bestimmungen dieses Gesetzes vorsehen, insbesondere zum Schuljahr oder zur Schulzeit, zur Unterrichtssprache, zum obligatorischen und fakultativen Unterricht, zum Lehrplan sowie zur Beurteilung. *
+5
+
+Die Lehrergehaltskosten werden, nach Abzug der Beiträge des Bundes nach
+Artikel 80 Absatz 4 des Asylgesetzes vom 26. Juni 1998 (AsylG) 1), gemäss dem
+Lastenausgleich Lehrergehälter vom Kanton und von den Gemeinden getragen. Die übrigen Kosten werden vom Kanton getragen. *
 Art. 18
 Andere Schulung
 1
 Kinder, die nicht in Regelklassen oder besonderen Klassen geschult werden
 können, müssen in Sonderschulen oder Heimen geschult werden oder erhalten
 auf andere Weise Pflege, Erziehung, Förderung und angemessene Ausbildung.
+
+1)
+
+SR 142.31
+
+432.210
+
+12
+
 2
 
 Das regionale Schulinspektorat bewilligt eine anderweitige Schulung oder
@@ -606,11 +617,6 @@ Unterricht für hospitalisierte Kinder
 1
 Erholungsheime, Heilstätten und Spitäler, die Kinder für längere Zeit aufnehmen, haben für einen den besonderen Verhältnissen angepassten Unterricht
 zu sorgen.
-
-432.210
-
-12
-
 2
 
 Der Kanton trägt im Rahmen des Voranschlages der für die Institution jeweils
@@ -637,6 +643,10 @@ im Rahmen der bewilligten Mittel. *
 
 Der Regierungsrat regelt das Nähere durch Verordnung.
 
+13
+
+432.210
+
 4…*
 Art. 21 *
 
@@ -660,11 +670,6 @@ Vorzeitige Entlassung, zusätzliches Schuljahr
 1
 Liegen zwingende Gründe vor, kann die Schulkommission auf Gesuch der Eltern oder auf Antrag der Schulleitung und nach Anhören der Eltern Schülerinnen und Schüler vom Abschluss des zweitletzten Schuljahres hinweg aus der
 Schulpflicht entlassen. Die Lehrerschaft und in der Regel eine kantonale Erziehungsberatungsstelle sind vorgängig anzuhören. *
-
-13
-
-432.210
-
 2
 
 Haben Schülerinnen und Schüler bereits elf Jahre Volksschule absolviert und
@@ -688,6 +693,10 @@ Schülerbeurteilung und sind Grundlage für die weitere Schulung. *
 3
 
 Der Regierungsrat erlässt nähere Bestimmungen.
+
+432.210
+
+14
 
 Art. 26
 Übertritt in die Sekundarstufe I, Durchlässigkeit
@@ -714,11 +723,6 @@ Regierungsrat . *
 4
 
 Der Regierungsrat regelt den Schultypenwechsel und die Zulassung zum Vorbereitungsunterricht für den Übertritt in die Sekundarstufe II. Die Mittelschulgesetzgebung bleibt vorbehalten. *
-
-432.210
-
-14
-
 Art. 27
 Absenzen, Dispensation
 1
@@ -743,6 +747,11 @@ Schüler teilweise oder vorübergehend ganz vom Schulbesuch befreien. *
 6
 
 Der Regierungsrat regelt die Absenzen und Dispensationen durch Verordnung. *
+
+15
+
+432.210
+
 Art. 28
 Disziplin, Massnahmen
 1
@@ -768,11 +777,6 @@ Ausschluss gemäss Absatz 5 schriftlich androhen. *
 Schülerinnen und Schüler, welche durch ihr Verhalten den ordentlichen Schulbetrieb erheblich beeinträchtigen, können von der Schulkommission während
 höchstens zwölf Schulwochen pro Kindergarten- oder Schuljahr teilweise oder
 vollständig vom Unterricht ausgeschlossen werden. *
-
-15
-
-432.210
-
 6
 
 Bei einem Ausschluss sorgt die von der Gemeinde beauftragte Fachstelle in
@@ -792,6 +796,11 @@ Mängel in Erziehung und Pflege
 1
 Sind Anzeichen für Mängel in der Erziehung oder Pflege oder für eine anderweitige Gefährdung der Schülerinnen und Schüler vorhanden, informiert die
 Lehrerschaft oder die Schulleitung die Eltern. *
+
+432.210
+
+16
+
 2
 
 Nötigenfalls benachrichtigt die Schulkommission die Kindes- und Erwachsenenschutzbehörde. Zum Schutz des Kindes kann in Ausnahmefällen die Benachrichtigung der Kindes- und Erwachsenenschutzbehörde ohne vorgängige
@@ -816,15 +825,6 @@ Die Eltern sind von der Volksschule regelmässig und in angemessener Weise
 über die schulische Entwicklung und das Verhalten ihrer Kinder sowie über
 wichtige Geschehnisse und Vorhaben im Zusammenhang mit dem Unterricht
 und dem Schulbetrieb zu informieren. *
-
-1)
-
-SR 210
-
-432.210
-
-16
-
 4
 
 Die Eltern werden einzeln oder als Gesamtheit auf ihr Verlangen durch die
@@ -848,6 +848,15 @@ nach Anhören der Betroffenen Anzeige zu erstatten. *
 
 Die Eltern helfen mit, gute Lernvoraussetzungen zu schaffen, insbesondere
 indem sie ihre Kinder ausgeruht und ernährt in die Volksschule schicken. *
+
+1)
+
+SR 210
+
+17
+
+432.210
+
 Art. 33
 Strafe bei Schulversäumnis, Massnahmen
 1
@@ -872,11 +881,6 @@ die die Aufgaben der Volksschule erfüllen. *
 
 Die Volksschulen werden von Schulkommissionen beaufsichtigt und von
 Schulleitungen geführt. Vorbehalten bleibt Absatz 3. *
-
-17
-
-432.210
-
 3
 
 Die Gemeinden können Aufgaben und Befugnisse, die die Volksschulgesetzgebung oder die Lehreranstellungsgesetzgebung den Schulkommissionen zuweist, der Schulleitung oder anderen Gemeindebehörden übertragen. Die Trennung zwischen der Aufsicht durch politische Gemeindebehörden und der
@@ -900,32 +904,16 @@ legen die strategische Ausrichtung der Schulen fest,
 nehmen die übrigen Aufgaben und Befugnisse gemäss der Volksschulgesetzgebung, der Lehreranstellungsgesetzgebung und den Bestimmungen
 der Gemeinde wahr.
 
+432.210
+
+18
+
 Art. 36
 Schulleitungen *
 1
 Den Schulleitungen obliegt die pädagogische und die betriebliche Führung
 der Volksschulen. *
-Art. 37 *
-
-…
-
-Art. 38 *
-
-…
-
-Art. 39 *
-
-…
-
-Art. 40 *
-
-…
-
-Art. 41 *
-
-…
-
-Art. 42 *
+Art. 37–42 *
 
 …
 
@@ -939,10 +927,6 @@ Die Mitwirkung und die Information der Lehrkräfte werden mit Gemeindeerlass gew
 3
 
 …*
-
-432.210
-
-18
 
 Art. 44
 Lehrerkonferenzen *
@@ -977,6 +961,11 @@ ganz oder teilweise gemeinsam unterrichtet werden. *
 Die Gemeinden können durch Reglement bestimmen, dass Schülerinnen und
 Schüler der Sekundarstufe I teilweise oder durchwegs gemeinsam unterrichtet
 werden. Dabei sind besondere unterrichtliche Massnahmen zu treffen. Das Nähere regelt der Regierungsrat. *
+
+19
+
+432.210
+
 5
 
 Die Vorbereitung innerhalb der Sekundarstufe I auf weiterführende Schulen
@@ -986,22 +975,16 @@ Art. 46a * Basisstufe und cycle élémentaire
 Die Gemeinden können beschliessen, dass Schülerinnen und Schüler des
 Kindergartens und des ersten und zweiten Primarschuljahrs ganz oder teilweise gemeinsam unterrichtet werden, sofern
 a
-b
-c
-d
 
 längerfristig eine genügende Anzahl Kinder den gemeinsamen Unterricht
 besuchen wird,
+b
 geeignete Räumlichkeiten vorhanden sind,
+c
 besondere unterrichtliche Massnahmen getroffen werden,
+d
 eine hinreichende pädagogische Qualität gewährleistet ist und
-
-19
-
-432.210
-
 e
-
 genügend personelle Ressourcen von Kanton und Gemeinden zur Verfügung gestellt werden können.
 2
 Beschlüsse gemäss Absatz 1 unterliegen der Genehmigung der zuständigen
@@ -1027,6 +1010,11 @@ Absatz 2.
 2
 Der Gemeinderat ist für Beschlüsse gemäss Absatz 1 Buchstabe a zuständig,
 wenn die Gemeinde keine andere Regelung trifft. *
+
+432.210
+
+20
+
 3
 
 Beschlüsse gemäss Absatz 1 unterliegen der Genehmigung durch die zuständige Stelle der Bildungs- und Kulturdirektion. Der Regierungsrat kann anstelle
@@ -1048,11 +1036,6 @@ Schulanlagen
 Die Gemeinden sorgen für Erstellung, Unterhalt und Betrieb der Schulanlagen
 und deren Ausrüstung. Für den Turn- und Sportunterricht der Schulen sollen
 geeignete Anlagen zur Verfügung stehen.
-
-432.210
-
-20
-
 2
 
 Die regionalen Schulinspektorate stehen den Gemeinden beratend zur Verfügung. *
@@ -1077,14 +1060,15 @@ Art. 49
 1
 Der Kanton kann den Gemeinden Beiträge an ihre Schulbibliotheken und
 -mediotheken ausrichten. Das Nähere regelt der Regierungsrat durch Verordnung. *
+
+21
+
+432.210
+
 2
 
 Die Beiträge bewilligt der Regierungsrat unter Vorbehalt der Ausgabenbefugnis der Bildungs- und Kulturdirektion abschliessend. *
-3
-
-…*
-
-4
+3–4
 
 …*
 
@@ -1096,11 +1080,6 @@ der Schülerinnen und Schüler mit unzumutbaren Schulwegen, die topographischen 
 2
 
 Die Beiträge betragen 30 bis 50 Prozent der Kosten von effizient durchgeführten Schülertransporten.
-
-21
-
-432.210
-
 3
 
 In Einzelfällen kann die zuständige Stelle der Bildungs- und Kulturdirektion
@@ -1134,7 +1113,13 @@ b
 die Betreuung ganztags und ausschliesslich tagsüber angeboten wird,
 der Beitrag der anbietenden Gemeinde für Kinder, die dort ihren zivilrechtlichen Wohnsitz haben, mindestens gleich hoch ist wie der Beitrag des
 Kantons und
+
+432.210
+
+22
+
 c
+
 die anbietende Gemeinde für die Betreuung bei den Eltern Gebühren erhebt.
 2
 Die Beiträge werden für die volksschulpflichtigen Kinder mit zivilrechtlichem
@@ -1149,11 +1134,6 @@ gewährleisten.
 
 Der Regierungsrat regelt die Vorgaben, insbesondere im Bereich der Qualität,
 durch Verordnung.
-
-432.210
-
-22
-
 Art. 49a2 * Bemessung und Zuständigkeit
 1
 Der Beitrag wird pauschaliert und beträgt höchstens 30 Prozent der Normkosten.
@@ -1185,6 +1165,11 @@ Identität zu bewahren sowie ihre sprachliche und kulturelle Eigenart zu erhalte
 
 Sie ermöglicht den Mitarbeiterinnen und Mitarbeitern des Kantons und des
 Bundes sowie den Mitarbeiterinnen und Mitarbeitern der Organisationen im Interesse des Bundes, ihre Kinder eine französischsprachige Volksschule besuchen zu lassen.
+
+23
+
+432.210
+
 Art. 49d * Aufgaben
 1
 Die kantonale Schule französischer Sprache gewährleistet ein französischsprachiges Volksschulangebot. *
@@ -1195,11 +1180,6 @@ Sie erbringt weitere Dienstleistungen, die diese Aufgaben unterstützen.
 Art. 49e * Aufnahme
 1
 Die kantonale Schule französischer Sprache nimmt Kinder französisch-, italienisch- oder romanischsprachiger Eltern auf, sofern genügend Plätze vorhanden sind. Sie kann ausnahmsweise von der Voraussetzung der Sprache der Eltern abweichen.
-
-23
-
-432.210
-
 2
 
 Der Regierungsrat regelt durch Verordnung, nach welchen Kriterien Kinder
@@ -1225,8 +1205,6 @@ b
 c*
 d
 e
-f
-g
 
 nimmt die Schülerinnen und Schüler auf,
 sorgt für die Verankerung der Schule in der französischsprachigen Bevölkerung,
@@ -1234,6 +1212,13 @@ erlässt unter Vorbehalt der Genehmigung durch die Bildungs- und Kulturdirektion
 legt die strategische Ausrichtung fest und genehmigt insbesondere das
 Leitbild,
 ernennt und führt die Schulleitung,
+
+432.210
+f
+g
+
+24
+
 stellt den Steuerungskreislauf sicher,
 nimmt die übrigen Aufgaben und Befugnisse gemäss dem Schulreglement
 wahr.
@@ -1246,11 +1231,6 @@ Art. 49i * Bedarfserhebung, Planung und Angebot
 1
 Die zuständige Stelle der Bildungs- und Kulturdirektion erhebt und analysiert
 regelmässig den Bedarf an Ausbildungsplätzen. *
-
-432.210
-
-24
-
 2
 
 Die Bildungs- und Kulturdirektion beschliesst, wie viele Ausbildungsplätze
@@ -1281,6 +1261,11 @@ Art. 50 *
 Kanton
 1
 Der Kanton legt die Inhalte, die Ziele und die Rahmenbedingungen der Volksschule fest und sorgt für ein in allen Gemeinden vergleichbares Volksschulangebot. *
+
+25
+
+432.210
+
 2
 
 Er kann den Gemeinden Hilfsmittel zur Vereinfachung oder Vereinheitlichung
@@ -1293,22 +1278,11 @@ Die Gemeinde stellt das Volksschulangebot nach der Gesetzgebung bereit. *
 
 Die Gemeinde *
 
-a*
-b*
-c*
-d*
-
-konkretisiert die Inhalte und die Ziele,
-ergänzt und konkretisiert die Rahmenbedingungen,
-ist verantwortlich für die Umsetzung,
-überprüft die Ergebnisse und trifft die erforderlichen Massnahmen.
-
-25
-
-432.210
-
+a * konkretisiert die Inhalte und die Ziele,
+b * ergänzt und konkretisiert die Rahmenbedingungen,
+c * ist verantwortlich für die Umsetzung,
+d * überprüft die Ergebnisse und trifft die erforderlichen Massnahmen.
 3
-
 Sie erstattet dem Kanton regelmässig strukturiert Bericht über die Ergebnisprüfung und die getroffenen Massnahmen. *
 Art. 51a * Qualitätssicherung
 1
@@ -1341,6 +1315,11 @@ Art. 52a * Kantonale Aufsicht
 1
 Die regionalen Schulinspektorate nehmen die kantonale Aufsicht über die
 Gemeinden im Volksschulwesen wahr.
+
+432.210
+
+26
+
 2
 
 Im Übrigen gelten die Artikel 85 bis 91 des Gemeindegesetzes vom 16. März
@@ -1349,15 +1328,6 @@ Art. 53
 Vollzug *
 1
 Die zuständige Stelle der Bildungs- und Kulturdirektion vollzieht die Volksschulgesetzgebung, soweit dieses Gesetz nichts anderes bestimmt. *
-
-1)
-
-BSG 170.11
-
-432.210
-
-26
-
 Art. 54
 Kommunikation und amtliches Publikationsorgan *
 1
@@ -1369,7 +1339,7 @@ Der Regierungsrat bewilligt die notwendigen Ausgaben zur Finanzierung des
 Publikationsorgans. *
 Art. 55 *
 
-1)
+2)
 
 Art. 56
 Schulversuche
@@ -1388,6 +1358,18 @@ Der Regierungsrat entscheidet im Rahmen des Voranschlages und unter Vorbehalt de
 Die Bildungs- und Kulturdirektion begleitet die Schulversuche und wertet sie
 aus. *
 
+1)
+2)
+
+BSG 170.11
+Die Artikel 55 und 55a der Änderung vom 16. Juni 1997 des Volksschulgesetzes vom 19. März
+1992 (BAG 97-137) werden gar nie in Kraft gesetzt, sondern mit diesem Gesetz bereits wieder
+aufgehoben.
+
+27
+
+432.210
+
 11 Verschiedenes
 11.1 Zusammenarbeit mit Dritten
 Art. 57
@@ -1399,16 +1381,6 @@ interkantonalen Vereinbarungen beitreten und mit privaten oder öffentlichen Ins
 Im Interesse der interkantonalen Zusammenarbeit kann der Regierungsrat
 durch Verordnung für den französischsprachigen Kantonsteil Abweichungen
 von den Bestimmungen dieses Gesetzes vorsehen. *
-
-1)
-
-Die Artikel 55 und 55a der Änderung vom 16. Juni 1997 des Volksschulgesetzes vom 19. März
-1992 (BAG 97-137) werden gar nie in Kraft gesetzt, sondern mit diesem Gesetz bereits wieder
-aufgehoben.
-
-27
-
-432.210
 
 11.2 Interkantonaler Schulbesuch *
 Art. 58
@@ -1434,6 +1406,15 @@ Wohnsitz ausserhalb des Kantons richten sich nach den Tarifen des Regionalen Sch
 Schulgeldbeiträge können auf denjenigen Betrag reduziert werden, den der
 Wohnsitzkanton seinerseits für die Aufnahme von bernischen Schülerinnen und
 Schülern verlangt. *
+
+1)
+
+BSG 439.14
+
+432.210
+
+28
+
 6
 
 Die kantonsinterne Verteilung der bezahlten und eingenommenen Schulgeldbeiträge richtet sich nach der Gesetzgebung über den Finanz- und Lastenausgleich. *
@@ -1444,14 +1425,6 @@ Der Regierungsrat regelt das Nähere durch Verordnung. *
 Art. 58a * Schulgeldvereinbarungen
 1
 Der Regierungsrat kann mit andern Kantonen Vereinbarungen über Schulgeldbeiträge abschliessen.
-
-1)
-
-BSG 439.14
-
-432.210
-
-28
 
 11.3 Gesundheits- und Beratungsdienste
 Art. 59
@@ -1494,6 +1467,10 @@ Die Wohnsitzgemeinden tragen die Kosten der Prophylaxe, unterstützen minderbemi
 
 Die Bildungs- und Kulturdirektion erlässt Empfehlungen. *
 
+29
+
+432.210
+
 Art. 61
 Erziehungsberatung, Kinder- und jugendpsychiatrischer Dienst
 1
@@ -1503,11 +1480,6 @@ des Kinder- und Jugendpsychiatrischen Dienstes ist Aufgabe des Kantons.
 
 Die Erziehungsberatung stellt die kinder- und jugendpsychologische sowie die
 schulpsychologische Versorgung in den Volksschulen, in den Berufsfachschulen und den Mittelschulen sicher. Sie fördert alle Massnahmen zur Verbesserung der Erziehungs-, Schulungs- und Entwicklungsverhältnisse. *
-
-29
-
-432.210
-
 3
 
 Der Kinder- und Jugendpsychiatrische Dienst ergänzt die private kinder- und
@@ -1544,14 +1516,6 @@ Die Gesundheits- und Beratungsdienste sowie die Lehrkräfte und ihre Aufsichtsbe
 des Einführungsgesetzes vom 11. Juni 2009 zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung (EG ZSJ) 1) befreit, soweit
 das Wohl des Kindes dies erfordert. *
 
-11.4 Allgemeine Bildungsbestrebungen
-Art. 62
-1
-Der Kanton kann allgemeine Bildungsbestrebungen wie kulturelle Veranstaltungen von und für Volksschulen, Klassenlektüre, Klassenaustausch unterstützen. *
-2
-
-Er kann Urheberrechtsabgaben für die diesem Gesetz unterstehenden Volksschulen ganz oder teilweise übernehmen. *
-
 1)
 
 BSG 271.1
@@ -1560,6 +1524,13 @@ BSG 271.1
 
 30
 
+11.4 Allgemeine Bildungsbestrebungen
+Art. 62
+1
+Der Kanton kann allgemeine Bildungsbestrebungen wie kulturelle Veranstaltungen von und für Volksschulen, Klassenlektüre, Klassenaustausch unterstützen. *
+2
+
+Er kann Urheberrechtsabgaben für die diesem Gesetz unterstehenden Volksschulen ganz oder teilweise übernehmen. *
 3
 
 Er fördert insbesondere den Unterrichtsbesuch von Schülerinnen und Schülern des deutschsprachigen Sprachgebiets im französischsprachigen und umgekehrt. *
@@ -1587,12 +1558,20 @@ Bewilligungsvoraussetzungen *
 Die Bewilligung wird erteilt, wenn die Privatschule gewährleistet, dass *
 a*
 b*
+c*
 
 die Aufgaben gemäss Artikel 2 oder Artikel 2a erfüllt werden,
 pädagogisch ausgebildete Personen diejenigen Personen anleiten und
 überwachen, die den Unterricht erteilen,
-c * genügende Schuleinrichtungen vorhanden sind,
-d * die für die öffentlichen Kindergarten-, Primar- und Realklassen geltenden
+genügende Schuleinrichtungen vorhanden sind,
+
+31
+
+432.210
+
+d*
+
+die für die öffentlichen Kindergarten-, Primar- und Realklassen geltenden
 Unterrichtsinhalte und -ziele im Rahmen der Schulstufen erreicht werden
 und
 e * die Unterrichtssprache sich unter Vorbehalt von Absatz 2 nach der Amtssprache der Region richtet.
@@ -1600,11 +1579,6 @@ e * die Unterrichtssprache sich unter Vorbehalt von Absatz 2 nach der Amtssprach
 Eine andere Unterrichtssprache in einzelnen Fächern kann bewilligt werden,
 wenn die Privatschule gewährleistet, dass die unterrichtenden Personen über
 die notwendigen Qualifikationen verfügen. *
-
-31
-
-432.210
-
 Art. 66a * Bewilligungsvoraussetzungen für spezielle Privatschulen
 1
 Privatschulen mit einer internationalen Ausrichtung, in denen Kinder unterrichtet werden, die keiner Integration bedürfen, wird die Bewilligung erteilt, wenn
@@ -1639,10 +1613,16 @@ Beiträge
 1
 Der Kanton kann Beiträge an Privatschulen leisten, sofern diese *
 a*
+b*
 
 Schülerinnen und Schüler aufnehmen, ohne sie namentlich aufgrund ihrer
 kulturellen oder religiösen Herkunft auszugrenzen,
-b * nicht gewinnorientiert sind,
+nicht gewinnorientiert sind,
+
+432.210
+
+32
+
 c * das Einhalten von Qualitätsvorgaben gewährleisten und
 d * die Voraussetzungen gemäss Absatz 2 erfüllen.
 2
@@ -1655,11 +1635,6 @@ b * eine angemessene Grösse aufweisen sowie seit längerem bestehen und
 damit eine nachhaltige Nachfrage dokumentieren.
 3
 Die Beiträge sind Finanzhilfen im Sinne der Staatsbeitragsgesetzgebung. *
-
-432.210
-
-32
-
 4
 
 Sie werden pauschal pro Schülerin und Schüler ausgerichtet und betragen
@@ -1694,6 +1669,11 @@ Schulkommission schriftlich mitzuteilen. *
 
 Die Inhaber der Privatschulen sind für die Folgen der Nichtbeachtung dieser
 Vorschriften verantwortlich.
+
+33
+
+432.210
+
 Art. 70
 Führung und Besuch einer nicht bewilligten Schule
 1
@@ -1701,10 +1681,6 @@ Wer ohne Bewilligung eine Privatschule führt, wird mit Busse bis 40'000 Franken
 2
 
 Eltern, welche ihre Kinder schuldhaft in eine nicht bewilligte Schule oder Klasse schicken, werden gemäss den Artikeln 32 und 33 bestraft.
-
-33
-
-432.210
 
 12.3 Privatunterricht
 Art. 71 *
@@ -1745,6 +1721,11 @@ Die regionalen Schulinspektorate beurteilen Beschwerden gegen Verfügungen, die 
 
 Die Bildungs- und Kulturdirektion beurteilt Beschwerden gegen Verfügungen
 und Beschwerdeentscheide der regionalen Schulinspektorate. *
+
+432.210
+
+34
+
 3
 
 Über Beschwerden, die den Übertritt in die Sekundarstufe I betreffen, entscheidet das Schulinspektorat ohne Verzug. *
@@ -1752,11 +1733,6 @@ und Beschwerdeentscheide der regionalen Schulinspektorate. *
 
 Mit Beschwerde gegen Zeugnisnoten und Prüfungsergebnisse können nur
 Rechtsfehler gerügt werden. *
-
-432.210
-
-34
-
 5
 
 Im Übrigen gilt das Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG1)). *
@@ -1790,11 +1766,11 @@ Vollzug
 Der Regierungsrat erlässt die notwendigen Vollzugsbestimmungen.
 2
 
-Er kann seine Befugnisse gemäss Artikel 12 Absätze 1 und 2, Artikel 12a Absatz 2, Artikel 17 Absatz 3, Artikel 25 Absatz 3, Artikel 26 Absätze 3 und 4, Artikel 27 Absatz 6, Artikel 46 Absatz 4, Artikel 46a Absatz 3, Artikel 47 Absätze 3
-und 4, Artikel 49a Absatz 6, Artikel 49a1 Absatz 4, Artikel 49a2 Absatz 2, Artikel
-49f Absatz 1, Artikel 54 Absatz 2 sowie Artikel 61 Absatz 7 ganz oder teilweise
-der Bildungs- und Kulturdirektion übertragen. *
-
+Er kann seine Befugnisse gemäss Artikel 12 Absätze 1 und 2, Artikel 12a Absatz 2, Artikel 17 Absatz 3, Artikel 17a Absatz 4, Artikel 25 Absatz 3, Artikel 26
+Absätze 3 und 4, Artikel 27 Absatz 6, Artikel 46 Absatz 4, Artikel 46a Absatz 3,
+Artikel 47 Absätze 3 und 4, Artikel 49a Absatz 6, Artikel 49a1 Absatz 4, Artikel
+49a2 Absatz 2, Artikel 49f Absatz 1, Artikel 54 Absatz 2 sowie Artikel 61 Absatz
+7 ganz oder teilweise der Bildungs- und Kulturdirektion übertragen. *
 1)
 
 BSG 155.21
@@ -3083,8 +3059,8 @@ geändert
 eingefügt
 eingefügt
 geändert
-geändert
 Titel geändert
+geändert
 eingefügt
 Titel geändert
 geändert
@@ -3942,12 +3918,12 @@ geändert
 29.03.2018
 29.03.2018
 29.03.2018
-29.01.2020
-29.01.2020
-29.01.2020
-29.01.2020
-29.01.2020
-29.01.2020
+09.12.2019
+09.12.2019
+09.12.2019
+09.12.2019
+09.12.2019
+09.12.2019
 29.01.2020
 29.01.2020
 29.01.2020
@@ -3975,12 +3951,12 @@ geändert
 01.01.2019
 01.01.2019
 01.01.2019
-01.03.2020
-01.03.2020
-01.03.2020
-01.03.2020
-01.03.2020
-01.03.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
 01.03.2020
 01.03.2020
 01.03.2020
@@ -4008,6 +3984,12 @@ Titel 9.3
 Art. 49a1
 Art. 49a2
 Art. 74 Abs. 2
+Art. 17a
+Art. 17a Abs. 1
+Art. 17a Abs. 3
+Art. 17a Abs. 4
+Art. 17a Abs. 5
+Art. 74 Abs. 2
 Art. 7 Abs. 3
 Art. 8 Abs. 3
 Art. 9a Abs. 2
@@ -4016,12 +3998,6 @@ Art. 14 Abs. 3
 Art. 14a Abs. 1
 Art. 14c Abs. 1
 Art. 14c Abs. 2
-Art. 14c Abs. 3
-Art. 16 Abs. 2
-Art. 16 Abs. 3
-Art. 20a Abs. 4
-Art. 46a Abs. 2
-Art. 47 Abs. 3
 
 eingefügt
 aufgehoben
@@ -4041,11 +4017,11 @@ eingefügt
 eingefügt
 eingefügt
 geändert
+Titel geändert
 geändert
-geändert
-geändert
-geändert
-geändert
+eingefügt
+eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -4087,12 +4063,12 @@ Kindergartenoder Schuljahres
 18-064
 18-064
 18-064
-20-015
-20-015
-20-015
-20-015
-20-015
-20-015
+20-055
+20-055
+20-055
+20-055
+20-055
+20-055
 20-015
 20-015
 20-015
@@ -4113,8 +4089,20 @@ Beschluss
 29.01.2020
 29.01.2020
 29.01.2020
+29.01.2020
+29.01.2020
+29.01.2020
+29.01.2020
+29.01.2020
+29.01.2020
 
 Inkrafttreten
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
+01.03.2020
 01.03.2020
 01.03.2020
 01.03.2020
@@ -4169,6 +4157,12 @@ Inkrafttreten
 01.03.2020
 
 Element
+Art. 14c Abs. 3
+Art. 16 Abs. 2
+Art. 16 Abs. 3
+Art. 20a Abs. 4
+Art. 46a Abs. 2
+Art. 47 Abs. 3
 Art. 47 Abs. 5
 Art. 47 Abs. 6
 Art. 49 Abs. 2
@@ -4206,8 +4200,20 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
+20-015
+20-015
+20-015
+20-015
+20-015
+20-015
 20-015
 20-015
 20-015
@@ -4752,6 +4758,11 @@ Art. 17 Abs. 3, a
 Art. 17 Abs. 3, b
 Art. 17 Abs. 3, c
 Art. 17a
+Art. 17a
+Art. 17a Abs. 1
+Art. 17a Abs. 3
+Art. 17a Abs. 4
+Art. 17a Abs. 5
 Art. 18 Abs. 2
 Art. 18 Abs. 2
 Art. 18 Abs. 3
@@ -4765,11 +4776,6 @@ Art. 22 Abs. 1
 Art. 22 Abs. 2
 Art. 22 Abs. 2
 Art. 23
-Art. 23
-Art. 23
-Art. 24 Abs. 1
-Art. 24 Abs. 1
-Art. 24 Abs. 2
 
 432.210
 Beschluss
@@ -4800,6 +4806,11 @@ Beschluss
 05.09.2001
 05.09.2001
 05.09.2001
+09.12.2019
+09.12.2019
+09.12.2019
+09.12.2019
+09.12.2019
 05.09.2001
 29.01.2008
 01.02.2012
@@ -4813,11 +4824,6 @@ Beschluss
 05.09.2001
 21.03.2012
 05.09.2001
-29.01.2008
-21.03.2012
-29.01.2008
-21.03.2012
-21.03.2012
 
 Inkrafttreten
 01.03.2020
@@ -4847,6 +4853,11 @@ Inkrafttreten
 01.01.2008
 01.01.2008
 01.08.2002
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
 01.08.2002
 01.08.2008
 01.01.2013
@@ -4860,11 +4871,6 @@ Inkrafttreten
 01.08.2002
 01.08.2013
 01.08.2002
-01.08.2008
-01.08.2013
-01.08.2008
-01.08.2013
-01.08.2013
 
 Änderung
 geändert
@@ -4894,6 +4900,11 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -4904,11 +4915,6 @@ aufgehoben
 aufgehoben
 Titel geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
 geändert
 geändert
 geändert
@@ -4941,6 +4947,11 @@ BAG-Fundstelle
 02-22 | 07-104
 02-22 | 07-104
 02-22
+20-055
+20-055
+20-055
+20-055
+20-055
 02-22
 08-75
 12-47
@@ -4954,14 +4965,14 @@ BAG-Fundstelle
 02-22
 12-61
 02-22
-08-75
-12-61
-08-75
-12-61
-12-61
 
 432.210
 Element
+Art. 23
+Art. 23
+Art. 24 Abs. 1
+Art. 24 Abs. 1
+Art. 24 Abs. 2
 Art. 24 Abs. 3
 Art. 25
 Art. 25 Abs. 1
@@ -5002,14 +5013,14 @@ Art. 32 Abs. 1
 Art. 32 Abs. 2
 Art. 32 Abs. 3
 Art. 33 Abs. 1
-Art. 33 Abs. 2
-Art. 33 Abs. 3
-Art. 33 Abs. 3
-Titel 7
-Titel 7
 
 52
 Beschluss
+29.01.2008
+21.03.2012
+29.01.2008
+21.03.2012
+21.03.2012
 29.01.2008
 21.03.2012
 21.03.2012
@@ -5050,13 +5061,13 @@ Beschluss
 21.03.2012
 21.03.2012
 14.12.2004
-29.01.2008
-29.01.2008
-01.02.2012
-29.01.2008
-29.01.2008
 
 Inkrafttreten
+01.08.2008
+01.08.2013
+01.08.2008
+01.08.2013
+01.08.2013
 01.08.2008
 01.08.2013
 01.08.2013
@@ -5097,13 +5108,13 @@ Inkrafttreten
 01.08.2013
 01.08.2013
 01.01.2007
-01.08.2008
-01.08.2008
-01.01.2013
-01.08.2008
-01.08.2013
 
 Änderung
+geändert
+aufgehoben
+geändert
+geändert
+geändert
 aufgehoben
 Titel geändert
 geändert
@@ -5144,13 +5155,13 @@ geändert
 geändert
 eingefügt
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 
 BAG-Fundstelle
+08-75
+12-61
+08-75
+12-61
+12-61
 08-75
 12-61
 12-61
@@ -5191,14 +5202,14 @@ BAG-Fundstelle
 12-61
 12-61
 06-129
-08-75
-08-75
-12-47
-08-75
-12-61
 
 53
 Element
+Art. 33 Abs. 2
+Art. 33 Abs. 3
+Art. 33 Abs. 3
+Titel 7
+Titel 7
 Art. 34
 Art. 34
 Art. 34 Abs. 1
@@ -5239,14 +5250,14 @@ Art. 46 Abs. 4
 Art. 46 Abs. 5
 Art. 46a
 Art. 46a Abs. 2
-Art. 47
-Art. 47 Abs. 1
-Art. 47 Abs. 1
-Art. 47 Abs. 1, a
-Art. 47 Abs. 2
 
 432.210
 Beschluss
+29.01.2008
+29.01.2008
+01.02.2012
+29.01.2008
+29.01.2008
 25.09.2005
 29.01.2008
 21.03.2012
@@ -5287,13 +5298,13 @@ Beschluss
 10.06.2014
 21.03.2012
 29.01.2020
-01.02.2011
-20.01.1993
-05.09.2001
-21.03.2012
-01.02.2011
 
 Inkrafttreten
+01.08.2008
+01.08.2008
+01.01.2013
+01.08.2008
+01.08.2013
 01.08.2007
 01.08.2008
 01.08.2013
@@ -5334,13 +5345,13 @@ Inkrafttreten
 01.08.2017
 01.08.2013
 01.03.2020
-01.01.2012
-01.08.1994
-01.08.2002
-01.08.2013
-01.08.2012
 
 Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
 aufgehoben
 eingefügt
 geändert
@@ -5381,13 +5392,13 @@ geändert
 geändert
 eingefügt
 geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
 
 BAG-Fundstelle
+08-75
+08-75
+12-47
+08-75
+12-61
 07-53
 08-75
 12-61
@@ -5428,14 +5439,14 @@ BAG-Fundstelle
 15-12
 12-61
 20-015
-11-105
-94-47
-02-22
-12-61
-11-105 | 12-11
 
 432.210
 Element
+Art. 47
+Art. 47 Abs. 1
+Art. 47 Abs. 1
+Art. 47 Abs. 1, a
+Art. 47 Abs. 2
 Art. 47 Abs. 3
 Art. 47 Abs. 3
 Art. 47 Abs. 5
@@ -5476,14 +5487,14 @@ Art. 49c
 Art. 49d
 Art. 49d Abs. 1
 Art. 49e
-Art. 49f
-Art. 49f Abs. 2
-Art. 49g
-Art. 49g Abs. 1
-Art. 49g Abs. 2, c
 
 54
 Beschluss
+01.02.2011
+20.01.1993
+05.09.2001
+21.03.2012
+01.02.2011
 16.06.1997
 29.01.2020
 21.03.2012
@@ -5518,6 +5529,11 @@ Beschluss
 29.01.2020
 
 Inkrafttreten
+01.01.2012
+01.08.1994
+01.08.2002
+01.08.2013
+01.08.2012
 01.01.1998
 01.03.2020
 01.08.2013
@@ -5556,6 +5572,11 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -5586,6 +5607,11 @@ eingefügt
 geändert
 
 BAG-Fundstelle
+11-105
+94-47
+02-22
+12-61
+11-105 | 12-11
 97-137
 20-015
 12-61
@@ -5626,11 +5652,6 @@ BAG-Fundstelle
 29.01.2008
 21.03.2012
 29.01.2008
-29.01.2008
-29.01.2020
-29.01.2008
-29.01.2020
-29.01.2020
 
 01.03.2020
 01.08.2008
@@ -5639,11 +5660,6 @@ BAG-Fundstelle
 01.08.2008
 01.08.2013
 01.08.2008
-01.08.2008
-01.03.2020
-01.08.2008
-01.03.2020
-01.03.2020
 
 geändert
 eingefügt
@@ -5652,11 +5668,6 @@ eingefügt
 eingefügt
 geändert
 eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
 
 20-015
 08-75
@@ -5665,14 +5676,14 @@ geändert
 08-75
 12-61
 08-75
-08-75
-20-015
-08-75
-20-015
-20-015
 
 55
 Element
+Art. 49f
+Art. 49f Abs. 2
+Art. 49g
+Art. 49g Abs. 1
+Art. 49g Abs. 2, c
 Art. 49h
 Art. 49i
 Art. 49i Abs. 1
@@ -5713,14 +5724,14 @@ Art. 54 Abs. 2
 Art. 54 Abs. 2
 Art. 55
 Art. 56 Abs. 1
-Art. 56 Abs. 2
-Art. 56 Abs. 3
-Art. 56 Abs. 4
-Art. 57 Abs. 2
-Art. 57 Abs. 2
 
 432.210
 Beschluss
+29.01.2008
+29.01.2020
+29.01.2008
+29.01.2020
+29.01.2020
 29.01.2008
 29.01.2008
 29.01.2020
@@ -5761,13 +5772,13 @@ Beschluss
 21.03.2012
 08.09.2004
 29.01.2020
-29.01.2020
-29.01.2020
-29.01.2020
-16.06.1997
-05.09.2001
 
 Inkrafttreten
+01.08.2008
+01.03.2020
+01.08.2008
+01.03.2020
+01.03.2020
 01.08.2008
 01.08.2008
 01.03.2020
@@ -5808,60 +5819,60 @@ Inkrafttreten
 01.08.2013
 01.09.2005
 01.03.2020
-01.03.2020
-01.03.2020
-01.03.2020
-01.01.1998
-01.08.2002
 
 Änderung
 eingefügt
-eingefügt
-geändert
 geändert
 eingefügt
 geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-Titel geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 geändert
 eingefügt
 eingefügt
 geändert
 geändert
+eingefügt
+geändert
+eingefügt
 geändert
 geändert
-Titel geändert
+geändert
+geändert
+geändert
 eingefügt
 Titel geändert
 geändert
 geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+eingefügt
+Titel geändert
+geändert
+geändert
 Titel geändert
 Titel geändert
 geändert
 eingefügt
-geändert
-aufgehoben
-geändert
-geändert
-geändert
 geändert
 aufgehoben
 geändert
 
 BAG-Fundstelle
+08-75
+20-015
+08-75
+20-015
+20-015
 08-75
 08-75
 20-015
@@ -5902,14 +5913,14 @@ BAG-Fundstelle
 12-61
 05-65
 20-015
-20-015
-20-015
-20-015
-97-137
-02-22
 
 432.210
 Element
+Art. 56 Abs. 2
+Art. 56 Abs. 3
+Art. 56 Abs. 4
+Art. 57 Abs. 2
+Art. 57 Abs. 2
 Titel 11.2
 Art. 58
 Art. 58 Abs. 1
@@ -5950,14 +5961,14 @@ Art. 62 Abs. 1
 Art. 62 Abs. 2
 Art. 62 Abs. 3
 Art. 62 Abs. 3
-Art. 64 Abs. 1
-Art. 65
-Art. 65 Abs. 1
-Art. 65 Abs. 1
-Art. 66
 
 56
 Beschluss
+29.01.2020
+29.01.2020
+29.01.2020
+16.06.1997
+05.09.2001
 21.03.2012
 21.03.2012
 21.03.2012
@@ -5978,6 +5989,11 @@ Beschluss
 21.03.2012
 
 Inkrafttreten
+01.03.2020
+01.03.2020
+01.03.2020
+01.01.1998
+01.08.2002
 01.08.2013
 01.08.2013
 01.08.2013
@@ -5999,6 +6015,11 @@ Inkrafttreten
 
 Änderung
 geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
 Titel geändert
 geändert
 geändert
@@ -6018,6 +6039,11 @@ eingefügt
 geändert
 
 BAG-Fundstelle
+20-015
+20-015
+20-015
+97-137
+02-22
 12-61
 12-61
 12-61
@@ -6058,11 +6084,6 @@ BAG-Fundstelle
 21.03.2012
 16.06.1997
 05.09.2001
-21.03.2012
-29.01.2008
-21.03.2012
-29.01.2020
-29.01.2008
 
 01.01.2002
 01.01.2002
@@ -6085,11 +6106,6 @@ BAG-Fundstelle
 01.08.2013
 01.01.1998
 01.08.2002
-01.08.2013
-01.08.2008
-01.08.2013
-01.03.2020
-01.08.2008
 
 eingefügt
 eingefügt
@@ -6112,11 +6128,6 @@ geändert
 geändert
 aufgehoben
 geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
 
 02-22
 02-22
@@ -6139,17 +6150,17 @@ Titel geändert
 12-61
 97-137
 02-22
-12-61
-08-75
-12-61
-20-015
-08-75
 
 57
 
 432.210
 
 Element
+Art. 64 Abs. 1
+Art. 65
+Art. 65 Abs. 1
+Art. 65 Abs. 1
+Art. 66
 Art. 66 Abs. 1
 Art. 66 Abs. 1, a
 Art. 66 Abs. 1, a
@@ -6182,6 +6193,11 @@ Art. 69 Abs. 1
 Art. 69 Abs. 2
 
 Beschluss
+21.03.2012
+29.01.2008
+21.03.2012
+29.01.2020
+29.01.2008
 29.01.2008
 29.01.2008
 21.03.2012
@@ -6214,6 +6230,11 @@ Beschluss
 21.03.2012
 
 Inkrafttreten
+01.08.2013
+01.08.2008
+01.08.2013
+01.03.2020
+01.08.2008
 01.08.2008
 01.08.2008
 01.08.2013
@@ -6246,6 +6267,11 @@ Inkrafttreten
 01.08.2013
 
 Änderung
+geändert
+geändert
+geändert
+geändert
+Titel geändert
 geändert
 eingefügt
 geändert
@@ -6286,11 +6312,6 @@ Art. 71a Abs. 1, a
 Art. 71a Abs. 1, d
 Art. 71b
 Titel 13
-Art. 72
-Art. 72 Abs. 1
-Art. 72 Abs. 2
-Art. 72 Abs. 2
-Art. 72 Abs. 3
 
 14.12.2004
 29.01.2008
@@ -6301,11 +6322,6 @@ Art. 72 Abs. 3
 21.03.2012
 29.01.2008
 29.01.2008
-29.01.2008
-29.01.2008
-29.01.2008
-29.01.2020
-05.09.2001
 
 01.01.2007
 01.08.2008
@@ -6316,11 +6332,6 @@ Art. 72 Abs. 3
 01.08.2013
 01.08.2008
 01.08.2008
-01.08.2008
-01.08.2008
-01.08.2008
-01.03.2020
-01.08.2002
 
 geändert
 geändert
@@ -6331,13 +6342,13 @@ geändert
 geändert
 eingefügt
 geändert
-Titel geändert
-geändert
-geändert
-geändert
-eingefügt
 
 BAG-Fundstelle
+12-61
+08-75
+12-61
+20-015
+08-75
 08-75
 08-75
 12-61
@@ -6377,14 +6388,14 @@ Kindergartenoder Schuljahres
 12-61
 08-75
 08-75
-08-75
-08-75
-08-75
-20-015
-02-22
 
 432.210
 Element
+Art. 72
+Art. 72 Abs. 1
+Art. 72 Abs. 2
+Art. 72 Abs. 2
+Art. 72 Abs. 3
 Art. 72 Abs. 3
 Art. 72 Abs. 4
 Art. 72 Abs. 5
@@ -6396,6 +6407,7 @@ Art. 73 Abs. 2
 Art. 73 Abs. 3
 Art. 73 Abs. 4
 Art. 73 Abs. 5
+Art. 74 Abs. 2
 Art. 74 Abs. 2
 Art. 74 Abs. 2
 Art. 74 Abs. 2
@@ -6417,6 +6429,11 @@ Art. T3-1
 
 58
 Beschluss
+29.01.2008
+29.01.2008
+29.01.2008
+29.01.2020
+05.09.2001
 21.03.2012
 29.01.2008
 29.01.2008
@@ -6434,6 +6451,7 @@ Beschluss
 01.02.2011
 21.03.2012
 29.03.2018
+09.12.2019
 29.01.2020
 20.01.1993
 20.01.1993
@@ -6448,6 +6466,11 @@ Beschluss
 21.03.2012
 
 Inkrafttreten
+01.08.2008
+01.08.2008
+01.08.2008
+01.03.2020
+01.08.2002
 01.08.2013
 01.08.2008
 01.08.2008
@@ -6465,6 +6488,7 @@ Inkrafttreten
 01.08.2012
 01.08.2013
 01.01.2019
+01.07.2020
 01.03.2020
 01.08.1994
 01.08.1994
@@ -6479,6 +6503,11 @@ Inkrafttreten
 01.08.2013
 
 Änderung
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -6491,6 +6520,7 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -6510,6 +6540,11 @@ eingefügt
 eingefügt
 
 BAG-Fundstelle
+08-75
+08-75
+08-75
+20-015
+02-22
 12-61
 08-75
 08-75
@@ -6527,6 +6562,7 @@ BAG-Fundstelle
 11-105 | 12-11
 12-61
 18-064
+20-055
 20-015
 94-47
 94-47
