@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "292.100"
 title: "Notariatsgesetz des Kantons Basel-Stadt"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/186136/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/254652/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2803"
 format: "pdf"
 ---
@@ -14,14 +14,11 @@ format: "pdf"
 Notariatsgesetz
 
 Notariatsgesetz des Kantons Basel-Stadt
-
-1)
-
-Vom 18. Januar 2006 (Stand 1. Juli 2016)
+Vom 18. Januar 2006 (Stand 1. Juli 2020)
 Der Grosse Rat des Kantons Basel-Stadt,
 nach Einsichtnahme in den Ratschlag des Regierungsrates Nr. 04.1152.01 vom 6. Juli 2004 sowie
 in den Bericht der Justiz-, Sicherheits- und Sportkommission Nr. 04.1152.02 vom 14. Dezember 2005
-sowie in Ausführung von Art. 55 des Schlusstitels zum Schweizerischen Zivilgesetzbuch vom 10. Dezember 1907 2),
+sowie in Ausführung von Art. 55 des Schlusstitels zum Schweizerischen Zivilgesetzbuch vom 10. Dezember 1907 1),
 beschliesst:
 
 I. Geltungsbereich
@@ -32,7 +29,7 @@ kantonalen Beurkundungsbefugnis.
 1
 
 II. Organisation
-II.A. Zuständigkeiten der Notarinnen und Notare 3)
+II.A. Zuständigkeiten der Notarinnen und Notare 2)
 § 2
 Die Notarinnen und Notare sind zuständig für die Beurkundung aller Geschäfte und Tatsachen, über
 welche gemäss Gesetz oder nach dem Willen der Parteien eine öffentliche Urkunde zu errichten ist,
@@ -54,9 +51,7 @@ Zur Erlangung des beruflichen Fähigkeitsausweises haben Bewerberinnen und Bewer
 
 1)
 2)
-3)
 
-Vom Eidg. Justiz- und Polizeidepartement genehmigt am 11. 5. 2006.
 SR 210.
 Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder -ziffern.
 
@@ -66,7 +61,7 @@ Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder -ziffe
 
 Notariatsgesetz
 
-§ 4 4)
+§ 4*
 
 2. Zulassung zur Notariatsprüfung
 
@@ -81,25 +76,25 @@ mindestens vier bei den Registerämtern. Die Vorsteherin oder der Vorsteher des 
 3. Prüfungsbehörde und Prüfung
 
 Die Prüfung wird von der aus fünf bis sieben Mitgliedern bestehenden Notariatsprüfungsbehörde
-durchgeführt. Zudem können mindestens zwei feste Ersatzmitglieder gewählt werden. 5)
+durchgeführt. Zudem können mindestens zwei feste Ersatzmitglieder gewählt werden. *
 2
-Die Vorsitzende oder der Vorsitzende, die Mitglieder und Ersatzmitglieder der Prüfungsbehörde werden auf Vorschlag der Vorsteherin oder des Vorstehers des zuständigen Departements vom Regierungsrat auf eine Amtsdauer von vier Jahren gewählt. 6)
+Die Vorsitzende oder der Vorsitzende, die Mitglieder und Ersatzmitglieder der Prüfungsbehörde werden auf Vorschlag der Vorsteherin oder des Vorstehers des zuständigen Departements vom Regierungsrat auf eine Amtsdauer von vier Jahren gewählt. *
 3
 Der Prüfungsbehörde sollen in der Regel angehören die Amtsvorsteherinnen und Amtsvorsteher des
-Grundbuchamts, des Handelsregisteramts sowie mindestens zwei von der Notariatskammer vorgeschlagene praktizierende baselstädtische Notarinnen oder Notare. 7)
+Grundbuchamts, des Handelsregisteramts sowie mindestens zwei von der Notariatskammer vorgeschlagene praktizierende baselstädtische Notarinnen oder Notare. *
 4
 Wählbar sind weiter die Präsidentinnen und Präsidenten des Appellationsgerichts und des Zivilgerichts sowie die Inhaberinnen und Inhaber von Professuren der Juristischen Fakultät der Universität
-Basel. 8)
+Basel. *
 5
 Bei Verhinderung einzelner Mitglieder oder Ersatzmitglieder bezeichnet die Vorsteherin oder der
 Vorsteher des zuständigen Departements auf Ersuchen der Vorsitzenden oder des Vorsitzenden der
-Prüfungsbehörde im Einzelfall die Stellvertretung. 9)
+Prüfungsbehörde im Einzelfall die Stellvertretung. *
 6
 Das Sekretariat der Prüfungsbehörde wird vom zuständigen Departement zur Verfügung gestellt; im
-Übrigen organisiert sich die Prüfungsbehörde selbst. 10)
+Übrigen organisiert sich die Prüfungsbehörde selbst. *
 1
 
-§ 5a 11)
+§ 5a *
 Die Notariatsprüfung besteht aus einem schriftlichen und einem mündlichen Teil und erstreckt sich
 auf die für die Notariatstätigkeit massgebenden Teile des eidgenössischen und kantonalen Privat- und
 öffentlichen Rechts und auf die baselstädtische Notariatspraxis.
@@ -115,40 +110,21 @@ II.C. Beurkundungsbefugnis
 1. Inhalt
 
 Kraft der vom Kanton verliehenen Beurkundungsbefugnis gelten notariell bezeugte beurkundungsbedürftige Willenserklärungen und Tatsachen nach Massgabe von Art. 9 ZGB als wahr.
-1
-
-4)
-5)
-6)
-7)
-8)
-9)
-10)
-11)
-
-§ 4 in der Fassung von Abschn. II. 8. des GRB vom 10. 12. 2008 (wirksam seit 1. 1. 2009; Ratschlag Nr. 08.1209.01).
-Fassung vom 3. Juni 2015, wirksam seit 1. Juli 2016 (KB 06.06.2015)
-Fassung vom 3. Juni 2015, wirksam seit 1. Juli 2016 (KB 06.06.2015)
-Fassung vom 3. Juni 2015, wirksam seit 1. Juli 2016 (KB 06.06.2015)
-Eingefügt am 3. Juni 2015, wirksam seit 1. Juli 2016 (KB 06.06.2015)
-Eingefügt am 3. Juni 2015, wirksam seit 1. Juli 2016 (KB 06.06.2015)
-Eingefügt am 3. Juni 2015, wirksam seit 1. Juli 2016 (KB 06.06.2015)
-Eingefügt am 3. Juni 2015, wirksam seit 1. Juli 2016 (KB 06.06.2015)
-
 2
-
-292.100
-
-Notariatsgesetz
-
-Soweit weder das Bundesrecht noch das baselstädtische Recht die öffentliche Beurkundung einer Er klärung oder einer Tatsache verlangt, geniesst die darüber errichtete öffentliche Urkunde Beweiskraft
+Soweit weder das Bundesrecht noch das baselstädtische Recht die öffentliche Beurkundung einer Erklärung oder einer Tatsache verlangt, geniesst die darüber errichtete öffentliche Urkunde Beweiskraft
 nach Massgabe der in der Urkunde dokumentierten notariellen Ermittlungs- und Prüfungshandlungen
 oder nach dem massgeblichen materiellen Recht.
 3
 Die Beurkundungsbefugnis ist nicht übertragbar. Der Beizug von Hilfspersonen zu ihrer Ausübung
 ist zulässig, jedoch kann die Inhaberin oder der Inhaber der Beurkundungsbefugnis nur Erklärungen
 und Vorgänge bezeugen, die sie oder er mit eigenen Sinnen wahrgenommen hat.
+1
+
 2
+
+292.100
+
+Notariatsgesetz
 
 § 7
 
@@ -158,10 +134,10 @@ Die Verleihung der Beurkundungsbefugnis setzt zusätzlich zu den in § 4 geforde
 den Wohnsitz in der Schweiz, den Fähigkeitsausweis, die bevorstehende Aufnahme der Notariatstätigkeit im Kanton, berufliche Selbständigkeit sowie den Nachweis einer Berufshaftpflichtversicherung
 mit einer Deckung von mindestens einer Million Franken voraus.
 2
-Als beruflich selbständig gilt, wer als selbständigerwerbende Notarin oder als selbständigerwerben der Notar tätig oder bei einer Notarin oder einem Notar angestellt ist. Die Anstellung bei anderen Unternehmungen ist mit der Beurkundungsbefugnis unvereinbar, desgleichen die Ausübung von Handels- und Vermittlungstätigkeiten im Liegenschaftsbereich und die Ausübung von Organfunktionen
+Als beruflich selbständig gilt, wer als selbständigerwerbende Notarin oder als selbständigerwerbender Notar tätig oder bei einer Notarin oder einem Notar angestellt ist. Die Anstellung bei anderen Un ternehmungen ist mit der Beurkundungsbefugnis unvereinbar, desgleichen die Ausübung von Handels- und Vermittlungstätigkeiten im Liegenschaftsbereich und die Ausübung von Organfunktionen
 oder die anderweitige Kontrolle von Unternehmungen, deren Zweck oder Haupttätigkeit der Handel
 mit Liegenschaften ist. Die Notariatsaufsichtskommission kann Ausnahmen bewilligen für Anstellungsverhältnisse, die aufgrund ihres geringen zeitlichen Umfangs und der Art der Beanspruchung die
-notarielle Unabhängigkeit nicht beeinträchtigen können. 12)
+notarielle Unabhängigkeit nicht beeinträchtigen können. *
 3
 Unvereinbar ist ausserdem die Übernahme von Bürgschaften und Garantien im Zusammenhang mit
 der Berufsausübung.
@@ -175,14 +151,14 @@ Das Gesuch um Verleihung der Beurkundungsbefugnis ist an die Notariatsaufsichtsk
 vor Ablauf der Amtszeit ohne weiteres, längstens jedoch bis zum Erreichen des 75. Altersjahrs der
 Notarin oder des Notars. Ist die Ablehnung des Gesuchs oder die Nichterneuerung der Amtsdauer aus
 einem anderen Grund als demjenigen der Altersgrenze beabsichtigt, so ist die Notarin oder der Notar
-anzuhören. 13)
+anzuhören. *
 2
 Die Ablehnung des Gesuchs sowie die Nichterneuerung der Amtsdauer aus einem anderen Grund als
 demjenigen der Altersgrenze unterliegt dem Rekurs an das Verwaltungsgericht.
 3
 Anlässlich der erstmaligen Verleihung hat die Gesuchstellerin oder der Gesuchsteller den Entwurf
 zum Notariatssiegel der Notariatsaufsichtskommission zur Genehmigung vorzulegen, das genehmigte
-Siegel sowie ihre oder seine Unterschrift beim zuständigen Departement in die Notariatsmatrikel einzutragen und der Vorsteherin oder dem Vorsteher des zuständigen Departements für die getreue Erfül lung ihrer oder seiner Pflichten ein Handgelübde abzulegen. 14)
+Siegel sowie ihre oder seine Unterschrift beim zuständigen Departement in die Notariatsmatrikel ein zutragen und der Vorsteherin oder dem Vorsteher des zuständigen Departements für die getreue Erfül lung ihrer oder seiner Pflichten ein Handgelübde abzulegen. *
 1
 
 § 9
@@ -191,29 +167,12 @@ Siegel sowie ihre oder seine Unterschrift beim zuständigen Departement in die N
 
 Auf Antrag der Notariatsaufsichtskommission suspendiert der Regierungsrat die Beurkundungsbefugnis auf bestimmte oder unbestimmte Zeit, wenn eine der Voraussetzungen für die Beurkundungsbefugnis vorübergehend entfallen ist, ferner wenn die Inhaberin oder der Inhaber nicht mehr Gewähr
 für einwandfreie Berufsausübung bietet oder wenn ihr oder sein Verbleiben im Amt dem Ansehen des
-Notariats oder des Kantons abträglich sein könnte. 15)
-1
-
-12)
-13)
-14)
-15)
-
-Fassung vom 3. Juni 2015, wirksam seit 1. Juli 2016 (KB 06.06.2015)
-Fassung vom 3. Juni 2015, wirksam seit 1. Juli 2016 (KB 06.06.2015)
-Fassung vom 3. Juni 2015, wirksam seit 1. Juli 2016 (KB 06.06.2015)
-Fassung vom 3. Juni 2015, wirksam seit 1. Juli 2016 (KB 06.06.2015)
-
-3
-
-292.100
-
-Notariatsgesetz
-
+Notariats oder des Kantons abträglich sein könnte. *
+2
 Der endgültige Entzug kann vom Regierungsrat verfügt werden, wenn der Wegfall einer Voraussetzung als endgültig erscheint.
 3
 Suspendierung und Entzug unterliegen dem Rekurs an das Verwaltungsgericht.
-2
+1
 
 § 10
 
@@ -223,7 +182,13 @@ Die Beurkundungsbefugnis erlischt durch schriftliche Verzichtserklärung, Erreic
 Altersgrenze, Tod, Nichterneuerung der Amtsdauer, Konkurseröffnung, Ausstellung von Verlustscheinen und Entzug.
 1
 
-§ 11 16)
+3
+
+292.100
+
+Notariatsgesetz
+
+§ 11 *
 
 6. Übertragung von Geschäften und Akten
 
@@ -234,16 +199,13 @@ Stempel der Notarin oder des Notars inventarisieren und in das Notariatsarchiv v
 Zuvor lässt sie oder er durch noch vorhandene Hilfspersonen oder durch eine andere Notarin oder
 einen anderen Notar die bereits unterzeichneten Urkunden in die betreffenden Register und Urkundensammlungen aufnehmen und diese abschliessen, alles auf Kosten der vormaligen Notarin oder des vormaligen Notars oder der Erben.
 3
-Sind angefangene Geschäfte fertigzustellen, so beauftragt die Vorsteherin oder der Vorsteher des zuständigen Departements eine Notarin oder einen Notar mit ihrer Vollendung. 17)
+Sind angefangene Geschäfte fertigzustellen, so beauftragt die Vorsteherin oder der Vorsteher des zuständigen Departements eine Notarin oder einen Notar mit ihrer Vollendung. *
 4
 Anstatt sie gemäss Abs. 1 ins Notariatsarchiv verbringen zu lassen, kann die Vorsteherin oder der
 Vorsteher des zuständigen Departements auf Gesuch der oder des das Amt aufgebenden Notarin oder
-Notars die Bewilligung erteilen, dass eine andere Notarin oder ein anderer Notar, die oder der sich
-dazu bereit erklärt, die Register und Urkundensammlungen gemäss § 56 Abs. 1 aufbewahrt. Auch in
-diesem Fall sind die Register und Urkundensammlungen, Siegel und Stempel zu inventarisieren und
-die Siegel und Stempel in das Notariatsarchiv zu verbringen. Die so bei einer anderen Notarin oder bei
-einem anderen Notar aufbewahrten Register und Urkundensammlungen sind spätestens nach 30
-Jahren in das Notariatsarchiv zu verbringen. 18)
+Notars die Bewilligung erteilen, dass eine andere Notarin oder ein anderer Notar, die oder der sich da zu bereit erklärt, die Register und Urkundensammlungen gemäss § 56 Abs. 1 aufbewahrt. Auch in die sem Fall sind die Register und Urkundensammlungen, Siegel und Stempel zu inventarisieren und die
+Siegel und Stempel in das Notariatsarchiv zu verbringen. Die so bei einer anderen Notarin oder bei ei nem anderen Notar aufbewahrten Register und Urkundensammlungen sind spätestens nach 30 Jahren
+in das Notariatsarchiv zu verbringen. *
 5
 Will eine Notarin oder ein Notar, die auf die Fortführung der Notariatstätigkeit verzichtet hatte, die selbe nachmals wieder aufnehmen, so ist ein begründetes Gesuch auf Wiedererteilung der Beurkundungsbefugnis und die Herausgabe der Register, Urkundensammlungen, Siegel und Stempel zu stellen.
 1
@@ -268,13 +230,22 @@ und des Siegels oder Stempels.
 Der Regierungsrat regelt Form und Inhalt des Siegels und des Stempels auf dem Verordnungswege.
 1
 
-16)
-17)
-18)
+II.D. Aufsicht
+§ 14
 
-§ 11 Abs. 1 in der Fassung von Abschn. II. 8. des GRB vom 10. 12. 2008 (wirksam seit 1. 1. 2009; Ratschlag Nr. 08.1209.01).
-§ 11 Abs. 3 in der Fassung von Abschn. II. 8. des GRB vom 10. 12. 2008 (wirksam seit 1. 1. 2009; Ratschlag Nr. 08.1209.01).
-§ 11 Abs. 4 erster Satz in der Fassung von Abschn. II. 8. des GRB vom 10. 12. 2008 (wirksam seit 1. 1. 2009; Ratschlag Nr. 08.1209.01).
+1. Durch das zuständige Departement *
+
+Die Aufsicht über das Notariatswesen obliegt dem zuständigen Departement. Bei der Aufsicht wirkt
+die Notariatsaufsichtskommission mit, die vom Regierungsrat auf eine Amtsdauer von vier Jahren
+gewählt wird. *
+2
+Die Notariatsaufsichtskommission besteht aus mindestens sieben Mitgliedern, darunter zwei bis drei
+von der Notariatskammer vorgeschlagene praktizierende baselstädtische Notarinnen oder Notare. Die
+Vorsteherin oder der Vorsteher des zuständigen Departements ist von Amtes wegen Mitglied und hat
+den Vorsitz. Wählbar ist im Übrigen, wer über die notwendigen Fachkenntnisse im Bereich des Beurkundungsrechts verfügt, insbesondere Gerichtspräsidentinnen oder Gerichtspräsidenten des Zivilgerichts oder des Appellationsgerichts sowie Inhaberinnen oder Inhaber von Professuren der Juristischen
+Fakultät der Universität Basel; nicht wählbar sind die Amtsvorsteherin oder der Amtsvorsteher des
+Grundbuchamts und des Handelsregisteramts. *
+1
 
 4
 
@@ -282,33 +253,17 @@ Der Regierungsrat regelt Form und Inhalt des Siegels und des Stempels auf dem Ve
 
 Notariatsgesetz
 
-II.D. Aufsicht
-§ 14
-
-1. Durch das zuständige Departement 19)
-
-Die Aufsicht über das Notariatswesen obliegt dem zuständigen Departement. Bei der Aufsicht wirkt
-die Notariatsaufsichtskommission mit, die vom Regierungsrat auf eine Amtsdauer von vier Jahren
-gewählt wird. 20)
-2
-Die Notariatsaufsichtskommission besteht aus mindestens sieben Mitgliedern, darunter zwei bis drei
-von der Notariatskammer vorgeschlagene praktizierende baselstädtische Notarinnen oder Notare. Die
-Vorsteherin oder der Vorsteher des zuständigen Departements ist von Amtes wegen Mitglied und hat
-den Vorsitz. Wählbar ist im Übrigen, wer über die notwendigen Fachkenntnisse im Bereich des Beurkundungsrechts verfügt, insbesondere Gerichtspräsidentinnen oder Gerichtspräsidenten des Zivilgerichts oder des Appellationsgerichts sowie Inhaberinnen oder Inhaber von Professuren der Juristischen
-Fakultät der Universität Basel; nicht wählbar sind die Amtsvorsteherin oder der Amtsvorsteher des
-Grundbuchamts und des Handelsregisteramts. 21)
-3
 Die Notariatsaufsichtskommission erteilt die für die Führung des Notariats erforderlichen allgemeinen oder einzelnen Weisungen und prüft mittels regelmässigen periodischen Visitationen durch delegierte Mitglieder die Register und Urkundensammlungen der Notarinnen und Notare. Die Delegationen, jeweils bestehend aus einer Notarin oder einem Notar und einem weiteren Mitglied, erstatten der
-Notariatsaufsichtskommission jeweils einen kurzen schriftlichen Bericht. 22)
+Notariatsaufsichtskommission jeweils einen kurzen schriftlichen Bericht. *
 4
 Das im Staatsarchiv feuersicher untergebrachte Notariatsarchiv, in dem die Siegel, Stempel, Register
 und Urkundensammlungen der nicht mehr amtenden Notarinnen und Notare aufbewahrt werden, steht
-unter der Aufsicht des zuständigen Departements. 23)
+unter der Aufsicht des zuständigen Departements. *
 5
 Die Vorsteherin oder der Vorsteher des zuständigen Departements entscheidet, ob und in welchem
 Umfang Einsicht in die Register und Urkundensammlungen des Archivs und in Auszüge aus ihnen zu
-gestatten seien. 24)
-1
+gestatten seien. *
+3
 
 § 15
 
@@ -316,7 +271,7 @@ gestatten seien. 24)
 
 Mitarbeiterinnen und Mitarbeiter des Kantons sind verpflichtet, und jede Person sonst ist berechtigt,
 bei Kenntnis von Ordnungswidrigkeiten in der Geschäftsführung einer Notarin oder eines Notars der
-Justizkommission Anzeige zu erstatten.
+Justizkommission 3) Anzeige zu erstatten.
 1
 
 III. Berufspflichten der Notarinnen und Notare
@@ -339,31 +294,10 @@ Wissen und Gewissen zu wahren und die ihnen übertragenen Geschäfte innert nüt
 Sie haben insbesondere darauf zu achten, dass Geschäfts- und Rechtsunkundige, welche vor ihnen
 rechtsgeschäftliche Erklärungen abgeben, die nötigen Aufschlüsse erhalten und nicht in Unkenntnis
 der Rechtslage und Usanzen zu ihrem Nachteile handeln.
-1
-
-19)
-20)
-21)
-22)
-23)
-24)
-
-§ 14 Titel in der Fassung von Abschn. II 8. des GRB vom 10. 12. 2008 (wirksam seit 1. 1. 2009; Ratschlag Nr. 08.1209.01).
-Fassung vom 3. Juni 2015, wirksam seit 1. Juli 2016 (KB 06.06.2015)
-Fassung vom 3. Juni 2015, wirksam seit 1. Juli 2016 (KB 06.06.2015)
-Fassung vom 3. Juni 2015, wirksam seit 1. Juli 2016 (KB 06.06.2015)
-Eingefügt am 3. Juni 2015, wirksam seit 1. Juli 2016 (KB 06.06.2015)
-Eingefügt am 3. Juni 2015, wirksam seit 1. Juli 2016 (KB 06.06.2015)
-
-5
-
-292.100
-
-Notariatsgesetz
-
+3
 Sie dürfen zu nichts Hand bieten, was mit Recht und guter Sitte unvereinbar ist; vielmehr haben sie
 in ihrem Bereich nach Kräften dafür zu sorgen, dass im Rechtsleben Treu und Glauben gewahrt wird.
-3
+1
 
 § 18
 
@@ -387,6 +321,16 @@ Geschäftswillen von den Parteien direkt entgegenzunehmen, nicht durch die Vermi
 Die Notarinnen und Notare haben Sorge zu tragen, dass der Staat nicht um die gesetzlichen Gebühren
 und Steuern verkürzt wird.
 1
+
+3)
+
+Heute: Notariatsaufsichtskommission
+
+5
+
+292.100
+
+Notariatsgesetz
 
 § 20
 
@@ -422,12 +366,6 @@ Konten und Depots gegenüber den Dritten als Treuhandkontos, Klientengeldkontos 
 Die Notarinnen und Notare führen über das ihnen anvertraute Klientenvermögen Buch.
 1
 
-6
-
-292.100
-
-Notariatsgesetz
-
 IV. Beurkundungsverfahren
 IV.A. Gemeinsame Bestimmungen
 IV.A.1. Ausstand
@@ -451,14 +389,21 @@ Verletzungen der Ausstandsvorschriften werden disziplinarisch geahndet. Verletzu
 bb. Angelegenheit einer Person
 
 Die Beurkundung von Willenserklärungen betrifft die Angelegenheit jener Personen, die Erklärungen
-abgeben oder in deren Namen Erklärungen abgegeben werden, ferner jener Personen, denen aus abge gebenen Erklärungen ein Vorteil erwächst.
-2
+abgeben oder in deren Namen Erklärungen abgegeben werden, ferner jener Personen, denen aus abgegebenen Erklärungen ein Vorteil erwächst.
+1
+
+6
+
+292.100
+
+Notariatsgesetz
+
 Die Beurkundung eines Vorgangs betrifft die Angelegenheit jener Person, die für den rechtmässigen
 Ablauf des Vorgangs hauptverantwortlich ist, ferner jener Personen, denen aus einer Falschbeurkun dung ein Vorteil erwachsen könnte.
 3
 Die Beurkundung bestehender Tatsachen einschliesslich Beglaubigungen betrifft die Angelegenheit
 jener Personen, denen aus einer Falschbeurkundung ein Vorteil erwachsen könnte.
-1
+2
 
 § 25
 
@@ -467,30 +412,28 @@ cc. Nahestehende Person
 Bei der Beurkundung von Willenserklärungen gelten Personen als nahe stehend, bezüglich derer eine
 Parteilichkeit der Notarin oder des Notars gegeben sein könnte, namentlich
 a)
-deren Verwandte in auf- und absteigender Linie, Ehegatten, eingetragene Partnerinnen und
-Partner, Geschwister, Halbgeschwister, Schwieger-, Pflege- und Stiefeltern sowie -kinder,
-Geschwister der Ehegatten, Verlobte und Personen in gemeinsamem Haushalt;
-b) deren Arbeitgeberinnen und Arbeitgeber; Mitgesellschafterinnen und Mitgesellschafter in einer Personengesellschaft, sofern diese von Dauer ist und wesentliche wirtschaftliche Verhältnisse der Gesellschafterinnen und Gesellschafter erfasst; Erklärungen von Arbeitnehmerinnen
-und Arbeitnehmern sollen nur beurkundet werden, wenn aufgrund der Umstände eine Befangenheit der Notarin oder des Notars ausgeschlossen ist;
+deren Verwandte in auf- und absteigender Linie, Ehegatten, eingetragene Partnerinnen
+und Partner, Geschwister, Halbgeschwister, Schwieger-, Pflege- und Stiefeltern sowie kinder, Geschwister der Ehegatten, Verlobte und Personen in gemeinsamem Haushalt;
+b)
+deren Arbeitgeberinnen und Arbeitgeber; Mitgesellschafterinnen und Mitgesellschafter in
+einer Personengesellschaft, sofern diese von Dauer ist und wesentliche wirtschaftliche
+Verhältnisse der Gesellschafterinnen und Gesellschafter erfasst; Erklärungen von Arbeitnehmerinnen und Arbeitnehmern sollen nur beurkundet werden, wenn aufgrund der Umstände eine Befangenheit der Notarin oder des Notars ausgeschlossen ist;
 c)
-juristische Personen, deren Exekutivorganen die Notarin oder der Notar angehört oder an denen sie oder er kraft einer massgeblichen Beteiligung ein Interesse hat.
+juristische Personen, deren Exekutivorganen die Notarin oder der Notar angehört oder an
+denen sie oder er kraft einer massgeblichen Beteiligung ein Interesse hat.
 1
 
-Bei den Sachbeurkundungen gelten als nahestehende Personen der Notarin oder des Notars nament lich
+Bei den Sachbeurkundungen gelten als nahestehende Personen der Notarin oder des Notars namentlich
 a)
-deren Verwandte in auf- und absteigender Linie, Ehegatten, eingetragene Partnerin oder eingetragener Partner, Geschwister;
-2
-
-7
-
-Notariatsgesetz
-
+deren Verwandte in auf- und absteigender Linie, Ehegatten, eingetragene Partnerin oder
+eingetragener Partner, Geschwister;
 b)
-
-292.100
-
-deren Arbeitgeberinnen und Arbeitgeber; Mitgesellschafterinnen und Mitgesellschafter in einer Personengesellschaft, sofern diese von Dauer ist und wesentliche wirtschaftliche Verhältnisse der Gesellschafterinnen und Gesellschafter erfasst; Angelegenheiten von Arbeitnehmerinnen und Arbeitnehmern sollen nur beurkundet werden, wenn aufgrund der Umstände eine
-Befangenheit der Notarin oder des Notars ausgeschlossen ist.
+deren Arbeitgeberinnen und Arbeitgeber; Mitgesellschafterinnen und Mitgesellschafter in
+einer Personengesellschaft, sofern diese von Dauer ist und wesentliche wirtschaftliche
+Verhältnisse der Gesellschafterinnen und Gesellschafter erfasst; Angelegenheiten von
+Arbeitnehmerinnen und Arbeitnehmern sollen nur beurkundet werden, wenn aufgrund der
+Umstände eine Befangenheit der Notarin oder des Notars ausgeschlossen ist.
+2
 
 b. Zeuginnen und Zeugen der Beurkundung
 § 26
@@ -500,16 +443,22 @@ dürfen der Notarin oder dem Notar nicht im Sinne von § 25 Abs. 1 nahestehen. S
 
 c. Beizug einer zweiten Notarin oder eines zweiten Notars
 § 27
-Die Notarin und der Notar können trotz Vorliegen eines Ausstandsgrundes mit Zustimmung sämtlicher Beteiligter das Geschäft vorbereiten und abwickeln, wenn dies aufgrund ihrer besonderen Sachnähe als zweckmässig erscheint und eine Befangenheit ausgeschlossen werden kann. In diesem Falle
-hat eine zweite Notarin oder ein zweiter Notar den Beurkundungsvorgang durchzuführen oder den be urkundungsbedürftigen Vorgang zu protokollieren.
+Die Notarin und der Notar können trotz Vorliegen eines Ausstandsgrundes mit Zustimmung sämtli cher Beteiligter das Geschäft vorbereiten und abwickeln, wenn dies aufgrund ihrer besonderen Sachnähe als zweckmässig erscheint und eine Befangenheit ausgeschlossen werden kann. In diesem Falle
+hat eine zweite Notarin oder ein zweiter Notar den Beurkundungsvorgang durchzuführen oder den beurkundungsbedürftigen Vorgang zu protokollieren.
 2
 Von diesem Vorgehen ist Abstand zu nehmen, wo wegen der Natur des Geschäftes und des Ausstandsgrundes ein Anschein der Befangenheit unvermeidlich wäre.
 1
 
+7
+
+Notariatsgesetz
+
+292.100
+
 IV.A.2. Anmeldung eintragungsbedürftiger Akte
 § 28
 Die Notarin oder der Notar hat dafür zu sorgen, dass eintragungsbedürftige Akte ohne Verzug zur
-Anmeldung gelangen, sobald alle für den Registereintrag erforderlichen Elemente vorliegen. Vorbe halten bleibt eine gegenteilige Weisung der Berechtigten.
+Anmeldung gelangen, sobald alle für den Registereintrag erforderlichen Elemente vorliegen. Vorbehalten bleibt eine gegenteilige Weisung der Berechtigten.
 1
 
 IV.A.3. Aufbewahrung von Testamenten und Erbverträgen
@@ -517,12 +466,6 @@ IV.A.3. Aufbewahrung von Testamenten und Erbverträgen
 Die Notarinnen und Notare sorgen dafür, dass die ihnen zur Aufbewahrung anvertrauten Verfügungen von Todes wegen ohne Verzug bei der zuständigen Behörde eingereicht werden, sobald der Tod
 der verfügenden Person im Kanton Basel-Stadt amtlich publiziert worden ist.
 1
-
-8
-
-Notariatsgesetz
-
-292.100
 
 IV.B. Beurkundung von Willenserklärungen
 IV.B.1. Vorbereitung
@@ -554,12 +497,21 @@ Die Notarin oder der Notar haben die Erklärenden oder ihre Stellvertreterinnen 
 erforderlichen Umfange zu belehren. Dies umfasst
 a)
 die Erläuterung von Sinn und Inhalt der Urkunde;
-b) den Hinweis auf die wichtigsten Rechtsfolgen des Geschäftes, seine rechtlichen Rahmenbedingungen und Auswirkungen sowie Bewilligungs- und Zustimmungserfordernisse;
-c)
-den Hinweis auf ungewöhnliche Abweichungen des von den Parteien gewollten Geschäftes
-vom einschlägigen dispositiven Gesetzesrecht, von ortsüblichen Usanzen und, in wirtschaftlicher Hinsicht, auf die krasse Abweichung von Marktkonditionen, soweit diese für die Notarin
-oder den Notar klar erkennbar ist.
+b)
+den Hinweis auf die wichtigsten Rechtsfolgen des Geschäftes, seine rechtlichen Rahmenbedingungen und Auswirkungen sowie Bewilligungs- und Zustimmungserfordernisse;
 1
+
+8
+
+292.100
+
+Notariatsgesetz
+
+c)
+
+den Hinweis auf ungewöhnliche Abweichungen des von den Parteien gewollten Geschäftes vom einschlägigen dispositiven Gesetzesrecht, von ortsüblichen Usanzen und, in
+wirtschaftlicher Hinsicht, auf die krasse Abweichung von Marktkonditionen, soweit diese
+für die Notarin oder den Notar klar erkennbar ist.
 
 Bestehen sachlich begründete Zweifel daran, dass die Beteiligten ihren wirklichen Willen mitgeteilt
 haben, so sind sie über ihre Wahrheitspflicht und die Straffolgen bei unwahrer Erklärungsabgabe zu
@@ -568,12 +520,6 @@ belehren.
 Beurkundungszeuginnen und Beurkundungszeugen sowie Dolmetscherinnen und Dolmetscher sind
 soweit erforderlich auf ihre Verfahrenspflichten hinzuweisen.
 2
-
-9
-
-292.100
-
-Notariatsgesetz
 
 IV.B.4. Beurkundungsvorgang und Siegelung
 § 33
@@ -620,7 +566,14 @@ Andernfalls ist eine Dolmetscherin oder ein Dolmetscher beizuziehen; deren Auswa
 erfolgt unter der Verantwortung der Notarin oder des Notars. Die Dolmetscherin oder der Dolmetscher
 soll kein eigenes Interesse am Geschäft haben und der Gegenpartei der fremdsprachigen Person nicht
 nahestehen.
-4
+1
+
+9
+
+292.100
+
+Notariatsgesetz
+
 Im Beurkundungsvorgang erfolgt die Übersetzungshilfe mündlich, indem die Urkunde gemäss dem
 Fortschreiten der Lesung abschnittsweise oder nach erfolgter Lesung im Gesamtzusammenhang übersetzt wird, oder sie erfolgt mittels einer schriftlichen Übersetzung. Im zweiten Fall hat die fremdspra chige Person die Übersetzung während des Beurkundungsvorgangs ebenfalls zu lesen oder sich vorlesen zu lassen. Die schriftliche Übersetzung ist entweder zusätzlich zum Urtext in die Haupturkunde
 aufzunehmen oder der Urkunde als Beilage beizufügen. Notarin oder Notar sowie Dolmetscherin oder
@@ -630,13 +583,7 @@ im Beurkundungsvorgang durch Vorlesung oder Lesung zur Kenntnis gebracht worden 
 Wer als Dolmetscherin oder Dolmetscher fungiert, hat in der Urkunde zu erklären, dass die Übersetzung nach bestem Wissen und Gewissen vollständig und richtig ist und dass die fremdsprachige Person die Urkunde nach Kenntnisnahme der Übersetzung genehmigt hat.
 6
 Die fremdsprachige Person unterzeichnet den Urtext der Urkunde.
-1
-
-10
-
-292.100
-
-Notariatsgesetz
+4
 
 § 36
 
@@ -680,10 +627,16 @@ Beurkundungen zum Zwecke der Beweissicherung für ein streitiges Verfahren sind 
 Beurkundungen zur Schaffung von Beweismitteln, die Drittpersonen belasten, sind mit der notariellen Unparteilichkeit nicht vereinbar.
 1
 
+10
+
+292.100
+
+Notariatsgesetz
+
 IV.C. 2. Beurkundung von Vorgängen
 § 39
 
-a. Beurkundungsbedürftige Versammlungen
+Beurkundungsbedürftige Versammlungen
 
 Die Personalien und die verfahrensrechtliche Zuständigkeit der versammlungsleitenden Person sind
 zu überprüfen und in der Urkunde anzugeben.
@@ -691,14 +644,7 @@ zu überprüfen und in der Urkunde anzugeben.
 Die Notarin oder der Notar nimmt von der versammlungsleitenden Person die erforderlichen Erklä rungen über die ordnungsgemässe Einberufung und Konstituierung der Versammlung sowie die Angaben über die Anzahl, Stimmenkraft und Gesellschaftereigenschaft der anwesenden und vertretenen
 Versammlungsteilnehmerinnen und Versammlungsteilnehmer entgegen und hält sie in der Urkunde
 fest. Die Notarin oder der Notar erteilt der versammlungsleitenden Person die nötigen Belehrungen bezüglich des rechtmässigen Versammlungsablaufs und überprüft diesen, soweit für sie oder ihn ersichtlich.
-1
-
-11
-
-292.100
-
-Notariatsgesetz
-
+3
 Bestehen begründete Zweifel an der Wahrheit der von der versammlungsleitenden Person und ihren
 allfälligen Hilfspersonen abgegebenen Erklärungen zu rechtlich relevanten Belangen des Verfahrens,
 so ist weiterer Aufschluss zu verlangen oder die Beurkundung abzulehnen.
@@ -707,11 +653,11 @@ Steht der Ablauf im Voraus fest, so kann die Versammlung in gleichzeitiger Anwes
 5
 Andernfalls hält die Notarin oder der Notar den Ablauf in geeigneter Weise fest und erstellt gleich zeitig oder zu einem späteren Zeitpunkt das Protokoll in öffentlicher Urkunde. Verlangt das materielle
 Recht die Mitunterzeichnung durch bestimmte Personen, so holt die Notarin oder der Notar deren Unterschriften ein, bevor er oder sie selber unterschreibt.
-3
+1
 
 § 40
 
-b. Andere Veranstaltungen
+Andere Veranstaltungen
 
 Andere Veranstaltungen sollen nur dann öffentlich beurkundet werden, wenn die Notarin oder der
 Notar den rechtmässigen Ablauf überblicken, gegebenenfalls die nötigen Belehrungen erteilen und
@@ -722,7 +668,7 @@ Im Übrigen gelten die Bestimmungen von § 39.
 
 § 41
 
-c. Wechselprotest
+Wechselprotest
 
 Die Person, welcher der Wechsel vorgelegt wurde, ist in der Protesturkunde mit ihrem Namen und
 ihrer Beziehung zur Wechselschuldnerin oder zum Wechselschuldner zu nennen.
@@ -741,6 +687,12 @@ Dokumente und allfällige weitere Ermittlungshandlungen brauchen nicht angegeben
 Die Urkunde ist von dem Tag zu datieren, an welchem die Notarin oder der Notar sie unterzeichnet.
 1
 
+11
+
+292.100
+
+Notariatsgesetz
+
 IV.C.4. Beglaubigungen und andere Vermerkbeurkundungen
 § 43
 
@@ -751,16 +703,10 @@ Gegenstand der Beglaubigung ist die Echtheit der Unterschrift unter einem vorhan
 Die Notarin und der Notar übernehmen keine Verantwortung für den unterzeichneten Text. Sie haben
 die Beglaubigung jedoch abzulehnen, wenn der Text oder die Umstände, unter denen die Beglaubigung verlangt wird, auf eine widerrechtliche oder missbräuchliche Absicht hinweisen.
 3
-Die Beglaubigung der Unterschrift erfolgt aufgrund ihrer Beisetzung oder Anerkennung vor der No tarin oder dem Notar oder, wenn die Unterzeichnerin oder der Unterzeichner nicht persönlich er scheint, aufgrund der persönlichen Bekanntheit der Unterzeichnerin oder des Unterzeichners und der
+Die Beglaubigung der Unterschrift erfolgt aufgrund ihrer Beisetzung oder Anerkennung vor der Notarin oder dem Notar oder, wenn die Unterzeichnerin oder der Unterzeichner nicht persönlich er scheint, aufgrund der persönlichen Bekanntheit der Unterzeichnerin oder des Unterzeichners und der
 Bekanntheit ihrer oder seiner Unterschrift oder aufgrund eines Unterschriftenvergleichs, sofern dieser
 die unzweifelhafte Feststellung der Echtheit erlaubt.
 1
-
-12
-
-292.100
-
-Notariatsgesetz
 
 § 44
 
@@ -799,40 +745,43 @@ V. Gestalt der öffentlichen Urkunden
 § 47
 1
 
-1. Notwendiger Inhalt
+Notwendiger Inhalt
 
-Die Urkunde muss enthalten :
+Die Urkunde muss enthalten:
 1.
-Die Bezeichnung «öffentliche Urkunde» oder eine gleichbedeutende Bezeichnung, sowie den
-Namen und Amtssitz der Notarin oder des Notars;
+Die Bezeichnung «öffentliche Urkunde» oder eine gleichbedeutende Bezeichnung, sowie
+den Namen und Amtssitz der Notarin oder des Notars;
 2.
 Ort und Datum des Beurkundungsvorgangs oder des beurkundeten Vorgangs, bei der Beurkundung bestehender Tatsachen Ort und Datum der Beisetzung der Notarunterschrift;
-3.
-die genaue Bezeichnung der Parteien und allfälliger Vertreterinnen und Vertreter sowie bei
-Versammlungen und anderen Veranstaltungen der Versammlungsleiterin oder des Versammlungsleiters, und die Art, wie die Notarin oder der Notar die Überzeugung von der Richtigkeit
-dieser Angaben erlangt hat;
-4.
-die Nennung der verwendeten Vollmachten;
-5.
-die kurze Darstellung des Beurkundungsvorgangs;
-6.
-bei Willens- und Wissenserklärungen: die beurkundungsbedürftigen Erklärungen der Parteien; bei Versammlungen und anderen Vorgängen: die für das Verfahren rechtlich erheblichen
-Erklärungen der Versammlungsleiterin oder des Versammlungsleiters und die weiteren erheblichen Umstände;
-7.
-bei Willens- und Wissenserklärungen: die Unterschriften der erklärenden Personen; bei beurkundungsbedürftigen Versammlungen: die erforderlichen Unterschriften nach Massgabe des
-materiellen Rechts, das die Beurkundung des Geschäftes verlangt;
-8.
-die Unterschrift und das Siegel der Notarin oder des Notars
 
-13
+12
 
 292.100
 
 Notariatsgesetz
 
+3.
+
+4.
+5.
+6.
+
+7.
+
+8.
 § 48
 
-2. Textgestaltung
+die genaue Bezeichnung der Parteien und allfälliger Vertreterinnen und Vertreter sowie
+bei Versammlungen und anderen Veranstaltungen der Versammlungsleiterin oder des
+Versammlungsleiters, und die Art, wie die Notarin oder der Notar die Überzeugung von
+der Richtigkeit dieser Angaben erlangt hat;
+die Nennung der verwendeten Vollmachten;
+die kurze Darstellung des Beurkundungsvorgangs;
+bei Willens- und Wissenserklärungen: die beurkundungsbedürftigen Erklärungen der Parteien; bei Versammlungen und anderen Vorgängen: die für das Verfahren rechtlich erheblichen Erklärungen der Versammlungsleiterin oder des Versammlungsleiters und die weiteren erheblichen Umstände;
+bei Willens- und Wissenserklärungen: die Unterschriften der erklärenden Personen; bei
+beurkundungsbedürftigen Versammlungen: die erforderlichen Unterschriften nach Massgabe des materiellen Rechts, das die Beurkundung des Geschäftes verlangt;
+die Unterschrift und das Siegel der Notarin oder des Notars.
+Textgestaltung
 
 Die Urkunde soll in einfacher Sprache klar und verständlich abgefasst sein. Unnötige Fachausdrücke
 und ungewöhnliche Abkürzungen sind zu vermeiden.
@@ -846,7 +795,7 @@ Das Beurkundungsdatum sowie Zahlen, die Umfang und Zeit der vereinbarten Leistun
 
 § 49
 
-3. Äussere Gestalt
+Äussere Gestalt
 
 Die Urkunde umfasst den durch die Notarunterschrift und das Siegel abgeschlossenen Hauptteil, allfällige Zeugen- und Dolmetscherprotokolle sowie Beilagen.
 2
@@ -864,26 +813,30 @@ ein einziges Blatt, so kann statt des Siegels der Stempel verwendet werden.
 
 § 50
 
-4. Beilagen
+Beilagen
 
 Beilagen zur Urkunde sind anschliessend an den Hauptteil und allfällige Protokolle beizufügen. Sie
 sind zu nummerieren. Auf die Beilagen ist im Hauptteil unter Angabe ihrer Nummer zu verweisen.
 2
-Als Beilagen dürfen der Urkunde nur solche Dokumente beigefügt werden, die anlässlich des Beur kundungsvorgangs vorgelegen haben. Vorbehalten bleibt die Beifügung nachträglich eingetroffener
+Als Beilagen dürfen der Urkunde nur solche Dokumente beigefügt werden, die anlässlich des Beurkundungsvorgangs vorgelegen haben. Vorbehalten bleibt die Beifügung nachträglich eingetroffener
 Vollmachten, sofern sie vor dem Beurkundungsvorgang ausgestellt wurden.
 3
 Werden Dokumente beigefügt, die ein späteres Datum tragen, so ist die Beifügung als eine nachträgliche zu vermerken und der Vermerk unter dem Datum seiner Beisetzung zu unterzeichnen und erneut
 zu siegeln.
 1
 
+13
+
+292.100
+
+Notariatsgesetz
+
 § 51
 
-5. Korrekturen
+Korrekturen
 
-Wird der Urkundenentwurf während des Beurkundungsvorgangs geändert, so kann dies auf dem
-Wege eines Neuausdrucks erfolgen. Die geänderten Seiten sind während des Beurkundungsvorgangs
-den Erschienenen vorzulegen und zu kontrollieren. Das Austauschen von Seiten nach Abschluss des
-Beurkundungsvorgangs ist unzulässig.
+Wird der Urkundenentwurf während des Beurkundungsvorgangs geändert, so kann dies auf dem Wege eines Neuausdrucks erfolgen. Die geänderten Seiten sind während des Beurkundungsvorgangs den
+Erschienenen vorzulegen und zu kontrollieren. Das Austauschen von Seiten nach Abschluss des Beurkundungsvorgangs ist unzulässig.
 2
 Die Korrektur kann auch handschriftlich erfolgen. In diesem Fall ist die Anzahl der gestrichenen und
 der neu eingefügten Worte und Zahlen am Rand anzugeben und die Eintragung von den zuständigen
@@ -891,18 +844,12 @@ Personen während des Beurkundungsvorgangs zu unterzeichnen. Zuständig für Kor
 3
 Offensichtliche Versehen können durch die Notarin oder den Notar auch nach Abschluss des Beurkundungsvorgangs korrigiert werden. Solche nachträglichen Korrekturen sind zu datieren. Für Korrekturen, die den Geschäftsinhalt beschlagen, ist ein weiterer Beurkundungsvorgang durchzuführen.
 4
-Bei Sachbeurkundungen liegt die Korrekturkompetenz bei der Notarin oder beim Notar, allenfalls zusätzlich bei jenen weiteren Personen, deren Unterschrift den zu korrigierenden Text abdeckt. Die Kor rekturen können jederzeit eingefügt werden.
+Bei Sachbeurkundungen liegt die Korrekturkompetenz bei der Notarin oder beim Notar, allenfalls zusätzlich bei jenen weiteren Personen, deren Unterschrift den zu korrigierenden Text abdeckt. Die Korrekturen können jederzeit eingefügt werden.
 1
-
-14
-
-292.100
-
-Notariatsgesetz
 
 § 52
 
-6. Ein einziges Original
+Ein einziges Original
 
 In der Regel wird eine einzige unterzeichnete Urkunde erstellt.
 Mehrere Originale können erstellt werden, jedoch höchstens für jede Partei und für das betreffende
@@ -910,14 +857,14 @@ Registeramt je eines. In diesem Falle ist in der Beurkundungsklausel für jedes 
 welches von wie vielen vorliegt. Mehrere Originale werden wie eine einzige Urkunde registriert und
 aufbewahrt.
 3
-Ersucht die Klientschaft darum, dass das Original dauerhaft bei der Notarin oder beim Notar ver bleibt, so kann das Original statt einer Kopie in die Urkundensammlung eingefügt werden. Die Notarin oder der Notar erstellt in diesem Falle eine oder mehrere Ausfertigungen, die das Original im
+Ersucht die Klientschaft darum, dass das Original dauerhaft bei der Notarin oder beim Notar ver bleibt, so kann das Original statt einer Kopie in die Urkundensammlung eingefügt werden. Die Nota rin oder der Notar erstellt in diesem Falle eine oder mehrere Ausfertigungen, die das Original im
 Rechtsverkehr vertreten.
 1
 2
 
 § 53
 
-7. Unterschriftsbeglaubigung
+Unterschriftsbeglaubigung
 
 Im Beglaubigungsvermerk sind die Personalien der unterzeichnenden Person und die Art, wie sich
 die Notarin oder der Notar die Überzeugung von deren Identität und von der Echtheit der Unterschrift
@@ -928,12 +875,12 @@ Wird die Beglaubigung einer Blankounterschrift verlangt, so ist dies in der Begl
 Die Beglaubigung erhält das Datum der Notarunterschrift. Wurde die beglaubigte Unterschrift zu einem früheren Zeitpunkt in persönlicher Anwesenheit beigesetzt oder anerkannt, so ist im Beglaubigungsvermerk auch dieses Datum anzugeben, sofern es von Bedeutung ist.
 4
 Deckt die beglaubigte Unterschrift einen mehrseitigen Text ab, so sind sämtliche Blätter mit Schnur
-und Siegel zu verbinden, es sei denn, das spätere Austauschen von Blättern könne aufgrund der Um stände ausgeschlossen werden.
+und Siegel zu verbinden, es sei denn, das spätere Austauschen von Blättern könne aufgrund der Umstände ausgeschlossen werden.
 1
 
 § 54
 
-8. Vermerkbeurkundung von Erbgängen auf Wertpapieren
+Vermerkbeurkundung von Erbgängen auf Wertpapieren
 
 Die Beurkundung der Übertragung von Namen- und Ordrepapieren infolge Erbgangs und Erbteilung
 erfolgt in Vermerkform auf dem betreffenden Titel in einer kurzen Notiz, deren Form sich derjenigen
@@ -944,6 +891,12 @@ einzelnen Wertschriften aufzunehmen, sondern es ist der Wortlaut der Vermerkbeur
 Liste der betreffenden Wertschriften anzugeben.
 1
 
+14
+
+292.100
+
+Notariatsgesetz
+
 VI. Mängel der Urkunde
 § 55
 1
@@ -951,23 +904,18 @@ VI. Mängel der Urkunde
 Keine öffentliche Urkunde entsteht:
 a)
 wenn die Notarin oder der Notar zur Beurkundung nicht zuständig war;
-b) wenn die Notarin oder der Notar in eigenen Angelegenheiten tätig war;
+b)
+wenn die Notarin oder der Notar in eigenen Angelegenheiten tätig war;
 c)
 wenn die Notarin oder der Notar die beurkundeten Erklärungen oder Vorgänge nicht mit
 eigenen Sinnen wahrgenommen hat;
-d) wenn die Erklärenden nicht in persönlicher Anwesenheit Kenntnis vom Inhalt der Urkunde
-erhalten oder wenn sie ihre Zustimmung nicht geäussert haben;
+d)
+wenn die Erklärenden nicht in persönlicher Anwesenheit Kenntnis vom Inhalt der Urkunde erhalten oder wenn sie ihre Zustimmung nicht geäussert haben;
 e)
 wenn die Unterschrift der Notarin oder des Notars fehlt.
 
 Ob die zustandegekommene öffentliche Urkunde die für die Gültigkeit des Geschäftes und für die registerliche Eintragungsfähigkeit erforderlichen Elemente enthält, beurteilt sich nach dem massgeblichen materiellen Recht.
 2
-
-15
-
-292.100
-
-Notariatsgesetz
 
 VII. Registrierung und Aufbewahrung der Urkunden
 § 56
@@ -986,15 +934,15 @@ Die Notarinnen und Notare haben für ihre Bemühungen einen Honoraranspruch gem�
 2
 Der in der Verordnung festgelegte Tarif ist bindend. Abweichungen sind nur in den in der Verordnung vorgesehenen Ausnahmefällen zulässig.
 3
-Ist das Honorar streitig, so beurteilt die Notariatsaufsichtskommission dessen tarifkonforme Bemes sung. Im Übrigen unterliegt der Honoraranspruch der Beurteilung der für privatrechtliche Streitigkei ten zuständigen Gerichte. 25)
+Ist das Honorar streitig, so beurteilt die Notariatsaufsichtskommission dessen tarifkonforme Bemes sung. Im Übrigen unterliegt der Honoraranspruch der Beurteilung der für privatrechtliche Streitigkeiten zuständigen Gerichte. *
 4
-Auf Antrag aller Beteiligten urteilt die Notariatsaufsichtskommission über das Honorar einschliesslich desjenigen für nichttarifarische Bemühungen endgültig. 26)
+Auf Antrag aller Beteiligten urteilt die Notariatsaufsichtskommission über das Honorar einschliesslich desjenigen für nichttarifarische Bemühungen endgültig. *
 1
 
 IX. Vermögensrechtliche Verantwortlichkeit und Disziplinarwesen
 § 58
 
-1. Vermögensrechtliche Verantwortlichkeit
+Vermögensrechtliche Verantwortlichkeit
 
 Die Notarinnen und Notare haften für Schäden aus fehlerhafter Berufsausübung nach Massgabe ihres
 Verschuldens. Der Staat haftet nicht.
@@ -1002,12 +950,18 @@ Verschuldens. Der Staat haftet nicht.
 Zuständig für die Beurteilung sind die für privatrechtliche Streitigkeiten zuständigen Gerichte.
 1
 
+15
+
+292.100
+
+Notariatsgesetz
+
 § 59
 
-2. Disziplinarwesen
+Disziplinarwesen
 
 Verletzt eine Notarin oder ein Notar die amtlichen Pflichten oder verstösst sie oder er gegen die Würde, die Ehre und das Vertrauen, welche für die Ausübung des Notariats unerlässlich sind, so schreitet
-die Justizkommission auf Anzeige oder von Amtes wegen disziplinarisch ein.
+die Justizkommission 4) auf Anzeige oder von Amtes wegen disziplinarisch ein.
 2
 Die Disziplinarmittel sind:
 1.
@@ -1020,31 +974,25 @@ Suspendierung der Beurkundungsbefugnis bis auf die Dauer von zwei Jahren;
 Entzug der Beurkundungsbefugnis.
 1
 
-Ein Verweis wird von der Justizkommission verfügt. 27)
-Geldbusse, Suspendierung und Entzug der Beurkundungsbefugnis werden auf Antrag der Justizkommission durch den Regierungsrat verfügt. 28)
+Ein Verweis wird von der Justizkommission 5) verfügt. *
+Geldbusse, Suspendierung und Entzug der Beurkundungsbefugnis werden auf Antrag der Justizkommission 6) durch den Regierungsrat verfügt. *
 5
-Disziplinarentscheide der Justizkommission und des Regierungsrates unterliegen dem Rekurs an das
-Verwaltungsgericht. 29)
+Disziplinarentscheide der Justizkommission 7) und des Regierungsrates unterliegen dem Rekurs an
+das Verwaltungsgericht. *
 3
 4
 
-25)
-26)
-27)
-28)
-29)
+IXbis. Strafbestimmungen *
+§ 59a *
+1
 
-Fassung vom 3. Juni 2015, wirksam seit 1. Juli 2016 (KB 06.06.2015)
-Fassung vom 3. Juni 2015, wirksam seit 1. Juli 2016 (KB 06.06.2015)
-§ 59 Abs. 3 in der Fassung von Abschn. II. Ziff. 5 des GRB vom 14. 10. 2009 (wirksam seit 29. 11. 2009; Ratschlag Nr. 08.2094.01).
-§ 59 Abs. 4 in der Fassung von Abschn. II. Ziff. 5 des GRB vom 14. 10. 2009 (wirksam seit 29. 11. 2009; Ratschlag Nr. 08.2094.01).
-§ 59Abs. 5 beigefügt durch Abschn. II. Ziff. 5 des GRB vom 14. 10. 2009 (wirksam seit 29. 11. 2009; Ratschlag Nr. 08.2094.01).
+Strafbestimmungen
 
-16
-
-292.100
-
-Notariatsgesetz
+Mit Busse bis Fr. 40'000 wird bestraft, wer:
+a)
+ohne Berechtigung die Tätigkeit einer Notarin oder eines Notars ausübt;
+b)
+ohne Berechtigung die Bezeichnung Notarin oder Notar, Notariatsbüro oder gleichwertige Bezeichnungen verwendet.
 
 X. Übergangsbestimmung zu § 8
 § 60
@@ -1063,20 +1011,642 @@ a)
 b)
 § 62
 
-Das Gesetz vom 27. April 1911 30) betreffend die Einführung des Schweizerischen Zivilgesetzbuches wird wie folgt geändert: 31)
+Das Gesetz vom 27. April 1911 8) betreffend die Einführung des Schweizerischen Zivilgesetzbuches wird wie folgt geändert: 9)
 Das Notariatsgesetz vom 27. April 1911 wird aufgehoben.
 2. Publikation, Genehmigung, Wirksamkeit
 
 Dieses Gesetz ist zu publizieren. Es unterliegt dem Referendum. Es bedarf der Genehmigung des
-Bundes. Nach Eintritt der Rechtskraft bestimmt der Regierungsrat den Zeitpunkt der Wirksamkeit. 32)
+Bundes. Nach Eintritt der Rechtskraft bestimmt der Regierungsrat den Zeitpunkt der Wirksamkeit. 10)
 1
 
-30)
-31)
-32)
+4)
+5)
+6)
+7)
+8)
+9)
+10)
 
+Heute: Notariatsaufsichtskommission
+Heute: Notariatsaufsichtskommission
+Heute: Notariatsaufsichtskommission
+Heute: Notariatsaufsichtskommission
 SG 211.100.
 Die Änderungen werden hier nicht abgedruckt.
 Wirksam seit 1. 1. 2008.
 
+16
+
+292.100
+
+Notariatsgesetz
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+18.01.2006
+
+01.01.2008
+
+Erlass
+
+Erstfassung
+
+KB 21.01.2006
+
+10.12.2008
+
+01.01.2009
+
+§4
+
+eingefügt
+
+-
+
+10.12.2008
+
+01.01.2009
+
+§ 11
+
+eingefügt
+
+-
+
+10.12.2008
+
+01.01.2009
+
+§ 11 Abs. 3
+
+geändert
+
+-
+
+10.12.2008
+
+01.01.2009
+
+§ 11 Abs. 4
+
+geändert
+
+-
+
+10.12.2008
+
+01.01.2009
+
+§ 14
+
+Titel geändert
+
+-
+
+14.10.2009
+
+29.11.2009
+
+§ 59 Abs. 3
+
+eingefügt
+
+-
+
+14.10.2009
+
+29.11.2009
+
+§ 59 Abs. 4
+
+geändert
+
+-
+
+14.10.2009
+
+29.11.2009
+
+§ 59 Abs. 5
+
+eingefügt
+
+-
+
+03.06.2015
+
+01.07.2016
+
+§ 5 Abs. 1
+
+geändert
+
+KB 06.06.2015
+
+03.06.2015
+
+01.07.2016
+
+§ 5 Abs. 2
+
+geändert
+
+KB 06.06.2015
+
+03.06.2015
+
+01.07.2016
+
+§ 5 Abs. 3
+
+geändert
+
+KB 06.06.2015
+
+03.06.2015
+
+01.07.2016
+
+§ 5 Abs. 4
+
+eingefügt
+
+KB 06.06.2015
+
+03.06.2015
+
+01.07.2016
+
+§ 5 Abs. 5
+
+eingefügt
+
+KB 06.06.2015
+
+03.06.2015
+
+01.07.2016
+
+§ 5 Abs. 6
+
+eingefügt
+
+KB 06.06.2015
+
+03.06.2015
+
+01.07.2016
+
+§ 5a
+
+eingefügt
+
+KB 06.06.2015
+
+03.06.2015
+
+01.07.2016
+
+§ 7 Abs. 2
+
+geändert
+
+KB 06.06.2015
+
+03.06.2015
+
+01.07.2016
+
+§ 8 Abs. 1
+
+geändert
+
+KB 06.06.2015
+
+03.06.2015
+
+01.07.2016
+
+§ 8 Abs. 3
+
+geändert
+
+KB 06.06.2015
+
+03.06.2015
+
+01.07.2016
+
+§ 9 Abs. 1
+
+geändert
+
+KB 06.06.2015
+
+03.06.2015
+
+01.07.2016
+
+§ 14 Abs. 1
+
+geändert
+
+KB 06.06.2015
+
+03.06.2015
+
+01.07.2016
+
+§ 14 Abs. 2
+
+geändert
+
+KB 06.06.2015
+
+03.06.2015
+
+01.07.2016
+
+§ 14 Abs. 3
+
+geändert
+
+KB 06.06.2015
+
+03.06.2015
+
+01.07.2016
+
+§ 14 Abs. 4
+
+eingefügt
+
+KB 06.06.2015
+
+03.06.2015
+
+01.07.2016
+
+§ 14 Abs. 5
+
+eingefügt
+
+KB 06.06.2015
+
+03.06.2015
+
+01.07.2016
+
+§ 57 Abs. 3
+
+geändert
+
+KB 06.06.2015
+
+03.06.2015
+
+01.07.2016
+
+§ 57 Abs. 4
+
+geändert
+
+KB 06.06.2015
+
+13.02.2019
+
+01.07.2020
+
+Titel IXbis.
+
+eingefügt
+
+KB 16.02.2019
+
+13.02.2019
+
+01.07.2020
+
+§ 59a
+
+eingefügt
+
+KB 16.02.2019
+
 17
+
+292.100
+
+Notariatsgesetz
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+18.01.2006
+
+01.01.2008
+
+Erstfassung
+
+KB 21.01.2006
+
+§4
+
+10.12.2008
+
+01.01.2009
+
+eingefügt
+
+-
+
+§ 5 Abs. 1
+
+03.06.2015
+
+01.07.2016
+
+geändert
+
+KB 06.06.2015
+
+§ 5 Abs. 2
+
+03.06.2015
+
+01.07.2016
+
+geändert
+
+KB 06.06.2015
+
+§ 5 Abs. 3
+
+03.06.2015
+
+01.07.2016
+
+geändert
+
+KB 06.06.2015
+
+§ 5 Abs. 4
+
+03.06.2015
+
+01.07.2016
+
+eingefügt
+
+KB 06.06.2015
+
+§ 5 Abs. 5
+
+03.06.2015
+
+01.07.2016
+
+eingefügt
+
+KB 06.06.2015
+
+§ 5 Abs. 6
+
+03.06.2015
+
+01.07.2016
+
+eingefügt
+
+KB 06.06.2015
+
+§ 5a
+
+03.06.2015
+
+01.07.2016
+
+eingefügt
+
+KB 06.06.2015
+
+§ 7 Abs. 2
+
+03.06.2015
+
+01.07.2016
+
+geändert
+
+KB 06.06.2015
+
+§ 8 Abs. 1
+
+03.06.2015
+
+01.07.2016
+
+geändert
+
+KB 06.06.2015
+
+§ 8 Abs. 3
+
+03.06.2015
+
+01.07.2016
+
+geändert
+
+KB 06.06.2015
+
+§ 9 Abs. 1
+
+03.06.2015
+
+01.07.2016
+
+geändert
+
+KB 06.06.2015
+
+§ 11
+
+10.12.2008
+
+01.01.2009
+
+eingefügt
+
+-
+
+§ 11 Abs. 3
+
+10.12.2008
+
+01.01.2009
+
+geändert
+
+-
+
+§ 11 Abs. 4
+
+10.12.2008
+
+01.01.2009
+
+geändert
+
+-
+
+§ 14
+
+10.12.2008
+
+01.01.2009
+
+Titel geändert
+
+-
+
+§ 14 Abs. 1
+
+03.06.2015
+
+01.07.2016
+
+geändert
+
+KB 06.06.2015
+
+§ 14 Abs. 2
+
+03.06.2015
+
+01.07.2016
+
+geändert
+
+KB 06.06.2015
+
+§ 14 Abs. 3
+
+03.06.2015
+
+01.07.2016
+
+geändert
+
+KB 06.06.2015
+
+§ 14 Abs. 4
+
+03.06.2015
+
+01.07.2016
+
+eingefügt
+
+KB 06.06.2015
+
+§ 14 Abs. 5
+
+03.06.2015
+
+01.07.2016
+
+eingefügt
+
+KB 06.06.2015
+
+§ 57 Abs. 3
+
+03.06.2015
+
+01.07.2016
+
+geändert
+
+KB 06.06.2015
+
+§ 57 Abs. 4
+
+03.06.2015
+
+01.07.2016
+
+geändert
+
+KB 06.06.2015
+
+§ 59 Abs. 3
+
+14.10.2009
+
+29.11.2009
+
+eingefügt
+
+-
+
+§ 59 Abs. 4
+
+14.10.2009
+
+29.11.2009
+
+geändert
+
+-
+
+§ 59 Abs. 5
+
+14.10.2009
+
+29.11.2009
+
+eingefügt
+
+-
+
+Titel IXbis.
+
+13.02.2019
+
+01.07.2020
+
+eingefügt
+
+KB 16.02.2019
+
+§ 59a
+
+13.02.2019
+
+01.07.2020
+
+eingefügt
+
+KB 16.02.2019
+
+18
