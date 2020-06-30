@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "952.200"
 title: "Verordnung über den Strassenverkehr"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/952.200/versions/4313/show_as_json"
+version: "2020-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/952.200/versions/4965/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3829"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung über den Strassenverkehr
 
 (Strassenverkehrsverordnung, StVO)
 
-Vom 17. Mai 2011 (Stand 1. Januar 2018)
+Vom 17. Mai 2011 (Stand 1. Juli 2020)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
-in Vollziehung des Strassenverkehrsgesetzes (SVG) vom 19. Dezember 1958[^1] und gestützt auf § 2 des Kantonalen Übertretungsstrafgesetzes vom 15. Juni 1978[^2] sowie das Gesetz über die Verwaltungsgebühren vom 9. März 1972[^3],
+in Vollziehung des Strassenverkehrsgesetzes (SVG) vom 19. Dezember 1958[^1] und gestützt auf § 11 des Übertretungsstrafgesetzes (ÜStG) vom 13. Februar 2019[^2] sowie das Gesetz über die Verwaltungsgebühren vom 9. März 1972[^3], \*
 
 beschliesst:
 
@@ -53,7 +53,7 @@ beschliesst:
 
 ###### § 6 Allmendbewilligungen
 
-<sup>1</sup> Die Bewilligungen zur vorübergehenden Benützung der Allmend gemäss § 14 des Allmendgesetzes und § 56 des Kantonalen Übertretungsstrafgesetzes werden vom Bau- und Verkehrsdepartement erteilt, soweit nicht Vorschriften über die Märkte und Messen das Präsidialdepartement als zuständig bezeichnen. Die Organe des Bau- und Verkehrsdepartements haben, bevor sie Bewilligungen erteilen, welche eine Beeinträchtigung des Strassenverkehrs bewirken können, die Zustimmung der Abteilung Verkehr der Kantonspolizei einzuholen. Die Zustimmung kann für gewisse Fälle allgemein erteilt werden.
+<sup>1</sup> Die Bewilligungen zur Nutzung des öffentlichen Raumes gemäss § 10 des Gesetzes über die Nutzung des öffentlichen Raumes (NöRG) vom 16. Oktober 2013 werden vom Bau- und Verkehrsdepartement erteilt, soweit nicht Vorschriften über die Märkte und Messen das Präsidialdepartement als zuständig bezeichnen. Die Organe des Bau- und Verkehrsdepartements haben, bevor sie Bewilligungen erteilen, welche eine Beeinträchtigung des Strassenverkehrs bewirken können, die Zustimmung der Abteilung Verkehr der Kantonspolizei einzuholen. Die Zustimmung kann für gewisse Fälle allgemein erteilt werden. \*
 
 ###### § 7 Zuständigkeit für die Anordnung von Verkehrseinrichtungen
 
@@ -469,7 +469,7 @@ Bewilligungen, Bestätigungen und Bescheinigungen im Zusammenhang mit der Zulass
 
 ###### § 25 Strafbestimmungen
 
-<sup>1</sup> Zuwiderhandlungen gegen die Vorschriften dieser Verordnung werden nach den einschlägigen Bestimmungen des Schweizerischen Strafgesetzbuches (StGB) vom 21. Dezember 1937, des Strassenverkehrsgesetzes (SVG) vom 19. Dezember 1958 und des Kantonalen Übertretungsstrafgesetzes vom 15. Juni 1978 geahndet.
+<sup>1</sup> Widerhandlungen gegen die Vorschriften dieser Verordnung werden mit Busse bestraft. Vorbehalten bleiben die einschlägigen Bestimmungen des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937 und des Strassenverkehrsgesetzes (SVG) vom 19. Dezember 1958. \*
 
 ###### § 26 Schlussbestimmungen
 
@@ -548,13 +548,18 @@ KB 25.05.2011
 | 28.11.2017 | 01.01.2018 | § 21 Abs. 2, lit. 1. | geändert | KB 13.12.2017 |
 | 28.11.2017 | 01.01.2018 | § 21 Abs. 2, lit. 2. a) | geändert | KB 13.12.2017 |
 | 28.11.2017 | 01.01.2018 | § 21 Abs. 2, lit. 3. | geändert | KB 13.12.2017 |
+| 05.05.2020 | 01.07.2020 | Ingress | geändert | KB 09.05.2020 |
+| 05.05.2020 | 01.07.2020 | § 6 Abs. 1 | geändert | KB 09.05.2020 |
+| 05.05.2020 | 01.07.2020 | § 25 Abs. 1 | geändert | KB 09.05.2020 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 17.05.2011 | 26.05.2011 | Erstfassung | KB 25.05.2011 |
+| Ingress | 05.05.2020 | 01.07.2020 | geändert | KB 09.05.2020 |
 | § 1 Abs. 1 | 25.10.2016 | 30.10.2016 | geändert | KB 29.10.2016 |
+| § 6 Abs. 1 | 05.05.2020 | 01.07.2020 | geändert | KB 09.05.2020 |
 | § 7a | 25.10.2016 | 30.10.2016 | eingefügt | KB 29.10.2016 |
 | § 7b | 25.10.2016 | 30.10.2016 | eingefügt | KB 29.10.2016 |
 | § 12 | 25.10.2016 | 30.10.2016 | Titel geändert | KB 29.10.2016 |
@@ -615,9 +620,10 @@ KB 25.05.2011
 | § 24 Abs. 1, lit. 2. | 12.06.2012 | 01.08.2012 | aufgehoben | - |
 | § 24 Abs. 1, lit. 3. | 12.06.2012 | 01.08.2012 | aufgehoben | - |
 | § 24 Abs. 1, lit. 4. | 12.06.2012 | 01.08.2012 | aufgehoben | - |
+| § 25 Abs. 1 | 05.05.2020 | 01.07.2020 | geändert | KB 09.05.2020 |
 
-[^1]: SR 741.01.
-[^2]: SG 253.100.
-[^3]: SG 153.800.
+[^1]: SR 741.01
+[^2]: SG 253.100
+[^3]: SG 153.800
 [^4]: § 23 Bst. C Ziff. 4 lit. a: Redaktionell berichtigt.
 [^5]: Wirksam seit 26. 5. 2011.
