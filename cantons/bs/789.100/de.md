@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "789.100"
 title: "Gesetz über den Natur- und Landschaftsschutz"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/789.100/versions/4591/show_as_json"
+version: "2020-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/789.100/versions/4925/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3009"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz über den Natur- und Landschaftsschutz
 
-Vom 25. Januar 1995 (Stand 1. Januar 2019)
+Vom 25. Januar 1995 (Stand 1. Juli 2020)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -281,7 +281,7 @@ b) von Amtes wegen:
 
 ###### § 27 Übertretungen
 
-<sup>1</sup> Das kantonale Übertretungsstrafgesetz vom 15. Juni 1978 wird wie folgt geändert:[^2]
+<sup>1</sup> Wer den Vorschriften dieses Gesetzes und seiner Ausführungsbestimmungen oder gestützt darauf erlassenen Vorschriften und Anordnungen der zuständigen Behörden zuwiderhandelt, wird mit Busse bestraft. \*
 
 ## II. Schlussbestimmung
 
@@ -291,7 +291,7 @@ b) von Amtes wegen:
 
 ###### § 29 Inkrafttreten
 
-<sup>1</sup> Der Regierungsrat bestimmt den Zeitpunkt, auf den dieses Gesetz oder Teile davon wirksam werden.[^3]
+<sup>1</sup> Der Regierungsrat bestimmt den Zeitpunkt, auf den dieses Gesetz oder Teile davon wirksam werden.[^2]
 
 # III.
 
@@ -310,6 +310,7 @@ KB 28.01.1995
 | 25.01.1995 | 01.07.1995 | Erlass | Erstfassung | KB 28.01.1995 |
 | 14.11.2018 | 01.01.2019 | § 18 | Titel geändert | KB 24.11.2018 |
 | 14.11.2018 | 01.01.2019 | § 18 Abs. 1 | geändert | KB 24.11.2018 |
+| 13.02.2019 | 01.07.2020 | § 27 Abs. 1 | geändert | KB 16.02.2019 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -318,7 +319,7 @@ KB 28.01.1995
 | Erlass | 25.01.1995 | 01.07.1995 | Erstfassung | KB 28.01.1995 |
 | § 18 | 14.11.2018 | 01.01.2019 | Titel geändert | KB 24.11.2018 |
 | § 18 Abs. 1 | 14.11.2018 | 01.01.2019 | geändert | KB 24.11.2018 |
+| § 27 Abs. 1 | 13.02.2019 | 01.07.2020 | geändert | KB 16.02.2019 |
 
 [^1]: Diese Bundesverfassung ist aufgehoben. Massgebend ist jetzt die Bundesverfassung vom 18. April 1999 (SR 101).
-[^2]: § 27: Diese Änderung wird hier nicht abgedruckt.
-[^3]: Vom Regierungsrat am 25. 7. 1995 auf den 1. 7. 1995 wirksam erklärt.
+[^2]: Vom Regierungsrat am 25. 7. 1995 auf den 1. 7. 1995 wirksam erklärt.
