@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.1"
 title: "Gesetz über die öffentliche Sozialhilfe"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/102886/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/188854/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19876"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Gesetz
 über die öffentliche Sozialhilfe (Sozialhilfegesetz, SHG)
-vom 11.06.2001 (Stand 01.01.2017)
+vom 11.06.2001 (Stand 01.07.2020)
 
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
@@ -649,7 +649,7 @@ Aus- und Wegweisung und die Heimschaffung vorbehalten.
 Art. 27
 Gewährung der Hilfe
 1
-Die persönliche und die wirtschaftliche Hilfe werden auf der Basis einer indivi duellen Zielvereinbarung gewährt.
+Die persönliche und die wirtschaftliche Hilfe werden auf der Basis einer individuellen Zielvereinbarung gewährt.
 2
 
 Die Gewährung der Sozialhilfe ist mit Weisungen zu verbinden, soweit dadurch die Bedürftigkeit vermieden, behoben oder vermindert oder eigenverantwortliches Handeln gefördert wird.
@@ -1018,8 +1018,12 @@ Beiträge für die Sozialhilfe mehr ausrichtet,
 c
 vorläufig Aufgenommene, die sich seit mehr als sieben Jahren ordnungsgemäss in der Schweiz aufhalten.
 2
-Vorbehalten bleibt Artikel 3 des Einführungsgesetzes vom 20. Januar 2009
-zum Ausländer- und zum Asylgesetz (EG AuG und AsylG 1)). *
+Vorbehalten bleibt Artikel 2 des Gesetzes vom 3. Dezember 2019 über die
+Sozialhilfe im Asyl- und Flüchtlingsbereich (SAFG)1). *
+2a
+
+Der Regierungsrat kann für Personen nach Absatz 1 eine andere Zuständigkeit vorsehen, insbesondere für Fälle, in denen Personen nach Absatz 1 mit
+Personen zusammenleben, welche nach SAFG unterstützt werden. *
 3
 
 …*
@@ -1028,30 +1032,24 @@ zum Ausländer- und zum Asylgesetz (EG AuG und AsylG 1)). *
 
 …*
 
-Art. 46b * Kanton
-1
-Die Gesundheits- und Fürsorgedirektion ist zuständig für Flüchtlinge, anerkannte Staatenlose und Schutzbedürftige mit Aufenthaltsbewilligung, solange
-der Bund Beiträge an die Sozialhilfe für diese Personen ausrichtet.
-2
-
-Im Übrigen richtet sich die Zuständigkeit für die Gewährung von Sozialhilfe für
-Personen des Asylbereichs nach dem EG AuG und AsylG.
+Art. 46b *
 
 1)
 
-BSG 122.20
+BSG 861.1
+
+…
 
 860.1
 
 20
 
-3
-
-Vorbehalten bleibt die Zuständigkeit des Kantons gemäss besonderer Gesetzgebung.
 Art. 46c * Übertragung an Dritte
 1
 Die Gesundheits- und Fürsorgedirektion und die Gemeinden können die
-Gewährung der Sozialhilfe gemäss Artikel 46a und 46b in ihrem Zuständigkeitsbereich mit einem Leistungsvertrag an öffentliche oder private Trägerschaften übertragen. Diese können im Rahmen der übertragenen Zuständigkeiten Verfügungen erlassen.
+Gewährung der Sozialhilfe gemäss Artikel 46a in ihrem Zuständigkeitsbereich
+mit einem Leistungsvertrag an öffentliche oder private Trägerschaften übertragen. Diese können im Rahmen der übertragenen Zuständigkeiten Verfügungen
+erlassen. *
 2
 
 Die Bestimmungen von Artikel 62 bis 64 gelten sinngemäss.
@@ -1595,7 +1593,7 @@ zur Prävention, Beratung und Information, Früherkennung, Betreuung und Behandl
 Art. 70
 2. Fonds für Suchtprobleme
 1
-Unter der Bezeichnung «Fonds für Suchtprobleme» besteht eine Spezialfinanzierung im Sinne von Artikel 10 des Finanzhaushaltgesetzes vom 10. No vember 1987 (FHG)1).
+Unter der Bezeichnung «Fonds für Suchtprobleme» besteht eine Spezialfinanzierung im Sinne von Artikel 10 des Finanzhaushaltgesetzes vom 10. November 1987 (FHG)1).
 2
 
 Der Fonds wird geäufnet aus dem Anteil des Kantons am Reinertrag der Eidgenössischen Alkoholverwaltung, aus der Alkoholabgabe gemäss Artikel 41 Absatz 1 des Gastgewerbegesetzes vom 11. November 1993 (GGG) 2) und aus
@@ -1675,7 +1673,8 @@ Sie legt jährlich die maximal lastenausgleichsberechtigten Gesamtkosten für
 Beschäftigungsprogramme fest.
 4
 
-Sie kann Gemeinden, die darüber hinaus auf eigene Kosten ergänzende Angebote bereitstellen, Beiträge an die Kosten dieser Angebote gewähren.
+Sie kann Gemeinden, die darüber hinaus auf eigene Kosten ergänzende
+Angebote bereitstellen, Beiträge an die Kosten dieser Angebote gewähren.
 5
 
 Sie sorgt für die Koordination mit den Angeboten der Arbeitsmarktbehörden.
@@ -1959,10 +1958,6 @@ Art. 77n * Höhe der Beiträge
 Die Beiträge decken die Kosten, welche die Institutionen, welche die Aus- und
 Weiterbildung durchführen, dem Leistungserbringer oder der beim Leistungserbringer angestellten Person in Rechnung stellen.
 
-860.1
-
-38
-
 5 Lastenausgleich
 Art. 78
 Grundsatz
@@ -1975,10 +1970,18 @@ Aufwand des Kantons
 1
 Lastenausgleichsberechtigt sind folgende Aufwendungen des Kantons:
 a*
+b
+1)
 
 die Aufwendungen für die Finanzierung von institutionellen Leistungsangeboten, mit Ausnahme der Aufwendungen gemäss Artikel 67 für Pflegeund Betreuungsleistungen,
-b
 die Aufwendungen für weitere Massnahmen,
+
+BSG 631.1
+
+860.1
+
+38
+
 c
 die Aufwendungen gemäss besonderer Gesetzgebung,
 d * die anrechenbaren Aufwendungen für die Sozialinspektionen.
@@ -1993,50 +1996,43 @@ Lastenausgleichsberechtigt sind folgende Aufwendungen der Gemeinden:
 a
 b
 
-c
-d
-
-e
-f
-
-1)
-
 die Leistungen der wirtschaftlichen Hilfe für bedürftige Personen,
 die anrechenbaren Besoldungs- und Weiterbildungsaufwendungen für das
 Fach- und Administrativpersonal der Sozialdienste im Bereich der individuellen Sozialhilfe und der Aufgaben gemäss der besonderen Gesetzgebung,
+c
 die Besoldungsaufwendungen für die Praktikantinnen und Praktikanten in
 den Sozialdiensten,
+d
 80 Prozent der anrechenbaren Beiträge an die Leistungserbringer im Bereich der institutionellen Sozialhilfe, soweit sie im Rahmen der gesetzlichen Vorschriften und der Ermächtigung der zuständigen Stelle der Gesundheits- und Fürsorgedirektion gewährt worden sind,
+d1 * mindestens 80 Prozent der anrechenbaren Aufwendungen für Leistungsangebote gemäss Artikel 71a Absatz 1 Buchstabe a,
+e
 die anrechenbaren Aufwendungen für Leistungsangebote gemäss Artikel
 71a Absatz 1 Buchstabe d,
+f
 die Aufwendungen gemäss besonderer Gesetzgebung,
-
-BSG 631.1
-
-39
-
-860.1
-
 g
-
 die anrechenbaren Aufwendungen für Sozialinspektionen und andere Beweiserhebungen,
-die Kosten für die Sicherstellung von Rückerstattungsansprüchen.
-
 h
-
+die Kosten für die Sicherstellung von Rückerstattungsansprüchen.
 Art. 80a * 2. Nähere Vorschriften
 1
 Der Regierungsrat erlässt nähere Vorschriften über die Lastenausgleichsberechtigung des Aufwands der Gemeinden. Er regelt insbesondere
 a
 b
+c
 
 die vom Aufwand in Abzug zu bringenden Einnahmen,
 die anrechenbaren Besoldungs- und Weiterbildungsaufwendungen für das
 Fach- und Administrativpersonal,
-c
 die anrechenbaren Kosten der Sozialinspektorate und Sozialinspektionen
 sowie von anderen Beweiserhebungen.
+
+39
+
+860.1
+
 2
+
 Er kann für den Einbezug der Besoldungs- und Weiterbildungsaufwendungen
 in den Lastenausgleich Pauschalen festlegen oder leistungsorientierte Abgeltungsformen vorsehen.
 Art. 80b * Ersatzabgabe
@@ -2061,11 +2057,6 @@ fällige Zahlungen zurückbehalten, bis die ergänzten oder korrigierten Daten g
 Wenn der Sozialdienst die verbindlichen Bemessungsgrundlagen der
 wirtschaftlichen Hilfe systematisch missachtet, kann die zuständige Stelle der
 Gesundheits- und Fürsorgedirektion den Aufwand der Gemeinde im betroffenen Zeitraum vom Lastenausgleich ausschliessen.
-
-860.1
-
-40
-
 3
 
 Die Regierungsstatthalterin oder der Regierungsstatthalter ergreift die erforderlichen aufsichtsrechtlichen Massnahmen.
@@ -2078,6 +2069,11 @@ Die zuständige Stelle der Gesundheits- und Fürsorgedirektion beurteilt jährli
 2
 
 Die Überprüfung der Wirkungen und Leistungen erfolgt insbesondere aufgrund der Kosteneffizienz der Sozialdienste bei der Ausrichtung der wirtschaftlichen Hilfe.
+
+860.1
+
+40
+
 3
 
 Der Kanton richtet denjenigen Gemeinden, deren Sozialdienst im Durchschnitt während dreier Jahre Sozialhilfeaufwendungen pro Einwohner von
@@ -2109,11 +2105,6 @@ Der Malus beträgt zehn Prozent des Betrags, um den die tatsächlichen Aufwendun
 3
 
 Der Bonus oder Malus wird allen dem Sozialdienst angeschlossenen Gemeinden gutgeschrieben oder belastet.
-
-41
-
-860.1
-
 4
 
 Die Gesundheits- und Fürsorgedirektion eröffnet den Entscheid über die Ausrichtung eines Bonus oder Auferlegung eines Malus den Trägerschaften der
@@ -2122,6 +2113,11 @@ Art. 80g * Datenlieferung der Gemeinden
 1
 Die Gemeinden sind verpflichtet, der zuständigen Stelle der Gesundheits- und
 Fürsorgedirektion regelmässig die erforderlichen Daten zur Verfügung zu stellen, damit die dem Lastenausgleich zugeführten Aufwendungen der Gemeinden überprüft werden können.
+
+41
+
+860.1
+
 2
 
 Im Bereich der individuellen Sozialhilfe liefern die Gemeinden die erforderlichen Daten, die eine auf das einzelne Sozialhilfedossier bezogene Auswertung
@@ -2159,15 +2155,6 @@ Aufteilung
 1
 Die zuständige Stelle der Gesundheits- und Fürsorgedirektion ermittelt alljährlich den Gesamtbetrag des lastenausgleichsberechtigten Aufwandes des
 Kantons und der Gemeinden.
-
-1)
-
-BSG 152.04
-
-860.1
-
-42
-
 2
 
 Der Gesamtbetrag des lastenausgleichsberechtigten Aufwandes wird nach
@@ -2181,7 +2168,15 @@ Gemeinden zu tragenden Lastenanteile nach den Bestimmungen des FILAG.
 2
 
 Die Gesundheits- und Fürsorgedirektion ermittelt im Sinne von Artikel 80d bis
-80f die Gemeinden, denen ein Bonus zusteht oder ein Malus in Rechnung ge stellt wird und verrechnet den Betrag mit dem Lastenanteil gemäss Absatz 3. *
+80f die Gemeinden, denen ein Bonus zusteht oder ein Malus in Rechnung gestellt wird und verrechnet den Betrag mit dem Lastenanteil gemäss Absatz 3. *
+1)
+
+BSG 152.04
+
+860.1
+
+42
+
 3
 
 Der Saldo aus den Bonus- und Maluszahlungen wird in die Lastenausgleichsabrechnung des Folgejahrs mit einbezogen. *
@@ -2207,17 +2202,6 @@ Der Regierungsrat erlässt die für den Vollzug erforderlichen Ausführungsbesti
 2
 
 Er kann seine Regelungsbefugnisse ganz oder teilweise der Gesundheitsund Fürsorgedirektion übertragen.
-
-1)
-2)
-
-Die Absätze 4 und 5 entsprechen den bisherigen Absätzen 2 und 3
-Die Absätze 4 und 5 entsprechen den bisherigen Absätzen 2 und 3
-
-43
-
-860.1
-
 Art. 85
 Strafbestimmung
 1
@@ -2234,6 +2218,16 @@ Die Rückerstattung von wirtschaftlicher Hilfe, die vor dem Inkrafttreten dieses
 Gesetzes bezogen worden ist, richtet sich nach den Bestimmungen des neuen
 Rechts. Bisheriges Recht bleibt hingegen insoweit massgebend, als es für die
 rückerstattungspflichtige Person günstiger ist.
+1)
+2)
+
+Die Absätze 4 und 5 entsprechen den bisherigen Absätzen 2 und 3
+Die Absätze 4 und 5 entsprechen den bisherigen Absätzen 2 und 3
+
+43
+
+860.1
+
 3
 
 Die Aufwendungen des Kantons und der Gemeinden des Jahres 2001 werden beim Lastenausgleich im Jahre 2002 nach den Bestimmungen dieses Gesetzes abgerechnet. Die Korrekturen des Jahres 2000 werden nach bisherigem
@@ -2246,8 +2240,8 @@ die kantonalisierten Bereiche.
 Art. 87
 Einführungsfristen
 1
-Die Gemeinden haben bis spätestens 31. Dezember 2004 einen eigenen Sozialdienst zu führen, mit andern Gemeinden einen gemeinsamen Sozialdienst
-zu betreiben oder sich dem Sozialdienst einer andern Gemeinde anzuschliessen.
+Die Gemeinden haben bis spätestens 31. Dezember 2004 einen eigenen
+Sozialdienst zu führen, mit andern Gemeinden einen gemeinsamen Sozialdienst zu betreiben oder sich dem Sozialdienst einer andern Gemeinde anzuschliessen.
 2
 
 Die Sozialdienste, die den Anforderungen dieses Gesetzes nicht genügen,
@@ -2258,11 +2252,6 @@ Der Regierungsrat bestimmt in einer Verordnung, bis zu welchem Zeitpunkt
 die Gemeinden im Bereich individuelle Sozialhilfe ein Controllingsystem nach
 den von der Gesundheits- und Fürsorgedirektion zu erlassenden Vorschriften
 einzuführen haben.
-
-860.1
-
-44
-
 4
 
 Der Regierungsrat bestimmt in einer Verordnung, bis zu welchem Zeitpunkt
@@ -2275,16 +2264,28 @@ Folgende Erlasse werden geändert:
 1.
 2.
 3.
-4.
-5.
+
+1)
+2)
+3)
 
 Gesetz vom 28. Mai 1911 betreffend die Einführung des schweizerischen
 Zivilgesetzbuches (EG ZGB)1)
 Gesetz vom 6. Februar 1980 über Inkassohilfe und Bevorschussung von
 Unterhaltsbeiträgen für Kinder2)
-Gesetz vom 22. November 1989 über die fürsorgerische Freiheitsentziehung und andere Massnahmen der persönlichen Fürsorge (FFEG)3)
+Gesetz vom 22. November 1989 über die fürsorgerische Freiheitsentziehung und andere Massnahmen der persönlichen Fürsorge (FFEG) 3)
+BSG 211.1
+BSG 213.22
+Aufgehoben durch G vom 1. 2. 2012 über den Kindes- und Erwachsenenschutz , BSG 213.316
+
+860.1
+4.
+5.
+
+44
+
 Jugendrechtspflegegesetz vom 21. Januar 1993 (JRPG)4)
-Polizeigesetz vom 8. Juni 1997 (PolG)5)
+Polizeigesetz vom 8. Juni 1997 (PolG)2)
 
 Art. 89
 Aufhebung von Erlassen
@@ -2304,7 +2305,8 @@ der Gemeinden für Fürsorgeheime,
 Verordnung vom 29. Juni 1962 über die Aufwendungen des Staates und
 der Gemeinden für besondere Wohlfahrts- und Fürsorgeeinrichtungen,
 Verordnung vom 13. März 1974 über die Bekämpfung des Alkoholismus,
-Verordnung vom 29. Juli 1966 über die Förderung der Ausbildung von Sozialarbeitern,
+Verordnung vom 29. Juli 1966 über die Förderung der Ausbildung von
+Sozialarbeitern,
 Dekret vom 7. November 1972 über die Verteilung der Aufwendungen für
 das Fürsorgewesen,
 Dekret vom 19. Februar 1962 über die Burgergutsbeiträge.
@@ -2313,24 +2315,6 @@ Art. 90
 Inkrafttreten
 1
 Dieses Gesetz tritt am 1. Januar 2002 in Kraft.
-
-1)
-2)
-3)
-4)
-
-5)
-
-BSG 211.1
-BSG 213.22
-Aufgehoben durch G vom 1. 2. 2012 über den Kindes- und Erwachsenenschutz , BSG 213.316
-Aufgehoben durch EG vom 11. 6. 2009 zur Zivilprozessordnung, zur Strafprozessordnung und
-zur Jugendstrafprozessordnung; BSG 271.1
-BSG 551.1
-
-45
-
-860.1
 
 T1 Übergangsbestimmungen der Änderung vom 01.02.2011 *
 Art. T1-1 *
@@ -2345,13 +2329,21 @@ einbezogen.
 
 Bern, 11. Juni 2001
 
+4)
+
+2)
+
 Im Namen des Grossen Rates
 Die Präsidentin: Egger-Jenzer
 Der Vizestaatsschreiber: Krähenbühl
 
-860.1
+Aufgehoben durch EG vom 11. 6. 2009 zur Zivilprozessordnung, zur Strafprozessordnung und
+zur Jugendstrafprozessordnung; BSG 271.1
+BSG 551.1
 
-46
+45
+
+860.1
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -2574,7 +2566,7 @@ BAG-Fundstelle
 11-104
 11-104
 
-47
+860.1
 Beschluss
 24.01.2011
 24.01.2011
@@ -2622,7 +2614,7 @@ Beschluss
 01.02.2011
 01.02.2011
 
-860.1
+46
 Inkrafttreten
 01.01.2012
 01.01.2012
@@ -2811,7 +2803,7 @@ BAG-Fundstelle
 11-105
 11-105
 
-860.1
+47
 Beschluss
 01.02.2011
 01.02.2011
@@ -2859,7 +2851,7 @@ Beschluss
 13.06.2013
 13.06.2013
 
-48
+860.1
 Inkrafttreten
 01.01.2012
 01.01.2012
@@ -3048,7 +3040,7 @@ BAG-Fundstelle
 13-89
 13-89
 
-49
+860.1
 Beschluss
 13.06.2013
 13.06.2013
@@ -3061,8 +3053,13 @@ Beschluss
 09.09.2015
 09.09.2015
 19.11.2015
+03.12.2019
+03.12.2019
+03.12.2019
+03.12.2019
+03.12.2019
 
-860.1
+48
 Inkrafttreten
 01.01.2014
 01.01.2014
@@ -3075,6 +3072,11 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
 
 Element
 Titel 4a.3
@@ -3088,6 +3090,11 @@ Art. 63 Abs. 2
 Art. 63 Abs. 3
 Art. 63 Abs. 4
 Art. 19b Abs. 3
+Art. 46a Abs. 2
+Art. 46a Abs. 2a
+Art. 46b
+Art. 46c Abs. 1
+Art. 80 Abs. 1, d1
 
 Änderung
 eingefügt
@@ -3101,6 +3108,11 @@ geändert
 aufgehoben
 aufgehoben
 geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+eingefügt
 
 BAG-Fundstelle
 13-89
@@ -3114,10 +3126,15 @@ BAG-Fundstelle
 16-079
 16-079
 16-068
+20-053
+20-053
+20-053
+20-053
+20-053
+
+49
 
 860.1
-
-50
 
 Änderungstabelle - nach Artikel
 Element
@@ -3162,7 +3179,7 @@ Art. 46 Abs. 4
 Art. 46a
 Art. 46a Abs. 1, a
 Art. 46a Abs. 2
-Art. 46a Abs. 3
+Art. 46a Abs. 2
 
 Beschluss
 11.06.2001
@@ -3206,7 +3223,7 @@ Beschluss
 20.01.2009
 24.01.2011
 24.01.2011
-24.01.2011
+03.12.2019
 
 Inkrafttreten
 01.01.2002
@@ -3250,7 +3267,7 @@ Inkrafttreten
 01.01.2010
 01.01.2012
 01.01.2012
-01.01.2012
+01.07.2020
 
 Änderung
 Erstfassung
@@ -3294,7 +3311,7 @@ aufgehoben
 eingefügt
 geändert
 geändert
-aufgehoben
+geändert
 
 BAG-Fundstelle
 01-84
@@ -3338,13 +3355,17 @@ BAG-Fundstelle
 09-78
 11-104
 11-104
-11-104
+20-053
 
-51
+860.1
 Element
+Art. 46a Abs. 2a
+Art. 46a Abs. 3
 Art. 46a Abs. 4
 Art. 46b
+Art. 46b
 Art. 46c
+Art. 46c Abs. 1
 Art. 50 Abs. 2
 Art. 50 Abs. 3
 Art. 50 Abs. 4
@@ -3383,16 +3404,16 @@ Art. 66
 Art. 66 Abs. 2
 Art. 66a
 Art. 66b
-Art. 66c
-Art. 66d
-Art. 66e
-Art. 66f
 
-860.1
+50
 Beschluss
+03.12.2019
 24.01.2011
 24.01.2011
 24.01.2011
+03.12.2019
+24.01.2011
+03.12.2019
 01.02.2012
 01.02.2011
 01.02.2011
@@ -3431,15 +3452,15 @@ Beschluss
 24.01.2011
 24.01.2011
 24.01.2011
-24.01.2011
-24.01.2011
-24.01.2011
-24.01.2011
 
 Inkrafttreten
+01.07.2020
 01.01.2012
 01.01.2012
 01.01.2012
+01.07.2020
+01.01.2012
+01.07.2020
 01.01.2013
 01.01.2012
 01.01.2012
@@ -3478,15 +3499,15 @@ Inkrafttreten
 01.08.2013
 01.01.2012
 01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
 
 Änderung
+eingefügt
+aufgehoben
 aufgehoben
 eingefügt
+aufgehoben
 eingefügt
+geändert
 geändert
 eingefügt
 eingefügt
@@ -3523,17 +3544,17 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 eingefügt
 eingefügt
 
 BAG-Fundstelle
+20-053
 11-104
 11-104
 11-104
+20-053
+11-104
+20-053
 12-47
 11-105
 11-105
@@ -3572,13 +3593,13 @@ BAG-Fundstelle
 11-104
 11-104
 11-104
-11-104
-11-104
-11-104
-11-104
 
-860.1
+51
 Element
+Art. 66c
+Art. 66d
+Art. 66e
+Art. 66f
 Art. 66g
 Art. 67
 Art. 67 Abs. 3
@@ -3620,13 +3641,13 @@ Art. 77l
 Art. 77m
 Art. 77n
 Art. 79 Abs. 1, a
-Art. 79 Abs. 1, d
-Art. 80
-Art. 80a
-Art. 80b
 
-52
+860.1
 Beschluss
+24.01.2011
+24.01.2011
+24.01.2011
+24.01.2011
 24.01.2011
 01.02.2011
 01.02.2011
@@ -3668,12 +3689,12 @@ Beschluss
 13.06.2013
 13.06.2013
 01.02.2011
-01.02.2011
-01.02.2011
-01.02.2011
-01.02.2011
 
 Inkrafttreten
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
 01.01.2012
 01.01.2012
 01.01.2012
@@ -3715,12 +3736,12 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
 
 Änderung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 geändert
 aufgehoben
@@ -3762,12 +3783,12 @@ eingefügt
 eingefügt
 eingefügt
 geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
 
 BAG-Fundstelle
+11-104
+11-104
+11-104
+11-104
 11-104
 11-105
 11-105
@@ -3809,13 +3830,14 @@ BAG-Fundstelle
 13-89
 13-89
 11-105
-11-105
-11-105
-11-105
-11-105
 
-53
+860.1
 Element
+Art. 79 Abs. 1, d
+Art. 80
+Art. 80 Abs. 1, d1
+Art. 80a
+Art. 80b
 Art. 80c
 Art. 80d
 Art. 80e
@@ -3828,8 +3850,13 @@ Art. 85 Abs. 1
 Titel T1
 Art. T1-1
 
-860.1
+52
 Beschluss
+01.02.2011
+01.02.2011
+03.12.2019
+01.02.2011
+01.02.2011
 01.02.2011
 01.02.2011
 01.02.2011
@@ -3845,6 +3872,11 @@ Beschluss
 Inkrafttreten
 01.01.2012
 01.01.2012
+01.07.2020
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
 01.01.2012
 01.01.2012
 01.01.2012
@@ -3856,6 +3888,11 @@ Inkrafttreten
 01.01.2012
 
 Änderung
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -3869,6 +3906,11 @@ eingefügt
 eingefügt
 
 BAG-Fundstelle
+11-105
+11-105
+20-053
+11-105
+11-105
 11-105
 11-105
 11-105
