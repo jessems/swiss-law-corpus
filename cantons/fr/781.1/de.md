@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "781.1"
 title: "Gesetz zur Ausführung der Bundesgesetzgebung über den Strassenverkehr"
 lang: "de"
-version: "2014-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/781.1/versions/6408/show_as_json"
+version: "2020-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/781.1/versions/6448/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5400"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz zur Ausführung der Bundesgesetzgebung über den Strassenverkehr
 
 (AGSVG)
 
-vom 12.11.1981 (Fassung in Kraft getreten am 01.01.2014)
+vom 12.11.1981 (Fassung in Kraft getreten am 01.07.2020)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -157,7 +157,7 @@ beschliesst:
 
 ###### Art. 18 Kompetenz des Oberamtmannes
 
-<sup>1</sup> Die in den Artikeln 90 Abs. 1, 91 Abs. 3, 92 Abs. 1, 93 Abs. 2, 96 Abs. 1, 98 und 99 SVG vorgesehenen Zuwiderhandlungen sowie die Zuwiderhandlungen gegen die Verordnungen des Bundesrates werden vom Oberamtmann geahndet.
+<sup>1</sup> Die in den Artikeln 90 Abs. 1, 91 Abs. 1 Bst. c, 92 Abs. 1, 93 Abs. 2, 96 Abs. 1, 98 und 99 SVG vorgesehenen Zuwiderhandlungen sowie die Zuwiderhandlungen gegen die Verordnungen des Bundesrates werden vom Oberamtmann geahndet.
 
 <sup>2</sup> Bestehen Zweifel über die Schwere der Verletzung einer Verkehrsregel (Art. 90 SVG), übermittelt der Oberamtmann die Akten der Staatsanwaltschaft, die die Zuständigkeit festlegt.
 
@@ -280,6 +280,7 @@ BL/AGS 1981 f 279 / d 279
 | 31.05.2010 | Art. 22 | geändert | 01.01.2011 | 2010_066 |
 | 31.05.2010 | Art. 23 | geändert | 01.01.2011 | 2010_066 |
 | 11.09.2013 | Art. 18 | geändert | 01.01.2014 | 2013_070 |
+| 16.10.2019 | Art. 18 Abs. 1 | geändert | 01.07.2020 | 2019_082 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -327,6 +328,7 @@ BL/AGS 1981 f 279 / d 279
 | Art. 18 | geändert | 14.11.2002 | 01.01.2005 | 2002_120 |
 | Art. 18 | geändert | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Art. 18 | geändert | 11.09.2013 | 01.01.2014 | 2013_070 |
+| Art. 18 Abs. 1 | geändert | 16.10.2019 | 01.07.2020 | 2019_082 |
 | Art. 19 | geändert | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Art. 21 | geändert | 18.09.1997 | 01.12.1998 | BL/AGS 1997 f 376 / d 383 |
 | Art. 21 | geändert | 17.02.1998 | 01.01.1999 | BL/AGS 1998 f 103 / d 105 |
