@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "173.63.1"
 title: "RÈGLEMENT d'application de la loi du 24 juin 1996 d'application dans le Canton de Vaud de la loi fédérale du 24 mars 1995 sur l'égalité entre femmes et hommes"
 lang: "fr"
-version: "2018-07-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/d59a3b18-c91f-48bb-99e0-8950d5b9b7dc/html"
+version: "2020-07-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/173.63.1?id=e44afd9e-8af5-4db1-b81b-155b8b60094d"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19273"
 format: "portal-html"
 ---
@@ -19,15 +19,15 @@ du 20 juin 2018
 
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
-vu l'article 8, alinéas 2 et 3 de la Constitution fédérale du 18 avril 1999
+vu l'article 8, alinéas 2 et 3 de la Constitution fédérale du 18 avril 1999[^1]
 
-vu l'article 10, alinéas 2 à 4 de la Constitution vaudoise du 14 avril 2003
+vu l'article 10, alinéas 2 à 4 de la Constitution vaudoise du 14 avril 2003[^2]
 
-vu l'article 3 de la loi fédérale du 24 mars 1995 sur l'égalité entre femmes et hommes[^1]
+vu l'article 3 de la loi fédérale du 24 mars 1995 sur l'égalité entre femmes et hommes[^3]
 
-vu la loi du 24 juin 1996 d'application dans le Canton de Vaud de la loi fédérale du 24 mars 1995 sur l'égalité entre femmes et hommes[^2]
+vu la loi du 24 juin 1996 d'application dans le Canton de Vaud de la loi fédérale du 24 mars 1995 sur l'égalité entre femmes et hommes[^4]
 
-vu l'article 5, alinéas 3 et 4 de la loi du 12 novembre 2001 sur le personnel de l'Etat de Vaud[^3]
+vu l'article 5, alinéas 3 et 4 de la loi du 12 novembre 2001 sur le personnel de l'Etat de Vaud[^5]
 
 vu le préavis du Département du territoire et de l'environnement
 
@@ -101,6 +101,50 @@ arrête
 
 <sup>1</sup> Les membres et autres personnes assistant aux séances de la CoMPS sont soumis au secret de fonction.
 
+# Chapitre IIbis Analyse de l'égalité des salaires[^6]
+
+## Section I Analyse de l'égalité des salaires au sein de l'Etat de Vaud[^7]
+
+###### Art. 8a Méthode d'analyse[^8]
+
+<sup>1</sup> L'analyse de l'égalité des salaires au sein du personnel de l'Etat de Vaud est effectuée sous la responsabilité du service en charge du personnel.
+
+<sup>2</sup> L'analyse de l'égalité des salaires est effectuée avec l'outil d'analyse standard mis à disposition gratuitement par la Confédération.
+
+<sup>3</sup> Des analyses complémentaires sur les données peuvent être effectuées à la demande du Conseil d'Etat ou sur proposition du service en charge du personnel tout en garantissant la sécurité et la protection des données personnelles des travailleurs.
+
+## Section II Vérification formelle de l'analyse de l'égalité des salaires[^9]
+
+###### Art. 8b Vérification formelle de l'analyse de l'égalité des salaires du personnel de l'État de Vaud[^10]
+
+<sup>1</sup> La vérification de l'analyse de l'égalité des salaires du personnel de l'État de Vaud est sous la responsabilité du service en charge du personnel.
+
+<sup>2</sup> Le service en charge du personnel charge une entreprise de révision agréée de la vérification au sens de l'article 13d, alinéa 1 LEg.
+
+<sup>3</sup> L'entreprise qui dirige la révision vérifie que l'analyse de l'égalité des salaires, au sens de l'article 7 alinéa 2 de l'Ordonnance sur la vérification de l'analyse de l'égalité des salaires, a été effectuée correctement au plan formel et établit un rapport à l'intention de la direction du service en charge du personnel dans un délai d'un an après que l'analyse a été effectuée.
+
+<sup>4</sup> Le Conseil d'Etat publie :
+
+- a. les résultats détaillés de l'analyse de l'égalité des salaires ;
+- b. la vérification de l'analyse de l'égalité des salaires.
+
+<sup>5</sup> Les résultats détaillés de l'analyse et la vérification sont publiés à l'interne et à l'externe par les canaux appropriés. Le Conseil d'Etat en définit le mode de diffusion.
+
+###### Art. 8c Vérification formelle de l'analyse du personnel des établissements cantonaux de droit public[^11]
+
+<sup>1</sup> Les établissements de droit public qui occupent un effectif d'au moins 100 travailleurs font vérifier leur analyse de l'égalité des salaires par un organe indépendant. Ils peuvent faire appel, au choix:
+
+- a. à une entreprise de révision agréée au sens de la loi du 16 décembre 2005 sur la surveillance de la révision;
+- b. à une organisation au sens de l'article 7 LEg ou à une représentation des travailleurs au sens de la loi du 17 décembre 1993 sur la participation.
+
+<sup>2</sup> Lorsque la vérification a été confiée à une entreprise de révision agréée, les personnes qui dirigent la révision vérifient que l'analyse de l'égalité des salaires, au sens de l'article 7 alinéa 2 de l'Ordonnance sur la vérification de l'analyse de l'égalité des salaires, a été effectuée correctement au plan formel et établissent un rapport à l'intention de la direction dans un délai d'un an après que l'analyse a été effectuée.
+
+<sup>3</sup> Lorsque la vérification a été confiée à une organisation au sens de l'article 7 LEg ou à une représentation des travailleurs, l'employeur conclut avec l'organisation au sens de l'article 7 LEg ou la représentation des travailleurs une convention sur la marche à suivre pour la vérification et la remise du rapport à la direction de l'entreprise.
+
+<sup>4</sup> Les employeurs publient les résultats détaillés de l'analyse de l'égalité des salaires et de sa vérification.
+
+<sup>5</sup> Les résultats détaillés de l'analyse et de la vérification sont publiés à l'interne et à l'externe par les canaux appropriés. Les employeurs en définissent le mode de diffusion.
+
 # Chapitre III Dispositions finales
 
 ###### Art. 9 Abrogation
@@ -111,8 +155,14 @@ arrête
 
 <sup>1</sup> Le Département du territoire et de l'environnement est chargé de l'exécution du présent règlement qui entre en vigueur le 1er juillet 2018.
 
-[^1]: Loi fédérale du 24.03.1995 sur l’égalité entre femmes et hommes (RS 151.1)
-[^2]: Loi du 24.06.1996 d'application dans le Canton de Vaud de la loi fédérale du 24.03.1995 sur l'égalité entre femmes et hommes (BLV 173.63)
-[^3]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
-[^4]: Constitution fédérale de la Confédération suisse du 18.04.1999, RS 101
-[^5]: Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
+[^1]: Constitution fédérale de la Confédération suisse du 18.04.1999, RS 101
+[^2]: Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
+[^3]: Loi fédérale du 24.03.1995 sur l’égalité entre femmes et hommes (RS 151.1)
+[^4]: Loi du 24.06.1996 d'application dans le Canton de Vaud de la loi fédérale du 24.03.1995 sur l'égalité entre femmes et hommes (BLV 173.63)
+[^5]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
+[^6]: Historique: Modif. 1 du 24.06.2020 (Introduction ; entrée en vigueur au 01.07.2020)
+[^7]: Historique: Modif. 1 du 24.06.2020 (Introduction ; entrée en vigueur au 01.07.2020)
+[^8]: Historique: Modif. 1 du 24.06.2020 (Introduction Art. 8a; entrée en vigueur au 01.07.2020)
+[^9]: Historique: Modif. 1 du 24.06.2020 (Introduction ; entrée en vigueur au 01.07.2020)
+[^10]: Historique: Modif. 1 du 24.06.2020 (Introduction tArt; entrée en vigueur au 01.07.2020; Introduction Al. 1-5; entrée en vigueur au 01.07.2020; Introduction Art. 8b; entrée en vigueur au 01.07.2020)
+[^11]: Historique: Modif. 1 du 24.06.2020 (Introduction Art. 8c; entrée en vigueur au 01.07.2020)
