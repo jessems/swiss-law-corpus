@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "732.1"
 title: "Gesetz über den öffentlichen Verkehr"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/80601/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/188932/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16312"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 732.1
 Gesetz über den öffentlichen Verkehr
 (ÖV-Gesetz)
-Vom 27. September 1992 (Stand 1. Januar 2009)
+Vom 27. September 1992 (Stand 1. Juli 2020)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 71 und 120 der Kantonsverfassung vom 8. Juni 1986
@@ -37,14 +37,17 @@ den öffentlichen und privaten Verkehr zu koordinieren.
 § 2
 Geltungsbereich
 1
-Das Gesetz gilt für alle Unternehmen, die im Interesse des Kantons im öffentlichen Verkehr, inklusive Verkehr von Volksschulen und Kindergärten,
-tätig sind.*
+Das Gesetz gilt für alle Unternehmen, die im Interesse des Kantons im
+öffentlichen Verkehr, inklusive Transporte im Sinne von § 9 Absatz 3, tätig
+sind.*
 § 3
 Zusammenarbeit der Unternehmen
-1
 Der Kanton fördert die technische, betriebliche und tarifarische Zusammenarbeit zwischen den Unternehmen des öffentlichen Verkehrs.
 2
-Der Kanton knüpft seine Leistungen an Bedingungen der Zusammenarbeit, insbesondere des Beitritts zu Tarifverbunden und gegebenenfalls Verkehrsverbunden. Vorbehalten bleiben bundesrechtlich vorgesehene finanzielle Regelungen.
+Der Kanton knüpft seine Leistungen an Bedingungen der Zusammenarbeit, insbesondere des Beitritts zu Tarifverbunden und gegebenenfalls
+Verkehrsverbunden. Vorbehalten bleiben bundesrechtlich vorgesehene
+finanzielle Regelungen.
+1
 
 2. Massnahmen
 § 4
@@ -65,15 +68,15 @@ c)
 Darlehen;
 d)
 Finanzhilfen.
+
 2
 
 § 5
 Vereinbarung von Leistungen
-1
-Der Kanton legt, gegebenenfalls zusammen mit dem Bund und den Nachbarkantonen, nach Anhörung der betroffenen Einwohnergemeinden, das
-Grundangebot im öffentlichen Verkehr fest. Zu diesem Zweck schliesst der
-Kanton mit den Unternehmen des öffentlichen Verkehrs Vereinbarungen
-ab.*
+Der Kanton legt, gegebenenfalls zusammen mit dem Bund und den
+Nachbarkantonen, nach Anhörung der betroffenen Einwohnergemeinden,
+das Grundangebot im öffentlichen Verkehr fest. Zu diesem Zweck schliesst
+der Kanton mit den Unternehmen des öffentlichen Verkehrs Vereinbarungen ab.*
 2
 In der Vereinbarung werden das Liniennetz, die Bedienungshäufigkeit
 der Haltestellen, die Tariferleichterungen und die Entschädigungen sowie
@@ -84,6 +87,8 @@ der Nachfrage bei neuen oder verlängerten Linien oder zur Erprobung
 neuartiger Verkehrsformen.*
 4
 Einwohnergemeinden und weitere Interessierte können mit den Unternehmen Leistungen auf eigene Rechnung vereinbaren.
+1
+
 § 6
 Entschädigung von Leistungen
 1
@@ -92,14 +97,12 @@ trotz effizienter Betriebsführung entsteht.
 2
 Vereinbarte Tariferleichterungen werden den Unternehmen entschädigt.
 3
-Die Unternehmen haben mögliche gewinnbringende Nebengeschäfte, die
-mit ihrem Leistungsangebot im öffentlichen Verkehr zusammenhängen, zu
-nutzen, soweit dadurch nicht Wettbewerbsverzerrungen zu anderen Wirtschaftsunternehmen entstehen.
+Die Unternehmen haben mögliche gewinnbringende Nebengeschäfte,
+die mit ihrem Leistungsangebot im öffentlichen Verkehr zusammenhängen, zu nutzen, soweit dadurch nicht Wettbewerbsverzerrungen zu anderen Wirtschaftsunternehmen entstehen.
 4
 Unternehmen, welche Entschädigungen für vereinbarte Leistungen beanspruchen, sind zur Führung einer Kostenrechnung verpflichtet. Das Bauund Justizdepartement1) kann in das gesamte Rechnungswesen dieser Unternehmen Einsicht nehmen.
 § 7
 Investitionsbeiträge, Darlehen
-1
 Der Kanton kann den Unternehmen des öffentlichen Verkehrs Investitionsbeiträge oder zinslose Darlehen an ihre Infrastruktur gewähren.*
 2
 Der Kanton kann ferner, soweit Kantonsstrassen betroffen sind, Investitionsbeiträge leisten an:*
@@ -110,6 +113,8 @@ Investitionen zur Entflechtung des privaten und öffentlichen Verkehrs;
 c)*
 Umsteigeanlagen.
 
+1
+
 1)
 
 2
@@ -119,15 +124,16 @@ Neue Departementsbezeichnung ab 1. August 2000.
 732.1
 Der Kanton kann überdies Investitionsbeiträge leisten an die verkehrsmässige Erschliessung übergeordneter Knotenpunkte des öffentlichen Verkehrs sowie an Busbahnhöfe, Parkplätze und Zweiradabstellplätze bei
 Bahnhöfen und Haltestellen des öffentlichen Verkehrs.*
+
 3
 
 § 8
 Finanzhilfen
-1
 Ist ein Unternehmen des öffentlichen Verkehrs nach Ausschöpfung seiner
 finanziellen Reserven in seiner Existenz bedroht, und ist seine Weiterexistenz von kantonalem Interesse, so leistet der Kanton Finanzhilfe.
 2
 Die Finanzhilfe kann mit besonderen Auflagen verbunden werden.
+1
 
 3. Finanzierung
 § 9
@@ -139,7 +145,10 @@ oder von weiteren Interessierten übernommen werden.
 2
 Die finanziellen Leistungen des Kantons können davon abhängig gemacht werden, dass auch der Bund, Nachbarkantone, Einwohnergemeinden oder weitere Interessierte angemessene Leistungen erbringen.
 3
-Der Kanton trägt die Kosten der Schulträger für den Transport der Besucher von Volksschulen und Kindergärten, sofern der Weg weit oder beschwerlich ist. Einzelheiten regelt der Regierungsrat durch Verordnung.*
+Der Kanton trägt die Kosten der Schulträger für den Transport der Schüler der öffentlichen Volksschulen sowie der öffentlichen progymnasialen
+und gymnasialen Klassen, die der obligatorischen Schulzeit zugerechnet
+werden, sofern der Weg weit oder beschwerlich ist. Einzelheiten regelt der
+Regierungsrat durch Verordnung.*
 4
 Die Kantonsleistungen werden aus allgemeinen Staatsmitteln finanziert.
 Vorbehalten bleibt Absatz 5.
@@ -151,27 +160,27 @@ aus dem Ertrag der Steuern und Gebühren für Motorfahrzeuge und Fahrräder fina
 Soweit der Kanton nach § 9 Absatz 1 finanzielle Leistungen aus allgemeinen Staatsmitteln erbringt, haben die Einwohnergemeinden zusammen
 37% der nicht vom Bund, von Nachbarkantonen oder von weiteren Interessierten gedeckten Aufwendungen und Ausgaben zu übernehmen.*
 2
-Die Leistungen der Einwohnergemeinden richten sich zu 2/7 nach der Einwohnerzahl und zu 5/7 nach dem Angebot an Verkehrsleistungen.
+Die Leistungen der Einwohnergemeinden richten sich zu 2/7 nach der
+Einwohnerzahl und zu 5/7 nach dem Angebot an Verkehrsleistungen.
 3
 Besteht an einem bestimmten Leistungsangebot ein vermindertes kantonales Interesse, so kann der Kanton seinen Anteil nach Absatz 1 zu Lasten
 der interessierten Einwohnergemeinden bis auf 30 % herabsetzen.
 4
 Der Kanton kann seinen Anteil erhöhen, wenn sich für einzelne Einwohnergemeinden eine unverhältnismässig hohe Belastung pro Kopf und Jahr
-ergäbe. Die jährliche Pro-Kopf-Belastung einer Einwohnergemeinde ist unverhältnismässig hoch, wenn sie mehr als das Anderthalbfache (1.5) des
+ergäbe. Die jährliche Pro-Kopf-Belastung einer Einwohnergemeinde ist
+unverhältnismässig hoch, wenn sie mehr als das Anderthalbfache (1.5) des
 Durchschnitts aller Einwohnergemeinden beträgt.
 5
 Bei Versuchsbetrieben nach § 5 Absatz 3 beträgt der Beitrag der beteiligten Gemeinden mindestens 70% an den Kosten gemäss Absatz 1. Dieser
 Anteil wird nach dem Interesse der einzelnen Gemeinden verteilt.
 6
 Der Kanton trägt die Kosten für Schülertransporte.*
-
 3
 
 732.1
 4. Zuständigkeiten
 § 11
 Kantonsrat
-1
 Der Kantonsrat beschliesst unter Vorbehalt von Absatz 2 über:
 a)
 die Beteiligung des Kantons an Unternehmen des öffentlichen Verkehrs;
@@ -194,11 +203,14 @@ Neue einmalige Ausgaben nach Absatz 1 literae a, d und e von mehr als
 zehn Millionen Franken unterliegen der Volksabstimmung.
 3
 …*
+
+1
+
 § 12
 Regierungsrat
-1
-Der Regierungsrat wird mit dem Vollzug beauftragt. Er kann einzelne Befugnisse dem Bau- und Justizdepartement oder dem Amt für Verkehr und
-Tiefbau übertragen.
+Der Regierungsrat wird mit dem Vollzug beauftragt. Er kann einzelne
+Befugnisse dem Bau- und Justizdepartement oder dem Amt für Verkehr
+und Tiefbau übertragen.
 2
 Der Regierungsrat hat folgende unübertragbare Befugnisse:
 a)
@@ -221,11 +233,14 @@ Wahl der Mitglieder der Verkehrskoordinationskommission.
 3
 Die Befugnisse nach literae a und c stützen sich auf Kriterien, die in einer
 Verordnung zu regeln sind.
-§ 12bis* Bau- und Justizdepartement
 1
+
+§ 12bis* Bau- und Justizdepartement
 Das Bau- und Justizdepartement ist Bewilligungs- und Aufsichtsbehörde
 gemäss Verordnung über die Personenbeförderungskonzession des Bundes
 vom 25. November 1998.
+
+1
 
 4
 
@@ -258,22 +273,26 @@ kann Anträge stellen und kontrolliert die Ergebnisse der Massnahmen.
 3
 Als Mitglieder der Verkehrskoordinationskommission werden neben Vertretern des Kantons insbesondere Vertretungen der Regionalplanungsgruppen, der Unternehmen des öffentlichen Verkehrs und der Verkehrsverbände gewählt.
 § 15* Rechtsweg
-1
 Gegen Verfügungen von Schulträgern kann innert 10 Tagen beim Bauund Justizdepartement und gegen dessen Entscheid innerhalb der gleichen
 Frist beim Verwaltungsgericht Beschwerde geführt werden.
 2
 Gegen andere Verfügungen des Bau- und Justizdepartementes kann innert 10 Tagen beim Regierungsrat Beschwerde geführt werden.
 
+1
+
 5. Übergangs- und Schlussbestimmungen
 § 16
 Aufhebung bisherigen Rechts
-1
 Das Gesetz über die Förderung des öffentlichen Verkehrs vom 10. März
 19741) ist aufgehoben.
+1
+
 § 17
 Änderung des Gesetzes über die Gerichtsorganisation
-1
 Die Änderung wurde im entsprechenden Erlass nachgeführt.
+
+1
+
 § 18
 
 Änderung des Gesetzes über die Steuern und Gebühren für Motorfahrzeuge und Fahrräder
@@ -289,17 +308,18 @@ GS 86, 330.
 732.1
 § 19
 Inkrafttreten
-1
 Dieses Gesetz tritt nach Annahme durch das Volk auf einen vom Regierungsrat festzusetzenden Zeitpunkt in Kraft.
 2
 Der Regierungsrat legt die Übergangsbestimmungen in einer Verordnung
 fest.
+1
+
 Inkrafttreten am 1. Januar 1993.
 
 6
 
 732.1
-Änderungstabelle - Nach Beschluss
+* Änderungstabelle - Nach Beschluss
 Beschluss
 28.08.2007
 28.08.2007
@@ -328,6 +348,8 @@ Beschluss
 01.07.2009
 01.07.2009
 01.07.2009
+28.01.2020
+28.01.2020
 
 Inkrafttreten
 01.01.2007
@@ -357,6 +379,8 @@ Inkrafttreten
 01.01.2009
 01.01.2009
 01.01.2009
+01.07.2020
+01.07.2020
 
 Element
 § 1 Abs. 1, a)
@@ -386,6 +410,8 @@ Element
 § 10 Abs. 6
 § 13bis
 § 15
+§ 2 Abs. 1
+§ 9 Abs. 3
 
 Änderung
 geändert
@@ -415,16 +441,20 @@ geändert
 eingefügt
 eingefügt
 totalrevidiert
+geändert
+geändert
 
 GS Fundstelle
--
+GS 2020, 4
+GS 2020, 4
 
 7
 
 732.1
-Änderungstabelle - Nach Artikel
+* Änderungstabelle - Nach Artikel
 Element
 § 1 Abs. 1, a)
+§ 2 Abs. 1
 § 2 Abs. 1
 § 2 Abs. 2
 § 2 Abs. 3
@@ -436,6 +466,7 @@ Element
 § 7 Abs. 2
 § 7 Abs. 2, c)
 § 7 Abs. 3
+§ 9 Abs. 3
 § 9 Abs. 3
 § 10
 § 10 Abs. 1
@@ -457,6 +488,7 @@ Element
 Beschluss
 28.08.2007
 28.08.2007
+28.01.2020
 28.08.2007
 28.08.2007
 28.08.2007
@@ -468,6 +500,7 @@ Beschluss
 28.08.2007
 28.08.2007
 01.07.2009
+28.01.2020
 28.08.2007
 01.07.2009
 01.07.2009
@@ -486,6 +519,7 @@ Beschluss
 Inkrafttreten
 01.01.2007
 01.01.2007
+01.07.2020
 01.01.2007
 01.01.2007
 01.01.2007
@@ -497,6 +531,7 @@ Inkrafttreten
 01.01.2007
 01.01.2007
 01.01.2009
+01.07.2020
 01.01.2007
 01.01.2008
 01.01.2009
@@ -515,9 +550,11 @@ Inkrafttreten
 Änderung
 geändert
 geändert
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -542,4 +579,6 @@ aufgehoben
 totalrevidiert
 
 GS Fundstelle
+GS 2020, 4
+GS 2020, 4
 -
