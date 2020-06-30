@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "861.500"
 title: "Gesetz über die Wohnraumförderung"
 lang: "de"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/187308/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/188918/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3956"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Wohnraumfördergesetz
 
 Gesetz über die Wohnraumförderung
 (Wohnraumfördergesetz, WRFG)
-Vom 5. Juni 2013 (Stand 1. Juli 2014)
+Vom 5. Juni 2013 (Stand 1. Juli 2020)
 Der Grosse Rat des Kantons Basel-Stadt,
 im Sinne eines Gegenvorschlages zur formulierten Volksinitiative «Bezahlbares und sicheres Wohnen für alle!» und nach Einsichtnahme in den Ratschlag und Bericht des Regierungsrates
 Nr. 12.1202.01 vom 20. August 2012 sowie in den Bericht der Wirtschafts- und Abgabekommission
@@ -307,15 +307,16 @@ Bürgschaften gekündigt werden.
 1
 
 § 20
-1
 
 Strafbestimmung
 
-Mit Busse bis zu CHF 10'000 wird bestraft, wer vorsätzlich
-a)
-durch unwahre oder unvollständige Angaben oder in anderer Weise zu Unrecht eine Bewilligung bzw. staatliche Leistungen nach diesem Gesetz erwirkt oder
-b) Bedingungen oder Auflagen missachtet, die mit einer Bewilligung bzw. staatlichen Leistung
-verbunden sind.
+Wer den Vorschriften dieses Gesetzes und seiner Ausführungsbestimmungen zuwiderhandelt, wird
+mit Busse bestraft, namentlich wer: 1)
+a) 2) vorsätzlich durch unwahre oder unvollständige Angaben oder in anderer Weise zu Unrecht
+eine Bewilligung bzw. staatliche Leistungen nach diesem Gesetz erwirkt;
+3)
+b) vorsätzlich Bedingungen oder Auflagen missachtet, die mit einer Bewilligung bzw. staatlichen Leistung verbunden sind.
+1
 
 § 21
 
@@ -337,9 +338,17 @@ Mieterinnen und Mieter wahren, sind im Verfahren betreffend die Bewilligung eine
 § 22
 1
 
+1)
+2)
+3)
+
 Ausführungsbestimmungen
 
 Der Regierungsrat erlässt die erforderlichen Ausführungsbestimmungen.
+
+Fassung vom 13. Februar 2019, in Kraft seit 1. Juli 2020 (KB 16.02.2019)
+Fassung vom 13. Februar 2019, in Kraft seit 1. Juli 2020 (KB 16.02.2019)
+Fassung vom 13. Februar 2019, in Kraft seit 1. Juli 2020 (KB 16.02.2019)
 
 5
 
@@ -361,22 +370,22 @@ aufgehoben.
 
 Änderung bisherigen Rechts
 
-Die nachstehenden Erlasse werden wie folgt geändert: 1)
+Die nachstehenden Erlasse werden wie folgt geändert: 4)
 1.
-Das Gesetz über die direkten Steuern (Steuergesetz) vom 12. April 2000 2)
+Das Gesetz über die direkten Steuern (Steuergesetz) vom 12. April 2000 5)
 2.
-Das Gesetz über die Handänderungssteuer (Handänderungssteuergesetz) vom 26. Juni 1996 3)
+Das Gesetz über die Handänderungssteuer (Handänderungssteuergesetz) vom 26. Juni 1996 6)
 3.
-Das Übertretungsstrafgesetz vom 15. Juni 1978 4)
+Das Übertretungsstrafgesetz vom 15. Juni 1978 7)
 
 Publikation und Wirksamkeit
-Dieses Gesetz ist zu publizieren. Es unterliegt dem Referendum. Nach Eintritt der Rechtskraft be stimmt der Regierungsrat den Zeitpunkt der Wirksamkeit 5).
+Dieses Gesetz ist zu publizieren. Es unterliegt dem Referendum. Nach Eintritt der Rechtskraft be stimmt der Regierungsrat den Zeitpunkt der Wirksamkeit 8).
 
-1)
-2)
-3)
 4)
 5)
+6)
+7)
+8)
 
 Diese Änderungen werden hier nicht abgedruckt.
 SG 640.100.
