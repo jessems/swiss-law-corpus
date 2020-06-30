@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordonnance du 25 novembre 1998 sur l'organisation du gouvernement et de l'administration (OLOGA)"
 short: "OLOGA"
 lang: "fr"
-version: "2020-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20200401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20200401-fr-pdf-a.pdf"
+version: "2020-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20200701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20200701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
