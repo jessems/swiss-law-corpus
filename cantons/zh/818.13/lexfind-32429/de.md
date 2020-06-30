@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "818.13"
 title: "Verordnung über die Aufnahme in die Mittelschulen während der Corona-Pandemie"
 lang: "de"
-version: "2020-03-25"
-source: "https://zh.odat.ch/cc/818.13-108.html"
+version: "2020-07-01"
+source: "https://zh.odat.ch/cc/818.13-109.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32429"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -66,9 +66,9 @@ Die Eignungsabklärung für die Aufnahme in eine K+S-Klasse erfolgt anhand der e
 
 # C. Übertritte in Handels- und Fachmittelschulen
 
-###### § 8
+###### § 8[^10]
 
-Schülerinnen und Schüler kantonalzürcherischer Gymnasien können innert dreier Monate nach Beginn des Schuljahres prüfungsfrei in eine Handels- oder Fachmittelschule übertreten.
+Schülerinnen und Schüler kantonalzürcherischer Gymnasien im Anschluss an die 2. Klasse der Sekundarstufe können prüfungsfrei in eine Handels- oder Fachmittelschule übertreten, sofern sie eine Doppelanmeldung eingereicht haben. Der Wille zum Übertritt ist der Schulleitung des Gymnasiums bis zum letzten Schultag vor den Herbstferien 2020 mitzuteilen. Der Übertritt erfolgt auf den ersten Schultag nach den Herbstferien.
 
 # D. Geltungsdauer
 
@@ -85,3 +85,4 @@ Diese Verordnung gilt bis zum 30. November 2020.
 [^7]: LS 413.250.8.
 [^8]: LS 413.250.4.
 [^9]: LS 413.250.5.
+[^10]: Fassung gemäss RRB vom 10. Juni 2020 (OS 75, 327; ABl 2020-06-12). In Kraft seit 1. Juli 2020.
