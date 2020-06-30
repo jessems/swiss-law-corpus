@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "140.11"
 title: "Ausführungsreglement zum Gesetz über die Gemeinden"
 lang: "fr"
-version: "2019-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/140.11/versions/6060/show_as_json"
+version: "2020-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/140.11/versions/6551/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5057"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement d'exécution de la loi sur les communes
 
 (RELCo)
 
-du 28.12.1981 (version entrée en vigueur le 01.07.2019)
+du 28.12.1981 (version entrée en vigueur le 01.07.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -855,6 +855,14 @@ L'inventaire des documents est joint au procès-verbal.
 
 ###### Art. 77 ... (droit transitoire devenu sans objet)
 
+###### Art. 77a Mise en œuvre du nouveau droit sur les finances communales
+
+<sup>1</sup> Les communes, les établissements communaux personnalisés, les associations de communes, les agglomérations et les bourgeoisies (ci-après: les collectivités publiques locales) peuvent choisir de mettre en œuvre le nouveau droit prévu par la loi du 22 mars 2018 sur les finances communales (LFCo) et son ordonnance du 14 octobre 2019 (OFCo) pour l'année 2021 ou pour l'année 2022.
+
+<sup>2</sup> Les collectivités publiques locales qui choisissent une mise en œuvre pour l'année 2021 élaborent et adoptent leur budget 2021 conformément aux règles applicables au nouveau droit et se dotent de leur propre réglementation des finances de manière que celle-ci puisse entrer en vigueur le 1<sup>er</sup> janvier 2021.
+
+<sup>3</sup> Les collectivités publiques locales communiquent leur choix au Service jusqu'au 30 septembre 2020 au plus tard.
+
 # 8 Dispositions finales
 
 ###### Art. 78 Modification du règlement général des écoles primaires
@@ -1059,13 +1067,14 @@ BL/AGS 1981 f 395 / d 401
 | 03.05.2016 | Art. 8a | introduit | 01.07.2016 | 2016_067 |
 | 09.05.2016 | Art. 24a | modifié | 01.01.2017 | 2016_068 |
 | 09.05.2016 | Art. 43b | modifié | 01.01.2017 | 2016_068 |
+| 09.05.2016 | Art. 60c | modifié | 01.01.2017 | 2016_068 |
 | 09.05.2016 | Art. 64 | modifié | 01.01.2017 | 2016_068 |
-| 09.05.2016 | Art. 60c | modifié | 01.01.2017 | 2016_068 (d) |
 | 04.06.2019 | Art. 1 al. 1, f) | introduit | 01.07.2019 | 2019_043 |
 | 04.06.2019 | Art. 64 al. 1 | abrogé | 01.07.2019 | 2019_043 |
 | 04.06.2019 | Art. 64 al. 2 | introduit | 01.07.2019 | 2019_043 |
 | 04.06.2019 | Art. 64 al. 3 | introduit | 01.07.2019 | 2019_043 |
 | 04.06.2019 | Art. 64 al. 4 | introduit | 01.07.2019 | 2019_043 |
+| 16.06.2020 | Art. 77a | introduit | 01.07.2020 | 2020_077 |
 
 # Tableau des modifications – Par article
 
@@ -1174,7 +1183,7 @@ BL/AGS 1981 f 395 / d 401
 | Art. 60a | introduit | 26.09.2006 | 01.10.2006 | 2006_100 |
 | Art. 60b | introduit | 26.09.2006 | 01.10.2006 | 2006_100 |
 | Art. 60c | introduit | 26.09.2006 | 01.10.2006 | 2006_100 |
-| Art. 60c | modifié | 09.05.2016 | 01.01.2017 | 2016_068 (d) |
+| Art. 60c | modifié | 09.05.2016 | 01.01.2017 | 2016_068 |
 | Art. 60d | introduit | 26.09.2006 | 01.10.2006 | 2006_100 |
 | Art. 61 | abrogé | 28.04.1998 | 01.07.1998 | BL/AGS 1998 f 199 / d 199 |
 | Art. 62 | abrogé | 28.04.1998 | 01.07.1998 | BL/AGS 1998 f 199 / d 199 |
@@ -1219,4 +1228,5 @@ BL/AGS 1981 f 395 / d 401
 | Art. 74 | modifié | 14.12.2010 | 01.01.2011 | 2010_146 |
 | Art. 75 | abrogé | 05.12.1989 | 01.02.1990 | BL/AGS 1989 f 442 / d 448 |
 | Art. 77 | modifié | 05.12.1989 | 01.02.1990 | BL/AGS 1989 f 442 / d 448 |
+| Art. 77a | introduit | 16.06.2020 | 01.07.2020 | 2020_077 |
 | Art. 84 | modifié | 03.12.2002 | 01.01.2003 | 2002_132 |
