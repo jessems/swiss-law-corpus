@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.11"
 title: "Gesetz über die Universität"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/114482/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/202070/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21050"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Gesetz
 über die Universität (UniG)
-vom 05.09.1996 (Stand 01.08.2015)
+vom 05.09.1996 (Stand 01.07.2020)
 
 Der Grosse Rat des Kantons Bern,
 in Ausführung von Artikel 44 der Kantonsverfassung1),
@@ -765,10 +765,9 @@ Wiederwahl ist möglich. *
 
 3
 
-Die Erziehungsdirektion bestimmt das Verfahren für die Anstellung oder die
-Wahl der Mitglieder der Universitätsleitung. Die Erziehungsdirektion und der
-Senat stellen gemeinsam Antrag für die Anstellung oder die Wahl der Mitglieder
-der Universitätsleitung. *
+Die Bildungs- und Kulturdirektion bestimmt das Verfahren für die Anstellung
+oder die Wahl der Mitglieder der Universitätsleitung. Die Bildungs- und Kulturdirektion und der Senat stellen gemeinsam Antrag für die Anstellung oder die
+Wahl der Mitglieder der Universitätsleitung. *
 4
 
 Bezüglich Rücktritt, Abberufung und Nichtwiederwahl gelten die Bestimmungen der Personalgesetzgebung sinngemäss, wobei das Verwaltungsgericht die
@@ -1088,7 +1087,7 @@ Wirtschaftsförderung. *
 Art. 60
 Berichterstattung
 1
-Die Universität legt der Erziehungsdirektion vor: *
+Die Universität legt der Bildungs- und Kulturdirektion vor: *
 a*
 
 jährlich den Geschäftsbericht (Tätigkeitsschwerpunkte, Jahresrechnung,
@@ -1099,7 +1098,7 @@ c * im Jahr vor Ablauf des Leistungsauftrags des Regierungsrates den Leistungsbe
 Der periodische Zwischenbericht über den Stand der Erfüllung des Leistungsauftrags des Regierungsrates ist nicht öffentlich. *
 Art. 60a * Controlling
 1
-Die Erziehungsdirektion führt das Controlling durch.
+Die Bildungs- und Kulturdirektion führt das Controlling durch. *
 2
 
 Sie beurteilt die jährliche und die periodische Berichterstattung der Universität
@@ -1203,7 +1202,7 @@ Studienanwärtern für das fachbezogene Eignungsverfahren eine Gebühr von
 100 bis 500 Franken erhoben werden.
 2
 
-Der Regierungsrat regelt die Gebühren durch Verordnung. Er kann diese Befugnis ganz oder teilweise der Erziehungsdirektion übertragen.
+Der Regierungsrat regelt die Gebühren durch Verordnung. Er kann diese Befugnis ganz oder teilweise der Bildungs- und Kulturdirektion übertragen. *
 Art. 65
 2 Studiengebühren *
 1
@@ -1226,7 +1225,7 @@ Für ausländische Studierende ohne Niederlassungsbewilligung können unter
 Berücksichtigung internationaler Abkommen kostendeckende Gebühren erhoben werden. *
 6
 
-Der Regierungsrat regelt die Gebühren durch Verordnung. Er kann diese Befugnis ganz oder teilweise der Erziehungsdirektion übertragen. *
+Der Regierungsrat regelt die Gebühren durch Verordnung. Er kann diese Befugnis ganz oder teilweise der Bildungs- und Kulturdirektion übertragen. *
 Art. 65a * 3 Doktorats- und Auskultantengebühren
 1
 Die Doktoratsgebühren betragen 100 bis 500 Franken pro Semester.
@@ -1236,7 +1235,7 @@ Die Gebühren für Auskultantinnen und Auskultanten betragen höchstens 150
 Franken pro Semesterwochenstunde und höchstens 1200 Franken pro Semester.
 3
 
-Der Regierungsrat regelt die Gebühren durch Verordnung. Er kann diese Befugnis ganz oder teilweise der Erziehungsdirektion übertragen.
+Der Regierungsrat regelt die Gebühren durch Verordnung. Er kann diese Befugnis ganz oder teilweise der Bildungs- und Kulturdirektion übertragen. *
 Art. 65b * 4 Prüfungs-, Promotions- und Habilitationsgebühren
 1
 Die Gebühren für das Ablegen sämtlicher Leistungskontrollen betragen für
@@ -1252,7 +1251,7 @@ Die Gebühren für die Promotion und die Habilitation betragen je höchstens
 
 3
 
-Der Regierungsrat regelt die Gebühren durch Verordnung. Er kann diese Befugnis ganz oder teilweise der Erziehungsdirektion übertragen.
+Der Regierungsrat regelt die Gebühren durch Verordnung. Er kann diese Befugnis ganz oder teilweise der Bildungs- und Kulturdirektion übertragen. *
 Art. 66
 Kursgelder
 1
@@ -1277,7 +1276,7 @@ Für die Studierenden beträgt die Gebühr pro Semester zusätzlich zu den Studi
 4
 
 Der Regierungsrat bezeichnet durch Verordnung die entsprechenden Einrichtungen und regelt die Gebühren. Er kann diese Befugnis ganz oder teilweise
-der Erziehungsdirektion übertragen. *
+der Bildungs- und Kulturdirektion übertragen. *
 Art. 68
 
 Ständige Dienstleistungen
@@ -1293,7 +1292,8 @@ erzielt werden, kann vom Grundsatz der Kostendeckung abgewichen werden. *
 3
 
 Der Regierungsrat regelt die Gebühren durch Verordnung. Er kann Tarifvereinbarungen verbindlich erklären, die zwischen Tarifpartnerinnen und Tarifpartnern im Gesundheitswesen und in der Tiermedizin getroffen werden. Er kann
-diese Befugnisse ganz oder teilweise der Erziehungsdirektion oder der Universitätsleitung übertragen. *
+diese Befugnisse ganz oder teilweise der Bildungs- und Kulturdirektion oder
+der Universitätsleitung übertragen. *
 4
 
 …*
@@ -1361,13 +1361,12 @@ Die Universitätsleitung ist für die Annahme zuständig. *
 3
 
 Legate und unselbstständige Stiftungen, deren Zweckbestimmung entfällt
-oder nicht mehr sachgerecht verfolgt werden kann, können durch die Erziehungsdirektion auf Antrag der Universitätsleitung mit anderen Legaten oder unselbstständigen Stiftungen mit ähnlicher Zweckbestimmung zusammengelegt
-werden. *
+oder nicht mehr sachgerecht verfolgt werden kann, können durch die Bildungsund Kulturdirektion auf Antrag der Universitätsleitung mit anderen Legaten oder
+unselbstständigen Stiftungen mit ähnlicher Zweckbestimmung zusammengelegt werden. *
 4
 
-Die Erziehungsdirektion kann auf Antrag der Universitätsleitung in den Fällen
-von Absatz 3 die Zweckbestimmung von Legaten und unselbstständigen Stiftungen ändern oder ergänzen, wenn eine Zusammenlegung nach Absatz 3
-nicht möglich ist. *
+Die Bildungs- und Kulturdirektion kann auf Antrag der Universitätsleitung in
+den Fällen von Absatz 3 die Zweckbestimmung von Legaten und unselbstständigen Stiftungen ändern oder ergänzen, wenn eine Zusammenlegung nach Absatz 3 nicht möglich ist. *
 
 6 Kantonale Behörden
 Art. 72
@@ -1383,19 +1382,21 @@ Regierungsrat
 Der Regierungsrat übt die Aufsicht über die Universität aus.
 2
 
-Der Regierungsrat beschliesst den jährlichen Kantonsbeitrag an die Universität. Er kann diese Befugnis durch Verordnung an die Erziehungsdirektion übertragen. *
+Der Regierungsrat beschliesst den jährlichen Kantonsbeitrag an die Universität. Er kann diese Befugnis durch Verordnung an die Bildungs- und Kulturdirektion übertragen. *
 3
 
 Er erfüllt die weiteren Aufgaben, die ihm durch die Universitätsgesetzgebung
 übertragen sind. *
 Art. 74
-Erziehungsdirektion
+Bildungs- und Kulturdirektion *
 1
-Die Erziehungsdirektion übt die direkte Aufsicht über die Universität aus. Die
-Universität ist verpflichtet, der Erziehungsdirektion Auskünfte zu erteilen, Einsicht in sämtliche Akten zu gewähren, Zutritt zu den Einrichtungen zu verschaffen und sie in allen Belangen zu unterstützen, soweit dies für die Wahrnehmung der Aufsicht erforderlich ist. *
+Die Bildungs- und Kulturdirektion übt die direkte Aufsicht über die Universität
+aus. Die Universität ist verpflichtet, der Bildungs- und Kulturdirektion Auskünfte
+zu erteilen, Einsicht in sämtliche Akten zu gewähren, Zutritt zu den Einrichtungen zu verschaffen und sie in allen Belangen zu unterstützen, soweit dies für
+die Wahrnehmung der Aufsicht erforderlich ist. *
 2
 
-Die Erziehungsdirektion genehmigt die Studienreglemente. *
+Die Bildungs- und Kulturdirektion genehmigt die Studienreglemente. *
 
 436.11
 
@@ -1427,7 +1428,7 @@ beim Verwaltungsgericht geführt werden. *
 3
 
 Gegen Verfügungen des Senats, der Universitätsleitung und der Rektorin
-oder des Rektors kann Beschwerde bei der Erziehungsdirektion geführt werden. *
+oder des Rektors kann Beschwerde bei der Bildungs- und Kulturdirektion geführt werden. *
 4
 
 Bei Beschwerden gegen Ergebnisse von Prüfungen ist die Rüge der Unangemessenheit unzulässig.
@@ -1482,35 +1483,27 @@ Er erlässt insbesondere Bestimmungen über
 
 a*
 b
-c
-d*
-e*
-f*
-g*
-h*
-i*
-k*
 
 die Grundzüge der Qualitätssicherung und -entwicklung,
 die Anstellung und die berufliche Vorsorge der Mitarbeiterinnen und Mitarbeiter,
+c
 die Nebenbeschäftigungen,
-das Verfahren für die Anstellung der ordentlichen und ausserordentlichen
+d * das Verfahren für die Anstellung der ordentlichen und ausserordentlichen
 Professorinnen und Professoren,
-die Planung, Steuerung und Finanzierung,
-die Organisation der Rekurskommission und die Wahl ihrer Mitglieder,
+e * die Planung, Steuerung und Finanzierung,
+f * die Organisation der Rekurskommission und die Wahl ihrer Mitglieder,
+g–k *
 …
-…
-…
-…
-
 Art. 82
 Änderung von Erlassen
 1
 Folgende Erlasse werden geändert:
 1.
+
 1)
 
 Gesetz vom 7. Februar 1954 über die Universität 1) :
+
 Aufgehoben durch Änderung Gesetz über die Universität, BSG 436.11; BAG 11–11
 
 436.11
@@ -1518,7 +1511,7 @@ Aufgehoben durch Änderung Gesetz über die Universität, BSG 436.11; BAG 11–1
 
 28
 
-Gesetz vom 10. November 1987 über den Finanzhaushalt 2) (Finanzhaushaltgesetz, FHG):
+Gesetz vom 10. November 1987 über den Finanzhaushalt 1) (Finanzhaushaltgesetz, FHG):
 
 Art. 83
 Aufhebung von Erlassen
@@ -1560,7 +1553,7 @@ Die Überführung der vollamtlichen und nebenamtlichen ausserordentlichen
 Professorinnen und Professoren gemäss Artikel 16 Buchstaben b und c des
 Gesetzes vom 7. Februar 1954 über die Universität in die Professorenkategorien gemäss Artikel 21 UniG erfolgt mit separaten Beschlüssen. Nebenamtlichen
 ausserordentlichen Professorinnen und Professoren ab eines bestimmten Alters kann die Weiterführung ihres Titels erlaubt werden.
-2)
+1)
 
 Aufgehoben durch G vom 26. 3. 2002 über die Steuerung von Finanzen und Leistungen, BSG
 620.0
@@ -2821,6 +2814,22 @@ Beschluss
 21.01.2015
 21.01.2015
 21.01.2015
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
 
 36
 Inkrafttreten
@@ -2830,6 +2839,22 @@ Inkrafttreten
 01.08.2015
 01.08.2015
 01.08.2015
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
 
 Element
 Art. 18 Abs. 3, a
@@ -2838,6 +2863,22 @@ Art. 18 Abs. 3, c
 Art. 18 Abs. 3, d
 Art. 18 Abs. 3, e
 Art. 18 Abs. 3, f
+Art. 38 Abs. 3
+Art. 60 Abs. 1
+Art. 60a Abs. 1
+Art. 64a Abs. 2
+Art. 65 Abs. 6
+Art. 65a Abs. 3
+Art. 65b Abs. 3
+Art. 67 Abs. 4
+Art. 68 Abs. 3
+Art. 71 Abs. 3
+Art. 71 Abs. 4
+Art. 73 Abs. 2
+Art. 74
+Art. 74 Abs. 1
+Art. 74 Abs. 2
+Art. 76 Abs. 3
 
 Änderung
 eingefügt
@@ -2846,6 +2887,22 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 15-46
@@ -2854,6 +2911,22 @@ BAG-Fundstelle
 15-46
 15-46
 15-46
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
 
 37
 
@@ -3333,6 +3406,7 @@ Art. 38
 Art. 38 Abs. 1
 Art. 38 Abs. 2
 Art. 38 Abs. 3
+Art. 38 Abs. 3
 Art. 38 Abs. 4
 Art. 39 Abs. 1, a
 Art. 39 Abs. 1, b
@@ -3363,7 +3437,6 @@ Art. 54 Abs. 2
 Art. 54 Abs. 2
 Art. 54 Abs. 4
 Art. 54 Abs. 5
-Art. 55
 
 436.11
 Beschluss
@@ -3381,6 +3454,7 @@ Beschluss
 03.06.2010
 03.06.2010
 03.06.2010
+22.04.2020
 03.06.2010
 03.06.2010
 03.06.2010
@@ -3411,7 +3485,6 @@ Beschluss
 03.06.2010
 03.06.2010
 03.06.2010
-02.04.2008
 
 Inkrafttreten
 01.02.2011
@@ -3428,6 +3501,7 @@ Inkrafttreten
 01.02.2011
 01.02.2011
 01.02.2011
+01.07.2020
 01.02.2011
 01.02.2011
 01.02.2011
@@ -3458,7 +3532,6 @@ Inkrafttreten
 01.02.2011
 01.02.2011
 01.02.2011
-01.01.2009
 
 Änderung
 geändert
@@ -3475,6 +3548,7 @@ Titel geändert
 geändert
 geändert
 eingefügt
+geändert
 eingefügt
 geändert
 geändert
@@ -3505,7 +3579,6 @@ geändert
 geändert
 geändert
 eingefügt
-geändert
 
 BAG-Fundstelle
 11-11
@@ -3522,6 +3595,7 @@ BAG-Fundstelle
 11-11
 11-11
 11-11
+20-038
 11-11
 11-11
 11-11
@@ -3552,10 +3626,10 @@ BAG-Fundstelle
 11-11
 11-11
 11-11
-08-108
 
 436.11
 Element
+Art. 55
 Art. 55
 Art. 56
 Titel 5
@@ -3575,11 +3649,13 @@ Art. 59 Abs. 2, c
 Art. 59 Abs. 3
 Art. 59 Abs. 3
 Art. 60 Abs. 1
+Art. 60 Abs. 1
 Art. 60 Abs. 1, a
 Art. 60 Abs. 1, b
 Art. 60 Abs. 1, c
 Art. 60 Abs. 2
 Art. 60a
+Art. 60a Abs. 1
 Art. 62
 Art. 62 Abs. 1
 Art. 62 Abs. 2
@@ -3595,15 +3671,13 @@ Art. 63 Abs. 3
 Art. 63 Abs. 4
 Art. 63 Abs. 5
 Art. 64a
+Art. 64a Abs. 2
 Art. 65
 Art. 65
-Art. 65 Abs. 2
-Art. 65 Abs. 4
-Art. 65 Abs. 5
-Art. 65 Abs. 5
 
 40
 Beschluss
+02.04.2008
 03.06.2010
 03.06.2010
 03.06.2010
@@ -3623,6 +3697,13 @@ Beschluss
 19.06.2003
 03.06.2010
 03.06.2010
+22.04.2020
+03.06.2010
+03.06.2010
+03.06.2010
+03.06.2010
+03.06.2010
+22.04.2020
 03.06.2010
 03.06.2010
 03.06.2010
@@ -3638,19 +3719,12 @@ Beschluss
 03.06.2010
 03.06.2010
 03.06.2010
-03.06.2010
-03.06.2010
-03.06.2010
-03.06.2010
-03.06.2010
-29.11.2000
-03.06.2010
-29.11.2000
-29.11.2000
+22.04.2020
 29.11.2000
 03.06.2010
 
 Inkrafttreten
+01.01.2009
 01.02.2011
 01.02.2011
 01.02.2011
@@ -3670,11 +3744,13 @@ Inkrafttreten
 01.01.2004
 01.01.2013
 01.01.2013
+01.07.2020
 01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
+01.07.2020
 01.01.2013
 01.01.2013
 01.01.2013
@@ -3690,27 +3766,25 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.02.2011
-01.09.2001
-01.02.2011
-01.09.2001
-01.09.2001
+01.07.2020
 01.09.2001
 01.02.2011
 
 Änderung
 geändert
-aufgehoben
 geändert
 aufgehoben
-Titel geändert
-geändert
-geändert
 geändert
 aufgehoben
 Titel geändert
 geändert
 geändert
 geändert
+aufgehoben
+Titel geändert
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -3719,9 +3793,11 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
 Titel geändert
 geändert
 eingefügt
@@ -3737,14 +3813,12 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
 Titel geändert
 Titel geändert
-geändert
-geändert
-eingefügt
-eingefügt
 
 BAG-Fundstelle
+08-108
 11-11
 11-11
 11-11
@@ -3764,11 +3838,13 @@ BAG-Fundstelle
 03-114
 11-11 | 12-74
 11-11 | 12-74
+20-038
 11-11 | 12-74
 11-11 | 12-74
 11-11 | 12-74
 11-11 | 12-74
 11-11 | 12-74
+20-038
 11-11 | 12-74
 11-11 | 12-74
 11-11 | 12-74
@@ -3784,25 +3860,31 @@ BAG-Fundstelle
 11-11 | 12-74
 11-11 | 12-74
 11-11
-01-43
-11-11
-01-43
-01-43
+20-038
 01-43
 11-11
 
 41
 Element
+Art. 65 Abs. 2
+Art. 65 Abs. 4
+Art. 65 Abs. 5
+Art. 65 Abs. 5
+Art. 65 Abs. 6
 Art. 65 Abs. 6
 Art. 65a
+Art. 65a Abs. 3
 Art. 65b
+Art. 65b Abs. 3
 Art. 67 Abs. 2
 Art. 67 Abs. 3
+Art. 67 Abs. 4
 Art. 67 Abs. 4
 Art. 68
 Art. 68 Abs. 1
 Art. 68 Abs. 1
 Art. 68 Abs. 2
+Art. 68 Abs. 3
 Art. 68 Abs. 3
 Art. 68 Abs. 3
 Art. 68 Abs. 4
@@ -3816,17 +3898,216 @@ Art. 70 Abs. 3
 Art. 71 Abs. 1
 Art. 71 Abs. 2
 Art. 71 Abs. 3
+Art. 71 Abs. 3
+Art. 71 Abs. 4
 Art. 71 Abs. 4
 Art. 72 Abs. 1
 Art. 72 Abs. 2
 Art. 73 Abs. 2
 Art. 73 Abs. 2
 Art. 73 Abs. 2
+Art. 73 Abs. 2
 Art. 73 Abs. 3
+Art. 74
 Art. 74 Abs. 1
+Art. 74 Abs. 1
+
+436.11
+Beschluss
+29.11.2000
+29.11.2000
+29.11.2000
+03.06.2010
+03.06.2010
+22.04.2020
+03.06.2010
+22.04.2020
+03.06.2010
+22.04.2020
+03.06.2010
+03.06.2010
+03.06.2010
+22.04.2020
+03.06.2010
+08.09.2004
+03.06.2010
+03.06.2010
+30.04.1997
+03.06.2010
+22.04.2020
+03.06.2010
+03.06.2010
+03.06.2010
+30.04.1997
+03.06.2010
+03.06.2010
+03.06.2010
+03.06.2010
+03.06.2010
+03.06.2010
+03.06.2010
+22.04.2020
+03.06.2010
+22.04.2020
+03.06.2010
+03.06.2010
+08.09.2004
+02.04.2008
+03.06.2010
+22.04.2020
+03.06.2010
+22.04.2020
+03.06.2010
+22.04.2020
+
+Inkrafttreten
+01.09.2001
+01.09.2001
+01.09.2001
+01.02.2011
+01.02.2011
+01.07.2020
+01.02.2011
+01.07.2020
+01.02.2011
+01.07.2020
+01.02.2011
+01.02.2011
+01.02.2011
+01.07.2020
+01.02.2011
+01.09.2005
+01.02.2011
+01.02.2011
+01.01.1998
+01.02.2011
+01.07.2020
+01.02.2011
+01.02.2011
+01.02.2011
+01.01.1998
+01.01.2013
+01.02.2011
+01.02.2011
+01.02.2011
+01.02.2011
+01.02.2011
+01.02.2011
+01.07.2020
+01.02.2011
+01.07.2020
+01.02.2011
+01.02.2011
+01.09.2005
+01.01.2009
+01.01.2013
+01.07.2020
+01.02.2011
+01.07.2020
+01.02.2011
+01.07.2020
+
+Änderung
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+geändert
+aufgehoben
+Titel geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+
+BAG-Fundstelle
+01-43
+01-43
+01-43
+11-11
+11-11
+20-038
+11-11
+20-038
+11-11
+20-038
+11-11
+11-11
+11-11
+20-038
+11-11
+05-65
+11-11
+11-11
+97-131
+11-11
+20-038
+11-11
+11-11
+11-11
+97-131
+11-11 | 12-74
+11-11
+11-11
+11-11
+11-11
+11-11
+11-11
+20-038
+11-11
+20-038
+11-11
+11-11
+05-65
+08-108
+11-11 | 12-74
+20-038
+11-11
+20-038
+11-11
+20-038
+
+436.11
+Element
+Art. 74 Abs. 2
 Art. 74 Abs. 2
 Titel 7
 Art. 76 Abs. 2
+Art. 76 Abs. 3
 Art. 76 Abs. 3
 Art. 78 Abs. 1
 Art. 78a
@@ -3838,198 +4119,6 @@ Art. 81 Abs. 2, a
 Art. 81 Abs. 2, d
 Art. 81 Abs. 2, d
 Art. 81 Abs. 2, e
-
-436.11
-Beschluss
-03.06.2010
-03.06.2010
-03.06.2010
-03.06.2010
-03.06.2010
-03.06.2010
-03.06.2010
-08.09.2004
-03.06.2010
-03.06.2010
-30.04.1997
-03.06.2010
-03.06.2010
-03.06.2010
-03.06.2010
-30.04.1997
-03.06.2010
-03.06.2010
-03.06.2010
-03.06.2010
-03.06.2010
-03.06.2010
-03.06.2010
-03.06.2010
-03.06.2010
-03.06.2010
-08.09.2004
-02.04.2008
-03.06.2010
-03.06.2010
-03.06.2010
-03.06.2010
-08.09.2004
-10.04.2008
-03.06.2010
-14.12.2004
-08.09.2004
-03.06.2010
-03.06.2010
-03.06.2010
-03.06.2010
-03.06.2010
-02.04.2008
-03.06.2010
-03.06.2010
-
-Inkrafttreten
-01.02.2011
-01.02.2011
-01.02.2011
-01.02.2011
-01.02.2011
-01.02.2011
-01.02.2011
-01.09.2005
-01.02.2011
-01.02.2011
-01.01.1998
-01.02.2011
-01.02.2011
-01.02.2011
-01.02.2011
-01.01.1998
-01.01.2013
-01.02.2011
-01.02.2011
-01.02.2011
-01.02.2011
-01.02.2011
-01.02.2011
-01.02.2011
-01.02.2011
-01.02.2011
-01.09.2005
-01.01.2009
-01.01.2013
-01.02.2011
-01.02.2011
-01.02.2011
-01.09.2005
-01.01.2009
-01.02.2011
-01.01.2007
-01.09.2005
-01.02.2011
-01.02.2011
-01.02.2011
-01.02.2011
-01.02.2011
-01.01.2009
-01.02.2011
-01.02.2011
-
-Änderung
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-eingefügt
-geändert
-aufgehoben
-Titel geändert
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-
-BAG-Fundstelle
-11-11
-11-11
-11-11
-11-11
-11-11
-11-11
-11-11
-05-65
-11-11
-11-11
-97-131
-11-11
-11-11
-11-11
-11-11
-97-131
-11-11 | 12-74
-11-11
-11-11
-11-11
-11-11
-11-11
-11-11
-11-11
-11-11
-11-11
-05-65
-08-108
-11-11 | 12-74
-11-11
-11-11
-11-11
-05-65
-08-109
-11-11
-06-129
-05-65
-11-11
-11-11
-11-11
-11-11
-11-11
-08-108
-11-11
-11-11
-
-436.11
-Element
 Art. 81 Abs. 2, f
 Art. 81 Abs. 2, g
 Art. 81 Abs. 2, h
@@ -4040,6 +4129,22 @@ Art. 81 Abs. 2, k
 42
 Beschluss
 03.06.2010
+22.04.2020
+08.09.2004
+10.04.2008
+03.06.2010
+22.04.2020
+14.12.2004
+08.09.2004
+03.06.2010
+03.06.2010
+03.06.2010
+03.06.2010
+03.06.2010
+02.04.2008
+03.06.2010
+03.06.2010
+03.06.2010
 03.06.2010
 03.06.2010
 08.09.2004
@@ -4047,6 +4152,22 @@ Beschluss
 03.06.2010
 
 Inkrafttreten
+01.02.2011
+01.07.2020
+01.09.2005
+01.01.2009
+01.02.2011
+01.07.2020
+01.01.2007
+01.09.2005
+01.02.2011
+01.02.2011
+01.02.2011
+01.02.2011
+01.02.2011
+01.01.2009
+01.02.2011
+01.02.2011
 01.02.2011
 01.02.2011
 01.02.2011
@@ -4056,6 +4177,22 @@ Inkrafttreten
 
 Änderung
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
 aufgehoben
 aufgehoben
 geändert
@@ -4063,6 +4200,22 @@ aufgehoben
 aufgehoben
 
 BAG-Fundstelle
+11-11
+20-038
+05-65
+08-109
+11-11
+20-038
+06-129
+05-65
+11-11
+11-11
+11-11
+11-11
+11-11
+08-108
+11-11
+11-11
 11-11
 11-11
 11-11
