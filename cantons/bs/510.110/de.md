@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "510.110"
 title: "Verordnung betreffend die Kantonspolizei des Kantons Basel-Stadt"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/510.110/versions/4789/show_as_json"
+version: "2020-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/510.110/versions/4970/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32082"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung betreffend die Kantonspolizei des Kantons Basel-Stadt[^1]
 
 (Polizeiverordnung, PolV)
 
-Vom 3. Juni 1997 (Stand 1. Januar 2020)
+Vom 3. Juni 1997 (Stand 1. Juli 2020)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -25,13 +25,39 @@ beschliesst:
 
 # I. Organisation und Dienstrecht
 
-###### § 1 Zivilpersonal mit polizeilichen Befugnissen
+###### § 1 Einvernahmebefugnisse ziviler Mitarbeitender der Kantonspolizei \*
 
-<sup>1</sup> Die Mitarbeiterinnen und Mitarbeiter des Sozialdienstes der Kantonspolizei sind befugt, im Rahmen des fürsorgerischen Freiheitsentzuges (§ 38 PolG) die notwendigen Massnahmen selbständig anzuordnen und durchzuführen.
+<sup>1</sup> Zivile Mitarbeitende der Kantonspolizei sind in strafprozessrechtlichen Ermittlungsverfahren befugt, beschuldigte Personen und Auskunftspersonen einzuvernehmen. Art. 206 der Schweizerischen Strafprozessordnung (Strafprozessordnung, StPO) vom 5. Oktober 2007 ist anwendbar. \*
 
 <sup>2</sup> Die mit der Rheinpolizei sowie der Jagd- und Tierpolizei betrauten Personen sind befugt, die nötigen Anordnungen zu treffen und entsprechende Kontrollen durchzuführen.
 
 ###### § 1a \* …
+
+###### § 1b \* Aufgaben der Sicherheitsassistentinnen und Sicherheitsassistenten mit Fachrichtung Verkehr
+
+<sup>1</sup> Sicherheitsassistentinnen und Sicherheitsassistenten mit Fachrichtung Verkehr erfüllen insbesondere folgende Aufgaben selbstständig:
+
+- 1. Kontrolle des ruhenden und fahrenden Verkehrs;
+- 2. Ahndung von Übertretungen;
+- 3. Anordnung und Vollzug verkehrspolizeilicher Massnahmen;
+- 4. Treffen von unaufschiebbaren Massnahmen im Ereignisfall.
+
+<sup>2</sup> Sie unterstützen Polizistinnen und Polizisten gemäss erteiltem Auftrag bei Bedarf.
+
+<sup>3</sup> Sie verfügen über die für die Aufgabenerfüllung notwendigen polizeilichen Kompetenzen. Sie können insbesondere Personen kontrollieren, zurückhalten oder von einem bestimmten Ort wegweisen.
+
+###### § 1c \* Aufgaben der bewaffneten Sicherheitsassistentinnen und Sicherheitsassistenten
+
+<sup>1</sup> Bewaffnete Sicherheitsassistentinnen und Sicherheitsassistenten erfüllen bezüglich angehaltenen, festgenommenen und inhaftierten Personen folgende Aufgaben selbstständig: Betreuung, Bewachung, Überwachung, Durchsuchung, Begleitung, Transport und Vorführung.
+
+<sup>2</sup> Sie erfüllen folgende Aufgaben gemäss erteiltem Auftrag:
+
+- 1. Eingangskontrollen und Durchsetzung sitzungspolizeilicher Massnahmen bei Verhandlungen vor Gerichten, Strafverfolgungsbehörden und anderen amtlichen Stellen;
+- 2. Mitwirkung bei polizeilichen Einsätzen, insbesondere bei Durchsuchungen, Räumungen, Evakuationen sowie anderen polizeilichen Massnahmen und Amtshandlungen;
+- 3. Objektschutz;
+- 4. Personen- und Fahrzeugkontrollen zum Schutz gefährdeter Einrichtungen.
+
+<sup>3</sup> Sie verfügen über die dem erteilten Auftrag entsprechenden polizeilichen Kompetenzen. Der Schusswaffengebrauch ist ihnen nur im Falle von Notwehr oder Notwehrhilfe (Art. 15 Schweizerisches Strafgesetzbuch [StGB] vom 21. Dezember) und Notstand (Art. 17 StBG) gestattet.
 
 ###### § 2 Aufnahmebedingungen
 
@@ -41,11 +67,11 @@ beschliesst:
 
 ###### § 3 Wohnsitzpflicht
 
-<sup>1</sup> Die ausserkantonale Wohnsitznahme bedarf der vorgängigen Zustimmung der Kantonspolizei.
+<sup>1</sup> … \*
 
-<sup>2</sup> Der ausserkantonale Wohnsitz muss so gewählt werden, dass das Polizeikommando bei normalen Verkehrsverhältnissen innerhalb von 30 Minuten erreicht werden kann.
+<sup>2</sup> … \*
 
-<sup>3</sup> Für Pikettdienstleistende können weitere Auflagen festgelegt werden.
+<sup>3</sup> Pikettdienstleistende müssen die Einsatzzentrale innert 30 Minuten, Kommandopikettdienstleistende innert 60 Minuten erreichen können. \*
 
 ###### § 4 Pflichten ausser Dienst
 
@@ -105,6 +131,10 @@ beschliesst:
 <sup>3</sup> Sie vernichten die im Rahmen von § 37d Abs. 2 und 3 PolG erhaltenen Informationen spätestens nach Ablauf von zwei Jahren seit dem letzten Datenzuwachs.
 
 <sup>4</sup> Sie liefern anonymisierte Daten zur statistischen Auswertung an das Justiz- und Sicherheitsdepartement.
+
+###### § 10b \* Datenbekanntgabe zum Schutz privater Rechte
+
+<sup>1</sup> Zum Schutz privater Rechte nach § 2 Abs. 2 PolG kann die Kantonspolizei Personendaten an Private bekannt geben.
 
 ###### § 11 Einsatzmittel
 
@@ -279,15 +309,31 @@ KB 11.06.1997
 | 29.08.2017 | 01.07.2018 | § 18 Abs. 3 | aufgehoben | KB 02.09.2017 |
 | 17.12.2019 | 01.01.2020 | § 1a | aufgehoben | KB 21.12.2019 |
 | 17.12.2019 | 01.01.2020 | § 10a | eingefügt | KB 11.01.2020 |
+| 16.06.2020 | 01.07.2020 | § 1 | Titel geändert | KB 01.07.2020 |
+| 16.06.2020 | 01.07.2020 | § 1 Abs. 1 | geändert | KB 01.07.2020 |
+| 16.06.2020 | 01.07.2020 | § 1b | eingefügt | KB 01.07.2020 |
+| 16.06.2020 | 01.07.2020 | § 1c | eingefügt | KB 01.07.2020 |
+| 16.06.2020 | 01.07.2020 | § 3 Abs. 1 | aufgehoben | KB 01.07.2020 |
+| 16.06.2020 | 01.07.2020 | § 3 Abs. 2 | aufgehoben | KB 01.07.2020 |
+| 16.06.2020 | 01.07.2020 | § 3 Abs. 3 | geändert | KB 01.07.2020 |
+| 16.06.2020 | 01.07.2020 | § 10b | eingefügt | KB 01.07.2020 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 03.06.1997 | 01.07.1997 | Erstfassung | KB 11.06.1997 |
+| § 1 | 16.06.2020 | 01.07.2020 | Titel geändert | KB 01.07.2020 |
+| § 1 Abs. 1 | 16.06.2020 | 01.07.2020 | geändert | KB 01.07.2020 |
 | § 1a | 17.12.2019 | 01.01.2020 | aufgehoben | KB 21.12.2019 |
+| § 1b | 16.06.2020 | 01.07.2020 | eingefügt | KB 01.07.2020 |
+| § 1c | 16.06.2020 | 01.07.2020 | eingefügt | KB 01.07.2020 |
+| § 3 Abs. 1 | 16.06.2020 | 01.07.2020 | aufgehoben | KB 01.07.2020 |
+| § 3 Abs. 2 | 16.06.2020 | 01.07.2020 | aufgehoben | KB 01.07.2020 |
+| § 3 Abs. 3 | 16.06.2020 | 01.07.2020 | geändert | KB 01.07.2020 |
 | § 7 Abs. 1 | 22.08.2017 | 01.01.2018 | geändert | KB 26.08.2017 |
 | § 10a | 17.12.2019 | 01.01.2020 | eingefügt | KB 11.01.2020 |
+| § 10b | 16.06.2020 | 01.07.2020 | eingefügt | KB 01.07.2020 |
 | § 13a | 16.12.1997 | 01.01.1998 | eingefügt | - |
 | § 17 Abs. 1 | 17.05.2011 | 22.05.2011 | geändert | - |
 | § 17 Abs. 1, lit. 4. | 17.05.2011 | 22.05.2011 | geändert | - |
