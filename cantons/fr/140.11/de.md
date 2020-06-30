@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "140.11"
 title: "Ausführungsreglement zum Gesetz über die Gemeinden"
 lang: "de"
-version: "2019-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/140.11/versions/6060/show_as_json"
+version: "2020-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/140.11/versions/6551/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5057"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsreglement zum Gesetz über die Gemeinden
 
 (ARGG)
 
-vom 28.12.1981 (Fassung in Kraft getreten am 01.07.2019)
+vom 28.12.1981 (Fassung in Kraft getreten am 01.07.2020)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -855,6 +855,14 @@ Das Inventar der Dokumente wird dem Protokoll beigelegt.
 
 ###### Art. 77 ... (gegenstandslos gewordenes Übergangsrecht)
 
+###### Art. 77a Umsetzung des neuen Rechts über den Finanzhaushalt der Gemeinden
+
+<sup>1</sup> Die Gemeinden, die Gemeindeanstalten mit Rechtspersönlichkeit, die Gemeindeverbände, die Agglomerationen und die Bürgergemeinden (die gemeinderechtlichen Körperschaften) können wählen, ob sie das neue Recht nach dem Gesetz vom 22. März 2018 über den Finanzhaushalt der Gemeinden (GFHG) und der dazugehörigen Verordnung vom 14. Oktober 2019 (GFHV) auf 2021 oder auf 2022 umsetzen wollen.
+
+<sup>2</sup> Die gemeinderechtlichen Körperschaften, die sich für eine Umsetzung auf 2021 entscheiden, erarbeiten und verabschieden ihr Budget 2021 gemäss den Regeln, die nach neuem Recht gelten, und geben sich ihr eigenes Finanzreglement, sodass dieses am 1. Januar 2021 in Kraft treten kann.
+
+<sup>3</sup> Die gemeinderechtlichen Körperschaften teilen dem Amt ihre Wahl bis spätestens am 30. September 2020 mit.
+
 # 8 Schlussbestimmungen
 
 ###### Art. 78 Änderung des allgemeinen Reglementes für die Primarschulen
@@ -1059,13 +1067,14 @@ BL/AGS 1981 f 395 / d 401
 | 03.05.2016 | Art. 8a | eingefügt | 01.07.2016 | 2016_067 |
 | 09.05.2016 | Art. 24a | geändert | 01.01.2017 | 2016_068 |
 | 09.05.2016 | Art. 43b | geändert | 01.01.2017 | 2016_068 |
+| 09.05.2016 | Art. 60c | geändert | 01.01.2017 | 2016_068 |
 | 09.05.2016 | Art. 64 | geändert | 01.01.2017 | 2016_068 |
-| 09.05.2016 | Art. 60c | geändert | 01.01.2017 | 2016_068 (d) |
 | 04.06.2019 | Art. 1 Abs. 1, f) | eingefügt | 01.07.2019 | 2019_043 |
 | 04.06.2019 | Art. 64 Abs. 1 | aufgehoben | 01.07.2019 | 2019_043 |
 | 04.06.2019 | Art. 64 Abs. 2 | eingefügt | 01.07.2019 | 2019_043 |
 | 04.06.2019 | Art. 64 Abs. 3 | eingefügt | 01.07.2019 | 2019_043 |
 | 04.06.2019 | Art. 64 Abs. 4 | eingefügt | 01.07.2019 | 2019_043 |
+| 16.06.2020 | Art. 77a | eingefügt | 01.07.2020 | 2020_077 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -1174,7 +1183,7 @@ BL/AGS 1981 f 395 / d 401
 | Art. 60a | eingefügt | 26.09.2006 | 01.10.2006 | 2006_100 |
 | Art. 60b | eingefügt | 26.09.2006 | 01.10.2006 | 2006_100 |
 | Art. 60c | eingefügt | 26.09.2006 | 01.10.2006 | 2006_100 |
-| Art. 60c | geändert | 09.05.2016 | 01.01.2017 | 2016_068 (d) |
+| Art. 60c | geändert | 09.05.2016 | 01.01.2017 | 2016_068 |
 | Art. 60d | eingefügt | 26.09.2006 | 01.10.2006 | 2006_100 |
 | Art. 61 | aufgehoben | 28.04.1998 | 01.07.1998 | BL/AGS 1998 f 199 / d 199 |
 | Art. 62 | aufgehoben | 28.04.1998 | 01.07.1998 | BL/AGS 1998 f 199 / d 199 |
@@ -1219,4 +1228,5 @@ BL/AGS 1981 f 395 / d 401
 | Art. 74 | geändert | 14.12.2010 | 01.01.2011 | 2010_146 |
 | Art. 75 | aufgehoben | 05.12.1989 | 01.02.1990 | BL/AGS 1989 f 442 / d 448 |
 | Art. 77 | geändert | 05.12.1989 | 01.02.1990 | BL/AGS 1989 f 442 / d 448 |
+| Art. 77a | eingefügt | 16.06.2020 | 01.07.2020 | 2020_077 |
 | Art. 84 | geändert | 03.12.2002 | 01.01.2003 | 2002_132 |
