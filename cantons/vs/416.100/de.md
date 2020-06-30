@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "416.100"
 title: "Verordnung über die Ausbildungsbeiträge (Stipendien und Ausbildungsdarlehen)"
 lang: "de"
-version: "2019-07-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/416.100/versions/2530/show_as_json"
+version: "2020-07-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/416.100/versions/2663/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18769"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Ausbildungsbeiträge (Stipendien und Ausbildungsdarlehen
 
 (VAB)
 
-vom 24.06.2011 (Stand 01.07.2019)
+vom 24.06.2011 (Stand 01.07.2020)
 
 Der Staatsrat des Kantons Wallis
 
@@ -103,7 +103,7 @@ verordnet:
 
 <sup>2</sup> Das verfügbare Einkommen der Eltern ergibt sich aus der Differenz zwischen dem massgebenden Einkommen gemäss Artikel 6 der vorliegenden Verordnung und den unter Absatz 1 dieses Artikels beschriebenen Bedürfnissen der Familie. \*
 
-<sup>3</sup> Bei einem Überschuss des verfügbaren Einkommens der Eltern wird der Elternbeitrag berechnet, indem dieses Einkommen durch die Anzahl unterhaltspflichtiger Kinder geteilt wird. Ist ein oder sind beide Elternteile wiederverheiratet, wird sein/ihr Elternbeitrag um 50 Prozent reduziert. \*
+<sup>3</sup> Bei einem Überschuss des verfügbaren Einkommens der Eltern wird der Elternbeitrag berechnet, indem dieses Einkommen durch die Anzahl unterhaltspflichtiger Kinder geteilt wird; auf diesen Elternbeitrag kann ein vom Departement festgelegter Koeffizient angewendet werden, der vom verfügbaren Globalbudget abhängt. Ist ein oder sind beide Elternteile wiederverheiratet, wird sein/ihr Elternbeitrag um 50 Prozent reduziert. \*
 
 <sup>4</sup> Ist das verfügbare Einkommen der Eltern negativ, beträgt der anrechenbare Elternbeitrag 0 und der Anteil der Person in Ausbildung am Negativsaldo des Familienbudgets wird berechnet, indem die absoluten Zahlen dieses Einkommens durch die Anzahl zur Familie gehörenden Personen geteilt werden. Dieser Anteil wird beim Einkommen der Person in Ausbildung in Abzug gebracht. \*
 
@@ -119,7 +119,7 @@ verordnet:
 
 <sup>1</sup> … \*
 
-<sup>2</sup> Ist das gemäss Artikel 6a Absatz 1 der vorliegenden Verordnung errechnete aufgewertete Bruttoeinkommen höher als 1'000'000 Franken, wird ein allfälliger Ausbildungsbeitrag für Ausbildungen auf tertiärer Ebene nur in Form eines Darlehens gewährt. \*
+<sup>2</sup> Ist das gemäss Artikel 6a Absatz 1 der vorliegenden Verordnung errechnete aufgewertete Bruttovermögen höher als 1'000'000 Franken, wird ein allfälliger Ausbildungsbeitrag für Ausbildungen auf tertiärer Ebene nur in Form eines Darlehens gewährt. \*
 
 <sup>3</sup> Nicht gewährt werden: \*
 
@@ -381,6 +381,8 @@ CSW BO/Abl. 27/2011
 | 29.05.2019 | 01.07.2019 | Art. 12 Abs. 1, c) | geändert | RO/AGS 2019-050 |
 | 29.05.2019 | 01.07.2019 | Art. 13a Abs. 1 | geändert | RO/AGS 2019-050 |
 | 29.05.2019 | 01.07.2019 | Art. 16 Abs. 1 | geändert | RO/AGS 2019-050 |
+| 27.05.2020 | 01.07.2020 | Art. 7 Abs. 3 | geändert | RO/AGS 2020-043 |
+| 27.05.2020 | 01.07.2020 | Art. 9 Abs. 2 | geändert | RO/AGS 2020-043 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -409,6 +411,7 @@ CSW BO/Abl. 27/2011
 | Art. 7 Abs. 2 | 29.05.2019 | 01.07.2019 | geändert | RO/AGS 2019-050 |
 | Art. 7 Abs. 3 | 03.09.2014 | 01.08.2014 | geändert | BO/Abl. 37/2014 |
 | Art. 7 Abs. 3 | 29.05.2019 | 01.07.2019 | geändert | RO/AGS 2019-050 |
+| Art. 7 Abs. 3 | 27.05.2020 | 01.07.2020 | geändert | RO/AGS 2020-043 |
 | Art. 7 Abs. 4 | 03.09.2014 | 01.08.2014 | eingefügt | BO/Abl. 37/2014 |
 | Art. 7 Abs. 4 | 29.05.2019 | 01.07.2019 | geändert | RO/AGS 2019-050 |
 | Art. 8 Abs. 1 | 03.09.2014 | 01.08.2014 | geändert | BO/Abl. 37/2014 |
@@ -419,6 +422,7 @@ CSW BO/Abl. 27/2011
 | Art. 8 Abs. 1, c) | 03.09.2014 | 01.08.2014 | geändert | BO/Abl. 37/2014 |
 | Art. 9 Abs. 1 | 03.09.2014 | 01.08.2014 | aufgehoben | BO/Abl. 37/2014 |
 | Art. 9 Abs. 2 | 03.09.2014 | 01.08.2014 | geändert | BO/Abl. 37/2014 |
+| Art. 9 Abs. 2 | 27.05.2020 | 01.07.2020 | geändert | RO/AGS 2020-043 |
 | Art. 9 Abs. 3 | 03.09.2014 | 01.08.2014 | geändert | BO/Abl. 37/2014 |
 | Art. 9 Abs. 3, a) | 03.09.2014 | 01.08.2014 | eingefügt | BO/Abl. 37/2014 |
 | Art. 9 Abs. 3, b) | 03.09.2014 | 01.08.2014 | eingefügt | BO/Abl. 37/2014 |

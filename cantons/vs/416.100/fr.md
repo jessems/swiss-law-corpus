@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "416.100"
 title: "Verordnung über die Ausbildungsbeiträge (Stipendien und Ausbildungsdarlehen)"
 lang: "fr"
-version: "2019-07-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/416.100/versions/2530/show_as_json"
+version: "2020-07-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/416.100/versions/2663/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18769"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance<br>sur les allocations de formation (bourses et prêts d'études) \*
 
 (OAF)
 
-du 24.06.2011 (état 01.07.2019)
+du 24.06.2011 (état 01.07.2020)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -103,7 +103,7 @@ ordonne:
 
 <sup>2</sup> Le revenu disponible des parents s'obtient par la différence entre le revenu déterminant, défini à l'article 6 de la présente ordonnance, et les besoins de la famille, défini à l'alinéa 1 du présent article. \*
 
-<sup>3</sup> En cas d'excédent de revenu disponible des parents, la part contributive des parents est calculée en divisant ce revenu par le nombre d’enfants à charge. Lorsque l’un ou les deux parents sont remariés, leur(s) part(s) contributive(s) est réduite de 50 pour cent. \*
+<sup>3</sup> En cas d'excédent de revenu disponible des parents, la part contributive des parents est calculée en divisant ce revenu par le nombre d’enfants à charge; un coefficient, déterminé par le département, peut être appliqué à cette part contributive des parents en fonction des enveloppes budgétaires disponibles. Lorsque l’un ou les deux parents sont remariés, leur(s) part(s) contributive(s) est réduite de 50 pour cent. \*
 
 <sup>4</sup> Si le revenu disponible des parents est négatif, la part contributive des parents est de 0 et la part de la personne en formation au découvert de la famille est calculée en divisant la valeur absolue de ce revenu par le nombre de personnes qui composent la famille et elle est portée en déduction du revenu de la personne en formation. \*
 
@@ -381,6 +381,8 @@ RCV BO/Abl. 27/2011
 | 29.05.2019 | 01.07.2019 | Art. 12 al. 1, c) | modifié | RO/AGS 2019-050 |
 | 29.05.2019 | 01.07.2019 | Art. 13a al. 1 | modifié | RO/AGS 2019-050 |
 | 29.05.2019 | 01.07.2019 | Art. 16 al. 1 | modifié | RO/AGS 2019-050 |
+| 27.05.2020 | 01.07.2020 | Art. 7 al. 3 | modifié | RO/AGS 2020-043 |
+| 27.05.2020 | 01.07.2020 | Art. 9 al. 2 | modifié | RO/AGS 2020-043 |
 
 # Tableau des modifications par disposition
 
@@ -409,6 +411,7 @@ RCV BO/Abl. 27/2011
 | Art. 7 al. 2 | 29.05.2019 | 01.07.2019 | modifié | RO/AGS 2019-050 |
 | Art. 7 al. 3 | 03.09.2014 | 01.08.2014 | modifié | BO/Abl. 37/2014 |
 | Art. 7 al. 3 | 29.05.2019 | 01.07.2019 | modifié | RO/AGS 2019-050 |
+| Art. 7 al. 3 | 27.05.2020 | 01.07.2020 | modifié | RO/AGS 2020-043 |
 | Art. 7 al. 4 | 03.09.2014 | 01.08.2014 | introduit | BO/Abl. 37/2014 |
 | Art. 7 al. 4 | 29.05.2019 | 01.07.2019 | modifié | RO/AGS 2019-050 |
 | Art. 8 al. 1 | 03.09.2014 | 01.08.2014 | modifié | BO/Abl. 37/2014 |
@@ -419,6 +422,7 @@ RCV BO/Abl. 27/2011
 | Art. 8 al. 1, c) | 03.09.2014 | 01.08.2014 | modifié | BO/Abl. 37/2014 |
 | Art. 9 al. 1 | 03.09.2014 | 01.08.2014 | abrogé | BO/Abl. 37/2014 |
 | Art. 9 al. 2 | 03.09.2014 | 01.08.2014 | modifié | BO/Abl. 37/2014 |
+| Art. 9 al. 2 | 27.05.2020 | 01.07.2020 | modifié | RO/AGS 2020-043 |
 | Art. 9 al. 3 | 03.09.2014 | 01.08.2014 | modifié | BO/Abl. 37/2014 |
 | Art. 9 al. 3, a) | 03.09.2014 | 01.08.2014 | introduit | BO/Abl. 37/2014 |
 | Art. 9 al. 3, b) | 03.09.2014 | 01.08.2014 | introduit | BO/Abl. 37/2014 |
