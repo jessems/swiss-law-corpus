@@ -3,26 +3,23 @@ jurisdiction: "BS"
 number: "952.560"
 title: "Verordnung über die Parkraumbewirtschaftung"
 lang: "de"
-version: "2019-03-01"
-source: "https://www.lexfind.ch/tolv/186540/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/240784/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3510"
 format: "pdf"
 ---
 
-952.560
-
 Parkraumbewirtschaftung: Verordnung
 
-Verordnung über die Parkraumbewirtschaftung
+952.560
+
+Verordnung über die Parkraumbewirtschaftung *
 (Parkraumbewirtschaftung, PRBV)
-
-1)
-
-Vom 19. August 2014 (Stand 1. März 2019)
+Vom 19. August 2014 (Stand 1. Juli 2020)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf § 10 des Gesetzes über die Nutzung des öffentlichen Raumes (NöRG) vom 16. Oktober
-2013 2), § 19 des Umweltschutzgesetzes Basel-Stadt vom 13. März 1991 3) und auf das Gesetz über die
-Verwaltungsgebühren vom 9. März 1972 4),
+2013 1), § 19 des Umweltschutzgesetzes Basel-Stadt vom 13. März 1991 2) und auf das Gesetz über die
+Verwaltungsgebühren vom 9. März 1972 3),
 beschliesst:
 
 A. Allgemeines
@@ -30,8 +27,8 @@ A. Allgemeines
 
 Zweck und Geltungsbereich
 
-Diese Verordnung regelt die Nutzung und Bewirtschaftung des Parkraumes auf öffentlichen Ver kehrsflächen (Strassenallmend) in der Stadt Basel. Die Bestimmungen zu Gewerbeparkkarten, Besucherinnen- und Besucherparkkarten, Carsharingparkkarten, Parkkarten für Blaulichtorganisationen,
-Ärztinnen- und Ärzteparkkarten und Spitexparkkarten gelten im ganzen Kantonsgebiet. 5)
+Diese Verordnung regelt die Nutzung und Bewirtschaftung des Parkraumes auf öffentlichen Verkehrsflächen (Strassenallmend) in der Stadt Basel. Die Bestimmungen zu Gewerbeparkkarten, Besucherinnen- und Besucherparkkarten, Carsharingparkkarten, Parkkarten für Blaulichtorganisationen,
+Ärztinnen- und Ärzteparkkarten und Spitexparkkarten gelten im ganzen Kantonsgebiet. *
 2
 Der öffentliche Parkraum ist so zu bewirtschaften, dass die Parkiermöglichkeiten, insbesondere für
 Anwohnerinnen und Anwohner sowie für andere berechtigte Personen, verbessert und der Suchverkehr zum Schutz vor Strassenverkehrslärm und Luftverschmutzung reduziert wird.
@@ -46,7 +43,7 @@ Parkplätze und Parkfelder
 Vorbehältlich anderer Signalisationen und unter Berücksichtigung der bundesrechtlichen Vorschriften ist das Parkieren von Motorwagen auf öffentlichen Verkehrsflächen grundsätzlich gebühren- und
 bewilligungspflichtig und kann zeitlich beschränkt werden.
 2
-… 6)
+…*
 3
 Parkierungsflächen können mittels Parkkarten, Parkscheiben, Parkuhren, Ticketsystemen oder anderer Kontrollmittel bewirtschaftet werden.
 1
@@ -56,32 +53,23 @@ I. Allgemeine Bestimmungen
 § 3
 Parkkarten berechtigen zum Überschreiten der mit Parkscheibe erlaubten Parkzeit in der Blauen Zone
 sowie zum Parkieren an den hierfür speziell signalisierten Örtlichkeiten, sofern nicht die besonderen
-Vorschriften einzelner Parkkarten abweichende Regelungen vorsehen. 7)
+Vorschriften einzelner Parkkarten abweichende Regelungen vorsehen. *
 2
-… 8)
+…*
 3
-… 9)
+…*
+4
+Parkkarten geben keinen Anspruch auf einen Parkplatz; sie befreien nicht von der Bezahlung von
+Parkgebühren auf gebührenpflichtigen Parkfeldern, sofern nichts anderes signalisiert ist.
 1
 
 1)
 2)
 3)
-4)
-5)
-6)
-7)
-8)
-9)
 
-Fassung vom 21. Juni 2016, wirksam seit 1. August 2016 (KB 30.07.2016)
 SG 724.100
 SG 780.100.
 SG 153.800.
-Fassung vom 21. Juni 2016, wirksam seit 1. August 2016 (KB 30.07.2016)
-Aufgehoben am 30. Oktober 2018, in Kraft seit 1. März 2019 (KB 03.11.2018)
-Fassung vom 21. Juni 2016, wirksam seit 1. August 2016 (KB 30.07.2016)
-Aufgehoben am 21. Juni 2016, wirksam seit 1. August 2016 (KB 30.07.2016)
-Aufgehoben am 21. Juni 2016, wirksam seit 1. August 2016 (KB 30.07.2016)
 
 1
 
@@ -89,19 +77,18 @@ Parkraumbewirtschaftung: Verordnung
 
 952.560
 
-Parkkarten geben keinen Anspruch auf einen Parkplatz; sie befreien nicht von der Bezahlung von
-Parkgebühren auf gebührenpflichtigen Parkfeldern, sofern nichts anderes signalisiert ist.
-5
 Parkkarten können in physischer Form oder in Form einer elektronischen Berechtigung erteilt wer den.
 6
-Physisch erteilte Parkkarten sind gut sichtbar hinter der Frontscheibe anzubringen: 10)
-a) 11) …
-b) 12) …
-4
+Physisch erteilte Parkkarten sind gut sichtbar hinter der Frontscheibe anzubringen: *
+a) *
+…
+b) *
+…
+5
 
 Die Anzahl der Parkkarten kann generell oder für eine bestimmte Zone beschränkt werden.
 Wo neben der Parkkarte auch die Parkscheibe vorgeschrieben ist, richtet sich die Verwendung der
-Parkscheibe nach Art. 48 Abs. 4 SSV. 13)
+Parkscheibe nach Art. 48 Abs. 4 SSV. *
 7
 8
 
@@ -114,19 +101,24 @@ Kategorien
 Es bestehen folgende Kategorien von Parkkarten:
 a)
 Anwohnerinnen- und Anwohnerparkkarte für leichte Motorwagen;
-b) 14) …
+b) *
+…
 c)
 Pendlerinnen- und Pendlerparkkarte;
-d) Besucherinnen- und Besucherparkkarte;
+d)
+Besucherinnen- und Besucherparkkarte;
 e)
 Gewerbeparkkarte.
-15)
-f)
+f) *
 Carsharingparkkarte
-g) 16) Parkkarte für Blaulichtorganisationen
-h) 17) Marktparkkarte
-i) 18) Ärztinnen- und Ärzteparkkarte
-j) 19) Spitexparkkarte
+g) *
+Parkkarte für Blaulichtorganisationen
+h) *
+Marktparkkarte
+i) *
+Ärztinnen- und Ärzteparkkarte
+j) *
+Spitexparkkarte
 
 § 5
 
@@ -135,39 +127,26 @@ Anwohnerinnen- und Anwohnerparkkarten für leichte Motorwagen
 Anwohnerinnen- und Anwohnerparkkarten für leichte Motorwagen werden für bestimmte Parkkarten-Zonen (in der Regel Postleitzahlkreise) erteilt.
 2
 Zum Bezug von Anwohnerinnen- und Anwohnerparkkarten für leichte Motorwagen sind berechtigt:
-a) 20) schriftenpolizeilich in Basel-Stadt gemeldete Anwohnerinnen und Anwohner für einen auf ihren Namen und ihre Adresse in der entsprechenden Parkkarten-Zone eingelösten leichten
-Motorwagen, sofern das Fahrzeug in dieser Zone seinen Standort hat;
-21)
-b) ansässige Geschäftsbetriebe für jeden auf ihren Namen und ihre Adresse in der entsprechen den Parkkarten-Zone eingelösten leichten Motorwagen, sofern das Fahrzeug in dieser Zone
-seinen Standort hat. Bei ansässigen oder ausserkantonalen Geschäftsbetrieben mit einem Lenkereintrag im Fahrzeugausweis gilt die im Eintrag genannte Lenkeradresse als Standort des
-Fahrzeuges;
+a) *
+schriftenpolizeilich in Basel-Stadt gemeldete Anwohnerinnen und Anwohner für einen
+auf ihren Namen und ihre Adresse in der entsprechenden Parkkarten-Zone eingelösten
+leichten Motorwagen, sofern das Fahrzeug in dieser Zone seinen Standort hat;
+b) *
+ansässige Geschäftsbetriebe für jeden auf ihren Namen und ihre Adresse in der entsprechenden Parkkarten-Zone eingelösten leichten Motorwagen, sofern das Fahrzeug in dieser Zone seinen Standort hat. Bei ansässigen oder ausserkantonalen Geschäftsbetrieben
+mit einem Lenkereintrag im Fahrzeugausweis gilt die im Eintrag genannte Lenkeradresse
+als Standort des Fahrzeuges;
+c) *
+andere von Parkzeitbeschränkungen in einer Parkkarten-Zone gleichermassen betroffene
+Personen für einen auf ihren Namen eingetragenen leichten Motorwagen, welcher in dieser Zone seinen Standort hat. Als gleichermassen Betroffene gelten Personen, welche auf
+Grund übergeordneter Gesetzgebung nicht verpflichtet sind, ihre Fahrzeuge im Kanton
+Basel-Stadt zu immatrikulieren (z.B. Wochenaufenthalterinnen und -aufenthalter).
 1
 
-10)
-11)
-12)
-13)
-14)
-15)
-16)
-17)
-18)
-19)
-20)
-21)
-
-Fassung vom 30. Oktober 2018, in Kraft seit 1. März 2019 (KB 03.11.2018)
-Aufgehoben am 30. Oktober 2018, in Kraft seit 1. März 2019 (KB 03.11.2018)
-Aufgehoben am 30. Oktober 2018, in Kraft seit 1. März 2019 (KB 03.11.2018)
-Eingefügt am 21. Juni 2016, wirksam seit 1. August 2016 (KB 30.07.2016)
-Aufgehoben am 30. Oktober 2018, in Kraft seit 1. März 2019 (KB 03.11.2018)
-Eingefügt am 21. Juni 2016, wirksam seit 1. August 2016 (KB 30.07.2016)
-Eingefügt am 21. Juni 2016, wirksam seit 1. August 2016 (KB 30.07.2016)
-Eingefügt am 21. Juni 2016, wirksam seit 1. August 2016 (KB 30.07.2016)
-Eingefügt am 21. Juni 2016, wirksam seit 1. August 2016 (KB 30.07.2016)
-Eingefügt am 21. Juni 2016, wirksam seit 1. August 2016 (KB 30.07.2016)
-Fassung vom 30. Oktober 2018, in Kraft seit 1. März 2019 (KB 03.11.2018)
-Fassung vom 21. Juni 2016, wirksam seit 1. August 2016 (KB 30.07.2016)
+Für Fahrzeuggemeinschaften dürfen Personen nach Abs. 2 lit. a und c für einen leichten Motorwagen
+Anwohnerinnen- und Anwohnerparkkarten auf ihre Wohnsitzadresse gemäss Abs. 4 beziehen, sofern
+der leichte Motorwagen auf ein Mitglied der Fahrzeuggemeinschaft eingelöst und keines der Mitglie der Halterin oder Halter eines weiteren leichten Motorwagens ist. Das Verfahren zur Anerkennung als
+Fahrzeuggemeinschaft regelt die Kantonspolizei, Abteilung Verkehr. *
+3
 
 2
 
@@ -175,44 +154,38 @@ Parkraumbewirtschaftung: Verordnung
 
 952.560
 
-c) 22) andere von Parkzeitbeschränkungen in einer Parkkarten-Zone gleichermassen betroffene Personen für einen auf ihren Namen eingetragenen leichten Motorwagen, welcher in dieser Zone
-seinen Standort hat. Als gleichermassen Betroffene gelten Personen, welche auf Grund übergeordneter Gesetzgebung nicht verpflichtet sind, ihre Fahrzeuge im Kanton Basel-Stadt zu
-immatrikulieren (z.B. Wochenaufenthalterinnen und -aufenthalter).
-Für Fahrzeuggemeinschaften dürfen Personen nach Abs. 2 lit. a und c für einen leichten Motorwagen
-Anwohnerinnen- und Anwohnerparkkarten auf ihre Wohnsitzadresse gemäss Abs. 4 beziehen, sofern
-der leichte Motorwagen auf ein Mitglied der Fahrzeuggemeinschaft eingelöst und keines der Mitglieder Halterin oder Halter eines weiteren leichten Motorwagens ist. Das Verfahren zur Anerkennung als
-Fahrzeuggemeinschaft regelt die Kantonspolizei, Abteilung Verkehr. 23)
-4
 Anwohnerinnen- und Anwohnerparkkarten für leichte Motorwagen können für folgende ParkkartenZonen bezogen werden:
-a) 24) für die Zone, in welcher das Fahrzeug seinen Standort oder bei Fahrzeuggemeinschaften das
-Mitglied der Fahrzeuggemeinschaft seinen Wohnsitz hat;
-b) für eine angrenzende Zone, sofern diese auf derselben Rheinseite liegt.
-3
+a) *
+für die Zone, in welcher das Fahrzeug seinen Standort oder bei Fahrzeuggemeinschaften
+das Mitglied der Fahrzeuggemeinschaft seinen Wohnsitz hat;
+b)
+für eine angrenzende Zone, sofern diese auf derselben Rheinseite liegt.
+4
 
 Eine Anwohnerinnen- oder Anwohnerparkkarte für leichte Motorwagen kann höchstens für zwei
-Parkkarten-Zonen erteilt werden. Die Innenstadt-Zone Nr. 4051 kann nicht als angrenzende Parkkar ten-Zone erworben werden.
+Parkkarten-Zonen erteilt werden. Die Innenstadt-Zone Nr. 4051 kann nicht als angrenzende Parkkarten-Zone erworben werden.
 6
 Für Inhaberinnen und Inhaber einer Gewerbeparkkarte kann ausnahmsweise eine Anwohnerinnenoder Anwohnerparkkarte für einen schweren Motorwagen bewilligt werden, falls die Dimension des
 Fahrzeugs ein Parkieren im städtischen Raum zulässt.
 5
 
-§ 6 25)
+§ 6*
 
-Anwohnerinnen- und Anwohnerparkkarten für Motorräder
+…
 
 § 7
 
-Pendlerinnen- und Pendlerparkkarten 26)
+Pendlerinnen- und Pendlerparkkarten 4)
 
 Pendlerinnen- und Pendlerparkkarten werden für bestimmte Parkkarten-Zonen (in der Regel Postleitzahlkreise) erteilt.
 2
-Ansässige Geschäftsbetriebe können Pendlerinnen- oder Pendlerparkkarten für ihre Arbeitnehmerinnen und Arbeitnehmer beziehen, sofern deren Arbeitsweg (Tür-zu-Tür) mit öffentlichen Verkehrsmit teln mehr als 60 Minuten beträgt.
+Ansässige Geschäftsbetriebe können Pendlerinnen- oder Pendlerparkkarten für ihre Arbeitnehmerinnen und Arbeitnehmer beziehen, sofern deren Arbeitsweg (Tür-zu-Tür) mit öffentlichen Verkehrsmitteln mehr als 60 Minuten beträgt.
 3
 Für die Bestimmung des Arbeitsweges ist die bestmögliche Verbindung für die Hin- und Rückreise
 massgebend. Die Bezugsberechtigung wird nach der längeren Reisezeit beurteilt.
 3bis
-Für schwangere Arbeitnehmerinnen können Pendlerinnenparkkarten 27) bezogen werden, auch wenn
-deren Arbeitsweg Tür-zu-Tür mit öffentlichen Verkehrsmitteln weniger als 60 Minuten beträgt. Voraussetzung ist eine ärztliche Bestätigung der Schwangerschaft. 28)
+Für schwangere Arbeitnehmerinnen können Pendlerinnenparkkarten 5) bezogen werden, auch wenn
+deren Arbeitsweg Tür-zu-Tür mit öffentlichen Verkehrsmitteln weniger als 60 Minuten beträgt. Voraussetzung ist eine ärztliche Bestätigung der Schwangerschaft. *
 4
 Die Anzahl der Pendlerinnen- und Pendlerparkkarten wird auf 20% der Arbeitnehmerinnen und
 Arbeitnehmer eines Geschäftsbetriebes begrenzt; pro Geschäftsbetrieb können mindestens eine bis
@@ -221,30 +194,10 @@ maximal 50 Pendlerinnen- oder Pendlerparkkarten bezogen werden.
 Die Pendlerinnen- und Pendlerparkkarten können bezogen werden für:
 a)
 jeden auf eine Arbeitnehmerin oder einen Arbeitnehmer eingelösten leichten Motorwagen;
-b) jeden leichten Motorwagen des Geschäftsbetriebes (Firmenfahrzeug), sofern der Fahrzeugstandort gemäss Fahrzeugausweis beim Wohnsitz der Arbeitnehmerin oder des Arbeitnehmers liegt.
+b)
+jeden leichten Motorwagen des Geschäftsbetriebes (Firmenfahrzeug), sofern der Fahrzeugstandort gemäss Fahrzeugausweis beim Wohnsitz der Arbeitnehmerin oder des
+Arbeitnehmers liegt.
 1
-
-22)
-23)
-24)
-25)
-26)
-27)
-28)
-
-Fassung vom 30. Oktober 2018, in Kraft seit 1. März 2019 (KB 03.11.2018)
-Fassung vom 30. Oktober 2018, in Kraft seit 1. März 2019 (KB 03.11.2018)
-Fassung vom 30. Oktober 2018, in Kraft seit 1. März 2019 (KB 03.11.2018)
-Aufgehoben am 30. Oktober 2018, in Kraft seit 1. März 2019 (KB 03.11.2018)
-§ 7 Titel: Redaktionell berichtigt (Pendlerinnen- und Pendlerkarten in Pendlerinnen- und Pendlerparkkarten).
-§ 7 Abs. 3bis: Redaktionell berichtigt (Pendlerinnenkarten in Pendlerinnenparkkarten).
-Eingefügt am 17. März 2015, wirksam seit 29. März 2015 (KB 28.03.2015)
-
-3
-
-Parkraumbewirtschaftung: Verordnung
-
-952.560
 
 Pendlerinnen- und Pendlerparkkarten können entweder für die Parkkarten-Zone, in welcher der Geschäftsbetrieb Standort hat, oder für eine angrenzende Parkkarten-Zone bezogen werden, sofern diese
 auf derselben Rheinseite liegt. Die Innenstadt-Zone Nr. 4051 kann nicht als angrenzende ParkkartenZone erworben werden.
@@ -259,22 +212,33 @@ Mit Besucherinnen- und Besucherparkkarten ist das Parkieren von Motorwagen in al
 Der Bezug von Besucherinnen- und Besucherparkkarten ist für jede Person voraussetzungslos möglich.
 1
 
+4)
+5)
+
+§ 7 Titel: Redaktionell berichtigt (Pendlerinnen- und Pendlerkarten in Pendlerinnen- und Pendlerparkkarten).
+§ 7 Abs. 3bis: Redaktionell berichtigt (Pendlerinnenkarten in Pendlerinnenparkkarten).
+
+3
+
+Parkraumbewirtschaftung: Verordnung
+
 § 9
+
+952.560
 
 Gewerbeparkkarten
 
-Für die Dauer der externen Arbeitsverrichtung ist das Parkieren mit Gewerbeparkkarten im Kantons gebiet wie folgt erlaubt: 29)
+Für die Dauer der externen Arbeitsverrichtung ist das Parkieren mit Gewerbeparkkarten im Kantonsgebiet wie folgt erlaubt: *
 a)
 in allen blauen Zonen;
-30)
-b) auf gebührenfreien signalisierten oder markierten Parkflächen, welche ein Parkieren von 90
-Minuten und länger zulassen;
-31)
-c)
-auf Parkflächen für das Parkieren gegen Gebühr, welche ein Parkieren von 90 Minuten und
-länger zulassen;
-d) in Parkverbotszonen, in denen das Parkieren nicht aufgrund bundesrechtlicher Vorschriften
-verboten ist, für maximal vier Stunden. Der Beginn der Parkzeit ist mit der Parkscheibe anzuzeigen.
+b) *
+auf gebührenfreien signalisierten oder markierten Parkflächen, welche ein Parkieren von
+90 Minuten und länger zulassen;
+c) *
+auf Parkflächen für das Parkieren gegen Gebühr, welche ein Parkieren von 90 Minuten
+und länger zulassen;
+d)
+in Parkverbotszonen, in denen das Parkieren nicht aufgrund bundesrechtlicher Vorschriften verboten ist, für maximal vier Stunden. Der Beginn der Parkzeit ist mit der Parkscheibe anzuzeigen.
 1
 
 Zum Bezug von Gewerbeparkkarten sind Handwerks- und Gewerbebetriebe, Servicemontagebetriebe
@@ -290,7 +254,7 @@ Das Fahrzeug muss während der Nutzung der Gewerbeparkkarte gut sichtbar mit dem
 Betriebs beschriftet sein.
 2
 
-§ 9bis 32)
+§ 9bis *
 
 Carsharingparkkarten
 
@@ -306,23 +270,7 @@ Das Fahrzeug muss während der Nutzung der Carsharingparkkarte gut sichtbar mit 
 Betriebs beschriftet sein.
 1
 
-29)
-30)
-31)
-32)
-
-Fassung vom 21. Juni 2016, wirksam seit 1. August 2016 (KB 30.07.2016)
-Fassung vom 21. Juni 2016, wirksam seit 1. August 2016 (KB 30.07.2016)
-Fassung vom 21. Juni 2016, wirksam seit 1. August 2016 (KB 30.07.2016)
-Eingefügt am 21. Juni 2016, wirksam seit 1. August 2016 (KB 30.07.2016)
-
-4
-
-Parkraumbewirtschaftung: Verordnung
-
-§ 9ter 33)
-
-952.560
+§ 9ter *
 
 Parkkarten für Blaulichtorganisationen
 
@@ -331,29 +279,36 @@ Kantonsgebiet in allen blauen Zonen sowie an den speziell signalisierten Örtlic
 2
 Zum Bezug sind berechtigt
 a)
-die Blaulichtorganisationen und die Staatsanwaltschaft des Kantons Basel-Stadt für die auf
-ihre Organisationen im Kanton Basel-Stadt eingelösten zivilen leichten Motorwagen, mit denen regelmässig Pikettdienste und Einsätze absolviert werden;
-b) Organisationen und Dienststellen mit polizeilichen Aufgaben (insbesondere Gewässerschutzpolizei, Rheinschifffahrtspolizei, Werkfeuerwehren) für die auf ihre Organisation bzw.
-Dienststelle in Basel-Stadt eingelösten zivilen leichten Motorwagen, mit denen regelmässig
-Pikettdienste absolviert werden.
+die Blaulichtorganisationen und die Staatsanwaltschaft des Kantons Basel-Stadt für die
+auf ihre Organisationen im Kanton Basel-Stadt eingelösten zivilen leichten Motorwagen,
+mit denen regelmässig Pikettdienste und Einsätze absolviert werden;
+b)
+Organisationen und Dienststellen mit polizeilichen Aufgaben (insbesondere Gewässerschutzpolizei, Rheinschifffahrtspolizei, Werkfeuerwehren) für die auf ihre Organisation
+bzw. Dienststelle in Basel-Stadt eingelösten zivilen leichten Motorwagen, mit denen regelmässig Pikettdienste absolviert werden.
 1
 
 3
 
 Die Parkkarte gilt nur für Mitarbeitende im Pikettdienst oder während des Einsatzes am Einsatzort.
 
-§ 9quater 34)
+4
+
+Parkraumbewirtschaftung: Verordnung
+
+§ 9quater *
+
+952.560
 
 Marktparkkarten
 
 Für die Dauer der eigenen Markt-Tätigkeit ist das Parkieren von Motorwagen an den speziell dafür
-signalisierten Örtlichkeiten mit einer Marktparkkarte unter Beachtung der signalisierten zeitlichen Be fristung erlaubt.
+signalisierten Örtlichkeiten mit einer Marktparkkarte unter Beachtung der signalisierten zeitlichen Befristung erlaubt.
 2
 Zum Bezug von Marktparkkarten für einen Motorwagen berechtigt sind Marktfahrerinnen und
 Marktfahrer, welche eine Jahres-Marktbewilligung der Abteilung Messen und Märkte des Präsidialdepartementes besitzen.
 1
 
-§ 9quinquies 35)
+§ 9quinquies *
 
 Ärztinnen- und Ärzteparkkarten
 
@@ -361,74 +316,59 @@ Während des Pikettdienstes sowie für die Dauer eines Patientinnen- oder Patien
 Kantonsgebiet wie folgt erlaubt, wobei der Beginn der Parkzeit in allen Fällen mit der Parkscheibe an zuzeigen ist:
 a)
 in allen blauen Zonen für maximal zwei Stunden;
-b) auf gebührenfreien signalisierten oder markierten Parkflächen, welche ein Parkieren von 90
-Minuten und länger zulassen, für maximal zwei Stunden;
+b)
+auf gebührenfreien signalisierten oder markierten Parkflächen, welche ein Parkieren von
+90 Minuten und länger zulassen, für maximal zwei Stunden;
 c)
-auf Parkflächen für das Parkieren gegen Gebühr, welche ein Parkieren von 90 Minuten und
-länger zulassen, für maximal zwei Stunden;
-d) in Parkverbotszonen, in denen das Parkieren nicht aufgrund bundesrechtlicher Vorschriften
-verboten ist, für maximal eine Stunde.
+auf Parkflächen für das Parkieren gegen Gebühr, welche ein Parkieren von 90 Minuten
+und länger zulassen, für maximal zwei Stunden;
+d)
+in Parkverbotszonen, in denen das Parkieren nicht aufgrund bundesrechtlicher Vorschriften verboten ist, für maximal eine Stunde.
 1
 
 Zum Bezug von Ärztinnen- und Ärzteparkkarten berechtigt sind praktizierende Ärztinnen und Ärzte,
-welche regelmässig Pikettdienste oder Hausbesuche bei im Kanton Basel-Stadt wohnhaften Patientinnen und Patienten leisten. 36)
+welche regelmässig Pikettdienste oder Hausbesuche bei im Kanton Basel-Stadt wohnhaften Patientinnen und Patienten leisten. *
 3
 Die Ärztinnen- und Ärzteparkkarte gilt nur für einen auf den Namen und Adresse der Ärztin oder des
 Arztes bzw. auf die Praxis eingelösten leichten Motorwagen und darf nur von der Ärztin oder dem
 Arzt im Pikettdienst oder während des Hausbesuches am Einsatzort verwendet werden.
 2
 
-§ 9sexies 37)
+§ 9sexies *
 
 Spitexparkkarten
 
 Während des Pikettdienstes sowie für die Dauer des Dienstleistungseinsatzes ist das Parkieren mit ei ner Spitexparkkarte im ganzen Kantonsgebiet wie folgt erlaubt:
 a)
 in allen blauen Zonen;
+b)
+auf gebührenfreien signalisierten oder markierten Parkflächen, welche ein Parkieren von
+90 Minuten und länger zulassen;
+c)
+auf Parkflächen für das Parkieren gegen Gebühr, welche ein Parkieren von 90 Minuten
+und länger zulassen;
+d)
+in Parkverbotszonen, in denen das Parkieren nicht aufgrund bundesrechtlicher Vorschriften verboten ist, für maximal vier Stunden. Der Beginn der Parkzeit ist mit der Parkscheibe anzuzeigen.
 1
 
-33)
-34)
-35)
-36)
-37)
+2
 
-Eingefügt am 21. Juni 2016, wirksam seit 1. August 2016 (KB 30.07.2016)
-Eingefügt am 21. Juni 2016, wirksam seit 1. August 2016 (KB 30.07.2016)
-Eingefügt am 21. Juni 2016, wirksam seit 1. August 2016 (KB 30.07.2016)
-Fassung vom 30. Oktober 2018, in Kraft seit 1. März 2019 (KB 03.11.2018)
-Eingefügt am 21. Juni 2016, wirksam seit 1. August 2016 (KB 30.07.2016)
-
+Zum Bezug von Spitexparkkarten berechtigt sind
+a)
+spitalexterne Pflege-, Betreuungs- und Haushaltsunterstützungsdienste für ihr Fachpersonal mit regelmässigen Dienstleistungen im Kanton Basel-Stadt;
+b)
+freiberufliche Spitexdienstleisterinnen bzw. -dienstleister (mit Berufsbewilligung und
+Konkordatsnummer) für regelmässige Dienstleistungen im Kanton Basel-Stadt;
+c)
+schriftenpolizeilich im Kanton Basel-Stadt gemeldete pflege-, betreuungs- oder unterstützungsbedürftige Personen für ihr für diese Dienstleistungen von der Invalidenversicherung oder Krankenkasse bzw. einer öffentlichen Amtsstelle bezahltes Personal;
+d)
+freiberufliche Geburtshelferinnen bzw. -helfer (Hebammen mit Berufsbewilligung), welche regelmässig im Kanton Basel-Stadt bei Hausgeburten und der Wochenbettnachsorge
+Hilfe leisten.
 5
 
 Parkraumbewirtschaftung: Verordnung
 
-b)
-c)
-d)
-
-2
-
 952.560
-
-auf gebührenfreien signalisierten oder markierten Parkflächen, welche ein Parkieren von 90
-Minuten und länger zulassen;
-auf Parkflächen für das Parkieren gegen Gebühr, welche ein Parkieren von 90 Minuten und
-länger zulassen;
-in Parkverbotszonen, in denen das Parkieren nicht aufgrund bundesrechtlicher Vorschriften
-verboten ist, für maximal vier Stunden. Der Beginn der Parkzeit ist mit der Parkscheibe anzuzeigen.
-
-Zum Bezug von Spitexparkkarten berechtigt sind
-a)
-spitalexterne Pflege-, Betreuungs- und Haushaltsunterstützungsdienste für ihr Fachpersonal
-mit regelmässigen Dienstleistungen im Kanton Basel-Stadt;
-b) freiberufliche Spitexdienstleisterinnen bzw. -dienstleister (mit Berufsbewilligung und Konkordatsnummer) für regelmässige Dienstleistungen im Kanton Basel-Stadt;
-c)
-schriftenpolizeilich im Kanton Basel-Stadt gemeldete pflege-, betreuungs- oder unterstützungsbedürftige Personen für ihr für diese Dienstleistungen von der Invalidenversicherung
-oder Krankenkasse bzw. einer öffentlichen Amtsstelle bezahltes Personal;
-d) freiberufliche Geburtshelferinnen bzw. -helfer (Hebammen mit Berufsbewilligung), welche
-regelmässig im Kanton Basel-Stadt bei Hausgeburten und der Wochenbettnachsorge Hilfe
-leisten.
 
 Die Spitexparkkarte gilt nur für einen auf den Namen und die Adresse der Dienstleisterin oder des
 Dienstleisters bzw. der Institution eingelösten leichten Motorwagen und darf nur von der Dienstleisterin oder dem Dienstleister im Pikettdienst oder während des Hausbesuches am Einsatzort verwendet
@@ -445,42 +385,24 @@ mit geeigneten Mitteln nachzuweisen. Sie hat dabei vollständige und wahre Angab
 3
 Zur Prüfung der Bezugsberechtigung von Parkkarten nach § 9 quinquies kann die Abteilung Verkehr die
 medizinischen Dienste des Gesundheitsdepartements schriftlich oder mündlich und unter Vorlage von
-Gesuchsunterlagen konsultieren. 38)
+Gesuchsunterlagen konsultieren. *
 1
 
 IV. Gültigkeit
 § 11
 
-Gültigkeit von Parkkarten 39)
+Gültigkeit von Parkkarten *
 
 Parkkarten für Motorwagen - mit Ausnahme der Besucherinnen- und Besucherparkkarten - gelten
 grundsätzlich für ein Jahr; mit Ausnahme der Marktparkkarte können sie auch monatsweise bezogen
-werden. Pendlerinnenparkkarten für schwangere Arbeitnehmerinnen gelten für maximal sechs Monate. 40)
+werden. Pendlerinnenparkkarten für schwangere Arbeitnehmerinnen gelten für maximal sechs Monate. *
 2
-Das Datum für den Beginn der Gültigkeit von Parkkarten für Motorwagen ist frei wählbar. Ausgenommen hiervon ist die Marktparkkarte, welche für ein Kalenderjahr gilt. 41)
+Das Datum für den Beginn der Gültigkeit von Parkkarten für Motorwagen ist frei wählbar. Ausgenommen hiervon ist die Marktparkkarte, welche für ein Kalenderjahr gilt. *
 3
-… 42)
+…*
 1
 
-38)
-39)
-40)
-41)
-42)
-
-Eingefügt am 30. Oktober 2018, in Kraft seit 1. März 2019 (KB 03.11.2018)
-Fassung vom 21. Juni 2016, wirksam seit 1. August 2016 (KB 30.07.2016)
-Fassung vom 21. Juni 2016, wirksam seit 1. August 2016 (KB 30.07.2016)
-Fassung vom 21. Juni 2016, wirksam seit 1. August 2016 (KB 30.07.2016)
-Aufgehoben am 30. Oktober 2018, in Kraft seit 1. März 2019 (KB 03.11.2018)
-
-6
-
-Parkraumbewirtschaftung: Verordnung
-
 § 12
-
-952.560
 
 Änderung und Wegfall der Bezugsvoraussetzungen
 
@@ -494,14 +416,14 @@ Bei einem Zonenwechsel kann die erteilte Parkkarte gegen eine neue, für den gle
 Erlöschen und Entzug der Parkkarte
 
 Die Parkkarte verliert ihre Gültigkeit oder kann von der ausstellenden Behörde entzogen werden,
-wenn die Voraussetzungen für eine Erteilung nicht mehr bestehen. 43)
+wenn die Voraussetzungen für eine Erteilung nicht mehr bestehen. *
 2
 Die Parkkarte kann entzogen werden, wenn eine allfällige Änderung nicht innert der 14-tägigen Frist
-gemeldet wurde. 44)
+gemeldet wurde. *
 3
-Die Parkkarte wird mit einer Sperrfrist von sechs, im Wiederholungsfalle von zwölf Monaten entzo gen, wenn die Parkkarte missbräuchlich verwendet wurde. 45)
+Die Parkkarte wird mit einer Sperrfrist von sechs, im Wiederholungsfalle von zwölf Monaten entzo gen, wenn die Parkkarte missbräuchlich verwendet wurde. *
 4
-Bei Entzug der Parkkarte besteht kein Recht auf anteilsmässige Rückerstattung. 46)
+Bei Entzug der Parkkarte besteht kein Recht auf anteilsmässige Rückerstattung. *
 1
 
 § 14
@@ -515,203 +437,120 @@ Die Halbtages-Parkkarte kann als Vormittags-Parkkarte (gültig bis 13.00 Uhr) od
 1
 2
 
+6
+
+Parkraumbewirtschaftung: Verordnung
+
+952.560
+
 V. Gebühren für Parkkarten
 § 15
 1
 
-Gebühren für Monats- und Jahresparkkarten 47)
+Gebühren für Monats- und Jahresparkkarten *
 
-Für die Parkkarten gelten folgende Nutzungsgebühren: 48)
-a) 49) Für die Anwohnerinnen- und Anwohnerparkkarte für schriftenpolizeilich gemeldete Anwohnerinnen und Anwohner sowie ansässige Geschäftsbetriebe (§ 5 Abs. 2 lit. a und b, Preis pro
-Parkkarten-Zone)
-1. 50)
+Für die Parkkarten gelten folgende Nutzungsgebühren: *
+a) *
+Für die Anwohnerinnen- und Anwohnerparkkarte für schriftenpolizeilich gemeldete Anwohnerinnen und Anwohner sowie ansässige Geschäftsbetriebe (§ 5 Abs. 2 lit. a und b,
+Preis pro Parkkarten-Zone)
+1. *
 Fr. 22
 pro Monat
-51)
-2.
+2. *
 …
-3. 52) …
-b) 53) Für die Anwohnerinnen- und Anwohnerparkkarte für gleichermassen betroffene Personen (§
-5 Abs. 2 lit. c, Preis pro Parkkarten-Zone)
-1. 54)
+3. *
+…
+b) *
+Für die Anwohnerinnen- und Anwohnerparkkarte für gleichermassen betroffene Personen
+(§ 5 Abs. 2 lit. c, Preis pro Parkkarten-Zone)
+1. *
 Fr. 44
 pro Monat
 c)
 Für die Pendlerinnen- und Pendlerparkkarte
-1. 55)
+1. *
 Fr. 70
 pro Monat
-2. 56) …
-3. 57) …
-58)
-d) …
-
-43)
-44)
-45)
-46)
-47)
-48)
-49)
-50)
-51)
-52)
-53)
-54)
-55)
-56)
-57)
-58)
-
-Fassung vom 21. Juni 2016, wirksam seit 1. August 2016 (KB 30.07.2016)
-Eingefügt am 21. Juni 2016, wirksam seit 1. August 2016 (KB 30.07.2016)
-Eingefügt am 21. Juni 2016, wirksam seit 1. August 2016 (KB 30.07.2016)
-Eingefügt am 21. Juni 2016, wirksam seit 1. August 2016 (KB 30.07.2016)
-Fassung vom 30. Oktober 2018, in Kraft seit 1. Januar 2019 (KB 03.11.2018)
-Fassung vom 30. Oktober 2018, in Kraft seit 1. März 2019 (KB 03.11.2018)
-Fassung vom 30. Oktober 2018, in Kraft seit 1. Januar 2019 (KB 03.11.2018)
-Fassung vom 30. Oktober 2018, in Kraft seit 1. Januar 2019 (KB 03.11.2018)
-Aufgehoben am 30. Oktober 2018, in Kraft seit 1. Januar 2019 (KB 03.11.2018)
-Aufgehoben am 30. Oktober 2018, in Kraft seit 1. Januar 2019 (KB 03.11.2018)
-Fassung vom 30. Oktober 2018, in Kraft seit 1. Januar 2019 (KB 03.11.2018)
-Fassung vom 30. Oktober 2018, in Kraft seit 1. Januar 2019 (KB 03.11.2018)
-Fassung vom 30. Oktober 2018, in Kraft seit 1. Januar 2019 (KB 03.11.2018)
-Aufgehoben am 30. Oktober 2018, in Kraft seit 1. Januar 2019 (KB 03.11.2018)
-Aufgehoben am 30. Oktober 2018, in Kraft seit 1. Januar 2019 (KB 03.11.2018)
-Aufgehoben am 30. Oktober 2018, in Kraft seit 1. März 2019 (KB 03.11.2018)
-
-7
-
-Parkraumbewirtschaftung: Verordnung
-
-Für die Gewerbeparkkarte
-1. 59)
-Fr. 15
-2. 60) …
-3. 61) …
-62)
-f)
-Für die Carsharingparkkarte
-1. 63)
-Fr. 47.50
-64)
-2.
+2. *
 …
-3. 65) …
-g) 66) Für Parkkarten der Blaulichtorganisationen
-1. 67)
-Fr. 20
-68)
-2.
+3. *
 …
-3. 69) …
-h) 70) Für die Marktparkkarte
-1. 71)
-Fr. 60
-72)
-i)
-Für die Ärztinnen- und Ärzteparkkarte
-1. 73)
-Fr. 15
-74)
-2.
+d) *
 …
-3. 75) …
-j) 76) Für die Spitexparkkarte
-1. 77)
-Fr. 15
-78)
-2.
-…
-3. 79) …
-
-952.560
-
 e)
-
+Für die Gewerbeparkkarte
+1. *
+Fr. 15
 pro Monat
-
+2. *
+…
+3. *
+…
+f) *
+Für die Carsharingparkkarte
+1. *
+Fr. 47.50
 pro Monat
-
+2. *
+…
+3. *
+…
+g) *
+Für Parkkarten der Blaulichtorganisationen
+1. *
+Fr. 20
 pro Monat
-
+2. *
+…
+3. *
+…
+h) *
+Für die Marktparkkarte
+1. *
+Fr. 60
 pro Jahr
+i) *
+Für die Ärztinnen- und Ärzteparkkarte
+1. *
+Fr. 15
 pro Monat
-
+2. *
+…
+3. *
+…
+j) *
+Für die Spitexparkkarte
+1. *
+Fr. 15
 pro Monat
+2. *
+…
+3. *
+…
 
 Für das Ausstellen und Ändern einer Parkkarte sowie für das Erstellen eines Duplikates wird eine
-Bearbeitungsgebühr von Fr. 20 erhoben. 80)
+Bearbeitungsgebühr von Fr. 20 erhoben. *
 3
 Wird eine Parkkarte vor Ablauf der Gültigkeit zurückgegeben, so wird die Nutzungsgebühr für gan ze, nicht beanspruchte Monate, abzüglich einer Bearbeitungsgebühr von Fr. 20, zurückerstattet.
-Bei der Marktparkkarte ist eine Rückzahlung der Gebühr ausgeschlossen. 81)
+Bei der Marktparkkarte ist eine Rückzahlung der Gebühr ausgeschlossen. *
 2
 
-§ 15 bis 82)
+§ 15 bis *
 
 Gebühren für Halbtages- und Tagesparkkarten
 
 Für die Besucherinnen- und Besucherparkkarte wird eine Gebühr von Fr. 20 pro Tag und Fr. 12 pro
 Halbtag erhoben.
-2
-Pro Fahrzeug können pro Kalenderjahr bis zu 12 kontrollschildgebundene Besucherinnen- und Besucherparkkarten zum halben Preis bezogen werden.
 1
 
-59)
-60)
-61)
-62)
-63)
-64)
-65)
-66)
-67)
-68)
-69)
-70)
-71)
-72)
-73)
-74)
-75)
-76)
-77)
-78)
-79)
-80)
-81)
-82)
-
-Fassung vom 30. Oktober 2018, in Kraft seit 1. Januar 2019 (KB 03.11.2018)
-Aufgehoben am 30. Oktober 2018, in Kraft seit 1. Januar 2019 (KB 03.11.2018)
-Aufgehoben am 30. Oktober 2018, in Kraft seit 1. Januar 2019 (KB 03.11.2018)
-Eingefügt am 21. Juni 2016, wirksam seit 1. August 2016 (KB 30.07.2016)
-Fassung vom 30. Oktober 2018, in Kraft seit 1. Januar 2019 (KB 03.11.2018)
-Aufgehoben am 30. Oktober 2018, in Kraft seit 1. Januar 2019 (KB 03.11.2018)
-Aufgehoben am 30. Oktober 2018, in Kraft seit 1. Januar 2019 (KB 03.11.2018)
-Eingefügt am 21. Juni 2016, wirksam seit 1. August 2016 (KB 30.07.2016)
-Fassung vom 30. Oktober 2018, in Kraft seit 1. Januar 2019 (KB 03.11.2018)
-Aufgehoben am 30. Oktober 2018, in Kraft seit 1. Januar 2019 (KB 03.11.2018)
-Aufgehoben am 30. Oktober 2018, in Kraft seit 1. Januar 2019 (KB 03.11.2018)
-Eingefügt am 21. Juni 2016, wirksam seit 1. August 2016 (KB 30.07.2016)
-Fassung vom 30. Oktober 2018, in Kraft seit 1. Januar 2019 (KB 03.11.2018)
-Eingefügt am 21. Juni 2016, wirksam seit 1. August 2016 (KB 30.07.2016)
-Fassung vom 30. Oktober 2018, in Kraft seit 1. Januar 2019 (KB 03.11.2018)
-Aufgehoben am 30. Oktober 2018, in Kraft seit 1. Januar 2019 (KB 03.11.2018)
-Aufgehoben am 30. Oktober 2018, in Kraft seit 1. Januar 2019 (KB 03.11.2018)
-Eingefügt am 21. Juni 2016, wirksam seit 1. August 2016 (KB 30.07.2016)
-Fassung vom 30. Oktober 2018, in Kraft seit 1. Januar 2019 (KB 03.11.2018)
-Aufgehoben am 30. Oktober 2018, in Kraft seit 1. Januar 2019 (KB 03.11.2018)
-Aufgehoben am 30. Oktober 2018, in Kraft seit 1. Januar 2019 (KB 03.11.2018)
-Fassung vom 30. Oktober 2018, in Kraft seit 1. März 2019 (KB 03.11.2018)
-Fassung vom 30. Oktober 2018, in Kraft seit 1. März 2019 (KB 03.11.2018)
-Eingefügt am 30. Oktober 2018, in Kraft seit 1. März 2019 (KB 03.11.2018)
-
-8
+7
 
 Parkraumbewirtschaftung: Verordnung
 
 952.560
+
+Pro Fahrzeug können pro Kalenderjahr bis zu 12 kontrollschildgebundene Besucherinnen- und Besucherparkkarten zum halben Preis bezogen werden.
+2
 
 VI. Gewerbeparkkarten im Paket
 § 16
@@ -720,7 +559,7 @@ Im Rahmen seiner Zuständigkeit kann der Regierungsrat Vereinbarungen mit andere
 
 VII. Rechtsmittel
 § 17
-Gegen Entscheide der Kantonspolizei kann an das Justiz- und Sicherheitsdepartement rekurriert wer den. Im Übrigen gelten die Bestimmungen von § 41 ff. des Gesetzes betreffend die Organisation des
+Gegen Entscheide der Kantonspolizei kann an das Justiz- und Sicherheitsdepartement rekurriert werden. Im Übrigen gelten die Bestimmungen von § 41 ff. des Gesetzes betreffend die Organisation des
 Regierungsrates und der Verwaltung des Kantons Basel-Stadt vom 22. April 1976.
 1
 
@@ -737,7 +576,8 @@ Für das längerdauernde Parkieren werden Parkgebühren in drei Tarifstufen erho
 a)
 Gebiet A: hoher Preisdruck
 Fr. 3 / h
-b) Gebiet B: mittlerer Preisdruck
+b)
+Gebiet B: mittlerer Preisdruck
 Fr. 2 / h
 c)
 Gebiet C: niedriger Preisdruck
@@ -747,19 +587,21 @@ Fr. 1 / h
 Der Kanton orientiert sich bei den Parkgebühren für gebührenpflichtige Parkplätze an Kantonsstrassen in den Landgemeinden an den Gebührentarifen der Gemeinden.
 4
 Die Gebiete sind im Plan des Bau- und Verkehrsdepartements, Amt für Mobilität, Nr. 2012–01d vom
-21.11.2017 dargestellt. 83) 84)
+21.11.2017 dargestellt. 6) *
 3
 
-§ 19 85)
+§ 19 *
 
-Motorräder
+…
 
 D. Strafbestimmung
 § 20
 
 Strafbestimmung
 
-Widerhandlungen gegen Vorschriften dieser Verordnung oder gegen Verfügungen, die in Anwendung dieser Verordnung erlassen werden, werden gemäss § 23 des kantonalen Übertretungsstrafgesetzes vom 15. Juni 1978 bestraft, soweit nicht eidgenössische Strafbestimmungen Anwendung finden.
+Widerhandlungen gegen Vorschriften dieser Verordnung oder gegen Verfügungen, die in Anwendung dieser Verordnung erlassen werden, werden mit Busse bestraft. Vorbehalten bleiben die
+einschlägigen Bestimmungen des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937 und
+des Strassenverkehrsgesetzes (SVG) vom 19. Dezember 1958. *
 1
 
 E. Übergangs- und Schlussbestimmungen
@@ -767,22 +609,16 @@ E. Übergangs- und Schlussbestimmungen
 1
 2
 
+6)
+
 Übergangsbestimmung
 
 Nach bisherigem Recht ausgestellte Parkkarten behalten ihre Gültigkeit bis zu ihrem Ablauf.
-… 86)
-
-83)
-84)
-85)
-86)
+…*
 
 § 18 Abs. 4: Der Gebietsplan wird auf der Internetseite des Amts für Mobilität, BVD, publiziert.
-Fassung vom 30. Oktober 2018, in Kraft seit 1. März 2019 (KB 03.11.2018)
-Aufgehoben am 30. Oktober 2018, in Kraft seit 1. März 2019 (KB 03.11.2018)
-Aufgehoben am 30. Oktober 2018, in Kraft seit 1. März 2019 (KB 03.11.2018)
 
-9
+8
 
 Parkraumbewirtschaftung: Verordnung
 
@@ -793,4 +629,1844 @@ Diese Teilrevision ist zu publizieren. Sie wird mit Ausnahme von § 15 Abs. 1 li
 Abs. 2 und Abs. 3 am 1. März 2019 in Kraft gesetzt. § 15 Abs. 1 lit. a – c und lit. e – j, Abs. 2 und
 Abs. 3 wird am 1. Januar 2019 in Kraft gesetzt.
 
+9
+
+952.560
+
+Parkraumbewirtschaftung: Verordnung
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+19.08.2014
+
+01.01.2015
+
+Erlass
+
+Erstfassung
+
+KB 23.08.2014
+
+17.03.2015
+
+29.03.2015
+
+§ 7 Abs. 3bis
+
+eingefügt
+
+KB 28.03.2015
+
+17.03.2015
+
+29.03.2015
+
+§ 11 Abs. 1
+
+geändert
+
+KB 28.03.2015
+
+21.06.2016
+
+01.08.2016
+
+Erlasstitel
+
+geändert
+
+KB 30.07.2016
+
+21.06.2016
+
+01.08.2016
+
+§ 1 Abs. 1
+
+geändert
+
+KB 30.07.2016
+
+21.06.2016
+
+01.08.2016
+
+§ 3 Abs. 1
+
+geändert
+
+KB 30.07.2016
+
+21.06.2016
+
+01.08.2016
+
+§ 3 Abs. 2
+
+aufgehoben
+
+KB 30.07.2016
+
+21.06.2016
+
+01.08.2016
+
+§ 3 Abs. 3
+
+aufgehoben
+
+KB 30.07.2016
+
+21.06.2016
+
+01.08.2016
+
+§ 3 Abs. 8
+
+eingefügt
+
+KB 30.07.2016
+
+21.06.2016
+
+01.08.2016
+
+§ 4 Abs. 1, lit. f)
+
+eingefügt
+
+KB 30.07.2016
+
+21.06.2016
+
+01.08.2016
+
+§ 4 Abs. 1, lit. g)
+
+eingefügt
+
+KB 30.07.2016
+
+21.06.2016
+
+01.08.2016
+
+§ 4 Abs. 1, lit. h)
+
+eingefügt
+
+KB 30.07.2016
+
+21.06.2016
+
+01.08.2016
+
+§ 4 Abs. 1, lit. i)
+
+eingefügt
+
+KB 30.07.2016
+
+21.06.2016
+
+01.08.2016
+
+§ 4 Abs. 1, lit. j)
+
+eingefügt
+
+KB 30.07.2016
+
+21.06.2016
+
+01.08.2016
+
+§ 5 Abs. 2, lit. b)
+
+geändert
+
+KB 30.07.2016
+
+21.06.2016
+
+01.08.2016
+
+§ 6 Abs. 3, lit. b)
+
+geändert
+
+KB 30.07.2016
+
+21.06.2016
+
+01.08.2016
+
+§ 6 Abs. 3, lit. c)
+
+geändert
+
+KB 30.07.2016
+
+21.06.2016
+
+01.08.2016
+
+§ 9 Abs. 1
+
+geändert
+
+KB 30.07.2016
+
+21.06.2016
+
+01.08.2016
+
+§ 9 Abs. 1, lit. b)
+
+geändert
+
+KB 30.07.2016
+
+21.06.2016
+
+01.08.2016
+
+§ 9 Abs. 1, lit. c)
+
+geändert
+
+KB 30.07.2016
+
+21.06.2016
+
+01.08.2016
+
+§9
+
+bis
+
+eingefügt
+
+KB 30.07.2016
+
+21.06.2016
+
+01.08.2016
+
+§ 9ter
+
+eingefügt
+
+KB 30.07.2016
+
+21.06.2016
+
+01.08.2016
+
+§9
+
+quater
+
+eingefügt
+
+KB 30.07.2016
+
+21.06.2016
+
+01.08.2016
+
+§ 9quinquies
+
+eingefügt
+
+KB 30.07.2016
+
+21.06.2016
+
+01.08.2016
+
+§9
+
+eingefügt
+
+KB 30.07.2016
+
+21.06.2016
+
+01.08.2016
+
+§ 11
+
+Titel geändert
+
+KB 30.07.2016
+
+21.06.2016
+
+01.08.2016
+
+§ 11 Abs. 1
+
+geändert
+
+KB 30.07.2016
+
+21.06.2016
+
+01.08.2016
+
+§ 11 Abs. 2
+
+geändert
+
+KB 30.07.2016
+
+21.06.2016
+
+01.08.2016
+
+§ 13 Abs. 1
+
+geändert
+
+KB 30.07.2016
+
+21.06.2016
+
+01.08.2016
+
+§ 13 Abs. 2
+
+eingefügt
+
+KB 30.07.2016
+
+21.06.2016
+
+01.08.2016
+
+§ 13 Abs. 3
+
+eingefügt
+
+KB 30.07.2016
+
+21.06.2016
+
+01.08.2016
+
+§ 13 Abs. 4
+
+eingefügt
+
+KB 30.07.2016
+
+21.06.2016
+
+01.08.2016
+
+§ 15 Abs. 1, lit. f)
+
+eingefügt
+
+KB 30.07.2016
+
+21.06.2016
+
+01.08.2016
+
+§ 15 Abs. 1, lit. g)
+
+eingefügt
+
+KB 30.07.2016
+
+21.06.2016
+
+01.08.2016
+
+§ 15 Abs. 1, lit. h)
+
+eingefügt
+
+KB 30.07.2016
+
+21.06.2016
+
+01.08.2016
+
+§ 15 Abs. 1, lit. i)
+
+eingefügt
+
+KB 30.07.2016
+
+21.06.2016
+
+01.08.2016
+
+§ 15 Abs. 1, lit. j)
+
+eingefügt
+
+KB 30.07.2016
+
+30.10.2018
+
+01.03.2019
+
+§ 2 Abs. 2
+
+aufgehoben
+
+KB 03.11.2018
+
+30.10.2018
+
+01.03.2019
+
+§ 3 Abs. 6
+
+geändert
+
+KB 03.11.2018
+
+30.10.2018
+
+01.03.2019
+
+§ 3 Abs. 6, lit. a)
+
+aufgehoben
+
+KB 03.11.2018
+
+30.10.2018
+
+01.03.2019
+
+§ 3 Abs. 6, lit. b)
+
+aufgehoben
+
+KB 03.11.2018
+
+30.10.2018
+
+01.03.2019
+
+§ 4 Abs. 1, lit. b)
+
+aufgehoben
+
+KB 03.11.2018
+
+30.10.2018
+
+01.03.2019
+
+§ 5 Abs. 2, lit. a)
+
+geändert
+
+KB 03.11.2018
+
+30.10.2018
+
+01.03.2019
+
+§ 5 Abs. 2, lit. c)
+
+geändert
+
+KB 03.11.2018
+
+30.10.2018
+
+01.03.2019
+
+§ 5 Abs. 3
+
+geändert
+
+KB 03.11.2018
+
+30.10.2018
+
+01.03.2019
+
+§ 5 Abs. 4, lit. a)
+
+geändert
+
+KB 03.11.2018
+
+30.10.2018
+
+01.03.2019
+
+§6
+
+aufgehoben
+
+KB 03.11.2018
+
+sexies
+
 10
+
+952.560
+
+Parkraumbewirtschaftung: Verordnung
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+30.10.2018
+
+01.03.2019
+
+§9
+
+geändert
+
+KB 03.11.2018
+
+30.10.2018
+
+01.03.2019
+
+§ 10 Abs. 3
+
+eingefügt
+
+KB 03.11.2018
+
+30.10.2018
+
+01.03.2019
+
+§ 11 Abs. 3
+
+aufgehoben
+
+KB 03.11.2018
+
+30.10.2018
+
+01.01.2019
+
+§ 15
+
+Titel geändert
+
+KB 03.11.2018
+
+30.10.2018
+
+01.01.2019
+
+§ 15 Abs. 1
+
+geändert
+
+KB 03.11.2018
+
+30.10.2018
+
+01.03.2019
+
+§ 15 Abs. 1
+
+geändert
+
+KB 03.11.2018
+
+30.10.2018
+
+01.01.2019
+
+§ 15 Abs. 1, lit. a)
+
+geändert
+
+KB 03.11.2018
+
+30.10.2018
+
+01.01.2019
+
+§ 15 Abs. 1, lit. a), 1.
+
+geändert
+
+KB 03.11.2018
+
+30.10.2018
+
+01.01.2019
+
+§ 15 Abs. 1, lit. a), 2.
+
+aufgehoben
+
+KB 03.11.2018
+
+30.10.2018
+
+01.01.2019
+
+§ 15 Abs. 1, lit. a), 3.
+
+aufgehoben
+
+KB 03.11.2018
+
+30.10.2018
+
+01.01.2019
+
+§ 15 Abs. 1, lit. b)
+
+geändert
+
+KB 03.11.2018
+
+30.10.2018
+
+01.01.2019
+
+§ 15 Abs. 1, lit. b), 1.
+
+geändert
+
+KB 03.11.2018
+
+30.10.2018
+
+01.01.2019
+
+§ 15 Abs. 1, lit. c), 1.
+
+geändert
+
+KB 03.11.2018
+
+30.10.2018
+
+01.01.2019
+
+§ 15 Abs. 1, lit. c), 2.
+
+aufgehoben
+
+KB 03.11.2018
+
+30.10.2018
+
+01.01.2019
+
+§ 15 Abs. 1, lit. c), 3.
+
+aufgehoben
+
+KB 03.11.2018
+
+30.10.2018
+
+01.03.2019
+
+§ 15 Abs. 1, lit. d)
+
+aufgehoben
+
+KB 03.11.2018
+
+30.10.2018
+
+01.01.2019
+
+§ 15 Abs. 1, lit. e), 1.
+
+geändert
+
+KB 03.11.2018
+
+30.10.2018
+
+01.01.2019
+
+§ 15 Abs. 1, lit. e), 2.
+
+aufgehoben
+
+KB 03.11.2018
+
+30.10.2018
+
+01.01.2019
+
+§ 15 Abs. 1, lit. e), 3.
+
+aufgehoben
+
+KB 03.11.2018
+
+30.10.2018
+
+01.01.2019
+
+§ 15 Abs. 1, lit. f), 1.
+
+geändert
+
+KB 03.11.2018
+
+30.10.2018
+
+01.01.2019
+
+§ 15 Abs. 1, lit. f), 2.
+
+aufgehoben
+
+KB 03.11.2018
+
+30.10.2018
+
+01.01.2019
+
+§ 15 Abs. 1, lit. f), 3.
+
+aufgehoben
+
+KB 03.11.2018
+
+30.10.2018
+
+01.01.2019
+
+§ 15 Abs. 1, lit. g), 1.
+
+geändert
+
+KB 03.11.2018
+
+30.10.2018
+
+01.01.2019
+
+§ 15 Abs. 1, lit. g), 2.
+
+aufgehoben
+
+KB 03.11.2018
+
+30.10.2018
+
+01.01.2019
+
+§ 15 Abs. 1, lit. g), 3.
+
+aufgehoben
+
+KB 03.11.2018
+
+30.10.2018
+
+01.01.2019
+
+§ 15 Abs. 1, lit. h), 1.
+
+geändert
+
+KB 03.11.2018
+
+30.10.2018
+
+01.01.2019
+
+§ 15 Abs. 1, lit. i), 1.
+
+geändert
+
+KB 03.11.2018
+
+30.10.2018
+
+01.01.2019
+
+§ 15 Abs. 1, lit. i), 2.
+
+aufgehoben
+
+KB 03.11.2018
+
+30.10.2018
+
+01.01.2019
+
+§ 15 Abs. 1, lit. i), 3.
+
+aufgehoben
+
+KB 03.11.2018
+
+30.10.2018
+
+01.01.2019
+
+§ 15 Abs. 1, lit. j), 1.
+
+geändert
+
+KB 03.11.2018
+
+30.10.2018
+
+01.01.2019
+
+§ 15 Abs. 1, lit. j), 2.
+
+aufgehoben
+
+KB 03.11.2018
+
+30.10.2018
+
+01.01.2019
+
+§ 15 Abs. 1, lit. j), 3.
+
+aufgehoben
+
+KB 03.11.2018
+
+30.10.2018
+
+01.01.2019
+
+§ 15 Abs. 2
+
+geändert
+
+KB 03.11.2018
+
+30.10.2018
+
+01.03.2019
+
+§ 15 Abs. 2
+
+geändert
+
+KB 03.11.2018
+
+30.10.2018
+
+01.01.2019
+
+§ 15 Abs. 3
+
+geändert
+
+KB 03.11.2018
+
+30.10.2018
+
+01.03.2019
+
+§ 15 Abs. 3
+
+geändert
+
+KB 03.11.2018
+
+30.10.2018
+
+01.03.2019
+
+§ 15 bis
+
+eingefügt
+
+KB 03.11.2018
+
+30.10.2018
+
+01.03.2019
+
+§ 18 Abs. 4
+
+geändert
+
+KB 03.11.2018
+
+30.10.2018
+
+01.03.2019
+
+§ 19
+
+aufgehoben
+
+KB 03.11.2018
+
+30.10.2018
+
+01.03.2019
+
+§ 21 Abs. 2
+
+aufgehoben
+
+KB 03.11.2018
+
+05.05.2020
+
+01.07.2020
+
+§ 20 Abs. 1
+
+geändert
+
+KB 09.05.2020
+
+quinquies
+
+Abs. 2
+
+11
+
+952.560
+
+Parkraumbewirtschaftung: Verordnung
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+19.08.2014
+
+01.01.2015
+
+Erstfassung
+
+KB 23.08.2014
+
+Erlasstitel
+
+21.06.2016
+
+01.08.2016
+
+geändert
+
+KB 30.07.2016
+
+§ 1 Abs. 1
+
+21.06.2016
+
+01.08.2016
+
+geändert
+
+KB 30.07.2016
+
+§ 2 Abs. 2
+
+30.10.2018
+
+01.03.2019
+
+aufgehoben
+
+KB 03.11.2018
+
+§ 3 Abs. 1
+
+21.06.2016
+
+01.08.2016
+
+geändert
+
+KB 30.07.2016
+
+§ 3 Abs. 2
+
+21.06.2016
+
+01.08.2016
+
+aufgehoben
+
+KB 30.07.2016
+
+§ 3 Abs. 3
+
+21.06.2016
+
+01.08.2016
+
+aufgehoben
+
+KB 30.07.2016
+
+§ 3 Abs. 6
+
+30.10.2018
+
+01.03.2019
+
+geändert
+
+KB 03.11.2018
+
+§ 3 Abs. 6, lit. a)
+
+30.10.2018
+
+01.03.2019
+
+aufgehoben
+
+KB 03.11.2018
+
+§ 3 Abs. 6, lit. b)
+
+30.10.2018
+
+01.03.2019
+
+aufgehoben
+
+KB 03.11.2018
+
+§ 3 Abs. 8
+
+21.06.2016
+
+01.08.2016
+
+eingefügt
+
+KB 30.07.2016
+
+§ 4 Abs. 1, lit. b)
+
+30.10.2018
+
+01.03.2019
+
+aufgehoben
+
+KB 03.11.2018
+
+§ 4 Abs. 1, lit. f)
+
+21.06.2016
+
+01.08.2016
+
+eingefügt
+
+KB 30.07.2016
+
+§ 4 Abs. 1, lit. g)
+
+21.06.2016
+
+01.08.2016
+
+eingefügt
+
+KB 30.07.2016
+
+§ 4 Abs. 1, lit. h)
+
+21.06.2016
+
+01.08.2016
+
+eingefügt
+
+KB 30.07.2016
+
+§ 4 Abs. 1, lit. i)
+
+21.06.2016
+
+01.08.2016
+
+eingefügt
+
+KB 30.07.2016
+
+§ 4 Abs. 1, lit. j)
+
+21.06.2016
+
+01.08.2016
+
+eingefügt
+
+KB 30.07.2016
+
+§ 5 Abs. 2, lit. a)
+
+30.10.2018
+
+01.03.2019
+
+geändert
+
+KB 03.11.2018
+
+§ 5 Abs. 2, lit. b)
+
+21.06.2016
+
+01.08.2016
+
+geändert
+
+KB 30.07.2016
+
+§ 5 Abs. 2, lit. c)
+
+30.10.2018
+
+01.03.2019
+
+geändert
+
+KB 03.11.2018
+
+§ 5 Abs. 3
+
+30.10.2018
+
+01.03.2019
+
+geändert
+
+KB 03.11.2018
+
+§ 5 Abs. 4, lit. a)
+
+30.10.2018
+
+01.03.2019
+
+geändert
+
+KB 03.11.2018
+
+§6
+
+30.10.2018
+
+01.03.2019
+
+aufgehoben
+
+KB 03.11.2018
+
+§ 6 Abs. 3, lit. b)
+
+21.06.2016
+
+01.08.2016
+
+geändert
+
+KB 30.07.2016
+
+§ 6 Abs. 3, lit. c)
+
+21.06.2016
+
+01.08.2016
+
+geändert
+
+KB 30.07.2016
+
+§ 7 Abs. 3bis
+
+17.03.2015
+
+29.03.2015
+
+eingefügt
+
+KB 28.03.2015
+
+§ 9 Abs. 1
+
+21.06.2016
+
+01.08.2016
+
+geändert
+
+KB 30.07.2016
+
+§ 9 Abs. 1, lit. b)
+
+21.06.2016
+
+01.08.2016
+
+geändert
+
+KB 30.07.2016
+
+§ 9 Abs. 1, lit. c)
+
+21.06.2016
+
+01.08.2016
+
+geändert
+
+KB 30.07.2016
+
+§ 9bis
+
+21.06.2016
+
+01.08.2016
+
+eingefügt
+
+KB 30.07.2016
+
+§ 9ter
+
+21.06.2016
+
+01.08.2016
+
+eingefügt
+
+KB 30.07.2016
+
+§9
+
+quater
+
+21.06.2016
+
+01.08.2016
+
+eingefügt
+
+KB 30.07.2016
+
+§ 9quinquies
+
+21.06.2016
+
+01.08.2016
+
+eingefügt
+
+KB 30.07.2016
+
+§9
+
+30.10.2018
+
+01.03.2019
+
+geändert
+
+KB 03.11.2018
+
+§ 9sexies
+
+21.06.2016
+
+01.08.2016
+
+eingefügt
+
+KB 30.07.2016
+
+§ 10 Abs. 3
+
+30.10.2018
+
+01.03.2019
+
+eingefügt
+
+KB 03.11.2018
+
+§ 11
+
+21.06.2016
+
+01.08.2016
+
+Titel geändert
+
+KB 30.07.2016
+
+§ 11 Abs. 1
+
+17.03.2015
+
+29.03.2015
+
+geändert
+
+KB 28.03.2015
+
+§ 11 Abs. 1
+
+21.06.2016
+
+01.08.2016
+
+geändert
+
+KB 30.07.2016
+
+§ 11 Abs. 2
+
+21.06.2016
+
+01.08.2016
+
+geändert
+
+KB 30.07.2016
+
+§ 11 Abs. 3
+
+30.10.2018
+
+01.03.2019
+
+aufgehoben
+
+KB 03.11.2018
+
+§ 13 Abs. 1
+
+21.06.2016
+
+01.08.2016
+
+geändert
+
+KB 30.07.2016
+
+§ 13 Abs. 2
+
+21.06.2016
+
+01.08.2016
+
+eingefügt
+
+KB 30.07.2016
+
+§ 13 Abs. 3
+
+21.06.2016
+
+01.08.2016
+
+eingefügt
+
+KB 30.07.2016
+
+§ 13 Abs. 4
+
+21.06.2016
+
+01.08.2016
+
+eingefügt
+
+KB 30.07.2016
+
+§ 15
+
+30.10.2018
+
+01.01.2019
+
+Titel geändert
+
+KB 03.11.2018
+
+§ 15 Abs. 1
+
+30.10.2018
+
+01.01.2019
+
+geändert
+
+KB 03.11.2018
+
+quinquies
+
+Abs. 2
+
+12
+
+952.560
+
+Parkraumbewirtschaftung: Verordnung
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+§ 15 Abs. 1
+
+30.10.2018
+
+01.03.2019
+
+geändert
+
+KB 03.11.2018
+
+§ 15 Abs. 1, lit. a)
+
+30.10.2018
+
+01.01.2019
+
+geändert
+
+KB 03.11.2018
+
+§ 15 Abs. 1, lit. a), 1.
+
+30.10.2018
+
+01.01.2019
+
+geändert
+
+KB 03.11.2018
+
+§ 15 Abs. 1, lit. a), 2.
+
+30.10.2018
+
+01.01.2019
+
+aufgehoben
+
+KB 03.11.2018
+
+§ 15 Abs. 1, lit. a), 3.
+
+30.10.2018
+
+01.01.2019
+
+aufgehoben
+
+KB 03.11.2018
+
+§ 15 Abs. 1, lit. b)
+
+30.10.2018
+
+01.01.2019
+
+geändert
+
+KB 03.11.2018
+
+§ 15 Abs. 1, lit. b), 1.
+
+30.10.2018
+
+01.01.2019
+
+geändert
+
+KB 03.11.2018
+
+§ 15 Abs. 1, lit. c), 1.
+
+30.10.2018
+
+01.01.2019
+
+geändert
+
+KB 03.11.2018
+
+§ 15 Abs. 1, lit. c), 2.
+
+30.10.2018
+
+01.01.2019
+
+aufgehoben
+
+KB 03.11.2018
+
+§ 15 Abs. 1, lit. c), 3.
+
+30.10.2018
+
+01.01.2019
+
+aufgehoben
+
+KB 03.11.2018
+
+§ 15 Abs. 1, lit. d)
+
+30.10.2018
+
+01.03.2019
+
+aufgehoben
+
+KB 03.11.2018
+
+§ 15 Abs. 1, lit. e), 1.
+
+30.10.2018
+
+01.01.2019
+
+geändert
+
+KB 03.11.2018
+
+§ 15 Abs. 1, lit. e), 2.
+
+30.10.2018
+
+01.01.2019
+
+aufgehoben
+
+KB 03.11.2018
+
+§ 15 Abs. 1, lit. e), 3.
+
+30.10.2018
+
+01.01.2019
+
+aufgehoben
+
+KB 03.11.2018
+
+§ 15 Abs. 1, lit. f)
+
+21.06.2016
+
+01.08.2016
+
+eingefügt
+
+KB 30.07.2016
+
+§ 15 Abs. 1, lit. f), 1.
+
+30.10.2018
+
+01.01.2019
+
+geändert
+
+KB 03.11.2018
+
+§ 15 Abs. 1, lit. f), 2.
+
+30.10.2018
+
+01.01.2019
+
+aufgehoben
+
+KB 03.11.2018
+
+§ 15 Abs. 1, lit. f), 3.
+
+30.10.2018
+
+01.01.2019
+
+aufgehoben
+
+KB 03.11.2018
+
+§ 15 Abs. 1, lit. g)
+
+21.06.2016
+
+01.08.2016
+
+eingefügt
+
+KB 30.07.2016
+
+§ 15 Abs. 1, lit. g), 1.
+
+30.10.2018
+
+01.01.2019
+
+geändert
+
+KB 03.11.2018
+
+§ 15 Abs. 1, lit. g), 2.
+
+30.10.2018
+
+01.01.2019
+
+aufgehoben
+
+KB 03.11.2018
+
+§ 15 Abs. 1, lit. g), 3.
+
+30.10.2018
+
+01.01.2019
+
+aufgehoben
+
+KB 03.11.2018
+
+§ 15 Abs. 1, lit. h)
+
+21.06.2016
+
+01.08.2016
+
+eingefügt
+
+KB 30.07.2016
+
+§ 15 Abs. 1, lit. h), 1.
+
+30.10.2018
+
+01.01.2019
+
+geändert
+
+KB 03.11.2018
+
+§ 15 Abs. 1, lit. i)
+
+21.06.2016
+
+01.08.2016
+
+eingefügt
+
+KB 30.07.2016
+
+§ 15 Abs. 1, lit. i), 1.
+
+30.10.2018
+
+01.01.2019
+
+geändert
+
+KB 03.11.2018
+
+§ 15 Abs. 1, lit. i), 2.
+
+30.10.2018
+
+01.01.2019
+
+aufgehoben
+
+KB 03.11.2018
+
+§ 15 Abs. 1, lit. i), 3.
+
+30.10.2018
+
+01.01.2019
+
+aufgehoben
+
+KB 03.11.2018
+
+§ 15 Abs. 1, lit. j)
+
+21.06.2016
+
+01.08.2016
+
+eingefügt
+
+KB 30.07.2016
+
+§ 15 Abs. 1, lit. j), 1.
+
+30.10.2018
+
+01.01.2019
+
+geändert
+
+KB 03.11.2018
+
+§ 15 Abs. 1, lit. j), 2.
+
+30.10.2018
+
+01.01.2019
+
+aufgehoben
+
+KB 03.11.2018
+
+§ 15 Abs. 1, lit. j), 3.
+
+30.10.2018
+
+01.01.2019
+
+aufgehoben
+
+KB 03.11.2018
+
+§ 15 Abs. 2
+
+30.10.2018
+
+01.01.2019
+
+geändert
+
+KB 03.11.2018
+
+§ 15 Abs. 2
+
+30.10.2018
+
+01.03.2019
+
+geändert
+
+KB 03.11.2018
+
+§ 15 Abs. 3
+
+30.10.2018
+
+01.01.2019
+
+geändert
+
+KB 03.11.2018
+
+§ 15 Abs. 3
+
+30.10.2018
+
+01.03.2019
+
+geändert
+
+KB 03.11.2018
+
+§ 15 bis
+
+30.10.2018
+
+01.03.2019
+
+eingefügt
+
+KB 03.11.2018
+
+§ 18 Abs. 4
+
+30.10.2018
+
+01.03.2019
+
+geändert
+
+KB 03.11.2018
+
+§ 19
+
+30.10.2018
+
+01.03.2019
+
+aufgehoben
+
+KB 03.11.2018
+
+§ 20 Abs. 1
+
+05.05.2020
+
+01.07.2020
+
+geändert
+
+KB 09.05.2020
+
+§ 21 Abs. 2
+
+30.10.2018
+
+01.03.2019
+
+aufgehoben
+
+KB 03.11.2018
+
+13
