@@ -3,17 +3,19 @@ jurisdiction: "TG"
 number: "731.1"
 title: "Gesetz über die Energienutzung"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/731.1/versions/1468/show_as_json"
+version: "2020-07-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/731.1/versions/2222/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18021"
 format: "lexwork"
 ---
 
 731.1
 
-Gesetz über die Energienutzung
+Gesetz über die Energienutzung \*
 
-vom 10.03.2004 (Stand 01.01.2018)
+(ENG)
+
+vom 10.03.2004 (Stand 01.07.2020)
 
 # 1. Allgemeine Bestimmungen
 
@@ -30,7 +32,7 @@ vom 10.03.2004 (Stand 01.01.2018)
 
 <sup>1</sup> Kanton, Gemeinden sowie andere Körperschaften und Anstalten des öffentlichen Rechtes nehmen in ihrem Bereich eine Vorbildfunktion bezüglich der Zwecke dieses Gesetzes wahr.
 
-<sup>2</sup> Ihre Neubauten und tiefgreifende Umbau- und Sanierungsmassnahmen an ihren Gebäuden sind mindestens nach dem Minergie-Standard auszuführen. Bei kantonalen Neubauten ist grundsätzlich der Minergie-P-Standard einzuhalten.
+<sup>2</sup> Ihre Neubauten und tiefgreifende Umbau- und Sanierungsmassnahmen an ihren Gebäuden sind mindestens nach dem Minergie-Standard oder vergleichbaren Standards auszuführen. Bei kantonalen Neubauten ist der Standard Minergie-A oder Minergie-P oder ein vergleichbarer Standard sowie in der Regel der ECO-Standard einzuhalten. \*
 
 <sup>3</sup> Der Regierungsrat legt die Einzelheiten und bei kleineren Eingriffen die Anforderungen für die neu zu erstellenden Bauteile in der Verordnung fest.
 
@@ -41,7 +43,7 @@ vom 10.03.2004 (Stand 01.01.2018)
 <sup>1</sup> Die Elektrizitätsversorgungsunternehmen nehmen ihre Vorbildfunktion wahr, indem sie insbesondere
 
 - 1. den effizienten Energieeinsatz bei der Verteilung, Umformung und Verwendung von Elektrizität fördern,
-- 2. ihr Netz im Zusammenhang mit der verstärkten dezentralen Elektrizitätserzeugung optimieren und
+- 2. \* ihr Netz und den Netzbetrieb im Zusammenhang mit der Netzstabilität, der Versorgungssicherheit und der verstärkten dezentralen Elektrizitätserzeugung netzebenenübergreifend optimieren und
 - 3. gute Anschlussbedingungen für Eigentümer und Betreiber von gemeinschaftlich betriebenen Anlagen zur Produktion von Elektrizität aus erneuerbaren Energien schaffen.
 
 # 2. Fördermassnahmen
@@ -94,7 +96,7 @@ vom 10.03.2004 (Stand 01.01.2018)
 
 <sup>1</sup> Die Elektrizitätsversorgungsunternehmen haben den Endverbrauchern ein Angebot zu unterbreiten, das ausschliesslich aus erneuerbaren Energien besteht, welche bevorzugt aus Schweizer Produktion stammen.
 
-<sup>2</sup> Fur Endverbraucher, die auf den freien Netzzugang verzichten, und für feste Endverbraucher besteht das Basisangebot ausschliesslich aus erneuerbaren Energien, welche bevorzugt aus Schweizer Produktion stammen. Sie sind vorgängig zu informieren und können eine andere Zusammensetzung der Elektrizität bestellen.
+<sup>2</sup> Für Endverbraucher, die auf den freien Netzzugang verzichten, und für feste Endverbraucher besteht das Basisangebot ausschliesslich aus erneuerbaren Energien, welche bevorzugt aus Schweizer Produktion stammen. Sie sind vorgängig zu informieren und können eine andere Zusammensetzung der Elektrizität bestellen.
 
 # 3. Energiesparmassnahmen
 
@@ -104,15 +106,29 @@ vom 10.03.2004 (Stand 01.01.2018)
 
 <sup>2</sup> Der Regierungsrat kann Normen, Empfehlungen oder Richtlinien Dritter über die Energienutzung, soweit sie dem anerkannten Stand der Technik entsprechen, nach Anhören interessierter Kreise für verbindlich erklären.
 
-###### § 8 Erweiterte Anforderungen an Neubauten
+###### § 8 Anforderungen an Neubauten \*
 
-<sup>1</sup> Neubauten und Erweiterungen von bestehenden Bauten sind so zu bauen und auszurüsten, dass mindestens 20 Prozent des Standard-Wärmebedarfs für Heizung und Warmwasser mit erneuerbaren Energien gedeckt oder durch verbesserte Wärmedämmung eingespart werden.
+<sup>1</sup> Neubauten und Erweiterungen von bestehenden Bauten sind so zu bauen und auszurüsten, dass ihr Energiebedarf für Heizung, Warmwasser, Lüftung und Klimatisierung dem Stand der Technik entspricht. \*
 
-<sup>2</sup> Der Regierungsrat regelt die Berechnung des Standard-Wärmebedarfs und die Ausnahmen.
+<sup>1<sup>bis</sup></sup> Neubauten erzeugen einen Teil der von ihnen benötigten Elektrizität selber oder sparen den entsprechenden Anteil Energie ein. \*
+
+<sup>2</sup> Der Regierungsrat regelt die Anforderungen und die Ausnahmen. \*
+
+###### § 8a \* Erneuerbare Energie beim Ersatz von Wärmeerzeugern
+
+<sup>1</sup> Wird ein Wärmeerzeuger in einer bestehenden Baute ersetzt, die einen hohen Energieverbrauch für Heizung und Warmwasser aufweist, ist ein Ersatz zu verwenden, mit dem ein Anteil des bisherigen Energiebedarfs eingespart oder mit erneuerbaren Energien abgedeckt wird.
+
+<sup>2</sup> Dieser Anteil beträgt mindestens 10 Prozent ab dem Jahr 2020, 15 Prozent ab dem Jahr 2025 und 20 Prozent ab dem Jahr 2030.
+
+<sup>3</sup> Der Bezug erneuerbarer oder mit erneuerbaren Energien hergestellter synthetischer Brennstoffe ist als Ersatzlösung zulässig, sofern diese in der Schweiz aus grösstenteils schweizerischen Rohstoffen produziert worden sind. Die Lieferung von Energie wird eingestellt, falls der notwendige erneuerbare Anteil nicht eingehalten werden kann.
+
+<sup>4</sup> Den Behörden ist Einsicht in die für den Vollzug erforderlichen Daten zu gewähren. Die Zertifizierung und Bilanzierung der erneuerbaren Energie erfolgt durch eine unabhängige zentrale Stelle.
+
+<sup>5</sup> Der Regierungsrat regelt die Einzelheiten.
 
 ###### § 9 \* Verbrauchsabhängige Heiz- und Warmwasserkostenabrechnung
 
-<sup>1</sup> Neubauten und neue Gebäudegruppen mit zentraler Wärmeversorgung für fünf oder mehr Nutzungseinheiten sind mit den nötigen Geräten zur Erfassung des individuellen Wärmeverbrauchs für Heizung und Warmwasser auszurüsten.
+<sup>1</sup> Neubauten und neue Gebäudegruppen mit zentraler Wärmeversorgung für fünf oder mehr Nutzungseinheiten sind mit Geräten zur Erfassung des individuellen Wärmeverbrauchs für Warmwasser auszurüsten. \*
 
 <sup>2</sup> Bestehende Bauten mit zentraler Wärmeversorgung für fünf oder mehr Nutzungseinheiten sind bei einer Gesamterneuerung des Heizungssystems oder des Warmwassersystems mit den Geräten zur Erfassung des individuellen Wärmeverbrauchs für Heizung beziehungsweise Warmwasser auszurüsten.
 
@@ -130,7 +146,7 @@ vom 10.03.2004 (Stand 01.01.2018)
 
 ###### § 11 \* Grenzwerte für den Elektrizitätsbedarf
 
-<sup>1</sup> Neubauten sowie erhebliche Umbauten und Umnutzungen, welche Geschossflächen von insgesamt mehr als 1 000 Quadratmetern für Dienstleistungen, gewerbliche oder öffentliche Nutzungen enthalten, haben für diese Flächen die vom Regierungsrat für verbindlich erklärten Grenzwerte für den spezifischen Elektrizitätsbedarf für Beleuchtung, Lüftung und Kälte einzuhalten.
+<sup>1</sup> Neubauten sowie tiefgreifende Umbauten und Umnutzungen, die Geschossflächen von insgesamt mehr als 1 000 m² für Dienstleistungen oder für gewerbliche oder öffentliche Nutzungen enthalten, haben für diese Flächen die vom Regierungsrat für verbindlich erklärten Grenzwerte für den spezifischen Elektrizitätsbedarf für Beleuchtung, Lüftung und Kälte einzuhalten oder einen Teil der Elektrizität, zusätzlich zu § 8 Abs. 1<sup>bis</sup>, zu erzeugen. \*
 
 ###### § 11a \* Ortsfeste elektrische Widerstandsheizungen
 
@@ -141,6 +157,18 @@ vom 10.03.2004 (Stand 01.01.2018)
 - 3. als Zusatzheizung eingesetzt werden.
 
 <sup>2</sup> Sie sind zulässig, wenn sie im begrenzten Umfang als Notheizung oder in besonders energieeffizienten Gebäuden eingesetzt werden.
+
+###### § 11b \* Ersatz zentraler Elektroheizungen und Elektro-Wassererwärmer
+
+<sup>1</sup> Bestehende ortsfeste elektrische Widerstandsheizungen mit Wasserverteilsystem, die als Hauptwärmeerzeuger betrieben werden, sind bis Ende 2035 durch Heizungen zu ersetzen, die den Anforderungen dieses Gesetzes entsprechen.
+
+<sup>2</sup> Bestehende zentrale Wassererwärmer, die ausschliesslich direkt elektrisch beheizt werden, sind bei Wohnnutzungen bis Ende 2035 durch Wassererwärmer zu ersetzen, die den Anforderungen dieses Gesetzes entsprechen.
+
+###### § 11c \* Ersatz dezentraler Elektroheizungen und Elektro-Wassererwärmer
+
+<sup>1</sup> Bestehende ortsfeste elektrische Widerstandsheizungen zur Gebäudebeheizung oder Wassererwärmung sind im Rahmen eines tiefgreifenden Umbaus durch Systeme zu ersetzen, die den Anforderungen dieses Gesetzes entsprechen.
+
+<sup>2</sup> Der Regierungsrat regelt die Ausnahmen.
 
 ###### § 12 Beheizte Freiluftbäder
 
@@ -164,9 +192,9 @@ vom 10.03.2004 (Stand 01.01.2018)
 
 <sup>2</sup> Ausgenommen sind Anlagen, die keine Verbindung zum öffentlichen Elektrizitätsverteilnetz haben, Notstrom erzeugen oder für Probeläufe von höchstens 50 Stunden pro Jahr betrieben werden.
 
-###### § 14 Optimierungsmassnahmen bei Grossverbrauchern
+###### § 14 Optimierungsmassnahmen in Betriebsstätten \*
 
-<sup>1</sup> Grossverbraucher mit einem jährlichen Wärmeverbrauch von mehr als fünf Gigawattstunden oder einem jährlichen Elektrizitätsverbrauch von mehr als einer halben Gigawattstunde sind verpflichtet, ihren Energieverbrauch im Rahmen des wirtschaftlich Zumutbaren zu optimieren, insbesondere durch Nutzung von Abwärme.
+<sup>1</sup> Betriebsstätten mit einem jährlichen Wärmeverbrauch von mehr als fünf Gigawattstunden oder einem jährlichen Elektrizitätsverbrauch von mehr als 200 Megawattstunden sind verpflichtet, ihren Energieverbrauch im Rahmen des wirtschaftlich Zumutbaren zu optimieren. \*
 
 <sup>2</sup> Sie können von der Einhaltung energietechnischer Vorschriften entbunden werden, wenn sie sich individuell oder in einer Gruppe im Rahmen von Zielvereinbarungen zur Reduktion des CO2-Ausstosses oder zur effizienten Energienutzung verpflichten.
 
@@ -178,7 +206,9 @@ vom 10.03.2004 (Stand 01.01.2018)
 
 <sup>1</sup> Die Politischen Gemeinden sowie die Energieversorgungsunternehmen, Energieproduzenten und grossen Energieverbraucher sind verpflichtet, den für den Vollzug dieses Gesetzes zuständigen Stellen die dazu erforderlichen Auskünfte zu erteilen.
 
-<sup>2</sup> Die Auskünfte umfassen qualitative und quantitative Informationen über die aktuellen und zukünftigen Energieflüsse, die Energieproduktion und die Verbraucher. Die Informationen dienen als Grundlage für die Energierichtplanung, die Energieplanung und die Optimierungsmassnahmen bei Grossverbrauchern.
+<sup>2</sup> Die Auskünfte umfassen qualitative und quantitative Informationen über die aktuellen und zukünftigen Energieflüsse, die Energieproduktion und die Verbraucher. Die Informationen dienen als Grundlage für die Energierichtplanung, die Energieplanung und die Optimierungsmassnahmen bei Betriebsstätten gemäss § 14. \*
+
+<sup>3</sup> Die Elektrizitätsversorgungsunternehmen stellen auf Anfrage Informationen über die Gesamtleistung der installierten Stromerzeugungsanlagen pro Erzeugungsart und der grösseren Speichermedien zur Verfügung. Diese Informationen dienen der langfristigen Sicherung der Versorgungssicherheit und zur Erhebung der Produktionskapazitäten von erneuerbarer Energie. \*
 
 ###### § 14c \* Energieplanung der Gemeinden
 
@@ -208,13 +238,13 @@ vom 10.03.2004 (Stand 01.01.2018)
 
 ###### § 18 \* Ergänzendes Recht
 
-<sup>1</sup> Für Vollzug und Verfahren gelten die §§ 114 bis 118 des Planungs- und Baugesetzes, soweit dieses Gesetz und seine Ausführungsbestimmungen keine besonderen Regelungen enthalten.
+<sup>1</sup> Für Vollzug und Verfahren gelten § 114 bis § 118 des Planungs- und Baugesetzes, soweit dieses Gesetz und seine Ausführungsbestimmungen keine besonderen Regelungen enthalten.
 
 ###### § 19 Strafbestimmung
 
-<sup>1</sup> Wer vorsätzlich den Bestimmungen von Abschnitt 3. oder den in Ausführung dieser Bestimmungen erlassenen Vorschriften oder einem entsprechenden, unter Hinweis auf die Strafandrohung dieser Bestimmung an ihn gerichteten Entscheid zuwiderhandelt, wird mit Haft oder Busse bis 40 000 Franken bestraft.
+<sup>1</sup> Wer vorsätzlich den Bestimmungen von Abschnitt 3. oder den in Ausführung dieser Bestimmungen erlassenen Vorschriften oder einem entsprechenden, unter Hinweis auf die Strafandrohung dieser Bestimmung an ihn gerichteten Entscheid zuwiderhandelt, wird mit Haft oder Busse bis Fr. 40'000 bestraft.
 
-<sup>2</sup> Wird die Tat fahrlässig begangen, ist die Strafe Busse bis zu 10 000 Franken.
+<sup>2</sup> Wird die Tat fahrlässig begangen, ist die Strafe Busse bis zu Fr. 10'000.
 
 # 5. Übergangs- und Schlussbestimmungen
 
@@ -237,8 +267,11 @@ ABl. 11/2004
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 10.03.2004 | 01.04.2005 | Erstfassung | ABl. 11/2004 |
+| Erlasstitel | 18.12.2019 | 01.07.2020 | geändert | 52/2019 |
 | § 2 | 27.10.2010 | 06.02.2011 | geändert | 44/2010 |
+| § 2 Abs. 2 | 18.12.2019 | 01.07.2020 | geändert | 52/2019 |
 | § 2a | 04.05.2016 | 01.01.2017 | eingefügt | 19/2016 |
+| § 2a Abs. 1, 2. | 18.12.2019 | 01.07.2020 | geändert | 52/2019 |
 | § 6 Abs. 2, 2. | 08.12.2010 | 01.01.2012 | geändert | 3/2011 |
 | § 6 Abs. 2, 2a. | 08.12.2010 | 01.01.2012 | eingefügt | 3/2011 |
 | § 6 Abs. 3 | 10.09.2008 | 01.01.2009 | eingefügt | 38/2008 |
@@ -246,18 +279,31 @@ ABl. 11/2004
 | § 6a Abs. 2 | 08.12.2010 | 01.01.2012 | geändert | 3/2011 |
 | § 6a Abs. 3 | 08.12.2010 | 01.01.2012 | geändert | 3/2011 |
 | § 6b | 04.05.2016 | 01.01.2018 | eingefügt | 19/2016 |
+| § 8 | 18.12.2019 | 01.07.2020 | Titel geändert | 52/2019 |
+| § 8 Abs. 1 | 18.12.2019 | 01.07.2020 | geändert | 52/2019 |
+| § 8 Abs. 1<sup>bis</sup> | 18.12.2019 | 01.07.2020 | eingefügt | 52/2019 |
+| § 8 Abs. 2 | 18.12.2019 | 01.07.2020 | geändert | 52/2019 |
+| § 8a | 18.12.2019 | 01.07.2020 | eingefügt | 52/2019 |
 | § 9 | 27.10.2010 | 06.02.2011 | geändert | 44/2010 |
+| § 9 Abs. 1 | 18.12.2019 | 01.07.2020 | geändert | 52/2019 |
 | § 10 | 27.10.2010 | 06.02.2011 | geändert | 44/2010 |
 | § 11 | 27.10.2010 | 06.02.2011 | geändert | 44/2010 |
+| § 11 Abs. 1 | 18.12.2019 | 01.07.2020 | geändert | 52/2019 |
 | § 11a | 27.10.2010 | 06.02.2011 | eingefügt | 44/2010 |
+| § 11b | 18.12.2019 | 01.07.2020 | eingefügt | 52/2019 |
+| § 11c | 18.12.2019 | 01.07.2020 | eingefügt | 52/2019 |
 | § 12a | 27.10.2010 | 06.02.2011 | eingefügt | 44/2010 |
 | § 13 | 27.10.2010 | 06.02.2011 | geändert | 44/2010 |
+| § 14 | 18.12.2019 | 01.07.2020 | Titel geändert | 52/2019 |
+| § 14 Abs. 1 | 18.12.2019 | 01.07.2020 | geändert | 52/2019 |
 | § 14a | 27.10.2010 | 06.02.2011 | eingefügt | 44/2010 |
 | § 14b | 27.10.2010 | 06.02.2011 | eingefügt | 44/2010 |
+| § 14b Abs. 2 | 18.12.2019 | 01.07.2020 | geändert | 52/2019 |
+| § 14b Abs. 3 | 18.12.2019 | 01.07.2020 | eingefügt | 52/2019 |
 | § 14c | 27.10.2010 | 06.02.2011 | eingefügt | 44/2010 |
 | § 15 Abs. 2 | 04.05.2016 | 01.01.2017 | geändert | 19/2016 |
 | § 18 | 21.12.2011 | 01.01.2013 | geändert | 1/2012 |
 
-[^1]: 700
+[^1]: RB 700
 [^2]: Ausser Kraft gesetzt mit RRB vom 11. November 2008.
 [^3]: In Kraft gesetzt auf den 1. April 2005.
