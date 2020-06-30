@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "211.1"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2018-02-01"
-source: "https://www.lexfind.ch/tolv/96228/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/188934/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18982"
 format: "pdf"
 ---
@@ -14,13 +14,13 @@ format: "pdf"
 Einführungsgesetz zum Schweizerischen
 Zivilgesetzbuch
 (EGZGB)
-vom 24.03.1998 (Stand 01.02.2018)
+vom 24.03.1998 (Stand 01.07.2020)
 
 Der Grosse Rat des Kantons Wallis
-eingesehen den Artikel 52 des Schlusstitels des Zivilgesetzbuches;
+eingesehen Artikel 52 des Schlusstitels des Zivilgesetzbuches;
 eingesehen die Artikel 31 und 42 Absätze 1 und 2 der Verfassung des
 Kantons Wallis;
-auf Vorschlag des Staatsrates,
+auf Vorschlag des Staatsrates, *
 verordnet:
 Art. 1
 
@@ -177,11 +177,10 @@ Zuständiges Departement
 
 Dem zuständigen Departement kommen folgende Aufgaben zu:
 
-a)
-
-die Ausübung der Amtsbefugnisse der Aufsichtsbehörde im Bereich
-des Zivilstandswesens, im Rahmen der entsprechenden kantonalen
-Gesetzgebung (Art. 39 ff. ZGB);
+a) * die Vollstreckung angeordneter elektronischer Überwachungsmassnahmen gemäss der Bestimmung über Gewalt, Drohungen oder
+Nachstellungen (Art. 28b ZGB);
+bis
+a ) * die Ausübung der Befugnisse der Aufsichtsbehörde für das Zivilstandswesen im Rahmen der einschlägigen kantonalen Gesetzgebung (Art. 39ff ZGB);
 b)
 die Klageerhebung zur Auflösung einer juristischen Person, deren
 Zweck rechts- oder sittenwidrig geworden ist;
@@ -195,15 +194,17 @@ Abs. 1, 1. Satz ZGB);
 f)
 die Bewilligung zur Adoption (Art. 268 ZGB);
 g) * …
+
+4
+
+211.1
 h)
+
 die Durchsetzung der Vollziehung von Auflagen, welche in unentgeltlichen Zuwendungen unter Lebenden oder von Todes wegen enthalten
 sind, wenn die Vollziehung dieser Auflagen im Interesse des Kantons
 oder mehrerer Bezirke liegt (Art. 482 ZGB, 246 Abs. 2 OR);
 i)
 die Ermächtigung an Geldinstitute und Genossenschaften zur Annahme der Viehverpfändung (Art. 885 ZGB);
-4
-
-211.1
 j) * …
 jbis) * die Entscheide und die Aufsicht betreffend die berufliche Ehe- oder
 Partnerschaftsvermittlung, sofern diese Tätigkeit Personen betrifft,
@@ -251,15 +252,14 @@ b)
 die Bewilligung zur Namensänderung (Art. 30 Abs. 1 und 2 ZGB);
 die Bewilligung zur Ausübung des Pfandleihgewerbes im Kanton (Art.
 907 ZGB).
+5
 
+211.1
 Durch im Amtsblatt veröffentlichten Entscheid kann der Staatsrat seine
 Zuständigkeit einem Departement übertragen; die Verwaltungsbeschwerde
 an den Staatsrat bleibt vorbehalten. *
 2
 
-5
-
-211.1
 1.2.1.3 Kindes- und Erwachsenenschutzbehörde *
 Art. 13 *
 
@@ -307,14 +307,14 @@ setzt die Entschädigung des Präsidenten, der Mitglieder und der Schreiber
 der Schutzbehörde fest.
 5
 
+6
+
+211.1
 Die Haftung aus widerrechtlichen Handlungen oder Unterlassungen in Bezug auf die unternommenen Schutzmassnahmen für ein Kind oder einen
 Erwachsenen (Art. 454 ZGB) wird in Artikel 19b geregelt, welcher analog
 angewandt wird.
 6
 
-6
-
-211.1
 Art. 15 *
 
 Beratungen und Entscheide
@@ -369,6 +369,9 @@ den durch die Verordnung festgelegten Auflagen.
 
 …
 
+7
+
+211.1
 1.2.1.3a Berufsbeistandschaft *
 Art. 17 *
 
@@ -377,9 +380,6 @@ Grundsätze *
 Die Berufsbeistandschaft übernimmt Betreuungs- und Verwaltungsmandate, welche die Kindes- und Erwachsenenschutzbehörde weder einer Privatperson noch dem kantonalen Jugendamt übertragen kann. *
 1
 
-7
-
-211.1
 Zuständig ist die Berufsbeistandschaft der Gemeinde, in welcher die
 betroffene Person ihren Wohnsitz hat.
 2
@@ -437,14 +437,14 @@ werden, in einer der nach Artikel 18 Absatz 2 Buchstaben b und c vorgesehenen Fo
 
 …
 
+8
+
+211.1
 Art. 19a * Interne Organisation
 Die Berufsbeistandschaft verfügt über einen oder mehrere vollamtliche
 oder teilamtliche Berufsbeistände.
 1
 
-8
-
-211.1
 Da die Behörde dem Berufsbeistand Mandate überträgt, die aufgrund ihres Aufwandes oder ihrer Komplexität keiner Privatperson anvertraut werden können, muss der Berufsbeistand über die erforderliche Eignung und
 die entsprechenden Spezialkenntnisse verfügen.
 2
@@ -496,14 +496,14 @@ Sie sind auch zuständig zur Beglaubigung von Unterschriften; sie allein
 sind zuständig zur Beglaubigung von Buchhaltungsauszügen.
 2
 
+9
+
+211.1
 Die Notare sind mit der Aufbewahrung von letztwilligen Verfügungen, die
 sie errichtet haben, betraut (Art. 504 ZGB) sowie von eigenhändigen letztwilligen Verfügungen, die sie zur Aufbewahrung erhalten haben (Art. 505
 ZGB).
 3
 
-9
-
-211.1
 Die letztwilligen Verfügungen sowie die Erbverträge werden einerseits der
 kantonalen Testamentszentrale und andererseits dem zentralen Testamentenregister, unter Einhaltung der Vorschriften über den Datenschutz, angemeldet.
 In Ausübung ihrer amtlichen Tätigkeit haben sie sich an das Notariatsgesetz zu halten.
@@ -511,6 +511,16 @@ In Ausübung ihrer amtlichen Tätigkeit haben sie sich an das Notariatsgesetz zu
 
 1.2.2 Besondere Verwaltungsverfahren
 1.2.2.1 Personenrecht
+Art. 20a * Elektronische Überwachung
+Die für die Vollstreckung von Strafen und Massnahmen zuständige
+Dienststelle ist für die Vollstreckung angeordneter elektronischer Überwachungsmassnahmen zuständig, die gemäss der Bestimmung über Gewalt,
+Drohungen oder Nachstellungen verhängt werden.
+1
+
+Das in der Verordnung über die elektronische Überwachung vorgesehene
+Verfahren gilt sinngemäss.
+2
+
 Art. 21
 
 Namensänderung
@@ -531,6 +541,9 @@ Zusätzlich enthält die Verordnung die Ausführungsbestimmungen zum
 Bundesrecht betreffend das Vorbereitungsverfahren und die Trauung. *
 2
 
+10
+
+211.1
 1.2.2.2 Stiftungen
 Art. 23
 
@@ -547,9 +560,6 @@ werden.
 Der Gemeinderichter benachrichtigt unverzüglich die zuständige Aufsichtsbehörde, wenn in einer durch ihn eröffneten Verfügung von Todes wegen eine Stiftung errichtet wurde.
 3
 
-10
-
-211.1
 Die zuständige Aufsichtsbehörde trifft bei fehlender Verwaltung von öffentlichen Sammelvermögen die in Artikel 89b ZGB vorgesehenen Massnahmen. *
 4
 
@@ -584,6 +594,9 @@ Das zuständige Departement erteilt die notwendigen Bewilligungen an die
 Aufnahmeheime.
 4
 
+11
+
+211.1
 Art. 26
 
 Vermittlertätigkeit zur Adoption
@@ -595,12 +608,19 @@ Art. 27
 
 Adoption
 
-Das Adoptionsgesuch ist an das zuständige Departement zu richten, welches nach einer Untersuchung beim kantonalen Jugendamt entscheidet. *
+Das Adoptionsgesuch ist an das zuständige Departement zu richten. Im
+Falle der Adoption eines minderjährigen Kindes entscheidet das Departement nach einer Untersuchung bei der Dienststelle für die Jugend. *
 1
 
-11
+Auf deren Wunsch bietet die kantonale Dienststelle für die Jugend Beratungen an: *
+2
 
-211.1
+a)
+b)
+
+den Adoptivkindern bei der Suche nach ihrer Abstammung;
+den biologischen Eltern und deren direkten Nachkommen bei der Suche nach Informationen über ihre Kinder beziehungsweise ihre Geschwister.
+
 1.2.2.4 Ernennung und Entschädigung des Beistands und des
 Vormundes *
 Art. 28 *
@@ -638,17 +658,21 @@ eine geeignete Person vorzuschlagen.
 
 3
 
+12
+
 …
 
+211.1
 Art. 30 *
-
-Wiedererwägung der Ernennung und Beschwerde
-
-Die gegen ihren Willen ernannte Person kann innert zehn Tagen nach Mitteilung der Ernennung bei der Schutzbehörde einen Ablehnungsgrund geltend machen.
 1
 
-Ablehnungsgründe im Sinne von Artikel 400 Absatz 2 ZGB sind nament lich starke familiäre oder berufliche Belastungen oder bereits übernommene öffentliche Aufgaben auf einem höheren Niveau.
+…*
+
 2
+
+…*
+
+Wiedererwägung der Ernennung und Beschwerde
 
 Ausserdem kann jede Person, die ein Interesse hat, die Wahl innert zehn
 Tagen, nachdem sie von ihr Kenntnis erhalten hat, als gesetzwidrig anfechten.
@@ -662,15 +686,9 @@ Der Beistand, der die Wahl ablehnt oder dessen Ernennung angefochten
 wird, hat das Mandat zu führen, bis die Schutzbehörde entschieden hat.
 5
 
-12
-
-211.1
-Der Beistand, der sich weigert, das Amt auszuüben und der keinen Einspruch erhoben hat oder dessen Einspruch abgewiesen wurde, kann mit
-Busse bestraft werden, welche gemäss den Bestimmungen über die
-administrativen Strafentscheide ausgesprochen wird. Überdies kann ihm
-die Schutzbehörde die durch seine Nachlässigkeit zusätzlich verursachten
-Kosten auferlegen.
 6
+
+…*
 
 Art. 31 *
 
@@ -704,6 +722,10 @@ Kosten nicht dem Vermögen der betroffenen Person belastet werden können:
 a)
 
 erhält der Beistand zusätzlich zum Spesenersatz 70 Prozent der regulären Entschädigung;
+
+13
+
+211.1
 b) * übernimmt die Wohnsitzgemeinde der betroffenen Person die Kosten
 für die Mandatsführung. Diese ist verpflichtet, den von der Gemeinde
 geleisteten Vorschuss zurückzuzahlen, sobald sie zu neuem Vermögen kommt.
@@ -716,9 +738,6 @@ Verordnung über den Kindes- und Erwachsenenschutz vom 22. August
 2012 festgelegt. *
 6
 
-13
-
-211.1
 1.2.2.4a Führung der Beistandschaft *
 Art. 32 *
 
@@ -740,9 +759,9 @@ Art. 33 *
 
 Inventar
 
-Das vom Beistand bei der Übernahme des Mandats (Art. 405 Abs. 2 ZGB)
-erstellte Vermögensinventar ist in analoger Anwendung der Artikel 98 und
-99 des vorliegenden Gesetzes zu errichten.
+Das vom Beistand oder vom Vormund bei Amtsantritt erstellte Inventar
+(Art. 405 Abs. 2 ZGB) ist in analoger Anwendung der Artikel 98 und 99 des
+vorliegenden Gesetzes zu errichten. *
 1
 
 Ordnet die Schutzbehörde ein öffentliches Inventar an (Art. 405 Abs. 3
@@ -760,28 +779,26 @@ Wertsachen und Vermögensanlagen
 Der Staatsrat erlässt Bestimmungen über die Aufbewahrung und Erhaltung von Wertsachen, Kostbarkeiten und wichtigen Dokumenten der betroffenen Person.
 1
 
-Er bestimmt die Institute, die für die Entgegennahme von Wertsachen und
-Vermögensanlagen in Frage kommen.
+14
+
+211.1
 2
+
+…*
 
 Die vom Bundesrat gemäss Artikel 408 Absatz 3 ZGB erlassenen Bestim mungen bleiben vorbehalten.
 3
 
 4
 
-14
-
 …
 
-211.1
 Art. 35 *
+1
 
 Versteigerung
 
-Der Verkauf von Gegenständen oder Rechten mit einem geschätzten
-Wert von 10'000 Franken und darüber sowie der Verkauf von Grundstücken
-erfolgt durch öffentliche Versteigerung, ausser die Erwachsenenschutzbehörde bewillige einen freihändigen Verkauf.
-1
+…*
 
 Die öffentliche Versteigerung erfolgt nach den Anforderungen von Artikel.
 189 des vorliegenden Gesetzes.
@@ -810,12 +827,14 @@ Die Rechnung hat alle Einnahmen und Ausgaben des Rechnungsjahres
 sowie den aktuellen Vermögensstand der betroffenen Person auszuweisen.
 1
 
-Der Beistand hat der Schutzbehörde alle Belege zu den Kontoeintragungen zur Verfügung zu halten.
+Der Beistand oder der Vormund hat der Schutzbehörde alle Belege zu
+den Kontoeintragungen zur Verfügung zu halten. *
 2
 
 Darüber hinaus bestimmt der Staatsrat die formellen Anforderungen an
-die periodische Rechnungsablage und Berichterstattung (Art. 410 und 411
-ZGB) des Beistands.
+die periodische Rechnungsablage und Berichterstattung des Beistands
+oder des Vormunds zuhanden der Schutzbehörde (Art. 410 und 411
+ZGB) . *
 3
 
 Art. 37 *
@@ -832,14 +851,13 @@ der Konsumentenpreise anpassen.
 Art. 38 *
 
 …
+15
 
+211.1
 Art. 39 *
 
 …
 
-15
-
-211.1
 Art. 40 *
 
 …
@@ -897,13 +915,13 @@ Art. 53 *
 
 …
 
+16
+
+211.1
 Art. 54 *
 
 …
 
-16
-
-211.1
 1.2.2.6 Kindesschutz *
 Art. 55 *
 
@@ -1898,45 +1916,36 @@ Der Präsident kann zu diesem Zweck folgende Kompetenzen einem einzelnen Mitglie
 4
 
 a)
-b)
-c)
-d)
-
-e)
-
-f)
-
-g)
-
-h)
-
-i)
-j)
-
-k)
 
 die Aufforderung an die Eltern zu einer Mediation (Art. 314 Abs. 2
 ZGB);
-die Verantwortung, Massnahmen zum Schutze des Kindesvermögens
-zu treffen in den Fällen von Artikel. 318 bis 322 ZGB;
+b) * die Verantwortung, Massnahmen zum Schutze des Kindesvermögens
+zu treffen in den Fällen von Artikel 318 bis 322 ZGB;
+c)
 die Feststellung der Gültigkeit, der Annahme, der Auslegung und Ergänzung eines Vorsorgeauftrags (Art. 363 und 364 ZGB);
+d)
 die Verantwortung, einzuschreiten, wenn die Interessen der Person
 im Rahmen der eigenen Vorsorge oder von Massnahmen von Gesetzes wegen auf dem Spiel stehen, unter dem Vorbehalt der Beschränkung oder des Entzugs der Vertretungsbefugnis und der Errichtung
 einer Beistandschaft (Art. 366, 367, 368, 373, 376, 381, 385 und 386
 ZGB);
+e)
 die Suche nach geeigneten Personen für die Übernahme eines Mandats als Beistand oder Vormund (Art. 400 Abs. 1 und 2; 327c Abs. 2
 ZGB);
+f)
 die Verantwortung dafür zu sorgen, dass der Beistand oder Vormund
 die erforderliche Instruktion, Beratung und Unterstützung zur Erfüllung seiner Aufgaben erhält (Art. 400 Abs. 3 und 327c Abs. 2 ZGB);
-die Verantwortung für die Mitwirkung der Schutzbehörde bei der Errichtung eines Eingangsinventars und die Anordnung eines öffentlichen Inventars, wenn die Umstände es rechtfertigen (Art. 405 Abs. 2
-und 3 ZGB);
+g) * die Verantwortung für die Mitwirkung bei der Errichtung eines Inventars bei Amtsantritt des Beistands oder des Vormunds und die Anordnung eines öffentlichen Inventars, wenn die Umstände es rechtfertigen (Art. 405 Abs. 2 und 3 ZGB);
+h)
 die Mitteilung an die Schuldner über das Bestehen einer Beistandschaft, welche die Handlungsfähigkeit einer Person einschränkt (Art.
 452 Abs. 2 ZGB);
+i)
 die Mitteilung an das Zivilstandsamt über das Bestehen einer umfassenden Beistandschaft oder eines Vorsorgeauftrags (Art. 449c ZGB);
+j)
 die vorgängige Überprüfung von Rechnungen, die der Schutzbehörde
 zur Genehmigung unterbreitet werden und die Prüfung der Berichte
 an die Schutzbehörde (Art. 318 Abs. 3, 322 Abs. 2 und 324 Abs. 2
 ZGB; 327c Abs. 2, 368 Abs. 2, 415 Abs. 1 und 425 Abs. 1 ZGB);
+k)
 das Gesuch um Errichtung eines Inventars im Rahmen eines Erbgangs (Art. 553 Abs. 1 Ziff. 3 ZGB).
 
 35
@@ -1987,17 +1996,12 @@ Art. 114 * Rechtsmittelinstanzen
 
 Die zuständige Rechtsmittelinstanz ist:
 
-a)
-
+a) * die Schutzbehörde für Beschwerden gegen Handlungen und Unterlassungen des Beistands, des Vormunds oder einer Drittperson oder
+Stelle, der die Schutzbehörde einen Auftrag erteilt hat (Art. 419 ZGB);
 b)
-c)
-
-36
-
-die Schutzbehörde für Beschwerden gegen Handlungen und Unterlassungen des Beistands oder einer Drittperson oder Stelle, der die
-Schutzbehörde einen Auftrag erteilt hat (Art. 419 ZGB);
 ein durch das Kantonsgericht ernannter spezialisierter Richter für
 Berufungen gestützt auf Artikel 439 ZGB;
+c)
 das Kantonsgericht für Beschwerden:
 1.
 gegen Beschwerdeentscheide der Schutzbehörde (Art. 114 Abs.
@@ -2007,6 +2011,8 @@ gegen vorsorgliche Massnahmen (Art. 445 Abs. 3 ZGB),
 3.
 gegen Entscheide des spezialisierten Richters bei Berufungen
 gestützt auf Artikel 439 ZGB,
+
+36
 
 211.1
 4.
@@ -6373,24 +6379,78 @@ aufgehoben
 14.12.2017
 14.12.2017
 14.12.2017
+12.12.2019
 
 01.02.2018
 01.02.2018
 01.02.2018
 01.02.2018
 01.02.2018
+01.07.2020
 
 Art. 31 Abs. 4, b)
 Art. 31 Abs. 6
 Art. 118f
 Art. 118f Abs. 1
 Art. 118f Abs. 2
+Ingress
 
 geändert
 eingefügt
 Titel geändert
 aufgehoben
 aufgehoben
+geändert
+
+12.12.2019
+
+01.07.2020
+
+Art. 10 Abs. 1, a)
+
+geändert
+
+12.12.2019
+
+01.07.2020
+
+Art. 10 Abs. 1, a )
+
+eingefügt
+
+12.12.2019
+
+01.07.2020
+
+Art. 20a
+
+eingefügt
+
+12.12.2019
+
+01.07.2020
+
+Art. 27 Abs. 1
+
+geändert
+
+12.12.2019
+
+01.07.2020
+
+Art. 27 Abs. 2
+
+eingefügt
+
+12.12.2019
+
+01.07.2020
+
+Art. 30 Abs. 1
+
+aufgehoben
+
+bis
 
 Quelle Publikation
 BO/Abl. 13/2009,
@@ -6434,8 +6494,131 @@ BO/Abl. 2/2018, 4/2018
 BO/Abl. 2/2018, 4/2018
 BO/Abl. 2/2018, 4/2018
 BO/Abl. 2/2018, 4/2018
+RO/AGS 2020-041,
+2020-042
+RO/AGS 2020-041,
+2020-042
+RO/AGS 2020-041,
+2020-042
+RO/AGS 2020-041,
+2020-042
+RO/AGS 2020-041,
+2020-042
+RO/AGS 2020-041,
+2020-042
+RO/AGS 2020-041,
+2020-042
 
 89
+
+211.1
+Beschluss
+12.12.2019
+
+Inkrafttreten
+01.07.2020
+
+Element
+Art. 30 Abs. 2
+
+Änderung
+aufgehoben
+
+12.12.2019
+
+01.07.2020
+
+Art. 30 Abs. 6
+
+aufgehoben
+
+12.12.2019
+
+01.07.2020
+
+Art. 33 Abs. 1
+
+geändert
+
+12.12.2019
+
+01.07.2020
+
+Art. 34 Abs. 2
+
+aufgehoben
+
+12.12.2019
+
+01.07.2020
+
+Art. 35 Abs. 1
+
+aufgehoben
+
+12.12.2019
+
+01.07.2020
+
+Art. 36 Abs. 2
+
+geändert
+
+12.12.2019
+
+01.07.2020
+
+Art. 36 Abs. 3
+
+geändert
+
+12.12.2019
+
+01.07.2020
+
+Art. 112 Abs. 4, b)
+
+geändert
+
+12.12.2019
+
+01.07.2020
+
+Art. 112 Abs. 4, g)
+
+geändert
+
+12.12.2019
+
+01.07.2020
+
+Art. 114 Abs. 1, a)
+
+geändert
+
+90
+
+Quelle Publikation
+RO/AGS 2020-041,
+2020-042
+RO/AGS 2020-041,
+2020-042
+RO/AGS 2020-041,
+2020-042
+RO/AGS 2020-041,
+2020-042
+RO/AGS 2020-041,
+2020-042
+RO/AGS 2020-041,
+2020-042
+RO/AGS 2020-041,
+2020-042
+RO/AGS 2020-041,
+2020-042
+RO/AGS 2020-041,
+2020-042
+RO/AGS 2020-041,
+2020-042
 
 211.1
 
@@ -6451,6 +6634,14 @@ Inkrafttreten
 
 Änderung
 Erstfassung
+
+Ingress
+
+12.12.2019
+
+01.07.2020
+
+geändert
 
 Art. 1 Abs. 1
 
@@ -6528,6 +6719,22 @@ Art. 8 Abs. 1, b)
 
 aufgehoben
 
+Art. 10 Abs. 1, a)
+
+12.12.2019
+
+01.07.2020
+
+geändert
+
+Art. 10 Abs. 1, a )
+
+12.12.2019
+
+01.07.2020
+
+eingefügt
+
 Art. 10 Abs. 1, c)
 
 16.06.2011
@@ -6560,7 +6767,7 @@ Art. 10 Abs. 1, j)
 
 aufgehoben
 
-Art. 10 Abs. 1, j )
+Art. 10 Abs. 1, jbis)
 
 22.09.1999
 
@@ -6624,37 +6831,13 @@ Art. 15
 
 totalrevidiert
 
-Art. 16
-
-11.02.2009
-
-01.01.2013
-
-totalrevidiert
-
-Titel 1.2.1.3a
-
-11.02.2009
-
-01.01.2013
-
-eingefügt
-
-Art. 17
-
-06.03.2003
-
-01.09.2003
-
-Titel geändert
-
 bis
-
-90
 
 Quelle Publikation
 RO/AGS 1998 f 27, 356
 | d 28
+RO/AGS 2020-041,
+2020-042
 BO/Abl. 13/2009,
 26/2010
 BO/Abl. 13/2009,
@@ -6674,6 +6857,10 @@ BO/Abl. 13/2009,
 26/2010
 RO/AGS 1999 f 46, 395
 | d 47, 401
+RO/AGS 2020-041,
+2020-042
+RO/AGS 2020-041,
+2020-042
 BO/Abl. 25/2011,
 38/2011
 RO/AGS 1999 f 46, 395
@@ -6698,16 +6885,12 @@ BO/Abl. 13/2009,
 26/2010
 BO/Abl. 13/2009,
 26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-RO/AGS 2003 f 13, 292
-| d 13, 298
+
+91
 
 211.1
 Element
-Art. 17
+Art. 16
 
 Beschluss
 11.02.2009
@@ -6716,6 +6899,30 @@ Inkrafttreten
 01.01.2013
 
 Änderung
+totalrevidiert
+
+Titel 1.2.1.3a
+
+11.02.2009
+
+01.01.2013
+
+eingefügt
+
+Art. 17
+
+06.03.2003
+
+01.09.2003
+
+Titel geändert
+
+Art. 17
+
+11.02.2009
+
+01.01.2013
+
 totalrevidiert
 
 Art. 17 Abs. 1
@@ -6778,6 +6985,14 @@ Art. 19b
 
 eingefügt
 
+Art. 20a
+
+12.12.2019
+
+01.07.2020
+
+eingefügt
+
 Art. 22 Abs. 2
 
 22.09.1999
@@ -6834,6 +7049,22 @@ Art. 27 Abs. 1
 
 geändert
 
+Art. 27 Abs. 1
+
+12.12.2019
+
+01.07.2020
+
+geändert
+
+Art. 27 Abs. 2
+
+12.12.2019
+
+01.07.2020
+
+eingefügt
+
 Titel 1.2.2.4
 
 11.02.2009
@@ -6865,6 +7096,94 @@ Art. 30
 01.01.2013
 
 totalrevidiert
+
+Art. 30 Abs. 1
+
+12.12.2019
+
+01.07.2020
+
+aufgehoben
+
+Art. 30 Abs. 2
+
+12.12.2019
+
+01.07.2020
+
+aufgehoben
+
+92
+
+Quelle Publikation
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+RO/AGS 2003 f 13, 292
+| d 13, 298
+BO/Abl. 13/2009,
+26/2010
+RO/AGS 2003 f 13, 292
+| d 13, 298
+BO/Abl. 45/2008
+RO/AGS 2003 f 13, 292
+| d 13, 298
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+RO/AGS 2020-041,
+2020-042
+RO/AGS 1999 f 46, 395
+| d 47, 401
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+RO/AGS 2020-041,
+2020-042
+RO/AGS 2020-041,
+2020-042
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+RO/AGS 2020-041,
+2020-042
+RO/AGS 2020-041,
+2020-042
+
+211.1
+Element
+Art. 30 Abs. 6
+
+Beschluss
+12.12.2019
+
+Inkrafttreten
+01.07.2020
+
+Änderung
+aufgehoben
 
 Art. 31
 
@@ -6906,6 +7225,14 @@ Art. 33
 
 totalrevidiert
 
+Art. 33 Abs. 1
+
+12.12.2019
+
+01.07.2020
+
+geändert
+
 Art. 34
 
 11.02.2009
@@ -6913,6 +7240,14 @@ Art. 34
 01.01.2013
 
 totalrevidiert
+
+Art. 34 Abs. 2
+
+12.12.2019
+
+01.07.2020
+
+aufgehoben
 
 Art. 35
 
@@ -6922,6 +7257,14 @@ Art. 35
 
 totalrevidiert
 
+Art. 35 Abs. 1
+
+12.12.2019
+
+01.07.2020
+
+aufgehoben
+
 Art. 36
 
 11.02.2009
@@ -6930,76 +7273,28 @@ Art. 36
 
 totalrevidiert
 
-Quelle Publikation
-BO/Abl. 13/2009,
-26/2010
-RO/AGS 2003 f 13, 292
-| d 13, 298
-BO/Abl. 45/2008
-RO/AGS 2003 f 13, 292
-| d 13, 298
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-RO/AGS 1999 f 46, 395
-| d 47, 401
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 2/2018, 4/2018
-BO/Abl. 2/2018, 4/2018
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
+Art. 36 Abs. 2
 
-91
+12.12.2019
 
-211.1
-Element
+01.07.2020
+
+geändert
+
+Art. 36 Abs. 3
+
+12.12.2019
+
+01.07.2020
+
+geändert
+
 Art. 37
 
-Beschluss
 11.02.2009
 
-Inkrafttreten
 01.01.2013
 
-Änderung
 totalrevidiert
 
 Art. 38
@@ -7106,12 +7401,77 @@ Art. 49
 
 aufgehoben
 
+Quelle Publikation
+RO/AGS 2020-041,
+2020-042
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 2/2018, 4/2018
+BO/Abl. 2/2018, 4/2018
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+RO/AGS 2020-041,
+2020-042
+BO/Abl. 13/2009,
+26/2010
+RO/AGS 2020-041,
+2020-042
+BO/Abl. 13/2009,
+26/2010
+RO/AGS 2020-041,
+2020-042
+BO/Abl. 13/2009,
+26/2010
+RO/AGS 2020-041,
+2020-042
+RO/AGS 2020-041,
+2020-042
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+
+93
+
+211.1
+Element
 Art. 50
 
+Beschluss
 11.02.2009
 
+Inkrafttreten
 01.01.2013
 
+Änderung
 aufgehoben
 
 Art. 51
@@ -7218,77 +7578,12 @@ Art. 59
 
 totalrevidiert
 
-92
-
-Quelle Publikation
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-RO/AGS 1999 f 46, 395
-| d 47, 401
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-RO/AGS 2003 f 13, 292
-| d 13, 298
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-
-211.1
-Element
 Art. 59 Abs. 2
 
-Beschluss
 14.09.2006
 
-Inkrafttreten
 01.01.2008
 
-Änderung
 geändert
 
 Art. 59 Abs. 3
@@ -7395,12 +7690,77 @@ Art. 78 Abs. 1, 28.
 
 geändert
 
+94
+
+Quelle Publikation
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+RO/AGS 1999 f 46, 395
+| d 47, 401
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+RO/AGS 2003 f 13, 292
+| d 13, 298
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 38/2006,
+44/2007
+BO/Abl. 38/2006,
+44/2007
+BO/Abl. 38/2006,
+44/2007
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 38/2006,
+44/2007
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+RO/AGS 1999 f 46, 395
+| d 47, 401
+BO/Abl. 38/2006,
+44/2007
+
+211.1
+Element
 Art. 78 Abs. 1, 29.
 
+Beschluss
 14.09.2006
 
+Inkrafttreten
 01.01.2008
 
+Änderung
 geändert
 
 Art. 78 Abs. 1, 30.
@@ -7427,7 +7787,7 @@ Art. 78 Abs. 1, 33.
 
 geändert
 
-Art. 78 Abs. 1, 33bis
+Art. 78 Abs. 1, 33
 
 14.09.2006
 
@@ -7503,76 +7863,12 @@ Art. 83 Abs. 4
 
 geändert
 
-Quelle Publikation
-BO/Abl. 38/2006,
-44/2007
-BO/Abl. 38/2006,
-44/2007
-BO/Abl. 38/2006,
-44/2007
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 38/2006,
-44/2007
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-RO/AGS 1999 f 46, 395
-| d 47, 401
-BO/Abl. 38/2006,
-44/2007
-BO/Abl. 38/2006,
-44/2007
-BO/Abl. 38/2006,
-44/2007
-BO/Abl. 38/2006,
-44/2007
-BO/Abl. 38/2006,
-44/2007
-BO/Abl. 38/2006,
-44/2007
-BO/Abl. 38/2006,
-44/2007
-BO/Abl. 43/2006
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-
-93
-
-211.1
-Element
 Art. 83 Abs. 5
 
-Beschluss
 11.02.2009
 
-Inkrafttreten
 01.01.2011
 
-Änderung
 geändert
 
 Art. 83 Abs. 6
@@ -7679,12 +7975,78 @@ Art. 89 Abs. 2, 42.
 
 geändert
 
+bis
+
+Quelle Publikation
+BO/Abl. 38/2006,
+44/2007
+BO/Abl. 38/2006,
+44/2007
+BO/Abl. 38/2006,
+44/2007
+BO/Abl. 38/2006,
+44/2007
+BO/Abl. 38/2006,
+44/2007
+BO/Abl. 38/2006,
+44/2007
+BO/Abl. 43/2006
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+RO/AGS 1999 f 46, 395
+| d 47, 401
+RO/AGS 1999 f 46, 395
+| d 47, 401
+RO/AGS 1999 f 46, 395
+| d 47, 401
+BO/Abl. 38/2006,
+44/2007
+BO/Abl. 38/2006,
+44/2007
+
+95
+
+211.1
+Element
 Art. 89 Abs. 2, 44.
 
+Beschluss
 14.09.2006
 
+Inkrafttreten
 01.01.2008
 
+Änderung
 geändert
 
 Art. 89 Abs. 2, 45.
@@ -7791,77 +8153,12 @@ Titel 1.3.2.2.1b
 
 eingefügt
 
-94
-
-Quelle Publikation
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-RO/AGS 1999 f 46, 395
-| d 47, 401
-RO/AGS 1999 f 46, 395
-| d 47, 401
-RO/AGS 1999 f 46, 395
-| d 47, 401
-BO/Abl. 38/2006,
-44/2007
-BO/Abl. 38/2006,
-44/2007
-BO/Abl. 38/2006,
-44/2007
-BO/Abl. 38/2006,
-44/2007
-BO/Abl. 38/2006,
-44/2007
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-RO/AGS 1999 f 46, 395
-| d 47, 401
-BO/Abl. 13/2009,
-26/2010
-RO/AGS 1999 f 46, 395
-| d 47, 401
-BO/Abl. 13/2009,
-26/2010
-RO/AGS 1999 f 46, 395
-| d 47, 401
-BO/Abl. 13/2009,
-26/2010
-RO/AGS 1999 f 46, 395
-| d 47, 401
-
-211.1
-Element
 Art. 96c
 
-Beschluss
 22.09.1999
 
-Inkrafttreten
 01.01.2000
 
-Änderung
 eingefügt
 
 Art. 96c Abs. 1
@@ -7965,15 +8262,84 @@ geändert
 totalrevidiert
 
 Art. 112 Abs. 1
-Art. 112 Abs. 1, c)
 
 06.05.2010
-08.05.2014
 
 01.01.2011
-01.07.2014
 
 geändert
+
+96
+
+Quelle Publikation
+BO/Abl. 38/2006,
+44/2007
+BO/Abl. 38/2006,
+44/2007
+BO/Abl. 38/2006,
+44/2007
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+RO/AGS 1999 f 46, 395
+| d 47, 401
+BO/Abl. 13/2009,
+26/2010
+RO/AGS 1999 f 46, 395
+| d 47, 401
+BO/Abl. 13/2009,
+26/2010
+RO/AGS 1999 f 46, 395
+| d 47, 401
+BO/Abl. 13/2009,
+26/2010
+RO/AGS 1999 f 46, 395
+| d 47, 401
+RO/AGS 1999 f 46, 395
+| d 47, 401
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 26/2010
+
+211.1
+Element
+Art. 112 Abs. 1, c)
+
+Beschluss
+08.05.2014
+
+Inkrafttreten
+01.07.2014
+
+Änderung
 geändert
 
 Art. 112 Abs. 1, e)
@@ -8000,6 +8366,22 @@ Art. 112 Abs. 4
 
 geändert
 
+Art. 112 Abs. 4, b)
+
+12.12.2019
+
+01.07.2020
+
+geändert
+
+Art. 112 Abs. 4, g)
+
+12.12.2019
+
+01.07.2020
+
+geändert
+
 Art. 113
 
 11.02.2009
@@ -8023,6 +8405,14 @@ Art. 114
 geändert
 geändert
 totalrevidiert
+
+Art. 114 Abs. 1, a)
+
+12.12.2019
+
+01.07.2020
+
+geändert
 
 Titel 1.3.2.2.6
 
@@ -8076,76 +8466,12 @@ Art. 116
 
 totalrevidiert
 
-Quelle Publikation
-RO/AGS 1999 f 46, 395
-| d 47, 401
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 26/2010
-BO/Abl. 22/2014,
-23/2014
-BO/Abl. 22/2014,
-23/2014
-BO/Abl. 22/2014,
-23/2014
-BO/Abl. 38/2006,
-44/2007
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 26/2010
-BO/Abl. 26/2010
-BO/Abl. 13/2009,
-26/2010
-RO/AGS 2003 f 13, 292
-| d 13, 298
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-RO/AGS 2003 f 13, 292
-| d 13, 298
-BO/Abl. 26/2010
-RO/AGS 2003 f 13, 292
-| d 13, 298
-RO/AGS 2003 f 13, 292
-| d 13, 298
-
-95
-
-211.1
-Element
 Art. 116
 
-Beschluss
 11.02.2009
 
-Inkrafttreten
 01.01.2013
 
-Änderung
 totalrevidiert
 
 Art. 116
@@ -8228,12 +8554,76 @@ Art. 118
 
 Titel geändert
 
+Quelle Publikation
+BO/Abl. 22/2014,
+23/2014
+BO/Abl. 22/2014,
+23/2014
+BO/Abl. 22/2014,
+23/2014
+BO/Abl. 38/2006,
+44/2007
+RO/AGS 2020-041,
+2020-042
+RO/AGS 2020-041,
+2020-042
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 26/2010
+BO/Abl. 26/2010
+BO/Abl. 13/2009,
+26/2010
+RO/AGS 2020-041,
+2020-042
+RO/AGS 2003 f 13, 292
+| d 13, 298
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+RO/AGS 2003 f 13, 292
+| d 13, 298
+BO/Abl. 26/2010
+RO/AGS 2003 f 13, 292
+| d 13, 298
+RO/AGS 2003 f 13, 292
+| d 13, 298
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 26/2010
+RO/AGS 2003 f 13, 292
+| d 13, 298
+RO/AGS 2003 f 13, 292
+| d 13, 298
+RO/AGS 2003 f 13, 292
+| d 13, 298
+BO/Abl. 13/2009,
+26/2010
+RO/AGS 2003 f 13, 292
+| d 13, 298
+
+97
+
+211.1
+Element
 Art. 118
 
+Beschluss
 11.02.2009
 
+Inkrafttreten
 01.01.2013
 
+Änderung
 totalrevidiert
 
 Art. 118 Abs. 1
@@ -8364,77 +8754,12 @@ Art. 123a
 
 aufgehoben
 
-96
-
-Quelle Publikation
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 26/2010
-RO/AGS 2003 f 13, 292
-| d 13, 298
-RO/AGS 2003 f 13, 292
-| d 13, 298
-RO/AGS 2003 f 13, 292
-| d 13, 298
-BO/Abl. 13/2009,
-26/2010
-RO/AGS 2003 f 13, 292
-| d 13, 298
-BO/Abl. 13/2009,
-26/2010
-RO/AGS 2003 f 13, 292
-| d 13, 298
-BO/Abl. 26/2010
-BO/Abl. 26/2010
-BO/Abl. 26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 2/2018, 4/2018
-BO/Abl. 2/2018, 4/2018
-BO/Abl. 2/2018, 4/2018
-BO/Abl. 13/2009,
-26/2010
-RO/AGS 1999 f 46, 395
-| d 47, 401
-BO/Abl. 48/2006,
-22/2007
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 48/2006,
-22/2007
-BO/Abl. 13/2009,
-26/2010
-
-211.1
-Element
 Art. 124 Abs. 2
 
-Beschluss
 11.02.2009
 
-Inkrafttreten
 01.01.2011
 
-Änderung
 aufgehoben
 
 Art. 134
@@ -8517,12 +8842,77 @@ Art. 169
 
 aufgehoben
 
+98
+
+Quelle Publikation
+BO/Abl. 13/2009,
+26/2010
+RO/AGS 2003 f 13, 292
+| d 13, 298
+BO/Abl. 26/2010
+BO/Abl. 26/2010
+BO/Abl. 26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 2/2018, 4/2018
+BO/Abl. 2/2018, 4/2018
+BO/Abl. 2/2018, 4/2018
+BO/Abl. 13/2009,
+26/2010
+RO/AGS 1999 f 46, 395
+| d 47, 401
+BO/Abl. 48/2006,
+22/2007
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 48/2006,
+22/2007
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+RO/AGS 1999 f 46, 395
+| d 47, 401
+BO/Abl. 28/2011,
+41/2011
+BO/Abl. 28/2011,
+41/2011
+BO/Abl. 28/2011,
+41/2011
+BO/Abl. 28/2011,
+41/2011
+BO/Abl. 5/1999,
+39/2000
+BO/Abl. 5/1999,
+39/2000
+BO/Abl. 5/1999,
+39/2000
+BO/Abl. 5/1999,
+39/2000
+
+211.1
+Element
 Art. 176 Abs. 3
 
+Beschluss
 11.02.2009
 
+Inkrafttreten
 01.01.2011
 
+Änderung
 geändert
 
 Art. 176 Abs. 6
@@ -8610,28 +9000,6 @@ BO/Abl. 13/2009,
 26/2010
 BO/Abl. 13/2009,
 26/2010
-RO/AGS 1999 f 46, 395
-| d 47, 401
-BO/Abl. 28/2011,
-41/2011
-BO/Abl. 28/2011,
-41/2011
-BO/Abl. 28/2011,
-41/2011
-BO/Abl. 28/2011,
-41/2011
-BO/Abl. 5/1999,
-39/2000
-BO/Abl. 5/1999,
-39/2000
-BO/Abl. 5/1999,
-39/2000
-BO/Abl. 5/1999,
-39/2000
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
 RO/AGS 2003 f 1, 237 |
 d 1, 246
 BO/Abl. 13/2009,
@@ -8651,4 +9019,4 @@ BO/Abl. 13/2009,
 BO/Abl. 5/1999,
 39/2000
 
-97
+99

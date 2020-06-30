@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "211.1"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "fr"
-version: "2018-02-01"
-source: "https://www.lexfind.ch/tolv/96228/fr"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/188934/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18982"
 format: "pdf"
 ---
@@ -14,12 +14,12 @@ format: "pdf"
 Loi
 d'application du code civil suisse
 (LACC)
-du 24.03.1998 (état 01.02.2018)
+du 24.03.1998 (état 01.07.2020)
 
 Le Grand Conseil du canton du Valais
 vu l'article 52 du Titre final du code civil suisse;
 vu les articles 31 et 42 alinéas 1 et 2 de la Constitution cantonale;
-sur la proposition du Conseil d'Etat,
+sur la proposition du Conseil d'Etat, *
 ordonne:
 Art. 1
 
@@ -177,11 +177,11 @@ Département compétent
 
 Relèvent du Département compétent les attributions suivantes:
 
-a)
-
-exercer les prérogatives de l'autorité de surveillance en matière d'état
-civil, dans les limites de la législation cantonale y relative (art. 39 ss
-CC);
+a) * exécuter des mesures de surveillance électronique prononcées en
+vertu de la disposition sur la violence, les menaces et le harcèlement;
+abis) * exercer des prérogatives de l'autorité de surveillance en matière
+d'état civil, dans les limites de la législation cantonale y relative (art.
+39ss CC);
 b)
 intenter l'action en dissolution d'une personne morale dont le but est
 devenu illicite ou contraire aux moeurs;
@@ -208,14 +208,14 @@ concerne des personnes venant de l'étranger (art. 406c al. 1 CO);
 k)
 autoriser les entrepositaires à émettre des papiers-valeurs pour les
 marchandises entreposées (art. 482 CO);
-l)
-reconnaître les asiles d'entretien viager et approuver leurs conditions
-d'admission et leurs règlements d'ordre intérieur (art. 522 et 524 CO);
 4
 
 211.1
+l)
 m)
 
+reconnaître les asiles d'entretien viager et approuver leurs conditions
+d'admission et leurs règlements d'ordre intérieur (art. 522 et 524 CO);
 exercer la surveillance en matière de registre du commerce (art. 927
 al. 3 CO).
 
@@ -273,7 +273,6 @@ intercommunale en l'une des formes prévues par la loi sur les communes.
 3
 
 …*
-
 5
 
 211.1
@@ -517,6 +516,19 @@ la loi sur le notariat.
 
 1.2.2 Procédures administratives particulières
 1.2.2.1 Droit des personnes physiques
+Art. 20a * Surveillance électronique
+Le service dont relève l'application des peines et mesures est compétent
+pour l'exécution des mesures de surveillance électronique prononcées en
+vertu de la disposition sur la violence, les menaces et le harcèlement.
+1
+
+La procédure prévue dans l'ordonnance sur la surveillance électronique
+est applicable par analogie.
+2
+
+9
+
+211.1
 Art. 21
 
 Changement de nom
@@ -525,9 +537,6 @@ Le changement de nom du mineur ne peut être prononcé qu'après
 consultation de ses plus proches ascendants.
 1
 
-9
-
-211.1
 Art. 22
 
 Etat civil
@@ -606,9 +615,20 @@ Art. 27
 
 Adoption
 
-La requête en vue de l'adoption est adressée au Département compétent
-qui décide après enquête auprès du service cantonal de la jeunesse. *
+La requête en vue de l'adoption est adressée au Département compétent.
+Dans le cas d'un enfant mineur, le Département décide après enquête auprès du service cantonal de la jeunesse. *
 1
+
+A leur demande, le service cantonal de la jeunesse dispense des
+conseils: *
+2
+
+a)
+b)
+
+aux enfants adoptés à la recherche de leurs origines;
+aux parents biologiques et à leurs descendants directs, à la recherche d'informations sur leur(s) enfant(s), respectivement frère(s)
+et sœur(s).
 
 1.2.2.4 Désignation et rémunération du curateur et du tuteur *
 Art. 28 *
@@ -620,6 +640,11 @@ s'appliquent:
 1
 
 a)
+
+de la même manière, que la mesure concerne la protection de l'enfant ou celle de l'adulte;
+11
+
+211.1
 b)
 2
 
@@ -629,12 +654,8 @@ b)
 
 …
 
-de la même manière, que la mesure concerne la protection de l'enfant ou celle de l'adulte;
 par analogie au tuteur de l'enfant.
 
-11
-
-211.1
 Art. 29 *
 1
 
@@ -653,17 +674,15 @@ une personne jouissant des aptitudes requises.
 …
 
 Art. 30 *
-
-Reconsidération de la nomination et recours
-
-La personne désignée en qualité de curateur contre son gré peut faire valoir ses motifs de dispense auprès de l'autorité de protection dans les dix
-jours à partir de celui où elle a été avisée de sa nomination.
 1
 
-Peuvent notamment constituer de justes motifs de dispense au sens de
-l'article 400 alinéa 2 CC des charges familiales ou professionnelles particulièrement lourdes, ou encore l'exercice de fonctions publiques à un niveau
-supérieur.
+…*
+
 2
+
+…*
+
+Reconsidération de la nomination et recours
 
 La nomination peut aussi être contestée par tout intéressé dans les dix
 jours à partir de celui où il en a eu connaissance si elle est jugée contraire
@@ -677,11 +696,9 @@ Le curateur qui décline sa désignation ou dont la nomination est contestée
 est néanmoins tenu d'exercer le mandat jusqu'à ce que l'autorité de protection ait statué.
 5
 
-Le curateur qui refuse d'exercer sa charge et qui n'a pas formulé d'opposition ou dont l'opposition a été rejetée est passible de l'amende infligée
-conformément aux dispositions sur les prononcés pénaux administratifs
-ainsi que de se voir mettre à charge, par l'autorité de protection, les frais
-supplémentaires dus au défaut de diligence.
 6
+
+…*
 
 Art. 31 *
 
@@ -691,17 +708,19 @@ L'autorité de protection arrête la rémunération du curateur et le rembour se
 rapport d'activité et des comptes.
 1
 
-12
-
-211.1
 La rémunération mensuelle est fixée entre 50 et 300 francs. Toutefois,
 l'autorité de protection peut accorder:
 2
 
 a)
-b)
+
+12
 
 une rémunération supérieure lorsque le mandat a nécessité un engagement extraordinaire ou des compétences particulières;
+
+211.1
+b)
+
 une rémunération inférieure lorsqu'il existe une disproportion manifeste entre la prestation effective et le tarif minimal, le curateur
 conservant la faculté de renoncer à toute rémunération.
 
@@ -742,22 +761,22 @@ L'exercice de la curatelle est soumis au même régime juridique, que la
 mesure concerne la protection de l'enfant ou celle de l'adulte.
 3
 
-13
-
-211.1
 Art. 33 *
 
 Inventaire
 
-L'inventaire dressé par le curateur lors de l'entrée en fonction (art. 405 al.
-2 CC) est établi selon les règles énoncées par les articles 98 et 99 de la
-présente loi, dispositions applicables par analogie.
+L'inventaire dressé par le curateur ou le tuteur lors de l'entrée en fonction
+(art. 405 al. 2 CC) est établi selon les règles énoncées par les articles 98 et
+99 de la présente loi, dispositions applicables par analogie. *
 1
 
 Si l'autorité de protection ordonne un inventaire public (art. 405 al. 3 CC),
 les articles 106 et 108 de la présente loi sont applicables par analogie.
 2
 
+13
+
+211.1
 Lorsque l'établissement de l'inventaire représente une charge importante,
 l'autorité de protection peut solliciter le concours du service officiel de la curatelle.
 3
@@ -771,8 +790,9 @@ des valeurs, objets précieux et documents importants de la personne
 concernée.
 1
 
-Il désigne les établissements susceptibles de recevoir valeurs et placements.
 2
+
+…*
 
 Les dispositions prises par le Conseil fédéral au sens de l'article 408 alinéa 3 CC demeurent réservées.
 3
@@ -782,13 +802,11 @@ Les dispositions prises par le Conseil fédéral au sens de l'article 408 aliné
 …
 
 Art. 35 *
+1
 
 Vente aux enchères
 
-La vente d'objets mobiliers ou de droits estimés à 10'000 francs et plus,
-de même que celle des immeubles, a lieu aux enchères publiques à moins
-que l'autorité de protection n'autorise une vente de gré à gré.
-1
+…*
 
 La vente aux enchères publiques a lieu conformément aux exigences de
 l'article 189 de la présente loi.
@@ -808,9 +826,6 @@ les immeubles dont la valeur apparaît supérieure à 50'000 francs.
 Une publication indiquant le lieu, le jour et l'heure des enchères doit précéder la vente. Elle doit paraître deux fois s'il s'agit de ventes immobilières.
 4
 
-14
-
-211.1
 Art. 36 *
 
 Comptes et rapports d'activité
@@ -820,15 +835,17 @@ l'année comptable, de même que l'état actuel de la fortune de la personne
 concernée.
 1
 
-Le curateur doit tenir à disposition de l'autorité de protection toutes les
-pièces justificatives des écritures comptables.
+Le curateur ou le tuteur doit tenir à disposition de l'autorité de protection
+toutes les pièces justificatives des écritures comptables. *
 2
 
 Pour le surplus, les exigences formelles des comptes et des rapports que
-le curateur doit soumettre périodiquement à l'autorité de protection (art.
-410 et 411 CC) sont arrêtées par le Conseil d'Etat.
+le curateur ou le tuteur doit soumettre périodiquement à l'autorité de protection (art. 410 et 411 CC) sont arrêtées par le Conseil d'Etat. *
 3
 
+14
+
+211.1
 Art. 37 *
 
 Dispositions complémentaires
@@ -874,9 +891,6 @@ Art. 45 *
 
 …
 
-15
-
-211.1
 Art. 46 *
 
 …
@@ -896,7 +910,9 @@ Art. 49 *
 Art. 50 *
 
 …
+15
 
+211.1
 Art. 51 *
 
 …
@@ -946,9 +962,6 @@ Art. 58 *
 
 …
 
-16
-
-211.1
 1.2.2.7 Exécution du placement à des fins d'assistance et suivi postinstitutionnel *
 Art. 59 *
 
@@ -962,6 +975,9 @@ un traitement ne pouvant être fournis d'une autre manière (art. 426 al. 1
 CC).
 1
 
+16
+
+211.1
 2
 
 …*
@@ -1003,9 +1019,6 @@ cas, elle intervient à la demande de l'institution.
 Sur la base du préavis du médecin traitant, l'autorité de protection ordonne toute mesure propre à prévenir une récidive. Elle peut confier le suivi post-institutionnel à un centre médico-social régional.
 3
 
-17
-
-211.1
 Lorsque les circonstances le justifient, l'autorité de protection désigne un
 curateur ayant pour mission d'accompagner la personne concernée et de
 veiller au respect des consignes en opérant les contrôles nécessaires (curatelle de protection).
@@ -1022,6 +1035,9 @@ Fondé sur un préavis médical, le traitement ambulatoire est ordonné par
 l'autorité de protection.
 2
 
+17
+
+211.1
 3
 
 Le traitement ambulatoire peut notamment prendre la forme de:
@@ -1064,9 +1080,6 @@ Le préposé aux poursuites tient pour chaque district un registre public de
 l'engagement du bétail.
 1
 
-18
-
-211.1
 2
 
 Chaque district forme un arrondissement.
@@ -1078,6 +1091,9 @@ du juge de district.
 Le Conseil d'Etat édicte, par ordonnance, les prescriptions complémentaires à l'organisation et à la tenue des registres, ainsi que le tarif des émoluments.
 4
 
+18
+
+211.1
 1.2.2.9 Registre foncier, mensurations et abornement
 Art. 66
 
@@ -1125,9 +1141,6 @@ Il y a au siège de chaque arrondissement un conservateur du registre foncier, u
 en rapport avec l'étendue et l'importance de l'arrondissement.
 1
 
-19
-
-211.1
 Les conservateurs du registre foncier dirigent l'office de l'arrondissement
 tel qu'organisé par les dispositions d'exécution contenues dans un règlement du Conseil d'Etat.
 2
@@ -1140,6 +1153,9 @@ La surveillance des conservateurs du registre foncier et de leurs substituts
 relève du Département compétent.
 1
 
+19
+
+211.1
 Le Conseil d'Etat nomme un inspecteur du registre foncier, chargé du
 contrôle de la tenue des différents registres, d'assister et de conseiller les
 conservateurs et leurs substituts.
@@ -1183,9 +1199,6 @@ Les ingénieurs-géomètres porteurs du brevet fédéral sont seuls autorisés
 Le Conseil d'Etat édicte par ordonnance les prescriptions sur la rémunéra tion des ingénieurs-géomètres chargés de tâches publiques.
 2
 
-20
-
-211.1
 Art. 72
 
 Points de mensuration
@@ -1206,6 +1219,9 @@ Toutes les opérations relatives à la tenue du registre foncier font l'objet
 d'émoluments fixés par une ordonnance du Conseil d'Etat.
 1
 
+20
+
+211.1
 Les mutations foncières opérées dans le cadre d'améliorations du sol ou
 en exécution de l'article 57 de la loi fédérale sur le droit foncier rural sont
 dispensées d'émolument. Le Conseil d'Etat peut, par ordonnance, exempter de l'émolument d'autres mutations foncières opérées dans un but d'utilité publique.
@@ -1244,9 +1260,6 @@ Il détermine en particulier les moyens techniques auxiliaires de tenue du
 registre, sous réserve de l'approbation de l'autorité fédérale compétente.
 2
 
-21
-
-211.1
 1.3 Affaires judiciaires civiles
 1.3.1 Juridiction civile contentieuse
 1.3.1.1 … *
@@ -1258,6 +1271,9 @@ Art. 78 *
 
 …
 
+21
+
+211.1
 Art. 79 *
 
 …
@@ -1293,8 +1309,6 @@ b)
 c)
 d)
 
-22
-
 l'établissement de formules officielles de congé ainsi que les avis de
 majoration ou de modification unilatérale du contrat;
 le dépôt de ces formules auprès des greffes communaux, ainsi que le
@@ -1302,7 +1316,6 @@ contrôle d'un nombre suffisant de celles-ci à disposition dans ces offices;
 la publication annuelle de la composition de la commission;
 la confection du rapport au Département fédéral de l'économie publique.
 
-211.1
 Art. 83
 
 Organisation
@@ -1324,6 +1337,9 @@ sont présents, dont le président ou un président substitut. Plusieurs cours
 peuvent siéger simultanément. *
 4
 
+22
+
+211.1
 Le président ou un président substitut et, au moins, quatre assesseurs
 doivent être de langue allemande. *
 5
@@ -1360,9 +1376,6 @@ Art. 86 *
 
 …
 
-23
-
-211.1
 1.3.2 Juridiction civile non contentieuse
 1.3.2.1 Dispositions générales
 Art. 87 *
@@ -1377,11 +1390,13 @@ Art. 89 *
 
 …
 
+23
+
+211.1
 Art. 90
+1
 
 Juge de commune
-
-1
 
 Le juge de commune est compétent pour:
 
@@ -1420,11 +1435,8 @@ CO), conformément aux dispositions de la présente loi (art. 176, 188).
 
 Art. 91 *
 
-24
-
 …
 
-211.1
 Art. 92 *
 
 …
@@ -1433,6 +1445,9 @@ Art. 93 *
 
 …
 
+24
+
+211.1
 1.3.2.2 Procédures spéciales
 1.3.2.2.1 Déclaration d'absence
 Art. 94
@@ -1915,22 +1930,20 @@ Peuvent être délégués par le président à un seul membre de l'autorité ou
 4
 
 a)
-b)
-c)
-d)
-
-e)
 
 l'invitation expresse aux parents de tenter une médiation (art. 314 al.
 2 CC);
-le soin d'intervenir pour assurer la sauvegarde des biens de l'enfant
+b) * le soin d'intervenir pour assurer la sauvegarde des biens de l'enfant
 dans les cas prévus par les articles 318 à 322 CC;
+c)
 la constatation de la validité, l'acceptation, l'interprétation et le complètement d'un mandat pour cause d'inaptitude (art. 363 et 364 CC);
+d)
 le soin d'intervenir lorsque les intérêts de la personne au bénéfice
 d'une mesure personnelle anticipée ou d'une mesure appliquée de
 plein droit sont en jeu, sous réserve de la restriction ou du retrait d'un
 pouvoir de représentation et de l'institution d'une curatelle (art. 366,
 367, 368, 373, 376, 381, 385 et 386 CC);
+e)
 la recherche de personnes en mesure d'assumer un mandat de curateur ou de tuteur (art. 400 al. 1 et 2; 327c al. 2 CC);
 
 33
@@ -1938,30 +1951,23 @@ la recherche de personnes en mesure d'assumer un mandat de curateur ou de tuteur
 211.1
 f)
 
-g)
-
-h)
-i)
-
-j)
-
-k)
-
 le soin de donner au curateur ou au tuteur les instructions, les
 conseils et le soutien dont il a besoin pour accomplir ses tâches (art.
 400 al. 3 et 327c al. 2 CC);
-le soin de collaborer à l'établissement de l'inventaire établi à l'entrée
-en fonction du curateur et d'ordonner, au besoin, un inventaire public
-(art. 405 al. 2 et 3 CC);
+g) * le soin de collaborer à l'établissement de l'inventaire établi à l'entrée
+en fonction du curateur ou du tuteur et d'ordonner, au besoin, un inventaire public (art. 405 al. 2 et 3 CC);
+h)
 la communication aux débiteurs de l'existence d'une curatelle restreignant l'exercice des droits civils (art. 452 al. 2 CC);
+i)
 la communication à l'office de l'état civil de l'existence d'une curatelle
 de portée générale ou d'un mandat pour cause d'inaptitude (art. 449c
 CC);
+j)
 la vérification préalable des comptes soumis à l'approbation de l'autorité de protection et l'examen des rapports adressés à celle-ci (art.
 318 al. 3, 322 al. 2 et 324 al. 2 CC; 327c al. 2, 368 al. 2, 415 al. 1 et
 425 al. 1 CC);
+k)
 la requête en établissement d'un inventaire dans le cadre d'une succession (art. 553 al. 1 ch. 3 CC).
-
 Le greffier participe avec voix consultative aux décisions collégiales ou individuelles, et les signe avec le président, son remplaçant, le membre délégué ou l'assesseur.
 5
 
@@ -2008,16 +2014,13 @@ Art. 114 * Autorités de recours
 
 L'autorité de recours est:
 
-a)
-
+a) * l'autorité de protection pour connaître des recours contre les actes ou
+les omissions du curateur, du tuteur, ou ceux du tiers ou de l'office
+mandaté (art. 419 CC);
 b)
-c)
-
-l'autorité de protection pour connaître des recours contre les actes ou
-les omissions du curateur, ou ceux du tiers ou de l'office mandaté
-(art. 419 CC);
 un juge spécialisé désigné par le Tribunal cantonal pour connaître des
 appels fondés sur l'article 439 CC;
+c)
 le Tribunal cantonal pour connaître des recours contre:
 1.
 les décisions sur recours de l'autorité de protection (art. 114 al.
@@ -2029,7 +2032,6 @@ les décisions prises par le juge spécialisé suite aux appels fondés sur l'ar
 4.
 les autres décisions de l'autorité de protection (art. 450 al. 1
 CC).
-
 Un juge unique peut connaître des recours de la compétence du Tribunal
 cantonal.
 2
@@ -6489,6 +6491,190 @@ BO/Abl. 2/2018, 4/2018
 BO/Abl. 2/2018, 4/2018
 
 211.1
+Décision
+
+Elément
+
+Modification
+
+Source publication
+
+12.12.2019
+
+Entrée en
+vigueur
+01.07.2020
+
+Préambule
+
+modifié
+
+12.12.2019
+
+01.07.2020
+
+Art. 10 al. 1, a)
+
+modifié
+
+12.12.2019
+
+01.07.2020
+
+Art. 10 al. 1, abis)
+
+introduit
+
+12.12.2019
+
+01.07.2020
+
+Art. 20a
+
+introduit
+
+12.12.2019
+
+01.07.2020
+
+Art. 27 al. 1
+
+modifié
+
+12.12.2019
+
+01.07.2020
+
+Art. 27 al. 2
+
+introduit
+
+12.12.2019
+
+01.07.2020
+
+Art. 30 al. 1
+
+abrogé
+
+12.12.2019
+
+01.07.2020
+
+Art. 30 al. 2
+
+abrogé
+
+12.12.2019
+
+01.07.2020
+
+Art. 30 al. 6
+
+abrogé
+
+12.12.2019
+
+01.07.2020
+
+Art. 33 al. 1
+
+modifié
+
+12.12.2019
+
+01.07.2020
+
+Art. 34 al. 2
+
+abrogé
+
+12.12.2019
+
+01.07.2020
+
+Art. 35 al. 1
+
+abrogé
+
+12.12.2019
+
+01.07.2020
+
+Art. 36 al. 2
+
+modifié
+
+12.12.2019
+
+01.07.2020
+
+Art. 36 al. 3
+
+modifié
+
+12.12.2019
+
+01.07.2020
+
+Art. 112 al. 4, b)
+
+modifié
+
+12.12.2019
+
+01.07.2020
+
+Art. 112 al. 4, g)
+
+modifié
+
+12.12.2019
+
+01.07.2020
+
+Art. 114 al. 1, a)
+
+modifié
+
+RO/AGS 2020-041,
+2020-042
+RO/AGS 2020-041,
+2020-042
+RO/AGS 2020-041,
+2020-042
+RO/AGS 2020-041,
+2020-042
+RO/AGS 2020-041,
+2020-042
+RO/AGS 2020-041,
+2020-042
+RO/AGS 2020-041,
+2020-042
+RO/AGS 2020-041,
+2020-042
+RO/AGS 2020-041,
+2020-042
+RO/AGS 2020-041,
+2020-042
+RO/AGS 2020-041,
+2020-042
+RO/AGS 2020-041,
+2020-042
+RO/AGS 2020-041,
+2020-042
+RO/AGS 2020-041,
+2020-042
+RO/AGS 2020-041,
+2020-042
+RO/AGS 2020-041,
+2020-042
+RO/AGS 2020-041,
+2020-042
+
+85
+
+211.1
 
 Tableau des modifications par disposition
 Elément
@@ -6507,7 +6693,7 @@ Modification
 
 Source publication
 
-01.01.2011
+01.07.2020
 
 première
 version
@@ -6516,6 +6702,14 @@ modifié
 01.01.2011
 
 modifié
+
+11.02.2009
+
+01.01.2011
+
+modifié
+
+Art. 1 al. 4
 
 11.02.2009
 
@@ -6575,6 +6769,22 @@ Art. 8 al. 1, b)
 
 abrogé
 
+Art. 10 al. 1, a)
+
+12.12.2019
+
+01.07.2020
+
+modifié
+
+Art. 10 al. 1, a )
+
+12.12.2019
+
+01.07.2020
+
+introduit
+
 Art. 10 al. 1, c)
 
 16.06.2011
@@ -6607,7 +6817,7 @@ Art. 10 al. 1, j)
 
 abrogé
 
-Art. 10 al. 1, j )
+Art. 10 al. 1, jbis)
 
 22.09.1999
 
@@ -6667,36 +6877,10 @@ Art. 15
 
 01.01.2013
 
-Art. 16
-
-11.02.2009
-
-01.01.2013
-
-Titre 1.2.1.3a
-
-11.02.2009
-
-01.01.2013
-
-révisé
-totalement
-révisé
-totalement
-révisé
-totalement
-introduit
-
-Art. 17
-
-06.03.2003
-
-01.09.2003
-
-titre modifié
-
 RO/AGS 1998 f 27, 356
 | d 28
+RO/AGS 2020-041,
+2020-042
 BO/Abl. 13/2009,
 26/2010
 BO/Abl. 13/2009,
@@ -6716,6 +6900,10 @@ BO/Abl. 13/2009,
 26/2010
 RO/AGS 1999 f 46, 395
 | d 47, 401
+RO/AGS 2020-041,
+2020-042
+RO/AGS 2020-041,
+2020-042
 BO/Abl. 25/2011,
 38/2011
 RO/AGS 1999 f 46, 395
@@ -6740,12 +6928,10 @@ BO/Abl. 13/2009,
 26/2010
 BO/Abl. 13/2009,
 26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-RO/AGS 2003 f 13, 292
-| d 13, 298
+
+Préambule
+
+12.12.2019
 
 Art. 1 al. 1
 
@@ -6753,20 +6939,21 @@ Art. 1 al. 1
 
 Art. 1 al. 3
 
-11.02.2009
-
-Art. 1 al. 4
-
 bis
 
-85
+86
+
+révisé
+totalement
+révisé
+totalement
 
 211.1
 Elément
 
 Décision
 
-Art. 17
+Art. 16
 
 11.02.2009
 
@@ -6778,6 +6965,28 @@ Modification
 
 Source publication
 
+Titre 1.2.1.3a
+
+11.02.2009
+
+01.01.2013
+
+révisé
+totalement
+introduit
+
+06.03.2003
+
+01.09.2003
+
+titre modifié
+
+Art. 17
+
+11.02.2009
+
+01.01.2013
+
 Art. 17 al. 1
 
 06.03.2003
@@ -6787,6 +6996,9 @@ Art. 17 al. 1
 révisé
 totalement
 modifié
+
+Art. 17 al. 3
+Art. 17a
 
 09.10.2008
 06.03.2003
@@ -6834,6 +7046,14 @@ Art. 19b
 11.02.2009
 
 01.01.2013
+
+introduit
+
+Art. 20a
+
+12.12.2019
+
+01.07.2020
 
 introduit
 
@@ -6893,6 +7113,22 @@ Art. 27 al. 1
 
 modifié
 
+Art. 27 al. 1
+
+12.12.2019
+
+01.07.2020
+
+modifié
+
+Art. 27 al. 2
+
+12.12.2019
+
+01.07.2020
+
+introduit
+
 Titre 1.2.2.4
 
 11.02.2009
@@ -6919,7 +7155,107 @@ Art. 30
 
 01.01.2013
 
+Art. 30 al. 1
+
+12.12.2019
+
+01.07.2020
+
+révisé
+totalement
+révisé
+totalement
+révisé
+totalement
+abrogé
+
+Art. 30 al. 2
+
+12.12.2019
+
+01.07.2020
+
+abrogé
+
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+RO/AGS 2003 f 13, 292
+| d 13, 298
+BO/Abl. 13/2009,
+26/2010
+RO/AGS 2003 f 13, 292
+| d 13, 298
+BO/Abl. 45/2008
+RO/AGS 2003 f 13, 292
+| d 13, 298
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+RO/AGS 2020-041,
+2020-042
+RO/AGS 1999 f 46, 395
+| d 47, 401
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+RO/AGS 2020-041,
+2020-042
+RO/AGS 2020-041,
+2020-042
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+RO/AGS 2020-041,
+2020-042
+RO/AGS 2020-041,
+2020-042
+
+Art. 17
+
+87
+
+211.1
+Elément
+
+Décision
+
+Modification
+
+Source publication
+
+12.12.2019
+
+Entrée en
+vigueur
+01.07.2020
+
+Art. 30 al. 6
 Art. 31
+
+abrogé
 
 11.02.2009
 
@@ -6939,12 +7275,6 @@ Titre 1.2.2.4a
 
 révisé
 totalement
-révisé
-totalement
-révisé
-totalement
-révisé
-totalement
 modifié
 introduit
 introduit
@@ -6961,11 +7291,23 @@ Art. 33
 
 01.01.2013
 
+Art. 33 al. 1
+
+12.12.2019
+
+01.07.2020
+
 Art. 34
 
 11.02.2009
 
 01.01.2013
+
+Art. 34 al. 2
+
+12.12.2019
+
+01.07.2020
 
 Art. 35
 
@@ -6973,100 +7315,41 @@ Art. 35
 
 01.01.2013
 
+Art. 35 al. 1
+
+12.12.2019
+
+01.07.2020
+
 Art. 36
 
 11.02.2009
 
 01.01.2013
 
-BO/Abl. 13/2009,
-26/2010
-RO/AGS 2003 f 13, 292
-| d 13, 298
-BO/Abl. 45/2008
-RO/AGS 2003 f 13, 292
-| d 13, 298
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-RO/AGS 1999 f 46, 395
-| d 47, 401
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 2/2018, 4/2018
-BO/Abl. 2/2018, 4/2018
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
+Art. 36 al. 2
 
-Art. 17 al. 3
-Art. 17a
+12.12.2019
 
-86
+01.07.2020
 
 révisé
 totalement
-révisé
-totalement
-révisé
-totalement
-révisé
-totalement
-révisé
-totalement
+modifié
 
-211.1
-Elément
+Art. 36 al. 3
 
-Décision
+12.12.2019
+
+01.07.2020
+
+modifié
 
 Art. 37
 
 11.02.2009
 
-Entrée en
-vigueur
 01.01.2013
-
-Modification
-
-Source publication
 
 Art. 38
 
@@ -7077,6 +7360,8 @@ Art. 38
 révisé
 totalement
 abrogé
+
+Art. 39
 
 11.02.2009
 
@@ -7164,15 +7449,94 @@ Art. 48
 
 abrogé
 
-Art. 49
+RO/AGS 2020-041,
+2020-042
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 2/2018, 4/2018
+BO/Abl. 2/2018, 4/2018
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+RO/AGS 2020-041,
+2020-042
+BO/Abl. 13/2009,
+26/2010
+RO/AGS 2020-041,
+2020-042
+BO/Abl. 13/2009,
+26/2010
+RO/AGS 2020-041,
+2020-042
+BO/Abl. 13/2009,
+26/2010
+RO/AGS 2020-041,
+2020-042
+RO/AGS 2020-041,
+2020-042
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+
+88
+
+révisé
+totalement
+révisé
+totalement
+modifié
+révisé
+totalement
+abrogé
+révisé
+totalement
+abrogé
+
+211.1
+Elément
+
+Décision
+
+Modification
+
+Source publication
 
 11.02.2009
 
+Entrée en
+vigueur
 01.01.2013
 
-abrogé
-
+Art. 49
 Art. 50
+
+abrogé
 
 11.02.2009
 
@@ -7276,81 +7640,11 @@ Titre 1.2.2.7
 
 modifié
 
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-RO/AGS 1999 f 46, 395
-| d 47, 401
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-RO/AGS 2003 f 13, 292
-| d 13, 298
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-
-Art. 39
-
-87
-
-211.1
-Elément
-
-Décision
-
 Art. 59
 
 11.02.2009
 
-Entrée en
-vigueur
 01.01.2013
-
-Modification
-
-Source publication
 
 Art. 59 al. 2
 
@@ -7361,6 +7655,8 @@ Art. 59 al. 2
 révisé
 totalement
 modifié
+
+Art. 59 al. 3
 
 14.09.2006
 
@@ -7448,15 +7744,82 @@ Art. 78
 
 abrogé
 
-Art. 78 al. 1, 2.
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+RO/AGS 1999 f 46, 395
+| d 47, 401
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+RO/AGS 2003 f 13, 292
+| d 13, 298
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 38/2006,
+44/2007
+BO/Abl. 38/2006,
+44/2007
+BO/Abl. 38/2006,
+44/2007
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 38/2006,
+44/2007
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+
+89
+
+211.1
+Elément
+
+Décision
+
+Modification
+
+Source publication
 
 22.09.1999
 
+Entrée en
+vigueur
 01.01.2000
 
-modifié
-
+Art. 78 al. 1, 2.
 Art. 78 al. 1, 28.
+
+modifié
 
 14.09.2006
 
@@ -7564,87 +7927,15 @@ Art. 83 al. 3
 
 modifié
 
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 38/2006,
-44/2007
-BO/Abl. 38/2006,
-44/2007
-BO/Abl. 38/2006,
-44/2007
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 38/2006,
-44/2007
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-RO/AGS 1999 f 46, 395
-| d 47, 401
-BO/Abl. 38/2006,
-44/2007
-BO/Abl. 38/2006,
-44/2007
-BO/Abl. 38/2006,
-44/2007
-BO/Abl. 38/2006,
-44/2007
-BO/Abl. 38/2006,
-44/2007
-BO/Abl. 38/2006,
-44/2007
-BO/Abl. 38/2006,
-44/2007
-BO/Abl. 43/2006
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-
-Art. 59 al. 3
-
-88
-
-bis
-
-211.1
-Elément
-
-Décision
-
-Modification
-
-Source publication
+Art. 83 al. 4
 
 11.02.2009
 
-Entrée en
-vigueur
 01.01.2011
 
-Art. 83 al. 4
-Art. 83 al. 5
-
 modifié
+
+Art. 83 al. 5
 
 11.02.2009
 
@@ -7740,15 +8031,85 @@ Art. 89 al. 2, 5.
 
 modifié
 
-Art. 89 al. 2, 41.
+RO/AGS 1999 f 46, 395
+| d 47, 401
+BO/Abl. 38/2006,
+44/2007
+BO/Abl. 38/2006,
+44/2007
+BO/Abl. 38/2006,
+44/2007
+BO/Abl. 38/2006,
+44/2007
+BO/Abl. 38/2006,
+44/2007
+BO/Abl. 38/2006,
+44/2007
+BO/Abl. 38/2006,
+44/2007
+BO/Abl. 43/2006
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+RO/AGS 1999 f 46, 395
+| d 47, 401
+RO/AGS 1999 f 46, 395
+| d 47, 401
+RO/AGS 1999 f 46, 395
+| d 47, 401
+
+90
+
+bis
+
+211.1
+Elément
+
+Décision
+
+Modification
+
+Source publication
 
 14.09.2006
 
+Entrée en
+vigueur
 01.01.2008
 
-modifié
-
+Art. 89 al. 2, 41.
 Art. 89 al. 2, 42.
+
+modifié
 
 14.09.2006
 
@@ -7852,82 +8213,15 @@ Art. 96b
 
 introduit
 
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-RO/AGS 1999 f 46, 395
-| d 47, 401
-RO/AGS 1999 f 46, 395
-| d 47, 401
-RO/AGS 1999 f 46, 395
-| d 47, 401
-BO/Abl. 38/2006,
-44/2007
-BO/Abl. 38/2006,
-44/2007
-BO/Abl. 38/2006,
-44/2007
-BO/Abl. 38/2006,
-44/2007
-BO/Abl. 38/2006,
-44/2007
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-RO/AGS 1999 f 46, 395
-| d 47, 401
-BO/Abl. 13/2009,
-26/2010
-RO/AGS 1999 f 46, 395
-| d 47, 401
-BO/Abl. 13/2009,
-26/2010
-RO/AGS 1999 f 46, 395
-| d 47, 401
-
-89
-
-211.1
-Elément
-
-Décision
-
-Modification
-
-Source publication
+Art. 96b
 
 11.02.2009
 
-Entrée en
-vigueur
 01.01.2011
 
-Art. 96b
-Titre 1.3.2.2.1b
-
 abrogé
+
+Titre 1.3.2.2.1b
 
 22.09.1999
 
@@ -8023,11 +8317,79 @@ Titre 1.3.2.2.5
 
 modifié
 
+BO/Abl. 38/2006,
+44/2007
+BO/Abl. 38/2006,
+44/2007
+BO/Abl. 38/2006,
+44/2007
+BO/Abl. 38/2006,
+44/2007
+BO/Abl. 38/2006,
+44/2007
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+RO/AGS 1999 f 46, 395
+| d 47, 401
+BO/Abl. 13/2009,
+26/2010
+RO/AGS 1999 f 46, 395
+| d 47, 401
+BO/Abl. 13/2009,
+26/2010
+RO/AGS 1999 f 46, 395
+| d 47, 401
+BO/Abl. 13/2009,
+26/2010
+RO/AGS 1999 f 46, 395
+| d 47, 401
+RO/AGS 1999 f 46, 395
+| d 47, 401
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+
+91
+
+211.1
+Elément
+
+Décision
+
 Art. 111
 
 11.02.2009
 
+Entrée en
+vigueur
 01.01.2013
+
+Modification
+
+Source publication
 
 Art. 111 al. 2
 Art. 112
@@ -8037,13 +8399,6 @@ Art. 112
 
 01.01.2011
 01.01.2013
-
-Art. 112 al. 1
-Art. 112 al. 1, c)
-
-06.05.2010
-08.05.2014
-
 01.01.2011
 01.07.2014
 
@@ -8054,8 +8409,6 @@ révisé
 totalement
 modifié
 modifié
-
-Art. 112 al. 1, e)
 
 08.05.2014
 
@@ -8079,6 +8432,22 @@ Art. 112 al. 4
 
 modifié
 
+Art. 112 al. 4, b)
+
+12.12.2019
+
+01.07.2020
+
+modifié
+
+Art. 112 al. 4, g)
+
+12.12.2019
+
+01.07.2020
+
+modifié
+
 Art. 113
 
 11.02.2009
@@ -8097,18 +8466,26 @@ Art. 114
 01.01.2011
 01.01.2013
 
+Art. 114 al. 1, a)
+
+12.12.2019
+
+01.07.2020
+
+révisé
+totalement
+modifié
+modifié
+révisé
+totalement
+modifié
+
 Titre 1.3.2.2.6
 
 06.03.2003
 
 01.09.2003
 
-révisé
-totalement
-modifié
-modifié
-révisé
-totalement
 modifié
 
 Titre 1.3.2.2.6
@@ -8136,90 +8513,18 @@ Art. 115 al. 1
 modifié
 
 Art. 115 al. 1
+Art. 115 al. 2
 
 06.05.2010
-
-01.01.2011
-
-modifié
-
-BO/Abl. 13/2009,
-26/2010
-RO/AGS 1999 f 46, 395
-| d 47, 401
-RO/AGS 1999 f 46, 395
-| d 47, 401
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 26/2010
-BO/Abl. 22/2014,
-23/2014
-BO/Abl. 22/2014,
-23/2014
-BO/Abl. 22/2014,
-23/2014
-BO/Abl. 38/2006,
-44/2007
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 26/2010
-BO/Abl. 26/2010
-BO/Abl. 13/2009,
-26/2010
-RO/AGS 2003 f 13, 292
-| d 13, 298
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-RO/AGS 2003 f 13, 292
-| d 13, 298
-BO/Abl. 26/2010
-
-90
-
-211.1
-Elément
-
-Décision
-
-Modification
-
-Source publication
-
 06.03.2003
 
-Entrée en
-vigueur
+01.01.2011
 01.09.2003
 
-Art. 115 al. 2
-Art. 116
-
+modifié
 introduit
+
+Art. 116
 
 06.03.2003
 
@@ -8236,14 +8541,6 @@ Art. 116
 06.05.2010
 
 01.01.2011
-
-RO/AGS 2003 f 13, 292
-| d 13, 298
-RO/AGS 2003 f 13, 292
-| d 13, 298
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 26/2010
 
 Art. 116a
 
@@ -8258,6 +8555,57 @@ totalement
 révisé
 totalement
 introduit
+
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 26/2010
+BO/Abl. 22/2014,
+23/2014
+BO/Abl. 22/2014,
+23/2014
+BO/Abl. 22/2014,
+23/2014
+BO/Abl. 38/2006,
+44/2007
+RO/AGS 2020-041,
+2020-042
+RO/AGS 2020-041,
+2020-042
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 26/2010
+BO/Abl. 26/2010
+BO/Abl. 13/2009,
+26/2010
+RO/AGS 2020-041,
+2020-042
+RO/AGS 2003 f 13, 292
+| d 13, 298
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+RO/AGS 2003 f 13, 292
+| d 13, 298
+BO/Abl. 26/2010
+RO/AGS 2003 f 13, 292
+| d 13, 298
+RO/AGS 2003 f 13, 292
+| d 13, 298
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 26/2010
+
+Art. 112 al. 1
+Art. 112 al. 1, c)
+
+06.05.2010
+08.05.2014
+
+Art. 112 al. 1, e)
 
 Art. 116b
 
@@ -8295,15 +8643,39 @@ vigueur
 abrogé
 modifié
 
-Art. 117 al. 6
+92
+
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 26/2010
+RO/AGS 2003 f 13, 292
+| d 13, 298
+
+211.1
+Elément
+
+Décision
+
+Modification
+
+Source publication
 
 06.03.2003
 
+Entrée en
+vigueur
 01.09.2003
 
-modifié
-
+Art. 117 al. 6
 Titre 1.3.2.2.7
+
+modifié
 
 06.03.2003
 
@@ -8439,75 +8811,15 @@ Titre 1.3.2.2.10
 
 introduit
 
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 26/2010
-RO/AGS 2003 f 13, 292
-| d 13, 298
-RO/AGS 2003 f 13, 292
-| d 13, 298
-RO/AGS 2003 f 13, 292
-| d 13, 298
-BO/Abl. 13/2009,
-26/2010
-RO/AGS 2003 f 13, 292
-| d 13, 298
-BO/Abl. 13/2009,
-26/2010
-RO/AGS 2003 f 13, 292
-| d 13, 298
-BO/Abl. 26/2010
-BO/Abl. 26/2010
-BO/Abl. 26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 2/2018, 4/2018
-BO/Abl. 2/2018, 4/2018
-BO/Abl. 2/2018, 4/2018
-BO/Abl. 13/2009,
-26/2010
-RO/AGS 1999 f 46, 395
-| d 47, 401
-BO/Abl. 48/2006,
-22/2007
-
-91
-
-211.1
-Elément
-
-Décision
-
-Modification
-
-Source publication
+Titre 1.3.2.2.10
 
 11.02.2009
 
-Entrée en
-vigueur
 01.01.2011
 
-Titre 1.3.2.2.10
-Art. 123a
-
 abrogé
+
+Art. 123a
 
 09.11.2006
 
@@ -8571,15 +8883,82 @@ Art. 162 al. 3
 
 introduit
 
-Art. 162 al. 4
+RO/AGS 2003 f 13, 292
+| d 13, 298
+RO/AGS 2003 f 13, 292
+| d 13, 298
+BO/Abl. 13/2009,
+26/2010
+RO/AGS 2003 f 13, 292
+| d 13, 298
+BO/Abl. 13/2009,
+26/2010
+RO/AGS 2003 f 13, 292
+| d 13, 298
+BO/Abl. 26/2010
+BO/Abl. 26/2010
+BO/Abl. 26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 2/2018, 4/2018
+BO/Abl. 2/2018, 4/2018
+BO/Abl. 2/2018, 4/2018
+BO/Abl. 13/2009,
+26/2010
+RO/AGS 1999 f 46, 395
+| d 47, 401
+BO/Abl. 48/2006,
+22/2007
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 48/2006,
+22/2007
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+RO/AGS 1999 f 46, 395
+| d 47, 401
+BO/Abl. 28/2011,
+41/2011
+BO/Abl. 28/2011,
+41/2011
+BO/Abl. 28/2011,
+41/2011
+
+93
+
+211.1
+Elément
+
+Décision
+
+Modification
+
+Source publication
 
 16.06.2011
 
+Entrée en
+vigueur
 01.11.2011
 
-introduit
-
+Art. 162 al. 4
 Titre 2.1.11
+
+introduit
 
 13.11.1998
 
@@ -8699,24 +9078,6 @@ Art. 215 al. 1, a)
 
 modifié
 
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 48/2006,
-22/2007
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-RO/AGS 1999 f 46, 395
-| d 47, 401
-BO/Abl. 28/2011,
-41/2011
-BO/Abl. 28/2011,
-41/2011
-BO/Abl. 28/2011,
-41/2011
 BO/Abl. 28/2011,
 41/2011
 BO/Abl. 5/1999,
@@ -8750,4 +9111,4 @@ BO/Abl. 13/2009,
 BO/Abl. 5/1999,
 39/2000
 
-92
+94
