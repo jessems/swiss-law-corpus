@@ -5,1110 +5,259 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/34"
 title: "Verordnung vom 15. November 2017 über die Gebühren und Entschädigungen für die Überwachung des Post- und Fernmeldeverkehrs (GebV-ÜPF)"
 short: "GebV-ÜPF"
 lang: "de"
-version: "2018-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/34/20180301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2018-34-20180301-de-pdf-a.pdf"
-format: "pdf"
+version: "2020-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/34/20200701/de/xml/fedlex-data-admin-ch-eli-cc-2018-34-20200701-de-xml-1.xml"
+format: "akn"
 ---
 
 780.115.1
-Verordnung
-über die Gebühren und Entschädigungen
-für die Überwachung des Post- und Fernmeldeverkehrs
+
+Verordnung<br>über die Gebühren und Entschädigungen<br>für die Überwachung des Post- und Fernmeldeverkehrs
+
 (GebV-ÜPF)
-vom 15. November 2017 (Stand am 1. März 2018)
+
+vom 15. November 2017 (Stand am 1. Juli 2020)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 38 Absatz 4 des Bundesgesetzes vom 18. März 20161
-betreffend die Überwachung des Post- und Fernmeldeverkehrs (BÜPF),
+
+gestützt auf die Artikel 23 Absatz 3 und 38 Absatz 4 des Bundesgesetzes <br>vom 18. März 2016[^1] betreffend die Überwachung des Post- und Fernmeldeverkehrs (BÜPF),[^2]
+
 verordnet:
 
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 1
+# 1. Abschnitt: Allgemeine Bestimmungen
 
-Gegenstand
+###### Art. 1 Gegenstand
 
 Diese Verordnung regelt die Gebühren und Entschädigungen im Bereich der Überwachung des Post- und Fernmeldeverkehrs.
-Art. 2
 
-Anwendbarkeit der Allgemeinen Gebührenverordnung
+###### Art. 2 Anwendbarkeit der Allgemeinen Gebührenverordnung
 
-Soweit diese Verordnung keine besonderen Regelungen enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 20042.
-Art. 3
+Soweit diese Verordnung keine besonderen Regelungen enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^3].
 
-Höhe der Gebühren und Entschädigungen
+###### Art. 3 Höhe der Gebühren und Entschädigungen
 
-1 Die Gebühren und Entschädigungen sind im Anhang aufgeführt. In allen Beträgen
+<sup>1</sup> Die Gebühren und Entschädigungen sind im Anhang aufgeführt. In allen Beträgen ist die allfällige Mehrwertsteuer enthalten.
 
-ist die allfällige Mehrwertsteuer enthalten.
-2 Die Gebühren und Entschädigungen fallen auch dann an, wenn eine Überwa-
+<sup>2</sup> Die Gebühren und Entschädigungen fallen auch dann an, wenn eine Überwachungsmassnahme angeordnet und durchgeführt, aber nicht genehmigt wurde.
 
-chungsmassnahme angeordnet und durchgeführt, aber nicht genehmigt wurde.
-3 Verzögerungen oder Datenverluste bei der Durchführung von Überwachungen und
+<sup>3</sup> Verzögerungen oder Datenverluste bei der Durchführung von Überwachungen und der Beantwortung von Auskünften aus technischen Gründen sowie technische Probleme bei der Überwachung führen zu keiner Reduktion der Gebühren und Entschädigungen.
 
-der Beantwortung von Auskünften aus technischen Gründen sowie technische Probleme bei der Überwachung führen zu keiner Reduktion der Gebühren und Entschädigungen.
-4 Die Ansätze gemäss dem Anhang gelten:
+<sup>4</sup>
 
-a.
+Die Ansätze gemäss dem Anhang gelten:
 
-bei Gebühren und Entschädigungen für Auskünfte gemäss den Artikeln 35,
-37, 40, 42 und 43 der Verordnung vom 15. November 20173 über die Überwachung des Post- und Fernmeldeverkehrs (VÜPF): für jeden gelieferten
-Datensatz;
+- a.[^4] bei Entschädigungen für Auskünfte gemäss den Artikeln 27, 35, 37, 40, 42 und 43 der Verordnung vom 15. November 2017[^5] über die Überwachung des Post- und Fernmeldeverkehrs (VÜPF): für jeden gelieferten Datensatz;
+- b. bei Gebühren und Entschädigungen für Auskünfte gemäss den Artikeln 36, 38–39, 41 und 44–48 VÜPF: für jedes Auskunftsgesuch an eine Mitwirkungspflichtige;
+- c. bei Gebühren für Überwachungen: für jede Überwachungsanordnung, je Adressierungselement und Überwachungstyp;
+- d. bei Entschädigungen für Überwachungen: für jeden Überwachungsauftrag an eine Mitwirkungspflichtige, je Adressierungselement und Überwachungstyp.
 
-AS 2018 201
-1
-SR 780.1
-2
-SR 172.041.1
-3
-SR 780.11
+<sup>4bis</sup> Bei den Auskünften gemäss den Artikeln 27, 35, 37, 40, 42 und 43 VÜPF erhebt der Dienst Überwachung Post- und Fernmeldeverkehr (Dienst ÜPF) keine Gesamtgebühr im Sinne von Artikel 38 Absatz 3 BÜPF.[^6]
 
-1
+<sup>5</sup> Übersteigen die Pauschalgebühren und -entschädigungen für Antennensuchläufe, die im Rahmen desselben Strafverfahrens zeitnah angeordnet werden, insgesamt 100 000 Franken, so legt der Dienst ÜPF die Gebühren und Entschädigungen nach Zeitaufwand gemäss den Artikeln 13 und 17 fest.[^7]
 
-780.115.1
+###### Art. 4 Annullation
 
-Überwachung
+Bei einer Annullation eines Überwachungsauftrags, die der Dienst ÜPF gegenüber den Mitwirkungspflichtigen gemäss den anwendbaren Vorschriften des EJPD noch rechtzeitig weitergeben kann, werden keine Gebühren und Entschädigungen fällig.
 
-b.
+###### Art. 5 Rechnungsstellung
 
-bei Gebühren und Entschädigungen für Auskünfte gemäss den Artikeln 36,
-38–39, 41 und 44–48 VÜPF: für jedes Auskunftsgesuch an eine Mitwirkungspflichtige;
+<sup>1</sup> Der Dienst ÜPF stellt der anordnenden Behörde nach Übermittlung seines Auftrags an die Mitwirkungspflichtigen Rechnung über die Gebühren und die Entschädigungen.
 
-c.
+<sup>2</sup> Die Mitwirkungspflichtigen sind berechtigt, dem Dienst ÜPF Rechnung zu stellen, sobald sie ihm die Ausführung des Auftrags bestätigt oder die verlangte Auskunft erteilt haben.
 
-bei Gebühren für Überwachungen: für jede Überwachungsanordnung, je
-Adressierungselement und Überwachungstyp;
+<sup>3</sup> Sie erstellen pro Kalendermonat eine detaillierte Rechnung und reichen diese dem Dienst ÜPF bis zum fünfzehnten Arbeitstag des Folgemonats ein.
 
-d.
+<sup>4</sup> Sind an einer Überwachungsmassnahme mehrere Mitwirkungspflichtige beteiligt, so wird die Entschädigung an die vom Dienst ÜPF beauftragte Mitwirkungspflichtige entrichtet.
 
-bei Entschädigungen für Überwachungen: für jeden Überwachungsauftrag
-an eine Mitwirkungspflichtige, je Adressierungselement und Überwachungstyp.
+<sup>5</sup> Bei der Rechnungsstellung sind die Vorgaben des Dienstes ÜPF über die Form und den Inhalt der Rechnung sowie die Übertragungsmodalitäten zu beachten. Der Dienst ÜPF stellt den Mitwirkungspflichtigen entsprechende Vorlagen zur Verfügung.
 
-5 Übersteigen die Pauschalgebühren und -entschädigungen für Antennensuchläufe,
+###### Art. 6 Zusätzliche Gebühren und Entschädigungen für Dienstleistungen ausserhalb der Normalarbeitszeit
 
-die im Rahmen desselben Strafverfahrens zeitnah angeordnet werden, insgesamt
-100 000 Franken, so legt der Dienst Überwachung Post- und Fernmeldeverkehr
-(Dienst ÜPF) die Gebühren und Entschädigungen nach Zeitaufwand gemäss den
-Artikeln 13 und 17 fest.
-Art. 4
+<sup>1</sup> Für Dienstleistungen, die gemäss Artikel 11 VÜPF[^8] ausserhalb der Normalarbeitszeit erbracht werden, fallen zusätzliche Gebühren pro Arbeitseinsatz des Dienstes ÜPF sowie zusätzliche Entschädigungen pro Arbeitseinsatz einer involvierten Mitwirkungspflichtigen an.
 
-Annullation
+<sup>2</sup> Massgebend für die Erhebung der zusätzlichen Gebühren und Entschädigungen ist der Zeitpunkt des Auftragseingangs bei der Mitwirkungspflichtigen.
 
-Bei einer Annullation eines Überwachungsauftrags, die der Dienst ÜPF gegenüber
-den Mitwirkungspflichtigen gemäss den anwendbaren Vorschriften des EJPD noch
-rechtzeitig weitergeben kann, werden keine Gebühren und Entschädigungen fällig.
-Art. 5
+###### Art. 7[^9] Zusätzliche Gebühren und Entschädigungen für rückwirkende Überwachungsmassnahmen in dringenden Fällen
 
-Rechnungsstellung
+Für rückwirkende Überwachungen, die als dringend erklärt werden, fallen zusätzliche Gebühren pro Arbeitseinsatz des Dienstes ÜPF sowie zusätzliche Entschädigungen pro Arbeitseinsatz einer involvierten Mitwirkungspflichtigen an.
 
-1 Der Dienst ÜPF stellt der anordnenden Behörde nach Übermittlung seines Auf-
+###### Art. 8 Gebühren und Entschädigungen für Testschaltungen
 
-trags an die Mitwirkungspflichtigen Rechnung über die Gebühren und die Entschädigungen.
-2 Die Mitwirkungspflichtigen sind berechtigt, dem Dienst ÜPF Rechnung zu stellen,
-sobald sie ihm die Ausführung des Auftrags bestätigt oder die verlangte Auskunft
-erteilt haben.
-3 Sie erstellen pro Kalendermonat eine detaillierte Rechnung und reichen diese dem
+Für jede Anordnung und Verlängerung einer Testschaltung für jeweils 12 Monate gemäss Artikel 30 Absatz 4 VÜPF[^10] fallen Gebühren und im Falle einer Anordnung auch Entschädigungen an.
 
-Dienst ÜPF bis zum fünfzehnten Arbeitstag des Folgemonats ein.
-4 Sind an einer Überwachungsmassnahme mehrere Mitwirkungspflichtige beteiligt,
+# 2. Abschnitt: Gebühren
 
-so wird die Entschädigung an die vom Dienst ÜPF beauftragte Mitwirkungspflichtige entrichtet.
-5 Bei der Rechnungsstellung sind die Vorgaben des Dienstes ÜPF über die Form und
+###### Art. 9 Gebühr für zusätzlich gewünschte Datenträger
 
-den Inhalt der Rechnung sowie die Übertragungsmodalitäten zu beachten. Der
-Dienst ÜPF stellt den Mitwirkungspflichtigen entsprechende Vorlagen zur Verfügung.
-Art. 6
+Für die Lieferung von zusätzlich gewünschten Datenträgern erhebt der Dienst ÜPF eine Gebühr pro Überwachungsmassnahme.
 
-Zusätzliche Gebühren und Entschädigungen für Dienstleistungen
-ausserhalb der Normalarbeitszeit
+###### Art. 10 Gebühr für die Verlängerung einer Echtzeitüberwachung
 
-1 Für Dienstleistungen, die gemäss Artikel 11 VÜPF4 ausserhalb der Normalarbeitszeit erbracht werden, fallen zusätzliche Gebühren pro Arbeitseinsatz des Dienstes
+Für jede Verlängerung einer Echtzeitüberwachung gemäss dem 3. Kapitel, 8. und 9. Abschnitt VÜPF[^11], erhebt der Dienst ÜPF eine Gebühr.
 
-4
+###### Art. 11 Gebühr für den Zugriff auf Überwachungsdaten nach Aufhebung oder Ausführung
 
-2
+Stehen die Überwachungsdaten den Behörden nach Aufhebung der Echtzeitüberwachung oder Ausführung der rückwirkenden Überwachung länger als 12 Monate mit sämtlichen Bearbeitungsfunktionen zur Verfügung (Art. 13 der Verordnung vom 15. November 2017[^12] über das Verarbeitungssystem für die Überwachung des Post- und Fernmeldeverkehrs), so erhebt der Dienst ÜPF für jede weitere angefangene Periode von drei Monaten eine Gebühr.
 
-SR 780.11
+###### Art. 12 Gebühr für die Überprüfung der Auskunfts- und Überwachungsbereitschaft
 
-Gebühren und Entschädigungen für die Überwachung des Post- und
-Fernmeldeverkehrs. V
+<sup>1</sup> Für jede Überprüfung der Auskunfts- und Überwachungsbereitschaft erhebt der Dienst ÜPF von der überprüften Anbieterin eine Pauschalgebühr für den Überprüfungsaufwand gemäss Artikel 33 Absatz 4 BÜPF.
 
-780.115.1
+<sup>2</sup> Wird eine erneute Überprüfung infolge technischer Änderungen auf Seiten des Dienstes ÜPF nötig, die nicht durch Änderungen der Gesetzgebung bedingt sind, so entfällt die Gebühr.
 
-ÜPF sowie zusätzliche Entschädigungen pro Arbeitseinsatz einer involvierten Mitwirkungspflichtigen an.
-2 Massgebend für die Erhebung der zusätzlichen Gebühren und Entschädigungen ist
+<sup>3</sup> Liegt der Grund für den nicht erfolgreichen Abschluss der Überprüfung der Auskunfts- und Überwachungsbereitschaft beim Dienst ÜPF, so entfällt die Gebühr.
 
-der Zeitpunkt des Auftragseingangs bei der Mitwirkungspflichtigen.
-Art. 7
+<sup>4</sup> Geht die Überprüfung über den üblichen Aufwand hinaus, können zusätzliche Gebühren nach Zeitaufwand gemäss Artikel 13 erhoben werden.
 
-Zusätzliche Gebühren und Entschädigungen für rückwirkende
-Überwachungsmassnahmen in dringenden Fällen
+###### Art. 13 Gebühr für nicht aufgeführte Dienstleistungen
 
-Für rückwirkende Überwachungen, die gemäss Artikel 11 Absatz 1 Buchstabe c
-VÜPF5 als dringend erklärt werden, fallen zusätzliche Gebühren pro Arbeitseinsatz
-des Dienstes ÜPF sowie zusätzliche Entschädigungen pro Arbeitseinsatz einer
-involvierten Mitwirkungspflichtigen an.
-Art. 8
+<sup>1</sup> Der Dienst ÜPF legt die Höhe der Gebühren für Dienstleistungen, für die keine Pauschale gilt, im Einzelfall nach Zeitaufwand fest.
 
-Gebühren und Entschädigungen für Testschaltungen
+<sup>2</sup> Die Kosten für die Bereitstellung von einmalig benutztem Material werden als Auslage in Rechnung gestellt.
 
-Für jede Anordnung und Verlängerung einer Testschaltung für jeweils 12 Monate
-gemäss Artikel 30 Absatz 4 VÜPF6 fallen Gebühren und im Falle einer Anordnung
-auch Entschädigungen an.
+###### Art. 14 Gebühr für Benutzerkonten auf dem Verarbeitungssystem
 
-2. Abschnitt: Gebühren
-Art. 9
+Der Dienst ÜPF erhebt für jeweils 12 Monate Pauschalgebühren für jedes auf dem Verarbeitungssystem bestehende Benutzerkonto. Für die Nutzung der Funktionen für Auskünfte und aller anderen Funktionen gelten gesonderte Ansätze.
 
-Gebühr für zusätzlich gewünschte Datenträger
+# 3. Abschnitt: Entschädigungen
 
-Für die Lieferung von zusätzlich gewünschten Datenträgern erhebt der Dienst ÜPF
-eine Gebühr pro Überwachungsmassnahme.
-Art. 10
+###### Art. 15 Entschädigungsanspruch
 
-Gebühr für die Verlängerung einer Echtzeitüberwachung
+- [tab] Anspruch auf eine Entschädigung haben die Mitwirkungspflichtigen gemäss Artikel 2 Buchstaben a–e BÜPF, sofern sie ihre Auskunfts- und Überwachungspflichten gemäss BÜPF und VÜPF[^13] erfüllen.
 
-Für jede Verlängerung einer Echtzeitüberwachung gemäss dem 3. Kapitel, 8. und
-9. Abschnitt VÜPF7, erhebt der Dienst ÜPF eine Gebühr.
-Art. 11
-
-Gebühr für den Zugriff auf Überwachungsdaten nach Aufhebung
-oder Ausführung
-
-Stehen die Überwachungsdaten den Behörden nach Aufhebung der Echtzeitüberwachung oder Ausführung der rückwirkenden Überwachung länger als 12 Monate mit
-sämtlichen Bearbeitungsfunktionen zur Verfügung (Art. 13 der Verordnung vom
-15. November 20178 über das Verarbeitungssystem für die Überwachung des Postund Fernmeldeverkehrs), so erhebt der Dienst ÜPF für jede weitere angefangene
-Periode von drei Monaten eine Gebühr.
-
-5
-6
-7
-8
-
-SR 780.11
-SR 780.11
-SR 780.11
-SR 780.12
-
-3
-
-780.115.1
-Art. 12
-
-Überwachung
-
-Gebühr für die Überprüfung der Auskunfts- und
-Überwachungsbereitschaft
-
-1 Für jede Überprüfung der Auskunfts- und Überwachungsbereitschaft erhebt der
-
-Dienst ÜPF von der überprüften Anbieterin eine Pauschalgebühr für den Überprüfungsaufwand gemäss Artikel 33 Absatz 4 BÜPF.
-2 Wird eine erneute Überprüfung infolge technischer Änderungen auf Seiten des
-
-Dienstes ÜPF nötig, die nicht durch Änderungen der Gesetzgebung bedingt sind, so
-entfällt die Gebühr.
-3 Liegt der Grund für den nicht erfolgreichen Abschluss der Überprüfung der Aus-
-
-kunfts- und Überwachungsbereitschaft beim Dienst ÜPF, so entfällt die Gebühr.
-4 Geht die Überprüfung über den üblichen Aufwand hinaus, können zusätzliche
-
-Gebühren nach Zeitaufwand gemäss Artikel 13 erhoben werden.
-Art. 13
-
-Gebühr für nicht aufgeführte Dienstleistungen
-
-1 Der Dienst ÜPF legt die Höhe der Gebühren für Dienstleistungen, für die keine
-
-Pauschale gilt, im Einzelfall nach Zeitaufwand fest.
-2 Die Kosten für die Bereitstellung von einmalig benutztem Material werden als
-
-Auslage in Rechnung gestellt.
-Art. 14
-
-Gebühr für Benutzerkonten auf dem Verarbeitungssystem
-
-Der Dienst ÜPF erhebt für jeweils 12 Monate Pauschalgebühren für jedes auf dem
-Verarbeitungssystem bestehende Benutzerkonto. Für die Nutzung der Funktionen
-für Auskünfte und aller anderen Funktionen gelten gesonderte Ansätze.
-
-3. Abschnitt: Entschädigungen
-Art. 15
-
-Entschädigungsanspruch
-
-Anspruch auf eine Entschädigung haben die Mitwirkungspflichtigen gemäss Artikel 2 Buchstaben a–e BÜPF, sofern sie ihre Auskunfts- und Überwachungspflichten
-gemäss BÜPF und VÜPF9 erfüllen.
-Art. 16
-
-Entschädigungen
+###### Art. 16 Entschädigungen
 
 Den Mitwirkungspflichtigen werden keine Entschädigungen ausgerichtet:
 
-9
-10
+- a. für Testschaltungen gemäss Artikel 30 Absatz 3 VÜPF[^14], die der Dienst ÜPF benötigt;
+- b. für Auskünfte und Überwachungen, die vom Dienst ÜPF oder Dritten, die dieser beigezogen hat, durchgeführt werden.
 
-4
+###### Art. 17 Entschädigungen für nicht aufgeführte Dienstleistungen
 
-a.
+<sup>1</sup> Der Dienst ÜPF legt die Höhe der Entschädigungen für Dienstleistungen, für die keine Pauschale gilt, im Einzelfall nach Zeitaufwand fest.
 
-für Testschaltungen gemäss Artikel 30 Absatz 3 VÜPF10, die der Dienst
-ÜPF benötigt;
+<sup>2</sup> Die Mitwirkungspflichtigen reichen auf Verlangen des Dienstes ÜPF im Voraus einen groben Kostenvoranschlag und später eine detaillierte Abrechnung ihres Aufwands ein. Bei beidem ist der Zeitaufwand auf die Viertelstunde genau unter Angabe der konkreten Tätigkeiten auszuweisen.
 
-b.
+<sup>3</sup> Der Dienst ÜPF legt die Höhe der Entschädigung gestützt auf die Abrechnung der Mitwirkungspflichtigen fest, berücksichtigt aber nur den Aufwand, der der Komplexität und dem Umfang des betreffenden Auftrags angemessen ist, und davon nur 80 Prozent.
 
-für Auskünfte und Überwachungen, die vom Dienst ÜPF oder Dritten, die
-dieser beigezogen hat, durchgeführt werden.
+<sup>4</sup> Die Entschädigungen decken 80 Prozent des berücksichtigten Zeit- und Sachaufwands.
 
-SR 780.11
-SR 780.11
+# 4. Abschnitt: Kostenübernahme bei unzureichender Mitwirkung bei der Fernmeldeüberwachung
 
-Gebühren und Entschädigungen für die Überwachung des Post- und
-Fernmeldeverkehrs. V
+###### Art. 18 Fälle der Kostenübernahme
 
-Art. 17
+Die Pflicht zur Kostenübernahme bei unzureichender Mitwirkung (Art. 34 Abs. 1 BÜPF) obliegt den Fernmeldedienstanbieterinnen und den Anbieterinnen abgeleiteter Kommunikationsdienste mit weitergehenden Auskunfts- und Überwachungspflichten gemäss Artikel 22 und 52 VÜPF[^15], wenn sie ihre Pflichten nach Artikel 32 Absätze 1 oder 2 BÜPF nicht oder nicht ohne Unterstützung des Dienstes ÜPF erfüllen können.
 
-780.115.1
+###### Art. 19 Festlegung des Betrags
 
-Entschädigungen für nicht aufgeführte Dienstleistungen
+<sup>1</sup> Der Dienst ÜPF legt nach den Regeln über die Gebühren nach Zeitaufwand (Art. 13) die bei ihm entstandenen Kosten fest, die die Mitwirkungspflichtige aufgrund ihrer unzureichenden Mitwirkung übernehmen muss.
 
-1 Der Dienst ÜPF legt die Höhe der Entschädigungen für Dienstleistungen, für die
+<sup>2</sup> Hat die Mitwirkungspflichtige ihre Pflichten teilweise erfüllt, so hat sie Anspruch auf eine Entschädigung. Deren Höhe legt der Dienst ÜPF nach Zeitaufwand (Art. 17) fest. Dieser Betrag kann die für die betreffende Leistung vorgesehene Pauschalentschädigung nicht übersteigen. Kostenvoranschläge brauchen nicht eingereicht zu werden.
 
-keine Pauschale gilt, im Einzelfall nach Zeitaufwand fest.
-2 Die Mitwirkungspflichtigen reichen auf Verlangen des Dienstes ÜPF im Voraus
+<sup>3</sup> Der Dienst ÜPF verrechnet seine Forderung mit dem Entschädigungsanspruch der Mitwirkungspflichtigen.
 
-einen groben Kostenvoranschlag und später eine detaillierte Abrechnung ihres
-Aufwands ein. Bei beidem ist der Zeitaufwand auf die Viertelstunde genau unter
-Angabe der konkreten Tätigkeiten auszuweisen.
-3 Der Dienst ÜPF legt die Höhe der Entschädigung gestützt auf die Abrechnung der
+<sup>4</sup> Die Entschädigungsforderung des Dienstes ÜPF gegenüber der anordnenden Behörde bleibt unberührt.
 
-Mitwirkungspflichtigen fest, berücksichtigt aber nur den Aufwand, der der Komplexität und dem Umfang des betreffenden Auftrags angemessen ist, und davon nur
-80 Prozent.
-4 Die Entschädigungen decken 80 Prozent des berücksichtigten Zeit- und Sachauf-
+# 5. Abschnitt: Schlussbestimmungen
 
-wands.
+###### Art. 20 Aufhebung eines anderen Erlasses
 
-4. Abschnitt:
-Kostenübernahme bei unzureichender Mitwirkung
-bei der Fernmeldeüberwachung
-Art. 18
+Die Verordnung vom 7. April 2004[^16] über die Gebühren und Entschädigungen für die Post- und Fernmeldeüberwachung wird aufgehoben.
 
-Fälle der Kostenübernahme
+###### Art. 21 Übergangsbestimmungen
 
-Die Pflicht zur Kostenübernahme bei unzureichender Mitwirkung (Art. 34 Abs. 1
-BÜPF) obliegt den Fernmeldedienstanbieterinnen und den Anbieterinnen abgeleiteter Kommunikationsdienste mit weitergehenden Auskunfts- und Überwachungspflichten gemäss Artikel 22 und 52 VÜPF11, wenn sie ihre Pflichten nach Artikel 32
-Absätze 1 oder 2 BÜPF nicht oder nicht ohne Unterstützung des Dienstes ÜPF
-erfüllen können.
-Art. 19
+<sup>1</sup> Überwachungen und Auskunftsgesuche, welche vor dem Inkrafttreten dieser Verordnung in Auftrag gegeben worden sind, werden nach bisherigem Recht abgerechnet.
 
-Festlegung des Betrags
+<sup>2</sup> Werden laufende Überwachungen nach dem Inkrafttreten dieser Verordnung verlängert, so gilt für die damit verbundenen Gebühren das bisherige Recht.
 
-1 Der
+<sup>3</sup> Für Auskünfte, welche bis zur Einführung des neuen Verarbeitungssystems ausserhalb der Normalarbeitszeiten manuell bearbeitet werden müssen, fallen zusätzliche Gebühren und Entschädigungen für Dienstleistungen ausserhalb der Normalarbeitszeiten an.
 
-Dienst ÜPF legt nach den Regeln über die Gebühren nach Zeitaufwand
-(Art. 13) die bei ihm entstandenen Kosten fest, die die Mitwirkungspflichtige aufgrund ihrer unzureichenden Mitwirkung übernehmen muss.
-2 Hat die Mitwirkungspflichtige ihre Pflichten teilweise erfüllt, so hat sie Anspruch
+<sup>4</sup> Der Dienst ÜPF erhebt keine Gebühren für Datenträger, die er bis zur Einführung der Aufbewahrung der Daten mit verminderten Bearbeitungsfunktionen über einen längeren Zeitraum im Verarbeitungssystem erstellt (Art. 16 Abs. 2 der Verordnung vom 15. November 2017[^17] über das Verarbeitungssystem für die Überwachung des Post- und Fernmeldeverkehrs).
 
-auf eine Entschädigung. Deren Höhe legt der Dienst ÜPF nach Zeitaufwand
-(Art. 17) fest. Dieser Betrag kann die für die betreffende Leistung vorgesehene
-Pauschalentschädigung nicht übersteigen. Kostenvoranschläge brauchen nicht eingereicht zu werden.
-3 Der Dienst ÜPF verrechnet seine Forderung mit dem Entschädigungsanspruch der
-
-Mitwirkungspflichtigen.
-4 Die
-
-Entschädigungsforderung des Dienstes ÜPF gegenüber der anordnenden
-Behörde bleibt unberührt.
-
-11
-
-SR 780.11
-
-5
-
-780.115.1
-
-Überwachung
-
-5. Abschnitt: Schlussbestimmungen
-Art. 20
-
-Aufhebung eines anderen Erlasses
-
-Die Verordnung vom 7. April 200412 über die Gebühren und Entschädigungen für
-die Post- und Fernmeldeüberwachung wird aufgehoben.
-Art. 21
-
-Übergangsbestimmungen
-
-1 Überwachungen
-
-und Auskunftsgesuche, welche vor dem Inkrafttreten dieser
-Verordnung in Auftrag gegeben worden sind, werden nach bisherigem Recht abgerechnet.
-
-2 Werden
-
-laufende Überwachungen nach dem Inkrafttreten dieser Verordnung
-verlängert, so gilt für die damit verbundenen Gebühren das bisherige Recht.
-
-3 Für Auskünfte, welche bis zur Einführung des neuen Verarbeitungssystems aus-
-
-serhalb der Normalarbeitszeiten manuell bearbeitet werden müssen, fallen zusätzliche Gebühren und Entschädigungen für Dienstleistungen ausserhalb der Normalarbeitszeiten an.
-4 Der Dienst ÜPF erhebt keine Gebühren für Datenträger, die er bis zur Einführung
-
-der Aufbewahrung der Daten mit verminderten Bearbeitungsfunktionen über einen
-längeren Zeitraum im Verarbeitungssystem erstellt (Art. 16 Abs. 2 der Verordnung
-vom 15. November 201713 über das Verarbeitungssystem für die Überwachung des
-Post- und Fernmeldeverkehrs).
-Art. 22
-
-Inkrafttreten
+###### Art. 22 Inkrafttreten
 
 Diese Verordnung tritt am 1. März 2018 in Kraft.
 
-12
-13
-
-6
-
-[AS 2004 2021, 2011 5967, 2016 4337]
-SR 780.12
-
-Gebühren und Entschädigungen für die Überwachung des Post- und
-Fernmeldeverkehrs. V
-
-780.115.1
-
 Anhang
+
 (Art. 3 Abs. 1 und 17 Abs. 1)
 
-Gebühren und Entschädigungen inklusive Mehrwertsteuer
-Auftragsgruppe Postverkehr
-
-Auftragstyp
-
-Geschäftsfall
-
-VÜPF
-
-Gebühr Dienst
-ÜPF
-
-Entschädigung
-Mitwirkungspflichtige
-
-Echtzeitüberwachung Post
-
-PO_1_RT_INTERCEPTION
-
-Echtzeitüberwachungen von Postdiensten: Abfangen der Postsendungen
-
-Art. 16 Bst. a
-
-Fr. 60
-
-Fr. 160
-
-Echtzeitüberwachung Post
-
-PO_2_RT_DELIVERY
-
-Echtzeitüberwachung von Postdiensten: Lieferung
-von Randdaten
-
-Art. 16 Bst. b
-
-Fr. 60
-
-Fr. 160
-
-Rückwirkende Überwachung Post
-
-PO_3_HD
-
-Rückwirkende Überwachung von Postdiensten:
-Lieferung von Randdaten
-
-Art. 16 Bst. c
-
-Fr. 60
-
-Fr. 160
-
-Auftragsgruppe Fernmeldeverkehr
-
-Auftragstyp
-
-Geschäftsfall
-
-VÜPF
-
-Gebühr Dienst
-ÜPF
-
-Entschädigung
-Mitwirkungspflichtige
-
-Auskunft
-
-IR_4_NA
-
-Auskünfte über Teilnehmende von Netzzugangsdiensten
-
-Art. 35
-
-Fr. 6
-
-Fr. 3
-
-Auskunft
-
-IR_5_NA_FLEX
-
-Auskünfte über Teilnehmende von Netzzugangsdiensten mit flexibler Namenssuche
-
-Art. 27, 35
-
-Fr. 6
-
-Fr. 3
-
-Auskunft
-
-IR_6_NA
-
-Auskünfte über Netzzugangsdienste
-
-Art. 36
-
-Fr. 75
-
-Fr. 125
-
-Auskunft
-
-IR_7_IP
-
-Identifikation der Benutzerschaft bei eindeutig
-zugeteilten IP-Adressen
-
-Art. 37
-
-Fr. 6
-
-Fr. 3
-
-Auskunft
-
-IR_8_IP (NAT)
-
-Identifikation der Benutzerschaft bei nicht eindeutig zugeteilten IP-Adressen (NAT)
-
-Art. 38
-
-Fr. 75
-
-Fr. 125
-
-7
-
-780.115.1
-
-Überwachung
-
-Auftragsgruppe Fernmeldeverkehr
-
-Auftragstyp
-
-Geschäftsfall
-
-VÜPF
-
-Gebühr Dienst
-ÜPF
-
-Entschädigung
-Mitwirkungspflichtige
-
-Auskunft
-
-IR_9_NAT
-
-Auskünfte über NAT-Übersetzungsvorgänge
-
-Art. 39
-
-Fr. 75
-
-Fr. 125
-
-Auskunft
-
-IR_10_TEL
-
-Auskünfte über Teilnehmende von Telefonie- und
-Multimediadiensten
-
-Art. 40
-
-Fr. 6
-
-Fr. 3
-
-Auskunft
-
-IR_11_TEL_FLEX
-
-Auskünfte über Teilnehmende von Telefonie- und
-Multimediadiensten mit flexibler Namenssuche
-
-Art. 27, 40
-
-Fr. 6
-
-Fr. 3
-
-Auskunft
-
-IR_12_TEL
-
-Auskünfte über Telefonie- und Multimediadienste
-
-Art. 41
-
-Fr. 75
-
-Fr. 125
-
-Auskunft
-
-IR_13_EMAIL
-
-Auskünfte über Teilnehmende von E-Mail-Diensten Art. 42
-
-Fr. 6
-
-Fr. 3
-
-Auskunft
-
-IR_14_EMAIL_FLEX
-
-Auskünfte über Teilnehmende von E-Mail-Diensten Art. 27, 42
-mit flexibler Namenssuche
-
-Fr. 6
-
-Fr. 3
-
-Auskunft
-
-IR_15_COM
-
-Auskünfte über Teilnehmende von anderen Fernmelde- oder abgeleiteten Kommunikationsdiensten
-
-Art. 43
-
-Fr. 6
-
-Fr. 3
-
-Auskunft
-
-IR_16_COM_FLEX
-
-Auskünfte über Teilnehmende von anderen Fernmelde- oder abgeleiteten Kommunikationsdiensten
-mit flexibler Namenssuche
-
-Art. 27, 43
-
-Fr. 6
-
-Fr. 3
-
-Auskunft
-
-IR_17_PAY
-
-Auskünfte über die Zahlungsweise der TeilArt. 44
-nehmenden von Fernmelde- und abgeleiteten Kommunikationsdiensten
-
-Fr. 75
-
-Fr. 125
-
-Auskunft
-
-IR_18_ID
-
-Auskunftstyp Ausweiskopie
-
-Art. 45
-
-Fr. 75
-
-Fr. 125
-
-Auskunft
-
-IR_19_BILL
-
-Auskunftstyp Rechnungskopie
-
-Art. 46
-
-Fr. 75
-
-Fr. 125
-
-Auskunft
-
-IR_20_CONTRACT
-
-Auskunftstyp Vertragskopie
-
-Art. 47
-
-Fr. 75
-
-Fr. 125
-
-Auskunft
-
-IR_21_TECH
-
-Technische Daten
-
-Art. 48
-
-Fr. 75
-
-Fr. 125
-
-8
-
-Gebühren und Entschädigungen für die Überwachung des Post- und
-Fernmeldeverkehrs. V
-
-780.115.1
-
-Auftragsgruppe Fernmeldeverkehr
-
-Auftragstyp
-
-Geschäftsfall
-
-VÜPF
-
-Gebühr Dienst
-ÜPF
-
-Entschädigung
-Mitwirkungspflichtige
-
-Echtzeitüberwachung
-
-RT_22_NA_IRI
-
-Netzzugangsdienste – Echtzeitüberwachung
-«nur Randdaten»
-
-Art. 54
-
-Fr. 1360
-
-Fr. 640
-
-Echtzeitüberwachung
-
-RT_23_NA_CC_IRI
-
-Netzzugangsdienste – Echtzeitüberwachung «Inhalt und Randdaten»
-
-Art. 55
-
-Fr. 2160
-
-Fr. 1330
-
-Echtzeitüberwachung
-
-RT_24_TEL_IRI
-
-Telefonie- und Multimediadienste – Echtzeitüberwachung «nur Randdaten»
-
-Art. 56
-
-Fr. 1360
-
-Fr. 640
-
-Echtzeitüberwachung
-
-RT_25_TEL_CC_IRI
-
-Telefonie- und Multimediadienste – Echtzeitüberwachung «Inhalt und Randdaten»
-
-Art. 57
-
-Fr. 2160
-
-Fr. 1330
-
-Echtzeitüberwachung
-
-RT_26_EMAIL_IRI
-
-E-Mail-Dienste – Echtzeitüberwachung
-«nur Randdaten»
-
-Art. 58
-
-Fr. 1360
-
-Fr. 640
-
-Echtzeitüberwachung
-
-RT_27_EMAIL_CC_IRI
-
-E-Mail-Dienste – Echtzeitüberwachung «Inhalt und Randdaten»
-
-Art. 59
-
-Fr. 2160
-
-Fr. 1330
-
-Rückwirkende Überwachung
-
-HD_28_NA
-
-Netzzugangsdienste – rückwirkende Überwachung
-
-Art. 60
-
-Fr. 400
-
-Fr. 500
-
-Rückwirkende Überwachung
-
-HD_29_TEL
-
-Telefonie- und Multimediadienste – rückwirkende
-Überwachung
-
-Art. 61
-
-Fr. 400
-
-Fr. 500
-
-Rückwirkende Überwachung
-
-HD_30_EMAIL
-
-E-Mail-Dienste – rückwirkende Überwachung
-
-Art. 62
-
-Fr. 400
-
-Fr. 500
-
-Rückwirkende Überwachung
-
-HD_31_PAGING
-
-Bestimmung der letzten Aktivität des mobilen Endge-Art. 63
-rätes
-
-Fr. 100
-
-Fr. 350
-
-Rückwirkende Überwachung
-
-AS_32_PREP_COV
-
-Netzabdeckungsanalyse in Vorbereitung eines
-Antennensuchlaufs
-
-Art. 64
-
-Fr. 400
-
-Fr. 2000
-
-Rückwirkende Überwachung
-
-AS_33_PREP_REF
-
-Referenzkommunikationen oder Referenznetzzugänge in Vorbereitung eines Antennensuchlaufs
-
-Art. 65
-
-Fr. 400
-
-Fr. 2000
-
-9
-
-780.115.1
-
-Überwachung
-
-Auftragsgruppe Fernmeldeverkehr
-
-Auftragstyp
-
-Geschäftsfall
-
-VÜPF
-
-Gebühr Dienst
-ÜPF
-
-Entschädigung
-Mitwirkungspflichtige
-
-Rückwirkende Überwachung
-
-AS_34
-
-Antennensuchlauf; Erste Zelle
-Gebühr/Entschädigung pro 2 angefangene Stunden
-
-Art. 66
-
-Fr. 400
-
-Fr. 500
-
-Rückwirkende Überwachung
-
-AS_34_MORE
-
-Antennensuchlauf; Weitere Zellen
-Gebühr/Entschädigung pro angefangene 2 Stunden
-
-Art. 66
-
-Fr. 100
-
-Fr. 100
-
-Notsuche
-
-EP_35_PAGING
-
-Bestimmung der letzten Aktivität des mobilen Endge-Art. 67 Bst. a
-rätes
-
-Fr. 50
-
-Fr. 250
-
-Notsuche
-
-EP_36_RT_CC_IRI
-
-Echtzeitüberwachung «Inhalt und Randdaten»
-
-Art. 67 Bst. b
-
-Fr. 50
-
-Fr. 750
-
-Notsuche
-
-EP_37_RT_IRI
-
-Echtzeitüberwachung «nur Randdaten»
-
-Art. 67 Bst. c
-
-Fr. 50
-
-Fr. 750
-
-Notsuche
-
-EP_38_HD
-
-Rückwirkende Überwachung
-
-Art. 67 Bst. d
-
-Fr. 50
-
-Fr. 700
-
-Fahndung
-
-Die Gebühren und Entschädigungen für Fahndungen werden gemäss der Regelung für den gewählten Überwachungstyp festgelegt.
-
-Auftragsgruppe
-
-Auftragstyp
-
-Geschäftsfall
-
-GebV-ÜPF
-
-Gebühr Dienst
-ÜPF
-
-Entschädigung
-Mitwirkungspflichtige
-
-Weitere Gebühren und Entschä- AC_39
-digungen
-
-Zusätzliche Gebühren und Entschädigungen für
-Dienstleistungen ausserhalb der Normalarbeitszeit
-
-Art. 6
-
-Fr. 133
-
-Fr. 133
-
-Weitere Gebühren und Entschä- AC_40
-digungen
-
-Zusätzliche Gebühren und Entschädigungen
-für rückwirkende Überwachungsmassnahmen
-in dringenden Fällen
-
-Art. 7
-
-Fr. 133
-
-Fr. 133
-
-Weitere Gebühren und Entschä- AC_41
-digungen
-
-Gebühren und Entschädigungen für Testschaltungen (pro 12 Monate)
-
-Art. 8
-
-Fr. 100
-
-Entschädigung analog
-Überwachungstyp
-
-10
-
-Gebühren und Entschädigungen für die Überwachung des Post- und
-Fernmeldeverkehrs. V
-
-Auftragsgruppe
-
-Auftragstyp
-
-Geschäftsfall
-
-780.115.1
-
-GebV-ÜPF
-
-Gebühr Dienst
-ÜPF
-
-Entschädigung
-Mitwirkungspflichtige
-
-–
-
-Weitere Gebühren und Entschä- AC_42
-digungen
-
-Pauschalgebühr für zusätzlich gewünschte Datenträ- Art. 9
-ger
-
-Fr. 500
-
-Weitere Gebühren und Entschä- AC_43
-digungen
-
-Pauschalgebühr für jede Verlängerung einer Echtzeitüberwachung (um höchstens 3 Monate)
-
-Art. 10
-
-15 % der
-–
-Gebühr der
-erstmaligen
-Einrichtung
-der Massnahme
-
-Weitere Gebühren und Entschä- AC_44
-digungen
-
-Pauschalgebühr für den Zugriff auf Überwachungs- Art. 11
-daten nach Aufhebung oder Ausführung
-
-10 % der
-–
-Gebühr der
-erstmaligen
-Einrichtung
-der Massnahme
-
-Weitere Gebühren und Entschä- AC_45
-digungen
-
-Pauschalgebühr für die Überprüfung der Auskunfts- Art. 12 Abs. 1
-und Überwachungsbereitschaft
-
-Fr. 500
-
-Weitere Gebühren und Entschä- AC_46
-digungen
-
-Gebühr für nicht aufgeführte Dienstleistungen
-
-Fr. 180/Std. –
-
-Weitere Gebühren und Entschä- AC_47
-digungen
-
-Pauschalgebühr für Benutzerkonten auf dem Verar- Art. 14
-beitungssystem für Auskünfte
-
-Fr. 50
-
-–
-
-Weitere Gebühren und Entschä- AC_48
-digungen
-
-Pauschalgebühr für Benutzerkonten auf dem Verar- Art. 14
-beitungssystem für alle weiteren Funktionen
-
-Fr. 150
-
-–
-
-Weitere Gebühren und Entschä- AC_49
-digungen
-
-Entschädigungen für nicht aufgeführte Dienstleistun- Art. 17 Abs. 1
-gen
-
-–
-
-Fr. 160/Std.
-
-11
-
-Art. 13 Abs. 1
-
-–
-
-780.115.1
-
-12
-
-Überwachung
+# Gebühren und Entschädigungen inklusive Mehrwertsteuer
+
+| Auftragsgruppe Postverkehr | Auftragstyp | Geschäftsfall | VÜPF | Gebühr Dienst ÜPF | Entschädigung Mitwirkungspflichtige |
+|---|---|---|---|---|---|
+| Echtzeitüberwachung Post | PO_1_RT_INTERCEPTION | Echtzeitüberwachungen von Postdiensten: Abfangen der Postsendungen | Art. 16 Bst. a | Fr. 60 | Fr. 160 |
+| Echtzeitüberwachung Post | PO_2_RT_DELIVERY | Echtzeitüberwachung von Postdiensten: Lieferung von Randdaten | Art. 16 Bst. b | Fr. 60 | Fr. 160 |
+| Rückwirkende Überwachung Post | PO_3_HD | Rückwirkende Überwachung von Postdiensten: Lieferung von Randdaten | Art. 16 Bst. c | Fr. 60 | Fr. 160 |
+
+| Auftragsgruppe Fernmeldeverkehr | Auftragstyp | Geschäftsfall | VÜPF | Gebühr Dienst ÜPF | Entschädigung Mitwirkungs-pflichtige |
+|---|---|---|---|---|---|
+| Auskunft | IR_4_NA | Auskünfte über Teilnehmende von Netzzugangsdiensten | Art. 35 | – | Fr. 3 |
+| Auskunft | IR_5_NA_FLEX | Auskünfte über Teilnehmende von Netzzugangsdiensten mit flexibler Namenssuche | Art. 27, 35 | – | Fr. 3 |
+| Auskunft | IR_6_NA | Auskünfte über Netzzugangsdienste | Art. 36 | Fr. 75 | Fr. 125 |
+| Auskunft | IR_7_IP | Identifikation der Benutzerschaft bei eindeutig zugeteilten IP-Adressen | Art. 37 | – | Fr. 3 |
+| Auskunft | IR_8_IP (NAT) | Identifikation der Benutzerschaft bei nicht eindeutig zugeteilten IP-Adressen (NAT) | Art. 38 | Fr. 75 | Fr. 125 |
+| Auskunft | IR_9_NAT | Auskünfte über NAT-Übersetzungsvorgänge | Art. 39 | Fr. 75 | Fr. 125 |
+| Auskunft | IR_10_TEL | Auskünfte über Teilnehmende von Telefonie- und Multimediadiensten | Art. 40 | – | Fr. 3 |
+| Auskunft | IR_11_TEL_FLEX | Auskünfte über Teilnehmende von Telefonie- und Multimediadiensten mit flexibler Namenssuche | Art. 27, 40 | – | Fr. 3 |
+| Auskunft | IR_12_TEL | Auskünfte über Telefonie- und Multimediadienste | Art. 41 | Fr. 75 | Fr. 125 |
+| Auskunft | IR_13_EMAIL | Auskünfte über Teilnehmende von E-Mail-Diensten | Art. 42 | – | Fr. 3 |
+| Auskunft | IR_14_EMAIL_FLEX | Auskünfte über Teilnehmende von E-Mail-Diensten mit flexibler Namenssuche | Art. 27, 42 | – | Fr. 3 |
+| Auskunft | IR_15_COM | Auskünfte über Teilnehmende von anderen Fernmelde- oder abgeleiteten Kommunikationsdiensten | Art. 43 | – | Fr. 3 |
+| Auskunft | IR_16_COM_FLEX | Auskünfte über Teilnehmende von anderen Fernmelde- oder abgeleiteten Kommunikationsdiensten mit flexibler Namenssuche | Art. 27, 43 | – | Fr. 3 |
+| Auskunft | IR_17_PAY | Auskünfte über die Zahlungsweise der Teilnehmenden von Fernmelde- und abgeleiteten Kommunikationsdiensten | Art. 44 | Fr. 75 | Fr. 125 |
+| Auskunft | IR_18_ID | Auskunftstyp Ausweiskopie | Art. 45 | Fr. 75 | Fr. 125 |
+| Auskunft | IR_19_BILL | Auskunftstyp Rechnungskopie | Art. 46 | Fr. 75 | Fr. 125 |
+| Auskunft | IR_20_CONTRACT | Auskunftstyp Vertragskopie | Art. 47 | Fr. 75 | Fr. 125 |
+| Auskunft | IR_21_TECH | Technische Daten | Art. 48 | Fr. 75 | Fr. 125 |
+| Echtzeitüberwachung | RT_22_NA_IRI | Netzzugangsdienste – Echtzeitüberwachung «nur Randdaten» | Art. 54 | Fr. 1800 | Fr. 640 |
+| Echtzeitüberwachung | RT_23_NA_CC_IRI | Netzzugangsdienste – Echtzeitüberwachung «Inhalt und Randdaten» | Art. 55 | Fr. 2650 | Fr. 1330 |
+| Echtzeitüberwachung | RT_24_TEL_IRI | Telefonie- und Multimediadienste – Echtzeitüberwachung «nur Randdaten» | Art. 56 | Fr. 1800 | Fr. 640 |
+| Echtzeitüberwachung | RT_25_TEL_CC_IRI | Telefonie- und Multimediadienste – Echtzeitüberwachung «Inhalt und Randdaten» | Art. 57 | Fr. 2650 | Fr. 1330 |
+| Echtzeitüberwachung | RT_26_EMAIL_IRI | E-Mail-Dienste – Echtzeitüberwachung «nur Randdaten» | Art. 58 | Fr. 1800 | Fr. 640 |
+| Echtzeitüberwachung | RT_27_EMAIL_CC_IRI | E-Mail-Dienste – Echtzeitüberwachung «Inhalt und Randdaten» | Art. 59 | Fr. 2650 | Fr. 1330 |
+| Rückwirkende Überwachung | HD_28_NA | Netzzugangsdienste – rückwirkende Überwachung | Art. 60 | Fr. 700 | Fr. 500 |
+| Rückwirkende Überwachung | HD_29_TEL | Telefonie- und Multimediadienste – rückwirkende Überwachung | Art. 61 | Fr. 700 | Fr. 500 |
+| Rückwirkende Überwachung | HD_30_EMAIL | E-Mail-Dienste – rückwirkende Überwachung | Art. 62 | Fr. 700 | Fr. 500 |
+| Rückwirkende Überwachung | HD_31_PAGING | Bestimmung der letzten Aktivität des mobilen Endgerätes | Art. 63 | Fr. 100 | Fr. 350 |
+| Rückwirkende Überwachung | AS_32_PREP_COV | Netzabdeckungsanalyse in Vorbereitung eines Antennensuchlaufs | Art. 64 | Fr. 400 | Fr. 2000 |
+| Rückwirkende Überwachung | AS_33_PREP_REF | Referenzkommunikationen oder Referenznetzzugänge in Vorbereitung eines Antennensuchlaufs | Art. 65 | Fr. 400 | Fr. 2000 |
+| Rückwirkende Überwachung | AS_34 | Antennensuchlauf; Erste Zelle Gebühr/Entschädigung pro 2 angefangene Stunden | Art. 66 | Fr. 700 | Fr. 500 |
+| Rückwirkende Überwachung | AS_34_MORE | Antennensuchlauf; Weitere Zellen Gebühr/Entschädigung pro angefangene 2 Stunden | Art. 66 | Fr. 100 | Fr. 100 |
+| Notsuche | EP_35_PAGING | Bestimmung der letzten Aktivität des mobilen Endgerätes | Art. 67 Bst. a | Fr. 50 | Fr. 250 |
+| Notsuche | EP_36_RT_CC_IRI | Echtzeitüberwachung «Inhalt und Randdaten» | Art. 67 Bst. b | Fr. 50 | Fr. 750 |
+| Notsuche | EP_37_RT_IRI | Echtzeitüberwachung «nur Randdaten» | Art. 67 Bst. c | Fr. 50 | Fr. 750 |
+| Notsuche | EP_38_HD | Rückwirkende Überwachung | Art. 67 Bst. d | Fr. 50 | Fr. 700 |
+| Fahndung | Die Gebühren und Entschädigungen für Fahndungen werden gemäss der Regelung für den gewählten Überwachungstyp festgelegt. |  |  |  |  |
+
+| Auftragsgruppe | Auftragstyp | Geschäftsfall | GebV-ÜPF | Gebühr Dienst ÜPF | Entschädigung Mitwirkungspflichtige |
+|---|---|---|---|---|---|
+| Weitere Gebühren und <br>Entschädigungen | AC_39 | Zusätzliche Gebühren und Entschädigungen für Dienstleistungen ausserhalb der Normalarbeitszeit | Art. 6 | Fr. 133 | Fr. 133 |
+| Weitere Gebühren und <br>Entschädigungen | AC_40 | Zusätzliche Gebühren und Entschädigungen für rückwirkende Überwachungsmassnahmen in dringenden Fällen | Art. 7 | Fr. 133 | Fr. 133 |
+| Weitere Gebühren und <br>Entschädigungen | AC_41 | Gebühren und Entschädigungen für Testschaltungen (pro 12 Monate) | Art. 8 | Fr. 100 | Entschädigung analog Überwachungstyp |
+| Weitere Gebühren und <br>Entschädigungen | AC_42 | Pauschalgebühr für zusätzlich gewünschte Datenträger | Art. 9 | Fr. 500 | – |
+| Weitere Gebühren und <br>Entschädigungen | AC_43 | Pauschalgebühr für jede Verlängerung einer Echtzeitüberwachung (um höchstens 3 Monate) | Art. 10 | 15 % der Gebühr der erstmaligen Einrichtung der Massnahme | – |
+| Weitere Gebühren und <br>Entschädigungen | AC_44 | Pauschalgebühr für den Zugriff auf Überwachungsdaten nach Aufhebung oder Ausführung | Art. 11 | 10 % der Gebühr der erstmaligen Einrichtung der Massnahme | **–** |
+| Weitere Gebühren und <br>Entschädigungen | AC_45 | Pauschalgebühr für die Überprüfung der Auskunfts- und Überwachungsbereitschaft | Art. 12 Abs. 1 | Fr. 500 | – |
+| Weitere Gebühren und <br>Entschädigungen | AC_46 | Gebühr für nicht aufgeführte Dienstleistungen | Art. 13 Abs. 1 | Fr. 180/Std. | – |
+| Weitere Gebühren und <br>Entschädigungen | AC_47 | Pauschalgebühr für Benutzerkonten auf dem Verarbeitungssystem für Auskünfte | Art. 14 | Fr. 50 | – |
+| Weitere Gebühren und <br>Entschädigungen | AC_48 | Pauschalgebühr für Benutzerkonten auf dem Verarbeitungssystem für alle weiteren Funktionen | Art. 14 | Fr. 150 | – |
+| Weitere Gebühren und <br>Entschädigungen | AC_49 | Entschädigungen für nicht aufgeführte Dienstleistungen | Art. 17 Abs. 1 | – | Fr. 160/Std. |
+
+[^1]: SR 780.1
+[^2]: Fassung gemäss Ziff. I der V vom 20. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2061).
+[^3]: SR 172.041.1
+[^4]: Fassung gemäss Ziff. I der V vom 20. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2061).
+[^5]: SR 780.11
+[^6]: Eingefügt durch Ziff. I der V vom 20. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2061).
+[^7]: Fassung gemäss Ziff. I der V vom 20. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2061).
+[^8]: SR 780.11
+[^9]: Fassung gemäss Ziff. I der V vom 20. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2061).
+[^10]: SR 780.11
+[^11]: SR 780.11
+[^12]: SR 780.12
+[^13]: SR 780.11
+[^14]: SR 780.11
+[^15]: SR 780.11
+[^16]: [AS 2004 2021, 2011 5967, 2016 4337]
+[^17]: SR 780.12
