@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/740"
 title: "Fahrplanverordnung vom 4. November 2009 (FPV)"
 short: "FPV"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/740/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-740-20100101-de-pdf-a.pdf"
+version: "2020-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/740/20200701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-740-20200701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Fahrplanverordnung
 745.13
 
 (FPV)
-vom 4. November 2009 (Stand am 1. Januar 2010)
+vom 4. November 2009 (Stand am 1. Juli 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 13 Absatz 3 des Personenbeförderungsgesetzes
@@ -52,6 +52,7 @@ Inhalt und Geltungsdauer des Fahrplans
 des öffentlichen Verkehrs für eine bestimmte Zeitdauer (Fahrplanperiode) fest.
 Diese dauert in der Regel zwei Jahre.
 2 Das BAV bestimmt Beginn und Dauer der Fahrplanperiode; dabei berücksichtigt
+
 es die Regelungen der Nachbarstaaten.
 
 2. Abschnitt: Erstellung des Fahrplans
@@ -60,6 +61,10 @@ Art. 3
 Ablauf des Fahrplanverfahrens
 
 1 Das Verfahren zur Festlegung des Fahrplans besteht aus den folgenden Phasen:
+
+a.
+
+Erstellung des Fernverkehrskonzepts;
 
 AS 2009 6055
 1
@@ -71,18 +76,13 @@ SR 745.1
 
 Personenbeförderung
 
-a.
-
-Erstellung des Fernverkehrskonzepts;
-
 b.
 
 Erstellung der Fahrpläne pro Linie;
 
 c.
 
-provisorische Trassenzuteilung nach der Eisenbahn-Netzzugangsverordnung
-vom 25. November 19982 (NZV);
+provisorische Trassenzuteilung2 nach der Eisenbahn-Netzzugangsverordnung vom 25. November 19983 (NZV);
 
 d.
 
@@ -105,15 +105,10 @@ Fernverkehrskonzept
 1 Die betroffenen Unternehmen erstellen als Grundlage für die Planung des abgel-
 
 tungsberechtigten Verkehrs und für den Fahrplan-Entwurf ein gegenseitig abgestimmtes Konzept für den Fernverkehr. Sie legen es dem BAV, der Oberzolldirektion und den Kantonen vor.
-2 Das
-
-Fernverkehrskonzept umfasst den schweizerischen Fernverkehr sowie den
+2 Das Fernverkehrskonzept umfasst den schweizerischen Fernverkehr sowie den
 internationalen Verkehr.
-
 3 Die Oberzolldirektion äussert sich zum grenzüberschreitenden Verkehr.
-4 Das BAV und die Kantone können den Unternehmen begründete Änderungsbegeh-
-
-ren zum Fernverkehrskonzept unterbreiten.
+4 Das BAV und die Kantone können den Unternehmen begründete Änderungsbegehren zum Fernverkehrskonzept unterbreiten.
 5 Die Unternehmen nehmen zu den Änderungsbegehren Stellung. Können sie die
 
 Begehren nicht berücksichtigen, so müssen sie dies begründen.
@@ -122,12 +117,12 @@ Art. 5
 Fahrplan-Entwurf
 
 Nach dem Entscheid der Besteller, welche Angebote in den Fahrplan aufgenommen
-werden, und der provisorischen Trassenzuteilung durch die Infrastrukturbetreiberinnen nach der NZV3 erstellen die Unternehmen für die Linien des Fern- und Regionalverkehrs einen Fahrplan-Entwurf.
+werden, und der provisorischen Trassenzuteilung durch die Infrastrukturbetreiberinnen nach der NZV4 erstellen die Unternehmen für die Linien des Fern- und Regionalverkehrs einen Fahrplan-Entwurf.
 Art. 6
 
 Definitiver Fahrplan
 
-Nach der definitiven Trassenzuteilung nach der NZV4 legen die Unternehmen den
+Nach der definitiven Trassenzuteilung nach der NZV5 legen die Unternehmen den
 definitiven Fahrplan fest. Dieser ist unter Vorbehalt von Artikel 11 verbindlich.
 Art. 7
 
@@ -138,9 +133,12 @@ geeigneter Weise an. Zu diesem Zweck sorgt das BAV für den Betrieb einer öffen
 2
 3
 4
+5
 
 2
 
+Die Anpassung eines Ausdrucks, in Kraft seit 1. Juli 2020, betrifft nur den italienischen
+Text (AS 2020 1915).
 SR 742.122
 SR 742.122
 SR 742.122
@@ -157,7 +155,6 @@ Koordination
 
 Unternehmen koordinieren ihre Fahrpläne fortlaufend untereinander und
 achten dabei auf die Gewährung der Anschlüsse.
-
 2 Vor der Erstellung des Fahrplan-Entwurfs bereinigen sie ihre Fahrpläne aufgrund
 
 der Vorgaben der Besteller sowie der Eingaben des BAV, der Kantone und der
@@ -174,9 +171,8 @@ Grundsätze
 die offizielle Publikation der Fahrpläne verzichtet werden. Zu veröffentlichen sind
 aber mindestens die Bezeichnungen der Linien und deren Betriebszeiten. Ausserdem
 sind die Fahrpläne für elektronische Auskunftssysteme einer vom BAV bezeichneten Stelle zu übermitteln.
-3 An jeder Haltestelle sind die Abfahrtszeiten sämtlicher Kurse aller Linien anzu-
+3 An jeder Haltestelle sind die Abfahrtszeiten sämtlicher Kurse aller Linien anzugeben, welche die Haltestelle bedienen.
 
-geben, welche die Haltestelle bedienen.
 Art. 10
 
 Veröffentlichung der Fahrpläne
@@ -188,7 +184,6 @@ einem geeigneten Unternehmen übertragen.
 
 müssen ihre Fahrplandaten jedermann zur Verfügung stellen.
 3 Soweit Fahrplandaten zu kommerziellen Zwecken genutzt werden, sind mindestens
-
 die Selbstkosten für die Bearbeitung und Weitergabe dieser Daten zu vergüten.
 
 4. Abschnitt: Fahrplanänderungen, Betriebsunterbrechungen
@@ -211,7 +206,7 @@ Kenntnis bringen. Die Änderung ist zu begründen.
 
 Personenbeförderung
 
-3 Änderungen, die nach der Verordnung vom 11. November 20095 über die Abgel-
+3 Änderungen, die nach der Verordnung vom 11. November 20096 über die Abgel-
 
 tung des regionalen Personenverkehrs bestellte Leistungen betreffen oder beeinträchtigen, können nur im Einverständnis mit den Bestellern vorgenommen werden.
 4 Die Unternehmen müssen Änderungen mindestens zwei Wochen vor der Umset-
@@ -233,15 +228,13 @@ die Ursachen und die voraussichtliche Dauer sowie die zur Herstellung provisoris
 2 Vorhersehbare Betriebsunterbrechungen sind offiziell zu publizieren, ausser wenn
 
 die Bedienung sämtlicher Haltestellen und die Gewährung aller Anschlüsse gewährleistet bleiben.
-3 Muss
+3 Muss der Betrieb wegen unvorhergesehener Ereignisse, insbesondere wegen Na-
 
-der Betrieb wegen unvorhergesehener Ereignisse, insbesondere wegen
-Naturereignissen oder Unfällen, unterbrochen werden, so ist dies unverzüglich den
+turereignissen oder Unfällen, unterbrochen werden, so ist dies unverzüglich den
 Unternehmen, die Anschlüsse anbieten, zu melden. Gleichzeitig ist die Öffentlichkeit zu orientieren und sind die getroffenen Ersatzmassnahmen anzugeben.
-
 4 Die Wiederaufnahme des Betriebes ist dem BAV, den betroffenen Kantonen sowie
-
 den Unternehmen, die Anschlüsse anbieten, mitzuteilen. Gleichzeitig ist die Öffentlichkeit zu orientieren.
+
 Art. 13
 
 Andere Abweichungen vom Fahrplan
@@ -258,10 +251,10 @@ Art. 15
 
 Aufhebung bisherigen Rechts
 
-Die Fahrplanverordnung vom 25. November 19986 wird aufgehoben.
+Die Fahrplanverordnung vom 25. November 19987 wird aufgehoben.
 
-5
 6
+7
 
 4
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/740"
 title: "Ordinanza del 4 novembre 2009 sugli orari (OOra)"
 short: "OOra"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/740/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-740-20100101-it-pdf-a.pdf"
+version: "2020-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/740/20200701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-740-20200701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ format: "pdf"
 Ordinanza
 sugli orari
 (OOra)
-del 4 novembre 2009 (Stato 1° gennaio 2010)
+del 4 novembre 2009 (Stato 1° luglio 2020)
 
 Il Consiglio federale svizzero,
 visto l’articolo 13 capoverso 3 della legge del 20 marzo 20091 sul trasporto
@@ -42,9 +42,9 @@ b.
 imprese di trasporto che si sottopongono volontariamente alla presente ordinanza.
 
 2 L’Ufficio federale dei trasporti (UFT) può accordare alle imprese di trasporto
-
 deroghe all’obbligo di allestire e pubblicare l’orario per le offerte che non sono
 liberamente accessibili.
+
 Art. 2
 
 Contenuto e durata di validità dell’orario
@@ -85,8 +85,8 @@ allestimento degli orari per ogni singola linea;
 
 c.
 
-attribuzione provvisoria dei tracciati secondo l’ordinanza del 25 novembre
-19982 concernente l’accesso alla rete ferroviaria (OARF);
+attribuzione provvisoria delle tracce2 secondo l’ordinanza del 25 novembre
+19983 concernente l’accesso alla rete ferroviaria (OARF);
 
 d.
 
@@ -94,7 +94,7 @@ allestimento del progetto d’orario;
 
 e.
 
-attribuzione definitiva dei tracciati secondo l’OARF;
+attribuzione definitiva delle tracce secondo l’OARF;
 
 f.
 
@@ -126,31 +126,34 @@ Art. 5
 Progetto d’orario
 
 Dopo che i committenti hanno deciso quali offerte includere nell’orario e i gestori
-delle infrastrutture hanno attribuito provvisoriamente i tracciati secondo l’OARF3, le
+delle infrastrutture hanno attribuito provvisoriamente le tracce secondo l’OARF4, le
 imprese allestiscono un progetto d’orario per le linee del traffico regionale e a lunga
 distanza.
-Art. 6
-
-Orario definitivo
-
-Dopo l’attribuzione definitiva dei tracciati secondo l’OARF4, le imprese stabiliscono
-l’orario definitivo. Esso è vincolante, fatto salvo l’articolo 11.
 
 2
+
 3
 4
 
 2
 
+Nuova espr. giusta il n. I 9 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura
+ferr, in vigore dal 1° lug. 2020 (RU 2020 1915). Di detta mod. é tenuto conto in tutto il
+presente testo.
 RS 742.122
 RS 742.122
-RS 742.122
-
-Ordinanza sugli orari
-
-Art. 7
 
 745.13
+
+Orari. O
+
+Art. 6
+
+Orario definitivo
+
+Dopo l’attribuzione definitiva delle tracce secondo l’OARF5, le imprese stabiliscono
+l’orario definitivo. Esso è vincolante, fatto salvo l’articolo 11.
+Art. 7
 
 Consultazione delle cerchie interessate
 
@@ -198,6 +201,16 @@ sizione di tutti i dati relativi ai loro orari.
 occorre rimborsare almeno i prezzi di costo del trattamento e della trasmissione di
 tali dati.
 
+5
+
+RS 742.122
+
+3
+
+745.13
+
+Trasporto di viaggiatori
+
 Sezione 4: Modifiche dell’orario, interruzioni dell’esercizio
 Art. 11
 
@@ -206,22 +219,14 @@ Modica dell’orario durante il periodo di validità
 1 L’orario può essere modificato se intervengono fatti che non erano prevedibili al
 
 momento dell’allestimento.
-
-3
-
-745.13
-
-Trasporto di viaggiatori
-
 2 Se intende modificare il suo orario, l’impresa presenta il progetto di modifica
-
 all’UFT almeno otto settimane prima dell’entrata in vigore prevista e informa i
 Cantoni interessati. Se la modifica interessa il traffico internazionale, l’impresa ne
 informa anche la Direzione generale delle dogane. L’impresa motiva la modifica.
 3 Le
 
 modifiche che concernono o pregiudicano le prestazioni ordinate secondo
-l’ordinanza dell’11 novembre 20095 sulle indennità per il traffico regionale viaggiatori possono essere effettuate solo d’intesa con i committenti.
+l’ordinanza dell’11 novembre 20096 sulle indennità per il traffico regionale viaggiatori possono essere effettuate solo d’intesa con i committenti.
 4 Le imprese pubblicano le modifiche almeno due settimane prima dell’entrata in
 
 vigore e secondo modalità che permettono al maggior numero possibile di utenti di
@@ -239,8 +244,8 @@ le fermate continuano a essere servite e tutte le coincidenze restano garantite.
 
 o incidenti, sono immediatamente annunciate alle imprese che assicurano le coincidenze. Nel contempo ne è informato anche il pubblico e sono indicati i provvedimenti presi per offrire un servizio sostitutivo.
 4 La ripresa dell’esercizio è annunciata all’UFT, ai Cantoni interessati e alle imprese
-
 che assicurano le coincidenze. Nel contempo ne è informato anche il pubblico.
+
 Art. 13
 
 Altre deroghe all’orario
@@ -253,30 +258,31 @@ Vigilanza
 
 L’UFT vigila sull’allestimento, la pubblicazione e il rispetto dell’orario.
 
-Sezione 5: Disposizioni finali
-Art. 15
-
-Diritto previgente: abrogazione
-
-L’ordinanza del 25 novembre 19986 sugli orari è abrogata.
-
-5
 6
 
 4
 
 RS 745.16
-[RU 1999 698]
-
-Ordinanza sugli orari
-
-Art. 16
 
 745.13
+
+Orari. O
+
+Sezione 5: Disposizioni finali
+Art. 15
+
+Diritto previgente: abrogazione
+
+L’ordinanza del 25 novembre 19987 sugli orari è abrogata.
+Art. 16
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2010.
+
+7
+
+[RU 1999 698]
 
 5
 
