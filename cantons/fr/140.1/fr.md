@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "140.1"
 title: "Gesetz über die Gemeinden"
 lang: "fr"
-version: "2019-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/140.1/versions/6536/show_as_json"
+version: "2020-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/140.1/versions/6563/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5456"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur les communes
 
 (LCo)
 
-du 25.09.1980 (version entrée en vigueur le 01.01.2019)
+du 25.09.1980 (version entrée en vigueur le 01.07.2020)
 
 Le Grand Conseil du canton de Fribourg[^1]
 
@@ -1518,7 +1518,7 @@ sont soumises au referendum lorsque le dixième des citoyens actifs de la commun
 
 ###### Art. 135 Régime de transition – Conseil communal a) Principe
 
-<sup>1</sup> Pour la législature au début ou au cours de laquelle la fusion prend effet, les sièges du conseil communal de la nouvelle commune sont répartis entre les communes qui fusionnent, proportionnellement au chiffre de leur population, chaque commune ayant droit au moins à un siège. En cas d'élections, les communes forment chacune un cercle électoral. Les articles 136a al. 2 et 3, 136b et 136c demeurent réservés.
+<sup>1</sup> Pour la législature au début ou au cours de laquelle la fusion prend effet, les sièges du conseil communal de la nouvelle commune sont répartis entre les communes qui fusionnent, proportionnellement au chiffre de leur population, chaque commune ayant droit au moins à un siège. En cas d'élections, les communes forment chacune un cercle électoral. Les articles 136a al. 2, 2<sup>ter</sup> et 3, 136b et 136c demeurent réservés.
 
 <sup>2</sup> …
 
@@ -1545,6 +1545,8 @@ sont soumises au referendum lorsque le dixième des citoyens actifs de la commun
 <sup>2</sup> En dérogation à l'article 135 al. 1, la convention de fusion peut prévoir que plusieurs communes se groupent pour avoir droit ensemble à au moins un siège au conseil communal; ces communes forment alors ensemble un cercle électoral pour la durée du régime de transition. La convention désigne également le siège du bureau électoral pour les communes formant un tel cercle.
 
 <sup>2<sup>bis</sup></sup> La possibilité de regroupement des cercles prévue à l'alinéa 2 du présent article existe également, le cas échéant, pour la représentation des communes au sein du conseil général (dérogation à l'article 136 al. 2).
+
+<sup>2<sup>ter</sup></sup> En dérogation à l'article 135 al. 1, la convention de fusion peut prévoir une élection du conseil communal sur un cercle unique, tout en garantissant à chaque commune ou groupement de communes au sens de l'alinéa 2 au moins un siège. La convention de fusion précise les modalités d'organisation du scrutin.
 
 <sup>3</sup> En dérogation à l'article 135 al. 1, la convention de fusion peut prévoir qu'une personne élue ou figurant sur une liste des viennent-ensuite qui transfère son domicile d'un cercle électoral à un autre à l'intérieur de la nouvelle commune conserve son siège ou peut être proclamée élue.
 
@@ -1590,7 +1592,9 @@ sont soumises au referendum lorsque le dixième des citoyens actifs de la commun
 
 <sup>1</sup> La nouvelle commune procède à l'unification des règlements des communes fusionnées dans un délai de deux ans après l'entrée en force de la fusion.
 
-<sup>2</sup> Les anciens règlements restent en vigueur jusqu'à leur unification.
+<sup>2</sup> Sous réserve de l'alinéa 4, les anciens règlements restent en vigueur jusqu'à leur unification.
+
+<sup>4</sup> En dérogation à l'alinéa 2, la convention de fusion peut prévoir des dispositions spécifiques. L'application de la législation spéciale concrétisée dans les règlements communaux d'urbanisme demeure toutefois réservée.
 
 ###### Art. 142 Effets de la fusion – Rattachement au district administratif
 
@@ -2357,6 +2361,10 @@ BL/AGS 1980 f 163 / d 165
 | 12.09.2018 | Art. 28 al. 2 | modifié | 01.01.2019 | 2018_074 |
 | 12.09.2018 | Art. 55 al. 2 | modifié | 01.01.2019 | 2018_074 |
 | 12.09.2018 | Art. 87 al. 3 | modifié | 01.01.2019 | 2018_074 |
+| 25.06.2020 | Art. 135 al. 1 | modifié | 01.07.2020 | 2020_086 |
+| 25.06.2020 | Art. 136a al. 2<sup>ter</sup> | introduit | 01.07.2020 | 2020_086 |
+| 25.06.2020 | Art. 141 al. 2 | modifié | 01.07.2020 | 2020_086 |
+| 25.06.2020 | Art. 141 al. 4 | introduit | 01.07.2020 | 2020_086 |
 
 # Tableau des modifications – Par article
 
@@ -2684,11 +2692,13 @@ BL/AGS 1980 f 163 / d 165
 | Art. 135 | modifié | 27.09.1999 | 01.01.2000 | BL/AGS 1999 f 326 / d 331 |
 | Art. 135 | modifié | 11.02.2009 | 01.07.2009 | 2009_018 |
 | Art. 135 | modifié | 20.11.2014 | 01.01.2015 | 2014_087 |
+| Art. 135 al. 1 | modifié | 25.06.2020 | 01.07.2020 | 2020_086 |
 | Art. 135a | introduit | 11.02.2009 | 01.07.2009 | 2009_018 |
 | Art. 136 | modifié | 27.09.1999 | 01.01.2000 | BL/AGS 1999 f 326 / d 331 |
 | Art. 136 | modifié | 11.02.2009 | 01.07.2009 | 2009_018 |
 | Art. 136a | introduit | 11.02.2009 | 01.07.2009 | 2009_018 |
 | Art. 136a | modifié | 07.10.2014 | 01.07.2015 | 2014_077 |
+| Art. 136a al. 2<sup>ter</sup> | introduit | 25.06.2020 | 01.07.2020 | 2020_086 |
 | Art. 136b | introduit | 11.02.2009 | 01.07.2009 | 2009_018 |
 | Art. 136b | modifié | 20.11.2014 | 01.01.2015 | 2014_087 |
 | Art. 136c | introduit | 20.11.2014 | 01.01.2015 | 2014_087 |
@@ -2698,6 +2708,8 @@ BL/AGS 1980 f 163 / d 165
 | Art. 138 | modifié | 17.03.2015 | 01.01.2016 | 2015_029 |
 | Art. 139 | modifié | 15.12.2015 | 01.01.2017 | 2015_145 |
 | Art. 141 | modifié | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
+| Art. 141 al. 2 | modifié | 25.06.2020 | 01.07.2020 | 2020_086 |
+| Art. 141 al. 4 | introduit | 25.06.2020 | 01.07.2020 | 2020_086 |
 | Art. 142 | modifié | 17.03.2015 | 01.01.2016 | 2015_029 |
 | Art. 142a | introduit | 09.12.2010 | 01.01.2012 | 2010_150 |
 | Art. 142b | introduit | 09.12.2010 | 01.01.2012 | 2010_150 |
