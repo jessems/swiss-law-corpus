@@ -5,492 +5,263 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2847_2847_2847"
 title: "Legge federale del 20 marzo 1998 sulle Ferrovie federali svizzere (LFFS)"
 short: "LFFS"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2847_2847_2847/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2847_2847_2847-20160101-it-pdf-a.pdf"
-format: "pdf"
+version: "2020-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2847_2847_2847/20200701/it/xml/fedlex-data-admin-ch-eli-cc-1998-2847_2847_2847-20200701-it-xml-5.xml"
+format: "akn"
 ---
 
-Legge federale
-sulle Ferrovie federali svizzere
-
 742.31
+
+Legge federale<br>sulle Ferrovie federali svizzere
 
 (LFFS)
-del 20 marzo 1998 (Stato 1° gennaio 2016)
+
+del 20 marzo 1998 (Stato 1° luglio 2020)
 
 L’Assemblea federale della Confederazione Svizzera,
-visto l’articolo 87 della Costituzione federale1;2
-visto il messaggio del Consiglio federale del 13 novembre 19963,
+
+visto l’articolo 87 della Costituzione federale[^1];[^2]<br>visto il messaggio del Consiglio federale del 13 novembre 1996[^3],
+
 decreta:
 
-Sezione 1: Disposizioni generali
-Art. 1
+# Sezione 1: Disposizioni generali
 
-Oggetto
+###### Art. 1 Oggetto
 
 La presente legge disciplina la costituzione, lo scopo e l’organizzazione delle Ferrovie federali svizzere (FFS).
-Art. 2
 
-Ditta, natura giuridica e sede
+###### Art. 2 Ditta, natura giuridica e sede
 
-1 Sotto la ditta ”Schweizerische Bundesbahnen SBB, Chemins de fer fédéraux CFF,
+<sup>1</sup> Sotto la ditta ”Schweizerische Bundesbahnen SBB, Chemins de fer fédéraux CFF, Ferrovie federali svizzere FFS” è istituita una società anonima di diritto speciale con sede a Berna.
 
-Ferrovie federali svizzere FFS” è istituita una società anonima di diritto speciale con
-sede a Berna.
-2 La società anonima è iscritta nel registro di commercio.
-3 Le FFS sono un’impresa ferroviaria ai sensi dell’articolo 1 capoverso 2 della legge
+<sup>2</sup> La società anonima è iscritta nel registro di commercio.
 
-federale del 20 dicembre 19574 sulle ferrovie.5
-Art. 3
+<sup>3</sup> Le FFS sono un’impresa ferroviaria ai sensi dell’articolo 2 della legge federale del 20 dicembre 1957[^4] sulle ferrovie.[^5]
 
-Scopo e principi imprenditoriali
+###### Art. 3 Scopo e principi imprenditoriali
 
-1 Il compito principale delle FFS consiste nel fornire prestazioni nell’ambito del tra-
+<sup>1</sup> Il compito principale delle FFS consiste nel fornire prestazioni nell’ambito del trasporto pubblico, segnatamente nella messa a disposizione dell’infrastruttura, nel trasporto di viaggiatori su lunghe distanze, nel trasporto regionale di viaggiatori e nel trasporto di merci nonché nei settori connessi.
 
-sporto pubblico, segnatamente nella messa a disposizione dell’infrastruttura, nel trasporto di viaggiatori su lunghe distanze, nel trasporto regionale di viaggiatori e nel
-trasporto di merci nonché nei settori connessi.
-2 Le FFS possono effettuare qualsiasi negozio giuridico direttamente o indiretta-
+<sup>2</sup> Le FFS possono effettuare qualsiasi negozio giuridico direttamente o indirettamente in relazione allo scopo dell’impresa o atto a favorirne il raggiungimento. In particolare possono costituire società, assumere partecipazioni o collaborare sotto altra forma con terzi. Possono acquistare, amministrare e alienare fondi e impianti.
 
-mente in relazione allo scopo dell’impresa o atto a favorirne il raggiungimento. In
-particolare possono costituire società, assumere partecipazioni o collaborare sotto
-altra forma con terzi. Possono acquistare, amministrare e alienare fondi e impianti.
-RU 1998 2847
-1
-RS 101
-2
-Nuovo testo giusta il n. I della LF del 18 mar. 2011, in vigore dal 1° dic. 2011
-(RU 2011 5031; FF 2010 2215).
-3
-FF 1997 I 809
-4
-RS 742.101
-5
-Introdotto dal n. II 17 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore
-dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+<sup>3</sup> Le FFS devono essere gestite secondo i criteri dell’economia aziendale. Mantengono l’infrastruttura ferroviaria in buono stato e l’adeguano alle esigenze dei trasporti e al livello raggiunto dalla tecnica.
 
-1
+<sup>4</sup> ...[^6]
 
-742.31
+###### Art. 4 e 5[^7]
 
-Ferrovie
+# Sezione 2: Capitale azionario e azionisti
 
-3 Le FFS devono essere gestite secondo i criteri dell’economia aziendale. Manten-
+###### Art. 6 Capitale azionario
 
-gono l’infrastruttura ferroviaria in buono stato e l’adeguano alle esigenze dei trasporti e al livello raggiunto dalla tecnica.
-4 ...6
+Il Consiglio federale stabilisce l’ammontare del capitale azionario come pure il genere, il valore nominale e il numero dei titoli di partecipazione.
 
-Art. 4 e 57
+###### Art. 7 Azionisti
 
-Sezione 2: Capitale azionario e azionisti
-Art. 6
+<sup>1</sup> La Confederazione è azionista delle FFS.
 
-Capitale azionario
+<sup>2</sup> Il Consiglio federale può decidere di alienare azioni a terzi o di sottoscrivere da terzi.
 
-Il Consiglio federale stabilisce l’ammontare del capitale azionario come pure il
-genere, il valore nominale e il numero dei titoli di partecipazione.
-Art. 7
+<sup>3</sup> La Confederazione deve sempre detenere la maggioranza del capitale e dei voti.
 
-Azionisti
+# Sezione 3: Obiettivi strategici[^8]
 
-1 La Confederazione è azionista delle FFS.
-2 Il Consiglio federale può decidere di alienare azioni a terzi o di sottoscrivere da
+###### Art. 7a[^9]
 
-terzi.
-3 La Confederazione deve sempre detenere la maggioranza del capitale e dei voti.
+###### Art. 8[^10]
 
-Sezione 3: Obiettivi strategici8
-Art. 7a9
-Art. 810
-1 Il Consiglio federale fissa ogni quattro anni gli obiettivi strategici che la Confede-
+<sup>1</sup> Il Consiglio federale fissa ogni quattro anni gli obiettivi strategici che la Confederazione si prefigge di raggiungere in veste di proprietaria delle FFS.
 
-razione si prefigge di raggiungere in veste di proprietaria delle FFS.
+<sup>2</sup> Il consiglio d’amministrazione provvede all’attuazione degli obiettivi strategici. Riferisce annualmente al Consiglio federale in merito al loro raggiungimento e mette a disposizione le informazioni necessarie per la verifica.
 
-6
+# Sezione 4: Organi e responsabilità
 
-7
-8
+###### Art. 9 Organi
 
-9
+Gli organi delle FFS sono l’assemblea generale, il consiglio d’amministrazione, la direzione generale e l’ufficio di revisione.
 
-10
+###### Art. 10 Assemblea generale
 
-2
+<sup>1</sup> I poteri dell’assemblea generale sono regolati dalle disposizioni del Codice delle obbligazioni[^11] sulla società anonima.
 
-Abrogato dal n. II 5 della LF del 21 giu. 2013 concernente il finanziamento e
-l’ampliamento dell’infrastruttura ferroviaria, con effetto dal 1° gen. 2016 (RU 2015 651;
-FF 2012 1283).
-Abrogati dal n. II 17 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, con effetto
-dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-Nuovo testo giusta il n. II 5 della LF del 21 giu. 2013 concernente il finanziamento e
-l’ampliamento dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2016 (RU 2015 651;
-FF 2012 1283).
-Introdotto dal n. II 17 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2 (RU 2009
-5597; FF 2005 2183, 2007 2457). Abrogato dal n. II 5 della LF del 21 giu. 2013 concernente il finanziamento e l’ampliamento dell’infrastruttura ferroviaria, con effetto dal 1°
-gen. 2016 (RU 2015 651; FF 2012 1283).
-Nuovo testo giusta il n. II 5 della LF del 21 giu. 2013 concernente il finanziamento e
-l’ampliamento dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2016 (RU 2015 651;
-FF 2012 1283).
+<sup>2</sup> Finché la Confederazione rimane azionista unico, il Consiglio federale esercita i poteri dell’assemblea generale.
 
-Ferrovie federali svizzere. LF
+<sup>3</sup> L’assemblea generale è autorizzata a modificare, nel quadro della presente legge, i primi statuti delle FFS decisi dal Consiglio federale.
 
-742.31
+###### Art. 11 Consiglio d’amministrazione
 
-2 Il consiglio d’amministrazione provvede all’attuazione degli obiettivi strategici.
+<sup>1</sup> Il consiglio d’amministrazione ha le attribuzioni inalienabili e irrevocabili indicate nell’articolo 716*a*capoverso 1 del Codice delle obbligazioni[^12], sempreché la presente legge non disponga altrimenti.
 
-Riferisce annualmente al Consiglio federale in merito al loro raggiungimento e mette
-a disposizione le informazioni necessarie per la verifica.
+<sup>2</sup> I membri non devono essere necessariamente azionisti.
 
-Sezione 4: Organi e responsabilità
-Art. 9
+<sup>3</sup> Il personale dell’azienda deve essere adeguatamente rappresentato nel consiglio d’amministrazione.
 
-Organi
+###### Art. 12 Gestione aziendale
 
-Gli organi delle FFS sono l’assemblea generale, il consiglio d’amministrazione, la
-direzione generale e l’ufficio di revisione.
-Art. 10
+<sup>1</sup> In un regolamento organizzativo il consiglio d’amministrazione affida la gestione aziendale alla direzione generale. Il regolamento organizzativo regola la gestione aziendale, determina i posti necessari a questo fine, ne definisce i compiti e disciplina l’obbligo di riferire come anche la rappresentanza delle FFS.
 
-Assemblea generale
+<sup>2</sup> La direzione generale può nominare altre persone con facoltà di rappresentanza.
 
-1 I poteri dell’assemblea generale sono regolati dalle disposizioni del Codice delle
+###### Art. 13 Ufficio di revisione
 
-obbligazioni11 sulla società anonima.
-2 Finché la Confederazione rimane azionista unico, il Consiglio federale esercita i
+<sup>1</sup> L’Assemblea federale designa un ufficio di revisione.
 
-poteri dell’assemblea generale.
-3 L’assemblea generale è autorizzata a modificare, nel quadro della presente legge, i
+<sup>2</sup> I compiti di tale organo sono determinati dagli articoli 728 e seguenti del Codice delle obbligazioni[^13].
 
-primi statuti delle FFS decisi dal Consiglio federale.
-Art. 11
+###### Art. 14 Responsabilità
 
-Consiglio d’amministrazione
+Per la responsabilità dei membri del consiglio di amministrazione e della direzione generale delle FFS nonché dell’ufficio di revisione sono applicabili gli articoli 752 e seguenti del Codice delle obbligazioni[^14] sulla responsabilità.
 
-1 Il consiglio d’amministrazione ha le attribuzioni inalienabili e irrevocabili indicate
+# Sezione 5: Personale
 
-nell’articolo 716a capoverso 1 del Codice delle obbligazioni12, sempreché la presente legge non disponga altrimenti.
-2 I membri non devono essere necessariamente azionisti.
-3 Il personale dell’azienda deve essere adeguatamente rappresentato nel consiglio
+###### Art. 15 Rapporti d’impiego
 
-d’amministrazione.
-Art. 12
+<sup>1</sup> Le disposizioni relative al rapporto d’impiego del personale federale sono applicabili anche al personale delle FFS.
 
-Gestione aziendale
+<sup>2</sup> Il Consiglio federale può autorizzare le FFS a disciplinare altrimenti il rapporto d’impiego, introducendo deroghe o complementi nel quadro dei contratti collettivi di lavoro.
 
-1 In un regolamento organizzativo il consiglio d’amministrazione affida la gestione
+<sup>3</sup> In singoli casi motivati è possibile stipulare contratti secondo il Codice delle obbligazioni[^15].
 
-aziendale alla direzione generale. Il regolamento organizzativo regola la gestione
-aziendale, determina i posti necessari a questo fine, ne definisce i compiti e disciplina l’obbligo di riferire come anche la rappresentanza delle FFS.
-2 La direzione generale può nominare altre persone con facoltà di rappresentanza.
+###### Art. 16 Previdenza professionale
 
-11
-12
+<sup>1</sup> Le FFS gestiscono una propria cassa pensioni.
 
-RS 220
-RS 220
+<sup>2</sup> La cassa pensioni può essere gestita nella forma di un’unità organica delle FFS, rivestire la forma giuridica di una fondazione o di una cooperativa o essere amministrata come un istituto di diritto pubblico. Con l’approvazione del Consiglio federale può affiliarsi a un’altra cassa pensioni.
 
-3
+<sup>3</sup> La Cassa pensioni delle FFS è gestita secondo il principio del bilancio in cassa chiusa.[^16]
 
-742.31
-Art. 13
+<sup>4</sup> ...[^17]
 
-Ferrovie
+# Sezione 6: Contabilità
 
-Ufficio di revisione
+###### Art. 17 a 19[^18]
 
-1 L’Assemblea federale designa un ufficio di revisione.
-2 I compiti di tale organo sono determinati dagli articoli 728 e seguenti del Codice
+###### Art. 20[^19] Finanziamento
 
-delle obbligazioni13.
-Art. 14
+<sup>1</sup> Gli investimenti al di fuori del settore dell’infrastruttura sono finanziati mediante prestiti fruttiferi e rimborsabili della Confederazione. D’intesa con l’Amministrazione federale delle finanze, le FFS possono applicare nel singolo caso altre modalità di finanziamento che si dimostrino economicamente vantaggiose.
 
-Responsabilità
+<sup>2</sup> Il Consiglio federale fissa negli obiettivi strategici il volume massimo di finanziamenti ottenibili presso la Confederazione.
 
-Per la responsabilità dei membri del consiglio di amministrazione e della direzione
-generale delle FFS nonché dell’ufficio di revisione sono applicabili gli articoli 752 e
-seguenti del Codice delle obbligazioni14 sulla responsabilità.
+###### Art. 21 Esenzione assicurativa[^20]
 
-Sezione 5: Personale
-Art. 15
+<sup>1</sup> …[^21]
 
-Rapporti d’impiego
+<sup>2</sup> Le disposizioni cantonali e comunali sull’obbligo di assicurarsi non sono applicabili alle FFS.
 
-1 Le disposizioni relative al rapporto d’impiego del personale federale sono applica-
+<sup>3</sup> È fatta salva l’indennità dovuta in virtù della legge federale del 22 dicembre 1916[^22] sull’utilizzazione delle forze idriche.
 
-bili anche al personale delle FFS.
-2 Il Consiglio federale può autorizzare le FFS a disciplinare altrimenti il rapporto
+# Sezione 7: Diritto applicabile
 
-d’impiego, introducendo deroghe o complementi nel quadro dei contratti collettivi di
-lavoro.
-3 In singoli casi motivati è possibile stipulare contratti secondo il Codice delle obbli-
+###### Art. 22[^23]
 
-gazioni15.
-Art. 16
+<sup>1</sup> Per quanto la presente legge non disponga altrimenti, alle FFS si applicano per analogia le disposizioni del Codice delle obbligazioni[^24] sulla società anonima e la legge del 3 ottobre 2003[^25] sulle fusioni, eccettuati gli articoli 99–101.
 
-Previdenza professionale
+<sup>2</sup> Per quanto la presente legge non disponga altrimenti, la legislazione in materia ferroviaria si applica anche alle FFS.
 
-1 Le FFS gestiscono una propria cassa pensioni.
-2 La cassa pensioni può essere gestita nella forma di un’unità organica delle FFS,
+# Sezione 8: Disposizioni finali
 
-rivestire la forma giuridica di una fondazione o di una cooperativa o essere amministrata come un istituto di diritto pubblico. Con l’approvazione del Consiglio federale
-può affiliarsi a un’altra cassa pensioni.
-3 La Cassa pensioni delle FFS è gestita secondo il principio del bilancio in cassa
-
-chiusa.16
-4 ...17
-
-13
-14
-15
-16
-17
-
-4
-
-RS 220
-RS 220
-RS 220
-Nuovo testo giusta il n. I della LF del 18 mar. 2011, in vigore dal 1° dic. 2011
-(RU 2011 5031; FF 2010 2215).
-Abrogato dal n. I della LF del 18 mar. 2011, con effetto dal 1° dic. 2011 (RU 2011 5031;
-FF 2010 2215).
-
-Ferrovie federali svizzere. LF
-
-742.31
-
-Sezione 6: Contabilità
-Art. 17 a 1918
-Art. 2019
-
-Finanziamento
-
-1 Gli investimenti al di fuori del settore dell’infrastruttura sono finanziati mediante
-
-prestiti fruttiferi e rimborsabili della Confederazione. D’intesa con l’Amministrazione federale delle finanze, le FFS possono applicare nel singolo caso altre
-modalità di finanziamento che si dimostrino economicamente vantaggiose.
-2 Il Consiglio federale fissa negli obiettivi strategici il volume massimo di finanzia-
-
-menti ottenibili presso la Confederazione.
-Art. 21
-
-Esenzione assicurativa20
-
-1 …21
-2 Le disposizioni cantonali e comunali sull’obbligo di assicurarsi non sono applica-
-
-bili alle FFS.
-3 È fatta salva l’indennità dovuta in virtù della legge federale del 22 dicembre 191622
-
-sull’utilizzazione delle forze idriche.
-
-Sezione 7: Diritto applicabile
-Art. 2223
-1 Per quanto la presente legge non disponga altrimenti, alle FFS si applicano per
-
-analogia le disposizioni del Codice delle obbligazioni24 sulla società anonima e la
-legge del 3 ottobre 200325 sulle fusioni, eccettuati gli articoli 99–101.
-2 Per quanto la presente legge non disponga altrimenti, la legislazione in materia
-
-ferroviaria si applica anche alle FFS.
-
-18
-19
-
-20
-21
-22
-23
-24
-25
-
-Abrogati dal n. II 17 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, con effetto
-dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-Nuovo testo giusta il n. II 5 della LF del 21 giu. 2013 concernente il finanziamento e
-l’ampliamento dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2016 (RU 2015 651;
-FF 2012 1283).
-Nuovo testo giusta il n. II 17 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2,
-in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-Abrogato dal n. II 17 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, con effetto
-dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-RS 721.80
-Nuovo testo giusta il n. II 17 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2,
-in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-RS 220
-RS 221.301
-
-5
-
-742.31
-
-Ferrovie
-
-Sezione 8: Disposizioni finali
-Art. 23
-
-Esecuzione
+###### Art. 23 Esecuzione
 
 Il Consiglio federale è incaricato dell’esecuzione.
-Art. 24
 
-Costituzione delle FFS
+###### Art. 24 Costituzione delle FFS
 
-1 Con la loro costituzione quale società anonima di diritto speciale, le FFS prose-
+<sup>1</sup> Con la loro costituzione quale società anonima di diritto speciale, le FFS proseguono le attività svolte finora dall’azienda federale.
 
-guono le attività svolte finora dall’azienda federale.
-2 Al momento dell’entrata in vigore della presente legge devono essere prese le
+<sup>2</sup>
 
-misure seguenti:
-a.
+Al momento dell’entrata in vigore della presente legge devono essere prese le misure seguenti:
 
-il Consiglio federale delibera in merito al bilancio d’apertura delle FFS;
+- a. il Consiglio federale delibera in merito al bilancio d’apertura delle FFS;
+- b. il Consiglio federale definisce i fondi e i diritti reali limitati nonché le convenzioni obbligatorie che sono trasferite alle FFS o alle società da esse designate e nelle quali esse hanno una partecipazione preponderante;
+- c. il Consiglio federale nomina il consiglio d’amministrazione e ne designa il presidente, emana i primi statuti, determina l’ufficio di revisione e approva il preventivo;
+- d. il consiglio d’amministrazione delle FFS nomina le persone incaricate della gestione e della rappresentanza dell’azienda, allestisce il preventivo in vista della sua approvazione da parte del Consiglio federale ed emana il regolamento organizzativo.
 
-b.
+<sup>3</sup> Entro 15 anni dall’entrata in vigore della presente legge, il Dipartimento può adeguare mediante decisione le attribuzioni di cui al capoverso 2 lettera b.
 
-il Consiglio federale definisce i fondi e i diritti reali limitati nonché le convenzioni obbligatorie che sono trasferite alle FFS o alle società da esse designate e nelle quali esse hanno una partecipazione preponderante;
+<sup>4</sup> Quale datore di lavoro, le FFS continuano i rapporti di servizio e i rapporti d’impiego esistenti.
 
-c.
+<sup>5</sup> Per quanto concerne il capitale azionario del bilancio di fondazione, le FFS sono esonerate dalla tassa d’emissione.
 
-il Consiglio federale nomina il consiglio d’amministrazione e ne designa il
-presidente, emana i primi statuti, determina l’ufficio di revisione e approva il
-preventivo;
-
-d.
-
-il consiglio d’amministrazione delle FFS nomina le persone incaricate della
-gestione e della rappresentanza dell’azienda, allestisce il preventivo in vista
-della sua approvazione da parte del Consiglio federale ed emana il regolamento organizzativo.
-
-3 Entro 15 anni dall’entrata in vigore della presente legge, il Dipartimento può ade-
-
-guare mediante decisione le attribuzioni di cui al capoverso 2 lettera b.
-4 Quale
-
-datore di lavoro, le FFS continuano i rapporti di servizio e i rapporti
-d’impiego esistenti.
-
-5 Per quanto concerne il capitale azionario del bilancio di fondazione, le FFS sono
-
-esonerate dalla tassa d’emissione.
-Art. 25
-
-Personalità giuridica
+###### Art. 25 Personalità giuridica
 
 Con l’entrata in vigore della presente legge le FFS acquistano personalità giuridica.
-Art. 26
 
-Ripresa degli attivi e dei passivi
+###### Art. 26 Ripresa degli attivi e dei passivi
 
-1 Con l’entrata in vigore della presente legge le FFS riprendono gli attivi e i passivi
+<sup>1</sup> Con l’entrata in vigore della presente legge le FFS riprendono gli attivi e i passivi dell’Azienda FFS, fatto salvo il decreto federale del 20 marzo 1998[^26] sul rifinanziamento delle Ferrovie federali svizzere.
 
-dell’Azienda FFS, fatto salvo il decreto federale del 20 marzo 199826 sul rifinanziamento delle Ferrovie federali svizzere.
-2 La trascrizione nel registro fondiario dei fondi e dei diritti reali limitati trasferiti
+<sup>2</sup> La trascrizione nel registro fondiario dei fondi e dei diritti reali limitati trasferiti alle FFS o alle società da esse designate e nelle quali esse hanno una partecipazione preponderante deve essere effettuata conformemente al relativo annuncio e senza conseguenze fiscali e tributarie.
 
-alle FFS o alle società da esse designate e nelle quali esse hanno una partecipazione
-preponderante deve essere effettuata conformemente al relativo annuncio e senza
-conseguenze fiscali e tributarie.
-26
+###### Art. 26a[^27] Disposizione transitoria
 
-6
+La prima convenzione sulle prestazioni conclusa dopo l’entrata in vigore della modifica del 17 dicembre 2010 della presente legge è valida due anni.
 
-[RU 1998 2845. RU 2008 3437 n. I 13]
+###### Art. 27 Referendum ed entrata in vigore
 
-Ferrovie federali svizzere. LF
+<sup>1</sup> La presente legge sottostà al referendum facoltativo
 
-Art. 26a27
+<sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-742.31
+Data dell’entrata in vigore:[^28] 1° gennaio 1999<br>Art. 16: 1° dicembre 1998
 
-Disposizione transitoria
+# Disposizione transitoria della modifica del 18 marzo 2011[^29]
 
-La prima convenzione sulle prestazioni conclusa dopo l’entrata in vigore della
-modifica del 17 dicembre 2010 della presente legge è valida due anni.
-Art. 27
-
-Referendum ed entrata in vigore
-
-1 La presente legge sottostà al referendum facoltativo
-2 Il Consiglio federale ne determina l’entrata in vigore.
-
-Data dell’entrata in vigore:28 1° gennaio 1999
-Art. 16: 1° dicembre 1998
-
-Disposizione transitoria della modifica del 18 marzo 201129
 Rifinanziamento di un contributo di risanamento delle FFS
-1 La Confederazione rifinanzia le FFS con un importo unico di 1148 milioni di
 
-franchi quale contributo per risanare la loro Cassa pensioni.
-2 Nel quadro di un piano di risanamento, le FFS in quanto datore di lavoro erogano
+<sup>1</sup> La Confederazione rifinanzia le FFS con un importo unico di 1148 milioni di franchi quale contributo per risanare la loro Cassa pensioni.
 
-alla propria Cassa pensioni un conferimento pari a 1148 milioni di franchi oltre a
-rilevanti contributi di risanamento ai sensi dell’articolo 65d capoverso 3 lettera a
-della legge federale del 25 giugno 198230 sulla previdenza professionale per la
-vecchiaia, i superstiti e l’invalidità.
-3 Le FFS e la Cassa pensioni delle FFS rinunciano a eventuali pretese supplementari
+<sup>2</sup> Nel quadro di un piano di risanamento, le FFS in quanto datore di lavoro erogano alla propria Cassa pensioni un conferimento pari a 1148 milioni di franchi oltre a rilevanti contributi di risanamento ai sensi dell’articolo 65*d* capoverso 3 lettera a della legge federale del 25 giugno 1982[^30] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità.
 
-nei confronti della Confederazione in quanto titolare e garante delle prestazioni
-dell’ex Cassa pensioni e di soccorso delle FFS. La Cassa pensioni delle FFS rinuncia
-a simili pretese anche nei confronti delle FFS.
-4 Il contributo di rifinanziamento della Confederazione è versato alle FFS a condizione che al Dipartimento federale delle finanze siano presentati i seguenti documenti:
+<sup>3</sup> Le FFS e la Cassa pensioni delle FFS rinunciano a eventuali pretese supplementari nei confronti della Confederazione in quanto titolare e garante delle prestazioni dell’ex Cassa pensioni e di soccorso delle FFS. La Cassa pensioni delle FFS rinuncia a simili pretese anche nei confronti delle FFS.
 
-a.
+<sup>4</sup> Il contributo di rifinanziamento della Confederazione è versato alle FFS a condizione che al Dipartimento federale delle finanze siano presentati i seguenti documenti:
 
-27
-28
-29
-30
+- a. una conferma dell’organo di controllo della Cassa pensioni delle FFS secondo cui, sulla base di un piano di risanamento, le FFS si sono impegnate nei confronti della loro Cassa pensioni a effettuare un conferimento pari a 1148 milioni di franchi;
+- b. una conferma del perito in materia di previdenza professionale della Cassa pensioni delle FFS secondo cui, sulla base del piano di risanamento, sono adottate le altre misure di risanamento necessarie, compresi i rilevanti contributi di risanamento dei datori di lavoro e dei lavoratori; e
+- c. le dichiarazioni di rinuncia delle FFS e della Cassa pensioni delle FFS secondo il capoverso 3.
 
-una conferma dell’organo di controllo della Cassa pensioni delle FFS
-secondo cui, sulla base di un piano di risanamento, le FFS si sono impegnate
-nei confronti della loro Cassa pensioni a effettuare un conferimento pari a
-1148 milioni di franchi;
-
-Introdotto dal n. I della LF del 17 dic. 2010, in vigore dal 1° gen. 2011 (RU 2011 1389;
-FF 2010 4327).
-DCF del 25 nov. 1998.
-RU 2011 5031; FF 2010 2215
-RS 831.40
-
-7
-
-742.31
-
-8
-
-Ferrovie
-
-b.
-
-una conferma del perito in materia di previdenza professionale della Cassa
-pensioni delle FFS secondo cui, sulla base del piano di risanamento, sono
-adottate le altre misure di risanamento necessarie, compresi i rilevanti contributi di risanamento dei datori di lavoro e dei lavoratori; e
-
-c.
-
-le dichiarazioni di rinuncia delle FFS e della Cassa pensioni delle FFS
-secondo il capoverso 3.
-
-Ferrovie federali svizzere. LF
-
-742.31
 Allegato
 
-Diritto previgente: abrogazione e modifica
-1. La legge federale del 23 giugno 194431 sulle Ferrovie federali svizzere
+# Diritto previgente: abrogazione e modifica
+
+## 1. La legge federale del 23 giugno 1944[^31] sulle Ferrovie federali svizzere
+
 Abrogata
 
-2. a 9.
-...32
+## 2. a 9.
 
-31
-32
+...[^32]
 
-[CS 7 195; RU 1962 371, 1968 1181 n. II cpv. 1, 1977 2249 n. I 813, 1979 114 art. 69,
-1982 1225, 1986 1974 art. 53 n. 6, 1987 263, 1997 3017]
-Le mod. possono essere consultate alla RU 1998 2847.
-
-9
-
-742.31
-
-10
-
-Ferrovie
+[^1]: RS 101
+[^2]: Nuovo testo giusta il n. I della LF del 18 mar. 2011, in vigore dal 1° dic. 2011 (RU 2011 5031; FF 2010 2215).
+[^3]: FF 1997 I 809
+[^4]: RS 742.101
+[^5]: Introdotto dal n. II 17 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2 (RU 2009 5597; FF 2005 2183, 2007 2457). Nuovo testo giusta il n. I 5 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
+[^6]: Abrogato dal n. II 5 della LF del 21 giu. 2013 concernente il finanziamento e l’ampliamento dell’infrastruttura ferroviaria, con effetto dal 1° gen. 2016 (RU 2015 651; FF 2012 1283).
+[^7]: Abrogati dal n. II 17 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, con effetto dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^8]: Nuovo testo giusta il n. II 5 della LF del 21 giu. 2013 concernente il finanziamento e l’ampliamento dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2016 (RU 2015 651; FF 2012 1283).
+[^9]: Introdotto dal n. II 17 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2 (RU 2009 5597; FF 2005 2183, 2007 2457). Abrogato dal n. II 5 della LF del 21 giu. 2013 concernente il finanziamento e l’ampliamento dell’infrastruttura ferroviaria, con effetto dal 1° gen. 2016 (RU 2015 651; FF 2012 1283).
+[^10]: Nuovo testo giusta il n. II 5 della LF del 21 giu. 2013 concernente il finanziamento e l’ampliamento dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2016 (RU 2015 651; FF 2012 1283).
+[^11]: RS 220
+[^12]: RS 220
+[^13]: RS 220
+[^14]: RS 220
+[^15]: RS 220
+[^16]: Nuovo testo giusta il n. I della LF del 18 mar. 2011, in vigore dal 1° dic. 2011 (RU 2011 5031; FF 2010 2215).
+[^17]: Abrogato dal n. I della LF del 18 mar. 2011, con effetto dal 1° dic. 2011 (RU 2011 5031; FF 2010 2215).
+[^18]: Abrogati dal n. II 17 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, con effetto dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^19]: Nuovo testo giusta il n. II 5 della LF del 21 giu. 2013 concernente il finanziamento e l’ampliamento dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2016 (RU 2015 651; FF 2012 1283).
+[^20]: Nuovo testo giusta il n. II 17 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^21]: Abrogato dal n. II 17 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, con effetto dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^22]: RS 721.80
+[^23]: Nuovo testo giusta il n. II 17 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^24]: RS 220
+[^25]: RS 221.301
+[^26]: [RU 1998 2845. RU 2008 3437 n. I 13]
+[^27]: Introdotto dal n. I della LF del 17 dic. 2010, in vigore dal 1° gen. 2011 (RU 2011 1389; FF 2010 4327).
+[^28]: DCF del 25 nov. 1998.
+[^29]: RU 2011 5031; FF 2010 2215
+[^30]: RS 831.40
+[^31]: [CS 7 195; RU 1962 371, 1968 1181 n. II cpv. 1, 1977 2249 n. I 813, 1979 114 art. 69, 1982 1225, 1986 1974 art. 53 n. 6, 1987 263, 1997 3017]
+[^32]: Le mod. possono essere consultate alla RU 1998 2847.
