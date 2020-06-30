@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "153.110"
 title: "Verordnung betreffend die Zuständigkeiten"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/153.110/versions/4563/show_as_json"
+version: "2020-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/153.110/versions/4934/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4681"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung betreffend die Zuständigkeiten
 
-Vom 9. Dezember 2008 (Stand 1. Januar 2019)
+Vom 9. Dezember 2008 (Stand 1. Juli 2020)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -45,7 +45,7 @@ beschliesst:
   -  Für den Antrag zur Wahl gemäss § 97 Abs. 1 ist die Vorsteherin oder der Vorsteher des Justiz- und Sicherheitsdepartements zuständig.
 - 1a. \* Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 27. April 1911 (SG 211.100): Adoptionsbehörde gemäss § 43 ist das Erziehungsdepartement.
 - 2. \* Kindes- und Erwachsenenschutzgesetz (SG 212.400): Der Vollzug des Gesetzes obliegt dem Departement für Wirtschaft, Soziales und Umwelt.
-- 3. Übertretungsstrafgesetz (SG 253.100): Für die Schliessung der Salons gemäss § 38a Abs. 2 ist das Justiz- und Sicherheitsdepartement zuständig.
+- 3. \* …
 - 4. \* …
 - 5. Grossratsbeschluss betreffend Festsetzung eines Überbauungsplanes, Erlass spezieller Bauvorschriften für das Areal Stadion St. Jakob zwischen St. Jakobs-Strasse, Gellertstrasse, Bahnareal und Birsstrasse (SG 730.150 Nr. 148): Die Festlegung der Anzahl der zusätzlichen Parkplätze gemäss Ziff. 2.6. lit. a obliegt dem Justiz- und Sicherheitsdepartement.
 - 6. Grossratsbeschluss betreffend Erlass eines Bebauungsplans für das Areal Markthalle Steinentorberg, Viaduktstrasse, Innere Margarethenstrasse (SG 730.150 Nr. 173): DieVereinbarung gemäss Ziff. 2.4. zwischen der Grundeigentümerin oder dem Grundeigentümer respektive den Investoren ist mit dem Baudepartement oder dem Finanzdepartement abzuschliessen.
@@ -231,6 +231,7 @@ KB 18.03.2009
 | 28.06.2016 | 01.07.2016 | § 2 Abs. 1, lit. 4. | aufgehoben | KB 02.07.2016 |
 | 24.01.2017 | 01.04.2017 | § 2 Abs. 1, lit. 10. | eingefügt | KB 28.01.2017 |
 | 11.12.2018 | 01.01.2019 | § 2 Abs. 1, lit. 10. | aufgehoben | KB 15.12.2018 |
+| 05.05.2020 | 01.07.2020 | § 2 Abs. 1, lit. 3. | aufgehoben | KB 09.05.2020 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -245,6 +246,7 @@ KB 18.03.2009
 | § 2 Abs. 1, lit. 1., e) | 28.06.2016 | 01.07.2016 | eingefügt | KB 02.07.2016 |
 | § 2 Abs. 1, lit. 1a. | 26.01.2010 | 01.01.2010 | eingefügt | - |
 | § 2 Abs. 1, lit. 2. | 16.04.2013 | 01.01.2013 | geändert | - |
+| § 2 Abs. 1, lit. 3. | 05.05.2020 | 01.07.2020 | aufgehoben | KB 09.05.2020 |
 | § 2 Abs. 1, lit. 4. | 28.06.2016 | 01.07.2016 | aufgehoben | KB 02.07.2016 |
 | § 2 Abs. 1, lit. 9. | 21.05.2013 | 01.06.2013 | geändert | - |
 | § 2 Abs. 1, lit. 10. | 24.01.2017 | 01.04.2017 | eingefügt | KB 28.01.2017 |
