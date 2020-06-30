@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BS"
 number: "772.420"
-title: "Gebührentarif der IWB Industrielle Werke Basel betreffend die Nutzung des Netzes für elektrische Energie"
+title: "Gebührentarif der IWB Industrielle Werke Basel betreffend den Anschluss und die Nutzung des Netzes für elektrische Energie"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/186230/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/189172/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4609"
 format: "pdf"
 ---
@@ -13,11 +13,11 @@ format: "pdf"
 
 Netznutzung elektrische Energie: Gebührentarif
 
-Gebührentarif der IWB Industrielle Werke Basel betreffend die Nutzung
-des Netzes für elektrische Energie
+Gebührentarif der IWB Industrielle Werke Basel betreffend den Anschluss
+und die Nutzung des Netzes für elektrische Energie
 1)
 
-Vom 4. Juli 2011 (Stand 1. Januar 2020)
+Vom 4. Juli 2011 (Stand 1. Juli 2020)
 Der Verwaltungsrat der IWB Industrielle Werke Basel,
 gestützt auf § 10 Abs. 2 lit. h und § 23 Abs. 1 lit. b des Gesetzes über die Industriellen Werke Basel
 (IWB-Gesetz) vom 11. Februar 2009 2),
@@ -65,7 +65,7 @@ zu zwei Stunden durch die IWB unterbrochen. Der Zeitpunkt und die Dauer der Unte
 3)
 4)
 
-Vom Regierungsrat genehmigt am 30. 8. 2011.
+Fassung vom 21. Februar 2020, in Kraft seit 1. Juli 2020 (KB 01.07.2020)
 SG 772.300.
 § 2 Abs. 7 in der Fassung des VR-Beschlusses vom 20. 6. 2012 (wirksam seit 1. 1. 2013). Abschn. II. dieses Beschlusses enthält eine Übergangs bestimmung. Siehe diesbezüglich Anhang.
 Fassung vom 21. Juni 2017, in Kraft seit 1. Januar 2018 (KB 26.08.2017, Übergangsbestimmung siehe Anhang)
@@ -498,6 +498,39 @@ Die IWB schliessen mit Netznutzerinnen und Netznutzern auf der Netzebene «öffe
 individuelle Netznutzungsverträge ab.
 1
 
+Vbis. Anschlussgebühren und Netzkostenbeiträge 43)
+§ 34a 44)
+1
+
+Anschlussgebühren der Netzebene 7 mit und ohne Grabarbeiten
+
+Für die Netzebene 7 gelten die Anschlussgebühren gemäss Anhang 2.
+
+§ 34b 45)
+
+Anschlussgebühren der Netzebene 3 oder 5
+
+Hochspannungskabel der Netzebene 3 oder 5 werden auf Kundenwunsch hin offeriert und gegen
+Aufwand verrechnet.
+1
+
+§ 34c 46)
+
+Netzkostenbeiträge bei Ausspeisung ab Netzebenen 3, 5 oder 7
+
+Ab Netzebene 3 (Ausspeisung ab 150 / 50 kV-Netz) gilt ein Netzkostenbeitrag von CHF 20 pro kVA.
+Ab Netzebene 5 (Ausspeisung ab 12 kV-Netz, Stichleitung) gilt ein Netzkostenbeitrag von
+CHF 50 pro kVA.
+3
+Ab Netzebene 5 für öffentlichen Verkehr (Ausspeisung ab 12 kV-Netz, Stichleitung) gilt ein Netzkostenbeitrag von CHF 50 pro kVA.
+4
+Ab Netzebene 7 (Ausspeisung ab 400 V / 500 V-Netz), Anschluss ab IWB-Trafostation auf der glei chen Parzelle, gilt ein Netzkostenbeitrag von CHF 60 pro kVA.
+5
+Ab Netzebene 7 (Ausspeisung ab 400 V / 500 V-Netz), Anschluss ab öffentlichem Raum, gilt ein
+Netzkostenbeitrag von CHF 100 pro kVA.
+1
+2
+
 VI. Übergangs und Schlussbestimmungen
 § 35
 
@@ -510,14 +543,432 @@ Rechnung gestellt wird, und in einen Anteil nach dem 1. Januar 2012, welcher mit
 1
 
 Schlussbestimmung
+
+42)
+43)
+44)
+45)
+46)
+
+Fassung vom 21. Juni 2017, in Kraft seit 1. Januar 2018 (KB 26.08.2017, Übergangsbestimmung siehe Anhang)
+Eingefügt am 21. Februar 2020, in Kraft seit 1. Juli 2020 (KB 01.07.2020)
+Eingefügt am 21. Februar 2020, in Kraft seit 1. Juli 2020 (KB 01.07.2020)
+Eingefügt am 21. Februar 2020, in Kraft seit 1. Juli 2020 (KB 01.07.2020)
+Eingefügt am 21. Februar 2020, in Kraft seit 1. Juli 2020 (KB 01.07.2020)
+
+6
+
+Netznutzung elektrische Energie: Gebührentarif
+
+772.420
+
 Der Gebührentarif ist zu publizieren. Er wird per 1. Januar 2012 wirksam. Auf den gleichen Zeitpunkt
 werden die Ausführungsbestimmungen der IWB Industrielle Werke Basel betreffend Netznutzungsentgelte vom 10. Dezember 2010 aufgehoben.
 
-42)
+7
 
-Fassung vom 21. Juni 2017, in Kraft seit 1. Januar 2018 (KB 26.08.2017, Übergangsbestimmung siehe Anhang)
+Anhang 772.420
+
+Anschluss und Netznutzung elektrische Energie: Gebührentarif
+
+Anhang 2 Anschlussgebühren der Netzebene 7 mit und ohne Grabarbeiten 1)
+Kabelquerschnitt
+
+3×25/25 mm2
+
+3×25/25 mm2
+
+3×50/50 mm2
+
+3×95/95 mm2
+
+3×150/150 mm2
+
+3×240/240 mm2
+
+Bezügersicherung
+
+63 A
+
+100 A
+
+160 A
+
+250 A
+
+315 A
+
+400 A
+
+max. übertragbare
+Leistung
+
+≤ 44 kVA
+
+≤ 70 kVA
+
+≤ 104 kVA
+
+≤ 174 kVA
+
+≤ 207 kVA
+
+≤ 263 kVA
+
+mit
+
+mit
+
+mit
+
+mit
+
+Grabarbeiten
+
+mit
+
+ohne
+
+mit
+
+ohne
+
+ohne
+
+ohne
+
+ohne
+
+ohne
+
+Kabellänge [m]
+
+Fr.
+
+Fr.
+
+Fr.
+
+Fr.
+
+Fr.
+
+Fr.
+
+Fr.
+
+Fr.
+
+Fr.
+
+Fr.
+
+Fr.
+
+Fr.
+
+1
+
+3060
+
+1'550
+
+3'485
+
+1'650
+
+4'845
+
+1'750
+
+6'765
+
+1'850
+
+8'350
+
+2'200
+
+9'550
+
+2'795
+
+2
+
+3270
+
+1'610
+
+3'710
+
+1'710
+
+5'090
+
+1'825
+
+7'030
+
+1'935
+
+8'700
+
+2'300
+
+10'000
+
+2'940
+
+3
+
+3'480
+
+1'670
+
+3'935
+
+1'770
+
+5'335
+
+1'900
+
+7'295
+
+2'020
+
+9'050
+
+2'400
+
+10'450
+
+3'085
+
++
+4
+
+3'690
+
+1'730
+
+4'160
+
+1'830
+
+5'580
+
+1'975
+
+7'560
+
+2'105
+
+9'400
+
+2'500
+
+10'900
+
+3'230
+
+5
+
+3'900
+
+1'790
+
+4'385
+
+1'890
+
+5'825
+
+2'050
+
+7'825
+
+2'190
+
+9'750
+
+2'600
+
+11'350
+
+3'375
 
 6
+
+4'110
+
+1'850
+
+4'610
+
+1'950
+
+6'070
+
+2'125
+
+8'090
+
+2'275
+
+10'100
+
+2'700
+
+11'800
+
+3'520
+
+7
+
+4'320
+
+1'910
+
+4'835
+
+2'010
+
+6'315
+
+2'200
+
+8'355
+
+2'360
+
+10'450
+
+2'800
+
+12'250
+
+3'665
+
+8
+
+4'530
+
+1'970
+
+5'060
+
+2'070
+
+6'560
+
+2'275
+
+8'620
+
+2'445
+
+10'800
+
+2'900
+
+12'700
+
+3'810
+
+9
+
+4'740
+
+2'030
+
+5'285
+
+2'130
+
+6'805
+
+2'350
+
+8'885
+
+2'530
+
+11'150
+
+3'000
+
+13'150
+
+3'955
+
+10
+
+4'950
+
+2'090
+
+5'510
+
+2'190
+
+7'050
+
+2'425
+
+9'150
+
+2'615
+
+11'500
+
+3'100
+
+13'600
+
+4'100
+
+Je weiterer Meter
+
+210
+
+60
+
+225
+
+60
+
+245
+
+75
+
+265
+
+85
+
+350
+
+100
+
+450
+
+145
+
+Für parallel verlegte Anschlussleitungen werden die Kosten wie für einzelne berechnet d. h. es kann keine Reduktion geltend gemacht werden.
+
+1)
+
+Anhang in der Fassung des VRB vom 21. 2. 2020 (in Kraft seit 1. 7. 2020).
+
+1
+
+Anschluss und Netznutzung elektrische Energie: Gebührentarif
+
+Anhang 772.420
+
+Es wird von normalen Grabarbeiten bis 1,5 m Tiefe und Verwendung von Standardverlegematerial ausgegangen. Bei Spezialfällen sowie bei grösseren Kabelquerschnitten müssen gemäss § 32 Abs. 2 die Trassen durch die Eigentümerin resp. den Eigentümer erstellt werden oder die Trassen werden durch die IWB erstellt und an die Bezügerinnen und Bezüger verrechnet.
+
+2
 
 Netznutzung elektrische Energie: Gebührentarif
 
