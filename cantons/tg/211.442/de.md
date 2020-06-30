@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "211.442"
 title: "Geoinformationsverordnung"
 lang: "de"
-version: "2020-04-01"
-source: "https://www.lexfind.ch/tolv/188693/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/237269/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18539"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 211.442
 
 Geoinformationsverordnung * (TG GeoIV)
-vom 22. November 2011 (Stand 1. April 2020)
+vom 22. November 2011 (Stand 1. Juli 2020)
 
 1. Allgemeine Bestimmungen
 § 1
@@ -43,9 +43,12 @@ Erarbeitung von technischen Vorschriften und Modellen für den Kataster der
 öffentlich-rechtlichen Eigentumsbeschränkungen und den Leitungskataster;
 6.
 Regelungen zur Finanzierung.
+§ 4
 
 1)
 2)
+
+Begriffe
 
 SR 510.62
 RB 211.441
@@ -55,11 +58,8 @@ RB 211.441
 1
 
 211.442
-§ 4
 
 TG GeoIV
-
-Begriffe
 
 Die Bedeutung der in dieser Verordnung verwendeten Begriffe entspricht den Begriffsbestimmungen des Bundesgesetzes über Geoinformation 1) und des dazugehörenden Verordnungsrechts2).
 1
@@ -202,9 +202,9 @@ nach der Fachgesetzgebung nicht der Bund zuständig ist.
 
 4
 
-TG GeoIV
-
 211.442
+
+TG GeoIV
 
 5. Zugang und Nutzung
 § 19
@@ -242,15 +242,15 @@ Aufbau und Betrieb
 der jeweiligen Fachgesetzgebung beim Kanton oder bei den Gemeinden.
 2 In den Bereichen des Kantons ist das Amt für Geoinformation zuständig.
 3 Die Gemeinden können die Aufgabe an Dritte übertragen.
+§ 24
+
+Bereichsübergreifende Geodienste
 
 5
 
 211.442
-§ 24
 
 TG GeoIV
-
-Bereichsübergreifende Geodienste
 
 Das Amt für Geoinformation betreibt die folgenden bereichsübergreifenden Geodienste:
 1.
@@ -296,16 +296,14 @@ Eigentumsbeschränkungen (ÖREBKV)1).
 
 SR 510.622.4
 
-211.442
-
 TG GeoIV
 
+211.442
+
 § 29
-
 Verantwortliche Stelle
-
-Das Amt für Geoinformation ist die für den Kataster verantwortliche Stelle.
-Es erarbeitet das technische Lösungskonzept für die Einführung und den Betrieb
+1 Das Amt für Geoinformation ist die für den Kataster verantwortliche Stelle.
+2 Es erarbeitet das technische Lösungskonzept für die Einführung und den Betrieb
 des Katasters sowie die erforderlichen Rahmen- und Datenmodelle.
 3 Es erlässt die notwendigen ergänzenden Regelungen, insbesondere bezüglich:
 1.
@@ -316,9 +314,6 @@ Aufbau und Betrieb der Datensammelstellen;
 Einzelheiten des Beglaubigungsverfahrens;
 4.
 Qualitätssicherung.
-1
-2
-
 § 30
 Organisation
 1 Die Zuständigkeiten für die Führung und den Betrieb des Katasters gliedern sich
@@ -337,18 +332,16 @@ Bereitstellung der Daten
 der Daten Private beauftragen.
 2 Die Daten sind zeitgerecht und in der verlangten Qualität den Datensammelstellen
 zur Verfügung zu stellen.
-3 Im Übrigen richten sich die Aufgaben nach Artikel 5 ÖREBKV1).
+3 Im Übrigen richten sich die Aufgaben nach Art. 5 ÖREBKV1).
 § 32
 Datensammelstellen
 1 Datensammelstelle für Daten im Zuständigkeitsbereich des Kantons ist das Amt für
 Geoinformation.
-2 Die Gemeinden können für Daten in ihrem Zuständigkeitsbereich:
-1.
-eigene Datensammelstellen betreiben;
-2.
-Private oder die kantonale Datensammelstelle beauftragen.
-3 Die Datensammelstellen prüfen die Daten in technischer Hinsicht und übermitteln
-sie an die katasterführende Stelle.
+2 Die Gemeinden betreiben für Daten in ihrem Zuständigkeitsbereich eine eigene
+Datensammelstelle oder beauftragen Private oder das Amt für Geoinformation mit
+dem Betrieb einer Datensammelstelle. *
+3 Die Datensammelstellen, die von den Gemeinden oder von beauftragten Privaten
+betrieben werden, prüfen die Daten gemäss den kantonalen Vorgaben und übermitteln sie an das Amt für Geoinformation. *
 
 1)
 
@@ -357,20 +350,17 @@ SR 510.622.4
 7
 
 211.442
-§ 33
-1
 
 TG GeoIV
 
+§ 33
 Katasterführung
-
-Katasterführende Stelle für den ganzen Kanton ist das Amt für Geoinformation.
-
+1 Katasterführende Stelle für den ganzen Kanton ist das Amt für Geoinformation.
 § 34
 Auszüge und Beglaubigungen
 1 Auszüge aus dem Kataster werden vom Amt für Geoinformation mittels Darstellungsdienst zugänglich gemacht.
-2 Für die Beglaubigung der Auszüge nach Artikel 14 und 15 ÖREBKV1) sind die im
-betreffenden Gebiet zuständigen Nachführungsgeometer beziehungsweise deren
+2 Für die Beglaubigung der Auszüge nach Art. 14 und Art. 15 ÖREBKV1) sind die
+im betreffenden Gebiet zuständigen Nachführungsgeometer beziehungsweise deren
 stellvertretende Person berechtigt.
 § 35
 Laufende Änderungen, Vorpublikation
@@ -401,15 +391,13 @@ Gemeindegebiet.
 
 SR 510.622.4
 
-211.442
-
 TG GeoIV
 
+211.442
+
 § 39
-
 Aufsicht
-
-Die Aufsicht obliegt dem Amt für Geoinformation und umfasst insbesondere:
+1 Die Aufsicht obliegt dem Amt für Geoinformation und umfasst insbesondere:
 1.
 Erlass von administrativen und technischen Vorschriften für die Erfassung
 und Nachführung, namentlich Objektkatalog, Geodatenmodell und Darstellungsmodell;
@@ -419,8 +407,6 @@ Festlegung der Mindestanforderungen an die Qualität;
 Überprüfung der Einhaltung von Vorschriften und Anforderungen;
 4.
 Bereitstellung von Werkzeugen zur technischen Qualitätsprüfung.
-1
-
 § 40
 Form
 1 Die Daten des Leitungskatasters werden in digitaler Form als Geobasisdaten nach
@@ -449,18 +435,27 @@ Erstmalige Erfassung
 1 Die erstmalige Erfassung bestehender Leitungen und die Erfassung neuer Leitungen erfolgt nach den festgelegten Qualitäts- und Genauigkeitsvorgaben sowie den
 Mindestanforderungen.
 2 Die Geodaten bereits bestehender Kataster können in ihrer vorhandenen Genauigkeit als Grundlage für den Leitungskataster verwendet werden, längstens bis zur Erneuerung der entsprechenden Leitungen.
-§ 43
-Nachführung
-1 Die Gemeinde stellt eine bedarfsgerechte, mindestens jährliche Nachführung des
-Leitungskatasters sicher.
-2 Die Gemeinde liefert die nachgeführten Daten mindestens einmal jährlich an das
-Amt für Geoinformation.
+§ 42a * Datensammelstellen
+1 Datensammelstelle für Daten im Zuständigkeitsbereich des Kantons ist das Amt für
+Geoinformation.
 
 9
 
 211.442
 
 TG GeoIV
+
+Die Gemeinden betreiben für Daten in ihrem Zuständigkeitsbereich eine eigene
+Datensammelstelle oder beauftragen Private oder das Amt für Geoinformation mit
+dem Betrieb einer Datensammelstelle.
+3 Die Datensammelstellen, die von den Gemeinden oder von beauftragten Privaten
+betrieben werden, prüfen die Daten gemäss den kantonalen Vorgaben und übermitteln sie an das Amt für Geoinformation.
+2
+
+§ 43
+Nachführung
+1 Die Gemeinde stellt eine bedarfsgerechte Nachführung des Leitungskatasters sicher. *
+2 Sie liefert die nachgeführten Daten dem Amt für Geoinformation nach dessen Vorgaben. *
 
 10. Finanzierung
 § 44
@@ -473,24 +468,27 @@ der im Geobasisdatenkatalog bezeichneten zuständigen Stelle zu tragen.
 1 Die Kosten für die Aufarbeitung und Bereitstellung von Geodaten können dem Bezüger oder der Bezügerin verrechnet werden, unter Vorbehalt von Regelungen, die
 einen unentgeltlichen Austausch von Geodaten vorsehen.
 2 Für den Bezug der Geodaten gemäss Anhang 3 können die dort festgelegten Beträge verlangt werden. Für den Bezug anderer aufgearbeiteter und bereitgestellter Geodaten kann der Betrag vereinbart werden.
-3 Für den Bezug von Geodaten über das Portal "opendata.swiss" werden keine
-Kosten erhoben.
+3 Für den Bezug von Geodaten über das Portal opendata.swiss werden keine Kosten
+erhoben.
+
+10
+
+TG GeoIV
+
+211.442
 
 11. Schlussbestimmungen
 § 45
 Übergangsbestimmung
 1 Die Daten- und Darstellungsmodelle sind innerhalb von zwei Jahren ab Erlass umzusetzen. In begründeten Fällen kann das Departement diese Frist bis maximal fünf
 Jahre verlängern. *
-1. * …
-2. * …
-3. * …
 2 … *
 § 46
 Inkrafttreten
-1 Diese Verordnung tritt zusammen mit dem Gesetz über Geoinformation auf den 1.
-Januar 2012 in Kraft.
+1 Diese Verordnung tritt zusammen mit dem Gesetz über Geoinformation auf den
+1. Januar 2012 in Kraft.
 
-10
+11
 
 211.442
 
@@ -502,6 +500,13 @@ Erlass
 Erlasstitel
 § 5 Abs. 1, 2.
 § 5 Abs. 1, 3.
+§ 32 Abs. 2
+§ 32 Abs. 2, 1.
+§ 32 Abs. 2, 2.
+§ 32 Abs. 3
+§ 42a
+§ 43 Abs. 1
+§ 43 Abs. 2
 § 44
 § 44a
 § 45 Abs. 1
@@ -511,15 +516,25 @@ Erlasstitel
 § 45 Abs. 2
 Anhang 1
 Anhang 1
+Anhang 1
 Anhang 2
 Anhang 2
 Anhang 3
+
+12
 
 Beschluss
 22.11.2011
 24.03.2020
 12.12.2017
 12.12.2017
+23.06.2020
+23.06.2020
+23.06.2020
+23.06.2020
+23.06.2020
+23.06.2020
+23.06.2020
 12.12.2017
 12.12.2017
 24.03.2020
@@ -529,6 +544,7 @@ Beschluss
 24.03.2020
 27.10.2015
 24.03.2020
+23.06.2020
 27.10.2015
 24.03.2020
 12.12.2017
@@ -538,6 +554,13 @@ Inkrafttreten
 01.04.2020
 01.01.2018
 01.01.2018
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
 01.01.2018
 01.01.2018
 01.04.2020
@@ -547,6 +570,7 @@ Inkrafttreten
 01.04.2020
 01.01.2016
 01.04.2020
+01.07.2020
 01.01.2016
 01.04.2020
 01.01.2018
@@ -556,6 +580,13 @@ Erstfassung
 geändert
 geändert
 eingefügt
+geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
 Titel geändert
 eingefügt
 geändert
@@ -567,6 +598,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 eingefügt
 
 Amtsblatt
@@ -574,6 +606,13 @@ ABl. 47/2011
 13/2020
 50/2017
 50/2017
+26/2020
+26/2020
+26/2020
+26/2020
+26/2020
+26/2020
+26/2020
 50/2017
 50/2017
 13/2020
@@ -583,11 +622,10 @@ ABl. 47/2011
 13/2020
 44/2015
 13/2020
+26/2020
 44/2015
 13/2020
 50/2017
-
-11
 
 211.442
 
@@ -735,7 +773,7 @@ Hoheitsgrenzen, GeRB 211.441 Gemeinden /
 meindegrenzen (amtAGI
 liche Vermessung)
 Erweiterung von 62B-CH
-Administrative EinRB 211.441 Gemeinden/
+Administrative EinRB 211.441 Gemeinden /
 teilungen (amtliche
 AGI
 Vermessung)
@@ -1282,7 +1320,7 @@ Gemeinden /
 TBA
 DIV, Energie
 DIV, Energie
-Gemeinden/
+Gemeinden /
 DIV, Energie
 DIV, Energie
 Gemeinden /
@@ -1854,7 +1892,7 @@ Zivilstandsämter und
 RB 210.1
 Amt für
 Amtskreise
-RB 211.111 Handeslregister und
+RB 211.111 Handelsregister und
 Zivilstandswesen (HZ)
 Unterhaltskonzepte der RB 721.1
 AFU
@@ -1916,7 +1954,10 @@ des gemäss UNG
 RB 723.11
 Notfallplanung Naturge- RB 721.11
 fahren
+Kleinsiedlungen
+RB 700.3
 Friedensrichterämter
+
 RB 271.1
 RB 271.11
 
@@ -1960,7 +2001,11 @@ X
 
 Gemeinden /
 AFU
-KA
+ARE
+
+A
+
+X
 
 A
 
@@ -1973,7 +2018,12 @@ X
 146TG
 147TG
 148TG
+149TG
 150TG
+
+KA
+
+X
 
 9
 
@@ -2418,7 +2468,10 @@ X
 
 3
 
+TG GeoIV
+
 211.442
+
 Anhang 3
 Preisliste für Geodatenbezug
 Analoge Daten / pdf
@@ -2429,12 +2482,12 @@ Plankopie resp. pdf Werkinformation bis A3, je weiteres Medium
 weitere Exemplare desselben Ausschnitts bei gleichzeitigem Bezug
 pro Exemplar
 
-Betrag in Fr.
-50
-80
-50
-10
-5
+Betrag
+Fr. 50
+Fr. 80
+Fr. 50
+Fr. 10
+Fr. 5
 
 Digitale Daten (gleiche Ansätze für ThurGIS-Shop und Geometer)
 Amtliche Vermessung ohne nachträgliche Beglaubigung
@@ -2442,15 +2495,15 @@ Amtliche Vermessung mit einmaliger nachträglicher Beglaubigung
 Werkinformation, 1. Medium
 Werkinformation je weiteres Medium, gleicher Ausschnitt
 
-80
-130
-80
-30
+Fr. 80
+Fr. 130
+Fr. 80
+Fr. 30
 
 Beglaubigung (gemäss Vorgabe swisstopo)
 Beglaubigung eines Planausschnittes, für ein oder mehrere Exemplare
 desselben Ausschnitts
 
-50
+Fr. 50
 
 1
