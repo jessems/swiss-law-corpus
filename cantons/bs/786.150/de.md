@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "786.150"
 title: "Verordnung über Abfallsammlungen in der Stadt Basel"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/786.150/versions/3892/show_as_json"
+version: "2020-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/786.150/versions/4962/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3620"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung über Abfallsammlungen in der Stadt Basel
 
 (ASV)
 
-Vom 11. Mai 1993 (Stand 1. Juli 2016)
+Vom 11. Mai 1993 (Stand 1. Juli 2020)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
-gestützt auf Art. 36 des Bundesgesetzes vom 7. Oktober 1983 über den Umweltschutz[^1], Art. 46 der Technischen Verordnung über Abfälle (TVA) vom 10. Dezember 1990[^2], Art. 41 der Verordnung über den Verkehr mit Sonderabfällen (VVS) vom 12. November 1986[^3], § 42 des Umweltschutzgesetzes Basel-Stadt (USG BS) vom 13. März 1991[^4], § 215 der Strafprozessordnung vom 15. Oktober 1931[^5], §§ 25, 54b und 55 des Kantonalen Übertretungsstrafgesetzes vom 15. Juni 1978[^6] und §§ 1, 2 und 3 des Verwaltungsgebührengesetzes vom 9. März 1972[^7], \*
+gestützt auf Art. 36 des Bundesgesetzes vom 7. Oktober 1983 über den Umweltschutz[^1], Art. 44 der Verordnung über die Vermeidung und die Entsorgung von Abfällen (Abfallverordnung, VVEA) vom 4. Dezember 2015[^2], § 42 des Umweltschutzgesetzes Basel-Stadt (USG BS) vom 13. März 1991[^3] und §§ 1, 2 und 3 des Verwaltungsgebührengesetzes vom 9. März 1972[^4], \*
 
 beschliesst:
 
@@ -57,7 +57,7 @@ beschliesst:
 
 # III. Kehrichtabfuhr
 
-## III.1. Umfang[^8]
+## III.1. Umfang[^5]
 
 ###### § 3 \*
 
@@ -212,8 +212,8 @@ beschliesst:
 <sup>1</sup> Das Departement für Wirtschaft, Soziales und Umwelt wird ermächtigt, bei Widerhandlungen
 
 - a) durch speziell beauftragtes Personal von auf frischer Tat Ertappten die Personalien aufzunehmen sowie widerrechtlich abgelagerte oder nicht zugelassene Kehrichtsäcke und andere Gebinde zur Ermittlung der Verantwortlichen zu öffnen;
-- b) für die Beseitigung des widerrechtlich abgelagerten Abfalls von den Verantwortlichen eine Gebühr zu erheben;
-- c) \* gestützt auf die §§ 25, 54b und 55 des Kantonalen Übertretungsstrafgesetzes und Art. 61 des Bundesgesetzes über den Umweltschutz Überweisung mit Antrag an die Staatsanwaltschaft zu erlassen.
+- b) für die Beseitigung des widerrechtlich abgelagerten Abfalls von den Verantwortlichen eine Gebühr zu erheben.
+- c) \* …
 
 Diese Verordnung ist zu publizieren; sie wird am 1. Juli 1993 wirksam. Die Verordnung über die Abfallbeseitigung in der Stadt Basel vom 12. November 1985 ist aufgehoben.
 
@@ -224,7 +224,6 @@ KB 26.05.1993
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 11.05.1993 | 01.07.1993 | Erlass | Erstfassung | KB 26.05.1993 |
-| 30.11.1993 | 01.01.1994 | Ingress | geändert | - |
 | 30.11.1993 | 01.01.1994 | § 18 Abs. 2 | aufgehoben | - |
 | 15.12.1998 | 01.01.1999 | § 1 Abs. 3 | eingefügt | - |
 | 15.12.1998 | 01.01.1999 | § 3 | eingefügt | - |
@@ -250,14 +249,15 @@ KB 26.05.1993
 | 06.08.2002 | 15.08.2002 | § 18 Abs. 1, lit. f) | eingefügt | - |
 | 09.12.2008 | 01.01.2009 | § 17 | eingefügt | - |
 | 09.12.2008 | 01.01.2009 | § 19 | eingefügt | - |
-| 28.06.2016 | 01.07.2016 | § 19 Abs. 1, lit. c) | geändert | KB 02.07.2016 |
+| 05.05.2020 | 01.07.2020 | Ingress | geändert | KB 09.05.2020 |
+| 05.05.2020 | 01.07.2020 | § 19 Abs. 1, lit. c) | aufgehoben | KB 09.05.2020 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 11.05.1993 | 01.07.1993 | Erstfassung | KB 26.05.1993 |
-| Ingress | 30.11.1993 | 01.01.1994 | geändert | - |
+| Ingress | 05.05.2020 | 01.07.2020 | geändert | KB 09.05.2020 |
 | § 1 Abs. 3 | 15.12.1998 | 01.01.1999 | eingefügt | - |
 | § 2 | 27.04.1999 | 01.01.1999 | totalrevidiert | - |
 | § 3 | 15.12.1998 | 01.01.1999 | eingefügt | - |
@@ -283,13 +283,10 @@ KB 26.05.1993
 | § 18 Abs. 1, lit. f) | 06.08.2002 | 15.08.2002 | eingefügt | - |
 | § 18 Abs. 2 | 30.11.1993 | 01.01.1994 | aufgehoben | - |
 | § 19 | 09.12.2008 | 01.01.2009 | eingefügt | - |
-| § 19 Abs. 1, lit. c) | 28.06.2016 | 01.07.2016 | geändert | KB 02.07.2016 |
+| § 19 Abs. 1, lit. c) | 05.05.2020 | 01.07.2020 | aufgehoben | KB 09.05.2020 |
 
-[^1]: SR 814.01.
-[^2]: SR 814.015.
-[^3]: SR 814.014.
-[^4]: SG 780.100.
-[^5]: Diese Ordnung ist aufgehoben. Massgebend sind jetzt die StPO vom 5. 10. 2007 (SR 312.0.) und das EG StPO vom 13. 10. 2010 (SG 257.100).
-[^6]: SG 253.100.
-[^7]: SG 153.800.
-[^8]: Softwarebedingte, redatkionelle Einfügung von Gliederungsziffern oder -buchstaben.
+[^1]: SR 814.01
+[^2]: SR 814.600
+[^3]: SG 780.100
+[^4]: SG 153.800
+[^5]: Softwarebedingte, redatkionelle Einfügung von Gliederungsziffern oder -buchstaben.
