@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "562.320"
 title: "Verordnung betreffend Messen und Märkte in der Stadt Basel"
 lang: "de"
-version: "2017-02-26"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/562.320/versions/4084/show_as_json"
+version: "2020-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/562.320/versions/6039/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3471"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verordnung betreffend Messen und Märkte in der Stadt Basel
 
-Vom 16. Juni 2009 (Stand 26. Februar 2017)
+Vom 16. Juni 2009 (Stand 1. Juli 2020)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
-gestützt auf § 73 des Kantonalen Übertretungsstrafgesetzes[^1] und gestützt auf § 1 des Gesetzes über die Inanspruchnahme der Allmend durch die Verwaltung und durch Private[^2],
+gestützt auf § 50 des Gesetzes über die Nutzung des öffentlichen Raumes (NöRG) vom 16. Oktober 2013[^1], \*
 
 beschliesst:
 
@@ -310,9 +310,9 @@ beschliesst:
 
 <sup>5</sup> Als administrative Massnahme kann auch eine gebührenpflichtige Verwarnung ausgesprochen werden.
 
-###### § 44 Strafrechtliche Massnahmen
+###### § 44 Strafbestimmungen \*
 
-<sup>1</sup> Die Abteilung Aussenbeziehungen und Standortmarketing ist ermächtigt, bei Verstössen gegen diese Verordnung oder den entsprechenden Vorschriften im Sinne der massgeblichen Bestimmungen zu verzeigen.
+<sup>1</sup> Wer den Vorschriften dieser Verordnung zuwiderhandelt, wird mit Busse bestraft. \*
 
 ###### § 45 Rechtspflege
 
@@ -354,12 +354,16 @@ KB 20.06.2009
 | 14.02.2017 | 26.02.2017 | § 38 | aufgehoben | KB 25.02.2017 |
 | 14.02.2017 | 26.02.2017 | § 39 | aufgehoben | KB 25.02.2017 |
 | 14.02.2017 | 26.02.2017 | § 40 | aufgehoben | KB 25.02.2017 |
+| 05.05.2020 | 01.07.2020 | Ingress | geändert | KB 09.05.2020 |
+| 05.05.2020 | 01.07.2020 | § 44 | Titel geändert | KB 09.05.2020 |
+| 05.05.2020 | 01.07.2020 | § 44 Abs. 1 | geändert | KB 09.05.2020 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 16.06.2009 | 01.01.2010 | Erstfassung | KB 20.06.2009 |
+| Ingress | 05.05.2020 | 01.07.2020 | geändert | KB 09.05.2020 |
 | § 17 Abs. 1 | 24.03.2015 | 29.03.2015 | geändert | KB 28.03.2015 |
 | § 21 | 02.02.2010 | 01.01.2010 | totalrevidiert | - |
 | § 21 Abs. 1 | 24.03.2015 | 29.03.2015 | geändert | KB 28.03.2015 |
@@ -375,6 +379,7 @@ KB 20.06.2009
 | § 40 | 14.02.2017 | 26.02.2017 | aufgehoben | KB 25.02.2017 |
 | § 41 | 17.09.2013 | 01.01.2014 | aufgehoben | - |
 | § 42 | 17.09.2013 | 01.01.2014 | aufgehoben | - |
+| § 44 | 05.05.2020 | 01.07.2020 | Titel geändert | KB 09.05.2020 |
+| § 44 Abs. 1 | 05.05.2020 | 01.07.2020 | geändert | KB 09.05.2020 |
 
-[^1]: SG 253.100.
-[^2]: SG 724.100.
+[^1]: SG 724.100
