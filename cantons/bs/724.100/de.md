@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "724.100"
 title: "Gesetz über die Nutzung des öffentlichen Raumes"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/187236/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/188900/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2995"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Nutzung des öffentlichen Raumes: Gesetz
 
 Gesetz über die Nutzung des öffentlichen Raumes
 (NöRG)
-Vom 16. Oktober 2013 (Stand 1. Januar 2014)
+Vom 16. Oktober 2013 (Stand 1. Juli 2020)
 Der Grosse Rat des Kantons Basel-Stadt,
 gestützt auf § 38 Abs. 1 der Verfassung des Kantons Basel-Stadt vom 23. März 2005 1) sowie nach
 Einsichtnahme in den Ratschlag des Regierungsrates Nr. 12.0204.01 vom 26. März 2013 und in den
@@ -650,7 +650,7 @@ Nutzung des öffentlichen Raumes: Gesetz
 
 Strafrechtliche Bestimmung
 
-Wer den Vorschriften dieses Gesetzes, dessen Ausführungsbestimmungen und den gestützt darauf erlassenen Verfügungen zuwiderhandelt, wird nach den Bestimmungen des kantonalen Übertretungsstrafgesetzes bestraft.
+Wer den Vorschriften dieses Gesetzes, dessen Ausführungsbestimmungen und den gestützt darauf erlassenen Verfügungen zuwiderhandelt, wird mit Busse bestraft. 3)
 1
 
 10. Haftung
@@ -699,10 +699,10 @@ Der Regierungsrat erlässt die erforderlichen Übergangs- und Ausführungsbestim
 Das Gesetz über die Inanspruchnahme der Allmend durch die Verwaltung und durch Private
 vom 24. März 1927 wird aufgehoben.
 Das Allmendgebührengesetz vom 16. Dezember 1992 wird aufgehoben.
-Das Übertretungsstrafgesetz vom 15. Juni 1978 3) wird wie folgt geändert: 4)
-Das Gesetz über die Basler Herbstmesse vom 14. März 2012 5) wird wie folgt geändert: 6)
-Das Gesetz über den Betrieb von Taxis (Taxigesetz) vom 17. Januar 1996 7) wird wie folgt
-geändert: 8)
+Das Übertretungsstrafgesetz vom 15. Juni 1978 4) wird wie folgt geändert: 5)
+Das Gesetz über die Basler Herbstmesse vom 14. März 2012 6) wird wie folgt geändert: 7)
+Das Gesetz über den Betrieb von Taxis (Taxigesetz) vom 17. Januar 1996 8) wird wie folgt
+geändert: 9)
 
 Publikation, Referendum, Rechtskraft und Wirksamkeit
 Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum und wird nach Eintritt der Rechtskraft
@@ -714,7 +714,9 @@ auf den 1. Januar 2014 wirksam.
 6)
 7)
 8)
+9)
 
+Fassung vom 13. Februar 2019, in Kraft seit 1. Juli 2020 (KB 16.02.2019)
 SG 253.100.
 Die Änderungen werden hier nicht abgedruckt.
 SG 562.300.
