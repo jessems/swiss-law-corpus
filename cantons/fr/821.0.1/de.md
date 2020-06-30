@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.0.1"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2020-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.0.1/versions/6305/show_as_json"
+version: "2020-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.0.1/versions/7213/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4991"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesundheitsgesetz
 
 (GesG)
 
-vom 16.11.1999 (Fassung in Kraft getreten am 01.01.2020)
+vom 16.11.1999 (Fassung in Kraft getreten am 01.07.2020)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -749,13 +749,14 @@ beschliesst:
 
 <sup>2</sup> …
 
-###### Art. 90a Berufsgeheimnis – Meldepflicht und -berechtigung
+###### Art. 90a Berufsgeheimnis – Meldepflicht und ‑recht
 
 <sup>1</sup> Stellen Gesundheitsfachpersonen in Ausübung ihres Berufes einen aussergewöhnlichen Todesfall fest, so müssen sie dies den Strafverfolgungsbehörden unverzüglich melden.
 
 <sup>2</sup> Sie sind ungeachtet des Berufsgeheimnisses befugt:
 
 - a) die Strafverfolgungsbehörden über alles zu informieren, was auf ein Verbrechen oder Vergehen gegen Leib und Leben, die sexuelle Integrität oder die öffentliche Gesundheit schliessen lässt;
+- a1) die Polizei über jede konkrete Bedrohung im Sinne von Artikel 30f des Gesetzes vom 15. November 1990 über die Kantonspolizei, welche die physische, psychische oder sexuelle Integrität Dritter schwer beeinträchtigen könnte, zu informieren;
 - b) die Polizei über die Anwesenheit einer vermissten oder flüchtigen Person in ihren Räumlichkeiten zu informieren oder Angaben zu machen, mit denen die Person gefunden werden kann.
 
 <sup>3</sup> Vorbehalten sind ausserdem weitere bundes- und kantonsrechtliche Bestimmungen über die Pflicht oder das Recht, eine Behörde zu informieren oder als Zeuge vor Gericht auszusagen.
@@ -1454,6 +1455,8 @@ BL/AGS 1999 f 430 / d 439
 | 30.03.2018 | Art. 94 | geändert | 01.01.2018 | 2017_098a |
 | 30.03.2018 | Art. 98 | geändert | 01.01.2018 | 2017_098a |
 | 30.03.2018 | Art. 105 | geändert | 01.01.2018 | 2017_098a |
+| 16.10.2019 | Art. 90a | Titel geändert | 01.07.2020 | 2019_082 |
+| 16.10.2019 | Art. 90a Abs. 2, a1) | eingefügt | 01.07.2020 | 2019_082 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -1564,6 +1567,8 @@ BL/AGS 1999 f 430 / d 439
 | Art. 90 | geändert | 08.05.2009 | 01.04.2010 | 2009_051 |
 | Art. 90a | eingefügt | 08.05.2009 | 01.04.2010 | 2009_051 |
 | Art. 90a | geändert | 16.11.2017 | 01.01.2018 | 2017_098 |
+| Art. 90a | Titel geändert | 16.10.2019 | 01.07.2020 | 2019_082 |
+| Art. 90a Abs. 2, a1) | eingefügt | 16.10.2019 | 01.07.2020 | 2019_082 |
 | Art. 91 | geändert | 08.05.2009 | 01.04.2010 | 2009_051 |
 | Art. 92 | geändert | 08.05.2009 | 01.04.2010 | 2009_051 |
 | Art. 94 | geändert | 08.05.2009 | 01.04.2010 | 2009_051 |
@@ -1636,5 +1641,5 @@ BL/AGS 1999 f 430 / d 439
 | Art. 131 | aufgehoben | 16.11.2017 | 01.01.2018 | 2017_098 |
 
 [^1]: Heute: Direktion für Gesundheit und Soziales.
-[^2]: Heute: Sicherheits- und Justizdirektion.
+[^2]: Heute: Sicherheits-, Justiz- und Sportdirektion.
 [^3]: Datum des Inkrafttretens: 1. Januar 2001 (StRB 20.03.2000).
