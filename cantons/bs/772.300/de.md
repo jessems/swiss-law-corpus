@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "772.300"
 title: "Gesetz über die Industriellen Werke Basel"
 lang: "de"
-version: "2018-12-13"
-source: "https://www.lexfind.ch/tolv/187246/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/188909/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2834"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ IWB-Gesetz
 
 Gesetz über die Industriellen Werke Basel
 (IWB-Gesetz)
-Vom 11. Februar 2009 (Stand 13. Dezember 2018)
+Vom 11. Februar 2009 (Stand 1. Juli 2020)
 Der Grosse Rat des Kantons Basel-Stadt,
 nach Einsichtnahme in den Ratschlag des Regierungsrates Nr. 08.1344.01 vom 16. September 2008
 sowie in den Bericht der Umwelt-, Verkehrs- und Energiekommission und den Mitbericht der Finanz kommission Nr. 08.1344.02 vom 17. Dezember 2008,
@@ -704,6 +704,19 @@ schriftlich Einsprache erhoben werden. Der Entscheid über die Einsprache erfolg
 Gegen die aufgrund dieses Gesetzes erlassenen Verfügungen der IWB können die Betroffenen gemäss den Bestimmungen des Organisationsgesetzes beim Regierungsrat Beschwerde erheben.
 1
 
+VIII. 3. Strafbestimmungen 22)
+§ 37a 23)
+1
+
+Mit Busse wird bestraft, wer:
+a)
+den Vorschriften über die Einrichtungen oder die Abgabe von Gas, Wasser, Elektrizität und
+Fernwärme zuwiderhandelt;
+b) Träger elektrischer Leitungen oder öffentliche Kandelaber besteigt;
+c)
+unbefugt Hydranten, die Schlösser an Brunnen und Brunnenstuben öffnet oder den Lauf eines
+öffentlichen Brunnens verändert.
+
 IX. Übergangs- und Schlussbestimmungen
 IX. 1. Errichtung der IWB
 § 38
@@ -722,6 +735,18 @@ betriebliche Zwecke benötigt werden und veräussert werden sollen, verfügt der
 über ein Vorkaufsrecht sinngemäss nach Art. 216 c OR. Das Vorkaufsrecht besteht unbefristet.
 1
 
+22)
+23)
+
+Eingefügt am 13. Februar 2019, in Kraft seit 1. Juli 2020 (KB 16.02.2019)
+Eingefügt am 13. Februar 2019, in Kraft seit 1. Juli 2020 (KB 16.02.2019)
+
+12
+
+772.300
+
+IWB-Gesetz
+
 IX. 3. Eröffnungsbilanz
 § 40
 Auf den Stichtag der Eröffnungsbilanz erfolgt eine Neubewertung der Aktiven und Passiven der
@@ -733,20 +758,14 @@ IX. 4. Übergang der Arbeitsverhältnisse
 Die Überführung der Angestelltenverhältnisse des IWB-Personals erfolgt in Absprache mit den Personalverbänden bzw. mit einer vom Personal gewählten Personalvertretung.
 1
 
-12
-
-772.300
-
-IWB-Gesetz
-
 IX. 5. Änderung und Aufhebung bisherigen Rechts
 § 42
 
-Änderung bisherigen Rechts 22)
+Änderung bisherigen Rechts 24)
 
-a) Energiegesetz: Das Energiegesetz (EnG) vom 9. September 1998 23) wird wie folgt geändert:
+a) Energiegesetz: Das Energiegesetz (EnG) vom 9. September 1998 25) wird wie folgt geändert:
 b) Gesetz über die Geschäftsordnung des Grossen Rates (GO): Das Gesetz über die Geschäftsordnung
-des Grossen Rates (GO) vom 29. Juni 2006 24) wird wie folgt geändert:
+des Grossen Rates (GO) vom 29. Juni 2006 26) wird wie folgt geändert:
 1
 
 § 43
@@ -764,23 +783,23 @@ IWB auf die öffentlich-rechtliche Anstalt IWB erforderlich sind und legt insbes
 zwischen Dotationskapital und dem an den Kanton rückzahlbaren Fremdkapital fest.
 1
 
-§ 45 25)
+§ 45 27)
 
-Übergangsbestimmung zur Änderung betr. § 9 Abs. 1 und Abs. 3bis 26)
+Übergangsbestimmung zur Änderung betr. § 9 Abs. 1 und Abs. 3bis 28)
 
 Die Neuwahl des Verwaltungsrats durch den Regierungsrat erfolgt auf Beginn der Amtsperiode vom
 1. Januar 2018 bis 31. Dezember 2021.
 1
 
 Dieses Gesetz ist zu publizieren. Es unterliegt dem Referendum. Der Regierungsrat bestimmt nach
-Eintritt der Rechtskraft den Zeitpunkt der Wirksamkeit. 27)
+Eintritt der Rechtskraft den Zeitpunkt der Wirksamkeit. 29)
 
-22)
-23)
 24)
 25)
 26)
 27)
+28)
+29)
 
 § 42: Diese Änderungen werden hier nicht abgedruckt.
 SG 772.100.
